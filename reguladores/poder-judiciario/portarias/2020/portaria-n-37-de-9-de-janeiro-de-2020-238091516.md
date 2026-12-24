@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>sequencial FC</p></td><td><p>descrição e origem FC</p></td><td><p>descrição e destino FC</p></td></tr><tr><td><p>1</p></td><td><p>4683</p></td><td><p>FC-03 da Secretaria de Administração Predial - SEAP.</p></td><td><p>FC-03 da Subsecretaria de Serviços Gerais - SUGER.</p></td></tr></table>
+| item | sequencial FC | descrição e origem FC | descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 4683 | FC-03 da Secretaria de Administração Predial - SEAP. | FC-03 da Subsecretaria de Serviços Gerais - SUGER. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

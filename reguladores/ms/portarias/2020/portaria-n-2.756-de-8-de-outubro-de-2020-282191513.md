@@ -61,4 +61,7 @@ EDUARDO PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE OFICINA ORTOPÉDICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA OR Ç AMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PALMAS</p></td>      <td rowspan="1" colspan="1"><p>FUNDO ESTADUAL DE SAUDE DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>13849028000120013</p></td>      <td rowspan="1" colspan="1"><p>796.000,00</p></td>      <td rowspan="1" colspan="1"><p>0004</p></td>      <td rowspan="1" colspan="1"><p>10302501885350001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>796.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA OR Ç AMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| TO | PALMAS | FUNDO ESTADUAL DE SAUDE DO TOCANTINS | 13849028000120013 | 796.000,00 | 0004 | 10302501885350001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 796.000,00 |  |  |

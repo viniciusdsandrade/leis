@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65143/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65143/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65143"
-sha256_texto: "ee1dfb90e32ec44d56539de8ceedf3988f343fecd9c0bb1b5959be92099df81e"
+sha256_texto: "919050e8fd82d807bf17b83d085cd95f4502903540d09d018a2b1b6ab70f14d0"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 115, de 11 de junho de 2015
@@ -25,7 +25,18 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.483.175/0001-96</p>  		</td>  		<td>  			<p>J.  			OLIVEIRA - CORTINAS, ACESSORIOS, SERVICOS LTDA. - EPP</p>  		</td>  		<td>  			<p>10880-723.633/2015-70</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.277.240/0001-39</p>  		</td>  		<td>  			<p>MACKLAR  			COMERCIO E EMPREENDIMENTOS LTDA</p>  		</td>  		<td>  			<p>16152-720.180/2015-31</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.693.985/0001-90</p>  		</td>  		<td>  			<p>RAMIRO  			AUDITORIA FISCAL ECONTABIL S C LTDA - ME</p>  		</td>  		<td>  			<p>16152-720.173/2015-39</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.994.227/0001-78</p>  		</td>  		<td>  			<p>IDEAL  			OFICINA DE COSTURA P/IND C/MANIP.DE PRODUTOS LTDA - ME</p>  		</td>  		<td>  			<p>10880-723.643/2015-13</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.239.619/0001-08</p>  		</td>  		<td>  			<p>JABAL  			SANIN INDUSTRIA ALIMENTICIA LTDA - EPP</p>  		</td>  		<td>  			<p>16152-720.176/2015-72</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.259.843/0001-39</p>  		</td>  		<td>  			<p>ARCEL  			GRAFICA LTDA - ME</p>  		</td>  		<td>  			<p>10880-723.639/2015-47</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.087.458/0001-14</p>  		</td>  		<td>  			<p>JOTAMICHEL  			IMPORTADORA LIMITADA - ME</p>  		</td>  		<td>  			<p>10880-723.635/2015-69</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.018.989/0001-43</p>  		</td>  		<td>  			<p>CONTABIL  			J. ESTEVAM - SOCIEDADE SIMPLES LTDA. - ME</p>  		</td>  		<td>  			<p>16152-720.181/2015-85</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>51.213.015/0001-79</p>  		</td>  		<td>  			<p>CHERIE  			PAES E DOCES LTDA - ME</p>  		</td>  		<td>  			<p>16152-720.175/2015-28</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.565.207/0001-76</p>  		</td>  		<td>  			<p>DI  			PACE INDUSTRIA E COMERCIO LTDA - ME</p>  		</td>  		<td>  			<p>16152-720.174/2015-83</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 49.483.175/0001-96 | J. OLIVEIRA - CORTINAS, ACESSORIOS, SERVICOS LTDA. - EPP | 10880-723.633/2015-70 | 01/07/2015 |
+| 46.277.240/0001-39 | MACKLAR COMERCIO E EMPREENDIMENTOS LTDA | 16152-720.180/2015-31 | 01/07/2015 |
+| 43.693.985/0001-90 | RAMIRO AUDITORIA FISCAL ECONTABIL S C LTDA - ME | 16152-720.173/2015-39 | 01/07/2015 |
+| 50.994.227/0001-78 | IDEAL OFICINA DE COSTURA P/IND C/MANIP.DE PRODUTOS LTDA - ME | 10880-723.643/2015-13 | 01/07/2015 |
+| 56.239.619/0001-08 | JABAL SANIN INDUSTRIA ALIMENTICIA LTDA - EPP | 16152-720.176/2015-72 | 01/07/2015 |
+| 60.259.843/0001-39 | ARCEL GRAFICA LTDA - ME | 10880-723.639/2015-47 | 01/07/2015 |
+| 61.087.458/0001-14 | JOTAMICHEL IMPORTADORA LIMITADA - ME | 10880-723.635/2015-69 | 01/07/2015 |
+| 64.018.989/0001-43 | CONTABIL J. ESTEVAM - SOCIEDADE SIMPLES LTDA. - ME | 16152-720.181/2015-85 | 01/07/2015 |
+| 51.213.015/0001-79 | CHERIE PAES E DOCES LTDA - ME | 16152-720.175/2015-28 | 01/07/2015 |
+| 01.565.207/0001-76 | DI PACE INDUSTRIA E COMERCIO LTDA - ME | 16152-720.174/2015-83 | 01/07/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

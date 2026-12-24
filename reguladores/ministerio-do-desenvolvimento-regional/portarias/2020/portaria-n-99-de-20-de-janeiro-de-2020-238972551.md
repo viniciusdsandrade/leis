@@ -21,7 +21,13 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTA, no uso da comp
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>CE</p></td><td><p>Independência</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>030</p></td><td><p>17/10/2019</p></td><td><p>59051.007550/2019-15</p></td></tr><tr><td><p>MG</p></td><td><p>Verdelândia</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>40</p></td><td><p>18/12/2019</p></td><td><p>59051.007793/2020-97</p></td></tr><tr><td><p>MS</p></td><td><p>Nova Andradina</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>2417</p></td><td><p>17/12/2019</p></td><td><p>59051.007741/2019-87</p></td></tr><tr><td><p>RS</p></td><td><p>Chuvisca</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1224</p></td><td><p>23/12/2019</p></td><td><p>59051.007808/2020-17</p></td></tr><tr><td><p>SE</p></td><td><p>Canindé de São Francisco</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>322</p></td><td><p>31/12/2019</p></td><td><p>59051.007804/2020-39</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Independência | Seca - 1.4.1.2.0 | 030 | 17/10/2019 | 59051.007550/2019-15 |
+| MG | Verdelândia | Seca - 1.4.1.2.0 | 40 | 18/12/2019 | 59051.007793/2020-97 |
+| MS | Nova Andradina | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 2417 | 17/12/2019 | 59051.007741/2019-87 |
+| RS | Chuvisca | Estiagem - 1.4.1.1.0 | 1224 | 23/12/2019 | 59051.007808/2020-17 |
+| SE | Canindé de São Francisco | Seca - 1.4.1.2.0 | 322 | 31/12/2019 | 59051.007804/2020-39 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

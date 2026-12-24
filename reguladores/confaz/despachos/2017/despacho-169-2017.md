@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sebastião de Oliveira Pessoa - Microinformática - ME</p> </td> <td> <p>04.241.966/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1202017,nome: Salc, versão: 12.17, código MD-5:</p> <p>303686071E872255C4AF57639D465EB7</p> <p>* SALC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sebastião de Oliveira Pessoa - Microinformática - ME | 04.241.966/0001-71 | Laudo de Análise Funcional de PAF-ECF número:POL1202017,nome: Salc, versão: 12.17, código MD-5:<br>303686071E872255C4AF57639D465EB7<br>\* SALC |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

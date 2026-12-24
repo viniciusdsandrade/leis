@@ -17,7 +17,59 @@ baixado_em: 2026-10-27
 
 O MINISTRO DE ESTADO DA JUSTIÇA E SEGURANÇA PÚBLICA, no uso de suas atribuições legais, com fulcro no artigo 10 da Lei nº 10.559, de 13 de novembro de 2002, publicada no Diário Oficial de 14 de novembro de 2002, resolve, nos termos do disposto na Súmula Administrativa 2003.07.0011/CA, da Comissão de Anistia, ARQUIVAR os requerimentos de anistia constantes nesta Portaria, nos termos do Despacho exarado pelo Presidente da Comissão de Anistia.
 
-<table><tr></tr><tr><td><p>Qtd.</p></td><td><p>Requerimento</p></td><td><p>Requerente</p></td><td><p>CPF</p></td></tr><tr><td><p>1</p></td><td><p>2009.01.63892</p></td><td><p>Henrique Silva Agrassar</p></td><td><p>935.722.047-04</p></td></tr><tr><td><p>2</p></td><td><p>2009.01.63895</p></td><td><p>Sergio Luis Anunciação Silva</p></td><td><p>898.038.257-04</p></td></tr><tr><td><p>3</p></td><td><p>2009.01.63898</p></td><td><p>Jorge Luis Pires Martins</p></td><td><p>995.885.367-15 </p></td></tr><tr><td><p>4</p></td><td><p>2009.01.63903</p></td><td><p>Ademir Soares Poubel</p></td><td><p>962.650.277-00</p></td></tr><tr><td><p>5</p></td><td><p>2009.01.63905</p></td><td><p>Ricardo Luiz de Souza Ladeira</p></td><td><p>005.880.557-51</p></td></tr><tr><td><p>6</p></td><td><p>2009.01.63910</p></td><td><p>Nelson Henrique Soares de Carvalho</p></td><td><p>851.080.657-87</p></td></tr><tr><td><p>7</p></td><td><p>2009.01.63916</p></td><td><p>Egnaldo Gregorio dos Santos</p></td><td><p>738.317.197-72</p></td></tr><tr><td><p>8</p></td><td><p>2009.01.63927</p></td><td><p>Renato Medeiros da Silva</p></td><td><p>962.682.477-87</p></td></tr><tr><td><p>9</p></td><td><p>2009.01.64869</p></td><td><p>Luiz Carlos dos Santos Sa</p></td><td><p>883.986.417-20</p></td></tr><tr><td><p>10</p></td><td><p>2009.01.65752</p></td><td><p>Sérgio Luciano de Jesus Cunha</p></td><td><p>954.170.107-82</p></td></tr><tr><td><p>11</p></td><td><p>2009.01.65759</p></td><td><p>Jorge Luiz Silva de Freitas</p></td><td><p>864.189.637-68</p></td></tr><tr><td><p>12</p></td><td><p>2009.01.65767</p></td><td><p>Ubirajara Pinheiro da Silva</p></td><td><p> 899.835.647-34</p></td></tr><tr><td><p>13</p></td><td><p>2009.01.65774</p></td><td><p>Edilson Mendes de Araujo</p></td><td><p>002.266.877-24</p></td></tr><tr><td><p>14</p></td><td><p>2009.01.65775</p></td><td><p>Marcos Jose Machado de Souza</p></td><td><p>903.371.237-72</p></td></tr><tr><td><p>15</p></td><td><p>2009.01.65782</p></td><td><p>Saint Clair Gonçalves Cabral</p></td><td><p>899.659.227-72</p></td></tr><tr><td><p>16</p></td><td><p>2009.01.65787</p></td><td><p>Euclides da Silva</p></td><td><p>730.780.267-87</p></td></tr><tr><td><p>17</p></td><td><p>2010.01.66327</p></td><td><p>Carlos Antonio Faustino do Nascimento</p></td><td><p>003.321.907-90</p></td></tr><tr><td><p>18</p></td><td><p>2010.01.66328</p></td><td><p>Elcid Santos Brito</p></td><td><p>902.258.567-00</p></td></tr><tr><td><p>19</p></td><td><p>2010.01.66331</p></td><td><p>Alexandre da Silva Barbosa</p></td><td><p>002.618.777-98</p></td></tr><tr><td><p>20</p></td><td><p>2010.01.66341</p></td><td><p>Adauto Santos do Nascimento</p></td><td><p>000.283.357-32</p></td></tr><tr><td><p>21</p></td><td><p>2010.01.67847</p></td><td><p>Luiz Carlos da Silva Barros</p></td><td><p>156.707.322-00</p></td></tr><tr><td><p>22</p></td><td><p>2011.01.68633</p></td><td><p>Alexandre Brum Leite</p></td><td><p>001.197.907-00</p></td></tr><tr><td><p>23</p></td><td><p>2011.01.68656</p></td><td><p>Valerio Cabral Muniz </p></td><td><p>934.143.317-72</p></td></tr><tr><td><p>24</p></td><td><p>2011.01.68660</p></td><td><p>Alexandre Correa Machado</p></td><td><p>000.995.297-77</p></td></tr><tr><td><p>25</p></td><td><p>2011.01.68672</p></td><td><p>Fabio Dias Bacellar</p></td><td><p>001.670.337-51</p></td></tr><tr><td><p>26</p></td><td><p>2011.01.69007</p></td><td><p>Joao da Silveira Martins</p></td><td><p>883.133.527-87</p></td></tr><tr><td><p>27</p></td><td><p>2011.0169014</p></td><td><p>Marcelo Accioly de Almeida</p></td><td><p>000.083.657-50</p></td></tr><tr><td><p>28</p></td><td><p>2011.01.69019</p></td><td><p>Marcos Silva da Mota</p></td><td><p>003.384.587-51 </p></td></tr><tr><td><p>29</p></td><td><p>2011.01.69035</p></td><td><p>Aguinaldo Gregorio das Neves</p></td><td><p>983.899.637-87</p></td></tr><tr><td><p>30</p></td><td><p>2011.01.69041</p></td><td><p>George Nazareth Simoes</p></td><td><p>844.049.907-82</p></td></tr><tr><td><p>31</p></td><td><p>2011.01.69051</p></td><td><p>Roberto Cardoso de Andrade</p></td><td><p>000.083.057-73</p></td></tr><tr><td><p>32</p></td><td><p>2011.01.69057</p></td><td><p>Luiz Alberto Viana de Oliveira</p></td><td><p>910.552.107-68</p></td></tr><tr><td><p>33</p></td><td><p>2011.01.69064</p></td><td><p>Marcio Moraes Tavares</p></td><td><p>837.155.507-59</p></td></tr><tr><td><p>34</p></td><td><p>2011.01.69490</p></td><td><p>Marcelo Faria Elias</p></td><td><p>906.877.367-49</p></td></tr><tr><td><p>35</p></td><td><p>2011.01.69526</p></td><td><p>Nilton Santos David</p></td><td><p>904.954.037-68</p></td></tr><tr><td><p>36</p></td><td><p>2011.01.69532</p></td><td><p>Alberto Barroso Sobrinho </p></td><td><p>954.367.317-91</p></td></tr><tr><td><p>37</p></td><td><p>2011.01.69539</p></td><td><p>Kleber dos Santos Filho</p></td><td><p>001.020.487-38</p></td></tr><tr><td><p>38</p></td><td><p>2011.01.69543</p></td><td><p>Jonas Batista Cardoso</p></td><td><p>950.251.467-04</p></td></tr><tr><td><p>39</p></td><td><p>2011.01.69569</p></td><td><p> Maxwell Anderson Nunes Silva</p></td><td><p>074.638.697-41</p></td></tr><tr><td><p>40</p></td><td><p>2011.01.69575</p></td><td><p>Kirlaney Leite de Novaes</p></td><td><p>036.269.787-61</p></td></tr><tr><td><p>41</p></td><td><p>2011.01.69591</p></td><td><p>Higino de Oliveira Filho</p></td><td><p>811.567.827-91</p></td></tr><tr><td><p>42</p></td><td><p>2011.01.69678</p></td><td><p>Julio Cesar Ribeiro</p></td><td><p>002.117.147-55</p></td></tr><tr><td><p>43</p></td><td><p>2011.01.69683</p></td><td><p>Josue Francisco de Oliveira</p></td><td><p>865.130.367-04</p></td></tr><tr><td><p>44</p></td><td><p>2011.01.69684</p></td><td><p>Melquizedeque Maria de Mello Filho</p></td><td><p>950.251.707-53</p></td></tr><tr><td><p>45</p></td><td><p>2011.01.69768</p></td><td><p>Vagner Rodrigues Chrispim</p></td><td><p>004.096.077-38</p></td></tr><tr><td><p>46</p></td><td><p>2011.01.69772</p></td><td><p>Alexandre Pinheiro Guedes</p></td><td><p>052.266.917-42</p></td></tr><tr><td><p>47</p></td><td><p>2011.01.69776</p></td><td><p>Flavio Costa dos Santos</p></td><td><p>011.554.267-11</p></td></tr><tr><td><p>48</p></td><td><p>2011.01.69780</p></td><td><p>Flavio Rosa Gonçalves</p></td><td><p> 892.798.757-87</p></td></tr><tr><td><p>49</p></td><td><p>2011.01.69781</p></td><td><p>Rodrigo Cardoso de Lima</p></td><td><p>055.591.237-06</p></td></tr><tr><td><p>50</p></td><td><p>2011.01.69811</p></td><td><p>Joao Luiz Ferreira dos Santos</p></td><td><p>908.287.397-49</p></td></tr><tr><td><p>51</p></td><td><p>2011.01.69818</p></td><td><p>Johnny Alberth Breves Fontes</p></td><td><p>001.561.517-07</p></td></tr></table>
+| Qtd. | Requerimento | Requerente | CPF |
+| --- | --- | --- | --- |
+| 1 | 2009.01.63892 | Henrique Silva Agrassar | 935.722.047-04 |
+| 2 | 2009.01.63895 | Sergio Luis Anunciação Silva | 898.038.257-04 |
+| 3 | 2009.01.63898 | Jorge Luis Pires Martins | 995.885.367-15 |
+| 4 | 2009.01.63903 | Ademir Soares Poubel | 962.650.277-00 |
+| 5 | 2009.01.63905 | Ricardo Luiz de Souza Ladeira | 005.880.557-51 |
+| 6 | 2009.01.63910 | Nelson Henrique Soares de Carvalho | 851.080.657-87 |
+| 7 | 2009.01.63916 | Egnaldo Gregorio dos Santos | 738.317.197-72 |
+| 8 | 2009.01.63927 | Renato Medeiros da Silva | 962.682.477-87 |
+| 9 | 2009.01.64869 | Luiz Carlos dos Santos Sa | 883.986.417-20 |
+| 10 | 2009.01.65752 | Sérgio Luciano de Jesus Cunha | 954.170.107-82 |
+| 11 | 2009.01.65759 | Jorge Luiz Silva de Freitas | 864.189.637-68 |
+| 12 | 2009.01.65767 | Ubirajara Pinheiro da Silva | 899.835.647-34 |
+| 13 | 2009.01.65774 | Edilson Mendes de Araujo | 002.266.877-24 |
+| 14 | 2009.01.65775 | Marcos Jose Machado de Souza | 903.371.237-72 |
+| 15 | 2009.01.65782 | Saint Clair Gonçalves Cabral | 899.659.227-72 |
+| 16 | 2009.01.65787 | Euclides da Silva | 730.780.267-87 |
+| 17 | 2010.01.66327 | Carlos Antonio Faustino do Nascimento | 003.321.907-90 |
+| 18 | 2010.01.66328 | Elcid Santos Brito | 902.258.567-00 |
+| 19 | 2010.01.66331 | Alexandre da Silva Barbosa | 002.618.777-98 |
+| 20 | 2010.01.66341 | Adauto Santos do Nascimento | 000.283.357-32 |
+| 21 | 2010.01.67847 | Luiz Carlos da Silva Barros | 156.707.322-00 |
+| 22 | 2011.01.68633 | Alexandre Brum Leite | 001.197.907-00 |
+| 23 | 2011.01.68656 | Valerio Cabral Muniz | 934.143.317-72 |
+| 24 | 2011.01.68660 | Alexandre Correa Machado | 000.995.297-77 |
+| 25 | 2011.01.68672 | Fabio Dias Bacellar | 001.670.337-51 |
+| 26 | 2011.01.69007 | Joao da Silveira Martins | 883.133.527-87 |
+| 27 | 2011.0169014 | Marcelo Accioly de Almeida | 000.083.657-50 |
+| 28 | 2011.01.69019 | Marcos Silva da Mota | 003.384.587-51 |
+| 29 | 2011.01.69035 | Aguinaldo Gregorio das Neves | 983.899.637-87 |
+| 30 | 2011.01.69041 | George Nazareth Simoes | 844.049.907-82 |
+| 31 | 2011.01.69051 | Roberto Cardoso de Andrade | 000.083.057-73 |
+| 32 | 2011.01.69057 | Luiz Alberto Viana de Oliveira | 910.552.107-68 |
+| 33 | 2011.01.69064 | Marcio Moraes Tavares | 837.155.507-59 |
+| 34 | 2011.01.69490 | Marcelo Faria Elias | 906.877.367-49 |
+| 35 | 2011.01.69526 | Nilton Santos David | 904.954.037-68 |
+| 36 | 2011.01.69532 | Alberto Barroso Sobrinho | 954.367.317-91 |
+| 37 | 2011.01.69539 | Kleber dos Santos Filho | 001.020.487-38 |
+| 38 | 2011.01.69543 | Jonas Batista Cardoso | 950.251.467-04 |
+| 39 | 2011.01.69569 | Maxwell Anderson Nunes Silva | 074.638.697-41 |
+| 40 | 2011.01.69575 | Kirlaney Leite de Novaes | 036.269.787-61 |
+| 41 | 2011.01.69591 | Higino de Oliveira Filho | 811.567.827-91 |
+| 42 | 2011.01.69678 | Julio Cesar Ribeiro | 002.117.147-55 |
+| 43 | 2011.01.69683 | Josue Francisco de Oliveira | 865.130.367-04 |
+| 44 | 2011.01.69684 | Melquizedeque Maria de Mello Filho | 950.251.707-53 |
+| 45 | 2011.01.69768 | Vagner Rodrigues Chrispim | 004.096.077-38 |
+| 46 | 2011.01.69772 | Alexandre Pinheiro Guedes | 052.266.917-42 |
+| 47 | 2011.01.69776 | Flavio Costa dos Santos | 011.554.267-11 |
+| 48 | 2011.01.69780 | Flavio Rosa Gonçalves | 892.798.757-87 |
+| 49 | 2011.01.69781 | Rodrigo Cardoso de Lima | 055.591.237-06 |
+| 50 | 2011.01.69811 | Joao Luiz Ferreira dos Santos | 908.287.397-49 |
+| 51 | 2011.01.69818 | Johnny Alberth Breves Fontes | 001.561.517-07 |
 
 O MINISTRO DE ESTADO DA JUSTIÇA E SEGURANÇA PÚBLICA, no uso de suas atribuições legais, com fulcro no artigo 8º do Ato das Disposições Constitucionais Transitórias da Constituição Federal de 1988, regulamentado pela Lei nº 10.559, de 13 de novembro de 2002, publicada no Diário Oficial de 14 de novembro de 2002, e considerando o resultado do julgamento proferido pela Comissão de Anistia, na 10ª Sessão de Turma, realizada no dia 08 de março de 2017, no Requerimento de Anistia nº 2013.01.72184, resolve:
 

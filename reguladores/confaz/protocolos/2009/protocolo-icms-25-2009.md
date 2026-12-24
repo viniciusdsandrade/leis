@@ -76,31 +76,46 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna pre
 
 I – quando a MVA-ST original corresponder ao percentual de 38,24% (trinta e oito inteiros e vinte e quatro centésimos por cento) da lista positiva:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>Alíquota Interna no ES</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>Alíquota Interestadual de 7%</p> </td> <td> <p>54,89%</p> </td> </tr></tbody></table>
+|  | Alíquota Interna no ES |
+| --- | --- |
+|  | 17% |
+| Alíquota Interestadual de 7% | 54,89% |
 
 Nova redação dada ao inciso II do § 2º da cláusula terceira pelo Prot. ICMS 65/09, efeitos a partir de 15.07.09.
 
 II – quando a MVA-ST original corresponder ao percentual de 41,34% (quarenta e um inteiros e trinta e quatro centésimos por cento):
 
-<table><tbody><tr><td> <p>  </p> </td> <td> <p>Alíquota Interna no ES</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>Alíquota Interestadual de 7%</p> </td> <td> <p>58,37%</p> </td> </tr></tbody></table>
+|  | Alíquota Interna no ES |
+| --- | --- |
+|  | 17% |
+| Alíquota Interestadual de 7% | 58,37% |
 
 Redação original, efeitos até 14.07.09.
 
 II – quando a MVA-ST original corresponder ao percentual de 41,38% (quarenta e um inteiros e trinta e oito centésimos por cento):
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>Alíquota Interna no ES</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>Alíquota Interestadual de 7%</p> </td> <td> <p>58,41%</p> </td> </tr></tbody></table>
+|  | Alíquota Interna no ES |
+| --- | --- |
+|  | 17% |
+| Alíquota Interestadual de 7% | 58,41% |
 
 Nova redação dada ao inciso III do § 2º da cláusula terceira pelo Prot. ICMS 65/09, efeitos a partir de 15.07.09.
 
 III – quando a MVA-ST original corresponder ao percentual de 33,05% (trinta e três inteiros e cinco centésimos por cento):
 
-<table><tbody><tr><td> <p>  </p> </td> <td> <p>Alíquota Interna no ES</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>Alíquota Interestadual de 7%</p> </td> <td> <p>49,08%</p> </td> </tr></tbody></table>
+|  | Alíquota Interna no ES |
+| --- | --- |
+|  | 17% |
+| Alíquota Interestadual de 7% | 49,08% |
 
 Redação original, até 14.07.09.
 
 III – quando a MVA-ST original corresponder ao percentual de 33 % (trinta e três por cento):
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>Alíquota Interna no ES</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>Alíquota Interestadual de 7%</p> </td> <td> <p>49,02%</p> </td> </tr></tbody></table>
+|  | Alíquota Interna no ES |
+| --- | --- |
+|  | 17% |
+| Alíquota Interestadual de 7% | 49,02% |
 
 IV – nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 
@@ -140,10 +155,46 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 65/09, efeitos a partir de 1
 
 **“ANEXO ÚNICO**
 
-<table><thead><tr><td> <p>    </p><p></p>   </td> <td> <p>    </p><p></p>   </td> <td colspan="3"> <p>  <strong> MVA (%) ORIGINAL </strong></p><p></p>    </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p>  CÓDIGO NCM </p><p></p>   </td> <td> <p>  DESCRIÇÃO </p><p></p>   </td> <td> <p>  LISTA NEGATIVA </p><p></p>   </td> <td> <p>  LISTA POSITIVA </p><p></p>   </td> <td> <p>  LISTA NEUTRA </p><p></p>   </td> <td> <p>   </p><p></p>  </td> </tr></thead><tbody><tr><td> <p> 30.02 </p><p></p>  </td> <td> <p> Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária </p><p></p>  </td> <td> <p> 33,05 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 30.03 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> <td> <p> 33,05 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 30.04 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> <td> <p> 33,05 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 30.05 </p><p></p>  </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p><p></p>  </td> <td colspan="3"> <p> 33,05 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 30.06.60 </p><p></p>  </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas </p><p></p>  </td> <td> <p> 33,05 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 30.06.70.00 </p><p></p>  </td> <td> <p> Preparações em gel, concebidas para uso em medicina humana, como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos, ou como agente de ligação entre o corpo e os instrumentos médicos </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 29.36 </p><p></p>  </td> <td> <p> Provitaminas e vitaminas </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 9018.31 </p><p></p>  </td> <td> <p> Seringas, mesmo com agulhas </p><p></p>  </td> <td colspan="3"> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 9018.32.1 </p><p></p>  </td> <td> <p> Agulhas para seringas </p><p></p>  </td> <td colspan="3"> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td rowspan="4"> <p> 3926.90 </p><p></p>  </td> <td rowspan="4"> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p><p></p>  </td> <td colspan="3" rowspan="4"> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p>   </p><p></p>  </td> </tr><tr><td> <p>   </p><p></p>  </td> </tr><tr><td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 4015.11.00 </p><p></p>  </td> <td rowspan="2"> <p> Luvas cirúrgicas e luvas de procedimento </p><p></p>  </td> <td colspan="3" rowspan="2"> <p> 41,34 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr><tr><td> <p> 4015.19.00 </p><p></p>  </td> <td> <p>   </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td colspan="3"><strong>MVA (%) ORIGINAL</strong></td><td></td></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>LISTA NEGATIVA</td><td>LISTA POSITIVA</td><td>LISTA NEUTRA</td><td></td></tr>
+<tr><td>30.02</td><td>Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária</td><td>33,05</td><td>38,24</td><td>41,34</td><td></td></tr>
+<tr><td>30.03</td><td>Medicamentos, exceto para uso veterinário</td><td>33,05</td><td>38,24</td><td>41,34</td><td></td></tr>
+<tr><td>30.04</td><td>Medicamentos, exceto para uso veterinário</td><td>33,05</td><td>38,24</td><td>41,34</td><td></td></tr>
+<tr><td>30.05</td><td>Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td colspan="3">33,05</td><td></td></tr>
+<tr><td>30.06.60</td><td>Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas</td><td>33,05</td><td>38,24</td><td>41,34</td><td></td></tr>
+<tr><td>30.06.70.00</td><td>Preparações em gel, concebidas para uso em medicina humana, como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos, ou como agente de ligação entre o corpo e os instrumentos médicos</td><td>-</td><td>-</td><td>41,34</td><td></td></tr>
+<tr><td>29.36</td><td>Provitaminas e vitaminas</td><td>-</td><td>-</td><td>41,34</td><td></td></tr>
+<tr><td>9018.31</td><td>Seringas, mesmo com agulhas</td><td colspan="3">41,34</td><td></td></tr>
+<tr><td>9018.32.1</td><td>Agulhas para seringas</td><td colspan="3">41,34</td><td></td></tr>
+<tr><td rowspan="4">3926.90</td><td rowspan="4">Contraceptivos (dispositivos intra-uterinos - DIU)</td><td colspan="3" rowspan="4">41,34</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>4015.11.00</td><td rowspan="2">Luvas cirúrgicas e luvas de procedimento</td><td colspan="3" rowspan="2">41,34</td><td></td></tr>
+<tr><td>4015.19.00</td><td></td></tr>
+</table>
 
 Redação original, efeitos até 14.07.09.
 
 ANEXO ÚNICO
 
-<table><thead><tr><td> <p>   </p><p></p>  </td> <td> <p>   </p><p></p>  </td> <td colspan="3"> <p>  MVA (%) ORIGINAL </p><p></p>   </td> <td></td> </tr><tr><td> <p>  CÓDIGO NCM </p><p></p>   </td> <td> <p>  DESCRIÇÃO </p><p></p>   </td> <td> <p>  LISTA NEGATIVA </p><p></p>   </td> <td> <p>  LISTA POSITIVA </p><p></p>   </td> <td> <p>  LISTA NEUTRA </p><p></p>   </td> <td></td> </tr></thead><tbody><tr><td> <p> 30.02 </p><p></p>  </td> <td> <p> Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 30.03 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 30.04 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 30.05 </p><p></p>  </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p><p></p>  </td> <td colspan="3"> <p> 33,00 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 30.06.60 </p><p></p>  </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 30.06.70.00 </p><p></p>  </td> <td> <p> Preparações em gel, concebidas para uso em medicina humana, como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos, ou como agente de ligação entre o corpo e os instrumentos médicos </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 29.36 </p><p></p>  </td> <td> <p> Provitaminas e vitaminas </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> - </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 9018.31 </p><p></p>  </td> <td> <p> Seringas, mesmo com agulhas </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 9018.32.1 </p><p></p>  </td> <td> <p> Agulhas para seringas </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td rowspan="4"> <p> 3926.90 </p><p></p>  </td> <td rowspan="4"> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p><p></p>  </td> <td colspan="3" rowspan="4"> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td></td> </tr><tr><td></td> </tr><tr><td></td> </tr><tr><td> <p> 4015.11.00 </p><p></p>  </td> <td rowspan="2"> <p> Luvas cirúrgicas e luvas de procedimento </p><p></p>  </td> <td colspan="3" rowspan="2"> <p> 41,38 </p><p></p>  </td> <td></td> </tr><tr><td> <p> 4015.19.00 </p><p></p>  </td> <td></td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td colspan="3">MVA (%) ORIGINAL</td><td></td></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>LISTA NEGATIVA</td><td>LISTA POSITIVA</td><td>LISTA NEUTRA</td><td></td></tr>
+<tr><td>30.02</td><td>Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>30.03</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>30.04</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>30.05</td><td>Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td colspan="3">33,00</td><td></td></tr>
+<tr><td>30.06.60</td><td>Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>30.06.70.00</td><td>Preparações em gel, concebidas para uso em medicina humana, como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos, ou como agente de ligação entre o corpo e os instrumentos médicos</td><td>-</td><td>-</td><td>41,38</td><td></td></tr>
+<tr><td>29.36</td><td>Provitaminas e vitaminas</td><td>-</td><td>-</td><td>41,38</td><td></td></tr>
+<tr><td>9018.31</td><td>Seringas, mesmo com agulhas</td><td colspan="3">41,38</td><td></td></tr>
+<tr><td>9018.32.1</td><td>Agulhas para seringas</td><td colspan="3">41,38</td><td></td></tr>
+<tr><td rowspan="4">3926.90</td><td rowspan="4">Contraceptivos (dispositivos intra-uterinos - DIU)</td><td colspan="3" rowspan="4">41,38</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>4015.11.00</td><td rowspan="2">Luvas cirúrgicas e luvas de procedimento</td><td colspan="3" rowspan="2">41,38</td><td></td></tr>
+<tr><td>4015.19.00</td><td></td></tr>
+</table>

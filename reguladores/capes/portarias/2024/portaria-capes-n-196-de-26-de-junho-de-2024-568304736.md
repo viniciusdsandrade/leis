@@ -27,7 +27,12 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 3º** Os prazos de tramitação serão disciplinados de acordo com o calendário a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão</p></td>      <td rowspan="1" colspan="1"><p>1/8 a 20/9/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise da área de avaliação</p></td>      <td rowspan="1" colspan="1"><p>24/9 a 22/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação do resultado</p></td>      <td rowspan="1" colspan="1"><p>até 3/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconsideração</p></td>      <td rowspan="1" colspan="1"><p>20 dias a contar da data de publicação do resultado</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data |
+| --- | --- |
+| Submissão | 1/8 a 20/9/2024 |
+| Análise da área de avaliação | 24/9 a 22/11/2024 |
+| Divulgação do resultado | até 3/12/2024 |
+| Reconsideração | 20 dias a contar da data de publicação do resultado |
 
 **Art. 4º** A solicitação de inclusão ou de exclusão de instituição associada e de mudança de forma de atuação de singular para em forma associativa, recebida pela DAV dentro do prazo previsto, será enviada ao coordenador de área de avaliação ao qual o PPG é vinculado.
 

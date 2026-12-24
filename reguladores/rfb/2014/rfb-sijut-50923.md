@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50923/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50923/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50923"
-sha256_texto: "7e935b197501ed66821bf8f33a7f0533cd0fc5a7d19c43efd11f1b9a4744bb4a"
+sha256_texto: "57a1be137eb68b31ac00920e43863947bf7b5f36155810458b1beb9eff07f31c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SHA nº 1, de 13 de março de 2014
@@ -25,7 +25,9 @@ O INSPETOR DA RECEITA FEDERAL DO BRASIL EM SANTA HELENA/PR, no uso da competênc
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>01 </p>    </td>    <td>    <p>JUAN AFONSO PIZAPIO </p>    </td>    <td>    <p>084.527.659-08 </p>    </td>   </tr>  </table>
+| Nº | NOME | CPF |
+| --- | --- | --- |
+| 01 | JUAN AFONSO PIZAPIO | 084.527.659-08 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

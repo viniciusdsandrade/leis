@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50978/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50978"
-sha256_texto: "589108bdf4d09edbd16bb30375e725feb63d32515904d12630829039b14cdad1"
+sha256_texto: "ca1edb2ad21b9388ed980bb91eb713a25bc51712eb0297527950a5fbdbeed8c6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 7, de 21 de março de 2014
@@ -43,4 +43,14 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>7.030.804/0001-05</p>    </td>   </tr>   <tr>    <td>    <p>48.005.656/0001-23</p>    </td>   </tr>   <tr>    <td>    <p>61.013.157/0001-46</p>    </td>   </tr>   <tr>    <td>    <p>68.866.862/0001-35</p>    </td>   </tr>   <tr>    <td>    <p>69.166.072/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>135.108.638-36 </p>    </td>   </tr>  </table>
+7.030.804/0001-05
+
+48.005.656/0001-23
+
+61.013.157/0001-46
+
+68.866.862/0001-35
+
+69.166.072/0001-00
+
+135.108.638-36

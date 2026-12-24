@@ -21,7 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º.** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 002, de 04/01/2022, publicado no D.O.U. em 05/01/2022, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICE</p></td>      <td rowspan="1" colspan="1"><p>Estatística</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar, Nível 1, 40 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>NÃO HOUVE CADIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Área</td><td>Classe/ Padrão/ Carga Horária</td><td>Lista*</td><td>Candidato</td><td>Classificação</td></tr>
+<tr><td>ICE</td><td>Estatística</td><td>Auxiliar, Nível 1, 40 h</td><td></td><td colspan="2">NÃO HOUVE CADIDATO APROVADO</td></tr>
+</table>
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

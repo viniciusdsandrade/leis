@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>NOME DO ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR (PARCELA ÚNICA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330227</p></td>      <td rowspan="1" colspan="1"><p>Japeri</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>2281554</p></td>      <td rowspan="1" colspan="1"><p>HMJ Hospital Municipal de Japeri</p></td>      <td rowspan="1" colspan="1"><p>198493</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | NOME DO ESTABELECIMENTO | Nº DA PROPOSTA SAIPS | Nº DE LEITOS | VALOR (PARCELA ÚNICA) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330227 | Japeri | Municipal | 2281554 | HMJ Hospital Municipal de Japeri | 198493 | 4 | R$ 16.000,00 |

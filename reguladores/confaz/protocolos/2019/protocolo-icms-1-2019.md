@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>Descrição das mercadorias</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>3214.90.00</p> </td> <td> <p>Outras argamassas</p> </td> </tr></tbody></table>
+| Item | NCM/SH | Descrição das mercadorias |
+| --- | --- | --- |
+| 1.1 | 3214.90.00 | Outras argamassas |
 
 “.
 

@@ -29,4 +29,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>CATANDUVA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DE CATANDUVA</p></td>      <td rowspan="1" colspan="1"><p>36000588490202400</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>      <td rowspan="1" colspan="1"><p>25200002</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.301.5119.1E89.0035</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | CATANDUVA | FUNDO MUNICIPAL DE SAÚDE DE CATANDUVA | 36000588490202400 | 400.000,00 | 25200002 | 400.000,00 | 10.301.5119.1E89.0035 |

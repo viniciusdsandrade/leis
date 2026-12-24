@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2696/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2696/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2696"
-sha256_texto: "587250877716aae16e52f324ed271d9a1ccff6fc26b00d203edb6bce8d7cd190"
+sha256_texto: "549508a5a56151ff3327df56c2a0a4b29a3bbcc81490d66f1990c19038be9dc1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 120, de 16 de agosto de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 17, 18 e 19 de agos
 
 DIA CR$ 17/08/93 48,95 18/08/93 49,56 19/08/93 50,17
 
-<table>        <tbody>          <tr>            <td>                                   DIA                      CR$                                17/08/93                   48,95                                18/08/93                   49,56                                19/08/93                   50,17            </td>          </tr>        </tbody>      </table>
+DIA CR$ 17/08/93 48,95 18/08/93 49,56 19/08/93 50,17
 
 OSIRIS DE AZEVEDO LOPES FILHO

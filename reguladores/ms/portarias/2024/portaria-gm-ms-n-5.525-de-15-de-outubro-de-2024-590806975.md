@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150808</p></td>      <td rowspan="1" colspan="1"><p>Tucumã</p></td>      <td rowspan="1" colspan="1"><p>5266556</p></td>      <td rowspan="1" colspan="1"><p>municipal</p></td>      <td rowspan="1" colspan="1"><p>Centro de Especialidades Odontológicas Arte da Beleza</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 348 de 28/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÃO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150808 | Tucumã | 5266556 | municipal | Centro de Especialidades Odontológicas Arte da Beleza | Portaria GM/MS nº 348 de 28/03/2023 | R$ 54.000,00 |

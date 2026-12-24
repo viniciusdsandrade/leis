@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>N° de leitos</p></td><td><p>Código de incentivo</p></td><td><p>Complemento de custeio RAU</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>São José do Rio Preto</p></td><td><p>Hospital de Base de São José do Rio Preto</p></td><td><p>2077396</p></td><td><p>Estadual</p></td><td><p>21</p></td><td><p>82.18</p></td><td><p>R$2.399.880,84</p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | N° de leitos | Código de incentivo | Complemento de custeio RAU |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354980 | São José do Rio Preto | Hospital de Base de São José do Rio Preto | 2077396 | Estadual | 21 | 82.18 | R$2.399.880,84 |

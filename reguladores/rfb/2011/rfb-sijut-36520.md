@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36520/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36520/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36520"
-sha256_texto: "cc5f2bc3588a605a2200fcc99f913b1dd46d6204209afbe9d3d9d019772f91e4"
+sha256_texto: "d9f118add1b71d37fb753d82e40134ab1073cb1ddac06d2ca6ae87262de4c139"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 34, de 3 de outubro de 2011
@@ -25,7 +25,9 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO DA SUBSECRETARIA DE FISCALIZAÇÃO DA SECR
 
 **Art. 1º** O enquadramento fiscal de marca de cigarro da empresa SOUZA CRUZ S.A., CNPJ No- 33.009.911/0001-39, é o constante da seguinte tabela:
 
-<table>   <tr>    <td>    <p>Classe Fiscal</p>    </td>    <td>    <p>Embalagem</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Versão</p>    </td>    <td>    <p>Vigência</p>    </td>   </tr>   <tr>    <td>    <p>III-M</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>Free</p>    </td>    <td>    <p>Clickon iSwitch</p>    </td>    <td>    <p>27/09/2011</p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-M | Maço | Free | Clickon iSwitch | 27/09/2011 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto Nº 7.212, de 2010.
 

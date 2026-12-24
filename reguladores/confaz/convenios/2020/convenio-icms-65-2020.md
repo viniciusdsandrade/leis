@@ -103,7 +103,28 @@ ANEXO ÚNICO
 
 (relação de CNAE´S não abrangidas)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CNAE</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>3514000</p> </td> <td> <p>Distribuição de energia elétrica</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>3511501</p> </td> <td> <p>Geração de energia elétrica</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>3513100</p> </td> <td> <p>Comércio atacadista de energia elétrica</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>3512300</p> </td> <td> <p>Transmissão de energia elétrica</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>4681801</p> </td> <td> <p>Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador retalhista (TRR)</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>4681805</p> </td> <td> <p>Comércio atacadista de lubrificantes</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>1922599</p> </td> <td> <p>Fabricação de outros produtos derivados do petróleo, exceto produtos do refino</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>1932200</p> </td> <td> <p>Fabricação de biocombustíveis, exceto álcool</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>4681804</p> </td> <td> <p>Comércio atacadista de combustíveis de origem mineral em bruto</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>4682600</p> </td> <td> <p>Comércio atacadista de gás liqüefeito de petróleo (GLP)</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>4681803</p> </td> <td> <p>Comércio atacadista de combustíveis de origem vegetal, exceto álcool carburante</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>1931400</p> </td> <td> <p>Fabricação de álcool</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>6110801</p> </td> <td> <p>Serviços de telefonia fixa comutada - STFC</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>6120501</p> </td> <td> <p>Telefonia móvel celular</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>6110803</p> </td> <td> <p>Serviços de comunicação multimídia - SCM</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>6190699</p> </td> <td> <p>Outras atividades de telecomunicações não especificadas anteriormente</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>6141800</p> </td> <td> <p>Operadoras de televisão por assinatura por cabo</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>6130200</p> </td> <td> <p>Telecomunicações por satélite</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>6190601</p> </td> <td> <p>Provedores de acesso às redes de comunicações</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>6143400</p> </td> <td> <p>Operadoras de televisão por assinatura por satélite</p> </td> </tr></tbody></table>
+| ITEM | CNAE | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 3514000 | Distribuição de energia elétrica |
+| 2 | 3511501 | Geração de energia elétrica |
+| 3 | 3513100 | Comércio atacadista de energia elétrica |
+| 4 | 3512300 | Transmissão de energia elétrica |
+| 5 | 4681801 | Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador retalhista (TRR) |
+| 6 | 4681805 | Comércio atacadista de lubrificantes |
+| 7 | 1922599 | Fabricação de outros produtos derivados do petróleo, exceto produtos do refino |
+| 8 | 1932200 | Fabricação de biocombustíveis, exceto álcool |
+| 9 | 4681804 | Comércio atacadista de combustíveis de origem mineral em bruto |
+| 10 | 4682600 | Comércio atacadista de gás liqüefeito de petróleo (GLP) |
+| 11 | 4681803 | Comércio atacadista de combustíveis de origem vegetal, exceto álcool carburante |
+| 12 | 1931400 | Fabricação de álcool |
+| 13 | 6110801 | Serviços de telefonia fixa comutada - STFC |
+| 14 | 6120501 | Telefonia móvel celular |
+| 15 | 6110803 | Serviços de comunicação multimídia - SCM |
+| 16 | 6190699 | Outras atividades de telecomunicações não especificadas anteriormente |
+| 17 | 6141800 | Operadoras de televisão por assinatura por cabo |
+| 18 | 6130200 | Telecomunicações por satélite |
+| 19 | 6190601 | Provedores de acesso às redes de comunicações |
+| 20 | 6143400 | Operadoras de televisão por assinatura por satélite |
 
 **RETIFICAÇÃO**
 

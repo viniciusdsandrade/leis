@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Para
 
 **Art. 1º** O item 5 fica acrescido ao campo referente ao Estado do Paraná do Anexo Único do Ato COTEPE/ICMS nº 2, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>02.691.745/0001-70</p></td>      <td rowspan="1" colspan="1"><p>901.67221-00</p></td>      <td rowspan="1" colspan="1"><p>TRADENER LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: PARANÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>PR</td><td>02.691.745/0001-70</td><td>901.67221-00</td><td>TRADENER LTDA.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

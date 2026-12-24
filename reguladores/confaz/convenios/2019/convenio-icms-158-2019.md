@@ -31,7 +31,15 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamento</p> </td> </tr><tr><td> <p>220</p> </td> <td> <p>Eritropoietina Humana Recombinante</p> </td> <td> <p>3001.20.90</p> </td> <td> <p>Eritropoetina Humana Recombinante - 1.000 U – por injetável – (por frasco/ampola)</p> </td> <td> <p>3001.20.90</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Eritropoetina Humana Recombinante  - 2.000 U – por injetável – (por frasco/ampola)</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Eritropoetina Humana Recombinante  - 3.000 U – por injetável – (por frasco/ampola)</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Eritropoetina Humana Recombinante  - 4.000 U – por injetável – (por frasco/ampola)</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Eritropoetina Humana Recombinante  - 10.000 U – por injetável – (por frasco/ampola)</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamento</td></tr>
+<tr><td>220</td><td>Eritropoietina Humana Recombinante</td><td>3001.20.90</td><td>Eritropoetina Humana Recombinante - 1.000 U – por injetável – (por frasco/ampola)</td><td>3001.20.90</td></tr>
+<tr><td></td><td></td><td></td><td>Eritropoetina Humana Recombinante - 2.000 U – por injetável – (por frasco/ampola)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Eritropoetina Humana Recombinante - 3.000 U – por injetável – (por frasco/ampola)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Eritropoetina Humana Recombinante - 4.000 U – por injetável – (por frasco/ampola)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Eritropoetina Humana Recombinante - 10.000 U – por injetável – (por frasco/ampola)</td><td></td></tr>
+</table>
 
 ”.
 

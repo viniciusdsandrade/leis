@@ -35,4 +35,6 @@ HELVÉCIO MIRANDA MAGALHÃES JUNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SÃO BORJA</p></td>      <td rowspan="1" colspan="1"><p>2248298</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL IVAN GOULART</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>164788</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | SÃO BORJA | 2248298 | HOSPITAL IVAN GOULART | MUNICIPAL | 5 | 164788 |

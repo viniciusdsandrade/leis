@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69442/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69442/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69442"
-sha256_texto: "7b4d3c879f0ecb730ff5d9fc7a1496f05ea0a1646b96ddf414b5ea62c663f2d1"
+sha256_texto: "61b257aa2c33f45480837e78f6ef4f54f3cbc50a2e842d9fec9f112eadc541da"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 356, de 17 de outubro de 2012
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos incisos II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 , a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarados no processo administrativo a seguir indicado.
 
-<table>  	<tr>  		<td>  			<p><strong>CNPJ  			</strong>  			</p>  		</td>  		<td>  			<p><strong>NOME  			EMPRESARIAL </strong>  			</p>  		</td>  		<td>  			<p><strong>PROCESSO  			</strong>  			</p>  		</td>  		<td>  			<p><strong>DT.  			EFEITO </strong>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.182.077/0001-14  			  			</p>  		</td>  		<td>  			<p>CORDUROY  			S/A   			</p>  		</td>  		<td>  			<p>19839-000.590/2009-92  			  			</p>  		</td>  		<td>  			<p>01/11/2012  			  			</p>  		</td>  	</tr>  </table>
+| **CNPJ** | **NOME EMPRESARIAL** | **PROCESSO** | **DT. EFEITO** |
+| --- | --- | --- | --- |
+| 61.182.077/0001-14 | CORDUROY S/A | 19839-000.590/2009-92 | 01/11/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

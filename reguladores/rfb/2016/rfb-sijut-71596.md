@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71596"
-sha256_texto: "52104e1ab31f1ac62a7a553de81cf2c15b92730a2e63be9606a2f40eb3c03820"
+sha256_texto: "4c4c39ca40e673fd92070f57503d650d025b62f58ee337c72feac5968bf25742"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 5, de 16 de fevereiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARÍLIA, no uso das atribuições qu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>295.394.168-17</p>  		</td>  		<td>  			<p>JULIO  			CESAR RUFIN GONÇALVES</p>  		</td>  		<td>  			<p>13830.722425/2015-37</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 295.394.168-17 | JULIO CESAR RUFIN GONÇALVES | 13830.722425/2015-37 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

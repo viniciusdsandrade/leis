@@ -51,12 +51,30 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ## ANEXO I
 
-<table><tbody><tr><td colspan="4"> <p><strong>Trigo em grão com origem em Estado não Signatário do Protocolo ICMS nº 46/00</strong></p> </td> </tr><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência do ICMS</p> </td> </tr><tr><td> <p>Trigo Panificável</p> </td> <td rowspan="2"> <p>Kg</p> </td> <td rowspan="2"> <p>1.000</p> </td> <td> <p>R$ 712,39</p> </td> </tr><tr><td> <p>Trigo Brando</p> </td> <td> <p>R$ 646,43</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4"><strong>Trigo em grão com origem em Estado não Signatário do Protocolo ICMS nº 46/00</strong></td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td>Trigo Panificável</td><td rowspan="2">Kg</td><td rowspan="2">1.000</td><td>R$ 712,39</td></tr>
+<tr><td>Trigo Brando</td><td>R$ 646,43</td></tr>
+</table>
 
 ## ANEXO II
 
-<table><tbody><tr><td colspan="4"> <p><strong>Farinha de trigo com origem no Exterior ou em Estado não Signatário do Protocolo ICMS nº 46/00</strong></p> </td> </tr><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso</p> </td> <td> <p>Valor de Referência do ICMS</p> </td> </tr><tr><td> <p>COMUM / PANIFICAÇÃO</p> </td> <td> <p>Kg</p> </td> <td> <p>1</p> </td> <td> <p>R$ 1,07</p> </td> </tr><tr><td> <p>ESPECIAL / PREMIUM</p> </td> <td> <p>Kg</p> </td> <td> <p>1</p> </td> <td> <p>R$ 1,24</p> </td> </tr><tr><td> <p>DOMÉSTICA</p> </td> <td> <p>Kg</p> </td> <td> <p>1</p> </td> <td> <p>R$ 1,47</p> </td> </tr><tr><td> <p>DOMÉSTICA C/ FERMENTO</p> </td> <td> <p>Kg</p> </td> <td> <p>1</p> </td> <td> <p>R$ 1,65</p> </td> </tr><tr><td> <p>PRÉ-MISTURA / MISTURA</p> </td> <td> <p>Kg</p> </td> <td> <p>1</p> </td> <td> <p>R$ 1,64</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4"><strong>Farinha de trigo com origem no Exterior ou em Estado não Signatário do Protocolo ICMS nº 46/00</strong></td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td>COMUM / PANIFICAÇÃO</td><td>Kg</td><td>1</td><td>R$ 1,07</td></tr>
+<tr><td>ESPECIAL / PREMIUM</td><td>Kg</td><td>1</td><td>R$ 1,24</td></tr>
+<tr><td>DOMÉSTICA</td><td>Kg</td><td>1</td><td>R$ 1,47</td></tr>
+<tr><td>DOMÉSTICA C/ FERMENTO</td><td>Kg</td><td>1</td><td>R$ 1,65</td></tr>
+<tr><td>PRÉ-MISTURA / MISTURA</td><td>Kg</td><td>1</td><td>R$ 1,64</td></tr>
+</table>
 
 ## ANEXO III
 
-<table><tbody><tr><td colspan="5"> <p><strong>Farinha de trigo com origem em Estado Signatário do Protocolo ICMS nº 46/00</strong></p> </td> </tr><tr><td rowspan="2"> <p>Tipo</p> </td> <td rowspan="2"> <p>Unidade</p> </td> <td rowspan="2"> <p>Peso/Embalagem</p> </td> <td rowspan="2"> <p>Valor de<br> Referência</p> </td> <td> <p>ICMS a ser repassado</p> </td> </tr><tr><td> <p>(70% do Valor de Referência)</p> </td> </tr><tr><td> <p>Todos</p> </td> <td> <p>Kg</p> </td> <td> <p>1</p> </td> <td> <p>R$ 1,07</p> </td> <td> <p>R$ 0,75</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Farinha de trigo com origem em Estado Signatário do Protocolo ICMS nº 46/00</strong></td></tr>
+<tr><td rowspan="2">Tipo</td><td rowspan="2">Unidade</td><td rowspan="2">Peso/Embalagem</td><td rowspan="2">Valor de<br>Referência</td><td>ICMS a ser repassado</td></tr>
+<tr><td>(70% do Valor de Referência)</td></tr>
+<tr><td>Todos</td><td>Kg</td><td>1</td><td>R$ 1,07</td><td>R$ 0,75</td></tr>
+</table>

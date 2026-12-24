@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48972/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48972/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48972"
-sha256_texto: "33f981004d2d53b368e5860afb2392f91f31789e6d0ee63152586e6d1851e5e1"
+sha256_texto: "448a8ea7ef94cdef3594adb6a5d352bbe6831383c4c9b62fa0400007ae099841"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 1, de 2 de janeiro de 2014
@@ -25,7 +25,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 1º** - Autorizado o fornecimento de 10.890 (dez mil oitocentos e noventa) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do    produto</p>    </td>   </tr>   <tr>    <td>    <p>7920</p>    </td>    <td>    <p>660</p>    </td>    <td>    <p>Jack Daniel´s</p>    </td>    <td>    <p>Uísque americano, em    caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>2970</p>    </td>    <td>    <p>495</p>    </td>    <td>    <p>Jack Daniel´s Single Barrel Redesign</p>    </td>    <td>    <p>Uísque americano, em    caixas de 06 garrafas de 750 ml 47 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 7920 | 660 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 2970 | 495 | Jack Daniel´s Single Barrel Redesign | Uísque americano, em caixas de 06 garrafas de 750 ml 47 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

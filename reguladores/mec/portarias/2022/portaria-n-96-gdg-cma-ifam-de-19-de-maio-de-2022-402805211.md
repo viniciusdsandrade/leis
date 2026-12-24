@@ -21,7 +21,15 @@ O DIRETOR-GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMA
 
 I. ALTERAR, a partir de 01 de junho de 2022, a estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas Campus Maués, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete da Diretoria Geral</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Compras e Licitações</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Assistência ao Educando</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DESCRIÇÃO</td><td colspan="2">CÓDIGO</td></tr>
+<tr><td></td><td>DE</td><td>PARA</td></tr>
+<tr><td>Gabinete da Diretoria Geral</td><td>FG-02</td><td>FG-01</td></tr>
+<tr><td>Coordenação de Compras e Licitações</td><td>FG-01</td><td>FG-02</td></tr>
+<tr><td>Coordenação de Gestão de Pessoas</td><td>FG-02</td><td>FG-01</td></tr>
+<tr><td>Coordenação de Assistência ao Educando</td><td>FG-01</td><td>FG-02</td></tr>
+</table>
 
 II. Determinar à Coordenação de Gestão de Pessoas, fazer os procedimentos de praxe e demais providências que se fizerem necessárias.
 

@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>Número do processo de RMS</p></td><td><p>ALLINY BRANA MENDONCA</p></td><td><p>4101340</p></td><td><p>PR</p></td><td><p>CAMPO MAGRO/PR</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| Número do processo de RMS | ALLINY BRANA MENDONCA | 4101340 | PR | CAMPO MAGRO/PR |

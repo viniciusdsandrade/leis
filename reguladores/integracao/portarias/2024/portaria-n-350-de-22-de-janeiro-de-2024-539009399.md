@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Nova Belém</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>17/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.027169/2024-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Soledade</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>08/10/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.025667/2023-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>22.308</p></td>      <td rowspan="1" colspan="1"><p>21/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.027168/2024-95</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Nova Belém | Chuvas Intensas - 1.3.2.1.4 | 02 | 17/01/2024 | 59051.027169/2024-30 |
+| PB | Soledade | Estiagem - 1.4.1.1.0 | 26 | 08/10/2023 | 59051.025667/2023-67 |
+| RS | Porto Alegre | Inundações - 1.2.1.0.0 | 22.308 | 21/11/2023 | 59051.027168/2024-95 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -25,6 +25,11 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 139 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>SERGIO LUIZ GOMES 95589945704</p> </td> <td> <p>13.328.827/0001-70</p> </td> <td> <p>Rua Amapá, 20 - Lourdes</p> <p>Governador Valadares - MG</p> <p>CEP: 35.032-040</p> </td> </tr><tr><td> <p>KOOGHA EQUIPAMENTOS DE INFORMATICA LTDA</p> </td> <td> <p>04.190.272/0001-52</p> </td> <td> <p>Av. Coronel Julio Ribeiro Gontijo, 329 - Esplanada</p> <p>Divinópolis - MG</p> <p>CEP: 35.501-000</p> </td> </tr><tr><td> <p>ECCO DO BRASIL INFORMÁTICA E ELETRONICOS LTDA</p> </td> <td> <p>05.827.094/0008-67</p> </td> <td> <p>Av. Pierre Simon de Laplace, 901 Módulo 6 Tecno Park</p> <p>Campinas - SP</p> <p>CEP: 13.069-320</p> </td> </tr><tr><td> <p>SWLMAQ DO BRASIL AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>21.700.760/0006-96</p> </td> <td> <p>Rua Coronel João de Barros, 407 - Centro</p> <p>Passos - MG</p> <p>CEP: 37.900-010</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SERGIO LUIZ GOMES 95589945704 | 13.328.827/0001-70 | Rua Amapá, 20 - Lourdes<br>Governador Valadares - MG<br>CEP: 35.032-040 |
+| KOOGHA EQUIPAMENTOS DE INFORMATICA LTDA | 04.190.272/0001-52 | Av. Coronel Julio Ribeiro Gontijo, 329 - Esplanada<br>Divinópolis - MG<br>CEP: 35.501-000 |
+| ECCO DO BRASIL INFORMÁTICA E ELETRONICOS LTDA | 05.827.094/0008-67 | Av. Pierre Simon de Laplace, 901 Módulo 6 Tecno Park<br>Campinas - SP<br>CEP: 13.069-320 |
+| SWLMAQ DO BRASIL AUTOMAÇÃO COMERCIAL LTDA | 21.700.760/0006-96 | Rua Coronel João de Barros, 407 - Centro<br>Passos - MG<br>CEP: 37.900-010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

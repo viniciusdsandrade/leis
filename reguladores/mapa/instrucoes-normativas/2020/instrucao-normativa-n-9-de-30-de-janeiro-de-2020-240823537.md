@@ -137,12 +137,29 @@ TEREZA CRISTINA CORRÊA DA COSTA DIAS
 
 Tabela 1 - Parâmetros físico-químicos para as águas de coco integral, padronizada e reconstituída
 
-<table><tr></tr><tr><td><p>Parâmetros</p></td><td><p>mínimo</p></td><td><p>máximo</p></td></tr><tr><td><p>Graduação alcoólica, em %, em v/v a 20ºC</p></td><td><p>-</p></td><td><p>0,5</p></td></tr><tr><td><p>pH</p></td><td><p>4,0</p></td><td><p>6,5</p></td></tr><tr><td><p>Sólidos solúveis em Brix</p></td><td><p>4,0</p></td><td><p>29</p></td></tr><tr><td><p>Potássio, em mg/100mL</p></td><td><p>140</p></td><td><p>230</p></td></tr><tr><td><p>Sódio, em mg/100 mL</p></td><td><p>2</p></td><td><p>30</p></td></tr></table>
+| Parâmetros | mínimo | máximo |
+| --- | --- | --- |
+| Graduação alcoólica, em %, em v/v a 20ºC | - | 0,5 |
+| pH | 4,0 | 6,5 |
+| Sólidos solúveis em Brix | 4,0 | 29 |
+| Potássio, em mg/100mL | 140 | 230 |
+| Sódio, em mg/100 mL | 2 | 30 |
 
 Tabela 2 - Parâmetros físico-químicos para água de coco concentrada
 
-<table><tr></tr><tr><td><p>Parâmetros</p></td><td><p>mínimo</p></td><td><p>máximo</p></td></tr><tr><td><p>Graduação alcoólica, em %, em v/v a 20ºC</p></td><td><p>-</p></td><td><p>0,5</p></td></tr><tr><td><p>Sólidos solúveis em °Brix</p></td><td><p>30</p></td><td><p>-</p></td></tr><tr><td><p>Potássio, em mg/100mL</p></td><td><p>210</p></td><td><p>-</p></td></tr><tr><td><p>Sódio, em mg/100 mL</p></td><td><p>3</p></td><td><p>-</p></td></tr></table>
+| Parâmetros | mínimo | máximo |
+| --- | --- | --- |
+| Graduação alcoólica, em %, em v/v a 20ºC | - | 0,5 |
+| Sólidos solúveis em °Brix | 30 | - |
+| Potássio, em mg/100mL | 210 | - |
+| Sódio, em mg/100 mL | 3 | - |
 
 Tabela 3 - Parâmetros físico-químicos para água de coco desidratada, quando diluída para reconstituição.
 
-<table><tr></tr><tr><td><p>Parâmetros</p></td><td><p>mínimo</p></td><td><p>máximo</p></td></tr><tr><td><p>Graduação alcoólica, em %, em v/v a 20ºC</p></td><td><p>-</p></td><td><p>0,5</p></td></tr><tr><td><p>pH</p></td><td><p>4,0</p></td><td><p>6,5</p></td></tr><tr><td><p>Sólidos solúveis em °Brix</p></td><td><p>4,0</p></td><td><p>29</p></td></tr><tr><td><p>Potássio, em mg/100ml</p></td><td><p>140</p></td><td><p>230</p></td></tr><tr><td><p>Sódio, em mg/100 ml</p></td><td><p>2</p></td><td><p>30</p></td></tr></table>
+| Parâmetros | mínimo | máximo |
+| --- | --- | --- |
+| Graduação alcoólica, em %, em v/v a 20ºC | - | 0,5 |
+| pH | 4,0 | 6,5 |
+| Sólidos solúveis em °Brix | 4,0 | 29 |
+| Potássio, em mg/100ml | 140 | 230 |
+| Sódio, em mg/100 ml | 2 | 30 |

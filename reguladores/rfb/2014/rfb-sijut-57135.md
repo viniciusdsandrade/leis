@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57135"
-sha256_texto: "9c77fbc089cc611197967e61bebfd41b0e757c4e447e8a8d3ee0adbd0d8b921c"
+sha256_texto: "0243db31936d861d82a686d3174b757bc4c4d0a845909cdac54c2261528836aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 52, de 10 de outubro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Nulidade dos estabelecimentos abaixo, em razão de vício verificado nos respectivos documentos de constituição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.087.067/0001-30</p>  		</td>  		<td>  			<p>MANOEL  			XAVIER DOS SANTOS</p>  		</td>  		<td>  			<p>10580.004534/2005-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.283.246/0001-71</p>  		</td>  		<td>  			<p>CONSTRUTORA  			FRONTAL LTDA - ME</p>  		</td>  		<td>  			<p>18050.002144/2009-17</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 02.087.067/0001-30 | MANOEL XAVIER DOS SANTOS | 10580.004534/2005-06 |
+| 10.283.246/0001-71 | CONSTRUTORA FRONTAL LTDA - ME | 18050.002144/2009-17 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

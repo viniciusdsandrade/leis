@@ -27,26 +27,39 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>KA Solution Tecnologia em Software Ltda</p> </td> <td> <p>71.966.436/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0512016, nome: Kalunga - Módulo Caixa ECF, versão: 3.00.00, código MD5:</p> <p>82DFF14FC29AA05EE02C1A9107DA213F *KA_LOJA_ECF</p> </td> </tr><tr><td> <p>Conecto Sistemas Ltda</p> </td> <td> <p>05.113.966/0001-59</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0522016, nome: Emporium, versão: 2.8.1A, código MD5:</p> <p>CEB2974AC92D35DCC68514EF0D181B37 *VENDITOR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| KA Solution Tecnologia em Software Ltda | 71.966.436/0001-88 | Laudo de Análise Funcional PAF-ECF número: POL0512016, nome: Kalunga - Módulo Caixa ECF, versão: 3.00.00, código MD5:<br>82DFF14FC29AA05EE02C1A9107DA213F \*KA\_LOJA\_ECF |
+| Conecto Sistemas Ltda | 05.113.966/0001-59 | Laudo de Análise Funcional PAF-ECF número: POL0522016, nome: Emporium, versão: 2.8.1A, código MD5:<br>CEB2974AC92D35DCC68514EF0D181B37 \*VENDITOR |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AS AUDITORIA SISTEMAS E REPRESENTAÇÕES LTDA. </p> </td> <td> <p>32.401.507/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0082016, nome: SISTEMA AUDITOR, versão: 2.11, código MD5:</p> <p>23A23ADC9064ED166E2E116A76547B88</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AS AUDITORIA SISTEMAS E REPRESENTAÇÕES LTDA. | 32.401.507/0001-43 | Laudo de Análise Funcional PAF-ECF número: FAE0082016, nome: SISTEMA AUDITOR, versão: 2.11, código MD5:<br>23A23ADC9064ED166E2E116A76547B88 |
 
 3\. Fundação Educacional da Serra dos Órgãos – FSO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alterdata Tecnologia em Informática Ltda.</p> </td> <td> <p>36.462.778/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FSO0032016, nome: PDV Alterdata Bimer, versão: 6.1353.64.2, código MD5:</p> <p>5D85274E89E8C8CB859499ADCEA6CC48</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alterdata Tecnologia em Informática Ltda. | 36.462.778/0001-60 | Laudo de Análise Funcional PAF-ECF número: FSO0032016, nome: PDV Alterdata Bimer, versão: 6.1353.64.2, código MD5:<br>5D85274E89E8C8CB859499ADCEA6CC48 |
 
 4\. UNIVERSIDADE CATÓLICA DOM BOSCO – UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TECHNOLOGY AND COOPERATION SISTEMAS LTDA - ME</p> </td> <td> <p>9.548.386/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UDB0022016, nome: CONQUISTA, versão: 4.2, código MD5:</p> <p>998713439E395EC13B4DD126AF5DABE8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECHNOLOGY AND COOPERATION SISTEMAS LTDA - ME | 9.548.386/0001-07 | Laudo de Análise Funcional PAF-ECF número: UDB0022016, nome: CONQUISTA, versão: 4.2, código MD5:<br>998713439E395EC13B4DD126AF5DABE8 |
 
 5\. Pontifícia Universidade católica do Rio Grande do Sul – PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TWCOM Desenvolvimento de Sistemas</p> </td> <td> <p>05.698.647/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0042016 R2, nome: PAFTW, versão: 2.03, código MD5:</p> <p>1fbfb9e36ba47e856923c8a38570a91f</p> <p>*paftw</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TWCOM Desenvolvimento de Sistemas | 05.698.647/0001-52 | Laudo de Análise Funcional PAF-ECF número: PRS0042016 R2, nome: PAFTW, versão: 2.03, código MD5:<br>1fbfb9e36ba47e856923c8a38570a91f<br>\*paftw |
 
 6\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bematech S/A</p> </td> <td> <p>82.373.077/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0042016, nome:</p> <p>SmartECF Telecom, versão:</p> <p>4004, código MD5:</p> <p>3780E3D85F5B93B81A9D8C55390034AC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bematech S/A | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF número: INA0042016, nome:<br>SmartECF Telecom, versão:<br>4004, código MD5:<br>3780E3D85F5B93B81A9D8C55390034AC |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

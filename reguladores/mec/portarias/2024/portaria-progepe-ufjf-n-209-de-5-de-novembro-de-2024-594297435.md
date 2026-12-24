@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 74: Departamento de Estruturas - Processo nº 23071.933000/2024-35 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>EDUARDA MARQUES FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO MARCOS DE PAULA VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | EDUARDA MARQUES FERREIRA | 6,96 |
+| 2º | JOÃO MARCOS DE PAULA VIEIRA | 6,46 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

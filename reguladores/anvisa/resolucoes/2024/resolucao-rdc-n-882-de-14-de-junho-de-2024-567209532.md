@@ -203,7 +203,8 @@ III - novos textos de bula e leiautes de rotulagem.
 
 **Art. 22.** Fica incluído o item 8 b no Anexo I da Resolução da Diretoria Colegiada - RDC nº 73, de 7 de abril de 2016, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>b. inclusão de nova apresentação - MIP</p></td>      <td rowspan="1" colspan="1"><p>Refere-se à inclusão de uma nova apresentação comercial de venda isenta de prescrição com as mesmas características de uma apresentação já registrada como venda sob prescrição, quando coexistirem as duas possibilidades no mesmo processo de registro de medicamento.</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Requer protocolo individual.</p><p>Deve aguardar manifestação favorável da Anvisa para implementação.</p></td>     </tr>    </tbody>   </table>
+| b. inclusão de nova apresentação - MIP | Refere-se à inclusão de uma nova apresentação comercial de venda isenta de prescrição com as mesmas características de uma apresentação já registrada como venda sob prescrição, quando coexistirem as duas possibilidades no mesmo processo de registro de medicamento. | 1 | Requer protocolo individual.<br>Deve aguardar manifestação favorável da Anvisa para implementação. |
+| --- | --- | --- | --- |
 
 **Art. 23.** O art. 101 da Resolução da Diretoria Colegiada - RDC nº 76, de 2 de maio de 2016, passa a vigorar com a seguinte redação:
 

@@ -31,7 +31,15 @@ BRUNO FUNCHAL
 
 REDUÇÃO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS PRIMÁRIAS DISCRICIONÁRIAS DO EXERCÍCIO DE 2021 E DE RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>23.000</p></td>      <td rowspan="1" colspan="1"><p>29.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres - ANTT*</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>30.626</p></td>      <td rowspan="1" colspan="1"><p>36.626</p></td>      <td rowspan="1" colspan="1"><p>42.626</p></td>      <td rowspan="1" colspan="1"><p>47.626</p></td>      <td rowspan="1" colspan="1"><p>47.626</p></td>      <td rowspan="1" colspan="1"><p>47.626</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>23.000</td><td>29.000</td><td>35.000</td><td>40.000</td><td>40.000</td><td>40.000</td><td></td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>892</td><td>892</td><td>892</td><td>892</td><td>892</td><td>892</td><td></td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres - ANTT*</td><td>6.734</td><td>6.734</td><td>6.734</td><td>6.734</td><td>6.734</td><td>6.734</td><td></td></tr>
+<tr><td>Total</td><td>30.626</td><td>36.626</td><td>42.626</td><td>47.626</td><td>47.626</td><td>47.626</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -43,7 +51,14 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA 
 
 ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS PRIMÁRIAS DISCRICIONÁRIAS DO EXERCÍCIO DE 2021 E DE RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>140.000</p></td>      <td rowspan="1" colspan="1"><p>130.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.843.559</p></td>      <td rowspan="1" colspan="1"><p>1.833.559</p></td>      <td rowspan="1" colspan="1"><p>1.823.559</p></td>      <td rowspan="1" colspan="1"><p>1.793.559</p></td>      <td rowspan="1" colspan="1"><p>1.753.559</p></td>      <td rowspan="1" colspan="1"><p>1.703.559</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>140.000</td><td>130.000</td><td>120.000</td><td>90.000</td><td>50.000</td><td>-</td><td></td></tr>
+<tr><td>53000 Ministério do Desenvolvimento Regional</td><td>1.703.559</td><td>1.703.559</td><td>1.703.559</td><td>1.703.559</td><td>1.703.559</td><td>1.703.559</td><td></td></tr>
+<tr><td>Total</td><td>1.843.559</td><td>1.833.559</td><td>1.823.559</td><td>1.793.559</td><td>1.753.559</td><td>1.703.559</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -53,7 +68,12 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres - ANTT*</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres - ANTT*</td><td>322</td><td>322</td><td>322</td><td>322</td><td>322</td><td>322</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -67,7 +87,14 @@ REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO R
 
 ACRÉSCIMO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>27.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>41.000</p></td>      <td rowspan="1" colspan="1"><p>32.800</p></td>      <td rowspan="1" colspan="1"><p>24.600</p></td>      <td rowspan="1" colspan="1"><p>16.400</p></td>      <td rowspan="1" colspan="1"><p>8.200</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>62.000</p></td>      <td rowspan="1" colspan="1"><p>59.800</p></td>      <td rowspan="1" colspan="1"><p>57.600</p></td>      <td rowspan="1" colspan="1"><p>54.400</p></td>      <td rowspan="1" colspan="1"><p>46.200</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>21.000</td><td>27.000</td><td>33.000</td><td>38.000</td><td>38.000</td><td>38.000</td><td></td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>41.000</td><td>32.800</td><td>24.600</td><td>16.400</td><td>8.200</td><td>-</td><td></td></tr>
+<tr><td>Total</td><td>62.000</td><td>59.800</td><td>57.600</td><td>54.400</td><td>46.200</td><td>38.000</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -77,13 +104,25 @@ ACRÉSCIMO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 ACRÉSCIMO NO ANEXO IX DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR - EMENDAS DE COMISSAO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "8") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p>892</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3.892</p></td>      <td rowspan="1" colspan="1"><p>3.892</p></td>      <td rowspan="1" colspan="1"><p>3.892</p></td>      <td rowspan="1" colspan="1"><p>3.892</p></td>      <td rowspan="1" colspan="1"><p>3.892</p></td>      <td rowspan="1" colspan="1"><p>3.892</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>892</td><td>892</td><td>892</td><td>892</td><td>892</td><td>892</td><td></td></tr>
+<tr><td>53000 Ministério do Desenvolvimento Regional</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td><td></td></tr>
+<tr><td>Total</td><td>3.892</td><td>3.892</td><td>3.892</td><td>3.892</td><td>3.892</td><td>3.892</td><td></td></tr>
+</table>
 
 ## ANEXO VI
 
 REDUÇÃO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>1.739.559</p></td>      <td rowspan="1" colspan="1"><p>1.739.559</p></td>      <td rowspan="1" colspan="1"><p>1.739.559</p></td>      <td rowspan="1" colspan="1"><p>1.739.559</p></td>      <td rowspan="1" colspan="1"><p>1.739.559</p></td>      <td rowspan="1" colspan="1"><p>1.739.559</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>53000 Ministério do Desenvolvimento Regional</td><td>1.739.559</td><td>1.739.559</td><td>1.739.559</td><td>1.739.559</td><td>1.739.559</td><td>1.739.559</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -91,7 +130,12 @@ REDUÇÃO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO R
 
 ACRÉSCIMO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres - ANTT*</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p>6.734</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres - ANTT*</td><td>6.734</td><td>6.734</td><td>6.734</td><td>6.734</td><td>6.734</td><td>6.734</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -101,7 +145,14 @@ ACRÉSCIMO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 ACRÉSCIMO NO ANEXO XII DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres - ANTT*</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>33.322</p></td>      <td rowspan="1" colspan="1"><p>33.322</p></td>      <td rowspan="1" colspan="1"><p>33.322</p></td>      <td rowspan="1" colspan="1"><p>33.322</p></td>      <td rowspan="1" colspan="1"><p>33.322</p></td>      <td rowspan="1" colspan="1"><p>33.322</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres - ANTT*</td><td>322</td><td>322</td><td>322</td><td>322</td><td>322</td><td>322</td><td></td></tr>
+<tr><td>53000 Ministério do Desenvolvimento Regional</td><td>33.000</td><td>33.000</td><td>33.000</td><td>33.000</td><td>33.000</td><td>33.000</td><td></td></tr>
+<tr><td>Total</td><td>33.322</td><td>33.322</td><td>33.322</td><td>33.322</td><td>33.322</td><td>33.322</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -111,7 +162,14 @@ ACRÉSCIMO NO ANEXO XII DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO
 
 ACRÉSCIMO NO ANEXO XIII DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XVII, DAS FONTES ESPECIFICADAS (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>      <td rowspan="1" colspan="1"><p>250.000</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"><p>150.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>302.000</p></td>      <td rowspan="1" colspan="1"><p>252.000</p></td>      <td rowspan="1" colspan="1"><p>202.000</p></td>      <td rowspan="1" colspan="1"><p>152.000</p></td>      <td rowspan="1" colspan="1"><p>102.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td></td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>300.000</td><td>250.000</td><td>200.000</td><td>150.000</td><td>100.000</td><td>-</td><td></td></tr>
+<tr><td>Total</td><td>302.000</td><td>252.000</td><td>202.000</td><td>152.000</td><td>102.000</td><td>2.000</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -119,6 +177,11 @@ ACRÉSCIMO NO ANEXO XIII DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PA
 
 ACRÉSCIMO NO ANEXO XIV DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XVII, DAS FONTES ESPECIFICADAS (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>16.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>20.000</td><td>16.000</td><td>12.000</td><td>8.000</td><td>6.000</td><td>-</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

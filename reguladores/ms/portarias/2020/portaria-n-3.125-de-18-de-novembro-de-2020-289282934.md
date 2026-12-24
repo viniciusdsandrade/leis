@@ -35,7 +35,9 @@ Considerando a correspondente avaliação pelo Departamento de Atenção Hospita
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 383.619,63 (trezentos e oitenta e três mil, seiscentos e dezenove reais e sessenta e três centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Rio Grande do Sul, relativos aos 50% do Ministério da Saúde, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432170</p></td>      <td rowspan="1" colspan="1"><p>TRÊS COROAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DR OSWALDO DIESEL</p></td>      <td rowspan="1" colspan="1"><p>2257467</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 31.968,30</p></td>      <td rowspan="1" colspan="1"><p>R$ 383.619,63</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 432170 | TRÊS COROAS | HOSPITAL DR OSWALDO DIESEL | 2257467 | ESTADUAL | R$ 31.968,30 | R$ 383.619,63 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 1º, ao Fundo Estadual de Saúde do Rio Grande do Sul, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

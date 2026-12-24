@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir informado, como Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero (SRC), Código de Habilitação 17.19.
 
-<table><tr></tr><tr><td><p>ESTADO</p></td><td><p>MUNICIPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PORTE POPULACIONAL</p></td></tr><tr><td><p>AM</p></td><td><p>Tabatinga</p></td><td><p>Maternidade Enfermeira Celina Villacrez Ruiz</p></td><td><p>7459831</p></td><td><p>até 499.999 habitantes</p></td></tr></table>
+| ESTADO | MUNICIPIO | ESTABELECIMENTO | CNES | PORTE POPULACIONAL |
+| --- | --- | --- | --- | --- |
+| AM | Tabatinga | Maternidade Enfermeira Celina Villacrez Ruiz | 7459831 | até 499.999 habitantes |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.277,72 (cinco mil, duzentos e setenta e sete reais e setenta e dois centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Amazonas.
 

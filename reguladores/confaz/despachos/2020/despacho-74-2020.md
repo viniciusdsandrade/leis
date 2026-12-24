@@ -27,14 +27,21 @@ I - Não constatado “não conformidade”:
 
 a) Faculdade de Ciências Sociais Aplicadas - FACISA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Mabiti Soluções em Tecnologia da Informação Ltda - ME</p> <p>Rua João Marchiori, 770, Sala 01, Velha Central</p> <p>Blumenau/SC</p> <p>CEP: 89.046-130</p> </td> <td> <p>07.659.574/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0112020</p> <p>Nome: 3PDV</p> <p>Versão: 6.1</p> <p>Código MD5: 603A01A14B0C48488ACB1F8244A9693B*</p> <p>TRIPDV</p> <p>Data do término da análise: 27/07/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Mabiti Soluções em Tecnologia da Informação Ltda - ME<br>Rua João Marchiori, 770, Sala 01, Velha Central<br>Blumenau/SC<br>CEP: 89.046-130 | 07.659.574/0001-15 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0112020<br>Nome: 3PDV<br>Versão: 6.1<br>Código MD5: 603A01A14B0C48488ACB1F8244A9693B\*<br>TRIPDV<br>Data do término da análise: 27/07/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>José Lucio Mees &amp; Cia Ltda</p> <p>Rodovia SC 302 KM 285, 1901, Centro</p> <p>Aurora/SC</p> <p>CEP: 89.186-000</p> </td> <td> <p>03.377.096/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3622020</p> <p>Nome: TITAN PAF-ECF</p> <p>Versão: 3.40.00</p> <p>Código MD5: F25A0C7DB74F59E160830AF7CC9AE073</p> <p>Data do término da análise: 05/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| José Lucio Mees &amp; Cia Ltda<br>Rodovia SC 302 KM 285, 1901, Centro<br>Aurora/SC<br>CEP: 89.186-000 | 03.377.096/0001-08 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3622020<br>Nome: TITAN PAF-ECF<br>Versão: 3.40.00<br>Código MD5: F25A0C7DB74F59E160830AF7CC9AE073<br>Data do término da análise: 05/10/2020 |
 
 c) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>OSD Informática Ltda</p> <p>Conselheiro Mafra, 77, Centro</p> <p>Tubarão/SC</p> <p>CEP: 88.701-410</p> </td> <td> <p>72.126.881/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0342020</p> <p>Nome: PANTERAFOOD</p> <p>Versão: 19.0</p> <p>Código MD5: A52A6742708AE6A2FEA0F54B6FB6A50E</p> <p>PAFECF</p> <p>Data do término da análise: 06/10/2020</p> </td> </tr><tr><td> <p>JMV Comércio Varejista de Equipamentos de Informática EIRELI - ME</p> <p>Rua Norberto Antonio Gomes, 338, Urussanguinha</p> <p>Araranguá/SC</p> <p>CEP: 88.905-416</p> </td> <td> <p>09.069.381/0001-30</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0352020</p> <p>Nome: SGAP</p> <p>Versão: 5.0</p> <p>Código MD5: 0765BEC5FB4DA767EB1CEBD96B9C8DEA PDVSGAP</p> <p>Data do término da análise: 08/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| OSD Informática Ltda<br>Conselheiro Mafra, 77, Centro<br>Tubarão/SC<br>CEP: 88.701-410 | 72.126.881/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0342020<br>Nome: PANTERAFOOD<br>Versão: 19.0<br>Código MD5: A52A6742708AE6A2FEA0F54B6FB6A50E<br>PAFECF<br>Data do término da análise: 06/10/2020 |
+| JMV Comércio Varejista de Equipamentos de Informática EIRELI - ME<br>Rua Norberto Antonio Gomes, 338, Urussanguinha<br>Araranguá/SC<br>CEP: 88.905-416 | 09.069.381/0001-30 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0352020<br>Nome: SGAP<br>Versão: 5.0<br>Código MD5: 0765BEC5FB4DA767EB1CEBD96B9C8DEA PDVSGAP<br>Data do término da análise: 08/10/2020 |
 
 RENATA LARISSA SILVESTRE

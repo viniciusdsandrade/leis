@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71200/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71200/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71200"
-sha256_texto: "3ef86db57e2a2c69dd3abe99b3a363fc7caffd2d0c48387373fa59de9e591b3b"
+sha256_texto: "6cd3c35be22bd97edd404646c88d4d07d5785f9fea02f45917f8a272fa13d399"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 2, de 26 de janeiro de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>e-Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>010.050.519-84</p>  		</td>  		<td>  			<p>Michelle  			Vidal Rodrigues</p>  		</td>  		<td>  			<p>12719.720023/2016-01</p>  		</td>  	</tr>  </table>
+| CPF | Nome | e-Processo |
+| --- | --- | --- |
+| 010.050.519-84 | Michelle Vidal Rodrigues | 12719.720023/2016-01 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -25,10 +25,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             EKT  Lojas de Departamentos Ltda       </p><p></p>               </td>    <td>     <p>             09.294.944/0001-93       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1872011, nome: ADN, versão: 1.0.0,  código MD-5: E40488C32B5333F62242A05B0E8DFA53 *modpago       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EKT Lojas de Departamentos Ltda | 09.294.944/0001-93 | Laudo de Análise Funcional de PAF-ECF número POL1872011, nome: ADN, versão: 1.0.0, código MD-5: E40488C32B5333F62242A05B0E8DFA53 \*modpago |
 
 2.Escola Fundação Instituto Nacional de Telecomunicação -INA
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Unisys  Brasil Ltda       </p><p></p>               </td>    <td>     <p>             33.426.420/0009-40       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0282011, nome: Calypso, versão:  CV.04T.c00, código MD-5: 9f4366ea75c65895d54795edbcd6d1ae       </p><p></p>               </td>   </tr><tr><td>     <p>             New  Update Sistemas de Informática Ltda       </p><p></p>               </td>    <td>     <p>             09.203.932/0001-06       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0322011, nome: NewPOS, versão:  3.6.2, código MD-5: 691adf3a9f92a06a15e511738b5dbdd2       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0282011, nome: Calypso, versão: CV.04T.c00, código MD-5: 9f4366ea75c65895d54795edbcd6d1ae |
+| New Update Sistemas de Informática Ltda | 09.203.932/0001-06 | Laudo de Análise Funcional de PAF-ECF número INA0322011, nome: NewPOS, versão: 3.6.2, código MD-5: 691adf3a9f92a06a15e511738b5dbdd2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

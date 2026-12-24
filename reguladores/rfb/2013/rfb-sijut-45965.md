@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45965/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45965/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45965"
-sha256_texto: "60a4cc486415d3b00d455ebd7def4ca2de581280e1a24399f00720503f928952"
+sha256_texto: "327663e214598941820db0290f0c13c071f41fa9f0dbc69b19dde32b45a9eebd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 198, de 12 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 60 (sessenta) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>60</p>    </td>    <td>    <p>20</p>    </td>    <td>    <p>White    Horse fine old Scotch whisky</p>    </td>    <td>    <p>Uísque escocês acondicionado  em caixas com 3 garrafas de 4500 ml 40 GL    idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 60 | 20 | White Horse fine old Scotch whisky | Uísque escocês acondicionado em caixas com 3 garrafas de 4500 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

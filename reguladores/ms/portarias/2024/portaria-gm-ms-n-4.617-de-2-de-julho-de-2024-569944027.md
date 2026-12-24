@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante Anexo da Portaria GM/MS nº 3.668, de 29 de abril de 2024, publicada no Diário Oficial da União nº 83, de 30 de abril de 2024, Seção 1, página 218.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>CONDE</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE CONDE</p></td>      <td rowspan="1" colspan="1"><p>36000602198202400</p></td>      <td rowspan="1" colspan="1"><p>228.869,00</p></td>      <td rowspan="1" colspan="1"><p>71160001</p></td>      <td rowspan="1" colspan="1"><p>228.869,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900025</p></td>      <td rowspan="1" colspan="1"><p>6426069</p></td>      <td rowspan="1" colspan="1"><p>228.869,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CONDE | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE CONDE | 36000602198202400 | 228.869,00 | 71160001 | 228.869,00 | 1030251182E900025 | 6426069 | 228.869,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

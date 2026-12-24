@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PRIMEIRA LINHA SISTEMAS DE SOFTWARE LTDA</p> </td> <td> <p>07.156.959/0001-60</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2682013, nome: MEGA PAF-EC F, versão: 2.1, código: MD-5: 3CEC3517D3B529D6457BA78E9934E926 *Pafecf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRIMEIRA LINHA SISTEMAS DE SOFTWARE LTDA | 07.156.959/0001-60 | Laudo de Análise Funcional de PAF-ECF número: POL2682013, nome: MEGA PAF-EC F, versão: 2.1, código: MD-5: 3CEC3517D3B529D6457BA78E9934E926 \*Pafecf |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LOJAS RENNER S.A</p> </td> <td> <p>92.754.738/0013-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0222013, nome: PDV_CLIENT, versão: 3.9.9O, código: MD-5: 8055b131f639bbe7a950733a649ca1ff</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LOJAS RENNER S.A | 92.754.738/0013-04 | Laudo de Análise Funcional de PAF-ECF número: PRS0222013, nome: PDV\_CLIENT, versão: 3.9.9O, código: MD-5: 8055b131f639bbe7a950733a649ca1ff |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

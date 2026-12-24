@@ -29,4 +29,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Alteração</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>211</p><p></p></td>      <td rowspan="1" colspan="1"><p>Elementum Laboratório De Controle De Qualidade</p><p></p></td>      <td rowspan="1" colspan="1"><p>2330912218</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Salvador, 28 - Centro</p><p></p></td>      <td rowspan="1" colspan="1"><p>Ouro Verde do Oeste/PR</p><p></p></td>      <td rowspan="1" colspan="1"><p>09.944.196/0001-47</p><p></p></td>      <td rowspan="1" colspan="1"><p>Inclusão da seguinte categoria de produto: Saneantes</p><p></p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Alteração |
+| --- | --- | --- | --- | --- | --- | --- |
+| 211 | Elementum Laboratório De Controle De Qualidade | 2330912218 | Rua Salvador, 28 - Centro | Ouro Verde do Oeste/PR | 09.944.196/0001-47 | Inclusão da seguinte categoria de produto: Saneantes |

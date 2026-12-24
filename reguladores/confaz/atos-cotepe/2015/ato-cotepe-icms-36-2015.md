@@ -27,13 +27,34 @@ Divulga os prazos de transmissão eletrônica de informações a que se refere o
 
 Nova redação dada ao Calendário 2016, com modificação no mês de transmissão FEVEREIRO, pelo Ato COTEPE/ICMS 01/16, efeitos a partir de 01.02.16
 
-<table><tbody><tr><td colspan="7"> <p>CALENDÁRIO 2016</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>JAN</p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>5</p> </td> <td> <p>2 e 3</p> </td> <td> <p>2 e 3</p> </td> <td> <p>4 e 5</p> </td> <td> <p>4 e 5</p> </td> <td> <p>2 e 3</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>6</p> </td> <td> <p>4</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7">CALENDÁRIO 2016</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>5</td><td>2 e 3</td><td>2 e 3</td><td>4 e 5</td><td>4 e 5</td><td>2 e 3</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>6</td><td>4</td><td>4</td><td>6</td><td>6</td><td>6</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
 Redação original dada ao Calendário 2016, efeitos de 01.02.15 a 31.01.16.
 
-<table><tbody><tr><td colspan="7"> <p>CALENDÁRIO 2016</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>JAN</p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>5</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2 e 3</p> </td> <td> <p>4 e 5</p> </td> <td> <p>4 e 5</p> </td> <td> <p>2 e 3</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7">CALENDÁRIO 2016</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>5</td><td>3 e 4</td><td>2 e 3</td><td>4 e 5</td><td>4 e 5</td><td>2 e 3</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>6</td><td>5</td><td>4</td><td>6</td><td>6</td><td>6</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="7"> <p>CALENDÁRIO 2016</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>JUL</p> </td> <td> <p>AGO</p> </td> <td> <p>SET</p> </td> <td> <p>OUT</p> </td> <td> <p>NOV</p> </td> <td> <p>DEZ</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>4 e 5</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2 e 5</p> </td> <td> <p>4 e 5</p> </td> <td> <p>3</p> </td> <td> <p>2 e 5</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7">CALENDÁRIO 2016</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>4 e 5</td><td>3 e 4</td><td>2 e 5</td><td>4 e 5</td><td>3</td><td>2 e 5</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>6</td><td>5</td><td>6</td><td>6</td><td>4</td><td>6</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
 ”.
 

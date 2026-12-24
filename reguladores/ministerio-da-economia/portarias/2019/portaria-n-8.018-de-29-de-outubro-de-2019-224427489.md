@@ -31,7 +31,14 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.350.714</p></td><td><p>6.350.714</p></td></tr><tr><td><p>32266</p></td><td><p>Agência Nacional de Energia Elétrica - ANEEL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.100.000</p></td><td><p>1.100.000</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>133.077.469</p></td><td><p>133.077.469</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>140.528.183</p></td><td><p>140.528.183</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 0 | 0 | 6.350.714 | 6.350.714 |
+| 32266 | Agência Nacional de Energia Elétrica - ANEEL | 0 | 0 | 0 | 1.100.000 | 1.100.000 |
+| 81000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 0 | 0 | 133.077.469 | 133.077.469 |
+| TOTAL |  | 0 | 0 | 0 | 140.528.183 | 140.528.183 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +46,10 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>139.428.183</p></td><td><p>139.428.183</p></td></tr><tr><td><p>32000</p></td><td><p>Ministério de Minas e Energia</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.100.000</p></td><td><p>1.100.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>140.528.183</p></td><td><p>140.528.183</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 0 | 0 | 139.428.183 | 139.428.183 |
+| 32000 | Ministério de Minas e Energia | 0 | 0 | 0 | 1.100.000 | 1.100.000 |
+| TOTAL |  | 0 | 0 | 0 | 140.528.183 | 140.528.183 |

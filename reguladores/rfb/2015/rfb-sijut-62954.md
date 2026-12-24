@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62954/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62954/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62954"
-sha256_texto: "59f2884214f10895e19e2990878635106058b849844ba6dbde2edd4d4cddd42f"
+sha256_texto: "058b8f7a68882a03e5eba34f2e42270f57f6b32a7aa86bbb1127ab443de7554e"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF05 nº 132, de 2 de abril de 2015
@@ -39,4 +39,6 @@ ANEXO ÚNICO
 
 Relação de PER/DCOMP a serem transferidos, temporariamente, da DRF/Itabuna/BA para a DRF/Salvador/BA:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Não  			Diferenciados:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>337945647704120915118187</p>  		</td>  	</tr>  </table>
+Não Diferenciados:
+
+337945647704120915118187

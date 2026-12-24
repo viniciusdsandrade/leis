@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>TRANS ACREANA LTDA.</p></td><td><p>11.137.434/0001-54</p></td><td><p>281</p></td><td><p>50500.313431/2019-99</p></td></tr><tr><td><p>VIAÇÃO PIRACICABANA S.A.</p></td><td><p>54.360.623/0001-02</p></td><td><p>282</p></td><td><p>50500.301181/2019-44</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| TRANS ACREANA LTDA. | 11.137.434/0001-54 | 281 | 50500.313431/2019-99 |
+| VIAÇÃO PIRACICABANA S.A. | 54.360.623/0001-02 | 282 | 50500.301181/2019-44 |

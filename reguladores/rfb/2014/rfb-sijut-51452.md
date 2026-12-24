@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51452/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51452/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51452"
-sha256_texto: "849ca0838de399d4395235414a9123c5f83df2c934379347ac203cee9073c93f"
+sha256_texto: "7e132b6ee694fa490531d6f833272434d59a32c004d65b941a307297fefb1f3a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 16, de 7 de abril de 2014
@@ -27,7 +27,32 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>07.493.825/0001-34</p>    </td>    <td>    <p>J5</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>P</p>    </td>   </tr>   <tr>    <td>    <p>09.815.653/0001-01</p>    </td>    <td>    <p>ÁGUA DA MATA OURO (CARVALHO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>09.815.653/0001-01</p>    </td>    <td>    <p>ÁGUA DA MATA PRATA </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>13.893.515/0001-00</p>    </td>    <td>    <p>PERFEIÇÃO CARVALHO </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>13.893.515/0001-00</p>    </td>    <td>    <p>PERFEIÇÃO</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA CLASSICA </p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA CLASSICA </p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA CLASSICA </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA OURO (CARVALHO)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA OURO (CARVALHO) </p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA OURO (CARVALHO) </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA OURO (AMBURANA</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA OURO (AMBURANA) </p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>COSTA RICA OURO (AMBURANA) </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ CLASSICA </p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ CLASSICA </p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ CLASSICA </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ OURO (AMBURANA) </p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ OURO (AMBURANA) </p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ OURO (AMBURANA) </p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ OURO (CARVALHO)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ OURO (CARVALHO) </p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>14.818.857/0001-28</p>    </td>    <td>    <p>DOM BRÉ OURO (CARVALHO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>41.681.396/0004-00</p>    </td>    <td>    <p>TURCANA</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00-3</p>    </td>    <td>    <p>P</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 07.493.825/0001-34 | J5 | De 671ml até 1000ml | 2208.40.00-3 | P |
+| 09.815.653/0001-01 | ÁGUA DA MATA OURO (CARVALHO) | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 09.815.653/0001-01 | ÁGUA DA MATA PRATA | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 13.893.515/0001-00 | PERFEIÇÃO CARVALHO | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 13.893.515/0001-00 | PERFEIÇÃO | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 14.818.857/0001-28 | COSTA RICA CLASSICA | Até 180ml | 2208.40.00-3 | G |
+| 14.818.857/0001-28 | COSTA RICA CLASSICA | De 376ml até 670ml | 2208.40.00-3 | N |
+| 14.818.857/0001-28 | COSTA RICA CLASSICA | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 14.818.857/0001-28 | COSTA RICA OURO (CARVALHO) | Até 180ml | 2208.40.00-3 | G |
+| 14.818.857/0001-28 | COSTA RICA OURO (CARVALHO) | De 376ml até 670ml | 2208.40.00-3 | N |
+| 14.818.857/0001-28 | COSTA RICA OURO (CARVALHO) | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 14.818.857/0001-28 | COSTA RICA OURO (AMBURANA | Até 180ml | 2208.40.00-3 | G |
+| 14.818.857/0001-28 | COSTA RICA OURO (AMBURANA) | De 376ml até 670ml | 2208.40.00-3 | N |
+| 14.818.857/0001-28 | COSTA RICA OURO (AMBURANA) | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 14.818.857/0001-28 | DOM BRÉ CLASSICA | Até 180ml | 2208.40.00-3 | G |
+| 14.818.857/0001-28 | DOM BRÉ CLASSICA | De 376ml até 670ml | 2208.40.00-3 | N |
+| 14.818.857/0001-28 | DOM BRÉ CLASSICA | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 14.818.857/0001-28 | DOM BRÉ OURO (AMBURANA) | Até 180ml | 2208.40.00-3 | G |
+| 14.818.857/0001-28 | DOM BRÉ OURO (AMBURANA) | De 376ml até 670ml | 2208.40.00-3 | N |
+| 14.818.857/0001-28 | DOM BRÉ OURO (AMBURANA) | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 14.818.857/0001-28 | DOM BRÉ OURO (CARVALHO) | Até 180ml | 2208.40.00-3 | G |
+| 14.818.857/0001-28 | DOM BRÉ OURO (CARVALHO) | De 376ml até 670ml | 2208.40.00-3 | N |
+| 14.818.857/0001-28 | DOM BRÉ OURO (CARVALHO) | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 41.681.396/0004-00 | TURCANA | De 671ml até 1000ml | 2208.40.00-3 | P |
 
 Art. 2º- Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

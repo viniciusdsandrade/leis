@@ -27,4 +27,34 @@ DAYVSON FRANKLIN DE SOUZA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>NOME</p></td><td><p>UF</p></td><td><p>CPF</p></td><td><p>MOTIVO DO CANCELAMENTO</p></td></tr><tr><td><p>1</p></td><td><p>Abinete Pereira de Sousa</p></td><td><p>PB</p></td><td><p>074.306.624-39</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>2</p></td><td><p>Adauto Júnior Medeiros de Araújo</p></td><td><p>PB</p></td><td><p>702.058.524-83</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>3</p></td><td><p>Alice Pereira de Moura</p></td><td><p>PB</p></td><td><p>098.523.614-06</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>4</p></td><td><p>Antônia Gomes Soares Cabral</p></td><td><p>PB</p></td><td><p>030.147.584-83</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>5</p></td><td><p>Chistiana Leite Rocha</p></td><td><p>PB</p></td><td><p>070.970.294-98</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>6</p></td><td><p>Edmilson Batista dos Santos</p></td><td><p>PB</p></td><td><p>043.208.464-94</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>7</p></td><td><p>Francisca Cipriano da Silva</p></td><td><p>PB</p></td><td><p>047.402.294-39</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>8</p></td><td><p>Francisca Maria de Almeida Soares</p></td><td><p>PB</p></td><td><p>048.223.884-41</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>9</p></td><td><p>Francisca Nelba Mendes Figueiredo</p></td><td><p>PB</p></td><td><p>076.575.424-03</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>10</p></td><td><p>Jeovane Domingos Lima</p></td><td><p>PB</p></td><td><p>100.150.994-31</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>11</p></td><td><p>João Cleopi Bezerra Gomes</p></td><td><p>PB</p></td><td><p>036.465.574-78</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>12</p></td><td><p>João Pereira da Silva</p></td><td><p>PB</p></td><td><p>683.455.934-53</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>13</p></td><td><p>Josefa Pinheiro de Moura</p></td><td><p>PB</p></td><td><p>035.817.754-50</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>14</p></td><td><p>José Moraes de Mariz</p></td><td><p>PB</p></td><td><p>031.660.138-14</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>15</p></td><td><p>Lindalva Rosa Cabral</p></td><td><p>PB</p></td><td><p>024.674.354-90</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>16</p></td><td><p>Lúcia Maria Monteiro da Silva</p></td><td><p>PB</p></td><td><p>001.776.674-51</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>17</p></td><td><p>Lucileide Alves Pedrosa</p></td><td><p>PB</p></td><td><p>042.647.124-59</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>18</p></td><td><p>Lucineide Bezerra Braga</p></td><td><p>PB</p></td><td><p>074.006.134-80</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>19</p></td><td><p>Luiz Araújo de Lima</p></td><td><p>PB</p></td><td><p>602.086.194-53</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>20</p></td><td><p>Manoela Soares de Sousa</p></td><td><p>PB</p></td><td><p>083.200.884-29</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>21</p></td><td><p>Marluce Morais Silva</p></td><td><p>PB</p></td><td><p>022.920.144-08</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>22</p></td><td><p>Maria Cilma Ramalho</p></td><td><p>PB</p></td><td><p>101.641.578-83</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>23</p></td><td><p>Maria dos Santos Silva</p></td><td><p>PB</p></td><td><p>440.483.274-53</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>24</p></td><td><p>Maria Wigna Bezerra dos Santos Alexandre</p></td><td><p>PB</p></td><td><p>105.596.794-08</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>25</p></td><td><p>Paulo Guerreiro de Sousa</p></td><td><p>PB</p></td><td><p>853.123.803-00</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>26</p></td><td><p>Raimunda Alexandre da Silva</p></td><td><p>PB</p></td><td><p>084.307.184-27</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>27</p></td><td><p>Rubens Cruz Gomes</p></td><td><p>PB</p></td><td><p>070.233.054-08</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>28</p></td><td><p>Silvana Alves de Moura</p></td><td><p>PB</p></td><td><p>072.797.694-03</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>29</p></td><td><p>Susia Importe dos Santos</p></td><td><p>PB</p></td><td><p>077.959.624-24</p></td><td><p>Art. 17 inciso I</p></td></tr></table>
+| Nº | NOME | UF | CPF | MOTIVO DO CANCELAMENTO |
+| --- | --- | --- | --- | --- |
+| 1 | Abinete Pereira de Sousa | PB | 074.306.624-39 | Art. 17 inciso I |
+| 2 | Adauto Júnior Medeiros de Araújo | PB | 702.058.524-83 | Art. 17 inciso I |
+| 3 | Alice Pereira de Moura | PB | 098.523.614-06 | Art. 17 inciso I |
+| 4 | Antônia Gomes Soares Cabral | PB | 030.147.584-83 | Art. 17 inciso I |
+| 5 | Chistiana Leite Rocha | PB | 070.970.294-98 | Art. 17 inciso I |
+| 6 | Edmilson Batista dos Santos | PB | 043.208.464-94 | Art. 17 inciso I |
+| 7 | Francisca Cipriano da Silva | PB | 047.402.294-39 | Art. 17 inciso I |
+| 8 | Francisca Maria de Almeida Soares | PB | 048.223.884-41 | Art. 17 inciso I |
+| 9 | Francisca Nelba Mendes Figueiredo | PB | 076.575.424-03 | Art. 17 inciso I |
+| 10 | Jeovane Domingos Lima | PB | 100.150.994-31 | Art. 17 inciso I |
+| 11 | João Cleopi Bezerra Gomes | PB | 036.465.574-78 | Art. 17 inciso I |
+| 12 | João Pereira da Silva | PB | 683.455.934-53 | Art. 17 inciso I |
+| 13 | Josefa Pinheiro de Moura | PB | 035.817.754-50 | Art. 17 inciso I |
+| 14 | José Moraes de Mariz | PB | 031.660.138-14 | Art. 17 inciso I |
+| 15 | Lindalva Rosa Cabral | PB | 024.674.354-90 | Art. 17 inciso I |
+| 16 | Lúcia Maria Monteiro da Silva | PB | 001.776.674-51 | Art. 17 inciso I |
+| 17 | Lucileide Alves Pedrosa | PB | 042.647.124-59 | Art. 17 inciso I |
+| 18 | Lucineide Bezerra Braga | PB | 074.006.134-80 | Art. 17 inciso I |
+| 19 | Luiz Araújo de Lima | PB | 602.086.194-53 | Art. 17 inciso I |
+| 20 | Manoela Soares de Sousa | PB | 083.200.884-29 | Art. 17 inciso I |
+| 21 | Marluce Morais Silva | PB | 022.920.144-08 | Art. 17 inciso I |
+| 22 | Maria Cilma Ramalho | PB | 101.641.578-83 | Art. 17 inciso I |
+| 23 | Maria dos Santos Silva | PB | 440.483.274-53 | Art. 17 inciso I |
+| 24 | Maria Wigna Bezerra dos Santos Alexandre | PB | 105.596.794-08 | Art. 17 inciso I |
+| 25 | Paulo Guerreiro de Sousa | PB | 853.123.803-00 | Art. 17 inciso I |
+| 26 | Raimunda Alexandre da Silva | PB | 084.307.184-27 | Art. 17 inciso I |
+| 27 | Rubens Cruz Gomes | PB | 070.233.054-08 | Art. 17 inciso I |
+| 28 | Silvana Alves de Moura | PB | 072.797.694-03 | Art. 17 inciso I |
+| 29 | Susia Importe dos Santos | PB | 077.959.624-24 | Art. 17 inciso I |

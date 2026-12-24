@@ -27,4 +27,11 @@ JOSÉ RICARDO DE MATOS CUNHA
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMARIO/SECUNDARIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADRIEL KOMMERS CARGNELUTTI</p></td>      <td rowspan="1" colspan="1"><p>20369</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARILIA DE SOUZA CASTILHOS</p></td>      <td rowspan="1" colspan="1"><p>20302</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAMILA TOCHETTO</p></td>      <td rowspan="1" colspan="1"><p>13685</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PABLO HENRIQUE RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>20410</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JARBAS DIAS XAVIER</p></td>      <td rowspan="1" colspan="1"><p>19529</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISTINA AVIZ</p></td>      <td rowspan="1" colspan="1"><p>19836/50416</p></td>      <td rowspan="1" colspan="1"><p>RS/SP</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMARIO/SECUNDARIO | UF |
+| --- | --- | --- |
+| ADRIEL KOMMERS CARGNELUTTI | 20369 | RS |
+| MARILIA DE SOUZA CASTILHOS | 20302 | RS |
+| CAMILA TOCHETTO | 13685 | RS |
+| PABLO HENRIQUE RIBEIRO | 20410 | RS |
+| JARBAS DIAS XAVIER | 19529 | RS |
+| CRISTINA AVIZ | 19836/50416 | RS/SP |

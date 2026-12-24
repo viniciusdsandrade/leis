@@ -25,11 +25,19 @@ CONSIDERANDO a deliberação em reunião do Plenário realizada em 01 de dezembr
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.1.1.01</p></td><td><p>RECEITA CORRENTE</p></td><td></td></tr><tr><td><p>6.2.1.1.01.02</p></td><td><p>RECEITA - CONSELHO FEDERAL DE EDUCAÇÃO FÍSICA</p></td><td><p>R$ 24.294.454,00</p></td></tr><tr><td><p>6.2.1.1.01.04</p></td><td><p>EXPLORAÇÃO DE SERVIÇOS</p></td><td><p>R$ 3217400</p></td></tr><tr><td><p>6.2.1.1.01.05</p></td><td><p>FINANCEIRAS</p></td><td><p>R$ 4.000.000,00 </p></td></tr><tr><td></td><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 31.511.854,00 </p></td></tr></table>
+| 6.2.1.1.01 | RECEITA CORRENTE |  |
+| --- | --- | --- |
+| 6.2.1.1.01.02 | RECEITA - CONSELHO FEDERAL DE EDUCAÇÃO FÍSICA | R$ 24.294.454,00 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 3217400 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 4.000.000,00 |
+|  | TOTAL DA RECEITA | R$ 31.511.854,00 |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.2.1.01.01</p></td><td><p>DESPESA CORRENTE</p></td><td><p> R$ 27.349.367,37 </p></td></tr><tr><td><p>6.2.2.1.01.02</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p> R$ 4.162.486,63 </p></td></tr><tr><td><p> </p></td><td><p> </p></td><td><p> </p></td></tr><tr><td><p> </p></td><td><p>TOTAL DA DESPESA</p></td><td><p> R$ 31.511.854,00 </p></td></tr></table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 27.349.367,37 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESAS DE CAPITAL | R$ 4.162.486,63 |
+|  | TOTAL DA DESPESA | R$ 31.511.854,00 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/64, será exigida, obrigatoriamente, a indicação das fontes de recursos.
 

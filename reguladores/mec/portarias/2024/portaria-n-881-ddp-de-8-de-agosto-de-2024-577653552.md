@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta preferencialmente reservada para pessoas cand
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Angélica Lorenzetti Rosa</p></td>      <td rowspan="1" colspan="1"><p>8,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Tamires Fernanda Barbosa Nunes</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Angélica Lorenzetti Rosa | 8,82 |
+| 2º | Tamires Fernanda Barbosa Nunes | 8,29 |
 
 Lista de pessoas candidatas trans:
 

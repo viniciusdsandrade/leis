@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40730"
-sha256_texto: "72fc5ef93bc99e8ffb1af7594476ce6fa8b53813c9b9d2459be7a8b067fcc0ac"
+sha256_texto: "3e1ad49bfc64a96bccc15d142227a69acf4314ada6d71ab26c1d64526cff7a03"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 34, de 3 de abril de 2013
@@ -25,7 +25,18 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO - II, no 
 
 **Art. 1º** Autorizar o fornecimento de 6.540 (Seis mil quinhentos e quarenta) selos de controle, Código 982213, tipo Vinho Importação, Cor Amarela, para selagem no exterior, requerido no processo administrativo n° 18470.720672/2013-97, pela empresa GRENACHE IMPORTAÇÃO EXPORTAÇÃO E COMERCIO DE BEBIDAS E ALIMENTOS LTDA, CNPJ 09.025.005/000143, situada na Rua Gildásio Amado, n° 55 , SL 1609, Barra da Tijuca - Rio de janeiro RJ, CEP 22631-020, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob n° 07109-001, na categoria de Importador, de acordo com os seguintes elementos discriminados, marca comercial, características e quantidades:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Quantidade/Caixa</p>    </td>    <td>    <p>Quant./Garrafas/Volume</p>    </td>   </tr>   <tr>    <td>    <p>Evidência Tinto </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>540/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Cavalo Bravo Branco </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Cavalo Bravo Tinto </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Cavalo Bravo Reserva </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Pera Doce Tinto </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Pera Doce Reserva </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Pera Doce Branco </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Casas Brancas Tinto </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Rio Real Tinto </p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>750/750ml</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Total    6.540</p>    </td>   </tr>  </table>
+| Marca Comercial | Quantidade/Caixa | Quant./Garrafas/Volume |
+| --- | --- | --- |
+| Evidência Tinto | 6 | 540/750ml |
+| Cavalo Bravo Branco | 6 | 750/750ml |
+| Cavalo Bravo Tinto | 6 | 750/750ml |
+| Cavalo Bravo Reserva | 6 | 750/750ml |
+| Pera Doce Tinto | 6 | 750/750ml |
+| Pera Doce Reserva | 6 | 750/750ml |
+| Pera Doce Branco | 6 | 750/750ml |
+| Casas Brancas Tinto | 6 | 750/750ml |
+| Rio Real Tinto | 6 | 750/750ml |
+|  |  | Total 6.540 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação.
 

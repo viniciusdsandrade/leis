@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45215/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45215/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45215"
-sha256_texto: "5a91ced6d7402a0862e5d1a276f0f496919443ea70ce9e2ae0394c2e337e7ed4"
+sha256_texto: "14d2fe87a9ae14d223955facac8331132c50ee9cce2cb9e8328f1440ccd46cf9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 37, de 21 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade do CNPJ abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>14.700.625/0001-70</p>    </td>    <td>    <p>RAILDA OLIVEIRA DA SILVA -ME</p>    </td>    <td>    <p>10580.727.443/2013-44.</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 14.700.625/0001-70 | RAILDA OLIVEIRA DA SILVA -ME | 10580.727.443/2013-44. |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

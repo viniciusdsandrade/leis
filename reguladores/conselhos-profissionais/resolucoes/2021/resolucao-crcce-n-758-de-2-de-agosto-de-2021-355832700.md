@@ -23,11 +23,24 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial e suplementar no valor de R$ 279.668,52 (duzentos e setenta e nove mil seiscentos e sessenta e oito reais e cinquenta e dois centavos) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>120.585,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>EQUIP. DE PROCES.O DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>62.679,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>34.525,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>61.878,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>279.668,52</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.1.1.01.01.001 | PROFISSIONAIS | 120.585,40 |
+| 6.2.1.1.01.01.002 | EQUIP. DE PROCES.O DE DADOS | 62.679,10 |
+| 6.2.1.3.03.01.001 | PROFISSIONAIS | 34.525,69 |
+| 6.2.1.9.01.01.001 | PROFISSIONAIS | 61.878,33 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 279.668,52 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial e suplementar serão para as seguintes dotações orçamentárias com fonte de recursos provenientes do excesso de arrecadação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>12.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>27.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>224.668,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>279.668,52</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 12.000,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 6.000,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 10.000,00 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 27.000,00 |
+| 6.3.1.6.01.02.001 | COTA PARTE | 224.668,52 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 279.668,52 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

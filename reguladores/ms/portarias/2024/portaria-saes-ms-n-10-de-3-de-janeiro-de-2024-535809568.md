@@ -37,9 +37,19 @@ BANCO DE PELE: 24.19
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 53 21 SP 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital das Clínicas FAEPA Ribeirão Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 57.722.118/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2082187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Campos Universitário, S/N, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 53 21 SP 10
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Pedro Soler Coltro, cirurgião plástico, CRM 112445 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Luis Gustavo Gazoni Martins, ortopedista e traumatologista, CRM 88129 - SP.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital das Clínicas FAEPA Ribeirão Preto
+
+II - CNPJ: 57.722.118/0001-40
+
+III - CNES: 2082187
+
+IV - Endereço: Campos Universitário, S/N, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.
+
+I - Responsável Técnico: Pedro Soler Coltro, cirurgião plástico, CRM 112445 - SP;
+
+II - Responsável Técnico Substituto: Luis Gustavo Gazoni Martins, ortopedista e traumatologista, CRM 88129 - SP.
 
 **Art. 2º** As renovações de autorizações concedidas por meio desta Portaria terão validade de quatro anos.
 

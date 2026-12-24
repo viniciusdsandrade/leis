@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53838/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53838/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53838"
-sha256_texto: "a64d3b1a64bd7e9c8560f7ad26812e973b9e2e48d5c1f53a364462fa092552ae"
+sha256_texto: "f2ffb8d2471d20bddd1f6ac97d847190313ac645f86d57ffae5e31d9ebdc22c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 14, de 2 de julho de 2014
@@ -25,6 +25,12 @@ O CHEFE SUBSTITUTO DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro da Pessoa Física (CPF) abaixo identificada, constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			MARCOS ORTIZ</p>  		</td>  		<td>  			<p>099.596.429-76</p>  		</td>  		<td>  			<p>10940.720857/2013-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAULO  			FERNANDES MACHADO</p>  		</td>  		<td>  			<p>072.338.906-33</p>  		</td>  		<td>  			<p>10940.721090/2014-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EURIPEDES  			RODRIGUES SANTOS</p>  		</td>  		<td>  			<p>096.590.379-61</p>  		</td>  		<td>  			<p>10920.723030/2013-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EURIPEDES  			RODRIGUES SANTOS</p>  		</td>  		<td>  			<p>094.557.889-00</p>  		</td>  		<td>  			<p>10920.723030/2013-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EURIPEDES  			RODRIGUES SANTOS</p>  		</td>  		<td>  			<p>085.826.119-78</p>  		</td>  		<td>  			<p>10920.723030/2013-92</p>  		</td>  	</tr>  </table>
+| Contribuinte | CPF | Processo |
+| --- | --- | --- |
+| ANTONIO MARCOS ORTIZ | 099.596.429-76 | 10940.720857/2013-14 |
+| PAULO FERNANDES MACHADO | 072.338.906-33 | 10940.721090/2014-13 |
+| EURIPEDES RODRIGUES SANTOS | 096.590.379-61 | 10920.723030/2013-92 |
+| EURIPEDES RODRIGUES SANTOS | 094.557.889-00 | 10920.723030/2013-92 |
+| EURIPEDES RODRIGUES SANTOS | 085.826.119-78 | 10920.723030/2013-92 |
 
 RUBEN EPITACIO BARROS DA SILVA

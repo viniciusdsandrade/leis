@@ -37,7 +37,13 @@ CONSIDERANDO a deliberação pelo Plenário do Conselho Regional de Educação F
 
 **§ 1º** - O pagamento da anuidade a que se refere este artigo poderá ser efetuado nos seguintes prazos e condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Forma de Pagamento</p></td>      <td rowspan="1" colspan="1"><p>Desconto</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/01/2025 até 31/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Parcela única (cartão de crédito ou no boleto)</p></td>      <td rowspan="1" colspan="1"><p>55%</p></td>      <td rowspan="1" colspan="1"><p>R$ 271,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/01/2025 até 31/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Pagamento parcelado no cartão de crédito</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>R$ 301,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/04/2025 até 30/06/2025</p></td>      <td rowspan="1" colspan="1"><p>Parcela única (cartão de crédito ou no boleto)</p></td>      <td rowspan="1" colspan="1"><p>45%</p></td>      <td rowspan="1" colspan="1"><p>R$ 331,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/04/2025 até 30/06/2025</p></td>      <td rowspan="1" colspan="1"><p>Pagamento parcelado no cartão de crédito</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>R$ 361,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/07/2025 até 29/12/2025</p></td>      <td rowspan="1" colspan="1"><p>Parcela única no boleto bancário ou pagamento parcelado no cartão de crédito</p></td>      <td rowspan="1" colspan="1"><p>Sem Desconto</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p><p></p></td>     </tr>    </tbody>   </table>
+| Data | Forma de Pagamento | Desconto | Valor |
+| --- | --- | --- | --- |
+| 01/01/2025 até 31/03/2025 | Parcela única (cartão de crédito ou no boleto) | 55% | R$ 271,38 |
+| 01/01/2025 até 31/03/2025 | Pagamento parcelado no cartão de crédito | 50% | R$ 301,53 |
+| 01/04/2025 até 30/06/2025 | Parcela única (cartão de crédito ou no boleto) | 45% | R$ 331,68 |
+| 01/04/2025 até 30/06/2025 | Pagamento parcelado no cartão de crédito | 40% | R$ 361,84 |
+| 01/07/2025 até 29/12/2025 | Parcela única no boleto bancário ou pagamento parcelado no cartão de crédito | Sem Desconto | R$ 603,07 |
 
 **§ 2º** - O pagamento parcelado só será aceito na modalidade cartão de crédito em parcelas mensais e sucessivas sem juros, cujo número de parcelas será calculado com base na data da opção e no número de meses restantes do ano civil para que não extrapolem o exercício orçamentário.
 
@@ -63,7 +69,13 @@ Parágrafo Único - Aos registros secundários com mais de um ano são aplicáve
 
 **§ 1º** - O pagamento da anuidade a que se refere este artigo poderá ser efetuado nos seguintes prazos e condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Forma de Pagamento</p></td>      <td rowspan="1" colspan="1"><p>Desconto</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/01/2025 até 31/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Parcela única (cartão de crédito ou no boleto)</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>      <td rowspan="1" colspan="1"><p>R$ 447,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/01/2025 até 31/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Pagamento parcelado no cartão de crédito</p></td>      <td rowspan="1" colspan="1"><p>65%</p></td>      <td rowspan="1" colspan="1"><p>R$ 521,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/04/2025 até 30/06/2025</p></td>      <td rowspan="1" colspan="1"><p>Parcela única (cartão de crédito ou no boleto)</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>R$ 596,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/04/2025 até 30/06/2025</p></td>      <td rowspan="1" colspan="1"><p>Pagamento parcelado no cartão de crédito</p></td>      <td rowspan="1" colspan="1"><p>55%</p></td>      <td rowspan="1" colspan="1"><p>R$ 670,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/07/2025 até 29/12/2025</p></td>      <td rowspan="1" colspan="1"><p>Parcela única no boleto bancário ou pagamento parcelado no cartão de crédito</p></td>      <td rowspan="1" colspan="1"><p>Sem Desconto</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>    </tbody>   </table>
+| Data | Forma de Pagamento | Desconto | Valor |
+| --- | --- | --- | --- |
+| 01/01/2025 até 31/03/2025 | Parcela única (cartão de crédito ou no boleto) | 70% | R$ 447,12 |
+| 01/01/2025 até 31/03/2025 | Pagamento parcelado no cartão de crédito | 65% | R$ 521,64 |
+| 01/04/2025 até 30/06/2025 | Parcela única (cartão de crédito ou no boleto) | 60% | R$ 596,16 |
+| 01/04/2025 até 30/06/2025 | Pagamento parcelado no cartão de crédito | 55% | R$ 670,68 |
+| 01/07/2025 até 29/12/2025 | Parcela única no boleto bancário ou pagamento parcelado no cartão de crédito | Sem Desconto | R$ 1.490,40 |
 
 **§ 2º** - O pagamento parcelado só será aceito na modalidade cartão de crédito em parcelas mensais e sucessivas sem juros, cujo número de parcelas será calculado com base na data da opção e no número de meses restantes do ano civil para que não extrapolem o exercício orçamentário.
 

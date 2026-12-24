@@ -39,7 +39,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 Pernambuco
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Petrolina/PE</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Dom Malan</p></td></tr><tr><td><p>CNES</p></td><td><p>2430711</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo II</p></td></tr><tr><td><p>Código da Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos</p></td><td><p>25</p></td></tr></table>
+| Município | Petrolina/PE |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital Dom Malan |
+| CNES | 2430711 |
+| Nível de Referência | Tipo II |
+| Código da Habilitação | 14.14 |
+| Nº de leitos | 25 |
 
 **Parágrafo único.** O estabelecimento de saúde poderá ser submetido à avaliação, por técnicos da Secretaria de Atenção à Saúde - SAS/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

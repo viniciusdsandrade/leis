@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57952/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57952/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57952"
-sha256_texto: "e72839e6c58d1ed5a2f055614af47bdb06d19c2e9124e3b1f54ffc807e9f3a57"
+sha256_texto: "c1510df0c354823f94b8052cf9b307061acc151cc426e362136f58e30ebc5668"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 66, de 5 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Empresa  			- Nome Empresarial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.805.126/0001-45</p>  		</td>  		<td>  			<p>TAMLIMP  			INDUSTRIA E COMERCIO DE EMBALAGENS LTDA</p>  		</td>  	</tr>  </table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 08.805.126/0001-45 | TAMLIMP INDUSTRIA E COMERCIO DE EMBALAGENS LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

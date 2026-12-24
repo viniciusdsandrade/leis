@@ -33,7 +33,11 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: SERGIPE</p><p>Processo nº 50000.0400013/2017-46</p><p>Referência: Setembro/2018</p></td></tr></table>
+Unidade da Federação: SERGIPE
+
+Processo nº 50000.0400013/2017-46
+
+Referência: Setembro/2018
 
 PROGRAMA DE TRABALHO CIDE 2018 - 2ª alteração
 
@@ -45,8 +49,16 @@ Relação de empreendimentos
 
 Programa de Conservação e Manutenção da Rede Estadual de Rodovias
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Extensão (km)</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>Serviços de conservação e manutenção preventiva e corretiva de revestimento asfáltico (tapa buraco ou remendo profundo) com CBUQ</p></td><td><p>1.600</p></td><td><p>7.740.187,68</p></td></tr><tr><td><p>Serviços de melhoramento e manutenção de sinalização horizontal, vertical e dispositivos de segurança viária na malha rodoviária estadual</p></td><td></td><td><p>7.000.064,43</p></td></tr><tr><td><p>TOTAL</p></td><td><p>14.740.252,11</p></td></tr></table>
+| Descrição | Extensão (km) | Custo (R$ 1,00) |
+| --- | --- | --- |
+| Serviços de conservação e manutenção preventiva e corretiva de revestimento asfáltico (tapa buraco ou remendo profundo) com CBUQ | 1.600 | 7.740.187,68 |
+| Serviços de melhoramento e manutenção de sinalização horizontal, vertical e dispositivos de segurança viária na malha rodoviária estadual |  | 7.000.064,43 |
+| TOTAL | 14.740.252,11 |  |
 
 Programa de Implantação de Rodovias da Rede Estadual
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Extensão (km)</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>Implantação de rodovia interligando o Povoado Cruz das Graças à rodovia SE-175 (estaca 356 a estaca 540+7,53) no município de Nossa Senhora Aparecida</p></td><td><p>1.600</p></td><td><p>7.740.187,68</p></td></tr><tr><td><p>Implantação da rodovia SE-170, Trecho: SE-200 / Povoado Carro Quebrado / Povoado Escurial</p></td><td></td><td><p>7.000.064,43</p></td></tr><tr><td><p>TOTAL</p></td><td><p>14.740.252,11</p></td></tr></table>
+| Descrição | Extensão (km) | Custo (R$ 1,00) |
+| --- | --- | --- |
+| Implantação de rodovia interligando o Povoado Cruz das Graças à rodovia SE-175 (estaca 356 a estaca 540+7,53) no município de Nossa Senhora Aparecida | 1.600 | 7.740.187,68 |
+| Implantação da rodovia SE-170, Trecho: SE-200 / Povoado Carro Quebrado / Povoado Escurial |  | 7.000.064,43 |
+| TOTAL | 14.740.252,11 |  |

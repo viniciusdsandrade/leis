@@ -29,12 +29,23 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: EDUCAÇÃO- 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Mirian Araújo da Silva</p></td>      <td rowspan="1" colspan="1"><p>62,60</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Izabel Bressanini Monteiro</p></td>      <td rowspan="1" colspan="1"><p>60,0</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Mayra Camila Gomes Leite</p></td>      <td rowspan="1" colspan="1"><p>59,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Filipe Augusto Soares da Silva</p></td>      <td rowspan="1" colspan="1"><p>52,0</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 7 | Mirian Araújo da Silva | 62,60 | 1° |
+| 1 | Izabel Bressanini Monteiro | 60,0 | 2° |
+| 3 | Mayra Camila Gomes Leite | 59,80 | 3º |
+| 4 | Filipe Augusto Soares da Silva | 52,0 | 4º |
 
 Área de Estudo/Disciplina: ELÉTRICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Pablo Cardoso Misságia</p></td>      <td rowspan="1" colspan="1"><p>84,10</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 1 | Pablo Cardoso Misságia | 84,10 | 1° |
 
 Área de Estudo/Disciplina: ELÉTRICA - 20 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Zogaib Biral</p></td>      <td rowspan="1" colspan="1"><p>88,0</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Pablo Cardoso Misságia</p></td>      <td rowspan="1" colspan="1"><p>84,10</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Zamith França Neto</p></td>      <td rowspan="1" colspan="1"><p>69,90</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 4 | Guilherme Zogaib Biral | 88,0 | 1° |
+| 1 | Pablo Cardoso Misságia | 84,10 | 2º |
+| 2 | Zamith França Neto | 69,90 | 3º |

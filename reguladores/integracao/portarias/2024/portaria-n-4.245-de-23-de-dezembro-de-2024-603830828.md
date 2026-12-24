@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Guamá</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>131</p></td>      <td rowspan="1" colspan="1"><p>06/12/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039508/2024-21</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | São Miguel do Guamá | Estiagem - 1.4.1.1.0 | 131 | 06/12/2024 | 59051.039508/2024-21 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

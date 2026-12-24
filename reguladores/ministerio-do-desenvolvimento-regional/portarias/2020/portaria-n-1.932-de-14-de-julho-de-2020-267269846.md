@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>SC</p></td><td><p>Lages</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>17.996</p></td><td><p>08/05/2020</p></td><td><p>59051.009229/2020-17</p></td></tr><tr><td><p>RS</p></td><td><p>Taquari</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4.009</p></td><td><p>19/06/2020</p></td><td><p>59051.009276/2020-52</p></td></tr><tr><td><p>PR</p></td><td><p>Nova Prata do Iguaçu</p></td><td><p>Vendaval - 1.3.2.1.5</p></td><td><p>3365</p></td><td><p>06/07/2020</p></td><td><p>59051.009262/2020-39</p></td></tr><tr><td><p>PR</p></td><td><p>Santa Lúcia</p></td><td><p>Vendaval - 1.3.2.1.5</p></td><td><p>151</p></td><td><p>06/07/2020</p></td><td><p>59051.009274/2020-63</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SC | Lages | Seca - 1.4.1.2.0 | 17.996 | 08/05/2020 | 59051.009229/2020-17 |
+| RS | Taquari | Estiagem - 1.4.1.1.0 | 4.009 | 19/06/2020 | 59051.009276/2020-52 |
+| PR | Nova Prata do Iguaçu | Vendaval - 1.3.2.1.5 | 3365 | 06/07/2020 | 59051.009262/2020-39 |
+| PR | Santa Lúcia | Vendaval - 1.3.2.1.5 | 151 | 06/07/2020 | 59051.009274/2020-63 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

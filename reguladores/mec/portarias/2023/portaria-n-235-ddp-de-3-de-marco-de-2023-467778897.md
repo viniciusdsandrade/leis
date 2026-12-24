@@ -29,10 +29,15 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Willian Luiz da Conceição</p></td>      <td rowspan="1" colspan="1"><p>9,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Luis Alberto Martin Davila Murguia</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Willian Luiz da Conceição | 9,01 |
+| 2º | Luis Alberto Martin Davila Murguia | 7,93 |
 
 Lista de candidatos negros:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Willian Luiz da Conceição</p></td>      <td rowspan="1" colspan="1"><p>9,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Willian Luiz da Conceição | 9,01 |
 
 CARLA CERDOTE DA SILVA

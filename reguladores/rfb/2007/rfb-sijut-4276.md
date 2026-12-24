@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4276/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4276/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4276"
-sha256_texto: "50c7ad7433dd0231cc730241f7f02aec5ab90beaac48b2b87b4b01182442959e"
+sha256_texto: "1e190ffecf2853a8d8166a19b8acc2866584a7ad54b5336b14700840d03a1c81"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Conjunto Corat / Coarp nº 28, de 18 de abril de 2007
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA e a COORDENADORA-GERAL DE ADM
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 30 CPMF - Declaração de Não Incidência da CPMF - Entidades beneficentes de assistência social e dos beneficiários de privilégios e imunidades diplomáticas e consulares Ano-calendário de 2006
 
-<table>    <tbody>      <tr>        <td>          <p>Data           de Apresentação</p>          <div>          </div>        </td>        <td>          <p>Declarações,           Demonstrativos e Documentos</p>          <div>          </div>        </td>        <td>          <p>Período           de Apuração</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>                     </p>          <div>          </div>        </td>        <td>          <p>De           Interesse Principal das Pessoas Jurídicas</p>          <div>          </div>        </td>        <td>          <p>                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>30</p>          <div>          </div>        </td>        <td>          <p>CPMF           - Declaração de Não Incidência da CPMF - Entidades beneficentes de           assistência social e dos beneficiários de privilégios e imunidades           diplomáticas e consulares</p>          <div>          </div>        </td>        <td>          <p>Ano-calendário           de 2006</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 30 | CPMF - Declaração de Não Incidência da CPMF - Entidades beneficentes de assistência social e dos beneficiários de privilégios e imunidades diplomáticas e consulares | Ano-calendário de 2006 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

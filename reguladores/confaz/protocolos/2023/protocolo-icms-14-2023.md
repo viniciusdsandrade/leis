@@ -31,7 +31,10 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRONAS PETRÓLEO BRASIL LTDA.</p> </td> <td> <p>30.653.538/0002-47</p> </td> <td> <p>11.570.66-6</p> </td> </tr><tr><td> <p>PETRONAS PETROLEO BRASIL LTDA.</p> </td> <td> <p>30.653.538/0005-90</p> </td> <td> <p>12.428.82-0</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRONAS PETRÓLEO BRASIL LTDA. | 30.653.538/0002-47 | 11.570.66-6 |
+| PETRONAS PETROLEO BRASIL LTDA. | 30.653.538/0005-90 | 12.428.82-0 |
 
 ”.
 

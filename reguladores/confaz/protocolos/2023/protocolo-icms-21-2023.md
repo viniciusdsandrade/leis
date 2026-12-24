@@ -35,7 +35,13 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>IE</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Rumo Malha Norte S.A.</p> </td> <td> <p>24.962.466/0001-36</p> </td> <td> <p>13.067.161-4</p> </td> <td> <p>Rondonópolis -MT</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Rumo Malha Norte S.A.</p> </td> <td> <p>24.962.466/0001-36</p> </td> <td> <p>13.067.161-4</p> </td> <td> <p>Alto Araguaia -MT</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Rumo Malha Norte S.A.</p> </td> <td> <p>24.962.466/0001-36</p> </td> <td> <p>13.067.161-4</p> </td> <td> <p>Alto Taquari -MT</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rumo Malha Norte S.A.</p> </td> <td> <p>24.962.466/0005-60</p> </td> <td> <p>13.067.161-4</p> </td> <td> <p>Chapadão do Sul - MS</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Rumo Malha Paulista S.A.</p> </td> <td> <p>02.502.844/0001-66</p> </td> <td> <p>149.569.373.118</p> </td> <td> <p>Sumaré -SP</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | IE | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 9 | Rumo Malha Norte S.A. | 24.962.466/0001-36 | 13.067.161-4 | Rondonópolis -MT |
+| 10 | Rumo Malha Norte S.A. | 24.962.466/0001-36 | 13.067.161-4 | Alto Araguaia -MT |
+| 11 | Rumo Malha Norte S.A. | 24.962.466/0001-36 | 13.067.161-4 | Alto Taquari -MT |
+| 12 | Rumo Malha Norte S.A. | 24.962.466/0005-60 | 13.067.161-4 | Chapadão do Sul - MS |
+| 13 | Rumo Malha Paulista S.A. | 02.502.844/0001-66 | 149.569.373.118 | Sumaré -SP |
 
 ”.
 

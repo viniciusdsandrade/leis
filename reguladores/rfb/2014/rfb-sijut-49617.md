@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49617/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49617/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49617"
-sha256_texto: "bac89fdf653f475c6ef31a4ab370a9008906ae7bb7db5278ff17b72db194878f"
+sha256_texto: "18456df4b97175247c0f018a2a4c40cf989143d29392acce979d33df8d68a939"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 7, de 30 de janeiro de 2014
@@ -25,7 +25,12 @@ O INSPETOR CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso 
 
 **Art. 1º** - Fica a empresa Cowan Petróleo e Gás S.A, inscrita no CNPJ sob o nº 08.560.890/0001-06, habilitada a utilizar o regime aduaneiro especial de exportação e de importação de bens destinados às atividades de pesquisa e de lavra das jazidas de petróleo e de gás natural - REPETRO, com fulcro no art. 4° c/c art. 38 da Instrução Normativa RFB nº 1.415, de 4 de dezembro de 2013, na execução do contrato a seguir relacionado, até o termo final estabelecido, ou, se for o caso, determinado em sua prorrogação.
 
-<table>   <tr>    <td>    <p>EMPRESA / CNPJ </p>    </td>    <td>    <p>Cowan Petróleo e Gás S.A / 08.560.890/0001-06 </p>    </td>   </tr>   <tr>    <td>    <p>EXTRATO CONCESSÃO ANP / BLOCO / IDENTIFICAÇÃO </p>    </td>    <td>    <p>45/2013, ES-T-506, ES-T-506_R11 </p>    </td>   </tr>   <tr>    <td>    <p>CONTRATO DE CONCESSÃO ANP </p>    </td>    <td>    <p>48610.005466/2013-72 </p>    </td>   </tr>   <tr>    <td>    <p>DESCRIÇÃO DO BEM </p>    </td>    <td>    <p>01(uma) sonda de perfuração "900 HP Carrier Mobil Land Rig",    denominada CW-02, conforme descrito no Anexo I do Contrato de Comodato    assinado com o Fornecedor e anexado ao processo administrativo em destaque. </p>    </td>   </tr>   <tr>    <td>    <p>TERMO FINAL </p>    </td>    <td>    <p>25 de setembro de 2015 </p>    </td>   </tr>  </table>
+| EMPRESA / CNPJ | Cowan Petróleo e Gás S.A / 08.560.890/0001-06 |
+| --- | --- |
+| EXTRATO CONCESSÃO ANP / BLOCO / IDENTIFICAÇÃO | 45/2013, ES-T-506, ES-T-506\_R11 |
+| CONTRATO DE CONCESSÃO ANP | 48610.005466/2013-72 |
+| DESCRIÇÃO DO BEM | 01(uma) sonda de perfuração "900 HP Carrier Mobil Land Rig", denominada CW-02, conforme descrito no Anexo I do Contrato de Comodato assinado com o Fornecedor e anexado ao processo administrativo em destaque. |
+| TERMO FINAL | 25 de setembro de 2015 |
 
 Art. 2°-No caso de descumprimento do regime aplica-se o disposto no art. 311 do Decreto 6.759/2009 e a multa prevista no inc. I do art. 72 da Lei 10.833/2003, sem prejuízo de outras penalidades cabíveis.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3815/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3815/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3815"
-sha256_texto: "d7e0562bc2b910145151559e3a0a520e0cd3e8a93027d89a5e9907ae038f80b8"
+sha256_texto: "9ee6c73f443e73d20abb68c36c46abe88d86e61d57cf16a303e9ade48bb91778"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 15, de 18 de fevereiro de 2011
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 23 DCTF Mensal - Declaração de Débitos e Créditos Tributários Federais - Mensal Dezembro/2010
 
-<table>   <tbody><tr>    <td>    <p>Data de Apresentação </p>      </td>    <td>    <p>Declarações, Demonstrativos e Documentos </p>       </td>    <td>    <p>Período de Apuração </p>      </td>    </tr>   <tr>    <td>    <p> </p>       </td>    <td>    <p>De Interesse Principal das Pessoas Jurídicas </p>      </td>    <td>    <p> </p>      </td>    </tr>    <tr>    <td>    <p>23 </p>      </td>    <td>    <p>DCTF Mensal - Declaração de Débitos e Créditos Tributários Federais -    Mensal </p>      </td>    <td>     <p>Dezembro/2010 </p>           </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 23 | DCTF Mensal - Declaração de Débitos e Créditos Tributários Federais - Mensal | Dezembro/2010 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

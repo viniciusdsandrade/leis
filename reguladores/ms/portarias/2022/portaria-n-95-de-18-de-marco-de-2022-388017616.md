@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade Nossa Senhora das Mercês de Montes Claros - Hospital Santa Casa de Montes Claros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 22.669.931/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2149990</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praça Honorato Alves, nº 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade Nossa Senhora das Mercês de Montes Claros - Hospital Santa Casa de Montes Claros
+
+II - CNPJ: 22.669.931/0001-10
+
+III - CNES: 2149990
+
+IV - endereço: Praça Honorato Alves, nº 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228, da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

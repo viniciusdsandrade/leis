@@ -23,7 +23,9 @@ O SUPERINTENDENTE DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO, no uso de 
 
 ANIMAIS AQUÁTICOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>1297-SP</p></td>      <td rowspan="1" colspan="1"><p>Mirian Carla Vernilho</p></td>      <td rowspan="1" colspan="1"><p>27.591</p></td>      <td rowspan="1" colspan="1"><p>21052.001253/2024-41</p></td>     </tr>    </tbody>   </table>
+| Ordem | Número | Nome | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- | --- |
+| 01 | 1297-SP | Mirian Carla Vernilho | 27.591 | 21052.001253/2024-41 |
 
 **Art. 2** - Nos termos do Artigo 10º da Instrução Normativa nº 22, de 20/06/2013, o médico veterinário somente poderá requerer nova habilitação decorrido o prazo de um ano do cancelamento
 

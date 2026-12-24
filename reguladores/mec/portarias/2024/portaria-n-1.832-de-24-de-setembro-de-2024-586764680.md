@@ -21,7 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 011, de 06/05/2024, publicado no D.O.U. em 06/05/2024, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FT</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="2"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Área</td><td>Classe/ Padrão/ Carga Horária</td><td>Lista*</td><td>Candidato</td><td>Classificação</td></tr>
+<tr><td>FT</td><td>Engenharia Mecânica</td><td>Auxiliar, Nível 1</td><td>AC</td><td colspan="2">NÃO HOUVE CANDIDATO APROVADO</td></tr>
+</table>
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

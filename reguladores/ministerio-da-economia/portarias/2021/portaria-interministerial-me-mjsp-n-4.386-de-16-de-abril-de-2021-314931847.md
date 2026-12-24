@@ -53,4 +53,11 @@ Secretário-Executivo do Ministério de Estadoda Justiça e Segurança Pública
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Perfil</p></td>      <td rowspan="1" colspan="1"><p>Qtde.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades Técnicas de Complexidade Intelectual</p></td>      <td rowspan="1" colspan="1"><p>Técnico Especializado em Gestão de Ativos e Parcerias</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnico Especializado em Formação e Capacitação</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnico Especializado em Pesquisa e Análise de Dados</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Perfil</td><td>Qtde.</td></tr>
+<tr><td>Atividades Técnicas de Complexidade Intelectual</td><td>Técnico Especializado em Gestão de Ativos e Parcerias</td><td>57</td></tr>
+<tr><td></td><td>Técnico Especializado em Formação e Capacitação</td><td>3</td></tr>
+<tr><td></td><td>Técnico Especializado em Pesquisa e Análise de Dados</td><td>6</td></tr>
+<tr><td colspan="2">Total</td><td>66</td></tr>
+</table>

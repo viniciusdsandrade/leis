@@ -29,7 +29,11 @@ Paulo, no dia 22 de dezembro de 2022, registrada no processo SEI nº 12004.10094
 
 **Art. 1º** O item 640 fica incluído ao Anexo Único do Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>640.</p></td>      <td rowspan="1" colspan="1"><p>JETSERV SERVIÇOS LTDA</p><p>CNPJ: 20.432.851/0001-10</p><p>IE: 653.172.441.113</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>640.</td><td>JETSERV SERVIÇOS LTDA<br>CNPJ: 20.432.851/0001-10<br>IE: 653.172.441.113</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PRIO TIGRIS S.A.</p> </td> <td> <p>06.871.406/0004-79</p> </td> <td> <p>79.393.17-7</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PRIO TIGRIS S.A. | 06.871.406/0004-79 | 79.393.17-7 |
 
 ”.
 

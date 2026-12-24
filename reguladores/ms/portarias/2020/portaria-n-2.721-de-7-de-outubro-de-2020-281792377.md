@@ -51,4 +51,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td><td rowspan="1" colspan="1"><p>CÓDIGO, TIPO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>Nº DE LEITOS NOVOS</p></td><td rowspan="1" colspan="1"><p>TOTAL DE Nº LEITOS</p></td><td rowspan="1" colspan="1"><p>VALOR</p></td></tr><tr><td rowspan="1" colspan="1"><p>MT</p></td><td rowspan="1" colspan="1"><p>510020</p></td><td rowspan="1" colspan="1"><p>AGUA BOA</p></td><td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DE AGUA BOA</p></td><td rowspan="1" colspan="1"><p>2473046</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>131505</p></td><td rowspan="1" colspan="1"><p>28.06 - LEITOS DE SUPORTE VENTILATÓRIO PULMONAR - COVID-19</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>R$ 86.169,60</p></td></tr><tr><td rowspan="1" colspan="8"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>R$ 86.169,60</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS</td><td>CÓDIGO, TIPO E DESCRIÇÃO DA HABILITAÇÃO</td><td>Nº DE LEITOS NOVOS</td><td>TOTAL DE Nº LEITOS</td><td>VALOR</td></tr>
+<tr><td>MT</td><td>510020</td><td>AGUA BOA</td><td>HOSPITAL REGIONAL DE AGUA BOA</td><td>2473046</td><td>MUNICIPAL</td><td>131505</td><td>28.06 - LEITOS DE SUPORTE VENTILATÓRIO PULMONAR - COVID-19</td><td>6</td><td>6</td><td>R$ 86.169,60</td></tr>
+<tr><td colspan="8">TOTAL</td><td>6</td><td>6</td><td>R$ 86.169,60</td></tr>
+</table>

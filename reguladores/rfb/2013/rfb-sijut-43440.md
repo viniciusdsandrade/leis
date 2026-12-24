@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43440/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43440"
-sha256_texto: "f0add81c2fee78cbd850aed0c7cd9801eaa737df6598d7d5d5791368f1216e73"
+sha256_texto: "51a507b195558ccbb8d7c20b06ef1addfcaa26f2bfb88a40a1f72670cddd0e7b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 106, de 28 de junho de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 540 (quinhentos e quarenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo VINHO, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>420</p>    </td>    <td>    <p>70</p>    </td>    <td>    <p>PICCOLO    BANFI</p>    </td>    <td>    <p>Vinho Argentino, Conclave Premium Malbec, em caixas    com 6 garrafas de 750 ml, Safra 2012 - Alc. 14.8%</p>    </td>   </tr>   <tr>    <td>    <p>120</p>    </td>    <td>    <p>20</p>    </td>    <td>    <p>PICCOLO    BANFI</p>    </td>    <td>    <p>Vinho Argentino, Conclave Gran Corte Blend de    Malbec, em caixas com 6 garrafas de 750 ml, Safra 2010 – Alc. 14.8%</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 420 | 70 | PICCOLO BANFI | Vinho Argentino, Conclave Premium Malbec, em caixas com 6 garrafas de 750 ml, Safra 2012 - Alc. 14.8% |
+| 120 | 20 | PICCOLO BANFI | Vinho Argentino, Conclave Gran Corte Blend de Malbec, em caixas com 6 garrafas de 750 ml, Safra 2010 – Alc. 14.8% |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

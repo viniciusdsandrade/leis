@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 15.793 e 15.795</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2280868</p></td><td><p>Hospital e Maternidade Codrato de Vilhena - Irmandade da Santa Misericórdia de Angra dos Reis - Angra dos Reis/RJ</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>05</p></td></tr></table>
+| Proposta SAIPS 15.793 e 15.795 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2280868 | Hospital e Maternidade Codrato de Vilhena - Irmandade da Santa Misericórdia de Angra dos Reis - Angra dos Reis/RJ |  |
+| Leito: 26.01 Adulto |  | 05 |
 
 **Art. 2º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo I, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 15.793</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2280868</p></td><td><p>Hospital e Maternidade Codrato de Vilhena - Irmandade da Santa Misericórdia de Angra dos Reis - Angra dos Reis/RJ</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.96 Adulto</p></td><td><p></p></td><td><p>04</p></td></tr></table>
+| Proposta SAIPS 15.793 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2280868 | Hospital e Maternidade Codrato de Vilhena - Irmandade da Santa Misericórdia de Angra dos Reis - Angra dos Reis/RJ |  |
+| Leito: 26.96 Adulto |  | 04 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS - Título X, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

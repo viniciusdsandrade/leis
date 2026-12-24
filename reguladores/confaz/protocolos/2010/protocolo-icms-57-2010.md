@@ -70,15 +70,27 @@ c) “ALQ intra” é o coeficiente correspondente à alíquota prevista para as
 
 I - quando a MVA ST original corresponder ao percentual de 38,24% (trinta e oito inteiros e vinte e quatro centésimos por cento):
 
-<table><tr><td colspan="3">     <p>      MVA Ajustada conforme alíquota interna no Estado de    destino     </p>    </td>   </tr><tr><td>     <p>      12%     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>   </tr><tr><td>     <p>      38,24%     </p>    </td>    <td>     <p>      46,57%     </p>    </td>    <td>     <p>      48,36%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">MVA Ajustada conforme alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td>38,24%</td><td>46,57%</td><td>48,36%</td></tr>
+</table>
 
 II - quando a MVA ST original corresponder ao percentual de 41,38% (quarenta e um inteiros e trinta e oito centésimos por cento):
 
-<table><tr><td colspan="3">     <p>      MVA Ajustada conforme alíquota interna no Estado de    destino     </p>    </td>   </tr><tr><td>     <p>      12%     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>   </tr><tr><td>     <p>      41,38%     </p>    </td>    <td>     <p>      49,90%     </p>    </td>    <td>     <p>      51,72%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">MVA Ajustada conforme alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td>41,38%</td><td>49,90%</td><td>51,72%</td></tr>
+</table>
 
 III - quando a MVA ST original corresponder ao percentual de 33% (trinta e três por cento):
 
-<table><tr><td colspan="3">     <p>      MVA Ajustada conforme alíquota interna no Estado de    destino     </p>    </td>   </tr><tr><td>     <p>      12%     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>   </tr><tr><td>     <p>      33,00%     </p>    </td>    <td>     <p>      41,01%     </p>    </td>    <td>     <p>      42,73%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">MVA Ajustada conforme alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td>33,00%</td><td>41,01%</td><td>42,73%</td></tr>
+</table>
 
 IV - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do *caput* desta cláusula.
 
@@ -106,7 +118,22 @@ II - ao Estado de Minas Gerais, a partir da data prevista em decreto do Poder Ex
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td colspan="3">      <p>       MVA (%) ORIGINAL      </p>     </td>    </tr><tr><td>      <p>       CÓDIGO NCM      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       LISTA NEGATIVA      </p>     </td>     <td>      <p>       LISTA POSITIVA      </p>     </td>     <td>      <p>       LISTA NEUTRA      </p>     </td>    </tr><tr><td>      <p>       30.02      </p>     </td>     <td>      <p>       Anti-soro, outras frações do sangue, produtos    imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para    medicina humana; outros, exceto para medicina veterinária      </p>     </td>     <td>      <p>       33,00      </p>     </td>     <td>      <p>       38,24      </p>     </td>     <td>      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td colspan="3">      <p>       MVA (%) ORIGINAL      </p>     </td>    </tr><tr><td>      <p>       CÓDIGO NCM      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       LISTA NEGATIVA      </p>     </td>     <td>      <p>       LISTA POSITIVA      </p>     </td>     <td>      <p>       LISTA NEUTRA      </p>     </td>    </tr><tr><td>      <p>       30.03      </p>     </td>     <td>      <p>       Medicamentos, exceto para uso veterinário      </p>     </td>     <td>      <p>       33,00      </p>     </td>     <td>      <p>       38,24      </p>     </td>     <td>      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       30.04      </p>     </td>     <td>      <p>       Medicamentos, exceto para uso veterinário      </p>     </td>     <td>      <p>       33,00      </p>     </td>     <td>      <p>       38,24      </p>     </td>     <td>      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       30.05      </p>     </td>     <td>      <p>       Pastas (“ouates”), gazes, ataduras e artigos    análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou    recobertos de substâncias famacêuticas ou acondicionados para venda a retalho    para usos medicinais, cirúrgicos ou dentários      </p>     </td>     <td>      <p>       33,00      </p>     </td>     <td>      <p>       38,24      </p>     </td>     <td>      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       3006.60.00      </p>     </td>     <td>      <p>       Preparações químicas contraceptivas à base de hormônios,    de outros produtos da posição 29.37 ou de espermicidas      </p>     </td>     <td>      <p>       33,00      </p>     </td>     <td>      <p>       38,24      </p>     </td>     <td>      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       29.36      </p>     </td>     <td>      <p>       Provitaminas e vitaminas      </p>     </td>     <td colspan="3">      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       9018.31      </p>     </td>     <td>      <p>       Seringas, mesmo com agulhas      </p>     </td>     <td colspan="3">      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       9018.32.1      </p>     </td>     <td>      <p>       Agulhas para seringas      </p>     </td>     <td colspan="3">      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       3926.90 ou      </p>      <p>       9018.90.99      </p>     </td>     <td>      <p>       Contraceptivos (dispositivos intra-uterinos - DIU)      </p>     </td>     <td colspan="3">      <p>       41,38      </p>     </td>    </tr><tr><td>      <p>       4015.11.00      </p>      <p>       4015.19.00      </p>     </td>     <td>      <p>       Luvas cirúrgicas e luvas de procedimento      </p>     </td>     <td colspan="3">      <p>       41,38      </p>     </td>    </tr></table>
+<table>
+<tr><td></td><td></td><td colspan="3">MVA (%) ORIGINAL</td></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>LISTA NEGATIVA</td><td>LISTA POSITIVA</td><td>LISTA NEUTRA</td></tr>
+<tr><td>30.02</td><td>Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td></td><td></td><td colspan="3">MVA (%) ORIGINAL</td></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>LISTA NEGATIVA</td><td>LISTA POSITIVA</td><td>LISTA NEUTRA</td></tr>
+<tr><td>30.03</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>30.04</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>30.05</td><td>Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>3006.60.00</td><td>Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>29.36</td><td>Provitaminas e vitaminas</td><td colspan="3">41,38</td></tr>
+<tr><td>9018.31</td><td>Seringas, mesmo com agulhas</td><td colspan="3">41,38</td></tr>
+<tr><td>9018.32.1</td><td>Agulhas para seringas</td><td colspan="3">41,38</td></tr>
+<tr><td>3926.90 ou<br>9018.90.99</td><td>Contraceptivos (dispositivos intra-uterinos - DIU)</td><td colspan="3">41,38</td></tr>
+<tr><td>4015.11.00<br>4015.19.00</td><td>Luvas cirúrgicas e luvas de procedimento</td><td colspan="3">41,38</td></tr>
+</table>
 
 RETIFICAÇÃO
 
@@ -116,13 +143,15 @@ No Protocolo ICMS **57** /10, de 26 de março de 2010, publicado no DOU de 30 de
 
 **onde se lê:** “...
 
-<table><tr><td>     <p>      015.11 00     </p>     <p>      4015. 19.00     </p>    </td>    <td>     <p>      Luvas cirúrgicas e luvas de procedimento     </p>    </td>    <td>     <p>      41,38     </p>    </td>   </tr></table>
+| 015.11 00<br>4015. 19.00 | Luvas cirúrgicas e luvas de procedimento | 41,38 |
+| --- | --- | --- |
 
 ...”,
 
 **leia-se:** “...
 
-<table><tr><td>     <p>      4015.11 00     </p>     <p>      4015. 19.00     </p>    </td>    <td>     <p>      Luvas cirúrgicas e luvas de procedimento     </p>    </td>    <td>     <p>      41,38     </p>    </td>   </tr></table>
+| 4015.11 00<br>4015. 19.00 | Luvas cirúrgicas e luvas de procedimento | 41,38 |
+| --- | --- | --- |
 
 ...”.
 

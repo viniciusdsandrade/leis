@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61977/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61977/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61977"
-sha256_texto: "fe695f6b3f8ee1684777fc53f5835632a3373f7acda72aa64a8d16853c4bd92d"
+sha256_texto: "7697b77d0b3074ef44a3033f2b6a6d4b84ce86ba3a213ad25185b1c54728a05c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 11, de 13 de março de 2015
@@ -43,4 +43,7 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>00856722000142</p>  		</td>  		<td>  			<p>PORTAS  			IPC DO BRASIL IND E COM E DISTRIBUICAO LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27970557000101</p>  		</td>  		<td>  			<p>IPC-INSTALADORA  			E INFORMATICA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31642663000133</p>  		</td>  		<td>  			<p>JANGADA  			DE OURO COMERCIO DE PEIXES LTDA - ME</p>  		</td>  	</tr>  </table>
+| 00856722000142 | PORTAS IPC DO BRASIL IND E COM E DISTRIBUICAO LTDA - EPP |
+| --- | --- |
+| 27970557000101 | IPC-INSTALADORA E INFORMATICA LTDA - ME |
+| 31642663000133 | JANGADA DE OURO COMERCIO DE PEIXES LTDA - ME |

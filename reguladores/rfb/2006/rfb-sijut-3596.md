@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3596/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3596"
-sha256_texto: "220014b53fd66f25af9c3504ee94665c8b5a5dad0340fe0f87a8eb426701c4ea"
+sha256_texto: "5801f3854b66576c87e9802b790e0bdcbc1f3f128ea10d7420b63925cf2c3dbe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 10, de 30 de janeiro de 2006
@@ -37,4 +37,7 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-M YES RED SOFT 21/09/2005 III-M YES BLUE SOFT 21/09/2005
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL </p>    </td>     <td>    <p>MARCA    COMERCIAL </p>    </td>    <td>    <p>VERSÃO </p>    </td>    <td>    <p>VIGÊNCIA </p>     </td>    </tr>   <tr>    <td>    <p>III-M </p>    </td>    <td>    <p>YES </p>     </td>    <td>    <p>RED SOFT </p>    </td>    <td>    <p>21/09/2005 </p>    </td>    </tr>    <tr>    <td>    <p>III-M </p>    </td>    <td>    <p>YES </p>    </td>    <td>     <p>BLUE SOFT </p>    </td>    <td>    <p>21/09/2005 </p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-M | YES | RED SOFT | 21/09/2005 |
+| III-M | YES | BLUE SOFT | 21/09/2005 |

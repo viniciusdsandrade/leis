@@ -29,7 +29,13 @@ considerando a Resolução - RE n° 392, de 20 de fevereiro de 2018; resolve:
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para Extensão de Autorização para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Organismo Auditor: NCC Certificações do Brasil Ltda.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: 360 Orosimbo Maia Avenue, Suites 101 to 114 and 211 to 215</p><p>Campinas, Sao Paulo 13010-211 - Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do Processo SEI: 25351.813820/2024-91</p></td>     </tr>    </tbody>   </table>
+Nome do Organismo Auditor: NCC Certificações do Brasil Ltda.
+
+Endereço: 360 Orosimbo Maia Avenue, Suites 101 to 114 and 211 to 215
+
+Campinas, Sao Paulo 13010-211 - Brasil
+
+Nº do Processo SEI: 25351.813820/2024-91
 
 **Art. 2°** O Organismo Auditor autorizado deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação.
 

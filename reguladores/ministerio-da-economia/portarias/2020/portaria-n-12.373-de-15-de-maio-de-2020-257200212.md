@@ -35,6 +35,17 @@ CRISTIANO ROCHA HECKERT
 
 Quadro Demonstrativo das GSISTE distribuídas aos Órgãos Central, Setoriais e Seccionais do Sistema de Organização e Inovação Institucional - SIORG
 
-<table><tr></tr><tr><td><p>ÓRGÃO</p></td><td><p>NÍVEL SUPERIOR</p></td><td><p>NÍVEL INTERMEDIÁRIO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>1. Órgão Central*</p></td><td><p>38</p></td><td><p>37</p></td><td><p>75</p></td></tr><tr><td><p>2. Órgãos Setoriais</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2.1 Advocacia-Geral da União</p></td><td><p>3</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>2.2 Ministério da Cidadania</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>2.3 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>2.4 Ministério da Educação</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>2.5 Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>2.6 Ministério das Relações Exteriores</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>2.7 Ministério do Meio Ambiente</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>47</p></td><td><p>37</p></td><td><p>84</p></td></tr></table>
+| ÓRGÃO | NÍVEL SUPERIOR | NÍVEL INTERMEDIÁRIO | TOTAL |
+| --- | --- | --- | --- |
+| 1. Órgão Central\* | 38 | 37 | 75 |
+| 2. Órgãos Setoriais |  |  |  |
+| 2.1 Advocacia-Geral da União | 3 | 0 | 3 |
+| 2.2 Ministério da Cidadania | 1 | 0 | 1 |
+| 2.3 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 1 | 0 | 1 |
+| 2.4 Ministério da Educação | 1 | 0 | 1 |
+| 2.5 Ministério da Mulher, da Família e dos Direitos Humanos | 1 | 0 | 1 |
+| 2.6 Ministério das Relações Exteriores | 1 | 0 | 1 |
+| 2.7 Ministério do Meio Ambiente | 1 | 0 | 1 |
+| TOTAL | 47 | 37 | 84 |
 
 \* Quantitativo máximo de servidores aos quais poderá ser concedida GSISTE no órgão central, incluídos servidores no Gabinete do Ministro e na Secretaria-Executiva do Ministério ao qual o órgão central esteja vinculado, conforme o Anexo III do Decreto nº 9.058, de 2017.

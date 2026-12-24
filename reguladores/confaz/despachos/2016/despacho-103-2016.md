@@ -27,18 +27,34 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>CASA DE SOFTWARE S/A</p> </td> <td> <p> </p> <p>23.326.549/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1062016, nome: Sistema de Venda de Passagens, versão: 18, código MD5:</p> <p>41D00B0C4541ED3B162659FCBCE0D741 *VPECF</p> </td> </tr><tr><td> <p> </p> <p>BRITTO AVELINO SISTEMAS LTDA</p> </td> <td> <p> </p> <p>02.986.672/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0962016, nome: ACS PDV, versão: 6.0, código MD5: 0EFD438E2B867752408D1AC3317395C8 *PDV</p> </td> </tr><tr><td> <p> </p> <p>ZANTHUS COMÉRCIO E SERVIÇOS LTDA</p> </td> <td> <p> </p> <p>50.245.869/0001-74</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1122016, nome: Zeus Frente de Loja, versão: 1.12W, código MD5:</p> <p>994E055E960902ADB2AFFA5C0E84D693 *W_PAF</p> </td> </tr><tr><td> <p> </p> <p>ZANTHUS COMERCIO E SERVIÇOS LTDA</p> </td> <td> <p> </p> <p>50.245.869/0001-74</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1132016, nome: Zeus Frente de Loja, versão: 1.12, código MD5:</p> <p>3865ADA0AFA6B0E69C3505A64395D092 *LNX_PAF</p> </td> </tr><tr><td> <p> </p> <p>INTERSOTIS COMERCIO E DESENVOLVIMENTO DE SISTEMAS LTDA-ME</p> </td> <td> <p> </p> <p>15.146.535/0001-42</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0372016, nome: ISOTIS-PDV, versão: 7.0, código MD5:</p> <p>1043B616335A7A46147ECAD63D95FBE5</p> <p>* SOTISPDV</p> </td> </tr><tr><td> <p> </p> <p>ATECK INFORMATICA LTDA</p> </td> <td> <p> </p> <p>07.551.186/0001-16</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1092016, nome: Percent Desktop, versão: 6.0, código MD5:</p> <p>14CC8E63C8597B07F994A0D33FDC143D *POS</p> </td> </tr><tr><td> <p> </p> <p>GETWAY AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p> </p> <p>61.701.363/0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0942016, nome: GWPDV, versão: 6.5, código MD5: 8117C93C2F77078DD329F3210CB990BE *GWPDV</p> </td> </tr><tr><td> <p> </p> <p>GETWAY AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p> </p> <p>61.701.363/0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1002016, nome: GWPDVSAMBA, versão: 2.0, código MD5:</p> <p>AE1B71006CB999AC2AA65D6B390537F8 *GWPDVSAMBA</p> </td> </tr><tr><td> <p> </p> <p>GETWAY AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p> </p> <p>61.701.363/0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0982016, nome: GWPDVSC, versão: 1.0, código MD5: 1C6B237913FF19C1903AABAB9A461D94 *GWPDVSC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CASA DE SOFTWARE S/A | 23.326.549/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL1062016, nome: Sistema de Venda de Passagens, versão: 18, código MD5:<br>41D00B0C4541ED3B162659FCBCE0D741 \*VPECF |
+| BRITTO AVELINO SISTEMAS LTDA | 02.986.672/0001-43 | Laudo de Análise Funcional PAF-ECF número: POL0962016, nome: ACS PDV, versão: 6.0, código MD5: 0EFD438E2B867752408D1AC3317395C8 \*PDV |
+| ZANTHUS COMÉRCIO E SERVIÇOS LTDA | 50.245.869/0001-74 | Laudo de Análise Funcional PAF-ECF número: POL1122016, nome: Zeus Frente de Loja, versão: 1.12W, código MD5:<br>994E055E960902ADB2AFFA5C0E84D693 \*W\_PAF |
+| ZANTHUS COMERCIO E SERVIÇOS LTDA | 50.245.869/0001-74 | Laudo de Análise Funcional PAF-ECF número: POL1132016, nome: Zeus Frente de Loja, versão: 1.12, código MD5:<br>3865ADA0AFA6B0E69C3505A64395D092 \*LNX\_PAF |
+| INTERSOTIS COMERCIO E DESENVOLVIMENTO DE SISTEMAS LTDA-ME | 15.146.535/0001-42 | Laudo de Análise Funcional PAF-ECF número: POL0372016, nome: ISOTIS-PDV, versão: 7.0, código MD5:<br>1043B616335A7A46147ECAD63D95FBE5<br>\* SOTISPDV |
+| ATECK INFORMATICA LTDA | 07.551.186/0001-16 | Laudo de Análise Funcional PAF-ECF número: POL1092016, nome: Percent Desktop, versão: 6.0, código MD5:<br>14CC8E63C8597B07F994A0D33FDC143D \*POS |
+| GETWAY AUTOMAÇÃO COMERCIAL LTDA | 61.701.363/0001-49 | Laudo de Análise Funcional PAF-ECF número: POL0942016, nome: GWPDV, versão: 6.5, código MD5: 8117C93C2F77078DD329F3210CB990BE \*GWPDV |
+| GETWAY AUTOMAÇÃO COMERCIAL LTDA | 61.701.363/0001-49 | Laudo de Análise Funcional PAF-ECF número: POL1002016, nome: GWPDVSAMBA, versão: 2.0, código MD5:<br>AE1B71006CB999AC2AA65D6B390537F8 \*GWPDVSAMBA |
+| GETWAY AUTOMAÇÃO COMERCIAL LTDA | 61.701.363/0001-49 | Laudo de Análise Funcional PAF-ECF número: POL0982016, nome: GWPDVSC, versão: 1.0, código MD5: 1C6B237913FF19C1903AABAB9A461D94 \*GWPDVSC |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SOLUTION DESENVOLVIMENTO DE SOFTWARE LTDA</p> </td> <td> <p> </p> <p>09.559.678/0001-83</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0122016R1, nome: SOLUTION FRENTE DE LOJA , versão: 1.10.1 , código MD5:</p> <p>CC858E7C7CF7B10D0E5374F24FB9D573</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOLUTION DESENVOLVIMENTO DE SOFTWARE LTDA | 09.559.678/0001-83 | Laudo de Análise Funcional PAF-ECF número: FAE0122016R1, nome: SOLUTION FRENTE DE LOJA , versão: 1.10.1 , código MD5:<br>CC858E7C7CF7B10D0E5374F24FB9D573 |
 
 3\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>JOSÉ LÚCIO MEES &amp; CIA LTDA.</p> </td> <td> <p> </p> <p>03.377.096/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FSO0042016, nome: Titan PAF-ECF, versão:3.32.01, código MD5:</p> <p>CFEDB737A0FC31AD08BBAD7F417FE4B8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JOSÉ LÚCIO MEES &amp; CIA LTDA. | 03.377.096/0001-08 | Laudo de Análise Funcional PAF-ECF número: FSO0042016, nome: Titan PAF-ECF, versão:3.32.01, código MD5:<br>CFEDB737A0FC31AD08BBAD7F417FE4B8 |
 
 4\. UNIVERSIDADE CATÓLICA DOM BOSCO – UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>HELIO DA SILVA RODRIGUES - ME</p> </td> <td> <p> </p> <p>17.589.266/0001-14</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UDB0052016, nome: GSMPDV, versão: 1.00, código MD5: 713be160fd202ed018f46367269f2b6f</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HELIO DA SILVA RODRIGUES - ME | 17.589.266/0001-14 | Laudo de Análise Funcional PAF-ECF número: UDB0052016, nome: GSMPDV, versão: 1.00, código MD5: 713be160fd202ed018f46367269f2b6f |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

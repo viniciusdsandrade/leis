@@ -31,4 +31,6 @@ Des. WALDIR LEÔNCIO JÚNIOR
 
 ## Anexo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Localização - CJ</p></td>      <td rowspan="1" colspan="1"><p>Nível - CJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessoria Técnica da Secretaria de Tecnologia da Informação - ATSETI</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>    </tbody>   </table>
+| item | Localização - CJ | Nível - CJ |
+| --- | --- | --- |
+| 1 | Assessoria Técnica da Secretaria de Tecnologia da Informação - ATSETI | CJ-01 |

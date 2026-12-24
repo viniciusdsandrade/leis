@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55829/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55829/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55829"
-sha256_texto: "5ad87549c6da4b5ca91d6381cc37fdabe5bc4178375aeba0cbb750cf99c61327"
+sha256_texto: "31331efe998cf2c3e99b5caefe92a7bea653b97d524f5e14d46bf82fbe16a173"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 169, de 2 de setembro de 2014
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso das atribui
 
 **Art. 2º** Tributariamente ineficazes os documentos emitidos por esta empresa, a partir da data informada.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>DATA  				DE INAPTIDÃO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GAMA-SUL  				AUTO PECAS LTDA - ME</p>  			</td>  			<td>  				<p>11.047.717/0001-05</p>  			</td>  			<td>  				<p>12457.016539/2010-81</p>  			</td>  			<td>  				<p>09/04/2010</p>  			</td>  		</tr>  	</table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE INAPTIDÃO |
+| --- | --- | --- | --- |
+| GAMA-SUL AUTO PECAS LTDA - ME | 11.047.717/0001-05 | 12457.016539/2010-81 | 09/04/2010 |
 
 RAFAEL RODRIGUES DOLZAN

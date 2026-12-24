@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>GUARUJÁ</p></td><td><p>HOSPITAL SANTO AMARO</p></td><td><p>2754843</p></td><td><p>MUNICIPAL</p></td><td><p>4.312.999,90</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 351870 | GUARUJÁ | HOSPITAL SANTO AMARO | 2754843 | MUNICIPAL | 4.312.999,90 |

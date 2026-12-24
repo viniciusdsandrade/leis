@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3635/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3635/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3635"
-sha256_texto: "a8facfd7e9163d16026364207cfe4bfb7b257b57fe49440cfdf2a8e139f6a677"
+sha256_texto: "647e061b0ffea8479006eb53f0c85ad5ec9dce6cfe7a63b86fa51a125a6cad40"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 11, de 7 de abril de 2003
@@ -31,4 +31,54 @@ ANEXO ÚNICO
 
 Nome do veículo: Iveco Daily 49.12 Maxivan Versão: microônibus Capacidade de transporte: 16 (dezesseis) e 19 (dezenove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.800 cm³ Marca: IVECO Fabricante: Iveco Fiat do Brasil Ltda. Ano/modelo: 2003 Nome do veículo: Iveco Daily 49.12 Maxivan S Versão: ônibus Capacidade de transporte: 22 (vinte e duas) e 23 (vinte e três) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.800 cm³ Marca: IVECO Fabricante: Iveco Fiat do Brasil Ltda. Ano/modelo: 2003 Nome do veículo: Iveco Daily 40.12 Maxivan Versão: microônibus Capacidade de transporte: 13 (treze), 14 (quatorze), 16 (dezesseis), 17 (dezessete), 18 (dezoito) e 20 (vinte) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.800 cm³ Marca: IVECO Fabricante: Iveco Fiat do Brasil Ltda. Ano/modelo: 2003
 
-<table>    <tbody><tr>    <td>    <p>Nome do    veículo: Iveco Daily 49.12 Maxivan </p>    <p>Versão:    microônibus</p>    <p>Capacidade de    transporte: 16 (dezesseis) e 19 (dezenove) pessoas sentadas, incluindo    o condutor</p>    <p>Tipo de    Ignição: por compressão a diesel</p>     <p>Cilindradas:    2.800 cm³</p>    <p>Marca: IVECO</p>    <p>Fabricante:    Iveco Fiat do Brasil Ltda.</p>    <p>Ano/modelo: 2003</p>    </td>    </tr>   <tr>     <td>    <p>Nome do    veículo: Iveco Daily 49.12 Maxivan S </p>    <p>Versão:    ônibus</p>    <p>Capacidade de    transporte: 22 (vinte e duas) e 23 (vinte e três)</p>    <p>pessoas    sentadas, incluindo o condutor</p>    <p>Tipo de    Ignição: por compressão a diesel</p>     <p>Cilindradas:    2.800 cm³</p>    <p>Marca: IVECO</p>    <p>Fabricante:    Iveco Fiat do Brasil Ltda.</p>    <p>Ano/modelo:    2003</p>    </td>    </tr>   <tr>     <td>    <p>Nome do    veículo: Iveco Daily 40.12 Maxivan </p>    <p>Versão:    microônibus</p>    <p>Capacidade de    transporte: 13 (treze), 14 (quatorze), 16 (dezesseis),</p>    <p>17    (dezessete), 18 (dezoito) e 20 (vinte) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de    Ignição: por compressão a diesel</p>     <p>Cilindradas:    2.800 cm³</p>    <p>Marca: IVECO</p>    <p>Fabricante:    Iveco Fiat do Brasil Ltda.</p>    <p>Ano/modelo:    2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Iveco Daily 49.12 Maxivan
+
+Versão: microônibus
+
+Capacidade de transporte: 16 (dezesseis) e 19 (dezenove) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800 cm³
+
+Marca: IVECO
+
+Fabricante: Iveco Fiat do Brasil Ltda.
+
+Ano/modelo: 2003
+
+Nome do veículo: Iveco Daily 49.12 Maxivan S
+
+Versão: ônibus
+
+Capacidade de transporte: 22 (vinte e duas) e 23 (vinte e três)
+
+pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800 cm³
+
+Marca: IVECO
+
+Fabricante: Iveco Fiat do Brasil Ltda.
+
+Ano/modelo: 2003
+
+Nome do veículo: Iveco Daily 40.12 Maxivan
+
+Versão: microônibus
+
+Capacidade de transporte: 13 (treze), 14 (quatorze), 16 (dezesseis),
+
+17 (dezessete), 18 (dezoito) e 20 (vinte) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800 cm³
+
+Marca: IVECO
+
+Fabricante: Iveco Fiat do Brasil Ltda.
+
+Ano/modelo: 2003

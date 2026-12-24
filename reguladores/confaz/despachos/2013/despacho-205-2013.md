@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>HARPA TECNOLOGIA LTDA ME</p> </td> <td> <p>14.030.336/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2242013, nome: HARPA PAF-ECF, versão: 1.0.0.1, código: MD-5: DE11C9D29B67BF40D60A8C62024AD80E *PAFECF</p> </td> </tr><tr><td> <p>INTERAÇÃO TECNOLOGIA DA INFORMAÇÃO LTDA.</p> </td> <td> <p>07.267.078/0001-16</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2512013, nome: Interação ECF, versão: 1.0.0.0, código: MD-5: 351E6747A1E3ACC1E3407566BB4FC789 *Caixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HARPA TECNOLOGIA LTDA ME | 14.030.336/0001-01 | Laudo de Análise Funcional de PAF-ECF número: POL2242013, nome: HARPA PAF-ECF, versão: 1.0.0.1, código: MD-5: DE11C9D29B67BF40D60A8C62024AD80E \*PAFECF |
+| INTERAÇÃO TECNOLOGIA DA INFORMAÇÃO LTDA. | 07.267.078/0001-16 | Laudo de Análise Funcional de PAF-ECF número: POL2512013, nome: Interação ECF, versão: 1.0.0.0, código: MD-5: 351E6747A1E3ACC1E3407566BB4FC789 \*Caixa |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

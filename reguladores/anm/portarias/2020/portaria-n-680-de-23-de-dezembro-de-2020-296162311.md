@@ -29,7 +29,20 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE MINERAÇÃO - ANM, no uso das atri
 
 CALENDÁRIO DE REUNIÕES ORDINÁRIAS PÚBLICAS DA DIRETORIA COLEGIADA DA ANM NO ANO DE 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Dia da Reunião</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>    </tbody>   </table>
+| Mês | Dia da Reunião |
+| --- | --- |
+| Janeiro | 20 |
+| Fevereiro | 24 |
+| Março | 24 |
+| Abril | 28 |
+| Maio | 26 |
+| Junho | 23 |
+| Julho | 21 |
+| Agosto | 25 |
+| Setembro | 22 |
+| Outubro | 20 |
+| Novembro | 24 |
+| Dezembro | 15 |
 
 VICTOR HUGO FRONER BICCA
 

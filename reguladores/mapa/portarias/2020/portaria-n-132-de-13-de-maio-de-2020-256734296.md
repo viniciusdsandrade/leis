@@ -57,4 +57,38 @@ Substituto
 
 RELAÇÃO NOMINAL DAS EMBARCAÇÕES HABILITADAS NA MODALIDADE CERCO/TRAINEIRA, EM ORDEM ALFABÉTICA E COM O RESPECTIVO NÚMERO DE SORTEIO.
 
-<table><tr></tr><tr><td><p><strong>Nº DO SORTEIO</strong></p></td><td><p>EMBARCAÇÃO</p></td><td><p>PROPRIETÁRIO/REPRESENTANTE LEGAL</p></td><td><p>Nº TIE OU PRPM</p></td></tr><tr><td><p>01</p></td><td><p>ABRIGO DOS REIS I</p></td><td><p>WILSON SERAFIM DOS REIS</p></td><td><p>382-005336-1</p></td></tr><tr><td><p>02</p></td><td><p>AGUIA DOURADA III</p></td><td><p>MARIA IVANI PERCIAVALLE</p></td><td><p>443-008112-3</p></td></tr><tr><td><p>03</p></td><td><p>ATENA F</p></td><td><p>LIZETI FERREIRA</p></td><td><p>443-012163-0</p></td></tr><tr><td><p>04</p></td><td><p>CLARA C</p></td><td><p>MILE ADMINISTRADORA DE BENS LTDA-ME</p></td><td><p>441-008900-5</p></td></tr><tr><td><p>05</p></td><td><p>DOLORES MARTINS</p></td><td><p>RAFAELLA OLIVEIRA DINIZ DE CARVALHO</p></td><td><p>382-293646-4</p></td></tr><tr><td><p>06</p></td><td><p>DOM MANOEL VII</p></td><td><p>LAGO PESCA INDÚSTRIA E COMÉRCIO DE PESCADOS LTDA</p></td><td><p>441-014055-8</p></td></tr><tr><td><p>07</p></td><td><p>DOM RODRIGO</p></td><td><p>GUSTAVO ROCHA MEINTANIS</p></td><td><p>381-021471-0</p></td></tr><tr><td><p>08</p></td><td><p>ELLEN M</p></td><td><p>WANDERLEY ANTÔNIO KUHN</p></td><td><p>443-010192-2</p></td></tr><tr><td><p>09</p></td><td><p>FERREIRA XV</p></td><td><p>FEMEPE CAPTURA, COMERCIALIZAÇÃO E INDÚSTRIA DE PESCADOS LTDA</p></td><td><p>443-007928-5</p></td></tr><tr><td><p>10</p></td><td><p>FERREIRA XVI</p></td><td><p>JUCÉLIA FERREIRA</p></td><td><p>443-007929-3</p></td></tr><tr><td><p>11</p></td><td><p>FRANZESE II</p></td><td><p>LUIGI FRANZESE</p></td><td><p>381-022454-5</p></td></tr><tr><td><p>12</p></td><td><p>GAVIÃO PESCADOR III</p></td><td><p>GAVIÃO PESCADOR TRANSPORTES LTDA-ME</p></td><td><p>443-047430-3</p></td></tr><tr><td><p>13</p></td><td><p>HIROSHO I</p></td><td><p>VOLNEI JOSÉ DOS SANTOS</p></td><td><p>443-049395-2</p></td></tr><tr><td><p>14</p></td><td><p>IPE III A</p></td><td><p>IPE INDÚSTRIA E COMÉRCIO DE PESCADOS LTDA</p></td><td><p>443-006630-2</p></td></tr><tr><td><p>15</p></td><td><p>JOÃO GUILHERME</p></td><td><p>JOÃO BATISTA PEREIRA</p></td><td><p>382-667426-0</p></td></tr><tr><td><p>16</p></td><td><p>JOSE AUGUSTO IV</p></td><td><p>JOSÉ AUGUSTO DE CASTRO</p></td><td><p>381-007294-0</p></td></tr><tr><td><p>17</p></td><td><p>KOWALSKY IV</p></td><td><p>EVALDO KOWALSKY</p></td><td><p>443-007865-3</p></td></tr><tr><td><p>18</p></td><td><p>LAGUNA II A</p></td><td><p>JARDEL NUNES MENDES</p></td><td><p>443-009129-3</p></td></tr><tr><td><p>19</p></td><td><p>MARCOS ANTONIO F</p></td><td><p>MARCOS ANTONIO PEIXOTO DA FONSECA</p></td><td><p>443-010059-4</p></td></tr><tr><td><p>20</p></td><td><p>MARILIA I A</p></td><td><p>ORLANDO FERREIRA</p></td><td><p>443-008267-7</p></td></tr><tr><td><p>21</p></td><td><p>MATRIX A</p></td><td><p>MARCELO MONTEIRO DE SOUZA</p></td><td><p>443-011794-2</p></td></tr><tr><td><p>22</p></td><td><p>MENEZES F</p></td><td><p>MARGARETH MENEZES</p></td><td><p>384-007439-8</p></td></tr><tr><td><p>23</p></td><td><p>PRIMAVERA XX</p></td><td><p>AGNALDO HILTON DOS SANTOS</p></td><td><p>443-012215-6</p></td></tr><tr><td><p>24</p></td><td><p>RIO PESCA VII</p></td><td><p>LUIS ANDERSON DA COSTA</p></td><td><p>443-048336-1</p></td></tr><tr><td><p>25</p></td><td><p>SEIVAL III</p></td><td><p>JOSÉ GILVANIO BARRETO</p></td><td><p>445-005533-1</p></td></tr><tr><td><p>26</p></td><td><p>SIVIERO III</p></td><td><p>JOSÉ RICARDO SIVIERO</p></td><td><p>443-008255-3</p></td></tr><tr><td><p>27</p></td><td><p>TATIANA F</p></td><td><p>MAURICIO SHIGASI</p></td><td><p>443-010546-4</p></td></tr><tr><td><p>28</p></td><td><p>TRIMAR XIII</p></td><td><p>SERAFIM FERNANDO CABRAL MARQUES</p></td><td><p>401-058847-1</p></td></tr><tr><td><p>29</p></td><td><p>TRIMAR XVI</p></td><td><p>JOSÉ CONCA OTERO</p></td><td><p>443-048789-8</p></td></tr><tr><td><p>30</p></td><td><p>VELHO POCHO I</p></td><td><p>THOMÉ CRISTELO ESPOGEIRO</p></td><td><p>443-011752-7</p></td></tr><tr><td><p>31</p></td><td><p>VÔ JOÃO G2</p></td><td><p>SALOMÃO DE ABREU GONÇALVES</p></td><td><p>443-048791-0</p></td></tr><tr><td><p>32</p></td><td><p>VO PEDRO X</p></td><td><p>NELSON TEIXEIRA DA SILVA</p></td><td><p>443-008302-9</p></td></tr><tr><td><p>33</p></td><td><p>YAGO F</p></td><td><p>YAGO MENEZES PEIXOTO</p></td><td><p>443-009152-8</p></td></tr></table>
+| **Nº DO SORTEIO** | EMBARCAÇÃO | PROPRIETÁRIO/REPRESENTANTE LEGAL | Nº TIE OU PRPM |
+| --- | --- | --- | --- |
+| 01 | ABRIGO DOS REIS I | WILSON SERAFIM DOS REIS | 382-005336-1 |
+| 02 | AGUIA DOURADA III | MARIA IVANI PERCIAVALLE | 443-008112-3 |
+| 03 | ATENA F | LIZETI FERREIRA | 443-012163-0 |
+| 04 | CLARA C | MILE ADMINISTRADORA DE BENS LTDA-ME | 441-008900-5 |
+| 05 | DOLORES MARTINS | RAFAELLA OLIVEIRA DINIZ DE CARVALHO | 382-293646-4 |
+| 06 | DOM MANOEL VII | LAGO PESCA INDÚSTRIA E COMÉRCIO DE PESCADOS LTDA | 441-014055-8 |
+| 07 | DOM RODRIGO | GUSTAVO ROCHA MEINTANIS | 381-021471-0 |
+| 08 | ELLEN M | WANDERLEY ANTÔNIO KUHN | 443-010192-2 |
+| 09 | FERREIRA XV | FEMEPE CAPTURA, COMERCIALIZAÇÃO E INDÚSTRIA DE PESCADOS LTDA | 443-007928-5 |
+| 10 | FERREIRA XVI | JUCÉLIA FERREIRA | 443-007929-3 |
+| 11 | FRANZESE II | LUIGI FRANZESE | 381-022454-5 |
+| 12 | GAVIÃO PESCADOR III | GAVIÃO PESCADOR TRANSPORTES LTDA-ME | 443-047430-3 |
+| 13 | HIROSHO I | VOLNEI JOSÉ DOS SANTOS | 443-049395-2 |
+| 14 | IPE III A | IPE INDÚSTRIA E COMÉRCIO DE PESCADOS LTDA | 443-006630-2 |
+| 15 | JOÃO GUILHERME | JOÃO BATISTA PEREIRA | 382-667426-0 |
+| 16 | JOSE AUGUSTO IV | JOSÉ AUGUSTO DE CASTRO | 381-007294-0 |
+| 17 | KOWALSKY IV | EVALDO KOWALSKY | 443-007865-3 |
+| 18 | LAGUNA II A | JARDEL NUNES MENDES | 443-009129-3 |
+| 19 | MARCOS ANTONIO F | MARCOS ANTONIO PEIXOTO DA FONSECA | 443-010059-4 |
+| 20 | MARILIA I A | ORLANDO FERREIRA | 443-008267-7 |
+| 21 | MATRIX A | MARCELO MONTEIRO DE SOUZA | 443-011794-2 |
+| 22 | MENEZES F | MARGARETH MENEZES | 384-007439-8 |
+| 23 | PRIMAVERA XX | AGNALDO HILTON DOS SANTOS | 443-012215-6 |
+| 24 | RIO PESCA VII | LUIS ANDERSON DA COSTA | 443-048336-1 |
+| 25 | SEIVAL III | JOSÉ GILVANIO BARRETO | 445-005533-1 |
+| 26 | SIVIERO III | JOSÉ RICARDO SIVIERO | 443-008255-3 |
+| 27 | TATIANA F | MAURICIO SHIGASI | 443-010546-4 |
+| 28 | TRIMAR XIII | SERAFIM FERNANDO CABRAL MARQUES | 401-058847-1 |
+| 29 | TRIMAR XVI | JOSÉ CONCA OTERO | 443-048789-8 |
+| 30 | VELHO POCHO I | THOMÉ CRISTELO ESPOGEIRO | 443-011752-7 |
+| 31 | VÔ JOÃO G2 | SALOMÃO DE ABREU GONÇALVES | 443-048791-0 |
+| 32 | VO PEDRO X | NELSON TEIXEIRA DA SILVA | 443-008302-9 |
+| 33 | YAGO F | YAGO MENEZES PEIXOTO | 443-009152-8 |

@@ -25,7 +25,20 @@ O MINISTRO DE ESTADO DAS CIDADES, no uso das atribuições que lhe conferem os i
 
 "
 
-<table><tr></tr><tr><td><p>Etapa</p></td><td><p>Prazo</p></td></tr><tr><td><p>1º Turno</p></td><td><p></p></td></tr><tr><td><p>Início do prazo para cadastramento dos Entes Apoiadores e de propostas</p></td><td><p>12/03/2018</p></td></tr><tr><td><p>Data limite para inscrição de propostas</p></td><td><p>26/03/2018</p></td></tr><tr><td><p>Data limite para publicação de resultado de seleção</p></td><td><p>16/04/2018</p></td></tr><tr><td><p>Data limite para interposição de recurso</p></td><td><p>30/04/2018</p></td></tr><tr><td><p>Data limite para publicação do resultado final</p></td><td><p>30/07/2018</p></td></tr><tr><td><p>2º Turno</p></td><td><p></p></td></tr><tr><td><p>Início do prazo para cadastramento dos Entes Apoiadores e de propostas</p></td><td><p>27/03/2018</p></td></tr><tr><td><p>Data limite para inscrição de propostas</p></td><td><p>13/04/2018</p></td></tr><tr><td><p>Data limite para publicação de resultado de seleção</p></td><td><p>06/08/2018</p></td></tr><tr><td><p>Data limite para interposição de recurso</p></td><td><p>31/08/2018</p></td></tr><tr><td><p>Data limite para publicação do resultado final</p></td><td><p>28/09/2018</p></td></tr></table>
+| Etapa | Prazo |
+| --- | --- |
+| 1º Turno |  |
+| Início do prazo para cadastramento dos Entes Apoiadores e de propostas | 12/03/2018 |
+| Data limite para inscrição de propostas | 26/03/2018 |
+| Data limite para publicação de resultado de seleção | 16/04/2018 |
+| Data limite para interposição de recurso | 30/04/2018 |
+| Data limite para publicação do resultado final | 30/07/2018 |
+| 2º Turno |  |
+| Início do prazo para cadastramento dos Entes Apoiadores e de propostas | 27/03/2018 |
+| Data limite para inscrição de propostas | 13/04/2018 |
+| Data limite para publicação de resultado de seleção | 06/08/2018 |
+| Data limite para interposição de recurso | 31/08/2018 |
+| Data limite para publicação do resultado final | 28/09/2018 |
 
 "
 

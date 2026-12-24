@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/15144/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15144/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "15144"
-sha256_texto: "51adb04c8cac9ec123bd37a0b78ba02fcc6d3dbc3c3828b722742f58d363061c"
+sha256_texto: "9cb6b17dca4d3a72a258ab86e5484539bc4e1cec0f0a0b439ef379f38bc1ce41"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 263, de 20 de dezembro de 2002
@@ -67,12 +67,86 @@ Everardo Maciel
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td colspan="17">    <p><strong>1 - TIPO DE DECLARAÇÃO </strong>(ASSINALE    COM UM " X" A OPÇÃO DESEJADA)<strong>:</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="17">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> <strong>DTA</strong></p>    </td>    <td>    <p> </p>    </td>    <td>    <p><strong> MIC-DTA</strong></p>    </td>    <td>    <p> </p>    </td>    <td>    <p><strong> TIF-DTA</strong></p>    </td>    <td>    <p> </p>    </td>    <td colspan="2">    <p><strong> DTI</strong></p>    </td>    <td>    <p> </p>    </td>    <td colspan="3">    <p> <strong>DTT</strong></p>    </td>    <td>    <p> </p>    </td>    <td colspan="2">    <p><strong> DTC</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="17">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p> </p>    </td>    <td colspan="10">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p><strong>2 - BENEFICIÁRIO:</strong></p>    </td>    <td colspan="10">    <p><strong>3 - TRANSPORTADOR:</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p>NOME EMPRESARIAL</p>    </td>    <td colspan="10">    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p> </p>    </td>    <td colspan="10">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p> CNPJ</p>    </td>    <td colspan="10">    <p>CNPJ</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p> </p>    </td>    <td colspan="10">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p> </p>    </td>    <td colspan="10">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p><strong>4 - DADOS DO VEÍCULO:</strong></p>    </td>    <td colspan="10">    <p><strong>5 - DISPOSITIVOS DE SEGURANÇA APLICADOS:</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p>MARCA:  ___________________________________________________________</p>    <p>TIPO:  ___________________________________________________________</p>    <p>IDENTIFICAÇÃO:</p>    <p>___________________________________________________________</p>    <p>PLACA(S)/VAGÃO (Nº):</p>    <p>___________________________________________________________</p>    </td>    <td colspan="10">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="7">    <p> </p>    </td>    <td colspan="10">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="17">    <p><strong>6 - UNIDADES DA SRF ENVOLVIDAS NO TRÂNSITO:</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="9">    <p>UNIDADE DE ORIGEM (DESCRIÇÃO)</p>    </td>    <td colspan="4">    <p> CÓDIGO DA UNIDADE DE ORIGEM</p>    </td>    <td colspan="4">    <p>CÓDIGO DO RECINTO ALFANDEGADO</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="9">    <p> </p>    </td>    <td colspan="4">    <p> </p>    </td>    <td colspan="4">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="17">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="9">    <p>UNIDADE DE DESTINO (DESCRIÇÃO)</p>    </td>    <td colspan="4">    <p>CÓDIGO DA UNIDADE DE DESTINO</p>    </td>    <td colspan="4">    <p>CÓDIGO DO RECINTO ALFANDEGADO</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="9">    <p> </p>    </td>    <td colspan="4">    <p> </p>    </td>    <td colspan="4">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="17">    <p>  </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="17">    <p><strong>7 - MODALIDADE DE DTA </strong>(ASSINALE    COM UM " X" A OPÇÃO DESEJADA)<strong>:</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="12">    <p>CARGA SUJEITA A DESPACHO DE IMPORTAÇÃO ?</p>    </td>    <td colspan="2">    <p><strong>SIM</strong></p>    </td>    <td colspan="2">    <p> </p>    </td>    <td>    <p><strong>NÃO</strong></p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="12">    <p> COMUM (ACOBERTADO POR CONHECIMENTO E FATURA    COMERCIAL) ?</p>    </td>    <td colspan="2">    <p><strong>SIM</strong></p>    </td>    <td colspan="2">    <p> </p>    </td>    <td>    <p><strong>NÃO</strong> </p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="12">    <p> ESPECIAL (ACOBERTADO POR CONHECIMENTO E SEM FATURA    COMERCIAL) ?</p>    </td>    <td colspan="2">    <p><strong>SIM</strong></p>    </td>    <td colspan="2">    <p> </p>    </td>    <td>    <p><strong>NÃO</strong> </p>    </td>    <td><p> </p></td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td colspan="17"><strong>1 - TIPO DE DECLARAÇÃO</strong> (ASSINALE COM UM " X" A OPÇÃO DESEJADA)<strong>:</strong></td><td></td></tr>
+<tr><td colspan="17"></td><td></td></tr>
+<tr><td></td><td></td><td><strong>DTA</strong></td><td></td><td><strong>MIC-DTA</strong></td><td></td><td><strong>TIF-DTA</strong></td><td></td><td colspan="2"><strong>DTI</strong></td><td></td><td colspan="3"><strong>DTT</strong></td><td></td><td colspan="2"><strong>DTC</strong></td><td></td></tr>
+<tr><td colspan="17"></td><td></td></tr>
+<tr><td colspan="7"></td><td colspan="10"></td><td></td></tr>
+<tr><td colspan="7"><strong>2 - BENEFICIÁRIO:</strong></td><td colspan="10"><strong>3 - TRANSPORTADOR:</strong></td><td></td></tr>
+<tr><td colspan="7">NOME EMPRESARIAL</td><td colspan="10">NOME EMPRESARIAL</td><td></td></tr>
+<tr><td colspan="7"></td><td colspan="10"></td><td></td></tr>
+<tr><td colspan="7">CNPJ</td><td colspan="10">CNPJ</td><td></td></tr>
+<tr><td colspan="7"></td><td colspan="10"></td><td></td></tr>
+<tr><td colspan="7"></td><td colspan="10"></td><td></td></tr>
+<tr><td colspan="7"><strong>4 - DADOS DO VEÍCULO:</strong></td><td colspan="10"><strong>5 - DISPOSITIVOS DE SEGURANÇA APLICADOS:</strong></td><td></td></tr>
+<tr><td colspan="7">MARCA: ___________________________________________________________<br>TIPO: ___________________________________________________________<br>IDENTIFICAÇÃO:<br>___________________________________________________________<br>PLACA(S)/VAGÃO (Nº):<br>___________________________________________________________</td><td colspan="10"></td><td></td></tr>
+<tr><td colspan="7"></td><td colspan="10"></td><td></td></tr>
+<tr><td colspan="17"><strong>6 - UNIDADES DA SRF ENVOLVIDAS NO TRÂNSITO:</strong></td><td></td></tr>
+<tr><td colspan="9">UNIDADE DE ORIGEM (DESCRIÇÃO)</td><td colspan="4">CÓDIGO DA UNIDADE DE ORIGEM</td><td colspan="4">CÓDIGO DO RECINTO ALFANDEGADO</td><td></td></tr>
+<tr><td colspan="9"></td><td colspan="4"></td><td colspan="4"></td><td></td></tr>
+<tr><td colspan="17"></td><td></td></tr>
+<tr><td colspan="9">UNIDADE DE DESTINO (DESCRIÇÃO)</td><td colspan="4">CÓDIGO DA UNIDADE DE DESTINO</td><td colspan="4">CÓDIGO DO RECINTO ALFANDEGADO</td><td></td></tr>
+<tr><td colspan="9"></td><td colspan="4"></td><td colspan="4"></td><td></td></tr>
+<tr><td colspan="17"></td><td></td></tr>
+<tr><td colspan="17"><strong>7 - MODALIDADE DE DTA</strong> (ASSINALE COM UM " X" A OPÇÃO DESEJADA)<strong>:</strong></td><td></td></tr>
+<tr><td colspan="12">CARGA SUJEITA A DESPACHO DE IMPORTAÇÃO ?</td><td colspan="2"><strong>SIM</strong></td><td colspan="2"></td><td><strong>NÃO</strong></td><td></td></tr>
+<tr><td colspan="12">COMUM (ACOBERTADO POR CONHECIMENTO E FATURA COMERCIAL) ?</td><td colspan="2"><strong>SIM</strong></td><td colspan="2"></td><td><strong>NÃO</strong></td><td></td></tr>
+<tr><td colspan="12">ESPECIAL (ACOBERTADO POR CONHECIMENTO E SEM FATURA COMERCIAL) ?</td><td colspan="2"><strong>SIM</strong></td><td colspan="2"></td><td><strong>NÃO</strong></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>   <tr>    <td colspan="2">    <p><strong>8 - IDENTIFICAÇÃO DO CONHECIMENTO/CARGA:</strong></p>    </td>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td>    <p>NÚMERO DO CONHECIMENTO/NIC</p>    </td>    <td>    <p>PESO BRUTO (KG)</p>    </td>    <td>    <p>QTDE. VOLUMES</p>    </td>    <td>    <p>VALOR DAS FATURAS NA MOEDA NEGOCIADA</p>    </td>    <td>    <p>NÚMERO DAS FATURAS POR CONHECIMENTO</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2"><strong>8 - IDENTIFICAÇÃO DO CONHECIMENTO/CARGA:</strong></td><td colspan="3"></td></tr>
+<tr><td>NÚMERO DO CONHECIMENTO/NIC</td><td>PESO BRUTO (KG)</td><td>QTDE. VOLUMES</td><td>VALOR DAS FATURAS NA MOEDA NEGOCIADA</td><td>NÚMERO DAS FATURAS POR CONHECIMENTO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>   <tr>    <td colspan="3">    <p><strong>9- LOCAIS DE TRANSBORDO </strong>(CASO SEJA TRANSPORTE    MULTIMODAL)</p>    </td>   </tr>   <tr>    <td colspan="3">    <p>UNIDADE LOCAL/RECINTO ALFANDEGADO (INFORMAR SE COM OU SEM    MANIPULAÇÃO DA CARGA)</p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p><strong>10 - VIA DE TRANSPORTE:</strong></p>    </td>    <td>    <p><strong>11 - PRAZO DE CONCLUSÃO DO TRÂNSITO:</strong></p>    </td>   </tr>   <tr>    <td colspan="2">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p><strong>12 - DESCRIÇÃO DA ROTA:</strong></p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td colspan="2">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p><strong>13 - DESCRIÇÃO SUMÁRIA DA(S) MERCADORIA(S):</strong></p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p><strong>14 - DADOS COMPLEMENTARES:</strong></p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td colspan="3">    <p> </p>    </td>   </tr>   <tr>    <td></td>    <td></td>    <td></td>   </tr>  </table>
+<table>
+<tr><td colspan="3"><strong>9- LOCAIS DE TRANSBORDO</strong> (CASO SEJA TRANSPORTE MULTIMODAL)</td></tr>
+<tr><td colspan="3">UNIDADE LOCAL/RECINTO ALFANDEGADO (INFORMAR SE COM OU SEM MANIPULAÇÃO DA CARGA)</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"><strong>10 - VIA DE TRANSPORTE:</strong></td><td><strong>11 - PRAZO DE CONCLUSÃO DO TRÂNSITO:</strong></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"><strong>12 - DESCRIÇÃO DA ROTA:</strong></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td></td><td colspan="2"></td></tr>
+<tr><td colspan="3"><strong>13 - DESCRIÇÃO SUMÁRIA DA(S) MERCADORIA(S):</strong></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"><strong>14 - DADOS COMPLEMENTARES:</strong></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
-<table>   <tr>    <td colspan="2">    <p><strong>15 - VALORES:</strong></p>    </td>   </tr>   <tr>    <td>    <p>VALOR TOTAL DAS FATURAS COMERCIAIS EM US$</p>    </td>    <td>    <p>VALOR TOTAL DAS FATURAS COMERCIAIS EM REAIS</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p><strong>16 - DECLARAÇÃO:</strong></p>    </td>   </tr>   <tr>    <td>    <p>DECLARO, COMO BENEFICIÁRIO DESTE TRÂNSITO ADUANEIRO, QUE    AS INFORMAÇÕES POR MIM PRESTADAS NESTE DOCUMENTO SÃO VERDADEIRAS, SOB AS    PENAS DA LEI, ASSUMINDO A RESPONSABILIDADE PELOS TRIBUTOS SUSPENSOS.</p>    <p>____________________________________</p>    <p>ASSINATURA DO BENEFICIÁRIO OU SEU REPRESENTANTE</p>    <p>NOME:________________________________________</p>    <p>CPF:__________________________________________</p>    </td>    <td>    <p>DECLARO, COMO TRANSPORTADOR DESTE TRÂNSITO ADUANEIRO,    POSSUIR SALDO DISPONÍVEL NA CONTA-CORRENTE DE GARANTIA DO SISCOMEX-TRÂNSITO    SUFICIENTE PARA ACOBERTAR ESTA OPERAÇÃO, ASSUMINDO A RESPONSABILIDADE PELOS    TRIBUTOS SUSPENSOS, NOS TERMOS DO TRTA EM ARQUIVO, DO QUAL ESTA DECLARAÇÃO    FAZ PARTE.</p>    <p>___________________________________________</p>    <p>ASSINATURA DO TRANSPORTADOR OU SEU REPRESENTANTE</p>    <p>NOME:________________________________</p>    <p>CPF:__________________________________</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2"><strong>15 - VALORES:</strong></td></tr>
+<tr><td>VALOR TOTAL DAS FATURAS COMERCIAIS EM US$</td><td>VALOR TOTAL DAS FATURAS COMERCIAIS EM REAIS</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"><strong>16 - DECLARAÇÃO:</strong></td></tr>
+<tr><td>DECLARO, COMO BENEFICIÁRIO DESTE TRÂNSITO ADUANEIRO, QUE AS INFORMAÇÕES POR MIM PRESTADAS NESTE DOCUMENTO SÃO VERDADEIRAS, SOB AS PENAS DA LEI, ASSUMINDO A RESPONSABILIDADE PELOS TRIBUTOS SUSPENSOS.<br>____________________________________<br>ASSINATURA DO BENEFICIÁRIO OU SEU REPRESENTANTE<br>NOME:________________________________________<br>CPF:__________________________________________</td><td>DECLARO, COMO TRANSPORTADOR DESTE TRÂNSITO ADUANEIRO, POSSUIR SALDO DISPONÍVEL NA CONTA-CORRENTE DE GARANTIA DO SISCOMEX-TRÂNSITO SUFICIENTE PARA ACOBERTAR ESTA OPERAÇÃO, ASSUMINDO A RESPONSABILIDADE PELOS TRIBUTOS SUSPENSOS, NOS TERMOS DO TRTA EM ARQUIVO, DO QUAL ESTA DECLARAÇÃO FAZ PARTE.<br>___________________________________________<br>ASSINATURA DO TRANSPORTADOR OU SEU REPRESENTANTE<br>NOME:________________________________<br>CPF:__________________________________</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="4">    <p><strong>17 - USO DA UNIDADE DA SRF DE ORIGEM</strong></p>    </td>    <td colspan="2">    <p><strong>18 -   USO DA UNIDADE DA SRF DE DESTINO</strong></p>    </td>   </tr>   <tr>    <td colspan="2">    <p>CONCESSÃO</p>    </td>    <td colspan="2">    <p>CONFERÊNCIA E DESEMBARAÇO</p>    </td>    <td colspan="2" rowspan="2">    <p>CERTIFICO A INTEGRIDADE DOS DISPOSITIVOS DE SEGURANÇA E    DOS VOLUMES</p>    <p>CARIMBO E ASSINATURA</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>CARIMBO E ASSINATURA</p>    </td>    <td colspan="2">    <p>CARIMBO E ASSINATURA</p>    </td>   </tr>   <tr>    <td>    <p>DATA</p>    </td>    <td>    <p> </p>    </td>    <td>    <p>DATA DA SAÍDA</p>    </td>    <td>    <p>HORA</p>    </td>    <td>    <p>DATA DA CHEGADA</p>    </td>    <td>    <p>HORA</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="4"><strong>17 - USO DA UNIDADE DA SRF DE ORIGEM</strong></td><td colspan="2"><strong>18 - USO DA UNIDADE DA SRF DE DESTINO</strong></td></tr>
+<tr><td colspan="2">CONCESSÃO</td><td colspan="2">CONFERÊNCIA E DESEMBARAÇO</td><td colspan="2" rowspan="2">CERTIFICO A INTEGRIDADE DOS DISPOSITIVOS DE SEGURANÇA E DOS VOLUMES<br>CARIMBO E ASSINATURA</td></tr>
+<tr><td colspan="2">CARIMBO E ASSINATURA</td><td colspan="2">CARIMBO E ASSINATURA</td></tr>
+<tr><td>DATA</td><td></td><td>DATA DA SAÍDA</td><td>HORA</td><td>DATA DA CHEGADA</td><td>HORA</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

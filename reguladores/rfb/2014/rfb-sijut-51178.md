@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51178/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51178/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51178"
-sha256_texto: "621c6c68aa33a5fd1d958b4a788b841b433b0e6ab08e11f0dce705e619bc72bb"
+sha256_texto: "1df09d97e8a173957816ca3a4ab00a0a37055befda102b3689f9a07b5e0ca68c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 47, de 27 de março de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>76.991.058/0001-06</p>    </td>    <td>    <p>78.925.237/0001-70</p>    </td>   </tr>  </table>
+| 76.991.058/0001-06 | 78.925.237/0001-70 |
+| --- | --- |
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>183.665.899-00</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+183.665.899-00

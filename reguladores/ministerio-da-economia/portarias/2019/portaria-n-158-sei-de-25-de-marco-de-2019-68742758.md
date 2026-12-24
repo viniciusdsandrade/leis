@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 94, de 20 de outubro de 2017, o respectivo modelo de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Máquina para selecionar e contar papel-moeda</p></td><td><p>PertoTrap Pro</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Máquina para selecionar e contar papel-moeda | PertoTrap Pro |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

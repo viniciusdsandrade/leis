@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3184/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3184/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3184"
-sha256_texto: "c59466ffe07aee8f393ef1b4768f5fd00cc0fe40b7bca6fe1e0b948c2d5e40df"
+sha256_texto: "2255ff30caad926fb8e023fc1b22cef0897726d09bf126e0be2fea56f93eb7fe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cotec nº 2, de 5 de abril de 2002
@@ -39,9 +39,14 @@ INSTRUÇÕES PARA ENTREGA DOS ARQUIVOS MAGNÉTICOS Leiaute dos Registros do Arqu
 
 **Leiaute dos Registros do Arquivo**
 
-<table>        <tbody>          <tr>            <td>              <p>CNPJ               DA INSTITUIÇÃO FINANCEIRA                            </p>            </td>            <td>              <p>14               POSIÇÕES                            </p>            </td>          </tr>          <tr>            <td>              <p>NOME               EMPRESARIAL DA INSTITUIÇÃO FINANCEIRA                            </p>            </td>            <td>              <p>115               POSIÇÕES                            </p>            </td>          </tr>          <tr>            <td>              <p>CNPJ               DA ENTIDADE IMUNE                            </p>            </td>            <td>              <p>14               POSIÇÕES                            </p>            </td>          </tr>        </tbody>      </table>
+| CNPJ DA INSTITUIÇÃO FINANCEIRA | 14 POSIÇÕES |
+| --- | --- |
+| NOME EMPRESARIAL DA INSTITUIÇÃO FINANCEIRA | 115 POSIÇÕES |
+| CNPJ DA ENTIDADE IMUNE | 14 POSIÇÕES |
 
-<table>        <tbody>          <tr>            <td>              <p>NOME               EMPRESARIAL DA ENTIDADE IMUNE                            </p>            </td>            <td>              <p>115               POSIÇÕES                            </p>            </td>          </tr>          <tr>            <td>              <p>TIPO               DE ENTIDADE IMUNE                            </p>            </td>            <td>              <p>1               POSIÇÃO                            </p>            </td>          </tr>        </tbody>      </table>
+| NOME EMPRESARIAL DA ENTIDADE IMUNE | 115 POSIÇÕES |
+| --- | --- |
+| TIPO DE ENTIDADE IMUNE | 1 POSIÇÃO |
 
 (1)PARTIDO POLÍTICO
 
@@ -49,7 +54,8 @@ INSTRUÇÕES PARA ENTREGA DOS ARQUIVOS MAGNÉTICOS Leiaute dos Registros do Arqu
 
 (3)ENTIDADE SINDICAL DE TRABALHADORES
 
-<table>        <tbody>          <tr>            <td>              <p>UNIDADE               DA FEDERAÇÃO DA ENTIDADE                            </p>            </td>            <td>              <p>2               POSIÇÕES                            </p>            </td>          </tr>        </tbody>      </table>
+| UNIDADE DA FEDERAÇÃO DA ENTIDADE | 2 POSIÇÕES |
+| --- | --- |
 
 Especificações Técnicas
 

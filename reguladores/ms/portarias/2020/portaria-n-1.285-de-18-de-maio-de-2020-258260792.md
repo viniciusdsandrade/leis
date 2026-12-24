@@ -29,4 +29,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>SANTOPOLIS DO AGUAPEI</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE - MUNICÍPIO DE SANTOPOLIS DO AGUAPEI</p></td><td><p>36000309761202000</p></td><td><p>30370001</p></td><td><p>100.000,00</p></td><td><p>182.877,00</p></td><td><p>1030150192E890035</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>39960004</p></td><td><p>82.877,00</p></td><td></td><td><p>1030150192E890035</p></td></tr><tr><td><p>SP</p></td><td><p>UNIÃO PAULISTA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE UNIÃO PAULISTA</p></td><td><p>36000293446202000</p></td><td><p>31340007</p></td><td><p>100.000,00</p></td><td><p>113.443,00</p></td><td><p>1030150192E890035</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>37460008</p></td><td><p>13.443,00</p></td><td></td><td><p>1030150192E890035</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | SANTOPOLIS DO AGUAPEI | FUNDO MUNICIPAL DE SAÚDE - MUNICÍPIO DE SANTOPOLIS DO AGUAPEI | 36000309761202000 | 30370001 | 100.000,00 | 182.877,00 | 1030150192E890035 |
+|  |  |  |  | 39960004 | 82.877,00 |  | 1030150192E890035 |
+| SP | UNIÃO PAULISTA | FUNDO MUNICIPAL DE SAÚDE DE UNIÃO PAULISTA | 36000293446202000 | 31340007 | 100.000,00 | 113.443,00 | 1030150192E890035 |
+|  |  |  |  | 37460008 | 13.443,00 |  | 1030150192E890035 |

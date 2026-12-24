@@ -29,7 +29,9 @@ Considerando a manifestação da Secretaria de Estado de Saúde do Rio Grande do
 
 **Art. 1º** Fica desabilitada a Fundação Hospital Centenário -São Leopoldo(RS), da realização de procedimentos como Unidade de Assistência de Alta Complexidade em Neurocirurgia, códigos de serviço/classificação 105/001, 105/002, 105/003, 105/004 e 105/005:
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>HOSPITAL CENTENARIO-FUNDACAO HOSPITAL CENTENARIO</p></td><td><p>2232022</p></td><td><p>92.931.245/0001-50</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| Estabelecimento | CNES | CNPJ |
+| --- | --- | --- |
+| HOSPITAL CENTENARIO-FUNDACAO HOSPITAL CENTENARIO | 2232022 | 92.931.245/0001-50 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

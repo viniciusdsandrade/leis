@@ -33,11 +33,29 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: Imperial Hospital de Caridade</p></td></tr><tr><td><p>II - CNPJ: 83.884.999/0001-06</p></td></tr><tr><td><p>III - CNES: 0019402</p></td></tr><tr><td><p>IV - endereço: Rua Menino Deus, n° 376, Bairro: Centro, Florianópolis/SC, CEP: 88.020-210.</p></td></tr></table>
+I - denominação: Imperial Hospital de Caridade
 
-<table><tr></tr><tr><td><p>I - denominação: Associação Hospitalar São José de Jaraguá do Sul</p></td></tr><tr><td><p>II - CNPJ: 12.846.027/0001-89</p></td></tr><tr><td><p>III - CNES: 2306336</p></td></tr><tr><td><p>IV - endereço: Rua Dr. Waldomiro Mazurechen, n° 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.</p></td></tr></table>
+II - CNPJ: 83.884.999/0001-06
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital e Maternidade Marieta Konder Bornhausen</p></td></tr><tr><td><p>II - CNPJ: 60.194.990/0022-00</p></td></tr><tr><td><p>III - CNES: 2522691</p></td></tr><tr><td><p>IV - endereço: Avenida Marcos Kondder, n° 1.111, Bairro: Centro, Itajaí/SC, CEP: 88.309-480.</p></td></tr></table>
+III - CNES: 0019402
+
+IV - endereço: Rua Menino Deus, n° 376, Bairro: Centro, Florianópolis/SC, CEP: 88.020-210.
+
+I - denominação: Associação Hospitalar São José de Jaraguá do Sul
+
+II - CNPJ: 12.846.027/0001-89
+
+III - CNES: 2306336
+
+IV - endereço: Rua Dr. Waldomiro Mazurechen, n° 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.
+
+I - denominação: Hospital e Maternidade Marieta Konder Bornhausen
+
+II - CNPJ: 60.194.990/0022-00
+
+III - CNES: 2522691
+
+IV - endereço: Avenida Marcos Kondder, n° 1.111, Bairro: Centro, Itajaí/SC, CEP: 88.309-480.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -31,4 +31,6 @@ PAULO ANTONIO ESPINDOLA GONZALEZ
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>META</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>ANÁLISE DE INTERESSE FISCAL</p></td><td><p>1,00</p></td><td><p>1,58</p></td></tr></table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| ANÁLISE DE INTERESSE FISCAL | 1,00 | 1,58 |

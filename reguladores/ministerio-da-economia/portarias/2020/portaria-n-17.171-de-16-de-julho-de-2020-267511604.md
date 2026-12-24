@@ -31,16 +31,204 @@ Composição dos municípios sob a jurisdição das Gerências Regionais do Trab
 
 SEDE DA SUPERINTENDÊNCIA REGIONAL DO TRABALHO/PE
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>ABREU E LIMA</p></td><td><p>2631</p></td></tr><tr><td><p>ÁGUA PRETA</p></td><td><p>2307</p></td></tr><tr><td><p>ALIANÇA</p></td><td><p>2313</p></td></tr><tr><td><p>AMARAJI</p></td><td><p>2317</p></td></tr><tr><td><p>ARAÇOIABA</p></td><td><p>0544</p></td></tr><tr><td><p>BARRA DE GUABIRABA</p></td><td><p>2325</p></td></tr><tr><td><p>BARREIROS</p></td><td><p>2327</p></td></tr><tr><td><p>BOM JARDIM</p></td><td><p>2343</p></td></tr><tr><td><p>BUENOS AIRES</p></td><td><p>2353</p></td></tr><tr><td><p>CABO DE SANTO AGOSTINHO</p></td><td><p>2357</p></td></tr><tr><td><p>CAMARAGIBE</p></td><td><p>2629</p></td></tr><tr><td><p>CARPINA</p></td><td><p>2379</p></td></tr><tr><td><p>CATENDE</p></td><td><p>2383</p></td></tr><tr><td><p>CHÃ DE ALEGRIA</p></td><td><p>2387</p></td></tr><tr><td><p>CHÃ GRANDE</p></td><td><p>2389</p></td></tr><tr><td><p>CONDADO</p></td><td><p>2391</p></td></tr><tr><td><p>CORTÊS</p></td><td><p>2395</p></td></tr><tr><td><p>ESCADA</p></td><td><p>2403</p></td></tr><tr><td><p>FEIRA NOVA</p></td><td><p>2407</p></td></tr><tr><td><p>FERNANDO DE NORONHA</p></td><td><p>3001</p></td></tr><tr><td><p>FERREIROS</p></td><td><p>2409</p></td></tr><tr><td><p>GAMELEIRA</p></td><td><p>2417</p></td></tr><tr><td><p>GLÓRIA DO GOITÁ</p></td><td><p>2421</p></td></tr><tr><td><p>GOIANA</p></td><td><p>2423</p></td></tr><tr><td><p>IGARASSU</p></td><td><p>2435</p></td></tr><tr><td><p>ILHA DE ITAMARACÁ</p></td><td><p>2451</p></td></tr><tr><td><p>IPOJUCA</p></td><td><p>2443</p></td></tr><tr><td><p>ITAMBÉ</p></td><td><p>2597</p></td></tr><tr><td><p>ITAPISSUMA</p></td><td><p>2633</p></td></tr><tr><td><p>ITAQUITINGA</p></td><td><p>2455</p></td></tr><tr><td><p>JABOATÃO DOS GUARARAPES</p></td><td><p>2457</p></td></tr><tr><td><p>JAQUEIRA</p></td><td><p>0548</p></td></tr><tr><td><p>JOÃO ALFREDO</p></td><td><p>2461</p></td></tr><tr><td><p>JOAQUIM NABUCO</p></td><td><p>2463</p></td></tr><tr><td><p>LAGOA DO CARRO</p></td><td><p>2289</p></td></tr><tr><td><p>LAGOA DO ITAENGA</p></td><td><p>2469</p></td></tr><tr><td><p>LIMOEIRO</p></td><td><p>2477</p></td></tr><tr><td><p>MACAPARANA</p></td><td><p>2479</p></td></tr><tr><td><p>MACHADOS</p></td><td><p>2481</p></td></tr><tr><td><p>MARAIAL</p></td><td><p>2483</p></td></tr><tr><td><p>MORENO</p></td><td><p>2487</p></td></tr><tr><td><p>NAZARÉ DA MATA</p></td><td><p>2489</p></td></tr><tr><td><p>OLINDA</p></td><td><p>2491</p></td></tr><tr><td><p>OROBÓ</p></td><td><p>2493</p></td></tr><tr><td><p>PALMARES</p></td><td><p>2499</p></td></tr><tr><td><p>PASSIRA</p></td><td><p>2509</p></td></tr><tr><td><p>PAUDALHO</p></td><td><p>2511</p></td></tr><tr><td><p>PAULISTA</p></td><td><p>2513</p></td></tr><tr><td><p>POMBOS</p></td><td><p>2525</p></td></tr><tr><td><p>PRIMAVERA</p></td><td><p>2527</p></td></tr><tr><td><p>RECIFE</p></td><td><p>2531</p></td></tr><tr><td><p>RIBEIRÃO</p></td><td><p>2535</p></td></tr><tr><td><p>RIO FORMOSO</p></td><td><p>2537</p></td></tr><tr><td><p>SALGADINHO</p></td><td><p>2541</p></td></tr><tr><td><p>SÃO JOSÉ DA COROA GRANDE</p></td><td><p>2567</p></td></tr><tr><td><p>SÃO LOURENÇO DA MATA</p></td><td><p>2573</p></td></tr><tr><td><p>SÃO VICENTE FERRER</p></td><td><p>2575</p></td></tr><tr><td><p>SIRINHAÉM</p></td><td><p>2583</p></td></tr><tr><td><p>TAMANDARÉ</p></td><td><p>0558</p></td></tr><tr><td><p>TIMBAÚBA</p></td><td><p>2605</p></td></tr><tr><td><p>TRACUNHAÉM</p></td><td><p>2609</p></td></tr><tr><td><p>VICÊNCIA</p></td><td><p>2625</p></td></tr><tr><td><p>VITÓRIA DE SANTO ANTÃO</p></td><td><p>2627</p></td></tr><tr><td><p>XEXÉU</p></td><td><p>2293</p></td></tr></table>
+| MUNICÍPIO | CÓDIGO |
+| --- | --- |
+| ABREU E LIMA | 2631 |
+| ÁGUA PRETA | 2307 |
+| ALIANÇA | 2313 |
+| AMARAJI | 2317 |
+| ARAÇOIABA | 0544 |
+| BARRA DE GUABIRABA | 2325 |
+| BARREIROS | 2327 |
+| BOM JARDIM | 2343 |
+| BUENOS AIRES | 2353 |
+| CABO DE SANTO AGOSTINHO | 2357 |
+| CAMARAGIBE | 2629 |
+| CARPINA | 2379 |
+| CATENDE | 2383 |
+| CHÃ DE ALEGRIA | 2387 |
+| CHÃ GRANDE | 2389 |
+| CONDADO | 2391 |
+| CORTÊS | 2395 |
+| ESCADA | 2403 |
+| FEIRA NOVA | 2407 |
+| FERNANDO DE NORONHA | 3001 |
+| FERREIROS | 2409 |
+| GAMELEIRA | 2417 |
+| GLÓRIA DO GOITÁ | 2421 |
+| GOIANA | 2423 |
+| IGARASSU | 2435 |
+| ILHA DE ITAMARACÁ | 2451 |
+| IPOJUCA | 2443 |
+| ITAMBÉ | 2597 |
+| ITAPISSUMA | 2633 |
+| ITAQUITINGA | 2455 |
+| JABOATÃO DOS GUARARAPES | 2457 |
+| JAQUEIRA | 0548 |
+| JOÃO ALFREDO | 2461 |
+| JOAQUIM NABUCO | 2463 |
+| LAGOA DO CARRO | 2289 |
+| LAGOA DO ITAENGA | 2469 |
+| LIMOEIRO | 2477 |
+| MACAPARANA | 2479 |
+| MACHADOS | 2481 |
+| MARAIAL | 2483 |
+| MORENO | 2487 |
+| NAZARÉ DA MATA | 2489 |
+| OLINDA | 2491 |
+| OROBÓ | 2493 |
+| PALMARES | 2499 |
+| PASSIRA | 2509 |
+| PAUDALHO | 2511 |
+| PAULISTA | 2513 |
+| POMBOS | 2525 |
+| PRIMAVERA | 2527 |
+| RECIFE | 2531 |
+| RIBEIRÃO | 2535 |
+| RIO FORMOSO | 2537 |
+| SALGADINHO | 2541 |
+| SÃO JOSÉ DA COROA GRANDE | 2567 |
+| SÃO LOURENÇO DA MATA | 2573 |
+| SÃO VICENTE FERRER | 2575 |
+| SIRINHAÉM | 2583 |
+| TAMANDARÉ | 0558 |
+| TIMBAÚBA | 2605 |
+| TRACUNHAÉM | 2609 |
+| VICÊNCIA | 2625 |
+| VITÓRIA DE SANTO ANTÃO | 2627 |
+| XEXÉU | 2293 |
 
 GERÊNCIA REGIONAL DO TRABALHO EM CARUARU
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>AFOGADOS DA INGAZEIRA</p></td><td><p>2301</p></td></tr><tr><td><p>AGRESTINA</p></td><td><p>2305</p></td></tr><tr><td><p>ARCOVERDE</p></td><td><p>2323</p></td></tr><tr><td><p>BELÉM DE MARIA</p></td><td><p>2329</p></td></tr><tr><td><p>BELO JARDIM</p></td><td><p>2333</p></td></tr><tr><td><p>BETÂNIA</p></td><td><p>2335</p></td></tr><tr><td><p>BEZERROS</p></td><td><p>2337</p></td></tr><tr><td><p>BONITO</p></td><td><p>2345</p></td></tr><tr><td><p>BREJO DA MADRE DE DEUS</p></td><td><p>2351</p></td></tr><tr><td><p>BREJINHO</p></td><td><p>2349</p></td></tr><tr><td><p>CALUMBI</p></td><td><p>2367</p></td></tr><tr><td><p>CAMOCIM DE SÃO FÉLIX</p></td><td><p>2369</p></td></tr><tr><td><p>CAMUTANGA</p></td><td><p>2371</p></td></tr><tr><td><p>CARUARU</p></td><td><p>2381</p></td></tr><tr><td><p>CASINHAS</p></td><td><p>0546</p></td></tr><tr><td><p>CUMARU</p></td><td><p>2397</p></td></tr><tr><td><p>CUPIRA</p></td><td><p>2399</p></td></tr><tr><td><p>CUSTÓDIA</p></td><td><p>2401</p></td></tr><tr><td><p>FLORES</p></td><td><p>2411</p></td></tr><tr><td><p>FREI MIGUELINHO</p></td><td><p>2415</p></td></tr><tr><td><p>GRAVATÁ</p></td><td><p>2427</p></td></tr><tr><td><p>IGUARACI</p></td><td><p>2437</p></td></tr><tr><td><p>INGAZEIRA</p></td><td><p>2441</p></td></tr><tr><td><p>ITAPETIM</p></td><td><p>2453</p></td></tr><tr><td><p>JATAÚBA</p></td><td><p>2459</p></td></tr><tr><td><p>LAGOA DOS GATOS</p></td><td><p>2473</p></td></tr><tr><td><p>SOLIDÃO</p></td><td><p>2587</p></td></tr><tr><td><p>PANELAS</p></td><td><p>2503</p></td></tr><tr><td><p>PESQUEIRA</p></td><td><p>2517</p></td></tr><tr><td><p>POÇÃO</p></td><td><p>2523</p></td></tr><tr><td><p>QUIPAPÁ</p></td><td><p>2529</p></td></tr><tr><td><p>QUIXABA</p></td><td><p>2637</p></td></tr><tr><td><p>RIACHO DAS ALMAS</p></td><td><p>2533</p></td></tr><tr><td><p>SAIRÉ</p></td><td><p>2539</p></td></tr><tr><td><p>SANHARÓ</p></td><td><p>2547</p></td></tr><tr><td><p>SANTA CRUZ DA BAIXA VERDE</p></td><td><p>2639</p></td></tr><tr><td><p>SANTA CRUZ DO CAPIBARIBE</p></td><td><p>2549</p></td></tr><tr><td><p>SANTA MARIA DO CAMBUCA</p></td><td><p>2553</p></td></tr><tr><td><p>SÃO BENEDITO DO SUL</p></td><td><p>2557</p></td></tr><tr><td><p>SÃO CAETANO</p></td><td><p>2561</p></td></tr><tr><td><p>SÃO JOAQUIM DO MONTE</p></td><td><p>2565</p></td></tr><tr><td><p>SÃO JOSÉ DO EGITO</p></td><td><p>2571</p></td></tr><tr><td><p>SERRA TALHADA</p></td><td><p>2577</p></td></tr><tr><td><p>SERTÂNIA</p></td><td><p>2581</p></td></tr><tr><td><p>SOLIDÃO</p></td><td><p>2587</p></td></tr><tr><td><p>SURUBIM</p></td><td><p>2589</p></td></tr><tr><td><p>TABIRA</p></td><td><p>2591</p></td></tr><tr><td><p>TACAIMBÓ</p></td><td><p>2593</p></td></tr><tr><td><p>TAQUARITINGA DO NORTE</p></td><td><p>2599</p></td></tr><tr><td><p>TORITAMA</p></td><td><p>2607</p></td></tr><tr><td><p>TRIUNFO</p></td><td><p>2613</p></td></tr><tr><td><p>TUPARETAMA</p></td><td><p>2617</p></td></tr><tr><td><p>VERTENTE DO LÉRIO</p></td><td><p>2291</p></td></tr><tr><td><p>VERTENTES</p></td><td><p>2623</p></td></tr></table>
+| MUNICÍPIO | CÓDIGO |
+| --- | --- |
+| AFOGADOS DA INGAZEIRA | 2301 |
+| AGRESTINA | 2305 |
+| ARCOVERDE | 2323 |
+| BELÉM DE MARIA | 2329 |
+| BELO JARDIM | 2333 |
+| BETÂNIA | 2335 |
+| BEZERROS | 2337 |
+| BONITO | 2345 |
+| BREJO DA MADRE DE DEUS | 2351 |
+| BREJINHO | 2349 |
+| CALUMBI | 2367 |
+| CAMOCIM DE SÃO FÉLIX | 2369 |
+| CAMUTANGA | 2371 |
+| CARUARU | 2381 |
+| CASINHAS | 0546 |
+| CUMARU | 2397 |
+| CUPIRA | 2399 |
+| CUSTÓDIA | 2401 |
+| FLORES | 2411 |
+| FREI MIGUELINHO | 2415 |
+| GRAVATÁ | 2427 |
+| IGUARACI | 2437 |
+| INGAZEIRA | 2441 |
+| ITAPETIM | 2453 |
+| JATAÚBA | 2459 |
+| LAGOA DOS GATOS | 2473 |
+| SOLIDÃO | 2587 |
+| PANELAS | 2503 |
+| PESQUEIRA | 2517 |
+| POÇÃO | 2523 |
+| QUIPAPÁ | 2529 |
+| QUIXABA | 2637 |
+| RIACHO DAS ALMAS | 2533 |
+| SAIRÉ | 2539 |
+| SANHARÓ | 2547 |
+| SANTA CRUZ DA BAIXA VERDE | 2639 |
+| SANTA CRUZ DO CAPIBARIBE | 2549 |
+| SANTA MARIA DO CAMBUCA | 2553 |
+| SÃO BENEDITO DO SUL | 2557 |
+| SÃO CAETANO | 2561 |
+| SÃO JOAQUIM DO MONTE | 2565 |
+| SÃO JOSÉ DO EGITO | 2571 |
+| SERRA TALHADA | 2577 |
+| SERTÂNIA | 2581 |
+| SOLIDÃO | 2587 |
+| SURUBIM | 2589 |
+| TABIRA | 2591 |
+| TACAIMBÓ | 2593 |
+| TAQUARITINGA DO NORTE | 2599 |
+| TORITAMA | 2607 |
+| TRIUNFO | 2613 |
+| TUPARETAMA | 2617 |
+| VERTENTE DO LÉRIO | 2291 |
+| VERTENTES | 2623 |
 
 GERÊNCIA REGIONAL DO TRABALHO EM GARANHUNS
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>ÁGUAS BELAS</p></td><td><p>2309</p></td></tr><tr><td><p>ALAGOINHA</p></td><td><p>2311</p></td></tr><tr><td><p>ALTINHO</p></td><td><p>2315</p></td></tr><tr><td><p>ANGELIM</p></td><td><p>2319</p></td></tr><tr><td><p>BOM CONSELHO</p></td><td><p>2341</p></td></tr><tr><td><p>BUÍQUE</p></td><td><p>2355</p></td></tr><tr><td><p>CACHOEIRINHA</p></td><td><p>2361</p></td></tr><tr><td><p>CAETÉS</p></td><td><p>2363</p></td></tr><tr><td><p>CALÇADO</p></td><td><p>2365</p></td></tr><tr><td><p>CANHOTINHO</p></td><td><p>2373</p></td></tr><tr><td><p>CAPOEIRAS</p></td><td><p>2375</p></td></tr><tr><td><p>CORRENTES</p></td><td><p>2393</p></td></tr><tr><td><p>FLORESTA</p></td><td><p>2413</p></td></tr><tr><td><p>GARANHUNS</p></td><td><p>2419</p></td></tr><tr><td><p>IATI</p></td><td><p>2429</p></td></tr><tr><td><p>IBIMIRIM</p></td><td><p>2431</p></td></tr><tr><td><p>IBIRAJUBA</p></td><td><p>2433</p></td></tr><tr><td><p>INAJÁ</p></td><td><p>2439</p></td></tr><tr><td><p>ITAÍBA</p></td><td><p>2449</p></td></tr><tr><td><p>JATOBÁ</p></td><td><p>0550</p></td></tr><tr><td><p>JUCATI</p></td><td><p>2295</p></td></tr><tr><td><p>JUPI</p></td><td><p>2465</p></td></tr><tr><td><p>JUREMA</p></td><td><p>2467</p></td></tr><tr><td><p>LAGOA DO OURO</p></td><td><p>2471</p></td></tr><tr><td><p>LAJEDO</p></td><td><p>2475</p></td></tr><tr><td><p>MANARI</p></td><td><p>0554</p></td></tr><tr><td><p>PALMEIRINA</p></td><td><p>2501</p></td></tr><tr><td><p>PARANATAMA</p></td><td><p>2505</p></td></tr><tr><td><p>PEDRA</p></td><td><p>2515</p></td></tr><tr><td><p>PETROLÂNDIA</p></td><td><p>2519</p></td></tr><tr><td><p>SALOÁ</p></td><td><p>2545</p></td></tr><tr><td><p>SANTA TEREZINHA</p></td><td><p>2555</p></td></tr><tr><td><p>SÃO BENTO DO UNA</p></td><td><p>2559</p></td></tr><tr><td><p>SÃO JOÃO</p></td><td><p>2563</p></td></tr><tr><td><p>TACARATU</p></td><td><p>2595</p></td></tr><tr><td><p>TEREZINHA</p></td><td><p>2601</p></td></tr><tr><td><p>TUPANATINGA</p></td><td><p>2615</p></td></tr><tr><td><p>VENTUROSA</p></td><td><p>2619</p></td></tr></table>
+| MUNICÍPIO | CÓDIGO |
+| --- | --- |
+| ÁGUAS BELAS | 2309 |
+| ALAGOINHA | 2311 |
+| ALTINHO | 2315 |
+| ANGELIM | 2319 |
+| BOM CONSELHO | 2341 |
+| BUÍQUE | 2355 |
+| CACHOEIRINHA | 2361 |
+| CAETÉS | 2363 |
+| CALÇADO | 2365 |
+| CANHOTINHO | 2373 |
+| CAPOEIRAS | 2375 |
+| CORRENTES | 2393 |
+| FLORESTA | 2413 |
+| GARANHUNS | 2419 |
+| IATI | 2429 |
+| IBIMIRIM | 2431 |
+| IBIRAJUBA | 2433 |
+| INAJÁ | 2439 |
+| ITAÍBA | 2449 |
+| JATOBÁ | 0550 |
+| JUCATI | 2295 |
+| JUPI | 2465 |
+| JUREMA | 2467 |
+| LAGOA DO OURO | 2471 |
+| LAJEDO | 2475 |
+| MANARI | 0554 |
+| PALMEIRINA | 2501 |
+| PARANATAMA | 2505 |
+| PEDRA | 2515 |
+| PETROLÂNDIA | 2519 |
+| SALOÁ | 2545 |
+| SANTA TEREZINHA | 2555 |
+| SÃO BENTO DO UNA | 2559 |
+| SÃO JOÃO | 2563 |
+| TACARATU | 2595 |
+| TEREZINHA | 2601 |
+| TUPANATINGA | 2615 |
+| VENTUROSA | 2619 |
 
 GERÊNCIA REGIONAL DO TRABALHO EM PETROLINA
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>AFRÂNIO</p></td><td><p>2303</p></td></tr><tr><td><p>ARARIPINA</p></td><td><p>2321</p></td></tr><tr><td><p>BELÉM DE SÃO FRANCISCO</p></td><td><p>2331</p></td></tr><tr><td><p>BODOCÓ</p></td><td><p>2339</p></td></tr><tr><td><p>CABROBÓ</p></td><td><p>2359</p></td></tr><tr><td><p>CARNAÍBA</p></td><td><p>2377</p></td></tr><tr><td><p>CARNAUBEIRA DA PENHA</p></td><td><p>2635</p></td></tr><tr><td><p>CEDRO</p></td><td><p>2385</p></td></tr><tr><td><p>DORMENTES</p></td><td><p>2299</p></td></tr><tr><td><p>EXU</p></td><td><p>2405</p></td></tr><tr><td><p>GRANITO</p></td><td><p>2425</p></td></tr><tr><td><p>IPUBI</p></td><td><p>2445</p></td></tr><tr><td><p>ITACURUBA</p></td><td><p>2447</p></td></tr><tr><td><p>LAGOA GRANDE</p></td><td><p>0552</p></td></tr><tr><td><p>MIRANDIBA</p></td><td><p>2485</p></td></tr><tr><td><p>MOREILÂNDIA</p></td><td><p>2585</p></td></tr><tr><td><p>OROCÓ</p></td><td><p>2495</p></td></tr><tr><td><p>OURICURI</p></td><td><p>2497</p></td></tr><tr><td><p>PARNAMIRIM</p></td><td><p>2507</p></td></tr><tr><td><p>SALGUEIRO</p></td><td><p>2543</p></td></tr><tr><td><p>SANTA CRUZ</p></td><td><p>2297</p></td></tr><tr><td><p>SANTA FILOMENA</p></td><td><p>0556</p></td></tr><tr><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>2551</p></td></tr><tr><td><p>SÃO JOSÉ DO BELMONTE</p></td><td><p>2569</p></td></tr><tr><td><p>SERRITA</p></td><td><p>2579</p></td></tr><tr><td><p>TERRA NOVA</p></td><td><p>2603</p></td></tr><tr><td><p>TRINDADE</p></td><td><p>2611</p></td></tr><tr><td><p>VERDEJANTE</p></td><td><p>2621</p></td></tr></table>
+| MUNICÍPIO | CÓDIGO |
+| --- | --- |
+| AFRÂNIO | 2303 |
+| ARARIPINA | 2321 |
+| BELÉM DE SÃO FRANCISCO | 2331 |
+| BODOCÓ | 2339 |
+| CABROBÓ | 2359 |
+| CARNAÍBA | 2377 |
+| CARNAUBEIRA DA PENHA | 2635 |
+| CEDRO | 2385 |
+| DORMENTES | 2299 |
+| EXU | 2405 |
+| GRANITO | 2425 |
+| IPUBI | 2445 |
+| ITACURUBA | 2447 |
+| LAGOA GRANDE | 0552 |
+| MIRANDIBA | 2485 |
+| MOREILÂNDIA | 2585 |
+| OROCÓ | 2495 |
+| OURICURI | 2497 |
+| PARNAMIRIM | 2507 |
+| SALGUEIRO | 2543 |
+| SANTA CRUZ | 2297 |
+| SANTA FILOMENA | 0556 |
+| SANTA MARIA DA BOA VISTA | 2551 |
+| SÃO JOSÉ DO BELMONTE | 2569 |
+| SERRITA | 2579 |
+| TERRA NOVA | 2603 |
+| TRINDADE | 2611 |
+| VERDEJANTE | 2621 |

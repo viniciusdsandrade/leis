@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73114/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73114/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73114"
-sha256_texto: "81150fcda0ddc8772da9488c879c0084c1175fded6639d919a2f9efa5c95b819"
+sha256_texto: "2316ed32a7cc0eb59b4f6fb6f7d54de9c5ee11a9dba69b59992f7b8cb77b6d92"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 4, de 13 de abril de 2016
@@ -29,7 +29,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PONTA GROSSA – PR, no uso das atrib
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>HABILITADA:  			  			</p>  		</td>  		<td>  			<p>Curucaca  			Geradora S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			Empresarial da Co-Habilitada</p>  		</td>  		<td>  			<p>Construtora  			Guaraenge Ltda.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº</p>  		</td>  		<td>  			<p>01.759.129/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto:</p>  		</td>  		<td>  			<p>UHE  			Salto Curucaca</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Portaria  			de Aprovação:</p>  		</td>  		<td>  			<p>Portaria  			nº 411, de 6 de julho de 2011 e Resolução  			Autorizativa nº 4.824, de 2 de setembro de 2014, da Agência  			Nacional de Energia Elétrica – ANEEL, com  			transferência de titularidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de Infraestrutura:</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ato  			Declaratório Executivo:</p>  		</td>  		<td>  			<p>ADE  			DRF/PTG nº 3/2015</p>  		</td>  	</tr>  </table>
+| HABILITADA: | Curucaca Geradora S/A |
+| --- | --- |
+| Nome Empresarial da Co-Habilitada | Construtora Guaraenge Ltda. |
+| CNPJ nº | 01.759.129/0001-40 |
+| Nome do Projeto: | UHE Salto Curucaca |
+| Portaria de Aprovação: | Portaria nº 411, de 6 de julho de 2011 e Resolução Autorizativa nº 4.824, de 2 de setembro de 2014, da Agência Nacional de Energia Elétrica – ANEEL, com transferência de titularidade |
+| Setor de Infraestrutura: | Energia |
+| Ato Declaratório Executivo: | ADE DRF/PTG nº 3/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -23,7 +23,9 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Johanna Van Passel</p></td>      <td rowspan="1" colspan="1"><p>Belga</p></td>      <td rowspan="1" colspan="1"><p>University of Leuven</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Johanna Van Passel | Belga | University of Leuven |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios Pará/Belterra: Floresta Nacional do Tapajós, proximidade do km 67 (coordenada central 02°50'26''S, 54°55'57''W) Pará/Belterra: Floresta Nacional do Tapajós, proximidade do km 117 (coordenada central 03º37'39''S, 54º94'54''W) Pará/Belterra: Floresta Nacional do Tapajós, proximidade do km 134 (coordenada central 03°28'40''S, 54°55'46''W); com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), nº 85532-1.
 

@@ -35,7 +35,9 @@ Considerando a Portaria nº 164/GM/MS, de 19 de janeiro de 2018, que estabeleceu
 
 **Art. 1º** Fica reclassificado, para o código 0631 - NIVEL I - ESTABELECIMENTO DE SAÚDE COM NÚMERO DE LEITOS DE PSIQUIATRIA ATE 160, de acordo com o número de leitos SUS, o estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>NOME FANTASIA</p></td><td><p>Nº de leitos SUS (CNES) fevereiro/2018</p></td><td><p>CÓDIGO/DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>2237180</p></td><td><p>HOSPITAL ESPÍRITA DE PORTO ALEGRE</p></td><td><p>HEPA</p></td><td><p>151</p></td><td><p>0631 - NIVEL I - ESTABELECIMENTO DE SAUDE COM NÚMERO DE LEITOS DE PSIQUIATRIA ATÉ 160</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | RAZÃO SOCIAL | NOME FANTASIA | Nº de leitos SUS (CNES) fevereiro/2018 | CÓDIGO/DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | 2237180 | HOSPITAL ESPÍRITA DE PORTO ALEGRE | HEPA | 151 | 0631 - NIVEL I - ESTABELECIMENTO DE SAUDE COM NÚMERO DE LEITOS DE PSIQUIATRIA ATÉ 160 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, no montante anual de R$ 116.451,57 (cento e dezesseis mil e quatrocentos e cinquenta e um reais e cinquenta e sete centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Rio Grande do Sul e Município de Porto Alegre - (RS).
 

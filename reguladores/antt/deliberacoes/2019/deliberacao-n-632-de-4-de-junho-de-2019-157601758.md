@@ -31,4 +31,19 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>ARAVANS TRANSPORTES COLETIVOS DE PASSAGEIROS LTDA ME</p></td><td><p>42.7940</p></td><td><p>10.544.507/0001-60</p></td></tr><tr><td><p>AUTO VIAÇÃO CIRCULARE POÇOS DE CALDAS LTDA</p></td><td><p>31.4879</p></td><td><p>07.190.108/0001-33</p></td></tr><tr><td><p>EMPRESA DE TRANSPORTES COLETIVO VOLKMANN LTDA</p></td><td><p>42.0571</p></td><td><p>85.460.079/0001-96</p></td></tr><tr><td><p>F.L.C. DA SILVA - LOCADORA - EIRELI - ME</p></td><td><p>35.9449</p></td><td><p>18.843.390/0001-27</p></td></tr><tr><td><p>GAÚCHO TURISMO LTDA</p></td><td><p>31.0195</p></td><td><p>71.294.664/0001-59</p></td></tr><tr><td><p>MARIOTUR TRANSPORTE E TURISMO LTDA</p></td><td><p>43.1950</p></td><td><p>00.865.046/0001-73</p></td></tr><tr><td><p>NATIVA TRANSPORTES TURÍSTICO LTDA - ME</p></td><td><p>31.9336</p></td><td><p>03.888.394/0001-54</p></td></tr><tr><td><p>ODITUR TRANSPORTES COLETIVOS E TURISMO LTDA. - EPP</p></td><td><p>43.7419</p></td><td><p>93.370.476/0001-03</p></td></tr><tr><td><p>SINVAL TUR LTDA</p></td><td><p>25.1089</p></td><td><p>05.010.994/0001-40</p></td></tr><tr><td><p>SUPREMA LOCADORA E TURISMO LTDA</p></td><td><p>53.6115</p></td><td><p>05.666.393/0001-90</p></td></tr><tr><td><p>TROPICAL VIAGENS E TURISMO LTDA</p></td><td><p>43.9511</p></td><td><p>24.545.888/0001-06</p></td></tr><tr><td><p>UNIVERSO EXPRESS LTDA - EPP</p></td><td><p>35.5531</p></td><td><p>03.215.940/0001-96</p></td></tr><tr><td><p>VAN TURISMO TRANSPORTADORA TURÍSTICA LTDA</p></td><td><p>27.6117</p></td><td><p>08.804.545/0001-62</p></td></tr><tr><td><p>WWA LOCAÇÕES E TURISMO LTDA</p></td><td><p>31.9353</p></td><td><p>13.233.753/0001-99</p></td></tr></table>
+| Razão Social | TAF | CNPJ |
+| --- | --- | --- |
+| ARAVANS TRANSPORTES COLETIVOS DE PASSAGEIROS LTDA ME | 42.7940 | 10.544.507/0001-60 |
+| AUTO VIAÇÃO CIRCULARE POÇOS DE CALDAS LTDA | 31.4879 | 07.190.108/0001-33 |
+| EMPRESA DE TRANSPORTES COLETIVO VOLKMANN LTDA | 42.0571 | 85.460.079/0001-96 |
+| F.L.C. DA SILVA - LOCADORA - EIRELI - ME | 35.9449 | 18.843.390/0001-27 |
+| GAÚCHO TURISMO LTDA | 31.0195 | 71.294.664/0001-59 |
+| MARIOTUR TRANSPORTE E TURISMO LTDA | 43.1950 | 00.865.046/0001-73 |
+| NATIVA TRANSPORTES TURÍSTICO LTDA - ME | 31.9336 | 03.888.394/0001-54 |
+| ODITUR TRANSPORTES COLETIVOS E TURISMO LTDA. - EPP | 43.7419 | 93.370.476/0001-03 |
+| SINVAL TUR LTDA | 25.1089 | 05.010.994/0001-40 |
+| SUPREMA LOCADORA E TURISMO LTDA | 53.6115 | 05.666.393/0001-90 |
+| TROPICAL VIAGENS E TURISMO LTDA | 43.9511 | 24.545.888/0001-06 |
+| UNIVERSO EXPRESS LTDA - EPP | 35.5531 | 03.215.940/0001-96 |
+| VAN TURISMO TRANSPORTADORA TURÍSTICA LTDA | 27.6117 | 08.804.545/0001-62 |
+| WWA LOCAÇÕES E TURISMO LTDA | 31.9353 | 13.233.753/0001-99 |

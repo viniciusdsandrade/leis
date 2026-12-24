@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Estado de Minas Gerais na Propost
 
 **Art. 1º** Fica habilitado o Hospital e Maternidade Municipal DR Odelmo Leão Carneiro, conforme descrito a seguir, como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia, para realizar procedimentos no código de serviço/classificação - 155/001 (Serviço de Traumatologia e Ortopedia).
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>317020</p></td><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>HOSPITAL E MATERNIDADE MUNICIPAL DR ODELMO LEÃO CARNEIRO</p></td><td><p>6601804</p></td><td><p>MUNICIPAL</p></td><td><p>64.054</p></td><td><p>25.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TRAUMATOLOGIA E ORTOPEDIA</p><p></p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 317020 | MG | UBERLÂNDIA | HOSPITAL E MATERNIDADE MUNICIPAL DR ODELMO LEÃO CARNEIRO | 6601804 | MUNICIPAL | 64.054 | 25.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TRAUMATOLOGIA E ORTOPEDIA |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 523.092,23 (quinhentos e vinte e três mil noventa e dois reais e vinte e três centavos) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Minas Gerais e Município de Uberlândia.
 

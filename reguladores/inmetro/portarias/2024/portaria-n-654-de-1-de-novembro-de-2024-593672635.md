@@ -27,7 +27,10 @@ Considerando o que consta nos processos Sei nº 0052600.003759/2021-11 e nº 005
 
 **Art. 1º** Tornar pública a concessão 02 (duas) bolsas, na modalidade Encomenda, conforme quadro abaixo, em consonância com os critérios descritos na Portaria Inmetro nº 303, de 12 de julho de 2023, publicada no DOU de 27/07/2023, seção nº 01, página nº 11, por um período de 08 (oito) meses, a contar de 01/11/2024 até 30/06/2025, considerando o término da vigência do Termo de Execução Descentralizada (TED) nº 001/2021, em 30/06/2025.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidatos(as) aprovados(as) para bolsa</p></td>      <td rowspan="1" colspan="1"><p>Nível de Bolsa aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amanda da Silva Ferreira de Moraes</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edna Lopes Alves</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>    </tbody>   </table>
+| Candidatos(as) aprovados(as) para bolsa | Nível de Bolsa aprovado |
+| --- | --- |
+| Amanda da Silva Ferreira de Moraes | DCT-4 100% |
+| Edna Lopes Alves | DCT-4 100% |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

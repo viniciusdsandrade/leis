@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66624"
-sha256_texto: "9b6b813ed392418afecb0f6fcd67f9979b404629279d99a7543d024cb45d282b"
+sha256_texto: "c86fb89a1dd2117a0d4d1cd9c22098cb4e1bffe5a5a4348ecdaaba4c5c7f4a9d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 9, de 27 de julho de 2015
@@ -35,6 +35,8 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.104.737/0001-05</p>  		</td>  		<td>  			<p>NATASHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 59.104.737/0001-05 | NATASHA | De 671ml até 1000ml | 2208.60.00 | N |
 
 Nota Normas: Este ato foi originalmente publicado sem a ementa.

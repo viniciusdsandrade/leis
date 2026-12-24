@@ -32,4 +32,10 @@ Divulga a relação das pessoas beneficiadas com a isenção e suspensão do ICM
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
-<table><tbody><tr><td colspan="3"> <p> </p> <p> </p> <p><strong> ANEXO ÚNICO </strong></p> </td> </tr><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p> 01 </p> </td> <td> <p> HBS 2014 LTD. - LEI nº 12.350/2010 </p> </td> <td> <p>18.200.310/0001-1</p> </td> </tr><tr><td> <p> 02 </p> </td> <td> <p> INFRONT HOSPITALITY MANAGEMENT AG - LEI Nº 12.350/2010 </p> </td> <td> <p> 15.711.299/0001-60 </p> </td> </tr><tr><td> <p> 03 </p> </td> <td> <p> ASOCIACION URUGUAYA DE FUTBOL - LEI Nº 12.350/2010 </p> </td> <td> <p>18.440.355/0001-67</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td></td><td>NOME</td><td>CNPJ</td></tr>
+<tr><td>01</td><td>HBS 2014 LTD. - LEI nº 12.350/2010</td><td>18.200.310/0001-1</td></tr>
+<tr><td>02</td><td>INFRONT HOSPITALITY MANAGEMENT AG - LEI Nº 12.350/2010</td><td>15.711.299/0001-60</td></tr>
+<tr><td>03</td><td>ASOCIACION URUGUAYA DE FUTBOL - LEI Nº 12.350/2010</td><td>18.440.355/0001-67</td></tr>
+</table>

@@ -51,4 +51,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Total de Adolescentes</p></td>      <td rowspan="1" colspan="1"><p>Valor mensal por Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor total a ser repassado mensalmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Tubarão</p></td>      <td rowspan="1" colspan="1"><p>Centro de Atendimento Socioeducativo Provisório de Tubarão - CASEP</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>8.556,00</p></td>      <td rowspan="1" colspan="1"><p>8.556,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | Tubarão | Centro de Atendimento Socioeducativo Provisório de Tubarão - CASEP | Municipal | 85 | 8.556,00 | 8.556,00 |

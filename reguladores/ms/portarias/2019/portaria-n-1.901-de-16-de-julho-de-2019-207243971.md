@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350040</p></td><td><p>SP</p></td><td><p>ASSIS</p></td><td><p>SANTA CASA DE ASSIS</p></td><td><p>2081083</p></td><td><p>MUNICIPAL</p></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td><p>137.138,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 350040 | SP | ASSIS | SANTA CASA DE ASSIS | 2081083 | MUNICIPAL | 23.04 - ENTERAL E PARENTERAL | 137.138,40 |

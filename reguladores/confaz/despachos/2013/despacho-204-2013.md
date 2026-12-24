@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CELINA MARIA SOARES M.DE BARROS-ME</p> </td> <td> <p>02.762.719/0001-95</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2762013, nome: CAIXA ECF, versão: 1.5.0.0, código: MD-5: F7E523A1E2215315EA763DDE4E126592 *CAIXAECF</p> </td> </tr><tr><td> <p>D-LINK COMERCIO E PRESTAÇÃO DE SERVIÇOS DE INFORMÁTICA LTDA - ME</p> </td> <td> <p>07.980.122/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2812013, nome: Sipostos, versão: 1.0.0.4, código: MD-5: 8747FA7E315B366B1442C43DB6CA5F94 *PISTA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CELINA MARIA SOARES M.DE BARROS-ME | 02.762.719/0001-95 | Laudo de Análise Funcional de PAF-ECF número: POL2762013, nome: CAIXA ECF, versão: 1.5.0.0, código: MD-5: F7E523A1E2215315EA763DDE4E126592 \*CAIXAECF |
+| D-LINK COMERCIO E PRESTAÇÃO DE SERVIÇOS DE INFORMÁTICA LTDA - ME | 07.980.122/0001-30 | Laudo de Análise Funcional de PAF-ECF número: POL2812013, nome: Sipostos, versão: 1.0.0.4, código: MD-5: 8747FA7E315B366B1442C43DB6CA5F94 \*PISTA |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

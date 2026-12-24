@@ -111,7 +111,8 @@ CPF
 
 Testemunhas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>CPF:</p><p>RG:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>CPF:</p><p>RG:</p></td>     </tr>    </tbody>   </table>
+| Nome:<br>CPF:<br>RG: | Nome:<br>CPF:<br>RG: |
+| --- | --- |
 
 INFORMAÇÕES COMPLEMENTARES SOBRE A INSTITUIÇÃO:
 

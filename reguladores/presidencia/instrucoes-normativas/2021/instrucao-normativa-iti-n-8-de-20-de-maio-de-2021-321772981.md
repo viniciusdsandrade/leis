@@ -47,11 +47,23 @@ Versão 4.0
 
 CONTROLE DE ALTERAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato que aprovou a alteração</p></td>      <td rowspan="1" colspan="1"><p>Item alterado</p></td>      <td rowspan="1" colspan="1"><p>Descrição da alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN ITI nº 08, de 20.05.2021</p><p>Versão 4.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Revisão e consolidação conforme o Decreto n° 10.139, de 28 de novembro de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 08, de 01.10.2010</p><p>Versão 3.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova a versão 3.0 do DOC-ICP-10.02.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 02, de 11.12.2007</p><p>Versão 2.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova a versão 2.0 do DOC-ICP-10.02, na forma definida pelo anexo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 02, de 14.02.2006</p><p>Versão 1.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Estabelece a Estrutura Normativa Técnica e os Níveis de Segurança de Homologação a serem utilizados nos processos de homologação de sistemas e equipamentos de certificação digital no âmbito da ICP-Brasil e dá outras providências.</p></td>     </tr>    </tbody>   </table>
+| Ato que aprovou a alteração | Item alterado | Descrição da alteração |
+| --- | --- | --- |
+| IN ITI nº 08, de 20.05.2021<br>Versão 4.0 |  | Revisão e consolidação conforme o Decreto n° 10.139, de 28 de novembro de 2019. |
+| IN nº 08, de 01.10.2010<br>Versão 3.0 |  | Aprova a versão 3.0 do DOC-ICP-10.02. |
+| IN nº 02, de 11.12.2007<br>Versão 2.0 |  | Aprova a versão 2.0 do DOC-ICP-10.02, na forma definida pelo anexo. |
+| IN nº 02, de 14.02.2006<br>Versão 1.0 |  | Estabelece a Estrutura Normativa Técnica e os Níveis de Segurança de Homologação a serem utilizados nos processos de homologação de sistemas e equipamentos de certificação digital no âmbito da ICP-Brasil e dá outras providências. |
 
 LISTA DE SIGLAS E ACRÔNIMOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura de Chaves Públicas Brasileira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITI</p></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Tecnologia da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEA</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Ensaios e Auditoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MCT</p></td>      <td rowspan="1" colspan="1"><p>Manual de Condutas Técnicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NSH</p></td>      <td rowspan="1" colspan="1"><p>Níveis de Segurança de Homologação</p></td>     </tr>    </tbody>   </table>
+| SIGLA | DESCRIÇÃO |
+| --- | --- |
+| ICP-Brasil | Infraestrutura de Chaves Públicas Brasileira |
+| IN | Instrução Normativa |
+| ITI | Instituto Nacional de Tecnologia da Informação |
+| LEA | Laboratório de Ensaios e Auditoria |
+| MCT | Manual de Condutas Técnicas |
+| NSH | Níveis de Segurança de Homologação |
 
 1 DISPOSIÇÕES GERAIS
 

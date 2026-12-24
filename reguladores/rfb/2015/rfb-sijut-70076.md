@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70076/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70076/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70076"
-sha256_texto: "be97f59f4f422da98c401a8e14b853f3cd8e01f7707f16263ef5abe019b379ea"
+sha256_texto: "7d352116e3ca49481b4bcf542c7448d17fbb8f52c7b1e9cb1dbcd6c922986418"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 8, de 3 de dezembro de 2015
@@ -29,6 +29,8 @@ A Inspetora-Chefe da Inspetoria da Receita Federal do Brasil em Curitiba/PR, no 
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>INTERESSADO</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>DATA  				DA INAPTIDÃO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MENTHOR  				SYSTEM COMERCIAL IMPORTADORA E EXPORTADORA DE PRODUTOS DE TI LTDA  				- ME</p>  			</td>  			<td>  				<p>07.325.887/0001-37</p>  			</td>  			<td>  				<p>15165.723097/2014-21</p>  			</td>  			<td>  				<p>03/11/2011</p>  			</td>  		</tr>  	</table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| MENTHOR SYSTEM COMERCIAL IMPORTADORA E EXPORTADORA DE PRODUTOS DE TI LTDA - ME | 07.325.887/0001-37 | 15165.723097/2014-21 | 03/11/2011 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ

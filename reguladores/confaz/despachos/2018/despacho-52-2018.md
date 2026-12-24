@@ -25,10 +25,16 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> Get4 Serviços de Informática Ltda - ME</p> </td> <td> <p>07.216.249/0001-88</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0092018, nome: G - COM PDV, versão:1.4, código </p> <p>MD-5:</p> <p>93A98391B3798C72796891D58A558D9B *G - COM PDV</p> </td> </tr><tr><td> <p>Senior Sistemas S/A</p> </td> <td> <p> 80.680.093/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0112018, nome:  Senior Ponto de Venda, versão:  1.3.1, código </p> <p>MD-5:</p> <p>7DDAC81F7147F418A8FA923739AE6480 *SENIORPDV</p> </td> </tr><tr><td> <p> VGM Comercio, Consultoria e Sistemas Ltda</p> </td> <td> <p>00.215.264/0001-62</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0132018, nome: Check Consys, versão: 1.5.0.2018, código </p> <p>MD-5:</p> <p>F8EE6E1AD83D5DF144A66E0F3E182F44 *CHECK</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Get4 Serviços de Informática Ltda - ME | 07.216.249/0001-88 | Laudo de Análise Funcional de PAF-ECF número: POL0092018, nome: G - COM PDV, versão:1.4, código<br>MD-5:<br>93A98391B3798C72796891D58A558D9B \*G - COM PDV |
+| Senior Sistemas S/A | 80.680.093/0001-81 | Laudo de Análise Funcional de PAF-ECF número: POL0112018, nome: Senior Ponto de Venda, versão: 1.3.1, código<br>MD-5:<br>7DDAC81F7147F418A8FA923739AE6480 \*SENIORPDV |
+| VGM Comercio, Consultoria e Sistemas Ltda | 00.215.264/0001-62 | Laudo de Análise Funcional de PAF-ECF número: POL0132018, nome: Check Consys, versão: 1.5.0.2018, código<br>MD-5:<br>F8EE6E1AD83D5DF144A66E0F3E182F44 \*CHECK |
 
 2.Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>   CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RJ Consultores e Informática Ltda</p> </td> <td> <p> 00.073.778/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0042018, nome: SRVP, versão: 08.1.9, código </p> <p>MD-5:</p> <p>EFA63AEB991152C3F3B741EC74E4F189</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RJ Consultores e Informática Ltda | 00.073.778/0001-20 | Laudo de Análise Funcional de PAF-ECF número: INA0042018, nome: SRVP, versão: 08.1.9, código<br>MD-5:<br>EFA63AEB991152C3F3B741EC74E4F189 |
 
 BRUNO PESSANHA NEGRIS

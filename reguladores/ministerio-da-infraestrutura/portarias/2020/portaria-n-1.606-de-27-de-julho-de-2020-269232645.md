@@ -33,4 +33,46 @@ DIOGO PILONI E SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>VÉRTICE</p></td><td rowspan="1" colspan="1"><p>N (m)</p></td><td rowspan="1" colspan="1"><p>E (m)</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-1</p></td><td rowspan="1" colspan="1"><p>9070536.590</p></td><td rowspan="1" colspan="1"><p>283529.401</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-2</p></td><td rowspan="1" colspan="1"><p>9070531.925</p></td><td rowspan="1" colspan="1"><p>283540.188</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-3</p></td><td rowspan="1" colspan="1"><p>9070530.336</p></td><td rowspan="1" colspan="1"><p>283543.860</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-4</p></td><td rowspan="1" colspan="1"><p>9070529.121</p></td><td rowspan="1" colspan="1"><p>283545.034</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-5</p></td><td rowspan="1" colspan="1"><p>9070527.720</p></td><td rowspan="1" colspan="1"><p>283545.978</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-6</p></td><td rowspan="1" colspan="1"><p>9070526.140</p></td><td rowspan="1" colspan="1"><p>283546.675</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-7</p></td><td rowspan="1" colspan="1"><p>9070524.539</p></td><td rowspan="1" colspan="1"><p>283547.074</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-8</p></td><td rowspan="1" colspan="1"><p>9070522.854</p></td><td rowspan="1" colspan="1"><p>283547.192</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-9</p></td><td rowspan="1" colspan="1"><p>9070521.174</p></td><td rowspan="1" colspan="1"><p>283547.016</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-10</p></td><td rowspan="1" colspan="1"><p>9070519.550</p></td><td rowspan="1" colspan="1"><p>283546.550</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-11</p></td><td rowspan="1" colspan="1"><p>9070518.032</p></td><td rowspan="1" colspan="1"><p>283545.810</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-12</p></td><td rowspan="1" colspan="1"><p>9070470.232</p></td><td rowspan="1" colspan="1"><p>283524.143</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-13</p></td><td rowspan="1" colspan="1"><p>9070464.870</p></td><td rowspan="1" colspan="1"><p>283525.404</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-14</p></td><td rowspan="1" colspan="1"><p>9070458.373</p></td><td rowspan="1" colspan="1"><p>283528.050</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-15</p></td><td rowspan="1" colspan="1"><p>9070452.434</p></td><td rowspan="1" colspan="1"><p>283531.784</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-16</p></td><td rowspan="1" colspan="1"><p>9070447.234</p></td><td rowspan="1" colspan="1"><p>283536.492</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-17</p></td><td rowspan="1" colspan="1"><p>9070442.931</p></td><td rowspan="1" colspan="1"><p>283542.032</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-18</p></td><td rowspan="1" colspan="1"><p>9070439.655</p></td><td rowspan="1" colspan="1"><p>283548.235</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-19</p></td><td rowspan="1" colspan="1"><p>9070437.268</p></td><td rowspan="1" colspan="1"><p>283560.266</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-20</p></td><td rowspan="1" colspan="1"><p>9070441.055</p></td><td rowspan="1" colspan="1"><p>283561.108</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-21</p></td><td rowspan="1" colspan="1"><p>9070446.647</p></td><td rowspan="1" colspan="1"><p>283561.630</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-22</p></td><td rowspan="1" colspan="1"><p>9070452.704</p></td><td rowspan="1" colspan="1"><p>283561.351</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-23</p></td><td rowspan="1" colspan="1"><p>9070470.411</p></td><td rowspan="1" colspan="1"><p>283556.385</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-24</p></td><td rowspan="1" colspan="1"><p>9070479.677</p></td><td rowspan="1" colspan="1"><p>283554.205</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-25</p></td><td rowspan="1" colspan="1"><p>9070483.367</p></td><td rowspan="1" colspan="1"><p>283555.531</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-26</p></td><td rowspan="1" colspan="1"><p>9070487.244</p></td><td rowspan="1" colspan="1"><p>283560.335</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-27</p></td><td rowspan="1" colspan="1"><p>9070491.039</p></td><td rowspan="1" colspan="1"><p>283566.929</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-28</p></td><td rowspan="1" colspan="1"><p>9070493.391</p></td><td rowspan="1" colspan="1"><p>283570.696</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-29</p></td><td rowspan="1" colspan="1"><p>9070495.733</p></td><td rowspan="1" colspan="1"><p>283577.624</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-30</p></td><td rowspan="1" colspan="1"><p>9070498.031</p></td><td rowspan="1" colspan="1"><p>283584.437</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-31</p></td><td rowspan="1" colspan="1"><p>9070498.619</p></td><td rowspan="1" colspan="1"><p>283584.839</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-32</p></td><td rowspan="1" colspan="1"><p>9070499.374</p></td><td rowspan="1" colspan="1"><p>283585.098</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-33</p></td><td rowspan="1" colspan="1"><p>9070500.277</p></td><td rowspan="1" colspan="1"><p>283585.112</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-34</p></td><td rowspan="1" colspan="1"><p>9070500.870</p></td><td rowspan="1" colspan="1"><p>283584.909</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-35</p></td><td rowspan="1" colspan="1"><p>9070501.459</p></td><td rowspan="1" colspan="1"><p>283584.569</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-36</p></td><td rowspan="1" colspan="1"><p>9070502.171</p></td><td rowspan="1" colspan="1"><p>283583.728</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-37</p></td><td rowspan="1" colspan="1"><p>9070511.694</p></td><td rowspan="1" colspan="1"><p>283569.607</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-38</p></td><td rowspan="1" colspan="1"><p>9070519.394</p></td><td rowspan="1" colspan="1"><p>283560.176</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-39</p></td><td rowspan="1" colspan="1"><p>9070527.634</p></td><td rowspan="1" colspan="1"><p>283551.448</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-40</p></td><td rowspan="1" colspan="1"><p>9070533.374</p></td><td rowspan="1" colspan="1"><p>283545.068</p></td></tr><tr><td rowspan="1" colspan="1"><p>V-41</p></td><td rowspan="1" colspan="1"><p>9070539.950</p></td><td rowspan="1" colspan="1"><p>283530.828</p></td></tr></table>
+| VÉRTICE | N (m) | E (m) |
+| --- | --- | --- |
+| V-1 | 9070536.590 | 283529.401 |
+| V-2 | 9070531.925 | 283540.188 |
+| V-3 | 9070530.336 | 283543.860 |
+| V-4 | 9070529.121 | 283545.034 |
+| V-5 | 9070527.720 | 283545.978 |
+| V-6 | 9070526.140 | 283546.675 |
+| V-7 | 9070524.539 | 283547.074 |
+| V-8 | 9070522.854 | 283547.192 |
+| V-9 | 9070521.174 | 283547.016 |
+| V-10 | 9070519.550 | 283546.550 |
+| V-11 | 9070518.032 | 283545.810 |
+| V-12 | 9070470.232 | 283524.143 |
+| V-13 | 9070464.870 | 283525.404 |
+| V-14 | 9070458.373 | 283528.050 |
+| V-15 | 9070452.434 | 283531.784 |
+| V-16 | 9070447.234 | 283536.492 |
+| V-17 | 9070442.931 | 283542.032 |
+| V-18 | 9070439.655 | 283548.235 |
+| V-19 | 9070437.268 | 283560.266 |
+| V-20 | 9070441.055 | 283561.108 |
+| V-21 | 9070446.647 | 283561.630 |
+| V-22 | 9070452.704 | 283561.351 |
+| V-23 | 9070470.411 | 283556.385 |
+| V-24 | 9070479.677 | 283554.205 |
+| V-25 | 9070483.367 | 283555.531 |
+| V-26 | 9070487.244 | 283560.335 |
+| V-27 | 9070491.039 | 283566.929 |
+| V-28 | 9070493.391 | 283570.696 |
+| V-29 | 9070495.733 | 283577.624 |
+| V-30 | 9070498.031 | 283584.437 |
+| V-31 | 9070498.619 | 283584.839 |
+| V-32 | 9070499.374 | 283585.098 |
+| V-33 | 9070500.277 | 283585.112 |
+| V-34 | 9070500.870 | 283584.909 |
+| V-35 | 9070501.459 | 283584.569 |
+| V-36 | 9070502.171 | 283583.728 |
+| V-37 | 9070511.694 | 283569.607 |
+| V-38 | 9070519.394 | 283560.176 |
+| V-39 | 9070527.634 | 283551.448 |
+| V-40 | 9070533.374 | 283545.068 |
+| V-41 | 9070539.950 | 283530.828 |

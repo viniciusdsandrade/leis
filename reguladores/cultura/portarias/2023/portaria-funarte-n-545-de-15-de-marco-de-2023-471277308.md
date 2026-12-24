@@ -25,6 +25,15 @@ Considerando o constante dos autos do processo nº 01530.000657/2022-55, resolve
 
 **Art. 1º** Prorrogar o prazo de execução das pesquisas dos seguintes proponentes selecionados no Edital Bolsa Funarte de Pesquisa para Reconhecimento do Circo como Patrimônio Cultural Imaterial do Brasil:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Prazo Prorrogado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alda Fátima de Souza</p></td>      <td rowspan="1" colspan="1"><p>13/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cleiton Orman Oliveira</p></td>      <td rowspan="1" colspan="1"><p>18/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristina Villar de Souza</p></td>      <td rowspan="1" colspan="1"><p>07/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diogo Maroja</p></td>      <td rowspan="1" colspan="1"><p>07/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jean Ricardo Oliveira de Souza</p></td>      <td rowspan="1" colspan="1"><p>07/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luís Carlos Machado do Vale</p></td>      <td rowspan="1" colspan="1"><p>13/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sluchem Cherem</p></td>      <td rowspan="1" colspan="1"><p>07/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sula Kyriacos Mavrudis</p></td>      <td rowspan="1" colspan="1"><p>07/05/2023</p></td>     </tr>    </tbody>   </table>
+| Nome | Prazo Prorrogado |
+| --- | --- |
+| Alda Fátima de Souza | 13/05/2023 |
+| Cleiton Orman Oliveira | 18/05/2023 |
+| Cristina Villar de Souza | 07/05/2023 |
+| Diogo Maroja | 07/05/2023 |
+| Jean Ricardo Oliveira de Souza | 07/05/2023 |
+| Luís Carlos Machado do Vale | 13/05/2023 |
+| Sluchem Cherem | 07/05/2023 |
+| Sula Kyriacos Mavrudis | 07/05/2023 |
 
 LEONARDO LESSA DE MENDONÇA

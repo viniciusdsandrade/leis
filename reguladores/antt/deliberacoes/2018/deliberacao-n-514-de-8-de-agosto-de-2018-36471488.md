@@ -41,4 +41,29 @@ Diretor-Geral
 
 ## ANEXO I — Prazos para correção dos atrasos na execução das obras da Ferrovia Nova Transnordestina
 
-<table><tr></tr><tr><td><p>TRECHO</p></td><td><p>LOTE</p></td><td><p>PRAZOS (meses)</p></td></tr><tr><td><p>Trindade - Eliseu Martins</p></td><td><p>1</p></td><td><p>22</p></td></tr><tr><td></td><td><p>2</p></td><td><p>21</p></td></tr><tr><td></td><td><p>3</p></td><td><p>19</p></td></tr><tr><td></td><td><p>4</p></td><td><p>10</p></td></tr><tr><td></td><td><p>5</p></td><td><p>7</p></td></tr><tr><td></td><td><p>6</p></td><td><p>2</p></td></tr><tr><td><p>Missão Velha - Porto de Pecém</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td></td><td><p>3</p></td><td><p>10</p></td></tr><tr><td></td><td><p>4</p></td><td><p>12</p></td></tr><tr><td></td><td><p>5</p></td><td><p>14</p></td></tr><tr><td></td><td><p>6</p></td><td><p>16</p></td></tr><tr><td></td><td><p>7</p></td><td><p>18</p></td></tr><tr><td></td><td><p>8</p></td><td><p>20</p></td></tr><tr><td></td><td><p>9</p></td><td><p>22</p></td></tr><tr><td></td><td><p>10</p></td><td><p>23</p></td></tr><tr><td></td><td><p>11</p></td><td><p>24</p></td></tr><tr><td><p>Salgueiro - Porto de Suape</p></td><td><p>3</p></td><td><p>8</p></td></tr><tr><td></td><td><p>4</p></td><td><p>9</p></td></tr><tr><td></td><td><p>5</p></td><td><p>11</p></td></tr><tr><td></td><td><p>6</p></td><td><p>13</p></td></tr><tr><td></td><td><p>7</p></td><td><p>14</p></td></tr><tr><td></td><td><p>8</p></td><td><p>16</p></td></tr><tr><td></td><td><p>9</p></td><td><p>19</p></td></tr></table>
+| TRECHO | LOTE | PRAZOS (meses) |
+| --- | --- | --- |
+| Trindade - Eliseu Martins | 1 | 22 |
+|  | 2 | 21 |
+|  | 3 | 19 |
+|  | 4 | 10 |
+|  | 5 | 7 |
+|  | 6 | 2 |
+| Missão Velha - Porto de Pecém | 1 | 5 |
+|  | 2 | 7 |
+|  | 3 | 10 |
+|  | 4 | 12 |
+|  | 5 | 14 |
+|  | 6 | 16 |
+|  | 7 | 18 |
+|  | 8 | 20 |
+|  | 9 | 22 |
+|  | 10 | 23 |
+|  | 11 | 24 |
+| Salgueiro - Porto de Suape | 3 | 8 |
+|  | 4 | 9 |
+|  | 5 | 11 |
+|  | 6 | 13 |
+|  | 7 | 14 |
+|  | 8 | 16 |
+|  | 9 | 19 |

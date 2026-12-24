@@ -25,6 +25,12 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 537 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     DIRANT ANTONIO JUTINO - ME    </p>   </td>   <td>    <p>     64.369.341/0001-11    </p>   </td>   <td>    <p>     Av. C Número 524, Bairro Tropical    </p>    <p>     Contagem - MG    </p>    <p>     CEP: 32.070-570    </p>   </td>  </tr><tr><td>    <p>     ELCIN AUTOMAÇÃO COMERCIAL LTDA    </p>   </td>   <td>    <p>     09.292.499/0001-22    </p>   </td>   <td>    <p>     Rua Dr. Vicente Sanches, 125, Bairro Varginha    </p>    <p>     Itajubá - MG    </p>    <p>     CEP: 37501-082    </p>   </td>  </tr><tr><td>    <p>     LUCKY ELETRONICA COM. E REP. LTDA    </p>   </td>   <td>    <p>     34.744.110/0001-80    </p>   </td>   <td>    <p>     Avenida 02 de Abril, 431, Bairro Urupá    </p>    <p>     Ji-Paraná - RO    </p>    <p>     CEP: 76.900-207    </p>   </td>  </tr><tr><td>    <p>     MICROTEMA INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     06.014.650/0001-72    </p>   </td>   <td>    <p>     Rua Floriano Peixoto, 567, Centro    </p>    <p>     Alterosa - MG    </p>    <p>     CEP: 37145-000    </p>   </td>  </tr><tr><td>    <p>     MICROTEMA INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     06.014.650/0003-34    </p>   </td>   <td>    <p>     Rua Pedro Augusto Correia, 161, Centro    </p>    <p>     Carmo do Rio Claro - MG    </p>    <p>     CEP: 37150-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DIRANT ANTONIO JUTINO - ME | 64.369.341/0001-11 | Av. C Número 524, Bairro Tropical<br>Contagem - MG<br>CEP: 32.070-570 |
+| ELCIN AUTOMAÇÃO COMERCIAL LTDA | 09.292.499/0001-22 | Rua Dr. Vicente Sanches, 125, Bairro Varginha<br>Itajubá - MG<br>CEP: 37501-082 |
+| LUCKY ELETRONICA COM. E REP. LTDA | 34.744.110/0001-80 | Avenida 02 de Abril, 431, Bairro Urupá<br>Ji-Paraná - RO<br>CEP: 76.900-207 |
+| MICROTEMA INFORMÁTICA LTDA | 06.014.650/0001-72 | Rua Floriano Peixoto, 567, Centro<br>Alterosa - MG<br>CEP: 37145-000 |
+| MICROTEMA INFORMÁTICA LTDA | 06.014.650/0003-34 | Rua Pedro Augusto Correia, 161, Centro<br>Carmo do Rio Claro - MG<br>CEP: 37150-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

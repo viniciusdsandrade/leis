@@ -29,7 +29,26 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Fica incluído no grupo 06- Medicamentos, subgrupo 04- Componente Especializado da Assistência Farmacêutica, na Forma de organização 24 - Enzimas o medicamento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.24.009-0 ALFAELOSULFASE 1 mg/mL SOLUÇÃO INJETÁVEL (POR FRASCO AMPOLA DE 5mL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>0 mês (es)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>E76.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.24.009-0 ALFAELOSULFASE 1 mg/mL SOLUÇÃO INJETÁVEL (POR FRASCO AMPOLA DE 5mL) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 200 |
+| Sexo | Ambos |
+| Idade Mínima | 0 mês (es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | E76.2 |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 3º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP e o Repositório de Terminologia em Saúde - RTS, conforme as disposições desta Portaria.
 

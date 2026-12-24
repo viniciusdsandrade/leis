@@ -29,13 +29,31 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CONTA</strong></p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ENERGIA ELÉTRICA</p></td>      <td rowspan="1" colspan="1"><p>5008</p></td>      <td rowspan="1" colspan="1"><p>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>PLANO DE SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL, ENCARGOS E BENEFÍCIOS</p></td>      <td rowspan="1" colspan="1"><p>9.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>3007</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO INSTITUCIONAL EM EVENTOS NACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>2007</p></td>      <td rowspan="1" colspan="1"><p>REUNIÕES REGIMENTAIS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.047</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>3007</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO INSTITUCIONAL EM EVENTOS NACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>3014</p></td>      <td rowspan="1" colspan="1"><p>PROMOVER A EDUCAÇÃO CONTINUADA - CURSOS E PALESTRAS</p></td>      <td rowspan="1" colspan="1"><p>4.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>3014</p></td>      <td rowspan="1" colspan="1"><p>PROMOVER A EDUCAÇÃO CONTINUADA - CURSOS E PALESTRAS</p></td>      <td rowspan="1" colspan="1"><p>8.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.017</p></td>      <td rowspan="1" colspan="1"><p>BENS MÓVEIS NÃO ATIVAVEIS</p></td>      <td rowspan="1" colspan="1"><p>5013</p></td>      <td rowspan="1" colspan="1"><p>AQUISIÇÃO DE BENS DE CONSUMO</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>5014</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÃO REGIMENTAL</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>125.700<strong>,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>CONTA</strong></td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.3.1.3.02.01.032</td><td>SERVIÇOS DE ENERGIA ELÉTRICA</td><td>5008</td><td>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</td><td>20.000,00</td></tr>
+<tr><td>6.3.1.1.01.03.003</td><td>PLANO DE SAÚDE</td><td>2013</td><td>PESSOAL, ENCARGOS E BENEFÍCIOS</td><td>9.400,00</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>DIÁRIAS - CONSELHEIROS</td><td>3007</td><td>REPRESENTAÇÃO INSTITUCIONAL EM EVENTOS NACIONAIS</td><td>6.000,00</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>DIÁRIAS - CONSELHEIROS</td><td>2007</td><td>REUNIÕES REGIMENTAIS</td><td>5.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.047</td><td>INSCRIÇÕES</td><td>3007</td><td>REPRESENTAÇÃO INSTITUCIONAL EM EVENTOS NACIONAIS</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.026</td><td>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</td><td>3014</td><td>PROMOVER A EDUCAÇÃO CONTINUADA - CURSOS E PALESTRAS</td><td>4.700,00</td></tr>
+<tr><td>6.3.1.3.02.01.022</td><td>DEMAIS SERVIÇOS PROFISSIONAIS</td><td>3014</td><td>PROMOVER A EDUCAÇÃO CONTINUADA - CURSOS E PALESTRAS</td><td>8.600,00</td></tr>
+<tr><td>6.3.1.3.01.01.017</td><td>BENS MÓVEIS NÃO ATIVAVEIS</td><td>5013</td><td>AQUISIÇÃO DE BENS DE CONSUMO</td><td>9.000,00</td></tr>
+<tr><td>6.3.1.6.01.02.001</td><td>COTA PARTE</td><td>5014</td><td>CONTRIBUIÇÃO REGIMENTAL</td><td>60.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>125.700<strong>,00</strong></td></tr>
+</table>
 
 Parágrafo Único - Os Recursos utilizados para a cobertura deste Crédito Adicional Suplementar será oriunda de excesso de arrecadação na seguinte dotação:
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULA<strong>ÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>125.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>125.700<strong>,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>ANULA<strong>ÇÃO</strong></td></tr>
+<tr><td>6.2.1.1.01.001</td><td>PROFISSIONAIS</td><td></td><td></td><td>125.700,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>125.700<strong>,00</strong></td></tr>
+</table>
 
 JOSENY GUSMÃO DA SILVA
 

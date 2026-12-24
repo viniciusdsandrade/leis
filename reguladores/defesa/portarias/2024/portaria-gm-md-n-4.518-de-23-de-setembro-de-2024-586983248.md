@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 43ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>CYCOR CIBERNÉTICA PESQUISA, DESENVOLVIMENTO, FABRICAÇÃO E VENDA DE TECNOLOGIAS S/A</p></td>      <td rowspan="1" colspan="1"><p>31.031.795/0001-29</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM-MD Nº 4.787, DE 26 DE SETEMBRO DE 2023.</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | CYCOR CIBERNÉTICA PESQUISA, DESENVOLVIMENTO, FABRICAÇÃO E VENDA DE TECNOLOGIAS S/A | 31.031.795/0001-29 | PORTARIA GM-MD Nº 4.787, DE 26 DE SETEMBRO DE 2023. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42350/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42350/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42350"
-sha256_texto: "c9b122a9e1526179c1bef0460e2510d8831d96e675d1fc6b3152a5e20336cc79"
+sha256_texto: "5a37cf7aa0986a43bc66bdc06bf938d419b84d033991bd77cc17e9dc76ffd253"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 22, de 27 de maio de 2013
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.240.138/0001-20 </p>    </td>    <td>    <p>03.170.870/0001-05 </p>    </td>    <td>    <p>53.940.573/0001-61 </p>    </td>   </tr>  </table>
+| 01.240.138/0001-20 | 03.170.870/0001-05 | 53.940.573/0001-61 |
+| --- | --- | --- |

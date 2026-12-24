@@ -21,7 +21,13 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSS
 
 **Art. 1º** Incluir na estrutura organizacional do IFMT, Funções Gratificadas - FG 4 e FG 5, com fins de adequação da estrutura nos Sistemas SIORG, EORG e SIAPE, conforme disposições a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Campus</p></td>      <td rowspan="1" colspan="1"><p>Nome da Coordenação</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>01 Campus Alta Floresta</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Desenvolvimento Rural e Análise Ambiental</p></td>      <td rowspan="1" colspan="1"><p>FG 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante e Orientação Educacional</p></td>      <td rowspan="1" colspan="1"><p>FG 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Laboratórios</p></td>      <td rowspan="1" colspan="1"><p>FG 5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº</td><td>Campus</td><td>Nome da Coordenação</td><td>Função</td></tr>
+<tr><td colspan="2">01 Campus Alta Floresta</td><td>Coordenação de Desenvolvimento Rural e Análise Ambiental</td><td>FG 4</td></tr>
+<tr><td colspan="2"></td><td>Coordenação de Apoio ao Estudante e Orientação Educacional</td><td>FG 4</td></tr>
+<tr><td colspan="2"></td><td>Coordenação de Laboratórios</td><td>FG 5</td></tr>
+</table>
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

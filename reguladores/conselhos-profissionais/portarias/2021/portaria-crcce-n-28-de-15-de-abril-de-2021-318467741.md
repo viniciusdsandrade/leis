@@ -21,11 +21,20 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 26.100,00 (vinte e seis mil e cem reais) para as seguintes dotações em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.003</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADVOCATÍCIOS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.018</p></td>      <td rowspan="1" colspan="1"><p>SERV.DE DIVUL. INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>17.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>26.100,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.003 | SERVIÇOS ADVOCATÍCIOS | 5.000,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.018 | SERV.DE DIVUL. INSTITUCIONAL | 17.600,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 3.500,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 26.100,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUBVENÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>13.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>26.100,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.5.01.01.001 | SUBVENÇÕES | 5.100,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 4.000,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 4.000,00 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 13.000,00 |
+|  | TOTAL ANULAÇÃO | 26.100,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

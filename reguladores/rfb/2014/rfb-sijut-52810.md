@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52810/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52810/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52810"
-sha256_texto: "c938fa7605066c36ec36e922615d65d085257c8938f480305ddbb62d16bcb936"
+sha256_texto: "2dea954a0dde2e3fce6643e490b2a86ff1990c9c2a72defa7fe6084587faab2c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 4, de 28 de maio de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>82.044.538/0001-62</p>    </td>    <td>    <p>BRASIL NOVO MATERIAIS PARA CONSTRUCAO </p>    </td>   </tr>  </table>
+| 82.044.538/0001-62 | BRASIL NOVO MATERIAIS PARA CONSTRUCAO |
+| --- | --- |

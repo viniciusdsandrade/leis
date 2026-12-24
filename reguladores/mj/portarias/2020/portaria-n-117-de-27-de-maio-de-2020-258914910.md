@@ -23,7 +23,13 @@ O CONSELHO NACIONAL DE ARQUIVOS, neste ato representado pela sua Presidente, no 
 
 **Art. 2º** Adequar o Calendário de atividades constante no Anexo I do referido Edital de Seleção Pública, para observância dos prazos indicados abaixo:
 
-<table><tr></tr><tr><td><p>Etapa</p></td><td><p>Descrição</p></td><td><p>Prazo (a contar da etapa anterior)</p></td></tr><tr><td><p>01</p></td><td><p>Publicação do Edital de Seleção Pública</p></td><td><p>29/4/2020</p></td></tr><tr><td><p>02</p></td><td><p>Recebimento de inscrições</p></td><td><p>14/6/2020, às 23h59</p></td></tr><tr><td><p>03</p></td><td><p>Divulgação do resultado provisório</p></td><td><p>19/6/2020</p></td></tr><tr><td><p>04</p></td><td><p>Interposição de recursos</p></td><td><p>26/6/2020, às 23h59</p></td></tr><tr><td><p>05</p></td><td><p>Julgamento dos recursos, homologação e publicação do resultado final</p></td><td><p>03/7/2020</p></td></tr></table>
+| Etapa | Descrição | Prazo (a contar da etapa anterior) |
+| --- | --- | --- |
+| 01 | Publicação do Edital de Seleção Pública | 29/4/2020 |
+| 02 | Recebimento de inscrições | 14/6/2020, às 23h59 |
+| 03 | Divulgação do resultado provisório | 19/6/2020 |
+| 04 | Interposição de recursos | 26/6/2020, às 23h59 |
+| 05 | Julgamento dos recursos, homologação e publicação do resultado final | 03/7/2020 |
 
 **Art. 3º** No prazo de inscrições, prorrogado por esta Portaria, facultam-se aos candidatos, inclusive já inscritos, a complementação do currículo e o envio de documentos, pelo formulário disponível no endereço eletrônico do CONARQ http://conarq.arquivonacional.gov.br ou pelo correio eletrônico conarq@an.gov.br, com o fim de subsidiar a análise dos critérios de formação (especialização, mestrado, doutorado, pós-doutorado, livre-docência), de experiência profissional (cargos de direção ou chefia, liderança de projetos, participação em CPADs, docência) e de representatividade no âmbito de atuação e segmento de representação (manifestação de apoio ou participação e direção de colegiados, associações, grupos de pesquisa, entre outros), nos termos do item 4.3 do Edital mencionado.
 

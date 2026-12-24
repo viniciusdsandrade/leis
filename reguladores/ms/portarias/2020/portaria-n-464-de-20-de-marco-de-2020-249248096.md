@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PE</p></td><td><p>260720</p></td><td><p>IPOJUCA</p></td><td><p>9039031</p></td><td><p>MUNICIPAL</p></td><td><p>116276</p></td><td><p>V</p></td><td><p>NÃO</p></td><td><p>82.42 - UPA 24H NOVA OPCAO V</p></td><td><p>2.100.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260720 | IPOJUCA | 9039031 | MUNICIPAL | 116276 | V | NÃO | 82.42 - UPA 24H NOVA OPCAO V | 2.100.000,00 |

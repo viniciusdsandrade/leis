@@ -23,7 +23,10 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EGRESSOS DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>310 - SP</p></td>      <td rowspan="1" colspan="1"><p>Paulo César Antoniassi</p></td>      <td rowspan="1" colspan="1"><p>09.095</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>882 - SP</p></td>      <td rowspan="1" colspan="1"><p>Daniel Andrade Del Pintor</p></td>      <td rowspan="1" colspan="1"><p>36.010</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 310 - SP | Paulo César Antoniassi | 09.095 |
+| 882 - SP | Daniel Andrade Del Pintor | 36.010 |
 
 **Artigo 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

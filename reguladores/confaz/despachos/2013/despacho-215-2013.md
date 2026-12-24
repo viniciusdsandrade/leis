@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Fundação São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VPSA TECNOLOGIA E INFORMÁTICA LTDA.</p> </td> <td> <p>07.557.094/0001-43</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0192013, nome: PDV VPSA,</p> <p>versão: 3.0 código: MD-5: 9428C1CC03CA43DA67A2DE36A7598FB0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VPSA TECNOLOGIA E INFORMÁTICA LTDA. | 07.557.094/0001-43 | Laudo de Análise Funcional de PAF-ECF número: PSP0192013, nome: PDV VPSA,<br>versão: 3.0 código: MD-5: 9428C1CC03CA43DA67A2DE36A7598FB0 |
 
 2\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JOCSAN BEZERRA SANTOS – ME</p> </td> <td> <p>05.865.986/0001-61</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0112013, nome: SisECF,</p> <p>versão: 7.1, código : MD-5 : 4AE984575ADF2C02D1B208583612522B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JOCSAN BEZERRA SANTOS – ME | 05.865.986/0001-61 | Laudo de Análise Funcional de PAF-ECF número: UDB0112013, nome: SisECF,<br>versão: 7.1, código : MD-5 : 4AE984575ADF2C02D1B208583612522B |
 
 3\. Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BEMATECH S/A</p> </td> <td> <p>82.373.077/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0292013, nome: MultiPDV, versão: 01.01.00, código: MD-5: 90d13cd5c304c35c49e5dbe3f6524aee</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BEMATECH S/A | 82.373.077/0001-71 | Laudo de Análise Funcional de PAF-ECF número: INA0292013, nome: MultiPDV, versão: 01.01.00, código: MD-5: 90d13cd5c304c35c49e5dbe3f6524aee |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

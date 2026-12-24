@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41755/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41755/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41755"
-sha256_texto: "229ec6cd8f1441ea2c0570ec4dc682195c68b3b7e143dca4a4d7b346470ed21e"
+sha256_texto: "b9c4175769e32f72a0bf23daa8528f65dc5f4c54fc735b72cb04eb139a764607"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 3, de 7 de maio de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluir no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachante Aduaneiro, a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº DO PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11042.720221/2013-51 </p>    </td>    <td>    <p>MURIEL DE    MATTOS GARCIA</p>    </td>    <td>    <p>011.591.090-52</p>    </td>   </tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720221/2013-51 | MURIEL DE MATTOS GARCIA | 011.591.090-52 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

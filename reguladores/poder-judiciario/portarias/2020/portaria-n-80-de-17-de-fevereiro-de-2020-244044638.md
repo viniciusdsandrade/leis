@@ -37,19 +37,78 @@ EXERCÍCIO DE REFERÊNCIA: 2020
 
 Em R$
 
-<table><tr></tr><tr><td><p>PERÍODO</p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>OUTRAS DESPESAS CORRENTES, INVESTIMENTOS E INVERSÕES FINANCEIRAS</p></td></tr><tr><td><p>Em janeiro</p></td><td><p>1.197.447.178</p></td><td><p>137.645.467</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>2.095.447.178</p></td><td><p>298.245.467</p></td></tr><tr><td><p>Até março</p></td><td><p>2.993.447.178</p></td><td><p>458.845.467</p></td></tr><tr><td><p>Até abril</p></td><td><p>3.891.447.178</p></td><td><p>619.445.467</p></td></tr><tr><td><p>Até maio</p></td><td><p>4.789.447.178</p></td><td><p>780.045.467</p></td></tr><tr><td><p>Até junho</p></td><td><p>5.727.447.178</p></td><td><p>940.645.467</p></td></tr><tr><td><p>Até julho</p></td><td><p>6.625.447.178</p></td><td><p>1.101.245.467</p></td></tr><tr><td><p>Até agosto</p></td><td><p>7.523.447.178</p></td><td><p>1.261.845.467</p></td></tr><tr><td><p>Até setembro</p></td><td><p>8.421.447.178</p></td><td><p>1.422.445.467</p></td></tr><tr><td><p>Até outubro</p></td><td><p>9.319.447.178</p></td><td><p>1.583.045.467</p></td></tr><tr><td><p>Até novembro</p></td><td><p>10.217.447.178</p></td><td><p>1.743.645.467</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>10.501.392.783</p></td><td><p>1.811.021.978</p></td></tr></table>
+| PERÍODO | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES, INVESTIMENTOS E INVERSÕES FINANCEIRAS |
+| --- | --- | --- |
+| Em janeiro | 1.197.447.178 | 137.645.467 |
+| Até fevereiro | 2.095.447.178 | 298.245.467 |
+| Até março | 2.993.447.178 | 458.845.467 |
+| Até abril | 3.891.447.178 | 619.445.467 |
+| Até maio | 4.789.447.178 | 780.045.467 |
+| Até junho | 5.727.447.178 | 940.645.467 |
+| Até julho | 6.625.447.178 | 1.101.245.467 |
+| Até agosto | 7.523.447.178 | 1.261.845.467 |
+| Até setembro | 8.421.447.178 | 1.422.445.467 |
+| Até outubro | 9.319.447.178 | 1.583.045.467 |
+| Até novembro | 10.217.447.178 | 1.743.645.467 |
+| Até dezembro | 10.501.392.783 | 1.811.021.978 |
 
 Em R$
 
-<table><tr></tr><tr><td><p>SENTENÇAS JUDICIAIS TRANSITADAS EM JULGADO (PRECATÓRIOS)</p></td></tr><tr><td><p></p></td><td><p>UNIÃO FEDERAL, AUTARQUIAS E FUNDAÇÕES FEDERAIS</p></td><td><p>FUNDO NACIONAL DE ASSISTÊNCIA SOCIAL E FUNDO DO REGIME GERAL DA PREVIDÊNCIA SOCIAL</p></td></tr><tr><td></td><td><p>NATUREZA ALIMENTÍCIA</p></td><td><p>OUTRAS NATUREZAS</p></td><td><p>BENEFÍCIOS ASSISTENCIAIS E PREVIDENCIÁRIOS</p></td></tr><tr><td><p>PERÍODO</p></td><td><p>GND 1</p></td><td><p>GND 3</p></td><td><p>GND 3 e GND 5</p></td><td><p>GND 3</p></td></tr><tr><td><p>Em janeiro</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até fevereiro</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até março</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até abril</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até maio</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até junho</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até julho</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até agosto</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Até setembro</p></td><td><p>406.725</p></td><td><p>1.263.355.943</p></td><td><p>-</p></td><td><p>213.773.745</p></td></tr><tr><td><p>Até outubro</p></td><td><p>406.725</p></td><td><p>1.263.355.943</p></td><td><p>667.023.875</p></td><td><p>213.773.745</p></td></tr><tr><td><p>Até novembro</p></td><td><p>406.725</p></td><td><p>1.263.355.943</p></td><td><p>667.023.875</p></td><td><p>213.773.745</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>406.725</p></td><td><p>1.263.355.943</p></td><td><p>667.023.875</p></td><td><p>213.773.745</p></td></tr></table>
+| SENTENÇAS JUDICIAIS TRANSITADAS EM JULGADO (PRECATÓRIOS) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | UNIÃO FEDERAL, AUTARQUIAS E FUNDAÇÕES FEDERAIS | FUNDO NACIONAL DE ASSISTÊNCIA SOCIAL E FUNDO DO REGIME GERAL DA PREVIDÊNCIA SOCIAL |  |  |
+|  | NATUREZA ALIMENTÍCIA | OUTRAS NATUREZAS | BENEFÍCIOS ASSISTENCIAIS E PREVIDENCIÁRIOS |  |
+| PERÍODO | GND 1 | GND 3 | GND 3 e GND 5 | GND 3 |
+| Em janeiro |  |  |  |  |
+| Até fevereiro |  |  |  |  |
+| Até março |  |  |  |  |
+| Até abril |  |  |  |  |
+| Até maio |  |  |  |  |
+| Até junho |  |  |  |  |
+| Até julho |  |  |  |  |
+| Até agosto |  |  |  |  |
+| Até setembro | 406.725 | 1.263.355.943 | - | 213.773.745 |
+| Até outubro | 406.725 | 1.263.355.943 | 667.023.875 | 213.773.745 |
+| Até novembro | 406.725 | 1.263.355.943 | 667.023.875 | 213.773.745 |
+| Até dezembro | 406.725 | 1.263.355.943 | 667.023.875 | 213.773.745 |
 
 Em R$
 
-<table><tr></tr><tr><td><p>SENTENÇAS JUDICIAIS TRANSITADAS EM JULGADO DE PEQUENO VALOR (RPV)</p></td></tr><tr><td><p></p></td><td><p>UNIÃO FEDERAL, AUTARQUIAS E FUNDAÇÕES FEDERAIS</p></td><td><p>FUNDO NACIONAL DE ASSISTÊNCIA SOCIAL E FUNDO DO REGIME GERAL DA PREVIDÊNCIA SOCIAL</p></td></tr><tr><td><p>PERÍODO</p></td><td><p>NATUREZA ALIMENTÍCIA</p></td><td><p>OUTRAS NATUREZAS</p></td><td><p>BENEFÍCIOS ASSISTENCIAIS E PREVIDENCIÁRIOS</p></td></tr><tr><td><p>Em janeiro</p></td><td><p>932.923</p></td><td><p>69.285.007</p></td><td><p>522.987.833</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>62.178.311</p></td><td><p>162.105.202</p></td><td><p>1.198.790.231</p></td></tr><tr><td><p>Até março</p></td><td><p>145.855.451</p></td><td><p>738.484.844</p></td><td><p>2.466.382.490</p></td></tr><tr><td><p>Até abril</p></td><td><p>335.155.644</p></td><td><p>485.557.906</p></td><td><p>3.484.010.583</p></td></tr><tr><td><p>Até maio</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até junho</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até julho</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até agosto</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até setembro</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até outubro</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até novembro</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>608.097.779</p></td><td><p>771.114.047</p></td><td><p>5.438.005.928</p></td></tr></table>
+| SENTENÇAS JUDICIAIS TRANSITADAS EM JULGADO DE PEQUENO VALOR (RPV) |  |  |  |
+| --- | --- | --- | --- |
+|  | UNIÃO FEDERAL, AUTARQUIAS E FUNDAÇÕES FEDERAIS | FUNDO NACIONAL DE ASSISTÊNCIA SOCIAL E FUNDO DO REGIME GERAL DA PREVIDÊNCIA SOCIAL |  |
+| PERÍODO | NATUREZA ALIMENTÍCIA | OUTRAS NATUREZAS | BENEFÍCIOS ASSISTENCIAIS E PREVIDENCIÁRIOS |
+| Em janeiro | 932.923 | 69.285.007 | 522.987.833 |
+| Até fevereiro | 62.178.311 | 162.105.202 | 1.198.790.231 |
+| Até março | 145.855.451 | 738.484.844 | 2.466.382.490 |
+| Até abril | 335.155.644 | 485.557.906 | 3.484.010.583 |
+| Até maio | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até junho | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até julho | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até agosto | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até setembro | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até outubro | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até novembro | 608.097.779 | 771.114.047 | 5.438.005.928 |
+| Até dezembro | 608.097.779 | 771.114.047 | 5.438.005.928 |
 
 Em R$
 
-<table><tr></tr><tr><td><p>CONTRIBUIÇÃO DA UNIÃO, DE SUAS AUTARQUIAS E FUNDAÇÕES PARA O CUSTEIO DO REGIME DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS FEDERAIS DECORRENTE DO PAGAMENTO DE PRECATÓRIOS E REQUISIÇÕES DE PEQUENO VALOR.</p></td></tr><tr><td><p></p></td><td><p>UNIÃO FEDERAL, AUTARQUIAS E FUNDAÇÕES FEDERAIS</p></td></tr><tr><td><p>PERÍODO</p></td><td><p>NATUREZA ALIMENTÍCIA</p></td></tr><tr><td><p>Em janeiro</p></td><td><p>6.448.077</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>10.975.728</p></td></tr><tr><td><p>Até março</p></td><td><p>17.468.379</p></td></tr><tr><td><p>Até abril</p></td><td><p>26.778.841</p></td></tr><tr><td><p>Até maio</p></td><td><p>40.130.043</p></td></tr><tr><td><p>Até junho</p></td><td><p>59.275.668</p></td></tr><tr><td><p>Até julho</p></td><td><p>86.730.493</p></td></tr><tr><td><p>Até agosto</p></td><td><p>126.100.712</p></td></tr><tr><td><p>Até setembro</p></td><td><p>182.557.607</p></td></tr><tr><td><p>Até outubro</p></td><td><p>263.516.794</p></td></tr><tr><td><p>Até novembro</p></td><td><p>379.612.268</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>546.049.157</p></td></tr></table>
+| CONTRIBUIÇÃO DA UNIÃO, DE SUAS AUTARQUIAS E FUNDAÇÕES PARA O CUSTEIO DO REGIME DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS FEDERAIS DECORRENTE DO PAGAMENTO DE PRECATÓRIOS E REQUISIÇÕES DE PEQUENO VALOR. |  |
+| --- | --- |
+|  | UNIÃO FEDERAL, AUTARQUIAS E FUNDAÇÕES FEDERAIS |
+| PERÍODO | NATUREZA ALIMENTÍCIA |
+| Em janeiro | 6.448.077 |
+| Até fevereiro | 10.975.728 |
+| Até março | 17.468.379 |
+| Até abril | 26.778.841 |
+| Até maio | 40.130.043 |
+| Até junho | 59.275.668 |
+| Até julho | 86.730.493 |
+| Até agosto | 126.100.712 |
+| Até setembro | 182.557.607 |
+| Até outubro | 263.516.794 |
+| Até novembro | 379.612.268 |
+| Até dezembro | 546.049.157 |
 
 Juíza SIMONE DOS SANTOS LEMOS FERNANDES
 

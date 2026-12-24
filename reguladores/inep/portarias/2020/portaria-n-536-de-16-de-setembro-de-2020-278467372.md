@@ -17,7 +17,7 @@ baixado_em: 2026-10-21
 
 PORTARIA Nº 536, DE 16 DE SETEMBRO DE 2020
 
-<table><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Regulamenta a Gestão do Banco de Avaliadores do Sistema Nacional de Avaliação da Educação Superior - BASis e do Banco de Avaliadores do Sistema de Avaliação de Escolas de Governo - SAEG.</p></td></tr></table>
+Regulamenta a Gestão do Banco de Avaliadores do Sistema Nacional de Avaliação da Educação Superior - BASis e do Banco de Avaliadores do Sistema de Avaliação de Escolas de Governo - SAEG.
 
 O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA - INEP, no exercício da competência que lhe foi outorgada pelo inciso VI do art. 16 do anexo I do Decreto nº 6.317, de 20 de dezembro de 2007 e em vista do que dispõem os artigos 83 e 84 do Decreto nº 9.235, de 15 de dezembro de 2017, bem como do que dispõe o art. 3º da Portaria MEC nº 649, de 28 de julho de 2014, resolve:
 

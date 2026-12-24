@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1.Escola Fundação Instituto Nacional de Telecomunicação -INA
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Unisys  Brasil Ltda       </p><p></p>               </td>    <td>     <p>             33.426.420/0009-40       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0252011, nome: Calypso, versão:  CA.18.c00, código MD-5: 34e1533e6266ab8b9ac314cdce4692eb       </p><p></p>               </td>   </tr><tr><td>     <p>             Unisys  Brasil Ltda       </p><p></p>               </td>    <td>     <p>             33.426.420/0009-40       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0242011, nome: Calypso, versão:  GB.15T.c00, código MD-5: e0b7105c0fa1e85cf99378e13933069f       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0252011, nome: Calypso, versão: CA.18.c00, código MD-5: 34e1533e6266ab8b9ac314cdce4692eb |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0242011, nome: Calypso, versão: GB.15T.c00, código MD-5: e0b7105c0fa1e85cf99378e13933069f |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44062/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44062/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44062"
-sha256_texto: "b5b05135594b3b94f3d7e95af27ce7c421dac4af23505f8bb6550521fc9168e7"
+sha256_texto: "cd72dab246d2294719852d5c3d65e439c6641798a27273ec18498a52140a0a64"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 160, de 22 de julho de 2013
@@ -39,4 +39,9 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE </p>    <p>(mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>    <td>    <p>MPF</p>    </td>   </tr>   <tr>    <td>    <p>74.102.500/0001-70 </p>    </td>    <td>    <p>DI VERITA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.10.90 </p>    </td>    <td>    <p>L</p>    </td>    <td>    <p>10.1.06.00-2013-00533-5</p>    </td>   </tr>   <tr>    <td>    <p>89.967.020/0001-40 </p>    </td>    <td>    <p>FONTANA DI BACCO (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>10.1.06.00-2013-00531-9</p>    </td>   </tr>   <tr>    <td>    <p>94.484.946/0001-14 </p>    </td>    <td>    <p>DON ERNESTO COMUM) (VINHO </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>10.1.06.00-2013-00532-7</p>    </td>   </tr>   <tr>    <td>    <p>94.484.946/0001-14 </p>    </td>    <td>    <p>DON ERNESTO COMUM) (VINHO </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>10.1.06.00-2013-00532-7</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE<br>(mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 74.102.500/0001-70 | DI VERITA | De 671ml até 1000ml | 2204.10.90 | L | 10.1.06.00-2013-00533-5 |
+| 89.967.020/0001-40 | FONTANA DI BACCO (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | E | 10.1.06.00-2013-00531-9 |
+| 94.484.946/0001-14 | DON ERNESTO COMUM) (VINHO | Acima de 1000ml | 2204.21.00 | E | 10.1.06.00-2013-00532-7 |
+| 94.484.946/0001-14 | DON ERNESTO COMUM) (VINHO | Acima de 1000ml | 2204.21.00 | E | 10.1.06.00-2013-00532-7 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50199/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50199/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50199"
-sha256_texto: "d16ebe60f6eb69c82da749f2fbeb36860d688638529b9ac8a2a603743dc8ff54"
+sha256_texto: "7266fd08de7a86f49ed69e50759c6f4c32ca58d758a20b66b7662b6a46031efe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 31, de 14 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>MAGISTRAL LABORATÓRIOS DE    MANIPULAÇÃO LTDA.</p>    </td>    <td>    <p>50.606.359/0001-85</p>    </td>    <td>    <p>19515.722783/2013-37</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| MAGISTRAL LABORATÓRIOS DE MANIPULAÇÃO LTDA. | 50.606.359/0001-85 | 19515.722783/2013-37 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

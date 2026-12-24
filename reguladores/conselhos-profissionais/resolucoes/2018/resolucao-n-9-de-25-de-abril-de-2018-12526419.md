@@ -791,17 +791,23 @@ Comentários/Sugestões relacionados aos estudos de normatização:
 
 C - Requisitos Mínimos
 
-<table><tr></tr><tr><td><p>C1. Manual</p><p>( ) Sim ( ) Não</p></td><td><p>Nível A+, A ou B no item A10 (Qualidade geral do manual).</p></td></tr></table>
+| C1. Manual<br>( ) Sim ( ) Não | Nível A+, A ou B no item A10 (Qualidade geral do manual). |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>C2. Fundamentação teórica</p><p>( ) Sim ( ) Não</p></td><td><p>Nível A+, A ou B no item B5 (Fundamentação teórica).</p></td></tr></table>
+| C2. Fundamentação teórica<br>( ) Sim ( ) Não | Nível A+, A ou B no item B5 (Fundamentação teórica). |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>C3. Análise de itens</p><p>( ) Sim ( ) Não</p></td><td><p>Nível A+, A ou B no item B6 (quando aplicável ao teste).</p></td></tr></table>
+| C3. Análise de itens<br>( ) Sim ( ) Não | Nível A+, A ou B no item B6 (quando aplicável ao teste). |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>C4. Precisão</p><p>( ) Sim ( ) Não</p></td><td><p>Nível A+, A ou B no item B7.3</p></td></tr></table>
+| C4. Precisão<br>( ) Sim ( ) Não | Nível A+, A ou B no item B7.3 |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>C5. Validade</p><p>( ) Sim ( ) Não</p></td><td><p>Nível A+, A ou B no item B8.8</p></td></tr></table>
+| C5. Validade<br>( ) Sim ( ) Não | Nível A+, A ou B no item B8.8 |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>C6. Sistema de correção e interpretação dos resultados</p><p>( ) Sim ( ) Não</p></td><td><p>Nível A+, A ou B no item B9.3</p></td></tr></table>
+| C6. Sistema de correção e interpretação dos resultados<br>( ) Sim ( ) Não | Nível A+, A ou B no item B9.3 |
+| --- | --- |
 
 O teste psicológico atende os requisitos mínimos (C1 a C6) ?
 

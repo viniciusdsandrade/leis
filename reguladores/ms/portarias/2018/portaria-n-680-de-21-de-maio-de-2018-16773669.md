@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 12 SP 23</p></td></tr><tr><td><p>II - responsável técnico: Márcio Dias de Almeida, Gastroenterologista, CRM 75701.</p></td></tr></table>
+I - Nº do SNT 1 02 12 SP 23
+
+II - responsável técnico: Márcio Dias de Almeida, Gastroenterologista, CRM 75701.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

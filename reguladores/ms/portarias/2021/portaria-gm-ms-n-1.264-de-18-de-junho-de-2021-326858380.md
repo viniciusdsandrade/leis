@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150543</p></td>      <td rowspan="1" colspan="1"><p>OURILÂNDIA DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>NS DO CARMO COMERCIO ATACADISTA</p></td>      <td rowspan="1" colspan="1"><p>9830413</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 72.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR A SER DEDUZIDO (ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150543 | OURILÂNDIA DO NORTE | NS DO CARMO COMERCIO ATACADISTA | 9830413 | MUNICIPAL | 81.04 - IAE - PI | R$ 72.000,00 |

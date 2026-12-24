@@ -125,6 +125,19 @@ IMAGEM 1
 
 ## ANEXO II — VALORES MÍNIMOS DE CAMADAS SEMIRREDUTORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>kVp</strong></p></td>      <td rowspan="1" colspan="3"><p><strong>CSR (mmAl)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Monofásico</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Trifásico</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Alta frequência (recomendação)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>1,5</p></td>      <td rowspan="1" colspan="1"><p>1,6</p></td>      <td rowspan="1" colspan="1"><p>1,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>1,8</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>      <td rowspan="1" colspan="1"><p>2,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>2,1</p></td>      <td rowspan="1" colspan="1"><p>2,3</p></td>      <td rowspan="1" colspan="1"><p>2,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>2,3</p></td>      <td rowspan="1" colspan="1"><p>2,6</p></td>      <td rowspan="1" colspan="1"><p>2,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>2,5</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>      <td rowspan="1" colspan="1"><p>3,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>2,7</p></td>      <td rowspan="1" colspan="1"><p>3,2</p></td>      <td rowspan="1" colspan="1"><p>3,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>      <td rowspan="1" colspan="1"><p>3,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>3,2</p></td>      <td rowspan="1" colspan="1"><p>3,9</p></td>      <td rowspan="1" colspan="1"><p>4,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>      <td rowspan="1" colspan="1"><p>4,1</p></td>      <td rowspan="1" colspan="1"><p>4,7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>kVp</strong></td><td colspan="3"><strong>CSR (mmAl)</strong></td></tr>
+<tr><td></td><td><strong>Monofásico</strong></td><td><strong>Trifásico</strong></td><td><strong>Alta frequência (recomendação)</strong></td></tr>
+<tr><td>50</td><td>1,5</td><td>1,6</td><td>1,8</td></tr>
+<tr><td>60</td><td>1,8</td><td>2,0</td><td>2,2</td></tr>
+<tr><td>70</td><td>2,1</td><td>2,3</td><td>2,5</td></tr>
+<tr><td>80</td><td>2,3</td><td>2,6</td><td>2,9</td></tr>
+<tr><td>90</td><td>2,5</td><td>3,0</td><td>3,2</td></tr>
+<tr><td>100</td><td>2,7</td><td>3,2</td><td>3,6</td></tr>
+<tr><td>110</td><td>3,0</td><td>3,5</td><td>3,9</td></tr>
+<tr><td>120</td><td>3,2</td><td>3,9</td><td>4,3</td></tr>
+<tr><td>130</td><td>3,5</td><td>4,1</td><td>4,7</td></tr>
+</table>
 
 (\*) Republicada por ter saído com incorreção no original, publicado no Diário Oficial da União n° 101, de 31 de maio de 2021, Seção 1, pág. 150.

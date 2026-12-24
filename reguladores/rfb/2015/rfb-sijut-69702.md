@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69702/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69702/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69702"
-sha256_texto: "9b863787ffb2b8a18f3006b620c1378da1e94a969c23db04bfdaa4a9e3c37e81"
+sha256_texto: "98aa4d2850c8c3e605d64e4805f5e5064d002eea4f99e9e3f3b01bdeeb09a4cb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 41, de 20 de novembro de 2015
@@ -35,4 +35,9 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14.417.774/0001-27</p>  			</td>  			<td>  				<p>BEM  				ME QUER OURO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>K</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14.417.774/0001-27</p>  			</td>  			<td>  				<p>BEM  				ME QUER PRATA</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>K</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14.417.774/0001-27</p>  			</td>  			<td>  				<p>BEM  				ME QUER OURO</p>  			</td>  			<td>  				<p>Até  				180ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>G</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14.417.774/0001-27</p>  			</td>  			<td>  				<p>BEM  				ME QUER PRATA</p>  			</td>  			<td>  				<p>Até  				180ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>G</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 14.417.774/0001-27 | BEM ME QUER OURO | De 181ml até 375ml | 2208.40.00 | K |
+| 14.417.774/0001-27 | BEM ME QUER PRATA | De 181ml até 375ml | 2208.40.00 | K |
+| 14.417.774/0001-27 | BEM ME QUER OURO | Até 180ml | 2208.40.00 | G |
+| 14.417.774/0001-27 | BEM ME QUER PRATA | Até 180ml | 2208.40.00 | G |

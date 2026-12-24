@@ -39,7 +39,25 @@ POLÍTICAS CONTÁBEIS, MUDANÇA DE ESTIMATIVA E RETIFICAÇÃO DE ERRO
 
 Correlação às Normas Internacionais de Contabilidade - IAS 8
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>3 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POLÍTICAS CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>7 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seleção e aplicação de políticas contábeis</p></td>      <td rowspan="1" colspan="1"><p>7 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uniformidade de políticas contábeis</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança nas políticas contábeis</p></td>      <td rowspan="1" colspan="1"><p>14 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Aplicação de mudanças de políticas contábeis</em></p></td>      <td rowspan="1" colspan="1"><p>19 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação retrospectiva</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limitação à aplicação retrospectiva</p></td>      <td rowspan="1" colspan="1"><p>23 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação</p></td>      <td rowspan="1" colspan="1"><p>28 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUDANÇA NAS ESTIMATIVAS CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>32 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação</p></td>      <td rowspan="1" colspan="1"><p>39 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RETIFICAÇÃO DE ERRO</p></td>      <td rowspan="1" colspan="1"><p>41 - 49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limitação à reapresentação retrospectiva</p></td>      <td rowspan="1" colspan="1"><p>43 - 48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação de erro de período anterior</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IMPRATICABILIDADE DA APLICAÇÃO E DA REAPRESENTAÇÃO RETROSPECTIVAS</p></td>      <td rowspan="1" colspan="1"><p>50 - 53</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 2 |
+| ALCANCE | 3 - 4 |
+| DEFINIÇÕES | 5 - 6 |
+| POLÍTICAS CONTÁBEIS | 7 - 31 |
+| Seleção e aplicação de políticas contábeis | 7 - 12 |
+| Uniformidade de políticas contábeis | 13 |
+| Mudança nas políticas contábeis | 14 - 31 |
+| *Aplicação de mudanças de políticas contábeis* | 19 - 27 |
+| Aplicação retrospectiva | 22 |
+| Limitação à aplicação retrospectiva | 23 - 27 |
+| Divulgação | 28 - 31 |
+| MUDANÇA NAS ESTIMATIVAS CONTÁBEIS | 32 - 40 |
+| Divulgação | 39 - 40 |
+| RETIFICAÇÃO DE ERRO | 41 - 49 |
+| Limitação à reapresentação retrospectiva | 43 - 48 |
+| Divulgação de erro de período anterior | 49 |
+| IMPRATICABILIDADE DA APLICAÇÃO E DA REAPRESENTAÇÃO RETROSPECTIVAS | 50 - 53 |
 
 Objetivo
 

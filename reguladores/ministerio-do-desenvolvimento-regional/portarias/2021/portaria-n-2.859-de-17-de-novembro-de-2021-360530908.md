@@ -37,4 +37,6 @@ DANIEL DE OLIVEIRA DUARTE FERREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Queimada Nova</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>3461.24.1206/2018</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária e Elaboração de Estudos e Projetos no Município de Queimada Nova-PI.</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.845.000,00</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Queimada Nova | PI | 3461.24.1206/2018 | Obras de Qualificação Viária e Elaboração de Estudos e Projetos no Município de Queimada Nova-PI. | Caixa Econômica Federal (CAIXA) | R$ 2.845.000,00 |

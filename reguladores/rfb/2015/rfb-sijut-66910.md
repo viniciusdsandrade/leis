@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66910/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66910/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66910"
-sha256_texto: "8c83a9e7671b05d9481126a96130e965399181a35022cb5d781445800232a007"
+sha256_texto: "97a9c2a907b901a226d9c3f5b41fe4f965715dfa9d90f9723864ca5377bcf4dd"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/BAU nº 40, de 6 de agosto de 2015
@@ -25,7 +25,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 2º, § 4º, II e art. 5º, incisos II e XI da Lei nº 9.964, de 10 de abril de 2000, inadimplência no pagamento de parcelas mensais e não auferimento de receita bruta por 9 (nove) meses consecutivos, as pessoas jurídicas relacionadas no quadro abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.429.143/0001-01</p>  		</td>  		<td>  			<p>MARIA  			OTILIA LOCATELLI DE MORAES - EPP</p>  		</td>  		<td>  			<p>10825.721572/2015-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.130.418/0001-13</p>  		</td>  		<td>  			<p>AGEU  			SABINO FILHO - ME</p>  		</td>  		<td>  			<p>10825.721573/2015-15</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 58.429.143/0001-01 | MARIA OTILIA LOCATELLI DE MORAES - EPP | 10825.721572/2015-71 |
+| 00.130.418/0001-13 | AGEU SABINO FILHO - ME | 10825.721573/2015-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

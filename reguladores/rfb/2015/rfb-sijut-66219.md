@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66219/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66219/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66219"
-sha256_texto: "489f15c9b6e47de3878c8547fa31fc3cc6ec06658741b09d4d6ac0c515b231fe"
+sha256_texto: "70d7fcca73e4644d50a7f42dfc5ced5bba1d34c774196068d991f46971321c5d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 4, de 10 de julho de 2015
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE ADJUNTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE 
 
 **Art. 1º** Ficam inscritas no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, as seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MILENA  			PEREIRA DE CARVALHO</p>  		</td>  		<td>  			<p>060.933.409-37</p>  		</td>  		<td>  			<p>10921.720415/2015-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELAINE  			DOS ANJOS</p>  		</td>  		<td>  			<p>100.130.149-86</p>  		</td>  		<td>  			<p>10921.720416/2015-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FELLIPE  			DUARTE NASCIMENTO</p>  		</td>  		<td>  			<p>063.321.789-14</p>  		</td>  		<td>  			<p>10921.720417/2015-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANDRA  			AMÉLIA DE CARVALHO HUGGETT</p>  		</td>  		<td>  			<p>720.374.239-34</p>  		</td>  		<td>  			<p>10921.720418/2015-93</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MILENA PEREIRA DE CARVALHO | 060.933.409-37 | 10921.720415/2015-50 |
+| ELAINE DOS ANJOS | 100.130.149-86 | 10921.720416/2015-02 |
+| FELLIPE DUARTE NASCIMENTO | 063.321.789-14 | 10921.720417/2015-49 |
+| SANDRA AMÉLIA DE CARVALHO HUGGETT | 720.374.239-34 | 10921.720418/2015-93 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

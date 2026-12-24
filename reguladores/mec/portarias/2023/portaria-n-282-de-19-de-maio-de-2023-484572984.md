@@ -23,7 +23,10 @@ CONSIDERANDO a necessidade de ajustes para o melhor desempenho de unidades admin
 
 **Art. 1º** Realocar os seguintes cargos na Estrutura Regimental desta Autarquia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade administrativa de Origem</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Unidade administrativa de Destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Comunicação Social (Ascom)</p><p>Coordenação de Mídias Sociais e Publicidades (Comisp)</p></td>      <td rowspan="1" colspan="1"><p>FCE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Gabinete - Gabin</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Projetos da Presidência</p></td>      <td rowspan="1" colspan="1"><p>CCE</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Comunicação Social (Ascom)</p><p>Coordenação de Mídias Sociais e Publicidades (Comisp)</p></td>     </tr>    </tbody>   </table>
+| Unidade administrativa de Origem | Código | Categoria | Nível | Unidade administrativa de Destino |
+| --- | --- | --- | --- | --- |
+| Coordenação-Geral de Comunicação Social (Ascom)<br>Coordenação de Mídias Sociais e Publicidades (Comisp) | FCE | 1 | 10 | Gabinete - Gabin |
+| Coordenador de Projetos da Presidência | CCE | 3 | 10 | Coordenação-Geral de Comunicação Social (Ascom)<br>Coordenação de Mídias Sociais e Publicidades (Comisp) |
 
 **Art. 2º** Alterar o cargo FCE 1.10 do Gabin para FCE 3.10.
 

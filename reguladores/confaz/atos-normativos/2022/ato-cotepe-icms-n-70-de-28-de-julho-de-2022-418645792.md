@@ -27,7 +27,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 **Art. 1º** O item 22 do Ato COTEPE/ICMS nº 61, de 22 de julho de 2022, referente ao Estado de Roraima, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GAC (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GAP (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GLP (P13) (R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>GLP (R$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>*4,6320</p></td>      <td rowspan="1" colspan="1"><p>*4,6344</p></td>      <td rowspan="1" colspan="1"><p>*6,9583</p></td>      <td rowspan="1" colspan="1"><p>*6,9583</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | GAC (R$/ litro) | GAP (R$/ litro) | GLP (P13) (R$/kg) | GLP (R$/kg) |
+| --- | --- | --- | --- | --- | --- |
+| 22 | RR | \*4,6320 | \*4,6344 | \*6,9583 | \*6,9583 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

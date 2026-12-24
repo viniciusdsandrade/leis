@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60580/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60580/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60580"
-sha256_texto: "2ea4b0dbdb7e2f4ddc0492aebd733fde7faba94bc36792e8f18b49173a8a3d60"
+sha256_texto: "ab1d053a207596f181b0f8d831774865ea8bb72780c9a7480e05503a9ec9ad01"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 9, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto</p>  			</td>  			<td>  				<p>EOL  				Jacarandá do Cerrado</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Jacarandá do Cerrado S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº</p>  			</td>  			<td>  				<p>18.870.265/0001-06</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação</p>  			</td>  			<td>  				<p>MME  				nº 235, de 1º de setembro de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra</p>  			</td>  			<td>  				<p>De  				01/08/2014 a 01/08/2015</p>  			</td>  		</tr>  	</table>
+| Projeto | EOL Jacarandá do Cerrado |
+| --- | --- |
+| Pessoa Jurídica Titular | Centrais Eólicas Jacarandá do Cerrado S.A. |
+| CNPJ nº | 18.870.265/0001-06 |
+| Nº da Portaria de aprovação | MME nº 235, de 1º de setembro de 2014 |
+| Setor de infraestrutura favorecido | Energia elétrica |
+| Prazo estimado para execução da obra | De 01/08/2014 a 01/08/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

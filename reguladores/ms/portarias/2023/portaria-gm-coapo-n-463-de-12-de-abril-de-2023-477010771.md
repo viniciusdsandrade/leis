@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210910</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE DUTRA</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE HEMODIÁLISE DE PRESIDENTE DUTRA</p></td>      <td rowspan="1" colspan="1"><p>2901064</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>164238</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 210910 | PRESIDENTE DUTRA | CENTRO DE HEMODIÁLISE DE PRESIDENTE DUTRA | 2901064 | ESTADUAL | 164238 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |

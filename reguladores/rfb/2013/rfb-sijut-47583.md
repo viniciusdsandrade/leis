@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47583/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47583"
-sha256_texto: "0da781e490044d7b0d62c8641afbe78178ddabdc6407e4fca4bb742920c68f0c"
+sha256_texto: "4734539dbb5e65f333eef8f5fed501e88d9fea4eb12ab6fa512b7d29fd9ef892"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 44, de 5 de novembro de 2013
@@ -41,4 +41,11 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>48.188.148/0001-28 </p>    </td>    <td>    <p>ITALIAN (BRANCO) (Recipiente    Retornável) </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.148/0001-28 </p>    </td>    <td>    <p>ITALIAN (TINTO) (Recipiente    Retornável) </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.148/0001-28 </p>    </td>    <td>    <p>CATUABA SOLUÇÃO (Recipiente    Retornável) </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.148/0001-28 </p>    </td>    <td>    <p>CATUABA DO NORTE SUBLIME    (Recipiente Retornável)</p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.148/0001-28 </p>    </td>    <td>    <p>JURUBEBA DO NORTE SUBLIME    (Recipiente Retornável)</p>    </td>    <td>    <p>De 376 até 670 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>48.188.148/0001-28 </p>    </td>    <td>    <p>JURUBEBA DO NORTE SUBLIME    (Recipiente Retornável)</p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 48.188.148/0001-28 | ITALIAN (BRANCO) (Recipiente Retornável) | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.148/0001-28 | ITALIAN (TINTO) (Recipiente Retornável) | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.148/0001-28 | CATUABA SOLUÇÃO (Recipiente Retornável) | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.148/0001-28 | CATUABA DO NORTE SUBLIME (Recipiente Retornável) | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.148/0001-28 | JURUBEBA DO NORTE SUBLIME (Recipiente Retornável) | De 376 até 670 | 2208.90.00 | I |
+| 48.188.148/0001-28 | JURUBEBA DO NORTE SUBLIME (Recipiente Retornável) | De 671 até 1000 | 2208.90.00 | L |

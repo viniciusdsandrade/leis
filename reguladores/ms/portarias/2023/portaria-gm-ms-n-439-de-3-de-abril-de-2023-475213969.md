@@ -33,4 +33,6 @@ EQUIPE DE ATENÇÃO PRIMÁRIA PRISIONAL DO MUNICÍPIO DE TRÊS LAGOAS/MS
 
 DESCREDENCIADA E COM CANCELAMENTO DA HOMOLOGAÇÃO DO INE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Três Lagoas</p></td>      <td rowspan="1" colspan="1"><p>5008305</p></td>      <td rowspan="1" colspan="1"><p>6092195</p></td>      <td rowspan="1" colspan="1"><p>0000445215</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES | INE |
+| --- | --- | --- | --- | --- |
+| MS | Três Lagoas | 5008305 | 6092195 | 0000445215 |

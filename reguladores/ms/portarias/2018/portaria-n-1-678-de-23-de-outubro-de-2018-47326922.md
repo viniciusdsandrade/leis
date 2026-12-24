@@ -31,7 +31,11 @@ CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 11 AM 01</p></td></tr><tr><td><p>II - membro: Lívia Adnet Ribeiro Gomes, oftalmologista, CRM 7809;</p></td></tr><tr><td><p>III - membro: Karina Ferreira da Silva, oftalmologista, CRM 3039.</p></td></tr></table>
+I - Nº do SNT: 1 11 11 AM 01
+
+II - membro: Lívia Adnet Ribeiro Gomes, oftalmologista, CRM 7809;
+
+III - membro: Karina Ferreira da Silva, oftalmologista, CRM 3039.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -313,7 +313,11 @@ ANEXO I - PROCEDIMENTO PARA DETERMINAÇÃO DA "POTÊNCIA INSTALADA" E "POTÊNCIA
 
 CONTROLE DE VERSÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REVISÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DA REVISÃO</p></td>      <td rowspan="1" colspan="2"><p>ATO LEGAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>REVISÃO</td><td>DESCRIÇÃO DA REVISÃO</td><td colspan="2">ATO LEGAL</td></tr>
+<tr><td></td><td></td><td colspan="2"></td></tr>
+</table>
 
 1\. DO OBJETIVO
 
@@ -513,31 +517,87 @@ O Check list deve ser preenchido e enviado juntamente com o pleito de reconhecim
 
 1 - Identificação do empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1 Nome da empresa</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2 Endereço para correspondência</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3 Nome e cargo do representante legal</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4 Nome da usina (UHE/PCH)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5 Identificação das unidades geradoras integrantes do pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6 Endereço da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7 Coordenadas geográficas da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+1.1 Nome da empresa
+
+1.2 Endereço para correspondência
+
+1.3 Nome e cargo do representante legal
+
+1.4 Nome da usina (UHE/PCH)
+
+1.5 Identificação das unidades geradoras integrantes do pleito
+
+1.6 Endereço da usina
+
+1.7 Coordenadas geográficas da usina
 
 2 - Atos Administrativos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1 A implantação foi executada em acordo com as características técnicas constantes do ato de outorga? (A comprovação deve ser feita por meio da apresentação da ficha técnica preenchida e assinada pelo responsável técnico)</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2 A implantação foi executada em acordo com o Projeto Básico aprovado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>2.1 A implantação foi executada em acordo com as características técnicas constantes do ato de outorga? (A comprovação deve ser feita por meio da apresentação da ficha técnica preenchida e assinada pelo responsável técnico)</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>2.2 A implantação foi executada em acordo com o Projeto Básico aprovado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 3 - Situação dos equipamentos e estruturas principais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1 Declaração de propriedade ou posse direta das áreas necessárias à implantação da usina?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2 Construção da(s) barragem(ns) concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3 Construção do(s) vertedouro(s) concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.4 Construção do(s) circuito(s) de adução concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.5 Reservatório nas cotas para operar as unidades geradoras que estejam aptas a entrar em operação comercial?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.6 Construção da(s) casa(s) de máquinas concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.7 Fabricação e fornecimento de equipamentos eletromecânicos das unidades geradoras concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.8 Montagem eletromecânica das unidades geradoras, sistemas auxiliares e painéis elétricos concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.9 Construção da(s) subestação(ões) de interesse restrito e montagem dos respectivos equipamentos eletromecânicos concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.10 Sala de Comando da usina e da subestação de interesse restrito concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.10.1 Cabeamento lógico e elétrico entre unidades geradoras, sistemas auxiliares e subestação de interesse restrito concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.11 Comissionamento estático e dinâmico sem sincronismo das unidades geradoras concluído? (A comprovação deve ser feita por meio de relatório do comissionamento, além da ART do responsável pelo mesmo)</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>3.1 Declaração de propriedade ou posse direta das áreas necessárias à implantação da usina?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.2 Construção da(s) barragem(ns) concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.3 Construção do(s) vertedouro(s) concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.4 Construção do(s) circuito(s) de adução concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.5 Reservatório nas cotas para operar as unidades geradoras que estejam aptas a entrar em operação comercial?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.6 Construção da(s) casa(s) de máquinas concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.7 Fabricação e fornecimento de equipamentos eletromecânicos das unidades geradoras concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.8 Montagem eletromecânica das unidades geradoras, sistemas auxiliares e painéis elétricos concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.9 Construção da(s) subestação(ões) de interesse restrito e montagem dos respectivos equipamentos eletromecânicos concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.10 Sala de Comando da usina e da subestação de interesse restrito concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.10.1 Cabeamento lógico e elétrico entre unidades geradoras, sistemas auxiliares e subestação de interesse restrito concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.11 Comissionamento estático e dinâmico sem sincronismo das unidades geradoras concluído? (A comprovação deve ser feita por meio de relatório do comissionamento, além da ART do responsável pelo mesmo)</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 4 - Situação do acesso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1 Linha de Transmissão de interesse restrito totalmente concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.1 Todas as torres montadas?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.2 Todos os serviços de projeto, execução de obras civis e de montagem eletromecânica contratados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.3 Cabos e isoladores comprados e estocados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.4 Cronograma para o lançamento dos cabos compatível com o cronograma de conclusão das obras das instalações de transmissão?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.5 Declaração de propriedade ou posse direta das áreas necessárias à implantação da linha?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.2 Data da Solicitação de Acesso:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.3 Data da emissão e número do Parecer de Acesso:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.4 Contrato de Conexão ao Sistema de Transmissão (CCT) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.5 Contrato de Uso do Sistema de Transmissão (CUST) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.6 Contrato de Conexão ao Sistema de Distribuição (CCD) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.7 Contrato de Uso do Sistema de Distribuição (CUSD) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>4.1 Linha de Transmissão de interesse restrito totalmente concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.1 Todas as torres montadas?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.2 Todos os serviços de projeto, execução de obras civis e de montagem eletromecânica contratados?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.3 Cabos e isoladores comprados e estocados?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.4 Cronograma para o lançamento dos cabos compatível com o cronograma de conclusão das obras das instalações de transmissão?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.5 Declaração de propriedade ou posse direta das áreas necessárias à implantação da linha?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.2 Data da Solicitação de Acesso:</td><td></td></tr>
+<tr><td>4.3 Data da emissão e número do Parecer de Acesso:</td><td></td></tr>
+<tr><td>4.4 Contrato de Conexão ao Sistema de Transmissão (CCT) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.5 Contrato de Uso do Sistema de Transmissão (CUST) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.6 Contrato de Conexão ao Sistema de Distribuição (CCD) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.7 Contrato de Uso do Sistema de Distribuição (CUSD) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 5 - Licenciamento ambiental
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5.1 Licença Ambiental de Operação (LO) da área da usina emitida e válida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.2 Licença Ambiental de Operação (LO) das áreas do sistema de transmissão de interesse restrito emitida e válida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 5.1 Licença Ambiental de Operação (LO) da área da usina emitida e válida? | ( ) SIM ( ) NÃO |
+| --- | --- |
+| 5.2 Licença Ambiental de Operação (LO) das áreas do sistema de transmissão de interesse restrito emitida e válida? | ( ) SIM ( ) NÃO |
 
 6 - Sistema de Medição de Faturamento - SMF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1 Localização do SMF definida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2 Projeto do SMF elaborado pelo agente gerador?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3 Projeto do SMF aprovado pelo Operador Nacional do Sistema Elétrico - ONS?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.4 Equipamentos do SMF Instalados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.5 Testes de comunicação do SMF realizado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.6 SMF cadastrado na CCEE?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 6.1 Localização do SMF definida? | ( ) SIM ( ) NÃO |
+| --- | --- |
+| 6.2 Projeto do SMF elaborado pelo agente gerador? | ( ) SIM ( ) NÃO |
+| 6.3 Projeto do SMF aprovado pelo Operador Nacional do Sistema Elétrico - ONS? | ( ) SIM ( ) NÃO |
+| 6.4 Equipamentos do SMF Instalados? | ( ) SIM ( ) NÃO |
+| 6.5 Testes de comunicação do SMF realizado? | ( ) SIM ( ) NÃO |
+| 6.6 SMF cadastrado na CCEE? | ( ) SIM ( ) NÃO |
 
 7 - Regularidade perante à CCEE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>7.1 Declaração atestando o equacionamento de obrigações do agente outorgado emitida pela CCEE?.</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 7.1 Declaração atestando o equacionamento de obrigações do agente outorgado emitida pela CCEE?. | ( ) SIM ( ) NÃO |
+| --- | --- |
 
 8 - Declaração do representante legal
 
@@ -565,31 +625,85 @@ O Check list deve ser preenchido e enviado juntamente com o pleito de reconhecim
 
 1 - Identificação do empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1 Nome da empresa</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2 Endereço para correspondência</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3 Nome e cargo do representante legal</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4 Nome da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5 Identificação das unidades geradoras integrantes do pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6 Combustível</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7 Endereço da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.8 Coordenadas geográficas da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+1.1 Nome da empresa
+
+1.2 Endereço para correspondência
+
+1.3 Nome e cargo do representante legal
+
+1.4 Nome da usina
+
+1.5 Identificação das unidades geradoras integrantes do pleito
+
+1.6 Combustível
+
+1.7 Endereço da usina
+
+1.8 Coordenadas geográficas da usina
 
 2 - Atos Administrativos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1 A implantação foi executada em acordo com as características técnicas constantes do ato de outorga? (A comprovação deve ser feita por meio da apresentação da ficha técnica preenchida e assinada pelo responsável técnico)</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>2.1 A implantação foi executada em acordo com as características técnicas constantes do ato de outorga? (A comprovação deve ser feita por meio da apresentação da ficha técnica preenchida e assinada pelo responsável técnico)</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 3 - Situação dos equipamentos e estruturas principais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1 Declaração de propriedade ou posse direta das áreas necessárias à implantação da usina?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2 Terraplanagem e fundações concluídas?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3 Construção da(s) casa(s) de máquinas concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.4 Fabricação e fornecimento de equipamentos eletromecânicos das unidades geradoras concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.5 Montagem eletromecânica das unidades geradoras, sistemas auxiliares e painéis elétricos concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.6 Construção da(s) subestação(ões) de interesse restrito e montagem dos respectivos equipamentos eletromecânicos concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.7 Sala de Comando da usina e da subestação de interesse restrito concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.7.1 Cabeamento lógico e elétrico entre unidades geradoras, sistemas auxiliares e subestação de interesse restrito concluído?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.8 Comissionamento estático e dinâmico sem sincronismo das unidades geradoras concluído? (A comprovação deve ser feita por meio de relatório do comissionamento, além da ART do responsável pelo mesmo)</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>3.1 Declaração de propriedade ou posse direta das áreas necessárias à implantação da usina?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.2 Terraplanagem e fundações concluídas?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.3 Construção da(s) casa(s) de máquinas concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.4 Fabricação e fornecimento de equipamentos eletromecânicos das unidades geradoras concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.5 Montagem eletromecânica das unidades geradoras, sistemas auxiliares e painéis elétricos concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.6 Construção da(s) subestação(ões) de interesse restrito e montagem dos respectivos equipamentos eletromecânicos concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.7 Sala de Comando da usina e da subestação de interesse restrito concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.7.1 Cabeamento lógico e elétrico entre unidades geradoras, sistemas auxiliares e subestação de interesse restrito concluído?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.8 Comissionamento estático e dinâmico sem sincronismo das unidades geradoras concluído? (A comprovação deve ser feita por meio de relatório do comissionamento, além da ART do responsável pelo mesmo)</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 4 - Situação do acesso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1 Linha de Transmissão de interesse restrito totalmente concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.1 Todas as torres montadas?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.2 Todos os serviços de projeto, execução de obras civis e de montagem eletromecânica contratados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.3 Cabos e isoladores comprados e estocados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.4 Cronograma para o lançamento dos cabos compatível com o cronograma de conclusão das obras das instalações de transmissão?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.5 Declaração de propriedade ou posse direta das áreas necessárias à implantação da linha?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.2 Data da Solicitação de Acesso:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.3 Data da emissão e número do Parecer de Acesso:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.4 Contrato de Conexão ao Sistema de Transmissão (CCT) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.5 Contrato de Uso do Sistema de Transmissão (CUST) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.6 Contrato de Conexão ao Sistema de Distribuição (CCD) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.7 Contrato de Uso do Sistema de Distribuição (CUSD) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>4.1 Linha de Transmissão de interesse restrito totalmente concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.1 Todas as torres montadas?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.2 Todos os serviços de projeto, execução de obras civis e de montagem eletromecânica contratados?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.3 Cabos e isoladores comprados e estocados?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.4 Cronograma para o lançamento dos cabos compatível com o cronograma de conclusão das obras das instalações de transmissão?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.5 Declaração de propriedade ou posse direta das áreas necessárias à implantação da linha?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.2 Data da Solicitação de Acesso:</td><td></td></tr>
+<tr><td>4.3 Data da emissão e número do Parecer de Acesso:</td><td></td></tr>
+<tr><td>4.4 Contrato de Conexão ao Sistema de Transmissão (CCT) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.5 Contrato de Uso do Sistema de Transmissão (CUST) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.6 Contrato de Conexão ao Sistema de Distribuição (CCD) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.7 Contrato de Uso do Sistema de Distribuição (CUSD) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 5 - Licenciamento ambiental
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5.1 Licença Ambiental de Operação (LO) da área da usina emitida e válida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.2 Licença Ambiental de Operação (LO) das áreas do sistema de transmissão de interesse restrito emitida e válida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 5.1 Licença Ambiental de Operação (LO) da área da usina emitida e válida? | ( ) SIM ( ) NÃO |
+| --- | --- |
+| 5.2 Licença Ambiental de Operação (LO) das áreas do sistema de transmissão de interesse restrito emitida e válida? | ( ) SIM ( ) NÃO |
 
 6 - Sistema de Medição de Faturamento - SMF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1 Localização do SMF definida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2 Projeto do SMF elaborado pelo agente gerador?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3 Projeto do SMF aprovado pelo Operador Nacional do Sistema Elétrico - ONS?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.4 Equipamentos do SMF Instalados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.5 Testes de comunicação do SMF realizado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.6 SMF cadastrado na CCEE?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 6.1 Localização do SMF definida? | ( ) SIM ( ) NÃO |
+| --- | --- |
+| 6.2 Projeto do SMF elaborado pelo agente gerador? | ( ) SIM ( ) NÃO |
+| 6.3 Projeto do SMF aprovado pelo Operador Nacional do Sistema Elétrico - ONS? | ( ) SIM ( ) NÃO |
+| 6.4 Equipamentos do SMF Instalados? | ( ) SIM ( ) NÃO |
+| 6.5 Testes de comunicação do SMF realizado? | ( ) SIM ( ) NÃO |
+| 6.6 SMF cadastrado na CCEE? | ( ) SIM ( ) NÃO |
 
 7 - Regularidade perante à CCEE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>7.1 Declaração atestando o equacionamento de obrigações do agente outorgado emitida pela CCEE?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 7.1 Declaração atestando o equacionamento de obrigações do agente outorgado emitida pela CCEE? | ( ) SIM ( ) NÃO |
+| --- | --- |
 
 8 - Declaração do representante legal
 
@@ -617,31 +731,84 @@ O Check list deve ser preenchido e enviado juntamente com o pleito de reconhecim
 
 1 - Identificação do empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1 Nome da empresa</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2 Endereço para correspondência</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3 Nome e cargo do representante legal</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4 Nome da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5 Identificação das unidades geradoras integrantes do pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6 Endereço da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7 Coordenadas geográficas da usina</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+1.1 Nome da empresa
+
+1.2 Endereço para correspondência
+
+1.3 Nome e cargo do representante legal
+
+1.4 Nome da usina
+
+1.5 Identificação das unidades geradoras integrantes do pleito
+
+1.6 Endereço da usina
+
+1.7 Coordenadas geográficas da usina
 
 2 - Atos Administrativos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1 A implantação foi executada em acordo com as características técnicas constantes do ato de outorga? (A comprovação deve ser feita por meio da apresentação da ficha técnica preenchida e assinada pelo responsável técnico)</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>2.1 A implantação foi executada em acordo com as características técnicas constantes do ato de outorga? (A comprovação deve ser feita por meio da apresentação da ficha técnica preenchida e assinada pelo responsável técnico)</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 3 - Situação dos equipamentos e estruturas principais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1 Declaração de propriedade ou posse direta das áreas necessárias à implantação da usina?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2 Fabricação e fornecimento dos aerogeradores (naceles, cubos e pás) concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3 Fabricação e fornecimento das torres concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.4 Bases dos aerogeradores concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.5 Montagem eletromecânica das unidades geradoras, sistemas auxiliares e painéis elétricos concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.6 Montagem das torres, tubos e pás concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.7 Construção da(s) subestação(ões) de interesse restrito e montagem dos respectivos equipamentos eletromecânicos concluídos?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.8 Sala de Comando da usina e da subestação de interesse restrito concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.8.1 Cabeamento lógico e elétrico entre unidades geradoras, sistemas auxiliares e subestação de interesse restrito concluído?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.9 Comissionamento estático e dinâmico sem sincronismo das unidades geradoras concluído? (A comprovação deve ser feita por meio de relatório do comissionamento, além da ART do responsável pelo mesmo)</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>3.1 Declaração de propriedade ou posse direta das áreas necessárias à implantação da usina?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.2 Fabricação e fornecimento dos aerogeradores (naceles, cubos e pás) concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.3 Fabricação e fornecimento das torres concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.4 Bases dos aerogeradores concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.5 Montagem eletromecânica das unidades geradoras, sistemas auxiliares e painéis elétricos concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.6 Montagem das torres, tubos e pás concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.7 Construção da(s) subestação(ões) de interesse restrito e montagem dos respectivos equipamentos eletromecânicos concluídos?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.8 Sala de Comando da usina e da subestação de interesse restrito concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.8.1 Cabeamento lógico e elétrico entre unidades geradoras, sistemas auxiliares e subestação de interesse restrito concluído?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>3.9 Comissionamento estático e dinâmico sem sincronismo das unidades geradoras concluído? (A comprovação deve ser feita por meio de relatório do comissionamento, além da ART do responsável pelo mesmo)</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 4 - Situação do acesso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1 Linha de Transmissão de interesse restrito totalmente concluída?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.1 Todas as torres montadas?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.2 Todos os serviços de projeto, execução de obras civis e de montagem eletromecânica contratados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.3 Cabos e isoladores comprados e estocados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.4 Cronograma para o lançamento dos cabos compatível com o cronograma de conclusão das obras das instalações de transmissão?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1.5 Declaração de propriedade ou posse direta das áreas necessárias à implantação da linha?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.2 Data da Solicitação de Acesso:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.3 Data da emissão e número do Parecer de Acesso:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.4 Contrato de Conexão ao Sistema de Transmissão (CCT) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.5 Contrato de Uso do Sistema de Transmissão (CUST) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.6 Contrato de Conexão ao Sistema de Distribuição (CCD) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.7 Contrato de Uso do Sistema de Distribuição (CUSD) assinado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>4.1 Linha de Transmissão de interesse restrito totalmente concluída?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.1 Todas as torres montadas?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.2 Todos os serviços de projeto, execução de obras civis e de montagem eletromecânica contratados?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.3 Cabos e isoladores comprados e estocados?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.4 Cronograma para o lançamento dos cabos compatível com o cronograma de conclusão das obras das instalações de transmissão?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.1.5 Declaração de propriedade ou posse direta das áreas necessárias à implantação da linha?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.2 Data da Solicitação de Acesso:</td><td></td></tr>
+<tr><td>4.3 Data da emissão e número do Parecer de Acesso:</td><td></td></tr>
+<tr><td>4.4 Contrato de Conexão ao Sistema de Transmissão (CCT) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.5 Contrato de Uso do Sistema de Transmissão (CUST) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.6 Contrato de Conexão ao Sistema de Distribuição (CCD) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>4.7 Contrato de Uso do Sistema de Distribuição (CUSD) assinado?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">Observação</td></tr>
+</table>
 
 5 - Licenciamento ambiental
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5.1 Licença Ambiental de Operação (LO) da área da usina emitida e válida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.2 Licença Ambiental de Operação (LO) das áreas do sistema de transmissão de interesse restrito emitida e válida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 5.1 Licença Ambiental de Operação (LO) da área da usina emitida e válida? | ( ) SIM ( ) NÃO |
+| --- | --- |
+| 5.2 Licença Ambiental de Operação (LO) das áreas do sistema de transmissão de interesse restrito emitida e válida? | ( ) SIM ( ) NÃO |
 
 6 - Sistema de Medição de Faturamento - SMF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1 Localização do SMF definida?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2 Projeto do SMF elaborado pelo agente gerador?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3 Projeto do SMF aprovado pelo Operador Nacional do Sistema Elétrico - ONS?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.4 Equipamentos do SMF Instalados?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.5 Testes de comunicação do SMF realizado?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.6 SMF cadastrado na CCEE?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 6.1 Localização do SMF definida? | ( ) SIM ( ) NÃO |
+| --- | --- |
+| 6.2 Projeto do SMF elaborado pelo agente gerador? | ( ) SIM ( ) NÃO |
+| 6.3 Projeto do SMF aprovado pelo Operador Nacional do Sistema Elétrico - ONS? | ( ) SIM ( ) NÃO |
+| 6.4 Equipamentos do SMF Instalados? | ( ) SIM ( ) NÃO |
+| 6.5 Testes de comunicação do SMF realizado? | ( ) SIM ( ) NÃO |
+| 6.6 SMF cadastrado na CCEE? | ( ) SIM ( ) NÃO |
 
 7 - Regularidade perante à CCEE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>7.1 Declaração atestando o equacionamento de obrigações do agente outorgado emitida pela CCEE.</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>    </tbody>   </table>
+| 7.1 Declaração atestando o equacionamento de obrigações do agente outorgado emitida pela CCEE. | ( ) SIM ( ) NÃO |
+| --- | --- |
 
 8 - Declaração do representante legal
 

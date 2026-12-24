@@ -27,10 +27,16 @@ baixado_em: 2026-11-28
 
 **1.Escola Politécnica de Minas Gerais –POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Techvision  Computadores Ltda      </strong></p><p></p>            </td>   <td>    <p>           66.440.231/0001-24      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1252012, nome: Techvision Frente de  Vendas, versão: 2007, código MD-5: A15E8D880184C78D4F6AE519C2140D90 *Frente      </p><p></p>            </td>  </tr><tr><td>    <p>           Exclaim Tecnologia em  Informática Ltda      </p><p></p>            </td>   <td>    <p>           05.537.538/0001-53      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL1292012, nome:                          Frente de Caixa, versão: 1.0.0.81, código MD-5: EEE836A0DDE7571DF6AA602EC510E5D3  *Frente_Caixa      </p><p></p>            </td>  </tr><tr><td>    <p>           Uyba Software Ltda      </p><p></p>            </td>   <td>    <p>           03.343.192/0001-27      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL5082011, nome:                          IBI-GESTOR, versão: 4.2, código MD-5: 76A8A16620F161F063B67D23E2298D01  *Uybaven      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Techvision Computadores Ltda** | 66.440.231/0001-24 | Laudo de Análise Funcional de PAF-ECF número POL1252012, nome: Techvision Frente de Vendas, versão: 2007, código MD-5: A15E8D880184C78D4F6AE519C2140D90 \*Frente |
+| Exclaim Tecnologia em Informática Ltda | 05.537.538/0001-53 | Laudo de Análise Funcional de PAF-ECF número POL1292012, nome: Frente de Caixa, versão: 1.0.0.81, código MD-5: EEE836A0DDE7571DF6AA602EC510E5D3 \*Frente\_Caixa |
+| Uyba Software Ltda | 03.343.192/0001-27 | Laudo de Análise Funcional de PAF-ECF número POL5082011, nome: IBI-GESTOR, versão: 4.2, código MD-5: 76A8A16620F161F063B67D23E2298D01 \*Uybaven |
 
 **2. PontíficiaUniversidade Católica do Rio Grande do Sul - PUCRS**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Paquetá Calçados Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      01.098.983/0134-34      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo  de Análise Funcional de PAF-ECF número: PRS0132012 nome: PDV-Multiempresas, versão:  3.1.2.0, código MD-5: 71ff1173c82ab7f8eada6a561841622b      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Paquetá Calçados Ltda** | **01.098.983/0134-34** | **Laudo de Análise Funcional de PAF-ECF número: PRS0132012 nome: PDV-Multiempresas, versão: 3.1.2.0, código MD-5: 71ff1173c82ab7f8eada6a561841622b** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

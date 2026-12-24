@@ -29,4 +29,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.164607/2016-13</p></td><td><p>BRUNO SANTOS SALVADOR</p></td><td><p>2600737</p></td><td><p>PE</p></td><td><p>OLINDA</p></td></tr><tr><td><p>25000.168824/2016-82</p></td><td><p>ISAIAS ARAUJO DA SILVA</p></td><td><p>2600740</p></td><td><p>PE</p></td><td><p>CARPINA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.164607/2016-13 | BRUNO SANTOS SALVADOR | 2600737 | PE | OLINDA |
+| 25000.168824/2016-82 | ISAIAS ARAUJO DA SILVA | 2600740 | PE | CARPINA |

@@ -41,4 +41,9 @@ NELSON LEME DA SILVA JUNIOR
 
 ANEXO IRELAÇÃO DE VEÍCULO E RESPECTIVO DONATÁRIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DONATÁRIO</p><p></p></td>      <td rowspan="1" colspan="6"><p>DESCRIÇÃO DO VEÍCULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Veículo</p></td>      <td rowspan="1" colspan="1"><p>Ano/modelo</p></td>      <td rowspan="1" colspan="1"><p>Cor</p></td>      <td rowspan="1" colspan="1"><p>Placa</p></td>      <td rowspan="1" colspan="1"><p>Chassi</p></td>      <td rowspan="1" colspan="1"><p>RENAVAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto entre Rodas e Batom</p></td>      <td rowspan="1" colspan="1"><p>Ford Focus</p></td>      <td rowspan="1" colspan="1"><p>2018/2018</p></td>      <td rowspan="1" colspan="1"><p>Preta</p></td>      <td rowspan="1" colspan="1"><p>QOM 5116</p></td>      <td rowspan="1" colspan="1"><p>8AFSZZFFCJJ091525</p></td>      <td rowspan="1" colspan="1"><p>01154929474</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DONATÁRIO</td><td colspan="6">DESCRIÇÃO DO VEÍCULO</td></tr>
+<tr><td></td><td>Veículo</td><td>Ano/modelo</td><td>Cor</td><td>Placa</td><td>Chassi</td><td>RENAVAM</td></tr>
+<tr><td>Instituto entre Rodas e Batom</td><td>Ford Focus</td><td>2018/2018</td><td>Preta</td><td>QOM 5116</td><td>8AFSZZFFCJJ091525</td><td>01154929474</td></tr>
+</table>

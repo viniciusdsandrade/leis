@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49329/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49329/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49329"
-sha256_texto: "1405ba8d2ea976e71ce678e6a8853556b137dba3b30a22f147ddfc921b485b75"
+sha256_texto: "36f534f8b7d0b97df9095ed6adb0dbeb03ef1a527a4977e8a79b20fc0ed1bacd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 12, de 21 de janeiro de 2014
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art.2º.** O estabelecimento supra citado está autorizado a engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Nº Registro Produto Mapa S C    - 8011 </p>    </td>    <td>    <p>Capacidade do Recipiente    (ml) </p>    </td>    <td>    <p>Tipo Recipiente </p>    </td>    <td>    <p>Classificação Fiscal </p>    </td>    <td>    <p>Nº recibo enquadramento </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>ADEGA SCHERER </p>    </td>    <td>    <p>00001-1 </p>    </td>    <td>    <p>700 </p>    </td>    <td>    <p>Não-Retornável </p>    </td>    <td>    <p>2208.40.00-03 </p>    </td>    <td>    <p>06055381743652 </p>    </td>   </tr>   <tr>    <td>    <p>AGUARDENTE DE MELADO </p>    </td>    <td>    <p>ADEGA SCHERER </p>    </td>    <td>    <p>00002-9 </p>    </td>    <td>    <p>700 </p>    </td>    <td>    <p>Não-Retornável </p>    </td>    <td>    <p>2208.40.00-01 </p>    </td>    <td>    <p>06055499743653 </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>GOIANO "OURO" </p>    </td>    <td>    <p>00003-7 </p>    </td>    <td>    <p>50 </p>    <p>500 </p>    </td>    <td>    <p>Não-Retornável    Não-Retornável </p>    </td>    <td>    <p>2208.40.00-03 2208.40.00-03 </p>    </td>    <td>    <p>06056096743659    06056156743660 </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>GOIANO PRATA </p>    </td>    <td>    <p>00004-5 </p>    </td>    <td>    <p>50 </p>    <p>500 </p>    </td>    <td>    <p>Não-Retornável    Não-Retornável </p>    </td>    <td>    <p>2208.40.00-03 2208.40.00-03 </p>    </td>    <td>    <p>06056263743661    06056370743662. </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>GANCHEIRA PRATA </p>    </td>    <td>    <p>00005-3 </p>    </td>    <td>    <p>50 </p>    </td>    <td>    <p>Não-Retornável </p>    </td>    <td>    <p>2208.40.00-03 </p>    </td>    <td>    <p>06055603743655 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500 </p>    </td>    <td>    <p>Não-Retornável </p>    </td>    <td>    <p>2208.40.00-03 </p>    </td>    <td>    <p>06055710743656 </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>GANCHEIRA OURO </p>    </td>    <td>    <p>00006-1 </p>    </td>    <td>    <p>50 </p>    <p>500 </p>    </td>    <td>    <p>Não-Retornável    Não-Retornável </p>    </td>    <td>    <p>2208.40.00-03 2208.40.00-03 </p>    </td>    <td>    <p>06055828743657 06055935743658 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Nº Registro Produto Mapa S C - 8011 | Capacidade do Recipiente (ml) | Tipo Recipiente | Classificação Fiscal | Nº recibo enquadramento |
+| --- | --- | --- | --- | --- | --- | --- |
+| CACHAÇA | ADEGA SCHERER | 00001-1 | 700 | Não-Retornável | 2208.40.00-03 | 06055381743652 |
+| AGUARDENTE DE MELADO | ADEGA SCHERER | 00002-9 | 700 | Não-Retornável | 2208.40.00-01 | 06055499743653 |
+| CACHAÇA | GOIANO "OURO" | 00003-7 | 50<br>500 | Não-Retornável Não-Retornável | 2208.40.00-03 2208.40.00-03 | 06056096743659 06056156743660 |
+| CACHAÇA | GOIANO PRATA | 00004-5 | 50<br>500 | Não-Retornável Não-Retornável | 2208.40.00-03 2208.40.00-03 | 06056263743661 06056370743662. |
+| CACHAÇA | GANCHEIRA PRATA | 00005-3 | 50 | Não-Retornável | 2208.40.00-03 | 06055603743655 |
+|  |  |  | 500 | Não-Retornável | 2208.40.00-03 | 06055710743656 |
+| CACHAÇA | GANCHEIRA OURO | 00006-1 | 50<br>500 | Não-Retornável Não-Retornável | 2208.40.00-03 2208.40.00-03 | 06055828743657 06055935743658 |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

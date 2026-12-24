@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>BELÉM</p></td><td><p>HOSPITAL D LUIZ I</p></td><td><p>2332671</p></td><td><p>MUNICIPAL</p></td><td><p>103157</p></td><td><p>UTI II ADULTO</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>22</p></td><td><p>1.397.862,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150140 | BELÉM | HOSPITAL D LUIZ I | 2332671 | MUNICIPAL | 103157 | UTI II ADULTO | 26.01 - UTI II ADULTO | 10 | 22 | 1.397.862,40 |

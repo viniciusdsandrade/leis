@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57925/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57925/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57925"
-sha256_texto: "ca68a30bfc08a62818526a4a1583c0ff8849b5112762e86d9cf273f38f6b786e"
+sha256_texto: "002c89092f49e5a7b39377a56eeb21975cff5313bec1f5631146ee8f32464816"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 332, de 4 de novembro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 7.450 (sete mil, quatrocentos e cinquenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7.200</p>  		</td>  		<td>  			<p>600</p>  		</td>  		<td>  			<p> Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1 Litro, graduação  			alcoólica 40 %, standard até 8 anos e sem idade  			definida.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>250</p>  		</td>  		<td>  			<p>250</p>  		</td>  		<td>  			<p> Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 1  garrafa de 4,5 Litro, graduação  			alcoólica 40 %, standard até 8 anos e sem idade  			definida.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 7.200 | 600 | Grant’s Family Reserve | Uísque escocês em caixas de 12 garrafas de 1 Litro, graduação alcoólica 40 %, standard até 8 anos e sem idade definida. |
+| 250 | 250 | Grant’s Family Reserve | Uísque escocês em caixas de 1 garrafa de 4,5 Litro, graduação alcoólica 40 %, standard até 8 anos e sem idade definida. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

@@ -23,19 +23,83 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no uso de suas atri
 
 **Art. 1º** - Aprovar o pedido de abertura de Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2018, no valor de R$ 210.000,00 (duzentos e dez mil reais), conforme demonstrado a seguir:
 
-<table><tr></tr><tr><td><p>CODIGO</p></td><td><p>ESPECIFICAÇÃO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>6.3.</p></td><td><p>Execução da Despesa</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.3.1.</p></td><td><p>Despesas Correntes</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>170.772,44</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>116.195,90</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>116.195,90</p></td></tr><tr><td><p>6.3.1.1.01.01.001</p></td><td><p>Salários</p></td><td><p>93.678,73</p></td></tr><tr><td><p>6.3.1.1.01.01.003</p></td><td><p>Gratificação por Exercício de Cargos</p></td><td><p>14.000,00</p></td></tr></table>
+| CODIGO | ESPECIFICAÇÃO | TOTAL |
+| --- | --- | --- |
+| 6.3. | Execução da Despesa | 210.000,00 |
+| 6.3.1. | Despesas Correntes | 210.000,00 |
+| 6.3.1.1 | Pessoal e Encargos | 170.772,44 |
+| 6.3.1.1.01 | Pessoal e Encargos | 116.195,90 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 116.195,90 |
+| 6.3.1.1.01.01.001 | Salários | 93.678,73 |
+| 6.3.1.1.01.01.003 | Gratificação por Exercício de Cargos | 14.000,00 |
 
 Folha 02 da Resolução CRC RN n.º 147/2018
 
-<table><tr></tr><tr><td><p>6.3.1.1.01.01.004</p></td><td><p>Gratificação de Natal-13º Salário</p></td><td><p>6.150,00</p></td></tr><tr><td><p>6.3.1.1.01.01.005</p></td><td><p>Férias</p></td><td><p>850,00</p></td></tr><tr><td><p>6.3.1.1.01.01.006</p></td><td><p>Abono Pecuniário De Férias</p></td><td><p>1.517,17</p></td></tr><tr><td><p>6.3.1.1.01.02</p></td><td><p>Encargos Patrimonias</p></td><td><p>35.984,21</p></td></tr><tr><td><p>6.3.1.1.01.02.001</p></td><td><p>INSS Entidade</p></td><td><p>28.382,77</p></td></tr><tr><td><p>6.3.1.1.01.02.002</p></td><td><p>FGTS</p></td><td><p>6.524,66</p></td></tr><tr><td><p>6.3.1.1.01.02.003</p></td><td><p>PIS Sobre Folha de Pagamento</p></td><td><p>1.076,78</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>18.592,33</p></td></tr><tr><td><p>6.3.1.1.01.03.002</p></td><td><p>Programa de Aliment. ao Trabalhador-Pat</p></td><td><p>11.963,16</p></td></tr><tr><td><p>6.3.1.1.01.03.003</p></td><td><p>Plano de Saúde</p></td><td><p>6.403,25</p></td></tr><tr><td><p>6.3.1.1.01.03.004</p></td><td><p>Plano Odontológico</p></td><td><p>225,92</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>30.934,36</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>996,04</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>150,00</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>Gêneros de Alimentação</p></td><td><p>150,00</p></td></tr><tr><td><p>6.3.1.3.01.02</p></td><td><p>Despesas com Veículos</p></td><td><p>846,04</p></td></tr><tr><td><p>6.3.1.3.01.02.001</p></td><td><p>Combustíveis e Lubrificantes</p></td><td><p>500,93</p></td></tr><tr><td><p>6.3.1.3.01.02.002</p></td><td><p>Peças e Acessórios</p></td><td><p>345,11</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>29.938,32</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>28.188,32</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>Serviços de Informática</p></td><td><p>3.750,00</p></td></tr><tr><td><p>6.3.1.3.02.01.008</p></td><td><p>Serv.de Limpeza, Conserv. e Jardinagem</p></td><td><p>2.491,61</p></td></tr><tr><td><p>6.3.1.3.02.01.009</p></td><td><p>Serv. de Segurança Predial e Preventiva</p></td><td><p>620,00</p></td></tr><tr><td><p>6.3.1.3.02.01.012</p></td><td><p>Serv. de Intermediação de Estagios/Aprendizes</p></td><td><p>1.924,30</p></td></tr><tr><td><p>6.3.1.3.02.01.013</p></td><td><p>Estágios</p></td><td><p>2.042,40</p></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>Loc. de Bens Móveis, Máquinas e Equipamentos</p></td><td><p>650,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locação de Bens Imóveis</p></td><td><p>1.805,00</p></td></tr><tr><td><p>6.3.1.3.02.01.029</p></td><td><p>Manutenção e Conservação Bens Móveis</p></td><td><p>650,00</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>Manutenção e Conserv. dos Bens Imóveis</p></td><td><p>236,95</p></td></tr><tr><td><p>6.3.1.3.02.01.032</p></td><td><p>Serviços de Energia Elétrica</p></td><td><p>3.647,00</p></td></tr><tr><td><p>6.3.1.3.02.01.033</p></td><td><p>Serviços de Água e Esgoto</p></td><td><p>735,66</p></td></tr><tr><td><p>6.3.1.3.02.01.035</p></td><td><p>Post.de Correspondência Institucional</p></td><td><p>3.144,97</p></td></tr><tr><td><p>6.3.1.3.02.01.036</p></td><td><p>Serviços de Telecomunicações</p></td><td><p>3.130,34</p></td></tr><tr><td><p>6.3.1.3.02.01.037</p></td><td><p>Serviços de Internet</p></td><td><p>2.907,32</p></td></tr><tr><td><p>6.3.1.3.02.01.045</p></td><td><p>Cópias e Microfilmagem de Documentos</p></td><td><p>452,77</p></td></tr></table>
+| 6.3.1.1.01.01.004 | Gratificação de Natal-13º Salário | 6.150,00 |
+| --- | --- | --- |
+| 6.3.1.1.01.01.005 | Férias | 850,00 |
+| 6.3.1.1.01.01.006 | Abono Pecuniário De Férias | 1.517,17 |
+| 6.3.1.1.01.02 | Encargos Patrimonias | 35.984,21 |
+| 6.3.1.1.01.02.001 | INSS Entidade | 28.382,77 |
+| 6.3.1.1.01.02.002 | FGTS | 6.524,66 |
+| 6.3.1.1.01.02.003 | PIS Sobre Folha de Pagamento | 1.076,78 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 18.592,33 |
+| 6.3.1.1.01.03.002 | Programa de Aliment. ao Trabalhador-Pat | 11.963,16 |
+| 6.3.1.1.01.03.003 | Plano de Saúde | 6.403,25 |
+| 6.3.1.1.01.03.004 | Plano Odontológico | 225,92 |
+| 6.3.1.3 | Uso de Bens e Serviços | 30.934,36 |
+| 6.3.1.3.01 | Material de Consumo | 996,04 |
+| 6.3.1.3.01.01 | Material de Consumo | 150,00 |
+| 6.3.1.3.01.01.015 | Gêneros de Alimentação | 150,00 |
+| 6.3.1.3.01.02 | Despesas com Veículos | 846,04 |
+| 6.3.1.3.01.02.001 | Combustíveis e Lubrificantes | 500,93 |
+| 6.3.1.3.01.02.002 | Peças e Acessórios | 345,11 |
+| 6.3.1.3.02 | Serviços | 29.938,32 |
+| 6.3.1.3.02.01 | Serviços | 28.188,32 |
+| 6.3.1.3.02.01.005 | Serviços de Informática | 3.750,00 |
+| 6.3.1.3.02.01.008 | Serv.de Limpeza, Conserv. e Jardinagem | 2.491,61 |
+| 6.3.1.3.02.01.009 | Serv. de Segurança Predial e Preventiva | 620,00 |
+| 6.3.1.3.02.01.012 | Serv. de Intermediação de Estagios/Aprendizes | 1.924,30 |
+| 6.3.1.3.02.01.013 | Estágios | 2.042,40 |
+| 6.3.1.3.02.01.026 | Loc. de Bens Móveis, Máquinas e Equipamentos | 650,00 |
+| 6.3.1.3.02.01.027 | Locação de Bens Imóveis | 1.805,00 |
+| 6.3.1.3.02.01.029 | Manutenção e Conservação Bens Móveis | 650,00 |
+| 6.3.1.3.02.01.030 | Manutenção e Conserv. dos Bens Imóveis | 236,95 |
+| 6.3.1.3.02.01.032 | Serviços de Energia Elétrica | 3.647,00 |
+| 6.3.1.3.02.01.033 | Serviços de Água e Esgoto | 735,66 |
+| 6.3.1.3.02.01.035 | Post.de Correspondência Institucional | 3.144,97 |
+| 6.3.1.3.02.01.036 | Serviços de Telecomunicações | 3.130,34 |
+| 6.3.1.3.02.01.037 | Serviços de Internet | 2.907,32 |
+| 6.3.1.3.02.01.045 | Cópias e Microfilmagem de Documentos | 452,77 |
 
 Folha 03 da Resolução CRC RN n.º 147/2018
 
-<table><tr></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>1.750,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>Diárias - Conselheiros</p></td><td><p>1.750,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>7.223,20</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>Financeiras</p></td><td><p>7.223,20</p></td></tr><tr><td><p>6.3.1.4.01.02</p></td><td><p>Serviços Bancários</p></td><td><p>7.223,20</p></td></tr><tr><td><p>6.3.1.4.01.02.001</p></td><td><p>Taxa sobre Serviços Bancários</p></td><td><p>7.223,20</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Constributivas</p></td><td><p>70,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Constributivas</p></td><td><p>70,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>Tributos</p></td><td><p>70,00</p></td></tr><tr><td><p>6.3.1.6.01.01.001</p></td><td><p>INSS Sobre Serviços Prestados</p></td><td><p>70,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesa s Correntes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.004</p></td><td><p>Despesas Miúdas de Pronto Pagamento</p></td><td><p>1.000,00</p></td></tr></table>
+| 6.3.1.3.02.03 | Diárias | 1.750,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.03.002 | Diárias - Conselheiros | 1.750,00 |
+| 6.3.1.4 | Financeiras | 7.223,20 |
+| 6.3.1.4.01 | Financeiras | 7.223,20 |
+| 6.3.1.4.01.02 | Serviços Bancários | 7.223,20 |
+| 6.3.1.4.01.02.001 | Taxa sobre Serviços Bancários | 7.223,20 |
+| 6.3.1.6 | Tributárias e Constributivas | 70,00 |
+| 6.3.1.6.01 | Tributárias e Constributivas | 70,00 |
+| 6.3.1.6.01.01 | Tributos | 70,00 |
+| 6.3.1.6.01.01.001 | INSS Sobre Serviços Prestados | 70,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 1.000,00 |
+| 6.3.1.9.01 | Outras Despesa s Correntes | 1.000,00 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 1.000,00 |
+| 6.3.1.9.01.01.004 | Despesas Miúdas de Pronto Pagamento | 1.000,00 |
 
 **Art.2º** - Os recursos utilizados para a cobertura do presente Crédito Adicional Suplementar serão oriundos do auxílio financeiro do Conselho Federal de Contabilidade aprovado por meio da Deliberação - C.D.O 152/2018.
 
-<table><tr></tr><tr><td><p>CODIGO</p></td><td><p>ESPECIFICAÇÃO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>6.2.</p></td><td><p>Execução da Receita</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.2.1.</p></td><td><p>Receitas Correntes</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.2.1.4</p></td><td><p>Transferências</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.2.1.4.01</p></td><td><p>Transferências</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.2.1.4.01.001</p></td><td><p>Transferências</p></td><td><p>210.000,00</p></td></tr><tr><td><p>6.2.1.4.01.01.001</p></td><td><p>Subvenções</p></td><td><p>210.000,00</p></td></tr></table>
+| CODIGO | ESPECIFICAÇÃO | TOTAL |
+| --- | --- | --- |
+| 6.2. | Execução da Receita | 210.000,00 |
+| 6.2.1. | Receitas Correntes | 210.000,00 |
+| 6.2.1.4 | Transferências | 210.000,00 |
+| 6.2.1.4.01 | Transferências | 210.000,00 |
+| 6.2.1.4.01.001 | Transferências | 210.000,00 |
+| 6.2.1.4.01.01.001 | Subvenções | 210.000,00 |
 
 **Art.3º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

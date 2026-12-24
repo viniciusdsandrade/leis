@@ -33,7 +33,10 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.024599/2022-16, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade após a</strong></p><p><strong>Resolução Interna nº 84/2022</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade proposta</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>267</p></td>      <td rowspan="1" colspan="1"><p>268</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Quantidade após a**<br>**Resolução Interna nº 84/2022** | **Quantidade proposta** |
+| --- | --- | --- |
+| CCT-III | 97 | 95 |
+| CCT-IV | 267 | 268 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor na data da sua publicação no Diário Oficial da União, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

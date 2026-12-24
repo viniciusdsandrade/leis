@@ -35,7 +35,13 @@ SIMONE TEBET
 
 REDUÇÃO - BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS DISCRICIONÁRIAS PARA ATENDIMENTO AOS LIMITES INDIVIDUALIZADOS DE QUE TRATA A LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, NA FORMA PREVISTA NO ART. 69, § 2º, DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="6"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="4"><p>REDUÇÃO DO BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"><p>RP 8</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</p></td>      <td rowspan="1" colspan="1"><p>568.000.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>568.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL A SER REDUZIDO</p></td>      <td rowspan="1" colspan="1"><p>568.000.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>568.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="6">R$ 1,00</td></tr>
+<tr><td colspan="2"></td><td colspan="4">REDUÇÃO DO BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td>RP 2</td><td>RP 3</td><td>RP 8</td><td>Total</td></tr>
+<tr><td>55000</td><td>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</td><td>568.000.000</td><td>0</td><td>0</td><td>568.000.000</td></tr>
+<tr><td colspan="2">TOTAL A SER REDUZIDO</td><td>568.000.000</td><td>0</td><td>0</td><td>568.000.000</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -43,4 +49,11 @@ REDUÇÃO - BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS DISCRICIONÁRIAS PARA ATENDIM
 
 AMPLIAÇÃO - BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS DISCRICIONÁRIAS PARA ATENDIMENTO AOS LIMITES INDIVIDUALIZADOS DE QUE TRATA A LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, NA FORMA PREVISTA NO ART. 69, § 2º, DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="4"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="4"><p>AMPLIAÇÃO DO BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"><p>RP 8</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000</p></td>      <td rowspan="1" colspan="1"><p>Ministério dos Transportes</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>284.000.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>284.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000</p></td>      <td rowspan="1" colspan="1"><p>Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>284.000.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>284.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL A SER AMPLIADO</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>568.000.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>568.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"></td><td colspan="4">R$ 1,00</td></tr>
+<tr><td colspan="2"></td><td colspan="4">AMPLIAÇÃO DO BLOQUEIO DE DOTAÇÕES ORÇAMENTÁRIAS</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td>RP 2</td><td>RP 3</td><td>RP 8</td><td>Total</td></tr>
+<tr><td>39000</td><td>Ministério dos Transportes</td><td>0</td><td>284.000.000</td><td>0</td><td>284.000.000</td></tr>
+<tr><td>56000</td><td>Ministério das Cidades</td><td>0</td><td>284.000.000</td><td></td><td>284.000.000</td></tr>
+<tr><td colspan="2">TOTAL A SER AMPLIADO</td><td>0</td><td>568.000.000</td><td>0</td><td>568.000.000</td></tr>
+</table>

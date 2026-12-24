@@ -21,6 +21,10 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessandro Barcellos Velasquez</p></td>      <td rowspan="1" colspan="1"><p>Capitão de Mar e Guerra</p></td>      <td rowspan="1" colspan="1"><p>Adjunto do Adido Naval</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>30/01/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristiane Fidalgo Velasquez</p></td>      <td rowspan="1" colspan="1"><p>Dependente</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>30/01/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iago Fidalgo Velasquez</p></td>      <td rowspan="1" colspan="1"><p>Dependente</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>30/01/2025</p></td>     </tr>    </tbody>   </table>
+| Nome | Função | Missão | Órgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Alessandro Barcellos Velasquez | Capitão de Mar e Guerra | Adjunto do Adido Naval | Ministério da Defesa | 30/01/2025 |
+| Cristiane Fidalgo Velasquez | Dependente | - | - | 30/01/2025 |
+| Iago Fidalgo Velasquez | Dependente | - | - | 30/01/2025 |
 
 CARLOS ALBERTO FRANCO FRANÇA

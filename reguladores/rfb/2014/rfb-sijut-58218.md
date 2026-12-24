@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58218/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58218/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58218"
-sha256_texto: "cec74a253211d641dd79af012591e74ba835142e1dd43526d0176cfbd544425f"
+sha256_texto: "371df41f6bb4bac954a9af910a666f3e4e46c8677e57b2bbea399582f3556ac9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 52, de 12 de novembro de 2014
@@ -31,4 +31,14 @@ JOSÉ HONORATO SOUSA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.229.685/0001-78</p>  		</td>  		<td>  			<p>SERRA  			LIMPA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>SÃO  			PAULO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>SÃO  			PAULO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>SÃO  			PAULO CRISTAL</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.990.840/0001-28</p>  		</td>  		<td>  			<p>CACHAÇA  			CASCAVEL</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>B</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.990.840/0001-28</p>  		</td>  		<td>  			<p>CACHAÇA  			CASCAVEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.990.840/0001-28</p>  		</td>  		<td>  			<p>CACHAÇA  			CASCAVEL</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.421.213/0001-71</p>  		</td>  		<td>  			<p>VOLÚPIA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.421.213/0001-71</p>  		</td>  		<td>  			<p>VOLÚPIA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 02.229.685/0001-78 | SERRA LIMPA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 09.168.055/0001-80 | SÃO PAULO | De 671ml até 1000ml | 2208.40.00 | M |
+| 09.168.055/0001-80 | SÃO PAULO | De 181ml até 375ml | 2208.40.00 | H |
+| 09.168.055/0001-80 | SÃO PAULO CRISTAL | De 181ml até 375ml | 2208.40.00 | I |
+| 12.990.840/0001-28 | CACHAÇA CASCAVEL | Até 180ml | 2208.40.00 | B |
+| 12.990.840/0001-28 | CACHAÇA CASCAVEL | De 671ml até 1000ml | 2208.40.00 | J |
+| 12.990.840/0001-28 | CACHAÇA CASCAVEL | De 181ml até 375ml | 2208.40.00 | D |
+| 35.421.213/0001-71 | VOLÚPIA | De 181ml até 375ml | 2208.40.00 | K |
+| 35.421.213/0001-71 | VOLÚPIA | Até 180ml | 2208.40.00 | G |

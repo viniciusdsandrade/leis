@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72989/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72989/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72989"
-sha256_texto: "535adc53e5848a1d44727561a9154df1a84489a4cf79f68106b1e4508e5fa173"
+sha256_texto: "f4d897acfdfc8dee8a10b5d50c841b27b6308fbfeea30f68c4b5506f468b8862"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cosit nº 11, de 11 de abril de 2016
@@ -33,7 +33,13 @@ Março/2016
 
 Tab1
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>Cotação  			Compra R$</p>  		</td>  		<td>  			<p>Cotação  			Venda R$</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>3,5583</p>  		</td>  		<td>  			<p>3,5589</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>4,0529</p>  		</td>  		<td>  			<p>4,0539</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>3,7112</p>  		</td>  		<td>  			<p>3,7153</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,03165</p>  		</td>  		<td>  			<p>0,03166</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>5,1154</p>  		</td>  		<td>  			<p>5,1181</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 3,5583 | 3,5589 |
+| 978 | Euro | 4,0529 | 4,0539 |
+| 425 | Franco Suíço | 3,7112 | 3,7153 |
+| 470 | Iene Japonês | 0,03165 | 0,03166 |
+| 540 | Libra Esterlina | 5,1154 | 5,1181 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet, no endereço http://rfb.gov.br.
 

@@ -23,7 +23,11 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 Art 2º As atividades de coleta e de remessa estão autorizadas para a equipe estrangeira complementar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>John Lee Boyette</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Alabama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jennifer Marie Cocciardi</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Johns Hopkins University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Christofer Medina López</p></td>      <td rowspan="1" colspan="1"><p>Espanhola</p></td>      <td rowspan="1" colspan="1"><p>Smithsonian Tropical Research Institute</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| John Lee Boyette | Americana | University of Alabama |
+| Jennifer Marie Cocciardi | Americana | Johns Hopkins University |
+| Daniel Christofer Medina López | Espanhola | Smithsonian Tropical Research Institute |
 
 **Art. 3º** As atividades de coleta autorizadas por meio desta Portaria ficam limitadas às áreas no estado de São Paulo: Rio Claro/UNESP, São Luís do Paraitinga, Ubatuba e Jundiaí.
 

@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>01.505.705/0003-95</p></td>      <td rowspan="1" colspan="1"><p>86.323.982</p></td>      <td rowspan="1" colspan="1"><p>ONESUBSEA DO BRASIL SERVIÇOS SUBMARINOS LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>103</td><td>RJ</td><td>01.505.705/0003-95</td><td>86.323.982</td><td>ONESUBSEA DO BRASIL SERVIÇOS SUBMARINOS LTDA</td></tr>
+</table>
 
 ".
 

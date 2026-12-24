@@ -29,21 +29,33 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 ESTADO DE TOCANTINS
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>2755165</p></td><td><p>Hospital Dom Orione de Araguaina - Casa de Caridade Dom Orione de Araguaina - Araguaina (TO)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>26.02</p></td><td><p></p></td><td><p>18</p></td><td><p>46.493</p></td></tr></table>
+| CNES | Hospital | Nº leitos | Proposta SAIPS |
+| --- | --- | --- | --- |
+| 2755165 | Hospital Dom Orione de Araguaina - Casa de Caridade Dom Orione de Araguaina - Araguaina (TO) |  |  |
+| 26.02 |  | 18 | 46.493 |
 
 ESTADO DO RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>2232030</p></td><td><p>Fundação de Saúde Pública São Camilo de Esteio - Esteio (RS)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>26.02</p></td><td><p></p></td><td><p>5</p></td><td><p>44.975</p></td></tr></table>
+| CNES | Hospital | Nº leitos | Proposta SAIPS |
+| --- | --- | --- | --- |
+| 2232030 | Fundação de Saúde Pública São Camilo de Esteio - Esteio (RS) |  |  |
+| 26.02 |  | 5 | 44.975 |
 
 **Art. 2º** Fica habilitado o número de leitos de Unidade de Terapia Intensiva Neonatal (UTIN), dos hospitais a seguir relacionados:
 
 ESTADO DE TOCANTINS
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>2755165</p></td><td><p>Hospital Dom Orione de Araguaina - Casa de Caridade Dom Orione de Araguaina - Araguaina (TO)</p></td><td></td><td></td></tr><tr><td><p>26.10 UTIN</p></td><td></td><td><p>18</p></td><td><p>46.493</p></td></tr></table>
+| CNES | Hospital | Nº leitos | Proposta SAIPS |
+| --- | --- | --- | --- |
+| 2755165 | Hospital Dom Orione de Araguaina - Casa de Caridade Dom Orione de Araguaina - Araguaina (TO) |  |  |
+| 26.10 UTIN |  | 18 | 46.493 |
 
 ESTADO DO RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>2232030</p></td><td><p>Fundação de Saúde Pública São Camilo de Esteio - Esteio (RS)</p></td><td></td><td></td></tr><tr><td><p>26.10 UTIN</p></td><td></td><td><p>5</p></td><td><p>44.975</p></td></tr></table>
+| CNES | Hospital | Nº leitos | Proposta SAIPS |
+| --- | --- | --- | --- |
+| 2232030 | Fundação de Saúde Pública São Camilo de Esteio - Esteio (RS) |  |  |
+| 26.10 UTIN |  | 5 | 44.975 |
 
 **Art. 3º** As referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria nº 3/GM/MS de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

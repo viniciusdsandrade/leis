@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52454/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52454/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52454"
-sha256_texto: "023f63f63114f2c999ccdd129ba36eaaf37d29bc12a9c4d08920ebf9e35685e8"
+sha256_texto: "a1bb9664ba3ee5f040b19d2d4be776e7f83f52938042458fe5a1bd549960b9ee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 54, de 12 de maio de 2014
@@ -29,7 +29,24 @@ DECLARA:
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Classificação Fiscal</p>    </td>    <td>    <p>Tipo do Recipiente</p>    </td>    <td>    <p>Capacidade do Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco - Seleção</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco - Seleção</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>1.450 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco - Seleção</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco </p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco </p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Niágara</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>1.450 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho  Branco    Suave Niágara</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>1.450 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Suave Niágara</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Bordô</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Bordô</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>1.450 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Bordô</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Suave Bordô</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Suave Bordô</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>1.450 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Suave Bordô</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cabernet Sauvignon</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cabernet Sauvignon</p>    </td>    <td>    <p>Cantina Gelain</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Branco Seco - Seleção | Cantina Gelain | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Branco Seco - Seleção | Cantina Gelain | 22.04.21.00 | não retornável | 1.450 ml |
+| Vinho Branco Seco - Seleção | Cantina Gelain | 22.04.21.00 | não retornável | 750 ml |
+| Vinho Branco Seco | Cantina Gelain | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Branco Seco | Cantina Gelain | 22.04.21.00 | não retornável | 750 ml |
+| Vinho Branco Seco Niágara | Cantina Gelain | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Branco Suave Niágara | Cantina Gelain | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Branco Suave Niágara | Cantina Gelain | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Bordô | Cantina Gelain | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Seco Bordô | Cantina Gelain | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Tinto Seco Bordô | Cantina Gelain | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Suave Bordô | Cantina Gelain | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Suave Bordô | Cantina Gelain | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Tinto Suave Bordô | Cantina Gelain | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Cantina Gelain | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Cantina Gelain | 22.04.21.00 | não retornável | 750 ml |
 
 “
 

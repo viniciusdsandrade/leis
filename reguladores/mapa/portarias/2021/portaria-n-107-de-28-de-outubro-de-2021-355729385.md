@@ -23,6 +23,8 @@ Considerando o que determina o artigo 2º, da Instrução Normativa nº 22, de 2
 
 Habilitar o Médico Veterinário abaixo discriminado para realizar a emissão de Guia de Trânsito Animal/GTA para equídeos e ruminantes exclusivamente em eventos pecuários com aglomeração de animais no âmbito do Estado do Pará, no(s) município(s) de Piçarra, São Geraldo do Araguaia, Marabá, Itupiranga, Eldorado dos Carajás, conforme prevê a Instrução Normativa nº 22, de 20 de junho de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-primário</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-secundário</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orivaldo Rodrigues de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>3045</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>     </tr>    </tbody>   </table>
+| NOME | N° CRMV-primário | UF-VP | N° CRMV-secundário | UF-VS |
+| --- | --- | --- | --- | --- |
+| Orivaldo Rodrigues de Oliveira | 3045 | PA | XXX | XX |
 
 MILTON LEITE ALVES DA CUNHA

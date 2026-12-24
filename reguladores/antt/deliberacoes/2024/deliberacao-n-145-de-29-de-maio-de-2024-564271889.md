@@ -31,4 +31,6 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Prefixo</p></td>      <td rowspan="1" colspan="1"><p>Linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXPRESSO SÃO JOSÉ DO TOCANTINS LTDA</p></td>      <td rowspan="1" colspan="1"><p>12153520</p></td>      <td rowspan="1" colspan="1"><p>CAMPOS BELOS (GO) - ARRAIAS (TO)</p></td>     </tr>    </tbody>   </table>
+| Empresa | Prefixo | Linha |
+| --- | --- | --- |
+| EXPRESSO SÃO JOSÉ DO TOCANTINS LTDA | 12153520 | CAMPOS BELOS (GO) - ARRAIAS (TO) |

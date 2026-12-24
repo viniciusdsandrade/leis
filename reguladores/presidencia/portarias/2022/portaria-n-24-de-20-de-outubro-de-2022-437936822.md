@@ -29,4 +29,34 @@ CARLOS ROBERTO FORTNER
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GABIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>CCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE INOVAÇÃO, COOPERAÇÃO E PROJETOS</p></td>      <td rowspan="1" colspan="1"><p>CGICP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUDITORIA INTERNA</p></td>      <td rowspan="1" colspan="1"><p>AUDIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCURADORIA FEDERAL ESPECIALIZADA</p></td>      <td rowspan="1" colspan="1"><p>PFE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Divisão de Assuntos Finalísticos</p></td>      <td rowspan="1" colspan="1"><p>DIAFI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE GESTÃO E TECNOLOGIA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CGGTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Planejamento e Execução Orçamentária e Financeira</p></td>      <td rowspan="1" colspan="1"><p>COPEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II- Coordenação de Licitações e Contratos</p></td>      <td rowspan="1" colspan="1"><p>COLIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Coordenação de Gestão de Pessoas e Desenvolvimento Institucional</p></td>      <td rowspan="1" colspan="1"><p>COGED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Serviço de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>SEGEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Coordenação de Tecnologia da Informação e Comunicações</p></td>      <td rowspan="1" colspan="1"><p>COTIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Divisão de Recursos Logísticos</p></td>      <td rowspan="1" colspan="1"><p>DILOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Serviço de Logística Administrativa</p></td>      <td rowspan="1" colspan="1"><p>SELOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - Serviço de Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>SECON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE INFRAESTRUTURA DE CHAVES PÚBLICAS</p></td>      <td rowspan="1" colspan="1"><p>DINFRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação-Geral de Infraestrutura e Segurança</p></td>      <td rowspan="1" colspan="1"><p>CGISE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação de Infraestrutura Tecnológica</p></td>      <td rowspan="1" colspan="1"><p>COTEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação de Segurança</p></td>      <td rowspan="1" colspan="1"><p>COSEG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Coordenação-Geral de Operações</p></td>      <td rowspan="1" colspan="1"><p>CGOPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação de Operação da AC Raiz</p></td>      <td rowspan="1" colspan="1"><p>COACR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Serviço de Operação da Entidade de Auditoria do Tempo</p></td>      <td rowspan="1" colspan="1"><p>SETEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE AUDITORIA, FISCALIZAÇÃO E NORMALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DAFN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação-Geral de Auditoria e Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>CGAFI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação de Auditoria e Credenciamento</p></td>      <td rowspan="1" colspan="1"><p>COAUC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação de Fiscalização e Combate à Fraude</p></td>      <td rowspan="1" colspan="1"><p>COFIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Coordenação de Inteligência e Análise Preditiva</p></td>      <td rowspan="1" colspan="1"><p>COIAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Coordenação-Geral de Normalização e Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>CGNPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Divisão de Normalização</p></td>      <td rowspan="1" colspan="1"><p>DINOR</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| GABINETE | GABIN |
+| I - Coordenação de Comunicação | CCOM |
+| COORDENAÇÃO-GERAL DE INOVAÇÃO, COOPERAÇÃO E PROJETOS | CGICP |
+| AUDITORIA INTERNA | AUDIN |
+| PROCURADORIA FEDERAL ESPECIALIZADA | PFE |
+| I - Divisão de Assuntos Finalísticos | DIAFI |
+| COORDENAÇÃO-GERAL DE GESTÃO E TECNOLOGIA DA INFORMAÇÃO | CGGTI |
+| I - Coordenação de Planejamento e Execução Orçamentária e Financeira | COPEO |
+| II- Coordenação de Licitações e Contratos | COLIC |
+| III - Coordenação de Gestão de Pessoas e Desenvolvimento Institucional | COGED |
+| a) Serviço de Gestão de Pessoas | SEGEP |
+| IV - Coordenação de Tecnologia da Informação e Comunicações | COTIC |
+| V - Divisão de Recursos Logísticos | DILOG |
+| a) Serviço de Logística Administrativa | SELOG |
+| VI - Serviço de Contabilidade | SECON |
+| DIRETORIA DE INFRAESTRUTURA DE CHAVES PÚBLICAS | DINFRA |
+| I - Coordenação-Geral de Infraestrutura e Segurança | CGISE |
+| a) Coordenação de Infraestrutura Tecnológica | COTEC |
+| b) Coordenação de Segurança | COSEG |
+| II - Coordenação-Geral de Operações | CGOPE |
+| a) Coordenação de Operação da AC Raiz | COACR |
+| b) Serviço de Operação da Entidade de Auditoria do Tempo | SETEM |
+| DIRETORIA DE AUDITORIA, FISCALIZAÇÃO E NORMALIZAÇÃO | DAFN |
+| I - Coordenação-Geral de Auditoria e Fiscalização | CGAFI |
+| a) Coordenação de Auditoria e Credenciamento | COAUC |
+| b) Coordenação de Fiscalização e Combate à Fraude | COFIC |
+| c) Coordenação de Inteligência e Análise Preditiva | COIAP |
+| II - Coordenação-Geral de Normalização e Pesquisa | CGNPE |
+| a) Divisão de Normalização | DINOR |

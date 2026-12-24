@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3760/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3760/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3760"
-sha256_texto: "1cf756f488577fe2101bd48415576823c4e70bb7e11b77c5285c203779b3ba87"
+sha256_texto: "022c51f32b788c739fcdd25a5119811ab57105f0802788d9e9a78910005a3026"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 14, de 14 de março de 2006
@@ -27,6 +27,12 @@ Artigo único. Os produtos relacionados neste Ato Declaratório Executivo, para 
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRA -MENTO (letra) 36421303000125 Cana 10 (Vidro Retornável) De 181 a 375 2208.40.00 J 36421303000125 Cana 10 - Umburana De 376 a 670 2208.40.00 L 36421303000125 Mestre Álvaro Até 180 2208.40.00 G 36421303000125 Mestre Álvaro De 376 a 670 2208.40.00 N 36421303000125 Mestre Álvaro De 671 a 1000 2208.40.00 Q
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>    </td>     <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>     </td>    <td>    <p>ENQUADRA    -MENTO (letra)</p>    </td>    </tr>   <tr>    <td>    <p>36421303000125</p>     </td>    <td>    <p>Cana 10    (Vidro Retornável)</p>    </td>    <td>    <p>De 181 a    375</p>    </td>    <td>     <p>2208.40.00</p>    </td>    <td>    <p>J</p>    </td>    </tr>   <tr>    <td>     <p>36421303000125</p>    </td>    <td>    <p>Cana 10 -    Umburana</p>    </td>    <td>    <p>De 376 a    670</p>     </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>L</p>    </td>    </tr>    <tr>    <td>    <p>36421303000125</p>    </td>    <td>    <p>Mestre    Álvaro</p>    </td>    <td>     <p>Até 180</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>     </td>    </tr>   <tr>    <td>    <p>36421303000125</p>    </td>    <td>    <p>Mestre    Álvaro</p>     </td>    <td>    <p>De 376 a    670</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>     <p>N</p>    </td>    </tr>   <tr>    <td>    <p>36421303000125</p>    </td>    <td>     <p>Mestre    Álvaro</p>    </td>    <td>    <p>De 671 a    1000</p>    </td>    <td>    <p>2208.40.00</p>     </td>    <td>    <p>Q</p>    </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRA -MENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 36421303000125 | Cana 10 (Vidro Retornável) | De 181 a 375 | 2208.40.00 | J |
+| 36421303000125 | Cana 10 - Umburana | De 376 a 670 | 2208.40.00 | L |
+| 36421303000125 | Mestre Álvaro | Até 180 | 2208.40.00 | G |
+| 36421303000125 | Mestre Álvaro | De 376 a 670 | 2208.40.00 | N |
+| 36421303000125 | Mestre Álvaro | De 671 a 1000 | 2208.40.00 | Q |
 
 PAULO RICARDO DE SOUZA CARDOSO

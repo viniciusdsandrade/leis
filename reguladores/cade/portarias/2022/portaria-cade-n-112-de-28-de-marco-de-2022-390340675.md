@@ -125,7 +125,17 @@ Alexandre Cordeiro Macedo, Presidente
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DECLARAÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO SERVIDOR</p><p></p><p> </p><p> </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VÍNCULO PROFISSIONAL</p><p></p><p> </p><p> </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES DESEMPENHADAS</p><p></p><p> </p><p> </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BENEFÍCIOS QUE O INTERCÂMBIO PODERÁ GERAR PARA A INSTITUIÇÃO DE ORIGEM E PARA O CADE</p><p></p><p> </p><p> </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POSSIBILIDADE DE RECEBIMENTO DE SERVIDOR DO CADE PARA INTERCÂMBIO NA INSTITUIÇÃO DE ORIGEM</p><p></p><p> </p></td>     </tr>    </tbody>   </table>
+DECLARAÇÃO
+
+NOME DO SERVIDOR
+
+VÍNCULO PROFISSIONAL
+
+ATIVIDADES DESEMPENHADAS
+
+BENEFÍCIOS QUE O INTERCÂMBIO PODERÁ GERAR PARA A INSTITUIÇÃO DE ORIGEM E PARA O CADE
+
+POSSIBILIDADE DE RECEBIMENTO DE SERVIDOR DO CADE PARA INTERCÂMBIO NA INSTITUIÇÃO DE ORIGEM
 
 TERMO DE COMPROMISSO
 
@@ -139,7 +149,7 @@ Brasília (dia) de (mês) de (ano)
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TERMO DE ADESÃO AO CÓDIGO DE CONDUTA ÉTICA DO CADE E TERMO DE COMPROMISSO DE MANUTENÇÃO DE SIGILO PARA PARTICIPAR DO ''PROGRAMA DE INTERCÂMBIO INTERNACIONAL DE SERVIDORES DO CADE''</p><p></p></td>     </tr>    </tbody>   </table>
+TERMO DE ADESÃO AO CÓDIGO DE CONDUTA ÉTICA DO CADE E TERMO DE COMPROMISSO DE MANUTENÇÃO DE SIGILO PARA PARTICIPAR DO ''PROGRAMA DE INTERCÂMBIO INTERNACIONAL DE SERVIDORES DO CADE''
 
 Eu, [nome], [nacionalidade], [documento], [cargo], [instituição de origem], firmo o presente Termo de Adesão ao Código de Conduta Ética do Cade e Termo de Compromisso de Manutenção de Sigilo, em que me comprometo a:
 

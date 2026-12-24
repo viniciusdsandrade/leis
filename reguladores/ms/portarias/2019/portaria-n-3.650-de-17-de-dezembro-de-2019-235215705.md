@@ -37,7 +37,11 @@ Considerando a correspondente avaliação pela Coordenação Geral de Urgência 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 775.625,00 (setecentos e setenta e cinco mil e seiscentos e vinte e cinco reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo e Município de Lençóis Paulista, descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS</p></td><td><p>QUALIFICADOS</p></td><td></td></tr><tr><td><p>352680</p></td><td><p>SP</p></td><td><p>LENÇÓIS PAULISTA</p></td><td><p>HOSPITAL NOSSA SENHORA DA PIEDADE</p></td><td><p>2077582</p></td><td><p>MUNICIPAL</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>5</p></td><td><p>5</p></td><td><p>10</p></td></tr><tr><td><p>TOTAL</p></td><td><p>465.375,00</p></td><td><p>310.250,00</p></td><td><p>775.625,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR ANUAL |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS | QUALIFICADOS |  |
+| 352680 | SP | LENÇÓIS PAULISTA | HOSPITAL NOSSA SENHORA DA PIEDADE | 2077582 | MUNICIPAL | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 5 | 5 | 10 |
+| TOTAL | 465.375,00 | 310.250,00 | 775.625,00 |  |  |  |  |  |  |
 
 **Parágrafo único.** Os recursos financeiros estabelecidos no artigo 1° desta Portaria referem-se à qualificação de 10 (dez) leitos de enfermaria clínica de retaguarda, sendo 05 (cinco) leitos novos e 05 (cinco) leitos existentes, disponíveis ao SUS, do Hospital Nossa Senhora da Piedade, CNES 2077582, localizado no Município de Lençóis Paulista(SP), previstos no Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do Estado e Municípios de São Paulo, conforme Portaria nº 2.527/GM/MS, de 11 de novembro de 2014.
 

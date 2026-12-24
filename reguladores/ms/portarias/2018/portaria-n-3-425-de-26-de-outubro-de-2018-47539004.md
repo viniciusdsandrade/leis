@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Estado do Rio Grande do Sul e mun
 
 **Art. 1º** Fica habilitado o Serviço Hospitalar de Referência - SHR para atenção às pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>60</p></td><td><p>ASSOCIAÇÃO EDUCADORA SÃO CARLOS AESC</p></td><td><p>11.358.235/0001-76</p></td><td><p>6295320</p></td><td><p>Municipal</p></td><td><p>636</p></td><td><p>41513</p></td><td><p>4.039.279,20</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNPJ | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | PORTO ALEGRE | 431490 | 60 | ASSOCIAÇÃO EDUCADORA SÃO CARLOS AESC | 11.358.235/0001-76 | 6295320 | Municipal | 636 | 41513 | 4.039.279,20 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ R$ 4.039.279,20 (quatro milhões trinta e nove mil, duzentos e setenta e nove reais e vinte centavos) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul e Município de Porto Alegre (RS).
 

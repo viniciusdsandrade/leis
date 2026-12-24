@@ -117,14 +117,44 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Laura Cristina da Fonseca Porto</p></td><td><p>CPF: 321.157.765-34</p></td></tr><tr><td><p>Representante legal: Rodolfo Fernandes da Rocha</p></td><td><p>CPF: 078.187.037-21</p></td></tr><tr><td><p>Responsável técnico: Laura Cristina da Fonseca Porto</p></td><td><p>CPF: 321.157.765-34</p></td></tr><tr><td><p>Contador: Anderson Lopes do Nascimento</p></td><td><p>CPF: 026.117.564-57</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>187.357.970,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>31.226.350,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.460.900,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>223.045.220,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>170.027.360,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>28.337.890,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.048.270,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>202.413.520,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de setembro de 2021 a 1º de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Laura Cristina da Fonseca Porto | CPF: 321.157.765-34 |
+| Representante legal: Rodolfo Fernandes da Rocha | CPF: 078.187.037-21 |
+| Responsável técnico: Laura Cristina da Fonseca Porto | CPF: 321.157.765-34 |
+| Contador: Anderson Lopes do Nascimento | CPF: 026.117.564-57 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 187.357.970,00 |
+| Serviços | 31.226.350,00 |
+| Outros | 4.460.900,00 |
+| Total (1) | 223.045.220,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 170.027.360,00 |
+| Serviços | 28.337.890,00 |
+| Outros | 4.048.270,00 |
+| Total (2) | 202.413.520,00 |
+| Período de execução do projeto: De 1º de setembro de 2021 a 1º de dezembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Forca Eólica do Brasil S.A.</p></td><td><p>CNPJ</p><p>12.227.426/0001-61</p></td><td><p>Participação</p><p>100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Forca Eólica do Brasil S.A. | CNPJ<br>12.227.426/0001-61 | Participação<br>100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Oitis 1</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>201184</p></td><td><p>9003557</p></td></tr><tr><td><p>2</p></td><td><p>201161</p></td><td><p>9003226</p></td></tr><tr><td><p>3</p></td><td><p>201011</p></td><td><p>9002937</p></td></tr><tr><td><p>4</p></td><td><p>200371</p></td><td><p>9005399</p></td></tr><tr><td><p>5</p></td><td><p>200232</p></td><td><p>9005105</p></td></tr><tr><td><p>6</p></td><td><p>200160</p></td><td><p>9004803</p></td></tr><tr><td><p>7</p></td><td><p>200197</p></td><td><p>9004464</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Oitis 1 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 201184 | 9003557 |
+| 2 | 201161 | 9003226 |
+| 3 | 201011 | 9002937 |
+| 4 | 200371 | 9005399 |
+| 5 | 200232 | 9005105 |
+| 6 | 200160 | 9004803 |
+| 7 | 200197 | 9004464 |
 
 Fuso/Datum: 24S/SIRGAS2000.

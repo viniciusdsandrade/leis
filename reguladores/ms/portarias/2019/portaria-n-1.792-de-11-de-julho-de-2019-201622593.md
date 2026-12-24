@@ -47,4 +47,15 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>SP</p></td></tr><tr><td><p>Município</p></td><td><p>SÃO PAULO</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>Instituto de Oncologia Pediátrica IOP - Grupo de Apoio ao Adolescente e a Criança com Câncer GRAAC</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2089696</p></td></tr><tr><td><p>IBGE</p></td><td><p>355030</p></td></tr><tr><td><p>Proposta SAIPS</p></td><td><p>18.565 e 18.568</p></td></tr><tr><td><p>Tipo de Leito e Código de Habilitação</p></td><td><p>UTI PEDIÁTRICA tipo III - CÓD 26.06</p></td></tr><tr><td><p>Leitos Novos SUS</p></td><td><p>02 Leitos UTI Pediátrica tipo III - Cód 26.06</p></td></tr><tr><td><p>Leitos Reclassificados tipo II para tipo III</p></td><td><p>06 Leitos de UTI Pediátrica tipo II - 26.03, para tipo III - Cód 26.06</p></td></tr><tr><td><p>Total leitos Habilitados SUS</p></td><td><p>08 Leitos de UTI Pediátrica tipo III - Cod 26.06</p></td></tr></table>
+| UF | SP |
+| --- | --- |
+| Município | SÃO PAULO |
+| Estabelecimento | Instituto de Oncologia Pediátrica IOP - Grupo de Apoio ao Adolescente e a Criança com Câncer GRAAC |
+| Gestão | MUNICIPAL |
+| CNES | 2089696 |
+| IBGE | 355030 |
+| Proposta SAIPS | 18.565 e 18.568 |
+| Tipo de Leito e Código de Habilitação | UTI PEDIÁTRICA tipo III - CÓD 26.06 |
+| Leitos Novos SUS | 02 Leitos UTI Pediátrica tipo III - Cód 26.06 |
+| Leitos Reclassificados tipo II para tipo III | 06 Leitos de UTI Pediátrica tipo II - 26.03, para tipo III - Cód 26.06 |
+| Total leitos Habilitados SUS | 08 Leitos de UTI Pediátrica tipo III - Cod 26.06 |

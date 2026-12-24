@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44982/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44982"
-sha256_texto: "005b002fafb31d67d1bd73c991d1539a31dc3e30ea1feb34ad2d8c49a0691c72"
+sha256_texto: "23d09acb98661dbb2f959155e5dc00fabf37252dd71d099afedc2d0b9d1688de"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/AJU nº 42, de 19 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARACAJU/SE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - falta de auferimento de receita bruta por 09 (nove) meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de setembro de 2013, conforme despacho decisório exarado no processo administrativo a seguir indicado:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>13.005.996/0001-70 </p>    </td>    <td>    <p>ABELARDO SANTANA CIA - ME </p>    </td>    <td>    <p>10510.722527/2013-16 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 13.005.996/0001-70 | ABELARDO SANTANA CIA - ME | 10510.722527/2013-16 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

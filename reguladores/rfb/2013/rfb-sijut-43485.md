@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43485"
-sha256_texto: "7ce33c91ed6d49c9beb7a30ebabd6bf49734102b5d9cca4961871ca91f76c40e"
+sha256_texto: "910768d4bc7409339e521c6a76796f02d6fd191d54110380fa108e6eb68f19c8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 22, de 2 de julho de 2013
@@ -27,11 +27,22 @@ O Delegado da Receita Federal do Brasil em São Bernardo do Campo - SP, no uso d
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Filme de Poliester (larguras diversas) </p>    </td>    <td>    <p>3920.62.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Filme de Poliester (larguras diversas) </p>    </td>    <td>    <p>3921.90.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Filme de Poliester (larguras diversas) | 3920.62.19 | 15% |
+| Filme de Poliester (larguras diversas) | 3921.90.19 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Folhas, tiras e lâminas de plásticos </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3921.90.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plástico com pouco volume de    alumínio</p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7607.20.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plástico, auto-adesivas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3919.10.00 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, alveolares (pequena    cavidade), reforçadas ou estratificadas (separadas) </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plástico, alveolares (pequena    cavidade), reforçadas ou estratificadas (separadas) </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3920.62.99 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Rolo ou folhas de papéis calandrados trans-parentes    ou translúcidos </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>4806.40.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Rolos ou folhas de papéis ondulados, encres-pados,    plissados, gofrados, estampados ou perfurados </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>4908.90.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Folhas, tiras e lâminas de plásticos | Industrialização | 3921.90.90 | 15% |
+| Folhas e tiras de plástico com pouco volume de alumínio | Industrialização | 7607.20.00 | 5% |
+| Folhas e tiras de plástico, auto-adesivas | Industrialização | 3919.10.00 | 15% |
+| Folhas e tiras de plásticos, alveolares (pequena cavidade), reforçadas ou estratificadas (separadas) | Industrialização | 3920.20.19 | 15% |
+| Folhas e tiras de plástico, alveolares (pequena cavidade), reforçadas ou estratificadas (separadas) | Industrialização | 3920.62.99 | 15% |
+| Rolo ou folhas de papéis calandrados trans-parentes ou translúcidos | Industrialização | 4806.40.00 | 5% |
+| Rolos ou folhas de papéis ondulados, encres-pados, plissados, gofrados, estampados ou perfurados | Industrialização | 4908.90.00 | 0% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

@@ -39,7 +39,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Federal da Bahia - Hospital Universitário Professor Edgard Santos</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 15.180.714/0002-87</p><p>CNES: 0003816</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Universidade Federal da Bahia - Hospital Universitário Professor Edgard Santos</td><td>CNPJ: 15.180.714/0002-87<br>CNES: 0003816</td></tr>
+</table>
 
 **Art. 2º** A renovação da autorização e das habilitações concedidas por meio desta Portaria terão validade de dois anos.
 

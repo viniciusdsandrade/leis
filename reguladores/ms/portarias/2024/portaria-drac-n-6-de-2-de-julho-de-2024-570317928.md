@@ -27,19 +27,43 @@ Considerando o constante dos autos do processo nº 25000.085897/2024-40, resolve
 
 Unimed Belo Horizonte Cooperativa de Trabalho Médico (Unimed-BH) - ANS 34.388-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fabricia Rodrigues Assunção</p></td>      <td rowspan="1" colspan="1"><p>COREN - MG 000.196.045</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patricia Viola Foureaux</p></td>      <td rowspan="1" colspan="1"><p>COREN - MG 000.321.227</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Viana Rodrigues da Cunha Viegas</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 29362</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Lucia Moreira Batista de O. Guimarães</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 24173</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Fortini</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 31798</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Fabricia Rodrigues Assunção | COREN - MG 000.196.045 |
+| Patricia Viola Foureaux | COREN - MG 000.321.227 |
+| Luciana Viana Rodrigues da Cunha Viegas | CRM - MG 29362 |
+| Maria Lucia Moreira Batista de O. Guimarães | CRM - MG 24173 |
+| Luciana Fortini | CRM - MG 31798 |
 
 Unimed Fortaleza Sociedade Cooperativa Médica Ltda - ANS 31.714-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Santos Pereira</p></td>      <td rowspan="1" colspan="1"><p>COREN - CE 000.104.565</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Aline Santos Pereira | COREN - CE 000.104.565 |
 
 Geap Autogestão em Saúde - ANS 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Dias Martins da Cruz</p></td>      <td rowspan="1" colspan="1"><p>COREN - PR 804566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beatriz de Alcantara Almeida</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.755.952</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carolynne Weba da Silva</p></td>      <td rowspan="1" colspan="1"><p>CRM - MA 14326</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diana Almeida Santos</p></td>      <td rowspan="1" colspan="1"><p>CRM - SE 004498</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimitrios Ioannis Stevenson Georgakilas</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 90584</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eliane Bacarin</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.106.071</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fabiana da Silva Queiroz</p></td>      <td rowspan="1" colspan="1"><p>COREN - MS 000.357.976</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>George Tony Bou Assi</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 252038</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gutemberg de Freitas Rego</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 215439</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jeane Aparecida Alves Ramalho</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.173.762</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Augusto Vasconcelos Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>CRM - ES 012641</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Josileia Moreira Lago</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.215.586</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Novais Junior</p></td>      <td rowspan="1" colspan="1"><p>CRM - AL 5472</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Aline Dias Martins da Cruz | COREN - PR 804566 |
+| Beatriz de Alcantara Almeida | COREN - SP 000.755.952 |
+| Carolynne Weba da Silva | CRM - MA 14326 |
+| Diana Almeida Santos | CRM - SE 004498 |
+| Dimitrios Ioannis Stevenson Georgakilas | CRM - SP 90584 |
+| Eliane Bacarin | COREN - SP 000.106.071 |
+| Fabiana da Silva Queiroz | COREN - MS 000.357.976 |
+| George Tony Bou Assi | CRM - SP 252038 |
+| Gutemberg de Freitas Rego | CRM - SP 215439 |
+| Jeane Aparecida Alves Ramalho | COREN - SP 000.173.762 |
+| João Augusto Vasconcelos Rodrigues | CRM - ES 012641 |
+| Josileia Moreira Lago | COREN - SP 000.215.586 |
+| Paulo Novais Junior | CRM - AL 5472 |
 
 Associação Dr. Bartholomeu Tacchini - Planos de Saúde Tacchimed - ANS 34.255-6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leticia Bortolini Loch</p></td>      <td rowspan="1" colspan="1"><p>CRM - RS 43048</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Leticia Bortolini Loch | CRM - RS 43048 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditores da Operadora de Plano e
 
@@ -47,7 +71,13 @@ Seguro de Saúde abaixo relacionados:
 
 Geap Autogestão em Saúde - ANS 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beatriz Paula Marques</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.337.334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Celyne Mary Vasconcelos Costa</p></td>      <td rowspan="1" colspan="1"><p>COREN - CE 112917</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Aparecida de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>CRM - ES 5646</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Rafael Campos Lopes</p></td>      <td rowspan="1" colspan="1"><p>COREN - AM 000.599.882</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula Jucihellen de Oliveira Mendonça</p></td>      <td rowspan="1" colspan="1"><p>COREN - AC 000.642.642</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Beatriz Paula Marques | COREN - RJ 000.337.334 |
+| Celyne Mary Vasconcelos Costa | COREN - CE 112917 |
+| Luciana Aparecida de Oliveira | CRM - ES 5646 |
+| Marcos Rafael Campos Lopes | COREN - AM 000.599.882 |
+| Paula Jucihellen de Oliveira Mendonça | COREN - AC 000.642.642 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48514/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48514/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48514"
-sha256_texto: "c1cf596e0e1b9d3262488d5daabf6306e26e28a64378c96fdbf1d5e4789a9ec0"
+sha256_texto: "04ba47e3e0bec10256a68d338941ee97b20edef575f840d9609a51315ca2fe87"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 49, de 11 de dezembro de 2013
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art. 1º.- Inscrita no Registro Especial sob o nº 06104/175, a empresa FAZENDA VISTALINDA AGROBUSINESS LTDA - ME, CNPJ 13.893.515/0001-00, situada na Fazenda Vistalinda, s/nº, Zona Rural, Santo Antônio do Rio Grande, Bocaina de Minas - MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana das marcas comerciais e em recipientes abaixo discriminado:
 
-<table>   <tr>    <td>    <p>MARCAS COMERCIAIS </p>    </td>    <td>    <p>CAPACIDADE DOS RECIPIENTES    (ml) </p>    </td>   </tr>   <tr>    <td>    <p>PERFEIÇÃO </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>PERFEIÇÃO CARVALHO </p>    </td>    <td>    <p>750 </p>    </td>   </tr>  </table>
+| MARCAS COMERCIAIS | CAPACIDADE DOS RECIPIENTES (ml) |
+| --- | --- |
+| PERFEIÇÃO | 750 |
+| PERFEIÇÃO CARVALHO | 750 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/SRF nº 504/2005, sob pena de suspensão ou cancelamento da inscrição.
 

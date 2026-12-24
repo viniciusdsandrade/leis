@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65032/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65032/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65032"
-sha256_texto: "3729c039680595c32446596fb637ccc1ec4d053373261f2cf5a4cd617097fb42"
+sha256_texto: "6bc4672fac29c15ec0c1428256a4cd2feab55bcc3fbffe3661f807c672f2a273"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 35, de 10 de junho de 2015
@@ -25,7 +25,12 @@ A DELEGADA-SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das at
 
 **Artigo 1º** – Autorizar o fornecimento de 223.920 (duzentos e vinte e três mil, novecentos e vinte) selos de controle (Tipo/Cor) “Vinho/Amarelo”, para produto estrangeiro a ser selado no exterior, conforme pedido protocolado em 26/05/2015, ao contribuinte PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA, CNPJ nº 33.856.394/0018-81, inscrito no Registro Especial para atividade de Importador de bebidas alcoólicas, sob nº 08124/060 – ADE nº 22, de 14 de abril de 2011, conforme tabela abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Caixas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mumm  			Cuvee Brut Controle</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 750 ml de espumante, de graduação  			alcoólica de 13,5%</p>  		</td>  		<td>  			<p>150.480</p>  		</td>  		<td>  			<p>25.080</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mumm  			Demi-Sec</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 750 ml de espumante, de graduação  			alcoólica de 13,5%</p>  		</td>  		<td>  			<p>15.840</p>  		</td>  		<td>  			<p>2.640</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mumm  			Cuvee Brut Rose</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 750 ml de espumante, de graduação  			alcoólica de 13,5%</p>  		</td>  		<td>  			<p>31.680</p>  		</td>  		<td>  			<p>5.280</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mumm  			Cuvee Brut</p>  		</td>  		<td>  			<p>Caixas  			com 24 garrafas de 187 ml de espumante, de graduação  			alcoólica de 13,5%</p>  		</td>  		<td>  			<p>25.920</p>  		</td>  		<td>  			<p>1.080</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Mumm Cuvee Brut Controle | Caixas com 6 garrafas de 750 ml de espumante, de graduação alcoólica de 13,5% | 150.480 | 25.080 |
+| Mumm Demi-Sec | Caixas com 6 garrafas de 750 ml de espumante, de graduação alcoólica de 13,5% | 15.840 | 2.640 |
+| Mumm Cuvee Brut Rose | Caixas com 6 garrafas de 750 ml de espumante, de graduação alcoólica de 13,5% | 31.680 | 5.280 |
+| Mumm Cuvee Brut | Caixas com 24 garrafas de 187 ml de espumante, de graduação alcoólica de 13,5% | 25.920 | 1.080 |
 
 **Artigo 2º** – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

@@ -39,4 +39,10 @@ Diretor-Secretário
 
 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CREFITO-17</p></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas e Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>174.131,40</p></td>      <td rowspan="1" colspan="1"><p>174.131,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas e Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL</p></td>      <td rowspan="1" colspan="1"><p>174.131,40</p></td>      <td rowspan="1" colspan="1"><p>174.131,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superávit</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>174.131,40</p></td>      <td rowspan="1" colspan="1"><p>174.131,40</p></td>     </tr>    </tbody>   </table>
+| CREFITO-17 | RECEITA | DESPESA |
+| --- | --- | --- |
+| Receitas e Despesas Correntes | 174.131,40 | 174.131,40 |
+| Receitas e Despesas de Capital | 0,00 | 0,00 |
+| SUBTOTAL | 174.131,40 | 174.131,40 |
+| Superávit | 0,00 | 0,00 |
+| TOTAL | 174.131,40 | 174.131,40 |

@@ -41,4 +41,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor Anual a ser suspenso</p><p>R$</p></td><td><p>Gestão</p></td></tr><tr><td><p>MG</p></td><td><p>Ibirité</p></td><td><p>312980</p></td><td><p>2115786</p></td><td><p>UPA 24h Porte II ampliada</p></td><td><p>25000.052414/2017-00</p></td><td><p>Portaria nº 03/GM/MS, de 9 de janeiro de 2012</p></td><td><p>2.100.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Portaria de Habilitação | Valor Anual a ser suspenso<br>R$ | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Ibirité | 312980 | 2115786 | UPA 24h Porte II ampliada | 25000.052414/2017-00 | Portaria nº 03/GM/MS, de 9 de janeiro de 2012 | 2.100.000,00 | Municipal |

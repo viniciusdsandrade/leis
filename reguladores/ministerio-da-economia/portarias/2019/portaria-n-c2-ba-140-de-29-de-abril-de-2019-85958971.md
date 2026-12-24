@@ -29,4 +29,18 @@ WALDERY RODRIGUES JÚNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td></tr><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74101 - Recursos sob Supervisão da Secretaria do Tesouro Nacional - Ministério da Economia</p></td><td><p></p></td></tr><tr><td><p>ANEXO</p></td><td><p>Reabertura de Crédito Especial</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( APLICAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>200.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>28 846</p></td><td><p>0909 00RA</p></td><td><p>Assunção de Riscos das Operações do Programa Nacional de Fortalecimento da Agricultura - PRONAF Grupo A (Lei nº 10.186, de 2001)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>200.000.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 00RA 0001</p></td><td><p>Assunção de Riscos das Operações do Programa Nacional de Fortalecimento da Agricultura - PRONAF Grupo A (Lei nº 10.186, de 2001) - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>200.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>344</p></td><td><p>100.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>343</p></td><td><p>100.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>200.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>200.000.000</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 74101 - Recursos sob Supervisão da Secretaria do Tesouro Nacional - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO | Reabertura de Crédito Especial |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( APLICAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 200.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 00RA | Assunção de Riscos das Operações do Programa Nacional de Fortalecimento da Agricultura - PRONAF Grupo A (Lei nº 10.186, de 2001) |  |  |  |  |  |  | 200.000.000 |
+| 28 846 | 0909 00RA 0001 | Assunção de Riscos das Operações do Programa Nacional de Fortalecimento da Agricultura - PRONAF Grupo A (Lei nº 10.186, de 2001) - Nacional |  |  |  |  |  |  | 200.000.000 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 344 | 100.000.000 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 343 | 100.000.000 |
+| TOTAL - FISCAL | 200.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 200.000.000 |  |  |  |  |  |  |  |  |

@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Giulia Sirianni</p></td>      <td rowspan="1" colspan="1"><p>Sapienza Universitá di Roma</p></td>      <td rowspan="1" colspan="1"><p>Italiana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enza Elena Spinapolice</p></td>      <td rowspan="1" colspan="1"><p>Sapienza Universitá di Roma</p></td>      <td rowspan="1" colspan="1"><p>Italiana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lydia Verrena Luncz</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tomos Proffitt</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Johanna Henke-von der Malsburg</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Giulia Sirianni | Sapienza Universitá di Roma | Italiana |
+| Enza Elena Spinapolice | Sapienza Universitá di Roma | Italiana |
+| Lydia Verrena Luncz | Max Planck Institute | Alemã |
+| Tomos Proffitt | Max Planck Institute | Alemã |
+| Johanna Henke-von der Malsburg | Max Planck Institute | Alemã |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para as localidades do estado do Ceará, município de Ubajara no Parque Nacional Ubajara e no estado do Piauí, município de São Raimundo Nonato, no Parque Nacional Serra da Capivara com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), nº 60134-8.
 

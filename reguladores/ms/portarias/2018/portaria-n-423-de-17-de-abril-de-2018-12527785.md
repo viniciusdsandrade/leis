@@ -31,7 +31,10 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º.** Fica desabilitado, o número de leitos de UTI tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2784602</p></td><td><p>Hospital Augusto de Oliveira Camargo - Fundação Leonor de Barros Camargo - Indaiatuba/SP</p></td><td></td></tr><tr><td><p>26.03 - Pediátrico</p></td><td><p></p></td><td><p>04</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2784602 | Hospital Augusto de Oliveira Camargo - Fundação Leonor de Barros Camargo - Indaiatuba/SP |  |
+| 26.03 - Pediátrico |  | 04 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

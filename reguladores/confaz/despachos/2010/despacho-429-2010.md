@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. FundaçãoUniversidade Regional de Blumenau - FURB
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Podium Informática Ltda     </p>    </td>    <td>     <p>      73.711.814/0001-08     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  URB0362010, nome: PODI FARMÁCIA POPULAR, versão: 1.01, código MD-5:  d65aeeb283e423b096009f9b68fdb89d     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Podium Informática Ltda | 73.711.814/0001-08 | Laudo de Análise Funcional de PAF-ECF número URB0362010, nome: PODI FARMÁCIA POPULAR, versão: 1.01, código MD-5: d65aeeb283e423b096009f9b68fdb89d |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

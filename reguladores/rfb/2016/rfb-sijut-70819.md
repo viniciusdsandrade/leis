@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70819"
-sha256_texto: "7d70b2fe434c788ec69ce572b552760b9f2560247bf774aa2c53601eae4d5f27"
+sha256_texto: "60cfacf160d8f4c276a1fdf42e4c8d31df3262ed2752ff35518d277057cbb6e1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 1, de 5 de janeiro de 2016
@@ -39,4 +39,8 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.635.614/0001-51</p>  		</td>  		<td>  			<p>CARMINA  			CHARDONNAY</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.635.614/0001-51</p>  		</td>  		<td>  			<p>CARMINA  			CHARDONNAY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.635.614/0001-51</p>  		</td>  		<td>  			<p>SAUVIGNON  			BLANC</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.635.614/0001-51 | CARMINA CHARDONNAY | De 181ml até 375ml | 2204.21.00 | L |
+| 08.635.614/0001-51 | CARMINA CHARDONNAY | De 671ml até 1000ml | 2204.21.00 | P |
+| 08.635.614/0001-51 | SAUVIGNON BLANC | De 181ml até 375ml | 2204.21.00 | L |

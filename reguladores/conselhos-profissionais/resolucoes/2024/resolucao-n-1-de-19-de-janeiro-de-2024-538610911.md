@@ -31,4 +31,11 @@ Conselheiro-Presidente
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VERBA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIRAS, EMPREGADAS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADAS EM VIAGEM NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 840,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR - AMÉRICA DO SUL, AMÉRICA CENTRAL E CARIBE</p></td>      <td rowspan="1" colspan="1"><p>US$ 455,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR - DEMAIS PAÍSES</p></td>      <td rowspan="1" colspan="1"><p>US$ 650,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>R$ 370,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADICIONAL DE EMBARQUE E DESEMBARQUE</p></td>      <td rowspan="1" colspan="1"><p>R$ 250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JETON</p></td>      <td rowspan="1" colspan="1"><p>R$ 370,00</p></td>     </tr>    </tbody>   </table>
+| VERBA | VALOR |
+| --- | --- |
+| CONSELHEIRAS, EMPREGADAS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADAS EM VIAGEM NACIONAL | R$ 840,00 |
+| CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR - AMÉRICA DO SUL, AMÉRICA CENTRAL E CARIBE | US$ 455,00 |
+| CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR - DEMAIS PAÍSES | US$ 650,00 |
+| AUXÍLIO DE REPRESENTAÇÃO | R$ 370,00 |
+| ADICIONAL DE EMBARQUE E DESEMBARQUE | R$ 250,00 |
+| JETON | R$ 370,00 |

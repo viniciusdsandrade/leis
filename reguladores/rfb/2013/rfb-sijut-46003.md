@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46003/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46003/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46003"
-sha256_texto: "458b4164f3243937702abd84d4507d78589944ec835d88880d3f1baf6c30c616"
+sha256_texto: "adc8034b4e893502b8ef28eab96463c8b080ca7f7fdde3ca25db49d6b44ccfd7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 206, de 12 de setembro de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 96, de 26 de junho de 2013, publicado no Diário Oficial da União Nº 123, do dia 28 de junho de 2013, Seção 1, página 41, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>3.060</p>    </td>    <td>    <p>255</p>    </td>    <td>    <p>Uísque Cardhu</p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml, 40 GL, Single Malt, idade de 8 a    12 anos. </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.060 | 255 | Uísque Cardhu | Em caixas de 12 garrafas de 1000 ml, 40 GL, Single Malt, idade de 8 a 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

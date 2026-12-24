@@ -31,7 +31,10 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td></td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Cuiabá</p> </td> <td> <p>03.984.624/0001-89</p> </td> <td> <p>Instituto Lions da Visão</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Rondonópolis</p> </td> <td> <p>60.975.737/0077-50</p> </td> <td> <p>Sociedade Beneficente São Camilo</p> </td> </tr></tbody></table>
+|  | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 12 | Cuiabá | 03.984.624/0001-89 | Instituto Lions da Visão |
+| 13 | Rondonópolis | 60.975.737/0077-50 | Sociedade Beneficente São Camilo |
 
 ”.
 

@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO NOVO PAC - MOBILIDADE URBANA SUBEIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>MOBIBRASIL Transporte São Paulo LTDA</p></td>      <td rowspan="1" colspan="1"><p>11.031.202/0001-17</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td>      <td rowspan="1" colspan="1"><p>R$ 49.875.000,00</p></td>     </tr>    </tbody>   </table>
+| Municípios | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| São Paulo | SP | MOBIBRASIL Transporte São Paulo LTDA | 11.031.202/0001-17 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Nacional de Desenvolvimento Econômico e Social - BNDES | R$ 49.875.000,00 |

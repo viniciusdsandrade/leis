@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28801/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28801/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28801"
-sha256_texto: "65547e85632def2a9109f821c4362e0726269019824364acd4cbc9fc39b950c2"
+sha256_texto: "112069d691cdf51797f611c42a74d1ce6ec92745de755339a08c1857ea3056c4"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 584, de 11 de novembro de 1994
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso de sua atribuição que lhe ê conferida
 
 CÓDIGO DA TAB MERCADORIA 8459.61.9900 "Ex" 001 - Fresadora copiadora vertical de banco fixo, para copiar moldes para sapatos direito e esquerdo, com dois ou mais cabeçotes e quatro ou mais fusos, três eixos de trabalho simultâneos, com comando numêrico.
 
-<table>   <tr>    <td>    <p>CÓDIGO DA TAB</p>    </td>    <td>    <p>MERCADORIA</p>    </td>   </tr>   <tr>    <td>    <p>8459.61.9900</p>    </td>    <td>    <p>“Ex” 001 -    Fresadora copiadora vertical de banco fixo, para copiar moldes para sapatos    direito e esquerdo, com dois ou mais cabeçotes e quatro ou mais fusos, três    eixos de trabalho simultâneos, com comando numêrico.</p>    </td>   </tr>  </table>
+| CÓDIGO DA TAB | MERCADORIA |
+| --- | --- |
+| 8459.61.9900 | “Ex” 001 - Fresadora copiadora vertical de banco fixo, para copiar moldes para sapatos direito e esquerdo, com dois ou mais cabeçotes e quatro ou mais fusos, três eixos de trabalho simultâneos, com comando numêrico. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União e terá vigência até 31 de dezembro de 1994, podendo ser revogada, a qualquer tempo, se assim o recomendar o interesse nacional.
 

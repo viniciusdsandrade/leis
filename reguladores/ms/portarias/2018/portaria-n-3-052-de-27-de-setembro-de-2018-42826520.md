@@ -37,4 +37,24 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO IBGE</p></td><td><p>GESTOR</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RS</p></td><td><p>MUNICIPAL</p></td><td><p>431680</p></td><td><p>SANTA CRUZ DO SUL</p></td><td><p>406.046,93</p></td></tr><tr><td><p>TOTAL RS</p></td><td><p>406.046,93</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>353070</p></td><td><p>MOGI GUAÇU</p></td><td><p>434,86</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>355400</p></td><td><p>TATUÍ</p></td><td><p>576,25</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>355100</p></td><td><p>SÃO VICENTE</p></td><td><p>668,47</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td><p>711,68</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>354990</p></td><td><p>SÃO JOSÉ DOS CAMPOS</p></td><td><p>1.123,27</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>353870</p></td><td><p>PIRACICABA</p></td><td><p>1.309,55</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>354980</p></td><td><p>SÃO JOSÉ DO RIO PRETO</p></td><td><p>2.754,78</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>352050</p></td><td><p>INDAIATUBA</p></td><td><p>3.915,04</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td><p>8.523,99</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>15.763,80</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>21.110,65</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>163.612,66</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>228.122,47</p></td></tr><tr><td><p>SP</p></td><td><p>MUNICIPAL</p></td><td><p>352900</p></td><td><p>MARÍLIA</p></td><td><p>1.176.629,97</p></td></tr><tr><td><p>SP</p></td><td><p>ESTADUAL</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>11.693.385,40</p></td></tr><tr><td><p>TOTAL SP</p></td><td><p>13.318.642,84</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>13.724.689,77</p></td></tr></table>
+| UF | GESTÃO | CÓDIGO IBGE | GESTOR | VALOR ANUAL |
+| --- | --- | --- | --- | --- |
+| RS | MUNICIPAL | 431680 | SANTA CRUZ DO SUL | 406.046,93 |
+| TOTAL RS | 406.046,93 |  |  |  |
+| SP | MUNICIPAL | 353070 | MOGI GUAÇU | 434,86 |
+| SP | MUNICIPAL | 355400 | TATUÍ | 576,25 |
+| SP | MUNICIPAL | 355100 | SÃO VICENTE | 668,47 |
+| SP | MUNICIPAL | 352590 | JUNDIAÍ | 711,68 |
+| SP | MUNICIPAL | 354990 | SÃO JOSÉ DOS CAMPOS | 1.123,27 |
+| SP | MUNICIPAL | 353870 | PIRACICABA | 1.309,55 |
+| SP | MUNICIPAL | 354980 | SÃO JOSÉ DO RIO PRETO | 2.754,78 |
+| SP | MUNICIPAL | 352050 | INDAIATUBA | 3.915,04 |
+| SP | MUNICIPAL | 350950 | CAMPINAS | 8.523,99 |
+| SP | MUNICIPAL | 351880 | GUARULHOS | 15.763,80 |
+| SP | MUNICIPAL | 354870 | SÃO BERNARDO DO CAMPO | 21.110,65 |
+| SP | MUNICIPAL | 354340 | RIBEIRÃO PRETO | 163.612,66 |
+| SP | MUNICIPAL | 355030 | SÃO PAULO | 228.122,47 |
+| SP | MUNICIPAL | 352900 | MARÍLIA | 1.176.629,97 |
+| SP | ESTADUAL | 350000 | SÃO PAULO | 11.693.385,40 |
+| TOTAL SP | 13.318.642,84 |  |  |  |
+| TOTAL GERAL | 13.724.689,77 |  |  |  |

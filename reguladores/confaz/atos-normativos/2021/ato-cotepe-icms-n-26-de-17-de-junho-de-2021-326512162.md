@@ -29,7 +29,12 @@ Considerando a solicitação recebida da Secretaria de Fazenda do Estado de Sant
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>33.458.723/0004-30</p></td>      <td rowspan="1" colspan="1"><p>260987891</p></td>      <td rowspan="1" colspan="1"><p>GAS BRIDGE COMERCIALIZADORA S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SANTA CATARINA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>2</td><td>SC</td><td>33.458.723/0004-30</td><td>260987891</td><td>GAS BRIDGE COMERCIALIZADORA S.A</td></tr>
+</table>
 
 ".
 

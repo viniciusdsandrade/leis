@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Para
 
 **Art. 1º** O campo referente ao Estado do Paraná, com os itens 1 e 2, fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 3, de 13 de janeiro de 2022, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>12.613.484/0001-23</p></td>      <td rowspan="1" colspan="1"><p>POTENCIAL BIODIESEL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>07.322.382/0004-61</p></td>      <td rowspan="1" colspan="1"><p>BSBIOS INDÚSTRIA E COMÉRCIO DE BIODIESEL SUL BRASIL S.A.</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: PARANÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>PR</td><td>12.613.484/0001-23</td><td>POTENCIAL BIODIESEL LTDA.</td><td>1º.01.2022</td></tr>
+<tr><td>2</td><td>PR</td><td>07.322.382/0004-61</td><td>BSBIOS INDÚSTRIA E COMÉRCIO DE BIODIESEL SUL BRASIL S.A.</td><td>1º.01.2022</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

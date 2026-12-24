@@ -23,7 +23,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA, no uso da atribuição que l
 
 I - exclusão do Aeroporto General Leite de Castro (código CIAD: GO0009), localizado em Rio Verde (GO), com as seguintes informações:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td><td><p>Município</p></td><td><p>UF</p></td><td><p>Aeronave crítica</p></td><td><p>Tipo de aproximação</p></td><td><p>Frequência semanal</p></td></tr><tr><td><p>SWLC</p></td><td><p>General Leite de Castro</p></td><td><p>Rio Verde</p></td><td><p>GO</p></td><td><p>3C</p></td><td><p>NINST</p></td><td><p>9</p></td></tr></table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SWLC | General Leite de Castro | Rio Verde | GO | 3C | NINST | 9 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

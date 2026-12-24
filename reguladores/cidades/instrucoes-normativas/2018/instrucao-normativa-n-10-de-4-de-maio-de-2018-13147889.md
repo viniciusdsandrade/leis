@@ -33,4 +33,17 @@ ALEXANDRE BALDY
 
 CRONOGRAMA PARA A PRIMEIRA FASE DA SELEÇÃO DE CARTAS-CONSULTA PARA CONTRATAÇÃO EM 2018 E 2019 - PROCESSO DE SELEÇÃO SIMPLIFICADO - MUTUÁRIOS
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO</p></td><td><p>PRAZOS</p></td></tr><tr><td></td><td><p>INÍCIO</p></td><td><p>TÉRMINO</p></td></tr><tr><td><p>Cadastramento da carta-consulta pelo proponente no sistema da SNSA/MCIDADES e anexação da documentação para pré-qualificação institucional e técnica</p></td><td><p>24/07/2017</p></td><td><p>25/08/2017</p></td></tr><tr><td><p>Prazo complementar para envio pelos proponentes de documentação complementar ao MCidades, em meio digital, via serviço postal ou protocolada no MCidades</p></td><td><p>Até 01/09/2017</p></td></tr><tr><td><p>Enquadramento e análise técnica das cartas-consulta pela SNSA/MCIDADES</p></td><td><p>Até 01/12/2017</p></td></tr><tr><td><p>Divulgação on-line das propostas a serem apresentadas aos agentes financeiros</p></td><td><p>Até 04/12/2017</p></td></tr><tr><td><p>Apresentação pelo proponente das documentações técnicas, jurídicas e institucionais junto ao agente financeiro</p></td><td><p>Até 29/12/2017</p></td></tr><tr><td><p>Validação das propostas pelo agente financeiro para proponentes do tipo prestadores de serviços, em formato de empresa pública ou sociedade de economia mista</p></td><td><p>Até 16/03/2018</p></td></tr><tr><td><p>Divulgação do primeiro resultado da seleção</p></td><td><p>Até 27/03/2018</p></td></tr><tr><td><p>Emissão dos termos de habilitação pela SNSA/MCIDADES das propostas relativas ao primeiro resultado da seleção</p></td><td><p>Até 17/04/2018</p></td></tr><tr><td><p>Data limite para contratação da operação para proponentes do tipo prestadores de serviço, em formato de empresa pública ou sociedade de economia mista</p></td><td><p>Até 17/04/2018</p></td></tr><tr><td><p>Validação das propostas pelo agente financeiro para proponentes do tipo Estados, Distrito Federal ou Municípios</p></td><td><p>Até 06/07/2018</p></td></tr><tr><td><p>Divulgação do resultado da seleção para proponentes do tipo Estados, Distrito Federal ou Municípios</p></td><td><p>Até 23/07/2018</p></td></tr></table>
+| PROCEDIMENTO | PRAZOS |  |
+| --- | --- | --- |
+|  | INÍCIO | TÉRMINO |
+| Cadastramento da carta-consulta pelo proponente no sistema da SNSA/MCIDADES e anexação da documentação para pré-qualificação institucional e técnica | 24/07/2017 | 25/08/2017 |
+| Prazo complementar para envio pelos proponentes de documentação complementar ao MCidades, em meio digital, via serviço postal ou protocolada no MCidades | Até 01/09/2017 |  |
+| Enquadramento e análise técnica das cartas-consulta pela SNSA/MCIDADES | Até 01/12/2017 |  |
+| Divulgação on-line das propostas a serem apresentadas aos agentes financeiros | Até 04/12/2017 |  |
+| Apresentação pelo proponente das documentações técnicas, jurídicas e institucionais junto ao agente financeiro | Até 29/12/2017 |  |
+| Validação das propostas pelo agente financeiro para proponentes do tipo prestadores de serviços, em formato de empresa pública ou sociedade de economia mista | Até 16/03/2018 |  |
+| Divulgação do primeiro resultado da seleção | Até 27/03/2018 |  |
+| Emissão dos termos de habilitação pela SNSA/MCIDADES das propostas relativas ao primeiro resultado da seleção | Até 17/04/2018 |  |
+| Data limite para contratação da operação para proponentes do tipo prestadores de serviço, em formato de empresa pública ou sociedade de economia mista | Até 17/04/2018 |  |
+| Validação das propostas pelo agente financeiro para proponentes do tipo Estados, Distrito Federal ou Municípios | Até 06/07/2018 |  |
+| Divulgação do resultado da seleção para proponentes do tipo Estados, Distrito Federal ou Municípios | Até 23/07/2018 |  |

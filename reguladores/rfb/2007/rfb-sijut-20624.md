@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20624"
-sha256_texto: "af6de13284407617adf6f9c1a0a81c4720f6fa7ab109df54a0f36febc2057674"
+sha256_texto: "41178e16e58d9b097e0657679218dcb35d828088a652b94c1b17adb20c57b29c"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / RFB nº 6, de 17 de dezembro de 2007
@@ -179,7 +179,8 @@ Ao Sr. Delegado da Receita Federal do Brasil de Julgamento/ Presidente do \_\_\_
 
 **1. Identificação do sujeito passivo**
 
-<table>   <tbody><tr>    <td>    <p>Nome empresarial</p>     </td>    <td>    <p>CNPJ</p>    </td>    </tr>  </tbody></table>
+| Nome empresarial | CNPJ |
+| --- | --- |
 
 2\. O sujeito passivo acima identificado requer, na pessoa de seu representante legal, para efeito do disposto no art. 10 da Lei n~~º~~ 10.260, de 12 de julho de 2001, alterada pela Lei n~~º~~ 11.522, de 18 de setembro de 2007, a desistência \_\_\_\_\_\_\_\_\_\_\_\_\_ (total/parcial) da impugnação ou do recurso interposto constante do processo administrativo n~~º~~\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. Declara, ainda, que renuncia a quaisquer alegações de direito sobre as quais se fundamenta a referida impugnação ou recurso.
 
@@ -187,7 +188,8 @@ Ao Sr. Delegado da Receita Federal do Brasil de Julgamento/ Presidente do \_\_\_
 
 A desistência parcial acima mencionada refere-se aos débitos correspondentes aos seguintes períodos de apuração:
 
-<table>   <tbody><tr>    <td>    <p>Tributo    (sigla/código) ou Débito (DEBCAD)</p>    </td>    <td>     <p>Período    de Apuração</p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+| Tributo (sigla/código) ou Débito (DEBCAD) | Período de Apuração |
+| --- | --- |
 
 4\. Os débitos objeto da desistência de que trata este requerimento serão incluídos no:
 

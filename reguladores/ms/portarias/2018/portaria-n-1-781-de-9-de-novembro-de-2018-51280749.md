@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MATO GROSSO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 07 MT 04</p><p>II - Denominação: Banco de Olhos de Cuiabá</p><p>III - CNPJ: 00.108.558/0001-95</p></td></tr><tr><td><p>IV - CNES: 2473062</p><p>V - Endereço: Rua Ramiro de Noronha, n° 453, Bairro: Jardim Cuiabá, Cuiabá/MT, CEP: 78.020-000.</p></td></tr></table>
+I - Nº do SNT 3 51 07 MT 04
+
+II - Denominação: Banco de Olhos de Cuiabá
+
+III - CNPJ: 00.108.558/0001-95
+
+IV - CNES: 2473062
+
+V - Endereço: Rua Ramiro de Noronha, n° 453, Bairro: Jardim Cuiabá, Cuiabá/MT, CEP: 78.020-000.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de um ano a contar desta publicação.
 

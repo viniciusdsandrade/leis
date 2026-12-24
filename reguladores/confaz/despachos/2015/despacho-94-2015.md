@@ -42,7 +42,16 @@ II- o Anexo I de que trata o parágrafo único da cláusula terceira.
 
 ANEXO I - DÉBITO COMPOSTO DE IMPOSTO E MULTA – A Multa será reduzida:
 
-<table><tbody><tr><td> <p>De 15/06 a 31/07/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>2 a 30 vezes</p> </td> <td> <p>31 a 60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>80%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 1º/08 a 31/08/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>75%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>De 1.º/09 a 30/09/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+| De 15/06 a 31/07/2015 | À vista | 2 a 30 vezes | 31 a 60 vezes | 120 |
+| --- | --- | --- | --- | --- |
+| Até R$ 50.000,00 | 100% | 95% | 80% |  |
+| Acima de R$ 50.000,00 | 95% | 90% | 70% | 50% |
+| De 1º/08 a 31/08/2015 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 50.000,00 | 95% | 90% | 75% |  |
+| Acima de R$ 50.000,00 | 90% | 85% | 65% | 45% |
+| De 1.º/09 a 30/09/2015 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 50.000,00 | 90% | 85% | 70% | - |
+| Acima de R$ 50.000,00 | 85% | 80% | 60% | 40% |
 
 Presidente do CONFAZ – Joaquim Vieira Ferreira Levy; Acre – Flora Valladares Coelho, Alagoas - George André Palermo Santoro, Amapá - Josenildo Santos Abrantes, Amazonas – Afonso Lobo Moraes, Bahia – Manoel Vitório da Silva Filho, Ceará – Carlos Mauro Benevides Filho, Distrito Federal – Leonardo Maurício Colombini Lima, Espírito Santo – Ana Paula Vitali Janes Vescovi, Goiás – Ana Carla Abrão Costa, Maranhão - Marcellus Ribeiro Alves, Mato Grosso – Paulo Ricardo Brustolin da Silva, Mato Grosso do Sul - Márcio Campos Monteiro, Minas Gerais - José Afonso Bicalho Beltrão da Silva, Pará - José Barroso Tostes Neto, Paraíba – Marialvo Laureano dos Santos Filho, Paraná – Mauro Ricardo Machado Costa, Pernambuco - Márcio Stefanni Monteiro Morais, Piauí - Rafael Tajra Fonteles, Rio de Janeiro - Julio César Carmo Bueno, Rio Grande do Norte - André Horta Melo, Rio Grande do Sul – Giovani Batista Feltes, Rondônia – Wagner Garcia de Freitas, Roraima – Kardec Jackson Santos da Silva, Santa Catarina – Antonio Marcos Gavazzoni, São Paulo - Renato Augusto Zagallo Villela dos Santos, Sergipe – Jeferson Dantas Passos, Tocantins – Paulo Afonso Teixeira.
 
@@ -88,7 +97,21 @@ Presidente do CONFAZ – Joaquim Vieira Ferreira Levy; Acre – Flora Valladares
 
 **Cláusula primeira** O Anexo único do Convênio ICMS 77/11, de 5 de agosto de 2011, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td colspan="2"> <p><strong>“ANEXO ÚNICO</strong></p> </td> </tr><tr><td> <p><strong>UNIDADES FEDERADAS</strong></p> </td> <td> <p><strong>DATA</strong></p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>Rondônia</p> </td> <td> <p>01/03/2014</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td> <p>01/09/2014</p> </td> </tr><tr><td> <p>Paraná</p> </td> <td> <p>01/08/2015</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>“ANEXO ÚNICO</strong></td></tr>
+<tr><td><strong>UNIDADES FEDERADAS</strong></td><td><strong>DATA</strong></td></tr>
+<tr><td>Minas Gerais</td><td>01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td>01/01/2012</td></tr>
+<tr><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td>Pernambuco</td><td>01/09/2014</td></tr>
+<tr><td>Paraná</td><td>01/08/2015</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União.
 

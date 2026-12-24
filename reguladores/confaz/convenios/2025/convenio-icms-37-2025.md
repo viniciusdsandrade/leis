@@ -31,7 +31,9 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>Maleato de acalabrutinibe monoidratado</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 84 | Maleato de acalabrutinibe monoidratado |
 
 ”.
 
@@ -39,7 +41,9 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>Betadinutuximabe</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 173 | Betadinutuximabe |
 
 ”.
 

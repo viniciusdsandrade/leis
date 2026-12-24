@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47135"
-sha256_texto: "2646f1acc2d221167e5c277c00a80f297359d281d149637ead59d49b97213e32"
+sha256_texto: "6dd9f005dd37938d3c86afdea05c2a04d791527bfd88830a5790b031ee07e372"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 274, de 18 de outubro de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ALESSANDRO KARWEL </p>    </td>    <td>    <p>088.443.519-94 </p>    </td>    <td>    <p>10980.001476/2011-96 </p>    </td>   </tr>   <tr>    <td>    <p>LUIS FERNANDO KARWEL </p>    </td>    <td>    <p>089.660.419-57 </p>    </td>    <td>    <p>10980.001477/2011-31 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| ALESSANDRO KARWEL | 088.443.519-94 | 10980.001476/2011-96 |
+| LUIS FERNANDO KARWEL | 089.660.419-57 | 10980.001477/2011-31 |
 
 ARTHUR CEZAR ROCHA CAZELLA

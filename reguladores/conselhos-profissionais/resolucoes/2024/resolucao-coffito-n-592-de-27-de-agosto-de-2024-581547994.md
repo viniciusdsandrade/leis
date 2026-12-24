@@ -167,7 +167,19 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CONSELHO FEDERAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL - COFFITO</p><p>RELATÓRIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome:</p></td>      <td rowspan="1" colspan="1"><p>2. Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Mês de Referência:</p></td>      <td rowspan="1" colspan="1"><p>4. Nº do CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>5. Local de Origem da Atividade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6. Dados Bancários (banco, agência e conta-corrente):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>7. Descrição das Atividades Desenvolvidas (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Declaro que não recebi verba de Auxílio Representação, Jeton ou Diária de outro órgão público na(s) data(s) aqui referida(s).</p><p>ASSINATURA:</p></td>      <td rowspan="1" colspan="1"><p>9. Análise de Conformidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>10. VISTO DA TESOURARIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>11. VISTO DA PRESIDÊNCIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Uso interno: ( ) Diária(s) ( ) A.R.(s) ( ) JETON</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CONSELHO FEDERAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL - COFFITO<br>RELATÓRIO DE ATIVIDADES</td></tr>
+<tr><td>1. Nome:</td><td>2. Função:</td></tr>
+<tr><td>3. Mês de Referência:</td><td>4. Nº do CPF:</td></tr>
+<tr><td colspan="2">5. Local de Origem da Atividade:</td></tr>
+<tr><td colspan="2">6. Dados Bancários (banco, agência e conta-corrente):</td></tr>
+<tr><td colspan="2">7. Descrição das Atividades Desenvolvidas (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</td></tr>
+<tr><td>8. Declaro que não recebi verba de Auxílio Representação, Jeton ou Diária de outro órgão público na(s) data(s) aqui referida(s).<br>ASSINATURA:</td><td>9. Análise de Conformidade:</td></tr>
+<tr><td colspan="2">10. VISTO DA TESOURARIA:</td></tr>
+<tr><td colspan="2">11. VISTO DA PRESIDÊNCIA:</td></tr>
+<tr><td colspan="2">Uso interno: ( ) Diária(s) ( ) A.R.(s) ( ) JETON</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -175,7 +187,11 @@ TABELA DE VALORES MÁXIMOS DE REFERÊNCIA em conformidade com o ANEXO I da Porta
 
 A) DIÁRIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Presidentes, Diretores, Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores (empregados e colaboradores eventuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$1.388,00</p></td>      <td rowspan="1" colspan="1"><p>R$1.319,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEIA DIÁRIA (sem pernoite)</p></td>      <td rowspan="1" colspan="1"><p>R$694,00</p></td>      <td rowspan="1" colspan="1"><p>R$659,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA INTERNACIONAL</p></td>      <td rowspan="1" colspan="1"><p>U$727,00</p></td>      <td rowspan="1" colspan="1"><p>U$691,00</p></td>     </tr>    </tbody>   </table>
+|  | Presidentes, Diretores, Conselheiros | Colaboradores (empregados e colaboradores eventuais) |
+| --- | --- | --- |
+| DIÁRIA | R$1.388,00 | R$1.319,00 |
+| MEIA DIÁRIA (sem pernoite) | R$694,00 | R$659,50 |
+| DIÁRIA INTERNACIONAL | U$727,00 | U$691,00 |
 
 B) AUXÍLIO DE REPRESENTAÇÃO - Conselheiro (Valor em Real): R$690,00.
 

@@ -33,8 +33,34 @@ LUCIANA MENDES SANTOS SERVO
 
 ## ANEXO I — PLANO DE METAS DE DESEMPENHO INSTITUCIONAL 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Metas Globais - 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>290 Publicações baseadas em diagnósticos, estudos e pesquisas sobre a realidade e as políticas públicas brasileiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>36 Documentos externos (revistos) e internos (produzidos) entregues a parceiros da União</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>1 Nova versão do Portal Retrato das Desigualdades de Gênero e Raça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>3 Ações institucionais para ampliação da equidade, diversidade, inclusão e acessibilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>14 Organizações e edições de periódicos e coletâneas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>12 Apresentações em seminários e eventos (internos ou externos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>46 Eventos (internos ou externos) organizados pelo Ipea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>5 Bases de dados primários produzidas pelo Ipea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7 Inovações e atualizações de portais do Ipea</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Metas Globais - 2024</td></tr>
+<tr><td>1</td><td>290 Publicações baseadas em diagnósticos, estudos e pesquisas sobre a realidade e as políticas públicas brasileiras</td></tr>
+<tr><td>2</td><td>36 Documentos externos (revistos) e internos (produzidos) entregues a parceiros da União</td></tr>
+<tr><td>3</td><td>1 Nova versão do Portal Retrato das Desigualdades de Gênero e Raça</td></tr>
+<tr><td>4</td><td>3 Ações institucionais para ampliação da equidade, diversidade, inclusão e acessibilidade</td></tr>
+<tr><td>5</td><td>14 Organizações e edições de periódicos e coletâneas</td></tr>
+<tr><td>6</td><td>12 Apresentações em seminários e eventos (internos ou externos)</td></tr>
+<tr><td>7</td><td>46 Eventos (internos ou externos) organizados pelo Ipea</td></tr>
+<tr><td>8</td><td>5 Bases de dados primários produzidas pelo Ipea</td></tr>
+<tr><td>9</td><td>7 Inovações e atualizações de portais do Ipea</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Indicadores</p></td>      <td rowspan="1" colspan="1"><p>Metas intermediárias 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIMAC</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de box com projeções macroeconômicas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DINTE</p></td>      <td rowspan="1" colspan="1"><p>Documentos externos (revistos) e internos (produzidos) entregues a parceiros da União</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Bases de dados primários produzidas pelo Ipea</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Base de Dados</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRUR</p></td>      <td rowspan="1" colspan="1"><p>Inovações e atualizações de portais do Ipea</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Elaboração e atualização de site</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Painel de dados sobre financiamento do desenvolvimento urbano - Finurb</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Base de Dados</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIDES</p></td>      <td rowspan="1" colspan="1"><p>Ações institucionais para ampliação da equidade, diversidade, inclusão e acessibilidade</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGDTI</p></td>      <td rowspan="1" colspan="1"><p>Inovações e atualizações de portais do Ipea</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atualização de 100% do acervo e digitalização de memória técnica</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atualização de 100% dos registros das bases bibliográficas</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGCOM</p></td>      <td rowspan="1" colspan="1"><p>Produção de 4 edições do relatório de acompanhamento da Agenda Prospectiva</p></td>      <td rowspan="1" colspan="1"><p>Cancelada</p></td>     </tr>    </tbody>   </table>
+| Unidades | Indicadores | Metas intermediárias 2024 |
+| --- | --- | --- |
+| DIMAC | Elaboração de box com projeções macroeconômicas | 1 |
+| DINTE | Documentos externos (revistos) e internos (produzidos) entregues a parceiros da União | 3 |
+|  | Bases de dados primários produzidas pelo Ipea | 1 |
+|  | Base de Dados | Cancelada |
+| DIRUR | Inovações e atualizações de portais do Ipea | Cancelada |
+|  | Elaboração e atualização de site | Cancelada |
+|  | Painel de dados sobre financiamento do desenvolvimento urbano - Finurb | Cancelada |
+|  | Base de Dados | 2 |
+| DIDES | Ações institucionais para ampliação da equidade, diversidade, inclusão e acessibilidade | 2 |
+| CGDTI | Inovações e atualizações de portais do Ipea | 2 |
+|  | Atualização de 100% do acervo e digitalização de memória técnica | Cancelada |
+|  | Atualização de 100% dos registros das bases bibliográficas | Cancelada |
+| CGCOM | Produção de 4 edições do relatório de acompanhamento da Agenda Prospectiva | Cancelada |

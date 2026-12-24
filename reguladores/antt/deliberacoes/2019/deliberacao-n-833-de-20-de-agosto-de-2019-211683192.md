@@ -55,24 +55,90 @@ TABELA DE TARIFAS
 
 Praça de pedágio 1: Ipameri - BR-050/GO
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>6,40</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>12,80</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>9,60</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>19,20</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>12,80</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>25,60</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>32,00</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>38,40</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>0,5</p></td><td><p>3,20</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>Dupla</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 6,40 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 12,80 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 9,60 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 19,20 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 12,80 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 25,60 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 32,00 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 38,40 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Dupla | 0,5 | 3,20 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | Dupla | - | - |
 
 Praça de pedágio 2: Campo Alegre de Goiás - BR-050/GO
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>6,90</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>13,80</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>10,35</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>20,70</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>13,80</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>27,60</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>34,50</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>41,40</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>0,5</p></td><td><p>3,45</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>Dupla</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 6,90 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 13,80 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 10,35 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 20,70 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 13,80 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 27,60 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 34,50 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 41,40 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Dupla | 0,5 | 3,45 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | Dupla | - | - |
 
 Praça de pedágio 3: Araguari - BR-050/MG
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>5,20</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>10,40</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>7,80</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>15,60</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>10,40</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>20,80</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>26,00</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>31,20</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>0,5</p></td><td><p>2,60</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>Dupla</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 5,20 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 10,40 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 7,80 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 15,60 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 10,40 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 20,80 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 26,00 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 31,20 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Dupla | 0,5 | 2,60 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | Dupla | - | - |
 
 Praça de pedágio 4: Araguari - BR-050/MG
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>4,00</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>8,00</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>6,00</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>12,00</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>8,00</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>16,00</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>20,00</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>24,00</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>0,5</p></td><td><p>2,00</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>Dupla</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 4,00 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 8,00 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 6,00 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 12,00 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 8,00 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 16,00 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 20,00 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 24,00 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Dupla | 0,5 | 2,00 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | Dupla | - | - |
 
 Praça de pedágio 5: Uberaba - BR-050/MG
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>5,70</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>11,40</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>8,55</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>17,10</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>11,40</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>22,80</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>28,50</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>34,20</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>0,5</p></td><td><p>2,85</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>Dupla</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 5,70 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 11,40 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 8,55 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 17,10 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 11,40 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 22,80 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 28,50 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 34,20 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Dupla | 0,5 | 2,85 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | Dupla | - | - |
 
 Praça de pedágio 6: Delta - BR-050/MG
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>4,00</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>8,00</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>6,00</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>12,00</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>8,00</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>16,00</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>20,00</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>24,00</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>0,5</p></td><td><p>2,00</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>Dupla</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 4,00 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 8,00 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 6,00 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 12,00 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 8,00 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 16,00 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 20,00 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 24,00 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Dupla | 0,5 | 2,00 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | Dupla | - | - |

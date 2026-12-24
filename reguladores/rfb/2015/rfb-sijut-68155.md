@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68155/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68155/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68155"
-sha256_texto: "00ec16fac73e920b7821b582d3e6bc79e87180bb6b68a27c1dae5ec1dd5e75be"
+sha256_texto: "cb699efae2014dabe6ebb4aca37a1386725ca8e02b0e1b05423fc10759c882e4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 263, de 28 de setembro de 2015
@@ -37,4 +37,12 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>RAYSLOF  			ICE FRUTAS ROXAS</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90-00</p>  		</td>  		<td>  			<p>B</p>  		</td>  		<td>  			<p>06892793752026</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>RAYSLOF  			ICE FRUTAS VERMELHAS</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90-00</p>  		</td>  		<td>  			<p>B</p>  		</td>  		<td>  			<p>06892908752028</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>RAYSLOF  			ICE KIWI</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90-00</p>  		</td>  		<td>  			<p>B</p>  		</td>  		<td>  			<p>06893069752029</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>RAYSLOF  			ICE LIMÃO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90-00</p>  		</td>  		<td>  			<p>B</p>  		</td>  		<td>  			<p>06893129752030</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>RAYSLOF  			ICE MARACUJÁ</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90-00</p>  		</td>  		<td>  			<p>B</p>  		</td>  		<td>  			<p>06893236752031</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>RAYSLOF  			ICE BIG APPLE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90-00</p>  		</td>  		<td>  			<p>B</p>  		</td>  		<td>  			<p>06893343752032</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>01.731.172/0001-06</td><td>RAYSLOF ICE FRUTAS ROXAS</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06892793752026</td></tr>
+<tr><td>01.731.172/0001-06</td><td>RAYSLOF ICE FRUTAS VERMELHAS</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06892908752028</td></tr>
+<tr><td>01.731.172/0001-06</td><td>RAYSLOF ICE KIWI</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06893069752029</td></tr>
+<tr><td>01.731.172/0001-06</td><td>RAYSLOF ICE LIMÃO</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06893129752030</td></tr>
+<tr><td>01.731.172/0001-06</td><td>RAYSLOF ICE MARACUJÁ</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06893236752031</td></tr>
+<tr><td>01.731.172/0001-06</td><td>RAYSLOF ICE BIG APPLE</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06893343752032</td></tr>
+</table>

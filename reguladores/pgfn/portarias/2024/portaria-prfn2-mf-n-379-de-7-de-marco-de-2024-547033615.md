@@ -23,7 +23,20 @@ A PROCURADORA REGIONAL DA FAZENDA NACIONAL NA 2ª REGIÃO, no uso das atribuiç�
 
 **Art. 1º** Anular as Certidões Conjuntas de Regularidade Fiscal expedidas em favor de SPAD COMERCIO DE COSMETICOS LTDA, CNPJ nº 07.739.834/0009-10, sob os códigos de controle constantes na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Controle</p></td>      <td rowspan="1" colspan="1"><p>Data de Emissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>807A.19DC.A5A2.AE8A</p></td>      <td rowspan="1" colspan="1"><p>09/02/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EA03.2105.D799.0B1F</p></td>      <td rowspan="1" colspan="1"><p>26/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F172.7713.89BB.1C50</p></td>      <td rowspan="1" colspan="1"><p>25/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6C60.7132.6FD5.E037</p></td>      <td rowspan="1" colspan="1"><p>27/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28AD.FCCA.AE4B.FB8A</p></td>      <td rowspan="1" colspan="1"><p>27/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1AD6.368E.01F9.BCF9</p></td>      <td rowspan="1" colspan="1"><p>28/11/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5C25.F98C.8857.5867</p></td>      <td rowspan="1" colspan="1"><p>20/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2C8D.1C05.A4CC.B4BA</p></td>      <td rowspan="1" colspan="1"><p>20/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8E2C.6B13.F7BB.025F</p></td>      <td rowspan="1" colspan="1"><p>01/08/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CF1C.09F6.81FB.AD54</p></td>      <td rowspan="1" colspan="1"><p>12/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>695E.00EF.B73A.A764</p></td>      <td rowspan="1" colspan="1"><p>12/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A80D.8F8A.F71E.D093</p></td>      <td rowspan="1" colspan="1"><p>09/05/2023</p></td>     </tr>    </tbody>   </table>
+| Código de Controle | Data de Emissão |
+| --- | --- |
+| 807A.19DC.A5A2.AE8A | 09/02/2024 |
+| EA03.2105.D799.0B1F | 26/01/2024 |
+| F172.7713.89BB.1C50 | 25/01/2024 |
+| 6C60.7132.6FD5.E037 | 27/12/2023 |
+| 28AD.FCCA.AE4B.FB8A | 27/12/2023 |
+| 1AD6.368E.01F9.BCF9 | 28/11/2023 |
+| 5C25.F98C.8857.5867 | 20/10/2023 |
+| 2C8D.1C05.A4CC.B4BA | 20/10/2023 |
+| 8E2C.6B13.F7BB.025F | 01/08/2023 |
+| CF1C.09F6.81FB.AD54 | 12/06/2023 |
+| 695E.00EF.B73A.A764 | 12/05/2023 |
+| A80D.8F8A.F71E.D093 | 09/05/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

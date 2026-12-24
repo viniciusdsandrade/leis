@@ -37,7 +37,9 @@ Considerando a correspondente avaliação pela Coordenação Geral de Saúde da 
 
 **Art. 1º** Fica desabilitada a Associação de Prevenção Atendimento Especializado e Inclusão da Pessoa com Deficiência de Ribeirão Pires/SP - (APRAESPI), como Centro Especializado em Reabilitação Física - Nível Intermediário, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td></tr><tr><td><p>354330</p></td><td><p>RIBEIRAO PIRES</p></td><td><p>ASSOC PREV ATEND ESP E INCL DA PESSOA C DEF RPIRES</p></td><td><p>2096722</p></td><td><p>MUNICIPAL</p></td><td><p>22.02 - SERVIÇO DE REABILITAÇÃO FÍSICA - NÍVEL INTERMEDIARIO</p></td></tr></table>
+| IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| 354330 | RIBEIRAO PIRES | ASSOC PREV ATEND ESP E INCL DA PESSOA C DEF RPIRES | 2096722 | MUNICIPAL | 22.02 - SERVIÇO DE REABILITAÇÃO FÍSICA - NÍVEL INTERMEDIARIO |
 
 **Parágrafo único.** A referida instituição atualmente possui habilitação em Centro Especializado em Reabilitação - CER IV, conforme Portaria 1.357/SAS/MS, de 2 de dezembro de 2013 e Portaria nº 3.010/GM/MS de 10 de dezembro de 2013.
 

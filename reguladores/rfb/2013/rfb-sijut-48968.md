@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48968/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48968/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48968"
-sha256_texto: "0f5e6eb2e8a2dd9a316b258872567fd34aaebf482265a86d0c3de39c64a9cfa1"
+sha256_texto: "b73cfbe93896952e8310451c0fde7e1ec1ad617f205b729a4302539af58bec2b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 97, de 20 de novembro de 2013
@@ -25,6 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, em exercício, no uso das 
 
 Artigo único. Fica autorizado o fornecimento de 10.500 (dez mil e quinhentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Característica</p>    </td>    <td>    <p>Quantidade de Caixas</p>    </td>    <td>    <p>Quantidade de    Unidade</p>    </td>   </tr>   <tr>    <td>    <p>WILLIAM PEEL</p>    </td>    <td>    <p>Uísque 8 anos;    6x1000ML</p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>3.000</p>    </td>   </tr>   <tr>    <td>    <p>WILLIAM PEEL</p>    </td>    <td>    <p>Uísque 8 anos;    6x1500ML</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>WILLIAM PEEL</p>    </td>    <td>    <p>Uísque 8 anos;    6x2000ML</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>SIR PARTTSON</p>    </td>    <td>    <p>Uísque 8 anos;    6x1000ML</p>    </td>    <td>    <p>600</p>    </td>    <td>    <p>3.600</p>    </td>   </tr>   <tr>    <td>    <p>SIR PITTERSON</p>    </td>    <td>    <p>Uísque 8 anos; 6x1000ML</p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>3.000</p>    </td>   </tr>   <tr>    <td>    <p>SIR PITTERSON</p>    </td>    <td>    <p>Uísque 8 anos;    6x1500ML</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>TOTAL</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>10.500</p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| WILLIAM PEEL | Uísque 8 anos; 6x1000ML | 500 | 3.000 |
+| WILLIAM PEEL | Uísque 8 anos; 6x1500ML | 50 | 300 |
+| WILLIAM PEEL | Uísque 8 anos; 6x2000ML | 50 | 300 |
+| SIR PARTTSON | Uísque 8 anos; 6x1000ML | 600 | 3.600 |
+| SIR PITTERSON | Uísque 8 anos; 6x1000ML | 500 | 3.000 |
+| SIR PITTERSON | Uísque 8 anos; 6x1500ML | 50 | 300 |
+| TOTAL | - | - | 10.500 |
 
 LEONARDO BARBOSA FROTA

@@ -61,7 +61,35 @@ INSTRUÇÃO OPERACIONALModelo da tecnologia social de acesso à água nº 1: cis
 
 Tabela 1: Valor unitário de referência da tecnologia, por UF (considerando a alíquota máxima do ISSQN)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>7.906,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>7.201,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>7.697,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>7.869,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>7.134,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>6.922,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>7.448,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>7.385,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>7.058,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>6.884,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>7.246,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>6.830,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>7.751,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>7.658,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>7.018,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>7.114,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>7.115,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>7.563,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>7.548,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>6.669,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>8.439,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>7.852,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>7.420,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>7.780,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>6.878,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>7.140,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>7.209,80</p></td>     </tr>    </tbody>   </table>
+| UF | Valor Unitário Total |
+| --- | --- |
+| Acre | 7.906,07 |
+| Alagoas | 7.201,24 |
+| Amazonas | 7.697,16 |
+| Amapá | 7.869,46 |
+| Bahia | 7.134,28 |
+| Ceará | 6.922,14 |
+| Distrito Federal | 7.448,65 |
+| Espírito Santo | 7.385,28 |
+| Goiás | 7.058,03 |
+| Maranhão | 6.884,89 |
+| Minas Gerais | 7.246,79 |
+| Mato Grosso do Sul | 6.830,94 |
+| Mato Grosso | 7.751,83 |
+| Pará | 7.658,92 |
+| Paraíba | 7.018,48 |
+| Pernambuco | 7.114,31 |
+| Piauí | 7.115,46 |
+| Paraná | 7.563,77 |
+| Rio de Janeiro | 7.548,91 |
+| Rio Grande do Norte | 6.669,80 |
+| Rondônia | 8.439,20 |
+| Roraima | 7.852,76 |
+| Rio Grande do Sul | 7.420,00 |
+| Santa Catarina | 7.780,21 |
+| Sergipe | 6.878,08 |
+| São Paulo | 7.140,54 |
+| Tocantins | 7.209,80 |
 
 6\. Os valores unitários de referência da tecnologia incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual cada entidade executora está submetida.
 

@@ -65,7 +65,8 @@ E EDIÇÕES POSTERIORES A ESSA DATA, E ATOS DE EXTENSÃO E ADESÃO.
 
 UNIDADE FEDERADA:
 
-<table><tbody><tr><td> <p>ITEM (1)</p> </td> <td> <p>ATOS (2)</p> </td> <td> <p>NÚMERO (3)</p> </td> <td> <p>EMENTA OU ASSUNTO (4)</p> </td> <td> <p>DISPOSITIVO ESPECÍFICO (5)</p> </td> <td> <p>DATA DA PUBLICAÇÃO NO DOE (6)</p> </td> <td> <p>TERMO INICIAL (7)</p> </td> <td> <p>OBSERVAÇÕES (8)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM (1) | ATOS (2) | NÚMERO (3) | EMENTA OU ASSUNTO (4) | DISPOSITIVO ESPECÍFICO (5) | DATA DA PUBLICAÇÃO NO DOE (6) | TERMO INICIAL (7) | OBSERVAÇÕES (8) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ORIENTAÇÕES DE PREEENCHIMENTO:
 
@@ -97,7 +98,8 @@ E CONCESSÕES POSTERIORES A ESSA DATA, E ATOS DE EXTENSÃO E ADESÃO.
 
 UNIDADE FEDERADA:
 
-<table><tbody><tr><td> <p>ITEM</p> <p>(1)</p> </td> <td> <p>ESPÉCIE</p> <p>(2)</p> </td> <td> <p>NÚMERO</p> <p>(se houver)</p> <p>(3)</p> </td> <td> <p>DATA</p> <p>(se houver)</p> <p>(4)</p> </td> <td> <p>PUBLICAÇÃO NO D.O.E</p> <p>(se houver)</p> <p>(5)</p> </td> <td> <p>TERMO INICIAL</p> <p>(6)</p> </td> <td> <p>TERMO FINAL</p> <p>(7)</p> </td> <td> <p>ESPECIFICAÇÃO DO BENEFÍCIO</p> <p>(8)</p> </td> <td> <p>TIPO</p> <p>(9)</p> <p> </p> </td> <td> <p>CNPJ/CPF</p> <p>(10)</p> <p> </p> </td> <td> <p>RAZÃO SOCIAL/NOME</p> <p>(11)</p> </td> <td> <p>ENQUADRAMENTO (12)</p> <p> </p> </td> <td> <p>ATO NORMATIVO</p> <p>(13)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM<br>(1) | ESPÉCIE<br>(2) | NÚMERO<br>(se houver)<br>(3) | DATA<br>(se houver)<br>(4) | PUBLICAÇÃO NO D.O.E<br>(se houver)<br>(5) | TERMO INICIAL<br>(6) | TERMO FINAL<br>(7) | ESPECIFICAÇÃO DO BENEFÍCIO<br>(8) | TIPO<br>(9) | CNPJ/CPF<br>(10) | RAZÃO SOCIAL/NOME<br>(11) | ENQUADRAMENTO (12) | ATO NORMATIVO<br>(13) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ORIENTAÇÕES DE PREENCHIMENTO:
 
@@ -105,7 +107,19 @@ ORIENTAÇÕES DE PREENCHIMENTO:
 
 (2) ESPÉCIE: indicar a espécie do ato concessivo de acordo com a legenda (Convênio ICMS 190/17, cláusula sétima, § 1º, V).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>LEI COMPLEMENTAR</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>LEI ORDINÁRIA</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MEDIDA PROVISÓRIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DECRETO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>PORTARIA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>INSTRUÇÃO NORMATIVA</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>RESOLUÇÃO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>TERMO DE ACORDO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>PROTOCOLO DE INTENÇÃO</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>REGIME ESPECIAL</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>DESPACHO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>AUTORIZAÇÃO ESPECÍFICA (COMPREENDE AS DEMAIS ESPÉCIES)</p> </td> </tr></tbody></table>
+| 1 | LEI COMPLEMENTAR |
+| --- | --- |
+| 2 | LEI ORDINÁRIA |
+| 3 | MEDIDA PROVISÓRIA |
+| 4 | DECRETO |
+| 5 | PORTARIA |
+| 6 | INSTRUÇÃO NORMATIVA |
+| 7 | RESOLUÇÃO |
+| 8 | TERMO DE ACORDO |
+| 9 | PROTOCOLO DE INTENÇÃO |
+| 10 | REGIME ESPECIAL |
+| 11 | DESPACHO |
+| 12 | AUTORIZAÇÃO ESPECÍFICA (COMPREENDE AS DEMAIS ESPÉCIES) |
 
 (3) NÚMERO: número do ato concessivo (campo alfanumérico), se houver, devendo suas alterações serem informadas, a critério da unidade federada (Convênio ICMS 190/17, cláusula sétima, § 1º, VI):
 
@@ -125,11 +139,33 @@ c) em coluna criada pela unidade federada.
 
 (8) ESPECIFICAÇÃO DO BENEFÍCIO: indicar a especificação do benefício de acordo com a legenda (Convênio ICMS 190/17, cláusula sétima, § 1º, XI).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>ISENÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>REDUÇÃO DA BASE DE CÁLCULO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MANUTENÇÃO DE CRÉDITO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DEVOLUÇÃO DO IMPOSTO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>CRÉDITO OUTORGADO OU CRÉDITO PRESUMIDO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>DEDUÇÃO DE IMPOSTO APURADO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>DISPENSA DO PAGAMENTO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>DILAÇÃO DO PRAZO PARA PAGAMENTO DO IMPOSTO, INCLUSIVE O DEVIDO POR SUBSTITUIÇÃO TRIBUTÁRIA, EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 38/88, DE 11 DE OUTUBRO DE 1988, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>ANTECIPAÇÃO DO PRAZO PARA APROPRIAÇÃO DO CRÉDITO DO ICMS CORRESPONDENTE À ENTRADA DE MERCADORIA OU BEM E AO USO DE SERVIÇO PREVISTOS NOS ARTS. 20 E 33 DA LEI COMPLEMENTAR Nº 87, DE 13 DE SETEMBRO DE 1996</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>FINANCIAMENTO DO IMPOSTO</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CRÉDITO PARA INVESTIMENTO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>REMISSÃO</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>ANISTIA</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>MORATÓRIA</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>TRANSAÇÃO</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>PARCELAMENTO EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 24/75, DE 5 DE NOVEMBRO DE 1975, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>OUTRO BENEFÍCIO OU INCENTIVO, SOB QUALQUER FORMA, CONDIÇÃO OU DENOMINAÇÃO, DO QUAL RESULTE, DIRETA OU INDIRETAMENTE, A EXONERAÇÃO, DISPENSA, REDUÇÃO, ELIMINAÇÃO, TOTAL OU PARCIAL, DO ÔNUS DO IMPOSTO DEVIDO NA RESPECTIVA OPERAÇÃO OU PRESTAÇÃO, MESMO QUE O CUMPRIMENTO DA OBRIGAÇÃO SE VINCULE À REALIZAÇÃO DE OPERAÇÃO OU PRESTAÇÃO POSTERIOR OU, AINDA, A QUALQUER OUTRO EVENTO FUTURO.</p> </td> </tr></tbody></table>
+| 1 | ISENÇÃO |
+| --- | --- |
+| 2 | REDUÇÃO DA BASE DE CÁLCULO |
+| 3 | MANUTENÇÃO DE CRÉDITO |
+| 4 | DEVOLUÇÃO DO IMPOSTO |
+| 5 | CRÉDITO OUTORGADO OU CRÉDITO PRESUMIDO |
+| 6 | DEDUÇÃO DE IMPOSTO APURADO |
+| 7 | DISPENSA DO PAGAMENTO |
+| 8 | DILAÇÃO DO PRAZO PARA PAGAMENTO DO IMPOSTO, INCLUSIVE O DEVIDO POR SUBSTITUIÇÃO TRIBUTÁRIA, EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 38/88, DE 11 DE OUTUBRO DE 1988, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ |
+| 9 | ANTECIPAÇÃO DO PRAZO PARA APROPRIAÇÃO DO CRÉDITO DO ICMS CORRESPONDENTE À ENTRADA DE MERCADORIA OU BEM E AO USO DE SERVIÇO PREVISTOS NOS ARTS. 20 E 33 DA LEI COMPLEMENTAR Nº 87, DE 13 DE SETEMBRO DE 1996 |
+| 10 | FINANCIAMENTO DO IMPOSTO |
+| 11 | CRÉDITO PARA INVESTIMENTO |
+| 12 | REMISSÃO |
+| 13 | ANISTIA |
+| 14 | MORATÓRIA |
+| 15 | TRANSAÇÃO |
+| 16 | PARCELAMENTO EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 24/75, DE 5 DE NOVEMBRO DE 1975, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ |
+| 17 | OUTRO BENEFÍCIO OU INCENTIVO, SOB QUALQUER FORMA, CONDIÇÃO OU DENOMINAÇÃO, DO QUAL RESULTE, DIRETA OU INDIRETAMENTE, A EXONERAÇÃO, DISPENSA, REDUÇÃO, ELIMINAÇÃO, TOTAL OU PARCIAL, DO ÔNUS DO IMPOSTO DEVIDO NA RESPECTIVA OPERAÇÃO OU PRESTAÇÃO, MESMO QUE O CUMPRIMENTO DA OBRIGAÇÃO SE VINCULE À REALIZAÇÃO DE OPERAÇÃO OU PRESTAÇÃO POSTERIOR OU, AINDA, A QUALQUER OUTRO EVENTO FUTURO. |
 
 (9) TIPO: indicar, quando houver, reinstituição, alteração, revogação, extensão ou adesão, de acordo com a legenda (Convênio ICMS 190/17, cláusulas sétima, § 2º; nona;décima, § 2º; décima segunda e décima terceira).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>REINSTITUIÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>ALTERAÇÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>REVOGAÇÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>EXTENSÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>ADESÃO</p> </td> </tr></tbody></table>
+| 1 | REINSTITUIÇÃO |
+| --- | --- |
+| 2 | ALTERAÇÃO |
+| 3 | REVOGAÇÃO |
+| 4 | EXTENSÃO |
+| 5 | ADESÃO |
 
 (10) CNPJ/CPF: preencher apenas na hipótese de tratar-se de benefício concedido individualmente, com o número de inscrição de CNPJ ou CPF do beneficiário, respectivamente, no formato xx.xxx.xxx/xxxx-xx ou xxx.xxx.xxx-xx (Convênio ICMS 190/17, cláusula sétima, § 1º, IX).
 
@@ -137,7 +173,12 @@ c) em coluna criada pela unidade federada.
 
 (12) ENQUADRAMENTO: indicar o enquadramento de acordo com a legenda (Convênio ICMS 190/17, cláusula sétima, § 1º, IV).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>FOMENTO DAS ATIVIDADES AGROPECUÁRIA E INDUSTRIAL, INCLUSIVE AGROINDUSTRIAL, E AO INVESTIMENTO EM INFRAESTRUTURA RODOVIÁRIA, AQUAVIÁRIA, FERROVIÁRIA, PORTUÁRIA, AEROPORTUÁRIA E DE TRANSPORTE URBANO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES PORTUÁRIA E AEROPORTUÁRIA VINCULADAS AO COMÉRCIO INTERNACIONAL, INCLUÍDA A OPERAÇÃO SUBSEQUENTE À DA IMPORTAÇÃO, PRATICADA PELO CONTRIBUINTE IMPORTADOR</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES COMERCIAIS, DESDE QUE O BENEFICIÁRIO SEJA O REAL REMETENTE DA MERCADORIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>OPERAÇÕES E PRESTAÇÕES INTERESTADUAIS COM PRODUTOS AGROPECUÁRIOS E EXTRATIVOS VEGETAIS IN NATURA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>DEMAIS CASOS</p> </td> </tr></tbody></table>
+| 1 | FOMENTO DAS ATIVIDADES AGROPECUÁRIA E INDUSTRIAL, INCLUSIVE AGROINDUSTRIAL, E AO INVESTIMENTO EM INFRAESTRUTURA RODOVIÁRIA, AQUAVIÁRIA, FERROVIÁRIA, PORTUÁRIA, AEROPORTUÁRIA E DE TRANSPORTE URBANO |
+| --- | --- |
+| 2 | MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES PORTUÁRIA E AEROPORTUÁRIA VINCULADAS AO COMÉRCIO INTERNACIONAL, INCLUÍDA A OPERAÇÃO SUBSEQUENTE À DA IMPORTAÇÃO, PRATICADA PELO CONTRIBUINTE IMPORTADOR |
+| 3 | MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES COMERCIAIS, DESDE QUE O BENEFICIÁRIO SEJA O REAL REMETENTE DA MERCADORIA |
+| 4 | OPERAÇÕES E PRESTAÇÕES INTERESTADUAIS COM PRODUTOS AGROPECUÁRIOS E EXTRATIVOS VEGETAIS IN NATURA |
+| 5 | DEMAIS CASOS |
 
 (13) ATO NORMATIVO: preencher com a espécie e o número do ato normativo correspondente ao ato concessivo.
 
@@ -149,7 +190,8 @@ ATOS NORMATIVOS NÃO VIGENTES EM 8 DE AGOSTO DE 2017 E SUAS ALTERAÇÕES E REVOG
 
 UNIDADE FEDERADA:
 
-<table><tbody><tr><td> <p>ITEM (1)</p> </td> <td> <p>ATOS (2)</p> </td> <td> <p>NÚMERO (3)</p> </td> <td> <p>EMENTA OU ASSUNTO (4)</p> </td> <td> <p>DISPOSITIVO ESPECÍFICO (5)</p> </td> <td> <p>DATA DA PUBLICAÇÃO NO DOE (6)</p> </td> <td> <p>TERMO INICIAL (7)</p> </td> <td> <p>TERMO FINAL (8)</p> </td> <td> <p>OBSERVAÇÕES (9)</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+| ITEM (1) | ATOS (2) | NÚMERO (3) | EMENTA OU ASSUNTO (4) | DISPOSITIVO ESPECÍFICO (5) | DATA DA PUBLICAÇÃO NO DOE (6) | TERMO INICIAL (7) | TERMO FINAL (8) | OBSERVAÇÕES (9) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ORIENTAÇÕES DE PREENCHIMENTO:
 
@@ -179,7 +221,8 @@ ATOS CONCESSIVOS NÃO VIGENTES EM 8 DE AGOSTO DE 2017 E SUAS ALTERAÇÕES E REVO
 
 UNIDADE FEDERADA:
 
-<table><tbody><tr><td> <p>ITEM</p> <p>(1)</p> </td> <td> <p>ESPÉCIE</p> <p>(2)</p> </td> <td> <p>NÚMERO</p> <p>(se houver)</p> <p>(3)</p> </td> <td> <p>DATA</p> <p>(se houver)</p> <p>(4)</p> </td> <td> <p>PUBLICAÇÃO NO D.O.E</p> <p>(se houver)</p> <p>(5)</p> </td> <td> <p>TERMO INICIAL</p> <p>(6)</p> </td> <td> <p>TERMO FINAL</p> <p>(7)</p> </td> <td> <p>ESPECIFICAÇÃO DO BENEFÍCIO</p> <p>(8)</p> </td> <td> <p>CNPJ/CPF</p> <p>(9)</p> <p> </p> </td> <td> <p>RAZÃO SOCIAL/NOME</p> <p>(10)</p> </td> <td> <p>ATO NORMATIVO</p> <p>(11)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM<br>(1) | ESPÉCIE<br>(2) | NÚMERO<br>(se houver)<br>(3) | DATA<br>(se houver)<br>(4) | PUBLICAÇÃO NO D.O.E<br>(se houver)<br>(5) | TERMO INICIAL<br>(6) | TERMO FINAL<br>(7) | ESPECIFICAÇÃO DO BENEFÍCIO<br>(8) | CNPJ/CPF<br>(9) | RAZÃO SOCIAL/NOME<br>(10) | ATO NORMATIVO<br>(11) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ORIENTAÇÕES DE PREENCHIMENTO:
 
@@ -187,7 +230,19 @@ ORIENTAÇÕES DE PREENCHIMENTO:
 
 (2) ESPÉCIE: indicar a espécie do ato concessivo de acordo com a legenda (Convênio ICMS 190/17, cláusula sétima, § 1º, V).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>LEI COMPLEMENTAR</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>LEI ORDINÁRIA</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MEDIDA PROVISÓRIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DECRETO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>PORTARIA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>INSTRUÇÃO NORMATIVA</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>RESOLUÇÃO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>TERMO DE ACORDO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>PROTOCOLO DE INTENÇÃO</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>REGIME ESPECIAL</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>DESPACHO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>AUTORIZAÇÃO ESPECÍFICA (COMPREENDE AS DEMAIS ESPÉCIES)</p> </td> </tr></tbody></table>
+| 1 | LEI COMPLEMENTAR |
+| --- | --- |
+| 2 | LEI ORDINÁRIA |
+| 3 | MEDIDA PROVISÓRIA |
+| 4 | DECRETO |
+| 5 | PORTARIA |
+| 6 | INSTRUÇÃO NORMATIVA |
+| 7 | RESOLUÇÃO |
+| 8 | TERMO DE ACORDO |
+| 9 | PROTOCOLO DE INTENÇÃO |
+| 10 | REGIME ESPECIAL |
+| 11 | DESPACHO |
+| 12 | AUTORIZAÇÃO ESPECÍFICA (COMPREENDE AS DEMAIS ESPÉCIES) |
 
 (3) NÚMERO: número do ato concessivo (campo alfanumérico), se houver, devendo suas alterações serem informadas, a critério da unidade federada (Convênio ICMS 190/17, cláusula sétima, § 1º, VI):
 
@@ -207,7 +262,24 @@ em coluna criada pela unidade federada.
 
 (8) ESPECIFICAÇÃO DO BENEFÍCIO: indicar a especificação do benefício de acordo com a legenda (Convênio ICMS 190/17, cláusula sétima, § 1º, XI).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>ISENÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>REDUÇÃO DA BASE DE CÁLCULO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MANUTENÇÃO DE CRÉDITO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DEVOLUÇÃO DO IMPOSTO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>CRÉDITO OUTORGADO OU CRÉDITO PRESUMIDO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>DEDUÇÃO DE IMPOSTO APURADO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>DISPENSA DO PAGAMENTO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>DILAÇÃO DO PRAZO PARA PAGAMENTO DO IMPOSTO, INCLUSIVE O DEVIDO POR SUBSTITUIÇÃO TRIBUTÁRIA, EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 38/88, DE 11 DE OUTUBRO DE 1988, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>ANTECIPAÇÃO DO PRAZO PARA APROPRIAÇÃO DO CRÉDITO DO ICMS CORRESPONDENTE À ENTRADA DE MERCADORIA OU BEM E AO USO DE SERVIÇO PREVISTOS NOS ARTS. 20 E 33 DA LEI COMPLEMENTAR Nº 87, DE 13 DE SETEMBRO DE 1996</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>FINANCIAMENTO DO IMPOSTO</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CRÉDITO PARA INVESTIMENTO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>REMISSÃO</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>ANISTIA</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>MORATÓRIA</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>TRANSAÇÃO</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>PARCELAMENTO EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 24/75, DE 5 DE NOVEMBRO DE 1975, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>OUTRO BENEFÍCIO OU INCENTIVO, SOB QUALQUER FORMA, CONDIÇÃO OU DENOMINAÇÃO, DO QUAL RESULTE, DIRETA OU INDIRETAMENTE, A EXONERAÇÃO, DISPENSA, REDUÇÃO, ELIMINAÇÃO, TOTAL OU PARCIAL, DO ÔNUS DO IMPOSTO DEVIDO NA RESPECTIVA OPERAÇÃO OU PRESTAÇÃO, MESMO QUE O CUMPRIMENTO DA OBRIGAÇÃO VINCULE-SE À REALIZAÇÃO DE OPERAÇÃO OU PRESTAÇÃO POSTERIOR OU, AINDA, A QUALQUER OUTRO EVENTO FUTURO.</p> </td> </tr></tbody></table>
+| 1 | ISENÇÃO |
+| --- | --- |
+| 2 | REDUÇÃO DA BASE DE CÁLCULO |
+| 3 | MANUTENÇÃO DE CRÉDITO |
+| 4 | DEVOLUÇÃO DO IMPOSTO |
+| 5 | CRÉDITO OUTORGADO OU CRÉDITO PRESUMIDO |
+| 6 | DEDUÇÃO DE IMPOSTO APURADO |
+| 7 | DISPENSA DO PAGAMENTO |
+| 8 | DILAÇÃO DO PRAZO PARA PAGAMENTO DO IMPOSTO, INCLUSIVE O DEVIDO POR SUBSTITUIÇÃO TRIBUTÁRIA, EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 38/88, DE 11 DE OUTUBRO DE 1988, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ |
+| 9 | ANTECIPAÇÃO DO PRAZO PARA APROPRIAÇÃO DO CRÉDITO DO ICMS CORRESPONDENTE À ENTRADA DE MERCADORIA OU BEM E AO USO DE SERVIÇO PREVISTOS NOS ARTS. 20 E 33 DA LEI COMPLEMENTAR Nº 87, DE 13 DE SETEMBRO DE 1996 |
+| 10 | FINANCIAMENTO DO IMPOSTO |
+| 11 | CRÉDITO PARA INVESTIMENTO |
+| 12 | REMISSÃO |
+| 13 | ANISTIA |
+| 14 | MORATÓRIA |
+| 15 | TRANSAÇÃO |
+| 16 | PARCELAMENTO EM PRAZO SUPERIOR AO ESTABELECIDO NO CONVÊNIO ICM 24/75, DE 5 DE NOVEMBRO DE 1975, E EM OUTROS ACORDOS CELEBRADOS NO ÂMBITO DO CONFAZ |
+| 17 | OUTRO BENEFÍCIO OU INCENTIVO, SOB QUALQUER FORMA, CONDIÇÃO OU DENOMINAÇÃO, DO QUAL RESULTE, DIRETA OU INDIRETAMENTE, A EXONERAÇÃO, DISPENSA, REDUÇÃO, ELIMINAÇÃO, TOTAL OU PARCIAL, DO ÔNUS DO IMPOSTO DEVIDO NA RESPECTIVA OPERAÇÃO OU PRESTAÇÃO, MESMO QUE O CUMPRIMENTO DA OBRIGAÇÃO VINCULE-SE À REALIZAÇÃO DE OPERAÇÃO OU PRESTAÇÃO POSTERIOR OU, AINDA, A QUALQUER OUTRO EVENTO FUTURO. |
 
 (9) CNPJ/CPF: preencher apenas na hipótese de tratar-se de benefício concedido individualmente, com o número de inscrição de CNPJ ou CPF do beneficiário, respectivamente, no formato xx.xxx.xxx/xxxx-xx ou xxx.xxx.xxx-xx (Convênio ICMS 190/17, cláusula sétima, § 1º, IX).
 

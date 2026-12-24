@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40486/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40486"
-sha256_texto: "a9432b88995f38d6b1509371f1cd759755f17539d476d237dc92f5f060f36dee"
+sha256_texto: "d1aa6df5e03955b9e18d8f6228feab87b9f6477fd646c20863fa5c5652f54dbc"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 359, de 25 de março de 2013
@@ -27,7 +27,51 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL no uso da atribuição que lhe confer
 
 ## ANEXO VIII
 
-<table>   <tr>    <td>    <p>Região Fiscal </p>    </td>    <td>    <p>Unidades Jurisdicionantes    Delegacias da Receita Federal do Brasil </p>    </td>    <td>    <p>Localidades </p>    </td>    <td>    <p>Classes </p>    </td>   </tr>   <tr>    <td rowspan="42">    <p>9ª </p>    </td>    <td rowspan="3">    <p>Blumenau (SC) </p>    </td>    <td>    <p>Brusque (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Rio do Sul (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Timbó (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>Cascavel (PR) </p>    </td>    <td>    <p>Francisco Beltrão (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Iporã (PR) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Laranjeiras do Sul (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Pato Branco (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Toledo (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>Curitiba (PR) </p>    </td>    <td>    <p>Araucária (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Colombo (PR) </p>    </td>    <td>    <p>B </p>    </td>   </tr>   <tr>    <td>    <p>São José dos Pinhais (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>Florianópolis (SC) </p>    </td>    <td>    <p>Araranguá (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Criciúma (SC) </p>    </td>    <td>    <p>B </p>    </td>   </tr>   <tr>    <td>    <p>Itajaí (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>São José (SC) </p>    </td>    <td>    <p>B </p>    </td>   </tr>   <tr>    <td>    <p>Tubarão (SC) </p>    </td>    <td>    <p>B </p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>Foz do Iguaçu (PR) </p>    </td>    <td>    <p>Marechal Cândido Rondon    (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Medianeira (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>Joaçaba (SC) </p>    </td>    <td>    <p>Caçador (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Chapecó (SC) </p>    </td>    <td>    <p>B </p>    </td>   </tr>   <tr>    <td>    <p>Concórdia (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Videira (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Xanxerê (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Joinville (SC) </p>    </td>    <td>    <p>Canoinhas (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Jaraguá do Sul (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Mafra (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>São Bento do Sul (SC) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Londrina (PR) </p>    </td>    <td>    <p>Apucarana (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Arapongas (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Cornélio Procópio (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Jacarezinho (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="7">    <p>Maringá (PR) </p>    </td>    <td>    <p>Campo Mourão (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Cianorte (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Ivaiporã (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Jandaia do Sul (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Loanda (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Paranavaí (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Umuarama (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Ponta Grossa (PR) </p>    </td>    <td>    <p>Guarapuava (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Ibaiti (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Irati (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>União da Vitória (PR) </p>    </td>    <td>    <p>C </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades Jurisdicionantes Delegacias da Receita Federal do Brasil</td><td>Localidades</td><td>Classes</td></tr>
+<tr><td rowspan="42">9ª</td><td rowspan="3">Blumenau (SC)</td><td>Brusque (SC)</td><td>C</td></tr>
+<tr><td>Rio do Sul (SC)</td><td>C</td></tr>
+<tr><td>Timbó (SC)</td><td>C</td></tr>
+<tr><td rowspan="5">Cascavel (PR)</td><td>Francisco Beltrão (PR)</td><td>C</td></tr>
+<tr><td>Iporã (PR)</td><td>D</td></tr>
+<tr><td>Laranjeiras do Sul (PR)</td><td>C</td></tr>
+<tr><td>Pato Branco (PR)</td><td>C</td></tr>
+<tr><td>Toledo (PR)</td><td>C</td></tr>
+<tr><td rowspan="3">Curitiba (PR)</td><td>Araucária (PR)</td><td>C</td></tr>
+<tr><td>Colombo (PR)</td><td>B</td></tr>
+<tr><td>São José dos Pinhais (PR)</td><td>C</td></tr>
+<tr><td rowspan="5">Florianópolis (SC)</td><td>Araranguá (SC)</td><td>C</td></tr>
+<tr><td>Criciúma (SC)</td><td>B</td></tr>
+<tr><td>Itajaí (SC)</td><td>C</td></tr>
+<tr><td>São José (SC)</td><td>B</td></tr>
+<tr><td>Tubarão (SC)</td><td>B</td></tr>
+<tr><td rowspan="2">Foz do Iguaçu (PR)</td><td>Marechal Cândido Rondon (PR)</td><td>C</td></tr>
+<tr><td>Medianeira (PR)</td><td>C</td></tr>
+<tr><td rowspan="5">Joaçaba (SC)</td><td>Caçador (SC)</td><td>C</td></tr>
+<tr><td>Chapecó (SC)</td><td>B</td></tr>
+<tr><td>Concórdia (SC)</td><td>C</td></tr>
+<tr><td>Videira (SC)</td><td>C</td></tr>
+<tr><td>Xanxerê (SC)</td><td>C</td></tr>
+<tr><td rowspan="4">Joinville (SC)</td><td>Canoinhas (SC)</td><td>C</td></tr>
+<tr><td>Jaraguá do Sul (SC)</td><td>C</td></tr>
+<tr><td>Mafra (SC)</td><td>C</td></tr>
+<tr><td>São Bento do Sul (SC)</td><td>C</td></tr>
+<tr><td rowspan="4">Londrina (PR)</td><td>Apucarana (PR)</td><td>C</td></tr>
+<tr><td>Arapongas (PR)</td><td>C</td></tr>
+<tr><td>Cornélio Procópio (PR)</td><td>C</td></tr>
+<tr><td>Jacarezinho (PR)</td><td>C</td></tr>
+<tr><td rowspan="7">Maringá (PR)</td><td>Campo Mourão (PR)</td><td>C</td></tr>
+<tr><td>Cianorte (PR)</td><td>C</td></tr>
+<tr><td>Ivaiporã (PR)</td><td>C</td></tr>
+<tr><td>Jandaia do Sul (PR)</td><td>C</td></tr>
+<tr><td>Loanda (PR)</td><td>C</td></tr>
+<tr><td>Paranavaí (PR)</td><td>C</td></tr>
+<tr><td>Umuarama (PR)</td><td>C</td></tr>
+<tr><td rowspan="4">Ponta Grossa (PR)</td><td>Guarapuava (PR)</td><td>C</td></tr>
+<tr><td>Ibaiti (PR)</td><td>C</td></tr>
+<tr><td>Irati (PR)</td><td>C</td></tr>
+<tr><td>União da Vitória (PR)</td><td>C</td></tr>
+</table>
 
 Agências da Receita Federal do Brasil
 

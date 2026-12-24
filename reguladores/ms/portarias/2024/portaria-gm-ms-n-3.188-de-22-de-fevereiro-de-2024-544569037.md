@@ -37,4 +37,16 @@ NÍSIA TRINDADE LIMA
 
 ANEXOSUSPENSÃO DA TRANSFERÊNCIA DO INCENTIVO FINANCEIRO EM FUNÇÃO DE IRREGULARIDADES IDENTIFICADAS POR ÓRGÃOS DE CONTROLE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de equipe</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Identificador Nacional de Equipe - INE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde dJa Família</p></td>      <td rowspan="1" colspan="1"><p>2633922</p></td>      <td rowspan="1" colspan="1"><p>0000143278</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2634031</p></td>      <td rowspan="1" colspan="1"><p>0000143340</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>6380972</p></td>      <td rowspan="1" colspan="1"><p>0000143383</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2633981</p></td>      <td rowspan="1" colspan="1"><p>0000143324</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>3415104</p></td>      <td rowspan="1" colspan="1"><p>0000143367</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2703823</p></td>      <td rowspan="1" colspan="1"><p>0000143359</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2633930</p></td>      <td rowspan="1" colspan="1"><p>0000143286</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2633957</p></td>      <td rowspan="1" colspan="1"><p>0000143308</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2633965</p></td>      <td rowspan="1" colspan="1"><p>0000143316</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>2633922</p></td>      <td rowspan="1" colspan="1"><p>0001920529</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>2703823</p></td>      <td rowspan="1" colspan="1"><p>0001920618</p></td>     </tr>    </tbody>   </table>
+| Tipo de equipe | CNES | Identificador Nacional de Equipe - INE |
+| --- | --- | --- |
+| Equipe Saúde dJa Família | 2633922 | 0000143278 |
+| Equipe Saúde da Família | 2634031 | 0000143340 |
+| Equipe Saúde da Família | 6380972 | 0000143383 |
+| Equipe Saúde da Família | 2633981 | 0000143324 |
+| Equipe Saúde da Família | 3415104 | 0000143367 |
+| Equipe Saúde da Família | 2703823 | 0000143359 |
+| Equipe Saúde da Família | 2633930 | 0000143286 |
+| Equipe Saúde da Família | 2633957 | 0000143308 |
+| Equipe Saúde da Família | 2633965 | 0000143316 |
+| Equipe Saúde Bucal | 2633922 | 0001920529 |
+| Equipe Saúde Bucal | 2703823 | 0001920618 |

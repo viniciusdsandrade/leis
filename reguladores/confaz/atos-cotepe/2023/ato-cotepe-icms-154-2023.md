@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Economia de Goi
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>51.466.860/0062-78</p> </td> <td> <p>10.394412-5</p> </td> <td> <p>SÃO MARTINHO S/A</p> </td> <td> <p>23.10.2023 </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>GOIÁS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>10</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>51.466.860/0062-78</td><td>10.394412-5</td><td>SÃO MARTINHO S/A</td><td>23.10.2023</td></tr>
+</table>
 
 ”.
 

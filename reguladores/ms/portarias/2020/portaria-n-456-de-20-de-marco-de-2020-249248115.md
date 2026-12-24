@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZONIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>2511738</p></td><td><p>MUNICIPAL</p></td><td><p>93415</p></td><td><p>VIII</p></td><td><p>NÃO</p></td><td><p>82.06 - UPA 24H AMPLIADA OPÇÃO VIII</p></td><td><p>R$ 3.600.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZONIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420910 | JOINVILLE | 2511738 | MUNICIPAL | 93415 | VIII | NÃO | 82.06 - UPA 24H AMPLIADA OPÇÃO VIII | R$ 3.600.000,00 |

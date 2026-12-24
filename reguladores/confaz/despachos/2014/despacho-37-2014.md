@@ -25,6 +25,10 @@ Habilitação a exercer a atividade de distribuição e revendade ECF.
 
 **Nº 37 - OSecretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que estão habilitadas aexercer a atividade de distribuição e revenda de equipamentos Emissores deCupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     SISTEMAS SUPER SIM LTDA - ME           </p><p></p>            </td>   <td>    <p>     07.121.215/0001-00           </p><p></p>            </td>   <td>    <p>     Rua Odir Latuf, 20    </p>    <p>     Bairro: Jardim Paraiso    </p>    <p>     Cidade: Além Paraíba - MG    </p>    <p>     CEP: 36.660-000    </p>   </td>  </tr><tr><td>    <p>     W.A. RECUPERA INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     17.264.765/0001-31    </p>   </td>   <td>    <p>     Rua Francisco Ribeiro de Resende, 575, Bairro São  José Cidade : Bom Despacho - MG    </p>    <p>     CEP: 35.600-000    </p>   </td>  </tr><tr><td>    <p>     SUÊLHA SANDRA COSTA FERNANDES FREITAS ME    </p>   </td>   <td>    <p>     07.317.602/0001-16    </p>   </td>   <td>    <p>     Rua Rodrigues Júnior, 1274, Sala 06, Centro    </p>    <p>     Quixadá - CE    </p>    <p>     CEP: 62.900-125    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SISTEMAS SUPER SIM LTDA - ME | 07.121.215/0001-00 | Rua Odir Latuf, 20<br>Bairro: Jardim Paraiso<br>Cidade: Além Paraíba - MG<br>CEP: 36.660-000 |
+| W.A. RECUPERA INFORMÁTICA LTDA | 17.264.765/0001-31 | Rua Francisco Ribeiro de Resende, 575, Bairro São José Cidade : Bom Despacho - MG<br>CEP: 35.600-000 |
+| SUÊLHA SANDRA COSTA FERNANDES FREITAS ME | 07.317.602/0001-16 | Rua Rodrigues Júnior, 1274, Sala 06, Centro<br>Quixadá - CE<br>CEP: 62.900-125 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

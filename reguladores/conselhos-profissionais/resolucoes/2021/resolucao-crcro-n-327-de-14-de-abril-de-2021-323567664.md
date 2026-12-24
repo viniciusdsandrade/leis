@@ -31,7 +31,10 @@ CONSIDERANDO a necessidade da incrementação no grupo de despesa "Pessoal e Enc
 
 **Art. 1º.** Aprovar a abertura de crédito adicional suplementar ao orçamento do CRCRO para o exercício financeiro de 2021, no valor de R$ 54.200,00 (cinquenta e quatro mil e duzentos reais), suplementando:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Grupo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Projeto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.1.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pessoal e Encargos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>54.200,00</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>Programa alimentação ao trabalhador-PAT</p></td>      <td rowspan="1" colspan="1"><p>54.200,00</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>     </tr>    </tbody>   </table>
+| **Conta** | **Grupo** | **Valor R$** | **Projeto** |
+| --- | --- | --- | --- |
+| **6.3.1.1.** | **Pessoal e Encargos** | **54.200,00** |  |
+| 6.3.1.1.01.03.002 | Programa alimentação ao trabalhador-PAT | 54.200,00 | 2013 |
 
 Parágrafo Único - O valor do crédito adicional suplementar será coberto com recursos provenientes de superávit financeiro do exercício anterior do CRCRO:
 

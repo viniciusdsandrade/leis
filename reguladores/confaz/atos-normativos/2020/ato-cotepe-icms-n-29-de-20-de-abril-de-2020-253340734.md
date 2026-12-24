@@ -33,4 +33,6 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>96.</p></td><td><p>SERTRADING BR LTDA</p><p>CNPJ: 04.626.426/0004-59</p><p>I.E: 79.854.921</p></td></tr></table>
+| RIO DE JANEIRO |  |
+| --- | --- |
+| 96. | SERTRADING BR LTDA<br>CNPJ: 04.626.426/0004-59<br>I.E: 79.854.921 |

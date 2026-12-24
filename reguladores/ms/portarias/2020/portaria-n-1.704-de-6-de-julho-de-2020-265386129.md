@@ -31,4 +31,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE OBRA</p></td><td><p>Nº PROPOSTA</p></td><td><p>PORTARIA</p></td><td><p>DATA</p></td></tr><tr><td><p>PB</p></td><td><p>JOÃO PESSOA</p></td><td><p>UBS - Reforma</p></td><td><p>08715618000140201123</p></td><td><p>1326</p></td><td><p>18/05/2020</p></td></tr><tr><td><p>SP</p></td><td><p>PERUÍBE</p></td><td><p>UBS - Construção</p></td><td><p>46578514000110009</p></td><td><p>1326</p></td><td><p>18/05/202</p></td></tr></table>
+| UF | MUNICÍPIO | TIPO DE OBRA | Nº PROPOSTA | PORTARIA | DATA |
+| --- | --- | --- | --- | --- | --- |
+| PB | JOÃO PESSOA | UBS - Reforma | 08715618000140201123 | 1326 | 18/05/2020 |
+| SP | PERUÍBE | UBS - Construção | 46578514000110009 | 1326 | 18/05/202 |

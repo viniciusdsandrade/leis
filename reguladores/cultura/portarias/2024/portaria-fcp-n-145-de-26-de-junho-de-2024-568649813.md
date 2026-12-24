@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 1º** Esta portaria certifica que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.102066/2022-79:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NEGRA DO VACAQUÁ</p></td>      <td rowspan="1" colspan="1"><p>ROSÁRIO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| NEGRA DO VACAQUÁ | ROSÁRIO DO SUL | RS |
 
 **Art. 2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 21, sob o n.º 3088, às fls. 112.
 

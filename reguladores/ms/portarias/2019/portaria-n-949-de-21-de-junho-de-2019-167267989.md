@@ -61,6 +61,10 @@ JOÃO GABBARDO DOS REIS
 
 MUNICÍPIO CREDENCIADO - EQUIPE DE SAÚDE DA FAMÍLIA E AGENTE COMUNITÁRIO DE SAÚDE
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Equipe Saúde da Família (eSF)</p></td><td><p>Agente Comunitário de Saúde (ACS)</p></td></tr><tr><td></td><td></td><td></td><td><p>Novo Credenciamento</p></td><td><p>Total após credenciamento*</p></td><td><p>Novo Credenciamento</p></td><td><p>Total após credenciamento*</p></td></tr><tr><td><p>MG</p></td><td><p>310900</p></td><td><p>Brumadinho</p></td><td><p>1</p></td><td><p>15</p></td><td><p>32</p></td><td><p>84</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td><td><p>15</p></td><td><p>32</p></td><td><p>84</p></td></tr></table>
+| Estado | IBGE | Município | Equipe Saúde da Família (eSF) | Agente Comunitário de Saúde (ACS) |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Novo Credenciamento | Total após credenciamento\* | Novo Credenciamento | Total após credenciamento\* |
+| MG | 310900 | Brumadinho | 1 | 15 | 32 | 84 |
+| TOTAL | 1 | 15 | 32 | 84 |  |  |
 
 \* Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

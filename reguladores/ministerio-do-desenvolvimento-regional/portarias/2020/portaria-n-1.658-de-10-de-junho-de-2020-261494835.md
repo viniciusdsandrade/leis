@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Ibotirama</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>071</p></td><td><p>11/05/2020</p></td><td><p>59051.008873/2020-60</p></td></tr><tr><td><p>RS</p></td><td><p>Barra do Ribeiro</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.686</p></td><td><p>30/04/2020</p></td><td><p>59051.009078/2020-99</p></td></tr><tr><td><p>RS</p></td><td><p>Canela</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>8.758</p></td><td><p>22/05/2020</p></td><td><p>59051.009079/2020-33</p></td></tr><tr><td><p>RS</p></td><td><p>Igrejinha</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4.835</p></td><td><p>15/05/2020</p></td><td><p>59051.009071/2020-77</p></td></tr><tr><td><p>RS</p></td><td><p>Palmeira das Missões</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>088</p></td><td><p>05/05/2020</p></td><td><p>59051.009095/2020-26</p></td></tr><tr><td><p>RS</p></td><td><p>Três Coroas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.122</p></td><td><p>14/05/2020</p></td><td><p>59051.009085/2020-91</p></td></tr><tr><td><p>SC</p></td><td><p>Santa Helena</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.890</p></td><td><p>25/03/2020</p></td><td><p>59051.009080/2020-68</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Ibotirama | Seca - 1.4.1.2.0 | 071 | 11/05/2020 | 59051.008873/2020-60 |
+| RS | Barra do Ribeiro | Estiagem - 1.4.1.1.0 | 3.686 | 30/04/2020 | 59051.009078/2020-99 |
+| RS | Canela | Estiagem - 1.4.1.1.0 | 8.758 | 22/05/2020 | 59051.009079/2020-33 |
+| RS | Igrejinha | Estiagem - 1.4.1.1.0 | 4.835 | 15/05/2020 | 59051.009071/2020-77 |
+| RS | Palmeira das Missões | Estiagem - 1.4.1.1.0 | 088 | 05/05/2020 | 59051.009095/2020-26 |
+| RS | Três Coroas | Estiagem - 1.4.1.1.0 | 3.122 | 14/05/2020 | 59051.009085/2020-91 |
+| SC | Santa Helena | Estiagem - 1.4.1.1.0 | 1.890 | 25/03/2020 | 59051.009080/2020-68 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

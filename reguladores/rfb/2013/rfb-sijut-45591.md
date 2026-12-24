@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45591/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45591/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45591"
-sha256_texto: "c4811ad517544f42bdf75d2e8d85a12067e892ae2f13e27c5dadf7ca8b158f32"
+sha256_texto: "5f3936573eed7cc364ca29a6149f6b0721b7edd067d432bfafaa2eb32dec0468"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 153, de 27 de agosto de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE - PE, no uso das atrib
 
 1\. Autorizar o fornecimento de 9.000(nove mil) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES 12 YEARS</p>    </td>    <td>    <p>Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>    </td>    <td>    <p>9.000</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 9.000 |
 
 PAULO JOSÉ ANTUNES DE LIRA

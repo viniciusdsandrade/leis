@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48525/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48525/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48525"
-sha256_texto: "2937a1edb6c24862e5d52f8590cb04dba6f09d6b930852e8ca5847ae5511e67c"
+sha256_texto: "0bcf310fc0d5073adc58cbd80f4b2935aad014760a2c14e6e07fdf84157c9b44"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 60, de 7 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA, no uso da competência conf
 
 **Art. 1º** Autorizar a inclusão no Registro de Ajudantes de Despachante Aduaneiro da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>DAIANA RAQUEL MARQUES DA    SILVA </p>    </td>    <td>    <p>061.142.129-16 </p>    </td>    <td>    <p>10926.721675/2013-31 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| DAIANA RAQUEL MARQUES DA SILVA | 061.142.129-16 | 10926.721675/2013-31 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro retro mencionada também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior CADADUANA, para fins da sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o art. 9º, § 1º da IN RFB 1.273, de 6 de junho de 2012.
 

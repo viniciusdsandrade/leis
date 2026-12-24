@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69871/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69871/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69871"
-sha256_texto: "728a6c06cdaf2c86965919be1d565b620362ebdce2e2c526992fbcb7a0f3fed0"
+sha256_texto: "cf1e327f0216a4f6a2896ef18ccc489d9ae181d4fc5dcb0179da3d798889afc5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 68, de 26 de novembro de 2015
@@ -43,4 +43,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas.
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>13.971.452/0001-62</p>  			</td>  			<td>  				<p>13.952.916/0001-93</p>  			</td>  			<td>  				<p>15.140.353/0001-64</p>  			</td>  		</tr>  	</table>
+| 13.971.452/0001-62 | 13.952.916/0001-93 | 15.140.353/0001-64 |
+| --- | --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67460/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67460/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67460"
-sha256_texto: "6f2b93fb47921a33367986c9cb5a9e41339729552a5e29096ba038aadea1de9d"
+sha256_texto: "2a6f902e2f4a4fb301ee6ae1381171d694eaaa0eb4437da67780c65cd7435aa1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 372, de 27 de agosto de 2015
@@ -25,7 +25,12 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A NULIDADE DO ATO CADASTRAL das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigo 33, II (constatação de vício no ato cadastral) e parágrafos, da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.722880/2015-93</p>  		</td>  		<td>  			<p>12.534.872/0001-19</p>  		</td>  		<td>  			<p>JOSE  			MANOEL DA SILVA 59767626700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.722516/2015-23</p>  		</td>  		<td>  			<p>12.821.673/0001-91</p>  		</td>  		<td>  			<p>AURORA  			DE FATIMA 00228843782</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15463.720628/2015-40</p>  		</td>  		<td>  			<p>14.152.108/0001-04</p>  		</td>  		<td>  			<p>JOAO  			CEZAR PEREIRA CORTEZ 07312822720</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15463.720847/2015-29</p>  		</td>  		<td>  			<p>21.589.286/0001-62</p>  		</td>  		<td>  			<p>MEIRYVALDA  			OLIVEIRA DA SILVA 05189768317</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.722880/2015-93 | 12.534.872/0001-19 | JOSE MANOEL DA SILVA 59767626700 |
+| 12448.722516/2015-23 | 12.821.673/0001-91 | AURORA DE FATIMA 00228843782 |
+| 15463.720628/2015-40 | 14.152.108/0001-04 | JOAO CEZAR PEREIRA CORTEZ 07312822720 |
+| 15463.720847/2015-29 | 21.589.286/0001-62 | MEIRYVALDA OLIVEIRA DA SILVA 05189768317 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entra em vigor na data de sua publicação.
 

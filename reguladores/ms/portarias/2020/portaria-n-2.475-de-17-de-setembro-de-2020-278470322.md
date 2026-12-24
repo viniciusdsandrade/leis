@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td><td rowspan="1" colspan="1"><p>VALOR DA QUALIFICAÇÃO ANUAL R$</p></td><td rowspan="1" colspan="1"><p>VALOR ANUAL A SER SUSPENSO R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>522020</p></td><td rowspan="1" colspan="1"><p>GO</p></td><td rowspan="1" colspan="1"><p>São Miguel do Araguaia</p></td><td rowspan="1" colspan="1"><p>6506984</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>USB</p></td><td rowspan="1" colspan="1"><p>PORTARIA Nº 3.512/GM/MS, DE 17 DE DEZEMBRO DE 2019</p></td><td rowspan="1" colspan="1"><p>105.528,00</p></td><td rowspan="1" colspan="1"><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA QUALIFICAÇÃO EM CUSTEIO | VALOR DA QUALIFICAÇÃO ANUAL R$ | VALOR ANUAL A SER SUSPENSO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 522020 | GO | São Miguel do Araguaia | 6506984 | MUNICIPAL | USB | PORTARIA Nº 3.512/GM/MS, DE 17 DE DEZEMBRO DE 2019 | 105.528,00 | 105.528,00 |

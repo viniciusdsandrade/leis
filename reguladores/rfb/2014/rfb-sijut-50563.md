@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50563/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50563/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50563"
-sha256_texto: "3534054bfc29c738b172f9fed6cef4ba3ee3af3816c2ad2237dc0cca03130adc"
+sha256_texto: "517d483b8a49c00ef33949bb2ce92148804e64cd9504b31c68679c6aa285cb74"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF09 nº 169, de 10 de março de 2014
@@ -31,7 +31,26 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 9ª REGIÃO FISCAL, no uso das
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Número do PER/DCOMP com    demonstrativo de crédito </p>    </td>    <td>    <p>CNPJ básico do    declarante/sucessor </p>    </td>    <td>    <p>Delegacia destino da    transferência </p>    </td>   </tr>   <tr>    <td>    <p>302522667722031213021451 </p>    </td>    <td rowspan="2">    <p>82.508.433 </p>    </td>    <td rowspan="2">    <p>DRF/Londrina/PR </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>136187595715021213050578 </p>    </td>    <td>    <p>77.858.611 </p>    </td>    <td>    <p>DRF/Foz do Iguaçu/PR </p>    </td>   </tr>   <tr>    <td>    <p>287823187319031217061606 </p>    </td>    <td rowspan="2">    <p>83.878.892 </p>    </td>    <td rowspan="14">    <p>DRF/ Joinville/SC </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>426244890131121215176175 </p>    </td>    <td rowspan="2">    <p>01.838.723 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>335420450931121215173650 </p>    </td>    <td rowspan="2">    <p>20.730.099 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>024562401125031313060364 </p>    </td>    <td rowspan="4">    <p>07.701.000 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>338637354327121313066876 </p>    </td>    <td rowspan="2">    <p>83.863.530 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>367518938403041313062130 </p>    </td>    <td>    <p>07.120.431 </p>    </td>   </tr>   <tr>    <td>    <p>227763482003041313064007 </p>    </td>    <td>    <p>07.069.480 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Número do PER/DCOMP com demonstrativo de crédito</td><td>CNPJ básico do declarante/sucessor</td><td>Delegacia destino da transferência</td></tr>
+<tr><td>302522667722031213021451</td><td rowspan="2">82.508.433</td><td rowspan="2">DRF/Londrina/PR</td></tr>
+<tr><td></td></tr>
+<tr><td>136187595715021213050578</td><td>77.858.611</td><td>DRF/Foz do Iguaçu/PR</td></tr>
+<tr><td>287823187319031217061606</td><td rowspan="2">83.878.892</td><td rowspan="14">DRF/ Joinville/SC</td></tr>
+<tr><td></td></tr>
+<tr><td>426244890131121215176175</td><td rowspan="2">01.838.723</td></tr>
+<tr><td></td></tr>
+<tr><td>335420450931121215173650</td><td rowspan="2">20.730.099</td></tr>
+<tr><td></td></tr>
+<tr><td>024562401125031313060364</td><td rowspan="4">07.701.000</td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>338637354327121313066876</td><td rowspan="2">83.863.530</td></tr>
+<tr><td></td></tr>
+<tr><td>367518938403041313062130</td><td>07.120.431</td></tr>
+<tr><td>227763482003041313064007</td><td>07.069.480</td></tr>
+</table>
 
 LUIZ BERNARDI
 

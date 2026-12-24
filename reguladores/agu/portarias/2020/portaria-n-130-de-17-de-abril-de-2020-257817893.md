@@ -21,11 +21,67 @@ PORTARIA Nº 130, DE 17 DE ABRIL DE 2020
 
 **Art. 1º** Proceder à alocação das Funções Comissionadas do Poder Executivo e dos Cargos de Direção e Assessoramento Superior, integrantes da Estrutura Regimental da Advocacia- Geral da União, da seguinte forma:
 
-<table><tr></tr><tr><td><p>FUNÇÃO</p></td><td><p>DE</p></td><td><p>PARA</p></td></tr><tr><td><p>FCPE 101.3</p><p>(código 2101325)</p></td><td><p>Coordenação-Geral de Recuperação de Ativos do Departamento de Patrimônio Público e Probidade da Procuradoria-Geral da União</p></td><td><p>Gabinete da Procuradoria-Geral da União</p></td></tr><tr><td><p>DAS 101.3</p><p>(código 34003)</p></td><td><p>Gabinete da Procuradoria-Geral da União</p></td><td><p>Coordenação-Geral de Recuperação de Ativos do Departamento de Patrimônio Público e Probidade da Procuradoria-Geral da União</p></td></tr><tr><td><p>FCPE 101.2</p><p>(código 2101205)</p></td><td><p>Coordenação-Geral de Gestão Judicial da Subprocuradoria-Geral da União</p></td><td><p>Departamento de Cálculos e Perícias da Procuradoria-Geral da União</p></td></tr><tr><td><p>DAS 101.2</p><p>(código 301004)</p></td><td><p>Departamento de Cálculos e Perícias da Procuradoria-Geral da União</p></td><td><p>Coordenação-Geral de Gestão Judicial da Subprocuradoria-Geral da União</p></td></tr></table>
+| FUNÇÃO | DE | PARA |
+| --- | --- | --- |
+| FCPE 101.3<br>(código 2101325) | Coordenação-Geral de Recuperação de Ativos do Departamento de Patrimônio Público e Probidade da Procuradoria-Geral da União | Gabinete da Procuradoria-Geral da União |
+| DAS 101.3<br>(código 34003) | Gabinete da Procuradoria-Geral da União | Coordenação-Geral de Recuperação de Ativos do Departamento de Patrimônio Público e Probidade da Procuradoria-Geral da União |
+| FCPE 101.2<br>(código 2101205) | Coordenação-Geral de Gestão Judicial da Subprocuradoria-Geral da União | Departamento de Cálculos e Perícias da Procuradoria-Geral da União |
+| DAS 101.2<br>(código 301004) | Departamento de Cálculos e Perícias da Procuradoria-Geral da União | Coordenação-Geral de Gestão Judicial da Subprocuradoria-Geral da União |
 
 **Art. 2º** A Procuradoria-Geral da União passará a ter a seguinte estrutura:
 
-<table><tr></tr><tr><td><p>PROCURADORIA-GERAL DA UNIÃO</p></td><td><p>1</p></td><td><p>Procurador-Geral da União</p></td><td><p>NE</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Assuntos Administrativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>SUBPROCURADORIA-GERAL DA UNIÃO</p></td><td><p>1</p></td><td><p>Subprocurador-Geral da União</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação-Geral de Gestão Estratégica</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão Judicial</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO ELEITORAL E DE ESTUDOS JURÍDICOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação-Geral Eleitoral e de Estudos Jurídicos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE PATRIMÔNIO PÚBLICO E PROBIDADE</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Patrimônio e Meio Ambiente</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação-Geral de Defesa da Probidade</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação-Geral de Recuperação de Ativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE SERVIÇO PÚBLICO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Direito Econômico, Social e Infraestrutura</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE SERVIDORES CIVIS E DE MILITARES</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação-Geral de Servidores Civis e de Militares</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação-Geral dos Juizados Especiais Federais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE DIREITOS TRABALHISTAS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação-Geral de Demandas Administrativas Trabalhistas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE ASSUNTOS INTERNACIONAIS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE CÁLCULOS E PERÍCIAS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação-Geral de Cálculos e Sistematização Normativa</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação-Geral Gestão, Planejamento e Desenvolvimento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr></table>
+| PROCURADORIA-GERAL DA UNIÃO | 1 | Procurador-Geral da União | NE |
+| --- | --- | --- | --- |
+| Gabinete | 1 | Chefe de Gabinete | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Assuntos Administrativos | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Serviço | 1 | Chefe | FCPE 101.1 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| SUBPROCURADORIA-GERAL DA UNIÃO | 1 | Subprocurador-Geral da União | DAS 101.5 |
+| Coordenação-Geral de Gestão Estratégica | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Gestão Judicial | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| DEPARTAMENTO ELEITORAL E DE ESTUDOS JURÍDICOS | 1 | Diretor | DAS 101.5 |
+| Serviço | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral Eleitoral e de Estudos Jurídicos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE PATRIMÔNIO PÚBLICO E PROBIDADE | 1 | Diretor | DAS 101.5 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Patrimônio e Meio Ambiente | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação-Geral de Defesa da Probidade | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação-Geral de Recuperação de Ativos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| DEPARTAMENTO DE SERVIÇO PÚBLICO | 1 | Diretor | DAS 101.5 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Direito Econômico, Social e Infraestrutura | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| DEPARTAMENTO DE SERVIDORES CIVIS E DE MILITARES | 1 | Diretor | DAS 101.5 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Servidores Civis e de Militares | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação-Geral dos Juizados Especiais Federais | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE DIREITOS TRABALHISTAS | 1 | Diretor | DAS 101.5 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Demandas Administrativas Trabalhistas | 1 | Coordenador-Geral | FCPE 101.4 |
+| DEPARTAMENTO DE ASSUNTOS INTERNACIONAIS | 1 | Diretor | DAS 101.5 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE CÁLCULOS E PERÍCIAS | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Cálculos e Sistematização Normativa | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Coordenação-Geral Gestão, Planejamento e Desenvolvimento | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 3 | Chefe | FCPE 101.2 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

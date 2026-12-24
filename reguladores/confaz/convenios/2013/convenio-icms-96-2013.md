@@ -43,4 +43,8 @@ CONVÊNIO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Transmissores digitais  de televisão  em VHF ou UHF, com potência maior ou igual a 1 KW rms, e intermodulação maior que 36 DB</p> </td> <td> <p>8525.50.29</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Codificadores para sinais de áudio, vídeo de alta definição MPG-2 e/0u MPEG-4 (protocolo H.264) para sistema de transmissão de sinais de televisão digital terrestre</p> </td> <td> <p>8529.90.19</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Equipamentos para múltiplas imagens em um ou mais monitores para sinal de vídeo digital padrão SD (standart definition) e HD (high definition)</p> </td> <td> <p>8543.70.99</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM |
+| --- | --- | --- |
+| 1 | Transmissores digitais de televisão em VHF ou UHF, com potência maior ou igual a 1 KW rms, e intermodulação maior que 36 DB | 8525.50.29 |
+| 2 | Codificadores para sinais de áudio, vídeo de alta definição MPG-2 e/0u MPEG-4 (protocolo H.264) para sistema de transmissão de sinais de televisão digital terrestre | 8529.90.19 |
+| 3 | Equipamentos para múltiplas imagens em um ou mais monitores para sinal de vídeo digital padrão SD (standart definition) e HD (high definition) | 8543.70.99 |

@@ -37,11 +37,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva - UTI Pediátrico Tipo II - COVID-19 do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>Leitos UTI PEDIÁTRICO COVID-19 - CÓD 26.13</p></td><td><p>DUDUÇÃO DO CUSTEIO</p></td></tr><tr><td><p>TO</p></td><td><p>PALMAS</p></td><td><p>HOSPITAL INFANTIL DE PALMAS</p></td><td><p>172100</p></td><td><p>ESTADUAL</p></td><td><p>6469205</p></td><td><p>6</p></td><td><p>864.000,00</p></td></tr><tr><td><p>TOTAL DE LEITOS COVID - 19 E IMPACTO FINANCEIRO</p></td><td><p>6</p></td><td><p>864.000,00</p></td></tr></table>
+| UF | Município | Estabelecimento | IBGE | GESTÃO | CNES | Leitos UTI PEDIÁTRICO COVID-19 - CÓD 26.13 | DUDUÇÃO DO CUSTEIO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | PALMAS | HOSPITAL INFANTIL DE PALMAS | 172100 | ESTADUAL | 6469205 | 6 | 864.000,00 |
+| TOTAL DE LEITOS COVID - 19 E IMPACTO FINANCEIRO | 6 | 864.000,00 |  |  |  |  |  |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva - UTI Pediátrico Tipo II - COVID-19 do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>Leitos UTI PEDIÁTRICO COVID-19 - CÓD 26.13</p></td><td><p>VALOR PARCELA ÚNICA</p></td></tr><tr><td><p>TO</p></td><td><p>ARAGUAINA</p></td><td><p>HOSPITAL MUNICIPAL DE ARAGUAÍNA</p></td><td><p>170210</p></td><td><p>MUNICIPAL</p></td><td><p>3663051</p></td><td><p>6</p></td><td><p>864.000,00</p></td></tr><tr><td><p>TOTAL DE LEITOS COVID - 19 E IMPACTO FINANCEIRO</p></td><td><p>6</p></td><td><p>864.000,00</p></td></tr></table>
+| UF | Município | Estabelecimento | IBGE | GESTÃO | CNES | Leitos UTI PEDIÁTRICO COVID-19 - CÓD 26.13 | VALOR PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | ARAGUAINA | HOSPITAL MUNICIPAL DE ARAGUAÍNA | 170210 | MUNICIPAL | 3663051 | 6 | 864.000,00 |
+| TOTAL DE LEITOS COVID - 19 E IMPACTO FINANCEIRO | 6 | 864.000,00 |  |  |  |  |  |
 
 **Parágrafo único.** O recurso será remanejado do Estado do Tocantins para o Município de Araguaína (TO).
 

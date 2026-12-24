@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67890/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67890/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67890"
-sha256_texto: "b3654458e6dab89a36358059ede96ac5355e18f41fc6ef9900d0b6957fd8ea92"
+sha256_texto: "3da1287a025107f40bd229dbcbfa5c082e0a82a269345a1b9f1b748199e70b86"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 18, de 17 de setembro de 2015
@@ -25,7 +25,15 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no uso das atri
 
 **Art. 1º** - Autorizados os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação de Motociclismo de Mato Grosso do Sul, CNPJ 15.529.050/0001-38 , ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tbody>  			<tr>  				<td>  					<p>Piloto</p>  				</td>  				<td>  					<p>Dados  					do Veículo</p>  				</td>  				<td>  					<p>Data  					do Evento</p>  				</td>  				<td>  					<p>Local  					do Evento</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td rowspan="2">  					<p>Agenor  					Blans Rodrigues</p>  				</td>  				<td>  					<p>Moto:  					KX 250F</p>  				</td>  				<td rowspan="2">  					<p>19/09/2015  					e 20/09/2015</p>  				</td>  				<td rowspan="2">  					<p>Amambai/MS</p>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Chassi:  					JKAKXMZC2FA025424</p>  				</td>  			</tr>  			<tr>  				<td rowspan="2">  					<p><br>  					</p>  				</td>  				<td>  					<p>Moto:  					KX 250F</p>  				</td>  				<td rowspan="2">  					<p><br>  					</p>  				</td>  				<td rowspan="2">  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Chassi:  					JKAKXMZC3FA026100</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Moto:  					KX 450F</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Chassi:  					JKAKXMZC3FA026100</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  		</tbody>  	</table>
+<table>
+<tr><td>Piloto</td><td>Dados do Veículo</td><td>Data do Evento</td><td>Local do Evento</td></tr>
+<tr><td rowspan="2">Agenor Blans Rodrigues</td><td>Moto: KX 250F</td><td rowspan="2">19/09/2015 e 20/09/2015</td><td rowspan="2">Amambai/MS</td></tr>
+<tr><td>Chassi: JKAKXMZC2FA025424</td></tr>
+<tr><td rowspan="2"></td><td>Moto: KX 250F</td><td rowspan="2"></td><td rowspan="2"></td></tr>
+<tr><td>Chassi: JKAKXMZC3FA026100</td></tr>
+<tr><td></td><td>Moto: KX 450F</td><td></td><td></td></tr>
+<tr><td></td><td>Chassi: JKAKXMZC3FA026100</td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

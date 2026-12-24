@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** - Tornar pública a renovação de 01 (uma) bolsa concedida na modalidade Encomenda, listada no quadro abaixo, em consonância com os critérios descritos na Portaria Inmetro nº 244, de 1º de junho de 2021, publicada no DOU de 14/06/2021, seção nº 01, página nº 17, por um período de 12 (doze) meses, a contar de Fevereiro/2023, conforme disponibilidade orçamentária e financeira.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível de Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Afonso Alberto da Silva Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>    </tbody>   </table>
+| Bolsista | Nível de Bolsa |
+| --- | --- |
+| Afonso Alberto da Silva Ribeiro | DCT-3B 100% |
 
 **Art. 2º** - Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 01 de fevereiro de 2023.
 

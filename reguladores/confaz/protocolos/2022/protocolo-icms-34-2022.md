@@ -29,7 +29,12 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td colspan="4"> <p>I - CHOCOLATES</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>MVA Original %</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate.</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>38,89</p> </td> </tr><tr><td> <p>1.4</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os achocolatados em pó e ovos de páscoa de chocolate.</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>42,65</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">I - CHOCOLATES</td></tr>
+<tr><td>ITEM</td><td>DESCRIÇÃO</td><td>NCM/SH</td><td>MVA Original %</td></tr>
+<tr><td>1.1</td><td>Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate.</td><td>1704.90.10</td><td>38,89</td></tr>
+<tr><td>1.4</td><td>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os achocolatados em pó e ovos de páscoa de chocolate.</td><td>1806.90.00</td><td>42,65</td></tr>
+</table>
 
 ”.
 
@@ -43,7 +48,9 @@ II - os itens 1.11 e 1.12 ao item I – Chocolates do Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p>1.11</p> </td> <td> <p>Ovos de páscoa de chocolate branco</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>38,89%</p> </td> </tr><tr><td> <p>1.12</p> </td> <td> <p>Ovos de páscoa de chocolate</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>42,65%</p> </td> </tr></tbody></table>
+| 1.11 | Ovos de páscoa de chocolate branco | 1704.90.10 | 38,89% |
+| --- | --- | --- | --- |
+| 1.12 | Ovos de páscoa de chocolate | 1806.90.00 | 42,65% |
 
 ”.
 

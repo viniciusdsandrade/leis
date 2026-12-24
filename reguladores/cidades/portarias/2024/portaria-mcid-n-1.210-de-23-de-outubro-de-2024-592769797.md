@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO NOVO PAC - MOBILIDADE URBANA EIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salvador</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ótima Transportes de Salvador SPE S/A</p></td>      <td rowspan="1" colspan="1"><p>21.188.004/0001-15</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Mercedes Benz do Brasil S/A</p></td>      <td rowspan="1" colspan="1"><p>R$ 85.303.065,00</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Salvador | BA | Ótima Transportes de Salvador SPE S/A | 21.188.004/0001-15 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Mercedes Benz do Brasil S/A | R$ 85.303.065,00 |

@@ -37,11 +37,15 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>LITU Laboratório de Imunologia e Transplante de Uberlândia</p></td><td><p>CNPJ: 03.922.013/0001-06</p><p>CNES: 2152975</p><p></p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| LITU Laboratório de Imunologia e Transplante de Uberlândia | CNPJ: 03.922.013/0001-06<br>CNES: 2152975 |
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>HEMOVIDA Serviços de Hemoterapia Ltda</p></td><td><p>CNPJ: 40.997.322/0001-71</p><p>CNES: 2766639</p><p></p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| HEMOVIDA Serviços de Hemoterapia Ltda | CNPJ: 40.997.322/0001-71<br>CNES: 2766639 |
 
 **Art. 2º** Fica recadastrado os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -49,11 +53,15 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>LITU Laboratório de Imunologia e Transplante de Uberlândia</p></td><td><p>CNPJ: 03.922.013/0001-06</p><p>CNES: 2152975</p><p></p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| LITU Laboratório de Imunologia e Transplante de Uberlândia | CNPJ: 03.922.013/0001-06<br>CNES: 2152975 |
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>HEMOVIDA Serviços de Hemoterapia Ltda</p></td><td><p>CNPJ: 40.997.322/0001-71</p><p>CNES: 2766639</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| HEMOVIDA Serviços de Hemoterapia Ltda | CNPJ: 40.997.322/0001-71<br>CNES: 2766639 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

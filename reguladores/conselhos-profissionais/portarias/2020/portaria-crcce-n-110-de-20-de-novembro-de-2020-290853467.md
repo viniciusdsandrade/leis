@@ -21,11 +21,38 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 100.800,00 (cem mil e oitocentos reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>GRATIF. POR EXERCÍCIO DE CARGOS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>GRATIF. DE NATAL-13º SALÁRIO</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>FÉRIAS</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.006</p></td>      <td rowspan="1" colspan="1"><p>ABONO PECUNIÁRIO DE FÉRIAS</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.014</p></td>      <td rowspan="1" colspan="1"><p>JOVENS APRENDIZES</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.023</p></td>      <td rowspan="1" colspan="1"><p>SEGUROS DE BENS MÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.044</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSOS GRÁFICOS</p></td>      <td rowspan="1" colspan="1"><p>300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>TAXA SOBRE SERVIÇOS BANCÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS PROCES. DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARE</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>100.800,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.1.01.01.001 | SALÁRIOS | 25.000,00 |
+| --- | --- | --- |
+| 6.3.1.1.01.01.003 | GRATIF. POR EXERCÍCIO DE CARGOS | 5.000,00 |
+| 6.3.1.1.01.01.004 | GRATIF. DE NATAL-13º SALÁRIO | 2.000,00 |
+| 6.3.1.3.02.01.005 | FÉRIAS | 9.000,00 |
+| 6.3.1.3.02.01.006 | ABONO PECUNIÁRIO DE FÉRIAS | 3.500,00 |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE | 8.000,00 |
+| 6.3.1.1.01.02.002 | FGTS | 3.000,00 |
+| 6.3.1.3.02.01.014 | JOVENS APRENDIZES | 3.000,00 |
+| 6.3.1.3.02.01.023 | SEGUROS DE BENS MÓVEIS | 400,00 |
+| 6.3.1.3.02.01.044 | IMPRESSOS GRÁFICOS | 300,00 |
+| 6.3.1.4.01.02.001 | TAXA SOBRE SERVIÇOS BANCÁRIOS | 600,00 |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS PROCES. DE DADOS | 35.000,00 |
+| 6.3.2.1.05.01.002 | SOFTWARE | 6.000,00 |
+| 6.3.1.3.02.01.001 | TOTAL SUPLEMENTAÇÃO | 100.800,00 |
 
 **Art. 2º** - Os recursos para cobertura deste Crédito Suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.007</p></td>      <td rowspan="1" colspan="1"><p>HORAS EXTRAS</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.001</p></td>      <td rowspan="1" colspan="1"><p>VALE TRANSPORTE</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ALIM DO TRABALHADOR</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>PLANO DE SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>26.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.016</p></td>      <td rowspan="1" colspan="1"><p>MAT. HIGIENE, LIMP. E CONSERVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>7.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COMBUSTIVEIS E LUBRIFICANTES</p></td>      <td rowspan="1" colspan="1"><p>5.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.011</p></td>      <td rowspan="1" colspan="1"><p>SELEÇÃO, TREIN. ORG/APLIC. EXAMES</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.013</p></td>      <td rowspan="1" colspan="1"><p>ESTAGIOS</p></td>      <td rowspan="1" colspan="1"><p>19.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.027</p></td>      <td rowspan="1" colspan="1"><p>LOCAÇÃO DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.031</p></td>      <td rowspan="1" colspan="1"><p>MANUT. E CONSERV. DE VEÍCULOS</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>100.800,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.1.01.01.007 | HORAS EXTRAS | 1.000,00 |
+| --- | --- | --- |
+| 6.3.1.1.01.03.001 | VALE TRANSPORTE | 6.000,00 |
+| 6.3.1.1.01.03.002 | PROGRAMA ALIM DO TRABALHADOR | 5.000,00 |
+| 6.3.1.1.01.03.003 | PLANO DE SAÚDE | 26.000,00 |
+| 6.3.1.3.01.01.016 | MAT. HIGIENE, LIMP. E CONSERVAÇÃO | 7.300,00 |
+| 6.3.1.3.01.02.001 | COMBUSTIVEIS E LUBRIFICANTES | 5.500,00 |
+| 6.3.1.3.02.01.011 | SELEÇÃO, TREIN. ORG/APLIC. EXAMES | 10.000,00 |
+| 6.3.1.3.02.01.013 | ESTAGIOS | 19.000,00 |
+| 6.3.1.3.02.01.027 | LOCAÇÃO DE BENS IMÓVEIS | 6.000,00 |
+| 6.3.1.3.02.01.031 | MANUT. E CONSERV. DE VEÍCULOS | 2.500,00 |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 9.000,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 3.500,00 |
+| 6.3.1.3.02.01.001 | TOTAL ANULAÇÃO | 100.800,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

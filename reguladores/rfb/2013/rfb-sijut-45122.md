@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45122/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45122/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45122"
-sha256_texto: "79fab72a46b2a9cb702f6cef9cecc7f1a3503eec9056b3b59bd61e1bba1a27e8"
+sha256_texto: "7a0474bca7e35b493e68ebf4e23825a29326847d3570f0a0a813b92490a13653"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 11, de 19 de agosto de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Incluir no Regime de Ajudantes de Despachante Aduaneiro, a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>007.769.839-89</p>    </td>    <td>    <p>ROMULO DIAS CORRÊA DA SILVEIRA</p>    </td>    <td>    <p>12719.720614/2013-27</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 007.769.839-89 | ROMULO DIAS CORRÊA DA SILVEIRA | 12719.720614/2013-27 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

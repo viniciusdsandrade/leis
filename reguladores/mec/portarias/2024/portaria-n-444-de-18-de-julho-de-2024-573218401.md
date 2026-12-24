@@ -21,6 +21,17 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Letras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica de Ensino de Letras</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Língua Portuguesa com ênfase em Dialetologia e Sociolinguística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.035784/2024-11</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Chofard</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Josilene de Jesus Mendonça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Anderson Lucas da Silva Macedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Claudia Bergamini</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Paloma Moore Neves</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Letras |
+| --- | --- |
+| Departamento: Coordenação Acadêmica de Ensino de Letras | Área de Conhecimento: Língua Portuguesa com ênfase em Dialetologia e Sociolinguística |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.035784/2024-11 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Amanda Chofard |
+| 2º | Josilene de Jesus Mendonça |
+| 3º | Anderson Lucas da Silva Macedo |
+| 4º | Claudia Bergamini |
+| 5º | Paloma Moore Neves |
 
 Jeilson Barreto Andrade

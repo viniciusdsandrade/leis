@@ -237,6 +237,89 @@ MARCO ANTONIO TOCCOLINI
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p>ANEXO I</p><p>PLANO DE AÇÃO</p></td></tr><tr><td><p>Unidade:</p></td><td><p>Período:</p></td></tr><tr><td><p>Eixo de Atuação:</p></td><td><p>Subeixo:</p></td></tr><tr><td><p>Estratégia:</p></td></tr><tr><td><p>RESULTADOS ESPERADOS</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Denominação</p></td><td><p>Quantidade</p></td><td><p>Unidade de Medida</p></td><td><p>Responsável</p></td><td><p>Prioritário</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>( ) sim ( ) não</p></td></tr><tr><td><p>INDICADORES</p></td></tr><tr><td><p>Nome</p></td><td><p>Referência</p></td><td><p>Programado</p></td><td><p>Fonte</p></td></tr><tr><td><p>ANEXO II</p><p>RELATÓRIO DE ACOMPANHAMENTO DO PLANO DE AÇÃO</p></td></tr><tr><td><p>Unidade:</p></td><td><p>Período:</p></td></tr><tr><td><p>Eixo de Atuação:</p></td><td><p>Subeixo:</p></td></tr><tr><td><p>Estratégia:</p></td></tr><tr><td><p>RESULTADOS ESPERADOS</p></td></tr><tr><td><p>Denominação</p></td><td><p>Prioritário</p></td><td><p>Programado</p></td><td><p>Executado</p></td><td><p>%</p></td><td><p>Situação Atual</p></td><td><p>Farol</p></td></tr><tr><td></td><td><p>( ) sim</p><p>( ) não</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>INDICADORES</p></td></tr><tr><td><p>Nome</p></td><td><p>Referência</p><p>(ano)</p></td><td><p>Mês 1</p></td><td><p>Mês 2</p></td><td><p>Mês 3</p></td><td><p>Mês 4</p></td><td><p>Mês 5</p></td><td><p>Mês 6</p></td><td><p>Mês 7</p></td><td><p>Mês 8</p></td><td><p>Mês 9</p></td><td><p>Mês 10</p></td><td><p>Mês 11</p></td><td><p>Mês 12</p></td><td><p>Comentários</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>PONTOS CRÍTICOS</p></td></tr><tr><td><p>Identificação das Dificuldades</p></td></tr><tr><td><p>Sequencial / Descrição</p></td><td><p>Período</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Ações Preventivas / Ajustes / Solicitações</p></td></tr><tr><td><p>Sequencial / Descrição</p></td><td><p>Prazo</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ANEXO III</p><p>RELATÓRIO DE MONITORAMENTO DO PLANO DE AÇÃO</p></td></tr><tr><td><p>Nome / Unidade Responsável:</p></td></tr><tr><td><p>Nome / Unidade Monitorada:</p></td><td><p>Período:</p></td></tr><tr><td><p>Eixo de Atuação:</p></td><td><p>Subeixo:</p></td></tr><tr><td><p>Estratégia:</p></td></tr><tr><td><p>RESULTADOS ESPERADOS</p></td></tr><tr><td><p>Descrição do Resultado</p></td><td><p>Prioritário</p></td><td><p>Programado (ano)</p></td><td><p>Executado</p><p>1º</p><p>Quadrimestre</p></td><td><p>%</p></td><td><p>Executado</p><p>2º</p><p>Quadrimestre</p></td><td><p>%</p></td><td><p>Executado</p><p>3º</p><p>Quadrimestre</p></td><td><p>%</p></td><td><p>Farol</p></td></tr><tr><td></td><td><p>( ) sim</p><p>( ) não</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>( ) sim</p><p>( ) não</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>( ) sim</p><p>( ) não</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>INDICADORES</p></td></tr><tr><td><p>Nome</p></td><td><p>Referência</p></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>Observações</p></td><td><p>Fonte</p></td></tr><tr><td></td><td></td><td><p>Quadrimestre</p></td><td><p>Quadrimestre</p></td><td><p>Quadrimestre</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>OCORRÊNCIAS</p></td></tr><tr><td><p>Sequencial / Descrição</p></td><td><p>Período</p></td></tr><tr><td></td><td></td></tr><tr><td><p>RECOMENDAÇÕES E PROVIDÊNCIAS</p></td></tr><tr><td><p>Sequencial / Descrição das Recomendações</p></td><td><p>Prazo</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Sequencial / Descrição das Providências Adotadas</p></td><td><p>Prazo</p></td></tr></table>
+| ANEXO I<br>PLANO DE AÇÃO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Unidade: | Período: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Eixo de Atuação: | Subeixo: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Estratégia: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| RESULTADOS ESPERADOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Denominação | Quantidade | Unidade de Medida | Responsável | Prioritário |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ( ) sim ( ) não |  |  |  |  |  |  |  |  |  |  |
+| INDICADORES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Nome | Referência | Programado | Fonte |  |  |  |  |  |  |  |  |  |  |  |
+| ANEXO II<br>RELATÓRIO DE ACOMPANHAMENTO DO PLANO DE AÇÃO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Unidade: | Período: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Eixo de Atuação: | Subeixo: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Estratégia: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| RESULTADOS ESPERADOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Denominação | Prioritário | Programado | Executado | % | Situação Atual | Farol |  |  |  |  |  |  |  |  |
+|  | ( ) sim<br>( ) não |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| INDICADORES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Nome | Referência<br>(ano) | Mês 1 | Mês 2 | Mês 3 | Mês 4 | Mês 5 | Mês 6 | Mês 7 | Mês 8 | Mês 9 | Mês 10 | Mês 11 | Mês 12 | Comentários |
+| PONTOS CRÍTICOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Identificação das Dificuldades |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sequencial / Descrição | Período |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ações Preventivas / Ajustes / Solicitações |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sequencial / Descrição | Prazo |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ANEXO III<br>RELATÓRIO DE MONITORAMENTO DO PLANO DE AÇÃO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Nome / Unidade Responsável: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Nome / Unidade Monitorada: | Período: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Eixo de Atuação: | Subeixo: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Estratégia: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| RESULTADOS ESPERADOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Descrição do Resultado | Prioritário | Programado (ano) | Executado<br>1º<br>Quadrimestre | % | Executado<br>2º<br>Quadrimestre | % | Executado<br>3º<br>Quadrimestre | % | Farol |  |  |  |  |  |
+|  | ( ) sim<br>( ) não |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | ( ) sim<br>( ) não |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | ( ) sim<br>( ) não |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| INDICADORES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Nome | Referência | 1º | 2º | 3º | Observações | Fonte |  |  |  |  |  |  |  |  |
+|  |  | Quadrimestre | Quadrimestre | Quadrimestre |  |  |  |  |  |  |  |  |  |  |
+| OCORRÊNCIAS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sequencial / Descrição | Período |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| RECOMENDAÇÕES E PROVIDÊNCIAS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sequencial / Descrição das Recomendações | Prazo |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sequencial / Descrição das Providências Adotadas | Prazo |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td></td><td></td></tr><tr><td><p>Sequencial / Descrição das Providências Pendentes</p></td><td><p>Prazo</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Justificativas:</p></td><td></td></tr><tr><td><p>ANEXO IV</p><p>AVALIAÇÃO DE DESEMPENHO</p><p>IDENTIFICAÇÃO DA UNIDADE</p></td></tr><tr><td><p>Conveniada:</p></td><td></td><td><p>DSEI:</p></td></tr><tr><td><p>Coordenador:</p></td><td></td><td><p>Data de preenchimento:</p></td></tr><tr><td><p>Período: ( ) 1º período ( ) 2º período</p></td><td></td><td><p>Ano de referência:</p></td></tr><tr><td><p>PARTE I - AVALIAÇÃO DA CONVENIADA</p></td></tr><tr><td><p>De acordo com a questão marque segundo sua avaliação com X</p></td></tr><tr><td><p>Item</p></td><td><p>Questão a ser avaliada</p></td><td><p>Atendido plenamente</p></td><td><p>Atendido</p><p>satisfatoriamente</p></td><td><p>Atendido</p><p>insatisfatoriamente</p></td><td><p>Não</p><p>atendido</p></td></tr><tr><td><p>01</p></td><td><p>Fornecimento de informações diversas em tempo hábil quando solicitado pelo DSEI</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02</p></td><td><p>Contratação/Reposição de profissional</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03</p></td><td><p>Repasse de notificações diversas aos funcionários</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04</p></td><td><p>Pontualidade no pagamento de salários</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05</p></td><td><p>Apoio às ações de Educação Permanente e Educação em Saúde</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06</p></td><td><p>Apoio às ações do Controle Social</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Parâmetros</p></td></tr><tr><td><p>Item</p></td><td><p>Questão a ser avaliada</p></td><td><p>Atendido plenamente</p></td><td><p>Atendido</p><p>satisfatoriamente</p></td><td><p>Atendido</p><p>insatisfatoriamente</p></td><td><p>Não</p><p>atendido</p></td></tr><tr><td><p>01</p></td><td><p>Fornecimento de informações diversas em tempo hábil quando solicitado pelo DSEI</p></td><td><p>Até 2 dias</p></td><td><p>3 a 5 dias</p></td><td><p>6 a 10 dias</p></td><td><p>Acima de 10</p><p>dias</p></td></tr><tr><td><p>02</p></td><td><p>Contratação/Reposição de profissional</p></td><td><p>Imediata</p></td><td><p>7 dias</p></td><td><p>14 dias</p></td><td><p>Acima de 14</p><p>dias</p></td></tr><tr><td><p>03</p></td><td><p>Repasse de notificações diversas aos funcionários</p></td><td><p>Imediata</p></td><td><p>Ate 2 dias</p></td><td><p>3 a 5 dias</p></td><td><p>Acima de 5</p><p>dias</p></td></tr><tr><td><p>04</p></td><td><p>Pontualidade no pagamento de salários</p></td><td><p>Imediata</p></td><td><p>Ate 2 dias</p></td><td><p>3 a 5 dias</p></td><td><p>Acima de 5</p><p>dias</p></td></tr><tr><td><p>05</p></td><td><p>Apoio às ações de Educação Permanente e Educação em Saúde</p></td><td><p>Até 10 dias a partir da ciência do pedido</p></td><td><p>Até 15 dias</p></td><td><p>Acima de 15 dias</p></td><td><p>Acima de 20</p><p>dias</p></td></tr><tr><td><p>06</p></td><td><p>Apoio às ações do Controle Social</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>PARTE II - AVALIAÇÃO DA EXECUÇÃO</p></td></tr><tr><td><p>Eixo de Atuação:</p></td><td><p>Subeixo:</p></td></tr><tr><td><p>Estratégia:</p></td></tr><tr><td><p>Ações Programadas</p></td></tr><tr><td><p>Descrição do Resultado</p></td><td><p>Prioritário</p></td><td><p>Programado (ano)</p></td><td><p>Executado</p><p>1º</p><p>Semestre</p></td><td><p>%</p></td><td><p>Executado</p><p>2º</p><p>Semestre</p></td><td><p>%</p></td></tr><tr><td></td><td><p>( ) sim ( ) não</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Indicadores</p></td></tr><tr><td><p>Nome</p></td><td><p>Referência</p></td><td><p>1º Semestre</p></td><td><p>2º Semestre</p></td><td><p>Observações</p></td><td><p>Fonte</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>De acordo com a questão marque segundo sua avaliação com X</p></td></tr><tr><td><p>Item</p></td><td><p>Questão a ser avaliada</p></td><td><p>Atendido</p><p>plenamente</p></td><td><p>Atendido</p><p>satisfatoriamente</p></td><td><p>Atendido</p><p>insatisfatoriamente</p></td><td><p>Não</p><p>atendido</p></td></tr><tr><td><p>01</p></td><td><p>As recomendações da área técnica da SESAI Central foram atendidas em tempo hábil pelo DSEI.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02</p></td><td><p>As justificativas para as providências pendentes de implementação foram devidamente registradas pelo DSEI.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03</p></td><td><p>A execução das metas se baseou na programação realizada no Plano de Ação.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04</p></td><td><p>O monitoramento foi realizado em tempo hábil pela unidade da SESAI Central.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05</p></td><td><p>Os prazos estabelecidos na Portaria foram observados pelos DSEI.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06</p></td><td><p>Os prazos estabelecidos na Portaria foram observados pelas unidades da SESAI Central.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>07</p></td><td><p>As visitas de supervisão foram devidamente realizadas pelas unidades da SESAI Central.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Principais pontos críticos da Execução</p></td></tr><tr><td></td></tr><tr><td><p>Recomendações</p></td></tr><tr><td></td></tr></table>
+| Sequencial / Descrição das Providências Pendentes | Prazo |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Justificativas: |  |  |  |  |  |  |
+| ANEXO IV<br>AVALIAÇÃO DE DESEMPENHO<br>IDENTIFICAÇÃO DA UNIDADE |  |  |  |  |  |  |
+| Conveniada: |  | DSEI: |  |  |  |  |
+| Coordenador: |  | Data de preenchimento: |  |  |  |  |
+| Período: ( ) 1º período ( ) 2º período |  | Ano de referência: |  |  |  |  |
+| PARTE I - AVALIAÇÃO DA CONVENIADA |  |  |  |  |  |  |
+| De acordo com a questão marque segundo sua avaliação com X |  |  |  |  |  |  |
+| Item | Questão a ser avaliada | Atendido plenamente | Atendido<br>satisfatoriamente | Atendido<br>insatisfatoriamente | Não<br>atendido |  |
+| 01 | Fornecimento de informações diversas em tempo hábil quando solicitado pelo DSEI |  |  |  |  |  |
+| 02 | Contratação/Reposição de profissional |  |  |  |  |  |
+| 03 | Repasse de notificações diversas aos funcionários |  |  |  |  |  |
+| 04 | Pontualidade no pagamento de salários |  |  |  |  |  |
+| 05 | Apoio às ações de Educação Permanente e Educação em Saúde |  |  |  |  |  |
+| 06 | Apoio às ações do Controle Social |  |  |  |  |  |
+| Parâmetros |  |  |  |  |  |  |
+| Item | Questão a ser avaliada | Atendido plenamente | Atendido<br>satisfatoriamente | Atendido<br>insatisfatoriamente | Não<br>atendido |  |
+| 01 | Fornecimento de informações diversas em tempo hábil quando solicitado pelo DSEI | Até 2 dias | 3 a 5 dias | 6 a 10 dias | Acima de 10<br>dias |  |
+| 02 | Contratação/Reposição de profissional | Imediata | 7 dias | 14 dias | Acima de 14<br>dias |  |
+| 03 | Repasse de notificações diversas aos funcionários | Imediata | Ate 2 dias | 3 a 5 dias | Acima de 5<br>dias |  |
+| 04 | Pontualidade no pagamento de salários | Imediata | Ate 2 dias | 3 a 5 dias | Acima de 5<br>dias |  |
+| 05 | Apoio às ações de Educação Permanente e Educação em Saúde | Até 10 dias a partir da ciência do pedido | Até 15 dias | Acima de 15 dias | Acima de 20<br>dias |  |
+| 06 | Apoio às ações do Controle Social |  |  |  |  |  |
+| PARTE II - AVALIAÇÃO DA EXECUÇÃO |  |  |  |  |  |  |
+| Eixo de Atuação: | Subeixo: |  |  |  |  |  |
+| Estratégia: |  |  |  |  |  |  |
+| Ações Programadas |  |  |  |  |  |  |
+| Descrição do Resultado | Prioritário | Programado (ano) | Executado<br>1º<br>Semestre | % | Executado<br>2º<br>Semestre | % |
+|  | ( ) sim ( ) não |  |  |  |  |  |
+| Indicadores |  |  |  |  |  |  |
+| Nome | Referência | 1º Semestre | 2º Semestre | Observações | Fonte |  |
+| De acordo com a questão marque segundo sua avaliação com X |  |  |  |  |  |  |
+| Item | Questão a ser avaliada | Atendido<br>plenamente | Atendido<br>satisfatoriamente | Atendido<br>insatisfatoriamente | Não<br>atendido |  |
+| 01 | As recomendações da área técnica da SESAI Central foram atendidas em tempo hábil pelo DSEI. |  |  |  |  |  |
+| 02 | As justificativas para as providências pendentes de implementação foram devidamente registradas pelo DSEI. |  |  |  |  |  |
+| 03 | A execução das metas se baseou na programação realizada no Plano de Ação. |  |  |  |  |  |
+| 04 | O monitoramento foi realizado em tempo hábil pela unidade da SESAI Central. |  |  |  |  |  |
+| 05 | Os prazos estabelecidos na Portaria foram observados pelos DSEI. |  |  |  |  |  |
+| 06 | Os prazos estabelecidos na Portaria foram observados pelas unidades da SESAI Central. |  |  |  |  |  |
+| 07 | As visitas de supervisão foram devidamente realizadas pelas unidades da SESAI Central. |  |  |  |  |  |
+| Principais pontos críticos da Execução |  |  |  |  |  |  |
+| Recomendações |  |  |  |  |  |  |

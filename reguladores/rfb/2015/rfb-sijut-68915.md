@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68915/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68915/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68915"
-sha256_texto: "4b8205a1e32357caec9111a3d9f1d919673a636066f616f2ce4bd36b89a59d01"
+sha256_texto: "eff436bd572d61552b5b5cfa92d17e9dab7d0c5162db84886a7e23db9b54aab9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 10, de 28 de outubro de 2015
@@ -45,10 +45,11 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>01.334.217/0001-09</p>  		</td>  		<td>  			<p>01.575.727/0001-60</p>  		</td>  		<td>  			<p>01.670.399/0001-80</p>  		</td>  	</tr>  </table>
+| 01.334.217/0001-09 | 01.575.727/0001-60 | 01.670.399/0001-80 |
+| --- | --- | --- |
 
 Relação dos CPF das pessoas jurídicas excluídas
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>005.640.954-00</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  	</table>
+005.640.954-00

@@ -27,7 +27,10 @@ O CONSELHO REGIONAL DOS TÉCNICOS INDUSTRIAIS DO ESTADO DA BAHIA, criado pela Le
 
 **Art. 1º.** É assegurado aos dirigentes, conselheiros regionais efetivos e suplentes, colaboradores e demais convidados do CRT-BA, quando em viagem nacional, a percepção de diária nos valores abaixo demonstrados, a título de indenização de despesas com hospedagem, alimentação e deslocamentos urbanos por ocasião do afastamento da cidade de origem.
 
-<table><tr></tr><tr><td><p>ITENS</p></td><td><p>DIÁRIA NACIONAL</p></td><td><p>VALOR</p></td></tr><tr><td><p>01</p></td><td><p>Para Diretores Executivos e Conselheiros Regionais efetivos e suplentes</p></td><td><p>R$ 660,00</p></td></tr><tr><td><p>02</p></td><td><p>Para empregados, assessores e demais convidados</p></td><td><p>R$ 660,00</p></td></tr></table>
+| ITENS | DIÁRIA NACIONAL | VALOR |
+| --- | --- | --- |
+| 01 | Para Diretores Executivos e Conselheiros Regionais efetivos e suplentes | R$ 660,00 |
+| 02 | Para empregados, assessores e demais convidados | R$ 660,00 |
 
 **§1º.** Para fins do disposto no caput deste artigo, considerar-se-á cidade de origem o local de sede da entidade, salvo quando tratar-se de Conselheiro, em que poderá ser considerado o local de residência do beneficiário.
 
@@ -41,7 +44,10 @@ b)no dia de retorno a sede.
 
 **Art. 2º.** É assegurado aos dirigentes, conselheiros regionais efetivos e suplentes, colaboradores e demais convidados do CRT-BA, quando em viagem internacional, a percepção de diária nos valores abaixo demonstrados, a título de indenização de despesas com pernoite, locomoção e alimentação.
 
-<table><tr></tr><tr><td><p>ITENS</p></td><td><p>DESTINOS</p></td><td><p>VALOR</p></td></tr><tr><td><p>01</p></td><td><p>África, Ásia, Europa, Oceania e Oriente Médio</p></td><td><p>Euro 500,00</p></td></tr><tr><td><p>02</p></td><td><p>Demais destinos</p></td><td><p>US$ 500,00</p></td></tr></table>
+| ITENS | DESTINOS | VALOR |
+| --- | --- | --- |
+| 01 | África, Ásia, Europa, Oceania e Oriente Médio | Euro 500,00 |
+| 02 | Demais destinos | US$ 500,00 |
 
 **§1º.** As diárias internacionais serão pagas em moeda corrente do país, conforme cotação do dia do pagamento.
 

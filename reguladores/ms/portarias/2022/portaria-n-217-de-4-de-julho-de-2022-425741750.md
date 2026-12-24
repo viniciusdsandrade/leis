@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 22 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Núcleo de Referência em Serv de Oftalmologia do Ceará LTDA - Núcleo de Oftalmologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 11.158.345/0001-94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6664563</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Santos Dumont, nº 5.753, 15 andar, Torre 1, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-047.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 22 CE 01
+
+I - denominação: Núcleo de Referência em Serv de Oftalmologia do Ceará LTDA - Núcleo de Oftalmologia
+
+II - CNPJ: 11.158.345/0001-94
+
+III - CNES: 6664563
+
+IV - endereço: Avenida Santos Dumont, nº 5.753, 15 andar, Torre 1, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-047.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -49,11 +57,19 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Pedro Veras Franco, oftalmologista, CRM 14705 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernanda Machado Bezerra, oftalmologista, CRM 13346 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Lucas Grassi de Sá, oftalmologista, CRM 16099 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 CE 01
+
+I - responsável técnico: Pedro Veras Franco, oftalmologista, CRM 14705 - CE;
+
+II - membro: Fernanda Machado Bezerra, oftalmologista, CRM 13346 - CE;
+
+III - membro: Lucas Grassi de Sá, oftalmologista, CRM 16099 - CE.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rubens Belfort Mattos Junior, oftalmologista, CRM 15818 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SP 17
+
+I - responsável técnico: Rubens Belfort Mattos Junior, oftalmologista, CRM 15818 - SP.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria, para equipes especializadas e estabelecimento de saúde, terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

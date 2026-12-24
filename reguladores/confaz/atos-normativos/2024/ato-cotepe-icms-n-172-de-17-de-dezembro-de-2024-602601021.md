@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>733.</p></td>      <td rowspan="1" colspan="1"><p>UPSTAR AVIATION S/A</p><p>CNPJ: 26.269.450/0001-78</p><p>IE: 123.897.202.112</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>733.</td><td>UPSTAR AVIATION S/A<br>CNPJ: 26.269.450/0001-78<br>IE: 123.897.202.112</td></tr>
+</table>
 
 ".
 

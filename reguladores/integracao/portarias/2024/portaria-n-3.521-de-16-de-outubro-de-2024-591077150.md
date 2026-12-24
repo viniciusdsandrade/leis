@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manacapuru</p></td>      <td rowspan="1" colspan="1"><p>Subsidências e colapsos - 1.1.3.4.0</p></td>      <td rowspan="1" colspan="1"><p>2.281</p></td>      <td rowspan="1" colspan="1"><p>14/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038177/2024-10</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Manacapuru | Subsidências e colapsos - 1.1.3.4.0 | 2.281 | 14/10/2024 | 59051.038177/2024-10 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

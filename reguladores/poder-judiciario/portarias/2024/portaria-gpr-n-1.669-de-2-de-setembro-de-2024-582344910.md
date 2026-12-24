@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar o cargo em comissão abaixo relacionado, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino CJ/FC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7962</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Presidência - GPR</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Secretaria Judiciária - SEJU</p></td>     </tr>    </tbody>   </table>
+| item | código CJ/FC | nível, descrição e origem CJ/FC | nível, descrição e destino CJ/FC |
+| --- | --- | --- | --- |
+| 1 | 7962 | CJ-01 do Gabinete da Presidência - GPR | CJ-01 da Secretaria Judiciária - SEJU |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,15 @@ A MINISTRA DE ESTADO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO, no uso da atribuiçã
 
 **Art. 1º** Estabelecer diretrizes, normas e procedimentos para a realização de concurso público no âmbito das Unidades de Pesquisa para o provimento de 55 (cinquenta e cinco) cargos, sendo 34 (trinta e quatro) de Pesquisador, da Carreira de Pesquisa em Ciência e Tecnologia, e 21 (vinte e um) de Tecnologista, da Carreira de Desenvolvimento Tecnológico, que obedecerá a distribuição constante na Portaria MGI nº 4.744, de 13 de agosto de 2024, a saber:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DE PESQUISA</p></td>      <td rowspan="1" colspan="2"><p>CARGOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pesquisador</p></td>      <td rowspan="1" colspan="1"><p>Tecnologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INPP</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSA</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MPEG</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADES DE PESQUISA</td><td colspan="2">CARGOS</td></tr>
+<tr><td></td><td>Pesquisador</td><td>Tecnologista</td></tr>
+<tr><td>INPP</td><td>5</td><td>2</td></tr>
+<tr><td>INSA</td><td>10</td><td>9</td></tr>
+<tr><td>MPEG</td><td>19</td><td>10</td></tr>
+<tr><td>Total</td><td>34</td><td>21</td></tr>
+</table>
 
 **§ 1º** O ingresso nas carreiras de que tratam o caput deste artigo dar-se-á unicamente por concurso público de provas e títulos e de defesa pública de memorial, quando for o caso, por meio de seleção de profissionais de alta qualificação, competência e experiência, respeitado o número de vagas dos respectivos cargos e os requisitos mínimos estabelecidos pela Lei nº 8.691, de 28 de julho de 1993, para cada cargo e classe.
 

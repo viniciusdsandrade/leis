@@ -35,7 +35,11 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Ficam desabilitados os leitos da Unidade de Terapia Intensiva Neonatal - UTIN do Hospital Materno Infantil de Brasília (HMIB), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>HOSPITAL MATERNO INFANTIL DE BRASILIA HMIB</p></td><td><p>0010537</p></td><td><p>ESTADUAL</p></td><td><p>UTIN TIPO III</p></td><td><p>26.11 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO III - UTIN III</p></td><td><p>PT Nº 4/SAS/GM DE 8 DE JANEIRO DE 1999</p></td><td><p>12</p></td><td><p>30</p></td><td><p>-</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>PT Nº 1.094/GM/MS DE 10 DE MAIO DE 2007</p></td><td><p>4</p></td><td></td><td><p>246.193,92</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>16</p></td><td><p>30</p></td><td><p>246.193,92</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | PORTARIA DE HABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | HOSPITAL MATERNO INFANTIL DE BRASILIA HMIB | 0010537 | ESTADUAL | UTIN TIPO III | 26.11 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO III - UTIN III | PT Nº 4/SAS/GM DE 8 DE JANEIRO DE 1999 | 12 | 30 | - |
+|  |  |  |  |  |  |  |  | PT Nº 1.094/GM/MS DE 10 DE MAIO DE 2007 | 4 |  | 246.193,92 |
+| TOTAL |  | 16 | 30 | 246.193,92 |  |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecida a dedução de recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 246.193,92 (duzentos e quarenta e seis mil cento e noventa e três reais e noventa e dois centavos), incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Distrito Federal, conforme descrito no art. 1º.
 

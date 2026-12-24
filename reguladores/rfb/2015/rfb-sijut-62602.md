@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62602/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62602/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62602"
-sha256_texto: "136a5194bb538c41fdc372ee8abb9be309bd9ff490577582aa281a8b663f2485"
+sha256_texto: "39f3f59e90aeb02b1a08cd6f5fe3a8e02d7c95ae7cb9b40b625c773a7e031ffd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 24, de 26 de março de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.997.858/0001-26</p>  		</td>  		<td>  			<p>CARLOS  			ADRIANO RIBEIRO LIMA - ME</p>  		</td>  		<td>  			<p>10580.722.202/2015-71</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 10.997.858/0001-26 | CARLOS ADRIANO RIBEIRO LIMA - ME | 10580.722.202/2015-71 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

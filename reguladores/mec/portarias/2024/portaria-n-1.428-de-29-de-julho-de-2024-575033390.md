@@ -21,7 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 026, de 10/11/2023, publicado no D.O.U. em 10/11/2023, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FT</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Civil/ Geotecnia</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>LUIZ PAULO VIEIRA DE ARAÚJO JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ELIAS SANTOS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ALINE ARAUJO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| FT | Engenharia Civil/ Geotecnia | Auxiliar, Nível 1 | AC | LUIZ PAULO VIEIRA DE ARAÚJO JÚNIOR | 1º |
+|  |  |  |  | ELIAS SANTOS SOUZA | 2º |
+|  |  |  |  | ALINE ARAUJO DA SILVA | 3º |
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

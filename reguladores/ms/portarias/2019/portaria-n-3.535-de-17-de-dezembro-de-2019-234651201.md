@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Município de Valença na Propost
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 1.119.456,10 (um milhão, cento e dezenove mil quatrocentos e cinquenta e seis reais e dez centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Rio de Janeiro e Município de Valença, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RJ</p></td><td><p>330610</p></td><td><p>VALENÇA</p></td><td><p>HOSPITAL ESCOLA LUIZ GIOSEFFI JANNUZZI</p></td><td><p>2292912</p></td><td><p>MUNICIPAL</p></td><td><p>101598</p></td><td><p>1.119.456,10</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330610 | VALENÇA | HOSPITAL ESCOLA LUIZ GIOSEFFI JANNUZZI | 2292912 | MUNICIPAL | 101598 | 1.119.456,10 |
 
 **Parágrafo único.** O não cumprimento das obrigações previstas pela Portaria de Consolidação nº 6/GM/MS, conforme o disposto nos arts. 340 a 349 implicará na suspensão das transferências financeiras.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51935/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51935/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51935"
-sha256_texto: "b392937f880c44130d7296db45302d629ea2b512ffa9781a4dace608b33654be"
+sha256_texto: "af142523215b7fbbf60557cf247fcceb2d8c77744f0bacaeef2233a92029d166"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 15, de 24 de abril de 2014
@@ -25,7 +25,10 @@ O Delegado da Receita Federal do Brasil em Goiânia – GO, exercendo a atribui�
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº GP-01201/267, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de gráfica (GP), enquadrando-o no art. 1º, §1º, inciso V, da mencionada Instrução Normativa.
 
-<table>   <tr>    <td>    <p>Estabelecimento:</p>    </td>    <td>    <p>EDITORA IRMÃOS PIRES &amp; BASÍLIO LTDA ME</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>02.879.460/0001-67</p>    </td>   </tr>   <tr>    <td>    <p>Endereço:</p>    </td>    <td>    <p>Rua 06, 312, Qd Q, Lt 08, Vila Santa Isabel,    Goiânia-GO, CEP 74633-400</p>    </td>   </tr>  </table>
+| Estabelecimento: | EDITORA IRMÃOS PIRES &amp; BASÍLIO LTDA ME |
+| --- | --- |
+| CNPJ nº: | 02.879.460/0001-67 |
+| Endereço: | Rua 06, 312, Qd Q, Lt 08, Vila Santa Isabel, Goiânia-GO, CEP 74633-400 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF – Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

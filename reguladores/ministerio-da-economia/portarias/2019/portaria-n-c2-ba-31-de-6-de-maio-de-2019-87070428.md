@@ -33,8 +33,99 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>9.400.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.400.000</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 0001</p></td><td><p>Aposentadorias e Pensões Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>9.400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>9.400.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>9.400.000</p></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25915 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>6.563.900.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4</p></td><td><p>Seguro Desemprego</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.563.900.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4 0001</p></td><td><p>Seguro Desemprego - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.563.900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>380</p></td><td><p>3.563.900.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581</p></td><td><p>Abono Salarial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581 0001</p></td><td><p>Abono Salarial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>380</p></td><td><p>3.000.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>6.563.900.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.563.900.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2078</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade</p></td><td><p>10.400.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.400.000</p></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>307</p></td><td><p>2.900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>650</p></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>307</p></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>307</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.400.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.400.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 9.400.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 9.400.000 |
+| 09 272 | 0089 0181 0001 | Aposentadorias e Pensões Civis da União - Nacional |  |  |  |  |  |  | 9.400.000 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 9.400.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 9.400.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 9.400.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25915 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 6.563.900.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 11 331 | 2071 00H4 | Seguro Desemprego |  |  |  |  |  |  | 3.563.900.000 |
+| 11 331 | 2071 00H4 0001 | Seguro Desemprego - Nacional |  |  |  |  |  |  | 3.563.900.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 380 | 3.563.900.000 |
+| 11 331 | 2071 0581 | Abono Salarial |  |  |  |  |  |  | 3.000.000.000 |
+| 11 331 | 2071 0581 0001 | Abono Salarial - Nacional |  |  |  |  |  |  | 3.000.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 380 | 3.000.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 6.563.900.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.563.900.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2078 | Conservação e Uso Sustentável da Biodiversidade | 10.400.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 2078 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 10.400.000 |
+| 18 541 | 2078 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 10.400.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 307 | 2.900.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 650 | 1.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 307 | 1.500.000 |
+|  |  |  | F | 5 | 2 | 90 | 0 | 307 | 5.000.000 |
+| TOTAL - FISCAL | 10.400.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.400.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>9.400.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.400.000</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 0001</p></td><td><p>Aposentadorias e Pensões Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>156</p></td><td><p>9.400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>9.400.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>9.400.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25915 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>6.563.900.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4</p></td><td><p>Seguro Desemprego</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.563.900.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4 0001</p></td><td><p>Seguro Desemprego - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.563.900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>140</p></td><td><p>1.563.900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>2.000.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581</p></td><td><p>Abono Salarial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581 0001</p></td><td><p>Abono Salarial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>3.000.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>6.563.900.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.563.900.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2078</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade</p></td><td><p>10.400.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.400.000</p></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.400.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.400.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 9.400.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 9.400.000 |
+| 09 272 | 0089 0181 0001 | Aposentadorias e Pensões Civis da União - Nacional |  |  |  |  |  |  | 9.400.000 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 156 | 9.400.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 9.400.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 9.400.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25915 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 6.563.900.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 11 331 | 2071 00H4 | Seguro Desemprego |  |  |  |  |  |  | 3.563.900.000 |
+| 11 331 | 2071 00H4 0001 | Seguro Desemprego - Nacional |  |  |  |  |  |  | 3.563.900.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 140 | 1.563.900.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 2.000.000.000 |
+| 11 331 | 2071 0581 | Abono Salarial |  |  |  |  |  |  | 3.000.000.000 |
+| 11 331 | 2071 0581 0001 | Abono Salarial - Nacional |  |  |  |  |  |  | 3.000.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 3.000.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 6.563.900.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.563.900.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2078 | Conservação e Uso Sustentável da Biodiversidade | 10.400.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 2078 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 10.400.000 |
+| 18 541 | 2078 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 10.400.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 2.900.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 1.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.500.000 |
+|  |  |  | F | 5 | 2 | 90 | 0 | 100 | 5.000.000 |
+| TOTAL - FISCAL | 10.400.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.400.000 |  |  |  |  |  |  |  |  |

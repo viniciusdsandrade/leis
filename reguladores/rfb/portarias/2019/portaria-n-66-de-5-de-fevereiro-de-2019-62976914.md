@@ -73,4 +73,30 @@ MARCELO BARRETO DE ARAÚJO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Nome do Servidor</p></td><td><p>Cargo</p></td><td><p>Subequipe/Função</p></td><td><p>Regime de dedicação</p></td></tr><tr><td><p>Alberto Queiroz</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Ana RaquelMartins Morelli</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Arnaldo de Alencar Jorge Filho</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Celso Luiz Franzin</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Cláudio Gorgatti Júnior</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Edson Talarico Longano</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Itamar Hora</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>João Cecimiro Marques dos Santos</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>João Wesley Godoy</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>José Geraldino da Silva</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Maria Francisca Grof</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Rogério Teixeira Garcia</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Selma Satie Hirata</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Suely Aparecida Zorzetto</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Valderes Trindade do Nascimento</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Willians Gonçalves Nogueira</p></td><td><p>AFRFB</p></td><td><p>Análise</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Antonio Carlos de Luna</p></td><td><p>ATRFB</p></td><td><p>Preparo</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Eliana Umemura Okamura</p></td><td><p>ATRFB</p></td><td><p>Preparo</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Leonardo Miranda Rodrigues</p></td><td><p>ATRFB</p></td><td><p>Preparo</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Luis Marcelo Peres</p></td><td><p>ATRFB</p></td><td><p>Preparo</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Paulo Rogério Pontes Nogueira de Azevedo</p></td><td><p>ATRFB</p></td><td><p>Preparo</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Sueli Aparecida Fiori</p></td><td><p>ATRFB</p></td><td><p>Preparo</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Francisco José Branco Pessoa</p></td><td><p>AFRFB</p></td><td><p>Coordenador Estratégico</p></td><td><p>parcial</p></td></tr><tr><td><p>Carlos Roberto Lessa de Siqueira</p></td><td><p>AFRFB</p></td><td><p>Supervisor</p></td><td><p>exclusiva</p></td></tr><tr><td><p>Antonio Carlos Cazo</p></td><td><p>AFRFB</p></td><td><p>Análise / Supervisor Substituto</p></td><td><p>exclusiva</p></td></tr></table>
+| Nome do Servidor | Cargo | Subequipe/Função | Regime de dedicação |
+| --- | --- | --- | --- |
+| Alberto Queiroz | AFRFB | Análise | exclusiva |
+| Ana RaquelMartins Morelli | AFRFB | Análise | exclusiva |
+| Arnaldo de Alencar Jorge Filho | AFRFB | Análise | exclusiva |
+| Celso Luiz Franzin | AFRFB | Análise | exclusiva |
+| Cláudio Gorgatti Júnior | AFRFB | Análise | exclusiva |
+| Edson Talarico Longano | AFRFB | Análise | exclusiva |
+| Itamar Hora | AFRFB | Análise | exclusiva |
+| João Cecimiro Marques dos Santos | AFRFB | Análise | exclusiva |
+| João Wesley Godoy | AFRFB | Análise | exclusiva |
+| José Geraldino da Silva | AFRFB | Análise | exclusiva |
+| Maria Francisca Grof | AFRFB | Análise | exclusiva |
+| Rogério Teixeira Garcia | AFRFB | Análise | exclusiva |
+| Selma Satie Hirata | AFRFB | Análise | exclusiva |
+| Suely Aparecida Zorzetto | AFRFB | Análise | exclusiva |
+| Valderes Trindade do Nascimento | AFRFB | Análise | exclusiva |
+| Willians Gonçalves Nogueira | AFRFB | Análise | exclusiva |
+| Antonio Carlos de Luna | ATRFB | Preparo | exclusiva |
+| Eliana Umemura Okamura | ATRFB | Preparo | exclusiva |
+| Leonardo Miranda Rodrigues | ATRFB | Preparo | exclusiva |
+| Luis Marcelo Peres | ATRFB | Preparo | exclusiva |
+| Paulo Rogério Pontes Nogueira de Azevedo | ATRFB | Preparo | exclusiva |
+| Sueli Aparecida Fiori | ATRFB | Preparo | exclusiva |
+| Francisco José Branco Pessoa | AFRFB | Coordenador Estratégico | parcial |
+| Carlos Roberto Lessa de Siqueira | AFRFB | Supervisor | exclusiva |
+| Antonio Carlos Cazo | AFRFB | Análise / Supervisor Substituto | exclusiva |

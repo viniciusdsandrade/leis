@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Commbox Tecnologia Eireli, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 07.662.932/0001-49, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Placas de circuito impresso com componentes eletrônicos montados para central de alarme</p></td><td><p>MEI 800; MEO 800; MIB 20; MIB 22; B 500; M 501; M 510; M 511; M 520; M 521; M 530; M 540; M 541; M 550; MAP 10; MAP 10 S; MAP 10 M; MAP 10 F; MAP BLADE; UPS 1383; UPS 1385;</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Placas de circuito impresso com componentes eletrônicos montados para central de alarme | MEI 800; MEO 800; MIB 20; MIB 22; B 500; M 501; M 510; M 511; M 520; M 521; M 530; M 540; M 541; M 550; MAP 10; MAP 10 S; MAP 10 M; MAP 10 F; MAP BLADE; UPS 1383; UPS 1385; |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

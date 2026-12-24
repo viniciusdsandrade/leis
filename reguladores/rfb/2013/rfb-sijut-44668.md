@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44668/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44668/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44668"
-sha256_texto: "edfc5d600b703bc9b575e44227e6549b3cd1b7924575ad353ffa0ff741fdd711"
+sha256_texto: "47837f67b25c8d124d30a9ad977150fe602c3f30f7a4bc1fe21000e723786942"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 21, de 8 de agosto de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>13.350.020/0001-34 </p>    </td>    <td>    <p>32.864.290/0001-08 </p>    </td>   </tr>  </table>
+| 13.350.020/0001-34 | 32.864.290/0001-08 |
+| --- | --- |

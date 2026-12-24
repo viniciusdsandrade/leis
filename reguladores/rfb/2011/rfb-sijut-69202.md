@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69202/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69202/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69202"
-sha256_texto: "ee13c26f4f40b3f538ddb3d301e6b198de8479fe5f58860192b15b0598f6937b"
+sha256_texto: "56bc7ffb314722b2e38b3f32f073da10fc22f117ace8202134403c0b41a79c73"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SAO nº 110, de 22 de dezembro de 2011
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS , tendo em vista a c
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis alternados relativamente às parcelas do débito consolidado, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme propostas de exclusão exaradas nos processos administrativos a seguir indicados.
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ  								  								</p>  							</td>  							<td>  								<p>NOME  								EMPRESARIAL   								</p>  							</td>  							<td>  								<p>PROCESSO  								  								</p>  							</td>  							<td>  								<p>DT.  								EFEITO   								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>89.368.377/0001-01  								  								</p>  							</td>  							<td>  								<p>PILAU  								VEÍCULOS LTDA   								</p>  							</td>  							<td>  								<p>14984.002783/2009-91  								  								</p>  							</td>  							<td>  								<p>01/01/2012  								  								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>90.921.859/0001-26  								  								</p>  							</td>  							<td>  								<p>SUPERMERCADO  								THOMAS LTDA   								</p>  							</td>  							<td>  								<p>14984.002676/2009-62  								  								</p>  							</td>  							<td>  								<p>01/01/2012  								  								</p>  							</td>  						</tr>  					</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 89.368.377/0001-01 | PILAU VEÍCULOS LTDA | 14984.002783/2009-91 | 01/01/2012 |
+| 90.921.859/0001-26 | SUPERMERCADO THOMAS LTDA | 14984.002676/2009-62 | 01/01/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

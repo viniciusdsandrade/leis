@@ -23,7 +23,26 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Água Nova</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Apodi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Coronel João Pessoa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Doutor Severiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Encanto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Equador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Francisco Dantas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Luís Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Paraná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Pau dos Ferros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Rafael Fernandes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Riacho de Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Rodolfo Fernandes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>São Francisco do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>São Miguel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Severiano Melo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiro Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Venha Ver</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Água Nova |
+| 2 | Apodi |
+| 3 | Coronel João Pessoa |
+| 4 | Doutor Severiano |
+| 5 | Encanto |
+| 6 | Equador |
+| 7 | Francisco Dantas |
+| 8 | Luís Gomes |
+| 9 | Paraná |
+| 10 | Pau dos Ferros |
+| 11 | Rafael Fernandes |
+| 12 | Riacho de Santana |
+| 13 | Rodolfo Fernandes |
+| 14 | São Francisco do Oeste |
+| 15 | São Miguel |
+| 16 | Severiano Melo |
+| 17 | Tabuleiro Grande |
+| 18 | Venha Ver |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

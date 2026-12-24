@@ -27,4 +27,11 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA DEGREGORI</p></td>      <td rowspan="1" colspan="1"><p>19565</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAURÍCIO KARNIKOWSKI MACHADO</p></td>      <td rowspan="1" colspan="1"><p>18335</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÔNICA VELHO VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>19715</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MONIQUE CARLA MARCA</p></td>      <td rowspan="1" colspan="1"><p>19617</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAEL FEIJÓ DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>19667</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VICTOR TADIOTTO MONTICELLI</p></td>      <td rowspan="1" colspan="1"><p>19151</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| BRUNA DEGREGORI | 19565 | RS |
+| MAURÍCIO KARNIKOWSKI MACHADO | 18335 | RS |
+| MÔNICA VELHO VIEIRA | 19715 | RS |
+| MONIQUE CARLA MARCA | 19617 | RS |
+| RAFAEL FEIJÓ DA SILVA | 19667 | RS |
+| VICTOR TADIOTTO MONTICELLI | 19151 | RS |

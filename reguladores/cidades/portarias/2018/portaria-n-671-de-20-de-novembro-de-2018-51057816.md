@@ -33,4 +33,10 @@ AFERIÇÃO DAS METAS GLOBAIS DO MCIDADES
 
 1º DE DEZEMBRO DE 2017 A 30 DE NOVEMBRO DE 2018
 
-<table><tr></tr><tr><td><p>Descrição da Meta</p></td><td><p>Produto da Meta</p></td><td><p>Unidade de medida</p></td><td><p>Valor da Meta Previsto</p></td><td><p>Valor da Meta Realizado</p></td><td><p>Percentual de alcance da Meta</p></td></tr><tr><td><p>Monitoramento das políticas públicas do Ministério das Cidades expressas nos programas do Plano Plurianual - PPA por meio do Sistema Integrado de Planejamento e Orçamento - SIOP</p></td><td><p>Monitoramento realizado</p></td><td><p>Unidade</p></td><td><p>1</p></td><td><p>1</p></td><td><p>100%</p></td></tr><tr><td><p>Elaboração do Orçamento Anual do FGTS</p></td><td><p>Orçamento elaborado</p></td><td><p>Unidade</p></td><td><p>1</p></td><td><p>1</p></td><td><p>100%</p></td></tr><tr><td><p>Atendimento aos requerimentos de informações provenientes do SIC, relacionados à Lei de Acesso à Informação</p></td><td><p>Solicitações atendidas</p></td><td><p>%</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100%</p></td></tr><tr><td><p>Elaboração da Prestação de Contas do Presidente de República - PCPR</p></td><td><p>PCPR elaborada</p></td><td><p>Unidade</p></td><td><p>1</p></td><td><p>1</p></td><td><p>100%</p></td></tr><tr><td><p>Elaboração da Tomada de Contas Anual (Relatório de Gestão)</p></td><td><p>Relatório elaborado</p></td><td><p>Unidade</p></td><td><p>6</p></td><td><p>6</p></td><td><p>100%</p></td></tr></table>
+| Descrição da Meta | Produto da Meta | Unidade de medida | Valor da Meta Previsto | Valor da Meta Realizado | Percentual de alcance da Meta |
+| --- | --- | --- | --- | --- | --- |
+| Monitoramento das políticas públicas do Ministério das Cidades expressas nos programas do Plano Plurianual - PPA por meio do Sistema Integrado de Planejamento e Orçamento - SIOP | Monitoramento realizado | Unidade | 1 | 1 | 100% |
+| Elaboração do Orçamento Anual do FGTS | Orçamento elaborado | Unidade | 1 | 1 | 100% |
+| Atendimento aos requerimentos de informações provenientes do SIC, relacionados à Lei de Acesso à Informação | Solicitações atendidas | % | 100 | 100 | 100% |
+| Elaboração da Prestação de Contas do Presidente de República - PCPR | PCPR elaborada | Unidade | 1 | 1 | 100% |
+| Elaboração da Tomada de Contas Anual (Relatório de Gestão) | Relatório elaborado | Unidade | 6 | 6 | 100% |

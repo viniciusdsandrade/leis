@@ -41,4 +41,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>EMPRESA AUTO ÔNIBUS MANOEL RODRIGUES S/A</p></td><td><p>44.581.056/0001-52</p></td><td><p>241</p></td><td><p>50501.098588/2018-98</p></td></tr><tr><td><p>NORTE SUL TRANSPORTES E TURISMO LTDA</p></td><td><p>04.242.570/0001-49</p></td><td><p>242</p></td><td><p>50501.230016/2018-18</p></td></tr><tr><td><p>VIAÇÃO SÃO RAPHAEL LTDA</p></td><td><p>45.101.334/0001-90</p></td><td><p>243</p></td><td><p>50500.379349/2016-84</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| EMPRESA AUTO ÔNIBUS MANOEL RODRIGUES S/A | 44.581.056/0001-52 | 241 | 50501.098588/2018-98 |
+| NORTE SUL TRANSPORTES E TURISMO LTDA | 04.242.570/0001-49 | 242 | 50501.230016/2018-18 |
+| VIAÇÃO SÃO RAPHAEL LTDA | 45.101.334/0001-90 | 243 | 50500.379349/2016-84 |

@@ -63,4 +63,8 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>TO</p></td><td><p>ARAGUANA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000232291201800</p></td><td><p>30680002</p></td><td><p>202.000,00</p></td><td><p>202.000,00</p></td><td><p>10122201545250017</p></td></tr><tr><td><p>TO</p></td><td><p>ITAPIRATINS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000232250201800</p></td><td><p>26910006</p></td><td><p>224.000,00</p></td><td><p>224.000,00</p></td><td><p>10122201545250017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>426.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | ARAGUANA | FUNDO MUNICIPAL DE SAUDE | 36000232291201800 | 30680002 | 202.000,00 | 202.000,00 | 10122201545250017 |
+| TO | ITAPIRATINS | FUNDO MUNICIPAL DE SAUDE | 36000232250201800 | 26910006 | 224.000,00 | 224.000,00 | 10122201545250017 |
+| TOTAL | 2 PROPOSTAS |  | 426.000,00 |  |  |  |  |

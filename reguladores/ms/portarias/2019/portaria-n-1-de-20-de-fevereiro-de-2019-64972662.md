@@ -29,25 +29,39 @@ Considerando o constante dos autos do processo nº 25000.005389/2019-29, resolve
 
 Unimed Natal Sociedade Cooperativa de Trabalho Médico - ANS n° 33559-2
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Ana Claudia da Silva Leão</p></td><td><p>791.750.824-20</p></td><td><p>COREN- RN 371.791</p></td></tr><tr><td><p>Angélica Carolina Souto Vieira de Souza</p></td><td><p>619.583.283-91</p></td><td><p>COREN - RN</p><p>131.279</p></td></tr><tr><td><p>Anna Claudia de Oliveira Nogueira</p></td><td><p>704.160.104-82</p></td><td><p>CRM - RN</p><p>3.420</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Ana Claudia da Silva Leão | 791.750.824-20 | COREN- RN 371.791 |
+| Angélica Carolina Souto Vieira de Souza | 619.583.283-91 | COREN - RN<br>131.279 |
+| Anna Claudia de Oliveira Nogueira | 704.160.104-82 | CRM - RN<br>3.420 |
 
 Unimed de Birigui Cooperativa de Trabalho Médico - ANS n° 345776
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Clewis Henri Munhoz Filho</p></td><td><p>220.792.508-09</p></td><td><p>CRM- SP 136883</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Clewis Henri Munhoz Filho | 220.792.508-09 | CRM- SP 136883 |
 
 Unimed Seguros Saúde - ANS n° 00.070.1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Celso Mitsuo Gondo</p></td><td><p>143.851.158-26</p></td><td><p>CRM- SP 79659</p></td></tr><tr><td><p>Carolina de Andrade Matos</p></td><td><p>345.215.448-35</p></td><td><p>COREN - SP 000.287.002</p></td></tr><tr><td><p>Luis Carlos Rocha Magalhães</p></td><td><p>215.902.858-40</p></td><td><p>COREN - SP 000.121.754</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Celso Mitsuo Gondo | 143.851.158-26 | CRM- SP 79659 |
+| Carolina de Andrade Matos | 345.215.448-35 | COREN - SP 000.287.002 |
+| Luis Carlos Rocha Magalhães | 215.902.858-40 | COREN - SP 000.121.754 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditores das Operadoras de Planos Privados de Assistência á Saúde abaixo relacionados:
 
 Unimed Ji-Paraná Cooperativa de Trabalho Médico - ANS n° 347507
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Miriam Terezinha Tavares</p></td><td><p>282.039.398-56</p></td><td><p>COREN - RO 156.877</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Miriam Terezinha Tavares | 282.039.398-56 | COREN - RO 156.877 |
 
 Unimed de Birigui Cooperativa de Trabalho Médico - ANS nº 345776
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Gustavo Zaffalon Rodrigues</p></td><td><p>192.200.608-41</p></td><td><p>CRM - SP 105262</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Gustavo Zaffalon Rodrigues | 192.200.608-41 | CRM - SP 105262 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

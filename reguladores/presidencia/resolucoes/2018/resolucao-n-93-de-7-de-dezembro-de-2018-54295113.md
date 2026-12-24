@@ -25,7 +25,16 @@ Altera o art. 1° da Resolução CAMEX N° 31, de 29 de abril de 2015.
 
 "Art. 1º Encerrar a investigação com aplicação de direito antidumping definitivo, por um prazo de até 5 (cinco) anos, às importações brasileiras de ímãs de ferrite em formato de segmento (arco), comumente classificados no item 8505.19.10 da Nomenclatura Comum do MERCOSUL - NCM, originárias da China e da Coreia do Sul, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Hengdian Group Dmegc Magnetics Co., Ltd</p></td><td><p>1.987,45</p></td></tr><tr><td></td><td><p>Sinomag Technology Co Ltd</p><p>Chongqing Lingda Magnetic Technology Co., Ltd.</p></td><td><p>3.382,60</p></td></tr><tr><td></td><td><p>Arnold Magnetics (Shenzhen) Ltd.</p><p>Ferro Resources Limited</p><p>Hunan Aerospace Magnet and Magneto Co Ltd</p><p>Jpmf Guangdong Co., Ltd.</p><p>Ningbo Tongchuang Strong Magnet Material Co., Ltd</p></td><td><p>2.466,69</p></td></tr><tr><td></td><td><p>Sun Magnetic Sys-Tech Co Ltd</p><p>Tianjin Nibboh Magnets Co., Ltd</p><p>United Magnetics Co Ltd</p><p>Zhejiang Zhongke Magnetic Industry Co., Ltd</p></td><td></td></tr><tr><td></td><td><p>Demais</p></td><td><p>3.382,60</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Ugimag Korea Co., Ltd.</p></td><td><p>2.461,00</p></td></tr><tr><td></td><td><p>Dong-A Electric Co., Ltd.</p><p>Pacific Metals Co., Ltd.</p></td><td><p>117,38</p></td></tr><tr><td></td><td><p>Demais, exceto a Union Materials Corporation</p></td><td><p>2.461,00</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/t) |
+| --- | --- | --- |
+| China | Hengdian Group Dmegc Magnetics Co., Ltd | 1.987,45 |
+|  | Sinomag Technology Co Ltd<br>Chongqing Lingda Magnetic Technology Co., Ltd. | 3.382,60 |
+|  | Arnold Magnetics (Shenzhen) Ltd.<br>Ferro Resources Limited<br>Hunan Aerospace Magnet and Magneto Co Ltd<br>Jpmf Guangdong Co., Ltd.<br>Ningbo Tongchuang Strong Magnet Material Co., Ltd | 2.466,69 |
+|  | Sun Magnetic Sys-Tech Co Ltd<br>Tianjin Nibboh Magnets Co., Ltd<br>United Magnetics Co Ltd<br>Zhejiang Zhongke Magnetic Industry Co., Ltd |  |
+|  | Demais | 3.382,60 |
+| Coreia do Sul | Ugimag Korea Co., Ltd. | 2.461,00 |
+|  | Dong-A Electric Co., Ltd.<br>Pacific Metals Co., Ltd. | 117,38 |
+|  | Demais, exceto a Union Materials Corporation | 2.461,00 |
 
 "(NR)
 

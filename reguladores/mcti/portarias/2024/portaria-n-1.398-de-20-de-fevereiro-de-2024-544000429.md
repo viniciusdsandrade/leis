@@ -37,12 +37,28 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA AGÊNCIA ESPACIAL BRASILEIRA CONSTANTE NO DECRETO Nº 11.192, DE 08 DE SETEMBRO DE 2022, E PORTARIA Nº 946, DE 27 DE SETEMBRO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEN</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de inteligência estratégica e novos negócios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| DIEN | Diretoria de inteligência estratégica e novos negócios |  | Diretor |  |
+|  |  |  | Assessor Técnico |  |
+|  |  | 1 | Assistente | FCE 2.07 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DPOA</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Planejamento, Orçamento e Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.07</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| DPOA | Diretoria de Planejamento, Orçamento e Administração |  | Diretor |  |
+|  |  |  | Assessor Técnico |  |
+|  |  | 1 | Assistente | CCE 2.07 |
 
 QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA AGÊNCIA ESPACIAL BRASILEIRA APÓS PERMUTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEN</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de inteligência estratégica e novos negócios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.07</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| DIEN | Diretoria de inteligência estratégica e novos negócios |  | Diretor |  |
+|  |  |  | Assessor Técnico |  |
+|  |  | 1 | Assistente | CCE 2.07 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DPOA</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Planejamento, Orçamento e Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| DPOA | Diretoria de Planejamento, Orçamento e Administração |  | Diretor |  |
+|  |  |  | Assessor Técnico |  |
+|  |  | 1 | Assistente | FCE 2.07 |

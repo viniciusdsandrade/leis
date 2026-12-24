@@ -23,7 +23,11 @@ O SECRETÁRIO ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINIST
 
 Art. 1oFica alterada para dois por cento, por um período de doze meses, a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>Descrição</strong></p></td><td><p><strong>Ex</strong></p></td><td><p><strong>Quota</strong></p></td></tr><tr><td><p>3904.10.20</p></td><td><p>Obtido por processo de emulsão</p></td><td><p>-</p></td><td><p>12.000 toneladas</p></td></tr><tr><td><p>3904.90.00</p></td><td><p>Outros</p></td><td><p>Poli(cloreto de vinila) clorado, em pó</p></td><td><p>3.794 toneladas</p></td></tr><tr><td><p>3920.20.19</p></td><td><p>Outros</p></td><td><p>Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos</p></td><td><p>600 toneladas</p></td></tr></table>
+| **NCM** | **Descrição** | **Ex** | **Quota** |
+| --- | --- | --- | --- |
+| 3904.10.20 | Obtido por processo de emulsão | - | 12.000 toneladas |
+| 3904.90.00 | Outros | Poli(cloreto de vinila) clorado, em pó | 3.794 toneladas |
+| 3920.20.19 | Outros | Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos | 600 toneladas |
 
 Art. 2oAs alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do Mercosul - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorar as referidas reduções tarifárias.
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.114361/2016-39</p></td><td><p>YUDEISY VICENTE JIMENEZ</p></td><td><p>4301184</p></td><td><p>RS</p></td><td><p>PANAMBI</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.114361/2016-39 | YUDEISY VICENTE JIMENEZ | 4301184 | RS | PANAMBI |

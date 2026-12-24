@@ -23,7 +23,9 @@ O COMANDANTE DA AERONÁUTICA, de acordo com o parágrafo único, do art. 7º, da
 
 **Art. 1º** Distribuir, para o ano de 2022, o efetivo do Quadro Feminino de Graduados (QFG) do Corpo Feminino da Reserva da Aeronáutica, conforme a tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auboficial</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>    </tbody>   </table>
+| Graduação | Total |
+| --- | --- |
+| Auboficial | 51 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

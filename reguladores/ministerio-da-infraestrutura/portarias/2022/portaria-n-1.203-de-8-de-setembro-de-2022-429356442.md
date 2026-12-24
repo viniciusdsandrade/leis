@@ -35,16 +35,31 @@ EULER JOSÉ DOS SANTOS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Mato Grosso</p><p>Processo nº 50000.027499/2021-11</p><p></p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Mato Grosso
+
+Processo nº 50000.027499/2021-11
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
 Relação de Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A.1</p></td>      <td rowspan="1" colspan="1"><p>Região 01 a 12:</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Conservação da malha viária - Rodovias das Regiões 01 a 12</p></td>      <td rowspan="1" colspan="1"><p>4.674.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A.2</p></td>      <td rowspan="1" colspan="1"><p>Rodovia MT-130</p></td>      <td rowspan="1" colspan="1"><p>Implantação e</p><p>Pavimentação da rodovia MT-130, trecho: Entr. BR-242 (Santiago do Norte)-Rio Ronuro (Lote 02).</p></td>      <td rowspan="1" colspan="1"><p>13.203.550,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>17.877.550,52</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>A.1</td><td>Região 01 a 12:</td><td>Serviços de Conservação da malha viária - Rodovias das Regiões 01 a 12</td><td>4.674.000,00</td></tr>
+<tr><td>A.2</td><td>Rodovia MT-130</td><td>Implantação e<br>Pavimentação da rodovia MT-130, trecho: Entr. BR-242 (Santiago do Norte)-Rio Ronuro (Lote 02).</td><td>13.203.550,52</td></tr>
+<tr><td colspan="3">Total</td><td>17.877.550,52</td></tr>
+</table>
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="5"><p>Trimestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A1</p></td>      <td rowspan="1" colspan="1"><p>Regiões 01 a 12</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.033.637,38</p></td>      <td rowspan="1" colspan="1"><p>1.820.181,31</p></td>      <td rowspan="1" colspan="1"><p>1.820.181,31</p></td>      <td rowspan="1" colspan="1"><p>4.674.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A2</p></td>      <td rowspan="1" colspan="1"><p>MT-130</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.601.775,26</p></td>      <td rowspan="1" colspan="1"><p>6.601.775,26</p></td>      <td rowspan="1" colspan="1"><p>13.203.550,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.033.637,38</p></td>      <td rowspan="1" colspan="1"><p>8.421.956,57</p></td>      <td rowspan="1" colspan="1"><p>8.421.956,57</p></td>      <td rowspan="1" colspan="1"><p>17.877.550,52</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Discriminação</td><td colspan="5">Trimestre</td></tr>
+<tr><td colspan="2"></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td>Total (R$)</td></tr>
+<tr><td>A1</td><td>Regiões 01 a 12</td><td>-</td><td>1.033.637,38</td><td>1.820.181,31</td><td>1.820.181,31</td><td>4.674.000,00</td></tr>
+<tr><td>A2</td><td>MT-130</td><td>-</td><td>-</td><td>6.601.775,26</td><td>6.601.775,26</td><td>13.203.550,52</td></tr>
+<tr><td colspan="2">Total</td><td>-</td><td>1.033.637,38</td><td>8.421.956,57</td><td>8.421.956,57</td><td>17.877.550,52</td></tr>
+</table>

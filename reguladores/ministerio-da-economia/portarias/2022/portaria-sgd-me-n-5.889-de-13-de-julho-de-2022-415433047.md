@@ -31,4 +31,9 @@ ULYSSES CESAR AMARO DE MELO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Número do Ato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Nº 11, DE 30 DE DEZEMBRO DE 2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução</p></td>      <td rowspan="1" colspan="1"><p>Nº 1, DE 18 DE FEVEREIRO DE 2010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução</p></td>      <td rowspan="1" colspan="1"><p>Nº 7, DE 22 DE DEZEMBRO DE 2010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução</p></td>      <td rowspan="1" colspan="1"><p>Nº 1, DE 23 DE OUTUBRO DE 2012</p></td>     </tr>    </tbody>   </table>
+| Espécie | Número do Ato |
+| --- | --- |
+| Portaria | Nº 11, DE 30 DE DEZEMBRO DE 2008 |
+| Resolução | Nº 1, DE 18 DE FEVEREIRO DE 2010 |
+| Resolução | Nº 7, DE 22 DE DEZEMBRO DE 2010 |
+| Resolução | Nº 1, DE 23 DE OUTUBRO DE 2012 |

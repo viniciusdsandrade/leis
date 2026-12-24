@@ -39,12 +39,67 @@ REIVE BARROS DOS SANTOS
 
 Garantias Físicas de Energia das PEQUENAS CENTRAIS HIDRELÉTRICAS - Leilão "A-6" de 2019
 
-<table><tr></tr><tr><td><p>Aproveitamento Hidrelétrico</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Habilitada (MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>3 Alta</p></td><td><p>do Peixinho</p></td><td><p>TO</p></td><td><p>7,670</p></td><td><p>3,87 *</p></td></tr><tr><td><p>Água Boa</p></td><td><p>Cupari Braço Leste</p></td><td><p>PA</p></td><td><p>8,500</p></td><td><p>3,91</p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>do Peixe</p></td><td><p>SC</p></td><td><p>17,400</p></td><td><p>8,85</p></td></tr><tr><td><p>Âmbar</p></td><td><p>Sargento</p></td><td><p>SC</p></td><td><p>5,100</p></td><td><p>2,57</p></td></tr><tr><td><p>Bedim</p></td><td><p>Santana</p></td><td><p>PR</p></td><td><p>5,992</p></td><td><p>3,42</p></td></tr><tr><td><p>Bom Jesus</p></td><td><p>Itabapoana</p></td><td><p>ES</p></td><td><p>7,760</p></td><td><p>4,28</p></td></tr><tr><td><p>Brejaúba</p></td><td><p>Peixe</p></td><td><p>MG</p></td><td><p>15,289</p></td><td><p>6,38</p></td></tr><tr><td><p>Cabuí</p></td><td><p>Paraibuna</p></td><td><p>MG</p></td><td><p>16,000</p></td><td><p>9,89</p></td></tr><tr><td><p>Candeia</p></td><td><p>Igarapé Santa Cruz</p></td><td><p>PA</p></td><td><p>7,910</p></td><td><p>3,60</p></td></tr><tr><td><p>Carnaúba</p></td><td><p>Cupari Braço Leste</p></td><td><p>PA</p></td><td><p>10,864</p></td><td><p>4,90</p></td></tr><tr><td><p>Castanheira</p></td><td><p>Cupari Braço Leste</p></td><td><p>PA</p></td><td><p>21,000</p></td><td><p>9,48</p></td></tr><tr><td><p>Corredeiras Do Capivari</p></td><td><p>Capivari</p></td><td><p>MG</p></td><td><p>8,629</p></td><td><p>5,08</p></td></tr><tr><td><p>Dois Saltos</p></td><td><p>Rio Dos Patos</p></td><td><p>PR</p></td><td><p>30,000</p></td><td><p>15,47</p></td></tr><tr><td><p>Dom Antônio</p></td><td><p>Andrada</p></td><td><p>PR</p></td><td><p>9,500</p></td><td><p>4,93</p></td></tr><tr><td><p>Dona Amélia II</p></td><td><p>Andrada</p></td><td><p>PR</p></td><td><p>9,855</p></td><td><p>4,99</p></td></tr><tr><td><p>Espraiado</p></td><td><p>Timbó</p></td><td><p>SC</p></td><td><p>29,000</p></td><td><p>16,11</p></td></tr><tr><td><p>Faveiro</p></td><td><p>Cravari</p></td><td><p>MT</p></td><td><p>20,000</p></td><td><p>11,76</p></td></tr><tr><td><p>Fazenda do Salto</p></td><td><p>Sapucaia</p></td><td><p>PR</p></td><td><p>9,850</p></td><td><p>5,41</p></td></tr><tr><td><p>Foz Do Santana</p></td><td><p>Chopim</p></td><td><p>PR</p></td><td><p>25,000</p></td><td><p>12,38</p></td></tr><tr><td><p>Jaborandi</p></td><td><p>Igarapé Santa Cruz</p></td><td><p>PA</p></td><td><p>22,000</p></td><td><p>9,99</p></td></tr><tr><td><p>Jesuíta</p></td><td><p>Juruena</p></td><td><p>MT</p></td><td><p>22,246</p></td><td><p>18,83</p></td></tr><tr><td><p>Linha Onze Oeste</p></td><td><p>Ijuí</p></td><td><p>RS</p></td><td><p>15,520</p></td><td><p>8,55 *</p></td></tr><tr><td><p>Macacos</p></td><td><p>Jaguariaíva</p></td><td><p>PR</p></td><td><p>9,900</p></td><td><p>6,00</p></td></tr><tr><td><p>Mangaratiba</p></td><td><p>Cupari Braço Leste</p></td><td><p>PA</p></td><td><p>20,000</p></td><td><p>8,74</p></td></tr><tr><td><p>Matrinchã</p></td><td><p>Ponte De Pedra</p></td><td><p>MT</p></td><td><p>29,700</p></td><td><p>18,39</p></td></tr><tr><td><p>Monjolo</p></td><td><p>Do Peixe</p></td><td><p>MG</p></td><td><p>12,490</p></td><td><p>5,22</p></td></tr><tr><td><p>Mutum I</p></td><td><p>Córrego Mutum</p></td><td><p>MT</p></td><td><p>4,000</p></td><td><p>1,97</p></td></tr><tr><td><p>Pira</p></td><td><p>Do Peixe</p></td><td><p>SC</p></td><td><p>19,551</p></td><td><p>9,50 *</p></td></tr><tr><td><p>Piratuba</p></td><td><p>Do Peixe</p></td><td><p>SC</p></td><td><p>12,702</p></td><td><p>6,75</p></td></tr><tr><td><p>Rodeio</p></td><td><p>Benedito</p></td><td><p>SC</p></td><td><p>9,750</p></td><td><p>6,02</p></td></tr><tr><td><p>Salgado</p></td><td><p>São Bartolomeu</p></td><td><p>GO</p></td><td><p>15,798</p></td><td><p>8,47</p></td></tr><tr><td><p>Saltinho do Itabapoana</p></td><td><p>Itabapoana</p></td><td><p>RJ</p></td><td><p>7,275</p></td><td><p>3,80</p></td></tr><tr><td><p>Salto Alemã</p></td><td><p>Chopim</p></td><td><p>PR</p></td><td><p>28,920</p></td><td><p>18,11*</p></td></tr><tr><td><p>Santo Antonio do Jacuí</p></td><td><p>Jacuí</p></td><td><p>RS</p></td><td><p>4,992</p></td><td><p>2,66</p></td></tr><tr><td><p>São Salvador</p></td><td><p>Andrada</p></td><td><p>PR</p></td><td><p>5,700</p></td><td><p>3,06</p></td></tr><tr><td><p>Sapopema</p></td><td><p>Cupari Braço Oeste</p></td><td><p>PA</p></td><td><p>27,000</p></td><td><p>12,36</p></td></tr><tr><td><p>Sertãozinho</p></td><td><p>Claro</p></td><td><p>GO</p></td><td><p>16,000</p></td><td><p>8,56</p></td></tr><tr><td><p>Sumidouro</p></td><td><p>Santo Antônio</p></td><td><p>MG</p></td><td><p>14,880</p></td><td><p>5,21</p></td></tr><tr><td><p>Tio Hugo</p></td><td><p>Jacuí</p></td><td><p>RS</p></td><td><p>9,408</p></td><td><p>4,50</p></td></tr></table>
+| Aproveitamento Hidrelétrico | Rio | UF | Potência Habilitada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| 3 Alta | do Peixinho | TO | 7,670 | 3,87 \* |
+| Água Boa | Cupari Braço Leste | PA | 8,500 | 3,91 |
+| Alto Alegre | do Peixe | SC | 17,400 | 8,85 |
+| Âmbar | Sargento | SC | 5,100 | 2,57 |
+| Bedim | Santana | PR | 5,992 | 3,42 |
+| Bom Jesus | Itabapoana | ES | 7,760 | 4,28 |
+| Brejaúba | Peixe | MG | 15,289 | 6,38 |
+| Cabuí | Paraibuna | MG | 16,000 | 9,89 |
+| Candeia | Igarapé Santa Cruz | PA | 7,910 | 3,60 |
+| Carnaúba | Cupari Braço Leste | PA | 10,864 | 4,90 |
+| Castanheira | Cupari Braço Leste | PA | 21,000 | 9,48 |
+| Corredeiras Do Capivari | Capivari | MG | 8,629 | 5,08 |
+| Dois Saltos | Rio Dos Patos | PR | 30,000 | 15,47 |
+| Dom Antônio | Andrada | PR | 9,500 | 4,93 |
+| Dona Amélia II | Andrada | PR | 9,855 | 4,99 |
+| Espraiado | Timbó | SC | 29,000 | 16,11 |
+| Faveiro | Cravari | MT | 20,000 | 11,76 |
+| Fazenda do Salto | Sapucaia | PR | 9,850 | 5,41 |
+| Foz Do Santana | Chopim | PR | 25,000 | 12,38 |
+| Jaborandi | Igarapé Santa Cruz | PA | 22,000 | 9,99 |
+| Jesuíta | Juruena | MT | 22,246 | 18,83 |
+| Linha Onze Oeste | Ijuí | RS | 15,520 | 8,55 \* |
+| Macacos | Jaguariaíva | PR | 9,900 | 6,00 |
+| Mangaratiba | Cupari Braço Leste | PA | 20,000 | 8,74 |
+| Matrinchã | Ponte De Pedra | MT | 29,700 | 18,39 |
+| Monjolo | Do Peixe | MG | 12,490 | 5,22 |
+| Mutum I | Córrego Mutum | MT | 4,000 | 1,97 |
+| Pira | Do Peixe | SC | 19,551 | 9,50 \* |
+| Piratuba | Do Peixe | SC | 12,702 | 6,75 |
+| Rodeio | Benedito | SC | 9,750 | 6,02 |
+| Salgado | São Bartolomeu | GO | 15,798 | 8,47 |
+| Saltinho do Itabapoana | Itabapoana | RJ | 7,275 | 3,80 |
+| Salto Alemã | Chopim | PR | 28,920 | 18,11\* |
+| Santo Antonio do Jacuí | Jacuí | RS | 4,992 | 2,66 |
+| São Salvador | Andrada | PR | 5,700 | 3,06 |
+| Sapopema | Cupari Braço Oeste | PA | 27,000 | 12,36 |
+| Sertãozinho | Claro | GO | 16,000 | 8,56 |
+| Sumidouro | Santo Antônio | MG | 14,880 | 5,21 |
+| Tio Hugo | Jacuí | RS | 9,408 | 4,50 |
 
 \* Garantia física total do empreendimento (casa de força principal + casa de força complementar).
 
 ## ANEXO II — GARANTIAS FÍSICAS DE ENERGIA DAS CENTRAIS GERADORAS HIDRELÉTRICAS - LEILÃO "A-6" DE 2019
 
-<table><tr></tr><tr><td><p>Central Geradora Hidrelétrica</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Habilitada (MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Acqua</p></td><td><p>Correntes</p></td><td><p>MT</p></td><td><p>5,000</p></td><td><p>1,90</p></td></tr><tr><td><p>Alagoa</p></td><td><p>Airuoca</p></td><td><p>MG</p></td><td><p>3,000</p></td><td><p>1,82</p></td></tr><tr><td><p>Alagoa III</p></td><td><p>Airuoca</p></td><td><p>MG</p></td><td><p>1,528</p></td><td><p>1,06</p></td></tr><tr><td><p>Bonfim</p></td><td><p>Ribeirão Bonfim</p></td><td><p>GO</p></td><td><p>2,600</p></td><td><p>1,89</p></td></tr><tr><td><p>Garcia de Angelina</p></td><td><p>Garcia</p></td><td><p>SC</p></td><td><p>2,000</p></td><td><p>1,32</p></td></tr><tr><td><p>Marombas I</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>3,265</p></td><td><p>1,63</p></td></tr><tr><td><p>Marombas II</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>1,800</p></td><td><p>0,88</p></td></tr><tr><td><p>Maruim</p></td><td><p>Maruim</p></td><td><p>SC</p></td><td><p>1,000</p></td><td><p>0,50</p></td></tr><tr><td><p>Pacífico Mascarenhas</p></td><td><p>Parauninha</p></td><td><p>MG</p></td><td><p>2,017</p></td><td><p>3,65**</p></td></tr><tr><td><p>Quilombo</p></td><td><p>Ribeirão do Quilombo</p></td><td><p>RJ</p></td><td><p>2,929</p></td><td><p>2,06</p></td></tr><tr><td><p>Ramada</p></td><td><p>Antoninha</p></td><td><p>SC</p></td><td><p>3,500</p></td><td><p>1,95</p></td></tr><tr><td><p>Ribeirão do Salto</p></td><td><p>Ribeirão do Salto</p></td><td><p>GO</p></td><td><p>3,000</p></td><td><p>2,20</p></td></tr><tr><td><p>Santo Antônio I</p></td><td><p>Santo Antônio</p></td><td><p>MT</p></td><td><p>3,800</p></td><td><p>3,31</p></td></tr><tr><td><p>Serra Negra</p></td><td><p>Ribeirão da Conceição</p></td><td><p>MG</p></td><td><p>3,000</p></td><td><p>1,82</p></td></tr></table>
+| Central Geradora Hidrelétrica | Rio | UF | Potência Habilitada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Acqua | Correntes | MT | 5,000 | 1,90 |
+| Alagoa | Airuoca | MG | 3,000 | 1,82 |
+| Alagoa III | Airuoca | MG | 1,528 | 1,06 |
+| Bonfim | Ribeirão Bonfim | GO | 2,600 | 1,89 |
+| Garcia de Angelina | Garcia | SC | 2,000 | 1,32 |
+| Marombas I | Marombas | SC | 3,265 | 1,63 |
+| Marombas II | Marombas | SC | 1,800 | 0,88 |
+| Maruim | Maruim | SC | 1,000 | 0,50 |
+| Pacífico Mascarenhas | Parauninha | MG | 2,017 | 3,65\*\* |
+| Quilombo | Ribeirão do Quilombo | RJ | 2,929 | 2,06 |
+| Ramada | Antoninha | SC | 3,500 | 1,95 |
+| Ribeirão do Salto | Ribeirão do Salto | GO | 3,000 | 2,20 |
+| Santo Antônio I | Santo Antônio | MT | 3,800 | 3,31 |
+| Serra Negra | Ribeirão da Conceição | MG | 3,000 | 1,82 |
 
 \*\* Garantia física referente a usina considerando as unidades geradoras existentes e a devida ampliação, considerando a substituição de duas unidades geradoras em operação de menor porte por uma única com capacidade de 3,4MW.

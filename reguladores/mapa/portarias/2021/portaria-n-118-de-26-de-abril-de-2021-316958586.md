@@ -21,7 +21,42 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 **Art. 1** - Habilitar os Médicos Veterinários abaixo discriminados para a colheita de material e envio de amostras aos laboratórios credenciados para o diagnóstico de Mormo, observando as normas e dispositivos legais em vigor.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA PRADO ANTUNES DE FARIA</p></td>      <td rowspan="1" colspan="1"><p>37749</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>ANGELO ESTEVÃO SANT ANNA DONADON</p></td>      <td rowspan="1" colspan="1"><p>39401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>ANNA LUIZA FERREIRA FLORENCE VERGUEIRO</p></td>      <td rowspan="1" colspan="1"><p>49737</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>BRUNO JOSÉ FERREIRA NAVARRETE</p></td>      <td rowspan="1" colspan="1"><p>31133</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>CARLOS AUGUSTO COLEVATTI DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>41944</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>CARLOS AURELIO DE ANDRADE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>41171</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>DIEGO MORAIS SAES</p></td>      <td rowspan="1" colspan="1"><p>30788</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>FABRICIO DA SILVA FREITAS</p></td>      <td rowspan="1" colspan="1"><p>51379</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>FELIPE COSTA PINTO</p></td>      <td rowspan="1" colspan="1"><p>44190</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>FLAVIO AUGUSTO SANTOS SILVA</p></td>      <td rowspan="1" colspan="1"><p>52578</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA CRISTINA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>48781</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>GABRYELA BRINHOL SOUZA</p></td>      <td rowspan="1" colspan="1"><p>49411</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>GIOVANNA COSTOLA HORN</p></td>      <td rowspan="1" colspan="1"><p>45829</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO NONATO ESTEVES</p></td>      <td rowspan="1" colspan="1"><p>38566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>ISABELA MARCON DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>51748</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>JEAN MILO DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>47288</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PEDRO MARMOL DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>44770</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>JULIA GIAMPIETRO CHIODEROLLI</p></td>      <td rowspan="1" colspan="1"><p>51695</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>JULIANA BELLO ASSIS</p></td>      <td rowspan="1" colspan="1"><p>46459</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>JULIETTI BEATRIZ GOMES VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>35258</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>LARISSA BOREGIO DOS SANTOS FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>40252</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>NICOLE FIDALGO PARETSIS</p></td>      <td rowspan="1" colspan="1"><p>30742</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>PAMELA MARA CELESTINO SOARES</p></td>      <td rowspan="1" colspan="1"><p>48590</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>RENALDO RIBEIRO GARCIA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>49833</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>RENATA PAGANELLI DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>36287</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO DE MELO MAGNABOSCO</p></td>      <td rowspan="1" colspan="1"><p>46202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>42126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>SAMIR EL JAMEL FILHO</p></td>      <td rowspan="1" colspan="1"><p>23615</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>TAÍS CRISTINA DA SILVA SANCHES</p></td>      <td rowspan="1" colspan="1"><p>41458</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>THAINA DANIEL</p></td>      <td rowspan="1" colspan="1"><p>50959</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>THOMÁZ FILIPE RODRIGUES GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>52651</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>VITOR SOBREIRA PAULINO ESTEVAM</p></td>      <td rowspan="1" colspan="1"><p>39870</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA MORAES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>49810</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>VIVIAN VOLPE SALOMÃO</p></td>      <td rowspan="1" colspan="1"><p>43198</p></td>     </tr>    </tbody>   </table>
+| ORDEM | NOME | CRMV-SP |
+| --- | --- | --- |
+| 01 | ANA PAULA PRADO ANTUNES DE FARIA | 37749 |
+| 02 | ANGELO ESTEVÃO SANT ANNA DONADON | 39401 |
+| 03 | ANNA LUIZA FERREIRA FLORENCE VERGUEIRO | 49737 |
+| 04 | BRUNO JOSÉ FERREIRA NAVARRETE | 31133 |
+| 05 | CARLOS AUGUSTO COLEVATTI DE LIMA | 41944 |
+| 06 | CARLOS AURELIO DE ANDRADE OLIVEIRA | 41171 |
+| 07 | DIEGO MORAIS SAES | 30788 |
+| 08 | FABRICIO DA SILVA FREITAS | 51379 |
+| 09 | FELIPE COSTA PINTO | 44190 |
+| 10 | FLAVIO AUGUSTO SANTOS SILVA | 52578 |
+| 11 | GABRIELA CRISTINA DA SILVA | 48781 |
+| 12 | GABRYELA BRINHOL SOUZA | 49411 |
+| 13 | GIOVANNA COSTOLA HORN | 45829 |
+| 14 | GUSTAVO NONATO ESTEVES | 38566 |
+| 15 | ISABELA MARCON DE LIMA | 51748 |
+| 16 | JEAN MILO DE ANDRADE | 47288 |
+| 17 | JOÃO PEDRO MARMOL DE OLIVEIRA | 44770 |
+| 18 | JULIA GIAMPIETRO CHIODEROLLI | 51695 |
+| 19 | JULIANA BELLO ASSIS | 46459 |
+| 20 | JULIETTI BEATRIZ GOMES VIEIRA | 35258 |
+| 21 | LARISSA BOREGIO DOS SANTOS FERREIRA | 40252 |
+| 22 | NICOLE FIDALGO PARETSIS | 30742 |
+| 23 | PAMELA MARA CELESTINO SOARES | 48590 |
+| 24 | RENALDO RIBEIRO GARCIA JUNIOR | 49833 |
+| 25 | RENATA PAGANELLI DE LIMA | 36287 |
+| 26 | RODRIGO DE MELO MAGNABOSCO | 46202 |
+| 27 | RODRIGO PEREIRA | 42126 |
+| 28 | SAMIR EL JAMEL FILHO | 23615 |
+| 29 | TAÍS CRISTINA DA SILVA SANCHES | 41458 |
+| 30 | THAINA DANIEL | 50959 |
+| 31 | THOMÁZ FILIPE RODRIGUES GONÇALVES | 52651 |
+| 32 | VITOR SOBREIRA PAULINO ESTEVAM | 39870 |
+| 33 | VITÓRIA MORAES PEREIRA | 49810 |
+| 34 | VIVIAN VOLPE SALOMÃO | 43198 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente.
 

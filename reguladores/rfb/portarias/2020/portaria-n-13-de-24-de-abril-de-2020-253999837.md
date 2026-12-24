@@ -31,4 +31,6 @@ SANDRO DE VARGAS SERPA
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Análise e julgamento de processos administrativos fiscais</p></td><td><p>1,00</p></td><td><p>1,34</p></td></tr></table>
+| atividade | Meta | Resultado |
+| --- | --- | --- |
+| Análise e julgamento de processos administrativos fiscais | 1,00 | 1,34 |

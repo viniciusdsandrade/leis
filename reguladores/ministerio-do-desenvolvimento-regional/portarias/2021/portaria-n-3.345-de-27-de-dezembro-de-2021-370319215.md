@@ -23,7 +23,94 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, por procedimento sumário, a Situação de Emergência nos Municípios do Estado da Bahia/BA, conforme municípios relacionados no quadro abaixo, em decorrência de Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4, Decreto Estadual nº 20.994, de 27 de dezembro de 2021, do Governo do Estado da Bahia/BA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Anagé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Angical</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Arataca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Aurelino Leal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Barra do Choça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Barra do Rocha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Belo Campo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Brejões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Brejolândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Buerarema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Caatiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Cachoeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Caetanos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Camacan</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Camamu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Canavieiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Caturama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Coaraci</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Cotegipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Cravolândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Dário Meira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Dom Basílio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Esplanada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Feira de Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Firmino Alves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Floresta Azul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Gandu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Gongogi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Governador Mangabeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Ibicaraí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Ibicuí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Ibipeba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Ibirapitanga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Ibirataia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Ibitiara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Igrapiúna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Iguaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>Ipiaú</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>Itabuna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Itaeté</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Itaju do Colônia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Itapé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Itapetinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Itapitanga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>Itaquara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Itarantim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Itororó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Ituberá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>Jequié</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Jitaúna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Jussari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>Jussiape</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>Lafaiete Coutinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>Laje</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>Livramento de Nossa Senhora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>Manoel Vitorino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>Marcionílio Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>Milagres</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>Nazaré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Nilo Peçanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Nova Canaã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>Pau Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>Piraí do Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Poções</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Potiraguá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>Presidente Jânio Quadros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Presidente Tancredo Neves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Ribeirão do Largo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>Rio de Contas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz da Vitória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>Santa Inês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria da Vitória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Santanópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>São Félix</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Sapeaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>Tabocas do Brejo Velho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Tanhaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Taperoá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Ubaíra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Ubaitaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>Ubatã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>Uruçuca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>Valença</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>Vitória da Conquista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>Wanderley</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>Wenceslau Guimarães</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Anagé |
+| 02 | Angical |
+| 03 | Arataca |
+| 04 | Aurelino Leal |
+| 05 | Barra do Choça |
+| 06 | Barra do Rocha |
+| 07 | Belo Campo |
+| 08 | Brejões |
+| 09 | Brejolândia |
+| 10 | Buerarema |
+| 11 | Caatiba |
+| 12 | Cachoeira |
+| 13 | Caetanos |
+| 14 | Camacan |
+| 15 | Camamu |
+| 16 | Canavieiras |
+| 17 | Caturama |
+| 18 | Coaraci |
+| 19 | Cotegipe |
+| 20 | Cravolândia |
+| 21 | Dário Meira |
+| 22 | Dom Basílio |
+| 23 | Esplanada |
+| 24 | Feira de Santana |
+| 25 | Firmino Alves |
+| 26 | Floresta Azul |
+| 27 | Gandu |
+| 28 | Gongogi |
+| 29 | Governador Mangabeira |
+| 30 | Ibicaraí |
+| 31 | Ibicuí |
+| 32 | Ibipeba |
+| 33 | Ibirapitanga |
+| 34 | Ibirataia |
+| 35 | Ibitiara |
+| 36 | Igrapiúna |
+| 37 | Iguaí |
+| 38 | Ipiaú |
+| 39 | Itabuna |
+| 40 | Itaeté |
+| 41 | Itaju do Colônia |
+| 42 | Itapé |
+| 43 | Itapetinga |
+| 44 | Itapitanga |
+| 45 | Itaquara |
+| 46 | Itarantim |
+| 47 | Itororó |
+| 48 | Ituberá |
+| 49 | Jequié |
+| 50 | Jitaúna |
+| 51 | Jussari |
+| 52 | Jussiape |
+| 53 | Lafaiete Coutinho |
+| 54 | Laje |
+| 55 | Livramento de Nossa Senhora |
+| 56 | Manoel Vitorino |
+| 57 | Marcionílio Souza |
+| 58 | Milagres |
+| 59 | Nazaré |
+| 60 | Nilo Peçanha |
+| 61 | Nova Canaã |
+| 62 | Pau Brasil |
+| 63 | Piraí do Norte |
+| 64 | Poções |
+| 65 | Potiraguá |
+| 66 | Presidente Jânio Quadros |
+| 67 | Presidente Tancredo Neves |
+| 68 | Ribeirão do Largo |
+| 69 | Rio de Contas |
+| 70 | Santa Cruz da Vitória |
+| 71 | Santa Inês |
+| 72 | Santa Maria da Vitória |
+| 73 | Santanópolis |
+| 74 | São Félix |
+| 75 | Sapeaçu |
+| 76 | Tabocas do Brejo Velho |
+| 77 | Tanhaçu |
+| 78 | Taperoá |
+| 79 | Ubaíra |
+| 80 | Ubaitaba |
+| 81 | Ubatã |
+| 82 | Uruçuca |
+| 83 | Valença |
+| 84 | Vitória da Conquista |
+| 85 | Wanderley |
+| 86 | Wenceslau Guimarães |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

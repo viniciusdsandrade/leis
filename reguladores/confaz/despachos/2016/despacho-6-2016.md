@@ -27,7 +27,10 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 006 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>PEDRO HENRIQUE LOPES SOUZA</p> </td> <td> <p>18.017.096/0001-66</p> <p> </p> </td> <td> <p>Avenida Rui Barbosa S/N Quadra 17 Lote 3 Bairro Residencial Tempo Novo Município de Palmeiras de Goiás – GO</p> <p>CEP: 76.190-000</p> </td> </tr><tr><td> <p>E R C DE OLIVEIRA - ME</p> </td> <td> <p>12.952.725/0001-69</p> </td> <td> <p> Rua: Francisco Holanda, Nº 88 - Apto. 1Bairro: Santa Luzia - Limoeiro do Norte - Ceará.CEP.: 62.930-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| PEDRO HENRIQUE LOPES SOUZA | 18.017.096/0001-66 | Avenida Rui Barbosa S/N Quadra 17 Lote 3 Bairro Residencial Tempo Novo Município de Palmeiras de Goiás – GO<br>CEP: 76.190-000 |
+| E R C DE OLIVEIRA - ME | 12.952.725/0001-69 | Rua: Francisco Holanda, Nº 88 - Apto. 1Bairro: Santa Luzia - Limoeiro do Norte - Ceará.CEP.: 62.930-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

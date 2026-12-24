@@ -25,6 +25,9 @@ Publica o Credenciamento das Empresas Fabricantes-Convertedoras de Bobina de Pap
 
 **Nº 055 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>Mix Vinil Indústria e Comércio de Plásticos e Adesivos Ltda.</p> </td> <td> <p>R. Rui Ildefonso Martins Lisboa, nº 654 – CEP: 13082-020 - Campinas – SP</p> </td> <td> <p>72.803.133/0001-07</p> </td> <td> <p>244.776.707.114</p> </td> </tr><tr><td> <p>Novopel Grafica Ltda-ME</p> </td> <td> <p>Av. Domingos Baraldo, 2230 – Novo Horizonte – SP – CEP: 14.960-000</p> </td> <td> <p>67.119.552/0001-94</p> </td> <td> <p>483.015.078.118</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| Mix Vinil Indústria e Comércio de Plásticos e Adesivos Ltda. | R. Rui Ildefonso Martins Lisboa, nº 654 – CEP: 13082-020 - Campinas – SP | 72.803.133/0001-07 | 244.776.707.114 |
+| Novopel Grafica Ltda-ME | Av. Domingos Baraldo, 2230 – Novo Horizonte – SP – CEP: 14.960-000 | 67.119.552/0001-94 | 483.015.078.118 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

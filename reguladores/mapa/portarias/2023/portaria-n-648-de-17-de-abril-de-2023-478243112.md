@@ -23,7 +23,9 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EGRESSO DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>214 - SP</p></td>      <td rowspan="1" colspan="1"><p>Kenji Narita</p></td>      <td rowspan="1" colspan="1"><p>4.989</p></td>      <td rowspan="1" colspan="1"><p>21052.004545/2023-54</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº do processo |
+| --- | --- | --- | --- |
+| 214 - SP | Kenji Narita | 4.989 | 21052.004545/2023-54 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

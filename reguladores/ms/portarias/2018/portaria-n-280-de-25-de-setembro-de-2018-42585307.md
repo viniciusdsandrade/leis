@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.132871/2016-98</p></td><td><p>NOELSY RODRIGUEZ PERALTA</p></td><td><p>1100422</p></td><td><p>RO</p></td><td><p>GOVERNADOR JORGE TEIXEIRA/RO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.132871/2016-98 | NOELSY RODRIGUEZ PERALTA | 1100422 | RO | GOVERNADOR JORGE TEIXEIRA/RO |

@@ -27,14 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UPDI ENGENHARIA DE SISTEMAS LTDA</p> </td> <td> <p>08.981.887/0001-58</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0152016, nome: SOL - Sistema Operacional de Lojas, versão: 16.0, código MD5: BBE2C276AC01BFEE6FB6AFB6523266CA</p> <p>*SOL</p> </td> </tr><tr><td> <p>MEGASUL INFORMÁTICA LTDA</p> </td> <td> <p>80.967.805/0001-48</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0112016, nome: SPDV, versão: 2.4.16.1, código MD5: 0A048640037B60705FC4BC9AB270F64D</p> <p>* CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UPDI ENGENHARIA DE SISTEMAS LTDA | 08.981.887/0001-58 | Laudo de Análise Funcional PAF-ECF número: POL0152016, nome: SOL - Sistema Operacional de Lojas, versão: 16.0, código MD5: BBE2C276AC01BFEE6FB6AFB6523266CA<br>\*SOL |
+| MEGASUL INFORMÁTICA LTDA | 80.967.805/0001-48 | Laudo de Análise Funcional PAF-ECF número: POL0112016, nome: SPDV, versão: 2.4.16.1, código MD5: 0A048640037B60705FC4BC9AB270F64D<br>\* CAIXA |
 
 2\. Fundação Visconde de Cairu –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ANICASSIO SILVA CPF: 07769708796 ME</p> </td> <td> <p>14.556.648.0001.53</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0052016, nome: LojasFacil, versão: 1.1.0.0, código MD5: 5c8410a581ca504b674a21c7b11b6687</p> </td> </tr><tr><td> <p>RONALDO PEREIRA DE SOUSA</p> </td> <td> <p>04.120.012/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0872015, nome: Galileu Lite, versão: 3.00, código MD5: DAE87961AF657DDCEEE3C6FEFB555176 Galileu</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ANICASSIO SILVA CPF: 07769708796 ME | 14.556.648.0001.53 | Laudo de Análise Funcional PAF-ECF número:FVC0052016, nome: LojasFacil, versão: 1.1.0.0, código MD5: 5c8410a581ca504b674a21c7b11b6687 |
+| RONALDO PEREIRA DE SOUSA | 04.120.012/0001-00 | Laudo de Análise Funcional PAF-ECF número:FVC0872015, nome: Galileu Lite, versão: 3.00, código MD5: DAE87961AF657DDCEEE3C6FEFB555176 Galileu |
 
 3\. Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CJ SISTEMAS SOLUÇÕES EM TI LTDA</p> </td> <td> <p>11.01913210001-81</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UN02062016, nome: Dallcon PDV, versão: :1.0.0.0, código MD5: FE379B8E4BBC9AE77B30F8C4FEODFE6B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CJ SISTEMAS SOLUÇÕES EM TI LTDA | 11.01913210001-81 | Laudo de Análise Funcional PAF-ECF número: UN02062016, nome: Dallcon PDV, versão: :1.0.0.0, código MD5: FE379B8E4BBC9AE77B30F8C4FEODFE6B |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

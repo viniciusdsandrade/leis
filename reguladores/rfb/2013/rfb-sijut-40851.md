@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40851/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40851"
-sha256_texto: "f8b245bc9421139ce731f128dfb8f5ac340e9affd74b84a5f17eb1fac9dfccbf"
+sha256_texto: "8baa3d44f841084451972a59b8adb3d7fe373102ed956276366b52f3da738555"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 10, de 5 de abril de 2013
@@ -29,6 +29,12 @@ A COORDENADORA DE TRIBUTOS SOBRE A RENDA, PATRIMÔNIO E OPERAÇÕES FINANCEIRAS,
 
 Março/2013
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Código  			  			</p>  		</td>  		<td>  			<p>Moeda  			  			</p>  		</td>  		<td>  			<p>Cotação  			Compra R$   			</p>  		</td>  		<td>  			<p>Cotação  			Venda R$   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220  			  			</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,0132  			   			</p>  		</td>  		<td>  			<p>2,0138</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978  			  			</p>  		</td>  		<td>  			<p>Euro  			  			</p>  		</td>  		<td>  			<p>2,5843  			  			</p>  		</td>  		<td>  			<p>2,5853  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425  			  			</p>  		</td>  		<td>  			<p>Franco  			Suíço   			</p>  		</td>  		<td>  			<p>2,1252</p>  		</td>  		<td>  			<p>2,1261</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470  			  			</p>  		</td>  		<td>  			<p>Iene  			Japonês   			</p>  		</td>  		<td>  			<p>0,02141</p>  		</td>  		<td>  			<p>0,02142</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540  			  			</p>  		</td>  		<td>  			<p>Libra  			Esterlina   			</p>  		</td>  		<td>  			<p>3,0562  			  			</p>  		</td>  		<td>  			<p>3,0574</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,0132 | 2,0138 |
+| 978 | Euro | 2,5843 | 2,5853 |
+| 425 | Franco Suíço | 2,1252 | 2,1261 |
+| 470 | Iene Japonês | 0,02141 | 0,02142 |
+| 540 | Libra Esterlina | 3,0562 | 3,0574 |
 
 CLAUDIA LUCIA PIMENTEL MARTINS DA SILVA

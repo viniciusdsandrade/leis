@@ -25,11 +25,19 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/PR - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.076.234,80</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.575.334,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.404.100,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.905.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.480.334,80</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.480.334,80</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | VALOR | DESPESAS | VALOR |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 11.076.234,80 | Despesa Corrente | R$ 11.575.334,80 |
+| Receita de Capital | R$ 4.404.100,00 | Despesa de Capital | R$ 3.905.000,00 |
+| Total | R$ 15.480.334,80 | Total | R$ 15.480.334,80 |
 
 CAU/PB - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.628.324,92</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.628.324,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.645.324,92</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.645.324,92</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | VALOR | DESPESAS | VALOR |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 1.628.324,92 | Despesa Corrente | R$ 1.628.324,92 |
+| Receita de Capital | R$ 17.000,00 | Despesa de Capital | R$ 17.000,00 |
+| Total | R$ 1.645.324,92 | Total | R$ 1.645.324,92 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, contados seus efeitos a partir da Deliberação Plenária Ordinária DPOBR n° 0112-02/2021, de 27 de maio de 2021.
 

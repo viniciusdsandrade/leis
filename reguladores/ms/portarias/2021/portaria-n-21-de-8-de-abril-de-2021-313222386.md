@@ -27,4 +27,9 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.031320/2021-75</p></td>      <td rowspan="1" colspan="1"><p>DHERICK DEL PIEIRO PARIENTE</p></td>      <td rowspan="1" colspan="1"><p>1100564</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>MACHADINHO D'OESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.031387/2021-18</p></td>      <td rowspan="1" colspan="1"><p>ELON ALMEIDA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1100565</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>SÃO MIGUEL DO GUAPORE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.031191/2021-15</p></td>      <td rowspan="1" colspan="1"><p>ORLANDO DEL PIEIRO PARIENTE</p></td>      <td rowspan="1" colspan="1"><p>1100566</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>ROLIM DE MOURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.031280/2021-61</p></td>      <td rowspan="1" colspan="1"><p>AFONSO SIQUEIRA FIGUEIRÓ</p></td>      <td rowspan="1" colspan="1"><p>1100563</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PORTO VELHO</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.031320/2021-75 | DHERICK DEL PIEIRO PARIENTE | 1100564 | RO | MACHADINHO D'OESTE |
+| 25000.031387/2021-18 | ELON ALMEIDA SILVA | 1100565 | RO | SÃO MIGUEL DO GUAPORE |
+| 25000.031191/2021-15 | ORLANDO DEL PIEIRO PARIENTE | 1100566 | RO | ROLIM DE MOURA |
+| 25000.031280/2021-61 | AFONSO SIQUEIRA FIGUEIRÓ | 1100563 | RO | PORTO VELHO |

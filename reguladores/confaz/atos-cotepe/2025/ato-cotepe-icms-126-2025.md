@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>GT78 – Identificação dos benefícios fiscais do art. 402 da LC nº 214/2025.</p> </td> <td> <p>Debater, promover estudos e identificar os tipos de incentivos e benefícios fiscais ou financeiro-fiscais concedidos por prazo certo e sob condições; identificar as respectivas formas de apuração das repercussões econômicas decorrentes e propor ajustes nas obrigações acessórias a serem prestadas pelos titulares dos benefícios onerosos, para que nelas conste a demonstração da repercussão econômica sobre cada benefício fiscal ou financeiro-fiscal que lhes foi concedido, nos termos do art. 402 da Lei Complementar nº 214, de 15 de janeiro de 2025.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 42 | GT78 – Identificação dos benefícios fiscais do art. 402 da LC nº 214/2025. | Debater, promover estudos e identificar os tipos de incentivos e benefícios fiscais ou financeiro-fiscais concedidos por prazo certo e sob condições; identificar as respectivas formas de apuração das repercussões econômicas decorrentes e propor ajustes nas obrigações acessórias a serem prestadas pelos titulares dos benefícios onerosos, para que nelas conste a demonstração da repercussão econômica sobre cada benefício fiscal ou financeiro-fiscal que lhes foi concedido, nos termos do art. 402 da Lei Complementar nº 214, de 15 de janeiro de 2025. |
 
 ”.
 

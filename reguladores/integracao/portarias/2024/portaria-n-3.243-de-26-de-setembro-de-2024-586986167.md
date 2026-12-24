@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São Jorge do Patrocínio</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.1</p></td>      <td rowspan="1" colspan="1"><p>095</p></td>      <td rowspan="1" colspan="1"><p>12/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037567/2024-64</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | São Jorge do Patrocínio | Incêndio Florestal - 1.4.1.3.1 | 095 | 12/09/2024 | 59051.037567/2024-64 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

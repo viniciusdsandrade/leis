@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68588/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68588"
-sha256_texto: "569942e450ba252ff4b6376bd460abb67f75c31384485ffa99d12736a81083f2"
+sha256_texto: "1d4341e8d506c43eec554b167f7c5e565b333e64cd37e380eae3fda68cd5df40"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 205, de 15 de outubro de 2015
@@ -31,4 +31,10 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.000012/2015-57</p>  		</td>  		<td>  			<p>0130100/SIANA000118/2015</p>  		</td>  		<td>  			<p>Ana  			Rosa  Surubi Pereira</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720172/2015-16</p>  		</td>  		<td>  			<p>0130100/SIANA000110/2015</p>  		</td>  		<td>  			<p>Silvano  			Ap. Nunes</p>  		</td>  		<td>  			<p>570.368.611-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720171/2015-71</p>  		</td>  		<td>  			<p>0130100/SIANA000107/2015</p>  		</td>  		<td>  			<p>Gustavo  			Moura Sobrinho</p>  		</td>  		<td>  			<p>043.195.281-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720242/2015-36</p>  		</td>  		<td>  			<p>0130100/SIANA000124/2015</p>  		</td>  		<td>  			<p>Antonio  			Vinicius  Pinto Gonçalves</p>  		</td>  		<td>  			<p>049.958.691-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720223/2015-18</p>  		</td>  		<td>  			<p>0130100/EDTSIANA000009/2015</p>  		</td>  		<td>  			<p>Ministério  			da Fazenda</p>  		</td>  		<td>  			<p>00.394.460/0065-06</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.000012/2015-57 | 0130100/SIANA000118/2015 | Ana Rosa Surubi Pereira |  |
+| 02 | 13150.720172/2015-16 | 0130100/SIANA000110/2015 | Silvano Ap. Nunes | 570.368.611-34 |
+| 03 | 13150.720171/2015-71 | 0130100/SIANA000107/2015 | Gustavo Moura Sobrinho | 043.195.281-74 |
+| 04 | 13150.720242/2015-36 | 0130100/SIANA000124/2015 | Antonio Vinicius Pinto Gonçalves | 049.958.691-31 |
+| 05 | 13150.720223/2015-18 | 0130100/EDTSIANA000009/2015 | Ministério da Fazenda | 00.394.460/0065-06 |

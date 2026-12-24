@@ -29,4 +29,37 @@ ALEXANDRE PADILHA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE RELAÇÕES INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>SRI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GAB/SRI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Cerimonial</p></td>      <td rowspan="1" colspan="1"><p>CGCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Agenda</p></td>      <td rowspan="1" colspan="1"><p>CGAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>CGGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Atos Administrativos</p></td>      <td rowspan="1" colspan="1"><p>CGAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>AESP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESCRITÓRIOS REGIONAIS DE REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ESR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>ASCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão Interna</p></td>      <td rowspan="1" colspan="1"><p>CGGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Desenvolvimento Institucional</p></td>      <td rowspan="1" colspan="1"><p>CDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GOVERNANÇA INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>DGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ARTICULAÇÃO GOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>DAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ASSUNTOS FEDERATIVOS</p></td>      <td rowspan="1" colspan="1"><p>SEAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SEAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE APERFEIÇOAMENTO DO PACTO FEDERATIVO</p></td>      <td rowspan="1" colspan="1"><p>DAPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GESTÃO INTERGOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>DGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ACOMPANHAMENTO GOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>SEAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SEAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO DA EXECUÇÃO ORÇAMENTÁRIA</p></td>      <td rowspan="1" colspan="1"><p>DEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Acompanhamento da Execução Orçamentária</p></td>      <td rowspan="1" colspan="1"><p>CGEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ARTICULAÇÃO GOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>DARG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação Governamental</p></td>      <td rowspan="1" colspan="1"><p>CGAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA DO CONSELHO DE DESENVOLVIMENTO ECONÔMICO E SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CDES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/CDESS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ASSUNTOS PARLAMENTARES</p></td>      <td rowspan="1" colspan="1"><p>SEPAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SEPAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO JUNTO AO CONGRESSO NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>DACON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO JUNTO AO SENADO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>DASEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO JUNTO À CÂMARA DOS DEPUTADOS</p></td>      <td rowspan="1" colspan="1"><p>DACAM</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| SECRETARIA DE RELAÇÕES INSTITUCIONAIS | SRI |
+| GABINETE | GAB/SRI |
+| Coordenação-Geral de Cerimonial | CGCE |
+| Coordenação-Geral de Agenda | CGAG |
+| Coordenação-Geral de Gestão Administrativa | CGGA |
+| Coordenação-Geral de Atos Administrativos | CGAA |
+| ASSESSORIA ESPECIAL | AESP |
+| ESCRITÓRIOS REGIONAIS DE REPRESENTAÇÃO | ESR |
+| ASSESSORIA ESPECIAL DE COMUNICAÇÃO SOCIAL | ASCOM |
+| SECRETARIA-EXECUTIVA | SE |
+| Gabinete | GAB/SE |
+| Coordenação-Geral de Gestão Interna | CGGI |
+| Coordenação de Desenvolvimento Institucional | CDI |
+| DIRETORIA DE GOVERNANÇA INSTITUCIONAL | DGI |
+| DIRETORIA DE ARTICULAÇÃO GOVERNAMENTAL | DAG |
+| SECRETARIA ESPECIAL DE ASSUNTOS FEDERATIVOS | SEAF |
+| Gabinete | GAB/SEAF |
+| DIRETORIA DE APERFEIÇOAMENTO DO PACTO FEDERATIVO | DAPF |
+| DIRETORIA DE GESTÃO INTERGOVERNAMENTAL | DGI |
+| SECRETARIA ESPECIAL DE ACOMPANHAMENTO GOVERNAMENTAL | SEAG |
+| Gabinete | GAB/SEAG |
+| DIRETORIA DE ACOMPANHAMENTO DA EXECUÇÃO ORÇAMENTÁRIA | DEO |
+| Coordenação-Geral de Acompanhamento da Execução Orçamentária | CGEO |
+| DIRETORIA DE ARTICULAÇÃO GOVERNAMENTAL | DARG |
+| Coordenação-Geral de Articulação Governamental | CGAG |
+| SECRETARIA-EXECUTIVA DO CONSELHO DE DESENVOLVIMENTO ECONÔMICO E SOCIAL | CDES |
+| Gabinete | GAB/CDESS |
+| SECRETARIA ESPECIAL DE ASSUNTOS PARLAMENTARES | SEPAR |
+| Gabinete | GAB/SEPAR |
+| DIRETORIA DE ACOMPANHAMENTO JUNTO AO CONGRESSO NACIONAL | DACON |
+| DIRETORIA DE ACOMPANHAMENTO JUNTO AO SENADO FEDERAL | DASEN |
+| DIRETORIA DE ACOMPANHAMENTO JUNTO À CÂMARA DOS DEPUTADOS | DACAM |

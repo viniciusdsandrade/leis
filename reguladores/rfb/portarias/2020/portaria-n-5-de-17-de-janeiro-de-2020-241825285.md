@@ -23,7 +23,14 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA, no uso das atr
 
 **Art. 1º** Alterar o horário de atendimento presencial no CAC desta Delegacia e Agências da Receita Federal do Brasil, jurisdicionadas, conforme relação abaixo:
 
-<table><tr></tr><tr><td><p>Delegacia</p></td><td><p>Unidade de atendimento</p></td><td><p>Período de atendimento</p></td><td><p>Horário de atendimento</p></td></tr><tr><td><p>DRF/Varginha</p></td><td><p>CAC -VARGINHA</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Alfenas</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Itajubá</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Lavras</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Pouso Alegre</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF São Lourenço</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr></table>
+| Delegacia | Unidade de atendimento | Período de atendimento | Horário de atendimento |
+| --- | --- | --- | --- |
+| DRF/Varginha | CAC -VARGINHA | 04 horas | 13:00 às 17:00 |
+|  | ARF Alfenas | 04 horas | 13:00 às 17:00 |
+|  | ARF Itajubá | 04 horas | 13:00 às 17:00 |
+|  | ARF Lavras | 04 horas | 13:00 às 17:00 |
+|  | ARF Pouso Alegre | 04 horas | 13:00 às 17:00 |
+|  | ARF São Lourenço | 04 horas | 13:00 às 17:00 |
 
 **Art.2º** Esta Portaria entra em vigor a partir de 10 de fevereiro de 2020
 

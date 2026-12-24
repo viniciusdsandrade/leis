@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65376/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65376"
-sha256_texto: "971c4adacd664bcccf824fc4b62cd7cc7cc5b440d4ee12ce03eb9594675c98c9"
+sha256_texto: "1bb9044cf39426dbda4b49dd22cc20752a4291e5f21494d133ded595d5f728a4"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF05 nº 217, de 15 de junho de 2015
@@ -29,7 +29,11 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 5ª REGIÃO FISCAL, no uso da 
 
 Relação de PER/DCOMP a serem transferidos, temporariamente, da DRF/Lauro de Freitas/BA para a DRF/Feira de Santana/BA:
 
-<table>  	<tr>  		<td>  			<p>Diferenciados:</p>  		</td>  		<td>  			<p>Não  			diferenciados:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22712.57991.251013.1.7.02-3790</p>  		</td>  		<td>  			<p>39279.52220.181212.1.3.57-5200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11867.69445.100912.1.3.02-8427</p>  		</td>  		<td>  			<p>--------</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24074.63899.201213.1.3.02-7643</p>  		</td>  		<td>  			<p>--------”</p>  		</td>  	</tr>  </table>
+| Diferenciados: | Não diferenciados: |
+| --- | --- |
+| 22712.57991.251013.1.7.02-3790 | 39279.52220.181212.1.3.57-5200 |
+| 11867.69445.100912.1.3.02-8427 | -------- |
+| 24074.63899.201213.1.3.02-7643 | --------” |
 
 “
 

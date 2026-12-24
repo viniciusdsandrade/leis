@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43427/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43427/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43427"
-sha256_texto: "531f41954869d189ccc0356b2d5c3ed642825a4d0d79e1924041154affc67db7"
+sha256_texto: "32bf1f87477271c839499a754a4601191bb786c3715c8b9ca00da9c4d656d358"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 170, de 28 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>BONDEZAN E FARIAS CONFECÇÃO    DE ROUPAS LTDA.</p>    </td>    <td>    <p>68.129.725/0001-18</p>    </td>    <td>    <p>19515.720335/2013-07</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| BONDEZAN E FARIAS CONFECÇÃO DE ROUPAS LTDA. | 68.129.725/0001-18 | 19515.720335/2013-07 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

@@ -39,7 +39,13 @@ III - fiscalizar, nos termos do contrato, a manutenção de serviço de atendime
 
 **Art. 3º** O valor da indenização para deslocamento em veículo próprio tratada no art. 33 da Portaria CNMP-PRESI nº 249 de 30 de dezembro de 2020, têm seus valores atualizados nos seguintes termos, constantes do Anexo I da referida norma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>VALOR DA INDENIZAÇÃO PARA DESLOCAMENTO EM VEÍCULO PRÓPRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="4"><p>VALOR POR QUILÔMETRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>de 1 até 250 Km</p></td>      <td rowspan="1" colspan="1"><p>de 251 até 500 Km</p></td>      <td rowspan="1" colspan="1"><p>de 501 até 750 Km</p></td>      <td rowspan="1" colspan="1"><p>De 751 até 1.000 Km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os cargos</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,07</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,22</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,38</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,53</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">VALOR DA INDENIZAÇÃO PARA DESLOCAMENTO EM VEÍCULO PRÓPRIO</td></tr>
+<tr><td></td><td colspan="4">VALOR POR QUILÔMETRO</td></tr>
+<tr><td>CARGO</td><td>de 1 até 250 Km</td><td>de 251 até 500 Km</td><td>de 501 até 750 Km</td><td>De 751 até 1.000 Km</td></tr>
+<tr><td>Todos os cargos</td><td>R$ 3,07</td><td>R$ 3,22</td><td>R$ 3,38</td><td>R$ 3,53</td></tr>
+</table>
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

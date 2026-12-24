@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>BRAGANÇA</p></td><td><p>Hospital Santo Antonio Maria Zaccaria</p></td><td><p>2678403</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>20</p></td><td><p>30</p></td><td><p>960.000,00</p></td><td><p>2.880.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150000 | BRAGANÇA | Hospital Santo Antonio Maria Zaccaria | 2678403 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 20 | 30 | 960.000,00 | 2.880.000,00 |

@@ -29,7 +29,38 @@ Considerando o Ofício SES/AS/SAECA nº 1233/2018, de 16 de novembro de 2018, da
 
 **Art. 1º** Fica redefinido recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação- FAEC, do Estado do Rio de Janeiro, destinado ao custeio da Nefrologia, conforme discriminado no quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Limite anual (R$)</p></td></tr><tr><td><p>330010</p></td><td><p>Angra dos Reis</p></td><td><p>4.618.687,68</p></td></tr><tr><td><p>330020</p></td><td><p>Araruama</p></td><td><p>5.884.634,40</p></td></tr><tr><td><p>330030</p></td><td><p>Barra do Piraí</p></td><td><p>6.280.525,92</p></td></tr><tr><td><p>330040</p></td><td><p>Barra Mansa</p></td><td><p>2.002.598,64</p></td></tr><tr><td><p>330045</p></td><td><p>Belford Roxo</p></td><td><p>14.420.853,84</p></td></tr><tr><td><p>330070</p></td><td><p>Cabo Frio</p></td><td><p>5.381.841,84</p></td></tr><tr><td><p>330100</p></td><td><p>Campos dos Goytacazes</p></td><td><p>11.269.719,00</p></td></tr><tr><td><p>330170</p></td><td><p>Duque de Caxias</p></td><td><p>16.748.472,00</p></td></tr><tr><td><p>330190</p></td><td><p>Itaboraí</p></td><td><p>6.568.651,44</p></td></tr><tr><td><p>330220</p></td><td><p>Itaperuna</p></td><td><p>5.943.851,40</p></td></tr><tr><td><p>330227</p></td><td><p>Japeri</p></td><td><p>5.007.326,40</p></td></tr><tr><td><p>330240</p></td><td><p>Macaé</p></td><td><p>4.045.038,00</p></td></tr><tr><td><p>330250</p></td><td><p>Magé</p></td><td><p>5.808.632,04</p></td></tr><tr><td><p>330320</p></td><td><p>Nilópolis</p></td><td><p>4.381.023,24</p></td></tr><tr><td><p>330330</p></td><td><p>Niterói</p></td><td><p>9.447.387,84</p></td></tr><tr><td><p>330340</p></td><td><p>Nova Friburgo</p></td><td><p>5.086.942,08</p></td></tr><tr><td><p>330350</p></td><td><p>Nova Iguaçu</p></td><td><p>13.516.873,80</p></td></tr><tr><td><p>330390</p></td><td><p>Petrópolis</p></td><td><p>4.690.842,96</p></td></tr><tr><td><p>330414</p></td><td><p>Queimados</p></td><td><p>9.523.004,52</p></td></tr><tr><td><p>330420</p></td><td><p>Resende</p></td><td><p>2.426.659,68</p></td></tr><tr><td><p>330430</p></td><td><p>Rio Bonito</p></td><td><p>4.877.251,08</p></td></tr><tr><td><p>330455</p></td><td><p>Rio de Janeiro</p></td><td><p>103.561.700,64</p></td></tr><tr><td><p>330470</p></td><td><p>Santo Antônio de Pádua</p></td><td><p>4.292.447,16</p></td></tr><tr><td><p>330490</p></td><td><p>São Gonçalo</p></td><td><p>17.808.530,16</p></td></tr><tr><td><p>330510</p></td><td><p>São João de Meriti</p></td><td><p>12.309.347,52</p></td></tr><tr><td><p>330600</p></td><td><p>Três Rios</p></td><td><p>4.152.768,84</p></td></tr><tr><td><p>330610</p></td><td><p>Valença</p></td><td><p>3.652.251,24</p></td></tr><tr><td><p>330620</p></td><td><p>Vassouras</p></td><td><p>1.871.509,80</p></td></tr><tr><td><p>330630</p></td><td><p>Volta Redonda</p></td><td><p>4.533.437,76</p></td></tr><tr><td><p>Total Geral</p></td><td><p>300.112.810,92</p></td></tr></table>
+| IBGE | Município | Limite anual (R$) |
+| --- | --- | --- |
+| 330010 | Angra dos Reis | 4.618.687,68 |
+| 330020 | Araruama | 5.884.634,40 |
+| 330030 | Barra do Piraí | 6.280.525,92 |
+| 330040 | Barra Mansa | 2.002.598,64 |
+| 330045 | Belford Roxo | 14.420.853,84 |
+| 330070 | Cabo Frio | 5.381.841,84 |
+| 330100 | Campos dos Goytacazes | 11.269.719,00 |
+| 330170 | Duque de Caxias | 16.748.472,00 |
+| 330190 | Itaboraí | 6.568.651,44 |
+| 330220 | Itaperuna | 5.943.851,40 |
+| 330227 | Japeri | 5.007.326,40 |
+| 330240 | Macaé | 4.045.038,00 |
+| 330250 | Magé | 5.808.632,04 |
+| 330320 | Nilópolis | 4.381.023,24 |
+| 330330 | Niterói | 9.447.387,84 |
+| 330340 | Nova Friburgo | 5.086.942,08 |
+| 330350 | Nova Iguaçu | 13.516.873,80 |
+| 330390 | Petrópolis | 4.690.842,96 |
+| 330414 | Queimados | 9.523.004,52 |
+| 330420 | Resende | 2.426.659,68 |
+| 330430 | Rio Bonito | 4.877.251,08 |
+| 330455 | Rio de Janeiro | 103.561.700,64 |
+| 330470 | Santo Antônio de Pádua | 4.292.447,16 |
+| 330490 | São Gonçalo | 17.808.530,16 |
+| 330510 | São João de Meriti | 12.309.347,52 |
+| 330600 | Três Rios | 4.152.768,84 |
+| 330610 | Valença | 3.652.251,24 |
+| 330620 | Vassouras | 1.871.509,80 |
+| 330630 | Volta Redonda | 4.533.437,76 |
+| Total Geral | 300.112.810,92 |  |
 
 **Art. 2º** A redefinição não acarretará impacto financeiro para o Ministério da Saúde.
 

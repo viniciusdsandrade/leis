@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68087/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68087/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68087"
-sha256_texto: "8b884c02b4514dcd188cdb0b61a79163de0051072590a6181d860334d8a43020"
+sha256_texto: "180be01263ef6b6030d3804ddce1ec1f26aff4c9fe706ef1987282d9145deb9c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 198, de 21 de setembro de 2015
@@ -31,4 +31,11 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720166/2016-69</p>  		</td>  		<td>  			<p>0130100/SIANA000105/2015</p>  		</td>  		<td>  			<p>Claudinei  			Neves Martins</p>  		</td>  		<td>  			<p>705.534.171-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720204/2015-83</p>  		</td>  		<td>  			<p>0130100/EDTSIANA000008/2015</p>  		</td>  		<td>  			<p>Ministerio  			da Fazenda</p>  		</td>  		<td>  			<p>00.394.460/0065-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720072/2015-90</p>  		</td>  		<td>  			<p>0130100/SIANA000075/2015</p>  		</td>  		<td>  			<p>Macaria  			LLanto Mamani</p>  		</td>  		<td>  			<p>737.290.861-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720198/2015-64</p>  		</td>  		<td>  			<p>0130100/SIANA000114/2015</p>  		</td>  		<td>  			<p>José  			Linhares de Oliveira</p>  		</td>  		<td>  			<p>002.906.851-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720198/2015-64</p>  		</td>  		<td>  			<p>0130100/SIANA000114/2015</p>  		</td>  		<td>  			<p>Sergio  			Antonio Santana</p>  		</td>  		<td>  			<p>383.607.991-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.720200/2015-03</p>  		</td>  		<td>  			<p>0130100/SIANA000115/2015</p>  		</td>  		<td>  			<p>Sergio  			Antonio Santana</p>  		</td>  		<td>  			<p>383.607.991-72</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720166/2016-69 | 0130100/SIANA000105/2015 | Claudinei Neves Martins | 705.534.171-00 |
+| 02 | 13150.720204/2015-83 | 0130100/EDTSIANA000008/2015 | Ministerio da Fazenda | 00.394.460/0065-06 |
+| 03 | 13150.720072/2015-90 | 0130100/SIANA000075/2015 | Macaria LLanto Mamani | 737.290.861-20 |
+| 04 | 13150.720198/2015-64 | 0130100/SIANA000114/2015 | José Linhares de Oliveira | 002.906.851-76 |
+| 05 | 13150.720198/2015-64 | 0130100/SIANA000114/2015 | Sergio Antonio Santana | 383.607.991-72 |
+| 06 | 13150.720200/2015-03 | 0130100/SIANA000115/2015 | Sergio Antonio Santana | 383.607.991-72 |

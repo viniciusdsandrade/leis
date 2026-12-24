@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52358/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52358/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52358"
-sha256_texto: "4e5034228e616146d04971000bf8f9feca35d494ad0aed139fc636ca437bf93e"
+sha256_texto: "5c5744e17d1a8a91702b3519ca30ec92827315734ee7565d9668892fa2b06315"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 69, de 6 de maio de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por inexistência de fato conforme disposto no artigo 27, inciso II, letra “a”, da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>CONNECT MUSIC IMPORTADORA E COMERCIAL DE EQUIPAMENTO    DE SOM  E LUZ  LTDA</p>    </td>    <td>    <p>09.014.224/0001-27</p>    </td>    <td>    <p>10907.720868/2013-01</p>    </td>   </tr>   <tr>    <td>    <p>GMD COSMÉTICOS E PERFUMARIA LTDA - ME</p>    </td>    <td>    <p>13.167.147/0001-12</p>    </td>    <td>    <p>10907.721116/2013-59</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CONNECT MUSIC IMPORTADORA E COMERCIAL DE EQUIPAMENTO DE SOM E LUZ LTDA | 09.014.224/0001-27 | 10907.720868/2013-01 |
+| GMD COSMÉTICOS E PERFUMARIA LTDA - ME | 13.167.147/0001-12 | 10907.721116/2013-59 |
 
 ARTHUR CEZAR ROCHA CAZELLA

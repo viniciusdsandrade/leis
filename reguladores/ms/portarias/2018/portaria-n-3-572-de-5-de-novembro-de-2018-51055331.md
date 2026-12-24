@@ -53,4 +53,126 @@ GILBERTO OCCHI
 
 MUNICÍPIOS CREDENCIADOS - AGENTE COMUNITÁRIO DE SAÚDE
 
-<table><tr></tr><tr><td><p>Anexo - I</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>AL</p></td><td><p>270140</p></td><td><p>Campo Alegre</p></td><td><p>10</p></td><td><p>105</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>Major Isidoro</p></td><td><p>4</p></td><td><p>48</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>Maragogi</p></td><td><p>6</p></td><td><p>69</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - II</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>AM</p></td><td><p>130008</p></td><td><p>Anamã</p></td><td><p>7</p></td><td><p>34</p></td></tr><tr><td><p>AM</p></td><td><p>130068</p></td><td><p>Boa Vista do Ramos</p></td><td><p>5</p></td><td><p>47</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td><td><p>6</p></td><td><p>150</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - III</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>BA</p></td><td><p>291005</p></td><td><p>Dias d'Ávila</p></td><td><p>36</p></td><td><p>131</p></td></tr><tr><td><p>BA</p></td><td><p>293300</p></td><td><p>Valente</p></td><td><p>6</p></td><td><p>62</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - IV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>ES</p></td><td><p>320501</p></td><td><p>Sooretama</p></td><td><p>9</p></td><td><p>61</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - V</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>GO</p></td><td><p>520490</p></td><td><p>Campos Belos</p></td><td><p>1</p></td><td><p>47</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>Formosa</p></td><td><p>9</p></td><td><p>150</p></td></tr><tr><td><p>GO</p></td><td><p>520890</p></td><td><p>Goiás</p></td><td><p>15</p></td><td><p>61</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>Maurilândia</p></td><td><p>16</p></td><td><p>33</p></td></tr><tr><td><p>GO</p></td><td><p>521400</p></td><td><p>Mozarlândia</p></td><td><p>4</p></td><td><p>29</p></td></tr><tr><td><p>GO</p></td><td><p>522015</p></td><td><p>São Luíz do Norte</p></td><td><p>2</p></td><td><p>12</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - VI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>Caxias</p></td><td><p>41</p></td><td><p>384</p></td></tr><tr><td><p>MA</p></td><td><p>210340</p></td><td><p>Coelho Neto</p></td><td><p>5</p></td><td><p>127</p></td></tr><tr><td><p>MA</p></td><td><p>210440</p></td><td><p>Gonçalves Dias</p></td><td><p>2</p></td><td><p>54</p></td></tr><tr><td><p>MA</p></td><td><p>210830</p></td><td><p>Penalva</p></td><td><p>15</p></td><td><p>110</p></td></tr><tr><td><p>MA</p></td><td><p>210860</p></td><td><p>Pinheiro</p></td><td><p>23</p></td><td><p>193</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - VII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>MG</p></td><td><p>310190</p></td><td><p>Alpinópolis</p></td><td><p>3</p></td><td><p>34</p></td></tr><tr><td><p>MG</p></td><td><p>310640</p></td><td><p>Belo Vale</p></td><td><p>1</p></td><td><p>19</p></td></tr><tr><td><p>MG</p></td><td><p>310700</p></td><td><p>Biquinhas</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>MG</p></td><td><p>312510</p></td><td><p>Extrema</p></td><td><p>12</p></td><td><p>83</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>12</p></td><td><p>352</p></td></tr><tr><td><p>MG</p></td><td><p>316290</p></td><td><p>São João Nepomuceno</p></td><td><p>8</p></td><td><p>38</p></td></tr><tr><td><p>MG</p></td><td><p>316330</p></td><td><p>São José do Divino</p></td><td><p>1</p></td><td><p>10</p></td></tr><tr><td><p>MG</p></td><td><p>316510</p></td><td><p>São Tomás de Aquino</p></td><td><p>5</p></td><td><p>18</p></td></tr><tr><td><p>MG</p></td><td><p>317043</p></td><td><p>União de Minas</p></td><td><p>2</p></td><td><p>11</p></td></tr><tr><td><p>Anexo - VIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>MT</p></td><td><p>510060</p></td><td><p>Alto Taquari</p></td><td><p>7</p></td><td><p>22</p></td></tr><tr><td><p>MT</p></td><td><p>510454</p></td><td><p>Itanhangá</p></td><td><p>5</p></td><td><p>16</p></td></tr><tr><td><p>MT</p></td><td><p>510677</p></td><td><p>Porto Alegre do Norte</p></td><td><p>7</p></td><td><p>34</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - IX</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>PA</p></td><td><p>150080</p></td><td><p>Ananindeua</p></td><td><p>411</p></td><td><p>1211</p></td></tr><tr><td><p>PA</p></td><td><p>150085</p></td><td><p>Anapu</p></td><td><p>12</p></td><td><p>80</p></td></tr><tr><td><p>PA</p></td><td><p>150175</p></td><td><p>Brejo Grande do Araguaia</p></td><td><p>7</p></td><td><p>21</p></td></tr><tr><td><p>PA</p></td><td><p>150345</p></td><td><p>Ipixuna do Pará</p></td><td><p>76</p></td><td><p>156</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - X</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>PB</p></td><td><p>250700</p></td><td><p>Itaporanga</p></td><td><p>1</p></td><td><p>59</p></td></tr><tr><td><p>PB</p></td><td><p>251675</p></td><td><p>Tenório</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>PE</p></td><td><p>261060</p></td><td><p>Paudalho</p></td><td><p>15</p></td><td><p>124</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>PR</p></td><td><p>410030</p></td><td><p>Agudos do Sul</p></td><td><p>4</p></td><td><p>18</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>Cascavel</p></td><td><p>100</p></td><td><p>307</p></td></tr><tr><td><p>PR</p></td><td><p>410630</p></td><td><p>Corbélia</p></td><td><p>6</p></td><td><p>39</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>Maringá</p></td><td><p>16</p></td><td><p>366</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>Pinhais</p></td><td><p>100</p></td><td><p>186</p></td></tr><tr><td><p>PR</p></td><td><p>412080</p></td><td><p>Quatro Barras</p></td><td><p>3</p></td><td><p>51</p></td></tr><tr><td><p>PR</p></td><td><p>412820</p></td><td><p>União da Vitória</p></td><td><p>4</p></td><td><p>58</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>Maricá</p></td><td><p>162</p></td><td><p>267</p></td></tr><tr><td><p>RJ</p></td><td><p>330452</p></td><td><p>Rio das Ostras</p></td><td><p>90</p></td><td><p>115</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XIV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>RR</p></td><td><p>140045</p></td><td><p>Pacaraima</p></td><td><p>10</p></td><td><p>38</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>RS</p></td><td><p>430010</p></td><td><p>Agudo</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>RS</p></td><td><p>430210</p></td><td><p>Bento Gonçalves</p></td><td><p>12</p></td><td><p>63</p></td></tr><tr><td><p>RS</p></td><td><p>430280</p></td><td><p>Caçapava do Sul</p></td><td><p>3</p></td><td><p>46</p></td></tr><tr><td><p>RS</p></td><td><p>430605</p></td><td><p>Cristal</p></td><td><p>1</p></td><td><p>14</p></td></tr><tr><td><p>RS</p></td><td><p>431053</p></td><td><p>Itaara</p></td><td><p>4</p></td><td><p>8</p></td></tr><tr><td><p>RS</p></td><td><p>431306</p></td><td><p>Nova Hartz</p></td><td><p>6</p></td><td><p>24</p></td></tr><tr><td><p>RS</p></td><td><p>431405</p></td><td><p>Parobé</p></td><td><p>11</p></td><td><p>39</p></td></tr><tr><td><p>RS</p></td><td><p>431670</p></td><td><p>Santa Bárbara do Sul</p></td><td><p>4</p></td><td><p>16</p></td></tr><tr><td><p>RS</p></td><td><p>431760</p></td><td><p>Santo Antônio da Patrulha</p></td><td><p>3</p></td><td><p>49</p></td></tr><tr><td><p>RS</p></td><td><p>431880</p></td><td><p>São Lourenço do Sul</p></td><td><p>18</p></td><td><p>78</p></td></tr><tr><td><p>RS</p></td><td><p>432055</p></td><td><p>Sertão Santana</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>RS</p></td><td><p>432067</p></td><td><p>Sinimbu</p></td><td><p>1</p></td><td><p>18</p></td></tr><tr><td><p>RS</p></td><td><p>432270</p></td><td><p>Vera Cruz</p></td><td><p>3</p></td><td><p>33</p></td></tr><tr><td><p>RS</p></td><td><p>432330</p></td><td><p>Vila Flores</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XVI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>SC</p></td><td><p>420245</p></td><td><p>Bombinhas</p></td><td><p>1</p></td><td><p>28</p></td></tr><tr><td><p>SC</p></td><td><p>420510</p></td><td><p>Dona Emma</p></td><td><p>1</p></td><td><p>10</p></td></tr><tr><td><p>SC</p></td><td><p>420750</p></td><td><p>Indaial</p></td><td><p>48</p></td><td><p>89</p></td></tr><tr><td><p>SC</p></td><td><p>421635</p></td><td><p>São João do Itaperiú</p></td><td><p>1</p></td><td><p>9</p></td></tr><tr><td><p>SC</p></td><td><p>421800</p></td><td><p>Tijucas</p></td><td><p>3</p></td><td><p>68</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XVII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>SE</p></td><td><p>280690</p></td><td><p>São Francisco</p></td><td><p>2</p></td><td><p>9</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XVIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS - Novo Credenciamento</p></td><td><p>ACS - Final</p></td></tr><tr><td><p>SP</p></td><td><p>350460</p></td><td><p>Bady Bassitt</p></td><td><p>3</p></td><td><p>37</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>Bauru</p></td><td><p>54</p></td><td><p>132</p></td></tr><tr><td><p>SP</p></td><td><p>351120</p></td><td><p>Catiguá</p></td><td><p>11</p></td><td><p>19</p></td></tr><tr><td><p>SP</p></td><td><p>352410</p></td><td><p>Ituverava</p></td><td><p>4</p></td><td><p>57</p></td></tr><tr><td><p>SP</p></td><td><p>352570</p></td><td><p>José Bonifácio</p></td><td><p>59</p></td><td><p>90</p></td></tr><tr><td><p>SP</p></td><td><p>352870</p></td><td><p>Marabá Paulista</p></td><td><p>4</p></td><td><p>14</p></td></tr><tr><td><p>SP</p></td><td><p>352920</p></td><td><p>Martinópolis</p></td><td><p>10</p></td><td><p>56</p></td></tr><tr><td><p>SP</p></td><td><p>352950</p></td><td><p>Mendonça</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>SP</p></td><td><p>353286</p></td><td><p>Nova Castilho</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>353475</p></td><td><p>Ouroeste</p></td><td><p>3</p></td><td><p>24</p></td></tr><tr><td><p>SP</p></td><td><p>353670</p></td><td><p>Pederneiras</p></td><td><p>35</p></td><td><p>63</p></td></tr><tr><td><p>SP</p></td><td><p>354530</p></td><td><p>Salto de Pirapora</p></td><td><p>42</p></td><td><p>102</p></td></tr><tr><td><p>SP</p></td><td><p>354900</p></td><td><p>São Francisco</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>Taguaí</p></td><td><p>6</p></td><td><p>23</p></td></tr><tr><td><p>SP</p></td><td><p>355600</p></td><td><p>Urupês</p></td><td><p>26</p></td><td><p>31</p></td></tr><tr><td><p>SP</p></td><td><p>355610</p></td><td><p>Valentim Gentil</p></td><td><p>3</p></td><td><p>32</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>Votuporanga</p></td><td><p>101</p></td><td><p>230</p></td></tr></table>
+| Anexo - I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| AL | 270140 | Campo Alegre | 10 | 105 |
+| AL | 270440 | Major Isidoro | 4 | 48 |
+| AL | 270450 | Maragogi | 6 | 69 |
+| Anexo - II |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| AM | 130008 | Anamã | 7 | 34 |
+| AM | 130068 | Boa Vista do Ramos | 5 | 47 |
+| AM | 130270 | Manicoré | 6 | 150 |
+| Anexo - III |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| BA | 291005 | Dias d'Ávila | 36 | 131 |
+| BA | 293300 | Valente | 6 | 62 |
+| Anexo - IV |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| ES | 320501 | Sooretama | 9 | 61 |
+| Anexo - V |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| GO | 520490 | Campos Belos | 1 | 47 |
+| GO | 520800 | Formosa | 9 | 150 |
+| GO | 520890 | Goiás | 15 | 61 |
+| GO | 521300 | Maurilândia | 16 | 33 |
+| GO | 521400 | Mozarlândia | 4 | 29 |
+| GO | 522015 | São Luíz do Norte | 2 | 12 |
+| Anexo - VI |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| MA | 210300 | Caxias | 41 | 384 |
+| MA | 210340 | Coelho Neto | 5 | 127 |
+| MA | 210440 | Gonçalves Dias | 2 | 54 |
+| MA | 210830 | Penalva | 15 | 110 |
+| MA | 210860 | Pinheiro | 23 | 193 |
+| Anexo - VII |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| MG | 310190 | Alpinópolis | 3 | 34 |
+| MG | 310640 | Belo Vale | 1 | 19 |
+| MG | 310700 | Biquinhas | 1 | 7 |
+| MG | 312510 | Extrema | 12 | 83 |
+| MG | 312770 | Governador Valadares | 12 | 352 |
+| MG | 316290 | São João Nepomuceno | 8 | 38 |
+| MG | 316330 | São José do Divino | 1 | 10 |
+| MG | 316510 | São Tomás de Aquino | 5 | 18 |
+| MG | 317043 | União de Minas | 2 | 11 |
+| Anexo - VIII |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| MT | 510060 | Alto Taquari | 7 | 22 |
+| MT | 510454 | Itanhangá | 5 | 16 |
+| MT | 510677 | Porto Alegre do Norte | 7 | 34 |
+| Anexo - IX |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| PA | 150080 | Ananindeua | 411 | 1211 |
+| PA | 150085 | Anapu | 12 | 80 |
+| PA | 150175 | Brejo Grande do Araguaia | 7 | 21 |
+| PA | 150345 | Ipixuna do Pará | 76 | 156 |
+| Anexo - X |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| PB | 250700 | Itaporanga | 1 | 59 |
+| PB | 251675 | Tenório | 1 | 7 |
+| Anexo - XI |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| PE | 261060 | Paudalho | 15 | 124 |
+| Anexo - XII |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| PR | 410030 | Agudos do Sul | 4 | 18 |
+| PR | 410480 | Cascavel | 100 | 307 |
+| PR | 410630 | Corbélia | 6 | 39 |
+| PR | 411520 | Maringá | 16 | 366 |
+| PR | 411915 | Pinhais | 100 | 186 |
+| PR | 412080 | Quatro Barras | 3 | 51 |
+| PR | 412820 | União da Vitória | 4 | 58 |
+| Anexo - XIII |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| RJ | 330270 | Maricá | 162 | 267 |
+| RJ | 330452 | Rio das Ostras | 90 | 115 |
+| Anexo - XIV |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| RR | 140045 | Pacaraima | 10 | 38 |
+| Anexo - XV |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| RS | 430010 | Agudo | 2 | 6 |
+| RS | 430210 | Bento Gonçalves | 12 | 63 |
+| RS | 430280 | Caçapava do Sul | 3 | 46 |
+| RS | 430605 | Cristal | 1 | 14 |
+| RS | 431053 | Itaara | 4 | 8 |
+| RS | 431306 | Nova Hartz | 6 | 24 |
+| RS | 431405 | Parobé | 11 | 39 |
+| RS | 431670 | Santa Bárbara do Sul | 4 | 16 |
+| RS | 431760 | Santo Antônio da Patrulha | 3 | 49 |
+| RS | 431880 | São Lourenço do Sul | 18 | 78 |
+| RS | 432055 | Sertão Santana | 3 | 6 |
+| RS | 432067 | Sinimbu | 1 | 18 |
+| RS | 432270 | Vera Cruz | 3 | 33 |
+| RS | 432330 | Vila Flores | 1 | 8 |
+| Anexo - XVI |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| SC | 420245 | Bombinhas | 1 | 28 |
+| SC | 420510 | Dona Emma | 1 | 10 |
+| SC | 420750 | Indaial | 48 | 89 |
+| SC | 421635 | São João do Itaperiú | 1 | 9 |
+| SC | 421800 | Tijucas | 3 | 68 |
+| Anexo - XVII |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| SE | 280690 | São Francisco | 2 | 9 |
+| Anexo - XVIII |  |  |  |  |
+| UF | IBGE | Município | ACS - Novo Credenciamento | ACS - Final |
+| SP | 350460 | Bady Bassitt | 3 | 37 |
+| SP | 350600 | Bauru | 54 | 132 |
+| SP | 351120 | Catiguá | 11 | 19 |
+| SP | 352410 | Ituverava | 4 | 57 |
+| SP | 352570 | José Bonifácio | 59 | 90 |
+| SP | 352870 | Marabá Paulista | 4 | 14 |
+| SP | 352920 | Martinópolis | 10 | 56 |
+| SP | 352950 | Mendonça | 2 | 13 |
+| SP | 353286 | Nova Castilho | 1 | 3 |
+| SP | 353475 | Ouroeste | 3 | 24 |
+| SP | 353670 | Pederneiras | 35 | 63 |
+| SP | 354530 | Salto de Pirapora | 42 | 102 |
+| SP | 354900 | São Francisco | 1 | 7 |
+| SP | 355300 | Taguaí | 6 | 23 |
+| SP | 355600 | Urupês | 26 | 31 |
+| SP | 355610 | Valentim Gentil | 3 | 32 |
+| SP | 355710 | Votuporanga | 101 | 230 |

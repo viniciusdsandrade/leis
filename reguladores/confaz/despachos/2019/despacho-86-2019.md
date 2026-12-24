@@ -27,24 +27,34 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – FUNDESTE
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Fusion Sistemas Ltda Me</p> <p>Rua André Lunardi, 1284, Sala 206, Centro</p> <p>Xaxim/SC</p> <p>CEP: 89.820-000</p> </td> <td> <p>19.962.666/0001-59</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3332019</p> <p>Nome: FusionPDV</p> <p>Versão: 3.0.0.0</p> <p>Código MD5: 099F46CAD5D2DB52814388AE8C400A52</p> <p>Data do término da análise: 04/11/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Fusion Sistemas Ltda Me<br>Rua André Lunardi, 1284, Sala 206, Centro<br>Xaxim/SC<br>CEP: 89.820-000 | 19.962.666/0001-59 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3332019<br>Nome: FusionPDV<br>Versão: 3.0.0.0<br>Código MD5: 099F46CAD5D2DB52814388AE8C400A52<br>Data do término da análise: 04/11/2019 |
 
 b) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PAIO &amp; ARFELLI Ltda - ME</p> <p>Rua Mamore, 251, Vila Nova</p> <p>Londrina/PR</p> <p>CEP: 86.025-520</p> </td> <td> <p>08.740.505/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0192019</p> <p>Nome: FARPDV</p> <p>Versão: 1.0.142</p> <p>Código MD5: 2E5E9C421FAE26C7769E84D34FAC0F8B</p> <p>Data do término da análise: 31/10/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PAIO &amp; ARFELLI Ltda - ME<br>Rua Mamore, 251, Vila Nova<br>Londrina/PR<br>CEP: 86.025-520 | 08.740.505/0001-02 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0192019<br>Nome: FARPDV<br>Versão: 1.0.142<br>Código MD5: 2E5E9C421FAE26C7769E84D34FAC0F8B<br>Data do término da análise: 31/10/2019 |
 
 c) Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Linx Sistemas e Consultoria Ltda</p> <p>Avenida Doutora Ruth Cardoso, 7221, 4º, 5º, 6º, 7º, 13º e 14º And., Pinheiros</p> <p>São Paulo/SP</p> <p>CEP: 05.425-902</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0082019</p> <p>Nome: COMMERCE PDV</p> <p>Versão: 201910-IPE</p> <p>Código MD5: 990a934c3a738c64b6bc20be4d3a82d6</p> <p>Data do término da análise: 16/10/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda<br>Avenida Doutora Ruth Cardoso, 7221, 4º, 5º, 6º, 7º, 13º e 14º And., Pinheiros<br>São Paulo/SP<br>CEP: 05.425-902 | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0082019<br>Nome: COMMERCE PDV<br>Versão: 201910-IPE<br>Código MD5: 990a934c3a738c64b6bc20be4d3a82d6<br>Data do término da análise: 16/10/2019 |
 
 d) Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALO Kids Comercio de Artigos Infantis Ltda.</p> <p>Rua Doutor Seidel, 120, Galpão A, Vila Leopoldina</p> <p>São Paulo/SP</p> <p>CEP: 05.315-000</p> </td> <td> <p>11.928.659/0006-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0112019</p> <p>Nome: ALOBBPAFECF</p> <p>Versão: 5.09</p> <p>Código MD5: 4D0B8EDA8B21E4D6129940E2DD65B665</p> <p>Data do término da análise: 01/11/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALO Kids Comercio de Artigos Infantis Ltda.<br>Rua Doutor Seidel, 120, Galpão A, Vila Leopoldina<br>São Paulo/SP<br>CEP: 05.315-000 | 11.928.659/0006-33 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0112019<br>Nome: ALOBBPAFECF<br>Versão: 5.09<br>Código MD5: 4D0B8EDA8B21E4D6129940E2DD65B665<br>Data do término da análise: 01/11/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Dessis Informática Ltda - EPP</p> <p>Rua José Marangoni, 380, Cx. Postal 417, Vila Nova</p> <p>Jaraguá do Sul/SC</p> <p>CEP: 89.259-500</p> </td> <td> <p>00.491.237/0001-12</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0122019</p> <p>Nome: Balcão</p> <p>Versão: 3.8</p> <p>Código MD5: 71ce1530607e4f48d15efafcb25e3a05</p> <p>Data do término da análise: 06/11/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dessis Informática Ltda - EPP<br>Rua José Marangoni, 380, Cx. Postal 417, Vila Nova<br>Jaraguá do Sul/SC<br>CEP: 89.259-500 | 00.491.237/0001-12 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0122019<br>Nome: Balcão<br>Versão: 3.8<br>Código MD5: 71ce1530607e4f48d15efafcb25e3a05<br>Data do término da análise: 06/11/2019 |
 
 BRUNO PESSANHA NEGRIS

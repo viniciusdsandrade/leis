@@ -31,7 +31,9 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>Pegaspargase</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 82 | Pegaspargase |
 
 ”.
 

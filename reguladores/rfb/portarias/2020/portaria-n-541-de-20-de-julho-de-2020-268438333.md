@@ -59,4 +59,18 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 Anexo Único
 
-<table><tr></tr><tr><td><p>Equipes Regionais Especializadas - ERESP/Demac/RJO</p></td></tr><tr><td><p>Equipe de Fiscalização EQFIS 1/Demac/RJO</p></td></tr><tr><td><p>Equipe de Fiscalização EQFIS 2/Demac/RJO</p></td></tr><tr><td><p>Equipe de Fiscalização EQFIS 3/Demac/RJO</p></td></tr><tr><td><p>Equipe de Fiscalização EQFIS 4/Demac/RJO</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal EQPAC 1/Demac/RJO</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal EQPAC 2/Demac/RJO</p></td></tr><tr><td><p>Equipe de Monitoramento dos Maiores Contribuintes EQMAC/Demac/RJO</p></td></tr></table>
+Equipes Regionais Especializadas - ERESP/Demac/RJO
+
+Equipe de Fiscalização EQFIS 1/Demac/RJO
+
+Equipe de Fiscalização EQFIS 2/Demac/RJO
+
+Equipe de Fiscalização EQFIS 3/Demac/RJO
+
+Equipe de Fiscalização EQFIS 4/Demac/RJO
+
+Equipe de Programação, Avaliação e Controle da Atividade Fiscal EQPAC 1/Demac/RJO
+
+Equipe de Programação, Avaliação e Controle da Atividade Fiscal EQPAC 2/Demac/RJO
+
+Equipe de Monitoramento dos Maiores Contribuintes EQMAC/Demac/RJO

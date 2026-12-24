@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS EMAD</p></td><td><p>Nº DE EMAD 1</p></td><td><p>VALOR CUSTEIO R$ ANO TOTAL</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>98818</p></td><td><p>1</p></td><td><p>600.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>15172</p></td><td><p>1</p></td><td><p>600.000,00</p></td></tr><tr><td><p>500660</p></td><td><p>MS</p></td><td><p>PONTA PORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>18863</p></td><td><p>1</p></td><td><p>600.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3</p></td><td><p>1.800.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | Nº PROPOSTA SAIPS EMAD | Nº DE EMAD 1 | VALOR CUSTEIO R$ ANO TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| 500270 | MS | CAMPO GRANDE | MUNICIPAL | 98818 | 1 | 600.000,00 |
+|  |  |  |  | 15172 | 1 | 600.000,00 |
+| 500660 | MS | PONTA PORÃ | MUNICIPAL | 18863 | 1 | 600.000,00 |
+| TOTAL | 3 | 1.800.000,00 |  |  |  |  |

@@ -25,6 +25,8 @@ Em 09 de julho de 2015
 
 **Nº 131 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>M. J. EQUIPAMENTOS DE INFORMATICA LTDA</p> </td> <td> <p> </p> <p> </p> <p>22.332.626/0001-38</p> </td> <td> <p>Rua Tibúrcio Cavalcante, Nº 2569, Sala 01 Dionísio Torres. Fortaleza – CE  CEP: 60.125-101</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| M. J. EQUIPAMENTOS DE INFORMATICA LTDA | 22.332.626/0001-38 | Rua Tibúrcio Cavalcante, Nº 2569, Sala 01 Dionísio Torres. Fortaleza – CE CEP: 60.125-101 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

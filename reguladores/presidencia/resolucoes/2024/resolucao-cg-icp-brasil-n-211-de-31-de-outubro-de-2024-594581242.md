@@ -117,7 +117,18 @@ OM-BR
 
 Tabela 3 - OID de PC na ICP-Brasil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Certificado</p></td>      <td rowspan="1" colspan="1"><p>OID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A3</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.3.<em>n</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A4</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.4.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE-S</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.201.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE-H</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.202.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>T3</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.303.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>T4</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.304.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AE-S</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.401.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AE-H</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.402.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CF-e-SAT</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.500.n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OM-BR</p></td>      <td rowspan="1" colspan="1"><p>2.16.76.1.2.550.n</p></td>     </tr>    </tbody>   </table>
+| Tipo de Certificado | OID |
+| --- | --- |
+| A3 | 2.16.76.1.2.3.*n* |
+| A4 | 2.16.76.1.2.4.n |
+| SE-S | 2.16.76.1.2.201.n |
+| SE-H | 2.16.76.1.2.202.n |
+| T3 | 2.16.76.1.2.303.n |
+| T4 | 2.16.76.1.2.304.n |
+| AE-S | 2.16.76.1.2.401.n |
+| AE-H | 2.16.76.1.2.402.n |
+| A CF-e-SAT | 2.16.76.1.2.500.n |
+| OM-BR | 2.16.76.1.2.550.n |
 
 1.3 Participantes da ICP-Brasil
 
@@ -155,7 +166,12 @@ Tabela 3 - OID de PC na ICP-Brasil
 
 Tabela 4 - Mídias Armazenadoras de Chaves Criptográficas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Certificado</p></td>      <td rowspan="1" colspan="1"><p>Mídia Armazenadora de Chave Criptográfica (Requisitos Mínimos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE-S e AE-S</p></td>      <td rowspan="1" colspan="1"><p>Repositório protegido por senha e/ou identificação biométrica, cifrado por software na forma definida acima.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A3, A4, SE-H, T3, T4, AE-H e OM-BR</p></td>      <td rowspan="1" colspan="1"><p>Hardwarecriptográfico, homologado junto à ICP-Brasil ou com certificação INMETRO.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CF-e-SAT</p></td>      <td rowspan="1" colspan="1"><p>Hardware criptográfico.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OM-BR</p></td>      <td rowspan="1" colspan="1"><p>Hardware criptográfico, homologado junto à ICP-Brasil ou com certificação INMETRO.</p></td>     </tr>    </tbody>   </table>
+| Tipo de Certificado | Mídia Armazenadora de Chave Criptográfica (Requisitos Mínimos) |
+| --- | --- |
+| SE-S e AE-S | Repositório protegido por senha e/ou identificação biométrica, cifrado por software na forma definida acima. |
+| A3, A4, SE-H, T3, T4, AE-H e OM-BR | Hardwarecriptográfico, homologado junto à ICP-Brasil ou com certificação INMETRO. |
+| A CF-e-SAT | Hardware criptográfico. |
+| OM-BR | Hardware criptográfico, homologado junto à ICP-Brasil ou com certificação INMETRO. |
 
 ........................................................................................................................................
 
@@ -163,7 +179,14 @@ Tabela 4 - Mídias Armazenadoras de Chaves Criptográficas
 
 Tabela 6 - Períodos de Validade dos Certificados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Certificado</p></td>      <td rowspan="1" colspan="1"><p>Período Máximo de Validade do Certificado(em anos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE-S e AE-S</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A3, SE-H, AE-H e T3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A4 e T4</p></td>      <td rowspan="1" colspan="1"><p>11 (para cadeias hierárquicas completas em Curvas Elípticas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6 (para as demais hierarquias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CF-e-SAT</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OM-BR</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Tipo de Certificado | Período Máximo de Validade do Certificado(em anos) |
+| --- | --- |
+| SE-S e AE-S | 1 |
+| A3, SE-H, AE-H e T3 | 5 |
+| A4 e T4 | 11 (para cadeias hierárquicas completas em Curvas Elípticas) |
+|  | 6 (para as demais hierarquias) |
+| A CF-e-SAT | 5 |
+| OM-BR | 10 |
 
 6.4 Dados de Ativação
 

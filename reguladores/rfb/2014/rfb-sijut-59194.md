@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59194/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59194/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59194"
-sha256_texto: "c329a8902e688096a391319756db51044c092f20b21825e7b02eb3362f0cbc1b"
+sha256_texto: "fea0266e8fc36bf9a89edbe9f704433f0e7f8fc9b7a2c6946e679198aeeaf03b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 347, de 8 de dezembro de 2014
@@ -25,12 +25,36 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO
 
 Anular as inscrições no Cadastro Nacional de Pessoa Jurídica (CNPJ) dos contribuintes descritos abaixo. A anulação das inscrições é motivada pelo vício na inscrição, conforme previsto no inciso II do art.. 33 da Instrução Normativa RFB nº 1.470 de 30 de maio de 2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			13811.002270/2001-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			CMG CONFECÇÃO E COMERCIO DE ROUPAS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			57.453.680/0001-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  </table>
+PROCESSO: 13811.002270/2001-41
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			13128.720166/2012-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			EVANEUDON DA SILVA MESQUITA 83729615149</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.869.695/0001-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: CMG CONFECÇÃO E COMERCIO DE ROUPAS LTDA
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			13868.720243/2014-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			J N ALARCON NETO FOTOS E FILMAGENS - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			15.424.934/0001-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  </table>
+CNPJ: 57.453.680/0001-16
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			14311.720115/2014-29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			COMERCIAL FATUSI LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			01.551.318/0001-23</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  </table>
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
+
+PROCESSO: 13128.720166/2012-01
+
+CONTRIBUINTE: EVANEUDON DA SILVA MESQUITA 83729615149
+
+CNPJ: 14.869.695/0001-57
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
+
+PROCESSO: 13868.720243/2014-13
+
+CONTRIBUINTE: J N ALARCON NETO FOTOS E FILMAGENS - EPP
+
+CNPJ: 15.424.934/0001-28
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
+
+PROCESSO: 14311.720115/2014-29
+
+CONTRIBUINTE: COMERCIAL FATUSI LTDA
+
+CNPJ: 01.551.318/0001-23
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
 
 REGINA COELI ALVES DE MELLO

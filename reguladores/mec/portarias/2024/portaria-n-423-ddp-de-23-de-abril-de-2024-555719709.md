@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Hedelvan Émerson Fardin</p></td>      <td rowspan="1" colspan="1"><p>8,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Thamires Ohana Coelho Lima Liotto</p></td>      <td rowspan="1" colspan="1"><p>8,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Felix Liotto</p></td>      <td rowspan="1" colspan="1"><p>8,57</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Hedelvan Émerson Fardin | 8,62 |
+| 2º | Thamires Ohana Coelho Lima Liotto | 8,58 |
+| 3º | Pedro Felix Liotto | 8,57 |
 
 CARLA CERDOTE DA SILVA

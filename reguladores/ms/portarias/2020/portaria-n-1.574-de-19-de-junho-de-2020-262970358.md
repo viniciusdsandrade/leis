@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CIDADE / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>Recife / Pernambuco</p></td><td><p>Estadual</p></td><td><p>1ª, 2ª e 3ª Macrorregiões</p></td><td><p>Hospitalar</p></td><td><p>V</p></td><td><p>2.951/GM/MS, de 21 de dezembro de 2012 (DOU de 24/12/2012)</p></td><td><p>2319160</p></td><td><p>R$ 1.301.400,00</p></td><td><p>R$ 108.450,00</p></td></tr></table>
+| UF | IBGE | CIDADE / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260000 | Recife / Pernambuco | Estadual | 1ª, 2ª e 3ª Macrorregiões | Hospitalar | V | 2.951/GM/MS, de 21 de dezembro de 2012 (DOU de 24/12/2012) | 2319160 | R$ 1.301.400,00 | R$ 108.450,00 |

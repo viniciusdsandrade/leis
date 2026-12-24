@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71195/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71195/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71195"
-sha256_texto: "875b6ab05435086b0494cab1f01a84d42f30a3155132c1923ac56c8c4411f00c"
+sha256_texto: "aa15cad326ca95c05931c8c914385bc70a0f49d37ad62a441072eff7b6f79bc1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 4, de 26 de janeiro de 2016
@@ -27,7 +27,17 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM UBERABA (MG), no uso de suas 
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica: JESUS SARTORIO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			12.125.489/0001-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:  			Av. São Sebastião, nº 500   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEP:  			38292-000 – Carneirinho/MG</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos  			a partir de 24/06/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			administrativo nº 10850.724651/2015-26</p>  		</td>  	</tr>  </table>
+Pessoa Jurídica: JESUS SARTORIO
+
+CNPJ: 12.125.489/0001-07
+
+Endereço: Av. São Sebastião, nº 500
+
+CEP: 38292-000 – Carneirinho/MG
+
+Efeitos a partir de 24/06/2010
+
+Processo administrativo nº 10850.724651/2015-26
 
 O contribuinte será considerado cientificado da baixa aqui referida na data da publicação deste Ato no Diário Oficial da União.
 

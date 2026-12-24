@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72177/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72177/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72177"
-sha256_texto: "10a2f859aa99f41c180476c4f189c7856d8b8654802bf0acdce7cdc1408e28d3"
+sha256_texto: "09d6a97c78d63f6c3ccd30b1995d51b96960111ca2bb3e45dfedfcf7aa4cd163"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SLS nº 2, de 10 de março de 2016
@@ -31,7 +31,10 @@ Candidato Credenciado:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td colspan="2">  			<p>Classificação/  			Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSHENILSON  			LOPES REGO</p>  		</td>  		<td>  			  			640.804.203-15  		</td>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>NOME</td><td>CPF</td><td colspan="2">Classificação/ Pontuação</td></tr>
+<tr><td>JOSHENILSON LOPES REGO</td><td>640.804.203-15</td><td>13</td><td>2</td></tr>
+</table>
 
 Art. 3~~º~~ – Esta Ato Declaratório Executivo entrará em vigor na data de sua publicação.
 

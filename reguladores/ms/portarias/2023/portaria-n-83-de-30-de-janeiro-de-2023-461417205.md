@@ -27,7 +27,9 @@ Considerando a documentação apresentada pelo gestor local do SUS e a correspon
 
 **Art. 1º** Fica habilitado, código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA</p></td>      <td rowspan="1" colspan="1"><p>0015644</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ERASTO GAERTNER</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>164630</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | CURITIBA | 0015644 | HOSPITAL ERASTO GAERTNER | MUNICIPAL | 6 | 164630 |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará alteração no teto financeiro ao Estado e/ou Município, conforme disposto no art. 7º, inciso V, Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

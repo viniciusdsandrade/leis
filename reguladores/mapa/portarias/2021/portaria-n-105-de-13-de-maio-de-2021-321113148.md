@@ -27,4 +27,10 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BETINA CAPELETTI</p></td>      <td rowspan="1" colspan="1"><p>19291</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOMÊNICO WEBER CHAGAS</p></td>      <td rowspan="1" colspan="1"><p>12418</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FRANCISCO OCTAVIO PEDROSO MACIEL DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>19207</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEAN MUSSOI WEIGERT</p></td>      <td rowspan="1" colspan="1"><p>14556</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PÂMELA JAQUELINE SECCO CABREIRA</p></td>      <td rowspan="1" colspan="1"><p>19256</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| BETINA CAPELETTI | 19291 | RS |
+| DOMÊNICO WEBER CHAGAS | 12418 | RS |
+| FRANCISCO OCTAVIO PEDROSO MACIEL DA SILVA | 19207 | RS |
+| JEAN MUSSOI WEIGERT | 14556 | RS |
+| PÂMELA JAQUELINE SECCO CABREIRA | 19256 | RS |

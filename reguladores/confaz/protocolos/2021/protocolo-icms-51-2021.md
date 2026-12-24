@@ -31,7 +31,25 @@ PROTOCOLO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> NOME DA EMPRESA</p> <p> </p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0344-30</p> </td> <td> <p>12129025</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0348-63</p> </td> <td> <p>12129033</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0305-23</p> </td> <td> <p>12129181</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0343-59</p> </td> <td> <p>12129165</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0323-05</p> </td> <td> <p>12129203</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0330-34</p> </td> <td> <p>12129190</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0324-96</p> </td> <td> <p>12129173</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0335-49</p> </td> <td> <p>12129319</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0300-19</p> </td> <td> <p>11591680</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0342-78</p> </td> <td> <p>12129327</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0346-00</p> </td> <td> <p>12129335</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0347-82</p> </td> <td> <p>12130236</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0358-35</p> </td> <td> <p>12130228</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0357-54</p> </td> <td> <p>12130210</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0353-20</p> </td> <td> <p>12129734</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0299-40</p> </td> <td> <p>11485235</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0334-68</p> </td> <td> <p>12130244</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0344-30 | 12129025 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0348-63 | 12129033 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0305-23 | 12129181 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0343-59 | 12129165 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0323-05 | 12129203 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0330-34 | 12129190 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0324-96 | 12129173 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0335-49 | 12129319 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0300-19 | 11591680 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0342-78 | 12129327 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0346-00 | 12129335 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0347-82 | 12130236 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0358-35 | 12130228 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0357-54 | 12130210 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0353-20 | 12129734 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0299-40 | 11485235 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0334-68 | 12130244 |
 
 ”.
 

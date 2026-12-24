@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2479/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2479/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2479"
-sha256_texto: "6acddbd16518802326e4c88c493eed419ad559afbd0d8c53c23f1339d8353268"
+sha256_texto: "0b75ce21c44703308b9acbdc8575ea97a15577c6f6a58de55510c7d5a73121d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 91, de 8 de julho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 09, 12 e 13 de julh
 
 Cr$ 09/07/93 35.178,92 12/07/93 35.600,96 13/07/93 36.028,07
 
-<table>        <tbody>          <tr>            <td>                              DIAS                     Cr$                           09/07/93                  35.178,92                           12/07/93                  35.600,96                           13/07/93                  36.028,07            </td>          </tr>        </tbody>      </table>
+DIAS Cr$ 09/07/93 35.178,92 12/07/93 35.600,96 13/07/93 36.028,07
 
 OSIRIS DE AZEVEDO LOPES FILHO

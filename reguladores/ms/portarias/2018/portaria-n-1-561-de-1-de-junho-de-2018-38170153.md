@@ -31,7 +31,11 @@ Considerando a Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017
 
 **Parágrafo único.** O não atendimento às condições e características definidas nas Portarias de Consolidação n° 5/GM/MS e nº 6/GM/MS, de 28 de setembro de 2017 e na Portaria n° 283/GM/MS, de 22 de fevereiro de 2005, pelos Municípios pleiteantes, implica, a qualquer tempo, no descredenciamento da Unidade de Saúde.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>IMPLANTAÇÃO</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>MACAPÁ</p></td><td><p>Municipal</p></td><td><p>III</p></td><td><p>R$ 120.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315120</p></td><td><p>PIRAPORA</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>R$ 60.000,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO (R$) |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | CEO TIPO | IMPLANTAÇÃO |
+| AP | 160030 | MACAPÁ | Municipal | III | R$ 120.000,00 |
+| MG | 315120 | PIRAPORA | Municipal | I | R$ 60.000,00 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, em parcela única, do incentivo financeiro do recurso de antecipação para os Fundos Municipais de Saúde correspondentes.
 

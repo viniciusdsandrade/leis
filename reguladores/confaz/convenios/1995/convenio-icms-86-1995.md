@@ -33,7 +33,11 @@ CONVÊNIO
 
 Passam a vigorar com a seguinte redação os itens VI, VII e XII do Anexo do Convênio ICMS 74/94 , de 30 de junho de 1994:
 
-<table><tr><td>               <p>      ITEM     </p>    </td>    <td>               <p>      ESPECIFICAÇÃO     </p>    </td>    <td>               <p>      CÓDIGO NBM/SH     </p>    </td>   </tr><tr><td>               <p>      "VI     </p>    </td>    <td>               <p>      Preparações concebidas para solver, diluir ou remover tintas e vernizes     </p>    </td>    <td>               <p>      3807.00.0300, 3810.10.0100, 3814.00.0000"     </p>    </td>   </tr><tr><td>               <p>      VII     </p>    </td>    <td>               <p>      Cera de polir     </p>    </td>    <td>               <p>      3404.90.0199, 3404.90.0200, 3405.30.0000, 3405.90.0000"     </p>    </td>   </tr><tr><td>               <p>      XII     </p>    </td>    <td>               <p>      Aguarrás     </p>    </td>    <td>               <p>      3805.10.0100"     </p>    </td>   </tr></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NBM/SH |
+| --- | --- | --- |
+| "VI | Preparações concebidas para solver, diluir ou remover tintas e vernizes | 3807.00.0300, 3810.10.0100, 3814.00.0000" |
+| VII | Cera de polir | 3404.90.0199, 3404.90.0200, 3405.30.0000, 3405.90.0000" |
+| XII | Aguarrás | 3805.10.0100" |
 
 **Cláusula segunda**
 

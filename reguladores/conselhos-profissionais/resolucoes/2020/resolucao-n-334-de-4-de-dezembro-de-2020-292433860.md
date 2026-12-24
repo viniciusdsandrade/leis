@@ -23,7 +23,11 @@ O CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso de suas atribuições que lhe c
 
 **Artigo 1º** - Homologar a 1ª Reformulação Orçamentária, exercício de 2020, do Conselho Regional de Biomedicina 5ª Região, conforme resumos abaixo: CONSELHO REGIONAL DE BIOMEDICINA 5ª REGIÃO, 1ª REFORMULAÇÃO ORÇAMENTÁRIA - EXERCÍCIO 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.944.500,00</p></td>      <td rowspan="1" colspan="1"><p>2.872.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>71.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.944.500,00</p></td>      <td rowspan="1" colspan="1"><p>2.944.500,00</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 2.944.500,00 | 2.872.750,00 |
+| RECEITAS E DESPESAS DE CAPITAL |  | 71.750,00 |
+| TOTAL | 2.944.500,00 | 2.944.500,00 |
 
 SILVIO JOSÉ CECCHI
 

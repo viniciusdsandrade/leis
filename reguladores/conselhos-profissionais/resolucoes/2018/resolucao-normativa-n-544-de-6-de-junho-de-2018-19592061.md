@@ -51,9 +51,14 @@ REEMBOLSO QUILOMETRAGEM
 
 Beneficiário: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CRA- \_\_\_\_\_\_\_
 
-<table><tr></tr><tr><td><p>Veículo</p></td></tr><tr><td><p>Marca:</p></td><td><p>Modelo:</p></td><td><p>Placa:</p></td><td><p>Odômetro</p></td></tr><tr><td></td><td></td><td></td><td><p>Inicial:</p></td><td><p>Final:</p></td><td><p>Km percorridos:</p></td></tr></table>
+| Veículo |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Marca: | Modelo: | Placa: | Odômetro |  |  |
+|  |  |  | Inicial: | Final: | Km percorridos: |
 
-<table><tr></tr><tr><td><p>Despesa Realizada</p></td></tr><tr><td><p>Data</p></td><td><p>Discriminação</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+| Despesa Realizada |  |  |
+| --- | --- | --- |
+| Data | Discriminação | Valor |
 
 (\*) Anexar comprovantes da despesa realizada
 

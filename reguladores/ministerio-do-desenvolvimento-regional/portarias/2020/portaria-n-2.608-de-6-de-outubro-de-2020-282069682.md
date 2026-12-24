@@ -21,7 +21,13 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>Campo Alegre de Lourdes</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>074</p></td><td rowspan="1" colspan="1"><p>24/08/2020</p></td><td rowspan="1" colspan="1"><p>59051.009532/2020-10</p></td></tr><tr><td rowspan="1" colspan="1"><p>MT</p></td><td rowspan="1" colspan="1"><p>Jauru</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>123</p></td><td rowspan="1" colspan="1"><p>22/09/2020</p></td><td rowspan="1" colspan="1"><p>59051.009754/2020-24</p></td></tr><tr><td rowspan="1" colspan="1"><p>PR</p></td><td rowspan="1" colspan="1"><p>General Carneiro</p></td><td rowspan="1" colspan="1"><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td rowspan="1" colspan="1"><p>142</p></td><td rowspan="1" colspan="1"><p>29/09/2020</p></td><td rowspan="1" colspan="1"><p>59051.009877/2020-65</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Vargem Bonita</p></td><td rowspan="1" colspan="1"><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td rowspan="1" colspan="1"><p>068</p></td><td rowspan="1" colspan="1"><p>15/08/2020</p></td><td rowspan="1" colspan="1"><p>59051.009543/2020-91</p></td></tr><tr><td rowspan="1" colspan="1"><p>SE</p></td><td rowspan="1" colspan="1"><p>Frei Paulo</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>14/09/2020</p></td><td rowspan="1" colspan="1"><p>59051.009734/2020-53</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Campo Alegre de Lourdes | Estiagem - 1.4.1.1.0 | 074 | 24/08/2020 | 59051.009532/2020-10 |
+| MT | Jauru | Estiagem - 1.4.1.1.0 | 123 | 22/09/2020 | 59051.009754/2020-24 |
+| PR | General Carneiro | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 142 | 29/09/2020 | 59051.009877/2020-65 |
+| SC | Vargem Bonita | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 068 | 15/08/2020 | 59051.009543/2020-91 |
+| SE | Frei Paulo | Estiagem - 1.4.1.1.0 | 41 | 14/09/2020 | 59051.009734/2020-53 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -53,14 +53,20 @@ GILBERTO OCCHI
 
 ## ANEXO I — Município credenciado para recebimento do Incentivo a UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>com Consultório Odontológico</p></td></tr><tr><td><p>AM</p></td><td><p>1303908</p></td><td><p>São Paulo de Olivença</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | UBSF | com Consultório Odontológico |
+| --- | --- | --- | --- | --- |
+| AM | 1303908 | São Paulo de Olivença | 1 | 1 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>1303908</p></td><td><p>São Paulo de Olivença</p></td><td><p>1</p></td><td><p>0000014370</p></td><td><p>4</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | UBSF | INE | Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303908 | São Paulo de Olivença | 1 | 0000014370 | 4 | 2 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1303908</p></td><td><p>São Paulo de Olivença</p></td><td><p>1</p></td><td><p>0000014370</p></td><td><p>10*</p></td><td><p>1</p></td><td><p>4</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | UBSF | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303908 | São Paulo de Olivença | 1 | 0000014370 | 10\* | 1 | 4 | 1 | 2 |
 
 (\*) Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo Município.

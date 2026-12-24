@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59101/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59101/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59101"
-sha256_texto: "3e20d5d66ffc4bf045f16236afc8e73759e3e4c7c3ecee81a0cf0c8d458cfa76"
+sha256_texto: "f20bab631325e3d7be93130e353cda40347b8bdb89515f9751507859bb175b6b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 28, de 5 de dezembro de 2014
@@ -25,7 +25,13 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA DA DELEGACIA DA RECEI
 
 **Art. 1º** INSCRITO NO REGISTRO ESPECIAL, sob nº UP-08128/00128, o estabelecimento abaixo indicado, o qual realiza operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de “Usuário – UP”:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome:  			PLURAL INDÚSTRIA GRÁFICA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			03.858.331/0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:  			Av. Marcos Penteado de Ulhoa Rodrigues, 700, Galpão 02 –  			Tamboré</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Santana  			de Parnaíba/SP CEP 6543-001</p>  		</td>  	</tr>  </table>
+Nome: PLURAL INDÚSTRIA GRÁFICA LTDA
+
+CNPJ: 03.858.331/0001-55
+
+Endereço: Av. Marcos Penteado de Ulhoa Rodrigues, 700, Galpão 02 – Tamboré
+
+Santana de Parnaíba/SP CEP 6543-001
 
 **Art. 2º** O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na Instrução Normativa RFB nº 976, de 07 de dezembro de 2009.
 

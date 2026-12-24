@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54004/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54004/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54004"
-sha256_texto: "d92e2b46821f7546af6a15db56f9be21925c956bbf606c38019eae4a6abbc377"
+sha256_texto: "4cfd45acd213ccebd81d20f1bba5c8020330bc7ba90167ce8c927148529c9ed0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 8, de 10 de julho de 2014
@@ -43,4 +43,6 @@ Uma parcela em atraso, por mais de dois meses.
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>04.020.477/0001-90</p>  		</td>  		<td>  			<p>15.139.702/0001-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> 40.617.581/0001-20</p>  		</td>  		<td>  			<p>63.243.406/0001-15</p>  		</td>  	</tr>  </table>
+| 04.020.477/0001-90 | 15.139.702/0001-28 |
+| --- | --- |
+| 40.617.581/0001-20 | 63.243.406/0001-15 |

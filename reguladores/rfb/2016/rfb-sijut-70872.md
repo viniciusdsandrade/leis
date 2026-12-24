@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70872/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70872/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70872"
-sha256_texto: "6db40483eca653366ca3b3e2c40f153c91926f19b322fe77e6da08b4c91d4c82"
+sha256_texto: "76668b9c285e9e406b78b67f35e10df3e7ee503476a325e0038224b6f591f371"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 2, de 8 de janeiro de 2016
@@ -45,4 +45,5 @@ Relação das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>07.542.392/0001-60</p>  		</td>  		<td>  			<p>GEONORTE  			ENGENHARIA DE SOLOS E FUNDAÇÕES</p>  		</td>  	</tr>  </table>
+| 07.542.392/0001-60 | GEONORTE ENGENHARIA DE SOLOS E FUNDAÇÕES |
+| --- | --- |

@@ -95,7 +95,20 @@ II - Em até 06 (seis) parcelas, por meio de cartão de crédito.
 
 **Art. 15º** OS PREÇOS DOS SERVIÇOS prestados à PESSOA FÍSICA são:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>a) inscrição de Pessoa Física</p></td><td rowspan="1" colspan="1"><p>Valor (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; Principal</p></td><td rowspan="1" colspan="1"><p>R$ 94,55</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; Secundária</p></td><td rowspan="1" colspan="1"><p>R$ 47,28</p></td></tr><tr><td rowspan="1" colspan="1"><p>b) expedição de Identificação Profissional</p></td><td rowspan="1" colspan="1"><p>Valor (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; Carteira de Identidade Profissional (definitiva ou provisória) - em PVC</p></td><td rowspan="1" colspan="1"><p>R$42,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; Carteira de Identidade Profissional (definitiva ou provisória) - em papel</p></td><td rowspan="1" colspan="1"><p>R$37,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; 2ª via de Identidade Profissional em papel</p></td><td rowspan="1" colspan="1"><p>R$18,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; 2ª via de Identidade Profissional em PVC</p></td><td rowspan="1" colspan="1"><p>R$21,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>c) Expedição de Identidade de Estagiário</p></td><td rowspan="1" colspan="1"><p>Valor (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; 1ª e 2ª via/substituição de Identidade de Estagiário</p></td><td rowspan="1" colspan="1"><p>R$ 15,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>d) cópias de documentos (por página)</p></td><td rowspan="1" colspan="1"><p>R$ 0,27</p></td></tr><tr><td rowspan="1" colspan="1"><p>e) reativação de registro profissional</p></td><td rowspan="1" colspan="1"><p>R$ 47,28</p></td></tr><tr><td rowspan="1" colspan="1"><p>f) transferência de jurisdição</p></td><td rowspan="1" colspan="1"><p>R$ 47,28</p></td></tr></table>
+| a) inscrição de Pessoa Física | Valor (R$) |
+| --- | --- |
+| &gt; Principal | R$ 94,55 |
+| &gt; Secundária | R$ 47,28 |
+| b) expedição de Identificação Profissional | Valor (R$) |
+| &gt; Carteira de Identidade Profissional (definitiva ou provisória) - em PVC | R$42,00 |
+| &gt; Carteira de Identidade Profissional (definitiva ou provisória) - em papel | R$37,00 |
+| &gt; 2ª via de Identidade Profissional em papel | R$18,50 |
+| &gt; 2ª via de Identidade Profissional em PVC | R$21,00 |
+| c) Expedição de Identidade de Estagiário | Valor (R$) |
+| &gt; 1ª e 2ª via/substituição de Identidade de Estagiário | R$ 15,50 |
+| d) cópias de documentos (por página) | R$ 0,27 |
+| e) reativação de registro profissional | R$ 47,28 |
+| f) transferência de jurisdição | R$ 47,28 |
 
 **§1º** Nos serviços previstos nas alíneas b e c, haverá isenção conforme Resolução CONTER nº 05/2020 em seu Art. 1º.
 
@@ -103,13 +116,33 @@ II - Em até 06 (seis) parcelas, por meio de cartão de crédito.
 
 **Art. 16º** OS PREÇOS DOS SERVIÇOS prestados às PESSOAS JURÍDICAS, ressalvado o disposto na Lei Complementar nº 147/2014, são:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>a) inscrição de Pessoa Jurídica (REGISTRO DE EMPRESA)</p></td><td rowspan="1" colspan="1"><p>Valor (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; Matriz</p></td><td rowspan="1" colspan="1"><p>R$ 159,26</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; Filial</p></td><td rowspan="1" colspan="1"><p>R$79,58</p></td></tr><tr><td rowspan="1" colspan="1"><p>b) expedição de Certificados</p></td><td rowspan="1" colspan="1"><p>Valor (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; de Registro de Empresa</p></td><td rowspan="1" colspan="1"><p>R$55,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; de SATR</p></td><td rowspan="1" colspan="1"><p>R$55,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>&gt; 2ª via ou substituição</p></td><td rowspan="1" colspan="1"><p>R$55,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>c) cópias de documentos (por página)</p></td><td rowspan="1" colspan="1"><p>R$ 0,27</p></td></tr><tr><td rowspan="1" colspan="1"><p>d) reativação de registro</p></td><td rowspan="1" colspan="1"><p>R$ 159,26</p></td></tr></table>
+| a) inscrição de Pessoa Jurídica (REGISTRO DE EMPRESA) | Valor (R$) |
+| --- | --- |
+| &gt; Matriz | R$ 159,26 |
+| &gt; Filial | R$79,58 |
+| b) expedição de Certificados | Valor (R$) |
+| &gt; de Registro de Empresa | R$55,00 |
+| &gt; de SATR | R$55,00 |
+| &gt; 2ª via ou substituição | R$55,00 |
+| c) cópias de documentos (por página) | R$ 0,27 |
+| d) reativação de registro | R$ 159,26 |
 
 Parágrafo Único: Será emitida uma certidão anual para a renovação do Certificado de SATR, desde que não haja a formalização de outro supervisor, conforme Resolução CONTER nº 11/2011.
 
 **Art. 17º** Os Conselhos Regionais de Técnicos em Radiologia, atendidas as formalidades legais, aplicarão multas às PESSOAS FÍSICAS, observando os valores discriminados a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>a) atividade sem inscrição/registro (sem habilitação, nos termos do Decreto nº 92.790/1986 em seu Art. 3º inciso III);</p></td><td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td></tr><tr><td rowspan="1" colspan="1"><p>b) atividade sem inscrição/registro por transferência de jurisdição ou solicitação de inscrição secundária;</p></td><td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td></tr><tr><td rowspan="1" colspan="1"><p>c) atuar com inscrição secundária tendo cancelado sua inscrição principal;</p></td><td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td></tr><tr><td rowspan="1" colspan="1"><p>d) atividade após cancelamento ou inatividade;</p></td><td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td></tr><tr><td rowspan="1" colspan="1"><p>e) atividade em período de suspensão;</p></td><td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td></tr><tr><td rowspan="1" colspan="1"><p>f) falta não justificada à eleição (CONTER/CRTRs);</p></td><td rowspan="1" colspan="1"><p>R$ 82,17</p></td></tr><tr><td rowspan="1" colspan="1"><p>g) não portar por meio físico ou digital a carteira de identidade profissional ou portá-la danificada (em estado em que não se consiga identificar o portador)</p><p>&gt; se Tecnólogo em Radiologia;</p><p>&gt; se Técnico em Radiologia/ Técnico em Radiologia Industrial / Operador de Radiografia Industrial;</p><p>&gt; se Auxiliar em Radiologia;</p></td><td rowspan="1" colspan="1"><p>01 (uma anuidade)</p><p>R$ 427,38</p><p>R$ 342,15</p><p>R$ 115,25</p></td></tr><tr><td rowspan="1" colspan="1"><p>h) portar carteira de identidade profissional com prazo de validade vencido ou em desacordo às resoluções vigentes;</p></td><td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td></tr><tr><td rowspan="1" colspan="1"><p>i) atuar como Supervisor das Aplicações das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER;</p></td><td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td></tr><tr><td rowspan="1" colspan="1"><p>j) supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e pela Lei nº 11.788/2008;</p></td><td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td></tr><tr><td rowspan="1" colspan="1"><p>k) estagiar na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e com a Lei nº 11.788/2008.</p></td><td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td></tr></table>
+| a) atividade sem inscrição/registro (sem habilitação, nos termos do Decreto nº 92.790/1986 em seu Art. 3º inciso III); | R$ 3.549,76 |
+| --- | --- |
+| b) atividade sem inscrição/registro por transferência de jurisdição ou solicitação de inscrição secundária; | R$ 1.952,18 |
+| c) atuar com inscrição secundária tendo cancelado sua inscrição principal; | R$ 1.952,18 |
+| d) atividade após cancelamento ou inatividade; | R$ 3.549,76 |
+| e) atividade em período de suspensão; | R$ 3.549,76 |
+| f) falta não justificada à eleição (CONTER/CRTRs); | R$ 82,17 |
+| g) não portar por meio físico ou digital a carteira de identidade profissional ou portá-la danificada (em estado em que não se consiga identificar o portador)<br>&gt; se Tecnólogo em Radiologia;<br>&gt; se Técnico em Radiologia/ Técnico em Radiologia Industrial / Operador de Radiografia Industrial;<br>&gt; se Auxiliar em Radiologia; | 01 (uma anuidade)<br>R$ 427,38<br>R$ 342,15<br>R$ 115,25 |
+| h) portar carteira de identidade profissional com prazo de validade vencido ou em desacordo às resoluções vigentes; | R$ 1.952,18 |
+| i) atuar como Supervisor das Aplicações das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER; | R$ 1.952,18 |
+| j) supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e pela Lei nº 11.788/2008; | R$ 1.952,18 |
+| k) estagiar na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e com a Lei nº 11.788/2008. | R$ 1.952,18 |
 
 **§ 1º** As infrações ora dispostas aplicam-se aos profissionais regidos na Lei Federal nº 7.394/1985, regulamentada pelo Decreto nº 92.790/1986 (Auxiliares, Técnicos e Tecnólogos em Radiologia, Operador e Técnicos em Radiologia Industrial).
 
@@ -119,7 +152,18 @@ Parágrafo Único: Será emitida uma certidão anual para a renovação do Certi
 
 **Art. 19º** Os Conselhos Regionais de Técnicos em Radiologia, atendidas as formalidades legais, deverão impor os valores das multas a serem aplicadas às PESSOAS JURÍDICAS observando as fixações abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>a) atividade sem inscrição/registro;</p></td><td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td></tr><tr><td rowspan="1" colspan="1"><p>b) atividade após cancelamento ou após registro suspenso;</p></td><td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td></tr><tr><td rowspan="1" colspan="1"><p>c) manter pessoa física no exercício profissional em período de suspensão ou com registro cancelado;</p></td><td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td></tr><tr><td rowspan="1" colspan="1"><p>d) contratação e/ou acobertamento de pessoa não habilitada, nos termos da Lei 7.394/85, para o exercício da profissão;</p></td><td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td></tr><tr><td rowspan="1" colspan="1"><p>e) contratação e/ou acobertamento de profissional e/ou pessoa jurídica sem registro na respectiva jurisdição;</p></td><td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td></tr><tr><td rowspan="1" colspan="1"><p>f) conceder e supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e Lei nº 11.788/2008;</p></td><td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td></tr><tr><td rowspan="1" colspan="1"><p>g) ausência de Supervisor das Aplicações das Técnicas Radiológicas formalizado no Sistema CONTER/CRTRs;</p></td><td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td></tr><tr><td rowspan="1" colspan="1"><p>h) Supervisão das Aplicações das Técnicas Radiológicas realizada por profissionais não habilitados (conforme determina o Art. 10 da Lei 7.394/85);</p></td><td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td></tr><tr><td rowspan="1" colspan="1"><p>i) não possuir Certificado de Registro de Pessoa Jurídica ou portá-lo vencido;</p></td><td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td></tr><tr><td rowspan="1" colspan="1"><p>j) sonegação de informações/documentos dos Profissionais das Técnicas Radiológicas;</p></td><td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td></tr><tr><td rowspan="1" colspan="1"><p>k) embaraço à Fiscalização dos Profissionais das Técnicas Radiológicas.</p></td><td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td></tr></table>
+| a) atividade sem inscrição/registro; | R$ 3.924,51 |
+| --- | --- |
+| b) atividade após cancelamento ou após registro suspenso; | R$ 3.924,51 |
+| c) manter pessoa física no exercício profissional em período de suspensão ou com registro cancelado; | R$ 3.924,51 |
+| d) contratação e/ou acobertamento de pessoa não habilitada, nos termos da Lei 7.394/85, para o exercício da profissão; | R$ 7.137,10 |
+| e) contratação e/ou acobertamento de profissional e/ou pessoa jurídica sem registro na respectiva jurisdição; | R$ 3.924,51 |
+| f) conceder e supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e Lei nº 11.788/2008; | R$ 7.137,10 |
+| g) ausência de Supervisor das Aplicações das Técnicas Radiológicas formalizado no Sistema CONTER/CRTRs; | R$ 7.137,10 |
+| h) Supervisão das Aplicações das Técnicas Radiológicas realizada por profissionais não habilitados (conforme determina o Art. 10 da Lei 7.394/85); | R$ 7.137,10 |
+| i) não possuir Certificado de Registro de Pessoa Jurídica ou portá-lo vencido; | R$ 3.924,51 |
+| j) sonegação de informações/documentos dos Profissionais das Técnicas Radiológicas; | R$ 3.924,51 |
+| k) embaraço à Fiscalização dos Profissionais das Técnicas Radiológicas. | R$ 7.137,10 |
 
 **Art. 20º** É vedada a aplicação de infrações e respectivos valores distintos das descritas nesta Resolução.
 
@@ -171,106 +215,258 @@ TABELAS DE CORRESPONDÊNCIA DE VALORES
 
 a) PAGAMENTO EM COTA ÚNICA, COM DESCONTO DE 12%:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 376,09</p></td></tr></table>
+| Data de Vencimento | Total a Pagar |
+| --- | --- |
+| 10/01/2021 | R$ 376,09 |
 
 b) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 85,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 85,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 85,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 85,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 85,47</p></td></tr></table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 85,50 |
+| 2ª parcela | 10/02/2021 | R$ 85,47 |
+| 3ª parcela | 10/03/2021 | R$ 85,47 |
+| 4ª parcela | 10/04/2021 | R$ 85,47 |
+| 5ª parcela | 10/05/2021 | R$ 85,47 |
 
 c) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO, COM 6% DE DESCONTO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 66,99</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 66,95</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 66,95</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 66,95</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 66,95</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 66,95</p></td></tr></table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 66,99 |
+| 2ª parcela | 10/02/2021 | R$ 66,95 |
+| 3ª parcela | 10/03/2021 | R$ 66,95 |
+| 4ª parcela | 10/04/2021 | R$ 66,95 |
+| 5ª parcela | 10/05/2021 | R$ 66,95 |
+| 6ª parcela | 10/06/2021 | R$ 66,95 |
 
 2\. TÉCNICO EM RADIOLOGIA/TÉCNICO EM RADIOLOGIA INDUSTRIAL/OPERADOR DE RADIOGRAFIA INDUSTRIAL:
 
 a) PAGAMENTO EM COTA ÚNICA, COM DESCONTO DE 12%:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 301,09</p></td></tr></table>
+| Data de Vencimento | Total a Pagar |
+| --- | --- |
+| 10/01/2021 | R$ 301,09 |
 
 b) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 68,43</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 68,43</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 68,43</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 68,43</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 68,43</p></td></tr></table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 68,43 |
+| 2ª parcela | 10/02/2021 | R$ 68,43 |
+| 3ª parcela | 10/03/2021 | R$ 68,43 |
+| 4ª parcela | 10/04/2021 | R$ 68,43 |
+| 5ª parcela | 10/05/2021 | R$ 68,43 |
 
 c) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO, COM 6% DE DESCONTO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 53,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 53,60</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 53,60</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 53,60</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 53,60</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 53,60</p></td></tr></table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 53,62 |
+| 2ª parcela | 10/02/2021 | R$ 53,60 |
+| 3ª parcela | 10/03/2021 | R$ 53,60 |
+| 4ª parcela | 10/04/2021 | R$ 53,60 |
+| 5ª parcela | 10/05/2021 | R$ 53,60 |
+| 6ª parcela | 10/06/2021 | R$ 53,60 |
 
 3\. AUXILIAR EM RADIOLOGIA
 
 a) PAGAMENTO EM COTA ÚNICA COM DESCONTO DE 12%:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 101,42</p></td></tr></table>
+| Data de Vencimento | Total a Pagar |
+| --- | --- |
+| 10/01/2021 | R$ 101,42 |
 
 b) PAGAMENTO PARCELADO NO BOLETO BANCÁRIO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 23,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 23,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 23,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 23,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 23,05</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 23,05 |
+| 2ª parcela | 10/02/2021 | R$ 23,05 |
+| 3ª parcela | 10/03/2021 | R$ 23,05 |
+| 4ª parcela | 10/04/2021 | R$ 23,05 |
+| 5ª parcela | 10/05/2021 | R$ 23,05 |
 
 c) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO, COM 6% DE DESCONTO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 18,09</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 18,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 18,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 18,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 18,05</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 18,05</p></td></tr></table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 18,09 |
+| 2ª parcela | 10/02/2021 | R$ 18,05 |
+| 3ª parcela | 10/03/2021 | R$ 18,05 |
+| 4ª parcela | 10/04/2021 | R$ 18,05 |
+| 5ª parcela | 10/05/2021 | R$ 18,05 |
+| 6ª parcela | 10/06/2021 | R$ 18,05 |
 
 4\. PESSOA JURÍDICA:
 
 a) PAGAMENTO EM COTA ÚNICA SEM DESCONTO:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Faixas</p></td><td rowspan="1" colspan="1"><p>Capital Social</p></td><td rowspan="1" colspan="1"><p>Vencimento em 10/03/2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª</p></td><td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 713,11</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 1.426,22</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 2.139,33</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 2.852,37</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 3.565,46</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 4.278,55</p></td></tr><tr><td rowspan="1" colspan="1"><p>7ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 5.704,59</p></td></tr></table>
+| Faixas | Capital Social | Vencimento em 10/03/2021 |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 713,11 |
+| 2ª | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.426,22 |
+| 3ª | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 2.139,33 |
+| 4ª | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 2.852,37 |
+| 5ª | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.565,46 |
+| 6ª | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 4.278,55 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 5.704,59 |
 
 b) PAGAMENTO EM COTA ÚNICA COM DESCONTO DE 12%:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Faixas</p></td><td rowspan="1" colspan="1"><p>Capital social</p></td><td rowspan="1" colspan="1"><p>Com Vencimento em 10/01/2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª</p></td><td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 627,54</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 1.255,07</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 1.882,61</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 2.510,08</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 3.137,60</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 3.765,12</p></td></tr><tr><td rowspan="1" colspan="1"><p>7ª</p></td><td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 5.020,04</p></td></tr></table>
+| Faixas | Capital social | Com Vencimento em 10/01/2021 |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 627,54 |
+| 2ª | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.255,07 |
+| 3ª | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 1.882,61 |
+| 4ª | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 2.510,08 |
+| 5ª | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.137,60 |
+| 6ª | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 3.765,12 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 5.020,04 |
 
 c) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO (1ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 142,63</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 142,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 142,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 142,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 142,62</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 142,63 |
+| 2ª parcela | 10/02/2021 | R$ 142,62 |
+| 3ª parcela | 10/03/2021 | R$ 142,62 |
+| 4ª parcela | 10/04/2021 | R$ 142,62 |
+| 5ª parcela | 10/05/2021 | R$ 142,62 |
 
 d) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO (2ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 285,26</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 285,24</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 285,24</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 285,24</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 285,24</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 285,26 |
+| 2ª parcela | 10/02/2021 | R$ 285,24 |
+| 3ª parcela | 10/03/2021 | R$ 285,24 |
+| 4ª parcela | 10/04/2021 | R$ 285,24 |
+| 5ª parcela | 10/05/2021 | R$ 285,24 |
 
 e) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO (3ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 427,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 427,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 427,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 427,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 427,85</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 427,87 |
+| 2ª parcela | 10/02/2021 | R$ 427,87 |
+| 3ª parcela | 10/03/2021 | R$ 427,87 |
+| 4ª parcela | 10/04/2021 | R$ 427,87 |
+| 5ª parcela | 10/05/2021 | R$ 427,85 |
 
 f) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO (4ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 570,49</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 570,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 570,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 570,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 570,47</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 570,49 |
+| 2ª parcela | 10/02/2021 | R$ 570,47 |
+| 3ª parcela | 10/03/2021 | R$ 570,47 |
+| 4ª parcela | 10/04/2021 | R$ 570,47 |
+| 5ª parcela | 10/05/2021 | R$ 570,47 |
 
 g) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO (5ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 713,10</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 713,09</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 713,09</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 713,09</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 713,09</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 713,10 |
+| 2ª parcela | 10/02/2021 | R$ 713,09 |
+| 3ª parcela | 10/03/2021 | R$ 713,09 |
+| 4ª parcela | 10/04/2021 | R$ 713,09 |
+| 5ª parcela | 10/05/2021 | R$ 713,09 |
 
 h) PAGAMENTO PARCELADO EM BOLETO BANCÁRIO (6ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 855,71</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 855,71</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 855,71</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 855,71</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 855,71</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 855,71 |
+| 2ª parcela | 10/02/2021 | R$ 855,71 |
+| 3ª parcela | 10/03/2021 | R$ 855,71 |
+| 4ª parcela | 10/04/2021 | R$ 855,71 |
+| 5ª parcela | 10/05/2021 | R$ 855,71 |
 
 i) PAGAMENTO PARCELADO BOLETO BANCÁRIO (7ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 1.140,91</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 1.140,92 |
+| 2ª parcela | 10/02/2021 | R$ 1.140,92 |
+| 3ª parcela | 10/03/2021 | R$ 1.140,92 |
+| 4ª parcela | 10/04/2021 | R$ 1.140,92 |
+| 5ª parcela | 10/05/2021 | R$ 1.140,91 |
 
 j) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (1ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 111,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 111,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 111,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 111,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 111,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 111,72</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 111,72 |
+| 2ª parcela | 10/02/2021 | R$ 111,72 |
+| 3ª parcela | 10/03/2021 | R$ 111,72 |
+| 4ª parcela | 10/04/2021 | R$ 111,72 |
+| 5ª parcela | 10/05/2021 | R$ 111,72 |
+| 6ª parcela | 10/06/2021 | R$ 111,72 |
 
 k) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (2ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 223,45</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 223,44</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 223,44</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 223,44</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 223,44</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 223,44</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 223,45 |
+| 2ª parcela | 10/02/2021 | R$ 223,44 |
+| 3ª parcela | 10/03/2021 | R$ 223,44 |
+| 4ª parcela | 10/04/2021 | R$ 223,44 |
+| 5ª parcela | 10/05/2021 | R$ 223,44 |
+| 6ª parcela | 10/06/2021 | R$ 223,44 |
 
 l) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (3ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 335,17</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 335,16</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 335,16</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 335,16</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 335,16</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 335,16</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 335,17 |
+| 2ª parcela | 10/02/2021 | R$ 335,16 |
+| 3ª parcela | 10/03/2021 | R$ 335,16 |
+| 4ª parcela | 10/04/2021 | R$ 335,16 |
+| 5ª parcela | 10/05/2021 | R$ 335,16 |
+| 6ª parcela | 10/06/2021 | R$ 335,16 |
 
 m) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (4ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 446,88</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 446,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 446,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 446,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 446,87</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 446,87</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 446,88 |
+| 2ª parcela | 10/02/2021 | R$ 446,87 |
+| 3ª parcela | 10/03/2021 | R$ 446,87 |
+| 4ª parcela | 10/04/2021 | R$ 446,87 |
+| 5ª parcela | 10/05/2021 | R$ 446,87 |
+| 6ª parcela | 10/06/2021 | R$ 446,87 |
 
 n) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (5ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 558,59</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 558,59</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 558,59</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 558,59</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 558,59</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 558,58</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 558,59 |
+| 2ª parcela | 10/02/2021 | R$ 558,59 |
+| 3ª parcela | 10/03/2021 | R$ 558,59 |
+| 4ª parcela | 10/04/2021 | R$ 558,59 |
+| 5ª parcela | 10/05/2021 | R$ 558,59 |
+| 6ª parcela | 10/06/2021 | R$ 558,58 |
 
 o) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (6ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 670,31</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 670,31</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 670,31</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 670,31</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 670,31</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$670,29</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 670,31 |
+| 2ª parcela | 10/02/2021 | R$ 670,31 |
+| 3ª parcela | 10/03/2021 | R$ 670,31 |
+| 4ª parcela | 10/04/2021 | R$ 670,31 |
+| 5ª parcela | 10/05/2021 | R$ 670,31 |
+| 6ª parcela | 10/06/2021 | R$670,29 |
 
 p) PAGAMENTO PARCELADO EM CARTÃO DE CRÉDITO COM 6% DE DESCONTO (7ª Faixa)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N° da parcela</p></td><td rowspan="1" colspan="1"><p>Data de Vencimento</p></td><td rowspan="1" colspan="1"><p>Total a Pagar</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª parcela</p></td><td rowspan="1" colspan="1"><p>10/01/2021</p></td><td rowspan="1" colspan="1"><p>R$ 893,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>2ª parcela</p></td><td rowspan="1" colspan="1"><p>10/02/2021</p></td><td rowspan="1" colspan="1"><p>R$ 893,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>3ª parcela</p></td><td rowspan="1" colspan="1"><p>10/03/2021</p></td><td rowspan="1" colspan="1"><p>R$ 893,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>4ª parcela</p></td><td rowspan="1" colspan="1"><p>10/04/2021</p></td><td rowspan="1" colspan="1"><p>R$ 893,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>5ª parcela</p></td><td rowspan="1" colspan="1"><p>10/05/2021</p></td><td rowspan="1" colspan="1"><p>R$ 893,72</p></td></tr><tr><td rowspan="1" colspan="1"><p>6ª parcela</p></td><td rowspan="1" colspan="1"><p>10/06/2021</p></td><td rowspan="1" colspan="1"><p>R$ 893,71</p></td></tr></table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2021 | R$ 893,72 |
+| 2ª parcela | 10/02/2021 | R$ 893,72 |
+| 3ª parcela | 10/03/2021 | R$ 893,72 |
+| 4ª parcela | 10/04/2021 | R$ 893,72 |
+| 5ª parcela | 10/05/2021 | R$ 893,72 |
+| 6ª parcela | 10/06/2021 | R$ 893,71 |

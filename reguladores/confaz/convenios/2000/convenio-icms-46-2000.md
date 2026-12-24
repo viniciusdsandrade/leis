@@ -31,7 +31,12 @@ Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      74,28%     </p>    </td>    <td>               <p>      132,37%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      84,13%     </p>    </td>    <td>               <p>      145,51%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>BA</td><td>74,28%</td><td>132,37%</td></tr>
+<tr><td>MS</td><td>84,13%</td><td>145,51%</td></tr>
+</table>
 
 **Parágrafo único** Relativamente ao Estado da Bahia, a alteração promovida por este convênio produzirá efeitos a partir de 1º de agosto de 2000.
 

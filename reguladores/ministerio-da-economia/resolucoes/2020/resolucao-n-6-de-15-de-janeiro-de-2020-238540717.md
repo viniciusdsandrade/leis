@@ -25,7 +25,14 @@ CONSIDERANDO o que consta dos autos do Processo SECEX 52272.002151/2018-33, cond
 
 **Art. 1º** Prorrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de objetos de louça para mesa, independente do seu grau de porosidade, comumente classificadas nos itens 6911.10.10, 6911.10.90, 6911.90.00 e 6912.00.00 da Nomenclatura Comum do MERCOSUL - NCM, originárias da República Popular da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/kg)</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Yuan Co., Ltd</p></td><td><p>1,84</p></td></tr><tr><td></td><td><p>Empresas chinesas identificadas no Anexo II e não constantes desta tabela</p></td><td><p>3,84</p></td></tr><tr><td></td><td><p>Guangdong Baofeng Ceramic Technology Development Co.,Ltd.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Liling Santang Ceramics Manufacturing Co., Ltd.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Shenzhen Yuking Trading Co., Ltd.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>5,14</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping (US$/kg) |
+| --- | --- | --- |
+| China | Guangxi Xin Fu Yuan Co., Ltd | 1,84 |
+|  | Empresas chinesas identificadas no Anexo II e não constantes desta tabela | 3,84 |
+|  | Guangdong Baofeng Ceramic Technology Development Co.,Ltd. | 5,14 |
+|  | Liling Santang Ceramics Manufacturing Co., Ltd. | 5,14 |
+|  | Shenzhen Yuking Trading Co., Ltd. | 5,14 |
+|  | Demais | 5,14 |
 
 **Art. 2º** O disposto no art. 1º não se aplica aos utensílios de corte de louça importados da China.
 
@@ -79,7 +86,18 @@ A íntegra das condições acordadas no mencionado compromisso está devidamente
 
 A fim de verificar o cumprimento dos termos acordados, com base no item 6 do Anexo I da Resolução no3, de 2014 ("monitoramento dos preços"), foram conduzidas verificações in loco nas produtoras/exportadoras participantes nas datas a seguir arroladas:
 
-<table><tr></tr><tr><td><p>Empresas</p></td><td><p>Data da verificação</p></td></tr><tr><td><p>Liling Ruixiang Ceramics Industrial Co. Ltd.</p></td><td><p>13 e 14 de abril de 2015</p></td></tr><tr><td><p>Liling Kalring Trading Co. Ltd.</p></td><td><p>15 e 16 de abril de 2015</p></td></tr><tr><td><p>Shenzhen K&amp;L Union Industry Co., Ltd.</p></td><td><p>20 e 21 de abril de 2015</p></td></tr><tr><td><p>Shenzhen Fuliyuan Porcelain Co Ltd.</p></td><td><p>22 e 23 de abril de 2015</p></td></tr><tr><td><p>Shenzhen Zhan Peng Xiang Ind Co Ltd.</p></td><td><p>9 e 10 de novembro de 2016</p><p>13 e 14 de dezembro de 2017</p></td></tr><tr><td><p>Shenzhen Shida Co, Ltd.</p></td><td><p>11 e 14 de novembro de 2016</p></td></tr><tr><td><p>Shenzhen Moreroll Imp. &amp; Exp. Co, Ltd.</p></td><td><p>15 e 16 de novembro de 2016</p><p>19 e 20 de dezembro de 2017</p></td></tr><tr><td><p>Shenzhen Gottawa Industrial Ltd.</p></td><td><p>17 e 18 de novembro de 2016</p></td></tr><tr><td><p>Shenzhen SMF Investment Co., Ltd.</p></td><td><p>11 e 12 de dezembro de 2017</p></td></tr><tr><td><p>Shenzhen Yuking Trading Co, Ltd.</p></td><td><p>15 e 18 de dezembro de 2017</p></td></tr></table>
+| Empresas | Data da verificação |
+| --- | --- |
+| Liling Ruixiang Ceramics Industrial Co. Ltd. | 13 e 14 de abril de 2015 |
+| Liling Kalring Trading Co. Ltd. | 15 e 16 de abril de 2015 |
+| Shenzhen K&amp;L Union Industry Co., Ltd. | 20 e 21 de abril de 2015 |
+| Shenzhen Fuliyuan Porcelain Co Ltd. | 22 e 23 de abril de 2015 |
+| Shenzhen Zhan Peng Xiang Ind Co Ltd. | 9 e 10 de novembro de 2016<br>13 e 14 de dezembro de 2017 |
+| Shenzhen Shida Co, Ltd. | 11 e 14 de novembro de 2016 |
+| Shenzhen Moreroll Imp. &amp; Exp. Co, Ltd. | 15 e 16 de novembro de 2016<br>19 e 20 de dezembro de 2017 |
+| Shenzhen Gottawa Industrial Ltd. | 17 e 18 de novembro de 2016 |
+| Shenzhen SMF Investment Co., Ltd. | 11 e 12 de dezembro de 2017 |
+| Shenzhen Yuking Trading Co, Ltd. | 15 e 18 de dezembro de 2017 |
 
 Pontua-se que, em 2014, em sede de monitoramento do compromisso de preços via análise dos dados oficiais de importação fornecidos pela RFB, identificaram-se operações em que o produto objeto do acordo fora internalizado no mercado brasileiro a preço inferior àquele estabelecido no termo firmado em compromisso pelas empresas participantes. Em consequência, a CCIA foi instada, por meio dos Ofícios no04.006/2014/CGAC/Decom/Secex, de 07 de maio de 2014, no7.225/2014/CGAC/Decom/Secex, de 21 de julho de 2014, no07.229/2014/CGAC/Decom/Secex, de 23 de julho de 2014 e no8.255/2014/CGAC/Decom/Secex, de 25 de agosto de 2014 a apresentar esclarecimentos.
 
@@ -203,7 +221,14 @@ Em atenção ao § 9odo art. 175 do Decreto no8.058, de 2013, a versão restrita
 
 No dia 3 de julho de 2019, foi publicada no DOU a Circular Secex no41, de 2 de julho de 2019, por meio da qual a Secretaria de Comércio Exterior (Secex) tornou públicos os prazos que servem de parâmetro para esta revisão, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art.55</p></td><td><p>Audiência com partes interessadas</p></td><td><p>23 de julho de 2019</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da revisão</p></td><td><p>12 de agosto de 2019</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>2 de setembro de 2019</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>24 de setembro de 2019</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>14 de outubro de 2019</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final</p></td><td><p>1 de novembro de 2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.55 | Audiência com partes interessadas | 23 de julho de 2019 |
+| art.59 | Encerramento da fase probatória da revisão | 12 de agosto de 2019 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 2 de setembro de 2019 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 24 de setembro de 2019 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 14 de outubro de 2019 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 1 de novembro de 2019 |
 
 Todas as partes interessadas da presente revisão foram notificadas, por meio dos Ofícios nos3.270 a 3.463/2019/CGSA/SDCOM/Secex, de 3 de julho de 2019, sobre a publicação dos prazos para conclusão da investigação.
 
@@ -223,7 +248,11 @@ Nos termos do §6odo art. 55 do Decreto no8.058, de 2013, sobre informações ap
 
 No dia 2 de outubro de 2019, foi publicada no D.O.U. a Circular SECEX no57, de 1ode outubro de 2019, por meio da qual a Secretaria de Comércio Exterior (Secex) prorrogou, em consonância com o disposto no art. §1odo art. 112 do Decreto no8.058, de 2013, o prazo para a conclusão da presente revisão por até dois meses, a partir de 17 de novembro de 2019, e alterou os prazos que servem de parâmetro para esta revisão divulgados por meio da Circular Secex no41, de 2 de julho de 2019, publicada no D.O.U de 3 de julho de 2017, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>11/10/2019</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>04/11/2019</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pelo SDCOM, do parecer de determinação final</p></td><td><p>25/11/2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 11/10/2019 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 04/11/2019 |
+| art. 63 | Expedição, pelo SDCOM, do parecer de determinação final | 25/11/2019 |
 
 Todas as partes interessadas da presente revisão foram notificadas por meio dos Ofícios nos4.884 a 5.071 e 5.076/2019/CGSA/SDCOM/SECEX, de 9 de outubro de 2019, sobre a publicação da referida circular.
 
@@ -309,7 +338,14 @@ O produto objeto da revisão é usualmente classificado nos subitens 6911.10.10,
 
 Classificação e Descrição do ACSM
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição da TEC</p></td></tr><tr><td><p>69</p></td><td><p>Produtos de farinhas siliciosas fósseis ou de terras siliciosas semelhantes e produtos refratários</p></td></tr><tr><td><p>6911</p></td><td><p>Serviços de mesa, artigos de cozinha, outros artigos de uso doméstico e artigos de higiene ou de toucador, de porcelana</p></td></tr><tr><td><p>6911.10</p></td><td><p>Artigos para serviço de mesa ou de cozinha</p></td></tr><tr><td><p>6911.10.10</p></td><td><p>Conjunto (jogo ou aparelho) para jantar, café ou chá, apresentado em embalagem comum</p></td></tr><tr><td><p>6911.10.90</p></td><td><p>Outros</p></td></tr><tr><td><p>6912.00.00</p></td><td><p>Serviços de mesa, artigos de cozinha, outros artigos de uso doméstico e artigos de higiene ou de toucador, de cerâmica, exceto de porcelana</p></td></tr></table>
+| NCM | Descrição da TEC |
+| --- | --- |
+| 69 | Produtos de farinhas siliciosas fósseis ou de terras siliciosas semelhantes e produtos refratários |
+| 6911 | Serviços de mesa, artigos de cozinha, outros artigos de uso doméstico e artigos de higiene ou de toucador, de porcelana |
+| 6911.10 | Artigos para serviço de mesa ou de cozinha |
+| 6911.10.10 | Conjunto (jogo ou aparelho) para jantar, café ou chá, apresentado em embalagem comum |
+| 6911.10.90 | Outros |
+| 6912.00.00 | Serviços de mesa, artigos de cozinha, outros artigos de uso doméstico e artigos de higiene ou de toucador, de cerâmica, exceto de porcelana |
 
 Conforme constou da petição, não haveria razões para se supor que o produto objeto da investigação seja importado em subitens tarifários diferentes dos supramencionados.
 
@@ -323,7 +359,30 @@ Acordos de Preferência Tarifária
 
 Subitens 6911.10.10, 6911.10.90, 6911.90.00 e 6912.00.00
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Acordo</p></td><td><p>Data do Acordo</p></td><td><p>Nomenclatura Ano</p></td><td><p>Preferência</p></td></tr><tr><td><p>Argentina</p></td><td><p>APTR04 - Argentina - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>20%</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>2012</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>APTR04 - Brasil - Bolívia</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>1996</p></td><td><p>48%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36-Mercosul-Bolivia</p></td><td><p>28/05/1997</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35-Mercosul-Chile</p></td><td><p>19/11/1996</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>APTR04 - Colômbia - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>1996</p></td><td><p>28%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - Mercosul - Colômbia</p></td><td><p>31/01/2005</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>28%</p></td></tr><tr><td><p>Cuba</p></td><td><p>ACE62-Mercosul-Cuba</p></td><td><p>26/03/2007</p></td><td><p>NALADI/SH</p></td><td><p>2002</p></td><td><p>100%a</p></td></tr><tr><td><p>Equador</p></td><td><p>APTR04 - Equador - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>40%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59 - Mercosul - Equador</p></td><td><p>31/01/2005</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC-Mercosul-Israel</p></td><td><p>27/04/2010</p></td><td><p>NCM 2004</p></td><td><p>2002</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>1996</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>APTR04 - Paraguai - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>48%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>2012</p></td><td><p>100%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>2012</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>APTR04 - Peru - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>14%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58 - Mercosul-Peru</p></td><td><p>29/12/2005</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>APTR04 - Uruguai - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>1996</p></td><td><p>28%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>2012</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>2012</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>1996</p></td><td><p>28%</p></td></tr></table>
+| País | Acordo | Data do Acordo | Nomenclatura Ano | Preferência |  |
+| --- | --- | --- | --- | --- | --- |
+| Argentina | APTR04 - Argentina - Brasil | 28/12/1984 | NALADI/SH | 1996 | 20% |
+| Argentina | ACE 18 - Mercosul | 20/11/1991 | NCM | 2012 | 100% |
+| Bolívia | APTR04 - Brasil - Bolívia | 28/12/1984 | NALADI/SH 96 | 1996 | 48% |
+| Bolívia | ACE36-Mercosul-Bolivia | 28/05/1997 | NALADI/SH | 1996 | 100% |
+| Chile | ACE35-Mercosul-Chile | 19/11/1996 | NALADI/SH | 1996 | 100% |
+| Colômbia | APTR04 - Colômbia - Brasil | 28/12/1984 | NALADI/SH 96 | 1996 | 28% |
+| Colômbia | ACE59 - Mercosul - Colômbia | 31/01/2005 | NALADI/SH | 1996 | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28/12/1984 | NALADI/SH | 1996 | 28% |
+| Cuba | ACE62-Mercosul-Cuba | 26/03/2007 | NALADI/SH | 2002 | 100%a |
+| Equador | APTR04 - Equador - Brasil | 28/12/1984 | NALADI/SH | 1996 | 40% |
+| Equador | ACE 59 - Mercosul - Equador | 31/01/2005 | NALADI/SH | 1996 | 100% |
+| Israel | ALC-Mercosul-Israel | 27/04/2010 | NCM 2004 | 2002 | 100% |
+| México | APTR04 - México - Brasil | 28/12/1984 | NALADI/SH 96 | 1996 | 20% |
+| Paraguai | APTR04 - Paraguai - Brasil | 28/12/1984 | NALADI/SH | 1996 | 48% |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 2012 | 100% |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 2012 | 100% |
+| Peru | APTR04 - Peru - Brasil | 28/12/1984 | NALADI/SH | 1996 | 14% |
+| Peru | ACE 58 - Mercosul-Peru | 29/12/2005 | NALADI/SH | 1996 | 100% |
+| Uruguai | APTR04 - Uruguai - Brasil | 28/12/1984 | NALADI/SH 96 | 1996 | 28% |
+| Uruguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 2012 | 100% |
+| Uruguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 2012 | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28/12/1984 | NALADI/SH | 1996 | 28% |
 
 3.2. Do produto fabricado no brasil
 
@@ -619,7 +678,16 @@ No que tange às matérias-primas argilas, caulins, feldspato, quartzo, talco, f
 
 Utilizaram-se, para essas matérias-primas, os dados disponibilizados pelo sítio eletrônico United Nations Comtrade Database (Comtrade - Disponível em: https://comtrade.un.org/), cuja extração levou em conta a nomenclatura do Sistema Harmonizado (SH) (em nível de seis dígitos) relativamente às principais matérias-primas identificadas na estrutura de produção dos objetos de louças e que se resumem na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Matéria-prima</p></td><td><p>Código SH</p></td></tr><tr><td><p>Argilas</p></td><td><p>2508.40</p></td></tr><tr><td><p>Caulins</p></td><td><p>2507.00</p></td></tr><tr><td><p>Feldspato</p></td><td><p>2529.10</p></td></tr><tr><td><p>Quartzo</p></td><td><p>2506.10</p></td></tr><tr><td><p>Talco</p></td><td><p>2526.10</p><p>2526.20</p></td></tr><tr><td><p>Fritas de vidro (esmalte)</p></td><td><p>3207.40</p></td></tr><tr><td><p>Tinta (corantes)</p></td><td><p>3207.10</p></td></tr><tr><td><p>Gesso</p></td><td><p>2520.20</p></td></tr></table>
+| Matéria-prima | Código SH |
+| --- | --- |
+| Argilas | 2508.40 |
+| Caulins | 2507.00 |
+| Feldspato | 2529.10 |
+| Quartzo | 2506.10 |
+| Talco | 2526.10<br>2526.20 |
+| Fritas de vidro (esmalte) | 3207.40 |
+| Tinta (corantes) | 3207.10 |
+| Gesso | 2520.20 |
 
 Considerando-se que aos preços indicados no Comtrade são apresentados na condição Cost, Insurance, Freight (CIF), aos valores obtidos foram adicionados montantes a título de imposto de importação (II), despesas de internação e frete interno do porto ao importador.
 
@@ -631,11 +699,30 @@ Os custos das matérias-primas internalizadas, consoante a metodologia explanada
 
 Valores em US$/t
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Código SH</p></td><td><p>Preço CIF</p></td><td><p>II</p></td><td><p>Despesas de internação e Frete interno</p></td><td><p>Custo Matéria-Prima</p></td></tr><tr><td><p>Argilas</p></td><td><p>2508.40</p></td><td><p>290,71</p></td><td><p>8,72 a</p></td><td><p>61,06</p></td><td><p>360,49</p></td></tr><tr><td><p>Caulins</p></td><td><p>2507.00</p></td><td><p>234,01</p></td><td><p>7,02 a</p></td><td><p>61,06</p></td><td><p>302,09</p></td></tr><tr><td><p>Feldspato</p></td><td><p>2529.10</p></td><td><p>299,94</p></td><td><p>9,00 a</p></td><td><p>61,06</p></td><td><p>370,00</p></td></tr><tr><td><p>Quartzo</p></td><td><p>2506.10</p></td><td><p>291,50</p></td><td><p>8,75 a</p></td><td><p>61,06</p></td><td><p>361,31</p></td></tr><tr><td><p>Talco</p></td><td><p>2526.10 e</p><p>2526.20</p></td><td><p>500,83</p></td><td><p>15,03 a</p></td><td><p>61,06</p></td><td><p>576,92</p></td></tr><tr><td><p>Fritas de vidro</p></td><td><p>3207.40</p></td><td><p>2.793,64</p></td><td><p>139,68 b</p></td><td><p>61,06</p></td><td><p>2.994,38</p></td></tr><tr><td><p>Corantes</p></td><td><p>3207.10</p></td><td><p>5.058,52</p></td><td><p>252,93 b</p></td><td><p>61,06</p></td><td><p>5.372,50</p></td></tr><tr><td><p>Gesso</p></td><td><p>2520.20</p></td><td><p>235,46</p></td><td><p>11,77 b</p></td><td><p>61,06</p></td><td><p>308,30</p></td></tr></table>
+| Item | Código SH | Preço CIF | II | Despesas de internação e Frete interno | Custo Matéria-Prima |
+| --- | --- | --- | --- | --- | --- |
+| Argilas | 2508.40 | 290,71 | 8,72 a | 61,06 | 360,49 |
+| Caulins | 2507.00 | 234,01 | 7,02 a | 61,06 | 302,09 |
+| Feldspato | 2529.10 | 299,94 | 9,00 a | 61,06 | 370,00 |
+| Quartzo | 2506.10 | 291,50 | 8,75 a | 61,06 | 361,31 |
+| Talco | 2526.10 e<br>2526.20 | 500,83 | 15,03 a | 61,06 | 576,92 |
+| Fritas de vidro | 3207.40 | 2.793,64 | 139,68 b | 61,06 | 2.994,38 |
+| Corantes | 3207.10 | 5.058,52 | 252,93 b | 61,06 | 5.372,50 |
+| Gesso | 2520.20 | 235,46 | 11,77 b | 61,06 | 308,30 |
 
 O coeficiente técnico de consumo para cada matéria-prima foi determinado com base na estrutura de produto do peticionário, a partir do levantamento do consumo específico cadastrado de cada insumo nas formulações das massas.
 
-<table><tr></tr><tr><td><p>Matéria-prima</p></td><td><p>Preço unitário ou %</p></td><td><p>Coeficiente técnico</p></td><td><p>Valor total (US$/t)</p></td></tr><tr><td><p>Argilas (US$/t)</p></td><td><p>360,49</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Caulins (US$/t)</p></td><td><p>302,09</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Feldspato (US$/t)</p></td><td><p>370,00</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Quartzo (US$/t)</p></td><td><p>361,31</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Talco (US$/t)</p></td><td><p>576,92</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Esmalte - fritas (US$/t)</p></td><td><p>2.994,38</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Tinta - corantes (US$/t)</p></td><td><p>5.372,50</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Gesso (US$/t)</p></td><td><p>308,30</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Total (US$/t)</p></td><td></td><td></td><td><p>622,66</p></td></tr></table>
+| Matéria-prima | Preço unitário ou % | Coeficiente técnico | Valor total (US$/t) |
+| --- | --- | --- | --- |
+| Argilas (US$/t) | 360,49 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Caulins (US$/t) | 302,09 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Feldspato (US$/t) | 370,00 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Quartzo (US$/t) | 361,31 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Talco (US$/t) | 576,92 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Esmalte - fritas (US$/t) | 2.994,38 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Tinta - corantes (US$/t) | 5.372,50 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Gesso (US$/t) | 308,30 | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Total (US$/t) |  |  | 622,66 |
 
 5.1.1.2. Do gás natural
 
@@ -669,7 +756,13 @@ Alternativamente aos preços da utilidade no mercado chinês, com relação ao p
 
 No que se refere à sugestão de preço apresentada pela Oxford, baseada em índices relativos ao GNL, sopesou-se prudente e conservador ter em mente que parte do gás importado pela China está na forma de GNL e outra parte ingressa no país por dutos. Assim, procedeu-se à ponderação dos índices de preços internacionais, com base nos volumes de cada forma de importação de gás pela China em 2017, conforme a BP Statistical Review of World Energy. Além dos volumes de cada forma de importação de gás, também foram obtidos a partir da BP Statistical Review of World Energy os índices de preços do GN relativos à Alemanha, Reino Unido, Holanda, Estados Unidos da América e Canada, conforme constam da tabela abaixo:
 
-<table><tr></tr><tr><td><p>Forma de importação</p></td><td><p>GNL</p></td><td><p>GN</p></td></tr><tr><td></td><td><p>Japan CIF</p></td><td><p>Japan Korea Marker (JKM)</p></td><td><p>Average German Import Price</p></td><td><p>UK (Heren NBP Index)</p></td><td><p>Netherlands TTF (DA Heren Index)</p></td><td><p>US Henry Hub</p></td><td><p>Canada (Alberta)</p></td></tr><tr><td><p>Índices de preços (em US$ por milhões de Btu)</p></td><td><p>8,1</p></td><td><p>7,13</p></td><td><p>5,62</p></td><td><p>5,8</p></td><td><p>5,72</p></td><td><p>2,96</p></td><td><p>1,6</p></td></tr><tr><td><p>Preços médios (em US$ por milhões de Btu)</p></td><td><p>7,62</p></td><td><p>4,34</p></td></tr><tr><td><p>Importações chinesas (em bilhões de metros cúbicos)</p></td><td><p>52,6</p></td><td><p>39,4</p></td></tr><tr><td><p>Preço Ponderado CIF (em US$ por milhões de Btu)</p></td><td><p>6,21</p></td></tr></table>
+| Forma de importação | GNL | GN |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Japan CIF | Japan Korea Marker (JKM) | Average German Import Price | UK (Heren NBP Index) | Netherlands TTF (DA Heren Index) | US Henry Hub | Canada (Alberta) |
+| Índices de preços (em US$ por milhões de Btu) | 8,1 | 7,13 | 5,62 | 5,8 | 5,72 | 2,96 | 1,6 |
+| Preços médios (em US$ por milhões de Btu) | 7,62 | 4,34 |  |  |  |  |  |
+| Importações chinesas (em bilhões de metros cúbicos) | 52,6 | 39,4 |  |  |  |  |  |
+| Preço Ponderado CIF (em US$ por milhões de Btu) | 6,21 |  |  |  |  |  |  |
 
 O coeficiente técnico do gás natural, por sua vez, foi determinado com base no consumo da Oxford em P5, convertido de 14.056.187 metros cúbicos para 497.323,28 milhões de Btu com base em fator divulgado pelo IndexMundi, disponível em https://www.indexmundi.com/commodities/glossary/mmbtu, qual seja, um milhão de Btu equivalendo a 28,263682 metros cúbicos de gás natural em temperatura e pressão definidas. O coeficiente de 19,39 milhões de Btu por tonelada foi obtido dividindo-se o consumo de gás em milhões de Btu pela produção de objetos de louça em P5, equivalente a 25.642,4 t.
 
@@ -683,13 +776,29 @@ A tradução protocolada dá conta de que os dados em destaque foram retirados d
 
 Dados de formação da remuneração mensal média na China
 
-<table><tr></tr><tr><td><p>Salário bruto médio mensal previsto para 2017 (em RMB)</p></td><td><p>6.193</p></td></tr><tr><td><p>Salário bruto médio mensal previsto para 2017 (em US$)</p></td><td><p>917</p></td></tr><tr><td><p>Horas trabalhadas por semana</p></td><td><p>40</p></td></tr><tr><td><p>Dias úteis por semana</p></td><td><p>5</p></td></tr><tr><td><p>Horas extras mensais admitidas, com adicional hora extra</p></td><td><p>36</p></td></tr><tr><td><p>Feriados remunerados</p></td><td><p>11</p></td></tr><tr><td><p>Férias remuneradas (dias úteis por ano)</p></td><td><p>15</p></td></tr><tr><td><p>Pagamentos extraordinários por ano em salários (13 o e/ou 14 o salário)</p></td><td><p>13 o , frequentemente até 14 o salário (usual, mas não exigido em lei)</p></td></tr></table>
+| Salário bruto médio mensal previsto para 2017 (em RMB) | 6.193 |
+| --- | --- |
+| Salário bruto médio mensal previsto para 2017 (em US$) | 917 |
+| Horas trabalhadas por semana | 40 |
+| Dias úteis por semana | 5 |
+| Horas extras mensais admitidas, com adicional hora extra | 36 |
+| Feriados remunerados | 11 |
+| Férias remuneradas (dias úteis por ano) | 15 |
+| Pagamentos extraordinários por ano em salários (13 o e/ou 14 o salário) | 13 o , frequentemente até 14 o salário (usual, mas não exigido em lei) |
 
 No que tange às contribuições para a seguridade social, a tradução pontua que seus valores, bem como seu rateio entre empregador e empregado, são regulamentados regionalmente de modo diverso. Em maio de 2018, por exemplo, o encargo para o empregador ficava entre 28,5% (Guangdong) e 44,5% (Pequim) de salário bruto. A Oxford sugeriu a utilização de média destes dois percentuais com vistas a se apurar valor correspondente às contribuições de seguridade. A tabela seguinte resume o cálculo:
 
 Custo unitário médio de mão de obra
 
-<table><tr></tr><tr><td><p>Salário bruto médio mensal previsto para 2017 (em US$)</p></td><td><p>917</p></td></tr><tr><td><p>Seguridade Social (36,5% sobre o salário bruto)</p></td><td><p>334,71</p></td></tr><tr><td><p><em>Subtotal</em></p></td><td><p>1.251,71</p></td></tr><tr><td><p>Férias remuneradas (15 dias úteis por ano, cerca de 20 dias corridos)</p></td><td><p>69,54</p></td></tr><tr><td><p>Pagamentos extraordinários por ano em salários (13 o salário)</p></td><td><p>104,31</p></td></tr><tr><td><p>Total</p></td><td><p>1.425,55</p></td></tr><tr><td><p>Horas trabalhadas por mês*</p></td><td><p>168</p></td></tr><tr><td><p>Custo médio da mão de obra (US$/hora)</p></td><td><p>8,49</p></td></tr></table>
+| Salário bruto médio mensal previsto para 2017 (em US$) | 917 |
+| --- | --- |
+| Seguridade Social (36,5% sobre o salário bruto) | 334,71 |
+| *Subtotal* | 1.251,71 |
+| Férias remuneradas (15 dias úteis por ano, cerca de 20 dias corridos) | 69,54 |
+| Pagamentos extraordinários por ano em salários (13 o salário) | 104,31 |
+| Total | 1.425,55 |
+| Horas trabalhadas por mês\* | 168 |
+| Custo médio da mão de obra (US$/hora) | 8,49 |
 
 Assim, essa metodologia resultou em custo unitário médio de mão de obra de US$ 8,49/h, para o fim de se construir o valor normal.
 
@@ -715,11 +824,21 @@ As tabelas seguintes sumarizam os dados obtidos:
 
 Percentuais de representatividade dos outros insumos, da manutenção e de embalagem no custo com matéria-prima da indústria doméstica
 
-<table><tr></tr><tr><td><p>Rubricas</p></td><td><p>Custos (R$)</p></td><td><p>%</p></td></tr><tr><td><p>Matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Refratários</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Embalagens</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Manutenção e outras</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr></table>
+| Rubricas | Custos (R$) | % |
+| --- | --- | --- |
+| Matérias-primas | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Refratários | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Embalagens | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Manutenção e outras | [CONFIDENCIAL] | [CONFIDENCIAL} |
 
 Custos com outros insumos, da manutenção e de embalagem na China
 
-<table><tr></tr><tr><td><p>Rubricas</p></td><td><p>%</p></td><td><p>Custos (US$)</p></td></tr><tr><td><p>Matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Refratários</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Embalagens</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Manutenção</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr></table>
+| Rubricas | % | Custos (US$) |
+| --- | --- | --- |
+| Matérias-primas | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Refratários | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Embalagens | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Manutenção | [CONFIDENCIAL] | [CONFIDENCIAL} |
 
 No que se refere aos custos com a decalcomania, decoração aplicada sobre a peça após a segunda queima, o peticionário sugeriu cálculo com base no padrão médio de uma folha de 50 cm x 70 cm com ilustrações suficientes para decorar um aparelho contendo 20 peças, quais sejam quatro pratos rasos, quatro pratos fundos, quatro pratos de sobremesa, quatro xícaras e quatro pires. O peticionário sugeriu a composição do custo de decalcomania a partir de cotações de preço de decalques junto a fornecedores (preço médio de US$ 2,75 por folha).
 
@@ -729,11 +848,21 @@ Não se acatou a metodologia proposta pelo peticionário, por terem sido conside
 
 Percentual de representatividade da decalcomania no custo de produção da indústria doméstica
 
-<table><tr></tr><tr><td><p>Rubricas</p></td><td><p>Custos (R$)</p></td><td><p>%</p></td></tr><tr><td><p>Matéria-prima (Decalque)</p></td><td><p>[CONFIDENCIAL]</p></td><td></td></tr><tr><td><p>Gás natural (Decalque)</p></td><td><p>[CONFIDENCIAL]</p></td><td></td></tr><tr><td><p>Mão de obra direta (Decalque)</p></td><td><p>[CONFIDENCIAL]</p></td><td></td></tr><tr><td><p>Outros custos fixos (Decalque)</p></td><td><p>[CONFIDENCIAL]</p></td><td></td></tr><tr><td><p>Decalcomania</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Custo de Produção Total</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Rubricas | Custos (R$) | % |
+| --- | --- | --- |
+| Matéria-prima (Decalque) | [CONFIDENCIAL] |  |
+| Gás natural (Decalque) | [CONFIDENCIAL] |  |
+| Mão de obra direta (Decalque) | [CONFIDENCIAL] |  |
+| Outros custos fixos (Decalque) | [CONFIDENCIAL] |  |
+| Decalcomania | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Custo de Produção Total | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Custos com decalcomania
 
-<table><tr></tr><tr><td><p>Rubricas</p></td><td><p>%</p></td><td><p>Custos (US$)</p></td></tr><tr><td><p>Decalcomania</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr><tr><td><p>Custo de Produção</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL}</p></td></tr></table>
+| Rubricas | % | Custos (US$) |
+| --- | --- | --- |
+| Decalcomania | [CONFIDENCIAL] | [CONFIDENCIAL} |
+| Custo de Produção | [CONFIDENCIAL] | [CONFIDENCIAL} |
 
 5.1.1.6. Da depreciação, das despesas gerais, administrativas, comerciais, financeiras e do lucro
 
@@ -749,7 +878,14 @@ Percentuais de despesas e margem de lucro
 
 Em mil ienes
 
-<table><tr></tr><tr><td></td><td><p>Noritake Co. Limited</p></td></tr><tr><td></td><td><p>Valores</p></td><td><p>%</p></td></tr><tr><td><p>CPV</p></td><td><p>17.019,50</p></td><td><p>100,0</p></td></tr><tr><td><p>Depreciação</p></td><td><p>1.001,25</p></td><td><p>5,9</p></td></tr><tr><td><p>Despesas gerais, administrativas e comerciais</p></td><td><p>6.598,25</p></td><td><p>38,8</p></td></tr><tr><td><p>Despesas financeiras</p></td><td><p>13,50</p></td><td><p>0,1</p></td></tr><tr><td><p>Lucro</p></td><td><p>4.291,25</p></td><td><p>25,2</p></td></tr></table>
+|  | Noritake Co. Limited |  |
+| --- | --- | --- |
+|  | Valores | % |
+| CPV | 17.019,50 | 100,0 |
+| Depreciação | 1.001,25 | 5,9 |
+| Despesas gerais, administrativas e comerciais | 6.598,25 | 38,8 |
+| Despesas financeiras | 13,50 | 0,1 |
+| Lucro | 4.291,25 | 25,2 |
 
 Cumpre destacar que não foram consideradas as rubricas relativas a outras despesas e receitas operacionais, que se encontram disponíveis na demonstração financeira da empresa Noritake Co. Limited, como base para a obtenção dos percentuais relativos às despesas operacionais e à margem de lucro, conforme se detalhou anteriormente. Para fins de início da investigação, optou-se por adotar postura conservadora e desconsiderar outras despesas/receitas operacionais, para evitar distorções no valor normal ocasionadas por gastos alheios ao objeto social da empresa, já que ainda não se dispõe de detalhamento suficiente dos tipos de despesas e receitas, assim como dos respectivos valores, que as compõem.
 

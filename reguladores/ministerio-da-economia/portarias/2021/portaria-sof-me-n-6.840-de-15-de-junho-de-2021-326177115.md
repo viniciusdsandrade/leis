@@ -25,19 +25,31 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Excluir, do Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.1.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Primárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.2.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Financeiras</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.2.2.06.1.0 | Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Primárias |
+| 1.9.2.2.06.2.0 | Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Financeiras |
 
 **Art. 2º** Incluir, no Anexo da Portaria SOF nº 45, de 2015, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.3.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas Primárias de Exercícios Anteriores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.4.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas Financeiras de Exercícios Anteriores</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.2.2.06.3.0 | Restituição de Despesas Primárias de Exercícios Anteriores |
+| 1.9.2.2.06.4.0 | Restituição de Despesas Financeiras de Exercícios Anteriores |
 
 **Art. 3º** Excluir, do Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.1.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Primárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.2.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Financeiras</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.2.2.06.1.0 | Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Primárias |
+| 1.9.2.2.06.2.0 | Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Financeiras |
 
 **Art. 4º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.3.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas Primárias de Exercícios Anteriores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.2.06.4.0</p></td>      <td rowspan="1" colspan="1"><p>Restituição de Despesas Financeiras de Exercícios Anteriores</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.2.2.06.3.0 | Restituição de Despesas Primárias de Exercícios Anteriores |
+| 1.9.2.2.06.4.0 | Restituição de Despesas Financeiras de Exercícios Anteriores |
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os efeitos dos arts. 1º e 2º retroativamente a 1º de janeiro de 2021 e os efeitos dos arts. 3º e 4º a partir do exercício financeiro de 2022, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária.
 

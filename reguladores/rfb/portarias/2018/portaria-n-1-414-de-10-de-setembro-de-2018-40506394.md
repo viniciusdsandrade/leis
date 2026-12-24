@@ -33,4 +33,20 @@ ANEXO ÚNICO
 
 DELEGACIAS DA RECEITA FEDERAL DO BRASIL DE JULGAMENTO
 
-<table><tr></tr><tr><td><p>Denominação</p></td><td><p>Sigla</p></td><td><p>Localidade</p></td><td><p>UF</p></td><td><p>Quantidade de Turmas</p></td></tr><tr><td><p>DRJ - Brasília</p></td><td><p>DRJ/BSB</p></td><td><p>Brasília</p></td><td><p>DF</p></td><td><p>9</p></td></tr><tr><td><p>DRJ - Campo Grande</p></td><td><p>DRJ/CGE</p></td><td><p>Campo Grande</p></td><td><p>MS</p></td><td><p>4</p></td></tr><tr><td><p>DRJ - Belém</p></td><td><p>DRJ/BEL</p></td><td><p>Belém</p></td><td><p>PA</p></td><td><p>5</p></td></tr><tr><td><p>DRJ - Fortaleza</p></td><td><p>DRJ/FOR</p></td><td><p>Fortaleza</p></td><td><p>CE</p></td><td><p>7</p></td></tr><tr><td><p>DRJ - Recife</p></td><td><p>DRJ/REC</p></td><td><p>Recife</p></td><td><p>PE</p></td><td><p>9</p></td></tr><tr><td><p>DRJ - Salvador</p></td><td><p>DRJ/SDR</p></td><td><p>Salvador</p></td><td><p>BA</p></td><td><p>7</p></td></tr><tr><td><p>DRJ - Belo Horizonte</p></td><td><p>DRJ/BHE</p></td><td><p>Belo Horizonte</p></td><td><p>MG</p></td><td><p>10</p></td></tr><tr><td><p>DRJ - Juiz de Fora</p></td><td><p>DRJ/JFA</p></td><td><p>Juiz de Fora</p></td><td><p>MG</p></td><td><p>7</p></td></tr><tr><td><p>DRJ - Rio de Janeiro</p></td><td><p>DRJ/RJO</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td><td><p>19</p></td></tr><tr><td><p>DRJ - Ribeirão Preto</p></td><td><p>DRJ/RPO</p></td><td><p>Ribeirão Preto</p></td><td><p>SP</p></td><td><p>10</p></td></tr><tr><td></td><td></td><td><p>Campinas</p></td><td><p>SP</p></td><td><p>5</p></td></tr><tr><td><p>DRJ - São Paulo</p></td><td><p>DRJ/SPO</p></td><td><p>São Paulo</p></td><td><p>SP</p></td><td><p>19</p></td></tr><tr><td><p>DRJ - Curitiba</p></td><td><p>DRJ/CTA</p></td><td><p>Curitiba</p></td><td><p>PR</p></td><td><p>9</p></td></tr><tr><td><p>DRJ - Florianópolis</p></td><td><p>DRJ/FNS</p></td><td><p>Florianópolis</p></td><td><p>SC</p></td><td><p>7</p></td></tr><tr><td><p>DRJ - Porto Alegre</p></td><td><p>DRJ/POA</p></td><td><p>Porto Alegre</p></td><td><p>RS</p></td><td><p>8</p></td></tr></table>
+| Denominação | Sigla | Localidade | UF | Quantidade de Turmas |
+| --- | --- | --- | --- | --- |
+| DRJ - Brasília | DRJ/BSB | Brasília | DF | 9 |
+| DRJ - Campo Grande | DRJ/CGE | Campo Grande | MS | 4 |
+| DRJ - Belém | DRJ/BEL | Belém | PA | 5 |
+| DRJ - Fortaleza | DRJ/FOR | Fortaleza | CE | 7 |
+| DRJ - Recife | DRJ/REC | Recife | PE | 9 |
+| DRJ - Salvador | DRJ/SDR | Salvador | BA | 7 |
+| DRJ - Belo Horizonte | DRJ/BHE | Belo Horizonte | MG | 10 |
+| DRJ - Juiz de Fora | DRJ/JFA | Juiz de Fora | MG | 7 |
+| DRJ - Rio de Janeiro | DRJ/RJO | Rio de Janeiro | RJ | 19 |
+| DRJ - Ribeirão Preto | DRJ/RPO | Ribeirão Preto | SP | 10 |
+|  |  | Campinas | SP | 5 |
+| DRJ - São Paulo | DRJ/SPO | São Paulo | SP | 19 |
+| DRJ - Curitiba | DRJ/CTA | Curitiba | PR | 9 |
+| DRJ - Florianópolis | DRJ/FNS | Florianópolis | SC | 7 |
+| DRJ - Porto Alegre | DRJ/POA | Porto Alegre | RS | 8 |

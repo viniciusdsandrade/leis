@@ -21,7 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍBA -UFDPar, nomeado pela Por
 
 **Art. 1º** Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Fisioterapia, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>      <td rowspan="1" colspan="1"><p>Kaline de Melo Rocha</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/Classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º lugar</p></td>      <td rowspan="1" colspan="1"><p>Maria Gabriela Cardoso Teles Monteiro</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º lugar</p></td>      <td rowspan="1" colspan="1"><p>Izabelle Macedo de Sousa</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º lugar | Kaline de Melo Rocha | Aprovada/Classificada |
+| 2º lugar | Maria Gabriela Cardoso Teles Monteiro | Aprovada |
+| 3º lugar | Izabelle Macedo de Sousa | Aprovada |
 
 Art. 2ºEsta Portaria entra em vigor na data de sua publicação.
 

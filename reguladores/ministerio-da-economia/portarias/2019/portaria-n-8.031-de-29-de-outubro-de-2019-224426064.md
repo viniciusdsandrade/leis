@@ -39,10 +39,158 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24209 - Centro Nacional de Tecnologia Eletrônica Avançada - S.A. - CEITEC</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>648.264</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 662</p></td><td><p>2021 6432</p></td><td><p>Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>648.264</p></td></tr><tr><td><p>19 662</p></td><td><p>2021 6432 0001</p></td><td><p>Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>648.264</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>648.264</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>648.264</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>648.264</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>1.088.101</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 125</p></td><td><p>2071 20YU</p></td><td><p>Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.088.101</p></td></tr><tr><td><p>11 125</p></td><td><p>2071 20YU 0001</p></td><td><p>Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.088.101</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>136</p></td><td><p>1.088.101</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>5.534.075</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.017.557</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.017.557</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>136</p></td><td><p>3.017.557</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.516.518</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.516.518</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.516.518</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>6.622.176</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.622.176</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2078</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade</p></td><td><p>900.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>900.000</p></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>307</p></td><td><p>900.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>900.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>900.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52903 - Fundo do Serviço Militar</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>1.514.225</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 122</p></td><td><p>2058 2872</p></td><td><p>Mobilização para o Serviço Militar Obrigatório</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.514.225</p></td></tr><tr><td><p>05 122</p></td><td><p>2058 2872 0001</p></td><td><p>Mobilização para o Serviço Militar Obrigatório - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.514.225</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>175</p></td><td><p>829.856</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>175</p></td><td><p>684.369</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.514.225</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.514.225</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>968.254</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>2058 20XN</p></td><td><p>Aprestamento da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>968.254</p></td></tr><tr><td><p>05 152</p></td><td><p>2058 20XN 0001</p></td><td><p>Aprestamento da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>968.254</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>281</p></td><td><p>968.254</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>968.254</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>968.254</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24209 - Centro Nacional de Tecnologia Eletrônica Avançada - S.A. - CEITEC |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 648.264 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 662 | 2021 6432 | Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores |  |  |  |  |  |  | 648.264 |
+| 19 662 | 2021 6432 0001 | Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores - Nacional |  |  |  |  |  |  | 648.264 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 648.264 |
+| TOTAL - FISCAL | 648.264 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 648.264 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 1.088.101 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 11 125 | 2071 20YU | Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho |  |  |  |  |  |  | 1.088.101 |
+| 11 125 | 2071 20YU 0001 | Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho - Nacional |  |  |  |  |  |  | 1.088.101 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 136 | 1.088.101 |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 5.534.075 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 2000 | Administração da Unidade |  |  |  |  |  |  | 3.017.557 |
+| 04 122 | 2110 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 3.017.557 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 136 | 3.017.557 |
+| 04 122 | 2110 20TP | Ativos Civis da União |  |  |  |  |  |  | 2.516.518 |
+| 04 122 | 2110 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 2.516.518 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 2.516.518 |
+| TOTAL - FISCAL | 6.622.176 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.622.176 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2078 | Conservação e Uso Sustentável da Biodiversidade | 900.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 2078 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 900.000 |
+| 18 541 | 2078 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 900.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 307 | 900.000 |
+| TOTAL - FISCAL | 900.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 900.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52903 - Fundo do Serviço Militar |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2058 | Defesa Nacional | 1.514.225 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 122 | 2058 2872 | Mobilização para o Serviço Militar Obrigatório |  |  |  |  |  |  | 1.514.225 |
+| 05 122 | 2058 2872 0001 | Mobilização para o Serviço Militar Obrigatório - Nacional |  |  |  |  |  |  | 1.514.225 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 175 | 829.856 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 175 | 684.369 |
+| TOTAL - FISCAL | 1.514.225 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.514.225 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2058 | Defesa Nacional | 968.254 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 152 | 2058 20XN | Aprestamento da Marinha |  |  |  |  |  |  | 968.254 |
+| 05 152 | 2058 20XN 0001 | Aprestamento da Marinha - Nacional |  |  |  |  |  |  | 968.254 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 281 | 968.254 |
+| TOTAL - FISCAL | 968.254 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 968.254 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24209 - Centro Nacional de Tecnologia Eletrônica Avançada - S.A. - CEITEC</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>648.264</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 662</p></td><td><p>2021 6432</p></td><td><p>Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>648.264</p></td></tr><tr><td><p>19 662</p></td><td><p>2021 6432 0001</p></td><td><p>Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>648.264</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>648.264</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>648.264</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>648.264</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>1.088.101</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 125</p></td><td><p>2071 20YU</p></td><td><p>Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.088.101</p></td></tr><tr><td><p>11 125</p></td><td><p>2071 20YU 0001</p></td><td><p>Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.088.101</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>1.088.101</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>5.534.075</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.017.557</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.017.557</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>3.017.557</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.516.518</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.516.518</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>2.516.518</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>6.622.176</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.622.176</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24209 - Centro Nacional de Tecnologia Eletrônica Avançada - S.A. - CEITEC |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 648.264 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 662 | 2021 6432 | Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores |  |  |  |  |  |  | 648.264 |
+| 19 662 | 2021 6432 0001 | Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores - Nacional |  |  |  |  |  |  | 648.264 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 648.264 |
+| TOTAL - FISCAL | 648.264 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 648.264 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 1.088.101 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 11 125 | 2071 20YU | Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho |  |  |  |  |  |  | 1.088.101 |
+| 11 125 | 2071 20YU 0001 | Fiscalização de Obrigações Trabalhistas e Inspeção em Segurança e Saúde no Trabalho - Nacional |  |  |  |  |  |  | 1.088.101 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 1.088.101 |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 5.534.075 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 2000 | Administração da Unidade |  |  |  |  |  |  | 3.017.557 |
+| 04 122 | 2110 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 3.017.557 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 3.017.557 |
+| 04 122 | 2110 20TP | Ativos Civis da União |  |  |  |  |  |  | 2.516.518 |
+| 04 122 | 2110 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 2.516.518 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 174 | 2.516.518 |
+| TOTAL - FISCAL | 6.622.176 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.622.176 |  |  |  |  |  |  |  |  |
 
-<table><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2078</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade</p></td><td><p>900.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>900.000</p></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>900.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>900.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>900.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>900.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52903 - Fundo do Serviço Militar</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>1.514.225</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 122</p></td><td><p>2058 2872</p></td><td><p>Mobilização para o Serviço Militar Obrigatório</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.514.225</p></td></tr><tr><td><p>05 122</p></td><td><p>2058 2872 0001</p></td><td><p>Mobilização para o Serviço Militar Obrigatório - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.514.225</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>829.856</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>684.369</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.514.225</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.514.225</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>968.254</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>2058 20XN</p></td><td><p>Aprestamento da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>968.254</p></td></tr><tr><td><p>05 152</p></td><td><p>2058 20XN 0001</p></td><td><p>Aprestamento da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>968.254</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>968.254</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>968.254</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>968.254</p></td></tr></table>
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2078 | Conservação e Uso Sustentável da Biodiversidade | 900.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 2078 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 900.000 |
+| 18 541 | 2078 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 900.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 900.000 |
+| TOTAL - FISCAL | 900.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 900.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52903 - Fundo do Serviço Militar |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2058 | Defesa Nacional | 1.514.225 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 122 | 2058 2872 | Mobilização para o Serviço Militar Obrigatório |  |  |  |  |  |  | 1.514.225 |
+| 05 122 | 2058 2872 0001 | Mobilização para o Serviço Militar Obrigatório - Nacional |  |  |  |  |  |  | 1.514.225 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 829.856 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 174 | 684.369 |
+| TOTAL - FISCAL | 1.514.225 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.514.225 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2058 | Defesa Nacional | 968.254 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 152 | 2058 20XN | Aprestamento da Marinha |  |  |  |  |  |  | 968.254 |
+| 05 152 | 2058 20XN 0001 | Aprestamento da Marinha - Nacional |  |  |  |  |  |  | 968.254 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 968.254 |
+| TOTAL - FISCAL | 968.254 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 968.254 |  |  |  |  |  |  |  |  |

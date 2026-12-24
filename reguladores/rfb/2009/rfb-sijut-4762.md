@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4762/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4762/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4762"
-sha256_texto: "56b8f6b0bff49a00917813dda5fae9366b2b1ef0f9967e113b144bfb2a1c542e"
+sha256_texto: "b5db6721593b82f1ceb0381f114a38641ab56482443ae08cd3dc3bd3d6ba8892"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 45, de 29 de junho de 2009
@@ -55,13 +55,19 @@ a) - do mês de junho, para eventos ocorridos nos meses de janeiro a maio do res
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 30 DIPJ -Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ - Lucro Presumido e Arbitrado Ano-calendário de 2008
 
-<table>   <tbody><tr>    <td>    <p>Data de    Apresentação </p>      </td>    <td>    <p>Declarações,    Demonstrativos e Documentos </p>      </td>     <td>    <p>Período    de Apuração </p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>De    Interesse Principal das Pessoas Jurídicas </p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>     <td>    <p>30 </p>      </td>    <td>    <p>DIPJ    -Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais    PJ - Lucro Presumido e Arbitrado </p>      </td>    <td>    <p>Ano-calendário    de 2008 </p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 30 | DIPJ -Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ - Lucro Presumido e Arbitrado | Ano-calendário de 2008 |
 
 **Art. 4º** Fica incluída na Agenda Tributária do mês de julho de 2009, anexa ao ADE Codac nº 44, de 2009, a seguinte disposição:
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 15 DIPJ -Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ - Lucro Presumido e Arbitrado Ano-calendário de 2008
 
-<table>   <tbody><tr>    <td>    <p>Data de    Apresentação </p>      </td>    <td>     <p>Declarações,    Demonstrativos e Documentos </p>      </td>    <td>    <p>Período    de Apuração </p>      </td>    </tr>   <tr>    <td>     <p> </p>      </td>    <td>    <p>De    Interesse Principal das Pessoas Jurídicas </p>      </td>    <td>    <p> </p>      </td>     </tr>   <tr>    <td>    <p>15 </p>      </td>    <td>    <p>DIPJ    -Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais    PJ - Lucro Presumido e Arbitrado </p>      </td>     <td>    <p>Ano-calendário    de 2008 </p>           </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 15 | DIPJ -Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ - Lucro Presumido e Arbitrado | Ano-calendário de 2008 |
 
 **Art. 5º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68199/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68199/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68199"
-sha256_texto: "d4e1e73481be720806506f20060ef6e3d5d50f926f4aa3667d491a50e0afbed2"
+sha256_texto: "4777463424d459c963989385ed28fba44c3bd4ce2493068a874802c763fe5f3b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 56, de 28 de setembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 1\. Incluir no Registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NAYDSON  			DE SOUZA OLIVEIRA</p>  		</td>  		<td>  			<p>397.266.208-48</p>  		</td>  		<td>  			<p>10314.726012/2015-72</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| NAYDSON DE SOUZA OLIVEIRA | 397.266.208-48 | 10314.726012/2015-72 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

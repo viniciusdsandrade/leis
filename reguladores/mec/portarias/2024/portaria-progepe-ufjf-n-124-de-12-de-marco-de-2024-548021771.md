@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 08: Departamento de Medicina - Processo nº 23071.904285/2024-05 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL MADEIRA CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>9,48</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | DANIEL MADEIRA CARDOSO | 9,48 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

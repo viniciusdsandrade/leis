@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56625/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56625"
-sha256_texto: "ebba32d9bb0061b1a3614e5632ee2320b4e578e28de0a8f11d705bd2c4e0c8db"
+sha256_texto: "58d54e3d2639ee5b0f9e772037ae9b16fb5cdcb73a02528868cfb1617672f3bd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 48, de 24 de setembro de 2014
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA - RS, no uso da atribuiç
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 
-<table>  			<col>  			<col>  			<tr>  				<td>  					<p>Inscrição:</p>  				</td>  				<td>  					<p>Pessoa  					Jurídica:</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>92.754.167/0001-66</p>  				</td>  				<td>  					<p>JULIO  					CESAR CARDOSO SEVERO - ME</p>  				</td>  			</tr>  		</table>
+| Inscrição: | Pessoa Jurídica: |
+| --- | --- |
+| 92.754.167/0001-66 | JULIO CESAR CARDOSO SEVERO - ME |
 
 ARAQUÉM FERREIRA BRUM

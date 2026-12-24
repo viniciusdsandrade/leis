@@ -81,16 +81,28 @@ Stanley Magalhães Nunes da Silva
 
 TABELA I - DOS VALORES DAS DIÁRIAS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo, emprego e função</p></td>      <td rowspan="1" colspan="1"><p>Deslocamento no Estado de Alagoas</p></td>      <td rowspan="1" colspan="1"><p>Deslocamento fora do Estado de Alagoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 660,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados, Delegados, Convidados e Representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 280,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 420,00</p></td>     </tr>    </tbody>   </table>
+| Cargo, emprego e função | Deslocamento no Estado de Alagoas | Deslocamento fora do Estado de Alagoas |
+| --- | --- | --- |
+| Conselheiros | R$ 300,00 | R$ 660,00 |
+| Empregados, Delegados, Convidados e Representantes autorizados | R$ 280,00 | R$ 420,00 |
 
 TABELA II - DOS VALORES DE AUXÍLIO REPRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo, emprego e função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>R$ 160,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegados, Convidados e Representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,00</p></td>     </tr>    </tbody>   </table>
+| Cargo, emprego e função | Valor |
+| --- | --- |
+| Conselheiros | R$ 160,00 |
+| Delegados, Convidados e Representantes autorizados | R$ 100,00 |
 
 TABELA III - DOS VALORES DAS VERBAS DE PARTICIPAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo, emprego e função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>R$ 160,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegados, Convidados e Representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,00</p></td>     </tr>    </tbody>   </table>
+| Cargo, emprego e função | Valor |
+| --- | --- |
+| Conselheiros | R$ 160,00 |
+| Delegados, Convidados e Representantes autorizados | R$ 100,00 |
 
 TABELA IV - DOS VALORES DE GRATIFICAÇÃO POR PRESENÇA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação por presença - Reunião Plenária</p></td>      <td rowspan="1" colspan="1"><p>R$ 220,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação por presença - Reunião de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 220,00</p></td>     </tr>    </tbody>   </table>
+| Tipo | Valor |
+| --- | --- |
+| Gratificação por presença - Reunião Plenária | R$ 220,00 |
+| Gratificação por presença - Reunião de Diretoria | R$ 220,00 |

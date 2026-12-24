@@ -47,4 +47,71 @@ Cláusula primeira Ficam os Estados de Mato Grosso, Minas Gerais, Paraná, Rio G
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>MERCADORIAS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>2909.3012</p> </td> <td> <p>ÉTER DIFENÍLICO (ÉTER FENÍLICO)</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>2916.2014</p> </td> <td> <p>PERMETRINA</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>2918.9912</p> </td> <td> <p>ÁCIDO 2,4-DICLOROFENOXIACÉTICO (2,4-D), SEUS SAIS E SEUS ÉSTERES</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>2918.9999</p> </td> <td> <p>TRINEXAPAQUE-ETILICO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>2924.2120</p> </td> <td> <p>DIURON</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>2924.2992</p> </td> <td> <p>DIFLUBENZUROM</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>2925.1990</p> </td> <td> <p>PROCIMIDONE</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>2925.2990</p> </td> <td> <p>DODINE</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>2926.9023</p> </td> <td> <p>CIPERMETRINA</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>2926.9029</p> </td> <td> <p>ZETACYPERMETHRIN</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>2926.9095</p> </td> <td> <p>CLOROTALONIL</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>2926.9099</p> </td> <td> <p>CYMOXANIL</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>2928.0090</p> </td> <td> <p>FUJIMITE</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>2930.9022</p> </td> <td> <p>TIOFANATO-METILA</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>2930.9035</p> </td> <td> <p>METOMIL</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>2930.9061</p> </td> <td> <p>ACEFATO</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>2930.9079</p> </td> <td> <p>TAKUMI</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>2931.3912</p> </td> <td> <p>GLIFOSATO</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>2931.3915</p> </td> <td> <p>GLUFOSINATO DE AMÔNIO</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>2932.9994</p> </td> <td> <p>CARBOSULFAN</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>2933.1990</p> </td> <td> <p>FIPRONIL</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>2933.2110</p> </td> <td> <p>IPRODIONA</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>2933.3919</p> </td> <td> <p>CHLORANTRANILIPROLE</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>2933.3921</p> </td> <td> <p>PICLORAN</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>2933.3922</p> </td> <td> <p>CLORPIRIFOS</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>2933.3929</p> </td> <td> <p>ACETAMIPRIDO</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>2933.3929</p> </td> <td> <p>IMIDACLOPRID</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>2933.3989</p> </td> <td> <p>MEPIQUAT</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>2933.3999</p> </td> <td> <p>CYANTRANILIPROLE</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>2933.5949</p> </td> <td> <p>AZOXISTROBINA</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>2933.6913</p> </td> <td> <p>ATRAZINA</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>2933.6919</p> </td> <td> <p>TERBUTILAZINA TECNICA</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>2933.6922</p> </td> <td> <p>HEXAZINONA</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>2933.6923</p> </td> <td> <p>METRIBUZIM</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>2933.6991</p> </td> <td> <p>AMETRINA</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>2933.9959</p> </td> <td> <p>CARBENDAZIM</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>2933.9969</p> </td> <td> <p>CIPROCONAZOL</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>2933.9969</p> </td> <td> <p>FLUTRIAFOL</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>2933.9969</p> </td> <td> <p>TEBUCONAZOLE</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>2934.9939</p> </td> <td> <p>CLOMAZONE</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>2934.9939</p> </td> <td> <p>DIFENOCONAZOLE</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>2934.9939</p> </td> <td> <p>ISOXAFLUTOLE</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>2934.9951</p> </td> <td> <p>TEBUTIURON</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>2935.9019</p> </td> <td> <p>SULFENTRAZONE</p> </td> </tr><tr><td colspan="3"> <p>Acrescidos itens 45, 46 e 47 ao Anexo Único pelo Conv. ICMS 72/22, efeitos a partir de 01.01.22</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>2930.90.59</p> </td> <td> <p>CADUSAFÓS</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>2930.90.29</p> </td> <td> <p>DIAFENTHIURON</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>2934.10.90</p> </td> <td> <p>THIAMETHOXAM</p> </td> </tr><tr><td colspan="3"> <p>Acrescido item 48 ao Anexo Único pelo Conv. ICMS 77/22, efeitos a partir de 20.06.22</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>2916.20.15</p> </td> <td> <p>BIFENTHRIN</p> </td> </tr><tr><td colspan="3"> <p>Acrescidos itens de 49 a 55 ao Anexo Único pelo Conv. ICMS 134/23, efeitos a partir de 06.10.23</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>2930.90.59</p> </td> <td> <p>MALATHION</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>2933.99.69</p> </td> <td> <p>CARFENTRAZONE</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>2933.39.19</p> </td> <td> <p>FLUAZINAM</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>2934.99.29</p> </td> <td> <p>INDOXACARB</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>2928.00.90</p> </td> <td> <p>CRESOXIM METILICO</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>2934.99.39</p> </td> <td> <p>FENOXAPROP</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>2933.39.29</p> </td> <td> <p>TRICLOPIR BUTOTILICO</p> </td> </tr><tr><td colspan="3"> <p>Acrescidos itens de 56 e 57 ao Anexo Único pelo Conv. ICMS 171/24 efeitos a partir de 18.12.24</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>2933.19.90</p> </td> <td> <p>FLUINDAPYR</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>2934.99.39</p> </td> <td> <p>BIXLOZONE</p> </td> </tr><tr><td colspan="3"> <p>Acrescidos itens de 58, 59 e 60 ao Anexo Único pelo Conv. ICMS 75/25 efeitos a partir de 25.07.25</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>2932.20.00</p> </td> <td> <p>ESPIRODICLOFENO TECNICO</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>2934.20.90</p> </td> <td> <p>BENZISOTIAZOLONA 85%</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>2930.90.39</p> </td> <td> <p>DIMETHYLSULFOXIDE DMSO - ISK</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>NCM</td><td>MERCADORIAS</td></tr>
+<tr><td>1</td><td>2909.3012</td><td>ÉTER DIFENÍLICO (ÉTER FENÍLICO)</td></tr>
+<tr><td>2</td><td>2916.2014</td><td>PERMETRINA</td></tr>
+<tr><td>3</td><td>2918.9912</td><td>ÁCIDO 2,4-DICLOROFENOXIACÉTICO (2,4-D), SEUS SAIS E SEUS ÉSTERES</td></tr>
+<tr><td>4</td><td>2918.9999</td><td>TRINEXAPAQUE-ETILICO</td></tr>
+<tr><td>5</td><td>2924.2120</td><td>DIURON</td></tr>
+<tr><td>6</td><td>2924.2992</td><td>DIFLUBENZUROM</td></tr>
+<tr><td>7</td><td>2925.1990</td><td>PROCIMIDONE</td></tr>
+<tr><td>8</td><td>2925.2990</td><td>DODINE</td></tr>
+<tr><td>9</td><td>2926.9023</td><td>CIPERMETRINA</td></tr>
+<tr><td>10</td><td>2926.9029</td><td>ZETACYPERMETHRIN</td></tr>
+<tr><td>11</td><td>2926.9095</td><td>CLOROTALONIL</td></tr>
+<tr><td>12</td><td>2926.9099</td><td>CYMOXANIL</td></tr>
+<tr><td>13</td><td>2928.0090</td><td>FUJIMITE</td></tr>
+<tr><td>14</td><td>2930.9022</td><td>TIOFANATO-METILA</td></tr>
+<tr><td>15</td><td>2930.9035</td><td>METOMIL</td></tr>
+<tr><td>16</td><td>2930.9061</td><td>ACEFATO</td></tr>
+<tr><td>17</td><td>2930.9079</td><td>TAKUMI</td></tr>
+<tr><td>18</td><td>2931.3912</td><td>GLIFOSATO</td></tr>
+<tr><td>19</td><td>2931.3915</td><td>GLUFOSINATO DE AMÔNIO</td></tr>
+<tr><td>20</td><td>2932.9994</td><td>CARBOSULFAN</td></tr>
+<tr><td>21</td><td>2933.1990</td><td>FIPRONIL</td></tr>
+<tr><td>22</td><td>2933.2110</td><td>IPRODIONA</td></tr>
+<tr><td>23</td><td>2933.3919</td><td>CHLORANTRANILIPROLE</td></tr>
+<tr><td>24</td><td>2933.3921</td><td>PICLORAN</td></tr>
+<tr><td>25</td><td>2933.3922</td><td>CLORPIRIFOS</td></tr>
+<tr><td>26</td><td>2933.3929</td><td>ACETAMIPRIDO</td></tr>
+<tr><td>27</td><td>2933.3929</td><td>IMIDACLOPRID</td></tr>
+<tr><td>28</td><td>2933.3989</td><td>MEPIQUAT</td></tr>
+<tr><td>29</td><td>2933.3999</td><td>CYANTRANILIPROLE</td></tr>
+<tr><td>30</td><td>2933.5949</td><td>AZOXISTROBINA</td></tr>
+<tr><td>31</td><td>2933.6913</td><td>ATRAZINA</td></tr>
+<tr><td>32</td><td>2933.6919</td><td>TERBUTILAZINA TECNICA</td></tr>
+<tr><td>33</td><td>2933.6922</td><td>HEXAZINONA</td></tr>
+<tr><td>34</td><td>2933.6923</td><td>METRIBUZIM</td></tr>
+<tr><td>35</td><td>2933.6991</td><td>AMETRINA</td></tr>
+<tr><td>36</td><td>2933.9959</td><td>CARBENDAZIM</td></tr>
+<tr><td>37</td><td>2933.9969</td><td>CIPROCONAZOL</td></tr>
+<tr><td>38</td><td>2933.9969</td><td>FLUTRIAFOL</td></tr>
+<tr><td>39</td><td>2933.9969</td><td>TEBUCONAZOLE</td></tr>
+<tr><td>40</td><td>2934.9939</td><td>CLOMAZONE</td></tr>
+<tr><td>41</td><td>2934.9939</td><td>DIFENOCONAZOLE</td></tr>
+<tr><td>42</td><td>2934.9939</td><td>ISOXAFLUTOLE</td></tr>
+<tr><td>43</td><td>2934.9951</td><td>TEBUTIURON</td></tr>
+<tr><td>44</td><td>2935.9019</td><td>SULFENTRAZONE</td></tr>
+<tr><td colspan="3">Acrescidos itens 45, 46 e 47 ao Anexo Único pelo Conv. ICMS 72/22, efeitos a partir de 01.01.22</td></tr>
+<tr><td>45</td><td>2930.90.59</td><td>CADUSAFÓS</td></tr>
+<tr><td>46</td><td>2930.90.29</td><td>DIAFENTHIURON</td></tr>
+<tr><td>47</td><td>2934.10.90</td><td>THIAMETHOXAM</td></tr>
+<tr><td colspan="3">Acrescido item 48 ao Anexo Único pelo Conv. ICMS 77/22, efeitos a partir de 20.06.22</td></tr>
+<tr><td>48</td><td>2916.20.15</td><td>BIFENTHRIN</td></tr>
+<tr><td colspan="3">Acrescidos itens de 49 a 55 ao Anexo Único pelo Conv. ICMS 134/23, efeitos a partir de 06.10.23</td></tr>
+<tr><td>49</td><td>2930.90.59</td><td>MALATHION</td></tr>
+<tr><td>50</td><td>2933.99.69</td><td>CARFENTRAZONE</td></tr>
+<tr><td>51</td><td>2933.39.19</td><td>FLUAZINAM</td></tr>
+<tr><td>52</td><td>2934.99.29</td><td>INDOXACARB</td></tr>
+<tr><td>53</td><td>2928.00.90</td><td>CRESOXIM METILICO</td></tr>
+<tr><td>54</td><td>2934.99.39</td><td>FENOXAPROP</td></tr>
+<tr><td>55</td><td>2933.39.29</td><td>TRICLOPIR BUTOTILICO</td></tr>
+<tr><td colspan="3">Acrescidos itens de 56 e 57 ao Anexo Único pelo Conv. ICMS 171/24 efeitos a partir de 18.12.24</td></tr>
+<tr><td>56</td><td>2933.19.90</td><td>FLUINDAPYR</td></tr>
+<tr><td>57</td><td>2934.99.39</td><td>BIXLOZONE</td></tr>
+<tr><td colspan="3">Acrescidos itens de 58, 59 e 60 ao Anexo Único pelo Conv. ICMS 75/25 efeitos a partir de 25.07.25</td></tr>
+<tr><td>58</td><td>2932.20.00</td><td>ESPIRODICLOFENO TECNICO</td></tr>
+<tr><td>59</td><td>2934.20.90</td><td>BENZISOTIAZOLONA 85%</td></tr>
+<tr><td>60</td><td>2930.90.39</td><td>DIMETHYLSULFOXIDE DMSO - ISK</td></tr>
+</table>

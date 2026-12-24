@@ -35,7 +35,13 @@ NÍVEL C: 24.28
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Irmandade Nossa Senhora das Mercês de Montes Claros</p></td></tr><tr><td><p>II - CNPJ: 22.669.931/0001-10</p></td></tr><tr><td><p>III - CNES: 2149990</p></td></tr><tr><td><p>IV - endereço: Praca Honorato Alves, n° 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.</p></td></tr></table>
+I - denominação: Irmandade Nossa Senhora das Mercês de Montes Claros
+
+II - CNPJ: 22.669.931/0001-10
+
+III - CNES: 2149990
+
+IV - endereço: Praca Honorato Alves, n° 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

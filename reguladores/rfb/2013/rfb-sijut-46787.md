@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46787/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46787/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46787"
-sha256_texto: "ba4aa090af68c76445650c409d13b5543169d08de8c47175919381f28b269f25"
+sha256_texto: "3a810254e1c8541df322ec616079f315be12485f977d1fadb0804495f914ec55"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAP nº 1, de 9 de outubro de 2013
@@ -25,7 +25,10 @@ O INSPETOR DA RECEITA FEDERAL DO BRASIL EM CAPANEMA-PR, no uso das atribuições
 
 **Art. 1°** - Incluir no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>JULIANO WOLSKI</p>    </td>    <td>    <p>009.687.379-51</p>    </td>    <td>    <p>17921.720046/2013-82</p>    </td>   </tr>   <tr>    <td>    <p>ANDREA PACHECO DOS SANTOS POMPERMAYER</p>    </td>    <td>    <p>011.418.969-23</p>    </td>    <td>    <p>17921.720045/2013-38</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JULIANO WOLSKI | 009.687.379-51 | 17921.720046/2013-82 |
+| ANDREA PACHECO DOS SANTOS POMPERMAYER | 011.418.969-23 | 17921.720045/2013-38 |
 
 **Art. 2º** - O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoas Físicas (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

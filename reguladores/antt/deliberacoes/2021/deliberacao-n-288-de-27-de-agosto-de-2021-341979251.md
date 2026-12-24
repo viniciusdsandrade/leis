@@ -35,4 +35,18 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7.572.365,278</p></td>      <td rowspan="1" colspan="1"><p>807.044,489</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.572.393,620</p></td>      <td rowspan="1" colspan="1"><p>807.010,990</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.572.300,000</p></td>      <td rowspan="1" colspan="1"><p>807.014,847</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7.572.255,799</p></td>      <td rowspan="1" colspan="1"><p>807.042,965</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7.572.106,750</p></td>      <td rowspan="1" colspan="1"><p>807.223,979</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7.572.136,882</p></td>      <td rowspan="1" colspan="1"><p>807.249,324</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>7.572.224,178</p></td>      <td rowspan="1" colspan="1"><p>807.144,025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7.572.264,299</p></td>      <td rowspan="1" colspan="1"><p>807.050,802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7.572.311,651</p></td>      <td rowspan="1" colspan="1"><p>807.028,077</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>10.428,25 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>7.572.365,278</td><td>807.044,489</td></tr>
+<tr><td>2</td><td>7.572.393,620</td><td>807.010,990</td></tr>
+<tr><td>3</td><td>7.572.300,000</td><td>807.014,847</td></tr>
+<tr><td>4</td><td>7.572.255,799</td><td>807.042,965</td></tr>
+<tr><td>5</td><td>7.572.106,750</td><td>807.223,979</td></tr>
+<tr><td>6</td><td>7.572.136,882</td><td>807.249,324</td></tr>
+<tr><td>7</td><td>7.572.224,178</td><td>807.144,025</td></tr>
+<tr><td>8</td><td>7.572.264,299</td><td>807.050,802</td></tr>
+<tr><td>9</td><td>7.572.311,651</td><td>807.028,077</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>10.428,25 m²</td></tr>
+</table>

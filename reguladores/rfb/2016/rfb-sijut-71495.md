@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71495/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71495/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71495"
-sha256_texto: "d82997f022d58f030fa25ad2f2f998203822e61984ee1637ce673bac0794c180"
+sha256_texto: "cf449cc1e2e89b2bf7880eee17a634f13cffaa7f74967699558cc22ab6293bae"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 17, de 11 de fevereiro de 2016
@@ -45,4 +45,6 @@ CNPJ das pessoas jurídicas excluídas:
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>75.869.677/0001-60</p>  		</td>  		<td>  			<p>83.666.743/0001-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>75.889.337/0001-09</p>  		</td>  		<td>  			<p>85.344.877/0001-52</p>  		</td>  	</tr>  </table>
+| 75.869.677/0001-60 | 83.666.743/0001-22 |
+| --- | --- |
+| 75.889.337/0001-09 | 85.344.877/0001-52 |

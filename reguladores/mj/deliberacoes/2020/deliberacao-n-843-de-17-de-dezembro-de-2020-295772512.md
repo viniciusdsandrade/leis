@@ -43,4 +43,10 @@ Pela Agência Nacional de Transportes Aquaviários
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>INSTALAÇÃO PORTUÁRIA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22 DE FEVEREIRO A 02 DE MARÇO</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>AMAZON AÇO INDÚSTRIA E COMÉRCIO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>05.447.207/0001-75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CHIBATÃO NAVEGAÇÃO E COMÉRCIO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>84.098.383/0001-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CIMENTO VENCEMOS DO AMAZONAS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>00.013.314/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>OCRIM S/A. PRODUTOS ALIMENTÍCIOS</p></td>      <td rowspan="1" colspan="1"><p>61.065.199/0006-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SUPER TERMINAIS COMÉRCIO E INDÚSTRIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>04.335.535/0001-74</p></td>     </tr>    </tbody>   </table>
+| PERÍODO | UF | INSTALAÇÃO PORTUÁRIA | CNPJ |
+| --- | --- | --- | --- |
+| 22 DE FEVEREIRO A 02 DE MARÇO | AM | AMAZON AÇO INDÚSTRIA E COMÉRCIO LTDA. | 05.447.207/0001-75 |
+|  |  | CHIBATÃO NAVEGAÇÃO E COMÉRCIO LTDA. | 84.098.383/0001-72 |
+|  |  | CIMENTO VENCEMOS DO AMAZONAS LTDA. | 00.013.314/0001-29 |
+|  |  | OCRIM S/A. PRODUTOS ALIMENTÍCIOS | 61.065.199/0006-35 |
+|  |  | SUPER TERMINAIS COMÉRCIO E INDÚSTRIA LTDA. | 04.335.535/0001-74 |

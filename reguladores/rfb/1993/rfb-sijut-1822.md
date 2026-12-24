@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1822/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1822/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1822"
-sha256_texto: "e929c7d05e71f9e2418f4048debf244a48a0c375dc25294b220db46a6d893589"
+sha256_texto: "030a6ac32b7496e6c1a5970dd555d7ba51a2829cc3706b1cbd4e75e5fb519bac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 42, de 28 de abril de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o período de 29 de abril a
 
 DIAS Cr$ 29/04/93 19.051,75 30/04/93 19.277,80 03/05/93 19.506,52
 
-<table>        <tbody>          <tr>            <td>                           DIAS                 Cr$                          29/04/93             19.051,75                          30/04/93             19.277,80                          03/05/93             19.506,52            </td>          </tr>        </tbody>      </table>
+DIAS Cr$ 29/04/93 19.051,75 30/04/93 19.277,80 03/05/93 19.506,52
 
 ANTÔNIO CARLOS MONTEIRO

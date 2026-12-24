@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36525/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36525/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36525"
-sha256_texto: "2c4f2b6acb9dfa4867a44aa65a343633cc25a7b51f61747e8878ce897ed19dab"
+sha256_texto: "24d2c0bfa34fcd5a5df1a6afc46a02f34041690a4e8fe5f5a5a87780a718c1b9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 28, de 6 de outubro de 2011
@@ -31,4 +31,10 @@ Setembro/2011
 
 CLAUDIA LUCIA PIMENTEL MARTINS DA SILVA
 
-<table>   <tr>    <td>    <p>Código</p>    </td>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>220</p>    </td>    <td>    <p>Dólar dos Estados Unidos</p>    </td>    <td>    <p>1,8536</p>    </td>    <td>    <p>1,8544</p>    </td>   </tr>   <tr>    <td>    <p>978</p>    </td>    <td>    <p>Euro</p>    </td>    <td>    <p>2,4925</p>    </td>    <td>    <p>2.4938</p>    </td>   </tr>   <tr>    <td>    <p>425</p>    </td>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>2,0477</p>    </td>    <td>    <p>2,0488</p>    </td>   </tr>   <tr>    <td>    <p>470</p>    </td>    <td>    <p>Iene Japonês</p>    </td>    <td>    <p>0,02406</p>    </td>    <td>    <p>0,02407</p>    </td>   </tr>   <tr>    <td>    <p>540</p>    </td>    <td>    <p>Libra Esterlina</p>    </td>    <td>    <p>2,8955</p>    </td>    <td>    <p>2,8971</p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,8536 | 1,8544 |
+| 978 | Euro | 2,4925 | 2.4938 |
+| 425 | Franco Suíço | 2,0477 | 2,0488 |
+| 470 | Iene Japonês | 0,02406 | 0,02407 |
+| 540 | Libra Esterlina | 2,8955 | 2,8971 |

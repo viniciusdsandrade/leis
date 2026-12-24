@@ -31,7 +31,10 @@ Considerando a Resolução CIB/TO n° 073/2019, de 19 de junho de 2019 e a Resol
 
 **Art. 1º** Ficam remanejados recursos do limite financeiro da média e alta complexidade - MAC do estado do Tocantins para o limite financeiro - MAC do estado do Maranhão-MA, no montante anual de R$ 1.038.000,00 (um milhão e trinta e oito mil reais), conforme detalhamento no quadro a seguir
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>170000</p></td><td><p>Gestão Estadual do Tocantins - TO</p></td><td><p>(1.038.000,00)</p></td></tr><tr><td><p>210000</p></td><td><p>Gestão Estadual do Maranhão - MA</p></td><td><p>1.038.000,00</p></td></tr></table>
+| CÓDIGO | MUNICÍPIO | VALOR ANUAL |
+| --- | --- | --- |
+| 170000 | Gestão Estadual do Tocantins - TO | (1.038.000,00) |
+| 210000 | Gestão Estadual do Maranhão - MA | 1.038.000,00 |
 
 **§ 1º** O remanejamento de recursos de que trata este art. 1º corresponde a pactuação interestadual da Programação Assistencial e será efetuado a partir da 8° parcela de 2019 até a 1° parcela de 2020, sendo transferido ao fundo estadual de saúde do Maranhão em parcelas mensais de 1/12 (um doze avos) do valor anual pactuado.
 

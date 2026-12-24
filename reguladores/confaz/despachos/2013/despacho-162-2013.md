@@ -27,10 +27,17 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIGDATA INFORMATICA LTDA ME</p> </td> <td> <p>08.053.005/0001-94</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2232013, nome: : SIGDATA PDV, versão: 1.0.0.0, código:   MD-5: 85ED2FB734ACD059A16799B42FB1D649 *SIGdatapdv</p> </td> </tr><tr><td> <p>ATMA DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>12.403.519/0001-08</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2422013, nome: ATMALOJA, versão: D.13.0, código:   MD-5: a8b2f633d68e3635b1be82295772aa79 *ATLOJA</p> </td> </tr><tr><td> <p>ZANELA TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p>05.804.925/0001-09</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2532013, nome: Zaal FrontBox Paf-ECF, versão: 3.0, código:   MD-5: 6F4241086C300980989145EF5732B17B *PAFZAAL</p> </td> </tr><tr><td> <p>CRIVEM SOLUÇÕES CONSULTORIA EM INFORMÁTICA LTDA-ME</p> </td> <td> <p>09.357.753/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2122013, nome: CUCAPDV, versão: 1.0, código:   MD-5: 4B5907B9BEA2CE69147CB6240EECF1FD * CUCAPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIGDATA INFORMATICA LTDA ME | 08.053.005/0001-94 | Laudo de Análise Funcional de PAF-ECF número: POL2232013, nome: : SIGDATA PDV, versão: 1.0.0.0, código: MD-5: 85ED2FB734ACD059A16799B42FB1D649 \*SIGdatapdv |
+| ATMA DESENVOLVIMENTO DE SISTEMAS LTDA | 12.403.519/0001-08 | Laudo de Análise Funcional de PAF-ECF número: POL2422013, nome: ATMALOJA, versão: D.13.0, código: MD-5: a8b2f633d68e3635b1be82295772aa79 \*ATLOJA |
+| ZANELA TECNOLOGIA DA INFORMAÇÃO LTDA | 05.804.925/0001-09 | Laudo de Análise Funcional de PAF-ECF número: POL2532013, nome: Zaal FrontBox Paf-ECF, versão: 3.0, código: MD-5: 6F4241086C300980989145EF5732B17B \*PAFZAAL |
+| CRIVEM SOLUÇÕES CONSULTORIA EM INFORMÁTICA LTDA-ME | 09.357.753/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL2122013, nome: CUCAPDV, versão: 1.0, código: MD-5: 4B5907B9BEA2CE69147CB6240EECF1FD \* CUCAPDV |
 
 2\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>A S SANTOS INFORMATICA</p> </td> <td> <p> </p> <p>02.961.210/0001-71</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0332013, nome: VCRED, versão: 13 C, código: MD-5: 8dbdad3d7b16b31028388781251801d8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| A S SANTOS INFORMATICA | 02.961.210/0001-71 | Laudo de Análise Funcional de PAF-ECF número: FVC0332013, nome: VCRED, versão: 13 C, código: MD-5: 8dbdad3d7b16b31028388781251801d8 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -27,7 +27,12 @@ Art. O item 24 fica acrescido ao campo referente ao Estado do Rio de Janeiro do 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0125-41</p></td>      <td rowspan="1" colspan="1"><p>78.398.60-4</p></td>      <td rowspan="1" colspan="1"><p>PETRÓLEO BRASILEIRO S/A - PETROBRAS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>24</td><td>RJ</td><td>33.000.167/0125-41</td><td>78.398.60-4</td><td>PETRÓLEO BRASILEIRO S/A - PETROBRAS</td></tr>
+</table>
 
 ".
 

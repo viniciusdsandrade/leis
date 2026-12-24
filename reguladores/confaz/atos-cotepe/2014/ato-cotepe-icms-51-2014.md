@@ -28,7 +28,12 @@ Divulga o valor de referência da carga tributária do ICMS para o trigo em grã
 
 **Art. 1º** Na aquisição de trigo em grão nacional, procedente de Estado não signatário do Protocolo ICMS 46/00, conforme § 1º da cláusula quarta, o valor de referência será o constante na tabela 1.
 
-<table><tbody><tr><td colspan="4"> <p>Tabela 1 - Trigo em grão com origem em Estado não Signatário do Protocolo ICMS 46/00</p> </td> </tr><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência do ICMS</p> </td> </tr><tr><td> <p>Trigo Panificável</p> </td> <td rowspan="2"> <p>kg</p> </td> <td rowspan="2"> <p>1000</p> </td> <td> <p>R$ 248,00</p> </td> </tr><tr><td> <p>Trigo Brando</p> </td> <td> <p>R$ 233,00</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">Tabela 1 - Trigo em grão com origem em Estado não Signatário do Protocolo ICMS 46/00</td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td>Trigo Panificável</td><td rowspan="2">kg</td><td rowspan="2">1000</td><td>R$ 248,00</td></tr>
+<tr><td>Trigo Brando</td><td>R$ 233,00</td></tr>
+</table>
 
 **§ 1º** Para se obter o valor do imposto a recolher, deve-se excluir do valor da operação o ICMS destacado e o ICMS do frete (FOB), aplicar o percentual de 33% e comparar com o valor de referência da tabela 1, prevalecendo, como imposto devido, o de maior valor;
 
@@ -38,7 +43,19 @@ Divulga o valor de referência da carga tributária do ICMS para o trigo em grã
 
 **Art. 2º** Na aquisição de farinha de trigo e mistura de farinha de trigo procedente do exterior ou de Estado não signatário do Protocolo ICMS 46/00, conforme § 1º da cláusula quarta, o valor de referência será o constante na tabela 2.
 
-<table><tbody><tr><td colspan="4"> <p>Tabela 2 - Farinha de trigo com origem no Exterior ou em Estado não Signatária do Protocolo ICMS 46/00</p> </td> </tr><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência do ICMS</p> </td> </tr><tr><td rowspan="3"> <p>Especial</p> </td> <td rowspan="9"> <p>kg</p> </td> <td> <p>50</p> </td> <td> <p>R$ 21,22</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>R$ 10,61</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>R$ 2,12</p> </td> </tr><tr><td rowspan="2"> <p>Comum</p> </td> <td> <p>50</p> </td> <td> <p>R$ 17,70</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>R$ 8,85</p> </td> </tr><tr><td rowspan="2"> <p>Pré-mistura / mistura</p> </td> <td> <p>50</p> </td> <td> <p>R$ 22,27</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>R$ 11,13</p> </td> </tr><tr><td> <p>Doméstica Especial</p> </td> <td> <p>10</p> </td> <td> <p>R$ 4,22</p> </td> </tr><tr><td> <p>Doméstica c/Fermento</p> </td> <td> <p>10</p> </td> <td> <p>R$ 4,53</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">Tabela 2 - Farinha de trigo com origem no Exterior ou em Estado não Signatária do Protocolo ICMS 46/00</td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td rowspan="3">Especial</td><td rowspan="9">kg</td><td>50</td><td>R$ 21,22</td></tr>
+<tr><td>25</td><td>R$ 10,61</td></tr>
+<tr><td>5</td><td>R$ 2,12</td></tr>
+<tr><td rowspan="2">Comum</td><td>50</td><td>R$ 17,70</td></tr>
+<tr><td>25</td><td>R$ 8,85</td></tr>
+<tr><td rowspan="2">Pré-mistura / mistura</td><td>50</td><td>R$ 22,27</td></tr>
+<tr><td>25</td><td>R$ 11,13</td></tr>
+<tr><td>Doméstica Especial</td><td>10</td><td>R$ 4,22</td></tr>
+<tr><td>Doméstica c/Fermento</td><td>10</td><td>R$ 4,53</td></tr>
+</table>
 
 **§ 1º** Para se obter o valor do imposto a recolher, deve-se excluir do valor da operação o ICMS destacado e o ICMS do frete (FOB), aplicar o percentual de 30% e comparar com o valor de referência da tabela 2, prevalecendo, como imposto devido, o de maior valor;
 
@@ -46,7 +63,14 @@ Divulga o valor de referência da carga tributária do ICMS para o trigo em grã
 
 **Art. 3º** Na aquisição de farinha de trigo de contribuinte que não seja filial de indústria moageira de trigo em grão, com origem em estado signatário do Protocolo ICMS 46/00, conforme cláusula nona, o ICMS a ser repassado para o Estado destinatário será o constante da tabela 3.
 
-<table><tbody><tr><td colspan="5"> <p>Tabela 3 - Farinha de trigo com origem em Estado Signatário do Protocolo ICMS 46/00</p> </td> </tr><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência</p> </td> <td> <p>ICMS a ser repassado (60% do Valor de Referência)</p> </td> </tr><tr><td rowspan="4"> <p>Todos</p> </td> <td rowspan="4"> <p>Kg</p> </td> <td> <p>5</p> </td> <td> <p>R$ 1,85</p> </td> <td> <p>R$ 1,11</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>R$ 3,74</p> </td> <td> <p>R$ 2,24</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>R$ 9,36</p> </td> <td> <p>R$ 5,62</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>R$ 18,50</p> </td> <td> <p>R$ 11,10</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">Tabela 3 - Farinha de trigo com origem em Estado Signatário do Protocolo ICMS 46/00</td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência</td><td>ICMS a ser repassado (60% do Valor de Referência)</td></tr>
+<tr><td rowspan="4">Todos</td><td rowspan="4">Kg</td><td>5</td><td>R$ 1,85</td><td>R$ 1,11</td></tr>
+<tr><td>10</td><td>R$ 3,74</td><td>R$ 2,24</td></tr>
+<tr><td>25</td><td>R$ 9,36</td><td>R$ 5,62</td></tr>
+<tr><td>50</td><td>R$ 18,50</td><td>R$ 11,10</td></tr>
+</table>
 
 **Art. 4º** Em relação às embalagens distintas das previstas neste Ato, os valores serão determinados de forma proporcional.
 

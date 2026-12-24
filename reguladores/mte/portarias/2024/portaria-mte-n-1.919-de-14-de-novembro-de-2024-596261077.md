@@ -393,12 +393,30 @@ LUIZ MARINHO
 
 ## ANEXO I — Faixas de Desempenho para Correlação do Resultado Final da Avaliação de Desempenho Institucional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado final da avaliação de desempenho institucional (%)</p></td>      <td rowspan="1" colspan="1"><p>Pontuação da parcela institucional das gratificações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 75 %</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 65 e £ 75%</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 55 e £ 65%</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 45 e £ 55%</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 35 e £ 45%</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 25 e £ 35%</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>≤ 25%</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>    </tbody>   </table>
+| Resultado final da avaliação de desempenho institucional (%) | Pontuação da parcela institucional das gratificações |
+| --- | --- |
+| &gt; 75 % | 80 |
+| &gt; 65 e £ 75% | 70 |
+| &gt; 55 e £ 65% | 61 |
+| &gt; 45 e £ 55% | 52 |
+| &gt; 35 e £ 45% | 43 |
+| &gt; 25 e £ 35% | 34 |
+| ≤ 25% | 25 |
 
 ## ANEXO II — Percentual de Cumprimento da Meta de Desempenho Individual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE CUMPRIMENTO DA META DESEMPENHO INDIVIDUAL</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO A SER ATRIBUÍDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 75%</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 50 e £ 75%</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 25 e £ 50%</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>≤ 25%</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| PERCENTUAL DE CUMPRIMENTO DA META DESEMPENHO INDIVIDUAL | PONTUAÇÃO A SER ATRIBUÍDA |
+| --- | --- |
+| &gt; 75% | 12 |
+| &gt; 50 e £ 75% | 9 |
+| &gt; 25 e £ 50% | 6 |
+| ≤ 25% | 3 |
 
 ## ANEXO III — Percentual de Avaliação dos Fatores de Competência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE AVALIAÇÃO DOS FATORES DE COMPETÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO A SER ATRIBUÍDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 75%</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 50 e £ 75%</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 25 e £ 50%</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>≤ 25%</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| PERCENTUAL DE AVALIAÇÃO DOS FATORES DE COMPETÊNCIA | PONTUAÇÃO A SER ATRIBUÍDA |
+| --- | --- |
+| &gt; 75% | 8 |
+| &gt; 50 e £ 75% | 6 |
+| &gt; 25 e £ 50% | 4 |
+| ≤ 25% | 2 |

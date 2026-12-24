@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52058/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52058/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52058"
-sha256_texto: "b00d20edcb0bbe5ab0acc5de1df57198403363dbf55ecb9469be06bedcc33d7a"
+sha256_texto: "90755745e4b847f137333bcd226925991937f016c4035a714ded4fe9078189b3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 6, de 17 de abril de 2014
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art. 1º** Conceder Registro de Ajudante Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>084.601.949-30</p>    </td>    <td>    <p>TAMARA SILVEIRA</p>    </td>    <td>    <p>12719.720205/2014-10</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 084.601.949-30 | TAMARA SILVEIRA | 12719.720205/2014-10 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41246/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41246/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41246"
-sha256_texto: "14d905f6af25cd403ec129f357f3d9686c36232faa20bf5b980f40335682dcde"
+sha256_texto: "e59241651110627c3b14891c83102bf870a65695ad6032935967bb22be3a47a0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 17, de 17 de abril de 2013
@@ -25,15 +25,21 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 1 - Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>FELIPE DOS SANTOS ALVES </p>    </td>    <td>    <p>339.368.938-02 </p>    </td>    <td>    <p>13895.720141/2013-90 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| FELIPE DOS SANTOS ALVES | 339.368.938-02 | 13895.720141/2013-90 |
 
 2\. Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de inclusão no Registro de Despachantes Aduaneiros, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>CLÁUDIO BRANDÃO DE OLIVEIRA</p>    </td>    <td>    <p>159.600.798-28</p>    </td>    <td>    <p>17747.003280/2007-61</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| CLÁUDIO BRANDÃO DE OLIVEIRA | 159.600.798-28 | 17747.003280/2007-61 |
 
 3\. Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>CLÁUDIO BRANDÃO DE OLIVEIRA</p>    </td>    <td>    <p>159.600.798-28</p>    </td>    <td>    <p>13895.720103/2013-37</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| CLÁUDIO BRANDÃO DE OLIVEIRA | 159.600.798-28 | 13895.720103/2013-37 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

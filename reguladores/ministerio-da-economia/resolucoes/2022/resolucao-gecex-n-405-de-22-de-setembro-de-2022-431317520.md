@@ -125,4 +125,21 @@ CCM (Dec. CMC Nº 20/02, Art. 6) - Montevideo, 22/X/20.
 
 ## ANEXO III — Certificado Derivado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="2"><p>1. Identificação do Certificado Derivado (número e data de emissão)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. Remetente (nome, endereço, país)</p></td>      <td rowspan="1" colspan="2"><p>3. Importador (nome, endereço, país)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Nº de Acordo do Certificado de Origem</p></td>      <td rowspan="1" colspan="2"><p>5. Entidade emissora do Certificado de Origem (nome, cidade e país)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. Identificação do Certificado de Origem (número, data de emissão)</p></td>      <td rowspan="1" colspan="2"><p>7. Nº de Nota/s Fiscal/is e data de cada nota fiscal no Certificado de Origem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>8. País de Destino dos Produtos</p></td>      <td rowspan="1" colspan="2"><p>9. Nota Fiscal Comercial do Certificado Derivado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="1"><p>Número:</p></td>      <td rowspan="1" colspan="1"><p>Data:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>11. Código da nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>12. Denominação dos produtos</p></td>      <td rowspan="1" colspan="1"><p>13. Quantidade e/ou Volume no Certificado de Origem</p></td>      <td rowspan="1" colspan="1"><p>14. Quantidade e/ou Volume</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p>15. Norma de Origem (segundo Certificado de Origem no qual se ampara)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p>16. Declaração Aduaneira de Ingresso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>17. Observações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>"Emitido ao amparo da Decisão CMC Nº 33/15".</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CERTIFICAÇÃO DE ORIGEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>- Data:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>- Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"></td><td colspan="2">1. Identificação do Certificado Derivado (número e data de emissão)</td></tr>
+<tr><td colspan="3">2. Remetente (nome, endereço, país)</td><td colspan="2">3. Importador (nome, endereço, país)</td></tr>
+<tr><td colspan="3">4. Nº de Acordo do Certificado de Origem</td><td colspan="2">5. Entidade emissora do Certificado de Origem (nome, cidade e país)</td></tr>
+<tr><td colspan="3">6. Identificação do Certificado de Origem (número, data de emissão)</td><td colspan="2">7. Nº de Nota/s Fiscal/is e data de cada nota fiscal no Certificado de Origem</td></tr>
+<tr><td colspan="3">8. País de Destino dos Produtos</td><td colspan="2">9. Nota Fiscal Comercial do Certificado Derivado</td></tr>
+<tr><td colspan="3"></td><td>Número:</td><td>Data:</td></tr>
+<tr><td>10. Nº de Ordem</td><td>11. Código da nomenclatura</td><td>12. Denominação dos produtos</td><td>13. Quantidade e/ou Volume no Certificado de Origem</td><td>14. Quantidade e/ou Volume</td></tr>
+<tr><td></td><td colspan="4">15. Norma de Origem (segundo Certificado de Origem no qual se ampara)</td></tr>
+<tr><td></td><td colspan="4">16. Declaração Aduaneira de Ingresso:</td></tr>
+<tr><td colspan="5">17. Observações:</td></tr>
+<tr><td colspan="5">"Emitido ao amparo da Decisão CMC Nº 33/15".</td></tr>
+<tr><td colspan="5">CERTIFICAÇÃO DE ORIGEM</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="5">- Data:</td></tr>
+<tr><td colspan="5">- Carimbo e Assinatura</td></tr>
+</table>

@@ -31,4 +31,8 @@ FRANCISCO AURÉLIO DE ALBUQUERQUE FILHO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE DE ATENDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>DATA DE REINÍCIO DE ATIVIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Atendimento ao Contribuinte em Natal/RN</p></td>      <td rowspan="1" colspan="1"><p>14/10/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência da Receita Federal do Brasil em Açu/RN</p></td>      <td rowspan="1" colspan="1"><p>13/10/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Atendimento ao Contribuinte em Mossoró/RN</p></td>      <td rowspan="1" colspan="1"><p>03/08/2020</p></td>     </tr>    </tbody>   </table>
+| UNIDADE DE ATENDIMENTO | DATA DE REINÍCIO DE ATIVIDADE |
+| --- | --- |
+| Centro de Atendimento ao Contribuinte em Natal/RN | 14/10/2020 |
+| Agência da Receita Federal do Brasil em Açu/RN | 13/10/2020 |
+| Centro de Atendimento ao Contribuinte em Mossoró/RN | 03/08/2020 |

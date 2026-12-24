@@ -31,11 +31,17 @@ Considerando a alteração promovida pelos gestores municipais no cadastro dos e
 
 **Art. 1º** Fica desabilitado o Centro de Especialidades Odontológicas (CEO) da Unidade de Saúde a seguir descrita:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>MG</p></td><td><p>313580</p></td><td><p>JEQUITINHONHA</p></td><td><p>POLICLINICA DR ARNALDO DE CARVALHO</p></td><td><p>2119870</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| MG | 313580 | JEQUITINHONHA | POLICLINICA DR ARNALDO DE CARVALHO | 2119870 | Municipal | II |
 
 **Art. 2º** Fica habilitado o Centro de Especialidades Odontológicas (CEO) da Unidade de Saúde a seguir descrita:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>MG</p></td><td><p>313580</p></td><td><p>JEQUITINHONHA</p></td><td><p>CENTRO DE ESPECIALIDADE ODONTOLOGICA</p></td><td><p>6200397</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| MG | 313580 | JEQUITINHONHA | CENTRO DE ESPECIALIDADE ODONTOLOGICA | 6200397 | Municipal | II |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

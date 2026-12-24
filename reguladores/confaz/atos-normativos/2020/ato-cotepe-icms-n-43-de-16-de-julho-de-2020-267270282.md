@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado do
 
 **Art. 1º** Fica incluído no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, o item 55, no campo referente ao Estado do Paraná, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>PARANÁ</p></td></tr><tr><td><p>55.</p></td><td><p>TARGET IMPORT EXPORT AGRIBUSINESS LTDA</p><p>CNPJ: 08.935.369/0001-06</p><p>I.E: 90412448-68</p></td></tr></table>
+| PARANÁ |  |
+| --- | --- |
+| 55. | TARGET IMPORT EXPORT AGRIBUSINESS LTDA<br>CNPJ: 08.935.369/0001-06<br>I.E: 90412448-68 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

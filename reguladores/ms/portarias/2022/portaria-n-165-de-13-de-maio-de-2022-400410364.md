@@ -39,7 +39,11 @@ CÓRNEA/ESCLERA: 24.07
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PI 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Helton Lustosa Luz, oftalmologista, CRM 4250 - PI;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Natália de Sampaio Brandão, oftalmologista, CRM 5582 - PI.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 PI 01
+
+IV - membro: Helton Lustosa Luz, oftalmologista, CRM 4250 - PI;
+
+V - membro: Natália de Sampaio Brandão, oftalmologista, CRM 5582 - PI.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 5° da Portaria SAES/MS nº 147, de 3 de maio de 2022, publicada no Diário Oficial da União nº 84, de 5 de maio de 2022, seção 1, página 99, o membro a seguir:
 
@@ -47,7 +51,9 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Rogério Nóbrega Rodrigues Pereira, oftalmologista, CRM 7908 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 DF 01
+
+VI - membro: Rogério Nóbrega Rodrigues Pereira, oftalmologista, CRM 7908 - DF.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 6° da Portaria SAS/MS nº 410, de 27 de março de 2019, publicada no Diário Oficial da União nº 64, de 3 de abril de 2019, seção 1, página 51, o membro a seguir:
 
@@ -55,7 +61,9 @@ FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Nayana Fonseca Vaz Drumond, gastroenterologista, CRM 25052 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 BA 01
+
+X - membro: Nayana Fonseca Vaz Drumond, gastroenterologista, CRM 25052 - BA.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41746/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41746/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41746"
-sha256_texto: "1324dfeeec7a05f408dac0ec355126ef3f8a2da7fdeddc16a3b207660704fa9a"
+sha256_texto: "4c20a272f29d07b1d3c98a3e8ca210e1b6fc49a8ce111125d9acea1bbadd951f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 37, de 7 de maio de 2013
@@ -27,11 +27,45 @@ INSCRITO NO REGISTRO ESPECIAL sob nº 08125/004, como PRODUTOR/ENGARRAFADOR, o e
 
 Este Ato Declaratório Executivo autoriza o estabelecimento acima descrito a engarrafar os seguintes produtos:
 
-<table><colgroup><col><col><col><col></colgroup><tr><td><p>PRODUTO</p></td><td><p>MARCA COMERCIAL</p></td><td><p>TIPO DE RECIPIENTE</p></td><td><p>CAPACIDADE</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Caninha da Roça</p></td><td><p>Vidro retornável</p></td><td><p>600 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Caninha da Roça</p></td><td><p>Vidro não retornável</p></td><td><p>600 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Caninha da Roça</p></td><td><p>Plástico</p></td><td><p>500 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Caninha da Roça</p></td><td><p>Lata</p></td><td><p>350 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Safra Ouro Cristal</p></td><td><p>Vidro retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Safra Ouro Cristal</p></td><td><p>Vidro não retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Safra Ouro Cristal</p></td><td><p>Plástico</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Pedra 90</p></td><td><p>Vidro retornável</p></td><td><p>600 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Pedra 90</p></td><td><p>Vidro não retornável</p></td><td><p>600 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Pedra 90</p></td><td><p>Plástico</p></td><td><p>500 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Pitu</p></td><td><p>Vidro retornável</p></td><td><p>600 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Pitu</p></td><td><p>Vidro não retornável</p></td><td><p>600 e 965 ml</p></td></tr><tr><td><p>Aguardente de Cana</p></td><td><p>Cachaça da Roça</p></td><td><p>Vidro não retornável</p></td><td><p>700 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Nautilus</p></td><td><p>Vidro retornável</p></td><td><p>1000 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Nautilus</p></td><td><p>Vidro não retornável</p></td><td><p>950 e 965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Nautilus</p></td><td><p>Plástico</p></td><td><p>500 e 965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Safra Ouro</p></td><td><p>Vidro retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Safra Ouro</p></td><td><p>Vidro não retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Safra Ouro</p></td><td><p>Plástico</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Caninha da Roça</p></td><td><p>Vidro retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Caninha da Roça</p></td><td><p>Vidro não retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Caninha da Roça</p></td><td><p>Plástico</p></td><td><p>500 ml</p></td></tr><tr><td><p>Aguardente Composta</p></td><td><p>Cane House</p></td><td><p>Plástico</p></td><td><p>500 ml</p></td></tr><tr><td><p>Batida</p></td><td><p>Da Roça Limão</p></td><td><p>Vidro retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Batida</p></td><td><p>Da Roça Limão</p></td><td><p>Vidro não retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Vodca</p></td><td><p>Leonoff</p></td><td><p>Vidro não retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Vodca</p></td><td><p>Wolnosc</p></td><td><p>Vidro não retornável</p></td><td><p>965 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista - sabor limão</p></td><td><p>Leonoff ice</p></td><td><p>Vidro não retornável</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista - sabor limão</p></td><td><p>Leonoff ice</p></td><td><p>Plástico</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor kiui</p></td><td><p>Leonoff ice</p></td><td><p>Vidro não retornável</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor kiui</p></td><td><p>Leonoff ice</p></td><td><p>Plástico</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor guaraná</p></td><td><p>Leonoff ice</p></td><td><p>Vidro não retornável</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor guaraná</p></td><td><p>Leonoff ice</p></td><td><p>Plástico</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor frutas vermelhas</p></td><td><p>Leonoff ice</p></td><td><p>Vidro não retornável</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor frutas vermelhas</p></td><td><p>Leonoff ice</p></td><td><p>Plástico</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor maracujá</p></td><td><p>Leonoff ice</p></td><td><p>Vidro não retornável</p></td><td><p>275 ml</p></td></tr><tr><td><p>Bebida Alcoólica Mista gaseificada sabor maracujá</p></td><td><p>Leonoff ice</p></td><td><p>Plástico</p></td><td><p>275 ml</p></td></tr></table>
-
-<table><colgroup><col></colgroup><tr><td> </td></tr></table>
-
-<table><colgroup><col></colgroup><tr><td> </td></tr></table>
+| PRODUTO | MARCA COMERCIAL | TIPO DE RECIPIENTE | CAPACIDADE |
+| --- | --- | --- | --- |
+| Aguardente de Cana | Caninha da Roça | Vidro retornável | 600 e 965 ml |
+| Aguardente de Cana | Caninha da Roça | Vidro não retornável | 600 e 965 ml |
+| Aguardente de Cana | Caninha da Roça | Plástico | 500 ml |
+| Aguardente de Cana | Caninha da Roça | Lata | 350 ml |
+| Aguardente de Cana | Safra Ouro Cristal | Vidro retornável | 965 ml |
+| Aguardente de Cana | Safra Ouro Cristal | Vidro não retornável | 965 ml |
+| Aguardente de Cana | Safra Ouro Cristal | Plástico | 965 ml |
+| Aguardente de Cana | Pedra 90 | Vidro retornável | 600 e 965 ml |
+| Aguardente de Cana | Pedra 90 | Vidro não retornável | 600 e 965 ml |
+| Aguardente de Cana | Pedra 90 | Plástico | 500 e 965 ml |
+| Aguardente de Cana | Pitu | Vidro retornável | 600 e 965 ml |
+| Aguardente de Cana | Pitu | Vidro não retornável | 600 e 965 ml |
+| Aguardente de Cana | Cachaça da Roça | Vidro não retornável | 700 ml |
+| Aguardente Composta | Nautilus | Vidro retornável | 1000 ml |
+| Aguardente Composta | Nautilus | Vidro não retornável | 950 e 965 ml |
+| Aguardente Composta | Nautilus | Plástico | 500 e 965 ml |
+| Aguardente Composta | Safra Ouro | Vidro retornável | 965 ml |
+| Aguardente Composta | Safra Ouro | Vidro não retornável | 965 ml |
+| Aguardente Composta | Safra Ouro | Plástico | 965 ml |
+| Aguardente Composta | Caninha da Roça | Vidro retornável | 965 ml |
+| Aguardente Composta | Caninha da Roça | Vidro não retornável | 965 ml |
+| Aguardente Composta | Caninha da Roça | Plástico | 500 ml |
+| Aguardente Composta | Cane House | Plástico | 500 ml |
+| Batida | Da Roça Limão | Vidro retornável | 965 ml |
+| Batida | Da Roça Limão | Vidro não retornável | 965 ml |
+| Vodca | Leonoff | Vidro não retornável | 965 ml |
+| Vodca | Wolnosc | Vidro não retornável | 965 ml |
+| Bebida Alcoólica Mista - sabor limão | Leonoff ice | Vidro não retornável | 275 ml |
+| Bebida Alcoólica Mista - sabor limão | Leonoff ice | Plástico | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor kiui | Leonoff ice | Vidro não retornável | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor kiui | Leonoff ice | Plástico | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor guaraná | Leonoff ice | Vidro não retornável | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor guaraná | Leonoff ice | Plástico | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor frutas vermelhas | Leonoff ice | Vidro não retornável | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor frutas vermelhas | Leonoff ice | Plástico | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor maracujá | Leonoff ice | Vidro não retornável | 275 ml |
+| Bebida Alcoólica Mista gaseificada sabor maracujá | Leonoff ice | Plástico | 275 ml |
 
 De acordo com o artigo 8º da IN SRF nº 504, a empresa fica obrigada a encaminhar a esta Delegacia cópia dos documentos das alterações ocorridas nos elementos constantes do Art. 4º, no prazo de 30 dias, contados da data de sua efetivação, bem como continuar atendendo a todos os requisitos que condicionaram a concessão do Registro Especial, sob pena de suspensão ou cancelamento do mesmo.
 

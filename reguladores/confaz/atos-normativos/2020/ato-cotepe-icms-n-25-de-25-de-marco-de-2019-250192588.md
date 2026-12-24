@@ -23,7 +23,10 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 179ª Reunião Ord
 
 **Art. 1º** Fica alterado os itens 97 e 143 do Anexo Único do Ato COTEPE ICMS 13/13, de 13 de março de 2013, que passa a vigorar com as seguintes redações:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>97</p></td><td><p>UNIFIQUE TELECOMUNICAÇÕES S/A</p></td><td><p>02.255.187/0001-08</p></td><td><p>Timbó-SC</p></td><td><p>AM, AP, MS, MT, PB, RO, RR, SC e SP</p></td></tr><tr><td><p>143</p></td><td><p>EAÍ TELECOMUNICAÇÕES LTDA</p></td><td><p>08.316.162/0001-45</p></td><td><p>Planalto-PR</p></td><td><p>PR e SC</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 97 | UNIFIQUE TELECOMUNICAÇÕES S/A | 02.255.187/0001-08 | Timbó-SC | AM, AP, MS, MT, PB, RO, RR, SC e SP |
+| 143 | EAÍ TELECOMUNICAÇÕES LTDA | 08.316.162/0001-45 | Planalto-PR | PR e SC |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da sua publicação.
 

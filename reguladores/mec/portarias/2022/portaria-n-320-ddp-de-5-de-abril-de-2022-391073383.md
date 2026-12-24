@@ -27,6 +27,9 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luara da Rosa</p></td>      <td rowspan="1" colspan="1"><p>9,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Antonio Costa</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Luara da Rosa | 9,44 |
+| 2º | Felipe Antonio Costa | 8,36 |
 
 ELIETE WARQUEN BAHIA COSTA

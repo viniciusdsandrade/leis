@@ -27,7 +27,9 @@ Considerando a Deliberação da CIB-SUS/MG Nº 2.489, de 17 de maio de 2017 e a 
 
 **Art. 1º** Fica alterado o tipo de gestão da Oficina Ortopédica Itinerante do Centro Especializado em Reabilitação Nossa Senhora da Saúde (CNES: 9026991), passando a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Estabelecimento</p></td><td><p>Código de incentivo</p></td><td><p>Tipo</p></td><td><p>Modalidade</p></td><td><p>Tipo de Gestão</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>MG</p></td><td><p>Diamantina</p></td><td><p>312160</p></td><td><p>9026991</p></td><td><p>20.081.238/0001-04</p></td><td><p>Oficina Ortopédica Itinerante do Centro Especializado em Reabilitação Nossa Senhora da Saúde</p></td><td><p>8235</p></td><td><p>Oficina Ortopédica</p></td><td><p>Itinerante</p></td><td><p>Municipal</p></td><td><p>216.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | CNPJ | Estabelecimento | Código de incentivo | Tipo | Modalidade | Tipo de Gestão | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Diamantina | 312160 | 9026991 | 20.081.238/0001-04 | Oficina Ortopédica Itinerante do Centro Especializado em Reabilitação Nossa Senhora da Saúde | 8235 | Oficina Ortopédica | Itinerante | Municipal | 216.000,00 |
 
 **Parágrafo único.** A partir da publicação desta Portaria o incentivo financeiro anual referente ao custeio da Oficina Ortopédica Itinerante do Centro Especializado em Reabilitação Nossa Senhora da Saúde (R$ 216.000,00), deverá ser depositado no teto do Fundo Municipal de Saúde de Diamantina.
 

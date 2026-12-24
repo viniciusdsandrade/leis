@@ -31,7 +31,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados (UCP), na Santa Casa de Misericórdia de São Simão (SP), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº TOTAL DE LEITOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>355090</p></td><td><p>SP</p></td><td><p>SÃO SIMÃO</p></td><td><p>SANTA CASA DE MISERICORDIA DE SAO SIMAO</p></td><td><p>2058243</p></td><td><p>MUNICIPAL</p></td><td><p>UCP</p></td><td><p>09.08 - UNIDADE DE INTERNAÇÃO EM CUIDADOS PROLONGADOS (UCP)</p></td><td><p>20</p></td><td><p>20</p></td><td><p>1.427.150,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº TOTAL DE LEITOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 355090 | SP | SÃO SIMÃO | SANTA CASA DE MISERICORDIA DE SAO SIMAO | 2058243 | MUNICIPAL | UCP | 09.08 - UNIDADE DE INTERNAÇÃO EM CUIDADOS PROLONGADOS (UCP) | 20 | 20 | 1.427.150,00 |
 
 **Parágrafo único.** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, Capítulo II, Seção XI, arts 948 a 966 terão suspensos os efeitos de seu cadastramento.
 

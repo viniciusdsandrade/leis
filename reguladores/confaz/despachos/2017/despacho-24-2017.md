@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALPHA SISTEMAS DESENVOLVIMENTO DE SOFTWARE LTDA - ME</p> </td> <td> <p>03.502.989/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0102017, nome: Alphaind, versão: 5.1, código MD-5: AAF1E23B3716E3A5BF9A46A9F10532FC *ALPHAPAF</p> </td> </tr><tr><td> <p>INTERAGIR SOLUÇÕES LTDA ME</p> </td> <td> <p>10.142.368/0001-48</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0152017, nome: Ônix System, versão: 5.0, código MD-5: 5B4C1FA67FE291053DB9BF1BDA636D21 *FRENTE_ONIX</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALPHA SISTEMAS DESENVOLVIMENTO DE SOFTWARE LTDA - ME | 03.502.989/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL0102017, nome: Alphaind, versão: 5.1, código MD-5: AAF1E23B3716E3A5BF9A46A9F10532FC \*ALPHAPAF |
+| INTERAGIR SOLUÇÕES LTDA ME | 10.142.368/0001-48 | Laudo de Análise Funcional de PAF-ECF número: POL0152017, nome: Ônix System, versão: 5.0, código MD-5: 5B4C1FA67FE291053DB9BF1BDA636D21 \*FRENTE\_ONIX |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

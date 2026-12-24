@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55809"
-sha256_texto: "a3c56e2c6c38bc9f52d6263bf7982eb73e3eba1f420676a86ad7de9d8cc10b0e"
+sha256_texto: "23a774e2d9f7e151cd7cf3c94dbea278f177b7ced3c72d33dc62433898304e36"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 12, de 3 de setembro de 2014
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no uso das atri
 
 **Art. 1º** - Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49 , ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Piloto</p>  			</td>  			<td>  				<p>Dados  				do Veículo</p>  			</td>  			<td>  				<p>Data  				do Evento</p>  			</td>  			<td>  				<p>Local  				do Evento</p>  			</td>  		</tr>  		<tr>  			<td rowspan="3">  				<p>Mattias  				Gabriel Iturbe</p>  			</td>  			<td rowspan="3">  				<p>Moto  				KTM</p>  				<p>Chassi:  				VBKMRA233EM092207</p>  			</td>  			<td>  				<p>06/09/2014  				e 07/09/2014</p>  			</td>  			<td>  				<p>Ubiratã/PR</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>20/09/2014  				e 21/09/2014</p>  			</td>  			<td>  				<p>Nova  				Aurora/PR</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>22/11/2014  				e 23/11/2014</p>  			</td>  			<td>  				<p>Siqueira  				Campos/PR</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td>Piloto</td><td>Dados do Veículo</td><td>Data do Evento</td><td>Local do Evento</td></tr>
+<tr><td rowspan="3">Mattias Gabriel Iturbe</td><td rowspan="3">Moto KTM<br>Chassi: VBKMRA233EM092207</td><td>06/09/2014 e 07/09/2014</td><td>Ubiratã/PR</td></tr>
+<tr><td>20/09/2014 e 21/09/2014</td><td>Nova Aurora/PR</td></tr>
+<tr><td>22/11/2014 e 23/11/2014</td><td>Siqueira Campos/PR</td></tr>
+</table>
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

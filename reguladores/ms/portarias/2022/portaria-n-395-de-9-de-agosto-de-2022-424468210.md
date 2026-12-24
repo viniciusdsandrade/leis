@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 00 PR 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Instituto Policlínica PB - Policlínica Pato Branco</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 12.651.010/0001-76</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 0017868</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td></tr></table>
+Nº do SNT: 2 01 00 PR 03
+
+I - denominação: Instituto Policlínica PB - Policlínica Pato Branco
+
+II - CNPJ: 12.651.010/0001-76
+
+III - CNES: 0017868
+
+IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,37 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 PR 09</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Sergio Luiz Janczeski Junior, urologista, CRM 12962 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Sidoni Gaia, urologista, CRM 13621 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Jorge Luiz Zanette Ramos, nefrologista, CRM 8555 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Almir Antonio Molossi, anestesiologista, CRM 10630 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Fernando Florentino Ferreira, anestesiologista, CRM 28093 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Ivai Saiao Aranha Falcao de Azevedo, anestesiologista, CRM 18429 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VII - membro: Daniel Emygdio do Nascimento, nefrologista, CRM 19240 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Eduar Guerios Junior, cirurgião geral e cardiovascular, CRM 7994 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IX - membro: Eduar Guerios Neto, cirurgião geral e vascular, CRM 27117 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>X - membro: Luis Eduardo Durães Barboza, urologista, CRM 24270 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XI - membro: Marco Aurelio Mesquita Di Napoli Filho, urologista, CRM 31244 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XII - membro: Giovanni Bosio Maggi, cirurgião geral e do aparelho digestivo, CRM 27764 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: André Ricardo Ampessan Melani, cirurgião geral e vascular, CRM 29461 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIV - membro: Camila Biazussi Damasceno, anestesiologista, CRM 46032 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XV - membro: Ademir Viana da Silva, anestesiologista, CRM 46193 - PR.</p></td></tr></table>
+Nº do SNT: 1 01 99 PR 09
+
+I - responsável técnico: Sergio Luiz Janczeski Junior, urologista, CRM 12962 - PR;
+
+II - membro: Sidoni Gaia, urologista, CRM 13621 - PR;
+
+III - membro: Jorge Luiz Zanette Ramos, nefrologista, CRM 8555 - PR;
+
+IV - membro: Almir Antonio Molossi, anestesiologista, CRM 10630 - PR;
+
+V - membro: Fernando Florentino Ferreira, anestesiologista, CRM 28093 - PR;
+
+VI - membro: Ivai Saiao Aranha Falcao de Azevedo, anestesiologista, CRM 18429 - PR;
+
+VII - membro: Daniel Emygdio do Nascimento, nefrologista, CRM 19240 - PR;
+
+VIII - membro: Eduar Guerios Junior, cirurgião geral e cardiovascular, CRM 7994 - PR;
+
+IX - membro: Eduar Guerios Neto, cirurgião geral e vascular, CRM 27117 - PR;
+
+X - membro: Luis Eduardo Durães Barboza, urologista, CRM 24270 - PR;
+
+XI - membro: Marco Aurelio Mesquita Di Napoli Filho, urologista, CRM 31244 - PR;
+
+XII - membro: Giovanni Bosio Maggi, cirurgião geral e do aparelho digestivo, CRM 27764 - PR;
+
+XIII - membro: André Ricardo Ampessan Melani, cirurgião geral e vascular, CRM 29461 - PR;
+
+XIV - membro: Camila Biazussi Damasceno, anestesiologista, CRM 46032 - PR;
+
+XV - membro: Ademir Viana da Silva, anestesiologista, CRM 46193 - PR.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

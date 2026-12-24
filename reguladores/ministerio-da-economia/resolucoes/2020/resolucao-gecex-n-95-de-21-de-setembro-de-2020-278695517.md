@@ -23,11 +23,25 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídas do Anexo I da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>Nº Ex</p></td><td rowspan="1" colspan="1"><p>Ato Legal</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>021</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>023</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>028</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr></table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 8412.21.90 | 021 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 023 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 028 | Resolução Camex nº 102, de 17/12/2018. |
 
 **Art. 2º** Ficam excluídas do Anexo II da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>Nº Ex</p></td><td rowspan="1" colspan="1"><p>Ato Legal</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>029</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>033</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>039</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>045</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>050</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>053</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>054</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>056</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>070</p></td><td rowspan="1" colspan="1"><p>Resolução Gecex nº 24, de 30/12/2019.</p></td></tr></table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 8412.21.90 | 029 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 033 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 039 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 045 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 050 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 053 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 054 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 056 | Resolução Camex nº 102, de 17/12/2018. |
+| 8412.21.90 | 070 | Resolução Gecex nº 24, de 30/12/2019. |
 
 **Art. 3º** Esta Resolução entrará em vigor na data de sua publicação, produzindo efeitos a partir de 1º de outubro de 2020.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55268/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55268/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55268"
-sha256_texto: "333992394735c1ecbb0e669f5c72175ba7439ff32b107160cc6e29d3086a1553"
+sha256_texto: "3878383ac5c40b50c1a21be22946178a4261506ac5ce84650223a9922fc14c0b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 96, de 12 de agosto de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** A nulidade da inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos ex tunc, a partir da data de inscrição mencionada, tendo em vista a constatação de fraude na inscrição, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>DATA  			DE INSCRIÇÃO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			ANTONIO PAULUS AIRES</p>  		</td>  		<td>  			<p>008.182.059-38</p>  		</td>  		<td>  			<p>07/10/1999</p>  		</td>  		<td>  			<p>11089.720045/2014-00</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| MARCOS ANTONIO PAULUS AIRES | 008.182.059-38 | 07/10/1999 | 11089.720045/2014-00 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

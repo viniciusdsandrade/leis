@@ -67,7 +67,11 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 **“ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         ITEM         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               1        </p><p></p>                  </td>     <td>      <p>               9404.10.00        </p><p></p>                  </td>     <td>      <p>               Suportes    elásticos para cama        </p><p></p>                  </td>     <td>      <p>               143,06        </p><p></p>                  </td>    </tr><tr><td>      <p>               2        </p><p></p>                  </td>     <td>      <p>               9404.2        </p><p></p>                  </td>     <td>      <p>               Colchões,    inclusive box        </p><p></p>                  </td>     <td>      <p>               76,87        </p><p></p>                  </td>    </tr><tr><td>      <p>               3        </p><p></p>                  </td>     <td>      <p>               9404.90.00        </p><p></p>                  </td>     <td>      <p>               Travesseiros    e        <em>         pillow        </em>        </p><p></p>                  </td>     <td>      <p>               83,54        </p><p></p>                  </td>    </tr></table>
+| **ITEM** | **CÓDIGO NCM/SH** | **DESCRIÇÃO** | **MVA (%) ORIGINAL** |
+| --- | --- | --- | --- |
+| 1 | 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 2 | 9404.2 | Colchões, inclusive box | 76,87 |
+| 3 | 9404.90.00 | Travesseiros e *pillow* | 83,54 |
 
 ”
 

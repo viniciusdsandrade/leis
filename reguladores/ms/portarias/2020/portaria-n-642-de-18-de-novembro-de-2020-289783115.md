@@ -33,7 +33,12 @@ CONSIDERANDO que o teor do Acórdão nº 3083/2019-TCU Plenário, proferido nos 
 
 **Art. 3º** A Força Tarefa de análise das contas dos Convênios da SESAI 2013 será composta por colaboradores de cada um dos seguintes órgãos, observado o quantitativo mínimo e seguintes perfis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Perfil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Nacional de Saúde FNS/SE/MS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Analista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DGIPE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Analista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SESAI</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Analista</p></td>     </tr>    </tbody>   </table>
+| Área | Quantidade | Perfil |
+| --- | --- | --- |
+| Fundo Nacional de Saúde FNS/SE/MS | 1 | Coordenador |
+|  | 4 | Analista |
+| DGIPE | 2 | Analista |
+| SESAI | 3 | Analista |
 
 **§ 1º** Os colaboradores de que trata este artigo serão indicados pelos titulares dos órgãos referidos, no prazo de 10 (dez) dias, contados da data de publicação desta Portaria;
 

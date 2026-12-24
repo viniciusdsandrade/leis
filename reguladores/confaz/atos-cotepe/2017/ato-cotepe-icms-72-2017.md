@@ -27,7 +27,11 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>DB3 SERVIÇOS DE TELECOMUNICAÇÕES EIRELI</p> </td> <td> <p>41.644.220/0001-35</p> </td> <td> <p>Fortaleza - CE</p> </td> <td> <p>AM, AP, CE, MA, MS, MT, PB, PE, PI, RO e RR</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>SETE MEIA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>10.943.095/0001-30</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR e SP</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>VIPWAY TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>06.128.103/0001-18</p> </td> <td> <p>Santos - SP</p> </td> <td> <p>AM, AP, MG, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 25 | DB3 SERVIÇOS DE TELECOMUNICAÇÕES EIRELI | 41.644.220/0001-35 | Fortaleza - CE | AM, AP, CE, MA, MS, MT, PB, PE, PI, RO e RR |
+| 79 | SETE MEIA TELECOMUNICAÇÕES LTDA | 10.943.095/0001-30 | São Paulo - SP | AM, AP, MS, MT, PB, RO, RR e SP |
+| 104 | VIPWAY TELECOMUNICAÇÕES LTDA. | 06.128.103/0001-18 | Santos - SP | AM, AP, MG, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF |
 
 ”.
 

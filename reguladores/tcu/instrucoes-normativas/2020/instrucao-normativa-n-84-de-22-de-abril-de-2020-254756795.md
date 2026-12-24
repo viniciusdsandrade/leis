@@ -535,6 +535,10 @@ ANEXO II À INSTRUÇÃO NORMATIVA-TCU 84, DE 22 DE ABRIL DE 2020
 
 Níveis de materialidade
 
-<table><tr></tr><tr><td><p>Orçamento da UPC (em reais)*</p></td><td><p>Materialidade para identificação de irregularidades ou conjunto de irregularidades como relevantes</p></td></tr><tr><td><p>Até 10 milhões</p></td><td><p>5% da despesa</p></td></tr><tr><td><p>Entre 10 milhões e 100 milhões</p></td><td><p>R$ 500 mil acrescidos de 2% da despesa que ultrapassar R$ 10 milhões</p></td></tr><tr><td><p>Acima de 100 milhões</p></td><td><p>R$ 2,3 milhões acrescidos de 0,25% da despesa que ultrapassar R$ 100 milhões</p></td></tr></table>
+| Orçamento da UPC (em reais)\* | Materialidade para identificação de irregularidades ou conjunto de irregularidades como relevantes |
+| --- | --- |
+| Até 10 milhões | 5% da despesa |
+| Entre 10 milhões e 100 milhões | R$ 500 mil acrescidos de 2% da despesa que ultrapassar R$ 10 milhões |
+| Acima de 100 milhões | R$ 2,3 milhões acrescidos de 0,25% da despesa que ultrapassar R$ 100 milhões |
 
 \* Em se tratando de órgão ou entidade da administração pública federal direta, autárquica ou fundacional, considera-se o total da despesa empenhada no exercício. Para as empresas estatais, considera-se, entre o valor da receita total e o da despesa realizada, o que for maior. Para as demais entidades, considera-se o valor da despesa realizada no exercício.

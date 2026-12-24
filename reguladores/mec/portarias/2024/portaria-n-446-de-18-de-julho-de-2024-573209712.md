@@ -21,8 +21,23 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar os resultados dos Concursos Públicos para Carreira de Magistério Superior promovidos por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Engenharia Elétrica e de Computação</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Eletrônica Analógica e Digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.031059/2024-66</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fabian Souza de Andrade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gleyson Luiz Piazza</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Escola Politécnica |
+| --- | --- |
+| Departamento: Engenharia Elétrica e de Computação | Área de Conhecimento: Eletrônica Analógica e Digital |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.031059/2024-66 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Fabian Souza de Andrade |
+| 2º | Gleyson Luiz Piazza |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Computação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Ciência da Computação</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Arquitetura de Computadores e Processamento de Alto Desempenho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030243/2024-99</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Hiago Mayk Gomes de Araújo Rocha</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Computação |
+| --- | --- |
+| Departamento: Ciência da Computação | Área de Conhecimento: Arquitetura de Computadores e Processamento de Alto Desempenho |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.030243/2024-99 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Hiago Mayk Gomes de Araújo Rocha |
 
 Jeilson Barreto Andrade

@@ -41,11 +41,384 @@ Considerando o constante dos autos do processo nº 08016.013586/2019-23 e a nece
 
 **Art. 2º** Tornar público o resultado das instituições que obtiveram a concessão do Selo Nacional de Responsabilidade Social pelo Trabalho no Sistema Prisional - RESGATA, no 3º Ciclo, triênio 2019/2020/2021.
 
-<table><tr></tr><tr><td><p>AL</p></td><td><p>COMPANHIA DE SANEAMENTO DE ALAGOAS</p></td><td><p>Pública</p></td></tr><tr><td><p>AL</p></td><td><p>SECRETARIA DE ESTADO DA EDUCAÇÃO</p></td><td><p>Pública</p></td></tr><tr><td><p>AL</p></td><td><p>SECRETARIA DE ESTADO DA FAZENDA</p></td><td><p>Pública</p></td></tr><tr><td><p>AL</p></td><td><p>SECRETARIA DE ESTADO DE RESSOCIALIZAÇÃO E INCLUSÃO SOCIAL</p></td><td><p>Pública</p></td></tr><tr><td><p>AL</p></td><td><p>TCI BPO - TECNOLOGIA, CONHECIMENTO E INFORMAÇÃO S.A.</p></td><td><p>Privada</p></td></tr><tr><td><p>BA</p></td><td><p>J CESAR SANTOS - EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>BA</p></td><td><p>SINDICATO DOS TRABALHADORES NA MOVIMENTAÇÃO DE MERCADORIA EM GERAL DO SUL E EXTREMO SUL DA BAHIA</p></td><td><p>Privada</p></td></tr><tr><td><p>CE</p></td><td><p>SECRETARIA DA ADMINISTRAÇÃO PENITENCIÁRIA DO ESTADO DO CEARÁ</p></td><td><p>Pública</p></td></tr><tr><td><p>CE</p></td><td><p>YPIÓCA INDUSTRIAL DE BEBIDAS S.A</p></td><td><p>Privada</p></td></tr><tr><td><p>DF</p></td><td><p>CAFÉ DELÍCIA AMARAL LTDA-EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>DF</p></td><td><p>D&amp;N ENGENHARIA E SERVIÇOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>DF</p></td><td><p>FUNDAÇÃO DE AMPARO AO TRABALHADOR PRESO DO DISTRITO FEDERAL</p></td><td><p>Pública</p></td></tr><tr><td><p>DF</p></td><td><p>LE TERRACE RESTAURANTE LTDA ME</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>NUTRIVIP ALIMENTAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>ALIMENTARES REFEIÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>AMBIENTAL SERRA CONCESSIONÁRIA DE SANEAMENTO S.A</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>AMBIENTAL VILA VELHA CONCESSIONÁRIA DE SANEAMENTO SPE S.A</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>LAS PALMAS FRUTÍCOLA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>MELHOR ALIMENTAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>ORION INDUSTRIAL E SALVATAGEM</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>REALMAR DISTRIBUIDORA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>SECRETARIA DE ESTADO DA JUSTIÇA - SEJUS</p></td><td><p>Pública</p></td></tr><tr><td><p>ES</p></td><td><p>URESERRA GERENCIAMENTO DE RESÍDUOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>ES</p></td><td><p>VALE DO MOXUARA TURISMO RURAL LTDA - EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>GO</p></td><td><p>AGÊNCIA MUNICIPAL DO MEIO AMBIENTE</p></td><td><p>Pública</p></td></tr><tr><td><p>GO</p></td><td><p>EMBALO CONFECÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>GO</p></td><td><p>PREFEITURA MUNICIPAL DE SENADOR CANEDO</p></td><td><p>Pública</p></td></tr><tr><td><p>GO</p></td><td><p>REAÇÃO CONFECÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>GO</p></td><td><p>SALLO INDÚSTRIA E COMÉRCIO LTDA-ME</p></td><td><p>Privada</p></td></tr><tr><td><p>GO</p></td><td><p>TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS</p></td><td><p>Pública</p></td></tr><tr><td><p>MA</p></td><td><p>A ARAUJO DA SILVA COMÉRCIO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MA</p></td><td><p>LENÇÓIS MARANHENSE LAVANDERIA INDUSTRIAL</p></td><td><p>Privada</p></td></tr><tr><td><p>MA</p></td><td><p>SECRETARIA DE ESTADO DE ADMINISTRAÇÃO PENITENCIÁRIA DO MARANHÃO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>ADÃO RIBEIRO DE FREITAS FILHO 04010533692</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ALHO CAMPEÃO MINEIRO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ANTONIO MARCELINO DE LIMA TOCAFUNDO</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ARTE ENGESSO INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ASSOCIAÇÃO MINEIRA DE EDUCAÇÃO CONTINUADA ASMEC</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ASSOCIAÇÃO REGIONAL DE PROTEÇÃO AMBIENTAL DE CURVELO/MG</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>BARTOFIL DISTRIBUIDORA SA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>BISCOITOS KIDELICIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>BRASCOEMP BRASIL CONSTRUÇÕES E EMPREENDIMENTOS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>BRTA TRANSPORTES E COMÉRCIO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CARLOS RONALDO CASTRO</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CASA DO ALHO ROXO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CASTILHO &amp; SILVA SERVIÇOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CATALUNHA ENGENHARIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CESA WJ COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CHISPITA ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CLEZIO FRANCISCO DE ALMEIDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>COLAMASTER INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>COMÉRCIO DE FRUTAS TERRA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CONSELHO COMUNIDADE EXECUÇÃO PENAL DA COMARCA DE PATROCÍNIO - MG</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>CONSELHO DA COMUNIDADE NA EXECUÇÃO PENAL DA COMARCA DE MONTES CLAROS - MG</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CONSTRUTORA OLIVEIRA GARCIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>COOK EMPREENDIMENTOS EM ALIMENTAÇÃO COLETIVA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>DEPARTAMENTO MUNICIPAL DE LIMPEZA URBANA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>DEPARTAMENTO MUNICIPAL DE SANEAMENTO URBANO - DEMSUR</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>DISTRIBUIDORA FERREIRA EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>E-AMBIENTAL RESÍDUOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ELASA - ELO ALIMENTAÇÃO S/A</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ELDORADO REFEIÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>EMPRESA MUNICIPAL DE OBRAS PÚBLICAS E SERVIÇOS EMOP</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>ERICA CRISTIANE REZENDE DE SOUZA 07790521616</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FCK PREMOLDADOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FILCAR MECÂNICA DIESEL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FORTE TELAS UNIÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FOX FREIOS A AR LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FX INDÚSTRIA E COMÉRCIO DE EMBALAGENS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>GESTORES PRISIONAIS ASSOCIADOS S/A - GPA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>GR QUÍMICA INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>HR INDÚSTRIA E COMÉRCIO DE ELETRÔNICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>INDURAFIA BRASIL EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>INDÚSTRIA DE CALÇADOS RECORD LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>INDÚSTRIA E COMÉRCIO DE MALHAS PINGUIM LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>INSTITUTO CENTRO DE CAPACITAÇÃO E APOIO AO EMPREENDEDOR - INSTITUTO CENTRO CAPE</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MINAS GERAIS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>INTELBRAS S.A. INDÚSTRIA DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ISEL USINAGEM E MECÂNICA EM GERAL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>JFA ELETRÔNICOS INDÚSTRIA E COMÉRCIO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>JS PAISAGISMO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>LAR PISOS PREMOLDADOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>LIBERTE-SE CONFECÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>LS LOCAÇÕES, SERVIÇOS E EVENTOS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MACIEL DOS REIS AGRELOS</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MADEIREIRA RECANTO DA SERRA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MADELITE INDÚSTRIA E COMÉRCIO DE MADEIRA TRATADA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MAED CONSTRUÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MALHARIA RIKAM LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MANINHO INDÚSTRIA E COMÉRCIO DE ARTESANATOS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MARELLI COFAP DO BRASIL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MARIA LUCRECIA MOREIRA DUARTE DE ALMEIDA 55536581600</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MEIAS LUCKSON EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MILTON CESAR FERNANDES</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MONET INDÚSTRIA E COMÉRCIO DE SEMI-JOIAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE ABAETÉ</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE AÇUCENA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE ANDRADAS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE BETIM</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE BURITIS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CAETÉ</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CARATINGA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CARMO DO PARANAÍBA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CATAGUASES</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CAXAMBU</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CORONEL FABRICIANO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE DIAMANTINA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE EUGENÓPOLIS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE GUANHÃES</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE GUAXUPÉ</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE IPATINGA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE ITACARAMBI</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE MURIAÉ</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE OLIVEIRA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE PRATA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE RESENDE COSTA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE RIO POMBA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE SABARÁ</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE SACRAMENTO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE SANTOS DUMONT</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE SERRO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE TIMÓTEO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE TRÊS PONTAS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE UNAI</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>NSD SERVIÇOS INDUSTRIAIS E REPRESENTAÇÃO COMERCIAL LTDA</p></td><td><p>Privada</p></td></tr></table>
+| AL | COMPANHIA DE SANEAMENTO DE ALAGOAS | Pública |
+| --- | --- | --- |
+| AL | SECRETARIA DE ESTADO DA EDUCAÇÃO | Pública |
+| AL | SECRETARIA DE ESTADO DA FAZENDA | Pública |
+| AL | SECRETARIA DE ESTADO DE RESSOCIALIZAÇÃO E INCLUSÃO SOCIAL | Pública |
+| AL | TCI BPO - TECNOLOGIA, CONHECIMENTO E INFORMAÇÃO S.A. | Privada |
+| BA | J CESAR SANTOS - EPP | Privada |
+| BA | SINDICATO DOS TRABALHADORES NA MOVIMENTAÇÃO DE MERCADORIA EM GERAL DO SUL E EXTREMO SUL DA BAHIA | Privada |
+| CE | SECRETARIA DA ADMINISTRAÇÃO PENITENCIÁRIA DO ESTADO DO CEARÁ | Pública |
+| CE | YPIÓCA INDUSTRIAL DE BEBIDAS S.A | Privada |
+| DF | CAFÉ DELÍCIA AMARAL LTDA-EPP | Privada |
+| DF | D&amp;N ENGENHARIA E SERVIÇOS LTDA | Privada |
+| DF | FUNDAÇÃO DE AMPARO AO TRABALHADOR PRESO DO DISTRITO FEDERAL | Pública |
+| DF | LE TERRACE RESTAURANTE LTDA ME | Privada |
+| ES | NUTRIVIP ALIMENTAÇÃO LTDA | Privada |
+| ES | ALIMENTARES REFEIÇÕES LTDA | Privada |
+| ES | AMBIENTAL SERRA CONCESSIONÁRIA DE SANEAMENTO S.A | Privada |
+| ES | AMBIENTAL VILA VELHA CONCESSIONÁRIA DE SANEAMENTO SPE S.A | Privada |
+| ES | LAS PALMAS FRUTÍCOLA LTDA | Privada |
+| ES | MELHOR ALIMENTAÇÃO LTDA | Privada |
+| ES | ORION INDUSTRIAL E SALVATAGEM | Privada |
+| ES | REALMAR DISTRIBUIDORA LTDA | Privada |
+| ES | SECRETARIA DE ESTADO DA JUSTIÇA - SEJUS | Pública |
+| ES | URESERRA GERENCIAMENTO DE RESÍDUOS LTDA | Privada |
+| ES | VALE DO MOXUARA TURISMO RURAL LTDA - EPP | Privada |
+| GO | AGÊNCIA MUNICIPAL DO MEIO AMBIENTE | Pública |
+| GO | EMBALO CONFECÇÃO LTDA | Privada |
+| GO | PREFEITURA MUNICIPAL DE SENADOR CANEDO | Pública |
+| GO | REAÇÃO CONFECÇÃO LTDA | Privada |
+| GO | SALLO INDÚSTRIA E COMÉRCIO LTDA-ME | Privada |
+| GO | TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS | Pública |
+| MA | A ARAUJO DA SILVA COMÉRCIO EIRELI | Privada |
+| MA | LENÇÓIS MARANHENSE LAVANDERIA INDUSTRIAL | Privada |
+| MA | SECRETARIA DE ESTADO DE ADMINISTRAÇÃO PENITENCIÁRIA DO MARANHÃO | Pública |
+| MG | ADÃO RIBEIRO DE FREITAS FILHO 04010533692 | Privada |
+| MG | ALHO CAMPEÃO MINEIRO EIRELI | Privada |
+| MG | ANTONIO MARCELINO DE LIMA TOCAFUNDO | Privada |
+| MG | ARTE ENGESSO INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| MG | ASSOCIAÇÃO MINEIRA DE EDUCAÇÃO CONTINUADA ASMEC | Privada |
+| MG | ASSOCIAÇÃO REGIONAL DE PROTEÇÃO AMBIENTAL DE CURVELO/MG | Privada |
+| MG | BARTOFIL DISTRIBUIDORA SA | Privada |
+| MG | BISCOITOS KIDELICIA LTDA | Privada |
+| MG | BRASCOEMP BRASIL CONSTRUÇÕES E EMPREENDIMENTOS EIRELI | Privada |
+| MG | BRTA TRANSPORTES E COMÉRCIO EIRELI | Privada |
+| MG | CARLOS RONALDO CASTRO | Privada |
+| MG | CASA DO ALHO ROXO LTDA | Privada |
+| MG | CASTILHO &amp; SILVA SERVIÇOS LTDA | Privada |
+| MG | CATALUNHA ENGENHARIA LTDA | Privada |
+| MG | CESA WJ COMÉRCIO LTDA | Privada |
+| MG | CHISPITA ALIMENTOS LTDA | Privada |
+| MG | CLEZIO FRANCISCO DE ALMEIDA | Privada |
+| MG | COLAMASTER INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| MG | COMÉRCIO DE FRUTAS TERRA LTDA | Privada |
+| MG | CONSELHO COMUNIDADE EXECUÇÃO PENAL DA COMARCA DE PATROCÍNIO - MG | Pública |
+| MG | CONSELHO DA COMUNIDADE NA EXECUÇÃO PENAL DA COMARCA DE MONTES CLAROS - MG | Privada |
+| MG | CONSTRUTORA OLIVEIRA GARCIA LTDA | Privada |
+| MG | COOK EMPREENDIMENTOS EM ALIMENTAÇÃO COLETIVA LTDA | Privada |
+| MG | DEPARTAMENTO MUNICIPAL DE LIMPEZA URBANA | Pública |
+| MG | DEPARTAMENTO MUNICIPAL DE SANEAMENTO URBANO - DEMSUR | Pública |
+| MG | DISTRIBUIDORA FERREIRA EIRELI | Privada |
+| MG | E-AMBIENTAL RESÍDUOS LTDA | Privada |
+| MG | ELASA - ELO ALIMENTAÇÃO S/A | Privada |
+| MG | ELDORADO REFEIÇÕES LTDA | Privada |
+| MG | EMPRESA MUNICIPAL DE OBRAS PÚBLICAS E SERVIÇOS EMOP | Pública |
+| MG | ERICA CRISTIANE REZENDE DE SOUZA 07790521616 | Privada |
+| MG | FCK PREMOLDADOS LTDA | Privada |
+| MG | FILCAR MECÂNICA DIESEL LTDA | Privada |
+| MG | FORTE TELAS UNIÃO LTDA | Privada |
+| MG | FOX FREIOS A AR LTDA | Privada |
+| MG | FX INDÚSTRIA E COMÉRCIO DE EMBALAGENS EIRELI | Privada |
+| MG | GESTORES PRISIONAIS ASSOCIADOS S/A - GPA | Privada |
+| MG | GR QUÍMICA INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| MG | HR INDÚSTRIA E COMÉRCIO DE ELETRÔNICOS LTDA | Privada |
+| MG | INDURAFIA BRASIL EIRELI | Privada |
+| MG | INDÚSTRIA DE CALÇADOS RECORD LTDA | Privada |
+| MG | INDÚSTRIA E COMÉRCIO DE MALHAS PINGUIM LTDA | Privada |
+| MG | INSTITUTO CENTRO DE CAPACITAÇÃO E APOIO AO EMPREENDEDOR - INSTITUTO CENTRO CAPE | Privada |
+| MG | INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MINAS GERAIS | Pública |
+| MG | INTELBRAS S.A. INDÚSTRIA DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA | Privada |
+| MG | ISEL USINAGEM E MECÂNICA EM GERAL LTDA | Privada |
+| MG | JFA ELETRÔNICOS INDÚSTRIA E COMÉRCIO EIRELI | Privada |
+| MG | JS PAISAGISMO EIRELI | Privada |
+| MG | LAR PISOS PREMOLDADOS LTDA | Privada |
+| MG | LIBERTE-SE CONFECÇÕES LTDA | Privada |
+| MG | LS LOCAÇÕES, SERVIÇOS E EVENTOS EIRELI | Privada |
+| MG | MACIEL DOS REIS AGRELOS | Privada |
+| MG | MADEIREIRA RECANTO DA SERRA LTDA | Privada |
+| MG | MADELITE INDÚSTRIA E COMÉRCIO DE MADEIRA TRATADA LTDA | Privada |
+| MG | MAED CONSTRUÇÕES LTDA | Privada |
+| MG | MALHARIA RIKAM LTDA | Privada |
+| MG | MANINHO INDÚSTRIA E COMÉRCIO DE ARTESANATOS EIRELI | Privada |
+| MG | MARELLI COFAP DO BRASIL LTDA | Privada |
+| MG | MARIA LUCRECIA MOREIRA DUARTE DE ALMEIDA 55536581600 | Privada |
+| MG | MEIAS LUCKSON EIRELI | Privada |
+| MG | MILTON CESAR FERNANDES | Privada |
+| MG | MONET INDÚSTRIA E COMÉRCIO DE SEMI-JOIAS LTDA | Privada |
+| MG | MUNICÍPIO DE ABAETÉ | Pública |
+| MG | MUNICÍPIO DE AÇUCENA | Pública |
+| MG | MUNICÍPIO DE ANDRADAS | Pública |
+| MG | MUNICÍPIO DE BETIM | Pública |
+| MG | MUNICÍPIO DE BURITIS | Pública |
+| MG | MUNICÍPIO DE CAETÉ | Pública |
+| MG | MUNICÍPIO DE CARATINGA | Pública |
+| MG | MUNICÍPIO DE CARMO DO PARANAÍBA | Pública |
+| MG | MUNICÍPIO DE CATAGUASES | Pública |
+| MG | MUNICÍPIO DE CAXAMBU | Pública |
+| MG | MUNICÍPIO DE CORONEL FABRICIANO | Pública |
+| MG | MUNICÍPIO DE DIAMANTINA | Pública |
+| MG | MUNICÍPIO DE EUGENÓPOLIS | Pública |
+| MG | MUNICÍPIO DE GUANHÃES | Pública |
+| MG | MUNICÍPIO DE GUAXUPÉ | Pública |
+| MG | MUNICÍPIO DE IPATINGA | Pública |
+| MG | MUNICÍPIO DE ITACARAMBI | Pública |
+| MG | MUNICÍPIO DE MURIAÉ | Pública |
+| MG | MUNICÍPIO DE OLIVEIRA | Pública |
+| MG | MUNICÍPIO DE PRATA | Pública |
+| MG | MUNICÍPIO DE RESENDE COSTA | Pública |
+| MG | MUNICÍPIO DE RIO POMBA | Pública |
+| MG | MUNICÍPIO DE SABARÁ | Pública |
+| MG | MUNICÍPIO DE SACRAMENTO | Pública |
+| MG | MUNICÍPIO DE SANTOS DUMONT | Pública |
+| MG | MUNICÍPIO DE SERRO | Pública |
+| MG | MUNICÍPIO DE TIMÓTEO | Pública |
+| MG | MUNICÍPIO DE TRÊS PONTAS | Pública |
+| MG | MUNICÍPIO DE UNAI | Pública |
+| MG | NSD SERVIÇOS INDUSTRIAIS E REPRESENTAÇÃO COMERCIAL LTDA | Privada |
 
-<table><tr></tr><tr><td><p>MG</p></td><td><p>NUTRIÇÃO REFEIÇÕES INDUSTRIAIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>NUTRIDORES REFEIÇÕES COLETIVAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>NUTRISABOR ASSESSORIA E ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ORDEM DOS ADVOGADOS DO BRASIL SEÇÃO MINAS GERAIS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>ORGANIZAÇÕES NUTRI DE REFEIÇÕES COLETIVAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PARTNER CORPORAÇÕES E INDÚSTRIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PEÇAS E OFICINA PARA VEÍCULOS - AUTOVEG LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PENTASUL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PLASTISOL INDÚSTRIA E COMÉRCIO DE EMBALAGENS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PLASTNOVA INDÚSTRIA E COMÉRCIO DE ARTEFATOS PLÁSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>POLIBRAS MINAS PLÁSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>RIVULIS PLASTRO IRRIGAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SA GÔNDOLAS DE AÇO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SANEGOLD TUBOS E CONEXÕES EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE ANDRADAS</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SECONCRETE SERVIÇOS DE ENGENHARIA E CONSTRUÇÕES EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SENTINELA AÇÃO SOCIAL</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SERRARIA SANTA CLARA EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>TELEMONT ENGENHARIA DE TELECOMUNICAÇÕES S/A</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>TOTAL ALIMENTAÇÃO S/A</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>TRABALHO E CIDADANIA PROFISSIONALIZAÇÃO E LOCAÇÃO DE MÃO-DE-OBRA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>UAI HIGIENIZAÇÃO E LOGÍSTICA SA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>UGAMP - INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>UNICEL - UNIÃO INDÚSTRIA &amp; COMÉRCIO DE RAÇÃO E CEREAIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>VALADARES COUNTRY CLUB</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>VERDEPLAST INDÚSTRIA, COMÉRCIO E RECICLAGEM DE PLÁSTICO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>VM SOLUÇÕES ESPORTIVAS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>VULCAFLEX INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>WALLACE SERGIO FERREIRA DE BESSA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CARANGOLA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>ABC ARTEFATOS DE BORRACHA COELHO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ALEX INDÚSTRIA E COMÉRCIO DE ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ASSOCIAÇÃO PELA SOLIDARIEDADE AO RECUPERANDO - ASSOLAR</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CASTRO ARANTES QUÍMICA INDUSTRIAL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CL RESTAURANTE DE EUGENÓPOLIS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>COMERCIAL BORGES E MATEUS ESTRUTURAS PRÉ MOLDADAS DE CIMENTO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>COMERCIAL MIC LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CONSELHO COMUNITÁRIO DE SEGURANÇA PÚBLICA DO PRATA-MG</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CONSÓRCIO INTERMUNICIPAL DE DESENVOLVIMENTO SOCIO-ECONÔMICO E SOCIO-AMBIENTAL DOS MUNICÍPIOS DA MICRORREGIÃO DE SÃO LOURENÇO - CIDESEA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>COOPERATIVA DOS CAFEICULTORES DE CAMPOS GERAIS E CAMPO DO MEIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>D.LEON FERRAMENTARIA E INJEÇÃO PLÁSTICA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>DC COMÉRCIO DE ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ESTAÇÃO DO TRANSFER LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ESTELLA MARIS COSTA ARTHUSO REIS</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FÁBRICA DE BANCOS SÃO JOSE OPERÁRIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>FUNDAÇÃO GERALDO CORREA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>GERALDO PINTO DE ANDRADE</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>GIMBRA LAVANDERIA INDUSTRIAL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>GISELA FREITAS TEIXEIRA DE GODOI CPF:038.378.646-00</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>GOMES MACIEL REFEIÇÕES COLETIVAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>HERIO RODRIGUES VASQUES</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>INDUSUL INDÚSTRIA DE TRANSFORMADORES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>ITAURB EMPRESA DE DESENVOLVIMENTO DE ITABIRA LTDA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>JULIANE MARGARIDA SILVA MARTINS 08795912690</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>LUCAS BRAGA DE SOUZA 10446147656</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>LUMABRE ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>M e L PANIFICADORA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MASTER SPORTS COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MATEUS TOLENTINO LEÃO SOARES 10461734648</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MMOL REFEIÇÕES COLETIVAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE ALFENAS</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE ARAGUARÍ</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE BAEPENDI</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE BOA ESPERANÇA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE BOM DESPACHO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE CAMPO BELO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE ERVALIA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE GOVERNADOR VALADARES</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE IPABA</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE SANTA RITA DO SAPUCAI</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>MUNICÍPIO DE TEÓFILO OTONI</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>NANSEN INSTRUMENTOS DE PRECISÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PORTINARI DISTRIBUIÇÃO E IMPORTAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>POSTO PLANALTO LIMITADA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>PRUDENTE REFEIÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>RENATA C. DIAS</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>RONA EDITORA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SERVIÇO AUTÔNOMO DE ÁGUA E ESGOTO</p></td><td><p>Pública</p></td></tr><tr><td><p>MG</p></td><td><p>SOBRAL INVICTA SOCIEDADE ANÔNIMA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>STILLUS ALIMENTAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MG</p></td><td><p>SUPER GLOBO QUÍMICA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>ASSOCIAÇÃO DE RECICLADORES D LIXO ELETRO ELETRÔNICOS DE MATO GROSSO DO SUL</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>CONSELHO DA COMUNIDADE DE CAMPO GRANDE-MS</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>DIPALMA COMÉRCIO DISTRIBUIÇÃO E LOGÍSTICA DE PRODUTOS ALIMENTÍCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>EMBRASIL INDÚSTRIA E COMÉRCIO DE EMBALAGENS PLÁSTICAS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>ESCALA BLOCOS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>INDUSPAN INDÚSTRIA E COMÉRCIO DE COUROS PANTANAL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>LOG ENGENHARIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>MAY ARAKAKI VEGINI</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>METALFRIO SOLUTIONS SA</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>NEREU ALVES RIOS - ME</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>PREFEITURA MUNICIPAL DE PARANAÍBA</p></td><td><p>Pública</p></td></tr><tr><td><p>MS</p></td><td><p>SDB COMÉRCIO DE ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>MS</p></td><td><p>SUPREMA COMÉRCIO DE ERVA MATE EIRELI EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>AGROPECUÁRIA VALE DAS UVAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>ALGOBOM INDÚSTRIA E COMÉRCIO DE PRODUTOS TÊXTEIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>AMPARO E POLARI CONFEITARIA LTDA ME</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>AUTARQUIA DE TRÂNSITO E TRANSPORTE URBANO DO RECIFE</p></td><td><p>Pública</p></td></tr><tr><td><p>PE</p></td><td><p>FRISABOR ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>GI INDÚSTRIA DE PRODUTOS PLÁSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>J GOMES ALVES - ME</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>PBF GRÁFICA E TÊXTIL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>PORTICO ESQUADRIAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>PREFEITURA MUNICIPAL DA ILHA DE ITAMARACÁ</p></td><td><p>Pública</p></td></tr><tr><td><p>PE</p></td><td><p>PREFEITURA MUNICIPAL DE OLINDA</p></td><td><p>Pública</p></td></tr><tr><td><p>PE</p></td><td><p>REALESIS ADMINISTRADORA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>ROCHELLE TÊXTIL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>TEKSHINE LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PE</p></td><td><p>W L DA SILVA PEREIRA EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>ADILIA COMÉRCIO DE REFEIÇÕES E SERVIÇOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>APARECIDA REGINA CASSAROTTI - EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>BLM - INDÚSTRIA DE FERRAMENTAS E CONSULTORIA EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>BMB CONSTRUTORA EIRELLI - EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>BOMPEL INDÚSTRIA DE CALÇADOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>BUREAU INDÚSTRIA DE CONFECÇÕES EIRELI EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>CENTRAIS DE ABASTECIMENTO DO PARANÁ</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>CÉSAR AUGUSTO MORETI DE OLIVEIRA - ME</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>CHARLOTTE INDÚSTRIA E COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>CONSERVLIMP AMBIENTAL EIRELI EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>FUNDAÇÃO DE ESPORTES DE LONDRINA</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>FUNDAÇÃO PARA O DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>JULIO CESAR TADAO KOBE ME</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>KAN INDÚSTRIA DE CONFECÇÕES EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>METALKRAFT S/A SISTEMAS AUTOMOTIVOS</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>PISOS PASSARELA LTDA ME</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>PREFEITURA DO MUNICÍPIO DE LONDRINA</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>PROJETO TRACZ PADRONIZAÇÃO E BLINDAGENS EIRELE</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>REGINALDO ANESTOR BASTOS JULIO &amp; CIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>RISOTOLANDIA INDÚSTRIA E COMÉRCIO DE ALIMENTOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA E ADMINISTRAÇÃO PENITENCIÁRIA</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>SERCOMTEL ILUMINAÇÃO SA</p></td><td><p>Pública</p></td></tr><tr><td><p>PR</p></td><td><p>STYLLOS COMÉRCIO ATACADISTA DE MÓVEIS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>PR</p></td><td><p>SURG - COMPANHIA DE SERVIÇOS E URBANIZAÇÃO DE GUARAPUAVA</p></td><td><p>Privada</p></td></tr><tr><td><p>RJ</p></td><td><p>COMPANHIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE</p></td><td><p>Pública</p></td></tr><tr><td><p>RN</p></td><td><p>FG CAMPOS MORAIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>RO</p></td><td><p>TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA</p></td><td><p>Pública</p></td></tr><tr><td><p>RS</p></td><td><p>BONAPEL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>RS</p></td><td><p>CENCI UNIFORMES PROFISSIONAIS</p></td><td><p>Privada</p></td></tr><tr><td><p>RS</p></td><td><p>COUROARTE INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>RS</p></td><td><p>TRICOURO BOLSAS E ARTEFATOS EM COURO LTDA ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ABBASPEL INDÚSTRIA E COMÉRCIO DE PAPÉIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ANA MARIA ZACARELLI ANDRADE EIRELI ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ANDRADE CONSTRUÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ANSCHAU E ANSCHAU LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ATLANTIS SANEAMENTO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>AZEPLAST INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>BBC TÊXTIL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>BELLA ARTE UTILIDADES PARA O LAR LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>BIOMAR- INDÚSTRIA E COMÉRCIO LTDA ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>BRASMO INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>CATIVA TÊXTIL INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>CLARICE ELETRODOMÉSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>CLEIMAR BITTENCOURT DA SILVA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>COMÉRCIO DE CALÇADOS IDOL EIRELI EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>COMÉRCIO DE CARNES EFAPI EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>COMÉRCIO TRANSPORTES E CONFECÇÕES LAMB LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>COMPENSADOS BR LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>COMPLEXO PENITENCIÁRIO DO ESTADO-COPE</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>C-PACK CRATIVE PACKAGING S/A</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>CRISTALLOG TRANSPORTES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>CRISTALVEL INDÚSTRIAS QUÍMICAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>DB S.A. COMÉRCIO DE MÓVEIS E ELETRODOMÉSTICOS</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>DICARLO METALÚRGICA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>DIPLAST LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ELETRO ZAGONEL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>FORTEPLASTE RECICLAGEM DE PLÁSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>FRUTICULTURA MALKE LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>FUNDO ROTATIVO DA PENITENCIÁRIA AGRÍCOLA DE CHAPECÓ</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>FUNDO ROTATIVO DA PENITENCIÁRIA DE FLORIANÓPOLIS</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>FUNDO ROTATIVO PENITENCIÁRIA DA REGIÃO DE CURITIBANOS</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>GKS MÁQUINAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>GOEDERT ECO-SOCIAL RECUPERAÇÃO DE RESÍDUOS PLÁSTICOS EIRELLI ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>GRAFINE - GRÁFICA EDITORA INÊS EIRELE ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>GUILHERME MIOTTO RAFAELLI EIRELLI ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>HEALTH NUTRIÇÃO E SERVIÇOS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>HUG FABRICAÇÃO DE ARTIGOS INFANTIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>IBRAP - Indústria Brasileira de Alumínio de Plásticos S/A</p></td><td><p>Privada</p></td></tr></table>
+| MG | NUTRIÇÃO REFEIÇÕES INDUSTRIAIS LTDA | Privada |
+| --- | --- | --- |
+| MG | NUTRIDORES REFEIÇÕES COLETIVAS LTDA | Privada |
+| MG | NUTRISABOR ASSESSORIA E ALIMENTOS LTDA | Privada |
+| MG | ORDEM DOS ADVOGADOS DO BRASIL SEÇÃO MINAS GERAIS | Pública |
+| MG | ORGANIZAÇÕES NUTRI DE REFEIÇÕES COLETIVAS LTDA | Privada |
+| MG | PARTNER CORPORAÇÕES E INDÚSTRIA LTDA | Privada |
+| MG | PEÇAS E OFICINA PARA VEÍCULOS - AUTOVEG LTDA | Privada |
+| MG | PENTASUL LTDA | Privada |
+| MG | PLASTISOL INDÚSTRIA E COMÉRCIO DE EMBALAGENS EIRELI | Privada |
+| MG | PLASTNOVA INDÚSTRIA E COMÉRCIO DE ARTEFATOS PLÁSTICOS LTDA | Privada |
+| MG | POLIBRAS MINAS PLÁSTICOS LTDA | Privada |
+| MG | RIVULIS PLASTRO IRRIGAÇÃO LTDA | Privada |
+| MG | SA GÔNDOLAS DE AÇO LTDA | Privada |
+| MG | SANEGOLD TUBOS E CONEXÕES EIRELI | Privada |
+| MG | SANTA CASA DE MISERICÓRDIA DE ANDRADAS | Privada |
+| MG | SECONCRETE SERVIÇOS DE ENGENHARIA E CONSTRUÇÕES EIRELI | Privada |
+| MG | SENTINELA AÇÃO SOCIAL | Privada |
+| MG | SERRARIA SANTA CLARA EIRELI | Privada |
+| MG | TELEMONT ENGENHARIA DE TELECOMUNICAÇÕES S/A | Privada |
+| MG | TOTAL ALIMENTAÇÃO S/A | Privada |
+| MG | TRABALHO E CIDADANIA PROFISSIONALIZAÇÃO E LOCAÇÃO DE MÃO-DE-OBRA LTDA | Privada |
+| MG | UAI HIGIENIZAÇÃO E LOGÍSTICA SA | Privada |
+| MG | UGAMP - INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| MG | UNICEL - UNIÃO INDÚSTRIA &amp; COMÉRCIO DE RAÇÃO E CEREAIS LTDA | Privada |
+| MG | VALADARES COUNTRY CLUB | Privada |
+| MG | VERDEPLAST INDÚSTRIA, COMÉRCIO E RECICLAGEM DE PLÁSTICO EIRELI | Privada |
+| MG | VM SOLUÇÕES ESPORTIVAS EIRELI | Privada |
+| MG | VULCAFLEX INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| MG | WALLACE SERGIO FERREIRA DE BESSA | Privada |
+| MG | MUNICÍPIO DE CARANGOLA | Pública |
+| MG | ABC ARTEFATOS DE BORRACHA COELHO LTDA | Privada |
+| MG | ALEX INDÚSTRIA E COMÉRCIO DE ALIMENTOS LTDA | Privada |
+| MG | ASSOCIAÇÃO PELA SOLIDARIEDADE AO RECUPERANDO - ASSOLAR | Privada |
+| MG | CASTRO ARANTES QUÍMICA INDUSTRIAL LTDA | Privada |
+| MG | CL RESTAURANTE DE EUGENÓPOLIS EIRELI | Privada |
+| MG | COMERCIAL BORGES E MATEUS ESTRUTURAS PRÉ MOLDADAS DE CIMENTO LTDA | Privada |
+| MG | COMERCIAL MIC LTDA | Privada |
+| MG | CONSELHO COMUNITÁRIO DE SEGURANÇA PÚBLICA DO PRATA-MG | Privada |
+| MG | CONSÓRCIO INTERMUNICIPAL DE DESENVOLVIMENTO SOCIO-ECONÔMICO E SOCIO-AMBIENTAL DOS MUNICÍPIOS DA MICRORREGIÃO DE SÃO LOURENÇO - CIDESEA | Pública |
+| MG | COOPERATIVA DOS CAFEICULTORES DE CAMPOS GERAIS E CAMPO DO MEIO LTDA | Privada |
+| MG | D.LEON FERRAMENTARIA E INJEÇÃO PLÁSTICA LTDA | Privada |
+| MG | DC COMÉRCIO DE ALIMENTOS LTDA | Privada |
+| MG | ESTAÇÃO DO TRANSFER LTDA | Privada |
+| MG | ESTELLA MARIS COSTA ARTHUSO REIS | Privada |
+| MG | FÁBRICA DE BANCOS SÃO JOSE OPERÁRIO LTDA | Privada |
+| MG | FUNDAÇÃO GERALDO CORREA | Privada |
+| MG | GERALDO PINTO DE ANDRADE | Privada |
+| MG | GIMBRA LAVANDERIA INDUSTRIAL LTDA | Privada |
+| MG | GISELA FREITAS TEIXEIRA DE GODOI CPF:038.378.646-00 | Privada |
+| MG | GOMES MACIEL REFEIÇÕES COLETIVAS LTDA | Privada |
+| MG | HERIO RODRIGUES VASQUES | Privada |
+| MG | INDUSUL INDÚSTRIA DE TRANSFORMADORES LTDA | Privada |
+| MG | ITAURB EMPRESA DE DESENVOLVIMENTO DE ITABIRA LTDA | Pública |
+| MG | JULIANE MARGARIDA SILVA MARTINS 08795912690 | Privada |
+| MG | LUCAS BRAGA DE SOUZA 10446147656 | Privada |
+| MG | LUMABRE ALIMENTOS LTDA | Privada |
+| MG | M e L PANIFICADORA LTDA | Privada |
+| MG | MASTER SPORTS COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA | Privada |
+| MG | MATEUS TOLENTINO LEÃO SOARES 10461734648 | Privada |
+| MG | MMOL REFEIÇÕES COLETIVAS LTDA | Privada |
+| MG | MUNICÍPIO DE ALFENAS | Pública |
+| MG | MUNICÍPIO DE ARAGUARÍ | Pública |
+| MG | MUNICÍPIO DE BAEPENDI | Pública |
+| MG | MUNICÍPIO DE BOA ESPERANÇA | Pública |
+| MG | MUNICÍPIO DE BOM DESPACHO | Pública |
+| MG | MUNICÍPIO DE CAMPO BELO | Pública |
+| MG | MUNICÍPIO DE ERVALIA | Pública |
+| MG | MUNICÍPIO DE GOVERNADOR VALADARES | Pública |
+| MG | MUNICÍPIO DE IPABA | Pública |
+| MG | MUNICÍPIO DE SANTA RITA DO SAPUCAI | Pública |
+| MG | MUNICÍPIO DE TEÓFILO OTONI | Pública |
+| MG | NANSEN INSTRUMENTOS DE PRECISÃO LTDA | Privada |
+| MG | PORTINARI DISTRIBUIÇÃO E IMPORTAÇÃO LTDA | Privada |
+| MG | POSTO PLANALTO LIMITADA | Privada |
+| MG | PRUDENTE REFEIÇÕES LTDA | Privada |
+| MG | RENATA C. DIAS | Privada |
+| MG | RONA EDITORA LTDA | Privada |
+| MG | SERVIÇO AUTÔNOMO DE ÁGUA E ESGOTO | Pública |
+| MG | SOBRAL INVICTA SOCIEDADE ANÔNIMA | Privada |
+| MG | STILLUS ALIMENTAÇÃO LTDA | Privada |
+| MG | SUPER GLOBO QUÍMICA LTDA | Privada |
+| MS | ASSOCIAÇÃO DE RECICLADORES D LIXO ELETRO ELETRÔNICOS DE MATO GROSSO DO SUL | Privada |
+| MS | CONSELHO DA COMUNIDADE DE CAMPO GRANDE-MS | Privada |
+| MS | DIPALMA COMÉRCIO DISTRIBUIÇÃO E LOGÍSTICA DE PRODUTOS ALIMENTÍCIO LTDA | Privada |
+| MS | EMBRASIL INDÚSTRIA E COMÉRCIO DE EMBALAGENS PLÁSTICAS EIRELI | Privada |
+| MS | ESCALA BLOCOS EIRELI | Privada |
+| MS | INDUSPAN INDÚSTRIA E COMÉRCIO DE COUROS PANTANAL LTDA | Privada |
+| MS | LOG ENGENHARIA LTDA | Privada |
+| MS | MAY ARAKAKI VEGINI | Privada |
+| MS | METALFRIO SOLUTIONS SA | Privada |
+| MS | NEREU ALVES RIOS - ME | Privada |
+| MS | PREFEITURA MUNICIPAL DE PARANAÍBA | Pública |
+| MS | SDB COMÉRCIO DE ALIMENTOS LTDA | Privada |
+| MS | SUPREMA COMÉRCIO DE ERVA MATE EIRELI EPP | Privada |
+| PE | AGROPECUÁRIA VALE DAS UVAS LTDA | Privada |
+| PE | ALGOBOM INDÚSTRIA E COMÉRCIO DE PRODUTOS TÊXTEIS LTDA | Privada |
+| PE | AMPARO E POLARI CONFEITARIA LTDA ME | Privada |
+| PE | AUTARQUIA DE TRÂNSITO E TRANSPORTE URBANO DO RECIFE | Pública |
+| PE | FRISABOR ALIMENTOS LTDA | Privada |
+| PE | GI INDÚSTRIA DE PRODUTOS PLÁSTICOS LTDA | Privada |
+| PE | J GOMES ALVES - ME | Privada |
+| PE | PBF GRÁFICA E TÊXTIL LTDA | Privada |
+| PE | PORTICO ESQUADRIAS LTDA | Privada |
+| PE | PREFEITURA MUNICIPAL DA ILHA DE ITAMARACÁ | Pública |
+| PE | PREFEITURA MUNICIPAL DE OLINDA | Pública |
+| PE | REALESIS ADMINISTRADORA LTDA | Privada |
+| PE | ROCHELLE TÊXTIL LTDA | Privada |
+| PE | TEKSHINE LTDA | Privada |
+| PE | W L DA SILVA PEREIRA EIRELI | Privada |
+| PR | ADILIA COMÉRCIO DE REFEIÇÕES E SERVIÇOS LTDA | Privada |
+| PR | APARECIDA REGINA CASSAROTTI - EIRELI | Privada |
+| PR | BLM - INDÚSTRIA DE FERRAMENTAS E CONSULTORIA EIRELI | Privada |
+| PR | BMB CONSTRUTORA EIRELLI - EPP | Privada |
+| PR | BOMPEL INDÚSTRIA DE CALÇADOS LTDA | Privada |
+| PR | BUREAU INDÚSTRIA DE CONFECÇÕES EIRELI EPP | Privada |
+| PR | CENTRAIS DE ABASTECIMENTO DO PARANÁ | Pública |
+| PR | CÉSAR AUGUSTO MORETI DE OLIVEIRA - ME | Privada |
+| PR | CHARLOTTE INDÚSTRIA E COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA | Privada |
+| PR | CONSERVLIMP AMBIENTAL EIRELI EPP | Privada |
+| PR | FUNDAÇÃO DE ESPORTES DE LONDRINA | Pública |
+| PR | FUNDAÇÃO PARA O DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO | Pública |
+| PR | INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL | Pública |
+| PR | JULIO CESAR TADAO KOBE ME | Privada |
+| PR | KAN INDÚSTRIA DE CONFECÇÕES EIRELI | Privada |
+| PR | METALKRAFT S/A SISTEMAS AUTOMOTIVOS | Privada |
+| PR | PISOS PASSARELA LTDA ME | Privada |
+| PR | PREFEITURA DO MUNICÍPIO DE LONDRINA | Pública |
+| PR | PROJETO TRACZ PADRONIZAÇÃO E BLINDAGENS EIRELE | Privada |
+| PR | REGINALDO ANESTOR BASTOS JULIO &amp; CIA LTDA | Privada |
+| PR | RISOTOLANDIA INDÚSTRIA E COMÉRCIO DE ALIMENTOS LTDA | Privada |
+| PR | SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA E ADMINISTRAÇÃO PENITENCIÁRIA | Pública |
+| PR | SERCOMTEL ILUMINAÇÃO SA | Pública |
+| PR | STYLLOS COMÉRCIO ATACADISTA DE MÓVEIS EIRELI | Privada |
+| PR | SURG - COMPANHIA DE SERVIÇOS E URBANIZAÇÃO DE GUARAPUAVA | Privada |
+| RJ | COMPANHIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE | Pública |
+| RN | FG CAMPOS MORAIS LTDA | Privada |
+| RO | TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA | Pública |
+| RS | BONAPEL LTDA | Privada |
+| RS | CENCI UNIFORMES PROFISSIONAIS | Privada |
+| RS | COUROARTE INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| RS | TRICOURO BOLSAS E ARTEFATOS EM COURO LTDA ME | Privada |
+| SC | ABBASPEL INDÚSTRIA E COMÉRCIO DE PAPÉIS LTDA | Privada |
+| SC | ANA MARIA ZACARELLI ANDRADE EIRELI ME | Privada |
+| SC | ANDRADE CONSTRUÇÕES LTDA | Privada |
+| SC | ANSCHAU E ANSCHAU LTDA | Privada |
+| SC | ATLANTIS SANEAMENTO LTDA | Privada |
+| SC | AZEPLAST INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| SC | BBC TÊXTIL LTDA | Privada |
+| SC | BELLA ARTE UTILIDADES PARA O LAR LTDA | Privada |
+| SC | BIOMAR- INDÚSTRIA E COMÉRCIO LTDA ME | Privada |
+| SC | BRASMO INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| SC | CATIVA TÊXTIL INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| SC | CLARICE ELETRODOMÉSTICOS LTDA | Privada |
+| SC | CLEIMAR BITTENCOURT DA SILVA | Privada |
+| SC | COMÉRCIO DE CALÇADOS IDOL EIRELI EPP | Privada |
+| SC | COMÉRCIO DE CARNES EFAPI EIRELI | Privada |
+| SC | COMÉRCIO TRANSPORTES E CONFECÇÕES LAMB LTDA | Privada |
+| SC | COMPENSADOS BR LTDA | Privada |
+| SC | COMPLEXO PENITENCIÁRIO DO ESTADO-COPE | Pública |
+| SC | C-PACK CRATIVE PACKAGING S/A | Privada |
+| SC | CRISTALLOG TRANSPORTES LTDA | Privada |
+| SC | CRISTALVEL INDÚSTRIAS QUÍMICAS LTDA | Privada |
+| SC | DB S.A. COMÉRCIO DE MÓVEIS E ELETRODOMÉSTICOS | Privada |
+| SC | DICARLO METALÚRGICA LTDA | Privada |
+| SC | DIPLAST LTDA | Privada |
+| SC | ELETRO ZAGONEL LTDA | Privada |
+| SC | FORTEPLASTE RECICLAGEM DE PLÁSTICOS LTDA | Privada |
+| SC | FRUTICULTURA MALKE LTDA | Privada |
+| SC | FUNDO ROTATIVO DA PENITENCIÁRIA AGRÍCOLA DE CHAPECÓ | Pública |
+| SC | FUNDO ROTATIVO DA PENITENCIÁRIA DE FLORIANÓPOLIS | Pública |
+| SC | FUNDO ROTATIVO PENITENCIÁRIA DA REGIÃO DE CURITIBANOS | Pública |
+| SC | GKS MÁQUINAS LTDA | Privada |
+| SC | GOEDERT ECO-SOCIAL RECUPERAÇÃO DE RESÍDUOS PLÁSTICOS EIRELLI ME | Privada |
+| SC | GRAFINE - GRÁFICA EDITORA INÊS EIRELE ME | Privada |
+| SC | GUILHERME MIOTTO RAFAELLI EIRELLI ME | Privada |
+| SC | HEALTH NUTRIÇÃO E SERVIÇOS EIRELI | Privada |
+| SC | HUG FABRICAÇÃO DE ARTIGOS INFANTIS LTDA | Privada |
+| SC | IBRAP - Indústria Brasileira de Alumínio de Plásticos S/A | Privada |
 
-<table><tr></tr><tr><td><p>SC</p></td><td><p>INDÚSTRIA DE CORDAS JOINVILLE LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>INDÚSTRIA E COMÉRCIO DE PUXADORES CRIATIVA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>INDUSTRIAL TÊXTIL PORTO FRANCO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>INTELBRAS S.A INDÚSTRIA DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>IOB ARTE PINUS LTDA EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>IRMÃOS FISCHER SA INDÚSTRIA E COMÉRCIO</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>JÁ IND E COMÉRCIO DE MÁQUINAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>JF GASTRONOMIA CORPORATIVA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>LUNELLI MADEIRAS LTDA EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MAGNAPLAST INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MALINSKI MADEIRAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MERCADO DA CASA EIRELI EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MERCADO WOLPAR LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>METALÚRGICA SIEMSEN LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MF COMÉRCIO E SERVIÇOS LTDA EPP</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MONTESINOS SISTEMAS DE ADMINISTRAÇÃO PRISIONAL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>MUNICÍPIO DE SÃO MIGUEL DO OESTE - SC</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>NIVEL ARTEFATOS DE CIMENTO</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>NOBREPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>NOBYLLE INDÚSTRIA COMÉRCIO DE PRODUTOS ELETROELETRÔNICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>NUTRI &amp; SAÚDE REFEIÇÕES COLETIVAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>OLSEN INDÚSTRIA E COMÉRCIO S/A</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>PIONEIRO ECOMETAIS INDUSTRIAL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>PIT E FAVARETO CONFECÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>PLASBOHN INDÚSTRIA DE PLÁSTICO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>PLASTBELL INDÚSTRIA DE EMBALAGENS PLÁSTICAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>PREFEITURA MUNICIPAL DE CAÇADOR</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>PREFEITURA MUNICIPAL DE CURITIBANOS</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>PREFEITURA MUNICIPAL DE INDAIAL/Secretaria de Urbanização e Meio Ambiente</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>PREFEITURA MUNICIPAL DE JOAÇABA</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>PREFEITURA MUNICIPAL DE PONTE ALTA DO NORTE</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>PREFEITURA MUNICIPAL DE SÃO CRISTÓVÃO DO SUL</p></td><td><p>Pública</p></td></tr><tr><td><p>SC</p></td><td><p>PRINT BAG EMBALAGENS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>REAL ARTEFATOS DE CIMENTO LTDA - ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>RECICLA BRASIL LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>REVESTIR MATERIAIS DE CONSTRUÇÃO E DECORAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>REVIVER ADMINISTRAÇÃO PRISIONAL PRIVADA EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ROTOPLAST INDÚSTRIA DE CLIMATIZADORES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ROVITEX INDÚSTRIA E COMÉRCIO DE MALHAS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>S.A FÓSFOROS GABOARDI</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>SANDIMAS INDÚSTRIA DE EMBALAGENS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>SCS MADEIRAS</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>SEPAT MULTI SERVICE LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>SONETTO MÓVEIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>STAHELIN FLORES LTDA-ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>SUL FORMATO EMPREENDIMENTOS LTDA - ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>SUPERMERCADO POPIOLSKI LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>THIESEN CARRETAS NÁUTICAS EIRELI-ME</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>TIGRE MATERIAIS E SOLUÇÕES PARA CONSTRUÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>TUTTI BABY INDÚSTRIA E COMÉRCIO DE ARTIGOS INFANTIS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>UFO WAY DENIM BRASIL INDÚSTRIA E COMÉRCIO DE CONFECÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>USICAST INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>VENTISOL INDÚSTRIA E COMÉRCIO S.A</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>VIQUA INDÚSTRIA DE PLÁSTICOS LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>VIVO SABOR ALIMENTAÇÃO LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>VS VIDA SAUDÁVEL SOLUÇÕES EM REFEIÇÕES COLETIVAS</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>WEIKKI CONFECÇÕES LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SC</p></td><td><p>ZANATA INDÚSTRIA E COMÉRCIO DE PRÉ MOLDADOS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SE</p></td><td><p>REVIVER ADMINISTRAÇÃO PRISIONAL EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>ELCIO RODRIGUES</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>TOP QUALITY ALIMENTAÇÃO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>BORLEX INDÚSTRIA E COMÉRCIO DE ARTEFATOS DE BORRACHA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>ELDORADO REFEIÇÕES LTDA.</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>FUNDAÇÃO PROF. DR. MANOEL PEDRO PIMENTEL</p></td><td><p>Pública</p></td></tr><tr><td><p>SP</p></td><td><p>INSTITUTO AÇÃO PELA PAZ - IAP</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>PACHECO PENA INDÚSTRIA E COMÉRCIO DE BLOCOS DE CONCRETO EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>PAULO ROBERTO LEITE DE CARVALHO</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>TRAGIAL INDÚSTRIA E COMÉRCIO DE PEÇAS EIRELI</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>V. GRALHEIRA AUGUSTO GIBELLO E CIA LTDA</p></td><td><p>Privada</p></td></tr><tr><td><p>SP</p></td><td><p>ZIP TOYS INDÚSTRIA E COMÉRCIO DE BRINQUEDOS E ACESSÓRIOS PARA BEBÊS EIRELI</p></td><td><p>Privada</p></td></tr></table>
+| SC | INDÚSTRIA DE CORDAS JOINVILLE LTDA | Privada |
+| --- | --- | --- |
+| SC | INDÚSTRIA E COMÉRCIO DE PUXADORES CRIATIVA LTDA | Privada |
+| SC | INDUSTRIAL TÊXTIL PORTO FRANCO LTDA | Privada |
+| SC | INTELBRAS S.A INDÚSTRIA DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA | Privada |
+| SC | IOB ARTE PINUS LTDA EPP | Privada |
+| SC | IRMÃOS FISCHER SA INDÚSTRIA E COMÉRCIO | Privada |
+| SC | JÁ IND E COMÉRCIO DE MÁQUINAS LTDA | Privada |
+| SC | JF GASTRONOMIA CORPORATIVA LTDA | Privada |
+| SC | LUNELLI MADEIRAS LTDA EPP | Privada |
+| SC | MAGNAPLAST INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| SC | MALINSKI MADEIRAS LTDA | Privada |
+| SC | MERCADO DA CASA EIRELI EPP | Privada |
+| SC | MERCADO WOLPAR LTDA | Privada |
+| SC | METALÚRGICA SIEMSEN LTDA | Privada |
+| SC | MF COMÉRCIO E SERVIÇOS LTDA EPP | Privada |
+| SC | MONTESINOS SISTEMAS DE ADMINISTRAÇÃO PRISIONAL LTDA | Privada |
+| SC | MUNICÍPIO DE SÃO MIGUEL DO OESTE - SC | Pública |
+| SC | NIVEL ARTEFATOS DE CIMENTO | Privada |
+| SC | NOBREPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA | Privada |
+| SC | NOBYLLE INDÚSTRIA COMÉRCIO DE PRODUTOS ELETROELETRÔNICOS LTDA | Privada |
+| SC | NUTRI &amp; SAÚDE REFEIÇÕES COLETIVAS LTDA | Privada |
+| SC | OLSEN INDÚSTRIA E COMÉRCIO S/A | Privada |
+| SC | PIONEIRO ECOMETAIS INDUSTRIAL LTDA | Privada |
+| SC | PIT E FAVARETO CONFECÇÕES LTDA | Privada |
+| SC | PLASBOHN INDÚSTRIA DE PLÁSTICO LTDA | Privada |
+| SC | PLASTBELL INDÚSTRIA DE EMBALAGENS PLÁSTICAS LTDA | Privada |
+| SC | PREFEITURA MUNICIPAL DE CAÇADOR | Pública |
+| SC | PREFEITURA MUNICIPAL DE CURITIBANOS | Pública |
+| SC | PREFEITURA MUNICIPAL DE INDAIAL/Secretaria de Urbanização e Meio Ambiente | Pública |
+| SC | PREFEITURA MUNICIPAL DE JOAÇABA | Pública |
+| SC | PREFEITURA MUNICIPAL DE PONTE ALTA DO NORTE | Pública |
+| SC | PREFEITURA MUNICIPAL DE SÃO CRISTÓVÃO DO SUL | Pública |
+| SC | PRINT BAG EMBALAGENS LTDA | Privada |
+| SC | REAL ARTEFATOS DE CIMENTO LTDA - ME | Privada |
+| SC | RECICLA BRASIL LTDA | Privada |
+| SC | REVESTIR MATERIAIS DE CONSTRUÇÃO E DECORAÇÃO LTDA | Privada |
+| SC | REVIVER ADMINISTRAÇÃO PRISIONAL PRIVADA EIRELI | Privada |
+| SC | ROTOPLAST INDÚSTRIA DE CLIMATIZADORES LTDA | Privada |
+| SC | ROVITEX INDÚSTRIA E COMÉRCIO DE MALHAS LTDA | Privada |
+| SC | S.A FÓSFOROS GABOARDI | Privada |
+| SC | SANDIMAS INDÚSTRIA DE EMBALAGENS LTDA | Privada |
+| SC | SCS MADEIRAS | Privada |
+| SC | SEPAT MULTI SERVICE LTDA | Privada |
+| SC | SONETTO MÓVEIS LTDA | Privada |
+| SC | STAHELIN FLORES LTDA-ME | Privada |
+| SC | SUL FORMATO EMPREENDIMENTOS LTDA - ME | Privada |
+| SC | SUPERMERCADO POPIOLSKI LTDA | Privada |
+| SC | THIESEN CARRETAS NÁUTICAS EIRELI-ME | Privada |
+| SC | TIGRE MATERIAIS E SOLUÇÕES PARA CONSTRUÇÃO LTDA | Privada |
+| SC | TUTTI BABY INDÚSTRIA E COMÉRCIO DE ARTIGOS INFANTIS LTDA | Privada |
+| SC | UFO WAY DENIM BRASIL INDÚSTRIA E COMÉRCIO DE CONFECÇÕES LTDA | Privada |
+| SC | USICAST INDÚSTRIA E COMÉRCIO LTDA | Privada |
+| SC | VENTISOL INDÚSTRIA E COMÉRCIO S.A | Privada |
+| SC | VIQUA INDÚSTRIA DE PLÁSTICOS LTDA | Privada |
+| SC | VIVO SABOR ALIMENTAÇÃO LTDA | Privada |
+| SC | VS VIDA SAUDÁVEL SOLUÇÕES EM REFEIÇÕES COLETIVAS | Privada |
+| SC | WEIKKI CONFECÇÕES LTDA | Privada |
+| SC | ZANATA INDÚSTRIA E COMÉRCIO DE PRÉ MOLDADOS EIRELI | Privada |
+| SE | REVIVER ADMINISTRAÇÃO PRISIONAL EIRELI | Privada |
+| SP | ELCIO RODRIGUES | Privada |
+| SP | TOP QUALITY ALIMENTAÇÃO EIRELI | Privada |
+| SP | BORLEX INDÚSTRIA E COMÉRCIO DE ARTEFATOS DE BORRACHA LTDA | Privada |
+| SP | ELDORADO REFEIÇÕES LTDA. | Privada |
+| SP | FUNDAÇÃO PROF. DR. MANOEL PEDRO PIMENTEL | Pública |
+| SP | INSTITUTO AÇÃO PELA PAZ - IAP | Privada |
+| SP | PACHECO PENA INDÚSTRIA E COMÉRCIO DE BLOCOS DE CONCRETO EIRELI | Privada |
+| SP | PAULO ROBERTO LEITE DE CARVALHO | Privada |
+| SP | TRAGIAL INDÚSTRIA E COMÉRCIO DE PEÇAS EIRELI | Privada |
+| SP | V. GRALHEIRA AUGUSTO GIBELLO E CIA LTDA | Privada |
+| SP | ZIP TOYS INDÚSTRIA E COMÉRCIO DE BRINQUEDOS E ACESSÓRIOS PARA BEBÊS EIRELI | Privada |
 
 **Art. 3º** O uso da imagem do Selo Resgata é válido por um Ciclo, extinguido-se o uso após abertura do novo Ciclo de concessão ou até o fim de sua validade, em 2021.
 

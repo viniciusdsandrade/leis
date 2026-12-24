@@ -37,4 +37,6 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Almirante Tamandaré</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>3546.2.2806/2018</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária do Município de Almirante Tamandaré-PR</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>7.440.916,51</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Almirante Tamandaré | PR | 3546.2.2806/2018 | Obras de Qualificação Viária do Município de Almirante Tamandaré-PR | Caixa Econômica Federal (CAIXA) | 7.440.916,51 |

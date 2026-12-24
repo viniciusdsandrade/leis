@@ -33,7 +33,15 @@ BRUNO FUNCHAL
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="4"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Individuais</p></td>      <td rowspan="1" colspan="1"><p>Bancada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>26.085.531</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>26.085.531</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>24.285.531</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>24.285.531</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>50.371.062</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>50.371.062</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Órgãos/Unidades Orçamentárias</td><td colspan="4">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>TOTAL</td></tr>
+<tr><td></td><td></td><td>Individuais</td><td>Bancada</td><td></td><td></td></tr>
+<tr><td>22000</td><td>Ministério da Agricultura, Pecuária e Abastecimento</td><td>0</td><td>26.085.531</td><td>0</td><td>26.085.531</td></tr>
+<tr><td>26000</td><td>Ministério da Educação</td><td>0</td><td>24.285.531</td><td>0</td><td>24.285.531</td></tr>
+<tr><td></td><td>TOTAL</td><td>0</td><td>50.371.062</td><td>0</td><td>50.371.062</td></tr>
+</table>
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -41,4 +49,15 @@ R$ 1,00
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="4"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Individuais</p></td>      <td rowspan="1" colspan="1"><p>Bancada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.927.249</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.927.249</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2.557.198</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2.557.198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.792.656</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.792.656</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>19.508.428</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>19.508.428</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>24.585.531</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>24.585.531</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>50.371.062</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>50.371.062</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Órgãos/Unidades Orçamentárias</td><td colspan="4">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>TOTAL</td></tr>
+<tr><td></td><td></td><td>Individuais</td><td>Bancada</td><td></td><td></td></tr>
+<tr><td>30000</td><td>Ministério da Justiça e Segurança Pública</td><td>0</td><td>1.927.249</td><td>0</td><td>1.927.249</td></tr>
+<tr><td>36000</td><td>Ministério da Saúde</td><td>0</td><td>2.557.198</td><td>0</td><td>2.557.198</td></tr>
+<tr><td>39000</td><td>Ministério da Infraestrutura</td><td>0</td><td>1.792.656</td><td>0</td><td>1.792.656</td></tr>
+<tr><td>53000</td><td>Ministério do Desenvolvimento Regional</td><td>0</td><td>19.508.428</td><td>0</td><td>19.508.428</td></tr>
+<tr><td>55000</td><td>Ministério da Cidadania</td><td>0</td><td>24.585.531</td><td>0</td><td>24.585.531</td></tr>
+<tr><td></td><td>TOTAL</td><td>0</td><td>50.371.062</td><td>0</td><td>50.371.062</td></tr>
+</table>

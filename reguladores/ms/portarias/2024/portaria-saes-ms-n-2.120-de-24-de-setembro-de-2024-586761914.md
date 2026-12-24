@@ -35,7 +35,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 00 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Clínicas de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: : 87.020.517/0001-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2237601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Ramiro Barcelos, nº 2.350, Largo Eduardo Faraco, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903."</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 00 RS 02
+
+I - denominação: Hospital de Clínicas de Porto Alegre
+
+II - CNPJ: : 87.020.517/0001-20
+
+III - CNES: 2237601
+
+IV - endereço: Rua Ramiro Barcelos, nº 2.350, Largo Eduardo Faraco, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903."
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

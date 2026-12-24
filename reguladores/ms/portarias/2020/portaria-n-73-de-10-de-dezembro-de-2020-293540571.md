@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.158129/2019-55</p></td>      <td rowspan="1" colspan="1"><p>MARIA VANESSA DANTAS</p></td>      <td rowspan="1" colspan="1"><p>3102105</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>TIROS</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- |
+| 25000.158129/2019-55 | MARIA VANESSA DANTAS | 3102105 | MG | TIROS |

@@ -25,7 +25,14 @@ A MINISTRA DE ESTADO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO, no uso das atribuiç�
 
 **Art. 2º** Para as operações diretas de financiamento da Financiadora de Estudos e Projetos - Finep, com aplicação do benefício da equalização dos encargos financeiros, conforme previsto no art. 2º, II, c/c o art. 13, caput, do Decreto nº 4.195, de 11 de abril de 2002, que tenham sido aprovadas em exercícios anteriores e contratadas entre 01/01/2023 e 23/04/2023, serão considerados os seguintes parâmetros de equalização:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Enquadramento necessário</p></td>      <td rowspan="1" colspan="1"><p>Valor percentual a ser equalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 1 - Apoio Direto à Inovação - Inovação Crítica</p></td>      <td rowspan="1" colspan="1"><p>90% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 2 - Apoio Direto à Inovação - Inovação Pioneira</p></td>      <td rowspan="1" colspan="1"><p>70% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 3 - Apoio Direto à Inovação - Inovação para Competitividade</p></td>      <td rowspan="1" colspan="1"><p>50% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 4 - Apoio Direto à Inovação - Inovação para Desempenho</p></td>      <td rowspan="1" colspan="1"><p>10% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa 1 - Finep Conecta - Programa de Apoio à Cooperação ICT-Empresa</p></td>      <td rowspan="1" colspan="1"><p>Bônus de +20% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa 2: Temas Prioritários</p></td>      <td rowspan="1" colspan="1"><p>Bônus de +20% da TJLP</p></td>     </tr>    </tbody>   </table>
+| Enquadramento necessário | Valor percentual a ser equalizado |
+| --- | --- |
+| Linha 1 - Apoio Direto à Inovação - Inovação Crítica | 90% da TJLP |
+| Linha 2 - Apoio Direto à Inovação - Inovação Pioneira | 70% da TJLP |
+| Linha 3 - Apoio Direto à Inovação - Inovação para Competitividade | 50% da TJLP |
+| Linha 4 - Apoio Direto à Inovação - Inovação para Desempenho | 10% da TJLP |
+| Programa 1 - Finep Conecta - Programa de Apoio à Cooperação ICT-Empresa | Bônus de +20% da TJLP |
+| Programa 2: Temas Prioritários | Bônus de +20% da TJLP |
 
 **§ 1º** Devem ser observados os seguintes parâmetros de aplicação dos recursos destinados às operações de que trata o caput:
 
@@ -43,7 +50,15 @@ IV - não utilização da equalização para cobertura do spread da Finep, que d
 
 **Art. 3º** Para as operações descentralizadas de financiamento da Finep, com aplicação do benefício da equalização dos encargos financeiros, conforme previsto no art. 2º, II, c/c o art. 13, caput, do Decreto nº 4.195, de 11 de abril de 2002, que tenham sido aprovadas em exercícios anteriores e contratadas por agentes financeiros da Finep entre 01/01/2023 e 23/04/2023, serão considerados os seguintes parâmetros de equalização:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Enquadramento necessário</p></td>      <td rowspan="1" colspan="1"><p>Porte da Empresa (*)</p></td>      <td rowspan="1" colspan="1"><p>Valor percentual a ser equalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 1 - Finep Inovacred</p></td>      <td rowspan="1" colspan="1"><p>I e II</p></td>      <td rowspan="1" colspan="1"><p>80% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>III e IV</p></td>      <td rowspan="1" colspan="1"><p>60% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 2 - Finep Inovacred Expresso</p></td>      <td rowspan="1" colspan="1"><p>I e II</p></td>      <td rowspan="1" colspan="1"><p>40% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 3 - Finep Inovacred Conecta</p></td>      <td rowspan="1" colspan="1"><p>I e II</p></td>      <td rowspan="1" colspan="1"><p>100% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>III, IV e V</p></td>      <td rowspan="1" colspan="1"><p>80% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha 4 - Finep Inovacred 4.0</p></td>      <td rowspan="1" colspan="1"><p>I e II</p></td>      <td rowspan="1" colspan="1"><p>100% da TJLP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>III e IV</p></td>      <td rowspan="1" colspan="1"><p>80% da TJLP</p></td>     </tr>    </tbody>   </table>
+| Enquadramento necessário | Porte da Empresa (\*) | Valor percentual a ser equalizado |
+| --- | --- | --- |
+| Linha 1 - Finep Inovacred | I e II | 80% da TJLP |
+|  | III e IV | 60% da TJLP |
+| Linha 2 - Finep Inovacred Expresso | I e II | 40% da TJLP |
+| Linha 3 - Finep Inovacred Conecta | I e II | 100% da TJLP |
+|  | III, IV e V | 80% da TJLP |
+| Linha 4 - Finep Inovacred 4.0 | I e II | 100% da TJLP |
+|  | III e IV | 80% da TJLP |
 
 \* Definição do porte segundo a Receita Operacional Bruta anual ou anualizada (ROB) da empresa:
 
@@ -97,6 +112,10 @@ LUCIANA SANTOS
 
 Anexo - Lista de Temas Prioritários
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Temas Prioritários para Aplicação de Equalização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tema 1</p></td>      <td rowspan="1" colspan="1"><p>Tecnologias habilitadoras*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tema 2</p></td>      <td rowspan="1" colspan="1"><p>Tecnologias para o desenvolvimento sustentável e qualidade de vida*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tema 3</p></td>      <td rowspan="1" colspan="1"><p>Educação</p></td>     </tr>    </tbody>   </table>
+|  | Temas Prioritários para Aplicação de Equalização |
+| --- | --- |
+| Tema 1 | Tecnologias habilitadoras\* |
+| Tema 2 | Tecnologias para o desenvolvimento sustentável e qualidade de vida\* |
+| Tema 3 | Educação |
 
 \* Em conformidade com a Portaria de Prioridades do MCTI

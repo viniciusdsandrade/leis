@@ -27,6 +27,12 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Piccinin Lazzaret</p></td>      <td rowspan="1" colspan="1"><p>9,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Luiz Baratieri</p></td>      <td rowspan="1" colspan="1"><p>8,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Temp</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Vinícius Bertoncini Vicenzi</p></td>      <td rowspan="1" colspan="1"><p>8,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Wesley Felipe de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Lucas Piccinin Lazzaret | 9,68 |
+| 2º | Pedro Luiz Baratieri | 8,90 |
+| 3º | Daniel Temp | 8,88 |
+| 4º | Vinícius Bertoncini Vicenzi | 8,61 |
+| 5º | Wesley Felipe de Oliveira | 8,33 |
 
 ELIETE WARQUEN BAHIA COSTA

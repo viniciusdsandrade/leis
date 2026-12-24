@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61392/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61392/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61392"
-sha256_texto: "595ded54f1d780233797f6cc86408308567a573ee9ea4caed713066d49b3e9d5"
+sha256_texto: "1d3f3fc6578bceb2327aef6ec3923ef2b761c98107927bb8555de7c8ac7b99b1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 11, de 20 de fevereiro de 2015
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>13.456.280/0001-99</p>  		</td>  		<td>  			<p>40.554.859/0001-67</p>  		</td>  		<td>  			<p>13.724.166/0001-00</p>  		</td>  	</tr>  </table>
+| 13.456.280/0001-99 | 40.554.859/0001-67 | 13.724.166/0001-00 |
+| --- | --- | --- |

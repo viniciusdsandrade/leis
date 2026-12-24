@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64933"
-sha256_texto: "7bedcd1121e74c1f0cbfd9f6edfe135f6c3c0d18d23a8bcec3eb010a1e0799f4"
+sha256_texto: "89449213ab8c9a7502f6f30ec0e4792e7b9f5647f9c218e72e278349ea21611e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGD nº 6, de 3 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere 
 
 **Art. 1º** Fica excluído do Cadastro Nacional de Pessoa Jurídica (CNPJ) a filial da pessoa Jurídica, a seguir identificada, a partir de 08/04/2015, conforme Art. 33 inciso II da IN SRF nº 1470/2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p><strong>Nome  			: ROCHA COMPENSADOS CAMPINA INDUSTRIA E COMERCIO LTDA</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p><strong>CNPJ:  			04.866.077/0003-61</strong></p>  		</td>  	</tr>  </table>
+**Nome : ROCHA COMPENSADOS CAMPINA INDUSTRIA E COMERCIO LTDA**
+
+**CNPJ: 04.866.077/0003-61**
 
 **Art. 2º** Este Ato Declaratório Executivo é parte integrante do processo administrativo fiscal de número 11618.722078/2015-31.
 

@@ -143,7 +143,50 @@ Presidente do Conselho
 
 ## ANEXO I — DEMONSTRATIVO DA COTA-PARTE
 
-<table><tr><td><p>Período: DD/MM/AAAA a DD/MM/AAAA</p></td><td></td></tr><tr><td><p>DISCRIMINAÇÃO</p></td><td><p>RECEITA</p></td><td><p>COTA-PARTE</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITAS DE CONTRIBUIÇÕES</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anuidades - Pessoa Física</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Anuidades - Pessoa Jurídica</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>SUBSOMA</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>RECEITAS PATRIMONIAIS</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Aluguéis</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Juros/Correção Monetária - Cad. Poupança</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Juros/Correção Monetária - Títulos de Renda Fixa</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Outras Receitas Patrimoniais</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>SUBSOMA</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>RECEITAS DE SERVIÇOS</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Rendas de Emolumentos c/Inscrição</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Rendas de Emolumentos c/Carteiras</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Rendas de Emolumentos c/Certidões</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Rendas de ARTs</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Rendas de Outros Serviços</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>SUBSOMA</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Transferências de outras entidades</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>SUBSOMA</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Multa/Juros/CM</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Multa por ausência às eleições</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Multa por infrações</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Indenizações e Restituições</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Receita não identificada ou em duplicidade</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Receitas Diversas</p></td><td><p>0,00</p></td><td><p></p></td></tr><tr><td><p>SUBSOMA</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>SOMA DAS RECEITAS CORRENTES</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Operações de Crédito</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Alienação de Bens</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Amortização de Empréstimos</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Transferências de Capital</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Saldos dos exercícios anteriores</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>SUBSOMA</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL DAS RECEITAS CORRENTES</p></td><td><p>0,00</p></td><td><p></p></td></tr><tr><td><p>TOTAL DA COTA-PARTE - XX trimestre</p></td><td><p>0,00</p></td></tr><tr><td><p>VALOR REPASSADO</p></td><td><p>0,00</p></td></tr><tr><td><p>SALDO A REPASSAR</p></td><td><p>0,00</p></td></tr></table>
+| Período: DD/MM/AAAA a DD/MM/AAAA |  |  |
+| --- | --- | --- |
+| DISCRIMINAÇÃO | RECEITA | COTA-PARTE |
+| RECEITAS CORRENTES |  |  |
+| RECEITAS DE CONTRIBUIÇÕES |  |  |
+| Anuidades - Pessoa Física | 0,00 | 0,00 |
+| Anuidades - Pessoa Jurídica | 0,00 | 0,00 |
+| SUBSOMA | 0,00 | 0,00 |
+| RECEITAS PATRIMONIAIS |  |  |
+| Aluguéis | 0,00 | 0,00 |
+| Juros/Correção Monetária - Cad. Poupança | 0,00 | 0,00 |
+| Juros/Correção Monetária - Títulos de Renda Fixa | 0,00 | 0,00 |
+| Outras Receitas Patrimoniais | 0,00 | 0,00 |
+| SUBSOMA | 0,00 | 0,00 |
+| RECEITAS DE SERVIÇOS |  |  |
+| Rendas de Emolumentos c/Inscrição | 0,00 | 0,00 |
+| Rendas de Emolumentos c/Carteiras | 0,00 | 0,00 |
+| Rendas de Emolumentos c/Certidões | 0,00 | 0,00 |
+| Rendas de ARTs | 0,00 | 0,00 |
+| Rendas de Outros Serviços | 0,00 | 0,00 |
+| SUBSOMA | 0,00 | 0,00 |
+| TRANSFERÊNCIAS CORRENTES |  |  |
+| Transferências de outras entidades | 0,00 | 0,00 |
+| SUBSOMA | 0,00 | 0,00 |
+| OUTRAS RECEITAS CORRENTES |  |  |
+| Multa/Juros/CM | 0,00 | 0,00 |
+| Multa por ausência às eleições | 0,00 | 0,00 |
+| Multa por infrações | 0,00 | 0,00 |
+| Indenizações e Restituições | 0,00 | 0,00 |
+| Receita não identificada ou em duplicidade | 0,00 | 0,00 |
+| Receitas Diversas | 0,00 |  |
+| SUBSOMA | 0,00 | 0,00 |
+| SOMA DAS RECEITAS CORRENTES | 0,00 | 0,00 |
+| RECEITAS DE CAPITAL |  |  |
+| Operações de Crédito | 0,00 | 0,00 |
+| Alienação de Bens | 0,00 | 0,00 |
+| Amortização de Empréstimos | 0,00 | 0,00 |
+| Transferências de Capital | 0,00 | 0,00 |
+| Saldos dos exercícios anteriores | 0,00 | 0,00 |
+| SUBSOMA | 0,00 | 0,00 |
+| TOTAL DAS RECEITAS CORRENTES | 0,00 |  |
+| TOTAL DA COTA-PARTE - XX trimestre | 0,00 |  |
+| VALOR REPASSADO | 0,00 |  |
+| SALDO A REPASSAR | 0,00 |  |
 
 Data,
 

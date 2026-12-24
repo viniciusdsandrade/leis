@@ -27,4 +27,15 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELISANDRO BORCHARTT ANTUNES</p></td>      <td rowspan="1" colspan="1"><p>18324</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALBERTA GARCIA ALVES DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>19485</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARÇAL FURIAN</p></td>      <td rowspan="1" colspan="1"><p>20551</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTA BECKER</p></td>      <td rowspan="1" colspan="1"><p>20555</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BÁRBARA KIASI VASCONCELLOS BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>20481</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALBERTA GARCIA ALVES DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>19485</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GREGORY NEUMANN</p></td>      <td rowspan="1" colspan="1"><p>20545</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CECILIA SIGNORI KUFFEL</p></td>      <td rowspan="1" colspan="1"><p>16695</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA SOUZA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>20484</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLAINE GARCIA DE MATTOS</p></td>      <td rowspan="1" colspan="1"><p>20646</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ELISANDRO BORCHARTT ANTUNES | 18324 | RS |
+| ALBERTA GARCIA ALVES DA SILVEIRA | 19485 | RS |
+| MARÇAL FURIAN | 20551 | RS |
+| ROBERTA BECKER | 20555 | RS |
+| BÁRBARA KIASI VASCONCELLOS BARBOSA | 20481 | RS |
+| ALBERTA GARCIA ALVES DA SILVEIRA | 19485 | RS |
+| GREGORY NEUMANN | 20545 | RS |
+| CECILIA SIGNORI KUFFEL | 16695 | RS |
+| FERNANDA SOUZA DA SILVA | 20484 | RS |
+| CAROLAINE GARCIA DE MATTOS | 20646 | RS |

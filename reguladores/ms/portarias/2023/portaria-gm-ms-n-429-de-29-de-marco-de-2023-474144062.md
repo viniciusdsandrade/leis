@@ -57,4 +57,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNCÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIAS DE INCORPORAÇÃO DE RECURSOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TENENTE PORTELA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SANTO ANTONIO</p></td>      <td rowspan="1" colspan="1"><p>5384117</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>GM/MS N° 4.274, DE 27 DE DEZEMBRO DE 2018</p></td>      <td rowspan="1" colspan="1"><p>166.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GM/MS Nº 3.677, DE 21 DE DEZEMBRO DE 2020</p></td>      <td rowspan="1" colspan="1"><p>1.176.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL RECURSOS INCORPORADOS</p></td>      <td rowspan="1" colspan="1"><p>1.343.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>RECURSOS NOVOS A INCORPORAR</p></td>      <td rowspan="1" colspan="1"><p>660.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>2.004.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNCÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>CÓDIGO DO INCENTIVO</td><td>PORTARIAS DE INCORPORAÇÃO DE RECURSOS</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>RS</td><td>TENENTE PORTELA</td><td>HOSPITAL SANTO ANTONIO</td><td>5384117</td><td>ESTADUAL</td><td>81.04 - IAE - PI</td><td>GM/MS N° 4.274, DE 27 DE DEZEMBRO DE 2018</td><td>166.500,00</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>GM/MS Nº 3.677, DE 21 DE DEZEMBRO DE 2020</td><td>1.176.600,00</td></tr>
+<tr><td colspan="7">TOTAL RECURSOS INCORPORADOS</td><td>1.343.100,00</td></tr>
+<tr><td colspan="7">RECURSOS NOVOS A INCORPORAR</td><td>660.900,00</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>2.004.000,00</td></tr>
+</table>

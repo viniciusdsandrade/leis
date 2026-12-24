@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PA</p></td><td><p>150210</p></td><td><p>CAMETÁ</p></td><td><p>0065773</p></td><td><p>MUNICIPAL</p></td><td><p>122074</p></td><td><p>OPÇÃO V</p></td><td><p>SIM</p></td><td><p>82.42 - UPA 24H NOVA OPÇÃO V</p></td><td><p>R$ 2.730.000,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150210 | CAMETÁ | 0065773 | MUNICIPAL | 122074 | OPÇÃO V | SIM | 82.42 - UPA 24H NOVA OPÇÃO V | R$ 2.730.000,00 |

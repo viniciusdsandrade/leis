@@ -31,4 +31,17 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>AUTO VIAÇÃO 1001 LTDA</p></td><td><p>30.069.314/0001-01</p></td><td><p>86</p></td></tr><tr><td><p>AUTO VIAÇÃO CAMBUI LTDA.</p></td><td><p>19.339.415/0001-12</p></td><td><p>62</p></td></tr><tr><td><p>CONSÓRCIO GUANABARA DE TRANSPORTES</p></td><td><p>23.542.573/0001-42</p></td><td><p>66</p></td></tr><tr><td><p>EMPRESA SÃO CRISTOVÃO LTDA</p></td><td><p>23.338.155/0001-38</p></td><td><p>36</p></td></tr><tr><td><p>EMPRESA UNIDA MANSUR &amp; FILHOS LTDA</p></td><td><p>21.566.120/0001-20</p></td><td><p>48</p></td></tr><tr><td><p>NOBRE TURISMO LTDA</p></td><td><p>02.353.699/0001-07</p></td><td><p>68</p></td></tr><tr><td><p>NORDESTE TRANSPORTES LTDA</p></td><td><p>76.299.270/0001-07</p></td><td><p>10</p></td></tr><tr><td><p>RÁPIDO D'OESTE LTDA.</p></td><td><p>55.958.318/0001-71</p></td><td><p>40</p></td></tr><tr><td><p>SANTA IZABEL TRANSPORTES E TURISMO LTDA</p></td><td><p>00.033.613/0001-25</p></td><td><p>55</p></td></tr><tr><td><p>TURIS SILVA TRANSPORTES LTDA</p></td><td><p>93.094.597/0001-61</p></td><td><p>03</p></td></tr><tr><td><p>VCB TRANSPORTES LTDA</p></td><td><p>19.125.863/0001-13</p></td><td><p>57</p></td></tr><tr><td><p>VIAÇÃO MOTTA LTDA</p></td><td><p>55.340.921/0001-95</p></td><td><p>90</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| AUTO VIAÇÃO 1001 LTDA | 30.069.314/0001-01 | 86 |
+| AUTO VIAÇÃO CAMBUI LTDA. | 19.339.415/0001-12 | 62 |
+| CONSÓRCIO GUANABARA DE TRANSPORTES | 23.542.573/0001-42 | 66 |
+| EMPRESA SÃO CRISTOVÃO LTDA | 23.338.155/0001-38 | 36 |
+| EMPRESA UNIDA MANSUR &amp; FILHOS LTDA | 21.566.120/0001-20 | 48 |
+| NOBRE TURISMO LTDA | 02.353.699/0001-07 | 68 |
+| NORDESTE TRANSPORTES LTDA | 76.299.270/0001-07 | 10 |
+| RÁPIDO D'OESTE LTDA. | 55.958.318/0001-71 | 40 |
+| SANTA IZABEL TRANSPORTES E TURISMO LTDA | 00.033.613/0001-25 | 55 |
+| TURIS SILVA TRANSPORTES LTDA | 93.094.597/0001-61 | 03 |
+| VCB TRANSPORTES LTDA | 19.125.863/0001-13 | 57 |
+| VIAÇÃO MOTTA LTDA | 55.340.921/0001-95 | 90 |

@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 3\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> </p> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Virtual Age Soluções em Tecnologia Ltda</p> </td> <td> <p>14.934.661/0001-07</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0312013, nome: Virtual NoStop PDV, versão: 1.1, código: MD-5:</p> <p>2547cee836eb3f103110dbe083b1ba07</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Virtual Age Soluções em Tecnologia Ltda | 14.934.661/0001-07 | Laudo de Análise Funcional de PAF-ECF número: IFL0312013, nome: Virtual NoStop PDV, versão: 1.1, código: MD-5:<br>2547cee836eb3f103110dbe083b1ba07 |
 
 2\. Fundação Instituto Nacional de Telecomunicações - FINATEL - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Unisys Brasil Ltda</p> </td> <td> <p>33.426.420/0009-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número INA0332013, nome: Calypso_CA, versão: CA.20.c00, código MD-5: 9a3e5ba330589379e9d919ee112dbbe0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0332013, nome: Calypso\_CA, versão: CA.20.c00, código MD-5: 9a3e5ba330589379e9d919ee112dbbe0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

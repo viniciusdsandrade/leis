@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47491/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47491/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47491"
-sha256_texto: "930676ddd34ff29be026bbe407e47f3711a9d228e223f86c52b6a32f5d8b93b3"
+sha256_texto: "b205c4caec9c5c090496cddf753f465f8b97b5a51103fbdab6b19dfc5a01e495"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 71, de 31 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>63.234.736/0001-44</p>    </td>    <td>    <p>NORRAL RECRUTAMENTO SERVIÇOS E LOCAÇÃO DE PESSOAL LTDA- ME</p>    </td>    <td>    <p>10580.729.839/2013-26</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 63.234.736/0001-44 | NORRAL RECRUTAMENTO SERVIÇOS E LOCAÇÃO DE PESSOAL LTDA- ME | 10580.729.839/2013-26 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

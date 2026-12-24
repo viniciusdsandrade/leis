@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, SUBSTITUTO, no uso das atribuições que lhe con
 
 **Art. 1º** Fica excluída a proposta a seguir descrita do Anexo da Portaria nº 2.990/GM/MS, de 12 de novembro de 2019, publicada no Diário Oficial da União nº 220 de 13 de novembro de 2019, seção 1, página 91:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>CE</p></td><td><p>QUIXERE</p></td><td><p>FUNDO MUNICIPAL DE</p><p>SAÚDE DE QUIXERE</p></td><td><p>36000282093201900</p></td><td><p>576.938,00</p></td><td><p>24410001</p></td><td><p>576.938,00</p></td><td><p>1030220152E900023</p></td><td><p>5340675</p></td><td><p>576.938,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | QUIXERE | FUNDO MUNICIPAL DE<br>SAÚDE DE QUIXERE | 36000282093201900 | 576.938,00 | 24410001 | 576.938,00 | 1030220152E900023 | 5340675 | 576.938,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

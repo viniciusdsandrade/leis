@@ -23,7 +23,15 @@ NCR - Identificação eletrônica de arquivos do eECFc
 
 **Nº 245 -O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09 ,de19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca NCR, fabricados pela NCR Brasil Ltda, CNPJ nº 33.033.440/0001-02,ficando cancelado o Despacho 510 de 03 dedezembro de 2010 :**
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      NCR.dll     </p>    </td>    <td>     <p>      06/06/2012     </p>    </td>    <td>     <p>      CD49401720B028808775F9AA106B7C12     </p>    </td>   </tr><tr><td>     <p>      NCR.exe     </p>    </td>    <td>     <p>      26/05/2008     </p>    </td>    <td>     <p>      EC1B3D8A7E1050CD01858F449C2E8E1D     </p>    </td>   </tr><tr><td>     <p>      NCRProt.dll     </p>    </td>    <td>     <p>      01/09/2010     </p>    </td>    <td>     <p>      892B3132FB4BB413CB35C755FC9971F3     </p>    </td>   </tr><tr><td>     <p>      NCR71X7.exe     </p>    </td>    <td>     <p>      22/05/2008     </p>    </td>    <td>     <p>      7D2C89BDAC0C7A1105D29FC408624D95     </p>    </td>   </tr><tr><td>     <p>      LocalCOM.dll     </p>    </td>    <td>     <p>      14/10/2005     </p>    </td>    <td>     <p>      16098E6444077E8B5334C226ED43B10C     </p>    </td>   </tr><tr><td>     <p>      BIOSW32.dll     </p>    </td>    <td>     <p>      06/10/2005     </p>    </td>    <td>     <p>      2F074503FEA5288A797D4DC05E8C754E     </p>    </td>   </tr><tr><td>     <p>      ECFFSC.exe     </p>    </td>    <td>     <p>      21/04/2006     </p>    </td>    <td>     <p>      22AA2A933286782652C5218CD429221A     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| NCR.dll | 06/06/2012 | CD49401720B028808775F9AA106B7C12 |
+| NCR.exe | 26/05/2008 | EC1B3D8A7E1050CD01858F449C2E8E1D |
+| NCRProt.dll | 01/09/2010 | 892B3132FB4BB413CB35C755FC9971F3 |
+| NCR71X7.exe | 22/05/2008 | 7D2C89BDAC0C7A1105D29FC408624D95 |
+| LocalCOM.dll | 14/10/2005 | 16098E6444077E8B5334C226ED43B10C |
+| BIOSW32.dll | 06/10/2005 | 2F074503FEA5288A797D4DC05E8C754E |
+| ECFFSC.exe | 21/04/2006 | 22AA2A933286782652C5218CD429221A |
 
 **Informa, também,a chave pública correspondente a chave privada de assinatura dos arquivoseletrônicos gerados pelo programa eECFc e os modelos dos equipamentos a que seaplica, conforme especificado abaixo:**
 

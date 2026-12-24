@@ -31,4 +31,9 @@ MARIA EDUARDA CASTRO MAGALHÃES MARQUES
 
 10º ciclo
 
-<table><tr></tr><tr><td><p>Metas Globais</p></td><td><p>Indicadores</p></td><td><p>Unidade de Medida</p></td><td><p>Quantitativo de Referência</p></td><td><p>Meta</p></td></tr><tr><td><p>Preservação, Identificação e Inventário de Acervos Culturais</p></td><td><p>Preservação, Identificação e Inventário de Acervos Culturais</p></td><td><p>Acervo Preservado</p></td><td><p>1.200.000</p></td><td><p>75%</p></td></tr><tr><td></td><td><p> Fórmula de Cálculo: Percentual de Acervos Preservados </p></td></tr><tr><td><p>Fomento à Criação e Difusão Literária e Científica</p></td><td><p>Fomento à Criação e Difusão Literária e Científica da Fundação Biblioteca Nacional</p></td><td><p>Projeto Apoiado</p></td><td><p>58</p></td><td><p>70%</p></td></tr><tr><td></td><td><p>Fórmula de Cálculo: Percentual de projetos apoiados</p></td></tr></table>
+| Metas Globais | Indicadores | Unidade de Medida | Quantitativo de Referência | Meta |
+| --- | --- | --- | --- | --- |
+| Preservação, Identificação e Inventário de Acervos Culturais | Preservação, Identificação e Inventário de Acervos Culturais | Acervo Preservado | 1.200.000 | 75% |
+|  | Fórmula de Cálculo: Percentual de Acervos Preservados |  |  |  |
+| Fomento à Criação e Difusão Literária e Científica | Fomento à Criação e Difusão Literária e Científica da Fundação Biblioteca Nacional | Projeto Apoiado | 58 | 70% |
+|  | Fórmula de Cálculo: Percentual de projetos apoiados |  |  |  |

@@ -25,13 +25,23 @@ Estabelece os requisitos do sistema antispray para os veículos tipo caminhonete
 
 5.2.1. ..........................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>I - Suspensão Pneumática:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Eixos equipados com rodas direcionais ou autodirecionais:</p><p>A partir da aresta anterior (para a parte da frente do veículo) (C) até a aresta posterior (para a retaguarda do veículo) (A).</p></td>      <td rowspan="1" colspan="1"><p>Rv ≤ 1,5 R</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Eixos equipados com rodas não direcionais:</p><p>A partir da aresta anterior (C) até a aresta posterior (A).</p></td>      <td rowspan="1" colspan="1"><p>Rv ≤ 1,25 R</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>II - Suspensão Mecânica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) casos gerais</p></td>      <td rowspan="1" colspan="1"><p>Rv ≤ 1,8 R</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Rodas não direcionais para veículos com uma massa máxima em carga tecnicamente admissível superior a 7,5 t.</p></td>      <td rowspan="1" colspan="1"><p>Rv ≤ 1,5 R</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">I - Suspensão Pneumática:</td></tr>
+<tr><td>a) Eixos equipados com rodas direcionais ou autodirecionais:<br>A partir da aresta anterior (para a parte da frente do veículo) (C) até a aresta posterior (para a retaguarda do veículo) (A).</td><td>Rv ≤ 1,5 R</td></tr>
+<tr><td>b) Eixos equipados com rodas não direcionais:<br>A partir da aresta anterior (C) até a aresta posterior (A).</td><td>Rv ≤ 1,25 R</td></tr>
+<tr><td colspan="2">II - Suspensão Mecânica:</td></tr>
+<tr><td>a) casos gerais</td><td>Rv ≤ 1,8 R</td></tr>
+<tr><td>b) Rodas não direcionais para veículos com uma massa máxima em carga tecnicamente admissível superior a 7,5 t.</td><td>Rv ≤ 1,5 R</td></tr>
+</table>
 
 ..................................................................
 
 7.2.2. ........................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Eixos equipados com rodas direcionais ou autodirecionais:</p><p>desde a aresta anterior (para a parte da frente do veículo) (C a 30°) até a aresta posterior (em direção à traseira do veículo) (A a 100 mm).</p></td>      <td rowspan="1" colspan="1"><p>Rv ≤ 1,05 R</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Eixos equipados com rodas não direcionais:</p><p>desde a aresta anterior (C a 20°) até a aresta posterior (A a 100 mm).</p></td>      <td rowspan="1" colspan="1"><p>Rv ≤ 1,00 R</p></td>     </tr>    </tbody>   </table>
+| a) Eixos equipados com rodas direcionais ou autodirecionais:<br>desde a aresta anterior (para a parte da frente do veículo) (C a 30°) até a aresta posterior (em direção à traseira do veículo) (A a 100 mm). | Rv ≤ 1,05 R |
+| --- | --- |
+| b) Eixos equipados com rodas não direcionais:<br>desde a aresta anterior (C a 20°) até a aresta posterior (A a 100 mm). | Rv ≤ 1,00 R |
 
 .................................................................
 

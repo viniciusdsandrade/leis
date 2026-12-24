@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4347/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4347/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4347"
-sha256_texto: "abaaf29659153b5fc55c06af19afdf4a194fe2c9940cf75a862a92af05bb3e91"
+sha256_texto: "3a350464acd6d1b7f32de3147f5a4dc605ec369ee740154829dd23eb52c52745"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 30, de 17 de agosto de 2007
@@ -27,7 +27,9 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Box Carlton Unique KS/HL 17/07/2007
 
-<table>    <tbody>      <tr>        <td>          <p>                    Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Box                    </p>          <div>          </div>        </td>        <td>          <p>Carlton           Unique                    </p>          <div>          </div>        </td>        <td>          <p>KS/HL                    </p>          <div>          </div>        </td>        <td>          <p>17/07/2007                    </p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Box | Carlton Unique | KS/HL | 17/07/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

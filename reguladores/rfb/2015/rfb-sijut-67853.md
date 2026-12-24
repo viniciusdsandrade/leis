@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67853/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67853/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67853"
-sha256_texto: "165c01688e05b0a6d62970e17322769619cc305140b32761c774288abb315281"
+sha256_texto: "c33594ca8da78f2cc2764632de78e6b3c7570e1036dfcf2788484a6437660c63"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 145, de 16 de setembro de 2015
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** – Autorizar o fornecimento de 10.800 (dez mil e oitocentos) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa INTERFOOD IMPORTAÇÃO LTDA, detentor do registro especial nº 08190/064, CNPJ 36.357.994/0002-26, para os produtos e quantidades abaixo informados:
 
-<table>  		<col>  		<col>  		<col>  		<thead>  			<tr>  				<td>  					<p>Marca  					Comercial   					</p>  				</td>  				<td>  					<p>Características  					do Produto</p>  				</td>  				<td>  					<p>Total  					de Unidades</p>  				</td>  			</tr>  		</thead>  		<tbody>  			<tr>  				<td>  					<p>WHISKY  					CUTTY SARK</p>  				</td>  				<td>  					<p>900  					cx(s) com 12 garrafas de 1.000 ml</p>  				</td>  				<td>  					<p>10.800</p>  				</td>  			</tr>  		</tbody>  	</table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| WHISKY CUTTY SARK | 900 cx(s) com 12 garrafas de 1.000 ml | 10.800 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

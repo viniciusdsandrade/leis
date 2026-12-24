@@ -37,4 +37,7 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Valor remanejamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314870</p></td>      <td rowspan="1" colspan="1"><p>Pedra Azul</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>-11.302,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314140</p></td>      <td rowspan="1" colspan="1"><p>Medina</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>11.302,08</p></td>     </tr>    </tbody>   </table>
+| UF | Código IBGE | Município | Gestão | Valor remanejamento |
+| --- | --- | --- | --- | --- |
+| MG | 314870 | Pedra Azul | Municipal | -11.302,08 |
+| MG | 314140 | Medina | Municipal | 11.302,08 |

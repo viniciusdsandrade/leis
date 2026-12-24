@@ -41,7 +41,21 @@ III - A cota total de cada empresa, obtida a partir dos critérios elencados no 
 
 **§ 1º** As cotas atribuídas a cada empresa, conforme procedimentos descritos nos incisos II, III e IV, encontram-se consignadas, por VCR, na tabela abaixo.
 
-<table><tr></tr><tr><td><p>Empresas</p></td><td><p>Total Unidades VCR=50%</p></td><td><p>Total Unidades VCR=35%</p></td></tr><tr><td><p>VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA</p></td><td><p>9.724</p></td><td><p>773</p></td></tr><tr><td><p>FORD MOTOR COMPANY BRASIL LTDA</p></td><td><p>3.279</p></td><td><p>2.647</p></td></tr><tr><td><p>GENERAL MOTORS DO BRASIL LTDA</p></td><td><p>7.996</p></td><td><p>226</p></td></tr><tr><td><p>RENAULT DO BRASIL S.A</p></td><td><p>4.943</p></td><td><p>324</p></td></tr><tr><td><p>FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA</p></td><td><p>5.593</p></td><td><p>135</p></td></tr><tr><td><p>TOYOTA DO BRASIL LTDA</p></td><td><p>2.307</p></td><td><p>403</p></td></tr><tr><td><p>HONDA AUTOMOVEIS DO BRASIL LTDA</p></td><td><p>2.132</p></td><td><p>0</p></td></tr><tr><td><p>CNH INDUSTRIAL BRASIL LTDA</p></td><td><p>917</p></td><td><p>0</p></td></tr><tr><td><p>PEUGEOT-CITROËN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>1.258</p></td><td><p>0</p></td></tr><tr><td><p>HYUNDAI MOTOR BRASIL MONTADORA DE AUTOMOVEIS LTDA</p></td><td><p>2.354</p></td><td><p>0</p></td></tr><tr><td><p>NISSAN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>1.317</p></td><td><p>242</p></td></tr><tr><td><p>MAN LATIN AMERICA INDUSTRIA E COMERCIO DE VEÍCULOS LTDA</p></td><td><p>930</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>42.750</p></td><td><p>4.750</p></td></tr></table>
+| Empresas | Total Unidades VCR=50% | Total Unidades VCR=35% |
+| --- | --- | --- |
+| VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA | 9.724 | 773 |
+| FORD MOTOR COMPANY BRASIL LTDA | 3.279 | 2.647 |
+| GENERAL MOTORS DO BRASIL LTDA | 7.996 | 226 |
+| RENAULT DO BRASIL S.A | 4.943 | 324 |
+| FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA | 5.593 | 135 |
+| TOYOTA DO BRASIL LTDA | 2.307 | 403 |
+| HONDA AUTOMOVEIS DO BRASIL LTDA | 2.132 | 0 |
+| CNH INDUSTRIAL BRASIL LTDA | 917 | 0 |
+| PEUGEOT-CITROËN DO BRASIL AUTOMÓVEIS LTDA | 1.258 | 0 |
+| HYUNDAI MOTOR BRASIL MONTADORA DE AUTOMOVEIS LTDA | 2.354 | 0 |
+| NISSAN DO BRASIL AUTOMÓVEIS LTDA | 1.317 | 242 |
+| MAN LATIN AMERICA INDUSTRIA E COMERCIO DE VEÍCULOS LTDA | 930 | 0 |
+| TOTAL | 42.750 | 4.750 |
 
 .....................................................................................
 

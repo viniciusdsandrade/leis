@@ -31,7 +31,13 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>0</p></td><td><p>20.000.000</p></td><td><p>0</p></td><td><p>20.000.000</p></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>50.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>50.000.000</p></td><td><p>0</p></td><td><p>20.000.000</p></td><td><p>0</p></td><td><p>70.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39000 | Ministério da Infraestrutura | 0 | 0 | 20.000.000 | 0 | 20.000.000 |
+| 52000 | Ministério da Defesa | 50.000.000 | 0 | 0 | 0 | 50.000.000 |
+| TOTAL |  | 50.000.000 | 0 | 20.000.000 | 0 | 70.000.000 |
 
 ## ANEXO II — ACRÉSCIMO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +45,11 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.755.099</p></td><td><p>0</p></td><td><p>1.755.099</p></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td></td><td></td><td><p>18.244.901</p></td><td><p>0</p></td><td><p>18.244.901</p></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000.000</p></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>20.000.000</p></td><td><p>50.000.000</p></td><td><p>70.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 26000 | Ministério da Educação | 0 | 0 | 1.755.099 | 0 | 1.755.099 |
+| 30000 | Ministério da Justiça e Segurança Pública |  |  | 18.244.901 | 0 | 18.244.901 |
+| 52000 | Ministério da Defesa | 0 | 0 | 0 | 50.000.000 | 50.000.000 |
+| TOTAL |  | 0 | 0 | 20.000.000 | 50.000.000 | 70.000.000 |

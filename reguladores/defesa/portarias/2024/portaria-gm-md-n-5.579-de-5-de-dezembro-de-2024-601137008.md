@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 44ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL.</p></td>      <td rowspan="1" colspan="1"><p>03.774.688/0055-48</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM-MD N° 5.893, DE 5 DE DEZEMBRO DE 2022.</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. | 03.774.688/0055-48 | PORTARIA GM-MD N° 5.893, DE 5 DE DEZEMBRO DE 2022. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

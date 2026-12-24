@@ -29,7 +29,13 @@ Considerando a Lei Federal nº 12.514/11, que dispõe em seu artigo 6º, § 2º,
 
 **Art. 3º** - A tabela do artigo 7 º da Resolução 533/10, passará a ter a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas</p></td>      <td rowspan="1" colspan="1"><p>Desconto Multa</p></td>      <td rowspan="1" colspan="1"><p>Desconto Juros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cota Única</p></td>      <td rowspan="1" colspan="1"><p>99%</p></td>      <td rowspan="1" colspan="1"><p>99%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 a 9</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 a 16</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17 a 24</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 a 36</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>    </tbody>   </table>
+| Quantidade de parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| Cota Única | 99% | 99% |
+| 2 a 9 | 80% | 80% |
+| 10 a 16 | 60% | 60% |
+| 17 a 24 | 40% | 40% |
+| 25 a 36 | 20% | 20% |
 
 **Art. 4** º - Esta resolução entra em vigor nesta data revogando a Res. nº 718 de 16 de dezembro de 2021.
 

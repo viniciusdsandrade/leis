@@ -27,13 +27,22 @@ DECLARA:
 
 **Art. 2º** Este regime aplica-se, exclusivamente, ao produto abaixo relacionado, que será remetido com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código - TIPI</p></td>      <td rowspan="1" colspan="1"><p>Descrição do produto</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3926.30.00</p></td>      <td rowspan="1" colspan="1"><p>EPS</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>     </tr>    </tbody>   </table>
+| Código - TIPI | Descrição do produto | Alíquota |
+| --- | --- | --- |
+| 3926.30.00 | EPS | 5,00% |
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** O produto constante do art. 2º será recebido pelo SUBSTITUTO com suspensão do IPI e utilizado na industrialização ou revenda, na condição de estabelecimento equiparado a industrial, dos seguintes produtos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código - TIPI</p></td>      <td rowspan="1" colspan="1"><p>Descrição do produto - Finalidade</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9404.29.00</p></td>      <td rowspan="1" colspan="1"><p>Colchões - Industrialização</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9404.29.00</p></td>      <td rowspan="1" colspan="1"><p>Colchonetes - Industrialização</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9404.90.00</p></td>      <td rowspan="1" colspan="1"><p>Travesseiros - Industrialização</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9404.10.00</p></td>      <td rowspan="1" colspan="1"><p>Bases Box Sommie - Industrialização</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9401.61.00</p></td>      <td rowspan="1" colspan="1"><p>Estofados - Industrialização</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3909.5029</p></td>      <td rowspan="1" colspan="1"><p>Espumas industriais - Industrialização</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>     </tr>    </tbody>   </table>
+| Código - TIPI | Descrição do produto - Finalidade | Alíquota |
+| --- | --- | --- |
+| 9404.29.00 | Colchões - Industrialização | Zero |
+| 9404.29.00 | Colchonetes - Industrialização | Zero |
+| 9404.90.00 | Travesseiros - Industrialização | Zero |
+| 9404.10.00 | Bases Box Sommie - Industrialização | Zero |
+| 9401.61.00 | Estofados - Industrialização | 5,00% |
+| 3909.5029 | Espumas industriais - Industrialização | 5,00% |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

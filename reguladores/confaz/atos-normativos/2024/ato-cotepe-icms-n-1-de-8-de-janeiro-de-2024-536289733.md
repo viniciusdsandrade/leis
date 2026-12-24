@@ -27,7 +27,15 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado da Fazenda do R
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>30.653.538/0001-66</p></td>      <td rowspan="1" colspan="1"><p>11.398.294</p></td>      <td rowspan="1" colspan="1"><p>PETRONAS PETRÓLEO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>30.653.538/0002-47</p></td>      <td rowspan="1" colspan="1"><p>11.570.666</p></td>      <td rowspan="1" colspan="1"><p>PETRONAS PETRÓLEO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>31.639.701/0001-07</p></td>      <td rowspan="1" colspan="1"><p>83.395.133</p></td>      <td rowspan="1" colspan="1"><p>OILEQUIP PRODUÇÃO E SERVIÇOS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>00.999.513/0005-81</p></td>      <td rowspan="1" colspan="1"><p>86.757.931</p></td>      <td rowspan="1" colspan="1"><p>ZINCOLIGAS INDÚSTRIA E COMÉRCIO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>40</td><td>RJ</td><td>30.653.538/0001-66</td><td>11.398.294</td><td>PETRONAS PETRÓLEO BRASIL LTDA</td></tr>
+<tr><td>41</td><td>RJ</td><td>30.653.538/0002-47</td><td>11.570.666</td><td>PETRONAS PETRÓLEO BRASIL LTDA</td></tr>
+<tr><td>42</td><td>RJ</td><td>31.639.701/0001-07</td><td>83.395.133</td><td>OILEQUIP PRODUÇÃO E SERVIÇOS LTDA</td></tr>
+<tr><td>43</td><td>RJ</td><td>00.999.513/0005-81</td><td>86.757.931</td><td>ZINCOLIGAS INDÚSTRIA E COMÉRCIO LTDA</td></tr>
+</table>
 
 ".
 

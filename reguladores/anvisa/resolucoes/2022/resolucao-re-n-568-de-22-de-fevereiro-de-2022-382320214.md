@@ -27,4 +27,6 @@ GUSTAVO MENDES LIMA SANTOS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.529.870/0001-88</p></td>      <td rowspan="1" colspan="1"><p>25351.276087/2021-78</p></td>      <td rowspan="1" colspan="1"><p>3580178/21-6</p></td>      <td rowspan="1" colspan="1"><p>0470650/22-2</p></td>      <td rowspan="1" colspan="1"><p>10755 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Produtos Biológicos</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Desistência** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 02.529.870/0001-88 | 25351.276087/2021-78 | 3580178/21-6 | 0470650/22-2 | 10755 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Produtos Biológicos |

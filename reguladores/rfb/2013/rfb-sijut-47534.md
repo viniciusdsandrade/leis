@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47534/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47534/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47534"
-sha256_texto: "8bd1f916cf4b27efec39aab78db1c065a2c1aeaab165cddf2266a4f3a0a370a9"
+sha256_texto: "175da61e3922800549a988b9b5644929c98efc2f94c0769f8dc1f6b63e0c2102"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 33, de 4 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA -RJ, NA 7ª REG
 
 **Art. 1°** Incluir no Registro de Ajudante de Despachantes Aduaneiros, à seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>FABÍOLA APARECIDA DA COSTA    BENTO </p>    </td>    <td>    <p>124.924.277-06 </p>    </td>    <td>    <p>13044.720127/2013-15 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| FABÍOLA APARECIDA DA COSTA BENTO | 124.924.277-06 | 13044.720127/2013-15 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

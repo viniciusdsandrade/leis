@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>VALOR CUSTEIO A SER INCORPORADO R$ ANO</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>UBERLÂNDIA</p></td><td><p>9502904</p></td><td><p>ESTADUAL</p></td><td><p>79174</p></td><td><p>CRU</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>NÃO</p></td><td><p>207.858,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | AMAZÔNIA LEGAL | VALOR CUSTEIO A SER INCORPORADO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310000 | UBERLÂNDIA | 9502904 | ESTADUAL | 79174 | CRU | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | NÃO | 207.858,00 |

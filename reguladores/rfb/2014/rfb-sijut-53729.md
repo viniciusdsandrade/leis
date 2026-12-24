@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53729/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53729/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53729"
-sha256_texto: "031fd36fbd4597b616cd94c1436da3fd6a58ca7184eaca450967ceb19e69f424"
+sha256_texto: "d0c7fddd9e129dd6db442b39311de8dd96ab144e85dbde6ea3a0e96837ff8ce0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 12, de 30 de junho de 2014
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Thais  			Fuentes Moraes   			</p>  		</td>  		<td>  			<p>033.496.380-07</p>  		</td>  		<td>  			<p>11050.721011/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Maicon  			Santos dos Santos   			</p>  		</td>  		<td>  			<p>013.063.150-77</p>  		</td>  		<td>  			<p>11050.721026/2014-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Lucas  			Goulart de Oliveira</p>  		</td>  		<td>  			<p>026.548.270-46</p>  		</td>  		<td>  			<p>11050.721054/2014-47</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Matheus  			Hebling Simões</p>  		</td>  		<td>  			<p>028.692.710-18</p>  		</td>  		<td>  			<p>11050.721172/2014-55</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Thais Fuentes Moraes | 033.496.380-07 | 11050.721011/2014-61 |
+| Maicon Santos dos Santos | 013.063.150-77 | 11050.721026/2014-20 |
+| Lucas Goulart de Oliveira | 026.548.270-46 | 11050.721054/2014-47 |
+| Matheus Hebling Simões | 028.692.710-18 | 11050.721172/2014-55 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

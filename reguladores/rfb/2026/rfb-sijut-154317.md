@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154317
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154317"
-sha256_texto: "0c8a13c5edfb32edffa52eed1e9b6d482b27d686802b39a51e6fa13a2a391264"
+sha256_texto: "0b162a4230f04139604ea45d5e90a72900cb67714019c2107464997d6503a1f2"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 34, de 28 de outubro de 2026
@@ -27,7 +27,9 @@ A DELEGADA DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA, no e
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>KATHELYNE BARREIROS SANTOS</p>    </td>    <td>    <p>XXX.065.727-XX</p>    </td>    <td>    <p>13113.286800/2026-20</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| KATHELYNE BARREIROS SANTOS | XXX.065.727-XX | 13113.286800/2026-20 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59723/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59723"
-sha256_texto: "125bf7836f2caf91f3fd0252950b7e2c080824aeffb3adfb7587008989cc59de"
+sha256_texto: "15dadb39170dc2b23a912c1afca80a116daec92ee2a71de6333db881ce177f0c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 195, de 22 de dezembro de 2014
@@ -35,4 +35,8 @@ BERNARDO DE CAMPOS MACHADO
 
 ## ANEXO
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td colspan="4">  				<p>Processo  				nº 10074.720331/2014-63</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ   				Nº</p>  			</td>  			<td>  				<p>OPERADORA</p>  			</td>  			<td>  				<p>CONTRATO  				e ÁREA DE CONCESSÃO   				</p>  			</td>  			<td>  				<p>VIGÊNCIA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.058.804/0001-68</p>  			</td>  			<td>  				<p>HRT  				O&amp;G Exploração e Produção de  				Petróleo Ltda.</p>  			</td>  			<td>  				<p>Contrato  				de Concessão nº: 48610.003888/2000. Bloco BM-C-08,  				“Campo de Polvo”, Bacia de Campos.</p>  			</td>  			<td>  				<p>Até  				31/12/2020, segundo o prazo disposto no inciso I, alínea  				“a”, do art. 376 do Decreto nº 6.759/2009  				(Regulamento Aduaneiro).   				</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td colspan="4">Processo nº 10074.720331/2014-63</td></tr>
+<tr><td>CNPJ Nº</td><td>OPERADORA</td><td>CONTRATO e ÁREA DE CONCESSÃO</td><td>VIGÊNCIA</td></tr>
+<tr><td>11.058.804/0001-68</td><td>HRT O&amp;G Exploração e Produção de Petróleo Ltda.</td><td>Contrato de Concessão nº: 48610.003888/2000. Bloco BM-C-08, “Campo de Polvo”, Bacia de Campos.</td><td>Até 31/12/2020, segundo o prazo disposto no inciso I, alínea “a”, do art. 376 do Decreto nº 6.759/2009 (Regulamento Aduaneiro).</td></tr>
+</table>

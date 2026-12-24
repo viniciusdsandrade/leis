@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42937/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42937/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42937"
-sha256_texto: "04a8b3e51619438c0f7ac463715e23d55143cfb593192573f3ad5007c80dbc45"
+sha256_texto: "c06837d4990c55f4f97ad1983e5d7638ec8e0c65eebe40734fc0e133755086fc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 15, de 13 de junho de 2013
@@ -23,7 +23,10 @@ baixado_em: "2026-10-21"
 
 A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SECAT, no uso das atribuições que lhe são conferidas pela Portaria nº 45/2009 de 03/02/2009 publicada no D.O.U. em 05/02/2009 combinada com a Portaria nº 22 de 21/02/2011 publicada no D.O.U. em 23/02/2011, c/c o inciso 2º do art. 39 da IN RFB nº 1.183/2011 de 19/08/2011, declara INAPTA POR NÃO TER SIDO LOCALIZADA NO ENDEREÇO CONSTANTE NO CNPJ, a inscrição no Cadastro Nacional das Pessoas Jurídicas a pessoa jurídica a seguir mencionada:
 
-<table>   <tr>    <td>    <p>EMPRESA: </p>    </td>    <td>    <p>NNWIRELESS IMPORTACAO E EXPORTACAO LTDA </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ: </p>    </td>    <td>    <p>10.301.928/0001-60 </p>    </td>   </tr>   <tr>    <td>    <p>PROCESSO: </p>    </td>    <td>    <p>13984.720057/2013-77 </p>    </td>   </tr>  </table>
+| EMPRESA: | NNWIRELESS IMPORTACAO E EXPORTACAO LTDA |
+| --- | --- |
+| CNPJ: | 10.301.928/0001-60 |
+| PROCESSO: | 13984.720057/2013-77 |
 
 ANGELUCIA DAMASCENO VIEIRA
 

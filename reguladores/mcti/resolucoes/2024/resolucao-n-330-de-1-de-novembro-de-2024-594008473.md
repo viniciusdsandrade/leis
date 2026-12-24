@@ -29,7 +29,12 @@ CONSIDERANDO o constante dos autos do processo nº 01341.003476/2022-18, resolve
 
 Qualificação necessária do Supervisor de Proteção Radiológica e seu substituto correspondente, conforme o grupo da instalação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo da Instalação</p></td>      <td rowspan="1" colspan="1"><p>Qualificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2A</p></td>      <td rowspan="1" colspan="1"><p>SPR certificado em alguma das áreas de atuação da Classe I ou II, de acordo com a Norma CNEN NN 7.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7B</p></td>      <td rowspan="1" colspan="1"><p>SPR certificado em alguma das áreas de atuação da Classe I ou II, de acordo com a Norma CNEN NN 7.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2B</p></td>      <td rowspan="1" colspan="1"><p>SPR certificado para atuar em instalação de radioterapia, de acordo com a Norma CNEN NN 7.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7C</p></td>      <td rowspan="1" colspan="1"><p>SPR certificado para atuar em instalação de radioterapia, de acordo com a Norma CNEN NN 7.01</p></td>     </tr>    </tbody>   </table>
+| Grupo da Instalação | Qualificação |
+| --- | --- |
+| 2A | SPR certificado em alguma das áreas de atuação da Classe I ou II, de acordo com a Norma CNEN NN 7.01 |
+| 7B | SPR certificado em alguma das áreas de atuação da Classe I ou II, de acordo com a Norma CNEN NN 7.01 |
+| 2B | SPR certificado para atuar em instalação de radioterapia, de acordo com a Norma CNEN NN 7.01 |
+| 7C | SPR certificado para atuar em instalação de radioterapia, de acordo com a Norma CNEN NN 7.01 |
 
 "
 

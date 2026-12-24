@@ -37,11 +37,23 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital de Base de São José do Rio Preto/Fundação Faculdade Regional de Medicina de São José do Rio Preto</p></td></tr><tr><td><p>II - CNPJ: 60.003.761/0001-29</p></td></tr><tr><td><p>III - CNES: 2077396</p></td></tr><tr><td><p>IV - endereço: Avenida Brigadeiro Faria Lima, n° 5544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.</p></td></tr></table>
+I - denominação: Hospital de Base de São José do Rio Preto/Fundação Faculdade Regional de Medicina de São José do Rio Preto
+
+II - CNPJ: 60.003.761/0001-29
+
+III - CNES: 2077396
+
+IV - endereço: Avenida Brigadeiro Faria Lima, n° 5544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital de Clínicas de Porto Alegre</p></td></tr><tr><td><p>II - CNPJ: 87.020.517/0001-20</p></td></tr><tr><td><p>III - CNES: 2237601</p></td></tr><tr><td><p>IV - endereço: Rua Ramiro Barcelos, nº 2350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.</p></td></tr></table>
+I - denominação: Hospital de Clínicas de Porto Alegre
+
+II - CNPJ: 87.020.517/0001-20
+
+III - CNES: 2237601
+
+IV - endereço: Rua Ramiro Barcelos, nº 2350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.
 
 **Art. 2º** A classificação concedida para os estabelecimentos de saúde, por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

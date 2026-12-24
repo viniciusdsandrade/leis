@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47259/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47259/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47259"
-sha256_texto: "2e022855c5b4f7141bef90f86021194858b809ad0ced60e5059b548b3da53e95"
+sha256_texto: "f664516922d3e8f08e720b35a4de270f0cff69a3c0d7ba706a00b4354dffca9b"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 424, de 22 de outubro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada as hipóteses de exclusão previstas no art. 3°, inciso IV e VI e art. 5°, inciso I e II da Lei no 9.964, de 10 de abril de 2000: art. 3°, IV - aceitação plena e irretratável de todas as condições estabelecidas; VI - pagamento regular das parcelas do débito consolidado, bem assim dos tributos e das contribuições com vencimento posterior a 29 de fevereiro de 2000. I - inobservância de qualquer das exigências estabelecidas nos incisos I a V do caput do art. 3 o; art. 5°, II - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>58.732.710/0001-96 </p>    </td>    <td>    <p>DINHEIRO VIVO -AGENCIA DE    INFORMAÇÕES S.A. </p>    </td>    <td>    <p>19839.008767/2010-32 </p>    </td>    <td>    <p>01/11/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 58.732.710/0001-96 | DINHEIRO VIVO -AGENCIA DE INFORMAÇÕES S.A. | 19839.008767/2010-32 | 01/11/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

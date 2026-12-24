@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.172493/2023-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.448.625-XX</p></td>      <td rowspan="1" colspan="1"><p>JULLIANA FEITOZA BARRETO</p></td>      <td rowspan="1" colspan="1"><p>1306147</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>DSEI VALE DO JAVARI</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.172493/2023-12 | XXX.448.625-XX | JULLIANA FEITOZA BARRETO | 1306147 | AM | DSEI VALE DO JAVARI | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.172493/2023-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.448.625-XX</p></td>      <td rowspan="1" colspan="1"><p>JULLIANA FEITOZA BARRETO</p></td>      <td rowspan="1" colspan="1"><p>1306147</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>DSEI ALTO RIO SOLIMÕES</p></td>      <td rowspan="1" colspan="1"><p>27/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.172493/2023-12 | XXX.448.625-XX | JULLIANA FEITOZA BARRETO | 1306147 | AM | DSEI ALTO RIO SOLIMÕES | 27/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

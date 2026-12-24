@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4899/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4899"
-sha256_texto: "4d8189364d5db7392de5e71a1b280b237b3e793a69c325926a274c81915140ab"
+sha256_texto: "65069d69d354a89b6eee17b2e0458d91927fcd538dafd7f30bf10fceb51620f9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 52, de 7 de julho de 2006
@@ -27,7 +27,9 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA, no uso de suas atribuições
 
 Data de Vencimento Tributos Código Darf Período de Apuração do Fato Gerador (FG) 10 Imposto de Renda Retido na Fonte (IRRF) Outros Rendimentos Juros de Empréstimos Externos 5299 25 a 30/Junho/2006
 
-<table>    <tbody><tr>     <td>     <p>Data de</p>        <p>Vencimento</p>        </td>          <td>       <p>Tributos</p>        </td>          <td>     <p>Código</p>        <p>Darf</p>        </td>          <td>       <p>Período de     Apuração</p>        <p>do Fato Gerador (FG)</p>        </td>         </tr>    <tr>     <td>     <p>10 </p>          </td>          <td>     <p>Imposto de Renda Retido na Fonte (IRRF) </p>        <p>Outros Rendimentos </p>        <p>Juros de     Empréstimos Externos </p>        </td>          <td>       <p>5299 </p>        </td>          <td>     <p>25 a     30/Junho/2006 </p>              </td>         </tr>     </tbody></table>
+| Data de<br>Vencimento | Tributos | Código<br>Darf | Período de Apuração<br>do Fato Gerador (FG) |
+| --- | --- | --- | --- |
+| 10 | Imposto de Renda Retido na Fonte (IRRF)<br>Outros Rendimentos<br>Juros de Empréstimos Externos | 5299 | 25 a 30/Junho/2006 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -39,7 +39,20 @@ Evento Subsequente
 
 Correlação às Normas Internacionais de Contabilidade - IAS 10
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>3 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO E MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>8 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento subsequente ao período contábil a que se referem as demonstrações contábeis que originam ajustes</p></td>      <td rowspan="1" colspan="1"><p>8 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento subsequente ao período contábil a que se referem as demonstrações contábeis que não originam ajustes</p></td>      <td rowspan="1" colspan="1"><p>10 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dividendos</p></td>      <td rowspan="1" colspan="1"><p>12 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTINUIDADE</p></td>      <td rowspan="1" colspan="1"><p>14 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de autorização para emissão</p></td>      <td rowspan="1" colspan="1"><p>17 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atualização da divulgação sobre condições existentes ao final do período a que se referem as demonstrações contábeis</p></td>      <td rowspan="1" colspan="1"><p>19 - 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento subsequente ao período contábil a que se referem as demonstrações contábeis que não originam ajustes</p></td>      <td rowspan="1" colspan="1"><p>21 - 22</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 |
+| DEFINIÇÕES | 3 - 7 |
+| RECONHECIMENTO E MENSURAÇÃO | 8 - 13 |
+| Evento subsequente ao período contábil a que se referem as demonstrações contábeis que originam ajustes | 8 - 9 |
+| Evento subsequente ao período contábil a que se referem as demonstrações contábeis que não originam ajustes | 10 - 11 |
+| Dividendos | 12 - 13 |
+| CONTINUIDADE | 14 - 16 |
+| DIVULGAÇÃO | 17 - 22 |
+| Data de autorização para emissão | 17 - 18 |
+| Atualização da divulgação sobre condições existentes ao final do período a que se referem as demonstrações contábeis | 19 - 20 |
+| Evento subsequente ao período contábil a que se referem as demonstrações contábeis que não originam ajustes | 21 - 22 |
 
 Objetivo
 

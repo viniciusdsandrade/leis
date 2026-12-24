@@ -23,7 +23,14 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.014430/2021-57</p></td>      <td rowspan="1" colspan="1"><p>Erica Ines Capelesso Wrublewski</p></td>      <td rowspan="1" colspan="1"><p>20201708432</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.014232/2021-93</p></td>      <td rowspan="1" colspan="1"><p>Kurt Henrique Sauter</p></td>      <td rowspan="1" colspan="1"><p>20200987266</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.014332/2021-10</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Kratkouski</p></td>      <td rowspan="1" colspan="1"><p>20201365393</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.014394/2021-21</p></td>      <td rowspan="1" colspan="1"><p>Navilio Borghelot</p></td>      <td rowspan="1" colspan="1"><p>20201217566</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.014388/2021-74</p></td>      <td rowspan="1" colspan="1"><p>Sidnei Battistella</p></td>      <td rowspan="1" colspan="1"><p>20200709864</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>21066.014478/2021-65</p></td>      <td rowspan="1" colspan="1"><p>Teofilo Ziger</p></td>      <td rowspan="1" colspan="1"><p>20200939976</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.014430/2021-57 | Erica Ines Capelesso Wrublewski | 20201708432 | Mais |
+| 2 | 21066.014232/2021-93 | Kurt Henrique Sauter | 20200987266 | Tradicional |
+| 3 | 21066.014332/2021-10 | Marcelo Kratkouski | 20201365393 | Mais |
+| 4 | 21066.014394/2021-21 | Navilio Borghelot | 20201217566 | Mais |
+| 5 | 21066.014388/2021-74 | Sidnei Battistella | 20200709864 | Mais |
+| 6 | 21066.014478/2021-65 | Teofilo Ziger | 20200939976 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

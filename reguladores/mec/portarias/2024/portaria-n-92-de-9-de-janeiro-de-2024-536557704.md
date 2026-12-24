@@ -27,7 +27,14 @@ I - Onde se lê:
 
 Área 22 - Linguagens
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) Vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5367</p></td>      <td rowspan="1" colspan="1"><p>Beatriz Aparecida Alencar</p></td>      <td rowspan="1" colspan="1"><p>14,98</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5326</p></td>      <td rowspan="1" colspan="1"><p>Michel Ferreira dos Reis</p></td>      <td rowspan="1" colspan="1"><p>14,19</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5330</p></td>      <td rowspan="1" colspan="1"><p>Pedro da Silva de Melo</p></td>      <td rowspan="1" colspan="1"><p>10,55</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) Vaga(s)</td><td colspan="3">Cadastro de Reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5367</td><td>Beatriz Aparecida Alencar</td><td>14,98</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5326</td><td>Michel Ferreira dos Reis</td><td>14,19</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5330</td><td>Pedro da Silva de Melo</td><td>10,55</td><td></td><td></td><td></td><td>2º</td><td></td><td></td></tr>
+</table>
 
 [...]
 
@@ -37,7 +44,14 @@ II - Leia-se:
 
 Área 22 - Linguagens
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) Vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5326</p></td>      <td rowspan="1" colspan="1"><p>Michel Ferreira dos Reis</p></td>      <td rowspan="1" colspan="1"><p>14,19</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5330</p></td>      <td rowspan="1" colspan="1"><p>Pedro da Silva de Melo</p></td>      <td rowspan="1" colspan="1"><p>10,55</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5367</p></td>      <td rowspan="1" colspan="1"><p>Beatriz Aparecida Alencar</p></td>      <td rowspan="1" colspan="1"><p>14,98</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) Vaga(s)</td><td colspan="3">Cadastro de Reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5326</td><td>Michel Ferreira dos Reis</td><td>14,19</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5330</td><td>Pedro da Silva de Melo</td><td>10,55</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5367</td><td>Beatriz Aparecida Alencar</td><td>14,98</td><td></td><td></td><td></td><td>2º</td><td></td><td></td></tr>
+</table>
 
 [...]
 

@@ -37,19 +37,27 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Histocon Serviços Laboratoriais LTDA - EPP</p></td><td><p>CNPJ: 21.603.551/0001-10</p><p>CNES: 7884672</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Histocon Serviços Laboratoriais LTDA - EPP | CNPJ: 21.603.551/0001-10<br>CNES: 7884672 |
 
 BAHIA
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Prof. Edgard Santos</p></td><td><p>CNPJ: 15.180.714/0002-87</p><p>CNES: 0003816</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Prof. Edgard Santos | CNPJ: 15.180.714/0002-87<br>CNES: 0003816 |
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia de Transplantes de Goiás LTDA - HLAGYN</p></td><td><p>CNPJ: 07.478.804/0001-40</p><p>CNES: 3781453</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia de Transplantes de Goiás LTDA - HLAGYN | CNPJ: 07.478.804/0001-40<br>CNES: 3781453 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia de Marília</p></td><td><p>CNPJ: 07.779.232/0001-39</p><p>CNES: 5290740</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia de Marília | CNPJ: 07.779.232/0001-39<br>CNES: 5290740 |
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -57,19 +65,27 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Histocon Serviços Laboratoriais LTDA - EPP</p></td><td><p>CNPJ: 21.603.551/0001-10</p><p>CNES: 7884672</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Histocon Serviços Laboratoriais LTDA - EPP | CNPJ: 21.603.551/0001-10<br>CNES: 7884672 |
 
 BAHIA
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Prof. Edgard Santos</p></td><td><p>CNPJ: 15.180.714/0002-87</p><p>CNES: 0003816</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Prof. Edgard Santos | CNPJ: 15.180.714/0002-87<br>CNES: 0003816 |
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia de Transplantes de Goiás LTDA - HLAGYN</p></td><td><p>CNPJ: 07.478.804/0001-40</p><p>CNES: 3781453</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia de Transplantes de Goiás LTDA - HLAGYN | CNPJ: 07.478.804/0001-40<br>CNES: 3781453 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia de Marília</p></td><td><p>CNPJ: 07.779.232/0001-39</p><p>CNES: 5290740</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia de Marília | CNPJ: 07.779.232/0001-39<br>CNES: 5290740 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

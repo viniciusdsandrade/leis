@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68570/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68570/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68570"
-sha256_texto: "fa9101886aa64a26bbe45e7a2b74deb05d0d37c808175c1dae90f8f309282ea5"
+sha256_texto: "73a959e71d2a0f83176c1a38201c7e510eb15c1a7c6c4530a9be38ac567dc734"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 27, de 14 de outubro de 2015
@@ -37,4 +37,4 @@ ANEXO ÚNICO
 
 Relação das pessoas físicas jurídicas excluídas do Parcelamento Especial (PAES), pela inadimplência de três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.864, de 30 de maio de 2003.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>71.903.090/0001-79</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+71.903.090/0001-79

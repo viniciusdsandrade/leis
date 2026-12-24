@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55849/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55849/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55849"
-sha256_texto: "2251c29164f3344e7cfe4a1ac4c3ffe79f2630977117690435c8dd4a0414ee7e"
+sha256_texto: "78d39c5ff9195c88f1efbd370907d79f10e820e27554337ecf0bf9125aca2275"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 19, de 3 de setembro de 2014
@@ -33,4 +33,8 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>  							<col>  							<col>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>CNPJ</p>  								</td>  								<td>  									<p>MARCA  									COMERCIAL</p>  								</td>  								<td>  									<p>CAPACIDADE  									(mililitros)</p>  								</td>  								<td>  									<p>CÓDIGO  									TIPI</p>  								</td>  								<td>  									<p>ENQUADRAMENTO  									(letra)</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>01.982.169/0001-57</p>  								</td>  								<td>  									<p>TEIXEIRINHA  									(recipiente não-retornável)</p>  								</td>  								<td>  									<p>De  									671ml até 1000ml</p>  								</td>  								<td>  									<p>2208.40.00</p>  								</td>  								<td>  									<p>N</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>01.982.169/0001-57</p>  								</td>  								<td>  									<p>TEIXEIRINHA  									(recipiente retornável)</p>  								</td>  								<td>  									<p>De  									671ml até 1000ml</p>  								</td>  								<td>  									<p>2208.40.00</p>  								</td>  								<td>  									<p>M</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>01.982.169/0001-57</p>  								</td>  								<td>  									<p>PIO  									TEIXEIRA</p>  								</td>  								<td>  									<p>De  									376ml até 670ml</p>  								</td>  								<td>  									<p>2208.40.00</p>  								</td>  								<td>  									<p>M</p>  								</td>  							</tr>  						</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.982.169/0001-57 | TEIXEIRINHA (recipiente não-retornável) | De 671ml até 1000ml | 2208.40.00 | N |
+| 01.982.169/0001-57 | TEIXEIRINHA (recipiente retornável) | De 671ml até 1000ml | 2208.40.00 | M |
+| 01.982.169/0001-57 | PIO TEIXEIRA | De 376ml até 670ml | 2208.40.00 | M |

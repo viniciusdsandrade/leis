@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.057379/2024-36</p></td>      <td rowspan="1" colspan="1"><p>XXX.726.224-XX</p></td>      <td rowspan="1" colspan="1"><p>ISAEL BEZERRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2305801</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>NOVO ORIENTE</p></td>      <td rowspan="1" colspan="1"><p>02/07/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.168166/2023-58</p></td>      <td rowspan="1" colspan="1"><p>XXX.502.622-XX</p></td>      <td rowspan="1" colspan="1"><p>AMANDA PRISCILA CAMPOS DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>2305766</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>ITAIÇABA</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.057379/2024-36 | XXX.726.224-XX | ISAEL BEZERRA DA SILVA | 2305801 | CE | NOVO ORIENTE | 02/07/2024 |
+| 25000.168166/2023-58 | XXX.502.622-XX | AMANDA PRISCILA CAMPOS DE ANDRADE | 2305766 | CE | ITAIÇABA | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.057379/2024-36</p></td>      <td rowspan="1" colspan="1"><p>XXX.726.224-XX</p></td>      <td rowspan="1" colspan="1"><p>ISAEL BEZERRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2305801</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>ITAIÇABA</p></td>      <td rowspan="1" colspan="1"><p>16/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.168166/2023-58</p></td>      <td rowspan="1" colspan="1"><p>XXX.502.622-XX</p></td>      <td rowspan="1" colspan="1"><p>AMANDA PRISCILA CAMPOS DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>2305766</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>NOVO ORIENTE</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.057379/2024-36 | XXX.726.224-XX | ISAEL BEZERRA DA SILVA | 2305801 | CE | ITAIÇABA | 16/12/2024 |
+| 25000.168166/2023-58 | XXX.502.622-XX | AMANDA PRISCILA CAMPOS DE ANDRADE | 2305766 | CE | NOVO ORIENTE | 08/04/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

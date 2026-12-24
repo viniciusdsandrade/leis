@@ -45,4 +45,8 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PERÍODO REFERENCIADO PARA DEVOLUÇÃO DO RECURSO</p></td><td><p>VALOR A SER DEDUZIDO R$ ANO</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>HOSPITAL NOSSA SENHORA DA CONCEIÇÃO</p></td><td><p>2237571</p></td><td><p>MUNICIPAL</p></td><td><p>À partir da 8ª (oitava) parcela de 2018 até a publicação da portaria de dedução.</p></td><td><p>24.794,49</p></td></tr><tr><td></td><td></td><td></td><td><p>HOSPITAL CRISTO REDENTOR</p></td><td><p>2265060</p></td><td><p>MUNICIPAL</p></td><td></td><td><p>2.209,41</p></td></tr><tr><td><p>TOTAL</p></td><td><p>27.003,90</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PERÍODO REFERENCIADO PARA DEVOLUÇÃO DO RECURSO | VALOR A SER DEDUZIDO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 431490 | RS | PORTO ALEGRE | HOSPITAL NOSSA SENHORA DA CONCEIÇÃO | 2237571 | MUNICIPAL | À partir da 8ª (oitava) parcela de 2018 até a publicação da portaria de dedução. | 24.794,49 |
+|  |  |  | HOSPITAL CRISTO REDENTOR | 2265060 | MUNICIPAL |  | 2.209,41 |
+| TOTAL | 27.003,90 |  |  |  |  |  |  |

@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 529 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      JOSE OLIVAN GONCALVES GURGEL     </p>    </td>    <td>     <p>      25.731.761/0001-44     </p>    </td>    <td>     <p>      R. Sergino Alves, 20 – Novo Progresso     </p>     <p>      Pedra Azul – MG     </p>     <p>      CEP 39.970-000     </p>    </td>   </tr><tr><td>     <p>      P. HENRIQUE FERREIRA MIRANDA     </p>    </td>    <td>     <p>      11.474.116/0001-89     </p>    </td>    <td>     <p>      R. Fagundes, 227 Fundos – Centro     </p>     <p>      Santos Dumont – MG     </p>     <p>      CEP 36.240-000     </p>    </td>   </tr><tr><td>     <p>      LUIZ CARLOS PANONI JUNIOR AVARE- EPP     </p>    </td>    <td>     <p>      05.328.119/0001-01     </p>    </td>    <td>     <p>      Largo São João, 143 – Centro     </p>     <p>      Avaré – SP     </p>     <p>      CEP 18.700-210     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| JOSE OLIVAN GONCALVES GURGEL | 25.731.761/0001-44 | R. Sergino Alves, 20 – Novo Progresso<br>Pedra Azul – MG<br>CEP 39.970-000 |
+| P. HENRIQUE FERREIRA MIRANDA | 11.474.116/0001-89 | R. Fagundes, 227 Fundos – Centro<br>Santos Dumont – MG<br>CEP 36.240-000 |
+| LUIZ CARLOS PANONI JUNIOR AVARE- EPP | 05.328.119/0001-01 | Largo São João, 143 – Centro<br>Avaré – SP<br>CEP 18.700-210 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

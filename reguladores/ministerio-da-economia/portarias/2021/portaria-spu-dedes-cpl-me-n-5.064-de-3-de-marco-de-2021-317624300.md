@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União do Rio de Janeiro a realizar os procedimentos para alienação onerosa dos bens a seguir discriminados, mediante venda, precedida de licitação, na modalidade concorrência pública eletrônica, nos termos das Leis nº 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015 e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Metragem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>Praça Mauá nº 07, Edifício "ANoite", Freguesia de Santa Rita, Centro</p></td>      <td rowspan="1" colspan="1"><p>4.111</p></td>      <td rowspan="1" colspan="1"><p>4° Ofício de Registro de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>Edifício</p></td>      <td rowspan="1" colspan="1"><p>Terreno:1.183,00m² Construída: 29.377,82 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | Rio de Janeiro | Praça Mauá nº 07, Edifício "ANoite", Freguesia de Santa Rita, Centro | 4.111 | 4° Ofício de Registro de Imóveis | Edifício | Terreno:1.183,00m² Construída: 29.377,82 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

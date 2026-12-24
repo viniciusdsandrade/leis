@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42168/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42168/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42168"
-sha256_texto: "5db9ba619053cae0ac2474ec548151dcb7173806e045241a55e04a8998d4be62"
+sha256_texto: "906ffb65ef4bb3e5442be0ddc112c6e0d0a8d4d47dee2fd95bc0921451fcbf65"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 2, de 21 de maio de 2013
@@ -43,4 +43,7 @@ ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI DUCOS VINÍ
 
 CNPJ nº 03.841.086/0001-73
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>03.841.086/0001-73 </p>    </td>    <td>    <p>VALE DAS VIDEIRAS TINTO SUAVE (VINHO COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>03.841.086/0001-73 </p>    </td>    <td>    <p>VALE DAS VIDEIRAS TINTO SECO (VINHO COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.841.086/0001-73 | VALE DAS VIDEIRAS TINTO SUAVE (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E |
+| 03.841.086/0001-73 | VALE DAS VIDEIRAS TINTO SECO (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E |

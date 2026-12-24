@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40594/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40594/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40594"
-sha256_texto: "a266998b56062adde02cb8f99b2ab030e5450d56d7288adcd4fea41c3f887216"
+sha256_texto: "0a32690358872993ba3bf353efcf8bfd0cb0d9af27f1b16b63db2414b998c969"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SPO nº 6, de 27 de março de 2013
@@ -25,7 +25,9 @@ MARIA ASCENÇÃO VILELA DIMA, Auditora-Fiscal da Receita Federal do Brasil, matr
 
 **Art. 1º** Fica habilitada, em caráter precário, a utilizar os procedimentos simplificados para aplicação do regime aduaneiro especial de importação temporária a empresa PIRELLI PNEUS LTDA , estabelecida na Av Giovanni Battista Pirelli, 871, Município de Santo André/SP, inscrita no CNPJ sob o nº 59.179.838/0001-37, para as mercadorias abaixo relacionadas:
 
-<table>   <tr>    <td>    <p>DESCRIÇÃO</p>    </td>    <td>    <p>TIPO</p>    </td>    <td>    <p>NCM</p>    </td>    <td>    <p>PESO UNITÁRIO aproximado(kg)</p>    </td>    <td>    <p>SALDO TOTAL</p>    <p>unidades</p>    </td>   </tr>   <tr>    <td>    <p>CAIXAS METÁLICAS DE AÇO</p>    </td>    <td>    <p>GPS</p>    </td>    <td>    <p>7309.00.90</p>    </td>    <td>    <p>132</p>    </td>    <td>    <p>5000</p>    </td>   </tr>  </table>
+| DESCRIÇÃO | TIPO | NCM | PESO UNITÁRIO aproximado(kg) | SALDO TOTAL<br>unidades |
+| --- | --- | --- | --- | --- |
+| CAIXAS METÁLICAS DE AÇO | GPS | 7309.00.90 | 132 | 5000 |
 
 **Art. 2º** Este Ato entra em vigor na data da sua publicação.
 

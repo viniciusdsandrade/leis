@@ -29,6 +29,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Dalvan Antônio de Campos</p></td>      <td rowspan="1" colspan="1"><p>9,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Francine Silva dos Santos</p></td>      <td rowspan="1" colspan="1"><p>9,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Sheyla de Liz Baptista</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Nathalie Kliemann</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Lalucha Mazzucchet</p></td>      <td rowspan="1" colspan="1"><p>7,50</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Dalvan Antônio de Campos | 9,60 |
+| 2º | Francine Silva dos Santos | 9,04 |
+| 3º | Sheyla de Liz Baptista | 8,83 |
+| 4º | Nathalie Kliemann | 8,08 |
+| 5º | Lalucha Mazzucchet | 7,50 |
 
 ELIETE WARQUEN BAHIA COSTA

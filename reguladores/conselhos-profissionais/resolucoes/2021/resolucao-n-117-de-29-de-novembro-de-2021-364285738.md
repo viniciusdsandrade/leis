@@ -25,11 +25,19 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 5ª REGIÃO, com abra
 
 **Art. 2º** - A receita será realizada mediante a arrecadação da receita total:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Contribuições</p></td>      <td rowspan="1" colspan="1"><p>2.886.507,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>Exploração Serviços</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>39.620,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL RECEITA</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1.01 | RECEITA CORRENTE | 2.926.627,50 |
+| --- | --- | --- |
+| 6.2.1.1.01.01 | Contribuições | 2.886.507,14 |
+| 6.2.1.1.01.04 | Exploração Serviços | 500,00 |
+| 6.2.1.1.01.05 | Financeiras | 39.620,36 |
+|  | TOTAL RECEITA | 2.926.627,50 |
 
 **Art. 3º** A despesa será realizada com observância ao seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>2.911.627,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.02.02</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DESPESA</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | 2.911.627,50 |
+| --- | --- | --- |
+| 6.2.2.1.02.02 | Despesa de Capital | 15.000,00 |
+|  | TOTAL DESPESA | 2.926.627,50 |
 
 **Art.4º** Para a abertura de créditos adicionais será exigido, obrigatoriamente, a indicação das fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares, até o limite de 50%(cinquenta por cento) do total deste orçamento. Art. 5º - Esta Resolução entra em vigor na data de sua publicação, com efeito, a partir de 01 de janeiro de 2022.
 

@@ -21,6 +21,10 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Prorrogar por 01 (um) ano, a partir de 03/03/2024, o prazo de validade do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 04/2022, publicado no Diário Oficial da União de 21/07/2022, cuja homologação foi publicada, conforme Portaria n. 360/2023, no Diário Oficial da União de 03/03/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Enfermagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Fundamentos de Enfermagem no Cuidado Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Escola de Enfermagem |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Fundamentos de Enfermagem no Cuidado Individual |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A | Regime de Trabalho: 20 Horas Semanais |
 
 Jeilson Barreto Andrade

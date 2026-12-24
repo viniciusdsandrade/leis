@@ -41,15 +41,27 @@ Parágrafo Sexto - O empregado efetivo do quadro do CRC/PE investido nas funçõ
 
 A - TABELA DE GRATIFICAÇÃO DE FUNÇÕES COMISSIONADAS ATUALMENTE OCUPADAS POR EMPREGADOS DO QUADRO EFETIVO
 
-<table><tr></tr><tr><td><p>FUNÇÃO COMISSIONADA</p></td><td><p>CATEGORIA</p></td><td><p>VALOR DA FUNÇÃO 2018</p></td></tr><tr><td><p>DIRETORIA EXECUTIVA</p></td><td><p>FC-5</p></td><td><p>R$ 9.639,18</p></td></tr><tr><td><p>CHEFE DE SETOR</p></td><td><p>FC-3</p></td><td><p>R$ 4.626,93</p></td></tr></table>
+| FUNÇÃO COMISSIONADA | CATEGORIA | VALOR DA FUNÇÃO 2018 |
+| --- | --- | --- |
+| DIRETORIA EXECUTIVA | FC-5 | R$ 9.639,18 |
+| CHEFE DE SETOR | FC-3 | R$ 4.626,93 |
 
 B - TABELA DE GRATIFICAÇÃO DE FUNÇÕES COMISSIONADAS ATUALMENTE OCUPADAS POR EMPREGADOS DE LIVRE NOMEAÇÃO DA PRESIDÊNCIA
 
-<table><tr></tr><tr><td><p>FUNÇÃO COMISSIONADA</p></td><td><p>CATEGORIA</p></td><td><p>VALOR DA FUNÇÃO 2018</p></td></tr><tr><td><p>ASSESSORIA DE IMPRENSA</p></td><td><p>FC-4</p></td><td><p>R$ 2.552,60</p></td></tr><tr><td><p>ASSESSORIA JURIDICA</p></td><td><p>FC-4</p></td><td><p>R$ 5.001,00</p></td></tr><tr><td><p>EXECUTANTE</p></td><td><p>FC-1</p></td><td><p>R$ 1.110,46</p></td></tr></table>
+| FUNÇÃO COMISSIONADA | CATEGORIA | VALOR DA FUNÇÃO 2018 |
+| --- | --- | --- |
+| ASSESSORIA DE IMPRENSA | FC-4 | R$ 2.552,60 |
+| ASSESSORIA JURIDICA | FC-4 | R$ 5.001,00 |
+| EXECUTANTE | FC-1 | R$ 1.110,46 |
 
 C - TABELA DE GRATIFICAÇÃO DAS DEMAIS FUNÇÕES COMISSIONADAS DISPONÍVEIS E AINDA NÃO OCUPADAS
 
-<table><tr></tr><tr><td><p>FUNÇÃO COMISSIONADA</p></td><td><p>CATEGORIA</p></td><td><p>VALOR DA FUNÇÃO 2018</p></td></tr><tr><td><p>ASSESSORIA DA PRESIDENCIA</p></td><td><p>FC-4</p></td><td><p>R$ 2.000,00</p></td></tr><tr><td><p>ASSESSORIA DE INFORMATICA</p></td><td><p>FC-4</p></td><td><p>R$ 3.125,00</p></td></tr><tr><td><p>OUVIDORIA</p></td><td><p>FC-4</p></td><td><p>R$ 2.000,00</p></td></tr><tr><td><p>APOIO ESPECIALIZADO</p></td><td><p>FC-2</p></td><td><p>R$ 1.000,00</p></td></tr></table>
+| FUNÇÃO COMISSIONADA | CATEGORIA | VALOR DA FUNÇÃO 2018 |
+| --- | --- | --- |
+| ASSESSORIA DA PRESIDENCIA | FC-4 | R$ 2.000,00 |
+| ASSESSORIA DE INFORMATICA | FC-4 | R$ 3.125,00 |
+| OUVIDORIA | FC-4 | R$ 2.000,00 |
+| APOIO ESPECIALIZADO | FC-2 | R$ 1.000,00 |
 
 **Art. 3º.** O Art. 6º da Resolução CRC/PE Nº. 292/2007, passa a vigorar com a seguinte redação:
 

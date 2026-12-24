@@ -511,16 +511,92 @@ Diretor-Presidente
 
 ## ANEXO I — LISTA DE ALIMENTOS ISENTOS DA DECLARAÇÃO OBRIGATÓRIA DO PRAZO DE VALIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Frutas e hortaliças frescas, incluídas as batatas não descascadas, cortadas ou tratadas de outra forma análoga.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinhos, vinhos licorosos, vinhos espumantes, vinhos aromatizados, vinhos de frutas e vinhos espumantes de frutas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bebidas alcoólicas que contenham 10% (v/v) ou mais de álcool.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos de panificação e confeitaria que, pela natureza de conteúdo, sejam em geral consumidos dentro de 24 horas seguintes à sua fabricação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinagre.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcar sólido.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos de confeitaria à base de açúcar, aromatizados e ou coloridos, tais como: balas, caramelos, confeitos, pastilhas e similares.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gomas de mascar.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sal não enriquecido com iodo, conforme Resolução de Diretoria Colegiada - RDC nº 604, de 10 de fevereiro de 2022, ou outra que lhe vier a substituir.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros alimentos isentos por normas específicas.</p></td>     </tr>    </tbody>   </table>
+Frutas e hortaliças frescas, incluídas as batatas não descascadas, cortadas ou tratadas de outra forma análoga.
+
+Vinhos, vinhos licorosos, vinhos espumantes, vinhos aromatizados, vinhos de frutas e vinhos espumantes de frutas.
+
+Bebidas alcoólicas que contenham 10% (v/v) ou mais de álcool.
+
+Produtos de panificação e confeitaria que, pela natureza de conteúdo, sejam em geral consumidos dentro de 24 horas seguintes à sua fabricação.
+
+Vinagre.
+
+Açúcar sólido.
+
+Produtos de confeitaria à base de açúcar, aromatizados e ou coloridos, tais como: balas, caramelos, confeitos, pastilhas e similares.
+
+Gomas de mascar.
+
+Sal não enriquecido com iodo, conforme Resolução de Diretoria Colegiada - RDC nº 604, de 10 de fevereiro de 2022, ou outra que lhe vier a substituir.
+
+Outros alimentos isentos por normas específicas.
 
 ## ANEXO II — LISTA DE NOMES GENÉRICOS DE CLASSE DE INGREDIENTES AUTORIZADOS PARA DECLARAÇÃO NA LISTA DE INGREDIENTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE DE INGREDIENTES</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME GENÉRICO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Óleos refinados diferentes do azeite de oliva</p></td>      <td rowspan="1" colspan="1"><p>Óleo de. completar com: - a qualificação de "vegetal" ou "animal", de acordo com o caso - a indicação da origem específica vegetal ou animal A qualificação hidrogenado ou parcialmente hidrogenado, de acordo com o caso, deve acompanhar a denominação de óleo cuja origem vegetal ou origem específica vegetal ou animal, venha indicado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gorduras refinadas, exceto a manteiga</p></td>      <td rowspan="1" colspan="1"><p>"Gorduras" juntamente com o termo "vegetal" ou "animal" de acordo com o caso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amidos e amidos modificados por ação enzimática ou física</p></td>      <td rowspan="1" colspan="1"><p>"Amido"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amidos modificados quimicamente</p></td>      <td rowspan="1" colspan="1"><p>"Amido modificado"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todas as espécies de pescado quando o pescado constitua um ingrediente de outro alimento e sempre que no rótulo e na apresentação deste alimento não faça referência a uma determinada espécie de pescado</p></td>      <td rowspan="1" colspan="1"><p>"Pescado"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os tipos de carne de aves quando constitua um ingrediente de outro alimento e sempre que no rótulo e na apresentação deste alimento não faça referência a nenhum tipo específico de carne de aves</p></td>      <td rowspan="1" colspan="1"><p>"Carne de ave"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os tipos de queijo, quando o queijo ou uma mistura de queijos constitua um ingrediente de outro alimento e sempre que no rótulo e na apresentação deste alimento não faça referência a um tipo específico de queijo</p></td>      <td rowspan="1" colspan="1"><p>"Queijo"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todas as especiarias e extratos de especiarias isoladas ou misturadas no alimento</p></td>      <td rowspan="1" colspan="1"><p>"Especiaria", "especiarias", ou "mistura de especiarias", de acordo com o caso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todas as ervas aromáticas ou partes de ervas aromáticas isoladas ou misturadas no alimento</p></td>      <td rowspan="1" colspan="1"><p>"Ervas aromáticas" ou "misturas de ervas aromáticas", de acordo com o caso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os tipos de preparados de goma utilizados na fabricação da goma base para a goma de mascar.</p></td>      <td rowspan="1" colspan="1"><p>"Goma base"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os tipos de sacarose</p></td>      <td rowspan="1" colspan="1"><p>"Açúcar"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dextrose anidra e dextrose monohidratada</p></td>      <td rowspan="1" colspan="1"><p>"Dextrose ou glicose"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os tipos de caseinatos</p></td>      <td rowspan="1" colspan="1"><p>"Caseinato"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manteiga de cacau obtida por pressão, extração ou refinada</p></td>      <td rowspan="1" colspan="1"><p>"Manteiga de cacau"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todas as frutas cristalizadas, sem exceder 30% do peso do alimento</p></td>      <td rowspan="1" colspan="1"><p>"Frutas cristalizadas"</p></td>     </tr>    </tbody>   </table>
+| **CLASSE DE INGREDIENTES** | **NOME GENÉRICO** |
+| --- | --- |
+| Óleos refinados diferentes do azeite de oliva | Óleo de. completar com: - a qualificação de "vegetal" ou "animal", de acordo com o caso - a indicação da origem específica vegetal ou animal A qualificação hidrogenado ou parcialmente hidrogenado, de acordo com o caso, deve acompanhar a denominação de óleo cuja origem vegetal ou origem específica vegetal ou animal, venha indicado. |
+| Gorduras refinadas, exceto a manteiga | "Gorduras" juntamente com o termo "vegetal" ou "animal" de acordo com o caso. |
+| Amidos e amidos modificados por ação enzimática ou física | "Amido" |
+| Amidos modificados quimicamente | "Amido modificado" |
+| Todas as espécies de pescado quando o pescado constitua um ingrediente de outro alimento e sempre que no rótulo e na apresentação deste alimento não faça referência a uma determinada espécie de pescado | "Pescado" |
+| Todos os tipos de carne de aves quando constitua um ingrediente de outro alimento e sempre que no rótulo e na apresentação deste alimento não faça referência a nenhum tipo específico de carne de aves | "Carne de ave" |
+| Todos os tipos de queijo, quando o queijo ou uma mistura de queijos constitua um ingrediente de outro alimento e sempre que no rótulo e na apresentação deste alimento não faça referência a um tipo específico de queijo | "Queijo" |
+| Todas as especiarias e extratos de especiarias isoladas ou misturadas no alimento | "Especiaria", "especiarias", ou "mistura de especiarias", de acordo com o caso. |
+| Todas as ervas aromáticas ou partes de ervas aromáticas isoladas ou misturadas no alimento | "Ervas aromáticas" ou "misturas de ervas aromáticas", de acordo com o caso. |
+| Todos os tipos de preparados de goma utilizados na fabricação da goma base para a goma de mascar. | "Goma base" |
+| Todos os tipos de sacarose | "Açúcar" |
+| Dextrose anidra e dextrose monohidratada | "Dextrose ou glicose" |
+| Todos os tipos de caseinatos | "Caseinato" |
+| Manteiga de cacau obtida por pressão, extração ou refinada | "Manteiga de cacau" |
+| Todas as frutas cristalizadas, sem exceder 30% do peso do alimento | "Frutas cristalizadas" |
 
 ## ANEXO III — LISTA DOS PRINCIPAIS ALIMENTOS QUE CAUSAM ALERGIAS ALIMENTARES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Trigo, centeio, cevada, aveia e suas estirpes hibridizadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Crustáceos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Ovos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Peixes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Amendoim.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Soja.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Leites de todas as espécies de animais mamíferos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Amêndoa (<strong>Prunus dulcis</strong>, sin.:<strong>Prunus amygdalus</strong>,<strong>Amygdalus communis L.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Avelãs (<strong>Corylus spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Castanha-de-caju (<strong>Anacardium occidentale</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Castanha-do-brasil ou castanha-do-pará (<strong>Bertholletia excelsa</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Macadâmias (<strong>Macadamia spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Nozes (<strong>Juglans spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Pecãs (<strong>Carya spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Pistaches (<strong>Pistacia spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. Pinoli (<strong>Pinus spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17 Castanhas (<strong>Castanea spp.</strong>).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. Látex natural.</p></td>     </tr>    </tbody>   </table>
+1. Trigo, centeio, cevada, aveia e suas estirpes hibridizadas.
+
+2. Crustáceos.
+
+3. Ovos.
+
+4. Peixes.
+
+5. Amendoim.
+
+6. Soja.
+
+7. Leites de todas as espécies de animais mamíferos.
+
+8. Amêndoa (**Prunus dulcis**, sin.:**Prunus amygdalus**,**Amygdalus communis L.**).
+
+9. Avelãs (**Corylus spp.**).
+
+10. Castanha-de-caju (**Anacardium occidentale**).
+
+11. Castanha-do-brasil ou castanha-do-pará (**Bertholletia excelsa**).
+
+12. Macadâmias (**Macadamia spp.**).
+
+13. Nozes (**Juglans spp.**).
+
+14. Pecãs (**Carya spp.**).
+
+15. Pistaches (**Pistacia spp.**).
+
+16. Pinoli (**Pinus spp.**).
+
+17 Castanhas (**Castanea spp.**).
+
+18. Látex natural.
 
 ## ANEXO IV — INSTRUÇÕES DE PREPARO, USO E CONSERVAÇÃO DE PRODUTOS DE CARNE CRUA SUÍNA E DE AVES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Condições de conservação</strong></p></td>      <td rowspan="1" colspan="1"><p>Dizeres obrigatórios de instrução de preparo, uso e conservação</p></td>      <td rowspan="1" colspan="1"><p>Requisitos adicionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos refrigerados</p></td>      <td rowspan="1" colspan="1"><p>Este alimento, se manuseado incorretamente ou consumido cru, pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:</p><p>lMantenha refrigerado até o momento do preparo.</p><p>lMantenha o produto cru separado dos outros alimentos.</p></td>      <td rowspan="1" colspan="1"><p>O texto "Este alimento se manuseado incorretamente e ou consumido cru pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:" deve ser impresso em negrito.</p><p></p><p>As instruções mínimas obrigatórias podem ser complementadas com ilustrações, de forma a facilitar a sua compreensão.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>l Não lave o produto cru antes do manuseio.</p><p>lLave com água e sabão as superfícies de trabalho (incluindo as tábuas de corte), utensílios e mãos depois de manusear o produto cru.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>l Consuma somente após cozido, frito ou assado completamente.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos congelados</p></td>      <td rowspan="1" colspan="1"><p>Este alimento, se manuseado incorretamente ou consumido cru, pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:</p><p>lMantenha congelado. Descongele somente no refrigerador ou no micro-ondas.</p></td>      <td rowspan="1" colspan="1"><p>O texto "Este alimento se manuseado incorretamente e ou consumido cru pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:" deve ser impresso em negrito.</p><p></p><p>Caso não seja recomendado descongelar o produto em micro-ondas, a informação "Mantenha congelado. Descongele somente no refrigerador ou no micro-ondas" deverá ser substituída por "Mantenha congelado. Descongele somente no refrigerador."</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>l Mantenha o produto cru separado dos outros alimentos.</p><p>lNão lave o produto cru antes do manuseio.</p><p>lLave com água e sabão as superfícies de trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p><p>Caso não seja recomendado descongelar o produto previamente ao preparo, a informação "Mantenha congelado. Descongele somente no refrigerador ou no micro-ondas" deverá ser substituída por "Não descongele. Cozinhe a partir de congelado".</p><p></p><p>As instruções mínimas obrigatórias podem ser complementadas com ilustrações, de forma a facilitar a sua compreensão.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(incluindo as tábuas de corte), utensílios e mãos depois de manusear o produto cru.</p><p>lConsuma somente após cozido, frito ou assado completamente.</p></td>     </tr>    </tbody>   </table>
+| **Condições de conservação** | Dizeres obrigatórios de instrução de preparo, uso e conservação | Requisitos adicionais |
+| --- | --- | --- |
+| Produtos refrigerados | Este alimento, se manuseado incorretamente ou consumido cru, pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:<br>lMantenha refrigerado até o momento do preparo.<br>lMantenha o produto cru separado dos outros alimentos. | O texto "Este alimento se manuseado incorretamente e ou consumido cru pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:" deve ser impresso em negrito.<br>As instruções mínimas obrigatórias podem ser complementadas com ilustrações, de forma a facilitar a sua compreensão. |
+|  | l Não lave o produto cru antes do manuseio.<br>lLave com água e sabão as superfícies de trabalho (incluindo as tábuas de corte), utensílios e mãos depois de manusear o produto cru. |  |
+|  | l Consuma somente após cozido, frito ou assado completamente. |  |
+| Produtos congelados | Este alimento, se manuseado incorretamente ou consumido cru, pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:<br>lMantenha congelado. Descongele somente no refrigerador ou no micro-ondas. | O texto "Este alimento se manuseado incorretamente e ou consumido cru pode causar danos à saúde. Para sua segurança, siga as instruções abaixo:" deve ser impresso em negrito.<br>Caso não seja recomendado descongelar o produto em micro-ondas, a informação "Mantenha congelado. Descongele somente no refrigerador ou no micro-ondas" deverá ser substituída por "Mantenha congelado. Descongele somente no refrigerador." |
+|  | l Mantenha o produto cru separado dos outros alimentos.<br>lNão lave o produto cru antes do manuseio.<br>lLave com água e sabão as superfícies de trabalho |  |
+|  |  | Caso não seja recomendado descongelar o produto previamente ao preparo, a informação "Mantenha congelado. Descongele somente no refrigerador ou no micro-ondas" deverá ser substituída por "Não descongele. Cozinhe a partir de congelado".<br>As instruções mínimas obrigatórias podem ser complementadas com ilustrações, de forma a facilitar a sua compreensão. |
+|  | (incluindo as tábuas de corte), utensílios e mãos depois de manusear o produto cru.<br>lConsuma somente após cozido, frito ou assado completamente. |  |

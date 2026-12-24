@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73586/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73586/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73586"
-sha256_texto: "cae42c1aed7204227252ea836372964053719648bbaefb1055bdd79110e0d62d"
+sha256_texto: "20a5e641c206d3e82bd64d24265d45ffd481ebd768447caeec6c3027672ef12e"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/RPO nº 49, de 4 de maio de 2016
@@ -29,7 +29,9 @@ Parágrafo Único – A exclusão de que trata este artigo produzirá efeitos a 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.426.386/0001-76</p>  		</td>  		<td>  			<p>SPEL  			ENGENHARIA LTDA</p>  		</td>  		<td>  			<p>10840-720763/2016-16</p>  		</td>  		<td>  			<p>Parágrafo  			Único    </p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 50.426.386/0001-76 | SPEL ENGENHARIA LTDA | 10840-720763/2016-16 | Parágrafo Único |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação.
 

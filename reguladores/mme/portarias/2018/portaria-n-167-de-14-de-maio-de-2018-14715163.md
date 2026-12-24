@@ -95,4 +95,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Carlos Alberto Moreno.</p></td><td><p>CPF: 026.430.488-81.</p></td></tr><tr><td><p>Representante legal: André Luis Moreno.</p></td><td><p>CPF: 159.922.818-19.</p></td></tr><tr><td><p>Responsável técnico: Simone Zeitune Pinato Alves.</p></td><td><p>CPF: 220.752.468-07.</p></td></tr><tr><td><p>Contador: Carlos Augusto de Oliveira.</p></td><td><p>CPF: 862.546.508-00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>87.997.800,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>43.342.200,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>131.340.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>79.858.003,50.</p></td></tr><tr><td><p>Serviços</p></td><td><p>39.333.046,50.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>119.191.050,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de julho de 2021 a 1º de fevereiro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Carlos Alberto Moreno. | CPF: 026.430.488-81. |
+| Representante legal: André Luis Moreno. | CPF: 159.922.818-19. |
+| Responsável técnico: Simone Zeitune Pinato Alves. | CPF: 220.752.468-07. |
+| Contador: Carlos Augusto de Oliveira. | CPF: 862.546.508-00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 87.997.800,00. |
+| Serviços | 43.342.200,00. |
+| Outros | 0,00. |
+| Total (1) | 131.340.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 79.858.003,50. |
+| Serviços | 39.333.046,50. |
+| Outros | 0,00. |
+| Total (2) | 119.191.050,00. |
+| Período de execução do projeto: De 1º de julho de 2021 a 1º de fevereiro de 2023. |  |

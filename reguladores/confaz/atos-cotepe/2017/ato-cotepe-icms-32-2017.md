@@ -27,7 +27,17 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td colspan="2"> <p>CALENDÁRIO 2017</p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p> </td> <td> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>NOV </p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1 </p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>3 </p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>6 </p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>1,3,6 </p> </td> </tr><tr><td> <p>V – a</p> </td> <td> <p>Até dia 13 </p> </td> </tr><tr><td> <p>V – b</p> </td> <td> <p>Até dia 23 </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">CALENDÁRIO 2017</td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>NOV</td></tr>
+<tr><td>I</td><td>1</td></tr>
+<tr><td>II</td><td>3</td></tr>
+<tr><td>III</td><td>6</td></tr>
+<tr><td>IV</td><td>1,3,6</td></tr>
+<tr><td>V – a</td><td>Até dia 13</td></tr>
+<tr><td>V – b</td><td>Até dia 23</td></tr>
+</table>
 
 ”.
 

@@ -37,4 +37,18 @@ CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2018
 
 OUTRAS DESPESAS CORRENTES E INVESTIMENTOS
 
-<table><tr><td></td><td><p>R$ 1,00</p></td></tr><tr><td></td><td></td></tr><tr><td><p>MÊS</p></td><td><p>LIMITE MENSAL</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Janeiro</p></td><td><p>100.381.000</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>200.762.000</p></td></tr><tr><td><p>Até março</p></td><td><p>299.143.000</p></td></tr><tr><td><p>Até abril</p></td><td><p>397.524.000</p></td></tr><tr><td><p>Até maio</p></td><td><p>495.905.000</p></td></tr><tr><td><p>Até junho</p></td><td><p>594.286.000</p></td></tr><tr><td><p>Até julho</p></td><td><p>692.667.000</p></td></tr><tr><td><p>Até agosto</p></td><td><p>791.048.000</p></td></tr><tr><td><p>Até setembro</p></td><td><p>889.429.000</p></td></tr><tr><td><p>Até outubro</p></td><td><p>987.810.000</p></td></tr><tr><td><p>Até novembro</p></td><td><p>1.086.191.000</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>1.184.134.616</p></td></tr></table>
+|  | R$ 1,00 |
+| --- | --- |
+| MÊS | LIMITE MENSAL |
+| Janeiro | 100.381.000 |
+| Até fevereiro | 200.762.000 |
+| Até março | 299.143.000 |
+| Até abril | 397.524.000 |
+| Até maio | 495.905.000 |
+| Até junho | 594.286.000 |
+| Até julho | 692.667.000 |
+| Até agosto | 791.048.000 |
+| Até setembro | 889.429.000 |
+| Até outubro | 987.810.000 |
+| Até novembro | 1.086.191.000 |
+| Até dezembro | 1.184.134.616 |

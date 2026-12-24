@@ -47,4 +47,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431740</p></td>      <td rowspan="1" colspan="1"><p>SANTIAGO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE CARIDADE DE SANTIAGO</p></td>      <td rowspan="1" colspan="1"><p>2244357</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>151577</p></td>      <td rowspan="1" colspan="1"><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p><p>23.03- ENTERAL</p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431740 | SANTIAGO | HOSPITAL DE CARIDADE DE SANTIAGO | 2244357 | ESTADUAL | 151577 | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL<br>23.03- ENTERAL |

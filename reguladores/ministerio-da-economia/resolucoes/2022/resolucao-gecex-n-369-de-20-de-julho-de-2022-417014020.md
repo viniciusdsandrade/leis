@@ -33,4 +33,5 @@ Substituto
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Unidade Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Unidade Quota | Início da Vigência | Término da Vigência | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |

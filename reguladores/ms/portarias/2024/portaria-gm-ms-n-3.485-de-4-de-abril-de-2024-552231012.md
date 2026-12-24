@@ -39,4 +39,9 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>Calçoene</p></td>      <td rowspan="1" colspan="1"><p>160020</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.796,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Baldim</p></td>      <td rowspan="1" colspan="1"><p>310500</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Jardim Alegre</p></td>      <td rowspan="1" colspan="1"><p>411250</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.483,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São Jorge D'Oeste</p></td>      <td rowspan="1" colspan="1"><p>412520</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.909,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| AP | Calçoene | 160020 | R$ 32.796,00 |
+| MG | Baldim | 310500 | R$ 21.100,00 |
+| PR | Jardim Alegre | 411250 | R$ 24.483,00 |
+| PR | São Jorge D'Oeste | 412520 | R$ 16.909,00 |

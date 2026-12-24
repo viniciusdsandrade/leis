@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64346/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64346/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64346"
-sha256_texto: "710f5eaf9872d7c43675a7549b52537548d6b18762c532beff59b73a465614e9"
+sha256_texto: "f55676fdbe9092a71096635d0c027bfc84f97e800c88496400d2d5ec1a3dfe6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 46, de 19 de maio de 2015
@@ -25,7 +25,13 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM JOAÇABA-SC, no us
 
 **Art. 1º** – Fica a pessoa jurídica a seguir identificada CO-HABILITADA a operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>SETA  			ENGENHARIA S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>76.359.785.0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto</p>  		</td>  		<td>  			<p>EOL  			Taboquinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Portaria  			de aprovação do projeto</p>  		</td>  		<td>  			<p>Portaria  			MME nº 231, de 28/08/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Titularidade  			do projeto</p>  		</td>  		<td>  			<p>CENTRAIS  			EÓLICAS BELA VISTA XIX LTDA (CNPJ 18.870.116/0001-47)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  </table>
+| Nome empresarial | SETA ENGENHARIA S/A |
+| --- | --- |
+| CNPJ | 76.359.785.0001-55 |
+| Nome do projeto | EOL Taboquinha |
+| Portaria de aprovação do projeto | Portaria MME nº 231, de 28/08/2014 |
+| Titularidade do projeto | CENTRAIS EÓLICAS BELA VISTA XIX LTDA (CNPJ 18.870.116/0001-47) |
+| Setor de infraestrutura favorecido | Energia |
 
 **Art. 2º** – A co-habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

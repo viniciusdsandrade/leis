@@ -35,7 +35,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 12 PE 02</p><p>II - Denominação: Instituto de Medicina Integral Prof. Fernando Figueira - IMIP</p></td></tr><tr><td><p>III - CNPJ: 10.988.301/0001-29</p><p>IV - CNES: 0000434</p><p>V - Endereço: Avenida dos Coelhos, n° 300, Bairro: Boa Vista, Recife/PE, CEP: 50.070-555.</p></td></tr></table>
+I - Nº do SNT 3 51 12 PE 02
+
+II - Denominação: Instituto de Medicina Integral Prof. Fernando Figueira - IMIP
+
+III - CNPJ: 10.988.301/0001-29
+
+IV - CNES: 0000434
+
+V - Endereço: Avenida dos Coelhos, n° 300, Bairro: Boa Vista, Recife/PE, CEP: 50.070-555.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

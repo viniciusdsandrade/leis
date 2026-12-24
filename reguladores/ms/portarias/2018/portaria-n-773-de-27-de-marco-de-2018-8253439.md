@@ -45,4 +45,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>355030</p></td><td><p>7638698</p></td><td><p>15418</p></td><td><p>Opção VIII</p></td><td><p>9 (médicos)</p></td><td><p>82.03</p></td><td><p>25000.418142/2017-15</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São Paulo | 355030 | 7638698 | 15418 | Opção VIII | 9 (médicos) | 82.03 | 25000.418142/2017-15 | R$ 3.000.000,00 | Municipal |

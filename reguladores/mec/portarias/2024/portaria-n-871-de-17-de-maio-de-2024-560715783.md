@@ -21,7 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º** Homologar o resultado do processo seletivo objeto do Edital nº 002, de 06/02/2024, publicado no D.O.U. em 06/02/2024, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICSEZ</p></td>      <td rowspan="1" colspan="1"><p>História da Educação II; Metodologia do Ensino de História para os Anos Iniciais do Ensino Fundamental; Pressupostos Teóricos de Pedagogia.</p></td>      <td rowspan="1" colspan="1"><p>Assistente A, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>CARLOS CESAR MACEDO MACIEL</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ANA CAROLINE RIBEIRO SILVA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARLA SILVANE DA SILVA COSTA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| ICSEZ | História da Educação II; Metodologia do Ensino de História para os Anos Iniciais do Ensino Fundamental; Pressupostos Teóricos de Pedagogia. | Assistente A, Nível 1 | AC | CARLOS CESAR MACEDO MACIEL | 1º |
+|  |  |  |  | ANA CAROLINE RIBEIRO SILVA | 2º |
+|  |  |  |  | CARLA SILVANE DA SILVA COSTA | 3º |
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

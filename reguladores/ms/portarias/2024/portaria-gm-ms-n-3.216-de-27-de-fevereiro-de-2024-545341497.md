@@ -37,8 +37,21 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — VALORES DESTINADOS AOS ESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.080.451,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.080.451,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>GESTÃO ESTADUAL</td><td>IBGE</td><td>Total</td></tr>
+<tr><td>MG</td><td>Minas Gerais</td><td>310000</td><td>R$ 3.080.451,99</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 3.080.451,99</td></tr>
+</table>
 
 ## ANEXO II — VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Gouveia</p></td>      <td rowspan="1" colspan="1"><p>312760</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.213,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Goianá</p></td>      <td rowspan="1" colspan="1"><p>312738</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.576,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Santana de Pirapama</p></td>      <td rowspan="1" colspan="1"><p>315850</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.229,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Presidente Juscelino</p></td>      <td rowspan="1" colspan="1"><p>315320</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.075,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.095,12</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>GESTÃO MUNICIPAL</td><td>IBGE</td><td>Total</td></tr>
+<tr><td>MG</td><td>Gouveia</td><td>312760</td><td>R$ 32.213,47</td></tr>
+<tr><td>MG</td><td>Goianá</td><td>312738</td><td>R$ 10.576,14</td></tr>
+<tr><td>MG</td><td>Santana de Pirapama</td><td>315850</td><td>R$ 20.229,55</td></tr>
+<tr><td>MG</td><td>Presidente Juscelino</td><td>315320</td><td>R$ 11.075,96</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 74.095,12</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60692/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60692/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60692"
-sha256_texto: "8a2343ed39d2af7fd11fcac94dde627f213cb9c351f32adf159118cebf10f2e4"
+sha256_texto: "a31f9751960ad6da96454c29b0bf840411bec915aeee9b3c06b31d49201a3c25"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 24, de 28 de janeiro de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Empresa:</p>  			</td>  			<td>  				<p>CNPJ nº:</p>  			</td>  			<td>  				<p>Processo:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PAULO CEZAR DA COSTA SANTOS EQUIPAMENTOS –  				EPP</p>  			</td>  			<td>  				<p>11.734.831/0001-03</p>  			</td>  			<td>  				<p>19515.721190/2014-34</p>  			</td>  		</tr>  	</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| PAULO CEZAR DA COSTA SANTOS EQUIPAMENTOS – EPP | 11.734.831/0001-03 | 19515.721190/2014-34 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 65, de 26 de novembro de 2014, publicado no DOU nº 231, de 28 de novembro de 2014, pág. 218, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47377/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47377/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47377"
-sha256_texto: "169771c6a65fbfb47115913e2256005ef3d1c338926e1608f5d17bac1276f9b1"
+sha256_texto: "446ff85ca86fe4fc3f7d8ca252974f1beec082107729090a1290e35e6d23f4b5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CON nº 60, de 29 de outubro de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>03.533.258/0001-41 </p>    </td>   </tr>   <tr>    <td>    <p>16.694.812/0001-14 </p>    </td>   </tr>  </table>
+03.533.258/0001-41
+
+16.694.812/0001-14

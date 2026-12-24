@@ -29,7 +29,11 @@ CONSIDERANDO as solicitações recebidas das Secretaria de Fazenda dos Estados d
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>RJ</p> </td> <td> <p>55.425.717/0001-77</p> </td> <td> <p>15.264.83-7</p> </td> <td> <p>JUPITER GAS NATURAL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>38</td><td>RJ</td><td>55.425.717/0001-77</td><td>15.264.83-7</td><td>JUPITER GAS NATURAL LTDA</td></tr>
+</table>
 
 ”.
 

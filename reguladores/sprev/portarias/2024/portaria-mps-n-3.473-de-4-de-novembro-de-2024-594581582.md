@@ -73,4 +73,8 @@ CARLOS ROBERTO LUPI
 
 NATUREZA DE DESPESA 31.90.96.XX e 31.90.92.96, DO GRUPO DE NATUREZA DE DESPESA 1 - DESPESAS COM PESSOAL E ENCARGOS SOCIAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>DISPONIBILIDADE ORÇAMENTÁRIA (R$1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MinistÉRIO DA PREVIDÊNCIA SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>7.400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Nacional do Seguro Social</p></td>      <td rowspan="1" colspan="1"><p>51.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência Nacional de Previdência Complementar</p></td>      <td rowspan="1" colspan="1"><p>627.915,00</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | DISPONIBILIDADE ORÇAMENTÁRIA (R$1,00) |
+| --- | --- |
+| MinistÉRIO DA PREVIDÊNCIA SOCIAL | 7.400.000,00 |
+| Instituto Nacional do Seguro Social | 51.000.000,00 |
+| Superintendência Nacional de Previdência Complementar | 627.915,00 |

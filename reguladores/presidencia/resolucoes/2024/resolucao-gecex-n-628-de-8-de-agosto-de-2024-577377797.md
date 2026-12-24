@@ -37,8 +37,14 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2833.29.60</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>3,6%</p></td>      <td rowspan="1" colspan="1"><p>Sulfato de cromo em pó, obtido por redução inorgânica</p></td>      <td rowspan="1" colspan="1"><p>25.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>15/08/2024</p></td>      <td rowspan="1" colspan="1"><p>14/08/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2931.49.14</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3,8%</p></td>      <td rowspan="1" colspan="1"><p>Glifosato e seu sal de monoisopropilamina</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15/08/2024</p></td>      <td rowspan="1" colspan="1"><p>14/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.69</p></td>      <td rowspan="1" colspan="1"><p>095</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>Contendo ivacaftor</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15/08/2024</p></td>      <td rowspan="1" colspan="1"><p>14/06/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2833.29.60 | 001 | 3,6% | Sulfato de cromo em pó, obtido por redução inorgânica | 25.000 toneladas | 15/08/2024 | 14/08/2025 |
+| 2931.49.14 | - | 3,8% | Glifosato e seu sal de monoisopropilamina | - | 15/08/2024 | 14/02/2025 |
+| 3004.90.69 | 095 | 0% | Contendo ivacaftor | - | 15/08/2024 | 14/06/2025 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7001.00.00</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>Cacos de vidro incolor</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>09/08/2024</p></td>      <td rowspan="1" colspan="1"><p>31/07/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 7001.00.00 | 001 | 0% | Cacos de vidro incolor | - | 09/08/2024 | 31/07/2025 |

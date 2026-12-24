@@ -85,7 +85,8 @@ ANTÔNIO BARRA TORRES
 
 A empresa................................................., CNPJ nº......................................, devidamente autorizada pela ANVISA - AFE nº ..................................., detentora da regularização do(s) produto(s) abaixo relacionado(s), representada por seu responsável legal e seu responsável técnico, em concordância com o estabelecido na Resolução de Diretoria Colegiada - RDC nº 81, de 5 de novembro de 2008, autoriza a unidade de saúde..................................., CNPJ nº.............................. a realizar a importação direta do produto para seu uso exclusivo .
 
-<table><tr></tr><tr><td><p>Nome comercial do produto</p></td><td><p>Apresentação comercial do produto</p></td><td><p>Número da regularização na ANVISA</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome comercial do produto | Apresentação comercial do produto | Número da regularização na ANVISA |
+| --- | --- | --- |
 
 Assumimos o compromisso de observar rigorosamente as normas e procedimentos estabelecidos pela legislação sanitária, e estamos cientes das penalidades que ficará sujeita nos termos da Lei n° 6437, de 20 de agosto de 1977, sempre que ficar comprovado o descumprimento dessas normas.
 
@@ -97,7 +98,8 @@ Importação direta por unidade de saúde por meio de fundação ou OSCIP vincul
 
 A empresa................................................., CNPJ nº......................................, devidamente autorizada pela ANVISA - AFE nº ..................................., detentora da regularização do(s) produto(s) abaixo relacionado(s), representada por seu responsável legal e seu responsável técnico, em concordância com o estabelecido na Resolução de Diretoria Colegiada - RDC nº 81, de 5 de novembro de 2008, autoriza a unidade de saúde..................................., CNPJ nº.............................. a realizar a importação direta do produto, por meio de sua fundação/OSCIP vinculada/operadora de plano de saúde, CNPJ nº.............................., para uso exclusivo pela unidade de saúde.
 
-<table><tr></tr><tr><td><p>Nome comercial do produto</p></td><td><p>Apresentação comercial do produto</p></td><td><p>Número da regularização na ANVISA</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome comercial do produto | Apresentação comercial do produto | Número da regularização na ANVISA |
+| --- | --- | --- |
 
 Declaramos que após a importação, os produtos não serão expostos ao comércio, garantindo-se assim, a rastreabilidade desses produtos, conforme estabelece o artigo 56 da Lei nº 6360, de 23 de setembro de 1976 e parágrafo 1º do artigo 15 do Decreto n° 8.077, de 14 de agosto de 2013.
 
@@ -109,7 +111,8 @@ Esta declaração tem validade de 90 dias a contar da data de sua assinatura.
 
 A empresa................................................., CNPJ nº......................................, devidamente autorizada pela ANVISA - AFE nº ..................................., detentora da regularização do(s) produto(s) abaixo relacionado(s), representada por seu responsável legal e seu responsável técnico, em concordância com o estabelecido na Resolução de Diretoria Colegiada - RDC nº 81, de 5 de novembro de 2008, autoriza a empresa..................................., CNPJ nº.............................., AFE nº.............................., a realizar a atividade exclusiva de importação por conta e ordem/encomenda para uso exclusivo pela unidade de saúde..................................., CNPJ nº............................... .
 
-<table><tr></tr><tr><td><p>Nome comercial do produto</p></td><td><p>Apresentação comercial do produto</p></td><td><p>Número da regularização na ANVISA</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome comercial do produto | Apresentação comercial do produto | Número da regularização na ANVISA |
+| --- | --- | --- |
 
 Declaramos que após a importação, os produtos não serão expostos ao comércio, garantindo-se assim, a rastreabilidade desses produtos, conforme estabelece o artigo 56 da Lei nº 6360, de 23 de setembro de 1976 e parágrafo 1º do artigo 15 do Decreto n° 8.077, de 14 de agosto de 2013.
 

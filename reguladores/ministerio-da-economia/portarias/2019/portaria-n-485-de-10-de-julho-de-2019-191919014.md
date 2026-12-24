@@ -65,7 +65,9 @@ P5 - janeiro a dezembro de 2015.
 
 10\. Por fim, em 1º/09/2017, por meio da Resolução nº 74/2017, foi encerrada a investigação com prorrogação da aplicação da medida antidumping definitiva, por um prazo de até 5 (cinco) anos, às importações brasileiras de sal grosso que não seja destinado a consumo animal, inclusive humano, a ser utilizado na fabricação dos seguintes produtos, intermediários ou finais: cloro líquido, ácido clorídrico, hipoclorito de sódio, dicloroetano, soda cáustica, clorato de sódio ou carbonato de sódio (barrilha sintética), originárias da República do Chile, comumente classificadas no item 2501.00.19 da Nomenclatura Comum do MERCOSUL - NCM, a ser recolhido sob a forma de alíquota ad valorem sobre o valor aduaneiro da mercadoria, em base CIF, equivalente a 35,4%, conforme quadro abaixo.
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Medida Antidumping Definitiva (% CIF)</p></td></tr><tr><td><p>Chile</p></td><td><p>Todos os produtores/exportadores do Chile</p></td><td><p>35,4</p></td></tr></table>
+| Origem | Produtor/Exportador | Medida Antidumping Definitiva (% CIF) |
+| --- | --- | --- |
+| Chile | Todos os produtores/exportadores do Chile | 35,4 |
 
 11\. A resolução supracitada homologou, ainda, compromisso de preços para amparar as importações brasileiras do produto em análise, quando originárias da República do Chile, fabricado e exportado pela empresa K+S Chile S. A.
 
@@ -239,11 +241,50 @@ g) Carbonato de sódio (barrilha sintética): importante matéria-prima usada na
 
 38\. Buscando dados mais atualizados, obteve-se do Relatório Mineral commodity summaries 2019 o seguinte panorama de países produtores:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Volume de Produção de Sal</p></td><td><p>% na produção mundial em 2018</p></td></tr><tr><td></td><td><p>2017</p></td><td><p>2018</p></td><td></td></tr><tr><td><p>Estados Unidos</p></td><td><p>40.000</p></td><td><p>42.000</p></td><td><p>14,0%</p></td></tr><tr><td><p>Austrália</p></td><td><p>11.000</p></td><td><p>12.000</p></td><td><p>4,0%</p></td></tr><tr><td><p>Áustria</p></td><td><p>4.600</p></td><td><p>4.600</p></td><td><p>1,5%</p></td></tr><tr><td><p>Brasil</p></td><td><p>7.400</p></td><td><p>7.500</p></td><td><p>2,5%</p></td></tr><tr><td><p>Canadá</p></td><td><p>12.000</p></td><td><p>13.000</p></td><td><p>4,3%</p></td></tr><tr><td><p>Chile</p></td><td><p>8.500</p></td><td><p>9.500</p></td><td><p>3,2%</p></td></tr><tr><td><p>China</p></td><td><p>67.000</p></td><td><p>68.000</p></td><td><p>22,7%</p></td></tr><tr><td><p>França</p></td><td><p>4.500</p></td><td><p>4.500</p></td><td><p>1,5%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>13.000</p></td><td><p>13.000</p></td><td><p>4,3%</p></td></tr><tr><td><p>Índia</p></td><td><p>28.000</p></td><td><p>29.000</p></td><td><p>9,7%</p></td></tr><tr><td><p>México</p></td><td><p>9.000</p></td><td><p>9.000</p></td><td><p>3,0%</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>6.940</p></td><td><p>7.000</p></td><td><p>2,3%</p></td></tr><tr><td><p>Paquistão</p></td><td><p>3.600</p></td><td><p>3.600</p></td><td><p>1,2%</p></td></tr><tr><td><p>Polônia</p></td><td><p>4.450</p></td><td><p>4.500</p></td><td><p>1,5%</p></td></tr><tr><td><p>Rússia</p></td><td><p>5.800</p></td><td><p>5.800</p></td><td><p>1,9%</p></td></tr><tr><td><p>Espanha</p></td><td><p>4.500</p></td><td><p>4.500</p></td><td><p>1,5%</p></td></tr><tr><td><p>Turquia</p></td><td><p>5.500</p></td><td><p>5.500</p></td><td><p>1,8%</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>5.100</p></td><td><p>5.100</p></td><td><p>1,7%</p></td></tr><tr><td><p>Outros Países</p></td><td><p>47.200</p></td><td><p>47.000</p></td><td><p>15,7%</p></td></tr><tr><td><p>Total Mundial</p></td><td><p>288.000</p></td><td><p>300.000</p></td><td><p>100,0%</p></td></tr></table>
+| País | Volume de Produção de Sal | % na produção mundial em 2018 |  |
+| --- | --- | --- | --- |
+|  | 2017 | 2018 |  |
+| Estados Unidos | 40.000 | 42.000 | 14,0% |
+| Austrália | 11.000 | 12.000 | 4,0% |
+| Áustria | 4.600 | 4.600 | 1,5% |
+| Brasil | 7.400 | 7.500 | 2,5% |
+| Canadá | 12.000 | 13.000 | 4,3% |
+| Chile | 8.500 | 9.500 | 3,2% |
+| China | 67.000 | 68.000 | 22,7% |
+| França | 4.500 | 4.500 | 1,5% |
+| Alemanha | 13.000 | 13.000 | 4,3% |
+| Índia | 28.000 | 29.000 | 9,7% |
+| México | 9.000 | 9.000 | 3,0% |
+| Países Baixos | 6.940 | 7.000 | 2,3% |
+| Paquistão | 3.600 | 3.600 | 1,2% |
+| Polônia | 4.450 | 4.500 | 1,5% |
+| Rússia | 5.800 | 5.800 | 1,9% |
+| Espanha | 4.500 | 4.500 | 1,5% |
+| Turquia | 5.500 | 5.500 | 1,8% |
+| Reino Unido | 5.100 | 5.100 | 1,7% |
+| Outros Países | 47.200 | 47.000 | 15,7% |
+| Total Mundial | 288.000 | 300.000 | 100,0% |
 
 39\. Não obstante os dados de produção global de sal serem relevantes, faz-se necessário caracterizar a capacidade exportadora dos principais países, a fim de se avaliar se a produção é capaz de ser direcionada para exportação. Assim, tem-se, no quadro a seguir, os quinze principais exportadores de sal (HS 250100) em 2018, conforme as informações do site Trade Map:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Países Exportadores</p></td><td><p>Volume (t)</p></td><td><p>Participação nas exportações mundiais</p></td><td><p>Preço FOB (US$/t)</p></td></tr><tr><td></td><td><p>Mundo</p></td><td><p>69.359.928,00</p></td><td><p>100,0%</p></td><td><p>$ 45,00</p></td></tr><tr><td><p>1</p></td><td><p>Índia</p></td><td><p>12.787.679,00</p></td><td><p>18,4%</p></td><td><p>$ 18,00</p></td></tr><tr><td><p>2</p></td><td><p>Chile</p></td><td><p>9.281.257,00</p></td><td><p>13,4%</p></td><td><p>$ 21,00</p></td></tr><tr><td><p>3</p></td><td><p>Austrália</p></td><td><p>8.793.792,00</p></td><td><p>12,7%</p></td><td><p>$ 20,00</p></td></tr><tr><td><p>4</p></td><td><p>México</p></td><td><p>7.115.312,00</p></td><td><p>10,3%</p></td><td><p>$ 17,00</p></td></tr><tr><td><p>5</p></td><td><p>Países Baixos</p></td><td><p>4.462.152,00</p></td><td><p>6,4%</p></td><td><p>$ 71,00</p></td></tr><tr><td><p>6</p></td><td><p>Alemanha</p></td><td><p>3.820.726,00</p></td><td><p>5,5%</p></td><td><p>$ 67,00</p></td></tr><tr><td><p>7</p></td><td><p>Canadá</p></td><td><p>3.567.230,00</p></td><td><p>5,1%</p></td><td><p>$ 48,00</p></td></tr><tr><td><p>8</p></td><td><p>Belarus</p></td><td><p>2.467.489,00</p></td><td><p>3,6%</p></td><td><p>$ 36,00</p></td></tr><tr><td><p>9</p></td><td><p>Espanha</p></td><td><p>2.216.340,00</p></td><td><p>3,2%</p></td><td><p>$ 56,00</p></td></tr><tr><td><p>10</p></td><td><p>Tunísia</p></td><td><p>1.860.564</p></td><td><p>2,70%</p></td><td><p>$ 44,00</p></td></tr><tr><td><p>11</p></td><td><p>China</p></td><td><p>1.571.835,00</p></td><td><p>2,3%</p></td><td><p>$ 67,00</p></td></tr><tr><td><p>12</p></td><td><p>Estados Unidos</p></td><td><p>1.006.925,00</p></td><td><p>1,5%</p></td><td><p>$ 188,00</p></td></tr><tr><td><p>13</p></td><td><p>Reino Unido</p></td><td><p>378.983</p></td><td><p>0,50%</p></td><td><p>$ 215,00</p></td></tr><tr><td><p>14</p></td><td><p>França</p></td><td><p>181.411</p></td><td><p>0,30%</p></td><td><p>$ 439,00</p></td></tr><tr><td><p>15</p></td><td><p>Bélgica</p></td><td><p>174.630,00</p></td><td><p>0,3%</p></td><td><p>$ 548,00</p></td></tr></table>
+|  | Países Exportadores | Volume (t) | Participação nas exportações mundiais | Preço FOB (US$/t) |
+| --- | --- | --- | --- | --- |
+|  | Mundo | 69.359.928,00 | 100,0% | $ 45,00 |
+| 1 | Índia | 12.787.679,00 | 18,4% | $ 18,00 |
+| 2 | Chile | 9.281.257,00 | 13,4% | $ 21,00 |
+| 3 | Austrália | 8.793.792,00 | 12,7% | $ 20,00 |
+| 4 | México | 7.115.312,00 | 10,3% | $ 17,00 |
+| 5 | Países Baixos | 4.462.152,00 | 6,4% | $ 71,00 |
+| 6 | Alemanha | 3.820.726,00 | 5,5% | $ 67,00 |
+| 7 | Canadá | 3.567.230,00 | 5,1% | $ 48,00 |
+| 8 | Belarus | 2.467.489,00 | 3,6% | $ 36,00 |
+| 9 | Espanha | 2.216.340,00 | 3,2% | $ 56,00 |
+| 10 | Tunísia | 1.860.564 | 2,70% | $ 44,00 |
+| 11 | China | 1.571.835,00 | 2,3% | $ 67,00 |
+| 12 | Estados Unidos | 1.006.925,00 | 1,5% | $ 188,00 |
+| 13 | Reino Unido | 378.983 | 0,50% | $ 215,00 |
+| 14 | França | 181.411 | 0,30% | $ 439,00 |
+| 15 | Bélgica | 174.630,00 | 0,3% | $ 548,00 |
 
 40\. Ambos conjuntos de dados mostram uma variedade de produtores e exportadores mundiais. O Chile, em específico, consta como 2º maior exportador de sal mundial. No entanto, ressalta-se que, tanto as informações sobre produtores, como as sobre exportadores referem-se a um escopo maior do produto que o produto sob análise no presente processo, englobando sal de mesa, desnaturado, cloreto de sódio puro, entre outros. Inclusive, esse fato explica, em parte, a grande variância de preços entre os exportadores mundiais.
 
@@ -257,7 +298,13 @@ Because the locations of the salt supplies are not often near consumers, transpo
 
 44\. Sobre eventuais alterações no mercado em relação a esse quesito, dada a natureza da presente avaliação simplificada sobre prorrogação ou não da suspensão por interesse público, constatou-se que, ao longo do primeiro processo de avaliação de interesse público, encerrou-se o contrato de fornecimento entre K+S e Unipar, fato que provocou alterações relevantes no mercado. Diante desse fato, e com a finalidade de observar esse efeito, foram verificadas as importações da NCM em análise desembaraçadas no Porto de Santos entre janeiro de 2015 e maio de 2019. Isso se justifica por ser o porto mais próximo à planta da Unipar, que é uma das maiores consumidoras brasileiras de sal grosso químico, além de ser uma das partes interessadas neste processo. A partir desses elementos, foram elaborados o quadro a seguir:
 
-<table><tr></tr><tr><td><p></p></td><td><p>jan</p></td><td><p>fev</p></td><td><p>mar</p></td><td><p>abr</p></td><td><p>mai</p></td><td><p>jun</p></td><td><p>jul</p></td><td><p>ago</p></td><td><p>set</p></td><td><p>out</p></td><td><p>nov</p></td><td><p>dez</p></td><td><p>Total</p></td></tr><tr><td><p>2015</p></td><td><p>54.300</p></td><td><p>54.600</p></td><td><p>50.540</p></td><td><p>0</p></td><td><p>52.700</p></td><td><p>52.655</p></td><td><p>103.305</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.330</p></td><td><p>51.000</p></td><td><p>50.360</p></td><td><p>519.790</p></td></tr><tr><td><p>2016</p></td><td><p>0</p></td><td><p>0</p></td><td><p>99.760</p></td><td><p>48.840</p></td><td><p>51.300</p></td><td><p>48.900</p></td><td><p>0</p></td><td><p>48.900</p></td><td><p>39.000</p></td><td><p>69.500</p></td><td><p>0</p></td><td><p>48.980</p></td><td><p>455.180</p></td></tr><tr><td><p>2017</p></td><td><p>51.500</p></td><td><p>0</p></td><td><p>100.450</p></td><td><p>0</p></td><td><p>51.500</p></td><td><p>48.700</p></td><td><p>0</p></td><td><p>0</p></td><td><p>51.500</p></td><td><p>52.160</p></td><td><p>48.950</p></td><td><p>0</p></td><td><p>404.760</p></td></tr><tr><td><p>2018</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>51.150</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>48.050</p></td><td><p>0</p></td><td><p>49.880</p></td><td><p>149.080</p></td></tr><tr><td><p>2019</p></td><td><p>51.850</p></td><td><p>101.075</p></td><td><p>0</p></td><td><p>53.315</p></td><td><p>50.650</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+|  | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2015 | 54.300 | 54.600 | 50.540 | 0 | 52.700 | 52.655 | 103.305 | 0 | 0 | 50.330 | 51.000 | 50.360 | 519.790 |
+| 2016 | 0 | 0 | 99.760 | 48.840 | 51.300 | 48.900 | 0 | 48.900 | 39.000 | 69.500 | 0 | 48.980 | 455.180 |
+| 2017 | 51.500 | 0 | 100.450 | 0 | 51.500 | 48.700 | 0 | 0 | 51.500 | 52.160 | 48.950 | 0 | 404.760 |
+| 2018 | 0 | 0 | 0 | 51.150 | 0 | 0 | 0 | 0 | 0 | 48.050 | 0 | 49.880 | 149.080 |
+| 2019 | 51.850 | 101.075 | 0 | 53.315 | 50.650 |  |  |  |  |  |  |  |  |
 
 45\. A partir dos números apresentados no quadro acima, percebe-se que, entre dezembro de 2017 e setembro de 2018, houve queda expressiva nas importações, causando uma redução de 63% na quantidade total importada do produto sob análise no ano de 2018 em relação a 2017. Em seguida, a partir de outubro de 2018, as importações parecem retomar o patamar que se verificava antes de dezembro de 2017.
 
@@ -331,7 +378,13 @@ c) Altamente concentrados: HHI acima de 2.500.
 
 71\. Dessa forma, tem-se as seguintes participações no mercado e índices para cada período da investigação:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Salinor</p></td><td><p>SDB</p></td><td><p>Braskem</p></td><td><p>Chile</p></td><td><p>Mercado Brasileiro</p></td><td><p>HHI</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>100,0%</p></td><td><p>4612,7</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>100,0%</p></td><td><p>4637,1</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>100,0%</p></td><td><p>4607,4</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>100,0%</p></td><td><p>4547,1</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>100,0%</p></td><td><p>4593,0</p></td></tr></table>
+| Período | Salinor | SDB | Braskem | Chile | Mercado Brasileiro | HHI |
+| --- | --- | --- | --- | --- | --- | --- |
+| P1 | [CONF] | [CONF] | [CONF] | [CONF] | 100,0% | 4612,7 |
+| P2 | [CONF] | [CONF] | [CONF] | [CONF] | 100,0% | 4637,1 |
+| P3 | [CONF] | [CONF] | [CONF] | [CONF] | 100,0% | 4607,4 |
+| P4 | [CONF] | [CONF] | [CONF] | [CONF] | 100,0% | 4547,1 |
+| P5 | [CONF] | [CONF] | [CONF] | [CONF] | 100,0% | 4593,0 |
 
 72\. Como é possível verificar, o mercado se manteve altamente concentrado ao longo de todo o período de investigação de dano, mantendo níveis bastante superiores a 2.500 pontos.
 
@@ -359,19 +412,43 @@ No economic substitutes or alternatives for salt exist in most applications. Cal
 
 80\. Conforme o disposto na Resolução Camex nº 74/2017, o consumo nacional aparente de sal grosso químico foi obtido com base no somatório das vendas da indústria doméstica, das vendas do outro produtor nacional no mercado interno, das importações brasileiras de sal grosso e na adição do consumo cativo do produtor nacional Braskem S.A.. Assim, obtém-se o quadro a seguir:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Vendas Outras Empresas</p></td><td><p>Importações Origem Investigada</p></td><td><p>Importações Outras Origens</p></td><td><p>Consumo Cativo</p></td><td><p>CNA</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td><td><p>-</p></td><td><p>100</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>106,6</p></td><td><p>24,5</p></td><td><p>122,4</p></td><td><p>-</p></td><td><p>125,8</p></td><td><p>118,8</p></td></tr><tr><td><p>P3</p></td><td><p>99,7</p></td><td><p>51,2</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>117,2</p></td><td><p>106,8</p></td></tr><tr><td><p>P4</p></td><td><p>99,2</p></td><td><p>-</p></td><td><p>102,2</p></td><td><p>-</p></td><td><p>120,1</p></td><td><p>108,4</p></td></tr><tr><td><p>P5</p></td><td><p>109,2</p></td><td><p>-</p></td><td><p>104,8</p></td><td><p>-</p></td><td><p>123,6</p></td><td><p>113,6</p></td></tr></table>
+| Período | Vendas Indústria Doméstica | Vendas Outras Empresas | Importações Origem Investigada | Importações Outras Origens | Consumo Cativo | CNA |
+| --- | --- | --- | --- | --- | --- | --- |
+| P1 | 100 | 100 | 100 | - | 100 | 100,0 |
+| P2 | 106,6 | 24,5 | 122,4 | - | 125,8 | 118,8 |
+| P3 | 99,7 | 51,2 | 100,0 | - | 117,2 | 106,8 |
+| P4 | 99,2 | - | 102,2 | - | 120,1 | 108,4 |
+| P5 | 109,2 | - | 104,8 | - | 123,6 | 113,6 |
 
 81\. Excluindo o consumo cativo da Braskem, tem-se o seguinte dimensionamento do mercado brasileiro de sal grosso químico:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Vendas Outro Produtor Nacional</p></td><td><p>Importações Origem Investigada</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td><td><p>-</p></td><td><p>100</p></td></tr><tr><td><p>P2</p></td><td><p>106,6</p></td><td><p>24,5</p></td><td><p>122,4</p></td><td><p>-</p></td><td><p>114,1</p></td></tr><tr><td><p>P3</p></td><td><p>99,7</p></td><td><p>51,2</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>99,8</p></td></tr><tr><td><p>P4</p></td><td><p>99,2</p></td><td><p>-</p></td><td><p>102,2</p></td><td><p>-</p></td><td><p>100,5</p></td></tr><tr><td><p>P5</p></td><td><p>109,2</p></td><td><p>-</p></td><td><p>104,8</p></td><td><p>-</p></td><td><p>106,9</p></td></tr></table>
+| Período | Vendas Indústria Doméstica | Vendas Outro Produtor Nacional | Importações Origem Investigada | Importações Outras Origens | Mercado Brasileiro |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100 | 100 | 100 | - | 100 |
+| P2 | 106,6 | 24,5 | 122,4 | - | 114,1 |
+| P3 | 99,7 | 51,2 | 100,0 | - | 99,8 |
+| P4 | 99,2 | - | 102,2 | - | 100,5 |
+| P5 | 109,2 | - | 104,8 | - | 106,9 |
 
 82\. No que se refere à produção, conforme o que consta na Resolução Camex nº 74/2017, foram considerados os volumes de produção de sal grosso para quaisquer finalidades, tendo em vista que o destino da produção é definido apenas a posteriori. Com isso, tem-se os seguintes dados de capacidade instalada, produção e grau de ocupação:
 
-<table><tr></tr><tr><td></td><td><p>Capacidade Instalada (t)</p></td><td><p>Produção (Sal grosso) (t)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P2</p></td><td><p>100,0</p></td><td><p>146,8</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P3</p></td><td><p>114,7</p></td><td><p>147,7</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P4</p></td><td><p>114,7</p></td><td><p>137,4</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P5</p></td><td><p>114,7</p></td><td><p>149,0</p></td><td><p>[CONF]</p></td></tr></table>
+|  | Capacidade Instalada (t) | Produção (Sal grosso) (t) | Grau de ocupação (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | [CONF] |
+| P2 | 100,0 | 146,8 | [CONF] |
+| P3 | 114,7 | 147,7 | [CONF] |
+| P4 | 114,7 | 137,4 | [CONF] |
+| P5 | 114,7 | 149,0 | [CONF] |
 
 83\. Acrescentam-se ainda as seguintes informações sobre estoque acumulado ao final de cada período analisado no intuito de analisar a completude de disponibilidade da oferta do produto:
 
-<table><tr></tr><tr><td></td><td><p>Estoque Final</p></td><td><p>Produção</p></td></tr><tr><td><p>P1</p></td><td><p>100,00</p></td><td><p>100,00</p></td></tr><tr><td><p>P2</p></td><td><p>389,8</p></td><td><p>146,8</p></td></tr><tr><td><p>P3</p></td><td><p>614,6</p></td><td><p>147,7</p></td></tr><tr><td><p>P4</p></td><td><p>701,2</p></td><td><p>137,4</p></td></tr><tr><td><p>P5</p></td><td><p>846,4</p></td><td><p>149,0</p></td></tr></table>
+|  | Estoque Final | Produção |
+| --- | --- | --- |
+| P1 | 100,00 | 100,00 |
+| P2 | 389,8 | 146,8 |
+| P3 | 614,6 | 147,7 |
+| P4 | 701,2 | 137,4 |
+| P5 | 846,4 | 149,0 |
 
 84\. Diante do exposto, com base nos dados da revisão, considerando a capacidade instalada, produção, grau de ocupação e o estoque acumulado ao final do período de investigação, que são as informações disponíveis no processo, há indícios de que a indústria doméstica seria capaz de atender, em termos de volume, a demanda do mercado brasileiro, num cenário de mercado em que a indústria doméstica opte pela integral produção de sal para finalidade química. No entanto, há que se reforçar que essa capacidade instalada é atualmente direcionada para todos os tipos de sal.
 

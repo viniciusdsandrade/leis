@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39779/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39779/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39779"
-sha256_texto: "c8692d23555e5ae1249d96457101aeddb9c016e1fb21594332e2b883fcda355c"
+sha256_texto: "d5bb909eb83e1b5ca157e238d93c1ecbb4e92f4351d1800f1bc04ac0e489f4f5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 4, de 27 de fevereiro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PONTA GROSSA, no uso da competência 
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>THIAGO BRANDES </p>    </td>    <td>    <p>010.004.149-30 </p>    </td>    <td>    <p>10940.720077/2013-66 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| THIAGO BRANDES | 010.004.149-30 | 10940.720077/2013-66 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

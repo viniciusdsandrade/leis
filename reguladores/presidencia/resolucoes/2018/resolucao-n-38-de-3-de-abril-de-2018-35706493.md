@@ -27,7 +27,21 @@ Aprovar o Anexo VII, da Resolução/CDR/INCRA/SR04/Nº 01/2014, que relaciona os
 
 **Art. 1º** Os Projetos de Assentamento abaixo relacionados consideram-se incluídos na prerrogativa constante da presente Resolução:
 
-<table><tr></tr><tr><td></td><td><p>PROJETO DE ASSENTAMENTO</p></td><td><p>MUNICÍPIO</p></td><td><p>Nº DE FAMÍLIAS</p></td><td><p>DATA DE CRIAÇÃO</p></td></tr><tr><td><p>01</p></td><td><p>PA JOSÉ MARTÍ</p></td><td><p>NIQUELÂNDIA</p></td><td><p>45</p></td><td><p>31/01/2007</p></td></tr><tr><td><p>02</p></td><td><p>PA NOVO HORIZONTE II</p></td><td><p>SÃO LUIS DO NORTE</p></td><td><p>52</p></td><td><p>19/07/2006</p></td></tr><tr><td><p>03</p></td><td><p>PA PRESENTE DE DEUS</p></td><td><p>GOIANÉSIA</p></td><td><p>136</p></td><td><p>22/02/2001</p></td></tr><tr><td><p>04</p></td><td><p>PA VITÓRIA</p></td><td><p>GOIANÉSIA</p></td><td><p>61</p></td><td><p>23/03/2005</p></td></tr><tr><td><p>05</p></td><td><p>PA FRANCISCO ROQUE DA CRUZ</p></td><td><p>FAZENDA NOVA</p></td><td><p>15</p></td><td><p>06/11/2007</p></td></tr><tr><td><p>06</p></td><td><p>PA ALBINO VIEIRA</p></td><td><p>JUSSARA/FAZENDA NOVA</p></td><td><p>47</p></td><td><p>14/03/2007</p></td></tr><tr><td><p>07</p></td><td><p>PA BOM JESUS DO ARAGUAIA</p></td><td><p>SANTA FÉ DE GOIÁS/JUSSARA</p></td><td><p>32</p></td><td><p>25/05/2005</p></td></tr><tr><td><p>08</p></td><td><p>PA SÃO JOSÉ DO ROSÁRIO</p></td><td><p>JAUPACI</p></td><td><p>07</p></td><td><p>01/11/2005</p></td></tr><tr><td><p>09</p></td><td><p>PA PADRE GALILEU MARTINS</p></td><td><p>JAUPACI</p></td><td><p>43</p></td><td><p>18/11/2005</p></td></tr><tr><td><p>10</p></td><td><p>PA PADRE NILO</p></td><td><p>IPORÁ</p></td><td><p>34</p></td><td><p>28/08/2007</p></td></tr><tr><td><p>11</p></td><td><p>PA LIBERDADE</p></td><td><p>ITAPIRAPUÃ</p></td><td><p>55</p></td><td><p>22/12/2006</p></td></tr><tr><td><p>12</p></td><td><p>PA IRMÃ ODÍLIA</p></td><td><p>BURITI DE GOIÁS</p></td><td><p>08</p></td><td><p>28/07/2009</p></td></tr><tr><td><p>13</p></td><td><p>PA DOM HELDER CÂMARA</p></td><td><p>ITABERAÍ</p></td><td><p>08</p></td><td><p>30/08/2004</p></td></tr></table>
+|  | PROJETO DE ASSENTAMENTO | MUNICÍPIO | Nº DE FAMÍLIAS | DATA DE CRIAÇÃO |
+| --- | --- | --- | --- | --- |
+| 01 | PA JOSÉ MARTÍ | NIQUELÂNDIA | 45 | 31/01/2007 |
+| 02 | PA NOVO HORIZONTE II | SÃO LUIS DO NORTE | 52 | 19/07/2006 |
+| 03 | PA PRESENTE DE DEUS | GOIANÉSIA | 136 | 22/02/2001 |
+| 04 | PA VITÓRIA | GOIANÉSIA | 61 | 23/03/2005 |
+| 05 | PA FRANCISCO ROQUE DA CRUZ | FAZENDA NOVA | 15 | 06/11/2007 |
+| 06 | PA ALBINO VIEIRA | JUSSARA/FAZENDA NOVA | 47 | 14/03/2007 |
+| 07 | PA BOM JESUS DO ARAGUAIA | SANTA FÉ DE GOIÁS/JUSSARA | 32 | 25/05/2005 |
+| 08 | PA SÃO JOSÉ DO ROSÁRIO | JAUPACI | 07 | 01/11/2005 |
+| 09 | PA PADRE GALILEU MARTINS | JAUPACI | 43 | 18/11/2005 |
+| 10 | PA PADRE NILO | IPORÁ | 34 | 28/08/2007 |
+| 11 | PA LIBERDADE | ITAPIRAPUÃ | 55 | 22/12/2006 |
+| 12 | PA IRMÃ ODÍLIA | BURITI DE GOIÁS | 08 | 28/07/2009 |
+| 13 | PA DOM HELDER CÂMARA | ITABERAÍ | 08 | 30/08/2004 |
 
 **Art. 2º** O presente Anexo VII passa a se considerar parte integrante da Resolução/CDR/INCRA/SR04/Nº 01/2014, sendo vinculado, em todos os efeitos, ao normativo principal.
 

@@ -21,7 +21,13 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 PRORROGAR por 02 (dois) anos, a validade do Concurso Público para provimento de vagas de cargos na Carreira de Magistério Superior, objeto do Edital n° 038 de 24/04/2019, publicado no DOU em 25/04/2019, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portarias de Homologação</p></td>      <td rowspan="1" colspan="1"><p>Edital Nº 2/2021*</p></td>      <td rowspan="1" colspan="2"><p>Prorrogação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IEAA</p></td>      <td rowspan="1" colspan="1"><p>Extensão Rural e Economia Rural</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2.871/2019</p></td>      <td rowspan="1" colspan="1"><p>07/07/2022</p></td>      <td rowspan="1" colspan="1"><p>07/07/2022</p></td>      <td rowspan="1" colspan="1"><p>07/07/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IEAA</p></td>      <td rowspan="1" colspan="1"><p>Teorias e Fundamentos da Educação: Políticas Públicas; Legislação do Ensino; Currículo, Didática e Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2.568/2019</p></td>      <td rowspan="1" colspan="1"><p>29/05/2022</p></td>      <td rowspan="1" colspan="1"><p>29/05/2022</p></td>      <td rowspan="1" colspan="1"><p>29/05/2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Área de Conhecimento</td><td>Portarias de Homologação</td><td>Edital Nº 2/2021*</td><td colspan="2">Prorrogação</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>Prazo de validade (inicial)</td><td>Prazo de validade (final)</td></tr>
+<tr><td>IEAA</td><td>Extensão Rural e Economia Rural</td><td>Portaria nº 2.871/2019</td><td>07/07/2022</td><td>07/07/2022</td><td>07/07/2024</td></tr>
+<tr><td>IEAA</td><td>Teorias e Fundamentos da Educação: Políticas Públicas; Legislação do Ensino; Currículo, Didática e Avaliação</td><td>Portaria nº 2.568/2019</td><td>29/05/2022</td><td>29/05/2022</td><td>29/05/2024</td></tr>
+</table>
 
 \*Prazo final previsto no Edital nº 2, de 12/02/2021, que publicou novos prazos de validade dos editais de concurso público, publicado no DOU em 18/02/2021.
 

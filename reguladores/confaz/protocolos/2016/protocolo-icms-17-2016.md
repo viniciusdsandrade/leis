@@ -37,7 +37,19 @@ II - o Anexo Único:
 
 "ANEXO ÚNICO
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>CEST</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>11.001.00</p> </td> <td> <p>2828.90.11<br> 2828.90.19<br> 3206.41.00<br> 3808.94.19</p> </td> <td> <p>Água sanitária, branqueador e outros alvejantes</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>11.002.00</p> </td> <td> <p>3401.20.90</p> </td> <td> <p>Sabões em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>11.003.00</p> </td> <td> <p>3401.20.90</p> </td> <td> <p>Sabões líquidos para lavar roupas</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>11.004.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>11.005.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes líquidos, exceto para lavar roupa</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>11.006.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergente líquido para lavar roupa</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>11.007.00</p> </td> <td> <p>3402</p> </td> <td> <p>Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 3401 e os produtos descritos nos itens 4 e 5; em embalagem de conteúdo inferior ou igual a50 litrosou50 kg</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>11.008.00</p> </td> <td> <p>3809.91.90</p> </td> <td> <p>Amaciante/suavizante</p> </td> </tr><tr><td> <p>9.0</p> </td> <td> <p>11.009.00</p> </td> <td> <p>3924.10.00<br> 3924.90.00<br> 6805.30.10<br> 6805.30.90</p> </td> <td> <p>Esponjas para limpeza</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>11.010.00</p> </td> <td> <p>2207</p> <p>2208.90.00</p> </td> <td> <p>Álcool etílico para limpeza</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>11.011.00</p> </td> <td> <p>7323.10.00</p> </td> <td> <p>Esponjas e palhas de aço; esponjas para limpeza, polimento ou uso semelhantes; todas de uso doméstico.</p> </td> </tr></tbody></table>
+| **ITEM** | **CEST** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- | --- |
+| 1.0 | 11.001.00 | 2828.90.11<br>2828.90.19<br>3206.41.00<br>3808.94.19 | Água sanitária, branqueador e outros alvejantes |
+| 2.0 | 11.002.00 | 3401.20.90 | Sabões em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas |
+| 3.0 | 11.003.00 | 3401.20.90 | Sabões líquidos para lavar roupas |
+| 4.0 | 11.004.00 | 3402.20.00 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes |
+| 5.0 | 11.005.00 | 3402.20.00 | Detergentes líquidos, exceto para lavar roupa |
+| 6.0 | 11.006.00 | 3402.20.00 | Detergente líquido para lavar roupa |
+| 7.0 | 11.007.00 | 3402 | Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 3401 e os produtos descritos nos itens 4 e 5; em embalagem de conteúdo inferior ou igual a50 litrosou50 kg |
+| 8.0 | 11.008.00 | 3809.91.90 | Amaciante/suavizante |
+| 9.0 | 11.009.00 | 3924.10.00<br>3924.90.00<br>6805.30.10<br>6805.30.90 | Esponjas para limpeza |
+| 10.0 | 11.010.00 | 2207<br>2208.90.00 | Álcool etílico para limpeza |
+| 11.0 | 11.011.00 | 7323.10.00 | Esponjas e palhas de aço; esponjas para limpeza, polimento ou uso semelhantes; todas de uso doméstico. |
 
 ".
 

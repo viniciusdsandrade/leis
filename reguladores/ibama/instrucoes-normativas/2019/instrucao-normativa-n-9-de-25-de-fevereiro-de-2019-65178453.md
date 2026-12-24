@@ -249,7 +249,9 @@ b) Apresentação, quando for o caso, de dados secundários em complementação 
 
 ## ANEXO IV — QUADRO 1: MODELO DE CRONOGRAMA DE EXECUÇÃO DA SUPRESSÃO DE VEGETAÇÃO NA ÁREA DE APLICAÇÃO DA LEI FEDERAL N° 11.428, de 2006
 
-<table><tr></tr><tr><td><p>ETAPA/SUBETAPA</p></td><td><p>ANO</p></td><td><p>DATA OU PERÍODO DE EXECUÇÃO</p></td></tr><tr><td></td><td></td><td><p>Jan</p></td><td><p>Fev</p></td><td><p>Mar</p></td><td><p>Abr</p></td><td><p>Mai</p></td><td><p>Jun</p></td><td><p>Jul</p></td><td><p>Ago</p></td><td><p>Set</p></td><td><p>Out</p></td><td><p>Nov</p></td><td><p>Dez</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| ETAPA/SUBETAPA | ANO | DATA OU PERÍODO DE EXECUÇÃO |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Jan | Fev | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 
 ## ANEXO V — MODELO DO DOCUMENTO DE EMISSÃO DE ANUÊNCIA PRÉVIA À SUPRESSÃO DE VEGETAÇÃO NA ÁREA DE APLICAÇÃO DA LEI FEDERAL N° 11.428, de 2006
 

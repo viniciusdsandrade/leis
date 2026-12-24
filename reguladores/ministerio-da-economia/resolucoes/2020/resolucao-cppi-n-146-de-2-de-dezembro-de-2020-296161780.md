@@ -41,4 +41,6 @@ Secretária Especial do Programa de Parcerias de Investimentos
 
 CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de Publicação do Edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rumo Malha Oeste S.A., pertencente à antiga Rede Ferroviária Federal S.A.</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2023</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de Publicação do Edital | Estimativa de leilão |
+| --- | --- | --- |
+| Rumo Malha Oeste S.A., pertencente à antiga Rede Ferroviária Federal S.A. | 4º trimestre de 2022 | 1º trimestre de 2023 |

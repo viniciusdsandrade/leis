@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3453/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3453/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3453"
-sha256_texto: "d912241e5508ab1a94caf1a67819ac036c6f88c44480cf98b02a63ceb1a3792d"
+sha256_texto: "8e6a2a3502878526665ee2f01d390125935f0d9b7028c99c06db1de8ce3851bb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 7, de 18 de fevereiro de 2004
@@ -27,6 +27,9 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL, no uso da competência subdelegada pel
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 03754650000110 Guarda Velha De 671 a 1000 2208.40.00 Q 03754650000110 Original Brasil De 671 a 1000 2208.40.00 Q
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>       </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>    <td>    <p>CAPACIDADE<br>    (mililitros)</p>       </td>    <td>    <p>CÓDIGO    TIPI</p>      </td>    <td>    <p>ENQUADRAMENTO<br>    (letra)</p>       </td>    </tr>   <tr>    <td>    <p>03754650000110</p>      </td>    <td>    <p>Guarda    Velha</p>       </td>    <td>    <p>De 671 a    1000</p>      </td>    <td>    <p>2208.40.00</p>      </td>    <td>     <p>Q</p>      </td>    </tr>   <tr>    <td>    <p>03754650000110</p>      </td>    <td>     <p>Original    Brasil</p>      </td>    <td>    <p>De 671 a    1000</p>      </td>    <td>    <p>2208.40.00</p>       </td>    <td>    <p>Q</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE<br>(mililitros) | CÓDIGO TIPI | ENQUADRAMENTO<br>(letra) |
+| --- | --- | --- | --- | --- |
+| 03754650000110 | Guarda Velha | De 671 a 1000 | 2208.40.00 | Q |
+| 03754650000110 | Original Brasil | De 671 a 1000 | 2208.40.00 | Q |
 
 PAULO RICARDO DE SOUZA CARDOSO

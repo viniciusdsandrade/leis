@@ -31,7 +31,14 @@ CONVÊNIO
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="4"> <p>55</p> </td> <td rowspan="4"> <p>Imunoglobulina Humana</p> </td> <td rowspan="4"> <p>3504.00.90</p> </td> <td> <p>Imunoglobulina Humana 0,5 g- injetável - (por frasco)</p> </td> <td rowspan="4"> <p>3002.12.35</p> </td> </tr><tr><td> <p>Imunoglobulina Humana 2,5 g - injetável - (por frasco)</p> </td> </tr><tr><td> <p>Imunoglobulina Humana 5,0 g - injetável - (por frasco)</p> </td> </tr><tr><td> <p>Imunoglobulina Humana 1,0 g - injetável - (por frasco)</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="4">55</td><td rowspan="4">Imunoglobulina Humana</td><td rowspan="4">3504.00.90</td><td>Imunoglobulina Humana 0,5 g- injetável - (por frasco)</td><td rowspan="4">3002.12.35</td></tr>
+<tr><td>Imunoglobulina Humana 2,5 g - injetável - (por frasco)</td></tr>
+<tr><td>Imunoglobulina Humana 5,0 g - injetável - (por frasco)</td></tr>
+<tr><td>Imunoglobulina Humana 1,0 g - injetável - (por frasco)</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +46,13 @@ CONVÊNIO
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="3"> <p>277</p> </td> <td rowspan="3"> <p>Succinato de metoprolol</p> </td> <td rowspan="3"> <p>2922.19.89</p> </td> <td> <p>Succinato de metoprolol - 25mg comprimido liberação prolongada</p> </td> <td rowspan="3"> <p>3004.90.39</p> </td> </tr><tr><td> <p>Succinato de metoprolol - 50mg comprimido liberação prolongada</p> </td> </tr><tr><td> <p>Succinato de metoprolol - 100mg comprimido liberação prolongada</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="3">277</td><td rowspan="3">Succinato de metoprolol</td><td rowspan="3">2922.19.89</td><td>Succinato de metoprolol - 25mg comprimido liberação prolongada</td><td rowspan="3">3004.90.39</td></tr>
+<tr><td>Succinato de metoprolol - 50mg comprimido liberação prolongada</td></tr>
+<tr><td>Succinato de metoprolol - 100mg comprimido liberação prolongada</td></tr>
+</table>
 
 ”.
 

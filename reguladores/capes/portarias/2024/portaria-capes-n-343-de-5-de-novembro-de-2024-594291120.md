@@ -25,7 +25,12 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 "Art. 3º Os prazos de tramitação serão disciplinados de acordo com o calendário a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão</p></td>      <td rowspan="1" colspan="1"><p>até 20/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise da área de avaliação</p></td>      <td rowspan="1" colspan="1"><p>até 27/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação do resultado</p></td>      <td rowspan="1" colspan="1"><p>até 24/03/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconsideração</p></td>      <td rowspan="1" colspan="1"><p>20 dias a contar da data de publicação do resultado</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data |
+| --- | --- |
+| Submissão | até 20/12/2024 |
+| Análise da área de avaliação | até 27/02/2025 |
+| Divulgação do resultado | até 24/03/2025 |
+| Reconsideração | 20 dias a contar da data de publicação do resultado |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação
 

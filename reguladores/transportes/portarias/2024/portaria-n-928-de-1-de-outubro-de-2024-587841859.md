@@ -41,4 +41,6 @@ VIVIANE ESSE
 
 ANEXO I NOVA CERTIFICAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>BR</p></td>      <td rowspan="1" colspan="1"><p>KM</p></td>      <td rowspan="1" colspan="1"><p>CIDADE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>VALIDADE</p></td>      <td rowspan="1" colspan="1"><p>RESSALVAS</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comercial Buffon Combustíveis e Transportes Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Posto Buffon 34</p></td>      <td rowspan="1" colspan="1"><p>93.489.243/0034-84</p></td>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>82+</p><p>780m</p></td>      <td rowspan="1" colspan="1"><p>Osório</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>2028</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>*****</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL | NOME FANTASIA | CNPJ | BR | KM | CIDADE | UF | VALIDADE | RESSALVAS | NOTA TÉCNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Comercial Buffon Combustíveis e Transportes Ltda. | Posto Buffon 34 | 93.489.243/0034-84 | 101 | 82+<br>780m | Osório | RS | 2028 | Não | \*\*\*\*\* |

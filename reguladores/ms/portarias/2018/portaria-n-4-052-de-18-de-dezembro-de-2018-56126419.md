@@ -39,4 +39,88 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>Coruripe</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td></tr><tr><td><p>AM</p></td><td><p>130353</p></td><td><p>Presidente Figueiredo</p></td></tr><tr><td><p>AM</p></td><td><p>130356</p></td><td><p>Rio Preto da Eva</p></td></tr><tr><td><p>BA</p></td><td><p>290490</p></td><td><p>Cachoeira</p></td></tr><tr><td><p>BA</p></td><td><p>290580</p></td><td><p>Camamu</p></td></tr><tr><td><p>BA</p></td><td><p>291770</p></td><td><p>Jaguarari</p></td></tr><tr><td><p>BA</p></td><td><p>292950</p></td><td><p>São Sebastião do Passé</p></td></tr><tr><td><p>BA</p></td><td><p>293320</p></td><td><p>Vera Cruz</p></td></tr><tr><td><p>CE</p></td><td><p>230850</p></td><td><p>Mombaça</p></td></tr><tr><td><p>ES</p></td><td><p>320190</p></td><td><p>Domingos Martins</p></td></tr><tr><td><p>ES</p></td><td><p>320230</p></td><td><p>Guaçuí</p></td></tr><tr><td><p>GO</p></td><td><p>520465</p></td><td><p>Campinaçu</p></td></tr><tr><td><p>GO</p></td><td><p>520549</p></td><td><p>Cidade Ocidental</p></td></tr><tr><td><p>MA</p></td><td><p>210095</p></td><td><p>Arame</p></td></tr><tr><td><p>MA</p></td><td><p>210210</p></td><td><p>Brejo</p></td></tr><tr><td><p>MA</p></td><td><p>210945</p></td><td><p>Raposa</p></td></tr><tr><td><p>MA</p></td><td><p>211050</p></td><td><p>São Bento</p></td></tr><tr><td><p>MA</p></td><td><p>211070</p></td><td><p>São Domingos do Maranhão</p></td></tr><tr><td><p>MA</p></td><td><p>211250</p></td><td><p>Tutóia</p></td></tr><tr><td><p>MG</p></td><td><p>310945</p></td><td><p>Cabeceira Grande</p></td></tr><tr><td><p>MG</p></td><td><p>311800</p></td><td><p>Congonhas</p></td></tr><tr><td><p>MG</p></td><td><p>312270</p></td><td><p>Dom Silvério</p></td></tr><tr><td><p>MG</p></td><td><p>313900</p></td><td><p>Machado</p></td></tr><tr><td><p>MG</p></td><td><p>314070</p></td><td><p>Mateus Leme</p></td></tr><tr><td><p>MG</p></td><td><p>314590</p></td><td><p>Ouro Branco</p></td></tr><tr><td><p>MG</p></td><td><p>315200</p></td><td><p>Pompéu</p></td></tr><tr><td><p>MG</p></td><td><p>315600</p></td><td><p>Rio Vermelho</p></td></tr><tr><td><p>MG</p></td><td><p>316620</p></td><td><p>Senhora dos Remédios</p></td></tr><tr><td><p>MS</p></td><td><p>500330</p></td><td><p>Coxim</p></td></tr><tr><td><p>MT</p></td><td><p>510530</p></td><td><p>Luciara</p></td></tr><tr><td><p>MT</p></td><td><p>510642</p></td><td><p>Peixoto de Azevedo</p></td></tr><tr><td><p>PA</p></td><td><p>150195</p></td><td><p>Cachoeira do Piriá</p></td></tr><tr><td><p>PA</p></td><td><p>150260</p></td><td><p>Colares</p></td></tr><tr><td><p>PA</p></td><td><p>150275</p></td><td><p>Concórdia do Pará</p></td></tr><tr><td><p>PA</p></td><td><p>150280</p></td><td><p>Curralinho</p></td></tr><tr><td><p>PA</p></td><td><p>150310</p></td><td><p>Gurupá</p></td></tr><tr><td><p>PA</p></td><td><p>150490</p></td><td><p>Muaná</p></td></tr><tr><td><p>PA</p></td><td><p>150548</p></td><td><p>Pacajá</p></td></tr><tr><td><p>PA</p></td><td><p>150619</p></td><td><p>Rurópolis</p></td></tr><tr><td><p>PA</p></td><td><p>150620</p></td><td><p>Salinópolis</p></td></tr><tr><td><p>PA</p></td><td><p>150670</p></td><td><p>Santana do Araguaia</p></td></tr><tr><td><p>PB</p></td><td><p>251390</p></td><td><p>São Bento</p></td></tr><tr><td><p>PB</p></td><td><p>250070</p></td><td><p>São João do Rio do Peixe</p></td></tr><tr><td><p>PB</p></td><td><p>251690</p></td><td><p>Uiraúna</p></td></tr><tr><td><p>PE</p></td><td><p>260040</p></td><td><p>Água Preta</p></td></tr><tr><td><p>PE</p></td><td><p>260070</p></td><td><p>Aliança</p></td></tr><tr><td><p>PE</p></td><td><p>260170</p></td><td><p>Belo Jardim</p></td></tr><tr><td><p>PE</p></td><td><p>261000</p></td><td><p>Palmares</p></td></tr><tr><td><p>PE</p></td><td><p>261180</p></td><td><p>Ribeirão</p></td></tr><tr><td><p>PE</p></td><td><p>261410</p></td><td><p>Sertânia</p></td></tr><tr><td><p>PI</p></td><td><p>220540</p></td><td><p>Joaquim Pires</p></td></tr><tr><td><p>PI</p></td><td><p>220620</p></td><td><p>Miguel Alves</p></td></tr><tr><td><p>PI</p></td><td><p>220665</p></td><td><p>Morro Cabeça no Tempo</p></td></tr><tr><td><p>PI</p></td><td><p>220730</p></td><td><p>Paes Landim</p></td></tr><tr><td><p>PI</p></td><td><p>220885</p></td><td><p>Riacho Frio</p></td></tr><tr><td><p>PI</p></td><td><p>220970</p></td><td><p>São Francisco do Piauí</p></td></tr><tr><td><p>PI</p></td><td><p>221170</p></td><td><p>Wall Ferraz</p></td></tr><tr><td><p>PR</p></td><td><p>411070</p></td><td><p>Irati</p></td></tr><tr><td><p>PR</p></td><td><p>411420</p></td><td><p>Mandaguari</p></td></tr><tr><td><p>PR</p></td><td><p>412060</p></td><td><p>Prudentópolis</p></td></tr><tr><td><p>PR</p></td><td><p>412710</p></td><td><p>Telêmaco Borba</p></td></tr><tr><td><p>RJ</p></td><td><p>330020</p></td><td><p>Araruama</p></td></tr><tr><td><p>RJ</p></td><td><p>330480</p></td><td><p>São Fidélis</p></td></tr><tr><td><p>RN</p></td><td><p>240060</p></td><td><p>Almino Afonso</p></td></tr><tr><td><p>RN</p></td><td><p>240250</p></td><td><p>Carnaubais</p></td></tr><tr><td><p>RN</p></td><td><p>240280</p></td><td><p>Coronel Ezequiel</p></td></tr><tr><td><p>RN</p></td><td><p>240310</p></td><td><p>Currais Novos</p></td></tr><tr><td><p>RN</p></td><td><p>240580</p></td><td><p>João Câmara</p></td></tr><tr><td><p>RN</p></td><td><p>240720</p></td><td><p>Macau</p></td></tr><tr><td><p>RO</p></td><td><p>110028</p></td><td><p>Rolim de Moura</p></td></tr><tr><td><p>RS</p></td><td><p>430468</p></td><td><p>Capela de Santana</p></td></tr><tr><td><p>RS</p></td><td><p>430910</p></td><td><p>Gramado</p></td></tr><tr><td><p>RS</p></td><td><p>431760</p></td><td><p>Santo Antônio da Patrulha</p></td></tr><tr><td><p>SC</p></td><td><p>421130</p></td><td><p>Navegantes</p></td></tr><tr><td><p>SC</p></td><td><p>421720</p></td><td><p>São Miguel do Oeste</p></td></tr><tr><td><p>SE</p></td><td><p>280710</p></td><td><p>Simão Dias</p></td></tr><tr><td><p>SP</p></td><td><p>350700</p></td><td><p>Boituva</p></td></tr><tr><td><p>SP</p></td><td><p>352040</p></td><td><p>Ilhabela</p></td></tr><tr><td><p>SP</p></td><td><p>354130</p></td><td><p>Presidente Epitácio</p></td></tr><tr><td><p>SP</p></td><td><p>354150</p></td><td><p>Presidente Venceslau</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>Rio Grande da Serra</p></td></tr><tr><td><p>SP</p></td><td><p>355450</p></td><td><p>Tietê</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AL | 270230 | Coruripe |
+| AM | 130270 | Manicoré |
+| AM | 130353 | Presidente Figueiredo |
+| AM | 130356 | Rio Preto da Eva |
+| BA | 290490 | Cachoeira |
+| BA | 290580 | Camamu |
+| BA | 291770 | Jaguarari |
+| BA | 292950 | São Sebastião do Passé |
+| BA | 293320 | Vera Cruz |
+| CE | 230850 | Mombaça |
+| ES | 320190 | Domingos Martins |
+| ES | 320230 | Guaçuí |
+| GO | 520465 | Campinaçu |
+| GO | 520549 | Cidade Ocidental |
+| MA | 210095 | Arame |
+| MA | 210210 | Brejo |
+| MA | 210945 | Raposa |
+| MA | 211050 | São Bento |
+| MA | 211070 | São Domingos do Maranhão |
+| MA | 211250 | Tutóia |
+| MG | 310945 | Cabeceira Grande |
+| MG | 311800 | Congonhas |
+| MG | 312270 | Dom Silvério |
+| MG | 313900 | Machado |
+| MG | 314070 | Mateus Leme |
+| MG | 314590 | Ouro Branco |
+| MG | 315200 | Pompéu |
+| MG | 315600 | Rio Vermelho |
+| MG | 316620 | Senhora dos Remédios |
+| MS | 500330 | Coxim |
+| MT | 510530 | Luciara |
+| MT | 510642 | Peixoto de Azevedo |
+| PA | 150195 | Cachoeira do Piriá |
+| PA | 150260 | Colares |
+| PA | 150275 | Concórdia do Pará |
+| PA | 150280 | Curralinho |
+| PA | 150310 | Gurupá |
+| PA | 150490 | Muaná |
+| PA | 150548 | Pacajá |
+| PA | 150619 | Rurópolis |
+| PA | 150620 | Salinópolis |
+| PA | 150670 | Santana do Araguaia |
+| PB | 251390 | São Bento |
+| PB | 250070 | São João do Rio do Peixe |
+| PB | 251690 | Uiraúna |
+| PE | 260040 | Água Preta |
+| PE | 260070 | Aliança |
+| PE | 260170 | Belo Jardim |
+| PE | 261000 | Palmares |
+| PE | 261180 | Ribeirão |
+| PE | 261410 | Sertânia |
+| PI | 220540 | Joaquim Pires |
+| PI | 220620 | Miguel Alves |
+| PI | 220665 | Morro Cabeça no Tempo |
+| PI | 220730 | Paes Landim |
+| PI | 220885 | Riacho Frio |
+| PI | 220970 | São Francisco do Piauí |
+| PI | 221170 | Wall Ferraz |
+| PR | 411070 | Irati |
+| PR | 411420 | Mandaguari |
+| PR | 412060 | Prudentópolis |
+| PR | 412710 | Telêmaco Borba |
+| RJ | 330020 | Araruama |
+| RJ | 330480 | São Fidélis |
+| RN | 240060 | Almino Afonso |
+| RN | 240250 | Carnaubais |
+| RN | 240280 | Coronel Ezequiel |
+| RN | 240310 | Currais Novos |
+| RN | 240580 | João Câmara |
+| RN | 240720 | Macau |
+| RO | 110028 | Rolim de Moura |
+| RS | 430468 | Capela de Santana |
+| RS | 430910 | Gramado |
+| RS | 431760 | Santo Antônio da Patrulha |
+| SC | 421130 | Navegantes |
+| SC | 421720 | São Miguel do Oeste |
+| SE | 280710 | Simão Dias |
+| SP | 350700 | Boituva |
+| SP | 352040 | Ilhabela |
+| SP | 354130 | Presidente Epitácio |
+| SP | 354150 | Presidente Venceslau |
+| SP | 354410 | Rio Grande da Serra |
+| SP | 355450 | Tietê |

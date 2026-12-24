@@ -33,4 +33,16 @@ ANTÔNIO LEITE DOS SANTOS FILHO
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS INFERIORES A DECRETO REVOGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2003</p></td>      <td rowspan="1" colspan="1"><p>Resolução 1/CGTI, de 28/08/2003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2004</p></td>      <td rowspan="1" colspan="1"><p>Resolução 13/DIREX, de 23/11/2004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 7/DG, de 01/06/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 12/DG, de 09/11/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2010</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 20, de 26/10/2010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 8/DG, de 24/06/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Portaria 1515/DG, de 24/08/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2188, de 27/11/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 797/2017/ASSAD/GAB - DG/DNIT SEDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 13/COLEG, de 12/09/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa nº 29/2020/DNIT Sede, de 21/09/2020</p></td>     </tr>    </tbody>   </table>
+| Ano | Normativo |
+| --- | --- |
+| 2003 | Resolução 1/CGTI, de 28/08/2003 |
+| 2004 | Resolução 13/DIREX, de 23/11/2004 |
+| 2006 | Instrução de Serviço 7/DG, de 01/06/2006 |
+| 2006 | Instrução de Serviço 12/DG, de 09/11/2006 |
+| 2010 | Instrução de Serviço nº 20, de 26/10/2010 |
+| 2013 | Instrução de Serviço 8/DG, de 24/06/2013 |
+| 2016 | Portaria 1515/DG, de 24/08/2016 |
+| 2017 | Portaria nº 2188, de 27/11/2017 |
+| 2017 | Memorando-Circular 797/2017/ASSAD/GAB - DG/DNIT SEDE |
+| 2018 | Instrução de Serviço 13/COLEG, de 12/09/2018 |
+| 2020 | Instrução Normativa nº 29/2020/DNIT Sede, de 21/09/2020 |

@@ -59,4 +59,8 @@ NELSON TEICH
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RN</p></td><td><p>ANGICOS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ANGICOS - RN</p></td><td><p>11820900000120005</p></td><td><p>71210006</p></td><td><p>249.664,00</p></td><td><p>249.664,00</p></td><td><p>10301501985817004</p></td></tr><tr><td><p>RN</p></td><td><p>UPANEMA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11843482000120001</p></td><td><p>71210006</p></td><td><p>449.979,00</p></td><td><p>449.979,00</p></td><td><p>10301501985817004</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>699.643,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | ANGICOS | FUNDO MUNICIPAL DE SAUDE DE ANGICOS - RN | 11820900000120005 | 71210006 | 249.664,00 | 249.664,00 | 10301501985817004 |
+| RN | UPANEMA | FUNDO MUNICIPAL DE SAUDE | 11843482000120001 | 71210006 | 449.979,00 | 449.979,00 | 10301501985817004 |
+| TOTAL | 2 PROPOSTAS |  | 699.643,00 |  |  |  |  |

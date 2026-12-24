@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58108/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58108/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58108"
-sha256_texto: "d6c2de59e6794e274acb243d316bd4d245d3a65b6d3586bc881ea79210b4cf09"
+sha256_texto: "f8051a73623c79e008a413a643c3c1c2a5835f1256cf9f7ccdea3f923d1efe26"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 88, de 7 de novembro de 2014
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA RECEI
 
 **Art. 1º** CANCELADAS, por motivo de multiplicidade no Cadastro de Pessoas Físicas – CPF, as inscrições:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome  			contribuinte   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>100.676.959-57</p>  		</td>  		<td>  			<p>Hernane  			de Araujo Lima</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>029.566.802-42</p>  		</td>  		<td>  			<p>Hernane  			de Araujo Lima</p>  		</td>  	</tr>  </table>
+| CPF | Nome contribuinte |
+| --- | --- |
+| 100.676.959-57 | Hernane de Araujo Lima |
+| 029.566.802-42 | Hernane de Araujo Lima |
 
 **Art. 2º** Permanece ativa para o contribuinte a inscrição do CPF nº 873.673.511-68.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57366/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57366/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57366"
-sha256_texto: "a0a46447961d8303a32079be0e3967edc1752ed93af00c326c4294e9a7188420"
+sha256_texto: "cd5a09d47cd8bec993091e5f1485df6234f8b446fff5a659ebdfb25dba8c1e3c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 137, de 30 de setembro de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123 / 2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94 / 2011.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Pessoa  				Jurídica</p>  			</td>  			<td>  				<p>CNPJ  				N.º</p>  			</td>  			<td>  				<p>Data  				de início dos Efeitos da Exclusão</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>IRENE  				DA SILVA LEITE 43573622020</p>  			</td>  			<td>  				<p>14.924.303/0001-05</p>  			</td>  			<td>  				<p>01/09/2012</p>  			</td>  		</tr>  	</table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| IRENE DA SILVA LEITE 43573622020 | 14.924.303/0001-05 | 01/09/2012 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinamento constante no art. 75 da Resolução CGSN nº 94 / 2011.
 

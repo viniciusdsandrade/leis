@@ -31,4 +31,6 @@ MARTIM RAMOS CAVALCANTI
 
 Lista de imóveis
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENDEREÇO</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>ÁREA (M²)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>Avenida Prefeito Waldemar Vieira, S/N</p></td>      <td rowspan="1" colspan="1"><p>172.449- 2º RI - Florianópolis/SC</p></td>      <td rowspan="1" colspan="1"><p>Terreno em acrescido de marinha</p></td>      <td rowspan="1" colspan="1"><p>1.298.630,813</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENDEREÇO | MATRÍCULA | TIPO | ÁREA (M²) |
+| --- | --- | --- | --- | --- | --- |
+| SC | Florianópolis | Avenida Prefeito Waldemar Vieira, S/N | 172.449- 2º RI - Florianópolis/SC | Terreno em acrescido de marinha | 1.298.630,813 |

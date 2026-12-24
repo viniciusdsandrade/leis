@@ -37,10 +37,24 @@ CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
 A) ASSISTÊNCIA DIRETA E IMEDIATA À SECRETARIA-EXECUTIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEXEC</p></td>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABEX</p></td>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>SEXEC</td><td>SECRETARIA-EXECUTIVA</td><td>1</td><td>Secretário-Executivo</td><td>CCE 1.18</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>GABEX</td><td>Gabinete</td><td>1</td><td>Chefe de Gabinete</td><td>FCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 B) DEPARTAMENTO DE FUNDOS E INVESTIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DFIN</p></td>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE FUNDOS E INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGGF</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Governança de Fundos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>DFIN</td><td>DEPARTAMENTO DE FUNDOS E INVESTIMENTOS</td><td>1</td><td>Diretor</td><td>FCE 1.15</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGGF</td><td>Coordenação-Geral de Governança de Fundos</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ................................................................................................................." (NR)

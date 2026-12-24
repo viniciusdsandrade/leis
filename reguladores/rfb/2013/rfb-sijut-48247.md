@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48247/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48247"
-sha256_texto: "ba89b7622c671e7d8fbc226109914c832559d0500185cb13af4ec03727fb415b"
+sha256_texto: "9db21cfd944d12524ef6d36688b317d0a62ad71b5bb58d4a1359e6997a4d4216"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 22, de 28 de novembro de 2013
@@ -27,7 +27,9 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 LITORAL INVESTIMENTOS IMOBILIÁRIOS LTDA, CNPJ nº 15.514.385/0002-63
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>ADEGA VILA REAL (recipiente    retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    <p> </p>    </td>    <td>    <p>2204.21.02 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| ADEGA VILA REAL (recipiente retornável) | De 671ml até 1000ml | 2204.21.02 | J |
 
 **Art. 2°** As classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo retornável.
 

@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>123</p></td>      <td rowspan="1" colspan="1"><p>COPA CAFÉ COMÉRCIO E EXPORTAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>27.610.206/0001-90</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 123 | COPA CAFÉ COMÉRCIO E EXPORTAÇÃO LTDA. | 27.610.206/0001-90 |
 
 ".
 

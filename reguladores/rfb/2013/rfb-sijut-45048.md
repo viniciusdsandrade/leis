@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45048/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45048/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45048"
-sha256_texto: "406d5cf83f9b59e494e4012de4bcc643194f27c9834660c50cbe05cbf589d8cf"
+sha256_texto: "430c7d03265f656c224f43f49ea281e2cb6377ced21c67088467adae5a04bba6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 35, de 20 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>04.606.823/0001-16</p>    </td>    <td>    <p>04.606.823/0001-16 GIANCARLO COMÉRCIO DE ALIMENTOS LTDA-EPP.</p>    </td>    <td>    <p>10580.725.133/2013-95</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.606.823/0001-16 | 04.606.823/0001-16 GIANCARLO COMÉRCIO DE ALIMENTOS LTDA-EPP. | 10580.725.133/2013-95 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

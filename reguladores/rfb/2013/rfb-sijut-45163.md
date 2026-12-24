@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45163/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45163/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45163"
-sha256_texto: "25b43ab0a7b57a51a0914afe528d4f402c799d826f36d5e5054605848c5aa9c3"
+sha256_texto: "d7872eb6deda68152f7417e6bdaa26e9ebabff13e165fa8522d9037b5afa8b20"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 26, de 22 de agosto de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 **Art. 1º** - Autorizado o fornecimento de 4.320 (quatro mil, trezentos e vinte) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9729-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>   <tr>    <td>    <p>MARCA</p>    <p>COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICA</p>    <p>DO PRODUTO</p>    </td>    <td>    <p>QUANT.</p>    <p>CAIXAS</p>    </td>    <td>    <p>QUANT.</p>    <p>UNIDADES</p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S    WHITE LABEL SCOTCH WHISKY</p>    </td>    <td>    <p>Caixa com 12 garrafas de 1    litro, 40 GL, idade até 8 anos</p>    </td>    <td>    <p>240</p>    </td>    <td>    <p>2.880</p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S    SPECIAL RESERVE SCOTCH WHISKY</p>    </td>    <td>    <p>Caixa com 6 garrafas de 1    litro, 40 GL, idade até 12 anos</p>    </td>    <td>    <p>240</p>    </td>    <td>    <p>1.440</p>    </td>   </tr>  </table>
+| MARCA<br>COMERCIAL | CARACTERÍSTICA<br>DO PRODUTO | QUANT.<br>CAIXAS | QUANT.<br>UNIDADES |
+| --- | --- | --- | --- |
+| DEWAR'S WHITE LABEL SCOTCH WHISKY | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 240 | 2.880 |
+| DEWAR'S SPECIAL RESERVE SCOTCH WHISKY | Caixa com 6 garrafas de 1 litro, 40 GL, idade até 12 anos | 240 | 1.440 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

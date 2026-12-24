@@ -27,6 +27,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Everton Boos</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lucian Ribeiro da Silva</p></td>      <td rowspan="1" colspan="1"><p>7,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Bordin Marchi</p></td>      <td rowspan="1" colspan="1"><p>7,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Piske</p></td>      <td rowspan="1" colspan="1"><p>7,19</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Everton Boos | 9,00 |
+| 2º | Lucian Ribeiro da Silva | 7,99 |
+| 3º | Matheus Bordin Marchi | 7,49 |
+| 4º | Alessandra Piske | 7,19 |
 
 ELIETE WARQUEN BAHIA COSTA

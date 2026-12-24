@@ -25,7 +25,14 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>BERKANA TECNOLOGIA EM SEGURANÇA LTDA</p></td>      <td rowspan="1" colspan="1"><p>07.259.712/0001-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>CONCERT TECHNOLOGIES S.A.</p></td>      <td rowspan="1" colspan="1"><p>04.732.840/0001-08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>INDÚSTRIAS NUCLEARES DO BRASIL S. A. - INB</p></td>      <td rowspan="1" colspan="1"><p>00.322.818/0020-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL</p></td>      <td rowspan="1" colspan="1"><p>03.774.688/0055-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>SIGMA DELTA TECNOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>21.018.990/0001-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>TURBOMACHINE VEÍCULOS E MOTORES LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.467.577/0001-61</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ |
+| --- | --- | --- |
+| 1. | BERKANA TECNOLOGIA EM SEGURANÇA LTDA | 07.259.712/0001-79 |
+| 2. | CONCERT TECHNOLOGIES S.A. | 04.732.840/0001-08 |
+| 3. | INDÚSTRIAS NUCLEARES DO BRASIL S. A. - INB | 00.322.818/0020-93 |
+| 4. | SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL | 03.774.688/0055-48 |
+| 5. | SIGMA DELTA TECNOLOGIA | 21.018.990/0001-65 |
+| 6. | TURBOMACHINE VEÍCULOS E MOTORES LTDA | 10.467.577/0001-61 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

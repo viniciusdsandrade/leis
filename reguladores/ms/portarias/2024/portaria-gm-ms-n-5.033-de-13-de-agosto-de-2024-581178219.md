@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150810</p></td>      <td rowspan="1" colspan="1"><p>TUCURUÍ</p></td>      <td rowspan="1" colspan="1"><p>POLICLÍNICA DE TUCURUÍ NATEA</p></td>      <td rowspan="1" colspan="1"><p>2950332</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>199760</p></td>      <td rowspan="1" colspan="1"><p>15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150810 | TUCURUÍ | POLICLÍNICA DE TUCURUÍ NATEA | 2950332 | ESTADUAL | 199760 | 15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |

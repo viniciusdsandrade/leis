@@ -45,4 +45,36 @@ Secretário Especial de Desburocratização, Gestão e Governo Digital
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Função</p> 			</td> 			<td> 			<p>Qtd</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Departamento de Engenharia e Construção (DEC) - Art. 2º, inciso VI, alínea "a", da Lei nº 8.745, de 1993</p> 			</td> 			<td> 			<p>Administrador</p> 			</td> 			<td> 			<p>6</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Agente Administrativo</p> 			</td> 			<td> 			<p>6</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Agente de Serviços Complementares</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Agente de Serviço de Engenharia</p> 			</td> 			<td> 			<p>70</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Agente de Telecomunicações e Eletricidade</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Analista Ambiental</p> 			</td> 			<td> 			<p>15</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Analista de Sistemas</p> 			</td> 			<td> 			<p>20</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Arquiteto</p> 			</td> 			<td> 			<p>30</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Artífice de Carpintaria e Marcenaria</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Artífice de Eletricidade e Comunicações</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Artífice de Estruturas de Obras e Metalurgia</p> 			</td> 			<td> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Artífice de Mecânica</p> 			</td> 			<td> 			<p>12</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Auxiliar de Laboratório</p> 			</td> 			<td> 			<p>6</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Auxiliar de Artífice</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Auxiliar Operacional de Serviços Diversos</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Auxiliar Operacional de Serviços de Engenharia</p> 			</td> 			<td> 			<p>8</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Contador</p> 			</td> 			<td> 			<p>15</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Desenhista</p> 			</td> 			<td> 			<p>15</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Engenheiro</p> 			</td> 			<td> 			<p>60</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Geólogo</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Laboratorista</p> 			</td> 			<td> 			<p>14</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Motorista</p> 			</td> 			<td> 			<p>15</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Programador</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Projetista</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Técnico de Nível Médio</p> 			</td> 			<td> 			<p>30</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Técnico de Nível Superior</p> 			</td> 			<td> 			<p>7</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Técnico em Edificações</p> 			</td> 			<td> 			<p>20</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Agrônomo</p> 			</td> 			<td> 			<p>6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Departamento de Ciência e Tecnologia (DCT) - Art. 2º, inciso VI, alínea "b", da Lei nº 8.745, de 1993</p> 			</td> 			<td> 			<p>Agente Administrativo</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Técnico de Nível Médio</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>522</p> 			</td> 		</tr> 	</tbody> </table>
+| Unidade | Função | Qtd |
+| --- | --- | --- |
+| Departamento de Engenharia e Construção (DEC) - Art. 2º, inciso VI, alínea "a", da Lei nº 8.745, de 1993 | Administrador | 6 |
+|  | Agente Administrativo | 6 |
+|  | Agente de Serviços Complementares | 4 |
+|  | Agente de Serviço de Engenharia | 70 |
+|  | Agente de Telecomunicações e Eletricidade | 4 |
+|  | Analista Ambiental | 15 |
+|  | Analista de Sistemas | 20 |
+|  | Arquiteto | 30 |
+|  | Artífice de Carpintaria e Marcenaria | 10 |
+|  | Artífice de Eletricidade e Comunicações | 4 |
+|  | Artífice de Estruturas de Obras e Metalurgia | 5 |
+|  | Artífice de Mecânica | 12 |
+|  | Auxiliar de Laboratório | 6 |
+|  | Auxiliar de Artífice | 3 |
+|  | Auxiliar Operacional de Serviços Diversos | 10 |
+|  | Auxiliar Operacional de Serviços de Engenharia | 8 |
+|  | Contador | 15 |
+|  | Desenhista | 15 |
+|  | Engenheiro | 60 |
+|  | Geólogo | 3 |
+|  | Laboratorista | 14 |
+|  | Motorista | 15 |
+|  | Programador | 10 |
+|  | Projetista | 4 |
+|  | Técnico de Nível Médio | 30 |
+|  | Técnico de Nível Superior | 7 |
+|  | Técnico em Edificações | 20 |
+|  | Agrônomo | 6 |
+| Departamento de Ciência e Tecnologia (DCT) - Art. 2º, inciso VI, alínea "b", da Lei nº 8.745, de 1993 | Agente Administrativo | 10 |
+|  | Técnico de Nível Médio | 100 |
+| Total | 522 |  |

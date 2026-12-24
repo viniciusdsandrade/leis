@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65771/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65771/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65771"
-sha256_texto: "8c7fe20bda0b6bdc975448526deaa7663b88f03299593f00bf1e735151232e27"
+sha256_texto: "0d0441971db755f67a8f85fda35ee5b75ac45425d0afe1e55170627ac1cdec6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 22, de 1º de julho de 2015
@@ -37,6 +37,23 @@ SERGIO LUIZ ALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p><strong>IPI  			Solicitação de Enquadramento de Bebida </strong>  			</p>  		</td>  		<td>  			<p><strong>Data:  			01/07/2015 </strong>  			</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p><strong>Atendimento  			- Relação de ADE - Detalhes </strong>  			</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td><strong>IPI Solicitação de Enquadramento de Bebida</strong></td><td><strong>Data: 01/07/2015</strong></td></tr>
+<tr><td colspan="2"><strong>Atendimento - Relação de ADE - Detalhes</strong></td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="6">  			<p>08107  			- DRF-SAO JOSE DO RIO PRETO</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 000022</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Ano:  			  			</p>  		</td>  		<td colspan="4">  			<p> 2015</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Criação do ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td colspan="2">  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA CLASSICA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA CARVALHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA UISQUE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>U</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA CAIPIRINHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA COCKTAIL ALIBEE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="6">08107 - DRF-SAO JOSE DO RIO PRETO</td></tr>
+<tr><td colspan="2">Número ADE:</td><td colspan="4">000022</td></tr>
+<tr><td colspan="2">Ano:</td><td colspan="4">2015</td></tr>
+<tr><td colspan="2">Data de Criação do ADE:</td><td colspan="4">01/07/2015</td></tr>
+<tr><td colspan="2">Número ADE de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td colspan="2">Data de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td>CNPJ</td><td colspan="2">MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA OURO</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>Q</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA CLASSICA</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>K</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA CARVALHO</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>Q</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA UISQUE</td><td>De 671ml até 1000ml</td><td>2208.30.20</td><td>U</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA CAIPIRINHA</td><td>De 671ml até 1000ml</td><td>2208.90.00</td><td>M</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA COCKTAIL ALIBEE</td><td>De 671ml até 1000ml</td><td>2208.90.00</td><td>M</td></tr>
+</table>

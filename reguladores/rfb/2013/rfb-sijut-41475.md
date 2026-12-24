@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41475/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41475/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41475"
-sha256_texto: "d387f2cd91fee3ecc3ec07bb4b10a98688a29f060d99f5c6600735dfb9545692"
+sha256_texto: "0a53e1ef7eb303d0c24b46d89d443d38124a490c58401985e6919d21edb33b1a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório IRF/CTA nº 1, de 25 de abril de 2013
@@ -27,7 +27,9 @@ O Auditor-Fiscal da RFB que exerce a função Inspetor-Chefe Adjunto da RFB em C
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>   <tr>    <td>    <p>INTERESSADO</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DA    INAPTIDÃO</p>    </td>   </tr>   <tr>    <td>    <p>MERCANTIL    LUBONI LTDA</p>    </td>    <td>    <p>01.975.768/0001-43</p>    </td>    <td>    <p>15165.000863/2010-51</p>    </td>    <td>    <p>15/06/2006</p>    </td>   </tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| MERCANTIL LUBONI LTDA | 01.975.768/0001-43 | 15165.000863/2010-51 | 15/06/2006 |
 
 FABIANO BLONSKI
 

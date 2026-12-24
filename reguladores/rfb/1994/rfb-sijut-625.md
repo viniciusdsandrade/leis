@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/625/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "625"
-sha256_texto: "0d79b370ad15ae589c7bb831e1034e833609aeb2da5e8f4b35040f7725ca5e63"
+sha256_texto: "fe32247eb4e8b0dab59504913a78384d595c678709ae7be3efa124a897b52c26"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 7, de 25 de janeiro de 1994
@@ -27,6 +27,6 @@ Declara: expressão monetária da UFIR diária para o dia 27 de janeiro de 1994:
 
 DIA Cr$ 27.01.94 48,70
 
-<table>    <tbody>      <tr>        <td>          <div>                             DIA                Cr$                 27.01.94            48,70          </div>        </td>      </tr>    </tbody>  </table>
+DIA Cr$ 27.01.94 48,70
 
 SÁLVIO MEDEIROS COSTA

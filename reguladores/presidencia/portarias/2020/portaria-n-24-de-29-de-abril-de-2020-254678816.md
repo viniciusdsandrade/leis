@@ -21,8 +21,212 @@ O MINISTRO DE ESTADO CHEFE DA SECRETARIA-GERAL DA PRESIDÊNCIA DA REPÚBLICAno u
 
 **Art. 1º** Designar os nomes das subunidades que compõem a estrutura organizacional da Secretaria-Geral da Presidência da República, bem como suas respectivas siglas e hierarquia, em conformidade com o Decreto nº 9.982, de 20 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>SIGLA</p></td></tr><tr><td><p>SECRETARIA-GERAL</p></td><td><p>SG</p></td></tr><tr><td><p>I - Gabinete</p></td><td><p>GAB</p></td></tr><tr><td><p>a) Coordenação de Apoio ao Gabinete</p></td><td><p>CAG</p></td></tr><tr><td><p>b) Coordenação de Agenda</p></td><td><p>CA</p></td></tr><tr><td><p>II - Assessoria de Comunicação Social</p></td><td><p>Ascom</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>SE</p></td></tr><tr><td><p>I - Coordenação de Apoio Administrativo</p></td><td><p>CAA</p></td></tr><tr><td><p>a) Divisão de Apoio Administrativo</p></td><td><p>DAA</p></td></tr><tr><td><p>II - Gabinete</p></td><td><p>GAB</p></td></tr><tr><td><p>a) Coordenação de Apoio Técnico</p></td><td><p>CAT</p></td></tr><tr><td><p>III - Coordenação-Geral de Acesso à Informação</p></td><td><p>CGAI</p></td></tr><tr><td><p>IV - Departamento de Gestão Interna</p></td><td><p>DGI</p></td></tr><tr><td><p>a) Coordenação-Geral de Gestão Interna</p></td><td><p>CGGI</p></td></tr><tr><td><p>SECRETARIA ESPECIAL DE MODERNIZAÇÃO DO ESTADO</p></td><td><p>Seme</p></td></tr><tr><td><p>I - Secretaria de Soluções de Modernização e Resultados</p></td><td><p>SSMR</p></td></tr><tr><td><p>II - Secretaria de Articulação</p></td><td><p>Sart</p></td></tr><tr><td><p>SECRETARIA ESPECIAL DE ADMINISTRAÇÃO</p></td><td><p>SA</p></td></tr><tr><td><p>I - Gabinete</p></td><td><p>GAB</p></td></tr><tr><td><p>a) Divisão de Apoio Administrativo</p></td><td><p>DAA</p></td></tr><tr><td><p>II - Coordenação-Geral de Governança</p></td><td><p>CGGOV</p></td></tr><tr><td><p>a) Divisão de Segurança da Informação</p></td><td><p>DSI</p></td></tr><tr><td><p>III - Coordenação-Geral de Relações Públicas</p></td><td><p>Corep</p></td></tr><tr><td><p>Diretoria de Planejamento Orçamento Finanças e Contabilidade</p></td><td><p>Dirof</p></td></tr><tr><td><p>I - Serviço de Viagens Presidenciais</p></td><td><p>SVPRE</p></td></tr><tr><td><p>II - Serviço de Apoio e Acompanhamento</p></td><td><p>SVAAC</p></td></tr><tr><td><p>III - Coordenação-Geral de Planejamento Orçamento e Finanças</p></td><td><p>Copla</p></td></tr><tr><td><p>a) Divisão de Programação Financeira</p></td><td><p>DPOF</p></td></tr><tr><td><p>b) Coordenação de Planejamento e Orçamento</p></td><td><p>CPO</p></td></tr><tr><td><p>1. Divisão de Acompanhamento de Planejamento e Orçamento</p></td><td><p>Dapo</p></td></tr><tr><td><p>2. Divisão de Planejamento e Orçamento</p></td><td><p>DPO</p></td></tr><tr><td><p>3. Divisão de Monitoramento</p></td><td><p>DIM</p></td></tr><tr><td><p>IV - Coordenação-Geral de Execução Orçamentária e Financeira</p></td><td><p>Cofin</p></td></tr><tr><td><p>a) Coordenação de Pagamento</p></td><td><p>Copag</p></td></tr><tr><td><p>1. Divisão de Conformidade</p></td><td><p>Dicon</p></td></tr><tr><td><p>2. Divisão de Passagens e Diárias</p></td><td><p>Dipad</p></td></tr><tr><td><p>b) Coordenação de Empenho</p></td><td><p>Coemp</p></td></tr><tr><td><p>V - Coordenação-Geral de Contabilidade e Custos</p></td><td><p>CGCONT</p></td></tr><tr><td><p>a) Coordenação de Contabilidade e Custos</p></td><td><p>CCON</p></td></tr><tr><td><p>1. Divisão de Contabilidade</p></td><td><p>DCONT</p></td></tr><tr><td><p>Diretoria de Gestão de Pessoas</p></td><td><p>Digep</p></td></tr><tr><td><p>I - Coordenação de Saúde</p></td><td><p>Cosau</p></td></tr><tr><td><p>a) Divisão de Promoção da Saúde</p></td><td><p>Disau</p></td></tr><tr><td><p>b) Divisão de Serviços Integrados em Saúde</p></td><td><p>Disis</p></td></tr><tr><td><p>II - Coordenação-Geral de Desenvolvimento de Pessoas</p></td><td><p>Codep</p></td></tr><tr><td><p>a) Divisão de Biblioteca e Acervo Digital</p></td><td><p>Dibib</p></td></tr><tr><td><p>b) Coordenação de Ações de Desenvolvimento de Pessoas</p></td><td><p>Coade</p></td></tr><tr><td><p>1. Divisão de Apoio a Ações de Desenvolvimento e Estágios</p></td><td><p>Diade</p></td></tr><tr><td><p>c) Coordenação de Estudos e Projetos em Gestão de Pessoas</p></td><td><p>Cepro</p></td></tr><tr><td><p>1. Divisão de Pesquisas em Gestão de Pessoas e Bem-Estar no Trabalho</p></td><td><p>Dipes</p></td></tr><tr><td><p>2. Divisão de Projetos em Gestão de Pessoas</p></td><td><p>Dipro</p></td></tr><tr><td><p>III - Coordenação-Geral de Gestão de Informações Funcionais</p></td><td><p>Cogif</p></td></tr><tr><td><p>a) Coordenação de Legislação de Pessoal</p></td><td><p>Coleg</p></td></tr><tr><td><p>b) Divisão de Direitos, Vantagens e Benefícios</p></td><td><p>DIDVB</p></td></tr><tr><td><p>c) Divisão de Pagamento</p></td><td><p>Dipag</p></td></tr><tr><td><p>d) Divisão de Cadastro</p></td><td><p>Dicad</p></td></tr><tr><td><p>e) Divisão de Atendimento ao Servidor</p></td><td><p>Diats</p></td></tr><tr><td><p>Diretoria de Recursos Logísticos</p></td><td><p>Dilog</p></td></tr><tr><td><p>I - Divisão de Desenvolvimento Institucional</p></td><td><p>Dides</p></td></tr><tr><td><p>II - Coordenação de Apoio Logístico as Residências Oficiais</p></td><td><p>Coaro</p></td></tr><tr><td><p>III - Coordenação de Documentação</p></td><td><p>Codoc</p></td></tr><tr><td><p>IV - Coordenação de Planejamento Logístico</p></td><td><p>Coplog</p></td></tr><tr><td><p>V - Coordenação-Geral de Engenharia</p></td><td><p>Coeng</p></td></tr><tr><td><p>a) Coordenação de Projetos de Arquitetura e Engenharia</p></td><td><p>Copae</p></td></tr><tr><td><p>b) Coordenação de Engenharia e Manutenção</p></td><td><p>Coman</p></td></tr><tr><td><p>VI - Coordenação-Geral de Licitação e Contrato</p></td><td><p>Colic</p></td></tr><tr><td><p>a) Coordenação de Licitações</p></td><td><p>Colit</p></td></tr><tr><td><p>b) Coordenação de Contratos</p></td><td><p>Contr</p></td></tr><tr><td><p>c) Coordenação de Contratação Direta</p></td><td><p>Codir</p></td></tr><tr><td><p>VII - Coordenação-Geral de Transporte</p></td><td><p>Cotran</p></td></tr><tr><td><p>a) Coordenação de Locomoção</p></td><td><p>Coloc</p></td></tr><tr><td><p>VIII - Coordenação-Geral de Administração Geral</p></td><td><p>Coage</p></td></tr><tr><td><p>a) Coordenação de Serviços Gerais</p></td><td><p>Coseg</p></td></tr><tr><td><p>1. Divisão de Atividades Auxiliares</p></td><td><p>Diaux</p></td></tr><tr><td><p>b) Coordenação de Subsistência</p></td><td><p>Cosub</p></td></tr><tr><td><p>1. Divisão de Administração de Restaurantes</p></td><td><p>Diare</p></td></tr><tr><td><p>c) Coordenação de Material e Patrimônio</p></td><td><p>Comap</p></td></tr><tr><td><p>1. Divisão de Material</p></td><td><p>Dimat</p></td></tr><tr><td><p>2. Divisão de Patrimônio</p></td><td><p>Dipat</p></td></tr></table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| SECRETARIA-GERAL | SG |
+| I - Gabinete | GAB |
+| a) Coordenação de Apoio ao Gabinete | CAG |
+| b) Coordenação de Agenda | CA |
+| II - Assessoria de Comunicação Social | Ascom |
+| SECRETARIA-EXECUTIVA | SE |
+| I - Coordenação de Apoio Administrativo | CAA |
+| a) Divisão de Apoio Administrativo | DAA |
+| II - Gabinete | GAB |
+| a) Coordenação de Apoio Técnico | CAT |
+| III - Coordenação-Geral de Acesso à Informação | CGAI |
+| IV - Departamento de Gestão Interna | DGI |
+| a) Coordenação-Geral de Gestão Interna | CGGI |
+| SECRETARIA ESPECIAL DE MODERNIZAÇÃO DO ESTADO | Seme |
+| I - Secretaria de Soluções de Modernização e Resultados | SSMR |
+| II - Secretaria de Articulação | Sart |
+| SECRETARIA ESPECIAL DE ADMINISTRAÇÃO | SA |
+| I - Gabinete | GAB |
+| a) Divisão de Apoio Administrativo | DAA |
+| II - Coordenação-Geral de Governança | CGGOV |
+| a) Divisão de Segurança da Informação | DSI |
+| III - Coordenação-Geral de Relações Públicas | Corep |
+| Diretoria de Planejamento Orçamento Finanças e Contabilidade | Dirof |
+| I - Serviço de Viagens Presidenciais | SVPRE |
+| II - Serviço de Apoio e Acompanhamento | SVAAC |
+| III - Coordenação-Geral de Planejamento Orçamento e Finanças | Copla |
+| a) Divisão de Programação Financeira | DPOF |
+| b) Coordenação de Planejamento e Orçamento | CPO |
+| 1. Divisão de Acompanhamento de Planejamento e Orçamento | Dapo |
+| 2. Divisão de Planejamento e Orçamento | DPO |
+| 3. Divisão de Monitoramento | DIM |
+| IV - Coordenação-Geral de Execução Orçamentária e Financeira | Cofin |
+| a) Coordenação de Pagamento | Copag |
+| 1. Divisão de Conformidade | Dicon |
+| 2. Divisão de Passagens e Diárias | Dipad |
+| b) Coordenação de Empenho | Coemp |
+| V - Coordenação-Geral de Contabilidade e Custos | CGCONT |
+| a) Coordenação de Contabilidade e Custos | CCON |
+| 1. Divisão de Contabilidade | DCONT |
+| Diretoria de Gestão de Pessoas | Digep |
+| I - Coordenação de Saúde | Cosau |
+| a) Divisão de Promoção da Saúde | Disau |
+| b) Divisão de Serviços Integrados em Saúde | Disis |
+| II - Coordenação-Geral de Desenvolvimento de Pessoas | Codep |
+| a) Divisão de Biblioteca e Acervo Digital | Dibib |
+| b) Coordenação de Ações de Desenvolvimento de Pessoas | Coade |
+| 1. Divisão de Apoio a Ações de Desenvolvimento e Estágios | Diade |
+| c) Coordenação de Estudos e Projetos em Gestão de Pessoas | Cepro |
+| 1. Divisão de Pesquisas em Gestão de Pessoas e Bem-Estar no Trabalho | Dipes |
+| 2. Divisão de Projetos em Gestão de Pessoas | Dipro |
+| III - Coordenação-Geral de Gestão de Informações Funcionais | Cogif |
+| a) Coordenação de Legislação de Pessoal | Coleg |
+| b) Divisão de Direitos, Vantagens e Benefícios | DIDVB |
+| c) Divisão de Pagamento | Dipag |
+| d) Divisão de Cadastro | Dicad |
+| e) Divisão de Atendimento ao Servidor | Diats |
+| Diretoria de Recursos Logísticos | Dilog |
+| I - Divisão de Desenvolvimento Institucional | Dides |
+| II - Coordenação de Apoio Logístico as Residências Oficiais | Coaro |
+| III - Coordenação de Documentação | Codoc |
+| IV - Coordenação de Planejamento Logístico | Coplog |
+| V - Coordenação-Geral de Engenharia | Coeng |
+| a) Coordenação de Projetos de Arquitetura e Engenharia | Copae |
+| b) Coordenação de Engenharia e Manutenção | Coman |
+| VI - Coordenação-Geral de Licitação e Contrato | Colic |
+| a) Coordenação de Licitações | Colit |
+| b) Coordenação de Contratos | Contr |
+| c) Coordenação de Contratação Direta | Codir |
+| VII - Coordenação-Geral de Transporte | Cotran |
+| a) Coordenação de Locomoção | Coloc |
+| VIII - Coordenação-Geral de Administração Geral | Coage |
+| a) Coordenação de Serviços Gerais | Coseg |
+| 1. Divisão de Atividades Auxiliares | Diaux |
+| b) Coordenação de Subsistência | Cosub |
+| 1. Divisão de Administração de Restaurantes | Diare |
+| c) Coordenação de Material e Patrimônio | Comap |
+| 1. Divisão de Material | Dimat |
+| 2. Divisão de Patrimônio | Dipat |
 
-<table><tr></tr><tr><td><p>Diretoria de Tecnologia</p></td><td><p>Ditec</p></td></tr><tr><td><p>I - Divisão de Governança de Tecnologia da Informação e Comunicação</p></td><td><p>Digov</p></td></tr><tr><td><p>II - Coordenação de Análise de Dados e Inteligência da Informação</p></td><td><p>Coadi</p></td></tr><tr><td><p>III - Coordenação de Segurança da Informação em Meios Tecnológicos</p></td><td><p>Cosit</p></td></tr><tr><td><p>a) Serviço de Apoio Tecnológico nos Eventos e Deslocamentos Presidenciais</p></td><td><p>Sedep</p></td></tr><tr><td><p>b) Divisão de Certificação Digital</p></td><td><p>Diced</p></td></tr><tr><td><p>c) Divisão de Informações Personalizadas</p></td><td><p>Dinfe</p></td></tr><tr><td><p>IV - Coordenação-Geral de Operações e Atendimento a Usuários</p></td><td><p>CGATE</p></td></tr><tr><td><p>a) Divisão de Relacionamento com o Usuário</p></td><td><p>Direu</p></td></tr><tr><td><p>1. Serviço de Áudio e Vídeo</p></td><td><p>Seaud</p></td></tr><tr><td><p>b) Coordenação de Operações de Tecnologia da Informação</p></td><td><p>Cotin</p></td></tr><tr><td><p>1. Serviço de Atendimento de Tecnologia da Informação</p></td><td><p>Seate</p></td></tr><tr><td><p>c) Coordenação de Operações de Telecomunicações</p></td><td><p>Cotel</p></td></tr><tr><td><p>1. Serviço de Telefonia e Dispositivos Móveis</p></td><td><p>Setel</p></td></tr><tr><td><p>V - Coordenação-Geral de Desenvolvimento de Soluções de Tecnologia</p></td><td><p>CGDES</p></td></tr><tr><td><p>a) Coordenação de Comunicação Digital</p></td><td><p>Codig</p></td></tr><tr><td><p>1. Serviço de Projetos de Portais</p></td><td><p>Sepor</p></td></tr><tr><td><p>b) Coordenação de Sistemas</p></td><td><p>Cosis</p></td></tr><tr><td><p>1. Divisão de Projetos de Sistemas</p></td><td><p>Dipro</p></td></tr><tr><td><p>i. Serviço de Qualidade e Mensuração</p></td><td><p>Sequa</p></td></tr><tr><td><p>VI - Coordenação-Geral de Infraestrutura Tecnológica e Telecomunicações</p></td><td><p>CGITT</p></td></tr><tr><td><p>a) Serviço de Assessoria e Gestão de Contratos</p></td><td><p>Secon</p></td></tr><tr><td><p>b) Coordenação de Rede Local e Centro de Dados</p></td><td><p>Cored</p></td></tr><tr><td><p>1. Divisão de Rede Local</p></td><td><p>Dired</p></td></tr><tr><td><p>c) Coordenação de Gerenciamento e Armazenamento de Dados</p></td><td><p>Coban</p></td></tr><tr><td><p>d) Coordenação de Redes de Longa Distância e Telecomunicações</p></td><td><p>Coret</p></td></tr><tr><td><p>1. Divisão de Redes de Longa Distância</p></td><td><p>Direl</p></td></tr><tr><td><p>i. Serviço de Redes de Longa Distância</p></td><td><p>Serel</p></td></tr><tr><td><p>2. Divisão de Telecomunicações</p></td><td><p>Diret</p></td></tr><tr><td><p>i. Serviço de Infraestrutura de Telecomunicações</p></td><td><p>Setec</p></td></tr><tr><td><p>e) Coordenação de Software Básico e Aplicações</p></td><td><p>Cobas</p></td></tr><tr><td><p>1. Serviço de Suporte ao Software Básico e Aplicação</p></td><td><p>Sebas</p></td></tr><tr><td><p>SUBCHEFIA PARA ASSUNTOS JURIDICOS</p></td><td><p>SAJ</p></td></tr><tr><td><p>I - Coordenação-Geral de Informações Processuais</p></td><td><p>CGIP</p></td></tr><tr><td><p>a) Coordenação de Informações Processuais</p></td><td><p>CIP</p></td></tr><tr><td><p>1. Divisão de Informações Processuais</p></td><td><p>DIP</p></td></tr><tr><td><p>i. Serviço de Informações Processuais</p></td><td><p>SIP</p></td></tr><tr><td><p>II - Gabinete</p></td><td><p>GAB</p></td></tr><tr><td><p>Subchefia Adjunta de Políticas Sociais</p></td><td><p>Sasoc</p></td></tr><tr><td><p>I - Coordenação-Geral de Políticas Sociais</p></td><td><p>CGPS</p></td></tr><tr><td><p>II - Coordenação-Geral de Políticas Ambientais</p></td><td><p>CGPA</p></td></tr><tr><td><p>a) Coordenação de Políticas Ambientais</p></td><td><p>CPA</p></td></tr><tr><td><p>III - Coordenação-Geral de Políticas Agrárias e Fundiárias</p></td><td><p>CGPAF</p></td></tr><tr><td><p>Subchefia Adjunta de Infraestrutura</p></td><td><p>Sainf</p></td></tr><tr><td><p>I - Coordenação-Geral de Infraestrutura</p></td><td><p>CGINF</p></td></tr><tr><td><p>a) Coordenação de Infraestrutura</p></td><td><p>Cinf</p></td></tr><tr><td><p>1. Divisão de Infraestrutura</p></td><td><p>Dinf</p></td></tr><tr><td><p>Subchefia Adjunta de Política Econômica</p></td><td><p>Saeco</p></td></tr><tr><td><p>I - Coordenação-Geral de Assuntos Tributários</p></td><td><p>CGAT</p></td></tr><tr><td><p>a) Coordenação de Assuntos Tributários</p></td><td><p>CAT</p></td></tr><tr><td><p>II - Coordenação-Geral de Finanças Públicas</p></td><td><p>CGFP</p></td></tr><tr><td><p>a) Coordenação de Consultoria de Finanças Públicas</p></td><td><p>CCFP</p></td></tr><tr><td><p>b) Coordenação de Atos Normativos de Finanças Públicas</p></td><td><p>CANFP</p></td></tr><tr><td><p>Subchefia Adjunta de Assuntos Institucionais</p></td><td><p>Saainst</p></td></tr><tr><td><p>I - Coordenação-Geral de Assuntos Institucionais</p></td><td><p>CGAINT</p></td></tr><tr><td><p>a) Coordenação de Assuntos Institucionais</p></td><td><p>Cainst</p></td></tr><tr><td><p>Subchefia Adjunta de Gestão Pública</p></td><td><p>Sagep</p></td></tr><tr><td><p>I - Coordenação-Geral de Gestão Pública</p></td><td><p>CGGEP</p></td></tr><tr><td><p>a) Coordenação de Gestão Pública</p></td><td><p>CGEP</p></td></tr><tr><td><p>Subchefia Adjunta de Consolidação Normativa</p></td><td><p>SACN</p></td></tr><tr><td><p>I - Coordenação-Geral de Consolidação Normativa</p></td><td><p>CGCN</p></td></tr><tr><td><p>a) Coordenação de Consolidação Normativa</p></td><td><p>CCN</p></td></tr><tr><td><p>Subchefia Adjunta de Revisão de Atos Normativos</p></td><td><p>Saran</p></td></tr><tr><td><p>I - Coordenação-Geral de Revisão de Atos Normativos</p></td><td><p>CGRAN</p></td></tr><tr><td><p>Subchefia Adjunta de Assuntos Internos</p></td><td><p>Saai</p></td></tr><tr><td><p>I - Coordenação-Geral de Assuntos Internos</p></td><td><p>CGAI</p></td></tr><tr><td><p>a) Coordenação de Licitações e Contratos</p></td><td><p>CLC</p></td></tr><tr><td><p>b) Coordenação de Processos Disciplinares</p></td><td><p>CPD</p></td></tr><tr><td><p>Subchefia Adjunta de Assuntos Legislativos</p></td><td><p>Saal</p></td></tr><tr><td><p>I - Coordenação-Geral de Acompanhamento de Proposições</p></td><td><p>CGAP</p></td></tr><tr><td><p>II - Coordenação-Geral de Sanção e Veto</p></td><td><p>CGSV</p></td></tr><tr><td><p>Subchefia Adjunta para Análise de Atos de Pessoal</p></td><td><p>Saap</p></td></tr><tr><td><p>I - Coordenação-Geral de Revisão de Atos de Pessoal</p></td><td><p>CGRAP</p></td></tr><tr><td><p>a) Coordenação de Atos de Pessoal</p></td><td><p>Crap</p></td></tr><tr><td><p>b) Coordenação de Pesquisas Referenciais</p></td><td><p>CPR</p></td></tr><tr><td><p>c) Coordenação de Revisão de Atos</p></td><td><p>CRA</p></td></tr><tr><td><p>1. Divisão de Revisão de Atos</p></td><td><p>DRA</p></td></tr><tr><td><p>i. Serviço de Revisão de Atos</p></td><td><p>SRA</p></td></tr><tr><td><p>SECRETARIA DE CONTROLE INTERNO</p></td><td><p>CISET</p></td></tr><tr><td><p>I - Coordenação de Gestão Interna</p></td><td><p>Cogin</p></td></tr><tr><td><p>a) Divisão de Métodos e Qualidade</p></td><td><p>Dimeq</p></td></tr><tr><td><p>1. Serviço de Atividades Administrativas</p></td><td><p>Seaad</p></td></tr><tr><td><p>II - Coordenação-Geral de Avaliação</p></td><td><p>CGAVA</p></td></tr><tr><td><p>III - Coordenação-Geral de Consultoria</p></td><td><p>CGCON</p></td></tr><tr><td><p>IV - Corregedoria</p></td><td><p>CORPR</p></td></tr><tr><td><p>V - Ouvidoria</p></td><td><p>OUVPR</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA DA COMISSAO DE ETICA PUBLICA</p></td><td><p>Secep</p></td></tr><tr><td><p>I - Coordenação de Análise de Processos I</p></td><td><p>CAP-I</p></td></tr><tr><td><p>a) Divisão de Apoio Administrativo</p></td><td><p>DAA</p></td></tr><tr><td><p>IMPRENSA NACIONAL</p></td><td><p>IN</p></td></tr><tr><td><p>Diretoria-Geral da Imprensa Nacional</p></td><td><p>Dirge</p></td></tr><tr><td><p>I - Gabinete</p></td><td><p>GAB</p></td></tr><tr><td><p>II - Coordenação de Assessoria de Controle Interno</p></td><td><p>Caci</p></td></tr><tr><td><p>III - Coordenação-Geral de Publicação e Divulgação</p></td><td><p>Coged</p></td></tr><tr><td><p>a) Coordenação de Editoração e Publicação de Jornais Oficiais</p></td><td><p>Coejo</p></td></tr><tr><td><p>1. Núcleo de Suporte Técnico</p></td><td><p>Nuste</p></td></tr><tr><td><p>2. Núcleo de Paginação de Jornais Oficiais</p></td><td><p>Nupaj</p></td></tr><tr><td><p>3. Núcleo de Análise e Liberação de Matérias</p></td><td><p>Nuali</p></td></tr><tr><td><p>b) Coordenação de Produção Gráfica</p></td><td><p>Copro</p></td></tr><tr><td><p>1. Núcleo de Acabamento e Expedição</p></td><td><p>NAE</p></td></tr><tr><td><p>2. Núcleo de Impressão Digital e Offset</p></td><td><p>Nuido</p></td></tr><tr><td><p>3. Núcleo de Pré-Impressão Digital</p></td><td><p>Nupim</p></td></tr><tr><td><p>c) Coordenação de Relacionamento Externo</p></td><td><p>Corex</p></td></tr><tr><td><p>1. Núcleo de Preservação do Acervo Histórico e Bibliográfico</p></td><td><p>NUPAHB</p></td></tr><tr><td><p>2. Núcleo de Relacionamento e Gestão de Negócios</p></td><td><p>Nuren</p></td></tr><tr><td><p>3. Núcleo de Atendimento e Cadastro</p></td><td><p>Nuate</p></td></tr><tr><td><p>IV - Coordenação-Geral de Administração</p></td><td><p>Corad</p></td></tr><tr><td><p>a) Coordenação de Gestão de Pessoas</p></td><td><p>Cogep</p></td></tr><tr><td><p>1. Núcleo de Cadastro</p></td><td><p>Nucad</p></td></tr><tr><td><p>2. Núcleo de Pagamento</p></td><td><p>Nupag</p></td></tr><tr><td><p>3. Núcleo de Desenvolvimento, Capacitação e Qualidade de Servidores</p></td><td><p>NUQSCAP</p></td></tr><tr><td><p>3. Núcleo de Aposentadoria e Pensões</p></td><td><p>Nuap</p></td></tr><tr><td><p>b) Coordenação de Orçamento e Finanças</p></td><td><p>Cofin</p></td></tr><tr><td><p>1. Núcleo de Faturamento, Arrecadação e Cobranças</p></td><td><p>Nufat</p></td></tr><tr><td><p>2. Núcleo de Orçamento e Finanças</p></td><td><p>Nuofi</p></td></tr><tr><td><p>c) Coordenação de Recursos Logísticos</p></td><td><p>Colog</p></td></tr><tr><td><p>1. Núcleo de Contratos e Convênios</p></td><td><p>Nucon</p></td></tr><tr><td><p>2. Núcleo de Arquivo, Protocolo e Digitalização</p></td><td><p>Nudoc</p></td></tr><tr><td><p>3. Núcleo de Almoxarifado e Patrimônio</p></td><td><p>Nualp</p></td></tr><tr><td><p>4. Núcleo de Suprimento</p></td><td><p>Nusup</p></td></tr><tr><td><p>5. Núcleo de Serviços Gerais</p></td><td><p>Nuseg</p></td></tr><tr><td><p>d) Coordenação de Tecnologia da Informação</p></td><td><p>Corti</p></td></tr><tr><td><p>1. Núcleo de Segurança da Informação e Segurança</p></td><td><p>Nusic</p></td></tr><tr><td><p>2. Núcleo de Administração de Rede</p></td><td><p>Nuare</p></td></tr><tr><td><p>3. Núcleo de Desenvolvimento de Sistemas</p></td><td><p>NDES</p></td></tr></table>
+| Diretoria de Tecnologia | Ditec |
+| --- | --- |
+| I - Divisão de Governança de Tecnologia da Informação e Comunicação | Digov |
+| II - Coordenação de Análise de Dados e Inteligência da Informação | Coadi |
+| III - Coordenação de Segurança da Informação em Meios Tecnológicos | Cosit |
+| a) Serviço de Apoio Tecnológico nos Eventos e Deslocamentos Presidenciais | Sedep |
+| b) Divisão de Certificação Digital | Diced |
+| c) Divisão de Informações Personalizadas | Dinfe |
+| IV - Coordenação-Geral de Operações e Atendimento a Usuários | CGATE |
+| a) Divisão de Relacionamento com o Usuário | Direu |
+| 1. Serviço de Áudio e Vídeo | Seaud |
+| b) Coordenação de Operações de Tecnologia da Informação | Cotin |
+| 1. Serviço de Atendimento de Tecnologia da Informação | Seate |
+| c) Coordenação de Operações de Telecomunicações | Cotel |
+| 1. Serviço de Telefonia e Dispositivos Móveis | Setel |
+| V - Coordenação-Geral de Desenvolvimento de Soluções de Tecnologia | CGDES |
+| a) Coordenação de Comunicação Digital | Codig |
+| 1. Serviço de Projetos de Portais | Sepor |
+| b) Coordenação de Sistemas | Cosis |
+| 1. Divisão de Projetos de Sistemas | Dipro |
+| i. Serviço de Qualidade e Mensuração | Sequa |
+| VI - Coordenação-Geral de Infraestrutura Tecnológica e Telecomunicações | CGITT |
+| a) Serviço de Assessoria e Gestão de Contratos | Secon |
+| b) Coordenação de Rede Local e Centro de Dados | Cored |
+| 1. Divisão de Rede Local | Dired |
+| c) Coordenação de Gerenciamento e Armazenamento de Dados | Coban |
+| d) Coordenação de Redes de Longa Distância e Telecomunicações | Coret |
+| 1. Divisão de Redes de Longa Distância | Direl |
+| i. Serviço de Redes de Longa Distância | Serel |
+| 2. Divisão de Telecomunicações | Diret |
+| i. Serviço de Infraestrutura de Telecomunicações | Setec |
+| e) Coordenação de Software Básico e Aplicações | Cobas |
+| 1. Serviço de Suporte ao Software Básico e Aplicação | Sebas |
+| SUBCHEFIA PARA ASSUNTOS JURIDICOS | SAJ |
+| I - Coordenação-Geral de Informações Processuais | CGIP |
+| a) Coordenação de Informações Processuais | CIP |
+| 1. Divisão de Informações Processuais | DIP |
+| i. Serviço de Informações Processuais | SIP |
+| II - Gabinete | GAB |
+| Subchefia Adjunta de Políticas Sociais | Sasoc |
+| I - Coordenação-Geral de Políticas Sociais | CGPS |
+| II - Coordenação-Geral de Políticas Ambientais | CGPA |
+| a) Coordenação de Políticas Ambientais | CPA |
+| III - Coordenação-Geral de Políticas Agrárias e Fundiárias | CGPAF |
+| Subchefia Adjunta de Infraestrutura | Sainf |
+| I - Coordenação-Geral de Infraestrutura | CGINF |
+| a) Coordenação de Infraestrutura | Cinf |
+| 1. Divisão de Infraestrutura | Dinf |
+| Subchefia Adjunta de Política Econômica | Saeco |
+| I - Coordenação-Geral de Assuntos Tributários | CGAT |
+| a) Coordenação de Assuntos Tributários | CAT |
+| II - Coordenação-Geral de Finanças Públicas | CGFP |
+| a) Coordenação de Consultoria de Finanças Públicas | CCFP |
+| b) Coordenação de Atos Normativos de Finanças Públicas | CANFP |
+| Subchefia Adjunta de Assuntos Institucionais | Saainst |
+| I - Coordenação-Geral de Assuntos Institucionais | CGAINT |
+| a) Coordenação de Assuntos Institucionais | Cainst |
+| Subchefia Adjunta de Gestão Pública | Sagep |
+| I - Coordenação-Geral de Gestão Pública | CGGEP |
+| a) Coordenação de Gestão Pública | CGEP |
+| Subchefia Adjunta de Consolidação Normativa | SACN |
+| I - Coordenação-Geral de Consolidação Normativa | CGCN |
+| a) Coordenação de Consolidação Normativa | CCN |
+| Subchefia Adjunta de Revisão de Atos Normativos | Saran |
+| I - Coordenação-Geral de Revisão de Atos Normativos | CGRAN |
+| Subchefia Adjunta de Assuntos Internos | Saai |
+| I - Coordenação-Geral de Assuntos Internos | CGAI |
+| a) Coordenação de Licitações e Contratos | CLC |
+| b) Coordenação de Processos Disciplinares | CPD |
+| Subchefia Adjunta de Assuntos Legislativos | Saal |
+| I - Coordenação-Geral de Acompanhamento de Proposições | CGAP |
+| II - Coordenação-Geral de Sanção e Veto | CGSV |
+| Subchefia Adjunta para Análise de Atos de Pessoal | Saap |
+| I - Coordenação-Geral de Revisão de Atos de Pessoal | CGRAP |
+| a) Coordenação de Atos de Pessoal | Crap |
+| b) Coordenação de Pesquisas Referenciais | CPR |
+| c) Coordenação de Revisão de Atos | CRA |
+| 1. Divisão de Revisão de Atos | DRA |
+| i. Serviço de Revisão de Atos | SRA |
+| SECRETARIA DE CONTROLE INTERNO | CISET |
+| I - Coordenação de Gestão Interna | Cogin |
+| a) Divisão de Métodos e Qualidade | Dimeq |
+| 1. Serviço de Atividades Administrativas | Seaad |
+| II - Coordenação-Geral de Avaliação | CGAVA |
+| III - Coordenação-Geral de Consultoria | CGCON |
+| IV - Corregedoria | CORPR |
+| V - Ouvidoria | OUVPR |
+| SECRETARIA-EXECUTIVA DA COMISSAO DE ETICA PUBLICA | Secep |
+| I - Coordenação de Análise de Processos I | CAP-I |
+| a) Divisão de Apoio Administrativo | DAA |
+| IMPRENSA NACIONAL | IN |
+| Diretoria-Geral da Imprensa Nacional | Dirge |
+| I - Gabinete | GAB |
+| II - Coordenação de Assessoria de Controle Interno | Caci |
+| III - Coordenação-Geral de Publicação e Divulgação | Coged |
+| a) Coordenação de Editoração e Publicação de Jornais Oficiais | Coejo |
+| 1. Núcleo de Suporte Técnico | Nuste |
+| 2. Núcleo de Paginação de Jornais Oficiais | Nupaj |
+| 3. Núcleo de Análise e Liberação de Matérias | Nuali |
+| b) Coordenação de Produção Gráfica | Copro |
+| 1. Núcleo de Acabamento e Expedição | NAE |
+| 2. Núcleo de Impressão Digital e Offset | Nuido |
+| 3. Núcleo de Pré-Impressão Digital | Nupim |
+| c) Coordenação de Relacionamento Externo | Corex |
+| 1. Núcleo de Preservação do Acervo Histórico e Bibliográfico | NUPAHB |
+| 2. Núcleo de Relacionamento e Gestão de Negócios | Nuren |
+| 3. Núcleo de Atendimento e Cadastro | Nuate |
+| IV - Coordenação-Geral de Administração | Corad |
+| a) Coordenação de Gestão de Pessoas | Cogep |
+| 1. Núcleo de Cadastro | Nucad |
+| 2. Núcleo de Pagamento | Nupag |
+| 3. Núcleo de Desenvolvimento, Capacitação e Qualidade de Servidores | NUQSCAP |
+| 3. Núcleo de Aposentadoria e Pensões | Nuap |
+| b) Coordenação de Orçamento e Finanças | Cofin |
+| 1. Núcleo de Faturamento, Arrecadação e Cobranças | Nufat |
+| 2. Núcleo de Orçamento e Finanças | Nuofi |
+| c) Coordenação de Recursos Logísticos | Colog |
+| 1. Núcleo de Contratos e Convênios | Nucon |
+| 2. Núcleo de Arquivo, Protocolo e Digitalização | Nudoc |
+| 3. Núcleo de Almoxarifado e Patrimônio | Nualp |
+| 4. Núcleo de Suprimento | Nusup |
+| 5. Núcleo de Serviços Gerais | Nuseg |
+| d) Coordenação de Tecnologia da Informação | Corti |
+| 1. Núcleo de Segurança da Informação e Segurança | Nusic |
+| 2. Núcleo de Administração de Rede | Nuare |
+| 3. Núcleo de Desenvolvimento de Sistemas | NDES |
 
 JORGE ANTONIO DE OLIVEIRA FRANCISCO

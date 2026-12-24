@@ -291,8 +291,29 @@ Diretor-Presidente
 
 ## ANEXO I — REQUISITOS DE COMPOSIÇÃO PROTEICA MÍNIMA DOS PRODUTOS PROTEICOS DE ORIGEM VEGETAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Tipo de produto</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Teor proteico mínimo (%)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proteína texturizada de soja</p></td>      <td rowspan="1" colspan="1"><p>50,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proteína concentrada de soja</p></td>      <td rowspan="1" colspan="1"><p>68,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proteína isolada de soja</p></td>      <td rowspan="1" colspan="1"><p>88,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de soja em pó</p></td>      <td rowspan="1" colspan="1"><p>40,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de soja líquido</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farinha de soja desengordurada</p></td>      <td rowspan="1" colspan="1"><p>45,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proteína hidrolisada vegetal</p></td>      <td rowspan="1" colspan="1"><p>25,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glúten de trigo</p></td>      <td rowspan="1" colspan="1"><p>60,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros produtos proteicos</p></td>      <td rowspan="1" colspan="1"><p>40,0</p></td>     </tr>    </tbody>   </table>
+| **Tipo de produto** | **Teor proteico mínimo (%)** |
+| --- | --- |
+| Proteína texturizada de soja | 50,0 |
+| Proteína concentrada de soja | 68,0 |
+| Proteína isolada de soja | 88,0 |
+| Extrato de soja em pó | 40,0 |
+| Extrato de soja líquido | 3,0 |
+| Farinha de soja desengordurada | 45,0 |
+| Proteína hidrolisada vegetal | 25,0 |
+| Glúten de trigo | 60,0 |
+| Outros produtos proteicos | 40,0 |
 
 ## ANEXO II — PERFIL MÍNIMO DE AMINOÁCIDOS DAS PROTEÍNAS DE SOJA ADICIONADAS AOS ALIMENTOS COM SOJA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Aminoácidos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Perfil mínimo de aminoácidos (miligrama de aminoácido por grama de proteína)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Histidina</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isoleucina</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leucina</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lisina</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metionina + cistina</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fenilalanina + tirosina</p></td>      <td rowspan="1" colspan="1"><p>71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Treonina</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triptofano</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valina</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>353</p></td>     </tr>    </tbody>   </table>
+| **Aminoácidos** | **Perfil mínimo de aminoácidos (miligrama de aminoácido por grama de proteína)** |
+| --- | --- |
+| Histidina | 19 |
+| Isoleucina | 33 |
+| Leucina | 67 |
+| Lisina | 55 |
+| Metionina + cistina | 23 |
+| Fenilalanina + tirosina | 71 |
+| Treonina | 31 |
+| Triptofano | 10 |
+| Valina | 45 |
+| Total | 353 |

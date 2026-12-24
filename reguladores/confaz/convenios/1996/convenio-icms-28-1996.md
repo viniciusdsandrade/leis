@@ -71,12 +71,41 @@ ANEXO ÚNICO
 
 TABELA I
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td>            <p>     Álcool Hidratado    </p>   </td>  </tr><tr><td>            <p>     Acre, Amapá e Roraima    </p>   </td>   <td>            <p>     16,25 %    </p>   </td>   <td>            <p>     20,00 %    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso do Sul, Piauí, Rondônia e Sergipe    </p>   </td>   <td>            <p>     17,00 %    </p>   </td>   <td>            <p>     23,00 %    </p>   </td>  </tr><tr><td>            <p>     Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins    </p>   </td>   <td>            <p>     20,00 %    </p>   </td>   <td>            <p>     25,00 %    </p>   </td>  </tr><tr><td>            <p>     Minas Gerais, Rio Grande do Norte, Rio Grande do Sul e Santa Catarina    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     23,00%    </p>   </td>  </tr><tr><td>            <p>     Distrito Federal, Goiás, Paraná e Rio de Janeiro    </p>   </td>   <td>            <p>     22,30 %    </p>   </td>   <td>            <p>     28,30 %    </p>   </td>  </tr><tr><td>            <p>     São Paulo    </p>   </td>   <td>            <p>     28,00 %    </p>   </td>   <td>            <p>     37,50 %    </p>   </td>  </tr></table>
+| Unidades Federadas | Gasolina Automotiva e Álcool Anidro | Álcool Hidratado |
+| --- | --- | --- |
+| Acre, Amapá e Roraima | 16,25 % | 20,00 % |
+| Mato Grosso do Sul, Piauí, Rondônia e Sergipe | 17,00 % | 23,00 % |
+| Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins | 20,00 % | 25,00 % |
+| Minas Gerais, Rio Grande do Norte, Rio Grande do Sul e Santa Catarina | 20,00% | 23,00% |
+| Distrito Federal, Goiás, Paraná e Rio de Janeiro | 22,30 % | 28,30 % |
+| São Paulo | 28,00 % | 37,50 % |
 
 TABELA II
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td colspan="2">            <p>     Álcool Hidratado    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     Alíquota de 7%    </p>   </td>   <td>            <p>     Alíquota de 12%    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Acre, Amapá e Roraima    </p>   </td>   <td>            <p>     48,80%    </p>   </td>   <td>            <p>     40,80%    </p>   </td>   <td>            <p>     55,00%    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondônia e Sergipe    </p>   </td>   <td>            <p>     52,52%    </p>   </td>   <td>            <p>     44,32%    </p>   </td>   <td>            <p>     56,00%    </p>   </td>  </tr><tr><td>            <p>     Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins    </p>   </td>   <td>            <p>     55,00%    </p>   </td>   <td>            <p>     46,66%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Minas Gerais, Rio Grande do Sul e Santa Catarina    </p>   </td>   <td>            <p>     52,52%    </p>   </td>   <td>            <p>     44,32%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Distrito Federal, Goiás, Paraná e Rio de Janeiro    </p>   </td>   <td>            <p>     59,09    </p>   </td>   <td>            <p>     50,54%    </p>   </td>   <td>            <p>     63,06%    </p>   </td>  </tr><tr><td>            <p>     São Paulo    </p>   </td>   <td>            <p>     70,50%    </p>   </td>   <td>            <p>     61,33%    </p>   </td>   <td>            <p>     70,66%    </p>   </td>  </tr></table>
+<table>
+<tr><td>Unidades Federadas</td><td colspan="2">Álcool Hidratado</td><td>Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td></td><td>Alíquota de 7%</td><td>Alíquota de 12%</td><td></td></tr>
+<tr><td>Acre, Amapá e Roraima</td><td>48,80%</td><td>40,80%</td><td>55,00%</td></tr>
+<tr><td>Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondônia e Sergipe</td><td>52,52%</td><td>44,32%</td><td>56,00%</td></tr>
+<tr><td>Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins</td><td>55,00%</td><td>46,66%</td><td>60,00%</td></tr>
+<tr><td>Minas Gerais, Rio Grande do Sul e Santa Catarina</td><td>52,52%</td><td>44,32%</td><td>60,00%</td></tr>
+<tr><td>Distrito Federal, Goiás, Paraná e Rio de Janeiro</td><td>59,09</td><td>50,54%</td><td>63,06%</td></tr>
+<tr><td>São Paulo</td><td>70,50%</td><td>61,33%</td><td>70,66%</td></tr>
+</table>
 
 TABELA III
 
-<table><tr><td colspan="5">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td colspan="2">            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Operações internas (%)    </p>   </td>   <td colspan="2">            <p>     Operações interestaduais (%)    </p>   </td>  </tr><tr><td colspan="2">            <p>     Acre, Amapá e Roraima    </p>   </td>   <td>            <p>     53,00 %    </p>   </td>   <td colspan="2">            <p>     104,00 %    </p>   </td>  </tr><tr><td colspan="2">            <p>     Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondônia e Sergipe    </p>   </td>   <td>            <p>     53,00 %    </p>   </td>   <td colspan="2">            <p>     104,00 %    </p>   </td>  </tr><tr><td colspan="2">            <p>     Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraíba, Pernambuco, Santa Catarina e Tocantins    </p>   </td>   <td>            <p>     51,00 %    </p>   </td>   <td colspan="2">            <p>     101,33 %    </p>   </td>  </tr><tr><td colspan="2">            <p>     Rio Grande do Sul    </p>   </td>   <td>            <p>     52,00%    </p>   </td>   <td colspan="2">            <p>     102,67%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Distrito Federal, Goiás e Mato Grosso    </p>   </td>   <td>            <p>     62,88 %    </p>   </td>   <td colspan="2">            <p>     117,17%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Paraná e Rio de Janeiro    </p>   </td>   <td>            <p>     54,00%    </p>   </td>   <td colspan="2">            <p>     105,33%    </p>   </td>  </tr><tr><td colspan="2">            <p>     São Paulo    </p>   </td>   <td>            <p>     61,00 %    </p>   </td>   <td colspan="2">            <p>     114,67 %    </p>   </td>  </tr><tr><td colspan="5">            <p>     Álcool Hidratado    </p>   </td>  </tr><tr><td>        </td>   <td colspan="2">        </td>   <td>            <p>     Alíquota de 7%    </p>   </td>   <td>            <p>     Alíquota de 12%    </p>   </td>  </tr><tr><td>            <p>     Rio de Janeiro    </p>   </td>   <td colspan="2">            <p>     55,00%    </p>   </td>   <td>            <p>     92,20%    </p>   </td>   <td>            <p>     81,86%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="5">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td colspan="2">Unidades Federadas</td><td>Operações internas (%)</td><td colspan="2">Operações interestaduais (%)</td></tr>
+<tr><td colspan="2">Acre, Amapá e Roraima</td><td>53,00 %</td><td colspan="2">104,00 %</td></tr>
+<tr><td colspan="2">Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondônia e Sergipe</td><td>53,00 %</td><td colspan="2">104,00 %</td></tr>
+<tr><td colspan="2">Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraíba, Pernambuco, Santa Catarina e Tocantins</td><td>51,00 %</td><td colspan="2">101,33 %</td></tr>
+<tr><td colspan="2">Rio Grande do Sul</td><td>52,00%</td><td colspan="2">102,67%</td></tr>
+<tr><td colspan="2">Distrito Federal, Goiás e Mato Grosso</td><td>62,88 %</td><td colspan="2">117,17%</td></tr>
+<tr><td colspan="2">Paraná e Rio de Janeiro</td><td>54,00%</td><td colspan="2">105,33%</td></tr>
+<tr><td colspan="2">São Paulo</td><td>61,00 %</td><td colspan="2">114,67 %</td></tr>
+<tr><td colspan="5">Álcool Hidratado</td></tr>
+<tr><td></td><td colspan="2"></td><td>Alíquota de 7%</td><td>Alíquota de 12%</td></tr>
+<tr><td>Rio de Janeiro</td><td colspan="2">55,00%</td><td>92,20%</td><td>81,86%</td></tr>
+</table>

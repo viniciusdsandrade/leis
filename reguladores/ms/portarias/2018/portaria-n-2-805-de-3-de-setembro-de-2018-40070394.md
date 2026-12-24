@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RJ</p></td><td><p>MACUCO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MACUCO</p></td><td><p>11504310000118024</p></td><td><p>28810006</p><p>35730019</p></td><td><p>239.049,00</p><p>300.000,00</p></td><td><p>539.049,00</p></td><td><p>10301201585810033</p><p>10301201585810033</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>539.049,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | MACUCO | FUNDO MUNICIPAL DE SAUDE DE MACUCO | 11504310000118024 | 28810006<br>35730019 | 239.049,00<br>300.000,00 | 539.049,00 | 10301201585810033<br>10301201585810033 |
+| TOTAL | 1 PROPOSTAS |  | 539.049,00 |  |  |  |  |

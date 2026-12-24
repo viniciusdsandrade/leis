@@ -35,7 +35,12 @@ II – o § 3º da cláusula terceira:
 
 “§ 3º Da combinação dos §§ 1º e 2º, o remetente deve adotar as seguintes MVAs ajustadas nas operações interestaduais:
 
-<table><tr><td rowspan="2">     <p>                     Alíquota interestadual        </p><p></p>                      </td>            <td colspan="3">     <p>                              </p><p></p>                       <p>                     Alíquota interna na unidade federada de destino        </p><p></p>                                 <p>                            </p><p></p>                      </td>           </tr><tr>        <td>     <p>             <strong>        12,00%        </strong></p><p></p>                      </td>            <td>     <p>             <strong>        17,00%        </strong></p><p></p>                      </td>            <td>     <p>             <strong>        18,00%        </strong></p><p></p>                      </td>           </tr><tr><td>     <p>             <strong>        12%        </strong></p><p></p>                      </td>            <td>     <p>                     65,86%        </p><p></p>                      </td>            <td>     <p>                     75,85%        </p><p></p>                      </td>            <td>     <p>                     78,00%        </p><p></p>                      </td>           </tr><tr><td>     <p>             <strong>        7%        </strong></p><p></p>                      </td>            <td>     <p>                     75,28%        </p><p></p>                      </td>            <td>     <p>                     85,84%        </p><p></p>                      </td>            <td>     <p>                     88,11%        </p><p></p>                      </td>           </tr></table>
+<table>
+<tr><td rowspan="2">Alíquota interestadual</td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td><strong>12,00%</strong></td><td><strong>17,00%</strong></td><td><strong>18,00%</strong></td></tr>
+<tr><td><strong>12%</strong></td><td>65,86%</td><td>75,85%</td><td>78,00%</td></tr>
+<tr><td><strong>7%</strong></td><td>75,28%</td><td>85,84%</td><td>88,11%</td></tr>
+</table>
 
 ”.
 

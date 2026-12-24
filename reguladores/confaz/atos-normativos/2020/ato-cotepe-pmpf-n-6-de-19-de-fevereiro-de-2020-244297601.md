@@ -25,7 +25,11 @@ CONSIDERANDO o disposto na cláusula décima do Convênio ICMS 110/07, de 28 de 
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Pará por meio de mensagem eletrônica do dia 17.02.2020, registrada no processo SEI nº 12004.100047/2020-73, fica alterado o Ato COTEPE/PMPF 05/20, de 7 de fevereiro de 2020, no item 14, referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>14</p></td><td><p>PA</p></td><td><p>4,5680</p></td><td><p>4,5680</p></td><td><p>4,0170</p></td><td><p>4,0880</p></td><td><p>5,7862</p></td><td><p>5,7862</p></td><td><p>-</p></td><td><p>3,7350</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  |  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| 14 | PA | 4,5680 | 4,5680 | 4,0170 | 4,0880 | 5,7862 | 5,7862 | - | 3,7350 | - | - | - | - |
 
 Notas Explicativas:
 

@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 22 MS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Caixa de Assistência dos Servidores do Estado de Mato Grosso - Hospital Cassems Unidade de Campo Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.311.093/0014-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9081496</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Mato Grosso, nº 5.151, Bairro: Caranda Bosque, Campo Grande/MS, CEP: 79.002-230.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 22 MS 01
+
+I - denominação: Caixa de Assistência dos Servidores do Estado de Mato Grosso - Hospital Cassems Unidade de Campo Grande
+
+II - CNPJ: 04.311.093/0014-40
+
+III - CNES: 9081496
+
+IV - endereço: Avenida Mato Grosso, nº 5.151, Bairro: Caranda Bosque, Campo Grande/MS, CEP: 79.002-230.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,11 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 22 MS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Soraia Teixeira Romanini, hematologista e hemoterapeuta, CRM 5113 - MS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Renato Hideki Yamada, hematologista e hemoterapeuta pediátrico, CRM 7664 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 22 MS 01
+
+I - responsável técnico: Soraia Teixeira Romanini, hematologista e hemoterapeuta, CRM 5113 - MS;
+
+II - membro: Renato Hideki Yamada, hematologista e hemoterapeuta pediátrico, CRM 7664 - MS.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

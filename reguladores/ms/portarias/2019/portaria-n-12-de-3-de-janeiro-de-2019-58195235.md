@@ -31,7 +31,26 @@ Considerando o processo constante de atualização dos procedimentos do Componen
 
 **Art.1º** Fica incluído, na Tabela de Procedimentos do SUS no Grupo 06: Medicamentos, Subgrupo 04 - Componente Especializado da Assistência Farmacêutica, Forma de Organização 69- Inibidores de Interleucinas, o seguinte medicamento:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Procedimento</p> 			</td> 			<td> 			<p>06.04.69.002 - 9 SECUQUINUMABE MG/ML SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Origem</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instrumento de registro</p> 			</td> 			<td> 			<p>06-APAC (Proc.Principal)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Modalidade</p> 			</td> 			<td> 			<p>01-Ambulatorial</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Complexidade</p> 			</td> 			<td> 			<p>AC- Alta Complexidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tipo de Financiamento</p> 			</td> 			<td> 			<p>02- Assistência Farmacêutica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Quantidade máxima</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sexo</p> 			</td> 			<td> 			<p>Ambos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Idade Mínima</p> 			</td> 			<td> 			<p>18 Anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Idade Máxima</p> 			</td> 			<td> 			<p>130 Anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor ambulatorial SA</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor ambulatorial total</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor hospitalar SP</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor hospitalar SH</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor hospitalar total</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CID principal</p> 			</td> 			<td> 			<p>M45, M46.8, M07.0, M 07.2, M07.3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CBO</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço/Classificação</p> 			</td> 			<td> 			<p>125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Atributo Complementar</p> 			</td> 			<td> 			<p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p> 			</td> 		</tr> 	</tbody> </table>
+| Procedimento | 06.04.69.002 - 9 SECUQUINUMABE MG/ML SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Origem |  |
+| Instrumento de registro | 06-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 4 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 0,00 |
+| Valor ambulatorial total | R$ 0,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | M45, M46.8, M07.0, M 07.2, M07.3 |
+| CBO |  |
+| Serviço/Classificação | 125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS na competência janeiro de 2019.
 

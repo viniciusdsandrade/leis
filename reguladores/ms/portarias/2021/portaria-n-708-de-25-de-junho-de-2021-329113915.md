@@ -31,7 +31,11 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Fica alterado, para medicamentos do CEAF da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o atributo referente a valor ambulatorial, conforme a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.001-7 - SACUBITRIL 24 mg+VALSARTANA 26 mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Valor ambulatorial SA: R$3,46</p><p>Valor ambulatorial total: R$3,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.002-5 - SACUBITRIL 49 mg+VALSARTANA 51mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.003-3 - SACUBITRIL 97mg+VALSARTANA 103mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.83.001-7 - SACUBITRIL 24 mg+VALSARTANA 26 mg (POR COMPRIMIDO) | Valor ambulatorial SA: R$3,46<br>Valor ambulatorial total: R$3,46 |
+| 06.04.83.002-5 - SACUBITRIL 49 mg+VALSARTANA 51mg (POR COMPRIMIDO) |  |
+| 06.04.83.003-3 - SACUBITRIL 97mg+VALSARTANA 103mg (POR COMPRIMIDO) |  |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção das providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, com vistas a implantar as alterações definidas por esta Portaria.
 

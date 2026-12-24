@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 42ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>TECHNICAE PROJETOS E SERVIÇOS AUTOMOTIVOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>16.924.926/0001-03</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 706/GM/MD, DE 13 DE JUNHO DE 2016</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | TECHNICAE PROJETOS E SERVIÇOS AUTOMOTIVOS LTDA | 16.924.926/0001-03 | PORTARIA Nº 706/GM/MD, DE 13 DE JUNHO DE 2016 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

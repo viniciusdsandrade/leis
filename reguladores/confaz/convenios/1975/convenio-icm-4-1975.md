@@ -102,10 +102,27 @@ CONVÊNIO ICM 04/75
 
 TABELA I
 
-<table><tr><td>            <p>     CÓDIGO    </p>   </td>   <td>            <p>     MERCADORIAS    </p>   </td>  </tr><tr><td>            <p>     Posição          Subposição e Item    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     71.02            01.00    </p>    <p>     02.02    </p>    <p>     02.99    </p>    <p>     04.00    </p>   </td>   <td>            <p>     Diamantes Industriais    </p>    <p>     Lapidados    </p>    <p>     Qualquer outro    </p>    <p>     Outras pedras preciosas e semi-preciosas, trabalhadas ou lapidadas    </p>   </td>  </tr><tr><td>            <p>     71.04            00.00    </p>   </td>   <td>            <p>     Pós de pedras preciosas ou semi-preciosas, e de pedras sintéticas    </p>   </td>  </tr><tr><td>            <p>     71.05            00.00    </p>   </td>   <td>            <p>     Prata e suas ligas (inclusive a prata dourada e a prata platinada) em bruto ou semi-trabalhada    </p>   </td>  </tr><tr><td>            <p>     71.07            00.00    </p>   </td>   <td>            <p>     Ouro e suas ligas (inclusive o ouro platinado) em bruto ou semi-trabalhado    </p>   </td>  </tr><tr><td>            <p>     71.09            00.00    </p>   </td>   <td>            <p>     Platina e metais do grupo da platina e suas ligas, em bruto ou semi-trabalhados    </p>   </td>  </tr><tr><td>            <p>     71.11            00.00    </p>   </td>   <td>            <p>     Cinzas de ourivesaria, fragmentos e desperdícios ou resíduos de metais preciosos.    </p>   </td>  </tr></table>
+| CÓDIGO | MERCADORIAS |
+| --- | --- |
+| Posição Subposição e Item |  |
+| 71.02 01.00<br>02.02<br>02.99<br>04.00 | Diamantes Industriais<br>Lapidados<br>Qualquer outro<br>Outras pedras preciosas e semi-preciosas, trabalhadas ou lapidadas |
+| 71.04 00.00 | Pós de pedras preciosas ou semi-preciosas, e de pedras sintéticas |
+| 71.05 00.00 | Prata e suas ligas (inclusive a prata dourada e a prata platinada) em bruto ou semi-trabalhada |
+| 71.07 00.00 | Ouro e suas ligas (inclusive o ouro platinado) em bruto ou semi-trabalhado |
+| 71.09 00.00 | Platina e metais do grupo da platina e suas ligas, em bruto ou semi-trabalhados |
+| 71.11 00.00 | Cinzas de ourivesaria, fragmentos e desperdícios ou resíduos de metais preciosos. |
 
 CONVÊNIO ICM 04/75
 
 TABELA II
 
-<table><tr><td>            <p>     C Ó D I G O    </p>   </td>   <td>            <p>     M E R C A D O R I A S    </p>   </td>  </tr><tr><td>            <p>     Posição    Subposição e Item    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     71.06         00.00    </p>   </td>   <td>            <p>     Folheados de prata, em bruto ou semi-trabalhados    </p>   </td>  </tr><tr><td>            <p>     71.08         00.00    </p>   </td>   <td>            <p>     Folheados de ouro sobre metais comuns ou sobre prata, em bruto ou semi-trabalhados    </p>   </td>  </tr><tr><td>            <p>     71.10         00.00    </p>   </td>   <td>            <p>     Folheados de platina ou de metais do grupo da platina, sobre metais comuns ou sobre metais preciosos, em bruto ou semi-trabalhados    </p>   </td>  </tr><tr><td>            <p>     71.12         00.00    </p>   </td>   <td>            <p>     Artigos de bijuteria e de joalheria e suas partes, de metais preciosos ou de folheados de metais preciosos.    </p>   </td>  </tr><tr><td>            <p>     71.13         00.00    </p>   </td>   <td>            <p>     Artigos de ourivesaria e suas partes, de metais preciosos ou de folheados de metais preciosos    </p>   </td>  </tr><tr><td>            <p>     71.14         00.00    </p>   </td>   <td>            <p>     Outras obras de metais preciosos ou de folheados de metais preciosos    </p>   </td>  </tr><tr><td>            <p>     71.15         02.00       99.00    </p>   </td>   <td>            <p>     De pedras preciosas ou semi-preciosas, com ou sem fecho    </p>    <p>     Outros    </p>   </td>  </tr></table>
+| C Ó D I G O | M E R C A D O R I A S |
+| --- | --- |
+| Posição Subposição e Item |  |
+| 71.06 00.00 | Folheados de prata, em bruto ou semi-trabalhados |
+| 71.08 00.00 | Folheados de ouro sobre metais comuns ou sobre prata, em bruto ou semi-trabalhados |
+| 71.10 00.00 | Folheados de platina ou de metais do grupo da platina, sobre metais comuns ou sobre metais preciosos, em bruto ou semi-trabalhados |
+| 71.12 00.00 | Artigos de bijuteria e de joalheria e suas partes, de metais preciosos ou de folheados de metais preciosos. |
+| 71.13 00.00 | Artigos de ourivesaria e suas partes, de metais preciosos ou de folheados de metais preciosos |
+| 71.14 00.00 | Outras obras de metais preciosos ou de folheados de metais preciosos |
+| 71.15 02.00 99.00 | De pedras preciosas ou semi-preciosas, com ou sem fecho<br>Outros |

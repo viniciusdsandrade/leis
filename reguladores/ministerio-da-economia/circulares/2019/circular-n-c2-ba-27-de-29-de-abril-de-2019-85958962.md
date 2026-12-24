@@ -19,6 +19,8 @@ CIRCULAR Nº 27, DE 29 DE ABRIL DE 2019
 
 O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINISTÉRIO DA ECONOMIA, nos termos do Acordo sobre a Implementação do Artigo VI do Acordo Geral sobre Tarifas e Comércio - GATT 1994, aprovado pelo Decreto Legislativo no30, de 15 de dezembro de 1994, e promulgado pelo Decreto no1.355, de 30 de dezembro de 1994, de acordo com o disposto no artigo 60 do Decreto no8.058, de 26 de julho de 2013, tendo em vista o que consta do Processo MDIC/SECEX no52272.001503/2018-33, decide tornar público o novo prazo de encerramento da fase de manifestação sobre os dados e as informações constantes dos autos restritos do processo no âmbito da revisão de final de período da medida antidumping aplicada às importações brasileiras de laminados planos de aço ao silício, denominados magnéticos, de grãos não orientados (aço GNO), comumente classificadas nos subitens 7225.19.00 e 7226.19.00 da Nomenclatura Comum do Mercosul - NCM, originárias da China, da Coreia do Sul e de Taipé Chinês, e de dano à indústria doméstica decorrente de tal prática:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazo</p></td><td><p>Data prevista</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>15 de maio de 2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazo | Data prevista |
+| --- | --- | --- |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 15 de maio de 2019 |
 
 HERLON ALVES BRANDÃO

@@ -41,7 +41,15 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 02 MG 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Biocor Hospital de Doenças Cardiovasculares LTDA .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 20.294.088/0001-09 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2695634 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Alameda da Serra, nº 217, Bairro: Vila da Serra, Nova Lima/MG, CEP: 34.000-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 02 MG 13
+
+I - denominação: Biocor Hospital de Doenças Cardiovasculares LTDA .
+
+II - CNPJ: 20.294.088/0001-09 .
+
+III - CNES: 2695634 .
+
+IV - endereço: Avenida Alameda da Serra, nº 217, Bairro: Vila da Serra, Nova Lima/MG, CEP: 34.000-000.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,11 +59,27 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Hospital de Base do Distrito Federal .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.481.233/0001-72 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0010456.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SMHS, Quadra 101, Área especial n° 01, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 DF 01
+
+I - denominação: Instituto Hospital de Base do Distrito Federal .
+
+II - CNPJ: 28.481.233/0001-72 .
+
+III - CNES: 0010456.
+
+IV - endereço: SMHS, Quadra 101, Área especial n° 01, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 SP 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Ophthal Hospital Especializado Ltda.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 69.115.442/0001-80.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES:6311253.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Ministro Gabriel de Rezende Passos, nº 500, 3 andar Conj. 308, Bairro: Moema, São Paulo/SP, CEP: 04521-022.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 SP 09
+
+I - denominação: Ophthal Hospital Especializado Ltda.
+
+II - CNPJ: 69.115.442/0001-80.
+
+III - CNES:6311253.
+
+IV - endereço: Rua Ministro Gabriel de Rezende Passos, nº 500, 3 andar Conj. 308, Bairro: Moema, São Paulo/SP, CEP: 04521-022.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de pele ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +89,15 @@ PELE: 24.24
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 13 08 SP 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital das Clínicas FAEPA Ribeirão Preto .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 57.722.118/0001-40 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2082187 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Campus Universitário, s/n°, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 13 08 SP 07
+
+I - denominação: Hospital das Clínicas FAEPA Ribeirão Preto .
+
+II - CNPJ: 57.722.118/0001-40 .
+
+III - CNES: 2082187 .
+
+IV - endereço: Campus Universitário, s/n°, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -73,7 +105,35 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 MG 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Helcio Antonio Tavares Filho, nefrologista, CRM 18516-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Michele Hostalacio Duarte, nefrologista, CRM 28196-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carlos Eduardo Corradi Fonseca, urologista, CRM 11193-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV- membro: Daniel Xavier Lima, urologista, CRM 33695-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Lucas Mendes Nogueira Nogueira, urologista, CRM 32117-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Mario Soto Júnior, urologista, CRM 22824-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Paulo Cesar Viegas Martins, urologista, CRM 26125-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Renato Teixeira Penna Mascarenhas, urologista, CRM 26073-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Bernardo Xavier Lima, urologista, CRM 23656-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Sylvia Aparecida Dias Turani, nefrologista, CRM 66945-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Leonardo Ferber Drumond, cirurgião cardiovascular, CRM 24985-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Leonardo Ferber Drumond, cirurgião cardiovascular, CRM 24985-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Bayard Gontijo Filho, cirurgião cardiovascular, CRM 6272-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Fernando Antonio Fantini, cirurgião cardiovascular, CRM 8222-MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 MG 36
+
+I - responsável técnico: Helcio Antonio Tavares Filho, nefrologista, CRM 18516-MG;
+
+II - membro: Michele Hostalacio Duarte, nefrologista, CRM 28196-MG;
+
+III - membro: Carlos Eduardo Corradi Fonseca, urologista, CRM 11193-MG;
+
+IV- membro: Daniel Xavier Lima, urologista, CRM 33695-MG;
+
+V - membro: Lucas Mendes Nogueira Nogueira, urologista, CRM 32117-MG;
+
+VI - membro: Mario Soto Júnior, urologista, CRM 22824-MG;
+
+VII - membro: Paulo Cesar Viegas Martins, urologista, CRM 26125-MG;
+
+VIII - membro: Renato Teixeira Penna Mascarenhas, urologista, CRM 26073-MG;
+
+IX - membro: Bernardo Xavier Lima, urologista, CRM 23656-MG;
+
+X - membro: Sylvia Aparecida Dias Turani, nefrologista, CRM 66945-MG;
+
+XI - membro: Leonardo Ferber Drumond, cirurgião cardiovascular, CRM 24985-MG;
+
+XII - membro: Leonardo Ferber Drumond, cirurgião cardiovascular, CRM 24985-MG;
+
+XIII - membro: Bayard Gontijo Filho, cirurgião cardiovascular, CRM 6272-MG;
+
+XIV - membro: Fernando Antonio Fantini, cirurgião cardiovascular, CRM 8222-MG.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -81,13 +141,37 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Nara Lidia Vieira Lopes, CRM 18918-DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Larissa Fernanda Queiroz Elias, oftalmologista, CRM 22685-DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Adriana Cristina Gaeta de Aquino Costa, oftalmologista, CRM 9171-DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Edney de Resende Moura Filho, oftalmologista, CRM 13058-DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Micheline Borges Lucas Cresta, oftalmologista, CRM 12736-DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 DF 01
+
+I - responsável técnico: Nara Lidia Vieira Lopes, CRM 18918-DF
+
+II - membro: Larissa Fernanda Queiroz Elias, oftalmologista, CRM 22685-DF;
+
+III - membro: Adriana Cristina Gaeta de Aquino Costa, oftalmologista, CRM 9171-DF;
+
+IV - membro: Edney de Resende Moura Filho, oftalmologista, CRM 13058-DF;
+
+V - membro: Micheline Borges Lucas Cresta, oftalmologista, CRM 12736-DF.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 SP 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carlos França Rangel, oftalmologista, CRM 22331-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernando Pistarini Gonçalves, oftalmologista, CRM 104198-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Enzo Hirata, oftalmologista, CRM 61070-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rosangela aparecida Simoceli, oftalmologista, CRM 45500-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marivaldo Castro de Oliveira, oftalmologista, CRM 22323-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 SP 23
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Sergio Thomaz, oftalmologista, CRM 47797 -SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Alexandre Thomas, oftalmologista, CRM 53946 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Carlos França Rangel, oftalmologista, CRM 22331-SP;
+
+II - membro: Fernando Pistarini Gonçalves, oftalmologista, CRM 104198-SP;
+
+III - membro: Enzo Hirata, oftalmologista, CRM 61070-SP;
+
+IV - membro: Rosangela aparecida Simoceli, oftalmologista, CRM 45500-SP;
+
+V - membro: Marivaldo Castro de Oliveira, oftalmologista, CRM 22323-SP.
+
+Nº do SNT: 1 11 02 SP 15
+
+I - responsável técnico: Sergio Thomaz, oftalmologista, CRM 47797 -SP;
+
+II - membro: Alexandre Thomas, oftalmologista, CRM 53946 - SP.
 
 **Art. 6º** As renovações de autorizações concedidas por meio desta Portaria - aos estabelecimentos e equipes de saúde especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

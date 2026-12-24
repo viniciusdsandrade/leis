@@ -237,4 +237,28 @@ MARCOS BEZERRA ABBOTT GALVÃO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>CRITÉRIO</p></td><td><p>PONTUAÇÃO</p></td></tr><tr><td><p>1. VIDA FUNCIONAL</p></td><td></td></tr><tr><td><p>1.1 Afastamentos anteriores</p></td><td></td></tr><tr><td><p>- Nenhum afastamento superior a 90 dias consecutivos</p></td><td><p>20</p></td></tr><tr><td><p>- Nenhum afastamento superior a 90 dias consecutivos nos últimos 10 anos</p></td><td><p>15</p></td></tr><tr><td><p>- Nenhum afastamento superior a 90 dias nos últimos 5 anos</p><p></p></td><td><p>10</p></td></tr><tr><td><p>1.2 Tempo de serviço na carreira ou no cargo</p></td><td></td></tr><tr><td><p>- mais de 10 anos</p></td><td><p>5</p></td></tr><tr><td><p>- até 10 anos</p></td><td><p>10</p></td></tr><tr><td><p>1.3 Ocupação de Cargo em Comissão</p></td><td></td></tr><tr><td><p>- DAS 5, 6, NES ou equivalente</p></td><td><p>2</p></td></tr><tr><td><p>- DAS 4, FCPE 4 ou equivalente</p></td><td><p>6</p></td></tr><tr><td><p>- DAS 3, FCPE 3 ou equivalente</p></td><td><p>9</p></td></tr><tr><td><p>- DAS 1 e 2, FCPE 1 e 2 ou equivalente</p></td><td><p>10</p></td></tr><tr><td><p>Diplomata que não ocupa Cargo em Comissão</p></td><td><p>10</p></td></tr><tr><td><p>- FG 1 ou equivalente</p></td><td><p>3</p></td></tr><tr><td><p>- FG 2 ou equivalente</p></td><td><p>2</p></td></tr><tr><td><p>- FG 3 ou equivalente</p></td><td><p>1</p></td></tr><tr><td><p>2. NATUREZA DO CURSO E RELEVÂNCIA DO ESTUDO</p></td><td></td></tr><tr><td><p>2.1 Natureza do curso</p></td><td></td></tr><tr><td><p>- Doutorado ou Pós-Doutorado</p></td><td><p>5</p></td></tr><tr><td><p>- Mestrado</p></td><td><p>10</p></td></tr><tr><td><p>2.2 Relevância do estudo para o desenvolvimento das competências institucionais do Ministério das Relações Exteriores e para a aplicabilidade dos conhecimentos adquiridos.</p></td><td><p>0 a 25</p></td></tr><tr><td><p>3. QUALIDADE DO PROJETO DE PESQUISA</p><p></p></td><td><p>0 a 25</p></td></tr></table>
+| CRITÉRIO | PONTUAÇÃO |
+| --- | --- |
+| 1. VIDA FUNCIONAL |  |
+| 1.1 Afastamentos anteriores |  |
+| - Nenhum afastamento superior a 90 dias consecutivos | 20 |
+| - Nenhum afastamento superior a 90 dias consecutivos nos últimos 10 anos | 15 |
+| - Nenhum afastamento superior a 90 dias nos últimos 5 anos | 10 |
+| 1.2 Tempo de serviço na carreira ou no cargo |  |
+| - mais de 10 anos | 5 |
+| - até 10 anos | 10 |
+| 1.3 Ocupação de Cargo em Comissão |  |
+| - DAS 5, 6, NES ou equivalente | 2 |
+| - DAS 4, FCPE 4 ou equivalente | 6 |
+| - DAS 3, FCPE 3 ou equivalente | 9 |
+| - DAS 1 e 2, FCPE 1 e 2 ou equivalente | 10 |
+| Diplomata que não ocupa Cargo em Comissão | 10 |
+| - FG 1 ou equivalente | 3 |
+| - FG 2 ou equivalente | 2 |
+| - FG 3 ou equivalente | 1 |
+| 2. NATUREZA DO CURSO E RELEVÂNCIA DO ESTUDO |  |
+| 2.1 Natureza do curso |  |
+| - Doutorado ou Pós-Doutorado | 5 |
+| - Mestrado | 10 |
+| 2.2 Relevância do estudo para o desenvolvimento das competências institucionais do Ministério das Relações Exteriores e para a aplicabilidade dos conhecimentos adquiridos. | 0 a 25 |
+| 3. QUALIDADE DO PROJETO DE PESQUISA | 0 a 25 |

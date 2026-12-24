@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>RJ</p> </td> <td> <p>09.185.485/0001-00</p> </td> <td> <p>78.426.438</p> </td> <td> <p>ENEVA COMERCIALIZADORA DE ENERGIA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>24</td><td>RJ</td><td>09.185.485/0001-00</td><td>78.426.438</td><td>ENEVA COMERCIALIZADORA DE ENERGIA LTDA</td></tr>
+</table>
 
 ”.
 

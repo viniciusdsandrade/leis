@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 Centro Especializado em Reabilitação - CER IV
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE INCENTIVO</p></td><td><p>Código de Habilitação</p></td><td><p>Modalidades</p></td><td><p>CUSTEIO ANUAL</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>CNPJ DO FUNDO</p></td><td><p>Portaria de habilitação</p></td></tr><tr><td><p>AM</p></td><td><p>Manaus</p></td><td><p>POLICLÍNICA CODAJÁS</p></td><td><p>2018756</p></td><td><p>Dupla</p></td><td><p>Centro Especializado em Reabilitação tipo III</p></td><td><p>22.08, 22.10 e 22.11</p></td><td><p>Física, Auditiva e Visual</p></td><td><p>R$ 2.400.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>03.590364/0001-67</p></td><td><p>Portaria n° 496/SAS/MS de 3 de março de 2013 e Portaria nº 778/GM/MS, de 9 de setembro de 2013</p></td></tr></table>
+| UF | Município | Estabelecimento | CNES | GESTÃO | TIPO DE INCENTIVO | Código de Habilitação | Modalidades | CUSTEIO ANUAL | CUSTEIO MENSAL | CNPJ DO FUNDO | Portaria de habilitação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | Manaus | POLICLÍNICA CODAJÁS | 2018756 | Dupla | Centro Especializado em Reabilitação tipo III | 22.08, 22.10 e 22.11 | Física, Auditiva e Visual | R$ 2.400.000,00 | R$ 200.000,00 | 03.590364/0001-67 | Portaria n° 496/SAS/MS de 3 de março de 2013 e Portaria nº 778/GM/MS, de 9 de setembro de 2013 |

@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Renovação</p></td><td><p>Gestão</p></td></tr><tr><td><p>CE</p></td><td><p>Itapipoca</p></td><td><p>230640</p></td><td><p>7569793</p></td><td><p>42074</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.237533/2014-80</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | NUP - SEI | Valor Anual de Renovação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Itapipoca | 230640 | 7569793 | 42074 | Opção V | 82.02 | 25000.237533/2014-80 | R$ 1.500.000,00 | Municipal |

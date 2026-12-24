@@ -29,16 +29,36 @@ Substituto
 
 Área de Estudo/Disciplina: Administração - 40 horas (03 vagas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Valquiria Constancio Batista</p></td>      <td rowspan="1" colspan="1"><p>79,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>013</p></td>      <td rowspan="1" colspan="1"><p>Wanderbeg Correia de Araujo</p></td>      <td rowspan="1" colspan="1"><p>78,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>Alexsandro Stein Fernandes</p></td>      <td rowspan="1" colspan="1"><p>75,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>012</p></td>      <td rowspan="1" colspan="1"><p>Gessélia da Costa Silva de Ataydes</p></td>      <td rowspan="1" colspan="1"><p>71,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 001 | Valquiria Constancio Batista | 79,50 | 1º |
+| 013 | Wanderbeg Correia de Araujo | 78,40 | 2º |
+| 010 | Alexsandro Stein Fernandes | 75,80 | 3º |
+| 012 | Gessélia da Costa Silva de Ataydes | 71,60 | 4º |
 
 Área de Estudo/Disciplina: Educação Física - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>006</p></td>      <td rowspan="1" colspan="1"><p>Cibele Franco Costa Marques</p></td>      <td rowspan="1" colspan="1"><p>73,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>Matheus Lima Frossard</p></td>      <td rowspan="1" colspan="1"><p>66,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>Eleomar Comério Margotto</p></td>      <td rowspan="1" colspan="1"><p>50,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 006 | Cibele Franco Costa Marques | 73,50 | 1º |
+| 004 | Matheus Lima Frossard | 66,80 | 2º |
+| 002 | Eleomar Comério Margotto | 50,60 | 3º |
 
 Área de Estudo/Disciplina: Matemática - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>011</p></td>      <td rowspan="1" colspan="1"><p>Renata Pilon Cevolani</p></td>      <td rowspan="1" colspan="1"><p>69,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>008</p></td>      <td rowspan="1" colspan="1"><p>Renata Gaspar da Costa</p></td>      <td rowspan="1" colspan="1"><p>69,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 011 | Renata Pilon Cevolani | 69,70 | 1º |
+| 008 | Renata Gaspar da Costa | 69,00 | 2º |
 
 Área de Estudo/Disciplina: Sociologia - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>006</p></td>      <td rowspan="1" colspan="1"><p>Daniela Batista Aguilar</p></td>      <td rowspan="1" colspan="1"><p>73,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>008</p></td>      <td rowspan="1" colspan="1"><p>Carla dos Santos Mattos</p></td>      <td rowspan="1" colspan="1"><p>72,76</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>007</p></td>      <td rowspan="1" colspan="1"><p>Roberta Reis Grudzinski</p></td>      <td rowspan="1" colspan="1"><p>70,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>Daniela Cristina Neves de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>62,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Nara Lima Mascarenhas Barbosa</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>Luana Puppin Pratti</p></td>      <td rowspan="1" colspan="1"><p>59,20</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>005</p></td>      <td rowspan="1" colspan="1"><p>Abraão Jacinto Pereira</p></td>      <td rowspan="1" colspan="1"><p>52,68</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 006 | Daniela Batista Aguilar | 73,40 | 1º |
+| 008 | Carla dos Santos Mattos | 72,76 | 2º |
+| 007 | Roberta Reis Grudzinski | 70,40 | 3º |
+| 002 | Daniela Cristina Neves de Oliveira | 62,20 | 4º |
+| 001 | Nara Lima Mascarenhas Barbosa | 60,00 | 5º |
+| 004 | Luana Puppin Pratti | 59,20 | 6º |
+| 005 | Abraão Jacinto Pereira | 52,68 | 7º |

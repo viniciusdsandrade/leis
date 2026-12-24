@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Pontifica Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GRAZZIOTIN  S/A</p> </td> <td> <p>88.630.413/0002-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0262013, nome:  Sislog ECF, versão: 7.7.3, código: MD-5:</p> <p>662ceb23912acf8ee880a6b838b8cb8b</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GRAZZIOTIN S/A | 88.630.413/0002-81 | Laudo de Análise Funcional de PAF-ECF número: PRS0262013, nome: Sislog ECF, versão: 7.7.3, código: MD-5:<br>662ceb23912acf8ee880a6b838b8cb8b |
 
 2\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GDI DESENVOLVIMENTO DE SISTEMAS LTDA.</p> </td> <td> <p>13.408.130/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL2892013, nome: GDI-PAF, versão: 3.0.0.0, código: MD-5:</p> <p>3C96C3A6C630EA7B27AA5A6F7403CDFB</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GDI DESENVOLVIMENTO DE SISTEMAS LTDA. | 13.408.130/0001-00 | Laudo de Análise Funcional de PAF-ECF número: IFL2892013, nome: GDI-PAF, versão: 3.0.0.0, código: MD-5:<br>3C96C3A6C630EA7B27AA5A6F7403CDFB |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

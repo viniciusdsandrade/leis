@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações –FINATEL
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Itautec S/A – Grupo Itautec     </p>    </td>    <td>     <p>      54.526.082/0004-84     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0052011, nome: SAC C&amp;A,, versão: 7, código MD-5:  90258005434336195f839cbfb35b3721     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Itautec S/A – Grupo Itautec | 54.526.082/0004-84 | Laudo de Análise Funcional de PAF-ECF número INA0052011, nome: SAC C&amp;A,, versão: 7, código MD-5: 90258005434336195f839cbfb35b3721 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

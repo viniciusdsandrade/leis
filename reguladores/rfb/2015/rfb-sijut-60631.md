@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60631/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60631/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60631"
-sha256_texto: "6533f4e53783809525d0315d0dddd46b7ebdd53acdf0f11755d7f9ef05b9ff20"
+sha256_texto: "6eacea89b779babe5fb69d5a8b52ad542dd3c08391c7c863904ff3a4a9e0b9ec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 3, de 27 de janeiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, no uso das atribu
 
 **Art. 1º** Fica incluída no Registro de Ajudantes de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO  				Nº</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CARINA  				CÉZAR DA SILVA FARIAS</p>  			</td>  			<td>  				<p>253.856.508-11</p>  			</td>  			<td>  				<p>10840.724356/2014-16</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| CARINA CÉZAR DA SILVA FARIAS | 253.856.508-11 | 10840.724356/2014-16 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

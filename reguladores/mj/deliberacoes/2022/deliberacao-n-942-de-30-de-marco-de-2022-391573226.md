@@ -45,4 +45,11 @@ Pela Agência Nacional de Transportes Aquaviários
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>06 A 17 JUNHO</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>AMAZON AÇO INDÚSTRIA E COMÉRCIO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>05.477.207/0001-75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ATEM'S DISTRIBUIDORA DE PETRÓLEO S/A</p></td>      <td rowspan="1" colspan="1"><p>03.987.364/0001-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CIMENTO VENCEMOS DO AMAZONAS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>00.013.314/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>HERMASA NAVEGAÇÃO DA AMAZÔNIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>84.590.892/0002-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>OCRIM S/A PRODUTOS ALIMENTÍCIOS</p></td>      <td rowspan="1" colspan="1"><p>61.065.199/0006-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SUPER TERMINAIS COMÉRCIO E INDÚSTRIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>04.335.535/0001-74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TERMINAIS FLUVIAIS DO BRASIL S/A (TFB)</p></td>      <td rowspan="1" colspan="1"><p>11.389.394/0002-19</p></td>     </tr>    </tbody>   </table>
+| 06 A 17 JUNHO | AM | AMAZON AÇO INDÚSTRIA E COMÉRCIO LTDA. | 05.477.207/0001-75 |
+| --- | --- | --- | --- |
+|  |  | ATEM'S DISTRIBUIDORA DE PETRÓLEO S/A | 03.987.364/0001-03 |
+|  |  | CIMENTO VENCEMOS DO AMAZONAS LTDA. | 00.013.314/0001-29 |
+|  |  | HERMASA NAVEGAÇÃO DA AMAZÔNIA LTDA. | 84.590.892/0002-07 |
+|  |  | OCRIM S/A PRODUTOS ALIMENTÍCIOS | 61.065.199/0006-35 |
+|  |  | SUPER TERMINAIS COMÉRCIO E INDÚSTRIA LTDA. | 04.335.535/0001-74 |
+|  |  | TERMINAIS FLUVIAIS DO BRASIL S/A (TFB) | 11.389.394/0002-19 |

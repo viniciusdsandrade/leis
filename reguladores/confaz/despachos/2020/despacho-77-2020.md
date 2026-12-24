@@ -27,18 +27,26 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Educacional Serra dos Órgãos – UNIFESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Ponto.Sys Sistemas e Automação Ltda-ME.</p> <p>Av. Raul Furquim, 2.117, Sala 02, Jardim Marajá</p> <p>Bebedouro/SP</p> <p>CEP: 14.706-100</p> </td> <td> <p>07.106.443/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0102020</p> <p>Nome: Virtual Store</p> <p>Versão: 2.5.0.0</p> <p>Código MD5: C4A5FE66F91286F1F007EBA08D3AA5DE</p> <p>Data do término da análise: 06/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ponto.Sys Sistemas e Automação Ltda-ME.<br>Av. Raul Furquim, 2.117, Sala 02, Jardim Marajá<br>Bebedouro/SP<br>CEP: 14.706-100 | 07.106.443/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0102020<br>Nome: Virtual Store<br>Versão: 2.5.0.0<br>Código MD5: C4A5FE66F91286F1F007EBA08D3AA5DE<br>Data do término da análise: 06/10/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Nedel Sistemas Ltda</p> <p>Avenida Beira Rio, 349 – Pavimento superior, Centro</p> <p>Itapiranga/SC</p> <p>CEP: 89.896-000</p> </td> <td> <p>00.351.329/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3632020</p> <p>Nome: DIGIPDV</p> <p>Versão: 2.9.1.0</p> <p>Código MD5: 53244B9BBFC75090A6670F1AFA9D44D7</p> <p>Data do término da análise: 14/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Nedel Sistemas Ltda<br>Avenida Beira Rio, 349 – Pavimento superior, Centro<br>Itapiranga/SC<br>CEP: 89.896-000 | 00.351.329/0001-05 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3632020<br>Nome: DIGIPDV<br>Versão: 2.9.1.0<br>Código MD5: 53244B9BBFC75090A6670F1AFA9D44D7<br>Data do término da análise: 14/10/2020 |
 
 c) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SS Comp Sistemas de Informática Ltda</p> <p>Rua Sete de Setembro, 70, Centro Norte</p> <p>Dois Vizinhos/PR</p> <p>CEP: 85.660-000</p> </td> <td> <p>05.410.136/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0232020</p> <p>Nome: SSPlus</p> <p>Versão: 12.0</p> <p>Código MD5: 21ca8560fbce700b48d6c8c89cf86ea5</p> <p>Data do término da análise: 05/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SS Comp Sistemas de Informática Ltda<br>Rua Sete de Setembro, 70, Centro Norte<br>Dois Vizinhos/PR<br>CEP: 85.660-000 | 05.410.136/0001-93 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0232020<br>Nome: SSPlus<br>Versão: 12.0<br>Código MD5: 21ca8560fbce700b48d6c8c89cf86ea5<br>Data do término da análise: 05/10/2020 |
 
 d) Universidade Católica Dom Bosco – UCDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Vip Systems Informática &amp; Consultoria Ltda</p> <p>Rua Independência, 135, Vila Boa Vista</p> <p>Barueri/SP</p> <p>CEP: 06.411-050</p> </td> <td> <p>65.698.235/0001-44</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0022020</p> <p>Nome: PDVip</p> <p>Versão: 5.4</p> <p>Código MD5: 7DC1575E39C90F9608BEA00310C2DA38   </p> <p>Data do término da análise: 14/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Vip Systems Informática &amp; Consultoria Ltda<br>Rua Independência, 135, Vila Boa Vista<br>Barueri/SP<br>CEP: 06.411-050 | 65.698.235/0001-44 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0022020<br>Nome: PDVip<br>Versão: 5.4<br>Código MD5: 7DC1575E39C90F9608BEA00310C2DA38<br>Data do término da análise: 14/10/2020 |
 
 RENATA LARISSA SILVESTRE

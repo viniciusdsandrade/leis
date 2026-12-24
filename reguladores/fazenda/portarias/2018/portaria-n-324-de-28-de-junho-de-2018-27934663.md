@@ -29,14 +29,27 @@ EDUARDO REFINETTI GUARDIA
 
 Tabela 1 - Bancoob
 
-<table><tr></tr><tr><td><p>Linha de Financiamento</p></td><td><p>Limite Equalizável(R$)</p></td><td><p>Custos Administrativos e Tributários - Agente Operador (a.a)</p></td><td><p>Fonte de Recursos</p></td><td><p>Custo Fonte de Recursos</p></td><td><p>Taxa de Juros ao tomador final (a.a)</p></td><td><p>Período Concessão do Financiamento</p></td></tr><tr><td><p>Investimento Faixa</p><p>5,5% a.a.</p></td><td><p>70.000.000</p></td><td><p>1,85%</p></td><td><p>Recursos Próprios</p></td><td><p>0,8*TMS</p></td><td><p>5,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr></table>
+| Linha de Financiamento | Limite Equalizável(R$) | Custos Administrativos e Tributários - Agente Operador (a.a) | Fonte de Recursos | Custo Fonte de Recursos | Taxa de Juros ao tomador final (a.a) | Período Concessão do Financiamento |
+| --- | --- | --- | --- | --- | --- | --- |
+| Investimento Faixa<br>5,5% a.a. | 70.000.000 | 1,85% | Recursos Próprios | 0,8\*TMS | 5,50% | 01/07/2017 a 30/06/2018 |
 
 Tabela 2 - Sicredi
 
-<table><tr></tr><tr><td><p>Linha de Financiamento</p></td><td><p>Limite Equalizável(R$)</p></td><td><p>Custos Administrativos e Tributários - Agente Operador</p><p>(a.a)</p></td><td><p>Fonte de Recursos</p></td><td><p>Custo Fonte de Recursos</p></td><td><p>Taxa de Juros ao tomador final (a.a)</p></td><td><p>Período Concessão do Financiamento</p></td></tr><tr><td><p>Custeio Faixa 2,5% a.a. Poupança Rural</p></td><td><p>203.000.000</p></td><td><p>5,00%</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>2,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Custeio Faixa 5,5% a.a. Poupança Rural</p></td><td><p>366.000.000</p></td><td><p>5,00%</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>5,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr></table>
+| Linha de Financiamento | Limite Equalizável(R$) | Custos Administrativos e Tributários - Agente Operador<br>(a.a) | Fonte de Recursos | Custo Fonte de Recursos | Taxa de Juros ao tomador final (a.a) | Período Concessão do Financiamento |
+| --- | --- | --- | --- | --- | --- | --- |
+| Custeio Faixa 2,5% a.a. Poupança Rural | 203.000.000 | 5,00% | Poupança Rural | RDP | 2,50% | 01/07/2017 a 30/06/2018 |
+| Custeio Faixa 5,5% a.a. Poupança Rural | 366.000.000 | 5,00% | Poupança Rural | RDP | 5,50% | 01/07/2017 a 30/06/2018 |
 
 Tabela 3 - Banco do Brasil
 
-<table><tr></tr><tr><td><p>Linha de Financiamento</p></td><td><p>Limite Equalizável(R$)</p></td><td><p>Custos Administrativos e Tributários - Agente Operador</p><p>(a.a)</p></td><td><p>Fonte de Recursos</p></td><td><p>Custo Fonte de Recursos</p></td><td><p>Taxa de Juros ao tomador final (a.a)</p></td><td><p>Período Concessão do Financiamento</p></td></tr><tr><td><p>Custeio Faixa 2,5% a.a.</p></td><td><p>1.500.000.000</p></td><td><p>6,50 %</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>2,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Custeio Faixa 5,5% a.a.</p></td><td><p>3.000.000.000</p></td><td><p>6,50 %</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>5,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Investimento Faixa 2,5% a.a.</p></td><td><p>150.000.000</p></td><td><p>5,50 %</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>2,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Investimento Faixa 5,5% a.a.</p></td><td><p>2.800.000.000</p></td><td><p>5,00 %</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>5,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Investimento Faixa 2,5% a.a. IHCD</p></td><td><p>380.000.000</p></td><td><p>5,50 %</p></td><td><p>IHCD*</p></td><td><p>Conforme § 5º do art. 2º</p></td><td><p>2,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Investimento Faixa 5,5% a.a. IHCD</p></td><td><p>2.500.000.000</p></td><td><p>5,00 %</p></td><td><p>IHCD*</p></td><td><p>Conforme § 5º do art. 2º</p></td><td><p>5,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr><tr><td><p>Caminhonetes de Carga</p></td><td><p>50.000.000</p></td><td><p>5,50 %</p></td><td><p>Poupança Rural</p></td><td><p>RDP</p></td><td><p>5,50%</p></td><td><p>01/07/2017 a 30/06/2018</p></td></tr></table>
+| Linha de Financiamento | Limite Equalizável(R$) | Custos Administrativos e Tributários - Agente Operador<br>(a.a) | Fonte de Recursos | Custo Fonte de Recursos | Taxa de Juros ao tomador final (a.a) | Período Concessão do Financiamento |
+| --- | --- | --- | --- | --- | --- | --- |
+| Custeio Faixa 2,5% a.a. | 1.500.000.000 | 6,50 % | Poupança Rural | RDP | 2,50% | 01/07/2017 a 30/06/2018 |
+| Custeio Faixa 5,5% a.a. | 3.000.000.000 | 6,50 % | Poupança Rural | RDP | 5,50% | 01/07/2017 a 30/06/2018 |
+| Investimento Faixa 2,5% a.a. | 150.000.000 | 5,50 % | Poupança Rural | RDP | 2,50% | 01/07/2017 a 30/06/2018 |
+| Investimento Faixa 5,5% a.a. | 2.800.000.000 | 5,00 % | Poupança Rural | RDP | 5,50% | 01/07/2017 a 30/06/2018 |
+| Investimento Faixa 2,5% a.a. IHCD | 380.000.000 | 5,50 % | IHCD\* | Conforme § 5º do art. 2º | 2,50% | 01/07/2017 a 30/06/2018 |
+| Investimento Faixa 5,5% a.a. IHCD | 2.500.000.000 | 5,00 % | IHCD\* | Conforme § 5º do art. 2º | 5,50% | 01/07/2017 a 30/06/2018 |
+| Caminhonetes de Carga | 50.000.000 | 5,50 % | Poupança Rural | RDP | 5,50% | 01/07/2017 a 30/06/2018 |
 
 \* IHCD = Instrumento Híbrido de Capital e Dívida.

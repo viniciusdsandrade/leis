@@ -25,7 +25,9 @@ baixado_em: 2026-11-28
 
 **Art. 1º** Acrescentar o item 15 ao Anexo Único do Ato COTEPE/ICMS 2/08, de 14 de abril de 2008, com a seguinte redação:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>“EMPRESA”</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>C.N.P.J.</p> </td> <td> <p>COR DOS ”PALETES” E “CONTENTORES”</p> </td> <td> <p>MARCA DISTINTIVA</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>TIGER RENTANK DO BRASIL EQUIPAMENTOS INDUSTRIAIS LTDA</p> </td> <td> <p>Rua do Sondador s/nº Lote 4A, Quadra H, Zen I, Mar do Norte, KM 162 Rodovia Amaral Peixoto, Rio das Ostras - RJ</p> <p>CEP 28.890-000</p> </td> <td> <p>78.490.900</p> </td> <td> <p>09.488.992/0001-12</p> </td> <td> <p>Cinza</p> </td> <td> <p>“TIGER  RENTANK”</p> </td> </tr></tbody></table>
+|  | “EMPRESA” | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS ”PALETES” E “CONTENTORES” | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15 | TIGER RENTANK DO BRASIL EQUIPAMENTOS INDUSTRIAIS LTDA | Rua do Sondador s/nº Lote 4A, Quadra H, Zen I, Mar do Norte, KM 162 Rodovia Amaral Peixoto, Rio das Ostras - RJ<br>CEP 28.890-000 | 78.490.900 | 09.488.992/0001-12 | Cinza | “TIGER RENTANK” |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de dezembro de 2014.
 

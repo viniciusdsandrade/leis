@@ -25,31 +25,71 @@ baixado_em: 2026-11-28
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>             1.1. Razão Social           </p>    </td>    <td>     <p>             1.2. CNPJ           </p>    </td>   </tr><tr><td>     <p>             DATAREGIS S/A.           </p>    </td>    <td>     <p>             54.268.438/0001-84           </p>    </td>   </tr></table>
+| 1.1. Razão Social | 1.2. CNPJ |
+| --- | --- |
+| DATAREGIS S/A. | 54.268.438/0001-84 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>             EQUIPAMENTO           </p>    </td>    <td colspan="3">     <p>             <em>        SOFTWARE       </em>                   BÁSICO           </p>    </td>   </tr><tr><td>     <p>             MARCA           </p>    </td>    <td>     <p>             TIPO           </p>    </td>    <td>     <p>             MODELO           </p>    </td>    <td>     <p>             VERSÃO           </p>    </td>    <td>     <p>             CHECKSUM           </p>    </td>    <td>     <p>             MEMÓRIA           </p>    </td>   </tr><tr><td>     <p>             DATAREGIS           </p>    </td>    <td>     <p>             ECF-IF           </p>    </td>    <td>     <p>             6000EP           </p>    </td>    <td>     <p>             01.00.00           </p>    </td>    <td>     <p>             8E00 hex           </p>    </td>    <td>     <p>             27C040 ou similar           </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3"><em>SOFTWARE</em> BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>DATAREGIS</td><td>ECF-IF</td><td>6000EP</td><td>01.00.00</td><td>8E00 hex</td><td>27C040 ou similar</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO *SOFTWARE* BÁSICO:
 
-<table><tr><td>     <p>             ITEM           </p>    </td>    <td>     <p>             CARACTERISTICAS           </p>    </td>    <td>     <p>             SITUAÇÃO           </p>    </td>   </tr><tr><td>     <p>             3.1.           </p>    </td>    <td>     <p>             Cupom Fiscal para registro de    prestação de serviço de transporte de passageiro           </p>    </td>    <td>     <p>             Não           </p>    </td>   </tr><tr><td>     <p>             3.2.           </p>    </td>    <td>     <p>             Autenticação           </p>    </td>    <td>     <p>             Sim           </p>    </td>   </tr><tr><td>     <p>             3.3.           </p>    </td>    <td>     <p>             Impressão de cheque           </p>    </td>    <td>     <p>             Sim           </p>    </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 3.2. | Autenticação | Sim |
+| 3.3. | Impressão de cheque | Sim |
 
 3.4. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO:
 
-<table><tr><td colspan="6">     <p>             CANCELAMENTO           </p>    </td>    <td colspan="4">     <p>             ACRÉSCIMO           </p>    </td>    <td colspan="4">     <p>             DESCONTO           </p>    </td>   </tr><tr><td colspan="2">     <p>             Item           </p>    </td>    <td colspan="2">     <p>             Cupom Emitido           </p>    </td>    <td colspan="2">     <p>             Cupom em Emissão           </p>    </td>    <td colspan="2">     <p>             Item           </p>    </td>    <td colspan="2">     <p>             Subtotal           </p>    </td>    <td colspan="2">     <p>             Item           </p>    </td>    <td colspan="2">     <p>             Subtotal           </p>    </td>   </tr><tr><td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>    <td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>    <td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>    <td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>    <td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>    <td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>    <td>     <p>             ICMS           </p>    </td>    <td>     <p>             ISSQN           </p>    </td>   </tr><tr><td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Não           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Não           </p>    </td>    <td>     <p>             Sim           </p>    </td>    <td>     <p>             Não           </p>    </td>   </tr><tr><td colspan="2">     <p>             Observação:           </p>    </td>    <td colspan="12">     <p>             Admite desconto e    acréscimo em valor ou em percentual.           </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Admite desconto e acréscimo em valor ou em percentual.</td></tr>
+</table>
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="5">     <p>             LACRAÇÃO           </p>    </td>   </tr><tr><td>     <p>             Quantidade de Lacres: 01           </p>    </td>    <td colspan="4">     <p>             Externo: um lacre com fio colocado em    engate lateral e em parafusos inferiores da base metálica da impressora           </p>    </td>   </tr><tr><td>     <p>             Quantidade de Lacres: 01           </p>    </td>    <td colspan="4">     <p>             Interno: para lacração do dispositivo    do       <em>        Software       </em>       Básico           </p>    </td>   </tr><tr><td colspan="5">     <p>             PLAQUETA DE IDENTIFICAÇÃO           </p>    </td>   </tr><tr><td colspan="2">     <p>             Material: metálica           </p>    </td>    <td>     <p>             Fixação: Rebitada           </p>    </td>    <td colspan="2">     <p>             Local: painel traseiro           </p>    </td>   </tr><tr><td colspan="5">     <p>             MECANISMO IMPRESSOR           </p>    </td>   </tr><tr><td colspan="2">     <p>             Marca:  EPSON           </p>    </td>    <td>     <p>             Modelo: TMH-6000           </p>    </td>    <td>     <p>             Impressão: térmica           </p>    </td>    <td>     <p>             Colunas: 48           </p>    </td>   </tr><tr><td colspan="5">     <p>             SENSOR DE PAPEL: ótico para fim de    papel e mecânico para pouco papel           </p>    </td>   </tr><tr><td>     <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="5">LACRAÇÃO</td></tr>
+<tr><td>Quantidade de Lacres: 01</td><td colspan="4">Externo: um lacre com fio colocado em engate lateral e em parafusos inferiores da base metálica da impressora</td></tr>
+<tr><td>Quantidade de Lacres: 01</td><td colspan="4">Interno: para lacração do dispositivo do <em>Software</em> Básico</td></tr>
+<tr><td colspan="5">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Material: metálica</td><td>Fixação: Rebitada</td><td colspan="2">Local: painel traseiro</td></tr>
+<tr><td colspan="5">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: EPSON</td><td>Modelo: TMH-6000</td><td>Impressão: térmica</td><td>Colunas: 48</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: ótico para fim de papel e mecânico para pouco papel</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>             IDENTIFICAÇÃO           </p>    </td>    <td>     <p>             LOCAL           </p>    </td>    <td>     <p>             TIPO           </p>    </td>    <td>     <p>             FUNÇÃO           </p>    </td>   </tr><tr><td>     <p>             CF1           </p>    </td>    <td>     <p>             interno           </p>    </td>    <td>     <p>             pinos 2 X 5           </p>    </td>    <td>     <p>             RS232C – comunicação com mecanismo    impressor           </p>    </td>   </tr><tr><td>     <p>             CM1           </p>    </td>    <td>     <p>             interno           </p>    </td>    <td>     <p>             Ilhas de solda           </p>    </td>    <td>     <p>             alimentação para mecanismo Epson           </p>    </td>   </tr><tr><td>     <p>             CM4           </p>    </td>    <td>     <p>             interno           </p>    </td>    <td>     <p>             pinos 2 X 5           </p>    </td>    <td>     <p>             conexão com as teclas CONFIRMA e    SELEÇÃO           </p>    </td>   </tr><tr><td>     <p>             CM5           </p>    </td>    <td>     <p>             interno           </p>    </td>    <td>     <p>             pinos 2 X 13           </p>    </td>    <td>     <p>             Conexão com a placa da MFD e MF           </p>    </td>   </tr><tr><td>     <p>             CF3           </p>    </td>    <td>     <p>             externo           </p>    </td>    <td>     <p>             RJ11           </p>    </td>    <td>     <p>             Conexão com gaveta de valores           </p>    </td>   </tr><tr><td>     <p>             CF5           </p>    </td>    <td>     <p>             externo           </p>    </td>    <td>     <p>             DB9 fêmea           </p>    </td>    <td>     <p>             RS232C para uso do fisco           </p>    </td>   </tr><tr><td>     <p>             CF4           </p>    </td>    <td>     <p>             Externo           </p>    </td>    <td>     <p>             DB9 fêmea           </p>    </td>    <td>     <p>             RS232C para conexão com computador           </p>    </td>   </tr><tr><td>     <p>             CF6           </p>    </td>    <td>     <p>             Externo           </p>    </td>    <td>     <p>             USB           </p>    </td>    <td>     <p>              USB2.0 para comunicação com    computador           </p>    </td>   </tr><tr><td>     <p>             CF2           </p>    </td>    <td>     <p>             Externo           </p>    </td>    <td>     <p>             Mini-din           </p>    </td>    <td>     <p>             Alimentação PCF           </p>    </td>   </tr><tr><td>     <p>             J1           </p>    </td>    <td>     <p>             Interno           </p>    </td>    <td>     <p>             Pinos 1X2           </p>    </td>    <td>     <p>             Jumper de intervenção técnica           </p>    </td>   </tr><tr><td>     <p>             J2           </p>    </td>    <td>     <p>             Interno           </p>    </td>    <td>     <p>             Pinos 1X2           </p>    </td>    <td>     <p>             Jumper da bateria           </p>    </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| CF1 | interno | pinos 2 X 5 | RS232C – comunicação com mecanismo impressor |
+| CM1 | interno | Ilhas de solda | alimentação para mecanismo Epson |
+| CM4 | interno | pinos 2 X 5 | conexão com as teclas CONFIRMA e SELEÇÃO |
+| CM5 | interno | pinos 2 X 13 | Conexão com a placa da MFD e MF |
+| CF3 | externo | RJ11 | Conexão com gaveta de valores |
+| CF5 | externo | DB9 fêmea | RS232C para uso do fisco |
+| CF4 | Externo | DB9 fêmea | RS232C para conexão com computador |
+| CF6 | Externo | USB | USB2.0 para comunicação com computador |
+| CF2 | Externo | Mini-din | Alimentação PCF |
+| J1 | Interno | Pinos 1X2 | Jumper de intervenção técnica |
+| J2 | Interno | Pinos 1X2 | Jumper da bateria |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>             TIPO           </p>    </td>    <td>     <p>             IDENTIFICAÇÃO           </p>    </td>    <td>     <p>             CAPACIDADE           </p>    </td>    <td>     <p>             RECEPTÁCULO ADICIONAL           </p>    </td>   </tr><tr><td>     <p>             OTP EPROM           </p>    </td>    <td>     <p>             27C8000, 27C801 ou 27C080           </p>    </td>    <td>     <p>             1.024 KBytes           </p>    </td>    <td>     <p>             dois           </p>    </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP EPROM | 27C8000, 27C801 ou 27C080 | 1.024 KBytes | dois |
 
 4.3. MEMÓRIA DE FITA-DETALHE: possui cartucho resinado com capacidade de armazenamento de 64 MB, podendo ser fixado outra MFD.
 

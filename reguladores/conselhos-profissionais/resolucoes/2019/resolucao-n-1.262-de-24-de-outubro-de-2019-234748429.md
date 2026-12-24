@@ -25,11 +25,51 @@ Art. 1º- Aprovar a proposta orçamentária do Conselho Regional de Contabilidad
 
 **Art. 2º** - A receita será realizada mediante a arrecadação das receitas correntes, observando o seguinte desdobramento:
 
-<table><tr><td><p>6.2</p></td><td><p>Execução da Receita</p></td><td><p>80.000.000,00</p></td></tr><tr><td><p>6.2.1</p></td><td><p>Receitas Correntes</p></td><td><p>79.909.624,50</p></td></tr><tr><td><p>6.2.1.1</p></td><td><p>Contribuições</p></td><td><p>68.242.931,93</p></td></tr><tr><td><p>6.2.1.1.01</p></td><td><p>Anuidades</p></td><td><p>68.242.931,93</p></td></tr><tr><td><p>6.2.1.2</p></td><td><p>Exploração de Bens e Serviços</p></td><td><p>1.065.161,83</p></td></tr><tr><td><p>6.2.1.2.02</p></td><td><p>Exploração de Serviços</p></td><td><p>1.065.161,83</p></td></tr><tr><td><p>6.2.1.3</p></td><td><p>Financeiras</p></td><td><p>8.797.766,55</p></td></tr><tr><td><p>6.2.1.3.02</p></td><td><p>Juros de Mora</p></td><td><p>2.623.706,72</p></td></tr><tr><td><p>6.2.1.3.03</p></td><td><p>Atualização Monetária</p></td><td><p>1.594.396,18</p></td></tr><tr><td><p>6.2.1.3.04</p></td><td><p>Multas e Encargos</p></td><td><p>332.984,97</p></td></tr><tr><td><p>6.2.1.3.05</p></td><td><p>Remuneração de Dep. Banc. e Aplic. Financeiras</p></td><td><p>4.246.678,67</p></td></tr><tr><td><p>6.2.1.4</p></td><td><p>Transferências</p></td><td><p>113.375,50</p></td></tr><tr><td><p>6.2.1.4.01</p></td><td><p>Transferências</p></td><td><p>113.375,50</p></td></tr><tr><td><p>6.2.1.9</p></td><td><p>Outras Receitas Correntes</p></td><td><p>1.690.388,70</p></td></tr><tr><td><p>6.2.1.9.01</p></td><td><p>Multas</p></td><td><p>1.571.253,01</p></td></tr><tr><td><p>6.2.1.9.03</p></td><td><p>Receitas não Identificadas</p></td><td><p>119.135,69</p></td></tr><tr><td><p>6.2.2</p></td><td><p>Receitas de Capital</p></td><td><p>90.375,50</p></td></tr><tr><td><p>6.2.2.5</p></td><td><p>Transferências de Capital</p></td><td><p>90.375,50</p></td></tr><tr><td><p>6.2.2.5.01</p></td><td><p>Transferências de Capital</p></td><td><p>90.375,50</p></td></tr><tr><td></td><td><p>TOTAL DA RECEITA</p></td><td><p>80.000.000,00</p></td></tr></table>
+| 6.2 | Execução da Receita | 80.000.000,00 |
+| --- | --- | --- |
+| 6.2.1 | Receitas Correntes | 79.909.624,50 |
+| 6.2.1.1 | Contribuições | 68.242.931,93 |
+| 6.2.1.1.01 | Anuidades | 68.242.931,93 |
+| 6.2.1.2 | Exploração de Bens e Serviços | 1.065.161,83 |
+| 6.2.1.2.02 | Exploração de Serviços | 1.065.161,83 |
+| 6.2.1.3 | Financeiras | 8.797.766,55 |
+| 6.2.1.3.02 | Juros de Mora | 2.623.706,72 |
+| 6.2.1.3.03 | Atualização Monetária | 1.594.396,18 |
+| 6.2.1.3.04 | Multas e Encargos | 332.984,97 |
+| 6.2.1.3.05 | Remuneração de Dep. Banc. e Aplic. Financeiras | 4.246.678,67 |
+| 6.2.1.4 | Transferências | 113.375,50 |
+| 6.2.1.4.01 | Transferências | 113.375,50 |
+| 6.2.1.9 | Outras Receitas Correntes | 1.690.388,70 |
+| 6.2.1.9.01 | Multas | 1.571.253,01 |
+| 6.2.1.9.03 | Receitas não Identificadas | 119.135,69 |
+| 6.2.2 | Receitas de Capital | 90.375,50 |
+| 6.2.2.5 | Transferências de Capital | 90.375,50 |
+| 6.2.2.5.01 | Transferências de Capital | 90.375,50 |
+|  | TOTAL DA RECEITA | 80.000.000,00 |
 
 **Art. 3º** - A despesa será realizada em observância do seguinte desdobramento:
 
-<table><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>80.000.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>78.829.650,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>41.542.158,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>41.542.158,00</p></td></tr><tr><td><p>6.3.1.2</p></td><td><p>Benefícios Assistenciais</p></td><td><p>217.594,00</p></td></tr><tr><td><p>6.3.1.2.01</p></td><td><p>Benefícios Assistenciais</p></td><td><p>217.594,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>20.173.821,55</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>818.500,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>19.355.321,55</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>835.000,00</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>Financeiras</p></td><td><p>835.000,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributarias e Contributivas</p></td><td><p>15.978.076,45</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributarias e Contributivas</p></td><td><p>15.978.076,45</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>83.000,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>83.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>1.170.350,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>1.170.350,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>602.850,00</p></td></tr><tr><td><p>6.3.2.1.05</p></td><td><p>Intangível</p></td><td><p>567.500,00</p></td></tr><tr><td></td><td><p>TOTAL DA DESPESA</p></td><td><p>80.000.000,00</p></td></tr></table>
+| 6.3 | Execução da Despesa | 80.000.000,00 |
+| --- | --- | --- |
+| 6.3.1 | Despesas Correntes | 78.829.650,00 |
+| 6.3.1.1 | Pessoal e Encargos | 41.542.158,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 41.542.158,00 |
+| 6.3.1.2 | Benefícios Assistenciais | 217.594,00 |
+| 6.3.1.2.01 | Benefícios Assistenciais | 217.594,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 20.173.821,55 |
+| 6.3.1.3.01 | Material de Consumo | 818.500,00 |
+| 6.3.1.3.02 | Serviços | 19.355.321,55 |
+| 6.3.1.4 | Financeiras | 835.000,00 |
+| 6.3.1.4.01 | Financeiras | 835.000,00 |
+| 6.3.1.6 | Tributarias e Contributivas | 15.978.076,45 |
+| 6.3.1.6.01 | Tributarias e Contributivas | 15.978.076,45 |
+| 6.3.1.9 | Outras Despesas Correntes | 83.000,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 83.000,00 |
+| 6.3.2 | Despesas de Capital | 1.170.350,00 |
+| 6.3.2.1 | Investimentos | 1.170.350,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 602.850,00 |
+| 6.3.2.1.05 | Intangível | 567.500,00 |
+|  | TOTAL DA DESPESA | 80.000.000,00 |
 
 **Art. 4º** - Fica o Presidente autorizado a abrir durante o exercício financeiro de 2020, créditos adicionais suplementares até o limite de 25% (vinte e cinco por cento) do total do orçamento fixado.
 

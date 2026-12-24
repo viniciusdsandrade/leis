@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Smart Sistemas Ltda</p> <p>Av. Capitão Pedro Fernandes, 1200, Urussanguinha</p> <p>Araranguá/SC</p> <p>CEP: 88.905-010</p> </td> <td> <p>06.079.307/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0382020</p> <p>Nome: SMART SIGA</p> <p>Versão: 20.018.01</p> <p>Código MD5: 3A664A8107566EAA0CFA49385AA88329 SIGAPDVPAF</p> <p>Data do término da análise: 26/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smart Sistemas Ltda<br>Av. Capitão Pedro Fernandes, 1200, Urussanguinha<br>Araranguá/SC<br>CEP: 88.905-010 | 06.079.307/0001-06 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0382020<br>Nome: SMART SIGA<br>Versão: 20.018.01<br>Código MD5: 3A664A8107566EAA0CFA49385AA88329 SIGAPDVPAF<br>Data do término da análise: 26/10/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BMSoft Serviços de Informática Ltda</p> <p>Travessa Henrique Coninck, 40, Jardim América</p> <p>Rio do Sul/SC</p> <p>CEP: 89.160-222</p> </td> <td> <p>08.511.951/0001-37</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3652020</p> <p>Nome: BMSOFT GERENCIAMENTO EMPRESARIAL</p> <p>Versão: 2.9.0.0</p> <p>Código MD5: B2302C51357C4779EF2F1EB16E9F1CF6</p> <p>Data do término da análise: 27/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BMSoft Serviços de Informática Ltda<br>Travessa Henrique Coninck, 40, Jardim América<br>Rio do Sul/SC<br>CEP: 89.160-222 | 08.511.951/0001-37 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3652020<br>Nome: BMSOFT GERENCIAMENTO EMPRESARIAL<br>Versão: 2.9.0.0<br>Código MD5: B2302C51357C4779EF2F1EB16E9F1CF6<br>Data do término da análise: 27/10/2020 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

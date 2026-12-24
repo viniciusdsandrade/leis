@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> Millennium Network Ltda</p> </td> <td> <p> 73.831.265/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0062018, nome: : Millennium PDV, versão: M18, código </p> <p>MD-5: </p> <p>72E81F470E50A9280E61FDCAF1075D26 *PDVBROWSER</p> </td> </tr><tr><td> <p>Senior Sistemas S/A</p> </td> <td> <p>80.680.093/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0102018, nome: Senior Ponto de Venda, versão: 1.3.1, código </p> <p>MD-5: </p> <p>4F88EE48290251368E42257BCC37F565 *SENIORPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Millennium Network Ltda | 73.831.265/0001-05 | Laudo de Análise Funcional de PAF-ECF número: POL0062018, nome: : Millennium PDV, versão: M18, código<br>MD-5:<br>72E81F470E50A9280E61FDCAF1075D26 \*PDVBROWSER |
+| Senior Sistemas S/A | 80.680.093/0001-81 | Laudo de Análise Funcional de PAF-ECF número: POL0102018, nome: Senior Ponto de Venda, versão: 1.3.1, código<br>MD-5:<br>4F88EE48290251368E42257BCC37F565 \*SENIORPDV |
 
 BRUNO PESSANHA NEGRIS

@@ -27,7 +27,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 69 : Departamento de Ciências Administrativas - Processo nº 23071.942509/2022-15 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO GOMES DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>7,76</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | THIAGO GOMES DE ALMEIDA | 7,76 |
 
 2 - Edital nº 94/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 70 : Departamento de Nutrição - Processo nº 23071.943284/2022-14 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MAGNO MARCIO DE LIMA PONTES</p></td>      <td rowspan="1" colspan="1"><p>7,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>VIVIANE CRISTINA SALGADO DIAS</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MAGNO MARCIO DE LIMA PONTES | 7,66 |
+| 2º | VIVIANE CRISTINA SALGADO DIAS | 7,33 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

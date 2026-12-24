@@ -113,11 +113,26 @@ Homologação do equipamento ECF da marca YANCO, tipo ECF-IF, modelo ECF-IF YANC
 
 2.5.5.1. portas internas:
 
-<table><tr><td>     <p>      Porta     </p>    </td>    <td>     <p>      Tipo de Conector     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      P1     </p>    </td>    <td>     <p>      Molex, com sete pinos     </p>    </td>    <td>     <p>      Saída para placa de teclas e      <em>       led      </em>     </p>    </td>   </tr><tr><td>     <p>      P2     </p>    </td>    <td>     <p>      Barra de pinos 2X17     </p>    </td>    <td>     <p>             Saída para Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>      P3     </p>    </td>    <td>     <p>      FFC 180º com 23 pinos fêmea     </p>    </td>    <td>     <p>             Não instalado       </p><p></p>               </td>   </tr><tr><td>     <p>      P4     </p>    </td>    <td>     <p>      Molex, com três pinos     </p>    </td>    <td>     <p>      Não instalado     </p>    </td>   </tr><tr><td>     <p>      P5     </p>    </td>    <td>     <p>      Molex, com dois pinos     </p>    </td>    <td>     <p>             Não instalado       </p><p></p>               </td>   </tr><tr><td>     <p>      P6     </p>    </td>    <td>     <p>      Molex, com três pinos – retirado     </p>    </td>    <td>     <p>      Não instalado     </p>    </td>   </tr><tr><td>     <p>      P7     </p>    </td>    <td>     <p>             Molex, com dois pinos       </p><p></p>               </td>    <td>     <p>             Jumper       </p><p></p>               </td>   </tr><tr><td>     <p>             J1    (OP1)       </p><p></p>               </td>    <td>     <p>      Barra de dois pinos     </p>    </td>    <td>     <p>      Zeramento da Memória de Trabalho     </p>    </td>   </tr><tr><td>     <p>      J2 (INT)     </p>    </td>    <td>     <p>      Barra de dois pinos     </p>    </td>    <td>     <p>      Intervenção técnica     </p>    </td>   </tr><tr><td>     <p>      J3 (OP4)     </p>    </td>    <td>     <p>             Barra de dois pinos – retirado       </p><p></p>               </td>    <td>     <p>      Não instalado     </p>    </td>   </tr></table>
+| Porta | Tipo de Conector | Função |
+| --- | --- | --- |
+| P1 | Molex, com sete pinos | Saída para placa de teclas e *led* |
+| P2 | Barra de pinos 2X17 | Saída para Memória Fiscal |
+| P3 | FFC 180º com 23 pinos fêmea | Não instalado |
+| P4 | Molex, com três pinos | Não instalado |
+| P5 | Molex, com dois pinos | Não instalado |
+| P6 | Molex, com três pinos – retirado | Não instalado |
+| P7 | Molex, com dois pinos | Jumper |
+| J1 (OP1) | Barra de dois pinos | Zeramento da Memória de Trabalho |
+| J2 (INT) | Barra de dois pinos | Intervenção técnica |
+| J3 (OP4) | Barra de dois pinos – retirado | Não instalado |
 
 2.5.5.2. portas externas:
 
-<table><tr><td>     <p>      Tipo de Conector     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      RJ45     </p>    </td>    <td>     <p>      Saída para      <em>       display      </em>     </p>    </td>   </tr><tr><td>     <p>      DB9 (macho)     </p>    </td>    <td>     <p>      Comunicação com computador     </p>    </td>   </tr><tr><td>     <p>      RJ11     </p>    </td>    <td>     <p>      Saída para gaveta     </p>    </td>   </tr></table>
+| Tipo de Conector | Função |
+| --- | --- |
+| RJ45 | Saída para *display* |
+| DB9 (macho) | Comunicação com computador |
+| RJ11 | Saída para gaveta |
 
 2.5.6. Memória Fiscal:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2223/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2223/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2223"
-sha256_texto: "be7fed82d9ef8ccd18ee7f8f067b2aea9b73c44e1ec4808adf9e4c5ce07da487"
+sha256_texto: "368feef48c2633c0e85cf216cb561f3a8ebf5b51f7c318c0737c61c8f9e818ab"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 68, de 20 de setembro de 2000
@@ -27,7 +27,7 @@ I - O enquadramento das marcas de cigarros, da empresa Alfredo Fantini Ind. Com.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CLASSE FISCAL MARCA COMERCIALI Top Line Suave Top Line King Size
 
-<table>      <tbody>        <tr>          <td>            <div>              _____________________________________________________          CLASSE FISCAL       MARCA COMERCIAL               I             Top Line Suave                             Top Line King Size            </div>          </td>        </tr>      </tbody>    </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CLASSE FISCAL MARCA COMERCIAL I Top Line Suave Top Line King Size
 
 II - O enquadramento a que se refere o item anterior foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 3o da Instrução Normativa SRF No 60, de 1999.
 

@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>David Mizrahi</p></td>      <td rowspan="1" colspan="1"><p>Norte-americana</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldina Franco</p></td>      <td rowspan="1" colspan="1"><p>Portuguesa</p></td>      <td rowspan="1" colspan="1"><p>Universidade de East Anglia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Guy Morrison</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julie Paquet</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Kenyon Ross</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| David Mizrahi | Norte-americana | New Jersey Audubon Society |
+| Aldina Franco | Portuguesa | Universidade de East Anglia |
+| Richard Guy Morrison | Canadense | New Jersey Audubon Society |
+| Julie Paquet | Canadense | New Jersey Audubon Society |
+| Richard Kenyon Ross | Canadense | New Jersey Audubon Society |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para as localidades compreendendo as áreas da Estação Ecológica de Maracá Jipioca, Parque Nacional do Cabo Orange, Reserva Biológica do Lago Piratuba, Praia de Requenguela, Reserva Extrativista de Cururupu e Reserva Extrativista de Gurupi-Piriá localizados no litoral do Oiapoque, Ilha de Maracá, Comunidade de Apeú e Comunidade de Baleia, abrangendo os municípios de Amapá-AP, Muaná-PA, Icapuí-CE, Areia Branca-RN, Cururupu-MA, Augusto Corrêa-PA e Viseu-PA; com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 78429-1.
 

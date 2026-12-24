@@ -25,7 +25,11 @@ CONSIDERANDO o disposto na cláusula décima do Convênio ICMS 110/07, de 28 de 
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Maranhão por meio de mensagem eletrônica do dia 29.10.2019, registrada no processo SEI nº 12004.101129/2019-00, fica alterado o Ato COTEPE/PMPF 24/19, de 24 de outubro de 2019, no item 10, referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>10</p></td><td><p>MA</p></td><td><p>**4,2790</p></td><td><p>5,7000</p></td><td><p>*3,7850</p></td><td><p>*3,6870</p></td><td><p>-</p></td><td><p>*5,2700</p></td><td><p>-</p></td><td><p>*3,6060</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  |  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| 10 | MA | \*\*4,2790 | 5,7000 | \*3,7850 | \*3,6870 | - | \*5,2700 | - | \*3,6060 | - | - | - | - |
 
 Notas Explicativas:
 

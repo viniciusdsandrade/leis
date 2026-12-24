@@ -43,4 +43,6 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>TIPO</p></td><td rowspan="1" colspan="1"><p>MODALIDADE</p></td><td rowspan="1" colspan="1"><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>RIO GRANDE</p></td><td rowspan="1" colspan="1"><p>OTHOS CLÍNICA</p></td><td rowspan="1" colspan="1"><p>2863626</p></td><td rowspan="1" colspan="1"><p>ESTADUAL</p></td><td rowspan="1" colspan="1"><p>CENTRO DE REABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>AUDITIVA</p></td><td rowspan="1" colspan="1"><p>22.05 (CENTRO DE REABILITAÇÃO AUDITIVA NA ALTA COMPLEXIDADE)</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | MODALIDADE | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | RIO GRANDE | OTHOS CLÍNICA | 2863626 | ESTADUAL | CENTRO DE REABILITAÇÃO | AUDITIVA | 22.05 (CENTRO DE REABILITAÇÃO AUDITIVA NA ALTA COMPLEXIDADE) |

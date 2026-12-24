@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50319/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50319/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50319"
-sha256_texto: "e2d2001586bc2e69b2c4802d81d6d549498934255f597db832bf9776d017af42"
+sha256_texto: "0b19954a9644b451f6326d563c886fbefbb6ba65d9accd70d0fa78e040c18fc4"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/SLS nº 2, de 25 de fevereiro de 2014
@@ -27,7 +27,10 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil do Porto de São Lu�
 
 Candidato Credenciado:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td colspan="2">    <p>Classificação/pontuação </p>    </td>   </tr>   <tr>    <td>    <p>JOSÉ HAMILTON DE SOUSA </p>    </td>    <td>    <p>280.097.383-87 </p>    </td>    <td>    <p>9 </p>    </td>    <td>    <p>5 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>NOME</td><td>CPF</td><td colspan="2">Classificação/pontuação</td></tr>
+<tr><td>JOSÉ HAMILTON DE SOUSA</td><td>280.097.383-87</td><td>9</td><td>5</td></tr>
+</table>
 
 **Art. 2º** - Esta Portaria entra em vigor na data de 6 de março de 2014.
 

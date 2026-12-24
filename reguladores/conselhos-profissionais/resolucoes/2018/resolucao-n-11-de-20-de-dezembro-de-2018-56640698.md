@@ -35,6 +35,12 @@ Coordenador Presidente
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Conta Destino</p></td><td><p>Valor</p></td></tr><tr><td><p>6.2.2.1.1.01.04.04.014 - Reparos, Adapt. e Conserv. de Bens Móveis e Imóveis</p></td><td><p>4965,00</p></td></tr><tr><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>4965,00</p></td></tr></table>
+| Conta Destino | Valor |
+| --- | --- |
+| 6.2.2.1.1.01.04.04.014 - Reparos, Adapt. e Conserv. de Bens Móveis e Imóveis | 4965,00 |
+| TOTAL | 4965,00 |
 
-<table><tr></tr><tr><td><p>Conta Origem</p></td><td><p>Valor</p></td></tr><tr><td><p>6.2.2.1.1.01.04.04.035 - Despesas c/Hospedagens e Alimentação</p></td><td><p>4.965,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.965,00</p></td></tr></table>
+| Conta Origem | Valor |
+| --- | --- |
+| 6.2.2.1.1.01.04.04.035 - Despesas c/Hospedagens e Alimentação | 4.965,00 |
+| TOTAL | 4.965,00 |

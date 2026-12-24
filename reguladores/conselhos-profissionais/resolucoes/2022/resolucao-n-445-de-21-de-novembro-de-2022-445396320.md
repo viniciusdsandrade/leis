@@ -27,11 +27,20 @@ CONSIDERANDO a deliberação em reunião do Plenário realizada em 07 de outubro
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE RECEITA ESTATUTÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.080.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.600.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1.01 | RECEITAS CORRENTES | R$ 40.600.000,00 |
+| --- | --- | --- |
+| 6.2.1.1.01.02 | PERCENTUAL DE RECEITA ESTATUTÁRIA | R$ 32.500.000,00 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 4.080.000,00 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 4.000.000,00 |
+| 6.2.1.1.01.07 | OUTRAS RECEITAS CORRENTES | R$ 20.000,00 |
+|  | TOTAL DA RECEITA | R$ 40.600.000,00 |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.040.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.560.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.600.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 32.040.000,00 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESA DE CAPITAL | R$ 8.560.000,00 |
+|  | TOTAL DA DESPESA | R$ 40.600.000,00 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/1964, será exigida, obrigatoriamente, a indicação das fontes de recursos.
 

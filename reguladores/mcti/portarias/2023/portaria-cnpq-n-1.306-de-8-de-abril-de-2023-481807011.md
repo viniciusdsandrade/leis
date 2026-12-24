@@ -23,7 +23,9 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados e material científico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vera da Silva Sinha</p></td>      <td rowspan="1" colspan="1"><p>Brasileira/Britânica (dupla Nacionalidade)</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Bergen</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Vera da Silva Sinha | Brasileira/Britânica (dupla Nacionalidade) | Universidade de Bergen |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para as áreas indígenas:
 

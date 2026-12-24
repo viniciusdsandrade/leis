@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDCI/MDIC nº 11, de 3 de fevereiro de 2017, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Roteador de dados por rede sem fio, para monitoramento remoto de medidores de ener1gia elétrica, baseado em técnica digital</p></td><td><p>LORA - ENABLERS; SIGFOX - ENABLERS</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Roteador de dados por rede sem fio, para monitoramento remoto de medidores de ener1gia elétrica, baseado em técnica digital | LORA - ENABLERS; SIGFOX - ENABLERS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

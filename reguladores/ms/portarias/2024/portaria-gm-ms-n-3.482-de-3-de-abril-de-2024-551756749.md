@@ -39,4 +39,16 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Piripá</p></td>      <td rowspan="1" colspan="1"><p>292470</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.856,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Água Fria de Goiás</p></td>      <td rowspan="1" colspan="1"><p>520017</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.656,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Cabeceiras</p></td>      <td rowspan="1" colspan="1"><p>520400</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.913,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Carmo do Rio Verde</p></td>      <td rowspan="1" colspan="1"><p>520500</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.945,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Nova Roma</p></td>      <td rowspan="1" colspan="1"><p>521490</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.678,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Coqueiral</p></td>      <td rowspan="1" colspan="1"><p>311870</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.367,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Ouro Verde de Minas</p></td>      <td rowspan="1" colspan="1"><p>314620</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.525,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Pedra do Indaiá</p></td>      <td rowspan="1" colspan="1"><p>314890</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.147,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Camboriú</p></td>      <td rowspan="1" colspan="1"><p>420320</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.721,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>São Caetano do Sul</p></td>      <td rowspan="1" colspan="1"><p>354880</p></td>      <td rowspan="1" colspan="1"><p>R$ 575.902,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Taboão da Serra</p></td>      <td rowspan="1" colspan="1"><p>355280</p></td>      <td rowspan="1" colspan="1"><p>R$ 260.714,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| BA | Piripá | 292470 | R$ 29.856,00 |
+| GO | Água Fria de Goiás | 520017 | R$ 17.656,00 |
+| GO | Cabeceiras | 520400 | R$ 17.913,00 |
+| GO | Carmo do Rio Verde | 520500 | R$ 20.945,00 |
+| GO | Nova Roma | 521490 | R$ 8.678,00 |
+| MG | Coqueiral | 311870 | R$ 19.367,00 |
+| MG | Ouro Verde de Minas | 314620 | R$ 14.525,00 |
+| MG | Pedra do Indaiá | 314890 | R$ 9.147,00 |
+| SC | Camboriú | 420320 | R$ 105.721,00 |
+| SP | São Caetano do Sul | 354880 | R$ 575.902,00 |
+| SP | Taboão da Serra | 355280 | R$ 260.714,00 |

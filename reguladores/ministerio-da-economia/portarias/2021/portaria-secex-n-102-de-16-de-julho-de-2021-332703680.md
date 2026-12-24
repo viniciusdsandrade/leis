@@ -25,9 +25,33 @@ O SECRETARIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 **Parágrafo único.** Os seguintes parâmetros serão adotados para as exportações colombianas para o Brasil:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>PARÂMETROS</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Insumo</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Classificação tarifária</p></td>      <td rowspan="1" colspan="1"><p>5403.03.31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Descrição do Insumo</p></td>      <td rowspan="1" colspan="1"><p>Filamento de Viscose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Titulo (DX)</p></td>      <td rowspan="1" colspan="1"><p>167</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Número de filamentos</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Número de Cabos</p></td>      <td rowspan="1" colspan="1"><p>1 (um)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Lustre</p></td>      <td rowspan="1" colspan="1"><p>Brilhante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Composição</p></td>      <td rowspan="1" colspan="1"><p>100% Viscose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Cor</p></td>      <td rowspan="1" colspan="1"><p>Cru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Quantidade autorizada em kg</p></td>      <td rowspan="1" colspan="1"><p>850 kg</p></td>     </tr>    </tbody>   </table>
+| PARÂMETROS | DESCRIÇÃO |
+| --- | --- |
+| a) Insumo | 1 |
+| b) Classificação tarifária | 5403.03.31 |
+| c) Descrição do Insumo | Filamento de Viscose |
+| d) Titulo (DX) | 167 |
+| e) Número de filamentos | 30 |
+| f) Número de Cabos | 1 (um) |
+| g) Lustre | Brilhante |
+| h) Composição | 100% Viscose |
+| i) Cor | Cru |
+| j) Quantidade autorizada em kg | 850 kg |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>PARÂMETROS</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Insumo</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Classificação tarifária</p></td>      <td rowspan="1" colspan="1"><p>5402.45.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Descrição do Insumo</p></td>      <td rowspan="1" colspan="1"><p>Poliamida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Título (DX)</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Número de Filamentos</p></td>      <td rowspan="1" colspan="1"><p>1 (um)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Número de Cabos</p></td>      <td rowspan="1" colspan="1"><p>1 (um)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Lustre</p></td>      <td rowspan="1" colspan="1"><p>Brilhante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Composição</p></td>      <td rowspan="1" colspan="1"><p>100 % Poliamida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Cor</p></td>      <td rowspan="1" colspan="1"><p>Cru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Processo</p></td>      <td rowspan="1" colspan="1"><p>Rígido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Tipo</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m) Quantidade Autorizada kg</p></td>      <td rowspan="1" colspan="1"><p>8.200 kg</p></td>     </tr>    </tbody>   </table>
+| PARÂMETROS | DESCRIÇÃO |
+| --- | --- |
+| a) Insumo | 2 |
+| b) Classificação tarifária | 5402.45.00 |
+| c) Descrição do Insumo | Poliamida |
+| d) Título (DX) | 44 |
+| e) Número de Filamentos | 1 (um) |
+| f) Número de Cabos | 1 (um) |
+| g) Lustre | Brilhante |
+| h) Composição | 100 % Poliamida |
+| i) Cor | Cru |
+| j) Processo | Rígido |
+| l) Tipo | 6 |
+| m) Quantidade Autorizada kg | 8.200 kg |
 
 **Art. 2º** Para efeitos das operações de exportação amparadas pelo Mecanismos, a parte exportadora deverá indicar no Campo de Observações do Certificado de Origem a referência ao Mecanismo de exceção para o período disposto no art. 3º desta Portaria, nos termos do previsto no art. 3º, do Apêndice 4, do Anexo IV do ACE 72.
 

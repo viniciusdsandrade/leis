@@ -21,7 +21,9 @@ O SUPERVISOR DA EQUIPE REGIONAL DE PARCELAMENTOS FAZENDÁRIOS, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>57.366.510/0001-02</p></td><td><p>REFRIAR COMERCIAL LTDA</p></td><td><p>13888.722837/2020-79</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 57.366.510/0001-02 | REFRIAR COMERCIAL LTDA | 13888.722837/2020-79 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -109,12 +109,90 @@ ANA ESTELA HADDAD
 
 ANEXO ITERMO DE CIÊNCIA E RESPONSABILIDADE(ART. 15 DA INSTRUÇÃO NORMATIVA CONJUNTA SEGES-SGPRT/MGI Nº 24, DE 28 DE JULHO DE 2023)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Identificação do participante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de exercício:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone para contato:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1 - Identificação da chefia imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone para contato:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2- Modalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Presencial ( ) Teletrabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - Regime de execução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Regime de execução integral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Regime de execução parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) quantas horas serão cumpridas na modalidade de teletrabalho: horas por semana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) cronograma em que cumprirá a jornada presencial:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O participante do Programa de Gestão e Desempenho (PGD) acima qualificado declara que está ciente das seguintes responsabilidades, entre outras:</p><p>I - observar, estritamente, as normas constantes do Decreto nº 11.072, de 17 de maio de 2022, da Instrução Normativa SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023, da Portaria GM/MS nº 3.699,de 30 de setembro de 2022, e de demais normas aplicáveis;</p><p>II - custear a estrutura necessária, física e tecnológica, para o desempenho do teletrabalho, ressalvada orientação ou determinação em contrário.</p><p>III - dispor de instalações e equipamentos que deverão seguir as orientações de ergonomia e segurança no trabalho, estabelecidas pelo órgão ou entidade;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - desenvolver suas atribuições em conformidade com o plano de trabalho a ser acordado com a chefia imediata;</p><p>V - atender às convocações para comparecimento presencial, sempre que sua presença física for necessária e houver interesse da administração pública, mediante convocação com antecedência mínima de 72 (setenta e duas) horas, ou de 15 (quinze) dias no caso de teletrabalho integral com residência no exterior;</p><p>VI - manter os dados cadastrais e de contato permanentemente atualizados e ativos;</p><p>VII - permanecer em disponibilidade para contato, por telefonia fixa ou móvel ou por outros meios, pelo período a ser acordado com a chefia imediata;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - priorizar o atendimento ao serviço durante o horário de funcionamento da unidade administrativa;</p><p>IX - comunicar à chefia imediata a ocorrência de afastamentos, licenças ou outros impedimentos para eventual adequação das metas e dos prazos ou possível redistribuição do trabalho; e</p><p>X - zelar pelas informações acessadas remotamente, observando as normas internas e externas de segurança da informação e a salvaguarda de informações de natureza sigilosa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O participante do Programa de Gestão e Desempenho (PGD) qualificado declara, ainda, que está ciente:</p><p>I - de que sua participação no PGD não constitui direito adquirido, podendo ser desligado na forma prevista na legislação aplicável;</p><p>II - da vedação de pagamento das vantagens, nos termos previstos no Decreto nº 11.072, de 2022, e na Instrução Normativa SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023;</p><p>III - da vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas; e</p><p>IV - do dever de observar as disposições constantes da Lei nº 13.709, de 14 de agosto de 2018, "Lei Geral de Proteção de Dados Pessoais - LGPD", no que couber, e as orientações da Portaria SEDGG/ME nº15.543, de 2 de julho de 2020, que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura do participante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura da chefia imediata</p></td>     </tr>    </tbody>   </table>
+1 - Identificação do participante
+
+Nome:
+
+Matrícula SIAPE:
+
+E-mail:
+
+Unidade de exercício:
+
+Telefone para contato:
+
+1.1 - Identificação da chefia imediata
+
+Nome:
+
+Telefone para contato:
+
+E-mail:
+
+2- Modalidade
+
+( ) Presencial ( ) Teletrabalho
+
+3 - Regime de execução
+
+( ) Regime de execução integral
+
+( ) Regime de execução parcial
+
+a) quantas horas serão cumpridas na modalidade de teletrabalho: horas por semana
+
+b) cronograma em que cumprirá a jornada presencial:
+
+O participante do Programa de Gestão e Desempenho (PGD) acima qualificado declara que está ciente das seguintes responsabilidades, entre outras:
+
+I - observar, estritamente, as normas constantes do Decreto nº 11.072, de 17 de maio de 2022, da Instrução Normativa SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023, da Portaria GM/MS nº 3.699,de 30 de setembro de 2022, e de demais normas aplicáveis;
+
+II - custear a estrutura necessária, física e tecnológica, para o desempenho do teletrabalho, ressalvada orientação ou determinação em contrário.
+
+III - dispor de instalações e equipamentos que deverão seguir as orientações de ergonomia e segurança no trabalho, estabelecidas pelo órgão ou entidade;
+
+IV - desenvolver suas atribuições em conformidade com o plano de trabalho a ser acordado com a chefia imediata;
+
+V - atender às convocações para comparecimento presencial, sempre que sua presença física for necessária e houver interesse da administração pública, mediante convocação com antecedência mínima de 72 (setenta e duas) horas, ou de 15 (quinze) dias no caso de teletrabalho integral com residência no exterior;
+
+VI - manter os dados cadastrais e de contato permanentemente atualizados e ativos;
+
+VII - permanecer em disponibilidade para contato, por telefonia fixa ou móvel ou por outros meios, pelo período a ser acordado com a chefia imediata;
+
+VIII - priorizar o atendimento ao serviço durante o horário de funcionamento da unidade administrativa;
+
+IX - comunicar à chefia imediata a ocorrência de afastamentos, licenças ou outros impedimentos para eventual adequação das metas e dos prazos ou possível redistribuição do trabalho; e
+
+X - zelar pelas informações acessadas remotamente, observando as normas internas e externas de segurança da informação e a salvaguarda de informações de natureza sigilosa.
+
+O participante do Programa de Gestão e Desempenho (PGD) qualificado declara, ainda, que está ciente:
+
+I - de que sua participação no PGD não constitui direito adquirido, podendo ser desligado na forma prevista na legislação aplicável;
+
+II - da vedação de pagamento das vantagens, nos termos previstos no Decreto nº 11.072, de 2022, e na Instrução Normativa SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023;
+
+III - da vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas; e
+
+IV - do dever de observar as disposições constantes da Lei nº 13.709, de 14 de agosto de 2018, "Lei Geral de Proteção de Dados Pessoais - LGPD", no que couber, e as orientações da Portaria SEDGG/ME nº15.543, de 2 de julho de 2020, que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal.
+
+Assinatura do participante
+
+Assinatura da chefia imediata
 
 ANEXO IITABELA DE ATIVIDADES(ART. 26, §2º DA INSTRUÇÃO NORMATIVA SGP/ME Nº 65, DE 30 DE JULHO DE 2020)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Faixa de complexidade da atividade</p></td>      <td rowspan="1" colspan="1"><p>Tempo de execução da atividade em regime presencial (horas)</p></td>      <td rowspan="1" colspan="1"><p>Tempo de execução da atividade em regime de teletrabalho (horas)</p></td>      <td rowspan="1" colspan="1"><p>Entregas esperadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Altíssima</p><p>Alta</p><p>Média</p><p>Baixa</p></td>      <td rowspan="1" colspan="1"><p>Em horas, com base na faixa de complexidade.</p></td>      <td rowspan="1" colspan="1"><p>Em horas, com base na faixa de complexidade.</p></td>      <td rowspan="1" colspan="1"><p>É vedada a inclusão de atividades cujos resultados não possam ser mensurados.</p></td>     </tr>    </tbody>   </table>
+| Atividade | Faixa de complexidade da atividade | Tempo de execução da atividade em regime presencial (horas) | Tempo de execução da atividade em regime de teletrabalho (horas) | Entregas esperadas |
+| --- | --- | --- | --- | --- |
+| Descrição | Altíssima<br>Alta<br>Média<br>Baixa | Em horas, com base na faixa de complexidade. | Em horas, com base na faixa de complexidade. | É vedada a inclusão de atividades cujos resultados não possam ser mensurados. |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PARÂMETROS DE HORAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de complexidade</p></td>      <td rowspan="1" colspan="1"><p>Horas (até)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Altíssima</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alta</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Baixa</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PARÂMETROS DE HORAS</td></tr>
+<tr><td>Faixa de complexidade</td><td>Horas (até)</td></tr>
+<tr><td>Altíssima</td><td>40</td></tr>
+<tr><td>Alta</td><td>20</td></tr>
+<tr><td>Média</td><td>8</td></tr>
+<tr><td>Baixa</td><td>4</td></tr>
+</table>
 
 Nota: Os parâmetros adotados para definição das faixas de complexidade foram efetivados dimensionando-se o tempo médio de cada atividade, de modo que uma atividade possa ser executada em vários níveis de complexidade, considerando o tempo de execução da atividade e não o esforço cognitivo.

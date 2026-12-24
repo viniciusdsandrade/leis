@@ -29,7 +29,14 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado da Economia de 
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>02.783.009/0001-41</p> </td> <td> <p>10.117118-8</p> </td> <td> <p>ANICUNS S/A ALCOOL E DERIVADOS EM RECUPERAÇÃO JUDICIAL</p> </td> <td> <p>22.08.2023</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>08.195.806/0001-94</p> </td> <td> <p>10.403013-5</p> </td> <td> <p>TROPICAL BIOENERGIA S A</p> </td> <td> <p>22.08.2023</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>02.414.858/0004-70</p> </td> <td> <p>10.348300-4</p> </td> <td> <p>VALE VERDE EMPREENDIMENTOS AGRICOLAS LTDA EM RECUPERAÇÃO JUDICIAL</p> </td> <td> <p>22.08.2023</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>08.517.600/0001-33</p> </td> <td> <p>10.407.572-4</p> </td> <td> <p>ITUMBIARA BIOENERGIA S/A</p> </td> <td> <p>23.08.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>GOIÁS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>02.783.009/0001-41</td><td>10.117118-8</td><td>ANICUNS S/A ALCOOL E DERIVADOS EM RECUPERAÇÃO JUDICIAL</td><td>22.08.2023</td></tr>
+<tr><td>6</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>08.195.806/0001-94</td><td>10.403013-5</td><td>TROPICAL BIOENERGIA S A</td><td>22.08.2023</td></tr>
+<tr><td>7</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>02.414.858/0004-70</td><td>10.348300-4</td><td>VALE VERDE EMPREENDIMENTOS AGRICOLAS LTDA EM RECUPERAÇÃO JUDICIAL</td><td>22.08.2023</td></tr>
+<tr><td>8</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>08.517.600/0001-33</td><td>10.407.572-4</td><td>ITUMBIARA BIOENERGIA S/A</td><td>23.08.2023</td></tr>
+</table>
 
 ”.
 

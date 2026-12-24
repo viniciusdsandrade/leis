@@ -43,4 +43,10 @@ MARIANA DE SOUSA MACHADO NERIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>ENTE FEDERADO</p></td><td><p>ANO</p></td><td><p>NÚMERO</p><p>DA EMENDA</p></td><td><p>VALOR</p></td><td><p>NÚMERO DA PROGRAMAÇÃO</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPÁ</p></td><td><p>2020</p></td><td><p>71050006</p></td><td><p>19.138.597,00</p></td><td><p>160030320200001</p></td><td><p>71000.031947/2020-62</p></td></tr><tr><td><p>AP</p></td><td><p>SANTANA</p></td><td><p>2020</p></td><td><p>71050006</p></td><td><p>6.500.000,00</p></td><td><p>160060020200002</p></td><td><p>71000.035657/2020-98</p></td></tr><tr><td><p>AP</p></td><td><p>GOVERNO DO ESTADO DO AMAPÁ</p></td><td><p>2020</p></td><td><p>71050008</p></td><td><p>7.432.147,00</p></td><td><p>160000020200007</p></td><td><p>71000.036045/2020-12</p></td></tr><tr><td><p>PE</p></td><td><p>JABOATÃO DOS GUARARAPES</p></td><td><p>2020</p></td><td><p>71180011</p></td><td><p>7.538.195,00</p></td><td><p>260790120200002</p></td><td><p>71000.031300/2020-31</p></td></tr><tr><td><p>RR</p></td><td><p>GOVERNO DO ESTADO DE RORAIMA</p></td><td><p>2020</p></td><td><p>71240001</p></td><td><p>9.514.018,00</p></td><td><p>140000020200001</p></td><td><p>71000.035672/2020-36</p></td></tr></table>
+| UF | ENTE FEDERADO | ANO | NÚMERO<br>DA EMENDA | VALOR | NÚMERO DA PROGRAMAÇÃO | PROCESSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| AP | MACAPÁ | 2020 | 71050006 | 19.138.597,00 | 160030320200001 | 71000.031947/2020-62 |
+| AP | SANTANA | 2020 | 71050006 | 6.500.000,00 | 160060020200002 | 71000.035657/2020-98 |
+| AP | GOVERNO DO ESTADO DO AMAPÁ | 2020 | 71050008 | 7.432.147,00 | 160000020200007 | 71000.036045/2020-12 |
+| PE | JABOATÃO DOS GUARARAPES | 2020 | 71180011 | 7.538.195,00 | 260790120200002 | 71000.031300/2020-31 |
+| RR | GOVERNO DO ESTADO DE RORAIMA | 2020 | 71240001 | 9.514.018,00 | 140000020200001 | 71000.035672/2020-36 |

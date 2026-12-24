@@ -45,4 +45,13 @@ III – a que o valor correspondente à isenção do ICMS seja deduzido do preç
 
 Anexo Único
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RADIOFÁRMACOS, RADIOISÓTOPOS E FÁRMACOS</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 1 pelo Conv. ICMS 43/23, efeitos a partir de 05.05.23</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF</p> </td> <td> <p>2844.43.90</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 04.05.23.</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF</p> </td> <td> <p>2844.40.90</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Agentes Radioativos Marcados com Gálio-68 (68Ga): Ga-PSMA, Ga-DOTA</p> </td> <td> <p>2844.40.90</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Agentes Radioativos Marcados com Lutécio- 177 (177Lu): Lu-PSMA, Lu-DOTA</p> </td> <td> <p>2844.40.90</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Agentes Radioativos Marcados com Iodo-131 (131l)</p> </td> <td> <p>2844.40.30</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>RADIOFÁRMACOS, RADIOISÓTOPOS E FÁRMACOS</td><td>NCM/SH</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 1 pelo Conv. ICMS 43/23, efeitos a partir de 05.05.23</td></tr>
+<tr><td>1</td><td>Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF</td><td>2844.43.90</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 04.05.23.</td></tr>
+<tr><td>1</td><td>Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF</td><td>2844.40.90</td></tr>
+<tr><td>2</td><td>Agentes Radioativos Marcados com Gálio-68 (68Ga): Ga-PSMA, Ga-DOTA</td><td>2844.40.90</td></tr>
+<tr><td>3</td><td>Agentes Radioativos Marcados com Lutécio- 177 (177Lu): Lu-PSMA, Lu-DOTA</td><td>2844.40.90</td></tr>
+<tr><td>4</td><td>Agentes Radioativos Marcados com Iodo-131 (131l)</td><td>2844.40.30</td></tr>
+</table>

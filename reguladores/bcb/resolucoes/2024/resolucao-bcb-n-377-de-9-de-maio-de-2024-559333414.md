@@ -163,4 +163,35 @@ Diretor de Fiscalização
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Tabela III - Faixa de valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de</p><p>valor</p></td>      <td rowspan="1" colspan="1"><p>Limite inferior</p></td>      <td rowspan="1" colspan="1"><p>Limite superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0,01</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>10,01</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>100,01</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>500,01</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>1.000,01</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>2.000,01</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>5.000,01</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>10.000,01</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>15.000,01</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>20.000,01</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>50.000,01</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>100.000,01</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>150.000,01</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>200.000,01</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>250.000,01</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>300.000,01</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>400.000,01</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>500.000,01</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>600.000,01</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>700.000,01</p></td>      <td rowspan="1" colspan="1"><p>800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>800.000,01</p></td>      <td rowspan="1" colspan="1"><p>900.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>900.000,01</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>20.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>20.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>40.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>40.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>999.999.999.999.999,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Tabela III - Faixa de valor</td></tr>
+<tr><td>Faixa de<br>valor</td><td>Limite inferior</td><td>Limite superior</td></tr>
+<tr><td>1</td><td>0,01</td><td>10,00</td></tr>
+<tr><td>2</td><td>10,01</td><td>100,00</td></tr>
+<tr><td>3</td><td>100,01</td><td>500,00</td></tr>
+<tr><td>4</td><td>500,01</td><td>1.000,00</td></tr>
+<tr><td>5</td><td>1.000,01</td><td>2.000,00</td></tr>
+<tr><td>6</td><td>2.000,01</td><td>5.000,00</td></tr>
+<tr><td>7</td><td>5.000,01</td><td>10.000,00</td></tr>
+<tr><td>8</td><td>10.000,01</td><td>15.000,00</td></tr>
+<tr><td>9</td><td>15.000,01</td><td>20.000,00</td></tr>
+<tr><td>10</td><td>20.000,01</td><td>50.000,00</td></tr>
+<tr><td>11</td><td>50.000,01</td><td>100.000,00</td></tr>
+<tr><td>12</td><td>100.000,01</td><td>150.000,00</td></tr>
+<tr><td>13</td><td>150.000,01</td><td>200.000,00</td></tr>
+<tr><td>14</td><td>200.000,01</td><td>250.000,00</td></tr>
+<tr><td>15</td><td>250.000,01</td><td>300.000,00</td></tr>
+<tr><td>16</td><td>300.000,01</td><td>400.000,00</td></tr>
+<tr><td>17</td><td>400.000,01</td><td>500.000,00</td></tr>
+<tr><td>18</td><td>500.000,01</td><td>600.000,00</td></tr>
+<tr><td>19</td><td>600.000,01</td><td>700.000,00</td></tr>
+<tr><td>20</td><td>700.000,01</td><td>800.000,00</td></tr>
+<tr><td>21</td><td>800.000,01</td><td>900.000,00</td></tr>
+<tr><td>22</td><td>900.000,01</td><td>1.000.000,00</td></tr>
+<tr><td>23</td><td>1.000.000,01</td><td>2.000.000,00</td></tr>
+<tr><td>24</td><td>2.000.000,01</td><td>5.000.000,00</td></tr>
+<tr><td>25</td><td>5.000.000,01</td><td>20.000.000,00</td></tr>
+<tr><td>26</td><td>20.000.000,01</td><td>40.000.000,00</td></tr>
+<tr><td>27</td><td>40.000.000,01</td><td>999.999.999.999.999,00</td></tr>
+</table>

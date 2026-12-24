@@ -59,4 +59,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 CADASTROS NACIONAIS DE ESTABELECIMENTOS DE SAÚDE (CNES) REFERENTES AOS POLOS DO PROGRAMA ACADEMIA DA SAÚDE, POR MUNICÍPIO, PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210790</p></td>      <td rowspan="1" colspan="1"><p>PASSAGEM FRANCA</p></td>      <td rowspan="1" colspan="1"><p>9405089</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313570</p></td>      <td rowspan="1" colspan="1"><p>JEQUITIBÁ</p></td>      <td rowspan="1" colspan="1"><p>9671803</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260660</p></td>      <td rowspan="1" colspan="1"><p>IBIMIRIM</p></td>      <td rowspan="1" colspan="1"><p>9301372</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220005</p></td>      <td rowspan="1" colspan="1"><p>ACAUÃ</p></td>      <td rowspan="1" colspan="1"><p>7853653</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>MA</td><td>210790</td><td>PASSAGEM FRANCA</td><td>9405089</td></tr>
+<tr><td>MG</td><td>313570</td><td>JEQUITIBÁ</td><td>9671803</td></tr>
+<tr><td>PE</td><td>260660</td><td>IBIMIRIM</td><td>9301372</td></tr>
+<tr><td>PI</td><td>220005</td><td>ACAUÃ</td><td>7853653</td></tr>
+<tr><td colspan="2">TOTAL</td><td>4 MUNICÍPIOS</td><td>4 POLOS</td></tr>
+</table>

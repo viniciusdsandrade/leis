@@ -21,8 +21,24 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado dos Concursos Públicos para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Física do Estado Sólido</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Física Atômica e Molecular Experimental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.000438/2024-12</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Anderson Herbert de Abreu Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Italo Prazeres do Nascimento Dias</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Instituto de Física |
+| --- | --- |
+| Departamento: Física do Estado Sólido | Área de Conhecimento: Física Atômica e Molecular Experimental |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.000438/2024-12 | Vagas: 2 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Anderson Herbert de Abreu Gomes |
+| 2º | Italo Prazeres do Nascimento Dias |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Matemática e Estatística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Estatística</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Métodos Estatísticos e Computacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.081600/2023-04</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><em>Campus</em>: Salvador</td><td>Unidade Universitária: Instituto de Matemática e Estatística</td></tr>
+<tr><td>Departamento: Estatística</td><td>Área de Conhecimento: Métodos Estatísticos e Computacionais</td></tr>
+<tr><td>Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td>Denominação: Professor Adjunto A / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td>Processo: 23066.081600/2023-04</td><td>Vagas: 1</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado.</td></tr>
+</table>
 
 Jeilson Barreto Andrade

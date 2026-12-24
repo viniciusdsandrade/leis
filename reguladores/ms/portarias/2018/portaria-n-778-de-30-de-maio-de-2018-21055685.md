@@ -39,7 +39,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Simile Instituto de Imunologia Aplicada Ltda</p></td><td><p>CNPJ: 05.843.135/0001-32</p><p>CNES: 6392520</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Simile Instituto de Imunologia Aplicada Ltda | CNPJ: 05.843.135/0001-32<br>CNES: 6392520 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -47,7 +49,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Simile Instituto de Imunologia Aplicada Ltda</p></td><td><p>CNPJ: 05.843.135/0001-32</p><p>CNES: 6392520</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Simile Instituto de Imunologia Aplicada Ltda | CNPJ: 05.843.135/0001-32<br>CNES: 6392520 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

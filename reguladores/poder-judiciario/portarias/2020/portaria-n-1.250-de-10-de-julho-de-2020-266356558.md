@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Transformar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>sequencial FC</p></td><td><p>descrição e origem FC</p></td><td><p>descrição e destino FC</p></td></tr><tr><td><p>1</p></td><td><p>5611</p></td><td><p>FC-05, do Núcleo de Gerenciamento de Precedentes.</p></td><td><p>FC-05, de Supervisor do Núcleo de Gerenciamento de Precedentes.</p></td></tr></table>
+| item | sequencial FC | descrição e origem FC | descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 5611 | FC-05, do Núcleo de Gerenciamento de Precedentes. | FC-05, de Supervisor do Núcleo de Gerenciamento de Precedentes. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

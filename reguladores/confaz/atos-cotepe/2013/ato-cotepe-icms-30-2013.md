@@ -34,4 +34,11 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0150-62</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0153-05</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0144-14</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0163-87</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0142-52</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0148-48</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 01 | 14 BRASIL TELECOM S.A. | 05.423.963/0150-62 |
+| 02 | 14 BRASIL TELECOM S.A. | 05.423.963/0153-05 |
+| 03 | 14 BRASIL TELECOM S.A. | 05.423.963/0144-14 |
+| 04 | 14 BRASIL TELECOM S.A. | 05.423.963/0163-87 |
+| 05 | 14 BRASIL TELECOM S.A. | 05.423.963/0142-52 |
+| 06 | 14 BRASIL TELECOM S.A. | 05.423.963/0148-48 |

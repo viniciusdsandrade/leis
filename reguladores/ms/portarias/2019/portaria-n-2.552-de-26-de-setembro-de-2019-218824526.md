@@ -47,8 +47,14 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>ENTE FEDERADO</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>BA</p></td><td><p>SES/BA</p></td><td><p>VEH - Hospital São Rafael - Monte Tabor</p></td><td><p>Estadual</p></td></tr></table>
+| UF | ENTE FEDERADO | AÇÕES E SERVIÇOS | GESTÃO |
+| --- | --- | --- | --- |
+| BA | SES/BA | VEH - Hospital São Rafael - Monte Tabor | Estadual |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>SES BAHIA</p></td><td><p>581.000,00</p></td><td><p>6.972.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>41.000,00</p></td><td><p>492.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td></td><td><p>622.000,00</p></td><td><p>7.464.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- |
+| BA | 290000 | SES BAHIA | 581.000,00 | 6.972.000,00 |
+| BA | 292740 | SALVADOR | 41.000,00 | 492.000,00 |
+| TOTAL |  |  | 622.000,00 | 7.464.000,00 |

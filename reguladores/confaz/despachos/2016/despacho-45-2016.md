@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>C.G.M. Informática Ltda EPP</p> </td> <td> <p> </p> <p>17.357.476/0004-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0262016, nome: CGM PAF, versão: 4.0.001, código MD5: 9E5E1CC7643FA9270081800B5759E20F *CGMVEN40</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M. Informática Ltda EPP | 17.357.476/0004-20 | Laudo de Análise Funcional PAF-ECF número: POL0262016, nome: CGM PAF, versão: 4.0.001, código MD5: 9E5E1CC7643FA9270081800B5759E20F \*CGMVEN40 |
 
 2\. Instituto de tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Gôndola Sistemas de Informação Ltda</p> </td> <td> <p> </p> <p>17.371.096/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0022016R1, nome: AMCSystem, versão: 6.1, código MD5:</p> <p>5a9533f4fc59a59bd4b1f38774d807ee</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Gôndola Sistemas de Informação Ltda | 17.371.096/0001-05 | Laudo de Análise Funcional PAF-ECF número: TEC0022016R1, nome: AMCSystem, versão: 6.1, código MD5:<br>5a9533f4fc59a59bd4b1f38774d807ee |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

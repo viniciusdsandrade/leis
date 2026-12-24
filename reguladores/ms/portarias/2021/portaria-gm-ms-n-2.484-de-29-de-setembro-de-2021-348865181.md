@@ -37,4 +37,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DESCREDENCIADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>BATALHA</p></td>      <td rowspan="1" colspan="1"><p>270070</p></td>      <td rowspan="1" colspan="1"><p>5333563</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | IBGE | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| AL | BATALHA | 270070 | 5333563 | 1 | MUNICIPAL |

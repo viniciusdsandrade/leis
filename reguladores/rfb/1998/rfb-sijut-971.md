@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/971/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/971/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "971"
-sha256_texto: "a53062fe94eb505c62d8b531d5a508bd819916433c6af21706eba6a3561d65e8"
+sha256_texto: "1c218d1e43816140c9e71b0d6efdd3e9be8d2333fbc3bf8aaae69629ae34b7f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 14, de 9 de fevereiro de 1998
@@ -27,7 +27,7 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Empresas Classes Minas Gerais Demais Vigência e Estados Rio de Janeiro R$ R$ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Sudan Ind. e Com. A 45,65 34,34 1o de Janei- de Cigarros Ltda. B 53,73 40,40 ro de 1998 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ American Virginia Ind. e Com. Imp. A 40,40 34,34 (\*) e Exp. de TabacoS Ltda. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>      <tbody>        <tr>          <td>              __________________________________________________________      Empresas      Classes  Minas Gerais  Demais   Vigência                                 e        Estados                               Rio de                              Janeiro                                 R$          R$  __________________________________________________________  Sudan Ind. e Com.    A        45,65     34,34 1o de Janei-  de Cigarros Ltda.    B        53,73     40,40  ro de 1998  __________________________________________________________  American Virginia  Ind. e Com. Imp.     A        40,40     34,34       (*)  e Exp. de TabacoS  Ltda.  __________________________________________________________            </td>        </tr>      </tbody>    </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Empresas Classes Minas Gerais Demais Vigência e Estados Rio de Janeiro R$ R$ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Sudan Ind. e Com. A 45,65 34,34 1o de Janei- de Cigarros Ltda. B 53,73 40,40 ro de 1998 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ American Virginia Ind. e Com. Imp. A 40,40 34,34 (\*) e Exp. de TabacoS Ltda. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 (\*) Minas Gerais e Rio de Janeiro a partir de 12 de janeiro de 1998 e demais Estados a partir de 09/01/98.
 

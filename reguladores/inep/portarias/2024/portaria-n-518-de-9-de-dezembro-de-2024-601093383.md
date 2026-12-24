@@ -21,7 +21,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, a seguinte instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.008767/2024-51</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Ciência e Tecnologia de Macau</p></td>      <td rowspan="1" colspan="1"><p>Hun-wei LEE</p></td>      <td rowspan="1" colspan="1"><p>Avenida Wai Long, Taipa, Macau, China</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| 23036.008767/2024-51 | Universidade de Ciência e Tecnologia de Macau | Hun-wei LEE | Avenida Wai Long, Taipa, Macau, China |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 01 (um) ano.
 

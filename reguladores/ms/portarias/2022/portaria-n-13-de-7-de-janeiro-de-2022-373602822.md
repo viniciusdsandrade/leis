@@ -45,4 +45,6 @@ SERGIO YOSHIMASA OKANE
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/PI</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 418/2021</p></td>      <td rowspan="1" colspan="1"><p>Teresina/PI</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenetica e Biologia Molecular CNES: 2406748</p></td>      <td rowspan="1" colspan="1"><p>2.363</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/PI | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 418/2021 | Teresina/PI | Municipal | Laboratório de Imunogenetica e Biologia Molecular CNES: 2406748 | 2.363 |

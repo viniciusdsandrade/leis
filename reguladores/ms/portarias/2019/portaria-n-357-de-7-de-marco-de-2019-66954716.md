@@ -35,4 +35,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>PORTARIA DE INVESTIMENTO</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td><td><p>NUP-SEI</p></td><td><p>RECURSOS DE INVESTIMENTO PARA AMPLIAÇÃO DA CENTRAL</p></td><td><p>RECURSOS DE INVESTIMENTO PARA AQUISIÇÃO DE EQUIPAMENTOS DE TECNOLOGIA DE REDE DE INFORMÁTICA</p></td><td><p>RECURSOS DE INVESTIMENTO PARA AQUISIÇÃO DE MATERIAIS E MOBILIÁRIO</p></td><td><p>VALOR DE RECURSO DE INVESTIMENTO REPASSADO A SER DEVOLVIDO</p></td></tr><tr><td><p>PE</p></td><td><p>Petrolina</p></td><td><p>Portaria nº 2.874/GM/MS, de 26 de novembro de 2013,</p></td><td><p>Central de Regulação das Urgências (CRU)</p></td><td><p>Municipal</p></td><td><p>25000.105831/2013-21</p></td><td><p>R$ 350.000,00</p></td><td><p>R$ 110.932,21</p></td><td><p>R$ 29.128,00</p></td><td><p>R$ 490.060,21</p></td></tr></table>
+| UF | MUNICÍPIO | PORTARIA DE INVESTIMENTO | DESCRIÇÃO | GESTÃO | NUP-SEI | RECURSOS DE INVESTIMENTO PARA AMPLIAÇÃO DA CENTRAL | RECURSOS DE INVESTIMENTO PARA AQUISIÇÃO DE EQUIPAMENTOS DE TECNOLOGIA DE REDE DE INFORMÁTICA | RECURSOS DE INVESTIMENTO PARA AQUISIÇÃO DE MATERIAIS E MOBILIÁRIO | VALOR DE RECURSO DE INVESTIMENTO REPASSADO A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | Petrolina | Portaria nº 2.874/GM/MS, de 26 de novembro de 2013, | Central de Regulação das Urgências (CRU) | Municipal | 25000.105831/2013-21 | R$ 350.000,00 | R$ 110.932,21 | R$ 29.128,00 | R$ 490.060,21 |

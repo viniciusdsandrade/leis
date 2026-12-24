@@ -47,4 +47,9 @@ SERGIO MORO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Perfil</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Atividades Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Sênior</p></td><td><p>Engenheiro de Dados (Big Data)</p></td><td><p>10</p></td></tr><tr><td></td><td><p>Analista de Governança de Dados (Big Data)</p></td><td><p>13</p></td></tr><tr><td></td><td><p>Cientista de dados (Big Data)</p></td><td><p>12</p></td></tr><tr><td><p>Total</p></td><td><p>35</p></td></tr></table>
+| Atividade | Perfil | Quantidade |
+| --- | --- | --- |
+| Atividades Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Sênior | Engenheiro de Dados (Big Data) | 10 |
+|  | Analista de Governança de Dados (Big Data) | 13 |
+|  | Cientista de dados (Big Data) | 12 |
+| Total | 35 |  |

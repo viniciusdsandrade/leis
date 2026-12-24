@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48267/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48267/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48267"
-sha256_texto: "815f26e28316f60aa85a221bea9530fa80fe06176d61a8906d52a84556682dd6"
+sha256_texto: "991cdce20a4899fb1e52ca52e7a4546afd890b40c2193d7f9cd438799764c2f8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 21, de 2 de dezembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>813.069.200-78</p>    </td>    <td>    <p>VINICIUS    VALIM DA CUNHA</p>    </td>    <td>    <p>10521.721211/2013-87</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 813.069.200-78 | VINICIUS VALIM DA CUNHA | 10521.721211/2013-87 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

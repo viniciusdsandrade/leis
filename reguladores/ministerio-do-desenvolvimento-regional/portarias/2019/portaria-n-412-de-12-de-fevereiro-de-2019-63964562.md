@@ -107,4 +107,14 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO I — Quadro de Unidades Gestoras
 
-<table><tr></tr><tr><td><p>ÓRGÃOS DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO</p></td><td><p>UG</p></td></tr><tr><td><p>Subsecretaria de Administração</p></td><td><p>530001</p></td></tr><tr><td><p>Subsecretaria de Planejamento Integrado, Fundos e Incentivos Fiscais</p></td><td><p>530024</p></td></tr><tr><td><p>ÓRGÃOS ESPECÍFICOS SINGULARES</p></td><td><p>UG</p></td></tr><tr><td><p>Secretaria Nacional de Proteção e Defesa Civil</p></td><td><p>530012</p></td></tr><tr><td><p>Secretaria Nacional de Segurança Hídrica</p></td><td><p>530013, 530016 e 530021</p></td></tr><tr><td><p>Secretaria Nacional de Desenvolvimento Regional e Urbano</p></td><td><p>530023 e 560008</p></td></tr><tr><td><p>Secretaria Nacional de Habitação</p></td><td><p>560005, 560012, 560015 e 560017</p></td></tr><tr><td><p>Secretaria Nacional de Saneamento</p></td><td><p>560006</p></td></tr><tr><td><p>Secretaria Nacional e Mobilidade e Serviços Urbanos</p></td><td><p>560007</p></td></tr></table>
+| ÓRGÃOS DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO | UG |
+| --- | --- |
+| Subsecretaria de Administração | 530001 |
+| Subsecretaria de Planejamento Integrado, Fundos e Incentivos Fiscais | 530024 |
+| ÓRGÃOS ESPECÍFICOS SINGULARES | UG |
+| Secretaria Nacional de Proteção e Defesa Civil | 530012 |
+| Secretaria Nacional de Segurança Hídrica | 530013, 530016 e 530021 |
+| Secretaria Nacional de Desenvolvimento Regional e Urbano | 530023 e 560008 |
+| Secretaria Nacional de Habitação | 560005, 560012, 560015 e 560017 |
+| Secretaria Nacional de Saneamento | 560006 |
+| Secretaria Nacional e Mobilidade e Serviços Urbanos | 560007 |

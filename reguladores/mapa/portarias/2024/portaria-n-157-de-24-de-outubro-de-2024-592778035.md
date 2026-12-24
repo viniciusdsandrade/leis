@@ -29,4 +29,17 @@ JOSÉ CLEBER DIAS DE SOUZA
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS HABILITADOS PARA A EMISSÃO DE GUIA DE TRÂNSITO ANIMAL NO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.008331/2024-57</p></td>      <td rowspan="1" colspan="1"><p>DIOI BATAGLIM SEVERO</p></td>      <td rowspan="1" colspan="1"><p>22369</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.008450/2024-18</p></td>      <td rowspan="1" colspan="1"><p>MAYCON WILIAN MOTTA</p></td>      <td rowspan="1" colspan="1"><p>16786</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.008639/2024-01</p></td>      <td rowspan="1" colspan="1"><p>CHAIELI RODRIGUES DA LUZ</p></td>      <td rowspan="1" colspan="1"><p>21591</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.008734/2024-04</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE DORS ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>23215</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.008887/2024-43</p></td>      <td rowspan="1" colspan="1"><p>TIPHANY LAZZAROTTO</p></td>      <td rowspan="1" colspan="1"><p>22380</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009125/2024-64</p></td>      <td rowspan="1" colspan="1"><p>JAIRTON PRESTES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>22847</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009144/2024-91</p></td>      <td rowspan="1" colspan="1"><p>VERONICA STEINBACH DIAZ</p></td>      <td rowspan="1" colspan="1"><p>13709</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009215/2024-55</p></td>      <td rowspan="1" colspan="1"><p>CARLOS FLAVIO BASTOS KREBS</p></td>      <td rowspan="1" colspan="1"><p>04852</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009240/2024-39</p></td>      <td rowspan="1" colspan="1"><p>PAOLA RECHEMBAK MARCHESE</p></td>      <td rowspan="1" colspan="1"><p>22951</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009243/2024-72</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA BECKER</p></td>      <td rowspan="1" colspan="1"><p>20568</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009280/2024-81</p></td>      <td rowspan="1" colspan="1"><p>KAREN HELENA DE AMADOR VILLARINHO</p></td>      <td rowspan="1" colspan="1"><p>17370</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.009293/2024-50</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA BASTOS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>21121</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | CRMV-RS |
+| --- | --- | --- |
+| 21042.008331/2024-57 | DIOI BATAGLIM SEVERO | 22369 |
+| 21042.008450/2024-18 | MAYCON WILIAN MOTTA | 16786 |
+| 21042.008639/2024-01 | CHAIELI RODRIGUES DA LUZ | 21591 |
+| 21042.008734/2024-04 | HENRIQUE DORS ALMEIDA | 23215 |
+| 21042.008887/2024-43 | TIPHANY LAZZAROTTO | 22380 |
+| 21042.009125/2024-64 | JAIRTON PRESTES DE OLIVEIRA | 22847 |
+| 21042.009144/2024-91 | VERONICA STEINBACH DIAZ | 13709 |
+| 21042.009215/2024-55 | CARLOS FLAVIO BASTOS KREBS | 04852 |
+| 21042.009240/2024-39 | PAOLA RECHEMBAK MARCHESE | 22951 |
+| 21042.009243/2024-72 | CAROLINA BECKER | 20568 |
+| 21042.009280/2024-81 | KAREN HELENA DE AMADOR VILLARINHO | 17370 |
+| 21042.009293/2024-50 | RAFAELA BASTOS DA SILVA | 21121 |

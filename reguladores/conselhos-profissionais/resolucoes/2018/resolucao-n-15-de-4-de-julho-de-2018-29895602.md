@@ -27,9 +27,15 @@ CONSIDERANDO o decidido na 19ª Reunião Plenária, do XVII Plenário do Conselh
 
 CONSELHO REGIONAL DE PSICOLOGIA - 19ª REGIÃO
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 1.476.685,75</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 53.000,00</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 1.529.685,75</p></td></tr></table>
+| Receitas Correntes | R$ 1.476.685,75 |
+| --- | --- |
+| Receitas de Capital | R$ 53.000,00 |
+| TOTAL DA RECEITA | R$ 1.529.685,75 |
 
-<table><tr></tr><tr><td><p>Despesas Correntes</p></td><td><p>R$ 1.106.358,21</p></td></tr><tr><td><p>Despesas de Capitais</p></td><td><p>R$ 423.327,54</p></td></tr><tr><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 1.529.685,75</p></td></tr></table>
+| Despesas Correntes | R$ 1.106.358,21 |
+| --- | --- |
+| Despesas de Capitais | R$ 423.327,54 |
+| TOTAL DA DESPESA | R$ 1.529.685,75 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

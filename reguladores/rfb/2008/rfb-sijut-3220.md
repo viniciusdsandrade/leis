@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3220/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3220/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3220"
-sha256_texto: "b0e83cccf993a95cd94b373a254d72ab32fdcacdf7faa9f50f9240822909d83a"
+sha256_texto: "8560b39febcefe59095a719600d024f1a24ab5d0e8f957cd2a49161001063bbd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 2, de 7 de janeiro de 2008
@@ -31,6 +31,12 @@ Dezembro/2007
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,77050 1,77130 978 Euro 2,60688 2,60859 425 Franco Suíço 1,57476 1,57575 470 Iene Japonês 0,015825 0,015839 540 Libra Esterlina 3,55835 3,56102
 
-<table>    <tbody><tr>       <td>     <p>Código</p>        </td>          <td>     <p>Moeda</p>        </td>          <td>     <p>Cotação     Compra R$</p>          </td>          <td>     <p>Cotação     Venda R$</p>        </td>         </tr>    <tr>     <td>     <p>220</p>          </td>          <td>     <p>Dólar dos     Estados Unidos</p>        </td>          <td>     <p>1,77050</p>        </td>          <td>       <p>1,77130</p>        </td>         </tr>    <tr>     <td>     <p>978</p>        </td>          <td>       <p>Euro</p>        </td>          <td>     <p>2,60688</p>        </td>          <td>     <p>2,60859</p>          </td>         </tr>    <tr>     <td>     <p>425</p>        </td>          <td>     <p>Franco     Suíço</p>          </td>          <td>     <p>1,57476</p>        </td>          <td>     <p>1,57575</p>        </td>         </tr>      <tr>     <td>     <p>470</p>        </td>          <td>     <p>Iene     Japonês</p>        </td>          <td>       <p>0,015825</p>        </td>          <td>     <p>0,015839</p>        </td>         </tr>    <tr>     <td>       <p>540</p>        </td>          <td>     <p>Libra     Esterlina</p>        </td>          <td>     <p>3,55835</p>          </td>          <td>     <p>3,56102</p>        </td>         </tr>   </tbody></table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,77050 | 1,77130 |
+| 978 | Euro | 2,60688 | 2,60859 |
+| 425 | Franco Suíço | 1,57476 | 1,57575 |
+| 470 | Iene Japonês | 0,015825 | 0,015839 |
+| 540 | Libra Esterlina | 3,55835 | 3,56102 |
 
 OTHONIEL LUCAS DE SOUSA JUNIOR

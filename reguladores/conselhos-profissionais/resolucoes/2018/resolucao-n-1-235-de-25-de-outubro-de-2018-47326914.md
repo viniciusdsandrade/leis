@@ -27,11 +27,17 @@ Considerando a deliberação do Plenário do CFMV na 317ª Sessão Plenária Ord
 
 I - 1ª Reformulação do CRMV-DF:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.665.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>1.659.000,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>0,00</p></td><td><p>Despesa de Capital</p></td><td><p>6.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.665.000,00</p></td><td><p>TOTAL</p></td><td><p>1.665.000,00</p></td></tr></table>
+| Receita Corrente | 1.665.000,00 | Despesa Corrente | 1.659.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 6.000,00 |
+| TOTAL | 1.665.000,00 | TOTAL | 1.665.000,00 |
 
 II - 2ª Reformulação do CRMV-RJ:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>8.470.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>8.000.000,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>1.030.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9.500.000,00</p></td><td><p>TOTAL</p></td><td><p>9.500.000,00</p></td></tr></table>
+| Receita Corrente | 8.470.000,00 | Despesa Corrente | 8.000.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.030.000,00 | Despesa de Capital | 1.500.000,00 |
+| TOTAL | 9.500.000,00 | TOTAL | 9.500.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

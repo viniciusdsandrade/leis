@@ -41,8 +41,18 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICIPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>TIPO CEO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>521190</p></td><td rowspan="1" colspan="1"><p>GO</p></td><td rowspan="1" colspan="1"><p>JATAÍ</p></td><td rowspan="1" colspan="1"><p>2535556</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>420240</p></td><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>BLUMENAU</p></td><td rowspan="1" colspan="1"><p>2552760</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>420240</p></td><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>BLUMENAU</p></td><td rowspan="1" colspan="1"><p>2512688</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>351060</p></td><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>CARAPICUÍBA</p></td><td rowspan="1" colspan="1"><p>2046601</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICIPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 521190 | GO | JATAÍ | 2535556 | 2 | MUNICIPAL |
+| 420240 | SC | BLUMENAU | 2552760 | 2 | MUNICIPAL |
+| 420240 | SC | BLUMENAU | 2512688 | 1 | MUNICIPAL |
+| 351060 | SP | CARAPICUÍBA | 2046601 | 1 | MUNICIPAL |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICIPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>TIPO CEO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>521190</p></td><td rowspan="1" colspan="1"><p>GO</p></td><td rowspan="1" colspan="1"><p>JATAÍ</p></td><td rowspan="1" colspan="1"><p>6279775</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>420240</p></td><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>BLUMENAU</p></td><td rowspan="1" colspan="1"><p>84247</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>420240</p></td><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>BLUMENAU</p></td><td rowspan="1" colspan="1"><p>67962</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>351060</p></td><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>CARAPICUÍBA</p></td><td rowspan="1" colspan="1"><p>6929532</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td></tr></table>
+| IBGE | UF | MUNICIPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 521190 | GO | JATAÍ | 6279775 | 2 | MUNICIPAL |
+| 420240 | SC | BLUMENAU | 84247 | 2 | MUNICIPAL |
+| 420240 | SC | BLUMENAU | 67962 | 1 | MUNICIPAL |
+| 351060 | SP | CARAPICUÍBA | 6929532 | 1 | MUNICIPAL |

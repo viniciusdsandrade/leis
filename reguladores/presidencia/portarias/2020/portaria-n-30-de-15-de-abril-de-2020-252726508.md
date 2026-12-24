@@ -25,4 +25,84 @@ LUIZ EDUARDO RAMOS BAPTISTA PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>UNIDADE</strong></p></td><td><p>SIGLA</p></td></tr><tr><td><p>Secretaria de Governo da Presidência da República</p></td><td><p>SEGOV/PR</p></td></tr><tr><td><p>Assessoria Especial</p></td><td><p>AESP/GM</p></td></tr><tr><td><p>Assessoria de Comunicação Social</p></td><td><p>ASCOM</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GM</p></td></tr><tr><td><p>Secretaria-Executiva</p></td><td><p>SE</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GAB/SE</p></td></tr><tr><td><p>Departamento de Planejamento e Governança</p></td><td><p>DEPLAG</p></td></tr><tr><td><p>Coordenação-Geral de Gestão Interna</p></td><td><p>CGGI</p></td></tr><tr><td><p>Porta-Voz do Presidente da República</p></td><td><p>PVP</p></td></tr><tr><td><p>Divisão do Porta-Voz do Presidente da República</p></td><td><p>DVPVP</p></td></tr><tr><td><p>Secretaria Especial de Assuntos Federativos</p></td><td><p>SEAF</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GAB/SEAF</p></td></tr><tr><td><p>Departamento de Aperfeiçoamento do Pacto Federativo</p></td><td><p>DAPF</p></td></tr><tr><td><p>Departamento de Gestão Intergovernamental</p></td><td><p>DGI</p></td></tr><tr><td><p>Secretaria Especial de Relações Institucionais</p></td><td><p>SRI</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GAB/SRI</p></td></tr><tr><td><p>Departamento de Acompanhamento do Orçamento Impositivo</p></td><td><p>DAOI</p></td></tr><tr><td><p>Coordenação-Geral de Acompanhamento Financeiro</p></td><td><p>CGAF</p></td></tr><tr><td><p>Coordenação-Geral de Acompanhamento Orçamentário</p></td><td><p>CGAO</p></td></tr><tr><td><p>Departamento de Relações Institucionais</p></td><td><p>DRI</p></td></tr><tr><td><p>Secretaria Especial de Articulação Social</p></td><td><p>SEAS</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GAB/SEAS</p></td></tr><tr><td><p>Departamento de Relações com Organizações Internacionais e Organizações da Sociedade Civil</p></td><td><p>DROIS</p></td></tr><tr><td><p>Coordenação-Geral de Análise e Planejamento</p></td><td><p>CGAP</p></td></tr><tr><td><p>Coordenação-Geral de Articulação com Organizações Internacionais</p></td><td><p>CGOI</p></td></tr><tr><td><p>Coordenação-Geral de Articulação com Organizações da Sociedade Civil</p></td><td><p>CGOS</p></td></tr><tr><td><p>Departamento de Relações Político-Sociais</p></td><td><p>DRPS</p></td></tr><tr><td><p>Coordenação-Geral de Interlocução Social</p></td><td><p>CGIS</p></td></tr><tr><td><p>Coordenação-Geral de Participação Social</p></td><td><p>CGPS</p></td></tr><tr><td><p>Secretaria Especial de Assuntos Parlamentares</p></td><td><p>SEPAR</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GAB/SEPAR</p></td></tr><tr><td><p>Departamento de Acompanhamento junto ao Congresso Nacional</p></td><td><p>DAJCN</p></td></tr><tr><td><p>Departamento de Acompanhamento junto à Câmara dos Deputados</p></td><td><p>DAJCD</p></td></tr><tr><td><p>Coordenação-Geral de Acompanhamento junto à Câmara dos Deputados</p></td><td><p>CGAJCD</p></td></tr><tr><td><p>Departamento de Acompanhamento junto ao Senado Federal</p></td><td><p>DAJSF</p></td></tr><tr><td><p>Coordenação-Geral de Acompanhamento junto ao Senado Federal</p></td><td><p>CGAJSF</p></td></tr><tr><td><p>Secretaria Especial de Comunicação Social</p></td><td><p>SECOM</p></td></tr><tr><td><p>Gabinete</p></td><td><p>GAB/SECOM</p></td></tr><tr><td><p>Divisão da Chefia do Gabinete</p></td><td><p>DVC</p></td></tr><tr><td><p>Subsecretaria de Articulação</p></td><td><p>SSA</p></td></tr><tr><td><p>Departamento de Atendimento e Prospecção de Informações de Governo</p></td><td><p>DEATE</p></td></tr><tr><td><p>Coordenação-Geral de Atendimento e Informações de Governo</p></td><td><p>CGATE</p></td></tr><tr><td><p>Departamento de Articulação de Estratégias e Ações de Comunicação</p></td><td><p>DEARE</p></td></tr><tr><td><p>Coordenação-Geral de Estratégia de Comunicação e Acompanhamento de Projetos</p></td><td><p>CGEAP</p></td></tr><tr><td><p>Secretaria de Publicidade e Promoção</p></td><td><p>SPP</p></td></tr><tr><td><p>Departamento de Pesquisa</p></td><td><p>DEPES</p></td></tr><tr><td><p>Departamento de Publicidade</p></td><td><p>DEPUB</p></td></tr><tr><td><p>Coordenação-Geral de Conteúdo Publicitário</p></td><td><p>CGPUB</p></td></tr><tr><td><p>Departamento de Mídia e Promoção</p></td><td><p>DEMIP</p></td></tr><tr><td><p>Coordenação-Geral de Eventos</p></td><td><p>CGEVE</p></td></tr><tr><td><p>Coordenação-Geral de Patrocínios</p></td><td><p>CGPAT</p></td></tr><tr><td><p>Coordenação-Geral de Mídia</p></td><td><p>CGMID</p></td></tr><tr><td><p>Secretaria de Gestão e Controle</p></td><td><p>SGC</p></td></tr><tr><td><p>Departamento de Gestão e Normas</p></td><td><p>DEGEN</p></td></tr><tr><td><p>Coordenação-Geral de Logística</p></td><td><p>CGLOG</p></td></tr><tr><td><p>Coordenação-Geral de Sistemas de Apoio à Gestão</p></td><td><p>CGSAG</p></td></tr><tr><td><p>Coordenação-Geral de Administração e Documentação</p></td><td><p>CGADD</p></td></tr><tr><td><p>Divisão de Atendimento ao Cidadão</p></td><td><p>DVACID</p></td></tr><tr><td><p>Coordenação-Geral de Orientações Normativas para Comunicação e Contratos</p></td><td><p>CGNOR</p></td></tr><tr><td><p>Departamento de Orçamento e Referência de Preços</p></td><td><p>DEORP</p></td></tr><tr><td><p>Coordenação-Geral de Conformidade</p></td><td><p>CGCOF</p></td></tr><tr><td><p>Coordenação-Geral de Gestão Orçamentária e Financeira</p></td><td><p>CGORF</p></td></tr><tr><td><p>Divisão de Conformidade de Registro de Gestão</p></td><td><p>DVCOF</p></td></tr><tr><td><p>Coordenação-Geral de Referência de Preços</p></td><td><p>CGREP</p></td></tr><tr><td><p>Secretaria de Imprensa</p></td><td><p>SIP</p></td></tr><tr><td><p>Departamento de Conteúdo e Gestão de Canais Digitais</p></td><td><p>DECAD</p></td></tr><tr><td><p>Coordenação-Geral de Canais Digitais</p></td><td><p>CGCAD</p></td></tr><tr><td><p>Coordenação-Geral de Conteúdo</p></td><td><p>CGCOT</p></td></tr><tr><td><p>Coordenação-Geral de Vídeos</p></td><td><p>CGVID</p></td></tr><tr><td><p>Departamento de Atendimento à Imprensa</p></td><td><p>DEIMP</p></td></tr><tr><td><p>Coordenação-Geral de Fotografia</p></td><td><p>CGFOT</p></td></tr><tr><td><p>Coordenação-Geral de Interação com a Imprensa</p></td><td><p>CGIMP</p></td></tr><tr><td><p>Coordenação-Geral de Suporte</p></td><td><p>CGSUP</p></td></tr><tr><td><p>Coordenação de Credenciamento de Imprensa</p></td><td><p>COCD</p></td></tr><tr><td><p>Coordenação de Operações de Reportagem</p></td><td><p>COOR</p></td></tr><tr><td><p>Coordenação de Áudio</p></td><td><p>COAD</p></td></tr><tr><td><p>Departamento de Análise e Estratégia de Imprensa</p></td><td><p>DEANE</p></td></tr><tr><td><p>Coordenação-Geral de Análise e Estratégia de Imprensa</p></td><td><p>CGANE</p></td></tr><tr><td><p>Empresa Brasil de Comunicação</p></td><td><p>EBC</p></td></tr></table>
+| **UNIDADE** | SIGLA |
+| --- | --- |
+| Secretaria de Governo da Presidência da República | SEGOV/PR |
+| Assessoria Especial | AESP/GM |
+| Assessoria de Comunicação Social | ASCOM |
+| Gabinete | GM |
+| Secretaria-Executiva | SE |
+| Gabinete | GAB/SE |
+| Departamento de Planejamento e Governança | DEPLAG |
+| Coordenação-Geral de Gestão Interna | CGGI |
+| Porta-Voz do Presidente da República | PVP |
+| Divisão do Porta-Voz do Presidente da República | DVPVP |
+| Secretaria Especial de Assuntos Federativos | SEAF |
+| Gabinete | GAB/SEAF |
+| Departamento de Aperfeiçoamento do Pacto Federativo | DAPF |
+| Departamento de Gestão Intergovernamental | DGI |
+| Secretaria Especial de Relações Institucionais | SRI |
+| Gabinete | GAB/SRI |
+| Departamento de Acompanhamento do Orçamento Impositivo | DAOI |
+| Coordenação-Geral de Acompanhamento Financeiro | CGAF |
+| Coordenação-Geral de Acompanhamento Orçamentário | CGAO |
+| Departamento de Relações Institucionais | DRI |
+| Secretaria Especial de Articulação Social | SEAS |
+| Gabinete | GAB/SEAS |
+| Departamento de Relações com Organizações Internacionais e Organizações da Sociedade Civil | DROIS |
+| Coordenação-Geral de Análise e Planejamento | CGAP |
+| Coordenação-Geral de Articulação com Organizações Internacionais | CGOI |
+| Coordenação-Geral de Articulação com Organizações da Sociedade Civil | CGOS |
+| Departamento de Relações Político-Sociais | DRPS |
+| Coordenação-Geral de Interlocução Social | CGIS |
+| Coordenação-Geral de Participação Social | CGPS |
+| Secretaria Especial de Assuntos Parlamentares | SEPAR |
+| Gabinete | GAB/SEPAR |
+| Departamento de Acompanhamento junto ao Congresso Nacional | DAJCN |
+| Departamento de Acompanhamento junto à Câmara dos Deputados | DAJCD |
+| Coordenação-Geral de Acompanhamento junto à Câmara dos Deputados | CGAJCD |
+| Departamento de Acompanhamento junto ao Senado Federal | DAJSF |
+| Coordenação-Geral de Acompanhamento junto ao Senado Federal | CGAJSF |
+| Secretaria Especial de Comunicação Social | SECOM |
+| Gabinete | GAB/SECOM |
+| Divisão da Chefia do Gabinete | DVC |
+| Subsecretaria de Articulação | SSA |
+| Departamento de Atendimento e Prospecção de Informações de Governo | DEATE |
+| Coordenação-Geral de Atendimento e Informações de Governo | CGATE |
+| Departamento de Articulação de Estratégias e Ações de Comunicação | DEARE |
+| Coordenação-Geral de Estratégia de Comunicação e Acompanhamento de Projetos | CGEAP |
+| Secretaria de Publicidade e Promoção | SPP |
+| Departamento de Pesquisa | DEPES |
+| Departamento de Publicidade | DEPUB |
+| Coordenação-Geral de Conteúdo Publicitário | CGPUB |
+| Departamento de Mídia e Promoção | DEMIP |
+| Coordenação-Geral de Eventos | CGEVE |
+| Coordenação-Geral de Patrocínios | CGPAT |
+| Coordenação-Geral de Mídia | CGMID |
+| Secretaria de Gestão e Controle | SGC |
+| Departamento de Gestão e Normas | DEGEN |
+| Coordenação-Geral de Logística | CGLOG |
+| Coordenação-Geral de Sistemas de Apoio à Gestão | CGSAG |
+| Coordenação-Geral de Administração e Documentação | CGADD |
+| Divisão de Atendimento ao Cidadão | DVACID |
+| Coordenação-Geral de Orientações Normativas para Comunicação e Contratos | CGNOR |
+| Departamento de Orçamento e Referência de Preços | DEORP |
+| Coordenação-Geral de Conformidade | CGCOF |
+| Coordenação-Geral de Gestão Orçamentária e Financeira | CGORF |
+| Divisão de Conformidade de Registro de Gestão | DVCOF |
+| Coordenação-Geral de Referência de Preços | CGREP |
+| Secretaria de Imprensa | SIP |
+| Departamento de Conteúdo e Gestão de Canais Digitais | DECAD |
+| Coordenação-Geral de Canais Digitais | CGCAD |
+| Coordenação-Geral de Conteúdo | CGCOT |
+| Coordenação-Geral de Vídeos | CGVID |
+| Departamento de Atendimento à Imprensa | DEIMP |
+| Coordenação-Geral de Fotografia | CGFOT |
+| Coordenação-Geral de Interação com a Imprensa | CGIMP |
+| Coordenação-Geral de Suporte | CGSUP |
+| Coordenação de Credenciamento de Imprensa | COCD |
+| Coordenação de Operações de Reportagem | COOR |
+| Coordenação de Áudio | COAD |
+| Departamento de Análise e Estratégia de Imprensa | DEANE |
+| Coordenação-Geral de Análise e Estratégia de Imprensa | CGANE |
+| Empresa Brasil de Comunicação | EBC |

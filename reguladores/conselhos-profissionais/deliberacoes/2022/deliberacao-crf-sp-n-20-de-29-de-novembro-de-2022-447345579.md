@@ -31,9 +31,41 @@ Considerando os artigos 22, 25 e 26, todos da Lei nº 3.820/1960, e a necessidad
 
 **Art. 1º.** Dar publicidade aos valores correspondentes às taxas, conforme tabelas abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Tabela 1 - Pessoa Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de primeira inscrição ou reativação de inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 75,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão de Regularidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Assunção de Responsabilidade Técnica/Substituto</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Cancelamento de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Alteração Contratual</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de expedição de certidões de outra natureza</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Tabela 1 - Pessoa Jurídica</td></tr>
+<tr><td>Serviço de primeira inscrição ou reativação de inscrição</td><td>R$ 75,80</td></tr>
+<tr><td>Serviço de expedição de Certidão de Regularidade</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de Assunção de Responsabilidade Técnica/Substituto</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de Cancelamento de Inscrição</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de Alteração Contratual</td><td>R$ 22,73</td></tr>
+<tr><td>Serviços de expedição de certidões de outra natureza</td><td>R$ 22,73</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Tabela 2 - Pessoa Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de primeira inscrição (nível superior)</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de primeira inscrição (nível médio)</p></td>      <td rowspan="1" colspan="1"><p>R$ 9,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de inscrição ou reativação de inscrição (nível superior)</p></td>      <td rowspan="1" colspan="1"><p>R$ 37,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de inscrição por transferência ou inscrição secundária - (nível superior)</p></td>      <td rowspan="1" colspan="1"><p>R$ 37,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de inscrição ou reativação de inscrição - (nível médio)</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de inscrição por transferência - (nível médio)</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF)</p></td>      <td rowspan="1" colspan="1"><p>R$ 11,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição ou segunda via de carteira de identidade profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição ou segunda via de certidão de inscrição provisória</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição, substituição ou 2ª via de cédula de identidade profissional definitiva</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de revalidação de inscrição provisória (expedição Certidão)</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de revalidação de inscrição definitiva de profissional estrangeiro (expedição Certidão)</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão de Regularidade Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão de Equivalência Fora do País</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão para Fins de Inscrição Secundária em outro Regional</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão para Fins de Visto Temporário</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão para Fins de Transferência em outro Regional</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de expedição de Certidão de inscrição provisória</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de expedição de Certidões de outra natureza</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de expedição de Certidão de Regularidade de Inscrição de Consultório de Profissional Liberal</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,73</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Tabela 2 - Pessoa Física</td></tr>
+<tr><td>Serviço de primeira inscrição (nível superior)</td><td>R$ 18,94</td></tr>
+<tr><td>Serviço de primeira inscrição (nível médio)</td><td>R$ 9,49</td></tr>
+<tr><td>Serviço de inscrição ou reativação de inscrição (nível superior)</td><td>R$ 37,90</td></tr>
+<tr><td>Serviço de inscrição por transferência ou inscrição secundária - (nível superior)</td><td>R$ 37,90</td></tr>
+<tr><td>Serviço de inscrição ou reativação de inscrição - (nível médio)</td><td>R$ 18,94</td></tr>
+<tr><td>Serviço de inscrição por transferência - (nível médio)</td><td>R$ 18,94</td></tr>
+<tr><td>Serviço de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF)</td><td>R$ 11,36</td></tr>
+<tr><td>Serviço de expedição ou segunda via de carteira de identidade profissional</td><td>R$ 23,95</td></tr>
+<tr><td>Serviço de expedição ou segunda via de certidão de inscrição provisória</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição, substituição ou 2ª via de cédula de identidade profissional definitiva</td><td>R$ 43,18</td></tr>
+<tr><td>Serviço de revalidação de inscrição provisória (expedição Certidão)</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de revalidação de inscrição definitiva de profissional estrangeiro (expedição Certidão)</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição de Certidão de Regularidade Profissional</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição de Certidão de Equivalência Fora do País</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição de Certidão para Fins de Inscrição Secundária em outro Regional</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição de Certidão para Fins de Visto Temporário</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição de Certidão para Fins de Transferência em outro Regional</td><td>R$ 22,73</td></tr>
+<tr><td>Serviço de expedição de Certidão de inscrição provisória</td><td>R$ 22,73</td></tr>
+<tr><td>Serviços de expedição de Certidões de outra natureza</td><td>R$ 22,73</td></tr>
+<tr><td>Serviços de expedição de Certidão de Regularidade de Inscrição de Consultório de Profissional Liberal</td><td>R$ 22,73</td></tr>
+</table>
 
 **Art. 2º.** O pagamento dos valores estabelecidos nas tabelas 01 e 02 será condição para o requerimento dos respectivos serviços.
 

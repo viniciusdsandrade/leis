@@ -27,4 +27,6 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>IRINEU MARCOS TAVARES DE PAIVA</p></td><td><p>3391810</p></td><td><p>2902129</p></td><td><p>25000.436245/2017-59</p></td></tr></table>
+| NOME | RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| IRINEU MARCOS TAVARES DE PAIVA | 3391810 | 2902129 | 25000.436245/2017-59 |

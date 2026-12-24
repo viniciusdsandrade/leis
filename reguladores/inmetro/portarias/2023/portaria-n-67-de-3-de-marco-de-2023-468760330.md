@@ -23,7 +23,11 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** - Tornar pública a renovação de bolsas concedidas a pesquisadores e técnicos selecionados no âmbito do Edital 1/2021, listados no quadro abaixo, por um período de até 12 (doze) meses, a contar de 01/02/2023, conforme disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de pesquisa e desenvolvimento em Infraestrutura da Qualidade, no Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Malkai dos Santos Pereira Oliveira</p></td>      <td rowspan="1" colspan="1"><p>DCT-6A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Vinicius Ternaviski</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mônica Aline Magalhães Gurgel</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Malkai dos Santos Pereira Oliveira | DCT-6A 100% |
+| Marcos Vinicius Ternaviski | DCT-7A 100% |
+| Mônica Aline Magalhães Gurgel | DCT-3C 100% |
 
 **Art. 2º** - Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 01 de fevereiro de 2023.
 

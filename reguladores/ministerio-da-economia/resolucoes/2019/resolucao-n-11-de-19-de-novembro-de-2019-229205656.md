@@ -23,17 +23,27 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 Art. 1oFica alterada para dois por cento as alíquotas ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM, pelo prazo de doze meses, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>2903.15.00</p></td><td><p>Dicloreto de etileno (ISO) (1,2-dicloroetano)</p></td><td><p>400.000 toneladas</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>Fios de alta tenacidade, de poliésteres, mesmo texturizados</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 002 - Fios de alta tenacidade, de poliésteres, com título igual ou superior a 1.100 decitex, mas não superior a 1.160 decitex, tenacidade igual ou superior a 750 cN/dtex, mas não superior a 770 cN/dtex, encolhimento igual ou superior a 12%, mas não superior a 16%, e alongamento à ruptura maior que 85 N, apresentados em bobinas com peso superior a 85 g.</p></td><td><p>688 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 2903.15.00 | Dicloreto de etileno (ISO) (1,2-dicloroetano) | 400.000 toneladas |
+| 5402.20.00 | Fios de alta tenacidade, de poliésteres, mesmo texturizados |  |
+|  | Ex 002 - Fios de alta tenacidade, de poliésteres, com título igual ou superior a 1.100 decitex, mas não superior a 1.160 decitex, tenacidade igual ou superior a 750 cN/dtex, mas não superior a 770 cN/dtex, encolhimento igual ou superior a 12%, mas não superior a 16%, e alongamento à ruptura maior que 85 N, apresentados em bobinas com peso superior a 85 g. | 688 toneladas |
 
 **Parágrafo único** - Para fins de preenchimento da quota acima prevista para NCM 2903.15.00, devem ser computadas as importações efetuadas até então ao amparo do art. 1º da Resolução nº 6, de 23 de outubro de 2019, do Comitê Executivo de Gestão da Câmara de Comércio Exterior.
 
 Art. 2oFica alterada para zero por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul - NCM, pelo prazo de doze meses, conforme quota discriminada na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>3002.20.21</p></td><td><p>Contra a gripe</p></td><td><p>20.000.000 de doses</p></td></tr><tr><td></td><td><p>Ex 001 - Vacinas influenza trivalentes</p></td><td></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 3002.20.21 | Contra a gripe | 20.000.000 de doses |
+|  | Ex 001 - Vacinas influenza trivalentes |  |
 
 Art. 3oFica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul - NCM, pelo prazo de doze meses, a partir de 7 de dezembro de 2019, conforme quota discriminada na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>3906.90.49</p></td><td><p>Outros</p></td><td><p>800 toneladas</p></td></tr><tr><td></td><td><p>Ex 003 - Copolímeros acrílicos em forma de microesferas termoplásticas encapsulando gás inerte</p></td><td></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 3906.90.49 | Outros | 800 toneladas |
+|  | Ex 003 - Copolímeros acrílicos em forma de microesferas termoplásticas encapsulando gás inerte |  |
 
 Art. 4oAs alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do Mercosul - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

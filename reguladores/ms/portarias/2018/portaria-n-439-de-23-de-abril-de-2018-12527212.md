@@ -37,7 +37,15 @@ CORNÉA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 99 PR 20</p></td></tr><tr><td><p>II - denominação: Hospital Universitário Regional do Norte do Paraná</p></td></tr><tr><td><p>III - CNPJ: 78.640.489/0003-15</p></td></tr><tr><td><p>IV - CNES: 2781859</p></td></tr><tr><td><p>V - endereço: Avn Robert Koch, nº 60, Bairro: Vl Operaria, Londrina/PR, CEP: 86038-440.</p></td></tr></table>
+I - Nº do SNT: 2 11 99 PR 20
+
+II - denominação: Hospital Universitário Regional do Norte do Paraná
+
+III - CNPJ: 78.640.489/0003-15
+
+IV - CNES: 2781859
+
+V - endereço: Avn Robert Koch, nº 60, Bairro: Vl Operaria, Londrina/PR, CEP: 86038-440.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +53,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 16 PR 03</p></td></tr><tr><td><p>II - denominação: Hospital Regional de Caridade Nossa Senhora Aparecida</p></td></tr><tr><td><p>III - CNPJ: 60.975.737/0062-73</p></td></tr><tr><td><p>IV - CNES: 2568349</p></td></tr><tr><td><p>V - endereço: BR 476 KM 3, nº s/n, Bairro: São Joaquim, União da Vitória, CEP: 84600-000.</p></td></tr></table>
+I - Nº do SNT: 2 12 16 PR 03
+
+II - denominação: Hospital Regional de Caridade Nossa Senhora Aparecida
+
+III - CNPJ: 60.975.737/0062-73
+
+IV - CNES: 2568349
+
+V - endereço: BR 476 KM 3, nº s/n, Bairro: São Joaquim, União da Vitória, CEP: 84600-000.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, ao estabelecimento de saúde a seguir identificado:
 
@@ -53,7 +69,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 10 PR 06</p></td></tr><tr><td><p>II - denominação: Hospital Universitário Regional do Norte do Paraná</p></td></tr><tr><td><p>III - CNPJ: 78.640.489/0003-15</p></td></tr><tr><td><p>IV - CNES: 2781859</p></td></tr><tr><td><p>V - endereço: Av. Robert Koch, nº 60, Bairro: Vila Operária, Londrina/PR, CEP: 86.038-440.</p></td></tr></table>
+I - Nº do SNT: 2 21 10 PR 06
+
+II - denominação: Hospital Universitário Regional do Norte do Paraná
+
+III - CNPJ: 78.640.489/0003-15
+
+IV - CNES: 2781859
+
+V - endereço: Av. Robert Koch, nº 60, Bairro: Vila Operária, Londrina/PR, CEP: 86.038-440.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de córneas à equipe de saúde a seguir identificada:
 
@@ -61,7 +85,17 @@ CÓRNEA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 12 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Ana Paula Miyagusko Taba Oguido, oftalmologista, CRM 13194;</p><p>III - membro: Antonio Marcelo Barbante Casella, oftalmologista,</p></td></tr><tr><td><p>nefrologista, CRM 11399;</p><p>IV - membro: Elaine Regina Ferraresi Sampaio, oftalmologista, CRM 14559;</p><p>V - membro: Plínio Angelo Boin Filho, oftalmologista, CRM 24671.</p></td></tr></table>
+I - Nº do SNT 1 11 12 PR 05
+
+II - responsável técnico: Ana Paula Miyagusko Taba Oguido, oftalmologista, CRM 13194;
+
+III - membro: Antonio Marcelo Barbante Casella, oftalmologista,
+
+nefrologista, CRM 11399;
+
+IV - membro: Elaine Regina Ferraresi Sampaio, oftalmologista, CRM 14559;
+
+V - membro: Plínio Angelo Boin Filho, oftalmologista, CRM 24671.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -69,7 +103,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 10 PR 12</p></td></tr><tr><td><p>II - responsável técnico: Letícia Navarro Gordan, hematologista e oncologista, CRM 16341;</p></td></tr><tr><td><p>III - membro: Cristina Celia Faune, hematologista e hemoterapeuta, CRM 14541;</p></td></tr><tr><td><p>IV - membro: Fausto Celso Trigo, hematologista e hemoterapeuta, CRM 27124;</p></td></tr><tr><td><p>V - membro: Joana Marcela Cagnini Cioccari, hematologista e hemoterapeuta, CRM 27429;</p></td></tr></table>
+I - Nº do SNT: 1 21 10 PR 12
+
+II - responsável técnico: Letícia Navarro Gordan, hematologista e oncologista, CRM 16341;
+
+III - membro: Cristina Celia Faune, hematologista e hemoterapeuta, CRM 14541;
+
+IV - membro: Fausto Celso Trigo, hematologista e hemoterapeuta, CRM 27124;
+
+V - membro: Joana Marcela Cagnini Cioccari, hematologista e hemoterapeuta, CRM 27429;
 
 **Art. 6°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

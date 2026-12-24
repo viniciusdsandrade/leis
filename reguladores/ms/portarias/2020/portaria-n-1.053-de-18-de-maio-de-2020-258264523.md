@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>MG</p></td><td><p>314520</p></td><td><p>NOVA SERRANA</p></td><td><p>2160137</p></td><td><p>MUNICIPAL</p></td><td><p>102453</p></td><td><p>NÃO</p></td><td><p>OPÇÃO V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V</p></td><td><p>1.500.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | AMAZÔNIA LEGAL | OPÇÃO | CÓDIGO DE INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 314520 | NOVA SERRANA | 2160137 | MUNICIPAL | 102453 | NÃO | OPÇÃO V | 82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V | 1.500.000,00 |

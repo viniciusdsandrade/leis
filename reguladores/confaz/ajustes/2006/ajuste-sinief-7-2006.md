@@ -109,16 +109,36 @@ Telefone: Fax: Cep:
 
 DATA LIMITE P/ EMISSÃO:
 
-<table><tbody><tr><td colspan="2"> <p>NATUREZA DA OPERAÇÃO</p> </td> <td> <p>CFOP</p> </td> <td colspan="2"> <p>EMITENTE</p> </td> <td> <p>DATA DA EMISSÃO</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p>CNPJ N.º</p> </td> <td> <p>INSCRIÇÃO ESTADUAL N.º</p> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>DUPLICATA / Nº DE ORDEM</p> </td> <td> <p>VALOR</p> </td> <td colspan="3"> <p>PRAÇA DE PAGAMENTO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>VALOR POR EXTENSO</p> <p> </p> <p> </p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">NATUREZA DA OPERAÇÃO</td><td>CFOP</td><td colspan="2">EMITENTE</td><td>DATA DA EMISSÃO</td></tr>
+<tr><td colspan="2"></td><td></td><td>CNPJ N.º</td><td>INSCRIÇÃO ESTADUAL N.º</td><td></td></tr>
+<tr><td>DUPLICATA / Nº DE ORDEM</td><td>VALOR</td><td colspan="3">PRAÇA DE PAGAMENTO</td><td></td></tr>
+<tr><td></td><td></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="6">VALOR POR EXTENSO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Tomador do Serviço**
 
-<table><tbody><tr><td colspan="2"> <p>NOME / RAZÃO SOCIAL</p> <p> </p> <p> </p> </td> <td colspan="3"> <p>CNPJ / CPF</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> <p> </p> </td> </tr><tr><td> <p>ENDEREÇO</p> <p> </p> <p> </p> </td> <td colspan="4"> <p>BAIRRO / DISTRITO</p> </td> <td> <p>CEP</p> </td> </tr><tr><td colspan="2"> <p>MUNICÍPIO</p> <p> </p> <p> </p> </td> <td> <p>UF</p> </td> <td> <p>TELEFONE</p> </td> <td colspan="2"> <p>FAX</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">NOME / RAZÃO SOCIAL</td><td colspan="3">CNPJ / CPF</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>ENDEREÇO</td><td colspan="4">BAIRRO / DISTRITO</td><td>CEP</td></tr>
+<tr><td colspan="2">MUNICÍPIO</td><td>UF</td><td>TELEFONE</td><td colspan="2">FAX</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Remetente**
 
-<table><tbody><tr><td colspan="2"> <p>NOME / RAZÃO SOCIAL</p> <p> </p> <p> </p> </td> <td colspan="2"> <p>CNPJ / CPF</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> <p> </p> </td> </tr><tr><td> <p>ENDEREÇO</p> <p> </p> <p> </p> </td> <td> <p>BAIRRO / DISTRITO</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>UF</p> </td> <td> <p>CEP</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">NOME / RAZÃO SOCIAL</td><td colspan="2">CNPJ / CPF</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>ENDEREÇO</td><td>BAIRRO / DISTRITO</td><td>MUNICÍPIO</td><td>UF</td><td>CEP</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Destinatário**
 
-<table><tbody><tr><td colspan="2"> <p>NOME / RAZÃO SOCIAL</p> <p> </p> <p> </p> </td> <td colspan="2"> <p>CNPJ / CPF</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> <p> </p> </td> </tr><tr><td> <p>ENDEREÇO</p> <p> </p> <p> </p> </td> <td> <p>BAIRRO / DISTRITO</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>UF</p> </td> <td> <p>CEP</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">NOME / RAZÃO SOCIAL</td><td colspan="2">CNPJ / CPF</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>ENDEREÇO</td><td>BAIRRO / DISTRITO</td><td>MUNICÍPIO</td><td>UF</td><td>CEP</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

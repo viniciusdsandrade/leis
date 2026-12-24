@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 11 MG 17</p></td></tr><tr><td><p>II - Membro: Marcelo de Medeiros Chaves França, cirurgião geral, CRM 29579.</p></td></tr></table>
+I - Nº do SNT: 1 02 11 MG 17
+
+II - Membro: Marcelo de Medeiros Chaves França, cirurgião geral, CRM 29579.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -49,4 +49,11 @@ Ministro de Estado da Saúde
 
 Contratações autorizadas com fundamento no inciso I do art. 2º da Lei nº 8.745, de 1993, a partir de março de 2018.
 
-<table><tr></tr><tr><td><p>Escolaridade</p></td><td><p>Classificação da Atividade</p></td><td><p>Vagas</p></td></tr><tr><td><p>NS</p></td><td><p>Enfermagem</p></td><td><p>831</p></td></tr><tr><td><p>NI</p></td><td><p>Técnico de Enfermagem</p></td><td><p>230</p></td></tr><tr><td><p>NS</p></td><td><p>Médico Especializado</p></td><td><p>1.340</p></td></tr><tr><td><p>NS</p></td><td><p>Atividades de Gestão e Manutenção Hospitalar (Superior)</p></td><td><p>832</p></td></tr><tr><td><p>NI</p></td><td><p>Atividades de Gestão e Manutenção Hospitalar (Intermediário)</p></td><td><p>359</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>3.592</p></td></tr></table>
+| Escolaridade | Classificação da Atividade | Vagas |
+| --- | --- | --- |
+| NS | Enfermagem | 831 |
+| NI | Técnico de Enfermagem | 230 |
+| NS | Médico Especializado | 1.340 |
+| NS | Atividades de Gestão e Manutenção Hospitalar (Superior) | 832 |
+| NI | Atividades de Gestão e Manutenção Hospitalar (Intermediário) | 359 |
+| Total |  | 3.592 |

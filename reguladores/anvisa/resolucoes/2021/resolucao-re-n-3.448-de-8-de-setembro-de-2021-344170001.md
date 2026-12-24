@@ -21,7 +21,11 @@ A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuiç�
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nome  do Organismo Auditor</strong>: UL Medical and Regulatory Services UL, LLC</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: 333 Pfingsten Road, Northbrook IL 60062-2096, USA</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº do Processo SEI</strong>: 25351.924946/2021-47</p><p></p></td>     </tr>    </tbody>   </table>
+**Nome do Organismo Auditor**: UL Medical and Regulatory Services UL, LLC
+
+Endereço: 333 Pfingsten Road, Northbrook IL 60062-2096, USA
+
+**Nº do Processo SEI**: 25351.924946/2021-47
 
 **Art. 2º** O Organismo Auditor reconhecido deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação.
 

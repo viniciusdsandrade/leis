@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64942"
-sha256_texto: "59000e9ab96a1a99c7d47f4a5ffea2a058e0f72eabbd4232f3dcf380bd6861ef"
+sha256_texto: "404b043981e761c8b2d9845291a9cf41e81ce1cf2f3d37010db71b9cfe8887ba"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 72, de 2 de junho de 2015
@@ -33,4 +33,26 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			Processo</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36266000275200592</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>50.886.076</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36266000378200552</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>50.886.076</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630011437200512</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>50.886.076</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630007472200707</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>50.886.076</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18186013098200865</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>50.886.076</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36266000012200583</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>50.886.076</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630009315200647</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>00.655.031</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630009316200691</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>00.655.031</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630009317200636</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>00.655.031</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630009318200681</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>00.655.031</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630009319200625</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>00.655.031</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>37317001086200638</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.587.355</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>37317008513200617</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.587.355</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36218005308200647</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.605.986</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18186002441200846</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.605.986</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18186008920200876</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.605.986</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36624000914200684</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.931.358</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36624010087200637</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>02.931.358</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630005940200610</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>04.157.589</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630004990200761</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>04.157.589</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36630005053200722</p>  		</td>  		<td>  			<p>Derat  			- SP</p>  		</td>  		<td>  			<p>04.157.589</p>  		</td>  	</tr>  </table>
+| Nº Processo | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 36266000275200592 | Derat - SP | 50.886.076 |
+| 36266000378200552 | Derat - SP | 50.886.076 |
+| 36630011437200512 | Derat - SP | 50.886.076 |
+| 36630007472200707 | Derat - SP | 50.886.076 |
+| 18186013098200865 | Derat - SP | 50.886.076 |
+| 36266000012200583 | Derat - SP | 50.886.076 |
+| 36630009315200647 | Derat - SP | 00.655.031 |
+| 36630009316200691 | Derat - SP | 00.655.031 |
+| 36630009317200636 | Derat - SP | 00.655.031 |
+| 36630009318200681 | Derat - SP | 00.655.031 |
+| 36630009319200625 | Derat - SP | 00.655.031 |
+| 37317001086200638 | Derat - SP | 02.587.355 |
+| 37317008513200617 | Derat - SP | 02.587.355 |
+| 36218005308200647 | Derat - SP | 02.605.986 |
+| 18186002441200846 | Derat - SP | 02.605.986 |
+| 18186008920200876 | Derat - SP | 02.605.986 |
+| 36624000914200684 | Derat - SP | 02.931.358 |
+| 36624010087200637 | Derat - SP | 02.931.358 |
+| 36630005940200610 | Derat - SP | 04.157.589 |
+| 36630004990200761 | Derat - SP | 04.157.589 |
+| 36630005053200722 | Derat - SP | 04.157.589 |

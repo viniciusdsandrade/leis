@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55437/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55437/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55437"
-sha256_texto: "9eabbae97ddeacc84caa2547df8484fe12f239e6440cc707963d3fdd3e742a23"
+sha256_texto: "efe95a1694c2d537c7c48946de4639d17428b29455ff933df6c0774edd88a18d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 196, de 21 de agosto de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA DE TRIGUEIRO, Chefe Substituto da Seção de Programação, Aval
 
 Autorizar o fornecimento de 17.280(dezessete mil, duzentos e oitenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa INTERNATIONAL COMMERCE RECIFE S/A., CNPJ n.º 04.665.157/0001-97, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/060, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de  Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			MACNISH</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos</p>  		</td>  		<td>  			<p>17.280</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRAND MACNISH | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 17.280 |
 
 DANIEL DE SOUZA DE TRIGUEIRO

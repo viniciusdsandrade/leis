@@ -29,4 +29,10 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: MATEMÁTICA- 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Amanda Freitas Cazadine</p></td>      <td rowspan="1" colspan="1"><p>77,70</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Marinete Santana Wutke Welmer</p></td>      <td rowspan="1" colspan="1"><p>73,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Leydiane Rodrigues dos Santos Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>72,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Patrícia Silvares Olegário</p></td>      <td rowspan="1" colspan="1"><p>65,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Joana D'Arc Nogueira Veloso</p></td>      <td rowspan="1" colspan="1"><p>62,50</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 7 | Amanda Freitas Cazadine | 77,70 | 1° |
+| 1 | Marinete Santana Wutke Welmer | 73,20 | 2° |
+| 4 | Leydiane Rodrigues dos Santos Gonçalves | 72,60 | 3º |
+| 15 | Patrícia Silvares Olegário | 65,00 | 4º |
+| 6 | Joana D'Arc Nogueira Veloso | 62,50 | 5º |

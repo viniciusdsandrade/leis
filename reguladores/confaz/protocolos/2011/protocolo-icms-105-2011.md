@@ -112,7 +112,16 @@ Redação original, efeitos a partir da data prevista em Decreto do Poder Execut
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Código NCM/SH </p> </td> <td> <p>Descrição </p> </td> </tr><tr><td> <p>8715.00.00 </p> </td> <td> <p>Carrinhos e veículos semelhantes para transporte de bebês ou crianças, e suas partes </p> </td> </tr><tr><td> <p>9401.80.00 </p> <p>9401.71.00</p> <p>9401.90.90 </p> </td> <td> <p>Cadeiras, assentos e similares para transporte e/ou alimentação de crianças; dispositivos para retenção de crianças; bebê conforto </p> </td> </tr><tr><td> <p>7326.90.90 </p> </td> <td> <p>Suporte para banheiras. </p> </td> </tr><tr><td> <p>9403.20.00 </p> </td> <td> <p>Berço desmontável; Cercado para crianças </p> </td> </tr><tr><td> <p>8302.49.00 </p> </td> <td> <p>Artefato próprio para unir dois carrinhos de bebê </p> </td> </tr><tr><td> <p>9403.70.00 </p> </td> <td> <p>Mesa Plástica para uso de crianças </p> </td> </tr><tr><td> <p>9503.00.10 </p> </td> <td> <p>Andador </p> </td> </tr><tr><td> <p>3922.90.00 </p> </td> <td> <p>Assento para banheira infantil </p> </td> </tr></tbody></table>
+| Código NCM/SH | Descrição |
+| --- | --- |
+| 8715.00.00 | Carrinhos e veículos semelhantes para transporte de bebês ou crianças, e suas partes |
+| 9401.80.00<br>9401.71.00<br>9401.90.90 | Cadeiras, assentos e similares para transporte e/ou alimentação de crianças; dispositivos para retenção de crianças; bebê conforto |
+| 7326.90.90 | Suporte para banheiras. |
+| 9403.20.00 | Berço desmontável; Cercado para crianças |
+| 8302.49.00 | Artefato próprio para unir dois carrinhos de bebê |
+| 9403.70.00 | Mesa Plástica para uso de crianças |
+| 9503.00.10 | Andador |
+| 3922.90.00 | Assento para banheira infantil |
 
 **RETIFICAÇÃO**
 

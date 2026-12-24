@@ -39,7 +39,9 @@ O item 123 do Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, pas
 
 "
 
-<table><tr><td>                  <p>       Item      </p>     </td>     <td>                  <p>       Fármacos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Fármacos      </p>     </td>     <td>                  <p>       Medicamentos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Medicamentos      </p>     </td>    </tr><tr><td>                  <p>       123      </p>     </td>     <td>                  <p>       Verteporfina      </p>     </td>     <td>                  <p>       2933.99.99      </p>     </td>     <td>                  <p>       Verteporfina 15 mg pó liofilizado      </p>     </td>     <td>                  <p>       3003.90.78/      </p>      <p>       3004.90.68      </p>     </td>    </tr></table>
+| Item | Fármacos | NBM/SH-NCM<br>Fármacos | Medicamentos | NBM/SH-NCM<br>Medicamentos |
+| --- | --- | --- | --- | --- |
+| 123 | Verteporfina | 2933.99.99 | Verteporfina 15 mg pó liofilizado | 3003.90.78/<br>3004.90.68 |
 
 ".
 

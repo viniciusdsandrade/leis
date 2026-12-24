@@ -27,7 +27,213 @@ Publica a Tabela de Atributos por Perfil de Requisitos do PAF-ECF e a Tabela de 
 
 **Nº 195 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho e em conformidade com o disposto no art. 4º do Ato COTEPE/ICMS 09/13, de 13 de março de 2013, divulga a Tabela de Atributos por Perfil de Requisitos do PAF-ECF e a Tabela de Perfis de Requisitos do PAF-ECF por Unidade Federada.
 
-<table><tbody><tr><td colspan="6"> <p>TABELA DE ATRIBUTOS POR PERFIL DE REQUISITOS DO PAF-ECF</p> </td> </tr><tr><td colspan="2"> <p>REQUISITO</p> </td> <td colspan="4"> <p>PERFIL</p> </td> </tr><tr><td> <p>Item</p> </td> <td> <p>Subitem</p> </td> <td> <p>W</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> <td> <p>Z</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="5"> <p>IV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>NAC</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td rowspan="11"> <p>V</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>NAC</p> </td> <td> <p>NE</p> </td> </tr><tr><td rowspan="11"> <p>VI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NAC</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8(a)</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8(b)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8(c)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8(d)</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="17"> <p>VII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="4"> <p>VIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>1 a 3</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>1 a 6</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>1 a 8</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="8"> <p>XVI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4 (a)</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4 (a1)</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> </tr><tr><td> <p>4 (a2)</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> <td> <p>EUF</p> </td> </tr><tr><td> <p>4 (b)</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4 (c)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="9"> <p>XIX</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>1 (a)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>1 (b)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>1 (c)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>1 (d)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>1 (e)</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>1 (f)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>1 (g)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>1 (h)</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="4"> <p>XX</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>1(a)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>1(b)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>1(c)</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>XXI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXIII</p> </td> <td> <p>1 a 8</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="9"> <p>XXIV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7 (a)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7 (b)</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="6"> <p>XXVI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="7"> <p>XXVII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>E</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>NAC</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>E</p> </td> <td> <p>A</p> </td> </tr><tr><td rowspan="8"> <p>XXVIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>NAC</p> </td> <td> <p>NAC</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>A</p> </td> <td> <p>NAC</p> </td> <td> <p>NAC</p> </td> </tr><tr><td> <p>XXIX</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXX</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="5"> <p>XXXI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXXII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXXIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="3"> <p>XXXIV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="2"> <p>XXXV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXXVI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXXVII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>3</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>E</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXXVIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XXXIX</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XL</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XLI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XLII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XLIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XLIV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="2"> <p>XLV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>XLVI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="17"> <p>XLVII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="10"> <p>XLVIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>XLIX</p> </td> <td> <p>1</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>NAC</p> </td> <td> <p>A</p> </td> </tr><tr><td rowspan="2"> <p>L</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>LI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="13"> <p>LII</p> </td> <td> <p>1</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>LIII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>LIV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>LV</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>LVI</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>A</p> </td> <td> <p>E</p> </td> </tr><tr><td rowspan="2"> <p>LVII</p> </td> <td> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>A</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>E</p> </td> <td> <p>NE</p> </td> <td> <p>A</p> </td> <td> <p>E</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="6">TABELA DE ATRIBUTOS POR PERFIL DE REQUISITOS DO PAF-ECF</td></tr>
+<tr><td colspan="2">REQUISITO</td><td colspan="4">PERFIL</td></tr>
+<tr><td>Item</td><td>Subitem</td><td>W</td><td>X</td><td>Y</td><td>Z</td></tr>
+<tr><td>I</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>II</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>III</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="5">IV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>3</td><td>A</td><td>A</td><td>NAC</td><td>A</td></tr>
+<tr><td>4</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>5</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td rowspan="11">V</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>8</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>9</td><td>E</td><td>NE</td><td>E</td><td>NE</td></tr>
+<tr><td>10</td><td>E</td><td>NE</td><td>E</td><td>NE</td></tr>
+<tr><td>11</td><td>A</td><td>A</td><td>NAC</td><td>NE</td></tr>
+<tr><td rowspan="11">VI</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>NAC</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>8(a)</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>8(b)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>8(c)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>8(d)</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="17">VII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>8</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>9</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>10</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>11</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>12</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>13</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>14</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>15</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>16</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>17</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="4">VIII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>IX</td><td>1 a 3</td><td>EUF</td><td>EUF</td><td>EUF</td><td>EUF</td></tr>
+<tr><td>X</td><td>1 a 6</td><td>EUF</td><td>EUF</td><td>EUF</td><td>EUF</td></tr>
+<tr><td>XI</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XII</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XIII</td><td>1 a 8</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XIV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="8">XVI</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4 (a)</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4 (a1)</td><td>EUF</td><td>EUF</td><td>EUF</td><td>EUF</td></tr>
+<tr><td>4 (a2)</td><td>EUF</td><td>EUF</td><td>EUF</td><td>EUF</td></tr>
+<tr><td>4 (b)</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4 (c)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XVII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XVIII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="9">XIX</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>1 (a)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>1 (b)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>1 (c)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>1 (d)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>1 (e)</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>1 (f)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>1 (g)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>1 (h)</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="4">XX</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>1(a)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>1(b)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>1(c)</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>XXI</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXIII</td><td>1 a 8</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="9">XXIV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7 (a)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7 (b)</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>8</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="6">XXVI</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="7">XXVII</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>A</td><td>A</td><td>E</td><td>A</td></tr>
+<tr><td>6</td><td>A</td><td>A</td><td>NAC</td><td>A</td></tr>
+<tr><td>7</td><td>A</td><td>A</td><td>E</td><td>A</td></tr>
+<tr><td rowspan="8">XXVIII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7</td><td>NAC</td><td>NAC</td><td>E</td><td>E</td></tr>
+<tr><td>8</td><td>E</td><td>A</td><td>NAC</td><td>NAC</td></tr>
+<tr><td>XXIX</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XXX</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="5">XXXI</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XXXII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXXIII</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="3">XXXIV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="2">XXXV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXXVI</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXXVII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>3</td><td>A</td><td>A</td><td>E</td><td>A</td></tr>
+<tr><td></td><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXXVIII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XXXIX</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XL</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td></td><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XLI</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XLII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>XLIII</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XLIV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="2">XLV</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>XLVI</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="17">XLVII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>7</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>8</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>9</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>10</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>11</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>12</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>13</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>14</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>15</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>16</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>17</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="10">XLVIII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>2</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>3</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>4</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>5</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>6</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>7</td><td>E</td><td>E</td><td>E</td><td>NE</td></tr>
+<tr><td>8</td><td>E</td><td>NE</td><td>E</td><td>NE</td></tr>
+<tr><td>9</td><td>E</td><td>NE</td><td>E</td><td>NE</td></tr>
+<tr><td>10</td><td>E</td><td>NE</td><td>E</td><td>NE</td></tr>
+<tr><td>XLIX</td><td>1</td><td>A</td><td>A</td><td>NAC</td><td>A</td></tr>
+<tr><td rowspan="2">L</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>LI</td><td>1</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td rowspan="13">LII</td><td>1</td><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>3</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>4</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>5</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>6</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>7</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>8</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>9</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>10</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>11</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>12</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>13</td><td>E</td><td>NE</td><td>E</td><td>E</td></tr>
+<tr><td>LIII</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>LIV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>LV</td><td>1</td><td>E</td><td>E</td><td>E</td><td>E</td></tr>
+<tr><td>LVI</td><td>1</td><td>E</td><td>NE</td><td>A</td><td>E</td></tr>
+<tr><td rowspan="2">LVII</td><td>1</td><td>E</td><td>NE</td><td>A</td><td>E</td></tr>
+<tr><td>2</td><td>E</td><td>NE</td><td>A</td><td>E</td></tr>
+</table>
 
 Legenda de Atributos:
 
@@ -41,7 +247,23 @@ A = Aceito (requisito de implementação não obrigatória que é aceito pela un
 
 NAC = Não Aceito (a UF poderá recusar o PAF-ECF caso a função seja implementada em seu respectivo perfil)
 
-<table><tbody><tr><td colspan="4"> <p>TABELA DE PERFIS DE REQUISTOS DO PAF-ECF POR UNIDADE FEDERADA</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>PERFIL EXIGIDO</p> </td> <td> <p>UF</p> </td> <td> <p>PERFIL EXIGIDO</p> </td> </tr><tr><td> <p>AC</p> </td> <td> <p>"ND"</p> </td> <td> <p>PB</p> </td> <td> <p>Y</p> </td> </tr><tr><td> <p>AL</p> </td> <td> <p>"ND"</p> </td> <td> <p>PR</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>AP</p> </td> <td> <p>"ND"</p> </td> <td> <p>PE</p> </td> <td> <p>W</p> </td> </tr><tr><td> <p>AM</p> </td> <td> <p>W</p> </td> <td> <p>PI</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>Z</p> </td> <td> <p>RJ</p> </td> <td> <p>W</p> </td> </tr><tr><td> <p>CE</p> </td> <td> <p>"ND"</p> </td> <td> <p>RN</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>DF</p> </td> <td> <p>W</p> </td> <td> <p>RS</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>Y</p> </td> <td> <p>RO</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>GO</p> </td> <td> <p>W</p> </td> <td> <p>RR</p> </td> <td> <p>W</p> </td> </tr><tr><td> <p>MA</p> </td> <td> <p>W</p> </td> <td> <p>SC</p> </td> <td> <p>W</p> </td> </tr><tr><td> <p>MS</p> </td> <td> <p>W</p> </td> <td> <p>SP</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>MG</p> </td> <td> <p>X</p> </td> <td> <p>SE</p> </td> <td> <p>"ND"</p> </td> </tr><tr><td> <p>PA</p> </td> <td> <p>"ND"</p> </td> <td> <p>TO</p> </td> <td> <p>W</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">TABELA DE PERFIS DE REQUISTOS DO PAF-ECF POR UNIDADE FEDERADA</td></tr>
+<tr><td>UF</td><td>PERFIL EXIGIDO</td><td>UF</td><td>PERFIL EXIGIDO</td></tr>
+<tr><td>AC</td><td>"ND"</td><td>PB</td><td>Y</td></tr>
+<tr><td>AL</td><td>"ND"</td><td>PR</td><td>"ND"</td></tr>
+<tr><td>AP</td><td>"ND"</td><td>PE</td><td>W</td></tr>
+<tr><td>AM</td><td>W</td><td>PI</td><td>"ND"</td></tr>
+<tr><td>BA</td><td>Z</td><td>RJ</td><td>W</td></tr>
+<tr><td>CE</td><td>"ND"</td><td>RN</td><td>"ND"</td></tr>
+<tr><td>DF</td><td>W</td><td>RS</td><td>"ND"</td></tr>
+<tr><td>ES</td><td>Y</td><td>RO</td><td>"ND"</td></tr>
+<tr><td>GO</td><td>W</td><td>RR</td><td>W</td></tr>
+<tr><td>MA</td><td>W</td><td>SC</td><td>W</td></tr>
+<tr><td>MS</td><td>W</td><td>SP</td><td>"ND"</td></tr>
+<tr><td>MG</td><td>X</td><td>SE</td><td>"ND"</td></tr>
+<tr><td>PA</td><td>"ND"</td><td>TO</td><td>W</td></tr>
+</table>
 
 "ND" = Perfil Não Definido pela Unidade Federada, devendo ser observado o disposto em sua legislação tributária.
 

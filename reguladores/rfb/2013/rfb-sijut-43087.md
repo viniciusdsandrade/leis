@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43087/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43087/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43087"
-sha256_texto: "ef5f7b4ba82ebb71727674b0132c7b2a929016e736b1fc4f40f301e83b8b861d"
+sha256_texto: "9992d448269566d010d61be590a50bbf05b9208cb3343c4e0d6f10916de015ad"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 90, de 18 de junho de 2013
@@ -39,4 +39,10 @@ ANEXO ÚNICO
 
 Relação dos Contribuintes Excluídos do Parcelamento Especial (Paes)
 
-<table>   <tr>    <td>    <p>NI </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>31.419.468/0001-49    </p>    </td>    <td>    <p>SEPAG    COMERCIO E LOCACAO DE VEICULOS LTDA. ME </p>    </td>   </tr>   <tr>    <td>    <p>31.534.050/0001-82    </p>    </td>    <td>    <p>FERGUS    INDUSTRIA E COMERCIO LTDA </p>    </td>   </tr>   <tr>    <td>    <p>31.619.547/0001-01    </p>    </td>    <td>    <p>CAFE E    BAR VILA ALBANO LTDA ME </p>    </td>   </tr>   <tr>    <td>    <p>33.375.064/0001-26    </p>    </td>    <td>    <p>PANIFICADORA    OUVIDOR LTDA -ME </p>    </td>   </tr>   <tr>    <td>    <p>33.379.827/0001-07    </p>    </td>    <td>    <p>RIO CHIC    LINGERIE LTDA - ME </p>    </td>   </tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 31.419.468/0001-49 | SEPAG COMERCIO E LOCACAO DE VEICULOS LTDA. ME |
+| 31.534.050/0001-82 | FERGUS INDUSTRIA E COMERCIO LTDA |
+| 31.619.547/0001-01 | CAFE E BAR VILA ALBANO LTDA ME |
+| 33.375.064/0001-26 | PANIFICADORA OUVIDOR LTDA -ME |
+| 33.379.827/0001-07 | RIO CHIC LINGERIE LTDA - ME |

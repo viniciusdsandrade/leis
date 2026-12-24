@@ -21,7 +21,20 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AL</p></td><td><p>Maceió</p></td><td><p>Subsidências e colapsos - 1.1.3.4.0</p></td><td><p>8.788</p></td><td><p>24/09/2019</p></td><td><p>59051.007458/2019-55</p></td></tr><tr><td><p>CE</p></td><td><p>Jaguaribara</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>372</p></td><td><p>17/09/2019</p></td><td><p>59051.007467/2019-46</p></td></tr><tr><td><p>CE</p></td><td><p>Quixadá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>29</p></td><td><p>26/09/2019</p></td><td><p>59051.007461/2019-79</p></td></tr><tr><td><p>MG</p></td><td><p>Goiabeira</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>977</p></td><td><p>26/08/2019</p></td><td><p>59051.007418/2019-11</p></td></tr><tr><td><p>MT</p></td><td><p>Paranatinga</p></td><td><p>Incêndio Florestal - 1.4.1.3.2</p></td><td><p>1659</p></td><td><p>16/09/2019</p></td><td><p>59051.007465/2019-57</p></td></tr><tr><td><p>PI</p></td><td><p>Dirceu Arcoverde</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>019</p></td><td><p>17/09/2019</p></td><td><p>59051.007457/2019-19</p></td></tr><tr><td><p>PR</p></td><td><p>Contenda</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>237</p></td><td><p>01/10/2019</p></td><td><p>59051.007459/2019-08</p></td></tr><tr><td><p>RS</p></td><td><p>Lagoa Vermelha</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>8.222</p></td><td><p>21/10/2019</p></td><td><p>59051.007503/2019-71</p></td></tr><tr><td><p>RS</p></td><td><p>Morrinhos do Sul</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>2.757</p></td><td><p>25/09/2019</p></td><td><p>59051.007466/2019-00</p></td></tr><tr><td><p>SC</p></td><td><p>Ouro Verde</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3269</p></td><td><p>17/09/2019</p></td><td><p>59051.007460/2019-24</p></td></tr><tr><td><p>SC</p></td><td><p>Santa Terezinha do Progresso</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>232</p></td><td><p>30/09/2019</p></td><td><p>59051.007454/2019-77</p></td></tr><tr><td><p>SE</p></td><td><p>Poço Verde</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>134</p></td><td><p>12/09/2019</p></td><td><p>59051.007455/2019-11</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AL | Maceió | Subsidências e colapsos - 1.1.3.4.0 | 8.788 | 24/09/2019 | 59051.007458/2019-55 |
+| CE | Jaguaribara | Seca - 1.4.1.2.0 | 372 | 17/09/2019 | 59051.007467/2019-46 |
+| CE | Quixadá | Estiagem - 1.4.1.1.0 | 29 | 26/09/2019 | 59051.007461/2019-79 |
+| MG | Goiabeira | Seca - 1.4.1.2.0 | 977 | 26/08/2019 | 59051.007418/2019-11 |
+| MT | Paranatinga | Incêndio Florestal - 1.4.1.3.2 | 1659 | 16/09/2019 | 59051.007465/2019-57 |
+| PI | Dirceu Arcoverde | Estiagem - 1.4.1.1.0 | 019 | 17/09/2019 | 59051.007457/2019-19 |
+| PR | Contenda | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 237 | 01/10/2019 | 59051.007459/2019-08 |
+| RS | Lagoa Vermelha | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 8.222 | 21/10/2019 | 59051.007503/2019-71 |
+| RS | Morrinhos do Sul | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 2.757 | 25/09/2019 | 59051.007466/2019-00 |
+| SC | Ouro Verde | Estiagem - 1.4.1.1.0 | 3269 | 17/09/2019 | 59051.007460/2019-24 |
+| SC | Santa Terezinha do Progresso | Estiagem - 1.4.1.1.0 | 232 | 30/09/2019 | 59051.007454/2019-77 |
+| SE | Poço Verde | Estiagem - 1.4.1.1.0 | 134 | 12/09/2019 | 59051.007455/2019-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

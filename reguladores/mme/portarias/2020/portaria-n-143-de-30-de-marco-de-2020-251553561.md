@@ -145,4 +145,20 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Rubens Calapodopulos Rocha</p></td><td><p>CPF: 801.411.881-20</p></td></tr><tr><td><p>Responsável técnico: Rubens Calapodopulos Rocha</p></td><td><p>CPF: 801.411.881-20</p></td></tr><tr><td><p>Contador: Marcelino Rauber</p></td><td><p>CPF: 693.242.120-87</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>7.039.780,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>3.519.890,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.173.300,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>11.732.970,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>6.388.600,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>3.194.300,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.064.770,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>10.647.670,00</p></td></tr><tr><td><p>Período de execução do projeto: De 5 de fevereiro de 2020 a 5 de dezembro de 2020</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Rubens Calapodopulos Rocha | CPF: 801.411.881-20 |
+| Responsável técnico: Rubens Calapodopulos Rocha | CPF: 801.411.881-20 |
+| Contador: Marcelino Rauber | CPF: 693.242.120-87 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 7.039.780,00 |
+| Serviços | 3.519.890,00 |
+| Outros | 1.173.300,00 |
+| Total (1) | 11.732.970,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 6.388.600,00 |
+| Serviços | 3.194.300,00 |
+| Outros | 1.064.770,00 |
+| Total (2) | 10.647.670,00 |
+| Período de execução do projeto: De 5 de fevereiro de 2020 a 5 de dezembro de 2020 |  |

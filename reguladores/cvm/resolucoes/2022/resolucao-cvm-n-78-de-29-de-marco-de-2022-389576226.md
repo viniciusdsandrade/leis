@@ -165,4 +165,22 @@ MARCELO BARBOSA
 
 ANEXO A
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Identificação das sociedades envolvidas na operação e descrição sucinta das atividades por elas desempenhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Descrição e propósito da operação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Principais benefícios, custos e riscos da operação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Relação de substituição das ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Critério de fixação da relação de substituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Principais elementos ativos e passivos que formarão cada parcela do patrimônio, em caso de cisão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Se a operação foi ou será submetida à aprovação de autoridades brasileiras ou estrangeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Nas operações envolvendo sociedades controladoras, controladas ou sociedades sob controle comum, a relação de substituição de ações calculada de acordo com o art. 264 da Lei nº 6.404, de 1976</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Aplicabilidade do direito de recesso e valor do reembolso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Outras informações relevantes</p></td>     </tr>    </tbody>   </table>
+1. Identificação das sociedades envolvidas na operação e descrição sucinta das atividades por elas desempenhadas
+
+2. Descrição e propósito da operação
+
+3. Principais benefícios, custos e riscos da operação
+
+4. Relação de substituição das ações
+
+5. Critério de fixação da relação de substituição
+
+6. Principais elementos ativos e passivos que formarão cada parcela do patrimônio, em caso de cisão
+
+7. Se a operação foi ou será submetida à aprovação de autoridades brasileiras ou estrangeiras
+
+8. Nas operações envolvendo sociedades controladoras, controladas ou sociedades sob controle comum, a relação de substituição de ações calculada de acordo com o art. 264 da Lei nº 6.404, de 1976
+
+9. Aplicabilidade do direito de recesso e valor do reembolso
+
+10. Outras informações relevantes

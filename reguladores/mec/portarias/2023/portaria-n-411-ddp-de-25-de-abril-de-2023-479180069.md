@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RENATA DE VECCHI</p></td>      <td rowspan="1" colspan="1"><p>9,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RAPHAELA WALGER DA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>9,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARIANE PINTO BRANDALISE</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | RENATA DE VECCHI | 9,63 |
+| 2º | RAPHAELA WALGER DA FONSECA | 9,35 |
+| 3º | MARIANE PINTO BRANDALISE | 8,03 |
 
 CARLA CERDOTE DA SILVA

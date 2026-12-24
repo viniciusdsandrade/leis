@@ -125,25 +125,43 @@ ou
 
 Nº do certificado: .............................. (Repetir o número em todas as páginas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País Exportador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Autoridade Veterinária:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado Parte importador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de Autorização da Importação:*</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+País Exportador:
+
+Nome da Autoridade Veterinária:
+
+Estado Parte importador:
+
+Número de Autorização da Importação:\*
 
 \* Se corresponder
 
 I - Identificação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação</p><p>(Anilha/Microchips Nº)</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Cor / outras características</p></td>      <td rowspan="1" colspan="1"><p>Região anatômica de localização dos microchips*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade total:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Identificação<br>(Anilha/Microchips Nº) | Espécie | Cor / outras características | Região anatômica de localização dos microchips\* |
+| --- | --- | --- | --- |
+| Quantidade total: |  |  |  |
 
 \* Se corresponder
 
 II - Origem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do exportador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estabelecimento de criação:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meio de transporte:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lugar de Egresso:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País de trânsito: *</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do exportador:
+
+Estabelecimento de criação:
+
+Meio de transporte:
+
+Lugar de Egresso:
+
+País de trânsito: \*
 
 \* Se corresponder
 
 III - Destino
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do importador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estabelecimento de destino:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do importador:
+
+Estabelecimento de destino:
 
 IV - Informação Zoossanitária
 
@@ -165,7 +183,8 @@ Em caso de zonificação, existe um "Sistema oficial de Contenção" para Influe
 
 4.3. As aves, ou uma amostra estatisticamente representativa escolhida conforme o contemplado no artigo referente às estratégias de vigilância para Influenza Aviária no Código Terrestre da OIE, foi/foram submetida/s, dentro do período de isolamento pré-exportação, a um teste de PCR com resultado negativo ou a outro protocolo equivalente de diagnóstico para descartar a infecção, previamente aprovado pelo Estado Parte importador.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 4.4. No momento da coleta de amostras as aves estavam livres de qualquer evidência da doença.
 
@@ -177,29 +196,34 @@ Em caso de zonificação, existe um "Sistema oficial de contenção" para doenç
 
 5.2. As aves, ou uma amostra estatisticamente representativa escolhida conforme disposto no artigo referente às estratégias de vigilância para doença de Newcastle no Código Terrestre da OIE, foram submetidas, dentro do período de isolamento pré-exportação, a um teste de PCR com resultado negativo ou a outro protocolo equivalente de diagnóstico para descartar a infecção, previamente aprovado pelo Estado Parte importador.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 5.3. No momento da coleta da amostra as aves estavam livres de qualquer evidência da doença.
 
 5.4. Se as aves tiverem sido vacinadas contra a doença de Newcastle, essa imunização foi realizada de acordo com o Manual de Testes de Diagnóstico e Vacinas para Animais Terrestres da OIE, com produtos aprovados pela Autoridade Competente e segundo as indicações do fabricante. (tachar o que não corresponder)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Tipo de vacina</p></td>      <td rowspan="1" colspan="1"><p>Idade das aves no momento da vacinação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Data | Tipo de vacina | Idade das aves no momento da vacinação |
+| --- | --- | --- |
 
 6\. Com relação à Clamidiose aviária:
 
 6.1. As aves a serem exportadas ou uma amostra estatisticamente representativa, segundo os itens 4.3 e 5.2 do presente certificado, foram submetidas, durante o período de isolamento pré-exportação, a uma prova de PCR para detecção de Chlamydophila psittaci, em material obtido com suabe conjuntival, de coana, cloaca, e/ou fezes frescas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 ou
 
 6.2. As aves foram tratadas com antibióticos aprovados pela Autoridade Competente com doses recomendadas pelo fabricante.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Droga utilizada</p></td>      <td rowspan="1" colspan="1"><p>Dose/via</p></td>      <td rowspan="1" colspan="1"><p>Produto/Lote</p></td>      <td rowspan="1" colspan="1"><p>Data da medicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Droga utilizada | Dose/via | Produto/Lote | Data da medicação |
+| --- | --- | --- | --- |
 
 7\. As aves foram tratadas durante o período de isolamento pré-exportação contra parasitas internos e externos com produtos aprovados para a espécie em questão.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Droga utilizada</p></td>      <td rowspan="1" colspan="1"><p>Dose/ via</p></td>      <td rowspan="1" colspan="1"><p>Produto/ lote</p></td>      <td rowspan="1" colspan="1"><p>Data da medicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Droga utilizada | Dose/ via | Produto/ lote | Data da medicação |
+| --- | --- | --- | --- |
 
 8\. As aves foram enviadas diretamente do estabelecimento de criação até o ponto de saída do país exportador, sem contato direto com outras aves de diferente condição sanitária, em contentores novos ou devidamente desinfetados com produtos aprovados pela Autoridade Veterinária, constatando-se, ainda, que as aves contam com espaço suficiente para garantir seu bem estar durante todo o trajeto até os Estados Partes.
 

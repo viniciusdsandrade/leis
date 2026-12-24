@@ -45,4 +45,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>Nº EMAD II</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAD II</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>SAIPS EMAD</p></td><td><p>SAIPS EMAP</p></td></tr><tr><td><p>RJ</p></td><td><p>Nova Iguaçu</p></td><td><p>330350</p></td><td><p>Municipal</p></td><td><p>6</p></td><td><p>0</p></td><td><p>2</p></td><td><p>R$ 3.600.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 144.000,00</p></td><td><p>R$ 3.744.000,00</p></td><td><p>15505</p></td><td><p>18008</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | Nº EMAD II | Nº EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAD II | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | SAIPS EMAD | SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Nova Iguaçu | 330350 | Municipal | 6 | 0 | 2 | R$ 3.600.000,00 | R$ 0,00 | R$ 144.000,00 | R$ 3.744.000,00 | 15505 | 18008 |

@@ -89,7 +89,12 @@ IV - Viabilidade Financeira do Projeto: avaliar se as despesas previstas e estim
 
 Tabela 01- Capacidade de Execução
 
-<table><tr></tr><tr><td><p>Parâmetros</p></td><td><p>Nota</p></td></tr><tr><td><p>Coerência da programação física das metas e produtos com o objetivo (s) do Projeto</p></td><td></td></tr><tr><td><p>Enquadramento do prazo de execução do projeto com as metas previstas</p></td><td></td></tr><tr><td><p>Viabilidade Técnica dos produtos previstos '</p></td><td></td></tr><tr><td><p>Viabilidade Financeira do projeto</p></td><td></td></tr></table>
+| Parâmetros | Nota |
+| --- | --- |
+| Coerência da programação física das metas e produtos com o objetivo (s) do Projeto |  |
+| Enquadramento do prazo de execução do projeto com as metas previstas |  |
+| Viabilidade Técnica dos produtos previstos ' |  |
+| Viabilidade Financeira do projeto |  |
 
 Da Priorização de Propostas - Parâmetros de Avaliação - Impacto Social
 
@@ -113,7 +118,11 @@ III - Sustentabilidade do Projeto: avaliar se o projeto proposto tem condições
 
 Tabela 02 - Impacto Social
 
-<table><tr></tr><tr><td><p>Parâmetros</p></td><td><p>Nota</p></td></tr><tr><td><p>Indicador físico de impacto social adequados</p></td><td></td></tr><tr><td><p>Transversalidade da Proposta</p></td><td></td></tr><tr><td><p>Sustentabilidade do Projeto</p></td><td></td></tr></table>
+| Parâmetros | Nota |
+| --- | --- |
+| Indicador físico de impacto social adequados |  |
+| Transversalidade da Proposta |  |
+| Sustentabilidade do Projeto |  |
 
 **Art.17** A nota final da fase de Priorização será composta pela soma dos pontos em cada parâmetro obtidos na tabela 01 e na tabela 02.
 

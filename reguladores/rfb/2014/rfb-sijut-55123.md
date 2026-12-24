@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55123/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55123/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55123"
-sha256_texto: "d696598b40b903e27053e32169fedac542c6d8382f5363a28c3c5181934d393d"
+sha256_texto: "0eb46c4beb16c629df67417e9faa60f4bcc2f7a04e19644c700a5b4d66626836"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 44, de 11 de julho de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123 / 2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94 / 2011.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			N.º</p>  		</td>  		<td>  			<p>Data  			de início dos Efeitos da Exclusão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>S.  			A. FALCHETTI - ME      			</p>  		</td>  		<td>  			<p>11.306.580/0001-66  			  			</p>  		</td>  		<td>  			<p>01/07/2011  			     			</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| S. A. FALCHETTI - ME | 11.306.580/0001-66 | 01/07/2011 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 / 2006, observadas as alterações posteriores e o disciplinamento constante no art. 75 da Resolução CGSN nº 94 / 2011.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54327/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54327/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54327"
-sha256_texto: "69b1344237c2c9baba9f4979f7ff37c0c204172f38e17985e3bba16f4160a5d1"
+sha256_texto: "f0227e63626653efe63f195754bd8d0348e15a4d6c3694987267c0aa800ff02f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 56, de 15 de julho de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, em exercício, no uso das 
 
 Artigo único. Fica autorizado o fornecimento de 7.800 (sete mil e oitocentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Característica</p>  		</td>  		<td>  			<p>Quantidade  			de Caixas</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			  			</p>  		</td>  		<td>  			<p>Uísque  			12 anos; 12x1000ML</p>  		</td>  		<td>  			<p>650</p>  		</td>  		<td>  			<p>´7.800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TOTAL</p>  		</td>  		<td>  			<p>-</p>  		</td>  		<td>  			<p>-</p>  		</td>  		<td>  			<p>´7.800</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| CHIVAS | Uísque 12 anos; 12x1000ML | 650 | ´7.800 |
+| TOTAL | - | - | ´7.800 |
 
 LEONARDO BARBOSA FROTA

@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Mara
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MARANHÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>33.337.122/0043-86</p></td>      <td rowspan="1" colspan="1"><p>12.051.419-2</p></td>      <td rowspan="1" colspan="1"><p>IPIRANGA PRODUTOS DE PETRÓLEO S.A</p></td>      <td rowspan="1" colspan="1"><p>1º.10.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MARANHÃO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>9</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO</td><td>33.337.122/0043-86</td><td>12.051.419-2</td><td>IPIRANGA PRODUTOS DE PETRÓLEO S.A</td><td>1º.10.2024</td></tr>
+</table>
 
 ".
 

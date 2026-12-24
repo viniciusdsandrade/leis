@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210005</p></td>      <td rowspan="1" colspan="1"><p>AÇAILÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>9287795</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 360.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 210005 | AÇAILÂNDIA | 9287795 | MUNICIPAL | CEREST | 82.40 - CEREST REGIONAL | R$ 360.000,00 |

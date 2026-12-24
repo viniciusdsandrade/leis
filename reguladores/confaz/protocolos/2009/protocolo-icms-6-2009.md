@@ -77,7 +77,12 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 I – com relação ao § 1º :
 
-<table><tr><td rowspan="2">     <p>                     </p><p></p>               </td>    <td colspan="3">     <p>             Alíquota    interna na unidade federada de destino       </p><p></p>               </td>   </tr><tr><td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             18%       </p><p></p>               </td>    <td>     <p>             19%       </p><p></p>               </td>   </tr><tr><td>     <p>             Alíquota    interestadual de 7%       </p><p></p>               </td>    <td>     <p>             56,87%       </p><p></p>               </td>    <td>     <p>             58,78%       </p><p></p>               </td>    <td>     <p>             60,74%       </p><p></p>               </td>   </tr><tr><td>     <p>             Alíquota    interestadual de 12%       </p><p></p>               </td>    <td>     <p>             48,43%       </p><p></p>               </td>    <td>     <p>             50,24%       </p><p></p>               </td>    <td>     <p>             52,10%       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>56,87%</td><td>58,78%</td><td>60,74%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>48,43%</td><td>50,24%</td><td>52,10%</td></tr>
+</table>
 
 II – nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 

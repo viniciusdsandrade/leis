@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>CE</p></td><td><p>NOVA OLINDA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NOVA OLINDA</p></td><td><p>02437268000118002</p></td><td><p>20250018</p></td><td><p>249.990,00</p></td><td><p>249.990,00</p></td><td><p>10301201585811111</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>249.990,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | NOVA OLINDA | FUNDO MUNICIPAL DE SAUDE DE NOVA OLINDA | 02437268000118002 | 20250018 | 249.990,00 | 249.990,00 | 10301201585811111 |
+| TOTAL | 1 PROPOSTAS |  | 249.990,00 |  |  |  |  |

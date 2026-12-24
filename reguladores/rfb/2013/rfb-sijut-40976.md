@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40976/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40976/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40976"
-sha256_texto: "cc42542b9e4ac0accfdd8e97245dd3aa135025c1cb0f980537672311c017e9a2"
+sha256_texto: "cc8f7193d5ebf667195d9ed2b6fae16ce7bab3d539be407cf9509ad57946d551"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 16, de 5 de abril de 2013
@@ -25,7 +25,11 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA RECEITA FEDERAL 
 
 **Art. 1º** CANCELADAS, por motivo de multiplicidade noCadastro de Pessoas Físicas - CPF, as inscrições CPF abaixo relacionadas:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>Nome do Contribuinte </p>    </td>   </tr>   <tr>    <td>    <p>061.829.891-65 </p>    </td>    <td>    <p>Nayara Peixoto Vieira </p>    </td>   </tr>   <tr>    <td>    <p>703.784.001-77 </p>    </td>    <td>    <p>Nayara Peixoto Vieira </p>    </td>   </tr>   <tr>    <td>    <p>063.315.631-05 </p>    </td>    <td>    <p>Nayara Peixoto Vieira </p>    </td>   </tr>  </table>
+| CPF | Nome do Contribuinte |
+| --- | --- |
+| 061.829.891-65 | Nayara Peixoto Vieira |
+| 703.784.001-77 | Nayara Peixoto Vieira |
+| 063.315.631-05 | Nayara Peixoto Vieira |
 
 **Art. 2º** Permanece ativa a inscrição do CPF nº 044.256.511-97.
 

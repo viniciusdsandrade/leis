@@ -45,4 +45,12 @@ NÍSIA TRINDADE DE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="3"><p>Programa de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10.305.5123.20YJ.6502</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10.302.5118.8585.6517</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130000</p></td>      <td rowspan="1" colspan="1"><p>SES/AM</p></td>      <td rowspan="1" colspan="1"><p>R$ 93.000,00</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$29.971.760,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130300</p></td>      <td rowspan="1" colspan="1"><p>Nhamundá</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$ 692.549,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 93.000,00</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$30.664.309,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="3"><p>R$ 30.757.309,27</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td colspan="3">Programa de Trabalho</td></tr>
+<tr><td></td><td></td><td></td><td>10.305.5123.20YJ.6502</td><td></td><td>10.302.5118.8585.6517</td></tr>
+<tr><td>AM</td><td>130000</td><td>SES/AM</td><td>R$ 93.000,00</td><td></td><td>R$29.971.760,00</td></tr>
+<tr><td>AM</td><td>130300</td><td>Nhamundá</td><td>-</td><td></td><td>R$ 692.549,27</td></tr>
+<tr><td colspan="3">Total</td><td>R$ 93.000,00</td><td></td><td>R$30.664.309,27</td></tr>
+<tr><td colspan="3">TOTAL GERAL</td><td colspan="3">R$ 30.757.309,27</td></tr>
+</table>

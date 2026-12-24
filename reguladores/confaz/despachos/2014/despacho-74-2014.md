@@ -25,7 +25,10 @@ Habilitação a exercer a atividade de distribuição e revendade ECF.
 
 **Nº 74 - OSecretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que estão habilitadas aexercer a atividade de distribuição e revenda de equipamentos Emissores deCupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     NEW CHOICE COMÉRCIO DE EQUIPAMENTOS ELETRÔNICOS  LTDA    </p>   </td>   <td>    <p>     14.155.459/0001-79    </p>   </td>   <td>    <p>     Av. das Américas, 3959 Loja 108    </p>    <p>     Barra da Tijuca    </p>    <p>     RIO DE JANEIRO - RJ    </p>    <p>     CEP: 22.631-003    </p>   </td>  </tr><tr><td>    <p>     OKI BRASIL INDUSTRIA E COMERCIO DE PRODUTOS E  TECNOLOGIA EM AUTOMAÇÃO S.A.    </p>   </td>   <td>    <p>     16.564.682/0001-03    </p>   </td>   <td>    <p>     Rua Wilhelm Winter, 301(parte),    </p>    <p>     Distrito industrial    </p>    <p>     Jundiaí – SP    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| NEW CHOICE COMÉRCIO DE EQUIPAMENTOS ELETRÔNICOS LTDA | 14.155.459/0001-79 | Av. das Américas, 3959 Loja 108<br>Barra da Tijuca<br>RIO DE JANEIRO - RJ<br>CEP: 22.631-003 |
+| OKI BRASIL INDUSTRIA E COMERCIO DE PRODUTOS E TECNOLOGIA EM AUTOMAÇÃO S.A. | 16.564.682/0001-03 | Rua Wilhelm Winter, 301(parte),<br>Distrito industrial<br>Jundiaí – SP |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -39,7 +42,9 @@ No Despacho 74/14, de 01 de maio de 2014, publicado noDOU de 02 de maio de 2014,
 
 “
 
-<table><tr><td>    <p>      DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     BR INDUSTRIA E COMERCIO DE PRODUTOS E  TECNOLOGIA EM AUTOMAÇÃO S.A    </p>   </td>   <td>    <p>     16.564.682/0001-03    </p>   </td>   <td>    <p>     Rua Wilhelm Winter, 301(parte), Distrito  industrial,    </p>    <p>     Jundiaí – SP    </p>    <p>     CEP: 13.213-907    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| BR INDUSTRIA E COMERCIO DE PRODUTOS E TECNOLOGIA EM AUTOMAÇÃO S.A | 16.564.682/0001-03 | Rua Wilhelm Winter, 301(parte), Distrito industrial,<br>Jundiaí – SP<br>CEP: 13.213-907 |
 
 ” ;
 
@@ -47,7 +52,9 @@ No Despacho 74/14, de 01 de maio de 2014, publicado noDOU de 02 de maio de 2014,
 
 “
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     OKI BRASIL INDUSTRIA E COMERCIO DE PRODUTOS E  TECNOLOGIA EM AUTOMAÇÃO S.A.    </p>   </td>   <td>    <p>     16.564.682/0001-03    </p>   </td>   <td>    <p>     Rua Wilhelm Winter, 301(parte),    </p>    <p>     Distrito industrial    </p>    <p>     Jundiaí – SP    </p>    <p>     CEP: 13.213-907    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| OKI BRASIL INDUSTRIA E COMERCIO DE PRODUTOS E TECNOLOGIA EM AUTOMAÇÃO S.A. | 16.564.682/0001-03 | Rua Wilhelm Winter, 301(parte),<br>Distrito industrial<br>Jundiaí – SP<br>CEP: 13.213-907 |
 
 ” .
 

@@ -41,11 +41,27 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 22 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos do Distrito Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 34.639.032/0001-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0255416</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SGAS 616 CJ A BL A SALAS T 01 A T 15 TERREO BL C, Asa Sul, Brasília/DF, CEP 70200-760.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 22 DF 01
+
+I - denominação: Hospital de Olhos do Distrito Federal
+
+II - CNPJ: 34.639.032/0001-53
+
+III - CNES: 0255416
+
+IV - endereço: SGAS 616 CJ A BL A SALAS T 01 A T 15 TERREO BL C, Asa Sul, Brasília/DF, CEP 70200-760.
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 17 RN 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos do RN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 70.026.661/0001-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2656515</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Mossoro, nº 615, Bairro: Petropolis, Natal/RN, CEP: 59.020-090.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 17 RN 01
+
+I - denominação: Hospital de Olhos do RN
+
+II - CNPJ: 70.026.661/0001-71
+
+III - CNES: 2656515
+
+IV - endereço: Rua Mossoro, nº 615, Bairro: Petropolis, Natal/RN, CEP: 59.020-090.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -53,11 +69,25 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Pedro Bertino Moreira, Oftalmologia, CRM 19885-DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Laila Christina Silveira, Oftalmologia, CRM 28598 -DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Junia Valle França, Oftalmologia, CRM 18679 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rafael Nery e Silva, Oftalmologia, CRM 16431 - DF;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 DF 01
+
+I - responsável técnico: Pedro Bertino Moreira, Oftalmologia, CRM 19885-DF;
+
+II - membro: Laila Christina Silveira, Oftalmologia, CRM 28598 -DF;
+
+III - membro: Junia Valle França, Oftalmologia, CRM 18679 - DF;
+
+IV - membro: Rafael Nery e Silva, Oftalmologia, CRM 16431 - DF;
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 RN 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marco Antonio Rey de Faria, oftalmologista, CRM 1079-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Anderson de Lima Martins, oftalmologista, CRM 6994-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Bianca Rabello Emery, oftalmologista, CRM 11874-RN.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 RN 01
+
+I - responsável técnico: Marco Antonio Rey de Faria, oftalmologista, CRM 1079-RN;
+
+II - membro: Anderson de Lima Martins, oftalmologista, CRM 6994-RN;
+
+III - membro: Bianca Rabello Emery, oftalmologista, CRM 11874-RN.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

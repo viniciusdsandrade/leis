@@ -33,4 +33,15 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, REFERENTES AO PERÍODO DAS COMPETÊNCIAS DO SISTEMA DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE (SCNES) DE AGOSTO DE 2021 A AGOSTO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310620</p></td>      <td rowspan="1" colspan="1"><p>BELO HORIZONTE</p></td>      <td rowspan="1" colspan="1"><p>7372450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510190</p></td>      <td rowspan="1" colspan="1"><p>BRASNORTE</p></td>      <td rowspan="1" colspan="1"><p>7373481</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250820</p></td>      <td rowspan="1" colspan="1"><p>LAGOA DE DENTRO</p></td>      <td rowspan="1" colspan="1"><p>9241116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260260</p></td>      <td rowspan="1" colspan="1"><p>BREJO DA MADRE DE DEUS</p></td>      <td rowspan="1" colspan="1"><p>7663722</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411510</p></td>      <td rowspan="1" colspan="1"><p>MARILUZ</p></td>      <td rowspan="1" colspan="1"><p>9064990</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430070</p></td>      <td rowspan="1" colspan="1"><p>ANTA GORDA</p></td>      <td rowspan="1" colspan="1"><p>9303308</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430187</p></td>      <td rowspan="1" colspan="1"><p>BARRA DO QUARAÍ</p></td>      <td rowspan="1" colspan="1"><p>7372213</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>7 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>MG</td><td>310620</td><td>BELO HORIZONTE</td><td>7372450</td></tr>
+<tr><td>MT</td><td>510190</td><td>BRASNORTE</td><td>7373481</td></tr>
+<tr><td>PB</td><td>250820</td><td>LAGOA DE DENTRO</td><td>9241116</td></tr>
+<tr><td>PE</td><td>260260</td><td>BREJO DA MADRE DE DEUS</td><td>7663722</td></tr>
+<tr><td>PR</td><td>411510</td><td>MARILUZ</td><td>9064990</td></tr>
+<tr><td>RS</td><td>430070</td><td>ANTA GORDA</td><td>9303308</td></tr>
+<tr><td>RS</td><td>430187</td><td>BARRA DO QUARAÍ</td><td>7372213</td></tr>
+<tr><td colspan="2">TOTAL</td><td colspan="2">7 POLOS</td></tr>
+</table>

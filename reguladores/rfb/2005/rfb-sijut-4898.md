@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4898/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4898/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4898"
-sha256_texto: "b18499dc344d4908eca0fbe2975816eae0e0f89c7b43b4d4040a4c5cbc698b64"
+sha256_texto: "b634b648393c35166c5f24748ee66b1435313c06ea2392cca335f43c55bcccde"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 52, de 9 de setembro de 2005
@@ -27,6 +27,8 @@ Artigo único. O produto relacionado neste Ato Declaratório Executivo, para efe
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 02093627000160 Araçá De 671 a 1000 2208.90.00 L
 
-<table>    <tbody>      <tr>        <td>          <p>CNPJ</p>        </td>        <td>          <p>MARCA           COMERCIAL</p>        </td>        <td>          <p>CAPACIDADE</p>          <p>(mililitros)</p>        </td>        <td>          <p>CÓDIGO</p>          <p>TIPI</p>        </td>        <td>          <p>ENQUADRAMENTO</p>          <p>(letra)</p>        </td>      </tr>      <tr>        <td>          <p>02093627000160</p>        </td>        <td>          <p>Araçá</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2208.90.00</p>        </td>        <td>          <p>L</p>        </td>      </tr>    </tbody>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE<br>(mililitros) | CÓDIGO<br>TIPI | ENQUADRAMENTO<br>(letra) |
+| --- | --- | --- | --- | --- |
+| 02093627000160 | Araçá | De 671 a 1000 | 2208.90.00 | L |
 
 PAULO RICARDO DE SOUZA CARDOSO

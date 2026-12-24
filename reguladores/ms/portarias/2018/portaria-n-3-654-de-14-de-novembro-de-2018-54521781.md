@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo, Tipo III, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 47.033</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2077396</p></td><td><p>HOSPITAL DE BASE DE SÃO JOSÉ DO RIO PRETO - SÃO JOSÉ DO RIO PRETO (SP)</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.04 Adulto</p></td><td><p></p></td><td><p>98</p></td></tr></table>
+| Proposta SAIPS: 47.033 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2077396 | HOSPITAL DE BASE DE SÃO JOSÉ DO RIO PRETO - SÃO JOSÉ DO RIO PRETO (SP) |  |
+| Leito: 26.04 Adulto |  | 98 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terá suspenso o efeito de seu cadastramento.
 

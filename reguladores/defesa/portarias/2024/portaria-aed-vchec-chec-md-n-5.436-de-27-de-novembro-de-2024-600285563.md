@@ -553,40 +553,71 @@ ANEXOCRONOGRAMA DE ATIVIDADES DOS CURSOS REGULARES LATO SENSU DE ESPECIALIZAÇÃ
 
 CURSO DE ALTOS ESTUDOS EM DEFESA (CAED) - 24FEV a 28NOV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>23AGO24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>07NOV24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>06DEZ24</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 23AGO24 |
+| Recebimento das indicações das Forças Armadas | 07NOV24 |
+| Divulgação da relação final dos candidatos selecionados | 06DEZ24 |
 
 CURSO SUPERIOR DE INTELIGÊNCIA ESTRATÉGICA (CSIE) - 10MAR a 04JUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>30SET24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>17DEZ24</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 30SET24 |
+| Divulgação da relação final dos candidatos selecionados | 17DEZ24 |
 
 CURSO DE DIREITO INTERNACIONAL DOS CONFLITOS ARMADOS (CDICA) - 10MAR a 25ABR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>11NOV24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>12FEV25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 11NOV24 |
+| Divulgação da relação final dos candidatos selecionados | 12FEV25 |
 
 CURSO "A DEFESA NACIONAL E O PODER LEGISLATIVO" (CDNPL) - 31MAR a 18JUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>27FEV25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>14MAR25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 27FEV25 |
+| Divulgação da relação final dos candidatos selecionados | 14MAR25 |
 
 CURSO DE COORDENAÇÃO E PLANEJAMENTO INTERAGÊNCIAS (CCOPI) - 05 a 30MAI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>14MAR25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>03ABR25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 14MAR25 |
+| Divulgação da relação final dos candidatos selecionados | 03ABR25 |
 
 CURSO DE ANÁLISE DE CRISES INTERNACIONAIS (CACI) - 09JUN a 11JUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>14MAR25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>09MAI25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 14MAR25 |
+| Divulgação da relação final dos candidatos selecionados | 09MAI25 |
 
 CURSO DE LOGÍSTICA ESTRATÉGICA E DEFESA (CLED) - 30JUN a 07NOV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>28MAR25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>30MAI25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 28MAR25 |
+| Divulgação da relação final dos candidatos selecionados | 30MAI25 |
 
 CURSO DE ECONOMIA E PLANEJAMENTO DE DEFESA (CEPD) - 12 a 28AGO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>09MAI25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>11JUL25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 09MAI25 |
+| Divulgação da relação final dos candidatos selecionados | 11JUL25 |
 
 CURSO DE DIPLOMACIA E DEFESA (CDIPLOD) - 01SET a 03OUT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>12MAI25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>17JUL25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 12MAI25 |
+| Divulgação da relação final dos candidatos selecionados | 17JUL25 |
 
 CURSO DE GEOPOLÍTICA E DEFESA (CGEOD) - 29SET a 31OUT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>13JUN25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos selecionados</p></td>      <td rowspan="1" colspan="1"><p>29AGO25</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos das Instituições convidadas e dos indicados pelas Forças Armadas | 13JUN25 |
+| Divulgação da relação final dos candidatos selecionados | 29AGO25 |

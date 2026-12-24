@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3341/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3341/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3341"
-sha256_texto: "23efc63c315cc38272a9e2b6d7bcb75366b9c1aba1c9ed9260a5cab54df2d2b4"
+sha256_texto: "c7283543d7da4fb39aa91487c5151c58d56a3790ada7f93f8cabd70346ea4ab3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 4, de 30 de março de 2010
@@ -27,7 +27,11 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO SECRETARIA DA RECEITA FEDERAL DO BRASIL, no u
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço Hollywood Africa KS 24/03/2010 I Maço Derby Amarelo Exclusivo KS 24/03/2010 I Maço Derby Estilo Azul Autêntico RS 24/03/2010
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Versão</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>Hollywood                    </p>          <div>          </div>        </td>        <td>          <p>Africa           KS                    </p>          <div>          </div>        </td>        <td>          <p>24/03/2010</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>Derby</p>          <div>          </div>        </td>        <td>          <p>Amarelo           Exclusivo KS</p>          <div>          </div>        </td>        <td>          <p>24/03/2010</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>Derby</p>          <div>          </div>        </td>        <td>          <p>Estilo           Azul Autêntico RS</p>          <div>          </div>        </td>        <td>          <p>24/03/2010</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Hollywood | Africa KS | 24/03/2010 |
+| I | Maço | Derby | Amarelo Exclusivo KS | 24/03/2010 |
+| I | Maço | Derby | Estilo Azul Autêntico RS | 24/03/2010 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62439/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62439"
-sha256_texto: "8deea1f48378ffc047c2ee1bda9f7c71747cd7a7ecb65c625141b64987055255"
+sha256_texto: "0d79e229f56f0cf897cef5f286d3782a5fe07bb58c1ade18acf8dddd988b8477"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 45, de 24 de março de 2015
@@ -25,6 +25,11 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 189.450 (cento e oitenta e nove mil, quatrocentos e cinquenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			Marca  			Comercial  		</td>  		<td>  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			JW  			BLACK LABEL  		</td>  		<td>  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos  		</td>  		<td>  			<p>13.272</p>  		</td>  	</tr>  	<tr>  		<td>  			GRAND  			OLD PARR   			  		</td>  		<td>  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>127.356</p>  		</td>  	</tr>  	<tr>  		<td>  			GRAND  			OLD PARR SILVER  		</td>  		<td>  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>38.208</p>  		</td>  	</tr>  	<tr>  		<td>  			JW  			RED LABEL  		</td>  		<td>  			Caixas  			de 6 garrafas de 1.500 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>10.614</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW BLACK LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos | 13.272 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 127.356 |
+| GRAND OLD PARR SILVER | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 38.208 |
+| JW RED LABEL | Caixas de 6 garrafas de 1.500 ml, 40 GL, idade até 8 anos | 10.614 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

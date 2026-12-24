@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÂO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>15055</p></td>      <td rowspan="1" colspan="1"><p>Ourilândia do Norte</p></td>      <td rowspan="1" colspan="1"><p>2318865</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Hospital Santa Lúcia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 3.729, de 22/11/2018</p></td>      <td rowspan="1" colspan="1"><p>R$ 843.600,03</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÂO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 15055 | Ourilândia do Norte | 2318865 | Municipal | Hospital Santa Lúcia Ltda. | Portaria GM/MS nº 3.729, de 22/11/2018 | R$ 843.600,03 |

@@ -29,7 +29,17 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>RJ</p> </td> <td> <p>05.101.651/0001-91</p> </td> <td> <p>77.556.265</p> </td> <td> <p>SAIPEM DO BRASIL SERVIÇOS DE PETROLEO LTDA.</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>RJ</p> </td> <td> <p>02.857.854/0001-14</p> </td> <td> <p>77.441.670</p> </td> <td> <p>3R PETROLEUM OFFSHORE S.A.</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>RJ</p> </td> <td> <p>02.857.854/0010-05</p> </td> <td> <p>12.635.320</p> </td> <td> <p>3R PETROLEUM OFFSHORE S.A.</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>RJ</p> </td> <td> <p>02.857.854/0011-96</p> </td> <td> <p>12.715.145</p> </td> <td> <p>3R PETROLEUM OFFSHORE S.A</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>RJ</p> </td> <td> <p>02.857.854/0012-77</p> </td> <td> <p>12.715.153</p> </td> <td> <p>3R PETROLEUM OFFSHORE S.A.</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>RJ</p> </td> <td> <p>02.857.854/0013-58</p> </td> <td> <p>12.718.608</p> </td> <td> <p>3R PETROLEUM OFFSHORE S.A</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>RJ</p> </td> <td> <p>29.900.263/0001-39</p> </td> <td> <p>80.933.347</p> </td> <td> <p>TESS INDUSTRIAL E COMERCIAL LTDA.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>28</td><td>RJ</td><td>05.101.651/0001-91</td><td>77.556.265</td><td>SAIPEM DO BRASIL SERVIÇOS DE PETROLEO LTDA.</td></tr>
+<tr><td>29</td><td>RJ</td><td>02.857.854/0001-14</td><td>77.441.670</td><td>3R PETROLEUM OFFSHORE S.A.</td></tr>
+<tr><td>30</td><td>RJ</td><td>02.857.854/0010-05</td><td>12.635.320</td><td>3R PETROLEUM OFFSHORE S.A.</td></tr>
+<tr><td>31</td><td>RJ</td><td>02.857.854/0011-96</td><td>12.715.145</td><td>3R PETROLEUM OFFSHORE S.A</td></tr>
+<tr><td>32</td><td>RJ</td><td>02.857.854/0012-77</td><td>12.715.153</td><td>3R PETROLEUM OFFSHORE S.A.</td></tr>
+<tr><td>33</td><td>RJ</td><td>02.857.854/0013-58</td><td>12.718.608</td><td>3R PETROLEUM OFFSHORE S.A</td></tr>
+<tr><td>34</td><td>RJ</td><td>29.900.263/0001-39</td><td>80.933.347</td><td>TESS INDUSTRIAL E COMERCIAL LTDA.</td></tr>
+</table>
 
 ”.
 

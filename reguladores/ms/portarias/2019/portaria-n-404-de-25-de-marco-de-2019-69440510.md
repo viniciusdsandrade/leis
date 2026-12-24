@@ -27,7 +27,12 @@ Considerando a Portaria Consolidação nº 2/GM/MS, de 28 de setembro de 2017, q
 
 **Art.1º** Ficam alterados os atributos referentes a quantidade máxima para medicamentos que compõem o CEAF conforme se seguem:
 
-<table><tr></tr><tr><td><p>Procedimento</p><p>Código/Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.32.014-0 ABATACEPTE 125 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>Quantidade máxima:5</p></td></tr><tr><td><p>06.04.38.002-0 ETANERCEPTE 25 MG INJETÁVEL (POR FRASCO AMPOLA)</p></td><td><p>Quantidade máxima:10</p></td></tr><tr><td><p>06.04.38.003-8 ETANERCEPTE 50 MG INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA)</p></td><td><p>Quantidade máxima:05</p></td></tr><tr><td><p>06.04.38.006-2 ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>Quantidade máxima:05</p></td></tr></table>
+| Procedimento<br>Código/Nome | Alterações |
+| --- | --- |
+| 06.04.32.014-0 ABATACEPTE 125 MG INJETÁVEL (POR SERINGA PREENCHIDA) | Quantidade máxima:5 |
+| 06.04.38.002-0 ETANERCEPTE 25 MG INJETÁVEL (POR FRASCO AMPOLA) | Quantidade máxima:10 |
+| 06.04.38.003-8 ETANERCEPTE 50 MG INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA) | Quantidade máxima:05 |
+| 06.04.38.006-2 ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA) | Quantidade máxima:05 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência abril de 2019.
 

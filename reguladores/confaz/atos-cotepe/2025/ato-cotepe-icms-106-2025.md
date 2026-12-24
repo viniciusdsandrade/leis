@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>MS</p> </td> <td> <p>48.516.886/0003-19</p> </td> <td> <p>28.963.434-2</p> </td> <td> <p>MGAS COMERCIALIZADORA DE GAS NATURAL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>11</td><td>MS</td><td>48.516.886/0003-19</td><td>28.963.434-2</td><td>MGAS COMERCIALIZADORA DE GAS NATURAL LTDA</td></tr>
+</table>
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54931/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54931"
-sha256_texto: "3bcaacf5846cc4630659e63b1d8d1996295c50a2af1a926ee59769a579e6aae2"
+sha256_texto: "0f01ccd7a12548d1b8f3b0b169d92450470ec8dbc744701168df9387d92e5455"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 40, de 6 de agosto de 2014
@@ -35,4 +35,15 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL09</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.921.560/0001-65</p>  		</td>  		<td>  			<p>FOLCLORE  			MINEIRO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO OURO (IMBURANA)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO OURO (BALSAMO)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO OURO (IMBURANA)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO OURO (BALSAMO)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO OURO (IMBURANA)</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO OURO (BALSAMO)</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.661.169/0001-67</p>  		</td>  		<td>  			<p>NASCENTE  			DO VELHO CHICO PRATA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL09 | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 06.921.560/0001-65 | FOLCLORE MINEIRO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (IMBURANA) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (BALSAMO) | De 671ml até 1000ml | 2208.40.00 | N |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO PRATA | De 671ml até 1000ml | 2208.40.00 | N |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (IMBURANA) | De 376ml até 670ml | 2208.40.00 | N |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (BALSAMO) | De 376ml até 670ml | 2208.40.00 | L |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO PRATA | De 376ml até 670ml | 2208.40.00 | N |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (IMBURANA) | De 181ml até 375ml | 2208.40.00 | K |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (BALSAMO) | De 181ml até 375ml | 2208.40.00 | K |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO PRATA | De 181ml até 375ml | 2208.40.00 | K |

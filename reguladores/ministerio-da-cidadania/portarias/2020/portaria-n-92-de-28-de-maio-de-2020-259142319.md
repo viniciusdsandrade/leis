@@ -35,12 +35,25 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>031230</p></td><td><p>Marcelo Barra Clássicos da MPB - Volume 1</p></td><td><p>Barra Comércio e Produções Artísticas LTDA</p></td><td><p>Gravar um CD (5.000 cópias) com 12 (doze ) faixas contendo clássicos da MPB, interpretados pelo cantor Marcelo Barra.</p></td><td><p>46.630,00</p></td></tr><tr><td><p>0610141</p></td><td><p>Gol de Letrinhas</p></td><td><p>Fundação Gol de Letra</p></td><td><p>Oficinas integradas de leitura, escrita, informática e biblioteca.</p></td><td><p>125.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 031230 | Marcelo Barra Clássicos da MPB - Volume 1 | Barra Comércio e Produções Artísticas LTDA | Gravar um CD (5.000 cópias) com 12 (doze ) faixas contendo clássicos da MPB, interpretados pelo cantor Marcelo Barra. | 46.630,00 |
+| 0610141 | Gol de Letrinhas | Fundação Gol de Letra | Oficinas integradas de leitura, escrita, informática e biblioteca. | 125.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>077376</p></td><td><p>Implantação do Museu Nacional do Cavalo Mangalarga Marchador</p></td><td><p>Fundação Barão de Alfenas</p></td><td><p>Implantação do Museu Nacional do Cavalo Mangalarga Marchador, na cidade de Cruzília, estado de Minas Gerais.</p></td><td><p>975.000,00</p></td></tr><tr><td><p>086975</p></td><td><p>Oficina de Música de Curitiba</p></td><td><p>Curitiba Arte-Instituto Curitiba De Arte E Cultura</p></td><td><p>Criar mecanismo para formação, desenvolvimento, capacitação e reciclagem da comunidade musical.</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>139588</p></td><td><p>Festival Internacional de Curtas Metragens de São Paulo (25º)</p></td><td><p>Associação Cultural Kinoforum</p></td><td><p>Festival internacional de curtas-metragens viabilizando um intercâmbio entre os agentes da produção brasileira e o público.</p></td><td><p>360.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 077376 | Implantação do Museu Nacional do Cavalo Mangalarga Marchador | Fundação Barão de Alfenas | Implantação do Museu Nacional do Cavalo Mangalarga Marchador, na cidade de Cruzília, estado de Minas Gerais. | 975.000,00 |
+| 086975 | Oficina de Música de Curitiba | Curitiba Arte-Instituto Curitiba De Arte E Cultura | Criar mecanismo para formação, desenvolvimento, capacitação e reciclagem da comunidade musical. | 1.000.000,00 |
+| 139588 | Festival Internacional de Curtas Metragens de São Paulo (25º) | Associação Cultural Kinoforum | Festival internacional de curtas-metragens viabilizando um intercâmbio entre os agentes da produção brasileira e o público. | 360.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>962342</p></td><td><p>Seis e Meia no Parque</p></td><td><p>Raio Lazer Promoções e Publicidade LTDA</p></td><td><p>Shows de música popular brasileira no Teatro do Parque, em Recife.</p></td><td><p>110.000,00</p></td><td><p>231.121,21</p></td></tr><tr><td><p>103060</p></td><td><p>Looney Tunes Ao Vivo</p></td><td><p>Marines Fernandes Pires Chaim - ME</p></td><td><p>Temporada do espetáculo teatral nas cidades do RJ e SP, e turnê em outras 20.</p></td><td><p>1.430.458,38</p></td><td><p>4.593,60</p></td></tr><tr><td><p>094779</p></td><td><p>Macbeth</p></td><td><p>B F Produções LTDA</p></td><td><p>Encenação do clássico teatral, em São Paulo e interior e Rio de Janeiro.</p></td><td><p>887.920,00</p></td><td><p>19.350,68</p></td></tr><tr><td><p>102222</p></td><td><p>Hamlet</p></td><td><p>B F Produções LTDA</p></td><td><p>Encenação do clássico teatral no estado de SP, RJ, Curitiba e Belo Horizonte.</p></td><td><p>1.900.000,00</p></td><td><p>97.460,81</p></td></tr><tr><td><p>1111763</p></td><td><p>Macbeth - Turnê</p></td><td><p>B F Produções LTDA</p></td><td><p>Turnê prevista por 8 cidades com, no mínimo 16 apresentações.</p></td><td><p>774.000,00</p></td><td><p>7.579,09</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 962342 | Seis e Meia no Parque | Raio Lazer Promoções e Publicidade LTDA | Shows de música popular brasileira no Teatro do Parque, em Recife. | 110.000,00 | 231.121,21 |
+| 103060 | Looney Tunes Ao Vivo | Marines Fernandes Pires Chaim - ME | Temporada do espetáculo teatral nas cidades do RJ e SP, e turnê em outras 20. | 1.430.458,38 | 4.593,60 |
+| 094779 | Macbeth | B F Produções LTDA | Encenação do clássico teatral, em São Paulo e interior e Rio de Janeiro. | 887.920,00 | 19.350,68 |
+| 102222 | Hamlet | B F Produções LTDA | Encenação do clássico teatral no estado de SP, RJ, Curitiba e Belo Horizonte. | 1.900.000,00 | 97.460,81 |
+| 1111763 | Macbeth - Turnê | B F Produções LTDA | Turnê prevista por 8 cidades com, no mínimo 16 apresentações. | 774.000,00 | 7.579,09 |

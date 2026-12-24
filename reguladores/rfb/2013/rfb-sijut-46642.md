@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46642/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46642/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46642"
-sha256_texto: "2621fda78c04240f28864e50a7b9c00be2d71ebfb9adac6375717faa440eb483"
+sha256_texto: "9ac8258719e0c2aed6136cb0a88a4366d21964a93d4294580d428daf1d1217b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 34, de 30 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO - RS, no uso das atribu
 
 INAPTA a inscrição abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por não ter sido localizada no endereço constante do cadastro, tendo em vista o disposto nos artigos 37, II e 39, II da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011:
 
-<table>   <tr>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>11065.723461/2013-49 </p>    </td>    <td>    <p>FURTADO &amp; ALVES    CONSTRUÇÕES LTDA -ME </p>    </td>    <td>    <p>08.371.631/0001-29 </p>    </td>   </tr>  </table>
+| PROCESSO | CONTRIBUINTE | CNPJ |
+| --- | --- | --- |
+| 11065.723461/2013-49 | FURTADO &amp; ALVES CONSTRUÇÕES LTDA -ME | 08.371.631/0001-29 |
 
 Os efeitos deste Ato Declaratório se darão a partir da data de sua publicação.
 

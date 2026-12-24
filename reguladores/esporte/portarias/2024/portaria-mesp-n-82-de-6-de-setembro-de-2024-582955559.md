@@ -63,7 +63,15 @@ ANDRÉ LUIZ CARVALHO RIBEIRO
 
 2.1. O período de inscrição no 1º CME terá início 00h00 do dia 28/10/2024 e se encerrará as 23h59m do dia 08/11/2024, horário de Brasília, conforme cronograma que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lançamento e Divulgação do Concurso</p></td>      <td rowspan="1" colspan="1"><p>09/09/2024 a 25/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>28/10/2024 a 08/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento dos vídeos pela Comissão Julgadora do MEsp</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024 a 22/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação de resultado provisório</p></td>      <td rowspan="1" colspan="1"><p>25/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período para contestação</p></td>      <td rowspan="1" colspan="1"><p>25/11/2024 a 29/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação de resultado final</p></td>      <td rowspan="1" colspan="1"><p>06/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entrega da Premiação</p></td>      <td rowspan="1" colspan="1"><p>data a definir entre 09/12/2024 e 20/12/2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Período |
+| --- | --- |
+| Lançamento e Divulgação do Concurso | 09/09/2024 a 25/10/2024 |
+| Período de Inscrição | 28/10/2024 a 08/11/2024 |
+| Julgamento dos vídeos pela Comissão Julgadora do MEsp | 11/11/2024 a 22/11/2024 |
+| Publicação de resultado provisório | 25/11/2024 |
+| Período para contestação | 25/11/2024 a 29/11/2024 |
+| Publicação de resultado final | 06/12/2024 |
+| Entrega da Premiação | data a definir entre 09/12/2024 e 20/12/2024 |
 
 2.2. A inscrição e a participação são totalmente gratuitas.
 
@@ -131,7 +139,13 @@ ANDRÉ LUIZ CARVALHO RIBEIRO
 
 4.5. Os vídeos serão avaliados de acordo com os critérios listados abaixo, podendo a pontuação atribuída por cada avaliador ou a soma de todas as notas ser apresentada de forma fracionada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Critério de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Máxima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aderência ao tema</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do Roteiro</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do Vídeo</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do Áudio</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontuação total</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Critério de Avaliação | Pontuação Máxima |
+| --- | --- |
+| Aderência ao tema | 03 |
+| Qualidade do Roteiro | 03 |
+| Qualidade do Vídeo | 02 |
+| Qualidade do Áudio | 02 |
+| Pontuação total | 10 |
 
 4.6. A Comissão Julgadora é soberana para decidir, dentre os vídeos produzidos, os 03 (três) melhores em cada categoria, respeitados os critérios de julgamento definidos.
 
@@ -153,7 +167,11 @@ ANDRÉ LUIZ CARVALHO RIBEIRO
 
 5.1. Serão premiados os autores dos 03 (três) melhores vídeos escolhidos pela Comissão Julgadora, de cada uma das 03 (três) categorias.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Categoria I - Esporte e Saúde - Temática "Como o Esporte mudou a minha vida"</p></td>      <td rowspan="1" colspan="1"><p>Categoria II - Esporte e Sociedade - Temática "O Impacto do Futebol Feminino no Brasil"</p></td>      <td rowspan="1" colspan="1"><p>Categoria III - Esporte e Integridade - Temática "Jogo Limpo"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>     </tr>    </tbody>   </table>
+|  | Categoria I - Esporte e Saúde - Temática "Como o Esporte mudou a minha vida" | Categoria II - Esporte e Sociedade - Temática "O Impacto do Futebol Feminino no Brasil" | Categoria III - Esporte e Integridade - Temática "Jogo Limpo" |
+| --- | --- | --- | --- |
+| 1º Lugar | R$ 15.000,00 | R$ 15.000,00 | R$ 15.000,00 |
+| 2º Lugar | R$ 10.000,00 | R$ 10.000,00 | R$ 10.000,00 |
+| 3º Lugar | R$ 5.000,00 | R$ 5.000,00 | R$ 5.000,00 |
 
 5.2. Os vídeos vencedores serão publicados nas páginas e redes sociais do MEsp e dos demais parceiros na promoção do Concurso.
 

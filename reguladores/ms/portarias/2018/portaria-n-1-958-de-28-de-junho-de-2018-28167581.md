@@ -45,4 +45,75 @@ Considerando a Nota Informativa nº 85/2018-CGPNCMD/DEVIT/SVS/MS que apresenta a
 
 ADEILSON LOUREIRO CAVALCANTE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO I</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AC</p> 			</td> 			<td> 			<p>120000</p> 			</td> 			<td> 			<p>SES/AC</p> 			</td> 			<td> 			<p>216.717,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AC</p> 			</td> 			<td> 			<p>120020</p> 			</td> 			<td> 			<p>Cruzeiro do Sul</p> 			</td> 			<td> 			<p>474.415,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AC</p> 			</td> 			<td> 			<p>120033</p> 			</td> 			<td> 			<p>Mâncio Lima</p> 			</td> 			<td> 			<p>76.654,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AC</p> 			</td> 			<td> 			<p>120042</p> 			</td> 			<td> 			<p>Rodrigues Alves</p> 			</td> 			<td> 			<p>72.713,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>840.500,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO II</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130000</p> 			</td> 			<td> 			<p>SES/AM</p> 			</td> 			<td> 			<p>1.244.273,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130380</p> 			</td> 			<td> 			<p>São Gabriel da Cachoeira</p> 			</td> 			<td> 			<p>207.591,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130260</p> 			</td> 			<td> 			<p>Manaus</p> 			</td> 			<td> 			<p>1.000.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130040</p> 			</td> 			<td> 			<p>Barcelos</p> 			</td> 			<td> 			<p>173.164,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130360</p> 			</td> 			<td> 			<p>Santa Isabel do Rio Negro</p> 			</td> 			<td> 			<p>128.431,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130100</p> 			</td> 			<td> 			<p>Carauari</p> 			</td> 			<td> 			<p>59.252,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130120</p> 			</td> 			<td> 			<p>Coari</p> 			</td> 			<td> 			<p>343.568,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130165</p> 			</td> 			<td> 			<p>Guajará</p> 			</td> 			<td> 			<p>34.164,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130190</p> 			</td> 			<td> 			<p>Itacoatiara</p> 			</td> 			<td> 			<p>278.306,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130240</p> 			</td> 			<td> 			<p>Lábrea</p> 			</td> 			<td> 			<p>97.254,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130353</p> 			</td> 			<td> 			<p>Presidente Figueiredo</p> 			</td> 			<td> 			<p>173.485,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130420</p> 			</td> 			<td> 			<p>Tefé</p> 			</td> 			<td> 			<p>133.596,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130020</p> 			</td> 			<td> 			<p>Atalaia do Norte</p> 			</td> 			<td> 			<p>63.387,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130180</p> 			</td> 			<td> 			<p>Ipixuna</p> 			</td> 			<td> 			<p>39.448,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130410</p> 			</td> 			<td> 			<p>Tapauá</p> 			</td> 			<td> 			<p>46.659,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130002</p> 			</td> 			<td> 			<p>Alvarães</p> 			</td> 			<td> 			<p>50.272,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130356</p> 			</td> 			<td> 			<p>Rio Preto da Eva</p> 			</td> 			<td> 			<p>114.734,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>4.187.593,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO III</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>160000</p> 			</td> 			<td> 			<p>SES/AP</p> 			</td> 			<td> 			<p>102.608,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>160060</p> 			</td> 			<td> 			<p>Santana</p> 			</td> 			<td> 			<p>305.564,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>160040</p> 			</td> 			<td> 			<p>Mazagão</p> 			</td> 			<td> 			<p>125.497,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>160053</p> 			</td> 			<td> 			<p>Porto Grande</p> 			</td> 			<td> 			<p>62.327,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>160020</p> 			</td> 			<td> 			<p>Calçoene</p> 			</td> 			<td> 			<p>34.167,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>630.165,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO IV</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150000</p> 			</td> 			<td> 			<p>SES/PA</p> 			</td> 			<td> 			<p>1.264.369,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150110</p> 			</td> 			<td> 			<p>Bagre</p> 			</td> 			<td> 			<p>113.532,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150070</p> 			</td> 			<td> 			<p>Anajás</p> 			</td> 			<td> 			<p>108.421,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150520</p> 			</td> 			<td> 			<p>Oeiras do Pará</p> 			</td> 			<td> 			<p>120.430,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150280</p> 			</td> 			<td> 			<p>Curralinho</p> 			</td> 			<td> 			<p>127.556,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150360</p> 			</td> 			<td> 			<p>Itaituba</p> 			</td> 			<td> 			<p>281.440,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150580</p> 			</td> 			<td> 			<p>Portel</p> 			</td> 			<td> 			<p>114.877,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150180</p> 			</td> 			<td> 			<p>Breves</p> 			</td> 			<td> 			<p>190.241,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150770</p> 			</td> 			<td> 			<p>São Sebastião da Boa Vista</p> 			</td> 			<td> 			<p>49.331,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150375</p> 			</td> 			<td> 			<p>Jacareacanga</p> 			</td> 			<td> 			<p>79.007,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150210</p> 			</td> 			<td> 			<p>Cametá</p> 			</td> 			<td> 			<p>255.380,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150030</p> 			</td> 			<td> 			<p>Afuá</p> 			</td> 			<td> 			<p>72.641,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150548</p> 			</td> 			<td> 			<p>Pacajá</p> 			</td> 			<td> 			<p>88.331,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150503</p> 			</td> 			<td> 			<p>Novo Progresso</p> 			</td> 			<td> 			<p>80.148,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150506</p> 			</td> 			<td> 			<p>Novo Repartimento</p> 			</td> 			<td> 			<p>140.548,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150050</p> 			</td> 			<td> 			<p>Almeirim</p> 			</td> 			<td> 			<p>87.689,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150250</p> 			</td> 			<td> 			<p>Chaves</p> 			</td> 			<td> 			<p>43.926,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150040</p> 			</td> 			<td> 			<p>Alenquer</p> 			</td> 			<td> 			<p>105.210,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150730</p> 			</td> 			<td> 			<p>São Felix do Xingú</p> 			</td> 			<td> 			<p>237.680,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>3.560.767,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO V</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RO</p> 			</td> 			<td> 			<p>110000</p> 			</td> 			<td> 			<p>SES/RO</p> 			</td> 			<td> 			<p>285.742,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RO</p> 			</td> 			<td> 			<p>110020</p> 			</td> 			<td> 			<p>Porto Velho</p> 			</td> 			<td> 			<p>500.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RO</p> 			</td> 			<td> 			<p>110080</p> 			</td> 			<td> 			<p>Candeias do Jamari</p> 			</td> 			<td> 			<p>53.462,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>839.204,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO VI</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RR</p> 			</td> 			<td> 			<p>140000</p> 			</td> 			<td> 			<p>SES/RR</p> 			</td> 			<td> 			<p>58.845,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RR</p> 			</td> 			<td> 			<p>140047</p> 			</td> 			<td> 			<p>Rorainópolis</p> 			</td> 			<td> 			<p>144.996,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RR</p> 			</td> 			<td> 			<p>140017</p> 			</td> 			<td> 			<p>Cantá</p> 			</td> 			<td> 			<p>60.757,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RR</p> 			</td> 			<td> 			<p>140020</p> 			</td> 			<td> 			<p>Caracaraí</p> 			</td> 			<td> 			<p>60.631,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>325.231,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Geral</p> 			</td> 			<td> 			<p>10.383.462,42</p> 			</td> 		</tr> 	</tbody> </table>
+|  |  | ANEXO I |  |
+| --- | --- | --- | --- |
+| UF | IBGE | Município | VALOR (R$) |
+| AC | 120000 | SES/AC | 216.717,01 |
+| AC | 120020 | Cruzeiro do Sul | 474.415,49 |
+| AC | 120033 | Mâncio Lima | 76.654,80 |
+| AC | 120042 | Rodrigues Alves | 72.713,14 |
+| Total | 840.500,44 |  |  |
+|  |  | ANEXO II |  |
+| UF | IBGE | Município | VALOR (R$) |
+| AM | 130000 | SES/AM | 1.244.273,02 |
+| AM | 130380 | São Gabriel da Cachoeira | 207.591,90 |
+| AM | 130260 | Manaus | 1.000.000,00 |
+| AM | 130040 | Barcelos | 173.164,85 |
+| AM | 130360 | Santa Isabel do Rio Negro | 128.431,15 |
+| AM | 130100 | Carauari | 59.252,65 |
+| AM | 130120 | Coari | 343.568,16 |
+| AM | 130165 | Guajará | 34.164,83 |
+| AM | 130190 | Itacoatiara | 278.306,53 |
+| AM | 130240 | Lábrea | 97.254,83 |
+| AM | 130353 | Presidente Figueiredo | 173.485,98 |
+| AM | 130420 | Tefé | 133.596,36 |
+| AM | 130020 | Atalaia do Norte | 63.387,38 |
+| AM | 130180 | Ipixuna | 39.448,80 |
+| AM | 130410 | Tapauá | 46.659,46 |
+| AM | 130002 | Alvarães | 50.272,87 |
+| AM | 130356 | Rio Preto da Eva | 114.734,81 |
+| Total | 4.187.593,58 |  |  |
+|  |  | ANEXO III |  |
+| UF | IBGE | Município | VALOR (R$) |
+| AP | 160000 | SES/AP | 102.608,67 |
+| AP | 160060 | Santana | 305.564,69 |
+| AP | 160040 | Mazagão | 125.497,26 |
+| AP | 160053 | Porto Grande | 62.327,38 |
+| AP | 160020 | Calçoene | 34.167,02 |
+| Total | 630.165,02 |  |  |
+|  |  | ANEXO IV |  |
+| UF | IBGE | Município | VALOR (R$) |
+| PA | 150000 | SES/PA | 1.264.369,23 |
+| PA | 150110 | Bagre | 113.532,67 |
+| PA | 150070 | Anajás | 108.421,25 |
+| PA | 150520 | Oeiras do Pará | 120.430,42 |
+| PA | 150280 | Curralinho | 127.556,69 |
+| PA | 150360 | Itaituba | 281.440,80 |
+| PA | 150580 | Portel | 114.877,20 |
+| PA | 150180 | Breves | 190.241,93 |
+| PA | 150770 | São Sebastião da Boa Vista | 49.331,57 |
+| PA | 150375 | Jacareacanga | 79.007,83 |
+| PA | 150210 | Cametá | 255.380,02 |
+| PA | 150030 | Afuá | 72.641,42 |
+| PA | 150548 | Pacajá | 88.331,76 |
+| PA | 150503 | Novo Progresso | 80.148,31 |
+| PA | 150506 | Novo Repartimento | 140.548,51 |
+| PA | 150050 | Almeirim | 87.689,69 |
+| PA | 150250 | Chaves | 43.926,86 |
+| PA | 150040 | Alenquer | 105.210,46 |
+| PA | 150730 | São Felix do Xingú | 237.680,52 |
+| Total | 3.560.767,14 |  |  |
+|  |  | ANEXO V |  |
+| UF | IBGE | Município | VALOR (R$) |
+| RO | 110000 | SES/RO | 285.742,05 |
+| RO | 110020 | Porto Velho | 500.000,00 |
+| RO | 110080 | Candeias do Jamari | 53.462,86 |
+| Total | 839.204,91 |  |  |
+|  |  | ANEXO VI |  |
+| UF | IBGE | Município | VALOR (R$) |
+| RR | 140000 | SES/RR | 58.845,67 |
+| RR | 140047 | Rorainópolis | 144.996,88 |
+| RR | 140017 | Cantá | 60.757,20 |
+| RR | 140020 | Caracaraí | 60.631,58 |
+| Total | 325.231,33 |  |  |
+| Total Geral | 10.383.462,42 |  |  |

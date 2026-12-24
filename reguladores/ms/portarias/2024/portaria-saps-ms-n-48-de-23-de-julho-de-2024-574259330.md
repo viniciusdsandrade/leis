@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.144606/2023-81</p></td>      <td rowspan="1" colspan="1"><p>XXX.654.591-XX</p></td>      <td rowspan="1" colspan="1"><p>WARLIS CARNEIRO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3305904</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>JAPERI</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.144606/2023-81 | XXX.654.591-XX | WARLIS CARNEIRO DA SILVA | 3305904 | RJ | JAPERI | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.144606/2023-81</p></td>      <td rowspan="1" colspan="1"><p>XXX.654.591-XX</p></td>      <td rowspan="1" colspan="1"><p>WARLIS CARNEIRO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1705648</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>FILADÉLFIA</p></td>      <td rowspan="1" colspan="1"><p>10/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.144606/2023-81 | XXX.654.591-XX | WARLIS CARNEIRO DA SILVA | 1705648 | TO | FILADÉLFIA | 10/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -47,7 +47,9 @@ II – a alínea “b” do inciso II da cláusula quarta:
 
 ”.
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ/ME E CCE/GO</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>     5</p> </td> <td> <p>RIO CLARO AGROINDUSTRIAL SA</p> </td> <td> <p>08.598.391/0001-08</p> <p>10.407.901-0</p> </td> <td> <p>Fazenda Santo Antônio, s/n, Zona Rural, Município de Caçu (GO)</p> </td> </tr></tbody></table>
+| ITEM | NOME DA EMPRESA | CNPJ/ME E CCE/GO | ENDEREÇO |
+| --- | --- | --- | --- |
+| 5 | RIO CLARO AGROINDUSTRIAL SA | 08.598.391/0001-08<br>10.407.901-0 | Fazenda Santo Antônio, s/n, Zona Rural, Município de Caçu (GO) |
 
 Cláusula terceira Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
 

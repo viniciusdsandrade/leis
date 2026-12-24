@@ -14,14 +14,17 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41150/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41150/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41150"
-sha256_texto: "8d5f7fe959cbaa9e1b37ebe88f6e7afc56883a308ca7191a7561df475dfb9eba"
+sha256_texto: "d493ddde9e7fb50c5c7eb312335cdea1679c222a2d3e71ac03bf7d33e61e863a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 11, de 15 de abril de 2013
 
 Comunicação de Inaptidão
 
-<table>   <tr>    <td>    <p>Contribuinte </p>    </td>    <td>    <p>FORTE TERCEIRIZAÇÕES LTDA ME </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>03.345.277/0001-44 </p>    </td>   </tr>   <tr>    <td>    <p>Processo </p>    </td>    <td>    <p>15563.720093/2013-17 </p>    </td>   </tr>  </table>
+| Contribuinte | FORTE TERCEIRIZAÇÕES LTDA ME |
+| --- | --- |
+| CNPJ | 03.345.277/0001-44 |
+| Processo | 15563.720093/2013-17 |
 
 O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVA IGUAÇU, de acordo com o disposto nos artigos 81 e 82, da Lei nº 9.430, de 27 de dezembro de 1996, combinado com o preceituado nos artigos 37, inciso II, 39, inciso II, parágrafo 2o e 43, parágrafo 3o, inciso I, alínea “b” da Instrução Normativa RFB nº 1.183, de 19 agosto de 2011, declara:
 

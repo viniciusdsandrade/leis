@@ -41,7 +41,15 @@ CORAÇÃO: 24.11
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 13 BA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Ana Nery / Universidade Federal da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.466.144/0001-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0003875</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Saldanha Marinho, S/N, Bairro: Caixa D'água, Salvador/BA, CEP: 40.320-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 13 BA 04
+
+I - denominação: Hospital Ana Nery / Universidade Federal da Bahia
+
+II - CNPJ: 02.466.144/0001-63
+
+III - CNES: 0003875
+
+IV - endereço: Rua Saldanha Marinho, S/N, Bairro: Caixa D'água, Salvador/BA, CEP: 40.320-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,23 @@ CORAÇÃO: 24.11
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 13 BA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jackson Brandão Lopes, cirurgião cardiovascular e intensivista, CRM 21964 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Gustavo Almeida Fortunato, cirurgião torácico, CRM 15934 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Jarbas Machado Almeida, anestesiologista, CRM 15567 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Eduardo Barbosa Leao, anestesiologista, CRM 16889 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Mauricio Lavigne Mota, cardiologista, CRM 22328 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Clotario Neptali Carrasco Cueva, cirurgião cardiovascular, CRM 8556 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Luiz Carlos Santana Passos, cardiologista, CRM 9526 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Vinicius Assuncao Pratas Sobral, cirurgião cardiovascular, CRM 32029 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 13 BA 04
+
+I - responsável técnico: Jackson Brandão Lopes, cirurgião cardiovascular e intensivista, CRM 21964 - BA;
+
+II - membro: Gustavo Almeida Fortunato, cirurgião torácico, CRM 15934 - BA;
+
+III - membro: Jarbas Machado Almeida, anestesiologista, CRM 15567 - BA;
+
+IV - membro: Eduardo Barbosa Leao, anestesiologista, CRM 16889 - BA;
+
+V - membro: Mauricio Lavigne Mota, cardiologista, CRM 22328 - BA;
+
+VI - membro: Clotario Neptali Carrasco Cueva, cirurgião cardiovascular, CRM 8556 - BA;
+
+VII - membro: Luiz Carlos Santana Passos, cardiologista, CRM 9526 - BA;
+
+VIII - membro: Vinicius Assuncao Pratas Sobral, cirurgião cardiovascular, CRM 32029 - BA.
 
 **Art. 3°** As renovações de autorizações concedidas por meio desta Portaria - para estabelecimento de saúde e equipe especializada - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

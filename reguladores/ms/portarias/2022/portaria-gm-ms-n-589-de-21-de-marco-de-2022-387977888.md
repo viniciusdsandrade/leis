@@ -37,4 +37,11 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3131307</p></td>      <td rowspan="1" colspan="1"><p>Ipatinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3139003</p></td>      <td rowspan="1" colspan="1"><p>Machado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4106308</p></td>      <td rowspan="1" colspan="1"><p>Corbélia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4115804</p></td>      <td rowspan="1" colspan="1"><p>Medianeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4128104</p></td>      <td rowspan="1" colspan="1"><p>Umuarama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>4211900</p></td>      <td rowspan="1" colspan="1"><p>Palhoça</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| MG | 3131307 | Ipatinga |
+| MG | 3139003 | Machado |
+| PR | 4106308 | Corbélia |
+| PR | 4115804 | Medianeira |
+| PR | 4128104 | Umuarama |
+| SC | 4211900 | Palhoça |

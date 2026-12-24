@@ -21,7 +21,9 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1°.** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 015, de 13/07/2021, publicado no D.O.U. em 14/07/2021, retificado no DOU em 19/07/2021, 21/07/2021 e 09/08/2021, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Anestesiologia</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar com especialização, Nível 1, 20 horas</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>WAGNER DE PAULA ROGÉRIO</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| FM | Anestesiologia | Auxiliar com especialização, Nível 1, 20 horas | AC | WAGNER DE PAULA ROGÉRIO | 1° |
 
 \*AC: Ampla Concorrência, PCD: Pessoa com deficiência.
 

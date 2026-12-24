@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/320/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/320/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "320"
-sha256_texto: "d47c33b6e661dab78926f1b778bfe21e6d05354ddb6b4530cbabf1c491ec7ad4"
+sha256_texto: "3a2d58a6072c67efea8bbb6866aa899728190a92b6bb9fa12b5ce16082a8921a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 2, de 7 de janeiro de 1994
@@ -27,6 +27,6 @@ INEFICAZ, para todos os efeitos tributários, qualquer documento emitido em nome
 
 65.694.234/0001-21 65.694.333/0001-03 65.694.259/0001-25 65.694.358/0001-07 65.694.275/0001-18 65.694.374/0001-08 65.694.291/0001-00 65.694.390/0001-92 65.694.317/0001-10 65.694.416/0001-00
 
-<table>    <tbody>      <tr>        <td>          <div>              65.694.234/0001-21              65.694.333/0001-03    65.694.259/0001-25              65.694.358/0001-07    65.694.275/0001-18              65.694.374/0001-08    65.694.291/0001-00              65.694.390/0001-92    65.694.317/0001-10              65.694.416/0001-00              </div>        </td>      </tr>    </tbody>  </table>
+65.694.234/0001-21 65.694.333/0001-03 65.694.259/0001-25 65.694.358/0001-07 65.694.275/0001-18 65.694.374/0001-08 65.694.291/0001-00 65.694.390/0001-92 65.694.317/0001-10 65.694.416/0001-00
 
 OSIRIS DE AZEVEDO LOPES FILHO

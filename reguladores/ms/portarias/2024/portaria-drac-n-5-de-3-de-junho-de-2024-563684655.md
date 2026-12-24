@@ -27,15 +27,21 @@ Considerando o constante dos autos do processo nº 25000.069130/2024-73, resolve
 
 Unimed Belo Horizonte Cooperativa de Trabalho Médico (Unimed-BH) - ANS 34.388-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciano Lima Duarte</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 29822</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Luciano Lima Duarte | CRM - MG 29822 |
 
 Unimed Francisco Beltrão Cooperativa de Trabalho Médico - ANS 336858
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Josiane da Silva Nunes</p></td>      <td rowspan="1" colspan="1"><p>CRM - PR 18042</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Josiane da Silva Nunes | CRM - PR 18042 |
 
 Unimed Planalto Norte - Cooperativa de Trabalho Médico do Planalto Norte de Santa Catarina - ANS 317012
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carla Cristina Jung</p></td>      <td rowspan="1" colspan="1"><p>CRM - SC 8088</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Carla Cristina Jung | CRM - SC 8088 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

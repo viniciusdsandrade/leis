@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pela Coordenação Geral de Atenção 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência para Diagnóstico de Câncer de Mama (SDM) Porte III.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td><td rowspan="1" colspan="1"><p>Código da Habilitação</p></td></tr><tr><td rowspan="1" colspan="1"><p>HOSPITAL FEMINA/HOSPITAL NOSSA SENHORA DA CONCEICAO S A/ PORTO ALEGRE/ RS</p></td><td rowspan="1" colspan="1"><p>2265052</p></td><td rowspan="1" colspan="1"><p>92.787.118/0002-00</p></td><td rowspan="1" colspan="1"><p>SERVIÇO DE REFERÊNCIA PARA DIAGNÓSTICO DE CÂNCER DE MAMA SDM - PORTE III</p></td><td rowspan="1" colspan="1"><p>17.20</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| HOSPITAL FEMINA/HOSPITAL NOSSA SENHORA DA CONCEICAO S A/ PORTO ALEGRE/ RS | 2265052 | 92.787.118/0002-00 | SERVIÇO DE REFERÊNCIA PARA DIAGNÓSTICO DE CÂNCER DE MAMA SDM - PORTE III | 17.20 |
 
 Art. 2º- Esta Portaria entra em vigor na data de sua publicação.
 

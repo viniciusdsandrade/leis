@@ -27,22 +27,33 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>4C SISTEMAS LTDA - EPP</p> </td> <td> <p>11.458.830/0001-83</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0872016, nome: RODESPAF, versão: 2.3, código MD5:</p> <p>348128EFB573A55C93C769EED69424A7 *RODESPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| 4C SISTEMAS LTDA - EPP | 11.458.830/0001-83 | Laudo de Análise Funcional PAF-ECF número: POL0872016, nome: RODESPAF, versão: 2.3, código MD5:<br>348128EFB573A55C93C769EED69424A7 \*RODESPAF |
 
 2\. Fundação Educacional da Serra dos Órgãos – FSO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALTERDATA TECNOLOGIA EM INFORMÁTICA LTDA.</p> </td> <td> <p>36.462.778/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FSO0032016, nome: PDV Alterdata Bimer, versão: 6.1353.64.2, código MD5:</p> <p>5D85274E89E8C8CB859499ADCEA6CC48</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALTERDATA TECNOLOGIA EM INFORMÁTICA LTDA. | 36.462.778/0001-60 | Laudo de Análise Funcional PAF-ECF número: FSO0032016, nome: PDV Alterdata Bimer, versão: 6.1353.64.2, código MD5:<br>5D85274E89E8C8CB859499ADCEA6CC48 |
 
 3\. Pontifícia Universidade Católica do Rio Grande do Sul – PRS
 
-<table><tbody><tr><td> <p> EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TOOLSPHARMA COMÉRCIO E DESENVOLVIMENTO DE SOFTWARE LTDA ME</p> </td> <td> <p>20.151.936/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0082016, nome: ToolsPharma PDV  , versão: 2.0.0, código MD5:</p> <p>9e36ccc9e3bf53265eaa0d75658fbf93</p> <p>*PDVCliente</p> </td> </tr><tr><td> <p>ARPA SISTEMAS DE INFORMÁTICA LTDA ME</p> <p> </p> </td> <td> <p>03.600.477/0001-04</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0092016, nome:PDV-FISCAL, versão:4.16.3.0, código MD5:</p> <p>9fbfee401867a60315819d5a3551722a</p> <p>*pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TOOLSPHARMA COMÉRCIO E DESENVOLVIMENTO DE SOFTWARE LTDA ME | 20.151.936/0001-20 | Laudo de Análise Funcional PAF-ECF número: PRS0082016, nome: ToolsPharma PDV , versão: 2.0.0, código MD5:<br>9e36ccc9e3bf53265eaa0d75658fbf93<br>\*PDVCliente |
+| ARPA SISTEMAS DE INFORMÁTICA LTDA ME | 03.600.477/0001-04 | Laudo de Análise Funcional PAF-ECF número: PRS0092016, nome:PDV-FISCAL, versão:4.16.3.0, código MD5:<br>9fbfee401867a60315819d5a3551722a<br>\*pdv |
 
 4\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BEMATECH S/A</p> </td> <td> <p>82.373.077/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0052016, nome: SmartECF, versão: 1.0.0.39, código MD5:</p> <p>FCADAECB403CBFEB630A432B028C43C0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BEMATECH S/A | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF número: INA0052016, nome: SmartECF, versão: 1.0.0.39, código MD5:<br>FCADAECB403CBFEB630A432B028C43C0 |
 
 5\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFOSOFT SISTEMAS LTDA - ME</p> </td> <td> <p>73.378.903/0001-84</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0092016, nome:</p> <p>InfoECF, versão:2.0, código MD5:</p> <p>4ba0431bfa31afff609526b7bd27d6e0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOSOFT SISTEMAS LTDA - ME | 73.378.903/0001-84 | Laudo de Análise Funcional PAF-ECF número: TEC0092016, nome:<br>InfoECF, versão:2.0, código MD5:<br>4ba0431bfa31afff609526b7bd27d6e0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

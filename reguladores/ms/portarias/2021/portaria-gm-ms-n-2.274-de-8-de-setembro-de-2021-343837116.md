@@ -31,4 +31,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 MUNICÍPIO EXCLUÍDO DO ANEXO DA PORTARIA GM/MS Nº 1.522, DE 6 DE JULHO DE 2021 TORNANDO SEM EFEITO O CREDENCIAMENTO DA ECR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>eCR Credenciadas</p></td>      <td rowspan="1" colspan="1"><p>Credenciado atual após Credenciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Sumaré</p></td>      <td rowspan="1" colspan="1"><p>355240</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE | eCR Credenciadas | Credenciado atual após Credenciamento |
+| --- | --- | --- | --- | --- |
+| SP | Sumaré | 355240 | 1 | 1 |

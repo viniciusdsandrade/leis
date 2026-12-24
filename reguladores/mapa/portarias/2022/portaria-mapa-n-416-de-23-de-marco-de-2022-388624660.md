@@ -51,15 +51,26 @@ A proposição e execução da Governança no âmbito do Ministério da Agricult
 
 PRINCÍPIOS DA GOVERNANÇA MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABATECIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - POLÍTICAS PÚBLICAS COMO BASE DA AÇAO INSTITUCIONAL (PB)</p></td>      <td rowspan="1" colspan="1"><p>II - RESULTADO COMO FOCO (RF)</p></td>      <td rowspan="1" colspan="1"><p>III - REGULAÇAO JUSTA (RJ)</p></td>      <td rowspan="1" colspan="1"><p>IV - GARANTIA DE TRANSPARENCIA E INTEGRIDADE (TI)</p></td>     </tr>    </tbody>   </table>
+| I - POLÍTICAS PÚBLICAS COMO BASE DA AÇAO INSTITUCIONAL (PB) | II - RESULTADO COMO FOCO (RF) | III - REGULAÇAO JUSTA (RJ) | IV - GARANTIA DE TRANSPARENCIA E INTEGRIDADE (TI) |
+| --- | --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Políticas Públicas como base da ação institucional (PB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tomar como base políticas públicas significa definir um conjunto de linhas de ação e prioridades coerentes com o que se espera do Ministério, fundamentadas e validadas a partir do planejamento estratégico, da expectativa da sociedade e do papel que cabe ao Governo Federal neste contexto.</p></td>     </tr>    </tbody>   </table>
+I - Políticas Públicas como base da ação institucional (PB)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Resultado como foco (RF)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frequentemente, órgãos públicos se distanciam daquilo que é esperado deles, seja em relação à definição de políticas, seja no atingimento das necessidades sociais básicas. Em geral, perdidos no emaranhado de dispositivos legais e normativos, na falta de foco, racionalidade e objetividade, acabam cuidando de assuntos periféricos ou que atendem, de forma reativa, a determinados objetivos imediatos.</p><p></p><p>O foco em resultados definidos a partir de políticas públicas, voltadas ao atendimento dos interesses da sociedade, propicia a clareza e direção adequadas para enxugar normas, simplificar e objetivar procedimentos e serviços, preparar a liderança organizacional para atuar de forma apropriada, ajustar a regulação e construir canais de comunicação e inter-relacionamento com a sociedade.</p></td>     </tr>    </tbody>   </table>
+Tomar como base políticas públicas significa definir um conjunto de linhas de ação e prioridades coerentes com o que se espera do Ministério, fundamentadas e validadas a partir do planejamento estratégico, da expectativa da sociedade e do papel que cabe ao Governo Federal neste contexto.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Regulação justa (RJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>As políticas regulatórias devem atender objetivos de interesse público. No âmbito do Ministério, as inciativas de regulação deverão concentrar-se neste fundamento e reformular o processo de construção de normas, de forma a gerar regras simples e diretas que não criem obrigações desmedidas e desnecessárias para a sociedade.</p></td>     </tr>    </tbody>   </table>
+II - Resultado como foco (RF)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Garantia de transparência e integridade (TI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transparência e integridade constituem um eixo que resume os componentes que representam a preocupação do Ministério com a ética, os controles, o atendimento aos direitos básicos do cidadão no acesso à informação, a responsabilização e o apoio ao servidor para cumprir e fazer cumprir os princípios da ação pública que preservam os direitos e compromissos sociais de lisura e efetividade.</p></td>     </tr>    </tbody>   </table>
+Frequentemente, órgãos públicos se distanciam daquilo que é esperado deles, seja em relação à definição de políticas, seja no atingimento das necessidades sociais básicas. Em geral, perdidos no emaranhado de dispositivos legais e normativos, na falta de foco, racionalidade e objetividade, acabam cuidando de assuntos periféricos ou que atendem, de forma reativa, a determinados objetivos imediatos.
+
+O foco em resultados definidos a partir de políticas públicas, voltadas ao atendimento dos interesses da sociedade, propicia a clareza e direção adequadas para enxugar normas, simplificar e objetivar procedimentos e serviços, preparar a liderança organizacional para atuar de forma apropriada, ajustar a regulação e construir canais de comunicação e inter-relacionamento com a sociedade.
+
+III - Regulação justa (RJ)
+
+As políticas regulatórias devem atender objetivos de interesse público. No âmbito do Ministério, as inciativas de regulação deverão concentrar-se neste fundamento e reformular o processo de construção de normas, de forma a gerar regras simples e diretas que não criem obrigações desmedidas e desnecessárias para a sociedade.
+
+IV - Garantia de transparência e integridade (TI)
+
+Transparência e integridade constituem um eixo que resume os componentes que representam a preocupação do Ministério com a ética, os controles, o atendimento aos direitos básicos do cidadão no acesso à informação, a responsabilização e o apoio ao servidor para cumprir e fazer cumprir os princípios da ação pública que preservam os direitos e compromissos sociais de lisura e efetividade.
 
 DIRETRIZES
 
@@ -143,4 +154,14 @@ ESTRUTURA DE GOVERNANÇA
 
 (Parte integrante da Carta de Governança)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>NÍVEIS DE GOVERNANÇA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTRATÉGICO</p></td>      <td rowspan="1" colspan="1"><p>TÁTICO</p></td>      <td rowspan="1" colspan="1"><p>OPERACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo de Líderes do MAPA</p></td>      <td rowspan="1" colspan="1"><p>Comitê de Governança Digital</p></td>      <td rowspan="1" colspan="1"><p>Comitê de Dados Abertos do MAPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comitê de Governança, Riscos e Controles - CGRC</p></td>      <td rowspan="1" colspan="1"><p>Comitê de Segurança da Informação</p></td>      <td rowspan="1" colspan="1"><p>Comissão Permanente de Avaliação de Documentos Sigilosos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselho Nacional de Política Agropecuária</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão da Integridade - NGI</p></td>      <td rowspan="1" colspan="1"><p>Comitê Gestor do Selo Agro+ Integridade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão de Riscos e Controles - NGRC</p></td>      <td rowspan="1" colspan="1"><p>Comissão de Ética</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselho Nacional de Desenvolvimento Rural Sustentável</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Unidades Gestoras de Riscos e Controles Internos - UGRCI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Grupo de Tratamento de Denúncias Sensíveis - GTD/MAPA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">NÍVEIS DE GOVERNANÇA</td></tr>
+<tr><td>ESTRATÉGICO</td><td>TÁTICO</td><td>OPERACIONAL</td></tr>
+<tr><td>Grupo de Líderes do MAPA</td><td>Comitê de Governança Digital</td><td>Comitê de Dados Abertos do MAPA</td></tr>
+<tr><td>Comitê de Governança, Riscos e Controles - CGRC</td><td>Comitê de Segurança da Informação</td><td>Comissão Permanente de Avaliação de Documentos Sigilosos</td></tr>
+<tr><td>Conselho Nacional de Política Agropecuária</td><td>Núcleo de Gestão da Integridade - NGI</td><td>Comitê Gestor do Selo Agro+ Integridade</td></tr>
+<tr><td></td><td>Núcleo de Gestão de Riscos e Controles - NGRC</td><td>Comissão de Ética</td></tr>
+<tr><td>Conselho Nacional de Desenvolvimento Rural Sustentável</td><td></td><td>Unidades Gestoras de Riscos e Controles Internos - UGRCI</td></tr>
+<tr><td></td><td></td><td>Grupo de Tratamento de Denúncias Sensíveis - GTD/MAPA</td></tr>
+</table>

@@ -21,7 +21,20 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Aracatu</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>05</p></td><td><p>10/07/2019</p></td><td><p>59051.007162/2019-34</p></td></tr><tr><td><p>BA</p></td><td><p>Barrocas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>075</p></td><td><p>09/09/2019</p></td><td><p>59051.007372/2019-22</p></td></tr><tr><td><p>BA</p></td><td><p>Caraíbas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>42</p></td><td><p>20/08/2019</p></td><td><p>59051.007375/2019-66</p></td></tr><tr><td><p>BA</p></td><td><p>Maracás</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>400</p></td><td><p>14/08/2019</p></td><td><p>59051.007312/2019-18</p></td></tr><tr><td><p>CE</p></td><td><p>Chaval</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>025</p></td><td><p>15/08/2019</p></td><td><p>59051.007276/2019-84</p></td></tr><tr><td><p>CE</p></td><td><p>Hidrolândia</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>026</p></td><td><p>21/08/2019</p></td><td><p>59051.007357/2019-84</p></td></tr><tr><td><p>MT</p></td><td><p>Chapada dos Guimarães</p></td><td><p>1.4.1.3.1 - Incêndio Florestal</p></td><td><p>055</p></td><td><p>12/09/2019</p></td><td><p>59051.007363/2019-31</p></td></tr><tr><td><p>PE</p></td><td><p>Caruaru</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>085</p></td><td><p>25/07/2019</p></td><td><p>59051.007297/2019-08</p></td></tr><tr><td><p>PI</p></td><td><p>Curral Novo do Piauí</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>013</p></td><td><p>22/08/2019</p></td><td><p>59051.007362/2019-97</p></td></tr><tr><td><p>PI</p></td><td><p>Jacobina do Piauí</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>106</p></td><td><p>03/09/2019</p></td><td><p>59051.007371/2019-88</p></td></tr><tr><td><p>PI</p></td><td><p>Júlio Borges</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>19</p></td><td><p>31/07/2019</p></td><td><p>59051.007293/2019-11</p></td></tr><tr><td><p>RS</p></td><td><p>Panambi</p></td><td><p>1.3.2.1.3 - Tempestade Local/ Convectiva - Granizo</p></td><td><p>086</p></td><td><p>01/09/2019</p></td><td><p>59051.007373/2019-77</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Aracatu | Estiagem - 1.4.1.1.0 | 05 | 10/07/2019 | 59051.007162/2019-34 |
+| BA | Barrocas | Estiagem - 1.4.1.1.0 | 075 | 09/09/2019 | 59051.007372/2019-22 |
+| BA | Caraíbas | Estiagem - 1.4.1.1.0 | 42 | 20/08/2019 | 59051.007375/2019-66 |
+| BA | Maracás | Estiagem - 1.4.1.1.0 | 400 | 14/08/2019 | 59051.007312/2019-18 |
+| CE | Chaval | Seca - 1.4.1.2.0 | 025 | 15/08/2019 | 59051.007276/2019-84 |
+| CE | Hidrolândia | Seca - 1.4.1.2.0 | 026 | 21/08/2019 | 59051.007357/2019-84 |
+| MT | Chapada dos Guimarães | 1.4.1.3.1 - Incêndio Florestal | 055 | 12/09/2019 | 59051.007363/2019-31 |
+| PE | Caruaru | Estiagem - 1.4.1.1.0 | 085 | 25/07/2019 | 59051.007297/2019-08 |
+| PI | Curral Novo do Piauí | Seca - 1.4.1.2.0 | 013 | 22/08/2019 | 59051.007362/2019-97 |
+| PI | Jacobina do Piauí | Seca - 1.4.1.2.0 | 106 | 03/09/2019 | 59051.007371/2019-88 |
+| PI | Júlio Borges | Estiagem - 1.4.1.1.0 | 19 | 31/07/2019 | 59051.007293/2019-11 |
+| RS | Panambi | 1.3.2.1.3 - Tempestade Local/ Convectiva - Granizo | 086 | 01/09/2019 | 59051.007373/2019-77 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

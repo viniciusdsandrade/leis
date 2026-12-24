@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3691/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3691/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3691"
-sha256_texto: "fe450c0e54dddd2275be0142582f97e0519c4214d4735630d52ad1d4249b9ab1"
+sha256_texto: "b4cb05ad866b8d7bea06596a0618d5d5e2ee6f5780f7cda6fbfa98dd30aeaf8a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 12, de 9 de abril de 2007
@@ -27,7 +27,14 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL, no uso da competência subdelegada pel
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) MPF 02.337.801/0001-72 ALLEGRO (COMUM) Acima de 2000 2204.29.00 D 10.1.06.00-2007-00016-5 02.337.801/0001-72 CRISTOFOLI (FINO) Acima de 2000 2204.29.00 H 10.1.06.00-2007-00016-5 05.693.831/0001-00 ENGENHO E ARTE (VIDRO NAO-RETORNAVEL) De 671 a 1000 2208.40.00 L 06.1.01.00-2006-00822-4 05.693.831/0001-00 O SEGREDO DE BALTHAZAR (VIDRO NAO-RETORNAVEL) De 671 a 1000 2208.40.00 N 06.1.01.00-2006-00822-4 06.276.427/0001-01 CASCATA DE MINAS (VIDRO NAO-RETORNAVEL) De 671 a 1000 2208.40.00 L 06.1.09.00-2007-00118-3 06.276.427/0001-01 ESSA CANA (VIDRO NÃO-RETORNAVEL) De 376 a 670 2208.40.00 K 06.1.09.00-2007-00118-3
 
-<table>   <tbody><tr>     <td>    <p>CNPJ</p>      </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>    <td>    <p>CAPACIDADE<br>     (mililitros)</p>      </td>    <td>    <p>CÓDIGO<br>    TIPI</p>      </td>    <td>     <p>ENQUADRAMENTO<br>    (letra)</p>      </td>    <td>    <p>MPF</p>      </td>    </tr>    <tr>    <td>    <p>02.337.801/0001-72</p>      </td>    <td>    <p>ALLEGRO     (COMUM)</p>       </td>    <td>    <p>Acima de 2000</p>      </td>    <td>    <p>2204.29.00</p>      </td>    <td>     <p>D</p>      </td>    <td>    <p>10.1.06.00-2007-00016-5</p>      </td>    </tr>   <tr>    <td>     <p>02.337.801/0001-72</p>      </td>    <td>    <p>CRISTOFOLI (FINO)</p>      </td>    <td>    <p>Acima de 2000</p>       </td>    <td>    <p>2204.29.00</p>      </td>    <td>    <p>H</p>      </td>    <td>     <p>10.1.06.00-2007-00016-5</p>      </td>    </tr>   <tr>    <td>    <p>05.693.831/0001-00</p>      </td>    <td>     <p>ENGENHO E ARTE (VIDRO NAO-RETORNAVEL)</p>      </td>    <td>    <p>De 671 a 1000</p>      </td>    <td>    <p>2208.40.00</p>       </td>    <td>    <p>L</p>      </td>    <td>    <p>06.1.01.00-2006-00822-4</p>      </td>    </tr>    <tr>    <td>    <p>05.693.831/0001-00</p>      </td>    <td>    <p>O SEGREDO DE BALTHAZAR (VIDRO NAO-RETORNAVEL)</p>      </td>    <td>     <p>De 671 a 1000</p>      </td>    <td>    <p>2208.40.00</p>      </td>    <td>    <p>N</p>       </td>    <td>    <p>06.1.01.00-2006-00822-4</p>      </td>    </tr>   <tr>    <td>    <p>06.276.427/0001-01</p>       </td>    <td>    <p>CASCATA DE MINAS (VIDRO NAO-RETORNAVEL)</p>      </td>    <td>    <p>De 671 a 1000</p>      </td>    <td>     <p>2208.40.00</p>      </td>    <td>    <p>L</p>      </td>    <td>    <p>06.1.09.00-2007-00118-3</p>       </td>    </tr>   <tr>    <td>    <p>06.276.427/0001-01</p>      </td>    <td>    <p>ESSA CANA (VIDRO NÃO-RETORNAVEL)</p>       </td>    <td>    <p>De 376 a 670</p>      </td>    <td>    <p>2208.40.00</p>      </td>    <td>     <p>K</p>      </td>    <td>    <p>06.1.09.00-2007-00118-3</p>           </td>    </tr>   </tbody></table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE<br>(mililitros) | CÓDIGO<br>TIPI | ENQUADRAMENTO<br>(letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 02.337.801/0001-72 | ALLEGRO (COMUM) | Acima de 2000 | 2204.29.00 | D | 10.1.06.00-2007-00016-5 |
+| 02.337.801/0001-72 | CRISTOFOLI (FINO) | Acima de 2000 | 2204.29.00 | H | 10.1.06.00-2007-00016-5 |
+| 05.693.831/0001-00 | ENGENHO E ARTE (VIDRO NAO-RETORNAVEL) | De 671 a 1000 | 2208.40.00 | L | 06.1.01.00-2006-00822-4 |
+| 05.693.831/0001-00 | O SEGREDO DE BALTHAZAR (VIDRO NAO-RETORNAVEL) | De 671 a 1000 | 2208.40.00 | N | 06.1.01.00-2006-00822-4 |
+| 06.276.427/0001-01 | CASCATA DE MINAS (VIDRO NAO-RETORNAVEL) | De 671 a 1000 | 2208.40.00 | L | 06.1.09.00-2007-00118-3 |
+| 06.276.427/0001-01 | ESSA CANA (VIDRO NÃO-RETORNAVEL) | De 376 a 670 | 2208.40.00 | K | 06.1.09.00-2007-00118-3 |
 
 **Art. 2º** As classes de enquadramento previstas neste ADE referem-se a produtos comercializados em qualquer tipo de vasilhame.
 

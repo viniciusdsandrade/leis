@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60906/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60906/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60906"
-sha256_texto: "3f0eca43898875a4022c55753680a24dc096f5e01f116677626e123e87b54863"
+sha256_texto: "7beed596bc6c7b43c72213a9d70e46301b3fde59bc22396031596cb739cb6399"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 24, de 3 de fevereiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU - PR, no uso das atrib
 
 **Art. 1º** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, alínea “b”, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CSHAOOKY  				ANNAHAS - EPP</p>  			</td>  			<td>  				<p>02.609.664/0001-88</p>  			</td>  			<td>  				<p>12457.733519/2014-01</p>  			</td>  		</tr>  	</table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CSHAOOKY ANNAHAS - EPP | 02.609.664/0001-88 | 12457.733519/2014-01 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

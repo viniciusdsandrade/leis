@@ -33,4 +33,7 @@ PORTARIA PRES/INSS Nº 1.307, DE 11 DE JUNHO DE 2021
 
 PERCENTUAL DE META PARA 25º CICLO DE AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciclo de Avaliação</p><p></p></td>      <td rowspan="1" colspan="1"><p>Percentual de servidores dedicados à análise da cesta prioritária</p><p></p></td>      <td rowspan="1" colspan="1"><p>Tabela de alcance da meta</p></td>      <td rowspan="1" colspan="1"><p>Tabela de alcance da meta</p></td>      <td rowspan="1" colspan="1"><p>Tabela de alcance da meta</p></td>      <td rowspan="1" colspan="1"><p>Tabela de alcance da meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>80 pontos</p></td>      <td rowspan="1" colspan="1"><p>70 pontos</p></td>      <td rowspan="1" colspan="1"><p>60 pontos</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25º ciclo</p></td>      <td rowspan="1" colspan="1"><p>21%</p></td>      <td rowspan="1" colspan="1"><p>80% - 100%</p></td>      <td rowspan="1" colspan="1"><p>70% - 79%</p></td>      <td rowspan="1" colspan="1"><p>60% - 69%</p></td>      <td rowspan="1" colspan="1"><p>0% - 59</p></td>     </tr>    </tbody>   </table>
+| Ciclo de Avaliação | Percentual de servidores dedicados à análise da cesta prioritária | Tabela de alcance da meta | Tabela de alcance da meta | Tabela de alcance da meta | Tabela de alcance da meta |
+| --- | --- | --- | --- | --- | --- |
+|  |  | 80 pontos | 70 pontos | 60 pontos | 50 pontos |
+| 25º ciclo | 21% | 80% - 100% | 70% - 79% | 60% - 69% | 0% - 59 |

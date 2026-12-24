@@ -291,12 +291,82 @@ PAULO GUEDES
 
 ## ANEXO I — TERMO DE REFERÊNCIA PARA PROPOSIÇÃO DE PROGRAMAS PRIORITÁRIOS
 
-<table><tr></tr><tr><td><p>INSTITUIÇÃO PROPONENTE (COORDENADORA)</p></td></tr><tr><td><p>Nome:</p></td><td><p>CNPJ:</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Natureza Jurídica (nos termos do art.7º, III):</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>Pessoa de contato:</p></td><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr><tr><td><p>PROGRAMA PRIORITÁRIO</p></td></tr><tr><td><p>Nome do Projeto/Programa:</p></td><td><p>Captação Pretendida (R$):</p></td></tr><tr><td><p>Público Alvo:</p></td><td><p>Dados Bancários para depósito:</p></td><td><p>Nome do Banco:</p></td></tr><tr><td></td><td></td><td><p>Código do Banco:</p></td></tr><tr><td><p>Prazo de Vigência:</p></td><td></td><td><p>Agência:</p></td></tr><tr><td></td><td></td><td><p>Conta Corrente Específica:</p></td></tr><tr><td><p>Objetivo Geral:</p></td></tr><tr><td></td></tr><tr><td><p>Objetivo Específico:</p></td></tr><tr><td></td></tr><tr><td><p>Linhas de Atuação:</p></td></tr><tr><td></td></tr><tr><td><p>Plano de Execução (apresentar metodologia de intervenção e cronograma):</p></td></tr><tr><td></td></tr><tr><td><p>Resultados Esperados:</p></td></tr><tr><td></td></tr><tr><td><p>Metas e Indicadores de Acompanhamento:</p></td></tr><tr><td></td></tr><tr><td><p>Contrapartidas da Coordenadora:</p></td></tr><tr><td></td></tr></table>
+| INSTITUIÇÃO PROPONENTE (COORDENADORA) |  |  |  |
+| --- | --- | --- | --- |
+| Nome: | CNPJ: |  |  |
+| Nome Empresarial: | Natureza Jurídica (nos termos do art.7º, III): |  |  |
+| Endereço: | Cidade: | Estado: | CEP: |
+| Pessoa de contato: | Telefone: | E-mail: |  |
+| PROGRAMA PRIORITÁRIO |  |  |  |
+| Nome do Projeto/Programa: | Captação Pretendida (R$): |  |  |
+| Público Alvo: | Dados Bancários para depósito: | Nome do Banco: |  |
+|  |  | Código do Banco: |  |
+| Prazo de Vigência: |  | Agência: |  |
+|  |  | Conta Corrente Específica: |  |
+| Objetivo Geral: |  |  |  |
+| Objetivo Específico: |  |  |  |
+| Linhas de Atuação: |  |  |  |
+| Plano de Execução (apresentar metodologia de intervenção e cronograma): |  |  |  |
+| Resultados Esperados: |  |  |  |
+| Metas e Indicadores de Acompanhamento: |  |  |  |
+| Contrapartidas da Coordenadora: |  |  |  |
 
 ## ANEXO II — RELATÓRIO TRIMESTRAL DE ACOMPANHAMENTO DE PROJETO OU PROGRAMA PRIORITÁRIO
 
-<table><tr></tr><tr><td><p>INSTITUIÇÃO COORDENADORA</p></td></tr><tr><td><p>Nome:</p></td><td><p>CNPJ:</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Natureza Jurídica (nos termos do art.7º, III):</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>Pessoa de contato:</p></td><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr><tr><td><p>PROJETO OU PROGRAMA PRIORITÁRIO</p></td></tr><tr><td><p>Nome do Projeto/Programa:</p></td><td><p>Captação no Trimestre (R$):</p></td></tr><tr><td></td><td><p>Captação Total (R$):</p></td></tr><tr><td><p>APORTES NO PERÍODO</p></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valor do Aporte (R$):</p></td><td><p>Data do Aporte:</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valor do Aporte (R$):</p></td><td><p>Data do Aporte:</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valor do Aporte (R$):</p></td><td><p>Data do Aporte:</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valor do Aporte (R$):</p></td><td><p>Data do Aporte:</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Contrapartidas da Instituição Coordenadora:</p></td><td><p>R$: (estimativa)</p></td></tr><tr><td><p>Contrapartidas da Instituição:</p></td><td><p>R$: (estimativa)</p></td></tr><tr><td><p>INSTITUIÇÃO EXECUTORA</p></td></tr><tr><td><p>Nome:</p></td><td><p>CNPJ:</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Natureza Jurídica (nos termos do art.7º, III):</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>Pessoa de contato:</p></td><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr></table>
+| INSTITUIÇÃO COORDENADORA |  |  |  |
+| --- | --- | --- | --- |
+| Nome: | CNPJ: |  |  |
+| Nome Empresarial: | Natureza Jurídica (nos termos do art.7º, III): |  |  |
+| Endereço: | Cidade: | Estado: | CEP: |
+| Pessoa de contato: | Telefone: | E-mail: |  |
+| PROJETO OU PROGRAMA PRIORITÁRIO |  |  |  |
+| Nome do Projeto/Programa: | Captação no Trimestre (R$): |  |  |
+|  | Captação Total (R$): |  |  |
+| APORTES NO PERÍODO |  |  |  |
+| Nome da Empresa: | CNPJ: | Valor do Aporte (R$): | Data do Aporte: |
+| Nome da Empresa: | CNPJ: | Valor do Aporte (R$): | Data do Aporte: |
+| Nome da Empresa: | CNPJ: | Valor do Aporte (R$): | Data do Aporte: |
+| Nome da Empresa: | CNPJ: | Valor do Aporte (R$): | Data do Aporte: |
+| Contrapartidas da Instituição Coordenadora: | R$: (estimativa) |  |  |
+| Contrapartidas da Instituição: | R$: (estimativa) |  |  |
+| INSTITUIÇÃO EXECUTORA |  |  |  |
+| Nome: | CNPJ: |  |  |
+| Nome Empresarial: | Natureza Jurídica (nos termos do art.7º, III): |  |  |
+| Endereço: | Cidade: | Estado: | CEP: |
+| Pessoa de contato: | Telefone: | E-mail: |  |
 
 ## ANEXO III — RELATÓRIO SEMESTRAL E DE ENCERRAMENTO DE PROJETO OU PROGRAMA PRIORITÁRIO
 
-<table><tr></tr><tr><td><p>INSTITUIÇÃO COORDENADORA</p></td></tr><tr><td><p>Nome:</p></td><td><p>CNPJ:</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Natureza Jurídica (nos termos do art.7º, III):</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>Pessoa de contato:</p></td><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr><tr><td><p>PROJETO OU PROGRAMA PRIORITÁRIO</p></td></tr><tr><td><p>Nome do Projeto / Programa:</p></td><td><p>Data de Início:</p></td></tr><tr><td></td><td><p>Data de Encerramento:</p></td></tr><tr><td><p>Público Alvo:</p></td><td><p>Captação Total (R$):</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Objetivo Geral:</p></td></tr><tr><td><p>Objetivo Específico:</p></td></tr><tr><td><p>Metodologia de Intervenção:</p></td></tr><tr><td><p>Cronograma:</p></td></tr><tr><td><p>Resultados Obtidos:</p></td></tr><tr><td><p>Metas e Indicadores de Acompanhamento:</p></td></tr><tr><td><p>APORTES NO PERÍODO</p></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valores dos Aportes (R$):</p></td><td><p>Datas dos Aportes:</p></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valores dos Aportes (R$):</p></td><td><p>Datas dos Aportes:</p></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valores dos Aportes (R$):</p></td><td><p>Datas dos Aportes:</p></td></tr><tr><td><p>Nome da Empresa:</p></td><td><p>CNPJ:</p></td><td><p>Valores dos Aportes (R$):</p></td><td><p>Datas dos Aportes:</p></td></tr><tr><td><p>Contrapartidas da Instituição Coordenadora:</p></td><td><p>R$: (estimativa)</p></td></tr><tr><td><p>Contrapartidas da Instituição Executora:</p></td><td><p>R$: (estimativa)</p></td></tr><tr><td><p>ATIVIDADES DESEMPENHADAS NO PERÍODO</p></td></tr><tr><td><p>Atividade: (descrição detalhada das atividades desenvolvidas no período)</p></td><td><p>Resultado: (descrição detalhada dos resultados obtidos no período, em linha com as metas e indicadores do projeto ou programa prioritário)</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Atividade:</p></td><td><p>Resultado:</p></td></tr><tr><td><p>Atividade:</p></td><td><p>Resultado:</p></td></tr><tr><td><p>Atividade:</p></td><td><p>Resultado:</p></td></tr><tr><td><p>INSTITUIÇÃO EXECUTORA</p></td></tr><tr><td><p>Nome:</p></td><td><p>CNPJ:</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Natureza Jurídica (nos termos do art.7º, III):</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>Pessoa de contato:</p></td><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr></table>
+| INSTITUIÇÃO COORDENADORA |  |  |  |
+| --- | --- | --- | --- |
+| Nome: | CNPJ: |  |  |
+| Nome Empresarial: | Natureza Jurídica (nos termos do art.7º, III): |  |  |
+| Endereço: | Cidade: | Estado: | CEP: |
+| Pessoa de contato: | Telefone: | E-mail: |  |
+| PROJETO OU PROGRAMA PRIORITÁRIO |  |  |  |
+| Nome do Projeto / Programa: | Data de Início: |  |  |
+|  | Data de Encerramento: |  |  |
+| Público Alvo: | Captação Total (R$): |  |  |
+| Objetivo Geral: |  |  |  |
+| Objetivo Específico: |  |  |  |
+| Metodologia de Intervenção: |  |  |  |
+| Cronograma: |  |  |  |
+| Resultados Obtidos: |  |  |  |
+| Metas e Indicadores de Acompanhamento: |  |  |  |
+| APORTES NO PERÍODO |  |  |  |
+| Nome da Empresa: | CNPJ: | Valores dos Aportes (R$): | Datas dos Aportes: |
+| Nome da Empresa: | CNPJ: | Valores dos Aportes (R$): | Datas dos Aportes: |
+| Nome da Empresa: | CNPJ: | Valores dos Aportes (R$): | Datas dos Aportes: |
+| Nome da Empresa: | CNPJ: | Valores dos Aportes (R$): | Datas dos Aportes: |
+| Contrapartidas da Instituição Coordenadora: | R$: (estimativa) |  |  |
+| Contrapartidas da Instituição Executora: | R$: (estimativa) |  |  |
+| ATIVIDADES DESEMPENHADAS NO PERÍODO |  |  |  |
+| Atividade: (descrição detalhada das atividades desenvolvidas no período) | Resultado: (descrição detalhada dos resultados obtidos no período, em linha com as metas e indicadores do projeto ou programa prioritário) |  |  |
+| Atividade: | Resultado: |  |  |
+| Atividade: | Resultado: |  |  |
+| Atividade: | Resultado: |  |  |
+| INSTITUIÇÃO EXECUTORA |  |  |  |
+| Nome: | CNPJ: |  |  |
+| Nome Empresarial: | Natureza Jurídica (nos termos do art.7º, III): |  |  |
+| Endereço: | Cidade: | Estado: | CEP: |
+| Pessoa de contato: | Telefone: | E-mail: |  |

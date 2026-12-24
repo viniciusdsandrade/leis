@@ -33,7 +33,9 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ MIL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60000 Gabinete da Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- |
+| 60000 Gabinete da Vice-Presidência da República | 200 | 200 | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

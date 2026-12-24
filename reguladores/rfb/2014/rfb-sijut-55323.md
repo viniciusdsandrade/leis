@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55323/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55323/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55323"
-sha256_texto: "a350b11880ed132fce5e6ee43531564a3d00c3637bd1497e88f7604e362d330e"
+sha256_texto: "7f9a08c684d3c6734d6018d2f5f66e881afd13f47ebc765f1363e43910c0d63a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 126, de 19 de agosto de 2014
@@ -27,7 +27,12 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 2.376 (dois mil trezentos e setenta e seis) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Gabriel Blanco, localizado em Federico Serpa 658, Lujan de Cuyo, Mendoza, Argentina.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Brut</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>12,3%</p>  		</td>  		<td>  			<p>528</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Bonarda</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>13,9%</p>  		</td>  		<td>  			<p>840</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>168</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Malbec</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>840</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Espumante Brut | Mairena | 750 ml | 2014 | 12,3% | 528 |
+| Vinho Tinto Seco Fino Bonarda | Mairena | 750 ml | 2011 | 13,9% | 840 |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Mairena | 750 ml | 2013 | 14% | 168 |
+| Vinho Tinto Seco Fino Malbec | Mairena | 750 ml | 2012 | 14% | 840 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

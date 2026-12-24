@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65650/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65650/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65650"
-sha256_texto: "807208b8d1d3612e6d79878356c56f4c49c199cb3d6917773162862e307d2ee8"
+sha256_texto: "12205a723c865f336361232eea6f14550dd5b95bb0f75e7b7e8ea86edd67089c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 105, de 25 de junho de 2015
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>E.C.S.  			COMERCIAL E REPRESENTAÇÃO DE PLÁSTICOS LTDA -  			ME</p>  		</td>  		<td>  			<p>11.924.525/0001-30</p>  		</td>  		<td>  			<p>19515.720603/2015-44</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| E.C.S. COMERCIAL E REPRESENTAÇÃO DE PLÁSTICOS LTDA - ME | 11.924.525/0001-30 | 19515.720603/2015-44 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente – Junta Comercial do Estado de São Paulo, no qual o contribuinte registrou o Distrato Social datado de 30/09/2014, conforme documento datado de 02/10/2014, protocolizado sob o nº 395.867/14-9.
 

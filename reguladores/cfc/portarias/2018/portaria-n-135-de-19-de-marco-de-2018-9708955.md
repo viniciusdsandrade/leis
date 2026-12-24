@@ -33,13 +33,32 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>275.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>75.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>75.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>75.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>38.850,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>36.150,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>200.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>275.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 275.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 75.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 75.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 75.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 38.850,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 36.150,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 200.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 200.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 200.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 200.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 275.000,00 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>275.000,00</p></td></tr><tr><td><p>6.3.3</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>275.000,00</p></td></tr><tr><td><p>6.3.3.1</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>275.000,00</p></td></tr><tr><td><p>6.3.3.1.01</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>275.000,00</p></td></tr><tr><td><p>6.3.3.1.01.01</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>275.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>275.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 275.000,00 |
+| 6.3.3 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 275.000,00 |
+| 6.3.3.1 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 275.000,00 |
+| 6.3.3.1.01 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 275.000,00 |
+| 6.3.3.1.01.01 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 275.000,00 |
+| TOTAL DAS ANULAÇÕES | 275.000,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

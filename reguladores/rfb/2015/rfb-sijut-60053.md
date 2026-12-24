@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60053/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60053/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60053"
-sha256_texto: "f8fde3f1f8bd5c311c4698781e3bf94a4951039711848761759f3b936ed673f4"
+sha256_texto: "bb8680633722de768f36b40accff5714cdfc12fa33b29ee3356128664bc90410"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 4, de 7 de janeiro de 2015
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIR
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALIANDRA  			SILVA DOS SANTOS</p>  		</td>  		<td>  			<p>108.626.397-94</p>  		</td>  		<td>  			<p>10074.721877/2014-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRE  			MOURA CABRAL</p>  		</td>  		<td>  			<p>044.438.857-57</p>  		</td>  		<td>  			<p>10074.721876/2014-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHRISTIANNE  			GARNIER FARIAS BAPTISTA</p>  		</td>  		<td>  			<p>018.436.767-02</p>  		</td>  		<td>  			<p>10074.721833/2014-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSELI  			DE SOUZA</p>  		</td>  		<td>  			<p>795.372.607-63</p>  		</td>  		<td>  			<p>10074.721875/2014-42</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ALIANDRA SILVA DOS SANTOS | 108.626.397-94 | 10074.721877/2014-31 |
+| ANDRE MOURA CABRAL | 044.438.857-57 | 10074.721876/2014-97 |
+| CHRISTIANNE GARNIER FARIAS BAPTISTA | 018.436.767-02 | 10074.721833/2014-10 |
+| JOSELI DE SOUZA | 795.372.607-63 | 10074.721875/2014-42 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

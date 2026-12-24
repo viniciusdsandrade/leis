@@ -23,15 +23,24 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam alterados os Ex-tarifários Nº 087 do código 9018.19.80 da Nomenclatura Comum do Mercosul, e Nº 481 do código 9027.80.99 da Nomenclatura Comum do Mercosul, constantes da Resolução nº 22, de 25 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, que alterou o Anexo Único da Resolução nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, e que passam a vigorar com as seguintes alterações:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>9018.19.80</p></td><td><p>Ex 100 - Hemogasômetro, aplicação para análise automática de PH, PCO2 e PO2</p></td></tr><tr><td><p>9027.80.99</p></td><td><p>Ex 491 - Instrumentos e aparelhos utilizados em laboratórios clínicos para diagnóstico in vitro</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 9018.19.80 | Ex 100 - Hemogasômetro, aplicação para análise automática de PH, PCO2 e PO2 |
+| 9027.80.99 | Ex 491 - Instrumentos e aparelhos utilizados em laboratórios clínicos para diagnóstico in vitro |
 
 **Art. 2º** Ficam alterados os Ex-tarifários Nº 881 do código 8422.40.90 da Nomenclatura Comum do Mercosul, Nº 002 do código 8449.00.80 da Nomenclatura Comum do Mercosul, e Nº 131 do código 8515.80.90 da Nomenclatura Comum do Mercosul, constantes da Resolução nº 31, de 7 de abril de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, que alterou o Anexo Único da Resolução nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, e que passam a vigorar com as seguintes alterações:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>8422.40.90</p></td><td><p>Ex 888 - Máquina para embalagem de máscaras descartáveis, composto por estações de selagem por filme, com ou sem estação de transporte de carregamento e descarregamento por trilho manual, dotado de sistema do controle PLC, com capacidade de embalar até 250 pacotes de máscaras por minuto.</p></td></tr><tr><td><p>8449.00.80</p></td><td><p>Ex 002 - Máquina semi-automática para produção de máscaras descartáveis, composto por estação de impressão de máscaras, estação de soldagem por ultrassom de carregamento manual, com ou sem estação de transporte por trilho para carregamento e descarregamento manual, dotada de sistema do controle PLC, com capacidade de produzir até 75 máscaras por minuto.</p></td></tr><tr><td><p>8515.80.90</p></td><td><p>Ex 134 - Máquinas para soldagem por ultrassom, para fabricação de máscaras de proteção respiratórias, com capacidade de produzir acima de 45 peças por minuto e com frequência de 50/60 Hz, podendo conter função de corte.</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 8422.40.90 | Ex 888 - Máquina para embalagem de máscaras descartáveis, composto por estações de selagem por filme, com ou sem estação de transporte de carregamento e descarregamento por trilho manual, dotado de sistema do controle PLC, com capacidade de embalar até 250 pacotes de máscaras por minuto. |
+| 8449.00.80 | Ex 002 - Máquina semi-automática para produção de máscaras descartáveis, composto por estação de impressão de máscaras, estação de soldagem por ultrassom de carregamento manual, com ou sem estação de transporte por trilho para carregamento e descarregamento manual, dotada de sistema do controle PLC, com capacidade de produzir até 75 máscaras por minuto. |
+| 8515.80.90 | Ex 134 - Máquinas para soldagem por ultrassom, para fabricação de máscaras de proteção respiratórias, com capacidade de produzir acima de 45 peças por minuto e com frequência de 50/60 Hz, podendo conter função de corte. |
 
 **Art. 3º** Fica alterado o Ex-tarifário Nº 004 do código 9026.80.00 da Nomenclatura Comum do Mercosul, constante da Resolução Nº 32, de 16 de abril de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, que alterou o Anexo Único da Resolução Nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, e que passa a vigorar com a seguinte alteração:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>9026.80.00</p></td><td><p>Ex 006 - Sensor de Fluxo para ar ou oxigênio</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 9026.80.00 | Ex 006 - Sensor de Fluxo para ar ou oxigênio |
 
 **Art. 4º** Esta Resolução entrará em vigor dois dias após a data da sua publicação.
 

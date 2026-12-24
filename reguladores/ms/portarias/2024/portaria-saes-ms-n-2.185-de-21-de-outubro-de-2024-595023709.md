@@ -41,4 +41,9 @@ ADRIANO MASSUDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO e DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS A DESABILITAR</p></td>      <td rowspan="1" colspan="1"><p>TOTAL LEITOS REMANESCENTES</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431490</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SAO LUCAS DA PUCRS</p></td>      <td rowspan="1" colspan="1"><p>2262568</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>26.04 UTI ADULTO TIPO III</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>PT/SAS/MS Nº 223 DE 25/11/1998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>CÓDIGO e DESCRIÇÃO DA HABILITAÇÃO</td><td>Nº DE LEITOS A DESABILITAR</td><td>TOTAL LEITOS REMANESCENTES</td><td>PORTARIA DE HABILITAÇÃO</td></tr>
+<tr><td>RS</td><td>431490</td><td>PORTO ALEGRE</td><td>HOSPITAL SAO LUCAS DA PUCRS</td><td>2262568</td><td>MUNICIPAL</td><td>26.04 UTI ADULTO TIPO III</td><td>5</td><td>30</td><td>PT/SAS/MS Nº 223 DE 25/11/1998</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>5</td><td>30</td><td></td></tr>
+</table>

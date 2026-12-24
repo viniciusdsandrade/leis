@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 “
 
-<table><tbody><tr><td colspan="4"> <p><strong>Unidade Federada: MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>NÚCLEO DO CNPJ</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>MG</p> </td> <td> <p>02.359.572</p> </td> <td> <p>ANGLO AMERICAN MINERIO DE FERRO BRASIL S/A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4"><strong>Unidade Federada: MINAS GERAIS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>NÚCLEO DO CNPJ</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>10</td><td>MG</td><td>02.359.572</td><td>ANGLO AMERICAN MINERIO DE FERRO BRASIL S/A</td></tr>
+</table>
 
 ”.
 

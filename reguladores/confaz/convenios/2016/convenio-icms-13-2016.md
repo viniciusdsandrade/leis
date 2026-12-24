@@ -29,6 +29,8 @@ C O N V Ê N I O
 
 ## ANEXO III
 
-<table><tbody><tr><td> <p>NÚMERO</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAMANHO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> <td> <p>DECIMAIS</p> </td> <td> <p>OBRIGATÓRIO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>PRECO</p> </td> <td> <p>PREÇO PÚBLICO SUGERIDO PELO FABRICANTE</p> </td> <td> <p>009</p> </td> <td> <p>221</p> </td> <td> <p>N</p> </td> <td> <p>2</p> </td> <td> <p>O</p> </td> </tr></tbody></table>
+| NÚMERO | DENOMINAÇÃO DO CAMPO | CONTEÚDO | TAMANHO | POSIÇÃO | FORMATO | DECIMAIS | OBRIGATÓRIO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 9 | PRECO | PREÇO PÚBLICO SUGERIDO PELO FABRICANTE | 009 | 221 | N | 2 | O |
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de primeiro dia do mês subsequente.

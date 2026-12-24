@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/37621/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/37621/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "37621"
-sha256_texto: "85eabb73798e64f879fe18862645b5f7a033fbc86d85d7ff7a2e7a5a22aae023"
+sha256_texto: "a85177044eff7fb454e26186e75ac6b3248b75627eeaa2792ca0976ba81b2a75"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 5, de 1º de março de 2012
@@ -33,4 +33,34 @@ ANEXO ÚNICO
 
 Nome do veículo: TRANSIT Versão: 370L BUS Capacidade de transporte: 14 (catorze) pessoas sentadas, incluindo o motorista Tipo de ignição: por compressão (diesel) Cilindradas: 2.198cm3 Marca: Ford Motor Company Fabricante: Ford Motor Company Ano/modelo: 2012/2012 Nome do veículo: TRANSIT Versão: 350L BUS Capacidade de transporte: 14 (catorze) pessoas sentadas, incluindo o motorista Tipo de ignição: por compressão (diesel) Cilindradas: 2.198cm3 Marca: Ford Motor Company Fabricante: Ford Motor Company Ano/modelo: 2012/2012
 
-<table>   <tr>    <td>    <p>Nome do veículo: TRANSIT </p>    </td>   </tr>   <tr>    <td>    <p>Versão: 370L BUS </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 14 (catorze) pessoas sentadas,    incluindo o motorista </p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por compressão (diesel) </p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 2.198cm3 </p>    </td>   </tr>   <tr>    <td>    <p>Marca: Ford Motor Company </p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Ford Motor    Company </p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2012/2012 </p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: TRANSIT </p>    </td>   </tr>   <tr>    <td>    <p>Versão: 350L BUS </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 14 (catorze) pessoas sentadas,    incluindo o motorista </p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por compressão (diesel) </p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 2.198cm3 </p>    </td>   </tr>   <tr>    <td>    <p>Marca: Ford Motor Company </p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Ford Motor    Company </p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2012/2012 </p>    </td>   </tr>  </table>
+Nome do veículo: TRANSIT
+
+Versão: 370L BUS
+
+Capacidade de transporte: 14 (catorze) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.198cm3
+
+Marca: Ford Motor Company
+
+Fabricante: Ford Motor Company
+
+Ano/modelo: 2012/2012
+
+Nome do veículo: TRANSIT
+
+Versão: 350L BUS
+
+Capacidade de transporte: 14 (catorze) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.198cm3
+
+Marca: Ford Motor Company
+
+Fabricante: Ford Motor Company
+
+Ano/modelo: 2012/2012

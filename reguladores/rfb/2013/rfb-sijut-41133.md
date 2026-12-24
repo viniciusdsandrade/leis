@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41133/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41133"
-sha256_texto: "bd9a5f26f18d9c4d9424831139697680600a9f92321c61640325416bc4a52744"
+sha256_texto: "1c690b97e97c827e21a0c45a42bae09e23bf2d85ce791bdbfa6c9c5128e504bc"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/STM nº 11, de 9 de abril de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por incidir na hipótese de exclusão prevista no art. 5º, II, da Lei nº 9.964/2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA    DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>93.429.108/0001-85</p>    </td>    <td>    <p>EVANIR    SOMAVILLA - ME</p>    </td>    <td>    <p>11060.400902/00-73</p>    </td>    <td>    <p>01/05/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 93.429.108/0001-85 | EVANIR SOMAVILLA - ME | 11060.400902/00-73 | 01/05/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

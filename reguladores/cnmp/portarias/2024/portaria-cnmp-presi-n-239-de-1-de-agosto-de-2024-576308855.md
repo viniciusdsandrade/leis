@@ -33,4 +33,6 @@ Outras Despesas Correntes e de Capital
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59000 - Conselho Nacional do Ministério Público</p></td>      <td rowspan="1" colspan="1"><p>5.444</p></td>     </tr>    </tbody>   </table>
+| Órgão | Valor |
+| --- | --- |
+| 59000 - Conselho Nacional do Ministério Público | 5.444 |

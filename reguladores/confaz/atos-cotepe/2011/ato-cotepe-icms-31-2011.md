@@ -25,11 +25,16 @@ Altera o Anexo Único do Ato COTEPE/ICMS 10/08, que relaciona as empresas presta
 
 **Art.1º.** Ficam acrescidos dos itens 107 e 108, com a seguinte redação, o Anexo Único do Ato COTEPE/ICMS 10/2008 :
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      107     </p>    </td>    <td>     <p>      nextel serviços de telecomunicações ltda.     </p>    </td>    <td>     <p>      09.483.590/0001-25     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>             SMP -    Todo o território nacional, exceto municípios das areas de numeração 34, 35 e    37 e dos setores 22 e 25 do PGO       </p><p></p>               </td>   </tr><tr><td>     <p>      108     </p>    </td>    <td>     <p>      GTI TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      13.045.346/0001-58     </p>    </td>    <td>     <p>      Vitória -ES     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 107 | nextel serviços de telecomunicações ltda. | 09.483.590/0001-25 | São Paulo - SP | SMP - Todo o território nacional, exceto municípios das areas de numeração 34, 35 e 37 e dos setores 22 e 25 do PGO |
+| 108 | GTI TELECOMUNICAÇÕES LTDA | 13.045.346/0001-58 | Vitória -ES | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art.2º.** Fica alterado o item 106 do Anexo Único do Ato COTEPE ICMS nº 10/2008, para a seguinte redação:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      106     </p>    </td>    <td>     <p>      FIDELITY TELECOMUNICAÇÕES E MULTIMÍDIA S.A.     </p>    </td>    <td>     <p>      11.332.838/0001-07     </p>    </td>    <td>     <p>      Rio de Janeiro - RJ     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 106 | FIDELITY TELECOMUNICAÇÕES E MULTIMÍDIA S.A. | 11.332.838/0001-07 | Rio de Janeiro - RJ | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 3º.** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

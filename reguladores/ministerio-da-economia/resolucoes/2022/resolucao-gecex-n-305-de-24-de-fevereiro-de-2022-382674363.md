@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Aplicar direito antidumping provisório, por um prazo de até 6 (seis) meses, às importações brasileiras de éter monobutílico do etilenoglicol (EBMEG), originárias da França, comumente classificadas no subitem 2909.43.10 da Nomenclatura Comum do MERCOSUL - NCM, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Provisório (em US$/t)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>INEOS Chemicals Lavera (ICL) SAS</p></td>      <td rowspan="1" colspan="1"><p>US$ 336,94/t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>US$ 336,94/t</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Antidumping Provisório (em US$/t) |
+| --- | --- | --- |
+| França | INEOS Chemicals Lavera (ICL) SAS | US$ 336,94/t |
+|  | Demais empresas | US$ 336,94/t |
 
 **Art. 2º** Tornar públicos os fatos que justificaram a decisão contida no art. 1o, conforme consta dos Anexos I e II.
 
@@ -43,7 +46,12 @@ Considerando-se que nenhum produtor/exportador francês respondeu ao questionár
 
 Os cálculos desenvolvidos indicaram a existência de dumping nas exportações de EBMEG da França, conforme evidenciado no Parecer SDCOM nº 1514/2022/ME, e demonstrado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Margem de Dumping</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Normal (US$/t)</p></td>      <td rowspan="1" colspan="1"><p>Preço de Exportação (US$/t)</p></td>      <td rowspan="1" colspan="1"><p>Margem de Dumping Absoluta (US$/t)</p></td>      <td rowspan="1" colspan="1"><p>Margem de Dumping Relativa (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.397,53</p></td>      <td rowspan="1" colspan="1"><p>1.023,15</p></td>      <td rowspan="1" colspan="1"><p>374,38</p></td>      <td rowspan="1" colspan="1"><p>36,59%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Margem de Dumping</td></tr>
+<tr><td>Valor Normal (US$/t)</td><td>Preço de Exportação (US$/t)</td><td>Margem de Dumping Absoluta (US$/t)</td><td>Margem de Dumping Relativa (%)</td></tr>
+<tr><td>1.397,53</td><td>1.023,15</td><td>374,38</td><td>36,59%</td></tr>
+</table>
 
 Uma vez verificada, preliminarmente, a existência de dumping nas exportações de EBMEG da França para o Brasil, e de dano à indústria doméstica decorrente de tal prática, propõe-se a aplicação de medida antidumping provisória, por um período de até seis meses, na forma de alíquota específica, fixada em dólares estadunidenses por tonelada.
 
@@ -51,7 +59,10 @@ A proposta de aplicação da medida antidumping provisória, nos termos do art. 
 
 O direito antidumping proposto baseou-se também na margem de dumping calculada quando do início da investigação. Ressalte-se que, de forma a permitir a aplicação do direito antidumping provisório pelo prazo de seis meses, de acordo com o disposto no § 8º do art. 66 do Decreto nº 8.058, de 2013, o direito proposto com base na margem de dumping apurada na determinação preliminar e o direito baseado na melhor informação disponível foram calculados aplicando-se um redutor de 10% às respectivas margens de dumping.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Provisório (em US$/t)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>INEOS Chemicals Lavera (ICL) SAS</p></td>      <td rowspan="1" colspan="1"><p>US$ 336,94/t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>US$ 336,94/t</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Antidumping Provisório (em US$/t) |
+| --- | --- | --- |
+| França | INEOS Chemicals Lavera (ICL) SAS | US$ 336,94/t |
+|  | Demais empresas | US$ 336,94/t |
 
 ## ANEXO II — CONSIDERAÇÕES DE INTERESSE PÚBLICO ACERCA DA APLICAÇÃO DE DIREITO PROVISÓRIO
 

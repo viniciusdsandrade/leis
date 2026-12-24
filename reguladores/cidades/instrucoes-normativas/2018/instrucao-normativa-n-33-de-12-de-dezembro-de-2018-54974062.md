@@ -59,7 +59,11 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table><tr></tr><tr><td><p><strong>Programa/Área de Aplicação</strong></p></td><td><p><strong>Metas Físicas**</strong></p></td><td><p><strong>Empregos Gerados</strong></p></td><td><p><strong>Valores</strong>(Em R$ 1.000,00)</p></td></tr><tr><td><p>Saneamento para Todos - Setor Público</p></td><td><p>2.983.680</p></td><td><p>55.440</p></td><td><p>2.400.000</p></td></tr><tr><td><p>Saneamento para Todos - Setor Privado</p></td><td><p>1.989.120</p></td><td><p>36.960</p></td><td><p>1.600.000</p></td></tr><tr><td><p><strong>TOTAL - SANEAMENTO BÁSICO</strong></p></td><td><p><strong>4.972.800</strong></p></td><td><p><strong>92.400</strong></p></td><td><p><strong>4.000.000</strong></p></td></tr></table>
+| **Programa/Área de Aplicação** | **Metas Físicas\*\*** | **Empregos Gerados** | **Valores**(Em R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Saneamento para Todos - Setor Público | 2.983.680 | 55.440 | 2.400.000 |
+| Saneamento para Todos - Setor Privado | 1.989.120 | 36.960 | 1.600.000 |
+| **TOTAL - SANEAMENTO BÁSICO** | **4.972.800** | **92.400** | **4.000.000** |
 
 \*\*Metas Físicas: Unidade de medida - Habitantes Beneficiados
 
@@ -71,4 +75,39 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table><tr></tr><tr><td><p><strong>UF/REGIÃO</strong></p></td><td><p><strong>SANEAMENTO PARA TODOS</strong>( Valores em R$ 1.000,00)</p></td></tr><tr><td></td><td><p><strong>SETOR PÚBLICO</strong></p></td><td><p><strong>SETOR PRIVADO</strong></p></td><td><p><strong>TOTAL</strong></p></td></tr><tr><td><p>RO</p></td><td><p>40.162</p></td><td><p>26.774</p></td><td><p>66.936</p></td></tr><tr><td><p>AC</p></td><td><p>12.067</p></td><td><p>8.045</p></td><td><p>20.112</p></td></tr><tr><td><p>AM</p></td><td><p>58.435</p></td><td><p>38.956</p></td><td><p>97.391</p></td></tr><tr><td><p>RR</p></td><td><p>3.212</p></td><td><p>2.141</p></td><td><p>5.353</p></td></tr><tr><td><p>PA</p></td><td><p>123.551</p></td><td><p>82.368</p></td><td><p>205.919</p></td></tr><tr><td><p>AP</p></td><td><p>21.515</p></td><td><p>14.344</p></td><td><p>35.859</p></td></tr><tr><td><p>TO</p></td><td><p>23.746</p></td><td><p>15.830</p></td><td><p>39.576</p></td></tr><tr><td><p><strong>NORTE</strong></p></td><td><p><strong>282.688</strong></p></td><td><p><strong>188.458</strong></p></td><td><p><strong>471.146</strong></p></td></tr><tr><td><p>MA</p></td><td><p>83.746</p></td><td><p>55.831</p></td><td><p>139.577</p></td></tr><tr><td><p>PI</p></td><td><p>30.076</p></td><td><p>20.051</p></td><td><p>50.127</p></td></tr><tr><td><p>CE</p></td><td><p>115.082</p></td><td><p>76.722</p></td><td><p>191.804</p></td></tr><tr><td><p>RN</p></td><td><p>48.265</p></td><td><p>32.176</p></td><td><p>80.441</p></td></tr><tr><td><p>PB</p></td><td><p>38.860</p></td><td><p>25.907</p></td><td><p>64.767</p></td></tr><tr><td><p>PE</p></td><td><p>114.424</p></td><td><p>76.282</p></td><td><p>190.706</p></td></tr><tr><td><p>AL</p></td><td><p>57.714</p></td><td><p>38.476</p></td><td><p>96.190</p></td></tr><tr><td><p>SE</p></td><td><p>24.026</p></td><td><p>16.017</p></td><td><p>40.043</p></td></tr><tr><td><p>BA</p></td><td><p>137.591</p></td><td><p>91.728</p></td><td><p>229.319</p></td></tr><tr><td><p><strong>NORDESTE</strong></p></td><td><p><strong>649.784</strong></p></td><td><p><strong>433.190</strong></p></td><td><p><strong>1.082.974</strong></p></td></tr><tr><td><p>MG</p></td><td><p>216.038</p></td><td><p>144.025</p></td><td><p>360.063</p></td></tr><tr><td><p>ES</p></td><td><p>42.268</p></td><td><p>28.179</p></td><td><p>70.447</p></td></tr><tr><td><p>RJ</p></td><td><p>297.771</p></td><td><p>198.514</p></td><td><p>496.285</p></td></tr><tr><td><p>SP</p></td><td><p>340.847</p></td><td><p>227.232</p></td><td><p>568.079</p></td></tr><tr><td><p><strong>SUDESTE</strong></p></td><td><p><strong>896.924</strong></p></td><td><p><strong>597.950</strong></p></td><td><p><strong>1.494.874</strong></p></td></tr><tr><td><p>PR</p></td><td><p>85.333</p></td><td><p>56.888</p></td><td><p>142.221</p></td></tr><tr><td><p>SC</p></td><td><p>111.008</p></td><td><p>74.006</p></td><td><p>185.014</p></td></tr><tr><td><p>RS</p></td><td><p>155.524</p></td><td><p>103.682</p></td><td><p>259.206</p></td></tr><tr><td><p><strong>SUL</strong></p></td><td><p><strong>351.865</strong></p></td><td><p><strong>234.576</strong></p></td><td><p><strong>568.441</strong></p></td></tr><tr><td><p>MS</p></td><td><p>49.283</p></td><td><p>32.855</p></td><td><p>82.138</p></td></tr><tr><td><p>MT</p></td><td><p>63.309</p></td><td><p>42.206</p></td><td><p>105.515</p></td></tr><tr><td><p>GO</p></td><td><p>90.536</p></td><td><p>60.358</p></td><td><p>150.894</p></td></tr><tr><td><p>DF</p></td><td><p>15.611</p></td><td><p>10.407</p></td><td><p>26.018</p></td></tr><tr><td><p><strong>CENTRO OESTE</strong></p></td><td><p><strong>218.739</strong></p></td><td><p><strong>145.826</strong></p></td><td><p><strong>364.565</strong></p></td></tr><tr><td><p><strong>BRASIL</strong></p></td><td><p><strong>2.400.000</strong></p></td><td><p><strong>1.600.000</strong></p></td><td><p><strong>4.000.000</strong></p></td></tr></table>
+| **UF/REGIÃO** | **SANEAMENTO PARA TODOS**( Valores em R$ 1.000,00) |  |  |
+| --- | --- | --- | --- |
+|  | **SETOR PÚBLICO** | **SETOR PRIVADO** | **TOTAL** |
+| RO | 40.162 | 26.774 | 66.936 |
+| AC | 12.067 | 8.045 | 20.112 |
+| AM | 58.435 | 38.956 | 97.391 |
+| RR | 3.212 | 2.141 | 5.353 |
+| PA | 123.551 | 82.368 | 205.919 |
+| AP | 21.515 | 14.344 | 35.859 |
+| TO | 23.746 | 15.830 | 39.576 |
+| **NORTE** | **282.688** | **188.458** | **471.146** |
+| MA | 83.746 | 55.831 | 139.577 |
+| PI | 30.076 | 20.051 | 50.127 |
+| CE | 115.082 | 76.722 | 191.804 |
+| RN | 48.265 | 32.176 | 80.441 |
+| PB | 38.860 | 25.907 | 64.767 |
+| PE | 114.424 | 76.282 | 190.706 |
+| AL | 57.714 | 38.476 | 96.190 |
+| SE | 24.026 | 16.017 | 40.043 |
+| BA | 137.591 | 91.728 | 229.319 |
+| **NORDESTE** | **649.784** | **433.190** | **1.082.974** |
+| MG | 216.038 | 144.025 | 360.063 |
+| ES | 42.268 | 28.179 | 70.447 |
+| RJ | 297.771 | 198.514 | 496.285 |
+| SP | 340.847 | 227.232 | 568.079 |
+| **SUDESTE** | **896.924** | **597.950** | **1.494.874** |
+| PR | 85.333 | 56.888 | 142.221 |
+| SC | 111.008 | 74.006 | 185.014 |
+| RS | 155.524 | 103.682 | 259.206 |
+| **SUL** | **351.865** | **234.576** | **568.441** |
+| MS | 49.283 | 32.855 | 82.138 |
+| MT | 63.309 | 42.206 | 105.515 |
+| GO | 90.536 | 60.358 | 150.894 |
+| DF | 15.611 | 10.407 | 26.018 |
+| **CENTRO OESTE** | **218.739** | **145.826** | **364.565** |
+| **BRASIL** | **2.400.000** | **1.600.000** | **4.000.000** |

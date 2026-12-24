@@ -35,14 +35,27 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Pará</p><p>Processo nº 50000.033772/2023-09</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Pará
+
+Processo nº 50000.033772/2023-09
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Construção de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 1ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Construção e Pavimentação da Rodovia PA-368, Lote I, trecho Perímetro Urbano Portel / BR-422, subtrecho Perímetro Urbano Portel / km 37,0, na Região de Integração Tocantins, sob jurisdição do 8º Núcleo Regional.</p></td>      <td rowspan="1" colspan="1"><p>36.650.780,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>36.650.780,62</p></td>     </tr>    </tbody>   </table>
+| Programa de Construção de Rodovias | Proposta Aprovada da 1ª Alteração 2024 |
+| --- | --- |
+| Investimento | Valor R$ |
+| Construção e Pavimentação da Rodovia PA-368, Lote I, trecho Perímetro Urbano Portel / BR-422, subtrecho Perímetro Urbano Portel / km 37,0, na Região de Integração Tocantins, sob jurisdição do 8º Núcleo Regional. | 36.650.780,62 |
+| Total do Programa | 36.650.780,62 |
 
 Cronograma Físico-Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Construção de Rodovias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação / Programa</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia PA-368 Lote I</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>18.325.390,31</p></td>      <td rowspan="1" colspan="1"><p>18.325.390,31</p></td>      <td rowspan="1" colspan="1"><p>36.650.780,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>18.325.390,31</p></td>      <td rowspan="1" colspan="1"><p>18.325.390,31</p></td>      <td rowspan="1" colspan="1"><p>36.650.780,62</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Construção de Rodovias</td></tr>
+<tr><td>Discriminação / Programa</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Rodovia PA-368 Lote I</td><td>-</td><td>-</td><td>18.325.390,31</td><td>18.325.390,31</td><td>36.650.780,62</td></tr>
+<tr><td>Total do Programa</td><td>-</td><td>-</td><td>18.325.390,31</td><td>18.325.390,31</td><td>36.650.780,62</td></tr>
+</table>

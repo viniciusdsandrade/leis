@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Ana Laura Burger Vianello, oftalmologista, CRM 46883 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 PR 21
+
+XV - membro: Ana Laura Burger Vianello, oftalmologista, CRM 46883 - PR.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 10 da Portaria SAS/MS nº 1.307, de 23 de agosto de 2018, publicada no Diário Oficial da União nº 165, de 27 de agosto de 2018, Seção 1, páginas 139 e 140, os membros a seguir:
 
@@ -45,7 +47,31 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 06 MG 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Silverio Leonardo Macedo Garcia, cirurgião geral, 34373 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Ana Flávia Vieira Ferreira, nefrologista, 68366 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Anna Paula Correa Gomes, nefrologista, 70656 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Bernardo Duarte Pessoa de Carvalho Silva, nefrologista, 67579 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Clarissa Silva Ribeiro, nefrologista, 64894 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Cristiane Andrade Yunes, nefrologista, 41154 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Julia Drumond Parreiras de Morais, nefrologista, 64754 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII - membro: Alisson Barbosa Ferreira, cirurgião geral, 66531 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIV - membro: Cláudio Almeida Parra, cirurgião cardiovascular, 47646 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV - membro: Denilson Santos Custodio, urologista, 36818 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Juliano Felix Castro, cirurgião geral, 47951 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII - membro: Ricardo de Castro Gontijo, cirurgião geral, 34252 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 06 MG 14
+
+XVI - membro: Silverio Leonardo Macedo Garcia, cirurgião geral, 34373 - MG;
+
+XVII - membro: Ana Flávia Vieira Ferreira, nefrologista, 68366 - MG;
+
+XVIII - membro: Anna Paula Correa Gomes, nefrologista, 70656 - MG;
+
+XIX - membro: Bernardo Duarte Pessoa de Carvalho Silva, nefrologista, 67579 - MG;
+
+XX - membro: Clarissa Silva Ribeiro, nefrologista, 64894 - MG;
+
+XXI - membro: Cristiane Andrade Yunes, nefrologista, 41154 - MG;
+
+XXII - membro: Julia Drumond Parreiras de Morais, nefrologista, 64754 - MG;
+
+XXIII - membro: Alisson Barbosa Ferreira, cirurgião geral, 66531 - MG;
+
+XXIV - membro: Cláudio Almeida Parra, cirurgião cardiovascular, 47646 - MG;
+
+XXV - membro: Denilson Santos Custodio, urologista, 36818 - MG;
+
+XXVI - membro: Juliano Felix Castro, cirurgião geral, 47951 - MG;
+
+XXVII - membro: Ricardo de Castro Gontijo, cirurgião geral, 34252 - MG.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada no art. 4º da Portaria SAES/MS nº 744, de 12 de julho de 2021, publicada no Diário Oficial da União nº 133, de 16 de julho de 2021, Seção 1, páginas 70 e 71, os membros a seguir:
 
@@ -53,7 +79,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fernanda de Souza Meireles Kluthcouski, hematologista e hemoterapeuta, CRM 12271 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Reginara Dias Fernandes, hematologista e hemoterapeuta, CRM 7536 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Tathiana Maia Ferreira Al Rubaie, hematologista e hemoterapeuta, CRM 8188 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Pollyana Pinheiro Inácio, hematologista e hemoterapeuta, CRM 16493 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 21 GO 01
+
+IV - membro: Fernanda de Souza Meireles Kluthcouski, hematologista e hemoterapeuta, CRM 12271 - GO;
+
+V - membro: Reginara Dias Fernandes, hematologista e hemoterapeuta, CRM 7536 - GO;
+
+VI - membro: Tathiana Maia Ferreira Al Rubaie, hematologista e hemoterapeuta, CRM 8188 - GO;
+
+VII - membro: Pollyana Pinheiro Inácio, hematologista e hemoterapeuta, CRM 16493 - GO.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 9º da Portaria SAS/MS nº 1.841, de 20 de novembro de 2018, publicada no Diário Oficial da União nº 228, de 28 de novembro de 2018, Seção 1, páginas 139 e 140, o membro a seguir:
 
@@ -61,7 +95,9 @@ RIM: 24.08
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Daniel Costa Cavalcante Aragão, cirurgião geral e urologista, CRM 11089 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 CE 01
+
+XIII - membro: Daniel Costa Cavalcante Aragão, cirurgião geral e urologista, CRM 11089 - CE.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

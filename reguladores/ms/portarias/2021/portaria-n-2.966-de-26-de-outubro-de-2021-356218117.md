@@ -57,4 +57,9 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO DE PARTO NORMAL.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>JURUTI</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE JURUTI</p></td>      <td rowspan="1" colspan="1"><p>11624213000121002</p></td>      <td rowspan="1" colspan="1"><p>81000792</p></td>      <td rowspan="1" colspan="1"><p>937.800,00</p></td>      <td rowspan="1" colspan="1"><p>937.800,00</p></td>      <td rowspan="1" colspan="1"><p>10302501885350001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>937.800,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>PA</td><td>JURUTI</td><td>FUNDO MUNICIPAL DE SAUDE DE JURUTI</td><td>11624213000121002</td><td>81000792</td><td>937.800,00</td><td>937.800,00</td><td>10302501885350001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>937.800,00</td><td></td></tr>
+</table>

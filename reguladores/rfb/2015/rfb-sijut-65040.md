@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65040"
-sha256_texto: "afd4fc0ef4def9bad526754e12cdeafb675692e87e5b8ca39bad63cad00f4edd"
+sha256_texto: "b0746418a37f3e508a51c37cbffd24fcaee65ac1d51ef7421bfa82d3068118d0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 138, de 10 de junho de 2015
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 8.784 (oito mil, setecentos e oitenta e quatro) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.200</p>  		</td>  		<td>  			<p>100</p>  		</td>  		<td>  			<p>Glenfiddich  			15</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750 ml, puro malte, 15  			anos. Graduação alcoólica 40gl.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6.144</p>  		</td>  		<td>  			<p>512</p>  		</td>  		<td>  			<p>Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1 L, standard até  			8 anos e sem idade definida. Graduação alcoólica  			40gl.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>660</p>  		</td>  		<td>  			<p>55</p>  		</td>  		<td>  			<p>Glenfiddich  			18</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750 ml, puro malte, 18  			anos. Graduação alcoólica 40gl.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>780</p>  		</td>  		<td>  			<p>130</p>  		</td>  		<td>  			<p>Balvenie  			12</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 700 ml, puro malte, 12   			anos. Graduação alcoólica 40gl.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 1.200 | 100 | Glenfiddich 15 | Uísque escocês em caixas de 12 garrafas de 750 ml, puro malte, 15 anos. Graduação alcoólica 40gl. |
+| 6.144 | 512 | Grant’s Family Reserve | Uísque escocês em caixas de 12 garrafas de 1 L, standard até 8 anos e sem idade definida. Graduação alcoólica 40gl. |
+| 660 | 55 | Glenfiddich 18 | Uísque escocês em caixas de 12 garrafas de 750 ml, puro malte, 18 anos. Graduação alcoólica 40gl. |
+| 780 | 130 | Balvenie 12 | Uísque escocês em caixas de 6 garrafas de 700 ml, puro malte, 12 anos. Graduação alcoólica 40gl. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

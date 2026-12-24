@@ -243,7 +243,9 @@ Diretor-Geral
 
 .........................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VOLUMES</p></td>      <td rowspan="1" colspan="1"><p>CONTEÚDO MÍNIMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Volume I</p><p>Tomo 1</p><p>Informações Gerais</p></td>      <td rowspan="1" colspan="1"><p>.........................</p><p>5. ART do elaborador do PSB e manifestação de ciência por parte do empreendedor, no caso de pessoa física, ou do titular do cargo de maior hierarquia na estrutura da pessoa jurídica." (NR)</p></td>     </tr>    </tbody>   </table>
+| VOLUMES | CONTEÚDO MÍNIMO |
+| --- | --- |
+| Volume I<br>Tomo 1<br>Informações Gerais | .........................<br>5. ART do elaborador do PSB e manifestação de ciência por parte do empreendedor, no caso de pessoa física, ou do titular do cargo de maior hierarquia na estrutura da pessoa jurídica." (NR) |
 
 "Anexo VI
 

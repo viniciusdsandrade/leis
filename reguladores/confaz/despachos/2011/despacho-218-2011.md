@@ -25,18 +25,29 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1 . EscolaPolitécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Dia  Brasil Sociedade Ltda       </p><p></p>               </td>    <td>     <p>             03.476.811/0001-51       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3552011, nome: DiaPos, versão: 1.0,  código MD-5: 2DCF124AAF4D9EB5B573EC6CC18FFE5E *ventas       </p><p></p>               </td>   </tr><tr><td>     <p>      Usina de Software e Tecnologia Ltda     </p>    </td>    <td>     <p>      12.023.380/0001-69     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  POL4622011, nome:                          Union - PDV,  versão: 2.0, código MD-5:                           7C9227E865CF6257DB7DD2EEBBF1CDF2 *UnionPDV     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dia Brasil Sociedade Ltda | 03.476.811/0001-51 | Laudo de Análise Funcional de PAF-ECF número POL3552011, nome: DiaPos, versão: 1.0, código MD-5: 2DCF124AAF4D9EB5B573EC6CC18FFE5E \*ventas |
+| Usina de Software e Tecnologia Ltda | 12.023.380/0001-69 | Laudo de Análise Funcional de PAF-ECF número POL4622011, nome: Union - PDV, versão: 2.0, código MD-5: 7C9227E865CF6257DB7DD2EEBBF1CDF2 \*UnionPDV |
 
 2\. Fundação Instituto Nacional deTelecomunicações – FINATEL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Dufry  do Brasil Duty Free Shop Ltda       </p><p></p>               </td>    <td>     <p>             27.197.888/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0802011, nome: PDVDUFRY, versão:  3.47, código MD-5: 9CDDD3A7FEB41312ABC2DA6D5FE21296       </p><p></p>               </td>   </tr><tr><td>     <p>             Dufry  do Brasil Duty Free Shop Ltda       </p><p></p>               </td>    <td>     <p>             27.197.888/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0782011, nome: PDVDUFRY, versão:  3.47, código MD-5: 22F7BAF18C8AE178E798EEE94338B068       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dufry do Brasil Duty Free Shop Ltda | 27.197.888/0001-50 | Laudo de Análise Funcional de PAF-ECF número INA0802011, nome: PDVDUFRY, versão: 3.47, código MD-5: 9CDDD3A7FEB41312ABC2DA6D5FE21296 |
+| Dufry do Brasil Duty Free Shop Ltda | 27.197.888/0001-50 | Laudo de Análise Funcional de PAF-ECF número INA0782011, nome: PDVDUFRY, versão: 3.47, código MD-5: 22F7BAF18C8AE178E798EEE94338B068 |
 
 3\. InstitutoFiladélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Londrisoft  Informatica Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             80.928.989/0001-37       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0442011, nome: Venda Balcao,  versão: 5.03.001, código MD-5: bbbfcafe7b969933c3d68027d146c211       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Londrisoft Informatica Ltda | 80.928.989/0001-37 | Laudo de Análise Funcional de PAF-ECF número IFL0442011, nome: Venda Balcao, versão: 5.03.001, código MD-5: bbbfcafe7b969933c3d68027d146c211 |
 
 4.Pontifícia Universidade Católica do Rio Grande do Sul – PUCRS
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>      Transis Informatica Ltda     </p>     <p>                    </p><p></p>               </td>    <td>     <p>      93.277.549/0001-09     </p>     <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0732011, nome: TRANSIS, versão:  4.0.1, código MD-5: d6c9de0914e615d2a19bf4649c1cf7ad       </p><p></p>               </td>   </tr><tr><td>     <p>             Excelsior  S.A. Pneus e Acessórios       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             92.693.282/0001-78       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0752011, nome: Frente de Caixa,  versão: 1.0, código MD-5: 87e2986634c7a1729a68089edf51f46e       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Transis Informatica Ltda | 93.277.549/0001-09 | Laudo de Análise Funcional de PAF-ECF número PRS0732011, nome: TRANSIS, versão: 4.0.1, código MD-5: d6c9de0914e615d2a19bf4649c1cf7ad |
+| Excelsior S.A. Pneus e Acessórios | 92.693.282/0001-78 | Laudo de Análise Funcional de PAF-ECF número PRS0752011, nome: Frente de Caixa, versão: 1.0, código MD-5: 87e2986634c7a1729a68089edf51f46e |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

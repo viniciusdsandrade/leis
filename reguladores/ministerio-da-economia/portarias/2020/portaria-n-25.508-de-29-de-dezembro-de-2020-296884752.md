@@ -25,11 +25,16 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.11.3.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição para o Custeio das Pensões Militares e da Inatividade da Polícia Militar do Distrito Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.11.4.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição para o Custeio das Pensões Militares e da Inatividade do Corpo de Bombeiros</p><p>Militares do Distrito Federal</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.2.1.9.11.3.0 | Contribuição para o Custeio das Pensões Militares e da Inatividade da Polícia Militar do Distrito Federal |
+| 1.2.1.9.11.4.0 | Contribuição para o Custeio das Pensões Militares e da Inatividade do Corpo de Bombeiros<br>Militares do Distrito Federal |
 
 **Art. 2º** Modificar, no Anexo mencionado no art. 1º, a especificação da seguinte natureza:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.11.0.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição para o Custeio das Pensões e/ou da Inatividade dos Militares.</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.2.1.9.11.0.0 | Contribuição para o Custeio das Pensões e/ou da Inatividade dos Militares. |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, com efeitos a partir de 1ode janeiro de 2021.
 

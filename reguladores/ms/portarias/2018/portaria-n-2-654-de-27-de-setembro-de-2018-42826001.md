@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td><td><p>Código</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PI</p></td><td><p>Nazária</p></td><td><p>2206720</p></td><td><p>7917686</p></td><td><p>USB</p></td><td><p>25000.061337/2018-51</p></td><td><p>Municipal</p></td><td><p>11562</p></td><td><p>82.50</p></td><td><p>R$ 157.500,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Proposta | Código | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | Nazária | 2206720 | 7917686 | USB | 25000.061337/2018-51 | Municipal | 11562 | 82.50 | R$ 157.500,00 |

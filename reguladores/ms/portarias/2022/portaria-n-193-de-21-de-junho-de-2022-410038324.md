@@ -41,7 +41,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 22 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Unimed Criciúma - Unimed Criciúma Coop de Trabalho da Reg. Carbonifera</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 82.996.703/0003-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5712068</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Estevão Emílio de Souza, nº 101, Bairro: Ceará, Criciuma/SC, CEP: 88.815-180.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 22 SC 02
+
+I - denominação: Hospital Unimed Criciúma - Unimed Criciúma Coop de Trabalho da Reg. Carbonifera
+
+II - CNPJ: 82.996.703/0003-48
+
+III - CNES: 5712068
+
+IV - endereço: Avenida Estevão Emílio de Souza, nº 101, Bairro: Ceará, Criciuma/SC, CEP: 88.815-180.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -49,9 +57,13 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Heanes Troglio Pfluck, oftalmologista, CRM 154479 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SP 13
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Guilherme Andrade do Nascimento Rocha, oftalmologista, CRM 123635 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Heanes Troglio Pfluck, oftalmologista, CRM 154479 - SP.
+
+Nº do SNT: 1 11 22 SP 14
+
+I - responsável técnico: Guilherme Andrade do Nascimento Rocha, oftalmologista, CRM 123635 - SP.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -59,7 +71,23 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 22 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rodrigo Benedet Scheidt, ortopedista e traumatologista, CRM 12524 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Gabriel Justi Schmidt, ortopedista e traumatologista, CRM 16520 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Evandro Nicolau, ortopedista e traumatologista, CRM 9641 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Bruno Spritze Guollo, ortopedista e traumatologista, CRM 18463 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Bruno Silveira Pavei, ortopedista e traumatologista, CRM 19941 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Mario Cesar Burigo Filho, ortopedista e traumatologista, CRM 13463 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fernando Silva Lupselo, ortopedista e traumatologista, CRM 17718 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Lucas Emanuel Gava Burigo, ortopedista e traumatologista, CRM 16562 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 22 SC 02
+
+I - responsável técnico: Rodrigo Benedet Scheidt, ortopedista e traumatologista, CRM 12524 - SC;
+
+II - membro: Gabriel Justi Schmidt, ortopedista e traumatologista, CRM 16520 - SC;
+
+III - membro: Evandro Nicolau, ortopedista e traumatologista, CRM 9641 - SC;
+
+IV - membro: Bruno Spritze Guollo, ortopedista e traumatologista, CRM 18463 - SC;
+
+V - membro: Bruno Silveira Pavei, ortopedista e traumatologista, CRM 19941 - SC;
+
+VI - membro: Mario Cesar Burigo Filho, ortopedista e traumatologista, CRM 13463 - SC;
+
+VII - membro: Fernando Silva Lupselo, ortopedista e traumatologista, CRM 17718 - SC;
+
+VIII - membro: Lucas Emanuel Gava Burigo, ortopedista e traumatologista, CRM 16562 - SC.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

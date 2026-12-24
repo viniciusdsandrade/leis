@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47839/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47839/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47839"
-sha256_texto: "8f739a135051d485beffb36259a07c17303b506eb65421b4538cf0cb80d3c2b5"
+sha256_texto: "d81d08ca19c71a8f325a0153855f6867e1f50aabded1ee1c7bd25b98f4de22bf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 237, de 13 de novembro de 2013
@@ -43,4 +43,4 @@ Inadimplência por três meses consecutivos ou seis alternados relativamente a q
 
 Relação dos CNPJ/CPF das pessoas jurídicas/físicas excluídas
 
-<table>   <tr>    <td>    <p> 59.114777/ 0001- 20</p>    </td>   </tr>  </table>
+59.114777/ 0001- 20

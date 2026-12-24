@@ -39,25 +39,49 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IIG Instituto de Imunogenética LTDA - LIG Biologia Molecular e Imunogenética</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 30.695.183/0001-78</p><p>CNES: 2709244</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>IIG Instituto de Imunogenética LTDA - LIG Biologia Molecular e Imunogenética</td><td>CNPJ: 30.695.183/0001-78<br>CNES: 2709244</td></tr>
+</table>
 
 PIAUI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Cultural e de Fomento a Pesquisa Ensino e Extensão - Laboratório de Imunogenética e Biologia Molecular</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 07.501.328/0001-30</p><p>CNES: 2406748</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Cultural e de Fomento a Pesquisa Ensino e Extensão - Laboratório de Imunogenética e Biologia Molecular</td><td>CNPJ: 07.501.328/0001-30<br>CNES: 2406748</td></tr>
+</table>
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biomolecular Laboratório de Biologia Molecular e Histocompat</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 07.445.930/0001-06</p><p>CNES: 3822613</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Biomolecular Laboratório de Biologia Molecular e Histocompat</td><td>CNPJ: 07.445.930/0001-06<br>CNES: 3822613</td></tr>
+</table>
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação Fundo de Incentivo a Pesquisa / Lab AFIP</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 47.673.793/0001-73</p><p>CNES: 2089025</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Associação Fundo de Incentivo a Pesquisa / Lab AFIP</td><td>CNPJ: 47.673.793/0001-73<br>CNES: 2089025</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Pio XII Barretos</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 49.150.352/0001-12</p><p>CNES: 2090236</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Pio XII Barretos</td><td>CNPJ: 49.150.352/0001-12<br>CNES: 2090236</td></tr>
+</table>
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sociedade Benef Israelitabras Hospital Albert Einstein - Unidade Einstein Recife</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.765.823/0062-51</p><p>CNES: 0519499</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Sociedade Benef Israelitabras Hospital Albert Einstein - Unidade Einstein Recife</td><td>CNPJ: 60.765.823/0062-51<br>CNES: 0519499</td></tr>
+</table>
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -65,25 +89,49 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IIG Instituto de Imunogenética LTDA - LIG Biologia Molecular e Imunogenética</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 30.695.183/0001-78</p><p>CNES: 2709244</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>IIG Instituto de Imunogenética LTDA - LIG Biologia Molecular e Imunogenética</td><td>CNPJ: 30.695.183/0001-78<br>CNES: 2709244</td></tr>
+</table>
 
 PIAUI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Cultural e de Fomento a Pesquisa Ensino e Extensão - Laboratório de Imunogenética e Biologia Molecular</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 07.501.328/0001-30</p><p>CNES: 2406748</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Cultural e de Fomento a Pesquisa Ensino e Extensão - Laboratório de Imunogenética e Biologia Molecular</td><td>CNPJ: 07.501.328/0001-30<br>CNES: 2406748</td></tr>
+</table>
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biomolecular Laboratório de Biologia Molecular e Histocompat</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 07.445.930/0001-06</p><p>CNES: 3822613</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Biomolecular Laboratório de Biologia Molecular e Histocompat</td><td>CNPJ: 07.445.930/0001-06<br>CNES: 3822613</td></tr>
+</table>
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação Fundo de Incentivo a Pesquisa / Lab AFIP</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 47.673.793/0001-73</p><p>CNES: 2089025</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Associação Fundo de Incentivo a Pesquisa / Lab AFIP</td><td>CNPJ: 47.673.793/0001-73<br>CNES: 2089025</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Pio XII Barretos</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 49.150.352/0001-12</p><p>CNES: 2090236</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Pio XII Barretos</td><td>CNPJ: 49.150.352/0001-12<br>CNES: 2090236</td></tr>
+</table>
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sociedade Benef Israelitabras Hospital Albert Einstein - Unidade Einstein Recife</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.765.823/0062-51</p><p>CNES: 0519499</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Sociedade Benef Israelitabras Hospital Albert Einstein - Unidade Einstein Recife</td><td>CNPJ: 60.765.823/0062-51<br>CNES: 0519499</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

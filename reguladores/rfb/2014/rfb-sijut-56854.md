@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56854/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56854/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56854"
-sha256_texto: "77f25f4808b1b6c945c54b7bd856b1c2e08ac9506b6bfebc0d07fc7d762e8cf5"
+sha256_texto: "fbedbb20f658d4aa6faf649105eeb2d8fa84264983abd917e667b62ecf187986"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 121, de 3 de outubro de 2014
@@ -33,4 +33,6 @@ EDERSON DE MELO ROCHA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.354.226/0001-07</p>  		</td>  		<td>  			<p>ANGUSTIFOLIA  			BRANCO SECO CHARDONNAY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.354.226/0001-07 | ANGUSTIFOLIA BRANCO SECO CHARDONNAY | De 671ml até 1000ml | 2204.21.00 | J |

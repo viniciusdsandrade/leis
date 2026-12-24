@@ -43,4 +43,11 @@ Presidente do Comitê Executivo de Gestão
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>SITUAÇÃO ATUAL</p></td><td><p>MODIFICAÇÃO APROVADA</p></td></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>TEC %</p></td><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>TEC %</p></td></tr><tr><td><p>2909.19.90</p></td><td><p>Outros</p></td><td><p>2</p></td><td><p>2909.19.20</p><p>2909.19.90</p></td><td><p>Sevoflurano</p><p>Outros</p></td><td><p>14</p><p>2</p></td></tr><tr><td><p>3003.90.99</p></td><td><p>Outros</p></td><td><p>8</p></td><td><p>3003.90.97</p><p>3003.90.99</p></td><td><p>Sevoflurano</p><p>Outros</p></td><td><p>14</p><p>8</p></td></tr><tr><td><p>3004.90.99</p></td><td><p>Outros</p></td><td><p>8</p></td><td><p>3004.90.97</p><p>3004.90.99</p></td><td><p>Sevoflurano</p><p>Outros</p></td><td><p>14</p><p>8</p></td></tr><tr><td><p>5403.31.00</p></td><td><p>-- De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro</p></td><td><p>18</p></td><td><p>5403.31</p></td><td><p>-- De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro</p></td><td></td></tr><tr><td></td><td></td><td></td><td><p>5403.31.10</p><p>5403.31.90</p></td><td><p>Crus ou branqueados</p><p>Outros</p></td><td><p>2</p><p>18</p></td></tr></table>
+| SITUAÇÃO ATUAL | MODIFICAÇÃO APROVADA |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| NCM | DESCRIÇÃO | TEC % | NCM | DESCRIÇÃO | TEC % |
+| 2909.19.90 | Outros | 2 | 2909.19.20<br>2909.19.90 | Sevoflurano<br>Outros | 14<br>2 |
+| 3003.90.99 | Outros | 8 | 3003.90.97<br>3003.90.99 | Sevoflurano<br>Outros | 14<br>8 |
+| 3004.90.99 | Outros | 8 | 3004.90.97<br>3004.90.99 | Sevoflurano<br>Outros | 14<br>8 |
+| 5403.31.00 | -- De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro | 18 | 5403.31 | -- De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro |  |
+|  |  |  | 5403.31.10<br>5403.31.90 | Crus ou branqueados<br>Outros | 2<br>18 |

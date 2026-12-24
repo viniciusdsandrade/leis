@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73399/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73399/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73399"
-sha256_texto: "70be3abcde94ee41dfd455d1ea2e1bd32ee76c07d0244e9855d91a3e0eb44e78"
+sha256_texto: "19fc75e867eb3b2ae05b6bbe9025943f9380f15f38ce5918aad13984a4a57b19"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 4, de 29 de abril de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 Art. 1~~º~~. INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077.720.178/2016-79</p>  		</td>  		<td>  			<p>LUIS  			HENRIQUE TRINDADE CABRAL</p>  		</td>  		<td>  			<p>027.335.530-97</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720.178/2016-79 | LUIS HENRIQUE TRINDADE CABRAL | 027.335.530-97 |
 
 Art. 2~~º~~. Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

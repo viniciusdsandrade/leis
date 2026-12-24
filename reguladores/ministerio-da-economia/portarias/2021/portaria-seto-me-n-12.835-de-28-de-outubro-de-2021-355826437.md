@@ -31,7 +31,14 @@ BRUNO FUNCHAL
 
 ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO DE DESPESAS PRIMÁRIAS DISCRICIONÁRIAS DO EXERCÍCIO DE 2021 E DE RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>      <td rowspan="1" colspan="1"><p>140.000</p></td>      <td rowspan="1" colspan="1"><p>140.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>40.000</td><td>40.000</td><td>40.000</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>30.000</td><td>100.000</td><td>100.000</td></tr>
+<tr><td>Total</td><td>70.000</td><td>140.000</td><td>140.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +48,12 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA
 
 ACRÉSCIMO NO ANEXO III DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "2"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>40.000</td><td>40.000</td><td>40.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +63,14 @@ ACRÉSCIMO NO ANEXO III DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PAR
 
 REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres - ANTT*</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>30.700</p></td>      <td rowspan="1" colspan="1"><p>100.700</p></td>      <td rowspan="1" colspan="1"><p>100.700</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres - ANTT*</td><td>700</td><td>700</td><td>700</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>30.000</td><td>100.000</td><td>100.000</td></tr>
+<tr><td>Total</td><td>30.700</td><td>100.700</td><td>100.700</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -63,7 +82,12 @@ REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA 
 
 REDUÇÃO NO ANEXO IX DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "8") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020 (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>22000 Ministério da Agricultura, Pecuária e Abastecimento</td><td>300</td><td>300</td><td>300</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -71,7 +95,12 @@ REDUÇÃO NO ANEXO IX DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA 
 
 ACRÉSCIMO NO ANEXO X DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "8") - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020 (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>22000 Ministério da Agricultura, Pecuária e Abastecimento</td><td>300</td><td>300</td><td>300</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -79,7 +108,12 @@ ACRÉSCIMO NO ANEXO X DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA 
 
 ACRÉSCIMO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>20.000</td><td>20.000</td><td>20.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -87,7 +121,12 @@ ACRÉSCIMO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA
 
 ACRÉSCIMO NO ANEXO XII DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2021 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.116, DE 31 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres - ANTT*</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres - ANTT*</td><td>700</td><td>700</td><td>700</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -97,6 +136,11 @@ ACRÉSCIMO NO ANEXO XII DO DECRETO Nº 10.699, DE 2021 - LIMITES AUTORIZADOS PAR
 
 REDUÇÃO NO ANEXO XIII DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMAS DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XVII, DAS FONTES ESPECIFICADAS (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>100.000</td><td>100.000</td><td>100.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

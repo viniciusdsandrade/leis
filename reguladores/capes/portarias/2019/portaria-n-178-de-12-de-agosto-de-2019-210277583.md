@@ -141,15 +141,30 @@ MODELO DE RECURSO
 
 Identificação da Instituição Requerente
 
-<table><tr></tr><tr><td><p>NOME</p><p></p></td></tr><tr><td><p>CNPJ</p><p></p></td></tr><tr><td><p>ENDEREÇO</p></td><td><p>e-mail</p><p></p></td></tr><tr><td><p>CEP</p><p></p></td><td><p>CIDADE</p></td><td><p>ESTADO</p></td><td><p>PAÍS</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| NOME |  |  |  |
+| --- | --- | --- | --- |
+| CNPJ |  |  |  |
+| ENDEREÇO | e-mail |  |  |
+| CEP | CIDADE | ESTADO | PAÍS |
 
 Identificação do Representante ou Procurador
 
-<table><tr></tr><tr><td><p>NOME</p><p></p></td></tr><tr><td><p>DOCUMENTO DE IDENTIDADE</p></td><td><p>ÓRGÃO EXPEDIDOR</p></td><td><p>DATA DE EXPEDIÇÃO</p><p></p></td></tr><tr><td><p>CPF</p></td><td><p>e-mail</p><p></p></td></tr><tr><td><p>ENDEREÇO</p><p></p></td></tr><tr><td><p>CEP</p><p></p></td><td><p>CIDADE</p></td><td><p>ESTADO</p></td><td><p>PAÍS</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| NOME |  |  |  |
+| --- | --- | --- | --- |
+| DOCUMENTO DE IDENTIDADE | ÓRGÃO EXPEDIDOR | DATA DE EXPEDIÇÃO |  |
+| CPF | e-mail |  |  |
+| ENDEREÇO |  |  |  |
+| CEP | CIDADE | ESTADO | PAÍS |
 
 Identificação do PPG, nível e área de conhecimento
 
-<table><tr></tr><tr><td><p>PPG</p><p></p></td></tr><tr><td><p>NÍVEL</p><p></p></td></tr><tr><td><p>ÁREA DO CONHECIMENTO</p><p></p></td></tr><tr><td><p>CÓDIGOS</p><p></p></td></tr></table>
+PPG
+
+NÍVEL
+
+ÁREA DO CONHECIMENTO
+
+CÓDIGOS
 
 Senhor Presidente da Capes,
 
@@ -157,15 +172,15 @@ O requerente acima qualificado, por meio de seu representante/procurador, vem, p
 
 Decisão recorrida
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA DECISÃO RECORRIDA</p><p></p><p></p><p></p><p></p><p></p><p></p></td></tr></table>
+DESCRIÇÃO DA DECISÃO RECORRIDA
 
 Fundamentos
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DOS FUNDAMENTOS DESTINADOS A DEMONSTRAR A INSATISFAÇÃO COM A DECISÃO RECORRIDA</p><p></p><p></p><p></p><p></p><p></p><p></p></td></tr></table>
+DESCRIÇÃO DOS FUNDAMENTOS DESTINADOS A DEMONSTRAR A INSATISFAÇÃO COM A DECISÃO RECORRIDA
 
 Pedidos de Reexame
 
-<table><tr></tr><tr><td><p>INDICAÇÃO PRECISA DOS PEDIDOS DE REEXAME</p><p></p><p></p><p></p><p></p><p></p><p></p></td></tr></table>
+INDICAÇÃO PRECISA DOS PEDIDOS DE REEXAME
 
 Nesses termos, pede-se deferimento.
 

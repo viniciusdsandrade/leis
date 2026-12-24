@@ -21,7 +21,13 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SECRETARIA
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Empresa Brasileira de Serviços Hospitalares - Ebserh, em 72.263 (setenta e dois mil, duzentas e sessenta e três vagas, sendo 64.882 (sessenta e quatro mil, oitocentas e oitenta e duas) do quadro permanente, e 7.381 (sete mil, trezentos e oitenta e uma) do quadro temporário para atendimento à demanda emergencial da COVID-19, conforme discriminado no Quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Próprio permanente</p></td>      <td rowspan="1" colspan="1"><p>64.882</p></td>      <td rowspan="1" colspan="1"><p>Indeterminado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Temporário Demanda Emergencial COVID-19</p></td>      <td rowspan="1" colspan="1"><p>7.381</p></td>      <td rowspan="1" colspan="1"><p>28.2.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>72.263</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tipo</td><td>Quantidade</td><td>Prazo</td></tr>
+<tr><td>Quadro Próprio permanente</td><td>64.882</td><td>Indeterminado</td></tr>
+<tr><td>Quadro Temporário Demanda Emergencial COVID-19</td><td>7.381</td><td>28.2.2023</td></tr>
+<tr><td>Total</td><td colspan="2">72.263</td></tr>
+</table>
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal são considerados:
 

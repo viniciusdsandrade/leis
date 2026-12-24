@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59452/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59452/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59452"
-sha256_texto: "19ccadc1e6aa64083e4d1faef2b02a6e6d39de7de3e85e39f430e43e198372f6"
+sha256_texto: "11cde5fe83068eba85a11ee509f30fb72759835370364612092fc7cceb7a5f97"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 367, de 15 de dezembro de 2014
@@ -27,13 +27,29 @@ Anular as inscrições, no Cadastro Nacional de Pessoa Jurídica (CNPJ), dos con
 
 A anulação é motivada pela constatação de vício na inscrição do CNPJ, conforme previsto no inciso II do art. 33 da Instrução Normativa RFB nº 1.470 de 30/05/2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 14311.720085/2014-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			SIDNEY CHELES NOVAES 68606036820</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.158.077/0001-07</p>  		</td>  	</tr>  </table>
+PROCESSO Nº: 14311.720085/2014-51
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 14311.720100/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MEGAKIT COMERCIO DE PRODUTOS ELETRONICOS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.225.300/0001-43</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: SIDNEY CHELES NOVAES 68606036820
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 14311.720100/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			BY LULUZINHA CONFECÇÕES DECORATIVAS LTDA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			03.083.496/0001-00</p>  		</td>  	</tr>  </table>
+CNPJ: 14.158.077/0001-07
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 14311.720116/2014-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MARILIA PEREIRA GONÇALVES CARDOSO 06381412810</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			11.879.872/0001-98</p>  		</td>  	</tr>  </table>
+PROCESSO Nº: 14311.720100/2014-61
+
+CONTRIBUINTE: MEGAKIT COMERCIO DE PRODUTOS ELETRONICOS LTDA - ME
+
+CNPJ: 09.225.300/0001-43
+
+PROCESSO Nº: 14311.720100/2014-61
+
+CONTRIBUINTE: BY LULUZINHA CONFECÇÕES DECORATIVAS LTDA ME
+
+CNPJ: 03.083.496/0001-00
+
+PROCESSO Nº: 14311.720116/2014-73
+
+CONTRIBUINTE: MARILIA PEREIRA GONÇALVES CARDOSO 06381412810
+
+CNPJ: 11.879.872/0001-98
 
 Data de cancelamento: efeitos a partir da data de inscrição.
 

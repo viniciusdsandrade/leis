@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53392/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53392/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53392"
-sha256_texto: "18b6ff0b3f7ec82a439978a60f3ecb7326b6822525544885c71eb744de7f52a7"
+sha256_texto: "94ea2311fea554f8c88c1b48badecbc5629d09655a891747b59c3b0360152fa9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 10, de 16 de junho de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação de Matrículas CEI das pessoas físicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>362700070001</p>  		</td>  		<td>  			<p>500102406905</p>  		</td>  		<td>  			<p>500102446909</p>  		</td>  		<td>  			<p>500100158709</p>  		</td>  		<td>  			<p>500102276307</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>362100251104</p>  		</td>  		<td>  			<p>361800061793</p>  		</td>  		<td>  			<p>442900084404</p>  		</td>  		<td>  			<p>362000153701</p>  		</td>  		<td>  			<p>362700075701</p>  		</td>  	</tr>  </table>
+| 362700070001 | 500102406905 | 500102446909 | 500100158709 | 500102276307 |
+| --- | --- | --- | --- | --- |
+| 362100251104 | 361800061793 | 442900084404 | 362000153701 | 362700075701 |

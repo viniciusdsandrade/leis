@@ -21,7 +21,12 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Montes Claros / MG</p></td>      <td rowspan="1" colspan="1"><p>24 a 26 de junho de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiânia / GO</p></td>      <td rowspan="1" colspan="1"><p>05 a 07 de julho de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palmas / TO</p></td>      <td rowspan="1" colspan="1"><p>07 a 09 de julho de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teresina / PI</p></td>      <td rowspan="1" colspan="1"><p>19 a 21 de julho de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Luis / MA</p></td>      <td rowspan="1" colspan="1"><p>21 a 23 de julho de 2021</p></td>     </tr>    </tbody>   </table>
+| Montes Claros / MG | 24 a 26 de junho de 2021 |
+| --- | --- |
+| Goiânia / GO | 05 a 07 de julho de 2021 |
+| Palmas / TO | 07 a 09 de julho de 2021 |
+| Teresina / PI | 19 a 21 de julho de 2021 |
+| São Luis / MA | 21 a 23 de julho de 2021 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

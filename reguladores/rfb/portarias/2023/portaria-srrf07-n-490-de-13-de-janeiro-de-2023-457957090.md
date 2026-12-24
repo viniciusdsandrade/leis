@@ -25,7 +25,24 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL, no uso das
 
 "ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DE ATENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONVERTER PROCESSO ELETRÔNICO EM DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISCORDAR DE COMPENSAÇÃO DE OFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBTER CÓPIA DE DECLARAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROTOCOLAR PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR CADASTRO DE PESSOA JURÍDICA (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITO OBJETO DE DECLARAÇÃO DE COMPENSAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE IMPOSTO DE RENDA (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A PROPRIEDADE TERRITORIAL RURAL (ITR)</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE OBRA (Sero)</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DECLARADOS EM DCTFWEB</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DECLARADOS EM GFIP</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DO EMPREGADOR DOMÉSTICO (ESOCIAL)</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DO SIMPLES NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DEMAIS DÉBITOS TRIBUTÁRIOS (DCTF E AUTOS DE INFRAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR PARCELAMENTO DE DÉBITOS DECLARADOS EM GFIP</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR PARCELAMENTO DE DEMAIS DÉBITOS</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO | HORÁRIO DE ATENDIMENTO |
+| --- | --- |
+| CONVERTER PROCESSO ELETRÔNICO EM DIGITAL | 7h às 19h |
+| DISCORDAR DE COMPENSAÇÃO DE OFÍCIO | 7h às 19h |
+| OBTER CÓPIA DE DECLARAÇÃO | 7h às 19h |
+| PROTOCOLAR PROCESSO | 7h às 19h |
+| REGULARIZAR CADASTRO DE PESSOA JURÍDICA (CNPJ) | 7h às 19h |
+| REGULARIZAR DÉBITO OBJETO DE DECLARAÇÃO DE COMPENSAÇÃO | 7h às 19h |
+| REGULARIZAR DÉBITOS DE IMPOSTO DE RENDA (IRPF) | 7h às 19h |
+| REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A PROPRIEDADE TERRITORIAL RURAL (ITR) | 7h às 19h |
+| REGULARIZAR DÉBITOS DE OBRA (Sero) | 7h às 19h |
+| REGULARIZAR DÉBITOS DECLARADOS EM DCTFWEB | 7h às 19h |
+| REGULARIZAR DÉBITOS DECLARADOS EM GFIP | 7h às 19h |
+| REGULARIZAR DÉBITOS DO EMPREGADOR DOMÉSTICO (ESOCIAL) | 7h às 19h |
+| REGULARIZAR DÉBITOS DO SIMPLES NACIONAL | 7h às 19h |
+| REGULARIZAR DEMAIS DÉBITOS TRIBUTÁRIOS (DCTF E AUTOS DE INFRAÇÃO) | 7h às 19h |
+| REGULARIZAR PARCELAMENTO DE DÉBITOS DECLARADOS EM GFIP | 7h às 19h |
+| REGULARIZAR PARCELAMENTO DE DEMAIS DÉBITOS | 7h às 19h |
 
 " (NR)
 

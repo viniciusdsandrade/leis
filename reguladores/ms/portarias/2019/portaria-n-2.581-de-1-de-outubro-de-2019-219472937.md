@@ -45,6 +45,293 @@ JOÃO GABBARDO DOS REIS
 
 MUNICÍPIOS CREDENCIADOS - GERÊNCIA DE ATENÇÃO BÁSICA
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>QUANTIDADE DE GERENTE</p></td></tr><tr><td><p>270470</p></td><td><p>AL</p></td><td><p>MARECHAL DEODORO</p></td><td><p>2</p></td></tr><tr><td><p>130390</p></td><td><p>AM</p></td><td><p>SÃO PAULO DE OLIVENÇA</p></td><td><p>1</p></td></tr><tr><td><p>130420</p></td><td><p>AM</p></td><td><p>TEFÉ</p></td><td><p>9</p></td></tr><tr><td><p>290110</p></td><td><p>BA</p></td><td><p>AMÉLIA RODRIGUES</p></td><td><p>3</p></td></tr><tr><td><p>291080</p></td><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>3</p></td></tr><tr><td><p>230425</p></td><td><p>CE</p></td><td><p>CRUZ</p></td><td><p>1</p></td></tr><tr><td><p>230523</p></td><td><p>CE</p></td><td><p>HORIZONTE</p></td><td><p>1</p></td></tr><tr><td><p>230610</p></td><td><p>CE</p></td><td><p>IRAUÇUBA</p></td><td><p>5</p></td></tr><tr><td><p>230680</p></td><td><p>CE</p></td><td><p>JAGUARIBARA</p></td><td><p>2</p></td></tr><tr><td><p>230700</p></td><td><p>CE</p></td><td><p>JAGUARUANA</p></td><td><p>6</p></td></tr><tr><td><p>231130</p></td><td><p>CE</p></td><td><p>QUIXADÁ</p></td><td><p>4</p></td></tr><tr><td><p>231290</p></td><td><p>CE</p></td><td><p>SOBRAL</p></td><td><p>2</p></td></tr><tr><td><p>520110</p></td><td><p>GO</p></td><td><p>ANÁPOLIS</p></td><td><p>12</p></td></tr><tr><td><p>521000</p></td><td><p>GO</p></td><td><p>INHUMAS</p></td><td><p>7</p></td></tr><tr><td><p>521190</p></td><td><p>GO</p></td><td><p>JATAÍ</p></td><td><p>2</p></td></tr><tr><td><p>521450</p></td><td><p>GO</p></td><td><p>NERÓPOLIS</p></td><td><p>3</p></td></tr><tr><td><p>310630</p></td><td><p>MG</p></td><td><p>BELO ORIENTE</p></td><td><p>3</p></td></tr><tr><td><p>310730</p></td><td><p>MG</p></td><td><p>BOCAIÚVA</p></td><td><p>1</p></td></tr><tr><td><p>311320</p></td><td><p>MG</p></td><td><p>CARANDAÍ</p></td><td><p>1</p></td></tr><tr><td><p>311360</p></td><td><p>MG</p></td><td><p>CAREAÇU</p></td><td><p>1</p></td></tr><tr><td><p>311880</p></td><td><p>MG</p></td><td><p>CORAÇÃO DE JESUS</p></td><td><p>5</p></td></tr><tr><td><p>312260</p></td><td><p>MG</p></td><td><p>DOM JOAQUIM</p></td><td><p>1</p></td></tr><tr><td><p>312400</p></td><td><p>MG</p></td><td><p>ERVÁLIA</p></td><td><p>2</p></td></tr><tr><td><p>312940</p></td><td><p>MG</p></td><td><p>IBERTIOGA</p></td><td><p>1</p></td></tr><tr><td><p>313240</p></td><td><p>MG</p></td><td><p>ITAJUBÁ</p></td><td><p>2</p></td></tr><tr><td><p>313270</p></td><td><p>MG</p></td><td><p>ITAMBACURI</p></td><td><p>1</p></td></tr><tr><td><p>313925</p></td><td><p>MG</p></td><td><p>MAMONAS</p></td><td><p>1</p></td></tr><tr><td><p>314330</p></td><td><p>MG</p></td><td><p>MONTES CLAROS</p></td><td><p>19</p></td></tr><tr><td><p>315100</p></td><td><p>MG</p></td><td><p>PIRANGUINHO</p></td><td><p>1</p></td></tr><tr><td><p>315180</p></td><td><p>MG</p></td><td><p>POÇOS DE CALDAS</p></td><td><p>2</p></td></tr><tr><td><p>315690</p></td><td><p>MG</p></td><td><p>SACRAMENTO</p></td><td><p>4</p></td></tr><tr><td><p>150170</p></td><td><p>PA</p></td><td><p>BRAGANÇA</p></td><td><p>8</p></td></tr><tr><td><p>250420</p></td><td><p>PB</p></td><td><p>CATINGUEIRA</p></td><td><p>1</p></td></tr><tr><td><p>250610</p></td><td><p>PB</p></td><td><p>FAGUNDES</p></td><td><p>2</p></td></tr><tr><td><p>251080</p></td><td><p>PB</p></td><td><p>PATOS</p></td><td><p>5</p></td></tr><tr><td><p>220005</p></td><td><p>PI</p></td><td><p>ACAUA</p></td><td><p>1</p></td></tr><tr><td><p>220010</p></td><td><p>PI</p></td><td><p>AGRICOLANDIA</p></td><td><p>1</p></td></tr><tr><td><p>220020</p></td><td><p>PI</p></td><td><p>AGUA BRANCA</p></td><td><p>1</p></td></tr><tr><td><p>220025</p></td><td><p>PI</p></td><td><p>ALAGOINHA DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220027</p></td><td><p>PI</p></td><td><p>ALEGRETE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220030</p></td><td><p>PI</p></td><td><p>ALTO LONGA</p></td><td><p>3</p></td></tr><tr><td><p>220040</p></td><td><p>PI</p></td><td><p>ALTOS</p></td><td><p>9</p></td></tr><tr><td><p>220045</p></td><td><p>PI</p></td><td><p>ALVORADA DO GURGUEIA</p></td><td><p>1</p></td></tr><tr><td><p>220050</p></td><td><p>PI</p></td><td><p>AMARANTE</p></td><td><p>4</p></td></tr><tr><td><p>220060</p></td><td><p>PI</p></td><td><p>ANGICAL DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220070</p></td><td><p>PI</p></td><td><p>ANISIO DE ABREU</p></td><td><p>2</p></td></tr><tr><td><p>220080</p></td><td><p>PI</p></td><td><p>ANTONIO ALMEIDA</p></td><td><p>1</p></td></tr><tr><td><p>220090</p></td><td><p>PI</p></td><td><p>AROAZES</p></td><td><p>1</p></td></tr><tr><td><p>220095</p></td><td><p>PI</p></td><td><p>AROEIRAS DO ITAIM</p></td><td><p>1</p></td></tr><tr><td><p>220100</p></td><td><p>PI</p></td><td><p>ARRAIAL</p></td><td><p>1</p></td></tr><tr><td><p>220105</p></td><td><p>PI</p></td><td><p>ASSUNCAO DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220110</p></td><td><p>PI</p></td><td><p>AVELINO LOPES</p></td><td><p>3</p></td></tr><tr><td><p>220115</p></td><td><p>PI</p></td><td><p>BAIXA GRANDE DO RIBEIRO</p></td><td><p>2</p></td></tr><tr><td><p>220117</p></td><td><p>PI</p></td><td><p>BARRA D'ALCANTARA</p></td><td><p>1</p></td></tr><tr><td><p>220120</p></td><td><p>PI</p></td><td><p>BARRAS</p></td><td><p>10</p></td></tr><tr><td><p>220130</p></td><td><p>PI</p></td><td><p>BARREIRAS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220140</p></td><td><p>PI</p></td><td><p>BARRO DURO</p></td><td><p>1</p></td></tr><tr><td><p>220150</p></td><td><p>PI</p></td><td><p>BATALHA</p></td><td><p>4</p></td></tr><tr><td><p>220155</p></td><td><p>PI</p></td><td><p>BELA VISTA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220157</p></td><td><p>PI</p></td><td><p>BELEM DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220160</p></td><td><p>PI</p></td><td><p>BENEDITINOS</p></td><td><p>2</p></td></tr><tr><td><p>220170</p></td><td><p>PI</p></td><td><p>BERTOLINIA</p></td><td><p>1</p></td></tr><tr><td><p>220173</p></td><td><p>PI</p></td><td><p>BETANIA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220177</p></td><td><p>PI</p></td><td><p>BOA HORA</p></td><td><p>1</p></td></tr><tr><td><p>220180</p></td><td><p>PI</p></td><td><p>BOCAINA</p></td><td><p>1</p></td></tr><tr><td><p>220190</p></td><td><p>PI</p></td><td><p>BOM JESUS</p></td><td><p>6</p></td></tr><tr><td><p>220194</p></td><td><p>PI</p></td><td><p>BOQUEIRAO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220196</p></td><td><p>PI</p></td><td><p>BRASILEIRA</p></td><td><p>2</p></td></tr><tr><td><p>220198</p></td><td><p>PI</p></td><td><p>BREJO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220200</p></td><td><p>PI</p></td><td><p>BURITI DOS LOPES</p></td><td><p>4</p></td></tr><tr><td><p>220202</p></td><td><p>PI</p></td><td><p>BURITI DOS MONTES</p></td><td><p>1</p></td></tr><tr><td><p>220205</p></td><td><p>PI</p></td><td><p>CABECEIRAS DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220207</p></td><td><p>PI</p></td><td><p>CAJAZEIRAS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220208</p></td><td><p>PI</p></td><td><p>CAJUEIRO DA PRAIA</p></td><td><p>2</p></td></tr><tr><td><p>220209</p></td><td><p>PI</p></td><td><p>CALDEIRAO GRANDE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220210</p></td><td><p>PI</p></td><td><p>CAMPINAS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220211</p></td><td><p>PI</p></td><td><p>CAMPO ALEGRE DO FIDALGO</p></td><td><p>1</p></td></tr><tr><td><p>220213</p></td><td><p>PI</p></td><td><p>CAMPO GRANDE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220217</p></td><td><p>PI</p></td><td><p>CAMPO LARGO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220220</p></td><td><p>PI</p></td><td><p>CAMPO MAIOR</p></td><td><p>10</p></td></tr><tr><td><p>220225</p></td><td><p>PI</p></td><td><p>CANAVIEIRA</p></td><td><p>1</p></td></tr><tr><td><p>220230</p></td><td><p>PI</p></td><td><p>CANTO DO BURITI</p></td><td><p>5</p></td></tr><tr><td><p>220240</p></td><td><p>PI</p></td><td><p>CAPITAO DE CAMPOS</p></td><td><p>2</p></td></tr><tr><td><p>220245</p></td><td><p>PI</p></td><td><p>CAPITAO GERVASIO OLIVEIRA</p></td><td><p>1</p></td></tr><tr><td><p>220250</p></td><td><p>PI</p></td><td><p>CARACOL</p></td><td><p>2</p></td></tr><tr><td><p>220253</p></td><td><p>PI</p></td><td><p>CARAUBAS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220255</p></td><td><p>PI</p></td><td><p>CARIDADE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220260</p></td><td><p>PI</p></td><td><p>CASTELO DO PIAUI</p></td><td><p>4</p></td></tr><tr><td><p>220265</p></td><td><p>PI</p></td><td><p>CAXINGO</p></td><td><p>1</p></td></tr><tr><td><p>220270</p></td><td><p>PI</p></td><td><p>COCAL</p></td><td><p>5</p></td></tr><tr><td><p>220271</p></td><td><p>PI</p></td><td><p>COCAL DE TELHA</p></td><td><p>1</p></td></tr><tr><td><p>220272</p></td><td><p>PI</p></td><td><p>COCAL DOS ALVES</p></td><td><p>1</p></td></tr><tr><td><p>220273</p></td><td><p>PI</p></td><td><p>COIVARAS</p></td><td><p>1</p></td></tr><tr><td><p>220275</p></td><td><p>PI</p></td><td><p>COLONIA DO GURGUEIA</p></td><td><p>1</p></td></tr><tr><td><p>220277</p></td><td><p>PI</p></td><td><p>COLONIA DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220280</p></td><td><p>PI</p></td><td><p>CONCEICAO DO CANINDE</p></td><td><p>1</p></td></tr><tr><td><p>220285</p></td><td><p>PI</p></td><td><p>CORONEL JOSE DIAS</p></td><td><p>1</p></td></tr><tr><td><p>220290</p></td><td><p>PI</p></td><td><p>CORRENTE</p></td><td><p>6</p></td></tr><tr><td><p>220300</p></td><td><p>PI</p></td><td><p>CRISTALANDIA DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220310</p></td><td><p>PI</p></td><td><p>CRISTINO CASTRO</p></td><td><p>2</p></td></tr><tr><td><p>220320</p></td><td><p>PI</p></td><td><p>CURIMATA</p></td><td><p>2</p></td></tr><tr><td><p>220323</p></td><td><p>PI</p></td><td><p>CURRAIS</p></td><td><p>1</p></td></tr><tr><td><p>220327</p></td><td><p>PI</p></td><td><p>CURRAL NOVO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220325</p></td><td><p>PI</p></td><td><p>CURRALINHOS</p></td><td><p>1</p></td></tr><tr><td><p>220330</p></td><td><p>PI</p></td><td><p>DEMERVAL LOBAO</p></td><td><p>3</p></td></tr><tr><td><p>220335</p></td><td><p>PI</p></td><td><p>DIRCEU ARCOVERDE</p></td><td><p>1</p></td></tr><tr><td><p>220340</p></td><td><p>PI</p></td><td><p>DOM EXPEDITO LOPES</p></td><td><p>1</p></td></tr><tr><td><p>220345</p></td><td><p>PI</p></td><td><p>DOM INOCENCIO</p></td><td><p>1</p></td></tr><tr><td><p>220342</p></td><td><p>PI</p></td><td><p>DOMINGOS MOURAO</p></td><td><p>1</p></td></tr><tr><td><p>220350</p></td><td><p>PI</p></td><td><p>ELESBAO VELOSO</p></td><td><p>3</p></td></tr><tr><td><p>220360</p></td><td><p>PI</p></td><td><p>ELISEU MARTINS</p></td><td><p>1</p></td></tr><tr><td><p>220370</p></td><td><p>PI</p></td><td><p>ESPERANTINA</p></td><td><p>4</p></td></tr><tr><td><p>220375</p></td><td><p>PI</p></td><td><p>FARTURA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220380</p></td><td><p>PI</p></td><td><p>FLORES DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220385</p></td><td><p>PI</p></td><td><p>FLORESTA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220390</p></td><td><p>PI</p></td><td><p>FLORIANO</p></td><td><p>12</p></td></tr><tr><td><p>220400</p></td><td><p>PI</p></td><td><p>FRANCINOPOLIS</p></td><td><p>1</p></td></tr><tr><td><p>220410</p></td><td><p>PI</p></td><td><p>FRANCISCO AYRES</p></td><td><p>1</p></td></tr><tr><td><p>220415</p></td><td><p>PI</p></td><td><p>FRANCISCO MACEDO</p></td><td><p>1</p></td></tr><tr><td><p>220420</p></td><td><p>PI</p></td><td><p>FRANCISCO SANTOS</p></td><td><p>2</p></td></tr><tr><td><p>220430</p></td><td><p>PI</p></td><td><p>FRONTEIRAS</p></td><td><p>3</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | QUANTIDADE DE GERENTE |
+| --- | --- | --- | --- |
+| 270470 | AL | MARECHAL DEODORO | 2 |
+| 130390 | AM | SÃO PAULO DE OLIVENÇA | 1 |
+| 130420 | AM | TEFÉ | 9 |
+| 290110 | BA | AMÉLIA RODRIGUES | 3 |
+| 291080 | BA | FEIRA DE SANTANA | 3 |
+| 230425 | CE | CRUZ | 1 |
+| 230523 | CE | HORIZONTE | 1 |
+| 230610 | CE | IRAUÇUBA | 5 |
+| 230680 | CE | JAGUARIBARA | 2 |
+| 230700 | CE | JAGUARUANA | 6 |
+| 231130 | CE | QUIXADÁ | 4 |
+| 231290 | CE | SOBRAL | 2 |
+| 520110 | GO | ANÁPOLIS | 12 |
+| 521000 | GO | INHUMAS | 7 |
+| 521190 | GO | JATAÍ | 2 |
+| 521450 | GO | NERÓPOLIS | 3 |
+| 310630 | MG | BELO ORIENTE | 3 |
+| 310730 | MG | BOCAIÚVA | 1 |
+| 311320 | MG | CARANDAÍ | 1 |
+| 311360 | MG | CAREAÇU | 1 |
+| 311880 | MG | CORAÇÃO DE JESUS | 5 |
+| 312260 | MG | DOM JOAQUIM | 1 |
+| 312400 | MG | ERVÁLIA | 2 |
+| 312940 | MG | IBERTIOGA | 1 |
+| 313240 | MG | ITAJUBÁ | 2 |
+| 313270 | MG | ITAMBACURI | 1 |
+| 313925 | MG | MAMONAS | 1 |
+| 314330 | MG | MONTES CLAROS | 19 |
+| 315100 | MG | PIRANGUINHO | 1 |
+| 315180 | MG | POÇOS DE CALDAS | 2 |
+| 315690 | MG | SACRAMENTO | 4 |
+| 150170 | PA | BRAGANÇA | 8 |
+| 250420 | PB | CATINGUEIRA | 1 |
+| 250610 | PB | FAGUNDES | 2 |
+| 251080 | PB | PATOS | 5 |
+| 220005 | PI | ACAUA | 1 |
+| 220010 | PI | AGRICOLANDIA | 1 |
+| 220020 | PI | AGUA BRANCA | 1 |
+| 220025 | PI | ALAGOINHA DO PIAUI | 2 |
+| 220027 | PI | ALEGRETE DO PIAUI | 1 |
+| 220030 | PI | ALTO LONGA | 3 |
+| 220040 | PI | ALTOS | 9 |
+| 220045 | PI | ALVORADA DO GURGUEIA | 1 |
+| 220050 | PI | AMARANTE | 4 |
+| 220060 | PI | ANGICAL DO PIAUI | 1 |
+| 220070 | PI | ANISIO DE ABREU | 2 |
+| 220080 | PI | ANTONIO ALMEIDA | 1 |
+| 220090 | PI | AROAZES | 1 |
+| 220095 | PI | AROEIRAS DO ITAIM | 1 |
+| 220100 | PI | ARRAIAL | 1 |
+| 220105 | PI | ASSUNCAO DO PIAUI | 2 |
+| 220110 | PI | AVELINO LOPES | 3 |
+| 220115 | PI | BAIXA GRANDE DO RIBEIRO | 2 |
+| 220117 | PI | BARRA D'ALCANTARA | 1 |
+| 220120 | PI | BARRAS | 10 |
+| 220130 | PI | BARREIRAS DO PIAUI | 1 |
+| 220140 | PI | BARRO DURO | 1 |
+| 220150 | PI | BATALHA | 4 |
+| 220155 | PI | BELA VISTA DO PIAUI | 1 |
+| 220157 | PI | BELEM DO PIAUI | 1 |
+| 220160 | PI | BENEDITINOS | 2 |
+| 220170 | PI | BERTOLINIA | 1 |
+| 220173 | PI | BETANIA DO PIAUI | 1 |
+| 220177 | PI | BOA HORA | 1 |
+| 220180 | PI | BOCAINA | 1 |
+| 220190 | PI | BOM JESUS | 6 |
+| 220194 | PI | BOQUEIRAO DO PIAUI | 1 |
+| 220196 | PI | BRASILEIRA | 2 |
+| 220198 | PI | BREJO DO PIAUI | 1 |
+| 220200 | PI | BURITI DOS LOPES | 4 |
+| 220202 | PI | BURITI DOS MONTES | 1 |
+| 220205 | PI | CABECEIRAS DO PIAUI | 2 |
+| 220207 | PI | CAJAZEIRAS DO PIAUI | 1 |
+| 220208 | PI | CAJUEIRO DA PRAIA | 2 |
+| 220209 | PI | CALDEIRAO GRANDE DO PIAUI | 1 |
+| 220210 | PI | CAMPINAS DO PIAUI | 1 |
+| 220211 | PI | CAMPO ALEGRE DO FIDALGO | 1 |
+| 220213 | PI | CAMPO GRANDE DO PIAUI | 1 |
+| 220217 | PI | CAMPO LARGO DO PIAUI | 1 |
+| 220220 | PI | CAMPO MAIOR | 10 |
+| 220225 | PI | CANAVIEIRA | 1 |
+| 220230 | PI | CANTO DO BURITI | 5 |
+| 220240 | PI | CAPITAO DE CAMPOS | 2 |
+| 220245 | PI | CAPITAO GERVASIO OLIVEIRA | 1 |
+| 220250 | PI | CARACOL | 2 |
+| 220253 | PI | CARAUBAS DO PIAUI | 1 |
+| 220255 | PI | CARIDADE DO PIAUI | 1 |
+| 220260 | PI | CASTELO DO PIAUI | 4 |
+| 220265 | PI | CAXINGO | 1 |
+| 220270 | PI | COCAL | 5 |
+| 220271 | PI | COCAL DE TELHA | 1 |
+| 220272 | PI | COCAL DOS ALVES | 1 |
+| 220273 | PI | COIVARAS | 1 |
+| 220275 | PI | COLONIA DO GURGUEIA | 1 |
+| 220277 | PI | COLONIA DO PIAUI | 2 |
+| 220280 | PI | CONCEICAO DO CANINDE | 1 |
+| 220285 | PI | CORONEL JOSE DIAS | 1 |
+| 220290 | PI | CORRENTE | 6 |
+| 220300 | PI | CRISTALANDIA DO PIAUI | 2 |
+| 220310 | PI | CRISTINO CASTRO | 2 |
+| 220320 | PI | CURIMATA | 2 |
+| 220323 | PI | CURRAIS | 1 |
+| 220327 | PI | CURRAL NOVO DO PIAUI | 1 |
+| 220325 | PI | CURRALINHOS | 1 |
+| 220330 | PI | DEMERVAL LOBAO | 3 |
+| 220335 | PI | DIRCEU ARCOVERDE | 1 |
+| 220340 | PI | DOM EXPEDITO LOPES | 1 |
+| 220345 | PI | DOM INOCENCIO | 1 |
+| 220342 | PI | DOMINGOS MOURAO | 1 |
+| 220350 | PI | ELESBAO VELOSO | 3 |
+| 220360 | PI | ELISEU MARTINS | 1 |
+| 220370 | PI | ESPERANTINA | 4 |
+| 220375 | PI | FARTURA DO PIAUI | 1 |
+| 220380 | PI | FLORES DO PIAUI | 1 |
+| 220385 | PI | FLORESTA DO PIAUI | 1 |
+| 220390 | PI | FLORIANO | 12 |
+| 220400 | PI | FRANCINOPOLIS | 1 |
+| 220410 | PI | FRANCISCO AYRES | 1 |
+| 220415 | PI | FRANCISCO MACEDO | 1 |
+| 220420 | PI | FRANCISCO SANTOS | 2 |
+| 220430 | PI | FRONTEIRAS | 3 |
 
-<table><tr></tr><tr><td><p>220435</p></td><td><p>PI</p></td><td><p>GEMINIANO</p></td><td><p>1</p></td></tr><tr><td><p>220440</p></td><td><p>PI</p></td><td><p>GILBUES</p></td><td><p>2</p></td></tr><tr><td><p>220450</p></td><td><p>PI</p></td><td><p>GUADALUPE</p></td><td><p>2</p></td></tr><tr><td><p>220455</p></td><td><p>PI</p></td><td><p>GUARIBAS</p></td><td><p>1</p></td></tr><tr><td><p>220460</p></td><td><p>PI</p></td><td><p>HUGO NAPOLEAO</p></td><td><p>1</p></td></tr><tr><td><p>220465</p></td><td><p>PI</p></td><td><p>ILHA GRANDE</p></td><td><p>2</p></td></tr><tr><td><p>220470</p></td><td><p>PI</p></td><td><p>INHUMA</p></td><td><p>3</p></td></tr><tr><td><p>220480</p></td><td><p>PI</p></td><td><p>IPIRANGA DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220490</p></td><td><p>PI</p></td><td><p>ISAIAS COELHO</p></td><td><p>2</p></td></tr><tr><td><p>220500</p></td><td><p>PI</p></td><td><p>ITAINOPOLIS</p></td><td><p>3</p></td></tr><tr><td><p>220510</p></td><td><p>PI</p></td><td><p>ITAUEIRA</p></td><td><p>2</p></td></tr><tr><td><p>220515</p></td><td><p>PI</p></td><td><p>JACOBINA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220520</p></td><td><p>PI</p></td><td><p>JAICOS</p></td><td><p>4</p></td></tr><tr><td><p>220525</p></td><td><p>PI</p></td><td><p>JARDIM DO MULATO</p></td><td><p>1</p></td></tr><tr><td><p>220527</p></td><td><p>PI</p></td><td><p>JATOBA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220530</p></td><td><p>PI</p></td><td><p>JERUMENHA</p></td><td><p>1</p></td></tr><tr><td><p>220535</p></td><td><p>PI</p></td><td><p>JOAO COSTA</p></td><td><p>1</p></td></tr><tr><td><p>220540</p></td><td><p>PI</p></td><td><p>JOAQUIM PIRES</p></td><td><p>3</p></td></tr><tr><td><p>220545</p></td><td><p>PI</p></td><td><p>JOCA MARQUES</p></td><td><p>1</p></td></tr><tr><td><p>220550</p></td><td><p>PI</p></td><td><p>JOSE DE FREITAS</p></td><td><p>9</p></td></tr><tr><td><p>220551</p></td><td><p>PI</p></td><td><p>JUAZEIRO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220552</p></td><td><p>PI</p></td><td><p>JULIO BORGES</p></td><td><p>1</p></td></tr><tr><td><p>220553</p></td><td><p>PI</p></td><td><p>JUREMA</p></td><td><p>1</p></td></tr><tr><td><p>220555</p></td><td><p>PI</p></td><td><p>LAGOA ALEGRE</p></td><td><p>2</p></td></tr><tr><td><p>220557</p></td><td><p>PI</p></td><td><p>LAGOA DE SAO FRANCISCO</p></td><td><p>1</p></td></tr><tr><td><p>220556</p></td><td><p>PI</p></td><td><p>LAGOA DO BARRO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220558</p></td><td><p>PI</p></td><td><p>LAGOA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220559</p></td><td><p>PI</p></td><td><p>LAGOA DO SITIO</p></td><td><p>1</p></td></tr><tr><td><p>220554</p></td><td><p>PI</p></td><td><p>LAGOINHA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220560</p></td><td><p>PI</p></td><td><p>LANDRI SALES</p></td><td><p>1</p></td></tr><tr><td><p>220570</p></td><td><p>PI</p></td><td><p>LUIS CORREIA</p></td><td><p>7</p></td></tr><tr><td><p>220580</p></td><td><p>PI</p></td><td><p>LUZILANDIA</p></td><td><p>6</p></td></tr><tr><td><p>220585</p></td><td><p>PI</p></td><td><p>MADEIRO</p></td><td><p>2</p></td></tr><tr><td><p>220590</p></td><td><p>PI</p></td><td><p>MANOEL EMIDIO</p></td><td><p>1</p></td></tr><tr><td><p>220595</p></td><td><p>PI</p></td><td><p>MARCOLANDIA</p></td><td><p>2</p></td></tr><tr><td><p>220600</p></td><td><p>PI</p></td><td><p>MARCOS PARENTE</p></td><td><p>1</p></td></tr><tr><td><p>220605</p></td><td><p>PI</p></td><td><p>MASSAPE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220610</p></td><td><p>PI</p></td><td><p>MATIAS OLIMPIO</p></td><td><p>2</p></td></tr><tr><td><p>220620</p></td><td><p>PI</p></td><td><p>MIGUEL ALVES</p></td><td><p>7</p></td></tr><tr><td><p>220630</p></td><td><p>PI</p></td><td><p>MIGUEL LEAO</p></td><td><p>1</p></td></tr><tr><td><p>220635</p></td><td><p>PI</p></td><td><p>MILTON BRANDAO</p></td><td><p>1</p></td></tr><tr><td><p>220640</p></td><td><p>PI</p></td><td><p>MONSENHOR GIL</p></td><td><p>2</p></td></tr><tr><td><p>220650</p></td><td><p>PI</p></td><td><p>MONSENHOR HIPOLITO</p></td><td><p>2</p></td></tr><tr><td><p>220660</p></td><td><p>PI</p></td><td><p>MONTE ALEGRE DO PIAUI</p></td><td><p>2</p></td></tr><tr><td><p>220665</p></td><td><p>PI</p></td><td><p>MORRO CABECA NO TEMPO</p></td><td><p>1</p></td></tr><tr><td><p>220667</p></td><td><p>PI</p></td><td><p>MORRO DO CHAPEU DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220669</p></td><td><p>PI</p></td><td><p>MURICI DOS PORTELAS</p></td><td><p>2</p></td></tr><tr><td><p>220670</p></td><td><p>PI</p></td><td><p>NAZARE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220672</p></td><td><p>PI</p></td><td><p>NAZARIA</p></td><td><p>2</p></td></tr><tr><td><p>220675</p></td><td><p>PI</p></td><td><p>NOSSA SENHORA DE NAZARE</p></td><td><p>1</p></td></tr><tr><td><p>220680</p></td><td><p>PI</p></td><td><p>NOSSA SENHORA DOS REMEDIOS</p></td><td><p>2</p></td></tr><tr><td><p>220795</p></td><td><p>PI</p></td><td><p>NOVA SANTA RITA</p></td><td><p>1</p></td></tr><tr><td><p>220690</p></td><td><p>PI</p></td><td><p>NOVO ORIENTE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220695</p></td><td><p>PI</p></td><td><p>NOVO SANTO ANTONIO</p></td><td><p>1</p></td></tr><tr><td><p>220700</p></td><td><p>PI</p></td><td><p>OEIRAS</p></td><td><p>5</p></td></tr><tr><td><p>220710</p></td><td><p>PI</p></td><td><p>OLHO D'AGUA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220720</p></td><td><p>PI</p></td><td><p>PADRE MARCOS</p></td><td><p>1</p></td></tr><tr><td><p>220730</p></td><td><p>PI</p></td><td><p>PAES LANDIM</p></td><td><p>1</p></td></tr><tr><td><p>220735</p></td><td><p>PI</p></td><td><p>PAJEU DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220740</p></td><td><p>PI</p></td><td><p>PALMEIRA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220750</p></td><td><p>PI</p></td><td><p>PALMEIRAIS</p></td><td><p>3</p></td></tr><tr><td><p>220755</p></td><td><p>PI</p></td><td><p>PAQUETA</p></td><td><p>1</p></td></tr><tr><td><p>220760</p></td><td><p>PI</p></td><td><p>PARNAGUA</p></td><td><p>2</p></td></tr><tr><td><p>220770</p></td><td><p>PI</p></td><td><p>PARNAIBA</p></td><td><p>16</p></td></tr><tr><td><p>220775</p></td><td><p>PI</p></td><td><p>PASSAGEM FRANCA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220777</p></td><td><p>PI</p></td><td><p>PATOS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220779</p></td><td><p>PI</p></td><td><p>PAU D'ARCO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220780</p></td><td><p>PI</p></td><td><p>PAULISTANA</p></td><td><p>5</p></td></tr><tr><td><p>220785</p></td><td><p>PI</p></td><td><p>PAVUSSU</p></td><td><p>1</p></td></tr><tr><td><p>220790</p></td><td><p>PI</p></td><td><p>PEDRO II</p></td><td><p>7</p></td></tr><tr><td><p>220793</p></td><td><p>PI</p></td><td><p>PEDRO LAURENTINO</p></td><td><p>1</p></td></tr><tr><td><p>220800</p></td><td><p>PI</p></td><td><p>PICOS</p></td><td><p>18</p></td></tr><tr><td><p>220810</p></td><td><p>PI</p></td><td><p>PIMENTEIRAS</p></td><td><p>3</p></td></tr><tr><td><p>220820</p></td><td><p>PI</p></td><td><p>PIO IX</p></td><td><p>3</p></td></tr><tr><td><p>220830</p></td><td><p>PI</p></td><td><p>PIRACURUCA</p></td><td><p>6</p></td></tr><tr><td><p>220840</p></td><td><p>PI</p></td><td><p>PIRIPIRI</p></td><td><p>12</p></td></tr><tr><td><p>220850</p></td><td><p>PI</p></td><td><p>PORTO</p></td><td><p>3</p></td></tr><tr><td><p>220855</p></td><td><p>PI</p></td><td><p>PORTO ALEGRE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220860</p></td><td><p>PI</p></td><td><p>PRATA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220865</p></td><td><p>PI</p></td><td><p>QUEIMADA NOVA</p></td><td><p>2</p></td></tr><tr><td><p>220870</p></td><td><p>PI</p></td><td><p>REDENCAO DO GURGUEIA</p></td><td><p>2</p></td></tr><tr><td><p>220880</p></td><td><p>PI</p></td><td><p>REGENERACAO</p></td><td><p>4</p></td></tr><tr><td><p>220885</p></td><td><p>PI</p></td><td><p>RIACHO FRIO</p></td><td><p>1</p></td></tr><tr><td><p>220887</p></td><td><p>PI</p></td><td><p>RIBEIRA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220890</p></td><td><p>PI</p></td><td><p>RIBEIRO GONCALVES</p></td><td><p>2</p></td></tr><tr><td><p>220900</p></td><td><p>PI</p></td><td><p>RIO GRANDE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220910</p></td><td><p>PI</p></td><td><p>SANTA CRUZ DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220915</p></td><td><p>PI</p></td><td><p>SANTA CRUZ DOS MILAGRES</p></td><td><p>1</p></td></tr><tr><td><p>220920</p></td><td><p>PI</p></td><td><p>SANTA FILOMENA</p></td><td><p>1</p></td></tr><tr><td><p>220930</p></td><td><p>PI</p></td><td><p>SANTA LUZ</p></td><td><p>1</p></td></tr><tr><td><p>220937</p></td><td><p>PI</p></td><td><p>SANTA ROSA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220935</p></td><td><p>PI</p></td><td><p>SANTANA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220940</p></td><td><p>PI</p></td><td><p>SANTO ANTONIO DE LISBOA</p></td><td><p>1</p></td></tr><tr><td><p>220945</p></td><td><p>PI</p></td><td><p>SANTO ANTONIO DOS MILAGRES</p></td><td><p>1</p></td></tr><tr><td><p>220950</p></td><td><p>PI</p></td><td><p>SANTO INACIO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220955</p></td><td><p>PI</p></td><td><p>SAO BRAZ DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220960</p></td><td><p>PI</p></td><td><p>SAO FELIX DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220965</p></td><td><p>PI</p></td><td><p>SAO FRANCISCO DE ASSIS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220970</p></td><td><p>PI</p></td><td><p>SAO FRANCISCO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220975</p></td><td><p>PI</p></td><td><p>SAO GONCALO DO GURGUEIA</p></td><td><p>1</p></td></tr><tr><td><p>220980</p></td><td><p>PI</p></td><td><p>SAO GONCALO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>220985</p></td><td><p>PI</p></td><td><p>SAO JOAO DA CANABRAVA</p></td><td><p>1</p></td></tr><tr><td><p>220987</p></td><td><p>PI</p></td><td><p>SAO JOAO DA FRONTEIRA</p></td><td><p>1</p></td></tr><tr><td><p>220990</p></td><td><p>PI</p></td><td><p>SAO JOAO DA SERRA</p></td><td><p>1</p></td></tr><tr><td><p>220995</p></td><td><p>PI</p></td><td><p>SAO JOAO DA VARJOTA</p></td><td><p>1</p></td></tr><tr><td><p>220997</p></td><td><p>PI</p></td><td><p>SAO JOAO DO ARRAIAL</p></td><td><p>2</p></td></tr><tr><td><p>221000</p></td><td><p>PI</p></td><td><p>SAO JOAO DO PIAUI</p></td><td><p>5</p></td></tr><tr><td><p>221005</p></td><td><p>PI</p></td><td><p>SAO JOSE DO DIVINO</p></td><td><p>1</p></td></tr><tr><td><p>221010</p></td><td><p>PI</p></td><td><p>SAO JOSE DO PEIXE</p></td><td><p>1</p></td></tr><tr><td><p>221020</p></td><td><p>PI</p></td><td><p>SAO JOSE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221030</p></td><td><p>PI</p></td><td><p>SAO JULIAO</p></td><td><p>1</p></td></tr><tr><td><p>221035</p></td><td><p>PI</p></td><td><p>SAO LOURENCO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221037</p></td><td><p>PI</p></td><td><p>SAO LUIS DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221038</p></td><td><p>PI</p></td><td><p>SAO MIGUEL DA BAIXA GRANDE</p></td><td><p>1</p></td></tr><tr><td><p>221039</p></td><td><p>PI</p></td><td><p>SAO MIGUEL DO FIDALGO</p></td><td><p>1</p></td></tr><tr><td><p>221040</p></td><td><p>PI</p></td><td><p>SAO MIGUEL DO TAPUIO</p></td><td><p>3</p></td></tr><tr><td><p>221050</p></td><td><p>PI</p></td><td><p>SAO PEDRO DO PIAUI</p></td><td><p>3</p></td></tr><tr><td><p>221060</p></td><td><p>PI</p></td><td><p>SAO RAIMUNDO NONATO</p></td><td><p>6</p></td></tr><tr><td><p>221062</p></td><td><p>PI</p></td><td><p>SEBASTIAO BARROS</p></td><td><p>1</p></td></tr><tr><td><p>221063</p></td><td><p>PI</p></td><td><p>SEBASTIAO LEAL</p></td><td><p>1</p></td></tr><tr><td><p>221065</p></td><td><p>PI</p></td><td><p>SIGEFREDO PACHECO</p></td><td><p>2</p></td></tr><tr><td><p>221070</p></td><td><p>PI</p></td><td><p>SIMOES</p></td><td><p>3</p></td></tr><tr><td><p>221080</p></td><td><p>PI</p></td><td><p>SIMPLICIO MENDES</p></td><td><p>3</p></td></tr><tr><td><p>221090</p></td><td><p>PI</p></td><td><p>SOCORRO DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221093</p></td><td><p>PI</p></td><td><p>SUSSUAPARA</p></td><td><p>1</p></td></tr><tr><td><p>221095</p></td><td><p>PI</p></td><td><p>TAMBORIL DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221097</p></td><td><p>PI</p></td><td><p>TANQUE DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221100</p></td><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>127</p></td></tr><tr><td><p>221110</p></td><td><p>PI</p></td><td><p>UNIAO</p></td><td><p>6</p></td></tr><tr><td><p>221120</p></td><td><p>PI</p></td><td><p>URUCUI</p></td><td><p>4</p></td></tr><tr><td><p>221130</p></td><td><p>PI</p></td><td><p>VALENCA DO PIAUI</p></td><td><p>5</p></td></tr><tr><td><p>221135</p></td><td><p>PI</p></td><td><p>VARZEA BRANCA</p></td><td><p>1</p></td></tr><tr><td><p>221140</p></td><td><p>PI</p></td><td><p>VARZEA GRANDE</p></td><td><p>1</p></td></tr><tr><td><p>221150</p></td><td><p>PI</p></td><td><p>VERA MENDES</p></td><td><p>1</p></td></tr><tr><td><p>221160</p></td><td><p>PI</p></td><td><p>VILA NOVA DO PIAUI</p></td><td><p>1</p></td></tr><tr><td><p>221170</p></td><td><p>PI</p></td><td><p>WALL FERRAZ</p></td><td><p>1</p></td></tr><tr><td><p>410480</p></td><td><p>PR</p></td><td><p>CASCAVEL</p></td><td><p>3</p></td></tr><tr><td><p>411520</p></td><td><p>PR</p></td><td><p>MARINGÁ</p></td><td><p>12</p></td></tr><tr><td><p>411800</p></td><td><p>PR</p></td><td><p>PARAÍSO DO NORTE</p></td><td><p>2</p></td></tr><tr><td><p>412650</p></td><td><p>PR</p></td><td><p>SERTANÓPOLIS</p></td><td><p>2</p></td></tr><tr><td><p>412770</p></td><td><p>PR</p></td><td><p>TOLEDO</p></td><td><p>1</p></td></tr><tr><td><p>330390</p></td><td><p>RJ</p></td><td><p>PETRÓPOLIS</p></td><td><p>2</p></td></tr><tr><td><p>110011</p></td><td><p>RO</p></td><td><p>JARU</p></td><td><p>3</p></td></tr><tr><td><p>430160</p></td><td><p>RS</p></td><td><p>BAGÉ</p></td><td><p>12</p></td></tr><tr><td><p>430590</p></td><td><p>RS</p></td><td><p>CORONEL BICACO</p></td><td><p>1</p></td></tr><tr><td><p>430673</p></td><td><p>RS</p></td><td><p>DOUTOR MAURÍCIO CARDOSO</p></td><td><p>1</p></td></tr><tr><td><p>431405</p></td><td><p>RS</p></td><td><p>PAROBÉ</p></td><td><p>1</p></td></tr><tr><td><p>431440</p></td><td><p>RS</p></td><td><p>PELOTAS</p></td><td><p>9</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>50</p></td></tr><tr><td><p>420290</p></td><td><p>SC</p></td><td><p>BRUSQUE</p></td><td><p>3</p></td></tr><tr><td><p>420310</p></td><td><p>SC</p></td><td><p>CAIBI</p></td><td><p>1</p></td></tr><tr><td><p>420820</p></td><td><p>SC</p></td><td><p>ITAJAÍ</p></td><td><p>7</p></td></tr><tr><td><p>420990</p></td><td><p>SC</p></td><td><p>LONTRAS</p></td><td><p>1</p></td></tr><tr><td><p>421030</p></td><td><p>SC</p></td><td><p>MAJOR VIEIRA</p></td><td><p>1</p></td></tr><tr><td><p>421270</p></td><td><p>SC</p></td><td><p>PETROLÂNDIA</p></td><td><p>1</p></td></tr><tr><td><p>350950</p></td><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>66</p></td></tr><tr><td><p>351510</p></td><td><p>SP</p></td><td><p>EMBU-GUAÇU</p></td><td><p>4</p></td></tr><tr><td><p>353325</p></td><td><p>SP</p></td><td><p>NOVAIS</p></td><td><p>1</p></td></tr><tr><td><p>353660</p></td><td><p>SP</p></td><td><p>PAULO DE FARIA</p></td><td><p>1</p></td></tr><tr><td><p>354880</p></td><td><p>SP</p></td><td><p>SÃO CAETANO DO SUL</p></td><td><p>6</p></td></tr><tr><td><p>354980</p></td><td><p>SP</p></td><td><p>SÃO JOSÉ DO RIO PRETO</p></td><td><p>20</p></td></tr><tr><td><p>170040</p></td><td><p>TO</p></td><td><p>ALMAS</p></td><td><p>1</p></td></tr><tr><td><p>170215</p></td><td><p>TO</p></td><td><p>ARAGUANÃ</p></td><td><p>1</p></td></tr><tr><td><p>172100</p></td><td><p>TO</p></td><td><p>PALMAS</p></td><td><p>34</p></td></tr><tr><td><p>TOTAL</p></td><td><p>285</p></td><td><p>972</p></td></tr></table>
+| 220435 | PI | GEMINIANO | 1 |
+| --- | --- | --- | --- |
+| 220440 | PI | GILBUES | 2 |
+| 220450 | PI | GUADALUPE | 2 |
+| 220455 | PI | GUARIBAS | 1 |
+| 220460 | PI | HUGO NAPOLEAO | 1 |
+| 220465 | PI | ILHA GRANDE | 2 |
+| 220470 | PI | INHUMA | 3 |
+| 220480 | PI | IPIRANGA DO PIAUI | 2 |
+| 220490 | PI | ISAIAS COELHO | 2 |
+| 220500 | PI | ITAINOPOLIS | 3 |
+| 220510 | PI | ITAUEIRA | 2 |
+| 220515 | PI | JACOBINA DO PIAUI | 1 |
+| 220520 | PI | JAICOS | 4 |
+| 220525 | PI | JARDIM DO MULATO | 1 |
+| 220527 | PI | JATOBA DO PIAUI | 1 |
+| 220530 | PI | JERUMENHA | 1 |
+| 220535 | PI | JOAO COSTA | 1 |
+| 220540 | PI | JOAQUIM PIRES | 3 |
+| 220545 | PI | JOCA MARQUES | 1 |
+| 220550 | PI | JOSE DE FREITAS | 9 |
+| 220551 | PI | JUAZEIRO DO PIAUI | 1 |
+| 220552 | PI | JULIO BORGES | 1 |
+| 220553 | PI | JUREMA | 1 |
+| 220555 | PI | LAGOA ALEGRE | 2 |
+| 220557 | PI | LAGOA DE SAO FRANCISCO | 1 |
+| 220556 | PI | LAGOA DO BARRO DO PIAUI | 1 |
+| 220558 | PI | LAGOA DO PIAUI | 1 |
+| 220559 | PI | LAGOA DO SITIO | 1 |
+| 220554 | PI | LAGOINHA DO PIAUI | 1 |
+| 220560 | PI | LANDRI SALES | 1 |
+| 220570 | PI | LUIS CORREIA | 7 |
+| 220580 | PI | LUZILANDIA | 6 |
+| 220585 | PI | MADEIRO | 2 |
+| 220590 | PI | MANOEL EMIDIO | 1 |
+| 220595 | PI | MARCOLANDIA | 2 |
+| 220600 | PI | MARCOS PARENTE | 1 |
+| 220605 | PI | MASSAPE DO PIAUI | 1 |
+| 220610 | PI | MATIAS OLIMPIO | 2 |
+| 220620 | PI | MIGUEL ALVES | 7 |
+| 220630 | PI | MIGUEL LEAO | 1 |
+| 220635 | PI | MILTON BRANDAO | 1 |
+| 220640 | PI | MONSENHOR GIL | 2 |
+| 220650 | PI | MONSENHOR HIPOLITO | 2 |
+| 220660 | PI | MONTE ALEGRE DO PIAUI | 2 |
+| 220665 | PI | MORRO CABECA NO TEMPO | 1 |
+| 220667 | PI | MORRO DO CHAPEU DO PIAUI | 1 |
+| 220669 | PI | MURICI DOS PORTELAS | 2 |
+| 220670 | PI | NAZARE DO PIAUI | 1 |
+| 220672 | PI | NAZARIA | 2 |
+| 220675 | PI | NOSSA SENHORA DE NAZARE | 1 |
+| 220680 | PI | NOSSA SENHORA DOS REMEDIOS | 2 |
+| 220795 | PI | NOVA SANTA RITA | 1 |
+| 220690 | PI | NOVO ORIENTE DO PIAUI | 1 |
+| 220695 | PI | NOVO SANTO ANTONIO | 1 |
+| 220700 | PI | OEIRAS | 5 |
+| 220710 | PI | OLHO D'AGUA DO PIAUI | 1 |
+| 220720 | PI | PADRE MARCOS | 1 |
+| 220730 | PI | PAES LANDIM | 1 |
+| 220735 | PI | PAJEU DO PIAUI | 1 |
+| 220740 | PI | PALMEIRA DO PIAUI | 1 |
+| 220750 | PI | PALMEIRAIS | 3 |
+| 220755 | PI | PAQUETA | 1 |
+| 220760 | PI | PARNAGUA | 2 |
+| 220770 | PI | PARNAIBA | 16 |
+| 220775 | PI | PASSAGEM FRANCA DO PIAUI | 1 |
+| 220777 | PI | PATOS DO PIAUI | 1 |
+| 220779 | PI | PAU D'ARCO DO PIAUI | 1 |
+| 220780 | PI | PAULISTANA | 5 |
+| 220785 | PI | PAVUSSU | 1 |
+| 220790 | PI | PEDRO II | 7 |
+| 220793 | PI | PEDRO LAURENTINO | 1 |
+| 220800 | PI | PICOS | 18 |
+| 220810 | PI | PIMENTEIRAS | 3 |
+| 220820 | PI | PIO IX | 3 |
+| 220830 | PI | PIRACURUCA | 6 |
+| 220840 | PI | PIRIPIRI | 12 |
+| 220850 | PI | PORTO | 3 |
+| 220855 | PI | PORTO ALEGRE DO PIAUI | 1 |
+| 220860 | PI | PRATA DO PIAUI | 1 |
+| 220865 | PI | QUEIMADA NOVA | 2 |
+| 220870 | PI | REDENCAO DO GURGUEIA | 2 |
+| 220880 | PI | REGENERACAO | 4 |
+| 220885 | PI | RIACHO FRIO | 1 |
+| 220887 | PI | RIBEIRA DO PIAUI | 1 |
+| 220890 | PI | RIBEIRO GONCALVES | 2 |
+| 220900 | PI | RIO GRANDE DO PIAUI | 1 |
+| 220910 | PI | SANTA CRUZ DO PIAUI | 1 |
+| 220915 | PI | SANTA CRUZ DOS MILAGRES | 1 |
+| 220920 | PI | SANTA FILOMENA | 1 |
+| 220930 | PI | SANTA LUZ | 1 |
+| 220937 | PI | SANTA ROSA DO PIAUI | 1 |
+| 220935 | PI | SANTANA DO PIAUI | 1 |
+| 220940 | PI | SANTO ANTONIO DE LISBOA | 1 |
+| 220945 | PI | SANTO ANTONIO DOS MILAGRES | 1 |
+| 220950 | PI | SANTO INACIO DO PIAUI | 1 |
+| 220955 | PI | SAO BRAZ DO PIAUI | 1 |
+| 220960 | PI | SAO FELIX DO PIAUI | 1 |
+| 220965 | PI | SAO FRANCISCO DE ASSIS DO PIAUI | 1 |
+| 220970 | PI | SAO FRANCISCO DO PIAUI | 1 |
+| 220975 | PI | SAO GONCALO DO GURGUEIA | 1 |
+| 220980 | PI | SAO GONCALO DO PIAUI | 1 |
+| 220985 | PI | SAO JOAO DA CANABRAVA | 1 |
+| 220987 | PI | SAO JOAO DA FRONTEIRA | 1 |
+| 220990 | PI | SAO JOAO DA SERRA | 1 |
+| 220995 | PI | SAO JOAO DA VARJOTA | 1 |
+| 220997 | PI | SAO JOAO DO ARRAIAL | 2 |
+| 221000 | PI | SAO JOAO DO PIAUI | 5 |
+| 221005 | PI | SAO JOSE DO DIVINO | 1 |
+| 221010 | PI | SAO JOSE DO PEIXE | 1 |
+| 221020 | PI | SAO JOSE DO PIAUI | 1 |
+| 221030 | PI | SAO JULIAO | 1 |
+| 221035 | PI | SAO LOURENCO DO PIAUI | 1 |
+| 221037 | PI | SAO LUIS DO PIAUI | 1 |
+| 221038 | PI | SAO MIGUEL DA BAIXA GRANDE | 1 |
+| 221039 | PI | SAO MIGUEL DO FIDALGO | 1 |
+| 221040 | PI | SAO MIGUEL DO TAPUIO | 3 |
+| 221050 | PI | SAO PEDRO DO PIAUI | 3 |
+| 221060 | PI | SAO RAIMUNDO NONATO | 6 |
+| 221062 | PI | SEBASTIAO BARROS | 1 |
+| 221063 | PI | SEBASTIAO LEAL | 1 |
+| 221065 | PI | SIGEFREDO PACHECO | 2 |
+| 221070 | PI | SIMOES | 3 |
+| 221080 | PI | SIMPLICIO MENDES | 3 |
+| 221090 | PI | SOCORRO DO PIAUI | 1 |
+| 221093 | PI | SUSSUAPARA | 1 |
+| 221095 | PI | TAMBORIL DO PIAUI | 1 |
+| 221097 | PI | TANQUE DO PIAUI | 1 |
+| 221100 | PI | TERESINA | 127 |
+| 221110 | PI | UNIAO | 6 |
+| 221120 | PI | URUCUI | 4 |
+| 221130 | PI | VALENCA DO PIAUI | 5 |
+| 221135 | PI | VARZEA BRANCA | 1 |
+| 221140 | PI | VARZEA GRANDE | 1 |
+| 221150 | PI | VERA MENDES | 1 |
+| 221160 | PI | VILA NOVA DO PIAUI | 1 |
+| 221170 | PI | WALL FERRAZ | 1 |
+| 410480 | PR | CASCAVEL | 3 |
+| 411520 | PR | MARINGÁ | 12 |
+| 411800 | PR | PARAÍSO DO NORTE | 2 |
+| 412650 | PR | SERTANÓPOLIS | 2 |
+| 412770 | PR | TOLEDO | 1 |
+| 330390 | RJ | PETRÓPOLIS | 2 |
+| 110011 | RO | JARU | 3 |
+| 430160 | RS | BAGÉ | 12 |
+| 430590 | RS | CORONEL BICACO | 1 |
+| 430673 | RS | DOUTOR MAURÍCIO CARDOSO | 1 |
+| 431405 | RS | PAROBÉ | 1 |
+| 431440 | RS | PELOTAS | 9 |
+| 431490 | RS | PORTO ALEGRE | 50 |
+| 420290 | SC | BRUSQUE | 3 |
+| 420310 | SC | CAIBI | 1 |
+| 420820 | SC | ITAJAÍ | 7 |
+| 420990 | SC | LONTRAS | 1 |
+| 421030 | SC | MAJOR VIEIRA | 1 |
+| 421270 | SC | PETROLÂNDIA | 1 |
+| 350950 | SP | CAMPINAS | 66 |
+| 351510 | SP | EMBU-GUAÇU | 4 |
+| 353325 | SP | NOVAIS | 1 |
+| 353660 | SP | PAULO DE FARIA | 1 |
+| 354880 | SP | SÃO CAETANO DO SUL | 6 |
+| 354980 | SP | SÃO JOSÉ DO RIO PRETO | 20 |
+| 170040 | TO | ALMAS | 1 |
+| 170215 | TO | ARAGUANÃ | 1 |
+| 172100 | TO | PALMAS | 34 |
+| TOTAL | 285 | 972 |  |

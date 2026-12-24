@@ -61,4 +61,9 @@ ADEILSON CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>PROGRAMA ORÇAMENTÁRIO</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>SAPOPEMA</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE</p> 			</td> 			<td> 			<p>10260827000118001</p> 			</td> 			<td> 			<p>199.993,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10301201585810001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>NOVA IGUACU</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE</p> 			</td> 			<td> 			<p>10497795000118018</p> 			</td> 			<td> 			<p>499.870,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10301201585810001</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>2 PROPOSTAS</p> 			</td> 			<td> 			<p>699.863,00</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>PROGRAMA ORÇAMENTÁRIO</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>PR</td><td>SAPOPEMA</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>10260827000118001</td><td>199.993,00</td><td>0000</td><td>10301201585810001</td></tr>
+<tr><td>RJ</td><td>NOVA IGUACU</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>10497795000118018</td><td>499.870,00</td><td>0000</td><td>10301201585810001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>2 PROPOSTAS</td><td>699.863,00</td><td></td><td></td></tr>
+</table>

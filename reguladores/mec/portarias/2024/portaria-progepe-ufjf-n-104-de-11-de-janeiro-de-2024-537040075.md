@@ -27,7 +27,9 @@ A PRÓ-REITORA DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DE JUIZ DE FORA, no
 
 1.1.1 - Seleção nº 99: Departamento de Direito - Processo nº 23071.945461/2023-70 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS TOSOLI DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>5,92</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCAS TOSOLI DE SOUZA | 5,92 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45320/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45320/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45320"
-sha256_texto: "4bec1c6d718b48111d96ed61c0339c4fa3910176f3ad0e71418853ec4e18c2c7"
+sha256_texto: "9db55b327b66bf846f859909ecdf326260aa54ce69fe0f760d1eb728027788b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 3, de 26 de agosto de 2013
@@ -43,4 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.153.879/0001-01 </p>    </td>    <td>    <p>01.947.898/0001-72    </p>    </td>    <td>    <p>67.049.825/0001-71 </p>    </td>   </tr>   <tr>    <td>    <p>00.250.807/0001-82 </p>    </td>    <td>    <p>02.402.304/0001-00    </p>    </td>    <td>    <p>68.263.821/0001-54 </p>    </td>   </tr>   <tr>    <td>    <p>00.411.091/0001-58 </p>    </td>    <td>    <p>04.452.715/0001-36    </p>    </td>    <td>    <p>74.405.788/0001-52 </p>    </td>   </tr>   <tr>    <td>    <p>01.128.314/0001-37 </p>    </td>    <td>    <p>51.383.438/0001-37    </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>01.562.173/0001-66 </p>    </td>    <td>    <p>65.060.154/0001-14    </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.153.879/0001-01 | 01.947.898/0001-72 | 67.049.825/0001-71 |
+| --- | --- | --- |
+| 00.250.807/0001-82 | 02.402.304/0001-00 | 68.263.821/0001-54 |
+| 00.411.091/0001-58 | 04.452.715/0001-36 | 74.405.788/0001-52 |
+| 01.128.314/0001-37 | 51.383.438/0001-37 |  |
+| 01.562.173/0001-66 | 65.060.154/0001-14 |  |

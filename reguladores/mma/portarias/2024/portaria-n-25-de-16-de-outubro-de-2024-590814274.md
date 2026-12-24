@@ -35,6 +35,14 @@ RESULTADO DO SORTEIO DE VAGAS RESERVADAS A CANDIDATOS PRETOS E PARDOS E CANDIDAT
 
 Resultado do sorteio de vagas reservadas a candidatos pretos e pardos e candidatos com deficiência, atribuídas aos diferentes perfis dos cargos dos editais nºs 1 e 2 do concurso público do JBRJ de 2024 , identificados por código com uma letra e dois algarismos numéricos, em sorteio realizado no dia 16/10/2024, disponível pelo link https://www.youtube.com/watch?v=jJ7Qjz4GfYM, conforme disposto na Portaria JBRJ nº 24, de 14 de outubro de 2024, a saber, por ordem de sorteio.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM DO SORTEIO</p></td>      <td rowspan="1" colspan="1"><p>PERFIL SORTEADO (COTA PARA PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisadores</p></td>      <td rowspan="1" colspan="1"><p>P03 - Restauração da Flora Nativa do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnologistas</p></td>      <td rowspan="1" colspan="1"><p>T04 - Tecnologia da Informação aplicada a</p><p>conservação da biodiversidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analistas em C&amp;T</p></td>      <td rowspan="1" colspan="1"><p>A03 - Apoio à Visitação</p></td>     </tr>    </tbody>   </table>
+| ORDEM DO SORTEIO | PERFIL SORTEADO (COTA PARA PRETOS E PARDOS) |
+| --- | --- |
+| Pesquisadores | P03 - Restauração da Flora Nativa do Brasil |
+| Tecnologistas | T04 - Tecnologia da Informação aplicada a<br>conservação da biodiversidade |
+| Analistas em C&amp;T | A03 - Apoio à Visitação |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM DO SORTEIO</p></td>      <td rowspan="1" colspan="1"><p>PERFIL SORTEADO (COTA PCD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisadores</p></td>      <td rowspan="1" colspan="1"><p>P01 - Conservação da Flora Nativa do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnologistas</p></td>      <td rowspan="1" colspan="1"><p>T01 - Bioimagem de Espécies da Flora Nativa do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analistas em C&amp;T</p></td>      <td rowspan="1" colspan="1"><p>A02 - Gestão em Ciência e Tecnologia</p></td>     </tr>    </tbody>   </table>
+| ORDEM DO SORTEIO | PERFIL SORTEADO (COTA PCD) |
+| --- | --- |
+| Pesquisadores | P01 - Conservação da Flora Nativa do Brasil |
+| Tecnologistas | T01 - Bioimagem de Espécies da Flora Nativa do Brasil |
+| Analistas em C&amp;T | A02 - Gestão em Ciência e Tecnologia |

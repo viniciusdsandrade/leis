@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Gestor Local do Sistema Único de
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos em Regime de Hospital Dia, o estabelecimento a seguir descrito.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>270430</p></td>      <td rowspan="1" colspan="1"><p>MACEIO</p></td>      <td rowspan="1" colspan="1"><p>4412710</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DA CIDADE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>199959</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270430 | MACEIO | 4412710 | HOSPITAL DA CIDADE | MUNICIPAL | 18 | 199959 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao Município, conforme dispõe o inciso V do art. 7º do Anexo 1 do Anexo XXIV da Portaria de Consolidação nº 2, de 28 de setembro de 2017.
 

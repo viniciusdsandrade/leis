@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69429/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69429/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69429"
-sha256_texto: "a4097a58dd5134c7863b3ea84c8ebec2e90d40d076ca541da14ebb2185821fde"
+sha256_texto: "dd9f5eb7813179353b7f68e9aa2ce082882446c5017f16c6f6aba8f3bbbf0939"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 200, de 11 de novembro de 2015
@@ -29,7 +29,12 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 279
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Descrição  								do Produto</p>  							</td>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Classificação  								Fiscal</p>  							</td>  							<td>  								<p>Tipo  								do Recipiente</p>  							</td>  							<td>  								<p>Capacidade  								do Recipiente</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Vodka</p>  							</td>  							<td>  								<p>Brás  								Drink</p>  							</td>  							<td>  								<p>2208.60.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>900  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Vodka</p>  							</td>  							<td>  								<p>Brás  								Drink</p>  							</td>  							<td>  								<p>2208.60.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>500  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Bebida  								Alcoólica Mista</p>  							</td>  							<td>  								<p>Limão  								Serrano</p>  							</td>  							<td>  								<p>2208.90.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>900  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Bebida  								Alcoólica Mista</p>  							</td>  							<td>  								<p>Limão  								Serrano</p>  							</td>  							<td>  								<p>2208.90.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>500  								ml</p>  							</td>  						</tr>  					</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vodka | Brás Drink | 2208.60.00 | não retornável | 900 ml |
+| Vodka | Brás Drink | 2208.60.00 | não retornável | 500 ml |
+| Bebida Alcoólica Mista | Limão Serrano | 2208.90.00 | não retornável | 900 ml |
+| Bebida Alcoólica Mista | Limão Serrano | 2208.90.00 | não retornável | 500 ml |
 
 ”
 

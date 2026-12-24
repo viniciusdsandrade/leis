@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46354/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46354/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46354"
-sha256_texto: "cc8bbc9a704080d1e1f9d0f248dcc477a648cbd21561f36b8ac3bc78e59c1124"
+sha256_texto: "7ed0d09f5f2755b1b32fd21fc5afcf2426a565f8440f8e62b1b3aa7521d1fdec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 330, de 23 de setembro de 2013
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>WESLEY MATOS PACHECO </p>    </td>    <td>    <p>063.343.096-09 </p>    </td>    <td>    <p>10074.722484/2013-64</p>    </td>   </tr>   <tr>    <td>    <p>ANA DA CONCEIÇÃO FARIAS    PIRES </p>    </td>    <td>    <p>008.457.327-90 </p>    </td>    <td>    <p>10074.722471/2013-95 </p>    </td>   </tr>   <tr>    <td>    <p>ROBSON HENRIQUES DE ALMEIDA </p>    </td>    <td>    <p>026.043.697-61 </p>    </td>    <td>    <p>10074.722576/2013-44 </p>    </td>   </tr>   <tr>    <td>    <p>SAMIRA FERREIRA PIMENTEL DA    SILVA </p>    </td>    <td>    <p>052-251.107-46    </p>    </td>    <td>    <p>10074.722551/2013-41    </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| WESLEY MATOS PACHECO | 063.343.096-09 | 10074.722484/2013-64 |
+| ANA DA CONCEIÇÃO FARIAS PIRES | 008.457.327-90 | 10074.722471/2013-95 |
+| ROBSON HENRIQUES DE ALMEIDA | 026.043.697-61 | 10074.722576/2013-44 |
+| SAMIRA FERREIRA PIMENTEL DA SILVA | 052-251.107-46 | 10074.722551/2013-41 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.144953/2019-28</p></td><td><p>LIBNI MONTEIRO AMORIM</p></td><td><p>XXXX</p></td><td><p>BA</p></td><td><p>CANDEIAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.144953/2019-28 | LIBNI MONTEIRO AMORIM | XXXX | BA | CANDEIAS |

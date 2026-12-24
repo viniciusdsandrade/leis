@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43592/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43592/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43592"
-sha256_texto: "6698270f8b4e60d4d722de33e90f89b5afab828473c52e28651771deca2d2609"
+sha256_texto: "5812cc559ad40df04cf42a4a727a05c66c38cea2e5fa0f1bff8abc2196dd0b8c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 8, de 27 de junho de 2013
@@ -41,4 +41,5 @@ Relação das pessoas excluídas do Parcelamento Especial (Paex). Duas parcelas 
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.682.541/0001-72 </p>    </td>    <td>    <p>08.445.413/0001-91 </p>    </td>    <td>    <p>24.251.290/0001-04 </p>    </td>   </tr>  </table>
+| 02.682.541/0001-72 | 08.445.413/0001-91 | 24.251.290/0001-04 |
+| --- | --- | --- |

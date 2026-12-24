@@ -37,4 +37,17 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>MORENO</p></td>      <td rowspan="1" colspan="1"><p>2609402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>NAQUE</p></td>      <td rowspan="1" colspan="1"><p>3144359</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>VISCONDE DO RIO BRANCO</p></td>      <td rowspan="1" colspan="1"><p>3172004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>PARAUAPEBAS</p></td>      <td rowspan="1" colspan="1"><p>1505536</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>MACUCO</p></td>      <td rowspan="1" colspan="1"><p>3302452</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>VALPARAÍSO DE GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>5221858</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>BREJINHO</p></td>      <td rowspan="1" colspan="1"><p>2602506</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>ANTÔNIO CARLOS</p></td>      <td rowspan="1" colspan="1"><p>3102902</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>PORTO FIRME</p></td>      <td rowspan="1" colspan="1"><p>3152303</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>GUARACIABA DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>2305001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SÃO MIGUEL DO ANTA</p></td>      <td rowspan="1" colspan="1"><p>3163805</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CAMBÉ</p></td>      <td rowspan="1" colspan="1"><p>4103701</p></td>     </tr>    </tbody>   </table>
+| **UF** | **MUNICÍPIO** | **IBGE** |
+| --- | --- | --- |
+| PE | MORENO | 2609402 |
+| MG | NAQUE | 3144359 |
+| MG | VISCONDE DO RIO BRANCO | 3172004 |
+| PA | PARAUAPEBAS | 1505536 |
+| RJ | MACUCO | 3302452 |
+| GO | VALPARAÍSO DE GOIÁS | 5221858 |
+| PE | BREJINHO | 2602506 |
+| MG | ANTÔNIO CARLOS | 3102902 |
+| MG | PORTO FIRME | 3152303 |
+| CE | GUARACIABA DO NORTE | 2305001 |
+| MG | SÃO MIGUEL DO ANTA | 3163805 |
+| PR | CAMBÉ | 4103701 |

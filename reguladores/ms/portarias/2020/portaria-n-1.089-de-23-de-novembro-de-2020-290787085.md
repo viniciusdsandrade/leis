@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 06 PR 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Paranaense de Cultura APC / Hospital Universitário Cajuru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.659.820/0002-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida São José, nº 300, Bairro: Cristo Rei, Curitiba/PR, CEP 80.050-350.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 06 PR 04
+
+I - denominação: Associação Paranaense de Cultura APC / Hospital Universitário Cajuru
+
+II - CNPJ: 76.659.820/0002-32
+
+III - CNES: 0015407
+
+IV - endereço: Avenida São José, nº 300, Bairro: Cristo Rei, Curitiba/PR, CEP 80.050-350.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,31 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 06 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Meyer, urologista, CRM 13034 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruno de Figueiredo Pimpao, urologista, CRM 22657 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Andre Eduardo Varaschin, urologista, CRM 13638 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Mark Fernando Neumaier, urologista, CRM 26297 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Joao Carlos Schneider Michelotto, urologista, CRM 24297 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ziliane Caetano Lopes Martins, cirurgiã vascular, CRM 13066 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Barbara Dagnoluzzo Moreira, cirurgiã vascular, CRM 21049 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Andrea Corleto Hoelzl, cirurgiã vascular, CRM 13608 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Silvia Regina Hokazono, nefrologista, CRM 14106 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Alexandre Tortoza Bignelli, nefrologista, CRM 15271 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Tobias August Siemens, nefrologista, CRM 26478 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Mariana Ferneda Puerari, nefrologista, CRM 33046 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 06 PR 02
+
+I - responsável técnico: Fernando Meyer, urologista, CRM 13034 - PR;
+
+II - membro: Bruno de Figueiredo Pimpao, urologista, CRM 22657 - PR;
+
+III - membro: Andre Eduardo Varaschin, urologista, CRM 13638 - PR;
+
+IV - membro: Mark Fernando Neumaier, urologista, CRM 26297 - PR;
+
+V - membro: Joao Carlos Schneider Michelotto, urologista, CRM 24297 - PR;
+
+VI - membro: Ziliane Caetano Lopes Martins, cirurgiã vascular, CRM 13066 - PR;
+
+VII - membro: Barbara Dagnoluzzo Moreira, cirurgiã vascular, CRM 21049 - PR;
+
+VIII - membro: Andrea Corleto Hoelzl, cirurgiã vascular, CRM 13608 - PR;
+
+IX - membro: Silvia Regina Hokazono, nefrologista, CRM 14106 - PR;
+
+X - membro: Alexandre Tortoza Bignelli, nefrologista, CRM 15271 - PR;
+
+XI - membro: Tobias August Siemens, nefrologista, CRM 26478 - PR;
+
+XII - membro: Mariana Ferneda Puerari, nefrologista, CRM 33046 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

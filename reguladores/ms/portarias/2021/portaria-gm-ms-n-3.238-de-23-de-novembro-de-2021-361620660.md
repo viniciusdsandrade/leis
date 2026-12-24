@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR</p></td>      <td rowspan="1" colspan="1"><p>COMPETÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>211210</p></td>      <td rowspan="1" colspan="1"><p>TIMBIRAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DE TIMBIRAS</p></td>      <td rowspan="1" colspan="1"><p>7202253</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>PT/GM/MS Nº 680, DE 13/04/2021</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>out/21</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PORTARIA DE AUTORIZAÇÃO | Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR | COMPETÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 211210 | TIMBIRAS | HOSPITAL REGIONAL DE TIMBIRAS | 7202253 | ESTADUAL | PT/GM/MS Nº 680, DE 13/04/2021 | 2 | out/21 |

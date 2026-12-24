@@ -25,7 +25,10 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 **Art. 1º** Alterar a nomenclatura das seguintes fontes de recursos constantes no Anexo à Portaria SOF nº 1, de 19 de fevereiro de 2001:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>51</p></td><td><p>Recursos Livres da Seguridade Social</p></td></tr><tr><td><p>53</p></td><td><p>Recursos Destinados às Atividades-Fins da Seguridade Social</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 51 | Recursos Livres da Seguridade Social |
+| 53 | Recursos Destinados às Atividades-Fins da Seguridade Social |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos a partir do exercício financeiro de 2020, inclusive no que se refere à elaboração do respectivo projeto de lei orçamentária.
 

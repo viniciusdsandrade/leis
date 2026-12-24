@@ -25,7 +25,15 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 "Art. 1º Prorrogar a aplicação do direito compensatório definitivo, por um prazo de até cinco anos, aplicado às importações brasileiras de filmes, chapas, folhas, películas, tiras e laminas, biaxialmente orientados, de poli(tereftalato de etileno) - filmes PET, de espessura igual ou superior a 5 micrometros (mm) e igual ou inferior a 50 micrometros (mm), metalizados ou não, sem tratamento ou com tratamento tipo coextrusão, químico ou com descarga de corona, comumente classificadas nos subitens 3920.62.19, 3920.62.91 e 3920.62.99 da Nomenclatura Comum do Mercosul - NCM, originárias da República da Índia, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Compensatório Definitivo (em US$/t)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>JPFL Films Private Limited</p></td>      <td rowspan="1" colspan="1"><p>138,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Polyplex Corporation Ltd.</p></td>      <td rowspan="1" colspan="1"><p>110,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Ester Industries Limited</p></td>      <td rowspan="1" colspan="1"><p>96,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Vacmet India Ltd.</p></td>      <td rowspan="1" colspan="1"><p>181,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Polypacks Industries</p></td>      <td rowspan="1" colspan="1"><p>181,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Garware Polyester</p></td>      <td rowspan="1" colspan="1"><p>937,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>937,75</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Compensatório Definitivo (em US$/t) |
+| --- | --- | --- |
+| Índia | JPFL Films Private Limited | 138,82 |
+| Índia | Polyplex Corporation Ltd. | 110,29 |
+| Índia | Ester Industries Limited | 96,79 |
+| Índia | Vacmet India Ltd. | 181,45 |
+| Índia | Polypacks Industries | 181,45 |
+| Índia | Garware Polyester | 937,75 |
+| Índia | Demais | 937,75 |
 
 " (NR)
 

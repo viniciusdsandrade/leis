@@ -61,4 +61,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>TRES CACHOEIRAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11959356000118001</p></td><td><p>836.000,00</p></td><td><p>0000</p></td><td><p>10301201585810001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td><p>836.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | TRES CACHOEIRAS | FUNDO MUNICIPAL DE SAUDE | 11959356000118001 | 836.000,00 | 0000 | 10301201585810001 |
+| TOTAL | 1 PROPOSTAS | 836.000,00 |  |  |  |  |

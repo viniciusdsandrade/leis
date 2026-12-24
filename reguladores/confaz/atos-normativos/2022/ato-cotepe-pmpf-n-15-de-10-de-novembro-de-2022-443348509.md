@@ -31,7 +31,13 @@ CONSIDERANDO a solicitação da Secretaria de Estado da Fazenda de Sergipe, rece
 
 **Art. 1º** O item 25 do Ato COTEPE/PMPF nº 14, de 9 de novembro de 2022, referente ao Estado de Sergipe, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>QAV</p></td>      <td rowspan="1" colspan="1"><p>AEHC</p></td>      <td rowspan="1" colspan="1"><p>GNV</p></td>      <td rowspan="1" colspan="1"><p>GNI</p></td>      <td rowspan="1" colspan="2"><p>ÓLEO COMBUSTÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>*6,4530</p></td>      <td rowspan="1" colspan="1"><p>**3,5880</p></td>      <td rowspan="1" colspan="1"><p>*5,0870</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>QAV</td><td>AEHC</td><td>GNV</td><td>GNI</td><td colspan="2">ÓLEO COMBUSTÍVEL</td></tr>
+<tr><td></td><td></td><td>(R$/ litro)</td><td>(R$/ litro)</td><td>(R$/ m³)</td><td>(R$/ m³)</td><td>(R$/ litro)</td><td>(R$/ Kg)</td></tr>
+<tr><td>25</td><td>SE</td><td>*6,4530</td><td>**3,5880</td><td>*5,0870</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

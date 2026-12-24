@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51140/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51140/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51140"
-sha256_texto: "fb38518d45016510ab99ba18bcdbc0cdbd1d8bec9f08030f1b03a90946a7ce33"
+sha256_texto: "dc849430670d6e516b8310194bb53ca6110b3a77f403a56f67344362fee719e4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 29, de 26 de março de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da sociedade abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO</p>    </td>    <td>    <p>INSCRIÇÃO CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>   </tr>   <tr>    <td>    <p>15463.722497/2013-73</p>    </td>    <td>    <p>03.792.253/0001-33</p>    </td>    <td>    <p>C.C.L.B. CENTRO DE CULTURA LINGUÍSTICA    DE BOTAFOGO LTDA.-ME</p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 15463.722497/2013-73 | 03.792.253/0001-33 | C.C.L.B. CENTRO DE CULTURA LINGUÍSTICA DE BOTAFOGO LTDA.-ME |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

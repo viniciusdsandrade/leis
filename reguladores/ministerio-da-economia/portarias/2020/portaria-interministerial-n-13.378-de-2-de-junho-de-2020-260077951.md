@@ -47,4 +47,14 @@ Ministro do Meio Ambiente
 
 Contratações autorizadas com fundamento no inciso IX do art. 2º da Lei nº 8.745, de 1993.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>FUNÇÃO</p> 			</td> 			<td> 			<p>Qtde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BRIGADA NORMAL</p> 			</td> 			<td> 			<p>Brigadista</p> 			</td> 			<td> 			<p>925</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Chefe de Esquadrão</p> 			</td> 			<td> 			<p>168</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Chefe de Brigada</p> 			</td> 			<td> 			<p>67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BRIGADA ESPECIALIZADA</p> 			</td> 			<td> 			<p>Brigadista</p> 			</td> 			<td> 			<p>235</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Chefe de Esquadrão</p> 			</td> 			<td> 			<p>35</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Chefe de Brigada</p> 			</td> 			<td> 			<p>11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUPERVISOR DE BRIGADA</p> 			</td> 			<td> 			<p>Estadual</p> 			</td> 			<td> 			<p>35</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Federal</p> 			</td> 			<td> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>1.481</p> 			</td> 		</tr> 	</tbody> </table>
+| FUNÇÃO | Qtde |  |
+| --- | --- | --- |
+| BRIGADA NORMAL | Brigadista | 925 |
+|  | Chefe de Esquadrão | 168 |
+|  | Chefe de Brigada | 67 |
+| BRIGADA ESPECIALIZADA | Brigadista | 235 |
+|  | Chefe de Esquadrão | 35 |
+|  | Chefe de Brigada | 11 |
+| SUPERVISOR DE BRIGADA | Estadual | 35 |
+|  | Federal | 5 |
+| TOTAL | 1.481 |  |

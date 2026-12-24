@@ -31,7 +31,33 @@ Fica incluída no Anexo II do Convênio ICMS 03/99 , de 16 de abril de 1999, a c
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td>                  <p>       Gás Natural Veicular      </p>     </td>    </tr><tr><td>                  <p>       Interna      </p>     </td>    </tr><tr><td>                  <p>       AC      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       AP      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       AM      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       BA      </p>     </td>     <td>                  <p>       203,53%      </p>     </td>    </tr><tr><td>                  <p>       CE      </p>     </td>     <td>                  <p>       269,81%      </p>     </td>    </tr><tr><td>                  <p>       DF      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       ES      </p>     </td>     <td>                  <p>       163,21%      </p>     </td>    </tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       MA      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       MG      </p>     </td>     <td>                  <p>       207,40%      </p>     </td>    </tr><tr><td>                  <p>       MS      </p>     </td>     <td>                  <p>       234,50%      </p>     </td>    </tr><tr><td>                  <p>       MT      </p>     </td>     <td>                  <p>       234,50%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       PB      </p>     </td>     <td>                  <p>       182,13%      </p>     </td>    </tr><tr><td>                  <p>       PE      </p>     </td>     <td>                  <p>       232,60%      </p>     </td>    </tr><tr><td>                  <p>       PI      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       PR      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       RJ      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       RN      </p>     </td>     <td>                  <p>       236,40%      </p>     </td>    </tr><tr><td>                  <p>       RS      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       SC      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       SE      </p>     </td>     <td>                  <p>       273,83%      </p>     </td>    </tr><tr><td>                  <p>       TO      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Interna</td></tr>
+<tr><td>AC</td><td>30%</td></tr>
+<tr><td>AP</td><td>30%</td></tr>
+<tr><td>AM</td><td>30%</td></tr>
+<tr><td>BA</td><td>203,53%</td></tr>
+<tr><td>CE</td><td>269,81%</td></tr>
+<tr><td>DF</td><td>30%</td></tr>
+<tr><td>ES</td><td>163,21%</td></tr>
+<tr><td>GO</td><td>30%</td></tr>
+<tr><td>MA</td><td>30%</td></tr>
+<tr><td>MG</td><td>207,40%</td></tr>
+<tr><td>MS</td><td>234,50%</td></tr>
+<tr><td>MT</td><td>234,50%</td></tr>
+<tr><td>PA</td><td>30%</td></tr>
+<tr><td>PB</td><td>182,13%</td></tr>
+<tr><td>PE</td><td>232,60%</td></tr>
+<tr><td>PI</td><td>30%</td></tr>
+<tr><td>PR</td><td>30%</td></tr>
+<tr><td>RJ</td><td>30%</td></tr>
+<tr><td>RN</td><td>236,40%</td></tr>
+<tr><td>RS</td><td>30%</td></tr>
+<tr><td>SC</td><td>30%</td></tr>
+<tr><td>SE</td><td>273,83%</td></tr>
+<tr><td>TO</td><td>30%</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -39,7 +65,33 @@ Fica incluída no Anexo II do Convênio ICMS 37/00 , de 26 de junho de 2000, a c
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td>                  <p>       Gás Natural Veicular      </p>     </td>    </tr><tr><td>                  <p>       Interna      </p>     </td>    </tr><tr><td>                  <p>       AC      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       AP      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       AM      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       BA      </p>     </td>     <td>                  <p>       203,53%      </p>     </td>    </tr><tr><td>                  <p>       CE      </p>     </td>     <td>                  <p>       269,81%      </p>     </td>    </tr><tr><td>                  <p>       DF      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       ES      </p>     </td>     <td>                  <p>       163,21%      </p>     </td>    </tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       MA      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       MG      </p>     </td>     <td>                  <p>       207,40%      </p>     </td>    </tr><tr><td>                  <p>       MS      </p>     </td>     <td>                  <p>       234,50%      </p>     </td>    </tr><tr><td>                  <p>       MT      </p>     </td>     <td>                  <p>       234,50%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       PB      </p>     </td>     <td>                  <p>       182,13%      </p>     </td>    </tr><tr><td>                  <p>       PE      </p>     </td>     <td>                  <p>       232,60%      </p>     </td>    </tr><tr><td>                  <p>       PI      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       PR      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       RJ      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       RN      </p>     </td>     <td>                  <p>       236,40%      </p>     </td>    </tr><tr><td>                  <p>       RS      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       SC      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr><tr><td>                  <p>       SE      </p>     </td>     <td>                  <p>       273,83%      </p>     </td>    </tr><tr><td>                  <p>       TO      </p>     </td>     <td>                  <p>       30%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Interna</td></tr>
+<tr><td>AC</td><td>30%</td></tr>
+<tr><td>AP</td><td>30%</td></tr>
+<tr><td>AM</td><td>30%</td></tr>
+<tr><td>BA</td><td>203,53%</td></tr>
+<tr><td>CE</td><td>269,81%</td></tr>
+<tr><td>DF</td><td>30%</td></tr>
+<tr><td>ES</td><td>163,21%</td></tr>
+<tr><td>GO</td><td>30%</td></tr>
+<tr><td>MA</td><td>30%</td></tr>
+<tr><td>MG</td><td>207,40%</td></tr>
+<tr><td>MS</td><td>234,50%</td></tr>
+<tr><td>MT</td><td>234,50%</td></tr>
+<tr><td>PA</td><td>30%</td></tr>
+<tr><td>PB</td><td>182,13%</td></tr>
+<tr><td>PE</td><td>232,60%</td></tr>
+<tr><td>PI</td><td>30%</td></tr>
+<tr><td>PR</td><td>30%</td></tr>
+<tr><td>RJ</td><td>30%</td></tr>
+<tr><td>RN</td><td>236,40%</td></tr>
+<tr><td>RS</td><td>30%</td></tr>
+<tr><td>SC</td><td>30%</td></tr>
+<tr><td>SE</td><td>273,83%</td></tr>
+<tr><td>TO</td><td>30%</td></tr>
+</table>
 
 Cláusula terceira
 

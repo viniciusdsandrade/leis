@@ -29,4 +29,9 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>57.318.347/0001-02</p></td>      <td rowspan="1" colspan="1"><p>CRECHE JOANNA DE ANGELIS</p></td>      <td rowspan="1" colspan="1"><p>Rosana/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.007141/2021-91</p></td>      <td rowspan="1" colspan="1"><p>342/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>15.237.142/0001-44</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO NOSSA SENHORA DA SALETTE</p></td>      <td rowspan="1" colspan="1"><p>Salvador/BA</p></td>      <td rowspan="1" colspan="1"><p>23000.027768/2020-88</p></td>      <td rowspan="1" colspan="1"><p>341/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>57.318.347/0001-02</td><td>CRECHE JOANNA DE ANGELIS</td><td>Rosana/SP</td><td>23000.007141/2021-91</td><td>342/2022</td></tr>
+<tr><td>2</td><td>15.237.142/0001-44</td><td>INSTITUTO NOSSA SENHORA DA SALETTE</td><td>Salvador/BA</td><td>23000.027768/2020-88</td><td>341/2022</td></tr>
+</table>

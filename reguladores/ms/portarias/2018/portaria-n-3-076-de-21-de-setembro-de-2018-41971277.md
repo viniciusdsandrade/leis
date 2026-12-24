@@ -63,4 +63,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>AGUDOS</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE</p> 			</td> 			<td> 			<p>36000220634201800</p> 			</td> 			<td> 			<p>25170006</p> 			</td> 			<td> 			<p>100.000,00</p> 			</td> 			<td> 			<p>100.000,00</p> 			</td> 			<td> 			<p>10122201545250035</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>1 PROPOSTAS</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>100.000,00</p> 			</td> 			<td colspan="3"> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>SP</td><td>AGUDOS</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>36000220634201800</td><td>25170006</td><td>100.000,00</td><td>100.000,00</td><td>10122201545250035</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td></td><td></td><td>100.000,00</td><td colspan="3"></td></tr>
+</table>

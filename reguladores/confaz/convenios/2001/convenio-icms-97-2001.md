@@ -33,7 +33,20 @@ CONVÊNIO
 
 Fica acrescido dos seguintes produtos o anexo do Convênio ICMS 95/98 , de 18 de setembro de 1998:
 
-<table><tr><td>               <p>      SOROS     </p>    </td>    <td>               <p>      CLASSIFICAÇÃO     </p>    </td>   </tr><tr><td>               <p>      Soro Anti – Botulínico     </p>    </td>    <td>               <p>      3002.1019     </p>    </td>   </tr><tr><td>               <p>      Outros anti - soros específicos de animais/pessoas imunizadas     </p>    </td>    <td>               <p>      3002.1019     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>   </tr><tr><td>               <p>      MEDICAMENTOS     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      Interferon Gama     </p>    </td>    <td>               <p>      3004.20.99     </p>    </td>   </tr><tr><td>               <p>      Terizidona     </p>    </td>    <td>               <p>      3004.90.99     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>   </tr><tr><td>               <p>      INSETICIDAS     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      Bacillus Sphaericus (biolarvicida)     </p>    </td>    <td>               <p>      3808.90.20     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>   </tr><tr><td>               <p>      OUTROS     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      Kits para diagnóstico de Hepatite e Hepatite Viral     </p>    </td>    <td>               <p>      3006.30.29     </p>    </td>   </tr><tr><td>               <p>      Kits para diagnóstico de Influenza A e B, Parainfluenza 1, 2 e 3, Adenovirus e Virus Respiratório Sincicial     </p>    </td>    <td>               <p>      <br>       3006.30.29           </p>    </td>   </tr><tr><td>               <p>      Kits para diagnóstico de Virus Respiratórios     </p>    </td>    <td>               <p>      3006.30.29     </p>    </td>   </tr><tr><td>               <p>      Outros Kits de Diagnósticos para administração em pacientes     </p>    </td>    <td>               <p>      3006.30.29     </p>    </td>   </tr></table>
+| SOROS | CLASSIFICAÇÃO |
+| --- | --- |
+| Soro Anti – Botulínico | 3002.1019 |
+| Outros anti - soros específicos de animais/pessoas imunizadas | 3002.1019 |
+| MEDICAMENTOS |  |
+| Interferon Gama | 3004.20.99 |
+| Terizidona | 3004.90.99 |
+| INSETICIDAS |  |
+| Bacillus Sphaericus (biolarvicida) | 3808.90.20 |
+| OUTROS |  |
+| Kits para diagnóstico de Hepatite e Hepatite Viral | 3006.30.29 |
+| Kits para diagnóstico de Influenza A e B, Parainfluenza 1, 2 e 3, Adenovirus e Virus Respiratório Sincicial | 3006.30.29 |
+| Kits para diagnóstico de Virus Respiratórios | 3006.30.29 |
+| Outros Kits de Diagnósticos para administração em pacientes | 3006.30.29 |
 
 **Cláusula segunda**
 

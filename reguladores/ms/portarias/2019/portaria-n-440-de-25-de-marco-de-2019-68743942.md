@@ -31,7 +31,11 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o Centro Especializado em Reabilitação Doutor Aloysio Pereira Lima, localizado no Município de Princesa Isabel (PB), como Centro Especializado em Reabilitação (CER III) nas modalidades física, intelectual e visual, conforme descrito abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td></tr><tr><td><p>PB</p></td><td><p>Princesa Isabel</p></td><td><p>59393</p></td><td><p>CER III Doutor Aloysio Pereira Lima</p></td><td><p>9562966</p></td><td><p>Municipal</p></td><td><p>22.08 - Física</p></td><td><p>82.24</p></td><td><p>R$ 2.400.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.09 - Intelectual</p></td><td><p>CER III</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.11 - Visual</p></td><td></td><td></td></tr></table>
+| UF | Município | Número SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Princesa Isabel | 59393 | CER III Doutor Aloysio Pereira Lima | 9562966 | Municipal | 22.08 - Física | 82.24 | R$ 2.400.000,00 |
+|  |  |  |  |  |  | 22.09 - Intelectual | CER III |  |
+|  |  |  |  |  |  | 22.11 - Visual |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 2.400.000,00 (dois milhões e quatrocentos mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado da Paraíba e Município de Princesa Isabel.
 

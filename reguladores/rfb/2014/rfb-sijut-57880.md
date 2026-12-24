@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57880/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57880/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57880"
-sha256_texto: "4e21761a64235266ea634cb2ffd7c46a4ab7040a6f5fbe27b786441c405223c4"
+sha256_texto: "568a0c279ee2fe8237e4ed9586f5342a4cceca87dbfe2c952dfa234f64bad120"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 1926, de 5 de novembro de 2014
@@ -25,7 +25,12 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da(s) atribuição(ões) que 
 
 ## Anexo III
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Siglas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Superintendência  			Regional da Receita Federal do Brasil da 5ª RF</p>  		</td>  		<td>  			<p>SRRF05</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DRF  			- Lauro de Freitas (BA)</p>  		</td>  		<td>  			<p>DRF/LFS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			- Alagoinhas (BA)</p>  		</td>  		<td>  			<p>ARF/ALA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			- Camaçari (BA)</p>  		</td>  		<td>  			<p>ARF/CCI</p>  		</td>  	</tr>  </table>
+| Unidades | Siglas |
+| --- | --- |
+| Superintendência Regional da Receita Federal do Brasil da 5ª RF | SRRF05 |
+| DRF - Lauro de Freitas (BA) | DRF/LFS |
+| ARF - Alagoinhas (BA) | ARF/ALA |
+| ARF - Camaçari (BA) | ARF/CCI |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

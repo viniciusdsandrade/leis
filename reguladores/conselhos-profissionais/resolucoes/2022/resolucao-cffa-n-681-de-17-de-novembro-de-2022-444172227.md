@@ -69,23 +69,59 @@ Anexo I - Modelo de Termo de Fiscalização
 
 1\. Identificação Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa e/ou Órgão Público:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de Inspeção:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Horário de Inspeção:</p></td>     </tr>    </tbody>   </table>
+Empresa e/ou Órgão Público:
+
+Data de Inspeção:
+
+Horário de Inspeção:
 
 2\. Informações do Campo de Estágio:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade Concedente/Setor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome da Instituição de ensino:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do agente de integração (em caso de estágio não obrigatório):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Atividade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Obrigatório</p></td>      <td rowspan="1" colspan="1"><p>( ) Não obrigatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados do Orientador (instituição de ensino):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Registro no CRFa:</p></td>      <td rowspan="1" colspan="1"><p>Horário do Estágio:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Supervisor da Instituição Concedente ( )</p><p>Docente da Instituição Formadora ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do supervisor de Estágio:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nº de Registro CRFa do supervisor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Acompanhamento durante o horário de trabalho: ( )Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Quantitativo de Alunos no Campo:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Unidade Concedente/Setor:</td></tr>
+<tr><td colspan="2">Nome da Instituição de ensino:</td></tr>
+<tr><td colspan="2">Nome do agente de integração (em caso de estágio não obrigatório):</td></tr>
+<tr><td colspan="2">Atividade:</td></tr>
+<tr><td>( ) Obrigatório</td><td>( ) Não obrigatório</td></tr>
+<tr><td colspan="2">Dados do Orientador (instituição de ensino):</td></tr>
+<tr><td>Nº de Registro no CRFa:</td><td>Horário do Estágio:</td></tr>
+<tr><td colspan="2">Supervisor da Instituição Concedente ( )<br>Docente da Instituição Formadora ( )</td></tr>
+<tr><td colspan="2">Nome do supervisor de Estágio:</td></tr>
+<tr><td colspan="2">Nº de Registro CRFa do supervisor:</td></tr>
+<tr><td colspan="2">Acompanhamento durante o horário de trabalho: ( )Sim ( ) Não</td></tr>
+<tr><td colspan="2">Quantitativo de Alunos no Campo:</td></tr>
+</table>
 
 3\. Acompanhamento do estagiário:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Informar o nomes) do(s) estagiário(s) que realiza(m) atividades diversas não condizentes com o curso de Fonoaudiologia:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrever as atividades diversas não condizentes com o curso de Fonoaudiologia realizadas pelos estagiários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informar os nomes do(s) estagiário(s) sem supervisor:</p></td>     </tr>    </tbody>   </table>
+Informar o nomes) do(s) estagiário(s) que realiza(m) atividades diversas não condizentes com o curso de Fonoaudiologia:
+
+Descrever as atividades diversas não condizentes com o curso de Fonoaudiologia realizadas pelos estagiários:
+
+Informar os nomes do(s) estagiário(s) sem supervisor:
 
 4\. Itens verificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudantes sendo supervisionados por pessoa não inscrita no Conselho Regional Fonoaudiologia (CRFa):</p><p>( ) Sim ( ) Não. Em caso positivo, quantos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudantes encontrados sem supervisão de pessoa da parte concedente, com inscrição no Conselho Regional de Fonoaudiologia (CRFa):</p><p>( )Sim ( ) Não Em caso positivo, quantos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudantes sem professor orientador da instituição de ensino:</p><p>( )Sim ( ) Não Em caso positivo, quantos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissional Fonoaudiólogos atuando simultaneamente como preceptor/supervisor de estágio e professor da Instituição de ensino:</p><p>( )Sim ( ) Não Em caso positivo, quantos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inconsistências identificadas entre os documentos relacionados ao estágio e as atividades verificadas in loco: ( )Sim ( ) Não</p></td>     </tr>    </tbody>   </table>
+Estudantes sendo supervisionados por pessoa não inscrita no Conselho Regional Fonoaudiologia (CRFa):
+
+( ) Sim ( ) Não. Em caso positivo, quantos:
+
+Estudantes encontrados sem supervisão de pessoa da parte concedente, com inscrição no Conselho Regional de Fonoaudiologia (CRFa):
+
+( )Sim ( ) Não Em caso positivo, quantos:
+
+Estudantes sem professor orientador da instituição de ensino:
+
+( )Sim ( ) Não Em caso positivo, quantos:
+
+Profissional Fonoaudiólogos atuando simultaneamente como preceptor/supervisor de estágio e professor da Instituição de ensino:
+
+( )Sim ( ) Não Em caso positivo, quantos:
+
+Inconsistências identificadas entre os documentos relacionados ao estágio e as atividades verificadas in loco: ( )Sim ( ) Não
 
 5\. Outras Informações Relevantes:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 \_\_\_\_\_\_\_\_\_\_\_Data\_\_ /\_\_ /20\_\_
 
@@ -93,27 +129,50 @@ ANEXO II - MODELO DE CONSOLIDAÇÃO DE INFORMAÇÕES ANUAIS DAS FISCALIZAÇÃOES
 
 Observação: Cada Conselho Regional deve apresentar um único documento consolidado constando informações de todas as inspeções realizadas durante o ano. 1. Conselho Regional de Fonoaudiologia 2. Responsável pelo preenchimento/cargo: 3. Quantitativo total de instituições de saúde cadastradas no CNES com atividade de ensino na Capital. 4. Quantitativo total de escolas de nível superior de Fonoaudiologia no Estado (MEC). 5. Quantitativo total de instituições concedentes de estágio inspecionadas. 6. Quantitativo total de setores inspecionados com presença de estagiários de Fonoaudiologia. 7. Nome das empresas e instituições inspecionadas: 8. Número total de estudantes de Fonoaudiologia contemplados nas empresas e instituições inspecionadas. 9. Número total de Fonoaudiólogos supervisores envolvidos nos campos inspecionados. 10. Número total de professores orientadores envolvidos nos campos inspecionados. 11. Número de estudantes realizando atividades diversas do termo de estágio firmados. 12. Descrição das instituições em que foram encontradas atividades diversas não condizentes com o curso de Fonoaudiologia. 14. Descrição das atividades diversas não condizentes com o curso de Fonoaudiologia encontrado. 15. Completar quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Situações</p></td>      <td rowspan="1" colspan="1"><p>Número (Total)</p></td>      <td rowspan="1" colspan="1"><p>Instituições Concedente (Relacionar)</p></td>      <td rowspan="1" colspan="1"><p>Instituições de Ensino (Relacionar)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudantes sendo supervisionados por pessoa não inscrita no Conselho Regional de Fonoaudiologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudantes encontrados sem supervisão de pessoa da parte concedente com inscrição no Conselho Regional de Fonoaudiologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudantes sem professor orientador da instituição de ensino</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inconsistências identificadas entre os documentos relacionados ao estágio e as atividades verificadas in loco</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Situações | Número (Total) | Instituições Concedente (Relacionar) | Instituições de Ensino (Relacionar) |
+| --- | --- | --- | --- |
+| Estudantes sendo supervisionados por pessoa não inscrita no Conselho Regional de Fonoaudiologia |  |  |  |
+| Estudantes encontrados sem supervisão de pessoa da parte concedente com inscrição no Conselho Regional de Fonoaudiologia |  |  |  |
+| Estudantes sem professor orientador da instituição de ensino |  |  |  |
+| Inconsistências identificadas entre os documentos relacionados ao estágio e as atividades verificadas in loco |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>16 - Observações/Fatos relevantes (descrever questões relevantes não contempladas nas questões acima dispostas):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+16 - Observações/Fatos relevantes (descrever questões relevantes não contempladas nas questões acima dispostas):
 
 ANEXO III - INSTRUMENTO DA UNIDADE CONCEDENTE
 
 1\. Dados Administrativos do Campo Concedente de Estágio
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Serviço de Fonoaudiologia do(a) inserir nome fantasia da Unidade Concedente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Profissional Fonoaudiólogos Responsável: Profissional Fonoaudiólogos responsável pelo serviço de Fonoaudiologia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº CRFa: do Profissional Fonoaudiólogos Responsável</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Horário de Trabalho:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço Completo da Unidade Concedente:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza: ( ) Público ( ) Privado</p></td>      <td rowspan="1" colspan="1"><p>Filantropia: ( ) Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Representante Legal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Horário de Funcionamento:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Serviço de Fonoaudiologia do(a) inserir nome fantasia da Unidade Concedente</td></tr>
+<tr><td colspan="2">Profissional Fonoaudiólogos Responsável: Profissional Fonoaudiólogos responsável pelo serviço de Fonoaudiologia.</td></tr>
+<tr><td>Nº CRFa: do Profissional Fonoaudiólogos Responsável</td><td>Telefone:</td></tr>
+<tr><td>E-mail:</td><td>Horário de Trabalho:</td></tr>
+<tr><td colspan="2">Razão Social:</td></tr>
+<tr><td colspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">Endereço Completo da Unidade Concedente:</td></tr>
+<tr><td>Natureza: ( ) Público ( ) Privado</td><td>Filantropia: ( ) Sim ( ) Não</td></tr>
+<tr><td colspan="2">Representante Legal:</td></tr>
+<tr><td colspan="2">Horário de Funcionamento:</td></tr>
+</table>
 
 2\. Informações sobre o campo de estágio na unidade concedente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>A unidade concedente é campo de estágio nos níveis: ( ) Superior ( ) Médio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade do estágio: ( )Obrigatório ( ) Não obrigatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relacionar as Escolas/Faculdades que dispõem de estagiários na unidade concedente:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quais os setores dispõem de estagiários de curso de Fonoaudiologia:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quais os turnos em que há estagiário:</p><p>( ) Matutino ( ) Vespertino ( ) Noturno</p></td>     </tr>    </tbody>   </table>
+A unidade concedente é campo de estágio nos níveis: ( ) Superior ( ) Médio
+
+Modalidade do estágio: ( )Obrigatório ( ) Não obrigatório
+
+Relacionar as Escolas/Faculdades que dispõem de estagiários na unidade concedente:
+
+Quais os setores dispõem de estagiários de curso de Fonoaudiologia:
+
+Quais os turnos em que há estagiário:
+
+( ) Matutino ( ) Vespertino ( ) Noturno
 
 3\. Documentação solicitada a ser enviada para o CRFa no prazo de 15 dias úteis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 4\. Outras Informações Relevantes:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 FISCAL DO CRFA
 

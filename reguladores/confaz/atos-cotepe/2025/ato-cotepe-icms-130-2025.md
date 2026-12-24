@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Amaz
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>AMAZONAS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>AM</p> </td> <td> <p>Diesel, GLP/GLGN e Gasolina A</p> </td> <td> <p>IMPORTAÇÃO/<br> TRANSFERÊNCIA</p> </td> <td> <p>40.180.943/0001-68</p> </td> <td> <p>05.527.487-7</p> </td> <td> <p>REFINARIA DE MANAUS S.A.</p> </td> <td> <p>1º.08.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>AMAZONAS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>AM</td><td>Diesel, GLP/GLGN e Gasolina A</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA</td><td>40.180.943/0001-68</td><td>05.527.487-7</td><td>REFINARIA DE MANAUS S.A.</td><td>1º.08.2025</td></tr>
+</table>
 
 ”.
 

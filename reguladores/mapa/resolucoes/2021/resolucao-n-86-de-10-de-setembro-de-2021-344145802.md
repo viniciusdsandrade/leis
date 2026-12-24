@@ -31,7 +31,21 @@ Presidente do Comitê
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Cultura</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>Grãos de Inverno1</p></td>      <td rowspan="1" colspan="1"><p>R$ 400.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Grãos de Verão2</p></td>      <td rowspan="1" colspan="1"><p>R$ 257.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Milho 1ª safra</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Frutas</p></td>      <td rowspan="1" colspan="1"><p>R$ 72.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pecuário</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Florestas</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Grãos de Verão2 (Norte/Nordeste)</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Milho 1ª safra (Norte/Nordeste)</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Projeto-Piloto Pronaf (grãos de verão)</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Projeto-Piloto Pronaf (milho 1ª safra)</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Projeto-Piloto Pronaf (banana/maçã/uva)</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Outros3</p></td>      <td rowspan="1" colspan="1"><p>R$ 46.243.140</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 924.243.140</p></td>     </tr>    </tbody>   </table>
+| Mês | Cultura | Valor |
+| --- | --- | --- |
+| Junho | Grãos de Inverno1 | R$ 400.000.000 |
+|  | Grãos de Verão2 | R$ 257.000.000 |
+|  | Milho 1ª safra | R$ 15.000.000 |
+|  | Frutas | R$ 72.000.000 |
+|  | Pecuário | R$ 7.000.000 |
+|  | Florestas | R$ 2.000.000 |
+|  | Grãos de Verão2 (Norte/Nordeste) | R$ 40.000.000 |
+|  | Milho 1ª safra (Norte/Nordeste) | R$ 10.000.000 |
+|  | Projeto-Piloto Pronaf (grãos de verão) | R$ 62.000.000 |
+|  | Projeto-Piloto Pronaf (milho 1ª safra) | R$ 10.000.000 |
+|  | Projeto-Piloto Pronaf (banana/maçã/uva) | R$ 3.000.000 |
+|  | Outros3 | R$ 46.243.140 |
+| Total | - | R$ 924.243.140 |
 
 1Grãos de Inverno: aveia, canola, cevada, centeio, milho 2ª safra, feijão 2ª safra, sorgo, trigo e triticale.
 

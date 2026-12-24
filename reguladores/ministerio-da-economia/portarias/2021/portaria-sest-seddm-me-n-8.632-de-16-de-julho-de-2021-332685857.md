@@ -23,7 +23,14 @@ O SECRETÁRIO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Empresa Brasileira de Serviços Hospitalares - Ebserh a ser lotado na sede da Estatal em 7.717 (sete mil setecentos e dezessete) vagas, conforme discriminado no Quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO DE PESSOAL DA SEDE DA EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>PRAZO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro próprio permanente</p></td>      <td rowspan="1" colspan="1"><p>336</p></td>      <td rowspan="1" colspan="1"><p>indeterminado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Temporário demanda emergencial Covid -19</p></td>      <td rowspan="1" colspan="1"><p>7.381</p></td>      <td rowspan="1" colspan="1"><p>28.02.2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>7.717</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">QUADRO DE PESSOAL DA SEDE DA EBSERH</td></tr>
+<tr><td>TIPO</td><td>QUANTIDADE</td><td>PRAZO</td></tr>
+<tr><td>Quadro próprio permanente</td><td>336</td><td>indeterminado</td></tr>
+<tr><td>Quadro Temporário demanda emergencial Covid -19</td><td>7.381</td><td>28.02.2022</td></tr>
+<tr><td>TOTAL</td><td colspan="2">7.717</td></tr>
+</table>
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal são considerados:
 

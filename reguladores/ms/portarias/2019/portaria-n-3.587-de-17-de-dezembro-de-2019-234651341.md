@@ -37,7 +37,26 @@ Considerando a necessidade constante de atualização da Tabela de Procedimentos
 
 **Art. 1º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais (OPM) do Sistema Único de Saúde (SUS), o procedimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO:</p></td><td><p>02.02.03.127-6 - DOSAGEM DE ADENOSINA-DESAMINASE (ADA)</p></td></tr><tr><td><p>Descrição:</p><p></p></td><td><p>Reação cinética para determinação quantitativa da atividade de adenosina-desaminase (ADA) em amostras de soro, plasma, líquido pleural e líquor de humanos para diagnóstico precoce principalmente em formas extrapulmonares de tuberculose.</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>02 - BPA (Individualizado) 04 - AIH (Proc. Especial)</p></td></tr><tr><td><p>Modalidade de Atendimento</p></td><td><p>01 - Ambulatorial 02 Hospitalar 03 Hospital Dia</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>Média Complexidade</p></td></tr><tr><td><p>Financiamento:</p></td><td><p>06 - Média e Alta Complexidade (MAC)</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Quantidade Máxima</p></td><td><p>1</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 meses</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130 anos</p></td></tr><tr><td><p>Valor Serviço Ambulatorial:</p></td><td><p>R$ 13,06</p></td></tr><tr><td><p>Valor Total Ambulatorial:</p></td><td><p>R$ 13,06</p></td></tr><tr><td><p>Valor Serviço Hospitalar</p></td><td><p>R$ 13,06</p></td></tr><tr><td><p>Valor Serviço Profissional:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Total Hospitalar:</p></td><td><p>R$ 13,06</p></td></tr><tr><td><p>CBO:</p></td><td><p>221105 - Biólogo</p><p>221205 - Biomédico</p><p>223415 - Farmacêutico analista clínico</p><p>225335 - Médico patologista clínico / medicina laboratorial</p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>145 - Serviço de Diagnóstico por Laboratório Clínico / 003 - Exames Sorológicos e Imunológicos</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>005 Admite liberação de quantidade na AIH</p></td></tr><tr><td><p>Renases:</p></td><td><p>092 Exames Complementares de Diagnóstico: Exames Sorológicos e Imunológicos</p></td></tr></table>
+| PROCEDIMENTO: | 02.02.03.127-6 - DOSAGEM DE ADENOSINA-DESAMINASE (ADA) |
+| --- | --- |
+| Descrição: | Reação cinética para determinação quantitativa da atividade de adenosina-desaminase (ADA) em amostras de soro, plasma, líquido pleural e líquor de humanos para diagnóstico precoce principalmente em formas extrapulmonares de tuberculose. |
+| Instrumento de Registro | 02 - BPA (Individualizado) 04 - AIH (Proc. Especial) |
+| Modalidade de Atendimento | 01 - Ambulatorial 02 Hospitalar 03 Hospital Dia |
+| Complexidade: | Média Complexidade |
+| Financiamento: | 06 - Média e Alta Complexidade (MAC) |
+| Sexo: | Ambos |
+| Quantidade Máxima | 1 |
+| Idade Mínima | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial: | R$ 13,06 |
+| Valor Total Ambulatorial: | R$ 13,06 |
+| Valor Serviço Hospitalar | R$ 13,06 |
+| Valor Serviço Profissional: | R$ 0,00 |
+| Valor Total Hospitalar: | R$ 13,06 |
+| CBO: | 221105 - Biólogo<br>221205 - Biomédico<br>223415 - Farmacêutico analista clínico<br>225335 - Médico patologista clínico / medicina laboratorial |
+| Serviço/Classificação | 145 - Serviço de Diagnóstico por Laboratório Clínico / 003 - Exames Sorológicos e Imunológicos |
+| Atributo Complementar | 005 Admite liberação de quantidade na AIH |
+| Renases: | 092 Exames Complementares de Diagnóstico: Exames Sorológicos e Imunológicos |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 179.026,48 (cento e setenta e nove mil vinte e seis reais e quarenta e oito centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC), dos Estados e do Distrito Federal, conforme anexo a esta Portaria.
 
@@ -53,4 +72,33 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>GESTOR</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>ACRE</p></td><td><p>120000</p></td><td><p>Estadual</p></td><td><p>692,18</p></td></tr><tr><td><p>ALAGOAS</p></td><td><p>270000</p></td><td><p>Estadual</p></td><td><p>2.742,60</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>130000</p></td><td><p>Estadual</p></td><td><p>8.358,40</p></td></tr><tr><td><p>AMAPA</p></td><td><p>160000</p></td><td><p>Estadual</p></td><td><p>535,46</p></td></tr><tr><td><p>BAHIA</p></td><td><p>290000</p></td><td><p>Estadual</p></td><td><p>10.095,38</p></td></tr><tr><td><p>CEARA</p></td><td><p>230000</p></td><td><p>Estadual</p></td><td><p>7.731,52</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>530000</p></td><td><p>Estadual</p></td><td><p>1.227,64</p></td></tr><tr><td><p>ESPIRITO SANTO</p></td><td><p>320000</p></td><td><p>Estadual</p></td><td><p>3.069,10</p></td></tr><tr><td><p>GOIAS</p></td><td><p>520000</p></td><td><p>Estadual</p></td><td><p>2.089,60</p></td></tr><tr><td><p>MARANHAO</p></td><td><p>210000</p></td><td><p>Estadual</p></td><td><p>3.225,82</p></td></tr><tr><td><p>MINAS GERAIS</p></td><td><p>310000</p></td><td><p>Estadual</p></td><td><p>11.610,34</p></td></tr><tr><td><p>MATO GROSSO DO SUL</p></td><td><p>500000</p></td><td><p>Estadual</p></td><td><p>2.272,44</p></td></tr><tr><td><p>MATO GROSSO</p></td><td><p>510000</p></td><td><p>Estadual</p></td><td><p>2.115,72</p></td></tr><tr><td><p>PARA</p></td><td><p>150000</p></td><td><p>Estadual</p></td><td><p>5.955,36</p></td></tr><tr><td><p>PARAIBA</p></td><td><p>250000</p></td><td><p>Estadual</p></td><td><p>2.481,40</p></td></tr><tr><td><p>PERNAMBUCO</p></td><td><p>260000</p></td><td><p>Estadual</p></td><td><p>10.774,50</p></td></tr><tr><td><p>PIAUI</p></td><td><p>220000</p></td><td><p>Estadual</p></td><td><p>1.906,76</p></td></tr><tr><td><p>PARANA</p></td><td><p>410000</p></td><td><p>Estadual</p></td><td><p>6.203,50</p></td></tr><tr><td><p>RIO DE JANEIRO</p></td><td><p>330000</p></td><td><p>Estadual</p></td><td><p>22.724,40</p></td></tr><tr><td><p>RIO GRANDE DO NORTE</p></td><td><p>240000</p></td><td><p>Estadual</p></td><td><p>2.729,54</p></td></tr><tr><td><p>RONDONIA</p></td><td><p>110000</p></td><td><p>Estadual</p></td><td><p>1.240,70</p></td></tr><tr><td><p>RORAIMA</p></td><td><p>140000</p></td><td><p>Estadual</p></td><td><p>470,16</p></td></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>430000</p></td><td><p>Estadual</p></td><td><p>14.222,34</p></td></tr><tr><td><p>SANTA CATARINA</p></td><td><p>420000</p></td><td><p>Estadual</p></td><td><p>5.237,06</p></td></tr><tr><td><p>SERGIPE</p></td><td><p>280000</p></td><td><p>Estadual</p></td><td><p>1.345,18</p></td></tr><tr><td><p>SAO PAULO</p></td><td><p>350000</p></td><td><p>Estadual</p></td><td><p>47.551,46</p></td></tr><tr><td><p>TOCANTINS</p></td><td><p>170000</p></td><td><p>Estadual</p></td><td><p>417,92</p></td></tr><tr><td><p>TOTAL</p></td><td><p>179.026,48</p></td></tr></table>
+| GESTOR | IBGE | GESTÃO | VALOR ANUAL R$ |
+| --- | --- | --- | --- |
+| ACRE | 120000 | Estadual | 692,18 |
+| ALAGOAS | 270000 | Estadual | 2.742,60 |
+| AMAZONAS | 130000 | Estadual | 8.358,40 |
+| AMAPA | 160000 | Estadual | 535,46 |
+| BAHIA | 290000 | Estadual | 10.095,38 |
+| CEARA | 230000 | Estadual | 7.731,52 |
+| DISTRITO FEDERAL | 530000 | Estadual | 1.227,64 |
+| ESPIRITO SANTO | 320000 | Estadual | 3.069,10 |
+| GOIAS | 520000 | Estadual | 2.089,60 |
+| MARANHAO | 210000 | Estadual | 3.225,82 |
+| MINAS GERAIS | 310000 | Estadual | 11.610,34 |
+| MATO GROSSO DO SUL | 500000 | Estadual | 2.272,44 |
+| MATO GROSSO | 510000 | Estadual | 2.115,72 |
+| PARA | 150000 | Estadual | 5.955,36 |
+| PARAIBA | 250000 | Estadual | 2.481,40 |
+| PERNAMBUCO | 260000 | Estadual | 10.774,50 |
+| PIAUI | 220000 | Estadual | 1.906,76 |
+| PARANA | 410000 | Estadual | 6.203,50 |
+| RIO DE JANEIRO | 330000 | Estadual | 22.724,40 |
+| RIO GRANDE DO NORTE | 240000 | Estadual | 2.729,54 |
+| RONDONIA | 110000 | Estadual | 1.240,70 |
+| RORAIMA | 140000 | Estadual | 470,16 |
+| RIO GRANDE DO SUL | 430000 | Estadual | 14.222,34 |
+| SANTA CATARINA | 420000 | Estadual | 5.237,06 |
+| SERGIPE | 280000 | Estadual | 1.345,18 |
+| SAO PAULO | 350000 | Estadual | 47.551,46 |
+| TOCANTINS | 170000 | Estadual | 417,92 |
+| TOTAL | 179.026,48 |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43624"
-sha256_texto: "da7774b507f50c24cbc936da442e3f69336852edbe57a3cf5e9481529d63a522"
+sha256_texto: "987306027c92ec3d96698e2578a8005e262c89978c77dc6774bc52abacbe7de2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 19, de 8 de julho de 2013
@@ -25,7 +25,14 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO os CPF’s abaixo relacionados por terem sido constatada fraude nas inscrições:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO</p>    </td>   </tr>   <tr>    <td>    <p>034.597.601-27 </p>    </td>    <td>    <p>ANTONIO ALVES FIGUEIREDO </p>    </td>    <td>    <p>13161.721097/2011-58 </p>    </td>   </tr>   <tr>    <td>    <p>030.910.171-92 </p>    </td>    <td>    <p>APARICIO IBARRA </p>    </td>    <td>    <p>13161.720961/2011-02 </p>    </td>   </tr>   <tr>    <td>    <p>029.680.411-85 </p>    </td>    <td>    <p>DOMINGA LOPES </p>    </td>    <td>    <p>13161.000035/2011-17 </p>    </td>   </tr>   <tr>    <td>    <p>744.340.471-91 </p>    </td>    <td>    <p>GILBERTO COLMAN CÁCERES </p>    </td>    <td>    <p>13161.721055/2011-17 </p>    </td>   </tr>   <tr>    <td>    <p>744.283.651-87 </p>    </td>    <td>    <p>MARIA FRANCISCA LOPES </p>    </td>    <td>    <p>13161.721096/2011-11 </p>    </td>   </tr>   <tr>    <td>    <p>748.952.491-15 </p>    </td>    <td>    <p>VICENTA ACOSTA </p>    </td>    <td>    <p>13161.721061/2011-74 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 034.597.601-27 | ANTONIO ALVES FIGUEIREDO | 13161.721097/2011-58 |
+| 030.910.171-92 | APARICIO IBARRA | 13161.720961/2011-02 |
+| 029.680.411-85 | DOMINGA LOPES | 13161.000035/2011-17 |
+| 744.340.471-91 | GILBERTO COLMAN CÁCERES | 13161.721055/2011-17 |
+| 744.283.651-87 | MARIA FRANCISCA LOPES | 13161.721096/2011-11 |
+| 748.952.491-15 | VICENTA ACOSTA | 13161.721061/2011-74 |
 
 ELVIS CAIÇARA DA SILVA
 

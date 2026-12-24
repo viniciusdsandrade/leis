@@ -21,7 +21,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, a seguinte instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade de Pisa - Itália</p></td>      <td rowspan="1" colspan="1"><p>Silvia Bruti</p></td>      <td rowspan="1" colspan="1"><p><em>Via Lungarno Antonio Pacinotti</em>, 43, 56126 Pisa PI - Itália.</p></td>     </tr>    </tbody>   </table>
+| Instituição | Responsável | Endereço |
+| --- | --- | --- |
+| Universidade de Pisa - Itália | Silvia Bruti | *Via Lungarno Antonio Pacinotti*, 43, 56126 Pisa PI - Itália. |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 03 (três) anos.
 

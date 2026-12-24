@@ -23,7 +23,15 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 **Art. 1°** Fixar, para o exercício de 2020, os seguintes valores de anuidades das pessoas jurídicas: § 1º - Para as pessoas jurídicas abaixo relacionadas: valor de R$ 581,52 (quinhentos e oitenta e um reais e cinquenta e dois centavos: I - microempresas e empresas de pequeno porte; II - restaurantes comerciais; III - empresas que forneçam cestas de alimentos, desde que não seja esta sua atividade principal; IV - empresas que fabriquem, industrializem, manipulem, importem, distribuam ou comercializem alimentos destinados ao consumo humano para fins especiais, desde que essas atividades não sejam preponderantes sobre as demais descritas no objeto social da empresa; e V - pessoas jurídicas enquadradas no regime tributário do SIMPLES. § 2º Para as demais pessoas jurídicas não incluídas no § 1º deste artigo, serão adotados os valores abaixo conforme a faixa de capital social da empresa:
 
-<table><tr></tr><tr><td><p>FAIXAS DO CAPITAL SOCIAL (EM REAIS)</p></td><td><p>VALOR DA ANUIDADE (EM REAIS)</p></td></tr><tr><td><p>Até R$ 50.000,00</p></td><td><p>R$ 785,84</p></td></tr><tr><td><p>De 50.000,01 até 200.000,00</p></td><td><p>R$ 1.571,67</p></td></tr><tr><td><p>De 200.000,01 até 500.000,00</p></td><td><p>R$ 2.357,50</p></td></tr><tr><td><p>De 500.000,01 até 1.000.000,00</p></td><td><p>R$ 3.143,36</p></td></tr><tr><td><p>De 1.000.000,01 até 2.000.000,00</p></td><td><p>R$ 3.929,17</p></td></tr><tr><td><p>De 2.000.000,01 até 10.000.000,00</p></td><td><p>R$ 4.715,02</p></td></tr><tr><td><p>Acima de 10.000.000,00</p></td><td><p>R$ 6.286,68</p></td></tr></table>
+| FAIXAS DO CAPITAL SOCIAL (EM REAIS) | VALOR DA ANUIDADE (EM REAIS) |
+| --- | --- |
+| Até R$ 50.000,00 | R$ 785,84 |
+| De 50.000,01 até 200.000,00 | R$ 1.571,67 |
+| De 200.000,01 até 500.000,00 | R$ 2.357,50 |
+| De 500.000,01 até 1.000.000,00 | R$ 3.143,36 |
+| De 1.000.000,01 até 2.000.000,00 | R$ 3.929,17 |
+| De 2.000.000,01 até 10.000.000,00 | R$ 4.715,02 |
+| Acima de 10.000.000,00 | R$ 6.286,68 |
 
 **§ 3º** Com exceção das Eirelis (empresas individuais de responsabilidade limitada), as empresas individuais constituídas por um nutricionista, enquadradas em quaisquer das situações previstas no § 1º deste artigo, pagarão, quando requerido e deferido pelos respectivos Regionais, a anuidade calculada pela metade do valor previsto artigo supracitado. § 4º Os Microempreendedores Individuais (MEI) terão os custos reduzidos a 0 (zero), inclusive os prévios, à inscrição, ao registro, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de baixa e encerramento, assim como os valores referentes a taxas, a emolumentos e a demais contribuições, inclusive de anotação de responsabilidade técnica. Parágrafo único. Os Conselhos Regionais de Nutricionistas poderão exigir a apresentação de balanço patrimonial do último exercício encerrado, fixando a anuidade com base no capital social neste indicado, quando o valor do capital social expresso nos atos constitutivos da pessoa jurídica não traduzir expressão monetária atualizada.
 

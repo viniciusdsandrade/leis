@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42699/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42699"
-sha256_texto: "02bcb5b6c8d8221b510b83991ad68ae1d1c6442fc43478e737729f18f1b7e7b7"
+sha256_texto: "7f96346f3b26adb540bc8e62122295924ce46d63a7cbefce75affdb40250a39f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 18, de 7 de junho de 2013
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>02.961.185/0001-26 </p>    </td>   </tr>   <tr>    <td>    <p>70.105.408/0001-03 </p>    </td>   </tr>  </table>
+02.961.185/0001-26
+
+70.105.408/0001-03

@@ -23,7 +23,21 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.69</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 083 - Contendo bosutinibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 084 - Contendo crizotinibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 085 - Contendo eltrombopague olamina</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 086 - Contendo succinato de ribociclibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 087 - Contendo fosfato de ruxolitinibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 044 - Contendo cladribina</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 045 - Contendo alpelisibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 046 - Contendo abrocitinibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.90.99</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 035 - Braço Robótico articulável para procedimentos cirúrgicos de joelho e quadril, de plástico ABS, aço macio e aço inoxidável, com conector e porta USB</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 036 - Peça de mão para ressecções ósseas em procedimentos cirúrgicos robóticos de joelho e quadril, munida de acessórios</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA |
+| --- | --- | --- |
+| 3004.90.69 | Outros |  |
+|  | Ex 083 - Contendo bosutinibe | 0 |
+|  | Ex 084 - Contendo crizotinibe | 0 |
+|  | Ex 085 - Contendo eltrombopague olamina | 0 |
+|  | Ex 086 - Contendo succinato de ribociclibe | 0 |
+|  | Ex 087 - Contendo fosfato de ruxolitinibe | 0 |
+| 3004.90.79 | Outros |  |
+|  | Ex 044 - Contendo cladribina | 0 |
+|  | Ex 045 - Contendo alpelisibe | 0 |
+|  | Ex 046 - Contendo abrocitinibe | 0 |
+| 9018.90.99 | Outros |  |
+|  | Ex 035 - Braço Robótico articulável para procedimentos cirúrgicos de joelho e quadril, de plástico ABS, aço macio e aço inoxidável, com conector e porta USB | 0 |
+|  | Ex 036 - Peça de mão para ressecções ósseas em procedimentos cirúrgicos robóticos de joelho e quadril, munida de acessórios | 0 |
 
 **Art. 2º** Esta Resolução entra em vigor sete dias após a data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5150/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5150/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5150"
-sha256_texto: "6a9ba15d0f41947219479d152186ffd155a72e922fe0d24fd9974e2a3e5056a2"
+sha256_texto: "f50e7c674812cdbcf14ca18b65daf96f4ca3de3dc8c981a322495e777a813281"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 67, de 25 de novembro de 2005
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: escolar Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584cm³ Marca: VW Fabricante: Volkswagen do Brasil Ltda. Ano/modelo: 2006 Nome do veículo: Kombi Versão: lotação Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584cm³ Marca: VW Fabricante: Volkswagen do Brasil Ltda. Ano/modelo: 2006
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Kombi </p>    </td>     </tr>   <tr>    <td>    <p>Versão:    escolar </p>    </td>    </tr>   <tr>    <td>     <p>Capacidade de transporte:    15 (quinze) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por centelha (gasolina e álcool) </p>    </td>    </tr>    <tr>    <td>    <p>Cilindradas: 1.584cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca: VW    </p>     </td>    </tr>   <tr>    <td>    <p>Fabricante:    Volkswagen do Brasil Ltda. </p>    </td>    </tr>   <tr>     <td>    <p>Ano/modelo: 2006 </p>    </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Kombi </p>    </td>     </tr>   <tr>    <td>    <p>Versão:    lotação </p>    </td>    </tr>   <tr>    <td>     <p>Capacidade de transporte:    12 (doze) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por centelha (gasolina e álcool) </p>    </td>    </tr>    <tr>    <td>    <p>Cilindradas: 1.584cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca: VW    </p>     </td>    </tr>   <tr>    <td>    <p>Fabricante:    Volkswagen do Brasil Ltda.</p>    <p>Ano/modelo:    2006</p>    </td>    </tr>   </tbody></table>
+Nome do veículo: Kombi
+
+Versão: escolar
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda.
+
+Ano/modelo: 2006
+
+Nome do veículo: Kombi
+
+Versão: lotação
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda.
+
+Ano/modelo: 2006

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59495/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59495/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59495"
-sha256_texto: "80c7a047618fb978a07f569b9ff8c9d17c02ba47f4816b62f7544c7ec98b3d54"
+sha256_texto: "3e39eb740d5e6aab9947d94fffb5d6eee3dd59bafb6917fc2ab076bcc960b26d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 17, de 16 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da compet�
 
 **Art. 1º** Fica concedido o Registro Especial para operações com papel imune instituído pelo artigo 1º da Lei n° 11.945, de 4 de junho de 2009, regulamentado pela Instrução Normativa RFB n° 976, de 7 de dezembro de 2009, ao estabelecimento relacionado abaixo.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>ENDEREÇO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			EMPRESARIAL</p>  		</td>  		<td>  			<p>Nº  			DO REGISTRO ESPECIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRISMA  			EDIÇÃO INTEGRADA LTDA - ME</p>  		</td>  		<td>  			<p>RUA  			13 DE MAIO, 509, CENTRO, CANHOTINHO/PE CEP  			55420-000</p>  		</td>  		<td>  			<p>20.113.885/0001-42</p>  		</td>  		<td>  			<p>13409.720193/2014-81</p>  		</td>  		<td>  			<p>UP-04102/03</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | ENDEREÇO | CNPJ | PROCESSO EMPRESARIAL | Nº DO REGISTRO ESPECIAL |
+| --- | --- | --- | --- | --- |
+| PRISMA EDIÇÃO INTEGRADA LTDA - ME | RUA 13 DE MAIO, 509, CENTRO, CANHOTINHO/PE CEP 55420-000 | 20.113.885/0001-42 | 13409.720193/2014-81 | UP-04102/03 |
 
 **Art. 2°.** O número de inscrição no registro especial, composto na forma prescrita no art. 2°, § 2°, da Instrução Normativa RFB nº 976/2009 é específico para cada atividade do estabelecimento, conforme instruído no respectivo processo administrativo.
 

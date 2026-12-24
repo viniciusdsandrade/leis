@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58538/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58538/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58538"
-sha256_texto: "e967512c9167a07d8ef5e86366947175b21ef30ec462811b9d9fbb6da1986c64"
+sha256_texto: "e840ac5d0b00f3cb80a482152e7e4ae9b0a95f46b5108ab458a6dfa14df5ae01"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 68, de 21 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Empresa  			- Nome Empresarial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.694.771/0001-26</p>  		</td>  		<td>  			<p>CGW  			TERMOPLASTICOS LTDA - ME</p>  		</td>  	</tr>  </table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 00.694.771/0001-26 | CGW TERMOPLASTICOS LTDA - ME |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44422"
-sha256_texto: "d206eb460ebb353b18d92f409b4b31ac7dec68b48fbdfb7737055d4192db594e"
+sha256_texto: "70fabfb00f71f5a19748dbbd9e1899dba0b72806d9e869f360b930f7a0ccccf9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 2, de 2 de agosto de 2013
@@ -43,4 +43,7 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.752.408/0001-45 </p>    </td>    <td>    <p>SMC COMERCIAL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.765.732/0001-06 </p>    </td>    <td>    <p>NCL COMERCIAL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>10.631.307/0001-44 </p>    </td>    <td>    <p>BOMPORTE INDUSTRIA E COMERCIO DE AP </p>    </td>   </tr>  </table>
+| 02.752.408/0001-45 | SMC COMERCIAL LTDA - ME |
+| --- | --- |
+| 02.765.732/0001-06 | NCL COMERCIAL LTDA - ME |
+| 10.631.307/0001-44 | BOMPORTE INDUSTRIA E COMERCIO DE AP |

@@ -37,10 +37,16 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regional Médio Purus</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>FG-3</p></td>     </tr>    </tbody>   </table>
+| Regional Médio Purus | 1 | Coordenador | DAS 101.3 |
+| --- | --- | --- | --- |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+|  | 7 |  | FG-3 |
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÕES TÉNICAS LOCAIS</p></td>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÕES TÉNICAS LOCAIS</p></td>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>    </tbody>   </table>
+| COORDENAÇÕES TÉNICAS LOCAIS | 122 | Coordenador | DAS 101.1 |
+| --- | --- | --- | --- |
+| COORDENAÇÕES TÉNICAS LOCAIS | 118 | Chefe | FCPE 101.1 |
 
 ........................................................................................................................" (NR)

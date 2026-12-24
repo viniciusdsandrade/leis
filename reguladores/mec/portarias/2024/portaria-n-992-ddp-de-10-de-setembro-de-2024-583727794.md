@@ -27,6 +27,9 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 02 (duas).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Heloisa Costa</p></td>      <td rowspan="1" colspan="1"><p>9,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Genilson Geraldo</p></td>      <td rowspan="1" colspan="1"><p>9,26</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Heloisa Costa | 9,73 |
+|  | Genilson Geraldo | 9,26 |
 
 NILTON JORGE DE QUADRA

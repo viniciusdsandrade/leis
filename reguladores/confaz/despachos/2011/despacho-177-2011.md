@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 177 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      Visão Sistemas e Tecnologia Ltda     </p>    </td>    <td>     <p>      13.960.694/0001-50     </p>    </td>    <td>     <p>      R. Carolina Machado, 380 sl 606 Madureira     </p>     <p>      Rio de Janeiro/RJ     </p>     <p>      CEP 21.351-021     </p>    </td>   </tr><tr><td>     <p>      Bittar Computadores e Sistemas Ltda - ME     </p>    </td>    <td>     <p>      04.110.879/0001-85     </p>    </td>    <td>     <p>      Rua Buganville, 434     </p>     <p>      Eldorado     </p>     <p>      Contagem/MG     </p>     <p>      Cep: 32315-090     </p>    </td>   </tr><tr><td>     <p>      Alcatéia Servicos de Informatica Ltda     </p>    </td>    <td>     <p>      03.191.614/0001-96     </p>    </td>    <td>     <p>      Avenida Miriam, Nº 107, C 02, Bairro Centro,     </p>     <p>      Carapicuiba/SP     </p>     <p>      CEP 06320-060     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Visão Sistemas e Tecnologia Ltda | 13.960.694/0001-50 | R. Carolina Machado, 380 sl 606 Madureira<br>Rio de Janeiro/RJ<br>CEP 21.351-021 |
+| Bittar Computadores e Sistemas Ltda - ME | 04.110.879/0001-85 | Rua Buganville, 434<br>Eldorado<br>Contagem/MG<br>Cep: 32315-090 |
+| Alcatéia Servicos de Informatica Ltda | 03.191.614/0001-96 | Avenida Miriam, Nº 107, C 02, Bairro Centro,<br>Carapicuiba/SP<br>CEP 06320-060 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

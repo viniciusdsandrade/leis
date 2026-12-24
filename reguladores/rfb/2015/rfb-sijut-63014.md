@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63014/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63014/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63014"
-sha256_texto: "296227600a52439e3877aa4b6d57946805270f5f229f08853e13069e783f99b3"
+sha256_texto: "f627876575a34753f24cddaf3097d0267663dc92a77a89595516c1fb9f0e55b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 13, de 8 de abril de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Telecom S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			71.208.516/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto Ultra Banda Larga - Uberlândia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			2.732, de 19 de novembro de 2014, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 20 de novembro de 2014, seção 1,  			pág. 61.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 02/01/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Telecom S/A
+
+CNPJ: 71.208.516/0001-74
+
+Nome do Projeto: Projeto Ultra Banda Larga - Uberlândia
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 2.732, de 19 de novembro de 2014, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 20 de novembro de 2014, seção 1, pág. 61.
+
+Prazo Estimado do Projeto: 02/01/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

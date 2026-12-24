@@ -31,4 +31,6 @@ Des. WALDIR LEÔNCIO JÚNIOR
 
 ## Anexo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>      <td rowspan="1" colspan="1"><p>Nível - CJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>GABINETE DA SEGUNDA VICE-PRESIDÊNCIA - GSVP</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>    </tbody>   </table>
+| item | Localização | Nível - CJ |
+| --- | --- | --- |
+| 1 | GABINETE DA SEGUNDA VICE-PRESIDÊNCIA - GSVP | CJ-01 |

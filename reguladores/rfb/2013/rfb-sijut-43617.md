@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43617/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43617/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43617"
-sha256_texto: "353d82c5eb1074e9a1414305b5b7ca2bd2953753e437d808f43e343854ac9b21"
+sha256_texto: "d9f0105adbd70a3925c9a1d0f684f5aa103e276b61f4873657c7bc9898b62568"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 119, de 4 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.800 (dez mil e oitocentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Qtde Unidades </p>    </td>    <td>    <p>Qtde Caixas </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>10.800 </p>    </td>    <td>    <p>900 </p>    </td>    <td>    <p>JACK DA-NIEL'S BLACK </p>    </td>    <td>    <p>Uísque Americano, em caixas de 12 garrafas de 1000 ml 40 GL, idade até    8 anos. </p>    </td>   </tr>  </table>
+| Qtde Unidades | Qtde Caixas | Marca Comercial | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| 10.800 | 900 | JACK DA-NIEL'S BLACK | Uísque Americano, em caixas de 12 garrafas de 1000 ml 40 GL, idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

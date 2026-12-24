@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56530/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56530/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56530"
-sha256_texto: "b04f1d306f5561c41d8a62427b58e0d29413311ff134b00d40173051d8e27204"
+sha256_texto: "709bf88332386179de913322363e5fce01705623f18291fc7edefd7ba5bb6633"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 47, de 23 de setembro de 2014
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA - RS, no uso da atribuiç
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Inscrição:</p>  		</td>  		<td>  			<p>Pessoa  			Jurídica:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.339.108/0001-64</p>  		</td>  		<td>  			<p>VLADIMIR  			GONÇALVES SEIXAS - ME</p>  		</td>  	</tr>  </table>
+| Inscrição: | Pessoa Jurídica: |
+| --- | --- |
+| 04.339.108/0001-64 | VLADIMIR GONÇALVES SEIXAS - ME |
 
 ARAQUÉM FERREIRA BRUM

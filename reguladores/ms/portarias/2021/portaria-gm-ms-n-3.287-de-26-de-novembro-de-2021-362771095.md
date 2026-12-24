@@ -39,4 +39,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR</p></td>      <td rowspan="1" colspan="1"><p>COMPETÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280030</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL ZONA SUL DES FERNANDO FRANCO</p></td>      <td rowspan="1" colspan="1"><p>0002372</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PT/GM/MS Nº 745, DE 20/04/2021</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>OUT/21</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PORTARIA DE AUTORIZAÇÃO | Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR | COMPETÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280030 | ARACAJU | HOSPITAL MUNICIPAL ZONA SUL DES FERNANDO FRANCO | 0002372 | MUNICIPAL | PT/GM/MS Nº 745, DE 20/04/2021 | 6 | OUT/21 |

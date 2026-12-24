@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56470/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56470"
-sha256_texto: "b69c1b3208ce94279cc5cc09ea645f09ef1b5f6fe205ec7214af468ed604cc6f"
+sha256_texto: "186a6d5dd112d733b60ebcd732f8e6d87b6abceabe814ea126d88ecdf70a5b6b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 5, de 19 de setembro de 2014
@@ -35,4 +35,20 @@ ADRIANA MORAES MARQUE SANAN
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			BÁLSAMO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			CARVALHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			CEREJEIRA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			BLEND</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			MELADINHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			JEQUITIBÁ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			IMPERIAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			IMPERIAL</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			BÁLSAMO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			PRATA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			CARVALHO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			CEREJEIRA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			MELADINHA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.549.043/0001-47</p>  		</td>  		<td>  			<p>ENGENHOS  			JEQUITIBÁ</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.549.043/0001-47 | ENGENHOS BÁLSAMO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS PRATA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS CARVALHO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS CEREJEIRA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS BLEND | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS MELADINHA | De 671ml até 1000ml | 2208.90.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS JEQUITIBÁ | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS IMPERIAL | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.549.043/0001-47 | ENGENHOS IMPERIAL | Até 180ml | 2208.40.00 | G |
+| 11.549.043/0001-47 | ENGENHOS BÁLSAMO | Até 180ml | 2208.40.00 | G |
+| 11.549.043/0001-47 | ENGENHOS PRATA | Até 180ml | 2208.40.00 | G |
+| 11.549.043/0001-47 | ENGENHOS CARVALHO | Até 180ml | 2208.40.00 | G |
+| 11.549.043/0001-47 | ENGENHOS CEREJEIRA | Até 180ml | 2208.40.00 | G |
+| 11.549.043/0001-47 | ENGENHOS MELADINHA | Até 180ml | 2208.90.00 | G |
+| 11.549.043/0001-47 | ENGENHOS JEQUITIBÁ | Até 180ml | 2208.40.00 | G |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48298/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48298/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48298"
-sha256_texto: "d2a098f22fdf4dabf488d19c90c49339cca395bcbf0a3bb9c1b3eed9b5dd0f0c"
+sha256_texto: "faec3986da3c22e4eaf6bff711339d8f2ae48731b2fbdc10d38781ec27498658"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 243, de 3 de dezembro de 2013
@@ -25,7 +25,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 1.155.816 (um milhão, cento e cinqüenta e cinco mil, oitocentos e dezesseis) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>802 </p>    </td>    <td>    <p>9624 </p>    </td>    <td>    <p>Buchanan´s </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. </p>    </td>   </tr>   <tr>    <td>    <p>1105 </p>    </td>    <td>    <p>13260 </p>    </td>    <td>    <p>Johnnie Walker Black Label </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. </p>    </td>   </tr>   <tr>    <td>    <p>10208 </p>    </td>    <td>    <p>61248 </p>    </td>    <td>    <p>Johnnie Walker Gold Label Reserve </p>    </td>    <td>    <p>Uísque escocês acondicionado    em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. </p>    </td>   </tr>   <tr>    <td>    <p>75213 </p>    </td>    <td>    <p>902556 </p>    </td>    <td>    <p>Johnnie Walker Red Label </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>2836 </p>    </td>    <td>    <p>17016 </p>    </td>    <td>    <p>Johnnie Walker Red Label </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 6 garrafas de 1500 ml 40 GL idade até 8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>4244 </p>    </td>    <td>    <p>50928 </p>    </td>    <td>    <p>Grand Old Parr </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. </p>    </td>   </tr>   <tr>    <td>    <p>995 </p>    </td>    <td>    <p>11940 </p>    </td>    <td>    <p>VAT 69 </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>4244 </p>    </td>    <td>    <p>50928 </p>    </td>    <td>    <p>White Horse </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>3193 </p>    </td>    <td>    <p>38316 </p>    </td>    <td>    <p>White Horse </p>    </td>    <td>    <p>Uísque Escocês acondicionado    em caixas de 12 garrafas de 500 ml 40 GL idade até 8 anos. </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 802 | 9624 | Buchanan´s | Uísque Escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 1105 | 13260 | Johnnie Walker Black Label | Uísque Escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 10208 | 61248 | Johnnie Walker Gold Label Reserve | Uísque escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 75213 | 902556 | Johnnie Walker Red Label | Uísque Escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 2836 | 17016 | Johnnie Walker Red Label | Uísque Escocês acondicionado em caixas de 6 garrafas de 1500 ml 40 GL idade até 8 anos. |
+| 4244 | 50928 | Grand Old Parr | Uísque Escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 995 | 11940 | VAT 69 | Uísque Escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 4244 | 50928 | White Horse | Uísque Escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 3193 | 38316 | White Horse | Uísque Escocês acondicionado em caixas de 12 garrafas de 500 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

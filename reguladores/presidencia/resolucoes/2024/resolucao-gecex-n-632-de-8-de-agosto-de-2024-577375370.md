@@ -33,10 +33,14 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.99.90</p></td>      <td rowspan="1" colspan="1"><p>379</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8708.99.90 | 379 |
 
 ## ANEXO II
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.99.90</p></td>      <td rowspan="1" colspan="1"><p>382</p></td>      <td rowspan="1" colspan="1"><p>Conjunto transmissão e eixo traseiro estrutural para tratores agrícolas de até 74,6 kW de potência máxima, 3650 kg de massa máxima, velocidade máxima de até 40 km /h e rotação máxima de motor de até 2800 rpm, de peso máximo maior ou igual a 687 kg, mas menor ou igual a 735 kg, de comprimento máximo de 1659 mm do flange de acoplamento ao motor até o eixo de saída da TDP, de largura máxima entre flanges do eixo traseiro de 1540 mm ou 1242 mm, com transmissão de cambio parcialmente sincronizado de 24 marchas à frente e 24 à ré, com reversor sincronizado e 2 alavancas de cambio laterais, com eixo traseiro diferencial de bloqueio mecânico, com eixo de tomada de potência central para tração auxiliar dianteira (4WD), com eixo de tomada de potência traseira (TDP) de acionamento mecânico de 3 velocidades, 540 rpm @ 2400 rpm no motor (Normal), 540 E rpm @2200 rpm no motor (Econômica) e com sentido de giro sincronizado com o deslocamento da máquina (Proporcional), de potência máxima igual a 67,1 kW, com redutores de rodas epicicloidais, com levantador hidráulico traseiro de capacidade igual a 26 kN e preparação para instalação de cilindros auxiliares que elevam a capacidade para até 32 kN.</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Descrição |
+| --- | --- | --- |
+| 8708.99.90 | 382 | Conjunto transmissão e eixo traseiro estrutural para tratores agrícolas de até 74,6 kW de potência máxima, 3650 kg de massa máxima, velocidade máxima de até 40 km /h e rotação máxima de motor de até 2800 rpm, de peso máximo maior ou igual a 687 kg, mas menor ou igual a 735 kg, de comprimento máximo de 1659 mm do flange de acoplamento ao motor até o eixo de saída da TDP, de largura máxima entre flanges do eixo traseiro de 1540 mm ou 1242 mm, com transmissão de cambio parcialmente sincronizado de 24 marchas à frente e 24 à ré, com reversor sincronizado e 2 alavancas de cambio laterais, com eixo traseiro diferencial de bloqueio mecânico, com eixo de tomada de potência central para tração auxiliar dianteira (4WD), com eixo de tomada de potência traseira (TDP) de acionamento mecânico de 3 velocidades, 540 rpm @ 2400 rpm no motor (Normal), 540 E rpm @2200 rpm no motor (Econômica) e com sentido de giro sincronizado com o deslocamento da máquina (Proporcional), de potência máxima igual a 67,1 kW, com redutores de rodas epicicloidais, com levantador hidráulico traseiro de capacidade igual a 26 kN e preparação para instalação de cilindros auxiliares que elevam a capacidade para até 32 kN. |

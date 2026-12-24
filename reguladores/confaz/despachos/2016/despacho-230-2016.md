@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Federal de Educação, Ciência e Tecnologia da Paraíba – IPB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ERES INFORMÁTICA LTDA</p> </td> <td> <p>06.229.161/0001-38</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:IPB0042016,nome: SFL-SISTEMA FRENTE DE LOJA, versão: 2.5, código MD-5: 3D70269D25D7691E58C02A96C848D36B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ERES INFORMÁTICA LTDA | 06.229.161/0001-38 | Laudo de Análise Funcional PAF-ECF número:IPB0042016,nome: SFL-SISTEMA FRENTE DE LOJA, versão: 2.5, código MD-5: 3D70269D25D7691E58C02A96C848D36B |
 
 2\. Universidade luterana do Brasil (ULBRA) - ULB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SGI SISTEMAS DE INFORMATIZACAO LTDA-EP</p> </td> <td> <p>85.185.841/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:ULB0042016,nome: SÓLIDUS PDV, versão:1.4.0,códigoMD-5: EE8131A9DE686ACAAB1D14AA9E07A022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SGI SISTEMAS DE INFORMATIZACAO LTDA-EP | 85.185.841/0001-73 | Laudo de Análise Funcional PAF-ECF número:ULB0042016,nome: SÓLIDUS PDV, versão:1.4.0,códigoMD-5: EE8131A9DE686ACAAB1D14AA9E07A022 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

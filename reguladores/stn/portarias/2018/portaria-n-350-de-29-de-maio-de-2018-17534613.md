@@ -23,11 +23,36 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>AMAPÁ</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>11.440.623.405,72</p></td><td><p>953.385.283,81</p></td></tr><tr><td><p>BAHIA</p></td><td><p>28.736.781.444,36</p></td><td><p>2.394.731.787,03</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>17.250.699.130,32</p></td><td><p>1.437.558.260,86</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>12.216.900.969,00</p></td><td><p>1.018.075.080,75</p></td></tr><tr><td><p>RIO GRANDE DO NORTE</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>RORAIMA</p></td><td><p>2.699.481.472,44</p></td><td><p>224.956.789,37</p></td></tr></table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| --- | --- | --- |
+| AMAPÁ | Faltam Dados | Faltam Dados |
+| AMAZONAS | 11.440.623.405,72 | 953.385.283,81 |
+| BAHIA | 28.736.781.444,36 | 2.394.731.787,03 |
+| DISTRITO FEDERAL | 17.250.699.130,32 | 1.437.558.260,86 |
+| MARANHÃO | 12.216.900.969,00 | 1.018.075.080,75 |
+| RIO GRANDE DO NORTE | Faltam Dados | Faltam Dados |
+| RORAIMA | 2.699.481.472,44 | 224.956.789,37 |
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>Apucarana/PR</p></td><td><p>181.996.182,72</p></td><td><p>15.166.348,56</p></td></tr><tr><td><p>Bauru/SP</p></td><td><p>629.812.456,44</p></td><td><p>52.484.371,37</p></td></tr><tr><td><p>Blumenau/SC</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Campina Grande/PB</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Coelho Neto/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Cristalina/GO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Diadema/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Guarapuava/PR</p></td><td><p>278.028.877,32</p></td><td><p>23.169.073,11</p></td></tr><tr><td><p>Juazeiro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Maringá/PR</p></td><td><p>1.026.362.898,12</p></td><td><p>85.530.241,51</p></td></tr><tr><td><p>Porto Seguro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Rio de Janeiro/RJ</p></td><td><p>15.731.331.546,60</p></td><td><p>1.310.944.295,55</p></td></tr><tr><td><p>São Carlos/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>São Paulo/SP</p></td><td><p>42.606.116.855,76</p></td><td><p>3.550.509.737,98</p></td></tr><tr><td><p>Umuarama/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Valinhos/SP</p></td><td><p>372.006.561,84</p></td><td><p>31.000.546,82</p></td></tr></table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | 181.996.182,72 | 15.166.348,56 |
+| Bauru/SP | 629.812.456,44 | 52.484.371,37 |
+| Blumenau/SC | Faltam Dados | Faltam Dados |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | 278.028.877,32 | 23.169.073,11 |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.026.362.898,12 | 85.530.241,51 |
+| Porto Seguro/BA | Faltam Dados | Faltam Dados |
+| Rio de Janeiro/RJ | 15.731.331.546,60 | 1.310.944.295,55 |
+| São Carlos/SP | Faltam Dados | Faltam Dados |
+| São Paulo/SP | 42.606.116.855,76 | 3.550.509.737,98 |
+| Umuarama/PR | Faltam Dados | Faltam Dados |
+| Valinhos/SP | 372.006.561,84 | 31.000.546,82 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 693, de 20 de dezembro de 2010, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -35,11 +60,25 @@ R$ 1,00
 
 **Art. 2º** As retificações dos valores da RLR da unidade da Federação abaixo, tendo em vista alterações nas apurações, são as seguintes:
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>São Paulo/SP</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>nov/17</p></td><td><p>895 de 30/10/17</p></td><td><p>38.593.503.656,28</p></td><td><p>3.216.125.304,69</p></td><td><p>38.593.532.475,00</p></td><td><p>3.216.127.706,25</p></td></tr><tr><td><p>dez/17</p></td><td><p>1002 de 29/11/17</p></td><td><p>39.703.953.421,80</p></td><td><p>3.308.662.785,15</p></td><td><p>39.703.982.240,52</p></td><td><p>3.308.665.186,71</p></td></tr><tr><td><p>jan/18</p></td><td><p>1118 de 28/12/17</p></td><td><p>40.674.761.659,80</p></td><td><p>3.389.563.471,65</p></td><td><p>40.674.790.478,52</p></td><td><p>3.389.565.873,21</p></td></tr><tr><td><p>fev/18</p></td><td><p>079 de 31/01/18</p></td><td><p>41.628.253.251,12</p></td><td><p>3.469.021.104,26</p></td><td><p>41.628.282.069,84</p></td><td><p>3.469.023.505,82</p></td></tr><tr><td><p>mar/18</p></td><td><p>184 de 28/02/18</p></td><td><p>41.888.243.791,44</p></td><td><p>3.490.686.982,62</p></td><td><p>41.888.272.610,04</p></td><td><p>3.490.689.384,17</p></td></tr><tr><td><p>abr/18</p></td><td><p>293 de 27/04/18</p></td><td><p>42.071.355.932,64</p></td><td><p>3.505.946.327,72</p></td><td><p>42.071.384.751,36</p></td><td><p>3.505.948.729,28</p></td></tr><tr><td><p>mai/18</p></td><td><p>293 de 27/04/18</p></td><td><p>42.773.935.486,08</p></td><td><p>3.564.494.623,84</p></td><td><p>42.773.964.304,68</p></td><td><p>3.564.497.025,39</p></td></tr></table>
+|  |  |  |  |  | R$ 1,00 |
+| --- | --- | --- | --- | --- | --- |
+| São Paulo/SP |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| nov/17 | 895 de 30/10/17 | 38.593.503.656,28 | 3.216.125.304,69 | 38.593.532.475,00 | 3.216.127.706,25 |
+| dez/17 | 1002 de 29/11/17 | 39.703.953.421,80 | 3.308.662.785,15 | 39.703.982.240,52 | 3.308.665.186,71 |
+| jan/18 | 1118 de 28/12/17 | 40.674.761.659,80 | 3.389.563.471,65 | 40.674.790.478,52 | 3.389.565.873,21 |
+| fev/18 | 079 de 31/01/18 | 41.628.253.251,12 | 3.469.021.104,26 | 41.628.282.069,84 | 3.469.023.505,82 |
+| mar/18 | 184 de 28/02/18 | 41.888.243.791,44 | 3.490.686.982,62 | 41.888.272.610,04 | 3.490.689.384,17 |
+| abr/18 | 293 de 27/04/18 | 42.071.355.932,64 | 3.505.946.327,72 | 42.071.384.751,36 | 3.505.948.729,28 |
+| mai/18 | 293 de 27/04/18 | 42.773.935.486,08 | 3.564.494.623,84 | 42.773.964.304,68 | 3.564.497.025,39 |
 
 **Art. 3º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de junho de 2018, é:
 
-<table><tr><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>MESES REALIZADOS</p></td></tr><tr><td><p>BAHIA</p></td><td><p>27.932.374.934,04</p></td><td><p>2.327.697.911,17</p></td><td><p>12</p></td></tr></table>
+|  |  |  | R$ 1,00 |
+| --- | --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | MESES REALIZADOS |
+| BAHIA | 27.932.374.934,04 | 2.327.697.911,17 | 12 |
 
 **Art. 4º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

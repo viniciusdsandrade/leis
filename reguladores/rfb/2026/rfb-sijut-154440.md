@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154440
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154440"
-sha256_texto: "29d80889185348aa442321bab142203210d619ea86b416500cdc1966f3cbe27a"
+sha256_texto: "432f14aeed8f935db07ded70531e75c1eb24c7400d2f953fb83b03fcb7406619"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 116, de 4 de novembro de 2026
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA/MG, no 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICAS    DO PRODUTO</p>    </td>    <td>    <p>QUANTIDADE</p>    </td>   </tr>   <tr>    <td>    <p>JIM BEAM    FLAVORED</p>    </td>    <td>    <p>12.934    caixas com 12 garrafas de 1000 ml de licor fino de whisky, de graduação    alcoólica de 32,5%.</p>    </td>    <td>    <p>155.208</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICAS DO PRODUTO | QUANTIDADE |
+| --- | --- | --- |
+| JIM BEAM FLAVORED | 12.934 caixas com 12 garrafas de 1000 ml de licor fino de whisky, de graduação alcoólica de 32,5%. | 155.208 |
 
 **Parágrafo único.** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, principalmente a de efetuar o pagamento dos selos e retirá-los na unidade da RFB de seu domicílio fiscal no prazo de 15 (quinze dias) a contar da data de publicação deste ADE, sob pena de ficar sem efeito a autorização para a importação.
 

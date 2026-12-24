@@ -31,4 +31,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 EQUIPES DE ATENÇÃO PRIMÁRIA PRISIONAL DESCREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Ouro Fino</p></td>      <td rowspan="1" colspan="1"><p>314600</p></td>      <td rowspan="1" colspan="1"><p>1596713</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Babaçulândia</p></td>      <td rowspan="1" colspan="1"><p>170300</p></td>      <td rowspan="1" colspan="1"><p>1537008</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>2 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="2"><p>2 EQUIPES</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>INE</td><td>QUANTIDADE</td></tr>
+<tr><td>MG</td><td>Ouro Fino</td><td>314600</td><td>1596713</td><td>1</td></tr>
+<tr><td>TO</td><td>Babaçulândia</td><td>170300</td><td>1537008</td><td>1</td></tr>
+<tr><td>TOTAL</td><td colspan="2">2 MUNICÍPIOS</td><td colspan="2">2 EQUIPES</td></tr>
+</table>

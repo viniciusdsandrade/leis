@@ -123,4 +123,14 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 CRONOGRAMA DOS PROJETOS
 
-<table><tr></tr><tr><td><p>Projeto</p></td><td><p>Estimativa de finalização de Estudos</p></td><td><p>Estimativa de leilão</p></td></tr><tr><td><p>MAC11</p></td><td><p>2º trimestre de 2020</p></td><td><p>1º trimestre de 2021</p></td></tr><tr><td><p>MAC12</p></td><td><p>2º trimestre de 2020</p></td><td><p>1º trimestre de 2021</p></td></tr><tr><td><p>MAC13</p></td><td><p>2º trimestre de 2020</p></td><td><p>1º trimestre de 2021</p></td></tr><tr><td><p>MUC01</p></td><td><p>2º trimestre de 2020</p></td><td><p>1º trimestre de 2021</p></td></tr><tr><td><p>STS08</p></td><td><p>1º trimestre de 2020</p></td><td><p>4º trimestre de 2020</p></td></tr><tr><td><p>STS08-A</p></td><td><p>1º trimestre de 2020</p></td><td><p>4º trimestre de 2020</p></td></tr><tr><td><p>TERSAB</p></td><td><p>2º trimestre de 2020</p></td><td><p>1º trimestre de 2021</p></td></tr><tr><td><p>Porto Organizado de Itajaí/SC</p></td><td><p>1º trimestre de 2022</p></td><td><p>3º trimestre de 2022</p></td></tr><tr><td><p>BR-135/316/MA</p></td><td><p>1º semestre de 2021</p></td><td><p>2º Semestre de 2022</p></td></tr></table>
+| Projeto | Estimativa de finalização de Estudos | Estimativa de leilão |
+| --- | --- | --- |
+| MAC11 | 2º trimestre de 2020 | 1º trimestre de 2021 |
+| MAC12 | 2º trimestre de 2020 | 1º trimestre de 2021 |
+| MAC13 | 2º trimestre de 2020 | 1º trimestre de 2021 |
+| MUC01 | 2º trimestre de 2020 | 1º trimestre de 2021 |
+| STS08 | 1º trimestre de 2020 | 4º trimestre de 2020 |
+| STS08-A | 1º trimestre de 2020 | 4º trimestre de 2020 |
+| TERSAB | 2º trimestre de 2020 | 1º trimestre de 2021 |
+| Porto Organizado de Itajaí/SC | 1º trimestre de 2022 | 3º trimestre de 2022 |
+| BR-135/316/MA | 1º semestre de 2021 | 2º Semestre de 2022 |

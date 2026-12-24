@@ -31,7 +31,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>BOURBON SPECIALTY COFFEES S/A</p> </td> <td> <p>03.586.538/0005-41</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 29 | BOURBON SPECIALTY COFFEES S/A | 03.586.538/0005-41 |
 
 ”.
 

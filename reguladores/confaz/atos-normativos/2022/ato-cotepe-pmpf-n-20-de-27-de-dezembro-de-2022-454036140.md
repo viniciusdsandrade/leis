@@ -31,7 +31,12 @@ CONSIDERANDO a solicitação da Secretaria da Fazenda do Estado do Pará, recebi
 
 **Art. 1º** O item 14 do Ato COTEPE/PMPF nº 19, de 26 de dezembro de 2022, referente ao Estado do Pará, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GAC</p></td>      <td rowspan="1" colspan="1"><p>GAP</p></td>      <td rowspan="1" colspan="1"><p>QAV</p></td>      <td rowspan="1" colspan="1"><p>AEHC</p></td>      <td rowspan="1" colspan="1"><p>GNV</p></td>      <td rowspan="1" colspan="1"><p>GNI</p></td>      <td rowspan="1" colspan="2"><p>ÓLEO COMBUSTÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>*5,1619</p></td>      <td rowspan="1" colspan="1"><p>*5,1619</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>**4,6228</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>UF</td><td>GAC</td><td>GAP</td><td>QAV</td><td>AEHC</td><td>GNV</td><td>GNI</td><td colspan="2">ÓLEO COMBUSTÍVEL</td></tr>
+<tr><td></td><td></td><td>(R$/ litro)</td><td>(R$/ litro)</td><td>(R$/ litro)</td><td>(R$/ litro)</td><td>(R$/ m³)</td><td>(R$/ m³)</td><td>(R$/ litro)</td><td>(R$/ Kg)</td></tr>
+<tr><td>14</td><td>PA</td><td>*5,1619</td><td>*5,1619</td><td>-</td><td>**4,6228</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

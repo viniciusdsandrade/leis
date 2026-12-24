@@ -23,7 +23,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Inundações, COBRADE: 1.2.1.0.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Manoel Urbano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Rodrigues Alves</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Manoel Urbano |
+| 02 | Rodrigues Alves |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

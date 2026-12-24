@@ -33,7 +33,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2078155</p></td><td><p>Hospital Stella Maris - Congregação das Filhas de Nossa Senhora Stella Maris - Guarulhos (SP)</p></td><td><p></p></td></tr><tr><td><p>26.02 Neonatal</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2078155 | Hospital Stella Maris - Congregação das Filhas de Nossa Senhora Stella Maris - Guarulhos (SP) |  |
+| 26.02 Neonatal |  | 10 |
 
 **Art. 2º** Fica estabelecida a dedução de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 473.472,00 (quatrocentos e setenta e três mil e quatrocentos e setenta e dois reais), incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado de São Paulo e Município de Guarulhos, em decorrência da desabilitação de que trata o art. 1º, conforme Anexo desta Portaria.
 
@@ -45,4 +48,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI TIPO II</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE CUSTEIO</p></td><td><p>VALOR A SER DEDUZIDO DO</p><p>TETO MAC R$ ANO</p></td></tr><tr><td><p>SP</p></td><td><p>Guarulhos</p></td><td><p>Hospital Stella Maris</p></td><td><p>2078155</p></td><td><p>Municipal</p></td><td><p>10 Neonatais</p></td><td><p>PRT nº 1.400/GM/MS, DE 22/07/2003</p></td><td><p>PRT nº 1.643/GM/MS, DE 20/08/2003</p></td><td><p>R$ 473.472,00</p></td></tr><tr><td><p>TOTAL A SER DEDUZIDO DO TETO MAC</p></td><td><p>10 LEITOS</p></td><td><p></p></td><td><p></p></td><td><p>R$ 473.472,00</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | LEITOS UTI TIPO II | PORTARIA DE HABILITAÇÃO | PORTARIA DE CUSTEIO | VALOR A SER DEDUZIDO DO<br>TETO MAC R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Guarulhos | Hospital Stella Maris | 2078155 | Municipal | 10 Neonatais | PRT nº 1.400/GM/MS, DE 22/07/2003 | PRT nº 1.643/GM/MS, DE 20/08/2003 | R$ 473.472,00 |
+| TOTAL A SER DEDUZIDO DO TETO MAC | 10 LEITOS |  |  | R$ 473.472,00 |  |  |  |  |

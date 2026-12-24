@@ -61,4 +61,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150808</p></td>      <td rowspan="1" colspan="1"><p>TUCUMÃ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL E MATERNIDADE SANTO AGOSTINHO</p></td>      <td rowspan="1" colspan="1"><p>2318172</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 166.500,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150808 | TUCUMÃ | HOSPITAL E MATERNIDADE SANTO AGOSTINHO | 2318172 | MUNICIPAL | 81.04 - IAE - PI | R$ 166.500,00 |

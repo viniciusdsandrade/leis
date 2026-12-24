@@ -35,7 +35,9 @@ Considerando o Termo de Ajustamento de Conduta - TAC e a Deliberação CIB 60, d
 
 **Art. 1º** Fica descredenciado o Hospital Psiquiátrico Vera Cruz, localizado no Município de Sorocaba/SP:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ/FMS</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Especializado</p></td><td><p>2082616</p></td><td><p>12.493.507/0001-03</p></td><td><p>Sorocaba</p></td><td><p>671.186</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Tipo | CNES | CNPJ/FMS | Município | IBGE | Gestão |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Hospital Especializado | 2082616 | 12.493.507/0001-03 | Sorocaba | 671.186 | Municipal |
 
 **Art. 2º** O Município de Sorocaba/SP, através da Comissão Intergestores Bipartite - CIB do Estado de São Paulo, deve informar à Coordenação-Geral de Saúde Mental, Álcool e outras Drogas - CGMAD do Ministério da Saúde sobre o destino dos recursos correspondentes ao financiamento do equipamento ora descredenciado, que deverão ser aplicados na sua Rede de Atenção Psicossocial, para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

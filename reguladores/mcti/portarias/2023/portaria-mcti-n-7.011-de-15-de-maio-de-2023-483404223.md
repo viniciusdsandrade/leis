@@ -41,7 +41,13 @@ LUCIANA SANTOS
 
 CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DE ASSISTÊNCIA DIRETA E IMEDIATA A MINISTRA DE ESTADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGGM</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral do Gabinete da Ministra</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGGM</td><td>Coordenação-Geral do Gabinete da Ministra</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................................
 
@@ -51,34 +57,92 @@ CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DE ASSISTÊNCIA DIRETA E IMEDIATA 
 
 B) DEPARTAMENTO DE FUNDOS E INVESTIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGIN</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Investimentos em Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGIN</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGIN</td><td>Coordenação-Geral de Investimentos em Ciência, Tecnologia e Inovação</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>CGIN</td><td></td><td>1</td><td>Assistente</td><td>CCE 2.09</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................................
 
 F) SUBSECRETARIA DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIOFI</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Execução Orçamentária e Financeira de Pessoal</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Divisão</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DIOFI</td><td>Divisão de Execução Orçamentária e Financeira de Pessoal</td><td>1</td><td>Chefe de Divisão</td><td>FCE 1.07</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................................
 
 ## ANEXO XII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA DE CIÊNCIA E TECNOLOGIA PARA O DESENVOLVIMENTO SOCIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGES</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Tecnologia Social e Economia Solidária</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGTA</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Tecnologia Assistiva</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGES</td><td>Coordenação-Geral de Tecnologia Social e Economia Solidária</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGTA</td><td>Coordenação-Geral de Tecnologia Assistiva</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................................
 
 ## ANEXO XIII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA DE DESENVOLVIMENTO TECNOLÓGICO E INOVAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GSTEC</p></td>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GSTEC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGTE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Tecnologias Estratégicas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>GSTEC</td><td>Gabinete</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.13</td></tr>
+<tr><td>GSTEC</td><td></td><td>1</td><td>Assistente</td><td>FCE 2.09</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGTE</td><td>Coordenação-Geral de Tecnologias Estratégicas</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ## ANEXO XVI — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO CENTRO DE TECNOLOGIA DA INFORMAÇÃO RENATO ARCHER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CTI</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE TECNOLOGIA DA INFORMAÇÃO RENATO ARCHER</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CTI</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>CTI</td><td>CENTRO DE TECNOLOGIA DA INFORMAÇÃO RENATO ARCHER</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td>CTI</td><td></td><td>1</td><td>Assistente</td><td>CCE 2.09</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................................
 
 ## ANEXO XXII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO INSTITUTO NACIONAL DE PESQUISAS DA AMAZÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGGE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento, Administração e Gestão Estratégica</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGGE</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIPAN</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Planejamento Estratégico, Monitoramento e Avaliação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NUPAC</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Apoio à Pesquisa no Acre</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NUPPA</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Apoio à Pesquisa no Pará</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NUPRO</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Apoio à Pesquisa em Rondônia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NUPRR</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Apoio à Pesquisa em Roraima</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COTEI</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DICAP</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Apoio à Capacitação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIPO1</p></td>      <td rowspan="1" colspan="1"><p>Divisão do Curso de Pós-Graduação 1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIPO2</p></td>      <td rowspan="1" colspan="1"><p>Divisão do Curso de Pós-Graduação 2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIPO3</p></td>      <td rowspan="1" colspan="1"><p>Divisão do Curso de Pós-Graduação 3</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIPO4</p></td>      <td rowspan="1" colspan="1"><p>Divisão do Curso de Pós-Graduação 4</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGGE</td><td>Coordenação-Geral de Planejamento, Administração e Gestão Estratégica</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>CGGE</td><td></td><td>1</td><td>Assistente Técnico</td><td>FCE 2.02</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DIPAN</td><td>Divisão de Planejamento Estratégico, Monitoramento e Avaliação</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>NUPAC</td><td>Núcleo de Apoio à Pesquisa no Acre</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td>NUPPA</td><td>Núcleo de Apoio à Pesquisa no Pará</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td>NUPRO</td><td>Núcleo de Apoio à Pesquisa em Rondônia</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td>NUPRR</td><td>Núcleo de Apoio à Pesquisa em Roraima</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>COTEI</td><td>Coordenação de Tecnologia e Inovação</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DICAP</td><td>Divisão de Apoio à Capacitação</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>DIPO1</td><td>Divisão do Curso de Pós-Graduação 1</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>DIPO2</td><td>Divisão do Curso de Pós-Graduação 2</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>DIPO3</td><td>Divisão do Curso de Pós-Graduação 3</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>DIPO4</td><td>Divisão do Curso de Pós-Graduação 4</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 .........................................................................................." (NR)

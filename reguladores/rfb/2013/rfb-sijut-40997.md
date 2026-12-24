@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40997/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40997/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40997"
-sha256_texto: "8510bb9a1c6d645e9141369e3d471beb4aa5910bb157578c9db22579cf1f1175"
+sha256_texto: "821548824d40277c4e6fc795f73fff4f98cf5cb2a91b9855a6eeb92bc64ee612"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 12, de 10 de abril de 2013
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Santo Ângelo, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>VINICIUS BERTOL DA SILVA </p>    </td>    <td>    <p>008.428.520-69 </p>    </td>   </tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| VINICIUS BERTOL DA SILVA | 008.428.520-69 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

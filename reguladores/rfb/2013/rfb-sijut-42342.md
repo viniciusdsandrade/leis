@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42342/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42342/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42342"
-sha256_texto: "9899e55ab39b128e42b047e6794ff7a6930e84c22bc40811eac504fa99003f72"
+sha256_texto: "3e933ac9725c2b0f69b37369c9bc7161dc03664f7d33bb983edca520bd62ed06"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 9, de 23 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO    SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>05.950.762/0001-72    </p>    </td>    <td>    <p>ZETRAL    TRANSPORTES E SERVIÇOS LTDA- ME </p>    </td>    <td>    <p>10580.724374/2013-17    </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.950.762/0001-72 | ZETRAL TRANSPORTES E SERVIÇOS LTDA- ME | 10580.724374/2013-17 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

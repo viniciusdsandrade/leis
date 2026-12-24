@@ -33,11 +33,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Nefrologia com hemodiálise, código 15.04:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>24.676.071/0001-77</p></td><td><p>9233911</p></td><td><p>CLIBAHIA / CLINICA DE HEMODIALISE CLIBAHIA EIRELI ME / SALVADOR / BA/ MUNICIPAL</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 24.676.071/0001-77 | 9233911 | CLIBAHIA / CLINICA DE HEMODIALISE CLIBAHIA EIRELI ME / SALVADOR / BA/ MUNICIPAL |
 
 **Art. 2º** Fica desabilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Nefrologia, código 15.01:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF/GESTÃO</p></td></tr><tr><td><p>14.460.609/0001-58</p></td><td><p>0005517</p></td><td><p>CLINICA DE HEMODIALISE NOSSA SENHORA DA GRACA / CLINICA/CENTRO DE ESPECIALIDADE/ SALVADOR / BA/ MUNICIPAL</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF/GESTÃO |
+| --- | --- | --- |
+| 14.460.609/0001-58 | 0005517 | CLINICA DE HEMODIALISE NOSSA SENHORA DA GRACA / CLINICA/CENTRO DE ESPECIALIDADE/ SALVADOR / BA/ MUNICIPAL |
 
 **Art. 3º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 2.172.291,84 (dois milhões, cento e setenta e dois mil, duzentos e noventa e um reais e oitenta e quatro centavos), ao Estado da Bahia e Município de Salvador (BA), destinado ao custeio da Nefrologia.
 

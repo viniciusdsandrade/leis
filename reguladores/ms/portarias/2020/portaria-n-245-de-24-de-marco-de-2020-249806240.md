@@ -33,7 +33,28 @@ Considerando a necessidade de identificar na Tabela de Procedimentos, Medicament
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, OPM do SUS, para identificar ações relativas ao atendimento exclusivo dos pacientes com COVID-19, o seguinte procedimento:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO:</p></td><td><p>03.03.01.022-3 - TRATAMENTO DE INFECÇÂO PELO NOVO CORONAVIRUS - COVID 19</p></td></tr><tr><td><p>DESCRIÇÃO</p></td><td><p>COMPREENDE AS AÇÕES NECESSÁRIAS PARA O TRATAMENTO CLÍNICO DO PACIENTE INTERNADO COM DIAGNÓSTICO DE COVID 19</p></td></tr><tr><td><p>INSTRUMENTO DE REGISTRO</p></td><td><p>03 - AIH (Proc. Principal)</p></td></tr><tr><td><p>MODALIDADE DE ATENDIMENTO</p></td><td><p>02 - Hospitalar</p></td></tr><tr><td><p>COMPLEXIDADE</p></td><td><p>Média Complexidade</p></td></tr><tr><td><p>TIPO DE FINANCIAMENTO</p></td><td><p>06- Média e Alta Complexidade (MAC)</p></td></tr><tr><td><p>MÉDIA DE PERMANÊNCIA</p></td><td><p>05</p></td></tr><tr><td><p>QUANTIDADE MÁXIMA</p></td><td><p>1</p></td></tr><tr><td><p>SEXO</p></td><td><p>Ambos</p></td></tr><tr><td><p>IDADE MÍNIMA</p></td><td><p>0 meses</p></td></tr><tr><td><p>IDADE MÁXIMA</p></td><td><p>130 Anos</p></td></tr><tr><td><p>PONTOS</p></td><td><p>80</p></td></tr><tr><td><p>VALOR DO SERVIÇO AMBULATORIAL (SA)</p></td><td><p>0,00</p></td></tr><tr><td><p>VALOR DO SERVIÇO HOSPITALAR (SH)</p></td><td><p>R$ 1195,99</p></td></tr><tr><td><p>VALOR DO SERVIÇO PROFISSIONAL (SP)</p></td><td><p>R$ 304,01</p></td></tr><tr><td><p>TOTAL HOSPITALAR (TH)</p></td><td><p>R$ 1500,00</p></td></tr><tr><td><p>ATRIBUTOS COMPLEMENTARES</p></td><td><p>Admite permanência à maior</p></td></tr><tr><td><p>CID</p></td><td><p>B342</p></td></tr><tr><td><p>CBO</p></td><td><p>2231F9 Médico Residente; 225103 Médico infectologista;</p><p>225124 Médico Pediatra; 225125 Médico Clínico; 225142 Médico</p><p>da Estratégia de Saúde da Família; 225170 Médico Generalista;</p><p>225127 Médico Pneumologista</p></td></tr><tr><td><p>LEITO</p></td><td><p>03 - Clínico; 07 - Pediátrico;</p></td></tr><tr><td><p>RENASES</p></td><td><p>030 Atendimento de Urgência em Unidades Hospitalares</p><p>198 Oferta de Tratamento Clínico e Cirúrgico para Doenças de</p><p>Interesse de Saúde Pública</p></td></tr></table>
+| PROCEDIMENTO: | 03.03.01.022-3 - TRATAMENTO DE INFECÇÂO PELO NOVO CORONAVIRUS - COVID 19 |
+| --- | --- |
+| DESCRIÇÃO | COMPREENDE AS AÇÕES NECESSÁRIAS PARA O TRATAMENTO CLÍNICO DO PACIENTE INTERNADO COM DIAGNÓSTICO DE COVID 19 |
+| INSTRUMENTO DE REGISTRO | 03 - AIH (Proc. Principal) |
+| MODALIDADE DE ATENDIMENTO | 02 - Hospitalar |
+| COMPLEXIDADE | Média Complexidade |
+| TIPO DE FINANCIAMENTO | 06- Média e Alta Complexidade (MAC) |
+| MÉDIA DE PERMANÊNCIA | 05 |
+| QUANTIDADE MÁXIMA | 1 |
+| SEXO | Ambos |
+| IDADE MÍNIMA | 0 meses |
+| IDADE MÁXIMA | 130 Anos |
+| PONTOS | 80 |
+| VALOR DO SERVIÇO AMBULATORIAL (SA) | 0,00 |
+| VALOR DO SERVIÇO HOSPITALAR (SH) | R$ 1195,99 |
+| VALOR DO SERVIÇO PROFISSIONAL (SP) | R$ 304,01 |
+| TOTAL HOSPITALAR (TH) | R$ 1500,00 |
+| ATRIBUTOS COMPLEMENTARES | Admite permanência à maior |
+| CID | B342 |
+| CBO | 2231F9 Médico Residente; 225103 Médico infectologista;<br>225124 Médico Pediatra; 225125 Médico Clínico; 225142 Médico<br>da Estratégia de Saúde da Família; 225170 Médico Generalista;<br>225127 Médico Pneumologista |
+| LEITO | 03 - Clínico; 07 - Pediátrico; |
+| RENASES | 030 Atendimento de Urgência em Unidades Hospitalares<br>198 Oferta de Tratamento Clínico e Cirúrgico para Doenças de<br>Interesse de Saúde Pública |
 
 **Art. 2º** Fica excluído no atributo CID 10 do procedimento 0303010193 TRATAMENTO DE OUTRAS DOENÇAS CAUSADAS POR VÍRUS (B25 A B34) o código B34.2 Infecção por coronavírus de localização não especificada.
 

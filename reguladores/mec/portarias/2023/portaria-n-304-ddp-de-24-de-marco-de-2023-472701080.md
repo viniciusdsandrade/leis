@@ -31,7 +31,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME BRASIL PINTARELLI</p></td>      <td rowspan="1" colspan="1"><p>7,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANELIZE ZOMKOWSKI SALVI</p></td>      <td rowspan="1" colspan="1"><p>7,38</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | GUILHERME BRASIL PINTARELLI | 7,76 |
+| 2º | ANELIZE ZOMKOWSKI SALVI | 7,38 |
 
 Lista de Pessoas com Deficiência:
 

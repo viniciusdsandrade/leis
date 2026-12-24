@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 11 PR 03</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos Regional de Londrina</p></td></tr><tr><td><p>III - CNPJ: 78.640.489/0003-15</p></td></tr><tr><td><p>IV - CNES: 2781859</p></td></tr><tr><td><p>V - Endereço: Avenida Robert Koch, n° 60, Bairro: Vila Operária, Londrina/PR, CEP: 86.038-440.</p></td></tr></table>
+I - Nº do SNT 3 51 11 PR 03
+
+II - Denominação: Banco de Olhos Regional de Londrina
+
+III - CNPJ: 78.640.489/0003-15
+
+IV - CNES: 2781859
+
+V - Endereço: Avenida Robert Koch, n° 60, Bairro: Vila Operária, Londrina/PR, CEP: 86.038-440.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

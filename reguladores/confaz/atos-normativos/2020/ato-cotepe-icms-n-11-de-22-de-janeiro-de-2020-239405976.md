@@ -25,7 +25,16 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Cear
 
 **Art. 1º** Fica acrescido o campo referente ao Estado do Ceará, com os itens 1 a 7, ao Anexo Único do Ato COTEPE/ICMS 02/20, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Unidade Federada: CEARÁ</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>CE</p></td><td><p>33.000.167/0135-13</p></td><td><p>06.364.348-0</p></td><td><p>Petróleo Brasileira S.A. - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>CE</p></td><td><p>33.000.167/1063-68</p></td><td><p>06.823.230-6</p></td><td><p>Petróleo Brasileira S.A. - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>CE</p></td><td><p>33.000.167/0104-17</p></td><td><p>06.355.406-2</p></td><td><p>Petróleo Brasileira S.A. - PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>CE</p></td><td><p>33.000.167/0055-02</p></td><td><p>06.102.618-2</p></td><td><p>Petróleo Brasileira S.A. - PETROBRAS</p></td></tr><tr><td><p>5</p></td><td><p>CE</p></td><td><p>06.248.349/0007-19</p></td><td><p>06.357.652-0</p></td><td><p>Transportadora Associada de Gás S.A. - TAG</p></td></tr><tr><td><p>6</p></td><td><p>CE</p></td><td><p>06.248.349/0028-43</p></td><td><p>06.366.251-5</p></td><td><p>Transportadora Associada de Gás S.A. - TAG</p></td></tr><tr><td><p>7</p></td><td><p>CE</p></td><td><p>06.248.349/0030-68</p></td><td><p>06.393.035-8</p></td><td><p>Transportadora Associada de Gás S.A. - TAG</p></td></tr></table>
+| Unidade Federada: CEARÁ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | CE | 33.000.167/0135-13 | 06.364.348-0 | Petróleo Brasileira S.A. - PETROBRAS |
+| 2 | CE | 33.000.167/1063-68 | 06.823.230-6 | Petróleo Brasileira S.A. - PETROBRAS |
+| 3 | CE | 33.000.167/0104-17 | 06.355.406-2 | Petróleo Brasileira S.A. - PETROBRAS |
+| 4 | CE | 33.000.167/0055-02 | 06.102.618-2 | Petróleo Brasileira S.A. - PETROBRAS |
+| 5 | CE | 06.248.349/0007-19 | 06.357.652-0 | Transportadora Associada de Gás S.A. - TAG |
+| 6 | CE | 06.248.349/0028-43 | 06.366.251-5 | Transportadora Associada de Gás S.A. - TAG |
+| 7 | CE | 06.248.349/0030-68 | 06.393.035-8 | Transportadora Associada de Gás S.A. - TAG |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial.
 

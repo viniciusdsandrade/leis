@@ -39,4 +39,19 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MS</p></td><td><p>500240</p></td><td><p>CAARAPÓ</p></td><td><p>MUNICIPAL</p></td><td><p>524.708,09</p></td></tr><tr><td><p>MS</p></td><td><p>500480</p></td><td><p>JAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>22.399,08</p></td></tr><tr><td><p>MS</p></td><td><p>500430</p></td><td><p>IGUATEMI</p></td><td><p>MUNICIPAL</p></td><td><p>257.862,07</p></td></tr><tr><td><p>MS</p></td><td><p>500200</p></td><td><p>BATAYPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>88.113,44</p></td></tr><tr><td><p>MS</p></td><td><p>500795</p></td><td><p>TACURU</p></td><td><p>MUNICIPAL</p></td><td><p>17.277,89</p></td></tr><tr><td><p>MS</p></td><td><p>500797</p></td><td><p>TAQUARUSSU</p></td><td><p>MUNICIPAL</p></td><td><p>16.572,62</p></td></tr><tr><td><p>MS</p></td><td><p>500345</p></td><td><p>DEODÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>19.523,57</p></td></tr><tr><td><p>MS</p></td><td><p>500840</p></td><td><p>VICENTINA</p></td><td><p>MUNICIPAL</p></td><td><p>50.281,46</p></td></tr><tr><td><p>MS</p></td><td><p>500090</p></td><td><p>ANTONIO JOÃO</p></td><td><p>MUNICIPAL</p></td><td><p>47.481,44</p></td></tr><tr><td><p>MS</p></td><td><p>500350</p></td><td><p>DOURADINA</p></td><td><p>MUNICIPAL</p></td><td><p>11.060,14</p></td></tr><tr><td><p>MS</p></td><td><p>500085</p></td><td><p>ANGÉLICA</p></td><td><p>MUNICIPAL</p></td><td><p>14.516,37</p></td></tr><tr><td><p>MS</p></td><td><p>500720</p></td><td><p>RIO BRILHANTE</p></td><td><p>MUNICIPAL</p></td><td><p>359.459,77</p></td></tr><tr><td><p>MS</p></td><td><p>500620</p></td><td><p>NOVA ANDRADINA</p></td><td><p>MUNICIPAL</p></td><td><p>636.813,94</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.066.069,88</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- |
+| MS | 500240 | CAARAPÓ | MUNICIPAL | 524.708,09 |
+| MS | 500480 | JAPORÃ | MUNICIPAL | 22.399,08 |
+| MS | 500430 | IGUATEMI | MUNICIPAL | 257.862,07 |
+| MS | 500200 | BATAYPORÃ | MUNICIPAL | 88.113,44 |
+| MS | 500795 | TACURU | MUNICIPAL | 17.277,89 |
+| MS | 500797 | TAQUARUSSU | MUNICIPAL | 16.572,62 |
+| MS | 500345 | DEODÁPOLIS | MUNICIPAL | 19.523,57 |
+| MS | 500840 | VICENTINA | MUNICIPAL | 50.281,46 |
+| MS | 500090 | ANTONIO JOÃO | MUNICIPAL | 47.481,44 |
+| MS | 500350 | DOURADINA | MUNICIPAL | 11.060,14 |
+| MS | 500085 | ANGÉLICA | MUNICIPAL | 14.516,37 |
+| MS | 500720 | RIO BRILHANTE | MUNICIPAL | 359.459,77 |
+| MS | 500620 | NOVA ANDRADINA | MUNICIPAL | 636.813,94 |
+| TOTAL | 2.066.069,88 |  |  |  |

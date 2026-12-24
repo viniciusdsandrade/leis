@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XXVII - Resolução CAMEX nº 43, de 28 de junho de 2018, publicada no D.O.U. de 29 de junho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.46.00</p></td><td><p>- - Outros, de poliésteres, parcialmente orientados</p></td><td><p>2%</p></td><td><p>97.500 toneladas</p></td><td><p>29/06/2018 a 28/06/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.46.00 | - - Outros, de poliésteres, parcialmente orientados | 2% | 97.500 toneladas | 29/06/2018 a 28/06/2019 |
 
 .....................................................................................
 
@@ -35,7 +37,10 @@ b) será concedida inicialmente a cada empresa uma cota máxima de 10.000 tonela
 
 "LXIV - Resolução CAMEX nº 43, de 28 de junho de 2018, publicada no D.O.U. de 29 de junho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3501.10.00</p></td><td><p>- Caseínas</p></td><td><p>2%</p></td><td><p>317 toneladas</p></td><td><p>29/06/2018 a 28/08/2018</p></td></tr><tr><td></td><td><p>Ex 001 - Caseína de coalho (paracaseína)</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3501.10.00 | - Caseínas | 2% | 317 toneladas | 29/06/2018 a 28/08/2018 |
+|  | Ex 001 - Caseína de coalho (paracaseína) |  |  |  |
 
 .....................................................................................
 
@@ -45,19 +50,25 @@ c) será concedida inicialmente a cada empresa uma cota máxima de 100 toneladas
 
 "LXXVI - Resolução CAMEX nº 43, de 28 de junho de 2018, publicada no D.O.U. de 29 de junho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3804.00.20</p></td><td><p>Lignossulfonatos</p></td><td><p>2%</p></td><td><p>72.000 toneladas</p></td><td><p>29/06/2018 a 28/06/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3804.00.20 | Lignossulfonatos | 2% | 72.000 toneladas | 29/06/2018 a 28/06/2019 |
 
 .........................................................................." (NR)
 
 "LXXXVIII - Resolução CAMEX nº 43, de 28 de junho de 2018, publicada no D.O.U. de 29 de junho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3702.10.20</p></td><td><p>Sensibilizados em ambas as faces</p></td><td><p>2%</p></td><td><p>500 toneladas</p></td><td><p>29/06/2018 a 28/12/2018</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3702.10.20 | Sensibilizados em ambas as faces | 2% | 500 toneladas | 29/06/2018 a 28/12/2018 |
 
 .........................................................................." (NR)
 
 "CIII - Resolução CAMEX nº 43, de 28 de junho de 2018, publicada no D.O.U. de 29 de junho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2933.69.91</p></td><td><p>Ametrina</p></td><td><p>2%</p></td><td><p>7.500 toneladas</p></td><td><p>29/06/2018 a 28/06/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2933.69.91 | Ametrina | 2% | 7.500 toneladas | 29/06/2018 a 28/06/2019 |
 
 .........................................................................." (NR)
 
@@ -65,7 +76,11 @@ c) será concedida inicialmente a cada empresa uma cota máxima de 100 toneladas
 
 "CXXIII - Resolução CAMEX nº 43, de 28 de junho de 2018, publicada no D.O.U. de 29 de junho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>1901.10.90</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>502 toneladas</p></td><td><p>29/06/2018 a 28/06/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Preparação alimentícia à base de proteína extensamente hidrolisada do soro de leite modificado nutricionalmente para atender às</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>necessidades nutricionais de lactentes de até 36 meses de idade com necessidades dietoterápicas específicas.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1901.10.90 | Outras | 2% | 502 toneladas | 29/06/2018 a 28/06/2019 |
+|  | Ex 001 - Preparação alimentícia à base de proteína extensamente hidrolisada do soro de leite modificado nutricionalmente para atender às |  |  |  |
+|  | necessidades nutricionais de lactentes de até 36 meses de idade com necessidades dietoterápicas específicas. |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

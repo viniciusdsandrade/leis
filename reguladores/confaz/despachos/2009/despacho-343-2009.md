@@ -26,6 +26,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 343 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     RAPHANET RIO INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     04.779.236/0001-29    </p>   </td>   <td>    <p>     Estrada Francisco da Cruz Nunes n° 5428 COMP 214 -  Pirantinga    </p>    <p>     Niterói - RJ    </p>    <p>     CEP: 24350-310    </p>   </td>  </tr><tr><td>    <p>     BY PRINT ELETRONICA LTDA    </p>   </td>   <td>    <p>     32.560.435/0001-87    </p>   </td>   <td>    <p>     Rua Senador Dantas, 117 - Sala 1835 - Centro    </p>    <p>     Rio de Janeiro - RJ    </p>    <p>     CEP: 20031-201    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| RAPHANET RIO INFORMÁTICA LTDA. | 04.779.236/0001-29 | Estrada Francisco da Cruz Nunes n° 5428 COMP 214 - Pirantinga<br>Niterói - RJ<br>CEP: 24350-310 |
+| BY PRINT ELETRONICA LTDA | 32.560.435/0001-87 | Rua Senador Dantas, 117 - Sala 1835 - Centro<br>Rio de Janeiro - RJ<br>CEP: 20031-201 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

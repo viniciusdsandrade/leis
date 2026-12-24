@@ -29,8 +29,34 @@ GUSTAVO JOSÉ DE GUIMARÃES E SOUZA
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Extraordinário</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( APLICAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6011</p></td><td><p>Cooperação com o Desenvolvimento Nacional</p></td><td><p>7.637.272</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>6011 21C0</p></td><td><p>Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.637.272</p></td></tr><tr><td><p>05 153</p></td><td><p>6011 21C0 6500</p></td><td><p>Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus - Nacional (Crédito Extraordinário)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.637.272</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>7.637.272</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.637.272</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.637.272</p><p></p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Extraordinário |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( APLICAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6011 | Cooperação com o Desenvolvimento Nacional | 7.637.272 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 6011 21C0 | Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus |  |  |  |  |  |  | 7.637.272 |
+| 05 153 | 6011 21C0 6500 | Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus - Nacional (Crédito Extraordinário) |  |  |  |  |  |  | 7.637.272 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 7.637.272 |
+| TOTAL - FISCAL | 7.637.272 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.637.272 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Extraordinário</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6011</p></td><td><p>Cooperação com o Desenvolvimento Nacional</p></td><td><p>7.637.272</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>6011 21C0</p></td><td><p>Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.637.272</p></td></tr><tr><td><p>05 153</p></td><td><p>6011 21C0 6500</p></td><td><p>Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus - Nacional (Crédito Extraordinário)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.637.272</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>7.637.272</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.637.272</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.637.272</p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Extraordinário |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6011 | Cooperação com o Desenvolvimento Nacional | 7.637.272 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 6011 21C0 | Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus |  |  |  |  |  |  | 7.637.272 |
+| 05 153 | 6011 21C0 6500 | Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus - Nacional (Crédito Extraordinário) |  |  |  |  |  |  | 7.637.272 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 300 | 7.637.272 |
+| TOTAL - FISCAL | 7.637.272 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.637.272 |  |  |  |  |  |  |  |  |

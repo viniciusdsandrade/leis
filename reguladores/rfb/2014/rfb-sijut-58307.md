@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58307/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58307/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58307"
-sha256_texto: "8a87605ec5a4173d3b43a08e73e7ffbb35e441fe68c9419795ff7912662c10c4"
+sha256_texto: "ffbac25e26c1debe1873653479d13197889a6af5e0abc99b28e249a67e9cc65b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 18, de 14 de novembro de 2014
@@ -27,23 +27,56 @@ DECLARA:
 
 **Art. 1º** Canceladas, no Registro de Ajudantes de Despachante Aduaneiros, em razão de inclusão no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.08.771</p>  		</td>  		<td>  			<p>EDER  			HENRIQUE DIAS</p>  		</td>  		<td>  			<p>218.378.048-77</p>  		</td>  		<td>  			<p>10831.723829/2013-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.08.989</p>  		</td>  		<td>  			<p>MARCELO  			DE CARVALHO CANDIDO</p>  		</td>  		<td>  			<p>282.999.108-70</p>  		</td>  		<td>  			<p>10831.723685/2014-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.09.873</p>  		</td>  		<td>  			<p>MARIA  			CECILIA ASTERIO NOGUEIRA</p>  		</td>  		<td>  			<p>027.904.376-70</p>  		</td>  		<td>  			<p>10831.721837/2013-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.09.131</p>  		</td>  		<td>  			<p>WILIAN  			FACONI</p>  		</td>  		<td>  			<p>227.008.168-46</p>  		</td>  		<td>  			<p>10831.720032/2014-18</p>  		</td>  	</tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8A.08.771 | EDER HENRIQUE DIAS | 218.378.048-77 | 10831.723829/2013-88 |
+| 8A.08.989 | MARCELO DE CARVALHO CANDIDO | 282.999.108-70 | 10831.723685/2014-41 |
+| 8A.09.873 | MARIA CECILIA ASTERIO NOGUEIRA | 027.904.376-70 | 10831.721837/2013-90 |
+| 8A.09.131 | WILIAN FACONI | 227.008.168-46 | 10831.720032/2014-18 |
 
 **Art. 2º** Incluídas, no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDER  			HENRIQUE DIAS</p>  		</td>  		<td>  			<p>218.378.048-77</p>  		</td>  		<td>  			<p>10831.723829/2013-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCELO  			DE CARVALHO CANDIDO</p>  		</td>  		<td>  			<p>282.999.108-70</p>  		</td>  		<td>  			<p>10831.723685/2014-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			CECILIA ASTERIO NOGUEIRA</p>  		</td>  		<td>  			<p>027.904.376-70</p>  		</td>  		<td>  			<p>10831.721837/2013-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILIAN  			FACONI</p>  		</td>  		<td>  			<p>227.008.168-46</p>  		</td>  		<td>  			<p>10831.720032/2014-18</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDER HENRIQUE DIAS | 218.378.048-77 | 10831.723829/2013-88 |
+| MARCELO DE CARVALHO CANDIDO | 282.999.108-70 | 10831.723685/2014-41 |
+| MARIA CECILIA ASTERIO NOGUEIRA | 027.904.376-70 | 10831.721837/2013-90 |
+| WILIAN FACONI | 227.008.168-46 | 10831.720032/2014-18 |
 
 **Art. 3º** Cancelada a inscrição de Despachante Aduaneiro, como resultado da análise do processo administrativo abaixo descrito:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8D.05.602</p>  		</td>  		<td>  			<p>TERESA  			CRISTINA CARRARA FERREIRA</p>  		</td>  		<td>  			<p>293.942.908-18</p>  		</td>  		<td>  			<p>10831.001946/2009-19</p>  		</td>  	</tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8D.05.602 | TERESA CRISTINA CARRARA FERREIRA | 293.942.908-18 | 10831.001946/2009-19 |
 
 **Art. 4º** Retificar o ADE ALF/VCP nº 17, de 10/10/2014, DOU de 14/10/2014, para constar corretamente a inclusão no Registro de Ajudantes de Despachantes Aduaneiros. Onde se lê LIPE GODOY BRUNO, deve-se ler FELIPE GODOY BRUNO.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FELIPE  			GODOY BRUNO</p>  		</td>  		<td>  			<p>406.361.618-54</p>  		</td>  		<td>  			<p>10831.720166/2013-40</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| FELIPE GODOY BRUNO | 406.361.618-54 | 10831.720166/2013-40 |
 
 **Art. 5º** Incluídas, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARTUR  			GERALDO DA SILVA</p>  		</td>  		<td>  			<p>410.052.078-60</p>  		</td>  		<td>  			<p>10831.723941/2014-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRUNO  			HENRIQUE DE JESUS</p>  		</td>  		<td>  			<p>406.899.578-82</p>  		</td>  		<td>  			<p>10831.724510/2013-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIELA  			DOS SANTOS ALMEIDA BARBOSA</p>  		</td>  		<td>  			<p>123.381.476-18</p>  		</td>  		<td>  			<p>10831.722359/2013-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DAVID  			RODRIGO DAMAZIO</p>  		</td>  		<td>  			<p>343.747.328-02</p>  		</td>  		<td>  			<p>10831.723412/2014-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIEGO  			PATRICIO PEREIRA</p>  		</td>  		<td>  			<p>361.373.798-17</p>  		</td>  		<td>  			<p>10831.723234/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIOGENES  			TADEI PETROSKI</p>  		</td>  		<td>  			<p>408.046.328-63</p>  		</td>  		<td>  			<p>10831.723409/2014-82</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIO  			VIEIRA MACHADO DE MORAES</p>  		</td>  		<td>  			<p>358.396.848-48</p>  		</td>  		<td>  			<p>10831.723411/2014-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GEAN  			LUCAS NASCIMENTO DE OLIVEIRA</p>  		</td>  		<td>  			<p>095.974.344-82</p>  		</td>  		<td>  			<p>10831.723084/2014-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JULIANA  			CARDOSO DOS SANTOS GIMENES</p>  		</td>  		<td>  			<p>089.328.886-12</p>  		</td>  		<td>  			<p>10831.723270/2013-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JULIANA  			DE OLIVEIRA NADRUZ</p>  		</td>  		<td>  			<p>335.271.128-39</p>  		</td>  		<td>  			<p>10831.723282/2014-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEANDRO  			MARQUES DA SILVA</p>  		</td>  		<td>  			<p>359.895.658-44</p>  		</td>  		<td>  			<p>10831.722803/2014-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LIDIANE  			FERREIRA DE AGUIAR</p>  		</td>  		<td>  			<p>280.124.648-45</p>  		</td>  		<td>  			<p>10831.721719/2013-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUCAS  			FELLIPE DA SILVA</p>  		</td>  		<td>  			<p>398.493.708-31</p>  		</td>  		<td>  			<p>10831.723684/2014-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIZ  			FERNANDO GONÇALVES</p>  		</td>  		<td>  			<p>184.273.868-26</p>  		</td>  		<td>  			<p>10831.721363/2014-67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			EDUARDO MACHADO BORGES</p>  		</td>  		<td>  			<p>358.671.078-09</p>  		</td>  		<td>  			<p>10831.723512/2014-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>REGIS  			HENRIQUE BARBOSA DA SILVA</p>  		</td>  		<td>  			<p>433.659.728-62</p>  		</td>  		<td>  			<p>10831.721042/2014-62</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODRIGO  			ROBERTO DO CARMO</p>  		</td>  		<td>  			<p>281.611.278-08</p>  		</td>  		<td>  			<p>10831.723937/2014-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VANDIMAR  			MOTA CHAVES</p>  		</td>  		<td>  			<p>137.452.018-76</p>  		</td>  		<td>  			<p>10831.723686/2014-95</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ARTUR GERALDO DA SILVA | 410.052.078-60 | 10831.723941/2014-08 |
+| BRUNO HENRIQUE DE JESUS | 406.899.578-82 | 10831.724510/2013-70 |
+| DANIELA DOS SANTOS ALMEIDA BARBOSA | 123.381.476-18 | 10831.722359/2013-35 |
+| DAVID RODRIGO DAMAZIO | 343.747.328-02 | 10831.723412/2014-04 |
+| DIEGO PATRICIO PEREIRA | 361.373.798-17 | 10831.723234/2014-11 |
+| DIOGENES TADEI PETROSKI | 408.046.328-63 | 10831.723409/2014-82 |
+| FABIO VIEIRA MACHADO DE MORAES | 358.396.848-48 | 10831.723411/2014-51 |
+| GEAN LUCAS NASCIMENTO DE OLIVEIRA | 095.974.344-82 | 10831.723084/2014-38 |
+| JULIANA CARDOSO DOS SANTOS GIMENES | 089.328.886-12 | 10831.723270/2013-96 |
+| JULIANA DE OLIVEIRA NADRUZ | 335.271.128-39 | 10831.723282/2014-00 |
+| LEANDRO MARQUES DA SILVA | 359.895.658-44 | 10831.722803/2014-01 |
+| LIDIANE FERREIRA DE AGUIAR | 280.124.648-45 | 10831.721719/2013-81 |
+| LUCAS FELLIPE DA SILVA | 398.493.708-31 | 10831.723684/2014-04 |
+| LUIZ FERNANDO GONÇALVES | 184.273.868-26 | 10831.721363/2014-67 |
+| MARCOS EDUARDO MACHADO BORGES | 358.671.078-09 | 10831.723512/2014-22 |
+| REGIS HENRIQUE BARBOSA DA SILVA | 433.659.728-62 | 10831.721042/2014-62 |
+| RODRIGO ROBERTO DO CARMO | 281.611.278-08 | 10831.723937/2014-31 |
+| VANDIMAR MOTA CHAVES | 137.452.018-76 | 10831.723686/2014-95 |
 
 **Art. 6º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

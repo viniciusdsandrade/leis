@@ -51,6 +51,8 @@ GILBERTO OCCHI
 
 MUNICÍPIOS CREDENCIADOS - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CR 1 - Novo Credenciamento</p></td><td><p>CR 2- Novo Credenciamento</p></td><td><p>CR 3- Novo Credenciamento</p></td><td><p>CR 1 - Total após credenciamento*</p></td><td><p>CR 2 - Total após credenciamento*</p></td><td><p>CR 3 - Total após credenciamento*</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>Macapá</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | CR 1 - Novo Credenciamento | CR 2- Novo Credenciamento | CR 3- Novo Credenciamento | CR 1 - Total após credenciamento\* | CR 2 - Total após credenciamento\* | CR 3 - Total após credenciamento\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | 160030 | Macapá | 0 | 0 | 1 | 0 | 1 | 1 |
 
 (\*) Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

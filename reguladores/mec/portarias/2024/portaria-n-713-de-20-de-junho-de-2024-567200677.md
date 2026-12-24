@@ -21,6 +21,11 @@ A REITORA DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeada pelo Decreto de 1
 
 **Art. 1º** ALTERAR a Estrutura Organizacional do(a) Pró-Reitoria de Ensino de Graduação - PREG/UFRPE, extinguindo a Coordenação do Curso de Bacharelado em Economia Doméstica, conforme Resolução CEPE/UFRPE nº 682, de 22/12/2023, e transferência da FCC para a Coordenação do Curso de Bacharelado em Ciências do Consumo, nos moldes do quadro abaixo, conforme Despacho nº 1554/2024-GR-UFRPE, de 17/06/2024, constante no processo mencionado (Processo UFRPE nº 23082.009256/2024-09):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTRUTURA ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>ESTRUTURA ATUAL</p><p>Resolução nº 682/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCC</p></td>      <td rowspan="1" colspan="1"><p>Coord. do Curso de Bacharelado em Economia Doméstica</p></td>      <td rowspan="1" colspan="1"><p>-----</p></td>      <td rowspan="1" colspan="1"><p>-----------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-----</p></td>      <td rowspan="1" colspan="1"><p>Coord. de Bacharelado em Ciências do Consumo</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>      <td rowspan="1" colspan="1"><p>Coord. de Bacharelado em Ciências do Consumo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESTRUTURA ANTERIOR</td><td colspan="2">ESTRUTURA ATUAL<br>Resolução nº 682/2023</td></tr>
+<tr><td>FCC</td><td>Coord. do Curso de Bacharelado em Economia Doméstica</td><td>-----</td><td>-----------------------------------</td></tr>
+<tr><td>-----</td><td>Coord. de Bacharelado em Ciências do Consumo</td><td>FCC</td><td>Coord. de Bacharelado em Ciências do Consumo</td></tr>
+</table>
 
 MARIA JOSÉ DE SENA

@@ -51,7 +51,9 @@ Para delimitação das áreas aptas ao cultivo de arroz em condições de baixo 
 
 \- Índice de satisfação das necessidades de água na fase fenológica de risco:
 
-<table><tr></tr><tr><td><p>Fase Crítica</p></td><td><p>Fase 1</p></td><td><p>Fase 3</p></td></tr><tr><td><p>ISNA</p></td><td><p>³ 0,60</p></td><td><p>³0,65</p></td></tr></table>
+| Fase Crítica | Fase 1 | Fase 3 |
+| --- | --- | --- |
+| ISNA | ³ 0,60 | ³0,65 |
 
 Para classificação do risco em cada decêndio de plantio foi observado a frequência de atendimento do parâmetro ISNA e dos limites térmicos, nos anos avaliados, permitindo definir os níveis de risco em 20% (80% dos anos atendidos), 30% (70% dos anos atendidos) e 40% (60% dos anos atendidos).
 
@@ -67,11 +69,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -91,8 +102,43 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLO 1</p></td><td><p>SOLO 2</p></td><td><p>SOLO 3</p></td></tr><tr><td></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td></tr><tr><td><p>Barreiras</p></td><td></td><td></td><td></td><td></td><td><p>31</p></td><td><p>32 a 36</p></td><td><p>31</p></td><td><p>32 a 36</p></td><td></td></tr><tr><td><p>Cocos</p></td><td></td><td></td><td></td><td></td><td><p>31</p></td><td><p>32</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td></tr><tr><td><p>Coribe</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31</p></td></tr><tr><td><p>Correntina</p></td><td></td><td></td><td><p>31</p></td><td></td><td><p>31 a 32</p></td><td><p>33</p></td><td><p>31 a 32</p></td><td></td><td><p>33 a 36</p></td></tr><tr><td><p>Feira Da Mata</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31</p></td></tr><tr><td><p>Formosa Do Rio Preto</p></td><td></td><td></td><td></td><td></td><td><p>31 + 36</p></td><td><p>32 a 35</p></td><td></td><td><p>31 a 36</p></td><td></td></tr><tr><td><p>Jaborandi</p></td><td></td><td></td><td><p>31</p></td><td></td><td><p>31 a 32</p></td><td></td><td><p>31</p></td><td><p>32</p></td><td><p>33 a 36</p></td></tr><tr><td><p>Luís Eduardo Magalhães</p></td><td></td><td></td><td><p>31 a 32 + 36</p></td><td></td><td><p>31 a 32 + 36</p></td><td><p>33 a 35</p></td><td><p>31 a 32</p></td><td><p>33 a 36</p></td><td></td></tr><tr><td><p>Riachão Das Neves</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31</p></td><td><p>32 a 36</p></td></tr><tr><td><p>Santa Maria Da Vitória</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31</p></td></tr><tr><td><p>São Desidério</p></td><td></td><td></td><td><p>31</p></td><td></td><td><p>31 a 32</p></td><td><p>33 a 36</p></td><td><p>31 a 32</p></td><td><p>33 a 36</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO I |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | SOLO 1 | SOLO 2 | SOLO 3 |  |  |  |  |  |  |
+|  | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% |
+| Barreiras |  |  |  |  | 31 | 32 a 36 | 31 | 32 a 36 |  |
+| Cocos |  |  |  |  | 31 | 32 | 31 | 32 | 33 |
+| Coribe |  |  |  |  |  |  |  |  | 31 |
+| Correntina |  |  | 31 |  | 31 a 32 | 33 | 31 a 32 |  | 33 a 36 |
+| Feira Da Mata |  |  |  |  |  |  |  |  | 31 |
+| Formosa Do Rio Preto |  |  |  |  | 31 + 36 | 32 a 35 |  | 31 a 36 |  |
+| Jaborandi |  |  | 31 |  | 31 a 32 |  | 31 | 32 | 33 a 36 |
+| Luís Eduardo Magalhães |  |  | 31 a 32 + 36 |  | 31 a 32 + 36 | 33 a 35 | 31 a 32 | 33 a 36 |  |
+| Riachão Das Neves |  |  |  |  |  |  |  | 31 | 32 a 36 |
+| Santa Maria Da Vitória |  |  |  |  |  |  |  |  | 31 |
+| São Desidério |  |  | 31 |  | 31 a 32 | 33 a 36 | 31 a 32 | 33 a 36 |  |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLO 1</p></td><td><p>SOLO 2</p></td><td><p>SOLO 3</p></td></tr><tr><td></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td></tr><tr><td><p>Barreiras</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 a 36</p></td><td><p></p></td><td><p>31 + 35 a 36</p></td><td><p>32 a 34</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Cocos</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31</p></td><td><p></p></td><td><p></p></td><td><p>31</p></td></tr><tr><td><p>Correntina</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 + 35 a 36</p></td><td><p></p></td><td><p>31 + 36</p></td><td><p>32 a 35</p></td></tr><tr><td><p>Formosa Do Rio Preto</p></td><td><p></p></td><td><p></p></td><td><p>36</p></td><td><p></p></td><td><p>35 a 36</p></td><td><p>31 a 34</p></td><td><p></p></td><td><p>31 a 36</p></td><td><p></p></td></tr><tr><td><p>Jaborandi</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 + 36</p></td><td><p></p></td><td><p>31</p></td><td><p>32 a 36</p></td></tr><tr><td><p>Luís Eduardo Magalhães</p></td><td><p></p></td><td><p></p></td><td><p>35 a 36</p></td><td><p></p></td><td><p>31 + 35 a 36</p></td><td><p>32 a 34</p></td><td><p>31</p></td><td><p>32 a 36</p></td><td><p></p></td></tr><tr><td><p>Riachão Das Neves</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 + 35</p></td></tr><tr><td><p>São Desidério</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 a 36</p></td><td><p></p></td><td><p>31 a 36</p></td><td><p></p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO II |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | SOLO 1 | SOLO 2 | SOLO 3 |  |  |  |  |  |  |
+|  | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% |
+| Barreiras |  |  |  |  |  | 31 a 36 |  | 31 + 35 a 36 | 32 a 34 |
+| Cocos |  |  |  |  |  | 31 |  |  | 31 |
+| Correntina |  |  |  |  |  | 31 + 35 a 36 |  | 31 + 36 | 32 a 35 |
+| Formosa Do Rio Preto |  |  | 36 |  | 35 a 36 | 31 a 34 |  | 31 a 36 |  |
+| Jaborandi |  |  |  |  |  | 31 + 36 |  | 31 | 32 a 36 |
+| Luís Eduardo Magalhães |  |  | 35 a 36 |  | 31 + 35 a 36 | 32 a 34 | 31 | 32 a 36 |  |
+| Riachão Das Neves |  |  |  |  |  |  |  |  | 31 + 35 |
+| São Desidério |  |  |  |  |  | 31 a 36 |  | 31 a 36 |  |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLO 1</p></td><td><p>SOLO 2</p></td><td><p>SOLO 3</p></td></tr><tr><td></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td></tr><tr><td><p>Barreiras</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 a 35</p></td><td><p></p></td><td><p>34 a 35</p></td><td><p>31 a 33 + 36</p></td></tr><tr><td><p>Cocos</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>35</p></td></tr><tr><td><p>Correntina</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>35</p></td><td><p></p></td><td><p></p></td><td><p>31 a 36</p></td></tr><tr><td><p>Formosa Do Rio Preto</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 a 36</p></td><td><p></p></td><td><p>31 a 36</p></td><td><p></p></td></tr><tr><td><p>Jaborandi</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 a 35</p></td></tr><tr><td><p>Luís Eduardo Magalhães</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>34</p></td><td><p>31 a 33 + 35</p></td><td><p></p></td><td><p>31 a 35</p></td><td><p>36</p></td></tr><tr><td><p>São Desidério</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>31 a 35</p></td><td><p></p></td><td><p>31 a 35</p></td><td><p>36</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO III |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | SOLO 1 | SOLO 2 | SOLO 3 |  |  |  |  |  |  |
+|  | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% |
+| Barreiras |  |  |  |  |  | 31 a 35 |  | 34 a 35 | 31 a 33 + 36 |
+| Cocos |  |  |  |  |  |  |  |  | 35 |
+| Correntina |  |  |  |  |  | 35 |  |  | 31 a 36 |
+| Formosa Do Rio Preto |  |  |  |  |  | 31 a 36 |  | 31 a 36 |  |
+| Jaborandi |  |  |  |  |  |  |  |  | 31 a 35 |
+| Luís Eduardo Magalhães |  |  |  |  | 34 | 31 a 33 + 35 |  | 31 a 35 | 36 |
+| São Desidério |  |  |  |  |  | 31 a 35 |  | 31 a 35 | 36 |

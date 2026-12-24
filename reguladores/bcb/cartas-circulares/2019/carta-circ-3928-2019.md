@@ -38,4 +38,174 @@ Luiz Donizete Felício
   
 ANEXO À CARTA CIRCULAR Nº 3.928, DE 14 DE JANEIRO DE 2019
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>                       Tipos de Cliente no Selic<br> 			_________________________________________________________________<br> 			Denominação                                               Código<br> 			_________________________________________________________________<br> 			<br> 			Clube de investimento                                        027<br> 			Consórcio                                                    013 <br> 			Entidade aberta de previdência                               018 <br> 			Entidade fechada de previdência                              020<br> 			FGTS                                                         022<br> 			Fundo regulamentado pela CVM                                 025<br> 			Fundo/programa do extramercado                               026<br> 			Não residente - Banco Central                                061<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º, </em><br> 			<em>inciso I)  </em><br> 			Não residente - Governo ou entidade governamental            062<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, §1º,</em><br><em> 			inciso II</em>)<br> 			Não residente - Fundo soberano ou companhia de investimento  063<br> 			controlada por fundo soberano<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso III</em>)<br> 			Não residente - Organismo multilateral                       064<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso IV)</em><br> 			Não residente - Banco, custodiante, associação de poupança   065<br> 			e empréstimo e similares<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso V)</em><br> 			Não residente - Companhia seguradora                         066<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso VI)</em><br> 			Não residente - Corretora, distribuidora e outros interme-   067<br> 			diários<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso VII)</em><br> 			Não residente - Entidade de previdência                      068<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso VIII)</em><br> 			Não residente - Instituição sem fins lucrativos              069<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso IX)</em><br> 			Não residente - Fundo ou entidade de investimento coletivo,  070<br> 			com administração discricionária ou regulado por órgão reco-<br> 			nhecido pela CVM<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso X, alíneas "a" e "b")</em><br> 			Não residente - Demais fundos ou entidades de investimento   071<br> 			coletivo<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso XI)</em><br> 			Não residente - <em>Trust</em> ou veículo fiduciário                  072<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso XII)</em><br> 			Não residente - Sociedade com títulos ao portador            073<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso XIII)</em><br> 			Não residente - Demais pessoas jurídicas financeiras consti- 074<br> 			tuídas no exterior<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso XIV)</em><br> 			Não residente - Demais pessoas jurídicas não financeiras     075<br> 			contituídas no exterior<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso XIV)</em><br> 			Não residente - Pessoa física residente no exterior          076<br> 			(<em>Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,</em><br><em> 			inciso XV)</em><br> 			Operadora de plano de assistência à saúde                    028<br> 			Pessoa física                                                029<br> 			Pessoa física - Tesouro Direto                               054<br> 			Pessoa jurídica financeira- Vinculação/desvinculação         031<br> 			(transitória)                                               <br> 			Pessoa jurídica não financeira                               033<br> 			Regime próprio de previdência social do servidor público     035<br> 			Resseguradora                                                036<br> 			Resseguradora admitida                                       037<br> 			Seguradora de saúde                                          038<br> 			Sociedade de capitalização                                   045<br> 			Sociedade seguradora                                         051<br> 			Demais fundos                                                023<br> 			Demais investidores institucionais                           016<br> 			(Uso exclusivo do administrador do Selic)                    005<br> 			(Uso exclusivo do administrador do Selic)                    040<br> 			(Uso exclusivo do administrador do Selic)                    048<br> 			(Uso exclusivo do administrador do Selic)                    055<br> 			_________________________________________________________________</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 	</tbody> </table>
+Tipos de Cliente no Selic
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Denominação Código
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Clube de investimento 027
+
+Consórcio 013
+
+Entidade aberta de previdência 018
+
+Entidade fechada de previdência 020
+
+FGTS 022
+
+Fundo regulamentado pela CVM 025
+
+Fundo/programa do extramercado 026
+
+Não residente - Banco Central 061
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso I)*
+
+Não residente - Governo ou entidade governamental 062
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, §1º,*
+
+*inciso II*)
+
+Não residente - Fundo soberano ou companhia de investimento 063
+
+controlada por fundo soberano
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso III*)
+
+Não residente - Organismo multilateral 064
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso IV)*
+
+Não residente - Banco, custodiante, associação de poupança 065
+
+e empréstimo e similares
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso V)*
+
+Não residente - Companhia seguradora 066
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso VI)*
+
+Não residente - Corretora, distribuidora e outros interme- 067
+
+diários
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso VII)*
+
+Não residente - Entidade de previdência 068
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso VIII)*
+
+Não residente - Instituição sem fins lucrativos 069
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso IX)*
+
+Não residente - Fundo ou entidade de investimento coletivo, 070
+
+com administração discricionária ou regulado por órgão reco-
+
+nhecido pela CVM
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso X, alíneas "a" e "b")*
+
+Não residente - Demais fundos ou entidades de investimento 071
+
+coletivo
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso XI)*
+
+Não residente - *Trust* ou veículo fiduciário 072
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso XII)*
+
+Não residente - Sociedade com títulos ao portador 073
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso XIII)*
+
+Não residente - Demais pessoas jurídicas financeiras consti- 074
+
+tuídas no exterior
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso XIV)*
+
+Não residente - Demais pessoas jurídicas não financeiras 075
+
+contituídas no exterior
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso XIV)*
+
+Não residente - Pessoa física residente no exterior 076
+
+(*Instrução CVM nº 560, de 27/3/2015, Anexo 1, art. 1º, § 1º,*
+
+*inciso XV)*
+
+Operadora de plano de assistência à saúde 028
+
+Pessoa física 029
+
+Pessoa física - Tesouro Direto 054
+
+Pessoa jurídica financeira- Vinculação/desvinculação 031
+
+(transitória)
+
+Pessoa jurídica não financeira 033
+
+Regime próprio de previdência social do servidor público 035
+
+Resseguradora 036
+
+Resseguradora admitida 037
+
+Seguradora de saúde 038
+
+Sociedade de capitalização 045
+
+Sociedade seguradora 051
+
+Demais fundos 023
+
+Demais investidores institucionais 016
+
+(Uso exclusivo do administrador do Selic) 005
+
+(Uso exclusivo do administrador do Selic) 040
+
+(Uso exclusivo do administrador do Selic) 048
+
+(Uso exclusivo do administrador do Selic) 055
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

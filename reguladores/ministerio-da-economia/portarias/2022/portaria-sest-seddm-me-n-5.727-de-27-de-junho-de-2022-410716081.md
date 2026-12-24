@@ -23,7 +23,12 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SECRETARIA
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Companhia de Trens Urbanos de Minas Gerais - CBTU-MG, em 1.483 (mil quatrocentas e oitenta e três) vagas, conforme
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Quadro Permanente</strong></p></td>      <td rowspan="1" colspan="2"><p><strong>Quadro em Extinção</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quadro Total</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Anistiados</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Reintegrados</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.201</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>225</p></td>      <td rowspan="1" colspan="1"><p><strong>1.483</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Quadro Permanente</strong></td><td colspan="2"><strong>Quadro em Extinção</strong></td><td><strong>Quadro Total</strong></td></tr>
+<tr><td></td><td><strong>Anistiados</strong></td><td><strong>Reintegrados</strong></td><td></td></tr>
+<tr><td>1.201</td><td>57</td><td>225</td><td><strong>1.483</strong></td></tr>
+</table>
 
 Parágrafo único: As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria como "Quadro em Extinção", deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "LXXIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 26, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3215.11.00</p></td><td><p>-- Pretas</p></td><td><p>2%</p></td><td><p>545 toneladas</p></td><td><p>23/01/2020 a 22/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Para estamparia digital têxtil, exceto as reativas</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3215.11.00 | -- Pretas | 2% | 545 toneladas | 23/01/2020 a 22/01/2021 |
+|  | Ex 001 - Para estamparia digital têxtil, exceto as reativas |  |  |  |
 
 ................................................
 

@@ -49,4 +49,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>VALOR R$ CUSTEIO A SER INCORPORADO ANO</p></td></tr><tr><td><p>410280</p></td><td><p>PR</p></td><td><p>Bela Vista do Paraíso</p></td><td><p>7522487</p></td><td><p>Municipal</p></td><td><p>101241</p></td><td><p>USB</p></td><td><p>82.51- CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>Não</p></td><td><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | AMAZÔNIA LEGAL | VALOR R$ CUSTEIO A SER INCORPORADO ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410280 | PR | Bela Vista do Paraíso | 7522487 | Municipal | 101241 | USB | 82.51- CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | Não | 105.528,00 |

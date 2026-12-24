@@ -23,15 +23,36 @@ A SECRETÁRIA ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS SUBSTITUT
 
 **Art. 1º** Fica alterada para dois por cento, por um período de doze meses, conforme quota e início de vigência discriminados na tabela abaixo, a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td><td><p>Início da vigência</p></td></tr><tr><td><p>2921.19.23</p></td><td><p>Monoisopropilamina e seus sais</p></td><td><p>26.282 toneladas</p></td><td><p>A partir de 14/08/2019</p></td></tr><tr><td><p>2915.40.10</p></td><td><p>Ácido Monocloroacético</p></td><td><p>4.500 toneladas</p></td><td><p>No dia em que esta Portaria entrar em vigor</p></td></tr><tr><td><p>3808.91.95</p></td><td><p>À base de fosfeto de alumínio</p></td><td><p>1.500 toneladas</p></td><td><p>No dia em que esta Portaria entrar em vigor</p></td></tr><tr><td><p>5402.46.00</p></td><td><p>-- Outros, de poliésteres, parcialmente orientados</p></td><td><p>127.575 toneladas</p></td><td><p>No dia em que esta Portaria entrar em vigor</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>- Fios de alta tenacidade, de poliésteres, mesmo texturizados</p></td><td><p>8.000 toneladas</p></td><td><p>A partir de 24/07/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 933 e inferior a 2.450 decitex</p></td><td></td><td></td></tr><tr><td><p>5501.30.00</p></td><td><p>- Acrílicos ou modacrílicos</p></td><td><p>6.240 toneladas</p></td><td><p>A partir de 23/08/2019</p></td></tr><tr><td><p>5503.30.00</p></td><td><p>- Acrílicas ou modacrílicas</p></td><td><p>9.000 toneladas</p></td><td><p>A partir de 14/08/2019</p></td></tr><tr><td><p>7502.10.10</p></td><td><p>Catodos</p></td><td><p>7.200 toneladas</p></td><td><p>No dia em que esta Portaria entrar em vigor</p></td></tr></table>
+| NCM | Descrição | Quota | Início da vigência |
+| --- | --- | --- | --- |
+| 2921.19.23 | Monoisopropilamina e seus sais | 26.282 toneladas | A partir de 14/08/2019 |
+| 2915.40.10 | Ácido Monocloroacético | 4.500 toneladas | No dia em que esta Portaria entrar em vigor |
+| 3808.91.95 | À base de fosfeto de alumínio | 1.500 toneladas | No dia em que esta Portaria entrar em vigor |
+| 5402.46.00 | -- Outros, de poliésteres, parcialmente orientados | 127.575 toneladas | No dia em que esta Portaria entrar em vigor |
+| 5402.20.00 | - Fios de alta tenacidade, de poliésteres, mesmo texturizados | 8.000 toneladas | A partir de 24/07/2019 |
+|  | Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 933 e inferior a 2.450 decitex |  |  |
+| 5501.30.00 | - Acrílicos ou modacrílicos | 6.240 toneladas | A partir de 23/08/2019 |
+| 5503.30.00 | - Acrílicas ou modacrílicas | 9.000 toneladas | A partir de 14/08/2019 |
+| 7502.10.10 | Catodos | 7.200 toneladas | No dia em que esta Portaria entrar em vigor |
 
 **Art. 2º** Fica alterada para zero por cento, por um período de doze meses, conforme quota e início de vigência discriminados na tabela abaixo, a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição NCM</p></td><td><p>Quota</p></td><td><p>Início da vigência</p></td></tr><tr><td><p>3002.20.23</p></td><td><p>Contra a hepatite B</p></td><td><p>30.000.000 de doses</p></td><td><p>A partir de 16/10/2019</p></td></tr><tr><td><p>3002.20.27</p></td><td><p>Outras tríplices</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Vacina contra a Difteria, o Tétano e a Pertussis (acelular) - dTpa, apresentada em doses ou acondicionada para venda a retalho</p></td><td><p>10.000.000 de doses</p></td><td><p>A partir de 01/12/2019</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Vacina contra o Papilomavirus Humano 6, 11, 16, 18, (recombinante), apresentada em doses ou acondicionada para venda a retalho</p></td><td><p>18.000.000 de doses</p></td><td><p>A partir de 01/12/2019</p></td></tr><tr><td></td><td><p>Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho</p></td><td><p>10.000.000 de doses</p></td><td><p>A partir de 24/10/2019</p></td></tr><tr><td></td><td><p>004 - Contra raiva (inativada)</p></td><td><p>4.000.000 de doses</p></td><td><p>A partir de 16/10/2019</p></td></tr></table>
+| NCM | Descrição NCM | Quota | Início da vigência |
+| --- | --- | --- | --- |
+| 3002.20.23 | Contra a hepatite B | 30.000.000 de doses | A partir de 16/10/2019 |
+| 3002.20.27 | Outras tríplices |  |  |
+|  | Ex 001 - Vacina contra a Difteria, o Tétano e a Pertussis (acelular) - dTpa, apresentada em doses ou acondicionada para venda a retalho | 10.000.000 de doses | A partir de 01/12/2019 |
+| 3002.20.29 | Outras |  |  |
+|  | Ex 001 - Vacina contra o Papilomavirus Humano 6, 11, 16, 18, (recombinante), apresentada em doses ou acondicionada para venda a retalho | 18.000.000 de doses | A partir de 01/12/2019 |
+|  | Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho | 10.000.000 de doses | A partir de 24/10/2019 |
+|  | 004 - Contra raiva (inativada) | 4.000.000 de doses | A partir de 16/10/2019 |
 
 **Art. 3º** Fica ampliada em quatro milhões de doses a quantidade estabelecida no artigo 1º da Diretriz CCM nº 59/18, internalizada no Brasil pela Resolução CAMEX nº 64/2018, correspondente ao código abaixo da Nomenclatura Comum do Mercosul - NCM, a fim de que a quantidade total amparada por essa medida seja de oito milhões e quinhentas mil de doses:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição NCM</p></td><td><p>Quota</p></td><td><p>Início da vigência</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho</p></td><td><p>8.500.000 de doses</p></td><td><p>No dia em que esta Portaria entrar em vigor</p></td></tr></table>
+| NCM | Descrição NCM | Quota | Início da vigência |
+| --- | --- | --- | --- |
+| 3002.20.29 | Outras |  |  |
+|  | 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho | 8.500.000 de doses | No dia em que esta Portaria entrar em vigor |
 
 **Art. 4º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do Mercosul - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

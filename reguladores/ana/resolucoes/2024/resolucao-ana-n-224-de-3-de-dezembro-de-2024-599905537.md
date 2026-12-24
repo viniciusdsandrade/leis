@@ -25,7 +25,10 @@ A DIRETORA-PRESIDENTE DA AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA,
 
 "Art. 1º Determinar os seguintes Diretores para supervisão técnica de área, nos termos a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA ÁREA DE SUPERVISÃO TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>DIRETOR-SUPERVISOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Gestão de Recursos Hídricos</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Jorge Medeiros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Superintendência de Apoio ao SINGREH e às Agências Infranacionais de Saneamento (SAS)</p><p>b) Superintendência de Planos, Programas e Projetos (SPP)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NOME DA ÁREA DE SUPERVISÃO TÉCNICA | DIRETOR-SUPERVISOR |
+| --- | --- |
+| I - Gestão de Recursos Hídricos | Marcelo Jorge Medeiros |
+| a) Superintendência de Apoio ao SINGREH e às Agências Infranacionais de Saneamento (SAS)<br>b) Superintendência de Planos, Programas e Projetos (SPP) |  |
 
 ..."
 

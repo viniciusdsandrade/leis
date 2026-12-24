@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64997/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64997/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64997"
-sha256_texto: "901d6da3d3e59a8cf3ae50eb47e365265e37b3db8e1863f11a4a84b3b4c63efb"
+sha256_texto: "f9270f72f16d7fe924dfaf4207e05fc35e33040e547bfe8b959d43961aa8730b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 2, de 2 de junho de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Fica inscrita no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009, alterado pelo Decreto nº 7.213, de 15 de junho de 2010, a seguinte pessoa física:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRÉ  			FELIPE CORRÊA DA SILVA</p>  		</td>  		<td>  			<p>058.370.559-67</p>  		</td>  		<td>  			<p>10921.720329/2015-47</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANDRÉ FELIPE CORRÊA DA SILVA | 058.370.559-67 | 10921.720329/2015-47 |
 
 **Art. 2º** O Despachante Aduaneiro acima mencionado, deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

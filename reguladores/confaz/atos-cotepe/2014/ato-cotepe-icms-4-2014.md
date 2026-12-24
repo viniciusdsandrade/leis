@@ -25,11 +25,21 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 13/13, que relaciona as empresas pr
 
 **Art. 1º.** Ficam acrescidos os itens 108 a 110 ao Anexo Único do Ato COTEPE ICMS nº 13/13 , de 13 de março de 2013, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>noroestecom telecomunicações s.a.</p> </td> <td> <p>14.603.266/0001-33</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>TCD PROCESSAMENTO DE DADOS LTDA.</p> </td> <td> <p>06.860.022/0001-08</p> </td> <td> <p>Curitiba - PR</p> </td> <td> <p>PR</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>CITTÁ TELECOM</p> </td> <td> <p>12.935.241/001-01</p> </td> <td> <p>Limeira - SP</p> </td> <td> <p>RJ, SP</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>LAFAIETE PROVEDOR DE INTERNET E TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>10.552.549/0001-42</p> </td> <td> <p>Conselheiro Lafaiete - MG</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 108 | noroestecom telecomunicações s.a. | 14.603.266/0001-33 | São Paulo - SP | SP |
+| 109 | TCD PROCESSAMENTO DE DADOS LTDA. | 06.860.022/0001-08 | Curitiba - PR | PR |
+| 110 | CITTÁ TELECOM | 12.935.241/001-01 | Limeira - SP | RJ, SP |
+| 111 | LAFAIETE PROVEDOR DE INTERNET E TELECOMUNICAÇÕES LTDA. | 10.552.549/0001-42 | Conselheiro Lafaiete - MG | MG |
 
 **Art. 2º.** Ficam alterados os itens 11, 16, 21 e 86 do Anexo Único do Ato COTEPE ICMS nº 13/13 , que passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BRFIBRA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>73.972.002/0001-16</p> </td> <td> <p>Porto Alegre - RS</p> </td> <td> <p>AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RN, RO, RR, RS, SC e SP</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ALGAR TELECOM S.A.</p> </td> <td> <p>71.208.516/0001-74</p> </td> <td> <p>Uberlândia - MG</p> </td> <td> <p>AC, AM, AP, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>ALGAR CELULAR S/A</p> </td> <td> <p>05.835.916/0001-85</p> </td> <td> <p>Uberlândia - MG</p> </td> <td> <p>GO, MG, MS e SP</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>YOUR INTERNET PHONE TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>07.349.982/0001-70</p> </td> <td> <p>Rio de Janeiro - RJ</p> </td> <td> <p>AM, AP, MS, MT, PB, RJ, RO, RR</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 11 | BRFIBRA TELECOMUNICAÇÕES LTDA | 73.972.002/0001-16 | Porto Alegre - RS | AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RN, RO, RR, RS, SC e SP |
+| 16 | ALGAR TELECOM S.A. | 71.208.516/0001-74 | Uberlândia - MG | AC, AM, AP, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
+| 21 | ALGAR CELULAR S/A | 05.835.916/0001-85 | Uberlândia - MG | GO, MG, MS e SP |
+| 86 | YOUR INTERNET PHONE TELECOMUNICAÇÕES LTDA. | 07.349.982/0001-70 | Rio de Janeiro - RJ | AM, AP, MS, MT, PB, RJ, RO, RR |
 
 **Art. 3º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

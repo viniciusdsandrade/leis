@@ -91,7 +91,14 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco do cronograma</p></td>      <td rowspan="1" colspan="1"><p>Período de atraso</p></td>      <td rowspan="1" colspan="2"><p>Multa editalícia/contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>% do investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das Obras Civis das Estruturas*</p></td>      <td rowspan="1" colspan="1"><p>&gt; 60 dias</p></td>      <td rowspan="1" colspan="1"><p>1,25%</p></td>      <td rowspan="1" colspan="1"><p>18.776.875,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início da Operação Comercial da Última Unidade Geradora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2,5% a 5,0%</p></td>      <td rowspan="1" colspan="1"><p>37.553.750,00 a 75.107.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5,0%</p></td>      <td rowspan="1" colspan="1"><p>75.107.500,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Marco do cronograma</td><td>Período de atraso</td><td colspan="2">Multa editalícia/contratual</td></tr>
+<tr><td></td><td></td><td>% do investimento</td><td>Valor (R$)</td></tr>
+<tr><td>Início das Obras Civis das Estruturas*</td><td>&gt; 60 dias</td><td>1,25%</td><td>18.776.875,00</td></tr>
+<tr><td>Início da Operação Comercial da Última Unidade Geradora</td><td></td><td>2,5% a 5,0%</td><td>37.553.750,00 a 75.107.500,00</td></tr>
+<tr><td>Limite de Cumulação de Multas Editalícias/Contratuais</td><td>-</td><td>5,0%</td><td>75.107.500,00</td></tr>
+</table>
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -169,8 +176,31 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante legal: Elizeu Batista Campos</p></td>      <td rowspan="1" colspan="1"><p>CPF: 002.632.807-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável técnico: Rafael Sanches Rangel</p></td>      <td rowspan="1" colspan="1"><p>CPF: 134.497.487-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contador: Glória Cunha dos Santos</p></td>      <td rowspan="1" colspan="1"><p>CPF: 804.302.367-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>1.162.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>269.620.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>20.330.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>1.452.150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>1.054.696.000,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>244.680.000,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>18.449.475,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>1.317.825.475,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 31 de dezembro de 2021 a 31 de dezembro de 2024.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Elizeu Batista Campos</td><td>CPF: 002.632.807-05</td></tr>
+<tr><td>Responsável técnico: Rafael Sanches Rangel</td><td>CPF: 134.497.487-26</td></tr>
+<tr><td>Contador: Glória Cunha dos Santos</td><td>CPF: 804.302.367-00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>1.162.200.000,00</td></tr>
+<tr><td>Serviços</td><td>269.620.000,00</td></tr>
+<tr><td>Outros</td><td>20.330.000,00</td></tr>
+<tr><td>Total (1)</td><td>1.452.150.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>1.054.696.000,50</td></tr>
+<tr><td>Serviços</td><td>244.680.000,15</td></tr>
+<tr><td>Outros</td><td>18.449.475,00</td></tr>
+<tr><td>Total (2)</td><td>1.317.825.475,65</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 31 de dezembro de 2021 a 31 de dezembro de 2024.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p><p>Golar Power Brasil Participações S.A.</p><p>BEP - Brazilian Energy Participações S.A.</p><p>OAK Participações Ltda.</p><p>Celba - Centrais Elétricas Barcarena S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p>22.980.934/0001-70</p><p>23.414.607/0001-13</p><p>12.531.607/0001-87</p><p>22.634.191/0001-86</p></td>      <td rowspan="1" colspan="1"><p>Participação</p><p>49,50%</p><p>24,75%</p><p>24,75%</p><p>1,00%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>Golar Power Brasil Participações S.A.<br>BEP - Brazilian Energy Participações S.A.<br>OAK Participações Ltda.<br>Celba - Centrais Elétricas Barcarena S.A.</td><td>CNPJ<br>22.980.934/0001-70<br>23.414.607/0001-13<br>12.531.607/0001-87<br>22.634.191/0001-86</td><td>Participação<br>49,50%<br>24,75%<br>24,75%<br>1,00%</td></tr>
+</table>

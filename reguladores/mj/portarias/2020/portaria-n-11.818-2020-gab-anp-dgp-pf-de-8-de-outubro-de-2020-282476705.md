@@ -23,10 +23,27 @@ Homologar o resultado final dos aprovados no XVIII CURSO DE FORMAÇÃO PROFISSIO
 
 Aprovados em situação REGULAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ANDRE VIANA DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>CARLOS EDUARDO AMARAL MONTEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>DANIEL FAVERO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>FRANCO PAES LEME FRANCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>GLEYCE ALINE VERAS PANTOJA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>ISABEL CARLA LUME CALABRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>KARINA ARAUJO WATANABE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>LUIGI BARBOSA MORO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>MARCOS DE FRIAS RAPOSO PINHEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>MILENE PIMENTA DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>RENATA DOS SANTOS LANNES STILBEN LEOMIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO GALINDO MARTINS DE ALMEIDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>VICTOR HUGO MOREIRA DOS SANTOS</p></td>     </tr>    </tbody>   </table>
+| 1 | ANDRE VIANA DOS SANTOS |
+| --- | --- |
+| 2 | CARLOS EDUARDO AMARAL MONTEIRO |
+| 3 | DANIEL FAVERO |
+| 4 | FRANCO PAES LEME FRANCO |
+| 5 | GLEYCE ALINE VERAS PANTOJA |
+| 6 | ISABEL CARLA LUME CALABRIA |
+| 7 | KARINA ARAUJO WATANABE |
+| 8 | LUIGI BARBOSA MORO |
+| 9 | MARCOS DE FRIAS RAPOSO PINHEIRO |
+| 10 | MILENE PIMENTA DOS SANTOS |
+| 11 | RENATA DOS SANTOS LANNES STILBEN LEOMIL |
+| 12 | RODRIGO GALINDO MARTINS DE ALMEIDA |
+| 13 | VICTOR HUGO MOREIRA DOS SANTOS |
 
 Aprovados em situação SUB JUDICE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>DANIEL RODRIGUES RAMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>HUGO DE BRITO LEITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>JONATHAS KADU DOS SANTOS TITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>LUCILLE MARQUES</p></td>     </tr>    </tbody>   </table>
+| 1 | DANIEL RODRIGUES RAMOS |
+| --- | --- |
+| 2 | HUGO DE BRITO LEITE |
+| 3 | JONATHAS KADU DOS SANTOS TITO |
+| 4 | LUCILLE MARQUES |
 
 UMBERTO RAMOS RODRIGUES

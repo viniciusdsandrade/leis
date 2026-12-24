@@ -33,7 +33,10 @@ I - o item 102 ao campo referente ao Estado de Minas Gerais:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>102.</p> </td> <td> <p>VOAR AVIATION TAXI AEREO E MANUTENÇÃO LTDA.</p> <p>CNPJ: 17.455.913/0016-81</p> <p>IE: 003.627.986.0183</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td>102.</td><td>VOAR AVIATION TAXI AEREO E MANUTENÇÃO LTDA.<br>CNPJ: 17.455.913/0016-81<br>IE: 003.627.986.0183</td></tr>
+</table>
 
 ”;
 
@@ -41,7 +44,10 @@ II - o item 128 ao campo referente ao Estado do Rio de Janeiro:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>128.</p> </td> <td> <p>TECHNOIMPORT COMERCIO DE EQUIPAMENTOS INDUSTRIAIS LTDA.</p> <p>CNPJ: 25.227.914/0001-10</p> <p>IE: 11.461.719</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>128.</td><td>TECHNOIMPORT COMERCIO DE EQUIPAMENTOS INDUSTRIAIS LTDA.<br>CNPJ: 25.227.914/0001-10<br>IE: 11.461.719</td></tr>
+</table>
 
 ”;
 
@@ -49,7 +55,10 @@ III - o item 776 ao campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>776.</p> </td> <td> <p>AGRO AÉREA TRIÂNGULO LTDA.</p> <p>CNPJ: 43.699.925/0001-85</p> <p>IE: 451.061.180.116</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>776.</td><td>AGRO AÉREA TRIÂNGULO LTDA.<br>CNPJ: 43.699.925/0001-85<br>IE: 451.061.180.116</td></tr>
+</table>
 
 ”.
 

@@ -25,12 +25,14 @@ Onde se lê:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Empreendedorismo e Inovação - NEI.IPÊ</p></td>     </tr>    </tbody>   </table>
+| FG-01 | Núcleo de Empreendedorismo e Inovação - NEI.IPÊ |
+| --- | --- |
 
 Leia-se:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-04</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Empreendedorismo e Inovação - NEI.IPÊ</p></td>     </tr>    </tbody>   </table>
+| CD-04 | Núcleo de Empreendedorismo e Inovação - NEI.IPÊ |
+| --- | --- |
 
 MARCELO BRITO CARNEIRO LEÃO

@@ -25,6 +25,11 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALINE BOEIRA SIQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>17740</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERMANO PEREIRA SODRÉ</p></td>      <td rowspan="1" colspan="1"><p>16406</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO BOSCO GRECA MESQUITA</p></td>      <td rowspan="1" colspan="1"><p>2782</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PABLO ÁVILA MACHADO ALVES</p></td>      <td rowspan="1" colspan="1"><p>12951</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALINE BOEIRA SIQUEIRA | 17740 | RS |
+| GERMANO PEREIRA SODRÉ | 16406 | RS |
+| JOÃO BOSCO GRECA MESQUITA | 2782 | RS |
+| PABLO ÁVILA MACHADO ALVES | 12951 | RS |
 
 Helena Pan Rugeri

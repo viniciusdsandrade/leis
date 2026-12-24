@@ -23,7 +23,9 @@ O SECRETÁRIO, SUBSTITUTO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRE
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Empresa Brasileira de Infraestrutura Aeroportuária - Infraero, conforme disposto no quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Anistiados</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.489</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>8.566</p></td>     </tr>    </tbody>   </table>
+| Quadro Permanente | Anistiados | Quadro Total |
+| --- | --- | --- |
+| 8.489 | 77 | 8.566 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

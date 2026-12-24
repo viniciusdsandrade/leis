@@ -55,4 +55,34 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Distribuição dos Valores aos Estados e Distrito Federal</p><p>Fonte: Ação 20AB</p></td></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>VALOR (EM R$)</p></td></tr><tr><td><p>Rondônia</p></td><td><p>110000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Acre</p></td><td><p>120000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Amazonas</p></td><td><p>130000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Roraima</p></td><td><p>140000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Pará</p></td><td><p>150000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Amapá</p></td><td><p>160000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Tocantins</p></td><td><p>170000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Maranhão</p></td><td><p>210000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Piauí</p></td><td><p>220000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Ceará</p></td><td><p>230000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>240000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Paraíba</p></td><td><p>250000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>260000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Alagoas</p></td><td><p>270000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Sergipe</p></td><td><p>280000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Bahia</p></td><td><p>290000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>310000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>320000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>330000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>São Paulo</p></td><td><p>350000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Paraná</p></td><td><p>410000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>420000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>430000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>500000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>510000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Goiás</p></td><td><p>520000</p></td><td><p>182.760,00</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>530000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>27</p></td><td><p>3.693.120,00</p></td></tr></table>
+| Distribuição dos Valores aos Estados e Distrito Federal<br>Fonte: Ação 20AB |  |  |
+| --- | --- | --- |
+| UF | CÓDIGO IBGE | VALOR (EM R$) |
+| Rondônia | 110000 | 100.000,00 |
+| Acre | 120000 | 100.000,00 |
+| Amazonas | 130000 | 100.000,00 |
+| Roraima | 140000 | 100.000,00 |
+| Pará | 150000 | 182.760,00 |
+| Amapá | 160000 | 100.000,00 |
+| Tocantins | 170000 | 100.000,00 |
+| Maranhão | 210000 | 182.760,00 |
+| Piauí | 220000 | 100.000,00 |
+| Ceará | 230000 | 182.760,00 |
+| Rio Grande do Norte | 240000 | 100.000,00 |
+| Paraíba | 250000 | 100.000,00 |
+| Pernambuco | 260000 | 182.760,00 |
+| Alagoas | 270000 | 100.000,00 |
+| Sergipe | 280000 | 100.000,00 |
+| Bahia | 290000 | 182.760,00 |
+| Minas Gerais | 310000 | 182.760,00 |
+| Espírito Santo | 320000 | 100.000,00 |
+| Rio de Janeiro | 330000 | 182.760,00 |
+| São Paulo | 350000 | 182.760,00 |
+| Paraná | 410000 | 182.760,00 |
+| Santa Catarina | 420000 | 182.760,00 |
+| Rio Grande do Sul | 430000 | 182.760,00 |
+| Mato Grosso do Sul | 500000 | 100.000,00 |
+| Mato Grosso | 510000 | 100.000,00 |
+| Goiás | 520000 | 182.760,00 |
+| Distrito Federal | 530000 | 100.000,00 |
+| Total | 27 | 3.693.120,00 |

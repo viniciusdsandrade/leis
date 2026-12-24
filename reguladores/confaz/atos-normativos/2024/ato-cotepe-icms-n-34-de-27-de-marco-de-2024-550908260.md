@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>706.</p></td>      <td rowspan="1" colspan="1"><p>LIDER TAXI AEREO S/A - AIR BRASIL</p><p>CNPJ: 17.162.579/0048-55</p><p>IE: 798.808.912.110</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>706.</td><td>LIDER TAXI AEREO S/A - AIR BRASIL<br>CNPJ: 17.162.579/0048-55<br>IE: 798.808.912.110</td></tr>
+</table>
 
 ".
 

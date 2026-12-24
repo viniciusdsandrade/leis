@@ -21,7 +21,55 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Acatar parcialmente, por unanimidade na votação, os recursos abaixo relacionados:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>N° CER</p></td><td><p>Mutuário</p></td><td><p>Ref Bac</p></td><td><p>Proagro</p></td></tr><tr><td><p>1</p></td><td><p>21066.000963/2019-37</p></td><td><p>Airton Martello</p></td><td><p>20181547592</p></td><td><p>Mais</p></td></tr><tr><td><p>2</p></td><td><p>21066.000918/2019-82</p></td><td><p>Alirio Ensfeld</p></td><td><p>20181128655</p></td><td><p>Mais</p></td></tr><tr><td><p>3</p></td><td><p>21066.000896/2019-51</p></td><td><p>Andrei Frigotto</p></td><td><p>20180483339</p></td><td><p>Mais</p></td></tr><tr><td><p>4</p></td><td><p>21066.001005/2019-83</p></td><td><p>Angela Maria Da Rosa Donatto</p></td><td><p>20170150073</p></td><td><p>Mais</p></td></tr><tr><td><p>5</p></td><td><p>21066.000942/2019-11</p></td><td><p>Aroldo Krug</p></td><td><p>20180995227</p></td><td><p>Mais</p></td></tr><tr><td><p>6</p></td><td><p>21066.000903/2019-14</p></td><td><p>Carla Carine Mangoni</p></td><td><p>20180773572</p></td><td><p>Mais</p></td></tr><tr><td><p>7</p></td><td><p>21066.000976/2019-14</p></td><td><p>Celia Alves De Souza Ezequiel</p></td><td><p>20180657148</p></td><td><p>Tradicional</p></td></tr><tr><td><p>8</p></td><td><p>21066.000318/2019-14</p></td><td><p>Cezar Massayuki Ito</p></td><td><p>20161879622</p></td><td><p>Mais</p></td></tr><tr><td><p>9</p></td><td><p>21066.001018/2019-52</p></td><td><p>Cladia Tesche Fenner</p></td><td><p>20180462201</p></td><td><p>Tradicional</p></td></tr><tr><td><p>10</p></td><td><p>21066.000847/2019-18</p></td><td><p>Denilson Mormul</p></td><td><p>20171127756</p></td><td><p>Mais</p></td></tr><tr><td><p>11</p></td><td><p>21066.000985/2019-05</p></td><td><p>Edmar José Sacon</p></td><td><p>20180882460</p></td><td><p>Mais</p></td></tr><tr><td><p>12</p></td><td><p>21066.000841/2019-41</p></td><td><p>Edson Batista Ribeiro</p></td><td><p>20171380522</p></td><td><p>Mais</p></td></tr><tr><td><p>13</p></td><td><p>21066.000893/2019-17</p></td><td><p>Eduardo De Oliveira Gruhn</p></td><td><p>20180373079</p></td><td><p>Mais</p></td></tr><tr><td><p>14</p></td><td><p>21066.000851/2019-86</p></td><td><p>Eljocemari Burg Xavier</p></td><td><p>20181258568</p></td><td><p>Tradicional</p></td></tr><tr><td><p>15</p></td><td><p>21066.000949/2019-33</p></td><td><p>Fernando Belini Parisi</p></td><td><p>20171272584</p></td><td><p>Mais</p></td></tr><tr><td><p>16</p></td><td><p>21066.000990/2019-18</p></td><td><p>Gabriel Augusto Salamon</p></td><td><p>20171761844</p></td><td><p>Mais</p></td></tr><tr><td><p>17</p></td><td><p>21066.001013/2019-20</p></td><td><p>Gilmar Hoffmann</p></td><td><p>20180664701</p></td><td><p>Mais</p></td></tr><tr><td><p>18</p></td><td><p>21066.000909/2019-91</p></td><td><p>Helena Zoz Kletemberg</p></td><td><p>20180342412</p></td><td><p>Mais</p></td></tr><tr><td><p>19</p></td><td><p>21066.000844/2019-84</p></td><td><p>Humberto Dos Santos Pizzolotto</p></td><td><p>20180362517</p></td><td><p>Tradicional</p></td></tr><tr><td><p>20</p></td><td><p>21066.000862/2019-66</p></td><td><p>Ilton Enio Markmann</p></td><td><p>20170533132</p></td><td><p>Mais</p></td></tr><tr><td><p>21</p></td><td><p>21066.000916/2019-93</p></td><td><p>Iomar Ely</p></td><td><p>20180638543</p></td><td><p>Mais</p></td></tr><tr><td><p>22</p></td><td><p>21066.001021/2019-76</p></td><td><p>Irio Schimitz</p></td><td><p>20180420635</p></td><td><p>Mais</p></td></tr><tr><td><p>23</p></td><td><p>21066.000995/2019-32</p></td><td><p>Ivo Bortoluzzi</p></td><td><p>20180003094</p></td><td><p>Tradicional</p></td></tr><tr><td><p>24</p></td><td><p>21066.001007/2019-72</p></td><td><p>Jhonatan Paulo Finger</p></td><td><p>20171659619</p></td><td><p>Mais</p></td></tr><tr><td><p>25</p></td><td><p>21066.000914/2019-02</p></td><td><p>João Alexandre Souza Dias</p></td><td><p>20180884910</p></td><td><p>Mais</p></td></tr><tr><td><p>26</p></td><td><p>21066.000898/2019-40</p></td><td><p>Joao Francisco Caldas</p></td><td><p>20180978790</p></td><td><p>Mais</p></td></tr><tr><td><p>27</p></td><td><p>21066.000888/2019-12</p></td><td><p>Joao Kohler</p></td><td><p>20180899720</p></td><td><p>Mais</p></td></tr><tr><td><p>28</p></td><td><p>21066.000901/2019-25</p></td><td><p>Jose Cristiano Gadonski</p></td><td><p>20180979182</p></td><td><p>Tradicional</p></td></tr><tr><td><p>29</p></td><td><p>21066.000997/2019-21</p></td><td><p>Julio Cesar Novello</p></td><td><p>20171311138</p></td><td><p>Mais</p></td></tr><tr><td><p>30</p></td><td><p>21066.000986/2019-41</p></td><td><p>Kerli Massarotto</p></td><td><p>20171219026</p></td><td><p>Mais</p></td></tr><tr><td><p>31</p></td><td><p>21066.000831/2019-13</p></td><td><p>Lamartine Antonio Delavy</p></td><td><p>20181108450</p></td><td><p>Mais</p></td></tr><tr><td><p>32</p></td><td><p>21066.000312/2019-47</p></td><td><p>Lino Jose Basso</p></td><td><p>20170812240</p></td><td><p>Mais</p></td></tr><tr><td><p>33</p></td><td><p>21066.000825/2019-58</p></td><td><p>Luceia Cardoso Fritzen</p></td><td><p>20180555787</p></td><td><p>Mais</p></td></tr><tr><td><p>34</p></td><td><p>21066.000189/2019-64</p></td><td><p>Marcelino Brugnerotto</p></td><td><p>20171262395</p></td><td><p>Mais</p></td></tr><tr><td><p>35</p></td><td><p>21066.000864/2019-55</p></td><td><p>Mariluce Maria Favarim Packer</p></td><td><p>20180950493</p></td><td><p>Mais</p></td></tr><tr><td><p>36</p></td><td><p>21066.000857/2019-53</p></td><td><p>Mario Surek</p></td><td><p>20171041075</p></td><td><p>Mais</p></td></tr><tr><td><p>37</p></td><td><p>21066.001004/2019-39</p></td><td><p>Marodin Farias Bitencourt</p></td><td><p>20180010638</p></td><td><p>Mais</p></td></tr><tr><td><p>38</p></td><td><p>21066.000906/2019-58</p></td><td><p>Nelci Salete Zanette</p></td><td><p>20181169281</p></td><td><p>Mais</p></td></tr><tr><td><p>39</p></td><td><p>21066.001030/2019-67</p></td><td><p>Nelci Santo Stochero</p></td><td><p>20171656343</p></td><td><p>Mais</p></td></tr><tr><td><p>40</p></td><td><p>21066.001002/2019-40</p></td><td><p>Robson Felipe Czycza</p></td><td><p>20181569386</p></td><td><p>Mais</p></td></tr><tr><td><p>41</p></td><td><p>21066.000840/2019-04</p></td><td><p>Roseli Teresinha Colussi De Moura</p></td><td><p>20180536425</p></td><td><p>Mais</p></td></tr><tr><td><p>42</p></td><td><p>21066.000957/2019-80</p></td><td><p>Sebastião Edilvani Antunes</p></td><td><p>20171475162</p></td><td><p>Mais</p></td></tr><tr><td><p>43</p></td><td><p>21066.000886/2019-15</p></td><td><p>Selma Cecilia Gibbert Kunzler</p></td><td><p>20180958865</p></td><td><p>Mais</p></td></tr><tr><td><p>44</p></td><td><p>21066.000592/2019-93</p></td><td><p>Simone Daniele Kravec Opaloski</p></td><td><p>20180636351</p></td><td><p>Mais</p></td></tr><tr><td><p>45</p></td><td><p>21066.000827/2019-47</p></td><td><p>Valdoir Pizzi</p></td><td><p>20180402805</p></td><td><p>Mais</p></td></tr><tr><td><p>46</p></td><td><p>21066.000879/2019-13</p></td><td><p>Vinicius Lessa Zati</p></td><td><p>20181509435</p></td><td><p>Mais</p></td></tr><tr><td><p>47</p></td><td><p>21066.000846/2019-73</p></td><td><p>Willibord Hoffmann</p></td><td><p>20180788693</p></td><td><p>Mais</p></td></tr></table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.000963/2019-37 | Airton Martello | 20181547592 | Mais |
+| 2 | 21066.000918/2019-82 | Alirio Ensfeld | 20181128655 | Mais |
+| 3 | 21066.000896/2019-51 | Andrei Frigotto | 20180483339 | Mais |
+| 4 | 21066.001005/2019-83 | Angela Maria Da Rosa Donatto | 20170150073 | Mais |
+| 5 | 21066.000942/2019-11 | Aroldo Krug | 20180995227 | Mais |
+| 6 | 21066.000903/2019-14 | Carla Carine Mangoni | 20180773572 | Mais |
+| 7 | 21066.000976/2019-14 | Celia Alves De Souza Ezequiel | 20180657148 | Tradicional |
+| 8 | 21066.000318/2019-14 | Cezar Massayuki Ito | 20161879622 | Mais |
+| 9 | 21066.001018/2019-52 | Cladia Tesche Fenner | 20180462201 | Tradicional |
+| 10 | 21066.000847/2019-18 | Denilson Mormul | 20171127756 | Mais |
+| 11 | 21066.000985/2019-05 | Edmar José Sacon | 20180882460 | Mais |
+| 12 | 21066.000841/2019-41 | Edson Batista Ribeiro | 20171380522 | Mais |
+| 13 | 21066.000893/2019-17 | Eduardo De Oliveira Gruhn | 20180373079 | Mais |
+| 14 | 21066.000851/2019-86 | Eljocemari Burg Xavier | 20181258568 | Tradicional |
+| 15 | 21066.000949/2019-33 | Fernando Belini Parisi | 20171272584 | Mais |
+| 16 | 21066.000990/2019-18 | Gabriel Augusto Salamon | 20171761844 | Mais |
+| 17 | 21066.001013/2019-20 | Gilmar Hoffmann | 20180664701 | Mais |
+| 18 | 21066.000909/2019-91 | Helena Zoz Kletemberg | 20180342412 | Mais |
+| 19 | 21066.000844/2019-84 | Humberto Dos Santos Pizzolotto | 20180362517 | Tradicional |
+| 20 | 21066.000862/2019-66 | Ilton Enio Markmann | 20170533132 | Mais |
+| 21 | 21066.000916/2019-93 | Iomar Ely | 20180638543 | Mais |
+| 22 | 21066.001021/2019-76 | Irio Schimitz | 20180420635 | Mais |
+| 23 | 21066.000995/2019-32 | Ivo Bortoluzzi | 20180003094 | Tradicional |
+| 24 | 21066.001007/2019-72 | Jhonatan Paulo Finger | 20171659619 | Mais |
+| 25 | 21066.000914/2019-02 | João Alexandre Souza Dias | 20180884910 | Mais |
+| 26 | 21066.000898/2019-40 | Joao Francisco Caldas | 20180978790 | Mais |
+| 27 | 21066.000888/2019-12 | Joao Kohler | 20180899720 | Mais |
+| 28 | 21066.000901/2019-25 | Jose Cristiano Gadonski | 20180979182 | Tradicional |
+| 29 | 21066.000997/2019-21 | Julio Cesar Novello | 20171311138 | Mais |
+| 30 | 21066.000986/2019-41 | Kerli Massarotto | 20171219026 | Mais |
+| 31 | 21066.000831/2019-13 | Lamartine Antonio Delavy | 20181108450 | Mais |
+| 32 | 21066.000312/2019-47 | Lino Jose Basso | 20170812240 | Mais |
+| 33 | 21066.000825/2019-58 | Luceia Cardoso Fritzen | 20180555787 | Mais |
+| 34 | 21066.000189/2019-64 | Marcelino Brugnerotto | 20171262395 | Mais |
+| 35 | 21066.000864/2019-55 | Mariluce Maria Favarim Packer | 20180950493 | Mais |
+| 36 | 21066.000857/2019-53 | Mario Surek | 20171041075 | Mais |
+| 37 | 21066.001004/2019-39 | Marodin Farias Bitencourt | 20180010638 | Mais |
+| 38 | 21066.000906/2019-58 | Nelci Salete Zanette | 20181169281 | Mais |
+| 39 | 21066.001030/2019-67 | Nelci Santo Stochero | 20171656343 | Mais |
+| 40 | 21066.001002/2019-40 | Robson Felipe Czycza | 20181569386 | Mais |
+| 41 | 21066.000840/2019-04 | Roseli Teresinha Colussi De Moura | 20180536425 | Mais |
+| 42 | 21066.000957/2019-80 | Sebastião Edilvani Antunes | 20171475162 | Mais |
+| 43 | 21066.000886/2019-15 | Selma Cecilia Gibbert Kunzler | 20180958865 | Mais |
+| 44 | 21066.000592/2019-93 | Simone Daniele Kravec Opaloski | 20180636351 | Mais |
+| 45 | 21066.000827/2019-47 | Valdoir Pizzi | 20180402805 | Mais |
+| 46 | 21066.000879/2019-13 | Vinicius Lessa Zati | 20181509435 | Mais |
+| 47 | 21066.000846/2019-73 | Willibord Hoffmann | 20180788693 | Mais |
 
 Erni Cristiano Germendorff
 
@@ -33,7 +81,30 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Acatar parcialmente, por maioria na votação, os recursos abaixo relacionados:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>N° CER</p></td><td><p>Mutuário</p></td><td><p>Ref Bac</p></td><td><p>Proagro</p></td></tr><tr><td><p>1</p></td><td><p>21066.000868/2019-33</p></td><td><p>Alair Faccin Cordova</p></td><td><p>20161816226</p></td><td><p>Mais</p></td></tr><tr><td><p>2</p></td><td><p>21066.000849/2019-15</p></td><td><p>Amilton Schiochet</p></td><td><p>20171698480</p></td><td><p>Mais</p></td></tr><tr><td><p>3</p></td><td><p>21066.000871/2019-57</p></td><td><p>Antonio Loureci Correa Narok</p></td><td><p>20180629025</p></td><td><p>Mais</p></td></tr><tr><td><p>4</p></td><td><p>21066.000944/2019-19</p></td><td><p>Carlos Alberto Barragan</p></td><td><p>20180371583</p></td><td><p>Tradicional</p></td></tr><tr><td><p>5</p></td><td><p>21066.000947/2019-44</p></td><td><p>Carlos Alberto Barragan</p></td><td><p>20180392080</p></td><td><p>Tradicional</p></td></tr><tr><td><p>6</p></td><td><p>21066.000964/2019-81</p></td><td><p>Celso Pirolli</p></td><td><p>20171555978</p></td><td><p>Mais</p></td></tr><tr><td><p>7</p></td><td><p>21066.000884/2019-26</p></td><td><p>Cezar Balzan</p></td><td><p>20170635158</p></td><td><p>Mais</p></td></tr><tr><td><p>8</p></td><td><p>21066.000894/2019-61</p></td><td><p>Ciro Fiorentin</p></td><td><p>20180903005</p></td><td><p>Mais</p></td></tr><tr><td><p>9</p></td><td><p>21066.000967/2019-15</p></td><td><p>Claudinei Antonio Rebelato</p></td><td><p>20171199551</p></td><td><p>Mais</p></td></tr><tr><td><p>10</p></td><td><p>21066.001028/2019-98</p></td><td><p>Cleverson Balestro</p></td><td><p>20170942800</p></td><td><p>Mais</p></td></tr><tr><td><p>11</p></td><td><p>21066.000858/2019-06</p></td><td><p>Francisco Assis De Macedo</p></td><td><p>20181498815</p></td><td><p>Mais</p></td></tr><tr><td><p>12</p></td><td><p>21066.000989/2019-85</p></td><td><p>Helena Isoton Marques</p></td><td><p>20180634298</p></td><td><p>Mais</p></td></tr><tr><td><p>13</p></td><td><p>21066.001011/2019-31</p></td><td><p>Ilo Wildfaier Lombardi</p></td><td><p>20181127188</p></td><td><p>Mais</p></td></tr><tr><td><p>14</p></td><td><p>21066.000854/2019-10</p></td><td><p>Ismael Guilherme Diedrichs</p></td><td><p>20181312623</p></td><td><p>Mais</p></td></tr><tr><td><p>15</p></td><td><p>21066.001024/2019-18</p></td><td><p>Joao Alberto Fagundes</p></td><td><p>20180948704</p></td><td><p>Mais</p></td></tr><tr><td><p>16</p></td><td><p>21066.000984/2019-52</p></td><td><p>Jose Jair Bobato</p></td><td><p>20171157585</p></td><td><p>Mais</p></td></tr><tr><td><p>17</p></td><td><p>21066.000843/2019-30</p></td><td><p>Juliano Buratti</p></td><td><p>20180707675</p></td><td><p>Mais</p></td></tr><tr><td><p>18</p></td><td><p>21066.001022/2019-11</p></td><td><p>Lourenço Alessi</p></td><td><p>20180889969</p></td><td><p>Mais</p></td></tr><tr><td><p>19</p></td><td><p>21066.001019/2019-05</p></td><td><p>Luiz Gizeria</p></td><td><p>20180889994</p></td><td><p>Mais</p></td></tr><tr><td><p>20</p></td><td><p>21066.001017/2019-16</p></td><td><p>Marta Fortunato Da Costa</p></td><td><p>20180459979</p></td><td><p>Tradicional</p></td></tr><tr><td><p>21</p></td><td><p>21066.000869/2019-88</p></td><td><p>Orlando Wiggers</p></td><td><p>20171742203</p></td><td><p>Mais</p></td></tr><tr><td><p>22</p></td><td><p>21066.001015/2019-19</p></td><td><p>Ovidio Kuhn</p></td><td><p>20161958580</p></td><td><p>Mais</p></td></tr></table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.000868/2019-33 | Alair Faccin Cordova | 20161816226 | Mais |
+| 2 | 21066.000849/2019-15 | Amilton Schiochet | 20171698480 | Mais |
+| 3 | 21066.000871/2019-57 | Antonio Loureci Correa Narok | 20180629025 | Mais |
+| 4 | 21066.000944/2019-19 | Carlos Alberto Barragan | 20180371583 | Tradicional |
+| 5 | 21066.000947/2019-44 | Carlos Alberto Barragan | 20180392080 | Tradicional |
+| 6 | 21066.000964/2019-81 | Celso Pirolli | 20171555978 | Mais |
+| 7 | 21066.000884/2019-26 | Cezar Balzan | 20170635158 | Mais |
+| 8 | 21066.000894/2019-61 | Ciro Fiorentin | 20180903005 | Mais |
+| 9 | 21066.000967/2019-15 | Claudinei Antonio Rebelato | 20171199551 | Mais |
+| 10 | 21066.001028/2019-98 | Cleverson Balestro | 20170942800 | Mais |
+| 11 | 21066.000858/2019-06 | Francisco Assis De Macedo | 20181498815 | Mais |
+| 12 | 21066.000989/2019-85 | Helena Isoton Marques | 20180634298 | Mais |
+| 13 | 21066.001011/2019-31 | Ilo Wildfaier Lombardi | 20181127188 | Mais |
+| 14 | 21066.000854/2019-10 | Ismael Guilherme Diedrichs | 20181312623 | Mais |
+| 15 | 21066.001024/2019-18 | Joao Alberto Fagundes | 20180948704 | Mais |
+| 16 | 21066.000984/2019-52 | Jose Jair Bobato | 20171157585 | Mais |
+| 17 | 21066.000843/2019-30 | Juliano Buratti | 20180707675 | Mais |
+| 18 | 21066.001022/2019-11 | Lourenço Alessi | 20180889969 | Mais |
+| 19 | 21066.001019/2019-05 | Luiz Gizeria | 20180889994 | Mais |
+| 20 | 21066.001017/2019-16 | Marta Fortunato Da Costa | 20180459979 | Tradicional |
+| 21 | 21066.000869/2019-88 | Orlando Wiggers | 20171742203 | Mais |
+| 22 | 21066.001015/2019-19 | Ovidio Kuhn | 20161958580 | Mais |
 
 Erni Cristiano Germendorff
 
@@ -45,7 +116,44 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Negar, por unanimidade na votação, os recursos abaixo relacionados:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>N° CER</p></td><td><p>Mutuário</p></td><td><p>Ref Bac</p></td><td><p>Proagro</p></td></tr><tr><td><p>1</p></td><td><p>21066.000597/2019-16</p></td><td><p>Adair Jose Grassi</p></td><td><p>20180457799</p></td><td><p>Mais</p></td></tr><tr><td><p>2</p></td><td><p>21066.000889/2019-59</p></td><td><p>Ademir Lovatto</p></td><td><p>20181639756</p></td><td><p>Mais</p></td></tr><tr><td><p>3</p></td><td><p>21066.001025/2019-54</p></td><td><p>Adilson Ricardo Zampieri</p></td><td><p>20180449170</p></td><td><p>Mais</p></td></tr><tr><td><p>4</p></td><td><p>21066.000929/2019-62</p></td><td><p>Amarildo Bisconsini Straliotti</p></td><td><p>20171719818</p></td><td><p>Tradicional</p></td></tr><tr><td><p>5</p></td><td><p>21066.000619/2019-48</p></td><td><p>Antonio Col</p></td><td><p>20161645760</p></td><td><p>Tradicional</p></td></tr><tr><td><p>6</p></td><td><p>21066.000872/2019-00</p></td><td><p>Aurora Terezinha Doering Brustolin</p></td><td><p>20180729346</p></td><td><p>Tradicional</p></td></tr><tr><td><p>7</p></td><td><p>21066.000950/2019-68</p></td><td><p>Carlos Roberto Frontini</p></td><td><p>20180007617</p></td><td><p>Mais</p></td></tr><tr><td><p>8</p></td><td><p>21066.000756/2019-82</p></td><td><p>Cassiane Kaline Jegorski</p></td><td><p>201704845231</p></td><td><p>Mais</p></td></tr><tr><td><p>9</p></td><td><p>21066.000966/2019-71</p></td><td><p>Celso Taraciuk</p></td><td><p>20170650770</p></td><td><p>Mais</p></td></tr><tr><td><p>10</p></td><td><p>21066.000850/2019-31</p></td><td><p>Clovis Jose Ruaro</p></td><td><p>20170264080</p></td><td><p>Mais</p></td></tr><tr><td><p>11</p></td><td><p>21066.000897/2019-03</p></td><td><p>Dalecio Bolzan</p></td><td><p>20181165173</p></td><td><p>Tradicional</p></td></tr><tr><td><p>12</p></td><td><p>21066.000988/2019-31</p></td><td><p>Daniel De Oliveira Santos</p></td><td><p>20161865122</p></td><td><p>Mais</p></td></tr><tr><td><p>13</p></td><td><p>21066.000913/2019-50</p></td><td><p>Elder Luiz Viera</p></td><td><p>20170307720</p></td><td><p>Tradicional</p></td></tr><tr><td><p>14</p></td><td><p>21066.000941/2019-77</p></td><td><p>Ilia Duranti</p></td><td><p>20170660641</p></td><td><p>Mais</p></td></tr><tr><td><p>15</p></td><td><p>21066.000859/2019-42</p></td><td><p>Irineu Carlos Menegotto</p></td><td><p>20170849482</p></td><td><p>Mais</p></td></tr><tr><td><p>16</p></td><td><p>21066.001427/2019-59</p></td><td><p>Ivanir Algride Rigo</p></td><td><p>20181509092</p></td><td><p>Mais</p></td></tr><tr><td><p>17</p></td><td><p>21066.000887/2019-60</p></td><td><p>Joelcio Rufato Dutra</p></td><td><p>20180974233</p></td><td><p>Tradicional</p></td></tr><tr><td><p>18</p></td><td><p>21066.000932/2019-86</p></td><td><p>Jorival Basso</p></td><td><p>20180658968</p></td><td><p>Tradicional</p></td></tr><tr><td><p>19</p></td><td><p>21066.000996/2019-87</p></td><td><p>Jose Benicio</p></td><td><p>20180435492</p></td><td><p>Mais</p></td></tr><tr><td><p>20</p></td><td><p>21066.000845/2019-29</p></td><td><p>Jose Roberto Foguesatto</p></td><td><p>20180339210</p></td><td><p>Mais</p></td></tr><tr><td><p>21</p></td><td><p>21066.000907/2019-01</p></td><td><p>Junior Molinari</p></td><td><p>20180368870</p></td><td><p>Mais</p></td></tr><tr><td><p>22</p></td><td><p>21066.000999/2019-11</p></td><td><p>Leonardo Dall Agnol</p></td><td><p>20180197207</p></td><td><p>Tradicional</p></td></tr><tr><td><p>23</p></td><td><p>21066.001012/2019-85</p></td><td><p>Luiz Carlos Andrzeiewski</p></td><td><p>20171034727</p></td><td><p>Mais</p></td></tr><tr><td><p>24</p></td><td><p>21066.001000/2019-51</p></td><td><p>Luther Kennedy Moreira Niza</p></td><td><p>20171591079</p></td><td><p>Tradicional</p></td></tr><tr><td><p>25</p></td><td><p>21066.000882/2019-37</p></td><td><p>Maria Izabel Sturion Rufato</p></td><td><p>20171623137</p></td><td><p>Tradicional</p></td></tr><tr><td><p>26</p></td><td><p>21066.000855/2019-64</p></td><td><p>Marilene Wessler</p></td><td><p>20181138522</p></td><td><p>Mais</p></td></tr><tr><td><p>27</p></td><td><p>21066.001003/2019-94</p></td><td><p>Mario Shoupinski</p></td><td><p>20180032935</p></td><td><p>Tradicional</p></td></tr><tr><td><p>28</p></td><td><p>21066.001014/2019-74</p></td><td><p>Marli Casali Bandeira</p></td><td><p>20180311347</p></td><td><p>Mais</p></td></tr><tr><td><p>29</p></td><td><p>21066.000865/2019-08</p></td><td><p>Mauro Luiz Tormen</p></td><td><p>20180899882</p></td><td><p>Tradicional</p></td></tr><tr><td><p>30</p></td><td><p>21066.001027/2019-43</p></td><td><p>Milton Iacono</p></td><td><p>20180271113</p></td><td><p>Mais</p></td></tr><tr><td><p>31</p></td><td><p>21066.000527/2019-68</p></td><td><p>Orides Auersvaldt</p></td><td><p>20181244727</p></td><td><p>Mais</p></td></tr><tr><td><p>32</p></td><td><p>21066.000826/2019-01</p></td><td><p>Rafaela Lawisch Braga Tolomini</p></td><td><p>20170334551</p></td><td><p>Mais</p></td></tr><tr><td><p>33</p></td><td><p>21066.000194/2019-77</p></td><td><p>Tiago Rafael Bohlke Kohler</p></td><td><p>16075893501</p></td><td><p>Mais</p></td></tr><tr><td><p>34</p></td><td><p>21066.000875/2019-35</p></td><td><p>Valdemar Hoerning</p></td><td><p>20180001894</p></td><td><p>Tradicional</p></td></tr><tr><td><p>35</p></td><td><p>21066.000911/2019-61</p></td><td><p>Valdirlei Gotardo</p></td><td><p>20180035661</p></td><td><p>Mais</p></td></tr><tr><td><p>36</p></td><td><p>21066.000870/2019-11</p></td><td><p>Valmir Otavio Arcari</p></td><td><p>20171734450</p></td><td><p>Mais</p></td></tr></table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.000597/2019-16 | Adair Jose Grassi | 20180457799 | Mais |
+| 2 | 21066.000889/2019-59 | Ademir Lovatto | 20181639756 | Mais |
+| 3 | 21066.001025/2019-54 | Adilson Ricardo Zampieri | 20180449170 | Mais |
+| 4 | 21066.000929/2019-62 | Amarildo Bisconsini Straliotti | 20171719818 | Tradicional |
+| 5 | 21066.000619/2019-48 | Antonio Col | 20161645760 | Tradicional |
+| 6 | 21066.000872/2019-00 | Aurora Terezinha Doering Brustolin | 20180729346 | Tradicional |
+| 7 | 21066.000950/2019-68 | Carlos Roberto Frontini | 20180007617 | Mais |
+| 8 | 21066.000756/2019-82 | Cassiane Kaline Jegorski | 201704845231 | Mais |
+| 9 | 21066.000966/2019-71 | Celso Taraciuk | 20170650770 | Mais |
+| 10 | 21066.000850/2019-31 | Clovis Jose Ruaro | 20170264080 | Mais |
+| 11 | 21066.000897/2019-03 | Dalecio Bolzan | 20181165173 | Tradicional |
+| 12 | 21066.000988/2019-31 | Daniel De Oliveira Santos | 20161865122 | Mais |
+| 13 | 21066.000913/2019-50 | Elder Luiz Viera | 20170307720 | Tradicional |
+| 14 | 21066.000941/2019-77 | Ilia Duranti | 20170660641 | Mais |
+| 15 | 21066.000859/2019-42 | Irineu Carlos Menegotto | 20170849482 | Mais |
+| 16 | 21066.001427/2019-59 | Ivanir Algride Rigo | 20181509092 | Mais |
+| 17 | 21066.000887/2019-60 | Joelcio Rufato Dutra | 20180974233 | Tradicional |
+| 18 | 21066.000932/2019-86 | Jorival Basso | 20180658968 | Tradicional |
+| 19 | 21066.000996/2019-87 | Jose Benicio | 20180435492 | Mais |
+| 20 | 21066.000845/2019-29 | Jose Roberto Foguesatto | 20180339210 | Mais |
+| 21 | 21066.000907/2019-01 | Junior Molinari | 20180368870 | Mais |
+| 22 | 21066.000999/2019-11 | Leonardo Dall Agnol | 20180197207 | Tradicional |
+| 23 | 21066.001012/2019-85 | Luiz Carlos Andrzeiewski | 20171034727 | Mais |
+| 24 | 21066.001000/2019-51 | Luther Kennedy Moreira Niza | 20171591079 | Tradicional |
+| 25 | 21066.000882/2019-37 | Maria Izabel Sturion Rufato | 20171623137 | Tradicional |
+| 26 | 21066.000855/2019-64 | Marilene Wessler | 20181138522 | Mais |
+| 27 | 21066.001003/2019-94 | Mario Shoupinski | 20180032935 | Tradicional |
+| 28 | 21066.001014/2019-74 | Marli Casali Bandeira | 20180311347 | Mais |
+| 29 | 21066.000865/2019-08 | Mauro Luiz Tormen | 20180899882 | Tradicional |
+| 30 | 21066.001027/2019-43 | Milton Iacono | 20180271113 | Mais |
+| 31 | 21066.000527/2019-68 | Orides Auersvaldt | 20181244727 | Mais |
+| 32 | 21066.000826/2019-01 | Rafaela Lawisch Braga Tolomini | 20170334551 | Mais |
+| 33 | 21066.000194/2019-77 | Tiago Rafael Bohlke Kohler | 16075893501 | Mais |
+| 34 | 21066.000875/2019-35 | Valdemar Hoerning | 20180001894 | Tradicional |
+| 35 | 21066.000911/2019-61 | Valdirlei Gotardo | 20180035661 | Mais |
+| 36 | 21066.000870/2019-11 | Valmir Otavio Arcari | 20171734450 | Mais |
 
 Erni Cristiano Germendorff
 
@@ -57,7 +165,27 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Negar, por maioria na votação, os recursos abaixo relacionados:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>N° CER</p></td><td><p>Mutuário</p></td><td><p>Ref Bac</p></td><td><p>Proagro</p></td></tr><tr><td><p>1</p></td><td><p>21066.000899/2019-94</p></td><td><p>Altemir Pridonik</p></td><td><p>20180889082</p></td><td><p>Mais</p></td></tr><tr><td><p>2</p></td><td><p>21066.000891/2019-28</p></td><td><p>Alter Somariva</p></td><td><p>20180863343</p></td><td><p>Mais</p></td></tr><tr><td><p>3</p></td><td><p>21066.000931/2019-31</p></td><td><p>Andre Luiz Salomão Zucolli</p></td><td><p>20180025686</p></td><td><p>Tradicional</p></td></tr><tr><td><p>4</p></td><td><p>21066.000994/2019-98</p></td><td><p>Cleci Woltmann</p></td><td><p>20170378724</p></td><td><p>Mais</p></td></tr><tr><td><p>5</p></td><td><p>21066.000917/2019-38</p></td><td><p>Decio Nilo Schneider</p></td><td><p>20180987146</p></td><td><p>Mais</p></td></tr><tr><td><p>6</p></td><td><p>21066.000922/2019-41</p></td><td><p>Ernesto Jose Furlan</p></td><td><p>20180001998</p></td><td><p>Mais</p></td></tr><tr><td><p>7</p></td><td><p>21066.001001/2019-03</p></td><td><p>Fabio Jose Chavenco</p></td><td><p>20152054328</p></td><td><p>Tradicional</p></td></tr><tr><td><p>8</p></td><td><p>21066.000992/2019-07</p></td><td><p>Geni Terezinha Cardoso Scheffer</p></td><td><p>20171662178</p></td><td><p>Tradicional</p></td></tr><tr><td><p>9</p></td><td><p>21066.000900/2019-81</p></td><td><p>Jose Augusto De Matos E Silva</p></td><td><p>20180251611</p></td><td><p>Tradicional</p></td></tr><tr><td><p>10</p></td><td><p>21066.000910/2019-16</p></td><td><p>Luiz Antonio Hornung</p></td><td><p>20170763909</p></td><td><p>Mais</p></td></tr><tr><td><p>11</p></td><td><p>21066.000881/2019-92</p></td><td><p>Moacir Jose Conaco</p></td><td><p>20170533118</p></td><td><p>Mais</p></td></tr><tr><td><p>12</p></td><td><p>21066.000998/2019-76</p></td><td><p>Nadir Dominga Leviski Spillari</p></td><td><p>20170243525</p></td><td><p>Mais</p></td></tr><tr><td><p>13</p></td><td><p>21066.000856/2019-17</p></td><td><p>Nelvo Bronstrup</p></td><td><p>20170342206</p></td><td><p>Mais</p></td></tr><tr><td><p>14</p></td><td><p>21066.000915/2019-49</p></td><td><p>Paulo Theodoro Oliveira Nantes</p></td><td><p>201618650941</p></td><td><p>Mais</p></td></tr><tr><td><p>15</p></td><td><p>21066.000833/2019-02</p></td><td><p>Pedro Barbieri</p></td><td><p>20181303313</p></td><td><p>Mais</p></td></tr><tr><td><p>16</p></td><td><p>21066.000880/2019-48</p></td><td><p>Rafael De Souza</p></td><td><p>20170377044</p></td><td><p>Mais</p></td></tr><tr><td><p>17</p></td><td><p>21066.000890/2019-83</p></td><td><p>Sandra Maciel De Oliveira</p></td><td><p>20171437669</p></td><td><p>Mais</p></td></tr><tr><td><p>18</p></td><td><p>21066.000904/2019-69</p></td><td><p>Valmir Priamo</p></td><td><p>20180920486</p></td><td><p>Mais</p></td></tr><tr><td><p>19</p></td><td><p>21066.000902/2019-70</p></td><td><p>Vanderlei De Assis Castoldi</p></td><td><p>20161937480</p></td><td><p>Mais</p></td></tr></table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.000899/2019-94 | Altemir Pridonik | 20180889082 | Mais |
+| 2 | 21066.000891/2019-28 | Alter Somariva | 20180863343 | Mais |
+| 3 | 21066.000931/2019-31 | Andre Luiz Salomão Zucolli | 20180025686 | Tradicional |
+| 4 | 21066.000994/2019-98 | Cleci Woltmann | 20170378724 | Mais |
+| 5 | 21066.000917/2019-38 | Decio Nilo Schneider | 20180987146 | Mais |
+| 6 | 21066.000922/2019-41 | Ernesto Jose Furlan | 20180001998 | Mais |
+| 7 | 21066.001001/2019-03 | Fabio Jose Chavenco | 20152054328 | Tradicional |
+| 8 | 21066.000992/2019-07 | Geni Terezinha Cardoso Scheffer | 20171662178 | Tradicional |
+| 9 | 21066.000900/2019-81 | Jose Augusto De Matos E Silva | 20180251611 | Tradicional |
+| 10 | 21066.000910/2019-16 | Luiz Antonio Hornung | 20170763909 | Mais |
+| 11 | 21066.000881/2019-92 | Moacir Jose Conaco | 20170533118 | Mais |
+| 12 | 21066.000998/2019-76 | Nadir Dominga Leviski Spillari | 20170243525 | Mais |
+| 13 | 21066.000856/2019-17 | Nelvo Bronstrup | 20170342206 | Mais |
+| 14 | 21066.000915/2019-49 | Paulo Theodoro Oliveira Nantes | 201618650941 | Mais |
+| 15 | 21066.000833/2019-02 | Pedro Barbieri | 20181303313 | Mais |
+| 16 | 21066.000880/2019-48 | Rafael De Souza | 20170377044 | Mais |
+| 17 | 21066.000890/2019-83 | Sandra Maciel De Oliveira | 20171437669 | Mais |
+| 18 | 21066.000904/2019-69 | Valmir Priamo | 20180920486 | Mais |
+| 19 | 21066.000902/2019-70 | Vanderlei De Assis Castoldi | 20161937480 | Mais |
 
 Erni Cristiano Germendorff
 
@@ -69,7 +197,15 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Retirar de pauta, os recursos abaixo relacionados:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>N° CER</p></td><td><p>Mutuário</p></td><td><p>Ref Bac</p></td><td><p>Proagro</p></td></tr><tr><td><p>1</p></td><td><p>21066.000939/2019-06</p></td><td><p>Delci Terezinha Fontana</p></td><td><p>20181431170</p></td><td><p>Mais</p></td></tr><tr><td><p>2</p></td><td><p>21066.000991/2019-54</p></td><td><p>Genesio Muller</p></td><td><p>20180023819</p></td><td><p>Mais</p></td></tr><tr><td><p>3</p></td><td><p>21066.000852/2019-21</p></td><td><p>Genesio Ramos Fragoso</p></td><td><p>20180072138</p></td><td><p>Mais</p></td></tr><tr><td><p>4</p></td><td><p>21066.000912/2019-13</p></td><td><p>Jucinei Fernando Tessaro</p></td><td><p>20181218924</p></td><td><p>Mais</p></td></tr><tr><td><p>5</p></td><td><p>21066.000861/2019-11</p></td><td><p>Leandro Bronstrup</p></td><td><p>20170342227</p></td><td><p>Mais</p></td></tr><tr><td><p>6</p></td><td><p>21066.000788/2019-88</p></td><td><p>Vilmar Luiz Scremin</p></td><td><p>201704984842</p></td><td><p>Mais</p></td></tr><tr><td><p>7</p></td><td><p>21066.000993/2019-43</p></td><td><p>Walmiro Huttner</p></td><td><p>20171596606</p></td><td><p>Mais</p></td></tr></table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.000939/2019-06 | Delci Terezinha Fontana | 20181431170 | Mais |
+| 2 | 21066.000991/2019-54 | Genesio Muller | 20180023819 | Mais |
+| 3 | 21066.000852/2019-21 | Genesio Ramos Fragoso | 20180072138 | Mais |
+| 4 | 21066.000912/2019-13 | Jucinei Fernando Tessaro | 20181218924 | Mais |
+| 5 | 21066.000861/2019-11 | Leandro Bronstrup | 20170342227 | Mais |
+| 6 | 21066.000788/2019-88 | Vilmar Luiz Scremin | 201704984842 | Mais |
+| 7 | 21066.000993/2019-43 | Walmiro Huttner | 20171596606 | Mais |
 
 Erni Cristiano Germendorff
 

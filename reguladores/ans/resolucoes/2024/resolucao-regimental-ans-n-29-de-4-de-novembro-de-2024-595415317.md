@@ -37,7 +37,16 @@ Diretor-Presidente
 
 "ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>QUADRO DE CARGOS DA ANS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PRESIDÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>..............................................................................................</p><p>1.5. .......................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6. COORDENADORIA GERAL DE APOIO À DIRETORIA COLEGIADA - CGADC</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6.1. COORDENADORIA TÉCNICO-ADMINISTRATIVA DE APOIO À DIRETORIA COLEGIADA - COTAD</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCT III</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>1.7. ...........................................................................................................................................</p><p>........................................................................................................................................</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">QUADRO DE CARGOS DA ANS</td></tr>
+<tr><td colspan="4">PRESIDÊNCIA</td></tr>
+<tr><td>UNIDADES</td><td>DENOMINAÇÃO</td><td>NÍVEL</td><td>TOTAL</td></tr>
+<tr><td colspan="4">..............................................................................................<br>1.5. .......................................................................................</td></tr>
+<tr><td>1.6. COORDENADORIA GERAL DE APOIO À DIRETORIA COLEGIADA - CGADC</td><td>Coordenador-Geral</td><td>CCT V</td><td>1</td></tr>
+<tr><td>1.6.1. COORDENADORIA TÉCNICO-ADMINISTRATIVA DE APOIO À DIRETORIA COLEGIADA - COTAD</td><td>Coordenador</td><td>CCT III</td><td>1</td></tr>
+<tr><td colspan="4">1.7. ...........................................................................................................................................<br>........................................................................................................................................</td></tr>
+</table>
 
 ........................................................................................................................" (NR)
 

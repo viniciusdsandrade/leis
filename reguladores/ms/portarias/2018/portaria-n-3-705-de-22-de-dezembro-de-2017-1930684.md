@@ -33,7 +33,9 @@ Considerando a necessidade de acelerar a estruturação e a consolidação da re
 
 **Art. 1º** Fica habilitado o Serviços Residenciais Terapêuticos - SRT, a seguir descrito, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, conforme Portaria nº 857/SAS/MS, de 22 de agosto de 2012:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>Especificação do Plano</p></td><td><p>CÓDIGO IBGE</p></td><td><p>CNES do Serviço de Saúde de Referência</p></td><td><p>CNPJ</p></td><td><p>GESTÃO DO SERVIÇO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO</p></td><td><p>Nº DE MORADORES</p></td><td><p>Valor Mensal</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>RN</p></td><td><p>Natal</p></td><td><p>RSM-RSME</p></td><td><p>240810</p></td><td><p>2409127</p></td><td><p>19.376.335/0001-37</p></td><td><p>Municipal</p></td><td><p>SRTII</p></td><td><p>82.27</p></td><td><p>9</p></td><td><p>R$ 18.000,00</p></td><td><p>R$ 216.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | Especificação do Plano | CÓDIGO IBGE | CNES do Serviço de Saúde de Referência | CNPJ | GESTÃO DO SERVIÇO | TIPO | CÓDIGO | Nº DE MORADORES | Valor Mensal | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | Natal | RSM-RSME | 240810 | 2409127 | 19.376.335/0001-37 | Municipal | SRTII | 82.27 | 9 | R$ 18.000,00 | R$ 216.000,00 |
 
 **Art. 2º** Fica estabelecido recurso no montante anual de R$ 216.000,00 (duzentos e dezesseis mil reais) a ser incorporado ao Limite Financeiro de Média e Alta Complexidade do Estado do Rio Grande do Norte e Município de Natal.
 

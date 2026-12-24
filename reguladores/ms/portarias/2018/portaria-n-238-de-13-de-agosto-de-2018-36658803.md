@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALL,
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.040436/2017-19</p></td><td><p>MARICED LISMAY FULGUEIRAS ALCANTARA</p></td><td><p>3502903</p></td><td><p>SP</p></td><td><p>OSASCO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.040436/2017-19 | MARICED LISMAY FULGUEIRAS ALCANTARA | 3502903 | SP | OSASCO |

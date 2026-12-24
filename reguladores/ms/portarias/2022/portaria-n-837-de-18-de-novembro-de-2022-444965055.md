@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 08 SE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Banco de Olhos de Sergipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 13.130.521/0013-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2816210</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Av. Tancredo Neves S/N, Bairro Capucho, Aracaju-SE, CEP 49.080-470.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 08 SE 01
+
+II - Denominação: Banco de Olhos de Sergipe
+
+III - CNPJ: 13.130.521/0013-49
+
+IV - CNES: 2816210
+
+V - Endereço: Av. Tancredo Neves S/N, Bairro Capucho, Aracaju-SE, CEP 49.080-470.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

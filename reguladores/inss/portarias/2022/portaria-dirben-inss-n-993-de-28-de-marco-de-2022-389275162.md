@@ -1177,9 +1177,107 @@ II - para a Previdência Social, em se tratando de revisão de ofício, a partir
 
 GUIA PARA ACOLHIMENTO INSTITUCIONAL ( ) FAMILIAR ( ) Nº \_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA CRIANÇA/ADOLESCENTE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEXO: ( ) MASCULINO ( ) FEMININO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE NASCIMENTO: ______/______/______ IDADE PRESUMIDA:______________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA MÃE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO PAI:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO RESPONSÁVEL, CASO NÃO VIVA COM OS PAIS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO DOS PAIS OU RESPONSÁVEL:</p><p>RUA/AVENIDA Nº CEP:</p><p></p><p>BAIRRO: APTO.: EDIFÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE: UF:</p><p>PONTO DE REFERÊNCIA:</p><p>FONE RESIDENCIAL: CELULAR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS DO ACOLHIMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA: HORA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTEGRA GRUPO DE IRMÃOS: SIM ( ) NÃO ( ); SE SIM, QUANTOS?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALGUM ACOLHIDO? SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE SIM, LOCAL(IS) DE ACOLHIMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEBIDO POR: _____________________________________ ___________________</p><p>NOME DO FUNCIONÁRIO ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEDIDA(S) PROTETIVA(S) APLICADA(S):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>À CRIANÇA/ADOLESCENTE ( ):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>À FAMÍLIA ( ):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTAÇÃO, SE SIM ESPECIFICAR:</p><p>( ) DNV; ( ) CERT. NASC.; ( ) BOLETIM OCORRÊNCIA; ( ) CART. IDENT.;</p><p>( ) CART. VACINA; ( ) ATEND. MÉDICO; ( ) CRECHE; ( ) ESCOLA;</p><p>( ) ENCAMINHAMENTO CONSELHO TUTELAR; ( ) OUTROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAZ USO DE MEDICAMENTO(S)? SIM ( ) NÃO ( )</p><p>SE SIM, QUAL(IS):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARENTES OU TERCEIROS INTERESSADOS EM TÊ-LOS SOB GUARDA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RUA/AVENIDA: Nº CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO: APTO.: EDIFÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE: UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO DE REFERÊNCIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FONE RESIDENCIAL: CELULAR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RUA/AVENIDA: Nº CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO: APTO.: EDIFÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE: UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO DE REFERÊNCIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FONE RESIDENCIAL: CELULAR:</p></td>     </tr>    </tbody>   </table>
+NOME DA CRIANÇA/ADOLESCENTE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MOTIVOS DA RETIRADA OU DA NÃO REINTEGRAÇÃO AO CONVÍVIO FAMILIAR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SOLICITANTE DO ACOLHIMENTO INSTITUCIONAL OU FAMILIAR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME/FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE INSTITUCIONAL: CELULAR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIOS/DOCUMENTOS ANEXADOS: SIM ( ) NÃO ( ) Nº DE FOLHAS ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARECER DA EQUIPE TÉCNICA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL PELO PARECER: MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIOS/DOCUMENTOS ANEXADOS: SIM ( ) NÃO ( ) Nº DE FOLHAS ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPACHO DA AUTORIDADE JUDICIÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL/DATA: _____/______/______ ____________________________________</p><p>JUIZ</p></td>     </tr>    </tbody>   </table>
+SEXO: ( ) MASCULINO ( ) FEMININO
+
+DATA DE NASCIMENTO: \_\_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_ IDADE PRESUMIDA:\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+NOME DA MÃE:
+
+NOME DO PAI:
+
+NOME DO RESPONSÁVEL, CASO NÃO VIVA COM OS PAIS:
+
+ENDEREÇO DOS PAIS OU RESPONSÁVEL:
+
+RUA/AVENIDA Nº CEP:
+
+BAIRRO: APTO.: EDIFÍCIO:
+
+CIDADE: UF:
+
+PONTO DE REFERÊNCIA:
+
+FONE RESIDENCIAL: CELULAR:
+
+DADOS DO ACOLHIMENTO:
+
+LOCAL:
+
+DATA: HORA:
+
+INTEGRA GRUPO DE IRMÃOS: SIM ( ) NÃO ( ); SE SIM, QUANTOS?
+
+ALGUM ACOLHIDO? SIM ( ) NÃO ( )
+
+SE SIM, LOCAL(IS) DE ACOLHIMENTO:
+
+RECEBIDO POR: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+NOME DO FUNCIONÁRIO ASSINATURA
+
+MEDIDA(S) PROTETIVA(S) APLICADA(S):
+
+À CRIANÇA/ADOLESCENTE ( ):
+
+À FAMÍLIA ( ):
+
+DOCUMENTAÇÃO, SE SIM ESPECIFICAR:
+
+( ) DNV; ( ) CERT. NASC.; ( ) BOLETIM OCORRÊNCIA; ( ) CART. IDENT.;
+
+( ) CART. VACINA; ( ) ATEND. MÉDICO; ( ) CRECHE; ( ) ESCOLA;
+
+( ) ENCAMINHAMENTO CONSELHO TUTELAR; ( ) OUTROS
+
+FAZ USO DE MEDICAMENTO(S)? SIM ( ) NÃO ( )
+
+SE SIM, QUAL(IS):
+
+PARENTES OU TERCEIROS INTERESSADOS EM TÊ-LOS SOB GUARDA:
+
+RUA/AVENIDA: Nº CEP:
+
+BAIRRO: APTO.: EDIFÍCIO:
+
+CIDADE: UF:
+
+PONTO DE REFERÊNCIA:
+
+FONE RESIDENCIAL: CELULAR:
+
+RUA/AVENIDA: Nº CEP:
+
+BAIRRO: APTO.: EDIFÍCIO:
+
+CIDADE: UF:
+
+PONTO DE REFERÊNCIA:
+
+FONE RESIDENCIAL: CELULAR:
+
+MOTIVOS DA RETIRADA OU DA NÃO REINTEGRAÇÃO AO CONVÍVIO FAMILIAR:
+
+SOLICITANTE DO ACOLHIMENTO INSTITUCIONAL OU FAMILIAR:
+
+NOME/FUNÇÃO:
+
+TELEFONE INSTITUCIONAL: CELULAR:
+
+RELATÓRIOS/DOCUMENTOS ANEXADOS: SIM ( ) NÃO ( ) Nº DE FOLHAS ( )
+
+PARECER DA EQUIPE TÉCNICA:
+
+RESPONSÁVEL PELO PARECER: MATRÍCULA:
+
+RELATÓRIOS/DOCUMENTOS ANEXADOS: SIM ( ) NÃO ( ) Nº DE FOLHAS ( )
+
+DESPACHO DA AUTORIDADE JUDICIÁRIA:
+
+LOCAL/DATA: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+JUIZ
 
 ## ANEXO II — PORTARIA DIRBEN/INSS Nº 993, DE 28 DE MARÇO DE 2022
 

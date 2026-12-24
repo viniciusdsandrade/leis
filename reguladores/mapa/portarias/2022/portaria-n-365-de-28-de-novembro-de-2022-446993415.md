@@ -31,4 +31,19 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS HABILITADOS PARA A EMISSÃO DE GUIA DE TRÂNSITO ANIMAL NO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015147/2022-00</p></td>      <td rowspan="1" colspan="1"><p>MARCELO MARQUES MARTINS</p></td>      <td rowspan="1" colspan="1"><p>04828</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015294/2022-71</p></td>      <td rowspan="1" colspan="1"><p>CLAUDIA MARLIES BAUR</p></td>      <td rowspan="1" colspan="1"><p>05835</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015365/2022-36</p></td>      <td rowspan="1" colspan="1"><p>GIOVANA MÜLLER NADAL</p></td>      <td rowspan="1" colspan="1"><p>10290</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015411/2022-05</p></td>      <td rowspan="1" colspan="1"><p>PAMELA FREITAS COSTA</p></td>      <td rowspan="1" colspan="1"><p>19477</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015545/2022-18</p></td>      <td rowspan="1" colspan="1"><p>THIAGO SAGRILO ANDRES</p></td>      <td rowspan="1" colspan="1"><p>09498</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015582/2022-26</p></td>      <td rowspan="1" colspan="1"><p>LUIZA VICENTINI DE MEDEIROS ROSSI</p></td>      <td rowspan="1" colspan="1"><p>18634</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015645/2022-44</p></td>      <td rowspan="1" colspan="1"><p>LILIANA JOST DUTRA</p></td>      <td rowspan="1" colspan="1"><p>14934</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.015849/2022-85</p></td>      <td rowspan="1" colspan="1"><p>FELIPE POTRICH</p></td>      <td rowspan="1" colspan="1"><p>18742</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016041/2022-15</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO FILIPINI CRUZ</p></td>      <td rowspan="1" colspan="1"><p>16654</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016176/2022-81</p></td>      <td rowspan="1" colspan="1"><p>JONATAN PELISOLI FORMAGIO</p></td>      <td rowspan="1" colspan="1"><p>17891</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016260/2022-02</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME MARION MARCHI</p></td>      <td rowspan="1" colspan="1"><p>15660</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016296/2022-88</p></td>      <td rowspan="1" colspan="1"><p>TAÍS SCHEFFER DEL PINO</p></td>      <td rowspan="1" colspan="1"><p>15802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016493/2022-05</p></td>      <td rowspan="1" colspan="1"><p>MICHEL TIAGO PELIZZA</p></td>      <td rowspan="1" colspan="1"><p>16976</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016523/2022-75</p></td>      <td rowspan="1" colspan="1"><p>JOÃO RICARDO MALHEIROS DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>13543</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | CRMV-RS |
+| --- | --- | --- |
+| 21042.015147/2022-00 | MARCELO MARQUES MARTINS | 04828 |
+| 21042.015294/2022-71 | CLAUDIA MARLIES BAUR | 05835 |
+| 21042.015365/2022-36 | GIOVANA MÜLLER NADAL | 10290 |
+| 21042.015411/2022-05 | PAMELA FREITAS COSTA | 19477 |
+| 21042.015545/2022-18 | THIAGO SAGRILO ANDRES | 09498 |
+| 21042.015582/2022-26 | LUIZA VICENTINI DE MEDEIROS ROSSI | 18634 |
+| 21042.015645/2022-44 | LILIANA JOST DUTRA | 14934 |
+| 21042.015849/2022-85 | FELIPE POTRICH | 18742 |
+| 21042.016041/2022-15 | LEONARDO FILIPINI CRUZ | 16654 |
+| 21042.016176/2022-81 | JONATAN PELISOLI FORMAGIO | 17891 |
+| 21042.016260/2022-02 | GUILHERME MARION MARCHI | 15660 |
+| 21042.016296/2022-88 | TAÍS SCHEFFER DEL PINO | 15802 |
+| 21042.016493/2022-05 | MICHEL TIAGO PELIZZA | 16976 |
+| 21042.016523/2022-75 | JOÃO RICARDO MALHEIROS DE SOUZA | 13543 |

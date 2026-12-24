@@ -35,11 +35,23 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Universitário Ciências Médicas - Fundação Educacional Lucas Machado Feluma.</p></td></tr><tr><td><p>II - CNPJ: 17.178.203/0006-80</p></td></tr><tr><td><p>III - CNES: 4034236</p></td></tr><tr><td><p>IV - endereço: Rua Aimores, n° 2.896, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.140-073.</p></td></tr></table>
+I - denominação: Hospital Universitário Ciências Médicas - Fundação Educacional Lucas Machado Feluma.
+
+II - CNPJ: 17.178.203/0006-80
+
+III - CNES: 4034236
+
+IV - endereço: Rua Aimores, n° 2.896, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.140-073.
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Jayme da Fonte - Organização Hospitalar de Pernambuco Ltda</p></td></tr><tr><td><p>II - CNPJ: 11.452.240/0001-43</p></td></tr><tr><td><p>III - CNES: 2352516</p></td></tr><tr><td><p>IV - endereço: Rua das Pernambucanas, n° 167, Bairro: Graças, Recife/PE, CEP: 52.011-010</p></td></tr></table>
+I - denominação: Hospital Jayme da Fonte - Organização Hospitalar de Pernambuco Ltda
+
+II - CNPJ: 11.452.240/0001-43
+
+III - CNES: 2352516
+
+IV - endereço: Rua das Pernambucanas, n° 167, Bairro: Graças, Recife/PE, CEP: 52.011-010
 
 **Art. 2º** As classificações concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

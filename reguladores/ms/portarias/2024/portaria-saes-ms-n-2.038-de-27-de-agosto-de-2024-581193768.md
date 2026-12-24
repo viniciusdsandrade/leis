@@ -39,7 +39,9 @@ TRANSPLANTE DE RIM: 24.08
 
 GOIÂNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Antonio Eustáquio Vieira Junior, nefrologista, CRM 9379-GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 GO 01
+
+VIII - membro: Antonio Eustáquio Vieira Junior, nefrologista, CRM 9379-GO.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

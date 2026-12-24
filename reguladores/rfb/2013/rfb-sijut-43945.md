@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43945/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43945"
-sha256_texto: "2e935d05e36ab103f5ae78b03cd8ace1af97356154593993befb8e9187688364"
+sha256_texto: "59a0e5e2bf57fe1a9d777cfb5b74a937c344c6095326761e5fc80f21e254d73f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 152, de 17 de julho de 2013
@@ -37,4 +37,9 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade (mililitros) </p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Enquadramento (letra) </p>    </td>   </tr>   <tr>    <td>    <p>04.199.666/0001-71 </p>    </td>    <td>    <p>CARNAVAL (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.199.666/0001-71 </p>    </td>    <td>    <p>SEGREDO DE ARAXÁ (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.199.666/0001-71 </p>    </td>    <td>    <p>SEGREDO DE ARAXA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>04.199.666/0001-71 </p>    </td>    <td>    <p>SEGREDO DE ARAXA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 04.199.666/0001-71 | CARNAVAL (RECIPIENTE RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 04.199.666/0001-71 | SEGREDO DE ARAXÁ (RECIPIENTE RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 04.199.666/0001-71 | SEGREDO DE ARAXA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 04.199.666/0001-71 | SEGREDO DE ARAXA (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |

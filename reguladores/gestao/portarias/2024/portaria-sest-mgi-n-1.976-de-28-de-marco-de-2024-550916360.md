@@ -23,7 +23,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS, DO MINISTÉR
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio do Banco Nacional de Desenvolvimento Econômico e Social - BNDES, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Quadro em Extinção</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BNDES</p></td>      <td rowspan="1" colspan="1"><p>2.840</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>2.887</p></td>     </tr>    </tbody>   </table>
+| Empresa | Quadro Permanente | Quadro em Extinção | Quadro Total |
+| --- | --- | --- | --- |
+| BNDES | 2.840 | 47 | 2.887 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

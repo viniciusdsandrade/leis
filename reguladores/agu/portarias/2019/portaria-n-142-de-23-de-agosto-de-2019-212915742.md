@@ -25,7 +25,12 @@ PORTARIA Nº 142, DE 23 DE AGOSTO DE 2019
 
 **Art. 1º** Destinar, para fins de reversão voluntária, vaga de Advogado da União, Categoria Especial, com as seguintes especificações:
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>Procuradoria Regional da União da 2ª Região.</p></td></tr><tr><td><p>Quantitativo de vagas para reversão voluntária</p></td><td><p>01</p></td></tr><tr><td><p>Código da vaga</p></td><td><p>0643131</p></td></tr><tr><td><p>Cargo</p></td><td><p>Advogado da União</p></td></tr><tr><td><p>Escolaridade</p></td><td><p>NS</p></td></tr></table>
+| UNIDADE | Procuradoria Regional da União da 2ª Região. |
+| --- | --- |
+| Quantitativo de vagas para reversão voluntária | 01 |
+| Código da vaga | 0643131 |
+| Cargo | Advogado da União |
+| Escolaridade | NS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

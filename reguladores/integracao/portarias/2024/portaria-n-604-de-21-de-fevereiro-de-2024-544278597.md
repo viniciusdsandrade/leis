@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Ataléia</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>29/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028593/2024-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Claro dos Poções</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>26/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028315/2024-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Diamantina</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>10/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028631/2024-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>02/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028490/2024-31</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Ataléia | Seca - 1.4.1.2.0 | 82 | 29/12/2023 | 59051.028593/2024-00 |
+| MG | Claro dos Poções | Seca - 1.4.1.2.0 | 32 | 26/12/2023 | 59051.028315/2024-44 |
+| MG | Diamantina | Chuvas Intensas - 1.3.2.1.4 | 20 | 10/01/2024 | 59051.028631/2024-16 |
+| MG | São Sebastião do Maranhão | Seca - 1.4.1.2.0 | 01 | 02/01/2024 | 59051.028490/2024-31 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

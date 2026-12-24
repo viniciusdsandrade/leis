@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55033/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55033/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55033"
-sha256_texto: "c07599534a7e11234fe77332b2d1684e69aaea241cd5e9e9fa2ec41cf3b03839"
+sha256_texto: "55f2ffa742e419323eccf2a48c1d26afc9a36a523ff2946e846bd29156015ec6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 138, de 6 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU - PR, no uso das atrib
 
 **Art. 1º** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, alínea “a”, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELI  			IMPORTACAO E EXPORTACAO LTDA-ME</p>  		</td>  		<td>  			<p>04.692.170/0001-35</p>  		</td>  		<td>  			<p>10936.720829/2014-39</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ELI IMPORTACAO E EXPORTACAO LTDA-ME | 04.692.170/0001-35 | 10936.720829/2014-39 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

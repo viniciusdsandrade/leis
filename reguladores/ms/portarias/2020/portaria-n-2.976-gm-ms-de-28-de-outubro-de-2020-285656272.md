@@ -59,4 +59,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE MORADORES</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>261160</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>3301990</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>19028</p></td>      <td rowspan="1" colspan="1"><p>SRT TIPO I</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>82.26 - RESIDÊNCIA TERAPÊUTICA TIPO I</p></td>      <td rowspan="1" colspan="1"><p>R$ 96.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | Nº DE MORADORES | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 261160 | RECIFE | 3301990 | MUNICIPAL | 19028 | SRT TIPO I | 8 | 82.26 - RESIDÊNCIA TERAPÊUTICA TIPO I | R$ 96.000,00 |

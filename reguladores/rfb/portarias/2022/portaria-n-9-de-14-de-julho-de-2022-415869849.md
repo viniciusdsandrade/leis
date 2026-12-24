@@ -23,7 +23,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, no uso d
 
 **Art. 1o** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso V do art. 5o da Lei no 9.964, de 10 de abril de 2000 -decretação de falência, extinção, pela liquidação, ou cisão - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme proposta formalizada constante nos processos administrativos de representação a seguir indicados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DT. EFEITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87.340.998/0001-51</p></td>      <td rowspan="1" colspan="1"><p>MADEREIRA NOVA PALMA LTDA</p></td>      <td rowspan="1" colspan="1"><p>11060.732999/2021-02</p></td>      <td rowspan="1" colspan="1"><p>01/08/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93.619.708/0001-06</p></td>      <td rowspan="1" colspan="1"><p>A J FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>11065.744234/2021-67</p></td>      <td rowspan="1" colspan="1"><p>01/08/2022</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 87.340.998/0001-51 | MADEREIRA NOVA PALMA LTDA | 11060.732999/2021-02 | 01/08/2022 |
+| 93.619.708/0001-06 | A J FERNANDES | 11065.744234/2021-67 | 01/08/2022 |
 
 **Art. 2o** Esta Portaria entra em vigor na data de sua publicação.
 

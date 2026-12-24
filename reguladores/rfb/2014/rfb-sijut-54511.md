@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54511/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54511/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54511"
-sha256_texto: "6704dda93a46fcb68020ab9ecaf6ee7fd1b5cae16d2ee13ea39c7d938f59e438"
+sha256_texto: "11bfb2135fe696c5bda8fd921bdfa5f43011594fc748b3030620869250fda7fd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 232, de 25 de julho de 2014
@@ -43,4 +43,5 @@ PAESTrês parcelas consecutivas ou seis alternadas sem recolhimento ou com recol
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.363.150/0001-95</p>  		</td>  		<td>  			<p>80.436.611/0001-16</p>  		</td>  		<td>  			<p>83.651.042/0001-10</p>  		</td>  	</tr>  </table>
+| 02.363.150/0001-95 | 80.436.611/0001-16 | 83.651.042/0001-10 |
+| --- | --- | --- |

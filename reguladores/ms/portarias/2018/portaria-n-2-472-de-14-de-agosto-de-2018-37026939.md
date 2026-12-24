@@ -33,7 +33,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir informado, como Unidade de Atenção Especializada em Alta Complexidade em Oftalmologia, código 05.03:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município</p></td></tr><tr><td><p>60.922.168/0010-77</p></td><td><p>2292386</p></td><td><p>HOSPITAL SAO JOSE</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município |
+| --- | --- | --- |
+| 60.922.168/0010-77 | 2292386 | HOSPITAL SAO JOSE |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual no montante anual de R$ 324.065,63 (trezentos e vinte e quatro mil, sessenta e cinco reais e sessenta e três centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio de Janeiro e Município de Teresópolis.
 

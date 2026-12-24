@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar o cargo em comissão abaixo relacionado, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização CJ)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6961</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Presidência</p></td>      <td rowspan="1" colspan="1"><p>CJ-01, de Assessor da Assessoria da Comissão Regional de Soluções Fundiárias - ASF.</p></td>     </tr>    </tbody>   </table>
+| item | código CJ | origem (nível, descrição e localização CJ) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 6961 | CJ-01 do Gabinete da Presidência | CJ-01, de Assessor da Assessoria da Comissão Regional de Soluções Fundiárias - ASF. |
 
 **Art. 2º** A destinação de cargos comissionados não implica aumento da lotação das unidades.
 

@@ -31,4 +31,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.221307/2018-19</p></td>      <td rowspan="1" colspan="1"><p>XXX.106.469.XX</p></td>      <td rowspan="1" colspan="1"><p>RENAN FERNANDO ROCHA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>5200792</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>QUIRINÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>23/01/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.221307/2018-19 | XXX.106.469.XX | RENAN FERNANDO ROCHA DA SILVA | 5200792 | GO | QUIRINÓPOLIS | 23/01/2023 |

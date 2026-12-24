@@ -19,6 +19,300 @@ PORTARIA Nº 5, DE 9 DE JANEIRO DE 2020
 
 O Coordenador de Política de Classificação Indicativa Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Filme: ANTOLOGIA DA CIDADE FANTASMA (RÉPERTOIRE DES VILLES DISPARUES, Canadá - 2019)</p></td></tr><tr><td><p>Produtor(es): Ziad Touma</p></td></tr><tr><td><p>Diretor(es): Denis Côté</p></td></tr><tr><td><p>Distribuidor(es): ZETA FILMES</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000002/2020-83</p></td></tr><tr><td><p>Requerente: ZETA FILMES LTDA.</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: É DOCE (THE ELFKINS, Alemanha - 2019)</p></td></tr><tr><td><p>Diretor(es): Ute Von Münchow-Pohl</p></td></tr><tr><td><p>Distribuidor(es): Playarte</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Animação/Aventura/Comédia</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.000014/2020-16</p></td></tr><tr><td><p>Requerente: PLAYARTE PICTURES</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: UM LUGAR SILENCIOSO PARTE II (A QUIET PLACE PART II, Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Michael Bay/Andrew Form</p></td></tr><tr><td><p>Diretor(es): John Krasinski</p></td></tr><tr><td><p>Distribuidor(es): Paramount Pictures Brasil Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Suspense</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência e Medo</p></td></tr><tr><td><p>Processo: 08017.000016/2020-05</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: MARIA E JOÃO - O CONTO DAS BRUXAS (GRETEL AND HANSEL, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Produtor(es): Fred Berger/Brian Kavanaugh-Jones</p></td></tr><tr><td><p>Diretor(es): Oz Perkins</p></td></tr><tr><td><p>Distribuidor(es): WMIX DISTRIBUIDORA LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Suspense/Terror</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência e Medo</p></td></tr><tr><td><p>Processo: 08017.000017/2020-41</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: POSSESSÃO - O ÚLTIMO ESTÁGIO (THE ASSENT, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Diretor(es): Perry Reginald Teo</p></td></tr><tr><td><p>Distribuidor(es): Playarte Pictures</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Suspense/Terror</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência e Medo</p></td></tr><tr><td><p>Processo: 08017.000018/2020-96</p></td></tr><tr><td><p>Requerente: PLAYARTE PICTURES</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: INSTINTO (INSTINCT, Países Baixos - 2019)</p></td></tr><tr><td><p>Produtor(es): Arnold Heslenfeld/Halina Reijn/Laurette Schillings</p></td></tr><tr><td><p>Diretor(es): Halina Reijn</p></td></tr><tr><td><p>Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama/Suspense</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.000020/2020-65</p></td></tr><tr><td><p>Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: DEPOIS A LOUCA SOU EU (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Mariza Leão</p></td></tr><tr><td><p>Diretor(es): Julia Rezende</p></td></tr><tr><td><p>Distribuidor(es): SM Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Comédia/Romance</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000032/2020-90</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: 45 DO SEGUNDO TEMPO (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Denise Gomes/Paula Cosenza</p></td></tr><tr><td><p>Diretor(es): Luiz Villaça</p></td></tr><tr><td><p>Distribuidor(es): SM Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Drama/Comédia</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000034/2020-89</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Filme: TALLULAH (Estados Unidos da América - 2016)</p></td></tr><tr><td><p>Diretor(es): Sian Heder</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Drogas , Atos criminosos e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.001675/2019-17</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: LUTA POR JUSTIÇA - TRAILER 2 (JUST MERCY, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Produtor(es): Gary Dauberman</p></td></tr><tr><td><p>Diretor(es): Destin Daniel Cretton</p></td></tr><tr><td><p>Distribuidor(es): Warner Bros. (South), Inc.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Contém: Violência</p></td></tr><tr><td><p>Processo: 08017.001849/2019-41</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Filme: O DESPERTAR DAS FORMIGAS (EL DESPERTAR DE LAS HORMIGAS, Costa Rica - 2019)</p></td></tr><tr><td><p>Produtor(es): Betta Films/Amaya Izquierdo</p></td></tr><tr><td><p>Diretor(es): Antonella Sudassi Furniss</p></td></tr><tr><td><p>Distribuidor(es): KLAXON CULTURA AUDIOVISUAL LTDA. - ME</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Nudez , Conteúdo Sexual e Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.001919/2019-61</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Série: AS CIDADES AZUIS (Brasil - 2019)</p></td></tr><tr><td><p>Episódios: 1 a 13</p></td></tr><tr><td><p>Produtor(es): Felipe Klovan</p></td></tr><tr><td><p>Diretor(es): Giovani Borba</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.001936/2019-07</p></td></tr><tr><td><p>Requerente: FELIPE KLOVAN SILVA - EPP</p></td></tr><tr><td><p>Filme: DONA MARIA (Brasil - 2017)</p></td></tr><tr><td><p>Produtor(es): Tábata de Morais</p></td></tr><tr><td><p>Diretor(es): Tales Maniçoba</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.001940/2019-67</p></td></tr><tr><td><p>Requerente: TÁBATA CLARISSA DE MORAIS</p></td></tr><tr><td></td></tr><tr><td><p>Filme: SEGUNDO TEMPO (Brasil - 2018)</p></td></tr><tr><td><p>Produtor(es): Oka Comunicações</p></td></tr><tr><td><p>Diretor(es): Rogério Zagallo</p></td></tr><tr><td><p>Distribuidor(es): O2PLAY</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Contém: Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001968/2019-02</p></td></tr><tr><td><p>Requerente: OKA COMUNICAÇÕES</p></td></tr><tr><td></td></tr><tr><td><p>Filme: O NATAL DE CINDERELA (A CINDERELLA STORY: CHRISTMAS WISH, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Diretor(es): Michelle Johnston</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Comédia</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Contém: Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.001975/2019-04</p></td></tr><tr><td></td></tr><tr><td><p>Filme: O BOM SAM (GOOD SAM, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Diretor(es): Kate Melville</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Contém: Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.001994/2019-22</p></td></tr></table>
+Filme: ANTOLOGIA DA CIDADE FANTASMA (RÉPERTOIRE DES VILLES DISPARUES, Canadá - 2019)
+
+Produtor(es): Ziad Touma
+
+Diretor(es): Denis Côté
+
+Distribuidor(es): ZETA FILMES
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000002/2020-83
+
+Requerente: ZETA FILMES LTDA.
+
+Trailer: É DOCE (THE ELFKINS, Alemanha - 2019)
+
+Diretor(es): Ute Von Münchow-Pohl
+
+Distribuidor(es): Playarte
+
+Classificação Pretendida: livre
+
+Gênero: Animação/Aventura/Comédia
+
+Classificação Atribuída: livre
+
+Processo: 08017.000014/2020-16
+
+Requerente: PLAYARTE PICTURES
+
+Trailer: UM LUGAR SILENCIOSO PARTE II (A QUIET PLACE PART II, Estados Unidos da América - 2020)
+
+Produtor(es): Michael Bay/Andrew Form
+
+Diretor(es): John Krasinski
+
+Distribuidor(es): Paramount Pictures Brasil Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Suspense
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência e Medo
+
+Processo: 08017.000016/2020-05
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: MARIA E JOÃO - O CONTO DAS BRUXAS (GRETEL AND HANSEL, Estados Unidos da América - 2019)
+
+Produtor(es): Fred Berger/Brian Kavanaugh-Jones
+
+Diretor(es): Oz Perkins
+
+Distribuidor(es): WMIX DISTRIBUIDORA LTDA.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência e Medo
+
+Processo: 08017.000017/2020-41
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: POSSESSÃO - O ÚLTIMO ESTÁGIO (THE ASSENT, Estados Unidos da América - 2019)
+
+Diretor(es): Perry Reginald Teo
+
+Distribuidor(es): Playarte Pictures
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência e Medo
+
+Processo: 08017.000018/2020-96
+
+Requerente: PLAYARTE PICTURES
+
+Trailer: INSTINTO (INSTINCT, Países Baixos - 2019)
+
+Produtor(es): Arnold Heslenfeld/Halina Reijn/Laurette Schillings
+
+Diretor(es): Halina Reijn
+
+Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama/Suspense
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência e Conteúdo Sexual
+
+Processo: 08017.000020/2020-65
+
+Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP
+
+Trailer: DEPOIS A LOUCA SOU EU (Brasil - 2019)
+
+Produtor(es): Mariza Leão
+
+Diretor(es): Julia Rezende
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Comédia/Romance
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Conteúdo Sexual e Linguagem Imprópria
+
+Processo: 08017.000032/2020-90
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: 45 DO SEGUNDO TEMPO (Brasil - 2019)
+
+Produtor(es): Denise Gomes/Paula Cosenza
+
+Diretor(es): Luiz Villaça
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama/Comédia
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Conteúdo Sexual , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000034/2020-89
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Filme: TALLULAH (Estados Unidos da América - 2016)
+
+Diretor(es): Sian Heder
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Drogas , Atos criminosos e Conteúdo Sexual
+
+Processo: 08017.001675/2019-17
+
+Trailer: LUTA POR JUSTIÇA - TRAILER 2 (JUST MERCY, Estados Unidos da América - 2019)
+
+Produtor(es): Gary Dauberman
+
+Diretor(es): Destin Daniel Cretton
+
+Distribuidor(es): Warner Bros. (South), Inc.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência
+
+Processo: 08017.001849/2019-41
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Filme: O DESPERTAR DAS FORMIGAS (EL DESPERTAR DE LAS HORMIGAS, Costa Rica - 2019)
+
+Produtor(es): Betta Films/Amaya Izquierdo
+
+Diretor(es): Antonella Sudassi Furniss
+
+Distribuidor(es): KLAXON CULTURA AUDIOVISUAL LTDA. - ME
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Nudez , Conteúdo Sexual e Drogas Lícitas
+
+Processo: 08017.001919/2019-61
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Série: AS CIDADES AZUIS (Brasil - 2019)
+
+Episódios: 1 a 13
+
+Produtor(es): Felipe Klovan
+
+Diretor(es): Giovani Borba
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: livre
+
+Processo: 08017.001936/2019-07
+
+Requerente: FELIPE KLOVAN SILVA - EPP
+
+Filme: DONA MARIA (Brasil - 2017)
+
+Produtor(es): Tábata de Morais
+
+Diretor(es): Tales Maniçoba
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: livre
+
+Processo: 08017.001940/2019-67
+
+Requerente: TÁBATA CLARISSA DE MORAIS
+
+Filme: SEGUNDO TEMPO (Brasil - 2018)
+
+Produtor(es): Oka Comunicações
+
+Diretor(es): Rogério Zagallo
+
+Distribuidor(es): O2PLAY
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.001968/2019-02
+
+Requerente: OKA COMUNICAÇÕES
+
+Filme: O NATAL DE CINDERELA (A CINDERELLA STORY: CHRISTMAS WISH, Estados Unidos da América - 2019)
+
+Diretor(es): Michelle Johnston
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: livre
+
+Gênero: Comédia
+
+Classificação Atribuída: livre
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001975/2019-04
+
+Filme: O BOM SAM (GOOD SAM, Estados Unidos da América - 2019)
+
+Diretor(es): Kate Melville
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: livre
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001994/2019-22
 
 EDUARDO DE ARAÚJO NEPOMUCENO

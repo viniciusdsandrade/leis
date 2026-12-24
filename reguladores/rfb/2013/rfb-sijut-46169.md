@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46169/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46169/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46169"
-sha256_texto: "e5a454dd33278f08049bf8579765a56b605849ae35a0a33f9107472604d249c6"
+sha256_texto: "7d056504b0881b3a4292cb935aa90ca57b071b28e0bf819c8f7b258b7702f6f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 325, de 18 de setembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>JHONATAN DE OLIVEIRA SOUZA </p>    </td>    <td>    <p>156.164.027-10 </p>    </td>    <td>    <p>10074.722649/2013-06 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JHONATAN DE OLIVEIRA SOUZA | 156.164.027-10 | 10074.722649/2013-06 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

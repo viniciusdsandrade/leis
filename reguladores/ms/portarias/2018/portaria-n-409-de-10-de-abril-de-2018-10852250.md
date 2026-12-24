@@ -35,7 +35,9 @@ CORAÇÃO: 24.11
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 07 RJ 21</p></td></tr><tr><td><p>II - membro: Rafael Borges Gomes, cirurgião cardiovascular, CRM 52816000.</p></td></tr></table>
+I - Nº do SNT 1 03 07 RJ 21
+
+II - membro: Rafael Borges Gomes, cirurgião cardiovascular, CRM 52816000.
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

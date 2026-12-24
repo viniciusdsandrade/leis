@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 **Nº 17 - O SecretárioExecutivo do Conselho Nacional de Política Fazendária - CONFAZ** , no uso desuas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimentodeste Conselho, e em cumprimento ao disposto no art. 11 do **AtoCOTEPE ICMS 4/10** , de 11 de março de 2010, publica o credenciamentoda empresa fabricante - convertedora a seguir identificada parafabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal- ECF:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      INSC. ESTADUAL     </p>    </td>   </tr><tr><td>     <p>      ALBGRAF FORMULÁRIOS CONTÍNUOS LTDA EPP     </p>    </td>    <td>     <p>      RUA PEROLA DO VALE Nº 55, CEP - 89.062-212 -  BLUMENAU/SC     </p>    </td>    <td>     <p>      05.665.084/0001-04     </p>    </td>    <td>     <p>      254.571.638     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| ALBGRAF FORMULÁRIOS CONTÍNUOS LTDA EPP | RUA PEROLA DO VALE Nº 55, CEP - 89.062-212 - BLUMENAU/SC | 05.665.084/0001-04 | 254.571.638 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

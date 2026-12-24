@@ -23,13 +23,65 @@ CONSIDERANDO o registrado na 2354ª Plenária Ordinária do Conselho Regional de
 
 CONSIDERANDO a necessidade de estruturar a Subsede Metropolitana, lotada na Rua Arruda Alvim, 89, Pinheiros, São Paulo/SP, cria os postos de trabalho e define o corpo funcional da Subsede Metropolita a partir de 1º de abril de 2024;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Administrativas/os - 18 postos efetivos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Carlos Soares Correa</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Cristina Branco de Almeida Souza</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eva Renata Correa Furlaneto</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tiago Ramos</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Pedro de Oliveira Ardenghe</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Silva dos Santos</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adriana Cianciosi</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Paula Sanae Costa Leite</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Cristina de Oliveira Fiarresgo</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Ribeiro Santos</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Yoshio Kuteken Kuratani</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eliezer Bergamine Moura</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Luiza da Silva Gomes</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocada/o</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocada/o</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocada/o</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valquiria Ramolla</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silvia Aparecida Carvalho</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Administrativas/os - 18 postos efetivos</td></tr>
+<tr><td>Antonio Carlos Soares Correa</td><td>Assistente Administrativo</td></tr>
+<tr><td>Ana Cristina Branco de Almeida Souza</td><td>Assistente Administrativo</td></tr>
+<tr><td>Eva Renata Correa Furlaneto</td><td>Assistente Administrativo</td></tr>
+<tr><td>Tiago Ramos</td><td>Assistente Administrativo</td></tr>
+<tr><td>João Pedro de Oliveira Ardenghe</td><td>Assistente Administrativo</td></tr>
+<tr><td>Guilherme Silva dos Santos</td><td>Assistente Administrativo</td></tr>
+<tr><td>Adriana Cianciosi</td><td>Assistente Administrativo</td></tr>
+<tr><td>Ana Paula Sanae Costa Leite</td><td>Assistente Administrativo</td></tr>
+<tr><td>Fernanda Cristina de Oliveira Fiarresgo</td><td>Assistente Administrativo</td></tr>
+<tr><td>Marcos Ribeiro Santos</td><td>Assistente Administrativo</td></tr>
+<tr><td>André Yoshio Kuteken Kuratani</td><td>Assistente Administrativo</td></tr>
+<tr><td>Eliezer Bergamine Moura</td><td>Assistente Administrativo</td></tr>
+<tr><td>Maria Luiza da Silva Gomes</td><td>Assistente Administrativo</td></tr>
+<tr><td>Convocada/o</td><td>Assistente Administrativo</td></tr>
+<tr><td>Convocada/o</td><td>Assistente Administrativo</td></tr>
+<tr><td>Convocada/o</td><td>Assistente Administrativo</td></tr>
+<tr><td>Valquiria Ramolla</td><td>Assistente Administrativo</td></tr>
+<tr><td>Silvia Aparecida Carvalho</td><td>Assistente Administrativo</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Psicólogas/os - 9 postos efetivos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Christina Helena de Campos Zeppini</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Luiz Magalhães Souza</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gisleine Rede</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iris Renata Mourão de Marco</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Keila do Socorro Rebello Evangelista</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maira Daniel de Souza</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Melissa Neves Sandrin</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocada/o</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga/o</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocada/o</p></td>      <td rowspan="1" colspan="1"><p>Psicóloga/o</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Psicólogas/os - 9 postos efetivos</td></tr>
+<tr><td>Christina Helena de Campos Zeppini</td><td>Psicóloga</td></tr>
+<tr><td>Daniel Luiz Magalhães Souza</td><td>Psicóloga</td></tr>
+<tr><td>Gisleine Rede</td><td>Psicóloga</td></tr>
+<tr><td>Iris Renata Mourão de Marco</td><td>Psicóloga</td></tr>
+<tr><td>Keila do Socorro Rebello Evangelista</td><td>Psicóloga</td></tr>
+<tr><td>Maira Daniel de Souza</td><td>Psicóloga</td></tr>
+<tr><td>Melissa Neves Sandrin</td><td>Psicóloga</td></tr>
+<tr><td>Convocada/o</td><td>Psicóloga/o</td></tr>
+<tr><td>Convocada/o</td><td>Psicóloga/o</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Estagiárias/os - 4 postos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jade Francesca Ferreira Aquile</p></td>      <td rowspan="1" colspan="1"><p>Estagiária de Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariana Paz Coutinho</p></td>      <td rowspan="1" colspan="1"><p>Estagiária de Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pamella da Silva Carmo</p></td>      <td rowspan="1" colspan="1"><p>Estagiária de Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jessyca Oliveira Martins da Costa</p></td>      <td rowspan="1" colspan="1"><p>Estagiária de Psicologia</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Estagiárias/os - 4 postos</td></tr>
+<tr><td>Jade Francesca Ferreira Aquile</td><td>Estagiária de Psicologia</td></tr>
+<tr><td>Mariana Paz Coutinho</td><td>Estagiária de Psicologia</td></tr>
+<tr><td>Pamella da Silva Carmo</td><td>Estagiária de Psicologia</td></tr>
+<tr><td>Jessyca Oliveira Martins da Costa</td><td>Estagiária de Psicologia</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Operacional - 3 postos efetivos e 6 terceirizados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Cesar Silva Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Porteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edilson Silva Novaes</p></td>      <td rowspan="1" colspan="1"><p>Porteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Pereira Lima</p></td>      <td rowspan="1" colspan="1"><p>Copeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adriana dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>Limpeza (Terceirizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Carmem Gomes da Silva</p></td>      <td rowspan="1" colspan="1"><p>Limpeza (Terceirizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigilante (A iniciar)</p></td>      <td rowspan="1" colspan="1"><p>Vigilante (Terceirizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Posto 24 horas (A iniciar)</p></td>      <td rowspan="1" colspan="1"><p>Vigilante 24 horas (Terceirizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Posto 24 horas (A iniciar)</p></td>      <td rowspan="1" colspan="1"><p>Vigilante 24 horas (Terceirizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Posto 24 horas (A iniciar)</p></td>      <td rowspan="1" colspan="1"><p>Vigilante 24 horas (Terceirizado)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Operacional - 3 postos efetivos e 6 terceirizados</td></tr>
+<tr><td>Antonio Cesar Silva Oliveira</td><td>Porteiro</td></tr>
+<tr><td>Edilson Silva Novaes</td><td>Porteiro</td></tr>
+<tr><td>Maria Pereira Lima</td><td>Copeira</td></tr>
+<tr><td>Adriana dos Santos Silva</td><td>Limpeza (Terceirizado)</td></tr>
+<tr><td>Maria Carmem Gomes da Silva</td><td>Limpeza (Terceirizado)</td></tr>
+<tr><td>Vigilante (A iniciar)</td><td>Vigilante (Terceirizado)</td></tr>
+<tr><td>Posto 24 horas (A iniciar)</td><td>Vigilante 24 horas (Terceirizado)</td></tr>
+<tr><td>Posto 24 horas (A iniciar)</td><td>Vigilante 24 horas (Terceirizado)</td></tr>
+<tr><td>Posto 24 horas (A iniciar)</td><td>Vigilante 24 horas (Terceirizado)</td></tr>
+</table>
 
 TALITA FABIANO DE CARVALHO
 

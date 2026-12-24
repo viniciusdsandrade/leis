@@ -21,7 +21,10 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "MeetMarket", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019</p><p>MEETMARKET</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Casa Redonda Produções Culturais Ltda.</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019<br>MEETMARKET |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Casa Redonda Produções Culturais Ltda. |
 
 Art. 2°-Esta Portaria entra em vigor na data de sua publicação.
 

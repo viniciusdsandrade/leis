@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52682/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52682/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52682"
-sha256_texto: "17f48d6689a011aaeff7ed3f2b1438f82bb826550dc0906054e25aa3ba6d3f0d"
+sha256_texto: "89d61319eb0157aba2425a0a217a6f74a2a5601b89937eb0c3be876e19b01b27"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 2, de 21 de maio de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no uso das atri
 
 1\. Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49, ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>   <tr>    <td>    <p>Piloto</p>    </td>    <td>    <p>Nacionalidade</p>    </td>    <td>    <p>Modelo da    Moto</p>    </td>    <td>    <p>Chassi</p>    </td>   </tr>   <tr>    <td>    <p>Paulo Eduardo Rossato de Oliveira</p>    </td>    <td>    <p>Paraguaia</p>    </td>    <td>    <p>KX 250F</p>    </td>    <td>    <p>JKAKXMZC3EA017699</p>    </td>   </tr>   <tr>    <td>    <p>Thiago de Jesus Rossato Blans Rodrigues</p>    </td>    <td>    <p>Paraguaia</p>    </td>    <td>    <p>KX250F</p>    </td>    <td>    <p>JKAKXMZCXEA017733</p>    </td>   </tr>   <tr>    <td>    <p>Asaji Carlos Janagihara</p>    </td>    <td>    <p>Paraguaia</p>    </td>    <td>    <p>KX 450F</p>    </td>    <td>    <p>JKAKXGFCOEA024695</p>    </td>   </tr>  </table>
+| Piloto | Nacionalidade | Modelo da Moto | Chassi |
+| --- | --- | --- | --- |
+| Paulo Eduardo Rossato de Oliveira | Paraguaia | KX 250F | JKAKXMZC3EA017699 |
+| Thiago de Jesus Rossato Blans Rodrigues | Paraguaia | KX250F | JKAKXMZCXEA017733 |
+| Asaji Carlos Janagihara | Paraguaia | KX 450F | JKAKXGFCOEA024695 |
 
 2\. Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

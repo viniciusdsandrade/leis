@@ -91,7 +91,13 @@ Declaração de Execução de Atividades
 
 Eu, [nome completo], matrícula SIAPE nº [número], ocupante do cargo de [denominação], do Quadro de Pessoal do [órgão público de origem], em exercício na(o) [órgão público de exercício], declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso ou concurso público previstas no artigo 76-A da Lei nº 8.112/1990 e regulamentadas no Decreto nº 11.069/2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Horas trabalhadas</p></td>      <td rowspan="1" colspan="1"><p>Data de inicio e término</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total de horas trabalhadas no ano em curso</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Instituição</td><td>Horas trabalhadas</td><td>Data de inicio e término</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Total de horas trabalhadas no ano em curso</td><td></td><td></td></tr>
+</table>
 
 2\. Estou integralmente de acordo com as condições estabelecidas no Termo de Condições Gerais de Prestação de Serviços, especialmente no tocante às condições de realização dos serviços, metodologia, carga horária, valor da hora trabalhada, forma de pagamento e obrigações.
 
@@ -151,8 +157,23 @@ Presidente da Fundação Alexandre de Gusmão - FUNAG
 
 I - Instrutoria, banca examinadora e comissão em curso de desenvolvimento e de treinamento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição do serviço</p></td>      <td rowspan="1" colspan="1"><p>Equivalência com o Anexo do Decreto nº 11.069/2022</p></td>      <td rowspan="1" colspan="1"><p>Porcentagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação técnica e pedagógica</p></td>      <td rowspan="1" colspan="1"><p>Coordenação técnica e pedagógica</p></td>      <td rowspan="1" colspan="1"><p>0,75%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria</p></td>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>1,30%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palestra e mediação</p></td>      <td rowspan="1" colspan="1"><p>Atividade de conferencista e de palestrante em evento</p></td>      <td rowspan="1" colspan="1"><p>1,30%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>0,75%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia para curso</p></td>      <td rowspan="1" colspan="1"><p>1,10%</p></td>     </tr>    </tbody>   </table>
+| Descrição do serviço | Equivalência com o Anexo do Decreto nº 11.069/2022 | Porcentagem |
+| --- | --- | --- |
+| Coordenação técnica e pedagógica | Coordenação técnica e pedagógica | 0,75% |
+| Instrutoria | Instrutoria em curso de desenvolvimento e aperfeiçoamento | 1,30% |
+| Palestra e mediação | Atividade de conferencista e de palestrante em evento | 1,30% |
+| Elaboração de material didático | Elaboração de material didático | 0,75% |
+| Elaboração de material multimídia | Elaboração de material multimídia para curso | 1,10% |
 
 II - Banca examinadora, comissão e logística de preparação e de realização de concurso público:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição do serviço</p></td>      <td rowspan="1" colspan="1"><p>Equivalência com o Anexo do Decreto nº 11.069/2022</p></td>      <td rowspan="1" colspan="1"><p>Porcentagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planejamento</p></td>      <td rowspan="1" colspan="1"><p>Planejamento</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise curricular</p></td>      <td rowspan="1" colspan="1"><p>Análise curricular</p></td>      <td rowspan="1" colspan="1"><p>0,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de concurso de monografia e artigo</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de concurso de monografia</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>    </tbody>   </table>
+| Descrição do serviço | Equivalência com o Anexo do Decreto nº 11.069/2022 | Porcentagem |
+| --- | --- | --- |
+| Planejamento | Planejamento | 0,73% |
+| Coordenação | Coordenação | 0,73% |
+| Análise curricular | Análise curricular | 0,50% |
+| Elaboração de questão de prova | Elaboração de questão de prova | 0,73% |
+| Análise crítica de questão de prova | Análise crítica de questão de prova | 0,73% |
+| Correção de prova discursiva | Correção de prova discursiva | 0,73% |
+| Julgamento de recurso | Julgamento de recurso | 0,73% |
+| Julgamento de concurso de monografia e artigo | Julgamento de concurso de monografia | 0,73% |

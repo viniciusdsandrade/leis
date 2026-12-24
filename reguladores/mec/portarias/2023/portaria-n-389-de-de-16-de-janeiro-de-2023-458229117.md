@@ -25,6 +25,21 @@ O Diretor do Instituto de Relações Internacionais e Defesa da Universidade Fed
 
 Tornar público os nomes dos candidatos aprovados, em ordem de classificação, homologando o resultado do Processo Seletivo Simplificado para contratação temporária de pessoal/Professor Substituto, do Instituto de Relações Internacionais e Defesa.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Centro de Ciências Jurídicas e Econômicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Instituto de Relações Internacionais e Defesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Edital nº 885, de 14 de dezembro de 2022 da UFRJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo Seletivo realizado nos dias 03, 04 e 05 de janeiro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Área - Teoria e Metodologia de RI e Defesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="2"><p>Candidato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="2"><p>Bruno Magalhães</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="2"><p>Leandro Loureiro Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="2"><p>Ricardo Prata Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="2"><p>Dominique Marques de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="2"><p>Gustavo Fornari Da<strong>l</strong>'Agnol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="2"><p>Hugo Bras Martins da Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="2"><p>Sofia Escobar Samurio</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Centro de Ciências Jurídicas e Econômicas</td></tr>
+<tr><td colspan="3">Instituto de Relações Internacionais e Defesa</td></tr>
+<tr><td colspan="3">Edital nº 885, de 14 de dezembro de 2022 da UFRJ</td></tr>
+<tr><td colspan="3">Processo Seletivo realizado nos dias 03, 04 e 05 de janeiro de 2023</td></tr>
+<tr><td colspan="3">Área - Teoria e Metodologia de RI e Defesa</td></tr>
+<tr><td>Classificação</td><td colspan="2">Candidato</td></tr>
+<tr><td>1º</td><td colspan="2">Bruno Magalhães</td></tr>
+<tr><td>2º</td><td colspan="2">Leandro Loureiro Costa</td></tr>
+<tr><td>3º</td><td colspan="2">Ricardo Prata Filho</td></tr>
+<tr><td>4º</td><td colspan="2">Dominique Marques de Souza</td></tr>
+<tr><td>5º</td><td colspan="2">Gustavo Fornari Da<strong>l</strong>'Agnol</td></tr>
+<tr><td>6º</td><td colspan="2">Hugo Bras Martins da Costa</td></tr>
+<tr><td>7º</td><td colspan="2">Sofia Escobar Samurio</td></tr>
+</table>
 
 Eduardo Gonçalves Serra

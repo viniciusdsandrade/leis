@@ -29,8 +29,34 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>2.250.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 573</p></td><td><p>2021 6702</p></td><td><p>Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.250.000</p></td></tr><tr><td><p>19 573</p></td><td><p>2021 6702 0001</p></td><td><p>Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.250.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>178</p></td><td><p>2.250.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.250.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.250.000</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 2.250.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 573 | 2021 6702 | Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação |  |  |  |  |  |  | 2.250.000 |
+| 19 573 | 2021 6702 0001 | Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação - Nacional |  |  |  |  |  |  | 2.250.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 178 | 2.250.000 |
+| TOTAL - FISCAL | 2.250.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.250.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>2.250.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2021 20US</p></td><td><p>Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.250.000</p></td></tr><tr><td><p>19 571</p></td><td><p>2021 20US 0001</p></td><td><p>Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.250.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>178</p></td><td><p>2.250.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.250.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.250.000</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 2.250.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 571 | 2021 20US | Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores |  |  |  |  |  |  | 2.250.000 |
+| 19 571 | 2021 20US 0001 | Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores - Nacional |  |  |  |  |  |  | 2.250.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 178 | 2.250.000 |
+| TOTAL - FISCAL | 2.250.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.250.000 |  |  |  |  |  |  |  |  |

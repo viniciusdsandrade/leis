@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43951/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43951"
-sha256_texto: "267b580afd44630ff4ed8465b15e9ca9237cf05d038692b4abc0a82ca87886d3"
+sha256_texto: "ae796fb5269bf76f746db5ed7207b4afe32691b629c9bb6d2376bb00dd46cd5d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 38, de 17 de julho de 2013
@@ -39,4 +39,18 @@ FRANCISCO JOSE BRANCO PESSOA
 
 GOES CAMARGO CIA LTDA EPP
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 500 ML (VINHO LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 880 ML (vinho COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 880 ML (vinho LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 750 ML (VINHO COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 750 ML (VINHO LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 720 ML (VINHO COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 720ML LICOROSO    (VINHO LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 2000ML (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 2000ML LICOROSO    (VINHO LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 4500ML (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 4500ML LICOROSO    (VINHO LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 4600ML (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>45.495.579/0001-49 </p>    </td>    <td>    <p>PALMEIRAS 4600ML LICOROSO (VINHO LICOROSO DE UVA HIBRIDA) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO |
+| --- | --- | --- | --- | --- |
+| 45.495.579/0001-49 | PALMEIRAS 500 ML (VINHO LICOROSO DE UVA HIBRIDA) | De 376ml até 670ml | 2204.21.00 | H |
+| 45.495.579/0001-49 | PALMEIRAS 880 ML (vinho COMUM) | De 671ml até 1000ml | 2204.21.00 | D |
+| 45.495.579/0001-49 | PALMEIRAS 880 ML (vinho LICOROSO DE UVA HIBRIDA) | De 671ml até 1000ml | 2204.21.00 | D |
+| 45.495.579/0001-49 | PALMEIRAS 750 ML (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E |
+| 45.495.579/0001-49 | PALMEIRAS 750 ML (VINHO LICOROSO DE UVA HIBRIDA) | De 671ml até 1000ml | 2204.21.00 | E |
+| 45.495.579/0001-49 | PALMEIRAS 720 ML (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | G |
+| 45.495.579/0001-49 | PALMEIRAS 720ML LICOROSO (VINHO LICOROSO DE UVA HIBRIDA) | De 671ml até 1000ml | 2204.21.00 | G |
+| 45.495.579/0001-49 | PALMEIRAS 2000ML (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | G |
+| 45.495.579/0001-49 | PALMEIRAS 2000ML LICOROSO (VINHO LICOROSO DE UVA HIBRIDA) | Acima de 1000ml | 2204.21.00 | G |
+| 45.495.579/0001-49 | PALMEIRAS 4500ML (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | F |
+| 45.495.579/0001-49 | PALMEIRAS 4500ML LICOROSO (VINHO LICOROSO DE UVA HIBRIDA) | Acima de 2000ml | 2204.29.00 | F |
+| 45.495.579/0001-49 | PALMEIRAS 4600ML (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | F |
+| 45.495.579/0001-49 | PALMEIRAS 4600ML LICOROSO (VINHO LICOROSO DE UVA HIBRIDA) | Acima de 2000ml | 2204.29.00 | F |

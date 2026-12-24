@@ -27,7 +27,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do A
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Diesel, GLP, Gasolina</p></td>      <td rowspan="1" colspan="1"><p>Importação/Transferência</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0381-84</p></td>      <td rowspan="1" colspan="1"><p>54367646</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S.A</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Diesel, GLP, Gasolina</p></td>      <td rowspan="1" colspan="1"><p>Importação/Transferência</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1119-57</p></td>      <td rowspan="1" colspan="1"><p>41050380</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S.A</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">AMAZONAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>AM</td><td>Diesel, GLP, Gasolina</td><td>Importação/Transferência</td><td>33.000.167/0381-84</td><td>54367646</td><td>PETROLEO BRASILEIRO S.A</td><td>1º.01.2024</td></tr>
+<tr><td>5</td><td>AM</td><td>Diesel, GLP, Gasolina</td><td>Importação/Transferência</td><td>33.000.167/1119-57</td><td>41050380</td><td>PETROLEO BRASILEIRO S.A</td><td>1º.01.2024</td></tr>
+</table>
 
 ".
 

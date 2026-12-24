@@ -59,4 +59,10 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>GO</p></td><td><p>CORUMBAIBA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11170888000120003</p></td><td><p>29350004</p></td><td><p>138.000,00</p></td><td><p>138.000,00</p></td><td><p>10301501920YL0052</p></td></tr><tr><td><p>PE</p></td><td><p>SANTA TEREZINHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE - FMS</p></td><td><p>12071117000120001</p></td><td><p>12180024</p></td><td><p>90.000,00</p></td><td><p>90.000,00</p></td><td><p>10301501920YL0026</p></td></tr><tr><td><p>RS</p></td><td><p>PELOTAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11217562000120016</p></td><td><p>30770001</p></td><td><p>138.000,00</p></td><td><p>138.000,00</p></td><td><p>10301501920YL0043</p></td></tr><tr><td><p>RS</p></td><td><p>SAO LEOPOLDO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>12625868000120007</p></td><td><p>30770001</p></td><td><p>138.000,00</p></td><td><p>138.000,00</p></td><td><p>10301501920YL0043</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 PROPOSTAS</p></td><td></td><td><p>504.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | CORUMBAIBA | FUNDO MUNICIPAL DE SAUDE | 11170888000120003 | 29350004 | 138.000,00 | 138.000,00 | 10301501920YL0052 |
+| PE | SANTA TEREZINHA | FUNDO MUNICIPAL DE SAUDE - FMS | 12071117000120001 | 12180024 | 90.000,00 | 90.000,00 | 10301501920YL0026 |
+| RS | PELOTAS | FUNDO MUNICIPAL DE SAUDE | 11217562000120016 | 30770001 | 138.000,00 | 138.000,00 | 10301501920YL0043 |
+| RS | SAO LEOPOLDO | FUNDO MUNICIPAL DE SAUDE | 12625868000120007 | 30770001 | 138.000,00 | 138.000,00 | 10301501920YL0043 |
+| TOTAL | 4 PROPOSTAS |  | 504.000,00 |  |  |  |  |

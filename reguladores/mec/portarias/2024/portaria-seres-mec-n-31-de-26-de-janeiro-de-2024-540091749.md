@@ -31,4 +31,6 @@ VITOR MONTEIRO
 
 ANEXO (Reconhecimento de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202214970</p></td>      <td rowspan="1" colspan="1"><p>PEDAGOGIA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>270 (duzentas e setenta)</p></td>      <td rowspan="1" colspan="1"><p>Faculdade QI Brasil</p></td>      <td rowspan="1" colspan="1"><p>QI FACULDADE E ESCOLA TECNICAA LTDA</p></td>     </tr>     <tr></tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202214970 | PEDAGOGIA (Licenciatura) | 270 (duzentas e setenta) | Faculdade QI Brasil | QI FACULDADE E ESCOLA TECNICAA LTDA |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47571/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47571/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47571"
-sha256_texto: "cec68cbc997ca6b6875e51d11fd8ea91e08984f76e67b9bbc2bbb5e77031c7da"
+sha256_texto: "7282c93bc5d99b3c6b9ccca791e65ce093c13e305625101a625dcf081609590d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 18, de 29 de outubro de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>MARIA ZULEIDE DA SILVA MOURA</p>    </td>    <td>    <p>019.890.503-36 </p>    </td>    <td>    <p>11131.721395/2013-31 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARIA ZULEIDE DA SILVA MOURA | 019.890.503-36 | 11131.721395/2013-31 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro retromencionada deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

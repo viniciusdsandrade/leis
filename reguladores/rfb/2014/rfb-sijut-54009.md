@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54009/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54009/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54009"
-sha256_texto: "45ce0d9878a2589670627bfda47bf136261b7ac533b5516819aa5d9fc63cf859"
+sha256_texto: "92d767415042248b581c1218969d8d30837cfba29bb749e5f5cb8446273f7a27"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 9, de 11 de julho de 2014
@@ -25,15 +25,41 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO AEROPORTO INTERNA
 
 1.Canceladas, no Registro de Ajudantes de Despachante Aduaneiro, em razão de inclusão no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.12.279</p>  		</td>  		<td>  			<p>MARK  			ROBSON ALEIXOS LINO</p>  		</td>  		<td>  			<p>163.290.938-30</p>  		</td>  		<td>  			<p>10831.721589/2012-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.08.232</p>  		</td>  		<td>  			<p>OSWALDO  			EDUARDO GOMES RASTEIRO</p>  		</td>  		<td>  			<p>018.034.158-86</p>  		</td>  		<td>  			<p>10831.723136/2012-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.13.413</p>  		</td>  		<td>  			<p>ROBSTINEI  			DE SOUZA CARDOSO</p>  		</td>  		<td>  			<p>178.794.708-40</p>  		</td>  		<td>  			<p>10831.723142/2012-61</p>  		</td>  	</tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8A.12.279 | MARK ROBSON ALEIXOS LINO | 163.290.938-30 | 10831.721589/2012-04 |
+| 8A.08.232 | OSWALDO EDUARDO GOMES RASTEIRO | 018.034.158-86 | 10831.723136/2012-12 |
+| 8A.13.413 | ROBSTINEI DE SOUZA CARDOSO | 178.794.708-40 | 10831.723142/2012-61 |
 
 2.Incluídas, no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARK  			ROBSON ALEIXOS LINO</p>  		</td>  		<td>  			<p>163.290.938-30</p>  		</td>  		<td>  			<p>10831.721589/2012-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>OSWALDO  			EDUARDO GOMES RASTEIRO</p>  		</td>  		<td>  			<p>018.034.158-86</p>  		</td>  		<td>  			<p>10831.723136/2012-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROBSTINEI  			DE SOUZA CARDOSO</p>  		</td>  		<td>  			<p>178.794.708-40</p>  		</td>  		<td>  			<p>10831.723142/2012-61</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARK ROBSON ALEIXOS LINO | 163.290.938-30 | 10831.721589/2012-04 |
+| OSWALDO EDUARDO GOMES RASTEIRO | 018.034.158-86 | 10831.723136/2012-12 |
+| ROBSTINEI DE SOUZA CARDOSO | 178.794.708-40 | 10831.723142/2012-61 |
 
 3.Incluídas, no Registro de Ajudantes de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADAILTON  			PARDIM PEREIRA</p>  		</td>  		<td>  			<p>365.371.708-69</p>  		</td>  		<td>  			<p>10831.721867/2012-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADEMIR  			ALVES XAVIER</p>  		</td>  		<td>  			<p>297.251.238-32</p>  		</td>  		<td>  			<p>10831.721870/2012-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALLAN  			ALVES CARDOSO</p>  		</td>  		<td>  			<p>353.588.188-98</p>  		</td>  		<td>  			<p>10831.722924/2012-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRUNO  			LIMA DOS SANTOS</p>  		</td>  		<td>  			<p>404.820.458-09</p>  		</td>  		<td>  			<p>10831.722467/2012-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CAROLINA  			KRANECK</p>  		</td>  		<td>  			<p>310.871.148-29</p>  		</td>  		<td>  			<p>10831.722923/2012-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLAUDIO  			HENRIQUE DE SOUZA FRUSTACI</p>  		</td>  		<td>  			<p>405.797.728-70</p>  		</td>  		<td>  			<p>10831.720280/2013-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLÁUDIO  			JÂNIO DA SILVA</p>  		</td>  		<td>  			<p>397.753.688-55</p>  		</td>  		<td>  			<p>10831.722077/2012-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FLÁVIA  			BEATRIZ DE OLIVEIRA COSTA</p>  		</td>  		<td>  			<p>360.889.538-88</p>  		</td>  		<td>  			<p>10831.721906/2012-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAQUELINE  			MIRANDA DE FREITAS</p>  		</td>  		<td>  			<p>386.604.598-06</p>  		</td>  		<td>  			<p>10831.721693/2012-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOÃO  			EDUARDO DA SILVA</p>  		</td>  		<td>  			<p>269.475.418-08</p>  		</td>  		<td>  			<p>10831.721821/2012-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAGDALLY  			VIEIRA DOS SANTOS MARQUES PINHEIRO</p>  		</td>  		<td>  			<p>306.258.028-37</p>  		</td>  		<td>  			<p>10831.720010/2013-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCIA  			ALINE MARCON</p>  		</td>  		<td>  			<p>418.830.788-90</p>  		</td>  		<td>  			<p>10831.720281/2013-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAULO  			HENRIQUE DIONISIO GOMES DA SILVA</p>  		</td>  		<td>  			<p>316.991.838-99</p>  		</td>  		<td>  			<p>10831.721902/2012-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODRIGO  			MARCELINO BESERRA</p>  		</td>  		<td>  			<p>413.253.248-84</p>  		</td>  		<td>  			<p>10831.723006/2012-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RONIE  			ROBERTO TOSCANO</p>  		</td>  		<td>  			<p>180.693.498-16</p>  		</td>  		<td>  			<p>10831.722078/2012-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SUSANE  			DE SOUZA GONÇALVES</p>  		</td>  		<td>  			<p>393.075.468-19</p>  		</td>  		<td>  			<p>10831.721088/2012-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WERICK  			AMARAL DOS SANTOS</p>  		</td>  		<td>  			<p>375.691.378-33</p>  		</td>  		<td>  			<p>10831.721908/2012-73</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ADAILTON PARDIM PEREIRA | 365.371.708-69 | 10831.721867/2012-15 |
+| ADEMIR ALVES XAVIER | 297.251.238-32 | 10831.721870/2012-39 |
+| ALLAN ALVES CARDOSO | 353.588.188-98 | 10831.722924/2012-83 |
+| BRUNO LIMA DOS SANTOS | 404.820.458-09 | 10831.722467/2012-27 |
+| CAROLINA KRANECK | 310.871.148-29 | 10831.722923/2012-39 |
+| CLAUDIO HENRIQUE DE SOUZA FRUSTACI | 405.797.728-70 | 10831.720280/2013-70 |
+| CLÁUDIO JÂNIO DA SILVA | 397.753.688-55 | 10831.722077/2012-57 |
+| FLÁVIA BEATRIZ DE OLIVEIRA COSTA | 360.889.538-88 | 10831.721906/2012-84 |
+| JAQUELINE MIRANDA DE FREITAS | 386.604.598-06 | 10831.721693/2012-91 |
+| JOÃO EDUARDO DA SILVA | 269.475.418-08 | 10831.721821/2012-04 |
+| MAGDALLY VIEIRA DOS SANTOS MARQUES PINHEIRO | 306.258.028-37 | 10831.720010/2013-69 |
+| MARCIA ALINE MARCON | 418.830.788-90 | 10831.720281/2013-14 |
+| PAULO HENRIQUE DIONISIO GOMES DA SILVA | 316.991.838-99 | 10831.721902/2012-04 |
+| RODRIGO MARCELINO BESERRA | 413.253.248-84 | 10831.723006/2012-71 |
+| RONIE ROBERTO TOSCANO | 180.693.498-16 | 10831.722078/2012-00 |
+| SUSANE DE SOUZA GONÇALVES | 393.075.468-19 | 10831.721088/2012-10 |
+| WERICK AMARAL DOS SANTOS | 375.691.378-33 | 10831.721908/2012-73 |
 
 4.Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

@@ -23,7 +23,13 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam excluídos do Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, os códigos da Nomenclatura Comum do Mercosul - NCM conforme constam do quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0405.90.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0406.40.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0406.90.30</p></td>     </tr>    </tbody>   </table>
+NCM
+
+0405.90.10
+
+0406.40.00
+
+0406.90.30
 
 **Art. 2º** Ficam incluídos no Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, os produtos conforme constam do Anexo Único desta Resolução.
 
@@ -37,4 +43,8 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1006.10.92</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>Não parboilizado</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>21/05/2024</p></td>      <td rowspan="1" colspan="1"><p>31/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1006.20.20</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>Não parboilizado</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>21/05/2024</p></td>      <td rowspan="1" colspan="1"><p>31/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1006.30.21</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>Polido ou brunido</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>21/05/2024</p></td>      <td rowspan="1" colspan="1"><p>31/12/2024</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1006.10.92 | - | 0% | Não parboilizado | - | 21/05/2024 | 31/12/2024 |
+| 1006.20.20 | - | 0% | Não parboilizado | - | 21/05/2024 | 31/12/2024 |
+| 1006.30.21 | - | 0% | Polido ou brunido | - | 21/05/2024 | 31/12/2024 |

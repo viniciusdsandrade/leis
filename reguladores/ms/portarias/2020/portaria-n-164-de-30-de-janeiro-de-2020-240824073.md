@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL (Art. 8º, inciso VII do Dec. nº 6.552/2008)
 
-<table><tr></tr><tr><td><p>Porcentual de cumprimento da meta fixada por unidade</p></td><td><p>Pontuação da GDASUS a ser paga ao servidor por unidade de avaliação</p></td></tr><tr><td><p>Até 10%</p></td><td><p>zero</p></td></tr><tr><td><p>Acima de 10% até 75%</p></td><td><p>Calculado pela seguinte fórmula: PGI = PCM - 10, onde: PGI = Pontuação da GDASUS a ser paga aos servidores de cada unidade de avaliação; e PCM = Percentual de cumprimento de meta por unidade de avaliação.</p></td></tr><tr><td><p>Acima de 75%</p></td><td><p>80 pontos</p><p></p></td></tr></table>
+| Porcentual de cumprimento da meta fixada por unidade | Pontuação da GDASUS a ser paga ao servidor por unidade de avaliação |
+| --- | --- |
+| Até 10% | zero |
+| Acima de 10% até 75% | Calculado pela seguinte fórmula: PGI = PCM - 10, onde: PGI = Pontuação da GDASUS a ser paga aos servidores de cada unidade de avaliação; e PCM = Percentual de cumprimento de meta por unidade de avaliação. |
+| Acima de 75% | 80 pontos |

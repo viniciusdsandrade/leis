@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53833/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53833/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53833"
-sha256_texto: "6fc9cdd42fc3c35fc3a43f16fc0e4900477f93e39afbaec1b90171006c1f9aa9"
+sha256_texto: "a46ea49116e72128e95e907e0d7c716d7ec7281fdf63902900274e01e9d65647"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 97, de 16 de junho de 2014
@@ -33,7 +33,13 @@ Nome do Projeto: Reforços em Instalações de Transmissão de Energia Elétrica
 
 Projetos, Nº matrícula Cadastro Específico do INSS (CEI), Prazo estimado da obra:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROJETOS  			- SUBESTAÇÃO</p>  		</td>  		<td>  			<p>CEI</p>  		</td>  		<td>  			<p>PREVISÃO  			INÍCIO</p>  		</td>  		<td>  			<p>PREVISÃO  			TÉRMINO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>I-BOM  			JARDIM</p>  		</td>  		<td>  			<p>512222663577</p>  		</td>  		<td>  			<p>11/11/2013</p>  		</td>  		<td>  			<p>11/09/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>II-CABREÚVA</p>  		</td>  		<td>  			<p>512222663372</p>  		</td>  		<td>  			<p>11/11/2013</p>  		</td>  		<td>  			<p>11/09/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>III-RIBEIRÃO  			PRETO</p>  		</td>  		<td>  			<p>512222664676</p>  		</td>  		<td>  			<p>11/11/2013</p>  		</td>  		<td>  			<p>11/10/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IV-recapacitação  			de Trecho de cinqüenta e sete quilômetros e novecentos  			metros da linha de Transmissão , em 138 kV, Ilha Solteira –  			UTE Três Lagoas – UTE VCP, Circuito Duplo</p>  		</td>  		<td>  			<p>512222250670</p>  		</td>  		<td>  			<p>11/11/2013</p>  		</td>  		<td>  			<p>11/11/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>V-Ilha  			Solteira</p>  		</td>  		<td>  			<p>512222822871</p>  		</td>  		<td>  			<p>11/11/2013</p>  		</td>  		<td>  			<p>11/11/2015</p>  		</td>  	</tr>  </table>
+| PROJETOS - SUBESTAÇÃO | CEI | PREVISÃO INÍCIO | PREVISÃO TÉRMINO |
+| --- | --- | --- | --- |
+| I-BOM JARDIM | 512222663577 | 11/11/2013 | 11/09/2015 |
+| II-CABREÚVA | 512222663372 | 11/11/2013 | 11/09/2015 |
+| III-RIBEIRÃO PRETO | 512222664676 | 11/11/2013 | 11/10/2015 |
+| IV-recapacitação de Trecho de cinqüenta e sete quilômetros e novecentos metros da linha de Transmissão , em 138 kV, Ilha Solteira – UTE Três Lagoas – UTE VCP, Circuito Duplo | 512222250670 | 11/11/2013 | 11/11/2015 |
+| V-Ilha Solteira | 512222822871 | 11/11/2013 | 11/11/2015 |
 
 Nº Portaria de Aprovação do projeto: Portaria SPE nº 75, de 27 de fevereiro de 2014 (DOU: 28/02/2014)
 

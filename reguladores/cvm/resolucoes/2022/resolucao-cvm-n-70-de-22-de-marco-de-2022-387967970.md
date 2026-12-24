@@ -45,15 +45,33 @@ VIII - propositura de ação de responsabilidade contra sociedade controladora s
 
 **Art. 2º** Os percentuais previstos no art. 105, na alínea "c" do parágrafo único do art. 123, no § 1º do art. 157, no § 4º do art. 159, no § 6º do art. 163 e no § 1º, alínea "a", do art. 246, todos da Lei nº 6.404, de 1976, ficam reduzidos em função do valor do capital social da companhia aberta, conforme a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Intervalo do Capital Social (R$1)</p></td>      <td rowspan="1" colspan="1"><p>Percentual Mínimo (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 100.000.000</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100.000.001 a 1.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.000.000.001 a 5.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.000.000.001 a 10.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>acima de 10.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Intervalo do Capital Social (R$1) | Percentual Mínimo (%) |
+| --- | --- |
+| 0 a 100.000.000 | 5 |
+| 100.000.001 a 1.000.000.000 | 4 |
+| 1.000.000.001 a 5.000.000.000 | 3 |
+| 5.000.000.001 a 10.000.000.000 | 2 |
+| acima de 10.000.000.000 | 1 |
 
 **Art. 3º** O percentual previsto no caput do art. 141 fica reduzido em função do valor do capital da companhia aberta, conforme a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Intervalo do Capital Social (R$1)</p></td>      <td rowspan="1" colspan="1"><p>Percentual Mínimo do Capital Votante para Solicitação de Voto Múltiplo (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 10.000.000</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.000.001 a 25.000.000</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25.000.001 a 50.000.000</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50.000.001 a 75.000.000</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75.000.001 a 100.000.000</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>acima de 100.000.001</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+| Intervalo do Capital Social (R$1) | Percentual Mínimo do Capital Votante para Solicitação de Voto Múltiplo (%) |
+| --- | --- |
+| 0 a 10.000.000 | 10 |
+| 10.000.001 a 25.000.000 | 9 |
+| 25.000.001 a 50.000.000 | 8 |
+| 50.000.001 a 75.000.000 | 7 |
+| 75.000.001 a 100.000.000 | 6 |
+| acima de 100.000.001 | 5 |
 
 **Art. 4º** As participações mínimas previstas no § 2º do art. 161 da Lei 6.404, de 1976, ficam reduzidas em função do valor do capital da companhia aberta, conforme a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Intervalo do Capital Social (R$1)</p></td>      <td rowspan="1" colspan="1"><p>Percentual Mínimo das Ações com Direito a Voto (%)</p></td>      <td rowspan="1" colspan="1"><p>Percentual Mínimo de Ações sem Direito a Voto (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 50.000.000</p></td>      <td rowspan="1" colspan="1"><p>8%</p></td>      <td rowspan="1" colspan="1"><p>4%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 50.000.001 a R$ 100.000.000</p></td>      <td rowspan="1" colspan="1"><p>6%</p></td>      <td rowspan="1" colspan="1"><p>3%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 100.000.001</p><p>a R$ 150.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>4%</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de R$ 150.000.001</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>1%</p></td>     </tr>    </tbody>   </table>
+| Intervalo do Capital Social (R$1) | Percentual Mínimo das Ações com Direito a Voto (%) | Percentual Mínimo de Ações sem Direito a Voto (%) |
+| --- | --- | --- |
+| Até R$ 50.000.000 | 8% | 4% |
+| R$ 50.000.001 a R$ 100.000.000 | 6% | 3% |
+| R$ 100.000.001<br>a R$ 150.000.000,00 | 4% | 2% |
+| Acima de R$ 150.000.001 | 2% | 1% |
 
 #### Capítulo III - Disposições Finais
 

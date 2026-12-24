@@ -31,7 +31,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM</strong></p> </td> <td> <p><strong>MERCADORIAS</strong></p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>2930.90.59</p> </td> <td> <p>Cadusafós</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>2930.90.29</p> </td> <td> <p>DIAFENTHIURON</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>2934.10.90</p> </td> <td> <p>THIAMETHOXAM</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM** | **MERCADORIAS** |
+| --- | --- | --- |
+| 45 | 2930.90.59 | Cadusafós |
+| 46 | 2930.90.29 | DIAFENTHIURON |
+| 47 | 2934.10.90 | THIAMETHOXAM |
 
 ”.
 

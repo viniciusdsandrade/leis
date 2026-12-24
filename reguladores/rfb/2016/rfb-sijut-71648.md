@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71648/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71648/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71648"
-sha256_texto: "1cdf7b731e8dc7c3ba122a07831981a30b3d98adac546054dbcdd1d63ad477a9"
+sha256_texto: "1a9c7f65b91e251b04e54d5389020dadef431948d0a2593fb6d88151a455e371"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 4, de 18 de fevereiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.084.657/0001-60</p>  		</td>  		<td>  			<p>CONDOMINIO  			VILLA DE ANGELIS           			</p>  		</td>  		<td>  			<p>10580.720.892/2016-12</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 06.084.657/0001-60 | CONDOMINIO VILLA DE ANGELIS | 10580.720.892/2016-12 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

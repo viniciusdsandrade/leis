@@ -27,7 +27,13 @@ Art 1º. Os itens 6 e 7 ficam acrescidos ao campo referente ao Estado da Bahia d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: BAHIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>23.018.639/0004-42</p></td>      <td rowspan="1" colspan="1"><p>182.717.220</p></td>      <td rowspan="1" colspan="1"><p>3R CANDEIAS S/A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>7</strong></p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>35.156.290/0002-22</p></td>      <td rowspan="1" colspan="1"><p>176.708.249</p></td>      <td rowspan="1" colspan="1"><p>3R RIO VENTURA S/A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>6</td><td>BA</td><td>23.018.639/0004-42</td><td>182.717.220</td><td>3R CANDEIAS S/A.</td></tr>
+<tr><td><strong>7</strong></td><td>BA</td><td>35.156.290/0002-22</td><td>176.708.249</td><td>3R RIO VENTURA S/A.</td></tr>
+</table>
 
 ".
 

@@ -35,4 +35,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>2270269</p></td>      <td rowspan="1" colspan="1"><p>SMS RIO HOSPITAL MUNICIPAL MIGUEL COUTO AP 21</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>171033</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | RIO DE JANEIRO | 2270269 | SMS RIO HOSPITAL MUNICIPAL MIGUEL COUTO AP 21 | MUNICIPAL | 2 | 171033 |

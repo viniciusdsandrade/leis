@@ -29,4 +29,9 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028859/2023-57</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Guajará-Mirim</p></td>      <td rowspan="1" colspan="1"><p>223</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.020354/2024-25</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Limeira</p></td>      <td rowspan="1" colspan="1"><p>195</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000936/2024-95</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>União dos Palmares</p></td>      <td rowspan="1" colspan="1"><p>229</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.012153/2021-10</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>E3</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.028859/2023-57 | RO | Guajará-Mirim | 223 | C |
+| 53115.020354/2024-25 | SP | Limeira | 195 | A4 |
+| 53115.000936/2024-95 | AL | União dos Palmares | 229 | C |
+| 53115.012153/2021-10 | MG | Belo Horizonte | 196 | E3 |

@@ -33,7 +33,9 @@ Considerando a Nota Técnica nº 115-SEI, de 01 de julho de 2019, da Coordenaç�
 
 **Art. 1º** Fica suspensa a transferência de incentivos financeiros de custeio de habilitação/qualificação referente à Unidade de Pronto Atendimento - UPA 24h Ampliada (Sul), localizada no Município de Uberlândia (MG), conforme descrito a seguir, por descumprimento de requisitos exigidos na Portarias de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, e nº 6/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Portaria de Habilitação e qualificação</p></td><td><p>Valor Anual a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>MG</p></td><td><p>Uberlândia</p></td><td><p>317020</p></td><td><p>5617286</p><p></p></td><td><p>UPA 24h Porte II ampliada</p></td><td><p>25000.208932/2014-33</p></td><td><p>Item da Portaria n° 2.657/GM/MS, de 4 de dezembro de 2014</p></td><td><p>R$ 2.100.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Portaria de Habilitação e qualificação | Valor Anual a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Uberlândia | 317020 | 5617286 | UPA 24h Porte II ampliada | 25000.208932/2014-33 | Item da Portaria n° 2.657/GM/MS, de 4 de dezembro de 2014 | R$ 2.100.000,00 | Municipal |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

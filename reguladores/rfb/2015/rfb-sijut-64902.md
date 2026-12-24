@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64902"
-sha256_texto: "b8c6620025344304e32144c94acd379b5e05fc8d3a902e3ed018918f114b1fdb"
+sha256_texto: "1ec059c4748f6889cf8195eb8d36bc1492f95da334f0fdec795c17961da16d5b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 34, de 5 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 1\. Incluir no Registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			APARECIDO DA SILVA RAFAEL</p>  		</td>  		<td>  			<p>315.795.458-07</p>  		</td>  		<td>  			<p>10010.027373/0415-09</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| RAFAEL APARECIDO DA SILVA RAFAEL | 315.795.458-07 | 10010.027373/0415-09 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -31,7 +31,23 @@ A Caixa Econômica Federal - CAIXA, na qualidade de Agente Operador do Fundo de 
 
 2.1 Os saques de que trata o subitem 1.1.1 observarão o seguinte cronograma de atendimento, que tem por critério o mês do nascimento do trabalhador:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Forma de recebimento</p> 			</td> 			<td> 			<p>Mês de nascimento do trabalhador</p> 			</td> 			<td> 			<p>Início do pagamento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito em Conta (Trabalhador que possui conta bancária na CAIXA)</p> 			</td> 			<td> 			<p>Janeiro, Fevereiro, Março e Abril</p> 			</td> 			<td> 			<p>13/09/2019</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Maio, Junho, Julho e Agosto</p> 			</td> 			<td> 			<p>27/09/2019</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Setembro, Outubro, Novembro e Dezembro</p> 			</td> 			<td> 			<p>09/10/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Janeiro</p> 			</td> 			<td> 			<p>18/10/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Fevereiro</p> 			</td> 			<td> 			<p>25/10/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Março</p> 			</td> 			<td> 			<p>08/11/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Abril</p> 			</td> 			<td> 			<p>22/11/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Maio</p> 			</td> 			<td> 			<p>06/12/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Junho</p> 			</td> 			<td> 			<p>18/12/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Julho</p> 			</td> 			<td> 			<p>10/01/2020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Agosto</p> 			</td> 			<td> 			<p>17/01/2020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Setembro</p> 			</td> 			<td> 			<p>24/01/2020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Outubro</p> 			</td> 			<td> 			<p>07/02/2020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Novembro</p> 			</td> 			<td> 			<p>14/02/2020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canais físicos</p> 			</td> 			<td> 			<p>Dezembro</p> 			</td> 			<td> 			<p>06/03/2020</p> 			</td> 		</tr> 	</tbody> </table>
+| Forma de recebimento | Mês de nascimento do trabalhador | Início do pagamento |
+| --- | --- | --- |
+| Crédito em Conta (Trabalhador que possui conta bancária na CAIXA) | Janeiro, Fevereiro, Março e Abril | 13/09/2019 |
+|  | Maio, Junho, Julho e Agosto | 27/09/2019 |
+|  | Setembro, Outubro, Novembro e Dezembro | 09/10/2019 |
+| Canais físicos | Janeiro | 18/10/2019 |
+| Canais físicos | Fevereiro | 25/10/2019 |
+| Canais físicos | Março | 08/11/2019 |
+| Canais físicos | Abril | 22/11/2019 |
+| Canais físicos | Maio | 06/12/2019 |
+| Canais físicos | Junho | 18/12/2019 |
+| Canais físicos | Julho | 10/01/2020 |
+| Canais físicos | Agosto | 17/01/2020 |
+| Canais físicos | Setembro | 24/01/2020 |
+| Canais físicos | Outubro | 07/02/2020 |
+| Canais físicos | Novembro | 14/02/2020 |
+| Canais físicos | Dezembro | 06/03/2020 |
 
 2.2 DATA LIMITE DE PAGAMENTO
 

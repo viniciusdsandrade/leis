@@ -45,8 +45,12 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I — Dedução do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>EMAD I</p></td><td><p>EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR TOTAL DEDUZIDO</p></td></tr><tr><td><p>MG</p></td><td><p>313170</p></td><td><p>Itabira</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | PROPONENTE | EMAD I | EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAP | VALOR TOTAL DEDUZIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313170 | Itabira | Municipal | 1 | 1 | R$ 600.000,00 | R$ 72.000,00 | R$ 672.000,00 |
 
 ## ANEXO II — Desconto em parcela única
 
-<table><tr></tr><tr><td><p>UF</p></td><td></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>EMAD I</p></td><td><p>EMAP</p></td><td><p>PERÍODO REFERENCIADO</p></td><td><p>VALOR EMAD I</p></td><td><p>VALOR EMAP</p></td><td><p>VALOR TOTAL DESCONTADO</p></td></tr><tr><td><p>MG</p></td><td></td><td><p>313170</p></td><td><p>Itabira</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>Abril de 2017 à julho de 2018</p></td><td><p>R$ 800.000,00</p></td><td><p>R$ 96.000,00</p></td><td><p>R$ 896.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | PROPONENTE | EMAD I | EMAP | PERÍODO REFERENCIADO | VALOR EMAD I | VALOR EMAP | VALOR TOTAL DESCONTADO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313170 | Itabira | Municipal | 1 | 1 | Abril de 2017 à julho de 2018 | R$ 800.000,00 | R$ 96.000,00 | R$ 896.000,00 |

@@ -290,8 +290,22 @@ DOS DOCUMENTOS FISCAIS IMPRESSOS E EMITIDOS SIMULTANEAMENTE.
 
 2.1 - Tipo 1: dados do emitente
 
-<table><tr><td>     <p>      nº     </p>    </td>    <td>     <p>      denominação     </p>    </td>    <td>     <p>      conteúdo     </p>    </td>    <td>     <p>      tamanho     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      Tipo     </p>    </td>    <td>     <p>      "1"     </p>    </td>    <td>     <p>      1     </p>    </td>   </tr><tr><td>     <p>      2     </p>    </td>    <td>     <p>      Número     </p>    </td>    <td>     <p>      Número da nota fiscal     </p>    </td>    <td>     <p>      6     </p>    </td>   </tr><tr><td>     <p>      3     </p>    </td>    <td>     <p>      CGC/MF     </p>    </td>    <td>     <p>      CGC/MF do remetente     </p>    </td>    <td>     <p>      14     </p>    </td>   </tr><tr><td>     <p>      4     </p>     <p>             </p><p></p>         </td>    <td>     <p>      Unidade da Federação     </p>    </td>    <td>     <p>      Código da unidade da Federação do emitente de acordo    com o SINIEF     </p>    </td>    <td>     <p>      2     </p>    </td>   </tr><tr><td>     <p>      5     </p>    </td>    <td>     <p>      Data de emissão ou recebimento     </p>    </td>    <td>     <p>      Data de emissão no formato AAAAMMDD     </p>    </td>    <td>     <p>      8     </p>    </td>   </tr><tr><td>     <p>      6     </p>    </td>    <td>     <p>      Substituição tributária     </p>    </td>    <td>     <p>      "1", se a operação envolver substituição    tributária ou "2", caso contrário     </p>    </td>    <td>     <p>      1     </p>    </td>   </tr></table>
+| nº | denominação | conteúdo | tamanho |
+| --- | --- | --- | --- |
+| 1 | Tipo | "1" | 1 |
+| 2 | Número | Número da nota fiscal | 6 |
+| 3 | CGC/MF | CGC/MF do remetente | 14 |
+| 4 | Unidade da Federação | Código da unidade da Federação do emitente de acordo com o SINIEF | 2 |
+| 5 | Data de emissão ou recebimento | Data de emissão no formato AAAAMMDD | 8 |
+| 6 | Substituição tributária | "1", se a operação envolver substituição tributária ou "2", caso contrário | 1 |
 
 2.2 - Tipo 2: dados do destinatário, valor total do documento e valor do ICMS da operação.
 
-<table><tr><td>     <p>      nº     </p>    </td>    <td>     <p>      denominação     </p>    </td>    <td>     <p>      Conteúdo     </p>    </td>    <td>     <p>      tamanho     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      Tipo     </p>    </td>    <td>     <p>      "2"     </p>    </td>    <td>     <p>      1     </p>    </td>   </tr><tr><td>     <p>      2     </p>    </td>    <td>     <p>      Número     </p>    </td>    <td>     <p>      Número da nota fiscal     </p>    </td>    <td>     <p>      6     </p>    </td>   </tr><tr><td>     <p>      3     </p>    </td>    <td>     <p>      CGC/MF     </p>    </td>    <td>     <p>      CGC/MF do destinatário     </p>    </td>    <td>     <p>      14     </p>    </td>   </tr><tr><td>     <p>      4     </p>    </td>    <td>     <p>      Unidade da Federação     </p>    </td>    <td>     <p>      Código da unidade da Federação do destinatário de    acordo com o SINIEF     </p>    </td>    <td>     <p>      2     </p>    </td>   </tr><tr><td>     <p>      5     </p>    </td>    <td>     <p>      Valor total     </p>    </td>    <td>     <p>      Valor total da nota fiscal     </p>    </td>    <td>     <p>      10     </p>    </td>   </tr><tr><td>     <p>      6     </p>    </td>    <td>     <p>      Valor do ICMS     </p>    </td>    <td>     <p>      Montante do imposto     </p>    </td>    <td>     <p>      9     </p>    </td>   </tr></table>
+| nº | denominação | Conteúdo | tamanho |
+| --- | --- | --- | --- |
+| 1 | Tipo | "2" | 1 |
+| 2 | Número | Número da nota fiscal | 6 |
+| 3 | CGC/MF | CGC/MF do destinatário | 14 |
+| 4 | Unidade da Federação | Código da unidade da Federação do destinatário de acordo com o SINIEF | 2 |
+| 5 | Valor total | Valor total da nota fiscal | 10 |
+| 6 | Valor do ICMS | Montante do imposto | 9 |

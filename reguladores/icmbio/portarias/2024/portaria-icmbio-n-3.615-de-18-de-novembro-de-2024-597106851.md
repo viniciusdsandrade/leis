@@ -33,6 +33,27 @@ MAURO OLIVEIRA PIRES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MINISTÉRIO DO MEIO AMBIENTE E MUDANÇA DO CLIMA - MMA</p><p>INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE - ICMBio</p><p>COORDENAÇAO DE EMERGÊNCIAS CLIMÁTICAS E EPIZOOTIAS - COECE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+MINISTÉRIO DO MEIO AMBIENTE E MUDANÇA DO CLIMA - MMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM DE EMERGÊNCIA Nº XX/20XX</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA EMERGÊNCIA:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE ORDENADORA:</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS ENVOLVIDOS:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DE CONSERVAÇÃO ENVOLVIDAS:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPOSIÇÃO DA EQUIPE:</p><p></p><p>NOME:</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>OBSERVAÇÃO:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL DA AÇÃO DA EMERGÊNCIA:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS A SEREM ALCANÇADOS:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DAS ATIVIDADES A SEREM EXERCIDAS:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO DA AÇÃO DA EMERGÊNCIA:</p><p>( ) Fauna atingida porincêndios</p><p>( ) Epizootias</p><p>( ) Ação humanitária</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Inundações</p><p>( ) Secas</p><p>( ) Outro - especificar</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BIOMA:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE AÇÃO:</p><p>( ) Aérea</p><p>( ) Terrestre</p><p>( ) Fluvial</p><p>( ) Marinha</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS UTILIZADOS:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VEÍCULOS UTILIZADOS:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL, DATA XX/XX/XXXX</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>ASSINATURA DO DIRETOR DADIBIO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p><p>ASSINATURA DO CHEFE DAUNIDADE ORDENADORA</p></td>     </tr>    </tbody>   </table>
+INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE - ICMBio
+
+COORDENAÇAO DE EMERGÊNCIAS CLIMÁTICAS E EPIZOOTIAS - COECE
+
+| ORDEM DE EMERGÊNCIA Nº XX/20XX |  |  |
+| --- | --- | --- |
+| NOME DA EMERGÊNCIA: |  |  |
+| UNIDADE ORDENADORA: | PERÍODO: |  |
+| MUNICÍPIOS ENVOLVIDOS: |  |  |
+| UNIDADES DE CONSERVAÇÃO ENVOLVIDAS: |  |  |
+| COMPOSIÇÃO DA EQUIPE:<br>NOME: | INSTITUIÇÃO: | OBSERVAÇÃO: |
+| LOCAL DA AÇÃO DA EMERGÊNCIA: |  |  |
+| OBJETIVOS A SEREM ALCANÇADOS: |  |  |
+| DESCRIÇÃO DAS ATIVIDADES A SEREM EXERCIDAS: |  |  |
+| CLASSIFICAÇÃO DA AÇÃO DA EMERGÊNCIA:<br>( ) Fauna atingida porincêndios<br>( ) Epizootias<br>( ) Ação humanitária |  |  |
+| ( ) Inundações<br>( ) Secas<br>( ) Outro - especificar |  |  |
+| BIOMA: |  |  |
+| TIPO DE AÇÃO:<br>( ) Aérea<br>( ) Terrestre<br>( ) Fluvial<br>( ) Marinha |  |  |
+| EQUIPAMENTOS UTILIZADOS: |  |  |
+| VEÍCULOS UTILIZADOS: |  |  |
+| LOCAL, DATA XX/XX/XXXX |  |  |
+| ASSINATURA DO DIRETOR DADIBIO |  | ASSINATURA DO CHEFE DAUNIDADE ORDENADORA |

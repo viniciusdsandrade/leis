@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67015/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67015/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67015"
-sha256_texto: "d83bddab434a413188c4fb729081fe10740e382969535ad71f26184cc3574c99"
+sha256_texto: "4abcae135d814c8efe37ac58e4cccef0d769b6e951236bda82d0a3e7841dfac6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/OSA nº 75, de 11 de agosto de 2015
@@ -25,7 +25,10 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/OSASCO no us
 
 **Art. 1º** Inaptas as inscrições no Cadastro Nacional da Pessoa Jurídica, das empresas listadas a seguir, desde a data de publicação deste Ato, em razão destas não terem sido localizadas no endereço informado no referido cadastro.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Razão  			Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10882.721883/2015-55</p>  		</td>  		<td>  			<p>MÁRIO  			ANTINE FERNANDES DO PRADO JUNIOR 70093704437</p>  		</td>  		<td>  			<p>14.749.919/0001-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10882.722014/2015-48</p>  		</td>  		<td>  			<p>DR  			CONSTRUTORA E MATERIAIS PARA CONSTRUÇÃO LTDA - ME</p>  		</td>  		<td>  			<p>13.533.595/0001-92</p>  		</td>  	</tr>  </table>
+| Processo | Razão Social | CNPJ |
+| --- | --- | --- |
+| 10882.721883/2015-55 | MÁRIO ANTINE FERNANDES DO PRADO JUNIOR 70093704437 | 14.749.919/0001-97 |
+| 10882.722014/2015-48 | DR CONSTRUTORA E MATERIAIS PARA CONSTRUÇÃO LTDA - ME | 13.533.595/0001-92 |
 
 **Art. 2º** Inidôneos, não produzindo efeitos tributários em favor de terceiros interessados, os documentos emitidos pelas pessoas jurídicas acima referidas, a partir da data da publicação deste Ato.
 

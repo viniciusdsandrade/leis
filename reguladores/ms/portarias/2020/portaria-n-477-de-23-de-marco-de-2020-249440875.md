@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS</p></td><td><p>QUALIFICADOS</p></td><td><p>TOTAL DE LEITOS</p></td><td><p>R$ 1.551.250,00</p></td></tr><tr><td><p>MG</p></td><td><p>315180</p></td><td><p>POÇOS DE CALDAS</p></td><td><p>HOSPITAL SANTA LUCIA HOSPITAL DO CORACAO</p></td><td><p>2129566</p></td><td><p>MUNICIPAL</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>10</p></td><td><p>10</p></td><td><p>20</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>930.750,00</p></td><td><p>620.500,00</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS | QUALIFICADOS | TOTAL DE LEITOS | R$ 1.551.250,00 |
+| MG | 315180 | POÇOS DE CALDAS | HOSPITAL SANTA LUCIA HOSPITAL DO CORACAO | 2129566 | MUNICIPAL | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 10 | 10 | 20 |  |
+| TOTAL | 930.750,00 | 620.500,00 |  |  |  |  |  |  |  |  |

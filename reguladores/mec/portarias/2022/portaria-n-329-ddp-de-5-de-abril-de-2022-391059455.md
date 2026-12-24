@@ -27,6 +27,8 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Julia Grasiela Busarello Wolff</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Julia Grasiela Busarello Wolff | 8,10 |
 
 ELIETE WARQUEN BAHIA COSTA

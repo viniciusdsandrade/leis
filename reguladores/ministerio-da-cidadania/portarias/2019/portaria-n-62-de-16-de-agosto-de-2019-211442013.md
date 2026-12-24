@@ -23,7 +23,9 @@ A SECRETARIA NACIONAL DE INCLUSÃO SOCIAL E PRODUTIVA RURAL, no uso das atribui�
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (SICONV) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, conforme as condições e valores abaixo descritos:
 
-<table><tr></tr><tr><td><p>Consórcio Público Municipal - Convenentes</p></td><td><p>Nº Convênio</p></td><td><p>Nº Siconv</p></td><td><p>Processo</p></td><td><p>Valor OBTV para Convenente</p></td></tr><tr><td><p>Consórcio Público Portal do Sertão/BA</p></td><td><p>016/2013</p></td><td><p>794638</p></td><td><p>71000.024414/2013-03</p></td><td><p>R$ 289.023,05</p></td></tr></table>
+| Consórcio Público Municipal - Convenentes | Nº Convênio | Nº Siconv | Processo | Valor OBTV para Convenente |
+| --- | --- | --- | --- | --- |
+| Consórcio Público Portal do Sertão/BA | 016/2013 | 794638 | 71000.024414/2013-03 | R$ 289.023,05 |
 
 **Art. 2º** Fica revogada a Portaria nº 19, de 01/03/2018.
 

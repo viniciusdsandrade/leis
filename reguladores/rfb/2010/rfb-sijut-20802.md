@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20802/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20802/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20802"
-sha256_texto: "752571a1f9efb354f908ede9939e926272d7717e210771d3f27d9d0160a964ac"
+sha256_texto: "ad5ef2370e46262c4b2bd37fb9d9bdd3e71eb1ca7d6225900451fb95ceef80e4"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / RFB / PGF / FNDE nº 9, de 11 de junho de 2010
@@ -125,7 +125,9 @@ NFLD N~~º~~:
 
 Declaro, sob as penas da lei, que a alteração do valor original do débito decorreu de &lt;citar o motivo> referente(s) à(s) competência(s) abaixo discriminada(as) na NFLD acima especificada. Esta certidão refere-se exclusivamente à contribuição social do salário-educação.
 
-<table>   <tbody><tr>    <td>    <p>Competência    </p>     </td>    <td>    <p>Valor    Principal </p>    </td>    <td>    <p>Valor pago </p>    </td>    <td>     <p>Saldo </p>    </td>    </tr>   <tr>    <td>    <p>MM/AAAA </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+| Competência | Valor Principal | Valor pago | Saldo |
+| --- | --- | --- | --- |
+| MM/AAAA |  |  |  |
 
 Local/Data
 
@@ -143,7 +145,8 @@ Relação de Processos de Salário-Educação - Lote n~~º~~ \_\_\_\_ Encaminhad
 
 Anexo ao Ofício n~~º~~ \_\_\_\_\_\_\_\_\_\_/20 /PRESIDÊNCIA/FNDE/MEC
 
-<table>   <tbody><tr>     <td>    <p>N<del>º</del> de Ordem </p>    </td>    <td>    <p>N<del>º</del> do    Processo no FNDE </p>     </td>    <td>    <p>CNPJ do    Devedor </p>    </td>    </tr>   <tr>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   </tbody></table>
+| N~~º~~ de Ordem | N~~º~~ do Processo no FNDE | CNPJ do Devedor |
+| --- | --- | --- |
 
 Local/Data
 
@@ -155,7 +158,8 @@ Relação de Processos de Salário-Educação Migrados para o SICOB Lote nº ...
 
 Relação de Processos de Salário-Educação Migrados para o SICOB Lote n~~º~~ ...................
 
-<table>   <tbody><tr>    <td>    <p>N<del>º</del> de Ordem </p>     </td>    <td>    <p>N<del>º</del> do Processo no    FNDE </p>    </td>    <td>    <p>Debcad </p>     </td>    <td>    <p>CNPJ do Devedor </p>    </td>    <td>    <p>Status Receb /Devolução </p>    </td>    <td>     <p>Motivo da Rejeição </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+| N~~º~~ de Ordem | N~~º~~ do Processo no FNDE | Debcad | CNPJ do Devedor | Status Receb /Devolução | Motivo da Rejeição |
+| --- | --- | --- | --- | --- | --- |
 
 Local/Data
 
@@ -169,7 +173,8 @@ Termo de Retificação de Processo da Relação de Processos de Salário-Educaç
 
 Motivo da Retificação:
 
-<table>   <tbody><tr>    <td>    <p>N<del>º</del> DO PROCESSO</p>     </td>    <td>    <p>OCORRÊNCIA</p>    </td>    <td>    <p>OBSERVAÇÃO</p>    </td>    </tr>    <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+| N~~º~~ DO PROCESSO | OCORRÊNCIA | OBSERVAÇÃO |
+| --- | --- | --- |
 
 Ocorrência:
 

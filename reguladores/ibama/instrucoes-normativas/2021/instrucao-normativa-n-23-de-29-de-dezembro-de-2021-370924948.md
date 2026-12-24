@@ -47,4 +47,7 @@ EDUARDO FORTUNATO BIM
 
 Empresa: CNPJ:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marca/Modelo/Versão</p></td>      <td rowspan="1" colspan="1"><p>LCVM</p></td>      <td rowspan="1" colspan="1"><p>LI</p></td>      <td rowspan="1" colspan="1"><p>VIN inicial</p></td>      <td rowspan="1" colspan="1"><p>Vin Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Subtotal por M/M/V</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total por empresa</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Marca/Modelo/Versão | LCVM | LI | VIN inicial | Vin Final |
+| --- | --- | --- | --- | --- |
+|  |  |  | Subtotal por M/M/V |  |
+|  |  |  | Total por empresa |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73602/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73602/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73602"
-sha256_texto: "6a1bc59039014fa059dcf821ff960be33bc751296027129389e8a7b469f57876"
+sha256_texto: "35af42901d22623e01e91bb01ccd6158d3c147de70e196e569b8cb4a17abcdb0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cofis nº 36, de 4 de maio de 2016
@@ -27,7 +27,15 @@ Art. 1~~º~~ Fica o estabelecimento da empresa JTI Processadora de Tabaco do Bra
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>1)  			País de Origem</p>  		</td>  		<td colspan="2">  			<p>Alemanha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2)  			Marca Comercial</p>  		</td>  		<td>  			<p>3)  			Preço de Venda a Varejo</p>  		</td>  		<td>  			<p>4)  			Quantidade autorizada de vintenas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.1)  			Winston Exotic Mint</p>  		</td>  		<td>  			<p>3.1)  			R$ 5,50 / vintena</p>  		</td>  		<td>  			<p>4.1)  			630.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5)  			Cigarro</p>  		</td>  		<td colspan="2">  			<p>King  			Size 84mm</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6)  			Embalagem</p>  		</td>  		<td colspan="2">  			<p>Box</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7)  			Valor Taxa Art. 13 Lei n<del>º</del>  			12.995/2014 – Cor dos Selos de Controle</p>  		</td>  		<td colspan="2">  			<p>R$  			0,01 / vintena – Selo Vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8)  			Unidade da RFB para recebimento dos selos de controle</p>  		</td>  		<td colspan="2">  			<p>Delegacia  			da Receita Federal do Brasil em Santa Cruz do Sul/RS</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>1) País de Origem</td><td colspan="2">Alemanha</td></tr>
+<tr><td>2) Marca Comercial</td><td>3) Preço de Venda a Varejo</td><td>4) Quantidade autorizada de vintenas</td></tr>
+<tr><td>2.1) Winston Exotic Mint</td><td>3.1) R$ 5,50 / vintena</td><td>4.1) 630.000</td></tr>
+<tr><td>5) Cigarro</td><td colspan="2">King Size 84mm</td></tr>
+<tr><td>6) Embalagem</td><td colspan="2">Box</td></tr>
+<tr><td>7) Valor Taxa Art. 13 Lei n<del>º</del> 12.995/2014 – Cor dos Selos de Controle</td><td colspan="2">R$ 0,01 / vintena – Selo Vermelho</td></tr>
+<tr><td>8) Unidade da RFB para recebimento dos selos de controle</td><td colspan="2">Delegacia da Receita Federal do Brasil em Santa Cruz do Sul/RS</td></tr>
+</table>
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -25,7 +25,11 @@ Considerando a decisão do Plenário na 380ª Sessão Plenária Ordinária, real
 
 CONSELHO REGIONAL DE BIOLOGIA - 5ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.366.900,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.331.931,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>298.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>332.969,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.664.900,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.664.900,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.366.900,00 | Despesas Correntes | 2.331.931,00 |
+| Receitas de Capital | 298.000,00 | Despesas de Capital | 332.969,00 |
+| TOTAL | 2.664.900,00 |  | 2.664.900,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

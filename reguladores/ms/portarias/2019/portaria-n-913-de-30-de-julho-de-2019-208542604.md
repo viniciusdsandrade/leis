@@ -37,7 +37,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 19 MG 07</p></td></tr><tr><td><p>II - denominação: Hospital Santa Casa de Montes Claros</p></td></tr><tr><td><p>III - CNPJ: 22.669.931/0001-10</p></td></tr><tr><td><p>IV - CNES: 2149990</p></td></tr><tr><td><p>V - endereço: Praça Honorato Alves, nº 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.</p></td></tr></table>
+I - Nº do SNT: 2 12 19 MG 07
+
+II - denominação: Hospital Santa Casa de Montes Claros
+
+III - CNPJ: 22.669.931/0001-10
+
+IV - CNES: 2149990
+
+V - endereço: Praça Honorato Alves, nº 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,13 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 MG 16</p></td></tr><tr><td><p>II - responsável técnico: Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562;</p></td></tr><tr><td><p>III - membro: Alan François Cardoso, ortopedista e traumatologista, CRM 45722;</p></td></tr><tr><td><p>IV - membro: Lucas Carvalho, ortopedista e traumatologista, CRM 45721.</p></td></tr></table>
+I - Nº do SNT: 1 12 19 MG 16
+
+II - responsável técnico: Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562;
+
+III - membro: Alan François Cardoso, ortopedista e traumatologista, CRM 45722;
+
+IV - membro: Lucas Carvalho, ortopedista e traumatologista, CRM 45721.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

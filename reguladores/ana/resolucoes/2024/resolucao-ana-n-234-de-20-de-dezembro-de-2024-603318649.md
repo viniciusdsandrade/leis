@@ -203,11 +203,29 @@ VERONICA SÁNCHEZ DA CRUZ RIOS
 
 ## ANEXO I — NOTIFICAÇÃO ADMINISTRATIVA Nº ....../...... (informar nº e ano)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DO DEVEDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF/CNPJ nº</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade/UF/CEP:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DO DEVEDOR</td></tr>
+<tr><td>Nome:</td><td></td></tr>
+<tr><td>CPF/CNPJ nº</td><td></td></tr>
+<tr><td>Endereço</td><td></td></tr>
+<tr><td>Cidade/UF/CEP:</td><td></td></tr>
+</table>
 
 Notificamos vossa senhoria da existência de débito junto à Agência Nacional de Águas e Saneamento Básico - ANA, conforme natureza e valores abaixo discriminados e planilha de cálculo anexa, que desta faz parte integrante.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NATUREZA DO CRÉDITO PÚBLICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Processo Administrativo:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza do crédito:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundamentação legal:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor principal nominal:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atualização monetária pela taxa Selic:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação de Multa:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total consolidado do crédito público:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras informações:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NATUREZA DO CRÉDITO PÚBLICO</td></tr>
+<tr><td>Nº Processo Administrativo:</td><td></td></tr>
+<tr><td>Natureza do crédito:</td><td></td></tr>
+<tr><td>Fundamentação legal:</td><td></td></tr>
+<tr><td>Valor principal nominal:</td><td></td></tr>
+<tr><td>Atualização monetária pela taxa Selic:</td><td></td></tr>
+<tr><td>Aplicação de Multa:</td><td></td></tr>
+<tr><td>Total consolidado do crédito público:</td><td></td></tr>
+<tr><td>Outras informações:</td><td></td></tr>
+</table>
 
 Desta forma, fica Vossa Senhoria NOTIFICADA para no prazo de 10 (dez) dias, contados da ciência desta, efetuar o pagamento da dívida, devidamente atualizada com seus encargos legais, conforme Boleto de GRU Cobrança em anexo ou fazer a impressão, através do link: http://boletoonline.ana.gov.br. Poderá ainda, requerer o parcelamento do débito, com fundamento no artigo 37-B da Lei n. 10.522, de 2002, ou apresentar impugnação ao crédito público, dirigida à Superintendência de Administração, Finanças e Gestão de Pessoas - SAF no seguinte endereço: Setor Policial, Área 5, Quadra 3, Bloco "M" - Sala: 105, Brasília-DF, CEP: 70610-200 - Telefone: (61) 2109-5123, Fax: (61) 2109-5124 ou através do e-mail: arrecada@ana.gov.br.
 
@@ -233,11 +251,30 @@ Superintendente de Administração, Finanças e Gestão de Pessoas
 
 ## ANEXO II — PEDIDO DE PARCELAMENTO DE CRÉDITOS DA AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA NÃO INSCRITOS EM DÍVIDA ATIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Dados do(a) devedor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome*</p></td>      <td rowspan="1" colspan="5"><p>@@Usuario@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ*</p></td>      <td rowspan="1" colspan="5"><p>@@CNPJ@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço*</p></td>      <td rowspan="1" colspan="5"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>UF*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CEP*</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço de Correspondência</p></td>      <td rowspan="1" colspan="5"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CEP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Dados do(a) devedor(a)</td></tr>
+<tr><td>Nome*</td><td colspan="5">@@Usuario@@</td></tr>
+<tr><td>CNPJ*</td><td colspan="5">@@CNPJ@@</td></tr>
+<tr><td>Endereço*</td><td colspan="5"></td></tr>
+<tr><td>Cidade*</td><td></td><td>UF*</td><td></td><td>CEP*</td><td></td></tr>
+<tr><td>Endereço de Correspondência</td><td colspan="5"></td></tr>
+<tr><td>Cidade</td><td></td><td>UF</td><td></td><td>CEP</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados do representante legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome*</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF*</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados do representante legal</td></tr>
+<tr><td>Nome*</td><td></td></tr>
+<tr><td>CPF*</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados do procurador legal (se representado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados do procurador legal (se representado)</td></tr>
+<tr><td>Nome</td><td></td></tr>
+<tr><td>CPF</td><td></td></tr>
+</table>
 
 REQUERIMENTO
 
@@ -245,7 +282,15 @@ REQUERIMENTO
 
 O(a) devedor(a) acima identificado(a) requer, com fundamento no artigo 37-B da Lei n. 10.522, de 2002, incluído pela Lei n. 11.941, de 27 de maio de 2009, o parcelamento de sua dívida constituída dos débitos abaixo discriminados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados da cobrança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de cadastro</p></td>      <td rowspan="1" colspan="1"><p>@@CNARH@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza do crédito</p></td>      <td rowspan="1" colspan="1"><p>@@NaturezaCredito@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período parcelado</p></td>      <td rowspan="1" colspan="1"><p>@@PeriodoParcelado@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total</p></td>      <td rowspan="1" colspan="1"><p>@@ValorTotal@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de prestações</p></td>      <td rowspan="1" colspan="1"><p>@@NumeroParcelas@@</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados da cobrança</td></tr>
+<tr><td>Número de cadastro</td><td>@@CNARH@@</td></tr>
+<tr><td>Natureza do crédito</td><td>@@NaturezaCredito@@</td></tr>
+<tr><td>Período parcelado</td><td>@@PeriodoParcelado@@</td></tr>
+<tr><td>Valor total</td><td>@@ValorTotal@@</td></tr>
+<tr><td>Número de prestações</td><td>@@NumeroParcelas@@</td></tr>
+</table>
 
 declara estar ciente de que o presente requerimento importa em confissão extrajudicial irrevogável da dívida, nos termos dos arts. 389, 393 e 395 da Lei n. 13.105, de 16 de março de 2015 - Código de Processo Civil.
 
@@ -253,9 +298,19 @@ O(A) devedor(a), ciente de que o deferimento do pedido ficará condicionado ao p
 
 Declara-se, também, ciente de que o indeferimento do pedido, pelos motivos citados, ocorrerá independentemente de qualquer comunicação, ocasionando o prosseguimento da cobrança imediata da dívida.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Dados para contato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>E-mail</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Dados para contato</td></tr>
+<tr><td>Nome</td><td colspan="3"></td></tr>
+<tr><td>Telefone</td><td>( )</td><td>E-mail</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>@@Usuario@@</p><p>DEVEDOR</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Assinatura</td></tr>
+<tr><td>Local e data</td><td></td></tr>
+<tr><td colspan="2">@@Usuario@@<br>DEVEDOR</td></tr>
+</table>
 
 ## ANEXO III — DECLARAÇÃO DE INEXISTÊNCIA DE AÇÃO JUDICIAL OU EMBARGOS
 
@@ -297,9 +352,23 @@ LOCAL E DATA
 
 AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Dados do(a) devedor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome*</p></td>      <td rowspan="1" colspan="5"><p>@@Usuario@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF*</p></td>      <td rowspan="1" colspan="5"><p>@@CPF@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço*</p></td>      <td rowspan="1" colspan="5"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>UF*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CEP*</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço de Correspondência</p></td>      <td rowspan="1" colspan="5"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CEP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Dados do(a) devedor(a)</td></tr>
+<tr><td>Nome*</td><td colspan="5">@@Usuario@@</td></tr>
+<tr><td>CPF*</td><td colspan="5">@@CPF@@</td></tr>
+<tr><td>Endereço*</td><td colspan="5"></td></tr>
+<tr><td>Cidade*</td><td></td><td>UF*</td><td></td><td>CEP*</td><td></td></tr>
+<tr><td>Endereço de Correspondência</td><td colspan="5"></td></tr>
+<tr><td>Cidade</td><td></td><td>UF</td><td></td><td>CEP</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados do procurador legal (se representado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados do procurador legal (se representado)</td></tr>
+<tr><td>Nome</td><td></td></tr>
+<tr><td>CPF</td><td></td></tr>
+</table>
 
 AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA, com sede no Setor Policial, Área 5, Quadra 3, Bloco M, CEP 70610-200, em Brasília - DF, neste ato representada pelo Superintendente de Administração, Finanças e Gestão de Pessoas, doravante denominada simplesmente ANA, e o(a) doravante denominado(a) DEVEDOR(a), identificado(a) no quadro acima, resolvem celebrar o presente Termo de Parcelamento, nos termos das cláusulas a seguir.
 
@@ -311,11 +380,20 @@ Cláusula Terceira. Tendo o(a) DEVEDOR(a) requerido o pagamento parcelado da dí
 
 Cláusula Quarta. No acordo de parcelamento formalizado mediante o presente Termo encontra-se parcelada a dívida discriminada conforme o seguinte quadro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de cadastro</p></td>      <td rowspan="1" colspan="1"><p>@@CNARH@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza do crédito</p></td>      <td rowspan="1" colspan="1"><p>@@NaturezaCredito@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período parcelado</p></td>      <td rowspan="1" colspan="1"><p>@@PeriodoParcelado@@</p></td>     </tr>    </tbody>   </table>
+| Número de cadastro | @@CNARH@@ |
+| --- | --- |
+| Natureza do crédito | @@NaturezaCredito@@ |
+| Período parcelado | @@PeriodoParcelado@@ |
 
 Cláusula Quinta. A Dívida objeto do presente Termo de Parcelamento foi consolidada conforme o quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da Consolidação</p></td>      <td rowspan="1" colspan="1"><p>@@DataConsolidacao@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principal</p></td>      <td rowspan="1" colspan="1"><p>@@ValorInicial@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>@@ValorMulta@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção SELIC</p></td>      <td rowspan="1" colspan="1"><p>@@ValorSELIC@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>@@ValorTotal@@</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor inicial da prestação</p></td>      <td rowspan="1" colspan="1"><p>@@ValorPrestacao@@</p></td>     </tr>    </tbody>   </table>
+| Data da Consolidação | @@DataConsolidacao@@ |
+| --- | --- |
+| Principal | @@ValorInicial@@ |
+| Multa | @@ValorMulta@@ |
+| Correção SELIC | @@ValorSELIC@@ |
+| Total | @@ValorTotal@@ |
+| Valor inicial da prestação | @@ValorPrestacao@@ |
 
 Cláusula Sexta. O vencimento de cada parcela será no último dia útil de cada mês.
 
@@ -357,4 +435,11 @@ Superintendente de Administração, Finanças e Gestão de Pessoas
 
 (ASSINATURA DO(a) DEVEDOR(a) OU DO REPRESENTANTE LEGAL)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>____________________________</p></td>      <td rowspan="1" colspan="2"><p>____________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ASSINATURA DA 1ª TESTEMUNHA</p></td>      <td rowspan="1" colspan="2"><p>ASSINATURA DA 2ª TESTEMUNHA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">____________________________</td><td colspan="2">____________________________</td></tr>
+<tr><td colspan="2">ASSINATURA DA 1ª TESTEMUNHA</td><td colspan="2">ASSINATURA DA 2ª TESTEMUNHA</td></tr>
+<tr><td>Nome:</td><td></td><td>Nome:</td><td></td></tr>
+<tr><td>RG:</td><td></td><td>RG:</td><td></td></tr>
+<tr><td>CPF:</td><td></td><td>CPF:</td><td></td></tr>
+<tr><td>Endereço:</td><td></td><td>Endereço:</td><td></td></tr>
+</table>

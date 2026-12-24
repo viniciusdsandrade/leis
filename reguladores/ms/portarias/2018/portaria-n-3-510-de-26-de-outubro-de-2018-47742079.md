@@ -29,7 +29,13 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados-UCP no estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Estado / Município</p></td><td><p>MG / Capelinha</p></td></tr><tr><td><p>Hospital</p></td><td><p>Fundação Hospitalar São Vicente de Paulo</p></td></tr><tr><td><p>Nº leitos</p></td><td><p>15</p></td></tr><tr><td><p>CNES</p></td><td><p>2135124</p></td></tr><tr><td><p>CNPJ</p></td><td><p>15.557.480/0001-63</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Estado / Município | MG / Capelinha |
+| Hospital | Fundação Hospitalar São Vicente de Paulo |
+| Nº leitos | 15 |
+| CNES | 2135124 |
+| CNPJ | 15.557.480/0001-63 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde - SAS/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

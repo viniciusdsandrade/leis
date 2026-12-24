@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4658/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4658"
-sha256_texto: "dd58491e0a73265e054b236c856cc1787df03d4fb5e818a22cd1a487f089ee26"
+sha256_texto: "2a612a72f2680c74c77aedee8212159c4cc7ab062e86886b26570c6977bdb238"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 41, de 6 de agosto de 2002
@@ -29,6 +29,20 @@ ANEXO ÚNICO
 
 Nome do veículo: Besta Versão: GS Grand Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.957cm³ Marca: Kia Fabricante: Kia Ano/modelo: 2002/2003 e 2003/2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Besta<br>    Versão: GS Grand<br>    Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o    motorista<br>     Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.957cm³<br>    Marca: Kia<br>    Fabricante: Kia<br>    Ano/modelo: 2002/2003 e 2003/2003 </p>    </td>     </tr>  </tbody></table>
+Nome do veículo: Besta
+
+Versão: GS Grand
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.957cm³
+
+Marca: Kia
+
+Fabricante: Kia
+
+Ano/modelo: 2002/2003 e 2003/2003
 
 CLECY MARIA BUSATO LIONÇO

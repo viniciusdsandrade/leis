@@ -25,7 +25,11 @@ O DIRETOR DE PORTOS E COSTAS, no uso de suas atribuições e tendo em vista o pr
 
 **Art. 2º** Quantitativo de vagas e de militares TTC na OM contratante:
 
-<table><tr><td></td><td><p>Autorizadas</p></td><td><p>Existentes</p></td><td><p>Militares TTC na OM</p></td></tr><tr><td></td><td></td><td><p>DPC</p></td><td><p>CIAGA</p></td><td><p>DPC</p></td><td><p>CIAGA</p></td></tr><tr><td><p>Oficiais</p></td><td><p>137</p></td><td><p>00</p></td><td><p>00</p></td><td><p>109</p></td><td><p>28</p></td></tr><tr><td><p>Praças</p></td><td><p>135</p></td><td><p>02</p></td><td><p>00</p></td><td><p>85</p></td><td><p>48</p></td></tr></table>
+|  | Autorizadas | Existentes | Militares TTC na OM |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | DPC | CIAGA | DPC | CIAGA |
+| Oficiais | 137 | 00 | 00 | 109 | 28 |
+| Praças | 135 | 02 | 00 | 85 | 48 |
 
 **Art. 3º** Esta Portaria entra em vigor a partir da presente data, tendo seus efeitos administrativos retroagidos a 9 de novembro de 2019.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3444/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3444/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3444"
-sha256_texto: "e7753bce55f4b3eef8468783239286697a646d368e1afc28a6f41ac538f6687b"
+sha256_texto: "66721736e5879b42755b092134581df6be493d75353bd9976b52d41c4a028782"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 7, de 19 de março de 2001
@@ -35,4 +35,9 @@ TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS CLASSE FISCAL EMPRESA FABRICANTE 
 
 TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS
 
-<table>   <tr>    <td>    <p>CLASSE    FISCAL</p>    </td>    <td>    <p>EMPRESA    FABRICANTE</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>   </tr>   <tr>    <td>    <p>II</p>    </td>    <td>    <p>ALFREDO FANTINI IND.COM. LTDA.</p>    </td>    <td>    <p>Mistral</p>    </td>    <td>    <p>01/09/2000</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>CIA. SULAMERICANA DE TABACOS S.A.</p>    </td>    <td>    <p>Astra Fly</p>    </td>    <td>    <p>31/10/2000 <br>    11/02/200l</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>CIA. SULAMERICANA DE TABACOS S.A.</p>    </td>    <td>    <p>Fly Maxxi</p>    </td>    <td>    <p>02/01/2001</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>IND. E COM. REI LTDA</p>    </td>    <td>    <p>775 - King Size 775 - Suave    21 - King Size 21 - Suave Ka - King Size Ka Suave Mega King Size Mega Suave</p>    </td>    <td>    <p>16/12/2000</p>    </td>   </tr>  </table>
+| CLASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| II | ALFREDO FANTINI IND.COM. LTDA. | Mistral | 01/09/2000 |
+| I | CIA. SULAMERICANA DE TABACOS S.A. | Astra Fly | 31/10/2000<br>11/02/200l |
+| III-R | CIA. SULAMERICANA DE TABACOS S.A. | Fly Maxxi | 02/01/2001 |
+| I | IND. E COM. REI LTDA | 775 - King Size 775 - Suave 21 - King Size 21 - Suave Ka - King Size Ka Suave Mega King Size Mega Suave | 16/12/2000 |

@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>INHAUMA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000237315201800</p></td><td><p>81785125</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>MG</p></td><td><p>NOVA MODICA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NOVA MODICA/MG</p></td><td><p>36000238428201800</p></td><td><p>81785125</p></td><td><p>76.206,00</p></td><td><p>76.206,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>276.206,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | INHAUMA | FUNDO MUNICIPAL DE SAUDE | 36000237315201800 | 81785125 | 200.000,00 | 200.000,00 | 10122201545250001 |
+| MG | NOVA MODICA | FUNDO MUNICIPAL DE SAUDE DE NOVA MODICA/MG | 36000238428201800 | 81785125 | 76.206,00 | 76.206,00 | 10122201545250001 |
+| TOTAL | 2 PROPOSTAS |  | 276.206,00 |  |  |  |  |

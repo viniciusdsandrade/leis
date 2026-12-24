@@ -805,7 +805,23 @@ JOAQUIM LIMA DE OLIVEIRA
 
 \- valores pagos nos últimos doze meses do contrato vigente ou encerrado, discriminando-se o valor total investido em produção, se possível por tipo (gráfica, eletrônica, digital) e os valores investidos em mídia, por meio, conforme modelo de tabela a seguir:
 
-<table><tr></tr><tr><td><p>QUADRO RESUMO - INVESTIMENTO PUBLICITÁRIO (ANO)</p></td></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR</p></td><td><p>PERCENTUAL</p></td></tr><tr><td><p>PRODUÇÃO</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Gráfica</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Eletrônica</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Digital</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR</p></td><td><p>PERCENTUAL</p></td></tr><tr><td><p>MÍDIA</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Televisão</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Rádio</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Jornal</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Revista</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Internet</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Mídia Exterior</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>- Outros</p></td><td><p>R$</p></td><td><p>%</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$</p></td><td><p>100 %</p></td></tr></table>
+| QUADRO RESUMO - INVESTIMENTO PUBLICITÁRIO (ANO) |  |  |
+| --- | --- | --- |
+| DESTINAÇÃO | VALOR | PERCENTUAL |
+| PRODUÇÃO | R$ | % |
+| - Gráfica | R$ | % |
+| - Eletrônica | R$ | % |
+| - Digital | R$ | % |
+| DESTINAÇÃO | VALOR | PERCENTUAL |
+| MÍDIA | R$ | % |
+| - Televisão | R$ | % |
+| - Rádio | R$ | % |
+| - Jornal | R$ | % |
+| - Revista | R$ | % |
+| - Internet | R$ | % |
+| - Mídia Exterior | R$ | % |
+| - Outros | R$ | % |
+| TOTAL | R$ | 100 % |
 
 Observações:
 

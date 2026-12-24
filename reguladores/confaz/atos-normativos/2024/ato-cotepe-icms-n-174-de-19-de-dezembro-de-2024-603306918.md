@@ -31,7 +31,11 @@ CONSIDERANDO a decisão judicial exarada em caráter liminar no Mandado de Segur
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DISTRITO FEDERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>JF AVIATION AIRCRAFT MAINTENANCE LTDA</p><p>CNPJ: 05.084.458/0001-90</p><p>IE: 0794439500101</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DISTRITO FEDERAL</td></tr>
+<tr><td>9.</td><td>JF AVIATION AIRCRAFT MAINTENANCE LTDA<br>CNPJ: 05.084.458/0001-90<br>IE: 0794439500101</td></tr>
+</table>
 
 ".
 

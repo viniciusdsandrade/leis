@@ -43,4 +43,71 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Equipe de Saúde Bucal I (eSB I)</p></td><td><p>Equipe de Saúde Bucal II (eSB II)</p></td></tr><tr><td></td><td></td><td></td><td><p>Quantidade de equipes descredenciadas</p></td><td><p>Total de equipes credenciadas atualizado</p></td><td><p>Quantidade de equipes descredenciadas</p></td><td><p>Total de equipes credenciadas atualizado</p></td></tr><tr><td><p>AM</p></td><td><p>130068</p></td><td><p>BOA VISTA DO RAMOS</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>17</p></td><td><p>110</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>MANICORÉ</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>AM</p></td><td><p>130440</p></td><td><p>URUCURITUBA</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290323</p></td><td><p>BARRO ALTO</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>CAMAÇARI</p></td><td><p>2</p></td><td><p>25</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290800</p></td><td><p>COARACI</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>291005</p></td><td><p>DIAS D'ÁVILA</p></td><td><p>5</p></td><td><p>15</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>291072</p></td><td><p>EUNÁPOLIS</p></td><td><p>4</p></td><td><p>24</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>291835</p></td><td><p>JOÃO DOURADO</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>291840</p></td><td><p>JUAZEIRO</p></td><td><p>1</p></td><td><p>47</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>LAURO DE FREITAS</p></td><td><p>1</p></td><td><p>25</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293076</p></td><td><p>SÍTIO DO QUINTO</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293100</p></td><td><p>TANHAÇU</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293350</p></td><td><p>WENCESLAU GUIMARÃES</p></td><td><p>2</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230205</p></td><td><p>BARROQUINHA</p></td><td><p>1</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>CRATO</p></td><td><p>3</p></td><td><p>28</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230550</p></td><td><p>IGUATU</p></td><td><p>1</p></td><td><p>26</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>DF</p></td><td><p>530010</p></td><td><p>BRASÍLIA</p></td><td><p>141</p></td><td><p>248</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520440</p></td><td><p>CAIAPÔNIA</p></td><td><p>3</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520450</p></td><td><p>CALDAS NOVAS</p></td><td><p>5</p></td><td><p>13</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>MAURILÂNDIA</p></td><td><p>3</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210800</p></td><td><p>PASTOS BONS</p></td><td><p>1</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211153</p></td><td><p>SÃO PEDRO DA ÁGUA BRANCA</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211223</p></td><td><p>TRIZIDELA DO VALE</p></td><td><p>2</p></td><td><p>6</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>MG</p></td><td><p>310560</p></td><td><p>BARBACENA</p></td><td><p>3</p></td><td><p>11</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>311380</p></td><td><p>CARMÉSIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>314015</p></td><td><p>MÁRIO CAMPOS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>MG</p></td><td><p>315120</p></td><td><p>PIRAPORA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td><td><p>6</p></td></tr><tr><td><p>MT</p></td><td><p>510267</p></td><td><p>CAMPO VERDE</p></td><td><p>1</p></td><td><p>8</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>MT</p></td><td><p>510350</p></td><td><p>DIAMANTINO</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MT</p></td><td><p>510630</p></td><td><p>PARANATINGA</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MT</p></td><td><p>510682</p></td><td><p>PORTO ESPERIDIÃO</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PR</p></td><td><p>410345</p></td><td><p>CAFELÂNDIA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>CASCAVEL</p></td><td><p>0</p></td><td><p>29</p></td><td><p>9</p></td><td><p>19</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>MARINGÁ</p></td><td><p>1</p></td><td><p>23</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>PINHAIS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>RJ</p></td><td><p>330390</p></td><td><p>PETRÓPOLIS</p></td><td><p>2</p></td><td><p>25</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RR</p></td><td><p>140045</p></td><td><p>PACARAIMA</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>430130</p></td><td><p>ARROIO GRANDE</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>430210</p></td><td><p>BENTO GONÇALVES</p></td><td><p>2</p></td><td><p>9</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>430700</p></td><td><p>ERECHIM</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>431306</p></td><td><p>NOVA HARTZ</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>431415</p></td><td><p>PAVERAMA</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>431535</p></td><td><p>QUINZE DE NOVEMBRO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>420740</p></td><td><p>IMBUIA</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>420750</p></td><td><p>INDAIAL</p></td><td><p>10</p></td><td><p>18</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>421460</p></td><td><p>RIO DO OESTE</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>350210</p></td><td><p>ANDRADINA</p></td><td><p>1</p></td><td><p>19</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>BAURU</p></td><td><p>2</p></td><td><p>18</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>351620</p></td><td><p>FRANCA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>352330</p></td><td><p>ITARIRI</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353190</p></td><td><p>MORRO AGUDO</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>SP</p></td><td><p>353475</p></td><td><p>OUROESTE</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353670</p></td><td><p>PEDERNEIRAS</p></td><td><p>2</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>SANTO ANDRÉ</p></td><td><p>26</p></td><td><p>16</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>354880</p></td><td><p>SÃO CAETANO DO SUL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>17</p></td><td><p>8</p></td></tr><tr><td><p>SP</p></td><td><p>355180</p></td><td><p>SETE BARRAS</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>TAGUAÍ</p></td><td><p>2</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355400</p></td><td><p>TATUÍ</p></td><td><p>4</p></td><td><p>11</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355610</p></td><td><p>VALENTIM GENTIL</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>VOTUPORANGA</p></td><td><p>8</p></td><td><p>28</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>PALMAS</p></td><td><p>10</p></td><td><p>78</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>297</p></td><td><p>976</p></td><td><p>40</p></td><td><p>63</p></td></tr></table>
+| UF | IBGE | Município | Equipe de Saúde Bucal I (eSB I) | Equipe de Saúde Bucal II (eSB II) |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Quantidade de equipes descredenciadas | Total de equipes credenciadas atualizado | Quantidade de equipes descredenciadas | Total de equipes credenciadas atualizado |
+| AM | 130068 | BOA VISTA DO RAMOS | 1 | 4 | 0 | 0 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 1 | 5 | 0 | 1 |
+| AM | 130260 | MANAUS | 17 | 110 | 0 | 3 |
+| AM | 130270 | MANICORÉ | 1 | 7 | 0 | 0 |
+| AM | 130440 | URUCURITUBA | 1 | 5 | 0 | 0 |
+| BA | 290323 | BARRO ALTO | 1 | 2 | 0 | 0 |
+| BA | 290570 | CAMAÇARI | 2 | 25 | 0 | 0 |
+| BA | 290800 | COARACI | 0 | 2 | 2 | 1 |
+| BA | 291005 | DIAS D'ÁVILA | 5 | 15 | 0 | 0 |
+| BA | 291072 | EUNÁPOLIS | 4 | 24 | 0 | 0 |
+| BA | 291835 | JOÃO DOURADO | 1 | 5 | 0 | 0 |
+| BA | 291840 | JUAZEIRO | 1 | 47 | 0 | 0 |
+| BA | 291920 | LAURO DE FREITAS | 1 | 25 | 0 | 0 |
+| BA | 293076 | SÍTIO DO QUINTO | 1 | 4 | 0 | 0 |
+| BA | 293100 | TANHAÇU | 1 | 7 | 0 | 0 |
+| BA | 293350 | WENCESLAU GUIMARÃES | 2 | 7 | 0 | 0 |
+| CE | 230205 | BARROQUINHA | 1 | 6 | 0 | 0 |
+| CE | 230420 | CRATO | 3 | 28 | 0 | 0 |
+| CE | 230550 | IGUATU | 1 | 26 | 0 | 0 |
+| DF | 530010 | BRASÍLIA | 141 | 248 | 0 | 0 |
+| GO | 520440 | CAIAPÔNIA | 3 | 6 | 0 | 0 |
+| GO | 520450 | CALDAS NOVAS | 5 | 13 | 0 | 0 |
+| GO | 521300 | MAURILÂNDIA | 3 | 3 | 0 | 0 |
+| MA | 210800 | PASTOS BONS | 1 | 8 | 0 | 0 |
+| MA | 211153 | SÃO PEDRO DA ÁGUA BRANCA | 1 | 2 | 0 | 0 |
+| MA | 211223 | TRIZIDELA DO VALE | 2 | 6 | 0 | 2 |
+| MG | 310560 | BARBACENA | 3 | 11 | 0 | 0 |
+| MG | 311380 | CARMÉSIA | 1 | 0 | 0 | 0 |
+| MG | 314015 | MÁRIO CAMPOS | 0 | 0 | 3 | 2 |
+| MG | 315120 | PIRAPORA | 0 | 0 | 5 | 6 |
+| MT | 510267 | CAMPO VERDE | 1 | 8 | 0 | 1 |
+| MT | 510350 | DIAMANTINO | 1 | 7 | 0 | 0 |
+| MT | 510630 | PARANATINGA | 1 | 4 | 0 | 0 |
+| MT | 510682 | PORTO ESPERIDIÃO | 1 | 2 | 1 | 0 |
+| PR | 410345 | CAFELÂNDIA | 0 | 0 | 1 | 1 |
+| PR | 410480 | CASCAVEL | 0 | 29 | 9 | 19 |
+| PR | 411520 | MARINGÁ | 1 | 23 | 0 | 8 |
+| PR | 411915 | PINHAIS | 0 | 0 | 2 | 7 |
+| RJ | 330390 | PETRÓPOLIS | 2 | 25 | 0 | 0 |
+| RR | 140045 | PACARAIMA | 1 | 3 | 0 | 1 |
+| RS | 430130 | ARROIO GRANDE | 3 | 0 | 0 | 0 |
+| RS | 430210 | BENTO GONÇALVES | 2 | 9 | 0 | 0 |
+| RS | 430700 | ERECHIM | 1 | 2 | 0 | 0 |
+| RS | 431306 | NOVA HARTZ | 2 | 2 | 0 | 0 |
+| RS | 431415 | PAVERAMA | 1 | 1 | 0 | 0 |
+| RS | 431535 | QUINZE DE NOVEMBRO | 1 | 0 | 0 | 0 |
+| SC | 420740 | IMBUIA | 1 | 1 | 0 | 0 |
+| SC | 420750 | INDAIAL | 10 | 18 | 0 | 0 |
+| SC | 421460 | RIO DO OESTE | 1 | 2 | 0 | 0 |
+| SP | 350210 | ANDRADINA | 1 | 19 | 0 | 0 |
+| SP | 350600 | BAURU | 2 | 18 | 0 | 0 |
+| SP | 351620 | FRANCA | 2 | 0 | 0 | 0 |
+| SP | 352330 | ITARIRI | 1 | 4 | 0 | 0 |
+| SP | 353190 | MORRO AGUDO | 1 | 3 | 0 | 2 |
+| SP | 353475 | OUROESTE | 1 | 2 | 0 | 0 |
+| SP | 353670 | PEDERNEIRAS | 2 | 3 | 0 | 0 |
+| SP | 354780 | SANTO ANDRÉ | 26 | 16 | 0 | 0 |
+| SP | 354880 | SÃO CAETANO DO SUL | 0 | 0 | 17 | 8 |
+| SP | 355180 | SETE BARRAS | 1 | 1 | 0 | 0 |
+| SP | 355300 | TAGUAÍ | 2 | 1 | 0 | 0 |
+| SP | 355400 | TATUÍ | 4 | 11 | 0 | 0 |
+| SP | 355610 | VALENTIM GENTIL | 1 | 5 | 0 | 0 |
+| SP | 355710 | VOTUPORANGA | 8 | 28 | 0 | 0 |
+| TO | 172100 | PALMAS | 10 | 78 | 0 | 1 |
+| TOTAL | 297 | 976 | 40 | 63 |  |  |

@@ -27,7 +27,9 @@ Considerando a documentação apresentada pelo gestor local do Sistema Único de
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>ARROIO DO MEIO</p></td>      <td rowspan="1" colspan="1"><p>2252198</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SAO JOSE ARROIO DO MEIO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>154426</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | ARROIO DO MEIO | 2252198 | HOSPITAL SAO JOSE ARROIO DO MEIO | MUNICIPAL | 3 | 154426 |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará impacto financeiro ao Estado e/ou Município, conforme dispõe o inciso V do art. 7º, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

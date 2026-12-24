@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70765/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70765"
-sha256_texto: "ed053eed6fcf5058c1915804fae701ebe4e7dd584f11a6686486076c0668ec50"
+sha256_texto: "2f9dcf57dfb1d4c80090804b81d9233063b01f9e843cd1ccdeb6fadf36fbaf5e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RBO nº 1, de 4 de janeiro de 2016
@@ -45,12 +45,38 @@ Relação dos CPF das pessoas físicas excluídas
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>003.229.382-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>051.319.952-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>196.120.522-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>508.651.372-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>509.709.172-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>705.938.848-68</p>  		</td>  	</tr>  </table>
+003.229.382-87
+
+051.319.952-72
+
+196.120.522-04
+
+508.651.372-34
+
+509.709.172-87
+
+705.938.848-68
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.044.748/0001-59</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.086.247/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.046.140/0001-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.060.617/0001-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.077.483/0001-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.546.270/0001-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.620.456/0001-05</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.100.658/0001-99</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.376.926/0001-08</p>  		</td>  	</tr>  </table>
+01.044.748/0001-59
+
+03.086.247/0001-60
+
+04.046.140/0001-51
+
+04.060.617/0001-53
+
+04.077.483/0001-83
+
+04.546.270/0001-53
+
+04.620.456/0001-05
+
+05.100.658/0001-99
+
+05.376.926/0001-08
 
 .

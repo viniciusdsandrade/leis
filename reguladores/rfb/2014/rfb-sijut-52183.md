@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52183/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52183/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52183"
-sha256_texto: "b3c2dc93da80d81b6d35237afba26a8ed4a1ced0c78f0e05bea4289f71f87e84"
+sha256_texto: "85f2bb482baf530ee2b8b5d6d4054f14192a4dc1f2bbf956bf0c59a749e967ae"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 2, de 5 de maio de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.288.408/0001-00    </p>    </td>    <td>    <p>02.265.292/0001-10</p>    </td>    <td>    <p>03.501.247/0001-80    </p>    </td>   </tr>   <tr>    <td>    <p>83.172.965/0001-99</p>    </td>    <td>    <p>84.431.857/0001-56</p>    </td>    <td>    <p>85.287.795/0001-13    </p>    </td>   </tr>  </table>
+| 00.288.408/0001-00 | 02.265.292/0001-10 | 03.501.247/0001-80 |
+| --- | --- | --- |
+| 83.172.965/0001-99 | 84.431.857/0001-56 | 85.287.795/0001-13 |

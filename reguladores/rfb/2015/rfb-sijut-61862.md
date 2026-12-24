@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61862/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61862/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61862"
-sha256_texto: "0b3045b308c8b49925e3539c0a59875cd758e036b85f83c3a8facd4efaf22d0b"
+sha256_texto: "2e461707af97999eacd69343d63e394d40bb987ba4beb727884f89ab5f60f662"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SCS nº 31, de 6 de março de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA CRUZ DO SUL/RS, te
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – Refis, a pedido, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  		<td>  			<p>DT.EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>98.591.910/0001-90</p>  		</td>  		<td>  			<p>HOSPITAL  			SAO SEBASTIAO MARTIR   			</p>  		</td>  		<td>  			<p>13005.720397/2015-46</p>  		</td>  		<td>  			<p>05/12/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO Nº | DT.EFEITO |
+| --- | --- | --- | --- |
+| 98.591.910/0001-90 | HOSPITAL SAO SEBASTIAO MARTIR | 13005.720397/2015-46 | 05/12/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

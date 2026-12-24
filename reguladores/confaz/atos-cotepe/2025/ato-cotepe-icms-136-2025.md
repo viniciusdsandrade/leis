@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 **Art. 1º** O item 36 fica acrescido ao campo referente ao Estado de São Paulo do Anexo Único do Ato COTEPE/ICMS nº 2, de 3 de janeiro de 2020, publicado no Diário Oficial da União de 6 de janeiro de 2020, com a seguinte redação:
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>SP</p> </td> <td> <p>61.409.892/0003-35</p> </td> <td> <p>733.001.100.119</p> </td> <td> <p>COMPANHIA BRASILEIRA DE ALUMÍNIO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>36</td><td>SP</td><td>61.409.892/0003-35</td><td>733.001.100.119</td><td>COMPANHIA BRASILEIRA DE ALUMÍNIO</td></tr>
+</table>
 
 ”.
 

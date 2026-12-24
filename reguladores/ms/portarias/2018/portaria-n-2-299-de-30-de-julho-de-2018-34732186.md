@@ -45,4 +45,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td></tr><tr><td><p>CE</p></td><td><p>Maracanaú</p></td><td><p>52233</p></td><td><p>CEO CENTRO DE ESPECIALIDADES OFTALMOLOGICAS S S LTDA</p></td><td><p>6393144</p></td><td><p>Municipal</p></td><td><p>22.09 - Intelectual</p><p>22.11 - Visual</p></td><td><p>82.23</p><p>CER II</p></td><td><p>R$ 1.680.000,00</p></td><td><p>R$</p><p>140.000,00</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Maracanaú | 52233 | CEO CENTRO DE ESPECIALIDADES OFTALMOLOGICAS S S LTDA | 6393144 | Municipal | 22.09 - Intelectual<br>22.11 - Visual | 82.23<br>CER II | R$ 1.680.000,00 | R$<br>140.000,00 |

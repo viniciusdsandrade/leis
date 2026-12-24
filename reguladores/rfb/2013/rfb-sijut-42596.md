@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42596"
-sha256_texto: "df3d7156c35546b8ed055d0649b55b8aaafa59da2df4e0026350d2138026974e"
+sha256_texto: "f1a3af97d8574b1894d879769054dde6611f0d5adf57558cc9af7a248281259d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 45, de 29 de maio de 2013
@@ -41,4 +41,10 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>   <tr>    <td>    <p>RELAÇÃO    DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS(DRF 07108) LOTE 42</p>    </td>   </tr>   <tr>    <td>    <p>30.893.820/0001-10</p>    </td>   </tr>   <tr>    <td>    <p>72.436.181/0001-04</p>    </td>   </tr>   <tr>    <td>    <p>73.975.229/0001-15</p>    </td>   </tr>  </table>
+RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS(DRF 07108) LOTE 42
+
+30.893.820/0001-10
+
+72.436.181/0001-04
+
+73.975.229/0001-15

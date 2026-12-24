@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/26412/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/26412/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "26412"
-sha256_texto: "33230baf26eb1df648c791bfec85d308d5b573d225b2c9593fee18317b72cd1e"
+sha256_texto: "c0c0c304852dc57f2968935e79882279659c2eafda2f5e5c0a5f62719876a979"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 305, de 7 de outubro de 2004
@@ -29,7 +29,9 @@ Valores em R$ milhões PERÍODO META GIFA PRO LABORE ARRECADAÇÃO EFETIVA ÍNDI
 
 Valores em R$ milhões
 
-<table>   <tbody><tr>     <td>    <p> PERÍODO</p>      </td>    <td>    <p>META GIFA PRO LABORE</p>      </td>    <td>     <p>ARRECADAÇÃO EFETIVA</p>      </td>    <td>    <p>ÍNDICE REALIZAÇÃO DA META</p>      </td>    </tr>   <tr>    <td>     <p>até agosto 2004</p>      </td>    <td>    <p>183.258</p>      </td>    <td>    <p>185.748</p>       </td>    <td>    <p>101,36%</p>           </td>    </tr>  </tbody></table>
+| PERÍODO | META GIFA PRO LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| até agosto 2004 | 183.258 | 185.748 | 101,36% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente ao mês de agosto, com efeitos financeiros em outubro de 2004, o percentual a ser atribuído aos integrantes da Carreira Auditoria da Receita Federal é de 45% (quarenta e cinco por cento), conforme o art. 15 do Decreto nº 5.189, de 19 de agosto de 2004.
 

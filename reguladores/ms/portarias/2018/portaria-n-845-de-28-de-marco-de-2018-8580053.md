@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral da Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir, como Unidade de assistência Cardiovascular (0801) nos serviços de Cirurgia Cardiovascular e Procedimentos de Cardiologia Intervencionista (08.03):
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>SOCIEDADE MAE DA DIVINA PROVIDENCIA HOSP N SRA DOS PRAZERES/Lages/SC</p></td><td><p>2504316</p></td><td><p>84.942.887/0001-27</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| SOCIEDADE MAE DA DIVINA PROVIDENCIA HOSP N SRA DOS PRAZERES/Lages/SC | 2504316 | 84.942.887/0001-27 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 3.245.474,20 (três milhões e duzentos e quarenta e cinco mil e quatrocentos e setenta e quatro reais e vinte centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de Santa Catarina e do Município de Lages.
 

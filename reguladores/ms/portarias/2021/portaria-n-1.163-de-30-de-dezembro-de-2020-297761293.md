@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Casa de Saúde Santa Marcelina / Hospital Santa Marcelina São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.742.616/0001-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077477</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Santa Marcelina, n° 177, Bairro: Itaquera, São Paulo/SP, CEP: 08.270-070.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Casa de Saúde Santa Marcelina / Hospital Santa Marcelina São Paulo
+
+II - CNPJ: 60.742.616/0001-60
+
+III - CNES: 2077477
+
+IV - endereço: Rua Santa Marcelina, n° 177, Bairro: Itaquera, São Paulo/SP, CEP: 08.270-070.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

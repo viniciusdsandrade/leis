@@ -119,7 +119,15 @@ i) as frases especificadas no campo "ADVERTÊNCIAS QUE DEVEM CONSTAR NO RÓTULO 
 
 III - o seguinte quadro de advertências:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATENÇÃO!</p><p>ESTE PRODUTO PODE CAUSAR IRRITAÇÃO OU ALERGIA.</p><p>Caso ocorra, suspender o uso e procurar o médico.</p><p>NÃO USAR EM CRIANÇAS, GRÁVIDAS E LACTANTES.</p><p>Eventos adversos relacionados ao produto devem ser informados à Anvisa.</p></td>     </tr>    </tbody>   </table>
+ATENÇÃO!
+
+ESTE PRODUTO PODE CAUSAR IRRITAÇÃO OU ALERGIA.
+
+Caso ocorra, suspender o uso e procurar o médico.
+
+NÃO USAR EM CRIANÇAS, GRÁVIDAS E LACTANTES.
+
+Eventos adversos relacionados ao produto devem ser informados à Anvisa.
 
 **§ 1º** A frase da alínea g) do inciso II deve vir acompanhada da descrição do procedimento do teste de mecha, que deverá estar de acordo com o modo de uso do produto, e das condições que devem ser atendidas para que o produto possa ser aplicado em todo o cabelo.
 

@@ -35,7 +35,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 07 PR 02</p></td></tr><tr><td><p>II - denominação: Hospital e Maternidade Maria Auxiliadora/Irmandade Santa Casa de Misericórdia de Maringá.</p></td></tr><tr><td><p>III - CNPJ: 79.115.762/0001-93</p></td></tr><tr><td><p>IV - CNES: 2594714</p></td></tr><tr><td><p>V - endereço: Rua Santos Dumont, nº 555, Bairro: Zona 3, Maringá /PR, CEP: 87.050-100.</p></td></tr></table>
+I - Nº do SNT: 2 12 07 PR 02
+
+II - denominação: Hospital e Maternidade Maria Auxiliadora/Irmandade Santa Casa de Misericórdia de Maringá.
+
+III - CNPJ: 79.115.762/0001-93
+
+IV - CNES: 2594714
+
+V - endereço: Rua Santos Dumont, nº 555, Bairro: Zona 3, Maringá /PR, CEP: 87.050-100.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 07 PA 07</p></td></tr><tr><td><p>II - responsável técnico: Cyro Kanabushi, ortopedista e traumatologista, CRM 20562;</p><p>III - membro: Gustavo Meira Dantas da Silva, ortopedista e traumatologista, CRM 19445;</p></td></tr><tr><td><p>IV - membro: Gilson Wassano Kuroda, ortopedista e traumatologista, CRM 20522;</p><p>V - membro: Roger Leandro Nunes Ogassawara, ortopedista e traumatologista, CRM 20426.</p></td></tr></table>
+I - Nº do SNT: 1 12 07 PA 07
+
+II - responsável técnico: Cyro Kanabushi, ortopedista e traumatologista, CRM 20562;
+
+III - membro: Gustavo Meira Dantas da Silva, ortopedista e traumatologista, CRM 19445;
+
+IV - membro: Gilson Wassano Kuroda, ortopedista e traumatologista, CRM 20522;
+
+V - membro: Roger Leandro Nunes Ogassawara, ortopedista e traumatologista, CRM 20426.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

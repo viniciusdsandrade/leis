@@ -59,4 +59,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA</p></td><td><p>18604334000119018</p></td><td><p>624.713,00</p></td><td><p>0000</p></td><td><p>10301201585810001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>1 PROPOSTA(S)</p></td><td><p>624.713,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| AP | MACAPA | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA | 18604334000119018 | 624.713,00 | 0000 | 10301201585810001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 624.713,00 |  |  |

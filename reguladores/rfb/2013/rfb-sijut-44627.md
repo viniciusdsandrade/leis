@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44627/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44627/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44627"
-sha256_texto: "daad9f5356b5f62169ed2f12566e248bfef2eab736ae95263c67aad7de52fae0"
+sha256_texto: "0b9dbc6dde2069530b2cb30d4f52bb21bf5396fcadd9964d75935ee6c81fbf45"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 166, de 7 de agosto de 2013
@@ -27,6 +27,22 @@ Artº 1º. Está inscrito no Registro Especial de Bebidas sob o nº 10106/473, c
 
 Artº 2º. O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p> Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Classificação    Fiscal</p>    </td>    <td>    <p>Tipo    do Recipiente</p>    </td>    <td>    <p>Capacidade    do Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco</p>    </td>    <td>    <p>Encosta    da Serra</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco</p>    </td>    <td>    <p>Encosta    da Serra</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Suave</p>    </td>    <td>    <p>Encosta    da Serra</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Suave</p>    </td>    <td>    <p>Encosta    da Serra</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave</p>    </td>    <td>    <p>Encosta    da Serra</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave</p>    </td>    <td>    <p>Encosta    da Serra</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Moscato Giallo</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Riesling</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Assemblage</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Cabernet Sauvignon</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Merlot</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td colspan="5">    <p>Produtos produzidos e engarrafados sob encomenda por    Courmayeur do Brasil Vinhos Ltda, CNPJ 88.999.230/0001-57</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Espumante Natural Brut</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.10.10</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Moscatel Espumante</p>    </td>    <td>    <p>Vinhos    Megiolaro</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Produto</td><td>Marca Comercial</td><td>Classificação Fiscal</td><td>Tipo do Recipiente</td><td>Capacidade do Recipiente</td></tr>
+<tr><td>Vinho Branco Seco</td><td>Encosta da Serra</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Seco</td><td>Encosta da Serra</td><td>2204.21.00</td><td>não retornável</td><td>1.880 ml</td></tr>
+<tr><td>Vinho Branco Suave</td><td>Encosta da Serra</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Suave</td><td>Encosta da Serra</td><td>2204.21.00</td><td>não retornável</td><td>1.880 ml</td></tr>
+<tr><td>Vinho Tinto Suave</td><td>Encosta da Serra</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Suave</td><td>Encosta da Serra</td><td>2204.21.00</td><td>não retornável</td><td>1.880 ml</td></tr>
+<tr><td>Vinho Branco Seco Fino Moscato Giallo</td><td>Vinhos Megiolaro</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Seco Fino Riesling</td><td>Vinhos Megiolaro</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Assemblage</td><td>Vinhos Megiolaro</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Cabernet Sauvignon</td><td>Vinhos Megiolaro</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Merlot</td><td>Vinhos Megiolaro</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td colspan="5">Produtos produzidos e engarrafados sob encomenda por Courmayeur do Brasil Vinhos Ltda, CNPJ 88.999.230/0001-57</td></tr>
+<tr><td>Vinho Branco Espumante Natural Brut</td><td>Vinhos Megiolaro</td><td>2204.10.10</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Moscatel Espumante</td><td>Vinhos Megiolaro</td><td>2204.10.90</td><td>não retornável</td><td>750 ml</td></tr>
+</table>
 
 LUIZ WESCHENFELDER

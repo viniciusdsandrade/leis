@@ -25,7 +25,8 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Incluir no rol de empresas constantes do Anexo Único do Ato COTEPE/ICMS 07/10 , de 7 de abril de 2010, a empresa abaixo relacionada e sediada no Estado do Rio de Janeiro:
 
-<table><tr><td>      <p>               AIRSPEED    SERVIÇOS AERONÁUTICOS LTDA.             </p>      <p>               CNPJ:    00.175.545/0001-39             </p>      <p>               I.E.:    85.111.728             </p>      <p>               AV.    AYRTON SENNA, 2541 - RUA A                                  PRÉDIO    E-39             </p>      <p>               BARRA DA    TIJUCA                                             CEP: 22775-002             </p>      <p>               RIO DE    JANEIRO                                               ( RJ )             </p>     </td>               <td>      <p>               MANUTENÇÃO,    MODIFICAÇÕES E/OU REPAROS EM EQUIPAMENTOS DE RÁDIONAVEGAÇÃO E/OU COMUNICAÇÃO,    INSTRUMENTOS E ACESSÓRIOS DE AERONAVES; SERVIÇOS AERONÁUTICOS ESPECIALIZADOS    (CHE Nº 9412-02/DAC). IMPORTAÇÃO E COMERCIALIZAÇÃO DE PARTES, PEÇAS,    ACESSÓRIOS E COMPONENTES AERONÁUTICOS.             </p>      <p>               P.A.    068/CFA/2004.             </p>     </td>              </tr></table>
+| AIRSPEED SERVIÇOS AERONÁUTICOS LTDA.<br>CNPJ: 00.175.545/0001-39<br>I.E.: 85.111.728<br>AV. AYRTON SENNA, 2541 - RUA A PRÉDIO E-39<br>BARRA DA TIJUCA CEP: 22775-002<br>RIO DE JANEIRO ( RJ ) | MANUTENÇÃO, MODIFICAÇÕES E/OU REPAROS EM EQUIPAMENTOS DE RÁDIONAVEGAÇÃO E/OU COMUNICAÇÃO, INSTRUMENTOS E ACESSÓRIOS DE AERONAVES; SERVIÇOS AERONÁUTICOS ESPECIALIZADOS (CHE Nº 9412-02/DAC). IMPORTAÇÃO E COMERCIALIZAÇÃO DE PARTES, PEÇAS, ACESSÓRIOS E COMPONENTES AERONÁUTICOS.<br>P.A. 068/CFA/2004. |
+| --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

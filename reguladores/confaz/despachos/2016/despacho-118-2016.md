@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 118 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>DION ESTERFENE BARBOSA CIDRÃO 02274947333</p> </td> <td> <p> </p> <p>14.739.980/0001-53</p> <p> </p> </td> <td> <p>RUA ALFERES JOÃO CARA Nº 298 - BAIRRO: JOSE HOLANDA LIMA - CIDADE: TAUÁ – CE – CEP: 63.660-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DION ESTERFENE BARBOSA CIDRÃO 02274947333 | 14.739.980/0001-53 | RUA ALFERES JOÃO CARA Nº 298 - BAIRRO: JOSE HOLANDA LIMA - CIDADE: TAUÁ – CE – CEP: 63.660-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

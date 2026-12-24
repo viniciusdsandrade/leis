@@ -53,8 +53,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR DE CUSTEIO A SER INCORPORADO R$ ANO</p></td></tr><tr><td><p>311730</p></td><td><p>MG</p></td><td><p>Conceição das Alagoas</p></td><td><p>2777347</p></td><td><p>Municipal</p></td><td><p>16403</p></td><td><p>III</p></td><td><p>82.04 - HABILITAÇÃO/QUALIFICAÇÃO UPA 24H AMPLIADA - OPÇÃO III</p></td><td><p>R$ 1.200.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR DE CUSTEIO A SER INCORPORADO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 311730 | MG | Conceição das Alagoas | 2777347 | Municipal | 16403 | III | 82.04 - HABILITAÇÃO/QUALIFICAÇÃO UPA 24H AMPLIADA - OPÇÃO III | R$ 1.200.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR DE CUSTEIO A SER INCORPORADO R$ ANO</p></td></tr><tr><td><p>310020</p></td><td><p>MG</p></td><td><p>Abaeté</p></td><td><p>9389539</p></td><td><p>Municipal</p></td><td><p>32513</p></td><td><p>III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA - OPÇÃO III</p></td><td><p>R$ 840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR DE CUSTEIO A SER INCORPORADO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 310020 | MG | Abaeté | 9389539 | Municipal | 32513 | III | 82.01 - QUALIFICAÇÃO UPA 24H NOVA - OPÇÃO III | R$ 840.000,00 |

@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma, sendo esta, preferencialmente, reservada para pessoas can
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Fares Lippmann Trovão</p></td>      <td rowspan="1" colspan="1"><p>9,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Felipe César Kingeski</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Felipe Fares Lippmann Trovão | 9,70 |
+| 2º | Luiz Felipe César Kingeski | 8,51 |
 
 Lista de pessoas candidatas com deficiência:
 

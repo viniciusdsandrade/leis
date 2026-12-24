@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69629/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69629"
-sha256_texto: "2fee3576a38b2d549240459864879c2ef00f28e2cc4fb5739aa521b7a5d386e7"
+sha256_texto: "08e2006ecedfb22bc75605e58148ea1154d4a0dfc32fa2e76b9dd4b70dc67565"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 210, de 18 de novembro de 2015
@@ -27,7 +27,17 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 101
 
 “Art. 2~~º~~ O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Classificação  				Fiscal</p>  			</td>  			<td>  				<p>Tipo  				do Recipiente</p>  			</td>  			<td>  				<p>Capacidade  				do Recipiente</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Branco e Suco de Abacaxi</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>4.600  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Branco e Suco de Abacaxi</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>2.000  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Branco e Suco de Abacaxi</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>não  				retornável</p>  			</td>  			<td>  				<p>1.000  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Rosado e Suco de Morango</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>4.600  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Rosado e Suco de Morango</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>2.000  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Rosado e Suco de Morango</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>não  				retornável</p>  			</td>  			<td>  				<p>1.000  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Rosado e Suco de Pêssego</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>4.600  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Rosado e Suco de Pêssego</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>2.000  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				com Vinho Rosado e Suco de Pêssego</p>  			</td>  			<td>  				<p>Lovatel</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>não  				retornável</p>  			</td>  			<td>  				<p>1.000  				ml</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Cooler com Vinho Branco e Suco de Abacaxi | Lovatel | 2206.00.90 | retornável | 4.600 ml |
+| Cooler com Vinho Branco e Suco de Abacaxi | Lovatel | 2206.00.90 | retornável | 2.000 ml |
+| Cooler com Vinho Branco e Suco de Abacaxi | Lovatel | 2206.00.90 | não retornável | 1.000 ml |
+| Cooler com Vinho Rosado e Suco de Morango | Lovatel | 2206.00.90 | retornável | 4.600 ml |
+| Cooler com Vinho Rosado e Suco de Morango | Lovatel | 2206.00.90 | retornável | 2.000 ml |
+| Cooler com Vinho Rosado e Suco de Morango | Lovatel | 2206.00.90 | não retornável | 1.000 ml |
+| Cooler com Vinho Rosado e Suco de Pêssego | Lovatel | 2206.00.90 | retornável | 4.600 ml |
+| Cooler com Vinho Rosado e Suco de Pêssego | Lovatel | 2206.00.90 | retornável | 2.000 ml |
+| Cooler com Vinho Rosado e Suco de Pêssego | Lovatel | 2206.00.90 | não retornável | 1.000 ml |
 
 “
 

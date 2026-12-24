@@ -25,7 +25,12 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 5ª REGIÃO FISCAL, no uso das
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>Período Diário de Atendimento Presencial</p></td>      <td rowspan="1" colspan="1"><p>Horário de Funcionamento do Atendimento Presencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAC DRF/Salvador (BA)</p></td>      <td rowspan="1" colspan="1"><p>08 horas</p></td>      <td rowspan="1" colspan="1"><p>07 horas às 15 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAC ALF/Salvador (BA)</p></td>      <td rowspan="1" colspan="1"><p>06 horas</p></td>      <td rowspan="1" colspan="1"><p>09 horas às 12 horas</p><p>14 horas às 17 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IRF/Aeroporto Internacional de Salvador (BA)</p></td>      <td rowspan="1" colspan="1"><p>06 horas</p></td>      <td rowspan="1" colspan="1"><p>08:30 horas às 11:30 horas</p><p>13:30 horas às 16:30 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAC DRF/Aracaju (SE), CAC DRF/Feira de Santana (BA), CAC DRF/Vitória da Conquista (BA), IRF/Ilhéus (BA), IRF/Porto Seguro (BA), todas as Agências e Postos de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>04 horas</p></td>      <td rowspan="1" colspan="1"><p>08 horas às 12 horas"</p></td>     </tr>    </tbody>   </table>
+| Unidade de Atendimento | Período Diário de Atendimento Presencial | Horário de Funcionamento do Atendimento Presencial |
+| --- | --- | --- |
+| CAC DRF/Salvador (BA) | 08 horas | 07 horas às 15 horas |
+| CAC ALF/Salvador (BA) | 06 horas | 09 horas às 12 horas<br>14 horas às 17 horas |
+| IRF/Aeroporto Internacional de Salvador (BA) | 06 horas | 08:30 horas às 11:30 horas<br>13:30 horas às 16:30 horas |
+| CAC DRF/Aracaju (SE), CAC DRF/Feira de Santana (BA), CAC DRF/Vitória da Conquista (BA), IRF/Ilhéus (BA), IRF/Porto Seguro (BA), todas as Agências e Postos de Atendimento | 04 horas | 08 horas às 12 horas" |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

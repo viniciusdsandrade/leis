@@ -41,4 +41,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Valor mensal do repasse do custeio a ser suspenso</p></td></tr><tr><td><p>PI</p></td><td><p>Luís Correia</p></td><td><p>01 USB</p></td><td><p>2650908</p></td><td><p>R$ 13.125,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANO</p></td><td><p></p></td><td><p></p></td><td><p>R$ 13.125,00</p></td></tr></table>
+| UF | Município | Descrição | CNES | Valor mensal do repasse do custeio a ser suspenso |
+| --- | --- | --- | --- | --- |
+| PI | Luís Correia | 01 USB | 2650908 | R$ 13.125,00 |
+|  | TOTAL/ ANO |  |  | R$ 13.125,00 |

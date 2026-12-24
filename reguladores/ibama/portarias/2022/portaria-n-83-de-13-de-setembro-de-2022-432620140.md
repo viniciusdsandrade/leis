@@ -177,7 +177,67 @@ Tabela 1. Lista de fitofisionomias a ser incluída no formulário de caracteriza
 
 decorrente de supressão ilegal de vegetação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Floresta Ombrófila Densa (Floresta Amazônica ou Floresta Atlântica)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Floresta Ombrófila Aberta (Floresta-de-palmeiras ou Floresta-de-bambus)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Floresta Ombrófila Mista (Floresta de Araucária)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Floresta Estacional Sempre-Verde (Floresta Estacional Perenifólia)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Floresta Estacional Semidecidual (Floresta de Planalto)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Floresta Estacional Decidual (Mata Seca)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinarana (Caatinga da Amazônia, Caatinga-Gapó e Campina da Amazônia)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinarana Florestada (Caatinga da Amazônia e Caatinga-Gapó)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinarana Arborizada (Campinarana e Caatinga-Gapó)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinarana Arbustiva (Campina da Amazônia e Caatinga-Gapó)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinarana Gramíneo-Lenhosa (Campina da Amazônia)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cerrado Típico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cerradão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo Cerrado, Cerrado Ralo, Cerrado Típico e Cerrado Denso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo-Sujo-de-Cerrado, Cerrado-de-Pantanal, Campos-de-Murundus ou Covoal e Campo Rupestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo-Limpo-de-Cerrado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caatinga do Sertão Árido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campos de Roraima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chaco Mato-Grossense-do-Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parque de Espinilho da Barra do Rio Quaraí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campos do sul do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo Sujo ou Parkland</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo Limpo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema Edáfico de Primeira Ocupação (áreas das formações pioneiras)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetação com influência marinha (Restinga)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetação com influência fluviomarinha (Manguezal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetação com influência fluviomarinha (Campos Salinos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetação com influência fluvial (comunidades aluviais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras (abrir campo para livre descrição de informações)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema das Áreas sem Vegetação (dunas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema das Áreas sem Vegetação (afloramentos rochosos)</p></td>     </tr>    </tbody>   </table>
+Floresta Ombrófila Densa (Floresta Amazônica ou Floresta Atlântica)
+
+Floresta Ombrófila Aberta (Floresta-de-palmeiras ou Floresta-de-bambus)
+
+Floresta Ombrófila Mista (Floresta de Araucária)
+
+Floresta Estacional Sempre-Verde (Floresta Estacional Perenifólia)
+
+Floresta Estacional Semidecidual (Floresta de Planalto)
+
+Floresta Estacional Decidual (Mata Seca)
+
+Campinarana (Caatinga da Amazônia, Caatinga-Gapó e Campina da Amazônia)
+
+Campinarana Florestada (Caatinga da Amazônia e Caatinga-Gapó)
+
+Campinarana Arborizada (Campinarana e Caatinga-Gapó)
+
+Campinarana Arbustiva (Campina da Amazônia e Caatinga-Gapó)
+
+Campinarana Gramíneo-Lenhosa (Campina da Amazônia)
+
+Cerrado Típico
+
+Cerradão
+
+Campo Cerrado, Cerrado Ralo, Cerrado Típico e Cerrado Denso
+
+Campo-Sujo-de-Cerrado, Cerrado-de-Pantanal, Campos-de-Murundus ou Covoal e Campo Rupestre
+
+Campo-Limpo-de-Cerrado
+
+Caatinga do Sertão Árido
+
+Campos de Roraima
+
+Chaco Mato-Grossense-do-Sul
+
+Parque de Espinilho da Barra do Rio Quaraí
+
+Campos do sul do Brasil
+
+Campo Sujo ou Parkland
+
+Campo Limpo
+
+Sistema Edáfico de Primeira Ocupação (áreas das formações pioneiras)
+
+Vegetação com influência marinha (Restinga)
+
+Vegetação com influência fluviomarinha (Manguezal)
+
+Vegetação com influência fluviomarinha (Campos Salinos)
+
+Vegetação com influência fluvial (comunidades aluviais)
+
+Outras (abrir campo para livre descrição de informações)
+
+Sistema das Áreas sem Vegetação (dunas)
+
+Sistema das Áreas sem Vegetação (afloramentos rochosos)
 
 Fonte: Sintetizado de Manual Técnico da Vegetação Brasileira nº 1 - 2012.
 
@@ -403,13 +463,174 @@ FORMULÁRIO A
 
 Preencher preferencialmente em campo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>QUESITOS PARA CARACTERIZAÇÃO DA ÁREA ALTERADA/DEGRADADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESITOS</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Bioma</p></td>      <td rowspan="1" colspan="1"><p>◌ Amazônia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Caatinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Cerrado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Mata Atlântica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Pampa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Pantanal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Fitofisionomia da vegetação suprimida</p></td>      <td rowspan="1" colspan="1"><p>Opções conforme lista no item 4.2.2 deste POP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>* Item desejável, mas somente se a vegetação for identificada por um dos membros da equipe de fiscalização ou informação levantada pelo elemento "geo" da operação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Estágio sucessional da vegetação suprimida</p></td>      <td rowspan="1" colspan="1"><p>Descrever: __________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>* Item desejável, mas somente se a vegetação for identificada por um dos membros da equipe de fiscalização.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1. Forma de obtenção da informação acerca do estágio sucessional</p></td>      <td rowspan="1" colspan="1"><p>◌ Análise de imagens</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Vegetação limítrofe remanescente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Material lenhoso remanescente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Foi constatado corte ou queima de espécies declaradas por lei como imunes de corte?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1. Identificação das espécies imunes de corte para as quais se constatou o corte ou queima</p></td>      <td rowspan="1" colspan="1"><p>_________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Tipos de corpos hídricos e áreas úmidas na área</p></td>      <td rowspan="1" colspan="1"><p>◌ Nascentes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Trechos de cursos d’água (rios, igarapés, córregos, riachos, arroios, regatos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Lagos, lagoas naturais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Veredas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Áreas úmidas (pântanos, charcos etc.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Não houve constatação na área durante a vistoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.1. Dimensões estimadas dos corpos hídricos (diâmetro, largura ou área total, conforme o caso)</p></td>      <td rowspan="1" colspan="1"><p>_________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.2. Fonte das informações</p></td>      <td rowspan="1" colspan="1"><p>◌ Verificação em campo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Verificação por imagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Indique a proteção legal da área</p></td>      <td rowspan="1" colspan="1"><p>◌ Espaços especialmente protegidos (RL, APP, área de uso restrito, UC ou TI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Área passível de conversão para uso alternativo do solo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Há presença de reservatórios artificiais?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim (açude, represa, cacimba, barragem de captação etc.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.1. Dimensões estimadas dos reservatórios artificiais</p></td>      <td rowspan="1" colspan="1"><p>_________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Indique o tipo de exploração</p></td>      <td rowspan="1" colspan="1"><p>◌ Exploração seletiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Corte raso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Há presença ou indícios de equipamentos/maquinário no local?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Houve ocorrência de fogo recente ou indícios?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Há solo exposto na área?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Indique o tipo de alteração da camada superficial do solo</p></td>      <td rowspan="1" colspan="1"><p>◌ Preparo do solo com máquinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Aterro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Remoção de solo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Uso de correntão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Outros recursos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não houve alteração perceptível da camada superficial do solo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Houve destoca?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, constatada visualmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, constatada por indícios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Parcialmente (menor ou igual de 50%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Houve enleiramento?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, constatada visualmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Sim, constatada por indícios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Parcialmente (menor ou igual de 50%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Houve limpeza da área?</p></td>      <td rowspan="1" colspan="1"><p>◌ Arraste (siga para pergunta 16)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Uso de fogo para queima de biomassa<em>(siga pergunta 16)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não<em>(siga para pergunta 18)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>* Pode marcar mais de um item.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. Houve preparo físico do solo (subsolagem, aração e gradagem)?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, houve preparo<em>(siga para pergunta 17)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não, não houve preparo<em>(siga para pergunta 18)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar<em>(siga para pergunta 17)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. Há indícios de preparo químico do solo (correção de acidez, adubação química)?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, houve preparo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não, não houve preparo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. Indique o tipo de cobertura do solo com vegetação na área degradada/alterada no momento da ação fiscalizatória</p></td>      <td rowspan="1" colspan="1"><p>◌ Vegetação nativa alterada com presença predominante de espécies regenerantes nativas (capoeira, indivíduos arbóreo/arbustivos de forma espaçada, plântulas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Vegetação nativa degradada com presença predominante de espécies regenerantes nativas (capoeira, plântulas, estágio inicial de regeneração)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Presença de vegetação nativa regenerante conjuntamente à presença de espécies exóticas, inclusive invasoras (ex.: pasto sujo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Implantação de cultura agrícola, pastagem ou silvicultura em parte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(£ 50%) da área degradada/alterada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Implantação de cultura agrícola, pastagem ou silvicultura na maior parte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(&gt; 50%) da área degradada/alterada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>◌ Sem vegetação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19. Há processo erosivo na área?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim<em>(siga para pergunta 20)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não<em>(siga para pergunta 21)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível verificar<em>(siga para pergunta 21)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20. Indique os tipos de processos erosivos</p></td>      <td rowspan="1" colspan="1"><p>◌ Laminar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Ravinar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Voçoroca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Eólica (ex.: restinga)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não foi possível classificar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21. Há presença de animais de criação na área?</p></td>      <td rowspan="1" colspan="1"><p>◌ Criação extensiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Criação intensiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21.1. Indique os tipos de rebanho (pode marcar mais de 1 alternativa)</p></td>      <td rowspan="1" colspan="1"><p>◌ Bovino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Ovino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Caprino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Bubalino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Outros (especificar nas Informações Complementares)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22. Informações complementares da área alterada/degradada</p></td>      <td rowspan="1" colspan="1"><p>Informar outros aspectos verificados que considerar pertinentes à caracterização do dano, especialmente, relacionados à fauna, aos serviços ecossistêmicos impactados, às mudanças climáticas, e se trata-se de área incluída em mapeamento de áreas prioritárias para conservação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUESITOS PARA CARACTERIZAÇÃO DO ENTORNO DA ÁREA ALTERADA/DEGRADADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESITOS</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23. Há conectividade e fluxos da paisagem?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim, mais de 50% do perímetro limítrofe com fragmento de vegetação nativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Sim, menos de 50% do perímetro limítrofe com fragmento de vegetação nativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.1. Fonte das informações</p></td>      <td rowspan="1" colspan="1"><p>◌ Verificação em campo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Verificação por imagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24. Há ameaças externas, devido à presença ou proximidade da área degradada/alterada com: (pode marcar mais de 1 alternativa)</p></td>      <td rowspan="1" colspan="1"><p>◌ Áreas urbanas e loteamentos residenciais, industriais e de lazer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Ocorrência de invasões e de ocupações irregulares de terra (problemas fundiários) no entorno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Áreas com atividades agropecuárias (uso indiscriminado de queimadas, agrotóxicos etc.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Obras civis diversas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Rodovias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Estrada vicinal principal bem conservada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Potenciais alterações no ordenamento territorial local e regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Outras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.1. Especificar as "outras" ameaças externas, se for o caso</p></td>      <td rowspan="1" colspan="1"><p>_________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25. Informações complementares do entorno da área alterada/degradada</p></td>      <td rowspan="1" colspan="1"><p>_________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para o Formulário B)</em></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">QUESITOS PARA CARACTERIZAÇÃO DA ÁREA ALTERADA/DEGRADADA</td></tr>
+<tr><td>QUESITOS</td><td>DESCRIÇÃO</td></tr>
+<tr><td>1. Bioma</td><td>◌ Amazônia</td></tr>
+<tr><td></td><td>◌ Caatinga</td></tr>
+<tr><td></td><td>◌ Cerrado</td></tr>
+<tr><td></td><td>◌ Mata Atlântica</td></tr>
+<tr><td></td><td>◌ Pampa</td></tr>
+<tr><td></td><td>◌ Pantanal</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>2. Fitofisionomia da vegetação suprimida</td><td>Opções conforme lista no item 4.2.2 deste POP.</td></tr>
+<tr><td></td><td>* Item desejável, mas somente se a vegetação for identificada por um dos membros da equipe de fiscalização ou informação levantada pelo elemento "geo" da operação.</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>3. Estágio sucessional da vegetação suprimida</td><td>Descrever: __________________________________</td></tr>
+<tr><td></td><td>* Item desejável, mas somente se a vegetação for identificada por um dos membros da equipe de fiscalização.</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>3.1. Forma de obtenção da informação acerca do estágio sucessional</td><td>◌ Análise de imagens</td></tr>
+<tr><td></td><td>◌ Vegetação limítrofe remanescente</td></tr>
+<tr><td></td><td>◌ Material lenhoso remanescente</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>4. Foi constatado corte ou queima de espécies declaradas por lei como imunes de corte?</td><td>◌ Sim</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>4.1. Identificação das espécies imunes de corte para as quais se constatou o corte ou queima</td><td>_________________________________</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>5. Tipos de corpos hídricos e áreas úmidas na área</td><td>◌ Nascentes</td></tr>
+<tr><td></td><td>◌ Trechos de cursos d’água (rios, igarapés, córregos, riachos, arroios, regatos)</td></tr>
+<tr><td></td><td>◌ Lagos, lagoas naturais</td></tr>
+<tr><td></td><td>◌ Veredas</td></tr>
+<tr><td></td><td>◌ Áreas úmidas (pântanos, charcos etc.)</td></tr>
+<tr><td></td><td>◌ Não houve constatação na área durante a vistoria</td></tr>
+<tr><td></td><td>◌ Não foi possível verificar</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>5.1. Dimensões estimadas dos corpos hídricos (diâmetro, largura ou área total, conforme o caso)</td><td>_________________________________</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>5.2. Fonte das informações</td><td>◌ Verificação em campo</td></tr>
+<tr><td></td><td>◌ Verificação por imagem</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>6. Indique a proteção legal da área</td><td>◌ Espaços especialmente protegidos (RL, APP, área de uso restrito, UC ou TI)</td></tr>
+<tr><td></td><td>◌ Área passível de conversão para uso alternativo do solo</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>7. Há presença de reservatórios artificiais?</td><td>◌ Sim (açude, represa, cacimba, barragem de captação etc.)</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>7.1. Dimensões estimadas dos reservatórios artificiais</td><td>_________________________________</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>8. Indique o tipo de exploração</td><td>◌ Exploração seletiva</td></tr>
+<tr><td></td><td>◌ Corte raso</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>9. Há presença ou indícios de equipamentos/maquinário no local?</td><td>◌ Sim</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>10. Houve ocorrência de fogo recente ou indícios?</td><td>◌ Sim</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>◌ Não foi possível verificar</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>11. Há solo exposto na área?</td><td>◌ Sim</td></tr>
+<tr><td></td><td>◌ Sim, parcialmente</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>12. Indique o tipo de alteração da camada superficial do solo</td><td>◌ Preparo do solo com máquinas</td></tr>
+<tr><td></td><td>◌ Aterro</td></tr>
+<tr><td></td><td>◌ Remoção de solo</td></tr>
+<tr><td></td><td>◌ Uso de correntão</td></tr>
+<tr><td></td><td>◌ Outros recursos</td></tr>
+<tr><td></td><td>◌ Não houve alteração perceptível da camada superficial do solo</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>13. Houve destoca?</td><td>◌ Sim, constatada visualmente</td></tr>
+<tr><td></td><td>◌ Sim, constatada por indícios</td></tr>
+<tr><td></td><td>◌ Parcialmente (menor ou igual de 50%)</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>◌ Não foi possível verificar</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>14. Houve enleiramento?</td><td>◌ Sim, constatada visualmente</td></tr>
+<tr><td></td><td>◌ Sim, constatada por indícios</td></tr>
+<tr><td></td><td>◌ Parcialmente (menor ou igual de 50%)</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>◌ Não foi possível verificar</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>15. Houve limpeza da área?</td><td>◌ Arraste (siga para pergunta 16)</td></tr>
+<tr><td></td><td>◌ Uso de fogo para queima de biomassa<em>(siga pergunta 16)</em></td></tr>
+<tr><td></td><td>◌ Não<em>(siga para pergunta 18)</em></td></tr>
+<tr><td></td><td>* Pode marcar mais de um item.</td></tr>
+<tr><td>16. Houve preparo físico do solo (subsolagem, aração e gradagem)?</td><td>◌ Sim, houve preparo<em>(siga para pergunta 17)</em></td></tr>
+<tr><td></td><td>◌ Não, não houve preparo<em>(siga para pergunta 18)</em></td></tr>
+<tr><td></td><td>◌ Não foi possível verificar<em>(siga para pergunta 17)</em></td></tr>
+<tr><td>17. Há indícios de preparo químico do solo (correção de acidez, adubação química)?</td><td>◌ Sim, houve preparo</td></tr>
+<tr><td></td><td>◌ Não, não houve preparo</td></tr>
+<tr><td></td><td>◌ Não foi possível verificar</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>18. Indique o tipo de cobertura do solo com vegetação na área degradada/alterada no momento da ação fiscalizatória</td><td>◌ Vegetação nativa alterada com presença predominante de espécies regenerantes nativas (capoeira, indivíduos arbóreo/arbustivos de forma espaçada, plântulas)</td></tr>
+<tr><td></td><td>◌ Vegetação nativa degradada com presença predominante de espécies regenerantes nativas (capoeira, plântulas, estágio inicial de regeneração)</td></tr>
+<tr><td></td><td>◌ Presença de vegetação nativa regenerante conjuntamente à presença de espécies exóticas, inclusive invasoras (ex.: pasto sujo)</td></tr>
+<tr><td></td><td>◌ Implantação de cultura agrícola, pastagem ou silvicultura em parte</td></tr>
+<tr><td></td><td>(£ 50%) da área degradada/alterada</td></tr>
+<tr><td></td><td>◌ Implantação de cultura agrícola, pastagem ou silvicultura na maior parte</td></tr>
+<tr><td></td><td>(&gt; 50%) da área degradada/alterada</td></tr>
+<tr><td></td><td>◌ Sem vegetação</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>19. Há processo erosivo na área?</td><td>◌ Sim<em>(siga para pergunta 20)</em></td></tr>
+<tr><td></td><td>◌ Não<em>(siga para pergunta 21)</em></td></tr>
+<tr><td></td><td>◌ Não foi possível verificar<em>(siga para pergunta 21)</em></td></tr>
+<tr><td>20. Indique os tipos de processos erosivos</td><td>◌ Laminar</td></tr>
+<tr><td></td><td>◌ Ravinar</td></tr>
+<tr><td></td><td>◌ Voçoroca</td></tr>
+<tr><td></td><td>◌ Eólica (ex.: restinga)</td></tr>
+<tr><td></td><td>◌ Não foi possível classificar</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>21. Há presença de animais de criação na área?</td><td>◌ Criação extensiva</td></tr>
+<tr><td></td><td>◌ Criação intensiva</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>21.1. Indique os tipos de rebanho (pode marcar mais de 1 alternativa)</td><td>◌ Bovino</td></tr>
+<tr><td></td><td>◌ Ovino</td></tr>
+<tr><td></td><td>◌ Caprino</td></tr>
+<tr><td></td><td>◌ Bubalino</td></tr>
+<tr><td></td><td>◌ Outros (especificar nas Informações Complementares)</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>22. Informações complementares da área alterada/degradada</td><td>Informar outros aspectos verificados que considerar pertinentes à caracterização do dano, especialmente, relacionados à fauna, aos serviços ecossistêmicos impactados, às mudanças climáticas, e se trata-se de área incluída em mapeamento de áreas prioritárias para conservação.</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td colspan="2">QUESITOS PARA CARACTERIZAÇÃO DO ENTORNO DA ÁREA ALTERADA/DEGRADADA</td></tr>
+<tr><td>QUESITOS</td><td>DESCRIÇÃO</td></tr>
+<tr><td>23. Há conectividade e fluxos da paisagem?</td><td>◌ Sim, mais de 50% do perímetro limítrofe com fragmento de vegetação nativa</td></tr>
+<tr><td></td><td>◌ Sim, menos de 50% do perímetro limítrofe com fragmento de vegetação nativa</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>23.1. Fonte das informações</td><td>◌ Verificação em campo</td></tr>
+<tr><td></td><td>◌ Verificação por imagem</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>24. Há ameaças externas, devido à presença ou proximidade da área degradada/alterada com: (pode marcar mais de 1 alternativa)</td><td>◌ Áreas urbanas e loteamentos residenciais, industriais e de lazer</td></tr>
+<tr><td></td><td>◌ Ocorrência de invasões e de ocupações irregulares de terra (problemas fundiários) no entorno</td></tr>
+<tr><td></td><td>◌ Áreas com atividades agropecuárias (uso indiscriminado de queimadas, agrotóxicos etc.)</td></tr>
+<tr><td></td><td>◌ Obras civis diversas</td></tr>
+<tr><td></td><td>◌ Rodovias</td></tr>
+<tr><td></td><td>◌ Estrada vicinal principal bem conservada</td></tr>
+<tr><td></td><td>◌ Potenciais alterações no ordenamento territorial local e regional</td></tr>
+<tr><td></td><td>◌ Outras</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>24.1. Especificar as "outras" ameaças externas, se for o caso</td><td>_________________________________</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>25. Informações complementares do entorno da área alterada/degradada</td><td>_________________________________</td></tr>
+<tr><td></td><td><em>(siga para o Formulário B)</em></td></tr>
+</table>
 
 FORMULÁRIO B
 
 Preencher preferencialmente em escritório
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>QUESITOS PARA CARACTERIZAÇÃO DA ÁREA ALTERADA/DEGRADADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESITOS</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Tipo de imóvel onde está inserida a área fiscalizada</p></td>      <td rowspan="1" colspan="1"><p>◌ Público<em>(siga para pergunta 2)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌Privado<em>(siga para pergunta 3)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌Indeterminado<em>(siga para pergunta 3)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Domínio da área degradada/alterada</p></td>      <td rowspan="1" colspan="1"><p>◌ Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌Estadual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌Distrital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌Municipal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>(siga para próxima pergunta)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. O imóvel possui Cadastro Ambiental Rural (CAR)?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(siga para próxima pergunta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Houve supressão de vegetação em área de ocorrência de espécies ameaçadas de extinção, constantes em lista oficial?</p></td>      <td rowspan="1" colspan="1"><p>◌ Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>◌ Não identificado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">QUESITOS PARA CARACTERIZAÇÃO DA ÁREA ALTERADA/DEGRADADA</td></tr>
+<tr><td>QUESITOS</td><td>DESCRIÇÃO</td></tr>
+<tr><td>1. Tipo de imóvel onde está inserida a área fiscalizada</td><td>◌ Público<em>(siga para pergunta 2)</em></td></tr>
+<tr><td></td><td>◌Privado<em>(siga para pergunta 3)</em></td></tr>
+<tr><td></td><td>◌Indeterminado<em>(siga para pergunta 3)</em></td></tr>
+<tr><td>2. Domínio da área degradada/alterada</td><td>◌ Federal</td></tr>
+<tr><td></td><td>◌Estadual</td></tr>
+<tr><td></td><td>◌Distrital</td></tr>
+<tr><td></td><td>◌Municipal</td></tr>
+<tr><td></td><td><em>(siga para próxima pergunta)</em></td></tr>
+<tr><td>3. O imóvel possui Cadastro Ambiental Rural (CAR)?</td><td>◌ Sim</td></tr>
+<tr><td></td><td>◌Não</td></tr>
+<tr><td></td><td>(siga para próxima pergunta)</td></tr>
+<tr><td>4. Houve supressão de vegetação em área de ocorrência de espécies ameaçadas de extinção, constantes em lista oficial?</td><td>◌ Sim</td></tr>
+<tr><td></td><td>◌ Não</td></tr>
+<tr><td></td><td>◌ Não identificado</td></tr>
+</table>
 
 ## ANEXO II — DEFINIÇÕES E DETALHAMENTO DOS PARÂMETROS OU ASPECTOS VERIFICADORES
 

@@ -29,10 +29,20 @@ Considerando o disposto no Parecer de Força Executória nº 00243/2022/EATE-PES
 
 Artigo único. Homologar, ad referendum deste Conselho, o resultado final do Concurso Público de Provas e Títulos realizado para o cargo de Professor do Magistério Superior, Classe A, denominação Adjunto A, Nivel 1, para a área de Direito Privado, do Departamento de Direito (DEDIR) da Escola de Direito, Turismo e Museologia (EDTM), de que trata o Edital PROAD nº 24 (01), de 19 de março de 2018, publicado no Diário Oficial da União (DOU) em 20 de março de 2018, no qual foram aprovadas as seguintes candidatas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AMPLA CONCORRÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Fernandes Berlini</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>35,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renata Barbosa de Almeida</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>31,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liana Amin Lima da Silva</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>31,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carla Vasconcelos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>      <td rowspan="1" colspan="1"><p>31,06</p></td>     </tr>    </tbody>   </table>
+| AMPLA CONCORRÊNCIA |  |  |
+| --- | --- | --- |
+| Nome | Classificação | Nota final |
+| Luciana Fernandes Berlini | 1º | 35,40 |
+| Renata Barbosa de Almeida | 2º | 31,78 |
+| Liana Amin Lima da Silva | 3° | 31,31 |
+| Carla Vasconcelos Carvalho | 4° | 31,06 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CANDIDATOS QUE SE AUTODECLARARAM NEGROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+CANDIDATOS QUE SE AUTODECLARARAM NEGROS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CANDIDATOS COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+Não houve candidatos aprovados
+
+CANDIDATOS COM DEFICIÊNCIA
+
+Não houve candidatos aprovados
 
 Cláudia AParecida Marliére de Lima

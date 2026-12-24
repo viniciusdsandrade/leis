@@ -41,15 +41,105 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 2º** Ficam incluídos na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os procedimentos a seguir relacionados com os seus respectivos atributos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.80.002-9 - ENOXAPARINA SÓDICA 60 MG/0,6 ML SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Feminino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>9 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>60 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>D68.8 Outros defeitos especificados da coagulação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>I82.0 Síndrome de Budd-Chiari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>I82.1 Tromboflebite migratória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>I82.2 Embolia e trombose de veia cava</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>I82.3 Embolia e trombose de veia renal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>I82.8 Embolia e trombose de outras veias especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>O22.3 Flebotrombose profunda na gravidez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>O22.5 Trombose venosa cerebral na gravidez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica (Serviço de Farmácia).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.80.002-9 - ENOXAPARINA SÓDICA 60 MG/0,6 ML SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 62 |
+| Sexo | Feminino |
+| Idade Mínima | 9 anos |
+| Idade Máxima | 60 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | D68.8 Outros defeitos especificados da coagulação |
+|  | I82.0 Síndrome de Budd-Chiari |
+|  | I82.1 Tromboflebite migratória |
+|  | I82.2 Embolia e trombose de veia cava |
+|  | I82.3 Embolia e trombose de veia renal |
+|  | I82.8 Embolia e trombose de outras veias especificadas |
+|  | O22.3 Flebotrombose profunda na gravidez |
+|  | O22.5 Trombose venosa cerebral na gravidez |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica (Serviço de Farmácia). |
+| Atributo Complementar | 009 - Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.32.020-5 - ALENTUZUMABE 10 MG/ML SOLUÇÃO INJETÁVEL (FRASCO-AMPOLA CONTENDO 1,2 ML)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>18 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>G35 Esclerose Múltipla</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica (Serviço de Farmácia).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.32.020-5 - ALENTUZUMABE 10 MG/ML SOLUÇÃO INJETÁVEL (FRASCO-AMPOLA CONTENDO 1,2 ML) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 5 |
+| Sexo | Ambos |
+| Idade Mínima | 18 anos |
+| Idade Máxima | 130 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | G35 Esclerose Múltipla |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica (Serviço de Farmácia). |
+| Atributo Complementar | 009 - Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.38.013-5 - ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA) (BIOSSIMILAR B)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Este medicamento deverá ser indicado conforme critérios definidos no Protocolo Clínico e Diretrizes Terapêuticas vigente. Poderá ser registrada quantidade superior a 3 (três) seringas preenchidas no caso de doença de Crohn (CID-10:K50.0, K50.1, K50.8), uveítes não infecciosa (CID-10: H15.0, H20.1, H30.1, H30.2, H30.8), Psoríase (CID-10:L40.0, L40.1, L40.4, L40.8) e Hidradenite supurativa (CID-10: L73.2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>0 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>M05.0 Síndrome de Felty</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.1 Doença reumatóide do pulmão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.2 Vasculite reumatóide</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.3 Artrite reumatóide com comprometimento de outros órgãos e sistemas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.8 Outras artrites reumatóides soro-positivas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.0 Artrite reumatóide soro-negativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.8 Outras artrites reumatóides especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M07.0 Artropatia psoriásica interfalangiana distal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M07.2 Espondilite psoriásica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M07.3 Outras artropatias psoriásicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.0 Artrite reumatóide juvenil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.1 Espondilite ancilosante juvenil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.2 Artrite juvenil com início sistêmico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.3 Poliartrite juvenil (soro-negativa)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.4 Artrite juvenil pauciarticular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.8 Outras artrites juvenis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.9 Artrite juvenil não especificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M45 Espondilite ancilosante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M46.8 Outras espondilopatias inflamatórias especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>H15.0 Esclerite</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>H20.1 Iridociclite crônica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>H30.1 Inflamação corrorretiniana disseminada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>H30.2 Ciclite posterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>H30.8 Outras inflamações coriorretinianas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K50.0 Doença de Crohn do intestino delgado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K50.1 Doença de Crohn do intestino grosso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K50.8 Outra forma de doença de Crohn</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.0 Psoríase vulgar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.1 Psoríase pustulosa generalizada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.4 Psoríase gutata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.8 Outras formas de psoríase</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L73.2 Hidradenite supurativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica (Serviço de Farmácia).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.38.013-5 - ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA) (BIOSSIMILAR B) |
+| --- | --- |
+| Descrição | Este medicamento deverá ser indicado conforme critérios definidos no Protocolo Clínico e Diretrizes Terapêuticas vigente. Poderá ser registrada quantidade superior a 3 (três) seringas preenchidas no caso de doença de Crohn (CID-10:K50.0, K50.1, K50.8), uveítes não infecciosa (CID-10: H15.0, H20.1, H30.1, H30.2, H30.8), Psoríase (CID-10:L40.0, L40.1, L40.4, L40.8) e Hidradenite supurativa (CID-10: L73.2) |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 7 |
+| Sexo | Ambos |
+| Idade Mínima | 0 anos |
+| Idade Máxima | 130 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | M05.0 Síndrome de Felty |
+|  | M05.1 Doença reumatóide do pulmão |
+|  | M05.2 Vasculite reumatóide |
+|  | M05.3 Artrite reumatóide com comprometimento de outros órgãos e sistemas |
+|  | M05.8 Outras artrites reumatóides soro-positivas |
+|  | M06.0 Artrite reumatóide soro-negativa |
+|  | M06.8 Outras artrites reumatóides especificadas |
+|  | M07.0 Artropatia psoriásica interfalangiana distal |
+|  | M07.2 Espondilite psoriásica |
+|  | M07.3 Outras artropatias psoriásicas |
+|  | M08.0 Artrite reumatóide juvenil |
+|  | M08.1 Espondilite ancilosante juvenil |
+|  | M08.2 Artrite juvenil com início sistêmico |
+|  | M08.3 Poliartrite juvenil (soro-negativa) |
+|  | M08.4 Artrite juvenil pauciarticular |
+|  | M08.8 Outras artrites juvenis |
+|  | M08.9 Artrite juvenil não especificada |
+|  | M45 Espondilite ancilosante |
+|  | M46.8 Outras espondilopatias inflamatórias especificadas |
+|  | H15.0 Esclerite |
+|  | H20.1 Iridociclite crônica |
+|  | H30.1 Inflamação corrorretiniana disseminada |
+|  | H30.2 Ciclite posterior |
+|  | H30.8 Outras inflamações coriorretinianas |
+|  | K50.0 Doença de Crohn do intestino delgado |
+|  | K50.1 Doença de Crohn do intestino grosso |
+|  | K50.8 Outra forma de doença de Crohn |
+|  | L40.0 Psoríase vulgar |
+|  | L40.1 Psoríase pustulosa generalizada |
+|  | L40.4 Psoríase gutata |
+|  | L40.8 Outras formas de psoríase |
+|  | L73.2 Hidradenite supurativa |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica (Serviço de Farmácia). |
+| Atributo Complementar | 009 - Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 3º** Ficam alterados na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os atributos dos procedimentos, conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.24.005-8</p></td>      <td rowspan="1" colspan="1"><p>ALFAVELAGLICERASE 400 U INJETAVEL (POR FRASCO AMPOLA)</p></td>      <td rowspan="1" colspan="1"><p>Alterar a Quantidade máxima para: 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.38.011-9</p></td>      <td rowspan="1" colspan="1"><p>(INFLIXIMABE 10 MG /ML INJETÁVEL(POR FRASCO-AMPOLA COM 10 ML) (BIOSSIMILAR A)</p></td>      <td rowspan="1" colspan="1"><p>Alterar nome do procedimento para: INFLIXIMABE 10 MG /ML INJETÁVEL (POR FRASCO-AMPOLA COM 10 ML) (BIOSSIMILAR A)</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 06.04.24.005-8 | ALFAVELAGLICERASE 400 U INJETAVEL (POR FRASCO AMPOLA) | Alterar a Quantidade máxima para: 30 |
+| 06.04.38.011-9 | (INFLIXIMABE 10 MG /ML INJETÁVEL(POR FRASCO-AMPOLA COM 10 ML) (BIOSSIMILAR A) | Alterar nome do procedimento para: INFLIXIMABE 10 MG /ML INJETÁVEL (POR FRASCO-AMPOLA COM 10 ML) (BIOSSIMILAR A) |
 
 **Art. 4º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informação em Saúde do Departamento de Regulação Assistencial e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), conforme disposições desta Portaria.
 

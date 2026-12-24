@@ -21,7 +21,13 @@ A Presidente do CONSELHO REGIONAL DE FARMÁCIA DO ESTADO DE MINAS GERAIS - CRF/M
 
 Artigo. 1º - Autorizar a imediata realização de Concurso Público para provimento dos seguintes cargos e vagas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Local de Atuação</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farmacêutico (a) Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>6 + Cadastro Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Sistema</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>1 + Cadastro Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Advogado (a)</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>Cadastro Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contador (a)</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>Cadastro Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>3 + Cadastro Reserva</p></td>     </tr>    </tbody>   </table>
+| Cargo | Local de Atuação | Vagas |
+| --- | --- | --- |
+| Farmacêutico (a) Fiscal | Minas Gerais | 6 + Cadastro Reserva |
+| Analista de Sistema | Belo Horizonte | 1 + Cadastro Reserva |
+| Advogado (a) | Belo Horizonte | Cadastro Reserva |
+| Contador (a) | Belo Horizonte | Cadastro Reserva |
+| Assistente Administrativo | Belo Horizonte | 3 + Cadastro Reserva |
 
 **Artigo 2º** Autorizar a imediata contratação de empresa e/ou instituição especializada para planejar, administrar e operacionalizar o concurso público.
 

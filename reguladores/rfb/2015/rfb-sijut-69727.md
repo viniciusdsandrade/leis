@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69727/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69727/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69727"
-sha256_texto: "32d185c2c8c02aed511d91b5788975f5e5828a74a81182412ffba617fe6d4926"
+sha256_texto: "99cbf5b57b535ce3eb04aec7476a05126c6271abb43ffd14ec04dee9fa5d6cc8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 159, de 20 de novembro de 2015
@@ -27,6 +27,12 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidades</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JW  				RED LABEL</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  			</td>  			<td>  				<p>158.472</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>WHITE  				HORSE</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  			</td>  			<td>  				<p>120.408</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>WHITE  				HORSE</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 500 ml, 40 GL, idade até 8 anos</p>  			</td>  			<td>  				<p>12.744</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GRAND  				OLD PARR</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  			</td>  			<td>  				<p>165.564</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JW  				GOLD RESERVE</p>  			</td>  			<td>  				<p>Caixas  				de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos</p>  			</td>  			<td>  				<p>14.742</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 158.472 |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 120.408 |
+| WHITE HORSE | Caixas de 12 garrafas de 500 ml, 40 GL, idade até 8 anos | 12.744 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 165.564 |
+| JW GOLD RESERVE | Caixas de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos | 14.742 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

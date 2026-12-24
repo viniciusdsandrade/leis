@@ -53,14 +53,27 @@ RICARDO BARROS
 
 Municípios com mudança de tipo de ESF para ESFR.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1300029</p></td><td><p>Alvarães</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303106</p></td><td><p>Nova Olinda do Norte</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1304005</p></td><td><p>Silves</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1300029 | Alvarães | 1 |
+| AM | 1303106 | Nova Olinda do Norte | 1 |
+| AM | 1304005 | Silves | 1 |
+| Total | - | 3 | 3 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>1300029</p></td><td><p>Alvarães</p></td><td><p>1</p></td><td><p>0000006866</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1303106</p></td><td><p>Nova Olinda do Norte</p></td><td><p>1</p></td><td><p>0000013196</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1304005</p></td><td><p>Silves</p></td><td><p>1</p></td><td><p>0000014486</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300029 | Alvarães | 1 | 0000006866 | 4 | 4 |
+| AM | 1303106 | Nova Olinda do Norte | 1 | 0000013196 | 3 | 2 |
+| AM | 1304005 | Silves | 1 | 0000014486 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde*</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1300029</p></td><td><p>Alvarães</p></td><td><p>1</p></td><td><p>0000006866</p></td><td><p>-</p></td><td><p>-</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1303106</p></td><td><p>Nova Olinda do Norte</p></td><td><p>1</p></td><td><p>0000013196</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1304005</p></td><td><p>Silves</p></td><td><p>1</p></td><td><p>0000014486</p></td><td><p>10*</p></td><td><p>1</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde\* | Microscopista | Auxiliar ou Técnico (Enfermagem) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300029 | Alvarães | 1 | 0000006866 | - | - | 11 | 1 | 2 |
+| AM | 1303106 | Nova Olinda do Norte | 1 | 0000013196 | - | - | 3 | - | 1 |
+| AM | 1304005 | Silves | 1 | 0000014486 | 10\* | 1 | 8 | - | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

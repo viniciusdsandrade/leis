@@ -51,4 +51,8 @@ Coordenador-Geral de Gestão de Cadastros e Benefícios Fiscais
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Meta estabelecida</p></td>      <td rowspan="1" colspan="1"><p>Resultado alcançado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preparo, análise, decisão e execução de processos de arrecadação, cobrança, cumprimento das obrigações acessórias e garantia do crédito tributário</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerir Direito Creditório de Contribuinte</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerir Cadastros Tributários e Aduaneiros</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,38</p></td>     </tr>    </tbody>   </table>
+| Atividades | Meta estabelecida | Resultado alcançado |
+| --- | --- | --- |
+| Preparo, análise, decisão e execução de processos de arrecadação, cobrança, cumprimento das obrigações acessórias e garantia do crédito tributário | 1,00 | 1,69 |
+| Gerir Direito Creditório de Contribuinte | 1,00 | 1,56 |
+| Gerir Cadastros Tributários e Aduaneiros | 1,00 | 1,38 |

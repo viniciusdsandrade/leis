@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1881/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1881/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1881"
-sha256_texto: "663568a6c4dd8c68a1eda200058a7113317cae46b37c5086066b6d2aa94cbf1b"
+sha256_texto: "7d629225addb063c992a436dc758e48f9391e5cdfa48b374f77de8cdb1518498"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 44, de 28 de maio de 1999
@@ -27,7 +27,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, e tendo em vista
 
 ---------------------------------------- CLASSES VALOR (R$) ---------------------------------------- I ............................ 33,44 II ........................... 36,48 III - maço ................... 42,56 III - rígido ................. 48,64 IV - maço .................... 54,72 IV - rígido .................. 60,80 ----------------------------------------
 
-<table>          <tbody>            <tr>              <td>                ----------------------------------------                    CLASSES                 VALOR (R$)                ----------------------------------------                I ............................ 33,44                II ........................... 36,48                III - maço ................... 42,56                III - rígido ................. 48,64                IV - maço .................... 54,72                IV - rígido .................. 60,80                ----------------------------------------              </td>            </tr>          </tbody>        </table>
+---------------------------------------- CLASSES VALOR (R$) ---------------------------------------- I ............................ 33,44 II ........................... 36,48 III - maço ................... 42,56 III - rígido ................. 48,64 IV - maço .................... 54,72 IV - rígido .................. 60,80 ----------------------------------------
 
 **Art. 2º** O disposto neste ato entra em vigor na data de sua publicação, produzindo efeitos em relação aos fatos geradores ocorridos a partir de 1º de junho de 1999.
 

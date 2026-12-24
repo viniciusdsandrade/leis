@@ -157,7 +157,33 @@ Gilson Gonçalves de Matos
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>FORMULÁRIO PADRÃO PARA PIT</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONCESSIONÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE INTERFERÊNCIA COM A FERROVIA1:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE PROJETO2:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS DO INTERESSADO</p><p>RAZÃO SOCIAL: CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO</p><p>QUILÔMETRO FERROVIÁRIO3: MUNICÍPIO/UF:</p><p>COORDENADA GEOGRÁFICAS4:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO TERMO / ACORDO CELEBRADO ENTRE AS PARTES:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS INFORMAÇÕES QUE JULGAR NECESSÁRIAS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA RESOLUÇÃO ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.</p><p>________________, ____de__________ __de ________</p><p>Assinatura do Responsável</p></td>     </tr>    </tbody>   </table>
+**FORMULÁRIO PADRÃO PARA PIT**
+
+CONCESSIONÁRIA:
+
+TIPO DE INTERFERÊNCIA COM A FERROVIA1:
+
+TIPO DE PROJETO2:
+
+DADOS DO INTERESSADO
+
+RAZÃO SOCIAL: CNPJ:
+
+DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO
+
+QUILÔMETRO FERROVIÁRIO3: MUNICÍPIO/UF:
+
+COORDENADA GEOGRÁFICAS4:
+
+Nº DO TERMO / ACORDO CELEBRADO ENTRE AS PARTES:
+
+OUTRAS INFORMAÇÕES QUE JULGAR NECESSÁRIAS:
+
+A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA RESOLUÇÃO ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_de\_\_\_\_\_\_\_\_\_\_ \_\_de \_\_\_\_\_\_\_\_
+
+Assinatura do Responsável
 
 1Tipo de interferência com a ferrovia (por exemplo: interferência paralela à via férrea (subterrânea, aérea ou em nível), travessia (superior, inferior ou em nível).
 
@@ -171,7 +197,19 @@ Gilson Gonçalves de Matos
 
 Formulário Padrão para PIC (projetos de vias férreas de pequeno porte, de obras de arte especiais, de instalações auxiliares e os projetos classificados como diversos):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>FORMULÁRIO PADRÃO PARA PIC</strong></p><p>Projetos de vias férreas de pequeno porte, de obras de arte especiais, de instalações auxiliares e os projetos classificados como diversos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONCESSIONÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TIPO DE PROJETO1:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO</p><p>QUILÔMETRO FERROVIÁRIO2: MUNICÍPIO/UF:</p><p>COORDENADA GEOGRÁFICAS3:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARACTERÍSTICAS PRINCIPAIS DOS ELEMENTOS QUE COMPÕE O SISTEMA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO: PLANTA SITUACIONAL / PROJETO GEOMÉTRICO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA RESOLUÇÃO ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.</p><p>________________, ____de__________ __de ________</p><p>Assinatura do Responsável</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>FORMULÁRIO PADRÃO PARA PIC</strong><br>Projetos de vias férreas de pequeno porte, de obras de arte especiais, de instalações auxiliares e os projetos classificados como diversos.</td></tr>
+<tr><td colspan="2">CONCESSIONÁRIA:</td></tr>
+<tr><td colspan="2">TIPO DE PROJETO1:</td></tr>
+<tr><td colspan="2">DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO<br>QUILÔMETRO FERROVIÁRIO2: MUNICÍPIO/UF:<br>COORDENADA GEOGRÁFICAS3:</td></tr>
+<tr><td colspan="2">CARACTERÍSTICAS PRINCIPAIS DOS ELEMENTOS QUE COMPÕE O SISTEMA:</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ANEXO: PLANTA SITUACIONAL / PROJETO GEOMÉTRICO</td><td></td></tr>
+<tr><td>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA RESOLUÇÃO ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.<br>________________, ____de__________ __de ________<br>Assinatura do Responsável</td><td></td></tr>
+</table>
 
 1Tipo de projeto (por exemplo: ampliação de pátio, remanejamento de AMV).
 
@@ -181,7 +219,15 @@ Formulário Padrão para PIC (projetos de vias férreas de pequeno porte, de obr
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>DOCUMENTAÇÃO SIMPLIFICADA</strong></p><p>Projeto de via férrea de médio porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONCESSIONÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TIPO DE PROJETO1:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO</p><p>QUILÔMETRO FERROVIÁRIO2: MUNICÍPIO/UF:</p><p>COORDENADA GEOGRÁFICAS3:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXOS:</p><p>1.Características Principais dos elementos que compõem o sistema;</p><p>2.Projeto Geométrico;</p><p>Projeto de Superestrutura Ferroviária;</p><p>Elementos de projeto para desapropriação, no caso da área do empreendimento exigir desapropriação, indicando os proprietários e apresentando seu custo estimado;</p><p>Cronograma de execução físico;</p><p>Anotação de responsabilidade técnica - ART dos técnicos responsáveis pelo projeto.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.</p><p>________________, ____de__________ __de ________</p><p>Assinatura do Responsável</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>DOCUMENTAÇÃO SIMPLIFICADA</strong><br>Projeto de via férrea de médio porte</td></tr>
+<tr><td colspan="2">CONCESSIONÁRIA:</td></tr>
+<tr><td colspan="2">TIPO DE PROJETO1:</td></tr>
+<tr><td colspan="2">DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO<br>QUILÔMETRO FERROVIÁRIO2: MUNICÍPIO/UF:<br>COORDENADA GEOGRÁFICAS3:</td></tr>
+<tr><td>ANEXOS:<br>1.Características Principais dos elementos que compõem o sistema;<br>2.Projeto Geométrico;<br>Projeto de Superestrutura Ferroviária;<br>Elementos de projeto para desapropriação, no caso da área do empreendimento exigir desapropriação, indicando os proprietários e apresentando seu custo estimado;<br>Cronograma de execução físico;<br>Anotação de responsabilidade técnica - ART dos técnicos responsáveis pelo projeto.</td><td></td></tr>
+<tr><td>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.<br>________________, ____de__________ __de ________<br>Assinatura do Responsável</td><td></td></tr>
+</table>
 
 1Tipo de projeto (por exemplo: construção de pátio, ramal, variante, alça, duplicação de linha férrea).
 
@@ -191,7 +237,18 @@ Formulário Padrão para PIC (projetos de vias férreas de pequeno porte, de obr
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>DOCUMENTAÇÃO ORDINÁRIA</strong></p><p>Projeto de via férrea de grande porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONCESSIONÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TIPO DE PROJETO1:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO</p><p>QUILÔMETRO FERROVIÁRIO2: MUNICÍPIO/UF:</p><p>COORDENADA GEOGRÁFICAS3:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXOS:</p><p>1. Sumário executivo do projeto, com a justificativa do empreendimento e características principais dos elementos que compõem o sistema;</p><p>2. Estudos Geotécnicos;</p><p>3. Projeto Geométrico com curvas de nível;</p><p>4. Projeto de Terraplenagem;</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Projeto de Drenagem;</p><p>6. Projeto de Infraestrutura Ferroviária;</p><p>7. Projeto de Superestrutura Ferroviária;</p><p>8. Projeto de Obras de Arte Especiais;</p><p>9. Projeto de Sinalização e Controle;</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Elementos de projeto para desapropriação, indicando os proprietários e apresentando seu custo estimado;</p><p>11. Estimativa detalhada dos custos;</p><p>12. Cronograma de execução físico-financeiro;</p><p>13. Licença Ambiental do empreendimento ou documento comprobatório de viabilidade ambiental;</p><p>14. Anotação de responsabilidade técnica - ART dos técnicos responsáveis pelo projeto.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA RESOLUÇÃO ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.</p><p>________________, ____de__________ __de ________</p><p>Assinatura do Responsável</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>DOCUMENTAÇÃO ORDINÁRIA</strong><br>Projeto de via férrea de grande porte</td></tr>
+<tr><td colspan="2">CONCESSIONÁRIA:</td></tr>
+<tr><td colspan="2">TIPO DE PROJETO1:</td></tr>
+<tr><td colspan="2">DADOS DA LOCALIZAÇÃO DO EMPREENDIMENTO<br>QUILÔMETRO FERROVIÁRIO2: MUNICÍPIO/UF:<br>COORDENADA GEOGRÁFICAS3:</td></tr>
+<tr><td>ANEXOS:<br>1. Sumário executivo do projeto, com a justificativa do empreendimento e características principais dos elementos que compõem o sistema;<br>2. Estudos Geotécnicos;<br>3. Projeto Geométrico com curvas de nível;<br>4. Projeto de Terraplenagem;</td><td></td></tr>
+<tr><td>5. Projeto de Drenagem;<br>6. Projeto de Infraestrutura Ferroviária;<br>7. Projeto de Superestrutura Ferroviária;<br>8. Projeto de Obras de Arte Especiais;<br>9. Projeto de Sinalização e Controle;</td><td></td></tr>
+<tr><td>10. Elementos de projeto para desapropriação, indicando os proprietários e apresentando seu custo estimado;<br>11. Estimativa detalhada dos custos;<br>12. Cronograma de execução físico-financeiro;<br>13. Licença Ambiental do empreendimento ou documento comprobatório de viabilidade ambiental;<br>14. Anotação de responsabilidade técnica - ART dos técnicos responsáveis pelo projeto.</td><td></td></tr>
+<tr><td>A CONCESSIONÁRIA declara QUE A CONCEPÇÃO DO PROJETO RESPONDE AFIRMATIVAMENTE A TODOS OS INCISOS DO ART. 18 DA RESOLUÇÃO ANTT Nº 5.956, DE 02 DE DEZEMBRO DE 2021, DESDE QUE APLICAVÉIS.<br>________________, ____de__________ __de ________<br>Assinatura do Responsável</td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 1Tipo de projeto (por exemplo: contorno ferroviário, novo trecho, ramal, variante ou duplicação de linha férrea)
 

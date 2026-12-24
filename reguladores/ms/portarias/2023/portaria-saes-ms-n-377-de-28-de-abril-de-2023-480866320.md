@@ -39,7 +39,9 @@ TRANSPLANTE DE PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 06 RS 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Renata Baú Dalrosso, cirurgiã geral e torácica, CRM 36697 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 06 RS 08
+
+XII - membro: Renata Baú Dalrosso, cirurgiã geral e torácica, CRM 36697 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

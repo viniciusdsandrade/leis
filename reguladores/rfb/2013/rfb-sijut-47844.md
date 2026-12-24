@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47844/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47844/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47844"
-sha256_texto: "c95e4e23c007cd4fa04494ee3715139455c957a59a9f7a6a99cf0bb98d3a6521"
+sha256_texto: "a4b7bebdce3e86918b6aea4fa1a52ea5a027e3ae0f62b24a090c72c5fcab1eac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 32, de 13 de novembro de 2013
@@ -25,6 +25,18 @@ O CHEFE SUBSTITUTO DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT -
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais:
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>EDSON LUIZ RODRIGUES DA    SILVA </p>    </td>    <td>    <p>099.371.609-10 </p>    </td>    <td>    <p>10940.720856/2013-61</p>    </td>   </tr>   <tr>    <td>    <p>JONAS BIANCATO </p>    </td>    <td>    <p>095.124.379-96 </p>    </td>    <td>    <p>10940.720932/2013-39</p>    </td>   </tr>   <tr>    <td>    <p>RAFAEL CORREA DUARTE </p>    </td>    <td>    <p>095.124.359-42 </p>    </td>    <td>    <p>10940.720933/2013-83</p>    </td>   </tr>   <tr>    <td>    <p>ALDEMIR JOSÉ DA SILVA </p>    </td>    <td>    <p>099.799.239-54 </p>    </td>    <td>    <p>10940.721072/2013-51</p>    </td>   </tr>   <tr>    <td>    <p>SILVINO MATOS SANTOS </p>    </td>    <td>    <p>098.629.409-80 </p>    </td>    <td>    <p>10940.720883/2013-34</p>    </td>   </tr>   <tr>    <td>    <p>LUVANOR WIESENHUTTER </p>    </td>    <td>    <p>099.602.519-77 </p>    </td>    <td>    <p>10940.721075/2013-94</p>    </td>   </tr>   <tr>    <td>    <p>LUVANOR WIESENHUTTER </p>    </td>    <td>    <p>097.195.139-00 </p>    </td>    <td>    <p>10940.721075/2013-94</p>    </td>   </tr>   <tr>    <td>    <p>LUVANOR WIESENHUTTER </p>    </td>    <td>    <p>099.301.459-31 </p>    </td>    <td>    <p>10940.721075/2013-94</p>    </td>   </tr>   <tr>    <td>    <p>LUVANOR WIESENHUTTER </p>    </td>    <td>    <p>096.094.999-29 </p>    </td>    <td>    <p>10940.721075/2013-94</p>    </td>   </tr>   <tr>    <td>    <p>MARCOS MOISÉS DE OLIVEIRA </p>    </td>    <td>    <p>099.801.169-00 </p>    </td>    <td>    <p>10940.721076/2013-39</p>    </td>   </tr>   <tr>    <td>    <p>VALDECIR CORDEIRO DOS SANTOS    </p>    </td>    <td>    <p>018.807.179-21 </p>    </td>    <td>    <p>10980.724689/2013-51 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| EDSON LUIZ RODRIGUES DA SILVA | 099.371.609-10 | 10940.720856/2013-61 |
+| JONAS BIANCATO | 095.124.379-96 | 10940.720932/2013-39 |
+| RAFAEL CORREA DUARTE | 095.124.359-42 | 10940.720933/2013-83 |
+| ALDEMIR JOSÉ DA SILVA | 099.799.239-54 | 10940.721072/2013-51 |
+| SILVINO MATOS SANTOS | 098.629.409-80 | 10940.720883/2013-34 |
+| LUVANOR WIESENHUTTER | 099.602.519-77 | 10940.721075/2013-94 |
+| LUVANOR WIESENHUTTER | 097.195.139-00 | 10940.721075/2013-94 |
+| LUVANOR WIESENHUTTER | 099.301.459-31 | 10940.721075/2013-94 |
+| LUVANOR WIESENHUTTER | 096.094.999-29 | 10940.721075/2013-94 |
+| MARCOS MOISÉS DE OLIVEIRA | 099.801.169-00 | 10940.721076/2013-39 |
+| VALDECIR CORDEIRO DOS SANTOS | 018.807.179-21 | 10980.724689/2013-51 |
 
 RUBEN EPITÁCIO BARROS DA SILVA

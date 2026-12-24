@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54998"
-sha256_texto: "8f5556286114c7665e10920425d13eee9d9bdb9e8b4f6b4bbaffeb7bafa96c22"
+sha256_texto: "59f1b5525b4a65c8c7356f45926232e8ce68288cd1c3c78ab7cb39bc6d1ea851"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 38, de 8 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Empresa  			- Nome Empresarial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.771.314/0001-70</p>  		</td>  		<td>  			<p>BARIRI  			INDUSTRIA E COMERCIO DE METAIS LTDA</p>  		</td>  	</tr>  </table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 64.771.314/0001-70 | BARIRI INDUSTRIA E COMERCIO DE METAIS LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Rifaina</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>1.276</p></td>      <td rowspan="1" colspan="1"><p>01/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011336/2021-88</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SP | Rifaina | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 1.276 | 01/04/2021 | 59051.011336/2021-88 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

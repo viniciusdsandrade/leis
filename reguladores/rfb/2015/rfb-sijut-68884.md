@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68884/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68884"
-sha256_texto: "ffb71240e2e5cb858213223d5530216d068e5cf7bf78a44c8918d5c070ae03c8"
+sha256_texto: "452a13d8eda8da27a0b29c40f5eeea309ce4aa6b1a7dcf03ee589867a8ec2873"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 38, de 27 de outubro de 2015
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Sorocaba/SP, no uso das atribuições
 
 Art. 1~~º~~ - Autorizado o fornecimento de 1.260 (um mil, duzentos e sessenta) unidades de selos de controle, para produto estrangeiro a ser selado no exterior, código da TIPI 2208.30.20, tipo Uísque, cor Amarelo, para o produto e quantidade abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO  PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			DE  CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			DE  UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> WHISKY  			WILD TURKEY RYE 101    			</p>  		</td>  		<td>  			<p>CAIXA  			CONTENDO 06 UNIDADES DE 1 L</p>  		</td>  		<td>  			<p> 210</p>  		</td>  		<td>  			<p> 1.260</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. DE CAIXAS | QUANT. DE UNIDADES |
+| --- | --- | --- | --- |
+| WHISKY WILD TURKEY RYE 101 | CAIXA CONTENDO 06 UNIDADES DE 1 L | 210 | 1.260 |
 
 Art. 2~~º~~ - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

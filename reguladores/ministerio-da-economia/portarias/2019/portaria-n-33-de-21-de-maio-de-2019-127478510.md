@@ -29,8 +29,40 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39250 - Agência Nacional de Transportes Terrestres - ANTT</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2126</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Infraestrutura</p></td><td><p>31.600.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 122</p></td><td><p>2126 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>15.800.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 218S</p></td><td><p>Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 218S 0001</p></td><td><p>Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>129</p></td><td><p>15.800.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>31.600.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>31.600.000</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39250 - Agência Nacional de Transportes Terrestres - ANTT |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2126 | Programa de Gestão e Manutenção do Ministério da Infraestrutura | 31.600.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 26 122 | 2126 20TP | Ativos Civis da União |  |  |  |  |  |  | 15.800.000 |
+| 26 122 | 2126 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 15.800.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 250 | 15.800.000 |
+| 26 122 | 2126 218S | Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC |  |  |  |  |  |  | 15.800.000 |
+| 26 122 | 2126 218S 0001 | Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC - Nacional |  |  |  |  |  |  | 15.800.000 |
+|  |  |  | F | 3 | 3 | 90 | 0 | 129 | 15.800.000 |
+| TOTAL - FISCAL | 31.600.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 31.600.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39250 - Agência Nacional de Transportes Terrestres - ANTT</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2126</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Infraestrutura</p></td><td><p>31.600.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 122</p></td><td><p>2126 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>129</p></td><td><p>15.800.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 218S</p></td><td><p>Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 218S 0001</p></td><td><p>Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>15.800.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>31.600.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>31.600.000</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39250 - Agência Nacional de Transportes Terrestres - ANTT |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2126 | Programa de Gestão e Manutenção do Ministério da Infraestrutura | 31.600.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 26 122 | 2126 20TP | Ativos Civis da União |  |  |  |  |  |  | 15.800.000 |
+| 26 122 | 2126 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 15.800.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 129 | 15.800.000 |
+| 26 122 | 2126 218S | Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC |  |  |  |  |  |  | 15.800.000 |
+| 26 122 | 2126 218S 0001 | Apoio ao Planejamento, Gerenciamento e Acompanhamento da Implementação dos Empreendimentos do PAC - Nacional |  |  |  |  |  |  | 15.800.000 |
+|  |  |  | F | 3 | 3 | 90 | 0 | 250 | 15.800.000 |
+| TOTAL - FISCAL | 31.600.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 31.600.000 |  |  |  |  |  |  |  |  |

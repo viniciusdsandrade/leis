@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70663/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70663/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70663"
-sha256_texto: "9b6ea77c2dfdb1a26a36538f2995e7fcf786e5da478b15e1fe6d1e036e332a1f"
+sha256_texto: "643b0c963ed2f0458b730dc7fffa6aa857ee4d24bc7840716a6c48c61bff0fa1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/SHA nº 3, de 16 de dezembro de 2015
@@ -25,7 +25,9 @@ O INSPETOR DA RECEITA FEDERAL DO BRASIL EM SANTA HELENA/PR, no uso da competênc
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CASSIANO  			PETERSON VIVIAN</p>  		</td>  		<td>  			<p>092.522.489-86</p>  		</td>  		<td>  			<p>10955.720064/2015-90</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| CASSIANO PETERSON VIVIAN | 092.522.489-86 | 10955.720064/2015-90 |
 
 **Art. 2º** Este Ato Declaratório Executivo entrará em vigor na data de sua publicação no Diário Oficial da União.
 

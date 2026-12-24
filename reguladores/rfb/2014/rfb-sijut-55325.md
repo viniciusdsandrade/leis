@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55325/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55325/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55325"
-sha256_texto: "756f9a48e2beab80924b26fe87724ef80c1f23a88b337936e5d89ffee7871897"
+sha256_texto: "1e87b557811bf441d2b880d4f5888e64adb6a59e64017e1ce875ba349e9b133e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 128, de 19 de agosto de 2014
@@ -27,7 +27,11 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 1.680 (mil seiscentos e oitenta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Cepas de Lunlunta S.A, localizado em Alzaga 7898 – La Puntilla, Lujan de Cuyo 5505, Mendoza , Argentina.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado Seco Fino Reserva Malbec</p>  		</td>  		<td>  			<p>Ala  			Negra Rose</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>1.320</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Gran Reserva Malbec</p>  		</td>  		<td>  			<p>Entre  			Amigos</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2009</p>  		</td>  		<td>  			<p>15,6%</p>  		</td>  		<td>  			<p>180</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Reserva Malbec</p>  		</td>  		<td>  			<p>Entre  			Amigos</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2009</p>  		</td>  		<td>  			<p>15,5%</p>  		</td>  		<td>  			<p>180</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Rosado Seco Fino Reserva Malbec | Ala Negra Rose | 750 ml | 2013 | 13,5% | 1.320 |
+| Vinho Tinto Seco Fino Gran Reserva Malbec | Entre Amigos | 750 ml | 2009 | 15,6% | 180 |
+| Vinho Tinto Seco Fino Reserva Malbec | Entre Amigos | 750 ml | 2009 | 15,5% | 180 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

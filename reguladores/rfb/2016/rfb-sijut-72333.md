@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72333/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72333/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72333"
-sha256_texto: "5ec2b2435615f90e77edd754bbbcb7b43bc016d94b5304525917d9893bca1294"
+sha256_texto: "18d8071038b055bf83b88f85cddc4c8b09af70d0e6f719e388b40d1edcb2d33b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 26, de 16 de março de 2016
@@ -37,4 +37,10 @@ Relação de Registro Especial de Bebidas cancelados no ADE 26, de 16 de março 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>RE  			10106/</p>  		</td>  		<td>  			<p>TIPO  			DE REGISTRO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p> NOME  			DA EMPRESA</p>  		</td>  		<td>  			<p>Nº  			DO ADE REVOGADO</p>  		</td>  		<td>  			<p>DATA  			DO ADE REVOGADO</p>  		</td>  		<td>  			<p>Nº  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120</p>  		</td>  		<td>  			<p>Importador</p>  		</td>  		<td>  			<p>06.169.286/0001-10</p>  		</td>  		<td>  			<p>Makonys  			Importação Exportação Ltda</p>  		</td>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>10  			de fevereiro de 2011</p>  		</td>  		<td>  			<p>11020.000044/2011-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>123</p>  		</td>  		<td>  			<p>Importador  			  			</p>  		</td>  		<td>  			<p>89.831.788/0001-91</p>  		</td>  		<td>  			<p>Vinícola  			Geisse Ltda</p>  		</td>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>10  			de fevereiro de 2011</p>  		</td>  		<td>  			<p>11020.003762/2010-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>149</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>07.020.792/0001-05</p>  		</td>  		<td>  			<p>Vina  			do Lago Industria Vinícola Ltda - ME</p>  		</td>  		<td>  			<p>71</p>  		</td>  		<td>  			<p>18  			de abril de 2011</p>  		</td>  		<td>  			<p>11020.002945/2010-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>417</p>  		</td>  		<td>  			<p>Importador</p>  		</td>  		<td>  			<p>15.803.934/0001-39</p>  		</td>  		<td>  			<p>Layoanny  			Importadora Ltda   			</p>  		</td>  		<td>  			<p>50</p>  		</td>  		<td>  			<p>25  			de fevereiro de 2013</p>  		</td>  		<td>  			<p>11020.720637/2013-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>431</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>08.402.775/0001-03</p>  		</td>  		<td>  			<p>Vinhos  			Casacorba Ltda. - ME</p>  		</td>  		<td>  			<p>82</p>  		</td>  		<td>  			<p>28  			de março de 2013</p>  		</td>  		<td>  			<p>11020.720819/2013-06</p>  		</td>  	</tr>  </table>
+| RE 10106/ | TIPO DE REGISTRO | CNPJ | NOME DA EMPRESA | Nº DO ADE REVOGADO | DATA DO ADE REVOGADO | Nº DO PROCESSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 120 | Importador | 06.169.286/0001-10 | Makonys Importação Exportação Ltda | 10 | 10 de fevereiro de 2011 | 11020.000044/2011-89 |
+| 123 | Importador | 89.831.788/0001-91 | Vinícola Geisse Ltda | 13 | 10 de fevereiro de 2011 | 11020.003762/2010-26 |
+| 149 | Engarrafador | 07.020.792/0001-05 | Vina do Lago Industria Vinícola Ltda - ME | 71 | 18 de abril de 2011 | 11020.002945/2010-24 |
+| 417 | Importador | 15.803.934/0001-39 | Layoanny Importadora Ltda | 50 | 25 de fevereiro de 2013 | 11020.720637/2013-27 |
+| 431 | Engarrafador | 08.402.775/0001-03 | Vinhos Casacorba Ltda. - ME | 82 | 28 de março de 2013 | 11020.720819/2013-06 |

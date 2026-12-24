@@ -27,7 +27,9 @@ PROTOCOLO
 
 **Cláusula primeira** O item 4 fica acrescido ao anexo único do Protocolo ICMS nº 22, de 31 de julho de 2020, com a seguinte redação:
 
-<table><tbody><tr><td> <p> </p> <p>ITEM</p> </td> <td> <p> </p> <p>EMPRESA</p> </td> <td> <p> </p> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p> </p> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Ferrovia Norte Sul S/A</p> </td> <td> <p>09.257.877/0003-07</p> </td> <td> <p>29.511.658-7</p> </td> <td> <p>Tocantins</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 4 | Ferrovia Norte Sul S/A | 09.257.877/0003-07 | 29.511.658-7 | Tocantins |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

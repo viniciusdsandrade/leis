@@ -27,7 +27,9 @@ Considerando o Capítulo IV, Seção III da Portaria de Consolidação nº 6/GM/
 
 **Art. 1º** Fica habilitado o Centro Especializado em Reabilitação - CER II a seguir descrito, para realizar serviços de reabilitação previstos na Portaria no Anexo VI da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPOSTA SAIPS</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DO INCENTIVO</p></td><td><p>MODALIDADE</p></td><td><p>CUSTEIO ANUAL</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>CNPJ DO FUNDO DE SAÚDE</p></td></tr><tr><td><p>PA</p></td><td><p>Barcarena</p></td><td><p>15434</p></td><td><p>Centro Especializado em Reabilitação - CER II</p></td><td><p> 5760569</p></td><td><p>Municipal</p></td><td><p>Centro Especializado em Reabilitação tipo II (82.23)</p></td><td><p>Centro Especializado em Reabilitação (CER) - modalidade física (22.08) e Centro Especializado em Reabilitação (CER) - modalidade intelectual (22.09)</p></td><td><p>R$ 1.680.000,00</p></td><td><p>R$ 140.000,00</p></td><td><p>12.710.978/0001-26</p></td></tr></table>
+| UF | MUNICÍPIO | PROPOSTA SAIPS | ESTABELECIMENTO | CNES | GESTÃO | TIPO DO INCENTIVO | MODALIDADE | CUSTEIO ANUAL | CUSTEIO MENSAL | CNPJ DO FUNDO DE SAÚDE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Barcarena | 15434 | Centro Especializado em Reabilitação - CER II | 5760569 | Municipal | Centro Especializado em Reabilitação tipo II (82.23) | Centro Especializado em Reabilitação (CER) - modalidade física (22.08) e Centro Especializado em Reabilitação (CER) - modalidade intelectual (22.09) | R$ 1.680.000,00 | R$ 140.000,00 | 12.710.978/0001-26 |
 
 **Art. 2º** Ficam estabelecidos recursos do Bloco da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar a serem incorporados ao Componente Limite Financeiro da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado do Pará e Município de Barcarena no montante anual de R$ 1.680.000,00(um milhão e seiscentos e oitenta mil reais).
 

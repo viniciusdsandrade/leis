@@ -25,33 +25,61 @@ CÓD 101 - ATIVIDADES TÉCNICAS DE COMPLEXIDADE INTELECTUAL - ADMINISTRAÇÃO, E
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Vinícius Mota Rezende</p></td>      <td rowspan="1" colspan="1"><p>***.876.111 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 9º | Vinícius Mota Rezende | \*\*\*.876.111 - \*\* |
 
 CÓD 102 - ATIVIDADES TÉCNICAS DE FORMAÇÃO ESPECÍFICA - NÍVEL INTERMEDIÁRIO - TÉCNICO EM ADMINISTRAÇÃO, CONTABILIDADE OU INFORMÁTICA
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46º</p></td>      <td rowspan="1" colspan="1"><p>Nelson Pereira de Almeida</p></td>      <td rowspan="1" colspan="1"><p>*** . 471.041 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 46º | Nelson Pereira de Almeida | \*\*\* . 471.041 - \*\* |
 
 CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO I
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>152º</p></td>      <td rowspan="1" colspan="1"><p>Camilla de Moura Alves</p></td>      <td rowspan="1" colspan="1"><p>*** . 121.301 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>153º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Soares Nunes de Almeida</p></td>      <td rowspan="1" colspan="1"><p>*** . 030.161 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>154º</p></td>      <td rowspan="1" colspan="1"><p>Douglas de Souza Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>*** . 848.927 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>155º</p></td>      <td rowspan="1" colspan="1"><p>Edilene Seles Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 857.875 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>156º</p></td>      <td rowspan="1" colspan="1"><p>Marina Cavalcante Barros Lopes</p></td>      <td rowspan="1" colspan="1"><p>*** . 298.791 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>157º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Cavalcante Siqueira Cabral</p></td>      <td rowspan="1" colspan="1"><p>*** . 320.481 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>158º</p></td>      <td rowspan="1" colspan="1"><p>Júlia Sampaio Velasquez</p></td>      <td rowspan="1" colspan="1"><p>*** . 628.677 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>159º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Do Amaral Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 918.751 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160º</p></td>      <td rowspan="1" colspan="1"><p>Kenji Nakakura Palmeira</p></td>      <td rowspan="1" colspan="1"><p>*** . 801.591 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 152º | Camilla de Moura Alves | \*\*\* . 121.301 - \*\* |
+| 153º | Amanda Soares Nunes de Almeida | \*\*\* . 030.161 - \*\* |
+| 154º | Douglas de Souza Rodrigues | \*\*\* . 848.927 - \*\* |
+| 155º | Edilene Seles Silva | \*\*\* . 857.875 - \*\* |
+| 156º | Marina Cavalcante Barros Lopes | \*\*\* . 298.791 - \*\* |
+| 157º | Gustavo Cavalcante Siqueira Cabral | \*\*\* . 320.481 - \*\* |
+| 158º | Júlia Sampaio Velasquez | \*\*\* . 628.677 - \*\* |
+| 159º | Rafael Do Amaral Silva | \*\*\* . 918.751 - \*\* |
+| 160º | Kenji Nakakura Palmeira | \*\*\* . 801.591 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31º</p></td>      <td rowspan="1" colspan="1"><p>Thaís Ramos Miguel</p></td>      <td rowspan="1" colspan="1"><p>*** . 043.997 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 31º | Thaís Ramos Miguel | \*\*\* . 043.997 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Leite Pereira De São José</p></td>      <td rowspan="1" colspan="1"><p>*** . 948.401 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>161º</p></td>      <td rowspan="1" colspan="1"><p>Davi Souza Santos Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>*** . 679.375 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>162º</p></td>      <td rowspan="1" colspan="1"><p>Thamires Pereira Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>*** . 251.721 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>163º</p></td>      <td rowspan="1" colspan="1"><p>Jefson Brandão Da Slva</p></td>      <td rowspan="1" colspan="1"><p>*** . 342.921 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>164º</p></td>      <td rowspan="1" colspan="1"><p>Christiane Souza Viana Najar</p></td>      <td rowspan="1" colspan="1"><p>*** . 305.421 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>165º</p></td>      <td rowspan="1" colspan="1"><p>Arthur Ferraz Catunda</p></td>      <td rowspan="1" colspan="1"><p>*** . 856.181 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>166º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Andrey Lopes Silverio</p></td>      <td rowspan="1" colspan="1"><p>*** . 547.701 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>167º</p></td>      <td rowspan="1" colspan="1"><p>Ari Henrique Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>*** . 672.908 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 160º | Gabriel Leite Pereira De São José | \*\*\* . 948.401 - \*\* |
+| 161º | Davi Souza Santos Ribeiro | \*\*\* . 679.375 - \*\* |
+| 162º | Thamires Pereira Pinheiro | \*\*\* . 251.721 - \*\* |
+| 163º | Jefson Brandão Da Slva | \*\*\* . 342.921 - \*\* |
+| 164º | Christiane Souza Viana Najar | \*\*\* . 305.421 - \*\* |
+| 165º | Arthur Ferraz Catunda | \*\*\* . 856.181 - \*\* |
+| 166º | Gabriel Andrey Lopes Silverio | \*\*\* . 547.701 - \*\* |
+| 167º | Ari Henrique Dos Santos | \*\*\* . 672.908 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Vinicius Bertunes Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>*** . 441.471 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30º</p></td>      <td rowspan="1" colspan="1"><p>Jadson De Carvalho Rocha</p></td>      <td rowspan="1" colspan="1"><p>*** . 137.791 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 29º | Marcos Vinicius Bertunes Rodrigues | \*\*\* . 441.471 - \*\* |
+| 30º | Jadson De Carvalho Rocha | \*\*\* . 137.791 - \*\* |
 
 **Art. 2º** Os candidatos convocados substituirão aqueles relacionados a seguir, pelo período remanescente da vaga, em razão da desistência da vaga ou por motivo de rescisão contratual:
 
@@ -59,33 +87,61 @@ CÓD 101 - ATIVIDADES TÉCNICAS DE COMPLEXIDADE INTELECTUAL - ADMINISTRAÇÃO, E
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Reginaldo de Moura Morais</p></td>      <td rowspan="1" colspan="1"><p>*** .535.344 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 2º | Reginaldo de Moura Morais | \*\*\* .535.344 - \*\* |
 
 CÓD 102 - ATIVIDADES TÉCNICAS DE FORMAÇÃO ESPECÍFICA - NÍVEL INTERMEDIÁRIO - TÉCNICO EM ADMINISTRAÇÃO, CONTABILIDADE OU INFORMÁTICA
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Vinicius Sobral Hagihara</p></td>      <td rowspan="1" colspan="1"><p>*** . 153.941 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 45º | Marcos Vinicius Sobral Hagihara | \*\*\* . 153.941 - \*\* |
 
 CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO I
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35º</p></td>      <td rowspan="1" colspan="1"><p>Renata Torres Lattaro Soares</p></td>      <td rowspan="1" colspan="1"><p>*** . 891.401 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Antonio Alves de Sousa</p></td>      <td rowspan="1" colspan="1"><p>*** . 923.221 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43º</p></td>      <td rowspan="1" colspan="1"><p>Kethlen Khristine do Prado Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 958.801 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100º</p></td>      <td rowspan="1" colspan="1"><p>Leilane Pereira Santos Soares</p></td>      <td rowspan="1" colspan="1"><p>*** . 912.251 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>133º</p></td>      <td rowspan="1" colspan="1"><p>Dayane Cristina Magalhães Lopes</p></td>      <td rowspan="1" colspan="1"><p>*** . 484.821 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>144º</p></td>      <td rowspan="1" colspan="1"><p>Agatha Camila Lopes de Sousa</p></td>      <td rowspan="1" colspan="1"><p>*** . 197.581 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>145º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Boniatti Rosa</p></td>      <td rowspan="1" colspan="1"><p>*** . 543.981 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>147º</p></td>      <td rowspan="1" colspan="1"><p>Luzia Alves Conrado</p></td>      <td rowspan="1" colspan="1"><p>*** . 795.796 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>148º</p></td>      <td rowspan="1" colspan="1"><p>Rachel Salustiano Adjuto Botelho</p></td>      <td rowspan="1" colspan="1"><p>*** . 828.901 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 35º | Renata Torres Lattaro Soares | \*\*\* . 891.401 - \*\* |
+| 41º | Marcos Antonio Alves de Sousa | \*\*\* . 923.221 - \*\* |
+| 43º | Kethlen Khristine do Prado Silva | \*\*\* . 958.801 - \*\* |
+| 100º | Leilane Pereira Santos Soares | \*\*\* . 912.251 - \*\* |
+| 133º | Dayane Cristina Magalhães Lopes | \*\*\* . 484.821 - \*\* |
+| 144º | Agatha Camila Lopes de Sousa | \*\*\* . 197.581 - \*\* |
+| 145º | Matheus Boniatti Rosa | \*\*\* . 543.981 - \*\* |
+| 147º | Luzia Alves Conrado | \*\*\* . 795.796 - \*\* |
+| 148º | Rachel Salustiano Adjuto Botelho | \*\*\* . 828.901 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Marcello Henrique Elias Coelho</p></td>      <td rowspan="1" colspan="1"><p>*** . 331.693 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 17º | Marcello Henrique Elias Coelho | \*\*\* . 331.693 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43º</p></td>      <td rowspan="1" colspan="1"><p>Ygor Dias Alves</p></td>      <td rowspan="1" colspan="1"><p>*** . 076.121 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>137º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Fagunde Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 247.711 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139º</p></td>      <td rowspan="1" colspan="1"><p>Jamile Lobão Teixeira</p></td>      <td rowspan="1" colspan="1"><p>*** . 527.645 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>151º</p></td>      <td rowspan="1" colspan="1"><p>Raphael Ronan de Oliveira Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 107.161 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>152º</p></td>      <td rowspan="1" colspan="1"><p>Arlei Geovane Couto</p></td>      <td rowspan="1" colspan="1"><p>*** . 243.739 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>155º</p></td>      <td rowspan="1" colspan="1"><p>Haylla Sophia Oliveira Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>*** . 267.301 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>157º</p></td>      <td rowspan="1" colspan="1"><p>Josy de Souza Borges</p></td>      <td rowspan="1" colspan="1"><p>*** . 033.011 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>159º</p></td>      <td rowspan="1" colspan="1"><p>Thais Pontes Cardoso</p></td>      <td rowspan="1" colspan="1"><p>*** . 441.351 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 43º | Ygor Dias Alves | \*\*\* . 076.121 - \*\* |
+| 137º | Lucas Fagunde Silva | \*\*\* . 247.711 - \*\* |
+| 139º | Jamile Lobão Teixeira | \*\*\* . 527.645 - \*\* |
+| 151º | Raphael Ronan de Oliveira Silva | \*\*\* . 107.161 - \*\* |
+| 152º | Arlei Geovane Couto | \*\*\* . 243.739 - \*\* |
+| 155º | Haylla Sophia Oliveira Gonçalves | \*\*\* . 267.301 - \*\* |
+| 157º | Josy de Souza Borges | \*\*\* . 033.011 - \*\* |
+| 159º | Thais Pontes Cardoso | \*\*\* . 441.351 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>Vanessa Barbosa Ferreira</p></td>      <td rowspan="1" colspan="1"><p>*** . 576.251 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28º</p></td>      <td rowspan="1" colspan="1"><p>Sebastião Teixeira Franco</p></td>      <td rowspan="1" colspan="1"><p>*** . 916.951 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 16º | Vanessa Barbosa Ferreira | \*\*\* . 576.251 - \*\* |
+| 28º | Sebastião Teixeira Franco | \*\*\* . 916.951 - \*\* |
 
 **Art. 3º** Os candidatos convocados deverão entrar em contato com a Diretoria de Gestão de Pessoas, por meio do telefone (61) 2021-5243 ou do endereço eletrônico codef.cgcpq@mte.gov.br, para orientações acerca do agendamento de perícia médica e para assinatura do contrato.
 
@@ -103,4 +159,24 @@ FRANCISCO MACENA DA SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELAÇÃO DE EXAMES ADMISSIONAIS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hemograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lipidograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para LUES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para Chagas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triglicerídeos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urina: EAS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ureia, creatinina e ácido úrico;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transaminases (TGO e TGP);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raio X de tórax em PA e perfil;</p></td>     </tr>    </tbody>   </table>
+RELAÇÃO DE EXAMES ADMISSIONAIS:
+
+Hemograma completo;
+
+Lipidograma completo;
+
+Sorologia para LUES;
+
+Sorologia para Chagas;
+
+Glicose;
+
+Triglicerídeos;
+
+Urina: EAS;
+
+Ureia, creatinina e ácido úrico;
+
+Transaminases (TGO e TGP);
+
+Raio X de tórax em PA e perfil;

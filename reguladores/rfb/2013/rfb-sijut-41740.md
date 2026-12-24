@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41740/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41740/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41740"
-sha256_texto: "0de8a249095af96958d74d0e09a774b9e29f8fe3a6d7bd367328a02018c39862"
+sha256_texto: "79189a2b5a3f3d0b54733fb60934ca2e0a828aede74c34102ea6086d250f2899"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 142, de 3 de maio de 2013
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>CHRISTIANO CALDAS MOREIRA</p>    </td>    <td>    <p>026.212.847-01</p>    </td>    <td>    <p>10768.022552/98-56</p>    </td>   </tr>   <tr>    <td>    <p>LUCIA DA ROCHA OLIVEIRA</p>    </td>    <td>    <p>348.316.737-49</p>    </td>    <td>    <p>10768.004351/2007-56</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CHRISTIANO CALDAS MOREIRA | 026.212.847-01 | 10768.022552/98-56 |
+| LUCIA DA ROCHA OLIVEIRA | 348.316.737-49 | 10768.004351/2007-56 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>CHRISTIANO CALDAS MOREIRA</p>    </td>    <td>    <p>026.212.847-01</p>    </td>    <td>    <p>10074.722059/2012-94</p>    </td>   </tr>   <tr>    <td>    <p>LUCIA DA ROCHA OLIVEIRA</p>    </td>    <td>    <p>348.316.737-49</p>    </td>    <td>    <p>10074.721448/2012-01</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CHRISTIANO CALDAS MOREIRA | 026.212.847-01 | 10074.722059/2012-94 |
+| LUCIA DA ROCHA OLIVEIRA | 348.316.737-49 | 10074.721448/2012-01 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

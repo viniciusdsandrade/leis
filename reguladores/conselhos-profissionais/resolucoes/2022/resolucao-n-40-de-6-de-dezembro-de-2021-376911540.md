@@ -59,7 +59,8 @@ c) corresponsabilidade - quando a atividade técnica (obra e/ou serviço) é exe
 
 "Art. 1º.............................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>TÉCNICO EM CONTROLE AMBIENTAL</p></td>      <td rowspan="1" colspan="1"><p>art. 2º e 6º da Lei nº 5.524/1968 e arts. 3º, 6º, IV, "c", V, VI, "a", e 9º do Dec. 90.922/1985</p></td>     </tr>    </tbody>   </table>
+| 55 | TÉCNICO EM CONTROLE AMBIENTAL | art. 2º e 6º da Lei nº 5.524/1968 e arts. 3º, 6º, IV, "c", V, VI, "a", e 9º do Dec. 90.922/1985 |
+| --- | --- | --- |
 
 "
 

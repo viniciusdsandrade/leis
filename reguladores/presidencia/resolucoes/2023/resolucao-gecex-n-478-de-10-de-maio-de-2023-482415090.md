@@ -31,4 +31,6 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.10.00</p></td>      <td rowspan="1" colspan="1"><p>043</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8414.10.00 | 043 |

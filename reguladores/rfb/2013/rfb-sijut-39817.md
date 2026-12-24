@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39817/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39817/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39817"
-sha256_texto: "1c2b3ec1049a0f7163eaf7cdff9d65c31f387d4dfde3030e4620b8268f6611a3"
+sha256_texto: "fbf612c7d1db3753152509c2580a4d30d2151a77261f378dc9ff710123b40d97"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/URA nº 12, de 28 de fevereiro de 2013
@@ -25,11 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM URUGUAIANA, no uso da atribuição qu
 
 **Art. 1º** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.720713/2013-27</p>    </td>    <td>    <p>GISELE PACHECO MEDEIROS</p>    </td>    <td>    <p>007.368.900-92</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720713/2013-27 | GISELE PACHECO MEDEIROS | 007.368.900-92 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.001581/2007-24</p>    </td>    <td>    <p>GISELE PACHECO MEDEIROS</p>    </td>    <td>    <p>007.368.900-92</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.001581/2007-24 | GISELE PACHECO MEDEIROS | 007.368.900-92 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

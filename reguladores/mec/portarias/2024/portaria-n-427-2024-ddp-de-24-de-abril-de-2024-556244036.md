@@ -29,7 +29,12 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Renata Aragão da Silveira</p></td>      <td rowspan="1" colspan="1"><p>9,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daiane Quadros de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Eduarda Boing Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>8,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Mariane de Souza Ferreira</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Renata Aragão da Silveira | 9,26 |
+| 2º | Daiane Quadros de Oliveira | 8,70 |
+| 3º | Eduarda Boing Pinheiro | 8,45 |
+| 4º | Mariane de Souza Ferreira | 8,03 |
 
 Lista de pessoas candidatas com deficiência:
 

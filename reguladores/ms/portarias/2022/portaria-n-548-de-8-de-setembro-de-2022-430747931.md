@@ -45,13 +45,49 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 72 22 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Clínicas de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 87.020.517/0001-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2237601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Ramiro Barcelos, nº 2.350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 72 22 RS 02
+
+I - denominação: Hospital de Clínicas de Porto Alegre
+
+II - CNPJ: 87.020.517/0001-20
+
+III - CNES: 2237601
+
+IV - endereço: Rua Ramiro Barcelos, nº 2.350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde especializada a seguir identificada:
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 22 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - membro: Helena Ayako Sueno Goldani, gastroenterologista pediátrica, CRM 25317 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ariane Nadia Backes, cirurgiã geral e pediátrica, CRM 28113 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carlos Oscar Kieling, gastroenterologista pediátrico e hepatologista, CRM 19665 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Marina Rossato Adami, gastroenterologista pediátrica, CRM 29730 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Mario Henrique Mendes de Mattos Meine, cirurgião geral, CRM 22253 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Renata Rostirola Guedes, gastroenterologista pediátrica, CRM 31930 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Tomaz de Jesus Maria Grezzana Filho, cirurgião geral, CRM 21576 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Sandra Maria Goncalves Vieira, gastroenterologista pediátrica, CRM 18391 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Indara Mattei Dornelles, anestesiologista, CRM 38663 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Isabela Spido Sirtoli, anestesiologista, CRM 39499 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: João Henrique Zucco Viesi, anestesiologista, CRM 47335 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Larissa Schneider, anestesiologista, CRM 36487 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Nathália de Vargas Ethur, anestesiologista, CRM 39711 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 22 RS 02
+
+I - membro: Helena Ayako Sueno Goldani, gastroenterologista pediátrica, CRM 25317 - RS;
+
+II - membro: Ariane Nadia Backes, cirurgiã geral e pediátrica, CRM 28113 - RS;
+
+III - membro: Carlos Oscar Kieling, gastroenterologista pediátrico e hepatologista, CRM 19665 - RS;
+
+IV - membro: Marina Rossato Adami, gastroenterologista pediátrica, CRM 29730 - RS;
+
+V - membro: Mario Henrique Mendes de Mattos Meine, cirurgião geral, CRM 22253 - RS;
+
+VI - membro: Renata Rostirola Guedes, gastroenterologista pediátrica, CRM 31930 - RS;
+
+VII - membro: Tomaz de Jesus Maria Grezzana Filho, cirurgião geral, CRM 21576 - RS;
+
+VIII - membro: Sandra Maria Goncalves Vieira, gastroenterologista pediátrica, CRM 18391 - RS;
+
+IX - membro: Indara Mattei Dornelles, anestesiologista, CRM 38663 - RS;
+
+X - membro: Isabela Spido Sirtoli, anestesiologista, CRM 39499 - RS;
+
+XI - membro: João Henrique Zucco Viesi, anestesiologista, CRM 47335 - RS;
+
+XII - membro: Larissa Schneider, anestesiologista, CRM 36487 - RS;
+
+XIII - membro: Nathália de Vargas Ethur, anestesiologista, CRM 39711 - RS;
+
+XIV - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330 - RS.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

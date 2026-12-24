@@ -21,7 +21,9 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, o laboratório abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>209</p><p></p></td>      <td rowspan="1" colspan="1"><p>Barcha &amp;Barcha Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>0560248211</p></td>      <td rowspan="1" colspan="1"><p>Rua Imperial, 337 - Vila Imperial</p></td>      <td rowspan="1" colspan="1"><p>São José do Rio Preto/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>05.858.768/0001-14</p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- | --- |
+| 209 | Barcha &amp;Barcha Ltda. | 0560248211 | Rua Imperial, 337 - Vila Imperial | São José do Rio Preto/SP | 05.858.768/0001-14 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

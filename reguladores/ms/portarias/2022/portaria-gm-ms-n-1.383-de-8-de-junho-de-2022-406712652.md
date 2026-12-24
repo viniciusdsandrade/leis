@@ -59,4 +59,15 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 CADASTROS NACIONAIS DE ESTABELECIMENTOS DE SAÚDE (CNES) REFERENTES AOS POLOS DO PROGRAMA ACADEMIA DA SAÚDE, POR MUNICÍPIO, PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510480</p></td>      <td rowspan="1" colspan="1"><p>JACIARA</p></td>      <td rowspan="1" colspan="1"><p>9664807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250860</p></td>      <td rowspan="1" colspan="1"><p>LUCENA</p></td>      <td rowspan="1" colspan="1"><p>9216626</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>261618</p></td>      <td rowspan="1" colspan="1"><p>VERTENTE DO LÉRIO</p></td>      <td rowspan="1" colspan="1"><p>7433883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430642</p></td>      <td rowspan="1" colspan="1"><p>DOIS IRMÃOS DAS MISSÕES</p></td>      <td rowspan="1" colspan="1"><p>9899626</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280340</p></td>      <td rowspan="1" colspan="1"><p>JAPOATÃ</p></td>      <td rowspan="1" colspan="1"><p>9009000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355510</p></td>      <td rowspan="1" colspan="1"><p>TUPI PAULISTA</p></td>      <td rowspan="1" colspan="1"><p>9231781</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>171865</p></td>      <td rowspan="1" colspan="1"><p>RIO DA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>6898378</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>7 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>MT</td><td>510480</td><td>JACIARA</td><td>9664807</td></tr>
+<tr><td>PB</td><td>250860</td><td>LUCENA</td><td>9216626</td></tr>
+<tr><td>PE</td><td>261618</td><td>VERTENTE DO LÉRIO</td><td>7433883</td></tr>
+<tr><td>RS</td><td>430642</td><td>DOIS IRMÃOS DAS MISSÕES</td><td>9899626</td></tr>
+<tr><td>SE</td><td>280340</td><td>JAPOATÃ</td><td>9009000</td></tr>
+<tr><td>SP</td><td>355510</td><td>TUPI PAULISTA</td><td>9231781</td></tr>
+<tr><td>TO</td><td>171865</td><td>RIO DA CONCEIÇÃO</td><td>6898378</td></tr>
+<tr><td colspan="2">TOTAL</td><td>7 MUNICÍPIOS</td><td>7 POLOS</td></tr>
+</table>

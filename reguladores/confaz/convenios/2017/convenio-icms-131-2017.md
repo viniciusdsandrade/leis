@@ -31,7 +31,10 @@ I - itens 24.0 e 30.1 do Anexo XI:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>24.0.</p> </td> <td> <p>10.024.00</p> </td> <td> <p>6811</p> </td> <td> <p>Caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto, exceto os descritos no CEST 10.023.00</p> </td> </tr><tr><td> <p>30.1.</p> </td> <td> <p>10.030.01</p> </td> <td> <p>6907</p> </td> <td> <p>Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 24.0. | 10.024.00 | 6811 | Caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto, exceto os descritos no CEST 10.023.00 |
+| 30.1. | 10.030.01 | 6907 | Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00 |
 
 “;
 
@@ -39,7 +42,11 @@ II - os itens 87.0, 96.0 e 96.4 do Anexo XVIII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>87.0</p> </td> <td> <p>17.087.00</p> </td> <td> <p>0207<br> 0209<br> 0210.99.00<br> 1501</p> </td> <td> <p>Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02</p> </td> </tr><tr><td> <p>96.0</p> </td> <td> <p>17.096.00</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados nos CEST 17.096.04 e 17.096.05</p> </td> </tr><tr><td> <p>96.4</p> </td> <td> <p>17.096.04</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado e moído, em cápsulas, exceto os descritos no CEST 17.096.05</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 87.0 | 17.087.00 | 0207<br>0209<br>0210.99.00<br>1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02 |
+| 96.0 | 17.096.00 | 0901 | Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados nos CEST 17.096.04 e 17.096.05 |
+| 96.4 | 17.096.04 | 0901 | Café torrado e moído, em cápsulas, exceto os descritos no CEST 17.096.05 |
 
 “;
 
@@ -47,7 +54,9 @@ III - o item 13.0 do Anexo XXI:
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>20.013.00</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós, incluídos os compactos</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 13.0 | 20.013.00 | 3304.91.00 | Pós, incluídos os compactos |
 
 ".
 
@@ -55,7 +64,10 @@ III - o item 13.0 do Anexo XXI:
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>87.2</p> </td> <td> <p>17.087.02</p> </td> <td> <p>0207.1<br> 0207.2</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas</p> </td> </tr><tr><td> <p>96.5</p> </td> <td> <p>17.096.05</p> </td> <td> <p>0901</p> </td> <td> <p>Café descafeinado torrado e moído, em cápsulas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 87.2 | 17.087.02 | 0207.1<br>0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
+| 96.5 | 17.096.05 | 0901 | Café descafeinado torrado e moído, em cápsulas |
 
 ".
 
@@ -65,7 +77,10 @@ I - itens 24.0 e 30.1 do Anexo XI:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>24.0.</p> </td> <td> <p>10.024.00</p> </td> <td> <p>6811</p> </td> <td> <p>Caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto, exceto os descritos no CEST 10.023.00</p> </td> </tr><tr><td> <p>30.1.</p> </td> <td> <p>10.030.01</p> </td> <td> <p>6907</p> </td> <td> <p>Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 24.0. | 10.024.00 | 6811 | Caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto, exceto os descritos no CEST 10.023.00 |
+| 30.1. | 10.030.01 | 6907 | Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00 |
 
 “;
 
@@ -73,7 +88,11 @@ II - os itens 87.0, 96.0 e 96.4 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>87.0</p> </td> <td> <p>17.087.00</p> </td> <td> <p>0207<br> 0209<br> 0210.99.00<br> 1501</p> </td> <td> <p>Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02</p> </td> </tr><tr><td> <p>96.0</p> </td> <td> <p>17.096.00</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados nos CEST 17.096.04 e 17.096.05</p> </td> </tr><tr><td> <p>96.4</p> </td> <td> <p>17.096.04</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado e moído, em cápsulas, exceto os descritos no CEST 17.096.05</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 87.0 | 17.087.00 | 0207<br>0209<br>0210.99.00<br>1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02 |
+| 96.0 | 17.096.00 | 0901 | Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados nos CEST 17.096.04 e 17.096.05 |
+| 96.4 | 17.096.04 | 0901 | Café torrado e moído, em cápsulas, exceto os descritos no CEST 17.096.05 |
 
 “;
 
@@ -81,7 +100,9 @@ III - o item 13.0 do Anexo XIX:
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>20.013.00</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós, incluídos os compactos</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 13.0 | 20.013.00 | 3304.91.00 | Pós, incluídos os compactos |
 
 ".
 
@@ -89,7 +110,10 @@ III - o item 13.0 do Anexo XIX:
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>87.2</p> </td> <td> <p>17.087.02</p> </td> <td> <p>0207.1<br> 0207.2</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas</p> </td> </tr><tr><td> <p>96.5</p> </td> <td> <p>17.096.05</p> </td> <td> <p>0901</p> </td> <td> <p>Café descafeinado torrado e moído, em cápsulas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 87.2 | 17.087.02 | 0207.1<br>0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
+| 96.5 | 17.096.05 | 0901 | Café descafeinado torrado e moído, em cápsulas |
 
 ".
 
@@ -99,7 +123,9 @@ I - o item 19 do título CARNES E SUAS PREPARAÇÕES CONSTANTES DO ANEXO XVII:
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>17.087.00</p> </td> <td> <p>0207<br> 0209<br> 0210.99.00<br> 1501</p> </td> <td> <p>Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 19 | 17.087.00 | 0207<br>0209<br>0210.99.00<br>1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02 |
 
 ";
 
@@ -107,7 +133,9 @@ II - o item 7 do título TELHAS E OUTROS PRODUTOS CERÂMICOS PARA CONSTRUÇÃO C
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>10.030.01</p> </td> <td> <p>6907</p> </td> <td> <p>Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 7 | 10.030.01 | 6907 | Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00 |
 
 ".
 
@@ -115,7 +143,9 @@ II - o item 7 do título TELHAS E OUTROS PRODUTOS CERÂMICOS PARA CONSTRUÇÃO C
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>17.087.02</p> </td> <td> <p>0207.1<br> 0207.2</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 21 | 17.087.02 | 0207.1<br>0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
 
 ".
 

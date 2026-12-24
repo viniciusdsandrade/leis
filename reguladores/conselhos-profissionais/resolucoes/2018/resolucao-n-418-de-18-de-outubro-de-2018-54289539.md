@@ -25,7 +25,50 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA, no uso de suas
 
 **Art. 2º** - As Receitas serão realizadas e as Despesas executadas, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Conta</p></td><td><p>Especificação</p></td><td><p>Sub Parcela</p></td><td><p>Parcela</p></td><td><p>Total</p></td></tr><tr><td><p>6.2.1.</p></td><td><p>Receitas Correntes</p></td><td><p></p></td><td><p></p></td><td><p>13.500.000,00</p></td></tr><tr><td><p>6.2.1.1</p></td><td><p>Receitas de Contribuições</p></td><td><p></p></td><td><p>10.945.399,00</p></td><td><p></p></td></tr><tr><td><p>6.2.1.1.01</p></td><td><p>Anuidades</p></td><td><p>10.945.399,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.2</p></td><td><p>Exploração de Bens e Serviços</p></td><td><p></p></td><td><p>421.702,00</p></td><td><p></p></td></tr><tr><td><p>6.2.1.2.01</p></td><td><p>Exploração de Bens</p></td><td><p>35.179,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.2.02</p></td><td><p>Exploração de Serviços</p></td><td><p>386.523,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.3</p></td><td><p>Financeiras</p></td><td><p></p></td><td><p>1.139.274,00</p></td><td><p></p></td></tr><tr><td><p>6.2.1.3.02</p></td><td><p>Juros de Mora</p></td><td><p>460.586,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.3.03</p></td><td><p>Atualização Monetária</p></td><td><p>187.314,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.3.04</p></td><td><p>Multas e Encargos</p></td><td><p>59.374,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.3.05</p></td><td><p>Remuneração de Dep. Banc. e Aplic. Financ.</p></td><td><p>432.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.4</p></td><td><p>Transferências</p></td><td><p></p></td><td><p>169.567,00</p></td><td><p></p></td></tr><tr><td><p>6.2.1.4.01</p></td><td><p>Transferências</p></td><td><p>169.567,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.9</p></td><td><p>Outras Receitas Correntes</p></td><td><p></p></td><td><p>824.058,00</p></td><td><p></p></td></tr><tr><td><p>6.2.1.9.01</p></td><td><p>Multas</p></td><td><p>779.058,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.2.1.9.02</p></td><td><p>Indenizações e Restituições</p></td><td><p>45.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>TOTAL DAS RECEITAS</p></td><td><p>13.500.000,00</p></td></tr><tr><td><p>Conta</p></td><td><p>Especificação</p></td><td><p>Sub Parcela</p></td><td><p>Parcela</p></td><td><p>Total</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p></p></td><td></td><td><p>13.500.000,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p></p></td><td><p>6.350.374,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>6.350.374,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.2</p></td><td><p>Benefícios Assistenciais</p></td><td><p></p></td><td><p>25.000,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.2.01</p></td><td><p>Benefícios Assistenciais</p></td><td><p>25.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p></p></td><td><p>3.840.092,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>313.082,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>3.527.010,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p></p></td><td><p>177.000,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>Financeiras</p></td><td><p>177.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>Transferências Correntes</p></td><td><p></p></td><td><p>135.000,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>Transferências Correntes</p></td><td><p>135.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p></p></td><td><p>2.687.234,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Contributivas</p></td><td><p>2.687.234,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p></p></td><td><p>33.000,00</p></td><td><p></p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>33.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p></p></td><td></td><td><p>172.300,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p></p></td><td><p>172.300,00</p></td><td><p></p></td></tr><tr><td><p>6.3.2.1.01</p></td><td><p>Obras, Instalações e Reformas</p></td><td><p>40.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais permanentes</p></td><td><p>71.800,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.2.1.05</p></td><td><p>Intangível</p></td><td><p>60.500,00</p></td><td></td><td><p></p></td></tr><tr><td><p>6.3.3</p></td><td><p>Reserva de Contingência Orçamentária</p></td><td><p></p></td><td><p>80.000,00</p></td><td><p>80.000,00</p></td></tr><tr><td><p>6.3.3.1.01</p></td><td><p>Reserva de Contingência Orçamentária</p></td><td><p>80.000,00</p></td><td></td><td><p></p></td></tr><tr><td><p>TOTAL DAS DESPESAS</p></td><td><p>13.500.000,00</p></td></tr></table>
+| Conta | Especificação | Sub Parcela | Parcela | Total |
+| --- | --- | --- | --- | --- |
+| 6.2.1. | Receitas Correntes |  |  | 13.500.000,00 |
+| 6.2.1.1 | Receitas de Contribuições |  | 10.945.399,00 |  |
+| 6.2.1.1.01 | Anuidades | 10.945.399,00 |  |  |
+| 6.2.1.2 | Exploração de Bens e Serviços |  | 421.702,00 |  |
+| 6.2.1.2.01 | Exploração de Bens | 35.179,00 |  |  |
+| 6.2.1.2.02 | Exploração de Serviços | 386.523,00 |  |  |
+| 6.2.1.3 | Financeiras |  | 1.139.274,00 |  |
+| 6.2.1.3.02 | Juros de Mora | 460.586,00 |  |  |
+| 6.2.1.3.03 | Atualização Monetária | 187.314,00 |  |  |
+| 6.2.1.3.04 | Multas e Encargos | 59.374,00 |  |  |
+| 6.2.1.3.05 | Remuneração de Dep. Banc. e Aplic. Financ. | 432.000,00 |  |  |
+| 6.2.1.4 | Transferências |  | 169.567,00 |  |
+| 6.2.1.4.01 | Transferências | 169.567,00 |  |  |
+| 6.2.1.9 | Outras Receitas Correntes |  | 824.058,00 |  |
+| 6.2.1.9.01 | Multas | 779.058,00 |  |  |
+| 6.2.1.9.02 | Indenizações e Restituições | 45.000,00 |  |  |
+| TOTAL DAS RECEITAS | 13.500.000,00 |  |  |  |
+| Conta | Especificação | Sub Parcela | Parcela | Total |
+| 6.3.1 | Despesas Correntes |  |  | 13.500.000,00 |
+| 6.3.1.1 | Pessoal e Encargos |  | 6.350.374,00 |  |
+| 6.3.1.1.01 | Pessoal e Encargos | 6.350.374,00 |  |  |
+| 6.3.1.2 | Benefícios Assistenciais |  | 25.000,00 |  |
+| 6.3.1.2.01 | Benefícios Assistenciais | 25.000,00 |  |  |
+| 6.3.1.3 | Uso de Bens e Serviços |  | 3.840.092,00 |  |
+| 6.3.1.3.01 | Material de Consumo | 313.082,00 |  |  |
+| 6.3.1.3.02 | Serviços | 3.527.010,00 |  |  |
+| 6.3.1.4 | Financeiras |  | 177.000,00 |  |
+| 6.3.1.4.01 | Financeiras | 177.000,00 |  |  |
+| 6.3.1.5 | Transferências Correntes |  | 135.000,00 |  |
+| 6.3.1.5.01 | Transferências Correntes | 135.000,00 |  |  |
+| 6.3.1.6 | Tributárias e Contributivas |  | 2.687.234,00 |  |
+| 6.3.1.6.01 | Tributárias e Contributivas | 2.687.234,00 |  |  |
+| 6.3.1.9 | Outras Despesas Correntes |  | 33.000,00 |  |
+| 6.3.1.9.01 | Outras Despesas Correntes | 33.000,00 |  |  |
+| 6.3.2 | Despesas de Capital |  |  | 172.300,00 |
+| 6.3.2.1 | Investimentos |  | 172.300,00 |  |
+| 6.3.2.1.01 | Obras, Instalações e Reformas | 40.000,00 |  |  |
+| 6.3.2.1.03 | Equipamentos e Materiais permanentes | 71.800,00 |  |  |
+| 6.3.2.1.05 | Intangível | 60.500,00 |  |  |
+| 6.3.3 | Reserva de Contingência Orçamentária |  | 80.000,00 | 80.000,00 |
+| 6.3.3.1.01 | Reserva de Contingência Orçamentária | 80.000,00 |  |  |
+| TOTAL DAS DESPESAS | 13.500.000,00 |  |  |  |
 
 Art. 3ª - Fica o Presidente do CRCSC autorizado a abrir Crédito Adicional Suplementar até o limite de 30% (trinta por cento) da despesa fixada, sendo indispensável a indicação das fontes de recursos.
 

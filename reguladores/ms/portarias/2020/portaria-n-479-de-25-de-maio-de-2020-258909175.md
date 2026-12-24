@@ -37,7 +37,15 @@ PELE: 24.24
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 13 18 SP 17</p></td></tr><tr><td><p>X - membro: Ana Carolina Morais Fernandes, cirurgiã plástica, CRM 135513;</p></td></tr><tr><td><p>XI - membro: Cintia Trazzi Francischelli, cirurgiã plástica, CRM 135293;</p></td></tr><tr><td><p>XII - membro: Maria Carolina Sampaio Vidal de Andrade Coutinho, cirurgiã plástica, CRM 113491;</p></td></tr><tr><td><p>XIII - membro: Renan Victor Kumpel Schmidt Lima, cirurgião plástico, CRM 139418.</p></td></tr></table>
+Nº do SNT 1 13 18 SP 17
+
+X - membro: Ana Carolina Morais Fernandes, cirurgiã plástica, CRM 135513;
+
+XI - membro: Cintia Trazzi Francischelli, cirurgiã plástica, CRM 135293;
+
+XII - membro: Maria Carolina Sampaio Vidal de Andrade Coutinho, cirurgiã plástica, CRM 113491;
+
+XIII - membro: Renan Victor Kumpel Schmidt Lima, cirurgião plástico, CRM 139418.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

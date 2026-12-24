@@ -53,4 +53,13 @@ Secretário Especial do Programa de Parcerias de Investimentos Substituto
 
 ## ANEXO I — CRONOGRAMA DO PROJETO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cronograma do Projeto Projeto</strong></p></td>      <td rowspan="1" colspan="1"><p>Finalização Estudos</p></td>      <td rowspan="1" colspan="1"><p>Estimativa Leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUC59</p></td>      <td rowspan="1" colspan="1"><p>1º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>1º tri 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITG03</p></td>      <td rowspan="1" colspan="1"><p>1º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>3º tri 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IMB05</p></td>      <td rowspan="1" colspan="1"><p>1º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>4º tri 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SSD09</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>4º tri 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>STS10</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>1º tri 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAR15</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAR09</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAR14</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2021</p></td>      <td rowspan="1" colspan="1"><p>2º tri 2022</p></td>     </tr>    </tbody>   </table>
+| **Cronograma do Projeto Projeto** | Finalização Estudos | Estimativa Leilão |
+| --- | --- | --- |
+| MUC59 | 1º tri 2021 | 1º tri 2022 |
+| ITG03 | 1º tri 2021 | 3º tri 2021 |
+| IMB05 | 1º tri 2021 | 4º tri 2021 |
+| SSD09 | 2º tri 2021 | 4º tri 2021 |
+| STS10 | 2º tri 2021 | 1º tri 2022 |
+| PAR15 | 2º tri 2021 | 2º tri 2022 |
+| PAR09 | 2º tri 2021 | 2º tri 2022 |
+| PAR14 | 2º tri 2021 | 2º tri 2022 |

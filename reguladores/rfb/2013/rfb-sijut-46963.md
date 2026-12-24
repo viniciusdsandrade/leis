@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46963/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46963/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46963"
-sha256_texto: "e5b00a8569854d4188a1bb61656641974b35f036dace4da88526460ab2536bc6"
+sha256_texto: "16f5fcc058bc942f7ae120dc844dc69c91c61caf59fc7a2f96b7496679e1d6cd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 218, de 15 de outubro de 2013
@@ -25,7 +25,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 1.387.050 (um milhão trezentos e oitenta e sete mil e cinqüenta) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>13.860</p>    </td>    <td>    <p>1.155</p>    </td>    <td>    <p>Buchanan´s</p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>1.080</p>    </td>    <td>    <p>180</p>    </td>    <td>    <p>Johnnie    Walker Blue Label</p>    </td>    <td>    <p>Uísque    escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>3.750</p>    </td>    <td>    <p>625</p>    </td>    <td>    <p>Johnnie    Walker Platinum</p>    </td>    <td>    <p>Uísque    escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>828.000</p>    </td>    <td>    <p>69.000</p>    </td>    <td>    <p>Johnnie    Walker Red Label</p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>360</p>    </td>    <td>    <p>30</p>    </td>    <td>    <p>Johnnie    Walker Swing</p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 750 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>13.560</p>    </td>    <td>    <p>1.130</p>    </td>    <td>    <p>Logan    deluxe </p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 1000 ml 40 GL idade 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>164.880</p>    </td>    <td>    <p>13.740</p>    </td>    <td>    <p>Grand Old    Parr </p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>12.600</p>    </td>    <td>    <p>1.050</p>    </td>    <td>    <p>VAT 69</p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>342.240</p>    </td>    <td>    <p>28.520</p>    </td>    <td>    <p>White    Horse</p>    </td>    <td>    <p>Uísque    escocês fino velho em caixas de 12 garrafas de 1000 ml 40 GL idade até 8    anos.</p>    </td>   </tr>   <tr>    <td>    <p>6.720</p>    </td>    <td>    <p>560</p>    </td>    <td>    <p>Cardhu</p>    </td>    <td>    <p>Uísque    escocês em caixas de 12 garrafas de 1000 ml 40 GL Single Malt idade de 8 a 12    anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 13.860 | 1.155 | Buchanan´s | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 1.080 | 180 | Johnnie Walker Blue Label | Uísque escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de12 anos. |
+| 3.750 | 625 | Johnnie Walker Platinum | Uísque escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 828.000 | 69.000 | Johnnie Walker Red Label | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 360 | 30 | Johnnie Walker Swing | Uísque escocês em caixas de 12 garrafas de 750 ml 40 GL idade até 8 anos. |
+| 13.560 | 1.130 | Logan deluxe | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade 12 anos. |
+| 164.880 | 13.740 | Grand Old Parr | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 12.600 | 1.050 | VAT 69 | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 342.240 | 28.520 | White Horse | Uísque escocês fino velho em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 6.720 | 560 | Cardhu | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL Single Malt idade de 8 a 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

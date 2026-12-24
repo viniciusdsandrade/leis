@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64195/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64195/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64195"
-sha256_texto: "3a04cda447cedf466a0c10773c0983bce0b7041deb4e9cf70c6dda558ca1454b"
+sha256_texto: "8534469ef73443f23e912db8f85a85288ced31e7f29cf0ad53eff83b1e8bcdda"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 45, de 14 de maio de 2015
@@ -25,6 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por inexistência de fato conforme disposto no artigo 27, inciso II, da IN RFB nº 1.470/2014 e de acordo com o apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>H7  			ETIQUETAS LTDA - ME</p>  		</td>  		<td>  			<p>03.021.244/0001-49</p>  		</td>  		<td>  			<p>10980.722842/2013-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ECOBRAS  			EXPORTAÇÃO E IMPORTAÇÃO LTDA - ME</p>  		</td>  		<td>  			<p>05.004.024/0001-32</p>  		</td>  		<td>  			<p>10907.721304/2013-87</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| H7 ETIQUETAS LTDA - ME | 03.021.244/0001-49 | 10980.722842/2013-14 |
+| ECOBRAS EXPORTAÇÃO E IMPORTAÇÃO LTDA - ME | 05.004.024/0001-32 | 10907.721304/2013-87 |
 
 EDAIR RIBEIRO DA SILVA

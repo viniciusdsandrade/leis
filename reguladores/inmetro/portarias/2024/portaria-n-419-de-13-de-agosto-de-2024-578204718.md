@@ -27,7 +27,9 @@ Considerando o que consta nos processos Sei nº 0052600.008894/2021-53 e 0052600
 
 **Art. 1º** Tornar pública a concessão 01 (uma) bolsa, na modalidade Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 303, de 12 de julho de 2023, publicada no DOU de 27/07/2023, seção nº 01, página nº 11, por um período de 03 (três) meses, a contar de 01/08/2024, conforme quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edna Lopes Alves</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Edna Lopes Alves | DCT-4 100% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

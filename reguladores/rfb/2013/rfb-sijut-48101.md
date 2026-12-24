@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48101/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48101/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48101"
-sha256_texto: "f9451c9093b94c2d1486ba9bdf20bcc6258c19656e0ef588886ad9738c48dc4e"
+sha256_texto: "4d92b37cc3cd4c2b50f377be1b705531ac823dc7db407485d4070118aa1abb20"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 74, de 25 de novembro de 2013
@@ -31,4 +31,12 @@ HELDER SILVA NOBRE
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>AGUARDENTE YPIÓCA ORGÂNICA    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>AGUARDENTE SAPUPARA MEIOTA    OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>AGUARDENTE SAPUPARA MEIOTA    PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>CACHAÇA YPIÓCA BRASILIZAR    OURO 48 X 190ML (RECIPIENTE N A O - RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>CACHAÇA YPIÓCA BRASILIZAR    LATA PRATA 350ML (RECIPIENTE NAO - RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>CACHAÇA YPIOCA BRASILIZAR    PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>15.209.980/0001-04 </p>    </td>    <td>    <p>SMIRNOFF </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.60.00 </p>    </td>    <td>    <p>O </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 15.209.980/0001-04 | AGUARDENTE YPIÓCA ORGÂNICA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 15.209.980/0001-04 | AGUARDENTE SAPUPARA MEIOTA OURO (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | I |
+| 15.209.980/0001-04 | AGUARDENTE SAPUPARA MEIOTA PRATA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | H |
+| 15.209.980/0001-04 | CACHAÇA YPIÓCA BRASILIZAR OURO 48 X 190ML (RECIPIENTE N A O - RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | D |
+| 15.209.980/0001-04 | CACHAÇA YPIÓCA BRASILIZAR LATA PRATA 350ML (RECIPIENTE NAO - RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | C |
+| 15.209.980/0001-04 | CACHAÇA YPIOCA BRASILIZAR PRATA (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | C |
+| 15.209.980/0001-04 | SMIRNOFF | De 671ml até 1000ml | 2208.60.00 | O |

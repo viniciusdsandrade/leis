@@ -35,13 +35,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada - C
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito como Unidade de Assistência de Alta Complexidade em Neurocirurgia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL UNIVERSITÁRIO DE BRASÍLIA/BRASÍLIA/DF</p></td>      <td rowspan="1" colspan="1"><p>10510</p></td>      <td rowspan="1" colspan="1"><p>00.038.174/0006-58</p></td>      <td rowspan="1" colspan="1"><p>16.01</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Neurocirurgia</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| HOSPITAL UNIVERSITÁRIO DE BRASÍLIA/BRASÍLIA/DF | 10510 | 00.038.174/0006-58 | 16.01 | Unidade de Assistência de Alta Complexidade em Neurocirurgia |
 
 **Art. 2º** Fica excluído o código de habilitação 16.01 - Unidade de Assistência de Alta Complexidade em Neurocirurgia do estabelecimento acima citado.
 
 **Art. 3º** Fica habilitado o estabelecimento a seguir descrito como Unidade de Assistência de Alta Complexidade em Neurocirurgia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL DA CRIANÇA DE BRASÍLIA JOSÉ ALENCAR HCB/ BRASÍLIA / DF</p></td>      <td rowspan="1" colspan="1"><p>6876617</p></td>      <td rowspan="1" colspan="1"><p>00.394.700/0028-28</p></td>      <td rowspan="1" colspan="1"><p>16.01</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Neurocirurgia</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| HOSPITAL DA CRIANÇA DE BRASÍLIA JOSÉ ALENCAR HCB/ BRASÍLIA / DF | 6876617 | 00.394.700/0028-28 | 16.01 | Unidade de Assistência de Alta Complexidade em Neurocirurgia |
 
 Paragrafo único. O recurso para o custeio da habilitação constante do art. 3º já está alocado no Teto de Média e Alta Complexidade do Distrito Federal.
 

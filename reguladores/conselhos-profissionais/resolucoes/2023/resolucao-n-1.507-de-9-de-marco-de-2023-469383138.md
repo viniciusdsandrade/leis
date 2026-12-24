@@ -25,11 +25,23 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV - PI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.566.500,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.216.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.550.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.900.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.116.500,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.116.500,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>2.566.500,00</td><td>CORRENTES</td><td>2.216.500,00</td></tr>
+<tr><td>DE CAPITAL</td><td>1.550.000,00</td><td>DE CAPITAL</td><td>1.900.000,00</td></tr>
+<tr><td>TOTAL</td><td>4.116.500,00</td><td>TOTAL</td><td>4.116.500,00</td></tr>
+</table>
 
 II - 1ª Reformulação do CRMV - SC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>10.055.289,92</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>11.065.289,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.810.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>11.865.289,92</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>11.865.289,92</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>10.055.289,92</td><td>CORRENTES</td><td>11.065.289,92</td></tr>
+<tr><td>DE CAPITAL</td><td>1.810.000,00</td><td>DE CAPITAL</td><td>800.000,00</td></tr>
+<tr><td>TOTAL</td><td>11.865.289,92</td><td>TOTAL</td><td>11.865.289,92</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

@@ -27,6 +27,8 @@ I - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>C.G.M Informática Ltda - EPP</p> <p>Rua Bolívia, 1219, Sala 02, Centro</p> <p>Timbó/SC</p> <p>CEP: 89.120-000</p> </td> <td> <p>03.258.414/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0012020</p> <p>Nome: CGM PAF</p> <p>Versão: 4.2.000</p> <p>Código MD5: 53f44ddf5294fe3c1c1709f54cd323d1</p> <p>Data do término da análise: 16/01/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M Informática Ltda - EPP<br>Rua Bolívia, 1219, Sala 02, Centro<br>Timbó/SC<br>CEP: 89.120-000 | 03.258.414/0001-03 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0012020<br>Nome: CGM PAF<br>Versão: 4.2.000<br>Código MD5: 53f44ddf5294fe3c1c1709f54cd323d1<br>Data do término da análise: 16/01/2020 |
 
 BRUNO PESSANHA NEGRIS

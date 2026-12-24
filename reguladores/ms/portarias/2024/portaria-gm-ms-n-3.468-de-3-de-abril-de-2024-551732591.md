@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150360</p></td>      <td rowspan="1" colspan="1"><p>ITAITUBA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL PUBLICO DO TAPAJÓS ITAITUBA</p></td>      <td rowspan="1" colspan="1"><p>0179817</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>196009</p></td>      <td rowspan="1" colspan="1"><p>15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150360 | ITAITUBA | HOSPITAL REGIONAL PUBLICO DO TAPAJÓS ITAITUBA | 0179817 | ESTADUAL | 196009 | 15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |

@@ -29,7 +29,13 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA BOFF</p></td>      <td rowspan="1" colspan="1"><p>9,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO RUGONI DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>9,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ALINE RUSSO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ANA ELISA MILLAN</p></td>      <td rowspan="1" colspan="1"><p>8,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>MAIANDRA PAVANELLO DA ROSA</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | ANA PAULA BOFF | 9,04 |
+| 2º | GUSTAVO RUGONI DE SOUSA | 9,02 |
+| 3º | ALINE RUSSO DA SILVA | 8,89 |
+| 4º | ANA ELISA MILLAN | 8,74 |
+| 5º | MAIANDRA PAVANELLO DA ROSA | 8,56 |
 
 Lista de Pessoas com Deficiência:
 

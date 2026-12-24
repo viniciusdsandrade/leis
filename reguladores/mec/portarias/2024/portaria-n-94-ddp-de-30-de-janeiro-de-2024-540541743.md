@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE DA COSTA DE LORENZI</p></td>      <td rowspan="1" colspan="1"><p>8,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA DAMASCENO DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>7,85</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FELIPE DA COSTA DE LORENZI | 8,19 |
+| 2º | CAMILA DAMASCENO DE ANDRADE | 7,85 |
 
 Lista de Pessoas com Deficiência:
 

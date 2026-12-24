@@ -27,4 +27,6 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>ÁREA</p></td><td><p>SEGMENTO</p></td><td><p>NÍVEL</p></td></tr><tr><td><p>CRISTINA EUSTÁQUIA RIBEIRO</p></td><td><p>06307719605</p></td><td><p>Humanidades</p></td><td><p>Obras de Referência - Acervo Bibliográfico - Evento Literário - Ações de formação e capacitação - Eventos e ações de incentivo à leitura - Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações.</p></td><td><p>Nível II</p></td></tr></table>
+| NOME | CPF | ÁREA | SEGMENTO | NÍVEL |
+| --- | --- | --- | --- | --- |
+| CRISTINA EUSTÁQUIA RIBEIRO | 06307719605 | Humanidades | Obras de Referência - Acervo Bibliográfico - Evento Literário - Ações de formação e capacitação - Eventos e ações de incentivo à leitura - Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações. | Nível II |

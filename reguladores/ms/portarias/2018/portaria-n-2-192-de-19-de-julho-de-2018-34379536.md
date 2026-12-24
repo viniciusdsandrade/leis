@@ -39,4 +39,11 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>BA</p></td><td><p>292660</p></td><td><p>Ribeira do Pombal</p></td></tr><tr><td><p>MG</p></td><td><p>316870</p></td><td><p>Timóteo</p></td></tr><tr><td><p>PE</p></td><td><p>260400</p></td><td><p>Carpina</p></td></tr><tr><td><p>SP</p></td><td><p>350210</p></td><td><p>Andradina</p></td></tr><tr><td><p>SP</p></td><td><p>353180</p></td><td><p>Monte Mor</p></td></tr><tr><td><p>SP</p></td><td><p>353760</p></td><td><p>Peruíbe</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| BA | 292660 | Ribeira do Pombal |
+| MG | 316870 | Timóteo |
+| PE | 260400 | Carpina |
+| SP | 350210 | Andradina |
+| SP | 353180 | Monte Mor |
+| SP | 353760 | Peruíbe |

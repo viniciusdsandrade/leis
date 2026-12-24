@@ -27,4 +27,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>REINER CESAR SORIS ESTEVES</p></td><td><p>G0055889</p></td><td><p>5100295</p></td><td><p>25000.183238/2016-68</p></td></tr><tr><td><p>BRIZAILDA SILOT RAMIRES</p></td><td><p>G0055889</p></td><td><p>2901701</p></td><td><p>25000.070000/2014-10</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| REINER CESAR SORIS ESTEVES | G0055889 | 5100295 | 25000.183238/2016-68 |
+| BRIZAILDA SILOT RAMIRES | G0055889 | 2901701 | 25000.070000/2014-10 |

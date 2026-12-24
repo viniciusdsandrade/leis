@@ -23,7 +23,12 @@ O SECRETÁRIO-GERAL DO CONSELHO DA JUSTIÇA FEDERAL, no uso de suas atribuiçõe
 
 **Art. 1º** Estabelecer as datas das sessões ordinárias presenciais do Plenário do Conselho da Justiça Federal para o período de setembro a dezembro de 2024, da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Data das Sessões do CJF</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 9, às 14h30</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 14, às 14h30</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 25, às 14h30</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 9, às 14h30</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Mês | Data das Sessões do CJF | Local |
+| --- | --- | --- |
+| Setembro | Sessão ordinária presencial: dia 9, às 14h30 | CJF - Brasília/DF |
+| Outubro | Sessão ordinária presencial: dia 14, às 14h30 | CJF - Brasília/DF |
+| Novembro | Sessão ordinária presencial: dia 25, às 14h30 | CJF - Brasília/DF |
+| Dezembro | Sessão ordinária presencial: dia 9, às 14h30 | CJF - Brasília/DF |
 
 **Art. 2º** Os dias, horários e locais das sessões poderão ser alterados, caso haja necessidade.
 

@@ -41,7 +41,15 @@ TRANSPLANTE RENAL: 24.08
 
 ACRE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 24 AC 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: FUNDHACRE - Fundação Hospital Estadual do Acre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 63.602.940/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2001586</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: BR 364 Km 2, nº 2, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 24 AC 01
+
+I - denominação: FUNDHACRE - Fundação Hospital Estadual do Acre
+
+II - CNPJ: 63.602.940/0001-70
+
+III - CNES: 2001586
+
+IV - endereço: BR 364 Km 2, nº 2, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,21 @@ TRANSPLANTE RENAL: 24.08
 
 ACRE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 24 AC 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jarinne Camilo Landim Nasserala, nefrologista, CRM 1212-AC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ianna Lima Simão, nefrologista, CRM 1917-AC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Luciene Pereira de Oliveira, nefrologista, CRM 460-AC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Etore Andrade de Silva, urologista, CRM 1634-AC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Felipe Carlos de Souza Oliveira, urologista, CRM 1701;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Aloysio Íkaro Martins Coelho Costa, cirurgião do aparelho digestivo, CRM 2240-AC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Ney Ferreira de Souza Filho, anestesiologista, 1931-AC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 24 AC 01
+
+I - responsável técnico: Jarinne Camilo Landim Nasserala, nefrologista, CRM 1212-AC;
+
+II - membro: Ianna Lima Simão, nefrologista, CRM 1917-AC;
+
+III - membro: Luciene Pereira de Oliveira, nefrologista, CRM 460-AC;
+
+IV - membro: Etore Andrade de Silva, urologista, CRM 1634-AC;
+
+V - membro: Felipe Carlos de Souza Oliveira, urologista, CRM 1701;
+
+VI - membro: Aloysio Íkaro Martins Coelho Costa, cirurgião do aparelho digestivo, CRM 2240-AC;
+
+VII - membro: Ney Ferreira de Souza Filho, anestesiologista, 1931-AC.
 
 **Art. 3º** A autorização concedida por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terá validade de 4 (quatro) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

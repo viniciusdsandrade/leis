@@ -29,11 +29,17 @@ Considerando o constante dos autos do processo nº 25000.154626/2020-18, resolve
 
 Unimed Planalto Central RS - Cooperativa de Assistência à Saúde - ANS nº 362832
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubilar Martins de Souza</p></td>      <td rowspan="1" colspan="1"><p>343.279.910-15</p></td>      <td rowspan="1" colspan="1"><p>CRM - RS 12299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabriel Grzechoezinski Tolfo</p></td>      <td rowspan="1" colspan="1"><p>987.659.570-91</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 127192</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Rubilar Martins de Souza | 343.279.910-15 | CRM - RS 12299 |
+| Gabriel Grzechoezinski Tolfo | 987.659.570-91 | COREN - RS 127192 |
 
 Unimed Seguros Saúde - ANS nº 00.070.1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduardo Basso de Moraes</p></td>      <td rowspan="1" colspan="1"><p>082.061.248-02</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 146805</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diamantino Augusto Prada Junior</p></td>      <td rowspan="1" colspan="1"><p>086.839.468-86</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 51500</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Eduardo Basso de Moraes | 082.061.248-02 | CRM - SP 146805 |
+| Diamantino Augusto Prada Junior | 086.839.468-86 | CRM - SP 51500 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

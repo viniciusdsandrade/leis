@@ -21,7 +21,14 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** º Fica outorgada autorização a FUNDAÇÃO UNIVERSO, pessoa jurídica inscrita no CNPJ sob o nº 04.027.046/0001-55, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BELMONTE</p></td>      <td rowspan="1" colspan="1"><p>451</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BURITIRAMA</p></td>      <td rowspan="1" colspan="1"><p>322</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FORMOSA DO RIO PRETO</p></td>      <td rowspan="1" colspan="1"><p>243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>IBICARAÍ</p></td>      <td rowspan="1" colspan="1"><p>344</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SERRA DO RAMALHO</p></td>      <td rowspan="1" colspan="1"><p>225</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>TEOFILÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>501</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| BA | BELMONTE | 451 |
+| BA | BURITIRAMA | 322 |
+| BA | FORMOSA DO RIO PRETO | 243 |
+| BA | IBICARAÍ | 344 |
+| BA | SERRA DO RAMALHO | 225 |
+| BA | TEOFILÂNDIA | 501 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da FUNDAÇÃO UNIVERSO, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 04.027.046/0001-55, cuja outorga foi deferida por meio do Decreto s/n, de 29 de novembro de 2000, publicado no Diário Oficial da União de 30 de novembro de 2000, e ratificado por meio do Decreto Legislativo nº 21, de 2003, publicado no Diário Oficial de 14 de março de 2003, para execução do serviço no município de São Gonçalo, estado do Rio de Janeiro.
 

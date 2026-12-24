@@ -31,7 +31,18 @@ ANEXO VI À PORTARIA Nº 3.352/SIA, DE 30 DE OUTUBRO DE 2018.
 
 Processo de obtenção de anuência para execução de obra ou serviço de manutenção em aeródromo público
 
-<table><tr></tr><tr><td></td><td><p>Tipo de processo a ser solicitado</p></td></tr><tr><td><p>Documentação a ser entregue à ANAC</p></td><td><p>Anuência para execução de obra ou serviço de manutenção em aeródromo público¹</p></td><td><p>Alteração de Período em Obra ou Serviço de Manutenção2</p></td></tr><tr><td><p>1. Formulário Qualificação De Responsáveis3</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público3</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>3. Requerimento de Anuência para Obra ou Serviço de Manutenção3</p></td><td><p>X</p></td><td></td></tr><tr><td><p>4. Requerimento de Alteração de Período em Obra ou Serviço de Manutenção3</p></td><td></td><td><p>X</p></td></tr><tr><td><p>5. Conjunto AISO/PESO</p></td><td><p>X</p><p>se aplicável4</p></td><td></td></tr><tr><td><p>6. Parecer do COMAER</p></td><td><p>X</p><p>se aplicável5</p></td><td></td></tr><tr><td><p>7. Cópia da ART ou RRT de Execução e comprovante de pagamento junto ao respectivo conselho de classe6</p></td><td><p>X</p><p>se aplicável7</p></td><td></td></tr><tr><td><p>Dos Prazos</p></td><td></td><td></td></tr><tr><td><p>1. Prazo de análise, antecedência mínima8 para apresentação da documentação</p></td><td><p>109, 2010 ou 9011 dias</p></td><td><p>7 dias</p></td></tr></table>
+|  | Tipo de processo a ser solicitado |  |
+| --- | --- | --- |
+| Documentação a ser entregue à ANAC | Anuência para execução de obra ou serviço de manutenção em aeródromo público¹ | Alteração de Período em Obra ou Serviço de Manutenção2 |
+| 1. Formulário Qualificação De Responsáveis3 | X | X |
+| 2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público3 | X | X |
+| 3. Requerimento de Anuência para Obra ou Serviço de Manutenção3 | X |  |
+| 4. Requerimento de Alteração de Período em Obra ou Serviço de Manutenção3 |  | X |
+| 5. Conjunto AISO/PESO | X<br>se aplicável4 |  |
+| 6. Parecer do COMAER | X<br>se aplicável5 |  |
+| 7. Cópia da ART ou RRT de Execução e comprovante de pagamento junto ao respectivo conselho de classe6 | X<br>se aplicável7 |  |
+| Dos Prazos |  |  |
+| 1. Prazo de análise, antecedência mínima8 para apresentação da documentação | 109, 2010 ou 9011 dias | 7 dias |
 
 1Esse processo abrange: o processo de autorização prévia para modificação de características física de aeródromo público previsto na Resolução nº 158, de 13 de julho de 2010; o processo de aceitação de IOS previsto na seção 153.229 do RBAC nº 153; e a anuência para solicitação de divulgação de informação aeronáutica prevista no parágrafo 153.105(a)(4) do RBAC nº 153.
 

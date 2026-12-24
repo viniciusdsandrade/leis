@@ -85,13 +85,30 @@ A informação sobre o deferimento do pedido de priorização será encaminhada 
 
 1\. Identificação do projeto:
 
-<table><tr></tr><tr><td><p>Título do Projeto:</p></td><td><p></p></td></tr><tr><td><p>Empresa Proponente:</p></td><td><p></p></td></tr><tr><td><p>SALIC:</p></td><td><p></p></td></tr><tr><td><p>Chamada Pública FSA:</p></td><td><p></p></td></tr></table>
+Título do Projeto:
+
+Empresa Proponente:
+
+SALIC:
+
+Chamada Pública FSA:
 
 2\. Atendimento aos critérios econômicos de priorização de análise:
 
 (Para projetos de produção de obras audiovisuais deverão ser atendidos 2 (dois) dos critérios de I a IV.)
 
-<table><tr></tr><tr><td><p>Marcar X</p></td><td><p>Parâmetros</p></td><td><p>Anexar documento</p></td></tr><tr><td><p>I. maior potencial de viabilização econômica e financeira</p></td></tr><tr><td><p></p></td><td><p>contratos de patrocínio e investimento em valor equivalente a, no mínimo, 80% do orçamento dos itens financiáveis da parte brasileira do projeto, no caso da aprovação para captação de recursos incentivados</p></td><td><p>Anexar contratos e comprovantes</p></td></tr><tr><td><p></p></td><td><p>análise financeira realizada pela ANCINE, que comprove a captação de, no mínimo, 80% do orçamento dos itens financiáveis da parte brasileira do projeto, no caso dos demais atos relativos à projetos aprovados para captação de recursos incentivados.</p></td><td><p>Não se aplica</p></td></tr><tr><td><p>II. maior probabilidade de internacionalização</p></td></tr><tr><td><p></p></td><td><p>Reconhecimento Provisório de Coprodução Internacional - RPCI, emitido pela ANCINE nos termos da Instrução Normativa nº 106, de 24 de julho de 2012</p></td><td><p>Não se aplica</p></td></tr><tr><td><p>III. Impacto no desenvolvimento social e econômico nacional</p></td></tr><tr><td><p></p></td><td><p>comprovação do início do período de captação de sons e imagens ou da sua programação, em até 90 (noventa) dias do requerimento de análise prioritária;</p></td><td><p>Informar Data: ____/____/______</p></td></tr><tr><td><p></p></td><td><p>contratação do lançamento comercial da obra em mais de 50 (cinquenta) salas de exibição ou da sua veiculação em televisão aberta ou fechada, em até 90 (noventa) dias do requerimento de análise prioritária</p></td><td><p>Anexar contrato</p><p>Informar Data: ____/____/______</p></td></tr><tr><td><p>IV. Regionalização</p></td></tr><tr><td><p></p></td><td><p>Produtora brasileira sediada nas regiões Norte, Nordeste, Centro-Oeste e Sul, bem como nos estados de Minas Gerais e Espírito Santo, conforme registro no Sistema Ancine Digital - SAD.</p></td><td><p>UF:</p></td></tr></table>
+| Marcar X | Parâmetros | Anexar documento |
+| --- | --- | --- |
+| I. maior potencial de viabilização econômica e financeira |  |  |
+|  | contratos de patrocínio e investimento em valor equivalente a, no mínimo, 80% do orçamento dos itens financiáveis da parte brasileira do projeto, no caso da aprovação para captação de recursos incentivados | Anexar contratos e comprovantes |
+|  | análise financeira realizada pela ANCINE, que comprove a captação de, no mínimo, 80% do orçamento dos itens financiáveis da parte brasileira do projeto, no caso dos demais atos relativos à projetos aprovados para captação de recursos incentivados. | Não se aplica |
+| II. maior probabilidade de internacionalização |  |  |
+|  | Reconhecimento Provisório de Coprodução Internacional - RPCI, emitido pela ANCINE nos termos da Instrução Normativa nº 106, de 24 de julho de 2012 | Não se aplica |
+| III. Impacto no desenvolvimento social e econômico nacional |  |  |
+|  | comprovação do início do período de captação de sons e imagens ou da sua programação, em até 90 (noventa) dias do requerimento de análise prioritária; | Informar Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ |
+|  | contratação do lançamento comercial da obra em mais de 50 (cinquenta) salas de exibição ou da sua veiculação em televisão aberta ou fechada, em até 90 (noventa) dias do requerimento de análise prioritária | Anexar contrato<br>Informar Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ |
+| IV. Regionalização |  |  |
+|  | Produtora brasileira sediada nas regiões Norte, Nordeste, Centro-Oeste e Sul, bem como nos estados de Minas Gerais e Espírito Santo, conforme registro no Sistema Ancine Digital - SAD. | UF: |
 
 Local, Data
 

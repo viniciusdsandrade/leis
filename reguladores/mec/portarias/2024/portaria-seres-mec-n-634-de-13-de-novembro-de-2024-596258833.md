@@ -33,6 +33,8 @@ MARTA ABRAMO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora, CNPJ</p></td>      <td rowspan="1" colspan="1"><p>IES Incorporadora</p></td>      <td rowspan="1" colspan="1"><p>IES Incorporada</p></td>      <td rowspan="1" colspan="1"><p>Denominação da IES após a unificação de mantidas</p></td>      <td rowspan="1" colspan="1"><p>Endereço da IES após a unificação de mantidas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>202307716</p></td>      <td rowspan="1" colspan="1"><p>CENTRO SUPERIOR DE TECNOLOGIA TECBRASIL LTDA., código e-MEC nº 2107, CNPJ nº 02.271.913/0001-78.</p></td>      <td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO UNIFTEC (Cód. 3333).</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE MURIALDO - FAMUR (Cód. 13883).</p></td>      <td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO UNIFTEC - FTEC CAXIAS DO SUL (Cód. 3333).</p></td>      <td rowspan="1" colspan="1"><p>Rua Gustavo Ramos Sehbe, nº 107, bairro Cinqüentenário, Caxias do Sul/RS</p></td>     </tr>    </tbody>   </table>
+| Processo e-MEC | Mantenedora, CNPJ | IES Incorporadora | IES Incorporada | Denominação da IES após a unificação de mantidas | Endereço da IES após a unificação de mantidas |
+| --- | --- | --- | --- | --- | --- |
+| 202307716 | CENTRO SUPERIOR DE TECNOLOGIA TECBRASIL LTDA., código e-MEC nº 2107, CNPJ nº 02.271.913/0001-78. | CENTRO UNIVERSITÁRIO UNIFTEC (Cód. 3333). | FACULDADE MURIALDO - FAMUR (Cód. 13883). | CENTRO UNIVERSITÁRIO UNIFTEC - FTEC CAXIAS DO SUL (Cód. 3333). | Rua Gustavo Ramos Sehbe, nº 107, bairro Cinqüentenário, Caxias do Sul/RS |
 
 Republicada por ter saído, no DOU nº 221, de 14-11-2024, Seção 1, pág. 63, com incorreção do original.

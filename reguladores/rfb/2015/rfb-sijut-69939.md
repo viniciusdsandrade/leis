@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69939/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69939/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69939"
-sha256_texto: "463118feb8893364c494dc5b469a267e50aa8889a0e11aa2940a2e350eac4a34"
+sha256_texto: "f9403b1c4e41b15ae329bcfa9d1fa556d79453599a2ea678ec80bac6a5d4c1a3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 21, de 30 de novembro de 2015
@@ -27,7 +27,15 @@ O INSPETOR CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no u
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Piloto</p>  			</td>  			<td>  				<p>Dados  				do Veículo</p>  			</td>  			<td>  				<p>Data  				do Evento</p>  			</td>  			<td>  				<p>Local  				do Evento</p>  			</td>  		</tr>  		<tr>  			<td rowspan="4">  				<p>Pablo  				Emilio Olmedo Calonga</p>  			</td>  			<td>  				<p>Moto:  				KTM</p>  			</td>  			<td rowspan="4">  				<p>05/12/2015  				e 06/12/2015</p>  			</td>  			<td rowspan="4">  				<p>Rio  				Negro</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Chassi:  				VBKMXC236FM001160</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Moto  				KTM 125 CC</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Chassi:  				VBKMXH233FM120653</p>  			</td>  		</tr>  		<tr>  			<td rowspan="2">  				<p>Fabrício  				Mateus Moreia</p>  			</td>  			<td>  				<p>Moto:  				KTM 250 SXF</p>  			</td>  			<td rowspan="2">  				<p>05/12/2015  				e 06/12/2015</p>  			</td>  			<td rowspan="2">  				<p>Rio  				Negro</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Chassi:  				VBKMXJ434FMI22254   				</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td>Piloto</td><td>Dados do Veículo</td><td>Data do Evento</td><td>Local do Evento</td></tr>
+<tr><td rowspan="4">Pablo Emilio Olmedo Calonga</td><td>Moto: KTM</td><td rowspan="4">05/12/2015 e 06/12/2015</td><td rowspan="4">Rio Negro</td></tr>
+<tr><td>Chassi: VBKMXC236FM001160</td></tr>
+<tr><td>Moto KTM 125 CC</td></tr>
+<tr><td>Chassi: VBKMXH233FM120653</td></tr>
+<tr><td rowspan="2">Fabrício Mateus Moreia</td><td>Moto: KTM 250 SXF</td><td rowspan="2">05/12/2015 e 06/12/2015</td><td rowspan="2">Rio Negro</td></tr>
+<tr><td>Chassi: VBKMXJ434FMI22254</td></tr>
+</table>
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

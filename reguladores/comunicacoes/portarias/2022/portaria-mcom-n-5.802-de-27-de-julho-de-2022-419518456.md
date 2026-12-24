@@ -31,4 +31,8 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FLORESTA AZUL</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11871</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>MUNDO NOVO</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R10419</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>RIACHO DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>22 (vinte e dois)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R10422</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| BA | FLORESTA AZUL | 20 (vinte) | Primário | SEQ-R11871 |
+| BA | MUNDO NOVO | 20 (vinte) | Primário | SEQ-R10419 |
+| BA | RIACHO DE SANTANA | 22 (vinte e dois) | Primário | SEQ-R10422 |

@@ -35,7 +35,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital de Clínicas de Uberlândia - Universidade Federal de Uberlândia</p></td></tr><tr><td><p>II - CNPJ: 25.648.387/0001-18</p></td></tr><tr><td><p>III - CNES: 2146355</p></td></tr><tr><td><p>IV - endereço: Avenida Pará, nº 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.</p></td></tr></table>
+I - denominação: Hospital de Clínicas de Uberlândia - Universidade Federal de Uberlândia
+
+II - CNPJ: 25.648.387/0001-18
+
+III - CNES: 2146355
+
+IV - endereço: Avenida Pará, nº 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no art. 228 e no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

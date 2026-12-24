@@ -33,4 +33,9 @@ DIOGO PILONI E SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PONTOS</p></td><td><p>LONGITUDE</p></td><td><p>LATITUDE</p></td></tr><tr><td><p>1</p></td><td><p>751.201,73</p></td><td><p>9.828.132,48</p></td></tr><tr><td><p>2</p></td><td><p>751.293,69</p></td><td><p>9.828.280,75</p></td></tr><tr><td><p>3</p></td><td><p>751.415,03</p></td><td><p>9.828.203,72</p></td></tr><tr><td><p>4</p></td><td><p>751.323,60</p></td><td><p>9.828.056,69</p></td></tr></table>
+| PONTOS | LONGITUDE | LATITUDE |
+| --- | --- | --- |
+| 1 | 751.201,73 | 9.828.132,48 |
+| 2 | 751.293,69 | 9.828.280,75 |
+| 3 | 751.415,03 | 9.828.203,72 |
+| 4 | 751.323,60 | 9.828.056,69 |

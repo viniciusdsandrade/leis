@@ -31,64 +31,175 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>25- Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td>ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td colspan="2">25- Energia</td><td>388.000.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>752- Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td>752- Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25- Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>752- Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td>25- Energia</td><td>388.000.000</td></tr>
+<tr><td>752- Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3001- Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td>3001- Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR ÓRGÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000- Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR ÓRGÃO</td></tr>
+<tr><td>32000- Ministério de Minas e Energia</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1495- Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td>1495- Recursos do Orçamento de Investimento</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
 QUADRO SÍNTESE POR RECEITA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 388.000.000 |
+| --- | --- |
+| 6.1.0.0.00.00 - Recursos Próprios | 388.000.000 |
+| 6.1.1.0.00.00 - Geração Própria | 388.000.000 |
+| TOTAL GERAL | 388.000.000 |
+| TOTAL DE RECEITAS CORRENTES | 388.000.000 |
 
 TOTAL DE RECEITAS DE CAPITAL 0
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 - Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td>25 - Energia</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>752 - Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td>752 - Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 - Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>752- Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td>25 - Energia</td><td>388.000.000</td></tr>
+<tr><td>752- Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3001 - Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td>3001 - Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</td></tr>
+<tr><td>32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1495 - Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td>1495 - Recursos do Orçamento de Investimento</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
 QUADRO SÍNTESE POR RECEITA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 388.000.000 |
+| --- | --- |
+| 6.1.0.0.00.00 - Recursos Próprios | 388.000.000 |
+| 6.1.1.0.00.00 - Geração Própria | 388.000.000 |
+| GERAL | 388.000.000 |
+| DE RECEITAS CORRENTES | 388.000.000 |
 
 TOTA DE RECEITAS DE CAPITAL 0
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 - Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td>25 - Energia</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>752 - Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td>752 - Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 - Energia</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>752- Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td>25 - Energia</td><td>388.000.000</td></tr>
+<tr><td>752- Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3001 - Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td>3001 - Energia Elétrica</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1495 - Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td>1495 - Recursos do Orçamento de Investimento</td><td>388.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>388.000.000</td></tr>
+</table>
 
 QUADRO SÍNTESE POR RECEITA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERAL</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 388.000.000 |
+| --- | --- |
+| 6.1.0.0.00.00 - Recursos Próprios | 388.000.000 |
+| 6.1.1.0.00.00 - Geração Própria | 388.000.000 |
+| GERAL | 388.000.000 |
+| DE RECEITAS CORRENTES | 388.000.000 |
 
 TOTAL DE RECEITAS DE CAPITAL 0
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="10"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ANEXO</p></td>      <td rowspan="1" colspan="6"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="6"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td>      <td rowspan="1" colspan="1"><p>E S F</p></td>      <td rowspan="1" colspan="1"><p>G N D</p></td>      <td rowspan="1" colspan="1"><p>R P</p></td>      <td rowspan="1" colspan="1"><p>M O D</p></td>      <td rowspan="1" colspan="1"><p>I U</p></td>      <td rowspan="1" colspan="1"><p>F T E</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3001</p></td>      <td rowspan="1" colspan="7"><p>Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="10">ÓRGÃO: 32000 - Ministério de Minas e Energia</td></tr>
+<tr><td colspan="10">UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</td></tr>
+<tr><td colspan="4">ANEXO</td><td colspan="6">Crédito Suplementar</td></tr>
+<tr><td colspan="4">PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="6">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td>FUNCIONAL</td><td>PROGRAMÁTICA</td><td>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</td><td>E S F</td><td>G N D</td><td>R P</td><td>M O D</td><td>I U</td><td>F T E</td><td>VALOR</td></tr>
+<tr><td colspan="2">3001</td><td colspan="7">Energia Elétrica</td><td>388.000.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>PROJETOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 752</p></td>      <td rowspan="1" colspan="1"><p>3001 5E88</p></td>      <td rowspan="1" colspan="1"><p>Implantação da Usina Termonuclear de Angra III, com 1.405 MW (RJ)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 752</p></td>      <td rowspan="1" colspan="1"><p>3001 5E88 0033</p></td>      <td rowspan="1" colspan="1"><p>Implantação da Usina Termonuclear de Angra III, com 1.405 MW (RJ) - No Estado do Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>4-INV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1495</p></td>      <td rowspan="1" colspan="1"><p>388.000.000</p></td>     </tr>    </tbody>   </table>
+|  |  | PROJETOS |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 752 | 3001 5E88 | Implantação da Usina Termonuclear de Angra III, com 1.405 MW (RJ) |  |  |  |  |  |  | 388.000.000 |
+| 25 752 | 3001 5E88 0033 | Implantação da Usina Termonuclear de Angra III, com 1.405 MW (RJ) - No Estado do Rio de Janeiro |  |  |  |  |  |  | 388.000.000 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 1495 | 388.000.000 |
 
 TOTAL INVESTIMENTOS 388.000.000

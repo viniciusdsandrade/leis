@@ -55,8 +55,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ATUAL DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>ARAGUAÍNA</p></td><td><p>6886345</p></td><td><p>MUNICIPAL</p></td><td><p>81156</p></td><td><p>OPÇÃO V</p></td><td><p>OPÇÃO VII</p></td><td><p>82.42 - UPA 24h NOVA OPÇÃO V</p></td><td><p>82.70 - UPA 24h NOVA OPÇÃO VII</p></td><td><p>647.400,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ATUAL DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | 170210 | ARAGUAÍNA | 6886345 | MUNICIPAL | 81156 | OPÇÃO V | OPÇÃO VII | 82.42 - UPA 24h NOVA OPÇÃO V | 82.70 - UPA 24h NOVA OPÇÃO VII | 647.400,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ATUAL DA QUALIFICAÇÃO</p></td><td><p>OPÇÃO NOVA DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>ARAGUAÍNA</p></td><td><p>6886345</p></td><td><p>MUNICIPAL</p></td><td><p>47533</p></td><td><p>OPÇÃO V</p></td><td><p>OPÇÃO VII</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24h NOVA OPÇÃO V</p></td><td><p>82.60 - QUALIFICAÇÃO UPA 24h NOVA OPÇÃO VII</p></td><td><p>1.427.400,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ATUAL DA QUALIFICAÇÃO | OPÇÃO NOVA DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | 170210 | ARAGUAÍNA | 6886345 | MUNICIPAL | 47533 | OPÇÃO V | OPÇÃO VII | 82.02 - QUALIFICAÇÃO UPA 24h NOVA OPÇÃO V | 82.60 - QUALIFICAÇÃO UPA 24h NOVA OPÇÃO VII | 1.427.400,00 |

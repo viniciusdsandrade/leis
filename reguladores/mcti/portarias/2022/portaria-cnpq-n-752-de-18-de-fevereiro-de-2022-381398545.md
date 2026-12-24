@@ -185,6 +185,10 @@ a) fica garantida à bolsista que se encontra afastada por conta de parto ou ado
 
 Anexo I: Tabela de Valores
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Categoria/Nível</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extensão no País</p></td>      <td rowspan="1" colspan="1"><p>EXP</p></td>      <td rowspan="1" colspan="1"><p>SA</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SB</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>    </tbody>   </table>
+| Modalidade | Sigla | Categoria/Nível | Valor R$ |
+| --- | --- | --- | --- |
+| Extensão no País | EXP | SA | 4.000,00 |
+|  |  | SB | 5.000,00 |
+|  |  | SC | 2.000,00 |
 
 EVALDO FERREIRA VILELA

@@ -21,11 +21,18 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 16.800,00 (dezesseis mil e oitocentos reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table><tr></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>SERVIÇOS DE INFORMÁTICA</p></td><td><p>3.800,00</p></td></tr><tr><td><p>6.3.1.3.02.01.009</p></td><td><p>SERV. DE SEG. PREDIAL E PREVENTIVA</p></td><td><p>7.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.044</p></td><td><p>IMPRESSOS GRÁFICOS</p></td><td><p>6.000,00</p></td></tr><tr><td></td><td><p>TOTAL SIUPLEMENTAÇÃO</p></td><td><p>16.800,00</p></td></tr></table>
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA | 3.800,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.009 | SERV. DE SEG. PREDIAL E PREVENTIVA | 7.000,00 |
+| 6.3.1.3.02.01.044 | IMPRESSOS GRÁFICOS | 6.000,00 |
+|  | TOTAL SIUPLEMENTAÇÃO | 16.800,00 |
 
 **Art. 2º** - Os recursos para cobertura deste Crédito Suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table><tr></tr><tr><td><p>6.3.1.3.02.01.046</p></td><td><p>ENCADERNAÇÃO DE DOCUMENTOS</p></td><td><p>3.800,00</p></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERV. DE ASSES. E CONSULTORIA</p></td><td><p>7.000,00</p></td></tr><tr><td></td><td><p>TOTAL ANULAÇÃO</p></td><td><p>16.800,00</p></td></tr></table>
+| 6.3.1.3.02.01.046 | ENCADERNAÇÃO DE DOCUMENTOS | 3.800,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.002 | SERV. DE ASSES. E CONSULTORIA | 7.000,00 |
+|  | TOTAL ANULAÇÃO | 16.800,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

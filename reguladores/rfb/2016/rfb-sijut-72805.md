@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72805/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72805/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72805"
-sha256_texto: "9fa6788626906e9bbb785de546ebfa578486acda964785ea81582fef5a35da35"
+sha256_texto: "7b0e218f22bf62713326ca6ba698733530392f05eefc6b25f6fc43926dbe226e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 2, de 5 de abril de 2016
@@ -45,4 +45,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 .
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>81.687.899/0001-64</p>  		</td>  		<td>  			<p> LUELCRIS  			CONFECCOES LTDA - ME   			</p>  		</td>  	</tr>  </table>
+| 81.687.899/0001-64 | LUELCRIS CONFECCOES LTDA - ME |
+| --- | --- |

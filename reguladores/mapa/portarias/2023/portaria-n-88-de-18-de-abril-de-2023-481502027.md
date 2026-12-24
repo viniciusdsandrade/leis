@@ -23,7 +23,21 @@ ANEXO I À PORTARIA Nº 88, DE 18/04/2023
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUSTAVO KREIN SCHAPPO</p></td>      <td rowspan="1" colspan="1"><p>21159</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBERDAN DE WITT</p></td>      <td rowspan="1" colspan="1"><p>21094</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLOS MIGUEL DE BASTIANI</p></td>      <td rowspan="1" colspan="1"><p>20818</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NICOLAS DE MORAES SOUZA</p></td>      <td rowspan="1" colspan="1"><p>21366</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GLEICIANE FLORES VARGENS FERREIRA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>20423</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CHAIELI RODRIGUES DA LUZ</p></td>      <td rowspan="1" colspan="1"><p>21591</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISADORA GIORGIS DE MACEDO</p></td>      <td rowspan="1" colspan="1"><p>21528</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAUREN DELLA MÉA</p></td>      <td rowspan="1" colspan="1"><p>21538</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CHAIELI RODRIGUES DA LUZ</p></td>      <td rowspan="1" colspan="1"><p>21591</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTEFÂNIA VIEIRA WISNIEWSKI</p></td>      <td rowspan="1" colspan="1"><p>21099</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARTIELE BORGES SANTIAGO</p></td>      <td rowspan="1" colspan="1"><p>21442</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉ PAULO BISSOTTO</p></td>      <td rowspan="1" colspan="1"><p>19727</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OTÁVIO ALVES FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>20931</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| GUSTAVO KREIN SCHAPPO | 21159 | RS |
+| OBERDAN DE WITT | 21094 | RS |
+| CARLOS MIGUEL DE BASTIANI | 20818 | RS |
+| NICOLAS DE MORAES SOUZA | 21366 | RS |
+| GLEICIANE FLORES VARGENS FERREIRA RODRIGUES | 20423 | RS |
+| CHAIELI RODRIGUES DA LUZ | 21591 | RS |
+| ISADORA GIORGIS DE MACEDO | 21528 | RS |
+| LAUREN DELLA MÉA | 21538 | RS |
+| CHAIELI RODRIGUES DA LUZ | 21591 | RS |
+| ESTEFÂNIA VIEIRA WISNIEWSKI | 21099 | RS |
+| MARTIELE BORGES SANTIAGO | 21442 | RS |
+| ANDRÉ PAULO BISSOTTO | 19727 | RS |
+| OTÁVIO ALVES FERREIRA | 20931 | RS |
 
 Esta Portaria entra em vigor na data de sua publicação.
 

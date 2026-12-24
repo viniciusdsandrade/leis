@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado de Minas Gerais fica assim distribuído:
 
-<table><tr></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>616.716.281,10</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>4.082.334.277,25</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.699.050.558,35</p></td></tr></table>
+| DESTINAÇÃO | VALOR ANUAL (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 616.716.281,10 |
+| Fundos Municipais de Saúde | 4.082.334.277,25 |
+| TOTAL | 4.699.050.558,35 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos), dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

@@ -33,4 +33,8 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>São Paulo</p></td></tr><tr><td><p>Projeto Candidato</p></td><td><p>Fornecedor</p></td><td><p>Cidade/ Estado</p></td><td><p>Preço da empresa brasileira</p></td><td><p>Preço da empresa brasileira (1EUR = 2,98543 BRL)</p></td></tr><tr><td><p>C-13-8</p></td><td><p>Penetrações no casco: Acessórios Móveis para Tubulações</p></td><td><p>CRONOS INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS INDUSTRIAIS E SERVIÇOS DE USINAGENS LTDA.</p><p>CNPJ: 02.573.677/0001-44</p><p>IE: 796.370.770.110</p></td><td><p>Guarulhos - SP</p></td><td><p>533.958,21 €</p></td><td><p>R$ 1.594.094,87</p></td></tr><tr><td></td><td></td><td><p>Endereço: Av. Monteiro Lobato, 2365, Galpão 2, Guarulhos -SP</p><p>CEP 07190-000</p></td><td></td><td></td><td></td></tr></table>
+| São Paulo |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Projeto Candidato | Fornecedor | Cidade/ Estado | Preço da empresa brasileira | Preço da empresa brasileira (1EUR = 2,98543 BRL) |  |
+| C-13-8 | Penetrações no casco: Acessórios Móveis para Tubulações | CRONOS INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS INDUSTRIAIS E SERVIÇOS DE USINAGENS LTDA.<br>CNPJ: 02.573.677/0001-44<br>IE: 796.370.770.110 | Guarulhos - SP | 533.958,21 € | R$ 1.594.094,87 |
+|  |  | Endereço: Av. Monteiro Lobato, 2365, Galpão 2, Guarulhos -SP<br>CEP 07190-000 |  |  |  |

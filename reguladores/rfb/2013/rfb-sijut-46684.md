@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46684/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46684/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46684"
-sha256_texto: "27fc2c74d3da365c54c42308f0d1484b50842aa571931334e7efbd845ed77ac9"
+sha256_texto: "437c9e6e69de46f08328e4c4ad91ad00e127c3c85790bb2db191f2aca6ec2734"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 224, de 4 de outubro de 2013
@@ -25,6 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 Artigo único. Fica autorizado o fornecimento de 1.230 selos de controle Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Grappolo S.A Cartage 1188 - Godoy Cruz - Mendoza, Argentina:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Graduação    Alcoólica</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Unidades    Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino </p>    </td>    <td>    <p>Bressia    Conjuro</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14,8º</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>60</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino </p>    </td>    <td>    <p>Bressia    Profundo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14,2º</p>    </td>    <td>    <p>2008</p>    </td>    <td>    <p>90</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino </p>    </td>    <td>    <p>Bressia    Profundo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14,3º</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>120</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Cabernet Franc</p>    </td>    <td>    <p>Monteagrelo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14,1º</p>    </td>    <td>    <p>2010</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Torrontes </p>    </td>    <td>    <p>Sylvestra</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>13,8º</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Seco Fino Pinot Noir Rose</p>    </td>    <td>    <p>Sylvestra</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>13,8º</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>360</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino | Bressia Conjuro | 750 ml | 14,8º | 2009 | 60 |
+| Vinho Tinto Seco Fino | Bressia Profundo | 750 ml | 14,2º | 2008 | 90 |
+| Vinho Tinto Seco Fino | Bressia Profundo | 750 ml | 14,3º | 2009 | 120 |
+| Vinho Tinto Seco Fino Cabernet Franc | Monteagrelo | 750 ml | 14,1º | 2010 | 300 |
+| Vinho Branco Seco Fino Torrontes | Sylvestra | 750 ml | 13,8º | 2013 | 300 |
+| Vinho Rosado Seco Fino Pinot Noir Rose | Sylvestra | 750 ml | 13,8º | 2013 | 360 |
 
 LUIZ WESCHENFELDER

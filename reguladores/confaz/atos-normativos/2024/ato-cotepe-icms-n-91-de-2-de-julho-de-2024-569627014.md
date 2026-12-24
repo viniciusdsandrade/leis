@@ -29,7 +29,15 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado da Fazenda do R
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>45.056.965/0001-34</p></td>      <td rowspan="1" colspan="1"><p>12.711.409</p></td>      <td rowspan="1" colspan="1"><p>YINSON BOUVARDIA SERVIÇOS DE OPERAÇÃO LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.461.767/0001-43</p></td>      <td rowspan="1" colspan="1"><p>76.015.163</p></td>      <td rowspan="1" colspan="1"><p>TOTALENERGIES EP BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>39.522.791/0002-36</p></td>      <td rowspan="1" colspan="1"><p>12.772.319</p></td>      <td rowspan="1" colspan="1"><p>MISC SERVIÇOS DE PETRÓLEO DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>39.522.791/0003-17</p></td>      <td rowspan="1" colspan="1"><p>14.212.787</p></td>      <td rowspan="1" colspan="1"><p>MISC SERVIÇOS DE PETRÓLEO DO BRASIL</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>81</td><td>RJ</td><td>45.056.965/0001-34</td><td>12.711.409</td><td>YINSON BOUVARDIA SERVIÇOS DE OPERAÇÃO LTDA</td></tr>
+<tr><td>82</td><td>RJ</td><td>02.461.767/0001-43</td><td>76.015.163</td><td>TOTALENERGIES EP BRASIL LTDA</td></tr>
+<tr><td>83</td><td>RJ</td><td>39.522.791/0002-36</td><td>12.772.319</td><td>MISC SERVIÇOS DE PETRÓLEO DO BRASIL LTDA</td></tr>
+<tr><td>84</td><td>RJ</td><td>39.522.791/0003-17</td><td>14.212.787</td><td>MISC SERVIÇOS DE PETRÓLEO DO BRASIL</td></tr>
+</table>
 
 ".
 

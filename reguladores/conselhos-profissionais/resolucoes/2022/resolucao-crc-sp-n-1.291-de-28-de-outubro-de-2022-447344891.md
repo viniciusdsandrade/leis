@@ -27,11 +27,28 @@ O Plenário do CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SÃO PAULO, usand
 
 **Art. 2º** - A receita será realizada mediante a arrecadação das Receitas Correntes e de Receita de Capital, observando o seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>90.240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>73.879.897,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>994.231,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Receitas Financeiras</p></td>      <td rowspan="1" colspan="1"><p>14.554.964,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>33.607,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>777.298,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2</p></td>      <td rowspan="1" colspan="1"><p>Alienação de Bens</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>90.250.000,00</p></td>     </tr>    </tbody>   </table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.2.1 | RECEITAS CORRENTES | 90.240.000,00 |
+| 6.2.1.1 | Receitas de Contribuições | 73.879.897,94 |
+| 6.2.1.2 | Exploração de Bens e Serviços | 994.231,60 |
+| 6.2.1.3 | Receitas Financeiras | 14.554.964,63 |
+| 6.2.1.4 | Transferências | 33.607,20 |
+| 6.2.1.9 | Outras Receitas Correntes | 777.298,63 |
+| 6.2.2 | RECEITAS DE CAPITAL | 10.000,00 |
+| 6.2.2.2 | Alienação de Bens | 10.000,00 |
+| TOTAL DA RECEITA |  | 90.250.000,00 |
 
 **Art. 3º** - A Despesa será executada em Despesas Correntes e de Capital, observando o seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>90.240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>73.879.897,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>994.231,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Receitas Financeiras</p></td>      <td rowspan="1" colspan="1"><p>14.554.964,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>33.607,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>777.298,63</p></td>     </tr>    </tbody>   </table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.2.1 | RECEITAS CORRENTES | 90.240.000,00 |
+| 6.2.1.1 | Receitas de Contribuições | 73.879.897,94 |
+| 6.2.1.2 | Exploração de Bens e Serviços | 994.231,60 |
+| 6.2.1.3 | Receitas Financeiras | 14.554.964,63 |
+| 6.2.1.4 | Transferências | 33.607,20 |
+| 6.2.1.9 | Outras Receitas Correntes | 777.298,63 |
 
 **Art. 4º** - Fica o Presidente do CRCSP, autorizado a abrir créditos adicionais suplementares as dotações orçamentárias até o limite de 25% (vinte e cinco por cento) da despesa total, conforme artigo 7º da Lei Federal nº 4.320/64, indicando os recursos para coberturas permitidos pela legislação específica, devendo ser observado que a utilização deste percentual seja apenas para atender dotações exclusivamente de anulação parcial ou total das contas
 

@@ -45,4 +45,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>ESTABELECIMENTOS</p></td><td><p>CNES</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>330455</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>SMS HOSPITAL MUNICIPAL MIGUEL COUTO AP 21</p></td><td><p>2270269</p></td><td><p>14.619</p></td><td><p>UTI</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td><td><p>4</p></td><td><p>559.144,96</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>SMS MATERNIDADE MARIA AMELIA BUARQUE DE HOLLANDA AP 10</p></td><td><p>7027397</p></td><td><p>13.699</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>22</p></td><td><p>1.156.320,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.691</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>8</p></td><td><p>394.200,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.109.664,96</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | ESTABELECIMENTOS | CNES | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330455 | RJ | RIO DE JANEIRO | MUNICIPAL | SMS HOSPITAL MUNICIPAL MIGUEL COUTO AP 21 | 2270269 | 14.619 | UTI | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II | 4 | 559.144,96 |
+|  |  |  |  | SMS MATERNIDADE MARIA AMELIA BUARQUE DE HOLLANDA AP 10 | 7027397 | 13.699 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 22 | 1.156.320,00 |
+|  |  |  |  |  |  | 13.691 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 8 | 394.200,00 |
+| TOTAL | 2.109.664,96 |  |  |  |  |  |  |  |  |  |

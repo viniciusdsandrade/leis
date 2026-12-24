@@ -31,7 +31,16 @@ O PRESIDENTE DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no uso das atribuiçõe
 
 **Art. 6º** Em razão das transformações, o quantitativo final de Cargos Comissionados Técnicos, códigos CCT-V, CCT-IV, CCT-III e CCT-II, de Cargos Comissionado de Assistência, código CAS-I, de Cargos Comissionado de Assessoria, códigos CA-I e CA-II, e de Cargos Comissionados de Gerência Executiva, código CGE-IV, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a Portaria nº 292/2018</p></td><td><p>Quantidade Proposta</p></td></tr><tr><td><p>CGE - IV</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>CA- I</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>CA - II</p></td><td><p>20</p></td><td><p>21</p></td></tr><tr><td><p>CAS - I</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>CCT - V</p></td><td><p>71</p></td><td><p>67</p></td></tr><tr><td><p>CCT - IV</p></td><td><p>277</p></td><td><p>276</p></td></tr><tr><td><p>CCT - III</p></td><td><p>100</p></td><td><p>99</p></td></tr><tr><td><p>CCT - II</p></td><td><p>2</p></td><td><p>3</p></td></tr></table>
+| Código | Quantidade após a Portaria nº 292/2018 | Quantidade Proposta |
+| --- | --- | --- |
+| CGE - IV | 1 | 3 |
+| CA- I | 2 | 1 |
+| CA - II | 20 | 21 |
+| CAS - I | 3 | 3 |
+| CCT - V | 71 | 67 |
+| CCT - IV | 277 | 276 |
+| CCT - III | 100 | 99 |
+| CCT - II | 2 | 3 |
 
 **Art. 7º** Esta Portaria entrará em vigor na data da sua publicação.
 

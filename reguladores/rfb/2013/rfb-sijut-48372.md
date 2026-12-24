@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48372/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48372/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48372"
-sha256_texto: "ee07ce7611da8808449a011a81e6f6e9aefe03431110c053910698205f02d999"
+sha256_texto: "15eda91e1f277e34cf223f41835a2e01971c8ad5438988517d9e983a2c5bd0d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 26, de 4 de dezembro de 2013
@@ -23,7 +23,10 @@ baixado_em: "2026-10-20"
 
 A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SECAT, no uso das atribuições que lhe são conferidas pela Portaria nº 45/2009 de 03/02/2009 publicada no D.O.U. em 05/02/2009 combinada com a Portaria nº 22 de 21/02/2011 publicada no D.O.U. em 23/02/2011 e considerando o que dispõe os artigos 26, 30, inciso I 31, da IN(RFB) nº 1042 de 10 de junho de 2010, mais o que consta do processo administrativo abaixo indicado declara CANCELADA DE OFÍCIO POR MOTIVO DE MULTIPLICIDADE a seguinte inscrição no Cadastro das Pessoas Físicas:
 
-<table>   <tr>    <td>    <p>CPF: </p>    </td>    <td>    <p>394.584.648-03 </p>    </td>   </tr>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>ARMANDO JUNIO PEREIRA DA    CRUZ </p>    </td>   </tr>   <tr>    <td>    <p>Processo Administrativo: </p>    </td>    <td>    <p>13603.721.672/2011-76 </p>    </td>   </tr>  </table>
+| CPF: | 394.584.648-03 |
+| --- | --- |
+| NOME: | ARMANDO JUNIO PEREIRA DA CRUZ |
+| Processo Administrativo: | 13603.721.672/2011-76 |
 
 ANGELUCIA DAMASCENO VIEIRA
 

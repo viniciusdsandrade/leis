@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52384/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52384/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52384"
-sha256_texto: "21496f1addc285ac4689a9f695a5e5ccf9438c33407b5207c0e6c5199ed71f50"
+sha256_texto: "2dbdbc6853048a1a15bef5c9132b933108bf30d5d5b515082cbb9f883c2fa892"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 93, de 9 de maio de 2014
@@ -25,7 +25,19 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA E
 
 **Art. 1º** Tornar sem efeitos os seguintes Atos Declaratórios Executivos:
 
-<table>   <tr>    <td>    <p>Nº ADE</p>    </td>    <td>    <p>Data publicação DOU</p>    </td>    <td>    <p>seção</p>    </td>    <td>    <p>página</p>    </td>   </tr>   <tr>    <td>    <p>24</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>62</p>    </td>   </tr>   <tr>    <td>    <p>25</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>62/63</p>    </td>   </tr>   <tr>    <td>    <p>26</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>27</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>28</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>29</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>30</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>31</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>32</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>33</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63</p>    </td>   </tr>   <tr>    <td>    <p>34</p>    </td>    <td>    <p>26/03/2014</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>63/64</p>    </td>   </tr>  </table>
+| Nº ADE | Data publicação DOU | seção | página |
+| --- | --- | --- | --- |
+| 24 | 26/03/2014 | 1 | 62 |
+| 25 | 26/03/2014 | 1 | 62/63 |
+| 26 | 26/03/2014 | 1 | 63 |
+| 27 | 26/03/2014 | 1 | 63 |
+| 28 | 26/03/2014 | 1 | 63 |
+| 29 | 26/03/2014 | 1 | 63 |
+| 30 | 26/03/2014 | 1 | 63 |
+| 31 | 26/03/2014 | 1 | 63 |
+| 32 | 26/03/2014 | 1 | 63 |
+| 33 | 26/03/2014 | 1 | 63 |
+| 34 | 26/03/2014 | 1 | 63/64 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de publicação.
 

@@ -29,7 +29,17 @@ Considerando o Ofício nº 42, de 3 de julho de 2018, da Comissão Intergestores
 
 **Art. 1º** Fica redefinido recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC, do Estado do Pará, destinado ao custeio da Nefrologia, conforme discriminado no quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Município/Estado</p></td><td><p>Valor anual (R$)</p></td></tr><tr><td><p>150080</p></td><td><p>Ananindeua</p></td><td><p>8.720.086,92</p></td></tr><tr><td><p>150140</p></td><td><p>Belém</p></td><td><p>27.189.307,44</p></td></tr><tr><td><p>150240</p></td><td><p>Castanhal</p></td><td><p>5.807.298,00</p></td></tr><tr><td><p>150420</p></td><td><p>Marabá</p></td><td><p>6.442.626,60</p></td></tr><tr><td><p>150680</p></td><td><p>Santarém</p></td><td><p>1.966.687,20</p></td></tr><tr><td><p>150812</p></td><td><p>Ulianópolis</p></td><td><p>5.045.127,36</p></td></tr><tr><td><p>Total Gestão Municipal</p></td><td><p>55.171.133,52</p></td></tr><tr><td><p>150000</p></td><td><p>Gestão Estadual</p></td><td><p>19.116.405,24</p></td></tr><tr><td><p>Total Estado</p></td><td><p>74.287.538,76</p></td></tr></table>
+| IBGE | Município/Estado | Valor anual (R$) |
+| --- | --- | --- |
+| 150080 | Ananindeua | 8.720.086,92 |
+| 150140 | Belém | 27.189.307,44 |
+| 150240 | Castanhal | 5.807.298,00 |
+| 150420 | Marabá | 6.442.626,60 |
+| 150680 | Santarém | 1.966.687,20 |
+| 150812 | Ulianópolis | 5.045.127,36 |
+| Total Gestão Municipal | 55.171.133,52 |  |
+| 150000 | Gestão Estadual | 19.116.405,24 |
+| Total Estado | 74.287.538,76 |  |
 
 **Art. 2º** A redefinição não acarretará impacto financeiro para o Ministério da Saúde.
 

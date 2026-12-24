@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43948/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43948/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43948"
-sha256_texto: "8b2216c8d96f5eecaddc14c3fbc90e98b620bc42fa43129ade4d7e136b1ca07a"
+sha256_texto: "afbbed8003022ee84037f1675ea3fde92743df27e379b6fbea95ab361e8998f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 27, de 18 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 Art 1º. Declarar, com fundamento no inciso II do artigo 37 combinado com o inciso I do artigo 39 da Instrução Normativa IN 1183/2011, publicada no Diário Oficial da União de 22/08/2011, a INAPTIDÃO das inscrições listadas abaixo no cadastro CNPJ, em razão de as entidades não terem sido localizadas nos endereços constantes no CNPJ.
 
-<table>   <tr>    <td>    <p>04.436.466/0001-95 </p>    </td>    <td>    <p>HOSSOE &amp; CIA. LTDA </p>    </td>   </tr>   <tr>    <td>    <p>49.424.138/0001-07 </p>    </td>    <td>    <p>DE PALMA RESTAURANTE LTDA </p>    </td>   </tr>  </table>
+| 04.436.466/0001-95 | HOSSOE &amp; CIA. LTDA |
+| --- | --- |
+| 49.424.138/0001-07 | DE PALMA RESTAURANTE LTDA |
 
 Art 2º . O presente ADE produzirá efeitos a partir da data de sua publicação.
 

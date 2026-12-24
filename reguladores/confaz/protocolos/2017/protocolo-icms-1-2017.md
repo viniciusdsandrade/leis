@@ -92,7 +92,12 @@ III -"ALQ intra" é o coeficiente correspondente à alíquota interna ou ao perc
 
 **Anexo Único**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>CÓDIGO</p> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>19.027.00</p> </td> <td> <p>9608.10.00</p> </td> <td> <p>Canetas esferográficas</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>19.028.00</p> </td> <td> <p>9608.20.00</p> </td> <td> <p>Canetas e marcadores, com ponta de feltro ou com outras pontas porosas</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>19.029.00</p> </td> <td> <p>9608.30.00</p> </td> <td> <p>Canetas tinteiro</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>19.030.00</p> </td> <td> <p>9608</p> </td> <td> <p>Outras canetas; sortidos de canetas</p> </td> </tr></tbody></table>
+| ITEM | CEST | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1 | 19.027.00 | 9608.10.00 | Canetas esferográficas |
+| 2 | 19.028.00 | 9608.20.00 | Canetas e marcadores, com ponta de feltro ou com outras pontas porosas |
+| 3 | 19.029.00 | 9608.30.00 | Canetas tinteiro |
+| 4 | 19.030.00 | 9608 | Outras canetas; sortidos de canetas |
 
 RETIFICAÇÃO
 

@@ -21,7 +21,11 @@ O PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1º** Tornar público o resultado da avaliação de desempenho institucional da FUNAG relativo ao período de 7 de maio de 2019 a 6 de maio de 2020, de acordo com as metas estabelecidas na Portaria nº 32, de 9 de maio de 2019, em consonância com art. 5°, § 8°, e art. 10°, § 1°, inciso VI, do Decreto n° 7.133, de 2010, conforme indicado abaixo:
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Quantidade prevista</p></td><td><p>Quantidade realizada</p></td><td><p>Percentual alcançado</p></td></tr><tr><td><p>Realização de debates</p></td><td><p>25</p></td><td><p>35</p></td><td><p>140%</p></td></tr><tr><td><p>Edição de obras</p></td><td><p>25</p></td><td><p>24</p></td><td><p>96%</p></td></tr><tr><td><p>Total</p></td><td><p>50</p></td><td><p>59</p></td><td><p>118%</p></td></tr></table>
+| Indicador | Quantidade prevista | Quantidade realizada | Percentual alcançado |
+| --- | --- | --- | --- |
+| Realização de debates | 25 | 35 | 140% |
+| Edição de obras | 25 | 24 | 96% |
+| Total | 50 | 59 | 118% |
 
 **Art. 2º** Além dos resultados institucionais apresentados, no mesmo período, foram publicados 270 vídeos no canal da FUNAG no YouTube; foram difundidos 37 podcasts, tanto dos debates promovidos ou apoiados pela FUNAG como de entrevistas inéditas; e foram compilados 52 textos sobre a nova política externa brasileira, disponibilizados no portal da Fundação.
 

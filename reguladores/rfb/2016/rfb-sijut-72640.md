@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72640/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72640/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72640"
-sha256_texto: "cd0f66528276a873ddade184c3daf5a9136472ca7da9c5c4d9e673fc6b5d84ea"
+sha256_texto: "70fafe81d920e30c462b84e1b8d6649aefbe34c49a51f41dc2dbf6d51dacd552"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 5, de 28 de março de 2016
@@ -27,13 +27,17 @@ Art. 1~~º~~ Cancelada no Registro de Ajudantes de Despachante Aduaneiro, EM RAZ
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7A/02.157</p>  		</td>  		<td>  			<p>WAGNER  			MONTEIRO</p>  		</td>  		<td>  			<p>098.093.777-97  			  			</p>  		</td>  		<td>  			<p>12466.002085/2002-42  			  			</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/02.157 | WAGNER MONTEIRO | 098.093.777-97 | 12466.002085/2002-42 |
 
 Art. 2~~º~~ Incluída no registro de Despachantes Aduaneiros a seguinte inscrição:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WAGNER  			MONTEIRO</p>  		</td>  		<td>  			<p>098.093.777-97</p>  		</td>  		<td>  			<p>12466.720894/2015-54</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| WAGNER MONTEIRO | 098.093.777-97 | 12466.720894/2015-54 |
 
 Art. 3~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -29,7 +29,9 @@ baixado_em: 2026-11-23
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO DAS MERCADORIAS</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>72.16</p> </td> <td> <p>Perfis de ferro ou aço não ligado</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO DAS MERCADORIAS |
+| --- | --- | --- |
+| 87 | 72.16 | Perfis de ferro ou aço não ligado |
 
 ”.
 

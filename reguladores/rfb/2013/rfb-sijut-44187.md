@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44187/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44187/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44187"
-sha256_texto: "4d9edb4b077fe4181e332034d3a9853c5f0a850ca9ac99ba1fc5f24a797c097a"
+sha256_texto: "736cc8cadbe039455754b8545618776b972ff73696f281077ad54cf59e7c3519"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 61, de 26 de julho de 2013
@@ -35,4 +35,12 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53 </p>    </td>    <td>    <p>BOITE SHOW CACAU </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>44.826.246/0001-92 </p>    </td>    <td>    <p>OLDPRADO (AGUARDENTE COMPOSTA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>44.826.246/0001-92 </p>    </td>    <td>    <p>PEDRA 90 (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>44.826.246/0001-92 </p>    </td>    <td>    <p>CANINHA DA ROÇA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>SAN PIERO (SANGRIA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>63.915.656/0001-54 </p>    </td>    <td>    <p>TERRA NOSSA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>O </p>    </td>   </tr>   <tr>    <td>    <p>63.915.656/0001-54 </p>    </td>    <td>    <p>COROADA (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS)     </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>O </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.808.338/0001-53 | BOITE SHOW CACAU | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 44.826.246/0001-92 | OLDPRADO (AGUARDENTE COMPOSTA) | De 671ml até 1000ml | 2208.90.00 | J |
+| 44.826.246/0001-92 | PEDRA 90 (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | I |
+| 44.826.246/0001-92 | CANINHA DA ROÇA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | J |
+| 62.423.439/0001-84 | SAN PIERO (SANGRIA) | De 671ml até 1000ml | 2206.00.90 | D |
+| 63.915.656/0001-54 | TERRA NOSSA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | O |
+| 63.915.656/0001-54 | COROADA (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS) | De 671ml até 1000ml | 2208.90.00 | O |

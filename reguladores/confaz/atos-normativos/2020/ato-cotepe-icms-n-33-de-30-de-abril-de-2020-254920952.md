@@ -27,7 +27,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado da Bahia, regist
 
 ## ANEXO IV — BAHIA
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>7</p></td><td><p>JR COMÉRCIO E EXPORTAÇÃO DE CAFÉ LTDA</p></td><td><p>05.438.377/0001-40</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 7 | JR COMÉRCIO E EXPORTAÇÃO DE CAFÉ LTDA | 05.438.377/0001-40 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -37,10 +37,15 @@ PROTOCOLO
 
 ANEXO I (MERCADORIAS)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Álcool Etílico Hidratado Combustível - AEHC</p> </td> <td> <p>2207.10.90</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM |
+| --- | --- | --- |
+| 1 | Álcool Etílico Hidratado Combustível - AEHC | 2207.10.90 |
 
 ANEXO II (ESTABELECIMENTOS)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> <td> <p>IE</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>USINA CENTRAL OLHO D´AGUA S/A</p> </td> <td> <p>11.797.222/0001-01</p> </td> <td> <p>0009211-81</p> </td> <td> <p>PE</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>USINA GIASA LTDA</p> </td> <td> <p>31.093.639/0001-92</p> </td> <td> <p>16.321.757-2</p> </td> <td> <p>PB</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ | IE | UF |
+| --- | --- | --- | --- | --- |
+| 1 | USINA CENTRAL OLHO D´AGUA S/A | 11.797.222/0001-01 | 0009211-81 | PE |
+| 2 | USINA GIASA LTDA | 31.093.639/0001-92 | 16.321.757-2 | PB |
 
 Paraíba – Marialvo Laureano dos Santos Filho, Pernambuco – Wilson José de Paula

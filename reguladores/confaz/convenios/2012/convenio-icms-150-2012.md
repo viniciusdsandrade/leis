@@ -39,6 +39,16 @@ III - Decreto nº 15.010, de 05 de dezembro de 2012.
 
 “ANEXO I
 
-<table><tbody><tr><td> <p>ESTADO</p> <p>Decreto Estadual</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr><tr><td rowspan="8"> <p>Piauí</p> <p>- Decreto nº 15.008, de 05 de dezembro de 2012.</p> </td> <td> <p>1. Francisco Macêdo</p> </td> </tr><tr><td> <p>2. Bocaina</p> </td> </tr><tr><td> <p>3. Caridade do Piauí</p> </td> </tr><tr><td> <p>4. Nova Santa Rita</p> </td> </tr><tr><td> <p>5. Paulistana</p> </td> </tr><tr><td> <p>6. Ribeira do Piauí</p> </td> </tr><tr><td> <p>7. Rio Grande do Piauí</p> </td> </tr><tr><td> <p>8. São João da Canabrava</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ESTADO<br>Decreto Estadual</td><td>MUNICÍPIO</td></tr>
+<tr><td rowspan="8">Piauí<br>- Decreto nº 15.008, de 05 de dezembro de 2012.</td><td>1. Francisco Macêdo</td></tr>
+<tr><td>2. Bocaina</td></tr>
+<tr><td>3. Caridade do Piauí</td></tr>
+<tr><td>4. Nova Santa Rita</td></tr>
+<tr><td>5. Paulistana</td></tr>
+<tr><td>6. Ribeira do Piauí</td></tr>
+<tr><td>7. Rio Grande do Piauí</td></tr>
+<tr><td>8. São João da Canabrava</td></tr>
+</table>
 
 **Cláusula terceira** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

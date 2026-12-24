@@ -29,6 +29,19 @@ CONVÊNIO
 
 **Cláusula primeira** O Anexo único do Convênio ICMS 77/11 , de 5 de agosto de 2011, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td colspan="2"> <p> <strong> “ANEXO ÚNICO </strong></p><p></p>   </td> </tr><tr><td> <p> <strong> UNIDADES FEDERADAS </strong></p><p></p>   </td> <td> <p> <strong> DATA </strong></p><p></p>   </td> </tr><tr><td> <p> Minas Gerais </p><p></p>  </td> <td> <p> 01/01/2012 </p><p></p>  </td> </tr><tr><td> <p> Mato Grosso </p><p></p>  </td> <td> <p> 01/01/2012 </p><p></p>  </td> </tr><tr><td> <p> Santa Catarina </p><p></p>  </td> <td> <p> 01/01/2012 </p><p></p>  </td> </tr><tr><td> <p> Sergipe </p><p></p>  </td> <td> <p> 01/01/2012 </p><p></p>  </td> </tr><tr><td> <p> São Paulo </p><p></p>  </td> <td> <p> 01/01/2012 </p><p></p>  </td> </tr><tr><td> <p> Bahia </p><p></p>  </td> <td> <p> 01/09/2012 </p><p></p>  </td> </tr><tr><td> <p> Goiás </p><p></p>  </td> <td> <p> 01/09/2012 </p><p></p>  </td> </tr><tr><td> <p> Maranhão </p><p></p>  </td> <td> <p> 01/01/2013 </p><p></p>  </td> </tr><tr><td> <p> Rondônia </p><p></p>  </td> <td> <p> 01/03/2014 </p><p></p>  </td> </tr><tr><td> <p> Pernambuco </p><p></p>  </td> <td> <p> 01/09  /2014 </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>“ANEXO ÚNICO</strong></td></tr>
+<tr><td><strong>UNIDADES FEDERADAS</strong></td><td><strong>DATA</strong></td></tr>
+<tr><td>Minas Gerais</td><td>01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td>01/01/2012</td></tr>
+<tr><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td>Pernambuco</td><td>01/09 /2014</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional, retroagindo seus efeitos a 1º de julho de 2014.

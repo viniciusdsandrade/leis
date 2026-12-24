@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p><p>R$</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>DELFINÓPOLIS</p></td><td><p>7703708</p></td><td><p>ESTADUAL</p></td><td><p>111934</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310000 | DELFINÓPOLIS | 7703708 | ESTADUAL | 111934 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |

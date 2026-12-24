@@ -27,14 +27,24 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Elo Tecnologia Ltda</p> </td> <td> <p>20.937.108/0001-12</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0902013, nome: APF4, versão: 2.3.0, código MD-5: A53BFBE7C5E8E1B8B6D8A356F1CE1AB2*APF4</p> </td> </tr><tr><td> <p>Microdata Sistemas Ltda</p> </td> <td> <p>52.153.467/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0632013, nome: SimLoja, versão: 5.04, código MD-5: 5B6BB012108B1077BCDC4ABCEC8358D6*SimLoja</p> <p> </p> </td> </tr><tr><td> <p>Micros Fidelio do Brasil Ltda</p> </td> <td> <p>02.693.253/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0802013, nome: Micros Retail, versão: 5, código MD-5: 3242BDA402F18C725ABAA8A7FF74355C*XSTORE</p> </td> </tr><tr><td> <p>Visão On-Line Assessoria e Informática Ltda</p> </td> <td> <p>02.678.499/0001-16</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL1132013, nome: Visão Empresarial - PDV, versão: 2013.V01, código MD-5: 1C748A0BFE97D10CF4B712FD7079C9D0*VOLEPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Elo Tecnologia Ltda | 20.937.108/0001-12 | Laudo de Análise Funcional de PAF-ECF número POL0902013, nome: APF4, versão: 2.3.0, código MD-5: A53BFBE7C5E8E1B8B6D8A356F1CE1AB2\*APF4 |
+| Microdata Sistemas Ltda | 52.153.467/0001-75 | Laudo de Análise Funcional de PAF-ECF número POL0632013, nome: SimLoja, versão: 5.04, código MD-5: 5B6BB012108B1077BCDC4ABCEC8358D6\*SimLoja |
+| Micros Fidelio do Brasil Ltda | 02.693.253/0001-13 | Laudo de Análise Funcional de PAF-ECF número POL0802013, nome: Micros Retail, versão: 5, código MD-5: 3242BDA402F18C725ABAA8A7FF74355C\*XSTORE |
+| Visão On-Line Assessoria e Informática Ltda | 02.678.499/0001-16 | Laudo de Análise Funcional de PAF-ECF número POL1132013, nome: Visão Empresarial - PDV, versão: 2013.V01, código MD-5: 1C748A0BFE97D10CF4B712FD7079C9D0\*VOLEPDV |
 
 2\. Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Connectus Desenvolvimento de Softwares Ltda</p> </td> <td> <p>09.133.975/0001-62</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0142013, nome: Solução Empresarial PDV, versão: 8.0.0.0, código: MD-5: A9F90EF8A01DDBAAB6D8F395A2C63DA2</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Connectus Desenvolvimento de Softwares Ltda | 09.133.975/0001-62 | Laudo de Análise Funcional de PAF-ECF número: IFL0142013, nome: Solução Empresarial PDV, versão: 8.0.0.0, código: MD-5: A9F90EF8A01DDBAAB6D8F395A2C63DA2 |
 
 3\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CGM Desenvolvimento de Sistemas Ltda - ME</p> </td> <td> <p>11.150.472/0001-47</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0312013, nome: ACTUS, versão: 2.02t, código: MD-5: B8751B539A90EB1BB5DD9DCFB10104DF</p> </td> </tr><tr><td> <p>Tecnologia da Informação Ltda-EPP</p> </td> <td> <p>81.442.378/0001-47</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0052013, nome: WaynesysTI versão: 1.6.0.0, código: MD-5: 4E5CC1D510645A6FC94EE18AA3023723</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CGM Desenvolvimento de Sistemas Ltda - ME | 11.150.472/0001-47 | Laudo de Análise Funcional de PAF-ECF número: TEC0312013, nome: ACTUS, versão: 2.02t, código: MD-5: B8751B539A90EB1BB5DD9DCFB10104DF |
+| Tecnologia da Informação Ltda-EPP | 81.442.378/0001-47 | Laudo de Análise Funcional de PAF-ECF número: TEC0052013, nome: WaynesysTI versão: 1.6.0.0, código: MD-5: 4E5CC1D510645A6FC94EE18AA3023723 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

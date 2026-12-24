@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3327/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3327/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3327"
-sha256_texto: "081c9748df3326b80b57b2195e8b2dfdbe2b2bffb495dd96c291be19b43b5c3d"
+sha256_texto: "74cb4fc150e0bc61a9ce0b160066da818dc39273a60fd1451f415091101dc1a5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 4, de 24 de janeiro de 2007
@@ -29,7 +29,10 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-R A. SLIMS KS FTB 11/12/2006 III-R A.SLIMS MNT KS FTB 11/12/2006
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>       </td>    <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>VERSÃO</p>      </td>    <td>     <p>VIGÊNCIA</p>      </td>    </tr>   <tr>    <td>    <p>III-R</p>      </td>    <td>     <p>A. SLIMS</p>      </td>    <td>    <p>KS FTB</p>      </td>    <td>    <p>11/12/2006</p>       </td>    </tr>   <tr>    <td>    <p>III-R</p>      </td>    <td>    <p>A.SLIMS</p>       </td>    <td>    <p>MNT KS    FTB</p>      </td>    <td>    <p>11/12/2006</p>            </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | A. SLIMS | KS FTB | 11/12/2006 |
+| III-R | A.SLIMS | MNT KS FTB | 11/12/2006 |
 
 **Art. 2º** O enquadramento a que se refere o art. 1º foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

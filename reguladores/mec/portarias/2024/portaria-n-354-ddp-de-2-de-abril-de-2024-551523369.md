@@ -27,6 +27,10 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Natália Koerich Laureano</p></td>      <td rowspan="1" colspan="1"><p>9,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marina Machado Córdova</p></td>      <td rowspan="1" colspan="1"><p>8,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marina Mônica Bahl Mafra</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Natália Koerich Laureano | 9,78 |
+| 2º | Marina Machado Córdova | 8,85 |
+| 3º | Marina Mônica Bahl Mafra | 8,11 |
 
 CARLA CERDOTE DA SILVA

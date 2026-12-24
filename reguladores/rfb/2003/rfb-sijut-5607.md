@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5607/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5607/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5607"
-sha256_texto: "1b16a5e098ae4d4f58dc06025067793cf1558922c73d21271eb753fcc294cb5d"
+sha256_texto: "6a528f3b818071c64c7d27214abe032ef04dc11477a06b8e0b456f2f2d7d052d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 7, de 27 de março de 2003
@@ -27,6 +27,8 @@ Artigo único. O regime aduaneiro especial de exportação e importação de ben
 
 BEM NCM Unidade hidráulica de alta pressão, completa, com motores elétricos, bombas, filtros de fluido hidráulico, tanques, tubulações e seus suportes, para carregamento e filtragem do fluido do sistema hidráulico de tensionamento dos "risers" e de compensação do movimento de unidade móvel de perfuração. 8479.89.99 >
 
-<table>    <tbody><tr>       <td>     <p><strong>BEM</strong></p>     </td>          <td>     <p><strong>NCM</strong></p>     </td>         </tr>    <tr>       <td>     <p>Unidade     hidráulica de alta pressão, completa, com motores elétricos, bombas, filtros     de fluido hidráulico, tanques, tubulações e seus suportes, para carregamento     e filtragem do fluido do sistema hidráulico de tensionamento dos     "risers" e de compensação do movimento de unidade móvel de     perfuração.</p>     </td>          <td>     <p>8479.89.99</p>     </td>         </tr>   </tbody></table>
+| **BEM** | **NCM** |
+| --- | --- |
+| Unidade hidráulica de alta pressão, completa, com motores elétricos, bombas, filtros de fluido hidráulico, tanques, tubulações e seus suportes, para carregamento e filtragem do fluido do sistema hidráulico de tensionamento dos "risers" e de compensação do movimento de unidade móvel de perfuração. | 8479.89.99 |
 
 TEREZA CRISTINA GUIMARÃES FERREIRA

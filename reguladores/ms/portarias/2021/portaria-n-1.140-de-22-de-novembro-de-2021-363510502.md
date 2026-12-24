@@ -41,4 +41,6 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>IBGE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>GESTOR ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>UF DESTINO</p></td>      <td rowspan="1" colspan="1"><p>IBGE DESTINO</p></td>      <td rowspan="1" colspan="1"><p>GESTOR DESTINO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE REMANEJAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>Estado de Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313270</p></td>      <td rowspan="1" colspan="1"><p>Itambacuri</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.431,65</p></td>     </tr>    </tbody>   </table>
+| UF ORIGEM | IBGE ORIGEM | GESTOR ORIGEM | UF DESTINO | IBGE DESTINO | GESTOR DESTINO | VALOR DE REMANEJAMENTO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 310000 | Estado de Minas Gerais | MG | 313270 | Itambacuri | R$ 21.431,65 |

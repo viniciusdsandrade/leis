@@ -33,7 +33,9 @@ LUCIANO DE SOUZA CASTRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: TOCANTINS</p><p>Processo nº 50000.0400015/2017-35</p></td></tr></table>
+Unidade da Federação: TOCANTINS
+
+Processo nº 50000.0400015/2017-35
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª alteração
 
@@ -43,22 +45,66 @@ Relação de Empreendimentos
 
 A - Programa de execução de obra de arte especiais
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/m</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>01. TO-456</p></td><td><p>Construção de Ponte de Concreto Armado sobre o Ribeirão Brejão no trecho Lagoa do Tocantins - Entr. TO-130 (Ponte Alta do Tocantins)</p></td><td><p>20,00</p></td><td><p>378.608,55</p></td></tr><tr><td><p>02. TO-476</p></td><td><p>Construção de Ponte de Concreto Armado sobre o Ribeirão dos Porcos no trecho Entroncamento TO-130 (Ponte Alta do Tocantins) - Entroncamento TO-477 (Rio da Conceição)</p></td><td><p>15,00</p></td><td><p>329.554,93</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>35,00</p></td><td><p>708.163,48</p></td></tr></table>
+| Rodovia | Trecho | Extensão/m | Custo (R$1,00) |
+| --- | --- | --- | --- |
+| 01. TO-456 | Construção de Ponte de Concreto Armado sobre o Ribeirão Brejão no trecho Lagoa do Tocantins - Entr. TO-130 (Ponte Alta do Tocantins) | 20,00 | 378.608,55 |
+| 02. TO-476 | Construção de Ponte de Concreto Armado sobre o Ribeirão dos Porcos no trecho Entroncamento TO-130 (Ponte Alta do Tocantins) - Entroncamento TO-477 (Rio da Conceição) | 15,00 | 329.554,93 |
+| Total do Programa | 35,00 | 708.163,48 |  |
 
 B - Programa de elaboração de projetos de rodovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/km</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>03. TO-010/</p><p>TO-445</p></td><td><p>Palmas - Miracema do Tocantins</p></td><td><p>75,00</p></td><td><p>1.279.985,10</p></td></tr><tr><td><p>04. TO-080</p></td><td><p>Palmas (margem esquerda do lago UHE) - Paraíso do Tocantins</p></td><td><p>54,00</p></td><td><p>618.570,42</p></td></tr><tr><td><p>05. TO-050</p></td><td><p>Palmas - Porto Nacional</p></td><td><p>44,00</p></td><td><p>916.395,81</p></td></tr><tr><td><p>Total do Programa</p></td><td></td><td><p>2.814.951,33</p></td></tr></table>
+| Rodovia | Trecho | Extensão/km | Custo (R$1,00) |
+| --- | --- | --- | --- |
+| 03. TO-010/<br>TO-445 | Palmas - Miracema do Tocantins | 75,00 | 1.279.985,10 |
+| 04. TO-080 | Palmas (margem esquerda do lago UHE) - Paraíso do Tocantins | 54,00 | 618.570,42 |
+| 05. TO-050 | Palmas - Porto Nacional | 44,00 | 916.395,81 |
+| Total do Programa |  | 2.814.951,33 |  |
 
 C - Programa de recuperação de rodovias pavimentadas
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/km</p></td><td><p>Extensão Reparo km</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>06. TO-020</p></td><td><p>Trevo TO-050 (BR-010) - Aparecida do Rio Negro</p></td><td><p>68,58</p></td><td><p>11,40</p></td><td><p>2.643.069,35</p></td></tr><tr><td><p>07. TO-030</p></td><td><p>Taquaralto - Taquaruçu - Buritirana</p></td><td><p>50,41</p></td><td><p>6,80</p></td><td><p>1.576.567,68</p></td></tr><tr><td><p>08. TO-030</p></td><td><p>Santa Tereza do Tocantins - Novo Acordo</p></td><td><p>50,89</p></td><td><p>0,67</p></td><td><p>155.338,29</p></td></tr><tr><td><p>09. TO-050</p></td><td><p>Porto Nacional - Silvanópolis</p></td><td><p>55,56</p></td><td><p>17,18</p></td><td><p>3.983.151,88</p></td></tr><tr><td><p>10. TO-130</p></td><td><p>Santa Tereza do Tocantins - Ponte Alta do Tocantins</p></td><td><p>69,84</p></td><td><p>2,85</p></td><td><p>660.767,34</p></td></tr><tr><td><p>11. TO-010</p></td><td><p>Babaçulândia - Wanderlandia</p></td><td><p>54,87</p></td><td><p>25,95</p></td><td><p>6.016.460,49</p></td></tr><tr><td><p>12. TO-010</p></td><td><p>Wanderlandia (Entr. BR-153) - Entr. TO-416 (Riachinho)</p></td><td><p>56,73</p></td><td><p>18,19</p></td><td><p>4.217.318,55</p></td></tr><tr><td><p>13. TO-226</p></td><td><p>Campos Lindos - Goiatins</p></td><td><p>90,12</p></td><td><p>1,34</p></td><td><p>310.676,57</p></td></tr><tr><td><p>14. TO-230</p></td><td><p>BR-153 - Bandeirantes do Tocantins - Povoado Dezenove -</p><p>Arapoema - Páu D'arco</p></td><td><p>114,02</p></td><td><p>32,26</p></td><td><p>7.479.422,56</p></td></tr><tr><td><p>15. TO-422</p></td><td><p>BR-153 (Daiara de Araguaina) - ZPE</p></td><td><p>15,53</p></td><td><p>11,15</p></td><td><p>2.585.107,30</p></td></tr><tr><td><p>16. TO-427</p></td><td><p>Entr.TO-226 (Garimpinho) - Pau D'arco</p></td><td><p>29,98</p></td><td><p>13,58</p></td><td><p>3.148.498,40</p></td></tr><tr><td><p>17. TO-210</p></td><td><p>Angico - Ananás</p></td><td><p>26,59</p></td><td><p>3,95</p></td><td><p>915.800,34</p></td></tr><tr><td><p>18. TO-164</p></td><td><p>Itaporã do Tocantins - Colmeia</p></td><td><p>23,40</p></td><td><p>5,43</p></td><td><p>1.258.935,66</p></td></tr><tr><td><p>19. TO-239</p></td><td><p>Entr. BR-153 - Presidente Kennedy</p></td><td><p>2,00</p></td><td><p>2,00</p></td><td><p>463.696,38</p></td></tr><tr><td><p>20. TO-336</p></td><td><p>Colmeia - Guarai</p></td><td><p>32,57</p></td><td><p>1,86</p></td><td><p>431.237,63</p></td></tr><tr><td><p>21. TO-070</p></td><td><p>Dueré - Formoso do Araguaia - Sandolândia</p></td><td><p>164,06</p></td><td><p>6,21</p></td><td><p>1.439.777,25</p></td></tr><tr><td><p>22. TO-181</p></td><td><p>COBRAPE - Entr. BR-242 - Fundação Bradesco</p></td><td><p>62,33</p></td><td><p>26,74</p></td><td><p>6.199.620,56</p></td></tr><tr><td><p>23. TO-181</p></td><td><p>Sandolândia - Araguaçu</p></td><td><p>48,77</p></td><td><p>3,55</p></td><td><p>823.061,07</p></td></tr><tr><td><p>24. TO-280</p></td><td><p>Almas - Natividade</p></td><td><p>76,25</p></td><td><p>1,20</p></td><td><p>278.217,83</p></td></tr><tr><td><p>25. TO-239</p></td><td><p>Povoado Tarumã - Araguacema</p></td><td><p>25,75</p></td><td><p>0,94</p></td><td><p>217.937,30</p></td></tr><tr><td><p>26. TO-342</p></td><td><p>Entr. TO 348 - Dois Irmãos do Tocantins - Entr. BR-153 (Miranorte)</p></td><td><p>127,32</p></td><td><p>10,19</p></td><td><p>2.362.533,04</p></td></tr><tr><td><p>27. TO-348</p></td><td><p>Araguacema - Entr. TO-342 (Dois Irmãos do Tocantins)</p></td><td><p>49,65</p></td><td><p>15,40</p></td><td><p>3.570.462,10</p></td></tr><tr><td><p>28+ TO-348</p></td><td><p>Entr. BR-153 (Barrolândia) - Entr. TO-080 (Luzimanges)</p></td><td><p>61,21</p></td><td><p>19,54</p></td><td><p>4.530.313,61</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>1.356,43</p></td><td><p>238,38</p></td><td><p>55.267.971,18</p></td></tr></table>
+| Rodovia | Trecho | Extensão/km | Extensão Reparo km | Custo (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 06. TO-020 | Trevo TO-050 (BR-010) - Aparecida do Rio Negro | 68,58 | 11,40 | 2.643.069,35 |
+| 07. TO-030 | Taquaralto - Taquaruçu - Buritirana | 50,41 | 6,80 | 1.576.567,68 |
+| 08. TO-030 | Santa Tereza do Tocantins - Novo Acordo | 50,89 | 0,67 | 155.338,29 |
+| 09. TO-050 | Porto Nacional - Silvanópolis | 55,56 | 17,18 | 3.983.151,88 |
+| 10. TO-130 | Santa Tereza do Tocantins - Ponte Alta do Tocantins | 69,84 | 2,85 | 660.767,34 |
+| 11. TO-010 | Babaçulândia - Wanderlandia | 54,87 | 25,95 | 6.016.460,49 |
+| 12. TO-010 | Wanderlandia (Entr. BR-153) - Entr. TO-416 (Riachinho) | 56,73 | 18,19 | 4.217.318,55 |
+| 13. TO-226 | Campos Lindos - Goiatins | 90,12 | 1,34 | 310.676,57 |
+| 14. TO-230 | BR-153 - Bandeirantes do Tocantins - Povoado Dezenove -<br>Arapoema - Páu D'arco | 114,02 | 32,26 | 7.479.422,56 |
+| 15. TO-422 | BR-153 (Daiara de Araguaina) - ZPE | 15,53 | 11,15 | 2.585.107,30 |
+| 16. TO-427 | Entr.TO-226 (Garimpinho) - Pau D'arco | 29,98 | 13,58 | 3.148.498,40 |
+| 17. TO-210 | Angico - Ananás | 26,59 | 3,95 | 915.800,34 |
+| 18. TO-164 | Itaporã do Tocantins - Colmeia | 23,40 | 5,43 | 1.258.935,66 |
+| 19. TO-239 | Entr. BR-153 - Presidente Kennedy | 2,00 | 2,00 | 463.696,38 |
+| 20. TO-336 | Colmeia - Guarai | 32,57 | 1,86 | 431.237,63 |
+| 21. TO-070 | Dueré - Formoso do Araguaia - Sandolândia | 164,06 | 6,21 | 1.439.777,25 |
+| 22. TO-181 | COBRAPE - Entr. BR-242 - Fundação Bradesco | 62,33 | 26,74 | 6.199.620,56 |
+| 23. TO-181 | Sandolândia - Araguaçu | 48,77 | 3,55 | 823.061,07 |
+| 24. TO-280 | Almas - Natividade | 76,25 | 1,20 | 278.217,83 |
+| 25. TO-239 | Povoado Tarumã - Araguacema | 25,75 | 0,94 | 217.937,30 |
+| 26. TO-342 | Entr. TO 348 - Dois Irmãos do Tocantins - Entr. BR-153 (Miranorte) | 127,32 | 10,19 | 2.362.533,04 |
+| 27. TO-348 | Araguacema - Entr. TO-342 (Dois Irmãos do Tocantins) | 49,65 | 15,40 | 3.570.462,10 |
+| 28+ TO-348 | Entr. BR-153 (Barrolândia) - Entr. TO-080 (Luzimanges) | 61,21 | 19,54 | 4.530.313,61 |
+| Total do Programa | 1.356,43 | 238,38 | 55.267.971,18 |  |
 
 D - Programa de execução de terraplenagem e pavimentação asfáltica
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/km</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>29. TO-12</p></td><td><p>Tocantinópoliss - Ribeirão Grande</p></td><td><p>7,80</p></td><td><p>3.976.196,04</p></td></tr><tr><td><p>Total do Programa</p></td><td></td><td><p>3.976.196,04</p></td></tr></table>
+| Rodovia | Trecho | Extensão/km | Custo (R$1,00) |
+| --- | --- | --- | --- |
+| 29. TO-12 | Tocantinópoliss - Ribeirão Grande | 7,80 | 3.976.196,04 |
+| Total do Programa |  | 3.976.196,04 |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discrição</p></td><td><p>Trimestre</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de execução de obra de arte especiais</p></td><td><p>0,00</p></td><td><p>355.000,00</p></td><td><p>353.163,48</p></td><td><p>0,00</p></td><td><p>708.163,48</p></td></tr><tr><td><p>C - B - Programa de elaboração de projetos rodoviários</p></td><td><p>0,00</p></td><td><p>1.410.000,00</p></td><td><p>1.404.951,33</p></td><td><p>0,00</p></td><td><p>2.814.951,33</p></td></tr><tr><td><p>C - Programa de recuperação de rodovias pavimentadas</p></td><td><p>0,00</p></td><td><p>27.920.000,00</p></td><td><p>27.347.971,18</p></td><td><p>0,00</p></td><td><p>55.267.971,18</p></td></tr><tr><td><p>D - Programa de execução de terraplenagem e pavimentação asfáltica</p></td><td><p>0,00</p></td><td><p>1.325.399,00</p></td><td><p>1.325.399,00</p></td><td><p>1.325.398,04</p></td><td><p>3.976.196,04</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>0,00</p></td><td><p>31.010.399,00</p></td><td><p>30.431.484,99</p></td><td><p>1.325.398,04</p></td><td><p>62.767.282,03</p></td></tr></table>
+| Discrição | Trimestre | Total Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de execução de obra de arte especiais | 0,00 | 355.000,00 | 353.163,48 | 0,00 | 708.163,48 |
+| C - B - Programa de elaboração de projetos rodoviários | 0,00 | 1.410.000,00 | 1.404.951,33 | 0,00 | 2.814.951,33 |
+| C - Programa de recuperação de rodovias pavimentadas | 0,00 | 27.920.000,00 | 27.347.971,18 | 0,00 | 55.267.971,18 |
+| D - Programa de execução de terraplenagem e pavimentação asfáltica | 0,00 | 1.325.399,00 | 1.325.399,00 | 1.325.398,04 | 3.976.196,04 |
+| Total da Unidade da Federação | 0,00 | 31.010.399,00 | 30.431.484,99 | 1.325.398,04 | 62.767.282,03 |

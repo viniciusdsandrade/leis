@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70558/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70558/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70558"
-sha256_texto: "223696a8ad9d0c52ce9c49adda5a185ac32dfe6f61ca61bd1c6a5fc7adadc417"
+sha256_texto: "191fc8bc0e684f9b6802bbe824fb9900202b6570e598bf54d626ae1527508462"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 18, de 21 de dezembro de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Conceder Registro de Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>e-Processo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>071.181.759-60</p>  			</td>  			<td>  				<p>Mariana  				de Almeida Faria Peixoto</p>  			</td>  			<td>  				<p>12719.720977/2015-24</p>  			</td>  		</tr>  	</table>
+| CPF | Nome | e-Processo |
+| --- | --- | --- |
+| 071.181.759-60 | Mariana de Almeida Faria Peixoto | 12719.720977/2015-24 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43852/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43852/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43852"
-sha256_texto: "645673f5b25b4802a07e8a8fa8129a61fa8672f46b89073129e74527daf64aea"
+sha256_texto: "75ced803037a48b0a46caa07942c153c6d0fe40ae54dc17c8cda6d42941f2752"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 20, de 12 de julho de 2013
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Inscrever no Registro de Despachantes Aduaneiros, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, com automática exclusão do Registro de Ajudantes de Despachante Aduaneiros, as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ALINE OLIVET GRUBBA    OLIVEIRA</p>    </td>    <td>    <p>038.820.709-43</p>    </td>    <td>    <p>15165.722146/2013-27</p>    </td>   </tr>  </table>
+| Nome | CPF | PROCESSO |
+| --- | --- | --- |
+| ALINE OLIVET GRUBBA OLIVEIRA | 038.820.709-43 | 15165.722146/2013-27 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

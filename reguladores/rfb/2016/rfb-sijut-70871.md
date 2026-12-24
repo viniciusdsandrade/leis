@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70871/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70871/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70871"
-sha256_texto: "ac045c45ffa3aeb33f7216e88233b6ee2729ebf46d0d05f1eff6ad01d107aff1"
+sha256_texto: "c362d167d88e5eb20f8201a69318164caac52d46a8e4bf9332ff842cf6b5bdbd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 1, de 8 de janeiro de 2016
@@ -41,4 +41,10 @@ Relação das pessoas físicas e jurídicas excluídas do Parcelamento Especial 
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Parcelamento  			Especial (Paes)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.427.015/0001-30</p>  		</td>  		<td>  			<p>EMPRESA  			DE BENEFICIAMENTO DE MATERIAL DE CONSTRUCAO LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.426.026/0001-45</p>  		</td>  		<td>  			<p>MUNDO  			DO BALLET COMERCIO E INDUSTRIA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>136.631.513-87</p>  		</td>  		<td>  			<p>CAMILO  			NUNES NOGUEIRA</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Parcelamento Especial (Paes)</td></tr>
+<tr><td>CNPJ</td><td>NOME</td></tr>
+<tr><td>00.427.015/0001-30</td><td>EMPRESA DE BENEFICIAMENTO DE MATERIAL DE CONSTRUCAO LTDA</td></tr>
+<tr><td>07.426.026/0001-45</td><td>MUNDO DO BALLET COMERCIO E INDUSTRIA LTDA</td></tr>
+<tr><td>136.631.513-87</td><td>CAMILO NUNES NOGUEIRA</td></tr>
+</table>

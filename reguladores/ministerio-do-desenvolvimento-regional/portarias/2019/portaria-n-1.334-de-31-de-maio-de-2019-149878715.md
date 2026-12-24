@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Ibotirama</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>074</p></td><td><p>13/05/2019</p></td><td><p>59051.006953/2019-47</p></td></tr><tr><td><p>BA</p></td><td><p>Lauro de Freitas</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>4.419</p></td><td><p>10/05/2019</p></td><td><p>59051.006951/2019-58</p></td></tr><tr><td><p>RR</p></td><td><p>Caracaraí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>008</p></td><td><p>15/04/2019</p></td><td><p>59051.006846/2019-19</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Ibotirama | Seca - 1.4.1.2.0 | 074 | 13/05/2019 | 59051.006953/2019-47 |
+| BA | Lauro de Freitas | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 4.419 | 10/05/2019 | 59051.006951/2019-58 |
+| RR | Caracaraí | Estiagem - 1.4.1.1.0 | 008 | 15/04/2019 | 59051.006846/2019-19 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

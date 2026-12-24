@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43902"
-sha256_texto: "b73b2d893def12e042ad82dfb8a67b58840725053eabddb350b3e21468df8d77"
+sha256_texto: "878758f4c5a20b16099835bad734b881a3bdbb157c495e42b0e66a1c98ffa863"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 12, de 14 de junho de 2013
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lhe são c
 
 Nome: ELBER SOARES DINIZ
 
-<table>   <tr>    <td>    <p>CPFs CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>103.847.889-80 </p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+103.847.889-80
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

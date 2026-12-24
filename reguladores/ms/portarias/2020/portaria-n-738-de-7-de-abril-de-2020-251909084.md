@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIO CREDENCIADO - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>eCR 1</p></td><td><p>eCR 2</p></td><td><p>eCR 3</p></td></tr><tr><td></td><td></td><td></td><td><p>eCR I - Novo</p></td><td><p>eCR I - Total após Credenciamento</p></td><td><p>eCR II - Novo</p></td><td><p>eCR II - Total após Credenciamento</p></td><td><p>eCR III - Novo</p></td><td><p>eCR III - Total após Credenciamento</p></td></tr><tr><td><p>RJ</p></td><td><p>330350</p></td><td><p>Nova Iguaçu</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | eCR 1 | eCR 2 | eCR 3 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | eCR I - Novo | eCR I - Total após Credenciamento | eCR II - Novo | eCR II - Total após Credenciamento | eCR III - Novo | eCR III - Total após Credenciamento |
+| RJ | 330350 | Nova Iguaçu | 0 | 0 | 0 | 1 | 1 | 1 |

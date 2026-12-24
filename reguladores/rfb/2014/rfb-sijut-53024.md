@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53024/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53024/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53024"
-sha256_texto: "250db9034a949ef84a316fb28f31989f8cf507c3512edf57fec56d508919c122"
+sha256_texto: "c49039fd5a28c08e5cd2d5b1af7bcf8c15da54d6e59afada5b97116dbbcb3cdb"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 3, de 4 de junho de 2014
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos – as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos, com efeitos a partir de 1º de julho de 2014.
 
-<table>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>Razão  									Social</p>  								</td>  								<td>  									<p>CNPJ</p>  								</td>  								<td>  									<p>Processo</p>  								</td>  							</tr>  							<tr>  								<td>  									<p> INDUSTRIA  									TEXTIL MONTECATINI LTDA - ME</p>  								</td>  								<td>  									<p>81.239.691/0001-82  									  									</p>  								</td>  								<td>  									<p> 10950.722.978/2014-54</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>STUGA  									- COMERCIO DE CONFECCOES LTDA - EPP   									</p>  								</td>  								<td>  									<p>80.837.255/0001-42</p>  								</td>  								<td>  									<p>10950.722.979/2014-07</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>COMERCIAL  									DE TINTAS CAMPO MOURAO LTDA - ME</p>  								</td>  								<td>  									<p>79.437.695/0001-23  									  									</p>  								</td>  								<td>  									<p>10950.722.980/2014-23</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>TRANSPORTADORA  									AGUA DO MEL LTDA - ME</p>  								</td>  								<td>  									<p>81.428.195/0001-77</p>  								</td>  								<td>  									<p>10950.722.981/2014-78</p>  								</td>  							</tr>  						</table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| INDUSTRIA TEXTIL MONTECATINI LTDA - ME | 81.239.691/0001-82 | 10950.722.978/2014-54 |
+| STUGA - COMERCIO DE CONFECCOES LTDA - EPP | 80.837.255/0001-42 | 10950.722.979/2014-07 |
+| COMERCIAL DE TINTAS CAMPO MOURAO LTDA - ME | 79.437.695/0001-23 | 10950.722.980/2014-23 |
+| TRANSPORTADORA AGUA DO MEL LTDA - ME | 81.428.195/0001-77 | 10950.722.981/2014-78 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

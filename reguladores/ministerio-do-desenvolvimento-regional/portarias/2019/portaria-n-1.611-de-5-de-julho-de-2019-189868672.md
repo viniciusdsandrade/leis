@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Careiro da Várzea</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>040</p></td><td><p>16/05/2019</p></td><td><p>59051.007096/2019-01</p></td></tr><tr><td><p>BA</p></td><td><p>Tremedal</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>021</p></td><td><p>03/04/2019</p></td><td><p>59051.006911/2019-14</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Careiro da Várzea | Inundações - 1.2.1.0.0 | 040 | 16/05/2019 | 59051.007096/2019-01 |
+| BA | Tremedal | Estiagem - 1.4.1.1.0 | 021 | 03/04/2019 | 59051.006911/2019-14 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.100266/2023-87</p></td>      <td rowspan="1" colspan="1"><p>XXX.261.102-XX</p></td>      <td rowspan="1" colspan="1"><p>SARA ARAUJO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>4305744</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.089583/2023-35</p></td>      <td rowspan="1" colspan="1"><p>XXX.209.851-XX</p></td>      <td rowspan="1" colspan="1"><p>LIDIANE SANTOS SOUSA</p></td>      <td rowspan="1" colspan="1"><p>1205592</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>PORTO WALTER</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.100266/2023-87 | XXX.261.102-XX | SARA ARAUJO DA SILVA | 4305744 | RS | PORTO ALEGRE | 04/09/2023 |
+| 25000.089583/2023-35 | XXX.209.851-XX | LIDIANE SANTOS SOUSA | 1205592 | AC | PORTO WALTER | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.100266/2023-87</p></td>      <td rowspan="1" colspan="1"><p>XXX.261.102-XX</p></td>      <td rowspan="1" colspan="1"><p>SARA ARAUJO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1205642</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>PORTO WALTER</p></td>      <td rowspan="1" colspan="1"><p>17/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.089583/2023-35</p></td>      <td rowspan="1" colspan="1"><p>XXX.209.851-XX</p></td>      <td rowspan="1" colspan="1"><p>LIDIANE SANTOS SOUSA</p></td>      <td rowspan="1" colspan="1"><p>4306372</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>16/12/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.100266/2023-87 | XXX.261.102-XX | SARA ARAUJO DA SILVA | 1205642 | AC | PORTO WALTER | 17/12/2024 |
+| 25000.089583/2023-35 | XXX.209.851-XX | LIDIANE SANTOS SOUSA | 4306372 | RS | PORTO ALEGRE | 16/12/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -581,8 +581,351 @@ ROGÉRIO MARINHO
 
 a) QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MINISTÉRIO DO DESENVOLVIMENTO REGIONAL:
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/ FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ASSESSORIA ESPECIAL</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>7</p></td><td><p>Assessor Especial</p></td><td><p>DAS 102.5</p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>GABINETE</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>6</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>26</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria Técnica e Administrativa</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>FCPE 102.3</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria de Cerimonial</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria Internacional</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ASSESSORIA ESPECIAL DE RELAÇÕES INSTITUCIONAIS</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Acompanhamento Legislativo</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Federativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CONSULTORIA JURÍDICA</p></td><td><p>1</p></td><td><p>Consultor Jurídico</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Matéria Administrativa</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Convênios</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Estratégicos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Habitacionais e Urbanos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>NE</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Secretário-Adjunto</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Ouvidoria-Geral</p></td><td><p>1</p></td><td><p>Ouvidor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>FCPE 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria-Geral</p></td><td><p>1</p></td><td><p>Corregedor</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>FCPE 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Regulação, Parcerias e Arranjos Institucionais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Representação na Região Norte</p></td><td><p>1</p></td><td><p>Chefe de Representação</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Representação na Região Nordeste</p></td><td><p>1</p></td><td><p>Chefe de Representação</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Representação na Região Sudeste</p></td><td><p>1</p></td><td><p>Chefe de Representação</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Representação na Região Sul</p></td><td><p>1</p></td><td><p>Chefe de Representação</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ASSESSORIA ESPECIAL DE CONTROLE INTERNO</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação-Geral de Governança e Integridade</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Inteligência e Riscos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUBSECRETARIA DE FUNDOS E INCENTIVOS FISCAIS</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão do Fundo de Garantia do Tempo de Serviço</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão dos Fundos Constitucionais de Financiamento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão dos Fundos de Desenvolvimento Regional, de Investimentos e dos Incentivos Fiscais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA DE COORDENAÇÃO ESTRUTURAL E GESTÃO CORPORATIVA</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE GESTÃO ESTRATÉGICA E COORDENAÇÃO ESTRUTURAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>Coordenação-Geral de Planejamento Institucional e Desenvolvimento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Informações Estratégicas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Articulação Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Processos e Inovação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Integração e Projetos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Suporte Logístico</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>3</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>7</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UNIDADE | CARGO/ FUNÇÃO/Nº | DENOMINAÇÃO CARGO/FUNÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ASSESSORIA ESPECIAL | 1 | Chefe de Assessoria | DAS 101.6 |
+|  | 7 | Assessor Especial | DAS 102.5 |
+| Coordenação-Geral de Gestão Integrada | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 1 | Assistente | DAS 102.2 |
+| GABINETE | 1 | Chefe de Gabinete | DAS 101.5 |
+|  | 4 | Assessor | DAS 102.4 |
+|  | 6 | Assessor Técnico | DAS 102.3 |
+|  | 3 | Assistente | DAS 102.2 |
+|  | 26 |  | FG-1 |
+|  | 4 |  | FG-2 |
+| Assessoria Técnica e Administrativa | 1 | Chefe de Assessoria | DAS 101.4 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assessor Técnico | FCPE 102.3 |
+|  | 2 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Assessoria de Comunicação Social | 1 | Chefe de Assessoria | DAS 101.4 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+|  | 2 | Assistente | DAS 102.2 |
+|  | 2 | Assistente Técnico | DAS 102.1 |
+| Assessoria de Cerimonial | 1 | Chefe de Assessoria | DAS 101.4 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+|  | 2 | Assistente | DAS 102.2 |
+|  | 2 | Assistente Técnico | DAS 102.1 |
+| Assessoria Internacional | 1 | Chefe de Assessoria | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| ASSESSORIA ESPECIAL DE RELAÇÕES INSTITUCIONAIS | 1 | Chefe de Assessoria | DAS 101.6 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Gestão Integrada | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral de Acompanhamento Legislativo | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Assuntos Federativos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| CONSULTORIA JURÍDICA | 1 | Consultor Jurídico | DAS 101.5 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Matéria Administrativa | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Convênios | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Assuntos Estratégicos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Assuntos Habitacionais e Urbanos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | NE |
+|  | 1 | Secretário-Adjunto | DAS 101.6 |
+|  | 2 | Assessor | DAS 102.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 2 | Assistente Técnico | DAS 102.1 |
+| Ouvidoria-Geral | 1 | Ouvidor | DAS 101.4 |
+|  | 1 | Assessor Técnico | FCPE 102.3 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Corregedoria-Geral | 1 | Corregedor | FCPE 101.4 |
+|  | 2 | Assessor Técnico | FCPE 102.3 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação-Geral de Regulação, Parcerias e Arranjos Institucionais | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Representação na Região Norte | 1 | Chefe de Representação | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Representação na Região Nordeste | 1 | Chefe de Representação | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Representação na Região Sudeste | 1 | Chefe de Representação | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Representação na Região Sul | 1 | Chefe de Representação | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| ASSESSORIA ESPECIAL DE CONTROLE INTERNO | 1 | Chefe de Assessoria | DAS 101.5 |
+| Coordenação-Geral de Governança e Integridade | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Inteligência e Riscos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| SUBSECRETARIA DE FUNDOS E INCENTIVOS FISCAIS | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Gestão do Fundo de Garantia do Tempo de Serviço | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Coordenação-Geral de Gestão dos Fundos Constitucionais de Financiamento | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Coordenação-Geral de Gestão dos Fundos de Desenvolvimento Regional, de Investimentos e dos Incentivos Fiscais | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| SECRETARIA DE COORDENAÇÃO ESTRUTURAL E GESTÃO CORPORATIVA | 1 | Secretário | DAS 101.6 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| DIRETORIA DE GESTÃO ESTRATÉGICA E COORDENAÇÃO ESTRUTURAL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Planejamento Institucional e Desenvolvimento | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação-Geral de Informações Estratégicas | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Articulação Institucional | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação-Geral de Gestão de Processos e Inovação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação-Geral de Integração e Projetos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DIRETORIA DE ADMINISTRAÇÃO | 1 | Diretor | DAS 101.5 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Tecnologia da Informação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Suporte Logístico | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 2 | Assistente | DAS 102.2 |
+| Coordenação | 3 | Coordenador | DAS 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| Serviço | 7 | Chefe | DAS 101.1 |
 
-<table><tr></tr><tr><td><p>DIRETORIA DE ORÇAMENTO E FINANÇAS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Prestação de Contas de Convênios e de Tomada de Contas Especial</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CENTRO NACIONAL DE GERENCIAMENTO DE RISCOS E DESASTRES</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gerenciamento de Riscos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gerenciamento de Desastres</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>3</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE ARTICULAÇÃO E GESTÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Articulação do Sistema Nacional de Proteção e Defesa Civil</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE OBRAS DE PROTEÇÃO E DEFESA CIVIL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Restabelecimento e Reconstrução</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Prevenção e Programas Estratégicos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Estudos e Avaliação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA NACIONAL DE SEGURANÇA HÍDRICA</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Gerente de Projeto</p></td><td><p>DAS 103.4</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE OBRAS HÍDRICAS E APOIO A ESTUDOS SOBRE SEGURANÇA HÍDRICA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Análise de Estudos e Projetos de Infraestrutura Hídrica</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Supervisão de Obras</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Acordos e Convênios</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE PROJETOS ESTRATÉGICOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Gerente de Projeto</p></td><td><p>DAS 103.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Estudos e Projetos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Obras e Fiscalização em Recife</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Contratos e Orçamento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Programas Ambientais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE RECURSOS HÍDRICOS E REVITALIZAÇÃO DE BACIAS HIDROGRÁFICAS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Planejamento e Políticas de Recursos Hídricos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Revitalização de Bacias Hidrográficas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão dos Recursos Hídricos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| DIRETORIA DE ORÇAMENTO E FINANÇAS | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Serviço | 2 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Orçamento e Finanças | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+|  | 4 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Execução Orçamentária e Financeira | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 3 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Prestação de Contas de Convênios e de Tomada de Contas Especial | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| SECRETARIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL | 1 | Secretário | DAS 101.6 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| CENTRO NACIONAL DE GERENCIAMENTO DE RISCOS E DESASTRES | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Gerenciamento de Riscos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Gerenciamento de Desastres | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 3 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE ARTICULAÇÃO E GESTÃO | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Gestão | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Articulação do Sistema Nacional de Proteção e Defesa Civil | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE OBRAS DE PROTEÇÃO E DEFESA CIVIL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Restabelecimento e Reconstrução | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Prevenção e Programas Estratégicos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Estudos e Avaliação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| SECRETARIA NACIONAL DE SEGURANÇA HÍDRICA | 1 | Secretário | DAS 101.6 |
+|  | 1 | Gerente de Projeto | DAS 103.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 2 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão Integrada | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE OBRAS HÍDRICAS E APOIO A ESTUDOS SOBRE SEGURANÇA HÍDRICA | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Análise de Estudos e Projetos de Infraestrutura Hídrica | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Supervisão de Obras | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Gestão de Acordos e Convênios | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE PROJETOS ESTRATÉGICOS | 1 | Diretor | DAS 101.5 |
+|  | 1 | Gerente de Projeto | DAS 103.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Estudos e Projetos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Obras e Fiscalização em Recife | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Contratos e Orçamento | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Programas Ambientais | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE RECURSOS HÍDRICOS E REVITALIZAÇÃO DE BACIAS HIDROGRÁFICAS | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Planejamento e Políticas de Recursos Hídricos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Revitalização de Bacias Hidrográficas | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Gestão dos Recursos Hídricos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
 
-<table><tr></tr><tr><td><p>SECRETARIA NACIONAL DE MOBILIDADE E DESENVOLVIMENTO REGIONAL E URBANO</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>3</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada de Mobilidade</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada de Desenvolvimento Regional e Urbano</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE ESTRUTURAÇÃO REGIONAL E URBANA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Análise de Projetos de Estruturação Regional e Urbana</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Obras e Aquisições</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE DESENVOLVIMENTO REGIONAL E URBANO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão do Território</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação-Geral de Sistemas Produtivos e Inovadores</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Agricultura Irrigada</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Apoio à Gestão Regional e Urbana</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE PROJETOS DE MOBILIDADE E SERVIÇOS URBANOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Ações Estratégicas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Análise de Empreendimentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Monitoramento de Empreendimentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Empreendimentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA NACIONAL DE HABITAÇÃO</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>3</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE PRODUÇÃO HABITACIONAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Apoio à Produção de Empreendimentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Estratégicos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Financiamento Habitacional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE URBANIZAÇÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Urbanização de Assentamentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Regularização Fundiária Urbana</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Melhoria Habitacional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA NACIONAL DE SANEAMENTO</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Integrada</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE REPASSES A PROJETOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Projetos de Água e Esgoto</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Saneamento Integrado, Resíduos e Drenagem</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Operações de Saneamento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE FINANCIAMENTO DE PROJETOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Projetos do Setor Público</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Projetos do Setor Privado</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr></table>
+| SECRETARIA NACIONAL DE MOBILIDADE E DESENVOLVIMENTO REGIONAL E URBANO | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 3 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão Integrada de Mobilidade | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Coordenação-Geral de Gestão Integrada de Desenvolvimento Regional e Urbano | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE ESTRUTURAÇÃO REGIONAL E URBANA | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Análise de Projetos de Estruturação Regional e Urbana | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Obras e Aquisições | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| DEPARTAMENTO DE DESENVOLVIMENTO REGIONAL E URBANO | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Gestão do Território | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação-Geral de Sistemas Produtivos e Inovadores | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Agricultura Irrigada | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Apoio à Gestão Regional e Urbana | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE PROJETOS DE MOBILIDADE E SERVIÇOS URBANOS | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Ações Estratégicas | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Análise de Empreendimentos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Monitoramento de Empreendimentos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Gestão de Empreendimentos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| SECRETARIA NACIONAL DE HABITAÇÃO | 1 | Secretário | DAS 101.6 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 2 | Assistente | DAS 102.2 |
+| Coordenação | 3 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão Integrada | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE PRODUÇÃO HABITACIONAL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Apoio à Produção de Empreendimentos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Assuntos Estratégicos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Financiamento Habitacional | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE URBANIZAÇÃO | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Urbanização de Assentamentos | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Regularização Fundiária Urbana | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Melhoria Habitacional | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| SECRETARIA NACIONAL DE SANEAMENTO | 1 | Secretário | DAS 101.6 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 2 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão Integrada | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE REPASSES A PROJETOS | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Projetos de Água e Esgoto | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Saneamento Integrado, Resíduos e Drenagem | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Operações de Saneamento | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE FINANCIAMENTO DE PROJETOS | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Projetos do Setor Público | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Projetos do Setor Privado | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |

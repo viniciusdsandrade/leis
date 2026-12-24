@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.034976/2014-11</p></td><td><p>CARLOS GALARDY ESPINOSA</p></td><td><p>1300837</p></td><td><p>AM</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA ALTO SOLIMOES</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.034976/2014-11 | CARLOS GALARDY ESPINOSA | 1300837 | AM | DISTRITO SANITARIO ESPECIAL INDIGENA ALTO SOLIMOES |

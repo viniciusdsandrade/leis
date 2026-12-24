@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73923/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73923/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73923"
-sha256_texto: "13dc25dea997a341d8a4effb500ddfe0f883fbfb1c8bc77310266f5a51180d83"
+sha256_texto: "f50c8b97d101d6b233dab385c468ea111a7966d39abcb5b79788bfd4b771a640"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/MAC nº 15, de 13 de maio de 2016
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MACEIÓ/AL, tendo em vista a competê
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DO EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.343.158/0001-43</p>  		</td>  		<td>  			<p>LABORATÓRIO  			FARMECÊUTICO DE ALAGOAS S/A</p>  		</td>  		<td>  			<p>11657.720112/2014-96</p>  		</td>  		<td>  			<p>31/05/2016</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DO EFEITO |
+| --- | --- | --- | --- |
+| 12.343.158/0001-43 | LABORATÓRIO FARMECÊUTICO DE ALAGOAS S/A | 11657.720112/2014-96 | 31/05/2016 |
 
 **Art. 2°** A exclusão deve-se ao fato de que foi caracterizada a incidência na hipótese prevista no art. 5º, II da Lei nº 9.964, de 2000 (inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000) e no art. 5º, XI, da retro citada Lei (a pessoa jurídica optante pelo REFIS será dele excluída nas seguintes hipóteses, mediante ato do Comitê Gestor: XI – suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos). Tais ocorrências constam detalhadas na "Representação para Exclusão do REFIS" nos processos acima discriminados, conforme a infringência da pessoa jurídica à legislação de regência.
 

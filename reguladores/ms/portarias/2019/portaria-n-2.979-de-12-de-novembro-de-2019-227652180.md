@@ -355,7 +355,13 @@ DA METODOLOGIA DE CÁLCULO DA CAPITAÇÃO PONDERADA
 
 Quantitativo potencial de pessoas cadastradas por equipe - de acordo com a classificação geográfica do município (IBGE)
 
-<table><tr></tr><tr><td><p>Classificação do município pelo IBGE</p></td><td><p>Quantitativo potencial de pessoas cadastradas por equipe de saúde da família</p></td><td><p>Quantitativo potencial de pessoas cadastradas por equipe de atenção primária modalidade I -20h</p></td><td><p>Quantitativo potencial de pessoas cadastradas por equipe de atenção primária modalidade II - 30 h</p></td></tr><tr><td><p>1 - Urbano</p></td><td><p>4.000 pessoas</p></td><td><p>2.000 pessoas</p></td><td><p>3.000 pessoas</p></td></tr><tr><td><p>2- Intermediário Adjacente</p></td><td><p>2.750 pessoas</p></td><td><p>1.375 pessoas</p></td><td><p>2.063 pessoas</p></td></tr><tr><td><p>3 - Rural Adjacente</p></td><td></td><td></td><td></td></tr><tr><td><p>4 - Intermediário Remoto</p></td><td><p>2.000 pessoas</p></td><td><p>1.000 pessoas</p></td><td><p>1.500 pessoas</p></td></tr><tr><td><p>5 - Rural Remoto</p></td><td></td><td></td><td></td></tr></table>
+| Classificação do município pelo IBGE | Quantitativo potencial de pessoas cadastradas por equipe de saúde da família | Quantitativo potencial de pessoas cadastradas por equipe de atenção primária modalidade I -20h | Quantitativo potencial de pessoas cadastradas por equipe de atenção primária modalidade II - 30 h |
+| --- | --- | --- | --- |
+| 1 - Urbano | 4.000 pessoas | 2.000 pessoas | 3.000 pessoas |
+| 2- Intermediário Adjacente | 2.750 pessoas | 1.375 pessoas | 2.063 pessoas |
+| 3 - Rural Adjacente |  |  |  |
+| 4 - Intermediário Remoto | 2.000 pessoas | 1.000 pessoas | 1.500 pessoas |
+| 5 - Rural Remoto |  |  |  |
 
 Fórmula para cálculo da pontuação do município ou Distrito Federal para definição do valor total da capitação ponderada, conforme definido no § 5º do art. 12 A.
 

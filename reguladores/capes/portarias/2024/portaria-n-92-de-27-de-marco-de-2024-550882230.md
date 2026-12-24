@@ -75,8 +75,26 @@ DENISE PIRES DE CARVALHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p>Cota de bolsas e/ou auxílios dos cursos de mestrado</p></td>      <td rowspan="1" colspan="1"><p>Cota de bolsas ou auxílios de mestrado da pró-reitoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1 a 10</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21 a 30</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>31 a 50</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>51 a 70</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>71 a 100</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>101 a 150</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Superior a 150</p></td>      <td rowspan="1" colspan="1"><p>5% do total</p></td>     </tr>    </tbody>   </table>
+| Faixa | Cota de bolsas e/ou auxílios dos cursos de mestrado | Cota de bolsas ou auxílios de mestrado da pró-reitoria |
+| --- | --- | --- |
+| 1 | 1 a 10 | 2 |
+| 2 | 11 a 20 | 3 |
+| 3 | 21 a 30 | 4 |
+| 4 | 31 a 50 | 5 |
+| 5 | 51 a 70 | 6 |
+| 6 | 71 a 100 | 7 |
+| 7 | 101 a 150 | 8 |
+| 8 | Superior a 150 | 5% do total |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p>Cota de bolsas e/ou auxílios dos cursos de doutorado</p></td>      <td rowspan="1" colspan="1"><p>Cota de bolsas ou auxílios de doutorado da pró-reitoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1 a 10</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21 a 30</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>31 a 50</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>51 a 70</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>71 a 100</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>101 a 150</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Superior a 150</p></td>      <td rowspan="1" colspan="1"><p>5% do total</p></td>     </tr>    </tbody>   </table>
+| Faixa | Cota de bolsas e/ou auxílios dos cursos de doutorado | Cota de bolsas ou auxílios de doutorado da pró-reitoria |
+| --- | --- | --- |
+| 1 | 1 a 10 | 2 |
+| 2 | 11 a 20 | 3 |
+| 3 | 21 a 30 | 4 |
+| 4 | 31 a 50 | 5 |
+| 5 | 51 a 70 | 6 |
+| 6 | 71 a 100 | 7 |
+| 7 | 101 a 150 | 8 |
+| 8 | Superior a 150 | 5% do total |

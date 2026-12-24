@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTE</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>150130</p></td><td><p>PA</p></td><td><p>BARCARENA</p></td><td><p>UNIDADE DE ATENDIMENTO ESPECIALIZADO</p></td><td><p>7067941</p></td><td><p>MUNICIPAL</p></td><td><p>38253</p></td><td><p>II</p></td><td><p>17.19 - SERVIÇO DE REFERENCIA PARA DIAGNOSTICO E TRATAMENTO DE LESÕES PRECURSORAS DO CANCER DO COLO DE UTERO SRC</p></td><td><p>5.277,72</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTE | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150130 | PA | BARCARENA | UNIDADE DE ATENDIMENTO ESPECIALIZADO | 7067941 | MUNICIPAL | 38253 | II | 17.19 - SERVIÇO DE REFERENCIA PARA DIAGNOSTICO E TRATAMENTO DE LESÕES PRECURSORAS DO CANCER DO COLO DE UTERO SRC | 5.277,72 |

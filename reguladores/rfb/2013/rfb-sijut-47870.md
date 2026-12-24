@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47870/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47870/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47870"
-sha256_texto: "b6355bbd19da51b2e72ea7a487e8a7d46d35a5890f3afa16e936b8bd312ba139"
+sha256_texto: "bf292fc8a19e25b72dc8a38e9aef99323b609f2e41359728e0b5c7b80bff80e4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JOA nº 59, de 31 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA/SC, tendo em vista a compet�
 
 **Art. 1º** Tornar insubsistente a exclusão da pessoa jurídica relacionada no quadro abaixo, conforme Parecer nº 163 - Sacat/DRF/Joaçaba/SC de 9 de outubro de 2013 exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PORTARIA DE EXCLUSÃO </p>    </td>   </tr>   <tr>    <td>    <p>82.827.718/0001-10 </p>    </td>    <td>    <p>10925.001.568/2010-50 </p>    </td>    <td>    <p>MERCADO DE TECIDOS LEON LTDA    </p>    </td>    <td>    <p>17 </p>    </td>   </tr>  </table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 82.827.718/0001-10 | 10925.001.568/2010-50 | MERCADO DE TECIDOS LEON LTDA | 17 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,6 +33,50 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>TKU</p></td></tr><tr><td><p>Baixada Santista</p></td><td><p>601.595.230</p></td></tr><tr><td><p>CPTM</p></td><td><p>134.714.496</p></td></tr><tr><td><p>Ferrovia do Aço</p></td><td><p>11.266.406.376</p></td></tr><tr><td><p>Linha do Centro</p></td><td><p>253.117.473</p></td></tr><tr><td><p>Portos do Rio</p></td><td><p>2.979.582.319</p></td></tr><tr><td><p>Região Carga Min.</p></td><td><p>1.238.204.598</p></td></tr><tr><td><p>Saudade-Barra</p></td><td><p>1.779.013.378</p></td></tr><tr><td><p>Segregação Leste</p></td><td><p>167.900.173</p></td></tr><tr><td><p>Vale do Paraíba</p></td><td><p>1.480.400.350</p></td></tr></table>
+| Trecho | TKU |
+| --- | --- |
+| Baixada Santista | 601.595.230 |
+| CPTM | 134.714.496 |
+| Ferrovia do Aço | 11.266.406.376 |
+| Linha do Centro | 253.117.473 |
+| Portos do Rio | 2.979.582.319 |
+| Região Carga Min. | 1.238.204.598 |
+| Saudade-Barra | 1.779.013.378 |
+| Segregação Leste | 167.900.173 |
+| Vale do Paraíba | 1.480.400.350 |
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>Segmentos</p></td><td><p>Extensão (Km)</p></td></tr><tr><td><p>Baixada Santista</p></td><td><p>Perequê (ZPG) - Cubatão (ICB)</p></td><td><p>3,292</p></td></tr><tr><td></td><td><p>Cubatão (ICB) - Santos (ISN)</p><p>Perequê (ZPG) - Areais (IAA)</p></td><td><p>12,248</p><p>1,230</p></td></tr><tr><td></td><td><p>Areais (IAA) - Piaçaguera (IPG)</p><p>Piaçaguera (IPG) - Conceiçãozinha (ICZ)</p></td><td><p>3,973</p><p>17,000</p></td></tr><tr><td></td><td><p>Areais (IAA) - Cubatão (ICB)</p><p>Areais (IAA) - Final Ramal das Fábricas (IFA)</p></td><td><p>3,226</p><p>19,000</p></td></tr><tr><td><p>CPTM</p></td><td><p>Suzano Novo (ISU) - Suzano (OSU)</p><p>Suzano (OSU) - Manoel Feio (IEF)</p></td><td><p>3,800</p><p>10,823</p></td></tr><tr><td></td><td><p>Manoel Feio (IEF) - Brás (OBR)</p></td><td><p>30,597</p></td></tr><tr><td></td><td><p>Jundiaí (ZJY) - Brás (OBR)</p></td><td><p>62,705</p></td></tr><tr><td></td><td><p>Brás (OBR) - Raiz Grande da Serra (IRG)</p></td><td><p>35,221</p></td></tr><tr><td><p>Ferrovia do Aço</p></td><td><p>Cel. João Carlos Guedes (FJC) - Saudade (FSE)</p></td><td><p>292,989</p></td></tr><tr><td><p>Linha do Centro</p></td><td><p>Barra do Piraí (FBP) - Benfica (FBF)</p></td><td><p>180,073</p></td></tr><tr><td></td><td><p>Benfica (FBF) - Barbacena (FBC)</p></td><td><p>89,606</p></td></tr><tr><td></td><td><p>Barbacena (FBC) - Dr. Joaquim Murtinho (FDM)</p></td><td><p>112,580</p></td></tr><tr><td></td><td><p>Terminal Cimento Barroso (FAB) - Barbacena (FBC)</p></td><td><p>1,000</p></td></tr><tr><td></td><td><p>Terminal Paraibuna de Metais (FPM) - Benfica (FBF)</p></td><td><p>6,000</p></td></tr><tr><td><p>Portos do Rio</p></td><td><p>Barra do Piraí (FBP) - Posto Km 64 (FQS)</p></td><td><p>44,214</p></td></tr><tr><td></td><td><p>Posto Km 64 (FQS) - Arará (FAR)</p></td><td><p>63,999</p></td></tr><tr><td></td><td><p>Posto Km 64 (FQS) - Brisamar (FBA)</p><p>Brisamar (FBA) - Siderúrgica do Atlântico (HSG)</p></td><td><p>33,332</p><p>16,000</p></td></tr><tr><td></td><td><p>Brisamar (FBA) - Baia Sepetiba (FXS)</p></td><td><p>5,000</p></td></tr><tr><td></td><td><p>Brisamar (FBA) - Porto Sudeste (FOP)</p></td><td><p>3,000</p></td></tr><tr><td></td><td><p>Brisamar (FBA) - Guaíba (FGI)</p></td><td><p>27,120</p></td></tr><tr><td><p>Região Carga Minério</p></td><td><p>Barreiro (FBO) - Ibirité (FIE)</p><p>Olhos D'Água (FLH) - Ibirité (FIE)</p><p>Ibirité (FIE) - Alberto Flores (FAF)</p></td><td><p>12,085</p><p>11,117</p><p>38,933</p></td></tr><tr><td></td><td><p>Córrego do Feijão (FCF) - Alberto Flores (FAF)</p><p>Alberto Flores (FAF) - Jeceaba (FJR)</p></td><td><p>7,000</p><p>69,615</p></td></tr><tr><td></td><td><p>Jeceaba (FJR) - Caetano Lopes (FLP)</p><p>Jeceaba (FJR) - Alça Dupla RR-224 (FLA)</p></td><td><p>5,630</p><p>3,000</p></td></tr><tr><td></td><td><p>Miguel Burnier (EMP) - Dr. Joaquim Murtinho (FDM)</p><p>Ouro Branco (VOB) - Dr. Joaquim Murtinho (FDM)</p><p>Dr. Joaquim Murtinho (FDM) - Caetano Lopes (FLP)</p></td><td><p>19,128</p><p>9,575</p><p>20,697</p></td></tr><tr><td></td><td><p>Caetano Lopes (FLP) - Aça Dupla RR-224 (FLA)</p><p>Aça Dupla RR-224 (FLA) - Cel. João Carlos Guedes (FJC)</p></td><td><p>7,000</p><p>4,737</p></td></tr><tr><td></td><td><p>Otávio Dapieve (FOO) - Posto Alfa (FLF)</p></td><td><p>56,834</p></td></tr><tr><td></td><td><p>Posto Alfa (FLF) Alça Dupla RR-224 (FLA)</p></td><td><p>3,829</p></td></tr><tr><td></td><td><p>Posto Alfa (FLF) - Cel. João Carlos Guedes (FJC)</p></td><td><p>4,159</p></td></tr><tr><td><p>Saudade - Barra</p></td><td><p>Saudade (FSE) - Barra do Piraí (FBP)</p></td><td><p>48,050</p></td></tr><tr><td><p>Segregação Leste</p></td><td><p>Pinheirinho (FPI) - Suzano Novo (ISU)</p></td><td><p>19,202</p></td></tr><tr><td></td><td><p>Jacareí (FJI) - Suzano (OSU)</p></td><td><p>55,105</p></td></tr><tr><td></td><td><p>Suzano Novo (ISU) - Raiz Grande da Serra (IRG)</p><p>Raiz Grande da Serra (IRG) - Piaçaguera (IPG)</p></td><td><p>25,000</p><p>22,136</p></td></tr><tr><td><p>Vale do Paraíba</p></td><td><p>Saudade (FSE) - Pinheirinho (FPI)</p><p>Pinheirinho (FPI) - Manoel Feio (IEF)</p></td><td><p>290,772</p><p>7,072</p></td></tr></table>
+| Trecho | Segmentos | Extensão (Km) |
+| --- | --- | --- |
+| Baixada Santista | Perequê (ZPG) - Cubatão (ICB) | 3,292 |
+|  | Cubatão (ICB) - Santos (ISN)<br>Perequê (ZPG) - Areais (IAA) | 12,248<br>1,230 |
+|  | Areais (IAA) - Piaçaguera (IPG)<br>Piaçaguera (IPG) - Conceiçãozinha (ICZ) | 3,973<br>17,000 |
+|  | Areais (IAA) - Cubatão (ICB)<br>Areais (IAA) - Final Ramal das Fábricas (IFA) | 3,226<br>19,000 |
+| CPTM | Suzano Novo (ISU) - Suzano (OSU)<br>Suzano (OSU) - Manoel Feio (IEF) | 3,800<br>10,823 |
+|  | Manoel Feio (IEF) - Brás (OBR) | 30,597 |
+|  | Jundiaí (ZJY) - Brás (OBR) | 62,705 |
+|  | Brás (OBR) - Raiz Grande da Serra (IRG) | 35,221 |
+| Ferrovia do Aço | Cel. João Carlos Guedes (FJC) - Saudade (FSE) | 292,989 |
+| Linha do Centro | Barra do Piraí (FBP) - Benfica (FBF) | 180,073 |
+|  | Benfica (FBF) - Barbacena (FBC) | 89,606 |
+|  | Barbacena (FBC) - Dr. Joaquim Murtinho (FDM) | 112,580 |
+|  | Terminal Cimento Barroso (FAB) - Barbacena (FBC) | 1,000 |
+|  | Terminal Paraibuna de Metais (FPM) - Benfica (FBF) | 6,000 |
+| Portos do Rio | Barra do Piraí (FBP) - Posto Km 64 (FQS) | 44,214 |
+|  | Posto Km 64 (FQS) - Arará (FAR) | 63,999 |
+|  | Posto Km 64 (FQS) - Brisamar (FBA)<br>Brisamar (FBA) - Siderúrgica do Atlântico (HSG) | 33,332<br>16,000 |
+|  | Brisamar (FBA) - Baia Sepetiba (FXS) | 5,000 |
+|  | Brisamar (FBA) - Porto Sudeste (FOP) | 3,000 |
+|  | Brisamar (FBA) - Guaíba (FGI) | 27,120 |
+| Região Carga Minério | Barreiro (FBO) - Ibirité (FIE)<br>Olhos D'Água (FLH) - Ibirité (FIE)<br>Ibirité (FIE) - Alberto Flores (FAF) | 12,085<br>11,117<br>38,933 |
+|  | Córrego do Feijão (FCF) - Alberto Flores (FAF)<br>Alberto Flores (FAF) - Jeceaba (FJR) | 7,000<br>69,615 |
+|  | Jeceaba (FJR) - Caetano Lopes (FLP)<br>Jeceaba (FJR) - Alça Dupla RR-224 (FLA) | 5,630<br>3,000 |
+|  | Miguel Burnier (EMP) - Dr. Joaquim Murtinho (FDM)<br>Ouro Branco (VOB) - Dr. Joaquim Murtinho (FDM)<br>Dr. Joaquim Murtinho (FDM) - Caetano Lopes (FLP) | 19,128<br>9,575<br>20,697 |
+|  | Caetano Lopes (FLP) - Aça Dupla RR-224 (FLA)<br>Aça Dupla RR-224 (FLA) - Cel. João Carlos Guedes (FJC) | 7,000<br>4,737 |
+|  | Otávio Dapieve (FOO) - Posto Alfa (FLF) | 56,834 |
+|  | Posto Alfa (FLF) Alça Dupla RR-224 (FLA) | 3,829 |
+|  | Posto Alfa (FLF) - Cel. João Carlos Guedes (FJC) | 4,159 |
+| Saudade - Barra | Saudade (FSE) - Barra do Piraí (FBP) | 48,050 |
+| Segregação Leste | Pinheirinho (FPI) - Suzano Novo (ISU) | 19,202 |
+|  | Jacareí (FJI) - Suzano (OSU) | 55,105 |
+|  | Suzano Novo (ISU) - Raiz Grande da Serra (IRG)<br>Raiz Grande da Serra (IRG) - Piaçaguera (IPG) | 25,000<br>22,136 |
+| Vale do Paraíba | Saudade (FSE) - Pinheirinho (FPI)<br>Pinheirinho (FPI) - Manoel Feio (IEF) | 290,772<br>7,072 |

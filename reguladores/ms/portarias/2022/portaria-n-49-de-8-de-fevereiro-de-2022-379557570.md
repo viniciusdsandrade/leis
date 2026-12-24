@@ -39,7 +39,11 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS Inca Lab de Imunogenética Instituto Nacional de Câncer</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 00.394.544/0171-50</p><p>CNES: 2273470</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>MS Inca Lab de Imunogenética Instituto Nacional de Câncer</td><td>CNPJ: 00.394.544/0171-50<br>CNES: 2273470</td></tr>
+</table>
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -47,7 +51,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS Inca Lab de Imunogenética Instituto Nacional de Câncer</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 00.394.544/0171-50</p><p>CNES: 2273470</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>MS Inca Lab de Imunogenética Instituto Nacional de Câncer</td><td>CNPJ: 00.394.544/0171-50<br>CNES: 2273470</td></tr>
+</table>
 
 **Art. 3º** A renovação de autorização e o recadastramento concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

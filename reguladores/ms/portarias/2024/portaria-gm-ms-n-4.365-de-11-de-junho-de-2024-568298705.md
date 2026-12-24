@@ -41,4 +41,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Nome do Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>Nº da proposta SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Nº de leitos</p></td>      <td rowspan="1" colspan="1"><p>Valor (Parcela única)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431490</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>2693801</p></td>      <td rowspan="1" colspan="1"><p>Associação Hospitalar Vila Nova</p></td>      <td rowspan="1" colspan="1"><p>201137</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Gestão | CNES | Nome do Estabelecimento | Nº da proposta SAIPS | Nº de leitos | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431490 | Porto Alegre | Municipal | 2693801 | Associação Hospitalar Vila Nova | 201137 | 25 | R$ 100.000,00 |

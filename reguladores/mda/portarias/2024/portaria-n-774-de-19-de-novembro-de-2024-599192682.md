@@ -43,4 +43,6 @@ CÉSAR FERNANDO SCHIAVON ALDRIGHI
 
 ## ANEXO I — Lista das comunidades quilombolas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SR</p></td>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Nº Processo</p></td>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Área/ha</p></td>      <td rowspan="1" colspan="1"><p>Nº de Famílias</p></td>      <td rowspan="1" colspan="1"><p>Código PNRA</p></td>      <td rowspan="1" colspan="1"><p>Edital RTID no DOU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR(RN)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>54330.000220/2010-19</p></td>      <td rowspan="1" colspan="1"><p>Nova Descoberta</p></td>      <td rowspan="1" colspan="1"><p>Ielmo Marinho</p></td>      <td rowspan="1" colspan="1"><p>448,9959</p></td>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>RN0341000</p></td>      <td rowspan="1" colspan="1"><p>11 e 12/12/2017</p></td>     </tr>    </tbody>   </table>
+| SR | Nº | Nº Processo | Comunidade | Município | Área/ha | Nº de Famílias | Código PNRA | Edital RTID no DOU |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SR(RN) | 1 | 54330.000220/2010-19 | Nova Descoberta | Ielmo Marinho | 448,9959 | 103 | RN0341000 | 11 e 12/12/2017 |

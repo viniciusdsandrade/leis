@@ -21,7 +21,9 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** CRIAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Tabatinga, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Superior de Tecnologia em Agroecologia</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação do Curso Superior de Tecnologia em Agroecologia | Departamento de Ensino, Pesquisa e Extensão | FCC |
 
 **Art. 2º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

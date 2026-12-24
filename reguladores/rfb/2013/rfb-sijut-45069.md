@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45069/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45069/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45069"
-sha256_texto: "229c53e14ee134e868fed61f76f47b6b9319cb3157332790caad7e3e0536f8e2"
+sha256_texto: "0aee751c51f641fb8614ff37ee06a8a6156e0b4366f076e05432f0b21eda38a5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 25, de 21 de agosto de 2013
@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>59.104.737/0001-05 </p>    </td>    <td>    <p>ERISTOFF </p>    </td>    <td>    <p>1000 </p>    </td>    <td>    <p>2208.60.00-00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>59.104.737/0001-05 </p>    </td>    <td>    <p>NATASHA LIMÃO </p>    </td>    <td>    <p>1000 </p>    </td>    <td>    <p>2208.90.00-05 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>59.104.737/0001-05 </p>    </td>    <td>    <p>NATASHA </p>    </td>    <td>    <p>1000 </p>    </td>    <td>    <p>2208.60.00-00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 59.104.737/0001-05 | ERISTOFF | 1000 | 2208.60.00-00 | Q |
+| 59.104.737/0001-05 | NATASHA LIMÃO | 1000 | 2208.90.00-05 | N |
+| 59.104.737/0001-05 | NATASHA | 1000 | 2208.60.00-00 | N |

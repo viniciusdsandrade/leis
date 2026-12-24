@@ -21,11 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Barão de Antonina</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>022</p></td>      <td rowspan="1" colspan="1"><p>05/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011945/2021-37</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SP | Barão de Antonina | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 022 | 05/04/2021 | 59051.011945/2021-37 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>380</p></td>      <td rowspan="1" colspan="1"><p>26/05/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011927/2021-55</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | São Miguel do Iguaçu | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 380 | 26/05/2021 | 59051.011927/2021-55 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

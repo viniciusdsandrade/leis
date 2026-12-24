@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51094/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51094/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51094"
-sha256_texto: "51adf6cb4dac7a3ad72c2a2bdfacde374d6688a5efd7878989dd3132172c8081"
+sha256_texto: "43a1da8836e1f94c58a62dad4a5d4c58781943e1af121518a0a99829a07e9b6e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 43, de 24 de março de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso das atribuiçõ
 
 **Artigo 1º.** Declarar a Baixa da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por se encontrar com seu registro cancelado/extinto na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>RETIREGÁS LTDA</p>    </td>    <td>    <p>04.100.351/0001-25</p>    </td>    <td>    <p>11089.720013/2014-04</p>    </td>    <td>    <p>13/06/2012</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| RETIREGÁS LTDA | 04.100.351/0001-25 | 11089.720013/2014-04 | 13/06/2012 |
 
 ARTHUR CEZAR ROCHA CAZELLA

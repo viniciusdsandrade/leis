@@ -73,7 +73,9 @@ II - das secretarias estaduais competentes para a administração tributária, s
 
 **Art. 2º** O Anexo VII da Resolução CGSN nº 140, de 2018, passa a vigorar acrescido da seguinte Subclasse:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Subclasse</p></td><td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>4635-4/99</p></td><td rowspan="1" colspan="1"><p>COMÉRCIO ATACADISTA DE BEBIDAS NÃO ESPECIFICADAS ANTERIORMENTE</p></td></tr></table>
+| Subclasse | DENOMINAÇÃO |
+| --- | --- |
+| 4635-4/99 | COMÉRCIO ATACADISTA DE BEBIDAS NÃO ESPECIFICADAS ANTERIORMENTE |
 
 **Art. 3º** A Resolução CGSN nº 140, de 2018, passa a vigorar acrescida do Anexo XII, nos termos do Anexo Único desta Resolução.
 
@@ -257,8 +259,32 @@ ANEXO ÚNICO
 
 Relação de sublimites adotados por estado
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ANO-CALENDÁRIO</p></td><td rowspan="1" colspan="3"><p>ESTADOS E SEUS SUBLIMITES (EM R$)</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1.200.000,00</p></td><td rowspan="1" colspan="1"><p>1.800.000,00</p></td><td rowspan="1" colspan="1"><p>Sem sublimite</p></td></tr><tr><td rowspan="1" colspan="1"><p>2007</p><p>2008</p></td><td rowspan="1" colspan="1"><p>AC, AL, AP, MA, PB, PI, RN, RO, RR, SE, TO</p></td><td rowspan="1" colspan="1"><p>AM, CE, ES, GO, MT, MS, PA, PE</p></td><td rowspan="1" colspan="1"><p>DF e demais Estados</p></td></tr><tr><td rowspan="1" colspan="1"><p>2009</p><p>2010</p></td><td rowspan="1" colspan="1"><p>AC, AL, AP, PB, PI, RO, RR, SE, TO</p></td><td rowspan="1" colspan="1"><p>CE, ES, GO, MA, MT, MS, PA, PE, RN</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>AC, AL, AP, PI, RO, RR, SE, TO</p></td><td rowspan="1" colspan="1"><p>CE, MT, MS, PA, PB</p></td><td rowspan="1" colspan="1"></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>ANO-CALENDÁRIO</td><td colspan="3">ESTADOS E SEUS SUBLIMITES (EM R$)</td></tr>
+<tr><td></td><td>1.200.000,00</td><td>1.800.000,00</td><td>Sem sublimite</td></tr>
+<tr><td>2007<br>2008</td><td>AC, AL, AP, MA, PB, PI, RN, RO, RR, SE, TO</td><td>AM, CE, ES, GO, MT, MS, PA, PE</td><td>DF e demais Estados</td></tr>
+<tr><td>2009<br>2010</td><td>AC, AL, AP, PB, PI, RO, RR, SE, TO</td><td>CE, ES, GO, MA, MT, MS, PA, PE, RN</td><td></td></tr>
+<tr><td>2011</td><td>AC, AL, AP, PI, RO, RR, SE, TO</td><td>CE, MT, MS, PA, PB</td><td></td></tr>
+</table>
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ANO-CALENDÁRIO</p></td><td rowspan="1" colspan="4"><p>ESTADOS E SEUS SUBLIMITES (EM R$)</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1.260.000,00</p></td><td rowspan="1" colspan="1"><p>1.800.000,00</p></td><td rowspan="1" colspan="1"><p>2.520.000,00</p></td><td rowspan="1" colspan="1"><p>Sem sublimite</p></td></tr><tr><td rowspan="1" colspan="1"><p>2012</p></td><td rowspan="1" colspan="1"><p>AC, AL, AP, PI, RR</p></td><td rowspan="1" colspan="1"><p>MT, MS, PA, RO, SE, TO</p></td><td rowspan="1" colspan="1"><p>AM, CE, MA, PB</p></td><td rowspan="1" colspan="1"><p>DF e demais Estados</p></td></tr><tr><td rowspan="1" colspan="1"><p>2013</p></td><td rowspan="1" colspan="1"><p>AC, AL, AP, RR</p></td><td rowspan="1" colspan="1"><p>MS, PA, PI, RO, SE, TO</p></td><td rowspan="1" colspan="1"><p>CE, MA, MT, PB</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2014</p></td><td rowspan="1" colspan="1"><p>AP, RR</p></td><td rowspan="1" colspan="1"><p>AC, AL, MS, PA, PI, RO, SE, TO</p></td><td rowspan="1" colspan="1"><p>CE, MA, MT</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2015</p></td><td rowspan="1" colspan="1"><p>-</p></td><td rowspan="1" colspan="1"><p>AC, AP, RO, RR</p></td><td rowspan="1" colspan="1"><p>AL, MA, MT, MS, PA, PI, TO</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2016</p></td><td rowspan="1" colspan="1"><p>-</p></td><td rowspan="1" colspan="1"><p>AC, AP, RO, RR</p></td><td rowspan="1" colspan="1"><p>MA, MT, MS, PA, PI, TO</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>-</p></td><td rowspan="1" colspan="1"><p>AC, AP, RO, RR</p></td><td rowspan="1" colspan="1"><p>MA, PA, TO</p></td><td rowspan="1" colspan="1"></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>ANO-CALENDÁRIO</td><td colspan="4">ESTADOS E SEUS SUBLIMITES (EM R$)</td></tr>
+<tr><td></td><td>1.260.000,00</td><td>1.800.000,00</td><td>2.520.000,00</td><td>Sem sublimite</td></tr>
+<tr><td>2012</td><td>AC, AL, AP, PI, RR</td><td>MT, MS, PA, RO, SE, TO</td><td>AM, CE, MA, PB</td><td>DF e demais Estados</td></tr>
+<tr><td>2013</td><td>AC, AL, AP, RR</td><td>MS, PA, PI, RO, SE, TO</td><td>CE, MA, MT, PB</td><td></td></tr>
+<tr><td>2014</td><td>AP, RR</td><td>AC, AL, MS, PA, PI, RO, SE, TO</td><td>CE, MA, MT</td><td></td></tr>
+<tr><td>2015</td><td>-</td><td>AC, AP, RO, RR</td><td>AL, MA, MT, MS, PA, PI, TO</td><td></td></tr>
+<tr><td>2016</td><td>-</td><td>AC, AP, RO, RR</td><td>MA, MT, MS, PA, PI, TO</td><td></td></tr>
+<tr><td>2017</td><td>-</td><td>AC, AP, RO, RR</td><td>MA, PA, TO</td><td></td></tr>
+</table>
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ANO-CALENDÁRIO</p></td><td rowspan="1" colspan="2"><p>ESTADOS E SEUS SUBLIMITES (EM R$)</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1.800.000,00</p></td><td rowspan="1" colspan="1"><p>3.600.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>AC, AP, RR</p></td><td rowspan="1" colspan="1"><p>DF e demais Estados</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>AC, AP, RR</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2020</p></td><td rowspan="1" colspan="1"><p>AC, AP</p></td><td rowspan="1" colspan="1"></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>ANO-CALENDÁRIO</td><td colspan="2">ESTADOS E SEUS SUBLIMITES (EM R$)</td></tr>
+<tr><td></td><td>1.800.000,00</td><td>3.600.000,00</td></tr>
+<tr><td>2018</td><td>AC, AP, RR</td><td>DF e demais Estados</td></tr>
+<tr><td>2019</td><td>AC, AP, RR</td><td></td></tr>
+<tr><td>2020</td><td>AC, AP</td><td></td></tr>
+</table>

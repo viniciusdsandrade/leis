@@ -21,7 +21,10 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, os laboratórios abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>179</p><p></p></td>      <td rowspan="1" colspan="1"><p>Associação Antônio Vieira</p><p></p></td>      <td rowspan="1" colspan="1"><p>1296534/21-9</p><p></p></td>      <td rowspan="1" colspan="1"><p>Avenida Unisinos, 950 - Cristo Rei</p><p></p></td>      <td rowspan="1" colspan="1"><p>São Leopoldo/RS</p><p></p></td>      <td rowspan="1" colspan="1"><p>92.959.006/0008-85</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>098</p><p></p></td>      <td rowspan="1" colspan="1"><p>Bioagri Ambiental Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>1311613/21-8</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Aljovil Martini, 177/201 - Dois Córregos</p><p></p></td>      <td rowspan="1" colspan="1"><p>Piracicaba/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>04.830.624/0001-97</p><p></p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- | --- |
+| 179 | Associação Antônio Vieira | 1296534/21-9 | Avenida Unisinos, 950 - Cristo Rei | São Leopoldo/RS | 92.959.006/0008-85 |
+| 098 | Bioagri Ambiental Ltda. | 1311613/21-8 | Rua Aljovil Martini, 177/201 - Dois Córregos | Piracicaba/SP | 04.830.624/0001-97 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

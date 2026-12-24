@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58258/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58258/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58258"
-sha256_texto: "66bfef70a9cb5e2c83cb733c10a03905e81beb60d1e70d3b05a9a68f1a6fc86c"
+sha256_texto: "231aed09ecfab3b1d712476cf227120b9ba51b1963ccd5f4bbb41984c767ab52"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOR nº 213, de 11 de novembro de 2014
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FORTALEZA - CE, tendo em vista a comp
 
 Artigo único. Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5°, inciso XI (suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos) da Lei n° 9.964, de 10 de abril de 2000, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01 de dezembro de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.801.384/0001-90</p>  		</td>  		<td>  			<p>INDUSTRIAL  			D. ARAGÃO PVC E AÇO EIRELI</p>  		</td>  		<td>  			<p>10380-729.472/2014-88</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28.564.409/0001-50</p>  		</td>  		<td>  			<p>SOCEL  			LOCAÇÕES DE VEÍCULOS LTDA</p>  		</td>  		<td>  			<p>10380-729.473/2014-22</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.156.086/0001-95</p>  		</td>  		<td>  			<p>INSTITUTO  			DE ASSISTÊNCIA SOCIAL</p>  		</td>  		<td>  			<p>10380-729.474/2014-77</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.988.058/0001-34</p>  		</td>  		<td>  			<p>ASSOCIAÇÃO  			QUIXADAENSE DE EDUCAÇÃO</p>  		</td>  		<td>  			<p>10380-729.475/2014-11</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA EFEITO |
+| --- | --- | --- | --- |
+| 07.801.384/0001-90 | INDUSTRIAL D. ARAGÃO PVC E AÇO EIRELI | 10380-729.472/2014-88 | 01/12/2014 |
+| 28.564.409/0001-50 | SOCEL LOCAÇÕES DE VEÍCULOS LTDA | 10380-729.473/2014-22 | 01/12/2014 |
+| 07.156.086/0001-95 | INSTITUTO DE ASSISTÊNCIA SOCIAL | 10380-729.474/2014-77 | 01/12/2014 |
+| 07.988.058/0001-34 | ASSOCIAÇÃO QUIXADAENSE DE EDUCAÇÃO | 10380-729.475/2014-11 | 01/12/2014 |
 
 JOÃO BATISTA BARROS DA SILVA FILHO

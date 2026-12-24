@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53003/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53003/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53003"
-sha256_texto: "ba55311781090ae2938dc6d801e18117fe45248045f8fc0451e4772be99201c7"
+sha256_texto: "a1d32b6564f387a95ccb758e1b92016325350a4b70d4fff062a66bfda3aeb526"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 98, de 2 de junho de 2014
@@ -41,6 +41,10 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  										<col>  										<tr>  											<td>  												<p>RELAÇÃO  												DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS  												(DRF 07108) LOTE 52</p>  											</td>  										</tr>  									</table>
+RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 52
 
-<table>  										<col>  										<tr>  											<td>  												<p>00.815.471/0001-58</p>  											</td>  										</tr>  										<tr>  											<td>  												<p>00.827.588/0001-51</p>  											</td>  										</tr>  										<tr>  											<td>  												<p>31.898.026/0001-22</p>  											</td>  										</tr>  									</table>
+00.815.471/0001-58
+
+00.827.588/0001-51
+
+31.898.026/0001-22

@@ -23,7 +23,13 @@ O SUBSECRETÁRIO-GERAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que 
 
 **Art. 1º** Fica postergada, para 1º de agosto de 2022, a data estabelecida no Anexo Único da Portaria RFB nº 180, de 26 de maio de 2022, para a suspensão das atividades das Agências da Receita Federal do Brasil constantes da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Unidade da RFB</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>ARF - Parintins</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>ARF - Piripiri</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>ARF - Manhuaçu</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>ARF - Muriaé</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>ARF - Ubá</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>    </tbody>   </table>
+| Região Fiscal | Unidade da RFB | UF |
+| --- | --- | --- |
+| 2ª | ARF - Parintins | AM |
+| 3ª | ARF - Piripiri | PI |
+| 6ª | ARF - Manhuaçu | MG |
+| 6ª | ARF - Muriaé | MG |
+| 6ª | ARF - Ubá | MG |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

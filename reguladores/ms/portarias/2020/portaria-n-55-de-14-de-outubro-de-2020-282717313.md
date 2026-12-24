@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.008669/2019-99</p></td>      <td rowspan="1" colspan="1"><p>MARCOS SIQUEIRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1200297</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Cruzeiro do Sul</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.008669/2019-99 | MARCOS SIQUEIRA DE OLIVEIRA | 1200297 | AC | Cruzeiro do Sul |

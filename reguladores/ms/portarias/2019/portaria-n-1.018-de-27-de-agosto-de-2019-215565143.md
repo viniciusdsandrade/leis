@@ -31,11 +31,29 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MG</p></td></tr><tr><td><p>Município</p></td><td><p>ITABIRA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL NOSSA SENHORA DAS DORES - IRMANDADE NOSSA SENHORA DAS DORES</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES/IBGE</p></td><td><p>2215586 / 313170</p></td></tr><tr><td><p>Proposta SAIPS</p></td><td><p>N/A</p></td></tr><tr><td><p>Nº ATUAL DE LEITOS EXISTENTES SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>16 LEITOS UTI ADULTO - Cód. 26.01;</p></td></tr><tr><td><p>Nº DE LEITOS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS DE UTI ADULTO - Cód. 26.01;</p></td></tr><tr><td><p>TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>12 LEITOS DE UTI ADULTO - Cód. 26.01;</p></td></tr></table>
+| UF | MG |
+| --- | --- |
+| Município | ITABIRA |
+| Estabelecimento | HOSPITAL NOSSA SENHORA DAS DORES - IRMANDADE NOSSA SENHORA DAS DORES |
+| Gestão | MUNICIPAL |
+| CNES/IBGE | 2215586 / 313170 |
+| Proposta SAIPS | N/A |
+| Nº ATUAL DE LEITOS EXISTENTES SUS e CÓDIGO DE HABILITAÇÃO | 16 LEITOS UTI ADULTO - Cód. 26.01; |
+| Nº DE LEITOS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 04 LEITOS DE UTI ADULTO - Cód. 26.01; |
+| TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 12 LEITOS DE UTI ADULTO - Cód. 26.01; |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MG</p></td></tr><tr><td><p>Município</p></td><td><p>ITABIRA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL MUNICIPAL CARLOS CHAGAS - FUNDAÇÃO SÃO FRANCISCO XAVIER</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES / IBGE</p></td><td><p>2218690 / 313170</p></td></tr><tr><td><p>Proposta SAIPS</p></td><td><p>101.863</p></td></tr><tr><td><p>Nº ATUAL DE LEITOS EXISTENTES SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>06 LEITOS DE UTI ADULTO - Cód. 26.01</p></td></tr><tr><td><p>LEITOS NOVOS HABILITADOS SUS</p></td><td><p>04 LEITOS DE UTI ADULTO - Cód. 26.01</p></td></tr><tr><td><p>TOTAL DE LEITOS DE UTI HABILITADOS SUS</p></td><td><p>10 LEITOS DE UTI ADULTO - Cód. 26.01</p></td></tr></table>
+| UF | MG |
+| --- | --- |
+| Município | ITABIRA |
+| Estabelecimento | HOSPITAL MUNICIPAL CARLOS CHAGAS - FUNDAÇÃO SÃO FRANCISCO XAVIER |
+| Gestão | MUNICIPAL |
+| CNES / IBGE | 2218690 / 313170 |
+| Proposta SAIPS | 101.863 |
+| Nº ATUAL DE LEITOS EXISTENTES SUS e CÓDIGO DE HABILITAÇÃO | 06 LEITOS DE UTI ADULTO - Cód. 26.01 |
+| LEITOS NOVOS HABILITADOS SUS | 04 LEITOS DE UTI ADULTO - Cód. 26.01 |
+| TOTAL DE LEITOS DE UTI HABILITADOS SUS | 10 LEITOS DE UTI ADULTO - Cód. 26.01 |
 
 **Art. 3º** Os recursos financeiros destinados à habilitação de que trata o art. 2º foram contemplados na Portaria 3.876/GM/MS, de 27 de dezembro de, 2017, não acarretando impacto para este Ministério da Saúde, conforme disposto na Deliberação CIB/SUS-MG 2.885, de 27 de dezembro de 2018.
 

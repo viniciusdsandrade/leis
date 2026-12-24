@@ -31,7 +31,13 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>FÁRMACOS</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>MEDICAMENTOS</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>FÁRMACOS</p> </td> <td> <p>MEDICAMENTOS</p> </td> </tr><tr><td rowspan="3"> <p>196</p> </td> <td rowspan="3"> <p>Rivastigmina (Exelon Patch)</p> </td> <td rowspan="3"> <p>2933.49.90</p> </td> <td> <p>9 mg adesivo transdérmico (4,6 mg / 24 H)</p> </td> <td rowspan="3"> <p>3003.90.79/3004.90.69</p> </td> </tr><tr><td> <p>18 mg adesivo transdérmico (9,5 mg / 24 H)</p> </td> </tr><tr><td> <p>27 mg adesivo transdérmico (13,3 mg / 24 H)</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">FÁRMACOS</td><td>NCM</td><td rowspan="2">MEDICAMENTOS</td><td>NCM</td></tr>
+<tr><td>FÁRMACOS</td><td>MEDICAMENTOS</td></tr>
+<tr><td rowspan="3">196</td><td rowspan="3">Rivastigmina (Exelon Patch)</td><td rowspan="3">2933.49.90</td><td>9 mg adesivo transdérmico (4,6 mg / 24 H)</td><td rowspan="3">3003.90.79/3004.90.69</td></tr>
+<tr><td>18 mg adesivo transdérmico (9,5 mg / 24 H)</td></tr>
+<tr><td>27 mg adesivo transdérmico (13,3 mg / 24 H)</td></tr>
+</table>
 
 ”.
 

@@ -21,6 +21,12 @@ PORTARIA Nº 3, DE 17 DE MARÇO DE 2021
 
 ANEXO(\*)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>RELATÓRIO DE DIVULGAÇÃO DE RESULTADOS</p><p>Projeto: Melhoria da Gestão de Informações e Atendimento a Demandas da L.A.I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PERÍODO DO TELETRABALHO</p></td>      <td rowspan="1" colspan="2"><p>01/11/2020 À 31/01/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMINISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2019</p></td>      <td rowspan="1" colspan="1"><p>GAB-PRESI</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">RELATÓRIO DE DIVULGAÇÃO DE RESULTADOS<br>Projeto: Melhoria da Gestão de Informações e Atendimento a Demandas da L.A.I</td></tr>
+<tr><td colspan="2">PERÍODO DO TELETRABALHO</td><td colspan="2">01/11/2020 À 31/01/2021</td></tr>
+<tr><td>Nº DO PLANO DE TRABALHO</td><td>UNIDADE ADMINISTRATIVA</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO</td></tr>
+<tr><td>01/2019</td><td>GAB-PRESI</td><td>01</td><td>SIM</td></tr>
+</table>
 
 Republicado por ter saído no DOU nº 52, de 18/3/2021, Seção 1, pág. 53, com incorreções no texto original.

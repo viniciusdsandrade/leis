@@ -81,4 +81,6 @@ ANEXO XVII - UNIDADE: RECANTO DAS EMAS
 
 E SUCESSÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROMOTORIA DE JUSTIÇA</p></td>      <td rowspan="1" colspan="1"><p>ATRIBUIÇÕES/</p><p>DISTRIBUIÇÃO DE FEITOS</p></td>      <td rowspan="1" colspan="1"><p>AUDIÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª E 2ª PJ CÍVEL, DE FAMÍLIA E DE ÓRFÃOS E SUCESSÕES</p></td>      <td rowspan="1" colspan="1"><p>- Feitos da Vara Cível, de Família e de Órfãos e Sucessões.</p></td>      <td rowspan="1" colspan="1"><p>- Distribuídas de forma equitativa.</p><p></p></td>      <td rowspan="1" colspan="1"><p>- Fiscalizar os locais onde se encontram interditados sujeitos das ações relativas à tutela, curatela, alvará e prestações de contas.</p></td>     </tr>    </tbody>   </table>
+| PROMOTORIA DE JUSTIÇA | ATRIBUIÇÕES/<br>DISTRIBUIÇÃO DE FEITOS | AUDIÊNCIAS | CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO |
+| --- | --- | --- | --- |
+| 1ª E 2ª PJ CÍVEL, DE FAMÍLIA E DE ÓRFÃOS E SUCESSÕES | - Feitos da Vara Cível, de Família e de Órfãos e Sucessões. | - Distribuídas de forma equitativa. | - Fiscalizar os locais onde se encontram interditados sujeitos das ações relativas à tutela, curatela, alvará e prestações de contas. |

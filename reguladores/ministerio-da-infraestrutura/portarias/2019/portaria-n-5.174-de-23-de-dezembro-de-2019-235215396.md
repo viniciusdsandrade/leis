@@ -203,7 +203,15 @@ Gestão: 00001 - Tesouro Nacional.
 
 Os "Códigos de Recolhimento" e os respectivos "Números de Referência" a serem utilizados pelos Administradores Aeroportuários estão especificados na tabela abaixo:
 
-<table><tr></tr><tr><td><p>Cód. Recolhim.</p></td><td><p>Descrição</p></td><td><p>Números de Referência</p></td></tr><tr><td><p>10704-2</p></td><td><p>FNAC - Outorga Serviços Infraestrutura Aeroportuária</p></td><td><p>100 - Outorga Fixa</p></td></tr><tr><td></td><td></td><td><p>200 - Outorga Variável</p></td></tr><tr><td></td><td></td><td><p>300 - Contribuição Mensal</p></td></tr><tr><td></td><td></td><td><p>400 - Contribuição Mensal - Após Revisão Contratual</p></td></tr><tr><td><p>10713-1</p></td><td><p>FNAC - Tarifa de Embarque Internacional</p></td><td><p>-</p></td></tr><tr><td><p>10717-4</p></td><td><p>FNAC/PR-ATAERO- Sistema Aeroviário interesse regional/estadual (extinto em 2016)</p></td><td><p>-</p></td></tr><tr><td><p>10718-2</p></td><td><p>FNAC/PR-ATAERO -Sistema Aeroviário Interesse Federal (extinto em 2016)</p></td><td><p>-</p></td></tr></table>
+| Cód. Recolhim. | Descrição | Números de Referência |
+| --- | --- | --- |
+| 10704-2 | FNAC - Outorga Serviços Infraestrutura Aeroportuária | 100 - Outorga Fixa |
+|  |  | 200 - Outorga Variável |
+|  |  | 300 - Contribuição Mensal |
+|  |  | 400 - Contribuição Mensal - Após Revisão Contratual |
+| 10713-1 | FNAC - Tarifa de Embarque Internacional | - |
+| 10717-4 | FNAC/PR-ATAERO- Sistema Aeroviário interesse regional/estadual (extinto em 2016) | - |
+| 10718-2 | FNAC/PR-ATAERO -Sistema Aeroviário Interesse Federal (extinto em 2016) | - |
 
 No caso de recolhimento de Outorga, código 10704-2, deverá ser indicado, no campo "Número de Referência", obrigatoriamente, o tipo de outorga a que se refere a arrecadação, conforme códigos listados na tabela acima.
 
@@ -231,6 +239,16 @@ Nos casos em que houver informações relativas a acréscimos (mora/multas, juro
 
 Para efeito de comprovação dos valores recolhidos relativos a cada mês de referência, bem como da data de recolhimento, deverão ser anexados ao relatório todos os comprovantes de pagamento das GRUs.
 
-<table><tr></tr><tr><td><p>RELATÓRIO SEMESTRAL DE ARRECADAÇÃO DO ADICIONAL TARIFÁRIO DE EMBARQUE INTERNACIONAL - X /20XX</p></td></tr><tr><td><p>Aeroporto: XXXX</p></td></tr><tr><td><p>Mês de Referência (a)</p></td><td><p>Nº de Embarques Internacionais que pagam o adicional (b)</p></td><td><p>Valor do Adicional Tarifário (unitário) [1] (c)</p></td><td><p>Data do recolhimento ao FNAC (d)</p></td><td><p>Valor Principal</p><p>(e=b * c)</p></td><td><p>Valor de Descontos e Abatimentos (f)</p></td><td><p>Valor de Outras Deduções (g)</p></td><td><p>Valor de Multa (h)</p></td><td><p>Valor de Juros de mora (i)</p></td><td><p>Valor de Outros Acréscimos (j)</p></td><td><p>Valor Total Adicional Tarifário</p><p>(k=e-f-g+h+i+j)</p></td></tr><tr><td><p>Mês 1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Mês 2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Mês 3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Mês 4</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Mês 5</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Mês 6</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Observações:</p></td></tr></table>
+| RELATÓRIO SEMESTRAL DE ARRECADAÇÃO DO ADICIONAL TARIFÁRIO DE EMBARQUE INTERNACIONAL - X /20XX |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aeroporto: XXXX |  |  |  |  |  |  |  |  |  |  |
+| Mês de Referência (a) | Nº de Embarques Internacionais que pagam o adicional (b) | Valor do Adicional Tarifário (unitário) [1] (c) | Data do recolhimento ao FNAC (d) | Valor Principal<br>(e=b \* c) | Valor de Descontos e Abatimentos (f) | Valor de Outras Deduções (g) | Valor de Multa (h) | Valor de Juros de mora (i) | Valor de Outros Acréscimos (j) | Valor Total Adicional Tarifário<br>(k=e-f-g+h+i+j) |
+| Mês 1 |  |  |  |  |  |  |  |  |  |  |
+| Mês 2 |  |  |  |  |  |  |  |  |  |  |
+| Mês 3 |  |  |  |  |  |  |  |  |  |  |
+| Mês 4 |  |  |  |  |  |  |  |  |  |  |
+| Mês 5 |  |  |  |  |  |  |  |  |  |  |
+| Mês 6 |  |  |  |  |  |  |  |  |  |  |
+| Observações: |  |  |  |  |  |  |  |  |  |  |
 
 [1] Valor definido anualmente em Portaria da ANAC.

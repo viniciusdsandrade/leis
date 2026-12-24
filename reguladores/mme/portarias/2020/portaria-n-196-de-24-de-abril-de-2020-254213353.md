@@ -169,14 +169,41 @@ Ministro de Estado de Minas e Energia
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: José Roberto de Moraes</p></td><td><p>CPF: 007.481.418-47</p></td></tr><tr><td><p>Representante legal: Gabriel Luaces Fernandez</p></td><td><p>CPF: 012.979.739-17</p></td></tr><tr><td><p>Responsável técnico: Armando Correia de Barros</p></td><td><p>CPF: 702.040.351-47</p></td></tr><tr><td><p>Contador: Vagner Garcia Toneli</p></td><td><p>CPF: 040.786.629-94</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>81.797.450,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>16.860.570,00</p></td></tr><tr><td><p>Outros</p></td><td><p>406.280,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>99.064.300,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>74.871.800,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>16.266.830,00</p></td></tr><tr><td><p>Outros</p></td><td><p>391.970,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>91.530.600,00</p></td></tr><tr><td><p>Período de execução do projeto: De 19 de agosto de 2023 a 19 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: José Roberto de Moraes | CPF: 007.481.418-47 |
+| Representante legal: Gabriel Luaces Fernandez | CPF: 012.979.739-17 |
+| Responsável técnico: Armando Correia de Barros | CPF: 702.040.351-47 |
+| Contador: Vagner Garcia Toneli | CPF: 040.786.629-94 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 81.797.450,00 |
+| Serviços | 16.860.570,00 |
+| Outros | 406.280,00 |
+| Total (1) | 99.064.300,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 74.871.800,00 |
+| Serviços | 16.266.830,00 |
+| Outros | 391.970,00 |
+| Total (2) | 91.530.600,00 |
+| Período de execução do projeto: De 19 de agosto de 2023 a 19 de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Complexo Tanque Novo Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>35.481.793/0001-92</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Complexo Tanque Novo Energias Renováveis S.A. | CNPJ<br>35.481.793/0001-92 | Participação<br>100% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Aura Caetité 04</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>764.660</p></td><td><p>8.493.486</p></td></tr><tr><td><p>2</p></td><td><p>764.649</p></td><td><p>8.493.168</p></td></tr><tr><td><p>3</p></td><td><p>764.564</p></td><td><p>8.492.862</p></td></tr><tr><td><p>4</p></td><td><p>764.748</p></td><td><p>8.492.111</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Aura Caetité 04 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 764.660 | 8.493.486 |
+| 2 | 764.649 | 8.493.168 |
+| 3 | 764.564 | 8.492.862 |
+| 4 | 764.748 | 8.492.111 |
 
 Fuso/Datum: 23S/SIRGAS2000.

@@ -23,7 +23,9 @@ O SUPERINTENDENTE DA ZONA FRANCA DE MANAUS no uso das suas atribuições legais,
 
 **Art. 1º** Alterar a redação do item 136 do Anexo III, que passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Partes e peças</p></td>      <td rowspan="1" colspan="1"><p>Produção Nacional</p></td>      <td rowspan="1" colspan="1"><p>Produção Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>136</p></td>      <td rowspan="1" colspan="1"><p>Eixo do garfo seletor de marchas direito ou esquerdo (pontuação de cada eixo)</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>     </tr>    </tbody>   </table>
+| Nº | Partes e peças | Produção Nacional | Produção Regional |
+| --- | --- | --- | --- |
+| 136 | Eixo do garfo seletor de marchas direito ou esquerdo (pontuação de cada eixo) | 2,00 | 3,00 |
 
 **Art. 2º** Esta Portaria entre em vigor na data da sua publicação.
 

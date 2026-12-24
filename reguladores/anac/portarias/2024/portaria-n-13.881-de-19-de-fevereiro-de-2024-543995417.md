@@ -29,11 +29,23 @@ Considerando o que consta do processo nº 00058.012583/2024-31, resolve :
 
 Receita Teto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código ICAO</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>RT (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBSG</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto Internacional de São Gonçalo do Amarante</p></td>      <td rowspan="1" colspan="1"><p>53,4667</p></td>     </tr>    </tbody>   </table>
+| Código ICAO | Aeroporto | RT (R$) |
+| --- | --- | --- |
+| SBSG | Aeroporto Internacional de São Gonçalo do Amarante | 53,4667 |
 
 Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,3449</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$ 89,72 (oitenta e nove reais e setenta e dois centavos) ;</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.</p></td>     </tr>    </tbody>   </table>
+Valor sobre o peso bruto verificado
+
+R$ 1,3449
+
+Observações:
+
+1. Cobrança mínima: R$ 89,72 (oitenta e nove reais e setenta e dois centavos) ;
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
@@ -67,4 +79,8 @@ Neste sentido, todos os dados de tetos tarifários são armazenados com 4 casas 
 
 A tabela adiante indica a quantidade de casas decimais da publicação e os percentuais aplicados de acordo com a cláusula 3.3.1.1. do Anexo 4 - Tarifas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de casas decimais publicadas e respectiva atualização aplicada</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,6836%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,6836%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito - Cobrança mínima</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4,6836%</p></td>     </tr>    </tbody>   </table>
+| Quantidade de casas decimais publicadas e respectiva atualização aplicada | Decimais | Atualização |
+| --- | --- | --- |
+| Receita Teto | 4 | 4,6836% |
+| Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito | 4 | 4,6836% |
+| Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito - Cobrança mínima | 2 | 4,6836% |

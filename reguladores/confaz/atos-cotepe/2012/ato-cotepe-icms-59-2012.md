@@ -31,4 +31,519 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p><strong>NOME</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Fifa World Cup Brazil Venda de Ingressos Ltda</p> </td> <td> <p>16.896.277/0001-84</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0001-59</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0002-30</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0003-10</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0004-00</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0005-82</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0006-63</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0010-40</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0015-54</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0019-88</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0020-11</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0021-00</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0025-26</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0026-07</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0028-79</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0031-74</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0023-55</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0033-36</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0035-06</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0036-89</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0037-60</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0038-40</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0039-21</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0041-46</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0042-27</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0043-08</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0044-99</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0045-70</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0046-50</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0047-31</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0048-12</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0049-01</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0050-37</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0052-07</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0053-80</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0054-60</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0055-41</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0056-22</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0058-94</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0060-09</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0062-70</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0063-51</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0064-32</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0069-47</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0070-80</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0072-42</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0073-23</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0074-04</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0075-95</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>TNL PCS S/A</p> </td> <td> <p>04.164.616/0076-76</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0001-11</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0005-45</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0008-98</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0009-79</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0010-02</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0012-74</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0026-70</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0033-07</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0037-22</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0038-03</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0040-28</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0042-90</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0110-75</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0126-32</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0127-13</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0131-08</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0132-80</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0133-61</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0134-42</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0135-23</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0136-04</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>14 BRASIL TELECOM CELULAR S/A</p> </td> <td> <p>05.423.963/0137-95</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0001-79</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0003-30</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0005-00</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0007-64</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0014-93</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0015-74</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0016-55</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0017-36</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0018-17</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0019-06</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0020-31</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0021-12</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0022-01</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0023-84</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0026-27</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0027-08</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0028-99</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0029-70</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0030-03</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0031-94</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0032-75</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0034-37</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0035-18</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0036-07</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0037-80</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0040-85</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0041-66</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0042-47</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0043-28</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0044-09</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0045-90</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0046-70</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0047-51</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0048-32</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0049-13</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0050-57</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0051-38</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0052-19</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0053-08</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0054-80</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0055-61</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0056-42</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0057-23</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0058-04</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0059-95</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0060-29</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0067-03</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0068-86</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0070-09</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0071-81</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0072-62</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0073-43</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0074-24</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0075-05</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0076-96</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0077-77</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0078-58</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0079-89</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0080-72</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0081-53</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0082-34</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0083-15</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0084-04</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0085-87</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0086-68</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0087-49</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0088-20</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0089-00</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0090-44</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0091-25</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0092-06</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0098-97</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0094-78</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0095-59</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0098-00</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0099-82</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0100-50</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0101-31</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0102-12</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0103-01</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0105-65</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0106-46</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0107-27</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0108-08</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0109-99</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0119-60</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0120-02</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0121-85</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0122-66</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0123-47</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0124-28</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0125-09</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0126-90</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0127-70</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0128-51</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0133-19</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0134-08</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0135-80</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0136-61</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0137-42</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0138-23</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0139-04</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0140-48</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0141-29</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0142-00</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0143-90</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0144-71</p> </td> </tr><tr><td> <p>181</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0145-52</p> </td> </tr><tr><td> <p>182</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0146-33</p> </td> </tr><tr><td> <p>183</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0147-14</p> </td> </tr><tr><td> <p>184</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0148-03</p> </td> </tr><tr><td> <p>185</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0149-86</p> </td> </tr><tr><td> <p>186</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0150-10</p> </td> </tr><tr><td> <p>187</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0151-09</p> </td> </tr><tr><td> <p>188</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0152-81</p> </td> </tr><tr><td> <p>189</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0153-62</p> </td> </tr><tr><td> <p>190</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0154-43</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0155-24</p> </td> </tr><tr><td> <p>192</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0156-05</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0157-96</p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0158-77</p> </td> </tr><tr><td> <p>195</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0159-58</p> </td> </tr><tr><td> <p>196</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0160-91</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0161-72</p> </td> </tr><tr><td> <p>198</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0162-53</p> </td> </tr><tr><td> <p>199</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0163-34</p> </td> </tr><tr><td> <p>200</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0164-15</p> </td> </tr><tr><td> <p>201</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0165-04</p> </td> </tr><tr><td> <p>202</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0166-87</p> </td> </tr><tr><td> <p>203</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0167-68</p> </td> </tr><tr><td> <p>204</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0168-49</p> </td> </tr><tr><td> <p>205</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0169-20</p> </td> </tr><tr><td> <p>206</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0170-63</p> </td> </tr><tr><td> <p>207</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0171-44</p> </td> </tr><tr><td> <p>208</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0172-25</p> </td> </tr><tr><td> <p>209</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0173-06</p> </td> </tr><tr><td> <p>210</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0174-97</p> </td> </tr><tr><td> <p>211</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0175-78</p> </td> </tr><tr><td> <p>212</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0176-59</p> </td> </tr><tr><td> <p>213</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0177-30</p> </td> </tr><tr><td> <p>214</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0179-00</p> </td> </tr><tr><td> <p>215</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0180-35</p> </td> </tr><tr><td> <p>216</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0181-16</p> </td> </tr><tr><td> <p>217</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0182-05</p> </td> </tr><tr><td> <p>218</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0183-88</p> </td> </tr><tr><td> <p>219</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0184-69</p> </td> </tr><tr><td> <p>220</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0185-40</p> </td> </tr><tr><td> <p>221</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0186-20</p> </td> </tr><tr><td> <p>222</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0187-01</p> </td> </tr><tr><td> <p>223</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0188-92</p> </td> </tr><tr><td> <p>224</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0189-73</p> </td> </tr><tr><td> <p>225</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0190-07</p> </td> </tr><tr><td> <p>226</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0191-98</p> </td> </tr><tr><td> <p>227</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0192-79</p> </td> </tr><tr><td> <p>228</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0193-50</p> </td> </tr><tr><td> <p>229</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0194-30</p> </td> </tr><tr><td> <p>230</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0195-11</p> </td> </tr><tr><td> <p>231</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0196-00</p> </td> </tr><tr><td> <p>232</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0198-64</p> </td> </tr><tr><td> <p>233</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0199-45</p> </td> </tr><tr><td> <p>234</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0200-13</p> </td> </tr><tr><td> <p>235</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0201-02</p> </td> </tr><tr><td> <p>236</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0203-66</p> </td> </tr><tr><td> <p>237</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0204-47</p> </td> </tr><tr><td> <p>238</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0205-28</p> </td> </tr><tr><td> <p>239</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0206-09</p> </td> </tr><tr><td> <p>240</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0207-90</p> </td> </tr><tr><td> <p>241</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0211-76</p> </td> </tr><tr><td> <p>242</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0212-57</p> </td> </tr><tr><td> <p>243</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0213-38</p> </td> </tr><tr><td> <p>244</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0214-19</p> </td> </tr><tr><td> <p>245</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0218-42</p> </td> </tr><tr><td> <p>246</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0219-23</p> </td> </tr><tr><td> <p>247</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0200-67</p> </td> </tr><tr><td> <p>248</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0221-48</p> </td> </tr><tr><td> <p>249</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0222-29</p> </td> </tr><tr><td> <p>250</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0227-33</p> </td> </tr><tr><td> <p>251</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0228-14</p> </td> </tr><tr><td> <p>252</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0230-39</p> </td> </tr><tr><td> <p>253</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0231-10</p> </td> </tr><tr><td> <p>254</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0232-09</p> </td> </tr><tr><td> <p>255</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0233-81</p> </td> </tr><tr><td> <p>256</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0234-62</p> </td> </tr><tr><td> <p>257</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0235-43</p> </td> </tr><tr><td> <p>258</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0238-96</p> </td> </tr><tr><td> <p>259</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0244-34</p> </td> </tr><tr><td> <p>260</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0245-15</p> </td> </tr><tr><td> <p>261</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0247-87</p> </td> </tr><tr><td> <p>262</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0248-68</p> </td> </tr><tr><td> <p>263</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0249-49</p> </td> </tr><tr><td> <p>264</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0250-82</p> </td> </tr><tr><td> <p>265</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0251-63</p> </td> </tr><tr><td> <p>266</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0252-44</p> </td> </tr><tr><td> <p>267</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0253-25</p> </td> </tr><tr><td> <p>268</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0254-06</p> </td> </tr><tr><td> <p>269</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0255-97</p> </td> </tr><tr><td> <p>270</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0256-78</p> </td> </tr><tr><td> <p>271</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0257-59</p> </td> </tr><tr><td> <p>272</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0258-30</p> </td> </tr><tr><td> <p>273</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0259-10</p> </td> </tr><tr><td> <p>274</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0260-54</p> </td> </tr><tr><td> <p>275</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0261-35</p> </td> </tr><tr><td> <p>276</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0262-16</p> </td> </tr><tr><td> <p>277</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0263-05</p> </td> </tr><tr><td> <p>278</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0264-88</p> </td> </tr><tr><td> <p>279</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0265-69</p> </td> </tr><tr><td> <p>280</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0266-40</p> </td> </tr><tr><td> <p>281</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0267-20</p> </td> </tr><tr><td> <p>282</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0268-01</p> </td> </tr><tr><td> <p>283</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0269-92</p> </td> </tr><tr><td> <p>284</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0270-26</p> </td> </tr><tr><td> <p>285</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0271-07</p> </td> </tr><tr><td> <p>286</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0272-98</p> </td> </tr><tr><td> <p>287</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0273-79</p> </td> </tr><tr><td> <p>288</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0274-50</p> </td> </tr><tr><td> <p>289</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0275-30</p> </td> </tr><tr><td> <p>290</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0276-11</p> </td> </tr><tr><td> <p>291</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0277-00</p> </td> </tr><tr><td> <p>292</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0278-83</p> </td> </tr><tr><td> <p>293</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0279-64</p> </td> </tr><tr><td> <p>294</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0280-06</p> </td> </tr><tr><td> <p>295</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0281-89</p> </td> </tr><tr><td> <p>296</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0282-60</p> </td> </tr><tr><td> <p>297</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0283-40</p> </td> </tr><tr><td> <p>298</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0284-21</p> </td> </tr><tr><td> <p>299</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0285-02</p> </td> </tr><tr><td> <p>300</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0286-93</p> </td> </tr><tr><td> <p>301</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0287-74</p> </td> </tr><tr><td> <p>302</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0288-55</p> </td> </tr><tr><td> <p>303</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0289-36</p> </td> </tr><tr><td> <p>304</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0290-70</p> </td> </tr><tr><td> <p>305</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0291-50</p> </td> </tr><tr><td> <p>306</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0292-31</p> </td> </tr><tr><td> <p>307</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0293-12</p> </td> </tr><tr><td> <p>308</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0294-01</p> </td> </tr><tr><td> <p>309</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0295-84</p> </td> </tr><tr><td> <p>310</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0296-65</p> </td> </tr><tr><td> <p>311</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0297-46</p> </td> </tr><tr><td> <p>312</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0298-27</p> </td> </tr><tr><td> <p>313</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0299-08</p> </td> </tr><tr><td> <p>314</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0300-86</p> </td> </tr><tr><td> <p>315</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0301-67</p> </td> </tr><tr><td> <p>316</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0302-48</p> </td> </tr><tr><td> <p>317</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0303-29</p> </td> </tr><tr><td> <p>318</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0304-00</p> </td> </tr><tr><td> <p>319</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0305-90</p> </td> </tr><tr><td> <p>320</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0306-71</p> </td> </tr><tr><td> <p>321</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0307-52</p> </td> </tr><tr><td> <p>322</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0308-33</p> </td> </tr><tr><td> <p>323</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0309-14</p> </td> </tr><tr><td> <p>324</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0310-58</p> </td> </tr><tr><td> <p>325</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0311-39</p> </td> </tr><tr><td> <p>326</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0312-10</p> </td> </tr><tr><td> <p>327</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0313-09</p> </td> </tr><tr><td> <p>328</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0314-81</p> </td> </tr><tr><td> <p>329</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0315-62</p> </td> </tr><tr><td> <p>330</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0316-43</p> </td> </tr><tr><td> <p>331</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0317-24</p> </td> </tr><tr><td> <p>332</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0318-05</p> </td> </tr><tr><td> <p>333</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0319-96</p> </td> </tr><tr><td> <p>334</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0320-20</p> </td> </tr><tr><td> <p>335</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0321-00</p> </td> </tr><tr><td> <p>336</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0322-91</p> </td> </tr><tr><td> <p>337</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0323-72</p> </td> </tr><tr><td> <p>338</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0324-53</p> </td> </tr><tr><td> <p>339</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0325-34</p> </td> </tr><tr><td> <p>340</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0326-15</p> </td> </tr><tr><td> <p>341</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0327-04</p> </td> </tr><tr><td> <p>342</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0328-87</p> </td> </tr><tr><td> <p>343</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0329-68</p> </td> </tr><tr><td> <p>344</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0330-00</p> </td> </tr><tr><td> <p>345</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0331-82</p> </td> </tr><tr><td> <p>346</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0332-63</p> </td> </tr><tr><td> <p>347</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0333-44</p> </td> </tr><tr><td> <p>348</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0334-25</p> </td> </tr><tr><td> <p>349</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0335-06</p> </td> </tr><tr><td> <p>350</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0336-97</p> </td> </tr><tr><td> <p>351</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0337-78</p> </td> </tr><tr><td> <p>352</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0338-59</p> </td> </tr><tr><td> <p>353</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0339-30</p> </td> </tr><tr><td> <p>354</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0340-73</p> </td> </tr><tr><td> <p>355</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0341-54</p> </td> </tr><tr><td> <p>356</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0342-35</p> </td> </tr><tr><td> <p>357</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0343-16</p> </td> </tr><tr><td> <p>358</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0344-05</p> </td> </tr><tr><td> <p>359</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0345-88</p> </td> </tr><tr><td> <p>360</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0346-69</p> </td> </tr><tr><td> <p>361</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0347-40</p> </td> </tr><tr><td> <p>362</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0348-20</p> </td> </tr><tr><td> <p>363</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0349-01</p> </td> </tr><tr><td> <p>364</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0350-45</p> </td> </tr><tr><td> <p>365</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0351-26</p> </td> </tr><tr><td> <p>366</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0352-07</p> </td> </tr><tr><td> <p>367</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0353-98</p> </td> </tr><tr><td> <p>368</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0354-79</p> </td> </tr><tr><td> <p>369</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0355-50</p> </td> </tr><tr><td> <p>370</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0356-30</p> </td> </tr><tr><td> <p>371</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0357-11</p> </td> </tr><tr><td> <p>372</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0358-00</p> </td> </tr><tr><td> <p>373</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0359-83</p> </td> </tr><tr><td> <p>374</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0360-17</p> </td> </tr><tr><td> <p>375</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0361-06</p> </td> </tr><tr><td> <p>376</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0362-89</p> </td> </tr><tr><td> <p>377</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0363-60</p> </td> </tr><tr><td> <p>378</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0364-40</p> </td> </tr><tr><td> <p>379</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0365-21</p> </td> </tr><tr><td> <p>380</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0366-02</p> </td> </tr><tr><td> <p>381</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0367-93</p> </td> </tr><tr><td> <p>382</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0368-74</p> </td> </tr><tr><td> <p>383</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0369-55</p> </td> </tr><tr><td> <p>384</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0370-99</p> </td> </tr><tr><td> <p>385</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0371-70</p> </td> </tr><tr><td> <p>386</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0372-50</p> </td> </tr><tr><td> <p>387</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0373-31</p> </td> </tr><tr><td> <p>388</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0374-12</p> </td> </tr><tr><td> <p>389</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0375-01</p> </td> </tr><tr><td> <p>390</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0376-84</p> </td> </tr><tr><td> <p>391</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0377-65</p> </td> </tr><tr><td> <p>392</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0378-46</p> </td> </tr><tr><td> <p>393</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0379-27</p> </td> </tr><tr><td> <p>394</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0380-60</p> </td> </tr><tr><td> <p>395</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0381-41</p> </td> </tr><tr><td> <p>396</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0382-22</p> </td> </tr><tr><td> <p>397</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0383-03</p> </td> </tr><tr><td> <p>398</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0384-94</p> </td> </tr><tr><td> <p>399</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0385-75</p> </td> </tr><tr><td> <p>400</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0386-56</p> </td> </tr><tr><td> <p>401</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0387-37</p> </td> </tr><tr><td> <p>402</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0388-18</p> </td> </tr><tr><td> <p>403</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0389-07</p> </td> </tr><tr><td> <p>404</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0390-32</p> </td> </tr><tr><td> <p>405</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0391-13</p> </td> </tr><tr><td> <p>406</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0392-02</p> </td> </tr><tr><td> <p>407</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0393-85</p> </td> </tr><tr><td> <p>408</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0394-66</p> </td> </tr><tr><td> <p>409</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0395-47</p> </td> </tr><tr><td> <p>410</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0396-28</p> </td> </tr><tr><td> <p>411</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0397-09</p> </td> </tr><tr><td> <p>412</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0398-90</p> </td> </tr><tr><td> <p>413</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0400-49</p> </td> </tr><tr><td> <p>414</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0401-20</p> </td> </tr><tr><td> <p>415</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0402-00</p> </td> </tr><tr><td> <p>416</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0403-91</p> </td> </tr><tr><td> <p>417</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0404-72</p> </td> </tr><tr><td> <p>418</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0405-53</p> </td> </tr><tr><td> <p>419</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0406-34</p> </td> </tr><tr><td> <p>420</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0407-15</p> </td> </tr><tr><td> <p>421</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0409-87</p> </td> </tr><tr><td> <p>422</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0410-10</p> </td> </tr><tr><td> <p>423</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0411-00</p> </td> </tr><tr><td> <p>424</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0412-82</p> </td> </tr><tr><td> <p>425</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0413-63</p> </td> </tr><tr><td> <p>426</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0414-44</p> </td> </tr><tr><td> <p>427</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0415-25</p> </td> </tr><tr><td> <p>428</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0416-06</p> </td> </tr><tr><td> <p>429</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0417-97</p> </td> </tr><tr><td> <p>430</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0418-78</p> </td> </tr><tr><td> <p>431</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0419-59</p> </td> </tr><tr><td> <p>432</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0420-92</p> </td> </tr><tr><td> <p>433</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0421-73</p> </td> </tr><tr><td> <p>434</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0422-59</p> </td> </tr><tr><td> <p>435</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0424-16</p> </td> </tr><tr><td> <p>436</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0425-05</p> </td> </tr><tr><td> <p>437</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0426-88</p> </td> </tr><tr><td> <p>438</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0427-69</p> </td> </tr><tr><td> <p>439</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0429-20</p> </td> </tr><tr><td> <p>440</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0430-64</p> </td> </tr><tr><td> <p>441</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0434-98</p> </td> </tr><tr><td> <p>442</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0435-79</p> </td> </tr><tr><td> <p>443</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0436-50</p> </td> </tr><tr><td> <p>444</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0437-30</p> </td> </tr><tr><td> <p>445</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0438-11</p> </td> </tr><tr><td> <p>446</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0439-00</p> </td> </tr><tr><td> <p>447</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0440-36</p> </td> </tr><tr><td> <p>448</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0441-17</p> </td> </tr><tr><td> <p>449</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0443-89</p> </td> </tr><tr><td> <p>450</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0444-60</p> </td> </tr><tr><td> <p>451</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0446-21</p> </td> </tr><tr><td> <p>452</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0447-02</p> </td> </tr><tr><td> <p>453</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0448-93</p> </td> </tr><tr><td> <p>454</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0449-74</p> </td> </tr><tr><td> <p>455</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0450-08</p> </td> </tr><tr><td> <p>456</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0451-99</p> </td> </tr><tr><td> <p>457</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0452-70</p> </td> </tr><tr><td> <p>458</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0453-50</p> </td> </tr><tr><td> <p>459</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0454-31</p> </td> </tr><tr><td> <p>460</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0455-12</p> </td> </tr><tr><td> <p>461</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0456-01</p> </td> </tr><tr><td> <p>462</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0457-84</p> </td> </tr><tr><td> <p>463</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0460-80</p> </td> </tr><tr><td> <p>464</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0461-60</p> </td> </tr><tr><td> <p>465</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0462-41</p> </td> </tr><tr><td> <p>466</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0463-22</p> </td> </tr><tr><td> <p>467</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0464-03</p> </td> </tr><tr><td> <p>468</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0465-94</p> </td> </tr><tr><td> <p>469</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0466-75</p> </td> </tr><tr><td> <p>470</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0467-56</p> </td> </tr><tr><td> <p>471</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0468-37</p> </td> </tr><tr><td> <p>472</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0471-32</p> </td> </tr><tr><td> <p>473</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0472-13</p> </td> </tr><tr><td> <p>474</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0477-28</p> </td> </tr><tr><td> <p>475</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0478-09</p> </td> </tr><tr><td> <p>476</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0479-90</p> </td> </tr><tr><td> <p>477</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0480-23</p> </td> </tr><tr><td> <p>478</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0481-04</p> </td> </tr><tr><td> <p>479</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0482-95</p> </td> </tr><tr><td> <p>480</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0483-76</p> </td> </tr><tr><td> <p>481</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0484-57</p> </td> </tr><tr><td> <p>482</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0485-38</p> </td> </tr><tr><td> <p>483</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0486-19</p> </td> </tr><tr><td> <p>484</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0487-08</p> </td> </tr><tr><td> <p>485</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0488-80</p> </td> </tr><tr><td> <p>486</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0489-61</p> </td> </tr><tr><td> <p>487</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0490-03</p> </td> </tr><tr><td> <p>488</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0492-67</p> </td> </tr><tr><td> <p>489</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0494-29</p> </td> </tr><tr><td> <p>490</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0495-00</p> </td> </tr><tr><td> <p>491</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0496-90</p> </td> </tr><tr><td> <p>492</p> </td> <td> <p>TELEMAR NORTE LESTE S/A</p> </td> <td> <p>33.000.118/0497-71</p> </td> </tr><tr><td> <p>493</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>07.408.927/001-42</p> </td> </tr><tr><td> <p>494</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0001-43</p> </td> </tr><tr><td> <p>495</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0002-24</p> </td> </tr><tr><td> <p>496</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0007-39</p> </td> </tr><tr><td> <p>497</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0009-09</p> </td> </tr><tr><td> <p>498</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0014-68</p> </td> </tr><tr><td> <p>499</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0018-91</p> </td> </tr><tr><td> <p>500</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0020-06</p> </td> </tr><tr><td> <p>501</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0022-78</p> </td> </tr><tr><td> <p>502</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0027-82</p> </td> </tr><tr><td> <p>503</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0028-63</p> </td> </tr><tr><td> <p>504</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0029-44</p> </td> </tr><tr><td> <p>505</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0035-92</p> </td> </tr><tr><td> <p>506</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0036-73</p> </td> </tr><tr><td> <p>507</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0038-35</p> </td> </tr><tr><td> <p>508</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0039-16</p> </td> </tr><tr><td> <p>509</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0040-50</p> </td> </tr><tr><td> <p>510</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0321-85</p> </td> </tr><tr><td> <p>511</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0326-90</p> </td> </tr><tr><td> <p>512</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0329-32</p> </td> </tr><tr><td> <p>513</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0330-76</p> </td> </tr><tr><td> <p>514</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0331-57</p> </td> </tr><tr><td> <p>515</p> </td> <td> <p>BRASIL TELECOM S/A</p> </td> <td> <p>76.535.764/0332-38</p> </td> </tr></tbody></table>
+|  | **NOME** | **CNPJ** |
+| --- | --- | --- |
+| 01 | Fifa World Cup Brazil Venda de Ingressos Ltda | 16.896.277/0001-84 |
+| 02 | TNL PCS S/A | 04.164.616/0001-59 |
+| 03 | TNL PCS S/A | 04.164.616/0002-30 |
+| 04 | TNL PCS S/A | 04.164.616/0003-10 |
+| 05 | TNL PCS S/A | 04.164.616/0004-00 |
+| 06 | TNL PCS S/A | 04.164.616/0005-82 |
+| 07 | TNL PCS S/A | 04.164.616/0006-63 |
+| 08 | TNL PCS S/A | 04.164.616/0010-40 |
+| 09 | TNL PCS S/A | 04.164.616/0015-54 |
+| 10 | TNL PCS S/A | 04.164.616/0019-88 |
+| 11 | TNL PCS S/A | 04.164.616/0020-11 |
+| 12 | TNL PCS S/A | 04.164.616/0021-00 |
+| 13 | TNL PCS S/A | 04.164.616/0025-26 |
+| 14 | TNL PCS S/A | 04.164.616/0026-07 |
+| 15 | TNL PCS S/A | 04.164.616/0028-79 |
+| 16 | TNL PCS S/A | 04.164.616/0031-74 |
+| 17 | TNL PCS S/A | 04.164.616/0023-55 |
+| 18 | TNL PCS S/A | 04.164.616/0033-36 |
+| 19 | TNL PCS S/A | 04.164.616/0035-06 |
+| 20 | TNL PCS S/A | 04.164.616/0036-89 |
+| 21 | TNL PCS S/A | 04.164.616/0037-60 |
+| 22 | TNL PCS S/A | 04.164.616/0038-40 |
+| 23 | TNL PCS S/A | 04.164.616/0039-21 |
+| 24 | TNL PCS S/A | 04.164.616/0041-46 |
+| 25 | TNL PCS S/A | 04.164.616/0042-27 |
+| 26 | TNL PCS S/A | 04.164.616/0043-08 |
+| 27 | TNL PCS S/A | 04.164.616/0044-99 |
+| 28 | TNL PCS S/A | 04.164.616/0045-70 |
+| 29 | TNL PCS S/A | 04.164.616/0046-50 |
+| 30 | TNL PCS S/A | 04.164.616/0047-31 |
+| 31 | TNL PCS S/A | 04.164.616/0048-12 |
+| 32 | TNL PCS S/A | 04.164.616/0049-01 |
+| 33 | TNL PCS S/A | 04.164.616/0050-37 |
+| 34 | TNL PCS S/A | 04.164.616/0052-07 |
+| 35 | TNL PCS S/A | 04.164.616/0053-80 |
+| 36 | TNL PCS S/A | 04.164.616/0054-60 |
+| 37 | TNL PCS S/A | 04.164.616/0055-41 |
+| 38 | TNL PCS S/A | 04.164.616/0056-22 |
+| 39 | TNL PCS S/A | 04.164.616/0058-94 |
+| 40 | TNL PCS S/A | 04.164.616/0060-09 |
+| 41 | TNL PCS S/A | 04.164.616/0062-70 |
+| 42 | TNL PCS S/A | 04.164.616/0063-51 |
+| 43 | TNL PCS S/A | 04.164.616/0064-32 |
+| 44 | TNL PCS S/A | 04.164.616/0069-47 |
+| 45 | TNL PCS S/A | 04.164.616/0070-80 |
+| 46 | TNL PCS S/A | 04.164.616/0072-42 |
+| 47 | TNL PCS S/A | 04.164.616/0073-23 |
+| 48 | TNL PCS S/A | 04.164.616/0074-04 |
+| 49 | TNL PCS S/A | 04.164.616/0075-95 |
+| 50 | TNL PCS S/A | 04.164.616/0076-76 |
+| 51 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0001-11 |
+| 52 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0005-45 |
+| 53 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0008-98 |
+| 54 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0009-79 |
+| 55 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0010-02 |
+| 56 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0012-74 |
+| 57 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0026-70 |
+| 58 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0033-07 |
+| 59 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0037-22 |
+| 60 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0038-03 |
+| 61 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0040-28 |
+| 62 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0042-90 |
+| 63 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0110-75 |
+| 64 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0126-32 |
+| 65 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0127-13 |
+| 66 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0131-08 |
+| 67 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0132-80 |
+| 68 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0133-61 |
+| 69 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0134-42 |
+| 70 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0135-23 |
+| 71 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0136-04 |
+| 72 | 14 BRASIL TELECOM CELULAR S/A | 05.423.963/0137-95 |
+| 73 | TELEMAR NORTE LESTE S/A | 33.000.118/0001-79 |
+| 74 | TELEMAR NORTE LESTE S/A | 33.000.118/0003-30 |
+| 75 | TELEMAR NORTE LESTE S/A | 33.000.118/0005-00 |
+| 76 | TELEMAR NORTE LESTE S/A | 33.000.118/0007-64 |
+| 77 | TELEMAR NORTE LESTE S/A | 33.000.118/0014-93 |
+| 78 | TELEMAR NORTE LESTE S/A | 33.000.118/0015-74 |
+| 79 | TELEMAR NORTE LESTE S/A | 33.000.118/0016-55 |
+| 80 | TELEMAR NORTE LESTE S/A | 33.000.118/0017-36 |
+| 81 | TELEMAR NORTE LESTE S/A | 33.000.118/0018-17 |
+| 82 | TELEMAR NORTE LESTE S/A | 33.000.118/0019-06 |
+| 83 | TELEMAR NORTE LESTE S/A | 33.000.118/0020-31 |
+| 84 | TELEMAR NORTE LESTE S/A | 33.000.118/0021-12 |
+| 85 | TELEMAR NORTE LESTE S/A | 33.000.118/0022-01 |
+| 86 | TELEMAR NORTE LESTE S/A | 33.000.118/0023-84 |
+| 87 | TELEMAR NORTE LESTE S/A | 33.000.118/0026-27 |
+| 88 | TELEMAR NORTE LESTE S/A | 33.000.118/0027-08 |
+| 89 | TELEMAR NORTE LESTE S/A | 33.000.118/0028-99 |
+| 90 | TELEMAR NORTE LESTE S/A | 33.000.118/0029-70 |
+| 91 | TELEMAR NORTE LESTE S/A | 33.000.118/0030-03 |
+| 92 | TELEMAR NORTE LESTE S/A | 33.000.118/0031-94 |
+| 93 | TELEMAR NORTE LESTE S/A | 33.000.118/0032-75 |
+| 94 | TELEMAR NORTE LESTE S/A | 33.000.118/0034-37 |
+| 95 | TELEMAR NORTE LESTE S/A | 33.000.118/0035-18 |
+| 96 | TELEMAR NORTE LESTE S/A | 33.000.118/0036-07 |
+| 97 | TELEMAR NORTE LESTE S/A | 33.000.118/0037-80 |
+| 98 | TELEMAR NORTE LESTE S/A | 33.000.118/0040-85 |
+| 99 | TELEMAR NORTE LESTE S/A | 33.000.118/0041-66 |
+| 100 | TELEMAR NORTE LESTE S/A | 33.000.118/0042-47 |
+| 101 | TELEMAR NORTE LESTE S/A | 33.000.118/0043-28 |
+| 102 | TELEMAR NORTE LESTE S/A | 33.000.118/0044-09 |
+| 103 | TELEMAR NORTE LESTE S/A | 33.000.118/0045-90 |
+| 104 | TELEMAR NORTE LESTE S/A | 33.000.118/0046-70 |
+| 105 | TELEMAR NORTE LESTE S/A | 33.000.118/0047-51 |
+| 106 | TELEMAR NORTE LESTE S/A | 33.000.118/0048-32 |
+| 107 | TELEMAR NORTE LESTE S/A | 33.000.118/0049-13 |
+| 108 | TELEMAR NORTE LESTE S/A | 33.000.118/0050-57 |
+| 109 | TELEMAR NORTE LESTE S/A | 33.000.118/0051-38 |
+| 110 | TELEMAR NORTE LESTE S/A | 33.000.118/0052-19 |
+| 111 | TELEMAR NORTE LESTE S/A | 33.000.118/0053-08 |
+| 112 | TELEMAR NORTE LESTE S/A | 33.000.118/0054-80 |
+| 113 | TELEMAR NORTE LESTE S/A | 33.000.118/0055-61 |
+| 114 | TELEMAR NORTE LESTE S/A | 33.000.118/0056-42 |
+| 115 | TELEMAR NORTE LESTE S/A | 33.000.118/0057-23 |
+| 116 | TELEMAR NORTE LESTE S/A | 33.000.118/0058-04 |
+| 117 | TELEMAR NORTE LESTE S/A | 33.000.118/0059-95 |
+| 118 | TELEMAR NORTE LESTE S/A | 33.000.118/0060-29 |
+| 119 | TELEMAR NORTE LESTE S/A | 33.000.118/0067-03 |
+| 120 | TELEMAR NORTE LESTE S/A | 33.000.118/0068-86 |
+| 121 | TELEMAR NORTE LESTE S/A | 33.000.118/0070-09 |
+| 122 | TELEMAR NORTE LESTE S/A | 33.000.118/0071-81 |
+| 123 | TELEMAR NORTE LESTE S/A | 33.000.118/0072-62 |
+| 124 | TELEMAR NORTE LESTE S/A | 33.000.118/0073-43 |
+| 125 | TELEMAR NORTE LESTE S/A | 33.000.118/0074-24 |
+| 126 | TELEMAR NORTE LESTE S/A | 33.000.118/0075-05 |
+| 127 | TELEMAR NORTE LESTE S/A | 33.000.118/0076-96 |
+| 128 | TELEMAR NORTE LESTE S/A | 33.000.118/0077-77 |
+| 129 | TELEMAR NORTE LESTE S/A | 33.000.118/0078-58 |
+| 130 | TELEMAR NORTE LESTE S/A | 33.000.118/0079-89 |
+| 131 | TELEMAR NORTE LESTE S/A | 33.000.118/0080-72 |
+| 132 | TELEMAR NORTE LESTE S/A | 33.000.118/0081-53 |
+| 133 | TELEMAR NORTE LESTE S/A | 33.000.118/0082-34 |
+| 134 | TELEMAR NORTE LESTE S/A | 33.000.118/0083-15 |
+| 135 | TELEMAR NORTE LESTE S/A | 33.000.118/0084-04 |
+| 136 | TELEMAR NORTE LESTE S/A | 33.000.118/0085-87 |
+| 137 | TELEMAR NORTE LESTE S/A | 33.000.118/0086-68 |
+| 138 | TELEMAR NORTE LESTE S/A | 33.000.118/0087-49 |
+| 139 | TELEMAR NORTE LESTE S/A | 33.000.118/0088-20 |
+| 140 | TELEMAR NORTE LESTE S/A | 33.000.118/0089-00 |
+| 141 | TELEMAR NORTE LESTE S/A | 33.000.118/0090-44 |
+| 142 | TELEMAR NORTE LESTE S/A | 33.000.118/0091-25 |
+| 143 | TELEMAR NORTE LESTE S/A | 33.000.118/0092-06 |
+| 144 | TELEMAR NORTE LESTE S/A | 33.000.118/0098-97 |
+| 145 | TELEMAR NORTE LESTE S/A | 33.000.118/0094-78 |
+| 146 | TELEMAR NORTE LESTE S/A | 33.000.118/0095-59 |
+| 147 | TELEMAR NORTE LESTE S/A | 33.000.118/0098-00 |
+| 148 | TELEMAR NORTE LESTE S/A | 33.000.118/0099-82 |
+| 149 | TELEMAR NORTE LESTE S/A | 33.000.118/0100-50 |
+| 150 | TELEMAR NORTE LESTE S/A | 33.000.118/0101-31 |
+| 151 | TELEMAR NORTE LESTE S/A | 33.000.118/0102-12 |
+| 152 | TELEMAR NORTE LESTE S/A | 33.000.118/0103-01 |
+| 153 | TELEMAR NORTE LESTE S/A | 33.000.118/0105-65 |
+| 154 | TELEMAR NORTE LESTE S/A | 33.000.118/0106-46 |
+| 155 | TELEMAR NORTE LESTE S/A | 33.000.118/0107-27 |
+| 156 | TELEMAR NORTE LESTE S/A | 33.000.118/0108-08 |
+| 157 | TELEMAR NORTE LESTE S/A | 33.000.118/0109-99 |
+| 158 | TELEMAR NORTE LESTE S/A | 33.000.118/0119-60 |
+| 159 | TELEMAR NORTE LESTE S/A | 33.000.118/0120-02 |
+| 160 | TELEMAR NORTE LESTE S/A | 33.000.118/0121-85 |
+| 161 | TELEMAR NORTE LESTE S/A | 33.000.118/0122-66 |
+| 162 | TELEMAR NORTE LESTE S/A | 33.000.118/0123-47 |
+| 163 | TELEMAR NORTE LESTE S/A | 33.000.118/0124-28 |
+| 164 | TELEMAR NORTE LESTE S/A | 33.000.118/0125-09 |
+| 165 | TELEMAR NORTE LESTE S/A | 33.000.118/0126-90 |
+| 167 | TELEMAR NORTE LESTE S/A | 33.000.118/0127-70 |
+| 168 | TELEMAR NORTE LESTE S/A | 33.000.118/0128-51 |
+| 169 | TELEMAR NORTE LESTE S/A | 33.000.118/0133-19 |
+| 170 | TELEMAR NORTE LESTE S/A | 33.000.118/0134-08 |
+| 171 | TELEMAR NORTE LESTE S/A | 33.000.118/0135-80 |
+| 172 | TELEMAR NORTE LESTE S/A | 33.000.118/0136-61 |
+| 173 | TELEMAR NORTE LESTE S/A | 33.000.118/0137-42 |
+| 174 | TELEMAR NORTE LESTE S/A | 33.000.118/0138-23 |
+| 175 | TELEMAR NORTE LESTE S/A | 33.000.118/0139-04 |
+| 176 | TELEMAR NORTE LESTE S/A | 33.000.118/0140-48 |
+| 177 | TELEMAR NORTE LESTE S/A | 33.000.118/0141-29 |
+| 178 | TELEMAR NORTE LESTE S/A | 33.000.118/0142-00 |
+| 179 | TELEMAR NORTE LESTE S/A | 33.000.118/0143-90 |
+| 180 | TELEMAR NORTE LESTE S/A | 33.000.118/0144-71 |
+| 181 | TELEMAR NORTE LESTE S/A | 33.000.118/0145-52 |
+| 182 | TELEMAR NORTE LESTE S/A | 33.000.118/0146-33 |
+| 183 | TELEMAR NORTE LESTE S/A | 33.000.118/0147-14 |
+| 184 | TELEMAR NORTE LESTE S/A | 33.000.118/0148-03 |
+| 185 | TELEMAR NORTE LESTE S/A | 33.000.118/0149-86 |
+| 186 | TELEMAR NORTE LESTE S/A | 33.000.118/0150-10 |
+| 187 | TELEMAR NORTE LESTE S/A | 33.000.118/0151-09 |
+| 188 | TELEMAR NORTE LESTE S/A | 33.000.118/0152-81 |
+| 189 | TELEMAR NORTE LESTE S/A | 33.000.118/0153-62 |
+| 190 | TELEMAR NORTE LESTE S/A | 33.000.118/0154-43 |
+| 191 | TELEMAR NORTE LESTE S/A | 33.000.118/0155-24 |
+| 192 | TELEMAR NORTE LESTE S/A | 33.000.118/0156-05 |
+| 193 | TELEMAR NORTE LESTE S/A | 33.000.118/0157-96 |
+| 194 | TELEMAR NORTE LESTE S/A | 33.000.118/0158-77 |
+| 195 | TELEMAR NORTE LESTE S/A | 33.000.118/0159-58 |
+| 196 | TELEMAR NORTE LESTE S/A | 33.000.118/0160-91 |
+| 197 | TELEMAR NORTE LESTE S/A | 33.000.118/0161-72 |
+| 198 | TELEMAR NORTE LESTE S/A | 33.000.118/0162-53 |
+| 199 | TELEMAR NORTE LESTE S/A | 33.000.118/0163-34 |
+| 200 | TELEMAR NORTE LESTE S/A | 33.000.118/0164-15 |
+| 201 | TELEMAR NORTE LESTE S/A | 33.000.118/0165-04 |
+| 202 | TELEMAR NORTE LESTE S/A | 33.000.118/0166-87 |
+| 203 | TELEMAR NORTE LESTE S/A | 33.000.118/0167-68 |
+| 204 | TELEMAR NORTE LESTE S/A | 33.000.118/0168-49 |
+| 205 | TELEMAR NORTE LESTE S/A | 33.000.118/0169-20 |
+| 206 | TELEMAR NORTE LESTE S/A | 33.000.118/0170-63 |
+| 207 | TELEMAR NORTE LESTE S/A | 33.000.118/0171-44 |
+| 208 | TELEMAR NORTE LESTE S/A | 33.000.118/0172-25 |
+| 209 | TELEMAR NORTE LESTE S/A | 33.000.118/0173-06 |
+| 210 | TELEMAR NORTE LESTE S/A | 33.000.118/0174-97 |
+| 211 | TELEMAR NORTE LESTE S/A | 33.000.118/0175-78 |
+| 212 | TELEMAR NORTE LESTE S/A | 33.000.118/0176-59 |
+| 213 | TELEMAR NORTE LESTE S/A | 33.000.118/0177-30 |
+| 214 | TELEMAR NORTE LESTE S/A | 33.000.118/0179-00 |
+| 215 | TELEMAR NORTE LESTE S/A | 33.000.118/0180-35 |
+| 216 | TELEMAR NORTE LESTE S/A | 33.000.118/0181-16 |
+| 217 | TELEMAR NORTE LESTE S/A | 33.000.118/0182-05 |
+| 218 | TELEMAR NORTE LESTE S/A | 33.000.118/0183-88 |
+| 219 | TELEMAR NORTE LESTE S/A | 33.000.118/0184-69 |
+| 220 | TELEMAR NORTE LESTE S/A | 33.000.118/0185-40 |
+| 221 | TELEMAR NORTE LESTE S/A | 33.000.118/0186-20 |
+| 222 | TELEMAR NORTE LESTE S/A | 33.000.118/0187-01 |
+| 223 | TELEMAR NORTE LESTE S/A | 33.000.118/0188-92 |
+| 224 | TELEMAR NORTE LESTE S/A | 33.000.118/0189-73 |
+| 225 | TELEMAR NORTE LESTE S/A | 33.000.118/0190-07 |
+| 226 | TELEMAR NORTE LESTE S/A | 33.000.118/0191-98 |
+| 227 | TELEMAR NORTE LESTE S/A | 33.000.118/0192-79 |
+| 228 | TELEMAR NORTE LESTE S/A | 33.000.118/0193-50 |
+| 229 | TELEMAR NORTE LESTE S/A | 33.000.118/0194-30 |
+| 230 | TELEMAR NORTE LESTE S/A | 33.000.118/0195-11 |
+| 231 | TELEMAR NORTE LESTE S/A | 33.000.118/0196-00 |
+| 232 | TELEMAR NORTE LESTE S/A | 33.000.118/0198-64 |
+| 233 | TELEMAR NORTE LESTE S/A | 33.000.118/0199-45 |
+| 234 | TELEMAR NORTE LESTE S/A | 33.000.118/0200-13 |
+| 235 | TELEMAR NORTE LESTE S/A | 33.000.118/0201-02 |
+| 236 | TELEMAR NORTE LESTE S/A | 33.000.118/0203-66 |
+| 237 | TELEMAR NORTE LESTE S/A | 33.000.118/0204-47 |
+| 238 | TELEMAR NORTE LESTE S/A | 33.000.118/0205-28 |
+| 239 | TELEMAR NORTE LESTE S/A | 33.000.118/0206-09 |
+| 240 | TELEMAR NORTE LESTE S/A | 33.000.118/0207-90 |
+| 241 | TELEMAR NORTE LESTE S/A | 33.000.118/0211-76 |
+| 242 | TELEMAR NORTE LESTE S/A | 33.000.118/0212-57 |
+| 243 | TELEMAR NORTE LESTE S/A | 33.000.118/0213-38 |
+| 244 | TELEMAR NORTE LESTE S/A | 33.000.118/0214-19 |
+| 245 | TELEMAR NORTE LESTE S/A | 33.000.118/0218-42 |
+| 246 | TELEMAR NORTE LESTE S/A | 33.000.118/0219-23 |
+| 247 | TELEMAR NORTE LESTE S/A | 33.000.118/0200-67 |
+| 248 | TELEMAR NORTE LESTE S/A | 33.000.118/0221-48 |
+| 249 | TELEMAR NORTE LESTE S/A | 33.000.118/0222-29 |
+| 250 | TELEMAR NORTE LESTE S/A | 33.000.118/0227-33 |
+| 251 | TELEMAR NORTE LESTE S/A | 33.000.118/0228-14 |
+| 252 | TELEMAR NORTE LESTE S/A | 33.000.118/0230-39 |
+| 253 | TELEMAR NORTE LESTE S/A | 33.000.118/0231-10 |
+| 254 | TELEMAR NORTE LESTE S/A | 33.000.118/0232-09 |
+| 255 | TELEMAR NORTE LESTE S/A | 33.000.118/0233-81 |
+| 256 | TELEMAR NORTE LESTE S/A | 33.000.118/0234-62 |
+| 257 | TELEMAR NORTE LESTE S/A | 33.000.118/0235-43 |
+| 258 | TELEMAR NORTE LESTE S/A | 33.000.118/0238-96 |
+| 259 | TELEMAR NORTE LESTE S/A | 33.000.118/0244-34 |
+| 260 | TELEMAR NORTE LESTE S/A | 33.000.118/0245-15 |
+| 261 | TELEMAR NORTE LESTE S/A | 33.000.118/0247-87 |
+| 262 | TELEMAR NORTE LESTE S/A | 33.000.118/0248-68 |
+| 263 | TELEMAR NORTE LESTE S/A | 33.000.118/0249-49 |
+| 264 | TELEMAR NORTE LESTE S/A | 33.000.118/0250-82 |
+| 265 | TELEMAR NORTE LESTE S/A | 33.000.118/0251-63 |
+| 266 | TELEMAR NORTE LESTE S/A | 33.000.118/0252-44 |
+| 267 | TELEMAR NORTE LESTE S/A | 33.000.118/0253-25 |
+| 268 | TELEMAR NORTE LESTE S/A | 33.000.118/0254-06 |
+| 269 | TELEMAR NORTE LESTE S/A | 33.000.118/0255-97 |
+| 270 | TELEMAR NORTE LESTE S/A | 33.000.118/0256-78 |
+| 271 | TELEMAR NORTE LESTE S/A | 33.000.118/0257-59 |
+| 272 | TELEMAR NORTE LESTE S/A | 33.000.118/0258-30 |
+| 273 | TELEMAR NORTE LESTE S/A | 33.000.118/0259-10 |
+| 274 | TELEMAR NORTE LESTE S/A | 33.000.118/0260-54 |
+| 275 | TELEMAR NORTE LESTE S/A | 33.000.118/0261-35 |
+| 276 | TELEMAR NORTE LESTE S/A | 33.000.118/0262-16 |
+| 277 | TELEMAR NORTE LESTE S/A | 33.000.118/0263-05 |
+| 278 | TELEMAR NORTE LESTE S/A | 33.000.118/0264-88 |
+| 279 | TELEMAR NORTE LESTE S/A | 33.000.118/0265-69 |
+| 280 | TELEMAR NORTE LESTE S/A | 33.000.118/0266-40 |
+| 281 | TELEMAR NORTE LESTE S/A | 33.000.118/0267-20 |
+| 282 | TELEMAR NORTE LESTE S/A | 33.000.118/0268-01 |
+| 283 | TELEMAR NORTE LESTE S/A | 33.000.118/0269-92 |
+| 284 | TELEMAR NORTE LESTE S/A | 33.000.118/0270-26 |
+| 285 | TELEMAR NORTE LESTE S/A | 33.000.118/0271-07 |
+| 286 | TELEMAR NORTE LESTE S/A | 33.000.118/0272-98 |
+| 287 | TELEMAR NORTE LESTE S/A | 33.000.118/0273-79 |
+| 288 | TELEMAR NORTE LESTE S/A | 33.000.118/0274-50 |
+| 289 | TELEMAR NORTE LESTE S/A | 33.000.118/0275-30 |
+| 290 | TELEMAR NORTE LESTE S/A | 33.000.118/0276-11 |
+| 291 | TELEMAR NORTE LESTE S/A | 33.000.118/0277-00 |
+| 292 | TELEMAR NORTE LESTE S/A | 33.000.118/0278-83 |
+| 293 | TELEMAR NORTE LESTE S/A | 33.000.118/0279-64 |
+| 294 | TELEMAR NORTE LESTE S/A | 33.000.118/0280-06 |
+| 295 | TELEMAR NORTE LESTE S/A | 33.000.118/0281-89 |
+| 296 | TELEMAR NORTE LESTE S/A | 33.000.118/0282-60 |
+| 297 | TELEMAR NORTE LESTE S/A | 33.000.118/0283-40 |
+| 298 | TELEMAR NORTE LESTE S/A | 33.000.118/0284-21 |
+| 299 | TELEMAR NORTE LESTE S/A | 33.000.118/0285-02 |
+| 300 | TELEMAR NORTE LESTE S/A | 33.000.118/0286-93 |
+| 301 | TELEMAR NORTE LESTE S/A | 33.000.118/0287-74 |
+| 302 | TELEMAR NORTE LESTE S/A | 33.000.118/0288-55 |
+| 303 | TELEMAR NORTE LESTE S/A | 33.000.118/0289-36 |
+| 304 | TELEMAR NORTE LESTE S/A | 33.000.118/0290-70 |
+| 305 | TELEMAR NORTE LESTE S/A | 33.000.118/0291-50 |
+| 306 | TELEMAR NORTE LESTE S/A | 33.000.118/0292-31 |
+| 307 | TELEMAR NORTE LESTE S/A | 33.000.118/0293-12 |
+| 308 | TELEMAR NORTE LESTE S/A | 33.000.118/0294-01 |
+| 309 | TELEMAR NORTE LESTE S/A | 33.000.118/0295-84 |
+| 310 | TELEMAR NORTE LESTE S/A | 33.000.118/0296-65 |
+| 311 | TELEMAR NORTE LESTE S/A | 33.000.118/0297-46 |
+| 312 | TELEMAR NORTE LESTE S/A | 33.000.118/0298-27 |
+| 313 | TELEMAR NORTE LESTE S/A | 33.000.118/0299-08 |
+| 314 | TELEMAR NORTE LESTE S/A | 33.000.118/0300-86 |
+| 315 | TELEMAR NORTE LESTE S/A | 33.000.118/0301-67 |
+| 316 | TELEMAR NORTE LESTE S/A | 33.000.118/0302-48 |
+| 317 | TELEMAR NORTE LESTE S/A | 33.000.118/0303-29 |
+| 318 | TELEMAR NORTE LESTE S/A | 33.000.118/0304-00 |
+| 319 | TELEMAR NORTE LESTE S/A | 33.000.118/0305-90 |
+| 320 | TELEMAR NORTE LESTE S/A | 33.000.118/0306-71 |
+| 321 | TELEMAR NORTE LESTE S/A | 33.000.118/0307-52 |
+| 322 | TELEMAR NORTE LESTE S/A | 33.000.118/0308-33 |
+| 323 | TELEMAR NORTE LESTE S/A | 33.000.118/0309-14 |
+| 324 | TELEMAR NORTE LESTE S/A | 33.000.118/0310-58 |
+| 325 | TELEMAR NORTE LESTE S/A | 33.000.118/0311-39 |
+| 326 | TELEMAR NORTE LESTE S/A | 33.000.118/0312-10 |
+| 327 | TELEMAR NORTE LESTE S/A | 33.000.118/0313-09 |
+| 328 | TELEMAR NORTE LESTE S/A | 33.000.118/0314-81 |
+| 329 | TELEMAR NORTE LESTE S/A | 33.000.118/0315-62 |
+| 330 | TELEMAR NORTE LESTE S/A | 33.000.118/0316-43 |
+| 331 | TELEMAR NORTE LESTE S/A | 33.000.118/0317-24 |
+| 332 | TELEMAR NORTE LESTE S/A | 33.000.118/0318-05 |
+| 333 | TELEMAR NORTE LESTE S/A | 33.000.118/0319-96 |
+| 334 | TELEMAR NORTE LESTE S/A | 33.000.118/0320-20 |
+| 335 | TELEMAR NORTE LESTE S/A | 33.000.118/0321-00 |
+| 336 | TELEMAR NORTE LESTE S/A | 33.000.118/0322-91 |
+| 337 | TELEMAR NORTE LESTE S/A | 33.000.118/0323-72 |
+| 338 | TELEMAR NORTE LESTE S/A | 33.000.118/0324-53 |
+| 339 | TELEMAR NORTE LESTE S/A | 33.000.118/0325-34 |
+| 340 | TELEMAR NORTE LESTE S/A | 33.000.118/0326-15 |
+| 341 | TELEMAR NORTE LESTE S/A | 33.000.118/0327-04 |
+| 342 | TELEMAR NORTE LESTE S/A | 33.000.118/0328-87 |
+| 343 | TELEMAR NORTE LESTE S/A | 33.000.118/0329-68 |
+| 344 | TELEMAR NORTE LESTE S/A | 33.000.118/0330-00 |
+| 345 | TELEMAR NORTE LESTE S/A | 33.000.118/0331-82 |
+| 346 | TELEMAR NORTE LESTE S/A | 33.000.118/0332-63 |
+| 347 | TELEMAR NORTE LESTE S/A | 33.000.118/0333-44 |
+| 348 | TELEMAR NORTE LESTE S/A | 33.000.118/0334-25 |
+| 349 | TELEMAR NORTE LESTE S/A | 33.000.118/0335-06 |
+| 350 | TELEMAR NORTE LESTE S/A | 33.000.118/0336-97 |
+| 351 | TELEMAR NORTE LESTE S/A | 33.000.118/0337-78 |
+| 352 | TELEMAR NORTE LESTE S/A | 33.000.118/0338-59 |
+| 353 | TELEMAR NORTE LESTE S/A | 33.000.118/0339-30 |
+| 354 | TELEMAR NORTE LESTE S/A | 33.000.118/0340-73 |
+| 355 | TELEMAR NORTE LESTE S/A | 33.000.118/0341-54 |
+| 356 | TELEMAR NORTE LESTE S/A | 33.000.118/0342-35 |
+| 357 | TELEMAR NORTE LESTE S/A | 33.000.118/0343-16 |
+| 358 | TELEMAR NORTE LESTE S/A | 33.000.118/0344-05 |
+| 359 | TELEMAR NORTE LESTE S/A | 33.000.118/0345-88 |
+| 360 | TELEMAR NORTE LESTE S/A | 33.000.118/0346-69 |
+| 361 | TELEMAR NORTE LESTE S/A | 33.000.118/0347-40 |
+| 362 | TELEMAR NORTE LESTE S/A | 33.000.118/0348-20 |
+| 363 | TELEMAR NORTE LESTE S/A | 33.000.118/0349-01 |
+| 364 | TELEMAR NORTE LESTE S/A | 33.000.118/0350-45 |
+| 365 | TELEMAR NORTE LESTE S/A | 33.000.118/0351-26 |
+| 366 | TELEMAR NORTE LESTE S/A | 33.000.118/0352-07 |
+| 367 | TELEMAR NORTE LESTE S/A | 33.000.118/0353-98 |
+| 368 | TELEMAR NORTE LESTE S/A | 33.000.118/0354-79 |
+| 369 | TELEMAR NORTE LESTE S/A | 33.000.118/0355-50 |
+| 370 | TELEMAR NORTE LESTE S/A | 33.000.118/0356-30 |
+| 371 | TELEMAR NORTE LESTE S/A | 33.000.118/0357-11 |
+| 372 | TELEMAR NORTE LESTE S/A | 33.000.118/0358-00 |
+| 373 | TELEMAR NORTE LESTE S/A | 33.000.118/0359-83 |
+| 374 | TELEMAR NORTE LESTE S/A | 33.000.118/0360-17 |
+| 375 | TELEMAR NORTE LESTE S/A | 33.000.118/0361-06 |
+| 376 | TELEMAR NORTE LESTE S/A | 33.000.118/0362-89 |
+| 377 | TELEMAR NORTE LESTE S/A | 33.000.118/0363-60 |
+| 378 | TELEMAR NORTE LESTE S/A | 33.000.118/0364-40 |
+| 379 | TELEMAR NORTE LESTE S/A | 33.000.118/0365-21 |
+| 380 | TELEMAR NORTE LESTE S/A | 33.000.118/0366-02 |
+| 381 | TELEMAR NORTE LESTE S/A | 33.000.118/0367-93 |
+| 382 | TELEMAR NORTE LESTE S/A | 33.000.118/0368-74 |
+| 383 | TELEMAR NORTE LESTE S/A | 33.000.118/0369-55 |
+| 384 | TELEMAR NORTE LESTE S/A | 33.000.118/0370-99 |
+| 385 | TELEMAR NORTE LESTE S/A | 33.000.118/0371-70 |
+| 386 | TELEMAR NORTE LESTE S/A | 33.000.118/0372-50 |
+| 387 | TELEMAR NORTE LESTE S/A | 33.000.118/0373-31 |
+| 388 | TELEMAR NORTE LESTE S/A | 33.000.118/0374-12 |
+| 389 | TELEMAR NORTE LESTE S/A | 33.000.118/0375-01 |
+| 390 | TELEMAR NORTE LESTE S/A | 33.000.118/0376-84 |
+| 391 | TELEMAR NORTE LESTE S/A | 33.000.118/0377-65 |
+| 392 | TELEMAR NORTE LESTE S/A | 33.000.118/0378-46 |
+| 393 | TELEMAR NORTE LESTE S/A | 33.000.118/0379-27 |
+| 394 | TELEMAR NORTE LESTE S/A | 33.000.118/0380-60 |
+| 395 | TELEMAR NORTE LESTE S/A | 33.000.118/0381-41 |
+| 396 | TELEMAR NORTE LESTE S/A | 33.000.118/0382-22 |
+| 397 | TELEMAR NORTE LESTE S/A | 33.000.118/0383-03 |
+| 398 | TELEMAR NORTE LESTE S/A | 33.000.118/0384-94 |
+| 399 | TELEMAR NORTE LESTE S/A | 33.000.118/0385-75 |
+| 400 | TELEMAR NORTE LESTE S/A | 33.000.118/0386-56 |
+| 401 | TELEMAR NORTE LESTE S/A | 33.000.118/0387-37 |
+| 402 | TELEMAR NORTE LESTE S/A | 33.000.118/0388-18 |
+| 403 | TELEMAR NORTE LESTE S/A | 33.000.118/0389-07 |
+| 404 | TELEMAR NORTE LESTE S/A | 33.000.118/0390-32 |
+| 405 | TELEMAR NORTE LESTE S/A | 33.000.118/0391-13 |
+| 406 | TELEMAR NORTE LESTE S/A | 33.000.118/0392-02 |
+| 407 | TELEMAR NORTE LESTE S/A | 33.000.118/0393-85 |
+| 408 | TELEMAR NORTE LESTE S/A | 33.000.118/0394-66 |
+| 409 | TELEMAR NORTE LESTE S/A | 33.000.118/0395-47 |
+| 410 | TELEMAR NORTE LESTE S/A | 33.000.118/0396-28 |
+| 411 | TELEMAR NORTE LESTE S/A | 33.000.118/0397-09 |
+| 412 | TELEMAR NORTE LESTE S/A | 33.000.118/0398-90 |
+| 413 | TELEMAR NORTE LESTE S/A | 33.000.118/0400-49 |
+| 414 | TELEMAR NORTE LESTE S/A | 33.000.118/0401-20 |
+| 415 | TELEMAR NORTE LESTE S/A | 33.000.118/0402-00 |
+| 416 | TELEMAR NORTE LESTE S/A | 33.000.118/0403-91 |
+| 417 | TELEMAR NORTE LESTE S/A | 33.000.118/0404-72 |
+| 418 | TELEMAR NORTE LESTE S/A | 33.000.118/0405-53 |
+| 419 | TELEMAR NORTE LESTE S/A | 33.000.118/0406-34 |
+| 420 | TELEMAR NORTE LESTE S/A | 33.000.118/0407-15 |
+| 421 | TELEMAR NORTE LESTE S/A | 33.000.118/0409-87 |
+| 422 | TELEMAR NORTE LESTE S/A | 33.000.118/0410-10 |
+| 423 | TELEMAR NORTE LESTE S/A | 33.000.118/0411-00 |
+| 424 | TELEMAR NORTE LESTE S/A | 33.000.118/0412-82 |
+| 425 | TELEMAR NORTE LESTE S/A | 33.000.118/0413-63 |
+| 426 | TELEMAR NORTE LESTE S/A | 33.000.118/0414-44 |
+| 427 | TELEMAR NORTE LESTE S/A | 33.000.118/0415-25 |
+| 428 | TELEMAR NORTE LESTE S/A | 33.000.118/0416-06 |
+| 429 | TELEMAR NORTE LESTE S/A | 33.000.118/0417-97 |
+| 430 | TELEMAR NORTE LESTE S/A | 33.000.118/0418-78 |
+| 431 | TELEMAR NORTE LESTE S/A | 33.000.118/0419-59 |
+| 432 | TELEMAR NORTE LESTE S/A | 33.000.118/0420-92 |
+| 433 | TELEMAR NORTE LESTE S/A | 33.000.118/0421-73 |
+| 434 | TELEMAR NORTE LESTE S/A | 33.000.118/0422-59 |
+| 435 | TELEMAR NORTE LESTE S/A | 33.000.118/0424-16 |
+| 436 | TELEMAR NORTE LESTE S/A | 33.000.118/0425-05 |
+| 437 | TELEMAR NORTE LESTE S/A | 33.000.118/0426-88 |
+| 438 | TELEMAR NORTE LESTE S/A | 33.000.118/0427-69 |
+| 439 | TELEMAR NORTE LESTE S/A | 33.000.118/0429-20 |
+| 440 | TELEMAR NORTE LESTE S/A | 33.000.118/0430-64 |
+| 441 | TELEMAR NORTE LESTE S/A | 33.000.118/0434-98 |
+| 442 | TELEMAR NORTE LESTE S/A | 33.000.118/0435-79 |
+| 443 | TELEMAR NORTE LESTE S/A | 33.000.118/0436-50 |
+| 444 | TELEMAR NORTE LESTE S/A | 33.000.118/0437-30 |
+| 445 | TELEMAR NORTE LESTE S/A | 33.000.118/0438-11 |
+| 446 | TELEMAR NORTE LESTE S/A | 33.000.118/0439-00 |
+| 447 | TELEMAR NORTE LESTE S/A | 33.000.118/0440-36 |
+| 448 | TELEMAR NORTE LESTE S/A | 33.000.118/0441-17 |
+| 449 | TELEMAR NORTE LESTE S/A | 33.000.118/0443-89 |
+| 450 | TELEMAR NORTE LESTE S/A | 33.000.118/0444-60 |
+| 451 | TELEMAR NORTE LESTE S/A | 33.000.118/0446-21 |
+| 452 | TELEMAR NORTE LESTE S/A | 33.000.118/0447-02 |
+| 453 | TELEMAR NORTE LESTE S/A | 33.000.118/0448-93 |
+| 454 | TELEMAR NORTE LESTE S/A | 33.000.118/0449-74 |
+| 455 | TELEMAR NORTE LESTE S/A | 33.000.118/0450-08 |
+| 456 | TELEMAR NORTE LESTE S/A | 33.000.118/0451-99 |
+| 457 | TELEMAR NORTE LESTE S/A | 33.000.118/0452-70 |
+| 458 | TELEMAR NORTE LESTE S/A | 33.000.118/0453-50 |
+| 459 | TELEMAR NORTE LESTE S/A | 33.000.118/0454-31 |
+| 460 | TELEMAR NORTE LESTE S/A | 33.000.118/0455-12 |
+| 461 | TELEMAR NORTE LESTE S/A | 33.000.118/0456-01 |
+| 462 | TELEMAR NORTE LESTE S/A | 33.000.118/0457-84 |
+| 463 | TELEMAR NORTE LESTE S/A | 33.000.118/0460-80 |
+| 464 | TELEMAR NORTE LESTE S/A | 33.000.118/0461-60 |
+| 465 | TELEMAR NORTE LESTE S/A | 33.000.118/0462-41 |
+| 466 | TELEMAR NORTE LESTE S/A | 33.000.118/0463-22 |
+| 467 | TELEMAR NORTE LESTE S/A | 33.000.118/0464-03 |
+| 468 | TELEMAR NORTE LESTE S/A | 33.000.118/0465-94 |
+| 469 | TELEMAR NORTE LESTE S/A | 33.000.118/0466-75 |
+| 470 | TELEMAR NORTE LESTE S/A | 33.000.118/0467-56 |
+| 471 | TELEMAR NORTE LESTE S/A | 33.000.118/0468-37 |
+| 472 | TELEMAR NORTE LESTE S/A | 33.000.118/0471-32 |
+| 473 | TELEMAR NORTE LESTE S/A | 33.000.118/0472-13 |
+| 474 | TELEMAR NORTE LESTE S/A | 33.000.118/0477-28 |
+| 475 | TELEMAR NORTE LESTE S/A | 33.000.118/0478-09 |
+| 476 | TELEMAR NORTE LESTE S/A | 33.000.118/0479-90 |
+| 477 | TELEMAR NORTE LESTE S/A | 33.000.118/0480-23 |
+| 478 | TELEMAR NORTE LESTE S/A | 33.000.118/0481-04 |
+| 479 | TELEMAR NORTE LESTE S/A | 33.000.118/0482-95 |
+| 480 | TELEMAR NORTE LESTE S/A | 33.000.118/0483-76 |
+| 481 | TELEMAR NORTE LESTE S/A | 33.000.118/0484-57 |
+| 482 | TELEMAR NORTE LESTE S/A | 33.000.118/0485-38 |
+| 483 | TELEMAR NORTE LESTE S/A | 33.000.118/0486-19 |
+| 484 | TELEMAR NORTE LESTE S/A | 33.000.118/0487-08 |
+| 485 | TELEMAR NORTE LESTE S/A | 33.000.118/0488-80 |
+| 486 | TELEMAR NORTE LESTE S/A | 33.000.118/0489-61 |
+| 487 | TELEMAR NORTE LESTE S/A | 33.000.118/0490-03 |
+| 488 | TELEMAR NORTE LESTE S/A | 33.000.118/0492-67 |
+| 489 | TELEMAR NORTE LESTE S/A | 33.000.118/0494-29 |
+| 490 | TELEMAR NORTE LESTE S/A | 33.000.118/0495-00 |
+| 491 | TELEMAR NORTE LESTE S/A | 33.000.118/0496-90 |
+| 492 | TELEMAR NORTE LESTE S/A | 33.000.118/0497-71 |
+| 493 | BRASIL TELECOM S/A | 07.408.927/001-42 |
+| 494 | BRASIL TELECOM S/A | 76.535.764/0001-43 |
+| 495 | BRASIL TELECOM S/A | 76.535.764/0002-24 |
+| 496 | BRASIL TELECOM S/A | 76.535.764/0007-39 |
+| 497 | BRASIL TELECOM S/A | 76.535.764/0009-09 |
+| 498 | BRASIL TELECOM S/A | 76.535.764/0014-68 |
+| 499 | BRASIL TELECOM S/A | 76.535.764/0018-91 |
+| 500 | BRASIL TELECOM S/A | 76.535.764/0020-06 |
+| 501 | BRASIL TELECOM S/A | 76.535.764/0022-78 |
+| 502 | BRASIL TELECOM S/A | 76.535.764/0027-82 |
+| 503 | BRASIL TELECOM S/A | 76.535.764/0028-63 |
+| 504 | BRASIL TELECOM S/A | 76.535.764/0029-44 |
+| 505 | BRASIL TELECOM S/A | 76.535.764/0035-92 |
+| 506 | BRASIL TELECOM S/A | 76.535.764/0036-73 |
+| 507 | BRASIL TELECOM S/A | 76.535.764/0038-35 |
+| 508 | BRASIL TELECOM S/A | 76.535.764/0039-16 |
+| 509 | BRASIL TELECOM S/A | 76.535.764/0040-50 |
+| 510 | BRASIL TELECOM S/A | 76.535.764/0321-85 |
+| 511 | BRASIL TELECOM S/A | 76.535.764/0326-90 |
+| 512 | BRASIL TELECOM S/A | 76.535.764/0329-32 |
+| 513 | BRASIL TELECOM S/A | 76.535.764/0330-76 |
+| 514 | BRASIL TELECOM S/A | 76.535.764/0331-57 |
+| 515 | BRASIL TELECOM S/A | 76.535.764/0332-38 |

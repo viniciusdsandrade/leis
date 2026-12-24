@@ -33,7 +33,9 @@ Considerando a Nota Técnica n° 84/2023-CGSNT/DAET/SAES/MS, constante no NUP/SE
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 6º da Portaria SAES/MS nº 1.225 de 21 outubro de 2019, publicada no Diário Oficial da União (DOU) nº 215, de 6 de novembro de 2019, seção 1, páginas 197, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 17 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Daniel Bruno Takizawa, pneumologista, CRM 32334-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 17 PR 05
+
+II - responsável técnico: Daniel Bruno Takizawa, pneumologista, CRM 32334-PR.
 
 **Parágrafo único.** Frederico Barth, cirurgião torácico, CRM 37532-PR, passa a atuar como membro da referida equipe de transplante.
 

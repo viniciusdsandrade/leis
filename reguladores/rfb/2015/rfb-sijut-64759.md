@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64759/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64759/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64759"
-sha256_texto: "51513f03d7f8ddb741d7b09cb3d9bb1494abbde9944a725d54b2bff922009006"
+sha256_texto: "76471a6b1be283d41e4d96f7e9de4c5e649922319f0e3eabb2b903c8084d21b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 17, de 1º de junho de 2015
@@ -31,7 +31,13 @@ DECLARA:
 
 Maio/2015
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Código</p>  			</td>  			<td>  				<p>Moeda</p>  			</td>  			<td>  				<p>Cotação  				Compra R$</p>  			</td>  			<td>  				<p>Cotação  				Venda R$</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>220</p>  			</td>  			<td>  				<p>Dólar dos  				Estados Unidos</p>  			</td>  			<td>  				<p>3,1781</p>  			</td>  			<td>  				<p>3,1788</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>978</p>  			</td>  			<td>  				<p>Euro</p>  			</td>  			<td>  				<p>3,4930</p>  			</td>  			<td>  				<p>3,4941</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>425</p>  			</td>  			<td>  				<p>Franco Suíço</p>  			</td>  			<td>  				<p>3,3784</p>  			</td>  			<td>  				<p>3,3795</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>470</p>  			</td>  			<td>  				<p>Iene Japonês</p>  			</td>  			<td>  				<p>0,02563</p>  			</td>  			<td>  				<p>0,02563</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>540</p>  			</td>  			<td>  				<p>Libra Esterlina</p>  			</td>  			<td>  				<p>4,8565</p>  			</td>  			<td>  				<p>4,8578</p>  			</td>  		</tr>  	</table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 3,1781 | 3,1788 |
+| 978 | Euro | 3,4930 | 3,4941 |
+| 425 | Franco Suíço | 3,3784 | 3,3795 |
+| 470 | Iene Japonês | 0,02563 | 0,02563 |
+| 540 | Libra Esterlina | 4,8565 | 4,8578 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet.
 

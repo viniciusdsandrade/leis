@@ -29,7 +29,9 @@ CONSIDERANDO que as empresas abaixo relacionadas receberam manifestação favor�
 
 ''SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: SIATT - ENGENHARIA, INDÚSTRIA E COMÉRCIO LTDA</p><p>CNPJ: 23.483.206/0001-15</p><p>IE: 645.865.567.115</p><p>END: Estrada Doutor Altino Bondesan, nº 500, salas 202 e 206 - Distrito de Eugênio de Melo</p><p>São José dos Campos - SP, CEP: 12.247-016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: THRUONE ENGENHARIA LTDA</p><p>CNPJ: 19.462.710/0001-61</p><p>IE: 645.699.685.113</p><p>END: Av. Deputado Benedito Matarazzo, 8031 Vila Betânia</p><p>São José dos Campos - SP, CEP: 12.645-615</p></td>     </tr>    </tbody>   </table>
+| 24 | EMPRESA: SIATT - ENGENHARIA, INDÚSTRIA E COMÉRCIO LTDA<br>CNPJ: 23.483.206/0001-15<br>IE: 645.865.567.115<br>END: Estrada Doutor Altino Bondesan, nº 500, salas 202 e 206 - Distrito de Eugênio de Melo<br>São José dos Campos - SP, CEP: 12.247-016 |
+| --- | --- |
+| 25 | EMPRESA: THRUONE ENGENHARIA LTDA<br>CNPJ: 19.462.710/0001-61<br>IE: 645.699.685.113<br>END: Av. Deputado Benedito Matarazzo, 8031 Vila Betânia<br>São José dos Campos - SP, CEP: 12.645-615 |
 
 ''.
 

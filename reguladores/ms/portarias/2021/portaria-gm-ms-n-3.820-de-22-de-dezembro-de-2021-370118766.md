@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER REAJUSTADO ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431960</p></td>      <td rowspan="1" colspan="1"><p>SAO SEPE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SANTO ANTÔNIO</p></td>      <td rowspan="1" colspan="1"><p>2244322</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 299.893,58</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR A SER REAJUSTADO ANO |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 431960 | SAO SEPE | HOSPITAL SANTO ANTÔNIO | 2244322 | ESTADUAL | R$ 299.893,58 |

@@ -39,4 +39,21 @@ ROGÉRIO MARINHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>UF</p></td><td><p>Endereço de funcionamento conjunto das APS e ART</p></td></tr><tr><td><p>Santo Antônio de Jesus</p></td><td><p>BA</p></td><td><p>Rua Jardim Bahia, S/Nº - Centro</p></td></tr><tr><td><p>Caucaia</p></td><td><p>CE</p></td><td><p>Rua Antônio Guedes Pessoa, 620 - Padre Romualdo</p></td></tr><tr><td><p>Itapipoca</p></td><td><p>CE</p></td><td><p>Rua Presidente Roosevelt, 25 - Centro</p></td></tr><tr><td><p>Caldas Novas</p></td><td><p>GO</p></td><td><p>Rua 15, quadra 3, lote 18 - Estância dos Buritis</p></td></tr><tr><td><p>Luziânia</p></td><td><p>GO</p></td><td><p>Alameda Santa Maria, S/Nº - Setor Aeroporto</p></td></tr><tr><td><p>Caratinga</p></td><td><p>MG</p></td><td><p>Avenida Presidente Tancredo Neves, 2095 - Zacarias</p></td></tr><tr><td><p>Ituiutaba</p></td><td><p>MG</p></td><td><p>Avenida 11, 50 - Centro</p></td></tr><tr><td><p>Manhuaçu</p></td><td><p>MG</p></td><td><p>Avenida Doutor Jorge Hannas, S/Nº - Bom Jardim</p></td></tr><tr><td><p>São João del Rei</p></td><td><p>MG</p></td><td><p>Avenida Tiradentes, 684 - Centro</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Avenida Governador Valadares, 722 - Centro</p></td></tr><tr><td><p>Caicó</p></td><td><p>RN</p></td><td><p>Rua Aníbal da Cunha Macêdo, S/Nº - Centro</p></td></tr><tr><td><p>Currais Novos</p></td><td><p>RN</p></td><td><p>Rua Teotônio Freire, 115 - Centro</p></td></tr><tr><td><p>Santana do Livramento</p></td><td><p>RS</p></td><td><p>Rua Silveira Martins, 464 - Centro</p></td></tr><tr><td><p>São Leopoldo</p></td><td><p>RS</p></td><td><p>Rua Conceição, 364 - Centro</p></td></tr><tr><td><p>Rio do Sul</p></td><td><p>SC</p></td><td><p>Avenida 7 de Setembro, 352 - Jardim América</p></td></tr><tr><td><p>Guaratinguetá</p></td><td><p>SP</p></td><td><p>Avenida Doutor Ariberto Pereira da Cunha, 330 - Portal das Colinas</p></td></tr></table>
+| Município | UF | Endereço de funcionamento conjunto das APS e ART |
+| --- | --- | --- |
+| Santo Antônio de Jesus | BA | Rua Jardim Bahia, S/Nº - Centro |
+| Caucaia | CE | Rua Antônio Guedes Pessoa, 620 - Padre Romualdo |
+| Itapipoca | CE | Rua Presidente Roosevelt, 25 - Centro |
+| Caldas Novas | GO | Rua 15, quadra 3, lote 18 - Estância dos Buritis |
+| Luziânia | GO | Alameda Santa Maria, S/Nº - Setor Aeroporto |
+| Caratinga | MG | Avenida Presidente Tancredo Neves, 2095 - Zacarias |
+| Ituiutaba | MG | Avenida 11, 50 - Centro |
+| Manhuaçu | MG | Avenida Doutor Jorge Hannas, S/Nº - Bom Jardim |
+| São João del Rei | MG | Avenida Tiradentes, 684 - Centro |
+| Unaí | MG | Avenida Governador Valadares, 722 - Centro |
+| Caicó | RN | Rua Aníbal da Cunha Macêdo, S/Nº - Centro |
+| Currais Novos | RN | Rua Teotônio Freire, 115 - Centro |
+| Santana do Livramento | RS | Rua Silveira Martins, 464 - Centro |
+| São Leopoldo | RS | Rua Conceição, 364 - Centro |
+| Rio do Sul | SC | Avenida 7 de Setembro, 352 - Jardim América |
+| Guaratinguetá | SP | Avenida Doutor Ariberto Pereira da Cunha, 330 - Portal das Colinas |

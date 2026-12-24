@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3007/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3007/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3007"
-sha256_texto: "dd8516381fae311bfcb69abec9c2186e84ae6329cb48136a649ead1bf1b46ed9"
+sha256_texto: "fdbcff8527cdd710cba037041f2cfa978e93b46340b59c4c6720b3895cd8b4c6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 184, de 21 de dezembro de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 23 de dezembro de 199
 
 DIA CR$ 23/12/93 169,96
 
-<table>              <tbody>                <tr>                  <td>                                      DIA                 CR$                                     23/12/93            169,96                  </td>                </tr>              </tbody>            </table>
+DIA CR$ 23/12/93 169,96
 
 OSIRIS DE AZEVEDO LOPES FILHO

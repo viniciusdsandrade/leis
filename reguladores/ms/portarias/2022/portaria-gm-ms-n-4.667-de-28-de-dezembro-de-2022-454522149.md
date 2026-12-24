@@ -43,4 +43,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>NOME DO MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>2.507.625,78</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | NOME DO MUNICÍPIO | GESTÃO | VALOR R$ |
+| --- | --- | --- | --- | --- |
+| ES | 320000 | Espírito Santo | E | 2.507.625,78 |

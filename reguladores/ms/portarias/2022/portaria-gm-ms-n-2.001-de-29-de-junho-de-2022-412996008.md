@@ -39,4 +39,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 AJUSTE DA HABILITAÇÃO DE CEO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES DESABILITADO</p></td>      <td rowspan="1" colspan="1"><p>CNES HABILITADO APÓS PUBLICAÇÃO DA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>317020</p></td>      <td rowspan="1" colspan="1"><p>UBERLÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>2152940</p></td>      <td rowspan="1" colspan="1"><p>0031585</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0403</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>317020</p></td>      <td rowspan="1" colspan="1"><p>UBERLÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>2152959</p></td>      <td rowspan="1" colspan="1"><p>0031577</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0403</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES DESABILITADO | CNES HABILITADO APÓS PUBLICAÇÃO DA PORTARIA | TIPO CEO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 317020 | UBERLÂNDIA | 2152940 | 0031585 | 1 | 0403 |
+| MG | 317020 | UBERLÂNDIA | 2152959 | 0031577 | 1 | 0403 |

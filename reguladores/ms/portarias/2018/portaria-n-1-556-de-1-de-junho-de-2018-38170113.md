@@ -45,4 +45,12 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFI-CAÇÃO</p></td><td><p>INCENTIVO ADICIONAL (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>MG</p></td><td><p>313750</p></td><td><p>LAGOA FORMOSA</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLOGICAS CEO I</p></td><td><p>2101114</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>1.650,00</p></td></tr><tr><td><p>MG</p></td><td><p>315220</p></td><td><p>PORTEIRINHA</p></td><td><p>CENTRO ODONTOLOGICO MUNICIPAL DE PORTEIRINHA</p></td><td><p>2194201</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>1.650,00</p></td></tr><tr><td><p>PB</p></td><td><p>250600</p></td><td><p>ESPERANÇA</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLOGICAS DE ESPERANCA</p></td><td><p>5079306</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>1.650,00</p></td></tr><tr><td><p>PE</p></td><td><p>260765</p></td><td><p>ITAMBÉ</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLOGICA DR NEWTON X DE ARAUJO</p></td><td><p>5457114</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>1.650,00</p></td></tr><tr><td><p>RN</p></td><td><p>240400</p></td><td><p>FRUTUOSO GOMES</p></td><td><p>CEO DE FRUTUOSO GOMES</p></td><td><p>9152954</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>1.650,00</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>8.250,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFI-CAÇÃO | INCENTIVO ADICIONAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL |
+| MG | 313750 | LAGOA FORMOSA | CENTRO DE ESPECIALIDADES ODONTOLOGICAS CEO I | 2101114 | MUNICIPAL | 1 | 1.650,00 |
+| MG | 315220 | PORTEIRINHA | CENTRO ODONTOLOGICO MUNICIPAL DE PORTEIRINHA | 2194201 | MUNICIPAL | 1 | 1.650,00 |
+| PB | 250600 | ESPERANÇA | CENTRO DE ESPECIALIDADES ODONTOLOGICAS DE ESPERANCA | 5079306 | MUNICIPAL | 1 | 1.650,00 |
+| PE | 260765 | ITAMBÉ | CENTRO DE ESPECIALIDADES ODONTOLOGICA DR NEWTON X DE ARAUJO | 5457114 | MUNICIPAL | 1 | 1.650,00 |
+| RN | 240400 | FRUTUOSO GOMES | CEO DE FRUTUOSO GOMES | 9152954 | MUNICIPAL | 1 | 1.650,00 |
+| TOTAL GERAL | 8.250,00 |  |  |  |  |  |  |

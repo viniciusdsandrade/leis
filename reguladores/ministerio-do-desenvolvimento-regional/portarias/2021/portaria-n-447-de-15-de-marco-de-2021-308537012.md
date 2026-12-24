@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>Município</p><p></p></td>      <td rowspan="1" colspan="1"><p>Desastre</p><p></p></td>      <td rowspan="1" colspan="1"><p>Decreto</p><p></p></td>      <td rowspan="1" colspan="1"><p>Data</p><p></p></td>      <td rowspan="1" colspan="1"><p>Processo</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p><p></p></td>      <td rowspan="1" colspan="1"><p>Pereiro</p><p></p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p><p></p></td>      <td rowspan="1" colspan="1"><p>171</p><p></p></td>      <td rowspan="1" colspan="1"><p>11/02/2021</p><p></p></td>      <td rowspan="1" colspan="1"><p>59051.010756/2021-47</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p><p></p></td>      <td rowspan="1" colspan="1"><p>Corguinho</p><p></p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas-1.3.2.1.4</p><p></p></td>      <td rowspan="1" colspan="1"><p>012</p><p></p></td>      <td rowspan="1" colspan="1"><p>19/02/2021</p><p></p></td>      <td rowspan="1" colspan="1"><p>59051.010887/2021-24</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p><p></p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Aleixo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p><p></p></td>      <td rowspan="1" colspan="1"><p>126</p><p></p></td>      <td rowspan="1" colspan="1"><p>24/02/2021</p><p></p></td>      <td rowspan="1" colspan="1"><p>59051.010879/2021-88</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Pereiro | Seca - 1.4.1.2.0 | 171 | 11/02/2021 | 59051.010756/2021-47 |
+| MS | Corguinho | Chuvas Intensas-1.3.2.1.4 | 012 | 19/02/2021 | 59051.010887/2021-24 |
+| SE | São Miguel do Aleixo | Estiagem - 1.4.1.1.0 | 126 | 24/02/2021 | 59051.010879/2021-88 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

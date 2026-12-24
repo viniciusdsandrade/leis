@@ -33,4 +33,7 @@ ANEXO ÚNICO
 
 I - RIO DE JANEIRO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>ATOS</p> 			</td> 			<td> 			<p>NÚMERO</p> 			</td> 			<td> 			<p>EMENTA OU ASSUNTO</p> 			</td> 			<td> 			<p>DISPOSITIVO ESPECÍFICO</p> 			</td> 			<td> 			<p>DATA DA PUBLICAÇÃO NO DOE</p> 			</td> 			<td> 			<p>TERMO INICIAL</p> 			</td> 			<td> 			<p>OBSERVAÇÕES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Decreto</p> 			</td> 			<td> 			<p>38.501/2005</p> 			</td> 			<td> 			<p>Institui o programa REPORTO-RIO que estabelece tratamento tributário diferenciado para o reequipamento portuário</p> 			</td> 			<td> 			<p>Diferimento §§ 2º e 3º do art. 3º</p> 			</td> 			<td> 			<p>11/11/2005</p> 			</td> 			<td> 			<p>11/11/2005</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Resolução</p> 			</td> 			<td> 			<p>1.606/1989</p> 			</td> 			<td> 			<p>Suspende o recolhimento do ICMS na armazenagem, de derivados de petróleo entre empresas distribuidoras</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>06/06/1989</p> 			</td> 			<td> 			<p>06/06/1989</p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+| ATOS | NÚMERO | EMENTA OU ASSUNTO | DISPOSITIVO ESPECÍFICO | DATA DA PUBLICAÇÃO NO DOE | TERMO INICIAL | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- | --- | --- |
+| Decreto | 38.501/2005 | Institui o programa REPORTO-RIO que estabelece tratamento tributário diferenciado para o reequipamento portuário | Diferimento §§ 2º e 3º do art. 3º | 11/11/2005 | 11/11/2005 |  |
+| Resolução | 1.606/1989 | Suspende o recolhimento do ICMS na armazenagem, de derivados de petróleo entre empresas distribuidoras |  | 06/06/1989 | 06/06/1989 |  |

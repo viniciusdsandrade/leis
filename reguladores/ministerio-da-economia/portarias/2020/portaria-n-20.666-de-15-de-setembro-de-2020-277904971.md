@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União do Espírito Santo a realizar os procedimentos para alienação onerosa do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública, nos termos das Leis nº 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Logradouro</p></td><td rowspan="1" colspan="1"><p>Matrícula</p></td><td rowspan="1" colspan="1"><p>Cartório</p></td><td rowspan="1" colspan="1"><p>Descrição</p></td><td rowspan="1" colspan="1"><p>Metragem</p></td></tr><tr><td rowspan="1" colspan="1"><p>ES</p></td><td rowspan="1" colspan="1"><p>Vitória</p></td><td rowspan="1" colspan="1"><p>Praça Francisco Teixeira da Cruz, 16, Centro.</p><p>Edifício Navemar, Salas 303 e 304</p></td><td rowspan="1" colspan="1"><p>43.027</p></td><td rowspan="1" colspan="1"><p>Cartório de Registro de Imóveis 1ª Zona</p></td><td rowspan="1" colspan="1"><p>Salas</p></td><td rowspan="1" colspan="1"><p>221,51 m²</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | Vitória | Praça Francisco Teixeira da Cruz, 16, Centro.<br>Edifício Navemar, Salas 303 e 304 | 43.027 | Cartório de Registro de Imóveis 1ª Zona | Salas | 221,51 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

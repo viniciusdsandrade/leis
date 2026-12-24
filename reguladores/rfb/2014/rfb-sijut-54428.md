@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54428/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54428"
-sha256_texto: "fd557a5dfeab5428f708036d131d028bb3f7f85a42031a6e49020593a07fcfe0"
+sha256_texto: "836d58de6056c4bef019882f9d2af6ac0a0be74be3626e8a3356f96277b92a11"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 35, de 18 de julho de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso das atribuições qu
 
 ABANDONADAS as mercadorias constantes dos processos abaixo relacionados, de acordo com o art. 2º e os itens I e II do art. 1º, todos da Portaria MF nº 159 de 3 de fevereiro de 2010.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			do Processo</p>  		</td>  		<td>  			<p>Edital  			de Intimação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720206/2014-42  			  			</p>  		</td>  		<td>  			<p>0710200/7107/14  			  			</p>  		</td>  	</tr>  </table>
+| Nº do Processo | Edital de Intimação |
+| --- | --- |
+| 18203.720206/2014-42 | 0710200/7107/14 |
 
 FERNANDO JOSÉ DA ROCHA VELHO

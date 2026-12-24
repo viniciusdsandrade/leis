@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>CAJAMAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DA SAUDE</p></td>      <td rowspan="1" colspan="1"><p>07636169000124007</p></td>      <td rowspan="1" colspan="1"><p>124.084,00</p></td>      <td rowspan="1" colspan="1"><p>000H</p></td>      <td rowspan="1" colspan="1"><p>10302511885350001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>124.084,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | CAJAMAR | FUNDO MUNICIPAL DA SAUDE | 07636169000124007 | 124.084,00 | 000H | 10302511885350001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 124.084,00 |  |  |

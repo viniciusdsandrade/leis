@@ -25,7 +25,13 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 2ª Reformulação do CRMV - RN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.190.000,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.058.999,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>720.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>851.001,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.910.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.910.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>2.190.000,00</td><td>CORRENTES</td><td>2.058.999,00</td></tr>
+<tr><td>DE CAPITAL</td><td>720.000,00</td><td>DE CAPITAL</td><td>851.001,00</td></tr>
+<tr><td>TOTAL</td><td>2.910.000,00</td><td>TOTAL</td><td>2.910.000,00</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

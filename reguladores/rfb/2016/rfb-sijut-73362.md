@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73362/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73362/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73362"
-sha256_texto: "fe7550af1da2e2ed2f5581e16561058fdf9010877b5e22c13db645e7c91ef87e"
+sha256_texto: "1c6fd80ad6fdc3523b3c377fd2a2d6fcc4ccdda9571b993cdf858dac83d01700"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 20, de 28 de abril de 2016
@@ -33,4 +33,11 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Parque  			Eólico Alto do Bonito LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>20.081.333/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.235.56831/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL .Ventos da Bahia II.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 294, de 10 de Setembro de 2015, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 11 de Setembro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>15  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | Parque Eólico Alto do Bonito LTDA |
+| --- | --- |
+| CNPJ | 20.081.333/0001-08 |
+| CEI (Cadastro Específico do INSS) | 51.235.56831/73 |
+| Projeto | Projeto da Central Geradora Eólica – EOL .Ventos da Bahia II. |
+| Nº da Portaria de Aprovação | Portaria Nº 294, de 10 de Setembro de 2015, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 11 de Setembro de 2015. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 15 meses |

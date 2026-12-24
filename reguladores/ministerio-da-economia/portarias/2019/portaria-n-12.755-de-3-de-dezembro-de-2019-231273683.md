@@ -33,4 +33,12 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>93.042.477</p></td><td><p>93.042.477</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.001.941.555</p></td><td><p>1.001.941.555</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>175.000.000</p></td><td><p>175.000.000</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>100.000.000</p></td><td><p>100.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.369.984.032</p></td><td><p>1.369.984.032</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 0 | 0 | 93.042.477 | 93.042.477 |
+| 26000 | Ministério da Educação | 0 | 0 | 0 | 1.001.941.555 | 1.001.941.555 |
+| 55000 | Ministério da Cidadania | 0 | 0 | 0 | 175.000.000 | 175.000.000 |
+| 81000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 0 | 0 | 100.000.000 | 100.000.000 |
+|  | **TOTAL** | 0 | 0 | 0 | 1.369.984.032 | 1.369.984.032 |

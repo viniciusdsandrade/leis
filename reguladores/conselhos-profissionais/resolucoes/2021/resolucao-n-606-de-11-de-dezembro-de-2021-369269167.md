@@ -27,7 +27,11 @@ Considerando a decisão do Plenário na 384ª Sessão Plenária Ordinária, real
 
 CONSELHO REGIONAL DE BIOLOGIA - 1ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>15.560.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>14.356.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>-X-</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.203.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>15.560.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15.560.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 15.560.000,00 | Despesas Correntes | 14.356.500,00 |
+| Receitas de Capital | -X- | Despesas de Capital | 1.203.500,00 |
+| TOTAL | 15.560.000,00 |  | 15.560.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -25,39 +25,75 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 19ª REGIÃO - CREF19
 
 **Art. 2º** - O pagamento das anuidades das Pessoas Jurídicas será feito em uma das seguintes formas: a) para pagamento em parcela única no boleto ou cartão de crédito no período de 01/01/2025 até 10/02/2025:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.222,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.251,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.281,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.311,55</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.222,13 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.251,94 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.281,74 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.311,55 |
 
 b) para pagamento em parcela no boleto no período de 01/01/2025 até 10/02/2025, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.296,65 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.326,46 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.356,26 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.386,07 |
 
 c) para pagamento parcelado no cartão de crédito no período de 01/01/2025 até 10/02/2025, podendo ser dividido em até 06 (seis) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.296,65 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.326,46 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.356,26 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.386,07 |
 
 d) para pagamento em parcela única no boleto ou cartão de crédito no período de 11/02/2025 até 10/03/2025:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.251,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.281,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.311,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.251,94 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.281,74 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.311,55 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.341,36 |
 
 e) para pagamento parcelado no boleto no período de 11/02/2025 até 10/03/2025, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.326,46 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.356,26 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.415,88 |
 
 f) para pagamento parcelado no cartão de crédito no período de 11/02/2025 até 10/03/2025, podendo ser dividido em até 06 (seis) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.326,46 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.356,26 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.415,88 |
 
 g) para pagamento em parcela única no boleto ou cartão de crédito no período de 11/03/2025 até 10/04/2025:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.281,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.311,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,17</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.281,74 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.311,55 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.341,36 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.371,17 |
 
 h) para pagamento parcelado no boleto no período de 11/03/2025 até 10/04/2025, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.356,26 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.415,88 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 |
 
 i) para pagamento parcelado no cartão de crédito no período de 11/03/2025 até 10/04/2025, podendo ser dividido em até 06 (seis) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.356,26 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.415,88 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 |
 
 **Parágrafo único** - Os pagamentos que tratam o artigo 2º desta Resolução, poderão ser pagos via PIX, respeitando todas as condições e critérios descritos nas alíneas deste artigo.
 

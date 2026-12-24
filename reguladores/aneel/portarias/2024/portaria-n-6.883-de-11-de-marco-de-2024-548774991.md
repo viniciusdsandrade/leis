@@ -23,15 +23,29 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA-ANEEL, no uso das atri
 
 I - Na Assessoria da Diretoria - ASD, criar e extinguir os cargos conforme detalhamento a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE VINCULADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CA III</p></td>      <td rowspan="1" colspan="1"><p>Extinguir</p></td>      <td rowspan="1" colspan="1"><p>ASD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 CA II</p></td>      <td rowspan="1" colspan="1"><p>Extinguir</p></td>      <td rowspan="1" colspan="1"><p>ASD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CCT IV</p></td>      <td rowspan="1" colspan="1"><p>Extinguir</p></td>      <td rowspan="1" colspan="1"><p>ASD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 CA I</p></td>      <td rowspan="1" colspan="1"><p>Criar</p></td>      <td rowspan="1" colspan="1"><p>ASD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CCT V</p></td>      <td rowspan="1" colspan="1"><p>Criar</p></td>      <td rowspan="1" colspan="1"><p>ASD</p></td>     </tr>    </tbody>   </table>
+| CARGO | AÇÃO | UNIDADE VINCULADA |
+| --- | --- | --- |
+| 1 CA III | Extinguir | ASD |
+| 3 CA II | Extinguir | ASD |
+| 1 CCT IV | Extinguir | ASD |
+| 3 CA I | Criar | ASD |
+| 1 CCT V | Criar | ASD |
 
 II - No Gabinete do Diretor Geral - GDG, criar e extinguir os cargos conforme detalhamento a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE VINCULADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CA II</p></td>      <td rowspan="1" colspan="1"><p>Extinguir</p></td>      <td rowspan="1" colspan="1"><p>GDG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CAS II</p></td>      <td rowspan="1" colspan="1"><p>Extinguir</p></td>      <td rowspan="1" colspan="1"><p>GDG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CA III</p></td>      <td rowspan="1" colspan="1"><p>Criar</p></td>      <td rowspan="1" colspan="1"><p>GDG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CCT III</p></td>      <td rowspan="1" colspan="1"><p>Criar</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Qualidade Regulatória - NQR/GDG</p></td>     </tr>    </tbody>   </table>
+| CARGO | AÇÃO | UNIDADE VINCULADA |
+| --- | --- | --- |
+| 1 CA II | Extinguir | GDG |
+| 1 CAS II | Extinguir | GDG |
+| 1 CA III | Criar | GDG |
+| 1 CCT III | Criar | Núcleo de Qualidade Regulatória - NQR/GDG |
 
 III - Na Secretaria-Geral - SGE, criar e extinguir os cargos conforme detalhamento a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE VINCULADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CCT III</p></td>      <td rowspan="1" colspan="1"><p>Criar</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Biblioteca e Arquivo - NBA/CODIN/SGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 CCT I</p></td>      <td rowspan="1" colspan="1"><p>Criar</p></td>      <td rowspan="1" colspan="1"><p>Assessoria de Gestão Estratégica - AGE/SGE</p></td>     </tr>    </tbody>   </table>
+| CARGO | AÇÃO | UNIDADE VINCULADA |
+| --- | --- | --- |
+| 1 CCT III | Criar | Núcleo de Biblioteca e Arquivo - NBA/CODIN/SGE |
+| 1 CCT I | Criar | Assessoria de Gestão Estratégica - AGE/SGE |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,7 +35,15 @@ RIM: 24.08
 
 MARANHÃO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 99 MA 01</p></td></tr><tr><td><p>II - membro: Ana Paula Nascimento Fernandes, nefrologista, CRM 5654;</p><p>III - membro: Samira Shizuko Parreão Oi, nefrologista, CRM 6031;</p></td></tr><tr><td><p>IV - membro: Janeide Leonar Alves Siqueira, nefrologista, CRM 3751;</p><p>V - membro: Wildebert Sires de Sousa, nefrologista, CRM 5853.</p></td></tr></table>
+I - Nº do SNT: 1 01 99 MA 01
+
+II - membro: Ana Paula Nascimento Fernandes, nefrologista, CRM 5654;
+
+III - membro: Samira Shizuko Parreão Oi, nefrologista, CRM 6031;
+
+IV - membro: Janeide Leonar Alves Siqueira, nefrologista, CRM 3751;
+
+V - membro: Wildebert Sires de Sousa, nefrologista, CRM 5853.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 66/SAS/MS, de 17 de janeiro de 2018, publicada no Diário Oficial da União nº 15, de 22 de janeiro de 2018, Seção 1, página 60, o membro a seguir:
 
@@ -43,7 +51,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 SP 67</p></td></tr><tr><td><p>II - membro: Matheus Ivan Schmitz Vieira, oftalmologista, CRM 153658.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 SP 67
+
+II - membro: Matheus Ivan Schmitz Vieira, oftalmologista, CRM 153658.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 563/SAS/MS, de 9 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, Seção 1, página 43/44, o membro a seguir:
 
@@ -53,7 +63,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 08 SP 28</p></td></tr><tr><td><p>II - membro: Thaís Gracitele Pinheiro de Castro, hematologista e hemoterapeuta, CRM 134027.</p></td></tr></table>
+I - Nº do SNT: 1 21 08 SP 28
+
+II - membro: Thaís Gracitele Pinheiro de Castro, hematologista e hemoterapeuta, CRM 134027.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,9 @@ Considerando a documentação apresentada pela Coordenação-Geral da Atenção 
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito, do Código (08.01), Unidade de Alta Complexidade Cardiovascular e habilitado no Código (08.02) como Centro de Referência de Assistência em Alta Complexidade Cardiovascular:
 
-<table><tr></tr><tr><td><p>Razão Social/Nome fantasia/Município/UF</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código da Habilitação</p></td></tr><tr><td><p>Hospital do Coração de Natal/ Hospital do Coração de Natal LTDA/ Natal/RN</p></td><td><p>8003629</p></td><td><p></p></td><td><p>Centro de Referência de Assistência em Alta Complexidade Cardiovascular</p></td><td><p>08.02</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | GESTÃO | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| Hospital do Coração de Natal/ Hospital do Coração de Natal LTDA/ Natal/RN | 8003629 |  | Centro de Referência de Assistência em Alta Complexidade Cardiovascular | 08.02 |
 
 **Art. 2º** Fica mantida a habilitação do estabelecimento para realizar procedimentos como Serviços de Assistência de Alta Complexidade em procedimentos da cardiologia intervencionista (cód. 08.03) e Serviço de Assistência de Alta Complexidade em laboratório de eletrofisiologia (cód. 08.07).
 

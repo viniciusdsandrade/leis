@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art.1º da Portaria SDCI/MDIC Nº 21, de 26 de março de 2018, os modelos de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Acumulador elétrico próprio para terminal portátil de telefonia celular</p></td><td><p>A11; A21; A30S; A31; A39, A50S; A51; A61; A70; A71; A80; A81; A90; A91</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Acumulador elétrico próprio para terminal portátil de telefonia celular | A11; A21; A30S; A31; A39, A50S; A51; A61; A70; A71; A80; A81; A90; A91 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

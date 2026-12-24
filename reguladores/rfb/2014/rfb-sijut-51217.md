@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51217/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51217/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51217"
-sha256_texto: "8302b57f83802cea024a18c20b8c7da57b61ced479b2fa4b4e79384277976895"
+sha256_texto: "c0e2ca07735e777a837f549a347de07d3761462fae6d731b6b2904d4598db39c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 3, de 28 de março de 2014
@@ -43,4 +43,5 @@ Saldo devedor equivalente a, pelo menos, três parcelas consecutivas do Paes ou 
 
 Relação das pessoas físicas e jurídicas excluídas
 
-<table>   <tr>    <td>    <p>787.377.458-91</p>    </td>    <td>    <p>869.326.599-72</p>    </td>    <td>    <p>82.638.651/0001-76</p>    </td>    <td>    <p>xxxxxxxxxxx</p>    </td>   </tr>  </table>
+| 787.377.458-91 | 869.326.599-72 | 82.638.651/0001-76 | xxxxxxxxxxx |
+| --- | --- | --- | --- |

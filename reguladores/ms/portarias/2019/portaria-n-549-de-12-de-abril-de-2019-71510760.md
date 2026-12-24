@@ -45,4 +45,10 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>GO</p></td><td><p>Cocalzinho de Goiás</p></td><td><p>520551</p></td><td><p>CAPS I</p></td><td><p>7924429</p></td><td><p>Municipal</p></td><td><p>4817</p></td><td><p>R$ 339.660,00</p></td></tr><tr><td><p>GO</p></td><td><p>Itapuranga</p></td><td><p>521120</p></td><td><p>CAPS I</p></td><td><p>9416315</p></td><td><p>Municipal</p></td><td><p>4817</p></td><td><p>R$ 339.660,00</p></td></tr><tr><td><p>GO</p></td><td><p>Rialma</p></td><td><p>521860</p></td><td><p>CAPS I</p></td><td><p>9201289</p></td><td><p>Municipal</p></td><td><p>50373</p></td><td><p>R$ 339.660,00</p></td></tr><tr><td><p>GO</p></td><td><p>Uruana</p></td><td><p>522170</p></td><td><p>CAPS I</p></td><td><p>9479694</p></td><td><p>Municipal</p></td><td><p>46834</p></td><td><p>R$ 339.660,00</p></td></tr><tr><td><p>TOTAL R$ 1.358.640,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Gestão | Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Cocalzinho de Goiás | 520551 | CAPS I | 7924429 | Municipal | 4817 | R$ 339.660,00 |
+| GO | Itapuranga | 521120 | CAPS I | 9416315 | Municipal | 4817 | R$ 339.660,00 |
+| GO | Rialma | 521860 | CAPS I | 9201289 | Municipal | 50373 | R$ 339.660,00 |
+| GO | Uruana | 522170 | CAPS I | 9479694 | Municipal | 46834 | R$ 339.660,00 |
+| TOTAL R$ 1.358.640,00 |  |  |  |  |  |  |  |

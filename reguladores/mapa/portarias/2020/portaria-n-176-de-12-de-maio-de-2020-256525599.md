@@ -29,7 +29,15 @@ Parágrafo 3 - A GTA mencionada neste artigo, deverá ser emitida com base na GT
 
 EGRESSOS DE EVENTOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV - SP nº</p></td></tr><tr><td><p>1108 - SP</p></td><td><p>André Ricardo Ferreira</p></td><td><p>47.775</p></td></tr><tr><td><p>1109 - SP</p></td><td><p>Cíntia Matarucco Sampaio</p></td><td><p>39.066</p></td></tr><tr><td><p>1110 - SP</p></td><td><p>Felipe Bizelli Mingoia</p></td><td><p>45.818</p></td></tr><tr><td><p>1111 - SP</p></td><td><p>Leandro Garcia Lobo da Costa</p></td><td><p>23.266</p></td></tr><tr><td><p>1112 - SP</p></td><td><p>Rafael Alcino de Camargo</p></td><td><p>33.292</p></td></tr><tr><td><p>1113 - SP</p></td><td><p>Renata Alice Previdelli dos Santos</p></td><td><p>40.358</p></td></tr><tr><td><p>1114 - SP</p></td><td><p>Vitor Oliveira de Siqueira</p></td><td><p>43.830</p></td></tr></table>
+| Número | Médico Veterinário | CRMV - SP nº |
+| --- | --- | --- |
+| 1108 - SP | André Ricardo Ferreira | 47.775 |
+| 1109 - SP | Cíntia Matarucco Sampaio | 39.066 |
+| 1110 - SP | Felipe Bizelli Mingoia | 45.818 |
+| 1111 - SP | Leandro Garcia Lobo da Costa | 23.266 |
+| 1112 - SP | Rafael Alcino de Camargo | 33.292 |
+| 1113 - SP | Renata Alice Previdelli dos Santos | 40.358 |
+| 1114 - SP | Vitor Oliveira de Siqueira | 43.830 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

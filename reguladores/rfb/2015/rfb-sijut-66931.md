@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66931/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66931"
-sha256_texto: "1d99ebfb49f6d5d7f7bc648c22cfe47e07d5575f7a605c2a4892d122d99b0902"
+sha256_texto: "868971d2e8487c3d1c237a19fcf7cf99ba4df815ccec027ac354d2c7bb2d32e7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derpf/SPO nº 1, de 10 de agosto de 2015
@@ -43,4 +43,14 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  		<col>  		<tr>  			<td>  				<p>001.734.108-63</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>030.509.638-91</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>032.777.478-91</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>033.888.328-20</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>052.271.668-70</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>956.140.368-49  				  				</p>  			</td>  		</tr>  	</table>
+001.734.108-63
+
+030.509.638-91
+
+032.777.478-91
+
+033.888.328-20
+
+052.271.668-70
+
+956.140.368-49

@@ -121,25 +121,44 @@ As aves na condição de animais de companhia a serem exportadas devem ser subme
 
 Nº do certificado: ........................................ (Repetir o número em todas as páginas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País Exportador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Autoridade Veterinária:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado Parte importador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de Autorização da Importação:*</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+País Exportador:
+
+Nome da Autoridade Veterinária:
+
+Estado Parte importador:
+
+Número de Autorização da Importação:\*
 
 \* Se corresponder
 
 I. Identificação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação (Anilha/ Microchips Nº)</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Cor / outras características</p></td>      <td rowspan="1" colspan="1"><p>Região anatómica de localização dos microchips*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Identificação (Anilha/ Microchips Nº) | Espécie | Cor / outras características | Região anatómica de localização dos microchips\* |
+| --- | --- | --- | --- |
 
 \* Se corresponder
 
 II. Origem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do exportador/ proprietário:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Domicílio de origem:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meio de transporte:</p><p>Quebra</p><p>Lugar de Egresso:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País de trânsito:*</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do exportador/ proprietário:
+
+Domicílio de origem:
+
+Meio de transporte:
+
+Quebra
+
+Lugar de Egresso:
+
+País de trânsito:\*
 
 \* Se corresponder
 
 III. Destino
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do importador/ proprietário:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço do destinatário:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do importador/ proprietário:
+
+Endereço do destinatário:
 
 IV. Informação Zoossanitária
 
@@ -159,7 +178,8 @@ Em caso de zonificação, existe um "Sistema oficial de Contenção" para Influe
 
 3.3. As aves foram submetidas dentro do período de isolamento pré exportação a um teste de Quantitative Polymerase Chain Reaction (PCR) com resultado negativo ou a outro protocolo equivalente de diagnóstico para descartar a infecção, previamente aprovado pelo Estado Parte importador.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 3.4. No momento da coleta de amostras as aves estavam livres de qualquer evidência da doença.
 
@@ -171,21 +191,25 @@ Em caso de zonificação, existe um "Sistema oficial de contenção" para doenç
 
 4.2. As aves foram submetidas dentro do período de isolamento pré exportação a uma prova de PCR com resultado negativo ou a outro protocolo equivalente de diagnóstico para descartar a infecção, previamente aprovado pelo Estado Parte importador.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 4.3. Se as aves tiverem sido vacinadas contra a doença de Newcastle, essa imunização foi realizada de acordo com o Manual de Testes de Diagnóstico e Vacinas para Animais Terrestres da OIE, com produtos aprovados pela Autoridade Competente e segundo as indicações do fabricante. (tachar o que não corresponder)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Tipo de vacina</p></td>      <td rowspan="1" colspan="1"><p>Idade das aves no momento da vacinação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Data | Tipo de vacina | Idade das aves no momento da vacinação |
+| --- | --- | --- |
 
 5\. Com relação à Clamidiose aviária:
 
 Durante o período de isolamento pré exportação, as aves foram submetidas a um tratamento com antibióticos aprovados pela Autoridade Competente segundo as doses e recomendações do fabricante.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Droga</p></td>      <td rowspan="1" colspan="1"><p>Dose</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Droga | Dose | Data |
+| --- | --- | --- |
 
 6\. As aves não receberam nenhuma vacina durante o período de isolamento pré exportação e foram tratadas contra parasitas internos e externos com produtos aprovados para a espécie em questão.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Droga utilizada</p></td>      <td rowspan="1" colspan="1"><p>Dose/via</p></td>      <td rowspan="1" colspan="1"><p>Produto/lote</p></td>      <td rowspan="1" colspan="1"><p>Data de medicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Droga utilizada | Dose/via | Produto/lote | Data de medicação |
+| --- | --- | --- | --- |
 
 Lugar e Data de Emissão: ........................................, ............................................
 

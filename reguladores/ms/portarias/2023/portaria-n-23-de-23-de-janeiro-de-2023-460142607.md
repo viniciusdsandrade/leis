@@ -39,11 +39,29 @@ QUALIDOT NÍVEL A: 24.31
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Casa de Saúde Santa Marcelina - Hospital Santa Marcelina São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.742.616/0001-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077477</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Santa Marcelina, nº 177, Bairro: Itaquera, São Paulo/SP, CEP: 08.270-070.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Casa de Saúde Santa Marcelina - Hospital Santa Marcelina São Paulo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Faculdade Regional de Medicina de São José do Rio P - Hospital de Base de São José do Rio Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.003.761/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077396</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Brigadeiro Faria Lima, nº 5.544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 60.742.616/0001-60
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Grupo de Apoio ao Adolescente e a Criança com Câncer GRAAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 67.185.694/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2089696</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro de Toledo, nº 572, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.039-001.</p></td>     </tr>    </tbody>   </table>
+III - CNES: 2077477
+
+IV - endereço: Rua Santa Marcelina, nº 177, Bairro: Itaquera, São Paulo/SP, CEP: 08.270-070.
+
+I - denominação: Fundação Faculdade Regional de Medicina de São José do Rio P - Hospital de Base de São José do Rio Preto
+
+II - CNPJ: 60.003.761/0001-29
+
+III - CNES: 2077396
+
+IV - endereço: Avenida Brigadeiro Faria Lima, nº 5.544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.
+
+I - denominação: Grupo de Apoio ao Adolescente e a Criança com Câncer GRAAC
+
+II - CNPJ: 67.185.694/0001-50
+
+III - CNES: 2089696
+
+IV - endereço: Rua Pedro de Toledo, nº 572, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.039-001.
 
 **Art. 2º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -51,19 +69,49 @@ QUALIDOT NÍVEL B: 24.32
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Evangélica Beneficente Espírito Santense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.127.926/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2494442</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Venus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Evangélica Beneficente Espírito Santense
+
+II - CNPJ: 28.127.926/0001-61
+
+III - CNES: 2494442
+
+IV - endereço: Rua Venus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 21.575.709/0001-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2153882</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: BR do Rio Branco, nº 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Santa Casa de Misericórdia de Juiz de Fora
+
+II - CNPJ: 21.575.709/0001-95
+
+III - CNES: 2153882
+
+IV - endereço: BR do Rio Branco, nº 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação de Apoio ao Ensino Pesquisa e Assistência HCFMRP - Hospital das Clínicas FAEPA Ribeirão Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 57.722.118/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2082187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Campus Universitário, S/N, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação de Apoio ao Ensino Pesquisa e Assistência HCFMRP - Hospital das Clínicas FAEPA Ribeirão Preto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital das Clínicas da Unicamp de Campinas - Universidade Estadual de Campinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.068.425/0001-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079798</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Vital Brasil, nº 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 57.722.118/0001-40
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Unimed de Sorocaba Cooperativa de Trabalho Médico - Hospital Unimed de Sorocaba Dr. Miguel Villa Nova Soeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.399.961/0002-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2708566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Antonia Dias Petri, nº 135, Bairro: Prq Santa Isabel, Sorocaba/SP, CEP: 18.052-210.</p></td>     </tr>    </tbody>   </table>
+III - CNES: 2082187
+
+IV - endereço: Campus Universitário, S/N, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.
+
+I - denominação: Hospital das Clínicas da Unicamp de Campinas - Universidade Estadual de Campinas
+
+II - CNPJ: 46.068.425/0001-33
+
+III - CNES: 2079798
+
+IV - endereço: Rua Vital Brasil, nº 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
+
+I - denominação: Unimed de Sorocaba Cooperativa de Trabalho Médico - Hospital Unimed de Sorocaba Dr. Miguel Villa Nova Soeiro
+
+II - CNPJ: 45.399.961/0002-30
+
+III - CNES: 2708566
+
+IV - endereço: Rua Antonia Dias Petri, nº 135, Bairro: Prq Santa Isabel, Sorocaba/SP, CEP: 18.052-210.
 
 **Art. 3º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -71,9 +119,21 @@ QUALIDOT NÍVEL C: 24.33
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São José dos Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.186.053/0001-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2748029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de São José dos Campos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Para o Desenvolvimento Médico e Hospitalar - Hospital das Clínicas da Faculdade de Medicina de Botucatu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.230.439/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2748223</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Professor Mario Rubens Guimarães Montenegro, S/N, Bairro: UNESP Campus de Botu, Botucatu/SP, CEP: 18.618-687.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 45.186.053/0001-87
+
+III - CNES: 2748029
+
+IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.
+
+I - denominação: Fundação Para o Desenvolvimento Médico e Hospitalar - Hospital das Clínicas da Faculdade de Medicina de Botucatu
+
+II - CNPJ: 46.230.439/0001-01
+
+III - CNES: 2748223
+
+IV - endereço: Avenida Professor Mario Rubens Guimarães Montenegro, S/N, Bairro: UNESP Campus de Botu, Botucatu/SP, CEP: 18.618-687.
 
 **Art. 4º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -81,7 +141,13 @@ QUALIDOT NÍVEL D: 24.34
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Dante Pazzanese de Cardiologia IDPC São Paulo - Fundação Adib Jatene</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 53.725.560/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2088495</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dr. Dante Pazzanese, nº 500, Bairro: Ibirapuera, São Paulo/SP, CEP: 04.012-180.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto Dante Pazzanese de Cardiologia IDPC São Paulo - Fundação Adib Jatene
+
+II - CNPJ: 53.725.560/0001-70
+
+III - CNES: 2088495
+
+IV - endereço: Avenida Dr. Dante Pazzanese, nº 500, Bairro: Ibirapuera, São Paulo/SP, CEP: 04.012-180.
 
 **Art. 5º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -89,19 +155,49 @@ QUALIDOT NÍVEL E: 24.35
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Benjamin Guimarães - Hospital da Baleia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.200.429/0001-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2695324</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Juramento, nº 1.464, Bairro: Saudade, Belo Horizonte/MG, CEP: 30.285-408.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Benjamin Guimarães - Hospital da Baleia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Educacional Lucas Machado Feluma - Hospital Universitário Ciências Médicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.178.203/0006-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 4034236</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Aimores, nº 2.896, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.140-073.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 17.200.429/0001-25
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Evangélica Beneficente de Minas Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.214.743/0001-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0026808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Dr. Alipio Goulart, nº 25, Bairro: Serra, Belo Horizonte/MG, CEP: 30.220-330.</p></td>     </tr>    </tbody>   </table>
+III - CNES: 2695324
+
+IV - endereço: Rua Juramento, nº 1.464, Bairro: Saudade, Belo Horizonte/MG, CEP: 30.285-408.
+
+I - denominação: Fundação Educacional Lucas Machado Feluma - Hospital Universitário Ciências Médicas
+
+II - CNPJ: 17.178.203/0006-80
+
+III - CNES: 4034236
+
+IV - endereço: Rua Aimores, nº 2.896, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.140-073.
+
+I - denominação: Associação Evangélica Beneficente de Minas Gerais
+
+II - CNPJ: 17.214.743/0001-67
+
+III - CNES: 0026808
+
+IV - endereço: Dr. Alipio Goulart, nº 25, Bairro: Serra, Belo Horizonte/MG, CEP: 30.220-330.
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Santa Maria - Universidade Federal de Santa Maria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 95.591.764/0014-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2244306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Roraima, nº 1.000, Cidade Universitária, Bairro: Camobi, Santa Maria/RS, CEP: 97.105-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Santa Maria - Universidade Federal de Santa Maria
+
+II - CNPJ: 95.591.764/0014-20
+
+III - CNES: 2244306
+
+IV - endereço: Avenida Roraima, nº 1.000, Cidade Universitária, Bairro: Camobi, Santa Maria/RS, CEP: 97.105-900.
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Oswaldo Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 11.022.597/0013-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0000477</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Arnobio Marques, nº 310, Bairro: Santo Amaro, Recife/PE, CEP: 50.100-130.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Oswaldo Cruz
+
+II - CNPJ: 11.022.597/0013-25
+
+III - CNES: 0000477
+
+IV - endereço: Rua Arnobio Marques, nº 310, Bairro: Santo Amaro, Recife/PE, CEP: 50.100-130.
 
 **Art. 6º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o Art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

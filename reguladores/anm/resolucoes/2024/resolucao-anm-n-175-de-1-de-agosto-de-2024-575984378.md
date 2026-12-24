@@ -149,7 +149,10 @@ Diretor-Geral
 
 "ANEXO II
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>Estrutura e Conteúdo Mínimo do Plano de Segurança da Barragem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Volume I</p><p>Tomo 2</p><p>Documentação</p><p>Técnica do</p><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>1. Projetos (básico e/ou executivo), caso existam;</p><p>2. Projeto como construído (<em>as built</em>), no caso de barragem construída após a promulgação da Lei nº 12.334, de 2010;</p><p>3. Projeto como está (<em>as is</em>), no caso de barragem construída antes da promulgação da Lei nº 12.334, de 2010, que não possua o projeto "<em>as built</em>".</p><p>4. Estudo de ruptura hipotética contendo mapa de inundação. (NR)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">Estrutura e Conteúdo Mínimo do Plano de Segurança da Barragem</td></tr>
+<tr><td>Volume I<br>Tomo 2<br>Documentação<br>Técnica do<br>Empreendimento</td><td>1. Projetos (básico e/ou executivo), caso existam;<br>2. Projeto como construído (<em>as built</em>), no caso de barragem construída após a promulgação da Lei nº 12.334, de 2010;<br>3. Projeto como está (<em>as is</em>), no caso de barragem construída antes da promulgação da Lei nº 12.334, de 2010, que não possua o projeto "<em>as built</em>".<br>4. Estudo de ruptura hipotética contendo mapa de inundação. (NR)</td></tr>
+</table>
 
 ........................................................................................................................" (NR)
 

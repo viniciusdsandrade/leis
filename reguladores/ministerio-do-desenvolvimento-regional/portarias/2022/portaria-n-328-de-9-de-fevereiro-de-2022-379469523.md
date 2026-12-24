@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Teresina de Goiás</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>28/12/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.014285/2022-27</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| GO | Teresina de Goiás | Chuvas Intensas - 1.3.2.1.4 | 110 | 28/12/2021 | 59051.014285/2022-27 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

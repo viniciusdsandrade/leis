@@ -29,7 +29,18 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Fica habilitado os municípios a seguir, descritos no Programa "De Volta Para Casa".
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>MARCELINO VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>2407302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DE MIPIBU</p></td>      <td rowspan="1" colspan="1"><p>2412203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>FORTALEZA DOS NOGUEIRAS</p></td>      <td rowspan="1" colspan="1"><p>3126307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>PLANALTINA</p></td>      <td rowspan="1" colspan="1"><p>5217609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>MARCELINO RAMOS</p></td>      <td rowspan="1" colspan="1"><p>4311908</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ÓBIDOS</p></td>      <td rowspan="1" colspan="1"><p>1505106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>ORINDIÚVA</p></td>      <td rowspan="1" colspan="1"><p>3534203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>ÁGUAS LINDAS DE GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>5200258</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>LUZIANIA</p></td>      <td rowspan="1" colspan="1"><p>5212501</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>MONTE ALTO</p></td>      <td rowspan="1" colspan="1"><p>3531308</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| RN | MARCELINO VIEIRA | 2407302 |
+| RN | SÃO JOSÉ DE MIPIBU | 2412203 |
+| MA | FORTALEZA DOS NOGUEIRAS | 3126307 |
+| GO | PLANALTINA | 5217609 |
+| RS | MARCELINO RAMOS | 4311908 |
+| PA | ÓBIDOS | 1505106 |
+| SP | ORINDIÚVA | 3534203 |
+| GO | ÁGUAS LINDAS DE GOIÁS | 5200258 |
+| GO | LUZIANIA | 5212501 |
+| SP | MONTE ALTO | 3531308 |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do município ao Programa "De Volta Para Casa" junto à Coordenação-Geral de Saúde Mental, Álcool e outras Drogas da Secretaria de Atenção Primária à Saúde do Ministério da Saúde.
 

@@ -41,8 +41,33 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 ANEXO I - PROCEDIMENTO INCLUIDO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento</p></td>      <td rowspan="1" colspan="1"><p>04.09.05.016-4 - NEOFALOPLASTIA EM HOMENS TRANS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NA CONSTRUÇÃO DE NEOFALO A PARTIR DE RETALHO DE PELE E SUBCUTÂNEO COM INCLUSÃO DE PRÓTESE PENIANA E TESTICULAR.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC - Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>02 - Hospitalar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>03 - AIH (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>04 - Fundo de Ações Estratégicas e Compensação (FAEC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>0044 -Redesignação e Acompanhamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.056,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.592,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.648,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>001 - Inclui valor da anestesia, 004 -Admite permanência a maior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>18 Ano(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>75 Ano(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média Permanência</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialidade do Leito</p></td>      <td rowspan="1" colspan="1"><p>01 - Cirúrgico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>2252-85 - Médico urologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID</p></td>      <td rowspan="1" colspan="1"><p>F64.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/Classificação</p></td>      <td rowspan="1" colspan="1"><p>153/002 - (Serviço de Atenção Especializada no Processo Transexualizador)/002 Cirurgia e Acompanhamento clínico pré e pós-operatório.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Habilitação</p></td>      <td rowspan="1" colspan="1"><p>30.01 - Unidade de Atenção Especializada no Processo Transexualizador;</p><p>30.03.- Atenção Especializada no Processo Transexualizador realizando cirurgias e acompanhamento pré e pós - operatório.</p></td>     </tr>    </tbody>   </table>
+| Procedimento | 04.09.05.016-4 - NEOFALOPLASTIA EM HOMENS TRANS |
+| --- | --- |
+| Descrição | CONSISTE NA CONSTRUÇÃO DE NEOFALO A PARTIR DE RETALHO DE PELE E SUBCUTÂNEO COM INCLUSÃO DE PRÓTESE PENIANA E TESTICULAR. |
+| Complexidade | AC - Alta Complexidade |
+| Modalidade | 02 - Hospitalar |
+| Instrumento de Registro | 03 - AIH (Proc. Principal) |
+| Tipo de Financiamento | 04 - Fundo de Ações Estratégicas e Compensação (FAEC) |
+| Subtipo de Financiamento | 0044 -Redesignação e Acompanhamento. |
+| Valor Profissional (SP) | R$ 1.056,12 |
+| Valor Hospitalar (SH) | R$ 1.592,16 |
+| Valor Hospitalar Total | R$ 2.648,28 |
+| Atributo Complementar | 001 - Inclui valor da anestesia, 004 -Admite permanência a maior |
+| Sexo | Ambos |
+| Idade Mínima | 18 Ano(s) |
+| Idade Máxima | 75 Ano(s) |
+| Quantidade Máxima | 01 |
+| Média Permanência | 8 |
+| Pontos | 270 |
+| Especialidade do Leito | 01 - Cirúrgico |
+| CBO | 2252-85 - Médico urologista |
+| CID | F64.0 |
+| Serviço/Classificação | 153/002 - (Serviço de Atenção Especializada no Processo Transexualizador)/002 Cirurgia e Acompanhamento clínico pré e pós-operatório. |
+| Habilitação | 30.01 - Unidade de Atenção Especializada no Processo Transexualizador;<br>30.03.- Atenção Especializada no Processo Transexualizador realizando cirurgias e acompanhamento pré e pós - operatório. |
 
 ANEXO II -COMPATIBILIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO PRINCIPAL</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO AIH (PROC PRINCIPAL X AIH (PROC PRINCIPAL) COMPATÍVEIS</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE MÁXIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04.09.05.016-4 - NEOFALOPLASTIA EM HOMENS TRANS</p></td>      <td rowspan="1" colspan="1"><p>07.02.06.002-0 PRÓTESE PENIANA MALEAVEL (PAR DE CORPOS CAVERNOSOS)</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>07.02.06.003-8 PRÓTESE TESTICULAR EM GEL DE SILICONE</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO PRINCIPAL | PROCEDIMENTO AIH (PROC PRINCIPAL X AIH (PROC PRINCIPAL) COMPATÍVEIS | QUANTIDADE MÁXIMA |
+| --- | --- | --- |
+| 04.09.05.016-4 - NEOFALOPLASTIA EM HOMENS TRANS | 07.02.06.002-0 PRÓTESE PENIANA MALEAVEL (PAR DE CORPOS CAVERNOSOS) | 01 |
+|  | 07.02.06.003-8 PRÓTESE TESTICULAR EM GEL DE SILICONE | 02 |

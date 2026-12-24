@@ -31,7 +31,11 @@ Considerando a necessidade da incrementação no grupo de despesa "Investimentos
 
 **Art.1º.** Aprovar a abertura de crédito adicional especial ao orçamento do CRCRO para o exercício financeiro de 2023, no valor de R$ 279.330,00 (duzentos e setenta e nove mil, trezentos e trinta reais), para as seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.</p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>279.330,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.005</p></td>      <td rowspan="1" colspan="1"><p>Veículos</p></td>      <td rowspan="1" colspan="1"><p>279.330,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>279.330,00</p></td>     </tr>    </tbody>   </table>
+| Conta | Grupo | Valor R$ |
+| --- | --- | --- |
+| 6.3.2.1. | INVESTIMENTOS | 279.330,00 |
+| 6.3.2.1.03.01.005 | Veículos | 279.330,00 |
+| Total |  | 279.330,00 |
 
 Parágrafo Único - O valor do crédito adicional especial será coberto com recursos provenientes de anulação parcial de dotações orçamentárias do orçamento de 2023 e excesso de arreação, através do recurso de apoio financeiro do Conselho Federal de Contabilidade aprovado através da Deliberação CDO nº 087/2022.
 

@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Economia de Goi
 
 **Art. 1º** O itens 9 fica acrescido ao campo referente ao Estado do Goiás na "Relação de contribuintes beneficiados" do Ato COTEPE/ICMS nº 23, de 27 de março de 2018, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="2"><p>TIPO DE ETANOL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>EHC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>47062997000178</p></td>      <td rowspan="1" colspan="1"><p>107225948</p></td>      <td rowspan="1" colspan="1"><p>NEOMILLE S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>UF</td><td colspan="2">TIPO DE ETANOL</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td></td><td></td><td>EAC</td><td>EHC</td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td>GO</td><td>NÃO</td><td>SIM</td><td>47062997000178</td><td>107225948</td><td>NEOMILLE S.A.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

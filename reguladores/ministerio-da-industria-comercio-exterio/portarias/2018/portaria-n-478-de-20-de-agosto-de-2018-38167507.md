@@ -25,7 +25,9 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24, § 1º da Resolução n
 
 **Art. 1º** Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha do produto de informática, abaixo listado, da empresa ELO ELETRÔNICA AMAZÔNIA LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&D conforme dispõe o art. 5º do Decreto n° 6.008, de 2006.
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO/CÓDIGO PADRÃO SUFRAMA</p></td><td><p>DOCUMENTO APROBATÓRIO</p></td><td><p>NCM</p></td></tr><tr><td><p>REGISTRADOR MEDIDOR DE ENERGIA ELÉTRICA/1651</p></td><td><p>Resolução nº 0119, de 24/05/2010</p></td><td><p>902830119028302190283031</p></td></tr></table>
+| DESCRIÇÃO/CÓDIGO PADRÃO SUFRAMA | DOCUMENTO APROBATÓRIO | NCM |
+| --- | --- | --- |
+| REGISTRADOR MEDIDOR DE ENERGIA ELÉTRICA/1651 | Resolução nº 0119, de 24/05/2010 | 902830119028302190283031 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em
 

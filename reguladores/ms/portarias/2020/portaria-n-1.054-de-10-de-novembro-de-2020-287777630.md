@@ -41,7 +41,11 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 DF 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernando Sérgio Blumm Ferreira, hematologista e hemoterapeuta, CRM 11650 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Flávia Dias Xavier, hematologista e hemoterapeuta, CRM 13591 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 DF 11
+
+II - membro: Fernando Sérgio Blumm Ferreira, hematologista e hemoterapeuta, CRM 11650 - DF;
+
+III - membro: Flávia Dias Xavier, hematologista e hemoterapeuta, CRM 13591 - DF.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

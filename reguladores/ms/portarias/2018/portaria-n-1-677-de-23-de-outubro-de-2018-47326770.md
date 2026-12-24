@@ -33,7 +33,9 @@ PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 04 06 RS 08</p></td></tr><tr><td><p>II - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330;</p></td></tr></table>
+I - Nº do SNT: 1 04 06 RS 08
+
+II - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330;
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.485/SAS/MS, de 18 de setembro de 2018, publicada no Diário Oficial da União nº 184, de 24 de setembro de 2018, Seção 1, página 60, o membro a seguir:
 
@@ -41,7 +43,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 02 RS 11</p></td></tr><tr><td><p>II - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330;</p></td></tr></table>
+I - Nº do SNT: 1 02 02 RS 11
+
+II - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330;
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 775/SAS/MS, de 29 de maio de 2018, publicada no Diário Oficial da União nº 109, de 8 de junho de 2018, Seção 1, página 154, o membro a seguir:
 
@@ -49,7 +53,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 08 RS 01</p></td></tr><tr><td><p>II - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330;</p></td></tr></table>
+I - Nº do SNT: 1 02 08 RS 01
+
+II - membro: Rodrigo Marques dos Santos Laia Franco, anestesiologista, CRM 40330;
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.442/SAS/MS, de 4 de setembro de 2017, publicada no Diário Oficial da União nº 178, de 15 de setembro de 2017, Seção 1, página 69/70, os membros a seguir:
 
@@ -57,7 +63,15 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 13 SP 03</p><p>II - membro: Fábio Antônio Gaiotto, cirurgião cardiovascular, CRM 81565;</p><p>III - membro: André Micheletto Laurino, cirurgião cardiovascular, CRM 106005;</p></td></tr><tr><td><p>IV - membro: Diogo Osternack Curi Lage, cirurgião cardiovascular CRM 133046;</p><p>V - membro: Ronaldo Honorato Barros dos Santos, cirurgião cardiovascular, CRM 78748.</p></td></tr></table>
+I - Nº do SNT: 1 03 13 SP 03
+
+II - membro: Fábio Antônio Gaiotto, cirurgião cardiovascular, CRM 81565;
+
+III - membro: André Micheletto Laurino, cirurgião cardiovascular, CRM 106005;
+
+IV - membro: Diogo Osternack Curi Lage, cirurgião cardiovascular CRM 133046;
+
+V - membro: Ronaldo Honorato Barros dos Santos, cirurgião cardiovascular, CRM 78748.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.254/SAS/MS, de 21 de julho de 2017, publicada no Diário Oficial da União nº 145, de 31 de julho de 2017, Seção 1, página 287/288, os membros a seguir:
 
@@ -65,7 +79,19 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 SP 21</p><p>II - membro: André Jerez Rezala, oftalmologista, CRM 146632;</p><p>III - membro: Fábio Kenji Matsumoto, oftalmologista, CRM 156469;</p></td></tr><tr><td><p>IV - membro: José Belúcio Neto, oftalmologista, CRM 155738;</p><p>V - membro: Luiza Manhezi de Freitas Oliveira, oftalmologista, CRM 162568;</p></td></tr><tr><td><p>VI - membro: Murilo Bertazzo Peres, oftalmologista, CRM 162628;</p><p>VII - membro: Natália Mussi, oftalmologista, CRM 153673.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 SP 21
+
+II - membro: André Jerez Rezala, oftalmologista, CRM 146632;
+
+III - membro: Fábio Kenji Matsumoto, oftalmologista, CRM 156469;
+
+IV - membro: José Belúcio Neto, oftalmologista, CRM 155738;
+
+V - membro: Luiza Manhezi de Freitas Oliveira, oftalmologista, CRM 162568;
+
+VI - membro: Murilo Bertazzo Peres, oftalmologista, CRM 162628;
+
+VII - membro: Natália Mussi, oftalmologista, CRM 153673.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.403/SAS/MS, de 5 de setembro de 2018, publicada no Diário Oficial da União nº 177, de 13 de setembro de 2018, Seção 1, página 80, o membro a seguir:
 
@@ -73,7 +99,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 PR 22</p></td></tr><tr><td><p>II - membro: Guilherme Gubert Muller, oftalmologista, CRM 23726.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 PR 22
+
+II - membro: Guilherme Gubert Muller, oftalmologista, CRM 23726.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.484/SAS/MS, de 18 de setembro de 2018, publicada no Diário Oficial da União nº 184, de 24 de setembro de 2018, Seção 1, página 59, os membros a seguir:
 
@@ -81,7 +109,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 10 PR 17</p><p>II - membro: Luiz Guilherme Rego Barros, oftalmologista, CRM 16504;</p></td></tr><tr><td><p>III - membro: Daniele Maria Ladeira de Andrade Espinhosa, oftalmologista, CRM 21676;</p><p>IV - membro: Marcello Mattos da Fonseca, oftalmologista, CRM 12521.</p></td></tr></table>
+I - Nº do SNT: 1 11 10 PR 17
+
+II - membro: Luiz Guilherme Rego Barros, oftalmologista, CRM 16504;
+
+III - membro: Daniele Maria Ladeira de Andrade Espinhosa, oftalmologista, CRM 21676;
+
+IV - membro: Marcello Mattos da Fonseca, oftalmologista, CRM 12521.
 
 **Art. 8º** Fica incluído na equipe de transplante habilitada pela Portaria nº 702/SAS/MS, de 22 de maio de 2018, publicada no Diário Oficial da União nº 100, de 25 de maio de 2018, Seção 1, página 42/43, o membro a seguir:
 
@@ -89,7 +123,9 @@ RIM/PÂNCREAS: 24.05
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 31 08 SP 09</p></td></tr><tr><td><p>III - membro: Carlos Augusto Fernandes Molina, urologista, CRM 80571.</p></td></tr></table>
+I - Nº do SNT: 1 31 08 SP 09
+
+III - membro: Carlos Augusto Fernandes Molina, urologista, CRM 80571.
 
 **Art. 9º** Esta Portaria entra em vigor na data de sua publicação.
 

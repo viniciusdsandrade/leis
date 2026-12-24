@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 43.853</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2755165</p></td><td><p>Hospital Dom Orione de Araguaína - Casa da Caridade Dom Orione de Araguaína - Araguaína/TO</p></td><td></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td></td><td><p>11</p></td></tr></table>
+| Proposta SAIPS: 43.853 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2755165 | Hospital Dom Orione de Araguaína - Casa da Caridade Dom Orione de Araguaína - Araguaína/TO |  |
+| Leito: 28.02 UCINCo |  | 11 |
 
 **Art. 2º** Fica desabilitado o número de leitos de Cuidados Intermediários, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2755165</p></td><td><p>Hospital Dom Orione de Araguaína - Casa da Caridade Dom Orione de Araguaína - Araguaína/TO</p></td><td></td></tr><tr><td><p>Leito: 28.01 UCI</p></td><td></td><td><p>14</p></td></tr></table>
+| CNES: | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2755165 | Hospital Dom Orione de Araguaína - Casa da Caridade Dom Orione de Araguaína - Araguaína/TO |  |
+| Leito: 28.01 UCI |  | 14 |
 
 **Art. 3º** Os efeitos financeiros de que trata o art. 1º estão contemplados na Portaria nº 2.593/GM/MS, de 31 de outubro de 2013, que aprova a Etapa II do Plano de Ação da Rede Cegonha do Estado de Tocantins, e aloca recursos financeiros para sua implementação.
 

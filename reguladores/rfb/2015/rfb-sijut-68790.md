@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68790/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68790/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68790"
-sha256_texto: "d4a6cad0dceeeedfd18dd46b4cc5c36383efa56519883393b4d77c9d8f4a384f"
+sha256_texto: "56ee4dccd9e489803a44ac3d9e9b8f9fdc09d1f422de4d7d3602789df8b3b17c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 92, de 19 de outubro de 2015
@@ -25,7 +25,21 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 **Art.1°** Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria SPDE/MME nº 346, de 02 de dezembro de 2014, publicada no D.O.U de 04 de dezembro de 2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			COPEL GERAÇÃO E TRANSMISSÃO S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.370.282/0001-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			Informados pela requerente:51.228.69538/75, 51.228.86971/79 e  			51.228.86948/75  em nome da empresa FASTTEL ENGENHARIA LTDA.  			,    			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME Nº 346, de 02 de dezembro de  			2014, publicada no DOU de 04 de dezembro de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Lote K do Leilão nº 01/2014 – ANEEL  			(Contrato de Concessão nº 21/2014-ANEEL, celebrado em  			05 de setembro de 2014)Projeto de Transmissão de Energia  			Elétrica, relativo ao Lote K do Leilão nº  			01/2014- ANEEL, compreendendo:I – Linha de Transmissão  			Foz do Chopim – Realeza, em 230 kV, Circuito Simples, com  			extensão   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>aproximada  			de cinquenta e três quilômetros, com origem na  			Subestação Foz do Chopim e término na  			Subestação RealezaII – Subestação  			Realeza, em 230/138 kV, 1 X 150 MVA; eIII – conexões  			de Unidades de Transformação, Entradas de Linha,  			Interligações de Barramentos, Barramentos,  			instalações vinculadas e demais instalações  			necessárias às funções de medição,  			supervisão, proteção, comando, controle,  			telecomunicação, administração e  			apoio.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 5/09/2014 a 05/03/2017</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: COPEL GERAÇÃO E TRANSMISSÃO S/A
+
+CNPJ: 04.370.282/0001-70
+
+CEI: Informados pela requerente:51.228.69538/75, 51.228.86971/79 e 51.228.86948/75 em nome da empresa FASTTEL ENGENHARIA LTDA. ,
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 346, de 02 de dezembro de 2014, publicada no DOU de 04 de dezembro de 2014.
+
+NOME DO PROJETO: Lote K do Leilão nº 01/2014 – ANEEL (Contrato de Concessão nº 21/2014-ANEEL, celebrado em 05 de setembro de 2014)Projeto de Transmissão de Energia Elétrica, relativo ao Lote K do Leilão nº 01/2014- ANEEL, compreendendo:I – Linha de Transmissão Foz do Chopim – Realeza, em 230 kV, Circuito Simples, com extensão
+
+aproximada de cinquenta e três quilômetros, com origem na Subestação Foz do Chopim e término na Subestação RealezaII – Subestação Realeza, em 230/138 kV, 1 X 150 MVA; eIII – conexões de Unidades de Transformação, Entradas de Linha, Interligações de Barramentos, Barramentos, instalações vinculadas e demais instalações necessárias às funções de medição, supervisão, proteção, comando, controle, telecomunicação, administração e apoio.
+
+PRAZO ESTIMADO DE EXECUÇÃO: 5/09/2014 a 05/03/2017
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

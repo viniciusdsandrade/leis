@@ -31,4 +31,7 @@ MARCOS PRADO TROYJO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Alíquota</p></td><td><p>Quota</p></td><td><p>Período</p></td></tr><tr><td><p>0303.53.00</p></td><td><p>-- Sardinhas (<em>Sardina pilchardus</em>,<em>Sardinops</em>spp.,<em>Sardinella</em>spp.) (Sardinha (<em>Sardina pilchardus</em>) e sardinelas (<em>Sardinops</em>spp.,<em>Sardinella</em>spp.)*), anchoveta (espadilha*) (<em>Sprattus sprattus</em>)</p></td><td><p>0%</p></td><td><p>60 Mil Toneladas</p></td><td><p>6 meses a partir de 08/02/2019</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>60 Mil Toneladas</p></td><td><p>6 meses a partir de 09/08/2019</p></td></tr></table>
+| NCM | Descrição | Alíquota | Quota | Período |
+| --- | --- | --- | --- | --- |
+| 0303.53.00 | -- Sardinhas (*Sardina pilchardus*,*Sardinops*spp.,*Sardinella*spp.) (Sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops*spp.,*Sardinella*spp.)\*), anchoveta (espadilha\*) (*Sprattus sprattus*) | 0% | 60 Mil Toneladas | 6 meses a partir de 08/02/2019 |
+|  |  |  | 60 Mil Toneladas | 6 meses a partir de 09/08/2019 |

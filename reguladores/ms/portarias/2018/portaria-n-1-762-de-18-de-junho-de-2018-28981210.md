@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Canarana/BA, solici
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Nº Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>CANARANA</p></td><td><p>290620</p></td><td><p>CAPS I</p></td><td><p>7389329</p></td><td><p>RSM - RSME</p></td><td><p>11.457.534/0001-68</p></td><td><p>MUNICIPAL</p></td><td><p>7479</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | MUNICÍPIO | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Nº Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CANARANA | 290620 | CAPS I | 7389329 | RSM - RSME | 11.457.534/0001-68 | MUNICIPAL | 7479 | 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 339.660,00 (trezentos e trinta e nove mil e seiscentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado da Bahia e Município de Canarana.
 

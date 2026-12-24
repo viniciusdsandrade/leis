@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4448/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4448/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4448"
-sha256_texto: "9ba1f33f118a799e475a2c4ea412e72d9f25f9741f5d651a3fe7d5721c855b5e"
+sha256_texto: "4add648e5a7f9043a1e268f7543080a0ee3034e9a823194b98822588570c9f4e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 33, de 7 de maio de 2007
@@ -27,6 +27,18 @@ Artigo único. Dar publicidade ao número total de parcelamentos deferidos e res
 
 RF PARCELAMENTO DEFERIDO VALOR PARCELADO (R$) 1ª 1.044 15.693.169,33 2ª 578 7.348.182,28 3ª 590 9.786.839,01 4ª 1.053 12.198.628,32 5ª 734 14.018.713,82 6ª 1.474 21.750.848,91 7ª 1.248 16.400.862,61 8ª 2.614 62.576.790,68 9ª 1.140 65.751.745,01 10ª 1.059 16.712.104,28 TOTA L 11.534 242.237.884,25
 
-<table>   <tbody><tr>    <td>    <p>RF</p>     </td>    <td>    <p>PARCELAMENTO DEFERIDO</p>    </td>    <td>    <p>VALOR PARCELADO (R$)</p>    </td>    </tr>    <tr>    <td>    <p>1<del>ª</del></p>    </td>    <td>    <p>1.044</p>    </td>     <td>    <p>15.693.169,33</p>    </td>    </tr>   <tr>    <td>    <p>2<del>ª</del></p>     </td>    <td>    <p>578</p>    </td>    <td>    <p>7.348.182,28</p>    </td>    </tr>    <tr>    <td>    <p>3<del>ª</del></p>    </td>    <td>    <p>590</p>    </td>     <td>    <p>9.786.839,01</p>    </td>    </tr>   <tr>    <td>    <p>4<del>ª</del></p>     </td>    <td>    <p>1.053</p>    </td>    <td>    <p>12.198.628,32</p>    </td>    </tr>    <tr>    <td>    <p>5<del>ª</del></p>    </td>    <td>    <p>734</p>    </td>     <td>    <p>14.018.713,82</p>    </td>    </tr>   <tr>    <td>    <p>6<del>ª</del></p>     </td>    <td>    <p>1.474</p>    </td>    <td>    <p>21.750.848,91</p>    </td>    </tr>    <tr>    <td>    <p>7<del>ª</del></p>    </td>    <td>    <p>1.248</p>    </td>     <td>    <p>16.400.862,61</p>    </td>    </tr>   <tr>    <td>    <p>8<del>ª</del></p>     </td>    <td>    <p>2.614</p>    </td>    <td>    <p>62.576.790,68</p>    </td>    </tr>    <tr>    <td>    <p>9<del>ª</del></p>    </td>    <td>    <p>1.140</p>    </td>     <td>    <p>65.751.745,01</p>    </td>    </tr>   <tr>    <td>    <p>10<del>ª</del></p>     </td>    <td>    <p>1.059</p>    </td>    <td>    <p>16.712.104,28</p>    </td>    </tr>    <tr>    <td>    <p>TOTA L</p>    </td>    <td>    <p>11.534</p>    </td>    <td>     <p>242.237.884,25</p>    </td>    </tr>  </tbody></table>
+| RF | PARCELAMENTO DEFERIDO | VALOR PARCELADO (R$) |
+| --- | --- | --- |
+| 1~~ª~~ | 1.044 | 15.693.169,33 |
+| 2~~ª~~ | 578 | 7.348.182,28 |
+| 3~~ª~~ | 590 | 9.786.839,01 |
+| 4~~ª~~ | 1.053 | 12.198.628,32 |
+| 5~~ª~~ | 734 | 14.018.713,82 |
+| 6~~ª~~ | 1.474 | 21.750.848,91 |
+| 7~~ª~~ | 1.248 | 16.400.862,61 |
+| 8~~ª~~ | 2.614 | 62.576.790,68 |
+| 9~~ª~~ | 1.140 | 65.751.745,01 |
+| 10~~ª~~ | 1.059 | 16.712.104,28 |
+| TOTA L | 11.534 | 242.237.884,25 |
 
 ALEXANDRA WEIRICH GRUGINSKI

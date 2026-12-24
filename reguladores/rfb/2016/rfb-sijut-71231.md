@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71231/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71231/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71231"
-sha256_texto: "b9b49752f27887de74a9a9e2065061c652cc30c427902383f7f65e42cd92cd33"
+sha256_texto: "200c47d9c4fe61a2b750f7c46e515f6f837d8d21bf4db671c975c6a77d151751"
 baixado_em: "2026-10-16"
 ---
 # Portaria RFB nº 121, de 28 de janeiro de 2016
@@ -29,7 +29,23 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 Jurisdição fiscal quanto aos tributos e contribuições administrados pela RFB, excetuando-se os relativos ao comércio exterior
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>  			10ª  			Região Fiscal</p>  		</td>  		<td>  			<p>  			 </p>  		</td>  		<td>  			<p>  			 </p>  		</td>  		<td>  			<p>  			 </p>  		</td>  		<td>  			<p>  			 </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Município</p>  		</td>  		<td>  			<p>  			UF</p>  		</td>  		<td>  			<p>  			TOM</p>  		</td>  		<td>  			<p>  			Unidade  			Local</p>  		</td>  		<td>  			<p>  			Delegacia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Anta  			Gorda</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8513</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Arvorezinha</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8527</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Capitão</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			6025</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Coqueiro  			Baixo</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			1136</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Doutor  			Ricardo</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			0978</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Encantado</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8633</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Ilópolis</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8707</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Itapuca</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			6027</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Muçum</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8753</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Nova  			Bréscia</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8763</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Putinga</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8807</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Relvado</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			7355</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Roca  			Sales</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			8819</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Vespasiano  			Correa</p>  		</td>  		<td>  			<p>  			RS</p>  		</td>  		<td>  			<p>  			1028</p>  		</td>  		<td>  			<p>  			ARF  			– Lajeado</p>  		</td>  		<td>  			<p>  			DRF  			– Santa Cruz do Sul (RS)</p>  		</td>  	</tr>  </table>
+| 10ª Região Fiscal |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Município | UF | TOM | Unidade Local | Delegacia |
+| Anta Gorda | RS | 8513 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Arvorezinha | RS | 8527 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Capitão | RS | 6025 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Coqueiro Baixo | RS | 1136 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Doutor Ricardo | RS | 0978 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Encantado | RS | 8633 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Ilópolis | RS | 8707 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Itapuca | RS | 6027 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Muçum | RS | 8753 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Nova Bréscia | RS | 8763 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Putinga | RS | 8807 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Relvado | RS | 7355 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Roca Sales | RS | 8819 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
+| Vespasiano Correa | RS | 1028 | ARF – Lajeado | DRF – Santa Cruz do Sul (RS) |
 
 Art. 2~~º~~ Esta Portaria entra em vigor 45 dias após a data de sua publicação.
 

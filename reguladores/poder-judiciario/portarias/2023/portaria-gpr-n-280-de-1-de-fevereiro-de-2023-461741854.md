@@ -21,7 +21,9 @@ O PRIMEIRO VICE-PRESIDENTE NO EXERCÍCIO DA PRESIDÊNCIA DO TRIBUNAL DE JUSTIÇA
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino FC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>510</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Coordenadoria de Apoio judicial - COPAJ</p></td>      <td rowspan="1" colspan="1"><p>FC-05 do Núcleo Permanente de Audiência de Custódia</p></td>     </tr>    </tbody>   </table>
+| item | código FC | nível, descrição e origem FC | nível, descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 510 | FC-05 da Coordenadoria de Apoio judicial - COPAJ | FC-05 do Núcleo Permanente de Audiência de Custódia |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação.
 

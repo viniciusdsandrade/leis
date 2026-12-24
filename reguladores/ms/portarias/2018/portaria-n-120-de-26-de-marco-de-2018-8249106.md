@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.054370/2017-44</p></td><td><p>DORA INÊS FLORES DE NAVARRO</p></td><td><p>1400227</p></td><td><p>RR</p></td><td><p>BOA VISTA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.054370/2017-44 | DORA INÊS FLORES DE NAVARRO | 1400227 | RR | BOA VISTA |

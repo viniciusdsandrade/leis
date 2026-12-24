@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/25182/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/25182/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "25182"
-sha256_texto: "e2e51f70b6f4b34d9a3221a0b337c6ff365ed389d2e8abf1e3ec0277c9adaa7e"
+sha256_texto: "c37e1eb4e751cd64ec547d530d504de071a91d420a1b438306fef158b5fd8741"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 228, de 8 de março de 2010
@@ -35,4 +35,10 @@ GUIDO MANTEGA
 
 ÓRGÃO QUANTITATIVO DE GSISP Nível Intermediário Nível Superior Secretaria da Receita Federal do Brasil - RFB 4 0 Procuradoria-Geral da Fazenda Nacional - PGFN 3 1 Subsecretaria de Planejamento, Orçamento e Administração - SPOA 4 5
 
-<table>   <tbody><tr>    <td rowspan="2">    <p>ÓRGÃO</p>    </td>    <td colspan="2">    <p>QUANTITATIVO DE GSISP</p>     </td>    </tr>   <tr>    <td>    <p>Nível Intermediário</p>    </td>    <td>    <p>Nível Superior</p>     </td>    </tr>   <tr>    <td>    <p>Secretaria    da Receita Federal do Brasil - RFB </p>    </td>    <td>    <p>4</p>     </td>    <td>    <p>0</p>    </td>    </tr>   <tr>    <td>    <p>Procuradoria-Geral    da Fazenda Nacional - PGFN </p>     </td>    <td>    <p>3</p>    </td>    <td>    <p>1</p>    </td>    </tr>    <tr>    <td>    <p>Subsecretaria    de Planejamento, Orçamento e Administração - SPOA </p>    </td>    <td>    <p>4</p>    </td>    <td>     <p>5</p>    </td>    </tr>  </tbody></table>
+<table>
+<tr><td rowspan="2">ÓRGÃO</td><td colspan="2">QUANTITATIVO DE GSISP</td></tr>
+<tr><td>Nível Intermediário</td><td>Nível Superior</td></tr>
+<tr><td>Secretaria da Receita Federal do Brasil - RFB</td><td>4</td><td>0</td></tr>
+<tr><td>Procuradoria-Geral da Fazenda Nacional - PGFN</td><td>3</td><td>1</td></tr>
+<tr><td>Subsecretaria de Planejamento, Orçamento e Administração - SPOA</td><td>4</td><td>5</td></tr>
+</table>

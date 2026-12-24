@@ -23,7 +23,9 @@ O Diretor-Geral do Departamento Nacional de Infraestrutura de Transportes - DNIT
 
 **Art. 2º** Coordenadas Geográficas (SIRGAS 2000, UTM/22S):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmento,km 254,63 ao km 254,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>482.594,277 6.697.637,189; 482.591,203 6.697.614,385; 482.586,271 6.697.615,123; 482.585,772 6.697.611,784; 482.583,838 6.697.612,073; 482.579,138 6.697.580,644; 482.586,521 6.697.579,649; 482.585,341 6.697.570,898; 482.652,871 6.697.561,865; 482.656,136 6.697.594,156; 482.657,467 6.697.608,663; 482.659,151 6.697.628,512; 482.594,277 6.697.637,189</p></td>     </tr>    </tbody>   </table>
+Segmento,km 254,63 ao km 254,70
+
+482.594,277 6.697.637,189; 482.591,203 6.697.614,385; 482.586,271 6.697.615,123; 482.585,772 6.697.611,784; 482.583,838 6.697.612,073; 482.579,138 6.697.580,644; 482.586,521 6.697.579,649; 482.585,341 6.697.570,898; 482.652,871 6.697.561,865; 482.656,136 6.697.594,156; 482.657,467 6.697.608,663; 482.659,151 6.697.628,512; 482.594,277 6.697.637,189
 
 **Art. 3º** Ficam excluídas da presente declaração de utilidade pública, as áreas correspondentes à Faixa de Domínio Existente da via, assim como demais áreas pertencentes à União Federal, abrangidas pela Poligonal de Utilidade pública representada no art. 2º.
 

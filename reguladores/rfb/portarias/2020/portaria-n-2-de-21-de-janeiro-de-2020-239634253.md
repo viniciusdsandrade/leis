@@ -43,4 +43,9 @@ CARLOS WILSON AZEVEDO ALBUQUERQUE
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>AFRFB</p></td><td><p>ATRFB</p></td><td><p>ADMINISTRATIVO</p></td></tr><tr><td><p>ALF/FOR</p></td><td><p>3</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>IRF/APM</p></td><td><p>2</p></td><td><p>2</p></td><td><p>-</p></td></tr><tr><td><p>IRF/SLS</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>IRF/PCE</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td></tr></table>
+| Atividade | AFRFB | ATRFB | ADMINISTRATIVO |
+| --- | --- | --- | --- |
+| ALF/FOR | 3 | 2 | 2 |
+| IRF/APM | 2 | 2 | - |
+| IRF/SLS | - | - | 1 |
+| IRF/PCE | - | 1 | - |

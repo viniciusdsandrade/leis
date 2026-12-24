@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30953/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30953/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30953"
-sha256_texto: "133597842aa2d21c14fbaa74c1e67cd70d69bf296970158e586461f17dc4e4dc"
+sha256_texto: "511fbde071481fe1c9967c804f74bc10189bcfe9b5f7103949245f5a4bf51302"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 94, de 1º de julho de 1970
@@ -45,4 +45,6 @@ Correlação dos artigos dos Regulamentos do Imposto de Renda:
 
 RIR 66 RIR 94 RIR 99 Art. 247 Art. 503 Art. 510
 
-<table>   <tbody><tr>    <td>    <p>RIR 66</p>    </td>    <td>     <p>RIR 94</p>    </td>    <td>    <p>RIR 99</p>    </td>    </tr>   <tr>    <td>     <p>Art. 247</p>    </td>    <td>    <p>Art. 503</p>    </td>    <td>    <p>Art. 510</p>     </td>    </tr>  </tbody></table>
+| RIR 66 | RIR 94 | RIR 99 |
+| --- | --- | --- |
+| Art. 247 | Art. 503 | Art. 510 |

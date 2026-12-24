@@ -35,7 +35,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 15 RS 06</p></td></tr><tr><td><p>II - membro: Ricardo Canquerini da Silva, ortopedista e traumatologista, CRM 26610.</p></td></tr></table>
+I - Nº do SNT 1 12 15 RS 06
+
+II - membro: Ricardo Canquerini da Silva, ortopedista e traumatologista, CRM 26610.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

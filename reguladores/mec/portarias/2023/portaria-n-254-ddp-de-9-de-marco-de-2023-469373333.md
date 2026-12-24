@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>WAGNER EDUARDO RICHTER</p></td>      <td rowspan="1" colspan="1"><p>8.75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GLAUCIO RÉGIS NAGURNIAK</p></td>      <td rowspan="1" colspan="1"><p>8.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>IDEJAN PADILHA GROSS</p></td>      <td rowspan="1" colspan="1"><p>7.66</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | WAGNER EDUARDO RICHTER | 8.75 |
+| 2º | GLAUCIO RÉGIS NAGURNIAK | 8.15 |
+| 3º | IDEJAN PADILHA GROSS | 7.66 |
 
 Lista de Pessoas com Deficiência:
 

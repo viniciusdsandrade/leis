@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61671/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61671/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61671"
-sha256_texto: "dc624f898226958beb8437cb26783c01106bf4496a1d42b02c7377d4fd96c3ce"
+sha256_texto: "f47d0c651e6f559650f7326234e7afcd9d7255c99a5b1e89674c7ab804adfd9b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 1, de 2 de março de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluir no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			DO PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11042.720056/2015-07</p>  		</td>  		<td>  			<p>CAROLINE  			BRAGA DE CASTRO</p>  		</td>  		<td>  			<p>031.081.020-52</p>  		</td>  	</tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720056/2015-07 | CAROLINE BRAGA DE CASTRO | 031.081.020-52 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

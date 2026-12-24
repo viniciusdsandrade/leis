@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4863/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4863/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4863"
-sha256_texto: "90a1bdd6bdfe7143326ff933de6088107cad8c59b1d27a33f6d76ed21de93278"
+sha256_texto: "b2ede9bef9d8ae7d5ebc1a714aa176ebda3e1ab98b0a12706e8a92b708938444"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 50, de 29 de setembro de 2008
@@ -27,7 +27,10 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço 777 Red 23/09/2008 III-R Rígida W1 Red 23/09/2008
 
-<table>    <tbody>      <tr>        <td>          <p>                    Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I                    </p>          <div>          </div>        </td>        <td>          <p>Maço                    </p>          <div>          </div>        </td>        <td>          <p>777                    </p>          <div>          </div>        </td>        <td>          <p>Red                    </p>          <div>          </div>        </td>        <td>          <p>23/09/2008                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                    </p>          <div>          </div>        </td>        <td>          <p>W1                    </p>          <div>          </div>        </td>        <td>          <p>Red                    </p>          <div>          </div>        </td>        <td>          <p>23/09/2008</p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | 777 | Red | 23/09/2008 |
+| III-R | Rígida | W1 | Red | 23/09/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

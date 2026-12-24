@@ -27,10 +27,16 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Infoel Sistemas de Informática Ltda</p> <p>Av. Salomão Carneiro de Almeida, 388, São José Centro</p> <p>Curitibanos/SC</p> <p>CEP: 89.520-000</p> </td> <td> <p>03.596.850/0001-92</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0312020</p> <p>Nome: ProFIn Gestão Comercial</p> <p>Versão: 7.9.0</p> <p>Código MD5: 928c64def24996fc3cfde95be96615bc</p> <p>Data do término da análise: 09/12/2020</p> </td> </tr><tr><td> <p>RJK Sistemas Ltda - ME</p> <p>Avenida São Domingos, 798, Vila Morangueira</p> <p>Maringá/PR</p> <p>CEP: 87.040-000</p> </td> <td> <p>19.242.409/0001-42</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0322020</p> <p>Nome: RJKPDV</p> <p>Versão: 6.0</p> <p>Código MD5: 0ff768542595e25c07f59c61242dc978</p> <p>Data do término da análise: 10/12/2020</p> </td> </tr><tr><td> <p>Sysnextt Serviços em Informática Ltda</p> <p>Rua da Consolação, 348, Centro</p> <p>São Paulo/SP</p> <p>CEP: 01.302-000</p> </td> <td> <p>22.959.913/0001-72</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0332020</p> <p>Nome: NexttLoja</p> <p>Versão: 1.17</p> <p>Código MD5: 5923e7fd8d35003a8b6e88c1114b8cd7</p> <p>Data do término da análise: 14/12/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Infoel Sistemas de Informática Ltda<br>Av. Salomão Carneiro de Almeida, 388, São José Centro<br>Curitibanos/SC<br>CEP: 89.520-000 | 03.596.850/0001-92 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0312020<br>Nome: ProFIn Gestão Comercial<br>Versão: 7.9.0<br>Código MD5: 928c64def24996fc3cfde95be96615bc<br>Data do término da análise: 09/12/2020 |
+| RJK Sistemas Ltda - ME<br>Avenida São Domingos, 798, Vila Morangueira<br>Maringá/PR<br>CEP: 87.040-000 | 19.242.409/0001-42 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0322020<br>Nome: RJKPDV<br>Versão: 6.0<br>Código MD5: 0ff768542595e25c07f59c61242dc978<br>Data do término da análise: 10/12/2020 |
+| Sysnextt Serviços em Informática Ltda<br>Rua da Consolação, 348, Centro<br>São Paulo/SP<br>CEP: 01.302-000 | 22.959.913/0001-72 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0332020<br>Nome: NexttLoja<br>Versão: 1.17<br>Código MD5: 5923e7fd8d35003a8b6e88c1114b8cd7<br>Data do término da análise: 14/12/2020 |
 
 b) Faculdade de Ciências Sociais Aplicadas – FACISA-BH
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CDA Informática Ltda</p> <p>Praça Nereu Ramos, 01, Sala 29, 2° Andar, Centro</p> <p>Rio do Sul/SC</p> <p>CEP: 89.160-043</p> </td> <td> <p>09.315.512/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0152020</p> <p>Nome: CDA_PAF FATURA</p> <p>Versão: 6.5</p> <p>Código MD5: BBF9E0CBA711B7762D600C1B1DA83E90*</p> <p>CAIXA</p> <p>Data do término da análise: 27/07/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CDA Informática Ltda<br>Praça Nereu Ramos, 01, Sala 29, 2° Andar, Centro<br>Rio do Sul/SC<br>CEP: 89.160-043 | 09.315.512/0001-11 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0152020<br>Nome: CDA\_PAF FATURA<br>Versão: 6.5<br>Código MD5: BBF9E0CBA711B7762D600C1B1DA83E90\*<br>CAIXA<br>Data do término da análise: 27/07/2020 |
 
 RENATA LARISSA SILVESTRE

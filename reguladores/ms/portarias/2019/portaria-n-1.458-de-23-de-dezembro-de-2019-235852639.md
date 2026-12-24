@@ -39,7 +39,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 00 PR 02</p></td></tr><tr><td><p>I - denominação: Hospital do Coração/CMC Central Medica Cascavel Eireli</p></td></tr><tr><td><p>II - CNPJ: 08.911.792/0001-68</p></td></tr><tr><td><p>III - CNES: 2738252</p></td></tr><tr><td><p>IV - endereço: Rua Carlos de Carvalho,nº 4191, Centro, Cascavel/PR, CEP: 85.807-680.</p></td></tr></table>
+Nº do SNT: 2 01 00 PR 02
+
+I - denominação: Hospital do Coração/CMC Central Medica Cascavel Eireli
+
+II - CNPJ: 08.911.792/0001-68
+
+III - CNES: 2738252
+
+IV - endereço: Rua Carlos de Carvalho,nº 4191, Centro, Cascavel/PR, CEP: 85.807-680.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,25 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 99 PR 18</p></td></tr><tr><td><p>I - responsável técnico: Milton Tatsuo Tanaka, urologista, CRM 7704;</p></td></tr><tr><td><p>II - membro: José Barbosa Mendes Junior, urologista, CRM 10621;</p></td></tr><tr><td><p>III - membro: Fabio Luiz de Souza, urologista, CRM 29439;</p></td></tr><tr><td><p>IV - membro: Alex Sato Tanaka, urologista, CRM 24595;</p></td></tr><tr><td><p>V - membro: Gustavo Marconi Caetano Martins, urologista, CRM 20731;</p></td></tr><tr><td><p>VI - membro: Mauricio Tissot do Amaral Camargo, nefrologista, CRM 7346;</p></td></tr><tr><td><p>VII - membro: Vanessa Schnekenberhg Uscocovich, nefrologista, CRM 12717;</p></td></tr><tr><td><p>VIII - membro: Hi Kyung Ann, nefrologista, CRM 7078;</p></td></tr><tr><td><p>IX - membro: Fabio Henrique Motter, anestesiologista, CRM 26843.</p></td></tr></table>
+Nº do SNT: 1 01 99 PR 18
+
+I - responsável técnico: Milton Tatsuo Tanaka, urologista, CRM 7704;
+
+II - membro: José Barbosa Mendes Junior, urologista, CRM 10621;
+
+III - membro: Fabio Luiz de Souza, urologista, CRM 29439;
+
+IV - membro: Alex Sato Tanaka, urologista, CRM 24595;
+
+V - membro: Gustavo Marconi Caetano Martins, urologista, CRM 20731;
+
+VI - membro: Mauricio Tissot do Amaral Camargo, nefrologista, CRM 7346;
+
+VII - membro: Vanessa Schnekenberhg Uscocovich, nefrologista, CRM 12717;
+
+VIII - membro: Hi Kyung Ann, nefrologista, CRM 7078;
+
+IX - membro: Fabio Henrique Motter, anestesiologista, CRM 26843.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

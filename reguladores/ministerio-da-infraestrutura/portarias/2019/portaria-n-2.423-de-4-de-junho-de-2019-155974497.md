@@ -33,7 +33,9 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Unidade da Federação: TOCANTINS</p>  			<p>Processo nº 50000.037762/2018-77</p> 			</td> 		</tr> 	</tbody> </table>
+Unidade da Federação: TOCANTINS
+
+Processo nº 50000.037762/2018-77
 
 PROGRAMA DE TRABALHO PARA 2019 - 1ª alteração
 
@@ -41,10 +43,23 @@ Programa de Trabalho contendo as alterações propostas pela Unidade da Federaç
 
 Relação de empreendimentos
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>A - Programa de reabilitação e reconstrução de rodovias pavimentadas para 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rodovia</p> 			</td> 			<td> 			<p>Trecho</p> 			</td> 			<td> 			<p>Extensão/m</p> 			</td> 			<td> 			<p>Custo (R$1,00)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01. TO-335</p> 			</td> 			<td> 			<p>Entroncamento BR-153 (Colinas do Tocantins) - km 35,00 (Trevo Norte Sul)</p> 			</td> 			<td> 			<p>35,00</p> 			</td> 			<td> 			<p>16.082.127,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total do Programa</p> 			</td> 			<td> 			<p>35,00</p> 			</td> 			<td> 			<p>16.082.127,45</p> 			</td> 		</tr> 	</tbody> </table>
+| A - Programa de reabilitação e reconstrução de rodovias pavimentadas para 2019 |  |  |  |
+| --- | --- | --- | --- |
+| Rodovia | Trecho | Extensão/m | Custo (R$1,00) |
+| 01. TO-335 | Entroncamento BR-153 (Colinas do Tocantins) - km 35,00 (Trevo Norte Sul) | 35,00 | 16.082.127,45 |
+| Total do Programa | 35,00 | 16.082.127,45 |  |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>B - Programa de conservação de rodovias pavimentadas para 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Região</p> 			</td> 			<td> 			<p>Trecho</p> 			</td> 			<td> 			<p>Extensão/km</p> 			</td> 			<td> 			<p>Custo (R$1,00)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02. Diversas</p> 			</td> 			<td> 			<p>Todas as residenciais rodoviárias do Estado de Tocantins</p> 			</td> 			<td> 			<p>4.054,70</p> 			</td> 			<td> 			<p>38.017.277,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total do Programa</p> 			</td> 			<td> </td> 			<td> 			<p>38.017.277,33</p> 			</td> 		</tr> 	</tbody> </table>
+| B - Programa de conservação de rodovias pavimentadas para 2019 |  |  |  |
+| --- | --- | --- | --- |
+| Região | Trecho | Extensão/km | Custo (R$1,00) |
+| 02. Diversas | Todas as residenciais rodoviárias do Estado de Tocantins | 4.054,70 | 38.017.277,33 |
+| Total do Programa |  | 38.017.277,33 |  |
 
 Cronograma Financeiro
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Discrição</p>  			<p> </p> 			</td> 			<td> 			<p>Trimestre</p> 			</td> 			<td> 			<p>(Valores em R$ 1,00)</p>  			<p>Total Programa</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>1º</p> 			</td> 			<td> 			<p>2º</p> 			</td> 			<td> 			<p>3º</p> 			</td> 			<td> 			<p>4º</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>A - Programa de reabilitação e reconstrução de rodovias pavimentadas para 2019</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 			<td> 			<p>5.350.000,00</p> 			</td> 			<td> 			<p>5.350.000,00</p> 			</td> 			<td> 			<p>5.382.127,45</p> 			</td> 			<td> 			<p>16.082.127,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B - Programa de conservação de rodovias pavimentadas para 2019</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 			<td> 			<p>12.672.425,00</p> 			</td> 			<td> 			<p>12.672.425,00</p> 			</td> 			<td> 			<p>12.672.427,33</p> 			</td> 			<td> 			<p>38.017.277,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total da Unidade da Federação</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 			<td> 			<p>18.022.425,00</p> 			</td> 			<td> 			<p>18.022.425,00</p> 			</td> 			<td> 			<p>18.054.554,78</p> 			</td> 			<td> 			<p>54.099.404,78</p> 			</td> 		</tr> 	</tbody> </table>
+| Discrição | Trimestre | (Valores em R$ 1,00)<br>Total Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de reabilitação e reconstrução de rodovias pavimentadas para 2019 | 0,00 | 5.350.000,00 | 5.350.000,00 | 5.382.127,45 | 16.082.127,45 |
+| B - Programa de conservação de rodovias pavimentadas para 2019 | 0,00 | 12.672.425,00 | 12.672.425,00 | 12.672.427,33 | 38.017.277,33 |
+| Total da Unidade da Federação | 0,00 | 18.022.425,00 | 18.022.425,00 | 18.054.554,78 | 54.099.404,78 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45428/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45428"
-sha256_texto: "e9c4560e389ad858441e955b1340850147e3782d347bc14e636dc3062996e5f7"
+sha256_texto: "48cb0b16d6474666cd3bbf617788f63798e4fa9b04f90bd1770cb12a2ad321b3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 166, de 28 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.800 (dez mil e oitocentos) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>10.800</p>    </td>    <td>    <p>900</p>    </td>    <td>    <p> Cutty Sark </p>    </td>    <td>    <p>Uísque Escocês, em caixas de 12 garrafas de 1000 ml    40 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 10.800 | 900 | Cutty Sark | Uísque Escocês, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

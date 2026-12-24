@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40612/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40612/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40612"
-sha256_texto: "9a0e7d709785c3f8e9bb028556f465cfbe80588e537b0db381f0e0e21cdc6a82"
+sha256_texto: "92ff9bfcdac53b207983b6e0c71bda85c7ed74e8777f58feeab51f71751d2a16"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 45, de 25 de março de 2013
@@ -27,6 +27,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 Marca Comercial Características do Produto Quantidade de Unidade CHIVAS REGAL12 YO Caixas de 12 garrafas de 1 litro, 40 GL, idade 12 anos 60.480
 
-<table>   <tr>    <td>    Marca    Comercial    </td>    <td>    Características    do Produto    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    CHIVAS    REGAL    12 YO    </td>    <td>    Caixas de    12 garrafas de 1 litro, 40 GL, idade 12 anos    </td>    <td>    <p>60.480</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 12 YO | Caixas de 12 garrafas de 1 litro, 40 GL, idade 12 anos | 60.480 |
 
 MARTA AQUINO DE OLIVEIRA REGO

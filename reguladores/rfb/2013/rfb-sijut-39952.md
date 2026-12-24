@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39952/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39952/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39952"
-sha256_texto: "7d5f64ea32d1f85153a84c7e0a4a660670c60c0e0dd3ca339981198f06a01cb5"
+sha256_texto: "a852bae54b81482abe7bc4d6a5ec319541b6ada483f1ba2cc56ab6b799c0fade"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 19, de 5 de março de 2013
@@ -37,4 +37,13 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO (letra/ nº    recibo ) </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ALMORET VB </p>    </td>    <td>    <p>4600 </p>    </td>    <td>    <p>2204.29.00-03 </p>    </td>    <td>    <p>C </p>    </td>    <td>    <p>05640347739502 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ALMORET VB </p>    </td>    <td>    <p>720 </p>    </td>    <td>    <p>2204.21.00-03 </p>    </td>    <td>    <p>C </p>    </td>    <td>    <p>05640454739503 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ALMORET VB </p>    </td>    <td>    <p>355 </p>    </td>    <td>    <p>2204.21.00-03 </p>    </td>    <td>    <p>A </p>    </td>    <td>    <p>05640561739504 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ALMORET VT </p>    </td>    <td>    <p>4600 </p>    </td>    <td>    <p>2204.29.00-03 </p>    </td>    <td>    <p>C </p>    </td>    <td>    <p>05640679739505 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ALMORET VT </p>    </td>    <td>    <p>720 </p>    </td>    <td>    <p>2204.21.00-03 </p>    </td>    <td>    <p>C </p>    </td>    <td>    <p>05640786739506 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ALMORET VT </p>    </td>    <td>    <p>355 </p>    </td>    <td>    <p>2204.21.00-03 </p>    </td>    <td>    <p>A </p>    </td>    <td>    <p>05640893739507 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>DOM REI </p>    </td>    <td>    <p>4000 </p>    </td>    <td>    <p>2204.29.00-03 </p>    </td>    <td>    <p>C </p>    </td>    <td>    <p>05646945739568 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ALMORET VB</td><td>4600</td><td>2204.29.00-03</td><td>C</td><td>05640347739502</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ALMORET VB</td><td>720</td><td>2204.21.00-03</td><td>C</td><td>05640454739503</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ALMORET VB</td><td>355</td><td>2204.21.00-03</td><td>A</td><td>05640561739504</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ALMORET VT</td><td>4600</td><td>2204.29.00-03</td><td>C</td><td>05640679739505</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ALMORET VT</td><td>720</td><td>2204.21.00-03</td><td>C</td><td>05640786739506</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ALMORET VT</td><td>355</td><td>2204.21.00-03</td><td>A</td><td>05640893739507</td></tr>
+<tr><td>09.067.962/0001-32</td><td>DOM REI</td><td>4000</td><td>2204.29.00-03</td><td>C</td><td>05646945739568</td></tr>
+</table>

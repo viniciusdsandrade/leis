@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>DF</p><p></p></td><td><p>530000</p><p></p></td><td><p>BRASÍLIA</p><p></p></td><td><p>HOSPITAL DE APOIO DE BRASILIA HAB</p><p></p></td><td><p>2649527</p><p></p></td><td><p>ESTADUAL</p><p></p></td><td><p>66514</p><p></p></td><td><p>CER II</p><p></p></td><td><p>22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA</p></td><td><p>82.23 - CENTRO ESPECIALIZADO EM REABILITAÇÃO II (CER II)</p></td><td><p>1.680.000,00</p><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | HOSPITAL DE APOIO DE BRASILIA HAB | 2649527 | ESTADUAL | 66514 | CER II | 22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA | 82.23 - CENTRO ESPECIALIZADO EM REABILITAÇÃO II (CER II) | 1.680.000,00 |
+|  |  |  |  |  |  |  |  | 22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL |  |  |

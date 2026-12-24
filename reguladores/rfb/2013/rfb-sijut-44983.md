@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44983/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44983/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44983"
-sha256_texto: "036d3649e5b8181febef17a40a6c9aff7e37b1c6eccde3cc56d6285c2d30241e"
+sha256_texto: "9746f4ff319c0646d61e34cc74f8f82a349bb2d0cf2ce8452be055a029fa4307"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/AJU nº 43, de 19 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARACAJU/SE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso I, combinado com o art. 3º, inciso III, da Lei nº 9.964, de 10 de abril de 2000 - inobservância de exigência referente ao fornecimento de dados indiciários de receitas, pela não apresentação de DIPJ e DASN, a pessoa jurídica relacionada no quadro abaixo, conforme despacho decisório exarado no processo administrativo a seguir indicado:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>32.863.839/0001-40 </p>    </td>    <td>    <p>BURLE &amp; BURLE ASSOCIADOS E TURISMO LTDA - ME</p>    </td>    <td>    <p>10510.722528/2013-60 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 32.863.839/0001-40 | BURLE &amp; BURLE ASSOCIADOS E TURISMO LTDA - ME | 10510.722528/2013-60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

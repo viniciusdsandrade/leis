@@ -31,12 +31,221 @@ PAULO GUEDES
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>206.064.161</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2017- Aviação Civil</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>39000- Ministério da Infraestrutura</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>50.058.289</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.058.289</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>50.058.289</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>206.064.161</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2017 - Aviação Civil</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>50.058.289</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.058.289</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>50.058.289</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>206.064.161</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2017 - Aviação Civil</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>206.064.161</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>206.064.161</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>50.058.289</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>50.058.289</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.058.289</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>50.058.289</p></td></tr></table>
+| ANEXO I | Crédito Suplementar |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26- Transporte | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781- Transporte Aéreo | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26- Transporte | 206.064.161 |
+| 781- Transporte Aéreo | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2017- Aviação Civil | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 39000- Ministério da Infraestrutura | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.058.289 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 50.058.289 |
+| 6.2.1.0.00.00 - Tesouro | 50.058.289 |
+| 6.2.1.1.00.00 - Direto | 50.058.289 |
+| TOTAL GERAL | 50.058.289 |
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| TOTAL DE RECEITAS DE CAPITAL | 50.058.289 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO I | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26 - Transporte | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781 - Transporte Aéreo | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26 - Transporte | 206.064.161 |
+| 781- Transporte Aéreo | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2017 - Aviação Civil | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |
+| 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.058.289 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 50.058.289 |
+| 6.2.1.0.00.00 - Tesouro | 50.058.289 |
+| 6.2.1.1.00.00 - Direto | 50.058.289 |
+| TOTAL GERAL | 50.058.289 |
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| TOTAL DE RECEITAS DE CAPITAL | 50.058.289 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |
+| ANEXO I | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26 - Transporte | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781 - Transporte Aéreo | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26 - Transporte | 206.064.161 |
+| 781- Transporte Aéreo | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2017 - Aviação Civil | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 206.064.161 |
+| TOTAL GERAL | 206.064.161 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.058.289 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 50.058.289 |
+| 6.2.1.0.00.00 - Tesouro | 50.058.289 |
+| 6.2.1.1.00.00 - Direto | 50.058.289 |
+| TOTAL GERAL | 50.058.289 |
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| TOTAL DE RECEITAS DE CAPITAL | 50.058.289 |
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2017</p></td><td><p>Aviação Civil</p></td><td><p>206.064.161</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 781</p></td><td><p>2017 10ZA</p></td><td><p>Adequação do Aeroporto Internacional de Confins - Tancredo Neves (MG)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>144.980.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 10ZA 0031</p></td><td><p>Adequação do Aeroporto Internacional de Confins - Tancredo Neves (MG) - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>144.980.000</p></td></tr><tr><td></td><td></td><td><p>Obra executada (percentual de execução física): 82</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>144.980.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1F53</p></td><td><p>Adequação do Aeroporto Internacional de Macapá - Alberto Alcolumbre (AP)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>33.685.641</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1F53 0016</p></td><td><p>Adequação do Aeroporto Internacional de Macapá - Alberto Alcolumbre (AP) - No Estado do Amapá</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>33.685.641</p></td></tr><tr><td></td><td></td><td><p>Obra concluída (percentual de execução física): 5</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>33.685.641</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1F56</p></td><td><p>Adequação do Aeroporto Internacional de Florianópolis (SC)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.500.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1F56 0042</p></td><td><p>Adequação do Aeroporto Internacional de Florianópolis (SC) - No Estado de Santa Catarina</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>8.500.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1J95</p></td><td><p>Adequação do Aeroporto Internacional de Vitória - Eurico de Aguiar Salles (ES)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.269.550</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1J95 0032</p></td><td><p>Adequação do Aeroporto Internacional de Vitória - Eurico de Aguiar Salles (ES) - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.269.550</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>4.269.550</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7X59</p></td><td><p>Ampliação do Aeroporto de Navegantes (SC)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>14.628.970</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7X59 4578</p></td><td><p>Ampliação do Aeroporto de Navegantes (SC) - No Município de Navegantes - SC</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>14.628.970</p></td></tr><tr><td></td><td></td><td><p>Obra executada (percentual de execução física): 49</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>14.628.970</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>206.064.161</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2017 | Aviação Civil | 206.064.161 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 781 | 2017 10ZA | Adequação do Aeroporto Internacional de Confins - Tancredo Neves (MG) |  |  |  |  |  |  | 144.980.000 |
+| 26 781 | 2017 10ZA 0031 | Adequação do Aeroporto Internacional de Confins - Tancredo Neves (MG) - No Estado de Minas Gerais |  |  |  |  |  |  | 144.980.000 |
+|  |  | Obra executada (percentual de execução física): 82 | I | 4-INV | 3 | 90 | 0 | 495 | 144.980.000 |
+| 26 781 | 2017 1F53 | Adequação do Aeroporto Internacional de Macapá - Alberto Alcolumbre (AP) |  |  |  |  |  |  | 33.685.641 |
+| 26 781 | 2017 1F53 0016 | Adequação do Aeroporto Internacional de Macapá - Alberto Alcolumbre (AP) - No Estado do Amapá |  |  |  |  |  |  | 33.685.641 |
+|  |  | Obra concluída (percentual de execução física): 5 | I | 4-INV | 3 | 90 | 0 | 495 | 33.685.641 |
+| 26 781 | 2017 1F56 | Adequação do Aeroporto Internacional de Florianópolis (SC) |  |  |  |  |  |  | 8.500.000 |
+| 26 781 | 2017 1F56 0042 | Adequação do Aeroporto Internacional de Florianópolis (SC) - No Estado de Santa Catarina |  |  |  |  |  |  | 8.500.000 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 8.500.000 |
+| 26 781 | 2017 1J95 | Adequação do Aeroporto Internacional de Vitória - Eurico de Aguiar Salles (ES) |  |  |  |  |  |  | 4.269.550 |
+| 26 781 | 2017 1J95 0032 | Adequação do Aeroporto Internacional de Vitória - Eurico de Aguiar Salles (ES) - No Estado do Espírito Santo |  |  |  |  |  |  | 4.269.550 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 4.269.550 |
+| 26 781 | 2017 7X59 | Ampliação do Aeroporto de Navegantes (SC) |  |  |  |  |  |  | 14.628.970 |
+| 26 781 | 2017 7X59 4578 | Ampliação do Aeroporto de Navegantes (SC) - No Município de Navegantes - SC |  |  |  |  |  |  | 14.628.970 |
+|  |  | Obra executada (percentual de execução física): 49 | I | 4-INV | 3 | 90 | 0 | 495 | 14.628.970 |
+| TOTAL - INVESTIMENTOS | 206.064.161 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>156.005.872</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2017- Aviação Civil</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>39000- Ministério da Infraestrutura</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>156.005.872</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2017 - Aviação Civil</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>156.005.872</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2017 - Aviação Civil</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>156.005.872</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>156.005.872</p></td></tr></table>
+| ANEXO II | Crédito Suplementar |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26- Transporte | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781- Transporte Aéreo | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26- Transporte | 156.005.872 |
+| 781- Transporte Aéreo | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2017- Aviação Civil | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 39000- Ministério da Infraestrutura | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO II | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26 - Transporte | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781 - Transporte Aéreo | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26 - Transporte | 156.005.872 |
+| 781- Transporte Aéreo | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2017 - Aviação Civil | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |
+| 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |
+| ANEXO II | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26 - Transporte | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781 - Transporte Aéreo | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26 - Transporte | 156.005.872 |
+| 781- Transporte Aéreo | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2017 - Aviação Civil | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 156.005.872 |
+| TOTAL GERAL | 156.005.872 |
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2017</p></td><td><p>Aviação Civil</p></td><td><p>156.005.872</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 781</p></td><td><p>2017 2041</p></td><td><p>Manutenção dos Sistemas de Proteção ao Voo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.492.887</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 2041 0001</p></td><td><p>Manutenção dos Sistemas de Proteção ao Voo - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.492.887</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>3.492.887</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 781</p></td><td><p>2017 157L</p></td><td><p>Adequação da Infraestrutura Aeroportuária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.781.753</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 157L 0001</p></td><td><p>Adequação da Infraestrutura Aeroportuária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.781.753</p></td></tr><tr><td></td><td></td><td><p>Aeroporto adequado (unidade): 1</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>5.781.753</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 15QJ</p></td><td><p>Adequação do Aeroporto Internacional de Foz do Iguaçu/Cataratas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>55.106.696</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 15QJ 4129</p></td><td><p>Adequação do Aeroporto Internacional de Foz do Iguaçu/Cataratas - No Município de Foz do Iguaçu - PR</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>55.106.696</p></td></tr><tr><td></td><td></td><td><p>Aeroporto ampliado/modernizado (unidade): 5</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>55.106.696</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 15RQ</p></td><td><p>Recuperação de Pistas Prioritárias</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.645.563</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 15RQ 0001</p></td><td><p>Recuperação de Pistas Prioritárias - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.645.563</p></td></tr><tr><td></td><td></td><td><p>Aeroporto adequado (unidade): 54</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>11.645.563</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 15RR</p></td><td><p>Serviços de Aerolevantamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.277.716</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 15RR 0001</p></td><td><p>Serviços de Aerolevantamento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.277.716</p></td></tr><tr><td></td><td></td><td><p>Aeroporto adequado (unidade): 84</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>12.277.716</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1F52</p></td><td><p>Adequação do Aeroporto de Goiânia (GO)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.250.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 1F52 0052</p></td><td><p>Adequação do Aeroporto de Goiânia (GO) - No Estado de Goiás</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.250.000</p></td></tr><tr><td></td><td></td><td><p>Obra executada (percentual de execução física): 16</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.250.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7H34</p></td><td><p>Adequação do Aeroporto Internacional de Campinas - Viracopos (SP)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>18.174.157</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7H34 0035</p></td><td><p>Adequação do Aeroporto Internacional de Campinas - Viracopos (SP) - No Estado de São Paulo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>18.174.157</p></td></tr><tr><td></td><td></td><td><p>Área preparada (unidade): 1</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>18.174.157</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7J01</p></td><td><p>Adequação do Aeroporto Internacional do Rio de Janeiro/Galeão - Antonio Carlos Jobim (RJ)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>46.777.100</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7J01 0033</p></td><td><p>Adequação do Aeroporto Internacional do Rio de Janeiro/Galeão - Antonio Carlos Jobim (RJ) - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>46.777.100</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>46.777.100</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7U24</p></td><td><p>Adequação do Aeroporto Internacional Marechal Cunha Machado - São Luís (MA)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.500.000</p></td></tr><tr><td><p>26 781</p></td><td><p>2017 7U24 0021</p></td><td><p>Adequação do Aeroporto Internacional Marechal Cunha Machado - São Luís (MA) - No Estado do Maranhão</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td><p>Aeroporto adequado (percentual de execução física): 20</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>156.005.872</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2017 | Aviação Civil | 156.005.872 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 26 781 | 2017 2041 | Manutenção dos Sistemas de Proteção ao Voo |  |  |  |  |  |  | 3.492.887 |
+| 26 781 | 2017 2041 0001 | Manutenção dos Sistemas de Proteção ao Voo - Nacional |  |  |  |  |  |  | 3.492.887 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 3.492.887 |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 781 | 2017 157L | Adequação da Infraestrutura Aeroportuária |  |  |  |  |  |  | 5.781.753 |
+| 26 781 | 2017 157L 0001 | Adequação da Infraestrutura Aeroportuária - Nacional |  |  |  |  |  |  | 5.781.753 |
+|  |  | Aeroporto adequado (unidade): 1 | I | 4-INV | 3 | 90 | 0 | 495 | 5.781.753 |
+| 26 781 | 2017 15QJ | Adequação do Aeroporto Internacional de Foz do Iguaçu/Cataratas |  |  |  |  |  |  | 55.106.696 |
+| 26 781 | 2017 15QJ 4129 | Adequação do Aeroporto Internacional de Foz do Iguaçu/Cataratas - No Município de Foz do Iguaçu - PR |  |  |  |  |  |  | 55.106.696 |
+|  |  | Aeroporto ampliado/modernizado (unidade): 5 | I | 4-INV | 3 | 90 | 0 | 495 | 55.106.696 |
+| 26 781 | 2017 15RQ | Recuperação de Pistas Prioritárias |  |  |  |  |  |  | 11.645.563 |
+| 26 781 | 2017 15RQ 0001 | Recuperação de Pistas Prioritárias - Nacional |  |  |  |  |  |  | 11.645.563 |
+|  |  | Aeroporto adequado (unidade): 54 | I | 4-INV | 3 | 90 | 0 | 495 | 11.645.563 |
+| 26 781 | 2017 15RR | Serviços de Aerolevantamento |  |  |  |  |  |  | 12.277.716 |
+| 26 781 | 2017 15RR 0001 | Serviços de Aerolevantamento - Nacional |  |  |  |  |  |  | 12.277.716 |
+|  |  | Aeroporto adequado (unidade): 84 | I | 4-INV | 3 | 90 | 0 | 495 | 12.277.716 |
+| 26 781 | 2017 1F52 | Adequação do Aeroporto de Goiânia (GO) |  |  |  |  |  |  | 1.250.000 |
+| 26 781 | 2017 1F52 0052 | Adequação do Aeroporto de Goiânia (GO) - No Estado de Goiás |  |  |  |  |  |  | 1.250.000 |
+|  |  | Obra executada (percentual de execução física): 16 | I | 4-INV | 3 | 90 | 0 | 495 | 1.250.000 |
+| 26 781 | 2017 7H34 | Adequação do Aeroporto Internacional de Campinas - Viracopos (SP) |  |  |  |  |  |  | 18.174.157 |
+| 26 781 | 2017 7H34 0035 | Adequação do Aeroporto Internacional de Campinas - Viracopos (SP) - No Estado de São Paulo |  |  |  |  |  |  | 18.174.157 |
+|  |  | Área preparada (unidade): 1 | I | 4-INV | 3 | 90 | 0 | 495 | 18.174.157 |
+| 26 781 | 2017 7J01 | Adequação do Aeroporto Internacional do Rio de Janeiro/Galeão - Antonio Carlos Jobim (RJ) |  |  |  |  |  |  | 46.777.100 |
+| 26 781 | 2017 7J01 0033 | Adequação do Aeroporto Internacional do Rio de Janeiro/Galeão - Antonio Carlos Jobim (RJ) - No Estado do Rio de Janeiro |  |  |  |  |  |  | 46.777.100 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 46.777.100 |
+| 26 781 | 2017 7U24 | Adequação do Aeroporto Internacional Marechal Cunha Machado - São Luís (MA) |  |  |  |  |  |  | 1.500.000 |
+| 26 781 | 2017 7U24 0021 | Adequação do Aeroporto Internacional Marechal Cunha Machado - São Luís (MA) - No Estado do Maranhão |  |  |  |  |  |  | 1.500.000 |
+|  |  | Aeroporto adequado (percentual de execução física): 20 | I | 4-INV | 3 | 90 | 0 | 495 | 1.500.000 |
+| TOTAL - INVESTIMENTOS | 156.005.872 |  |  |  |  |  |  |  |  |

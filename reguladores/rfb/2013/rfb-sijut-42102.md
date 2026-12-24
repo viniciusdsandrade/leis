@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42102/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42102/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42102"
-sha256_texto: "e74f3a9870e05285c9ccb2d358ab3f2e919ea57504750c525b71b27b5a1b9013"
+sha256_texto: "958bb668ee3c745e06a3ec3cc4c5d8e5927c6a153af6ade0b6fbbcddd66fed91"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 4, de 20 de maio de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluir no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachante Aduaneiro, a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº DO PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11042.720236/2013-19 </p>    </td>    <td>    <p>DIEGO ASUNCION IBANEZ PEDROZO </p>    </td>    <td>    <p>010.423.770-81 </p>    </td>   </tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720236/2013-19 | DIEGO ASUNCION IBANEZ PEDROZO | 010.423.770-81 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

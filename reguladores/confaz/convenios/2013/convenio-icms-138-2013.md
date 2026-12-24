@@ -31,6 +31,10 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo Único do Convênio ICMS 162/94 , de 7 de dezembro de 1994, fica acrescido dos seguintes itens:
 
-<table><tbody><tr><td> <p>74</p> </td> <td> <p>Fulvestranto</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>Gefitinibe</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>Pazopanibe</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>Acetato de Gosserrelina</p> </td> </tr></tbody></table>
+| 74 | Fulvestranto |
+| --- | --- |
+| 75 | Gefitinibe |
+| 76 | Pazopanibe |
+| 77 | Acetato de Gosserrelina |
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação .

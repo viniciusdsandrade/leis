@@ -31,19 +31,51 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.011 - Indenização Trabalhista</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.476,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.01 - BENEFICIOS A PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.01.005 - Vale Alimentação</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.352,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.009 - DESPESA COM LOCOMOÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.009.005 - Pedágios</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.790,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.003 - Locação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.005 - Locação de Bens Móveis, Maquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.440,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.011 - Serviços de Internet</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.030 - Serviços de Medicina do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.420,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.038 - Serviços de Auditoria e Perícia</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 282.078,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 390.277,82</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.011 - Indenização Trabalhista | R$ 8.476,18 |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.01 - BENEFICIOS A PESSOAL |  |
+| 6.2.2.1.1.01.04.01.005 - Vale Alimentação | R$ 21.352,73 |
+| 6.2.2.1.1.01.04.03.009 - DESPESA COM LOCOMOÇÃO |  |
+| 6.2.2.1.1.01.04.03.009.005 - Pedágios | R$ 9.790,41 |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.04.003 - Locação de Bens Imóveis | R$ 7.320,00 |
+| 6.2.2.1.1.01.04.04.005 - Locação de Bens Móveis, Maquinas e Equipamentos | R$ 7.440,00 |
+| 6.2.2.1.1.01.04.04.011 - Serviços de Internet | R$ 17.400,00 |
+| 6.2.2.1.1.01.04.04.030 - Serviços de Medicina do Trabalho | R$ 1.420,41 |
+| 6.2.2.1.1.01.04.04.038 - Serviços de Auditoria e Perícia | R$ 35.000,00 |
+| 6.2.2.1.1.01.04.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis | R$ 282.078,09 |
+| TOTAL | R$ 390.277,82 |
 
 **Artigo 2º** - Aprovar a abertura de CRÉDITO ADICIONAL ESPECIAL ao orçamento do exercício de 2022, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 49.720,00 (quarenta e nove mil setecentos e vinte reais), nas seguintes dotações:
 
 ESPECIAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.004 - Bandeiras, Flâmulas e Placas</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.120,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.022 - Publicações Técnicas</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 49.720,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| 6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO |  |
+| 6.2.2.1.1.01.04.03.001.004 - Bandeiras, Flâmulas e Placas | R$ 32.120,00 |
+| 6.2.2.1.1.01.04.03.001.022 - Publicações Técnicas | R$ 17.600,00 |
+| TOTAL | R$ 49.720,00 |
 
 **Artigo 3º** - Aprovar a anulação de dotação orçamentária do exercício de 2022, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 439.997,82 (quatrocentos e trinta e nove mil novecentos e noventa e sete reais e oitenta e dois centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.001 - Salários</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.828,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.012 - Serviços de Informática</p></td>      <td rowspan="1" colspan="1"><p>R$ 282.078,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.052 - Serviços de Tradução</p></td>      <td rowspan="1" colspan="1"><p>R$ 128.090,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 439.997,82</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.001 - Salários | R$ 29.828,91 |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.04.012 - Serviços de Informática | R$ 282.078,09 |
+| 6.2.2.1.1.01.04.04.052 - Serviços de Tradução | R$ 128.090,82 |
+| TOTAL | R$ 439.997,82 |
 
 **Artigo 4º** Os valores dos presentes créditos serão cobertos com recursos provenientes da anulação que trata o Artigo 3º.
 

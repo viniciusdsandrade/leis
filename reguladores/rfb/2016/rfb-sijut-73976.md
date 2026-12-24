@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73976/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73976/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73976"
-sha256_texto: "93c67ae3da62af6776d0361a1844c6e9a709357849cd281532c1bb0cd71585d4"
+sha256_texto: "4c7ec519b71068772532300e9c49bfb8f100bae6bf9355b8c5d3591b0a0d5de3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 14, de 13 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Incluída(s) no Registro de Ajudante de Despachantes Aduaneiros a(s
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p> PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VIVIANE  			DAPPER</p>  		</td>  		<td>  			<p> 013.520.000-83</p>  		</td>  		<td>  			<p> 11065.721188/2016-61</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VIVIANE DAPPER | 013.520.000-83 | 11065.721188/2016-61 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

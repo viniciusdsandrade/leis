@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46137/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46137/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46137"
-sha256_texto: "de5b072857d7e78642d2a8dca94fa423f242a7271f16f2991640a0dc0e719da6"
+sha256_texto: "7b6010473f2252025562500ada0e6fac9a50d4486dc534f2dbf7c8447eeb2c2c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CON nº 56, de 16 de setembro de 2013
@@ -35,6 +35,10 @@ ORLANDO SOARES DOS SANTOS
 
 Reenquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>00.999.018/0001-49 </p>    </td>    <td>    <p>MACAUBANA (RECIPIENTE    RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>01.488.692/0001-21 </p>    </td>    <td>    <p>SURUCANA (RECIPIENTE    RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>02.651.749/0001-24 </p>    </td>    <td>    <p>RIBEIRINHA MACAUBAS    (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 00.999.018/0001-49 | MACAUBANA (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | J |
+| 01.488.692/0001-21 | SURUCANA (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | K |
+| 02.651.749/0001-24 | RIBEIRINHA MACAUBAS (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | J |
 
 ORLANDO SOARES DOS SANTOS

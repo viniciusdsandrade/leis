@@ -21,7 +21,9 @@ O SUBSECRETÁRIO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO SUBSTITUTO, DO MI
 
 **Art. 1º** Autorizar a OSC Associação Casa do Pai- P.A.I mencionada abaixo, a operacionalizar a função OBTV para o Convenente na Plataforma +Brasil, referente ao instrumento de termo de fomento firmado com a União, por intermédio do Ministério do Meio Ambiente, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>Nº Termo de Fomento</p><p>(Plataforma + Brasil)</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Limite OBTV ao Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OSC Associação Casa do PAI (08.913.297/0001-98)</p></td>      <td rowspan="1" colspan="1"><p>915418/2021</p></td>      <td rowspan="1" colspan="1"><p>02000.002588/2021-02</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>    </tbody>   </table>
+| Convenente (CNPJ) | Nº Termo de Fomento<br>(Plataforma + Brasil) | Processo | Valor Limite OBTV ao Convenente (R$) |
+| --- | --- | --- | --- |
+| OSC Associação Casa do PAI (08.913.297/0001-98) | 915418/2021 | 02000.002588/2021-02 | 6.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,7 +33,11 @@ Considerando os dados e os documentos encaminhados pela Secretaria de Estado da 
 
 **§ 1º** O total do recurso MAC anual do Estado de Santa Catarina fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>430.484.441,90</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>976.343.891,17</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.406.828.333,07</p></td></tr></table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 430.484.441,90 |
+| Fundos Municipais de Saúde | 976.343.891,17 |
+| TOTAL | 1.406.828.333,07 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br
 

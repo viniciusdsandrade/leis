@@ -47,7 +47,10 @@ ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zanubrutinibe</p></td>      <td rowspan="1" colspan="1"><p>LLC - Leucemia linfocítica crônica / LLPC - Linfoma linfocítico de pequenas células</p></td>      <td rowspan="1" colspan="1"><p>Tratamento de pacientes adultos com leucemia linfocítica Crônica (LLC) ou linfoma linfocítico de células pequenas (LLCP) em primeira linha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zanubrutinibe</p></td>      <td rowspan="1" colspan="1"><p>LLC - Leucemia linfocítica crônica / LLPC - Linfoma linfocítico de pequenas células</p></td>      <td rowspan="1" colspan="1"><p>Tratamento de pacientes adultos com leucemia linfocítica Crônica (LLC) ou linfoma linfocítico de células pequenas (LLCP) recidivante refratário (RR).</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Zanubrutinibe | LLC - Leucemia linfocítica crônica / LLPC - Linfoma linfocítico de pequenas células | Tratamento de pacientes adultos com leucemia linfocítica Crônica (LLC) ou linfoma linfocítico de células pequenas (LLCP) em primeira linha. |
+| Zanubrutinibe | LLC - Leucemia linfocítica crônica / LLPC - Linfoma linfocítico de pequenas células | Tratamento de pacientes adultos com leucemia linfocítica Crônica (LLC) ou linfoma linfocítico de células pequenas (LLCP) recidivante refratário (RR). |
 
 65\. TERAPIA IMUNOBIOLÓGICA ENDOVENOSA, INTRAMUSCULAR OU SUBCUTÂNEA
 

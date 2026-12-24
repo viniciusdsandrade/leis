@@ -29,4 +29,6 @@ VICTOR GODOY VEIGA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ORIGEM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESTINO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CARGO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>QTDE.</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26460 UFNT</p></td>      <td rowspan="1" colspan="1"><p>26251 UFT</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>    </tbody>   </table>
+| **ORIGEM** | **DESTINO** | **CARGO** | **QTDE.** |
+| --- | --- | --- | --- |
+| 26460 UFNT | 26251 UFT | FG-02 | 58 |

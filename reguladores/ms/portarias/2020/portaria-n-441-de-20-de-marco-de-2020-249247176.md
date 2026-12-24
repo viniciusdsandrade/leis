@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>ÁGUAS LINDAS DE GOIÁS</p></td><td><p>9860967</p></td><td><p>MUNICIPAL</p></td><td><p>102822</p></td><td><p>USA</p></td><td><p>NÃO</p></td><td><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td><td><p>462.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520025 | ÁGUAS LINDAS DE GOIÁS | 9860967 | MUNICIPAL | 102822 | USA | NÃO | 82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192 | 462.000,00 |

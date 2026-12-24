@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42114/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42114/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42114"
-sha256_texto: "4988d03f02495d5c5a25abe4f9d0bb6b1355becacfe201cd5b7add4a1cb99111"
+sha256_texto: "b3bd90baa7aab989ebc6a2224fb3dfd0f8e636e966f797637bd9ed6c774eeb80"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 3, de 17 de maio de 2013
@@ -43,8 +43,21 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>024.503.050-68 </p>    </td>    <td>    <p>GARIBALDE MARTINS </p>    </td>   </tr>  </table>
+| CPF | NOME |
+| --- | --- |
+| 024.503.050-68 | GARIBALDE MARTINS |
 
 Relação das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>05.534.961/0001-08 </p>    </td>    <td>    <p>REDENCAO TRANSPORTE E TURISMO LTDA </p>    </td>   </tr>   <tr>    <td>    <p>06.866.453/0001-81 </p>    </td>    <td>    <p>ALFREDO SILVEIRA LOPES - ME </p>    </td>   </tr>   <tr>    <td>    <p>06.893.549/0001-39 </p>    </td>    <td>    <p>LOP TOP INDUSTRIA DE CONFECCOES LTDA -</p>    </td>   </tr>   <tr>    <td>    <p>07.190.630/0001-15 </p>    </td>    <td>    <p>CONSTRUTORA IBIAPABA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>07.254.097/0001-08 </p>    </td>    <td>    <p>CIA DE TRANSPORTE COLETIVO </p>    </td>   </tr>   <tr>    <td>    <p>07.946.353/0001-28 </p>    </td>    <td>    <p>PLANEA PLANEJAMENTO EMPREENDIMENTOS AS </p>    </td>   </tr>   <tr>    <td>    <p>11.083.987/0001-71 </p>    </td>    <td>    <p>CERAMPEDRAS CERAMICA PASSAGEM DE PEDRA </p>    </td>   </tr>   <tr>    <td>    <p>63.484.521/0001-81 </p>    </td>    <td>    <p>DEPOSITO DE MATERIAL DE CONSTRUCAO MAR </p>    </td>   </tr>   <tr>    <td>    <p>63.553.952/0001-52 </p>    </td>    <td>    <p>OCEANO MOVEIS INDUSTRIA E COMERCIO LTD </p>    </td>   </tr>   <tr>    <td>    <p>74.092.214/0001-71 </p>    </td>    <td>    <p>PAULO CESAR DOS SANTOS ACOUGUES - ME </p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 05.534.961/0001-08 | REDENCAO TRANSPORTE E TURISMO LTDA |
+| 06.866.453/0001-81 | ALFREDO SILVEIRA LOPES - ME |
+| 06.893.549/0001-39 | LOP TOP INDUSTRIA DE CONFECCOES LTDA - |
+| 07.190.630/0001-15 | CONSTRUTORA IBIAPABA LTDA - ME |
+| 07.254.097/0001-08 | CIA DE TRANSPORTE COLETIVO |
+| 07.946.353/0001-28 | PLANEA PLANEJAMENTO EMPREENDIMENTOS AS |
+| 11.083.987/0001-71 | CERAMPEDRAS CERAMICA PASSAGEM DE PEDRA |
+| 63.484.521/0001-81 | DEPOSITO DE MATERIAL DE CONSTRUCAO MAR |
+| 63.553.952/0001-52 | OCEANO MOVEIS INDUSTRIA E COMERCIO LTD |
+| 74.092.214/0001-71 | PAULO CESAR DOS SANTOS ACOUGUES - ME |

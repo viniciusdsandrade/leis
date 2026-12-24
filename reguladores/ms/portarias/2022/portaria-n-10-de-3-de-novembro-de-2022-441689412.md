@@ -29,17 +29,23 @@ Considerando o constante dos autos do processo nº 25000.150137/2022-59, resolve
 
 Assim Saúde (Grupo Hospitalar do Rio de Janeiro) - ANS nº 309222
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lidiane da Silva Guimarães</p></td>      <td rowspan="1" colspan="1"><p>100.759.737-23</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.559.783</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Lidiane da Silva Guimarães | 100.759.737-23 | COREN - RJ 000.559.783 |
 
 Unimed-Rio Cooperativa de Trabalho Médico do Rio de Janeiro Ltda. - ANS nº 39.332-1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kleber Luiz Gomes Martins</p></td>      <td rowspan="1" colspan="1"><p>051.563.037-30</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.722.000</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Kleber Luiz Gomes Martins | 051.563.037-30 | COREN - RJ 000.722.000 |
 
 **Art. 2º** - Descadastrar a profissional de saúde, da atribuição de auditora da Operadora de Planos e Seguros de Saúde abaixo relacionado:
 
 Unimed-Rio Cooperativa de Trabalho Médico do Rio de Janeiro Ltda. - ANS nº 39.332-1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simone dos Santos Menezes</p></td>      <td rowspan="1" colspan="1"><p>006.615.197-08</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 081.251</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Simone dos Santos Menezes | 006.615.197-08 | COREN - RJ 081.251 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

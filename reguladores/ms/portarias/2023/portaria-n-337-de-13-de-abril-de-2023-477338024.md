@@ -39,7 +39,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 PA 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Renan Ribeiro de Arêde, oftalmologista, CRM 11422 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 PA 15
+
+III - membro: Renan Ribeiro de Arêde, oftalmologista, CRM 11422 - PA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 5º da Portaria SAES/MS nº 242, de 9 de março de 2023, publicada no Diário Oficial da União nº 49, de 13 de março de 2023, seção 1, páginas 73 e 74, o membro a seguir:
 
@@ -47,7 +49,9 @@ TRANSPLANTE RENAL: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Andreia Watanabe, nefrologista pediátrica, CRM 90753 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 11 SP 15
+
+IX - membro: Andreia Watanabe, nefrologista pediátrica, CRM 90753 - SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 14 da Portaria SAES/MS nº 741, de 13 de outubro de 2022, publicada no Diário Oficial da União nº 199, de 19 de outubro de 2022, seção 1, páginas 240 a 244, o membro a seguir:
 
@@ -55,7 +59,9 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 00 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Guilherme Antonio Vigano, cardiologista, CRM 44735 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 00 RS 05
+
+XV - membro: Guilherme Antonio Vigano, cardiologista, CRM 44735 - RS.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 13 da Portaria SAES/MS nº 90, de 18 de março de 2022, publicada no Diário Oficial da União nº 57, de 24 de março de 2022, seção 1, páginas 150 a 152, o membro a seguir:
 
@@ -63,7 +69,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 GO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Daniel Sousa Costa, oftalmologista, CRM 23849 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 GO 02
+
+V - membro: Daniel Sousa Costa, oftalmologista, CRM 23849 - GO.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

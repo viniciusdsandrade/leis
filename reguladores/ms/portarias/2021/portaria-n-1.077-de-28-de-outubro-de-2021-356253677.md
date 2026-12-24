@@ -37,7 +37,15 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Felipe Brasil Sampaio Cardoso, oftalmologista, CRM 15763 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lucas Grassi de Sá, oftalmologista, CRM 16099 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcelle Oliveira Parahyba, oftalmologista, CRM 16225 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX- membro: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 CE 01
+
+VI - membro: Felipe Brasil Sampaio Cardoso, oftalmologista, CRM 15763 - CE;
+
+VII - membro: Lucas Grassi de Sá, oftalmologista, CRM 16099 - CE;
+
+VIII - membro: Marcelle Oliveira Parahyba, oftalmologista, CRM 16225 - CE;
+
+IX- membro: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 4º da Portaria SAES/MS nº 1.049, de 10 de novembro de 2020, publicada no Diário Oficial da União nº 216, de 12 de novembro de 2020, seção 1, página 83, o membro a seguir:
 
@@ -45,7 +53,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 05 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVIII - membro: Marcelo Jitsuyo Wada, ortopedista e traumatologista, CRM 15354 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 05 PR 05
+
+XXVIII - membro: Marcelo Jitsuyo Wada, ortopedista e traumatologista, CRM 15354 - PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 6° da Portaria SAS/MS nº 1.532, de 25 de setembro de 2018, publicada no Diário Oficial da União nº 189, de 1º de outubro de 2018, seção 1, página 71, os membros a seguir:
 
@@ -53,7 +63,15 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 MG 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Ricardo Machado Rocha, cirurgião geral, CRM 33222 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Anderson Freitas de Souza Assis Morais, cirurgião geral, CRM 45290 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Odail da Silva Rezende Junior, cirurgião geral e urologista, CRM 58513 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Wagner Pablo Corrêa, cirurgião geral e urologista, CRM 62149 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 MG 12
+
+IX - membro: Ricardo Machado Rocha, cirurgião geral, CRM 33222 - MG;
+
+X - membro: Anderson Freitas de Souza Assis Morais, cirurgião geral, CRM 45290 - MG;
+
+XI - membro: Odail da Silva Rezende Junior, cirurgião geral e urologista, CRM 58513 - MG;
+
+XII - membro: Wagner Pablo Corrêa, cirurgião geral e urologista, CRM 62149 - MG.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

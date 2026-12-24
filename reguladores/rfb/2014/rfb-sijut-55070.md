@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55070/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55070/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55070"
-sha256_texto: "d0ab67901d48e89607b1021b752ead6afb565f84ea80ba314c6259160ff11c13"
+sha256_texto: "d25beb449370e3c6a9c619f50eb142e59b3a8131a4c3cbf88270a604a2caabe6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 3, de 11 de agosto de 2014
@@ -27,7 +27,21 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA DA DELEGACIA DA RECEI
 
 **Art. 2º** Dados para divulgação no sítio da RFB, conforme art. 19 da IN/RFB nº 758/07.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Co-habilitada:  			DEGHERI SERVIÇOS DE ENGENHARIA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			08.722.031/000168</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			10830.726322/2012-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROJETO:  			Conforme descrito no Anexo I da Portaria nº 967, 13 de  			dezembro de 2010, do Ministério das Minas e Energia,  			publicada no DOU de 14 de dezembro de 2010.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TIPO:  			Central Geradora Eólica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ato  			Autorizativo: Portaria MME nº 967, de13 de dezembro de 2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de Infraestrutura Favorecido: ENERGIA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra: 12 meses, a partir  			de 01/10/2012.</p>  		</td>  	</tr>  </table>
+Co-habilitada: DEGHERI SERVIÇOS DE ENGENHARIA LTDA
+
+CNPJ: 08.722.031/000168
+
+CEI: 10830.726322/2012-13
+
+PROJETO: Conforme descrito no Anexo I da Portaria nº 967, 13 de dezembro de 2010, do Ministério das Minas e Energia, publicada no DOU de 14 de dezembro de 2010.
+
+TIPO: Central Geradora Eólica
+
+Ato Autorizativo: Portaria MME nº 967, de13 de dezembro de 2010
+
+Setor de Infraestrutura Favorecido: ENERGIA
+
+Prazo Estimado para Execução da Obra: 12 meses, a partir de 01/10/2012.
 
 **Art. 3°** A presente co-habilitação poderá ser cancelada “ex officio” pela Autoridade Fiscal em caso de inobservância, por parte da beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

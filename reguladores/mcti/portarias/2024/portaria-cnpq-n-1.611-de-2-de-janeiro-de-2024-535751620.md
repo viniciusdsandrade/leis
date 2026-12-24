@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos e biológicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>David Mizrahi</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>      <td rowspan="1" colspan="1"><p>Norte-americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldina Franco</p></td>      <td rowspan="1" colspan="1"><p>Universidade de East Anglia</p></td>      <td rowspan="1" colspan="1"><p>Portuguesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Guy Morrison</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julie Paquet</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Kenyon Ross</p></td>      <td rowspan="1" colspan="1"><p>New Jersey Audubon Society</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| David Mizrahi | New Jersey Audubon Society | Norte-americana |
+| Aldina Franco | Universidade de East Anglia | Portuguesa |
+| Richard Guy Morrison | New Jersey Audubon Society | Canadense |
+| Julie Paquet | New Jersey Audubon Society | Canadense |
+| Richard Kenyon Ross | New Jersey Audubon Society | Canadense |
 
 **Art. 3º** As atividades de coleta com finalidade científica e biológica são autorizadas para a localidade do Litoral do Oiapoque (AP), Ilha de Maracá (AP), Lago Piratuba (AP), Muaná (PA), Comunidade de Apeú (PA), Comunidade de Baleia (MA), Praia de Requenguela (CE), Icapuí (CE), Areia Branca (RN), com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 78429-3. Autorização do Comitê de Ética no Uso de Animais (CEUA) da UFMA. Autorização do Conselho de Defesa Nacional (CDN) ATOS DE 29 DE ABRIL DE 2022 Nº 56. Autorização do Centro Nacional de pesquisa para conservação das Aves Silvestres (CEMAVE).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44055/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44055/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44055"
-sha256_texto: "c68969c19d8d123f74caf3aa70a5243cfba9f8ba08a9dc19d1a6ccdfccdd4526"
+sha256_texto: "a08eebedc14dba33042b94b6d6aa82b80facfe6cd712e8708682a3ff04738911"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/BAU nº 60, de 19 de julho de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, tendo em vista a competênc
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no artigo 3º c/c artigo 5º, inciso II, da Lei no 9.964 de 10 de abril de 2000, e artigo 155 do Código Tributário Nacional, as pessoas jurídicas relacionadas no quadro abaixo, conforme propostas da Procuradoria Seccional da Fazenda Nacional em Bauru/SP exaradas nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>52.177.805/0001-09 </p>    </td>    <td>    <p>TRANSBARRA TRANSPORTE E COMÉRCIO LTDA. -ME </p>    </td>    <td>    <p>15372.001050/2012-03 </p>    </td>   </tr>   <tr>    <td>    <p>48.356.497/0001-01 </p>    </td>    <td>    <p>POÇOS ARTESIANOS PRANDINI LTDA. - ME </p>    </td>    <td>    <p>15372.001666/2012-76 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 52.177.805/0001-09 | TRANSBARRA TRANSPORTE E COMÉRCIO LTDA. -ME | 15372.001050/2012-03 |
+| 48.356.497/0001-01 | POÇOS ARTESIANOS PRANDINI LTDA. - ME | 15372.001666/2012-76 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

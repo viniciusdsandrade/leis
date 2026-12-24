@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40853/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40853/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40853"
-sha256_texto: "33c82b04f116a4dea3c19b80fbbc1538885ad8a750f762912298bf23979d5d5c"
+sha256_texto: "120df931c3a3c148c344a18e1a6b19ea5c542aefffc06865cd81fdfac28a8cd0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRRF01 nº 3, de 4 de abril de 2013
@@ -27,11 +27,18 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no exercí
 
 **Art. 2º** O regime especial aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Chapa de aço zincado </p>    </td>    <td>    <p>7210.49.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapa de aço galvalume </p>    </td>    <td>    <p>7210.61.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapa de aço zincado </p>    </td>    <td>    <p>7210.70.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| Chapa de aço zincado | 7210.49.10 | 5% |
+| Chapa de aço galvalume | 7210.61.00 | 5% |
+| Chapa de aço zincado | 7210.70.10 | 5% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/Tipí </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Painel termoisolante e acessórios </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.90.90 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Conjuntos industriais frigoríficos </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8418.69.90 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/Tipí | Alíquota |
+| --- | --- | --- | --- |
+| Painel termoisolante e acessórios | Industrialização | 7308.90.90 | 5% |
+| Conjuntos industriais frigoríficos | Industrialização | 8418.69.90 | 5% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

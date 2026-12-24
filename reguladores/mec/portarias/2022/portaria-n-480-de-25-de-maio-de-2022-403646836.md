@@ -21,7 +21,18 @@ O REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, no uso de suas atribuições legais
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Psicologia/Cidade Universitária Prof. José Aloísio de Campos, objeto do Edital nº 008/2021, publicado no D.O.U. em 02/08/2021, e no Correio de Sergipe em 03/08/2021, retificado através do Edital de Retificação nº 01, publicado no D.O.U. em 03/09/2021, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Matérias de Ensino</strong></p></td>      <td rowspan="1" colspan="1"><p>Métodos, Procedimentos e Técnicas de Investigação em Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Disciplinas</strong></p></td>      <td rowspan="1" colspan="1"><p>Observação em psicologia; Princípios de psicologia experimental; Metodologia e prática de pesquisa em psicologia I e II; Métodos quantitativos em psicologia; Técnicas de exame psicológico I;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnicas de exame psicológico II; Trabalho monográfico I; Trabalho monográfico II; Métodos em pesquisa ação; Psicodiagnóstico infantil; Tópicos especiais em métodos, procedimentos e técnicas em Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Regime de Trabalho</strong></p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Resultado Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ampla Concorrência</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: DIOGO ARAÚJO DE SOUSA - 92,64</p><p>2º LUGAR: DANDARA BARBOSA PALHANO - 70,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Lei nº 12.990/2014)</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: DIOGO ARAÚJO DE SOUSA - 92,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Decreto nº</strong></p><p><strong>3.298/1999 e Decreto nº 9.508/2018)</strong></p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Matérias de Ensino</strong></td><td>Métodos, Procedimentos e Técnicas de Investigação em Psicologia</td></tr>
+<tr><td><strong>Disciplinas</strong></td><td>Observação em psicologia; Princípios de psicologia experimental; Metodologia e prática de pesquisa em psicologia I e II; Métodos quantitativos em psicologia; Técnicas de exame psicológico I;</td></tr>
+<tr><td></td><td>Técnicas de exame psicológico II; Trabalho monográfico I; Trabalho monográfico II; Métodos em pesquisa ação; Psicodiagnóstico infantil; Tópicos especiais em métodos, procedimentos e técnicas em Psicologia</td></tr>
+<tr><td>Cargo/Nível</td><td>Adjunto-A - Nível I</td></tr>
+<tr><td><strong>Regime de Trabalho</strong></td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2"><strong>Resultado Final</strong></td></tr>
+<tr><td><strong>Ampla Concorrência</strong></td><td>1º LUGAR: DIOGO ARAÚJO DE SOUSA - 92,64<br>2º LUGAR: DANDARA BARBOSA PALHANO - 70,27</td></tr>
+<tr><td><strong>Cotas (Lei nº 12.990/2014)</strong></td><td>1º LUGAR: DIOGO ARAÚJO DE SOUSA - 92,64</td></tr>
+<tr><td><strong>Cotas (Decreto nº</strong><br><strong>3.298/1999 e Decreto nº 9.508/2018)</strong></td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

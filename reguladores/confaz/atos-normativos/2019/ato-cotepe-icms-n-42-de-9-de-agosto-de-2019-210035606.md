@@ -35,16 +35,40 @@ Substituta
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>AMAZONAS</p></td></tr><tr><td><p>18.</p></td><td><p>KEYSIGHT TECHNOLOGIES MEDIÇÃO BRASIL LTDA</p><p>CNPJ: 19.651.511/0002-82</p><p>I.E: 05.357.322-6 NL</p></td></tr></table>
+| AMAZONAS |  |
+| --- | --- |
+| 18. | KEYSIGHT TECHNOLOGIES MEDIÇÃO BRASIL LTDA<br>CNPJ: 19.651.511/0002-82<br>I.E: 05.357.322-6 NL |
 
-<table><tr></tr><tr><td><p>BAHIA</p></td></tr><tr><td><p>25.</p></td><td><p>LÍDER TÁXI AÉREO S.A. - AIR BRASIL</p><p>CNPJ: 17.162.579/0029-92</p><p>I.E: 101.825.887</p></td></tr></table>
+| BAHIA |  |
+| --- | --- |
+| 25. | LÍDER TÁXI AÉREO S.A. - AIR BRASIL<br>CNPJ: 17.162.579/0029-92<br>I.E: 101.825.887 |
 
-<table><tr></tr><tr><td><p>ESPÍRITO SANTO</p></td></tr><tr><td><p>39.</p></td><td><p>VILA PORTO INTERNATIONAL BUSINESS S/A</p><p>CNPJ: 05.762.820/0001-34</p><p>I.E: 082.226.17-2</p></td></tr><tr><td><p>MINAS GERAIS</p></td></tr><tr><td><p>56.</p></td><td><p>FENNER - AVIAÇÃO AGRÍCOLA LTDA</p><p>CNPJ: 03.343.541/0001-00</p><p>I.E: 001076442.00-20</p></td></tr></table>
+| ESPÍRITO SANTO |  |
+| --- | --- |
+| 39. | VILA PORTO INTERNATIONAL BUSINESS S/A<br>CNPJ: 05.762.820/0001-34<br>I.E: 082.226.17-2 |
+| MINAS GERAIS |  |
+| 56. | FENNER - AVIAÇÃO AGRÍCOLA LTDA<br>CNPJ: 03.343.541/0001-00<br>I.E: 001076442.00-20 |
 
-<table><tr></tr><tr><td><p>PARANÁ</p></td></tr><tr><td><p>47.</p></td><td><p>ESCOLA PARANAENSE DE AVIAÇÃO LTDA</p><p>CNPJ: 75.263.921/0001-46</p><p>I.E: 90536143-00</p></td></tr><tr><td><p>48.</p></td><td><p>THORUS TÁXI AÉREO - AERO SERVICE EIRELI</p><p>CNPJ: 13.750.170/0001-35</p><p>I.E: 90560851-70</p></td></tr></table>
+| PARANÁ |  |
+| --- | --- |
+| 47. | ESCOLA PARANAENSE DE AVIAÇÃO LTDA<br>CNPJ: 75.263.921/0001-46<br>I.E: 90536143-00 |
+| 48. | THORUS TÁXI AÉREO - AERO SERVICE EIRELI<br>CNPJ: 13.750.170/0001-35<br>I.E: 90560851-70 |
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>83.</p></td><td><p>FLY ESCOLA DE AVIAÇÃO CIVIL EIRELLI EPP</p><p>CNPJ: 03.975.867/0001-50</p><p>I.E: 79.546.577</p></td></tr><tr><td><p>84.</p></td><td><p>DS AIR TÁXI AÉREO LTDA</p><p>CNPJ: 36.177.426/0001-62</p><p>I.E: 84.088.951</p></td></tr></table>
+| RIO DE JANEIRO |  |
+| --- | --- |
+| 83. | FLY ESCOLA DE AVIAÇÃO CIVIL EIRELLI EPP<br>CNPJ: 03.975.867/0001-50<br>I.E: 79.546.577 |
+| 84. | DS AIR TÁXI AÉREO LTDA<br>CNPJ: 36.177.426/0001-62<br>I.E: 84.088.951 |
 
-<table><tr></tr><tr><td><p>SANTA CATARINA</p></td></tr><tr><td><p>59.</p></td><td><p>POWER TRADE IMPORTS IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 12.745.039/0001-17</p><p>I.E: 256.236.674</p></td></tr></table>
+| SANTA CATARINA |  |
+| --- | --- |
+| 59. | POWER TRADE IMPORTS IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 12.745.039/0001-17<br>I.E: 256.236.674 |
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>534.</p></td><td><p>BMSS COMÉRCIO INTERNACIONAL EIRELI - EPP</p><p>CNPJ: 22.242.437/0001-74</p><p>I.E: 144.474.940.118</p></td></tr><tr><td><p>535.</p></td><td><p>AEROÁLCOOL TECNOLOGIA EIRELI</p><p>CNPJ: 05.326.248/0001-60</p><p>I.E: 310.386.109.114</p></td></tr><tr><td><p>536.</p></td><td><p>CAF - COMPANHIA AÉREA DE FRETAMENTOS, TÁXI AÉREO LTDA.</p><p>CNPJ: 09.640.718/0001-17</p><p>I.E: 119.033.926.112</p></td></tr><tr><td><p>537.</p></td><td><p>HAIMER DO BRASIL - COMERCIO DE FERRAMENTAS INDUSTRIAIS LTDA</p><p>CNPJ: 18.247.393/0001-06</p><p>I.E: 795.947.381.110</p></td></tr><tr><td><p>538.</p></td><td><p>KEYSIGHT TECHNOLOGIES MEDIÇÃO BRASIL LTDA</p><p>CNPJ: 19.651.511/0001-00</p><p>I.E: 206.336.420.110</p></td></tr><tr><td><p>539.</p></td><td><p>MARTE UPDATES &amp; AVIONICS EIRELI</p><p>CNPJ: 17.820.639/0001-16</p><p>I.E: 142.226.443.113</p></td></tr><tr><td><p>540.</p></td><td><p>SAFRAN CABIN BRAZIL LTDA</p><p>CNPJ: 03.361.189/0001-36</p><p>I.E: 392.201.924.113</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 534. | BMSS COMÉRCIO INTERNACIONAL EIRELI - EPP<br>CNPJ: 22.242.437/0001-74<br>I.E: 144.474.940.118 |
+| 535. | AEROÁLCOOL TECNOLOGIA EIRELI<br>CNPJ: 05.326.248/0001-60<br>I.E: 310.386.109.114 |
+| 536. | CAF - COMPANHIA AÉREA DE FRETAMENTOS, TÁXI AÉREO LTDA.<br>CNPJ: 09.640.718/0001-17<br>I.E: 119.033.926.112 |
+| 537. | HAIMER DO BRASIL - COMERCIO DE FERRAMENTAS INDUSTRIAIS LTDA<br>CNPJ: 18.247.393/0001-06<br>I.E: 795.947.381.110 |
+| 538. | KEYSIGHT TECHNOLOGIES MEDIÇÃO BRASIL LTDA<br>CNPJ: 19.651.511/0001-00<br>I.E: 206.336.420.110 |
+| 539. | MARTE UPDATES &amp; AVIONICS EIRELI<br>CNPJ: 17.820.639/0001-16<br>I.E: 142.226.443.113 |
+| 540. | SAFRAN CABIN BRAZIL LTDA<br>CNPJ: 03.361.189/0001-36<br>I.E: 392.201.924.113 |

@@ -27,22 +27,35 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Conesoft do Brasil Ltda-ME</p> </td> <td> <p>10.935.040/0001-89</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL522012, nome: Adapta Cash, versão: 5.0, código MD-5: 98CD571D7762E0CAF147C7DC40005A07*CashGold</p> </td> </tr><tr><td> <p>Ka Solution Tecnologia em Software Ltda</p> </td> <td> <p>71.966.436/0001-88</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0512013, nome: Kalunga – Modulo de Caixa ECF, versão: 1.8.10, código MD-5: B5FAEC369DE039343A52B5551D3F8686*KA_LOJA_ECF</p> </td> </tr><tr><td> <p>Saraiva e Siciliano S.A.</p> </td> <td> <p>61.365.284/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0402013, nome: PDV, versão: 2.2.0.680, código MD-5: ce542c1e4efb44278c785af723ae73ae*Pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Conesoft do Brasil Ltda-ME | 10.935.040/0001-89 | Laudo de Análise Funcional de PAF-ECF número POL522012, nome: Adapta Cash, versão: 5.0, código MD-5: 98CD571D7762E0CAF147C7DC40005A07\*CashGold |
+| Ka Solution Tecnologia em Software Ltda | 71.966.436/0001-88 | Laudo de Análise Funcional de PAF-ECF número POL0512013, nome: Kalunga – Modulo de Caixa ECF, versão: 1.8.10, código MD-5: B5FAEC369DE039343A52B5551D3F8686\*KA\_LOJA\_ECF |
+| Saraiva e Siciliano S.A. | 61.365.284/0001-04 | Laudo de Análise Funcional de PAF-ECF número POL0402013, nome: PDV, versão: 2.2.0.680, código MD-5: ce542c1e4efb44278c785af723ae73ae\*Pdv |
 
 2\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Móveis Romera Ltda</p> </td> <td> <p>75.587.915/0193-25</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0102013, nome: PAF ROMERA, versão: 3.0, código: MD-5: 8eb3f3489f329575b5df2970ae0f24b5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Móveis Romera Ltda | 75.587.915/0193-25 | Laudo de Análise Funcional de PAF-ECF número: IFL0102013, nome: PAF ROMERA, versão: 3.0, código: MD-5: 8eb3f3489f329575b5df2970ae0f24b5 |
 
 3\. Fundação Universidade Regional de Blumenau – FURB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LZT Soluções em Informática Ltda</p> </td> <td> <p>05.034.955/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número URB0062013, nome: AutoSystem PAF, versão: 3.2.4.15, código MD-5: f0891f9af7241a83879281dffd63e5a7</p> </td> </tr><tr><td> <p>LZT Soluções em Informática Ltda</p> </td> <td> <p>05.034.955/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número URB0072013, nome: AutoSystem PAF Linux, versão: 3.2.4.15, código MD-5: 48fe30f5589a9b9f12073498c97714c6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LZT Soluções em Informática Ltda | 05.034.955/0001-83 | Laudo de Análise Funcional de PAF-ECF número URB0062013, nome: AutoSystem PAF, versão: 3.2.4.15, código MD-5: f0891f9af7241a83879281dffd63e5a7 |
+| LZT Soluções em Informática Ltda | 05.034.955/0001-83 | Laudo de Análise Funcional de PAF-ECF número URB0072013, nome: AutoSystem PAF Linux, versão: 3.2.4.15, código MD-5: 48fe30f5589a9b9f12073498c97714c6 |
 
 4\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sabro Tecnologia Int. Ltda - EPP</p> </td> <td> <p>04.239.715/0001-52</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0022013, nome: SMART RETAIL, versão: V8, código: MD-5: 13BA84704F16F732C24F28A2F596D094</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sabro Tecnologia Int. Ltda - EPP | 04.239.715/0001-52 | Laudo de Análise Funcional de PAF-ECF número: TEC0022013, nome: SMART RETAIL, versão: V8, código: MD-5: 13BA84704F16F732C24F28A2F596D094 |
 
 5\. Universidade Católica Dom Bosco – UCDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DLL Informática Ltda – ME</p> </td> <td> <p>10.652.176/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número UDB0022013, nome: Ca$h PDV, versão: 1.0.0, código MD-5: CF6B729E9C021DEA0ABF938EC8A9CC86</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DLL Informática Ltda – ME | 10.652.176/0001-81 | Laudo de Análise Funcional de PAF-ECF número UDB0022013, nome: Ca$h PDV, versão: 1.0.0, código MD-5: CF6B729E9C021DEA0ABF938EC8A9CC86 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

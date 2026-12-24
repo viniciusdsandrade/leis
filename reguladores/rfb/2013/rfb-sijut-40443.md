@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40443/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40443/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40443"
-sha256_texto: "3fd430a947ff0eaaeebb7fb4a9199269d65f8280d60a20d39d9e8bfce55d9b18"
+sha256_texto: "7d0ac8e4153075cc95c464517d5c1eb65fccca1ec959af6deae0ca038555e2f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 27, de 20 de março de 2013
@@ -41,4 +41,14 @@ Relação das pessoas excluídas do Parcelamento Especial (Paex).
 
 Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento parcial.
 
-<table>   <tr>    <td colspan="2">    <p>RELAÇÃO DOS CNPJ DAS PESSOAS EXCLUÍDAS</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>DRF 07108 RIO DE JANEIRO I</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>PARCELAMENTO EM 130 MESES</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>LOTE 14</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>NI</p>    </td>   </tr>   <tr>    <td>    <p>00814003000169</p>    </td>    <td>    <p>01874328000108</p>    </td>   </tr>   <tr>    <td>    <p>27831262000154</p>    </td>    <td>    <p>32347841000166</p>    </td>   </tr>   <tr>    <td>    <p>42326991000147</p>    </td>    <td>    <p>42356832000195</p>    </td>   </tr>   <tr>    <td>    <p>44520609000167</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">RELAÇÃO DOS CNPJ DAS PESSOAS EXCLUÍDAS</td></tr>
+<tr><td colspan="2">DRF 07108 RIO DE JANEIRO I</td></tr>
+<tr><td colspan="2">PARCELAMENTO EM 130 MESES</td></tr>
+<tr><td colspan="2">LOTE 14</td></tr>
+<tr><td colspan="2">NI</td></tr>
+<tr><td>00814003000169</td><td>01874328000108</td></tr>
+<tr><td>27831262000154</td><td>32347841000166</td></tr>
+<tr><td>42326991000147</td><td>42356832000195</td></tr>
+<tr><td>44520609000167</td><td></td></tr>
+</table>

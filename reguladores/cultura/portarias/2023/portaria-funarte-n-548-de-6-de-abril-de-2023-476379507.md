@@ -27,7 +27,12 @@ Considerando:
 
 **Art. 1º** - Tornar público o seu resultado final.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Sucre (recherche croisées)</p></td>      <td rowspan="1" colspan="1"><p>René Luiz Junior</p></td>      <td rowspan="1" colspan="1"><p>95,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Potencialidades Digitiais - Intercâmbio Brasil-França sobre mulheres e poéticas tecnológicas</p></td>      <td rowspan="1" colspan="1"><p>Ivani Lucia Oliveira da Santana</p></td>      <td rowspan="1" colspan="1"><p>92,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Jogos de Encruzilha - Tempo, Descolamento e Expansão</p></td>      <td rowspan="1" colspan="1"><p>Dulion Participações e Serviços Teatrais Ltda.</p></td>      <td rowspan="1" colspan="1"><p>92,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Residência Artística Jantar Servido - Espetáculo Jantar</p></td>      <td rowspan="1" colspan="1"><p>Douglas Peron Pereira</p></td>      <td rowspan="1" colspan="1"><p>92,6</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Projeto | Proponente | Nota |
+| --- | --- | --- | --- |
+| 33 | Sucre (recherche croisées) | René Luiz Junior | 95,5 |
+| 18 | Potencialidades Digitiais - Intercâmbio Brasil-França sobre mulheres e poéticas tecnológicas | Ivani Lucia Oliveira da Santana | 92,8 |
+| 14 | Jogos de Encruzilha - Tempo, Descolamento e Expansão | Dulion Participações e Serviços Teatrais Ltda. | 92,7 |
+| 13 | Residência Artística Jantar Servido - Espetáculo Jantar | Douglas Peron Pereira | 92,6 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data da sua publicação.
 

@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RG</p></td><td><p>RMS</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>VERA LUCIA DE MELLO</p></td><td><p>093956316</p></td><td><p>3300852</p></td><td><p>25000.011020/2018-74</p></td></tr></table>
+| NOME | RG | RMS | PROCESSO |
+| --- | --- | --- | --- |
+| VERA LUCIA DE MELLO | 093956316 | 3300852 | 25000.011020/2018-74 |

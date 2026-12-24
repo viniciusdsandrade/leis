@@ -27,16 +27,22 @@ I - Não constatado “não conformidade”:
 
 a) Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Vetor Soluções Ltda</p> <p>AV Segunda Avenida, QD 1-B, LT-59, SL-3, ED Marfim, Cidade Vera Cruz</p> <p>Aparecida de Goiânia/GO</p> <p>CEP: 74.934-605</p> </td> <td> <p>14.084.522/0001-23</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0052019</p> <p>Nome: GESTAOPDV</p> <p>Versão: 19.21.01</p> <p>Código MD5: 02a60e8990ec8db7346e3060ece0cbdb</p> <p>Data do término da análise: 27/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Vetor Soluções Ltda<br>AV Segunda Avenida, QD 1-B, LT-59, SL-3, ED Marfim, Cidade Vera Cruz<br>Aparecida de Goiânia/GO<br>CEP: 74.934-605 | 14.084.522/0001-23 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0052019<br>Nome: GESTAOPDV<br>Versão: 19.21.01<br>Código MD5: 02a60e8990ec8db7346e3060ece0cbdb<br>Data do término da análise: 27/08/2019 |
 
 b) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tecnuv Sistemas Ltda - ME</p> <p>Rua Dona Tereza Cristina, 405, Monte Verde</p> <p>Morro da Fumaça/SC</p> <p>CEP: 88.830-000</p> </td> <td> <p>26.838.449/0001-17</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0132019</p> <p>Nome: Posto Gestor PAF</p> <p>Versão: 2.0</p> <p>Código MD5: 860aa1deade0ee41b0485b7b795b5420 PostoGestorPAF</p> <p>Data do término da análise: 03/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tecnuv Sistemas Ltda - ME<br>Rua Dona Tereza Cristina, 405, Monte Verde<br>Morro da Fumaça/SC<br>CEP: 88.830-000 | 26.838.449/0001-17 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0132019<br>Nome: Posto Gestor PAF<br>Versão: 2.0<br>Código MD5: 860aa1deade0ee41b0485b7b795b5420 PostoGestorPAF<br>Data do término da análise: 03/09/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>C.G.M. Informática Ltda.</p> <p>Rua Bolívia, 1219, Sala 02, Centro</p> <p>Timbó/SC</p> <p>CEP: 89.120-000</p> </td> <td> <p>03.258.414/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082019</p> <p>Nome: CGM POSTO</p> <p>Versão: 4.1.000</p> <p>Código MD5: cdaed886cb5539d104cb60e9c4864626</p> <p>Data do término da análise: 30/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M. Informática Ltda.<br>Rua Bolívia, 1219, Sala 02, Centro<br>Timbó/SC<br>CEP: 89.120-000 | 03.258.414/0001-03 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082019<br>Nome: CGM POSTO<br>Versão: 4.1.000<br>Código MD5: cdaed886cb5539d104cb60e9c4864626<br>Data do término da análise: 30/08/2019 |
 
 BRUNO PESSANHA NEGRIS

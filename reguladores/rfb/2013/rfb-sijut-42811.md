@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42811/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42811/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42811"
-sha256_texto: "12428a5092cf22b93855621d036bd96c3e92fb2514a4a96f595825c2ca093863"
+sha256_texto: "056d0ced9e8647cd55da2c63e53708487b3ec46b0993c4ee9b40fe5601943da2"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/MGA nº 1, de 10 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, relativamente às parcelas mensais do REFIS ou a impostos, contribuições ou exações de competência da Secretaria da Receita Federal do Brasil - as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos:
 
-<table>   <tr>    <td>    <p>Razão Social </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>Banquiva Recauchutagem de Pneus Ltda </p>    </td>    <td>    <p>77.269.728/0001-48</p>    </td>    <td>    <p>10950.723.529/2013-42 </p>    </td>   </tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| Banquiva Recauchutagem de Pneus Ltda | 77.269.728/0001-48 | 10950.723.529/2013-42 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

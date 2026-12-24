@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64186/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64186/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64186"
-sha256_texto: "f95877a1c6f64faa3811a465c98b4892acc656bd1a96f7b127bd73a786032efb"
+sha256_texto: "0d64cf7021a90e1d8c672488fc1ffcd23ca7285b1fd7a8da40b5a0c5b270322f"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 62, de 14 de maio de 2015
@@ -33,4 +33,8 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>071773612021091213023171</p>  		</td>  		<td>  			<p>Derat  			– São Paulo</p>  		</td>  		<td>  			<p>52.635.422</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36982930832208121302-9908</p>  		</td>  		<td>  			<p>Derat  			– São Paulo</p>  		</td>  		<td>  			<p>52.635.422</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16845684562208121303-4410</p>  		</td>  		<td>  			<p>Derat  			– São Paulo</p>  		</td>  		<td>  			<p>52.635.422</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 071773612021091213023171 | Derat – São Paulo | 52.635.422 |
+| 36982930832208121302-9908 | Derat – São Paulo | 52.635.422 |
+| 16845684562208121303-4410 | Derat – São Paulo | 52.635.422 |

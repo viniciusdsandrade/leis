@@ -285,7 +285,19 @@ Este termo tem por finalidade registrar o compromisso da entidade abaixo identif
 
 Identificação da entidade:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA ENTIDADE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO REPRESENTANTE LEGAL:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+NOME DA ENTIDADE:
+
+CNPJ:
+
+ENDEREÇO:
+
+E-MAIL:
+
+TELEFONE:
+
+NOME DO REPRESENTANTE LEGAL:
+
+CPF:
 
 Ao apresentar pedido de reconhecimento como entidade autorizada, esta organização, nos termos da Portaria nº 505, de 21 de fevereiro de 2022, se compromete a:
 

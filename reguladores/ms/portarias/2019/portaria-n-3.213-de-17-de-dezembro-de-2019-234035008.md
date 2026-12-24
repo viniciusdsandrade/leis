@@ -55,8 +55,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>172100</p></td><td><p>TO</p></td><td><p>PALMAS</p></td><td><p>2755289</p></td><td><p>MUNICIPAL</p></td><td><p>99002</p></td><td><p>UPA 24h OPÇÃO V</p></td><td><p>UPA 24h OPÇÃO VIII</p></td><td><p>82.42 - UPA 24H NOVA OPÇÃO V</p></td><td><p>82.43 - UPA 24H NOVA OPÇÃO VIII</p></td><td><p>1.170.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ANTERIOR DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 172100 | TO | PALMAS | 2755289 | MUNICIPAL | 99002 | UPA 24h OPÇÃO V | UPA 24h OPÇÃO VIII | 82.42 - UPA 24H NOVA OPÇÃO V | 82.43 - UPA 24H NOVA OPÇÃO VIII | 1.170.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ANTERIOR DA QUALIFICAÇÃO</p></td><td><p>OPÇÃO NOVA DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>172100</p></td><td><p>TO</p></td><td><p>PALMAS</p></td><td><p>2755289</p></td><td><p>MUNICIPAL</p></td><td><p>99002</p></td><td><p>UPA 24h OPÇÃO V</p></td><td><p>UPA 24h OPÇÃO VIII</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VIII</p></td><td><p>1.950.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ANTERIOR DA QUALIFICAÇÃO | OPÇÃO NOVA DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 172100 | TO | PALMAS | 2755289 | MUNICIPAL | 99002 | UPA 24h OPÇÃO V | UPA 24h OPÇÃO VIII | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V | 82.03 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VIII | 1.950.000,00 |

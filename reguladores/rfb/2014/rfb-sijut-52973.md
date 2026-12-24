@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52973/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52973/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52973"
-sha256_texto: "2d162db1e6bdb84d41826577dcbf09f1c1beebfce16ef94283a13db39f099d0b"
+sha256_texto: "6004c95617c6bb0f1d5f304d1ccedbd1790fef246764a44d927bf358389d1945"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 164, de 21 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>CEDRUS LIBANI LTDA</p>    </td>    <td>    <p>11.414.551/0001-18</p>    </td>    <td>    <p>19515.720192/2014-14</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| CEDRUS LIBANI LTDA | 11.414.551/0001-18 | 19515.720192/2014-14 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 20, de 31 de março de 2014, publicado no DOU nº 64, de 03 de abril de 2014, pág. 120, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72712/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72712"
-sha256_texto: "45989cc7164adf433db8d9f4b9871a760ea328aba4a6e9b1644e8c1cabf3931c"
+sha256_texto: "7c96bf5334c923bd8b5bed5bfc0a816748010d38f99061894b3ac54a077ff650"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STM nº 18, de 31 de março de 2016
@@ -25,7 +25,10 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM SANTA MARIARS, no uso da a
 
 **Art. 1°** - Declarar baixado de oficio os CNPJ abaixo relacionados no Cadastro da Receita Federal do Brasil, em virtude dos mesmos estarem com seus registros cancelados na Junta Comercial do Rio Grande do Sul -JUCERGS.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>NIRE</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.541.020/0001-62</p>  		</td>  		<td>  			<p>Industria  			e Comercio de Confecções Pecki Ltda – ME</p>  		</td>  		<td>  			<p>43200964548</p>  		</td>  		<td>  			<p>10070.000484/0216-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.749.233/0001-80</p>  		</td>  		<td>  			<p>Adriano  			Vargas Knieling</p>  		</td>  		<td>  			<p>43105556969</p>  		</td>  		<td>  			<p>10070.000483/0216-66</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Empresarial | NIRE | Processo |
+| --- | --- | --- | --- |
+| 90.541.020/0001-62 | Industria e Comercio de Confecções Pecki Ltda – ME | 43200964548 | 10070.000484/0216-19 |
+| 03.749.233/0001-80 | Adriano Vargas Knieling | 43105556969 | 10070.000483/0216-66 |
 
 **Art. 2°** - Os efeitos da baixa dar-se-á a contar de 13/01/2016, data de cancelamento da inscrição na Junta Comercial do Rio Grande do Sul - JUCERGS.
 

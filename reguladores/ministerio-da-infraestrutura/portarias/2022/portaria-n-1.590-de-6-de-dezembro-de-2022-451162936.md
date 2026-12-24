@@ -35,7 +35,9 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Piauí</p><p>Processo nº 50000.027624/2021-85</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Piauí
+
+Processo nº 50000.027624/2021-85
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -45,14 +47,38 @@ Programa A - Conservação Rotineira e Recuperação em Rodovias Estaduais
 
 Pavimentadas e não Pavimentadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PI-110/ 111/ 112/ 113/ 114/ 115/ 116/ 117/ 120/</p></td>      <td rowspan="1" colspan="1"><p></p><p>Rodovias Estaduais Pavimentadas com 6.671,60 km de extensão e Não Pavimentadas com 4.606,40 km de extensão</p></td>      <td rowspan="1" colspan="1"><p>5.710.659,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>130/ 140/ 141/ 142/ 144/ 210/ 211/ 212/ 213/</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>214/ 215/ 216/ 217/ 218/ 219/ 221/ 223/ 224</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rodovias de ligação e outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total (R$)</p></td>      <td rowspan="1" colspan="1"><p>5.710.659,26</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>PI-110/ 111/ 112/ 113/ 114/ 115/ 116/ 117/ 120/</td><td>Rodovias Estaduais Pavimentadas com 6.671,60 km de extensão e Não Pavimentadas com 4.606,40 km de extensão</td><td>5.710.659,26</td></tr>
+<tr><td></td><td>130/ 140/ 141/ 142/ 144/ 210/ 211/ 212/ 213/</td><td></td><td></td></tr>
+<tr><td></td><td>214/ 215/ 216/ 217/ 218/ 219/ 221/ 223/ 224</td><td></td><td></td></tr>
+<tr><td></td><td>Rodovias de ligação e outras</td><td></td><td></td></tr>
+<tr><td colspan="3">Total (R$)</td><td>5.710.659,26</td></tr>
+</table>
 
 Programa B - Supervisão/Fiscalização dos Serviços de Conservação Rotineira e Recuperação em Rodovias Estaduais Pavimentadas e não Pavimentadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PI-110/ 111/ 112/ 113/ 114/ 115/ 116/ 117/ 120/</p><p>130/ 140/ 141/ 142/ 144/ 210/ 211/ 212/ 213/</p></td>      <td rowspan="1" colspan="1"><p></p><p>Rodovias Estaduais Pavimentadas com 6.671,60 km de extensão e</p></td>      <td rowspan="1" colspan="1"><p>1.224.914,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>214/ 215/ 216/ 217/ 218/ 219/ 221/ 223/ 224</p><p>Rodovias de ligação e outras</p></td>      <td rowspan="1" colspan="1"><p>Não Pavimentadas com 4.606,40 km de extensão</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total (R$)</p></td>      <td rowspan="1" colspan="1"><p>1.224.914,33</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>PI-110/ 111/ 112/ 113/ 114/ 115/ 116/ 117/ 120/<br>130/ 140/ 141/ 142/ 144/ 210/ 211/ 212/ 213/</td><td>Rodovias Estaduais Pavimentadas com 6.671,60 km de extensão e</td><td>1.224.914,33</td></tr>
+<tr><td></td><td>214/ 215/ 216/ 217/ 218/ 219/ 221/ 223/ 224<br>Rodovias de ligação e outras</td><td>Não Pavimentadas com 4.606,40 km de extensão</td><td></td></tr>
+<tr><td colspan="3">Total (R$)</td><td>1.224.914,33</td></tr>
+</table>
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="5"><p>Trimestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Conservação Rotineira e Recuperação em Rodovias Estaduais Pavimentadas e não</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.710.659,26</p></td>      <td rowspan="1" colspan="1"><p>5.710.659,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pavimentadas com 6.671,60 km de extensão e Não Pavimentadas com 4.606,40 km de extensão</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Supervisão / Fiscalização dos Serviços de Conservação Rotineira/Recuperação em</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.224.914,33</p></td>      <td rowspan="1" colspan="1"><p>1.224.914,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rodovias Estaduais Pavimentadas e não Pavimentadas com 6.671,60 km de</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>extensão e Não Pavimentadas com 4.606,40 km de extensão</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total (R$)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>6.935.573,59</p></td>      <td rowspan="1" colspan="1"><p>6.935.573,59</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Discriminação</td><td colspan="5">Trimestre</td></tr>
+<tr><td colspan="2"></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td>Total (R$)</td></tr>
+<tr><td>A</td><td>Conservação Rotineira e Recuperação em Rodovias Estaduais Pavimentadas e não</td><td>-</td><td>-</td><td>-</td><td>5.710.659,26</td><td>5.710.659,26</td></tr>
+<tr><td></td><td>Pavimentadas com 6.671,60 km de extensão e Não Pavimentadas com 4.606,40 km de extensão</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>B</td><td>Supervisão / Fiscalização dos Serviços de Conservação Rotineira/Recuperação em</td><td>-</td><td>-</td><td>-</td><td>1.224.914,33</td><td>1.224.914,33</td></tr>
+<tr><td></td><td>Rodovias Estaduais Pavimentadas e não Pavimentadas com 6.671,60 km de</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>extensão e Não Pavimentadas com 4.606,40 km de extensão</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Total (R$)</td><td></td><td></td><td></td><td>6.935.573,59</td><td>6.935.573,59</td></tr>
+</table>

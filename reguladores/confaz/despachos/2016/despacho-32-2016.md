@@ -27,18 +27,28 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>B K G Barbosa Bessa - ME</p> </td> <td> <p> </p> <p>10.967.245/0001-46</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2382015, nome: S.I.A.C. PDV, versão: 3.0, código MD5: 844669C7392C8E2A8C2BD05E101034C0</p> <p>* SIACPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| B K G Barbosa Bessa - ME | 10.967.245/0001-46 | Laudo de Análise Funcional PAF-ECF número: POL2382015, nome: S.I.A.C. PDV, versão: 3.0, código MD5: 844669C7392C8E2A8C2BD05E101034C0<br>\* SIACPDV |
 
 2\. Fundação Visconde de Cairu –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TRIVIA SOLUCOES EM GESTAO EMPRESARIAL LTDA</p> </td> <td> <p> </p> <p>11.536.226/0001-28</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0012016,nome: TRIVIA_PAF, versão: 2.03.03, código MD5: 68FA8C69847DAC6444056A776C40345F TriviaPafFDL</p> </td> </tr><tr><td> <p> </p> <p>EXECOM INFORMATICA LTDA</p> </td> <td> <p> </p> <p>03.091.348/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0032016,nome: ExecomAC, versão: 5.0, código MD5: A7720C6B3DC0390694317153BD8ECC4C ExecomAC_Ven</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TRIVIA SOLUCOES EM GESTAO EMPRESARIAL LTDA | 11.536.226/0001-28 | Laudo de Análise Funcional PAF-ECF número:FVC0012016,nome: TRIVIA\_PAF, versão: 2.03.03, código MD5: 68FA8C69847DAC6444056A776C40345F TriviaPafFDL |
+| EXECOM INFORMATICA LTDA | 03.091.348/0001-20 | Laudo de Análise Funcional PAF-ECF número:FVC0032016,nome: ExecomAC, versão: 5.0, código MD5: A7720C6B3DC0390694317153BD8ECC4C ExecomAC\_Ven |
 
 3\. Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Visão Sistemas e Equipamentos de Informática Ltda • ME</p> </td> <td> <p> </p> <p>04.581537/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UN02072016, nome: VISÃO SISTEMA, versão: 1.23.015, código MD5: 668FBF60ECF3A8088CF950AB6DE 12007</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Visão Sistemas e Equipamentos de Informática Ltda • ME | 04.581537/0001-43 | Laudo de Análise Funcional PAF-ECF número: UN02072016, nome: VISÃO SISTEMA, versão: 1.23.015, código MD5: 668FBF60ECF3A8088CF950AB6DE 12007 |
 
 4\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> Automalog Consultoria e Sistemas Ltda</p> </td> <td> <p> </p> <p> 05.686.307/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0032016, nome: AutoPDV, versão: 1.38, código MD5:</p> <p>12e08f01f3dd724837333a44e702d388</p> <p>AutoPDV</p> </td> </tr><tr><td> <p> </p> <p> Supermercados Manentti Ltda</p> </td> <td> <p> </p> <p> 79.837.688/0001-19</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0042016, nome: ManenttiPDV, versão: 1.38, código MD5:</p> <p>12e08f01f3dd724837333a44e702d388</p> <p>AutoPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Automalog Consultoria e Sistemas Ltda | 05.686.307/0001-01 | Laudo de Análise Funcional PAF-ECF número: UNS0032016, nome: AutoPDV, versão: 1.38, código MD5:<br>12e08f01f3dd724837333a44e702d388<br>AutoPDV |
+| Supermercados Manentti Ltda | 79.837.688/0001-19 | Laudo de Análise Funcional PAF-ECF número: UNS0042016, nome: ManenttiPDV, versão: 1.38, código MD5:<br>12e08f01f3dd724837333a44e702d388<br>AutoPDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

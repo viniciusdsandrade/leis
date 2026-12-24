@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62244"
-sha256_texto: "ada855e305cd9e56717c2504848c543b2813806b1aec38e13d92fc8c523de0a8"
+sha256_texto: "d98a4e80c3b4df6888c7fea0cbda1c55c1c730626311f2d705c11e934f4725b3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 311, de 6 de março de 2015
@@ -27,7 +27,11 @@ Declarar INAPTA a inscrição abaixo, no Cadastro Nacional de Pessoa Jurídica (
 
 A declaração de inaptidão baseia-se na ausência de declarações e demonstrativos em 2 (dois) exercícios consecutivos, nos termos do artigo 38 da supracitada IN.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 10880.720722/2015-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			BRASCOOP COOPERATIVA DE TRABALHO DO BRASIL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			01.936.124/0001-46</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 10880.720722/2015-64
+
+CONTRIBUINTE: BRASCOOP COOPERATIVA DE TRABALHO DO BRASIL
+
+CNPJ: 01.936.124/0001-46
 
 Data de efeito a partir da publicação deste.
 

@@ -362,4 +362,13 @@ ANEXOS AO CONVÊNIO AE 16/71
 
 O Convênio AE 16/71 possui nove anexos, citados abaixo, mas não acrescidos pois o convênio já está revogado:
 
-<table><tbody><tr><td>  <p>RE - Modelo P1</p> </td> <td>  <p>REGISTRO DE ENTRADAS para equipamentos cuja capacidade não seja inferior a 132 posições de impressão</p> </td> </tr><tr><td>  <p>RE - Modelo P1/A</p> </td> <td>  <p>REGISTRO DE ENTRADAS para equipamentos cuja capacidade está entre 120 e 132 posições de impressão</p> </td> </tr><tr><td>  <p>RE - Modelo P1/B</p> </td> <td>  <p>REGISTRO DE ENTRADAS para equipamentos de capacidade inferior a 120 posições de impressão, mas não inferior a 100</p> </td> </tr><tr><td>  <p>RS - Modelo P2</p> </td> <td>  <p>REGISTRO DE SAÍDAS para equipamentos cuja capacidade não seja inferior a 120 posições de impressão</p> </td> </tr><tr><td>  <p>RS - Modelo P2/A</p> </td> <td>  <p>REGISTRO DE SAÍDAS para equipamentos cuja capacidade está entre 100 e 120 posições de impressão</p> </td> </tr><tr><td>  <p>RCPE - Modelo P3</p> </td> <td>  <p>REGISTRO DE CONTROLE DA PRODUÇÃO E DO ESTOQUE (o número de posições de impressão de cada campo poderá ser determinado pelo usuário)</p> </td> </tr><tr><td>  <p>RI - Modelo P7</p> </td> <td>  <p>REGISTRO DE INVENTÁRIO (o número de posições de impressão de cada campo poderá ser determinado pelo usuário)</p> </td> </tr><tr><td>  <p>LCE - Modelo P10</p> </td> <td>  <p>LISTA DE CÓDIGOS DE EMITENTES (o número de posições de impressão de cada campo poderá ser determinado pelo usuário)</p> </td> </tr><tr><td>  <p>LCP - Modelo P11</p> </td> <td>  <p>LISTA DE CÓDIGOS DE PRODUTOS (o número de posições de impressão de cada campo poderá ser determinado pelo usuário)</p> </td> </tr></tbody></table>
+| RE - Modelo P1 | REGISTRO DE ENTRADAS para equipamentos cuja capacidade não seja inferior a 132 posições de impressão |
+| --- | --- |
+| RE - Modelo P1/A | REGISTRO DE ENTRADAS para equipamentos cuja capacidade está entre 120 e 132 posições de impressão |
+| RE - Modelo P1/B | REGISTRO DE ENTRADAS para equipamentos de capacidade inferior a 120 posições de impressão, mas não inferior a 100 |
+| RS - Modelo P2 | REGISTRO DE SAÍDAS para equipamentos cuja capacidade não seja inferior a 120 posições de impressão |
+| RS - Modelo P2/A | REGISTRO DE SAÍDAS para equipamentos cuja capacidade está entre 100 e 120 posições de impressão |
+| RCPE - Modelo P3 | REGISTRO DE CONTROLE DA PRODUÇÃO E DO ESTOQUE (o número de posições de impressão de cada campo poderá ser determinado pelo usuário) |
+| RI - Modelo P7 | REGISTRO DE INVENTÁRIO (o número de posições de impressão de cada campo poderá ser determinado pelo usuário) |
+| LCE - Modelo P10 | LISTA DE CÓDIGOS DE EMITENTES (o número de posições de impressão de cada campo poderá ser determinado pelo usuário) |
+| LCP - Modelo P11 | LISTA DE CÓDIGOS DE PRODUTOS (o número de posições de impressão de cada campo poderá ser determinado pelo usuário) |

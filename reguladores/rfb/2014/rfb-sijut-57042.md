@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57042/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57042/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57042"
-sha256_texto: "fde8db62081b545e4c3c648bde6a6e14ebdf94f15b1346bb10b14070ce0bf41a"
+sha256_texto: "ad801d9d7da199775be990793f4d36802a2d62d80968b8fbfb02c2563f4b54c8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 170, de 7 de outubro de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIEL  			PEDROSA MATOS</p>  		</td>  		<td>  			<p>152.855.567-83</p>  		</td>  		<td>  			<p>10074.721605/2014-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>OTAVIO  			BRAGA DOS SANTOS</p>  		</td>  		<td>  			<p>138.240.497-24</p>  		</td>  		<td>  			<p>10735.722134/2014-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WALLACE  			FERNANDES DA CUNHA</p>  		</td>  		<td>  			<p>114.801.047-52</p>  		</td>  		<td>  			<p>10074.720776/2014-43</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| DANIEL PEDROSA MATOS | 152.855.567-83 | 10074.721605/2014-31 |
+| OTAVIO BRAGA DOS SANTOS | 138.240.497-24 | 10735.722134/2014-58 |
+| WALLACE FERNANDES DA CUNHA | 114.801.047-52 | 10074.720776/2014-43 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

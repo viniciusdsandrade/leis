@@ -301,7 +301,11 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 TERMO DE CIÊNCIA E RESPONSABILIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do candidato</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula nº</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação e exercício atuais</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do candidato
+
+Matrícula nº
+
+Unidade de lotação e exercício atuais
 
 Declaro, para fins de participação no programa de gestão nas modalidades de regime de execução parcial ou integral, que:
 
@@ -336,8 +340,6 @@ f) das metas estabelecidas e demais dispositivos constantes nesta Portaria.
 Manifesto, por fim, plena aceitação aos termos da Portaria PRES/INSS nº 1.372, de 28 de outubro de 2021.
 
 Justificativa (s) (se necessário):
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, em\_\_\_\_/\_\_\_\_/20\_\_\_
 

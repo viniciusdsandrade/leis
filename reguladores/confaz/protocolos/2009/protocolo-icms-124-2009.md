@@ -94,10 +94,20 @@ M ANUEL DOS ANJOS MARQUES TEIXEIRA
 
 **ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               9404.10.00        </p><p></p>                  </td>     <td>      <p>               Suportes elásticos para cama        </p><p></p>                  </td>     <td>      <p>               143,06        </p><p></p>                  </td>    </tr><tr><td>      <p>               9404.2        </p><p></p>                  </td>     <td>      <p>               Colchões, inclusive box        </p><p></p>                  </td>     <td>      <p>               76,87                 </p><p></p>                          </td>    </tr><tr><td>      <p>               9404.90.00        </p><p></p>                  </td>     <td>      <p>               Travesseiros e        <em>         pillow        </em>        </p><p></p>                  </td>     <td>      <p>               83,54                 </p><p></p>                          </td>    </tr></table>
+| **CÓDIGO NCM/SH** | **DESCRIÇÃO** | **MVA (%) ORIGINAL** |
+| --- | --- | --- |
+| 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 9404.2 | Colchões, inclusive box | 76,87 |
+| 9404.90.00 | Travesseiros e *pillow* | 83,54 |
 
 Redação original, efeitos de 01.11.09 a data do decreto do Poder Executivo (MG) e não produziu efeitos para o MA.
 
 **ANEXO ÚNICO**
 
-<table><tr><td rowspan="2">      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>               9404.10.00        </p><p></p>                  </td>     <td>      <p>               Suportes elásticos    para cama        </p><p></p>                  </td>     <td>      <p>               65,86        </p><p></p>                  </td>     <td>     </td>    </tr><tr><td>      <p>               9404.2        </p><p></p>                  </td>     <td>      <p>               Colchões, inclusive    box        </p><p></p>                  </td>     <td>      <p>               65,86        </p><p></p>                  </td>     <td>     </td>    </tr><tr><td>      <p>               9404.90.00        </p><p></p>                  </td>     <td>      <p>               Travesseiros e        <em>         pillow        </em>        </p><p></p>                  </td>     <td>      <p>               65,86        </p><p></p>                  </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>CÓDIGO NCM/SH</strong></td><td rowspan="2"><strong>DESCRIÇÃO</strong></td><td rowspan="2"><strong>MVA (%) ORIGINAL</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>9404.10.00</td><td>Suportes elásticos para cama</td><td>65,86</td><td></td></tr>
+<tr><td>9404.2</td><td>Colchões, inclusive box</td><td>65,86</td><td></td></tr>
+<tr><td>9404.90.00</td><td>Travesseiros e <em>pillow</em></td><td>65,86</td><td></td></tr>
+</table>

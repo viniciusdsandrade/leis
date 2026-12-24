@@ -27,6 +27,9 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p> EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Veizar Tecnologia Ltda</p> <p>Rua Ermelindo Lavratti – Casa, 153, Matinho</p> <p>Xanxerê/SC</p> <p>CEP: 89.820-000</p> </td> <td> <p>40.785.039/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3842021</p> <p>Nome: VEIZAR FISCCAL ECF</p> <p>Versão: 1.0.0.0</p> <p>Código MD5: 9E2F7586DB53DA69441E9FCE28679DB9</p> <p>Data do término da análise: 05/07/2021</p> </td> </tr><tr><td> <p>Valtair Guarnieri</p> <p>Rua Tiete, 1091 E, Universitario</p> <p>Chapecó/SC</p> <p>CEP: 89.812-480</p> </td> <td> <p>33.462.939/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3852021</p> <p>Nome: EVSISPDV.EXE</p> <p>Versão: EV 1.1</p> <p>Código MD5: 22616D7E0B78DBD4D5DF9AB1DFA20C3D</p> <p>Data do término da análise: 13/07/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Veizar Tecnologia Ltda<br>Rua Ermelindo Lavratti – Casa, 153, Matinho<br>Xanxerê/SC<br>CEP: 89.820-000 | 40.785.039/0001-86 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3842021<br>Nome: VEIZAR FISCCAL ECF<br>Versão: 1.0.0.0<br>Código MD5: 9E2F7586DB53DA69441E9FCE28679DB9<br>Data do término da análise: 05/07/2021 |
+| Valtair Guarnieri<br>Rua Tiete, 1091 E, Universitario<br>Chapecó/SC<br>CEP: 89.812-480 | 33.462.939/0001-27 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3852021<br>Nome: EVSISPDV.EXE<br>Versão: EV 1.1<br>Código MD5: 22616D7E0B78DBD4D5DF9AB1DFA20C3D<br>Data do término da análise: 13/07/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

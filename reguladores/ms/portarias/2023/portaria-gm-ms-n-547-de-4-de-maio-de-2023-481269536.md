@@ -45,16 +45,43 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>POLICLÍNICAS DO ESTADO DO GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POSSE</p></td>      <td rowspan="1" colspan="1"><p>0048305</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA ESTADUAL DA REGIAO NORDESTE POSSE</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.864.993,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GOIANESIA</p></td>      <td rowspan="1" colspan="1"><p>0440620</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA ESTADUAL DA REGIAO SAO PATRICIO GOIANESIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.864.993,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUIRINOPOLIS</p></td>      <td rowspan="1" colspan="1"><p>0622044</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA ESTADUAL DA REGIAO SUDOESTE QUIRINOPOLIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.864.993,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMOSA</p></td>      <td rowspan="1" colspan="1"><p>2814382</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA ESTADUAL DE FORMOSA</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.864.993,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GOIAS</p></td>      <td rowspan="1" colspan="1"><p>2855356</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA ESTADUAL DA REGIAO RIO VERMELHO GOIAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.864.993,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAO LUIS DE MONTES BELOS</p></td>      <td rowspan="1" colspan="1"><p>2881063</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA ESTADUAL DA REGIAO OESTE S LUIS MONTES BELOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.864.993,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.189.963,03</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">POLICLÍNICAS DO ESTADO DO GOIÁS</td></tr>
+<tr><td>MUNICIPIO</td><td>CNES</td><td>ESTABELECIMENTOS</td><td>VALOR (R$)</td></tr>
+<tr><td>POSSE</td><td>0048305</td><td>POLICLINICA ESTADUAL DA REGIAO NORDESTE POSSE</td><td>R$ 1.864.993,84</td></tr>
+<tr><td>GOIANESIA</td><td>0440620</td><td>POLICLINICA ESTADUAL DA REGIAO SAO PATRICIO GOIANESIA</td><td>R$ 1.864.993,84</td></tr>
+<tr><td>QUIRINOPOLIS</td><td>0622044</td><td>POLICLINICA ESTADUAL DA REGIAO SUDOESTE QUIRINOPOLIS</td><td>R$ 1.864.993,84</td></tr>
+<tr><td>FORMOSA</td><td>2814382</td><td>POLICLINICA ESTADUAL DE FORMOSA</td><td>R$ 1.864.993,84</td></tr>
+<tr><td>GOIAS</td><td>2855356</td><td>POLICLINICA ESTADUAL DA REGIAO RIO VERMELHO GOIAS</td><td>R$ 1.864.993,84</td></tr>
+<tr><td>SAO LUIS DE MONTES BELOS</td><td>2881063</td><td>POLICLINICA ESTADUAL DA REGIAO OESTE S LUIS MONTES BELOS</td><td>R$ 1.864.993,84</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 11.189.963,03</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>NOVOS HOSPITAIS</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAO LUIS DE MONTES BELOS</p></td>      <td rowspan="1" colspan="1"><p>2382474</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DE SÃO LUÍS DE MONTES BELOS DR. GERALDO LANDÓ</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMOSA</p></td>      <td rowspan="1" colspan="1"><p>2534967</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DE FORMOSA DR. CÉSAR SAAD FAYAD</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITUMBIARA</p></td>      <td rowspan="1" colspan="1"><p>2589265</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DE ITUMBIARA SÃO MARCOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUZIANIA</p></td>      <td rowspan="1" colspan="1"><p>2340194</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DE LUZIÂNIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>URUACU</p></td>      <td rowspan="1" colspan="1"><p>0547484</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DO CENTRO-NORTE GOIANO</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>      <td rowspan="1" colspan="1"><p>0965324</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DA CRIANÇA E DO ADOLESCENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JATAI</p></td>      <td rowspan="1" colspan="1"><p>2535556</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL DE JATAÍ DR. SERAFIM DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.777.687,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 61.443.810,64</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">NOVOS HOSPITAIS</td><td></td></tr>
+<tr><td>MUNICIPIO</td><td>CNES</td><td>ESTABELECIMENTOS</td><td>VALOR (R$)</td></tr>
+<tr><td>SAO LUIS DE MONTES BELOS</td><td>2382474</td><td>HOSPITAL ESTADUAL DE SÃO LUÍS DE MONTES BELOS DR. GERALDO LANDÓ</td><td>R$ 8.777.687,23</td></tr>
+<tr><td>FORMOSA</td><td>2534967</td><td>HOSPITAL ESTADUAL DE FORMOSA DR. CÉSAR SAAD FAYAD</td><td>R$ 8.777.687,23</td></tr>
+<tr><td>ITUMBIARA</td><td>2589265</td><td>HOSPITAL ESTADUAL DE ITUMBIARA SÃO MARCOS</td><td>R$ 8.777.687,23</td></tr>
+<tr><td>LUZIANIA</td><td>2340194</td><td>HOSPITAL ESTADUAL DE LUZIÂNIA</td><td>R$ 8.777.687,23</td></tr>
+<tr><td>URUACU</td><td>0547484</td><td>HOSPITAL ESTADUAL DO CENTRO-NORTE GOIANO</td><td>R$ 8.777.687,23</td></tr>
+<tr><td>GOIANIA</td><td>0965324</td><td>HOSPITAL ESTADUAL DA CRIANÇA E DO ADOLESCENTE</td><td>R$ 8.777.687,23</td></tr>
+<tr><td>JATAI</td><td>2535556</td><td>HOSPITAL ESTADUAL DE JATAÍ DR. SERAFIM DE CARVALHO</td><td>R$ 8.777.687,23</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 61.443.810,64</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CORA - COMPLEXO ONCOLÓGICO DE REFERÊNCIA DO ESTADO DE GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 19.496.626,14</p></td>     </tr>    </tbody>   </table>
+| CORA - COMPLEXO ONCOLÓGICO DE REFERÊNCIA DO ESTADO DE GOIÁS | VALOR |
+| --- | --- |
+|  | R$ 19.496.626,14 |
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EXPANSÃO DA OFERTA NOS ESTABELECIMENTOS HOSPITALARES SOB GESTÃO DO ESTADO DO GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 22.278.056,89</p></td>     </tr>    </tbody>   </table>
+| EXPANSÃO DA OFERTA NOS ESTABELECIMENTOS HOSPITALARES SOB GESTÃO DO ESTADO DO GOIÁS | VALOR |
+| --- | --- |
+|  | R$ 22.278.056,89 |

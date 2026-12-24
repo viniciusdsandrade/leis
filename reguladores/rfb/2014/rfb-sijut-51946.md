@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51946/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51946/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51946"
-sha256_texto: "16f4aef81156fbd6c6900d67aab02956adff13609e73cc800c1ef8db258ce4f3"
+sha256_texto: "d5f0b7e32f265603588716c7c42f48a3b6b5055ac6998215a377a32744bb3efc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 64, de 22 de abril de 2014
@@ -25,7 +25,10 @@ A Inspetora Chefe Adjunta da Receita Federal do Brasil no Estado do Rio de Janei
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>VICTOR HUGO BATISTA CASTRO</p>    </td>    <td>    <p>137.722.197-05</p>    </td>    <td>    <p>10074.723540/2013-88</p>    </td>   </tr>   <tr>    <td>    <p>WELLIGTON RODRIGUES DA SILVA</p>    </td>    <td>    <p>099.753.597-01</p>    </td>    <td>    <p>10074.720603/2014-25</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| VICTOR HUGO BATISTA CASTRO | 137.722.197-05 | 10074.723540/2013-88 |
+| WELLIGTON RODRIGUES DA SILVA | 099.753.597-01 | 10074.720603/2014-25 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

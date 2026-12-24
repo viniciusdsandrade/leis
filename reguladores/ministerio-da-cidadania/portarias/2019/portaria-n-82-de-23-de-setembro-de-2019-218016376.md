@@ -21,11 +21,15 @@ O SECRETÁRIO DO AUDIOVISUAL DA SECRETARIA ESPECIAL DA CULTURA, no uso da atribu
 
 **Art. 1°** Publicar a desistência do projeto abaixo:
 
-<table><tr></tr><tr><td><p>Inscrição</p></td><td><p>Nota</p></td><td><p>Proponente</p></td><td><p>UF</p></td><td><p>Proposta</p></td></tr><tr><td><p>on-89915701</p></td><td><p>13,43</p></td><td><p>CUMBARU PRODUÇÕES ARTÍSTICAS LTDA.</p></td><td><p>MT</p></td><td><p>Jovem, Presente!</p></td></tr></table>
+| Inscrição | Nota | Proponente | UF | Proposta |
+| --- | --- | --- | --- | --- |
+| on-89915701 | 13,43 | CUMBARU PRODUÇÕES ARTÍSTICAS LTDA. | MT | Jovem, Presente! |
 
 **Art. 2°** Selecionar, com base no item 5.7.2 do Edital, o seguinte projeto constante na lista de reserva:
 
-<table><tr></tr><tr><td><p>Inscrição</p></td><td><p>Nota</p></td><td><p>Proponente</p></td><td><p>UF</p></td><td><p>Proposta</p></td></tr><tr><td><p>on-1350444877</p></td><td><p>12,93</p></td><td><p>Giro Produções Culturais LTDA ME</p></td><td><p>BA</p></td><td><p>Menarca</p></td></tr></table>
+| Inscrição | Nota | Proponente | UF | Proposta |
+| --- | --- | --- | --- | --- |
+| on-1350444877 | 12,93 | Giro Produções Culturais LTDA ME | BA | Menarca |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

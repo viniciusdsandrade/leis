@@ -27,11 +27,15 @@ O COORDENADOR ESPECIAL DE MAIORES CONTRIBUINTES, no uso da atribuição que lhe 
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monitorar Grandes Contribuintes</p></td>      <td rowspan="1" colspan="1"><p>1,15</p></td>      <td rowspan="1" colspan="1"><p>1,62</p></td>     </tr>    </tbody>   </table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Monitorar Grandes Contribuintes | 1,15 | 1,62 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monitorar Grandes Contribuintes</p></td>      <td rowspan="1" colspan="1"><p>1,15</p></td>      <td rowspan="1" colspan="1"><p>1,59</p></td>     </tr>    </tbody>   </table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Monitorar Grandes Contribuintes | 1,15 | 1,59 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

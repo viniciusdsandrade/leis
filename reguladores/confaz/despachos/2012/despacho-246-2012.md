@@ -23,7 +23,16 @@ PERTO - Identificação eletrônica de arquivos do eECFc
 
 **Nº 246 -O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09 ,de19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca PERTO, fabricados pela Perto S/A Perifiéricos para Automação, CNPJnº 92.080.035/0001-04, ficando cancelado o Despacho 397, de 21 de junho de2011:**
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      BmpZPM.exe     </p>    </td>    <td>     <p>      05/02/2009     </p>    </td>    <td>     <p>      CAE137644808B89E3E05E6B0D1BEDA44     </p>    </td>   </tr><tr><td>     <p>      DLLeECFc.dll     </p>    </td>    <td>     <p>      03/02/2009     </p>    </td>    <td>     <p>      83B000236CBD93A1EC2718582FAF05CD     </p>    </td>   </tr><tr><td>     <p>      DLLG2.dll     </p>    </td>    <td>     <p>      10/03/2008     </p>    </td>    <td>     <p>      C7C6301ACC0BB5FEA69198956352AD23     </p>    </td>   </tr><tr><td>     <p>      Leitura.dll     </p>    </td>    <td>     <p>      03/02/2009     </p>    </td>    <td>     <p>      74DB18B4C001320D2D4DD34D9F2AE9CF     </p>    </td>   </tr><tr><td>     <p>      ZPMirror.dll     </p>    </td>    <td>     <p>      05/02/2009     </p>    </td>    <td>     <p>      8D3E72AA4B3165BADE59EB085B385FB1     </p>    </td>   </tr><tr><td>     <p>      ATO17.dll     </p>    </td>    <td>     <p>      16/06/2012     </p>    </td>    <td>     <p>      5F5874238AF22C80E3338BE0A43DA504     </p>    </td>   </tr><tr><td>     <p>      PertoeECFc.dll     </p>    </td>    <td>     <p>      19/06/2012     </p>    </td>    <td>     <p>      86937BAC7CF5E2842218E5EFCB3B2B5A     </p>    </td>   </tr><tr><td>     <p>      PertoSCU.dll     </p>    </td>    <td>     <p>      16/06/2012     </p>    </td>    <td>     <p>      3B1D3B0C2C835BF2B3472E17729CEE03     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| BmpZPM.exe | 05/02/2009 | CAE137644808B89E3E05E6B0D1BEDA44 |
+| DLLeECFc.dll | 03/02/2009 | 83B000236CBD93A1EC2718582FAF05CD |
+| DLLG2.dll | 10/03/2008 | C7C6301ACC0BB5FEA69198956352AD23 |
+| Leitura.dll | 03/02/2009 | 74DB18B4C001320D2D4DD34D9F2AE9CF |
+| ZPMirror.dll | 05/02/2009 | 8D3E72AA4B3165BADE59EB085B385FB1 |
+| ATO17.dll | 16/06/2012 | 5F5874238AF22C80E3338BE0A43DA504 |
+| PertoeECFc.dll | 19/06/2012 | 86937BAC7CF5E2842218E5EFCB3B2B5A |
+| PertoSCU.dll | 16/06/2012 | 3B1D3B0C2C835BF2B3472E17729CEE03 |
 
 **Informa, também,a chave pública correspondente a chave privada de assinatura dos arquivoseletrônicos gerados pelo programa eECFc e os modelos dos equipamentos a que seaplica, conforme especificado abaixo:**
 

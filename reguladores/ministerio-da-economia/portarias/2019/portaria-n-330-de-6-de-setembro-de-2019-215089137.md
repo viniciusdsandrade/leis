@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDCI/MDIC nº 07, de 19 de janeiro de 2018, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Unidade de processamento digital de pequena capacidade, baseada em microprocessador, com unidade de saída por vídeo incorporada (all in one) e com tela sensível ao toque (touch screen)</p></td><td><p>Inspiron 22 3280; Inspiron 24 5490; Inspiron 22 3290</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Unidade de processamento digital de pequena capacidade, baseada em microprocessador, com unidade de saída por vídeo incorporada (all in one) e com tela sensível ao toque (touch screen) | Inspiron 22 3280; Inspiron 24 5490; Inspiron 22 3290 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

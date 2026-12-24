@@ -35,4 +35,58 @@ PRODUTOS ESTRATÉGICOS PARA O SUS EM PDP VIGENTE
 
 Os produtos elencados nesta lista não são elegíveis para novos projetos de transferência de tecnologia, exceto quando se tratar de atualizações tecnológicas de plataformas produtivas convergentes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>PRODUTOS ESTRATÉGICOS PARA SUS EM PDP VIGENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Acetato de Glatirâmer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Adalimumabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Alfataliglicerase</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Atazanavir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Betainterferona 1ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Cabergolina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Capecitabina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Certolizumabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Clozapina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Daclatasvir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Darunavir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Dolutegravir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Entecavir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Entricitabina + Tenofovir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Erlotinibe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Etanercepte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Everolimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Fator VIII Recombinante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Fingolimode</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Galantamina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Golimumabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Hidroxiureia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Infliximabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Insulina Humana Recombinante (NPH e Regular)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Leflunomida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Mesilato de Imatinibe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Micofenolato de Sódio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Olanzapina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Oseltamivir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Palivizumabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Pramipexol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Quetiapina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Rifampicina + Isoniazida + Pirazinamida + Etambutol (4 em 1 Tuberculostático)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Riluzol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Ritonavir Termoestável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Rituximabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Rivastigmina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>Sevelâmer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>Sildenafila</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Sofosbuvir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Somatropina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Tacrolimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Tenofovir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Tenofovir + Lamivudina (2 em 1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>Tenofovir + Lamivudina + Efavirenz (3 em 1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Teriflunomida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Tocilizumabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Trastuzumabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>Vacina Dtpa (Vacina Adsorvida Difteria, Tétano e Pertussis Acelular)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Vacina Hepatite A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Vacina HPV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>Vacina Tetraviral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>Ziprasidona</p></td>     </tr>    </tbody>   </table>
+|  | PRODUTOS ESTRATÉGICOS PARA SUS EM PDP VIGENTE |
+| --- | --- |
+| 1 | Acetato de Glatirâmer |
+| 2 | Adalimumabe |
+| 3 | Alfataliglicerase |
+| 4 | Atazanavir |
+| 5 | Betainterferona 1ª |
+| 6 | Cabergolina |
+| 7 | Capecitabina |
+| 8 | Certolizumabe |
+| 9 | Clozapina |
+| 10 | Daclatasvir |
+| 11 | Darunavir |
+| 12 | Dolutegravir |
+| 13 | Entecavir |
+| 14 | Entricitabina + Tenofovir |
+| 15 | Erlotinibe |
+| 16 | Etanercepte |
+| 17 | Everolimo |
+| 18 | Fator VIII Recombinante |
+| 19 | Fingolimode |
+| 20 | Galantamina |
+| 21 | Golimumabe |
+| 22 | Hidroxiureia |
+| 23 | Infliximabe |
+| 24 | Insulina Humana Recombinante (NPH e Regular) |
+| 25 | Leflunomida |
+| 26 | Mesilato de Imatinibe |
+| 27 | Micofenolato de Sódio |
+| 28 | Olanzapina |
+| 29 | Oseltamivir |
+| 30 | Palivizumabe |
+| 31 | Pramipexol |
+| 32 | Quetiapina |
+| 33 | Rifampicina + Isoniazida + Pirazinamida + Etambutol (4 em 1 Tuberculostático) |
+| 34 | Riluzol |
+| 35 | Ritonavir Termoestável |
+| 36 | Rituximabe |
+| 37 | Rivastigmina |
+| 38 | Sevelâmer |
+| 39 | Sildenafila |
+| 40 | Sofosbuvir |
+| 41 | Somatropina |
+| 42 | Tacrolimo |
+| 43 | Tenofovir |
+| 44 | Tenofovir + Lamivudina (2 em 1) |
+| 45 | Tenofovir + Lamivudina + Efavirenz (3 em 1) |
+| 46 | Teriflunomida |
+| 47 | Tocilizumabe |
+| 48 | Trastuzumabe |
+| 49 | Vacina Dtpa (Vacina Adsorvida Difteria, Tétano e Pertussis Acelular) |
+| 50 | Vacina Hepatite A |
+| 51 | Vacina HPV |
+| 52 | Vacina Tetraviral |
+| 53 | Ziprasidona |

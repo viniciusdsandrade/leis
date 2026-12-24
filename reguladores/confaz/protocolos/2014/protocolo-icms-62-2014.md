@@ -27,6 +27,8 @@ P R O T O C O L O
 
 **Cláusula primeira Fica acrescentado o produto a seguir ao Anexo Único do Protocolo ICMS 10/08 , de 5 de março de 2008:**
 
-<table><tr><td>      <p>       CÓDIGO       <br>       NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>    </tr><tr><td>      <p>       4818.90.90      </p>     </td>     <td>      <p>       Toalhas de cozinha               </p><p></p>                  </td>    </tr></table>
+| CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- |
+| 4818.90.90 | Toalhas de cozinha |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao de sua publicação.

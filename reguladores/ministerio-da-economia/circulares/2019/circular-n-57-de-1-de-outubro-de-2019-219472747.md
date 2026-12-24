@@ -23,6 +23,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 2\. Tornar públicos os prazos a que fazem referência os artigos 61 a 63 do Decreto no8.058, de 2013:
 
-<table><tr></tr><tr><td><p>Disposição legal</p><p>Decreto n o 8.058/2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final.</p></td><td><p>11/10/2019</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo.</p></td><td><p>04/11/2019</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pelo DECOM, do parecer de determinação final.</p></td><td><p>25/11/2019</p></td></tr></table>
+| Disposição legal<br>Decreto n o 8.058/2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final. | 11/10/2019 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo. | 04/11/2019 |
+| Art. 63 | Expedição, pelo DECOM, do parecer de determinação final. | 25/11/2019 |
 
 LUCAS FERRAZ

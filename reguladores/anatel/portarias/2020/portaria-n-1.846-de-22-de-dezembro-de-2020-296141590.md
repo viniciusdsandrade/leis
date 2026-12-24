@@ -25,7 +25,10 @@ CONSIDERANDO o constante dos autos do processo nº 53500.055938/2020-44, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a Portaria nº 1313/2020</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA-III</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a Portaria nº 1313/2020 | Quantidade Proposta |
+| --- | --- | --- |
+| CA-III | 3 | 4 |
+| CCT-V | 71 | 70 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

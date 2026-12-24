@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta preferencialmente reservada para pessoas cand
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Christiano Hagemann Pozzer</p></td>      <td rowspan="1" colspan="1"><p>9,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Carolina Pacheco de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Christiano Hagemann Pozzer | 9,76 |
+| 2º | Carolina Pacheco de Oliveira | 8,70 |
 
 Lista de pessoas candidatas com deficiência:
 

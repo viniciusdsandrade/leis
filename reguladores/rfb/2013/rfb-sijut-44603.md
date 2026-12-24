@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44603/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44603/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44603"
-sha256_texto: "c7d8f816669aa83a6fd459028f0ecdaa6e94e37601a2d99cc44a5a25796d3767"
+sha256_texto: "46cae3dd73b65b0555330c22cc13118588d8b52f29d349a4e4e70014bf3f651e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 29, de 6 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Baixa, de ofício, da empresa abaixo relacionada, em razão de cancelamento do registro:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>13.521.719/0001-10 </p>    </td>    <td>    <p>ADMT - SERVICOS ADMINISTRATIVOS LTDA - ME </p>    </td>    <td>    <p>10580.732.609/2012-63 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 13.521.719/0001-10 | ADMT - SERVICOS ADMINISTRATIVOS LTDA - ME | 10580.732.609/2012-63 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

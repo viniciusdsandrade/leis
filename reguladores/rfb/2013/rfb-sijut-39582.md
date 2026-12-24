@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39582/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39582/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39582"
-sha256_texto: "434badf0aad722d117b01654f6eb7fc02a387a7d0f3321363487341cf973fb9c"
+sha256_texto: "9688459c1647dd8701377f14b80a8f6bddafd442ff723139b6484e4796018b1f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 148, de 18 de fevereiro de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.241.145/0001-00 </p>    </td>    <td>    <p>NEUSA M C PESSINA &amp; CIA    LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>90.377.789/0001-97 </p>    </td>    <td>    <p>ARI MARIOT - ME </p>    </td>   </tr>   <tr>    <td>    <p>91.736.157/0001-35 </p>    </td>    <td>    <p>RR CRECHE LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>91.861.823/0001-67 </p>    </td>    <td>    <p>SUSANA NEDEL ARQUITETURA    LTDA - EPP </p>    </td>   </tr>  </table>
+| 02.241.145/0001-00 | NEUSA M C PESSINA &amp; CIA LTDA - EPP |
+| --- | --- |
+| 90.377.789/0001-97 | ARI MARIOT - ME |
+| 91.736.157/0001-35 | RR CRECHE LTDA - ME |
+| 91.861.823/0001-67 | SUSANA NEDEL ARQUITETURA LTDA - EPP |

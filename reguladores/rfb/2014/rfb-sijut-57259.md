@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57259/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57259/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57259"
-sha256_texto: "df7978cabb107acec8fbd077601084da5888eccea5c4aec545ceffceda8bf80c"
+sha256_texto: "ce9de5deb7f984c5d3f3c5202479103aa7dc01b3bfaee64614583475b75fdba2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 55, de 9 de outubro de 2014
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.462.353/0001-83</p>  		</td>  		<td>  			<p>LIGURITA  			PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 21.462.353/0001-83 | LIGURITA PRATA | De 376ml até 670ml | 2208.40.00 | P |

@@ -389,4 +389,11 @@ Local e data
 
 ANEXO IVTABELA DE DIÁRIA DE CONSELHEIROS E CONVIDADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Conselheiros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>Com Pernoite</p></td>      <td rowspan="1" colspan="1"><p>Sem Pernoite</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>R$ 270,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 135,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros estados</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Internacional</p></td>      <td rowspan="1" colspan="1"><p>450 euros</p></td>      <td rowspan="1" colspan="1"><p>225 euros</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Conselheiros</td></tr>
+<tr><td>Diárias</td><td>Com Pernoite</td><td>Sem Pernoite</td></tr>
+<tr><td>Estado</td><td>R$ 270,00</td><td>R$ 135,00</td></tr>
+<tr><td>Outros estados</td><td>R$ 700,00</td><td>R$ 350,00</td></tr>
+<tr><td>Internacional</td><td>450 euros</td><td>225 euros</td></tr>
+</table>

@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>MINAS GERAIS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82.</p></td>      <td rowspan="1" colspan="1"><p>JAZZ ENGENHARIA AERONÁUTICA LTDA</p><p>CNPJ: 10.698.109/0001-06</p><p>IE: 003559160.00-42</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td>82.</td><td>JAZZ ENGENHARIA AERONÁUTICA LTDA<br>CNPJ: 10.698.109/0001-06<br>IE: 003559160.00-42</td></tr>
+</table>
 
 ".
 

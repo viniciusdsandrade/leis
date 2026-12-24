@@ -43,4 +43,7 @@ Diretor-Geral
 
 ## ANEXO I — Quadro Demonstrativo de Cargos de Livre Nomeação e Comissionados Técnicos da Agência Nacional de Mineração
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE ORGANIZACIONAL</p></td>      <td rowspan="1" colspan="1"><p>SIGLAS</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>QD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>SGP</p></td>      <td rowspan="1" colspan="1"><p>CGE II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CCT III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| UNIDADE ORGANIZACIONAL | SIGLAS | CARGO | QD |
+| --- | --- | --- | --- |
+| Superintendência de Gestão de Pessoas | SGP | CGE II | 1 |
+| Assistente |  | CCT III | 2 |

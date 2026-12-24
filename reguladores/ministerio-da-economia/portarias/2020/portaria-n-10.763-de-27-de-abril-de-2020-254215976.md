@@ -31,8 +31,74 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 20000 - Presidência da República</p></td></tr><tr><td><p>UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0032</p></td><td><p>Programa de Gestão e Manutenção do Poder Executivo</p></td><td><p>126.285</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24 122</p></td><td><p>0032 216H</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>126.285</p></td></tr><tr><td><p>24 122</p></td><td><p>0032 216H 0001</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>126.285</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>372</p></td><td><p>126.285</p></td></tr><tr><td><p>4001</p></td><td><p>Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal</p></td><td><p>39.873.715</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>39.873.715</p></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5 0001</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>39.873.715</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>372</p></td><td><p>20.690.339</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>372</p></td><td><p>19.183.376</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52911 - Fundo Aeronáutico</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>450.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>6012 20XV</p></td><td><p>Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>450.000.000</p></td></tr><tr><td><p>05 151</p></td><td><p>6012 20XV 0001</p></td><td><p>Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>450.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>650</p></td><td><p>310.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>650</p></td><td><p>140.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>450.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>450.000.000</p></td></tr></table>
+| ÓRGÃO: 20000 - Presidência da República |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0032 | Programa de Gestão e Manutenção do Poder Executivo | 126.285 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 24 122 | 0032 216H | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos |  |  |  |  |  |  | 126.285 |
+| 24 122 | 0032 216H 0001 | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional |  |  |  |  |  |  | 126.285 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 372 | 126.285 |
+| 4001 | Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal | 39.873.715 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 24 722 | 4001 20B5 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação |  |  |  |  |  |  | 39.873.715 |
+| 24 722 | 4001 20B5 0001 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional |  |  |  |  |  |  | 39.873.715 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 372 | 20.690.339 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 372 | 19.183.376 |
+| TOTAL - FISCAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52911 - Fundo Aeronáutico |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 450.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 151 | 6012 20XV | Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB |  |  |  |  |  |  | 450.000.000 |
+| 05 151 | 6012 20XV 0001 | Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB - Nacional |  |  |  |  |  |  | 450.000.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 650 | 310.000.000 |
+|  |  |  | F | 4 | 1 | 90 | 0 | 650 | 140.000.000 |
+| TOTAL - FISCAL | 450.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 450.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 20000 - Presidência da República</p></td></tr><tr><td><p>UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0032</p></td><td><p>Programa de Gestão e Manutenção do Poder Executivo</p></td><td><p>126.285</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24 122</p></td><td><p>0032 216H</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>126.285</p></td></tr><tr><td><p>24 122</p></td><td><p>0032 216H 0001</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>126.285</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>172</p></td><td><p>126.285</p></td></tr><tr><td><p>4001</p></td><td><p>Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal</p></td><td><p>39.873.715</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>39.873.715</p></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5 0001</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>39.873.715</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>172</p></td><td><p>20.690.339</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>172</p></td><td><p>19.183.376</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52911 - Fundo Aeronáutico</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>450.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>6012 20XV</p></td><td><p>Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>450.000.000</p></td></tr><tr><td><p>05 151</p></td><td><p>6012 20XV 0001</p></td><td><p>Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>450.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>310.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>140.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>450.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>450.000.000</p></td></tr></table>
+| ÓRGÃO: 20000 - Presidência da República |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0032 | Programa de Gestão e Manutenção do Poder Executivo | 126.285 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 24 122 | 0032 216H | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos |  |  |  |  |  |  | 126.285 |
+| 24 122 | 0032 216H 0001 | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional |  |  |  |  |  |  | 126.285 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 172 | 126.285 |
+| 4001 | Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal | 39.873.715 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 24 722 | 4001 20B5 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação |  |  |  |  |  |  | 39.873.715 |
+| 24 722 | 4001 20B5 0001 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional |  |  |  |  |  |  | 39.873.715 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 172 | 20.690.339 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 172 | 19.183.376 |
+| TOTAL - FISCAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52911 - Fundo Aeronáutico |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 450.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 151 | 6012 20XV | Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB |  |  |  |  |  |  | 450.000.000 |
+| 05 151 | 6012 20XV 0001 | Operação do Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB - Nacional |  |  |  |  |  |  | 450.000.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 250 | 310.000.000 |
+|  |  |  | F | 4 | 1 | 90 | 0 | 250 | 140.000.000 |
+| TOTAL - FISCAL | 450.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 450.000.000 |  |  |  |  |  |  |  |  |

@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>João Henrique Zoehler Lemos</p></td>      <td rowspan="1" colspan="1"><p>8,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>German Gregório Monterrosa Ayala Filho</p></td>      <td rowspan="1" colspan="1"><p>8,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Luis Felipe Cunha</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>João Victor Moré Ramos</p></td>      <td rowspan="1" colspan="1"><p>8,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Saggiorato</p></td>      <td rowspan="1" colspan="1"><p>8,06</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | João Henrique Zoehler Lemos | 8,82 |
+| 2º | German Gregório Monterrosa Ayala Filho | 8,66 |
+| 3º | Luis Felipe Cunha | 8,51 |
+| 4º | João Victor Moré Ramos | 8,09 |
+| 5º | Bruno Saggiorato | 8,06 |
 
 CARLA CERDOTE DA SILVA

@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 1º** Esta portaria certifica que a comunidade, a seguir identificada, se autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.101176/2024-85:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROÇA VELHA, GUARIBA, LOGOINHA, CAMAMUN, PACHECO E QUILOMBO</p></td>      <td rowspan="1" colspan="1"><p>PEDRÃO</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| ROÇA VELHA, GUARIBA, LOGOINHA, CAMAMUN, PACHECO E QUILOMBO | PEDRÃO | BA |
 
 **Art. 2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 21, sob o n.º 3159, às fls. 183.
 

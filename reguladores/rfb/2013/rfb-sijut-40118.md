@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40118/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40118/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40118"
-sha256_texto: "f14739474eae3daf78079e3e4be23e636e9523a4e7a56d16b6c92f2ea268c45d"
+sha256_texto: "0efa11aee0748fde9d022725fdf3cf178822d9032b00e1e634ec609f1e092343"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 29, de 11 de março de 2013
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** Autorizado o fornecimento de 10.290 (dez mil duzentos e noventa) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>435 </p>    </td>    <td>    <p>2.610 </p>    </td>    <td>    <p>Vinho tinto de mesa,, argentino, composto de uva Malbec    , safra 2012, com graduação alcoólica de 13,9º GL, em caixas com 06 garrafas    de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>75 </p>    </td>    <td>    <p>450 </p>    </td>    <td>    <p>Vinho branco de mesa , argentino, composto de uva    Torrontes, safra 2012, com graduação alcoólica de 13,3º GL, em caixas com 06    garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>725 </p>    </td>    <td>    <p>4.350 </p>    </td>    <td>    <p>Vinho tinto de mesa,, argentino, composto de uva Cabernet    Sauvignon , safra 2012, com graduação alcoólica de 14º GL, em caixas com 06    garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>210 </p>    </td>    <td>    <p>1.260 </p>    </td>    <td>    <p>Vinho tinto de mesa,, argentino, composto de uva    Merlot , safra 2012, com graduação alcoólica de 13,8º GL, em caixas com 06    garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>145 </p>    </td>    <td>    <p>870 </p>    </td>    <td>    <p>Vinho tinto de mesa,, argentino, composto de uva    Sirah , safra 2011, com graduação alcoólica de 13,9 GL, em caixas com 06    garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>50 </p>    </td>    <td>    <p>300 </p>    </td>    <td>    <p>Vinho branco de mesa , argentino, composto de uva    Chardonnay, safra 2012, com graduação alcoólica de 14º GL, em caixas com 06    garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>EL SUPREMO </p>    </td>    <td>    <p>75 </p>    </td>    <td>    <p>450 </p>    </td>    <td>    <p>Vinho branco de mesa , argentino, composto de uva    Sauvignon Blanc, safra 2012, com graduação alcoólica de 13,9º GL, em caixas    com 06 garrafas de 750 ml cada. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| EL SUPREMO | 435 | 2.610 | Vinho tinto de mesa,, argentino, composto de uva Malbec , safra 2012, com graduação alcoólica de 13,9º GL, em caixas com 06 garrafas de 750 ml cada. |
+| EL SUPREMO | 75 | 450 | Vinho branco de mesa , argentino, composto de uva Torrontes, safra 2012, com graduação alcoólica de 13,3º GL, em caixas com 06 garrafas de 750 ml cada. |
+| EL SUPREMO | 725 | 4.350 | Vinho tinto de mesa,, argentino, composto de uva Cabernet Sauvignon , safra 2012, com graduação alcoólica de 14º GL, em caixas com 06 garrafas de 750 ml cada. |
+| EL SUPREMO | 210 | 1.260 | Vinho tinto de mesa,, argentino, composto de uva Merlot , safra 2012, com graduação alcoólica de 13,8º GL, em caixas com 06 garrafas de 750 ml cada. |
+| EL SUPREMO | 145 | 870 | Vinho tinto de mesa,, argentino, composto de uva Sirah , safra 2011, com graduação alcoólica de 13,9 GL, em caixas com 06 garrafas de 750 ml cada. |
+| EL SUPREMO | 50 | 300 | Vinho branco de mesa , argentino, composto de uva Chardonnay, safra 2012, com graduação alcoólica de 14º GL, em caixas com 06 garrafas de 750 ml cada. |
+| EL SUPREMO | 75 | 450 | Vinho branco de mesa , argentino, composto de uva Sauvignon Blanc, safra 2012, com graduação alcoólica de 13,9º GL, em caixas com 06 garrafas de 750 ml cada. |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

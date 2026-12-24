@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>Nº da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Emenda</p></td>      <td rowspan="1" colspan="1"><p>Valor do Parlamentar (R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor Total da Proposta (R$)</p></td>      <td rowspan="1" colspan="1"><p>Funcional Programática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Carlos Gomes</p></td>      <td rowspan="1" colspan="1"><p>Fundo Municipal de Saúde de Carlos Gomes</p></td>      <td rowspan="1" colspan="1"><p>12014000000121003</p></td>      <td rowspan="1" colspan="1"><p>19860004</p><p>19830005</p></td>      <td rowspan="1" colspan="1"><p>285.654,00</p></td>      <td rowspan="1" colspan="1"><p>285.654,00</p></td>      <td rowspan="1" colspan="1"><p>10301501985810043</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Beneficiário | Nº da Proposta | Emenda | Valor do Parlamentar (R$) | Valor Total da Proposta (R$) | Funcional Programática |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Carlos Gomes | Fundo Municipal de Saúde de Carlos Gomes | 12014000000121003 | 19860004<br>19830005 | 285.654,00 | 285.654,00 | 10301501985810043 |

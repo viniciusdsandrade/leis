@@ -21,7 +21,11 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO RECIFE - ALF/REC, no us
 
 Art. 1º- Regulamentar o horário de atendimento ao público externo da ALF/REC e Inspetorias vinculadas referente a assuntos relacionados ao Despacho de Importação e ao Despacho de Exportação, conforme detalhado abaixo:
 
-<table><tr></tr><tr><td><p>LOCAL</p></td><td><p>HORÁRIO MANHÃ</p></td><td><p>HORÁRIO TARDE</p></td></tr><tr><td><p>SEDAD/ALF/REC</p></td><td><p>10:00h às 11:00h</p></td><td><p>14:00h às 15:00h</p></td></tr><tr><td><p>SAANA/IRF/Porto de Suape</p></td><td><p>10:00h às 11:00h</p></td><td><p>14:00h às 15:00h</p></td></tr><tr><td><p>SAANA/IRF/Aeroporto do Recife</p></td><td><p>11:00h às 12:00h</p></td><td><p>15:00h às 16:00h</p></td></tr></table>
+| LOCAL | HORÁRIO MANHÃ | HORÁRIO TARDE |
+| --- | --- | --- |
+| SEDAD/ALF/REC | 10:00h às 11:00h | 14:00h às 15:00h |
+| SAANA/IRF/Porto de Suape | 10:00h às 11:00h | 14:00h às 15:00h |
+| SAANA/IRF/Aeroporto do Recife | 11:00h às 12:00h | 15:00h às 16:00h |
 
 Art. 2º- Revoga-se a Portaria ALF/SPE n° 14 de 25 de janeiro de 2017.
 

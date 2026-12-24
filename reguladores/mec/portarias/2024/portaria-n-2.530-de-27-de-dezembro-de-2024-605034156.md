@@ -21,6 +21,8 @@ A VICE-REITORA DA UNIVERSIDADE FEDERAL DO AMAZONAS, no exercício do cargo de Re
 
 PRORROGAR por 01 (um) ano, a validade do Processo Seletivo Simplificado para contratação de professor substituto, objeto do o Edital nº 026, de 10/11/2023, publicado no D.O.U. em 10/11/2023, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Homologação nº</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICSEZ</p></td>      <td rowspan="1" colspan="1"><p>Comunicação Social com habilitação em Jornalismo</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GR Nº 15, DE 03/01/2024; Publicada no DOU em 04/01/2024</p></td>      <td rowspan="1" colspan="1"><p>04/01/2025</p></td>      <td rowspan="1" colspan="1"><p>04/01/2026</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área de Conhecimento | Portaria de Homologação nº | Prazo de validade (inicial) | Prazo de validade (final) |
+| --- | --- | --- | --- | --- |
+| ICSEZ | Comunicação Social com habilitação em Jornalismo | PORTARIA GR Nº 15, DE 03/01/2024; Publicada no DOU em 04/01/2024 | 04/01/2025 | 04/01/2026 |
 
 THEREZINHA DE JESUS PINTO FRAXE

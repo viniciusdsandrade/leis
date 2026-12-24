@@ -31,7 +31,9 @@ Vide, quanto à aplicação da ST em GO, o Despacho 221/16.
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>Descrição das mercadorias</p> </td> <td> <p>MVA (%) Original</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>85.04</p> </td> <td> <p>Transformadores, bobinas de reatância e de auto indução, inclusive os transformadores de potência superior a 16 KVA, classificados nas posições 8504.33.00 e 8504.34.00; exceto os demais transformadores da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados no código 8504.10.00, os carregadores de acumuladores  do código 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), no código 8504.40.40 e os de uso automotivo</p> </td> <td> <p>48</p> </td> </tr></tbody></table>
+| Item | NCM/SH | Descrição das mercadorias | MVA (%) Original |
+| --- | --- | --- | --- |
+| 2 | 85.04 | Transformadores, bobinas de reatância e de auto indução, inclusive os transformadores de potência superior a 16 KVA, classificados nas posições 8504.33.00 e 8504.34.00; exceto os demais transformadores da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados no código 8504.10.00, os carregadores de acumuladores do código 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), no código 8504.40.40 e os de uso automotivo | 48 |
 
 ”.
 

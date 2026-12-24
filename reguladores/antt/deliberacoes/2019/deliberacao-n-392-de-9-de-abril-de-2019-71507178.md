@@ -41,4 +41,11 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>Razão Social</strong></p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>Processo</p></td></tr><tr><td><p>EXPRESSO MAIA LTDA.</p></td><td><p>01.526.219/0001-91</p></td><td><p>275</p></td><td><p>50500.306237/2019-57</p></td></tr><tr><td><p>HELIOS DEUX COLETIVOS E CARGAS LTDA.</p></td><td><p>30.191.904/0001-02</p></td><td><p>276</p></td><td><p>50500.306238/2019-00</p></td></tr><tr><td><p>KIM SERVIÇOS DE TURISMO EIRELI - EPP</p></td><td><p>22.300.877/0001-30</p></td><td><p>277</p></td><td><p>50500.306236/2019-11</p></td></tr><tr><td><p>VBP TRANSPORTES LTDA.</p></td><td><p>30.586.121/0001-28</p></td><td><p>278</p></td><td><p>50500.306235/2019-68</p></td></tr><tr><td><p>VIAÇÃO CENTRAL BAHIA DE TRANSPORTES LTDA.</p></td><td><p>16.345.282/0001-07</p></td><td><p>279</p></td><td><p>50500.306239/2019-46</p></td></tr><tr><td><p>VIAÇÃO NOVO HORIZONTE LTDA.</p></td><td><p>60.829.265/0001-84</p></td><td><p>280</p></td><td><p>50500.306234/2019-13</p></td></tr></table>
+| **Razão Social** | CNPJ | TAR | Processo |
+| --- | --- | --- | --- |
+| EXPRESSO MAIA LTDA. | 01.526.219/0001-91 | 275 | 50500.306237/2019-57 |
+| HELIOS DEUX COLETIVOS E CARGAS LTDA. | 30.191.904/0001-02 | 276 | 50500.306238/2019-00 |
+| KIM SERVIÇOS DE TURISMO EIRELI - EPP | 22.300.877/0001-30 | 277 | 50500.306236/2019-11 |
+| VBP TRANSPORTES LTDA. | 30.586.121/0001-28 | 278 | 50500.306235/2019-68 |
+| VIAÇÃO CENTRAL BAHIA DE TRANSPORTES LTDA. | 16.345.282/0001-07 | 279 | 50500.306239/2019-46 |
+| VIAÇÃO NOVO HORIZONTE LTDA. | 60.829.265/0001-84 | 280 | 50500.306234/2019-13 |

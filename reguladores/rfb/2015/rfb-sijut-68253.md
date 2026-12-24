@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68253/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68253/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68253"
-sha256_texto: "a9a1393f5b66acd5c126548b814a58561a9c8ca6e12ce23494c6a157582fa02c"
+sha256_texto: "3c83199cf892d0aae4d1fec664c2ec23c37a40e96371abb82ead3047875e4bc1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RBO nº 8, de 1º de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIO BRANCO, no uso da competência es
 
 **Art. 1º** - Nos termos do que dispõem os §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica incluída no Registro de Ajudante de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Eduardo  			Padilha da Silva Filho</p>  		</td>  		<td>  			<p>658.791.802-63</p>  		</td>  		<td>  			<p>11522.720182/2015-51</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| Eduardo Padilha da Silva Filho | 658.791.802-63 | 11522.720182/2015-51 |
 
 **Art. 2º** - Este ato entra em vigor na data de sua publicação no Diário Oficial da União. O profissional ora nomeado deverá realizar o procedimento de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

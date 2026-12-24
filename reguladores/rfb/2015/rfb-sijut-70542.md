@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70542/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70542/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70542"
-sha256_texto: "b95baafb7d34fee8628c89349e054dce4d2ec5a761db699bd52b8e5267856250"
+sha256_texto: "37d745952805d5b68ddd9de66a6bc17a631e53f8f3f620673704f81073741d39"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 40, de 21 de dezembro de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 **Art. 1º** - Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, ficam inscritos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, os peticionários abaixo identificados:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JORGE  				MARDSON BARROSO MARQUES</p>  			</td>  			<td>  				<p>983.752.292-53</p>  			</td>  			<td>  				<p>12266.723225/2015-91</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LUCAS  				AVNERS SILVA FEIO</p>  			</td>  			<td>  				<p>022.398.482-51</p>  			</td>  			<td>  				<p>12266.723226/2015-35</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MATEUS  				TAVEIRA LIMA</p>  			</td>  			<td>  				<p>007.758.932-77</p>  			</td>  			<td>  				<p>12266.723264/2015-98</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JORGE MARDSON BARROSO MARQUES | 983.752.292-53 | 12266.723225/2015-91 |
+| LUCAS AVNERS SILVA FEIO | 022.398.482-51 | 12266.723226/2015-35 |
+| MATEUS TAVEIRA LIMA | 007.758.932-77 | 12266.723264/2015-98 |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

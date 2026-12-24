@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54613/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54613/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54613"
-sha256_texto: "f531c10f83c24d7960f7cc6eb12f0aca008c0440aff8169629e20d2a5ec803f7"
+sha256_texto: "ded0cb5970198cca954eba87526ce9270444af0913b051c27f3592c555e2d94a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/REC nº 169, de 29 de julho de 2014
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei no 9.964, de 10 de abril de 2000 – falta de auferimento de receita bruta por nove meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.954.659/0001-30</p>  		</td>  		<td>  			<p>ACQUA  			PLAN ESTUDOS PROJETOS E CONSULTORIA</p>  		</td>  		<td>  			<p>14770.720.092/2014-45</p>  		</td>  		<td>  			<p>01/08/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 10.954.659/0001-30 | ACQUA PLAN ESTUDOS PROJETOS E CONSULTORIA | 14770.720.092/2014-45 | 01/08/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

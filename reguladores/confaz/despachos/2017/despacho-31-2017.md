@@ -27,15 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VR SOFTWARE LTDA</p> </td> <td> <p>08.076.873/0001-90</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0092017, nome:</p> <p> VR PDV, versão: 3.17.1, código MD-5:</p> <p>B22B45F37D3A2B3D8A733487AFFFC879 *VRPDV</p> </td> </tr><tr><td> <p>E GESTORA SISTEMAS E SOLUÇÕES - EIRELI - EPP</p> </td> <td> <p>05.616.911/0001-61</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2342016, nome:</p> <p> Super PDV, versão: 2017, código MD-5:</p> <p>8B8CAD76FF329E52082430C698BD6683 *LOGINPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VR SOFTWARE LTDA | 08.076.873/0001-90 | Laudo de Análise Funcional PAF-ECF número: POL0092017, nome:<br>VR PDV, versão: 3.17.1, código MD-5:<br>B22B45F37D3A2B3D8A733487AFFFC879 \*VRPDV |
+| E GESTORA SISTEMAS E SOLUÇÕES - EIRELI - EPP | 05.616.911/0001-61 | Laudo de Análise Funcional PAF-ECF número: POL2342016, nome:<br>Super PDV, versão: 2017, código MD-5:<br>8B8CAD76FF329E52082430C698BD6683 \*LOGINPDV |
 
 2\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> ALVES &amp; DIMON SISTEMAS LTDA - ME</p> </td> <td> <p>27.037.963/0001-16</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0032017, nome:</p> <p> Peti9 - PDV, versão: 2.0.0, código MD-5:</p> <p> 34aa4791bbce82996a7bc53ce5b89815</p> <p>Tayos</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALVES &amp; DIMON SISTEMAS LTDA - ME | 27.037.963/0001-16 | Laudo de Análise Funcional PAF-ECF número: UNS0032017, nome:<br>Peti9 - PDV, versão: 2.0.0, código MD-5:<br>34aa4791bbce82996a7bc53ce5b89815<br>Tayos |
 
 3\. Universidade Federal de Tocantins - UFT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PARAISO SERVIÇOS DE INFORMÁTICA LTDA - ME</p> </td> <td> <p>08.092.092/0001-99</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFT0012017, nome:</p> <p> PRISERP, versão: 2017.0.0.6, código MD-5:</p> <p> B1B1D547D2C986B7A012680F3AB1D51A</p> <p>Tayos</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PARAISO SERVIÇOS DE INFORMÁTICA LTDA - ME | 08.092.092/0001-99 | Laudo de Análise Funcional PAF-ECF número: UFT0012017, nome:<br>PRISERP, versão: 2017.0.0.6, código MD-5:<br>B1B1D547D2C986B7A012680F3AB1D51A<br>Tayos |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

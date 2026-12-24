@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46641/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46641/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46641"
-sha256_texto: "e0e9805a2f86a40d3d1d5bdd7be97d20640e8da6d59cb27402fd878e682a741a"
+sha256_texto: "8f5a9359af2f94920806dfea89e7ae34a59f5b601effb6247776cda426b9ba04"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 33, de 30 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO - RS, no uso das atribu
 
 A nulidade dos atos cadastrais no CNPJ abaixo, tendo em vista o disposto no inciso II do Art. 33 da IN RFB nº 1.183, de 19 de agosto de 2011:
 
-<table>   <tr>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>ARQUIV. JU-CERGS </p>    </td>    <td>    <p>D ATA </p>    </td>   </tr>   <tr>    <td>    <p>11065721096/2013-38 </p>    </td>    <td>    <p>VANDERLEI LEAL DE MOURA    &amp; CIA LTDA ME </p>    </td>    <td>    <p>10.491.100/0001-11 </p>    </td>    <td>    <p>4320663808-1 </p>    </td>    <td>    <p>18/05/2010 </p>    </td>   </tr>  </table>
+| PROCESSO | CONTRIBUINTE | CNPJ | ARQUIV. JU-CERGS | D ATA |
+| --- | --- | --- | --- | --- |
+| 11065721096/2013-38 | VANDERLEI LEAL DE MOURA &amp; CIA LTDA ME | 10.491.100/0001-11 | 4320663808-1 | 18/05/2010 |
 
 Os efeitos deste Ato Declaratório se darão a partir da data de sua publicação.
 

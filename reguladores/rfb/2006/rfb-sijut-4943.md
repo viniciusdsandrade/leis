@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4943/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4943/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4943"
-sha256_texto: "764194756d2ad0ce791b153a93541f6a944cb2fa16e9a8479bceaa943e646073"
+sha256_texto: "3ffeb19d0a87f20a43f912fcb15464262ddb4826e9fd8ac0f1f439ea47cf0fb7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 54, de 27 de novembro de 2006
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: standard Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (Totalflex - gasolina/álcool) Cilindradas: 1390cm³ Marca: VW Fabricante: Volkswagen do Brasil Indústria de Veículos Automotores Ltda. Ano/modelo: 2007
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Kombi</p>     <p>Versão: standard</p>    <p>Capacidade de transporte: 9    (nove) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por    centelha (Totalflex - gasolina/álcool)</p>    <p>Cilindradas: 1390cm³</p>    <p>Marca: VW</p>    <p>Fabricante: Volkswagen do    Brasil Indústria de Veículos Automotores Ltda.</p>     <p>Ano/modelo: 2007</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Kombi
+
+Versão: standard
+
+Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (Totalflex - gasolina/álcool)
+
+Cilindradas: 1390cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Automotores Ltda.
+
+Ano/modelo: 2007

@@ -31,7 +31,20 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis *</p></td>      <td rowspan="1" colspan="1"><p>730</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>710.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49000 Ministério do Desenvolvimento Agrário e Agricultura Familiar</p></td>      <td rowspan="1" colspan="1"><p>112.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000 Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>81.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65000 Ministério das Mulheres</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.033.730</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>26000 Ministério da Educação</td><td>980.000</td></tr>
+<tr><td>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis *</td><td>730</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>710.000</td></tr>
+<tr><td>49000 Ministério do Desenvolvimento Agrário e Agricultura Familiar</td><td>112.000</td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>100.000</td></tr>
+<tr><td>55000 Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</td><td>15.000</td></tr>
+<tr><td>56000 Ministério das Cidades</td><td>81.000</td></tr>
+<tr><td>65000 Ministério das Mulheres</td><td>35.000</td></tr>
+<tr><td>Total</td><td>2.033.730</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -47,7 +60,23 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura e Pecuária</p></td>      <td rowspan="1" colspan="1"><p>220.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>187.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>324.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32266 Agência Nacional de Energia Elétrica*</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33000 Ministério da Previdência Social</p></td>      <td rowspan="1" colspan="1"><p>17.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>8.886</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42206 Agência Nacional do Cinema*</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente e Mudança do Clima</p></td>      <td rowspan="1" colspan="1"><p>115.288</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46000 Ministério da Gestão e da Inovação em Serviços Públicos</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>11.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84000 Ministério dos Povos Indígenas</p></td>      <td rowspan="1" colspan="1"><p>28.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.018.574</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>22000 Ministério da Agricultura e Pecuária</td><td>220.000</td></tr>
+<tr><td>25000 Ministério da Fazenda</td><td>187.000</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>324.300</td></tr>
+<tr><td>32266 Agência Nacional de Energia Elétrica*</td><td>5.000</td></tr>
+<tr><td>33000 Ministério da Previdência Social</td><td>17.000</td></tr>
+<tr><td>41000 Ministério das Comunicações</td><td>8.886</td></tr>
+<tr><td>42206 Agência Nacional do Cinema*</td><td>2.000</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente e Mudança do Clima</td><td>115.288</td></tr>
+<tr><td>46000 Ministério da Gestão e da Inovação em Serviços Públicos</td><td>100.000</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>11.100</td></tr>
+<tr><td>84000 Ministério dos Povos Indígenas</td><td>28.000</td></tr>
+<tr><td>Total</td><td>1.018.574</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -61,7 +90,17 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 ## Anexo III — Redução no Anexo II-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>115.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>403.900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>11.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51000 Ministério do Esporte</p></td>      <td rowspan="1" colspan="1"><p>55.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>77.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>662.700</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>26000 Ministério da Educação</td><td>115.000</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>403.900</td></tr>
+<tr><td>41000 Ministério das Comunicações</td><td>11.800</td></tr>
+<tr><td>51000 Ministério do Esporte</td><td>55.000</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>77.000</td></tr>
+<tr><td>Total</td><td>662.700</td></tr>
+</table>
 
 1\. Pagamentos do PAC (IRP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -71,7 +110,15 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 ## Anexo IV — Acréscimo ao Anexo II-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério dos Transportes</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42000 Ministério da Cultura</p></td>      <td rowspan="1" colspan="1"><p>2.900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>57.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.359.900</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>39000 Ministério dos Transportes</td><td>1.300.000</td></tr>
+<tr><td>42000 Ministério da Cultura</td><td>2.900</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>57.000</td></tr>
+<tr><td>Total</td><td>1.359.900</td></tr>
+</table>
 
 1\. Pagamentos do PAC (IRP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -81,7 +128,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 ## Anexo V — Redução no Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>24.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -93,7 +145,16 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 ## Anexo VI — Acréscimo ao Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis *</p></td>      <td rowspan="1" colspan="1"><p>5.730</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>6.114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente e Mudança do Clima</p></td>      <td rowspan="1" colspan="1"><p>42.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério dos Direitos Humanos e Cidadania</p></td>      <td rowspan="1" colspan="1"><p>11.712</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>65.556</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis *</td><td>5.730</td></tr>
+<tr><td>41000 Ministério das Comunicações</td><td>6.114</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente e Mudança do Clima</td><td>42.000</td></tr>
+<tr><td>81000 Ministério dos Direitos Humanos e Cidadania</td><td>11.712</td></tr>
+<tr><td>Total</td><td>65.556</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -109,7 +170,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 Redução no Anexo III-A do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NÃO SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>16.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>16.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024, não sujeitas aos limites individualizados de que tratam os Incisos I a IX do § 2º do art. 3º, e art. 13 da Lei Complementar nº 200, de 30 de agosto de 2023, e ressalvadas nos termos da Lei nº 14.791/2023, art. 71, § 18, inciso III.
 
@@ -121,7 +187,12 @@ Redução no Anexo III-A do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VAL
 
 Redução no Anexo III-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - ANEXO III-C - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68000 Ministério de Portos e Aeroportos</p></td>      <td rowspan="1" colspan="1"><p>22.100</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>68000 Ministério de Portos e Aeroportos</td><td>22.100</td></tr>
+</table>
 
 1\. Pagamentos do PAC (RP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -133,7 +204,12 @@ Redução no Anexo III-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - ANE
 
 Acréscimo ao Anexo III-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - ANEXO III-C - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>117.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>117.000</td></tr>
+</table>
 
 1\. Pagamentos do PAC (RP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -145,7 +221,12 @@ Acréscimo ao Anexo III-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - AN
 
 Redução no Anexo V do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DE EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8), NAS FONTES TESOURO ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emendas de Comissão</p></td>      <td rowspan="1" colspan="1"><p>450.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>Emendas de Comissão</td><td>450.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -155,7 +236,15 @@ Redução no Anexo V do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES
 
 Acréscimo ao Anexo VI do Decreto Nº 11.927, de 22 de fevereiro de 2024 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO X, NAS FONTES TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura e Pecuária</p></td>      <td rowspan="1" colspan="1"><p>85.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>64.912</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>349.912</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>22000 Ministério da Agricultura e Pecuária</td><td>85.000</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>200.000</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>64.912</td></tr>
+<tr><td>Total</td><td>349.912</td></tr>
+</table>
 
 1\. Relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -167,7 +256,12 @@ Acréscimo ao Anexo VI do Decreto Nº 11.927, de 22 de fevereiro de 2024 - CRONO
 
 Acréscimo ao Anexo VII do Decreto Nº 11.927, de 22 de fevereiro de 2024 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO X, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>297.588</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>297.588</td></tr>
+</table>
 
 1\. Relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

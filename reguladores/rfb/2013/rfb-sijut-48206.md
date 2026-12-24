@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48206/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48206/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48206"
-sha256_texto: "fe4aea90af67b88352886c63309f7e9c9af592770af16eed799f1fcc325ede4d"
+sha256_texto: "b4cf0dcc583dd7959cf81ae654d1873784d9b577748e304801c9c944bea2ffb7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 36, de 27 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA - RS, no uso d
 
 **Art. 1º** Fica concedido à empresa CLARION DO BRASIL INDUSTRIA DE ALIMENTOS LTDA - ME inscrita no CNPJ sob o número 89.371.694/0001-87 com sede na Rua João Scherer, nº 221, Bairro São José no município de Santa Maria - RS o Registro Especial de Estabelecimento como Engarrafador de Bebida alcoólica número 10103/055 para o produto abaixo especificado:
 
-<table>   <tr>    <td>    <p> Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>NCM</p>    </td>    <td>    <p>Capacidade    Recipiente</p>    </td>    <td>    <p>Tipo    Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Aguardente    de Cana</p>    </td>    <td>    <p>Santa    Flora </p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>700 ml</p>    </td>    <td>    <p>Vidro não    retornável</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | NCM | Capacidade Recipiente | Tipo Recipiente |
+| --- | --- | --- | --- | --- |
+| Aguardente de Cana | Santa Flora | 2208.40.00 | 700 ml | Vidro não retornável |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

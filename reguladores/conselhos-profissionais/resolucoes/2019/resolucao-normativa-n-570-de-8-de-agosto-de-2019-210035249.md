@@ -179,26 +179,96 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CONSELHO REGIONAL DE ADMINISTRAÇÃO D_</p></td></tr><tr><td><p>PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20_</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CONCILIAÇÃO BANCÁRIA</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>DISCRIMINAÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>BANCO: C/C Nº</p></td><td><p></p></td></tr><tr><td><p>SALDO DO RAZÃO</p></td><td><p>R$</p></td></tr><tr><td><p>(+) Depósitos bloqueados</p></td><td><p>R$</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>(-) Cheques em Trânsitos, conf. Discriminamos:</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>R$</p></td></tr><tr><td><p></p></td><td><p>R$</p></td></tr><tr><td><p></p></td><td><p>R$</p></td></tr><tr><td><p></p></td><td><p>R$</p></td></tr><tr><td><p></p></td><td><p>R$</p></td></tr><tr><td><p>SALDO, CONFORME EXTRATO</p></td><td><p>R$</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>Local e data</p></td><td><p></p></td></tr><tr><td><p>Elaborada por:</p></td><td><p></p></td></tr><tr><td><p>VISTO POR:</p></td></tr></table>
+| CONSELHO REGIONAL DE ADMINISTRAÇÃO D\_ |  |
+| --- | --- |
+| PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20\_ |  |
+| CONCILIAÇÃO BANCÁRIA |  |
+| DISCRIMINAÇÃO | VALOR |
+| BANCO: C/C Nº |  |
+| SALDO DO RAZÃO | R$ |
+| (+) Depósitos bloqueados | R$ |
+| (-) Cheques em Trânsitos, conf. Discriminamos: |  |
+|  | R$ |
+|  | R$ |
+|  | R$ |
+|  | R$ |
+|  | R$ |
+| SALDO, CONFORME EXTRATO | R$ |
+| Local e data |  |
+| Elaborada por: |  |
+| VISTO POR: |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>CONSELHO REGIONAL DE ADMINISTRAÇÃO D_</p></td></tr><tr><td><p>PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20_</p></td></tr><tr><td><p>DEMONSTRATIVO ANÁLITICO DOS BENS PATRIMONIAIS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CONTAS</p></td><td><p>31/12/__</p></td><td><p>INCORPORAÇÕES</p></td><td><p>BAIXAS</p></td><td><p>31/12/__</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>BENS MÓVEIS</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>BENS IMÓVEIS</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CRÉDITOS</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>AÇÕES</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Local e data</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| CONSELHO REGIONAL DE ADMINISTRAÇÃO D\_ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20\_ |  |  |  |  |
+| DEMONSTRATIVO ANÁLITICO DOS BENS PATRIMONIAIS |  |  |  |  |
+| CONTAS | 31/12/\_\_ | INCORPORAÇÕES | BAIXAS | 31/12/\_\_ |
+| BENS MÓVEIS |  |  |  |  |
+| BENS IMÓVEIS |  |  |  |  |
+| CRÉDITOS |  |  |  |  |
+| AÇÕES |  |  |  |  |
+| TOTAL |  |  |  |  |
+| Local e data |  |  |  |  |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>CONSELHO REGIONAL DE ADMINISTRAÇÃO D_</p></td></tr><tr><td><p>PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20_</p></td></tr><tr><td><p>DEMONSTRATIVO ANALÍTICO DE RESTOS A PAGAR</p></td></tr><tr><td><p>DÍVIDAS E ÔNUS REAIS</p></td></tr><tr><td><p>ITENS</p></td><td><p>NF. Nº</p></td><td><p>DATA</p></td><td><p>NOME DO CREDOR</p></td><td><p>VALOR</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| CONSELHO REGIONAL DE ADMINISTRAÇÃO D\_ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20\_ |  |  |  |  |
+| DEMONSTRATIVO ANALÍTICO DE RESTOS A PAGAR |  |  |  |  |
+| DÍVIDAS E ÔNUS REAIS |  |  |  |  |
+| ITENS | NF. Nº | DATA | NOME DO CREDOR | VALOR |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>CONSELHO REGIONAL DE ADMINISTRAÇÃO D_</p></td></tr><tr><td><p>PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20_</p></td></tr><tr><td><p></p></td></tr><tr><td><p>D E C L A R A Ç Ã O</p></td></tr><tr><td><p></p></td></tr><tr><td><p>De acordo com o Art. 2º,parágrafo 7º, alínea "a" da Lei nº 8.730/93, regulamentado pelo inciso VIII do Art. 24 da Instrução Normativa nº 04, de 24 de dezembro de 1996, da Secretaria Federal de Controle, publicada no Diário Oficial da União nº 251, de 27 de dezembro de 1996, DECLARO, que os Agentes Responsáveis, os Membros da Diretoria Executiva e do Plenário, bem como o Encarregado do Setor Financeiro, deste Conselho</p></td></tr><tr><td><p>, estão em dia com a exigência de apresentação da declaraÇÃO de Rendimentos e de Bens, estando as mesmas arquivadas neste Regional,conforme exigências do Art. 4º da referida lei.</p><p>DECLARO ainda, que os mesmos se encontram em dia com o pagamento das anuidades devidas a este Conselho Regional.</p></td></tr><tr><td><p>Local e data:</p></td></tr><tr><td><p></p><p>Setor de Recursos Humanos</p></td></tr></table>
+CONSELHO REGIONAL DE ADMINISTRAÇÃO D\_
+
+PRESTAÇÃO DE CONTAS DO EXERCÍCIO DE 20\_
+
+D E C L A R A Ç Ã O
+
+De acordo com o Art. 2º,parágrafo 7º, alínea "a" da Lei nº 8.730/93, regulamentado pelo inciso VIII do Art. 24 da Instrução Normativa nº 04, de 24 de dezembro de 1996, da Secretaria Federal de Controle, publicada no Diário Oficial da União nº 251, de 27 de dezembro de 1996, DECLARO, que os Agentes Responsáveis, os Membros da Diretoria Executiva e do Plenário, bem como o Encarregado do Setor Financeiro, deste Conselho
+
+, estão em dia com a exigência de apresentação da declaraÇÃO de Rendimentos e de Bens, estando as mesmas arquivadas neste Regional,conforme exigências do Art. 4º da referida lei.
+
+DECLARO ainda, que os mesmos se encontram em dia com o pagamento das anuidades devidas a este Conselho Regional.
+
+Local e data:
+
+Setor de Recursos Humanos
 
 ## ANEXO V — DEMONSTRATIVO DOS REGISTRADOS PF E PJ
 
-<table><tr></tr><tr><td><p>a) PESSOAS FÍSICAS</p></td></tr><tr><td><p>DADOS</p></td><td><p></p><p>TOTAIS</p><p></p></td></tr><tr><td><p></p><p>Registros Ativos ......................................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Quites ......................................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Licenciados .............................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Cancelados .............................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Transferidos ...........................</p></td><td><p></p></td></tr></table>
+| a) PESSOAS FÍSICAS |  |
+| --- | --- |
+| DADOS | TOTAIS |
+| Registros Ativos ...................................... |  |
+| Registros Quites ...................................... |  |
+| Registros Licenciados ............................. |  |
+| Registros Cancelados ............................. |  |
+| Registros Transferidos ........................... |  |
 
-<table><tr></tr><tr><td><p>B) PESSOAS JURÍDICAS</p></td></tr><tr><td><p>DADOS</p></td><td><p></p><p>TOTAIS</p><p></p></td></tr><tr><td><p>Registros Ativos ......................................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Quites ......................................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Cancelados .............................</p></td><td><p></p></td></tr><tr><td><p></p><p>Registros Transferidos ...........................</p></td><td><p></p></td></tr></table>
+| B) PESSOAS JURÍDICAS |  |
+| --- | --- |
+| DADOS | TOTAIS |
+| Registros Ativos ...................................... |  |
+| Registros Quites ...................................... |  |
+| Registros Cancelados ............................. |  |
+| Registros Transferidos ........................... |  |
 
 ## ANEXO VI — DEMONSTRATIVO DAS AÇÕES DE FISCALIZAÇÃO
 
-<table><tr></tr><tr><td><p>DADOS</p></td><td><p>TOTAIS</p></td></tr><tr><td><p>1. Ofícios expedidos pelo Setor de Fiscalização, solicitando documentos para análise .................................................................</p></td><td><p></p></td></tr><tr><td><p>2. Intimações expedidas para Pessoa Jurídica ....................................</p></td><td><p></p></td></tr><tr><td><p>3. Intimações expedidas para Pessoa Física .......................................</p></td><td><p></p></td></tr><tr><td><p>4. Processos de Fiscalização de PJ em andamento, objetivando o registro de empresas .....................................................................</p></td><td><p></p></td></tr><tr><td><p>5. Processos de Fiscalização de PJ em andamento, objetivando coibir o exercício ilegal da Profissão de Administrador pelos seus funcionários (conivência).....................................................</p></td><td><p></p></td></tr><tr><td><p>6. Processos de Fiscalização de PF (exercício ilegal da Profissão, em andamento) ................................................................................</p></td><td><p></p></td></tr><tr><td><p>7. Processos de Fiscalização de PJ julgados pelo Plenário do CRA ...</p></td><td><p></p></td></tr><tr><td><p>8. Processos de Fiscalização de PF julgados pelo Plenário do CRA ..</p></td><td><p></p></td></tr><tr><td><p>9. Processos de Fiscalização de PJ encaminhados ao CFA em grau de recurso ........................................................................................</p></td><td><p></p></td></tr><tr><td><p>10. Processos de Fiscalização de PF encaminhados ao CFA em grau de recurso ........................................................................................</p></td><td><p></p></td></tr></table>
+| DADOS | TOTAIS |
+| --- | --- |
+| 1. Ofícios expedidos pelo Setor de Fiscalização, solicitando documentos para análise ................................................................. |  |
+| 2. Intimações expedidas para Pessoa Jurídica .................................... |  |
+| 3. Intimações expedidas para Pessoa Física ....................................... |  |
+| 4. Processos de Fiscalização de PJ em andamento, objetivando o registro de empresas ..................................................................... |  |
+| 5. Processos de Fiscalização de PJ em andamento, objetivando coibir o exercício ilegal da Profissão de Administrador pelos seus funcionários (conivência)..................................................... |  |
+| 6. Processos de Fiscalização de PF (exercício ilegal da Profissão, em andamento) ................................................................................ |  |
+| 7. Processos de Fiscalização de PJ julgados pelo Plenário do CRA ... |  |
+| 8. Processos de Fiscalização de PF julgados pelo Plenário do CRA .. |  |
+| 9. Processos de Fiscalização de PJ encaminhados ao CFA em grau de recurso ........................................................................................ |  |
+| 10. Processos de Fiscalização de PF encaminhados ao CFA em grau de recurso ........................................................................................ |  |

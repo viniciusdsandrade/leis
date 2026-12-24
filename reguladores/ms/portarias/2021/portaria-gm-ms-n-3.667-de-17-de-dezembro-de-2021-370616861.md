@@ -49,4 +49,6 @@ MARCELO ANTONIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>530010</p></td>      <td rowspan="1" colspan="1"><p>BRASILIA</p></td>      <td rowspan="1" colspan="1"><p>HRT HOSPITAL REGIONAL DE TAGUATINGA</p></td>      <td rowspan="1" colspan="1"><p>0010499</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>14.15 - CASA DA GESTANTE, BEBE E PUERPERA</p></td>      <td rowspan="1" colspan="1"><p>720.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530010 | BRASILIA | HRT HOSPITAL REGIONAL DE TAGUATINGA | 0010499 | ESTADUAL | 14.15 - CASA DA GESTANTE, BEBE E PUERPERA | 720.000,00 |

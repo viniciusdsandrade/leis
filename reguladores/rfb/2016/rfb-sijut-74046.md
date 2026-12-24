@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/74046/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/74046/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "74046"
-sha256_texto: "3d6fa14d13166fc1488e62cb60b8088ee456abc12b1770121a19e6caa706a507"
+sha256_texto: "25d9a4680dfd0e17c3933474b55fa4372ffc8511519efb9f4b3f830bc7904aba"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 2, de 19 de maio de 2016
@@ -43,4 +43,6 @@ Relação dos CPF das pessoas físicas excluídas
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>036.445.088-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>055.802.918-33</p>  		</td>  	</tr>  </table>
+036.445.088-60
+
+055.802.918-33

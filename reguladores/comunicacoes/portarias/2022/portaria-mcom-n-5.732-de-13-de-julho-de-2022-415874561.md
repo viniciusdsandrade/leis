@@ -31,4 +31,8 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>IRECÊ (Gabriel)</p></td>      <td rowspan="1" colspan="1"><p>31 (trinta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07560</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>PORTO SEGURO (Seguro)</p></td>      <td rowspan="1" colspan="1"><p>31 (trinta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11512</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>TEIXEIRA DE FREITAS (Freitas)</p></td>      <td rowspan="1" colspan="1"><p>31 (trinta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R13418</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| BA | IRECÊ (Gabriel) | 31 (trinta e um) | Primário | SEQ-R07560 |
+| BA | PORTO SEGURO (Seguro) | 31 (trinta e um) | Primário | SEQ-R11512 |
+| BA | TEIXEIRA DE FREITAS (Freitas) | 31 (trinta e um) | Primário | SEQ-R13418 |

@@ -29,7 +29,27 @@ Diretor Substituto
 
 ANEXO - Relatório de Divulgação de Resultados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>DIRETORIA: Diretoria de Desenvolvimento Setorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO DO TELETRABALHO:</p></td>      <td rowspan="1" colspan="3"><p>01/01/2021 A 31/03/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p><p>ADMINISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2019</p></td>      <td rowspan="1" colspan="1"><p>COAEP/GEEIQ</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>129%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02/2019</p></td>      <td rowspan="1" colspan="1"><p>COIME/GEEIQ</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>128%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03/2019</p></td>      <td rowspan="1" colspan="1"><p>COAEO/GEEIQ</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>133%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2018</p></td>      <td rowspan="1" colspan="1"><p>COAIM/GEIRS</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>109%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2018</p></td>      <td rowspan="1" colspan="1"><p>COARE/GEIRS</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>103%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2018</p></td>      <td rowspan="1" colspan="1"><p>COGED/GEIRS</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>102%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2018</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEOS</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>102%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2019</p></td>      <td rowspan="1" colspan="1"><p>COEAD/GEIRS</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>102%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2018</p></td>      <td rowspan="1" colspan="1"><p>COREP/GASNT</p></td>      <td rowspan="1" colspan="1"><p>2*</p></td>      <td rowspan="1" colspan="1"><p>128%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02/2018</p></td>      <td rowspan="1" colspan="1"><p>COCTT/GASNT</p></td>      <td rowspan="1" colspan="1"><p>1**</p></td>      <td rowspan="1" colspan="1"><p>104%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/2019</p></td>      <td rowspan="1" colspan="1"><p>ASSNT/DIRAD-DIDES</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>105%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03/2019</p></td>      <td rowspan="1" colspan="1"><p>CODAD/GEPIN</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>126%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05/2019</p></td>      <td rowspan="1" colspan="1"><p>GEPIN</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>116%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03/2019</p></td>      <td rowspan="1" colspan="1"><p>COEST/GEPIN</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>112%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04/2019</p></td>      <td rowspan="1" colspan="1"><p>COINE/GEPIN</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>112%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">DIRETORIA: Diretoria de Desenvolvimento Setorial</td></tr>
+<tr><td>PERÍODO DO TELETRABALHO:</td><td colspan="3">01/01/2021 A 31/03/2021</td></tr>
+<tr><td>Nº DO PLANO DE TRABALHO</td><td>UNIDADE<br>ADMINISTRATIVA</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO</td></tr>
+<tr><td>01/2019</td><td>COAEP/GEEIQ</td><td>4</td><td>129%</td></tr>
+<tr><td>02/2019</td><td>COIME/GEEIQ</td><td>3</td><td>128%</td></tr>
+<tr><td>03/2019</td><td>COAEO/GEEIQ</td><td>1</td><td>133%</td></tr>
+<tr><td>01/2018</td><td>COAIM/GEIRS</td><td>9</td><td>109%</td></tr>
+<tr><td>01/2018</td><td>COARE/GEIRS</td><td>2</td><td>103%</td></tr>
+<tr><td>01/2018</td><td>COGED/GEIRS</td><td>2</td><td>102%</td></tr>
+<tr><td>01/2018</td><td>NÚCLEOS</td><td>23</td><td>102%</td></tr>
+<tr><td>01/2019</td><td>COEAD/GEIRS</td><td>4</td><td>102%</td></tr>
+<tr><td>01/2018</td><td>COREP/GASNT</td><td>2*</td><td>128%</td></tr>
+<tr><td>02/2018</td><td>COCTT/GASNT</td><td>1**</td><td>104%</td></tr>
+<tr><td>01/2019</td><td>ASSNT/DIRAD-DIDES</td><td>1</td><td>105%</td></tr>
+<tr><td>03/2019</td><td>CODAD/GEPIN</td><td>1</td><td>126%</td></tr>
+<tr><td>05/2019</td><td>GEPIN</td><td>1</td><td>116%</td></tr>
+<tr><td>03/2019</td><td>COEST/GEPIN</td><td>2</td><td>112%</td></tr>
+<tr><td>04/2019</td><td>COINE/GEPIN</td><td>3</td><td>112%</td></tr>
+</table>
 
 \*1(um) servidor em licença capacitação e férias em janeiro e fevereiro não teve produtividade computada.
 

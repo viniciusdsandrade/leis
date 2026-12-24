@@ -33,8 +33,21 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>Fistel: 08008001500 Canal: 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>Fistel: 50416256708 Canal: 226</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>VTV COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>KAMENDES EQUIPAMENTOS DE SEGURANÇA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA DE TELEVISÃO RIO URU LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>Fistel: 08008001500 Canal: 232 | HABILITADA |
+| 2° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>Fistel: 50416256708 Canal: 226 | HABILITADA |
+| 4° LUGAR | VTV COMUNICAÇÃO LTDA. | HABILITADA |
+| 5° LUGAR | KAMENDES EQUIPAMENTOS DE SEGURANÇA LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | SISTEMA DE TELEVISÃO RIO URU LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | RÁDIO CURIMÃ LTDA. | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 77/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.012862/2020-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e SISTEMA DE TELEVISÃO RIO URU LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 77/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.012862/2020-14 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e SISTEMA DE TELEVISÃO RIO URU LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

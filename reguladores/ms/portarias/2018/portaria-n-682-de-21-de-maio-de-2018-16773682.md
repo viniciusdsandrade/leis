@@ -35,7 +35,9 @@ FÍGADO: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 09 PR 05</p></td></tr><tr><td><p>II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.</p></td></tr></table>
+I - Nº do SNT 1 02 09 PR 05
+
+II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 298/SAS/MS, de 07 de fevereiro de 2017, publicada no Diário Oficial da União nº 29, de 09 de fevereiro de 2017, Seção 1, páginas 50 e 51, o membro a seguir:
 
@@ -43,7 +45,9 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 31 00 PR 08</p></td></tr><tr><td><p>II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.</p></td></tr></table>
+I - Nº do SNT 1 31 00 PR 08
+
+II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 213/SAS/MS, de 16 de fevereiro de 2018, publicada no Diário Oficial da União nº 35, de 21 de fevereiro de 2018, Seção 1, página 35, o membro a seguir:
 
@@ -51,7 +55,9 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 32 03 PR 07</p></td></tr><tr><td><p>II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.</p></td></tr></table>
+I - Nº do SNT 1 32 03 PR 07
+
+II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 212/SAS/MS, de 16 de fevereiro de 2018, publicada no Diário Oficial da União nº 35, de 21 de fevereiro de 2018, Seção 1, página 35, o membro a seguir:
 
@@ -59,7 +65,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 03 PR 09</p></td></tr><tr><td><p>II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.</p></td></tr></table>
+I - Nº do SNT 1 01 03 PR 09
+
+II - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1469/SAS/MS, de 08 de setembro de 2017, publicada no Diário Oficial da União nº 178, de 15 de setembro de 2017, Seção 1, página 71, o membro a seguir:
 
@@ -67,7 +75,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 10 RN 01</p><p>II - membro: Gladson da Silva Braz, oftalmologista, CRM 6833.</p></td></tr></table>
+I - Nº do SNT 1 11 10 RN 01
+
+II - membro: Gladson da Silva Braz, oftalmologista, CRM 6833.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pela Portaria nº 561/SAS/MS, de 21 de março de 2017, publicada no Diário Oficial da União nº 57, de 23 de março 2017, Seção 1, páginas 46 e 47, o membro a seguir:
 
@@ -75,7 +85,9 @@ RIM: 24.08
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 17 CE 03</p></td></tr><tr><td><p>II - membro: José Anastácio Dias Neto, cirurgião geral/urologista, CRM 6926.</p></td></tr></table>
+I - Nº do SNT 1 01 17 CE 03
+
+II - membro: José Anastácio Dias Neto, cirurgião geral/urologista, CRM 6926.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pela Portaria nº 625/SAS/MS, de 27 de março de 2017, publicada no Diário Oficial da União nº 62, de 30 de março 2017, Seção 1, páginas 102, o membro a seguir:
 
@@ -83,7 +95,9 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 17 PB 01</p></td></tr><tr><td><p>II - membro: Hermano de Carvalho Cavalcante, cirurgião geral/urologista, CRM 7565.</p></td></tr></table>
+I - Nº do SNT 1 01 17 PB 01
+
+II - membro: Hermano de Carvalho Cavalcante, cirurgião geral/urologista, CRM 7565.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

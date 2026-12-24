@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40132/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40132/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40132"
-sha256_texto: "e7cc8be20882f459d939363aad8b6649c68b42643d76418d3f131ee6bb0584cf"
+sha256_texto: "81190ee0c00568769884afeb3d40598a97cf5163c8960c024cd121f226ddde31"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 19, de 12 de março de 2013
@@ -33,4 +33,22 @@ ANEXO ÚNICO
 
 Relação das Instituições Financeiras Integrantes do Débito Automático em Conta de Prestações de Parcelamento Previdenciário
 
-<table>   <tr>    <td>    <p>Banco do Brasil S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Santander (Brasil)    S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco do Estado do Rio    Grande do Sul S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco do Estado de Sergipe    S/A </p>    </td>   </tr>   <tr>    <td>    <p>Caixa Econômica Federal </p>    </td>   </tr>   <tr>    <td>    <p>Banco Bradesco S/A </p>    </td>   </tr>   <tr>    <td>    <p>Itaú Unibanco S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Mercantil do Brasil    S/A </p>    </td>   </tr>   <tr>    <td>    <p>HSBC Bank Brasil S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Cooperativo Sicredi    S/A </p>    </td>   </tr>  </table>
+Banco do Brasil S/A
+
+Banco Santander (Brasil) S/A
+
+Banco do Estado do Rio Grande do Sul S/A
+
+Banco do Estado de Sergipe S/A
+
+Caixa Econômica Federal
+
+Banco Bradesco S/A
+
+Itaú Unibanco S/A
+
+Banco Mercantil do Brasil S/A
+
+HSBC Bank Brasil S/A
+
+Banco Cooperativo Sicredi S/A

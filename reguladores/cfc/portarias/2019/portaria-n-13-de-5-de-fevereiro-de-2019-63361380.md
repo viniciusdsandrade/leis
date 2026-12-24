@@ -35,7 +35,23 @@ Rresolve:
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>797.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>687.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>647.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>647.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>472.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>87.500,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>87.500,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>TRIBUTOS</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>110.000,00</p></td></tr><tr><td><p>6.3.2.2</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>110.000,00</p></td></tr><tr><td><p>6.3.2.2.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>110.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>110.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>797.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 797.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 687.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 647.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 647.000,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 472.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 87.500,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 87.500,00 |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUTIVAS | 40.000,00 |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS | 40.000,00 |
+| 6.3.1.6.01.01 | TRIBUTOS | 40.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 110.000,00 |
+| 6.3.2.2 | EMPRÉSTIMOS CONCEDIDOS | 110.000,00 |
+| 6.3.2.2.01 | EMPRÉSTIMOS CONCEDIDOS | 110.000,00 |
+| 6.3.2.2.01.01 | EMPRÉSTIMOS CONCEDIDOS | 110.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 797.000,00 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
@@ -43,7 +59,21 @@ ANULAÇÃO
 
 24
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>797.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>247.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>217.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>217.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>217.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>550.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>550.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>550.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>550.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>797.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 797.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 247.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 30.000,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 30.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 30.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 217.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 217.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 217.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 550.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 550.000,00 |
+| 6.3.2.1.03 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 550.000,00 |
+| 6.3.2.1.03.01 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 550.000,00 |
+| TOTAL DAS ANULAÇÕES | 797.000,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

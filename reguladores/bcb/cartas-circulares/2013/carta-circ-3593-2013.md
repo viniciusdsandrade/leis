@@ -24,7 +24,15 @@ R E S O L V E :
 
 **Art. 1º** O cálculo dos percentuais de cada componente do fluxo das operações, de que trata o art. 1º da Resolução nº 4.197, de 15 de março de 2013, deve ser efetuado considerando o valor total devido no ato da contratação, conforme o exemplo a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					<strong>Exemplo</strong></p> 			</td> 			<td> 				<p> 					<strong>R$</strong></p> 			</td> 			<td> 				<p> 					<strong>%</strong></p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					a)   valor total devido do empréstimo ou financiamento ou arrendamento mercantil financeiro no ato da contratação:</p> 			</td> 			<td> 				<p> 					1.080,00</p> 			</td> 			<td> 				<p> 					-</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					b)   valor liberado ao cliente ou vendedor:</p> 			</td> 			<td> 				<p> 					1.000,00</p> 			</td> 			<td> 				<p> 					92,6%  (b/a)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					c)   despesas vinculadas à concessão do crédito:</p> 			</td> 			<td> 				<p> 					80,00</p> 			</td> 			<td> 				<p> 					7,4%  (c/a)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					      c&lt;sub&gt;1&lt;/sub&gt;)  tarifas (especificar), quando houver:</p> 			</td> 			<td> 				<p> 					30,00</p> 			</td> 			<td> 				<p> 					2,8%  (c&lt;sub&gt;1&lt;/sub&gt;/a)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					      c&lt;sub&gt;2&lt;/sub&gt;)  tributos (especificar), quando houver:</p> 			</td> 			<td> 				<p> 					10,00</p> 			</td> 			<td> 				<p> 					0,9%  (c&lt;sub&gt;2&lt;/sub&gt;/a)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					      c&lt;sub&gt;3&lt;/sub&gt;)  seguro (especificar), quando houver:</p> 			</td> 			<td> 				<p> 					-</p> 			</td> 			<td> 				<p> 					- (c&lt;sub&gt;3&lt;/sub&gt;/a)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					      c&lt;sub&gt;4&lt;/sub&gt;)  outros (especificar), quando houver:</p> 			</td> 			<td> 				<p> 					40,00</p> 			</td> 			<td> 				<p> 					3,7% (c&lt;sub&gt;4&lt;/sub&gt;/a)</p> 			</td> 		</tr> 	</tbody> </table>
+| **Exemplo** | **R$** | **%** |
+| --- | --- | --- |
+| a) valor total devido do empréstimo ou financiamento ou arrendamento mercantil financeiro no ato da contratação: | 1.080,00 | - |
+| b) valor liberado ao cliente ou vendedor: | 1.000,00 | 92,6% (b/a) |
+| c) despesas vinculadas à concessão do crédito: | 80,00 | 7,4% (c/a) |
+| c&lt;sub&gt;1&lt;/sub&gt;) tarifas (especificar), quando houver: | 30,00 | 2,8% (c&lt;sub&gt;1&lt;/sub&gt;/a) |
+| c&lt;sub&gt;2&lt;/sub&gt;) tributos (especificar), quando houver: | 10,00 | 0,9% (c&lt;sub&gt;2&lt;/sub&gt;/a) |
+| c&lt;sub&gt;3&lt;/sub&gt;) seguro (especificar), quando houver: | - | - (c&lt;sub&gt;3&lt;/sub&gt;/a) |
+| c&lt;sub&gt;4&lt;/sub&gt;) outros (especificar), quando houver: | 40,00 | 3,7% (c&lt;sub&gt;4&lt;/sub&gt;/a) |
 
 **Art. 2º** Esta Carta Circular entra em vigor na data de sua publicação.
 

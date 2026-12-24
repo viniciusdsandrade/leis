@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63610/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63610/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63610"
-sha256_texto: "594df3d13fb60e7b49ed814b9ce5842434944fb67450c84200534cfb5cc37c6b"
+sha256_texto: "1fe5a20e3b736fd5c9c45250b060ed908225a85181b16dd81a4b61312e8b54ec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 11, de 27 de abril de 2015
@@ -25,6 +25,8 @@ A CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT - DE PONTA
 
 Artigo único. Declarar inapta a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo sido comprovada a sua não localização no endereço informado ao CNPJ, apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			TABAPAR LTDA ME</p>  		</td>  		<td>  			<p>11.253.435/0001-64  			  			</p>  		</td>  		<td>  			<p>10940.720326/2015-85</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| COMÉRCIO TABAPAR LTDA ME | 11.253.435/0001-64 | 10940.720326/2015-85 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

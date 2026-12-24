@@ -37,10 +37,15 @@ Diretor-Presidente
 
 PARTE DA ESPÉCIE VEGETAL INCLUÍDA NA LISTA DAS PARTES DE ESPÉCIES VEGETAIS AUTORIZADAS PARA O PREPARO DE CHÁS DO ANEXO I DA INSTRUÇÃO NORMATIVA - IN Nº 159, DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME COMUM DA ESPÉCIE VEGETAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PARTES DO VEGETAL AUTORIZADA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME CIENTÍFICO DA ESPÉCIE VEGETAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>REQUISITOS COMPLEMENTARES</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guayusa</p></td>      <td rowspan="1" colspan="1"><p>folhas</p></td>      <td rowspan="1" colspan="1"><p><strong>Ilex guayusa</strong></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| **NOME COMUM DA ESPÉCIE VEGETAL** | **PARTES DO VEGETAL AUTORIZADA** | **NOME CIENTÍFICO DA ESPÉCIE VEGETAL** | **REQUISITOS COMPLEMENTARES** |
+| --- | --- | --- | --- |
+| Guayusa | folhas | **Ilex guayusa** |  |
 
 ## ANEXO II
 
 ALTERAÇÕES NO BOLDO E NA ESTÉVIA NA LISTA DAS PARTES DE ESPÉCIES VEGETAIS AUTORIZADAS PARA O PREPARO DE CHÁS DO ANEXO I DA INSTRUÇÃO NORMATIVA - IN Nº 159, DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME COMUM DA ESPÉCIE VEGETAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PARTES DO VEGETAL AUTORIZADA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME CIENTÍFICO DA ESPÉCIE VEGETAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>REQUISITOS COMPLEMENTARES</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boldo</p></td>      <td rowspan="1" colspan="1"><p>folhas</p></td>      <td rowspan="1" colspan="1"><p><strong>Peumus boldus</strong>Molina</p></td>      <td rowspan="1" colspan="1"><p>O rótulo do produto contendo essa espécie deve conter as seguintes informações em destaque e negrito: "Portadores de enfermidades hepáticas ou renais devem consultar o médico antes de consumir o produto" e "Não consumir de forma contínua por mais de quatro semanas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estévia</p></td>      <td rowspan="1" colspan="1"><p>folhas</p></td>      <td rowspan="1" colspan="1"><p><strong>Stevia rebaudiana</strong>Bert</p></td>      <td rowspan="1" colspan="1"><p>Essa espécie somente pode ser usada de forma complementar às demais espécies vegetais autorizadas.</p></td>     </tr>    </tbody>   </table>
+| **NOME COMUM DA ESPÉCIE VEGETAL** | **PARTES DO VEGETAL AUTORIZADA** | **NOME CIENTÍFICO DA ESPÉCIE VEGETAL** | **REQUISITOS COMPLEMENTARES** |
+| --- | --- | --- | --- |
+| Boldo | folhas | **Peumus boldus**Molina | O rótulo do produto contendo essa espécie deve conter as seguintes informações em destaque e negrito: "Portadores de enfermidades hepáticas ou renais devem consultar o médico antes de consumir o produto" e "Não consumir de forma contínua por mais de quatro semanas. |
+| Estévia | folhas | **Stevia rebaudiana**Bert | Essa espécie somente pode ser usada de forma complementar às demais espécies vegetais autorizadas. |

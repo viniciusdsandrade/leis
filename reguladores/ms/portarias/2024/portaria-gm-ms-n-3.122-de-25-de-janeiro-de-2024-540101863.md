@@ -45,4 +45,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316720</p></td>      <td rowspan="1" colspan="1"><p>SETE LAGOAS</p></td>      <td rowspan="1" colspan="1"><p>2206528</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL NOSSA SENHORA DAS GRACAS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>24.120.394,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>GESTÃO MUNICIPAL DE SETE LAGOAS/MG</p></td>      <td rowspan="1" colspan="1"><p>10.089.127,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>34.209.522,29</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICIPIO</td><td>CNES</td><td>ESTABELECIMENTO</td><td>GESTÃO</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>MG</td><td>316720</td><td>SETE LAGOAS</td><td>2206528</td><td>HOSPITAL NOSSA SENHORA DAS GRACAS</td><td>MUNICIPAL</td><td>24.120.394,51</td></tr>
+<tr><td colspan="6">GESTÃO MUNICIPAL DE SETE LAGOAS/MG</td><td>10.089.127,78</td></tr>
+<tr><td colspan="6">TOTAL</td><td>34.209.522,29</td></tr>
+</table>

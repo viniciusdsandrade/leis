@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52079/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52079/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52079"
-sha256_texto: "5475396e6e3fc31b6a884821324bc62a23ec73040a63f541c10bbee907f06697"
+sha256_texto: "ef72e6f717d2c74b0b4391f15baf0adb610422ed08e0f46f97c6687414125043"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 13, de 30 de abril de 2014
@@ -25,11 +25,19 @@ O INSPETOR – CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das 
 
 **Art. 1º** Cancelado o Registro de Ajudante de Despachante Aduaneiro das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO:</p>    </td>    <td>    <p>NOME:</p>    </td>    <td>    <p>CPF:</p>    </td>   </tr>   <tr>    <td>    <p>6A/00.1205</p>    </td>    <td>    <p>DILMAR LANA DE LIMA</p>    </td>    <td>    <p>716.929.756-68</p>    </td>   </tr>   <tr>    <td>    <p>6A/00.0755</p>    </td>    <td>    <p>FREDERICH LEVI PEREIRA</p>    </td>    <td>    <p>054.859.936-05</p>    </td>   </tr>   <tr>    <td>    <p>6A/00.1212</p>    </td>    <td>    <p>MARGARETE LANA DE LIMA BARCELOS</p>    </td>    <td>    <p>469.252.016-72</p>    </td>   </tr>  </table>
+| Nº REGISTRO: | NOME: | CPF: |
+| --- | --- | --- |
+| 6A/00.1205 | DILMAR LANA DE LIMA | 716.929.756-68 |
+| 6A/00.0755 | FREDERICH LEVI PEREIRA | 054.859.936-05 |
+| 6A/00.1212 | MARGARETE LANA DE LIMA BARCELOS | 469.252.016-72 |
 
 **Art. 2º** Incluídas no Registro de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME:</p>    </td>    <td>    <p>CPF/Nº REGISTRO:</p>    </td>    <td>    <p>PROCESSO:</p>    </td>   </tr>   <tr>    <td>    <p>DILMAR LANA DE LIMA</p>    </td>    <td>    <p>716.929.756-68</p>    </td>    <td>    <p>10680.721.387/2014-97</p>    </td>   </tr>   <tr>    <td>    <p>FREDERICH LEVI PEREIRA</p>    </td>    <td>    <p>054.859.936-05</p>    </td>    <td>    <p>13609.720.565/2014-13</p>    </td>   </tr>   <tr>    <td>    <p>MARGARETE LANA DE LIMA BARCELOS</p>    </td>    <td>    <p>469.252.016-72</p>    </td>    <td>    <p>10680.721.386/2014-42</p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | PROCESSO: |
+| --- | --- | --- |
+| DILMAR LANA DE LIMA | 716.929.756-68 | 10680.721.387/2014-97 |
+| FREDERICH LEVI PEREIRA | 054.859.936-05 | 13609.720.565/2014-13 |
+| MARGARETE LANA DE LIMA BARCELOS | 469.252.016-72 | 10680.721.386/2014-42 |
 
 **Art. 3º** Os interessados relacionados no art. 2º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

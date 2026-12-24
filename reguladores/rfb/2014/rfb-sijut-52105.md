@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52105/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52105/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52105"
-sha256_texto: "35bacce685d4c2ba8b357b288746de88a2231ad4e7a4d309fefabd697c38c165"
+sha256_texto: "ba502ab88e9ed862773174fe82f5b82f00eda7bea67e0b0caa29b13b40a19d47"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 72, de 17 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>RII CONSTRUTORA LTDA.</p>    </td>    <td>    <p>52.642.436/0001-88</p>    </td>    <td>    <p>19515.723105/2013-91</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| RII CONSTRUTORA LTDA. | 52.642.436/0001-88 | 19515.723105/2013-91 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 11, de 18 de fevereiro de 2014, publicado no DOU nº 38, de 24 de fevereiro de 2014, pág. 104, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

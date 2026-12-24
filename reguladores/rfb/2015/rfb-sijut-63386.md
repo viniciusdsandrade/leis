@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63386/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63386/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63386"
-sha256_texto: "bd4e8f02365fe04c06289c43da962f6aedda28a1caae3e4e61116c0b782606f3"
+sha256_texto: "fdab1865cc955f3379c26742ba725b9947672309903c74d89531bc83b9d7beeb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 3, de 17 de abril de 2015
@@ -27,13 +27,20 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>Descrição  				do produto</p>  			</td>  			<td>  				<p>Código  				TIPI</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Sabões;  				produtos e preparações orgânicos tensoativos  				utilizados como sabão, em barras, pães, pedaços  				ou figuras moldadas, mesmo que contenham sabão; produtos e  				preparações orgânicos tensoativos para  				lavagem da pele, em forma de líquido ou de creme,  				acondicionados para venda a retalho, mesmo que contenham sabão;  				papel, pastas (ouates), feltros e falsos tecidos, impregnados,  				revestidos ou recobertos de sabão ou de detergentes.</p>  			</td>  			<td rowspan="3">  				<p>3401.20.90</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>-Sabões  				sob outras formas   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Outros</p>  			</td>  		</tr>  	</tbody>  </table>
+<table>
+<tr><td>Descrição do produto</td><td>Código TIPI</td></tr>
+<tr><td>Sabões; produtos e preparações orgânicos tensoativos utilizados como sabão, em barras, pães, pedaços ou figuras moldadas, mesmo que contenham sabão; produtos e preparações orgânicos tensoativos para lavagem da pele, em forma de líquido ou de creme, acondicionados para venda a retalho, mesmo que contenham sabão; papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes.</td><td rowspan="3">3401.20.90</td></tr>
+<tr><td>-Sabões sob outras formas</td></tr>
+<tr><td>Outros</td></tr>
+</table>
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabão.  			Ex 01 – Sabão</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabão. Ex 01 – Sabão | Industrialização | 3401.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

@@ -27,40 +27,61 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Primak &amp; Campos Ltda</p> <p>Rua Frei Caneca, 1713, Santana</p> <p>Guarapuava/PR</p> <p>CEP: 85.070-170</p> </td> <td> <p>02.383.417/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0172020</p> <p>Nome: PITAGORAS PAF-ECF</p> <p>Versão: 5.0</p> <p>Código MD5: d38217e9ef08ff0fbbd06f6a9e5f57b7</p> <p>Data do término da análise: 10/08/2020</p> </td> </tr><tr><td> <p>Megasul Informática Ltda</p> <p>Rua Itaiópolis, 6, Itoupava Seca</p> <p>Blumenau/SC</p> <p>CEP: 89.030-016</p> </td> <td> <p>80.967.805/0001-48</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0202020</p> <p>Nome: SPDV</p> <p>Versão: 2.20.8.1</p> <p>Código MD5: 28b512d849c58e742a2dd8374b8775d8</p> <p>Data do término da análise: 19/08/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Primak &amp; Campos Ltda<br>Rua Frei Caneca, 1713, Santana<br>Guarapuava/PR<br>CEP: 85.070-170 | 02.383.417/0001-06 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0172020<br>Nome: PITAGORAS PAF-ECF<br>Versão: 5.0<br>Código MD5: d38217e9ef08ff0fbbd06f6a9e5f57b7<br>Data do término da análise: 10/08/2020 |
+| Megasul Informática Ltda<br>Rua Itaiópolis, 6, Itoupava Seca<br>Blumenau/SC<br>CEP: 89.030-016 | 80.967.805/0001-48 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0202020<br>Nome: SPDV<br>Versão: 2.20.8.1<br>Código MD5: 28b512d849c58e742a2dd8374b8775d8<br>Data do término da análise: 19/08/2020 |
 
 b) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Ideall Desenvolvimento de Software Ltda</p> <p>Rua Governador Jorge Lacerda, 667, Inss</p> <p>Braço do Norte/SC</p> <p>CEP: 88.750-000</p> </td> <td> <p>17.961.567/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0282020</p> <p>Nome: IDEALL PAF</p> <p>Versão: 3.07</p> <p>Código MD5: 4381b5ab1552ea6853f64757b5cfada2 eq015.VD7</p> <p>Data do término da análise: 25/08/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ideall Desenvolvimento de Software Ltda<br>Rua Governador Jorge Lacerda, 667, Inss<br>Braço do Norte/SC<br>CEP: 88.750-000 | 17.961.567/0001-27 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0282020<br>Nome: IDEALL PAF<br>Versão: 3.07<br>Código MD5: 4381b5ab1552ea6853f64757b5cfada2 eq015.VD7<br>Data do término da análise: 25/08/2020 |
 
 c) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ASP Desenvolvimento de Softwares Ltda</p> <p>Rua Frei Rogério, 3020, Sala 02, Centro</p> <p>Lages/SC</p> <p>CEP: 88.502-199</p> </td> <td> <p>07.507.463/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3592020</p> <p>Nome: ASPPAF</p> <p>Versão: ASP2020</p> <p>Código MD5: 0756197E426823F39EF4AA20F8E5433C</p> <p>Data do término da análise: 28/08/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ASP Desenvolvimento de Softwares Ltda<br>Rua Frei Rogério, 3020, Sala 02, Centro<br>Lages/SC<br>CEP: 88.502-199 | 07.507.463/0001-93 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3592020<br>Nome: ASPPAF<br>Versão: ASP2020<br>Código MD5: 0756197E426823F39EF4AA20F8E5433C<br>Data do término da análise: 28/08/2020 |
 
 d) Faculdade de Ciências Sociais Aplicadas - FACISA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alpha Sistemas do Brasil Ltda ME.</p> <p>Rua Frederico Todt, 475, Amizades</p> <p>Jaraguá do Sul/SC</p> <p>CEP: 89.255-700</p> </td> <td> <p>09.037.857/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0102020</p> <p>Nome: Alpha PDV</p> <p>Versão: 6.0</p> <p>Código MD5: 4354A1373AA09B5C654ECA0BBDBA5FAC</p> <p>*PafEcf</p> <p>Data do término da análise: 27/07/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alpha Sistemas do Brasil Ltda ME.<br>Rua Frederico Todt, 475, Amizades<br>Jaraguá do Sul/SC<br>CEP: 89.255-700 | 09.037.857/0001-50 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0102020<br>Nome: Alpha PDV<br>Versão: 6.0<br>Código MD5: 4354A1373AA09B5C654ECA0BBDBA5FAC<br>\*PafEcf<br>Data do término da análise: 27/07/2020 |
 
 e) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Arpa Sistemas de Informática Ltda</p> <p>Rua Romano Anselmo Fontana, 935, Jardim</p> <p>Concórdia/SC</p> <p>CEP: 89.703-078</p> </td> <td> <p>03.600.477/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0072020</p> <p>Nome: PDV-FISCAL</p> <p>Versão: 4.20.5.0</p> <p>Código MD5: 214a43da9e23210bdc94cb9cdf82629a</p> <p>Data do término da análise: 14/08/2020</p> </td> </tr><tr><td> <p>Iwert Ltda</p> <p>Rua Doutor Roberto Koch, 88, Edif. Km, Unidade 01, Atiradores</p> <p>Joinville/SC</p> <p>CEP: 89.203-088</p> </td> <td> <p>01.723.070/0001-30</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0092020</p> <p>Nome: MaestroPDV</p> <p>Versão: 5.0.0</p> <p>Código MD5: acc98b0ecc706122cd51dfa277523d02</p> <p>Data do término da análise: 27/08/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Arpa Sistemas de Informática Ltda<br>Rua Romano Anselmo Fontana, 935, Jardim<br>Concórdia/SC<br>CEP: 89.703-078 | 03.600.477/0001-04 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0072020<br>Nome: PDV-FISCAL<br>Versão: 4.20.5.0<br>Código MD5: 214a43da9e23210bdc94cb9cdf82629a<br>Data do término da análise: 14/08/2020 |
+| Iwert Ltda<br>Rua Doutor Roberto Koch, 88, Edif. Km, Unidade 01, Atiradores<br>Joinville/SC<br>CEP: 89.203-088 | 01.723.070/0001-30 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0092020<br>Nome: MaestroPDV<br>Versão: 5.0.0<br>Código MD5: acc98b0ecc706122cd51dfa277523d02<br>Data do término da análise: 27/08/2020 |
 
 f) Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>D&amp;M Serviço e Comércio de Softwares Ltda</p> <p>Rua Marechal Deodoro, 823, Apto 2, São Basílio Magno</p> <p>União da Vitória/PR</p> <p>CEP: 84.600-614</p> </td> <td> <p>09.452.751/0001-13</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0032020</p> <p>Nome: AgilPOS</p> <p>Versão: 2.0</p> <p>Código MD5: 8c31fdb217255691d51c96d1c04aea69</p> <p>Data do término da análise: 26/08/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| D&amp;M Serviço e Comércio de Softwares Ltda<br>Rua Marechal Deodoro, 823, Apto 2, São Basílio Magno<br>União da Vitória/PR<br>CEP: 84.600-614 | 09.452.751/0001-13 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0032020<br>Nome: AgilPOS<br>Versão: 2.0<br>Código MD5: 8c31fdb217255691d51c96d1c04aea69<br>Data do término da análise: 26/08/2020 |
 
 g) Universidade Católica Dom Bosco – UCDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Cheina Informática Ltda</p> <p>Av. Bahia, 559, Zona Um</p> <p>Cianorte/PR</p> <p>CEP: 87.200-089</p> </td> <td> <p>00.543.160/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0012020</p> <p>Nome: Cheina PDV</p> <p>Versão: 17.8.1</p> <p>Código MD5: E71155920A4414CDA97DB447F57E4E7B   </p> <p>Data do término da análise: 03/09/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cheina Informática Ltda<br>Av. Bahia, 559, Zona Um<br>Cianorte/PR<br>CEP: 87.200-089 | 00.543.160/0001-87 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0012020<br>Nome: Cheina PDV<br>Versão: 17.8.1<br>Código MD5: E71155920A4414CDA97DB447F57E4E7B<br>Data do término da análise: 03/09/2020 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Plasoft Planejamento e Desenvolvimento de Softwares Ltda</p> <p>Rua Josefina Amorim, 45, Sagrado Coração de Jesus</p> <p>Lages/SC</p> <p>CEP: 88.508-130</p> </td> <td> <p>01.179.129/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082020</p> <p>Nome: Solution PAF-ECF</p> <p>Versão: 7.0.0.0</p> <p>Código MD5: 7a2ed88dc798a1ccb92af0f56123500a</p> <p>Data do término da análise: 21/08/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Plasoft Planejamento e Desenvolvimento de Softwares Ltda<br>Rua Josefina Amorim, 45, Sagrado Coração de Jesus<br>Lages/SC<br>CEP: 88.508-130 | 01.179.129/0001-71 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082020<br>Nome: Solution PAF-ECF<br>Versão: 7.0.0.0<br>Código MD5: 7a2ed88dc798a1ccb92af0f56123500a<br>Data do término da análise: 21/08/2020 |
 
 b) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NCR Brasil Tecnologia e Serviços em Automação Ltda</p> <p>Rua Bela Cintra, 24</p> <p>São Paulo/SP</p> <p>CEP: 01.415-000</p> </td> <td> <p>32.766.379/0001-31</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0072020</p> <p>Nome: SIAC</p> <p>Versão: 13</p> <p>Código MD5: F51FFA55C15D13F422262D651FAB622A</p> <p> Data do término da análise: 18/08/2020 </p> </td> </tr><tr><td> <p>NCR Brasil Ltda</p> <p>Avenida Jornalista Roberto Marinho, 85, Conjunto 41A, Cidade Monções</p> <p>São Paulo/SP</p> <p>CEP: 04.576-010</p> </td> <td> <p>33.033.440/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0092020</p> <p>Nome: ARS – ADVANCED RETAIL SOLUTION</p> <p>Versão: 4.1.1516</p> <p>Código MD5: 15C4E49F8CD9996C2E5B46BDCA140318</p> <p> Data do término da análise: 20/08/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NCR Brasil Tecnologia e Serviços em Automação Ltda<br>Rua Bela Cintra, 24<br>São Paulo/SP<br>CEP: 01.415-000 | 32.766.379/0001-31 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0072020<br>Nome: SIAC<br>Versão: 13<br>Código MD5: F51FFA55C15D13F422262D651FAB622A<br>Data do término da análise: 18/08/2020 |
+| NCR Brasil Ltda<br>Avenida Jornalista Roberto Marinho, 85, Conjunto 41A, Cidade Monções<br>São Paulo/SP<br>CEP: 04.576-010 | 33.033.440/0001-02 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0092020<br>Nome: ARS – ADVANCED RETAIL SOLUTION<br>Versão: 4.1.1516<br>Código MD5: 15C4E49F8CD9996C2E5B46BDCA140318<br>Data do término da análise: 20/08/2020 |
 
 BRUNO PESSANHA NEGRIS

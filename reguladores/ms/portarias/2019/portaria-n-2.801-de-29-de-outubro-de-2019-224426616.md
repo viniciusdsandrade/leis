@@ -31,4 +31,7 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Tipo de Obra</p></td><td><p>Nº Proposta</p></td><td><p>Portaria de cancelamento</p></td><td><p>Data Portaria de Cancelamento</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Repassado</p></td></tr><tr><td><p>RN</p></td><td><p>JOSÉ DA PENHA</p></td><td><p>UBS - Ampliação</p></td><td><p>'24060024093648218</p></td><td><p>21</p></td><td><p>06/01/2017</p></td><td><p>125.355,00</p></td><td><p>41.656,43</p></td></tr><tr><td><p>RN</p></td><td><p>JOSÉ DA PENHA</p></td><td><p>UBS - Ampliação</p></td><td><p>'12652881000113002</p></td><td><p>21</p></td><td><p>06/01/2017</p></td><td><p>118.200,00</p></td><td><p>118.200,00</p></td></tr></table>
+| UF | Município | Tipo de Obra | Nº Proposta | Portaria de cancelamento | Data Portaria de Cancelamento | Valor da Proposta | Valor Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | JOSÉ DA PENHA | UBS - Ampliação | '24060024093648218 | 21 | 06/01/2017 | 125.355,00 | 41.656,43 |
+| RN | JOSÉ DA PENHA | UBS - Ampliação | '12652881000113002 | 21 | 06/01/2017 | 118.200,00 | 118.200,00 |

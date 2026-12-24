@@ -33,8 +33,48 @@ MARCELO PACHECO DOS GUARANYS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE Subclasse</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5510-8/01</p></td>      <td rowspan="1" colspan="1"><p>HOTÉIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5510-8/02</p></td>      <td rowspan="1" colspan="1"><p>APART HOTÉIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5590-6/01</p></td>      <td rowspan="1" colspan="1"><p>ALBERGUES, EXCETO ASSISTENCIAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5590-6/02</p></td>      <td rowspan="1" colspan="1"><p>CAMPINGS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5590-6/03</p></td>      <td rowspan="1" colspan="1"><p>PENSÕES (ALOJAMENTO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5590-6/99</p></td>      <td rowspan="1" colspan="1"><p>OUTROS ALOJAMENTOS NÃO ESPECIFICADOS ANTERIORMENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5911-1/02</p></td>      <td rowspan="1" colspan="1"><p>PRODUTORA DE FILMES PARA PUBLICIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5914-6/00</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADES DE EXIBIÇÃO CINEMATOGRÁFICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7319-0/01</p></td>      <td rowspan="1" colspan="1"><p>CRIAÇÃO ESTANDES PARA FEIRAS E EXPOSIÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7420-0/01</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADES DE PRODUÇÃO DE FOTOGRAFIAS, EXCETO AÉREA E SUBMARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7420-0/04</p></td>      <td rowspan="1" colspan="1"><p>FILMAGEM DE FESTAS E EVENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7490-1/05</p></td>      <td rowspan="1" colspan="1"><p>AGENCIAMENTO DE PROFISSIONAIS PARA ATIVIDADES ESPORTIVAS, CULTURAIS E ARTÍSTICAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7721-7/00</p></td>      <td rowspan="1" colspan="1"><p>ALUGUEL DE EQUIPAMENTOS RECREATIVOS E ESPORTIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7739-0/03</p></td>      <td rowspan="1" colspan="1"><p>ALUGUEL DE PALCOS, COBERTURAS E OUTRAS ESTRUTURAS DE USO TEMPORÁRIO, EXCETO ANDAIMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8230-0/01</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ORGANIZAÇÃO DE FEIRAS, CONGRESSOS, EXPOSIÇÕES E FESTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8230-0/02</p></td>      <td rowspan="1" colspan="1"><p>CASAS DE FESTAS E EVENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001-9/01</p></td>      <td rowspan="1" colspan="1"><p>PRODUÇÃO TEATRAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001-9/02</p></td>      <td rowspan="1" colspan="1"><p>PRODUÇÃO MUSICAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001-9/03</p></td>      <td rowspan="1" colspan="1"><p>PRODUÇÃO DE ESPETÁCULOS DE DANÇA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001-9/04</p></td>      <td rowspan="1" colspan="1"><p>PRODUÇÃO DE ESPETÁCULOS CIRCENSES, DE MARIONETES E SIMILARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001-9/06</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADES DE SONORIZAÇÃO E DE ILUMINAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001-9/99</p></td>      <td rowspan="1" colspan="1"><p>ARTES CÊNICAS, ESPETÁCULOS E ATIVIDADES COMPLEMENTARES NÃO ESPECIFICADAS ANTERIORMENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9003-5/00</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DE ESPAÇOS PARA ARTES CÊNICAS, ESPETÁCULOS E OUTRAS ATIVIDADES ARTÍSTICAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9319-1/01</p></td>      <td rowspan="1" colspan="1"><p>PRODUÇÃO E PROMOÇÃO DE EVENTOS ESPORTIVOS</p></td>     </tr>    </tbody>   </table>
+| CNAE Subclasse | Descrição |
+| --- | --- |
+| 5510-8/01 | HOTÉIS |
+| 5510-8/02 | APART HOTÉIS |
+| 5590-6/01 | ALBERGUES, EXCETO ASSISTENCIAIS |
+| 5590-6/02 | CAMPINGS |
+| 5590-6/03 | PENSÕES (ALOJAMENTO) |
+| 5590-6/99 | OUTROS ALOJAMENTOS NÃO ESPECIFICADOS ANTERIORMENTE |
+| 5911-1/02 | PRODUTORA DE FILMES PARA PUBLICIDADE |
+| 5914-6/00 | ATIVIDADES DE EXIBIÇÃO CINEMATOGRÁFICA |
+| 7319-0/01 | CRIAÇÃO ESTANDES PARA FEIRAS E EXPOSIÇÕES |
+| 7420-0/01 | ATIVIDADES DE PRODUÇÃO DE FOTOGRAFIAS, EXCETO AÉREA E SUBMARINA |
+| 7420-0/04 | FILMAGEM DE FESTAS E EVENTOS |
+| 7490-1/05 | AGENCIAMENTO DE PROFISSIONAIS PARA ATIVIDADES ESPORTIVAS, CULTURAIS E ARTÍSTICAS |
+| 7721-7/00 | ALUGUEL DE EQUIPAMENTOS RECREATIVOS E ESPORTIVO |
+| 7739-0/03 | ALUGUEL DE PALCOS, COBERTURAS E OUTRAS ESTRUTURAS DE USO TEMPORÁRIO, EXCETO ANDAIMES |
+| 8230-0/01 | SERVIÇOS DE ORGANIZAÇÃO DE FEIRAS, CONGRESSOS, EXPOSIÇÕES E FESTAS |
+| 8230-0/02 | CASAS DE FESTAS E EVENTOS |
+| 9001-9/01 | PRODUÇÃO TEATRAL |
+| 9001-9/02 | PRODUÇÃO MUSICAL |
+| 9001-9/03 | PRODUÇÃO DE ESPETÁCULOS DE DANÇA |
+| 9001-9/04 | PRODUÇÃO DE ESPETÁCULOS CIRCENSES, DE MARIONETES E SIMILARES |
+| 9001-9/06 | ATIVIDADES DE SONORIZAÇÃO E DE ILUMINAÇÃO |
+| 9001-9/99 | ARTES CÊNICAS, ESPETÁCULOS E ATIVIDADES COMPLEMENTARES NÃO ESPECIFICADAS ANTERIORMENTE |
+| 9003-5/00 | GESTÃO DE ESPAÇOS PARA ARTES CÊNICAS, ESPETÁCULOS E OUTRAS ATIVIDADES ARTÍSTICAS |
+| 9319-1/01 | PRODUÇÃO E PROMOÇÃO DE EVENTOS ESPORTIVOS |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE Subclasse</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4923-0/02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE TRANSPORTE DE PASSAGEIROS - LOCAÇÃO DE AUTOMÓVEIS COM MOTORISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4929-9/01</p></td>      <td rowspan="1" colspan="1"><p>TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, MUNICIPAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4929-9/02</p></td>      <td rowspan="1" colspan="1"><p>TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4929-9/03</p></td>      <td rowspan="1" colspan="1"><p>ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, MUNICIPAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4929-9/04</p></td>      <td rowspan="1" colspan="1"><p>ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5011-4/02</p></td>      <td rowspan="1" colspan="1"><p>TRANSPORTE MARÍTIMO DE CABOTAGEM - PASSAGEIROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5012-2/02</p></td>      <td rowspan="1" colspan="1"><p>TRANSPORTE MARÍTIMO DE LONGO CURSO - PASSAGEIROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5099-8/01</p></td>      <td rowspan="1" colspan="1"><p>TRANSPORTE AQUAVIÁRIO PARA PASSEIOS TURÍSTICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5611-2/01</p></td>      <td rowspan="1" colspan="1"><p>RESTAURANTES E SIMILARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7911-2/00</p></td>      <td rowspan="1" colspan="1"><p>AGÊNCIAS DE VIAGEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7912-1/00</p></td>      <td rowspan="1" colspan="1"><p>OPERADORES TURÍSTICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9102-3/01</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADES DE MUSEUS E DE EXPLORAÇÃO DE LUGARES E PRÉDIOS HISTÓRICOS E ATRAÇÕES SIMILARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9321-2/00</p></td>      <td rowspan="1" colspan="1"><p>PARQUES DE DIVERSÃO E PARQUES TEMÁTICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9493-6/00</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADES DE ORGANIZAÇÕES ASSOCIATIVAS LIGADAS À CULTURA E À ARTE</p></td>     </tr>    </tbody>   </table>
+| CNAE Subclasse | Descrição |
+| --- | --- |
+| 4923-0/02 | SERVIÇO DE TRANSPORTE DE PASSAGEIROS - LOCAÇÃO DE AUTOMÓVEIS COM MOTORISTA |
+| 4929-9/01 | TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, MUNICIPAL |
+| 4929-9/02 | TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL |
+| 4929-9/03 | ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, MUNICIPAL |
+| 4929-9/04 | ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL |
+| 5011-4/02 | TRANSPORTE MARÍTIMO DE CABOTAGEM - PASSAGEIROS |
+| 5012-2/02 | TRANSPORTE MARÍTIMO DE LONGO CURSO - PASSAGEIROS |
+| 5099-8/01 | TRANSPORTE AQUAVIÁRIO PARA PASSEIOS TURÍSTICOS |
+| 5611-2/01 | RESTAURANTES E SIMILARES |
+| 7911-2/00 | AGÊNCIAS DE VIAGEM |
+| 7912-1/00 | OPERADORES TURÍSTICOS |
+| 9102-3/01 | ATIVIDADES DE MUSEUS E DE EXPLORAÇÃO DE LUGARES E PRÉDIOS HISTÓRICOS E ATRAÇÕES SIMILARES |
+| 9321-2/00 | PARQUES DE DIVERSÃO E PARQUES TEMÁTICOS |
+| 9493-6/00 | ATIVIDADES DE ORGANIZAÇÕES ASSOCIATIVAS LIGADAS À CULTURA E À ARTE |

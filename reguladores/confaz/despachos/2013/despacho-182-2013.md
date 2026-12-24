@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>COFFEE BEAN COMERCIAL LTDA ME</p> </td> <td> <p>05.132.408/0002-11</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2352013, nome:  Freedom Pos, versão: 3.05, código: MD-5: 5E50A40A834AE9844F05332F6A6F2303 *FREEDOMPOS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COFFEE BEAN COMERCIAL LTDA ME | 05.132.408/0002-11 | Laudo de Análise Funcional de PAF-ECF número: POL2352013, nome: Freedom Pos, versão: 3.05, código: MD-5: 5E50A40A834AE9844F05332F6A6F2303 \*FREEDOMPOS |
 
 2\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIGANE PROVEDORA DE SOFTWARE LTDA</p> </td> <td> <p>00.334.000/0001-28</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0272013, nome: SiganeECF , versão: 1.0 , código: MD-5: 9292a07d7960fd27fe0727641c2cd730</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIGANE PROVEDORA DE SOFTWARE LTDA | 00.334.000/0001-28 | Laudo de Análise Funcional de PAF-ECF número: IFL0272013, nome: SiganeECF , versão: 1.0 , código: MD-5: 9292a07d7960fd27fe0727641c2cd730 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

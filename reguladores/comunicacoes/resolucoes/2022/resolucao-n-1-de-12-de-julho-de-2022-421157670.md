@@ -23,7 +23,18 @@ O CONSELHO GESTOR DO FUNDO DE UNIVERSALIZAÇÃO DOS SERVIÇOS DE TELECOMUNICAÇ�
 
 **Art. 1º** Aprovar a proposta orçamentária do Fundo de Universalização dos Serviços de Telecomunicações (FUST) para o exercício de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>LOA 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Tipo/Grupo de Despesa/Ação Orçamentária</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade: 41902 - FUST</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Discricionárias</p></td>      <td rowspan="1" colspan="1"><p>R$ 651.267.146,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 651.267.146,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Subvenção para ampliação do Acesso de Escolas Públicas à Internet em Banda Larg (Art. 1º, §2º da Lei nº 9.998, de 17 de agosto de 2000)</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Subvenção Econômica a Projetos de Expansão, de Uso e de Melhoria das Redes e dos Serviços de Telecomunicações (Lei nº 9.998, de 17 de agosto de 2000)</p></td>      <td rowspan="1" colspan="1"><p>R$ 38.075.281,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Financiamento a Projetos de Expansão, de Uso e de Melhoria da Qualidade das Redes e dos Serviços de Telecomunicações (Lei nº 9.998, de 17 de agosto de 2000)</p></td>      <td rowspan="1" colspan="1"><p>R$ 603.191.865,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 651.267.146,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">LOA 2023</td></tr>
+<tr><td colspan="2">Tipo/Grupo de Despesa/Ação Orçamentária</td><td>Valor</td></tr>
+<tr><td colspan="2">Unidade: 41902 - FUST</td><td></td></tr>
+<tr><td colspan="2">Discricionárias</td><td>R$ 651.267.146,00</td></tr>
+<tr><td colspan="2">Outras Despesas Correntes</td><td>R$ 651.267.146,00</td></tr>
+<tr><td></td><td>Subvenção para ampliação do Acesso de Escolas Públicas à Internet em Banda Larg (Art. 1º, §2º da Lei nº 9.998, de 17 de agosto de 2000)</td><td>R$ 10.000.000,00</td></tr>
+<tr><td></td><td>Subvenção Econômica a Projetos de Expansão, de Uso e de Melhoria das Redes e dos Serviços de Telecomunicações (Lei nº 9.998, de 17 de agosto de 2000)</td><td>R$ 38.075.281,00</td></tr>
+<tr><td></td><td>Financiamento a Projetos de Expansão, de Uso e de Melhoria da Qualidade das Redes e dos Serviços de Telecomunicações (Lei nº 9.998, de 17 de agosto de 2000)</td><td>R$ 603.191.865,00</td></tr>
+<tr><td colspan="2">Total</td><td>R$ 651.267.146,00</td></tr>
+</table>
 
 **Art. 2º** Esclarecer que aos valores previstos no art. 1º foi aplicada uma renúncia de receita de R$153.875.077,00 (cento e cinquenta e três milhões, oitocentos e cinquenta e sete mil e setenta e sete reais) em decorrência da possibilidade de aplicação do Art. 6º-A da Lei nº 9.998, de 17 de agosto de 2000, alterada pela Lei nº 14.109, de 16 de dezembro de 2020.
 

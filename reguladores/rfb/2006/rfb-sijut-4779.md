@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4779/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4779/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4779"
-sha256_texto: "043cef382963f14984f7a8a00a32a45fd9df86ade97bf9e76d378e5967e9ece9"
+sha256_texto: "9024825a42840544e773ea12e22cd1f0c0a13a6bb098d61fe7c517a7a9d4d315"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 46, de 20 de junho de 2006
@@ -27,7 +27,9 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA, no uso de suas atribuições
 
 2 0896 5960, 6243, 4407, 3746 Receita da Dívida Ativa - Cofins - Retenção na fonte 3 0949 5979, 6230, 4409, 3770 Receita da Dívida Ativa - Contribuição para o PIS/Pasep - Retenção na fonte
 
-<table>    <tbody>      <tr>        <td>          <p>2</p>          <div>          </div>        </td>        <td>          <p>0896</p>          <div>          </div>        </td>        <td>          <p>5960,           6243, 4407, 3746</p>          <div>          </div>        </td>        <td>          <p>Receita           da Dívida Ativa - Cofins - Retenção na fonte</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>3</p>          <div>          </div>        </td>        <td>          <p>0949</p>          <div>          </div>        </td>        <td>          <p>5979,           6230, 4409, 3770</p>          <div>          </div>        </td>        <td>          <p>Receita           da Dívida Ativa - Contribuição para o PIS/Pasep - Retenção na fonte</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| 2 | 0896 | 5960, 6243, 4407, 3746 | Receita da Dívida Ativa - Cofins - Retenção na fonte |
+| --- | --- | --- | --- |
+| 3 | 0949 | 5979, 6230, 4409, 3770 | Receita da Dívida Ativa - Contribuição para o PIS/Pasep - Retenção na fonte |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

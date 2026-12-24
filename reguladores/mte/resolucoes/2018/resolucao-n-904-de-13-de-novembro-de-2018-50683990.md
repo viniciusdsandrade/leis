@@ -27,7 +27,18 @@ O CONSELHO CURADOR DO FUNDO DE GARANTIA DO TEMPO DE SERVIÇO, no uso das atribui
 
 I)Limites de enquadramento:
 
-<table><tr></tr><tr><td><p>RECORTE TERRITORIAL</p></td><td><p>LIMITES DE VALOR DE VENDA OU INVESTIMENTO DO IMÓVEL (R$ 1,00)</p></td></tr><tr><td></td><td><p>DF, RJ E SP</p></td><td><p>SUL, ES E MG</p></td><td><p>CENTRO-OESTE, EXCETO DF</p></td><td><p>NORTE E NORDESTE</p></td></tr><tr><td><p>Capitais estaduais classificadas pelo IBGE como metrópoles</p></td><td><p>240.000</p></td><td><p>215.000</p></td><td><p>190.000</p></td><td><p>190.000</p></td></tr><tr><td><p>- Demais capitais estaduais e municípios com população maior ou igual a 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional.</p></td><td><p>230.000</p></td><td><p>190.000</p></td><td><p>180.000</p></td><td><p>180.000</p></td></tr><tr><td><p>- Municípios com população maior ou igual a 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das Regiões Integradas de Desenvolvimento - RIDE de capital.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>- Municípios com população igual ou maior que 100 (cem) mil habitantes.</p></td><td><p>180.000</p></td><td><p>170.000</p></td><td><p>165.000</p></td><td><p>160.000</p></td></tr><tr><td><p>- Municípios com população menor que 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das RIDE de capital.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>- municípios com população menor que 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Municípios com população maior ou igual a 50 mil habitantes e menor que 100 mil habitantes.</p></td><td><p>145.000</p></td><td><p>140.000</p></td><td><p>135.000</p></td><td><p>130.000</p></td></tr><tr><td><p>Municípios com população entre 20 e 50 mil habitantes.</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Demais municípios.</p></td><td></td><td></td><td></td><td></td></tr></table>
+| RECORTE TERRITORIAL | LIMITES DE VALOR DE VENDA OU INVESTIMENTO DO IMÓVEL (R$ 1,00) |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | DF, RJ E SP | SUL, ES E MG | CENTRO-OESTE, EXCETO DF | NORTE E NORDESTE |
+| Capitais estaduais classificadas pelo IBGE como metrópoles | 240.000 | 215.000 | 190.000 | 190.000 |
+| - Demais capitais estaduais e municípios com população maior ou igual a 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional. | 230.000 | 190.000 | 180.000 | 180.000 |
+| - Municípios com população maior ou igual a 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das Regiões Integradas de Desenvolvimento - RIDE de capital. |  |  |  |  |
+| - Municípios com população igual ou maior que 100 (cem) mil habitantes. | 180.000 | 170.000 | 165.000 | 160.000 |
+| - Municípios com população menor que 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das RIDE de capital. |  |  |  |  |
+| - municípios com população menor que 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional. |  |  |  |  |
+| Municípios com população maior ou igual a 50 mil habitantes e menor que 100 mil habitantes. | 145.000 | 140.000 | 135.000 | 130.000 |
+| Municípios com população entre 20 e 50 mil habitantes. |  |  |  |  |
+| Demais municípios. |  |  |  |  |
 
 (...)"
 

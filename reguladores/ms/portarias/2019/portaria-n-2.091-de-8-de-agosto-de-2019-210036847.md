@@ -43,8 +43,12 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROGRAMA</p><p>UPA 24H</p></td><td><p>CATEGORIA</p></td><td><p>PROPOSTA</p></td><td><p>NUP-SEI</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA</p><p>PROPOSTA</p><p>R$</p></td><td><p>RECURSOS</p><p>REPASSADO</p><p>R$</p></td></tr><tr><td><p>SP</p></td><td><p>São Vicente</p></td><td><p>355100</p></td><td><p>2012 PAC2</p></td><td><p>Ampliada</p><p>Porte III</p></td><td><p>11899.413000/1120-05</p></td><td><p>25000.111959/2012-42</p></td><td><p>Portaria nº 1.397/GM/MS, de 4 de julho de 2012</p></td><td><p>484.395,00</p></td><td><p>484.395,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROGRAMA<br>UPA 24H | CATEGORIA | PROPOSTA | NUP-SEI | PORTARIA DE HABILITAÇÃO | VALOR DA<br>PROPOSTA<br>R$ | RECURSOS<br>REPASSADO<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São Vicente | 355100 | 2012 PAC2 | Ampliada<br>Porte III | 11899.413000/1120-05 | 25000.111959/2012-42 | Portaria nº 1.397/GM/MS, de 4 de julho de 2012 | 484.395,00 | 484.395,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROGRAMA</p><p>UPA 24h</p></td><td><p>CATEGORIA</p></td><td><p>PROPOSTA</p></td><td><p>NUP-SEI</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA</p><p>PROPOSTA</p><p>R$</p></td><td><p>RECURSOS</p><p>REPASSADO R$</p></td></tr><tr><td><p>SP</p></td><td><p>São Vicente</p></td><td><p>355100</p></td><td><p>2012 PAC2</p></td><td><p>Ampliada</p><p>Porte III</p></td><td><p>11899.413000/1150-01</p></td><td><p>25000.111959/2012-42</p></td><td><p>Portaria nº 1.827/GM/MS, de 11 de novembro de 2015</p></td><td><p>599.900,00</p></td><td><p>599.900,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROGRAMA<br>UPA 24h | CATEGORIA | PROPOSTA | NUP-SEI | PORTARIA DE HABILITAÇÃO | VALOR DA<br>PROPOSTA<br>R$ | RECURSOS<br>REPASSADO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São Vicente | 355100 | 2012 PAC2 | Ampliada<br>Porte III | 11899.413000/1150-01 | 25000.111959/2012-42 | Portaria nº 1.827/GM/MS, de 11 de novembro de 2015 | 599.900,00 | 599.900,00 |

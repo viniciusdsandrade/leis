@@ -21,7 +21,9 @@ O Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Indeferir a solicitação de habilitação dos laboratórios abaixo relacionado na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Motivação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório Biológico Análise Química e Microbiológica Eireli - EPP</p></td>      <td rowspan="1" colspan="1"><p>Rua Vereador Batista Pereira, 574 - Balneário</p><p></p></td>      <td rowspan="1" colspan="1"><p>Florianópolis/SC</p></td>      <td rowspan="1" colspan="1"><p>04.683.974/0001-78</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do art. 7º, inciso I, da Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020.</p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- |
+| Laboratório Biológico Análise Química e Microbiológica Eireli - EPP | Rua Vereador Batista Pereira, 574 - Balneário | Florianópolis/SC | 04.683.974/0001-78 | Descumprimento do art. 7º, inciso I, da Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020. |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

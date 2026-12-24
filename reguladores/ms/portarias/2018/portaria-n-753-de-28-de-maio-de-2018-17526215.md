@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I, com a exclusão do código de habilitação 32.02.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo de Habilitação</p></td><td><p>CNES</p></td><td><p>Laboratório</p></td></tr><tr><td><p>MA</p></td><td><p>Imperatriz</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>2456060</p></td><td><p>Laboratório Cortez Moreira</p></td></tr></table>
+| UF | Município | Gestão | Tipo de Habilitação | CNES | Laboratório |
+| --- | --- | --- | --- | --- | --- |
+| MA | Imperatriz | Municipal | I | 2456060 | Laboratório Cortez Moreira |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51168/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51168/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51168"
-sha256_texto: "2bff226e8352b71a736f1f00cb4b01d00759de6b1f0f18ec3cc15aab68a46da1"
+sha256_texto: "ddb3ff33019b666cccd885963a2378fd93c7469411af6bb8d9179c55b3d6623e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 6, de 27 de março de 2014
@@ -27,11 +27,15 @@ DECLARA:
 
 **Art. 1º** Cancelar no Registro de Ajudantes de Despachantes Aduaneiros, EM RAZÃO DE INCLUIR NO REGISTRO DE DESPACHANTES ADUANEIROS, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>7A/04.291</p>    </td>    <td>    <p>LUANA NUNES DOS SANTOS</p>    </td>    <td>    <p>107.144.117-52</p>    </td>    <td>    <p>12466.003707/2008-45</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/04.291 | LUANA NUNES DOS SANTOS | 107.144.117-52 | 12466.003707/2008-45 |
 
 **Art. 2º** Incluir no registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>LUANA NUNES DOS SANTOS</p>    </td>    <td>    <p>107.144.117-52</p>    </td>    <td>    <p>12466.721534/2012-27</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LUANA NUNES DOS SANTOS | 107.144.117-52 | 12466.721534/2012-27 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69299/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69299/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69299"
-sha256_texto: "6485bec7af320c6d3918f2555fe93ee22ee80948beceb15286dd0e10299c156b"
+sha256_texto: "e2bf635c30a8215ffd389edaa56bc74967dc12e4dc8bad8a1110a1e3731b9a65"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/REC nº 6, de 5 de janeiro de 2012
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL EM RECIFE/PE , tendo em vista a competência deleg
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada as hipóteses de exclusão previstas no art. 5º, inciso, II e III da pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de fevereiro de 2012, conforme proposta de exclusão da PGFN exarada no processo administrativo a seguir indicado.
 
-<table>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>NOME  													EMPRESARIAL   													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>11.249.943/0001-79</p>  												</td>  												<td>  													<p>MARQUISE  													ENGENHARIA LIMITADA</p>  												</td>  												<td>  													<p>12883.003083/2011-41</p>  												</td>  											</tr>  										</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 11.249.943/0001-79 | MARQUISE ENGENHARIA LIMITADA | 12883.003083/2011-41 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

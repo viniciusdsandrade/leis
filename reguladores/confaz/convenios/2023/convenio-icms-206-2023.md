@@ -31,7 +31,13 @@ I - os itens 79.0, 79.1, 79.2, 79.3 e 87.2, do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>79.0</p> </td> <td> <p>17.079.00</p> </td> <td> <p>1602</p> </td> <td> <p>Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06, 17.079.07 e 17.079.08</p> </td> </tr><tr><td> <p>79.1</p> </td> <td> <p>17.079.01</p> </td> <td> <p>1602.31.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08</p> </td> </tr><tr><td> <p>79.2</p> </td> <td> <p>17.079.02</p> </td> <td> <p>1602.32.10</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08</p> </td> </tr><tr><td> <p>79.3</p> </td> <td> <p>17.079.03</p> </td> <td> <p>1602.32.20</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08</p> </td> </tr><tr><td> <p>87.2</p> </td> <td> <p>17.087.02</p> </td> <td> <p>0207.1</p> <p>0207.2</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 79.0 | 17.079.00 | 1602 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06, 17.079.07 e 17.079.08 |
+| 79.1 | 17.079.01 | 1602.31.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08 |
+| 79.2 | 17.079.02 | 1602.32.10 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08 |
+| 79.3 | 17.079.03 | 1602.32.20 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08 |
+| 87.2 | 17.087.02 | 0207.1<br>0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg |
 
 ”;
 
@@ -39,7 +45,9 @@ II - o item 110.0 do Anexo XX:
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>110.0</p> </td> <td> <p>21.110.00</p> </td> <td> <p>8517</p> </td> <td> <p>Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio, tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo, os classificados nos códigos NCM/SH 8517.62.51, 8517.62.52 e 8517.62.53 e no código CEST 21.127.00</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 110.0 | 21.110.00 | 8517 | Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio, tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo, os classificados nos códigos NCM/SH 8517.62.51, 8517.62.52 e 8517.62.53 e no código CEST 21.127.00 |
 
 ”;
 
@@ -47,7 +55,13 @@ III - os itens 4, 5, 6, 7 e 21 em “CARNES E SUAS PREPARAÇÕES CONSTANTES DO A
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>17.079.00</p> </td> <td> <p>1602</p> </td> <td> <p>Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.08</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>17.079.01</p> </td> <td> <p>1602.31.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>17.079.02</p> </td> <td> <p>1602.32.10</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>17.079.03</p> </td> <td> <p>1602.32.20</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>17.087.02</p> </td> <td> <p>0207.1</p> <p>0207.2</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 4 | 17.079.00 | 1602 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.08 |
+| 5 | 17.079.01 | 1602.31.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08 |
+| 6 | 17.079.02 | 1602.32.10 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08 |
+| 7 | 17.079.03 | 1602.32.20 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08 |
+| 21 | 17.087.02 | 0207.1<br>0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg |
 
 ”.
 
@@ -57,7 +71,9 @@ I – o item 79.8 ao Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>79.8</p> </td> <td> <p>17.079.08</p> </td> <td> <p>1602.31</p> <p>1602.32</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 79.8 | 17.079.08 | 1602.31<br>1602.32 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
 
 ”;
 
@@ -65,7 +81,9 @@ II - o item 127.0 ao Anexo XX:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>127.0</p> </td> <td> <p>21.127.00</p> </td> <td> <p>8517.62.77</p> </td> <td> <p>Aparelho emissor com receptor incorporado, digital, com tecnologias de transmissão/recepção sem fio, tela sensível ao toque “smartwatch”</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 127.0 | 21.127.00 | 8517.62.77 | Aparelho emissor com receptor incorporado, digital, com tecnologias de transmissão/recepção sem fio, tela sensível ao toque “smartwatch” |
 
 ”;
 
@@ -73,7 +91,9 @@ III – o item 10.2 em “CARNES E SUAS PREPARAÇÕES CONSTANTES DO ANEXO XVII�
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>10.2</p> </td> <td> <p>17.079.08</p> </td> <td> <p>1602.31</p> <p>1602.32</p> </td> <td> <p>Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 10.2 | 17.079.08 | 1602.31<br>1602.32 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
 
 ”.
 

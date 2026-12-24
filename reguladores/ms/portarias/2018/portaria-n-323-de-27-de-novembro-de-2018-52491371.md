@@ -29,4 +29,6 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.190182/2015-17</p></td><td><p>RICARDO ESTREMADOIRO ARRIAZA</p></td><td><p>1300529</p></td><td><p>AM</p></td><td><p>LABREA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.190182/2015-17 | RICARDO ESTREMADOIRO ARRIAZA | 1300529 | AM | LABREA |

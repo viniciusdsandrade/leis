@@ -53,4 +53,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>351060</p></td><td><p>SP</p></td><td><p>CARAPICUÍBA</p></td><td><p>9366555</p></td><td><p>MUNICIPAL</p></td><td><p>15681</p></td><td><p>MOTOCICLETA (MOTOLÂNCIA)</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>354850</p></td><td><p>SP</p></td><td><p>SANTOS</p></td><td><p>9176454</p></td><td><p>MUNICIPAL</p></td><td><p>18017</p></td><td><p>MOTOCICLETA (MOTOLÂNCIA)</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>168.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351060 | SP | CARAPICUÍBA | 9366555 | MUNICIPAL | 15681 | MOTOCICLETA (MOTOLÂNCIA) | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192 | 84.000,00 |
+| 354850 | SP | SANTOS | 9176454 | MUNICIPAL | 18017 | MOTOCICLETA (MOTOLÂNCIA) | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192 | 84.000,00 |
+| TOTAL | 168.000,00 |  |  |  |  |  |  |  |

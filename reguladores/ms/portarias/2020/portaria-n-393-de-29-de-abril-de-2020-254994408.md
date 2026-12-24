@@ -37,4 +37,19 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Valor</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>Gestão Estadual</p></td><td><p>Estadual</p></td><td><p>R$ 1.690.492,35</p></td></tr><tr><td><p>RO</p></td><td><p>110001</p></td><td><p>Alta Floresta do oeste</p></td><td><p>Municipal</p></td><td><p>R$ 21.426,83</p></td></tr><tr><td><p>RO</p></td><td><p>110002</p></td><td><p>Ariquemes</p></td><td><p>Municipal</p></td><td><p>R$ 32.317,26</p></td></tr><tr><td><p>RO</p></td><td><p>110004</p></td><td><p>Cacoal</p></td><td><p>Municipal</p></td><td><p>R$ 45.048,85</p></td></tr><tr><td><p>RO</p></td><td><p>110011</p></td><td><p>Jaru</p></td><td><p>Municipal</p></td><td><p>R$ 86.434,02</p></td></tr><tr><td><p>RO</p></td><td><p>110012</p></td><td><p>Ji Paraná</p></td><td><p>Municipal</p></td><td><p>R$ 91.560,83</p></td></tr><tr><td><p>RO</p></td><td><p>110013</p></td><td><p>Machadinho D'Oeste</p></td><td><p>Municipal</p></td><td><p>R$ 43.967,78</p></td></tr><tr><td><p>RO</p></td><td><p>110015</p></td><td><p>Ouro Preto D'Oeste</p></td><td><p>Municipal</p></td><td><p>R$ 36.034,40</p></td></tr><tr><td><p>RO</p></td><td><p>110018</p></td><td><p>Pimenta Bueno</p></td><td><p>Municipal</p></td><td><p>R$ 19.044,87</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>Porto Velho</p></td><td><p>Municipal</p></td><td><p>R$ 16.830,62</p></td></tr><tr><td><p>RO</p></td><td><p>110025</p></td><td><p>Presidente Médici</p></td><td><p>Municipal</p></td><td><p>R$ 7.073,99</p></td></tr><tr><td><p>RO</p></td><td><p>110028</p></td><td><p>Rolim de Moura</p></td><td><p>Municipal</p></td><td><p>R$ 19.255,20</p></td></tr><tr><td><p>RO</p></td><td><p>110150</p></td><td><p>Seringueiras</p></td><td><p>Municipal</p></td><td><p>R$ 15.513,00</p></td></tr><tr><td><p>Total</p></td><td></td><td></td><td><p>R$ 2.125.000,00</p></td></tr></table>
+| UF | IBGE | Município | Gestão | Valor |
+| --- | --- | --- | --- | --- |
+| RO | 110000 | Gestão Estadual | Estadual | R$ 1.690.492,35 |
+| RO | 110001 | Alta Floresta do oeste | Municipal | R$ 21.426,83 |
+| RO | 110002 | Ariquemes | Municipal | R$ 32.317,26 |
+| RO | 110004 | Cacoal | Municipal | R$ 45.048,85 |
+| RO | 110011 | Jaru | Municipal | R$ 86.434,02 |
+| RO | 110012 | Ji Paraná | Municipal | R$ 91.560,83 |
+| RO | 110013 | Machadinho D'Oeste | Municipal | R$ 43.967,78 |
+| RO | 110015 | Ouro Preto D'Oeste | Municipal | R$ 36.034,40 |
+| RO | 110018 | Pimenta Bueno | Municipal | R$ 19.044,87 |
+| RO | 110020 | Porto Velho | Municipal | R$ 16.830,62 |
+| RO | 110025 | Presidente Médici | Municipal | R$ 7.073,99 |
+| RO | 110028 | Rolim de Moura | Municipal | R$ 19.255,20 |
+| RO | 110150 | Seringueiras | Municipal | R$ 15.513,00 |
+| Total |  |  | R$ 2.125.000,00 |  |

@@ -45,7 +45,8 @@ I – o campo 07 do item 14 - Registro Tipo 54:
 
 "
 
-<table><tr><td>            <p>     07    </p>   </td>   <td>            <p>     CST    </p>   </td>   <td>            <p>     Código da Situação Tributária    </p>   </td>   <td>            <p>     3    </p>   </td>   <td>            <p>     32    </p>   </td>   <td>            <p>     34    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| 07 | CST | Código da Situação Tributária | 3 | 32 | 34 | X |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -53,7 +54,8 @@ II – o campo 06 do item 19 - Registro Tipo 71:
 
 "
 
-<table><tr><td>            <p>     06    </p>   </td>   <td>            <p>     Modelo    </p>   </td>   <td>            <p>     Modelo do conhecimento    </p>   </td>   <td>            <p>     2    </p>   </td>   <td>            <p>     41    </p>   </td>   <td>            <p>     42    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr></table>
+| 06 | Modelo | Modelo do conhecimento | 2 | 41 | 42 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ".
 

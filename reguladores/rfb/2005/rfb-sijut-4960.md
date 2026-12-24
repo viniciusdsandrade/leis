@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4960/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4960/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4960"
-sha256_texto: "171546e961cd84c5f4ce4c5bfc99531784d079fa88c4b00340744861b947eb93"
+sha256_texto: "5e59c6902f6eed014b275ca472a9d6690743fc751fee75fd7378946b0f4d68bd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 55, de 16 de setembro de 2005
@@ -27,7 +27,12 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que l
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA II FLY 100' S SPECIAL 09/02/2005 II FLY 100' S MENTHOL 09/02/2005
 
-<table>    <tbody>      <tr>        <td colspan="4">          <p>            TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO  </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>CLASSE           FISCAL</p>          <div>          </div>        </td>        <td>          <p>MARCA           COMERCIAL</p>          <div>          </div>        </td>        <td>          <p>VERSÃO</p>          <div>          </div>        </td>        <td>          <p>VIGÊNCIA</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>II</p>          <div>          </div>        </td>        <td>          <p>FLY                    </p>          <div>          </div>        </td>        <td>          <p>100'           S SPECIAL                    </p>          <div>          </div>        </td>        <td>          <p>09/02/2005                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>II                    </p>          <div>          </div>        </td>        <td>          <p>FLY                    </p>          <div>          </div>        </td>        <td>          <p>100'           S MENTHOL                    </p>          <div>          </div>        </td>        <td>          <p>09/02/2005</p></td>      </tr>    </tbody>  </table>
+<table>
+<tr><td colspan="4">TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO</td></tr>
+<tr><td>CLASSE FISCAL</td><td>MARCA COMERCIAL</td><td>VERSÃO</td><td>VIGÊNCIA</td></tr>
+<tr><td>II</td><td>FLY</td><td>100' S SPECIAL</td><td>09/02/2005</td></tr>
+<tr><td>II</td><td>FLY</td><td>100' S MENTHOL</td><td>09/02/2005</td></tr>
+</table>
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

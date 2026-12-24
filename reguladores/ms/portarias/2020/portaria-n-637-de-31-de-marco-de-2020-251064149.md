@@ -29,7 +29,10 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Ficam habilitados os Municípios a seguir, descritos no Programa "De Volta Para Casa".
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td></tr><tr><td><p>MG</p></td><td><p>JANUÁRIA</p></td><td><p>313520</p></td></tr><tr><td><p>SP</p></td><td><p>SUZANO</p></td><td><p>355250</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| MG | JANUÁRIA | 313520 |
+| SP | SUZANO | 355250 |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao "Programa de Volta para Casa" junto à Coordenação-Geral de Saúde Mental Álcool e outras Drogas, do Departamento de Ações Programáticas Estratégicas, da Secretaria de Atenção Primária à Saúde deste Ministério da Saúde.
 

@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>50.922.288/0002-00</p></td>      <td rowspan="1" colspan="1"><p>084.184.86-4</p></td>      <td rowspan="1" colspan="1"><p>CONSÓRCIO BLUE MARINE</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>28</td><td>ES</td><td>50.922.288/0002-00</td><td>084.184.86-4</td><td>CONSÓRCIO BLUE MARINE</td></tr>
+</table>
 
 ".
 

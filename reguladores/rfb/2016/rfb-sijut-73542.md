@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73542/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73542/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73542"
-sha256_texto: "2251a25e9bfb83861837ad91aa6397b281378d3270caa7aaed3283ed3b26a58f"
+sha256_texto: "e65770265a405a2388330787cb37a8cbbbdec9a5c0e40f060064638bd6e3bb1b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 2, de 4 de maio de 2016
@@ -45,4 +45,5 @@ Relação dos CPF(s) e CNPJ(s) das pessoas físicas e jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>003.178.454-20</p>  		</td>  		<td>  			<p>094.543.814-15</p>  		</td>  		<td>  			<p>10.725.505/0001-77</p>  		</td>  	</tr>  </table>
+| 003.178.454-20 | 094.543.814-15 | 10.725.505/0001-77 |
+| --- | --- | --- |

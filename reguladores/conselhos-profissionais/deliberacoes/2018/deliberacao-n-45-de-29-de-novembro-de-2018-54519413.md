@@ -21,7 +21,20 @@ O Plenário do Conselho Regional de Farmácia do Ceará, no uso das atribuiçõe
 
 **Art. 1º** - Fixar os valores de anuidades de acordo com tabela discriminada na Resolução nº 663/18 do Conselho Federal de Farmácia, para aplicabilidade e cobrança das pessoas físicas e jurídicas consoante ao disposto no artigo 22 da Lei Federal nº 3.820/60, conforme a presente Deliberação:
 
-<table><tr></tr><tr><td><p>PESSOA</p></td><td><p>CATEGORIA</p></td><td><p>VALOR DA ANUIDADE (R$)</p></td></tr><tr><td><p>FÍSICA</p></td><td><p>Farmacêutico</p></td><td><p>543,08</p></td></tr><tr><td><p></p></td><td><p>Auxiliar de Laboratório de Análises Clínicas</p></td><td><p>271,53</p></td></tr><tr><td><p></p></td><td><p>Auxiliar Técnico em Laboratório</p></td><td><p>271,53</p></td></tr><tr><td><p></p></td><td><p>Recém Inscrito - Farmacêutico e nível médio (1ª. Inscrição)</p></td><td><p>50% dos respectivos valores para nível superior e para nível médio</p></td></tr><tr><td><p></p></td><td><p>CAPITAL SOCIAL (R$)</p></td><td><p></p></td></tr><tr><td><p>JURÍDICA</p></td><td><p>Até 50.000,00</p></td><td><p>754,29</p></td></tr><tr><td><p></p></td><td><p>Acima de 50.000,00 até 200.000,00</p></td><td><p>1.508,61</p></td></tr><tr><td><p></p></td><td><p>Acima de 200.000,00 até 500.000,00</p></td><td><p>2.262,90</p></td></tr><tr><td><p></p></td><td><p>Acima de 500.000,00 até 1.000.000,00</p></td><td><p>3.017,20</p></td></tr><tr><td><p></p></td><td><p>Acima de 1.000.000,00 até 2.000.000,00</p></td><td><p>3.771,53</p></td></tr><tr><td><p></p></td><td><p>Acima de 2.000.000,00 até 10.000.000,00</p></td><td><p>4.525,82</p></td></tr><tr><td><p></p></td><td><p>Acima de 10.000.000,00</p></td><td><p>6.034,41</p></td></tr></table>
+| PESSOA | CATEGORIA | VALOR DA ANUIDADE (R$) |
+| --- | --- | --- |
+| FÍSICA | Farmacêutico | 543,08 |
+|  | Auxiliar de Laboratório de Análises Clínicas | 271,53 |
+|  | Auxiliar Técnico em Laboratório | 271,53 |
+|  | Recém Inscrito - Farmacêutico e nível médio (1ª. Inscrição) | 50% dos respectivos valores para nível superior e para nível médio |
+|  | CAPITAL SOCIAL (R$) |  |
+| JURÍDICA | Até 50.000,00 | 754,29 |
+|  | Acima de 50.000,00 até 200.000,00 | 1.508,61 |
+|  | Acima de 200.000,00 até 500.000,00 | 2.262,90 |
+|  | Acima de 500.000,00 até 1.000.000,00 | 3.017,20 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | 3.771,53 |
+|  | Acima de 2.000.000,00 até 10.000.000,00 | 4.525,82 |
+|  | Acima de 10.000.000,00 | 6.034,41 |
 
 Art 2º - O pagamento da anuidade será efetuado ao Conselho Regional de Farmácia da respectiva jurisdição, até o dia 31 de março de cada exercício. Terá direito a um desconto de 15% (quinze por cento), se efetivado até 31 de janeiro, de 10% (dez por cento) se efetivado até 28 de fevereiro, ressalvado o ano bissexto (29 de fevereiro), ou em 6 (seis) parcelas sem desconto, vencendo-se a primeira em 31 de janeiro.
 

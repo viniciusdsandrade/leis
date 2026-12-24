@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67447/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67447/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67447"
-sha256_texto: "33a24a58094e7b68b744de14cf57868d69154bb73eb405d1edd29dad90509fa6"
+sha256_texto: "98e9cc5db70581ea287bf3cbd720958b88e71b871a32f0e1d2e848eb38c16f55"
 baixado_em: "2026-10-20"
 ---
 # Instrução Normativa RFB nº 1583, de 31 de agosto de 2015
@@ -35,7 +35,26 @@ JORGE ANTONIO DEHER RACHID
 
 (Anexo I da Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013.)
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Código  			NCM</p>  		</td>  		<td>  			<p>Produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2205</p>  		</td>  		<td>  			<p>Vermutes  			e outros vinhos de uvas frescas aromatizados por plantas ou  			substâncias aromatizadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2206.00</p>  		</td>  		<td>  			<p>Outras  			bebidas fermentadas (sidra, perada, hidromel, por exemplo);  			misturas de bebidas fermentadas e misturas de bebidas fermentadas  			com bebidas não alcoólicas, não especificadas  			nem compreendidas em outras posições.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>Conhaque,  			bagaceira ou graspa e outras aguardentes de vinho ou de bagaço  			de uvas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.30</p>  		</td>  		<td>  			<p>Uísques</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Cachaça  			e caninha (rum e tafiá)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.50.00</p>  		</td>  		<td>  			<p>Gim  			e genebra</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>Vodca</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>Licores</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Aguardente  			composta de alcatrão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Aguardente  			composta e bebida alcoólica, de gengibre</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Bebida  			alcoólica de jurubeba</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Bebida  			alcoólica de óleos essenciais de frutas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Aguardentes  			simples de plantas ou de frutas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Aguardentes  			compostas, exceto de alcatrão ou de gengibre</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Aperitivos  			e amargos, de alcachofra ou de maçã</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Batidas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Aperitivos  			e amargos, exceto de alcachofra ou maçã</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Outros,  			exceto álcool etílico e bebida refrescante com teor  			alcóolico inferior a 8%</p>  		</td>  	</tr>  </table>
+| Código NCM | Produto |
+| --- | --- |
+| 2205 | Vermutes e outros vinhos de uvas frescas aromatizados por plantas ou substâncias aromatizadas |
+| 2206.00 | Outras bebidas fermentadas (sidra, perada, hidromel, por exemplo); misturas de bebidas fermentadas e misturas de bebidas fermentadas com bebidas não alcoólicas, não especificadas nem compreendidas em outras posições. |
+| 2208.20.00 | Conhaque, bagaceira ou graspa e outras aguardentes de vinho ou de bagaço de uvas |
+| 2208.30 | Uísques |
+| 2208.40.00 | Cachaça e caninha (rum e tafiá) |
+| 2208.50.00 | Gim e genebra |
+| 2208.60.00 | Vodca |
+| 2208.70.00 | Licores |
+| 2208.90.00 | Aguardente composta de alcatrão |
+| 2208.90.00 | Aguardente composta e bebida alcoólica, de gengibre |
+| 2208.90.00 | Bebida alcoólica de jurubeba |
+| 2208.90.00 | Bebida alcoólica de óleos essenciais de frutas |
+| 2208.90.00 | Aguardentes simples de plantas ou de frutas |
+| 2208.90.00 | Aguardentes compostas, exceto de alcatrão ou de gengibre |
+| 2208.90.00 | Aperitivos e amargos, de alcachofra ou de maçã |
+| 2208.90.00 | Batidas |
+| 2208.90.00 | Aperitivos e amargos, exceto de alcachofra ou maçã |
+| 2208.90.00 | Outros, exceto álcool etílico e bebida refrescante com teor alcóolico inferior a 8% |
 
 ## ANEXO II
 
@@ -85,4 +104,22 @@ c) cor: azul-marinho combinado com marrom;
 
 (Anexo III da Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013.)
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CAPACIDADE  			(ml)</p>  		</td>  		<td>  			<p>ORIGEM</p>  		</td>  		<td>  			<p>DESTINO</p>  		</td>  		<td>  			<p>SELO  			DE CONTROLE (TIPO/COR)</p>  		</td>  	</tr>  	<tr>  		<td colspan="4">  			<p>I  			- Aguardente de cana ou caninha e aguardente de melaço ou  			cachaça (Código TIPI 2208.40.00)</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p>Mais  			de 180ml</p>  		</td>  		<td rowspan="2">  			<p>Nacional</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td>  			<p>AGUARDENTE/azul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Exportação</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOÓLICAS/azul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Importado</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOÓLICAS/Vermelha</p>  		</td>  	</tr>  	<tr>  		<td colspan="4">  			<p>II  			- Uísque (Código TIPI 2208.30)</p>  		</td>  	</tr>  	<tr>  		<td rowspan="4">  			<p>Mais  			de 180ml</p>  		</td>  		<td rowspan="2">  			<p>Nacional  			(1)</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td>  			<p>UÍSQUE/Verde</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Exportação</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOÓLICAS/azul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licitação</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td>  			<p>UÍSQUE/Vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Importado  			(2)</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td>  			<p>UÍSQUE/Amarelo</p>  		</td>  	</tr>  	<tr>  		<td colspan="4">  			<p>IV  			- Demais bebidas alcoólicas relacionadas no Anexo I</p>  		</td>  	</tr>  	<tr>  		<td rowspan="4">  			<p>Mais  			de 180ml</p>  		</td>  		<td rowspan="2">  			<p>Nacional</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOÓLICAS/Verde</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Exportação</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOÓLICAS/azul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Importado</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  		<td rowspan="2">  			<p>BEBIDAS  			ALCOÓLICAS/Vermelha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Importado  			(2)</p>  		</td>  		<td>  			<p>Mercado  			Interno</p>  		</td>  	</tr>  	<tr>  		<td colspan="4">  			<p>(1)  			Incluídos os produtos de que trata a Portaria MF nº  			108/78</p>  		</td>  	</tr>  	<tr>  		<td colspan="4">  			<p>(2)  			Selagem no Exterior</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CAPACIDADE (ml)</td><td>ORIGEM</td><td>DESTINO</td><td>SELO DE CONTROLE (TIPO/COR)</td></tr>
+<tr><td colspan="4">I - Aguardente de cana ou caninha e aguardente de melaço ou cachaça (Código TIPI 2208.40.00)</td></tr>
+<tr><td rowspan="3">Mais de 180ml</td><td rowspan="2">Nacional</td><td>Mercado Interno</td><td>AGUARDENTE/azul</td></tr>
+<tr><td>Exportação</td><td>BEBIDAS ALCOÓLICAS/azul</td></tr>
+<tr><td>Importado</td><td>Mercado Interno</td><td>BEBIDAS ALCOÓLICAS/Vermelha</td></tr>
+<tr><td colspan="4">II - Uísque (Código TIPI 2208.30)</td></tr>
+<tr><td rowspan="4">Mais de 180ml</td><td rowspan="2">Nacional (1)</td><td>Mercado Interno</td><td>UÍSQUE/Verde</td></tr>
+<tr><td>Exportação</td><td>BEBIDAS ALCOÓLICAS/azul</td></tr>
+<tr><td>Licitação</td><td>Mercado Interno</td><td>UÍSQUE/Vermelho</td></tr>
+<tr><td>Importado (2)</td><td>Mercado Interno</td><td>UÍSQUE/Amarelo</td></tr>
+<tr><td colspan="4">IV - Demais bebidas alcoólicas relacionadas no Anexo I</td></tr>
+<tr><td rowspan="4">Mais de 180ml</td><td rowspan="2">Nacional</td><td>Mercado Interno</td><td>BEBIDAS ALCOÓLICAS/Verde</td></tr>
+<tr><td>Exportação</td><td>BEBIDAS ALCOÓLICAS/azul</td></tr>
+<tr><td>Importado</td><td>Mercado Interno</td><td rowspan="2">BEBIDAS ALCOÓLICAS/Vermelha</td></tr>
+<tr><td>Importado (2)</td><td>Mercado Interno</td></tr>
+<tr><td colspan="4">(1) Incluídos os produtos de que trata a Portaria MF nº 108/78</td></tr>
+<tr><td colspan="4">(2) Selagem no Exterior</td></tr>
+</table>

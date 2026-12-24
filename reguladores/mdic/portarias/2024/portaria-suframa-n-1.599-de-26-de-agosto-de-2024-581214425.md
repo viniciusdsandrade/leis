@@ -35,7 +35,17 @@ JOÃO BOSCO GOMES SARAIVA
 
 Tipos do produto Padrão MASTERBATCH DE POLIETILENO OU DE POLIPROPILENO (APRESENTADO NA FORMA DE GRÂNULOS), cadastrado na Relação Geral de Produtos Padrão SUFRAMA (RGPPS), no código 2268.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TIPO</p></td>      <td rowspan="1" colspan="2"><p>NCM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>005</p></td>      <td rowspan="1" colspan="1"><p>masterbatch de polietileno (PE) colorido ou preto ou branco, em pellets (grãos)</p></td>      <td rowspan="1" colspan="1"><p>3206.49.90</p></td>      <td rowspan="1" colspan="1"><p></p><p>outras matérias corantes inorgânicas ou de outras preparações</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>masterbatch de polietileno (PE) translúcido (conteúdo não polimérico &gt;= 3%), em pellets (grãos)</p></td>      <td rowspan="1" colspan="1"><p>3824.99.39</p></td>      <td rowspan="1" colspan="1"><p></p><p>outras misturas preparações para borracha ou plástico</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6815.99.90</p></td>      <td rowspan="1" colspan="1"><p>outras obras de pedras ou de outras matérias minerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>015</p></td>      <td rowspan="1" colspan="1"><p>marterbatch de polipropileno (PP) colorido ou preto ou branco, em pellets (grãos)</p></td>      <td rowspan="1" colspan="1"><p>3206.49.90</p></td>      <td rowspan="1" colspan="1"><p></p><p>outras matérias corantes inorgânicas ou de outras preparações</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>020</p></td>      <td rowspan="1" colspan="1"><p>masterbatch de polipropileno (PP) translúcido (conteúdo não polimérico &gt;= 3%), em pellets (grãos)</p></td>      <td rowspan="1" colspan="1"><p>3824.99.39</p></td>      <td rowspan="1" colspan="1"><p></p><p>outras misturas preparações para borracha ou plástico</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6815.99.90</p></td>      <td rowspan="1" colspan="1"><p>outras obras de pedras ou de outras matérias minerais</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TIPO</td><td colspan="2">NCM</td></tr>
+<tr><td>Código</td><td>Descrição</td><td>Código</td><td>Descrição</td></tr>
+<tr><td>005</td><td>masterbatch de polietileno (PE) colorido ou preto ou branco, em pellets (grãos)</td><td>3206.49.90</td><td>outras matérias corantes inorgânicas ou de outras preparações</td></tr>
+<tr><td>010</td><td>masterbatch de polietileno (PE) translúcido (conteúdo não polimérico &gt;= 3%), em pellets (grãos)</td><td>3824.99.39</td><td>outras misturas preparações para borracha ou plástico</td></tr>
+<tr><td></td><td></td><td>6815.99.90</td><td>outras obras de pedras ou de outras matérias minerais</td></tr>
+<tr><td>015</td><td>marterbatch de polipropileno (PP) colorido ou preto ou branco, em pellets (grãos)</td><td>3206.49.90</td><td>outras matérias corantes inorgânicas ou de outras preparações</td></tr>
+<tr><td>020</td><td>masterbatch de polipropileno (PP) translúcido (conteúdo não polimérico &gt;= 3%), em pellets (grãos)</td><td>3824.99.39</td><td>outras misturas preparações para borracha ou plástico</td></tr>
+<tr><td></td><td></td><td>6815.99.90</td><td>outras obras de pedras ou de outras matérias minerais</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -43,20 +53,30 @@ Empresas com projetos industriais aprovados no produto padrão MASTERBATCH DE PO
 
 Empresa: B2 POLÍMEROS INDÚSTRIA DE PLÁSTICOS DA AMAZÔNIA LTDA - Inscrição SUFRAMA: 21.0126.76-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>1200</p></td>      <td rowspan="1" colspan="1"><p>05/01/2024</p></td>      <td rowspan="1" colspan="1"><p>DIVERSIFICAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 1200 | 05/01/2024 | DIVERSIFICAÇÃO |
 
 Empresa: CLINGPACK INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA. - Inscrição SUFRAMA: 20.0118.29-3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0169</p></td>      <td rowspan="1" colspan="1"><p>07/04/2022</p></td>      <td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0169 | 07/04/2022 | IMPLANTAÇÃO |
 
 Empresa: PLANET COLOR DA AMAZÔNIA LTDA. - Inscrição SUFRAMA: 21.0182.16-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0662</p></td>      <td rowspan="1" colspan="1"><p>31/01/2023</p></td>      <td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0662 | 31/01/2023 | IMPLANTAÇÃO |
 
 Empresa: TECHNO PLAST FABRICAÇÃO DE EMBALAGENS LTDA. - Inscrição SUFRAMA: 20.0192.12-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0074</p></td>      <td rowspan="1" colspan="1"><p>11/02/2022</p></td>      <td rowspan="1" colspan="1"><p>DIVERSIFICAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0074 | 11/02/2022 | DIVERSIFICAÇÃO |
 
 Empresa: VALGROUP AM INDÚSTRIA DE MASTERBATCH LTDA. - Inscrição SUFRAMA: 20.0152.36-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0498</p></td>      <td rowspan="1" colspan="1"><p>10/10/2022</p></td>      <td rowspan="1" colspan="1"><p>DIVERSIFICAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0498 | 10/10/2022 | DIVERSIFICAÇÃO |

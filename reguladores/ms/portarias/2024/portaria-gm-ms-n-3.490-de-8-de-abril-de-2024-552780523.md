@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>313170</p></td>      <td rowspan="1" colspan="1"><p>MAUÁ</p></td>      <td rowspan="1" colspan="1"><p>CTN CLÍNICA DE NEFROLOGIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>7760094</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>190676</p></td>      <td rowspan="1" colspan="1"><p>15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 313170 | MAUÁ | CTN CLÍNICA DE NEFROLOGIA LTDA | 7760094 | ESTADUAL | 190676 | 15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |

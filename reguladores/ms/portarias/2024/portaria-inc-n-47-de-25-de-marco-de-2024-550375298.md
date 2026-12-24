@@ -21,7 +21,10 @@ A Diretora do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso
 
 **Art. 1º.** Tornar pública a listagem dos alunos concluintes dos cursos de pós-graduação para o prosseguimento das atividades de validação de registros acadêmicos e certificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ALUNO</p></td>      <td rowspan="1" colspan="1"><p>CREFITO</p></td>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>ANO DE CONCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tatiana Paiva de Adalto</p></td>      <td rowspan="1" colspan="1"><p>084185-F</p></td>      <td rowspan="1" colspan="1"><p>Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hermes Henrique Ferreira Filho</p></td>      <td rowspan="1" colspan="1"><p>313840-F</p></td>      <td rowspan="1" colspan="1"><p>Fisioterapia Cardiovascular</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>    </tbody>   </table>
+| ALUNO | CREFITO | CURSO | ANO DE CONCLUSÃO |
+| --- | --- | --- | --- |
+| Tatiana Paiva de Adalto | 084185-F | Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal | 2023 |
+| Hermes Henrique Ferreira Filho | 313840-F | Fisioterapia Cardiovascular | 2023 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de publicação.
 

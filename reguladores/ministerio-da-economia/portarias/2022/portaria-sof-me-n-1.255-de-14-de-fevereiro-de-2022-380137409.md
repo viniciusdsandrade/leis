@@ -69,6 +69,13 @@ Ajuste no período de solicitação à SOF/SETO/ME de créditos suplementares au
 
 TABELA I - ..............................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE DE ALTERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPOS DE DESPESAS ATENDIDAS</p></td>      <td rowspan="1" colspan="1"><p>TIPOS DE ALTERAÇÃO ORÇAMENTÁRIA</p></td>      <td rowspan="1" colspan="2"><p>PERÍODO PARA SOLICITAÇÃO À SOF/SETO/ME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>..........................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Créditos Suplementares autorizados na LOA</p></td>      <td rowspan="1" colspan="1"><p>.......</p></td>      <td rowspan="1" colspan="1"><p>..........</p></td>      <td rowspan="1" colspan="2"><p>............</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RP 7</p></td>      <td rowspan="1" colspan="1"><p>185 e 187</p></td>      <td rowspan="1" colspan="2"><p>Primeiro decêndio de abril, de junho, de setembro e de novembro.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>...................................................</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CLASSE DE ALTERAÇÃO</td><td>TIPOS DE DESPESAS ATENDIDAS</td><td>TIPOS DE ALTERAÇÃO ORÇAMENTÁRIA</td><td colspan="2">PERÍODO PARA SOLICITAÇÃO À SOF/SETO/ME</td></tr>
+<tr><td colspan="5">..........................</td></tr>
+<tr><td>Créditos Suplementares autorizados na LOA</td><td>.......</td><td>..........</td><td colspan="2">............</td></tr>
+<tr><td></td><td>RP 7</td><td>185 e 187</td><td colspan="2">Primeiro decêndio de abril, de junho, de setembro e de novembro.</td></tr>
+<tr><td colspan="5">...................................................</td></tr>
+</table>
 
 .............................................................................................................................

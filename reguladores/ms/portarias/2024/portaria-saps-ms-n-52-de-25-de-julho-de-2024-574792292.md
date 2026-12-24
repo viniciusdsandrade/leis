@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140500/2023-17</p></td>      <td rowspan="1" colspan="1"><p>XXX.503.842-XX</p></td>      <td rowspan="1" colspan="1"><p>DIEGO CAMELO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1305938</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>TEFÉ</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140500/2023-17 | XXX.503.842-XX | DIEGO CAMELO DOS SANTOS | 1305938 | AM | TEFÉ | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140500/2023-17</p></td>      <td rowspan="1" colspan="1"><p>XXX.503.842-XX</p></td>      <td rowspan="1" colspan="1"><p>DIEGO CAMELO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4306280</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TRÊS COROAS</p></td>      <td rowspan="1" colspan="1"><p>19/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140500/2023-17 | XXX.503.842-XX | DIEGO CAMELO DOS SANTOS | 4306280 | RS | TRÊS COROAS | 19/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

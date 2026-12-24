@@ -43,4 +43,15 @@ LUIZ HENRIQUE MANDETTA
 
 UNIDADES MÓVEIS
 
-<table><tr></tr><tr><td><p>Município para repasse</p></td><td><p>USB</p></td><td><p>USA</p></td><td><p>Valor de repasse mensal</p></td><td><p>Valor do Repasse Anual</p></td><td><p>Competência para devolução</p></td></tr><tr><td><p>Belém de Maria</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td><p>A partir de janeiro de 2017</p></td></tr><tr><td><p>Cortês</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td><p>Glória do Goitá</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td><p>Jaqueira</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td><p>Lagoa de Itaenga</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td><p>Lagoa dos Gatos</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td><p>Palmares</p></td><td><p>01</p></td><td><p>01</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td></td><td></td><td></td><td><p>R$ 38.500,00</p></td><td><p>R$ 462.000,00</p></td><td></td></tr><tr><td><p>Paudalho</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr><tr><td><p>São Vicente Férrer</p></td><td><p>01</p></td><td><p></p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 157.500,00</p></td><td></td></tr></table>
+| Município para repasse | USB | USA | Valor de repasse mensal | Valor do Repasse Anual | Competência para devolução |
+| --- | --- | --- | --- | --- | --- |
+| Belém de Maria | 01 |  | R$ 13.125,00 | R$ 157.500,00 | A partir de janeiro de 2017 |
+| Cortês | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |
+| Glória do Goitá | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |
+| Jaqueira | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |
+| Lagoa de Itaenga | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |
+| Lagoa dos Gatos | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |
+| Palmares | 01 | 01 | R$ 13.125,00 | R$ 157.500,00 |  |
+|  |  |  | R$ 38.500,00 | R$ 462.000,00 |  |
+| Paudalho | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |
+| São Vicente Férrer | 01 |  | R$ 13.125,00 | R$ 157.500,00 |  |

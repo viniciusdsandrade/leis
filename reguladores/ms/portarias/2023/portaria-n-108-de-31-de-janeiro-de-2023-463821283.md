@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 23 CE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Unimed Fortaleza Sociedade Cooperativa Médica LTDA - Hospital Regional Unimed</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 05.868.278/0002-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3242587</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Visconde do Rio Branco, nº 4.000, Bairro: São João do Tauape, Fortaleza/CE, CEP: 60.055-172.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 23 CE 05
+
+I - denominação: Unimed Fortaleza Sociedade Cooperativa Médica LTDA - Hospital Regional Unimed
+
+II - CNPJ: 05.868.278/0002-80
+
+III - CNES: 3242587
+
+IV - endereço: Avenida Visconde do Rio Branco, nº 4.000, Bairro: São João do Tauape, Fortaleza/CE, CEP: 60.055-172.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,31 @@ FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 23 CE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Rêgo Coêlho, cirurgião geral, CRM 8269 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Amaury de Castro e Silva Filho, cirurgião geral e do aparelho digestivo, CRM 8969 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Denissa Ferreira Gomes de Mesquita, cirurgiã geral, CRM 9324 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: João Ivo Xavier Rocha, cirurgião geral e do aparelho digestivo, CRM 15076 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: José Francisco Rêgo e Silva Filho, cirurgião geral e do aparelho digestivo, CRM 14096 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lívia Melo Carone, gastroenterologista, CRM 10760 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Ramon Rawache Barbosa Moreira de Lima, cirurgião geral e do aparelho digestivo, CRM 13264 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Marcos Aurélio Pessoa Barros, cirurgião geral e cancerologista cirúrgico, CRM 5882 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Tarciso Daniel dos Santos da Rocha, gastroenterologista, CRM 7882 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Marcelo Lima Mont'Alverne Rangel, antesesiologista, CRM 6872 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Daniel Alves Maciel, antesesiologista, CRM 10853 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 23 CE 05
+
+I - responsável técnico: Gustavo Rêgo Coêlho, cirurgião geral, CRM 8269 - CE;
+
+II - membro: Amaury de Castro e Silva Filho, cirurgião geral e do aparelho digestivo, CRM 8969 - CE;
+
+III - membro: Denissa Ferreira Gomes de Mesquita, cirurgiã geral, CRM 9324 - CE;
+
+IV - membro: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE;
+
+V - membro: João Ivo Xavier Rocha, cirurgião geral e do aparelho digestivo, CRM 15076 - CE;
+
+VI - membro: José Francisco Rêgo e Silva Filho, cirurgião geral e do aparelho digestivo, CRM 14096 - CE;
+
+VII - membro: Lívia Melo Carone, gastroenterologista, CRM 10760 - CE;
+
+VIII - membro: Ramon Rawache Barbosa Moreira de Lima, cirurgião geral e do aparelho digestivo, CRM 13264 - CE;
+
+IX - membro: Marcos Aurélio Pessoa Barros, cirurgião geral e cancerologista cirúrgico, CRM 5882 - CE;
+
+X - membro: Tarciso Daniel dos Santos da Rocha, gastroenterologista, CRM 7882 - CE;
+
+XI - membro: Marcelo Lima Mont'Alverne Rangel, antesesiologista, CRM 6872 - CE;
+
+XII - membro: Daniel Alves Maciel, antesesiologista, CRM 10853 - CE.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para a equipe especializada e o estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

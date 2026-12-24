@@ -29,7 +29,15 @@ CONSIDERANDO o que consta na Nota Técnica SEI no 14683/2020/ME, de 20 de abril 
 
 Direito Antidumping Definitivo
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (em %)</p></td></tr><tr><td><p>China</p></td><td><p>Shanghai Chlor-Alkali Chemical Co., Ltd.</p></td><td><p>21,6</p></td></tr><tr><td></td><td><p>Suzhou Huansu Plastics Co., Ltd.</p></td><td><p>21,6</p></td></tr><tr><td></td><td><p>Tianjin Dagu Chemical Co., Ltd.</p></td><td><p>21,6</p></td></tr><tr><td></td><td><p>LG Dagu Chemical Co., Ltd.</p></td><td><p>21,6</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>21,6</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chem Ltd.</p></td><td><p>2,7</p></td></tr><tr><td></td><td><p>Demais, exceto Hanwha Solutions Corporation</p></td><td><p>18,9</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em %) |
+| --- | --- | --- |
+| China | Shanghai Chlor-Alkali Chemical Co., Ltd. | 21,6 |
+|  | Suzhou Huansu Plastics Co., Ltd. | 21,6 |
+|  | Tianjin Dagu Chemical Co., Ltd. | 21,6 |
+|  | LG Dagu Chemical Co., Ltd. | 21,6 |
+|  | Demais empresas | 21,6 |
+| Coreia do Sul | LG Chem Ltd. | 2,7 |
+|  | Demais, exceto Hanwha Solutions Corporation | 18,9 |
 
 " (NR)
 

@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Reserva para Emendas Impositivas Individuais</p></td><td><p>0</p></td><td><p>1.991.566.633</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.991.566.633</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>1.991.566.633</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.991.566.633</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+|  | Reserva para Emendas Impositivas Individuais | 0 | 1.991.566.633 | 0 | 0 | 1.991.566.633 |
+| TOTAL |  | 0 | 1.991.566.633 | 0 | 0 | 1.991.566.633 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +44,22 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20000</p></td><td><p>Presidência da República</p></td><td><p>0</p></td><td><p>124.813</p></td><td><p>0</p></td><td><p>0</p></td><td><p>124.813</p></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>110.867.327</p></td><td><p>0</p></td><td><p>0</p></td><td><p>110.867.327</p></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>6.104.430</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.104.430</p></td></tr><tr><td><p>25000</p></td><td><p>Ministério da Economia</p></td><td><p>0</p></td><td><p>5.937.213</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5.937.213</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>117.997.720</p></td><td><p>0</p></td><td><p>0</p></td><td><p>117.997.720</p></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>31.938.673</p></td><td><p>0</p></td><td><p>0</p></td><td><p>31.938.673</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>1.026.847.560</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.026.847.560</p></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>815.200</p></td><td><p>0</p></td><td><p>0</p></td><td><p>815.200</p></td></tr><tr><td><p>44000</p></td><td><p>Ministério do Meio Ambiente</p></td><td><p>0</p></td><td><p>1.714.890</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.714.890</p></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>68.825.902</p></td><td><p>0</p></td><td><p>0</p></td><td><p>68.825.902</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>390.198.405</p></td><td><p>0</p></td><td><p>0</p></td><td><p>390.198.405</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>53.725.839</p></td><td><p>0</p></td><td><p>0</p></td><td><p>53.725.839</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>148.156.131</p></td><td><p>0</p></td><td><p>0</p></td><td><p>148.156.131</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>28.312.530</p></td><td><p>0</p></td><td><p>0</p></td><td><p>28.312.530</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>1.991.566.633</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.991.566.633</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 20000 | Presidência da República | 0 | 124.813 | 0 | 0 | 124.813 |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 110.867.327 | 0 | 0 | 110.867.327 |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 6.104.430 | 0 | 0 | 6.104.430 |
+| 25000 | Ministério da Economia | 0 | 5.937.213 | 0 | 0 | 5.937.213 |
+| 26000 | Ministério da Educação | 0 | 117.997.720 | 0 | 0 | 117.997.720 |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 31.938.673 | 0 | 0 | 31.938.673 |
+| 36000 | Ministério da Saúde | 0 | 1.026.847.560 | 0 | 0 | 1.026.847.560 |
+| 39000 | Ministério da Infraestrutura | 0 | 815.200 | 0 | 0 | 815.200 |
+| 44000 | Ministério do Meio Ambiente | 0 | 1.714.890 | 0 | 0 | 1.714.890 |
+| 52000 | Ministério da Defesa | 0 | 68.825.902 | 0 | 0 | 68.825.902 |
+| 53000 | Ministério do Desenvolvimento Regional | 0 | 390.198.405 | 0 | 0 | 390.198.405 |
+| 54000 | Ministério do Turismo | 0 | 53.725.839 | 0 | 0 | 53.725.839 |
+| 55000 | Ministério da Cidadania | 0 | 148.156.131 | 0 | 0 | 148.156.131 |
+| 81000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 28.312.530 | 0 | 0 | 28.312.530 |
+| TOTAL |  | 0 | 1.991.566.633 | 0 | 0 | 1.991.566.633 |

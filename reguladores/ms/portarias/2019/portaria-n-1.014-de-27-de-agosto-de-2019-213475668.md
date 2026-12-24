@@ -37,7 +37,15 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 14 MG 01</p></td></tr><tr><td><p>II - denominação: Hospital Universitário da Universidade Federal de Juiz de Fora</p></td></tr><tr><td><p>III - CNPJ: 21.195.755/0002-40</p></td></tr><tr><td><p>IV - CNES: 2218798</p></td></tr><tr><td><p>V - endereço: Avenida Eugênio do Nascimento, S/N, Bairro: Aeroporto, Juiz de Fora/MG, CEP: 36.038-330.</p></td></tr></table>
+I - Nº do SNT: 2 01 14 MG 01
+
+II - denominação: Hospital Universitário da Universidade Federal de Juiz de Fora
+
+III - CNPJ: 21.195.755/0002-40
+
+IV - CNES: 2218798
+
+V - endereço: Avenida Eugênio do Nascimento, S/N, Bairro: Aeroporto, Juiz de Fora/MG, CEP: 36.038-330.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,17 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 14 MG 01</p></td></tr><tr><td><p>II - responsável técnico: Hélady Sanders Pinheiro, nefrologista, CRM 30067;</p></td></tr><tr><td><p>III - membro: Moisés Carminatti, nefrologista, CRM 41897;</p></td></tr><tr><td><p>IV - membro: Fabiana Oliveira Bastos Bonato, nefrologista, CRM 46974;</p></td></tr><tr><td><p>V - membro: Humberto Elias Lopes, urologista, CRM 25598;</p></td></tr><tr><td><p>VI - membro: André Avarese de Figueiredo, urologista, CRM 38618.</p></td></tr></table>
+I - Nº do SNT: 1 01 14 MG 01
+
+II - responsável técnico: Hélady Sanders Pinheiro, nefrologista, CRM 30067;
+
+III - membro: Moisés Carminatti, nefrologista, CRM 41897;
+
+IV - membro: Fabiana Oliveira Bastos Bonato, nefrologista, CRM 46974;
+
+V - membro: Humberto Elias Lopes, urologista, CRM 25598;
+
+VI - membro: André Avarese de Figueiredo, urologista, CRM 38618.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

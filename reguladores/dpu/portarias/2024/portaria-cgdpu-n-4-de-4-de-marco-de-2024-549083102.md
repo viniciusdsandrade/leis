@@ -21,7 +21,17 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Maria / RS</p></td>      <td rowspan="1" colspan="1"><p>06 e 07 de maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguaiana / RS</p></td>      <td rowspan="1" colspan="1"><p>09 e 10 de maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bagé / RS</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canoas / RS</p></td>      <td rowspan="1" colspan="1"><p>16 e 17 de maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Macapá / AP</p></td>      <td rowspan="1" colspan="1"><p>27 e 28 de maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belém / PA</p></td>      <td rowspan="1" colspan="1"><p>29 e 31 de maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santarém / PA</p></td>      <td rowspan="1" colspan="1"><p>03 e 04 de junho 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mogi das Cruzes / SP</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de junho de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São José dos Campos / SP</p></td>      <td rowspan="1" colspan="1"><p>12 e 13 de junho de 2024</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Santa Maria / RS | 06 e 07 de maio de 2024 |
+| Uruguaiana / RS | 09 e 10 de maio de 2024 |
+| Bagé / RS | 13 e 14 de maio de 2024 |
+| Canoas / RS | 16 e 17 de maio de 2024 |
+| Macapá / AP | 27 e 28 de maio de 2024 |
+| Belém / PA | 29 e 31 de maio de 2024 |
+| Santarém / PA | 03 e 04 de junho 2024 |
+| Mogi das Cruzes / SP | 10 e 11 de junho de 2024 |
+| São José dos Campos / SP | 12 e 13 de junho de 2024 |
 
 **Art. 2º** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

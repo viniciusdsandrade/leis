@@ -19,7 +19,9 @@ O SECRETÁRIO DO AUDIOVISUAL DO MINISTÉRIO DA CULTURA, no uso da atribuição q
 
 **Art. 1°** Selecionar, com base no item 9.2 do Edital, o seguinte projeto constante na lista de reserva:
 
-<table><tr></tr><tr><td><p>Pronac</p></td><td><p>Nome do Projeto</p></td><td><p>Proponente</p></td><td><p>UF</p></td><td><p>Categoria</p></td><td><p>Média Final</p></td></tr><tr><td><p>174055</p></td><td><p>A Bicicleta</p></td><td><p>Milena Ribeiro Magalhães</p></td><td><p>GO</p></td><td><p>Carmen Santos</p></td><td><p>18,17</p></td></tr></table>
+| Pronac | Nome do Projeto | Proponente | UF | Categoria | Média Final |
+| --- | --- | --- | --- | --- | --- |
+| 174055 | A Bicicleta | Milena Ribeiro Magalhães | GO | Carmen Santos | 18,17 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

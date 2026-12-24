@@ -669,20 +669,170 @@ ROGÉRIO MARINHO
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</p></td><td><p>Formulário de Solicitação para Ação de Desenvolvimento (ANEXO I)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>IDENTIFICAÇÃO DO SERVIDOR</p></td><td></td></tr><tr><td><p>NOME:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>CARGO EFETIVO:</p></td><td><p>MAT. SIAPE:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>FUNÇÃO DE CONFIANÇA/CARGO EM COMISSÃO:</p></td><td><p>CÓDIGO:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>ÓRGÃO DE ORIGEM:</p></td><td><p>UNIDADE DE EXERCÍCIO:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>TELEFONE E/OU CELULAR:</p></td><td><p>E-MAIL:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>ÚLTIMA PARTICIPAÇÃO EM AÇÃO DE DESENVOLVIMENTO (DIA/MÊS/ANO):</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr></table>
+| MINISTÉRIO DO DESENVOLVIMENTO REGIONAL | Formulário de Solicitação para Ação de Desenvolvimento (ANEXO I) |
+| --- | --- |
+| IDENTIFICAÇÃO DO SERVIDOR |  |
+| NOME: |  |
+| CARGO EFETIVO: | MAT. SIAPE: |
+| FUNÇÃO DE CONFIANÇA/CARGO EM COMISSÃO: | CÓDIGO: |
+| ÓRGÃO DE ORIGEM: | UNIDADE DE EXERCÍCIO: |
+| TELEFONE E/OU CELULAR: | E-MAIL: |
+| ÚLTIMA PARTICIPAÇÃO EM AÇÃO DE DESENVOLVIMENTO (DIA/MÊS/ANO): |  |
 
-<table><tr></tr><tr><td><p>ATRIBUIÇÕES DO SERVIDOR:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>DADOS DA AÇÃO/ENTIDADE PROMOTORA</p></td><td></td></tr><tr><td><p>AÇÃO:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>LOCAL:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>PERÍODO DE REALIZAÇÃO DA AÇÃO:</p></td><td><p>HORÁRIO:</p></td><td><p>CARGA HORÁRIA TOTAL E SEMANAL:</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>PERÍODO DE TRÂNSITO, SE NECESSÁRIO:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>PREVISTO NO PLANO DE DESENVOLVIMENTO DE PESSOAS?</p></td><td></td></tr><tr><td><p>(Marque com um "X")</p></td><td></td></tr><tr><td><p>SIM ( ) NÃO ( )</p></td><td></td></tr><tr><td><p>CÓPIA DO TRECHO DO PDP EM QUE ESTÁ PREVISTA A NECESSIDADE DE DESENVOLVIMENTO:</p></td><td></td></tr><tr><td><p>RAZÃO SOCIAL DA INSTITUIÇÃO PROMOTORA:</p></td><td><p>CNPJ:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>TELEFONE:</p></td><td><p>E-MAIL:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>ENDEREÇO:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>VALOR DA TAXA DE INSCRIÇÃO:</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>CUSTOS PREVISTOS COM DIÁRIAS E PASSAGENS, SE HOUVER:</p></td><td></td></tr><tr><td><p>CRITÉRIO DE SELEÇÃO DO FORNECEDOR:</p></td><td></td></tr><tr><td><p>(Dentre as opções existentes no mercado, discorra sobre os motivos pelos quais entende-se que o fornecedor escolhido é o mais adequado para o atendimento da necessidade de desenvolvimento)</p></td><td></td></tr><tr><td><p>JUSTIFICATIVA PARA PARTICIPAÇÃO</p></td><td></td></tr><tr><td><p>Justifique a importância da ação de desenvolvimento, estabelecendo:</p></td><td></td></tr><tr><td><p>a) Vínculo do conteúdo programático com as atividades desenvolvidas e com as metas e os objetivos institucionais:</p></td><td></td></tr><tr><td><p>b) Oportunidades de melhoria no processo de trabalho após a participação:</p></td><td></td></tr><tr><td><p>COMPROMISSO E ESCOPO DE DISSEMINAÇÃO</p></td><td></td></tr><tr><td><p>Descrever como será disseminado o conhecimento adquirido na ação de desenvolvimento (Ex.: Curso, Seminário, Roda de Conversa, Manual, Relatório, Treinamento em Serviço).</p></td><td><p></p></td></tr></table>
+| ATRIBUIÇÕES DO SERVIDOR: |  |  |
+| --- | --- | --- |
+| DADOS DA AÇÃO/ENTIDADE PROMOTORA |  |  |
+| AÇÃO: |  |  |
+| LOCAL: |  |  |
+| PERÍODO DE REALIZAÇÃO DA AÇÃO: | HORÁRIO: | CARGA HORÁRIA TOTAL E SEMANAL: |
+| PERÍODO DE TRÂNSITO, SE NECESSÁRIO: |  |  |
+| PREVISTO NO PLANO DE DESENVOLVIMENTO DE PESSOAS? |  |  |
+| (Marque com um "X") |  |  |
+| SIM ( ) NÃO ( ) |  |  |
+| CÓPIA DO TRECHO DO PDP EM QUE ESTÁ PREVISTA A NECESSIDADE DE DESENVOLVIMENTO: |  |  |
+| RAZÃO SOCIAL DA INSTITUIÇÃO PROMOTORA: | CNPJ: |  |
+| TELEFONE: | E-MAIL: |  |
+| ENDEREÇO: |  |  |
+| VALOR DA TAXA DE INSCRIÇÃO: |  |  |
+| CUSTOS PREVISTOS COM DIÁRIAS E PASSAGENS, SE HOUVER: |  |  |
+| CRITÉRIO DE SELEÇÃO DO FORNECEDOR: |  |  |
+| (Dentre as opções existentes no mercado, discorra sobre os motivos pelos quais entende-se que o fornecedor escolhido é o mais adequado para o atendimento da necessidade de desenvolvimento) |  |  |
+| JUSTIFICATIVA PARA PARTICIPAÇÃO |  |  |
+| Justifique a importância da ação de desenvolvimento, estabelecendo: |  |  |
+| a) Vínculo do conteúdo programático com as atividades desenvolvidas e com as metas e os objetivos institucionais: |  |  |
+| b) Oportunidades de melhoria no processo de trabalho após a participação: |  |  |
+| COMPROMISSO E ESCOPO DE DISSEMINAÇÃO |  |  |
+| Descrever como será disseminado o conhecimento adquirido na ação de desenvolvimento (Ex.: Curso, Seminário, Roda de Conversa, Manual, Relatório, Treinamento em Serviço). |  |  |
 
-<table><tr></tr><tr><td><p>MEMBRO DA EQUIPE DE PLANEJAMENTO</p><p></p></td></tr><tr><td><p>(Preencher este campo somente se o valor total do curso exceder ao limite constante dos incisos I e II do art. 24 da Lei n. 8.666)</p><p></p></td></tr><tr><td><p>Indique o(s) membro(s) da equipe demandante para participar da Equipe de Planejamento e, se necessário, o responsável pela fiscalização.</p><p></p></td></tr><tr><td><p>Nome(s): Matrícula(s) SIAPE:</p><p></p></td></tr><tr><td><p>DECLARO TER CONHECIMENTO DAS EXIGÊNCIAS CONSTANTES NA PORTARIA MDR XX, DE XX DE XX DE XXXX, ESPECIALMENTE OS ARTIGOS 22 A 26, E QUE O NÃO CUMPRIMENTO DE SEUS DISPOSITIVOS IMPLICARÁ NAS SANÇÕES E PENALIDADES PREVISTAS NO REFERIDO NORMATIVO.</p><p></p></td></tr><tr><td><p>ASSINATURA ELETRÔNICA DO SERVIDOR ASSINATURA ELETRÔNICA DA CHEFIA IMEDIATA</p><p></p></td></tr></table>
+MEMBRO DA EQUIPE DE PLANEJAMENTO
 
-<table><tr></tr><tr><td><p>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</p></td><td><p>Formulário de Avaliação de Ação de Desenvolvimento (ANEXO II)</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>IDENTIFICAÇÃO DO SERVIDOR</p><p></p></td></tr><tr><td><p>NOME:</p><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>CARGO EFETIVO:</p></td><td><p>MAT. SIAPE:</p><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>FUNÇÃO DE CONFIANÇA/CARGO EM COMISSÃO:</p></td><td><p>CÓDIGO:</p><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>ÓRGÃO DE ORIGEM:</p></td><td><p>UNIDADE DE EXERCÍCIO:</p><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>TELEFONE:</p></td><td><p>E-MAIL:</p><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>DADOS DA AÇÃO/ENTIDADE PROMOTORA</p><p></p></td></tr><tr><td><p>AÇÃO:</p><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>LOCAL:</p><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>PERÍODO DE REALIZAÇÃO DA AÇÃO:</p></td><td><p>HORÁRIO:</p></td><td><p>CARGA HORÁRIA TOTAL E SEMANAL:</p><p></p></td></tr><tr><td></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td><p></p></td></tr><tr><td><p>INSTITUIÇÃO PROMOTORA:</p><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>AVALIAÇÃO OBJETIVA</p><p></p></td></tr><tr><td><p>CARGA HORÁRIA</p><p></p></td></tr><tr><td><p>A carga horária da ação foi: (selecionar apenas uma opção)</p><p></p></td></tr><tr><td><p>( ) suficiente.</p><p></p></td></tr><tr><td><p>( ) excessiva. Que carga horária você sugeriria? _______________ horas</p><p></p></td></tr><tr><td><p>( ) insuficiente. Que carga horária você sugeriria? _______________ horas</p><p></p></td></tr><tr><td><p>INSTRUTOR</p><p></p></td></tr><tr><td><p>Em relação ao(s) instrutor(es), considera-se: (selecionar apenas uma opção para cada critério)</p><p></p></td></tr></table>
+(Preencher este campo somente se o valor total do curso exceder ao limite constante dos incisos I e II do art. 24 da Lei n. 8.666)
 
-<table><tr></tr><tr><td><p>ITEM/CONCEITO</p></td><td><p>ÓTIMO</p></td><td><p>BOM</p></td><td><p>REGULAR</p></td><td><p>RUIM</p></td></tr><tr><td><p>PONTUALIDADE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DOMÍNIO DO ASSUNTO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ADEQUAÇÃO DA METODOLOGIA/DIDÁTICA</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DISTRIBUIÇÃO DO CONTEÚDO EM FUNÇÃO DA CARGA HORÁRIA</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ESCLARECIMENTO DE DÚVIDAS</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CUMPRIMENTO DA PROPOSTA INSTRUCIONAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>INSTALAÇÕES FÍSICAS</p></td></tr><tr><td><p>Em relação às instalações físicas, considera-se: (selecionar apenas um conceito para cada item)</p></td></tr><tr><td><p>ITEM/CONCEITO</p></td><td><p>ÓTIMO</p></td><td><p>BOM</p></td><td><p>REGULAR</p></td><td><p>RUIM</p></td></tr><tr><td><p>CLIMATIZAÇÃO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ILUMINAÇÃO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ACÚSTICA</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ACESSIBILIDADE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ERGONOMIA E FUNCIONALIDADE DO ESPAÇO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>BANHEIROS</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECURSOS INSTRUCIONAIS (EX.: DATASHOW, FLIPCHART, APOSTILA)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>AÇÃO DE DESENVOLVIMENTO</p></td></tr><tr><td><p>Em relação à ação de desenvolvimento, considera-se: (selecionar apenas um conceito para cada item)</p></td></tr><tr><td><p>ITEM/CONCEITO</p></td><td><p>ÓTIMO</p></td><td><p>BOM</p></td><td><p>REGULAR</p></td><td><p>RUIM</p></td></tr></table>
+Indique o(s) membro(s) da equipe demandante para participar da Equipe de Planejamento e, se necessário, o responsável pela fiscalização.
 
-<table><tr></tr><tr><td><p>SATISFAÇÃO EM RELAÇÃO À AÇÃO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p><p></p></td></tr><tr><td><p>ABRANGÊNCIA DO CONTEÚDO MINISTRADO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p><p></p></td></tr><tr><td><p>RELEVÂNCIA DO CONTEÚDO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p><p></p></td></tr><tr><td><p>Você acha importante que outros servidores do MDR participem desta ação?</p><p></p></td></tr><tr><td><p>( ) Sim ( ) Não</p><p></p></td></tr><tr><td><p>AVALIAÇÃO SUBJETIVA</p><p></p></td></tr><tr><td><p>Comentários e sugestões:</p><p></p></td></tr><tr><td><p>Atesto que o serviço foi prestado em conformidade com o prospecto/folder da ação de desenvolvimento.</p></td></tr><tr><td><p>ASSINATURA ELETRÔNICA DO SERVIDOR</p><p></p></td></tr></table>
+Nome(s): Matrícula(s) SIAPE:
 
-<table><tr></tr><tr><td><p>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</p></td><td><p>Formulário de Solicitação de Licença para Capacitação(ANEXO III)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>IDENTIFICAÇÃO DO SERVIDOR</p></td><td></td></tr><tr><td><p>NOME:</p></td><td></td></tr><tr><td><p>FORMAÇÃO:</p></td><td></td></tr><tr><td><p>( ) NÍVEL MÉDIO</p></td><td></td></tr><tr><td><p>( ) NÍVEL SUPERIOR, EM (CURSO):</p></td><td></td></tr><tr><td><p>( ) PÓS-GRADUAÇÃO LATO SENSU, EM (CURSO):</p></td><td></td></tr><tr><td><p>( ) PÓS-GRADUAÇÃO STRICTO SENSU, EM (CURSO):</p></td><td></td></tr><tr><td><p>( ) OUTRO:</p></td><td></td></tr><tr><td><p>CARGO EFETIVO:</p></td><td><p>MAT. SIAPE:</p></td><td></td></tr><tr><td><p>FUNÇÃO DE CONFIANÇA/CARGO EM COMISSÃO:</p></td><td><p>CÓDIGO:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>ÓRGÃO DE ORIGEM:</p></td><td><p>UNIDADE DE EXERCÍCIO:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>TELEFONE E/OU CELULAR:</p></td><td><p>E-MAIL:</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>ÚLTIMA PARTICIPAÇÃO EM AÇÃO DE DESENVOLVIMENTO (DIA/MÊS/ANO):</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ATRIBUIÇÕES DO SERVIDOR:</p></td><td></td></tr><tr><td><p>DADOS DA AÇÃO/ENTIDADE PROMOTORA</p></td><td></td></tr><tr><td><p>MOTIVO DA SOLICITAÇÃO:</p></td><td></td></tr><tr><td><p>( ) ação(ões) de desenvolvimento presenciais ou a distância.</p></td><td></td></tr><tr><td><p>( ) elaboração de monografia, trabalho de conclusão de curso, dissertação de mestrado ou tese de doutorado.</p></td><td></td></tr><tr><td><p>( ) participação em curso presencial ou intercâmbio para aprendizado de língua estrangeira, quando recomendável ao exercício de suas atividades.</p></td><td></td></tr><tr><td><p>Curso conjugado com:</p></td><td></td></tr><tr><td><p>( ) atividades práticas em posto de trabalho, em órgão ou entidade da administração pública direta ou indireta dos entes federativos, dos Poderes da União ou de outros países ou em organismos internacionais; ou</p></td><td></td></tr><tr><td><p>( ) realização de atividade voluntária em entidade que preste serviços dessa natureza, no País ou no exterior.</p></td><td></td></tr></table>
+DECLARO TER CONHECIMENTO DAS EXIGÊNCIAS CONSTANTES NA PORTARIA MDR XX, DE XX DE XX DE XXXX, ESPECIALMENTE OS ARTIGOS 22 A 26, E QUE O NÃO CUMPRIMENTO DE SEUS DISPOSITIVOS IMPLICARÁ NAS SANÇÕES E PENALIDADES PREVISTAS NO REFERIDO NORMATIVO.
 
-<table><tr></tr><tr><td><p>TÍTULO DA AÇÃO:</p><p></p></td></tr><tr><td><p>LOCAL:</p><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>PERÍODO DE REALIZAÇÃO DA AÇÃO:</p></td><td><p>HORÁRIO:</p></td><td><p>CARGA HORÁRIA TOTAL E SEMANAL:</p><p></p></td></tr><tr><td></td><td></td><td><p></p></td></tr><tr><td><p>PERÍODO DE TRÂNSITO, SE NECESSÁRIO:</p><p></p></td></tr><tr><td><p>PREVISTO NO PLANO DE DESENVOLVIMENTO DE PESSOAS?</p><p></p></td></tr><tr><td><p>(Marque com um "X")</p><p></p></td></tr><tr><td><p>SIM ( ) NÃO ( )</p><p></p></td></tr><tr><td><p>CÓPIA DO TRECHO DO PDP EM QUE ESTÁ PREVISTA A NECESSIDADE DE DESENVOLVIMENTO:</p><p></p></td></tr><tr><td><p>RAZÃO SOCIAL DA INSTITUIÇÃO PROMOTORA:</p></td><td><p>CNPJ:</p><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>TELEFONE:</p></td><td><p>E-MAIL:</p><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>ENDEREÇO:</p><p></p></td></tr><tr><td><p>VALOR DA TAXA DE INSCRIÇÃO:</p><p></p></td></tr><tr><td><p>CUSTOS PREVISTOS COM DIÁRIAS E PASSAGENS, SE HOUVER:</p><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>JUSTIFICATIVA PARA PARTICIPAÇÃO</p><p></p></td></tr><tr><td><p>Justifique a importância da ação de desenvolvimento, estabelecendo:</p><p></p></td></tr><tr><td><p>a) Vínculo do conteúdo programático com as atividades desenvolvidas e com as metas e os objetivos institucionais:</p><p></p></td></tr><tr><td><p>b) Oportunidades de melhoria no processo de trabalho após a participação:</p><p></p></td></tr><tr><td><p>COMPROMISSO E ESCOPO DE DISSEMINAÇÃO</p><p></p></td></tr><tr><td><p>Descrever como será disseminado o conhecimento adquirido na ação de desenvolvimento (Ex.: Curso, Seminário, Roda de Conversa, Manual, Relatório, Treinamento em Serviço).</p><p></p></td></tr><tr><td><p>TERMO DE COMPROMISSO</p><p></p></td></tr><tr><td><p>COMPROMETO-ME A:</p><p></p></td></tr><tr><td><p>1. COMPROVAR A PARTICIPAÇÃO EFETIVA NA AÇÃO QUE GEROU A LICENÇA, NO PRAZO DE ATÉ TRINTA DIAS DA DATA DE RETORNO ÀS ATIVIDADES, DEVENDO APRESENTAR, SOB PENA DE RESSARCIMENTO DOS GASTOS, NA FORMA DA LEGISLAÇÃO VIGENTE:</p><p></p></td></tr><tr><td><p>a. CERTIFICADO OU DOCUMENTO EQUIVALENTE QUE COMPROVE A PARTICIPAÇÃO;</p><p></p></td></tr><tr><td><p>b. RELATÓRIO DE ATIVIDADES DESENVOLVIDAS; E</p><p></p></td></tr></table>
+ASSINATURA ELETRÔNICA DO SERVIDOR ASSINATURA ELETRÔNICA DA CHEFIA IMEDIATA
 
-<table><tr><td><p>c. CÓPIA DE TRABALHO DE CONCLUSÃO, MONOGRAFIA, DISSERTAÇÃO OU TESE, COM ASSINATURA DO ORIENTADOR, QUANDO FOR O CASO.</p></td><td></td></tr><tr><td><p>2. DISSEMINAR O CONHECIMENTO DOS ESTUDOS REALIZADOS COM A LICENÇA PARA CAPACITAÇÃO.</p></td><td></td></tr><tr><td><p>DECLARO TER CONHECIMENTO DAS EXIGÊNCIAS CONSTANTES NA PORTARIA MDR XX, DE XX DE XX DE XXXX, E QUE O NÃO CUMPRIMENTO DE SEUS DISPOSITIVOS IMPLICARÁ NAS SANÇÕES E PENALIDADES PREVISTAS NO REFERIDO NORMATIVO.</p></td><td></td></tr><tr><td><p>ASSINATURA ELETRÔNICA DO SERVIDOR ASSINATURA ELETRÔNICA DA CHEFIA IMEDIATA</p></td><td></td></tr></table>
+| MINISTÉRIO DO DESENVOLVIMENTO REGIONAL | Formulário de Avaliação de Ação de Desenvolvimento (ANEXO II) |  |
+| --- | --- | --- |
+| IDENTIFICAÇÃO DO SERVIDOR |  |  |
+| NOME: |  |  |
+| CARGO EFETIVO: | MAT. SIAPE: |  |
+| FUNÇÃO DE CONFIANÇA/CARGO EM COMISSÃO: | CÓDIGO: |  |
+| ÓRGÃO DE ORIGEM: | UNIDADE DE EXERCÍCIO: |  |
+| TELEFONE: | E-MAIL: |  |
+| DADOS DA AÇÃO/ENTIDADE PROMOTORA |  |  |
+| AÇÃO: |  |  |
+| LOCAL: |  |  |
+| PERÍODO DE REALIZAÇÃO DA AÇÃO: | HORÁRIO: | CARGA HORÁRIA TOTAL E SEMANAL: |
+| INSTITUIÇÃO PROMOTORA: |  |  |
+| AVALIAÇÃO OBJETIVA |  |  |
+| CARGA HORÁRIA |  |  |
+| A carga horária da ação foi: (selecionar apenas uma opção) |  |  |
+| ( ) suficiente. |  |  |
+| ( ) excessiva. Que carga horária você sugeriria? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ horas |  |  |
+| ( ) insuficiente. Que carga horária você sugeriria? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ horas |  |  |
+| INSTRUTOR |  |  |
+| Em relação ao(s) instrutor(es), considera-se: (selecionar apenas uma opção para cada critério) |  |  |
+
+| ITEM/CONCEITO | ÓTIMO | BOM | REGULAR | RUIM |
+| --- | --- | --- | --- | --- |
+| PONTUALIDADE |  |  |  |  |
+| DOMÍNIO DO ASSUNTO |  |  |  |  |
+| ADEQUAÇÃO DA METODOLOGIA/DIDÁTICA |  |  |  |  |
+| DISTRIBUIÇÃO DO CONTEÚDO EM FUNÇÃO DA CARGA HORÁRIA |  |  |  |  |
+| ESCLARECIMENTO DE DÚVIDAS |  |  |  |  |
+| CUMPRIMENTO DA PROPOSTA INSTRUCIONAL |  |  |  |  |
+| INSTALAÇÕES FÍSICAS |  |  |  |  |
+| Em relação às instalações físicas, considera-se: (selecionar apenas um conceito para cada item) |  |  |  |  |
+| ITEM/CONCEITO | ÓTIMO | BOM | REGULAR | RUIM |
+| CLIMATIZAÇÃO |  |  |  |  |
+| ILUMINAÇÃO |  |  |  |  |
+| ACÚSTICA |  |  |  |  |
+| ACESSIBILIDADE |  |  |  |  |
+| ERGONOMIA E FUNCIONALIDADE DO ESPAÇO |  |  |  |  |
+| BANHEIROS |  |  |  |  |
+| RECURSOS INSTRUCIONAIS (EX.: DATASHOW, FLIPCHART, APOSTILA) |  |  |  |  |
+| AÇÃO DE DESENVOLVIMENTO |  |  |  |  |
+| Em relação à ação de desenvolvimento, considera-se: (selecionar apenas um conceito para cada item) |  |  |  |  |
+| ITEM/CONCEITO | ÓTIMO | BOM | REGULAR | RUIM |
+
+SATISFAÇÃO EM RELAÇÃO À AÇÃO
+
+ABRANGÊNCIA DO CONTEÚDO MINISTRADO
+
+RELEVÂNCIA DO CONTEÚDO
+
+Você acha importante que outros servidores do MDR participem desta ação?
+
+( ) Sim ( ) Não
+
+AVALIAÇÃO SUBJETIVA
+
+Comentários e sugestões:
+
+Atesto que o serviço foi prestado em conformidade com o prospecto/folder da ação de desenvolvimento.
+
+ASSINATURA ELETRÔNICA DO SERVIDOR
+
+| MINISTÉRIO DO DESENVOLVIMENTO REGIONAL | Formulário de Solicitação de Licença para Capacitação(ANEXO III) |
+| --- | --- |
+| IDENTIFICAÇÃO DO SERVIDOR |  |
+| NOME: |  |
+| FORMAÇÃO: |  |
+| ( ) NÍVEL MÉDIO |  |
+| ( ) NÍVEL SUPERIOR, EM (CURSO): |  |
+| ( ) PÓS-GRADUAÇÃO LATO SENSU, EM (CURSO): |  |
+| ( ) PÓS-GRADUAÇÃO STRICTO SENSU, EM (CURSO): |  |
+| ( ) OUTRO: |  |
+| CARGO EFETIVO: | MAT. SIAPE: |
+| FUNÇÃO DE CONFIANÇA/CARGO EM COMISSÃO: | CÓDIGO: |
+| ÓRGÃO DE ORIGEM: | UNIDADE DE EXERCÍCIO: |
+| TELEFONE E/OU CELULAR: | E-MAIL: |
+| ÚLTIMA PARTICIPAÇÃO EM AÇÃO DE DESENVOLVIMENTO (DIA/MÊS/ANO): |  |
+| ATRIBUIÇÕES DO SERVIDOR: |  |
+| DADOS DA AÇÃO/ENTIDADE PROMOTORA |  |
+| MOTIVO DA SOLICITAÇÃO: |  |
+| ( ) ação(ões) de desenvolvimento presenciais ou a distância. |  |
+| ( ) elaboração de monografia, trabalho de conclusão de curso, dissertação de mestrado ou tese de doutorado. |  |
+| ( ) participação em curso presencial ou intercâmbio para aprendizado de língua estrangeira, quando recomendável ao exercício de suas atividades. |  |
+| Curso conjugado com: |  |
+| ( ) atividades práticas em posto de trabalho, em órgão ou entidade da administração pública direta ou indireta dos entes federativos, dos Poderes da União ou de outros países ou em organismos internacionais; ou |  |
+| ( ) realização de atividade voluntária em entidade que preste serviços dessa natureza, no País ou no exterior. |  |
+
+| TÍTULO DA AÇÃO: |  |  |
+| --- | --- | --- |
+| LOCAL: |  |  |
+| PERÍODO DE REALIZAÇÃO DA AÇÃO: | HORÁRIO: | CARGA HORÁRIA TOTAL E SEMANAL: |
+| PERÍODO DE TRÂNSITO, SE NECESSÁRIO: |  |  |
+| PREVISTO NO PLANO DE DESENVOLVIMENTO DE PESSOAS? |  |  |
+| (Marque com um "X") |  |  |
+| SIM ( ) NÃO ( ) |  |  |
+| CÓPIA DO TRECHO DO PDP EM QUE ESTÁ PREVISTA A NECESSIDADE DE DESENVOLVIMENTO: |  |  |
+| RAZÃO SOCIAL DA INSTITUIÇÃO PROMOTORA: | CNPJ: |  |
+| TELEFONE: | E-MAIL: |  |
+| ENDEREÇO: |  |  |
+| VALOR DA TAXA DE INSCRIÇÃO: |  |  |
+| CUSTOS PREVISTOS COM DIÁRIAS E PASSAGENS, SE HOUVER: |  |  |
+| JUSTIFICATIVA PARA PARTICIPAÇÃO |  |  |
+| Justifique a importância da ação de desenvolvimento, estabelecendo: |  |  |
+| a) Vínculo do conteúdo programático com as atividades desenvolvidas e com as metas e os objetivos institucionais: |  |  |
+| b) Oportunidades de melhoria no processo de trabalho após a participação: |  |  |
+| COMPROMISSO E ESCOPO DE DISSEMINAÇÃO |  |  |
+| Descrever como será disseminado o conhecimento adquirido na ação de desenvolvimento (Ex.: Curso, Seminário, Roda de Conversa, Manual, Relatório, Treinamento em Serviço). |  |  |
+| TERMO DE COMPROMISSO |  |  |
+| COMPROMETO-ME A: |  |  |
+| 1. COMPROVAR A PARTICIPAÇÃO EFETIVA NA AÇÃO QUE GEROU A LICENÇA, NO PRAZO DE ATÉ TRINTA DIAS DA DATA DE RETORNO ÀS ATIVIDADES, DEVENDO APRESENTAR, SOB PENA DE RESSARCIMENTO DOS GASTOS, NA FORMA DA LEGISLAÇÃO VIGENTE: |  |  |
+| a. CERTIFICADO OU DOCUMENTO EQUIVALENTE QUE COMPROVE A PARTICIPAÇÃO; |  |  |
+| b. RELATÓRIO DE ATIVIDADES DESENVOLVIDAS; E |  |  |
+
+c. CÓPIA DE TRABALHO DE CONCLUSÃO, MONOGRAFIA, DISSERTAÇÃO OU TESE, COM ASSINATURA DO ORIENTADOR, QUANDO FOR O CASO.
+
+2. DISSEMINAR O CONHECIMENTO DOS ESTUDOS REALIZADOS COM A LICENÇA PARA CAPACITAÇÃO.
+
+DECLARO TER CONHECIMENTO DAS EXIGÊNCIAS CONSTANTES NA PORTARIA MDR XX, DE XX DE XX DE XXXX, E QUE O NÃO CUMPRIMENTO DE SEUS DISPOSITIVOS IMPLICARÁ NAS SANÇÕES E PENALIDADES PREVISTAS NO REFERIDO NORMATIVO.
+
+ASSINATURA ELETRÔNICA DO SERVIDOR ASSINATURA ELETRÔNICA DA CHEFIA IMEDIATA

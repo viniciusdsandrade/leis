@@ -27,10 +27,18 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MicroBH Automação Ltda</p> </td> <td> <p>02.652.323/0001-95</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0762013, nome: M&amp;Cia Ecf, versão: 3.30, código: MD-5: FDD4943CC4C3CF241E0764EA12B428A*MCECF</p> </td> </tr><tr><td> <p>Info System Tecn. Sistemas Ltda</p> </td> <td> <p>59.174.409/0001-77</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1162013, nome: INFO COOK, versão: 12.0, código: MD-5: BCB308B07F908699837E311F1EC2C704*COOKVENDAS</p> </td> </tr><tr><td> <p>Procfit Gestão Orientada a Processos Ltda</p> </td> <td> <p>09.067.820/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1122013, nome: ERPM_PDV, versão: 1.083, código: MD-5: 8daa9eaa2002e6cf50a5e889bf64fb42*erpm_pdv</p> </td> </tr><tr><td> <p>Wiebbelling KW Informática Ltda</p> </td> <td> <p>03.995.946/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0082013, nome: Poswm, versão: 3.0, código: MD-5: AFB8CA6443835E30CB17E2AAF4815A23*PDV</p> </td> </tr><tr><td> <p>Edson dos Santos Rocha - ME</p> </td> <td> <p>17.296.596/0001-11</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0032013, nome: MasterPAF, versão: 1.0, código: MD-5: 49955959BAFD460CB3A2108986A516DD*MasterPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MicroBH Automação Ltda | 02.652.323/0001-95 | Laudo de Análise Funcional de PAF-ECF número: POL0762013, nome: M&amp;Cia Ecf, versão: 3.30, código: MD-5: FDD4943CC4C3CF241E0764EA12B428A\*MCECF |
+| Info System Tecn. Sistemas Ltda | 59.174.409/0001-77 | Laudo de Análise Funcional de PAF-ECF número: POL1162013, nome: INFO COOK, versão: 12.0, código: MD-5: BCB308B07F908699837E311F1EC2C704\*COOKVENDAS |
+| Procfit Gestão Orientada a Processos Ltda | 09.067.820/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL1122013, nome: ERPM\_PDV, versão: 1.083, código: MD-5: 8daa9eaa2002e6cf50a5e889bf64fb42\*erpm\_pdv |
+| Wiebbelling KW Informática Ltda | 03.995.946/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL0082013, nome: Poswm, versão: 3.0, código: MD-5: AFB8CA6443835E30CB17E2AAF4815A23\*PDV |
+| Edson dos Santos Rocha - ME | 17.296.596/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL0032013, nome: MasterPAF, versão: 1.0, código: MD-5: 49955959BAFD460CB3A2108986A516DD\*MasterPAF |
 
 2\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Baba e Revers Desenvolvimento de Programas Ltda</p> </td> <td> <p>11.345.861/0001-28</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0032013, nome: CARTAGO ECF, versão: 1.0.0.0, código: MD-5: 61E3D940E1D41AF062A1E88870A05EB7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Baba e Revers Desenvolvimento de Programas Ltda | 11.345.861/0001-28 | Laudo de Análise Funcional de PAF-ECF número: TEC0032013, nome: CARTAGO ECF, versão: 1.0.0.0, código: MD-5: 61E3D940E1D41AF062A1E88870A05EB7 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

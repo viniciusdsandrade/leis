@@ -23,7 +23,69 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ESTIAGEM, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Agrestina</p></td></tr><tr><td><p>2</p></td><td><p>Águas Belas</p></td></tr><tr><td><p>3</p></td><td><p>Alagoinha</p></td></tr><tr><td><p>4</p></td><td><p>Altinho</p></td></tr><tr><td><p>5</p></td><td><p>Angelim</p></td></tr><tr><td><p>6</p></td><td><p>Belo Jardim</p></td></tr><tr><td><p>7</p></td><td><p>Bezerros</p></td></tr><tr><td><p>8</p></td><td><p>Bom Conselho</p></td></tr><tr><td><p>9</p></td><td><p>Bom Jardim</p></td></tr><tr><td><p>10</p></td><td><p>Brejão</p></td></tr><tr><td><p>11</p></td><td><p>Brejo da Madre de Deus</p></td></tr><tr><td><p>12</p></td><td><p>Buíque</p></td></tr><tr><td><p>13</p></td><td><p>Cachoeirinha</p></td></tr><tr><td><p>14</p></td><td><p>Caetés</p></td></tr><tr><td><p>15</p></td><td><p>Calçado</p></td></tr><tr><td><p>16</p></td><td><p>Canhotinho</p></td></tr><tr><td><p>17</p></td><td><p>Capoeiras</p></td></tr><tr><td><p>18</p></td><td><p>Casinhas</p></td></tr><tr><td><p>19</p></td><td><p>Cumaru</p></td></tr><tr><td><p>20</p></td><td><p>Cupira</p></td></tr><tr><td><p>21</p></td><td><p>Feira Nova</p></td></tr><tr><td><p>22</p></td><td><p>Frei Miguelinho</p></td></tr><tr><td><p>23</p></td><td><p>Garanhuns</p></td></tr><tr><td><p>24</p></td><td><p>Gravatá</p></td></tr><tr><td><p>25</p></td><td><p>Iati</p></td></tr><tr><td><p>26</p></td><td><p>Ibirajuba</p></td></tr><tr><td><p>27</p></td><td><p>Itaíba</p></td></tr><tr><td><p>28</p></td><td><p>Jataúba</p></td></tr><tr><td><p>29</p></td><td><p>João Alfredo</p></td></tr><tr><td><p>30</p></td><td><p>Jucati</p></td></tr><tr><td><p>31</p></td><td><p>Jupi</p></td></tr><tr><td><p>32</p></td><td><p>Jurema</p></td></tr><tr><td><p>33</p></td><td><p>Lagoa do Ouro</p></td></tr><tr><td><p>34</p></td><td><p>Lajedo</p></td></tr><tr><td><p>35</p></td><td><p>Limoeiro</p></td></tr><tr><td><p>36</p></td><td><p>Orobó</p></td></tr><tr><td><p>37</p></td><td><p>Paranatama</p></td></tr><tr><td><p>38</p></td><td><p>Passira</p></td></tr><tr><td><p>39</p></td><td><p>Pedra</p></td></tr><tr><td><p>40</p></td><td><p>Pesqueira</p></td></tr><tr><td><p>41</p></td><td><p>Poção</p></td></tr><tr><td><p>42</p></td><td><p>Riacho das Almas</p></td></tr><tr><td><p>43</p></td><td><p>Sairé</p></td></tr><tr><td><p>44</p></td><td><p>Saloá</p></td></tr><tr><td><p>45</p></td><td><p>Sanharó</p></td></tr><tr><td><p>46</p></td><td><p>Santa Cruz do Capibaribe</p></td></tr><tr><td><p>47</p></td><td><p>Santa Maria do Cambucá</p></td></tr><tr><td><p>48</p></td><td><p>São Bento do Una</p></td></tr><tr><td><p>49</p></td><td><p>São Caetano</p></td></tr><tr><td><p>50</p></td><td><p>São João</p></td></tr><tr><td><p>51</p></td><td><p>São Joaquim do Monte</p></td></tr><tr><td><p>52</p></td><td><p>São Vicente Ferrer</p></td></tr><tr><td><p>53</p></td><td><p>Surubim</p></td></tr><tr><td><p>54</p></td><td><p>Tacaimbó</p></td></tr><tr><td><p>55</p></td><td><p>Taquaritinga do Norte</p></td></tr><tr><td><p>56</p></td><td><p>Terezinha</p></td></tr><tr><td><p>57</p></td><td><p>Toritama</p></td></tr><tr><td><p>58</p></td><td><p>Tupanatinga</p></td></tr><tr><td><p>59</p></td><td><p>Venturosa</p></td></tr><tr><td><p>60</p></td><td><p>Vertente do Lério</p></td></tr><tr><td><p>61</p></td><td><p>Vertentes</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Agrestina |
+| 2 | Águas Belas |
+| 3 | Alagoinha |
+| 4 | Altinho |
+| 5 | Angelim |
+| 6 | Belo Jardim |
+| 7 | Bezerros |
+| 8 | Bom Conselho |
+| 9 | Bom Jardim |
+| 10 | Brejão |
+| 11 | Brejo da Madre de Deus |
+| 12 | Buíque |
+| 13 | Cachoeirinha |
+| 14 | Caetés |
+| 15 | Calçado |
+| 16 | Canhotinho |
+| 17 | Capoeiras |
+| 18 | Casinhas |
+| 19 | Cumaru |
+| 20 | Cupira |
+| 21 | Feira Nova |
+| 22 | Frei Miguelinho |
+| 23 | Garanhuns |
+| 24 | Gravatá |
+| 25 | Iati |
+| 26 | Ibirajuba |
+| 27 | Itaíba |
+| 28 | Jataúba |
+| 29 | João Alfredo |
+| 30 | Jucati |
+| 31 | Jupi |
+| 32 | Jurema |
+| 33 | Lagoa do Ouro |
+| 34 | Lajedo |
+| 35 | Limoeiro |
+| 36 | Orobó |
+| 37 | Paranatama |
+| 38 | Passira |
+| 39 | Pedra |
+| 40 | Pesqueira |
+| 41 | Poção |
+| 42 | Riacho das Almas |
+| 43 | Sairé |
+| 44 | Saloá |
+| 45 | Sanharó |
+| 46 | Santa Cruz do Capibaribe |
+| 47 | Santa Maria do Cambucá |
+| 48 | São Bento do Una |
+| 49 | São Caetano |
+| 50 | São João |
+| 51 | São Joaquim do Monte |
+| 52 | São Vicente Ferrer |
+| 53 | Surubim |
+| 54 | Tacaimbó |
+| 55 | Taquaritinga do Norte |
+| 56 | Terezinha |
+| 57 | Toritama |
+| 58 | Tupanatinga |
+| 59 | Venturosa |
+| 60 | Vertente do Lério |
+| 61 | Vertentes |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66571/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66571/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66571"
-sha256_texto: "387f701c6a8f749d1e4ff7265675a1aae74ee87d33de678def8850c9d54dc50f"
+sha256_texto: "e947139b37b1aaf9a976a5426d9800ac0bfebb55f367f5f9594073ee449d76b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 119, de 23 de julho de 2015
@@ -25,6 +25,12 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 Autorizar o fornecimento de 253.080 (duzentos e cinqüenta e três mil e oitenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>  		</td>  		<td>  			<p>43.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 18 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos</p>  		</td>  		<td>  			<p>6.240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			FINEST</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos</p>  		</td>  		<td>  			<p>155.040</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>  		</td>  		<td>  			<p>45.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLENLIVET  			FOUNDERS RESERVE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 750 ml, idade até 3 anos</p>  		</td>  		<td>  			<p>3.600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 43.200 |
+| CHIVAS REGAL 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 6.240 |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 155.040 |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 45.000 |
+| GLENLIVET FOUNDERS RESERVE | Caixas de 12 garrafas de 750 ml, idade até 3 anos | 3.600 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

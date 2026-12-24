@@ -33,4 +33,18 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA FEVEREIRO 2020
 
 (Safra 2018/2019)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td></tr><tr><td><p>PB</p></td><td><p>Caturité</p></td><td><p>2504355</p></td></tr><tr><td><p>PB</p></td><td><p>Umbuzeiro</p></td><td><p>2517001</p></td></tr><tr><td><p>PE</p></td><td><p>Águas Belas</p></td><td><p>2600500</p></td></tr><tr><td><p>PE</p></td><td><p>Caruaru</p></td><td><p>2604106</p></td></tr><tr><td><p>PE</p></td><td><p>Pedra</p></td><td><p>2610806</p></td></tr><tr><td><p>PE</p></td><td><p>Riacho das Almas</p></td><td><p>2611705</p></td></tr><tr><td><p>PE</p></td><td><p>São Caitano</p></td><td><p>2613107</p></td></tr><tr><td><p>PE</p></td><td><p>Venturosa</p></td><td><p>2616001</p></td></tr><tr><td><p>AL</p></td><td><p>Mata Grande</p></td><td><p>2705002</p></td></tr><tr><td><p>AL</p></td><td><p>Minador do Negrão</p></td><td><p>2705309</p></td></tr><tr><td><p>AL</p></td><td><p>Ouro Branco</p></td><td><p>2706109</p></td></tr><tr><td><p>AL</p></td><td><p>Poço das Trincheiras</p></td><td><p>2707206</p></td></tr><tr><td><p>AL</p></td><td><p>São José da Tapera</p></td><td><p>2708402</p></td></tr></table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| PB | Caturité | 2504355 |
+| PB | Umbuzeiro | 2517001 |
+| PE | Águas Belas | 2600500 |
+| PE | Caruaru | 2604106 |
+| PE | Pedra | 2610806 |
+| PE | Riacho das Almas | 2611705 |
+| PE | São Caitano | 2613107 |
+| PE | Venturosa | 2616001 |
+| AL | Mata Grande | 2705002 |
+| AL | Minador do Negrão | 2705309 |
+| AL | Ouro Branco | 2706109 |
+| AL | Poço das Trincheiras | 2707206 |
+| AL | São José da Tapera | 2708402 |

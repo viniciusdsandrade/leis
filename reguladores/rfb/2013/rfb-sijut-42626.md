@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42626/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42626"
-sha256_texto: "1de29b65e3ad7e4ca8ca35c7539e73a56449092902ffef05aa6946c9127aa9d0"
+sha256_texto: "88bbabe795f5a571d8502742621ed7aece36d4a9683580f7b211eade4eb1f9bc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 12, de 5 de junho de 2013
@@ -27,6 +27,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE VITÓRIA
 
 I - Candidatos HABILITADOS:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>Processo Administrativo </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>Adilson Medeiros Wanderley </p>    </td>    <td>    <p>12466.721521/2013-39 </p>    </td>    <td>    <p>Mecânica </p>    </td>   </tr>   <tr>    <td>    <p>Alexandre Martins de Figueiredo Júnior </p>    </td>    <td>    <p>12466.721566/2013-11 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>Cláudio Osny Lindenmeyer </p>    </td>    <td>    <p>12466.721589/2013-18</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>Marcio Tilly Moutinho da Silva </p>    </td>    <td>    <p>12466.721582/2013-04</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>Silvio Marcos Braz </p>    </td>    <td>    <p>12466.721561/2013-81</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>Boris Largman </p>    </td>    <td>    <p>12466.721534/2013-16 </p>    </td>    <td>    <p>Eletro / Eletrônica</p>    </td>   </tr>   <tr>    <td>    <p>Edson Antonio de Oliveira </p>    </td>    <td>    <p>12466.721581/2013-51</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>Marcos Alexandre Araújo Siqueira </p>    </td>    <td>    <p>12466.721563/2013-70 </p>    </td>    <td>    <p>Telecomunicações </p>    </td>   </tr>  </table>
+| Nome | Processo Administrativo |  |
+| --- | --- | --- |
+| Adilson Medeiros Wanderley | 12466.721521/2013-39 | Mecânica |
+| Alexandre Martins de Figueiredo Júnior | 12466.721566/2013-11 |  |
+| Cláudio Osny Lindenmeyer | 12466.721589/2013-18 |  |
+| Marcio Tilly Moutinho da Silva | 12466.721582/2013-04 |  |
+| Silvio Marcos Braz | 12466.721561/2013-81 |  |
+| Boris Largman | 12466.721534/2013-16 | Eletro / Eletrônica |
+| Edson Antonio de Oliveira | 12466.721581/2013-51 |  |
+| Marcos Alexandre Araújo Siqueira | 12466.721563/2013-70 | Telecomunicações |
 
 FLÁVIO JOSÉ PASSOS COELHO

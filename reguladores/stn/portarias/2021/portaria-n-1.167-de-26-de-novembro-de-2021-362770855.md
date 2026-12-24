@@ -169,17 +169,50 @@ PAULO FONTOURA VALLE
 
 CRITÉRIOS DE SELEÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Cargo/Função Comissionado (CCE/FCE) 1 - pontuação máxima: 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>CCE/FCE-5</em></p></td>      <td rowspan="1" colspan="1"><p><em>10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>CCE/FCE-7</em></p></td>      <td rowspan="1" colspan="1"><p><em>20</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>CCE/FCE-10</em></p></td>      <td rowspan="1" colspan="1"><p><em>30</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CCE/FCE-<em>13</em></p></td>      <td rowspan="1" colspan="1"><p><em>40</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. Tempo Exercício na STN - pontuação máxima: 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Será concedido 1 ponto por ano de exercício na STN, que acumulam até o máximo de 10 pontos.</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Formação Profissional - pontuação máxima: 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3.1 Formação Acadêmica 2 - pontuação máxima: 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Uma pós-graduação lato sensu</em></p></td>      <td rowspan="1" colspan="1"><p><em>6</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Duas ou mais pós-graduações lato sensu</em></p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Stricto sensu</p></td>      <td rowspan="1" colspan="1"><p>Mestrado</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Doutorado</p></td>      <td rowspan="1" colspan="1"><p><em>12</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3.2 Cursos nas áreas abaixo ou Certificação - pontuação máxima: 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>I - legislação societária e normas aplicadas às empresas estatais</em></p></td>      <td rowspan="1" colspan="1"><p>2 pontos a cada 5 horas de curso, limitado a 28 pontos 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>II - contabilidade societária/empresarial</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>III - governança corporativa de empresas</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>IV - gestão de riscos e conformidade de empresas</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>V - certificação válida de programa de certificação de conselheiro fiscal</em>4</p></td>      <td rowspan="1" colspan="1"><p><em>14</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. AFFC/TFFC - pontuação máxima: 10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">1. Cargo/Função Comissionado (CCE/FCE) 1 - pontuação máxima: 40</td></tr>
+<tr><td colspan="2"><em>CCE/FCE-5</em></td><td><em>10</em></td></tr>
+<tr><td colspan="2"><em>CCE/FCE-7</em></td><td><em>20</em></td></tr>
+<tr><td colspan="2"><em>CCE/FCE-10</em></td><td><em>30</em></td></tr>
+<tr><td colspan="2">CCE/FCE-<em>13</em></td><td><em>40</em></td></tr>
+<tr><td colspan="3">2. Tempo Exercício na STN - pontuação máxima: 10</td></tr>
+<tr><td colspan="2">Será concedido 1 ponto por ano de exercício na STN, que acumulam até o máximo de 10 pontos.</td><td>10</td></tr>
+<tr><td colspan="3">3. Formação Profissional - pontuação máxima: 40</td></tr>
+<tr><td colspan="3">3.1 Formação Acadêmica 2 - pontuação máxima: 12</td></tr>
+<tr><td colspan="2"><em>Uma pós-graduação lato sensu</em></td><td><em>6</em></td></tr>
+<tr><td colspan="2"><em>Duas ou mais pós-graduações lato sensu</em></td><td>9</td></tr>
+<tr><td>Stricto sensu</td><td>Mestrado</td><td>11</td></tr>
+<tr><td></td><td>Doutorado</td><td><em>12</em></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">3.2 Cursos nas áreas abaixo ou Certificação - pontuação máxima: 28</td></tr>
+<tr><td colspan="2"><em>I - legislação societária e normas aplicadas às empresas estatais</em></td><td>2 pontos a cada 5 horas de curso, limitado a 28 pontos 3</td></tr>
+<tr><td colspan="2"><em>II - contabilidade societária/empresarial</em></td><td></td></tr>
+<tr><td colspan="2"><em>III - governança corporativa de empresas</em></td><td></td></tr>
+<tr><td colspan="2"><em>IV - gestão de riscos e conformidade de empresas</em></td><td></td></tr>
+<tr><td colspan="2"><em>V - certificação válida de programa de certificação de conselheiro fiscal</em>4</td><td><em>14</em></td></tr>
+<tr><td colspan="3">4. AFFC/TFFC - pontuação máxima: 10</td></tr>
+</table>
 
 Bonificação 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Bonificações</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação em colegiados não remunerados - Titular</p></td>      <td rowspan="1" colspan="1"><p>+4 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação em colegiados não remunerados - Suplente</p></td>      <td rowspan="1" colspan="1"><p>+2 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Núcleo</p></td>      <td rowspan="1" colspan="1"><p>+5 pontos</p></td>     </tr>    </tbody>   </table>
+| Bonificações | Pontuação |
+| --- | --- |
+| Participação em colegiados não remunerados - Titular | +4 pontos |
+| Participação em colegiados não remunerados - Suplente | +2 pontos |
+| Chefe de Núcleo | +5 pontos |
 
 Bonificação 2
 
 Ex-ocupante de CCE/FCE5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ex-ocupante</p></td>      <td rowspan="1" colspan="3"><p>Ano 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCE/FCE, de nível 13 ou superior, ou cargos e funções que lhes sejam equivalentes na STN.</p></td>      <td rowspan="1" colspan="1"><p>30 pontos</p></td>      <td rowspan="1" colspan="1"><p>20 pontos</p></td>      <td rowspan="1" colspan="1"><p>0 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCE/FCE, de nível 13 ou superior, ou cargos e funções que lhes sejam equivalentes, de servidor que retorne à STN.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ex-ocupante</td><td colspan="3">Ano 6</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td></tr>
+<tr><td>CCE/FCE, de nível 13 ou superior, ou cargos e funções que lhes sejam equivalentes na STN.</td><td>30 pontos</td><td>20 pontos</td><td>0 pontos</td></tr>
+<tr><td>CCE/FCE, de nível 13 ou superior, ou cargos e funções que lhes sejam equivalentes, de servidor que retorne à STN.</td><td></td><td></td><td></td></tr>
+</table>
 
 1Cargos Comissionados Executivos - CCE e Funções Comissionadas Executivas - FCE, ou cargos e funções que lhes sejam equivalentes.
 

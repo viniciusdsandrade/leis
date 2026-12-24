@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58585/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58585"
-sha256_texto: "88eef4219a6cc3d93e1e565d97def9fcf9b37bdd665866c5261fda7606df3bb5"
+sha256_texto: "76edc29bfa5031da817f82129a27b66a66bf8812f2854d1fa0cb8c401d102fb5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 73, de 24 de novembro de 2014
@@ -27,7 +27,11 @@ RESOLVE:
 
 **Art. 1º** Incluir as seguintes pessoas no Registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DORIVAL  			FISHER NETO</p>  		</td>  		<td>  			<p>060.385.859-74</p>  		</td>  		<td>  			<p>10920.724360/2014-86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GREGORY  			GONÇALVES NIEHUES</p>  		</td>  		<td>  			<p>050.248.339-37</p>  		</td>  		<td>  			<p>10920.724359/2014-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RICARDO  			LUIS CORREIA</p>  		</td>  		<td>  			<p>086.504.539-96</p>  		</td>  		<td>  			<p>10920.724158/2014-54</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| DORIVAL FISHER NETO | 060.385.859-74 | 10920.724360/2014-86 |
+| GREGORY GONÇALVES NIEHUES | 050.248.339-37 | 10920.724359/2014-51 |
+| RICARDO LUIS CORREIA | 086.504.539-96 | 10920.724158/2014-54 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

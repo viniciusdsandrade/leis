@@ -49,4 +49,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>PR</p></td><td><p>410590</p></td><td><p>Colorado</p></td><td><p>2733307</p></td><td><p>Hospital e Maternidade Santa Clara</p></td><td><p>Municipal</p></td><td><p>82.15</p></td><td><p>15</p></td><td><p>15</p></td><td><p>2.326.875,00</p></td></tr><tr><td><p>Total</p></td><td><p>1.396.125,00</p></td><td><p>930.750,00</p></td><td></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | CÓD | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | Novos | Qualificados |  |
+| PR | 410590 | Colorado | 2733307 | Hospital e Maternidade Santa Clara | Municipal | 82.15 | 15 | 15 | 2.326.875,00 |
+| Total | 1.396.125,00 | 930.750,00 |  |  |  |  |  |  |  |

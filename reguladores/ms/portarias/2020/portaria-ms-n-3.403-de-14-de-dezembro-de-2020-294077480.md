@@ -29,4 +29,17 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5202502</p><p></p></td>      <td rowspan="1" colspan="1"><p>Aruanã</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5202601</p><p></p></td>      <td rowspan="1" colspan="1"><p>Aurilândia</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5203500</p><p></p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus de Goiás</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5204706</p><p></p></td>      <td rowspan="1" colspan="1"><p>Campinorte</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5205000</p><p></p></td>      <td rowspan="1" colspan="1"><p>Carmo do Rio Verde</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5208103</p><p></p></td>      <td rowspan="1" colspan="1"><p>Formoso</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5210604</p><p></p></td>      <td rowspan="1" colspan="1"><p>Itaguaru</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5212600</p><p></p></td>      <td rowspan="1" colspan="1"><p>Mairipotaba</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5214408</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nazário</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5214507</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nerópolis</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5221502</p><p></p></td>      <td rowspan="1" colspan="1"><p>Turvânia</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>5221809</p><p></p></td>      <td rowspan="1" colspan="1"><p>Urutaí</p><p></p><p> </p><p> </p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5202502 | Aruanã |
+| GO | 5202601 | Aurilândia |
+| GO | 5203500 | Bom Jesus de Goiás |
+| GO | 5204706 | Campinorte |
+| GO | 5205000 | Carmo do Rio Verde |
+| GO | 5208103 | Formoso |
+| GO | 5210604 | Itaguaru |
+| GO | 5212600 | Mairipotaba |
+| GO | 5214408 | Nazário |
+| GO | 5214507 | Nerópolis |
+| GO | 5221502 | Turvânia |
+| GO | 5221809 | Urutaí |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73977/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73977/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73977"
-sha256_texto: "e436b942473c628329edcff8dd1f41003d3a185cf43c111440e3723cbad9b765"
+sha256_texto: "8d0cf7e5f76795464da97f4c22b277dbffe1dc1f9a13de73cbc28a67f19784a4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 8, de 17 de maio de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 Art. 1~~º~~. INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077-720.212/2016-13  			  			</p>  		</td>  		<td>  			<p>DARLAN  			MORAES DE ARAÚJO   			</p>  		</td>  		<td>  			<p>021.257.030-76</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077-720.212/2016-13 | DARLAN MORAES DE ARAÚJO | 021.257.030-76 |
 
 Art. 2~~º~~. Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

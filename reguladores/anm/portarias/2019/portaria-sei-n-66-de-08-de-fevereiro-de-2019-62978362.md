@@ -29,4 +29,16 @@ Diretor-Geral
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Dia da Reunião</p></td></tr><tr><td><p>Fevereiro</p></td><td><p>19</p></td></tr><tr><td><p>Março</p></td><td><p>19</p></td></tr><tr><td><p>Abril</p></td><td><p>23</p></td></tr><tr><td><p>Maio</p></td><td><p>21</p></td></tr><tr><td><p>Junho</p></td><td><p>18</p></td></tr><tr><td><p>Julho</p></td><td><p>16</p></td></tr><tr><td><p>Agosto</p></td><td><p>20</p></td></tr><tr><td><p>Setembro</p></td><td><p>17</p></td></tr><tr><td><p>Outubro</p></td><td><p>15</p></td></tr><tr><td><p>Novembro</p></td><td><p>19</p></td></tr><tr><td><p>Dezembro</p></td><td><p>10</p></td></tr></table>
+| Mês | Dia da Reunião |
+| --- | --- |
+| Fevereiro | 19 |
+| Março | 19 |
+| Abril | 23 |
+| Maio | 21 |
+| Junho | 18 |
+| Julho | 16 |
+| Agosto | 20 |
+| Setembro | 17 |
+| Outubro | 15 |
+| Novembro | 19 |
+| Dezembro | 10 |

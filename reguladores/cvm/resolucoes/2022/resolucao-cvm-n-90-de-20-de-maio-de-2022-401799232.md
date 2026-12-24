@@ -39,7 +39,38 @@ Redução ao Valor Recuperável de Ativos
 
 Correlação às Normas Internacionais de Contabilidade - IAS 36 (BV2010)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IDENTIFICAÇÃO DE ATIVO QUE PODE ESTAR DESVALORIZADO</p></td>      <td rowspan="1" colspan="1"><p>7 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO DO VALOR RECUPERÁVEL</p></td>      <td rowspan="1" colspan="1"><p>18 - 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração do valor recuperável de ativo intangível com vida útil indefinida</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo líquido de despesa de venda</p></td>      <td rowspan="1" colspan="1"><p>25 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor em uso</p></td>      <td rowspan="1" colspan="1"><p>30 - 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Base para estimativas de fluxos de caixa futuros</p></td>      <td rowspan="1" colspan="1"><p>33 - 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Composição das estimativas de fluxos de caixa futuros</p></td>      <td rowspan="1" colspan="1"><p>39 - 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fluxos de caixa futuros em moeda estrangeira</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de desconto</p></td>      <td rowspan="1" colspan="1"><p>55 - 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO E MENSURAÇÃO DE PERDA POR DESVALORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>58 - 64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE GERADORA DE CAIXA E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (<em>GOODWILL</em>)</p></td>      <td rowspan="1" colspan="1"><p>65 - 108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação da unidade geradora de caixa à qual um ativo pertence</p></td>      <td rowspan="1" colspan="1"><p>66 - 73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor recuperável e valor contábil de unidade geradora de caixa</p></td>      <td rowspan="1" colspan="1"><p>74 - 103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio por expectativa de rentabilidade futura (<em>goodwill</em>)</p></td>      <td rowspan="1" colspan="1"><p>80 - 99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alocação do ágio por expectativa de rentabilidade futura (<em>goodwill</em>) a unidade geradora de caixa</p></td>      <td rowspan="1" colspan="1"><p>80 - 87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Testando unidade geradora de caixa com ágio por expectativa de rentabilidade futura (<em>goodwill</em>) para redução ao valor recuperável</p></td>      <td rowspan="1" colspan="1"><p>88 - 95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Momento dos testes de redução ao valor recuperável</p></td>      <td rowspan="1" colspan="1"><p>96 - 99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo corporativo</p></td>      <td rowspan="1" colspan="1"><p>100 - 103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desvalorização em uma unidade geradora de caixa</p></td>      <td rowspan="1" colspan="1"><p>104 - 108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REVERSÃO DE PERDA POR DESVALORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>109 - 125</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reversão de perda por desvalorização para ativo individual</p></td>      <td rowspan="1" colspan="1"><p>117 - 121</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reversão de perda por desvalorização para uma unidade geradora de caixa</p></td>      <td rowspan="1" colspan="1"><p>122 - 123</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reversão de perda por desvalorização do ágio por expectativa de rentabilidade futura (<em>goodwill</em>)</p></td>      <td rowspan="1" colspan="1"><p>124 - 125</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>126 - 136</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estimativas utilizadas para mensurar o valor recuperável de unidade geradora de caixa contendo ágio por expectativa de rentabilidade futura (<em>goodwill</em>) ou ativo intangível com vida útil indefinida</p></td>      <td rowspan="1" colspan="1"><p>134 - 140F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>141</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICES A, B e C</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 5 |
+| DEFINIÇÕES | 6 |
+| IDENTIFICAÇÃO DE ATIVO QUE PODE ESTAR DESVALORIZADO | 7 - 17 |
+| MENSURAÇÃO DO VALOR RECUPERÁVEL | 18 - 57 |
+| Mensuração do valor recuperável de ativo intangível com vida útil indefinida | 24 |
+| Valor justo líquido de despesa de venda | 25 - 29 |
+| Valor em uso | 30 - 57 |
+| Base para estimativas de fluxos de caixa futuros | 33 - 38 |
+| Composição das estimativas de fluxos de caixa futuros | 39 - 53 |
+| Fluxos de caixa futuros em moeda estrangeira | 54 |
+| Taxa de desconto | 55 - 57 |
+| RECONHECIMENTO E MENSURAÇÃO DE PERDA POR DESVALORIZAÇÃO | 58 - 64 |
+| UNIDADE GERADORA DE CAIXA E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (*GOODWILL*) | 65 - 108 |
+| Identificação da unidade geradora de caixa à qual um ativo pertence | 66 - 73 |
+| Valor recuperável e valor contábil de unidade geradora de caixa | 74 - 103 |
+| Ágio por expectativa de rentabilidade futura (*goodwill*) | 80 - 99 |
+| Alocação do ágio por expectativa de rentabilidade futura (*goodwill*) a unidade geradora de caixa | 80 - 87 |
+| Testando unidade geradora de caixa com ágio por expectativa de rentabilidade futura (*goodwill*) para redução ao valor recuperável | 88 - 95 |
+| Momento dos testes de redução ao valor recuperável | 96 - 99 |
+| Ativo corporativo | 100 - 103 |
+| Desvalorização em uma unidade geradora de caixa | 104 - 108 |
+| REVERSÃO DE PERDA POR DESVALORIZAÇÃO | 109 - 125 |
+| Reversão de perda por desvalorização para ativo individual | 117 - 121 |
+| Reversão de perda por desvalorização para uma unidade geradora de caixa | 122 - 123 |
+| Reversão de perda por desvalorização do ágio por expectativa de rentabilidade futura (*goodwill*) | 124 - 125 |
+| DIVULGAÇÃO | 126 - 136 |
+| Estimativas utilizadas para mensurar o valor recuperável de unidade geradora de caixa contendo ágio por expectativa de rentabilidade futura (*goodwill*) ou ativo intangível com vida útil indefinida | 134 - 140F |
+| DISPOSIÇÕES TRANSITÓRIAS | 141 |
+| APÊNDICES A, B e C |  |
 
 Objetivo
 
@@ -397,11 +428,25 @@ Identificação da unidade geradora de caixa à qual um ativo pertence
 
 Nesses casos, o valor em uso e, portanto, o valor recuperável, somente pode ser determinado para a unidade geradora de caixa do ativo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uma entidade de mineração tem uma estrada de ferro particular para dar suporte às suas atividades de mineração. Essa estrada pode ser vendida somente pelo valor de sucata e ela não gera entradas de caixa que são, em grande parte, independentes das entradas de caixa provenientes de outros ativos da mina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Não é possível estimar o valor recuperável da estrada de ferro privada porque seu valor em uso não pode ser determinado e é provavelmente diferente do valor de sucata. Portanto, a entidade deve estimar o valor recuperável da unidade geradora de caixa à</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>qual a estrada de ferro particular pertence, isto é, a mina como um todo.</em></p></td>     </tr>    </tbody>   </table>
+Exemplo
+
+Uma entidade de mineração tem uma estrada de ferro particular para dar suporte às suas atividades de mineração. Essa estrada pode ser vendida somente pelo valor de sucata e ela não gera entradas de caixa que são, em grande parte, independentes das entradas de caixa provenientes de outros ativos da mina.
+
+*Não é possível estimar o valor recuperável da estrada de ferro privada porque seu valor em uso não pode ser determinado e é provavelmente diferente do valor de sucata. Portanto, a entidade deve estimar o valor recuperável da unidade geradora de caixa à*
+
+*qual a estrada de ferro particular pertence, isto é, a mina como um todo.*
 
 68\. Conforme definido no item 6, uma unidade geradora de caixa de um ativo é o menor grupo de ativos que inclui esse ativo e gera entradas de caixa que são em grande parte independentes das entradas de caixa provenientes de outros ativos ou grupos de ativos. A identificação de uma unidade geradora de caixa do ativo envolve julgamento. Se o valor recuperável não puder ser determinado para um ativo individual, a entidade identifica o menor agregado de ativos que gera entradas de caixa em grande parte independentes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uma empresa de ônibus fornece serviços, sob contrato, a um município que requer a prestação de serviços mínima em cada uma das cinco linhas operadas. Os ativos alocados a cada linha e os fluxos de caixa provenientes de cada linha podem ser identificados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>separadamente. Uma das linhas opera com prejuízo significativo.</p><p><em>Como a entidade não tem a opção de eliminar nenhuma das linhas operadas, o nível mais baixo de entradas de caixa identificáveis que são substancialmente independentes das entradas de caixa provenientes de outros ativos ou grupos de ativos são as entradas de</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>caixa geradas pelas cinco linhas em conjunto. A unidade geradora de caixa para cada linha é a empresa de ônibus como um todo.</em></p></td>     </tr>    </tbody>   </table>
+Exemplo
+
+Uma empresa de ônibus fornece serviços, sob contrato, a um município que requer a prestação de serviços mínima em cada uma das cinco linhas operadas. Os ativos alocados a cada linha e os fluxos de caixa provenientes de cada linha podem ser identificados
+
+separadamente. Uma das linhas opera com prejuízo significativo.
+
+*Como a entidade não tem a opção de eliminar nenhuma das linhas operadas, o nível mais baixo de entradas de caixa identificáveis que são substancialmente independentes das entradas de caixa provenientes de outros ativos ou grupos de ativos são as entradas de*
+
+*caixa geradas pelas cinco linhas em conjunto. A unidade geradora de caixa para cada linha é a empresa de ônibus como um todo.*
 
 69\. As entradas de caixa são entradas de caixa e equivalentes de caixa recebidos de terceiros independentes da entidade. Ao identificar se as entradas de caixa provenientes de um ativo (ou grupo de ativos) são, em grande parte, independentes das entradas de caixa provenientes de outros ativos (ou grupos de ativos), a entidade deve considerar vários fatores, incluindo a maneira como a administração monitora as operações da entidade (tais como: por linhas de produto, linhas de negócios, localidades individuais, áreas distritais ou regionais) ou a maneira como a administração toma decisões sobre a continuidade ou a baixa dos ativos e operações da entidade.
 
@@ -435,7 +480,25 @@ Isso ocorre porque o valor justo líquido de despesas de venda e o valor em uso 
 
 78\. Pode ser necessário considerar alguns passivos reconhecidos para determinar o valor recuperável da unidade geradora de caixa. Isso pode ocorrer se na baixa de uma unidade geradora de caixa houver a exigência de que o comprador assuma um passivo. Nesse caso, o valor justo líquido de despesas de alienação (ou o fluxo de caixa estimado advindo da baixa final) da unidade geradora de caixa é o preço de venda dos ativos da unidade geradora de caixa e o passivo em conjunto, menos as despesas a serem incorridas com a baixa. A fim de levar a efeito uma comparação que faça sentido entre o valor contábil da unidade geradora de caixa e o seu valor recuperável, o valor contábil do passivo deve ser deduzido ao se determinar tanto o valor em uso da unidade geradora de caixa quanto seu valor contábil. (Alterado pela Revisão CPC 03)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uma entidade opera uma mina em um país cuja legislação exige que o proprietário restaure o local em que é desenvolvida a atividade exploratória, quando do término das atividades. O custo de restauração inclui a reposição da superfície ambiental que precisou ser removida antes que as operações da mina se iniciassem. A provisão para os custos de reposição da superfície ambiental foi reconhecida assim que ela foi removida. Esse valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>foi reconhecido como parte do custo da mina e está sendo exaurido ao longo</p><p>da sua vida útil. O valor contábil da provisão para os custos de restauração é de $ 500, que é igual ao valor presente desses custos de restauração.</p><p>A entidade está testando a mina para fins de perda por desvalorização. A unidade geradora de caixa da mina é ela como um todo. A entidade recebeu várias ofertas de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>compra da mina a um preço em torno de $ 800. Esse preço considera o fato de que o comprador assumirá a obrigação de restaurar o que for necessário. As despesas de venda da mina são desprezíveis. O valor em uso da mina é de aproximadamente $ 1.200, excluindo os custos de restauração. O valor contábil da mina é $ 1.000.</p><p><em>O valor justo líquido de despesas de venda da unidade geradora de caixa é de $ 800. Esse</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>valor considera os custos de restauração que já foram provisionados. Como consequência, o valor em uso da unidade geradora de caixa é determinado depois de considerar os</em></p><p>custos de restauração, e é estimado em $ 700 ($ 1.200 menos $ 500). O valor contábil da unidade geradora de caixa é de $ 500, que é o valor contábil da mina ($ 1.000) menos o valor contábil da provisão para custos de restauração ($ 500). Portanto, o valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>recuperável da unidade geradora de caixa supera seu valor contábil.</em></p></td>     </tr>    </tbody>   </table>
+Exemplo
+
+Uma entidade opera uma mina em um país cuja legislação exige que o proprietário restaure o local em que é desenvolvida a atividade exploratória, quando do término das atividades. O custo de restauração inclui a reposição da superfície ambiental que precisou ser removida antes que as operações da mina se iniciassem. A provisão para os custos de reposição da superfície ambiental foi reconhecida assim que ela foi removida. Esse valor
+
+foi reconhecido como parte do custo da mina e está sendo exaurido ao longo
+
+da sua vida útil. O valor contábil da provisão para os custos de restauração é de $ 500, que é igual ao valor presente desses custos de restauração.
+
+A entidade está testando a mina para fins de perda por desvalorização. A unidade geradora de caixa da mina é ela como um todo. A entidade recebeu várias ofertas de
+
+compra da mina a um preço em torno de $ 800. Esse preço considera o fato de que o comprador assumirá a obrigação de restaurar o que for necessário. As despesas de venda da mina são desprezíveis. O valor em uso da mina é de aproximadamente $ 1.200, excluindo os custos de restauração. O valor contábil da mina é $ 1.000.
+
+*O valor justo líquido de despesas de venda da unidade geradora de caixa é de $ 800. Esse*
+
+*valor considera os custos de restauração que já foram provisionados. Como consequência, o valor em uso da unidade geradora de caixa é determinado depois de considerar os*
+
+custos de restauração, e é estimado em $ 700 ($ 1.200 menos $ 500). O valor contábil da unidade geradora de caixa é de $ 500, que é o valor contábil da mina ($ 1.000) menos o valor contábil da provisão para custos de restauração ($ 500). Portanto, o valor
+
+*recuperável da unidade geradora de caixa supera seu valor contábil.*
 
 79\. Por razões práticas, o valor recuperável de uma unidade geradora de caixa é algumas vezes determinado depois de se considerarem os ativos que não são parte da unidade geradora de caixa (por exemplo, contas a receber ou outros ativos financeiros) ou passivos que tenham sido reconhecidos (como, por exemplo, contas a pagar, pensões e outras provisões). Nesses casos, o valor contábil da unidade geradora de caixa deve ser aumentado pelo valor contábil desses ativos e diminuído pelo valor contábil desses passivos.
 
@@ -561,7 +624,31 @@ O valor da perda por desvalorização que de outra forma teria sido alocado ao a
 
 (b) nenhuma perda por desvalorização deve ser reconhecida para o ativo se a unidade geradora de caixa à qual está relacionado não sofrer perda por desvalorização. Isso se aplica mesmo se o valor justo líquido de despesas de venda do ativo for menor do que seu valor contábil.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uma máquina teve um dano físico, mas ainda está operando, embora não tão bem quanto anteriormente ao dano físico. O valor justo líquido de despesas de venda da máquina é menor do que o seu valor contábil. A máquina não gera entradas de caixa independentes. O menor grupo de ativos identificável, que inclui a máquina e que gera entradas de caixa que são em grande parte independentes das entradas de caixa de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>outros ativos, é a linha de produção à qual a máquina pertence. O valor recuperável da linha de produção indica que a linha de produção tomada como um todo não sofreu desvalorização.</p><p>Premissa 1: orçamentos ou previsões aprovados pela administração não demonstram a obrigação da administração de substituir a máquina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O valor recuperável da máquina sozinha não pode ser estimado, pois o valor em uso da máquina:</p><p>(a) pode ser diferente de seu valor justo líquido de despesas de venda; e</p><p>(b) pode ser determinado somente para a unidade geradora de caixa à qual a máquina pertence (a linha de produção).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A linha de produção não sofreu perda por desvalorização. Portanto, não há perda por desvalorização reconhecida para a máquina. Entretanto, a entidade pode necessitar reavaliar o período de depreciação ou o método de depreciação para a máquina. Talvez um período mais curto ou método mais rápido de depreciação seja exigido para refletir a vida útil remanescente da máquina ou as bases sobre as quais se esperam que os</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>benefícios econômicos sejam usufruídos pela entidade.</p><p>Premissa 2: os orçamentos ou previsões aprovados pela administração demonstram o compromisso da administração de substituir a máquina e vendê-la em futuro próximo. Os fluxos de caixa provenientes de uso contínuo da máquina até sua baixa são estimados como desprezíveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>O valor em uso da máquina pode ser estimado como próximo de seu valor justo líquido de despesas de venda. Portanto, o valor recuperável da máquina pode ser determinado e nenhuma consideração deve ser dada à unidade geradora de caixa à qual a máquina</em></p><p>pertence (a linha de produção). Em função de o valor justo líquido de despesas de venda da máquina ser menor do que seu valor contábil, a perda por desvalorização deve ser</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>reconhecida para a máquina.</p></td>     </tr>    </tbody>   </table>
+Exemplo
+
+Uma máquina teve um dano físico, mas ainda está operando, embora não tão bem quanto anteriormente ao dano físico. O valor justo líquido de despesas de venda da máquina é menor do que o seu valor contábil. A máquina não gera entradas de caixa independentes. O menor grupo de ativos identificável, que inclui a máquina e que gera entradas de caixa que são em grande parte independentes das entradas de caixa de
+
+outros ativos, é a linha de produção à qual a máquina pertence. O valor recuperável da linha de produção indica que a linha de produção tomada como um todo não sofreu desvalorização.
+
+Premissa 1: orçamentos ou previsões aprovados pela administração não demonstram a obrigação da administração de substituir a máquina.
+
+O valor recuperável da máquina sozinha não pode ser estimado, pois o valor em uso da máquina:
+
+(a) pode ser diferente de seu valor justo líquido de despesas de venda; e
+
+(b) pode ser determinado somente para a unidade geradora de caixa à qual a máquina pertence (a linha de produção).
+
+A linha de produção não sofreu perda por desvalorização. Portanto, não há perda por desvalorização reconhecida para a máquina. Entretanto, a entidade pode necessitar reavaliar o período de depreciação ou o método de depreciação para a máquina. Talvez um período mais curto ou método mais rápido de depreciação seja exigido para refletir a vida útil remanescente da máquina ou as bases sobre as quais se esperam que os
+
+benefícios econômicos sejam usufruídos pela entidade.
+
+Premissa 2: os orçamentos ou previsões aprovados pela administração demonstram o compromisso da administração de substituir a máquina e vendê-la em futuro próximo. Os fluxos de caixa provenientes de uso contínuo da máquina até sua baixa são estimados como desprezíveis.
+
+*O valor em uso da máquina pode ser estimado como próximo de seu valor justo líquido de despesas de venda. Portanto, o valor recuperável da máquina pode ser determinado e nenhuma consideração deve ser dada à unidade geradora de caixa à qual a máquina*
+
+pertence (a linha de produção). Em função de o valor justo líquido de despesas de venda da máquina ser menor do que seu valor contábil, a perda por desvalorização deve ser
+
+reconhecida para a máquina.
 
 108\. Depois de as exigências dos itens 104 e 105 terem sido observadas, um passivo deve ser reconhecido para qualquer valor remanescente de perda por desvalorização de uma unidade geradora de caixa se, e somente se, isso for exigido por outros Pronunciamentos.
 
@@ -827,7 +914,14 @@ A7. A abordagem de fluxo de caixa esperado é, em algumas situações, uma ferra
 
 A8. A abordagem de fluxo de caixa esperado também permite utilizar técnicas de valor presente quando o período de ocorrência dos fluxos de caixa é incerto. Por exemplo, o fluxo de caixa de $ 1.000 pode ser recebido em um, dois ou três anos com probabilidades de 10%, 60% e 30%, respectivamente. O exemplo abaixo evidencia o cômputo do valor presente esperado nessa situação.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Valor presente de $ 1.000 em 1 ano a 5%</p></td>      <td rowspan="1" colspan="1"><p>$ 952,38</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Probabilidade</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 95,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor presente de $ 1.000 em 2 anos a 5,25%</p></td>      <td rowspan="1" colspan="1"><p>$ 902,73</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Probabilidade</p></td>      <td rowspan="1" colspan="1"><p>60,00%</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 541,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor presente de $ 1.000 em 3 anos a 5,50%</p></td>      <td rowspan="1" colspan="1"><p>$ 851,61</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Probabilidade</p></td>      <td rowspan="1" colspan="1"><p>30,00%</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 255,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor presente esperado</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 892,36</p></td>     </tr>    </tbody>   </table>
+| Valor presente de $ 1.000 em 1 ano a 5% | $ 952,38 |  |
+| --- | --- | --- |
+| Probabilidade | 10,00% | $ 95,24 |
+| Valor presente de $ 1.000 em 2 anos a 5,25% | $ 902,73 |  |
+| Probabilidade | 60,00% | $ 541,64 |
+| Valor presente de $ 1.000 em 3 anos a 5,50% | $ 851,61 |  |
+| Probabilidade | 30,00% | $ 255,48 |
+| Valor presente esperado |  | $ 892,36 |
 
 A9. O valor presente esperado de $ 892,36 difere da noção tradicional de melhor estimativa de $ 902,73 (probabilidade de 60%). O cômputo tradicional de valor presente aplicado ao exemplo exige que se decida qual dos períodos de ocorrência possíveis de fluxo de caixa deve-se utilizar e, por conseguinte, não refletiria as probabilidades de períodos diferentes. Isso porque a taxa de desconto no cômputo tradicional de valor presente tradicional não pode refletir incertezas nos períodos de ocorrência.
 

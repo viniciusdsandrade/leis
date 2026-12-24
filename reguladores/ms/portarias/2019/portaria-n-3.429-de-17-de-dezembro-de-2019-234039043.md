@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>Nº DE MORADORES</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>350270</p></td><td><p>APIAI</p></td><td><p>3797287</p></td><td><p>MUNICIPAL</p></td><td><p>11618</p></td><td><p>SRT II</p></td><td><p>10</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>240.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>9206450</p></td><td><p>MUNICIPAL</p></td><td><p>37338</p></td><td><p>SRT II</p></td><td><p>8</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>192.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>432.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | Nº DE MORADORES | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350270 | APIAI | 3797287 | MUNICIPAL | 11618 | SRT II | 10 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 240.000,00 |
+| SP | 354870 | SÃO BERNARDO DO CAMPO | 9206450 | MUNICIPAL | 37338 | SRT II | 8 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 192.000,00 |
+| TOTAL | 432.000,00 |  |  |  |  |  |  |  |  |

@@ -23,6 +23,12 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 2\. Tornar públicos os prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013:
 
-<table><tr></tr><tr><td><p>Disposição legal Decreto nº 8.058/2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 59</p></td><td><p>Encerramento da fase probatória da revisão.</p></td><td><p>05/06/2019</p></td></tr><tr><td><p>Art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos.</p></td><td><p>25/06/2019</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final.</p></td><td><p>25/07/2019</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo.</p></td><td><p>14/08/2019</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pelo DECOM, do parecer de determinação final.</p></td><td><p>03/09/2019</p></td></tr></table>
+| Disposição legal Decreto nº 8.058/2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 59 | Encerramento da fase probatória da revisão. | 05/06/2019 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos. | 25/06/2019 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final. | 25/07/2019 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo. | 14/08/2019 |
+| Art. 63 | Expedição, pelo DECOM, do parecer de determinação final. | 03/09/2019 |
 
 LUCAS FERRAZ

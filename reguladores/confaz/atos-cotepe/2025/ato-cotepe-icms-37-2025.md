@@ -27,7 +27,10 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>DATORA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>39.495.486/0001-11</p> </td> <td> <p>Saquarema – RJ</p> </td> <td> <p>AC, AM, AP, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>VERO S/A</p> </td> <td> <p>31.748.174/0001-60</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>DF, MG, PR, RS e SC</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 22 | DATORA TELECOMUNICAÇÕES LTDA | 39.495.486/0001-11 | Saquarema – RJ | AC, AM, AP, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
+| 151 | VERO S/A | 31.748.174/0001-60 | São Paulo - SP | DF, MG, PR, RS e SC |
 
 ”.
 

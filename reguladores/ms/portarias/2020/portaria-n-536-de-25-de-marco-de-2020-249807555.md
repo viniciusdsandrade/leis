@@ -35,7 +35,9 @@ Considerando a manifestação da Secretaria Estadual de Saúde do Ceará atravé
 
 **Art. 2º** O anexo da Portaria nº 2.280/GM/MS, de 8 de setembro de 2017, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CUSTEIO</p></td><td><p>Nº DE PROFISSIONAIS MÉDICOS 24H</p></td><td><p>CÓD</p></td><td><p>NUP PROCESSO DE QUALIFICAÇÃO</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>CE</p></td><td><p>JIJOCA DE JERICOACOARA</p></td><td><p>230725</p></td><td><p>7890389</p></td><td><p>OPÇÃO III</p></td><td><p>4 (QUATRO)</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA - OPÇÃO III</p></td><td><p>25000.085911/2017-86</p></td><td><p>MUNICIPAL</p></td><td><p>10684</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | CUSTEIO | Nº DE PROFISSIONAIS MÉDICOS 24H | CÓD | NUP PROCESSO DE QUALIFICAÇÃO | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | JIJOCA DE JERICOACOARA | 230725 | 7890389 | OPÇÃO III | 4 (QUATRO) | 82.01 - QUALIFICAÇÃO UPA 24H NOVA - OPÇÃO III | 25000.085911/2017-86 | MUNICIPAL | 10684 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

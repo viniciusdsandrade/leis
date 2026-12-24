@@ -35,4 +35,11 @@ Unidade de Avaliação: Conselho Administrativo de Defesa Econômica - Cade
 
 Ano Base: 2020/2021
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Meta</p></td><td><p>Percentual (%)</p></td></tr><tr><td><p>Número de horas em evento de capacitação</p></td><td><p>10.000</p></td><td><p>20</p></td></tr><tr><td><p>Documentos hábeis avaliados pela UCG sem restrições</p></td><td><p>³ 95%</p></td><td><p>15</p></td></tr><tr><td><p>Tempo de Cadastramento de AC (em minutos)</p></td><td><p>&lt; 60</p></td><td><p>15</p></td></tr><tr><td><p>Número de processos de inovação implementados</p></td><td><p>40</p></td><td><p>20</p></td></tr><tr><td><p>Percentual de execução do PDTIC</p></td><td><p>&gt; 95%</p></td><td><p>15</p></td></tr><tr><td><p>Número de releases e documentos publicados no portal do Cade</p></td><td><p>220</p></td><td><p>15</p></td></tr></table>
+| Indicador | Meta | Percentual (%) |
+| --- | --- | --- |
+| Número de horas em evento de capacitação | 10.000 | 20 |
+| Documentos hábeis avaliados pela UCG sem restrições | ³ 95% | 15 |
+| Tempo de Cadastramento de AC (em minutos) | &lt; 60 | 15 |
+| Número de processos de inovação implementados | 40 | 20 |
+| Percentual de execução do PDTIC | &gt; 95% | 15 |
+| Número de releases e documentos publicados no portal do Cade | 220 | 15 |

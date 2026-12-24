@@ -78,4 +78,11 @@ Endereço Eletrônico para Solução de Dúvidas sobre a Remessa e Preenchimento
 
 Origem do Documento 2160:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					20.1.3.274-5</p> 			</td> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					24.1.3.480-4</p> 			</td> 			<td> 				<p> 					Bancos de Investimento</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					26.1.3.276-3</p> 			</td> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					27.1.3.013-5</p> 			</td> 			<td> 				<p> 					Bancos de Câmbio</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					38.0.3.276-5</p> 			</td> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					46.1.3.003-7</p> 			</td> 			<td> 				<p> 					Conglomerados Prudenciais</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos |
+| --- | --- |
+| 20.1.3.274-5 | Bancos Comerciais |
+| 24.1.3.480-4 | Bancos de Investimento |
+| 26.1.3.276-3 | Bancos Múltiplos |
+| 27.1.3.013-5 | Bancos de Câmbio |
+| 38.0.3.276-5 | Caixa Econômica Federal |
+| 46.1.3.003-7 | Conglomerados Prudenciais |

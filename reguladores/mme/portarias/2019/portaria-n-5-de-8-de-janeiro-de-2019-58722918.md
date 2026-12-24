@@ -117,14 +117,44 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 				<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Clécio Antônio Campodônio Eloy</p> 			</td> 			<td> 			<p>CPF: 294.276.495-34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Manuela Mauler</p> 			</td> 			<td> 			<p>CPF: 006.832.340-99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Tauries Sakai Nakazawa</p> 			</td> 			<td> 			<p>CPF: 326.793.508-39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Eugênio Pacelli Mendonça Dupin</p> 			</td> 			<td> 			<p>CPF: 486.116.706-04</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>31.525.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>5.481.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>794.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>37.800.000,00</p> 			</td> 		</tr> 		<tr> 				<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>29.098.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>5.459.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>794.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>35.351.000,00</p> 			</td> 		</tr> 		<tr> 		<td colspan="2"> 			<p>Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Clécio Antônio Campodônio Eloy</td><td>CPF: 294.276.495-34</td></tr>
+<tr><td>Representante legal: Manuela Mauler</td><td>CPF: 006.832.340-99</td></tr>
+<tr><td>Responsável técnico: Tauries Sakai Nakazawa</td><td>CPF: 326.793.508-39</td></tr>
+<tr><td>Contador: Eugênio Pacelli Mendonça Dupin</td><td>CPF: 486.116.706-04</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>31.525.000,00</td></tr>
+<tr><td>Serviços</td><td>5.481.000,00</td></tr>
+<tr><td>Outros</td><td>794.000,00</td></tr>
+<tr><td>Total (1)</td><td>37.800.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>29.098.000,00</td></tr>
+<tr><td>Serviços</td><td>5.459.000,00</td></tr>
+<tr><td>Outros</td><td>794.000,00</td></tr>
+<tr><td>Total (2)</td><td>35.351.000,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 				<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social</p>  			<p>Ventos de Santa Martina Energias Renováveis S.A.</p> 			</td> 			<td> 			<p>CNPJ</p>  			<p>17.875.073/0001-20</p> 			</td> 			<td> 			<p>Participação</p>  			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>Ventos de Santa Martina Energias Renováveis S.A.</td><td>CNPJ<br>17.875.073/0001-20</td><td>Participação<br>100 %</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Martina 01</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Aerogerador</p> 			</td> 		<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>178.182</p> 			</td> 			<td> 			<p>9.365.828</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>178.269</p> 			</td> 			<td> 			<p>9.366.047</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Martina 01</td></tr>
+<tr><td rowspan="2">Aerogerador</td><td colspan="2">Coordenadas UTM</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>178.182</td><td>9.365.828</td></tr>
+<tr><td>2</td><td>178.269</td><td>9.366.047</td></tr>
+</table>
 
 Fuso/Datum: 25S/SIRGAS2000.

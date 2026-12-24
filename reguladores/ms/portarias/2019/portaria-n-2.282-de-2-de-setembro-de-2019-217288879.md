@@ -53,8 +53,14 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>OPÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO</p></td><td><p>VALOR ACRÉSCIMO R$ ANO</p></td></tr><tr><td><p>410370</p></td><td><p>PR</p></td><td><p>CAMBÉ</p></td><td><p>7326823</p></td><td><p>MUNICIPAL</p></td><td><p>87455</p></td><td><p>Portaria nº 2.645/GM/MS, de 4 de novembro de 2013</p></td><td><p>UPA 24h OPÇÃO V</p></td><td><p>UPA 24h OPÇÃO VII</p></td><td><p>82.42 - UPA 24H NOVA OPÇÃO V</p></td><td><p>82.70 - UPA 24H NOVA OPÇÃO VII</p></td><td><p>R$ 498.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 489.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE HABILITAÇÃO | OPÇÃO ANTERIOR DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO | VALOR ACRÉSCIMO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410370 | PR | CAMBÉ | 7326823 | MUNICIPAL | 87455 | Portaria nº 2.645/GM/MS, de 4 de novembro de 2013 | UPA 24h OPÇÃO V | UPA 24h OPÇÃO VII | 82.42 - UPA 24H NOVA OPÇÃO V | 82.70 - UPA 24H NOVA OPÇÃO VII | R$ 498.000,00 |
+| TOTAL | R$ 489.000,00 |  |  |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE QUALIFICAÇÃO</p></td><td><p>OPÇÃO ANTERIOR DA QUALIFICAÇÃO</p></td><td><p>OPÇÃO NOVA DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO</p></td><td><p>VALOR ACRÉSCIMO R$ ANO</p></td></tr><tr><td><p>410370</p></td><td><p>PR</p></td><td><p>CAMBÉ</p></td><td><p>7326823</p></td><td><p>MUNICIPAL</p></td><td><p>77716</p></td><td><p>Portaria nº 584/GM/MS, de 11 de abril de 2014</p></td><td><p>UPA 24h OPÇÃO V</p></td><td><p>UPA 24h OPÇÃO VII</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V</p></td><td><p>82.60 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VII</p></td><td><p>1.098.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.098.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE QUALIFICAÇÃO | OPÇÃO ANTERIOR DA QUALIFICAÇÃO | OPÇÃO NOVA DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO | VALOR ACRÉSCIMO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410370 | PR | CAMBÉ | 7326823 | MUNICIPAL | 77716 | Portaria nº 584/GM/MS, de 11 de abril de 2014 | UPA 24h OPÇÃO V | UPA 24h OPÇÃO VII | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V | 82.60 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VII | 1.098.000,00 |
+| TOTAL | 1.098.000,00 |  |  |  |  |  |  |  |  |  |  |

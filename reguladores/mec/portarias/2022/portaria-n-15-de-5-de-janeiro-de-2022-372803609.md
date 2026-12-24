@@ -21,7 +21,16 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério do Ensino Básico Técnico e Tecnológico desta Universidade, conforme Edital n° 04/2019, publicado no DOU de 30/12/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Pró- Reitoria de Ações Afirmativas e Assistência Estudantil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: CRECHE</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Docência na Educação Infantil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: DI</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.057983/21-20</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Liliane Conceiçao de Jesus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Livia Marta Silva Barbosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jamilly Starling Santos de Jesus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Livia Vares da Silveira Braga</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Pró- Reitoria de Ações Afirmativas e Assistência Estudantil |
+| --- | --- |
+| Departamento: CRECHE | Área de Conhecimento: Docência na Educação Infantil |
+| Classe: DI | Regime de Trabalho: DE |
+| Processo: 23066.057983/21-20 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Liliane Conceiçao de Jesus |
+| 2º | Livia Marta Silva Barbosa |
+| 3º | Jamilly Starling Santos de Jesus |
+| 4º | Livia Vares da Silveira Braga |
 
 CATIA CRISTINA PEREIRA SANTANA DE CARDOSO MELO
 

@@ -247,7 +247,9 @@ DECLARAÇÃO DE APETITE A RISCO
 
 QUADRO 1 - CLASSIFICAÇÃO DE RISCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco Baixo (RB)</p></td>      <td rowspan="1" colspan="1"><p>Risco Médio (RM)</p></td>      <td rowspan="1" colspan="1"><p>Risco Alto (RA)</p></td>      <td rowspan="1" colspan="1"><p>Risco Extremo (RE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 - 9,99</p></td>      <td rowspan="1" colspan="1"><p>10 - 39,99</p></td>      <td rowspan="1" colspan="1"><p>40 - 79,99</p></td>      <td rowspan="1" colspan="1"><p>80 - 100</p></td>     </tr>    </tbody>   </table>
+| Risco Baixo (RB) | Risco Médio (RM) | Risco Alto (RA) | Risco Extremo (RE) |
+| --- | --- | --- | --- |
+| 0 - 9,99 | 10 - 39,99 | 40 - 79,99 | 80 - 100 |
 
 4\. De acordo com os critérios demonstrados no QUADRO 1 do item 3 deste Anexo, e considerando o contexto organizacional e o cenário de crescimento e as mudanças significativas aos quais o Ministério do Turismo se encontra submetido, assim como o fato de o gerenciamento de riscos no órgão ainda se encontrar em fase inicial de implementação, o CGRC declara o Apetite a Risco MÉDIO.
 
@@ -255,7 +257,12 @@ QUADRO 1 - CLASSIFICAÇÃO DE RISCO
 
 QUADRO 2: TRATAMENTOS DOS RISCOS - APETITE A RISCO DE NÍVEL MÉDIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL DO RISCO IDENTIFICADO</p></td>      <td rowspan="1" colspan="1"><p>TRATAMENTO DO RISCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RE</p></td>      <td rowspan="1" colspan="1"><p>Nível de risco muito além do apetite a risco. Qualquer risco nesse nível deve ser comunicado ao Comitê de Governança, Riscos e Controles (CGRC) e ter uma resposta imediata. Postergação de medidas só com autorização do dirigente máximo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RA</p></td>      <td rowspan="1" colspan="1"><p>Nível de risco além do apetite a risco. Qualquer risco nesse nível dever ser comunicado ao CGRC e ter uma ação tomada em período determinado. Postergação de medidas só com autorização do dirigente da unidade organizacional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RM</p></td>      <td rowspan="1" colspan="1"><p>Nível de risco dentro do apetite a risco. Geralmente nenhuma medida especial é necessária, porém requer atividades de monitoramento específicas e atenção do gestor de riscos na manutenção de respostas e controles para manter o risco nesse nível, ou reduzi-lo sem custos adicionais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RB</p></td>      <td rowspan="1" colspan="1"><p>Nível de risco dentro do apetite a risco, mas é possível que existam oportunidades de maior retorno que podem ser exploradas assumindo-se mais riscos, avaliando a relação custos x benefícios, como diminuir o nível de controles.</p></td>     </tr>    </tbody>   </table>
+| NÍVEL DO RISCO IDENTIFICADO | TRATAMENTO DO RISCO |
+| --- | --- |
+| RE | Nível de risco muito além do apetite a risco. Qualquer risco nesse nível deve ser comunicado ao Comitê de Governança, Riscos e Controles (CGRC) e ter uma resposta imediata. Postergação de medidas só com autorização do dirigente máximo. |
+| RA | Nível de risco além do apetite a risco. Qualquer risco nesse nível dever ser comunicado ao CGRC e ter uma ação tomada em período determinado. Postergação de medidas só com autorização do dirigente da unidade organizacional. |
+| RM | Nível de risco dentro do apetite a risco. Geralmente nenhuma medida especial é necessária, porém requer atividades de monitoramento específicas e atenção do gestor de riscos na manutenção de respostas e controles para manter o risco nesse nível, ou reduzi-lo sem custos adicionais. |
+| RB | Nível de risco dentro do apetite a risco, mas é possível que existam oportunidades de maior retorno que podem ser exploradas assumindo-se mais riscos, avaliando a relação custos x benefícios, como diminuir o nível de controles. |
 
 6\. Os custos de tratamento de riscos podem abranger quaisquer categorias a seguir, as quais serão contempladas na Metodologia de Gestão de Riscos do Ministério do Turismo, a ser instituída:
 

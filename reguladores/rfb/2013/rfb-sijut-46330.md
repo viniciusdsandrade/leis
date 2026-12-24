@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46330/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46330"
-sha256_texto: "f0fbe578c10d7cf5f1a42a3b19ddb6627d07085814eeb1b2fb6cf0d432b68153"
+sha256_texto: "6705c01dfa84b61a1c6e62fb57825f83e1c8aa80fbd9cd4e7af4ba1914b47fc9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 14, de 19 de setembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>008.967.957-13 </p>    </td>    <td>    <p>MAURICIO LOPES DUARTE PAES </p>    </td>    <td>    <p>10521.720901/2013-19 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 008.967.957-13 | MAURICIO LOPES DUARTE PAES | 10521.720901/2013-19 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

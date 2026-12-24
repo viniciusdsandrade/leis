@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO DA JUSTIÇA FEDERAL, no uso de suas atribuições legai
 
 **Art. 1º** Alterar a Tabela I do Anexo Único da Resolução CJF n. 305, de 7 de outubro de 2014, na parte que trata das "causas criminais", para que passe a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CAUSAS CRIMINAIS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR MÍNIMO (R$)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR MÁXIMO (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações criminais</p></td>      <td rowspan="1" colspan="1"><p>212,49</p></td>      <td rowspan="1" colspan="1"><p>536,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Habeas corpus</p><p>Ações de procedimento sumário</p></td>      <td rowspan="1" colspan="1"><p>176,46</p></td>      <td rowspan="1" colspan="1"><p>447,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimentos criminais diversos</p><p>Processos extintos sem resolução de mérito</p></td>      <td rowspan="1" colspan="1"><p>149,12</p></td>      <td rowspan="1" colspan="1"><p>372,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atuação em ação penal de competência do Tribunal do Júri, até a fase de pronúncia</p></td>      <td rowspan="1" colspan="1"><p>212,49</p></td>      <td rowspan="1" colspan="1"><p>536,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Defesa em Plenário do Tribunal do Júri</p></td>      <td rowspan="1" colspan="1"><p>482,45</p></td>      <td rowspan="1" colspan="1"><p>3.636,00</p></td>     </tr>    </tbody>   </table>
+| **CAUSAS CRIMINAIS** | **VALOR MÍNIMO (R$)** | **VALOR MÁXIMO (R$)** |
+| --- | --- | --- |
+| Ações criminais | 212,49 | 536,83 |
+| Habeas corpus<br>Ações de procedimento sumário | 176,46 | 447,36 |
+| Procedimentos criminais diversos<br>Processos extintos sem resolução de mérito | 149,12 | 372,80 |
+| Atuação em ação penal de competência do Tribunal do Júri, até a fase de pronúncia | 212,49 | 536,83 |
+| Defesa em Plenário do Tribunal do Júri | 482,45 | 3.636,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

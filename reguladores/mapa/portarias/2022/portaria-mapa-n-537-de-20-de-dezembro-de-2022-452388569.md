@@ -57,46 +57,390 @@ II. 24.A. PAÍS DE DESTINO: ARGENTINA
 
 REQUISITOS FITOSSANITÁRIOS PARA Glycine max
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4: Material de propagação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Semente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p><p>R8 - O envio deverá ingressar a depósito quarentenário oficial/sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil:</p><p>DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de<em>Curtobacterium flaccumfaciens</em>pv.<em>flaccumfaciens</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA15 - O envio se encontra livre de<em>Curtobacterium flaccumfaciens</em>pv.<em>flaccumfaciens</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai:</p><p>DA1- O envio foi inspecionado e se encontra livre de<em>Callosobrochus chinensis</em>.</p><p></p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+CATEGORIA 4: Material de propagação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Grão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Callosobruchus chinensis</em>.</p><p></p><p>Não há Declarações Adicionais para Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+Parte vegetal: Semente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Broto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Requisitos fitossanitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Farelo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Callosobruchus chinensis</em>.</p><p></p><p>Não há Declarações Adicionais para Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+R8 - O envio deverá ingressar a depósito quarentenário oficial/sob controle oficial.
+
+Declarações Adicionais:
+
+Brasil:
+
+DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de*Curtobacterium flaccumfaciens*pv.*flaccumfaciens*.
+
+ou
+
+DA15 - O envio se encontra livre de*Curtobacterium flaccumfaciens*pv.*flaccumfaciens*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Uruguai:
+
+DA1- O envio foi inspecionado e se encontra livre de*Callosobrochus chinensis*.
+
+Não há Declarações Adicionais para Paraguai.
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Grão
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Uruguai:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Callosobruchus chinensis*.
+
+Não há Declarações Adicionais para Brasil e Paraguai.
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Broto
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
+
+CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.
+
+Parte vegetal: Farelo
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Uruguai:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Callosobruchus chinensis*.
+
+Não há Declarações Adicionais para Brasil e Paraguai.
 
 II. 24.B. PAÍS DE DESTINO: BRASIL
 
 REQUISITOS FITOSSANITÁRIOS PARA Glycine max
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4: Material de propagação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Semente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai:</p><p>DA1- O envio foi inspecionado e se encontra livre de<em>Callosobruchus chinensis</em>.</p><p></p><p>Não há Declarações Adicionais para Argentina e Paraguai.</p></td>     </tr>    </tbody>   </table>
+CATEGORIA 4: Material de propagação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Grão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro.</em></p><p></p><p>Uruguai:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro</em>e<em>Callosobruchus chinensis</em>.</p><p></p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+Parte vegetal: Semente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Broto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Requisitos fitossanitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Farelo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro.</em></p><p></p><p>Uruguai:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro</em>e<em>Callosobruchus chinensis.</em></p><p></p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Uruguai:
+
+DA1- O envio foi inspecionado e se encontra livre de*Callosobruchus chinensis*.
+
+Não há Declarações Adicionais para Argentina e Paraguai.
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Grão
+
+Requisitos fitossanitários:
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Argentina:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro.*
+
+Uruguai:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro*e*Callosobruchus chinensis*.
+
+Não há Declarações Adicionais para Paraguai.
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Broto
+
+Requisitos fitossanitários:
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.
+
+Parte vegetal: Farelo
+
+Requisitos fitossanitários:
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Argentina:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro.*
+
+Uruguai:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro*e*Callosobruchus chinensis.*
+
+Não há Declarações Adicionais para Paraguai.
 
 II. 24.C. PAÍS DE DESTINO: PARAGUAI
 
 REQUISITOS FITOSSANITÁRIOS PARA Glycine max
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4: Material de propagação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Semente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina:</p><p>DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de<em>Cowpea mild mottle virus</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA15 - O envio se encontra livre de<em>Cowpea mild mottle virus</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil:</p><p>DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de<em>Cowpea mild mottle virus</em>e<em>Curtobacterium flaccumfaciens</em>pv.<em>flaccumfaciens</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ou</p><p>DA15 - O envio se encontra livre de<em>Cowpea mild mottle virus</em>e<em>Curtobacterium flaccumfaciens pv. flaccumfaciens</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai:</p><p>DA1- O envio foi inspecionado e se encontra livre de<em>Callosobruchus chinensis.</em></p></td>     </tr>    </tbody>   </table>
+CATEGORIA 4: Material de propagação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Grão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro.</em></p><p></p><p>Uruguai:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro</em>e<em>Callosobruchus chinensis.</em></p><p></p><p>Não há Declarações Adicionais para Brasil.</p></td>     </tr>    </tbody>   </table>
+Parte vegetal: Semente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Broto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Requisitos fitossanitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Farelo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro.</em></p><p></p><p>Uruguai:</p><p>DA1 - O envio foi inspecionado e se encontra livre de<em>Acarus siro</em>e<em>Callosobruchus chinensis.</em></p><p></p><p>Não há Declarações Adicionais para Brasil.</p></td>     </tr>    </tbody>   </table>
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Argentina:
+
+DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de*Cowpea mild mottle virus*.
+
+ou
+
+DA15 - O envio se encontra livre de*Cowpea mild mottle virus*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Brasil:
+
+DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de*Cowpea mild mottle virus*e*Curtobacterium flaccumfaciens*pv.*flaccumfaciens*
+
+ou
+
+DA15 - O envio se encontra livre de*Cowpea mild mottle virus*e*Curtobacterium flaccumfaciens pv. flaccumfaciens*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Uruguai:
+
+DA1- O envio foi inspecionado e se encontra livre de*Callosobruchus chinensis.*
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Grão
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Argentina:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro.*
+
+Uruguai:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro*e*Callosobruchus chinensis.*
+
+Não há Declarações Adicionais para Brasil.
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Broto
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Brasil e Uruguai.
+
+CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.
+
+Parte vegetal: Farelo
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Argentina:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro.*
+
+Uruguai:
+
+DA1 - O envio foi inspecionado e se encontra livre de*Acarus siro*e*Callosobruchus chinensis.*
+
+Não há Declarações Adicionais para Brasil.
 
 II. 24.D. PAÍS DE DESTINO: URUGUAI
 
 REQUISITOS FITOSSANITÁRIOS PARA Glycine max
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4: Material de propagação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Semente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p><p>R8 - O envio deverá ingressar a depósito quarentenário oficial/sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina:</p><p>DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de<em>Cowpea mild mottle virus</em>e<em>Heterodera glycines</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ou</p><p>DA15 - O envio se encontra livre de<em>Cowpea mild mottle virus</em>e<em>Heterodera glycines</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil:</p><p>DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de<em>Cowpea mild mottle virus, Curtobacterium flaccumfaciens</em>pv.<em>flaccumfaciens</em>e<em>Heterodera glycines.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA15 - O envio se encontra livre de<em>Cowpea mild mottle virus</em>,<em>Curtobacterium flaccumfaciens</em>pv.<em>flaccumfaciens</em>e<em>Heterodera glycines</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraguai:</p><p>DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de<em>Heterodera glycines</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA15 - O envio se encontra livre de<em>Heterodera glycines</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>    </tbody>   </table>
+CATEGORIA 4: Material de propagação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Grão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+Parte vegetal: Semente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Broto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+Requisitos fitossanitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parte vegetal: Farelo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer autorização fitossanitária de importação.</p><p>R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).</p><p>R1 - O envio exigirá inspeção fitossanitária no ingresso.</p><p>R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+R8 - O envio deverá ingressar a depósito quarentenário oficial/sob controle oficial.
+
+Declarações Adicionais:
+
+Argentina:
+
+DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de*Cowpea mild mottle virus*e*Heterodera glycines*.
+
+ou
+
+DA15 - O envio se encontra livre de*Cowpea mild mottle virus*e*Heterodera glycines*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Brasil:
+
+DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de*Cowpea mild mottle virus, Curtobacterium flaccumfaciens*pv.*flaccumfaciens*e*Heterodera glycines.*
+
+ou
+
+DA15 - O envio se encontra livre de*Cowpea mild mottle virus*,*Curtobacterium flaccumfaciens*pv.*flaccumfaciens*e*Heterodera glycines*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Paraguai:
+
+DA5 - O campo de produção, foi inspecionado antes da colheita e encontrado livre de*Heterodera glycines*.
+
+ou
+
+DA15 - O envio se encontra livre de*Heterodera glycines*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Grão
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Brasil e Paraguai.
+
+CATEGORIA 3: Produtos de origem vegetal não processados, cujo uso previsto é o consumo ou o processamento.
+
+Parte vegetal: Broto
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Brasil e Paraguai.
+
+CATEGORIA 2: Produtos de origem vegetal processados, com capacidade de serem infectados/infestados por pragas, cujo uso previsto seja o consumo ou processamento.
+
+Parte vegetal: Farelo
+
+Requisitos fitossanitários:
+
+R0 - Requer autorização fitossanitária de importação.
+
+R2 - O envio deve vir acompanhado do Certificado Fitossanitário/Certificado Fitossanitário de Reexportação, conforme apropriado (especificando as Declarações Adicionais, se necessário).
+
+R1 - O envio exigirá inspeção fitossanitária no ingresso.
+
+R4 - O envio estará sujeito a análise oficial de laboratório no ingresso.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Brasil e Paraguai.

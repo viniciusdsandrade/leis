@@ -37,7 +37,9 @@ Considerando o Parecer Técnico 1151-SEI/2018- CGUE/DAHU/SAS/MS, resolve:
 
 **Art. 1º** Ficam habilitados leitos de Unidade de Tratamento Intensivo Adulto - Tipo II, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>COD</p></td><td><p>N° de leitos</p></td><td><p>Impacto financeiro anual total</p></td></tr><tr><td><p>PB</p></td><td><p>250890</p></td><td><p>Mamanguape</p></td><td><p>Hospital Geral de Mamanguape</p></td><td><p>7666772</p></td><td><p>Estadual</p></td><td><p>82.18</p></td><td><p>10</p></td><td><p>R$2.628.000,00</p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | COD | N° de leitos | Impacto financeiro anual total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250890 | Mamanguape | Hospital Geral de Mamanguape | 7666772 | Estadual | 82.18 | 10 | R$2.628.000,00 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seus cadastramentos.
 

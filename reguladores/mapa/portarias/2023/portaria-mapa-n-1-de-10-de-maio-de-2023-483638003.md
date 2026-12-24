@@ -37,6 +37,150 @@ Antonio Auro da Silva
 
 MEMBROS DO SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MEMBROS DO SETOR PÚBLICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência Federal de Agricultura, Pecuária e Abastecimento no estado do Piauí - SFA/PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Ewerton Rio Lima de Oliveira Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Adriana Chagas Barreto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA MEIO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Patrícia Maria Drumond</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Braz Henrique Nunes Rodrigues</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Federal de Educação, Ciência e Tecnologia do Piauí - IFPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Luiz Carlos de Melo Júnior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Jopson Carlos Borges de Moraes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Estadual da Agricultura Familiar -SAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Marcus Vinnicius dos Reis Veloso Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Antônio José Pereira ferreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria do Meio Ambiente e Recursos Hídricos - SEMAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Daniel Carvalho Oliveira Valente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: joão Victor Miranda e Silva de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Companhia Nacional de Abastecimento - CONAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Paulo Ribeiro da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Antonio Cleiton Vieira da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Colonização e Reforma Agrária - INCRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Cláudia Maria César de Araújo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Teresinha de Jesus Alves Aguiar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Estadual do Piauí/Centro de Ciências Agrárias - UESPI/CCA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Renato Santos Rocha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Jefrejan Souza Rezende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agencia de Defesa Agropecuária do estado do Piauí - ADAPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Olavo Ribeiro Castelo Branco Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Karlyson Sousa Carvalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Federal do Piauí - UFPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Darcet Costa Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Carlos Humberto Aires Matos Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Produção Agropecuária-SEMP / Prefeitura Municipal de Teresina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Carlota Joaquina de Sousa Rosal Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: João Emílio Lemos Pinheiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria da Assistência Técnica e Defesa Agropecuária - SADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Geyson Coutinho Moura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Ademar de Assis Cabral</p></td>     </tr>    </tbody>   </table>
+MEMBROS DO SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MEMBROS DO SETOR PRIVADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cooperativa Mista dos Apicultores da Microrregião de Simplício Mendes-PI - COMAPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Janete Dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: José de Anchieta Moura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro Regional de Assessoria e Capacitação - CERAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: José Maria Saraiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Paulo José da Silva Anjos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação dos Produtores Agroecológicos do Semiárido Piauiense - APASPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: jonilson pereira de sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Valquiria Viana dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Federação dos Trabalhadores na Agricultura do Estado do Piauí - FETAG/PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Elvis Veras de Sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Alionardo Santiago da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Estudos Ligados a Tecnologias Alternativas- CELTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Gicélio Teixeira Arraes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Maria Ascelina Batista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Educação Ambiental e Assessoria - CEAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Rejane Silva da Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Gerson Ferreira Brito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caritas Diocesana da Diocese de São Raimundo Nonato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Gean Magalhães Bastos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Eliene Ribeiro de Sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cooperativa de Trabalho de Prestação de Serviços para Desenvolvimento Rural Sustentável da Agricultura Familiar - COOTAPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Adalberto Pereira de Sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Levi Saimon Monteiro Lopes Neves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obra Kolping Estadual do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Maria Iranilza dos S. Azevedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Simone Fontinele Castro Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sindicato dos Trabalhadores Rurais de Piripiri</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Francisco Denilson dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Eunice Oliveira Barros Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação de Desenvolvimento Comunitário do Bairro São Sebastião</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: Adelia Batista Neta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Larisse Pinheiro dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sindicato e Organização das Cooperativas do Estado do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular: José de Arimatea Costa da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplente: Agnaldo da Silva Linhares</p></td>     </tr>    </tbody>   </table>
+Superintendência Federal de Agricultura, Pecuária e Abastecimento no estado do Piauí - SFA/PI
+
+Titular: Ewerton Rio Lima de Oliveira Costa
+
+Suplente: Adriana Chagas Barreto
+
+Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA MEIO NORTE
+
+Titular: Patrícia Maria Drumond
+
+Suplente: Braz Henrique Nunes Rodrigues
+
+Instituto Federal de Educação, Ciência e Tecnologia do Piauí - IFPI
+
+Titular: Luiz Carlos de Melo Júnior
+
+Suplente: Jopson Carlos Borges de Moraes
+
+Secretaria Estadual da Agricultura Familiar -SAF
+
+Titular: Marcus Vinnicius dos Reis Veloso Soares
+
+Suplente: Antônio José Pereira ferreira
+
+Secretaria do Meio Ambiente e Recursos Hídricos - SEMAR
+
+Titular: Daniel Carvalho Oliveira Valente
+
+Suplente: joão Victor Miranda e Silva de Oliveira
+
+Companhia Nacional de Abastecimento - CONAB
+
+Titular: Paulo Ribeiro da Silva
+
+Suplente: Antonio Cleiton Vieira da Silva
+
+Instituto Nacional de Colonização e Reforma Agrária - INCRA
+
+Titular: Cláudia Maria César de Araújo
+
+Suplente: Teresinha de Jesus Alves Aguiar
+
+Universidade Estadual do Piauí/Centro de Ciências Agrárias - UESPI/CCA
+
+Titular: Renato Santos Rocha
+
+Suplente: Jefrejan Souza Rezende
+
+Agencia de Defesa Agropecuária do estado do Piauí - ADAPI
+
+Titular: Olavo Ribeiro Castelo Branco Filho
+
+Suplente: Karlyson Sousa Carvalho
+
+Universidade Federal do Piauí - UFPI
+
+Titular: Darcet Costa Souza
+
+Suplente: Carlos Humberto Aires Matos Filho
+
+Secretaria Municipal de Produção Agropecuária-SEMP / Prefeitura Municipal de Teresina
+
+Titular: Carlota Joaquina de Sousa Rosal Soares
+
+Suplente: João Emílio Lemos Pinheiro
+
+Secretaria da Assistência Técnica e Defesa Agropecuária - SADA
+
+Titular: Geyson Coutinho Moura
+
+Suplente: Ademar de Assis Cabral
+
+MEMBROS DO SETOR PRIVADO
+
+Cooperativa Mista dos Apicultores da Microrregião de Simplício Mendes-PI - COMAPI
+
+Titular: Janete Dias
+
+Suplente: José de Anchieta Moura
+
+Centro Regional de Assessoria e Capacitação - CERAC
+
+Titular: José Maria Saraiva
+
+Suplente: Paulo José da Silva Anjos
+
+Associação dos Produtores Agroecológicos do Semiárido Piauiense - APASPI
+
+Titular: jonilson pereira de sousa
+
+Suplente: Valquiria Viana dos Santos
+
+Federação dos Trabalhadores na Agricultura do Estado do Piauí - FETAG/PI
+
+Titular: Elvis Veras de Sousa
+
+Suplente: Alionardo Santiago da Silva
+
+Centro de Estudos Ligados a Tecnologias Alternativas- CELTA
+
+Titular: Gicélio Teixeira Arraes
+
+Suplente: Maria Ascelina Batista
+
+Centro de Educação Ambiental e Assessoria - CEAA
+
+Titular: Rejane Silva da Costa
+
+Suplente: Gerson Ferreira Brito
+
+Caritas Diocesana da Diocese de São Raimundo Nonato
+
+Titular: Gean Magalhães Bastos
+
+Suplente: Eliene Ribeiro de Sousa
+
+Cooperativa de Trabalho de Prestação de Serviços para Desenvolvimento Rural Sustentável da Agricultura Familiar - COOTAPI
+
+Titular: Adalberto Pereira de Sousa
+
+Suplente: Levi Saimon Monteiro Lopes Neves
+
+Obra Kolping Estadual do Piauí
+
+Titular: Maria Iranilza dos S. Azevedo
+
+Suplente: Simone Fontinele Castro Soares
+
+Sindicato dos Trabalhadores Rurais de Piripiri
+
+Titular: Francisco Denilson dos Santos
+
+Suplente: Eunice Oliveira Barros Soares
+
+Associação de Desenvolvimento Comunitário do Bairro São Sebastião
+
+Titular: Adelia Batista Neta
+
+Suplente: Larisse Pinheiro dos Santos
+
+Sindicato e Organização das Cooperativas do Estado do Piauí
+
+Titular: José de Arimatea Costa da Silva
+
+Suplente: Agnaldo da Silva Linhares

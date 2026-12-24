@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.086855/2017-05</p></td>      <td rowspan="1" colspan="1"><p>XXX.131.921-XX</p></td>      <td rowspan="1" colspan="1"><p>JORGE LUIS DUQUE ALVAREZ</p></td>      <td rowspan="1" colspan="1"><p>4105980</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA</p></td>      <td rowspan="1" colspan="1"><p>14/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.086855/2017-05 | XXX.131.921-XX | JORGE LUIS DUQUE ALVAREZ | 4105980 | PR | CURITIBA | 14/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.086855/2017-05</p></td>      <td rowspan="1" colspan="1"><p>XXX.131.921-XX</p></td>      <td rowspan="1" colspan="1"><p>JORGE LUIS DUQUE ALVAREZ</p></td>      <td rowspan="1" colspan="1"><p>4105980</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>COLOMBO</p></td>      <td rowspan="1" colspan="1"><p>08/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.086855/2017-05 | XXX.131.921-XX | JORGE LUIS DUQUE ALVAREZ | 4105980 | PR | COLOMBO | 08/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

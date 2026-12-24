@@ -45,4 +45,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p><p>(R$)</p></td><td><p>Custeio mensal (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>Foz do Iguaçu</p></td><td><p>16463</p></td><td><p>Centro Especializado em Reabilitação CER IV</p></td><td><p>9259996</p></td><td><p>Municipal</p></td><td><p>22.08 - Física;</p><p>22.09 - Intelectual;</p><p>22.10 - Auditiva;</p><p>22.11 - Visual.</p></td><td><p>82.25 CER IV</p></td><td><p>4.140.000,00</p></td><td><p>345.000,00</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual<br>(R$) | Custeio mensal (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Foz do Iguaçu | 16463 | Centro Especializado em Reabilitação CER IV | 9259996 | Municipal | 22.08 - Física;<br>22.09 - Intelectual;<br>22.10 - Auditiva;<br>22.11 - Visual. | 82.25 CER IV | 4.140.000,00 | 345.000,00 |

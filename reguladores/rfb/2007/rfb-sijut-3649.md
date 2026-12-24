@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3649/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3649/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3649"
-sha256_texto: "fa995c6aa571f96e1a933467a25f141f074aaf6786450161fa0558239e51065c"
+sha256_texto: "800c6d41ba038aee10dbbdf9f534b2d8db44f7f7cdbb45605dfe483410cb650c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 11, de 27 de março de 2007
@@ -29,7 +29,12 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA I L&M BLUE LABEL KS SP 26/10/2006 I L&M MENTHOL COOL KS SP 26/10/2006 I L&M RED LABEL KS SP 26/10/2006 I L&M SILVER LABEL KS SP 26/10/2006
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>       </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>    <td>    <p>VERSÃO</p>      </td>    <td>     <p>VIGÊNCIA</p>      </td>    </tr>   <tr>    <td>    <p>I</p>      </td>    <td>     <p>L&amp;M</p>      </td>    <td>    <p>BLUE LABEL KS SP</p>      </td>    <td>    <p>26/10/2006</p>       </td>    </tr>   <tr>    <td>    <p>I</p>      </td>    <td>    <p>L&amp;M</p>       </td>    <td>    <p>MENTHOL COOL KS SP</p>      </td>    <td>    <p>26/10/2006</p>      </td>    </tr>    <tr>    <td>    <p>I</p>      </td>    <td>    <p>L&amp;M</p>      </td>     <td>    <p>RED LABEL KS SP</p>      </td>    <td>    <p>26/10/2006</p>      </td>    </tr>   <tr>     <td>    <p>I</p>      </td>    <td>    <p>L&amp;M</p>      </td>    <td>     <p>SILVER    LABEL KS SP</p>      </td>    <td>    <p>26/10/2006</p>           </td>    </tr>   </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | L&amp;M | BLUE LABEL KS SP | 26/10/2006 |
+| I | L&amp;M | MENTHOL COOL KS SP | 26/10/2006 |
+| I | L&amp;M | RED LABEL KS SP | 26/10/2006 |
+| I | L&amp;M | SILVER LABEL KS SP | 26/10/2006 |
 
 **Art. 2º** O enquadramento a que se refere o art. 1º foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

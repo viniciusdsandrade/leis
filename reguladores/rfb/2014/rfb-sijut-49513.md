@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49513/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49513/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49513"
-sha256_texto: "63e163a28f7135e89efefc9bd05ac3ff8138080efcda1ff69bba902b11fb82c1"
+sha256_texto: "4a6debb729d6b794bc0594eb414ad0f6c78737223da201a67c97faa6ee374e44"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 17, de 28 de janeiro de 2014
@@ -33,4 +33,41 @@ MARCELO BARRETO DE ARAÍJO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Numero Familia </p>    </td>    <td>    <p>Delegacia da Receita Federal    do Brasil de origem </p>    </td>    <td>    <p>CNPJ básico do    declarante/sucessor </p>    </td>   </tr>   <tr>    <td>    <p>00614.46097.290312.1.7.04-6104    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>00833.43236.240610.1.7.54-4108    </p>    </td>    <td>    <p>Derat - São Paulo </p>    </td>    <td>    <p>00.664.197 </p>    </td>   </tr>   <tr>    <td>    <p>03695.63150.170912.1.7.54-6764    </p>    </td>    <td>    <p>Derat - São Paulo </p>    </td>    <td>    <p>43.312.503 </p>    </td>   </tr>   <tr>    <td>    <p>03852.83110.290312.1.7.04-0708    </p>    </td>    <td>    <p>DRF -Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>06523.30786.160312.1.7.04-4301    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>06779.04091.130810.1.7.54-1163    </p>    </td>    <td>    <p>DRF -Barueri </p>    </td>    <td>    <p>60.619.202 </p>    </td>   </tr>   <tr>    <td>    <p>06818.20300.131211.1.3.54-0030    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>03.013.973 </p>    </td>   </tr>   <tr>    <td>    <p>07669.18993.290312.1.7.04-7128    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>09513.15621.140312.1.7.04-3083    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>10576.09686.160312.1.7.04-6417    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>11108.43229.091012.1.3.54-6265    </p>    </td>    <td>    <p>Derat - São Paulo </p>    </td>    <td>    <p>61.067.492 </p>    </td>   </tr>   <tr>    <td>    <p>11398.93360.220212.1.7.54-0648    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>60.579.703 </p>    </td>   </tr>   <tr>    <td>    <p>12242.72946.290411.1.3.54-5709    </p>    </td>    <td>    <p>DRF -Barueri </p>    </td>    <td>    <p>49.372.949 </p>    </td>   </tr>   <tr>    <td>    <p>13267.33032.160312.1.7.04-0399    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>14663.62735.290312.1.7.04-8424    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>14973.88380.251011.1.7.02-0750    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>01.340.937 </p>    </td>   </tr>   <tr>    <td>    <p>15357.35529.140312.1.7.04-8032    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>17669.82523.140312.1.7.04-7000    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>17851.14062.141011.1.7.54-2604    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>61.037.537 </p>    </td>   </tr>   <tr>    <td>    <p>18967.73305.140312.1.7.04-3599    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>20273.26513.290312.1.7.04-8613    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>22479.60846.241011.1.3.54-0771    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>01.005.847 </p>    </td>   </tr>   <tr>    <td>    <p>23961.64220.140312.1.7.04-6531    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>24055.23061.270411.1.3.54-9191    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>81.599.961 </p>    </td>   </tr>   <tr>    <td>    <p>27805.54965.200911.1.7.54-4037    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>01.005.847 </p>    </td>   </tr>   <tr>    <td>    <p>29214.45310.290411.1.3.54-2412    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>59.290.239 </p>    </td>   </tr>   <tr>    <td>    <p>31763.88794.251110.1.3.54-0040    </p>    </td>    <td>    <p>Derat - São Paulo </p>    </td>    <td>    <p>03.573.381 </p>    </td>   </tr>   <tr>    <td>    <p>32353.51540.290312.1.7.04-1009    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>32479.75366.260811.1.3.02-0565    </p>    </td>    <td>    <p>DRF -São Bernardo do Campo </p>    </td>    <td>    <p>02.351.144 </p>    </td>   </tr>   <tr>    <td>    <p>33218.35110.291112.1.7.02-6208    </p>    </td>    <td>    <p>DRF - São Bernardo do Campo </p>    </td>    <td>    <p>42.123.091 </p>    </td>   </tr>   <tr>    <td>    <p>34637.77746.290312.1.7.04-6676    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>36258.25441.140312.1.7.04-0501    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>39337.64096.160312.1.7.04-2142    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>40020.50030.300310.1.2.04-6043    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>08.469.511 </p>    </td>   </tr>   <tr>    <td>    <p>40662.18928.290312.1.7.04-3637    </p>    </td>    <td>    <p>DRF - Barueri </p>    </td>    <td>    <p>42.591.651 </p>    </td>   </tr>   <tr>    <td>    <p>41409.31174.230511.1.7.54-9849    </p>    </td>    <td>    <p>Derat -São Paulo </p>    </td>    <td>    <p>47.892.906 </p>    </td>   </tr>  </table>
+| Numero Familia | Delegacia da Receita Federal do Brasil de origem | CNPJ básico do declarante/sucessor |
+| --- | --- | --- |
+| 00614.46097.290312.1.7.04-6104 | DRF - Barueri | 42.591.651 |
+| 00833.43236.240610.1.7.54-4108 | Derat - São Paulo | 00.664.197 |
+| 03695.63150.170912.1.7.54-6764 | Derat - São Paulo | 43.312.503 |
+| 03852.83110.290312.1.7.04-0708 | DRF -Barueri | 42.591.651 |
+| 06523.30786.160312.1.7.04-4301 | DRF - Barueri | 42.591.651 |
+| 06779.04091.130810.1.7.54-1163 | DRF -Barueri | 60.619.202 |
+| 06818.20300.131211.1.3.54-0030 | Derat -São Paulo | 03.013.973 |
+| 07669.18993.290312.1.7.04-7128 | DRF - Barueri | 42.591.651 |
+| 09513.15621.140312.1.7.04-3083 | DRF - Barueri | 42.591.651 |
+| 10576.09686.160312.1.7.04-6417 | DRF - Barueri | 42.591.651 |
+| 11108.43229.091012.1.3.54-6265 | Derat - São Paulo | 61.067.492 |
+| 11398.93360.220212.1.7.54-0648 | Derat -São Paulo | 60.579.703 |
+| 12242.72946.290411.1.3.54-5709 | DRF -Barueri | 49.372.949 |
+| 13267.33032.160312.1.7.04-0399 | DRF - Barueri | 42.591.651 |
+| 14663.62735.290312.1.7.04-8424 | DRF - Barueri | 42.591.651 |
+| 14973.88380.251011.1.7.02-0750 | Derat -São Paulo | 01.340.937 |
+| 15357.35529.140312.1.7.04-8032 | DRF - Barueri | 42.591.651 |
+| 17669.82523.140312.1.7.04-7000 | DRF - Barueri | 42.591.651 |
+| 17851.14062.141011.1.7.54-2604 | Derat -São Paulo | 61.037.537 |
+| 18967.73305.140312.1.7.04-3599 | DRF - Barueri | 42.591.651 |
+| 20273.26513.290312.1.7.04-8613 | DRF - Barueri | 42.591.651 |
+| 22479.60846.241011.1.3.54-0771 | Derat -São Paulo | 01.005.847 |
+| 23961.64220.140312.1.7.04-6531 | DRF - Barueri | 42.591.651 |
+| 24055.23061.270411.1.3.54-9191 | Derat -São Paulo | 81.599.961 |
+| 27805.54965.200911.1.7.54-4037 | Derat -São Paulo | 01.005.847 |
+| 29214.45310.290411.1.3.54-2412 | Derat -São Paulo | 59.290.239 |
+| 31763.88794.251110.1.3.54-0040 | Derat - São Paulo | 03.573.381 |
+| 32353.51540.290312.1.7.04-1009 | DRF - Barueri | 42.591.651 |
+| 32479.75366.260811.1.3.02-0565 | DRF -São Bernardo do Campo | 02.351.144 |
+| 33218.35110.291112.1.7.02-6208 | DRF - São Bernardo do Campo | 42.123.091 |
+| 34637.77746.290312.1.7.04-6676 | DRF - Barueri | 42.591.651 |
+| 36258.25441.140312.1.7.04-0501 | DRF - Barueri | 42.591.651 |
+| 39337.64096.160312.1.7.04-2142 | DRF - Barueri | 42.591.651 |
+| 40020.50030.300310.1.2.04-6043 | Derat -São Paulo | 08.469.511 |
+| 40662.18928.290312.1.7.04-3637 | DRF - Barueri | 42.591.651 |
+| 41409.31174.230511.1.7.54-9849 | Derat -São Paulo | 47.892.906 |

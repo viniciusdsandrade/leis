@@ -23,7 +23,11 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam alteradas para zero por cento, por um período de trezentos e sessenta e cinco dias, conforme cotas discriminadas na tabela abaixo, as alíquotas ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Cota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3921.12.00</p></td>      <td rowspan="1" colspan="1"><p>--De polímeros de cloreto de vinila</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Espumas de poli(cloreto de vinila) (PVC) com comprimento igual ou superior a 500 mm e inferior ou igual a 2000 mm, largura igual ou superior a 200 mm e inferior ou igual a 1500 mm e densidade igual ou superior a 60 kg/m³ e inferior ou igual a 100 kg/m³, utilizadas no processo de fabricação de pás eólica</p></td>      <td rowspan="1" colspan="1"><p>227.772 m²</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8540.71.00</p></td>      <td rowspan="1" colspan="1"><p>--Magnétrons</p></td>      <td rowspan="1" colspan="1"><p>3.000 toneladas</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Cota |
+| --- | --- | --- |
+| 3921.12.00 | --De polímeros de cloreto de vinila |  |
+|  | Ex 001 - Espumas de poli(cloreto de vinila) (PVC) com comprimento igual ou superior a 500 mm e inferior ou igual a 2000 mm, largura igual ou superior a 200 mm e inferior ou igual a 1500 mm e densidade igual ou superior a 60 kg/m³ e inferior ou igual a 100 kg/m³, utilizadas no processo de fabricação de pás eólica | 227.772 m² |
+| 8540.71.00 | --Magnétrons | 3.000 toneladas |
 
 **Art. 2º** As alíquotas correspondentes aos códigos acima mencionados nesta Resolução ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

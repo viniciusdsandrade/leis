@@ -57,4 +57,29 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 Valores dos prêmios unitários do mecanismo do ACR para cada classe de produto e fator F, referenciados à data-base de janeiro de 2020, para os geradores que optarem pela repactuação em 2020, com vigência a partir de 2021.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Classe de Produto</p></td><td rowspan="1" colspan="1"><p>Fator f</p></td><td rowspan="1" colspan="1"><p>Produto</p></td><td rowspan="1" colspan="1"><p>Prêmio unitário (R$/MWh)</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>P100</p></td><td rowspan="1" colspan="1"><p>27,65</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>P99</p></td><td rowspan="1" colspan="1"><p>26,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>P98</p></td><td rowspan="1" colspan="1"><p>24,40</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>P97</p></td><td rowspan="1" colspan="1"><p>22,85</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>P96</p></td><td rowspan="1" colspan="1"><p>21,37</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>P95</p></td><td rowspan="1" colspan="1"><p>19,91</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>P94</p></td><td rowspan="1" colspan="1"><p>18,53</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>P93</p></td><td rowspan="1" colspan="1"><p>17,21</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>P92</p></td><td rowspan="1" colspan="1"><p>15,97</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>P91</p></td><td rowspan="1" colspan="1"><p>14,78</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>P90</p></td><td rowspan="1" colspan="1"><p>13,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>P</p></td><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>P89</p></td><td rowspan="1" colspan="1"><p>12,49</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>SP100</p></td><td rowspan="1" colspan="1"><p>24,20</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>SP99</p></td><td rowspan="1" colspan="1"><p>22,55</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>SP98</p></td><td rowspan="1" colspan="1"><p>20,94</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>SP97</p></td><td rowspan="1" colspan="1"><p>19,40</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>SP96</p></td><td rowspan="1" colspan="1"><p>17,92</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>SP95</p></td><td rowspan="1" colspan="1"><p>16,46</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>SP94</p></td><td rowspan="1" colspan="1"><p>15,07</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>SP93</p></td><td rowspan="1" colspan="1"><p>13,76</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>SP92</p></td><td rowspan="1" colspan="1"><p>12,52</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>SP91</p></td><td rowspan="1" colspan="1"><p>11,33</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>SP90</p></td><td rowspan="1" colspan="1"><p>10,17</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>SP89</p></td><td rowspan="1" colspan="1"><p>9,03</p></td></tr></table>
+| Classe de Produto | Fator f | Produto | Prêmio unitário (R$/MWh) |
+| --- | --- | --- | --- |
+| P | 0 | P100 | 27,65 |
+| P | 1 | P99 | 26,00 |
+| P | 2 | P98 | 24,40 |
+| P | 3 | P97 | 22,85 |
+| P | 4 | P96 | 21,37 |
+| P | 5 | P95 | 19,91 |
+| P | 6 | P94 | 18,53 |
+| P | 7 | P93 | 17,21 |
+| P | 8 | P92 | 15,97 |
+| P | 9 | P91 | 14,78 |
+| P | 10 | P90 | 13,62 |
+| P | 11 | P89 | 12,49 |
+| SP | 0 | SP100 | 24,20 |
+| SP | 1 | SP99 | 22,55 |
+| SP | 2 | SP98 | 20,94 |
+| SP | 3 | SP97 | 19,40 |
+| SP | 4 | SP96 | 17,92 |
+| SP | 5 | SP95 | 16,46 |
+| SP | 6 | SP94 | 15,07 |
+| SP | 7 | SP93 | 13,76 |
+| SP | 8 | SP92 | 12,52 |
+| SP | 9 | SP91 | 11,33 |
+| SP | 10 | SP90 | 10,17 |
+| SP | 11 | SP89 | 9,03 |

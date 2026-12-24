@@ -115,13 +115,23 @@ Presidente da Comissão
 
 A classificação de programas/projetos submetidos à COFIEX será realizada por meio de análise e avaliação baseada nos seguintes critérios:
 
-<table><tr></tr><tr><td><p>CRITÉRIOS</p></td><td><p>PONTUAÇÃO</p></td></tr><tr><td><p>1.Capacidade de Pagamento</p></td><td><p>0 - 1</p></td></tr><tr><td><p>2.Trajetória e Nível de Endividamento</p></td><td><p>0 - 2</p></td></tr><tr><td><p>3.Análise Técnica</p></td><td><p>0 - 3</p></td></tr><tr><td><p>4.Prioridade Setorial</p></td><td><p>0 - 3</p></td></tr><tr><td><p>5.Índice de Desenvolvimento Humano - IDH</p></td><td><p>0 - 1</p></td></tr><tr><td><p>Resultado Final</p></td><td><p>0 - 10</p></td></tr></table>
+| CRITÉRIOS | PONTUAÇÃO |
+| --- | --- |
+| 1.Capacidade de Pagamento | 0 - 1 |
+| 2.Trajetória e Nível de Endividamento | 0 - 2 |
+| 3.Análise Técnica | 0 - 3 |
+| 4.Prioridade Setorial | 0 - 3 |
+| 5.Índice de Desenvolvimento Humano - IDH | 0 - 1 |
+| Resultado Final | 0 - 10 |
 
 Caberá à Secretaria do Tesouro Nacional - STN, no âmbito do Ministério da Economia, realizar as análises relativas aos itens 1 e 2 abaixo discriminados:
 
 1.Capacidade de Pagamento (CAPAG): a análise da capacidade de pagamento para obtenção da concessão de garantia da União a estados, ao Distrito Federal e a municípios será realizada mediante critérios e metodologia estabelecidos em Portaria do Ministério da Economia.
 
-<table><tr></tr><tr><td><p>CAPAG</p></td><td><p>Pontuação</p></td></tr><tr><td><p>A</p></td><td><p>1,0</p></td></tr><tr><td><p>B</p></td><td><p>0,5</p></td></tr></table>
+| CAPAG | Pontuação |
+| --- | --- |
+| A | 1,0 |
+| B | 0,5 |
 
 No caso de empresas estatais não dependentes integrantes da administração indireta da União, de estados, Distrito Federal e municípios, serão classificadas na categoria A as empresas que possuírem a análise econômico-financeira satisfatória e Grau de Alavancagem Financeira - GAF superior à unidade, enquanto que aquelas empresas que possuírem análise econômico-financeira satisfatória e Grau de Alavancagem Financeira - GAF igual ou inferior à unidade serão classificadas na categoria B. No caso das Instituições Financeiras e Agências de Fomento, constituídas sob as normas do Banco Central do Brasil, serão classificadas na categoria A as que possuírem análise econômico-financeira satisfatória e Índice de Basiléia acima de 13%, enquanto que aquelas Instituições Financeiras e Agências de Fomento, constituídas sob as normas do Banco Central do Brasil, que possuírem a análise econômico-financeira satisfatória e Índice de Basiléia entre 10,5% e 13% serão classificadas na categoria B.
 
@@ -157,7 +167,13 @@ Patrimônio Líquido
 
 2.Trajetória e Nível de Endividamento: considera a trajetória da relação Dívida Consolidada (DC)/Receita Corrente Líquida (RCL) e o nível da relação DC/RCL do estado, Distrito Federal ou município cujo pleito está sob análise. O critério é complementar à avaliação da situação fiscal do Ente e visa priorizar aqueles com melhor gestão de dívida. Trajetória decrescente de DC/RCL implica maior pontuação. Quanto menor o nível de endividamento, maior a pontuação obtida.
 
-<table><tr></tr><tr><td><p>Matriz de Pontuação da Dívida</p><p>(Estados e Municípios)</p></td></tr><tr><td></td><td></td><td><p>Relação DC/RCL (x)</p></td></tr><tr><td></td><td></td><td><p>0,6</p></td><td><p>0,6&lt;x&lt;1,5</p></td><td><p>1,5</p></td></tr><tr><td><p>Variação média da relação DC/RCL nos últimos 3 (três) exercícios</p></td><td><p>-0,05</p></td><td><p>2</p></td><td><p>1,5</p></td><td><p>0,5</p></td></tr><tr><td></td><td><p>-0,05 &lt; y &lt; 0,05</p></td><td><p>1,5</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td></td><td><p>0,05</p></td><td><p>1</p></td><td><p>0,5</p></td><td><p>0</p></td></tr></table>
+| Matriz de Pontuação da Dívida<br>(Estados e Municípios) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | Relação DC/RCL (x) |  |  |
+|  |  | 0,6 | 0,6&lt;x&lt;1,5 | 1,5 |
+| Variação média da relação DC/RCL nos últimos 3 (três) exercícios | -0,05 | 2 | 1,5 | 0,5 |
+|  | -0,05 &lt; y &lt; 0,05 | 1,5 | 1 | 0 |
+|  | 0,05 | 1 | 0,5 | 0 |
 
 Os valores da Dívida Consolidada e da Receita Corrente Líquida estão disponíveis no Relatório de Gestão Fiscal - RGF do último quadrimestre do exercício e podem ser verificados por meio de consulta ao Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro - Siconfi (Siconfi.tesouro.gov.br → Consultas → Consultar Finbra → RGF).
 
@@ -167,13 +183,36 @@ O GAF mede a e ciência da utilização de capitais de terceiros. Uma empresa qu
 
 O critério de trajetória de endividamento não se aplica às Instituições Financeiras e Agências de Fomento constituídas sob as normas do Banco Central do Brasil, às quais será atribuída pontuação igual a 2,0 para aquelas classificadas na categoria A de CAPAG e igual a 1,0 para as classificadas na categoria B de CAPAG.
 
-<table><tr></tr><tr><td><p>Matriz de Pontuação para Empresas Estatais Estaduais e Municipais</p></td></tr><tr><td></td><td></td><td><p>GAF</p></td></tr><tr><td></td><td></td><td><p>GAF &gt; 1</p></td><td><p>GAF = 1</p></td><td><p>1,5</p></td></tr><tr><td><p>Variação média da relação Exigível Total/Patrimônio Líquido nos últimos 3 (três) exercícios</p></td><td><p>y &lt; -0,1</p></td><td><p>10</p></td><td><p>1,4</p></td><td><p>2,0</p></td></tr><tr><td></td><td><p>-0,1 &lt; y&lt; 0</p></td><td><p>0,4</p></td><td><p>0,6</p></td><td><p>0,8</p></td></tr><tr><td></td><td><p>Y &gt; 0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| Matriz de Pontuação para Empresas Estatais Estaduais e Municipais |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | GAF |  |  |
+|  |  | GAF &gt; 1 | GAF = 1 | 1,5 |
+| Variação média da relação Exigível Total/Patrimônio Líquido nos últimos 3 (três) exercícios | y &lt; -0,1 | 10 | 1,4 | 2,0 |
+|  | -0,1 &lt; y&lt; 0 | 0,4 | 0,6 | 0,8 |
+|  | Y &gt; 0 | 0 | 0 | 0 |
 
 Caberá à Secretaria de Assuntos Econômicos Internacionais - SAIN, no âmbito do Ministério da Economia, realizar as análises relativas aos itens 3, 4 e 5 abaixo discriminados.
 
 3\. Análise Técnica: tem por objetivo avaliar o desenho, a gestão e o gerenciamento de riscos de programas/projetos.
 
-<table><tr></tr><tr><td><p>Itens de Avaliação</p></td><td><p>Conceito/Pontuação</p></td></tr><tr><td><p>1 - Desenho (1,10)</p></td><td><p>Bom</p></td><td><p>Regular</p></td><td><p>Ruim</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coerência entre problemas apresentados, soluções propostas e resultados esperados</p></td><td><p>0,30</p></td><td><p>0,15</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Objetivos/componentes/produtos alinhados à solução proposta</p></td><td><p>0,20</p></td><td><p>0,10</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coerência entre os indicadores e os resultados esperados</p></td><td><p>0,20</p></td><td><p>0,10</p></td><td><p>0</p></td></tr><tr><td><p>Prazo de desembolso compatível e a adequada distribuição dos recursos no cronograma</p></td><td><p>0,10</p></td><td><p>0,05</p></td><td><p>0</p></td></tr><tr><td><p>Justificativa e respaldo técnico dos custos do programa/projeto</p></td><td><p>0,20</p></td><td><p>0,10</p></td><td><p>0</p></td></tr><tr><td><p>Justificativa da opção pelo financiamento externo e pelo agente financeiro</p></td><td><p>0,10</p></td><td><p>0,05</p></td><td><p>0</p></td></tr><tr><td><p>2 - Gestão (0,70)</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Arranjo institucional (incluída a Matriz de Responsabilidade Institucional) e arranjo operacional adequados à implementação do programa/projeto</p></td><td><p>0,30</p></td><td><p>0,15</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Medidas para assegurar a sustentabilidade do programa/projeto</p></td><td><p>0,30</p></td><td><p>0,15</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Compatibilidade com as prioridades das políticas de governo do proponente</p></td><td><p>0,10</p></td><td><p>0,05</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>3 - Gerenciamento de Risco (1,20)</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Atividades executadas, e/ou em andamento, como ações prévias à execução de programas/projetos, que podem incluir, dentre outros: estudos, projetos de engenharia, licitações, desapropriações, reassentamentos, licenciamentos e atos legais</p></td><td><p>0,40</p></td><td><p>0,20</p></td><td><p>0</p></td></tr><tr><td><p>Identificação de potenciais riscos e suas ações mitigadoras</p></td><td><p>0,40</p></td><td><p>0,20</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Carteira de projetos (desempenho na execução de programas/projetos com organismo internacional)</p></td><td><p>0,40</p></td><td><p>0,20</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>3,00</p></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+| Itens de Avaliação | Conceito/Pontuação |  |  |
+| --- | --- | --- | --- |
+| 1 - Desenho (1,10) | Bom | Regular | Ruim |
+| Coerência entre problemas apresentados, soluções propostas e resultados esperados | 0,30 | 0,15 | 0 |
+| Objetivos/componentes/produtos alinhados à solução proposta | 0,20 | 0,10 | 0 |
+| Coerência entre os indicadores e os resultados esperados | 0,20 | 0,10 | 0 |
+| Prazo de desembolso compatível e a adequada distribuição dos recursos no cronograma | 0,10 | 0,05 | 0 |
+| Justificativa e respaldo técnico dos custos do programa/projeto | 0,20 | 0,10 | 0 |
+| Justificativa da opção pelo financiamento externo e pelo agente financeiro | 0,10 | 0,05 | 0 |
+| 2 - Gestão (0,70) |  |  |  |
+| Arranjo institucional (incluída a Matriz de Responsabilidade Institucional) e arranjo operacional adequados à implementação do programa/projeto | 0,30 | 0,15 | 0 |
+| Medidas para assegurar a sustentabilidade do programa/projeto | 0,30 | 0,15 | 0 |
+| Compatibilidade com as prioridades das políticas de governo do proponente | 0,10 | 0,05 | 0 |
+| 3 - Gerenciamento de Risco (1,20) |  |  |  |
+| Atividades executadas, e/ou em andamento, como ações prévias à execução de programas/projetos, que podem incluir, dentre outros: estudos, projetos de engenharia, licitações, desapropriações, reassentamentos, licenciamentos e atos legais | 0,40 | 0,20 | 0 |
+| Identificação de potenciais riscos e suas ações mitigadoras | 0,40 | 0,20 | 0 |
+| Carteira de projetos (desempenho na execução de programas/projetos com organismo internacional) | 0,40 | 0,20 | 0 |
+| TOTAL | 3,00 |  |  |
 
 Obs: (1) A carteira de projetos do Ente será avaliada com base nos contratos financiados com recursos externos assinados nos últimos 10 anos, excluídas operações com menos de 1 ano de execução.
 
@@ -181,7 +220,15 @@ Obs: (2) Para os Entes que não assinaram contratos de empréstimo externo nos �
 
 4\. Prioridade Setorial: As áreas prioritárias para fins de financiamento por fonte externa, segundo o Inciso I, artigo 2º, do Decreto nº 9.075, de 6 de junho de 2017, deverão ser definidas, anualmente, pela COFIEX.
 
-<table><tr></tr><tr><td><p>Prioridade Setorial</p></td><td><p>0 - 3</p></td></tr><tr><td><p>Saneamento: abastecimento de água potável, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos, macrodrenagem, e recursos hídricos para o abastecimento de água potável</p></td><td><p>3</p></td></tr><tr><td><p>Pesquisa, Desenvolvimento e Inovação</p></td><td><p>3</p></td></tr><tr><td><p>Modernização Tecnológica</p></td><td><p>2</p></td></tr><tr><td><p>Meio Ambiente: biodiversidade, mudança climática, recursos florestais e conservação de solos e nascentes</p></td><td><p>2</p></td></tr><tr><td><p>Mobilidade e Infraestrutura Urbana e Social</p></td><td><p>2</p></td></tr><tr><td><p>Energia: geração proveniente de fontes renováveis, e ciência energética, transmissão e distribuição</p></td><td><p>2</p></td></tr><tr><td><p>Logística e Transporte</p></td><td><p>1</p></td></tr></table>
+| Prioridade Setorial | 0 - 3 |
+| --- | --- |
+| Saneamento: abastecimento de água potável, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos, macrodrenagem, e recursos hídricos para o abastecimento de água potável | 3 |
+| Pesquisa, Desenvolvimento e Inovação | 3 |
+| Modernização Tecnológica | 2 |
+| Meio Ambiente: biodiversidade, mudança climática, recursos florestais e conservação de solos e nascentes | 2 |
+| Mobilidade e Infraestrutura Urbana e Social | 2 |
+| Energia: geração proveniente de fontes renováveis, e ciência energética, transmissão e distribuição | 2 |
+| Logística e Transporte | 1 |
 
 Obs: A prioridade setorial do programa/projeto é calculada por meio da média ponderada dos recursos financeiros diretamente alocados nos produtos apresentados. Os recursos alocados nas atividades meio não serão considerados para efeito do cálculo, tais como: gestão, auditoria, avaliação.
 

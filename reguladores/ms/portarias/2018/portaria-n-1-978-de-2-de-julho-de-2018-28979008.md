@@ -37,7 +37,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Pediátrica, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 17.391</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2005417</p></td><td><p>CHAMA - Complexo Hospitalar Manoel André Ltda - Arapiraca/AL</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.03 Pediátrica</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 17.391 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2005417 | CHAMA - Complexo Hospitalar Manoel André Ltda - Arapiraca/AL |  |
+| Leito: 26.03 Pediátrica |  | 10 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -57,4 +60,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>N° de leitos</p></td><td><p>Valor anual</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>Arapiraca</p></td><td><p>2005417</p></td><td><p>CHAMA - Complexo Hospitalar Manoel André</p></td><td><p>Municipal</p></td><td><p>82.18</p></td><td><p>4</p></td><td><p>1.051.200,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | CÓD | N° de leitos | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270030 | Arapiraca | 2005417 | CHAMA - Complexo Hospitalar Manoel André | Municipal | 82.18 | 4 | 1.051.200,00 |

@@ -43,4 +43,10 @@ Presidente do Conselho
 
 ## ANEXO I — TABELA DE VENCIMENTOS MENSAIS
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>VENCIMENTO MENSAL</p></td></tr><tr><td><p>CC-01</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>CC-02</p></td><td><p>R$ 9.000,00</p></td></tr><tr><td><p>CC-03</p></td><td><p>R$ 8.000,00</p></td></tr><tr><td><p>CC-04</p></td><td><p>R$ 5.000,00</p></td></tr><tr><td><p>CC-05</p></td><td><p>R$ 3.000,00</p></td></tr></table>
+| CÓDIGO | VENCIMENTO MENSAL |
+| --- | --- |
+| CC-01 | R$ 10.000,00 |
+| CC-02 | R$ 9.000,00 |
+| CC-03 | R$ 8.000,00 |
+| CC-04 | R$ 5.000,00 |
+| CC-05 | R$ 3.000,00 |

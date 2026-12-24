@@ -29,7 +29,10 @@ Considerando a Nota Técnica nº 102/SEI/2019, da Coordenação-Geral de Urgênc
 
 **Art. 1º** Fica estabelecida a devolução dos recursos financeiros de custeio mensal de Unidade de Suporte Básico - USB do Serviço de Atendimento Móvel de Urgência - SAMU 192, destinado ao Fundo Municipal de Saúde de Buenos Aires (PE), do período de setembro de 2014 a dezembro de 2016, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO</p></td><td><p>Portaria de incentivo financeiro de custeio</p></td><td><p>Período referenciado para devolução</p></td><td><p>Valor de Custeio Mensal repassado</p></td><td><p>Valor de Custeio repassado a ser devolvido</p></td></tr><tr><td><p>PE</p></td><td><p>260270</p></td><td><p>Buenos Aires</p></td><td><p>7374054</p></td><td><p>USB</p></td><td><p>nº 2.116/GM/MS, de 24/09/2014</p></td><td><p>Setembro de 2014 a dezembro de 2016</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 367.500,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>(28 meses)</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | TIPO | Portaria de incentivo financeiro de custeio | Período referenciado para devolução | Valor de Custeio Mensal repassado | Valor de Custeio repassado a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260270 | Buenos Aires | 7374054 | USB | nº 2.116/GM/MS, de 24/09/2014 | Setembro de 2014 a dezembro de 2016 | R$ 13.125,00 | R$ 367.500,00 |
+|  |  |  |  |  |  | (28 meses) |  |  |
 
 **Art. 2º** A Secretaria de Atenção Especializada à Saúde adotará os procedimentos junto ao Fundo Municipal de Saúde de Buenos Aires (PE), IBGE 260270, conforme anexo, para a devolução dos recursos.
 

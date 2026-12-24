@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado, o número de leitos de Cuidados Intermediários, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2738368</p></td><td><p>Hospital Universitário do Oeste do Paraná - Universidade Estadual do Oeste do Paraná - Cascavel/PR</p></td><td></td></tr><tr><td><p>28.01 Cuidados Intermediários</p></td><td></td><td><p>10</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2738368 | Hospital Universitário do Oeste do Paraná - Universidade Estadual do Oeste do Paraná - Cascavel/PR |  |
+| 28.01 Cuidados Intermediários |  | 10 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

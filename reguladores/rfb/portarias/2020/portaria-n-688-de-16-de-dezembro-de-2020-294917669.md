@@ -35,8 +35,14 @@ ENIO MOTTA JUNIOR
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Representantes da permitente</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Pereira Feitosa (Titular)</p></td>      <td rowspan="1" colspan="1"><p>Siapecad 01170795</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Paulo Victor Soares Leite (Suplente)</p></td>      <td rowspan="1" colspan="1"><p>Siapecad 01951543</p></td>     </tr>    </tbody>   </table>
+| Representantes da permitente | Ricardo Pereira Feitosa (Titular) | Siapecad 01170795 |
+| --- | --- | --- |
+|  | Paulo Victor Soares Leite (Suplente) | Siapecad 01951543 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Representantes da permissionária</p></td>      <td rowspan="1" colspan="1"><p>Francisco Antônio de Almeida (Titular)</p></td>      <td rowspan="1" colspan="1"><p>CPF 058.001.889-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Eduardo de Almeida (Suplente)</p></td>      <td rowspan="1" colspan="1"><p>CPF 706.614.641-72</p></td>     </tr>    </tbody>   </table>
+| Representantes da permissionária | Francisco Antônio de Almeida (Titular) | CPF 058.001.889-04 |
+| --- | --- | --- |
+|  | Eduardo de Almeida (Suplente) | CPF 706.614.641-72 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Representantes dos usuários</p></td>      <td rowspan="1" colspan="1"><p>Marlene Adelaide do Nascimento Santos (Titular)</p></td>      <td rowspan="1" colspan="1"><p>CPF 345.352.841-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tiago Cesar Dorneles da Silva (Suplente)</p></td>      <td rowspan="1" colspan="1"><p>CPF 288.542.598-96</p></td>     </tr>    </tbody>   </table>
+| Representantes dos usuários | Marlene Adelaide do Nascimento Santos (Titular) | CPF 345.352.841-72 |
+| --- | --- | --- |
+|  | Tiago Cesar Dorneles da Silva (Suplente) | CPF 288.542.598-96 |

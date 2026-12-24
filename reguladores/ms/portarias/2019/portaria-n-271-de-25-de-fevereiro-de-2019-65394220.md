@@ -35,7 +35,11 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 13 RJ 10</p></td></tr><tr><td><p>II - membro: Regina Helena Lemos Leite Novais, nefrologista, CRM 52405270;</p></td></tr><tr><td><p>III - membro: Adriana Pereira Maturana Meniguit, nefrologista, CRM 52797677.</p></td></tr></table>
+I - Nº do SNT 1 01 13 RJ 10
+
+II - membro: Regina Helena Lemos Leite Novais, nefrologista, CRM 52405270;
+
+III - membro: Adriana Pereira Maturana Meniguit, nefrologista, CRM 52797677.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

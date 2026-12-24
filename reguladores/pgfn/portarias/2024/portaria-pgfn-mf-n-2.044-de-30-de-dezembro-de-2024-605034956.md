@@ -515,7 +515,20 @@ V - quando do término de vigência previsto na apólice.
 
 15.1.2. Na hipótese de rescisão a pedido do segurado, a sociedade seguradora reterá, no máximo, além dos emolumentos, o prêmio calculado de acordo com a seguinte tabela de prazo curto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias</p></td>      <td rowspan="1" colspan="1"><p>% Do Prêmio</p></td>      <td rowspan="1" colspan="1"><p>Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias</p></td>      <td rowspan="1" colspan="1"><p>% Do Prêmio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15/365</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>195/365</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/365</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>210/365</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45/365</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>225/365</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60/365</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>240/365</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75/365</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>255/365</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90/365</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>270/365</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105/365</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>285/365</p></td>      <td rowspan="1" colspan="1"><p>88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120/365</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>300/365</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135/365</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>315/365</p></td>      <td rowspan="1" colspan="1"><p>93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150/365</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>330/365</p></td>      <td rowspan="1" colspan="1"><p>95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>165/365</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>345/365</p></td>      <td rowspan="1" colspan="1"><p>98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>180/365</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>365/365</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias | % Do Prêmio | Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias | % Do Prêmio |
+| --- | --- | --- | --- |
+| 15/365 | 13 | 195/365 | 73 |
+| 30/365 | 20 | 210/365 | 75 |
+| 45/365 | 27 | 225/365 | 78 |
+| 60/365 | 30 | 240/365 | 80 |
+| 75/365 | 37 | 255/365 | 83 |
+| 90/365 | 40 | 270/365 | 85 |
+| 105/365 | 46 | 285/365 | 88 |
+| 120/365 | 50 | 300/365 | 90 |
+| 135/365 | 56 | 315/365 | 93 |
+| 150/365 | 60 | 330/365 | 95 |
+| 165/365 | 66 | 345/365 | 98 |
+| 180/365 | 70 | 365/365 | 100 |
 
 15.1.2.1. Para prazos não previstos na tabela constante da cláusula 15.1.2., deverá ser utilizado percentual correspondente ao prazo imediatamente inferior.
 
@@ -751,7 +764,20 @@ V - quando do término de vigência previsto na apólice.
 
 15.1.2. Na hipótese de rescisão a pedido do segurado, a sociedade seguradora reterá, no máximo, além dos emolumentos, o prêmio calculado de acordo com a seguinte tabela de prazo curto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias</p></td>      <td rowspan="1" colspan="1"><p>% Do Prêmio</p></td>      <td rowspan="1" colspan="1"><p>Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias</p></td>      <td rowspan="1" colspan="1"><p>% Do Prêmio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15/365</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>195/365</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/365</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>210/365</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45/365</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>225/365</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60/365</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>240/365</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75/365</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>255/365</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90/365</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>270/365</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105/365</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>285/365</p></td>      <td rowspan="1" colspan="1"><p>88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120/365</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>300/365</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135/365</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>315/365</p></td>      <td rowspan="1" colspan="1"><p>93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150/365</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>330/365</p></td>      <td rowspan="1" colspan="1"><p>95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>165/365</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>345/365</p></td>      <td rowspan="1" colspan="1"><p>98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>180/365</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>365/365</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias | % Do Prêmio | Relação a ser aplicada sobre a vigência original para obtenção de prazo em dias | % Do Prêmio |
+| --- | --- | --- | --- |
+| 15/365 | 13 | 195/365 | 73 |
+| 30/365 | 20 | 210/365 | 75 |
+| 45/365 | 27 | 225/365 | 78 |
+| 60/365 | 30 | 240/365 | 80 |
+| 75/365 | 37 | 255/365 | 83 |
+| 90/365 | 40 | 270/365 | 85 |
+| 105/365 | 46 | 285/365 | 88 |
+| 120/365 | 50 | 300/365 | 90 |
+| 135/365 | 56 | 315/365 | 93 |
+| 150/365 | 60 | 330/365 | 95 |
+| 165/365 | 66 | 345/365 | 98 |
+| 180/365 | 70 | 365/365 | 100 |
 
 15.1.2.1. Para prazos não previstos na tabela constante da cláusula 15.1.2., deverá ser utilizado percentual correspondente ao prazo imediatamente inferior.
 

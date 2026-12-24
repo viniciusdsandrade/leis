@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Economia de Goi
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO<br> (OPERAÇÃO INTERNA/<br> INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>45.335.934/0003- 84</p> </td> <td> <p>10.995.430-0</p> </td> <td> <p>ECE S.A.</p> </td> <td> <p>1º.09.2026</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>GOIÁS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(EAC)</td><td>TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/<br>INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>14</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>45.335.934/0003- 84</td><td>10.995.430-0</td><td>ECE S.A.</td><td>1º.09.2026</td></tr>
+</table>
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69439/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69439"
-sha256_texto: "d9a988d5a15df9a1888951cd6f0e4b0540b2f66299a3c21901b60fa410e0407e"
+sha256_texto: "f9b5be7661b3495bd13d22c531b7537ce55d0fa6b0f4ce6fd0346e07a747b683"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/ATA nº 86, de 25 de outubro de 2012
@@ -27,7 +27,11 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>Nome  			Empresarial   			</p>  		</td>  		<td>  			<p>Processo  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.763.101/0001-27  			  			</p>  		</td>  		<td>  			<p>SINDICATO  			DOS EMPREGADOS NO COMÉRCIO DE ARAÇATUBA   			</p>  		</td>  		<td>  			<p>10820.721.534/2012-15  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.463.889/0001-70  			  			</p>  		</td>  		<td>  			<p>AUTO  			PEÇAS ITORORÓ LTDA - ME   			</p>  		</td>  		<td>  			<p>15864.720.034/2012-73  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.952.767/0001-78  			  			</p>  		</td>  		<td>  			<p>BAZAR  			DO LUIZ BRINQUEDOS E PRESENTES LTDA - ME   			</p>  		</td>  		<td>  			<p>15864.720.038/2012-51  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Empresarial | Processo |
+| --- | --- | --- |
+| 43.763.101/0001-27 | SINDICATO DOS EMPREGADOS NO COMÉRCIO DE ARAÇATUBA | 10820.721.534/2012-15 |
+| 48.463.889/0001-70 | AUTO PEÇAS ITORORÓ LTDA - ME | 15864.720.034/2012-73 |
+| 62.952.767/0001-78 | BAZAR DO LUIZ BRINQUEDOS E PRESENTES LTDA - ME | 15864.720.038/2012-51 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

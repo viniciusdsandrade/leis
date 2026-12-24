@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48960/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48960/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48960"
-sha256_texto: "5e7f50b872ccc7062c35f64aeedbc6fd94c2eed91584581930598d11647f3ff7"
+sha256_texto: "0e5af3503a3b2d0103904a11a57a5c394c3c88a06b058d138138058a3c4b30be"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 53, de 27 de dezembro de 2013
@@ -25,11 +25,17 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º** INCLUIR no Registro de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.721862/2013-15</p>    </td>    <td>    <p>VALTER LARA MACHADO</p>    </td>    <td>    <p>569.399.490-20</p>    </td>   </tr>   <tr>    <td>    <p>11075.721863/2013-90</p>    </td>    <td>    <p>ELBIO DE ALMEIDA DE SOUZA</p>    </td>    <td>    <p>700.802.750-87</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.721862/2013-15 | VALTER LARA MACHADO | 569.399.490-20 |
+| 11075.721863/2013-90 | ELBIO DE ALMEIDA DE SOUZA | 700.802.750-87 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, as seguintes pessoas.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.000387/95-91</p>    </td>    <td>    <p>VALTER LARA MACHADO</p>    </td>    <td>    <p>569.399.490/20</p>    </td>   </tr>   <tr>    <td>    <p>11075.002169/93-29</p>    </td>    <td>    <p>ELBIO DE ALMEIDA DE SOUZA</p>    </td>    <td>    <p>700.802.750-87</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.000387/95-91 | VALTER LARA MACHADO | 569.399.490/20 |
+| 11075.002169/93-29 | ELBIO DE ALMEIDA DE SOUZA | 700.802.750-87 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

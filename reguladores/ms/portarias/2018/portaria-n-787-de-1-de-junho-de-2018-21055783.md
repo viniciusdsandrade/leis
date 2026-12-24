@@ -37,7 +37,15 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 10 CE 02</p></td></tr><tr><td><p>II - denominação: Clinica Provision Especialidades Médicas - Clinica Oftalmológica Hyder Carneiro LTDA ME</p></td></tr><tr><td><p>III - CNPJ: 07.192.123/0001-10</p></td></tr><tr><td><p>IV - CNES: 2561239</p></td></tr><tr><td><p>V - endereço: Rua Tibúrcio Cavalcante, nº 1904, Bairro: Aldeota, Fortaleza/CE, CEP: 60125-100.</p></td></tr></table>
+I - Nº do SNT: 2 11 10 CE 02
+
+II - denominação: Clinica Provision Especialidades Médicas - Clinica Oftalmológica Hyder Carneiro LTDA ME
+
+III - CNPJ: 07.192.123/0001-10
+
+IV - CNES: 2561239
+
+V - endereço: Rua Tibúrcio Cavalcante, nº 1904, Bairro: Aldeota, Fortaleza/CE, CEP: 60125-100.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +57,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 05 PR 01</p></td></tr><tr><td><p>II - denominação: Hospital Nossa Senhora das Graças</p></td></tr><tr><td><p>III - CNPJ: 76.562.198/0001-69</p></td></tr><tr><td><p>IV - CNES: 0015318</p></td></tr><tr><td><p>V - endereço: Rua Alcides Munhoz, nº 433, Bairro: Merces, Curitiba/PR, CEP: 80810-040.</p></td></tr></table>
+I - Nº do SNT: 2 21 05 PR 01
+
+II - denominação: Hospital Nossa Senhora das Graças
+
+III - CNPJ: 76.562.198/0001-69
+
+IV - CNES: 0015318
+
+V - endereço: Rua Alcides Munhoz, nº 433, Bairro: Merces, Curitiba/PR, CEP: 80810-040.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -57,7 +73,11 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 10 CE 02</p></td></tr><tr><td><p>II - responsável técnico: Dácio Carvalho Costa, oftalmologista, CRM 8699;</p><p>III - membro: Francisco Edison Andrade Costa, oftalmologista, CRM 2214.</p></td></tr></table>
+I - Nº do SNT: 1 11 10 CE 02
+
+II - responsável técnico: Dácio Carvalho Costa, oftalmologista, CRM 8699;
+
+III - membro: Francisco Edison Andrade Costa, oftalmologista, CRM 2214.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -69,7 +89,29 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 05 PR 01</p></td></tr><tr><td><p>II - responsável técnico: Ricardo Pasquini, hematologista, CRM 1348;</p></td></tr><tr><td><p>III - membro: Carmem Maria Sales Bonfim, hematologista, CRM 11616;</p></td></tr><tr><td><p>IV - membro: Caroline Bonamin dos Santos Sola, hematologista, CRM 19943;</p></td></tr><tr><td><p>V - membro: Elenaide Coutinho Nunes, hematologista, CRM 20105;</p><p>VI - membro: Katiana Balarezo Giarola, hematologista, CRM 13799;</p></td></tr><tr><td><p>VII - membro: Samantha Nichele, hematologista, CRM 21917;</p><p>VIII - membro: Paulo Tadeu Rodrigues de Almeida, hematologista, CRM 8877;</p><p>IX - membro: Vaneuza Araújo Moreira Funke, hematologista, CRM 15219;</p></td></tr><tr><td><p>X - membro: Larissa Alessandra Medeiros, hematologista, CRM 22886;</p><p>XI - membro: Lisandro Lima Ribeiro, hematologista, CRM 18767;</p><p>XII - membro: Samir Kanaan Nabhan, hematologista, CRM 20084.</p></td></tr></table>
+I - Nº do SNT: 1 21 05 PR 01
+
+II - responsável técnico: Ricardo Pasquini, hematologista, CRM 1348;
+
+III - membro: Carmem Maria Sales Bonfim, hematologista, CRM 11616;
+
+IV - membro: Caroline Bonamin dos Santos Sola, hematologista, CRM 19943;
+
+V - membro: Elenaide Coutinho Nunes, hematologista, CRM 20105;
+
+VI - membro: Katiana Balarezo Giarola, hematologista, CRM 13799;
+
+VII - membro: Samantha Nichele, hematologista, CRM 21917;
+
+VIII - membro: Paulo Tadeu Rodrigues de Almeida, hematologista, CRM 8877;
+
+IX - membro: Vaneuza Araújo Moreira Funke, hematologista, CRM 15219;
+
+X - membro: Larissa Alessandra Medeiros, hematologista, CRM 22886;
+
+XI - membro: Lisandro Lima Ribeiro, hematologista, CRM 18767;
+
+XII - membro: Samir Kanaan Nabhan, hematologista, CRM 20084.
 
 **Art. 5°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitada a NEPHRON Guarabira Serviço de Nefrologia LTDA como Unidade de Assistência de Alta Complexidade em Nefrologia com hemodiálise e como Unidade de Assistência de Alta Complexidade em Nefrologia com diálise peritoneal, códigos 15.04 e 15.05:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>22.143.527/0001-08</p></td><td><p>9059202</p></td><td><p>NEPHRON GUARABIRA / NEPHRON GUARABIRA SERVICOS DE NEFROLOGIA LTDA EPP / GUARABIRA / PB</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 22.143.527/0001-08 | 9059202 | NEPHRON GUARABIRA / NEPHRON GUARABIRA SERVICOS DE NEFROLOGIA LTDA EPP / GUARABIRA / PB |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 1.621.413,95 (um milhão, seiscentos e vinte e um mil, quatrocentos e treze reais e noventa e cinco centavos), ao Estado da Paraíba, destinado ao custeio da Nefrologia, da seguinte forma:
 

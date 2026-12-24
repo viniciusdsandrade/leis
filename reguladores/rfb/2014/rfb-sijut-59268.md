@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59268/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59268/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59268"
-sha256_texto: "28305bf6983812f9de364ea2d7d92a90d0b25d9e0922eb314f9f4e9378d3c401"
+sha256_texto: "13d6e162524e175f2b5ac2d5a507d4e009ffc341053254ff0b9cf17e990baae3"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/AEG nº 51, de 5 de dezembro de 2014
@@ -63,6 +63,66 @@ DOUGLAS FONSECA COUTINHO
 
 ANEXO ÚNICO.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Ord</p>  		</td>  		<td>  			<p>Pedido  			de retificação da DI</p>  		</td>  		<td>  			<p>Documentos  			Necessários</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>Alíquota  			do ICMS - aumento da alíquota</p>  		</td>  		<td>  			<p>1,  			2, 3, 9,10,11 e 12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>Alíquota  			do ICMS - redução da alíquota</p>  		</td>  		<td>  			<p>1,2,3,7,22,23,24  			e 25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>Cobertura  			Cambial- pgto de 'para 'antecipado'</p>  		</td>  		<td>  			<p>1,  			2, 3, 5,13,14 e 16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>Cobertura  			Cambial - pgto de '...' para 'a Vista'</p>  		</td>  		<td>  			<p>1,2,3,5,13,14  			e 16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>Cobertura  			Cambial- pgto de 'para 'até 180 dias'</p>  		</td>  		<td>  			<p>1,2,3,13  			e 14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>Cobertura  			Cambial- pgto de ' ...' para 'de 181 até 360 dias'</p>  		</td>  		<td>  			<p>1,2,  			3,13 e 14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>Cobertura  			Cambial- pgto de ' ...' para 'acima de 360 dias'</p>  		</td>  		<td>  			<p>1,  			2, 3,13,14 e 15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>Cobertura  			Cambial- pgto de '..." para 'sem Cobertura'/valor total da  			cobertura</p>  		</td>  		<td>  			<p>1,2,3  			e 17 e 28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>9</p>  		</td>  		<td>  			<p>Conhecimento  			de Carga</p>  		</td>  		<td>  			<p>1,2,3,4,5  			e 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>Dados  			Complementares – EIZOF/linha de  			financiamento</p>  		</td>  		<td>  			<p>1,2  			e 3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11</p>  		</td>  		<td>  			<p>Dados  			Complementares - Aplicação  			da Mercadoria</p>  		</td>  		<td>  			<p>1,  			2, 3,4,22,23, 24 e 25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>Descrição  			da Mercadoria</p>  		</td>  		<td>  			<p>1,2,3,4  			e 7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>Erro  			de Digitação - Prepaid</p>  		</td>  		<td>  			<p>1,2,3,4,5  			e 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14</p>  		</td>  		<td>  			<p>Fatura  			Comercial (Commercial Invoice)</p>  		</td>  		<td>  			<p>1,2,3,4,5  			e 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>Frete</p>  		</td>  		<td>  			<p>1,2,3  			e 4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16</p>  		</td>  		<td>  			<p>Inclusão  			de Ex-tarifário</p>  		</td>  		<td>  			<p>1,2,3,4  			e 7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17</p>  		</td>  		<td>  			<p>Incoterm</p>  		</td>  		<td>  			<p>1,2,3  			e 4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18</p>  		</td>  		<td>  			<p>Itens  			de Mercadorias</p>  		</td>  		<td>  			<p>1,  			2, 3,4, 5 e 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19</p>  		</td>  		<td>  			<p>Local  			de Armazenamento</p>  		</td>  		<td>  			<p>1,2  			e 3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20</p>  		</td>  		<td>  			<p>Manifesto  			DTA</p>  		</td>  		<td>  			<p>1,2,3,4  			e 5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21</p>  		</td>  		<td>  			<p>NCM  			(Nomenclatura Comum do MERCOSUL]</p>  		</td>  		<td>  			<p>1,2,3,4,7  			e 29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22</p>  		</td>  		<td>  			<p>País  			Exportador/Fabricante/Produtor</p>  		</td>  		<td>  			<p>1,2,3,4  			e 7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23</p>  		</td>  		<td>  			<p>Quantidade</p>  		</td>  		<td>  			<p>1,2,3,4,5,6,7,25,26  			e 29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24</p>  		</td>  		<td>  			<p>Regime  			de Tributação</p>  		</td>  		<td>  			<p>1,  			2, 3, 9,10, 11 e 12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>25</p>  		</td>  		<td>  			<p>Tipo  			de Declaração</p>  		</td>  		<td>  			<p>1,2  			e 3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26</p>  		</td>  		<td>  			<p>Unidade  			Comercializada (unidade de medida)</p>  		</td>  		<td>  			<p>1,2  			e 3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27</p>  		</td>  		<td>  			<p>Valor  			Unitário</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5 e 7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28</p>  		</td>  		<td>  			<p>Volumes</p>  		</td>  		<td>  			<p>1,2,3  			e 5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>29</p>  		</td>  		<td>  			<p>Seguro</p>  		</td>  		<td>  			<p>1,2,3  			e 27</p>  		</td>  	</tr>  </table>
+| Ord | Pedido de retificação da DI | Documentos Necessários |
+| --- | --- | --- |
+| 1 | Alíquota do ICMS - aumento da alíquota | 1, 2, 3, 9,10,11 e 12 |
+| 2 | Alíquota do ICMS - redução da alíquota | 1,2,3,7,22,23,24 e 25 |
+| 3 | Cobertura Cambial- pgto de 'para 'antecipado' | 1, 2, 3, 5,13,14 e 16 |
+| 4 | Cobertura Cambial - pgto de '...' para 'a Vista' | 1,2,3,5,13,14 e 16 |
+| 5 | Cobertura Cambial- pgto de 'para 'até 180 dias' | 1,2,3,13 e 14 |
+| 6 | Cobertura Cambial- pgto de ' ...' para 'de 181 até 360 dias' | 1,2, 3,13 e 14 |
+| 7 | Cobertura Cambial- pgto de ' ...' para 'acima de 360 dias' | 1, 2, 3,13,14 e 15 |
+| 8 | Cobertura Cambial- pgto de '..." para 'sem Cobertura'/valor total da cobertura | 1,2,3 e 17 e 28 |
+| 9 | Conhecimento de Carga | 1,2,3,4,5 e 6 |
+| 10 | Dados Complementares – EIZOF/linha de financiamento | 1,2 e 3 |
+| 11 | Dados Complementares - Aplicação da Mercadoria | 1, 2, 3,4,22,23, 24 e 25 |
+| 12 | Descrição da Mercadoria | 1,2,3,4 e 7 |
+| 13 | Erro de Digitação - Prepaid | 1,2,3,4,5 e 6 |
+| 14 | Fatura Comercial (Commercial Invoice) | 1,2,3,4,5 e 6 |
+| 15 | Frete | 1,2,3 e 4 |
+| 16 | Inclusão de Ex-tarifário | 1,2,3,4 e 7 |
+| 17 | Incoterm | 1,2,3 e 4 |
+| 18 | Itens de Mercadorias | 1, 2, 3,4, 5 e 6 |
+| 19 | Local de Armazenamento | 1,2 e 3 |
+| 20 | Manifesto DTA | 1,2,3,4 e 5 |
+| 21 | NCM (Nomenclatura Comum do MERCOSUL] | 1,2,3,4,7 e 29 |
+| 22 | País Exportador/Fabricante/Produtor | 1,2,3,4 e 7 |
+| 23 | Quantidade | 1,2,3,4,5,6,7,25,26 e 29 |
+| 24 | Regime de Tributação | 1, 2, 3, 9,10, 11 e 12 |
+| 25 | Tipo de Declaração | 1,2 e 3 |
+| 26 | Unidade Comercializada (unidade de medida) | 1,2 e 3 |
+| 27 | Valor Unitário | 1, 2, 3, 4, 5 e 7 |
+| 28 | Volumes | 1,2,3 e 5 |
+| 29 | Seguro | 1,2,3 e 27 |
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>N°</p>  		</td>  		<td>  			<p>Documentos</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>Extrato  			da DI a ser retificada</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>Documento  			de Identificação com a verificação da  			assinatura</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>Procuração  			válida e/ou substabelecimento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>Fatura  			Comercial (Comercial Invoice)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>Conhecimento  			de Embarque (MAWB/HAWB)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>Romaneio  			de Carga (Packing List)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>Nota  			Fiscal de Entrada de Mercadoria</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>Declaração  			de Exportação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>9</p>  		</td>  		<td>  			<p>Comprovante  			original de pagamento da diferença a recolher do ICMS ou de  			exoneração do pagamento, conforme o caso</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>Comprovante  			original de pagamento da diferença a recolher  de  			COFINS-Importação (DARF)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11</p>  		</td>  		<td>  			<p>Comprovante  			original de pagamento da diferença a recolher  de  			PIS/PASEP-Importação (DARF)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>Comprovante  			original de pagamento da multa de mora</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>Contrato  			de financiamento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14  			  			</p>  		</td>  		<td>  			<p>Modalidade  			de pagamento/instituição financiadora (2 dígitos)  			– referente ao contrato de câmbio</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>RDE  			(Registro Declaratório Eletrônico) – Módulo  			ROF do SISBACEN</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16</p>  		</td>  		<td>  			<p>Número  			da Praça do Banco – referente ao contrato de câmbio</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17</p>  		</td>  		<td>  			<p>Motivo  			sem cobertura cambial (2 dígitos) – na ficha câmbio</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18</p>  		</td>  		<td>  			<p>PGTO  			em até 360 dias – periodicidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19</p>  		</td>  		<td>  			<p>PGTO  			em até 360 dias – indicador de periodicidade: diária  			ou mensal</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20</p>  		</td>  		<td>  			<p>PGTO  			em até 360 dias – taxa de juros</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21</p>  		</td>  		<td>  			<p>PGTO  			em até 360 dias – código da taxa de juros (4  			dígitos)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Livro Caixa ou Diário  			(assinadas pelo Contador responsável)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23</p>  		</td>  		<td>  			<p>Cópia  			dos livros contabeis: Livro Razão (assinadas pelo Contador  			responsável)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Livro Registro de Inventário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>25</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Livro de Entradas   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Livro de Ocorrências   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27  			  			</p>  		</td>  		<td>  			<p>Contrato  			ou apólice de seguro</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28</p>  		</td>  		<td>  			<p>Autorização  			da SECEX</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>29</p>  		</td>  		<td>  			<p>Licença  			de Importação – LI (meio papel)   			</p>  		</td>  	</tr>  </table>
+| N° | Documentos |
+| --- | --- |
+| 1 | Extrato da DI a ser retificada |
+| 2 | Documento de Identificação com a verificação da assinatura |
+| 3 | Procuração válida e/ou substabelecimento |
+| 4 | Fatura Comercial (Comercial Invoice) |
+| 5 | Conhecimento de Embarque (MAWB/HAWB) |
+| 6 | Romaneio de Carga (Packing List) |
+| 7 | Nota Fiscal de Entrada de Mercadoria |
+| 8 | Declaração de Exportação |
+| 9 | Comprovante original de pagamento da diferença a recolher do ICMS ou de exoneração do pagamento, conforme o caso |
+| 10 | Comprovante original de pagamento da diferença a recolher de COFINS-Importação (DARF) |
+| 11 | Comprovante original de pagamento da diferença a recolher de PIS/PASEP-Importação (DARF) |
+| 12 | Comprovante original de pagamento da multa de mora |
+| 13 | Contrato de financiamento |
+| 14 | Modalidade de pagamento/instituição financiadora (2 dígitos) – referente ao contrato de câmbio |
+| 15 | RDE (Registro Declaratório Eletrônico) – Módulo ROF do SISBACEN |
+| 16 | Número da Praça do Banco – referente ao contrato de câmbio |
+| 17 | Motivo sem cobertura cambial (2 dígitos) – na ficha câmbio |
+| 18 | PGTO em até 360 dias – periodicidade |
+| 19 | PGTO em até 360 dias – indicador de periodicidade: diária ou mensal |
+| 20 | PGTO em até 360 dias – taxa de juros |
+| 21 | PGTO em até 360 dias – código da taxa de juros (4 dígitos) |
+| 22 | Cópia dos livros contábeis: Livro Caixa ou Diário (assinadas pelo Contador responsável) |
+| 23 | Cópia dos livros contabeis: Livro Razão (assinadas pelo Contador responsável) |
+| 24 | Cópia dos livros contábeis: Livro Registro de Inventário |
+| 25 | Cópia dos livros contábeis: Livro de Entradas |
+| 26 | Cópia dos livros contábeis: Livro de Ocorrências |
+| 27 | Contrato ou apólice de seguro |
+| 28 | Autorização da SECEX |
+| 29 | Licença de Importação – LI (meio papel) |

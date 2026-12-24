@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68877/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68877/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68877"
-sha256_texto: "4071e14ce36e7106ab752020187b8cd1c60d52178eea940789afbb9693d60482"
+sha256_texto: "70ef9d08c458feb5d324543c24b7654ce6bc134dd6bb147b1b4335a28a5a78a7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 153, de 27 de outubro de 2015
@@ -45,8 +45,13 @@ Relação do CNPJ da pessoa jurídica excluída
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>10.691.061/0001-04</p>  		</td>  		<td>  			<p>CONSTRUTORA  			FAMA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.942.893/0001-00</p>  		</td>  		<td>  			<p>MUD  			INCORPORAÇÕES LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.838.468/0001-85</p>  		</td>  		<td>  			<p>MARCELO  			MOTORES E BOMBAS LTDA - ME</p>  		</td>  	</tr>  </table>
+| 10.691.061/0001-04 | CONSTRUTORA FAMA LTDA |
+| --- | --- |
+| 11.942.893/0001-00 | MUD INCORPORAÇÕES LTDA |
+| 02.838.468/0001-85 | MARCELO MOTORES E BOMBAS LTDA - ME |
 
 Relação dos CPFs das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>010.147.304-49</p>  		</td>  		<td>  			<p>GARIBALDE  			CHIANCA DE CARVALHO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>019.016.054-34</p>  		</td>  		<td>  			<p>JOSÉ  			MARCELO PESSOA DE CARVALHO</p>  		</td>  	</tr>  </table>
+| 010.147.304-49 | GARIBALDE CHIANCA DE CARVALHO |
+| --- | --- |
+| 019.016.054-34 | JOSÉ MARCELO PESSOA DE CARVALHO |

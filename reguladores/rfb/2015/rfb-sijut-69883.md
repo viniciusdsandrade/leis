@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69883/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69883"
-sha256_texto: "62605d6a0c9747894c2db1375822aac4620959d78867f2a207d128ef9d2bb188"
+sha256_texto: "15a5ae93cfb0bc0f70dcc860d39dbdfddf25a52d27d2bf4bcae724736ecafcd0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 60, de 27 de novembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PIRACICABA/SP, no uso das atribuiçõ
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO  				Nº</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>AMANDA  				MARIA STEZERCK CASTELARI</p>  			</td>  			<td>  				<p>324.851.488-48</p>  			</td>  			<td>  				<p>13888.723742/2015-13</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| AMANDA MARIA STEZERCK CASTELARI | 324.851.488-48 | 13888.723742/2015-13 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

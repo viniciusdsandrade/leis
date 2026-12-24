@@ -225,13 +225,47 @@ JOENIA WAPICHANA
 
 ## ANEXO I — SOLICITAÇÃO DE PESQUISA ARQUIVÍSTICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DO USUÁRIO - GERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DO USUÁRIO - AGENTE PÚBLICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE / ÓRGÃO:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">DADOS DO USUÁRIO - GERAL</td></tr>
+<tr><td>NOME:</td><td colspan="3"></td></tr>
+<tr><td>TELEFONE:</td><td colspan="3"></td></tr>
+<tr><td>E-MAIL:</td><td colspan="3"></td></tr>
+<tr><td colspan="4">DADOS DO USUÁRIO - AGENTE PÚBLICO</td></tr>
+<tr><td>NOME:</td><td colspan="3"></td></tr>
+<tr><td>UNIDADE / ÓRGÃO:</td><td></td><td>MATRÍCULA:</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>TELEFONE:</td><td colspan="3"></td></tr>
+<tr><td>E-MAIL:</td><td colspan="3"></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>CONJUNTO ARQUIVÍSTICO E TIPO DE ACESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) FFUNAI</p></td>      <td rowspan="1" colspan="1"><p>( ) CUN 01 / 02</p></td>      <td rowspan="1" colspan="1"><p>( ) FSPI</p></td>      <td rowspan="1" colspan="1"><p>( ) FCNPI</p></td>      <td rowspan="1" colspan="1"><p>( ) FFBC</p></td>      <td rowspan="1" colspan="1"><p>( ) FCR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINALAR SE CONFIGURA HIPÓTESE PREVISTA NA LEI 12.527/2011 (ART. 31, § 3º)</p></td>      <td rowspan="1" colspan="1"><p>Inciso I</p></td>      <td rowspan="1" colspan="1"><p>Inciso II</p></td>      <td rowspan="1" colspan="1"><p>Inciso III</p></td>      <td rowspan="1" colspan="1"><p>Inciso IV</p></td>      <td rowspan="1" colspan="1"><p>Inciso V</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>INFORMAÇÕES PARA PESQUISA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PESQUISA POR OBJETO</p></td>      <td rowspan="1" colspan="2"><p>PERÍODO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTO(S)</p><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO(S)</p><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PESQUISA POR ASSUNTO</p></td>      <td rowspan="1" colspan="2"><p>PERÍODO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PALAVRA(S)-CHAVE</p><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>OBJETIVO DA PESQUISA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Obs.: o preenchimento deste campo visa subsidiar a pesquisa arquivística ao indicar contextos de produção de documentos.</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>(APAGAR* ESTE QUADRO ANTES DE SALVAR!)</p><p></p><p>* Para apagar, clique com o botão direito do mouse sobre o quadro, escolha a opção "Apagar Tabela".</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>OBSERVAÇÕES:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">CONJUNTO ARQUIVÍSTICO E TIPO DE ACESSO</td></tr>
+<tr><td>( ) FFUNAI</td><td>( ) CUN 01 / 02</td><td>( ) FSPI</td><td>( ) FCNPI</td><td>( ) FFBC</td><td>( ) FCR</td></tr>
+<tr><td>ASSINALAR SE CONFIGURA HIPÓTESE PREVISTA NA LEI 12.527/2011 (ART. 31, § 3º)</td><td>Inciso I</td><td>Inciso II</td><td>Inciso III</td><td>Inciso IV</td><td>Inciso V</td></tr>
+<tr><td></td><td>( )</td><td>( )</td><td>( )</td><td>( )</td><td>( )</td></tr>
+<tr><td colspan="6">INFORMAÇÕES PARA PESQUISA</td></tr>
+<tr><td colspan="4">PESQUISA POR OBJETO</td><td colspan="2">PERÍODO</td></tr>
+<tr><td>DOCUMENTO(S)</td><td colspan="3"></td><td colspan="2"></td></tr>
+<tr><td>PROCESSO(S)</td><td colspan="3"></td><td colspan="2"></td></tr>
+<tr><td colspan="4">PESQUISA POR ASSUNTO</td><td colspan="2">PERÍODO</td></tr>
+<tr><td>PALAVRA(S)-CHAVE</td><td colspan="3"></td><td colspan="2"></td></tr>
+<tr><td colspan="6">OBJETIVO DA PESQUISA:</td></tr>
+<tr><td colspan="6">Obs.: o preenchimento deste campo visa subsidiar a pesquisa arquivística ao indicar contextos de produção de documentos.</td></tr>
+<tr><td colspan="6">(APAGAR* ESTE QUADRO ANTES DE SALVAR!)<br>* Para apagar, clique com o botão direito do mouse sobre o quadro, escolha a opção "Apagar Tabela".</td></tr>
+<tr><td colspan="6">OBSERVAÇÕES:</td></tr>
+</table>
 
 ## ANEXO II — TERMO DE ACESSO E RESPONSABILIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOME:</td><td colspan="3"></td></tr>
+<tr><td>E-MAIL:</td><td colspan="3"></td></tr>
+<tr><td>TELEFONE:</td><td colspan="3"></td></tr>
+<tr><td>INSTITUIÇÃO:</td><td></td><td>CNPJ:</td><td></td></tr>
+</table>
 
 Esta demanda visa acesso à informação:
 
@@ -253,7 +287,9 @@ Especificar o uso do material solicitado (tipo e nome de publicação, obra audi
 
 Relação dos documentos a serem reproduzidos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNDO</p></td>      <td rowspan="1" colspan="1"><p>IDENTIFICADOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| FUNDO | IDENTIFICADOR | DESCRIÇÃO |
+| --- | --- | --- |
+| - | - | - |
 
 DECLARO estar de acordo com os normativos que regem o acesso aos acervos arquivísticos da Funai, COMPROMETENDO-ME a:
 
@@ -291,4 +327,12 @@ De acordo, para a continuidade do procedimento de acesso.
 
 ## ANEXO III — FORMAS DE CRÉDITO INSTITUCIONAL E REFERÊNCIA DOCUMENTAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONJUNTO ARQUIVÍSTICO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE CUSTODIADORA</p></td>      <td rowspan="1" colspan="1"><p>FORMA DE REFERÊNCIA AO CONJUNTO</p></td>      <td rowspan="1" colspan="1"><p>FORMA DE REFERÊNCIA AO ITEM DOCUMENTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Fundação Nacional dos Povos Indígenas</p></td>      <td rowspan="1" colspan="1"><p>Sedoc</p></td>      <td rowspan="1" colspan="1"><p>Fundo Funai - Acervo Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo NUP e/ou código do item arquivístico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Serviço de Proteção aos Índios</p></td>      <td rowspan="1" colspan="1"><p>Sered</p></td>      <td rowspan="1" colspan="1"><p>Fundo SPI - Acervo Museu do Índio / Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo código de referência normalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Conselho Nacional de Proteção aos Índios</p></td>      <td rowspan="1" colspan="1"><p>Sered</p></td>      <td rowspan="1" colspan="1"><p>Fundo CNPI - Acervo Museu do Índio / Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo código de referência normalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Fundação Brasil Central</p></td>      <td rowspan="1" colspan="1"><p>Sered</p></td>      <td rowspan="1" colspan="1"><p>Fundo FBC - Acervo Museu do Índio / Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo código de referência normalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Comissão Rondon</p></td>      <td rowspan="1" colspan="1"><p>Sered</p></td>      <td rowspan="1" colspan="1"><p>Fundo CR - Acervo Museu do Índio / Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo código de referência normalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coleção Projeto Unesco 914BRZ4010</p></td>      <td rowspan="1" colspan="1"><p>Sered</p></td>      <td rowspan="1" colspan="1"><p>Coleção UN01 - Acervo Museu do Índio / Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo código de referência normalizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coleção Projeto Unesco 914BRZ4019</p></td>      <td rowspan="1" colspan="1"><p>Sered</p></td>      <td rowspan="1" colspan="1"><p>Coleção UN02 - Acervo Museu do Índio / Funai - Brasil</p></td>      <td rowspan="1" colspan="1"><p>Identificação pelo código de referência normalizado</p></td>     </tr>    </tbody>   </table>
+| CONJUNTO ARQUIVÍSTICO | UNIDADE CUSTODIADORA | FORMA DE REFERÊNCIA AO CONJUNTO | FORMA DE REFERÊNCIA AO ITEM DOCUMENTAL |
+| --- | --- | --- | --- |
+| Fundo Fundação Nacional dos Povos Indígenas | Sedoc | Fundo Funai - Acervo Funai - Brasil | Identificação pelo NUP e/ou código do item arquivístico |
+| Fundo Serviço de Proteção aos Índios | Sered | Fundo SPI - Acervo Museu do Índio / Funai - Brasil | Identificação pelo código de referência normalizado |
+| Fundo Conselho Nacional de Proteção aos Índios | Sered | Fundo CNPI - Acervo Museu do Índio / Funai - Brasil | Identificação pelo código de referência normalizado |
+| Fundo Fundação Brasil Central | Sered | Fundo FBC - Acervo Museu do Índio / Funai - Brasil | Identificação pelo código de referência normalizado |
+| Fundo Comissão Rondon | Sered | Fundo CR - Acervo Museu do Índio / Funai - Brasil | Identificação pelo código de referência normalizado |
+| Coleção Projeto Unesco 914BRZ4010 | Sered | Coleção UN01 - Acervo Museu do Índio / Funai - Brasil | Identificação pelo código de referência normalizado |
+| Coleção Projeto Unesco 914BRZ4019 | Sered | Coleção UN02 - Acervo Museu do Índio / Funai - Brasil | Identificação pelo código de referência normalizado |

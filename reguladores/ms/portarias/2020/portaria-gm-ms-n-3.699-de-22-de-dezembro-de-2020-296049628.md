@@ -69,4 +69,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>270380</p></td>      <td rowspan="1" colspan="1"><p>JOAQUIM GOMES</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL ANA ANITA GOMES FRAGOSO</p></td>      <td rowspan="1" colspan="1"><p>2009242</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 372.600,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270380 | JOAQUIM GOMES | HOSPITAL MUNICIPAL ANA ANITA GOMES FRAGOSO | 2009242 | MUNICIPAL | 81.04 - IAE - PI | R$ 372.600,00 |

@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado da Bahi
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>DIESEL, GLP E GASOLINA</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>04.585.532/0001-99</p></td>      <td rowspan="1" colspan="1"><p>056849242</p></td>      <td rowspan="1" colspan="1"><p>DAX OIL REFINO S/A</p></td>      <td rowspan="1" colspan="1"><p>20.05.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>25</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>04.585.532/0001-99</td><td>056849242</td><td>DAX OIL REFINO S/A</td><td>20.05.2024</td></tr>
+</table>
 
 ".
 

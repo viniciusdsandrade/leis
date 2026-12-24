@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5740/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5740/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5740"
-sha256_texto: "f2e4392ebcc1a332aec7c56136b41fd5578e2e6d1d0b507c71dc940beb96310c"
+sha256_texto: "6479a4791f062edd82f461e11b4d0cd4e6d35d00dff8b9a2107fd4ed7b7f8bcd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 1, de 6 de julho de 2001
@@ -25,6 +25,8 @@ A COORDENADORA-GERAL DO SISTEMA ADUANEIRO, no uso da competência delegada pelo 
 
 Artigo único. O regime aduaneiro especial de exportação e importação de bens destinados às atividades de pesquisa e lavra de jazidas de petróleo e de gás natural - REPETRO, instituído pelo Decreto Nº 3.161, de 2 de setembro de 1999, aplica-se à mercadoria a seguir relacionada, por ser adequada à utilização direta nas atividades-fim para aplicação do regime, assim como à garantia da operacionalidade de pelo menos um dos bens constantes do anexo único à Instrução Normativa SRF Nº 4, de 10 de janeiro de 2001, desde que não se enquadre na restrição prevista no inciso II do § 2º do art. 2º da referida Instrução Normativa e atenda aos demais requisitos para aplicação do regime de admissão temporária.
 
-<table>   <tr>    <td>    <p>BEM</p>    </td>    <td>    <p>NCM</p>    </td>   </tr>   <tr>    <td>    <p>Misturador de materiais químicos    a granel, pressurizado, para tratamento de poços  de petróleo</p>    </td>    <td>    <p>8474.39.00</p>        <p> </p>    </td>   </tr>     </table>
+| BEM | NCM |
+| --- | --- |
+| Misturador de materiais químicos a granel, pressurizado, para tratamento de poços de petróleo | 8474.39.00 |
 
 CLECY MARIA BUSATO LIONÇO

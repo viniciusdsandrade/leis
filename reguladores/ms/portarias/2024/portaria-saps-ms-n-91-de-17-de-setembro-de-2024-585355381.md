@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090451/2023-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.535.464-XX</p></td>      <td rowspan="1" colspan="1"><p>RAYZA MARTINS ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>4305686</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>COTIPORÃ</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.101007/2023-73</p></td>      <td rowspan="1" colspan="1"><p>XXX.480.714-XX</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ AIRES ARCO VERDE NETTO</p></td>      <td rowspan="1" colspan="1"><p>1305713</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>TEFÉ</p></td>      <td rowspan="1" colspan="1"><p>01/06/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090451/2023-56 | XXX.535.464-XX | RAYZA MARTINS ANDRADE | 4305686 | RS | COTIPORÃ | 04/09/2023 |
+| 25000.101007/2023-73 | XXX.480.714-XX | JOSÉ AIRES ARCO VERDE NETTO | 1305713 | AM | TEFÉ | 01/06/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090451/2023-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.535.464-XX</p></td>      <td rowspan="1" colspan="1"><p>RAYZA MARTINS ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>1306190</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>TEFÉ</p></td>      <td rowspan="1" colspan="1"><p>27/08/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.101007/2023-73</p></td>      <td rowspan="1" colspan="1"><p>XXX.480.714-XX</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ AIRES ARCO VERDE NETTO</p></td>      <td rowspan="1" colspan="1"><p>4306283</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>COTIPORÃ</p></td>      <td rowspan="1" colspan="1"><p>27/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090451/2023-56 | XXX.535.464-XX | RAYZA MARTINS ANDRADE | 1306190 | AM | TEFÉ | 27/08/2024 |
+| 25000.101007/2023-73 | XXX.480.714-XX | JOSÉ AIRES ARCO VERDE NETTO | 4306283 | RS | COTIPORÃ | 27/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

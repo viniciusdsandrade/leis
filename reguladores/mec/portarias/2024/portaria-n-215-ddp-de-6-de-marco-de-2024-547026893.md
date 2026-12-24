@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jean Carlo Olivo Menegatt</p></td>      <td rowspan="1" colspan="1"><p>9,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Felicetti Perosa</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Jean Carlo Olivo Menegatt | 9,06 |
+| 2º | Fernanda Felicetti Perosa | 8,40 |
 
 Lista de pessoas candidatas com deficiência:
 

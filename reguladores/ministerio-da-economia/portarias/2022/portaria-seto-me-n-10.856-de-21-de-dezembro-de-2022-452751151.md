@@ -35,7 +35,15 @@ JULIO ALEXANDRE MENEZES DA SILVA
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Órgãos/Unidades Orçamentárias</strong></p></td>      <td rowspan="1" colspan="4"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Individuais</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Bancada</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>37.365.321</p></td>      <td rowspan="1" colspan="1"><p>37.365.321</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41231</p></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Telecomunicações - ANATEL (**)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>10.549.246</p></td>      <td rowspan="1" colspan="1"><p>10.549.246</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>47.914.567</p></td>      <td rowspan="1" colspan="1"><p><strong>47.914.567</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td><strong>Órgãos/Unidades Orçamentárias</strong></td><td colspan="4">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>Total</td></tr>
+<tr><td></td><td></td><td><strong>Individuais</strong></td><td><strong>Bancada</strong></td><td></td><td></td></tr>
+<tr><td>24000</td><td>Ministério da Ciência, Tecnologia e Inovações</td><td>0</td><td>0</td><td>37.365.321</td><td>37.365.321</td></tr>
+<tr><td>41231</td><td>Agência Nacional de Telecomunicações - ANATEL (**)</td><td>0</td><td>0</td><td>10.549.246</td><td>10.549.246</td></tr>
+<tr><td></td><td><strong>TOTAL</strong></td><td>0</td><td>0</td><td>47.914.567</td><td><strong>47.914.567</strong></td></tr>
+</table>
 
 (\*\*) Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.
 
@@ -45,4 +53,12 @@ R$ 1,00
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="4"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Individuais</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Bancada</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>37.365.321</p></td>      <td rowspan="1" colspan="1"><p>37.365.321</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000</p></td>      <td rowspan="1" colspan="1"><p>Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>10.549.246</p></td>      <td rowspan="1" colspan="1"><p>10.549.246</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>47.914.567</p></td>      <td rowspan="1" colspan="1"><p><strong>47.914.567</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Órgãos/Unidades Orçamentárias</td><td colspan="4">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>Total</td></tr>
+<tr><td></td><td></td><td><strong>Individuais</strong></td><td><strong>Bancada</strong></td><td></td><td></td></tr>
+<tr><td>30000</td><td>Ministério da Justiça e Segurança Pública</td><td>0</td><td>0</td><td>37.365.321</td><td>37.365.321</td></tr>
+<tr><td>41000</td><td>Ministério das Comunicações</td><td>0</td><td>0</td><td>10.549.246</td><td>10.549.246</td></tr>
+<tr><td></td><td><strong>TOTAL</strong></td><td>0</td><td>0</td><td>47.914.567</td><td><strong>47.914.567</strong></td></tr>
+</table>

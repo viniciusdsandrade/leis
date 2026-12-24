@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3380/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3380/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3380"
-sha256_texto: "f2d70a5e9526b0588d9929419e051eb3ae0a14700a5a05bdb498152a1ca1b623"
+sha256_texto: "041d19423f03e1d300f752ade780e8add72b013b38fb7d9298a80f97fb32ec02"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 5, de 30 de janeiro de 2009
@@ -33,7 +33,13 @@ A COORDENADORA-GERAL DE ARRECADAÇÃO E COBRANÇA SUBSTITUTA, no uso de suas atr
 
 Data de Vencimento Tributos Código Darf Código GPS Período de Apuração do Fato Gerador (FG) 30 Parcelamento para Ingresso no Simples Nacional -2009 Art. 7º § 3º IN/RFB nº 902/2008 Pessoa jurídica optante pelo Simples Nacional 0873 Diversos 30 Parcelamento para Ingresso no Simples Nacional -2009 Art. 7º § 4º IN/RFB nº 902/2008 Pessoa jurídica optante pelo Simples Nacional 4359 Diversos
 
-<table>    <tbody><tr>     <td>     <p>Data de</p>          <p>Vencimento</p>        </td>     <td>     <p>Tributos</p>        </td>     <td>     <p>Código</p>          <p>Darf</p>        </td>     <td>     <p>Código</p>        <p>GPS</p>        </td>     <td>       <p>Período de     Apuração do</p>        <p>Fato Gerador (FG)</p>        </td>     </tr>    <tr>     <td>     <p>30</p>          </td>     <td>     <p>Parcelamento     para Ingresso no Simples Nacional -2009 Art. 7<del>º</del> § 3<del>º</del> IN/RFB n<del>º</del>     902/2008 </p>          </td>     <td>     <p> </p>        </td>     <td>     <p> </p>        </td>     <td>     <p> </p>          </td>     </tr>    <tr>     <td>     <p> </p>        </td>     <td>     <p>Pessoa     jurídica optante pelo Simples Nacional </p>          </td>     <td>     <p>0873 </p>        </td>     <td>     <p> </p>        </td>     <td>       <p>Diversos</p>        </td>     </tr>    <tr>     <td>     <p> </p>        </td>     <td>       <p> </p>        </td>     <td>     <p> </p>        </td>     <td>     <p> </p>        </td>     <td>       <p> </p>        </td>     </tr>    <tr>     <td>     <p>30</p>        </td>     <td>       <p>Parcelamento     para Ingresso no Simples Nacional -2009 Art. 7<del>º</del> § 4<del>º</del> </p>        </td>     <td>     <p> </p>        </td>     <td>       <p> </p>        </td>     <td>     <p> </p>        </td>     </tr>    <tr>     <td>     <p> </p>          </td>     <td>     <p>IN/RFB n<del>º</del> 902/2008 </p>        </td>     <td>     <p> </p>        </td>       <td>     <p> </p>        </td>     <td>     <p> </p>        </td>     </tr>    <tr>     <td>       <p> </p>        </td>     <td>     <p>Pessoa     jurídica optante pelo Simples Nacional </p>        </td>     <td>     <p> </p>        </td>       <td>     <p>4359 </p>        </td>     <td>     <p>Diversos</p>              </td>       </tr>   </tbody></table>
+| Data de<br>Vencimento | Tributos | Código<br>Darf | Código<br>GPS | Período de Apuração do<br>Fato Gerador (FG) |
+| --- | --- | --- | --- | --- |
+| 30 | Parcelamento para Ingresso no Simples Nacional -2009 Art. 7~~º~~ § 3~~º~~ IN/RFB n~~º~~ 902/2008 |  |  |  |
+|  | Pessoa jurídica optante pelo Simples Nacional | 0873 |  | Diversos |
+| 30 | Parcelamento para Ingresso no Simples Nacional -2009 Art. 7~~º~~ § 4~~º~~ |  |  |  |
+|  | IN/RFB n~~º~~ 902/2008 |  |  |  |
+|  | Pessoa jurídica optante pelo Simples Nacional |  | 4359 | Diversos |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

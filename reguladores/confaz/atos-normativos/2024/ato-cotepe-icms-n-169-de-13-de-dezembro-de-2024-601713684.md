@@ -29,7 +29,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado de Economia de 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Unidade Federada: GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="2"><p>TIPO DE ETANOL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>EHC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>47062997000178</p></td>      <td rowspan="1" colspan="1"><p>107225948</p></td>      <td rowspan="1" colspan="1"><p>NEOMILLE S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Unidade Federada: GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td colspan="2">TIPO DE ETANOL</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td></td><td></td><td>EAC</td><td>EHC</td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td>GO</td><td>SIM</td><td>SIM</td><td>47062997000178</td><td>107225948</td><td>NEOMILLE S.A.</td></tr>
+</table>
 
 ";
 
@@ -37,7 +43,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado de Economia de 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="2"><p>TIPO DE ETANOL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>EHC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>366</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>61149589026650</p></td>      <td rowspan="1" colspan="1"><p>193026646117</p></td>      <td rowspan="1" colspan="1"><p>COOPERATIVA DE PRODUTORES DE CANA DE AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td colspan="2">TIPO DE ETANOL</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td></td><td></td><td>EAC</td><td>EHC</td><td></td><td></td><td></td></tr>
+<tr><td>366</td><td>SP</td><td>SIM</td><td>SIM</td><td>61149589026650</td><td>193026646117</td><td>COOPERATIVA DE PRODUTORES DE CANA DE AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</td></tr>
+</table>
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71003/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71003/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71003"
-sha256_texto: "9f169d2773810b13451c3f00ce94246635ede55f21e97182838dc58559afd074"
+sha256_texto: "dac7d1dff7312ef4c3c9e960bad0f84ac4f49511e8b1f277ee085e17f1d8ca44"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 6, de 18 de janeiro de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Incluir no Registro de Ajudante de Despachante Aduaneiro, a segui
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>044.157.507-29</p>  		</td>  		<td>  			<p>DAVIS  			DANTAS DE CARVALHO</p>  		</td>  		<td>  			<p>10735.722793/2015-75</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 044.157.507-29 | DAVIS DANTAS DE CARVALHO | 10735.722793/2015-75 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

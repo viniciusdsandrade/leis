@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60687/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60687/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60687"
-sha256_texto: "50c49df1296ee23f2c011ab6b247402ba2f17a5a42f362cd183849bd68789d08"
+sha256_texto: "ec09f6463811de75e6b33c82834eb986bbc4e68dc2ac546814fb57db9d9e50a1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 86, de 28 de janeiro de 2015
@@ -27,7 +27,11 @@ Declarar INAPTA a inscrição abaixo, no Cadastro Nacional de Pessoa Jurídica (
 
 A declaração de inaptidão baseia-se na ausência de declarações e demonstrativos em 2 (dois) exercícios consecutivos, nos termos do artigo 38 da supracitada IN.
 
-<table>  		<col>  		<tr>  			<td>  				<p>PROCESSO N.º: 16613.720025/2014-69</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE: APAKABEM LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ: 05.005.719/0001-39</p>  			</td>  		</tr>  	</table>
+PROCESSO N.º: 16613.720025/2014-69
+
+CONTRIBUINTE: APAKABEM LTDA
+
+CNPJ: 05.005.719/0001-39
 
 Data de efeito a partir da publicação deste.
 

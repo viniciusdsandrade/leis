@@ -21,7 +21,10 @@ O SUPERINTENDENTE DE PADRÕES OPERACIONAIS, no uso da atribuição que lhe confe
 
 **Art. 1º** Credenciar, por prazo indeterminado, o examinador Paulo Alexandre Coelho Braga, CANAC 985705, para realização de exames de proficiência técnica previstos no RBAC 61, de acordo com os critérios da IS nº 00-002, conforme estabelecido abaixo:
 
-<table><tr></tr><tr><td><p>Área</p></td><td><p>Aeródromos abrangidos</p></td><td><p>Prerrogativas e limitações</p></td></tr><tr><td><p>Goiânia</p></td><td><p>SBGO</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p></td></tr><tr><td><p>Palmas</p></td><td><p>SBPJ</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p><p></p></td></tr></table>
+| Área | Aeródromos abrangidos | Prerrogativas e limitações |
+| --- | --- | --- |
+| Goiânia | SBGO | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
+| Palmas | SBPJ | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
 
 **Art. 2º** A ANAC designará previamente, por intermédio de comunicação eletrônica, os exames de proficiência técnica que deverão ser aplicados pelo examinador credenciado.
 

@@ -33,4 +33,10 @@ FÁBIO FARIA
 
 ANEXO I - Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>REDE DE RÁDIO E TELEVISÃO TIRADENTES LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO BARÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE DE TELEVISÃO MANAUARA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º Lugar</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO RIO MAR LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO BOAS NOVAS</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º Lugar | REDE DE RÁDIO E TELEVISÃO TIRADENTES LTDA. | HABILITADA |
+| 2º Lugar | RÁDIO BARÉ LTDA | HABILITADA |
+| 3º Lugar | SOCIEDADE DE TELEVISÃO MANAUARA LTDA. | HABILITADA |
+| 4º Lugar | RÁDIO RIO MAR LTDA | HABILITADA |
+| 5º Lugar | FUNDAÇÃO BOAS NOVAS | HABILITADA |

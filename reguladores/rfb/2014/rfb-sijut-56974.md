@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56974/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56974/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56974"
-sha256_texto: "6f8ab380a74164ac8b75bc26acfd5cd23e415bdad8e8a39e6af4fd10d767a871"
+sha256_texto: "75ed84da300450d79865087b97fc6774889bcf9004553c5c1f25be39af0f8e6e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 1, de 7 de outubro de 2014
@@ -39,4 +39,12 @@ AMILTON GIRARDI
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.190.876/0001-90</p>  		</td>  		<td>  			<p>APERITIVO  			JL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.190.876/0001-90</p>  		</td>  		<td>  			<p>APERITIVO  			DE AGAVE NOVO ENGENHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.190.876/0001-90</p>  		</td>  		<td>  			<p>LICOR  			FINO DE MAÇA DE VERDE BIG MILL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.153.169/0002-57</p>  		</td>  		<td>  			<p>TOZAN  			CHEF</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.153.169/0002-57</p>  		</td>  		<td>  			<p>AZUMA  			KIRIN COMUM</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.166.848/0005-76</p>  		</td>  		<td>  			<p>SMIRNOFF  			ICE SUNSET PEACH</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.166.848/0005-76</p>  		</td>  		<td>  			<p>SMIRNOFF  			ICE SUNSET PEACH</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 59.190.876/0001-90 | APERITIVO JL | De 671ml até 1000ml | 2208.90.00 | L |
+| 59.190.876/0001-90 | APERITIVO DE AGAVE NOVO ENGENHO | De 671ml até 1000ml | 2208.90.00 | N |
+| 59.190.876/0001-90 | LICOR FINO DE MAÇA DE VERDE BIG MILL | De 671ml até 1000ml | 2208.70.00 | L |
+| 61.153.169/0002-57 | TOZAN CHEF | De 376ml até 670ml | 2206.00.90 | G |
+| 61.153.169/0002-57 | AZUMA KIRIN COMUM | Acima de 1000ml | 2206.00.90 Ex 01 | O |
+| 62.166.848/0005-76 | SMIRNOFF ICE SUNSET PEACH | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 62.166.848/0005-76 | SMIRNOFF ICE SUNSET PEACH | De 181ml até 375ml | 2208.90.00 Ex 02 | E |

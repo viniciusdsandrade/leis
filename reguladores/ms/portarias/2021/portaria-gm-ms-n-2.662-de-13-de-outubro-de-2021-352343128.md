@@ -49,12 +49,18 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE EMAD</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL EMAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150506</p></td>      <td rowspan="1" colspan="1"><p>NOVO REPARTIMENTO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 600.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | Nº DE EMAD | VALOR ANUAL EMAD |
+| --- | --- | --- | --- | --- | --- |
+| PA | 150506 | NOVO REPARTIMENTO | MUNICIPAL | 1 | R$ 600.000,00 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS EMAD</p></td>      <td rowspan="1" colspan="1"><p>Nº DE EMAD</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL EMAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150620</p></td>      <td rowspan="1" colspan="1"><p>SALINÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>147006</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 600.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | Nº PROPOSTA SAIPS EMAD | Nº DE EMAD | VALOR ANUAL EMAD |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | 150620 | SALINÓPOLIS | MUNICIPAL | 147006 | 1 | R$ 600.000,00 |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO REFERENCIADO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEVOLVIDO (MÊS)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL A SER DEVOLVIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150506</p></td>      <td rowspan="1" colspan="1"><p>NOVO REPARTIMENTO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>9ª E 10ª PARCELA DE 2021</p></td>      <td rowspan="1" colspan="1"><p>R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | PERÍODO REFERENCIADO | VALOR A SER DEVOLVIDO (MÊS) | VALOR TOTAL A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | 150506 | NOVO REPARTIMENTO | MUNICIPAL | 9ª E 10ª PARCELA DE 2021 | R$ 50.000,00 | R$ 100.000,00 |

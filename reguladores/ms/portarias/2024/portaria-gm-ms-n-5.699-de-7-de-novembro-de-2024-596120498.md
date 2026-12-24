@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>MÉDIA ANUAL ADOLESCENTES</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL POR UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL A SER REPASSADO MENSALMENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Piracicaba</p></td>      <td rowspan="1" colspan="1"><p>CASA Rio Piracicaba</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.556,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.556,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | UNIDADE | GESTÃO | MÉDIA ANUAL ADOLESCENTES | VALOR MENSAL POR UNIDADE | VALOR TOTAL A SER REPASSADO MENSALMENTE |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Piracicaba | CASA Rio Piracicaba | Municipal | 75 | R$ 8.556,00 | R$ 8.556,00 |

@@ -43,8 +43,45 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — MUNICÍPIOS BLOQUEADOS
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO IBGE</p></td><td><p>UNIDADE FEDERADA</p></td></tr><tr><td><p>Alfredo Vasconcelos</p></td><td><p>310163</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Aracitaba</p></td><td><p>310330</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Consolação</p></td><td><p>311850</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Desterro do Melo</p></td><td><p>312150</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Dores do Turvo</p></td><td><p>312330</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Marmelópolis</p></td><td><p>314040</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Raul Soares</p></td><td><p>315400</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Santa Rita de Jacutinga</p></td><td><p>315930</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Antonina</p></td><td><p>410120</p></td><td><p>Paraná</p></td></tr><tr><td><p>Barra do Jacaré</p></td><td><p>410270</p></td><td><p>Paraná</p></td></tr><tr><td><p>Cafeara</p></td><td><p>410340</p></td><td><p>Paraná</p></td></tr><tr><td><p>Imbaú</p></td><td><p>411007</p></td><td><p>Paraná</p></td></tr><tr><td><p>Nossa Senhora das Graças</p></td><td><p>411640</p></td><td><p>Paraná</p></td></tr><tr><td><p>Nova América da Colina</p></td><td><p>411660</p></td><td><p>Paraná</p></td></tr><tr><td><p>Santo Antônio do Paraíso</p></td><td><p>412430</p></td><td><p>Paraná</p></td></tr><tr><td><p>São Jerônimo da Serra</p></td><td><p>412470</p></td><td><p>Paraná</p></td></tr><tr><td><p>Cerro Negro</p></td><td><p>420417</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Ibiam</p></td><td><p>420675</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Timbé do Sul</p></td><td><p>421810</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Urupema</p></td><td><p>421895</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Alto Feliz</p></td><td><p>430057</p></td><td><p>Rio Grande do Sul</p></td></tr><tr><td><p>Candiota</p></td><td><p>430435</p></td><td><p>Rio Grande do Sul</p></td></tr></table>
+| MUNICÍPIO | CÓDIGO IBGE | UNIDADE FEDERADA |
+| --- | --- | --- |
+| Alfredo Vasconcelos | 310163 | Minas Gerais |
+| Aracitaba | 310330 | Minas Gerais |
+| Consolação | 311850 | Minas Gerais |
+| Desterro do Melo | 312150 | Minas Gerais |
+| Dores do Turvo | 312330 | Minas Gerais |
+| Marmelópolis | 314040 | Minas Gerais |
+| Raul Soares | 315400 | Minas Gerais |
+| Santa Rita de Jacutinga | 315930 | Minas Gerais |
+| Antonina | 410120 | Paraná |
+| Barra do Jacaré | 410270 | Paraná |
+| Cafeara | 410340 | Paraná |
+| Imbaú | 411007 | Paraná |
+| Nossa Senhora das Graças | 411640 | Paraná |
+| Nova América da Colina | 411660 | Paraná |
+| Santo Antônio do Paraíso | 412430 | Paraná |
+| São Jerônimo da Serra | 412470 | Paraná |
+| Cerro Negro | 420417 | Santa Catarina |
+| Ibiam | 420675 | Santa Catarina |
+| Timbé do Sul | 421810 | Santa Catarina |
+| Urupema | 421895 | Santa Catarina |
+| Alto Feliz | 430057 | Rio Grande do Sul |
+| Candiota | 430435 | Rio Grande do Sul |
 
 ## ANEXO II — MUNICÍPIOS DESBLOQUEADOS
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO IBGE</p></td><td><p>UNIDADE FEDERADA</p></td></tr><tr><td><p>Morro Cabeça no Tempo</p></td><td><p>220665</p></td><td><p>Piauí</p></td></tr><tr><td><p>São João do Cariri</p></td><td><p>251400</p></td><td><p>Paraíba</p></td></tr><tr><td><p>Senador Cortes</p></td><td><p>316560</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Morro do Pilar</p></td><td><p>314370</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Lamim</p></td><td><p>313790</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Douradoquara</p></td><td><p>312350</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Ibitirama</p></td><td><p>320255</p></td><td><p>Espírito Santo</p></td></tr><tr><td><p>Ipiranga</p></td><td><p>411050</p></td><td><p>Paraná</p></td></tr><tr><td><p>Guapirama</p></td><td><p>410900</p></td><td><p>Paraná</p></td></tr><tr><td><p>Paranapoema</p></td><td><p>411830</p></td><td><p>Paraná</p></td></tr><tr><td><p>Santa Amélia</p></td><td><p>412310</p></td><td><p>Paraná</p></td></tr><tr><td><p>Tibagi</p></td><td><p>412750</p></td><td><p>Paraná</p></td></tr><tr><td><p>Vidal Ramos</p></td><td><p>421920</p></td><td><p>Santa Catarina</p></td></tr></table>
+| MUNICÍPIO | CÓDIGO IBGE | UNIDADE FEDERADA |
+| --- | --- | --- |
+| Morro Cabeça no Tempo | 220665 | Piauí |
+| São João do Cariri | 251400 | Paraíba |
+| Senador Cortes | 316560 | Minas Gerais |
+| Morro do Pilar | 314370 | Minas Gerais |
+| Lamim | 313790 | Minas Gerais |
+| Douradoquara | 312350 | Minas Gerais |
+| Ibitirama | 320255 | Espírito Santo |
+| Ipiranga | 411050 | Paraná |
+| Guapirama | 410900 | Paraná |
+| Paranapoema | 411830 | Paraná |
+| Santa Amélia | 412310 | Paraná |
+| Tibagi | 412750 | Paraná |
+| Vidal Ramos | 421920 | Santa Catarina |

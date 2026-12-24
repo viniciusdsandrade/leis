@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3495/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3495/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3495"
-sha256_texto: "38fa982bdd501062fbaef13f0bdd3555381bedda31e4361f4d4a180d99070fa2"
+sha256_texto: "d22516511502e86a581176c83d87303338e772be6ac97adc21634f77783c8676"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 8, de 11 de março de 2003
@@ -31,6 +31,13 @@ Fevereiro/2003
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 3,56240 3,56320 Euro 3,84547 3,85374 Franco Suíço 2,62912 2,63429 Iene Japonês 0,030111 0,030173 Libra Esterlina 5,60476 5,61521
 
-<table>    <tbody>      <tr>        <td>          <p>Moeda</p>          <div>          </div>        </td>        <td>          <p>Cotação           Compra R$</p>          <div>          </div>        </td>        <td>          <p>Cotação           Venda R$</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Dólar           dos Estados</p>          <div>          </div>          <p>Unidos</p>          <div>          </div>        </td>        <td colspan="2">          <p>3,56240                             3,56320</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Euro</p>          <div>          </div>        </td>        <td>          <p>3,84547</p>          <div>          </div>        </td>        <td>          <p>3,85374</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Franco           Suíço</p>          <div>          </div>        </td>        <td>          <p>2,62912</p>          <div>          </div>        </td>        <td>          <p>2,63429</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Iene           Japonês</p>          <div>          </div>        </td>        <td>          <p>0,030111</p>          <div>          </div>        </td>        <td>          <p>0,030173</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Libra           Esterlina</p>          <div>          </div>        </td>        <td>          <p>5,60476</p>          <div>          </div>        </td>        <td>          <p>5,61521</p>          <div>          </div>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td>Moeda</td><td>Cotação Compra R$</td><td>Cotação Venda R$</td></tr>
+<tr><td>Dólar dos Estados<br>Unidos</td><td colspan="2">3,56240 3,56320</td></tr>
+<tr><td>Euro</td><td>3,84547</td><td>3,85374</td></tr>
+<tr><td>Franco Suíço</td><td>2,62912</td><td>2,63429</td></tr>
+<tr><td>Iene Japonês</td><td>0,030111</td><td>0,030173</td></tr>
+<tr><td>Libra Esterlina</td><td>5,60476</td><td>5,61521</td></tr>
+</table>
 
 REGINA MARIA FERNANDES BARROSO

@@ -285,7 +285,14 @@ WILSON DINIZ WELLISCH
 
 A nota de qualidade da entrega deverá ser igual ou superior a cinco, em um total de dez, e, no caso de ocorrência de uma ou mais situações descritas na tabela abaixo, o somatório das pontuações deverá ser descontado do total da referida nota.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE OCORRÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entrega fora do prazo</p></td>      <td rowspan="1" colspan="1"><p>Atividade entregue fora do prazo estipulado pela chefia imediata ou pelo avaliador.</p></td>      <td rowspan="1" colspan="1"><p>5 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise incompleta</p></td>      <td rowspan="1" colspan="1"><p>Quando há a necessidade de se complementar a análise. Ex: quantidade insuficiente na análise relativa a faixas ou portadoras, registros, equipamentos, faturas, contas contábeis, etc.</p></td>      <td rowspan="1" colspan="1"><p>2 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Falha no enquadramento ou referência normativa</p></td>      <td rowspan="1" colspan="1"><p>Quando se necessita de ajuste no enquadramento ou referência normativa.</p></td>      <td rowspan="1" colspan="1"><p>2 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Falta de elementos de prova</p></td>      <td rowspan="1" colspan="1"><p>Quando há a necessidade de ajuste, inclusão ou complementação relacionada(s) aos elementos de prova da fiscalização.</p></td>      <td rowspan="1" colspan="1"><p>2 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento não foi seguido</p></td>      <td rowspan="1" colspan="1"><p>Quando há necessidade de ajustes, usando o procedimento aprovado para o caso.</p></td>      <td rowspan="1" colspan="1"><p>2 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Texto fora do padrão</p></td>      <td rowspan="1" colspan="1"><p>Quando há inconsistências no texto conforme o padrão previamente estabelecido.</p></td>      <td rowspan="1" colspan="1"><p>2 pontos</p></td>     </tr>    </tbody>   </table>
+| TIPO DE OCORRÊNCIA | DESCRIÇÃO | DESCONTO |
+| --- | --- | --- |
+| Entrega fora do prazo | Atividade entregue fora do prazo estipulado pela chefia imediata ou pelo avaliador. | 5 pontos |
+| Análise incompleta | Quando há a necessidade de se complementar a análise. Ex: quantidade insuficiente na análise relativa a faixas ou portadoras, registros, equipamentos, faturas, contas contábeis, etc. | 2 pontos |
+| Falha no enquadramento ou referência normativa | Quando se necessita de ajuste no enquadramento ou referência normativa. | 2 pontos |
+| Falta de elementos de prova | Quando há a necessidade de ajuste, inclusão ou complementação relacionada(s) aos elementos de prova da fiscalização. | 2 pontos |
+| Procedimento não foi seguido | Quando há necessidade de ajustes, usando o procedimento aprovado para o caso. | 2 pontos |
+| Texto fora do padrão | Quando há inconsistências no texto conforme o padrão previamente estabelecido. | 2 pontos |
 
 ## ANEXO III — DA TABELA DE ATIVIDADES
 
@@ -293,7 +300,16 @@ A nota de qualidade da entrega deverá ser igual ou superior a cinco, em um tota
 
 ## ANEXO IV — DO PLANO DE TRABALHO DE TELETRABALHO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO SERVIDOR</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO DE LOTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>( ) FIGF / ( ) FISF / ( ) GR____ / ( ) UO____</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE DE EXECUÇÃO DO PGD</p></td>      <td rowspan="1" colspan="1"><p>SFI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA DE PROCEDIMENTOS GERAIS VIGENTE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CELULAR</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE RESIDENCIAL</p></td>      <td rowspan="1" colspan="1"><p>( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL FUNCIONAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIME DE EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>( ) Integral ( ) Parcial</p><p>*Se for regime de execução parcial, indicar o cronograma que será cumprida a jornada em regime presencial</p></td>     </tr>    </tbody>   </table>
+| NOME DO SERVIDOR |  |
+| --- | --- |
+| MATRÍCULA |  |
+| ÓRGÃO DE LOTAÇÃO | ( ) FIGF / ( ) FISF / ( ) GR\_\_\_\_ / ( ) UO\_\_\_\_ |
+| UNIDADE DE EXECUÇÃO DO PGD | SFI |
+| PORTARIA DE PROCEDIMENTOS GERAIS VIGENTE |  |
+| CELULAR | ( ) |
+| TELEFONE RESIDENCIAL | ( ) |
+| E-MAIL FUNCIONAL |  |
+| REGIME DE EXECUÇÃO | ( ) Integral ( ) Parcial<br>\*Se for regime de execução parcial, indicar o cronograma que será cumprida a jornada em regime presencial |
 
 O presente Plano de Trabalho constitui-se no compromisso formal do requerente de reconhecer, concordar e acatar as cláusulas e condições abaixo referendadas, observando os termos das regras estabelecidas pelo órgão central do SIPEC e da Política de Segurança da Informação e Comunicação da Agência (POSIC/Anatel), aprovada pela Portaria nº 559, de 3 de julho de 2013 e suas normas integrantes, com o intuito de manter uma postura profissional e responsável em sintonia com os preceitos abaixo estabelecidos:
 

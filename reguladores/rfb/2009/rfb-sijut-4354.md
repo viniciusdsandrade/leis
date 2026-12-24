@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4354/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4354/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4354"
-sha256_texto: "0077164d6a63c1d27ab33a32ca0f84ad73ad67ec7bab51c537a88a42130301c1"
+sha256_texto: "f5cd40a81ad666bbf30380bf9369e535afdf562eabfa80da93f844d8df6b22fe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 30, de 15 de outubro de 2009
@@ -31,6 +31,12 @@ Setembro/2009
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,77730 1,77810 978 Euro 2,59960 2,60108 425 Franco Suíço 1,71422 1,71532 470 Iene Japonês 0,019794 0,019811 540 Libra Esterlina 2,84039 2,84217
 
-<table>   <tr>    <td>    <p>Código</p>    </td>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>220</p>    </td>    <td>    <p>Dólar    dos Estados Unidos</p>    </td>    <td>    <p>1,77730</p>    </td>    <td>    <p>1,77810</p>    </td>   </tr>   <tr>    <td>    <p>978</p>    </td>    <td>    <p>Euro</p>    </td>    <td>    <p>2,59960</p>    </td>    <td>    <p>2,60108</p>    </td>   </tr>   <tr>    <td>    <p>425</p>    </td>    <td>    <p>Franco    Suíço</p>    </td>    <td>    <p>1,71422</p>    </td>    <td>    <p>1,71532</p>    </td>   </tr>   <tr>    <td>    <p>470</p>    </td>    <td>    <p>Iene    Japonês</p>    </td>    <td>    <p>0,019794</p>    </td>    <td>    <p>0,019811</p>    </td>   </tr>   <tr>    <td>    <p>540</p>    </td>    <td>    <p>Libra    Esterlina</p>    </td>    <td>    <p>2,84039</p>    </td>    <td>    <p>2,84217</p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,77730 | 1,77810 |
+| 978 | Euro | 2,59960 | 2,60108 |
+| 425 | Franco Suíço | 1,71422 | 1,71532 |
+| 470 | Iene Japonês | 0,019794 | 0,019811 |
+| 540 | Libra Esterlina | 2,84039 | 2,84217 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

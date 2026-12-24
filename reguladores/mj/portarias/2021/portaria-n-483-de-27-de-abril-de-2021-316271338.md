@@ -19,7 +19,25 @@ PORTARIA Nº 483, DE 27 DE ABRIL DE 2021
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Série: AS FASCINANTES CIDADES DO MUNDO (FASCINATING CITIES OF THE WOLRD, Itália - 2010)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Azzura Music Srl</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Marco Rossi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): OFF THE FENCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Documentário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas e Violência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000156/2021-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: EMPRESA BRASIL DE COMUNICAÇÃO S.A</p></td>     </tr>    </tbody>   </table>
+Série: AS FASCINANTES CIDADES DO MUNDO (FASCINATING CITIES OF THE WOLRD, Itália - 2010)
+
+Produtor(es): Azzura Music Srl
+
+Diretor(es): Marco Rossi
+
+Distribuidor(es): OFF THE FENCE
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: livre
+
+Contém: Drogas e Violência
+
+Processo: 08017.000156/2021-56
+
+Requerente: EMPRESA BRASIL DE COMUNICAÇÃO S.A
 
 EDUARDO DE ARAÚJO NEPOMUCENO
 
@@ -27,6 +45,20 @@ PORTARIA Nº 484, DE 27 DE ABRIL DE 2021
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Série: O LABORATÓRIO DO PROFESSOR POLICARPO - 1ª TEMPORADA (Brasil - 2015)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Fernando Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Fernando Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Infantil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000518/2021-17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: ANAVLIS PRODUÇÕES ARTÍSTICAS S/S LTDA.</p></td>     </tr>    </tbody>   </table>
+Série: O LABORATÓRIO DO PROFESSOR POLICARPO - 1ª TEMPORADA (Brasil - 2015)
+
+Produtor(es): Fernando Gomes
+
+Diretor(es): Fernando Gomes
+
+Classificação Pretendida: livre
+
+Gênero: Infantil
+
+Classificação Atribuída: livre
+
+Processo: 08017.000518/2021-17
+
+Requerente: ANAVLIS PRODUÇÕES ARTÍSTICAS S/S LTDA.
 
 EDUARDO DE ARAÚJO NEPOMUCENO

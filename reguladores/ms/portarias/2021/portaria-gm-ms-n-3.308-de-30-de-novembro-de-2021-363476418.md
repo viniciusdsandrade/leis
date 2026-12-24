@@ -51,4 +51,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Total de Adolescentes</p></td>      <td rowspan="1" colspan="1"><p>Valor mensal por Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor total a ser repassado mensalmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Cabo Frio</p></td>      <td rowspan="1" colspan="1"><p>CRIAAD Cabo Frio RJ</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>3.208,50</p></td>      <td rowspan="1" colspan="1"><p>3.208,50</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | Cabo Frio | CRIAAD Cabo Frio RJ | Municipal | 19 | 3.208,50 | 3.208,50 |

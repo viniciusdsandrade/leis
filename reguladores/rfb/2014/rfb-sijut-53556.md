@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53556/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53556/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53556"
-sha256_texto: "5064ae5b32ce0c1172cda542c57c6101b919eb9cdc3cf98a649d23cef5b636f6"
+sha256_texto: "84a4caf643b27ba3420a0cd0dae32b13083d340fffd3201984d1499e20416bfc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 2, de 19 de maio de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL EM BOA VISTA/RR, no uso da competência conferida 
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KASSIA  			KAMILA SOUZA ANACLETO</p>  		</td>  		<td>  			<p>983.076.652-72</p>  		</td>  		<td>  			<p>10245-720.421/2014-45</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| KASSIA KAMILA SOUZA ANACLETO | 983.076.652-72 | 10245-720.421/2014-45 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a Instrução Normativa RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 16, de 08 de junho de 2012.
 

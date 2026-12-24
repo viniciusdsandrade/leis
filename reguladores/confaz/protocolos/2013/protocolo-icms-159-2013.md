@@ -35,7 +35,9 @@ P R O T O C O L O
 
 “
 
-<table><tr><td>      <p>               Item        </p><p></p>                  </td>     <td>      <p>               NCM/SH        </p><p></p>                  </td>     <td>      <p>               Descrição das mercadorias        </p><p></p>                  </td>     <td>      <p>               MVA (%) Original        </p><p></p>                  </td>    </tr><tr><td>      <p>               5        </p><p></p>                  </td>     <td>      <p>               85.17        </p><p></p>                  </td>     <td>      <p>               Aparelhos elétricos para telefonia; outros    aparelhos para transmissão ou recepção de voz, imagens ou outros dados,    incluídos os aparelhos para comunicação em redes por fio ou redes sem fio    (tal como um rede local (LAN) ou uma rede de área estendida (WAN)), incluídas    suas partes, exceto os de uso automotivos e os das subposições 8517.62.51,    8517.62.52, 8517.62.53        </p><p></p>                  </td>     <td>      <p>               37        </p><p></p>                  </td>    </tr></table>
+| Item | NCM/SH | Descrição das mercadorias | MVA (%) Original |
+| --- | --- | --- | --- |
+| 5 | 85.17 | Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio (tal como um rede local (LAN) ou uma rede de área estendida (WAN)), incluídas suas partes, exceto os de uso automotivos e os das subposições 8517.62.51, 8517.62.52, 8517.62.53 | 37 |
 
 ”
 

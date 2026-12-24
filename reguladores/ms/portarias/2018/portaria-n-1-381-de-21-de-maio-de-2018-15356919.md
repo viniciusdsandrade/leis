@@ -31,7 +31,10 @@ Considerando a Portaria de Consolidação n°6, de 28 de setembro de 2017, que c
 
 **Parágrafo único.** O não atendimento às condições e características definidas na Portaria de Consolidação n° 5/GM/MS, de 28 de setembro de 2017, Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017 e na Portaria n° 283/GM/MS, de 22 de fevereiro de 2005, pelos Municípios pleiteantes, implica, a qualquer tempo, no descredenciamento da Unidade de Saúde.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>IMPLANTAÇÃO</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>Municipal</p></td><td><p>II</p></td><td><p>R$ 75.000,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO (R$) |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | CEO TIPO | IMPLANTAÇÃO |
+| SC | 420910 | JOINVILLE | Municipal | II | R$ 75.000,00 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, em parcela única, do incentivo financeiro do recurso de antecipação para o Fundo Municipal de Saúde correspondente.
 

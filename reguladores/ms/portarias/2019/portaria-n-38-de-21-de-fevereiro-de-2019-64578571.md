@@ -29,4 +29,6 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.196954/2013-62</p></td><td><p>RUBERLANDO ORIOL HIDALGO TORANZO</p></td><td><p>2100143</p></td><td><p>MA</p></td><td><p>PRIMEIRA CRUZ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.196954/2013-62 | RUBERLANDO ORIOL HIDALGO TORANZO | 2100143 | MA | PRIMEIRA CRUZ |

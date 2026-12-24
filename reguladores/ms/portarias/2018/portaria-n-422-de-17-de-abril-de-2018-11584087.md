@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I, código de habilitação 32.02, o estabelecimento a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo de Habilitação</p></td><td><p>CNES</p></td><td><p>Laboratório</p></td></tr><tr><td><p>ES</p></td><td><p>Vitória</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>9178414</p></td><td><p>Laboratório Ferrari</p></td></tr></table>
+| UF | Município | Gestão | Tipo de Habilitação | CNES | Laboratório |
+| --- | --- | --- | --- | --- | --- |
+| ES | Vitória | Municipal | I | 9178414 | Laboratório Ferrari |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

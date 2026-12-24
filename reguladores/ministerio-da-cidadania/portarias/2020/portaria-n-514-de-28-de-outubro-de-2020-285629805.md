@@ -59,7 +59,7 @@ ONYX DORNELLES LORENZONI
 
 ## ANEXO I — RELATÓRIO DE UTILIZAÇÃO DE VEÍCULO DOADO - FUNAD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>     </tr>    </tbody>   </table>
+ENTIDADE
 
 Entidade Donatária:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,7 +69,7 @@ CNPJ:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Endereço:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS DO VEÍCULO</p></td>     </tr>    </tbody>   </table>
+DADOS DO VEÍCULO
 
 Marca/Modelo:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,7 +79,7 @@ Data de recebimento do bem:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 Número de Termo de Doação:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>     </tr>    </tbody>   </table>
+ATIVIDADES
 
 Descrição das atividades realizadas com o veículo doado nos últimos 6 (seis) meses:
 

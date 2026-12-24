@@ -35,4 +35,10 @@ HÉLVIO NEVES GUERRA
 
 GARANTIA FÍSICA DE ENERGIA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td><td rowspan="1" colspan="1"><p>Empreendimento</p></td><td rowspan="1" colspan="1"><p>Potência Instalada (MW)</p></td><td rowspan="1" colspan="1"><p>Garantia Física de Energia</p><p>(MW médio)</p></td></tr><tr><td rowspan="1" colspan="1"><p>UFV.RS.PI.037581-0.01</p></td><td rowspan="1" colspan="1"><p>São Gonçalo 14</p></td><td rowspan="1" colspan="1"><p>43,032</p></td><td rowspan="1" colspan="1"><p>14,8</p></td></tr><tr><td rowspan="1" colspan="1"><p>UFV.RS.PI.037582-9.01</p></td><td rowspan="1" colspan="1"><p>São Gonçalo 15</p></td><td rowspan="1" colspan="1"><p>43,032</p></td><td rowspan="1" colspan="1"><p>14,8</p></td></tr><tr><td rowspan="1" colspan="1"><p>UFV.RS.PI.037584-5.01</p></td><td rowspan="1" colspan="1"><p>São Gonçalo 17</p></td><td rowspan="1" colspan="1"><p>43,032</p></td><td rowspan="1" colspan="1"><p>14,8</p></td></tr><tr><td rowspan="1" colspan="1"><p>UFV.RS.PI.037585-3.01</p></td><td rowspan="1" colspan="1"><p>São Gonçalo 18</p></td><td rowspan="1" colspan="1"><p>43,032</p></td><td rowspan="1" colspan="1"><p>14,8</p></td></tr><tr><td rowspan="1" colspan="1"><p>UFV.RS.PI.037586-1.01</p></td><td rowspan="1" colspan="1"><p>São Gonçalo 19</p></td><td rowspan="1" colspan="1"><p>43,032</p></td><td rowspan="1" colspan="1"><p>14,6</p></td></tr></table>
+| Código Único de Empreendimentos de Geração (CEG) - ANEEL | Empreendimento | Potência Instalada (MW) | Garantia Física de Energia<br>(MW médio) |
+| --- | --- | --- | --- |
+| UFV.RS.PI.037581-0.01 | São Gonçalo 14 | 43,032 | 14,8 |
+| UFV.RS.PI.037582-9.01 | São Gonçalo 15 | 43,032 | 14,8 |
+| UFV.RS.PI.037584-5.01 | São Gonçalo 17 | 43,032 | 14,8 |
+| UFV.RS.PI.037585-3.01 | São Gonçalo 18 | 43,032 | 14,8 |
+| UFV.RS.PI.037586-1.01 | São Gonçalo 19 | 43,032 | 14,6 |

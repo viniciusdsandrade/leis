@@ -23,11 +23,25 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2023, no valor de de R$ 1.365.000,00 (um milhão e trezentos e sessenta e cinco mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e encargos</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>1.365.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>1.365.000,00</td></tr>
+<tr><td>6.3.1.1.01</td><td>Pessoal e encargos</td><td>1.365.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>1.365.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.04</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>1.365.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>1.365.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>1.365.000,00</td></tr>
+<tr><td>6.3.2.1.04</td><td>Aquisição de Imóveis</td><td>1.365.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>1.365.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 19 de dezembro de 2023.
 

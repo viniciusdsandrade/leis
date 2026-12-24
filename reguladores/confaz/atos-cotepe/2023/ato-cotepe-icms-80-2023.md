@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Esp�
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>ES</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E TRASNFEÊNCIA</p> </td> <td> <p>30.974.737/0001-76</p> </td> <td> <p>080.835.35-0</p> </td> <td> <p>ALCON – COMPANHIA DE ÀLCOOL DE CONCEIÇÃO DA BARRA</p> </td> <td> <p>1º.06.2023 para EAC.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>ES</td><td>EAC</td><td>OPERAÇÃO INTERNA E TRASNFEÊNCIA</td><td>30.974.737/0001-76</td><td>080.835.35-0</td><td>ALCON – COMPANHIA DE ÀLCOOL DE CONCEIÇÃO DA BARRA</td><td>1º.06.2023 para EAC.</td></tr>
+</table>
 
 ”.
 

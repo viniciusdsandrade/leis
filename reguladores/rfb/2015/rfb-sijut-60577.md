@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60577/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60577/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60577"
-sha256_texto: "ec10a6b7a9e93e2279921b4975b3806a097e371bd97c06f8f9095b4f31423b42"
+sha256_texto: "ba000624bd55c0b7bb7be08382175eb9fc15a57508bbdd57e73d58b67cea606c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 6, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto  				:</p>  			</td>  			<td>  				<p>EOL  				Taboquinha</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular :</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Taboquinha S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº :</p>  			</td>  			<td>  				<p>18.870.116/0001-47</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação :</p>  			</td>  			<td>  				<p>MME  				nº 231, de 28 de agosto de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido :</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra :</p>  			</td>  			<td>  				<p>De  				01/01/2015 a 01/09/2015</p>  			</td>  		</tr>  	</table>
+| Projeto : | EOL Taboquinha |
+| --- | --- |
+| Pessoa Jurídica Titular : | Centrais Eólicas Taboquinha S.A. |
+| CNPJ nº : | 18.870.116/0001-47 |
+| Nº da Portaria de aprovação : | MME nº 231, de 28 de agosto de 2014 |
+| Setor de infraestrutura favorecido : | Energia elétrica |
+| Prazo estimado para execução da obra : | De 01/01/2015 a 01/09/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

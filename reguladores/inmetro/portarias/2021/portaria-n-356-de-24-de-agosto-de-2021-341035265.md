@@ -25,11 +25,22 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Quadro 1 - Diretoria de Metrologia Científica e Tecnologia - DIMCI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Data da Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos da Silva Nunes</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaci Rodrigues Nascimento Junior</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jéssica Menezes de Melo Luzardo</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juliana do Nascimento Lunz</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Letícia Rigueira dos Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Priscila Azevedo Costa Bessa</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Kapps</p></td>      <td rowspan="1" colspan="1"><p>DCT-4A 100%</p></td>      <td rowspan="1" colspan="1"><p>01/10/2021</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Data da Renovação |
+| --- | --- | --- |
+| Carlos da Silva Nunes | DCT-3C 100% | 03/08/2021 |
+| Jaci Rodrigues Nascimento Junior | DCT-5A 100% | 03/08/2021 |
+| Jéssica Menezes de Melo Luzardo | DCT-5A 100% | 03/08/2021 |
+| Juliana do Nascimento Lunz | DCT-3A 100% | 03/08/2021 |
+| Letícia Rigueira dos Santos | DCT-5B 100% | 03/08/2021 |
+| Priscila Azevedo Costa Bessa | DCT-5A 100% | 03/08/2021 |
+| Vanessa Kapps | DCT-4A 100% | 01/10/2021 |
 
 Quadro 2 - Diretoria de Metrologia Aplicada às Ciências da Vida - DIMAV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Data da Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Jorge Marianno Costa</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Mauricio Trambaioli da Rocha e Lima</p></td>      <td rowspan="1" colspan="1"><p>DCT-1 20%</p></td>      <td rowspan="1" colspan="1"><p>03/08/2021</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Data da Renovação |
+| --- | --- | --- |
+| Lucas Jorge Marianno Costa | DCT-5A 100% | 03/08/2021 |
+| Luis Mauricio Trambaioli da Rocha e Lima | DCT-1 20% | 03/08/2021 |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 03 de agosto de 2021.
 

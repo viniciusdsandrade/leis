@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45399/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45399/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45399"
-sha256_texto: "a54719fd548a62fc39ba75b96d7fedc9d7c10a21492e423488ed478693485eab"
+sha256_texto: "90bba55c4cb8256f03194ac644f4e006ecec5847445d90733139ace5caa71c8a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 33, de 30 de agosto de 2013
@@ -37,4 +37,15 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>01.615.785/0001-70 </p>    </td>    <td>    <p>TOKIO </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO COCO VODKA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO FRUTAS VERM    VODKA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO LIMÃO VODKA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO MOJITO LIMÃO    RUM </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO MORANGO    VODKA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO MARACUJÁ    VODKA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO TROPICAL    VODKA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.192.116/0003-43 </p>    </td>    <td>    <p>NATONE CAIPIRÃO PINA COLADA    RUM </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>33.856.394/0018-81 </p>    </td>    <td>    <p>PASSAPORT </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.30.20 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.615.785/0001-70 | TOKIO | De 376ml até 670ml | 2206.00.90 | G |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO COCO VODKA | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO FRUTAS VERM VODKA | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO LIMÃO VODKA | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO MOJITO LIMÃO RUM | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO MORANGO VODKA | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO MARACUJÁ VODKA | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO TROPICAL VODKA | De 376ml até 670ml | 2208.90.00 | L |
+| 08.192.116/0003-43 | NATONE CAIPIRÃO PINA COLADA RUM | De 376ml até 670ml | 2208.90.00 | L |
+| 33.856.394/0018-81 | PASSAPORT | De 181ml até 375ml | 2208.30.20 | N |

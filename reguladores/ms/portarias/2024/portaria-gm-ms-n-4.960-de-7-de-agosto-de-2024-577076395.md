@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>NATAL</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>19376335000124013</p></td>      <td rowspan="1" colspan="1"><p>97.223,00</p></td>      <td rowspan="1" colspan="1"><p>000L</p></td>      <td rowspan="1" colspan="1"><p>10305512320YJ0001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>97.223,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RN | NATAL | FUNDO MUNICIPAL DE SAUDE | 19376335000124013 | 97.223,00 | 000L | 10305512320YJ0001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 97.223,00 |  |  |

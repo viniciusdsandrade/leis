@@ -25,7 +25,75 @@ A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas 
 
 **Art. 2º** Em cumprimento ao item 7.2 do Edital de Convocação nº 01/2022 - CGPLI, o FNDE torna público que estão INVALIDADOS os pedidos de inscrição das obras listadas abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0276P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>0594P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>0437P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0503P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>0514P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>0321P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>0525P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>0479P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>0250P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0527P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>0021P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>0529P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>0436P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>0091P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>0515P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>0443P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>0328P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>0209P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>0591P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>0546P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>0243P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>0114P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>0088P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>0441P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>0165P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>0571P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>0035P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>0399P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>0504P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>0183P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>0170P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>0380P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>0240P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>0531P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>0536P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>0506P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>0167P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>0538P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>0333P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>0502P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>0369P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>0162P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>0453P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>0103P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>0416P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>0346P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>0202P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>0572P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>0009P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>0534P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>0094P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>0356P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>0532P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>0309P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>0381P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>0439P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>0032P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>0247P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>0556P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>0168P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>0505P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>0390P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>0513P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>0528P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>0425P240302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>0252P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>0403P240301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>0489P240302000000</p></td>     </tr>    </tbody>   </table>
+| 1 | 0276P240302000000 |
+| --- | --- |
+| 2 | 0594P240302000000 |
+| 3 | 0437P240302000000 |
+| 4 | 0503P240302000000 |
+| 5 | 0514P240302000000 |
+| 6 | 0321P240301000000 |
+| 7 | 0525P240301000000 |
+| 8 | 0479P240302000000 |
+| 9 | 0250P240302000000 |
+| 10 | 0527P240301000000 |
+| 11 | 0021P240302000000 |
+| 12 | 0529P240301000000 |
+| 13 | 0436P240301000000 |
+| 14 | 0091P240302000000 |
+| 15 | 0515P240302000000 |
+| 16 | 0443P240302000000 |
+| 17 | 0328P240302000000 |
+| 18 | 0209P240301000000 |
+| 19 | 0591P240302000000 |
+| 20 | 0546P240302000000 |
+| 21 | 0243P240302000000 |
+| 22 | 0114P240301000000 |
+| 23 | 0088P240301000000 |
+| 24 | 0441P240301000000 |
+| 25 | 0165P240302000000 |
+| 26 | 0571P240301000000 |
+| 27 | 0035P240301000000 |
+| 28 | 0399P240302000000 |
+| 29 | 0504P240302000000 |
+| 30 | 0183P240301000000 |
+| 31 | 0170P240302000000 |
+| 32 | 0380P240301000000 |
+| 33 | 0240P240302000000 |
+| 34 | 0531P240301000000 |
+| 35 | 0536P240301000000 |
+| 36 | 0506P240302000000 |
+| 37 | 0167P240301000000 |
+| 38 | 0538P240302000000 |
+| 39 | 0333P240301000000 |
+| 40 | 0502P240301000000 |
+| 41 | 0369P240302000000 |
+| 42 | 0162P240301000000 |
+| 43 | 0453P240301000000 |
+| 44 | 0103P240302000000 |
+| 45 | 0416P240302000000 |
+| 46 | 0346P240301000000 |
+| 47 | 0202P240301000000 |
+| 48 | 0572P240301000000 |
+| 49 | 0009P240301000000 |
+| 50 | 0534P240301000000 |
+| 51 | 0094P240302000000 |
+| 52 | 0356P240302000000 |
+| 53 | 0532P240302000000 |
+| 54 | 0309P240301000000 |
+| 55 | 0381P240302000000 |
+| 56 | 0439P240302000000 |
+| 57 | 0032P240301000000 |
+| 58 | 0247P240301000000 |
+| 59 | 0556P240301000000 |
+| 60 | 0168P240301000000 |
+| 61 | 0505P240302000000 |
+| 62 | 0390P240302000000 |
+| 63 | 0513P240302000000 |
+| 64 | 0528P240301000000 |
+| 65 | 0425P240302000000 |
+| 66 | 0252P240301000000 |
+| 67 | 0403P240301000000 |
+| 68 | 0489P240302000000 |
 
 **Art.3º** A lista completa das obras literárias com pedidos de inscrição validados e invalidados encontra-se disponível no portal do FNDE, em https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/programas-do-livro/consultas-editais/editais/edital-no-01-2022-cgpli-pnld-2024-2027.
 

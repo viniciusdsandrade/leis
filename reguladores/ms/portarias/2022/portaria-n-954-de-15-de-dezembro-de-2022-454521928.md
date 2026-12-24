@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 22 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Evangélica Beneficente Espírito Santense - Hospital Evangélico de Vila Velha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.127.926/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2494442</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Venus, S/Nº, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 22 ES 02
+
+I - denominação: Associação Evangélica Beneficente Espírito Santense - Hospital Evangélico de Vila Velha
+
+II - CNPJ: 28.127.926/0001-61
+
+III - CNES: 2494442
+
+IV - endereço: Rua Venus, S/Nº, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,17 @@ FÍGADO: 24.09
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 22 ES 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Francisco Nolasco de Carvalho Neto, cirurgião geral e do aparelho digestivo, CRM 11358 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Pedro Lima Dettogni, anestesiologista, CRM 7840 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Sarah Wong Hui, cirurgiã geral, CRM 18321 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Luiza Fabres do Carmo, gastroenterologista, CRM 10444 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Milton Favarato Loureiro, anestesiologista, CRM 7876 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 22 ES 05
+
+I - responsável técnico: Francisco Nolasco de Carvalho Neto, cirurgião geral e do aparelho digestivo, CRM 11358 - ES;
+
+II - membro: Pedro Lima Dettogni, anestesiologista, CRM 7840 - ES;
+
+III - membro: Sarah Wong Hui, cirurgiã geral, CRM 18321 - ES;
+
+IV - membro: Luiza Fabres do Carmo, gastroenterologista, CRM 10444 - ES;
+
+V - membro: Milton Favarato Loureiro, anestesiologista, CRM 7876 - ES.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

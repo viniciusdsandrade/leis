@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Damian Enrique Szmuc</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Umberto Rivieccio</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Federico Boccaccini</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Damian Enrique Szmuc | 10,00 |
+| 2º | Umberto Rivieccio | 8,80 |
+| 3º | Federico Boccaccini | 7,20 |
 
 CARLA CERDOTE DA SILVA

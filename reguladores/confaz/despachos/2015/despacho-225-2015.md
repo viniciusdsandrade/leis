@@ -27,14 +27,22 @@ Publicado no DOU de 27.11.15
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Q1 SOLUCOES EM INFORMATICA LTDA</p> </td> <td> <p> </p> <p>23.219.055/0001-92</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2072015, nome: SISLOJA, versão: 1.5, código MD-5:</p> <p>82802E3E153A5826F9C7B4223CE5CF3C *PDV</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> <p>Newcode Tecnologia e Sistemas Ltda - ME</p> </td> <td> <p> </p> <p>12.259.501/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2082015, nome: GPDV, versão: 1.0, código MD-5:</p> <p>37F000EB9C39508A463D55EC38016617 *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Q1 SOLUCOES EM INFORMATICA LTDA | 23.219.055/0001-92 | Laudo de Análise Funcional PAF-ECF número: POL2072015, nome: SISLOJA, versão: 1.5, código MD-5:<br>82802E3E153A5826F9C7B4223CE5CF3C \*PDV |
+| Newcode Tecnologia e Sistemas Ltda - ME | 12.259.501/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL2082015, nome: GPDV, versão: 1.0, código MD-5:<br>37F000EB9C39508A463D55EC38016617 \*PDV |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Certa Sistemas Informatizados LIda</p> </td> <td> <p> </p> <p>02.792.912/0001-79</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2032015, nome: SISBCPAF, versão: 3.0, código MD-5:</p> <p>OB65CE1F91DC1CB1 E1906DC11 D3424DE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Certa Sistemas Informatizados LIda | 02.792.912/0001-79 | Laudo de Análise Funcional PAF-ECF número: UNO2032015, nome: SISBCPAF, versão: 3.0, código MD-5:<br>OB65CE1F91DC1CB1 E1906DC11 D3424DE |
 
 3\. Universidade Potiguar - UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Cid Palmeira Leitão</p> </td> <td> <p> </p> <p>10.503.706/0001-20</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1562015, nome: Smt_Caixa., versão: 1.0.211, código MD-5:</p> <p>c47009f0283a9384a3d8007dd70ce557</p> </td> </tr><tr><td> <p> </p> <p>VINHASOFT INFORMATICA LTDA - EPP</p> </td> <td> <p> </p> <p>02.154.910/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1592015, nome: VSI PDV, versão: 7.0.0.0, código MD-5:</p> <p>31faa22795b2a827036485a0e288a971</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cid Palmeira Leitão | 10.503.706/0001-20 | Laudo de Análise Funcional PAF-ECF número: UNP1562015, nome: Smt\_Caixa., versão: 1.0.211, código MD-5:<br>c47009f0283a9384a3d8007dd70ce557 |
+| VINHASOFT INFORMATICA LTDA - EPP | 02.154.910/0001-54 | Laudo de Análise Funcional PAF-ECF número: UNP1592015, nome: VSI PDV, versão: 7.0.0.0, código MD-5:<br>31faa22795b2a827036485a0e288a971 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

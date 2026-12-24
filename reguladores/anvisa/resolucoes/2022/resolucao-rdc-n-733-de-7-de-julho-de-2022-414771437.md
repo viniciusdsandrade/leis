@@ -33,8 +33,25 @@ Diretora-Presidente Substituta
 
 ANEXO I - DENOMINAÇÕES INCLUÍDAS À LISTA DE DCB
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>CAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>12679</p></td>      <td rowspan="1" colspan="1"><p>inebilizumabe</p></td>      <td rowspan="1" colspan="1"><p>1299440-37-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>12680</p></td>      <td rowspan="1" colspan="1"><p>regdanvimabe</p></td>      <td rowspan="1" colspan="1"><p>2444308-95-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>12681</p></td>      <td rowspan="1" colspan="1"><p>teprotumumabe</p></td>      <td rowspan="1" colspan="1"><p>1036734-93-6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>12682</p></td>      <td rowspan="1" colspan="1"><p>isobutilparabeno</p></td>      <td rowspan="1" colspan="1"><p>4247-02-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>12683</p></td>      <td rowspan="1" colspan="1"><p>sebacato de dibutila</p></td>      <td rowspan="1" colspan="1"><p>109-43-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>12684</p></td>      <td rowspan="1" colspan="1"><p>alfa-andexanete</p></td>      <td rowspan="1" colspan="1"><p>1262449-58-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>12685</p></td>      <td rowspan="1" colspan="1"><p>amifampridina</p></td>      <td rowspan="1" colspan="1"><p>54-96-6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>12686</p></td>      <td rowspan="1" colspan="1"><p>lactitol monoidratado</p></td>      <td rowspan="1" colspan="1"><p>81025-04-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>12687</p></td>      <td rowspan="1" colspan="1"><p>tafasitamabe</p></td>      <td rowspan="1" colspan="1"><p>1422527-84-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>12688</p></td>      <td rowspan="1" colspan="1"><p>tartarato de gemigliptina sesqui-hidratado</p></td>      <td rowspan="1" colspan="1"><p>1375415-82-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>12689</p></td>      <td rowspan="1" colspan="1"><p>octreotida nota alumínio (18 F)</p></td>      <td rowspan="1" colspan="1"><p>[Ref. 8]</p></td>     </tr>    </tbody>   </table>
+| Item | Nº DCB | DENOMINAÇÃO COMUM BRASILEIRA | CAS |
+| --- | --- | --- | --- |
+| 1 | 12679 | inebilizumabe | 1299440-37-1 |
+| 2 | 12680 | regdanvimabe | 2444308-95-4 |
+| 3 | 12681 | teprotumumabe | 1036734-93-6 |
+| 4 | 12682 | isobutilparabeno | 4247-02-3 |
+| 5 | 12683 | sebacato de dibutila | 109-43-3 |
+| 6 | 12684 | alfa-andexanete | 1262449-58-0 |
+| 7 | 12685 | amifampridina | 54-96-6 |
+| 8 | 12686 | lactitol monoidratado | 81025-04-9 |
+| 9 | 12687 | tafasitamabe | 1422527-84-1 |
+| 10 | 12688 | tartarato de gemigliptina sesqui-hidratado | 1375415-82-9 |
+| 11 | 12689 | octreotida nota alumínio (18 F) | [Ref. 8] |
 
 ANEXO II - DENOMINAÇÕES DA LISTA DE DCB QUE SOFRERAM ALTERAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>De:</p></td>      <td rowspan="1" colspan="3"><p>Para:</p></td>      <td rowspan="1" colspan="1"><p>Justificativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>Nº CAS</p></td>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>Nº CAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10877</p></td>      <td rowspan="1" colspan="1"><p><em>Maytenus ilicifolia</em>Mart. ex Reissek</p></td>      <td rowspan="1" colspan="1"><p>[Ref. 6]</p></td>      <td rowspan="1" colspan="1"><p>10877</p></td>      <td rowspan="1" colspan="1"><p><em>Monteverdia ilicifolia</em>(Mart. ex Reissek) Biral</p></td>      <td rowspan="1" colspan="1"><p>[Ref. 11]</p></td>      <td rowspan="1" colspan="1"><p>adequação da nomenclatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">De:</td><td colspan="3">Para:</td><td>Justificativa</td></tr>
+<tr><td>Nº DCB</td><td>DENOMINAÇÃO COMUM BRASILEIRA</td><td>Nº CAS</td><td>Nº DCB</td><td>DENOMINAÇÃO COMUM BRASILEIRA</td><td>Nº CAS</td><td></td></tr>
+<tr><td>10877</td><td><em>Maytenus ilicifolia</em>Mart. ex Reissek</td><td>[Ref. 6]</td><td>10877</td><td><em>Monteverdia ilicifolia</em>(Mart. ex Reissek) Biral</td><td>[Ref. 11]</td><td>adequação da nomenclatura</td></tr>
+</table>

@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Allan Cezar da Luz Souza, oftalmologista, CRM 15393 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 PE 06
+
+XIV - membro: Allan Cezar da Luz Souza, oftalmologista, CRM 15393 - PE.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

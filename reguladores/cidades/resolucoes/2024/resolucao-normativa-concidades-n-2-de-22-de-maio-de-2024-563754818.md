@@ -41,7 +41,20 @@ O CONSELHO DAS CIDADES, no exercício das competências que lhe foram conferidas
 
 ENTIDADES SELECIONADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades dos Movimentos Populares</p></td>      <td rowspan="1" colspan="1"><p>Movimento Nacional de Luta pela Moradia - MNLM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades dos Movimentos Populares</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional das Associações de Moradores - CONAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades dos Movimentos Populares</p></td>      <td rowspan="1" colspan="1"><p>União Nacional por Moradia Popular - UNMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades dos Movimentos Populares</p></td>      <td rowspan="1" colspan="1"><p>Central de Movimentos Populares - CMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades Empresariais</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional do Comércio - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades Empresariais</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional das Indústrias - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades Empresariais</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional das Instituições Financeiras - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades de Trabalhadores</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Arquitetos e Urbanistas - FNA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades de Trabalhadores</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Urbanitários - FNU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades de Trabalhadores</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros - FNE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades Profissionais, Acadêmicas e de Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>Associação Nacional de Pós-Graduação e Pesquisa em Planejamento Urbano e Regional - ANPUR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizações Não Governamentais</p></td>      <td rowspan="1" colspan="1"><p>Habitat para a Humanidade Organizações - Habitat</p></td>     </tr>    </tbody>   </table>
+| SEGMENTO | ENTIDADE |
+| --- | --- |
+| Entidades dos Movimentos Populares | Movimento Nacional de Luta pela Moradia - MNLM |
+| Entidades dos Movimentos Populares | Confederação Nacional das Associações de Moradores - CONAM |
+| Entidades dos Movimentos Populares | União Nacional por Moradia Popular - UNMP |
+| Entidades dos Movimentos Populares | Central de Movimentos Populares - CMP |
+| Entidades Empresariais | Confederação Nacional do Comércio - CNC |
+| Entidades Empresariais | Confederação Nacional das Indústrias - CNI |
+| Entidades Empresariais | Confederação Nacional das Instituições Financeiras - CNF |
+| Entidades de Trabalhadores | Federação Nacional dos Arquitetos e Urbanistas - FNA |
+| Entidades de Trabalhadores | Federação Nacional dos Urbanitários - FNU |
+| Entidades de Trabalhadores | Federação Nacional dos Engenheiros - FNE |
+| Entidades Profissionais, Acadêmicas e de Pesquisa | Associação Nacional de Pós-Graduação e Pesquisa em Planejamento Urbano e Regional - ANPUR |
+| Organizações Não Governamentais | Habitat para a Humanidade Organizações - Habitat |
 
 JADER FONTENELLE BARBALHO FILHO
 

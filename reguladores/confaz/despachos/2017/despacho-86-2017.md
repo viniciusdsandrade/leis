@@ -27,22 +27,32 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Totvs Brasília Software Ltda</p> </td> <td> <p> </p> <p>07.577.599/0005-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0552017, nome: Winthor Autosserviço, versão: 28.0.0.1, código MD5:</p> <p>6EEE43EB9EFDDCD46704EE69C757595B *PCAUX2075</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Totvs Brasília Software Ltda | 07.577.599/0005-01 | Laudo de Análise Funcional PAF-ECF número: POL0552017, nome: Winthor Autosserviço, versão: 28.0.0.1, código MD5:<br>6EEE43EB9EFDDCD46704EE69C757595B \*PCAUX2075 |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SANTANA SOFT LTDA - ME</p> </td> <td> <p> </p> <p>11.681.104/0001-25</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0382016, nome: MEGASYS, versão: 5.0, código MD5:</p> <p>3CADD1F0F00C248FEF154799473E8BFD</p> <p>SYSPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SANTANA SOFT LTDA - ME | 11.681.104/0001-25 | Laudo de Análise Funcional PAF-ECF número:FVC0382016, nome: MEGASYS, versão: 5.0, código MD5:<br>3CADD1F0F00C248FEF154799473E8BFD<br>SYSPAF |
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TTJ SISTEMAS LTDA – ME</p> </td> <td> <p> </p> <p>03.086.192/0001-99</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número IFL0102017, nome: EASYPDV, versão: 1.6.1, código MD5:</p> <p>5A4FF91DB1AD23119EA8F4A4628B9831</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TTJ SISTEMAS LTDA – ME | 03.086.192/0001-99 | Laudo de Análise Funcional PAF-ECF número IFL0102017, nome: EASYPDV, versão: 1.6.1, código MD5:<br>5A4FF91DB1AD23119EA8F4A4628B9831 |
 
 4\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Alessio Sistemas Ltda Me</p> </td> <td> <p> </p> <p>02.929.715/0001-59</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número UNO2572017, nome: CHERP, versão: 3.10.21, código MD5:</p> <p>B3CAE1CCA1732A2A2926A9C69023B308</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alessio Sistemas Ltda Me | 02.929.715/0001-59 | Laudo de Análise Funcional PAF-ECF número UNO2572017, nome: CHERP, versão: 3.10.21, código MD5:<br>B3CAE1CCA1732A2A2926A9C69023B308 |
 
 5\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0062017, nome: P2K - TELECOM, versão: 06.00.00, código MD5:</p> <p>FBBF90751E01A7301E043B03EDB06AF9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0062017, nome: P2K - TELECOM, versão: 06.00.00, código MD5:<br>FBBF90751E01A7301E043B03EDB06AF9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

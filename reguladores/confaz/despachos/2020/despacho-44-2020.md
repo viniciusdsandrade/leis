@@ -27,6 +27,8 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>E &amp; G Informática Ltda Me</p> <p>Rodovia Vereador Carlos Probst, 2458, Laranjeiras</p> <p>Rio do Sul/SC</p> <p>CEP: 89.167-546</p> </td> <td> <p>12.430.247/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3492020</p> <p>Nome: EDGE FRENTE DE CAIXA</p> <p>Versão: 1.13</p> <p>Código MD5: 4F558206FE7D433ED08DAB471E35B8FC</p> <p>Data do término da análise: 10/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| E &amp; G Informática Ltda Me<br>Rodovia Vereador Carlos Probst, 2458, Laranjeiras<br>Rio do Sul/SC<br>CEP: 89.167-546 | 12.430.247/0001-27 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3492020<br>Nome: EDGE FRENTE DE CAIXA<br>Versão: 1.13<br>Código MD5: 4F558206FE7D433ED08DAB471E35B8FC<br>Data do término da análise: 10/06/2020 |
 
 BRUNO PESSANHA NEGRIS

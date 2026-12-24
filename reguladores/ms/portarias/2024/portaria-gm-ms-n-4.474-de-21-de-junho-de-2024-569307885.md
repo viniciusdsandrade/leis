@@ -39,4 +39,17 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Caetité</p></td>      <td rowspan="1" colspan="1"><p>290520</p></td>      <td rowspan="1" colspan="1"><p>R$ 127.775,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Inhumas</p></td>      <td rowspan="1" colspan="1"><p>521000</p></td>      <td rowspan="1" colspan="1"><p>R$ 117.499,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Eugenópolis</p></td>      <td rowspan="1" colspan="1"><p>312490</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.945,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Santa Lúcia</p></td>      <td rowspan="1" colspan="1"><p>412382</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.814,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Corupá</p></td>      <td rowspan="1" colspan="1"><p>420450</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.873,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Flor do Sertão</p></td>      <td rowspan="1" colspan="1"><p>420535</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.038,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Indaial</p></td>      <td rowspan="1" colspan="1"><p>420750</p></td>      <td rowspan="1" colspan="1"><p>R$ 195.974,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>São Miguel da Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>421715</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.391,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Aparecida</p></td>      <td rowspan="1" colspan="1"><p>350250</p></td>      <td rowspan="1" colspan="1"><p>R$ 48.319,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Cajati</p></td>      <td rowspan="1" colspan="1"><p>350925</p></td>      <td rowspan="1" colspan="1"><p>R$ 47.233,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Elias Fausto</p></td>      <td rowspan="1" colspan="1"><p>351490</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.906,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Nova Odessa</p></td>      <td rowspan="1" colspan="1"><p>353340</p></td>      <td rowspan="1" colspan="1"><p>R$ 38.395,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| BA | Caetité | 290520 | R$ 127.775,00 |
+| GO | Inhumas | 521000 | R$ 117.499,00 |
+| MG | Eugenópolis | 312490 | R$ 30.945,00 |
+| PR | Santa Lúcia | 412382 | R$ 8.814,00 |
+| SC | Corupá | 420450 | R$ 28.873,00 |
+| SC | Flor do Sertão | 420535 | R$ 5.038,00 |
+| SC | Indaial | 420750 | R$ 195.974,00 |
+| SC | São Miguel da Boa Vista | 421715 | R$ 5.391,00 |
+| SP | Aparecida | 350250 | R$ 48.319,00 |
+| SP | Cajati | 350925 | R$ 47.233,00 |
+| SP | Elias Fausto | 351490 | R$ 29.906,00 |
+| SP | Nova Odessa | 353340 | R$ 38.395,00 |

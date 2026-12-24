@@ -93,60 +93,150 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002556/2024-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BTG Pactual Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>48.400.908/0001-19.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002556/2024-91</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>BTG Pactual Energia S.A.</td><td>48.400.908/0001-19.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002551/2024-69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Electra Comercializadora de Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>04.518.259/0001-80.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002551/2024-69</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Electra Comercializadora de Energia S.A.</td><td>04.518.259/0001-80.</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002627/2024-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bolt Energy Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>13.700.609/0001-15.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002627/2024-56</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Bolt Energy Comercializadora de Energia Ltda.</td><td>13.700.609/0001-15.</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002638/2024-36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tradener Ltda.</p></td>      <td rowspan="1" colspan="1"><p>02.691.745/0001-70.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002638/2024-36</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Tradener Ltda.</td><td>02.691.745/0001-70.</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002637/2024-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comerc Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>25.369.840/0001-57.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002637/2024-91</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Comerc Energia S.A.</td><td>25.369.840/0001-57.</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002641/2024-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minerva Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>24.510.849/0001-73.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002641/2024-50</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Minerva Comercializadora de Energia Ltda.</td><td>24.510.849/0001-73.</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002718/2024-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Newcom Comercializadora de Energia Elétrica Ltda.</p></td>      <td rowspan="1" colspan="1"><p>28.758.086/0001-35.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002718/2024-91</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Newcom Comercializadora de Energia Elétrica Ltda.</td><td>28.758.086/0001-35.</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002808/2024-82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simple Energy Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>17.112.981/0001-61.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002808/2024-82</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Simple Energy Comercializadora de Energia Ltda.</td><td>17.112.981/0001-61.</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002829/2024-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RZK Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>26.562.346/0001-77.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002829/2024-06</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>RZK Comercializadora de Energia Ltda.</td><td>26.562.346/0001-77.</td></tr>
+</table>
 
 ## ANEXO X
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.003162/2024-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ecom Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>05.352.237/0001-55.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.003162/2024-51</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Ecom Energia Ltda.</td><td>05.352.237/0001-55.</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.003575/2024-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enel Trading Brasil S.A.</p></td>      <td rowspan="1" colspan="1"><p>30.248.458/0001-25.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.003575/2024-35</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Enel Trading Brasil S.A.</td><td>30.248.458/0001-25.</td></tr>
+</table>
 
 ## ANEXO XII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.005597/2024-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engie Trading Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>31.635.668/0001-39</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.005597/2024-30</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Engie Trading Comercializadora de Energia Ltda.</td><td>31.635.668/0001-39</td></tr>
+</table>
 
 ## ANEXO XIII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.005604/2024-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engie Brasil Energia Comercializadora Ltda.</p></td>      <td rowspan="1" colspan="1"><p>04.100.556/0001-00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.005604/2024-01</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Engie Brasil Energia Comercializadora Ltda.</td><td>04.100.556/0001-00</td></tr>
+</table>
 
 ## ANEXO XIV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002492/2024-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco BTG Pactual S.A.</p></td>      <td rowspan="1" colspan="1"><p>30.306.294/0001-45</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002492/2024-29</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Banco BTG Pactual S.A.</td><td>30.306.294/0001-45</td></tr>
+</table>
 
 ## ANEXO XV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.005733/2024-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaú Unibanco Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>31.781.135/0001-65</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.005733/2024-91</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Itaú Unibanco Comercializadora de Energia Ltda.</td><td>31.781.135/0001-65</td></tr>
+</table>

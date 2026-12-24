@@ -41,4 +41,8 @@ SANDRO AUGUSTO VIEIRA DA SILVA
 
 Presidente do Conselho
 
-## ANEXO I — <table><tr></tr><tr><td><p>CARGO</p></td><td><p>VAGAS</p></td><td><p>VENCIMENTO MENSAL</p></td></tr><tr><td><p>AGENTE DE ATENDIMENTO</p></td><td><p>02</p></td><td><p>R$ 2.000,00</p></td></tr></table>
+## ANEXO I —
+
+| CARGO | VAGAS | VENCIMENTO MENSAL |
+| --- | --- | --- |
+| AGENTE DE ATENDIMENTO | 02 | R$ 2.000,00 |

@@ -37,7 +37,8 @@ O item 45 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, 
 
 Item Empresa Sede Área de Atuação
 
-<table><tr><td>               <p>      45     </p>    </td>    <td>               <p>      TELE CENTRO OESTE CELULAR PARTICIPAÇÕES.S/A.     </p>    </td>    <td>               <p>      Brasília - DF     </p>    </td>    <td>               <p>      DF e GO     </p>    </td>   </tr></table>
+| 45 | TELE CENTRO OESTE CELULAR PARTICIPAÇÕES.S/A. | Brasília - DF | DF e GO |
+| --- | --- | --- | --- |
 
 Acrescida a cláusula segunda pelo Conv. ICMS 145/02 , efeitos a partir de 19.12.02.
 

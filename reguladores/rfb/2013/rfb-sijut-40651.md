@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40651/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40651/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40651"
-sha256_texto: "7f30efdf8dfea26e415874152e752b14bc7f5aed1ac6591d375cc49f43bbe42e"
+sha256_texto: "f64b295499af0a40a462301748b9aaa092036f682b623853491a7fd24da6bfe7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 94, de 19 de março de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>SERVIÇO A MULHER MARGINALIZADA</p>    </td>    <td>    <p>66.663.188/0001-66</p>    </td>    <td>    <p>19515.722547/2012-30</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| SERVIÇO A MULHER MARGINALIZADA | 66.663.188/0001-66 | 19515.722547/2012-30 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

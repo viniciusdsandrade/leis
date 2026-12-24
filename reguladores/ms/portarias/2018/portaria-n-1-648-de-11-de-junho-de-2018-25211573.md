@@ -39,4 +39,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p></p><p>Programa</p><p></p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação em Investimento</p></td><td><p>Valor da</p><p>Proposta</p></td><td><p>Valor</p><p>Repassado a ser devolvido</p></td></tr><tr><td><p>AC</p></td><td><p>Cruzeiro do Sul</p></td><td><p>2009</p></td><td><p>nova</p></td><td><p>II</p></td><td><p>04034.526000/</p><p>1090-02</p></td><td><p>25000.599424/</p><p>2009-96</p></td><td><p>nº 2.337/GM/MS,</p><p>de 6/10/2009</p></td><td><p>R$ 2.000.000,00</p></td><td><p>R$ 1.500.000,00</p></td></tr></table>
+| UF | Município | Programa | Categoria | Porte | Proposta | NUP-SEI | Portaria de Habilitação em Investimento | Valor da<br>Proposta | Valor<br>Repassado a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | Cruzeiro do Sul | 2009 | nova | II | 04034.526000/<br>1090-02 | 25000.599424/<br>2009-96 | nº 2.337/GM/MS,<br>de 6/10/2009 | R$ 2.000.000,00 | R$ 1.500.000,00 |

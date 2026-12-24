@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67080/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67080/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67080"
-sha256_texto: "d5ef204a94b5a91e33980bc7de7deb1eaec71b37734ab458b72357e6e041148e"
+sha256_texto: "b71c540f4236c59abf8366a9112f9efbff7d986e009a7df368e555819a5cfa73"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 51, de 7 de agosto de 2015
@@ -41,4 +41,6 @@ Relação das 05 (cinco) pessoas jurídicas e 01 (uma) pessoa física excluídas
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684/ 2003.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>01.356.314/0001-94</p>  		</td>  		<td>  			<p>01.514.336/0001-35</p>  		</td>  		<td>  			<p>28.145.589/0001-35</p>  		</td>  		<td>  			<p>30.731.327/0001-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.367.461/0001-32</p>  		</td>  		<td>  			<p>394.791.457-15</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 01.356.314/0001-94 | 01.514.336/0001-35 | 28.145.589/0001-35 | 30.731.327/0001-02 |
+| --- | --- | --- | --- |
+| 39.367.461/0001-32 | 394.791.457-15 |  |  |

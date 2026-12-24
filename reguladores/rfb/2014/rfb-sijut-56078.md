@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56078/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56078/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56078"
-sha256_texto: "e71f0764edd330cd5041df16d87ed1b425f66c3700b0aefcfc5103cb09762243"
+sha256_texto: "d2e621c1842d41fc25741d9047642a0dbc7410c515b6ece1d9746f5b9c2ecb9e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 25, de 4 de setembro de 2014
@@ -27,13 +27,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Misturas  			de substâncias odoríferas e misturas (incluindo as  			soluções alcoólicas) à base de uma ou  			mais destas substâncias, dos tipos utilizados como matérias  			básicas para a indústria; outras preparações  			à base de substâncias odoríferas, dos tipos  			utilizados para a fabricação de bebidas - Outras -  			Para perfumaria: Outras.</p>  		</td>  		<td>  			<p>3302.90.19</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Misturas de substâncias odoríferas e misturas (incluindo as soluções alcoólicas) à base de uma ou mais destas substâncias, dos tipos utilizados como matérias básicas para a indústria; outras preparações à base de substâncias odoríferas, dos tipos utilizados para a fabricação de bebidas - Outras - Para perfumaria: Outras. | 3302.90.19 |
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões,  			produtos e preparações orgânicos tensoativos,  			em barras, pães, pedaços ou figuras moldadas, e  			papel, pastas (ouates), feltros e falsos tecidos, impregnados,  			revestidos ou recobertos de sabão ou de detergentes: Outros  			– Ex 01 – Sabão.</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.9</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabões, produtos e preparações orgânicos tensoativos, em barras, pães, pedaços ou figuras moldadas, e papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes: Outros – Ex 01 – Sabão. | Industrialização | 3401.11.9 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

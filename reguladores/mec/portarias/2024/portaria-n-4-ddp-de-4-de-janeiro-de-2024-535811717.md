@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RITA CAROLINA DE MELO</p></td>      <td rowspan="1" colspan="1"><p>8,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>AMANDA KOCHE MARCON</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | RITA CAROLINA DE MELO | 8,99 |
+| 2º | AMANDA KOCHE MARCON | 8,87 |
 
 Lista de Pessoas com Deficiência:
 

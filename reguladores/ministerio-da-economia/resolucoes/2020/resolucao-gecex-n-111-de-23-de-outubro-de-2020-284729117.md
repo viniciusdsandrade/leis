@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos, no Anexo II da Resolução Câmara de Comercio Exterior no125, de 15 de dezembro de 2016, os produtos conforme descrições e alíquotas e a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>TEC (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456.11.11</p></td>      <td rowspan="1" colspan="1"><p>Para corte de chapas metálicas de espessura superior a 8mm</p></td>      <td rowspan="1" colspan="1"><p>12BK</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 023 -Máquinas-ferramentas que operem por laser, de comando numérico, de potência superior a 12 kW, para corte de chapas metálicas.</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | TEC (%) |
+| --- | --- | --- |
+| 8456.11.11 | Para corte de chapas metálicas de espessura superior a 8mm | 12BK |
+|  | Ex 023 -Máquinas-ferramentas que operem por laser, de comando numérico, de potência superior a 12 kW, para corte de chapas metálicas. | 0 |
 
 **Parágrafo único.** Passam a ser aplicadas as seguintes alíquotas referentes ao supracitado código 8456.11.11 da NCM:
 
@@ -33,7 +36,9 @@ II - 4%, em 31 de dezembro de 2021.
 
 **Art. 2º** Fica revogado o Ex-tarifário abaixo do respectivo ato legal indicado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456.11.11</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Máquinas-ferramentas que operem por laser, de comando numérico, de potência inferior ou igual a 12 kW, para corte de chapas metálicas de espessura superior a 8 mm, mas inferior ou igual a 30 mm.</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 82, de 25 de outubro de 2018</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Descrição | Ato Legal |
+| --- | --- | --- | --- |
+| 8456.11.11 | 001 | Máquinas-ferramentas que operem por laser, de comando numérico, de potência inferior ou igual a 12 kW, para corte de chapas metálicas de espessura superior a 8 mm, mas inferior ou igual a 30 mm. | Resolução nº 82, de 25 de outubro de 2018 |
 
 **Art. 3º** Esta Resolução entrará em vigor em 1º de novembro de 2020.
 

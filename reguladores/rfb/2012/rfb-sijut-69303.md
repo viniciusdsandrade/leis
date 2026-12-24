@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69303/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69303/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69303"
-sha256_texto: "60100731bdbfee0f07ce21dce6854bc703445190431f6652b734da875bc533cc"
+sha256_texto: "1cea99d7b4605ce1b05755d340fb77051a0fd5497f8ccbd88696c55bc0ff4418"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/UBB nº 60, de 14 de dezembro de 2012
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM UBERABA/MG , tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estarem configuradas as hipóteses de exclusão previstas no art. 5º, inciso I, II, VII e XI, combinado com o art. 3º, III, IV e VI da Lei no 9.964, de 10 de abril de 2000 – inobservância das exigências estabelecidas nos incisos I a V do caput do art. 3º da mesma lei; inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive com vencimento após 29 de fevereiro de 2000; prática de qualquer procedimento tendente a subtrair receita da optante, mediante simulação de ato e suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  											<col>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ</p>  												</td>  												<td>  													<p>Nome  													Empresarial</p>  												</td>  												<td>  													<p>Processo</p>  												</td>  												<td>  													<p>Data  													de Efeito</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>18.426.312/0001-27</p>  												</td>  												<td>  													<p>Curso  													Osvaldo Cruz de Uberaba Ltda</p>  												</td>  												<td>  													<p>11239.001455/2009-11</p>  												</td>  												<td>  													<p>01/01/2013</p>  												</td>  											</tr>  										</table>
+| CNPJ | Nome Empresarial | Processo | Data de Efeito |
+| --- | --- | --- | --- |
+| 18.426.312/0001-27 | Curso Osvaldo Cruz de Uberaba Ltda | 11239.001455/2009-11 | 01/01/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

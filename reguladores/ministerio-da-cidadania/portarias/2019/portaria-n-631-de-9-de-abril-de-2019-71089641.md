@@ -41,4 +41,17 @@ OSMAR GASPARINI TERRA
 
 CRONOGRAMA DE ESCALONAMENTO
 
-<table><tr></tr><tr><td><p>Lote</p></td><td><p>Mês de aniversário do beneficiário</p></td><td><p>Mês da emissão da notificação</p></td><td><p>Competência inicial do bloqueio</p></td><td><p>Período de bloqueio</p></td><td><p>Competência inicial da Suspensão</p></td></tr><tr><td><p>1º</p></td><td><p>Janeiro</p></td><td><p>Abril/2019</p></td><td><p>Maio/2019</p></td><td><p>01/06/2019 a 30/06/2019</p></td><td><p>Julho/2019</p></td></tr><tr><td><p>2º</p></td><td><p>Fevereiro</p></td><td><p>Maio/2019</p></td><td><p>Junho/2019</p></td><td><p>01/07/2019 a 30/07/2019</p></td><td><p>Agosto/2019</p></td></tr><tr><td><p>3º</p></td><td><p>Março</p></td><td><p>Junho/2019</p></td><td><p>Julho/2019</p></td><td><p>01/08/2019 a 30/08/2019</p></td><td><p>Setembro/2019</p></td></tr><tr><td><p>4º</p></td><td><p>Abril</p></td><td><p>Julho/2019</p></td><td><p>Agosto/2019</p></td><td><p>01/09/2019 a 30/09/2019</p></td><td><p>Outubro/2019</p></td></tr><tr><td><p>5º</p></td><td><p>Maio</p></td><td><p>Agosto/2019</p></td><td><p>Setembro/2019</p></td><td><p>01/10/2019 a 30/10/2019</p></td><td><p>Novembro/2019</p></td></tr><tr><td><p>6º</p></td><td><p>Junho</p></td><td><p>Setembro/2019</p></td><td><p>Outubro/2019</p></td><td><p>01/11/2019 a 30/11/2019</p></td><td><p>Dezembro/2019</p></td></tr><tr><td><p>7º</p></td><td><p>Julho</p></td><td><p>Outubro/2019</p></td><td><p>Novembro/2019</p></td><td><p>01/12/2019 a 30/12/2019</p></td><td><p>Janeiro/2020</p></td></tr><tr><td><p>8º</p></td><td><p>Agosto</p></td><td><p>Novembro/2019</p></td><td><p>Dezembro/2019</p></td><td><p>01/01/2020 a 30/01/2020</p></td><td><p>Fevereiro/2020</p></td></tr><tr><td><p>9º</p></td><td><p>Setembro</p></td><td><p>Dezembro/2019</p></td><td><p>Janeiro/2020</p></td><td><p>01/02/2020 a 01/03/2020</p></td><td><p>Março/2020</p></td></tr><tr><td><p>10º</p></td><td><p>Outubro</p></td><td><p>Janeiro/2020</p></td><td><p>Fevereiro/2020</p></td><td><p>01/03/2020 a 30/03/2020</p></td><td><p>Abril/2020</p></td></tr><tr><td><p>11º</p></td><td><p>Novembro</p></td><td><p>Fevereiro/2020</p></td><td><p>Março/2020</p></td><td><p>01/04/2020 a 30/04/2020</p></td><td><p>Maio/2020</p></td></tr><tr><td><p>12º</p></td><td><p>Dezembro</p></td><td><p>Março/2020</p></td><td><p>Abril/2020</p></td><td><p>01/05/2020 a 30/05/2020</p></td><td><p>Junho/2020</p></td></tr></table>
+| Lote | Mês de aniversário do beneficiário | Mês da emissão da notificação | Competência inicial do bloqueio | Período de bloqueio | Competência inicial da Suspensão |
+| --- | --- | --- | --- | --- | --- |
+| 1º | Janeiro | Abril/2019 | Maio/2019 | 01/06/2019 a 30/06/2019 | Julho/2019 |
+| 2º | Fevereiro | Maio/2019 | Junho/2019 | 01/07/2019 a 30/07/2019 | Agosto/2019 |
+| 3º | Março | Junho/2019 | Julho/2019 | 01/08/2019 a 30/08/2019 | Setembro/2019 |
+| 4º | Abril | Julho/2019 | Agosto/2019 | 01/09/2019 a 30/09/2019 | Outubro/2019 |
+| 5º | Maio | Agosto/2019 | Setembro/2019 | 01/10/2019 a 30/10/2019 | Novembro/2019 |
+| 6º | Junho | Setembro/2019 | Outubro/2019 | 01/11/2019 a 30/11/2019 | Dezembro/2019 |
+| 7º | Julho | Outubro/2019 | Novembro/2019 | 01/12/2019 a 30/12/2019 | Janeiro/2020 |
+| 8º | Agosto | Novembro/2019 | Dezembro/2019 | 01/01/2020 a 30/01/2020 | Fevereiro/2020 |
+| 9º | Setembro | Dezembro/2019 | Janeiro/2020 | 01/02/2020 a 01/03/2020 | Março/2020 |
+| 10º | Outubro | Janeiro/2020 | Fevereiro/2020 | 01/03/2020 a 30/03/2020 | Abril/2020 |
+| 11º | Novembro | Fevereiro/2020 | Março/2020 | 01/04/2020 a 30/04/2020 | Maio/2020 |
+| 12º | Dezembro | Março/2020 | Abril/2020 | 01/05/2020 a 30/05/2020 | Junho/2020 |

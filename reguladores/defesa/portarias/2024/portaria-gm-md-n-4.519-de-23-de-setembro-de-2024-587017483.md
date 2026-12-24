@@ -25,21 +25,29 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000331/2017-94</p></td>      <td rowspan="1" colspan="1"><p>SIATT Engenharia e Participações</p></td>      <td rowspan="1" colspan="1"><p>23.483.206/0001-15</p></td>      <td rowspan="1" colspan="1"><p>SIATT - Engenharia, Indústria e Comércio LTDA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- |
+| 60314.000331/2017-94 | SIATT Engenharia e Participações | 23.483.206/0001-15 | SIATT - Engenharia, Indústria e Comércio LTDA |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000331/2017-94</p></td>      <td rowspan="1" colspan="1"><p>SIATT Engenharia e Participações</p></td>      <td rowspan="1" colspan="1"><p>23.483.206/0001-15</p></td>      <td rowspan="1" colspan="1"><p>SIATT - Engenharia, Indústria e Comércio S/A</p></td>     </tr>    </tbody>   </table>
+| PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- |
+| 60314.000331/2017-94 | SIATT Engenharia e Participações | 23.483.206/0001-15 | SIATT - Engenharia, Indústria e Comércio S/A |
 
 **Art. 2º** Alterar a Portaria nº 2.029/MD, de 13 de agosto de 2014, publicada no Diário Oficial da União nº 155, de 14 de agosto de 2014, seção 2, página 9, conforme informações constantes nas tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/07/2014</p><p></p></td>      <td rowspan="1" colspan="1"><p>60314.000599/2014-83</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE COMUNICAÇÃO CRIPTOGRAFADA</p></td>      <td rowspan="1" colspan="1"><p>COMUNICAÇÃO SEGURA COM O EMPREGO DA PLATAFOR- MA CRIPTOGRÁFICA SIKUR - MIRABILIS</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | NOMENCLATURA | PED |
+| --- | --- | --- | --- |
+| 30/07/2014 | 60314.000599/2014-83 | SERVIÇO DE COMUNICAÇÃO CRIPTOGRAFADA | COMUNICAÇÃO SEGURA COM O EMPREGO DA PLATAFOR- MA CRIPTOGRÁFICA SIKUR - MIRABILIS |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/07/2014</p><p></p></td>      <td rowspan="1" colspan="1"><p>60314.000599/2014-83</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE COMUNICAÇÃO CRIPTOGRAFADA</p></td>      <td rowspan="1" colspan="1"><p>COMUNICAÇÃO SEGURA COM O EMPREGO DA PLATAFOR- MA CRIPTOGRÁFICA SIKUR</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | NOMENCLATURA | PED |
+| --- | --- | --- | --- |
+| 30/07/2014 | 60314.000599/2014-83 | SERVIÇO DE COMUNICAÇÃO CRIPTOGRAFADA | COMUNICAÇÃO SEGURA COM O EMPREGO DA PLATAFOR- MA CRIPTOGRÁFICA SIKUR |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

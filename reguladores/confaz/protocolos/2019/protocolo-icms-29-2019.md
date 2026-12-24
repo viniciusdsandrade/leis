@@ -29,7 +29,10 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM/SUBITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>64.1</p> </td> <td> <p>8528.7</p> </td> <td> <p>Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens – Televisores de LCD (Display de Cristal Líquido)</p> </td> </tr><tr><td> <p>65.1</p> </td> <td> <p>8528.7</p> </td> <td> <p>Outros aparelhos receptores de televisão não descritos nos itens 64, 64.1 e 65</p> </td> </tr></tbody></table>
+| ITEM/SUBITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 64.1 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens – Televisores de LCD (Display de Cristal Líquido) |
+| 65.1 | 8528.7 | Outros aparelhos receptores de televisão não descritos nos itens 64, 64.1 e 65 |
 
 ”.
 

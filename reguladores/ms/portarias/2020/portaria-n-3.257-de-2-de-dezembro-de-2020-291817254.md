@@ -43,4 +43,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA QUALIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER RESTABELECIDO ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>521930</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>SANTA HELENA DE GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>7710488</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USA</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.315/GM/MS, DE 25 DE MAIO DE 2017</p></td>      <td rowspan="1" colspan="1"><p>116.652,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6843328</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>105.528,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>222.180,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>UF</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>DESCRIÇÃO</td><td>PORTARIA QUALIFICAÇÃO</td><td>VALOR A SER RESTABELECIDO ANUAL (R$)</td></tr>
+<tr><td>521930</td><td>GO</td><td>SANTA HELENA DE GOIÁS</td><td>7710488</td><td>MUNICIPAL</td><td>USA</td><td>PORTARIA Nº 1.315/GM/MS, DE 25 DE MAIO DE 2017</td><td>116.652,00</td></tr>
+<tr><td></td><td></td><td></td><td>6843328</td><td></td><td>USB</td><td></td><td>105.528,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>222.180,00</td></tr>
+</table>

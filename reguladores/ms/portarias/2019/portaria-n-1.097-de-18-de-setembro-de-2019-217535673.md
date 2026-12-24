@@ -35,7 +35,9 @@ RIM: 24.08
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 08 AL 02</p></td></tr><tr><td><p>II - membro: Filipe Amorim Braga, cirurgiã vascular, CRM 3290.</p></td></tr></table>
+I - Nº do SNT 1 01 08 AL 02
+
+II - membro: Filipe Amorim Braga, cirurgiã vascular, CRM 3290.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

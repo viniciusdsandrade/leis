@@ -51,4 +51,11 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS COM ALTERAÇÃO DE MODALIDADE DAS EQUIPES DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>Credenciadas antes da alteração de Modalidade</p></td><td><p>Situação após Portaria de Alteração de Modalidade</p></td></tr><tr><td></td><td></td><td></td><td><p>eCR 1</p></td><td><p>eCR 2</p></td><td><p>eCR 3</p></td><td><p>eCR 1</p></td><td><p>eCR 2</p></td><td><p>eCR 3</p></td></tr><tr><td><p>320520</p></td><td><p>ES</p></td><td><p>VILA VELHA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>410690</p></td><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>0</p></td><td><p>3</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>354980</p></td><td><p>SP</p></td><td><p>SAO JOSE DO RIO PRETO</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>172100</p></td><td><p>TO</p></td><td><p>PALMAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td><td><p>5</p></td><td><p>1</p></td><td><p>3</p></td><td><p>1</p></td><td><p>3</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | Credenciadas antes da alteração de Modalidade | Situação após Portaria de Alteração de Modalidade |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | eCR 1 | eCR 2 | eCR 3 | eCR 1 | eCR 2 | eCR 3 |
+| 320520 | ES | VILA VELHA | 1 | 0 | 0 | 0 | 0 | 1 |
+| 410690 | PR | CURITIBA | 0 | 3 | 1 | 3 | 0 | 1 |
+| 354980 | SP | SAO JOSE DO RIO PRETO | 0 | 2 | 0 | 0 | 1 | 1 |
+| 172100 | TO | PALMAS | 1 | 0 | 0 | 0 | 0 | 1 |
+| TOTAL | 1 | 5 | 1 | 3 | 1 | 3 |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53256/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53256/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53256"
-sha256_texto: "afd8eb11f427c5d0a60075b4f03ec219d0b0768fcf4815aaf44f32f7c8842d35"
+sha256_texto: "6d183b80e02bbe85737819020d955d1db2463641d21479d546b9a883e6d61e7b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 121, de 10 de junho de 2014
@@ -25,7 +25,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.470/2014, em virtude de encontrarem-se omissas de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>10880.720694/2012-32</p>  			</td>  			<td>  				<p>03.562.532/0001-00</p>  			</td>  			<td>  				<p>FLAMENGO  				LICENCIAMENTOS S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10880.720694/2012-32</p>  			</td>  			<td>  				<p>03.559.296/0001-73</p>  			</td>  			<td>  				<p>ISL  				DO BRASIL S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11707.721131/2013-16</p>  			</td>  			<td>  				<p>29.770.633/0001-60</p>  			</td>  			<td>  				<p>HEXCO  				EXPORTADORA LTDA.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.723309/2014-13</p>  			</td>  			<td>  				<p>06.218.668/0001-96</p>  			</td>  			<td>  				<p>DEMARLON  				COMÉRCIO E TRANSPORTE LTDA.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.723319/2014-41</p>  			</td>  			<td>  				<p>03.313.875/0001-31</p>  			</td>  			<td>  				<p>TERA  				BYTE RIO INFORMÁTICA LTDA.</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10880.720694/2012-32 | 03.562.532/0001-00 | FLAMENGO LICENCIAMENTOS S.A. |
+| 10880.720694/2012-32 | 03.559.296/0001-73 | ISL DO BRASIL S.A. |
+| 11707.721131/2013-16 | 29.770.633/0001-60 | HEXCO EXPORTADORA LTDA. |
+| 12448.723309/2014-13 | 06.218.668/0001-96 | DEMARLON COMÉRCIO E TRANSPORTE LTDA. |
+| 12448.723319/2014-41 | 03.313.875/0001-31 | TERA BYTE RIO INFORMÁTICA LTDA. |
 
 **Art.2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

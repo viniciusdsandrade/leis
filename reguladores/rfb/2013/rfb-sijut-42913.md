@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42913/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42913/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42913"
-sha256_texto: "d547717dc16b1107e7c43cfb352eb6f2a9a73ac63dfdcda1cefa164c6cb31ecd"
+sha256_texto: "8276873657ece58978b2cc30ae255f9f3eda17d7c0aee0b9bfbcd36fd65b0c01"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 62, de 10 de junho de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS, no uso das atribuições que 
 
 Artigo único. Fica autorizado o fornecimento de 9.840 (nove mil, oitocentos e quarenta ) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Característica </p>    </td>    <td>    <p>Quantidade de Caixas </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>JOHNNIE WALKER BLACK</p>    </td>    <td>    <p>Uísque 12 anos; 12x1000ML</p>    </td>    <td>    <p>820</p>    </td>    <td>    <p>9.840</p>    </td>   </tr>   <tr>    <td>    <p>TOTAL </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>9.840</p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| JOHNNIE WALKER BLACK | Uísque 12 anos; 12x1000ML | 820 | 9.840 |
+| TOTAL | - | - | 9.840 |
 
 LEONARDO BARBOSA FROTA

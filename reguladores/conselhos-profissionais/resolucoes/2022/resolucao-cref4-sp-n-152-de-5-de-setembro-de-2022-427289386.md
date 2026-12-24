@@ -151,22 +151,32 @@ NELSON LEME DA SILVA JUNIOR
 
 DOS VALORES DA DIÁRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Função</strong></p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro, Delegados, Representantes</p></td>      <td rowspan="1" colspan="1"><p>R$ 920,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados</p></td>      <td rowspan="1" colspan="1"><p>R$ 410,00</p></td>     </tr>    </tbody>   </table>
+| **Função** | Valor |
+| --- | --- |
+| Conselheiro, Delegados, Representantes | R$ 920,00 |
+| Empregados | R$ 410,00 |
 
 TABELA II
 
 DOS VALORES DO AUXÍLIO REPRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro, Delegados, Representantes</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados</p></td>      <td rowspan="1" colspan="1"><p>R$ 230,00</p></td>     </tr>    </tbody>   </table>
+| Função | Valor |
+| --- | --- |
+| Conselheiro, Delegados, Representantes | R$ 460,00 |
+| Empregados | R$ 230,00 |
 
 TABELA III
 
 DOS VALORES DA VERBA DE REPRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação de forma presencial</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação de forma virtual</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>     </tr>    </tbody>   </table>
+| Forma | Valor |
+| --- | --- |
+| Representação de forma presencial | R$ 1.500,00 |
+| Representação de forma virtual | R$ 460,00 |
 
 TABELA IV
 
 DOS VALORES DA GRATIFICAÇÃO POR PRESENÇA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reuniões Deliberativas do Plenário e Diretoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>     </tr>    </tbody>   </table>
+| Reuniões Deliberativas do Plenário e Diretoria | R$ 460,00 |
+| --- | --- |

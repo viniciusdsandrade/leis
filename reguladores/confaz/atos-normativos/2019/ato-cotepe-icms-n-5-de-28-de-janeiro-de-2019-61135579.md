@@ -27,7 +27,10 @@ Considerando a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO</p><p>ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>6</p></td><td><p>MS</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>07.903.169/0001-09</p></td><td><p>28.338.917-6</p></td><td><p>Adecoagro Vale do Ivinhema S.A</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO<br>ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 6 | MS | SIM | SIM | 07.903.169/0001-09 | 28.338.917-6 | Adecoagro Vale do Ivinhema S.A |
 
 "
 

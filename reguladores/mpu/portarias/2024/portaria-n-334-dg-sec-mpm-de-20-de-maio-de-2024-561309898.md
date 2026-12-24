@@ -21,6 +21,14 @@ O DIRETOR-GERAL DA SECRETARIA DO MINISTÉRIO PÚBLICO MILITAR, no uso das atribu
 
 Modificar a estrutura organizacional do Ministério Público Militar definida na Portaria nº 07/PGJM, de 20 de janeiro de 2022, a partir da data de publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>SITUAÇÃO ANTERIOR</p></td>      <td rowspan="1" colspan="3"><p>SITUAÇÃO ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/ Função</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓD</p></td>      <td rowspan="1" colspan="1"><p>Cargo/ Função</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ministério Público Militar</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ministério Público Militar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Procuradoria de Justiça Militar no Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Procuradoria de Justiça Militar no Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo Nível II</p></td>      <td rowspan="1" colspan="1"><p>FC-2</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>Assistente Administrativo Nível II</p></td>      <td rowspan="1" colspan="1"><p>FC-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>Assistente de Procuradoria Nível II</p></td>      <td rowspan="1" colspan="1"><p>FC-2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente de Procuradoria Nível II</p></td>      <td rowspan="1" colspan="1"><p>FC-2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">SITUAÇÃO ANTERIOR</td><td colspan="3">SITUAÇÃO ATUAL</td></tr>
+<tr><td>Cargo/ Função</td><td>DENOMINAÇÃO</td><td>CÓD</td><td>Cargo/ Função</td><td>DENOMINAÇÃO</td><td>CÓD</td></tr>
+<tr><td></td><td>Ministério Público Militar</td><td></td><td></td><td>Ministério Público Militar</td><td></td></tr>
+<tr><td></td><td>Procuradoria de Justiça Militar no Rio de Janeiro</td><td></td><td></td><td>Procuradoria de Justiça Militar no Rio de Janeiro</td><td></td></tr>
+<tr><td>1</td><td>Assistente Administrativo Nível II</td><td>FC-2</td><td>0</td><td>Assistente Administrativo Nível II</td><td>FC-2</td></tr>
+<tr><td>0</td><td>Assistente de Procuradoria Nível II</td><td>FC-2</td><td>1</td><td>Assistente de Procuradoria Nível II</td><td>FC-2</td></tr>
+</table>
 
 ANTÔNIO CARLOS ALVES COUTINHO

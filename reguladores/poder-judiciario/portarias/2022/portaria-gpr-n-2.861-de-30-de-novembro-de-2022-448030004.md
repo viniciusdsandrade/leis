@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar os Cargos em Comissão abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino CJ/FC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6342</p></td>      <td rowspan="1" colspan="1"><p>CJ-02, Coordenador da Coordenadoria de Segurança-CORSEG</p></td>      <td rowspan="1" colspan="1"><p>CJ-02, Coordenador da Coordenadoria de Investigações Preliminares e Apuração de Fraudes Virtuais- COINV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6984</p></td>      <td rowspan="1" colspan="1"><p>CJ-02, Coordenador da Coordenadoria de Investigações Preliminares e Apuração de Fraudes Virtuais- COINV</p></td>      <td rowspan="1" colspan="1"><p>CJ-02, Coordenador da Coordenadoria de Segurança-CORSEG</p></td>     </tr>    </tbody>   </table>
+| item | código CJ/FC | nível, descrição e origem CJ/FC | nível, descrição e destino CJ/FC |
+| --- | --- | --- | --- |
+| 1 | 6342 | CJ-02, Coordenador da Coordenadoria de Segurança-CORSEG | CJ-02, Coordenador da Coordenadoria de Investigações Preliminares e Apuração de Fraudes Virtuais- COINV |
+| 2 | 6984 | CJ-02, Coordenador da Coordenadoria de Investigações Preliminares e Apuração de Fraudes Virtuais- COINV | CJ-02, Coordenador da Coordenadoria de Segurança-CORSEG |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

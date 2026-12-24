@@ -33,8 +33,88 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2038</p></td><td><p>Democracia e Aperfeiçoamento da Gestão Pública</p></td><td><p>2.940.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.940.000</p></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7 0001</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.940.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>2.940.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.940.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.940.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2078</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade</p></td><td><p>1.300.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.300.000</p></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.300.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>307</p></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>307</p></td><td><p>300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.300.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.300.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2019</p></td><td><p>Inclusão social por meio do Bolsa Família, do Cadastro Único e da articulação de políticas sociais</p></td><td><p>17.134.013</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 244</p></td><td><p>2019 8442</p></td><td><p>Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.134.013</p></td></tr><tr><td><p>08 244</p></td><td><p>2019 8442 0020</p></td><td><p>Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004) - Na Região Nordeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.134.013</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>350</p></td><td><p>17.134.013</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>17.134.013</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>17.134.013</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2038 | Democracia e Aperfeiçoamento da Gestão Pública | 2.940.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 121 | 2038 20U7 | Censos Demográfico, Agropecuário e Geográfico |  |  |  |  |  |  | 2.940.000 |
+| 04 121 | 2038 20U7 0001 | Censos Demográfico, Agropecuário e Geográfico - Nacional |  |  |  |  |  |  | 2.940.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 2.940.000 |
+| TOTAL - FISCAL | 2.940.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.940.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2078 | Conservação e Uso Sustentável da Biodiversidade | 1.300.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 2078 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 1.300.000 |
+| 18 541 | 2078 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 1.300.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 307 | 1.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 307 | 300.000 |
+| TOTAL - FISCAL | 1.300.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.300.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2019 | Inclusão social por meio do Bolsa Família, do Cadastro Único e da articulação de políticas sociais | 17.134.013 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 244 | 2019 8442 | Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004) |  |  |  |  |  |  | 17.134.013 |
+| 08 244 | 2019 8442 0020 | Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004) - Na Região Nordeste |  |  |  |  |  |  | 17.134.013 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 350 | 17.134.013 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 17.134.013 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 17.134.013 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2038</p></td><td><p>Democracia e Aperfeiçoamento da Gestão Pública</p></td><td><p>2.940.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.940.000</p></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7 0001</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.940.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.940.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.940.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.940.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2078</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade</p></td><td><p>1.300.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.300.000</p></td></tr><tr><td><p>18 541</p></td><td><p>2078 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.300.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.300.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.300.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2019</p></td><td><p>Inclusão social por meio do Bolsa Família, do Cadastro Único e da articulação de políticas sociais</p></td><td><p>17.134.013</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 244</p></td><td><p>2019 8442</p></td><td><p>Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.134.013</p></td></tr><tr><td><p>08 244</p></td><td><p>2019 8442 0020</p></td><td><p>Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004) - Na Região Nordeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.134.013</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>318</p></td><td><p>17.134.013</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>17.134.013</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>17.134.013</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2038 | Democracia e Aperfeiçoamento da Gestão Pública | 2.940.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 121 | 2038 20U7 | Censos Demográfico, Agropecuário e Geográfico |  |  |  |  |  |  | 2.940.000 |
+| 04 121 | 2038 20U7 0001 | Censos Demográfico, Agropecuário e Geográfico - Nacional |  |  |  |  |  |  | 2.940.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 2.940.000 |
+| TOTAL - FISCAL | 2.940.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.940.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2078 | Conservação e Uso Sustentável da Biodiversidade | 1.300.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 2078 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 1.300.000 |
+| 18 541 | 2078 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 1.300.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 300.000 |
+| TOTAL - FISCAL | 1.300.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.300.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2019 | Inclusão social por meio do Bolsa Família, do Cadastro Único e da articulação de políticas sociais | 17.134.013 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 244 | 2019 8442 | Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004) |  |  |  |  |  |  | 17.134.013 |
+| 08 244 | 2019 8442 0020 | Transferência de Renda Diretamente às Famílias em Condição de Pobreza e Extrema Pobreza (Lei nº 10.836, de 2004) - Na Região Nordeste |  |  |  |  |  |  | 17.134.013 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 318 | 17.134.013 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 17.134.013 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 17.134.013 |  |  |  |  |  |  |  |  |

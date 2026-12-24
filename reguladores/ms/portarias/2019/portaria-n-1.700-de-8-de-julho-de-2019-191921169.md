@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Valor de Qualificação Anual</p></td></tr><tr><td><p>GO</p></td><td><p>Pontalina</p></td><td><p>521770</p></td><td><p>6556825</p></td><td><p>USB</p></td><td><p>25000.034548/2017-31</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>99044</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código de incentivo | Proposta | Valor de Qualificação Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Pontalina | 521770 | 6556825 | USB | 25000.034548/2017-31 | Municipal | 82.51 | 99044 | R$ 105.528,00 |

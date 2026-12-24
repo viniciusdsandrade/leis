@@ -21,11 +21,20 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 16.316,00 (dezesseis mil trezentos e dezesseis reais )para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>9.716,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.008</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE LIMP, CONS. E JARDINAGEM</p></td>      <td rowspan="1" colspan="1"><p>4.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.021</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE APOIO ADM OPERACIONAL</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>TAXA SOBRE SERV BANCÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>16.316,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA | 9.716,00 |
+| 6.3.1.3.02.01.008 | SERV. DE LIMP, CONS. E JARDINAGEM | 4.900,00 |
+| 6.3.1.3.02.01.021 | SERV. DE APOIO ADM OPERACIONAL | 1.000,00 |
+| 6.3.1.4.01.02.001 | TAXA SOBRE SERV BANCÁRIOS | 700,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 16.316,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MAQ E EQUIP</p></td>      <td rowspan="1" colspan="1"><p>16.316,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>16.316,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MAQ E EQUIP | 16.316,00 |
+|  | TOTAL ANULAÇÃO | 16.316,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

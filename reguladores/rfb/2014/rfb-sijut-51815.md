@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51815/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51815/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51815"
-sha256_texto: "73492be0305cd8661ad3b6d17fe1aba8b1f58870f35a8b3d733ac47c210eec53"
+sha256_texto: "e2f3fea941536f704dbcb57de77ed1f20d3b58ce6b9b9bcc093c10c66ac0eac7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 8, de 11 de abril de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PONTA GROSSA – PR, no uso das atrib
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da inscrição abaixo identificada, tendo em vista a anulação por vício da inscrição, apurada no respectivo processo administrativo fiscal:
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CONTRIBUINTE</p>  							</td>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>F  								J DE FREITAS CALÇADOS – EPP</p>  							</td>  							<td>  								<p>17.543.550/0001-50</p>  							</td>  							<td>  								<p>13932.720039/2014-81</p>  							</td>  						</tr>  					</table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| F J DE FREITAS CALÇADOS – EPP | 17.543.550/0001-50 | 13932.720039/2014-81 |
 
 GUSTAVO LUIS HORN

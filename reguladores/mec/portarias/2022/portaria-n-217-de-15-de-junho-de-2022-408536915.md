@@ -21,7 +21,10 @@ O REITOR DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍBA - UFDPar, nomeado pela Po
 
 Art. 1ºHomologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Pedagogia, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>KRICIA DE SOUSA SILVA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada e classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DALVA DE ARAUJO MENEZES</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome do Candidato | Resultado |
+| --- | --- | --- |
+| 1º | KRICIA DE SOUSA SILVA | Aprovada e classificada |
+| 2º | DALVA DE ARAUJO MENEZES | Aprovada |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

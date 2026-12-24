@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade Federal do Piauí – UPI
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOLUÇÕES EVANDRO INFORMÁTICA LTDA</p> </td> <td> <p>05.255.471/0001-64</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UPI0012017, nome: SEIFISCA, versão: 1.20e, código MD5: C2EC63FFBFA202A37574AA30A1C415E4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOLUÇÕES EVANDRO INFORMÁTICA LTDA | 05.255.471/0001-64 | Laudo de Análise Funcional PAF-ECF número: UPI0012017, nome: SEIFISCA, versão: 1.20e, código MD5: C2EC63FFBFA202A37574AA30A1C415E4 |
 
 2\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CONFIGURE SOFTWARE LTDA - ME</p> </td> <td> <p>05.247.211/0001-47</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0062017, nome: PARCEIRO PDV, versão: 6.0.0.0, código MD5: 511E2003FEC4FE108487BF0FFE3559EE</p> <p> PDV_COM</p> </td> </tr><tr><td> <p>SISTECH INFORMATICA COMERCIO E SERVICOS LTDA – ME</p> </td> <td> <p>69.715.357/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0052017, nome: PDV SISTECH, versão: 8.0.0.6, código MD5: 48a960478ed0c2481c35761894e7fc16</p> <p> PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CONFIGURE SOFTWARE LTDA - ME | 05.247.211/0001-47 | Laudo de Análise Funcional PAF-ECF número: FVC0062017, nome: PARCEIRO PDV, versão: 6.0.0.0, código MD5: 511E2003FEC4FE108487BF0FFE3559EE<br>PDV\_COM |
+| SISTECH INFORMATICA COMERCIO E SERVICOS LTDA – ME | 69.715.357/0001-52 | Laudo de Análise Funcional PAF-ECF número: FVC0052017, nome: PDV SISTECH, versão: 8.0.0.6, código MD5: 48a960478ed0c2481c35761894e7fc16<br>PDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

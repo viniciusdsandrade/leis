@@ -41,7 +41,12 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.2 Por programas da área de Habitação Popular, exceto Pró-Moradia, e Pró-Cotista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>40.400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>21.700.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>4.500.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 40.400.000 |
+| Carta de Crédito Individual | 21.700.000 |
+| Carta de Crédito Associativo | 300.000 |
+| Pró-Cotista | 4.500.000 |
 
 " (NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68057/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68057/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68057"
-sha256_texto: "f19854be88e097d01f08ca083fa18b7e63a90b2d8a86becf167a05690246235d"
+sha256_texto: "a35c09b0fd2dd8e830ffd57005a73579b013861a6e8b6e309e5f0059989cc5dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 434, de 22 de setembro de 2015
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso das atribui�
 
 **Art. 1º** - A ANULAÇÃO da inscrição, abaixo especificada, no Cadastro Pessoa Física, por motivo de vício documental:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10010.002798/0915-11</p>  		</td>  		<td>  			<p>PABLO  			NUNES DE CARVALHO</p>  		</td>  		<td>  			<p>060.967.077-85</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | TITULAR | CPF |
+| --- | --- | --- |
+| 10010.002798/0915-11 | PABLO NUNES DE CARVALHO | 060.967.077-85 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entra em vigor na data de sua publicação.
 

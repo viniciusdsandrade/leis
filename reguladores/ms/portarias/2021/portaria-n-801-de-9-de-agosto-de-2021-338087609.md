@@ -37,4 +37,14 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>4.252.732,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250400</p></td>      <td rowspan="1" colspan="1"><p>CAMPINA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>546.313,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.524.110,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>251370</p></td>      <td rowspan="1" colspan="1"><p>SANTA RITA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>89.192,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>251230</p></td>      <td rowspan="1" colspan="1"><p>PRINCESA ISABEL</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>199.800,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>251390</p></td>      <td rowspan="1" colspan="1"><p>SÃO BENTO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>80.040,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>6.692.189,82</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>VALOR<br>(R$)</td></tr>
+<tr><td>PB</td><td>250000</td><td>GESTÃO ESTADUAL</td><td>ESTADUAL</td><td>4.252.732,03</td></tr>
+<tr><td>PB</td><td>250400</td><td>CAMPINA GRANDE</td><td>MUNICIPAL</td><td>546.313,86</td></tr>
+<tr><td>PB</td><td>250750</td><td>JOÃO PESSOA</td><td>MUNICIPAL</td><td>1.524.110,31</td></tr>
+<tr><td>PB</td><td>251370</td><td>SANTA RITA</td><td>MUNICIPAL</td><td>89.192,66</td></tr>
+<tr><td>PB</td><td>251230</td><td>PRINCESA ISABEL</td><td>MUNICIPAL</td><td>199.800,05</td></tr>
+<tr><td>PB</td><td>251390</td><td>SÃO BENTO</td><td>MUNICIPAL</td><td>80.040,91</td></tr>
+<tr><td colspan="4">TOTAL (R$)</td><td>6.692.189,82</td></tr>
+</table>

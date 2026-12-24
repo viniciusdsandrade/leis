@@ -365,7 +365,11 @@ f) Na Seção IX - "EXAMES MÉDICO E PSICOFÍSICO AFETOS AOS PRÁTICOS":
 
 6) Caberá a cada Prático apresentar ao CP/DL/AG com jurisdição sobre a ZP, conforme previsto no item 0228 e na periodicidade na tabela abaixo, o respectivo Laudo de Avaliação Médica e Psicofísica, contado a partir da data lançada pelo médico (ou JRS) no último Laudo de Avaliação Médica e Psicofísica apresentado. O Prático não poderá concorrer à Escala de Rodízio Única de Serviço de Prático quando deixar de apresentar o respectivo Laudo de Avaliação Médica e Psicofísica, devendo comunicar o fato, imediatamente, à CP/DL/AG e ao dirigente da respectiva Entidade de Praticagem, se for o caso.
 
-<table><tr></tr><tr><td><p>IDADE</p></td><td><p>PERIODICIDADE</p></td></tr><tr><td><p>ATÉ 50 ANOS</p></td><td><p>TRIENAL</p></td></tr><tr><td><p>DE 51 A 70 ANOS</p></td><td><p>BIANUAL</p></td></tr><tr><td><p>MAIS DE 70 ANOS</p></td><td><p>ANUAL</p></td></tr></table>
+| IDADE | PERIODICIDADE |
+| --- | --- |
+| ATÉ 50 ANOS | TRIENAL |
+| DE 51 A 70 ANOS | BIANUAL |
+| MAIS DE 70 ANOS | ANUAL |
 
 1.2 Na alínea e) "Procedimentos":|
 

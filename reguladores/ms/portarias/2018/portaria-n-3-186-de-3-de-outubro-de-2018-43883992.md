@@ -61,4 +61,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>PROGRAMA ORÇAMENTÁRIO</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>ITAPEMA</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE ITAPEMA</p> 			</td> 			<td> 			<p>11148262000118001</p> 			</td> 			<td> 			<p>2.200.000,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10302201585350001</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>1 PROPOSTA(S)</p> 			</td> 			<td> 			<p>2.200.000,00</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>PROGRAMA ORÇAMENTÁRIO</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>SC</td><td>ITAPEMA</td><td>FUNDO MUNICIPAL DE SAUDE DE ITAPEMA</td><td>11148262000118001</td><td>2.200.000,00</td><td>0000</td><td>10302201585350001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTA(S)</td><td>2.200.000,00</td><td></td><td></td></tr>
+</table>

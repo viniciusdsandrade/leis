@@ -29,7 +29,8 @@ CONSIDERANDO que a empresa abaixo relacionada recebeu manifestação favorável 
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>3</p></td><td><p>EMPRESA: CNH INDUSTRIAL BRASIL LTDA.</p><p>CNPJ: 01.844.555/0005-06 IE: 672.717417.01-54</p><p>END: ROD. MG-238, S/N, KM 73,5 - BAIRRO: Distrito Industrial Norte</p><p>Sete Lagoas - MG, CEP: 35.701-970</p></td></tr></table>
+| 3 | EMPRESA: CNH INDUSTRIAL BRASIL LTDA.<br>CNPJ: 01.844.555/0005-06 IE: 672.717417.01-54<br>END: ROD. MG-238, S/N, KM 73,5 - BAIRRO: Distrito Industrial Norte<br>Sete Lagoas - MG, CEP: 35.701-970 |
+| --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45840/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45840/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45840"
-sha256_texto: "c373af04c56ae17051cc1b3f57f5e9ea6bc781ca6c64dc2808297694807600cc"
+sha256_texto: "69035f03495299181b71d64d53955c6629c8a6747b5162c2d2ed7ab3bac0668e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 217, de 28 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p> Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>FD ADMINISTRADORA BENS PRÓPRIOS LTDA.</p>    </td>    <td>    <p>11.562.318/0001-82</p>    </td>    <td>    <p>19515.720992/2013-46</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FD ADMINISTRADORA BENS PRÓPRIOS LTDA. | 11.562.318/0001-82 | 19515.720992/2013-46 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 34, de 27 de maio de 2013, publicado no DOU nº 103, de 31 de maio de 2013, págs. 110 e 111, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

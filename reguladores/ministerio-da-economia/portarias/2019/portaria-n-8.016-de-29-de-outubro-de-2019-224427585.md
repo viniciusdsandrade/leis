@@ -31,8 +31,34 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0909 00LI</p></td><td><p>Compensação ao Fundo do Regime Geral de Previdência Social - FRGPS (Lei nº 12.546, de 2011)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 00LI 0001</p></td><td><p>Compensação ao Fundo do Regime Geral de Previdência Social - FRGPS (Lei nº 12.546, de 2011) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>91</p></td><td><p>0</p></td><td><p>144</p></td><td><p>511.135.360</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>511.135.360</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>511.135.360</p></td></tr></table>
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 511.135.360 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 00LI | Compensação ao Fundo do Regime Geral de Previdência Social - FRGPS (Lei nº 12.546, de 2011) |  |  |  |  |  |  | 511.135.360 |
+| 28 846 | 0909 00LI 0001 | Compensação ao Fundo do Regime Geral de Previdência Social - FRGPS (Lei nº 12.546, de 2011) - Nacional |  |  |  |  |  |  | 511.135.360 |
+|  |  |  | F | 3 | 1 | 91 | 0 | 144 | 511.135.360 |
+| TOTAL - FISCAL | 511.135.360 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 511.135.360 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82</p></td><td><p>Benefícios Previdenciários Rurais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82 0001</p></td><td><p>Benefícios Previdenciários Rurais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>511.135.360</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>511.135.360</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>511.135.360</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2061 | Previdência Social | 511.135.360 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E82 | Benefícios Previdenciários Rurais |  |  |  |  |  |  | 511.135.360 |
+| 09 271 | 2061 0E82 0001 | Benefícios Previdenciários Rurais - Nacional |  |  |  |  |  |  | 511.135.360 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 144 | 511.135.360 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 511.135.360 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 511.135.360 |  |  |  |  |  |  |  |  |

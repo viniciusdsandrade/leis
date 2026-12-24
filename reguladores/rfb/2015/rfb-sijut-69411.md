@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69411"
-sha256_texto: "a69b4dd823bb8fb7be2050fab1424c433d4e4ab1d2ce42b444f9b1671c9c7e8b"
+sha256_texto: "65cf045f1be2a3fcf706ffb4d8af119711db7c776a2e79ecb038d6b1f45ec6ab"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 110, de 10 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto Novas Fronteiras - São José  								+ Palhoça</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>N<del>º</del>  								da Portaria de Autorização do Projeto: Portaria  								n<del>º</del> 1.829, de 28 de abril de 2015, do  								Departamento de Indústria, Ciência e Tecnologia  								do Ministério das Comunicações,  								publicada no DOU de 30 de abril de 2015, seção  								1, págs. 114 e 115.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - São José + Palhoça
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 1.829, de 28 de abril de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 30 de abril de 2015, seção 1, págs. 114 e 115.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

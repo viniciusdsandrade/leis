@@ -25,11 +25,17 @@ Art. 1oNa Lista de Exceções à Tarifa Externa Comum, de que trata o Anexo II d
 
 I - fica incluído o código 3206.11.10 da Nomenclatura Comum do Mercosul, por 12 meses, conforme descrições, alíquotas e quotas a seguir discriminadas:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA (%)</p></td><td><p>QUOTA</p></td></tr><tr><td><p>3206.11.10</p></td><td><p>Pigmentos tipo rutilo</p></td><td><p>6%</p></td><td><p>100.000 toneladas</p></td></tr><tr><td></td><td><p>Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1</p></td><td><p>2%</p></td><td><p>9.672 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) | QUOTA |
+| --- | --- | --- | --- |
+| 3206.11.10 | Pigmentos tipo rutilo | 6% | 100.000 toneladas |
+|  | Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1 | 2% | 9.672 toneladas |
 
 II - fica incluído o código 8456.11.11 da Nomenclatura Comum do Mercosul com alíquota do Imposto de Importação de quatorze por cento, conforme descrição do Ex-Tarifário a seguir discriminada:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>8456.11.11</p></td><td><p>Para corte de chapas metálicas de espessura superior a 8mm</p></td></tr><tr><td></td><td><p>Ex 001 - Máquinas-ferramentas que operem por laser, de comando numérico, de potência inferior ou igual a 12 kW, para corte de chapas metálicas de espessura superior a 8 mm, mas inferior ou igual a 30 mm</p></td></tr></table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 8456.11.11 | Para corte de chapas metálicas de espessura superior a 8mm |
+|  | Ex 001 - Máquinas-ferramentas que operem por laser, de comando numérico, de potência inferior ou igual a 12 kW, para corte de chapas metálicas de espessura superior a 8 mm, mas inferior ou igual a 30 mm |
 
 Art. 2oA Secretaria de Comércio Exterior do Ministério da Indústria, Comércio Exterior e Serviços editará norma complementar visando a estabelecer os critérios de alocação da quota mencionada no art. 1o.
 

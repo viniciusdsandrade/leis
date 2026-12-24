@@ -27,6 +27,8 @@ I - Constatada “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NCR Brasil Ltda</p> <p>Av. Jornalista Roberto Marinho, 85, 4° Andar, Conjunto 41-A, Cidade Monções</p> <p>São Paulo/SP</p> <p>CEP: 04.576-010</p> </td> <td> <p>33.033.440/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0032021</p> <p>Nome: NCR Aloha Fiscal Manager</p> <p>Versão: 21</p> <p>Código MD5: F1424CD2B2763F8121C0FD18E1A85579</p> <p>Data do término da análise: 29/09/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NCR Brasil Ltda<br>Av. Jornalista Roberto Marinho, 85, 4° Andar, Conjunto 41-A, Cidade Monções<br>São Paulo/SP<br>CEP: 04.576-010 | 33.033.440/0001-02 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0032021<br>Nome: NCR Aloha Fiscal Manager<br>Versão: 21<br>Código MD5: F1424CD2B2763F8121C0FD18E1A85579<br>Data do término da análise: 29/09/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

@@ -27,11 +27,19 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 17.708</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2092611</p></td><td><p>Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.02 UCINCO</p></td><td><p></p></td><td><p>08</p></td></tr><tr><td><p></p></td><td><p>Total Geral do Impacto Financeiro</p></td><td><p>420.480,00</p></td></tr></table>
+| Proposta SAIPS: 17.708 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2092611 | Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP |  |
+| Leito: 28.02 UCINCO |  | 08 |
+|  | Total Geral do Impacto Financeiro | 420.480,00 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Canguru- UCINCa, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 17.661</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2092611</p></td><td><p>Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.03 UCINCa</p></td><td><p></p></td><td><p>04</p></td></tr><tr><td><p></p></td><td><p>Total Geral do Impacto Financeiro</p></td><td><p>197.100,00</p></td></tr></table>
+| Proposta SAIPS: 17.661 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2092611 | Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP |  |
+| Leito: 28.03 UCINCa |  | 04 |
+|  | Total Geral do Impacto Financeiro | 197.100,00 |
 
 **Art. 3º** Fica determinada que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS - Título IV, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

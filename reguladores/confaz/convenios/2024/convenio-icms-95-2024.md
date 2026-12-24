@@ -31,7 +31,16 @@ I – os itens 3.0, 3.1, 5.0, 5.1, 5.2, 5.3, 5.4 e 5.5 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>03.003.00</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>3.1</p> </td> <td> <p>03.003.01</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>03.005.00</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável</p> </td> </tr><tr><td> <p>5.1</p> </td> <td> <p>03.005.01</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável</p> </td> </tr><tr><td> <p>5.2</p> </td> <td> <p>03.005.02</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável</p> </td> </tr><tr><td> <p>5.3</p> </td> <td> <p>03.005.03</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável</p> </td> </tr><tr><td> <p>5.4</p> </td> <td> <p>03.005.04</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis</p> </td> </tr><tr><td> <p>5.5</p> </td> <td> <p>03.005.05</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 3.0 | 03.003.00 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável |
+| 3.1 | 03.003.01 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável |
+| 5.0 | 03.005.00 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável |
+| 5.1 | 03.005.01 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável |
+| 5.2 | 03.005.02 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável |
+| 5.3 | 03.005.03 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável |
+| 5.4 | 03.005.04 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis |
+| 5.5 | 03.005.05 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis |
 
 ”;
 
@@ -39,7 +48,10 @@ II – os itens 4.0 e 109.0 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>17.004.00</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00</p> </td> </tr><tr><td> <p>109.0</p> </td> <td> <p>17.109.00</p> </td> <td> <p>1806.90.00<br> 1901.90.90<br> 2101.11.90<br> 2101.12.00</p> </td> <td> <p>Preparações em pó para cappuccino e similares, em embalagens de conteúdo inferior ou igual a 500 g</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 4.0 | 17.004.00 | 1806.90.00 | Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00 |
+| 109.0 | 17.109.00 | 1806.90.00<br>1901.90.90<br>2101.11.90<br>2101.12.00 | Preparações em pó para cappuccino e similares, em embalagens de conteúdo inferior ou igual a 500 g |
 
 ”;
 
@@ -49,7 +61,16 @@ a) os itens 3.0, 5.0, 28, 29, 30, 31, 32 e 33 em “BEBIDAS NÃO ALCOÓLICAS CON
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>03.003.00</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>03.005.00</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>03.003.01</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>03.005.01</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>03.005.02</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>03.005.03</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>03.005.04</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>03.005.05</p> </td> <td> <p>2201.10.00<br> 2201.90.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 3.0 | 03.003.00 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável |
+| 5.0 | 03.005.00 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável |
+| 28 | 03.003.01 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável |
+| 29 | 03.005.01 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável |
+| 30 | 03.005.02 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável |
+| 31 | 03.005.03 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável |
+| 32 | 03.005.04 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis |
+| 33 | 03.005.05 | 2201.10.00<br>2201.90.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis |
 
 ”;
 
@@ -57,7 +78,9 @@ b) o item 4 em “CHOCOLATES CONSTANTES DO ANEXO XVII”:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>17.004.00</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 4 | 17.004.00 | 1806.90.00 | Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00 |
 
 ”.
 

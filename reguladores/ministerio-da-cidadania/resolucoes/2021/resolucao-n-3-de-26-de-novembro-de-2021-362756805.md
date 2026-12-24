@@ -23,7 +23,10 @@ O SECRETÁRIO NACIONAL DE INCLUSÃO SOCIAL E PRODUTIVA, no uso das atribuições
 
 **Art. 1º** Homologar as solicitações de adesão à Rede Brasileira de Bancos de Alimentos listadas abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>OG</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>REDE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>ATIBAIA</p></td>      <td rowspan="1" colspan="1"><p>PÚBLICO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>45.279.635/0001-08</p></td>      <td rowspan="1" colspan="1"><p> 71000.048926/2020-86 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>RIO BRANCO</p></td>      <td rowspan="1" colspan="1"><p>PÚBLICO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>04.034.583/0004-75</p></td>      <td rowspan="1" colspan="1"><p> 71000.010242/2020-10 </p></td>     </tr>    </tbody>   </table>
+|  | **UF** | **MUNICÍPIO** | **OG** | **REDE** | **CNPJ** | **PROCESSO** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | SP | ATIBAIA | PÚBLICO | - | 45.279.635/0001-08 | 71000.048926/2020-86 |
+| 2 | AC | RIO BRANCO | PÚBLICO | - | 04.034.583/0004-75 | 71000.010242/2020-10 |
 
 **Art. 2º** Esta Resolução entra em vigor a partir de 29 de novembro de 2021.
 

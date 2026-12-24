@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA SUBSTITUTO, no uso da atribui
 
 **Art. 1º** Alterar o Anexo da Portaria nº 908/SIA, de 13 de abril de 2016, que define as aeronaves críticas e as respectivas frequências semanais de operação para aeródromos civis públicos brasileiros, para excluir o Aeroporto Cabo Frio (Código OACI: SBCB), localizado em Cabo Frio (RJ), com as seguintes informações:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td><td><p>Município</p></td><td><p>UF</p></td><td><p>Aeronave crítica</p></td><td><p>Tipo de aproximação</p></td><td><p>Frequência semanal</p></td></tr><tr><td><p>SBCB</p></td><td><p>Cabo Frio</p></td><td><p>Cabo Frio</p></td><td><p>RJ</p></td><td><p>4E</p></td><td><p>NPA</p></td><td><p>18</p></td></tr></table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SBCB | Cabo Frio | Cabo Frio | RJ | 4E | NPA | 18 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

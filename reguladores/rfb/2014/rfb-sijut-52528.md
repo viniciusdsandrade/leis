@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52528/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52528/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52528"
-sha256_texto: "b6d86dd1b2de6e98a8b26c8be5e36fae4f38ef239aa24b1fc9cdccfa80085fb8"
+sha256_texto: "b005590efd76ef0d1182d3c7ebbca4be469f596da5162d26bfd608cabb959127"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 78, de 15 de maio de 2014
@@ -33,4 +33,13 @@ INGRID FRANKLIN ARAUJO
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="5">    <p>PROCESSO ADMINISTRATIVO Nº 10074.723281/2013-95</p>    </td>   </tr>   <tr>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº CNPJ</p>    </td>    <td>    <p>Nº CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>REPSOL SINOPEC BRASIL S.A.</p>    </td>    <td>    <p>Blocos BM-ES-30, BMC-33 e BM-S-48.</p>    </td>    <td>    <p>15.185.358/0001-03</p>    <p>15.185.358/0010-02</p>    <p>15.185.358/0009-60</p>    <p>15.185.358/0004-56</p>    </td>    <td>    <p>Contrato de Prestação de Serviços e Locação de    Equipamentos nº DRI-C-014-13</p>    </td>    <td>    <p>09/12/2016</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>15.185.358/0015-09</p>    <p>15.185.358/0017-70</p>    <p>15.185.358/0020-76</p>    <p>15.185.358/0013-47</p>    <p>15.185.358/0003-75</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>15.185.358/0015-09</p>    <p>15.185.358/0017-70</p>    <p>15.185.358/0020-76</p>    <p>15.185.358/0013-47</p>    <p>15.185.358/0003-75</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>15.185.358/0016-90</p>    <p>15.185.358/0012-66</p>    <p>15.185.358/0007-07</p>    <p>15.185.358/0022-38</p>    <p>15.185.358/0023-19</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>15.185.358/0014-28</p>    <p>15.185.358/0019-32</p>    <p>15.185.358/0018-51</p>    <p>15.185.358/0005-37</p>    <p>15.185.358/0008-80</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>15.185.358/0006-18</p>    <p>15.185.358/0021-57</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">PROCESSO ADMINISTRATIVO Nº 10074.723281/2013-95</td></tr>
+<tr><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº CNPJ</td><td>Nº CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S.A.</td><td>Blocos BM-ES-30, BMC-33 e BM-S-48.</td><td>15.185.358/0001-03<br>15.185.358/0010-02<br>15.185.358/0009-60<br>15.185.358/0004-56</td><td>Contrato de Prestação de Serviços e Locação de Equipamentos nº DRI-C-014-13</td><td>09/12/2016</td></tr>
+<tr><td></td><td></td><td>15.185.358/0015-09<br>15.185.358/0017-70<br>15.185.358/0020-76<br>15.185.358/0013-47<br>15.185.358/0003-75</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>15.185.358/0015-09<br>15.185.358/0017-70<br>15.185.358/0020-76<br>15.185.358/0013-47<br>15.185.358/0003-75</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>15.185.358/0016-90<br>15.185.358/0012-66<br>15.185.358/0007-07<br>15.185.358/0022-38<br>15.185.358/0023-19</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>15.185.358/0014-28<br>15.185.358/0019-32<br>15.185.358/0018-51<br>15.185.358/0005-37<br>15.185.358/0008-80</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>15.185.358/0006-18<br>15.185.358/0021-57</td><td></td><td></td></tr>
+</table>

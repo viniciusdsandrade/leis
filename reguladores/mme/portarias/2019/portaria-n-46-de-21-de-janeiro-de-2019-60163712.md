@@ -91,4 +91,23 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Claudemir Antônio Izaias</p> 			</td> 			<td> 			<p>CPF: 018.865.818-19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Paulo Jefferson Demônico</p> 			</td> 			<td> 			<p>CPF: 048.404.408-75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Victor César do Nascimento</p> 			</td> 			<td> 			<p>CPF: 263.776.708-18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Mauro de Sá</p> 			</td> 			<td> 			<p>CPF: 973.627.788-72</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>8.225.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>3.000.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>11.225.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>7.464.190,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>2.722.500,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>10.186.690,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 3 de junho de 2021 a 3 de abril de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Claudemir Antônio Izaias</td><td>CPF: 018.865.818-19</td></tr>
+<tr><td>Representante legal: Paulo Jefferson Demônico</td><td>CPF: 048.404.408-75</td></tr>
+<tr><td>Responsável técnico: Victor César do Nascimento</td><td>CPF: 263.776.708-18</td></tr>
+<tr><td>Contador: Mauro de Sá</td><td>CPF: 973.627.788-72</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>8.225.000,00</td></tr>
+<tr><td>Serviços</td><td>3.000.000,00</td></tr>
+<tr><td>Outros</td><td>0</td></tr>
+<tr><td>Total (1)</td><td>11.225.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>7.464.190,00</td></tr>
+<tr><td>Serviços</td><td>2.722.500,00</td></tr>
+<tr><td>Outros</td><td>0</td></tr>
+<tr><td>Total (2)</td><td>10.186.690,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 3 de junho de 2021 a 3 de abril de 2023.</td></tr>
+</table>

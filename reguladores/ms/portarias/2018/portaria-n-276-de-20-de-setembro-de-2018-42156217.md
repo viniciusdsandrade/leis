@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>MÁRCIA RODRIGUEZ PEREZ</p></td><td><p>G0089180</p></td><td><p>3501873</p></td><td><p>25000.063444/2014-91</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| MÁRCIA RODRIGUEZ PEREZ | G0089180 | 3501873 | 25000.063444/2014-91 |

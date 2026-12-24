@@ -47,4 +47,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO CUSTEIO ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354140</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE PRUDENTE</p></td>      <td rowspan="1" colspan="1"><p>7201206</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>12169</p></td>      <td rowspan="1" colspan="1"><p>82.29 - UA INFANTO JUVENIL</p></td>      <td rowspan="1" colspan="1"><p>R$ 360.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354140</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE PRUDENTE</p></td>      <td rowspan="1" colspan="1"><p>5360404</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>13004</p></td>      <td rowspan="1" colspan="1"><p>82.28 - UA ADULTO</p></td>      <td rowspan="1" colspan="1"><p>R$ 300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 660.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>SAIPS</td><td>CÓDIGO</td><td>VALOR DO CUSTEIO ANUAL</td></tr>
+<tr><td>SP</td><td>354140</td><td>PRESIDENTE PRUDENTE</td><td>7201206</td><td>MUNICIPAL</td><td>12169</td><td>82.29 - UA INFANTO JUVENIL</td><td>R$ 360.000,00</td></tr>
+<tr><td>SP</td><td>354140</td><td>PRESIDENTE PRUDENTE</td><td>5360404</td><td>MUNICIPAL</td><td>13004</td><td>82.28 - UA ADULTO</td><td>R$ 300.000,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>R$ 660.000,00</td></tr>
+</table>

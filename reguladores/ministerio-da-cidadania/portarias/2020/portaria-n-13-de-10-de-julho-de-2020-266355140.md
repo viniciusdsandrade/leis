@@ -37,4 +37,7 @@ LUCIANA SIQUEIRA LIRA DE MIRANDA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE VAGAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>MG</p></td><td><p>Funilândia</p></td><td><p>25/05/2020</p></td><td><p>100</p></td></tr><tr><td><p>2</p></td><td><p>MG</p></td><td><p>Piranguinho</p></td><td><p>02/05/2020</p></td><td><p>100</p></td></tr></table>
+| Nº | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE VAGAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | MG | Funilândia | 25/05/2020 | 100 |
+| 2 | MG | Piranguinho | 02/05/2020 | 100 |

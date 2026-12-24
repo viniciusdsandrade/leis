@@ -23,8 +23,26 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 04/2024, publicado no Diário Oficial da União de 10/07/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Medicina Interna e Apoio Diagnóstico</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MEDD91 - Clínica Médica 1A; MEDD98 - Clínica Médica 2A; MEDE16 - Clínica Médica 3A; MEDE24 - Trabalho de Conclusão de Curso IV, MEDE25 - Internato em Clínica Médica I; e MEDE31 - Internato em Clínica Médica II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.068455/2024-49</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marina Pamponet Motta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Cristiano Ricardo Bastos de Macedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Maria Gabriela Fernandes Dezan</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Camila Melo Coelho Loureiro</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Faculdade de Medicina |
+| --- | --- |
+| Departamento: Medicina Interna e Apoio Diagnóstico | Área de Conhecimento: MEDD91 - Clínica Médica 1A; MEDD98 - Clínica Médica 2A; MEDE16 - Clínica Médica 3A; MEDE24 - Trabalho de Conclusão de Curso IV, MEDE25 - Internato em Clínica Médica I; e MEDE31 - Internato em Clínica Médica II |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente / A | Regime de Trabalho: 20 horas |
+| Processo: 23066.068455/2024-49 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Marina Pamponet Motta |
+| 2º | Cristiano Ricardo Bastos de Macedo |
+| 3º | Maria Gabriela Fernandes Dezan |
+| 4º | Camila Melo Coelho Loureiro |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Terapia Ocupacional em Gerontologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.068158/2024-01</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Larissa da Silva Serelli</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Barbara Pires de Andrade Lage Cabral</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Faculdade de Medicina |
+| --- | --- |
+| Departamento: Saúde da Família | Área de Conhecimento: Terapia Ocupacional em Gerontologia |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.068158/2024-01 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Larissa da Silva Serelli |
+| 2º | Barbara Pires de Andrade Lage Cabral |
 
 JEILSON BARRETO ANDRADE

@@ -23,7 +23,9 @@ SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃO,
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 106, de 22 de novembro de 2018, o respectivo modelo de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Modem para rede de fibra óptica</p></td><td><p>RE895.</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Modem para rede de fibra óptica | RE895. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

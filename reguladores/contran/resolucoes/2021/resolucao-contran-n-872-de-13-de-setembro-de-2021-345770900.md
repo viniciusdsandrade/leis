@@ -323,4 +323,12 @@ Se o freio de estacionamento de um veículo automotor pesado de uma combinação
 
 Considerando um patamar de tombamento de 0,29 g e uma razão de transferência dinâmica de carga lateral de 0,6 (seis décimos), as velocidades máximas segundo o raio da curva são mostradas na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Raio (m)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Velocidade de tombamento (km/h)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Velocidade máxima de operação (km/h)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>29,8</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>42,2</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>59,6</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>73,0</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>84,3</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>94,3</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>103,3</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>    </tbody>   </table>
+| **Raio (m)** | **Velocidade de tombamento (km/h)** | **Velocidade máxima de operação (km/h)** |
+| --- | --- | --- |
+| 25 | 29,8 | 22 |
+| 50 | 42,2 | 31 |
+| 100 | 59,6 | 43 |
+| 150 | 73,0 | 49 |
+| 200 | 84,3 | 54 |
+| 250 | 94,3 | 58 |
+| 300 | 103,3 | 60 |

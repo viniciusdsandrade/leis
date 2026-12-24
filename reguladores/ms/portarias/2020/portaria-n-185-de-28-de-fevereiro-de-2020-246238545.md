@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 12 RJ 35</p></td></tr><tr><td><p>VI - membro: Monica Branco Lopes Fernandes, oftalmologista, CRM 5200588411.</p></td></tr></table>
+Nº do SNT 1 11 12 RJ 35
+
+VI - membro: Monica Branco Lopes Fernandes, oftalmologista, CRM 5200588411.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 16 da Portaria nº 214/SAS/MS, de 16 de fevereiro de 2018, publicada no Diário Oficial da União (DOU) nº 35, de 21 de fevereiro de 2018, seção 1, página 38 o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 15 SP 40</p></td></tr><tr><td><p>VI - membro: Matheus Porto Sticca, oftalmologisa, CRM 151319.</p></td></tr></table>
+Nº do SNT 1 11 15 SP 40
+
+VI - membro: Matheus Porto Sticca, oftalmologisa, CRM 151319.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no, art. 7° da Portaria nº 1.190/SAS/MS, de 31 de julho de 2018, publicada no Diário Oficial da União (DOU) nº 148, de 02 de agosto de 2018, Seção 1, página 58 o membro a seguir:
 
@@ -51,7 +55,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 11 SC 04</p></td></tr><tr><td><p>VI - membro: Lineu Oto Shiroma, oftalmologisa, CRM 12348.</p></td></tr></table>
+Nº do SNT 1 11 11 SC 04
+
+VI - membro: Lineu Oto Shiroma, oftalmologisa, CRM 12348.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria nº 1.210/SAES/MS, de 14 de outubro de 2019, publicada no Diário Oficial da União (DOU) nº 202, de 17 de outubro de 2019, Seção 1, página 69 o membro a seguir:
 
@@ -59,7 +65,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 SERGIPE
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 71 15 SE 01</p></td></tr><tr><td><p>V - membro: Leandro Cavalcanti de Albuquerque Leite Barros, cirurgião geral, CRM 6422.</p></td></tr></table>
+Nº do SNT 1 71 15 SE 01
+
+V - membro: Leandro Cavalcanti de Albuquerque Leite Barros, cirurgião geral, CRM 6422.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -175,8 +175,90 @@ Diretor-Presidente
 
 ## ANEXO I — LISTA DE INGREDIENTES AUTORIZADOS PARA USO EM ADOÇANTES DE MESA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool etílico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amidos e amidos modificados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Água</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dextrinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dextrose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fruto-oligossacarídeos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isomalto-oligossacarídeos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frutose e seus xaropes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xarope de glicose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerina ou glicerol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isomalte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lactose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maltitol e seu xarope</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maltodextrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manitol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polidextrose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polietileno glicol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Propilenoglicol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sacarose</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorbitol</p></td>     </tr>    </tbody>   </table>
+Álcool etílico
+
+Amidos e amidos modificados
+
+Água
+
+Dextrinas
+
+Dextrose
+
+Fruto-oligossacarídeos
+
+Isomalto-oligossacarídeos
+
+Frutose e seus xaropes
+
+Xarope de glicose
+
+Glicerina ou glicerol
+
+Isomalte
+
+Lactose
+
+Maltitol e seu xarope
+
+Maltodextrina
+
+Manitol
+
+Polidextrose
+
+Polietileno glicol
+
+Propilenoglicol
+
+Sacarose
+
+Sorbitol
 
 ## ANEXO II — LISTA DE COMPONENTES E SUAS ESPECIFICAÇÕES AUTORIZADOS PARA USO EM BASES GOMOSAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>COMPONENTES</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>ESPECIFICAÇÕES</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coágulo de látex natural</p></td>      <td rowspan="1" colspan="1"><p>Elaborado a partir de uma ou mais das seguintes espécies vegetais:</p><p>a) Família Sapotaceas:</p><p><strong>Manikara zapotilla</strong>;</p><p><strong>Manikara chiclé</strong>;</p><p><strong>Manikara huberi</strong>;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Manikara solimoensis</strong>;</p><p><strong>Manikara willamsii</strong>;</p><p><strong>Micropholis sp</strong>;</p><p><strong>Palaquium leiocarpum</strong>; ou</p><p><strong>Palaquium oblongifolium</strong>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) Família Apocináceas:</p><p><strong>Couma utilis</strong>;</p><p><strong>Dyera costulata</strong>; ou</p><p><strong>Dyera lowii</strong>.</p><p>c) Família Moraceae:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Brosimum utile</strong>;</p><p><strong>Castilla fallax</strong>; ou</p><p><strong>Ficus platyphylla.</strong></p><p>d) Família Euphorbiaceae:</p><p><strong>Hevea brasiliensis</strong>(sólidos do látex e lâminas defumadas);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Cnidoscolus elasticus</strong>; ou</p><p><strong>Cnidoscolus tepiquensis</strong>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Polímeros sintéticos</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetato de Polivinila</p></td>      <td rowspan="1" colspan="1"><p>Peso Molecular mínimo de 2.000.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Copolímero estireno-butadieno</p></td>      <td rowspan="1" colspan="1"><p>Isento de monômeros.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Copolímeros ispreno - isobutileno</p></td>      <td rowspan="1" colspan="1"><p>Isento de monômeros.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polietileno</p></td>      <td rowspan="1" colspan="1"><p>Peso Molecular entre 2.000 e 21.000.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poli-isobutileno</p></td>      <td rowspan="1" colspan="1"><p>Peso Molecular acima de 37.000.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Copolímero de acetato de vinila e laurato de vinila - PVAcVL (CAS: 26354-30-3)</p></td>      <td rowspan="1" colspan="1"><p>Concentração máxima de até 9% na goma de mascar.</p><p>Razão molar acetato de vinila: laurato de vinila: 10:0,20 - 3,00;</p><p>Resíduos de acetato de vinila: £ 5 mg/kg;</p><p>Resíduos de laurato de vinila: £ 1.000 mg/kg;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acetaldeído: &lt; 1 mg/kg;</p><p>Ácido acético livre: £ 500 mg/kg; e</p><p>Isopropanol: £ 5 mg/kg.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Resina terpênicas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polímero de alfapinema</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polímeros de alfapinema-betapinema e ou dipentena</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez máximo de 5.</p><p>Índice de saponificação máximo de 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Plastificantes</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido esteárico</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de glicerol com breu</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 3 e 9.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de glicerol com breu parcialmente dimerizado</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 3 e 8.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de glicerol com breu parcialmente hidrogenado</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 3 e 10.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de glicerol com breu parcialmente polimerizado</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 3 e 12.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de glicerol com "Tall oil"</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 5 e 12.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester metílico com breu parcialmente hidrogenado</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 4 e 8.</p><p>Índice de refração a 20ºC: 1,5170 - 1,5202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de pentaeritrico com breu parcialmente hidrogenado</p></td>      <td rowspan="1" colspan="1"><p>Índice de acidez entre 7 e 18.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester de glicerol com ácido esteárico</p></td>      <td rowspan="1" colspan="1"><p>Mono e diesterado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gelatina comestível</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gorduras comestíveis</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lanolina</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lecitina</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Outros</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amido</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carbonato de cálcio</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carbonato de magnésio</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cera de abelhas</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cera de carnaúba</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cera de petróleo</p></td>      <td rowspan="1" colspan="1"><p>Mistura de hidrocarboretos sólidos de natureza parafínica, com as seguintes especificações:</p><p>a) Absorbância (1 cm) (Método F.D.A., 121-1.156) mm: 280-289 - máximo 0,15; 290-299 - máximo 0,12; 300-359 - máximo 0,08; e</p><p>360-400 - máximo 0,02.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cera de petróleo-sintética (microcristalina)</p></td>      <td rowspan="1" colspan="1"><p>Mistura de hidrocarbonetos sólidos de natureza parafínica obtida por polimerização de etileno, com as seguintes especificações:</p><p>a) P.M. entre 500 e 1.200; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) Absorbâncias - idênticas às das ceras de petróleo.</p><p>Estearato de sódio e de potássio;</p><p>Fosfato de cálcio.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parafinas sintéticas</p></td>      <td rowspan="1" colspan="1"><p>Obtidas de monóxido de carbono e hidrogênio segundo Bischer - Tropsh - com as seguintes especificações:</p><p>a) Conteúdo de óleo - máximo 0,5% (método A.S.T.M.D. - 721-56T);</p><p>b) Absorbância a 290 no máximo 0,01 em decahidronaftaleno (método A.S.T.M. 131); e</p><p>c) P. Congel. - 93,3 - 98,8°C (método A.S.T.M.D-938-49).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfato de sódio</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>COMPONENTES</strong></td><td><strong>ESPECIFICAÇÕES</strong></td></tr>
+<tr><td>Coágulo de látex natural</td><td>Elaborado a partir de uma ou mais das seguintes espécies vegetais:<br>a) Família Sapotaceas:<br><strong>Manikara zapotilla</strong>;<br><strong>Manikara chiclé</strong>;<br><strong>Manikara huberi</strong>;</td></tr>
+<tr><td></td><td><strong>Manikara solimoensis</strong>;<br><strong>Manikara willamsii</strong>;<br><strong>Micropholis sp</strong>;<br><strong>Palaquium leiocarpum</strong>; ou<br><strong>Palaquium oblongifolium</strong>.</td></tr>
+<tr><td></td><td>b) Família Apocináceas:<br><strong>Couma utilis</strong>;<br><strong>Dyera costulata</strong>; ou<br><strong>Dyera lowii</strong>.<br>c) Família Moraceae:</td></tr>
+<tr><td></td><td><strong>Brosimum utile</strong>;<br><strong>Castilla fallax</strong>; ou<br><strong>Ficus platyphylla.</strong><br>d) Família Euphorbiaceae:<br><strong>Hevea brasiliensis</strong>(sólidos do látex e lâminas defumadas);</td></tr>
+<tr><td></td><td><strong>Cnidoscolus elasticus</strong>; ou<br><strong>Cnidoscolus tepiquensis</strong>.</td></tr>
+<tr><td colspan="2"><strong>Polímeros sintéticos</strong></td></tr>
+<tr><td>Acetato de Polivinila</td><td>Peso Molecular mínimo de 2.000.</td></tr>
+<tr><td>Copolímero estireno-butadieno</td><td>Isento de monômeros.</td></tr>
+<tr><td>Copolímeros ispreno - isobutileno</td><td>Isento de monômeros.</td></tr>
+<tr><td>Polietileno</td><td>Peso Molecular entre 2.000 e 21.000.</td></tr>
+<tr><td>Poli-isobutileno</td><td>Peso Molecular acima de 37.000.</td></tr>
+<tr><td>Copolímero de acetato de vinila e laurato de vinila - PVAcVL (CAS: 26354-30-3)</td><td>Concentração máxima de até 9% na goma de mascar.<br>Razão molar acetato de vinila: laurato de vinila: 10:0,20 - 3,00;<br>Resíduos de acetato de vinila: £ 5 mg/kg;<br>Resíduos de laurato de vinila: £ 1.000 mg/kg;</td></tr>
+<tr><td></td><td>Acetaldeído: &lt; 1 mg/kg;<br>Ácido acético livre: £ 500 mg/kg; e<br>Isopropanol: £ 5 mg/kg.</td></tr>
+<tr><td colspan="2"><strong>Resina terpênicas</strong></td></tr>
+<tr><td>Polímero de alfapinema</td><td>-</td></tr>
+<tr><td>Polímeros de alfapinema-betapinema e ou dipentena</td><td>Índice de acidez máximo de 5.<br>Índice de saponificação máximo de 5</td></tr>
+<tr><td colspan="2"><strong>Plastificantes</strong></td></tr>
+<tr><td>Ácido esteárico</td><td>-</td></tr>
+<tr><td>Ester de glicerol com breu</td><td>Índice de acidez entre 3 e 9.</td></tr>
+<tr><td>Ester de glicerol com breu parcialmente dimerizado</td><td>Índice de acidez entre 3 e 8.</td></tr>
+<tr><td>Ester de glicerol com breu parcialmente hidrogenado</td><td>Índice de acidez entre 3 e 10.</td></tr>
+<tr><td>Ester de glicerol com breu parcialmente polimerizado</td><td>Índice de acidez entre 3 e 12.</td></tr>
+<tr><td>Ester de glicerol com "Tall oil"</td><td>Índice de acidez entre 5 e 12.</td></tr>
+<tr><td>Ester metílico com breu parcialmente hidrogenado</td><td>Índice de acidez entre 4 e 8.<br>Índice de refração a 20ºC: 1,5170 - 1,5202</td></tr>
+<tr><td>Ester de pentaeritrico com breu parcialmente hidrogenado</td><td>Índice de acidez entre 7 e 18.</td></tr>
+<tr><td>Ester de glicerol com ácido esteárico</td><td>Mono e diesterado.</td></tr>
+<tr><td>Gelatina comestível</td><td>-</td></tr>
+<tr><td>Gorduras comestíveis</td><td>-</td></tr>
+<tr><td>Lanolina</td><td>-</td></tr>
+<tr><td>Lecitina</td><td>-</td></tr>
+<tr><td colspan="2"><strong>Outros</strong></td></tr>
+<tr><td>Amido</td><td>-</td></tr>
+<tr><td>Carbonato de cálcio</td><td>-</td></tr>
+<tr><td>Carbonato de magnésio</td><td>-</td></tr>
+<tr><td>Cera de abelhas</td><td>-</td></tr>
+<tr><td>Cera de carnaúba</td><td>-</td></tr>
+<tr><td>Cera de petróleo</td><td>Mistura de hidrocarboretos sólidos de natureza parafínica, com as seguintes especificações:<br>a) Absorbância (1 cm) (Método F.D.A., 121-1.156) mm: 280-289 - máximo 0,15; 290-299 - máximo 0,12; 300-359 - máximo 0,08; e<br>360-400 - máximo 0,02.</td></tr>
+<tr><td>Cera de petróleo-sintética (microcristalina)</td><td>Mistura de hidrocarbonetos sólidos de natureza parafínica obtida por polimerização de etileno, com as seguintes especificações:<br>a) P.M. entre 500 e 1.200; e</td></tr>
+<tr><td></td><td>b) Absorbâncias - idênticas às das ceras de petróleo.<br>Estearato de sódio e de potássio;<br>Fosfato de cálcio.</td></tr>
+<tr><td>Parafinas sintéticas</td><td>Obtidas de monóxido de carbono e hidrogênio segundo Bischer - Tropsh - com as seguintes especificações:<br>a) Conteúdo de óleo - máximo 0,5% (método A.S.T.M.D. - 721-56T);<br>b) Absorbância a 290 no máximo 0,01 em decahidronaftaleno (método A.S.T.M. 131); e<br>c) P. Congel. - 93,3 - 98,8°C (método A.S.T.M.D-938-49).</td></tr>
+<tr><td>Sulfato de sódio</td><td>-</td></tr>
+</table>

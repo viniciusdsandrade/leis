@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52877/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52877/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52877"
-sha256_texto: "c0892e91d4a0caee3f6ee80b8a04ebe0724766ef050de50934485bbdb553e2ce"
+sha256_texto: "fda1ce1e171662a58ad26d32a5f1552f1fc46de9e942a83aa4cd83f1ab11118a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 130, de 26 de maio de 2014
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 480 (quatrocentos e oitenta) selos de controle, tipo Uísque, cor amarelo, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES FINEST</p>    </td>    <td>    <p>Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3    anos.</p>    </td>    <td>    <p>480</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos. | 480 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

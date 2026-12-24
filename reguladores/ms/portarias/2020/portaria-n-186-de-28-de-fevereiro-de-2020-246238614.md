@@ -37,7 +37,11 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02 MEDULA ÓSSEA ALOGÊNICO NÃO APARENT
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 15 CE 03</p></td></tr><tr><td><p>II - responsável técnico: Beatriz Stela Gomes de Souza Pitombeira Araújo, hematologista, CRM 9486;</p></td></tr><tr><td><p>III - membro: Karine Sampaio Nunes Barroso, hematologista, CRM 10785.</p></td></tr></table>
+Nº do SNT 1 21 15 CE 03
+
+II - responsável técnico: Beatriz Stela Gomes de Souza Pitombeira Araújo, hematologista, CRM 9486;
+
+III - membro: Karine Sampaio Nunes Barroso, hematologista, CRM 10785.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

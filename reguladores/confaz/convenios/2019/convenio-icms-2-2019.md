@@ -33,7 +33,16 @@ C O N V Ê N I O
 
 "
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>Dipropionato de beclometasona</p> </td> <td> <p>2937.22.90</p> </td> <td> <p>Dipropionato de beclometasona 50 mcg</p> </td> <td> <p>3004.32.90</p> </td> </tr><tr><td rowspan="2"> <p>185</p> </td> <td rowspan="2"> <p>Palivizumabe</p> </td> <td rowspan="2"> <p>3002.15.90</p> </td> <td> <p>Palivizumabe 100 mg pó liof cx fa vd inc</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p>Palivizumabe 100 mg pó liof inj ct fa vd inc + amp dil x 1 ml; ou solução líquida injetável em frasco ampola</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td rowspan="2"> <p>187</p> </td> <td rowspan="2"> <p>Abatacepte</p> </td> <td rowspan="2"> <p>3002.10.29</p> </td> <td> <p>Abatacepte 250 mg po liof inj ct fa + ser desc</p> </td> <td> <p>3002.10.29</p> </td> </tr><tr><td> <p>Abatacepte SC inj 125 mg 4 ser pré + disp + ext</p> </td> <td> <p>3002.10.29</p> </td> </tr><tr><td> <p>195</p> </td> <td> <p>Palivizumabe</p> </td> <td> <p>3002.15.90</p> </td> <td> <p>Palivizumabe 50 mg. - pó - liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 ml; ou solução líquida injetável em frasco ampola</p> </td> <td> <p>3002.15.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>174</td><td>Dipropionato de beclometasona</td><td>2937.22.90</td><td>Dipropionato de beclometasona 50 mcg</td><td>3004.32.90</td></tr>
+<tr><td rowspan="2">185</td><td rowspan="2">Palivizumabe</td><td rowspan="2">3002.15.90</td><td>Palivizumabe 100 mg pó liof cx fa vd inc</td><td>3002.15.90</td></tr>
+<tr><td>Palivizumabe 100 mg pó liof inj ct fa vd inc + amp dil x 1 ml; ou solução líquida injetável em frasco ampola</td><td>3002.15.90</td></tr>
+<tr><td rowspan="2">187</td><td rowspan="2">Abatacepte</td><td rowspan="2">3002.10.29</td><td>Abatacepte 250 mg po liof inj ct fa + ser desc</td><td>3002.10.29</td></tr>
+<tr><td>Abatacepte SC inj 125 mg 4 ser pré + disp + ext</td><td>3002.10.29</td></tr>
+<tr><td>195</td><td>Palivizumabe</td><td>3002.15.90</td><td>Palivizumabe 50 mg. - pó - liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 ml; ou solução líquida injetável em frasco ampola</td><td>3002.15.90</td></tr>
+</table>
 
 "
 
@@ -41,7 +50,19 @@ C O N V Ê N I O
 
 "
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="9"> <p>197</p> </td> <td rowspan="9"> <p>Insulina Asparte</p> </td> <td rowspan="9"> <p>2937.19.90</p> </td> <td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml (pen fill)</p> </td> <td rowspan="9"> <p>3004.39.29</p> </td> </tr><tr><td> <p>100 u/ml sol inj cx5 carp vd inc x 3 ml + 5 aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plast (flexpen)</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct carp vd inc x 3 ml (penfill)</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 10 carp vd inc x 3 ml + 10 sist apl plas (flexpen)</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 10 carp vd inc x 3 ml + 10 sist aplic plast (flexpen)</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plast (flexpen)</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plast (flextouch)</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plast (flextouch)</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="9">197</td><td rowspan="9">Insulina Asparte</td><td rowspan="9">2937.19.90</td><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml (pen fill)</td><td rowspan="9">3004.39.29</td></tr>
+<tr><td>100 u/ml sol inj cx5 carp vd inc x 3 ml + 5 aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plast (flexpen)</td></tr>
+<tr><td>100 u/ml sol inj ct carp vd inc x 3 ml (penfill)</td></tr>
+<tr><td>100 u/ml sol inj ct 10 carp vd inc x 3 ml + 10 sist apl plas (flexpen)</td></tr>
+<tr><td>100 u/ml sol inj ct 10 carp vd inc x 3 ml + 10 sist aplic plast (flexpen)</td></tr>
+<tr><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plast (flexpen)</td></tr>
+<tr><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plast (flextouch)</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plast (flextouch)</td></tr>
+</table>
 
 "
 

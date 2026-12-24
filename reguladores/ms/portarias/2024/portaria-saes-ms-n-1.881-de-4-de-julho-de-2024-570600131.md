@@ -39,11 +39,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 ESPIRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 ES 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rodrigo Sellitti Misse, oftalmologista, CRM 15420 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 ES 01
+
+I - responsável técnico: Rodrigo Sellitti Misse, oftalmologista, CRM 15420 - ES.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 SP 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcos Rogério Arantes Andião, oftalmologista, CRM 132372 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 SP 09
+
+I - responsável técnico: Marcos Rogério Arantes Andião, oftalmologista, CRM 132372 - SP.
 
 **Art. 2º** As autorizações concedidas por meio desta Portaria - para equipes especializadas - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

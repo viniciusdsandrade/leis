@@ -35,7 +35,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 18 CE 03</p></td></tr><tr><td><p>II - membro: Emanuel Maurício Bezerra e Silva, hematologista e hemoterapeuta, CRM 11889;</p></td></tr></table>
+I - Nº do SNT 1 21 18 CE 03
+
+II - membro: Emanuel Maurício Bezerra e Silva, hematologista e hemoterapeuta, CRM 11889;
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 368/SAS/MS, de 28 de março de 2018, publicada no Diário Oficial da União - DOU nº 63, de 3 de abril de 2018, seção 1, página 53 e 54 os membros a seguir:
 
@@ -43,7 +45,13 @@ CÓRNEA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 00 MG 01</p></td></tr><tr><td><p>II - membro: Juliana da Cunha Pimentel Ulhoa, oftalmologista, CRM 63374;</p></td></tr><tr><td><p>III - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160;</p></td></tr><tr><td><p>IV - membro: Glauber Coutinho Eliazar, oftalmologista, CRM 61916.</p></td></tr></table>
+I - Nº do SNT 1 11 00 MG 01
+
+II - membro: Juliana da Cunha Pimentel Ulhoa, oftalmologista, CRM 63374;
+
+III - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160;
+
+IV - membro: Glauber Coutinho Eliazar, oftalmologista, CRM 61916.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

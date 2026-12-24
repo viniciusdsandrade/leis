@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluído, no Anexo II da Resolução da Câmara de Comercio Exterior nº 125, de 15 de dezembro de 2016, o produto conforme descrição e alíquota a seguir discriminada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NCM</strong></p><p></p></td>      <td rowspan="1" colspan="1"><p>Descrição</p><p></p></td>      <td rowspan="1" colspan="1"><p>Tarifa (%)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8712.00.10</p><p></p></td>      <td rowspan="1" colspan="1"><p>Bicicletas</p><p></p></td>      <td rowspan="1" colspan="1"><p>30</p><p></p></td>     </tr>    </tbody>   </table>
+| **NCM** | Descrição | Tarifa (%) |
+| --- | --- | --- |
+| 8712.00.10 | Bicicletas | 30 |
 
 **Parágrafo único.** Passa a ser aplicada a alíquota de 25% ao supracitado código 8712.00.10 da NCM a partir de 1º de julho de 2021.
 

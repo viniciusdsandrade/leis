@@ -29,7 +29,14 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Fica incluído o código da CID-10 B34.2 - Infecção por coronavírus de localização não especificada aos seguintes procedimentos da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Código</p></td><td rowspan="1" colspan="1"><p>Nome</p></td></tr><tr><td rowspan="1" colspan="1"><p>0604310013</p></td><td rowspan="1" colspan="1"><p>IMUNOGLOBULINA HUMANA 0,5 G INJETAVEL (POR FRASCO)</p></td></tr><tr><td rowspan="1" colspan="1"><p>0604310021</p></td><td rowspan="1" colspan="1"><p>IMUNOGLOBULINA HUMANA 1,0 G INJETAVEL (POR FRASCO)</p></td></tr><tr><td rowspan="1" colspan="1"><p>0604310030</p></td><td rowspan="1" colspan="1"><p>IMUNOGLOBULINA HUMANA 2,5 G INJETAVEL (POR FRASCO)</p></td></tr><tr><td rowspan="1" colspan="1"><p>0604310048</p></td><td rowspan="1" colspan="1"><p>IMUNOGLOBULINA HUMANA 3,0 G INJETAVEL (POR FRASCO)</p></td></tr><tr><td rowspan="1" colspan="1"><p>0604310056</p></td><td rowspan="1" colspan="1"><p>IMUNOGLOBULINA HUMANA 5,0 G INJETAVEL (POR FRASCO)</p></td></tr><tr><td rowspan="1" colspan="1"><p>0604310064</p></td><td rowspan="1" colspan="1"><p>IMUNOGLOBULINA HUMANA 6,0 G INJETAVEL (POR FRASCO)</p></td></tr></table>
+| Código | Nome |
+| --- | --- |
+| 0604310013 | IMUNOGLOBULINA HUMANA 0,5 G INJETAVEL (POR FRASCO) |
+| 0604310021 | IMUNOGLOBULINA HUMANA 1,0 G INJETAVEL (POR FRASCO) |
+| 0604310030 | IMUNOGLOBULINA HUMANA 2,5 G INJETAVEL (POR FRASCO) |
+| 0604310048 | IMUNOGLOBULINA HUMANA 3,0 G INJETAVEL (POR FRASCO) |
+| 0604310056 | IMUNOGLOBULINA HUMANA 5,0 G INJETAVEL (POR FRASCO) |
+| 0604310064 | IMUNOGLOBULINA HUMANA 6,0 G INJETAVEL (POR FRASCO) |
 
 **Parágrafo único.** A inclusão de que trata o caput tem caráter temporário e deve ser acompanhada de modo a garantir o uso racional da imunoglobulina humana, inclusive para evitar o registro duplicado em APAC e AIH.
 

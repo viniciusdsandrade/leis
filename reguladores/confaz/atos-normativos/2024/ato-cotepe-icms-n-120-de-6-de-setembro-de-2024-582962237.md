@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 "ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO<strong>(</strong>OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>Operação interna e Interestadual armazenagem</p></td>      <td rowspan="1" colspan="1"><p>46.710.597/0002-40</p></td>      <td rowspan="1" colspan="1"><p>13.952.525-4</p></td>      <td rowspan="1" colspan="1"><p>FS I INDÚSTRIA DE ETANOL S.A.</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO<strong>(</strong>OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>9</td><td>MT</td><td>EAC</td><td>Operação interna e Interestadual armazenagem</td><td>46.710.597/0002-40</td><td>13.952.525-4</td><td>FS I INDÚSTRIA DE ETANOL S.A.</td><td>1º.06.2023</td></tr>
+</table>
 
 ".
 

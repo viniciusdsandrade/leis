@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>PR</p></td><td><p>410725</p></td><td><p>Douradina</p></td><td><p>9973664</p></td><td><p>MUNICIPAL</p></td><td><p>111677</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410725 | Douradina | 9973664 | MUNICIPAL | 111677 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |

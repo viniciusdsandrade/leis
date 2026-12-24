@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143735
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143735/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143735"
-sha256_texto: "e955c86476fd6eda2f776afed559fedaa69823524d575e46549d99db527e85e5"
+sha256_texto: "a16f4b1df6dc63b3f34b0b8d9c47e1a5441e0b26ff887d088fbf1085d07e1c6d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 9, de 19 de janeiro de 1990
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 16 a 22 de janeiro de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>16.01.90</p>    </td>    <td>    <p>13,2376</p>    </td>   </tr>   <tr>    <td>    <p>17.01.90</p>    </td>    <td>    <p>13,4891</p>    </td>   </tr>   <tr>    <td>    <p>18.01.90</p>    </td>    <td>    <p>13,7454</p>    </td>   </tr>   <tr>    <td>    <p>19.01.90</p>    </td>    <td>    <p>14,0066</p>    </td>   </tr>   <tr>    <td>    <p>20.01.90</p>    </td>    <td>    <p>14,2727</p>    </td>   </tr>   <tr>    <td>    <p>21.01.90</p>    </td>    <td>    <p>14,2727</p>    </td>   </tr>   <tr>    <td>    <p>22.01.90</p>    </td>    <td>    <p>14,2727</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 16.01.90 | 13,2376 |
+| 17.01.90 | 13,4891 |
+| 18.01.90 | 13,7454 |
+| 19.01.90 | 14,0066 |
+| 20.01.90 | 14,2727 |
+| 21.01.90 | 14,2727 |
+| 22.01.90 | 14,2727 |
 
 SANDRO MARTINS SILVA
 

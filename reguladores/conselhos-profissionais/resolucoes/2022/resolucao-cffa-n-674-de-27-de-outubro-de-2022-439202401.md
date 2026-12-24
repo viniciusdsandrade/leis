@@ -25,13 +25,21 @@ O Conselho Federal de Fonoaudiologia, no uso das atribuições conferidas pela L
 
 CRFa 2ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>7.650.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>8.950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>7.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>6.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p><strong>15.150.000,00</strong></p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p><strong>15.150.000,00</strong></p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 7.650.000,00 | Despesas Correntes | 8.950.000,00 |
+| Receitas de Capital | 7.500.000,00 | Despesas de Capital | 6.200.000,00 |
+| Total Geral | **15.150.000,00** | Total Geral | **15.150.000,00** |
 
 **Art. 2º** Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 3ª Região, exercício 2022, conforme abaixo:
 
 CRFa 3ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.221.670,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.182.670,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>39.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p><strong>2.221.670,00</strong></p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p><strong>2.221.670,00</strong></p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.221.670,00 | Despesas Correntes | 2.182.670,00 |
+| Receitas de Capital |  | Despesas de Capital | 39.000,00 |
+| Total Geral | **2.221.670,00** | Total Geral | **2.221.670,00** |
 
 **Art. 3º** Esta Resolução entrará em vigor na data de sua publicação.
 

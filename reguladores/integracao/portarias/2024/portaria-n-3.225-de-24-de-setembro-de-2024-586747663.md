@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>São José do Rio Claro</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.2</p></td>      <td rowspan="1" colspan="1"><p>083</p></td>      <td rowspan="1" colspan="1"><p>09/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037452/2024-70</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MT | São José do Rio Claro | Incêndio Florestal - 1.4.1.3.2 | 083 | 09/09/2024 | 59051.037452/2024-70 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

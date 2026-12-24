@@ -23,7 +23,28 @@ O PROCURADOR-GERAL DA REPÚBLICA, no uso de suas atribuições que lhe confere o
 
 **Art. 2º** Remanejar 1 (um) cargo em comissão CC-6, da Lei nº 12.931, de 26de dezembro de 2013,existentena estrutura do Ministério Público Federal para estrutura da Escola Superior do Ministério Público da União.
 
-<table><tr></tr><tr><td><p>Nº de Cargos/ Funções</p></td><td><p>Denominação</p></td><td><p>Código</p></td></tr><tr><td></td><td><p>ESCOLA SUPERIOR DO MINISTÉRIO PÚBLICO DA UNIÃO</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>DIRETORIA-GERAL</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Diretor-Geral</p></td><td><p>NULA</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>GABINETE</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Assessor Nível VI</p></td><td><p>CC-6</p></td></tr><tr><td><p>1</p></td><td><p>Secretário Nível I</p></td><td><p>FC-1</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>DIRETORIA-GERAL ADJUNTA</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Diretor-Geral Adjunto</p></td><td><p>NULA</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>NÚCLEO DE CERIMONIAL</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>NÚCLEO DE ATENDIMENTO AO USUÁRIO</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Secretário Nível I</p></td><td><p>FC-1</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>NÚCLEO DE REGISTRO ACADÊMICO</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Secretário Nível I</p></td><td><p>FC-1</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>BIBLIOTECA</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-1</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>NÚCLEO DE PROGRAMAÇÃO VISUAL</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>NÚCLEO DE PROJETOS E PESQUISAS</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| Nº de Cargos/ Funções | Denominação | Código |
+| --- | --- | --- |
+|  | ESCOLA SUPERIOR DO MINISTÉRIO PÚBLICO DA UNIÃO |  |
+|  | DIRETORIA-GERAL |  |
+| 1 | Diretor-Geral | NULA |
+|  | GABINETE |  |
+| 1 | Assessor Nível VI | CC-6 |
+| 1 | Secretário Nível I | FC-1 |
+|  | DIRETORIA-GERAL ADJUNTA |  |
+| 1 | Diretor-Geral Adjunto | NULA |
+|  | NÚCLEO DE CERIMONIAL |  |
+| 1 | Chefe | FC-3 |
+|  | NÚCLEO DE ATENDIMENTO AO USUÁRIO |  |
+| 1 | Secretário Nível I | FC-1 |
+|  | NÚCLEO DE REGISTRO ACADÊMICO |  |
+| 1 | Secretário Nível I | FC-1 |
+|  | BIBLIOTECA |  |
+| 1 | Chefe | FC-1 |
+|  | NÚCLEO DE PROGRAMAÇÃO VISUAL |  |
+| 1 | Chefe | FC-3 |
+|  | NÚCLEO DE PROJETOS E PESQUISAS |  |
+| 1 | Chefe | FC-3 |
 
 **Art. 3º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

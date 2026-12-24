@@ -25,6 +25,8 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 114 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>TOSHIBA GLOBAL COMÉRCIO</p> <p>DE SOLUÇÕES PARA VAREJO</p> <p>(BRAZIL), LTDA</p> </td> <td> <p>15.372.542/0001-62</p> </td> <td> <p>Rod Jornalista Francisco Aguirre Proença, Km 9 SP 101, Edifício 60 (parte), Chácara Assay</p> <p>Hortolândia - SP</p> <p>CEP: 13.186-900</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| TOSHIBA GLOBAL COMÉRCIO<br>DE SOLUÇÕES PARA VAREJO<br>(BRAZIL), LTDA | 15.372.542/0001-62 | Rod Jornalista Francisco Aguirre Proença, Km 9 SP 101, Edifício 60 (parte), Chácara Assay<br>Hortolândia - SP<br>CEP: 13.186-900 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

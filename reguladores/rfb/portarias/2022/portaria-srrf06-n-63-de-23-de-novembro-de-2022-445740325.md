@@ -33,12 +33,20 @@ MÁRIO JOSÉ DEHON SÃO THIAGO SANTIAGO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades de atendimento presencial</p></td>      <td rowspan="1" colspan="1"><p>Horário do jogo</p></td>      <td rowspan="1" colspan="1"><p>Horário de atendimento ao público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Atendimento ao Contribuinte (CAC) e Agências.</p></td>      <td rowspan="1" colspan="1"><p>12h</p></td>      <td rowspan="1" colspan="1"><p>Não haverá atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13h</p></td>      <td rowspan="1" colspan="1"><p>8h às 10h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16h</p></td>      <td rowspan="1" colspan="1"><p>8h às 12h</p></td>     </tr>    </tbody>   </table>
+| Unidades de atendimento presencial | Horário do jogo | Horário de atendimento ao público |
+| --- | --- | --- |
+| Centro de Atendimento ao Contribuinte (CAC) e Agências. | 12h | Não haverá atendimento |
+|  | 13h | 8h às 10h |
+|  | 16h | 8h às 12h |
 
 Fica assegurado o atendimento ao interessado ou representante que se encontrar no interior da unidade de atendimento, ainda que após o horário previsto no presente anexo.
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atendimento</p></td>      <td rowspan="1" colspan="1"><p>Horário do jogo</p></td>      <td rowspan="1" colspan="1"><p>Horário de atendimento ao público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chat RFB</p></td>      <td rowspan="1" colspan="1"><p>12h</p></td>      <td rowspan="1" colspan="1"><p>Não haverá atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13h</p></td>      <td rowspan="1" colspan="1"><p>7h às 11h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16h</p></td>      <td rowspan="1" colspan="1"><p>7h às 13h</p></td>     </tr>    </tbody>   </table>
+| Atendimento | Horário do jogo | Horário de atendimento ao público |
+| --- | --- | --- |
+| Chat RFB | 12h | Não haverá atendimento |
+|  | 13h | 7h às 11h |
+|  | 16h | 7h às 13h |
 
 Fica assegurado o atendimento ao interessado ou representante que se encontrar na fila do chat, ainda que após o horário previsto no presente anexo.

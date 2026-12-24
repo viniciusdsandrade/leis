@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45844/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45844/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45844"
-sha256_texto: "e659a81d553c36aa2095183da1f8b9cccc8ce8195db98a19688478feb758c0a7"
+sha256_texto: "abee37d68c09bf0f42fdd6a086f283d9388d5e06b0e1bc756693c697f2fd5081"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 221, de 28 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>FRANTEX INDÚSTRIA E COMÉRCIO DE TECIDOS LTDA.</p>    </td>    <td>    <p>05.454.059/0001-73</p>    </td>    <td>    <p>19515.721042/2013-39</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FRANTEX INDÚSTRIA E COMÉRCIO DE TECIDOS LTDA. | 05.454.059/0001-73 | 19515.721042/2013-39 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 39, de 28 de junho de 2013, publicado no DOU nº 126, de 3 de julho de 2013, pág. 105. Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

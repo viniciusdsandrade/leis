@@ -37,7 +37,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 02 PR 03</p></td></tr><tr><td><p>II - denominação: HNSG - Hospital Nossa Senhora das Graças</p></td></tr><tr><td><p>III - CNPJ: 76.562.198/0001-69</p></td></tr><tr><td><p>IV - CNES: 0015318</p></td></tr><tr><td><p>V - endereço: Rua Alcides Munhoz, nº 433, Bairro: Mercês, Curitiba/PR, CEP: 80810-040</p></td></tr></table>
+I - Nº do SNT: 2 02 02 PR 03
+
+II - denominação: HNSG - Hospital Nossa Senhora das Graças
+
+III - CNPJ: 76.562.198/0001-69
+
+IV - CNES: 0015318
+
+V - endereço: Rua Alcides Munhoz, nº 433, Bairro: Mercês, Curitiba/PR, CEP: 80810-040
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,27 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 02 PR 04</p></td></tr><tr><td><p>II - responsável técnico: Júlio César Uili Coelho, cirurgião do aparelho digestivo, CRM 5072;</p></td></tr><tr><td><p>III - membro: Alexandre Coutinho Teixeira de Freitas, cirurgião do aparelho digestivo, CRM 13545;</p></td></tr><tr><td><p>IV - membro: Jorge Eduardo Fouto Matias, cirurgião do aparelho digestivo, CRM 9155;</p></td></tr><tr><td><p>V - membro: Eduardo José Brommelstroet Ramos, cirurgião do aparelho digestivo, CRM 16956;</p></td></tr><tr><td><p>VI - membro: Miguel Raduy Neto, anestesista, CRM 8422;</p></td></tr><tr><td><p>VII - membro: Rohnelt Machado de Oliveira, anestesista, CRM 8574;</p></td></tr><tr><td><p>VIII - membro: Marco Aurélio Raeder da Costa, cirurgião do aparelho digestivo, CRM 16549;</p></td></tr><tr><td><p>IX - membro: Alcindo Pissaia Júnior, gastroenterologista, CRM 15830;</p></td></tr><tr><td><p>X - membro: Cláudia Alexandra Pontes Ivantes, gastroenterologista, CRM 15109.</p></td></tr><tr><td><p>XI - membro: Daphne Benatti Gonçalves Morsoletto, gastroenterologista, CRM 26004.</p></td></tr></table>
+I - Nº do SNT 1 02 02 PR 04
+
+II - responsável técnico: Júlio César Uili Coelho, cirurgião do aparelho digestivo, CRM 5072;
+
+III - membro: Alexandre Coutinho Teixeira de Freitas, cirurgião do aparelho digestivo, CRM 13545;
+
+IV - membro: Jorge Eduardo Fouto Matias, cirurgião do aparelho digestivo, CRM 9155;
+
+V - membro: Eduardo José Brommelstroet Ramos, cirurgião do aparelho digestivo, CRM 16956;
+
+VI - membro: Miguel Raduy Neto, anestesista, CRM 8422;
+
+VII - membro: Rohnelt Machado de Oliveira, anestesista, CRM 8574;
+
+VIII - membro: Marco Aurélio Raeder da Costa, cirurgião do aparelho digestivo, CRM 16549;
+
+IX - membro: Alcindo Pissaia Júnior, gastroenterologista, CRM 15830;
+
+X - membro: Cláudia Alexandra Pontes Ivantes, gastroenterologista, CRM 15109.
+
+XI - membro: Daphne Benatti Gonçalves Morsoletto, gastroenterologista, CRM 26004.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -53,7 +81,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 16 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Rafael Borghi Mortati, ortopedista e traumatologista, CRM 23596.</p></td></tr></table>
+I - Nº do SNT 1 12 16 PR 03
+
+II - responsável técnico: Rafael Borghi Mortati, ortopedista e traumatologista, CRM 23596.
 
 **Art. 4°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7°e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

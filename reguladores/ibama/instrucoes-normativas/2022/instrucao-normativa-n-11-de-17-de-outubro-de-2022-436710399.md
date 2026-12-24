@@ -417,7 +417,10 @@ Caso haja mais de um componente, repetir todas as informações acima:
 
 composição qualitativa e quantitativa do produto remediador conforme será divulgado no registro; repetir linhas conforme necessidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Concentração* (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente biológico</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros ingredientes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+|  | Nome | Concentração\* (%) |
+| --- | --- | --- |
+| Agente biológico |  |  |
+| Outros ingredientes |  |  |
 
 \*indicar a concentração esperada dos componentes percentualmente em relação ao produto final.
 
@@ -709,7 +712,10 @@ Caso haja mais de um componente, repetir todas as informações acima:
 
 composição qualitativa e quantitativa do produto remediador conforme será divulgado no registro; repetir linhas conforme necessidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Concentração* (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente biológico</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros ingredientes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+|  | Nome | Concentração\* (%) |
+| --- | --- | --- |
+| Agente biológico |  |  |
+| Outros ingredientes |  |  |
 
 \*indicar a concentração esperada dos componentes percentualmente em relação ao produto final
 

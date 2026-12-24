@@ -25,12 +25,14 @@ Onde se lê:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FG - 06</p></td>      <td rowspan="1" colspan="1"><p>Secretaria da Coordenação Geral dos Cursos de Graduação SEC.CGCG</p></td>     </tr>    </tbody>   </table>
+| FG - 06 | Secretaria da Coordenação Geral dos Cursos de Graduação SEC.CGCG |
+| --- | --- |
 
 Leia-se:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Secretaria da Coordenação Geral dos Cursos de Graduação SEC.CGCG</p></td>     </tr>    </tbody>   </table>
+| - | Secretaria da Coordenação Geral dos Cursos de Graduação SEC.CGCG |
+| --- | --- |
 
 MARCELO BRITO CARNEIRO LEÃO

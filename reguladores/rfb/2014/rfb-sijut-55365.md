@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55365/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55365/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55365"
-sha256_texto: "9d115e8332d01595a483a7d955189df1d2c116fe4a44f6269f61cd99be2ff2cd"
+sha256_texto: "85f7ed44cd5413aa9c1325c569c28dd536e86902419fa1f5d3c330b806038983"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 13, de 19 de agosto de 2014
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 **Art. 1º** INCLUIR no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>709.844.500-25</p>  		</td>  		<td>  			<p>PAULA  			ALESSANDRA SILVA DA COSTA</p>  		</td>  		<td>  			<p>10521.720648/2014-84</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 709.844.500-25 | PAULA ALESSANDRA SILVA DA COSTA | 10521.720648/2014-84 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudantes de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			DE REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.01.032</p>  		</td>  		<td>  			<p>PAULA  			ALESSANDRA SILVA DA COSTA</p>  		</td>  		<td>  			<p>709.844.500-25</p>  		</td>  	</tr>  </table>
+| Nº DE REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.01.032 | PAULA ALESSANDRA SILVA DA COSTA | 709.844.500-25 |
 
 **Art. 3º** A Despachante Aduaneira deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40187/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40187/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40187"
-sha256_texto: "cc3fe8ad85a5f3b3a2b71a6bf31835a72b2dc8a4c18957b226728a3d9551dc57"
+sha256_texto: "4a455ff7030636dfb5e2cda38537da4937223ba53b01262fe8d9415b3b11b5e8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 113, de 12 de março de 2013
@@ -27,6 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 2º** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>CAESAR COMÉRCIO DE    ALIMENTOS E BEBIDAS LTDA </p>    </td>    <td>    <p>02.625.560/0001-67 </p>    </td>    <td>    <p>10980.722551/2012-37 </p>    </td>   </tr>   <tr>    <td>    <p>R.G. DOS SANTOS -    ELETROELETRÔNICOS </p>    </td>    <td>    <p>14.181.854/0001-26 </p>    </td>    <td>    <p>10980.728729/2012-53 </p>    </td>   </tr>   <tr>    <td>    <p>FRIGOLAR INDÚSTRIA E    COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA </p>    </td>    <td>    <p>00.242.844/0001-49 </p>    </td>    <td>    <p>11089.720010/2013-81 </p>    </td>   </tr>   <tr>    <td>    <p>FONSECA &amp; PIGARI    COMÉRCIO DE PRODUTOS GRÁFICOS LTDA </p>    </td>    <td>    <p>07.039.501/0001-20 </p>    </td>    <td>    <p>10907.720275/2013-36 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CAESAR COMÉRCIO DE ALIMENTOS E BEBIDAS LTDA | 02.625.560/0001-67 | 10980.722551/2012-37 |
+| R.G. DOS SANTOS - ELETROELETRÔNICOS | 14.181.854/0001-26 | 10980.728729/2012-53 |
+| FRIGOLAR INDÚSTRIA E COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA | 00.242.844/0001-49 | 11089.720010/2013-81 |
+| FONSECA &amp; PIGARI COMÉRCIO DE PRODUTOS GRÁFICOS LTDA | 07.039.501/0001-20 | 10907.720275/2013-36 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -269,10 +269,18 @@ NÍSIA TRINDADE LIMA
 
 INCENTIVO DE IMPLANTAÇÃO PARA NOVOS SERVIÇOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>VALOR UNITÁRIO (PARCELA ÚNICA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CeCo I</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CeCo II</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CeCo III</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>    </tbody>   </table>
+| TIPO DE SERVIÇO | VALOR UNITÁRIO (PARCELA ÚNICA) |
+| --- | --- |
+| CeCo I | R$ 20.000,00 |
+| CeCo II | R$ 20.000,00 |
+| CeCo III | R$ 20.000,00 |
 
 ## ANEXO 2
 
 INCENTIVO DE CUSTEIO PARA SERVIÇO HABILITADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CeCo I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.000, 00</p></td>      <td rowspan="1" colspan="1"><p>R$ 360.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CeCoII</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 420.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CeCo III</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 480.000,00</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO | QUANTIDADE | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- |
+| CeCo I | 1 | R$ 30.000, 00 | R$ 360.000,00 |
+| CeCoII | 1 | R$ 35.000,00 | R$ 420.000,00 |
+| CeCo III | 1 | R$ 40.000,00 | R$ 480.000,00 |

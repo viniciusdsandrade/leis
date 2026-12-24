@@ -23,7 +23,14 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andrea Beth Taylor</p></td>      <td rowspan="1" colspan="1"><p>Touro University (USA)</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Callum Foster Ross</p></td>      <td rowspan="1" colspan="1"><p>University of Chicago (USA)</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Megan Anne Holmes</p></td>      <td rowspan="1" colspan="1"><p>Duke University (USA)</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Myra Frances Laird</p></td>      <td rowspan="1" colspan="1"><p>University of Southern California (USA)</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janine Marie Wilayto</p></td>      <td rowspan="1" colspan="1"><p>Mercer University (USA)</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Claire Elizabeth Terhune</p></td>      <td rowspan="1" colspan="1"><p>University of Arkansas (USA)</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Andrea Beth Taylor | Touro University (USA) | Americana |
+| Callum Foster Ross | University of Chicago (USA) | Americana |
+| Megan Anne Holmes | Duke University (USA) | Americana |
+| Myra Frances Laird | University of Southern California (USA) | Americana |
+| Janine Marie Wilayto | Mercer University (USA) | Americana |
+| Claire Elizabeth Terhune | University of Arkansas (USA) | Americana |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade do município de Araçatuba, no estado de São Paulo, com autorização prévia da Associação e do Instituto Chico Mendes (ICMBio) SISBIO nº 77908-1 e o certificado CEUA, UNESP, Processo FOA nº 00151-2019.
 

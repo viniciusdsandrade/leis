@@ -23,7 +23,9 @@ O SUPERINTENDENTE DE OUTORGAS DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS, 
 
 I - EMBARCAÇÕES DA FROTA AUTORIZADA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>POSSE (PRÓPRIA OU AFRETADA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMTE MOISÉS</p></td>      <td rowspan="1" colspan="1"><p>220052158</p></td>      <td rowspan="1" colspan="1"><p>PRÓPRIA</p></td>     </tr>    </tbody>   </table>
+| NOME | INSCRIÇÃO | POSSE (PRÓPRIA OU AFRETADA) |
+| --- | --- | --- |
+| COMTE MOISÉS | 220052158 | PRÓPRIA |
 
 II - ESQUEMA OPERACIONAL
 
@@ -31,7 +33,15 @@ REGIÃO HIDROGRÁFICA AMAZÔNICA
 
 LINHA: CHAVES/PA - MACAPÁ/AP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PARTIDA</p></td>      <td rowspan="1" colspan="3"><p>CHEGADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Dia da Semana</p></td>      <td rowspan="1" colspan="1"><p>Horário</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Dia da Semana</p></td>      <td rowspan="1" colspan="1"><p>Horário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chaves/PA</p></td>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>23:00</p></td>      <td rowspan="1" colspan="1"><p>São Joaquim/PA</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>23:45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Joaquim/PA</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>23:55</p></td>      <td rowspan="1" colspan="1"><p>Macapá/AP</p></td>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>07:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Macapá/AP</p></td>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>20:00</p></td>      <td rowspan="1" colspan="1"><p>São Joaquim/PA</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>03:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Joaquim/PA</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>03:10</p></td>      <td rowspan="1" colspan="1"><p>Chaves/PA</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>04:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PARTIDA</td><td colspan="3">CHEGADA</td></tr>
+<tr><td>Local</td><td>Dia da Semana</td><td>Horário</td><td>Local</td><td>Dia da Semana</td><td>Horário</td></tr>
+<tr><td>Chaves/PA</td><td>Quarta-feira</td><td>23:00</td><td>São Joaquim/PA</td><td>Sexta-feira</td><td>23:45</td></tr>
+<tr><td>São Joaquim/PA</td><td>Sexta-feira</td><td>23:55</td><td>Macapá/AP</td><td>Quinta-feira</td><td>07:00</td></tr>
+<tr><td>Macapá/AP</td><td>Quinta-feira</td><td>20:00</td><td>São Joaquim/PA</td><td>Sexta-feira</td><td>03:00</td></tr>
+<tr><td>São Joaquim/PA</td><td>Sexta-feira</td><td>03:10</td><td>Chaves/PA</td><td>Sexta-feira</td><td>04:00</td></tr>
+</table>
 
 Obs.: Mediante solicitação da Autorizada, este Anexo poderá ser modificado por decisão da ANTAQ, que o manterá atualizado no site da Agência: www.gov.br/antaq/pt-br."
 

@@ -90,13 +90,21 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 52/14, efeitos a partir da d
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>% MVA INTERNA</p> </td> <td> <p>ALIQ. INTERNA</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 7%</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 12%</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 4%</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Suportes para camas (somiês), inclusive “Box”</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>143,06</p> </td> <td> <p>17%</p> </td> <td> <p>172,34%</p> </td> <td> <p>157,70%</p> </td> <td> <p>181,13%</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Colchões</p> </td> <td> <p>9404.2</p> </td> <td> <p>76,87</p> </td> <td> <p>17%</p> </td> <td> <p>98,18%</p> </td> <td> <p>87,52%</p> </td> <td> <p>104,57%</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Travesseiros, pillow e protetores de colchões    </p> </td> <td> <p>9404.90.00</p> </td> <td> <p>83,54</p> </td> <td> <p>17%</p> </td> <td> <p>105,65%</p> </td> <td> <p>94,60%</p> </td> <td> <p>112,29%</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH | % MVA INTERNA | ALIQ. INTERNA | % MVA AJUSTADA ORIGEM 7% | % MVA AJUSTADA ORIGEM 12% | % MVA AJUSTADA ORIGEM 4% |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Suportes para camas (somiês), inclusive “Box” | 9404.10.00 | 143,06 | 17% | 172,34% | 157,70% | 181,13% |
+| 2 | Colchões | 9404.2 | 76,87 | 17% | 98,18% | 87,52% | 104,57% |
+| 3 | Travesseiros, pillow e protetores de colchões | 9404.90.00 | 83,54 | 17% | 105,65% | 94,60% | 112,29% |
 
 Redação original em vigor de 01.11.11 até a data prevista no Decreto do Poder Executivo.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH</p> </td> <td> <p>% MVA</p> <p>INTERNA</p> </td> <td> <p>ALIQ.</p> <p>INTERNA</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>159,34</p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Colchões, inclusive Box</p> </td> <td> <p>9404.2</p> </td> <td> <p>88,72</p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Travesseiros e pillow</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>95,84</p> </td> <td> <p>17%</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NBM/SH | % MVA<br>INTERNA | ALIQ.<br>INTERNA |
+| --- | --- | --- | --- | --- |
+| 1 | Suportes elásticos para cama | 9404.10.00 | 159,34 | 17% |
+| 2 | Colchões, inclusive Box | 9404.2 | 88,72 | 17% |
+| 3 | Travesseiros e pillow | 9404.90.00 | 95,84 | 17% |
 
 RETIFICAÇÃO
 

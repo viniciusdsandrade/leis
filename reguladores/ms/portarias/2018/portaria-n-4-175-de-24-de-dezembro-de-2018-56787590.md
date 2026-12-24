@@ -29,4 +29,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Entidade</p></td><td><p>Nº da Proposta</p></td><td><p>Valor Total da Proposta (R$)</p></td><td><p>Código da Emenda</p></td><td><p>Valor por Parlamentar (R$)</p></td><td><p>Funcional Programática</p></td><td><p>Valor Total da Proposta (R$)</p></td></tr><tr><td><p>CE</p></td><td><p>SANTANA DO CARIRI</p></td><td><p>FUNDO ESTADUAL DE SAÚDE - FUNDES</p></td><td><p>11431917000118009</p></td><td><p>118.712,00</p></td><td><p>20830007</p></td><td><p>118.712,00</p></td><td><p>10301201585810023</p></td><td><p>118.712,00</p></td></tr></table>
+| UF | Município | Entidade | Nº da Proposta | Valor Total da Proposta (R$) | Código da Emenda | Valor por Parlamentar (R$) | Funcional Programática | Valor Total da Proposta (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | SANTANA DO CARIRI | FUNDO ESTADUAL DE SAÚDE - FUNDES | 11431917000118009 | 118.712,00 | 20830007 | 118.712,00 | 10301201585810023 | 118.712,00 |

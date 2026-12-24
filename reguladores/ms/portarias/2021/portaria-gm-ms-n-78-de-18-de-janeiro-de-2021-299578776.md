@@ -97,7 +97,21 @@ EDUARDO PAZUELLO
 
 "ANEXO 4 DO ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>N° Absoluto de casos de violência notificados por serviços de saúde no período de referência XX, Ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código IBGE do Município</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Município</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo da vítima</p></td>      <td rowspan="1" colspan="1"><p>Feminino / Masculino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa etária da vítima</p></td>      <td rowspan="1" colspan="1"><p>FX 18 a 24 / FX 25 a 59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raça/cor da vítima</p></td>      <td rowspan="1" colspan="1"><p>Branca / Preta/ Parda/ Amarela / indígena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local de ocorrência</p></td>      <td rowspan="1" colspan="1"><p>Residência / Habitação Coletiva / Via Pública / Ambiente de trabalho / Escola / Creche / estabelecimento de saúde / instituição Socioeducativa / Instituição de longa permanência / instituição prisional / Terreno baldio / bar ou similar / outro ___ / Ignorado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bairro de ocorrência*</p></td>      <td rowspan="1" colspan="1"><p>Nome do Bairro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo da Violência</p></td>      <td rowspan="1" colspan="1"><p>Física; Psicológica/moral; Negligência/Abandono / Sexual / Tráfico de seres humanos / Trabalho infantil / Patrimonial / Outro__</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se violência de repetição</p></td>      <td rowspan="1" colspan="1"><p>Sim / Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo do provável autor/a</p></td>      <td rowspan="1" colspan="1"><p>Feminino / Masculino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vínculo com o provável autor/a</p></td>      <td rowspan="1" colspan="1"><p>Pai / mãe / Padrasto / Madrasta / Cônjuge / Ex-Cônjuge / Namorado (a) / Amigo-Conhecido / desconhecido / Cuidador / Patrão-Chefe / Pessoa com relação institucional / Outros __</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">N° Absoluto de casos de violência notificados por serviços de saúde no período de referência XX, Ano</td></tr>
+<tr><td>Código IBGE do Município</td><td></td></tr>
+<tr><td>Nome do Município</td><td></td></tr>
+<tr><td>Sexo da vítima</td><td>Feminino / Masculino</td></tr>
+<tr><td>Faixa etária da vítima</td><td>FX 18 a 24 / FX 25 a 59</td></tr>
+<tr><td>Raça/cor da vítima</td><td>Branca / Preta/ Parda/ Amarela / indígena</td></tr>
+<tr><td>Local de ocorrência</td><td>Residência / Habitação Coletiva / Via Pública / Ambiente de trabalho / Escola / Creche / estabelecimento de saúde / instituição Socioeducativa / Instituição de longa permanência / instituição prisional / Terreno baldio / bar ou similar / outro ___ / Ignorado</td></tr>
+<tr><td>Bairro de ocorrência*</td><td>Nome do Bairro</td></tr>
+<tr><td>Tipo da Violência</td><td>Física; Psicológica/moral; Negligência/Abandono / Sexual / Tráfico de seres humanos / Trabalho infantil / Patrimonial / Outro__</td></tr>
+<tr><td>Se violência de repetição</td><td>Sim / Não</td></tr>
+<tr><td>Sexo do provável autor/a</td><td>Feminino / Masculino</td></tr>
+<tr><td>Vínculo com o provável autor/a</td><td>Pai / mãe / Padrasto / Madrasta / Cônjuge / Ex-Cônjuge / Namorado (a) / Amigo-Conhecido / desconhecido / Cuidador / Patrão-Chefe / Pessoa com relação institucional / Outros __</td></tr>
+</table>
 
 FONTE: Sistema de Informação de Agravos de Notificação (SINAN)
 

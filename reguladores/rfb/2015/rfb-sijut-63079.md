@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63079/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63079/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63079"
-sha256_texto: "19f2a787a8cb07f02cf98663353af6ee7065ed728815a403e6dbda02faab5fce"
+sha256_texto: "dd599869b9ad028b5226c99081b87c2356188a6bbc64f3b2025408c0d8025e22"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 95, de 10 de abril de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 238.854 (duzentos e trinta e oito mil, oitocentos e cinquenta e quatro) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>140.676</p>  		</td>  		<td>  			<p>11.723  			  			</p>  		</td>  		<td>  			<p>Grand  			Old Parr</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>74.292  			  			</p>  		</td>  		<td>  			<p>12.382  			  			</p>  		</td>  		<td>  			<p>Johnnie  			Walker Red Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 1500 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.924  			  			</p>  		</td>  		<td>  			<p>1.327  			  			</p>  		</td>  		<td>  			<p>Logan</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 700 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7.962</p>  		</td>  		<td>  			<p>1.327</p>  		</td>  		<td>  			<p>Johnnie  			WalKer Blue Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima  			de 12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 140.676 | 11.723 | Grand Old Parr | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 74.292 | 12.382 | Johnnie Walker Red Label | Uísque escocês em caixas de 6 garrafas de 1500 ml 40 GL idade até 8 anos. |
+| 15.924 | 1.327 | Logan | Uísque escocês em caixas de 12 garrafas de 700 ml 40 GL idade até 8 anos. |
+| 7.962 | 1.327 | Johnnie WalKer Blue Label | Uísque escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

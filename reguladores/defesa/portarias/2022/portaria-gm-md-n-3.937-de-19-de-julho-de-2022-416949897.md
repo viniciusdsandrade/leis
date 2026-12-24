@@ -79,4 +79,8 @@ PAULO SÉRGIO NOGUEIRA DE OLIVEIRA
 
 TABELA SALARIAL DE AUXILIARES LOCAIS NOS ESCRITÓRIOS DO CONSELHEIRO MILITAR DO BRASIL JUNTO À ORGANIZAÇÃO DAS NAÇÕES UNIDAS EM NOVA IORQUE E DA REPRESENTAÇÃO DO BRASIL NA JUNTA INTERAMERICANA DE DEFESA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Mínimo (US$)</p></td>      <td rowspan="1" colspan="1"><p>Máximo (US$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auxiliar de Apoio</p></td>      <td rowspan="1" colspan="1"><p>2.567,75</p></td>      <td rowspan="1" colspan="1"><p>5.135,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auxiliar Administrativo</p></td>      <td rowspan="1" colspan="1"><p>2.853,06</p></td>      <td rowspan="1" colspan="1"><p>5.820,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>3.170,07</p></td>      <td rowspan="1" colspan="1"><p>6.594,28</p></td>     </tr>    </tbody>   </table>
+| Categoria | Mínimo (US$) | Máximo (US$) |
+| --- | --- | --- |
+| Auxiliar de Apoio | 2.567,75 | 5.135,50 |
+| Auxiliar Administrativo | 2.853,06 | 5.820,24 |
+| Assistente | 3.170,07 | 6.594,28 |

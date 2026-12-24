@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63774/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63774/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63774"
-sha256_texto: "e2585a50583c2f2f915b4cc5cc5ebdd58bf170a3828d47d1d57f6d1fbe0bc167"
+sha256_texto: "f5db300360837c0338260a55fb0f1bea55c03b233cb388bdc64ad8c9636b3a4a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 109, de 5 de maio de 2015
@@ -27,6 +27,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.000</p>  		</td>  		<td>  			<p>500</p>  		</td>  		<td>  			<p>Infiel</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 13,5%  			Vol, safra 2012.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>600</p>  		</td>  		<td>  			<p>100</p>  		</td>  		<td>  			<p>Infiel</p>  		</td>  		<td>  			<p>Vinho  			branco português, em caixas de 6 garrafas de 750 ml, 13%  			Vol, safra 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>90</p>  		</td>  		<td>  			<p>Kasta</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 13% Vol,  			safra 2012.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>300</p>  		</td>  		<td>  			<p>50</p>  		</td>  		<td>  			<p>Kasta</p>  		</td>  		<td>  			<p>Vinho  			branco português, em caixas de 6 garrafas de 750 ml, 13%  			Vol, safra 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>300</p>  		</td>  		<td>  			<p>50</p>  		</td>  		<td>  			<p>Look’s  			Grande Reserva</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 15% Vol,  			safra 2011.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>180</p>  		</td>  		<td>  			<p>30</p>  		</td>  		<td>  			<p>Quinta  			Vale D’ Aldeia</p>  		</td>  		<td>  			<p>Vinho  			branco português, em caixas de 6 garrafas de 750 ml, 13%  			Vol, safra 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120</p>  		</td>  		<td>  			<p>20</p>  		</td>  		<td>  			<p>Quinta  			Vale D’ Aldeia</p>  		</td>  		<td>  			<p>Vinho  			rosé português, em caixas de 6 garrafas de 750 ml,  			13,5% Vol, safra 2013.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.000 | 500 | Infiel | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2012. |
+| 600 | 100 | Infiel | Vinho branco português, em caixas de 6 garrafas de 750 ml, 13% Vol, safra 2014. |
+| 540 | 90 | Kasta | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 13% Vol, safra 2012. |
+| 300 | 50 | Kasta | Vinho branco português, em caixas de 6 garrafas de 750 ml, 13% Vol, safra 2014. |
+| 300 | 50 | Look’s Grande Reserva | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 15% Vol, safra 2011. |
+| 180 | 30 | Quinta Vale D’ Aldeia | Vinho branco português, em caixas de 6 garrafas de 750 ml, 13% Vol, safra 2014. |
+| 120 | 20 | Quinta Vale D’ Aldeia | Vinho rosé português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2013. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

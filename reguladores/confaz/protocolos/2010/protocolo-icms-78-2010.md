@@ -57,7 +57,12 @@ IV - o *caput* da cláusula quarta:
 
 “Cláusula quarta Nas operações interestaduais realizadas entre estabelecimentos de empresas interdependentes, o **remetente deverá adotar as seguintes MVAs ajustadas:**
 
-<table><tr><td colspan="4">     <p>      MVA Ajustada     </p>    </td>   </tr><tr><td colspan="4">     <p>      Alíquota interna no Estado de destino     </p>    </td>   </tr><tr><td>     <p>      12%     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>    <td>     <p>      25%     </p>    </td>   </tr><tr><td>     <p>      177,19%     </p>    </td>    <td>     <p>      193,89%     </p>    </td>    <td>     <p>      197,47%     </p>    </td>    <td>     <p>      225,24%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="4">MVA Ajustada</td></tr>
+<tr><td colspan="4">Alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>25%</td></tr>
+<tr><td>177,19%</td><td>193,89%</td><td>197,47%</td><td>225,24%</td></tr>
+</table>
 
 .”.
 

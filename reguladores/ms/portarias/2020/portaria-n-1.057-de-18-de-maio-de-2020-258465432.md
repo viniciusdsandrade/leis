@@ -45,4 +45,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>Nº DE EMAD 1</p></td><td><p>Nº DE EMAP</p></td><td><p>VALOR ANUAL A SER DEDUZIDO EMAD 1</p></td><td><p>VALOR ANUAL A SER DEDUZIDO EMAP</p></td><td><p>VALOR ANUAL A SER DEDUZIDO TOTAL</p></td></tr><tr><td><p>PB</p></td><td><p>250370</p></td><td><p>CAJAZEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>72.000,00</p></td><td><p>72.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p></p></td><td><p>600.000,00</p></td><td><p></p></td><td><p>600.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p></p></td><td><p>600.000,00</p></td><td><p></p></td><td><p>600.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.200.000,00</p></td><td><p>72.000,00</p></td><td><p>1.272.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | Nº DE EMAD 1 | Nº DE EMAP | VALOR ANUAL A SER DEDUZIDO EMAD 1 | VALOR ANUAL A SER DEDUZIDO EMAP | VALOR ANUAL A SER DEDUZIDO TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250370 | CAJAZEIRAS | MUNICIPAL |  | 1 |  | 72.000,00 | 72.000,00 |
+| SP | 352940 | MAUÁ | MUNICIPAL | 1 |  | 600.000,00 |  | 600.000,00 |
+| BA | 292740 | SALVADOR | MUNICIPAL | 1 |  | 600.000,00 |  | 600.000,00 |
+| TOTAL | 1.200.000,00 | 72.000,00 | 1.272.000,00 |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45317/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45317"
-sha256_texto: "d165d85441a3993d6a971494078644a7806e93435d5b9cfc8fe3c6c402ad021d"
+sha256_texto: "71e1c588d09cb5cb7b5908b6969e487cc81b2f855321863abc8911a85589c8bb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 64, de 28 de agosto de 2013
@@ -31,7 +31,22 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>14.762.966/0001-70 </p>    </td>    <td>    <p>CACHAÇA ITARANINHA    (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>CANELINHA REGGIANI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGINOFF MARACUJÁ </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGINOFF KIWI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGINOFF FRUTAS VERMELHAS </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGINOFF BLUEBERRY </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGINOFF BLACK </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGINOFF GREEN APPLE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>M E N D O R E TO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>REGGIMEL </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>GENGI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>PEPPERMINT REGGIANI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>PESSEGANI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>31.470.024/0001-38 </p>    </td>    <td>    <p>JEROPINGA REGGIANI    (JEROPIGA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 14.762.966/0001-70 | CACHAÇA ITARANINHA (RECIPIENTE RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | G |
+| 31.470.024/0001-38 | CANELINHA REGGIANI | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGINOFF MARACUJÁ | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGINOFF KIWI | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGINOFF FRUTAS VERMELHAS | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGINOFF BLUEBERRY | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGINOFF BLACK | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGINOFF GREEN APPLE | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | M E N D O R E TO | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | REGGIMEL | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | GENGI | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | PEPPERMINT REGGIANI | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | PESSEGANI | De 671ml até 1000ml | 2206.00.90 | D |
+| 31.470.024/0001-38 | JEROPINGA REGGIANI (JEROPIGA) | De 671ml até 1000ml | 2204.21.00 | C |
 
 IVON PONTES SCHAYDER
 

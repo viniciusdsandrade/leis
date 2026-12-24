@@ -107,4 +107,18 @@ IMPORTADAS – ARMANEZAMENTO PR
 
 PREVISÃO
 
-<table><tr><td colspan="3">      <p>       ARMAZENAMENTO - PR – 2013      </p>     </td>    </tr><tr><td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       NCM      </p>     </td>     <td>      <p>       QUANT KG      </p>     </td>    </tr><tr><td>      <p>       UREIA      </p>     </td>     <td>      <p>       3102.10.10      </p>     </td>     <td>      <p>       47.825.000      </p>     </td>    </tr><tr><td>      <p>       UREIA GR      </p>     </td>     <td>      <p>       3102.10.10      </p>     </td>     <td>      <p>       1.360.000      </p>     </td>    </tr><tr><td>      <p>       SAF SULFATO AMONIO (GR)      </p>     </td>     <td>      <p>       3102.21.00      </p>     </td>     <td>      <p>       13.690.000      </p>     </td>    </tr><tr><td>      <p>       SAF SULFATO AMONIO (STD)      </p>     </td>     <td>      <p>       3102.21.00      </p>     </td>     <td>      <p>       21.835.000      </p>     </td>    </tr><tr><td>      <p>       SSP SUPERFOSFATO  SIMPLES      </p>     </td>     <td>      <p>       3103.10.10      </p>     </td>     <td>      <p>       15.150.000      </p>     </td>    </tr><tr><td>      <p>       TSP SUPERFOSFATO TRIPLO      </p>     </td>     <td>      <p>       3103.10.30      </p>     </td>     <td>      <p>       23.025.000      </p>     </td>    </tr><tr><td>      <p>       KLC CLORETO POTASSIO      </p>     </td>     <td>      <p>       3104.20.90      </p>     </td>     <td>      <p>       133.765.000      </p>     </td>    </tr><tr><td>      <p>       DAP (DI-AMÔNIO FOSFATO)      </p>     </td>     <td>      <p>       3105.30.10      </p>     </td>     <td>      <p>       800.000      </p>     </td>    </tr><tr><td>      <p>       MAP (MONO-AMÔNIO FOSFATO)      </p>     </td>     <td>      <p>       3105.40.00      </p>     </td>     <td>      <p>       35.655.000      </p>     </td>    </tr><tr><td>      <p>       NP-Fertilizantes minerais com nitrogênio (azoto)    e fósforo      </p>     </td>     <td>      <p>       3105.59.00      </p>     </td>     <td>      <p>       10.690.000      </p>     </td>    </tr><tr><td>      <p>       TOTAL      </p>     </td>     <td>      <p>              </p>     </td>     <td>      <p>       303.795.000      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="3">ARMAZENAMENTO - PR – 2013</td></tr>
+<tr><td>DESCRIÇÃO</td><td>NCM</td><td>QUANT KG</td></tr>
+<tr><td>UREIA</td><td>3102.10.10</td><td>47.825.000</td></tr>
+<tr><td>UREIA GR</td><td>3102.10.10</td><td>1.360.000</td></tr>
+<tr><td>SAF SULFATO AMONIO (GR)</td><td>3102.21.00</td><td>13.690.000</td></tr>
+<tr><td>SAF SULFATO AMONIO (STD)</td><td>3102.21.00</td><td>21.835.000</td></tr>
+<tr><td>SSP SUPERFOSFATO SIMPLES</td><td>3103.10.10</td><td>15.150.000</td></tr>
+<tr><td>TSP SUPERFOSFATO TRIPLO</td><td>3103.10.30</td><td>23.025.000</td></tr>
+<tr><td>KLC CLORETO POTASSIO</td><td>3104.20.90</td><td>133.765.000</td></tr>
+<tr><td>DAP (DI-AMÔNIO FOSFATO)</td><td>3105.30.10</td><td>800.000</td></tr>
+<tr><td>MAP (MONO-AMÔNIO FOSFATO)</td><td>3105.40.00</td><td>35.655.000</td></tr>
+<tr><td>NP-Fertilizantes minerais com nitrogênio (azoto) e fósforo</td><td>3105.59.00</td><td>10.690.000</td></tr>
+<tr><td>TOTAL</td><td></td><td>303.795.000</td></tr>
+</table>

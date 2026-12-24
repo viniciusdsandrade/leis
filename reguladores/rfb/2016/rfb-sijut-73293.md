@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73293/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73293/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73293"
-sha256_texto: "b055911e9922e4fd522efa52025b3549823ebd64edc5c1dc66d403da8782834b"
+sha256_texto: "c12843630e32e5e8dff0eadd25995d474952f95494f6069827ef890871dfdaa9"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/CVL nº 19, de 27 de abril de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CASCAVEL/PR, tendo em vista a compet�
 
 Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas no art. 5~~º~~, incisos II e XI da Lei n~~º~~ 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000; suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos - a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de maio de 2016, conforme proposta de exclusão exarada no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ   			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>75.205.609/0001-04   			  			</p>  		</td>  		<td>  			<p>C.  			T. LAZZARETTI - ME</p>  		</td>  		<td>  			<p>10935-721221/2016-01</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 75.205.609/0001-04 | C. T. LAZZARETTI - ME | 10935-721221/2016-01 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

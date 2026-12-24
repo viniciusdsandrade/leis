@@ -75,4 +75,10 @@ ARISTÓTELES CADIDÉ DA SILVA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>NATAL</p></td><td><p>21/12/2018</p></td><td><p>sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>22/12/2018</p></td><td><p>Sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>25/12/2018</p></td><td><p>terça-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p>ANO NOVO</p></td><td><p>28/12/2018</p></td><td><p>sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>29/12/2018</p></td><td><p>Sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>01/01/2019</p></td><td><p>terça-feira</p></td><td><p>16:00 às 22:00</p></td></tr></table>
+| NATAL | 21/12/2018 | sexta-feira | 16:00 às 22:00 |
+| --- | --- | --- | --- |
+|  | 22/12/2018 | Sábado | 06:00 às 12:00 |
+|  | 25/12/2018 | terça-feira | 16:00 às 22:00 |
+| ANO NOVO | 28/12/2018 | sexta-feira | 16:00 às 22:00 |
+|  | 29/12/2018 | Sábado | 06:00 às 12:00 |
+|  | 01/01/2019 | terça-feira | 16:00 às 22:00 |

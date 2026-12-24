@@ -19,6 +19,24 @@ PORTARIA Nº 6, DE 13 DE JANEIRO DE 2020
 
 O Coordenador de Política de Classificação Indicativa Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Título: FAST &amp; FURIOUS CROSSROADS (Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): BANDAI NAMCO ENTERTAINMENT AMERICA</p></td></tr><tr><td><p>Distribuidor(es): RIMO</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Categoria: Aventura/Corrida</p></td></tr><tr><td><p>Plataforma: Xbox ONE/Computador/PlayStation 4</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Violência</p></td></tr><tr><td><p>Processo: 08017.001988/2019-75</p></td></tr><tr><td><p>Requerente: BANDAI NAMCO ENTERTAINMENT AMERICA INC.</p></td></tr></table>
+Título: FAST &amp; FURIOUS CROSSROADS (Estados Unidos da América - 2020)
+
+Produtor(es): BANDAI NAMCO ENTERTAINMENT AMERICA
+
+Distribuidor(es): RIMO
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Categoria: Aventura/Corrida
+
+Plataforma: Xbox ONE/Computador/PlayStation 4
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência
+
+Processo: 08017.001988/2019-75
+
+Requerente: BANDAI NAMCO ENTERTAINMENT AMERICA INC.
 
 EDUARDO DE ARAÚJO NEPOMUCENO

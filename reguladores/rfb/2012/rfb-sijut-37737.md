@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/37737/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/37737/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "37737"
-sha256_texto: "7be6b10c2fedd7266e9ab937e766c036c4fa88706ca0cb46190a4da028947a36"
+sha256_texto: "d9225ea1e82e5c48f31ae90a790d605e02e2b2e8a040d806357052ea4fa66ac4"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 900, de 11 de abril de 2012
@@ -29,7 +29,11 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL no uso da atribuição que lhe confer
 
 Chefes de Equipe
 
-<table>   <tr>    <td>    <p>Região Fiscal </p>    </td>    <td>    <p>Unidades </p>    </td>    <td>    <p>Categoria </p>    </td>    <td>    <p>Cargo/Função </p>    </td>    <td>    <p>Quantitativo </p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>9ª </p>    </td>    <td rowspan="2">    <p>ALF - Porto de Itajaí (SC) </p>    </td>    <td>    <p>EAD </p>    </td>    <td>    <p>FG 2 </p>    </td>    <td>    <p>2 </p>    </td>   </tr>   <tr>    <td>    <p>E AT </p>    </td>    <td>    <p>FG 2 </p>    </td>    <td>    <p>1 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantitativo</td></tr>
+<tr><td rowspan="2">9ª</td><td rowspan="2">ALF - Porto de Itajaí (SC)</td><td>EAD</td><td>FG 2</td><td>2</td></tr>
+<tr><td>E AT</td><td>FG 2</td><td>1</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

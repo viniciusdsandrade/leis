@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. InstitutoFiladélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Jose  Marcos Nabhan       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             00.157.585/0001-58       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0392011, nome: STORE AGE, versão:  3.1, código MD-5: 49CE11C67B0033DD57B26EE905EAD793       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Jose Marcos Nabhan | 00.157.585/0001-58 | Laudo de Análise Funcional de PAF-ECF número IFL0392011, nome: STORE AGE, versão: 3.1, código MD-5: 49CE11C67B0033DD57B26EE905EAD793 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

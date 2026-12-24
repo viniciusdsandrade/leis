@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45838/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45838/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45838"
-sha256_texto: "d228d0c0dc62834a9f497cc5f2ae572409197a64c4d682c85a7149eaa72ea919"
+sha256_texto: "0f8b6b629c167b88c2b6bcaaf5827334922cbb5686bd2f25c2758ea797464ff9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 215, de 28 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p> Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>RC RODRIGUES EMPREITEIRA DE  CONSTRUÇÃO CIVIL LTDA.</p>    </td>    <td>    <p>00.414.069/0001-61</p>    </td>    <td>    <p>19515.722430/2012-56</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| RC RODRIGUES EMPREITEIRA DE CONSTRUÇÃO CIVIL LTDA. | 00.414.069/0001-61 | 19515.722430/2012-56 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 37, de 28 de junho de 2013, publicado no DOU nº 126, de 3 de julho de 2013, pág. 104, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

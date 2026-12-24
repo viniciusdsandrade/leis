@@ -27,4 +27,10 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CRMV SECUNDÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISABELA APARECIDA DA LUZ</p></td>      <td rowspan="1" colspan="1"><p>19279</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS MALLMANN LOF</p></td>      <td rowspan="1" colspan="1"><p>19277</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MONIQUE BURNETT DA LUZ</p></td>      <td rowspan="1" colspan="1"><p>18358</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NADINE MARIA NANN BAIOTTO</p></td>      <td rowspan="1" colspan="1"><p>17457</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA BORGES MACHADO</p></td>      <td rowspan="1" colspan="1"><p>15565</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>5884</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>    </tbody>   </table>
+| Nome: | CRMV PRIMÁRIO | UF | CRMV SECUNDÁRIO | UF |
+| --- | --- | --- | --- | --- |
+| ISABELA APARECIDA DA LUZ | 19279 | RS |  |  |
+| LUCAS MALLMANN LOF | 19277 | RS |  |  |
+| MONIQUE BURNETT DA LUZ | 18358 | RS |  |  |
+| NADINE MARIA NANN BAIOTTO | 17457 | RS |  |  |
+| RENATA BORGES MACHADO | 15565 | RS | 5884 | MT |

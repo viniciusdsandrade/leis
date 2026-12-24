@@ -27,4 +27,7 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>ÁREA</p></td><td><p>SEGMENTO</p></td><td><p>NÍVEL</p></td></tr><tr><td><p>GOLI ALMERINDA DE SALES GUERREIRO</p></td><td><p>28493478504</p></td><td><p>Diversidade Cultural</p></td><td><p>Patrimônio Cultural Afro-brasileiro - Cultura Afro-brasileira - Práticas, representações e conhecimentos tradicionais - Festas Populares - Folguedos da cultura tradicional - Capoeira</p></td><td><p>Nível III</p></td></tr><tr><td><p>MARIA JEANINE DE MIRANDA SALVATERRA</p></td><td><p>37519310744</p></td><td><p>Humanidades</p></td><td><p>Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico</p></td><td><p>Nível III</p></td></tr></table>
+| NOME | CPF | ÁREA | SEGMENTO | NÍVEL |
+| --- | --- | --- | --- | --- |
+| GOLI ALMERINDA DE SALES GUERREIRO | 28493478504 | Diversidade Cultural | Patrimônio Cultural Afro-brasileiro - Cultura Afro-brasileira - Práticas, representações e conhecimentos tradicionais - Festas Populares - Folguedos da cultura tradicional - Capoeira | Nível III |
+| MARIA JEANINE DE MIRANDA SALVATERRA | 37519310744 | Humanidades | Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico | Nível III |

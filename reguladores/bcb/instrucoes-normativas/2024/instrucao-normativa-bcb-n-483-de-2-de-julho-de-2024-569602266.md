@@ -29,7 +29,12 @@ O Chefe do Departamento do Meio Circulante (Mecir), no exercício das atribuiç�
 
 VIII - encaminhar, para exame, as cédulas e moedas metálicas nacionais referidas no caput, acompanhadas do documento Recibo de Encaminhamento (RE), em duas vias, conforme modelo constante do Anexo 1 desta IN, às seguintes representações do Mecir, conforme o estado da federação onde ocorreu a retenção, a saber:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE DO MECIR ONDE DEVERÁ SER FEITA A ENTREGA DAS CÉDULAS E MOEDAS NACIONAIS TIDAS COMO FALSAS OU DE LEGITIMIDADE DUVIDOSA RETIDAS PELAS INSTITUIÇÕES FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>ESTADO ONDE OCORREU A RETENÇÃO DAS CÉDULAS E MOEDAS NACIONAIS TIDAS COMO FALSAS OU DE LEGITIMIDADE DUVIDOSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rondônia, Roraima, Sergipe e Tocantins.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>São Paulo, Paraná e Santa Catarina</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE DO MECIR ONDE DEVERÁ SER FEITA A ENTREGA DAS CÉDULAS E MOEDAS NACIONAIS TIDAS COMO FALSAS OU DE LEGITIMIDADE DUVIDOSA RETIDAS PELAS INSTITUIÇÕES FINANCEIRAS | ESTADO ONDE OCORREU A RETENÇÃO DAS CÉDULAS E MOEDAS NACIONAIS TIDAS COMO FALSAS OU DE LEGITIMIDADE DUVIDOSA |
+| --- | --- |
+| Belo Horizonte | Minas Gerais |
+| Porto Alegre | Rio Grande do Sul |
+| Rio de Janeiro | Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rondônia, Roraima, Sergipe e Tocantins. |
+| São Paulo | São Paulo, Paraná e Santa Catarina |
 
 ............................................................................................................................................................................................................................................................................. "(NR)
 

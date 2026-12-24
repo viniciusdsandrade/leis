@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em DRC, o estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>FUNDAÇÃO HOSPITAL ADRIANO JORGE</p></td><td><p>2012685</p></td><td><p>ESTADUAL</p></td><td><p>15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 130260 | MANAUS | FUNDAÇÃO HOSPITAL ADRIANO JORGE | 2012685 | ESTADUAL | 15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Estadual de Saúde do Amazonas, IBGE 130000, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

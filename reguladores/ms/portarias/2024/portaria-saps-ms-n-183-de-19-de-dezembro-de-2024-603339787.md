@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140150/2023-81</p></td>      <td rowspan="1" colspan="1"><p>XXX.918.903-XX</p></td>      <td rowspan="1" colspan="1"><p>VANDERLAN CARVALHO DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>2105736</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>MARACACUMÉ</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.173208/2023-72</p></td>      <td rowspan="1" colspan="1"><p>XXX.492.613-XX</p></td>      <td rowspan="1" colspan="1"><p>JOAO VITOR SILVA MANICA</p></td>      <td rowspan="1" colspan="1"><p>4106107</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>PARANAGUÁ</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140150/2023-81 | XXX.918.903-XX | VANDERLAN CARVALHO DE ARAUJO | 2105736 | MA | MARACACUMÉ | 04/12/2023 |
+| 25000.173208/2023-72 | XXX.492.613-XX | JOAO VITOR SILVA MANICA | 4106107 | PR | PARANAGUÁ | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140150/2023-81</p></td>      <td rowspan="1" colspan="1"><p><em>XXX.918.903-XX</em></p></td>      <td rowspan="1" colspan="1"><p>VANDERLAN CARVALHO DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>4106323</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>PARANAGUÁ</p></td>      <td rowspan="1" colspan="1"><p>14/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.173208/2023-72</p></td>      <td rowspan="1" colspan="1"><p>XXX.492.613-XX</p></td>      <td rowspan="1" colspan="1"><p>JOAO VITOR SILVA MANICA</p></td>      <td rowspan="1" colspan="1"><p>2105880</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>MARACACUMÉ</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140150/2023-81 | *XXX.918.903-XX* | VANDERLAN CARVALHO DE ARAUJO | 4106323 | PR | PARANAGUÁ | 14/11/2024 |
+| 25000.173208/2023-72 | XXX.492.613-XX | JOAO VITOR SILVA MANICA | 2105880 | MA | MARACACUMÉ | 11/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

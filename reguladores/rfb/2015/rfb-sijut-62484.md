@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62484/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62484"
-sha256_texto: "227f973c6bfefeff1c2d9ddb2555a6216ef2991b06c11b43d0016ac80a3e0a40"
+sha256_texto: "acb0aba6439aa21176b774c8a5d00d06f1bfa21f3e36dff76541cb35feaa8308"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 3, de 24 de março de 2015
@@ -25,7 +25,13 @@ O INSPETOR CHEFE ADJUNTO DA IRFBHE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM
 
 **Art. 1º** Incluir no Cadastro de Ajudante de Despachante Aduaneiro, a pedido,
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/REGISTRO</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Elioenay  			Rodrigues Pereira</p>  		</td>  		<td>  			<p>123.715.346-84</p>  		</td>  		<td>  			<p>13629.720247/2015-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Flávio  			Henrique Durso Fernandes</p>  		</td>  		<td>  			<p>551.459.906-00</p>  		</td>  		<td>  			<p>10620.720828/2015-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Gustavo  			Machado de Souza</p>  		</td>  		<td>  			<p>127.945.616-77</p>  		</td>  		<td>  			<p>10680.720829/2015-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Leandra  			Morgana Herthz dos Santos Silva</p>  		</td>  		<td>  			<p>995.136.841-72</p>  		</td>  		<td>  			<p>10680.721211/2015-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Lorena  			Gomes de Abreu</p>  		</td>  		<td>  			<p>565.844.076-91</p>  		</td>  		<td>  			<p>10680.720830/2015-93</p>  		</td>  	</tr>  </table>
+| NOME | CPF/REGISTRO | Nº PROCESSO |
+| --- | --- | --- |
+| Elioenay Rodrigues Pereira | 123.715.346-84 | 13629.720247/2015-03 |
+| Flávio Henrique Durso Fernandes | 551.459.906-00 | 10620.720828/2015-14 |
+| Gustavo Machado de Souza | 127.945.616-77 | 10680.720829/2015-69 |
+| Leandra Morgana Herthz dos Santos Silva | 995.136.841-72 | 10680.721211/2015-16 |
+| Lorena Gomes de Abreu | 565.844.076-91 | 10680.720830/2015-93 |
 
 **Art. 2º** Dê-se ciência, publique-se e cumpra-se.
 

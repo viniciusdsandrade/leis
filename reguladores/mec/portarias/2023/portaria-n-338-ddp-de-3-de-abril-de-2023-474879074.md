@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARINA NASRI SISSINI</p></td>      <td rowspan="1" colspan="1"><p>8,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS YURE BARBOSA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | MARINA NASRI SISSINI | 8,66 |
+| 2º | CARLOS YURE BARBOSA DE OLIVEIRA | 8,56 |
 
 Lista de Pessoas com Deficiência:
 
@@ -37,6 +40,8 @@ NÃO HOUVE CANDIDATO APROVADO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS YURE BARBOSA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CARLOS YURE BARBOSA DE OLIVEIRA | 8,56 |
 
 NILTON JORGE DE QUADRA

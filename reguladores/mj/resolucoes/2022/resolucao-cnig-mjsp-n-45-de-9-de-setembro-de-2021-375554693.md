@@ -91,10 +91,36 @@ Presidente do Conselho
 
 ## ANEXO I — FORMULÁRIO DE REQUERIMENTO DE AUTORIZAÇÃO DE RESIDÊNCIA COM FUNDAMENTO NA RESOLUÇÃO CNIG MJSP Nº 45, DE 2021
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="7" rowspan="1"> 			<p>DADOS DO IMIGRANTE</p> 			</td> 		</tr> 		<tr> 			<td colspan="7" rowspan="1"> 			<p>Nome:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Filiação</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Pai:</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Mãe:</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Data de Nascimento:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sexo:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Estado civil:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Escolaridade:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Profissão:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>CPF:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Nacionalidade:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Passaporte:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Validade:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Endereço:</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Cidade:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>UF:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>CEP:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Telefone:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Celular:</p> 			</td> 			<td colspan="3" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>E-mail:</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Remuneração mensal recebida no exterior em moeda nacional (Real):</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Situação migratória atual do imigrante:</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p>( ) Visitante</p>  			<p>( ) Portador de visto diplomático, oficial ou de cortesia</p>  			<p>( ) Portador de visto temporário/outra hipótese de Autorização de Residência</p>  			<p>( ) Em necessidade de regularização no País</p>  			<p>( ) Outra condição</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">DADOS DO IMIGRANTE</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td>Filiação</td><td>Pai:</td><td colspan="5"></td></tr>
+<tr><td></td><td>Mãe:</td><td colspan="5"></td></tr>
+<tr><td colspan="2">Data de Nascimento:</td><td></td><td>Sexo:</td><td></td><td>Estado civil:</td><td></td></tr>
+<tr><td colspan="2">Escolaridade:</td><td></td><td>Profissão:</td><td></td><td>CPF:</td><td></td></tr>
+<tr><td colspan="2">Nacionalidade:</td><td></td><td>Passaporte:</td><td></td><td>Validade:</td><td></td></tr>
+<tr><td colspan="2">Endereço:</td><td colspan="5"></td></tr>
+<tr><td colspan="2">Cidade:</td><td></td><td>UF:</td><td></td><td>CEP:</td><td></td></tr>
+<tr><td colspan="2">Telefone:</td><td></td><td>Celular:</td><td colspan="3"></td></tr>
+<tr><td colspan="2">E-mail:</td><td colspan="5"></td></tr>
+<tr><td colspan="2">Remuneração mensal recebida no exterior em moeda nacional (Real):</td><td colspan="5"></td></tr>
+<tr><td colspan="2">Situação migratória atual do imigrante:</td><td colspan="5">( ) Visitante<br>( ) Portador de visto diplomático, oficial ou de cortesia<br>( ) Portador de visto temporário/outra hipótese de Autorização de Residência<br>( ) Em necessidade de regularização no País<br>( ) Outra condição</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="4" rowspan="1"> 			<p>DADOS DO REPRESENTANTE LEGAL (preencher quando se fizer representar por procurador)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nome:</p> 			</td> 			<td colspan="3" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>E-mail</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>CPF:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">DADOS DO REPRESENTANTE LEGAL (preencher quando se fizer representar por procurador)</td></tr>
+<tr><td>Nome:</td><td colspan="3"></td></tr>
+<tr><td>E-mail</td><td></td><td>CPF:</td><td></td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>JUSTIFICATIVA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+JUSTIFICATIVA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TERMO DE RESPONSABILIDADE</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Declaro, sob as penas do art. 299 do Código Penal Brasileiro, serem verdadeiras as informações transcritas neste documento, comprometendo-me, inclusive, a comprová-las, mediante a apresentação dos documentos próprios à fiscalização.</p>  			<p>(LOCAL E DATA)</p>  			<p>Assinatura do requerente ou de seu representante legal, discriminando-se o nome completo e CPF.</p> 			</td> 		</tr> 	</tbody> </table>
+TERMO DE RESPONSABILIDADE
+
+Declaro, sob as penas do art. 299 do Código Penal Brasileiro, serem verdadeiras as informações transcritas neste documento, comprometendo-me, inclusive, a comprová-las, mediante a apresentação dos documentos próprios à fiscalização.
+
+(LOCAL E DATA)
+
+Assinatura do requerente ou de seu representante legal, discriminando-se o nome completo e CPF.

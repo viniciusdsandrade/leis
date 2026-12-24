@@ -29,4 +29,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.437327/2017-11</p></td><td><p>MARIANA DE QUEIROZ PAES</p></td><td><p>2601065</p></td><td><p>PE</p></td><td><p>Camaragibe</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.437327/2017-11 | MARIANA DE QUEIROZ PAES | 2601065 | PE | Camaragibe |

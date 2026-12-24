@@ -41,4 +41,6 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/MT</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 128/2022</p></td>      <td rowspan="1" colspan="1"><p>Cuiabá/MT</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenética e Biologia Molecular da Associação de Proteção à Maternidade e à Infância de Cuiabá (Hospital Geral e Maternidade de Cuiabá), CNES: 2659107</p></td>      <td rowspan="1" colspan="1"><p>1.140</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/MT | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 128/2022 | Cuiabá/MT | Estadual | Laboratório de Imunogenética e Biologia Molecular da Associação de Proteção à Maternidade e à Infância de Cuiabá (Hospital Geral e Maternidade de Cuiabá), CNES: 2659107 | 1.140 |

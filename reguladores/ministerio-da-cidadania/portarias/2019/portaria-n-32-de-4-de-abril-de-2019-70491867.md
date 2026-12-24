@@ -35,16 +35,23 @@ PEDRO HENRIQUE MACIEL PEIXOTO
 
 Projetos qualificados em caráter preliminar:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Categoria aprovada</p></td><td><p>Valor aprovado pela Comissão</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td></tr><tr><td><p>on-564624029</p></td><td><p>13ª EDIÇÃO DO BRAZIL FILM FEST TORONTO/ 2º FORUM BRASIL-CANADÁ</p></td><td><p>CABOCLA FILMES LTDA - ME</p></td><td><p>PA</p></td><td><p>C. R$100.000,00 até R$200.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>10</p></td><td><p>7</p></td><td><p>0</p></td><td><p>4</p></td><td><p>7</p></td><td><p>28</p></td></tr><tr><td><p>on-74044928</p></td><td><p>FESTIVAL MARANHÃO NA TELA 2019 e MARANHÃO NA TELA LAB 2ª EDIÇÃO o</p></td><td><p>Mil Ciclos Filmes</p></td><td><p>MA</p></td><td><p>C. R$100.000,00 até R$200.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>10</p></td><td><p>7</p></td><td><p>0</p></td><td><p>7</p></td><td><p>3</p></td><td><p>27</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Categoria aprovada | Valor aprovado pela Comissão | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-564624029 | 13ª EDIÇÃO DO BRAZIL FILM FEST TORONTO/ 2º FORUM BRASIL-CANADÁ | CABOCLA FILMES LTDA - ME | PA | C. R$100.000,00 até R$200.000,00 | R$ 200.000,00 | 10 | 7 | 0 | 4 | 7 | 28 |
+| on-74044928 | FESTIVAL MARANHÃO NA TELA 2019 e MARANHÃO NA TELA LAB 2ª EDIÇÃO o | Mil Ciclos Filmes | MA | C. R$100.000,00 até R$200.000,00 | R$ 200.000,00 | 10 | 7 | 0 | 7 | 3 | 27 |
 
 ## ANEXO II
 
 Projetos não qualificados em caráter preliminar:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td><td><p>Motivo da não qualificação</p></td></tr><tr><td><p>on-1260070409</p></td><td><p>VI FAVERA - Festival Audiovisual Vera Cruz</p></td><td><p>Raphael Gustavo da Silva - ME (É Nóis Ki Tá Produções)</p></td><td><p>GO</p></td><td><p>7</p></td><td><p>5</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>15</p></td><td><p>Projeto não qualificado de acordo com os subitens 10.5 e 10.6.</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final | Motivo da não qualificação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-1260070409 | VI FAVERA - Festival Audiovisual Vera Cruz | Raphael Gustavo da Silva - ME (É Nóis Ki Tá Produções) | GO | 7 | 5 | 3 | 0 | 0 | 15 | Projeto não qualificado de acordo com os subitens 10.5 e 10.6. |
 
 ## ANEXO III
 
 Projeto não analisado por falta de recurso:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Observações</p></td></tr><tr><td><p>on-748571415</p></td><td><p>São Paulo WebFest 2019</p></td><td><p>Charlotte Produções e Eventos LTDA</p></td><td><p>RJ</p></td><td><p>Projeto não analisado por falta de recursos para projetos dos estados Rio de Janeiro e São Paulo</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Observações |
+| --- | --- | --- | --- | --- |
+| on-748571415 | São Paulo WebFest 2019 | Charlotte Produções e Eventos LTDA | RJ | Projeto não analisado por falta de recursos para projetos dos estados Rio de Janeiro e São Paulo |

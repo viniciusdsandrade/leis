@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45865/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45865/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45865"
-sha256_texto: "df79c95ec31b00568f0b95bf9fd1e877648ba6ada81d98feeb1954f9b2c2ae4b"
+sha256_texto: "3b9223cf85735be338278c675a555df0fa8767923f2e642f0c703ae6cedb218d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 188, de 9 de setembro de 2013
@@ -27,7 +27,31 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 **Art. 2º.** O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Classificação    Fiscal</p>    </td>    <td>    <p>Tipo do    Recipiente</p>    </td>    <td>    <p>Capacidade    do Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>900 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>900 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>900 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Rosado Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>900 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>900 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>1.500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Suave</p>    </td>    <td>    <p>Sgarioni</p>    </td>    <td>    <p>22.04.21.00</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>900 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria c/    vinho branco seco</p>    </td>    <td>    <p>Monte Roma</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria c/    vinho branco suave</p>    </td>    <td>    <p>Monte Roma</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria c/    vinho rosado suave</p>    </td>    <td>    <p>Monte Roma</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria c/    vinho tinto seco</p>    </td>    <td>    <p>Monte Roma</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria c/    vinho tinto suave</p>    </td>    <td>    <p>Monte Roma</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Tinto Seco | Sgarioni | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Seco | Sgarioni | 22.04.21.00 | não retornável | 1.500 ml |
+| Vinho Tinto Seco | Sgarioni | 22.04.21.00 | retornável | 900 ml |
+| Vinho Tinto Suave | Sgarioni | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Suave | Sgarioni | 22.04.21.00 | não retornável | 1.500 ml |
+| Vinho Tinto Suave | Sgarioni | 22.04.21.00 | retornável | 900 ml |
+| Vinho Rosado Seco | Sgarioni | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Rosado Seco | Sgarioni | 22.04.21.00 | não retornável | 1.500 ml |
+| Vinho Rosado Seco | Sgarioni | 22.04.21.00 | retornável | 900 ml |
+| Vinho Rosado Suave | Sgarioni | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Rosado Suave | Sgarioni | 22.04.21.00 | não retornável | 1.500 ml |
+| Vinho Rosado Suave | Sgarioni | 22.04.21.00 | retornável | 900 ml |
+| Vinho Branco Seco | Sgarioni | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Branco Seco | Sgarioni | 22.04.21.00 | não retornável | 1.500 ml |
+| Vinho Branco Seco | Sgarioni | 22.04.21.00 | retornável | 900 ml |
+| Vinho Branco Suave | Sgarioni | 22.04.29.11 | retornável | 4.600 ml |
+| Vinho Branco Suave | Sgarioni | 22.04.21.00 | não retornável | 1.500 ml |
+| Vinho Branco Suave | Sgarioni | 22.04.21.00 | retornável | 900 ml |
+| Sangria c/ vinho branco seco | Monte Roma | 2206.00.90 | retornável | 4.600 ml |
+| Sangria c/ vinho branco suave | Monte Roma | 2206.00.90 | retornável | 4.600 ml |
+| Sangria c/ vinho rosado suave | Monte Roma | 2206.00.90 | retornável | 4.600 ml |
+| Sangria c/ vinho tinto seco | Monte Roma | 2206.00.90 | retornável | 4.600 ml |
+| Sangria c/ vinho tinto suave | Monte Roma | 2206.00.90 | retornável | 4.600 ml |
 
 **Art. 3º.** Fica revogado o artigo 2º do Ato Declaratório Executivo DRF/CXL nº 240, de 31 de outubro de 2011, publicado no DOU nº 211, de 03 de novembro de 2011.
 

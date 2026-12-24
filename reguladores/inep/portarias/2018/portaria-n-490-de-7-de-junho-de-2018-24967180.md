@@ -27,4 +27,9 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td></tr><tr><td><p>124.829.928-00</p></td><td><p>Fabia Maria Gomes de Meneses</p></td></tr><tr><td><p>004.777.017-10</p></td><td><p>Jairo Pinheiro da Silva</p></td></tr><tr><td><p>015.560.689-13</p></td><td><p>Mabel Jaqueline Carmona de Campos</p></td></tr><tr><td><p>044.151.568-19</p></td><td><p>Marlete Pereira Meira de Assunção</p></td></tr></table>
+| CPF | NOME |
+| --- | --- |
+| 124.829.928-00 | Fabia Maria Gomes de Meneses |
+| 004.777.017-10 | Jairo Pinheiro da Silva |
+| 015.560.689-13 | Mabel Jaqueline Carmona de Campos |
+| 044.151.568-19 | Marlete Pereira Meira de Assunção |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48874/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48874/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48874"
-sha256_texto: "b34042c634b8da16bc5582c2d232a9a8302be1322625b79d825485d6ce22ee17"
+sha256_texto: "3bf773cc376b2c567b3126f65acc1bcaed0fda12249c284b7d7a0f343e00108e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 31, de 26 de dezembro de 2013
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>7A/04.049</p>    </td>    <td>    <p>ADAIR    JOSÉ EFFGEN JUNIOR</p>    </td>    <td>    <p>096.118.057-99</p>    </td>    <td>    <p>12466.003671/2007-19</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/04.049 | ADAIR JOSÉ EFFGEN JUNIOR | 096.118.057-99 | 12466.003671/2007-19 |
 
 **Art. 2°** Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ADAIR    JOSÉ EFFGEN JUNIOR</p>    </td>    <td>    <p>096.118.057-99</p>    </td>    <td>    <p>12466.723322/2013-65</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ADAIR JOSÉ EFFGEN JUNIOR | 096.118.057-99 | 12466.723322/2013-65 |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

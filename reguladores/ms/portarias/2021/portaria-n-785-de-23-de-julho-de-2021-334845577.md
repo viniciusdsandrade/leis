@@ -41,7 +41,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 41 13 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital do Coração de Londrina LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.762.301/0001-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2758083</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Paes Leme, nº 1.351, Bairro: Vila Ipiranga, Londrina/PR, CEP: 86.010-610.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 41 13 PR 03
+
+I - denominação: Hospital do Coração de Londrina LTDA
+
+II - CNPJ: 04.762.301/0001-03
+
+III - CNES: 2758083
+
+IV - endereço: Rua Paes Leme, nº 1.351, Bairro: Vila Ipiranga, Londrina/PR, CEP: 86.010-610.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 41 13 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gualter Sebastiao Pinheiro Junior, cirurgião cardiovascular, CRM 13332 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cristhiane Ikeda Bavoso, cardiologista pediátrica, CRM 13351 - PR;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 41 13 PR 03
+
+I - responsável técnico: Gualter Sebastiao Pinheiro Junior, cirurgião cardiovascular, CRM 13332 - PR;
+
+II - membro: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159 - PR;
+
+III - membro: Cristhiane Ikeda Bavoso, cardiologista pediátrica, CRM 13351 - PR;
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68271/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68271/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68271"
-sha256_texto: "959357668241783ca50bddb4db0433ef5d851d308d981616b96ad943199dd088"
+sha256_texto: "5890a080df47d20a243fc32bf28fbe8c149b6230e1611fad059bd2262cfeef3f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 33, de 1º de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA – RJ NA 7ª REGIÃO F
 
 **Art. 1°** Incluir no Registro de Ajudante de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCO  			ANTONIO CAREZZATO</p>  		</td>  		<td>  			<p>014.470.938-44</p>  		</td>  		<td>  			<p>13044.720091/2015-23</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARCO ANTONIO CAREZZATO | 014.470.938-44 | 13044.720091/2015-23 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

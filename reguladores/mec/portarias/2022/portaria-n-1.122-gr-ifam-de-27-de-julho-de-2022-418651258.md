@@ -21,11 +21,21 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** EXTINGUIR da estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Coari, as Coordenações e o Núcleo, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Compras e Licitações - CCL</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Apoio ao Educando - CGAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Gestão de Contratos - SGC</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Empenho - SE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| **DESCRIÇÃO** | CÓDIGO |
+| --- | --- |
+| Coordenação de Compras e Licitações - CCL | FG-02 |
+| Coordenação Geral de Apoio ao Educando - CGAE | S/F |
+| Setor de Gestão de Contratos - SGC | S/F |
+| Setor de Empenho - SE | S/F |
 
 **Art. 2º** CRIAR na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Coari, a Coordenação e Núcleos, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Planejamento, Compras e Contratos - CPCC</p></td>      <td rowspan="1" colspan="1"><p>DAP</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão de Contratos - NGC</p></td>      <td rowspan="1" colspan="1"><p>CPCC</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Execução Orçamentária - NEO</p></td>      <td rowspan="1" colspan="1"><p>CEOF</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Apoio ao Educando - NAE</p></td>      <td rowspan="1" colspan="1"><p>DEPE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Planejamento, Compras e Contratos - CPCC | DAP | FG-02 |
+| Núcleo de Gestão de Contratos - NGC | CPCC | S/F |
+| Núcleo de Execução Orçamentária - NEO | CEOF | S/F |
+| Núcleo de Apoio ao Educando - NAE | DEPE | S/F |
 
 **Art. 3º** Compete à Coordenação de Planejamento, Compras e Contratos - CPCC:
 

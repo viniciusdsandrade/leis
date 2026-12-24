@@ -33,7 +33,14 @@ CONSIDERANDO o que preceitua a Resolução CFC nº 1161, de 13 de fevereiro de 2
 
 INCLUI:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.3 - EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1 - DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02 - SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01 - SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.016 - Serviços de Tradução</p></td>      <td rowspan="1" colspan="1"><p>R$ 80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 80.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3 - EXECUÇÃO DA DESPESA |  |
+| --- | --- |
+| 6.3.1 - DESPESAS CORRENTES |  |
+| 6.3.1.3 - USO DE BENS E SERVIÇOS |  |
+| 6.3.1.3.02 - SERVIÇOS |  |
+| 6.3.1.3.02.01 - SERVIÇOS |  |
+| 6.3.1.3.02.01.016 - Serviços de Tradução | R$ 80.000,00 |
+| TOTAL | R$ 80.000,00 |
 
 Parágrafo Único - O valor do presente crédito será coberto com recursos provenientes da anulação parcial da dotação da rubrica 6.3.1.3.02.01.026 - Locação de Bens Móveis, Máquina e Equipamentos.
 

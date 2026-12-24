@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58669/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58669/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58669"
-sha256_texto: "8c8fb95b950d534c4c72ca67893b5acb1c2769732e211bf533141f24fc588829"
+sha256_texto: "c5cef178c0962b90138a4fc5ad639372e52f5c47fa1e338da2f66855b4b45c64"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 189, de 25 de novembro de 2014
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Excluídas as seguintes inscrições do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINICIUS  			CÉSAR CAMARGO DOS SANTOS</p>  		</td>  		<td>  			<p>124.599.617-74</p>  		</td>  		<td>  			<p>10074.721604/2014-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUSTAVO  			HENRIQUE FIRMINO DA SILVA</p>  		</td>  		<td>  			<p>054.572.567-40</p>  		</td>  		<td>  			<p>10074.721771/2014-38</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| VINICIUS CÉSAR CAMARGO DOS SANTOS | 124.599.617-74 | 10074.721604/2014-97 |
+| GUSTAVO HENRIQUE FIRMINO DA SILVA | 054.572.567-40 | 10074.721771/2014-38 |
 
 **Art. 2º** Incluídas as seguintes inscrições no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINICIUS  			CÉSAR CAMARGO DOS SANTOS</p>  		</td>  		<td>  			<p>124.599.617-74</p>  		</td>  		<td>  			<p>10074.721604/2014-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUSTAVO  			HENRIQUE FIRMINO DA SILVA</p>  		</td>  		<td>  			<p>054.572.567-40</p>  		</td>  		<td>  			<p>10074.721771/2014-38</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| VINICIUS CÉSAR CAMARGO DOS SANTOS | 124.599.617-74 | 10074.721604/2014-97 |
+| GUSTAVO HENRIQUE FIRMINO DA SILVA | 054.572.567-40 | 10074.721771/2014-38 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

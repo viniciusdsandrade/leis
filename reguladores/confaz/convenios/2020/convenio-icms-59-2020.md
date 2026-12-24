@@ -62,37 +62,90 @@ Data de emissão: \_\_\_\_/\_\_\_\_/\_\_\_\_
 
 **1. IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES**
 
-<table><tbody><tr><td colspan="2"> <p>Nome:</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Data de Nascimento:          </p> </td> <td> <p>Sexo:             Masculino    </p> </td> <td> <p>Feminino</p> </td> </tr><tr><td> <p>Identidade n<sup>o</sup> :</p> </td> <td> <p>Órgão Emissor:</p> </td> <td> <p>UF:</p> </td> </tr><tr><td colspan="2"> <p>Mãe:</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>Pai:</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>Responsável (Representante legal):</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table><tbody><tr><td colspan="2"> <p>Nome:</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Data de Nascimento: </p> </td> <td> <p>Sexo: Masculino </p> </td> <td> <p>Feminino</p> </td> </tr><tr><td> <p>Identidade n<sup>o</sup> :</p> </td> <td> <p>Órgão Emissor:</p> </td> <td> <p>UF:</p> </td> </tr><tr><td colspan="2"> <p>Mãe:</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>Pai:</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>Responsável (Representante legal):</p> </td> <td> <p> </p> </td> </tr></tbody></table>
 
 **2. LAUDO PERICIAL**
 
-<table><tbody><tr><td colspan="4"> <p>Atestamos, para a finalidade de concessão do benefício previsto no Convênio ICMS 38/12 que o requerente retroqualificado tem a deficiência abaixo assinalada:</p> </td> </tr><tr><td> <p>Tipo de Deficiência</p> </td> <td colspan="3"> <p>Código Internacional de Doenças – CID-10</p> <p>(Preencher com os códigos das patologias e das respectivas sequelas)</p> </td> </tr><tr><td> <p>Deficiência Física (*)</p> </td> <td> <p>Patologias:________________</p> </td> <td colspan="2"> <p>Sequelas: _____________________</p> </td> </tr><tr><td> <p>Deficiência Visual (*)</p> </td> <td> <p>Patologias:________________</p> </td> <td colspan="2"> <p>Sequelas:______________________</p> </td> </tr><tr><td colspan="4"> <p>Descrição Detalhada da Deficiência  (*) Observar as Instruções de Preenchimento deste Anexo</p> </td> </tr><tr><td colspan="4"> <p>O periciado apresenta:</p> <p>1. déficit funcional em membro ☐ superior esquerdo ☐ superior direito ☐ inferior esquerdo ☐ inferior direito, com limitação dos movimentos de: _______________________________________________________________________________</p> </td> </tr><tr><td colspan="4"> <p>2.decorrente de:__________________________________________________________________________________</p> <p>________________________________________________________________________________________________</p> </td> </tr><tr><td colspan="3"> <p>Nome do Médico        </p> </td> <td rowspan="4"> <p>Assinatura Carimbo e Registro CRM</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td colspan="3"> <p>Especialidade</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td colspan="3"> <p>Nome do Médico</p> </td> <td rowspan="4"> <p>Assinatura Carimbo e Registro CRM</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td colspan="3"> <p>Especialidade</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td colspan="3"> <p>Unidade Emissora do Laudo</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Responsável</p> </td> <td> <p>CPF</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="4"> <p>Assinatura do Responsável pela Unidade Emissora do Laudo</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">Atestamos, para a finalidade de concessão do benefício previsto no Convênio ICMS 38/12 que o requerente retroqualificado tem a deficiência abaixo assinalada:</td></tr>
+<tr><td>Tipo de Deficiência</td><td colspan="3">Código Internacional de Doenças – CID-10<br>(Preencher com os códigos das patologias e das respectivas sequelas)</td></tr>
+<tr><td>Deficiência Física (*)</td><td>Patologias:________________</td><td colspan="2">Sequelas: _____________________</td></tr>
+<tr><td>Deficiência Visual (*)</td><td>Patologias:________________</td><td colspan="2">Sequelas:______________________</td></tr>
+<tr><td colspan="4">Descrição Detalhada da Deficiência (*) Observar as Instruções de Preenchimento deste Anexo</td></tr>
+<tr><td colspan="4">O periciado apresenta:<br>1. déficit funcional em membro ☐ superior esquerdo ☐ superior direito ☐ inferior esquerdo ☐ inferior direito, com limitação dos movimentos de: _______________________________________________________________________________</td></tr>
+<tr><td colspan="4">2.decorrente de:__________________________________________________________________________________<br>________________________________________________________________________________________________</td></tr>
+<tr><td colspan="3">Nome do Médico</td><td rowspan="4">Assinatura Carimbo e Registro CRM</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Especialidade</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Nome do Médico</td><td rowspan="4">Assinatura Carimbo e Registro CRM</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Especialidade</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Unidade Emissora do Laudo</td><td>CNPJ</td></tr>
+<tr><td colspan="3"></td><td></td></tr>
+<tr><td colspan="3">Responsável</td><td>CPF</td></tr>
+<tr><td colspan="3"></td><td></td></tr>
+<tr><td colspan="4">Assinatura do Responsável pela Unidade Emissora do Laudo</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Informações Complementares - Pessoa com Deficiência Física e/ou Visual**
 
 **1. IDENTIFICAÇÃO DO REQUERENTE**
 
-<table><tbody><tr><td> <p>Nome </p> </td> <td> <p>CPF</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| Nome | CPF |
+| --- | --- |
 
 **DEFICIÊNCIA FÍSICA**
 
-<table><tbody><tr><td colspan="8"> <p><strong>Pessoa com Deficiência Física</strong><sup><strong>IV</strong></sup></p> <p>O interessado acima identificado foi submetido à perícia perante esta junta médica, na qual se constatou que, para fins de aquisição de veículo com isenção de ICMS, o mesmo possui deficiência física<sup>IV</sup> no(s) seguinte(s) segmentos do corpo humano:</p> <p>(Assinalar ao menos um dos segmentos abaixo)</p> </td> </tr><tr><td> <p>☐ Cabeça</p> </td> <td> <p>☐ Pescoço</p> </td> <td colspan="2"> <p>☐ Tronco</p> </td> <td colspan="3"> <p>☐  Membros Inferiores</p> </td> <td> <p>☐ Membros Superiores</p> </td> </tr><tr><td colspan="8"> <p>A(s) alteração(ões) acima acarreta(m) o comprometimento da função física do segmento afetado, representando uma perda ou anormalidade que gera:</p> <p> </p> <p>☐incapacidade total para dirigir veículo automotor</p> <p>☐ incapacidade parcial para dirigir veículo automotor convencional, exigindo as seguintes adequações de acordo com o anexo XV da Resolução Contran nº 425/12: </p> </td> </tr><tr><td colspan="8"> <p>☐ C  ☐ D  ☐ E  ☐ F  ☐ G  ☐ H  ☐ I  ☐ J  ☐ K  ☐ L  ☐ M  ☐ N  ☐O  ☐ P  ☐ Q  ☐ R  ☐ S</p> <p>☐ Outra – especificar detalhadamente: ________________________________________________</p> <p>_________________________________________________________________________________</p> <p>apresentando-se sob a forma de</p> <p>(Assinalar ao menos uma das formas abaixo):</p> </td> </tr><tr><td> <p>☐ Paraplegia</p> </td> <td colspan="2"> <p>☐ Monoparesia</p> </td> <td colspan="2"> <p>☐Triplegia</p> </td> <td> <p>☐ Hemiparesia</p> </td> <td colspan="2"> <p>☐ Paralisia Cerebral</p> </td> </tr><tr><td> <p>☐ Paraparesia</p> </td> <td colspan="2"> <p>☐ Tetraplegia</p> </td> <td colspan="2"> <p>☐Triparesia</p> </td> <td> <p>☐ Hemiplegia</p> </td> <td colspan="2"> <p>☐ Nanismo</p> </td> </tr><tr><td> <p>☐ Monoplegia</p> </td> <td colspan="2"> <p>☐ Tetraparesia</p> </td> <td colspan="5"> <p>☐ Amputação ou Ausência de Membro</p> </td> </tr><tr><td colspan="8"> <p>☐ Membros inferiores e/ou superiores com deformidade congênita ou adquirida, sendo que tal deformidade não é de origem estética e resulta em dificuldade para o desempenho das funções do membro deformado, representando uma perda ou anormalidade que gera incapacidade<sup>(III)</sup> para o desempenho de atividade, dentro do padrão considerado normal para o ser humano, ainda que de forma parcial.</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table><tbody><tr><td colspan="8"> <p><strong>Pessoa com Deficiência Física</strong><sup><strong>IV</strong></sup></p> <p>O interessado acima identificado foi submetido à perícia perante esta junta médica, na qual se constatou que, para fins de aquisição de veículo com isenção de ICMS, o mesmo possui deficiência física<sup>IV</sup> no(s) seguinte(s) segmentos do corpo humano:</p> <p>(Assinalar ao menos um dos segmentos abaixo)</p> </td> </tr><tr><td> <p>☐ Cabeça</p> </td> <td> <p>☐ Pescoço</p> </td> <td colspan="2"> <p>☐ Tronco</p> </td> <td colspan="3"> <p>☐ Membros Inferiores</p> </td> <td> <p>☐ Membros Superiores</p> </td> </tr><tr><td colspan="8"> <p>A(s) alteração(ões) acima acarreta(m) o comprometimento da função física do segmento afetado, representando uma perda ou anormalidade que gera:</p> <p> </p> <p>☐incapacidade total para dirigir veículo automotor</p> <p>☐ incapacidade parcial para dirigir veículo automotor convencional, exigindo as seguintes adequações de acordo com o anexo XV da Resolução Contran nº 425/12: </p> </td> </tr><tr><td colspan="8"> <p>☐ C ☐ D ☐ E ☐ F ☐ G ☐ H ☐ I ☐ J ☐ K ☐ L ☐ M ☐ N ☐O ☐ P ☐ Q ☐ R ☐ S</p> <p>☐ Outra – especificar detalhadamente: ________________________________________________</p> <p>_________________________________________________________________________________</p> <p>apresentando-se sob a forma de</p> <p>(Assinalar ao menos uma das formas abaixo):</p> </td> </tr><tr><td> <p>☐ Paraplegia</p> </td> <td colspan="2"> <p>☐ Monoparesia</p> </td> <td colspan="2"> <p>☐Triplegia</p> </td> <td> <p>☐ Hemiparesia</p> </td> <td colspan="2"> <p>☐ Paralisia Cerebral</p> </td> </tr><tr><td> <p>☐ Paraparesia</p> </td> <td colspan="2"> <p>☐ Tetraplegia</p> </td> <td colspan="2"> <p>☐Triparesia</p> </td> <td> <p>☐ Hemiplegia</p> </td> <td colspan="2"> <p>☐ Nanismo</p> </td> </tr><tr><td> <p>☐ Monoplegia</p> </td> <td colspan="2"> <p>☐ Tetraparesia</p> </td> <td colspan="5"> <p>☐ Amputação ou Ausência de Membro</p> </td> </tr><tr><td colspan="8"> <p>☐ Membros inferiores e/ou superiores com deformidade congênita ou adquirida, sendo que tal deformidade não é de origem estética e resulta em dificuldade para o desempenho das funções do membro deformado, representando uma perda ou anormalidade que gera incapacidade<sup>(III)</sup> para o desempenho de atividade, dentro do padrão considerado normal para o ser humano, ainda que de forma parcial.</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
 
 **2. DEFICIÊNCIA VISUAL**
 
-<table><tbody><tr><td> <p>Pessoa com Deficiência Visual</p> <p>O interessado acima identificado foi submetido a perícia perante esta junta médica onde constatou-se que, para fins de aquisição de veículo com isenção de ICMS, o interessado tem deficiência visual, posto que se enquadra na(s) seguinte(s) condição(ões):</p> <p>☐Acuidade visual igual ou menor que 20/200 no melhor olho, após a melhor correção</p> <p>☐ Campo visual inferior a 20º (tabela de Snellen).</p> </td> </tr></tbody></table>
+Pessoa com Deficiência Visual
+
+O interessado acima identificado foi submetido a perícia perante esta junta médica onde constatou-se que, para fins de aquisição de veículo com isenção de ICMS, o interessado tem deficiência visual, posto que se enquadra na(s) seguinte(s) condição(ões):
+
+☐Acuidade visual igual ou menor que 20/200 no melhor olho, após a melhor correção
+
+☐ Campo visual inferior a 20º (tabela de Snellen).
 
 **3. EXAMES E LAUDOS APRESENTADOS E VERIFICADOS**
 
-<table><tbody><tr><td colspan="3"> <p>Assinalar abaixo os exames e laudos apresentados, analisados e certificados</p> </td> </tr><tr><td> <p>☐ Ressonância nuclear magnética</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐Eletroneuromiografia</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐Cinesiofuncional</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐ Radiografia digital escanometria</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐ Radiografia para cálculo do ângulo de Cobb</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐ Tomografia</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐Anatomopatologico</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐ Laudo do médico assistente</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐___________________________</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr><tr><td> <p>☐___________________________</p> </td> <td> <p>CRM do emissor: __________</p> </td> <td> <p>Data do exame: ___/___/____</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">Assinalar abaixo os exames e laudos apresentados, analisados e certificados</td></tr>
+<tr><td>☐ Ressonância nuclear magnética</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐Eletroneuromiografia</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐Cinesiofuncional</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐ Radiografia digital escanometria</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐ Radiografia para cálculo do ângulo de Cobb</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐ Tomografia</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐Anatomopatologico</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐ Laudo do médico assistente</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐___________________________</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+<tr><td>☐___________________________</td><td>CRM do emissor: __________</td><td>Data do exame: ___/___/____</td></tr>
+</table>
 
 **4. DECLARAÇÃO DE RESPONSABILIDADE**
 
-<table><tbody><tr><td> <p>Declaramos sob as penas da lei que recebemos, analisamos e certificamos os exames e laudos acima especificados. Declaramos ter ciência da obrigatoriedade de arquivamento, pelo prazo de 10 (dez) anos da data de emissão deste laudo, de cópia dos exames e laudos apresentados para a perícia, que ficarão disponíveis para eventuais análise e fiscalização das autoridades competentes. Declaramos ter ciência de que a inserção de quaisquer dados falsos ou incorretos, ou a emissão do laudo sem a presença conjunta de dois médicos ou sem a presença do periciado acarretará responsabilidade solidária pelo pagamento dos impostos devidos, denúncia ao Conselho Regional de Medicina e em representação ao Ministério Público para apuração de eventuais crimes.</p> </td> </tr></tbody></table>
+Declaramos sob as penas da lei que recebemos, analisamos e certificamos os exames e laudos acima especificados. Declaramos ter ciência da obrigatoriedade de arquivamento, pelo prazo de 10 (dez) anos da data de emissão deste laudo, de cópia dos exames e laudos apresentados para a perícia, que ficarão disponíveis para eventuais análise e fiscalização das autoridades competentes. Declaramos ter ciência de que a inserção de quaisquer dados falsos ou incorretos, ou a emissão do laudo sem a presença conjunta de dois médicos ou sem a presença do periciado acarretará responsabilidade solidária pelo pagamento dos impostos devidos, denúncia ao Conselho Regional de Medicina e em representação ao Ministério Público para apuração de eventuais crimes.
 
 **5. ASSINATURA**
 
-<table><tbody><tr><td> <p>Nome do Médico</p> </td> <td rowspan="4"> <p>Assinatura Carimbo e Registro CRM</p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p>Especialidade</p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p>Nome do Médico</p> </td> <td> <p>Assinatura Carimbo e Registro CRM</p> </td> </tr><tr><td> <p> </p> </td> <td rowspan="3"> <p> </p> </td> </tr><tr><td> <p>Especialidade</p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p>Unidade Credenciada Emissora do Laudo</p> </td> <td> <p>CNPJ</p> <p> </p> </td> </tr><tr><td> <p>Responsável</p> </td> <td> <p>CPF</p> </td> </tr><tr><td colspan="2"> <p>Assinatura do Responsável pela Unidade CredenciadaEmissora do Laudo</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nome do Médico</td><td rowspan="4">Assinatura Carimbo e Registro CRM</td></tr>
+<tr><td></td></tr>
+<tr><td>Especialidade</td></tr>
+<tr><td></td></tr>
+<tr><td>Nome do Médico</td><td>Assinatura Carimbo e Registro CRM</td></tr>
+<tr><td></td><td rowspan="3"></td></tr>
+<tr><td>Especialidade</td></tr>
+<tr><td></td></tr>
+<tr><td>Unidade Credenciada Emissora do Laudo</td><td>CNPJ</td></tr>
+<tr><td>Responsável</td><td>CPF</td></tr>
+<tr><td colspan="2">Assinatura do Responsável pela Unidade CredenciadaEmissora do Laudo</td></tr>
+</table>
 
 INSTRUÇÕES E INFORMAÇÕES COMPLEMENTARES
 

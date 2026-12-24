@@ -31,4 +31,30 @@ JEFERSON LUIS BITTENCOURT
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 12000 - Justiça Federal</p></td></tr><tr><td><p>UNIDADE: 12101 - Justiça Federal de Primeiro Grau</p></td><td></td></tr><tr><td><p>ANEXO</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>113.398.997</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 061</p></td><td><p>0033 4257</p></td><td><p>Julgamento de Causas na Justiça Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>113.398.997</p></td></tr><tr><td><p>02 061</p></td><td><p>0033 4257 0001</p></td><td><p>Julgamento de Causas na Justiça Federal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>113.398.997</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>113.398.997</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>113.398.997</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>113.398.997</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 13000 - Justiça Militar da União</p></td></tr><tr><td><p>UNIDADE: 13101 - Justiça Militar da União</p></td><td></td></tr><tr><td><p>ANEXO</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>384.590</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 061</p></td><td><p>0033 4225</p></td><td><p>Processamento de Causas e Gestão Administrativa na Justiça Militar da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>384.590</p></td></tr><tr><td><p>02 061</p></td><td><p>0033 4225 0001</p></td><td><p>Processamento de Causas e Gestão Administrativa na Justiça Militar da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>384.590</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>384.590</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>384.590</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>384.590</p></td></tr></table>
+| ÓRGÃO: 12000 - Justiça Federal |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 12101 - Justiça Federal de Primeiro Grau |  |  |  |  |  |  |  |  |  |
+| ANEXO | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 113.398.997 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 061 | 0033 4257 | Julgamento de Causas na Justiça Federal |  |  |  |  |  |  | 113.398.997 |
+| 02 061 | 0033 4257 0001 | Julgamento de Causas na Justiça Federal - Nacional |  |  |  |  |  |  | 113.398.997 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 113.398.997 |
+| TOTAL - FISCAL | 113.398.997 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 113.398.997 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 13000 - Justiça Militar da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 13101 - Justiça Militar da União |  |  |  |  |  |  |  |  |  |
+| ANEXO | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 384.590 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 061 | 0033 4225 | Processamento de Causas e Gestão Administrativa na Justiça Militar da União |  |  |  |  |  |  | 384.590 |
+| 02 061 | 0033 4225 0001 | Processamento de Causas e Gestão Administrativa na Justiça Militar da União - Nacional |  |  |  |  |  |  | 384.590 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 384.590 |
+| TOTAL - FISCAL | 384.590 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 384.590 |  |  |  |  |  |  |  |  |

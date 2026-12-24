@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64593/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64593/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64593"
-sha256_texto: "636dedb980844f2ca3bf24eb92f92e9da2027df43644e15774b9f730bb0c5113"
+sha256_texto: "34bb79fbb46f30f1d9acd16e3ac88b556baeaa78229dd0e4b06a3fc83d8fe938"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 337, de 26 de maio de 2015
@@ -25,7 +25,11 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMI
 
 Declarar INAPTA a inscrição abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por localização desconhecida, nos termos do inciso II do artigo 37 e do artigo 39 da supracitada IN.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 16692.721336/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MP GRAFICA FOTOLITO E EDITORA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			00.851.819/0001-62</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 16692.721336/2014-11
+
+CONTRIBUINTE: MP GRAFICA FOTOLITO E EDITORA LTDA
+
+CNPJ: 00.851.819/0001-62
 
 Efeitos a partir da publicação deste.
 

@@ -27,4 +27,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Murilo Galhardo Ferreira</p><p></p></td>      <td rowspan="1" colspan="1"><p>1710102217</p><p></p></td>      <td rowspan="1" colspan="1"><p>Calçada Antares, 248 Conj 11 - Alphaville</p><p></p></td>      <td rowspan="1" colspan="1"><p>Santana de Parnaíba/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>18.044.207/0001-23</p><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| Murilo Galhardo Ferreira | 1710102217 | Calçada Antares, 248 Conj 11 - Alphaville | Santana de Parnaíba/SP | 18.044.207/0001-23 |  |

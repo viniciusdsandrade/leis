@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Maurilia dos Santos</p></td>      <td rowspan="1" colspan="1"><p>9,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Anderson Artur de Souza Soares</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Cassiano Suhre da Rosa</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Daisy Fernandes Sampaio</p></td>      <td rowspan="1" colspan="1"><p>7,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Julian Pegoraro Silvestrin</p></td>      <td rowspan="1" colspan="1"><p>7,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Ana Paula Maurilia dos Santos | 9,70 |
+| 2º | Anderson Artur de Souza Soares | 7,59 |
+| 3º | Cassiano Suhre da Rosa | 7,43 |
+| 4º | Daisy Fernandes Sampaio | 7,03 |
+| 5º | Julian Pegoraro Silvestrin | 7,03 |
 
 GUILHERME FORTKAMP DA SILVEIRA

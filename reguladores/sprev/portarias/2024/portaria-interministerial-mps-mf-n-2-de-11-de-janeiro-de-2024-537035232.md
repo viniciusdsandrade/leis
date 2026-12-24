@@ -123,12 +123,39 @@ Ministro de Estado da Fazenda Substituto
 
 ## ANEXO I — FATOR DE REAJUSTE DOS BENEFÍCIOS CONCEDIDOS DE ACORDO COM AS RESPECTIVAS DATAS DE INÍCIO, APLICÁVEL A PARTIR DE JANEIRO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE INÍCIO DO BENEFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>REAJUSTE (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até janeiro de 2023</p></td>      <td rowspan="1" colspan="1"><p>3,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em fevereiro de 2023</p></td>      <td rowspan="1" colspan="1"><p>3,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em março de 2023</p></td>      <td rowspan="1" colspan="1"><p>2,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em abril de 2023</p></td>      <td rowspan="1" colspan="1"><p>1,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em maio de 2023</p></td>      <td rowspan="1" colspan="1"><p>1,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em junho de 2023</p></td>      <td rowspan="1" colspan="1"><p>0,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em julho de 2023</p></td>      <td rowspan="1" colspan="1"><p>0,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em agosto de 2023</p></td>      <td rowspan="1" colspan="1"><p>1,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em setembro de 2023</p></td>      <td rowspan="1" colspan="1"><p>0,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em outubro de 2023</p></td>      <td rowspan="1" colspan="1"><p>0,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em novembro de 2023</p></td>      <td rowspan="1" colspan="1"><p>0,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em dezembro de 2023</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>    </tbody>   </table>
+| DATA DE INÍCIO DO BENEFÍCIO | REAJUSTE (%) |
+| --- | --- |
+| Até janeiro de 2023 | 3,71 |
+| em fevereiro de 2023 | 3,23 |
+| em março de 2023 | 2,44 |
+| em abril de 2023 | 1,79 |
+| em maio de 2023 | 1,26 |
+| em junho de 2023 | 0,89 |
+| em julho de 2023 | 0,99 |
+| em agosto de 2023 | 1,08 |
+| em setembro de 2023 | 0,88 |
+| em outubro de 2023 | 0,77 |
+| em novembro de 2023 | 0,65 |
+| em dezembro de 2023 | 0,55 |
 
 ## ANEXO II — TABELA DE CONTRIBUIÇÃO DOS SEGURADOS EMPREGADO, EMPREGADO DOMÉSTICO E TRABALHADOR AVULSO, PARA PAGAMENTO DE REMUNERAÇÃO A PARTIR DE 1º DE JANEIRO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SALÁRIO-DE-CONTRIBUIÇÃO (R$)</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA PROGRESSIVA PARA FINS DE RECOLHIMENTO AO INSS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 1.412,00</p></td>      <td rowspan="1" colspan="1"><p>7,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 1.412,01 até 2.666,68</p></td>      <td rowspan="1" colspan="1"><p>9%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 2.666,69 até 4.000,03</p></td>      <td rowspan="1" colspan="1"><p>12 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 4.000,04 até 7.786,02</p></td>      <td rowspan="1" colspan="1"><p>14%</p></td>     </tr>    </tbody>   </table>
+| SALÁRIO-DE-CONTRIBUIÇÃO (R$) | ALÍQUOTA PROGRESSIVA PARA FINS DE RECOLHIMENTO AO INSS |
+| --- | --- |
+| até 1.412,00 | 7,5% |
+| de 1.412,01 até 2.666,68 | 9% |
+| de 2.666,69 até 4.000,03 | 12 % |
+| de 4.000,04 até 7.786,02 | 14% |
 
 ## ANEXO III — TABELA DE CONTRIBUIÇÃO DOS SEGURADOS E BENEFICIÁRIOS DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DA UNIÃO A PARTIR DE 1º DE JANEIRO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BASE DE CONTRIBUIÇÃO (R$)</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA PROGRESSIVA INCIDINDO SOBRE A FAIXA DE VALORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 1.412,00</p></td>      <td rowspan="1" colspan="1"><p>7,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 1.412,01 até 2.666,68</p></td>      <td rowspan="1" colspan="1"><p>9%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 2.666,69 até 4.000,03</p></td>      <td rowspan="1" colspan="1"><p>12%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 4.000,04 até 7.786,02</p></td>      <td rowspan="1" colspan="1"><p>14%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 7.786,03 até 13.333,48</p></td>      <td rowspan="1" colspan="1"><p>14,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 13.333,49 até 26.666,94</p></td>      <td rowspan="1" colspan="1"><p>16,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 26.666,95 até 52.000,54</p></td>      <td rowspan="1" colspan="1"><p>19%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>acima de 52.000,54</p></td>      <td rowspan="1" colspan="1"><p>22%</p></td>     </tr>    </tbody>   </table>
+| BASE DE CONTRIBUIÇÃO (R$) | ALÍQUOTA PROGRESSIVA INCIDINDO SOBRE A FAIXA DE VALORES |
+| --- | --- |
+| até 1.412,00 | 7,5% |
+| de 1.412,01 até 2.666,68 | 9% |
+| de 2.666,69 até 4.000,03 | 12% |
+| de 4.000,04 até 7.786,02 | 14% |
+| de 7.786,03 até 13.333,48 | 14,5% |
+| de 13.333,49 até 26.666,94 | 16,5% |
+| de 26.666,95 até 52.000,54 | 19% |
+| acima de 52.000,54 | 22% |

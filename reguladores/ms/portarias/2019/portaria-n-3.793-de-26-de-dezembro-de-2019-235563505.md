@@ -31,7 +31,11 @@ Considerando o Ofício nº 2.515/2019/GS, de 23 de dezembro de 2019, da Secretar
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante de R$ 50.000.000,00 (cinquenta milhões de reais), a ser disponibilizado ao Estado do Paraná e Município de Curitiba, em parcela única, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>PARANÁ</p></td><td><p>ESTADUAL</p></td><td><p>30.000.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>MUNICIPAL</p></td><td><p>20.000.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>50.000.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR |
+| --- | --- | --- | --- | --- |
+| PR | 410000 | PARANÁ | ESTADUAL | 30.000.000,00 |
+| PR | 410690 | CURITIBA | MUNICIPAL | 20.000.000,00 |
+| TOTAL | 50.000.000,00 |  |  |  |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência do montante estabelecido no art. 1º ao Fundo Estadual de Saúde do Paraná e Fundo Municipal de Saúde de Curitiba, em parcela única, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

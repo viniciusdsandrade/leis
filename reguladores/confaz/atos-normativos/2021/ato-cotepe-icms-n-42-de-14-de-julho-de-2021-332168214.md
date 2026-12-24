@@ -27,11 +27,22 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - o campo referente ao Estado da Bahia, com os itens 1 e 2:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0236-67</p></td>      <td rowspan="1" colspan="1"><p>002.604.576NO</p></td>      <td rowspan="1" colspan="1"><p>Petróleo Brasileiro S.A. - PETROBRAS (UN-BA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0699-00</p></td>      <td rowspan="1" colspan="1"><p>122.848.546NO</p></td>      <td rowspan="1" colspan="1"><p>Petróleo Brasileiro S.A. - PETROBRAS (UPGN Catu)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>BA</td><td>33.000.167/0236-67</td><td>002.604.576NO</td><td>Petróleo Brasileiro S.A. - PETROBRAS (UN-BA)</td></tr>
+<tr><td>2</td><td>BA</td><td>33.000.167/0699-00</td><td>122.848.546NO</td><td>Petróleo Brasileiro S.A. - PETROBRAS (UPGN Catu)</td></tr>
+</table>
 
 II - o campo referente ao Estado do Rio de Janeiro, com o item 1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1044-03</p></td>      <td rowspan="1" colspan="1"><p>80.931.638</p></td>      <td rowspan="1" colspan="1"><p>Petróleo Brasileiro S.A. - PETROBRAS ("TECAB")</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>RJ</td><td>33.000.167/1044-03</td><td>80.931.638</td><td>Petróleo Brasileiro S.A. - PETROBRAS ("TECAB")</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

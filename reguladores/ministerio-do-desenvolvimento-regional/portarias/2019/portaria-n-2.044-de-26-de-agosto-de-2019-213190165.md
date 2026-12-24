@@ -21,7 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>João Dourado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2383</p></td><td><p>15/04/2019</p></td><td><p>59051.007253/2019-70</p></td></tr><tr><td><p>BA</p></td><td><p>Vitória da Conquista</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>19.615</p></td><td><p>15/07/2019</p></td><td><p>59051.007294/2019-66</p></td></tr><tr><td><p>CE</p></td><td><p>Jucás</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>017</p></td><td><p>01/08/2019</p></td><td><p>59051.007291/2019-22</p></td></tr><tr><td><p>GO</p></td><td><p>Rialma</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>146</p></td><td><p>21/02/2019</p></td><td><p>59051.006562/2019-22</p></td></tr><tr><td><p>RS</p></td><td><p>São Gabriel</p></td><td><p>Tempestade Local Convectiva/ Chuvas Intensas - 1.3.2.1.4</p></td><td><p>055</p></td><td><p>26/07/2019</p></td><td><p>59051.007296/2019-55</p></td></tr><tr><td><p>SC</p></td><td><p>Caçador</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>8.210</p></td><td><p>03/06/2019</p></td><td><p>59051.007292/2019-77</p></td></tr><tr><td><p>SC</p></td><td><p>Morro da Fumaça</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>075</p></td><td><p>25/05/2019</p></td><td><p>59051.007129/2019-12</p></td></tr><tr><td><p>SE</p></td><td><p>Nossa Senhora Aparecida</p></td><td><p>Tempestade Local Convectiva/ Chuvas Intensas - 1.3.2.1.4</p></td><td><p>05</p></td><td><p>11/07/2019</p></td><td><p>59051.007252/2019-25</p></td></tr></table>
+| Município | Desastre | Decreto | Data | Processo |  |
+| --- | --- | --- | --- | --- | --- |
+| BA | João Dourado | Estiagem - 1.4.1.1.0 | 2383 | 15/04/2019 | 59051.007253/2019-70 |
+| BA | Vitória da Conquista | Estiagem - 1.4.1.1.0 | 19.615 | 15/07/2019 | 59051.007294/2019-66 |
+| CE | Jucás | Seca - 1.4.1.2.0 | 017 | 01/08/2019 | 59051.007291/2019-22 |
+| GO | Rialma | Alagamentos - 1.2.3.0.0 | 146 | 21/02/2019 | 59051.006562/2019-22 |
+| RS | São Gabriel | Tempestade Local Convectiva/ Chuvas Intensas - 1.3.2.1.4 | 055 | 26/07/2019 | 59051.007296/2019-55 |
+| SC | Caçador | Inundações - 1.2.1.0.0 | 8.210 | 03/06/2019 | 59051.007292/2019-77 |
+| SC | Morro da Fumaça | Alagamentos - 1.2.3.0.0 | 075 | 25/05/2019 | 59051.007129/2019-12 |
+| SE | Nossa Senhora Aparecida | Tempestade Local Convectiva/ Chuvas Intensas - 1.3.2.1.4 | 05 | 11/07/2019 | 59051.007252/2019-25 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

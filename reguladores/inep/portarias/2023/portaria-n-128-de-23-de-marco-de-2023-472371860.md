@@ -21,7 +21,9 @@ O PRESIDENTE DA INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, a seguinte instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade de Bolonha - Itália</p></td>      <td rowspan="1" colspan="1"><p>Roberto Mulinacci</p></td>      <td rowspan="1" colspan="1"><p><em>Via Zamboni</em>,<em>33, 40126 Bologna BO</em>- Itália</p></td>     </tr>    </tbody>   </table>
+| Instituição | Responsável | Endereço |
+| --- | --- | --- |
+| Universidade de Bolonha - Itália | Roberto Mulinacci | *Via Zamboni*,*33, 40126 Bologna BO*- Itália |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 03 (três) anos.
 

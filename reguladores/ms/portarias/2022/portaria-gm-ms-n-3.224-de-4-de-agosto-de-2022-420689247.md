@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150553</p></td>      <td rowspan="1" colspan="1"><p>PARAUAPEBAS</p></td>      <td rowspan="1" colspan="1"><p>POLICLÍNICA MUNICIPAL DE PARAUAPEBAS</p></td>      <td rowspan="1" colspan="1"><p>7371586</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>154461</p></td>      <td rowspan="1" colspan="1"><p>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-DIALÍTICO)</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150553 | PARAUAPEBAS | POLICLÍNICA MUNICIPAL DE PARAUAPEBAS | 7371586 | MUNICIPAL | 154461 | 15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-DIALÍTICO) |

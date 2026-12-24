@@ -21,7 +21,11 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL substituta, no uso da compet
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Eirunepé</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>341</p></td>      <td rowspan="1" colspan="1"><p>16/03/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015554/2022-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Lajedo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>167</p></td>      <td rowspan="1" colspan="1"><p>19/04/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015551/2022-39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Parecis</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>199</p></td>      <td rowspan="1" colspan="1"><p>31/03/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015504/2022-95</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Eirunepé | Inundações - 1.2.1.0.0 | 341 | 16/03/2022 | 59051.015554/2022-72 |
+| PE | Lajedo | Estiagem - 1.4.1.1.0 | 167 | 19/04/2022 | 59051.015551/2022-39 |
+| RO | Parecis | Chuvas Intensas - 1.3.2.1.4 | 199 | 31/03/2022 | 59051.015504/2022-95 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

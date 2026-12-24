@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62247/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62247"
-sha256_texto: "65722b8c0ffa97f7c68c3e4806b8ffddfdcabe6d01b511bda12cd8e50887a94f"
+sha256_texto: "ab78708b1fb0b898ee85e23a553738546542cec3b543a314e3276ab6d99ee2ff"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 41, de 16 de março de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOÃO  			TABOSA NETO – EPP</p>  		</td>  		<td>  			<p>38.868.295/0001-95</p>  		</td>  		<td>  			<p>19515.721211/2014-11</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| JOÃO TABOSA NETO – EPP | 38.868.295/0001-95 | 19515.721211/2014-11 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 69, de 23 de dezembro de 2014, publicado no DOU nº 251, de 29 de dezembro de 2014, pág.44, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

@@ -23,7 +23,13 @@ A DIRETORA DE GESTÃO CORPORATIVA, no uso das atribuições que lhe foram subdel
 
 **Art. 2º** Para fim de avaliação institucional dos servidores abrangidos por este normativo, será utilizado o IPIE (Índice Ponderado de Indicadores Estratégicos) do exercício de 2024, que será correlacionado com as seguintes faixas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERCENTUAL TOTAL</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inferior a 20</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 20,0 a 39,9</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 40,0 a 59,9</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 60,0 a 79,9</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual ou superior a 80</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>    </tbody>   </table>
+| PERCENTUAL TOTAL | PONTOS |
+| --- | --- |
+| Inferior a 20 | 24 |
+| De 20,0 a 39,9 | 38 |
+| De 40,0 a 59,9 | 52 |
+| De 60,0 a 79,9 | 66 |
+| Igual ou superior a 80 | 80 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

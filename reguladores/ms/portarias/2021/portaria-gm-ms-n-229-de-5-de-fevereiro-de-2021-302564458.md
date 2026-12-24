@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO (ANUAL R$)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DO REPASSE A SER RESTABELECIDO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>432120</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TAQUARA</p></td>      <td rowspan="1" colspan="1"><p>7842120</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>Nº 2.957/GM/MS, DE 25 DE NOVEMBRO DE 2009</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | INCENTIVO FINANCEIRO DE HABILITAÇÃO (ANUAL R$) | TOTAL DO REPASSE A SER RESTABELECIDO (ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 432120 | RS | TAQUARA | 7842120 | MUNICIPAL | USB | Nº 2.957/GM/MS, DE 25 DE NOVEMBRO DE 2009 | 157.500,00 | 157.500,00 |

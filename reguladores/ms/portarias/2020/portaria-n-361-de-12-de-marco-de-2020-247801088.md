@@ -33,7 +33,11 @@ Considerando a documentação apresentada pelo Município de João Pessoa/PB e p
 
 **Art. 1º** Ficam habilitados leitos das Unidades de Terapia Intensiva (UTI) Adulto, Tipo II e III, dos estabelecimentos de saúde descritos a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>Nº SEI</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOÃO PESSOA</p></td><td><p>HOSPITAL DAS NEVES</p></td><td><p>7870930</p></td><td><p>MUNICIPAL</p></td><td><p>106814</p></td><td><p>25000.194015/2019-79</p></td><td><p>TIPO III</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>2</p></td><td><p>2</p></td><td><p>R$ 297.039,92</p></td></tr><tr><td></td><td></td><td></td><td><p>HOSPITAL UNIVERSITÁRIO NOVA ESPERANÇA - HUNE - FUNDAÇÃO JOSÉ LEITE DE SOUZA</p></td><td><p>5654319</p></td><td></td><td><p>115096</p></td><td><p>25000.208508/2019-01</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>8</p></td><td><p>8</p></td><td><p>R$ 1.118.289,92</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 1.415.329,84</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | Nº SEI | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | JOÃO PESSOA | HOSPITAL DAS NEVES | 7870930 | MUNICIPAL | 106814 | 25000.194015/2019-79 | TIPO III | 26.04 - UTI III ADULTO | 2 | 2 | R$ 297.039,92 |
+|  |  |  | HOSPITAL UNIVERSITÁRIO NOVA ESPERANÇA - HUNE - FUNDAÇÃO JOSÉ LEITE DE SOUZA | 5654319 |  | 115096 | 25000.208508/2019-01 | TIPO II | 26.01 - UTI II ADULTO | 8 | 8 | R$ 1.118.289,92 |
+| TOTAL | R$ 1.415.329,84 |  |  |  |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde (SAES/MS), e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

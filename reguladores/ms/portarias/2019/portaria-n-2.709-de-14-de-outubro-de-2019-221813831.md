@@ -29,7 +29,8 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Fica habilitado o Município a seguir, descritos no Programa "De Volta Para Casa".
 
-<table><tr></tr><tr><td><p>MS</p></td><td><p>Campo Grande</p></td></tr></table>
+| MS | Campo Grande |
+| --- | --- |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao "Programa de Volta para Casa" junto à Secretaria de Atenção Primária à Saúde/Ministério da Saúde.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69292/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69292/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69292"
-sha256_texto: "3f32a808f898ff466f87e4a6478e6522deeeeb65427820dbf12bb001af39e69a"
+sha256_texto: "26c2ccc513573feec9a478d3d9f092f7376a721193fdeaad897008b98fd9a37c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 198, de 5 de novembro de 2015
@@ -29,7 +29,9 @@ DECLARA:
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CPF  								Nº REGISTRO</p>  							</td>  							<td>  								<p>NOME</p>  							</td>  							<td>  								<p>Nº  								do processo</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>881.657.280-91</p>  							</td>  							<td>  								<p>JOCELIO  								REIS DOS SANTOS</p>  							</td>  							<td>  								<p>11020-723.249/2015-60</p>  							</td>  						</tr>  					</table>
+| CPF Nº REGISTRO | NOME | Nº do processo |
+| --- | --- | --- |
+| 881.657.280-91 | JOCELIO REIS DOS SANTOS | 11020-723.249/2015-60 |
 
 **Art. 2º** Este Ato Declaratório Executivo entrará em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -33,7 +33,9 @@ CORAÇÃO: 24.11
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 99 AL 05</p></td></tr><tr><td><p>II - membro: Rafaela da Hora Sales Quintella Cavalcanti, cirurgiã cardiovascular, CRM 6324.</p></td></tr></table>
+I - Nº do SNT: 1 03 99 AL 05
+
+II - membro: Rafaela da Hora Sales Quintella Cavalcanti, cirurgiã cardiovascular, CRM 6324.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.675/SAS/MS, de 27 de outubro de 2017, publicada no Diário Oficial da União nº 210, de 1 de novembro de 2017, Seção 1, página 58, o membro a seguir:
 
@@ -41,13 +43,19 @@ CÓRNEA: 24.07
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 15 GO 04</p></td></tr><tr><td><p>II - membro: Guilherme Miranda dos Reis, oftalmologista, CRM 13038.</p></td></tr></table>
+I - Nº do SNT: 1 11 15 GO 04
+
+II - membro: Guilherme Miranda dos Reis, oftalmologista, CRM 13038.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.152/SAS/MS, de 20 de setembro de 2016, publicada no Diário Oficial da União nº 182, de 21 de setembro de 2016, Seção 1, página 49, os membros a seguir:
 
 PULMÃO: 24.10
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 04 99 SP 20</p></td></tr><tr><td><p>II - membro: Osvaldo Gomes Júnior, cirurgião torácico, CRM 164788;</p><p>III - membro: Priscila Cilene Leon Bueno de Camargo, pneumologista, CRM 134641.</p></td></tr></table>
+I - Nº do SNT: 1 04 99 SP 20
+
+II - membro: Osvaldo Gomes Júnior, cirurgião torácico, CRM 164788;
+
+III - membro: Priscila Cilene Leon Bueno de Camargo, pneumologista, CRM 134641.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

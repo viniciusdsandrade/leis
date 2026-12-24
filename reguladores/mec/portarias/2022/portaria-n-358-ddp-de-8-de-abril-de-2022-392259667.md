@@ -27,6 +27,9 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Mateus Vinícius Bavaresco</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Artur Spat Ruviaro</p></td>      <td rowspan="1" colspan="1"><p>7,27</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Mateus Vinícius Bavaresco | 10,0 |
+| 2º | Artur Spat Ruviaro | 7,27 |
 
 ELIETE WARQUEN BAHIA COSTA

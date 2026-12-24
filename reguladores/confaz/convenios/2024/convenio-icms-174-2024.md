@@ -31,7 +31,9 @@ CONVÊNIO
 
 **VEÍCULOS AUTOMOTORES**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>32.0</p> </td> <td> <p>25.032.00</p> </td> <td> <p>8704.60.00</p> </td> <td> <p>Outros veículos para transporte de mercadorias, unicamente com motor elétrico para propulsão, exceto veículo de peso em carga máxima superior a 3,9 toneladas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 32.0 | 25.032.00 | 8704.60.00 | Outros veículos para transporte de mercadorias, unicamente com motor elétrico para propulsão, exceto veículo de peso em carga máxima superior a 3,9 toneladas |
 
 ”.
 

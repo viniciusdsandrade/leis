@@ -47,4 +47,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 CENTROS DE ESPECIALIDADES ODONTOLÓGICAS CREDENCIADOS, POR GESTÃO MUNICIPAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>      <td rowspan="1" colspan="1"><p>160030</p></td>      <td rowspan="1" colspan="1"><p>0039624</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>POMBOS</p></td>      <td rowspan="1" colspan="1"><p>261130</p></td>      <td rowspan="1" colspan="1"><p>9437207</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>2 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>2 CEO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.500,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICIPIO</td><td>IBGE</td><td>CNES</td><td>TIPO CEO</td><td>GESTÃO</td><td>VALOR MENSAL</td></tr>
+<tr><td>AP</td><td>MACAPÁ</td><td>160030</td><td>0039624</td><td>3</td><td>MUNICIPAL</td><td>R$ 19.250,00</td></tr>
+<tr><td>PE</td><td>POMBOS</td><td>261130</td><td>9437207</td><td>1</td><td>MUNICIPAL</td><td>R$ 8.250,00</td></tr>
+<tr><td>TOTAL</td><td colspan="2">2 MUNICÍPIOS</td><td>2 CEO</td><td>-</td><td>-</td><td>R$ 27.500,00</td></tr>
+</table>

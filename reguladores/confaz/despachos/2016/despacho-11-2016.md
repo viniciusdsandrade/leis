@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAXIMILIANO DE SOUZA GOMES I EIRELE - ME</p> </td> <td> <p>20.216.030/0001-47</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0022016, nome: Softmax Sistemas, versão: 9.0, código MD-5: FFC256810DBED5F5E0C19E4296D9E900  CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAXIMILIANO DE SOUZA GOMES I EIRELE - ME | 20.216.030/0001-47 | Laudo de Análise Funcional de PAF-ECF número: POL0022016, nome: Softmax Sistemas, versão: 9.0, código MD-5: FFC256810DBED5F5E0C19E4296D9E900 CAIXA |
 
 2\. Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>HARRO ROBERTO GUTZ - ME</p> </td> <td> <p> </p> <p>23.078.797/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0202015, nome: Scipt ECF,versão: 1.0, código MD-5: A9E4A70660F4596738034F0CC59C53AD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HARRO ROBERTO GUTZ - ME | 23.078.797/0001-15 | Laudo de Análise Funcional de PAF-ECF número: TEC0202015, nome: Scipt ECF,versão: 1.0, código MD-5: A9E4A70660F4596738034F0CC59C53AD |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

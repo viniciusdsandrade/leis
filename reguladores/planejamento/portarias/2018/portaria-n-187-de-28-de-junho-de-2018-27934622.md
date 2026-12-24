@@ -31,10 +31,611 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXOS
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05- Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>25- Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.715.179.220</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>510.915</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>103.454</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.715.179.220</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05- Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>103.454</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>510.915</p></td></tr><tr><td><p>25- Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>19.959.851</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.715.179.220</p></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>614.369</p></td></tr><tr><td><p>2022- Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td><p>2053- Petróleo e Gás</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>2086- Transporte Aquaviário</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.715.179.220</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>25000- Ministério da Fazenda</p></td><td><p>510.915</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>39000- Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>19.959.851</p></td></tr><tr><td><p>52000- Ministério da Defesa</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.715.179.220</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>32.715.179.220</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.715.179.220</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>32.675.845.606</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>13.145.606</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>13.145.606</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>13.145.606</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.675.845.606</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>13.145.606</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>25202 - Banco da Amazônia S.A. - BASA</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td><td></td></tr><tr><td><p>UNIDADE: 25202 - Banco da Amazônia S.A. - BASA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td></tr><tr><td><p>UNIDADE: 25202 - Banco da Amazônia S.A. - BASA</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>510.915</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102 0001</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>510.915</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>32.694.605.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>32.662.700.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr></table>
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05- Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 23- Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 25- Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 510.915 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 103.454 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05- Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 103.454 |  |  |  |  |  |  |  |  |
+| 23- Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 510.915 |  |  |  |  |  |  |  |  |
+| 25- Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 19.959.851 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 614.369 |  |  |  |  |  |  |  |  |
+| 2022- Combustíveis | 31.905.000 |  |  |  |  |  |  |  |  |
+| 2053- Petróleo e Gás | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 2086- Transporte Aquaviário | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 25000- Ministério da Fazenda | 510.915 |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 39000- Ministério dos Transportes, Portos e Aviação Civil | 19.959.851 |  |  |  |  |  |  |  |  |
+| 52000- Ministério da Defesa | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.715.179.220 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 32.675.845.606 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 13.145.606 |  |  |  |  |  |  |  |  |
+| 6.2.1.0.00.00 - Tesouro | 13.145.606 |  |  |  |  |  |  |  |  |
+| 6.2.1.1.00.00 - Direto | 13.145.606 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.675.845.606 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 13.145.606 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 25202 - Banco da Amazônia S.A. - BASA | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25202 - Banco da Amazônia S.A. - BASA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25202 - Banco da Amazônia S.A. - BASA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 510.915 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 23 122 | 0807 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 510.915 |
+| 23 122 | 0807 4102 0001 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional |  |  |  |  |  |  | 510.915 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 510.915 |
+| TOTAL - INVESTIMENTOS | 510.915 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 31.905.000 |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32230 - Petróleo Brasileiro S.A. - PETROBRAS | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 31.905.000 |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 32.662.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2022</p></td><td><p>Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2022 15OL</p></td><td><p>Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.905.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2022 15OL 0033</p></td><td><p>Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>31.905.000</p></td></tr><tr><td><p>2053</p></td><td><p>Petróleo e Gás</p></td><td><p>32.662.700.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OR</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural - Cessão Onerosa</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.034.000.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OR 0001</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural - Cessão Onerosa - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.034.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>11.034.000.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OS</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural - Pré-Sal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>21.088.700.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OS 0001</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural - Pré-Sal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>21.088.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>21.088.700.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OU</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>540.000.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OU 0030</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo - Na Região Sudeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>540.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>540.000.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>32.694.605.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>19.959.851</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>19.959.851</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>19.959.851</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>19.959.851</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>19.959.851</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td><p>16.934.487</p></td></tr><tr><td><p>39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>19.959.851</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>19.959.851</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>19.959.851</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>13.145.606</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>13.145.606</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>13.145.606</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>13.145.606</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>13.145.606</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>13.145.606</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>16.934.487</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>16.934.487</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>16.934.487</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>16.934.487</p></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>16.934.487</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>16.934.487</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>16.934.487</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>16.934.487</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>16.934.487</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>16.934.487</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>16.934.487</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>10.120.242</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>10.120.242</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>10.120.242</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>10.120.242</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>10.120.242</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>10.120.242</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2086</p></td><td><p>Transporte Aquaviário</p></td><td><p>16.934.487</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 784</p></td><td><p>2086 143D</p></td><td><p>Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.814.245</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 143D 0032</p></td><td><p>Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES) - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>6.814.245</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KJ</p></td><td><p>Implantação de Sistema de Apoio à Gestão de Tráfego de Navios</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.545.201</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KJ 0032</p></td><td><p>Implantação de Sistema de Apoio à Gestão de Tráfego de Navios - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.545.201</p></td></tr><tr><td></td><td></td><td><p>Sistema implantado (percentual de execução física): 14</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>8.545.201</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KM</p></td><td><p>Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.575.041</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KM 0032</p></td><td><p>Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.575.041</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.575.041</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>16.934.487</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>3.025.364</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>3.025.364</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>3.025.364</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>3.025.364</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>3.025.364</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>3.025.364</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>3.025.364</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>3.025.364</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>3.025.364</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>3.025.364</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td></tr><tr><td><p>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2086</p></td><td><p>Transporte Aquaviário</p></td><td><p>3.025.364</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KJ</p></td><td><p>Implantação de Sistema de Apoio à Gestão de Tráfego de Navios</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.025.364</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KJ 0035</p></td><td><p>Implantação de Sistema de Apoio à Gestão de Tráfego de Navios - No Estado de São Paulo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.025.364</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>3.025.364</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>3.025.364</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr></table>
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2022 | Combustíveis | 31.905.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 25 753 | 2022 15OL | Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras |  |  |  |  |  |  | 31.905.000 |
+| 25 753 | 2022 15OL 0033 | Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras - No Estado do Rio de Janeiro |  |  |  |  |  |  | 31.905.000 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 31.905.000 |
+| 2053 | Petróleo e Gás | 32.662.700.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 753 | 2053 20OR | Desenvolvimento da Produção de Petróleo e Gás Natural - Cessão Onerosa |  |  |  |  |  |  | 11.034.000.000 |
+| 25 753 | 2053 20OR 0001 | Desenvolvimento da Produção de Petróleo e Gás Natural - Cessão Onerosa - Nacional |  |  |  |  |  |  | 11.034.000.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 11.034.000.000 |
+| 25 753 | 2053 20OS | Desenvolvimento da Produção de Petróleo e Gás Natural - Pré-Sal |  |  |  |  |  |  | 21.088.700.000 |
+| 25 753 | 2053 20OS 0001 | Desenvolvimento da Produção de Petróleo e Gás Natural - Pré-Sal - Nacional |  |  |  |  |  |  | 21.088.700.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 21.088.700.000 |
+| 25 753 | 2053 20OU | Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo |  |  |  |  |  |  | 540.000.000 |
+| 25 753 | 2053 20OU 0030 | Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo - Na Região Sudeste |  |  |  |  |  |  | 540.000.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 540.000.000 |
+| TOTAL - INVESTIMENTOS | 32.694.605.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 19.959.851 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 19.959.851 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 19.959.851 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 19.959.851 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 19.959.851 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 39211 - Companhia Docas do Espírito Santo - CODESA | 16.934.487 |  |  |  |  |  |  |  |  |
+| 39213 - Companhia Docas do Estado de São Paulo - CODESP | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 19.959.851 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 19.959.851 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 19.959.851 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 13.145.606 |  |  |  |  |  |  |  |  |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 13.145.606 |  |  |  |  |  |  |  |  |
+| 6.2.1.0.00.00 - Tesouro | 13.145.606 |  |  |  |  |  |  |  |  |
+| 6.2.1.1.00.00 - Direto | 13.145.606 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 13.145.606 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 0 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 13.145.606 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 16.934.487 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 16.934.487 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 16.934.487 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 16.934.487 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 16.934.487 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 16.934.487 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 16.934.487 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 16.934.487 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 16.934.487 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 16.934.487 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 16.934.487 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 10.120.242 |  |  |  |  |  |  |  |  |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 10.120.242 |  |  |  |  |  |  |  |  |
+| 6.2.1.0.00.00 - Tesouro | 10.120.242 |  |  |  |  |  |  |  |  |
+| 6.2.1.1.00.00 - Direto | 10.120.242 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 10.120.242 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 0 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 10.120.242 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2086 | Transporte Aquaviário | 16.934.487 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 784 | 2086 143D | Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES) |  |  |  |  |  |  | 6.814.245 |
+| 26 784 | 2086 143D 0032 | Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES) - No Estado do Espírito Santo |  |  |  |  |  |  | 6.814.245 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 6.814.245 |
+| 26 784 | 2086 14KJ | Implantação de Sistema de Apoio à Gestão de Tráfego de Navios |  |  |  |  |  |  | 8.545.201 |
+| 26 784 | 2086 14KJ 0032 | Implantação de Sistema de Apoio à Gestão de Tráfego de Navios - No Estado do Espírito Santo |  |  |  |  |  |  | 8.545.201 |
+|  |  | Sistema implantado (percentual de execução física): 14 | I | 4-INV | 3 | 90 | 0 | 495 | 8.545.201 |
+| 26 784 | 2086 14KM | Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística |  |  |  |  |  |  | 1.575.041 |
+| 26 784 | 2086 14KM 0032 | Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística - No Estado do Espírito Santo |  |  |  |  |  |  | 1.575.041 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 1.575.041 |
+| TOTAL - INVESTIMENTOS | 16.934.487 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 3.025.364 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 3.025.364 |  |  |  |  |  |  |  |  |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 3.025.364 |  |  |  |  |  |  |  |  |
+| 6.2.1.0.00.00 - Tesouro | 3.025.364 |  |  |  |  |  |  |  |  |
+| 6.2.1.1.00.00 - Direto | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 0 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 3.025.364 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2086 | Transporte Aquaviário | 3.025.364 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 784 | 2086 14KJ | Implantação de Sistema de Apoio à Gestão de Tráfego de Navios |  |  |  |  |  |  | 3.025.364 |
+| 26 784 | 2086 14KJ 0035 | Implantação de Sistema de Apoio à Gestão de Tráfego de Navios - No Estado de São Paulo |  |  |  |  |  |  | 3.025.364 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 3.025.364 |
+| TOTAL - INVESTIMENTOS | 3.025.364 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 126</p></td><td><p>0807 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>103.454</p></td></tr><tr><td><p>05 126</p></td><td><p>0807 4103 0033</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>103.454</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05- Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>25- Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>39.333.614</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>103.454</p></td></tr><tr><td><p>694- Serviços Financeiros</p></td><td><p>510.915</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>31.905.000</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>39.333.614</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05- Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>103.454</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>694- Serviços Financeiros</p></td><td><p>510.915</p></td></tr><tr><td><p>25- Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>31.905.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>6.814.245</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>39.333.614</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0781- Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais</p></td><td><p>510.915</p></td></tr><tr><td><p>0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td><p>2022- Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td><p>2086- Transporte Aquaviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>39.333.614</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>25000- Ministério da Fazenda</p></td><td><p>510.915</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>39000- Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>6.814.245</p></td></tr><tr><td><p>52000- Ministério da Defesa</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>39.333.614</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>39.333.614</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>39.333.614</p></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>694 - Serviços Financeiros</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>694- Serviços Financeiros</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0781 - Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>25202 - Banco da Amazônia S.A. - BASA</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td><td></td></tr><tr><td><p>UNIDADE: 25202 - Banco da Amazônia S.A. - BASA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>694 - Serviços Financeiros</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>510.915</p></td></tr><tr><td><p>694- Serviços Financeiros</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0781 - Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>510.915</p></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td></tr><tr><td><p>UNIDADE: 25202 - Banco da Amazônia S.A. - BASA</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0781</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>23 694</p></td><td><p>0781 4106</p></td><td><p>Manutenção da Infraestrutura de Atendimento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>510.915</p></td></tr><tr><td><p>23 694</p></td><td><p>0781 4106 0001</p></td><td><p>Manutenção da Infraestrutura de Atendimento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>510.915</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>510.915</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>510.915</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>31.905.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>31.905.000</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2022</p></td><td><p>Combustíveis</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2022 15OL</p></td><td><p>Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.905.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2022 15OL 0035</p></td><td><p>Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras - No Estado de São Paulo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>31.905.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>31.905.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>6.814.245</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 126 | 0807 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 103.454 |
+| 05 126 | 0807 4103 0033 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - No Estado do Rio de Janeiro |  |  |  |  |  |  | 103.454 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 103.454 |
+| TOTAL - INVESTIMENTOS | 103.454 |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05- Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 23- Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 25- Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 39.333.614 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 103.454 |  |  |  |  |  |  |  |  |
+| 694- Serviços Financeiros | 510.915 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 31.905.000 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 39.333.614 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05- Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 103.454 |  |  |  |  |  |  |  |  |
+| 23- Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 694- Serviços Financeiros | 510.915 |  |  |  |  |  |  |  |  |
+| 25- Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 31.905.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 6.814.245 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 39.333.614 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0781- Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais | 510.915 |  |  |  |  |  |  |  |  |
+| 0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |  |
+| 2022- Combustíveis | 31.905.000 |  |  |  |  |  |  |  |  |
+| 2086- Transporte Aquaviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 39.333.614 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 25000- Ministério da Fazenda | 510.915 |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| 39000- Ministério dos Transportes, Portos e Aviação Civil | 6.814.245 |  |  |  |  |  |  |  |  |
+| 52000- Ministério da Defesa | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 39.333.614 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 39.333.614 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 39.333.614 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 694 - Serviços Financeiros | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 694- Serviços Financeiros | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0781 - Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 25202 - Banco da Amazônia S.A. - BASA | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25202 - Banco da Amazônia S.A. - BASA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 694 - Serviços Financeiros | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 510.915 |  |  |  |  |  |  |  |  |
+| 694- Serviços Financeiros | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0781 - Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 510.915 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 510.915 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25202 - Banco da Amazônia S.A. - BASA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0781 | Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais | 510.915 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 23 694 | 0781 4106 | Manutenção da Infraestrutura de Atendimento |  |  |  |  |  |  | 510.915 |
+| 23 694 | 0781 4106 0001 | Manutenção da Infraestrutura de Atendimento - Nacional |  |  |  |  |  |  | 510.915 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 510.915 |
+| TOTAL - INVESTIMENTOS | 510.915 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32230 - Petróleo Brasileiro S.A. - PETROBRAS | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 31.905.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 31.905.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 31.905.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2022 | Combustíveis | 31.905.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 25 753 | 2022 15OL | Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras |  |  |  |  |  |  | 31.905.000 |
+| 25 753 | 2022 15OL 0035 | Modernização e Adequação dos Sistemas de Produção do Parque de Refino na Petrobras - No Estado de São Paulo |  |  |  |  |  |  | 31.905.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 31.905.000 |
+| TOTAL - INVESTIMENTOS | 31.905.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 6.814.245 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 39211 - Companhia Docas do Espírito Santo - CODESA | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>6.814.245</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>6.814.245</p></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2086</p></td><td><p>Transporte Aquaviário</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 784</p></td><td><p>2086 14RG</p></td><td><p>Readequação do Pátio de Estocagem para Carga Pesada no Cais Comercial (ES)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.814.245</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14RG 0032</p></td><td><p>Readequação do Pátio de Estocagem para Carga Pesada no Cais Comercial (ES) - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td><td><p>Obra executada (percentual de execução física): 100</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>6.814.245</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>6.814.245</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>103.454</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>103.454</p></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>103.454</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 122</p></td><td><p>0807 4101</p></td><td><p>Manutenção e Adequação de Bens Imóveis</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>103.454</p></td></tr><tr><td><p>05 122</p></td><td><p>0807 4101 0001</p></td><td><p>Manutenção e Adequação de Bens Imóveis - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>103.454</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>103.454</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>103.454</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 6.814.245 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 6.814.245 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 6.814.245 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2086 | Transporte Aquaviário | 6.814.245 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 784 | 2086 14RG | Readequação do Pátio de Estocagem para Carga Pesada no Cais Comercial (ES) |  |  |  |  |  |  | 6.814.245 |
+| 26 784 | 2086 14RG 0032 | Readequação do Pátio de Estocagem para Carga Pesada no Cais Comercial (ES) - No Estado do Espírito Santo |  |  |  |  |  |  | 6.814.245 |
+|  |  | Obra executada (percentual de execução física): 100 | I | 4-INV | 3 | 90 | 0 | 495 | 6.814.245 |
+| TOTAL - INVESTIMENTOS | 6.814.245 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 103.454 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 103.454 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 103.454 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 103.454 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 122 | 0807 4101 | Manutenção e Adequação de Bens Imóveis |  |  |  |  |  |  | 103.454 |
+| 05 122 | 0807 4101 0001 | Manutenção e Adequação de Bens Imóveis - Nacional |  |  |  |  |  |  | 103.454 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 103.454 |
+| TOTAL - INVESTIMENTOS | 103.454 |  |  |  |  |  |  |  |  |

@@ -27,7 +27,8 @@ Altera o item 21 do Anexo Único do ATO COTEPE/ICMS 19/07, que divulga relação
 
 “
 
-<table><tr><td>      <p>       21      </p>     </td>     <td>      <p>       Transnordestina Logística S/A      </p>     </td>     <td>      <p>       Companhia Ferroviária do Nordeste - SR-1, Recife,    SR-11, Fortaleza e SR-12 São Luís      </p>      <p>              </p>     </td>     <td>      <p>       Ceará, Pernambuco, Rio Grande do Norte, Paraíba,    Alagoas, Maranhão e Piauí      </p>      <p>              </p>     </td>    </tr></table>
+| 21 | Transnordestina Logística S/A | Companhia Ferroviária do Nordeste - SR-1, Recife, SR-11, Fortaleza e SR-12 São Luís | Ceará, Pernambuco, Rio Grande do Norte, Paraíba, Alagoas, Maranhão e Piauí |
+| --- | --- | --- | --- |
 
 .”.
 

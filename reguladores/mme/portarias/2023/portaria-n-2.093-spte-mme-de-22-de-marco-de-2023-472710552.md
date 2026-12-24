@@ -161,4 +161,18 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>9.781.690,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>11.470.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>1.353.420,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>22.605.430,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>8.876.880,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.409.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>1.353.420,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>20.639.620,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 1º de janeiro de 2024 a 1º de outubro de 2025.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>9.781.690,00</td></tr>
+<tr><td>Serviços</td><td>11.470.320,00</td></tr>
+<tr><td>Outros</td><td>1.353.420,00</td></tr>
+<tr><td>Total (1)</td><td>22.605.430,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>8.876.880,00</td></tr>
+<tr><td>Serviços</td><td>10.409.320,00</td></tr>
+<tr><td>Outros</td><td>1.353.420,00</td></tr>
+<tr><td>Total (2)</td><td>20.639.620,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de janeiro de 2024 a 1º de outubro de 2025.</td></tr>
+</table>

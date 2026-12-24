@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51174/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51174/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51174"
-sha256_texto: "c230896e588e3cbf091723e8356d9208ea4f4f9402c14da2efe48970e76a562c"
+sha256_texto: "5df050474ecdc5b06437853e3cdeda632f52b3b9bd5eb5f8468c6a0fe64c154f"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 126, de 24 de março de 2014
@@ -25,7 +25,10 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DT. EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>51.698.413/0001-22</p>    </td>    <td>    <p>Martel Telefonia</p>    </td>    <td>    <p>19679.018068/2013-23</p>    </td>    <td>    <p>01/04/2014</p>    </td>   </tr>   <tr>    <td>    <p>60.883.162/0001-47</p>    </td>    <td>    <p>Pavilonis Metais e Plásticos    Ltda</p>    </td>    <td>    <p>16979.018163/2013-27</p>    </td>    <td>    <p>01/04/2014</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 51.698.413/0001-22 | Martel Telefonia | 19679.018068/2013-23 | 01/04/2014 |
+| 60.883.162/0001-47 | Pavilonis Metais e Plásticos Ltda | 16979.018163/2013-27 | 01/04/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

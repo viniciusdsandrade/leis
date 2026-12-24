@@ -309,13 +309,23 @@ NAS OPERAÇÕES DE TERCEIROS
 
 1\. Cliente:
 
-<table><tr></tr><tr><td><p>Nome ou Razão Social:</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Bairro:</p></td></tr><tr><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>CPF ou CNPJ:</p></td></tr><tr><td><p>Inscrição Estadual ou Inscrição de Produtor Rural:</p></td></tr><tr><td><p>(DDD) Fone:</p></td><td><p>E-mail:</p></td></tr><tr><td><p>Ramo de Atividade:</p></td><td><p>Código:</p></td></tr><tr><td><p>Banco:</p></td><td><p>Agência:</p></td><td><p>Conta-Corrente:</p></td></tr></table>
+| Nome ou Razão Social: |  |  |
+| --- | --- | --- |
+| Endereço: | Bairro: |  |
+| Cidade: | Estado: | CEP: |
+| CPF ou CNPJ: |  |  |
+| Inscrição Estadual ou Inscrição de Produtor Rural: |  |  |
+| (DDD) Fone: | E-mail: |  |
+| Ramo de Atividade: | Código: |  |
+| Banco: | Agência: | Conta-Corrente: |
 
 2\. Objeto da operação: discriminar (compra, venda, contrato de opção, etc).
 
 3\. Especificação do Produto: detalhar.
 
-<table><tr></tr><tr><td><p>Safra:</p></td><td><p>Tipo:</p></td><td><p>Quantidade:</p></td></tr><tr><td><p>Unidade de Medida:</p></td><td><p>Quantidade de Contratos:</p></td></tr></table>
+| Safra: | Tipo: | Quantidade: |
+| --- | --- | --- |
+| Unidade de Medida: | Quantidade de Contratos: |  |
 
 4\. Data e horário do leilão:
 

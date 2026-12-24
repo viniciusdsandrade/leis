@@ -31,4 +31,43 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 Relação dos profissionais médicos deferidos e indeferidos após interposição de recursos referentes à divulgação do resultado da Portaria SGTES/MS nº 285, de 1 de outubro de 2018.
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RECURSO STATUS</p></td><td><p>CPF</p></td></tr><tr><td><p>ANA CAROLINA MELO</p></td><td><p>Deferido</p></td><td><p>XXX.917.671-XX</p></td></tr><tr><td><p>ANDRÉ AYRES DE OLIVEIRA</p></td><td><p>Deferido</p></td><td><p>XXX.818.347-XX</p></td></tr><tr><td><p>BEATRIZ ZAMPAR</p></td><td><p>Deferido</p></td><td><p>XXX.162.769-XX</p></td></tr><tr><td><p>BRUNA ANTUNES RAMOS</p></td><td><p>Deferido</p></td><td><p>XXX.400.661-XX</p></td></tr><tr><td><p>BRUNA HOELLER</p></td><td><p>Deferido</p></td><td><p>XXX.841.229-XX</p></td></tr><tr><td><p>CAMILA SCHEFFEL</p></td><td><p>Deferido</p></td><td><p>XXX.158.160-XX</p></td></tr><tr><td><p>CINTHIA LOUREIRO SILVA</p></td><td><p>Deferido</p></td><td><p>XXX.009.937-XX</p></td></tr><tr><td><p>CLÉSIA MARIA CARNEIRO DAMACENO</p></td><td><p>Deferido</p></td><td><p>XXX.668.694-XX</p></td></tr><tr><td><p>DALMON BERNARDES GODOY</p></td><td><p>Deferido</p></td><td><p>XXX.560.770-XX</p></td></tr><tr><td><p>DANIELLE LOUREIRO LABORNE BORGES</p></td><td><p>Deferido</p></td><td><p>XXX.813.517-XX</p></td></tr><tr><td><p>EDUARDO BIANCK MENEZES</p></td><td><p>Deferido</p></td><td><p>XXX.843.457-XX</p></td></tr><tr><td><p>EVELYN ANNY SONOBE FERREIRA DOS SANTOS</p></td><td><p>Deferido</p></td><td><p>XXX.076.619-XX</p></td></tr><tr><td><p>FERNANDA ROSA LUIZ</p></td><td><p>Deferido</p></td><td><p>XXX.592.061-XX</p></td></tr><tr><td><p>FERNANDO HENRIQUE DE FARIA</p></td><td><p>Deferido</p></td><td><p>XXX.448.066-XX</p></td></tr><tr><td><p>GESIKA VIANNA AMORIM</p></td><td><p>Deferido</p></td><td><p>XXX.009.907-XX</p></td></tr><tr><td><p>HELOISA MOREIRA ESTRELA DINIZ RAMOS</p></td><td><p>Deferido</p></td><td><p>XXX.593.454-XX</p></td></tr><tr><td><p>HENRIQUE SARAIVA DE MOURA</p></td><td><p>Deferido</p></td><td><p>XXX.985.796-XX</p></td></tr><tr><td><p>ISBEL MOYA PÉREZ</p></td><td><p>Deferido</p></td><td><p>XXX.853.111-XX</p></td></tr><tr><td><p>JUDELCY MENDES CANGUSSU</p></td><td><p>Deferido</p></td><td><p>XXX.785.366-XX</p></td></tr><tr><td><p>JULIANA MARIA MARQUES MEGALE DA MOTTA E SILVA</p></td><td><p>Deferido</p></td><td><p>XXX.487.666-XX</p></td></tr><tr><td><p>JULIANO TERUYA MAEKAWA</p></td><td><p>Deferido</p></td><td><p>XXX.393.841-XX</p></td></tr><tr><td><p>LUCIANA COLARES MAIA</p></td><td><p>Deferido</p></td><td><p>XXX.159.516-XX</p></td></tr><tr><td><p>LUIZA MAGALHAES CADIOLI</p></td><td><p>Deferido</p></td><td><p>XXX.670.018-XX</p></td></tr><tr><td><p>MARCELO HANCKE</p></td><td><p>Deferido</p></td><td><p>XXX.822.099-XX</p></td></tr><tr><td><p>MARCIA CRISTINA SOUZA SILVA</p></td><td><p>Indeferido</p></td><td><p>XXX.495.167-XX</p></td></tr><tr><td><p>MARIA ANUNCIADA AGRA DE OLIVEIRA SALOMÃO</p></td><td><p>Deferido</p></td><td><p>XXX.495.647-XX</p></td></tr><tr><td><p>MARISA COSTA E PEIXOTO</p></td><td><p>Deferido</p></td><td><p>XXX.106.136-XX</p></td></tr><tr><td><p>MAURICIO CAMARA DE MAGALHÃES</p></td><td><p>Deferido</p></td><td><p>XXX.499.190-XX</p></td></tr><tr><td><p>NATÁLIA RIBAS AMARANTE</p></td><td><p>Deferido</p></td><td><p>XXX.600.097-XX</p></td></tr><tr><td><p>NAYARA MONTEIRO DA ROCHA</p></td><td><p>Deferido</p></td><td><p>XXX.250.137-XX</p></td></tr><tr><td><p>PAULA NASCIMENTO SOARES DE MOURA</p></td><td><p>Indeferido</p></td><td><p>XXX.994.646-XX</p></td></tr><tr><td><p>RENATO DE SOUZA LEMOS</p></td><td><p>Deferido</p></td><td><p>XXX.145.928-XX</p></td></tr><tr><td><p>SÉRGIO ALEXANDRE OIVEIRA MALCHER</p></td><td><p>Deferido</p></td><td><p>XXX.501.522-XX</p></td></tr><tr><td><p>SÍLVIO JOSÉ SANTANA</p></td><td><p>Deferido</p></td><td><p>XXX.331.488-XX</p></td></tr><tr><td><p>TÁCIO ARAÚJO GONÇALVES VIANA</p></td><td><p>Deferido</p></td><td><p>XXX.390.442-XX</p></td></tr><tr><td><p>THIAGO BOSCHER DA COSTA</p></td><td><p>Deferido</p></td><td><p>XXX.248.067-XX</p></td></tr><tr><td><p>THIAGO PIMENTA ALVES</p></td><td><p>Deferido</p></td><td><p>XXX.014.901-XX</p></td></tr><tr><td><p>TIAGO AUGUSTO FERNANDES PERES</p></td><td><p>Deferido</p></td><td><p>XXX.033.596-XX</p></td></tr></table>
+| NOME | RECURSO STATUS | CPF |
+| --- | --- | --- |
+| ANA CAROLINA MELO | Deferido | XXX.917.671-XX |
+| ANDRÉ AYRES DE OLIVEIRA | Deferido | XXX.818.347-XX |
+| BEATRIZ ZAMPAR | Deferido | XXX.162.769-XX |
+| BRUNA ANTUNES RAMOS | Deferido | XXX.400.661-XX |
+| BRUNA HOELLER | Deferido | XXX.841.229-XX |
+| CAMILA SCHEFFEL | Deferido | XXX.158.160-XX |
+| CINTHIA LOUREIRO SILVA | Deferido | XXX.009.937-XX |
+| CLÉSIA MARIA CARNEIRO DAMACENO | Deferido | XXX.668.694-XX |
+| DALMON BERNARDES GODOY | Deferido | XXX.560.770-XX |
+| DANIELLE LOUREIRO LABORNE BORGES | Deferido | XXX.813.517-XX |
+| EDUARDO BIANCK MENEZES | Deferido | XXX.843.457-XX |
+| EVELYN ANNY SONOBE FERREIRA DOS SANTOS | Deferido | XXX.076.619-XX |
+| FERNANDA ROSA LUIZ | Deferido | XXX.592.061-XX |
+| FERNANDO HENRIQUE DE FARIA | Deferido | XXX.448.066-XX |
+| GESIKA VIANNA AMORIM | Deferido | XXX.009.907-XX |
+| HELOISA MOREIRA ESTRELA DINIZ RAMOS | Deferido | XXX.593.454-XX |
+| HENRIQUE SARAIVA DE MOURA | Deferido | XXX.985.796-XX |
+| ISBEL MOYA PÉREZ | Deferido | XXX.853.111-XX |
+| JUDELCY MENDES CANGUSSU | Deferido | XXX.785.366-XX |
+| JULIANA MARIA MARQUES MEGALE DA MOTTA E SILVA | Deferido | XXX.487.666-XX |
+| JULIANO TERUYA MAEKAWA | Deferido | XXX.393.841-XX |
+| LUCIANA COLARES MAIA | Deferido | XXX.159.516-XX |
+| LUIZA MAGALHAES CADIOLI | Deferido | XXX.670.018-XX |
+| MARCELO HANCKE | Deferido | XXX.822.099-XX |
+| MARCIA CRISTINA SOUZA SILVA | Indeferido | XXX.495.167-XX |
+| MARIA ANUNCIADA AGRA DE OLIVEIRA SALOMÃO | Deferido | XXX.495.647-XX |
+| MARISA COSTA E PEIXOTO | Deferido | XXX.106.136-XX |
+| MAURICIO CAMARA DE MAGALHÃES | Deferido | XXX.499.190-XX |
+| NATÁLIA RIBAS AMARANTE | Deferido | XXX.600.097-XX |
+| NAYARA MONTEIRO DA ROCHA | Deferido | XXX.250.137-XX |
+| PAULA NASCIMENTO SOARES DE MOURA | Indeferido | XXX.994.646-XX |
+| RENATO DE SOUZA LEMOS | Deferido | XXX.145.928-XX |
+| SÉRGIO ALEXANDRE OIVEIRA MALCHER | Deferido | XXX.501.522-XX |
+| SÍLVIO JOSÉ SANTANA | Deferido | XXX.331.488-XX |
+| TÁCIO ARAÚJO GONÇALVES VIANA | Deferido | XXX.390.442-XX |
+| THIAGO BOSCHER DA COSTA | Deferido | XXX.248.067-XX |
+| THIAGO PIMENTA ALVES | Deferido | XXX.014.901-XX |
+| TIAGO AUGUSTO FERNANDES PERES | Deferido | XXX.033.596-XX |

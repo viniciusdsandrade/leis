@@ -27,4 +27,16 @@ José Ricardo de Matos Cunha
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAINARA LETÍCIA ANDARA SEVERGNINI</p></td>      <td rowspan="1" colspan="1"><p>21228</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAYNÁ TOSSO MENDES</p></td>      <td rowspan="1" colspan="1"><p>21349</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMELA COLETTI ZORRASKI</p></td>      <td rowspan="1" colspan="1"><p>19248</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAUREN TURELLA</p></td>      <td rowspan="1" colspan="1"><p>21324</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA DE MOZZI GNOATTO</p></td>      <td rowspan="1" colspan="1"><p>21312</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRIELE LETIANE HUNGER</p></td>      <td rowspan="1" colspan="1"><p>21317</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IGOR DO NASCIMENTO VIERO</p></td>      <td rowspan="1" colspan="1"><p>20836</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO EDUARDO HARTMANN MONTE BLANCO</p></td>      <td rowspan="1" colspan="1"><p>20532</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCIO NASCIMENTO ANHAIA</p></td>      <td rowspan="1" colspan="1"><p>11333</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LENNON HORÁCIO DA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>21472</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIELE CRISTINA SIMONI</p></td>      <td rowspan="1" colspan="1"><p>16621</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| TAINARA LETÍCIA ANDARA SEVERGNINI | 21228 | RS |
+| TAYNÁ TOSSO MENDES | 21349 | RS |
+| PAMELA COLETTI ZORRASKI | 19248 | RS |
+| LAUREN TURELLA | 21324 | RS |
+| FERNANDA DE MOZZI GNOATTO | 21312 | RS |
+| ANDRIELE LETIANE HUNGER | 21317 | RS |
+| IGOR DO NASCIMENTO VIERO | 20836 | RS |
+| JOÃO EDUARDO HARTMANN MONTE BLANCO | 20532 | RS |
+| MARCIO NASCIMENTO ANHAIA | 11333 | RS |
+| LENNON HORÁCIO DA CUNHA | 21472 | RS |
+| DANIELE CRISTINA SIMONI | 16621 | RS |

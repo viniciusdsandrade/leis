@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td></tr><tr><td><p>500370</p></td><td><p>MS</p></td><td><p>DOURADOS</p></td><td><p>CENTRO DE ATENCAO PSICOSSOCIAL CAPS AD</p></td><td><p>3239845</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 500370 | MS | DOURADOS | CENTRO DE ATENCAO PSICOSSOCIAL CAPS AD | 3239845 | MUNICIPAL | 81.04 - IAE - PI |

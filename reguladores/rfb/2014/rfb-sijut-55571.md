@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55571/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55571/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55571"
-sha256_texto: "a05cb21f8244ff0eefde1770ebc063cf45eb936e74ac38ec6734f0c112ed0b80"
+sha256_texto: "0cb3cad657be7953dfaca964b69eb8ada53285edfd0e81e841f30e791dddbc94"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STL nº 2, de 27 de agosto de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>19.990.753/0001-10</p>  		</td>  		<td>  			<p>20.177.101/0001-40</p>  		</td>  		<td>  			<p>22.136.006/0001-23</p>  		</td>  	</tr>  </table>
+| 19.990.753/0001-10 | 20.177.101/0001-40 | 22.136.006/0001-23 |
+| --- | --- | --- |

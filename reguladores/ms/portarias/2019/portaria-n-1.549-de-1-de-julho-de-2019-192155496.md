@@ -57,12 +57,28 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Município com adequação de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AC</p></td><td><p>1200500</p></td><td><p>Sena Madureira</p></td><td><p>3</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>4</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>2</p></td><td><p>7</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AC | 1200500 | Sena Madureira | 3 |
+| AC | 1200351 | Marechal Thaumaturgo | 4 |
+| Total | - | 2 | 7 |
 
 ## ANEXO II — Embarcação de pequeno porte e Unidades de Apoio das ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AC</p></td><td><p>1200500</p></td><td><p>Sena Madureira</p></td><td><p>0001573020</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AC</p></td><td><p>1200500</p></td><td><p>Sena Madureira</p></td><td><p>0001560832</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AC</p></td><td><p>1200500</p></td><td><p>Sena Madureira</p></td><td><p>0001560859</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005320</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005347</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005312</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005339</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| AC | 1200500 | Sena Madureira | 0001573020 | 2 | 2 |
+| AC | 1200500 | Sena Madureira | 0001560832 | 2 | 2 |
+| AC | 1200500 | Sena Madureira | 0001560859 | 1 | 2 |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005320 | 3 | 4 |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005347 | 4 | 4 |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005312 | 4 | 4 |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005339 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima das ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005320</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005312</p></td><td><p>-</p></td><td><p>1</p></td><td><p>5</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AC</p></td><td><p>1200351</p></td><td><p>Marechal Thaumaturgo</p></td><td><p>0000005339</p></td><td><p>9</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005320 | - | 1 | 1 | - | - |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005312 | - | 1 | 5 | - | - |
+| AC | 1200351 | Marechal Thaumaturgo | 0000005339 | 9 | 1 | - | - | - |

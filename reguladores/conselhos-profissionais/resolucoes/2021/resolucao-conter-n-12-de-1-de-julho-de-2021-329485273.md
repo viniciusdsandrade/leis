@@ -39,7 +39,11 @@ Parágrafo Único. Os mesmos valores do caput se aplicam ao substituto do Respon
 
 **Art. 3º** Os Conselhos Regionais de Técnicos em Radiologia (CRTRs), atendidas as formalidades legais, aplicarão multas a PESSOAS FÍSICAS, observando os valores discriminados a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) exercício das técnicas radiológicas sem a devida especialização;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) exercício da responsabilidade técnica sem a devida especialização;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) atuação com Anotação de Responsabilidade Técnica (ART) vencida;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Possuir empresa sem o devido registro de Pessoa jurídica, conforme disposto na Lei nº 6.839/1980, no seu Art. 1º, e na Resolução CONTER nº 13/2018.</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>    </tbody>   </table>
+| a) exercício das técnicas radiológicas sem a devida especialização; | R$ 1.952,18 |
+| --- | --- |
+| b) exercício da responsabilidade técnica sem a devida especialização; | R$ 1.952,18 |
+| c) atuação com Anotação de Responsabilidade Técnica (ART) vencida; | R$ 1.952,18 |
+| d) Possuir empresa sem o devido registro de Pessoa jurídica, conforme disposto na Lei nº 6.839/1980, no seu Art. 1º, e na Resolução CONTER nº 13/2018. | R$ 1.952,18 |
 
 LUCIANO GUEDES
 

@@ -29,40 +29,427 @@ YANDRA RIBEIRO TORRES
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Medicamentos e Produtos Biológicos - GGMED</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>Gerência de Avaliação de Eficácia e Segurança - GESEF</p></td></tr><tr><td><p>1189229</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>25%</p></td></tr><tr><td><p>1584294</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26,19%</p></td></tr><tr><td><p>1680110</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,59%</p></td></tr><tr><td><p>1583954</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21,66%</p></td></tr><tr><td><p>1612434</p></td><td><p>29/03/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1204373</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,84%</p></td></tr><tr><td><p>1531703</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,61%</p></td></tr><tr><td><p>1491065</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1700025</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,76%</p></td></tr><tr><td><p>Coordenação de Inovação Incremental - COINC</p></td></tr><tr><td><p>1615962</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22%</p></td></tr><tr><td><p>1866971</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>29%</p></td></tr><tr><td><p>1376262</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>43%</p></td></tr><tr><td><p>1493327</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2111352</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos - COPEC</p></td></tr><tr><td><p>2110218</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>1449392</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>34%</p></td></tr><tr><td><p>1568652</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>1568120</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24%</p></td></tr><tr><td><p>1568671</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22%</p></td></tr><tr><td><p>1476493</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>1421133</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>25%</p></td></tr><tr><td><p>1492810</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>25%</p></td></tr><tr><td><p>1185104</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>46%</p></td></tr><tr><td><p>1926306</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>25%</p></td></tr><tr><td><p>2092373</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1568785</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>22%</p></td></tr><tr><td><p>1492814</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>33%</p></td></tr><tr><td><p>1568408</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23%</p></td></tr><tr><td><p>1568706</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>25%</p></td></tr><tr><td><p>2110552</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>26%</p></td></tr><tr><td><p>1492899</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>39%</p></td></tr><tr><td><p>1050180</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30%</p></td></tr><tr><td><p>Gerência de Avaliação de Tecnologia de Pós-Registro de Medicamentos Sintéticos - GEPRE</p></td></tr><tr><td><p>1867196</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>DCA</p></td><td><p>30,4%</p></td></tr><tr><td><p>2091192</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>DCA</p></td><td><p>28,7%</p></td></tr><tr><td><p>2111154</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>DCA</p></td><td><p>22,3%</p></td></tr><tr><td><p>2111330</p></td><td><p>19/01/2019 a 18/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>35,5%</p></td></tr><tr><td><p>1568283</p></td><td><p>19/01/2019 a 18/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>Não atingido</p></td></tr><tr><td><p>2111627</p></td><td><p>22/01/2019 a 22/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>32,2%</p></td></tr><tr><td><p>2111651</p></td><td><p>11/01/2019 a 25/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,6%</p></td></tr><tr><td><p>3002353</p></td><td><p>19/01/2019 a 18/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>25,9%</p></td></tr><tr><td><p>1491222</p></td><td><p>19/01/2019 a 18/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>29,6%</p></td></tr><tr><td><p>1703963</p></td><td><p>12/01/2019 a 01/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>21,4%</p></td></tr><tr><td><p>1583104</p></td><td><p>19/01/2019 a 18/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>35,8%</p></td></tr><tr><td><p>1568685</p></td><td><p>22/01/2019 a 18/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>53,3%</p></td></tr><tr><td><p>2110068</p></td><td><p>18/01/2019 a 17/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>32,7%</p></td></tr><tr><td><p>1568130</p></td><td><p>19/01/2019 a 21/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>1491180</p></td><td><p>19/01/2019 a 18/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>2114394</p></td><td><p>29/01/2019 a 19/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,4%</p></td></tr><tr><td><p>Gerência de Produtos Biológicos - GPBIO</p></td></tr><tr><td><p>1568647</p></td><td><p>09/12/2018 a 08/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>28,72%</p></td></tr><tr><td><p>1491227</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>47,40%</p></td></tr><tr><td><p>2319292</p></td><td><p>09/12/2018 a 08/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,58%</p></td></tr><tr><td><p>1492819</p></td><td><p>09/01/2019 a 08/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>33,66%</p></td></tr><tr><td><p>1491214</p></td><td><p>09/01/2019 a 08/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,83%</p></td></tr><tr><td><p>1568338</p></td><td><p>09/01/2019 a 08/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>32,24%</p></td></tr><tr><td><p>1000744</p></td><td><p>09/02/2019 a 08/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2445303</p></td><td><p>09/02/2019 a 08/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>37,37%</p></td></tr><tr><td><p>2095365</p></td><td><p>09/02/2019 a 08/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>25,25%</p></td></tr><tr><td><p>1492976</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>28,33%</p></td></tr><tr><td><p>1491044</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>25,44%</p></td></tr><tr><td><p>2187464</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>28%</p></td></tr><tr><td><p>1491630</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>24,61%</p></td></tr><tr><td><p>1491683</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>34,45%</p></td></tr><tr><td><p>1568343</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>DCA</p></td><td><p>25%</p></td></tr><tr><td><p>1568329</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>DCA</p></td><td><p>Não atingido</p></td></tr><tr><td><p>1822586</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30,83%</p></td></tr><tr><td><p>1491233</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>26,67%</p></td></tr><tr><td><p>1489175</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>57,5%</p></td></tr><tr><td><p>2115007</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>37,08%</p></td></tr><tr><td><p>Coordenação de Propriedade Intelectual - COOPI</p></td></tr><tr><td><p>1569117</p></td><td><p>01/02/2019 a 05/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,40%</p></td></tr><tr><td><p>1491971</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>32,64%</p></td></tr><tr><td><p>1568136</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>29,26%</p></td></tr><tr><td><p>2331355</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>35,92%</p></td></tr><tr><td><p>1568699</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>23,98%</p></td></tr><tr><td><p>1335981</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>30,99%</p></td></tr><tr><td><p>1491046</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>34,25%</p></td></tr><tr><td><p>1493410</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>30,05%</p></td></tr><tr><td><p>1492249</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>35,77%</p></td></tr><tr><td><p>1491200</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>22,54%</p></td></tr><tr><td><p>1518121</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>24,30%</p></td></tr><tr><td><p>2492702</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>35,47%</p></td></tr><tr><td><p>1493409</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>27,79%</p></td></tr><tr><td><p>1491157</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>22,53%</p></td></tr><tr><td><p>1493405</p></td><td><p>01/02/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>23,78%</p></td></tr><tr><td><p>Coordenação de Registro de Medicamento de Menor Complexidade, Bula e Rotulagem - CRMEC</p></td></tr><tr><td><p>2090816</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>44,51%</p></td></tr><tr><td><p>Gerência de Medicamentos Específicos, Notificados, Fitoterápicos, Dinamizados e Gases Medicinais - GMESP</p></td></tr><tr><td><p>1495623</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23,7%</p></td></tr><tr><td><p>2110543</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21,1%</p></td></tr><tr><td><p>2111247</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,9%</p></td></tr><tr><td><p>2111629</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>27,1%</p></td></tr><tr><td><p>1437869</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>50,1%</p></td></tr><tr><td><p>1494292</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,1%</p></td></tr><tr><td><p>1491451</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,5%</p></td></tr><tr><td><p>2090645</p></td><td><p>07/02/2019 a 06/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>não atingido</p></td></tr></table>
+| Gerência-Geral de Medicamentos e Produtos Biológicos - GGMED |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| Gerência de Avaliação de Eficácia e Segurança - GESEF |  |  |  |
+| 1189229 | 01/02/2019 a 30/04/2019 | Teletrabalho | 25% |
+| 1584294 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26,19% |
+| 1680110 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,59% |
+| 1583954 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21,66% |
+| 1612434 | 29/03/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1204373 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22,84% |
+| 1531703 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,61% |
+| 1491065 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1700025 | 01/02/2019 a 30/04/2019 | DCA | 20,76% |
+| Coordenação de Inovação Incremental - COINC |  |  |  |
+| 1615962 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22% |
+| 1866971 | 01/02/2019 a 30/04/2019 | Teletrabalho | 29% |
+| 1376262 | 01/02/2019 a 30/04/2019 | Teletrabalho | 43% |
+| 1493327 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20% |
+| 2111352 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos - COPEC |  |  |  |
+| 2110218 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| 1449392 | 01/02/2019 a 30/04/2019 | Teletrabalho | 34% |
+| 1568652 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| 1568120 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24% |
+| 1568671 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22% |
+| 1476493 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| 1421133 | 01/02/2019 a 30/04/2019 | Teletrabalho | 25% |
+| 1492810 | 01/02/2019 a 30/04/2019 | Teletrabalho | 25% |
+| 1185104 | 01/02/2019 a 30/04/2019 | Teletrabalho | 46% |
+| 1926306 | 01/02/2019 a 30/04/2019 | Teletrabalho | 25% |
+| 2092373 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1568785 | 01/02/2019 a 30/04/2019 | DCA | 22% |
+| 1492814 | 01/02/2019 a 30/04/2019 | DCA | 33% |
+| 1568408 | 01/02/2019 a 30/04/2019 | DCA | 23% |
+| 1568706 | 01/02/2019 a 30/04/2019 | DCA | 25% |
+| 2110552 | 01/02/2019 a 30/04/2019 | DCA | 26% |
+| 1492899 | 01/02/2019 a 30/04/2019 | DCA | 39% |
+| 1050180 | 01/02/2019 a 30/04/2019 | DCA | 30% |
+| Gerência de Avaliação de Tecnologia de Pós-Registro de Medicamentos Sintéticos - GEPRE |  |  |  |
+| 1867196 | 01/01/2019 a 31/03/2019 | DCA | 30,4% |
+| 2091192 | 01/01/2019 a 31/03/2019 | DCA | 28,7% |
+| 2111154 | 01/01/2019 a 31/03/2019 | DCA | 22,3% |
+| 2111330 | 19/01/2019 a 18/04/2019 | Teletrabalho | 35,5% |
+| 1568283 | 19/01/2019 a 18/04/2019 | Teletrabalho | Não atingido |
+| 2111627 | 22/01/2019 a 22/04/2019 | Teletrabalho | 32,2% |
+| 2111651 | 11/01/2019 a 25/04/2019 | Teletrabalho | 22,6% |
+| 3002353 | 19/01/2019 a 18/02/2019 | Teletrabalho | 25,9% |
+| 1491222 | 19/01/2019 a 18/04/2019 | Teletrabalho | 29,6% |
+| 1703963 | 12/01/2019 a 01/05/2019 | Teletrabalho | 21,4% |
+| 1583104 | 19/01/2019 a 18/04/2019 | Teletrabalho | 35,8% |
+| 1568685 | 22/01/2019 a 18/04/2019 | Teletrabalho | 53,3% |
+| 2110068 | 18/01/2019 a 17/04/2019 | Teletrabalho | 32,7% |
+| 1568130 | 19/01/2019 a 21/04/2019 | Teletrabalho | 21% |
+| 1491180 | 19/01/2019 a 18/04/2019 | Teletrabalho | 23% |
+| 2114394 | 29/01/2019 a 19/04/2019 | Teletrabalho | 24,4% |
+| Gerência de Produtos Biológicos - GPBIO |  |  |  |
+| 1568647 | 09/12/2018 a 08/03/2019 | Teletrabalho | 28,72% |
+| 1491227 | 01/12/2018 a 28/02/2019 | Teletrabalho | 47,40% |
+| 2319292 | 09/12/2018 a 08/03/2019 | Teletrabalho | 24,58% |
+| 1492819 | 09/01/2019 a 08/04/2019 | Teletrabalho | 33,66% |
+| 1491214 | 09/01/2019 a 08/04/2019 | Teletrabalho | 20,83% |
+| 1568338 | 09/01/2019 a 08/04/2019 | Teletrabalho | 32,24% |
+| 1000744 | 09/02/2019 a 08/05/2019 | Teletrabalho | 20% |
+| 2445303 | 09/02/2019 a 08/05/2019 | Teletrabalho | 37,37% |
+| 2095365 | 09/02/2019 a 08/05/2019 | Teletrabalho | 25,25% |
+| 1492976 | 01/12/2018 a 28/02/2019 | DCA | 28,33% |
+| 1491044 | 01/12/2018 a 28/02/2019 | DCA | 25,44% |
+| 2187464 | 01/12/2018 a 28/02/2019 | DCA | 28% |
+| 1491630 | 01/12/2018 a 28/02/2019 | DCA | 24,61% |
+| 1491683 | 01/12/2018 a 28/02/2019 | DCA | 34,45% |
+| 1568343 | 01/01/2019 a 31/03/2019 | DCA | 25% |
+| 1568329 | 01/01/2019 a 31/03/2019 | DCA | Não atingido |
+| 1822586 | 01/02/2019 a 30/04/2019 | DCA | 30,83% |
+| 1491233 | 01/02/2019 a 30/04/2019 | DCA | 26,67% |
+| 1489175 | 01/02/2019 a 30/04/2019 | DCA | 57,5% |
+| 2115007 | 01/02/2019 a 30/04/2019 | DCA | 37,08% |
+| Coordenação de Propriedade Intelectual - COOPI |  |  |  |
+| 1569117 | 01/02/2019 a 05/04/2019 | Teletrabalho | 22,40% |
+| 1491971 | 01/02/2019 a 31/05/2019 | Teletrabalho | 32,64% |
+| 1568136 | 01/02/2019 a 31/05/2019 | Teletrabalho | 29,26% |
+| 2331355 | 01/02/2019 a 31/05/2019 | Teletrabalho | 35,92% |
+| 1568699 | 01/02/2019 a 31/05/2019 | Teletrabalho | 23,98% |
+| 1335981 | 01/02/2019 a 31/05/2019 | Teletrabalho | 30,99% |
+| 1491046 | 01/02/2019 a 31/05/2019 | DCA | 34,25% |
+| 1493410 | 01/02/2019 a 31/05/2019 | DCA | 30,05% |
+| 1492249 | 01/02/2019 a 31/05/2019 | DCA | 35,77% |
+| 1491200 | 01/02/2019 a 31/05/2019 | DCA | 22,54% |
+| 1518121 | 01/02/2019 a 31/05/2019 | DCA | 24,30% |
+| 2492702 | 01/02/2019 a 31/05/2019 | DCA | 35,47% |
+| 1493409 | 01/02/2019 a 31/05/2019 | DCA | 27,79% |
+| 1491157 | 01/02/2019 a 31/05/2019 | DCA | 22,53% |
+| 1493405 | 01/02/2019 a 31/05/2019 | DCA | 23,78% |
+| Coordenação de Registro de Medicamento de Menor Complexidade, Bula e Rotulagem - CRMEC |  |  |  |
+| 2090816 | 01/02/2019 a 30/04/2019 | Teletrabalho | 44,51% |
+| Gerência de Medicamentos Específicos, Notificados, Fitoterápicos, Dinamizados e Gases Medicinais - GMESP |  |  |  |
+| 1495623 | 01/02/2019 a 30/04/2019 | DCA | 23,7% |
+| 2110543 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21,1% |
+| 2111247 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,9% |
+| 2111629 | 01/02/2019 a 30/04/2019 | DCA | 27,1% |
+| 1437869 | 01/01/2019 a 31/03/2019 | Teletrabalho | 50,1% |
+| 1494292 | 01/01/2019 a 31/03/2019 | Teletrabalho | 22,1% |
+| 1491451 | 01/01/2019 a 31/03/2019 | Teletrabalho | 24,5% |
+| 2090645 | 07/02/2019 a 06/05/2019 | Teletrabalho | não atingido |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Toxicologia - GGTOX</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1454945</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>32,6%</p></td></tr><tr><td><p>Gerência de Produtos Equivalentes - GPREQ</p></td></tr><tr><td><p>1568152</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>31,9%</p></td></tr><tr><td><p>1335306</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>47%</p></td></tr><tr><td><p>1450085</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26,4%</p></td></tr><tr><td><p>2112900</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,6%</p></td></tr><tr><td><p>6236771</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>77,9%</p></td></tr><tr><td><p>1492729</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>37,6%</p></td></tr><tr><td><p>Coordenação de Reavaliação - CREAV/GEMAR</p></td></tr><tr><td><p>1454718</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26,4%</p></td></tr><tr><td><p>2110541</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>28,1%</p></td></tr><tr><td><p>2110205</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24%</p></td></tr><tr><td><p>Coordenação de Processos Simplificado - COPSI</p></td></tr><tr><td><p>1798372</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,36%</p></td></tr><tr><td><p>Gerência de Avaliação de Segurança Toxicológica - GEAST</p></td></tr><tr><td><p>2109808</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1039869</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>47%</p></td></tr><tr><td><p>1467772</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1549265</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>45%</p></td></tr><tr><td><p>2090509</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1332084</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>22%</p></td></tr><tr><td><p>1492825</p></td><td><p>18/03/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr></table>
+| Gerência-Geral de Toxicologia - GGTOX |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1454945 | 01/02/2019 a 30/04/2019 | DCA | 32,6% |
+| Gerência de Produtos Equivalentes - GPREQ |  |  |  |
+| 1568152 | 01/02/2019 a 30/04/2019 | Teletrabalho | 31,9% |
+| 1335306 | 01/02/2019 a 30/04/2019 | Teletrabalho | 47% |
+| 1450085 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26,4% |
+| 2112900 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,6% |
+| 6236771 | 01/02/2019 a 30/04/2019 | DCA | 77,9% |
+| 1492729 | 01/02/2019 a 30/04/2019 | DCA | 37,6% |
+| Coordenação de Reavaliação - CREAV/GEMAR |  |  |  |
+| 1454718 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26,4% |
+| 2110541 | 01/02/2019 a 30/04/2019 | Teletrabalho | 28,1% |
+| 2110205 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24% |
+| Coordenação de Processos Simplificado - COPSI |  |  |  |
+| 1798372 | 01/02/2019 a 30/04/2019 | DCA | 20,36% |
+| Gerência de Avaliação de Segurança Toxicológica - GEAST |  |  |  |
+| 2109808 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1039869 | 01/02/2019 a 30/04/2019 | Teletrabalho | 47% |
+| 1467772 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1549265 | 01/02/2019 a 30/04/2019 | DCA | 45% |
+| 2090509 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1332084 | 01/02/2019 a 30/04/2019 | DCA | 22% |
+| 1492825 | 18/03/2019 a 30/04/2019 | Teletrabalho | 20% |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Gestão Administrativa e Financeira - GGGAF</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>Gerência de Gestão de Contratos e Parcerias - GECOP</p></td></tr><tr><td><p>2264156</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21,33%</p></td></tr><tr><td><p>1810266</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>Gerência de Orçamento e Finanças - GEFIC</p></td></tr><tr><td><p>1820529</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1820153</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>2089662</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>1054009</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22%</p></td></tr><tr><td><p>1439440</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1787337</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1820606</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1816688</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>25%</p></td></tr><tr><td><p>232966</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26%</p></td></tr><tr><td><p>2264100</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>28%</p></td></tr><tr><td><p>6131436</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24%</p></td></tr><tr><td><p>1685781</p></td><td><p>01/12/2018 a 28/02/2019 e 01/03/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>47% e 34%</p></td></tr><tr><td><p>1489675</p></td><td><p>01/12/2018 a 28/02/2019 e 01/03/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>48% e 27%</p></td></tr><tr><td><p>2089513</p></td><td><p>01/12/2018 a 28/02/2019 e 01/03/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>40% e 31%</p></td></tr><tr><td><p>1338595</p></td><td><p>01/12/2018 a 16/12/2018</p></td><td><p>Teletrabalho</p></td><td><p>49%</p></td></tr><tr><td><p>6040190</p></td><td><p>01/12/2018 a 16/12/2018</p></td><td><p>Teletrabalho</p></td><td><p>37%</p></td></tr><tr><td><p>1733910</p></td><td><p>01/12/2018 a 31/12/2018</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>Gerência de Gestão de Arrecadação - GEGAR</p></td></tr><tr><td><p>1822181</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,08%</p></td></tr><tr><td><p>1822746</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,23%</p></td></tr><tr><td><p>1819858</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30,93%</p></td></tr><tr><td><p>1632470</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>22,4%</p></td></tr><tr><td><p>1568346</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30,01%</p></td></tr><tr><td><p>1489653</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23,59%</p></td></tr><tr><td><p>1901791</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,11%</p></td></tr><tr><td><p>1348545</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23,85%</p></td></tr><tr><td><p></p></td><td><p>Coordenação de Contabilidade e Custos - CCONT</p></td></tr><tr><td><p>1489650</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>52,68%</p></td></tr><tr><td><p>1569251</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>36,83%</p></td></tr><tr><td><p>1567992</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,68%</p></td></tr><tr><td><p>1094224</p></td><td><p>01/12/2018 a 31/12/2018</p></td><td><p>Teletrabalho</p></td><td><p>32,01%</p></td></tr><tr><td><p>Gerência de Logística - GELOG</p></td></tr><tr><td><p>2263986</p></td><td><p>01/11/2018 a 07/01/2019</p></td><td><p>DCA</p></td><td><p>25,60%</p></td></tr><tr><td><p>1220660</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>54,06%</p></td></tr><tr><td><p>3003136</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>34,57%</p></td></tr><tr><td><p>3003010</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>25%</p></td></tr><tr><td><p>2264011</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>26,88%</p></td></tr><tr><td><p>3006343</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>24,31%</p></td></tr><tr><td><p>2997988</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>35,81%</p></td></tr><tr><td><p>2264093</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>31,44%</p></td></tr><tr><td><p>1921295</p></td><td><p>01/03/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>25,37%</p></td></tr></table>
+| Gerência-Geral de Gestão Administrativa e Financeira - GGGAF |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| Gerência de Gestão de Contratos e Parcerias - GECOP |  |  |  |
+| 2264156 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21,33% |
+| 1810266 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20% |
+| Gerência de Orçamento e Finanças - GEFIC |  |  |  |
+| 1820529 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1820153 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| 2089662 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| 1054009 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22% |
+| 1439440 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1787337 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20% |
+| 1820606 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20% |
+| 1816688 | 01/02/2019 a 30/04/2019 | Teletrabalho | 25% |
+| 232966 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26% |
+| 2264100 | 01/02/2019 a 30/04/2019 | Teletrabalho | 28% |
+| 6131436 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24% |
+| 1685781 | 01/12/2018 a 28/02/2019 e 01/03/2019 a 31/05/2019 | Teletrabalho | 47% e 34% |
+| 1489675 | 01/12/2018 a 28/02/2019 e 01/03/2019 a 31/05/2019 | Teletrabalho | 48% e 27% |
+| 2089513 | 01/12/2018 a 28/02/2019 e 01/03/2019 a 31/05/2019 | Teletrabalho | 40% e 31% |
+| 1338595 | 01/12/2018 a 16/12/2018 | Teletrabalho | 49% |
+| 6040190 | 01/12/2018 a 16/12/2018 | Teletrabalho | 37% |
+| 1733910 | 01/12/2018 a 31/12/2018 | Teletrabalho | 23% |
+| Gerência de Gestão de Arrecadação - GEGAR |  |  |  |
+| 1822181 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,08% |
+| 1822746 | 01/02/2019 a 30/04/2019 | DCA | 21,23% |
+| 1819858 | 01/02/2019 a 30/04/2019 | DCA | 30,93% |
+| 1632470 | 01/02/2019 a 30/04/2019 | DCA | 22,4% |
+| 1568346 | 01/02/2019 a 30/04/2019 | DCA | 30,01% |
+| 1489653 | 01/02/2019 a 30/04/2019 | DCA | 23,59% |
+| 1901791 | 01/02/2019 a 30/04/2019 | DCA | 20,11% |
+| 1348545 | 01/02/2019 a 30/04/2019 | DCA | 23,85% |
+|  | Coordenação de Contabilidade e Custos - CCONT |  |  |
+| 1489650 | 01/12/2018 a 28/02/2019 | Teletrabalho | 52,68% |
+| 1569251 | 01/12/2018 a 28/02/2019 | Teletrabalho | 36,83% |
+| 1567992 | 01/12/2018 a 28/02/2019 | Teletrabalho | 24,68% |
+| 1094224 | 01/12/2018 a 31/12/2018 | Teletrabalho | 32,01% |
+| Gerência de Logística - GELOG |  |  |  |
+| 2263986 | 01/11/2018 a 07/01/2019 | DCA | 25,60% |
+| 1220660 | 01/02/2019 a 28/02/2019 | DCA | 54,06% |
+| 3003136 | 01/02/2019 a 28/02/2019 | DCA | 34,57% |
+| 3003010 | 01/02/2019 a 28/02/2019 | DCA | 25% |
+| 2264011 | 01/02/2019 a 30/04/2019 | DCA | 26,88% |
+| 3006343 | 01/02/2019 a 28/02/2019 | DCA | 24,31% |
+| 2997988 | 01/02/2019 a 30/04/2019 | DCA | 35,81% |
+| 2264093 | 01/02/2019 a 30/04/2019 | DCA | 31,44% |
+| 1921295 | 01/03/2019 a 30/04/2019 | DCA | 25,37% |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Alimentos - GGALI</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>Gerência de Registro de Alimentos - GEREG</p></td></tr><tr><td><p>1714532</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>34,37%</p></td></tr><tr><td><p>1359938</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>47,18%</p></td></tr><tr><td><p>1568158</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>38,45%</p></td></tr><tr><td><p>2111649</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>38,02%</p></td></tr><tr><td><p>Gerência de Avaliação de Risco e Eficácia - GEARE</p></td></tr><tr><td><p>2110479</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,1%</p></td></tr></table>
+| Gerência-Geral de Alimentos - GGALI |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| Gerência de Registro de Alimentos - GEREG |  |  |  |
+| 1714532 | 01/02/2019 a 30/04/2019 | Teletrabalho | 34,37% |
+| 1359938 | 01/02/2019 a 30/04/2019 | Teletrabalho | 47,18% |
+| 1568158 | 01/02/2019 a 30/04/2019 | Teletrabalho | 38,45% |
+| 2111649 | 01/02/2019 a 30/04/2019 | Teletrabalho | 38,02% |
+| Gerência de Avaliação de Risco e Eficácia - GEARE |  |  |  |
+| 2110479 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24,1% |
 
-<table><tr></tr><tr><td><p>Gerência de Vigilância e Monitoramento em Serviços de Saúde - GGTES</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1569956</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr></table>
+| Gerência de Vigilância e Monitoramento em Serviços de Saúde - GGTES |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1569956 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegados - GGPAF</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1568167</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491175</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1493416</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492821</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568169</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492825</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>569015</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491207</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1221796</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568430</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568433</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1348883</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1519278</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2110500</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568122</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491216</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1569125</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568107</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2116256</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1446288</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568095</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491401</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1569197</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2108781</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2092334</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492698</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492697</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492011</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568876</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1990337</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491488</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1570029</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1493413</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491478</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492152</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2302697</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1432314</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568925</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492956</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1493279</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491043</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492962</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1540991</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1568434</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492155</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1492159</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1372982</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1491067</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2373111</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1521744</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>567920</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2111678</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>2090016</p></td><td><p>01/12/2018 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr></table>
+| Gerência-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegados - GGPAF |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1568167 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491175 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1493416 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492821 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568169 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492825 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 569015 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491207 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1221796 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568430 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568433 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1348883 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1519278 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2110500 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568122 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491216 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1569125 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568107 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2116256 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1446288 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568095 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491401 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1569197 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2108781 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2092334 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492698 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492697 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492011 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568876 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1990337 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491488 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1570029 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1493413 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491478 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492152 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2302697 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1432314 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568925 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492956 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1493279 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491043 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492962 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1540991 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1568434 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492155 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1492159 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1372982 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1491067 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2373111 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 1521744 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 567920 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2111678 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
+| 2090016 | 01/12/2018 a 28/02/2019 | Teletrabalho | 20% |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Gestão de Pessoas - GGPES</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>2111109</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,83%</p></td></tr><tr><td><p>Coordenação de Aposentadorias e Pensões - COAPP</p></td></tr><tr><td><p>6461587</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1904850</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>Coordenação de Gestão de Cadastro e Pagamento - CGCAP</p></td></tr><tr><td><p>3000911</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>Teletrabalho</p></td><td><p>Não atingido</p></td></tr><tr><td><p>1992906</p></td><td><p>01/11/2018 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21%</p></td></tr><tr><td><p>1269769</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>3000899</p></td><td><p>01/02/2019 a 28/02/2019</p></td><td><p>DCA</p></td><td><p>21%</p></td></tr><tr><td><p>Gerência de Desenvolvimento de Pessoas - GEDEP</p></td></tr><tr><td><p>2089459</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>28%</p></td></tr><tr><td><p>1686927</p></td><td><p>01/04/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22%</p></td></tr><tr><td><p>1489663</p></td><td><p>01/02/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>20%</p></td></tr><tr><td><p>1521560</p></td><td><p>01/04/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21,67%</p></td></tr><tr><td><p>Coordenação de Saúde e Qualidade de Vida no Trabalho - CSQVT</p></td></tr><tr><td><p>1489271</p></td><td><p>01/03/2019 a 31/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>26%</p></td></tr></table>
+| Gerência-Geral de Gestão de Pessoas - GGPES |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 2111109 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22,83% |
+| Coordenação de Aposentadorias e Pensões - COAPP |  |  |  |
+| 6461587 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20% |
+| 1904850 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20% |
+| Coordenação de Gestão de Cadastro e Pagamento - CGCAP |  |  |  |
+| 3000911 | 01/02/2019 a 28/02/2019 | Teletrabalho | Não atingido |
+| 1992906 | 01/11/2018 a 30/04/2019 | DCA | 21% |
+| 1269769 | 01/02/2019 a 28/02/2019 | DCA | 20% |
+| 3000899 | 01/02/2019 a 28/02/2019 | DCA | 21% |
+| Gerência de Desenvolvimento de Pessoas - GEDEP |  |  |  |
+| 2089459 | 01/02/2019 a 30/04/2019 | Teletrabalho | 28% |
+| 1686927 | 01/04/2019 a 30/04/2019 | Teletrabalho | 22% |
+| 1489663 | 01/02/2019 a 31/03/2019 | Teletrabalho | 20% |
+| 1521560 | 01/04/2019 a 30/04/2019 | Teletrabalho | 21,67% |
+| Coordenação de Saúde e Qualidade de Vida no Trabalho - CSQVT |  |  |  |
+| 1489271 | 01/03/2019 a 31/05/2019 | Teletrabalho | 26% |
 
-<table><tr></tr><tr><td><p>Coordenação de Análise e Julgamento das Infrações Sanitárias - CAJIS</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1492003</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>32%</p></td></tr><tr><td><p>1492834</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>30%</p></td></tr><tr><td><p>2373334</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>27%</p></td></tr><tr><td><p>1567942</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>30%</p></td></tr><tr><td><p>1491446</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>26%</p></td></tr><tr><td><p>1492217</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>33%</p></td></tr><tr><td><p>2116886</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>25%</p></td></tr><tr><td><p>1062750</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>26%</p></td></tr><tr><td><p>1491154</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>36%</p></td></tr><tr><td><p>3004204</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>3002476</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21%</p></td></tr></table>
+| Coordenação de Análise e Julgamento das Infrações Sanitárias - CAJIS |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1492003 | 01/02/2019 a 30/04/2019 | Teletrabalho | 32% |
+| 1492834 | 01/02/2019 a 30/04/2019 | Teletrabalho | 30% |
+| 2373334 | 01/02/2019 a 30/04/2019 | Teletrabalho | 27% |
+| 1567942 | 01/02/2019 a 30/04/2019 | Teletrabalho | 30% |
+| 1491446 | 01/02/2019 a 30/04/2019 | DCA | 26% |
+| 1492217 | 01/02/2019 a 30/04/2019 | DCA | 33% |
+| 2116886 | 01/02/2019 a 30/04/2019 | DCA | 25% |
+| 1062750 | 01/02/2019 a 30/04/2019 | DCA | 26% |
+| 1491154 | 01/02/2019 a 30/04/2019 | DCA | 36% |
+| 3004204 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 3002476 | 01/02/2019 a 30/04/2019 | DCA | 21% |
 
-<table><tr></tr><tr><td><p>Segunda Coordenação de Recursos Especializada - CRES2/GGREC</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1491070</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>39,55%</p></td></tr><tr><td><p>3664092</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,4%</p></td></tr><tr><td><p>2711168</p></td><td><p>01/01/2019 a 31/03/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,21%</p></td></tr></table>
+| Segunda Coordenação de Recursos Especializada - CRES2/GGREC |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1491070 | 01/01/2019 a 31/03/2019 | Teletrabalho | 39,55% |
+| 3664092 | 01/01/2019 a 31/03/2019 | Teletrabalho | 20,4% |
+| 2711168 | 01/01/2019 a 31/03/2019 | Teletrabalho | 24,21% |
 
-<table><tr></tr><tr><td><p>Coordenação de Gestão da Transparência e Acesso à Informação - CGTAI/GGCIP</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1579266</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>30%</p></td></tr><tr><td><p>1579401</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>31%</p></td></tr><tr><td><p>1489669</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>27%</p></td></tr><tr><td><p>1489671</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23%</p></td></tr><tr><td><p>1579349</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>28%</p></td></tr></table>
+| Coordenação de Gestão da Transparência e Acesso à Informação - CGTAI/GGCIP |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1579266 | 01/02/2019 a 30/04/2019 | Teletrabalho | 30% |
+| 1579401 | 01/02/2019 a 30/04/2019 | Teletrabalho | 31% |
+| 1489669 | 01/02/2019 a 30/04/2019 | Teletrabalho | 27% |
+| 1489671 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23% |
+| 1579349 | 01/02/2019 a 30/04/2019 | Teletrabalho | 28% |
 
-<table><tr></tr><tr><td><p>Secretaria Executiva da Câmara de Regulação do Mercado de Medicamentos - SCMED</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>2187443</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>47%</p></td></tr><tr><td><p>1560189</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24%</p></td></tr><tr><td><p>1492765</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>21%</p></td></tr><tr><td><p>1491159</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>31%</p></td></tr></table>
+| Secretaria Executiva da Câmara de Regulação do Mercado de Medicamentos - SCMED |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 2187443 | 01/02/2019 a 30/04/2019 | Teletrabalho | 47% |
+| 1560189 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24% |
+| 1492765 | 01/02/2019 a 30/04/2019 | Teletrabalho | 21% |
+| 1491159 | 01/02/2019 a 30/04/2019 | Teletrabalho | 31% |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Tecnologia de Produtos para Saúde - GGTPS</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1816784</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30,6%</p></td></tr><tr><td><p>Gerência de Tecnologia em Equipamentos - GQUIP</p></td></tr><tr><td><p>1276146</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,49%</p></td></tr><tr><td><p>1223092</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,24%</p></td></tr><tr><td><p>1541200</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,34%</p></td></tr><tr><td><p>2090805</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,49%</p></td></tr><tr><td><p>1767455</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,46%</p></td></tr><tr><td><p>1658531</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26,72%</p></td></tr><tr><td><p>Gerência de Produtos para Diagnóstico in vitro - GEVIT</p></td></tr><tr><td><p>1568123</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,1%</p></td></tr><tr><td><p>1491209</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>32,9%</p></td></tr><tr><td><p>1494012</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>39,4%</p></td></tr><tr><td><p>1154916</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>35,73%</p></td></tr><tr><td><p>1873865</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,1%</p></td></tr><tr><td><p>Gerência de Tecnologia de Materiais de Uso em Saúde - GEMAT</p></td></tr><tr><td><p>2091100</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,83%</p></td></tr><tr><td><p>2092273</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>22,46%</p></td></tr><tr><td><p>2090737</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,44%</p></td></tr><tr><td><p>2111177</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,34%</p></td></tr><tr><td><p>2090813</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,1%</p></td></tr><tr><td><p>2111801</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,1%</p></td></tr><tr><td><p>1492722</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>27,82%</p></td></tr><tr><td><p>1861598</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23,82%</p></td></tr><tr><td><p>1946823</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20,12%</p></td></tr><tr><td><p>2090489</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23,78%</p></td></tr></table>
+| Gerência-Geral de Tecnologia de Produtos para Saúde - GGTPS |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1816784 | 01/02/2019 a 30/04/2019 | DCA | 30,6% |
+| Gerência de Tecnologia em Equipamentos - GQUIP |  |  |  |
+| 1276146 | 01/02/2019 a 30/04/2019 | DCA | 20,49% |
+| 1223092 | 01/02/2019 a 30/04/2019 | DCA | 21,24% |
+| 1541200 | 01/02/2019 a 30/04/2019 | DCA | 20,34% |
+| 2090805 | 01/02/2019 a 30/04/2019 | DCA | 21,49% |
+| 1767455 | 01/02/2019 a 30/04/2019 | DCA | 21,46% |
+| 1658531 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26,72% |
+| Gerência de Produtos para Diagnóstico in vitro - GEVIT |  |  |  |
+| 1568123 | 01/02/2019 a 30/04/2019 | DCA | 20,1% |
+| 1491209 | 01/02/2019 a 30/04/2019 | DCA | 32,9% |
+| 1494012 | 01/02/2019 a 30/04/2019 | DCA | 39,4% |
+| 1154916 | 01/02/2019 a 30/04/2019 | DCA | 35,73% |
+| 1873865 | 01/02/2019 a 30/04/2019 | DCA | 21,1% |
+| Gerência de Tecnologia de Materiais de Uso em Saúde - GEMAT |  |  |  |
+| 2091100 | 01/02/2019 a 30/04/2019 | DCA | 20,83% |
+| 2092273 | 01/02/2019 a 30/04/2019 | DCA | 22,46% |
+| 2090737 | 01/02/2019 a 30/04/2019 | DCA | 21,44% |
+| 2111177 | 01/02/2019 a 30/04/2019 | DCA | 20,34% |
+| 2090813 | 01/02/2019 a 30/04/2019 | DCA | 21,1% |
+| 2111801 | 01/02/2019 a 30/04/2019 | DCA | 20,1% |
+| 1492722 | 01/02/2019 a 30/04/2019 | DCA | 27,82% |
+| 1861598 | 01/02/2019 a 30/04/2019 | DCA | 23,82% |
+| 1946823 | 01/02/2019 a 30/04/2019 | DCA | 20,12% |
+| 2090489 | 01/02/2019 a 30/04/2019 | DCA | 23,78% |
 
-<table><tr></tr><tr><td><p>Gerência-Geral de Inspeção e Fiscalização Sanitária - GGFIS</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>Coordenação de Autorização de Funcionamento de Empresas - COAFE</p></td></tr><tr><td><p>1568325</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30%</p></td></tr><tr><td><p>2090936</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30%</p></td></tr><tr><td><p>2101174</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>31%</p></td></tr><tr><td><p>2092592</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>31%</p></td></tr><tr><td><p>2090385</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30%</p></td></tr><tr><td><p>2091205</p></td><td><p>01/03/2019 a 13/05/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,5%</p></td></tr><tr><td><p>2090205</p></td><td><p>25/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>30%</p></td></tr><tr><td><p>2096427</p></td><td><p>25/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>30%</p></td></tr><tr><td><p>Coordenação de Inspeção e Fiscalização de Medicamentos - COIME</p></td></tr><tr><td><p>2110788</p></td><td><p>22/04/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1491410</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1491398</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1440037</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>27,8%</p></td></tr><tr><td><p>2111383</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1568323</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1568710</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1491055</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23,3%</p></td></tr><tr><td><p>Coordenação de Processo Administrativo Sanitário - COPAS</p></td></tr><tr><td><p>1450120</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>26,7%</p></td></tr><tr><td><p>1568694</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>38,7%</p></td></tr><tr><td><p>2439785</p></td><td><p>01/03/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>Não atingido</p></td></tr><tr><td><p>Gerência de Inspeção e Fiscalização Sanitária de Medicamentos e Insumos Farmacêuticos - GIMED</p></td></tr><tr><td><p>1493002</p></td><td><p>10/12/2018 a 31/12/2018</p></td><td><p>DCA</p></td><td><p>20,11%</p></td></tr><tr><td><p>1493002</p></td><td><p>01/01/2019 a 31/01/2019</p></td><td><p>DCA</p></td><td><p>23,44%</p></td></tr><tr><td><p>1493002</p></td><td><p>01/02/2019 A 30/04/2019</p></td><td><p>DCA</p></td><td><p>27,24%</p></td></tr><tr><td><p>1492808</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>25%</p></td></tr></table>
+| Gerência-Geral de Inspeção e Fiscalização Sanitária - GGFIS |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| Coordenação de Autorização de Funcionamento de Empresas - COAFE |  |  |  |
+| 1568325 | 01/02/2019 a 30/04/2019 | DCA | 30% |
+| 2090936 | 01/02/2019 a 30/04/2019 | DCA | 30% |
+| 2101174 | 01/02/2019 a 30/04/2019 | DCA | 31% |
+| 2092592 | 01/02/2019 a 30/04/2019 | DCA | 31% |
+| 2090385 | 01/02/2019 a 30/04/2019 | DCA | 30% |
+| 2091205 | 01/03/2019 a 13/05/2019 | Teletrabalho | 20,5% |
+| 2090205 | 25/02/2019 a 30/04/2019 | Teletrabalho | 30% |
+| 2096427 | 25/02/2019 a 30/04/2019 | Teletrabalho | 30% |
+| Coordenação de Inspeção e Fiscalização de Medicamentos - COIME |  |  |  |
+| 2110788 | 22/04/2019 a 30/04/2019 | DCA | 20% |
+| 1491410 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1491398 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1440037 | 01/02/2019 a 30/04/2019 | DCA | 27,8% |
+| 2111383 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1568323 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1568710 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1491055 | 01/02/2019 a 30/04/2019 | DCA | 23,3% |
+| Coordenação de Processo Administrativo Sanitário - COPAS |  |  |  |
+| 1450120 | 01/02/2019 a 30/04/2019 | DCA | 26,7% |
+| 1568694 | 01/02/2019 a 30/04/2019 | DCA | 38,7% |
+| 2439785 | 01/03/2019 a 31/05/2019 | DCA | Não atingido |
+| Gerência de Inspeção e Fiscalização Sanitária de Medicamentos e Insumos Farmacêuticos - GIMED |  |  |  |
+| 1493002 | 10/12/2018 a 31/12/2018 | DCA | 20,11% |
+| 1493002 | 01/01/2019 a 31/01/2019 | DCA | 23,44% |
+| 1493002 | 01/02/2019 A 30/04/2019 | DCA | 27,24% |
+| 1492808 | 01/02/2019 a 30/04/2019 | DCA | 25% |
 
-<table><tr></tr><tr><td><p>Gerência de Hemo e Biovigilância e Vigilância Pós-Uso de Alimentos, Cosméticos e Produtos Saneantes - GHBIO</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>2440203</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,56%</p></td></tr><tr><td><p>2090030</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,46%</p></td></tr><tr><td><p>1493367</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>24,90%</p></td></tr><tr><td><p>2090964</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>30,33%</p></td></tr><tr><td><p>1520672</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,70%</p></td></tr><tr><td><p>2320600</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>29,96%</p></td></tr></table>
+| Gerência de Hemo e Biovigilância e Vigilância Pós-Uso de Alimentos, Cosméticos e Produtos Saneantes - GHBIO |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 2440203 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22,56% |
+| 2090030 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24,46% |
+| 1493367 | 01/02/2019 a 30/04/2019 | Teletrabalho | 24,90% |
+| 2090964 | 01/02/2019 a 30/04/2019 | Teletrabalho | 30,33% |
+| 1520672 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,70% |
+| 2320600 | 01/02/2019 a 30/04/2019 | Teletrabalho | 29,96% |
 
-<table><tr></tr><tr><td><p>Gerência de Produtos de Higiene, Perfumes, Cosméticos e Saneantes - GHCOS</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>Coordenação de Saneantes - COSAN</p></td></tr><tr><td><p>1542191</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,4%</p></td></tr><tr><td><p>1460687</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26,9%</p></td></tr><tr><td><p>1568116</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>31,2%</p></td></tr><tr><td><p>1061713</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>23,3%</p></td></tr><tr><td><p>1491680</p></td><td><p>01/03/2019 A 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,5%</p></td></tr><tr><td><p>1459744</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>28,9%</p></td></tr><tr><td><p>Coordenação de Cosméticos - CCOSM</p></td></tr><tr><td><p>1061742</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>26%</p></td></tr><tr><td><p>2111283</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>22,3%</p></td></tr><tr><td><p>1568715</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>24,2%</p></td></tr><tr><td><p>1492150</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>42,1%</p></td></tr></table>
+| Gerência de Produtos de Higiene, Perfumes, Cosméticos e Saneantes - GHCOS |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| Coordenação de Saneantes - COSAN |  |  |  |
+| 1542191 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,4% |
+| 1460687 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26,9% |
+| 1568116 | 01/02/2019 a 30/04/2019 | Teletrabalho | 31,2% |
+| 1061713 | 01/02/2019 a 30/04/2019 | Teletrabalho | 23,3% |
+| 1491680 | 01/03/2019 A 30/04/2019 | DCA | 21,5% |
+| 1459744 | 01/02/2019 a 30/04/2019 | DCA | 28,9% |
+| Coordenação de Cosméticos - CCOSM |  |  |  |
+| 1061742 | 01/02/2019 a 30/04/2019 | Teletrabalho | 26% |
+| 2111283 | 01/02/2019 a 30/04/2019 | Teletrabalho | 22,3% |
+| 1568715 | 01/02/2019 a 30/04/2019 | DCA | 24,2% |
+| 1492150 | 01/02/2019 a 30/04/2019 | DCA | 42,1% |
 
-<table><tr></tr><tr><td><p>Coordenação de Imprensa e Comunicação - CECOM</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1517458</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>25,83%</p></td></tr><tr><td><p>1474703</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>Teletrabalho</p></td><td><p>20,80%</p></td></tr><tr><td><p>1511431</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>30,44%</p></td></tr></table>
+| Coordenação de Imprensa e Comunicação - CECOM |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1517458 | 01/02/2019 a 30/04/2019 | Teletrabalho | 25,83% |
+| 1474703 | 01/02/2019 a 30/04/2019 | Teletrabalho | 20,80% |
+| 1511431 | 01/02/2019 a 30/04/2019 | DCA | 30,44% |
 
-<table><tr></tr><tr><td><p>Coordenação de Missões Internacionais - COMIN</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1820878</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>31,67%</p></td></tr><tr><td><p>2090139</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>24,58%</p></td></tr></table>
+| Coordenação de Missões Internacionais - COMIN |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1820878 | 01/02/2019 a 30/04/2019 | DCA | 31,67% |
+| 2090139 | 01/02/2019 a 30/04/2019 | DCA | 24,58% |
 
-<table><tr></tr><tr><td><p>Gerência de Processos Regulatórios - GPROR/GGREG</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>3001792</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21%</p></td></tr><tr><td><p>1585588</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>20%</p></td></tr><tr><td><p>1491184</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>23%</p></td></tr></table>
+| Gerência de Processos Regulatórios - GPROR/GGREG |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 3001792 | 01/02/2019 a 30/04/2019 | DCA | 21% |
+| 1585588 | 01/02/2019 a 30/04/2019 | DCA | 20% |
+| 1491184 | 01/02/2019 a 30/04/2019 | DCA | 23% |
 
-<table><tr></tr><tr><td><p>Coordenação de Inspeção e Fiscalização Sanitária de Saneantes e Cosméticos - COISC</p></td></tr><tr><td><p>SIAPE</p></td><td><p>Período de avaliação</p></td><td><p>Modalidade</p></td><td><p>Ganho de produtividade alcançado no período</p></td></tr><tr><td><p>1405631</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>22,56%</p></td></tr><tr><td><p>1367615</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>21,1 %</p></td></tr><tr><td><p>1492774</p></td><td><p>01/02/2019 a 30/04/2019</p></td><td><p>DCA</p></td><td><p>Não atingido</p></td></tr><tr><td><p>1568125</p></td><td><p>01/03/2019 a 31/05/2019</p></td><td><p>DCA</p></td><td><p>21,87%</p></td></tr></table>
+| Coordenação de Inspeção e Fiscalização Sanitária de Saneantes e Cosméticos - COISC |  |  |  |
+| --- | --- | --- | --- |
+| SIAPE | Período de avaliação | Modalidade | Ganho de produtividade alcançado no período |
+| 1405631 | 01/02/2019 a 30/04/2019 | DCA | 22,56% |
+| 1367615 | 01/02/2019 a 30/04/2019 | DCA | 21,1 % |
+| 1492774 | 01/02/2019 a 30/04/2019 | DCA | Não atingido |
+| 1568125 | 01/03/2019 a 31/05/2019 | DCA | 21,87% |

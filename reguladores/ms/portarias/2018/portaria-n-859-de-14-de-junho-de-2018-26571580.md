@@ -29,7 +29,11 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 15 DF 02</p></td></tr><tr><td><p>II - membro: Fabíola Gavioli Marazato Carvalho, oftalmologista, CRM 16451;</p><p>III - membro: Núbia Vanessa dos Anjos Lima Henrique de Faria, oftalmologista, CRM 12037.</p></td></tr></table>
+I - Nº do SNT: 1 11 15 DF 02
+
+II - membro: Fabíola Gavioli Marazato Carvalho, oftalmologista, CRM 16451;
+
+III - membro: Núbia Vanessa dos Anjos Lima Henrique de Faria, oftalmologista, CRM 12037.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

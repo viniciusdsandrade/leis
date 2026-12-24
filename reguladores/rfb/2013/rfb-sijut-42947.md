@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42947/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42947/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42947"
-sha256_texto: "aceb8718c1f47dac419dbed1709badc48a211e35a83bf2c5cd9c71083c930432"
+sha256_texto: "580b08f7e4c497ee713037407e4cc57de6c791b03c46a512e699366d340f55f8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 137, de 4 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>ELEVEN    CELLS INFORMÁTICA LTDA. ME</p>    </td>    <td>    <p>07.679.805/0001-52</p>    </td>    <td>    <p>19515.722192/2011-06</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ELEVEN CELLS INFORMÁTICA LTDA. ME | 07.679.805/0001-52 | 19515.722192/2011-06 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

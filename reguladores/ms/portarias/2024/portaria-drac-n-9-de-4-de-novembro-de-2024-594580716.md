@@ -27,17 +27,24 @@ Considerando o constante dos autos do processo nº 25000.147919/2024-72, resolve
 
 Unimed Cataguases Cooperativa de Trabalho Médico Ltda. - ANS 315648
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Pinto Vieira</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 029.608</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Ricardo Pinto Vieira | CRM - MG 029.608 |
 
 Assim Saúde (Grupo Hospitalar do Rio de Janeiro - ANS 309222
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francine dos Santos Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.167.735</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denise Barros Campos Lemos</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.220.750</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Francine dos Santos Ribeiro | COREN - RJ 000.167.735 |
+| Denise Barros Campos Lemos | COREN - RJ 000.220.750 |
 
 2º - Descadastrar a profissional de saúde, da atribuição de auditora da Operadora de Plano e Seguro de Saúde abaixo relacionado:
 
 Assim Saúde (Grupo Hospitalar do Rio de Janeiro - ANS 309222
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle Fernandes Borsato</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.559.776</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Isabelle Fernandes Borsato | COREN - RJ 000.559.776 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

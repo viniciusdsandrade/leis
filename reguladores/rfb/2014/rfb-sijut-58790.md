@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58790/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58790/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58790"
-sha256_texto: "61a34cee29d4fc62ff6d7660ddb6bd3c4dab05d819cb737a5b1c59da1615d203"
+sha256_texto: "0fefb9115888895a34a528b20237ba085e57c3f04e11ba1b6d52e2611a69be86"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 22, de 27 de novembro de 2014
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carla  			Rosane Santos dos Santos   			</p>  		</td>  		<td>  			<p>555.895.530-91</p>  		</td>  		<td>  			<p>11050.721896/2014-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Elisandro  			Edmundo Torres Simões Pires   			</p>  		</td>  		<td>  			<p>762.303.760-91</p>  		</td>  		<td>  			<p>11050.721909/2014-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Peterson  			Lisboa Medeiros</p>  		</td>  		<td>  			<p>020.346.150-93</p>  		</td>  		<td>  			<p>11050.722000/2014-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Silviane  			Radmann</p>  		</td>  		<td>  			<p>026.194.190-93</p>  		</td>  		<td>  			<p>11050.721927/2014-11</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Carla Rosane Santos dos Santos | 555.895.530-91 | 11050.721896/2014-07 |
+| Elisandro Edmundo Torres Simões Pires | 762.303.760-91 | 11050.721909/2014-30 |
+| Peterson Lisboa Medeiros | 020.346.150-93 | 11050.722000/2014-07 |
+| Silviane Radmann | 026.194.190-93 | 11050.721927/2014-11 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

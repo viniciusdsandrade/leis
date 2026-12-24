@@ -41,12 +41,37 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 a) Quadro demonstrativo das alocações dos cargos em comissão e das funções de confiança da Presidência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/</p><p>FUNÇÃO/Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRESIDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Presidente</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORREGEDORIA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Corregedor</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.04</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/<br>FUNÇÃO/Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| PRESIDÊNCIA | 1 | Presidente | CCE 1.17 |
+|  | 1 | Assessor | CCE 2.13 |
+|  | 1 | Assessor Técnico | CCE 2.10 |
+| CORREGEDORIA | 1 | Corregedor | FCE 1.04 |
 
 b) Quadro demonstrativo das alocações dos cargos em comissão e das funções de confiança do Gabinete:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/</p><p>FUNÇÃO/Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/<br>FUNÇÃO/Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| GABINETE | 1 | Chefe de Gabinete | FCE 1.13 |
+|  | 1 | Assessor Técnico | FCE 2.10 |
+|  | 2 | Assistente | FCE 2.07 |
 
 c) Quadro demonstrativo das alocações dos cargos em comissão e das funções de confiança da Diretoria de Inovação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/</p><p>FUNÇÃO/Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE INOVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCE 4.03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão do Conhecimento e Comunidades para Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Serviços de TRansformação Governamental</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inovação Aberta</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Projeto I</p></td>      <td rowspan="1" colspan="1"><p>FCE 3.06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Biblioteca, Publicações e Plataformas de Gestão do Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/<br>FUNÇÃO/Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| DIRETORIA DE INOVAÇÃO | 1 | Diretor | CCE 1.15 |
+|  | 2 | Assessor Técnico | FCE 2.10 |
+|  | 1 | Assistente | FCE 2.09 |
+|  | 1 | Assistente | FCE 2.08 |
+|  | 1 | Assessor Técnico Especializado | FCE 4.03 |
+| Coordenação-Geral de Inovação | 1 | Coordenador-Geral | FCE 1.13 |
+|  | 1 | Assessor Técnico | FCE 2.11 |
+| Coordenação-Geral de Gestão do Conhecimento e Comunidades para Inovação | 1 | Coordenador-Geral | CCE 1.13 |
+|  | 1 | Assessor Técnico | CCE 2.10 |
+| Coordenação-Geral de Serviços de TRansformação Governamental | 1 | Coordenador-Geral | FCE 1.13 |
+|  | 2 | Assessor Técnico | FCE 2.10 |
+| Coordenação-Geral de Inovação Aberta | 1 | Coordenador-Geral | FCE 1.13 |
+|  | 1 | Assessor Técnico | FCE 2.11 |
+|  | 1 | Chefe de Projeto I | FCE 3.06 |
+| Divisão de Biblioteca, Publicações e Plataformas de Gestão do Conhecimento | 1 | Chefe | FCE 1.07 |

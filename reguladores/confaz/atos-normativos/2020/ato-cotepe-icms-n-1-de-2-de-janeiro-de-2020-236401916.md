@@ -33,4 +33,8 @@ Substituta
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: MATO GROSSO DO SUL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>MS</p></td><td><p>33.000.167/1128-48</p></td><td><p>28.299.877-2</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>MS</p></td><td><p>01.891.441/0004-36</p></td><td><p>28.308.770-6</p></td><td><p>TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA-BRASIL S/A</p></td></tr></table>
+| Unidade Federada: MATO GROSSO DO SUL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | MS | 33.000.167/1128-48 | 28.299.877-2 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | MS | 01.891.441/0004-36 | 28.308.770-6 | TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA-BRASIL S/A |

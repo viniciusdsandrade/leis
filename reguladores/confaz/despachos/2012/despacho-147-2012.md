@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 147 - O Secretário Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso de suas atribuições que lhe são conferidas pelo inciso IX doart. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 doAto COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento dasempresas fabricantes - convertedoras a seguir identificadas parafabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal- ECF:**
 
-<table><tr><td>    <p>           DENOMINAÇÃO      </p><p></p>            </td>   <td>    <p>           ENDEREÇO      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           INSC. ESTADUAL      </p><p></p>            </td>  </tr><tr><td>    <p>           ALMEIDA COMERCIO DE VARIEDADES  LTDA - ME                </p><p></p>            </td>   <td>    <p>           Av. Jequitaia, 325 – Térreo,  Bairro: Água de Meninos                </p><p></p>            </td>   <td>    <p>           10.563.861/0001-31                </p><p></p>            </td>   <td>    <p>           79.391.735                </p><p></p>            </td>  </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| ALMEIDA COMERCIO DE VARIEDADES LTDA - ME | Av. Jequitaia, 325 – Térreo, Bairro: Água de Meninos | 10.563.861/0001-31 | 79.391.735 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

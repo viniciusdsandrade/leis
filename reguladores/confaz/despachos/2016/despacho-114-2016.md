@@ -27,18 +27,28 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> SIMONE LEAO ME</p> </td> <td> <p> </p> <p> 04.648.263/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0212016, nome:</p> <p>MEGA, versão:  5.0, código MD5:</p> <p>327032345c4938da0ce98fb527bdc418</p> <p>Mega</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIMONE LEAO ME | 04.648.263/0001-62 | Laudo de Análise Funcional PAF-ECF número: UNS0212016, nome:<br>MEGA, versão: 5.0, código MD5:<br>327032345c4938da0ce98fb527bdc418<br>Mega |
 
 2\. Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>COMMIT SISTEMAS E INFORMÁTICA LTDA - ME</p> </td> <td> <p> </p> <p>22.506.795/0001-47</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0132016, nome: Commit PDV, versão: 5.0.0.0, código MD5:</p> <p>413f7b46a5c099c7b36cb08d0faeafa1</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMMIT SISTEMAS E INFORMÁTICA LTDA - ME | 22.506.795/0001-47 | Laudo de Análise Funcional PAF-ECF número: UFG0132016, nome: Commit PDV, versão: 5.0.0.0, código MD5:<br>413f7b46a5c099c7b36cb08d0faeafa1 |
 
 3\. FUNDAÇÃO VISCONDE DE CAIRU – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SILVIA MARIA DIAS DA CUNHA</p> </td> <td> <p> </p> <p>05.743.910/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0812015, nome: Mascate Cupom Legal, versão: 4.00, código MD5:</p> <p>e1373af92543b125a770627c924cb3a3</p> </td> </tr><tr><td> <p> </p> <p>A.F TECNOLOGIA LDTA ME</p> </td> <td> <p> </p> <p>20.211.916/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0442016, nome: ERPRIMEPDV, versão: 6.0.0.0, código MD5:</p> <p>D55BE194AD7C820AE6B98A610CA1518C ErprimePDV</p> </td> </tr><tr><td> <p> </p> <p>ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA</p> </td> <td> <p> </p> <p>11.125.376/0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0412016, nome: ESGE-ECF l, versão: 116, código MD5:</p> <p>FA0C52EF3E7FEF84DCD87F18335D6F39</p> <p>ESGE-ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SILVIA MARIA DIAS DA CUNHA | 05.743.910/0001-88 | Laudo de Análise Funcional PAF-ECF número: FVC0812015, nome: Mascate Cupom Legal, versão: 4.00, código MD5:<br>e1373af92543b125a770627c924cb3a3 |
+| A.F TECNOLOGIA LDTA ME | 20.211.916/0001-06 | Laudo de Análise Funcional PAF-ECF número: FVC0442016, nome: ERPRIMEPDV, versão: 6.0.0.0, código MD5:<br>D55BE194AD7C820AE6B98A610CA1518C ErprimePDV |
+| ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA | 11.125.376/0001-49 | Laudo de Análise Funcional PAF-ECF número: FVC0412016, nome: ESGE-ECF l, versão: 116, código MD5:<br>FA0C52EF3E7FEF84DCD87F18335D6F39<br>ESGE-ECF |
 
 4\. Fundação Universitária do Desenvolvimento do Oeste – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INFOGEN INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>04.213.905/0002-81</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2252016, nome: GESCOOPERPDV, versão: 4.0.0.0, código MD5:</p> <p>A4A4745B30CC871E4709C8352DBA9AD9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOGEN INFORMÁTICA LTDA | 04.213.905/0002-81 | Laudo de Análise Funcional PAF-ECF número: UNO2252016, nome: GESCOOPERPDV, versão: 4.0.0.0, código MD5:<br>A4A4745B30CC871E4709C8352DBA9AD9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -33,6 +33,20 @@ Diretor-Geral Substituto
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>TKU</p></td></tr><tr><td></td><td><p>2019</p></td><td><p>2020</p></td></tr><tr><td><p>Linha Tronco</p></td><td><p>11.720.138.803</p></td><td><p>12.034.889.021</p></td></tr><tr><td><p>Ramal BH</p></td><td><p>1.377.381.434</p></td><td><p>1.464.630.742</p></td></tr><tr><td><p>Ramal de Fábrica</p></td><td><p>2.459.910.440</p></td><td><p>2.514.179.521</p></td></tr></table>
+| Trecho | TKU |  |
+| --- | --- | --- |
+|  | 2019 | 2020 |
+| Linha Tronco | 11.720.138.803 | 12.034.889.021 |
+| Ramal BH | 1.377.381.434 | 1.464.630.742 |
+| Ramal de Fábrica | 2.459.910.440 | 2.514.179.521 |
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>Segmentos</p></td><td><p>Extensão (km)</p></td></tr><tr><td><p>Linha tronco</p></td><td><p>Tubarão (VTU) - Entroncamento Tubarão (V03)</p></td><td><p>12,411</p></td></tr><tr><td></td><td><p>Piraqueaçu (VPA) - Aracruz (VAZ)</p></td><td><p>47,000</p></td></tr><tr><td></td><td><p>Pedro Nolasco (VPN) - Desembargador Drumond (VDD)</p></td><td><p>507,234</p></td></tr><tr><td></td><td><p>Desembargador Drumond (VDD) - Ent. km 540 (VBF)</p></td><td><p>6,650</p></td></tr><tr><td></td><td><p>Ent. km 540 (VBF) - Conceição (VCE)</p></td><td><p>5,607</p></td></tr><tr><td></td><td><p>Ent. km 540 (VBF) - João Paulo (VJP)</p></td><td><p>4,170</p></td></tr><tr><td><p>Ramal de Fábrica</p></td><td><p>Desembargador Drumond (VDD) - Ouro Branco (VOB)</p></td><td><p>181,555</p></td></tr><tr><td><p>Ramal BH</p></td><td><p>Eng. Costa Lacerda (VCS) - Capitão Eduardo (ECE)</p></td><td><p>83,032</p></td></tr></table>
+| Trecho | Segmentos | Extensão (km) |
+| --- | --- | --- |
+| Linha tronco | Tubarão (VTU) - Entroncamento Tubarão (V03) | 12,411 |
+|  | Piraqueaçu (VPA) - Aracruz (VAZ) | 47,000 |
+|  | Pedro Nolasco (VPN) - Desembargador Drumond (VDD) | 507,234 |
+|  | Desembargador Drumond (VDD) - Ent. km 540 (VBF) | 6,650 |
+|  | Ent. km 540 (VBF) - Conceição (VCE) | 5,607 |
+|  | Ent. km 540 (VBF) - João Paulo (VJP) | 4,170 |
+| Ramal de Fábrica | Desembargador Drumond (VDD) - Ouro Branco (VOB) | 181,555 |
+| Ramal BH | Eng. Costa Lacerda (VCS) - Capitão Eduardo (ECE) | 83,032 |

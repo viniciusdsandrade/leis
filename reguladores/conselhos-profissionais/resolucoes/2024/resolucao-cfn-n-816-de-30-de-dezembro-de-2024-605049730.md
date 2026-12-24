@@ -25,9 +25,17 @@ A Presidenta do Conselho Federal de Nutrição (CFN), no exercício das competê
 
 CRN-6 - PRIMEIRA REFORMULAÇÃO ORÇAMENTÁRIA - 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA - R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 11.109.493,07</p></td>      <td rowspan="1" colspan="1"><p>94,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 603.394,52</p></td>      <td rowspan="1" colspan="1"><p>5,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 11.712.887,59</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| RECEITA - R$ | % |
+| --- | --- |
+| Receita Corrente: 11.109.493,07 | 94,85 |
+| Receita Capital: 603.394,52 | 5,15 |
+| TOTAL: 11.712.887,59 | 100 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESA - R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 11.109.493,07</p></td>      <td rowspan="1" colspan="1"><p>94,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 603.394,52</p></td>      <td rowspan="1" colspan="1"><p>5,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 11.712.887,59</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| DESPESA - R$ | % |
+| --- | --- |
+| Receita Corrente: 11.109.493,07 | 94,85 |
+| Receita Capital: 603.394,52 | 5,15 |
+| TOTAL: 11.712.887,59 | 100 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

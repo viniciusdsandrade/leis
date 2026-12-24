@@ -39,7 +39,15 @@ Considerando o cancelamento da Norma ABNT NBR 9301:1986 e a necessidade de ajust
 
 Para fins deste RTQ, são adotados os seguintes documentos complementares:
 
-<table><tr></tr><tr><td><p>ABNT NBR 5505:1984</p></td><td><p>Veículos rodoviários automotores - Material de fricção para guarnição do freio de veículos rodoviários, industriais e similares - Verificação da estabilidade do raio, a dilatação e ao crescimento.</p></td></tr><tr><td><p>ABNT NBR 5537:2002</p></td><td><p>Veículos rodoviários automotores - Guarnição do freio - Verificação da resistência ao cisalhamento entre a guarnição e o suporte metálico para pastilhas de freios a disco e sapatas de freio a tambor.</p></td></tr><tr><td><p>ABNT NBR 13776:2006</p></td><td><p>Veículos rodoviários automotores, seus rebocados e combinados - classificação.</p></td></tr><tr><td><p>ABNT NBR ISO 6310:2016</p></td><td><p>Veículos rodoviários - Guarnições de Freios - Métodos de ensaio de deformação à compressão.</p></td></tr><tr><td><p>EPA/600/R-93/116</p></td><td><p>Método para a Determinação do amianto em massa de materiais de construção.</p></td></tr><tr><td><p>ISO 6310:2009</p></td><td><p>Road Vehicles - Brake Linings - Compressive Strain Test Methods.</p></td></tr><tr><td><p>ISO 6312:2010</p></td><td><p>Road Vehicles - Brake Linings - Shear Test Procedure for Disc Brake Pads and Drum Brake Shoe Assemblies.</p></td></tr><tr><td><p>SAE J - 2975:2011</p></td><td><p>Measurement of Copper and Other Elements in Brake Friction Materials." (NR)</p></td></tr></table>
+| ABNT NBR 5505:1984 | Veículos rodoviários automotores - Material de fricção para guarnição do freio de veículos rodoviários, industriais e similares - Verificação da estabilidade do raio, a dilatação e ao crescimento. |
+| --- | --- |
+| ABNT NBR 5537:2002 | Veículos rodoviários automotores - Guarnição do freio - Verificação da resistência ao cisalhamento entre a guarnição e o suporte metálico para pastilhas de freios a disco e sapatas de freio a tambor. |
+| ABNT NBR 13776:2006 | Veículos rodoviários automotores, seus rebocados e combinados - classificação. |
+| ABNT NBR ISO 6310:2016 | Veículos rodoviários - Guarnições de Freios - Métodos de ensaio de deformação à compressão. |
+| EPA/600/R-93/116 | Método para a Determinação do amianto em massa de materiais de construção. |
+| ISO 6310:2009 | Road Vehicles - Brake Linings - Compressive Strain Test Methods. |
+| ISO 6312:2010 | Road Vehicles - Brake Linings - Shear Test Procedure for Disc Brake Pads and Drum Brake Shoe Assemblies. |
+| SAE J - 2975:2011 | Measurement of Copper and Other Elements in Brake Friction Materials." (NR) |
 
 **Art. 2º** O subitem 5.4 do Regulamento Técnico da Qualidade, aprovado pela Portaria Inmetro nº 17, de 2014, passa a viger com a seguinte redação:
 
@@ -59,4 +67,9 @@ ANGELA FLÔRES FURTADO
 
 "Tabela 1 - Descrição dos ensaios a serem realizados em Materiais de Atrito para Freios.
 
-<table><tr></tr><tr><td><p>Requisito do RTQ</p></td><td><p>Ensaio</p></td><td><p>Base Normativa</p></td></tr><tr><td><p>5.2</p></td><td><p>Detecção de asbestos em composições de Materiais de Atrito</p></td><td><p>SAE J 2975 ou EPA/600/R-93/116</p></td></tr><tr><td><p>5.3 e 5.6</p></td><td><p>Ensaio de cisalhamento (1)</p></td><td><p>ABNT NBR 5537 (para veículos de passeio das Categorias M1, M2 e N1) e ISO 6312 (para veículos comerciais das Categorias M3, N2 e N3)</p></td></tr><tr><td><p>5.4 e 5.6</p></td><td><p>Ensaio de compressibilidade</p></td><td><p>ABNT NBR ISO 6310 ou ISO 6310 (para veículos de passeio e comerciais das Categorias M1, M2, M3, N1, N2 e N3)</p></td></tr><tr><td><p>5.5 e 5.6</p></td><td><p>Ensaio de dilatação e crescimento</p></td><td><p>ABNT NBR 5505</p></td></tr></table>
+| Requisito do RTQ | Ensaio | Base Normativa |
+| --- | --- | --- |
+| 5.2 | Detecção de asbestos em composições de Materiais de Atrito | SAE J 2975 ou EPA/600/R-93/116 |
+| 5.3 e 5.6 | Ensaio de cisalhamento (1) | ABNT NBR 5537 (para veículos de passeio das Categorias M1, M2 e N1) e ISO 6312 (para veículos comerciais das Categorias M3, N2 e N3) |
+| 5.4 e 5.6 | Ensaio de compressibilidade | ABNT NBR ISO 6310 ou ISO 6310 (para veículos de passeio e comerciais das Categorias M1, M2, M3, N1, N2 e N3) |
+| 5.5 e 5.6 | Ensaio de dilatação e crescimento | ABNT NBR 5505 |

@@ -31,4 +31,10 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>BUENO TURISMO E TRANSPORTES LTDA</p></td><td><p>52.0640</p></td><td><p>03.479.811/0001-05</p></td></tr><tr><td><p>CLÁUDIO TURISMO LTDA - ME</p></td><td><p>31.1300</p></td><td><p>11.337.161/0001-91</p></td></tr><tr><td><p>EJTUR TRANSPORTES LTDA - ME</p></td><td><p>43.6352</p></td><td><p>08.655.133/0001-08</p></td></tr><tr><td><p>EMPRESA GONTIJO DE TRANSPORTES LIMITADA</p></td><td><p>35.0035</p></td><td><p>16.624.611/0001-40</p></td></tr><tr><td><p>TRANSPORTADORA BERVIAN E LEOBET LTDA</p></td><td><p>43.1237</p></td><td><p>08.178.736/0001-66</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| BUENO TURISMO E TRANSPORTES LTDA | 52.0640 | 03.479.811/0001-05 |
+| CLÁUDIO TURISMO LTDA - ME | 31.1300 | 11.337.161/0001-91 |
+| EJTUR TRANSPORTES LTDA - ME | 43.6352 | 08.655.133/0001-08 |
+| EMPRESA GONTIJO DE TRANSPORTES LIMITADA | 35.0035 | 16.624.611/0001-40 |
+| TRANSPORTADORA BERVIAN E LEOBET LTDA | 43.1237 | 08.178.736/0001-66 |

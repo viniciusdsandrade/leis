@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>193</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Grampos para kit grampeador linear cortante</p> </td> </tr></tbody></table>
+| 193 | 9018.90.95 | Grampos para kit grampeador linear cortante |
+| --- | --- | --- |
 
 .”.
 

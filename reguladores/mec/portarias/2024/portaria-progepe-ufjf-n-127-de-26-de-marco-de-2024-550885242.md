@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 10: Departamento de Odontologia - Processo nº 23071.905794/2024-47 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA CECÍLIA LIMA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDREZA SOARES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIA CECÍLIA LIMA DE OLIVEIRA | 7,93 |
+| 2º | ANDREZA SOARES DE OLIVEIRA | 7,55 |
 
 2 - Edital nº 15/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 11: Departamento de Artes e Design - Processo nº 23071.905963/2024-49 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATALIA ROSA EPAMINONDAS</p></td>      <td rowspan="1" colspan="1"><p>9,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARINA DE AGUIAR CASALI DIAS</p></td>      <td rowspan="1" colspan="1"><p>6,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>THAYANE PILAR MARTINS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | NATALIA ROSA EPAMINONDAS | 9,14 |
+| 2º | MARINA DE AGUIAR CASALI DIAS | 6,88 |
+| 3º | THAYANE PILAR MARTINS DA SILVA | 6,20 |
 
 3 - Edital nº 17/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +50,12 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 12: Departamento de Ciência da Computação - Processo nº 23071.905972/2024-30 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO BARBOSA DE SANTIS</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL HENRIQUE DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LUIZ CARLOS CARCHEDI</p></td>      <td rowspan="1" colspan="1"><p>6,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ALEKSANDER YACOVENCO</p></td>      <td rowspan="1" colspan="1"><p>6,12</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | RODRIGO BARBOSA DE SANTIS | 7,61 |
+| 2º | GABRIEL HENRIQUE DE SOUZA | 6,93 |
+| 3º | LUIZ CARLOS CARCHEDI | 6,68 |
+| 4º | ALEKSANDER YACOVENCO | 6,12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Estado da Bahia na Proposta SAIPS
 
 **Art. 1º** Ficam habilitados os leitos da Unidade de Terapia Intensiva - UTI Adulto Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>BA</p></td><td></td><td><p>290000</p></td><td><p>VITORIA DA CONQUISTA</p></td><td><p>HOSPITAL GERAL DE VITORIA DA CONQUISTA</p></td><td><p>2402076</p></td><td><p>ESTADUAL</p></td><td><p>102549</p></td><td><p>UTI II ADULTO</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>20</p></td><td><p>20</p></td><td><p>2.795.724,80</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 290000 | VITORIA DA CONQUISTA | HOSPITAL GERAL DE VITORIA DA CONQUISTA | 2402076 | ESTADUAL | 102549 | UTI II ADULTO | 26.01 - UTI II ADULTO | 20 | 20 | 2.795.724,80 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

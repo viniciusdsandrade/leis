@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71530/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71530/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71530"
-sha256_texto: "0cee06ba5bf0a89e2574b1d834bdb998dc016fd4e24e852dc6f38aaaa57b003b"
+sha256_texto: "04ba49c9b87761d4ea96db75ea1bda912cb65276d6611a7e393ac09573a4499f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 6, de 1º de fevereiro de 2016
@@ -27,6 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VODKA  			ABSOLUT</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL</p>  		</td>  		<td>  			<p>55.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VODKA  			ABSOLUT</p>  		</td>  		<td>  			<p>Caixas  			de 24 garrafas de 200 ml, 40 GL</p>  		</td>  		<td>  			<p>4.800</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| VODKA ABSOLUT | Caixas de 12 garrafas de 1.000 ml, 40 GL | 55.200 |
+| VODKA ABSOLUT | Caixas de 24 garrafas de 200 ml, 40 GL | 4.800 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

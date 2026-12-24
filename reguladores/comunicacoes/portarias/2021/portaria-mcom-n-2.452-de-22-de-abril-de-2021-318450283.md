@@ -23,9 +23,15 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natália Rocha Monteiro Lima Verde</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Weber Magalhães Monteiro Neto</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR (R$) |
+| --- | --- | --- |
+| Natália Rocha Monteiro Lima Verde | 10.000 | 10.000,00 |
+| Antônio Weber Magalhães Monteiro Neto | 50.000 | 50.000,00 |
+| TOTAL | 60.000 | 60.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Weber Magalhães Monteiro Neto</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Antônio Weber Magalhães Monteiro Neto | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

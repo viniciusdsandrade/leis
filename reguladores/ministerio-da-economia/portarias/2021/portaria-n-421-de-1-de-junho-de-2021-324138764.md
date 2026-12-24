@@ -27,49 +27,22 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >Art. 1º Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos de informática, abaixo listados, da empresa DIGITRON DA AMAZÔNIA INDÚSTRIA E COMÉRCIO S.A., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&amp;D conforme dispõe o art. 5º do Decreto n° 6.008, de 2006.</p>
   <p class="dou-paragraph" ></p>
   <p class="dou-paragraph" ></p>
-  <table class="dou-table" >
-   <tbody>
-    <tr></tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >DOCUMENTO APROBATÓRIO</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP) / 0309</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Resolução nº 143, de 03/05/2002</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >UNIDADE ACIONADORA DE DISCO MAGNÉTICO RIGIDO (ACIMA DE 1 GBYTE POR HDA) / 0323</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Resolução 203 de 26/08/2010</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >MICROCOMPUTADOR PORTÁTIL/0307</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Resolução nº 068 de 08/05/2007</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >PLACA DE CIRCUITO IMPRESSO MONTADA DE USO EM INFORMÁTICA/0361</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Resolução nº 024 de 17/03/2006</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >PLACA DE CIRCUITO IMPRESSO MONTADA DE USO EM INFORMÁTICA/0361</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Resolução nº 024 de 17/03/2006</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >MICROCOMPUTADOR PORTÁTIL SEM TECLADO FÍSICO COM TELA SENSÍVEL AO TOQUE ("TOUCHSCREEN") - "TABLET PC"/1987</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Portaria nº 383 de 25/09/2013</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE COM MONITOR DE VÍDEO E UNIDADES DE MEMÓRIAS MONTADOS EM UM MESMO CORPO OU GABINETE/1160</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Portaria nº 477 de 01/12/2009</p></td>
-    </tr>
-   </tbody>
-  </table>
+
+| DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP) / 0309 | Resolução nº 143, de 03/05/2002 |
+| UNIDADE ACIONADORA DE DISCO MAGNÉTICO RIGIDO (ACIMA DE 1 GBYTE POR HDA) / 0323 | Resolução 203 de 26/08/2010 |
+| MICROCOMPUTADOR PORTÁTIL/0307 | Resolução nº 068 de 08/05/2007 |
+| PLACA DE CIRCUITO IMPRESSO MONTADA DE USO EM INFORMÁTICA/0361 | Resolução nº 024 de 17/03/2006 |
+| PLACA DE CIRCUITO IMPRESSO MONTADA DE USO EM INFORMÁTICA/0361 | Resolução nº 024 de 17/03/2006 |
+| MICROCOMPUTADOR PORTÁTIL SEM TECLADO FÍSICO COM TELA SENSÍVEL AO TOQUE ("TOUCHSCREEN") - "TABLET PC"/1987 | Portaria nº 383 de 25/09/2013 |
+| UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE COM MONITOR DE VÍDEO E UNIDADES DE MEMÓRIAS MONTADOS EM UM MESMO CORPO OU GABINETE/1160 | Portaria nº 477 de 01/12/2009 |
+
   <p class="dou-paragraph" >Art. 2º A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto no art. 33 do Decreto nº 6.008, de 2006, relativo aos tributos do período de inadimplemento.</p>
   <p class="dou-paragraph" >Art. 3º Esta Portaria entra em vigor na data de sua publicação.</p>
   <p class="assina">ALGACIR ANTONIO POLSIN</p>
  </body>
 </html></div>
 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
 
 &#32;&#32;&#32;&#32;&#32;&#32;

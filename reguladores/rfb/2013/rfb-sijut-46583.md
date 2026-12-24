@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46583/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46583"
-sha256_texto: "6e14c63e71ecd4fbb899e98c564997e13c422719045498e6cd88321edd022fe3"
+sha256_texto: "3720f4b56e60d59ac648ffd48759100d03687bfd4242e0ec4ed1b5b6403d65ef"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 105, de 2 de outubro de 2013
@@ -33,4 +33,7 @@ MARCELO BARRETO DE ARAÚJO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Numero Familia </p>    </td>    <td>    <p>Delegacia da Receita Federal do Brasil de origem </p>    </td>    <td>    <p>CNPJ básico do declarante/sucessor</p>    </td>   </tr>   <tr>    <td>    <p>29403.76581.231112.1.3.57-5300 </p>    </td>    <td>    <p>DERAT/SPO </p>    </td>    <td>    <p>04.206.050    </p>    </td>   </tr>   <tr>    <td>    <p>30844.07500.211210.1.7.57-8207    </p>    </td>    <td>    <p>DERAT/SPO </p>    </td>    <td>    <p>04.206.050    </p>    </td>   </tr>  </table>
+| Numero Familia | Delegacia da Receita Federal do Brasil de origem | CNPJ básico do declarante/sucessor |
+| --- | --- | --- |
+| 29403.76581.231112.1.3.57-5300 | DERAT/SPO | 04.206.050 |
+| 30844.07500.211210.1.7.57-8207 | DERAT/SPO | 04.206.050 |

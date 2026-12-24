@@ -29,7 +29,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado de Minas Gerais,
 
 ## ANEXO I — MINAS GERAIS
 
-<table><tr></tr><tr><td><p><strong>ITEM</strong></p></td><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td></tr><tr><td><p>118</p></td><td><p>LOUIS DREYFUS COMPANY BRASIL S.A.</p></td><td><p>47.067.525/0204-86</p></td></tr></table>
+| **ITEM** | **RAZÃO SOCIAL** | **CNPJ** |
+| --- | --- | --- |
+| 118 | LOUIS DREYFUS COMPANY BRASIL S.A. | 47.067.525/0204-86 |
 
 ".
 

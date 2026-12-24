@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55072/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55072/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55072"
-sha256_texto: "7a3ceecf284333db7cad6cb2f6cbcf88b13c7a1d8f5b5665b4a141139c14d591"
+sha256_texto: "b4707389cefba54b8d147a10927ce658692cfa80240e3679231bbf59af00dc15"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 48, de 12 de agosto de 2014
@@ -27,11 +27,15 @@ O Delegado da Receita Federal do Brasil em Piracicaba, no uso da atribuição qu
 
 **Artigo 2º** – A responsabilidade aplica-se, exclusivamente, ao produto abaixo relacionado, o qual será remetido com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código/TIPI  			  			</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cartucho  			p/sabões de toucador</p>  		</td>  		<td>  			<p>4819.40.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Cartucho p/sabões de toucador | 4819.40.00 | 15% |
 
 **Artigo 3º** – O produto constante do artigo segundo será recebido pelo SUBSTITUTO com suspensão do IPI e utilizado para a industrialização do produto a seguir relacionado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código/TIPI</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões  			toucador em barras</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90  			EX 01</p>  		</td>  		<td>  			<p>0%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Sabões toucador em barras | Industrialização | 3401.11.90 EX 01 | 0% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44801/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44801/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44801"
-sha256_texto: "70ed25eb796ee49a5b52aa324230033382378c324de2a58b86b83482186c861f"
+sha256_texto: "d9afaf0c016a02058edc96a38f3bf3dee9a5de17f2f60f1cc0421b13ca128e5d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 23, de 13 de agosto de 2013
@@ -29,6 +29,12 @@ A COORDENADORA DE TRIBUTOS SOBRE A RENDA, PATRIMÔNIO E OPERAÇÕES FINANCEIRAS,
 
 Julho/2013
 
-<table>  	<tr>  		<td>  			<p>Código  			  			</p>  		</td>  		<td>  			<p>Moeda  			  			</p>  		</td>  		<td>  			<p>Cotação  			Compra R$   			</p>  		</td>  		<td>  			<p>Cotação  			Venda R$   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220  			  			</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos   			</p>  		</td>  		<td>  			<p>2,2897  			  			</p>  		</td>  		<td>  			<p>2,2903  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978  			  			</p>  		</td>  		<td>  			<p>Euro  			  			</p>  		</td>  		<td>  			<p>3,0435  			  			</p>  		</td>  		<td>  			<p>3,0452  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425  			  			</p>  		</td>  		<td>  			<p>Franco  			Suíço   			</p>  		</td>  		<td>  			<p>2,4679  			  			</p>  		</td>  		<td>  			<p>2,4699  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470  			  			</p>  		</td>  		<td>  			<p>Iene  			Japonês   			</p>  		</td>  		<td>  			<p>0,02328  			  			</p>  		</td>  		<td>  			<p>0,0233  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540  			  			</p>  		</td>  		<td>  			<p>Libra  			Esterlina   			</p>  		</td>  		<td>  			<p>3,4765  			  			</p>  		</td>  		<td>  			<p>3,4785  			  			</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,2897 | 2,2903 |
+| 978 | Euro | 3,0435 | 3,0452 |
+| 425 | Franco Suíço | 2,4679 | 2,4699 |
+| 470 | Iene Japonês | 0,02328 | 0,0233 |
+| 540 | Libra Esterlina | 3,4765 | 3,4785 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53100/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53100/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53100"
-sha256_texto: "1330b69e767317b67c9ee44265a1fcadd9e8768507bde9152e53e160f7455972"
+sha256_texto: "1ecb4273eb2786c43d2f5b11ed19a03476633925f40245a9cf2400d9f90647f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 10, de 6 de junho de 2014
@@ -27,11 +27,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 2\. INCLUIR no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Marcelo  			Macedo Solé</p>  		</td>  		<td>  			<p>005.304.450-93</p>  		</td>  		<td>  			<p>11050.720967/2014-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mateus  			Borges Alves</p>  		</td>  		<td>  			<p>008.737.550-81</p>  		</td>  		<td>  			<p>11050.720871/2014-88</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Marcelo Macedo Solé | 005.304.450-93 | 11050.720967/2014-46 |
+| Mateus Borges Alves | 008.737.550-81 | 11050.720871/2014-88 |
 
 3\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.01.964</p>  		</td>  		<td>  			<p>Marcelo  			Macedo Solé</p>  		</td>  		<td>  			<p>005.304.450-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.03.266</p>  		</td>  		<td>  			<p>Mateus  			Borges Alves</p>  		</td>  		<td>  			<p>008.737.550-81</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.01.964 | Marcelo Macedo Solé | 005.304.450-93 |
+| 10A.03.266 | Mateus Borges Alves | 008.737.550-81 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

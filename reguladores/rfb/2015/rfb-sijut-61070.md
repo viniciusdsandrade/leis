@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61070/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61070/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61070"
-sha256_texto: "7661c6496a402055418e7d0ffdf140e1bf0fe327752d7446616da0311201236f"
+sha256_texto: "85af2e44ae07f6f932e395b09af528cf95bb018fa8ca1b02ab7702a1da362211"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 1, de 11 de fevereiro de 2015
@@ -25,7 +25,9 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME:</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cecília  				Carvalho Coelho</p>  			</td>  			<td>  				<p>016.137.856-07</p>  			</td>  			<td>  				<p>10640.720367/2015-56</p>  			</td>  		</tr>  	</table>
+| NOME: | CPF | PROCESSO |
+| --- | --- | --- |
+| Cecília Carvalho Coelho | 016.137.856-07 | 10640.720367/2015-56 |
 
 **Art. 2º** A profissional ora nomeada deverá realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB nº 1.273, de 6 de junho de 2012.
 

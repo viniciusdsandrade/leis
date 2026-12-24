@@ -25,7 +25,8 @@ Considerando a necessidade de aprimoramento da padronização das classificaçõ
 
 **Art. 1º** Incluir, no Anexo I da Portaria STN nº 710, de 25 de fevereiro de 2021, a classificação por fonte ou destinação de recurso relacionada a seguir, aplicando-se o efeito a partir do exercício de 2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>502</p></td>      <td rowspan="1" colspan="1"><p>Recursos não vinculados da compensação de impostos.</p></td>      <td rowspan="1" colspan="1"><p>Controle dos recursos não vinculados provenientes da compensação de impostos para atendimento ao disposto no artigo 9º da LC 141/2012.</p></td>     </tr>    </tbody>   </table>
+| 502 | Recursos não vinculados da compensação de impostos. | Controle dos recursos não vinculados provenientes da compensação de impostos para atendimento ao disposto no artigo 9º da LC 141/2012. |
+| --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, observando-se a aplicação dos efeitos estabelecidos no artigo 1º e os prazos estabelecidos no art. 3º da Portaria Conjunta STN/SOF nº 20, de 23 de fevereiro de 2021.
 

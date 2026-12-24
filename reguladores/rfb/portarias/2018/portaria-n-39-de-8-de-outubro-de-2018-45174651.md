@@ -23,7 +23,17 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA CRUZ DO SUL/RS, te
 
 Art. 1oExcluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - falta de pagamento por três meses consecutivos ou seis alternados, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme proposta formalizada constante nos processos administrativos de representação a seguir indicados:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO Nº</p></td><td><p>DT.EFEITO</p></td></tr><tr><td><p>91.360.354/0001-00</p></td><td><p>INDUSTRIA E COMERCIO HADRICH LTDA</p></td><td><p>13005.722066/2018-93</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>90.012.030/0001-00</p></td><td><p>MERCADINHO E FRUTEIRA DEGASPERI LTDA</p></td><td><p>13005.722101/2018-74</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>92.799.139/0001-65</p></td><td><p>IRENO ARNHOLD</p></td><td><p>13005.722196/2018-26</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>92.598.515/0001-53</p></td><td><p>DULCE LAMM</p></td><td><p>13005.722273/2018-48</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>93.710.093/0001-29</p></td><td><p>BRATTI MOVEIS E ESQUADRIAS LTDA</p></td><td><p>13005.722292/2018-74</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>88.245.907/0001-61</p></td><td><p>JOSE INACIO SECCHI</p></td><td><p>13005.722331/2018-33</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>91.978.734/0001-03</p></td><td><p>A ROJÃO PNEUS COMERCIAL LTDA</p></td><td><p>13005.722384/2018-54</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>98.589.989/0001-15</p></td><td><p>ALFREDO SCHERER CIA LTDA</p></td><td><p>13005.722393/2018-45</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>01.342.422/0001-08</p></td><td><p>RAFAEL C WUNSCH</p></td><td><p>13005.722403/2018-42</p></td><td><p>01/11/2018</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO Nº | DT.EFEITO |
+| --- | --- | --- | --- |
+| 91.360.354/0001-00 | INDUSTRIA E COMERCIO HADRICH LTDA | 13005.722066/2018-93 | 01/11/2018 |
+| 90.012.030/0001-00 | MERCADINHO E FRUTEIRA DEGASPERI LTDA | 13005.722101/2018-74 | 01/11/2018 |
+| 92.799.139/0001-65 | IRENO ARNHOLD | 13005.722196/2018-26 | 01/11/2018 |
+| 92.598.515/0001-53 | DULCE LAMM | 13005.722273/2018-48 | 01/11/2018 |
+| 93.710.093/0001-29 | BRATTI MOVEIS E ESQUADRIAS LTDA | 13005.722292/2018-74 | 01/11/2018 |
+| 88.245.907/0001-61 | JOSE INACIO SECCHI | 13005.722331/2018-33 | 01/11/2018 |
+| 91.978.734/0001-03 | A ROJÃO PNEUS COMERCIAL LTDA | 13005.722384/2018-54 | 01/11/2018 |
+| 98.589.989/0001-15 | ALFREDO SCHERER CIA LTDA | 13005.722393/2018-45 | 01/11/2018 |
+| 01.342.422/0001-08 | RAFAEL C WUNSCH | 13005.722403/2018-42 | 01/11/2018 |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

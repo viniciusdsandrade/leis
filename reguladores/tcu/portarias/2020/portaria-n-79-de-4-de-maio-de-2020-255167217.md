@@ -31,6 +31,32 @@ JOSÉ MUCIO MONTEIRO
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0910</p></td><td><p>Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais</p></td><td><p>19.500</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>28 846</p></td><td><p>0910 00OQ</p></td><td><p>Contribuições a Organismos Internacionais sem Exigência de Programação Específica</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>19.500</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 00OQ 0002</p></td><td><p>Contribuições a Organismos Internacionais sem Exigência de Programação Específica - Exterior</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>19.500</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>100</p></td><td><p>19.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>19.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>19.500</p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0910 | Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais | 19.500 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0910 00OQ | Contribuições a Organismos Internacionais sem Exigência de Programação Específica |  |  |  |  |  |  | 19.500 |
+| 28 846 | 0910 00OQ 0002 | Contribuições a Organismos Internacionais sem Exigência de Programação Específica - Exterior |  |  |  |  |  |  | 19.500 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 100 | 19.500 |
+| TOTAL - FISCAL | 19.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 19.500 |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0034</p></td><td><p>Programa de Gestão e Manutenção do Poder Legislativo</p></td><td><p>19.500</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>01 032</p></td><td><p>0034 4018</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>19.500</p></td></tr><tr><td><p>01 032</p></td><td><p>0034 4018 0001</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>19.500</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>19.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>19.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>19.500</p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0034 | Programa de Gestão e Manutenção do Poder Legislativo | 19.500 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 032 | 0034 4018 | Fiscalização da Aplicação dos Recursos Públicos Federais |  |  |  |  |  |  | 19.500 |
+| 01 032 | 0034 4018 0001 | Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional |  |  |  |  |  |  | 19.500 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 19.500 |
+| TOTAL - FISCAL | 19.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 19.500 |  |  |  |  |  |  |  |  |

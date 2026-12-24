@@ -49,4 +49,6 @@ MARIA INEZ PORDEUS GADELHA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250400</p></td>      <td rowspan="1" colspan="1"><p>CAMPINA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>CLINICA ESCOLA DA FCM</p></td>      <td rowspan="1" colspan="1"><p>6415407</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>161165</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250400 | CAMPINA GRANDE | CLINICA ESCOLA DA FCM | 6415407 | MUNICIPAL | 161165 | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |

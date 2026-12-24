@@ -33,7 +33,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>156.958</p></td><td><p>156.958</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>36.000</p></td><td><p>36.000</p></td></tr><tr><td><p>Total</p></td><td><p>192.958</p></td><td><p>192.958</p></td></tr></table>
+| ÓRGÃOS | Até Nov | Até Dez |
+| --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 156.958 | 156.958 |
+| 52000 Ministério da Defesa | 36.000 | 36.000 |
+| Total | 192.958 | 192.958 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

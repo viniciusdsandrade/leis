@@ -101,14 +101,56 @@ Nova redação dada ao Anexo I pelo Conv. ICMS 37/15, efeitos a partir de 12.06.
 
 ANEXO I - DÉBITO COMPOSTO DE IMPOSTO E MULTA - A Multa será reduzida:
 
-<table><tbody><tr><td> <p>De 15/06 a 31/07/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>2 a 30 vezes</p> </td> <td> <p>31 a 60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>80%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 1º/08 a 31/08/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>75%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td colspan="5"> <p>Nova redação dada as linhas 7, 8 e 9 do Anexo I pelo Conv. ICMS 14/16, efeitos a partir de 28.03.16.</p> </td> </tr><tr><td> <p>Até 31/05/2016</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr><tr><td colspan="5"> <p>Redação anterior dada as linhas 7, 8 e 9 do Anexo I pelo Conv. ICMS 127/15, efeitos de 26.11.15 a 27.03.16.</p> </td> </tr><tr><td> <p>Até 29/02/2016</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr><tr><td colspan="5"> <p>Redação anterior dada as linhas 7,8 e 9 do Anexo I pelo Conv. ICMS 37/15, efeitos de 12.06.15 a 25.11.15.</p> </td> </tr><tr><td> <p>De 1º/09 a 30/09/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>De 15/06 a 31/07/2015</td><td>À vista</td><td>2 a 30 vezes</td><td>31 a 60 vezes</td><td>120</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>100%</td><td>95%</td><td>80%</td><td></td></tr>
+<tr><td>Acima de R$ 50.000,00</td><td>95%</td><td>90%</td><td>70%</td><td>50%</td></tr>
+<tr><td>De 1º/08 a 31/08/2015</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td><td>120</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>95%</td><td>90%</td><td>75%</td><td></td></tr>
+<tr><td>Acima de R$ 50.000,00</td><td>90%</td><td>85%</td><td>65%</td><td>45%</td></tr>
+<tr><td colspan="5">Nova redação dada as linhas 7, 8 e 9 do Anexo I pelo Conv. ICMS 14/16, efeitos a partir de 28.03.16.</td></tr>
+<tr><td>Até 31/05/2016</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td><td>120</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>90%</td><td>85%</td><td>70%</td><td>-</td></tr>
+<tr><td>Acima de R$ 50.000,00</td><td>85%</td><td>80%</td><td>60%</td><td>40%</td></tr>
+<tr><td colspan="5">Redação anterior dada as linhas 7, 8 e 9 do Anexo I pelo Conv. ICMS 127/15, efeitos de 26.11.15 a 27.03.16.</td></tr>
+<tr><td>Até 29/02/2016</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td><td>120</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>90%</td><td>85%</td><td>70%</td><td>-</td></tr>
+<tr><td>Acima de R$ 50.000,00</td><td>85%</td><td>80%</td><td>60%</td><td>40%</td></tr>
+<tr><td colspan="5">Redação anterior dada as linhas 7,8 e 9 do Anexo I pelo Conv. ICMS 37/15, efeitos de 12.06.15 a 25.11.15.</td></tr>
+<tr><td>De 1º/09 a 30/09/2015</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td><td>120</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>90%</td><td>85%</td><td>70%</td><td>-</td></tr>
+<tr><td>Acima de R$ 50.000,00</td><td>85%</td><td>80%</td><td>60%</td><td>40%</td></tr>
+</table>
 
 Redação original, efeitos até 11.06.15.
 
 ANEXO I - DÉBITO COMPOSTO DE IMPOSTO E MULTA - A Multa será reduzida:
 
-<table><tbody><tr><td> <p>De 15/06 a 31/07/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>2 a 30 vezes</p> </td> <td> <p>31 a 60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 20.000,00</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>80%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 20.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 1º/08 a 31/08/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 20.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>75%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 20.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>De 1º/09 a 30/09/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 20.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 20.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+| De 15/06 a 31/07/2015 | À vista | 2 a 30 vezes | 31 a 60 vezes | 120 |
+| --- | --- | --- | --- | --- |
+| Até R$ 20.000,00 | 100% | 95% | 80% |  |
+| Acima de R$ 20.000,00 | 95% | 90% | 70% | 50% |
+| De 1º/08 a 31/08/2015 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 20.000,00 | 95% | 90% | 75% |  |
+| Acima de R$ 20.000,00 | 90% | 85% | 65% | 45% |
+| De 1º/09 a 30/09/2015 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 20.000,00 | 90% | 85% | 70% | - |
+| Acima de R$ 20.000,00 | 85% | 80% | 60% | 40% |
 
 ANEXO II - DÉBITO COMPOSTO APENAS DE MULTA - A Multa será reduzida:
 
-<table><tbody><tr><td rowspan="2"> <p>De 15/06 a 31/07/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> </tr><tr><td> <p>95%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td rowspan="2"> <p>De 1º/08 a 31/08/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> </tr><tr><td> <p>90%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td colspan="4"> <p>Nova redação dada a linha 3 do Anexo II pelo Conv. ICMS 14/16, efeitos a partir de 28.03.16.</p> </td> </tr><tr><td rowspan="2"> <p>Até 31/05/2016</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> </tr><tr><td> <p>85%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr><tr><td colspan="4"> <p>Redação anterior dada a linha 3 do Anexo II pelo Conv. ICMS 127/15, efeitos de 26.11.15 a 27.03.16.</p> </td> </tr><tr><td rowspan="2"> <p>Até 29/02/2016</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> </tr><tr><td> <p>85%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 25.11.15.</p> </td> </tr><tr><td rowspan="2"> <p>De 1º/09 a 30/09/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> </tr><tr><td> <p>85%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">De 15/06 a 31/07/2015</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td></tr>
+<tr><td>95%</td><td>70%</td><td>50%</td></tr>
+<tr><td rowspan="2">De 1º/08 a 31/08/2015</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td></tr>
+<tr><td>90%</td><td>65%</td><td>45%</td></tr>
+<tr><td colspan="4">Nova redação dada a linha 3 do Anexo II pelo Conv. ICMS 14/16, efeitos a partir de 28.03.16.</td></tr>
+<tr><td rowspan="2">Até 31/05/2016</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td></tr>
+<tr><td>85%</td><td>60%</td><td>40%</td></tr>
+<tr><td colspan="4">Redação anterior dada a linha 3 do Anexo II pelo Conv. ICMS 127/15, efeitos de 26.11.15 a 27.03.16.</td></tr>
+<tr><td rowspan="2">Até 29/02/2016</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td></tr>
+<tr><td>85%</td><td>60%</td><td>40%</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 25.11.15.</td></tr>
+<tr><td rowspan="2">De 1º/09 a 30/09/2015</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td></tr>
+<tr><td>85%</td><td>60%</td><td>40%</td></tr>
+</table>

@@ -225,20 +225,37 @@ Stanley Magalhães Nunes da Silva
 
 TABELA I - DOS VALORES DAS DIÁRIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos no Estado de Alagoas</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos nos Estados do Nordeste</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para outros Estados, exceto os do Nordeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 330,00</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 720,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>480,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 270,00</p></td>      <td rowspan="1" colspan="1"><p>420,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 540,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de Cargo em Comissão</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>480,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>480,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/Função | Deslocamentos no Estado de Alagoas | Deslocamentos nos Estados do Nordeste | Deslocamentos para outros Estados, exceto os do Nordeste |
+| --- | --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 330,00 | 600,00 | R$ 720,00 |
+| Funcionários enquadrados na tabela de nível superior | R$ 300,00 | 480,00 | R$ 600,00 |
+| Funcionários enquadrados na tabela de nível médio | R$ 270,00 | 420,00 | R$ 540,00 |
+| Ocupantes de Cargo em Comissão | R$ 300,00 | 480,00 | R$ 600,00 |
+| Ocupantes de função gratificada | R$ 300,00 | 480,00 | R$ 600,00 |
 
 TABELA II - DOS VALORES DO AUXÍLIO EMBARQUE-DESEMBARQUE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocados</p></td>      <td rowspan="1" colspan="1"><p>R$ 60,00</p></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/Função | Valor |
+| --- | --- |
+| Convocados | R$ 60,00 |
 
 TABELA III - DOS VALORES DO AUXÍLIO REPRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados.</p></td>      <td rowspan="1" colspan="1"><p>R$ 200,00</p></td>     </tr>    </tbody>   </table>
+| Cargo/Função | Valor |
+| --- | --- |
+| Conselheiros, convidados e representantes autorizados. | R$ 200,00 |
 
 TABELA IV - DOS VALORES DA VERBA DE REPRESENTAÇÃO EM AMBIENTE VIRTUAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados.</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,00</p></td>     </tr>    </tbody>   </table>
+| Cargo/Função | Valor |
+| --- | --- |
+| Conselheiros, convidados e representantes autorizados. | R$ 100,00 |
 
 TABELA V - DOS VALORES DE GRATIFICAÇÃO POR PRESENÇA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação por Presença - Reunião Plenária e Diretoria com participação Presencial</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação por Presença - Reunião das Câmaras com participação Presencial</p></td>      <td rowspan="1" colspan="1"><p>R$ 200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação por Presença - Reunião Plenária e Diretoria com participação Virtual.</p></td>      <td rowspan="1" colspan="1"><p>R$ 200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação por Presença - Reunião Câmaras com participação On-line</p></td>      <td rowspan="1" colspan="1"><p>R$ 150,00</p></td>     </tr>    </tbody>   </table>
+| Forma | Valor |
+| --- | --- |
+| Gratificação por Presença - Reunião Plenária e Diretoria com participação Presencial | R$ 300,00 |
+| Gratificação por Presença - Reunião das Câmaras com participação Presencial | R$ 200,00 |
+| Gratificação por Presença - Reunião Plenária e Diretoria com participação Virtual. | R$ 200,00 |
+| Gratificação por Presença - Reunião Câmaras com participação On-line | R$ 150,00 |

@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ZANTHUS COMERCIO E SERVIÇOS LTDA</p> </td> <td> <p> </p> <p>50.245.869/0001-74</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1122016R1, nome: Zeus Frente de Loja, versão: 1.12W, código MD5:</p> <p>994E055E960902ADB2AFFA5C0E84D693 *W_PAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ZANTHUS COMERCIO E SERVIÇOS LTDA | 50.245.869/0001-74 | Laudo de Análise Funcional PAF-ECF número: POL1122016R1, nome: Zeus Frente de Loja, versão: 1.12W, código MD5:<br>994E055E960902ADB2AFFA5C0E84D693 \*W\_PAF |
 
 2\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ACRAS TECNOLOGIA DA INFORMAÇÃO LTDA - ME</p> </td> <td> <p> </p> <p>07.504.505/0001- 32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0102016, nome:</p> <p>FOCUS LOJAS, versão: 6, código MD5:</p> <p>1213ea29ded3d07a2ab5efe82b7b3a60</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ACRAS TECNOLOGIA DA INFORMAÇÃO LTDA - ME | 07.504.505/0001- 32 | Laudo de Análise Funcional PAF-ECF número: TEC0102016, nome:<br>FOCUS LOJAS, versão: 6, código MD5:<br>1213ea29ded3d07a2ab5efe82b7b3a60 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

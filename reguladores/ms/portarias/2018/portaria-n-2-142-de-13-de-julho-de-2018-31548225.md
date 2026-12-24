@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo Neonatal -UTIN Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 18.907</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2098369</p></td><td><p>Hospital Santo Antônio - Fundação Taiobeiras - Taiobeiras/MG</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.10 UTIN</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS: 18.907 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2098369 | Hospital Santo Antônio - Fundação Taiobeiras - Taiobeiras/MG |  |
+| Leito: 26.10 UTIN |  | 08 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 44.393</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2098369</p></td><td><p>Hospital Santo Antônio - Fundação Taiobeiras - Taiobeiras/MG</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS: 44.393 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2098369 | Hospital Santo Antônio - Fundação Taiobeiras - Taiobeiras/MG |  |
+| Leito: 28.02 UCINCo |  | 02 |
 
 **Art. 3º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

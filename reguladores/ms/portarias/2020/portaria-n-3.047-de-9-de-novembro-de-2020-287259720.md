@@ -39,4 +39,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO DE CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>355370</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>TAQUARITINGA</p></td>      <td rowspan="1" colspan="1"><p>7429568</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO III</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.404/GM/MS, DE 3 DE JULHO DE 2014</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | OPÇÃO DE CUSTEIO | GESTÃO | PORTARIA DE HABILITAÇÃO | VALOR DO REPASSE A SER SUSPENSO (ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 355370 | SP | TAQUARITINGA | 7429568 | OPÇÃO III | MUNICIPAL | PORTARIA Nº 1.404/GM/MS, DE 3 DE JULHO DE 2014 | 1.200.000,00 |

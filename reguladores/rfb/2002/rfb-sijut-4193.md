@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4193/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4193/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4193"
-sha256_texto: "588218437bc413d1e489c652cc43fb329949ab6301e1b3089c33f853ace542f1"
+sha256_texto: "01d3c88baf1443d94c32c2dc3f3cd24a1acf3f8d5b46b33a239cf08f59f8b4d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 26, de 27 de maio de 2002
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: H1STAREX SV Versão: SV Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: H1STAREX SV<br>    Versão: SV<br>     Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.607cm³<br>    Marca: Hyundai<br>    Fabricante: Hyundai Motor Company - Coréia do Sul<br>    Ano/modelo: 2002</p>     </td>    </tr>  </tbody></table>
+Nome do veículo: H1STAREX SV
+
+Versão: SV
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2002

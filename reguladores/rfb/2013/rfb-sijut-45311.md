@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45311/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45311/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45311"
-sha256_texto: "cf9bafc9e8cc9ddf958bc56fc201787d0390d488188074b425c37df7efe3165a"
+sha256_texto: "4ecae37bc72fcb93ac658ad741b41bd698da4451224492126359d0768f823279"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CON nº 44, de 27 de agosto de 2013
@@ -43,4 +43,18 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.405.106/0001-38 </p>    </td>   </tr>   <tr>    <td>    <p>01.991.095/0001-15 </p>    </td>   </tr>   <tr>    <td>    <p>03.052,281/0001-14 </p>    </td>   </tr>   <tr>    <td>    <p>17.178.336/0001-41 </p>    </td>   </tr>   <tr>    <td>    <p>17.264.706/0001-63 </p>    </td>   </tr>   <tr>    <td>    <p>18.044.438/0001-37 </p>    </td>   </tr>   <tr>    <td>    <p>22.613.335/0001-18 </p>    </td>   </tr>   <tr>    <td>    <p>23.237.274/0001-02 </p>    </td>   </tr>  </table>
+01.405.106/0001-38
+
+01.991.095/0001-15
+
+03.052,281/0001-14
+
+17.178.336/0001-41
+
+17.264.706/0001-63
+
+18.044.438/0001-37
+
+22.613.335/0001-18
+
+23.237.274/0001-02

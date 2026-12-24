@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56622/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56622"
-sha256_texto: "43fbece52df682824cbc94159d70b37c95a07a821684b5397eb2011a6881a718"
+sha256_texto: "fabb1fe0e5ea0722ed29f951ac35fc8826abdadefe8e62ca14c3e5dcfd4d5df4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 118, de 24 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 21/01/1998, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>CONTRIBUINTE</p>  				</td>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>RESTAURANTE  					E LANCHONETE SALES LTDA</p>  				</td>  				<td>  					<p>02.361.474/0001-94</p>  				</td>  				<td>  					<p>19985.721866/2014-53</p>  				</td>  			</tr>  		</table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| RESTAURANTE E LANCHONETE SALES LTDA | 02.361.474/0001-94 | 19985.721866/2014-53 |
 
 ARTHUR CEZAR ROCHA CAZELLA

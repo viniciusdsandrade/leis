@@ -35,7 +35,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 2º da Portaria SAES/MS nº 108, de 31 de janeiro de 2023, publicada no Diário Oficial da União nº 30, de 10 de fevereiro de 2023, seção 1, página 134, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 23 CE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcos Aurélio Pessoa Barros, cirurgião geral e cancerologista cirúrgico, CRM 5882 - CE;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 23 CE 05
+
+I - responsável técnico: Marcos Aurélio Pessoa Barros, cirurgião geral e cancerologista cirúrgico, CRM 5882 - CE;
 
 **Parágrafo único.** Gustavo Rêgo Coêlho, cirurgião geral, CRM 8269 - CE passa a atuar como membro da referida equipe de transplante.
 

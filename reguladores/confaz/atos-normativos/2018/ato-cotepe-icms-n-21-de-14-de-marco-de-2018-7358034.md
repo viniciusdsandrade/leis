@@ -21,7 +21,9 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º** Fica acrescido o item 142 ao Anexo Único do Ato Cotepe ICMS nº 13, de 13 de março de 2013, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>142</p></td><td><p>R &amp; B SERVIÇOS DE TELECOMUNICAÇÃO LTDA</p></td><td><p>19.151.627/0001-71</p></td><td><p>MACAPÁ_AP</p></td><td><p>AP</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 142 | R &amp; B SERVIÇOS DE TELECOMUNICAÇÃO LTDA | 19.151.627/0001-71 | MACAPÁ\_AP | AP |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -61,4 +61,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PE</p></td><td><p>CARUARU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11371082000118007</p></td><td><p>27230003</p></td><td><p>81.000,00</p></td><td><p>81.000,00</p></td><td><p>10301201520YL0026</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>81.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | CARUARU | FUNDO MUNICIPAL DE SAUDE | 11371082000118007 | 27230003 | 81.000,00 | 81.000,00 | 10301201520YL0026 |
+| TOTAL | 1 PROPOSTAS |  | 81.000,00 |  |  |  |  |

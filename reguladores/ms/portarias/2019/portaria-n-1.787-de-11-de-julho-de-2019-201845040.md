@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>290000</p></td><td><p>BA</p></td><td><p>ITABUNA</p></td><td><p>HOSPITAL MANOEL NOVAES</p></td><td><p>2525569</p></td><td><p>ESTADUAL</p></td><td><p>17.547</p></td><td><p>26.03 - UTI II PEDIÁTRICA</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>07</p></td><td><p>1.839.600,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 290000 | BA | ITABUNA | HOSPITAL MANOEL NOVAES | 2525569 | ESTADUAL | 17.547 | 26.03 - UTI II PEDIÁTRICA | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 07 | 1.839.600,00 |

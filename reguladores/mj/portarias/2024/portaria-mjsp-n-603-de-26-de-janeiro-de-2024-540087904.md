@@ -37,4 +37,33 @@ DISTRIBUIÇÃO POR ENTE FEDERADO
 
 Tabela de percentuais e valores estimados dos recursos do FNSP a serem rateados por unidade da federação, na modalidade fundo a fundo, no exercício 2024:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Percentuais de rateio do FNSP</p></td>      <td rowspan="1" colspan="1"><p>Valor estimado (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>4,2239</p></td>      <td rowspan="1" colspan="1"><p>45.789.145,2800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>3,9387</p></td>      <td rowspan="1" colspan="1"><p>42.697.437,7300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>3,9174</p></td>      <td rowspan="1" colspan="1"><p>42.466.535,3100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>3,9117</p></td>      <td rowspan="1" colspan="1"><p>42.404.744,5000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>3,9080</p></td>      <td rowspan="1" colspan="1"><p>42.364.634,7000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>3,8931</p></td>      <td rowspan="1" colspan="1"><p>42.203.111,3800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>3,8811</p></td>      <td rowspan="1" colspan="1"><p>42.073.025,5100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>3,8626</p></td>      <td rowspan="1" colspan="1"><p>41.872.476,4300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>3,8423</p></td>      <td rowspan="1" colspan="1"><p>41.652.414,5000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>3,8299</p></td>      <td rowspan="1" colspan="1"><p>41.517.992,4200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>3,8285</p></td>      <td rowspan="1" colspan="1"><p>41.502.815,7500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>3,8241</p></td>      <td rowspan="1" colspan="1"><p>41.455.117,5800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>3,8237</p></td>      <td rowspan="1" colspan="1"><p>41.450.781,3800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>3,8150</p></td>      <td rowspan="1" colspan="1"><p>41.356.469,1300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>3,5000</p></td>      <td rowspan="1" colspan="1"><p>37.941.714,8000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>100,0000</p></td>      <td rowspan="1" colspan="1"><p>1.084.048.994,0000</p></td>     </tr>    </tbody>   </table>
+| UF | Percentuais de rateio do FNSP | Valor estimado (R$) |
+| --- | --- | --- |
+| São Paulo | 4,2239 | 45.789.145,2800 |
+| Minas Gerais | 3,9387 | 42.697.437,7300 |
+| Bahia | 3,9174 | 42.466.535,3100 |
+| Pará | 3,9117 | 42.404.744,5000 |
+| Rio de Janeiro | 3,9080 | 42.364.634,7000 |
+| Rio Grande do Sul | 3,8931 | 42.203.111,3800 |
+| Paraná | 3,8811 | 42.073.025,5100 |
+| Amazonas | 3,8626 | 41.872.476,4300 |
+| Acre | 3,8423 | 41.652.414,5000 |
+| Pernambuco | 3,8299 | 41.517.992,4200 |
+| Maranhão | 3,8285 | 41.502.815,7500 |
+| Rondônia | 3,8241 | 41.455.117,5800 |
+| Ceará | 3,8237 | 41.450.781,3800 |
+| Mato Grosso | 3,8150 | 41.356.469,1300 |
+| Amapá | 3,5000 | 37.941.714,8000 |
+| Santa Catarina | 3,5000 | 37.941.714,8000 |
+| Roraima | 3,5000 | 37.941.714,8000 |
+| Mato Grosso do Sul | 3,5000 | 37.941.714,8000 |
+| Espírito Santo | 3,5000 | 37.941.714,8000 |
+| Goiás | 3,5000 | 37.941.714,8000 |
+| Alagoas | 3,5000 | 37.941.714,8000 |
+| Paraíba | 3,5000 | 37.941.714,8000 |
+| Sergipe | 3,5000 | 37.941.714,8000 |
+| Piauí | 3,5000 | 37.941.714,8000 |
+| Rio Grande do Norte | 3,5000 | 37.941.714,8000 |
+| Distrito Federal | 3,5000 | 37.941.714,8000 |
+| Tocantins | 3,5000 | 37.941.714,8000 |
+| TOTAL | 100,0000 | 1.084.048.994,0000 |

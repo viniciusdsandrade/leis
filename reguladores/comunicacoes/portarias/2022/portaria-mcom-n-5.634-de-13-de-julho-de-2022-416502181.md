@@ -31,4 +31,8 @@ Maximiliano Salvadori Martinhão
 
 ## ANEXO I — RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CABECEIRA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>46 (quarenta e seis)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R13945</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>DOM BOSCO</p></td>      <td rowspan="1" colspan="1"><p>46 (quarenta e seis)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R13959</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>PARACATU</p></td>      <td rowspan="1" colspan="1"><p>51 (cinquenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R13975</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MG | CABECEIRA GRANDE | 46 (quarenta e seis) | Primário | SEQ-R13945 |
+| MG | DOM BOSCO | 46 (quarenta e seis) | Primário | SEQ-R13959 |
+| MG | PARACATU | 51 (cinquenta e um) | Primário | SEQ-R13975 |

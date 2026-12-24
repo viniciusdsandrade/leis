@@ -23,7 +23,11 @@ Altera o Anexo III da Resolução no 125, de 15 de dezembro de 2016.
 
 **Art. 1º** Fica alterada no anexo III da Resoluções no125, de 2016 a descrição do Ex-Tarifário 002 do código 8529.90.20 da Nomenclatura Comum do Mercosul, conforme discriminado no quadro abaixo:
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>DESCRIÇÃO</strong></p></td><td><p><strong>TEC (%)</strong></p></td></tr><tr><td><p>8529.90.20</p></td><td><p>De aparelhos das posições 85.27 ou 85.28</p></td><td><p>12 BIT</p></td></tr><tr><td></td><td><p>Ex 002 - Tela de visualização de cristal líquido (LCD) utilizada como insumo na industrialização de módulos LCD - ("Painel LCD open cell - célula), composta por um painel de cristal líquido do tipo TFT (Thin Film Transistor) e um conjunto de circuitos eletrônicos denominados</p></td><td><p>0</p></td></tr><tr><td></td><td><p>de drivers source e gate, embutidos no painel ou integrado ao mesmo por cabos e conectores, responsáveis pela ativação das linhas e colunas de transistores do painel.</p></td><td></td></tr></table>
+| **NCM** | **DESCRIÇÃO** | **TEC (%)** |
+| --- | --- | --- |
+| 8529.90.20 | De aparelhos das posições 85.27 ou 85.28 | 12 BIT |
+|  | Ex 002 - Tela de visualização de cristal líquido (LCD) utilizada como insumo na industrialização de módulos LCD - ("Painel LCD open cell - célula), composta por um painel de cristal líquido do tipo TFT (Thin Film Transistor) e um conjunto de circuitos eletrônicos denominados | 0 |
+|  | de drivers source e gate, embutidos no painel ou integrado ao mesmo por cabos e conectores, responsáveis pela ativação das linhas e colunas de transistores do painel. |  |
 
 **Art. 2º** No Anexo III da Resolução CAMEX nº 125, de 2016, a alíquota correspondente ao código 8529.90.20, da Nomenclatura Comum do Mercosul, permanece assinalada com o sinal gráfico "§".
 

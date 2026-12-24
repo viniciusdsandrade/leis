@@ -33,4 +33,10 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p><p></p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td><p></p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>30.000.000</p></td><td><p>30.000.000</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>150.000.000</p></td><td><p>150.000.000</p><p></p></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>180.000.000</p></td><td><p>180.000.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 26000 | Ministério da Educação | 0 | 0 | 0 | 30.000.000 | 30.000.000 |
+| 36000 | Ministério da Saúde | 0 | 0 | 0 | 150.000.000 | 150.000.000 |
+|  | **TOTAL** | 0 | 0 | 0 | 180.000.000 | 180.000.000 |

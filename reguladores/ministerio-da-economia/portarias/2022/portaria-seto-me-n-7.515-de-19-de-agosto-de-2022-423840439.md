@@ -31,7 +31,14 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 REDUÇÃO NO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>10.800</p></td>      <td rowspan="1" colspan="1"><p>10.800</p></td>      <td rowspan="1" colspan="1"><p>10.800</p></td>      <td rowspan="1" colspan="1"><p>10.800</p></td>      <td rowspan="1" colspan="1"><p>10.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.800</p></td>      <td rowspan="1" colspan="1"><p>13.800</p></td>      <td rowspan="1" colspan="1"><p>13.800</p></td>      <td rowspan="1" colspan="1"><p>13.800</p></td>      <td rowspan="1" colspan="1"><p>13.800</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>10.800</td><td>10.800</td><td>10.800</td><td>10.800</td><td>10.800</td></tr>
+<tr><td>41000 Ministério das Comunicações</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td></tr>
+<tr><td>Total</td><td>13.800</td><td>13.800</td><td>13.800</td><td>13.800</td><td>13.800</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +48,17 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>13.800</p></td>      <td rowspan="1" colspan="1"><p>18.800</p></td>      <td rowspan="1" colspan="1"><p>18.800</p></td>      <td rowspan="1" colspan="1"><p>18.800</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>225.000</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>      <td rowspan="1" colspan="1"><p>375.000</p></td>      <td rowspan="1" colspan="1"><p>450.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>61.285</p></td>      <td rowspan="1" colspan="1"><p>61.285</p></td>      <td rowspan="1" colspan="1"><p>61.285</p></td>      <td rowspan="1" colspan="1"><p>51.285</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>540.000</p></td>      <td rowspan="1" colspan="1"><p>540.000</p></td>      <td rowspan="1" colspan="1"><p>540.000</p></td>      <td rowspan="1" colspan="1"><p>540.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>753.800</p></td>      <td rowspan="1" colspan="1"><p>885.085</p></td>      <td rowspan="1" colspan="1"><p>960.085</p></td>      <td rowspan="1" colspan="1"><p>1.035.085</p></td>      <td rowspan="1" colspan="1"><p>544.285</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>20000 Presidência da República</td><td>13.800</td><td>18.800</td><td>18.800</td><td>18.800</td><td>3.000</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>120.000</td><td>225.000</td><td>300.000</td><td>375.000</td><td>450.000</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>40.000</td><td>61.285</td><td>61.285</td><td>61.285</td><td>51.285</td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>40.000</td><td>40.000</td><td>40.000</td><td>40.000</td><td>40.000</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>540.000</td><td>540.000</td><td>540.000</td><td>540.000</td><td>-</td></tr>
+<tr><td>Total</td><td>753.800</td><td>885.085</td><td>960.085</td><td>1.035.085</td><td>544.285</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +68,12 @@ ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 REDUÇÃO NO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>85.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>155.000</p></td>      <td rowspan="1" colspan="1"><p>190.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>50.000</td><td>85.000</td><td>120.000</td><td>155.000</td><td>190.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,7 +83,12 @@ REDUÇÃO NO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 ACRÉSCIMO AO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>40.000</td><td>60.000</td><td>40.000</td><td>20.000</td><td>-</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -71,7 +98,12 @@ ACRÉSCIMO AO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALO
 
 REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>40.000</td><td>40.000</td><td>40.000</td><td>40.000</td><td>40.000</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -81,7 +113,12 @@ REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 REDUÇÃO NO ANEXO V DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>      <td rowspan="1" colspan="1"><p>140.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>220.000</p></td>      <td rowspan="1" colspan="1"><p>260.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>70.000</td><td>140.000</td><td>180.000</td><td>220.000</td><td>260.000</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -91,7 +128,12 @@ REDUÇÃO NO ANEXO V DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES
 
 REDUÇÃO NO ANEXO VI DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - RECURSOS ORIUNDOS DE LEIS OU ACORDOS ANTICORRUPÇÃO (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>12.637</p></td>      <td rowspan="1" colspan="1"><p>17.966</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>81000 Ministério da Mulher, da Família e dos Direitos Humanos</td><td>12.637</td><td>17.966</td><td>20.000</td><td>20.000</td><td>20.000</td></tr>
+</table>
 
 1\. Fontes: 21 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -99,7 +141,12 @@ REDUÇÃO NO ANEXO VI DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 ACRÉSCIMO AO ANEXO VI-A DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - DESPESAS NÃO SUJEITAS AO TETO DE GASTOS (EC 95/2016)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>23.912.137</p></td>      <td rowspan="1" colspan="1"><p>23.912.137</p></td>      <td rowspan="1" colspan="1"><p>23.912.137</p></td>      <td rowspan="1" colspan="1"><p>23.912.137</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>25000 Ministério da Economia</td><td>23.912.137</td><td>23.912.137</td><td>23.912.137</td><td>23.912.137</td><td>-</td></tr>
+</table>
 
 (\*) Nos termos do § 5º do art. 107-A do ADCT da Constituição Federal
 
@@ -113,7 +160,15 @@ ACRÉSCIMO AO ANEXO VI-A DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VAL
 
 ACRÉSCIMO AO ANEXO VIII DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>274</p></td>      <td rowspan="1" colspan="1"><p>274</p></td>      <td rowspan="1" colspan="1"><p>274</p></td>      <td rowspan="1" colspan="1"><p>274</p></td>      <td rowspan="1" colspan="1"><p>274</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>12.637</p></td>      <td rowspan="1" colspan="1"><p>17.966</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.711</p></td>      <td rowspan="1" colspan="1"><p>19.040</p></td>      <td rowspan="1" colspan="1"><p>21.074</p></td>      <td rowspan="1" colspan="1"><p>21.074</p></td>      <td rowspan="1" colspan="1"><p>21.074</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>274</td><td>274</td><td>274</td><td>274</td><td>274</td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>800</td><td>800</td><td>800</td><td>800</td><td>800</td></tr>
+<tr><td>81000 Ministério da Mulher, da Família e dos Direitos Humanos</td><td>12.637</td><td>17.966</td><td>20.000</td><td>20.000</td><td>20.000</td></tr>
+<tr><td>Total</td><td>13.711</td><td>19.040</td><td>21.074</td><td>21.074</td><td>21.074</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -121,7 +176,12 @@ ACRÉSCIMO AO ANEXO VIII DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VAL
 
 REDUÇÃO NO ANEXO IX DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>6.519</p></td>      <td rowspan="1" colspan="1"><p>10.279</p></td>      <td rowspan="1" colspan="1"><p>14.039</p></td>      <td rowspan="1" colspan="1"><p>17.799</p></td>      <td rowspan="1" colspan="1"><p>21.559</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>6.519</td><td>10.279</td><td>14.039</td><td>17.799</td><td>21.559</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -129,7 +189,12 @@ REDUÇÃO NO ANEXO IX DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 ACRÉSCIMO AO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>10.000</td><td>10.000</td><td>10.000</td><td>10.000</td><td>10.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -137,6 +202,11 @@ ACRÉSCIMO AO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 REDUÇÃO NO ANEXO XI DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>18.000</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>6.000</td><td>12.000</td><td>18.000</td><td>24.000</td><td>30.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

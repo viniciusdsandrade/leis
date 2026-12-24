@@ -23,7 +23,18 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Ficam canceladas as habilitações provisórias, relacionadas a seguir:
 
-<table><tr></tr><tr><td><p>EMPRESA</p></td><td><p>CNPJ</p></td><td><p>PORTARIA Nº</p></td><td><p>D.O.U</p></td></tr><tr><td><p>Advansat Indústria e Comércio de Produtos Eletrônicos Ltda.</p></td><td><p>06.154.366/0003-63</p></td><td><p>04</p></td><td><p>10/01/2018</p></td></tr><tr><td><p>Microvip Indústria e Comércio Eletro Eletrônicos Ltda - EPP</p></td><td><p>02.661.035/0001-05</p></td><td><p>08</p></td><td><p>06/02/2018</p></td></tr><tr><td><p>Kidasen Indústria e Comércio de Antenas Ltda.</p></td><td><p>84.978.485/0001-82</p></td><td><p>21</p></td><td><p>02/03/2017</p></td></tr><tr><td><p>Proqualit Telecom Ltda.</p></td><td><p>68.389.097/0003-71</p></td><td><p>38</p></td><td><p>17/04/2017</p></td></tr><tr><td><p>Insetec do Brasil Comércio de Equipamentos de Segurança Ltda.</p></td><td><p>00.358.835/0001-18</p></td><td><p>39</p></td><td><p>17/04/2017</p></td></tr><tr><td><p>Sanmina-SCI do Brasil Integration Ltda.</p></td><td><p>01.498.525/0001-61</p></td><td><p>75</p></td><td><p>30/08/2017</p></td></tr><tr><td><p>Giga Industria e Comércio de Produtos Mecânicos e Eletrônicos Ltda.</p></td><td><p>08.178.370/0001-25</p></td><td><p>86</p></td><td><p>09/10/2017</p></td></tr><tr><td><p>JMTR Tecnologia Ltda. - ME</p></td><td><p>21.718.627/0001-52</p></td><td><p>91</p></td><td><p>23/10/2017</p></td></tr><tr><td><p>Nery Engenharia Comércio e Representações Ltda. - EPP</p></td><td><p>86.385.150/0001-86</p></td><td><p>105</p></td><td><p>15/12/2017</p></td></tr><tr><td><p>Advansat Indústria e Comércio de Produtos Eletrônicos Ltda.</p></td><td><p>06.154.366/0003-63</p></td><td><p>108</p></td><td><p>15/12/2017</p></td></tr></table>
+| EMPRESA | CNPJ | PORTARIA Nº | D.O.U |
+| --- | --- | --- | --- |
+| Advansat Indústria e Comércio de Produtos Eletrônicos Ltda. | 06.154.366/0003-63 | 04 | 10/01/2018 |
+| Microvip Indústria e Comércio Eletro Eletrônicos Ltda - EPP | 02.661.035/0001-05 | 08 | 06/02/2018 |
+| Kidasen Indústria e Comércio de Antenas Ltda. | 84.978.485/0001-82 | 21 | 02/03/2017 |
+| Proqualit Telecom Ltda. | 68.389.097/0003-71 | 38 | 17/04/2017 |
+| Insetec do Brasil Comércio de Equipamentos de Segurança Ltda. | 00.358.835/0001-18 | 39 | 17/04/2017 |
+| Sanmina-SCI do Brasil Integration Ltda. | 01.498.525/0001-61 | 75 | 30/08/2017 |
+| Giga Industria e Comércio de Produtos Mecânicos e Eletrônicos Ltda. | 08.178.370/0001-25 | 86 | 09/10/2017 |
+| JMTR Tecnologia Ltda. - ME | 21.718.627/0001-52 | 91 | 23/10/2017 |
+| Nery Engenharia Comércio e Representações Ltda. - EPP | 86.385.150/0001-86 | 105 | 15/12/2017 |
+| Advansat Indústria e Comércio de Produtos Eletrônicos Ltda. | 06.154.366/0003-63 | 108 | 15/12/2017 |
 
 **Art. 2º** Ficam revogadas:
 

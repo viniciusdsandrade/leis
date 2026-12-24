@@ -23,7 +23,11 @@ A PROCURADORA REGIONAL DA FAZENDA NACIONAL NA 2ª REGIÃO, no uso das atribuiç�
 
 **Art. 1º** Anular as Certidões Conjuntas de Regularidade Fiscal em favor de José Carlos Magalhães da Silva, CPF \*\*\*.822.317-\*\*, expedidas sob os códigos de controle constantes na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Controle</p></td>      <td rowspan="1" colspan="1"><p>Data de Emissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6C60.7132.6FD5.E037</p></td>      <td rowspan="1" colspan="1"><p>27/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28AD.FCCA.AE4B.FB8A</p></td>      <td rowspan="1" colspan="1"><p>27/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1AD6.368E.01F9.BCF9</p></td>      <td rowspan="1" colspan="1"><p>28/11/2023</p></td>     </tr>    </tbody>   </table>
+| Código de Controle | Data de Emissão |
+| --- | --- |
+| 6C60.7132.6FD5.E037 | 27/12/2023 |
+| 28AD.FCCA.AE4B.FB8A | 27/12/2023 |
+| 1AD6.368E.01F9.BCF9 | 28/11/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

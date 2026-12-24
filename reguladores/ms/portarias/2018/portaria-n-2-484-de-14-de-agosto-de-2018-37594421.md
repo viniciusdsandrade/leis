@@ -33,7 +33,9 @@ Considerando o monitoramento realizado pela Coordenação-Geral de Saúde da Pes
 
 **Art. 1º** Fica suspensa a transferência de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado do Mato Grosso, destinado ao custeio da Oficina Ortopédica Fica descrita a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Estabelecimento</p></td><td><p>Código de incentivo</p></td><td><p>Tipo</p></td><td><p>Portaria de habilitação</p></td><td><p>Portaria de Incentivo Financeiro</p></td><td><p>Tipo de Gestão</p></td><td><p>Valor Mensal</p><p>(R$)</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>MT</p></td><td><p>Cuiabá</p></td><td><p>510340</p></td><td><p>2393417</p></td><td><p>04.441.389/0001-61</p></td><td><p>Centro de reabilitação Dom Aquino Corrêa - CRIDAC</p></td><td><p>82.34</p></td><td><p>Oficina Ortopédica Fixa</p></td><td><p>Portaria SAS 563 de 21/05/2013</p></td><td><p>Portaria GM 1107 de 05/06/2013</p></td><td><p>Estadual</p></td><td><p>54.000,00</p></td><td><p>648.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | CNPJ | Estabelecimento | Código de incentivo | Tipo | Portaria de habilitação | Portaria de Incentivo Financeiro | Tipo de Gestão | Valor Mensal<br>(R$) | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | Cuiabá | 510340 | 2393417 | 04.441.389/0001-61 | Centro de reabilitação Dom Aquino Corrêa - CRIDAC | 82.34 | Oficina Ortopédica Fixa | Portaria SAS 563 de 21/05/2013 | Portaria GM 1107 de 05/06/2013 | Estadual | 54.000,00 | 648.000,00 |
 
 **Parágrafo único.** A suspensão se refere ao estabelecimento de saúde que apresentou irregularidade na prestação do serviço de reabilitação, constatada no monitoramento realizado pela Coordenação-Geral de Saúde da Pessoa com Deficiência - CGSPCD/DAPES/SAS/MS.
 

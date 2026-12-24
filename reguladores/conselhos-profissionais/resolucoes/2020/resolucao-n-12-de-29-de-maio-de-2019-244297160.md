@@ -129,7 +129,14 @@ Diretora Secretária do Conselho
 
 A) DIÁRIAS (valores em Reais)
 
-<table><tr></tr><tr><td></td><td><p>Presidentes</p><p>Diretores</p><p>Conselheiros</p><p>(em R$)</p></td><td><p>Funções de</p><p>Nível Superior</p><p>(em R$)</p></td><td><p>Funções de</p><p>Nível Médio</p><p>(em R$)</p></td><td><p>Funções de</p><p>Nível Fundamental</p><p>(em R$)</p></td></tr><tr><td><p>COM PERNOITE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ESTADO SEDE DO CONSELHO</p><p>(outro município)</p></td><td><p>400,00</p></td><td><p>344,00</p></td><td><p>280,00</p></td><td><p>183,29</p></td></tr><tr><td><p>OUTRAS UNIDADES FEDERATIVAS</p><p>(outro estado)</p></td><td><p>580,00</p></td><td><p>430,00</p></td><td><p>370,00</p></td><td><p>238,17</p></td></tr><tr><td><p>SEM PERNOITE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ESTADO SEDE DO CONSELHO</p><p>(outro município)</p></td><td><p>350,00</p></td><td><p>250,00</p></td><td><p>180,00</p></td><td><p>132,37</p></td></tr><tr><td><p>OUTRAS UNIDADES FEDERATIVAS</p><p>(outro estado)</p></td><td><p>430,00</p></td><td><p>355,00</p></td><td><p>300,00</p></td><td><p>172,09</p></td></tr></table>
+|  | Presidentes<br>Diretores<br>Conselheiros<br>(em R$) | Funções de<br>Nível Superior<br>(em R$) | Funções de<br>Nível Médio<br>(em R$) | Funções de<br>Nível Fundamental<br>(em R$) |
+| --- | --- | --- | --- | --- |
+| COM PERNOITE |  |  |  |  |
+| ESTADO SEDE DO CONSELHO<br>(outro município) | 400,00 | 344,00 | 280,00 | 183,29 |
+| OUTRAS UNIDADES FEDERATIVAS<br>(outro estado) | 580,00 | 430,00 | 370,00 | 238,17 |
+| SEM PERNOITE |  |  |  |  |
+| ESTADO SEDE DO CONSELHO<br>(outro município) | 350,00 | 250,00 | 180,00 | 132,37 |
+| OUTRAS UNIDADES FEDERATIVAS<br>(outro estado) | 430,00 | 355,00 | 300,00 | 172,09 |
 
 B) AUXÍLIO REPRESENTAÇÃO (valores em Reais)
 

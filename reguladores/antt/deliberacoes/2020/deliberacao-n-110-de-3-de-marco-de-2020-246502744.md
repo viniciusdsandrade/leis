@@ -31,4 +31,20 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td><td><p>Processo</p></td></tr><tr><td><p>AÇÃO E SOLUÇÃO VIAGENS E TURISMO LTDA</p></td><td><p>33.2421</p></td><td><p>13.069.668/0001-37</p></td><td><p>50500.012585/2020-08</p></td></tr><tr><td><p>BSB TURISMO E VIAGENS LTDA - ME</p></td><td><p>53.1156</p></td><td><p>37.073.905/0001-00</p></td><td><p>50500.012578/2020-06</p></td></tr><tr><td><p>EL SHADAI TOUR EIRELI</p></td><td><p>31.1372</p></td><td><p>25.528.474/0001-31</p></td><td><p>50500.012576/2020-17</p></td></tr><tr><td><p>GENIVAL AGÊNCIA DE TURISMO E TRANSPORTE DE CAXIAS LTDA</p></td><td><p>33.1128</p></td><td><p>10.698.493/0001-39</p></td><td><p>50500.012574/2020-10</p></td></tr><tr><td><p>IMPACTUR VIAGENS E TURISMO LTDA</p></td><td><p>43.8783</p></td><td><p>72.083.769/0001-21</p></td><td><p>50500.012581/2020-11</p></td></tr><tr><td><p>L. C. SUL TURISMO LTDA - ME</p></td><td><p>43.1111</p></td><td><p>24.138.226/0001-11</p></td><td><p>50500.012577/2020-53</p></td></tr><tr><td><p>MAURÍCIO JOSÉ CAMPOS &amp; FILHA LTDA - ME</p></td><td><p>31.1153</p></td><td><p>21.937.362/0001-83</p></td><td><p>50500.012582/2020-66</p></td></tr><tr><td><p>NEUSA HIEMER DE FREITAS EIRELI - EPP</p></td><td><p>43.4009</p></td><td><p>01.983.396/0001-05</p></td><td><p>50500.012588/2020-33</p></td></tr><tr><td><p>PAULO AMARAL TRANSPORTES LTDA - EPP</p></td><td><p>42.1467</p></td><td><p>14.034.976/0001-90</p></td><td><p>50500.012586/2020-44</p></td></tr><tr><td><p>RG TURISMO LTDA - ME</p></td><td><p>42.1802</p></td><td><p>22.650.770/0001-12</p></td><td><p>50500.012584/2020-55</p></td></tr><tr><td><p>RIVELINO IRINEU CARVALHO DE ANDRADE EIRELI - ME</p></td><td><p>29.1705</p></td><td><p>02.864.715/0001-18</p></td><td><p>50500.012587/2020-99</p></td></tr><tr><td><p>SG TURISMO EIRELI</p></td><td><p>43.1544</p></td><td><p>22.703.647/0001-12</p></td><td><p>50500.012573/2020-75</p></td></tr><tr><td><p>THATIANE CORREA LUCIANO EIRELI</p></td><td><p>51.8691</p></td><td><p>15.750.522/0001-88</p></td><td><p>50500.012579/2020-42</p></td></tr><tr><td><p>TOP VIAGENS EIRELI - ME</p></td><td><p>31.1210</p></td><td><p>26.288.799/0001-57</p></td><td><p>50500.012583/2020-19</p></td></tr><tr><td><p>TRANSPORTES THOMAZ LTDA</p></td><td><p>41.0812</p></td><td><p>03.523.884/0001-57</p></td><td><p>50500.012575/2020-64</p></td></tr></table>
+| Razão Social | TAF | CNPJ | Processo |
+| --- | --- | --- | --- |
+| AÇÃO E SOLUÇÃO VIAGENS E TURISMO LTDA | 33.2421 | 13.069.668/0001-37 | 50500.012585/2020-08 |
+| BSB TURISMO E VIAGENS LTDA - ME | 53.1156 | 37.073.905/0001-00 | 50500.012578/2020-06 |
+| EL SHADAI TOUR EIRELI | 31.1372 | 25.528.474/0001-31 | 50500.012576/2020-17 |
+| GENIVAL AGÊNCIA DE TURISMO E TRANSPORTE DE CAXIAS LTDA | 33.1128 | 10.698.493/0001-39 | 50500.012574/2020-10 |
+| IMPACTUR VIAGENS E TURISMO LTDA | 43.8783 | 72.083.769/0001-21 | 50500.012581/2020-11 |
+| L. C. SUL TURISMO LTDA - ME | 43.1111 | 24.138.226/0001-11 | 50500.012577/2020-53 |
+| MAURÍCIO JOSÉ CAMPOS &amp; FILHA LTDA - ME | 31.1153 | 21.937.362/0001-83 | 50500.012582/2020-66 |
+| NEUSA HIEMER DE FREITAS EIRELI - EPP | 43.4009 | 01.983.396/0001-05 | 50500.012588/2020-33 |
+| PAULO AMARAL TRANSPORTES LTDA - EPP | 42.1467 | 14.034.976/0001-90 | 50500.012586/2020-44 |
+| RG TURISMO LTDA - ME | 42.1802 | 22.650.770/0001-12 | 50500.012584/2020-55 |
+| RIVELINO IRINEU CARVALHO DE ANDRADE EIRELI - ME | 29.1705 | 02.864.715/0001-18 | 50500.012587/2020-99 |
+| SG TURISMO EIRELI | 43.1544 | 22.703.647/0001-12 | 50500.012573/2020-75 |
+| THATIANE CORREA LUCIANO EIRELI | 51.8691 | 15.750.522/0001-88 | 50500.012579/2020-42 |
+| TOP VIAGENS EIRELI - ME | 31.1210 | 26.288.799/0001-57 | 50500.012583/2020-19 |
+| TRANSPORTES THOMAZ LTDA | 41.0812 | 03.523.884/0001-57 | 50500.012575/2020-64 |

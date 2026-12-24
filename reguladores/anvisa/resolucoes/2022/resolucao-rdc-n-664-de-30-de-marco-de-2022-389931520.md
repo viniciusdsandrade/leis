@@ -333,17 +333,34 @@ ANTONIO BARRA TORRES
 
 Tabela I - Parâmetros Físicos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PARÂMETRO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR MÁXIMO PERMITIDO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cor Aparente</p></td>      <td rowspan="1" colspan="1"><p>15 uH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sólidos dissolvidos totais</p></td>      <td rowspan="1" colspan="1"><p>1000 mg/L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turbidez</p></td>      <td rowspan="1" colspan="1"><p>5 uT</p></td>     </tr>    </tbody>   </table>
+| **PARÂMETRO** | **VALOR MÁXIMO PERMITIDO** |
+| --- | --- |
+| Cor Aparente | 15 uH |
+| Sólidos dissolvidos totais | 1000 mg/L |
+| Turbidez | 5 uT |
 
 Tabela II - Parâmetros Químicos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>PARÂMETRO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Residual da desinfecção *</p></td>      <td rowspan="1" colspan="1"><p>Cloro Residual Livre</p></td>      <td rowspan="1" colspan="1"><p>0,2 mg/L - 2 mg/L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cloro Residual Combinado</p></td>      <td rowspan="1" colspan="1"><p>Mínimo de 2 mg/L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dióxido de Cloro</p></td>      <td rowspan="1" colspan="1"><p>Mínimo de 0,2 mg/L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>pH</p></td>      <td rowspan="1" colspan="1"><p>6,0 - 9,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cloreto</p></td>      <td rowspan="1" colspan="1"><p>250 mg/L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Ferro</p></td>      <td rowspan="1" colspan="1"><p>0,3 mg/L</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>PARÂMETRO</strong></td><td><strong>VALOR</strong></td></tr>
+<tr><td>Residual da desinfecção *</td><td>Cloro Residual Livre</td><td>0,2 mg/L - 2 mg/L</td></tr>
+<tr><td></td><td>Cloro Residual Combinado</td><td>Mínimo de 2 mg/L</td></tr>
+<tr><td></td><td>Dióxido de Cloro</td><td>Mínimo de 0,2 mg/L</td></tr>
+<tr><td colspan="2">pH</td><td>6,0 - 9,5</td></tr>
+<tr><td colspan="2">Cloreto</td><td>250 mg/L</td></tr>
+<tr><td colspan="2">Ferro</td><td>0,3 mg/L</td></tr>
+</table>
 
 \* Valores residuais do desinfetante garantidos em qualquer ponto do sistema de abastecimento, de acordo como agente desinfetante empregado no tratamento.
 
 Tabela III - Parâmetros Microbiológicos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PARÂMETRO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR MÁXIMO PERMITIDO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coliformes Totais</p></td>      <td rowspan="1" colspan="1"><p>Ausência em 100 mL em 95% das amostras examinadas no mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escherichia coli*</p></td>      <td rowspan="1" colspan="1"><p>Ausência em 100 mL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bactérias Heterotróficas</p></td>      <td rowspan="1" colspan="1"><p>500 UFC/mL</p></td>     </tr>    </tbody>   </table>
+| **PARÂMETRO** | **VALOR MÁXIMO PERMITIDO** |
+| --- | --- |
+| Coliformes Totais | Ausência em 100 mL em 95% das amostras examinadas no mês |
+| Escherichia coli\* | Ausência em 100 mL |
+| Bactérias Heterotróficas | 500 UFC/mL |
 
 \* Indicador de contaminação fecal
 

@@ -33,4 +33,13 @@ ANTÔNIO LEITE DOS SANTOS FILHO
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS INFERIORES A DECRETO REVOGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2011</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 07/DG, de 20/04/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2015</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 55/CGCIT/DIREX, de 13/03/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica 24/2016/CGDR/DPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica 3/2016/CGDR/DPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 8/COLEG, de 20/07/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 20, de 21/12/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando - Circular 4196/CRIAM/CGMAB/DPP, de 06/12/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 3894/CGCIT, de 29/11/2018</p></td>     </tr>    </tbody>   </table>
+| Ano | Normativo |
+| --- | --- |
+| 2011 | Instrução de Serviço nº 07/DG, de 20/04/2011 |
+| 2015 | Memorando-Circular 55/CGCIT/DIREX, de 13/03/2015 |
+| 2016 | Nota Técnica 24/2016/CGDR/DPP |
+| 2016 | Nota Técnica 3/2016/CGDR/DPP |
+| 2017 | Instrução de Serviço nº 8/COLEG, de 20/07/2017 |
+| 2018 | Instrução de Serviço nº 20, de 21/12/2018 |
+| 2018 | Memorando - Circular 4196/CRIAM/CGMAB/DPP, de 06/12/2018 |
+| 2018 | Memorando-Circular 3894/CGCIT, de 29/11/2018 |

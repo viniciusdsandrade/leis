@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX Sistemas e Consultoria Ltda</p> </td> <td> <p> 54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0032018, nome: Frente de Caixa, versão: 6.0, código </p> <p>MD-5: </p> <p>8286767deba69a6506d5ea329e333f5b *FrenteCaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX Sistemas e Consultoria Ltda | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PRS0032018, nome: Frente de Caixa, versão: 6.0, código<br>MD-5:<br>8286767deba69a6506d5ea329e333f5b \*FrenteCaixa |
 
 2.Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sinteg Sistemas de Informação Ltda</p> </td> <td> <p>08.716.959/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0042018, nome: Sinteg-ECF, versão: 3.4.05, código </p> <p>MD-5: </p> <p>ea0fdd200d14991c2d7ff63e58b69046</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sinteg Sistemas de Informação Ltda | 08.716.959/0001-30 | Laudo de Análise Funcional de PAF-ECF número: TEC0042018, nome: Sinteg-ECF, versão: 3.4.05, código<br>MD-5:<br>ea0fdd200d14991c2d7ff63e58b69046 |
 
 BRUNO PESSANHA NEGRIS

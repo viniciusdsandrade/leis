@@ -17,13 +17,15 @@ baixado_em: 2026-10-27
 
 PORTARIA Nº 6917, DE 5 DE JULHO DE 2018
 
-<table><tr><td><p>Aprova o quantitativo de pessoal próprio da Empresa Brasileira de Correios e Telégrafos - Correios.</p></td></tr></table>
+Aprova o quantitativo de pessoal próprio da Empresa Brasileira de Correios e Telégrafos - Correios.
 
 O SECRETÁRIO SUBSTITUTO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST considerando o disposto no art. 1º do Decreto nº 3.735, de 24.1.2001, por delegação da Portaria nº 250, de 23.8.2005 e Anexo I, art. 41, inciso VI, letra g, do Decreto nº 9.035, de 20.04.2017, resolve:
 
 **Art. 1º** Fixar o limite máximo do quadro de pessoal próprio da Empresa Brasileira de Correios e Telégrafos - Correios, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Quadro Total</p></td></tr><tr><td><p>107.351</p></td><td><p>649</p></td><td><p>108.000</p></td></tr></table>
+| Quadro Permanente | Anistiados | Quadro Total |
+| --- | --- | --- |
+| 107.351 | 649 | 108.000 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, admitidos por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos e requisitados, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados contratados por prazo determinado e os que estão licenciados por doença, acidente de trabalho ou quaisquer outros motivos de licenças e afastamentos.
 

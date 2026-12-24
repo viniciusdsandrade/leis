@@ -29,8 +29,15 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: FÍSICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Émerson da Silva Miranda</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Victória da Rosa Lopes</p></td>      <td rowspan="1" colspan="1"><p>66,80</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 17 | Émerson da Silva Miranda | 78,00 | 1° |
+| 03 | Victória da Rosa Lopes | 66,80 | 2° |
 
 Área de Estudo/Disciplina: MECÂNICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Leonardo de Oliveira Garcia</p></td>      <td rowspan="1" colspan="1"><p>67,20</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Rafael Stange</p></td>      <td rowspan="1" colspan="1"><p>64,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Ueliton de Mattos Nascimento</p></td>      <td rowspan="1" colspan="1"><p>55,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 15 | Leonardo de Oliveira Garcia | 67,20 | 1° |
+| 10 | Rafael Stange | 64,60 | 2º |
+| 01 | Ueliton de Mattos Nascimento | 55,80 | 3º |

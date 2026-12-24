@@ -21,17 +21,23 @@ O SECRETÁRIO DE RADIODIFUSÃO, no uso de suas atribuições, e observado o disp
 
 **Art. 1º** Tornar sem efeito a consignação do canal digital 23, de José Alfredo/PE, do serviço de Retransmissão de Televisão, em tecnologia digital, ao suprimir do Anexo da Portaria MCom nº 4.115, de 8 de dezembro de 2021, publicada no DOU em 09/12/2021, Edição 231, Seção 1, página 226, a seguinte linha:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Consignada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Consignada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>João Alfredo</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>P</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA PERNAMBUCO DE COMUNICACAO S/A - EPC</p></td>      <td rowspan="1" colspan="1"><p>17.659.736/0001-79</p></td>      <td rowspan="1" colspan="1"><p>1.3</p></td>      <td rowspan="1" colspan="1"><p>4920</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Consignada | CNPJ Consignada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | João Alfredo | 23 | P | EMPRESA PERNAMBUCO DE COMUNICACAO S/A - EPC | 17.659.736/0001-79 | 1.3 | 4920 |
 
 **Art. 2º** Alterar a consignação do canal digital 34, de José Alfredo/PE, do serviço de Retransmissão de Televisão, em tecnologia digital, para o canal digital 23, da forma como se segue:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Consignada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Consignada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>João Alfredo</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>P</p></td>      <td rowspan="1" colspan="1"><p>GLOBO COMUNICACAO E PARTICIPACOES S. A. (GLOBOPAR)</p></td>      <td rowspan="1" colspan="1"><p>27.865.757/0023-00</p></td>      <td rowspan="1" colspan="1"><p>1.3</p></td>      <td rowspan="1" colspan="1"><p>2294</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Consignada | CNPJ Consignada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | João Alfredo | 34 | P | GLOBO COMUNICACAO E PARTICIPACOES S. A. (GLOBOPAR) | 27.865.757/0023-00 | 1.3 | 2294 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Consignada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Consignada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>João Alfredo</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>P</p></td>      <td rowspan="1" colspan="1"><p>GLOBO COMUNICACAO E PARTICIPACOES S. A. (GLOBOPAR)</p></td>      <td rowspan="1" colspan="1"><p>27.865.757/0023-00</p></td>      <td rowspan="1" colspan="1"><p>1.3</p></td>      <td rowspan="1" colspan="1"><p>2294</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Consignada | CNPJ Consignada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | João Alfredo | 23 | P | GLOBO COMUNICACAO E PARTICIPACOES S. A. (GLOBOPAR) | 27.865.757/0023-00 | 1.3 | 2294 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58972/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58972/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58972"
-sha256_texto: "fe52cbfddd7a4a669e73ad3ce2276819c64390e6dfa94652ee4361854d361771"
+sha256_texto: "5f20ea180a33c50b4c6b48b79c26434395aaa39cd5ab5fc193c19aa9366ed19d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 295, de 18 de novembro de 2014
@@ -25,7 +25,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA EM SÃO P
 
 **Art. 1º** Tornar sem efeitos os seguintes Atos Declaratórios Executivos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>nº  			ADE</p>  		</td>  		<td>  			<p>Data  			publicação DOU</p>  		</td>  		<td>  			<p>seção</p>  		</td>  		<td>  			<p>página</p>  		</td>  		<td>  			<p>nº  			processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19</p>  		</td>  		<td>  			<p>26/03/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>62</p>  		</td>  		<td>  			<p>18186.728057/2011-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20</p>  		</td>  		<td>  			<p>26/03/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>62</p>  		</td>  		<td>  			<p>18186.728048/2011-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21</p>  		</td>  		<td>  			<p>26/03/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>62</p>  		</td>  		<td>  			<p>18186.728045/2011-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22</p>  		</td>  		<td>  			<p>26/03/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>62</p>  		</td>  		<td>  			<p>  18186.728046/2011-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23</p>  		</td>  		<td>  			<p>26/03/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>62</p>  		</td>  		<td>  			<p>18186.728041/2011-60</p>  		</td>  	</tr>  </table>
+| nº ADE | Data publicação DOU | seção | página | nº processo |
+| --- | --- | --- | --- | --- |
+| 19 | 26/03/2014 | 1 | 62 | 18186.728057/2011-72 |
+| 20 | 26/03/2014 | 1 | 62 | 18186.728048/2011-81 |
+| 21 | 26/03/2014 | 1 | 62 | 18186.728045/2011-48 |
+| 22 | 26/03/2014 | 1 | 62 | 18186.728046/2011-92 |
+| 23 | 26/03/2014 | 1 | 62 | 18186.728041/2011-60 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de publicação.
 

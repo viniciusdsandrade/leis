@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71756/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71756/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71756"
-sha256_texto: "1fddd2630c7a8018da6f3245020a2085e4a9dfb8083910b04fb80b960680ce9e"
+sha256_texto: "8ffceec68fd1b31796cf1e5c63af67c873ea50bcbdc52ca35195eff20af51d71"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 1, de 22 de fevereiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BOA VISTA, no uso de suas atr
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/  			Nº REGISTRO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RANANDASON  			GOMES DE SOUZA</p>  		</td>  		<td>  			<p>007.851.922-55</p>  		</td>  		<td>  			<p>10246.720.460/2015-13</p>  		</td>  	</tr>  </table>
+| NOME | CPF/ Nº REGISTRO | PROCESSO |
+| --- | --- | --- |
+| RANANDASON GOMES DE SOUZA | 007.851.922-55 | 10246.720.460/2015-13 |
 
 **Art. 2º** O interessado relacionado no art. 1º deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

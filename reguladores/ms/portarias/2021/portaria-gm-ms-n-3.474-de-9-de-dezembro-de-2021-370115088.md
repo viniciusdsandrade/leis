@@ -53,4 +53,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE CAMAS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314790</p></td>      <td rowspan="1" colspan="1"><p>PASSOS</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE MISERICÓRDIA DE PASSOS</p></td>      <td rowspan="1" colspan="1"><p>2775999</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA</p></td>      <td rowspan="1" colspan="1"><p>R$ 240.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE CAMAS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 314790 | PASSOS | SANTA CASA DE MISERICÓRDIA DE PASSOS | 2775999 | ESTADUAL | 10 | 14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA | R$ 240.000,00 |

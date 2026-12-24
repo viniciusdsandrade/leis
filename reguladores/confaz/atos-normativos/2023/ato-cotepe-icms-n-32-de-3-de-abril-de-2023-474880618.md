@@ -33,4 +33,9 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Unidade Federada: MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DO CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>41.785.833</p></td>      <td rowspan="1" colspan="1"><p>HERCULANO MINERAÇÃO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Unidade Federada: MINAS GERAIS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>NÚCLEO DO CNPJ</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>MG</td><td>41.785.833</td><td>HERCULANO MINERAÇÃO LTDA</td></tr>
+</table>

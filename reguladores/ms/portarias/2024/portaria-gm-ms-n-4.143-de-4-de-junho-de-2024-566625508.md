@@ -47,4 +47,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>530010</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL SECRETARIA DE SAUDE/HRAN</p></td>      <td rowspan="1" colspan="1"><p>0010464</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>197481</p></td>      <td rowspan="1" colspan="1"><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p><p>23.03 - ENTERAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE MUNICÍPIO | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530010 | BRASÍLIA | DISTRITO FEDERAL SECRETARIA DE SAUDE/HRAN | 0010464 | ESTADUAL | 197481 | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL<br>23.03 - ENTERAL |

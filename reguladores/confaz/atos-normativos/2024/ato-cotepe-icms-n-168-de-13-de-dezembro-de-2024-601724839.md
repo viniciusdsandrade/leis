@@ -27,7 +27,14 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Estado de Fazenda de
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL</p><p>(Diesel, B100, GLP,Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>146</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/</p><p>TRANSFERÊNCIA / OPERAÇÃOINTERNA</p></td>      <td rowspan="1" colspan="1"><p>44.330.975/0001-53</p></td>      <td rowspan="1" colspan="1"><p>186.000.014.116</p></td>      <td rowspan="1" colspan="1"><p>COLOMBO AGROINDÚSTRIA S.A</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>147</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/</p><p>TRANSFERÊNCIA / OPERAÇÃOINTERNA</p></td>      <td rowspan="1" colspan="1"><p>44.330.975/0022-88</p></td>      <td rowspan="1" colspan="1"><p>498.057.366.111</p></td>      <td rowspan="1" colspan="1"><p>COLOMBO AGROINDÚSTRIA S.A</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>148</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/TRANSFERÊNCIA / OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>44.330.975/0025-20</p></td>      <td rowspan="1" colspan="1"><p>605.055.713.119</p></td>      <td rowspan="1" colspan="1"><p>COLOMBO AGROINDÚSTRIA S.A</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP,Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>146</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA / OPERAÇÃOINTERNA</td><td>44.330.975/0001-53</td><td>186.000.014.116</td><td>COLOMBO AGROINDÚSTRIA S.A</td><td>1º.06.2023</td></tr>
+<tr><td>147</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA / OPERAÇÃOINTERNA</td><td>44.330.975/0022-88</td><td>498.057.366.111</td><td>COLOMBO AGROINDÚSTRIA S.A</td><td>1º.06.2023</td></tr>
+<tr><td>148</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/TRANSFERÊNCIA / OPERAÇÃO INTERNA</td><td>44.330.975/0025-20</td><td>605.055.713.119</td><td>COLOMBO AGROINDÚSTRIA S.A</td><td>1º.06.2023</td></tr>
+</table>
 
 ".
 
@@ -39,7 +46,13 @@ a) os itens 210 e 211 ao campo referente ao Estado de São Paulo:
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL</p><p>(Diesel, B100, GLP,Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>210</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>33.337.122/0111-61</p></td>      <td rowspan="1" colspan="1"><p>633.817.429.115</p></td>      <td rowspan="1" colspan="1"><p>IPIRANGA PRODUTOS DE PETROLEO S.A.</p></td>      <td rowspan="1" colspan="1"><p>06.12.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>211</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/</p><p>TRANSFERÊNCIA / OPERAÇÃOINTERNA</p></td>      <td rowspan="1" colspan="1"><p>61.149.589/0268-11</p></td>      <td rowspan="1" colspan="1"><p>512.022.240.115</p></td>      <td rowspan="1" colspan="1"><p>COOPERATIVA DE PRODUTORES DE CANA-DE-AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>09.12.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP,Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>210</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO</td><td>33.337.122/0111-61</td><td>633.817.429.115</td><td>IPIRANGA PRODUTOS DE PETROLEO S.A.</td><td>06.12.2024</td></tr>
+<tr><td>211</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA / OPERAÇÃOINTERNA</td><td>61.149.589/0268-11</td><td>512.022.240.115</td><td>COOPERATIVA DE PRODUTORES DE CANA-DE-AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</td><td>09.12.2024</td></tr>
+</table>
 
 ";
 
@@ -47,7 +60,12 @@ b) o campo referente ao Estado de Tocantins, com o item 1:
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>TOCANTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL</p><p>(Diesel, B100, GLP,Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Etanol Anidro combustível-EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO / SAÍDAS INTERNAS</p></td>      <td rowspan="1" colspan="1"><p>09.067.572/0001-62</p></td>      <td rowspan="1" colspan="1"><p>29.404.985-1</p></td>      <td rowspan="1" colspan="1"><p>PEDRO AFONSO BIOENERGIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">TOCANTINS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP,Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>TO</td><td>Etanol Anidro combustível-EAC</td><td>IMPORTAÇÃO / SAÍDAS INTERNAS</td><td>09.067.572/0001-62</td><td>29.404.985-1</td><td>PEDRO AFONSO BIOENERGIA LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ";
 
@@ -57,7 +75,12 @@ a) o campo referente ao Estado de Tocantins, com o item 1:
 
 "ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>TOCANTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO</p><p>(OPERAÇÃO INTERNA/INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Etanol Anidro combustível-EAC</p></td>      <td rowspan="1" colspan="1"><p>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>09.067.572/0001-62</p></td>      <td rowspan="1" colspan="1"><p>29.404.985-1</p></td>      <td rowspan="1" colspan="1"><p>PEDRO AFONSO BIOENERGIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">TOCANTINS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>TO</td><td>Etanol Anidro combustível-EAC</td><td>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>09.067.572/0001-62</td><td>29.404.985-1</td><td>PEDRO AFONSO BIOENERGIA LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ";
 
@@ -65,7 +88,12 @@ b) o item 4 ao campo referente ao Estado de Goiás:
 
 "ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO</p><p>(OPERAÇÃO INTERNA/INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p></td>      <td rowspan="1" colspan="1"><p>47.062.997/0001-78</p></td>      <td rowspan="1" colspan="1"><p>10.722.594-8</p></td>      <td rowspan="1" colspan="1"><p>NEOMILLE S.A.</p></td>      <td rowspan="1" colspan="1"><p>04.12.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>47.062.997/0001-78</td><td>10.722.594-8</td><td>NEOMILLE S.A.</td><td>04.12.2024</td></tr>
+</table>
 
 ".
 

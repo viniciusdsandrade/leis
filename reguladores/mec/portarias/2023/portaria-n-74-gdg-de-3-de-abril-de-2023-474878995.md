@@ -23,6 +23,11 @@ I - Homologar o Resultado Final do Processo Seletivo Simplificado destinado à C
 
 Curso/Disciplina: ADMINISTRAÇÃO - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230202</p></td>      <td rowspan="1" colspan="1"><p>FABIO KONISHI</p></td>      <td rowspan="1" colspan="1"><p>98,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230209</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ ROBERTO ABREU DE CARVALHO JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>84,42</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230220</p></td>      <td rowspan="1" colspan="1"><p>ROANJALI AUXILIADORA GONÇALVES SALVIANO ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>76,08</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230218</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO ASSIS ALVES FILHO</p></td>      <td rowspan="1" colspan="1"><p>68,40</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 230202 | FABIO KONISHI | 98,20 | 1º |
+| 230209 | JOSÉ ROBERTO ABREU DE CARVALHO JUNIOR | 84,42 | 2º |
+| 230220 | ROANJALI AUXILIADORA GONÇALVES SALVIANO ARAÚJO | 76,08 | 3º |
+| 230218 | FRANCISCO ASSIS ALVES FILHO | 68,40 | 4º |
 
 GIBSON DALL'ORTO MUNIZ DA SILVA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68377/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68377/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68377"
-sha256_texto: "4753091202f32d58c4baaad6b8584c61507f95c631dbf01ed59156307db2a9ab"
+sha256_texto: "639301a0a2571b9f1d1b6879c286f2f9629411fb037e40a24417a4717a0fd7f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 142, de 6 de outubro de 2015
@@ -25,6 +25,8 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 1\. Autorizar o fornecimento de 88.320 (oitenta e oito mil, trezentos e vinte) selos de controle, tipo Bebida Alcoólica, cor vermelha, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VODKA  			ABSOLUT</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL</p>  		</td>  		<td>  			<p>88.320</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| VODKA ABSOLUT | Caixas de 12 garrafas de 1.000 ml, 40 GL | 88.320 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

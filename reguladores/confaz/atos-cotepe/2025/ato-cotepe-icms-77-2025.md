@@ -27,7 +27,10 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>ADYL NET ACESSO A INTERNET LTDA</p> </td> <td> <p>06.061.646/0001-65</p> </td> <td> <p>Nova Prata - RS</p> </td> <td> <p>AM, MS e PB</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>VERO S/A</p> </td> <td> <p>31.748.174/0001-60</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>BA, MG, PR, RJ, RS e SC</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 1 | ADYL NET ACESSO A INTERNET LTDA | 06.061.646/0001-65 | Nova Prata - RS | AM, MS e PB |
+| 151 | VERO S/A | 31.748.174/0001-60 | São Paulo - SP | BA, MG, PR, RJ, RS e SC |
 
 ”.
 
@@ -35,7 +38,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>MTNSAT BRAZIL LTDA</p> </td> <td> <p>09.354.828/0001-12</p> </td> <td> <p>Brasília - DF</p> </td> <td> <p>RJ</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 161 | MTNSAT BRAZIL LTDA | 09.354.828/0001-12 | Brasília - DF | RJ |
 
 ”.
 

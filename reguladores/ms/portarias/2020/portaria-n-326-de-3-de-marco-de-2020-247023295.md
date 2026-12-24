@@ -41,8 +41,36 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>350750</p></td><td><p>SP</p></td><td><p>BOTUCATU</p></td><td><p>2046296</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010529</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010502</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010898</p></td><td><p>1</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010588</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010499</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0011061</p></td><td><p>3</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010480</p></td><td><p>1</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>0010464</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>312710</p></td><td><p>MG</p></td><td><p>FRUTAL</p></td><td><p>3982297</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>313380</p></td><td><p>MG</p></td><td><p>ITAÚNA</p></td><td><p>2105578</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>314980</p></td><td><p>MG</p></td><td><p>PERDIZES</p></td><td><p>6730760</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>430160</p></td><td><p>RS</p></td><td><p>BAGÉ</p></td><td><p>2261316</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 350750 | SP | BOTUCATU | 2046296 | 2 | MUNICIPAL |
+| 530010 | DF | BRASÍLIA | 0010529 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0010502 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0010898 | 1 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0010588 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0010499 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0011061 | 3 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0010480 | 1 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 0010464 | 2 | ESTADUAL |
+| 312710 | MG | FRUTAL | 3982297 | 1 | MUNICIPAL |
+| 313380 | MG | ITAÚNA | 2105578 | 2 | MUNICIPAL |
+| 314980 | MG | PERDIZES | 6730760 | 1 | MUNICIPAL |
+| 430160 | RS | BAGÉ | 2261316 | 1 | MUNICIPAL |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>350750</p></td><td><p>SP</p></td><td><p>BOTUCATU</p></td><td><p>9120351</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9690735</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9690719</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9764860</p></td><td><p>1</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9622845</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9622918</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9578560</p></td><td><p>3</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9676473</p></td><td><p>1</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>9778136</p></td><td><p>2</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>312710</p></td><td><p>MG</p></td><td><p>FRUTAL</p></td><td><p>2181347</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>313380</p></td><td><p>MG</p></td><td><p>ITAÚNA</p></td><td><p>9873473</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>314980</p></td><td><p>MG</p></td><td><p>PERDIZES</p></td><td><p>9847529</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>430160</p></td><td><p>RS</p></td><td><p>BAGÉ</p></td><td><p>5874793</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 350750 | SP | BOTUCATU | 9120351 | 2 | MUNICIPAL |
+| 530010 | DF | BRASÍLIA | 9690735 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9690719 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9764860 | 1 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9622845 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9622918 | 2 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9578560 | 3 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9676473 | 1 | ESTADUAL |
+| 530010 | DF | BRASÍLIA | 9778136 | 2 | ESTADUAL |
+| 312710 | MG | FRUTAL | 2181347 | 1 | MUNICIPAL |
+| 313380 | MG | ITAÚNA | 9873473 | 2 | MUNICIPAL |
+| 314980 | MG | PERDIZES | 9847529 | 1 | MUNICIPAL |
+| 430160 | RS | BAGÉ | 5874793 | 1 | MUNICIPAL |

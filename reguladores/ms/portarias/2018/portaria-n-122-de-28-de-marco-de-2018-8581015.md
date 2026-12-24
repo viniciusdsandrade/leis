@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.437672/2017-54</p></td><td><p>ROCELMO ARAUJO SILVEIRA</p></td><td><p>1400237</p></td><td><p>RR</p></td><td><p>RORAINOPOLIS</p></td></tr></table>
+| ROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.437672/2017-54 | ROCELMO ARAUJO SILVEIRA | 1400237 | RR | RORAINOPOLIS |

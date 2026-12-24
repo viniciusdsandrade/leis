@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63422"
-sha256_texto: "180ddaf1ecabef16169936cb904afd6a6fe4dffbf6a26395112808d755b967d4"
+sha256_texto: "08ef7c1f2e17eafd168f83c178c4c3a5a2e0783f3d4bf57be166e10be5e838ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 9, de 23 de abril de 2015
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art.1º.- Inscrita no Registro Especial sob o nº 06104/189, a empresa QUATROASS PRODUTOS AGRÍCOLAS LTDA, CNPJ 14.840.065/0001-50, situada na Fazenda São Salvador, nº 1640, Lote 75, Penha Longa, Chiador, MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana das marcas comerciais e em recipientes abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRIMA  			PRATA</p>  		</td>  		<td>  			<p>670</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRIMA  			OURO (CARVALHO)</p>  		</td>  		<td>  			<p>670</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| PRIMA PRATA | 670 |
+| PRIMA OURO (CARVALHO) | 670 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/RFB nº 1.432/2013, sob pena de suspensão ou cancelamento da inscrição.
 

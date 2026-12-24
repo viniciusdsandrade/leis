@@ -37,11 +37,24 @@ CONVÊNIO
 
 O percentual de redução da base de cálculo do ICMS, constante na lista dos produtos semi-elaborados a que se refere a cláusula terceira do Convênio ICMS 15/91 , de 25 de abril de 1991, relativo aos produtos a seguir especificados, classificados nos códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH indicados, fica alterado para 100% (cem por cento):
 
-<table><tr><td>               <p>      DESCRIÇÃO DO PRODUTO     </p>    </td>    <td>               <p>      CLASSIFICAÇÃO FISCAL     </p>    </td>   </tr><tr><td>               <p>      tira de aço laminada a quente     </p>    </td>    <td>               <p>      7211.29.9900     </p>    </td>   </tr><tr><td>               <p>      tira de aço baixo carbono, laminada a frio     </p>    </td>    <td>               <p>      7211.41.0000     </p>    </td>   </tr><tr><td>               <p>      tira de aço médio carbono, laminada a frio     </p>    </td>    <td>               <p>      7211.49.0100     </p>    </td>   </tr><tr><td>               <p>      tira de aço alto carbono, laminada a frio     </p>    </td>    <td>               <p>      7211.49.0200     </p>    </td>   </tr><tr><td>               <p>      tira de aço-liga, laminada a frio     </p>    </td>    <td>               <p>      7226.92.0000     </p>    </td>   </tr><tr><td>               <p>      Relaminados     </p>    </td>    <td>               <p>      7211.90.0200     </p>    </td>   </tr><tr><td>               <p>      Relaminados     </p>    </td>    <td>               <p>      7211.90.0300     </p>    </td>   </tr><tr><td>               <p>      tira de aço bimetálica     </p>    </td>    <td>               <p>      7226.99.0000     </p>    </td>   </tr></table>
+| DESCRIÇÃO DO PRODUTO | CLASSIFICAÇÃO FISCAL |
+| --- | --- |
+| tira de aço laminada a quente | 7211.29.9900 |
+| tira de aço baixo carbono, laminada a frio | 7211.41.0000 |
+| tira de aço médio carbono, laminada a frio | 7211.49.0100 |
+| tira de aço alto carbono, laminada a frio | 7211.49.0200 |
+| tira de aço-liga, laminada a frio | 7226.92.0000 |
+| Relaminados | 7211.90.0200 |
+| Relaminados | 7211.90.0300 |
+| tira de aço bimetálica | 7226.99.0000 |
 
 Acrescidos os produtos abaixo pelo Conv. ICMS 123/95, efeitos a partir de 02.01.96
 
-<table><tr><td>               <p>      tira de aço alto carbono, laminada a frio     </p>    </td>    <td>               <p>      7226.20.0000 e 7226.92.0000     </p>    </td>   </tr><tr><td>               <p>      tira de aço baixo carbono, laminada a frio, metalizada     </p>    </td>    <td>               <p>      7212.29.0000     </p>    </td>   </tr><tr><td>               <p>      tira de aço inoxidável, laminada a frio     </p>    </td>    <td>               <p>      7220.20.0000     </p>    </td>   </tr><tr><td>               <p>      tira de níquel, laminada a frio     </p>    </td>    <td>               <p>      7226.92.0000     </p>    </td>   </tr></table>
+| tira de aço alto carbono, laminada a frio | 7226.20.0000 e 7226.92.0000 |
+| --- | --- |
+| tira de aço baixo carbono, laminada a frio, metalizada | 7212.29.0000 |
+| tira de aço inoxidável, laminada a frio | 7220.20.0000 |
+| tira de níquel, laminada a frio | 7226.92.0000 |
 
 Cláusula segunda
 

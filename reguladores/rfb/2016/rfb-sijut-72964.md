@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72964/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72964/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72964"
-sha256_texto: "5b507addfe8d64b07f35c77dff5cd6c7bdbcec73d71313cf0f8f2bd8cf53a6e0"
+sha256_texto: "e075dd83aeec826b193fe7a297500b66e1d7d8acc9e05b10f0374fbd29b522d7"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/REC nº 2, de 6 de abril de 2016
@@ -25,11 +25,16 @@ O Inspetor da Receita Federal do Brasil no Recife, no uso da competência que lh
 
 INCLUIR no Registro de Despachantes Aduaneiros a pessoas física:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INSCRIÇÃO  			Nº</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4D.0.370</p>  		</td>  		<td>  			<p>Valmir  			Mariano da Silva</p>  		</td>  		<td>  			<p>615.124.784-15</p>  		</td>  		<td>  			<p>10480.720508/2016-00</p>  		</td>  	</tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4D.0.370 | Valmir Mariano da Silva | 615.124.784-15 | 10480.720508/2016-00 |
 
 EXCLUIR do Registro de Ajudantes de Despachantes Aduaneiros as pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INSCRIÇÃO  			Nº</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.355</p>  		</td>  		<td>  			<p>Márcio  			Mascarenhas de Lemos</p>  		</td>  		<td>  			<p>039.384.754-39</p>  		</td>  		<td>  			<p>19647.008811/2007-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.247</p>  		</td>  		<td>  			<p>Vamir  			Mariano da Silva</p>  		</td>  		<td>  			<p>615.124.784-15</p>  		</td>  		<td>  			<p>19647.003180/2003-65</p>  		</td>  	</tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4A.0.355 | Márcio Mascarenhas de Lemos | 039.384.754-39 | 19647.008811/2007-66 |
+| 4A.0.247 | Vamir Mariano da Silva | 615.124.784-15 | 19647.003180/2003-65 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

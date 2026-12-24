@@ -51,4 +51,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTITATIVO DE OPO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520110</p></td>      <td rowspan="1" colspan="1"><p>ANAPOLIS</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>480.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>QUANTITATIVO DE OPO</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>GO</td><td>520870</td><td>GOIANIA</td><td>ESTADUAL</td><td>1</td><td>240.000,00</td></tr>
+<tr><td>GO</td><td>520110</td><td>ANAPOLIS</td><td>ESTADUAL</td><td>1</td><td>240.000,00</td></tr>
+<tr><td colspan="5">TOTAL</td><td>480.000,00</td></tr>
+</table>

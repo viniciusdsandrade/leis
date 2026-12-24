@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49706/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49706/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49706"
-sha256_texto: "ca226024260ce03b8f315f21acb6fbae4de6c294965e6f53c530d1c54b8dd994"
+sha256_texto: "d5aa77dc8863b3826ef35ea9857349bb4e603a937226b90ed8f1ab28c7be6362"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 9, de 4 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA/SP, no uso de sua competênc
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO CESAR SANTOS</p>    </td>    <td>    <p>409.252.568-03</p>    </td>    <td>    <p>10855.724459/2013-28</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| LEANDRO CESAR SANTOS | 409.252.568-03 | 10855.724459/2013-28 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

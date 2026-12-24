@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4614/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4614/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4614"
-sha256_texto: "dacc9ae2d2181075f3b9a6d3b5dd8ace1bb72aaeff40553be38ce879c79165a3"
+sha256_texto: "c4e151e60f4beff205063676eb7b249f4c9c4eb902e3dec3c8c91c7c47ddb6fb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 39, de 12 de maio de 2005
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA, no uso de suas atribuições
 
 Prazos de Entrega Declarações, demonstrativos e documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 31 DIPJ - Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - PJ imunes e isentas Ano-calendário de 2004
 
-<table>    <tbody><tr>     <td>     <p>Prazos de Entrega </p>        </td>          <td>     <p>Declarações, demonstrativos e documentos </p>          </td>          <td>     <p>Período de Apuração </p>        </td>         </tr>    <tr>     <td>     <p> </p>          </td>          <td>     <p>De     Interesse Principal das Pessoas Jurídicas </p>        </td>          <td>     <p> </p>        </td>         </tr>      <tr>     <td>     <p>31 </p>        </td>          <td>     <p>DIPJ - Declaração de Informações Econômico-fiscais     das Pessoas Jurídicas - PJ imunes e isentas </p>        </td>          <td>       <p>Ano-calendário de 2004 </p>              </td>         </tr>   </tbody></table>
+| Prazos de Entrega | Declarações, demonstrativos e documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 31 | DIPJ - Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - PJ imunes e isentas | Ano-calendário de 2004 |
 
 **Art. 2º** Este ADE entra em vigor na data de sua publicação.
 

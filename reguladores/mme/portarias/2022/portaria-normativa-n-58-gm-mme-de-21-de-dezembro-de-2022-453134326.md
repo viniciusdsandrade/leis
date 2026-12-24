@@ -35,4 +35,13 @@ ADOLFO SACHSIDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LEILÃO</p></td>      <td rowspan="1" colspan="1"><p>SESSÃO PÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>DATA LIMITE PARA CELEBRAÇÃO DO CUST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2023</p></td>      <td rowspan="1" colspan="1"><p>Junho/2023</p></td>      <td rowspan="1" colspan="1"><p>13 de janeiro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PCM</p></td>      <td rowspan="1" colspan="1"><p>Junho/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2023</p></td>      <td rowspan="1" colspan="1"><p>Outubro/2023</p></td>      <td rowspan="1" colspan="1"><p>15 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º/2023</p></td>      <td rowspan="1" colspan="1"><p>Dezembro/2023</p></td>      <td rowspan="1" colspan="1"><p>13 de julho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2024</p></td>      <td rowspan="1" colspan="1"><p>Junho/2024</p></td>      <td rowspan="1" colspan="1"><p>15 de janeiro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2024</p></td>      <td rowspan="1" colspan="1"><p>Dezembro/2024</p></td>      <td rowspan="1" colspan="1"><p>15 de julho de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2025</p></td>      <td rowspan="1" colspan="1"><p>Junho/2025</p></td>      <td rowspan="1" colspan="1"><p>13 de janeiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2025</p></td>      <td rowspan="1" colspan="1"><p>Dezembro/2025</p></td>      <td rowspan="1" colspan="1"><p>14 de julho de 2025</p></td>     </tr>    </tbody>   </table>
+| LEILÃO | SESSÃO PÚBLICA | DATA LIMITE PARA CELEBRAÇÃO DO CUST |
+| --- | --- | --- |
+| 1º/2023 | Junho/2023 | 13 de janeiro de 2023 |
+| PCM | Junho/2023 | - |
+| 2º/2023 | Outubro/2023 | 15 de maio de 2023 |
+| 3º/2023 | Dezembro/2023 | 13 de julho de 2023 |
+| 1º/2024 | Junho/2024 | 15 de janeiro de 2024 |
+| 2º/2024 | Dezembro/2024 | 15 de julho de 2024 |
+| 1º/2025 | Junho/2025 | 13 de janeiro de 2025 |
+| 2º/2025 | Dezembro/2025 | 14 de julho de 2025 |

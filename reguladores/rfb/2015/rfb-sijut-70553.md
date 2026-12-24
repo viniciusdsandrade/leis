@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70553/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70553/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70553"
-sha256_texto: "212d9aacda830eea0b95a36f39207ea2c47c03bb2a624c781b9c90b93b4961f4"
+sha256_texto: "35ece742ee684de2815e3f2c6f865194f87851b547359e25543cd2f4263dcef3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 20, de 21 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CARACTERÍSTICA  				DO PRODUTO</p>  			</td>  			<td>  				<p>QUANT.  				CAIXAS</p>  			</td>  			<td>  				<p>QUANT.  				UNIDADES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LAPHROIAG  				10 YO</p>  			</td>  			<td>  				<p>Caixa  				com 12 garrafas de 750 ml, 40 GL, idade até 10 anos</p>  			</td>  			<td>  				<p>200</p>  			</td>  			<td>  				<p>2.400</p>  			</td>  		</tr>  	</table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| LAPHROIAG 10 YO | Caixa com 12 garrafas de 750 ml, 40 GL, idade até 10 anos | 200 | 2.400 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

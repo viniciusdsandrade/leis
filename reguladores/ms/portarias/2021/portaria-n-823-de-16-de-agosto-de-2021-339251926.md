@@ -41,7 +41,15 @@ PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 04 21 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente de Senhoras Hospital Sírio Libanês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.590.410/0001-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 04 21 SP 08
+
+I - denominação: Sociedade Beneficente de Senhoras Hospital Sírio Libanês
+
+II - CNPJ: 61.590.410/0001-24
+
+III - CNES: 2079127
+
+IV - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de pulmão à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,25 @@ PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 21 SP 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Manuel Pego Fernandes, cirurgião cardiovascular e torácico, CRM 45214 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Lucas Matos Fernandes, cirurgião torácico, CRM 141598 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Flavio Pola dos Reis, cirurgião geral e torácico, CRM 162960 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Andre Nathan Costa, pneumologista, CRM 108211 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Fabio Biscegli Jatene, cirurgião cardiovascular e torácico, CRM 33865 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Luis Gustavo Abdalla, cirurgião torácico, CRM 96502 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Carlos Eduardo dos Santos Bernardes, anestesiologista, CRM 75747 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Filomena Regina Barbosa Gomes Galas, intensivista, CRM 61249 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Bruno Francisco de Freitas Tonelotto, anestesiologista, CRM 153563 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 21 SP 26
+
+I - responsável técnico: Paulo Manuel Pego Fernandes, cirurgião cardiovascular e torácico, CRM 45214 - SP;
+
+II - membro: Lucas Matos Fernandes, cirurgião torácico, CRM 141598 - SP;
+
+III - membro: Flavio Pola dos Reis, cirurgião geral e torácico, CRM 162960 - SP;
+
+IV - membro: Andre Nathan Costa, pneumologista, CRM 108211 - SP;
+
+V - membro: Fabio Biscegli Jatene, cirurgião cardiovascular e torácico, CRM 33865 - SP;
+
+VI - membro: Luis Gustavo Abdalla, cirurgião torácico, CRM 96502 - SP;
+
+VII - membro: Carlos Eduardo dos Santos Bernardes, anestesiologista, CRM 75747 - SP;
+
+VIII - membro: Filomena Regina Barbosa Gomes Galas, intensivista, CRM 61249 - SP;
+
+IX - membro: Bruno Francisco de Freitas Tonelotto, anestesiologista, CRM 153563 - SP.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

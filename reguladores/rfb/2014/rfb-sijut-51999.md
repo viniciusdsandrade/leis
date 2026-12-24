@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51999/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51999/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51999"
-sha256_texto: "f1a36802b29f9436a26584791e87a41a75036874e96d8bedde3cb271ded460f6"
+sha256_texto: "17c94183df421b5ae5e935e47713b32814c8f2645037bbe7a115197662dfd97d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOZ nº 85, de 17 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU/PR tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – Ausência de informações indiciárias de receitas e inadimplência de parcelas REFIS, de obrigações tributárias e de contribuições previdenciárias, com efeitos a partir de 01 de maio de 2014, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>75.689.257/0001-00</p>    </td>    <td>    <p>RAFAGNIN &amp; DAMEN LTDA</p>    </td>    <td>    <p>10945.720498/2014-28</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 75.689.257/0001-00 | RAFAGNIN &amp; DAMEN LTDA | 10945.720498/2014-28 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

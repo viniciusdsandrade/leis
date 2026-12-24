@@ -31,4 +31,12 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>JÚLIO CÉSAR VIAGENS LTDA - ME</p></td><td><p>31.0769</p></td><td><p>24.999.276/0001-93</p></td></tr><tr><td><p>LUGUITUR TURISMO LTDA - ME</p></td><td><p>42.5123</p></td><td><p>04.305.761/0001-02</p></td></tr><tr><td><p>MAZONTUR LOCAÇÃO DE VEÍCULOS, TURISMO E TRANSPORTE DE PASSAGEIROS LTDA-ME</p></td><td><p>41.0928</p></td><td><p>04.940.176/0001-84</p></td></tr><tr><td><p>SÃO JOÃO TURISMO LTDA</p></td><td><p>32.1945</p></td><td><p>00.900.286/0001-61</p></td></tr><tr><td><p>TRANS D P M LTDA</p></td><td><p>41.0816</p></td><td><p>03.537.597/0001-04</p></td></tr><tr><td><p>VIAÇÃO SANTA CRUZ LTDA</p></td><td><p>35.0034</p></td><td><p>52.771.516/0001-33</p></td></tr><tr><td><p>VIAÇÃO SANTO IGNÁCIO LTDA</p></td><td><p>35.0015</p></td><td><p>59.126.045/0001-50</p></td></tr></table>
+| Razão Social | TAF | CNPJ |
+| --- | --- | --- |
+| JÚLIO CÉSAR VIAGENS LTDA - ME | 31.0769 | 24.999.276/0001-93 |
+| LUGUITUR TURISMO LTDA - ME | 42.5123 | 04.305.761/0001-02 |
+| MAZONTUR LOCAÇÃO DE VEÍCULOS, TURISMO E TRANSPORTE DE PASSAGEIROS LTDA-ME | 41.0928 | 04.940.176/0001-84 |
+| SÃO JOÃO TURISMO LTDA | 32.1945 | 00.900.286/0001-61 |
+| TRANS D P M LTDA | 41.0816 | 03.537.597/0001-04 |
+| VIAÇÃO SANTA CRUZ LTDA | 35.0034 | 52.771.516/0001-33 |
+| VIAÇÃO SANTO IGNÁCIO LTDA | 35.0015 | 59.126.045/0001-50 |

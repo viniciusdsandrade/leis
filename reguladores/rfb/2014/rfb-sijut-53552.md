@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53552/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53552"
-sha256_texto: "65e33907f0202d3801e997e4d4c6c17d989ab2b2c003cb949b7d3d825b1ad794"
+sha256_texto: "09a9938dc27459e8381930bd783588337e8aa65f93b0c5c14991f9b4432fe465"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 3, de 25 de junho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077.720.309/2014-56</p>  		</td>  		<td>  			<p>JOÃO  			NOEL DOS SANTOS JUNIOR</p>  		</td>  		<td>  			<p>987.755.960-91</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720.309/2014-56 | JOÃO NOEL DOS SANTOS JUNIOR | 987.755.960-91 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48967/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48967/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48967"
-sha256_texto: "2c42446f600132ed002c4a8ec013ea5e0172af6a6e06d1e17f476e81d5ec9a8d"
+sha256_texto: "31a4ac0c99f0e7ab92689477d36722d08b88db5b25d6a1c8ccdcfd0bc28d6a24"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 96, de 20 de novembro de 2013
@@ -25,6 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, em exercício, no uso das 
 
 Artigo único. Fica autorizado o fornecimento de 6.804 (seis mil, oitocentos e quatro) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Característica</p>    </td>    <td>    <p>Quantidade de Caixas</p>    </td>    <td>    <p>Quantidade de    Unidade</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES</p>    </td>    <td>    <p>Uísque 12 anos;    12x1000ML</p>    </td>    <td>    <p>100</p>    </td>    <td>    <p>1.200</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES FINEST</p>    </td>    <td>    <p>Uísque 8 anos;    12x1000ML</p>    </td>    <td>    <p>300</p>    </td>    <td>    <p>3.600</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES FINEST</p>    </td>    <td>    <p>Uísque 8 anos;    6x2000ML</p>    </td>    <td>    <p>55</p>    </td>    <td>    <p>330</p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS</p>    </td>    <td>    <p>Uísque 18 anos;    6x750ML</p>    </td>    <td>    <p>90</p>    </td>    <td>    <p>540</p>    </td>   </tr>   <tr>    <td>    <p>SOMETHING SPECIAL</p>    </td>    <td>    <p>Uísque 8 anos; 12x1000ML</p>    </td>    <td>    <p>72</p>    </td>    <td>    <p>864</p>    </td>   </tr>   <tr>    <td>    <p>ROYAL SALUTE</p>    </td>    <td>    <p>Uísque 21 anos;    6x700ML</p>    </td>    <td>    <p>45</p>    </td>    <td>    <p>270</p>    </td>   </tr>   <tr>    <td>    <p>TOTAL</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>6.804</p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| BALLANTINES | Uísque 12 anos; 12x1000ML | 100 | 1.200 |
+| BALLANTINES FINEST | Uísque 8 anos; 12x1000ML | 300 | 3.600 |
+| BALLANTINES FINEST | Uísque 8 anos; 6x2000ML | 55 | 330 |
+| CHIVAS | Uísque 18 anos; 6x750ML | 90 | 540 |
+| SOMETHING SPECIAL | Uísque 8 anos; 12x1000ML | 72 | 864 |
+| ROYAL SALUTE | Uísque 21 anos; 6x700ML | 45 | 270 |
+| TOTAL | - | - | 6.804 |
 
 LEONARDO BARBOSA FROTA

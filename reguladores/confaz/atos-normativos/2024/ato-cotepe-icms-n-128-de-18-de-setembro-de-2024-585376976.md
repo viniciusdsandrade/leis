@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda da Bahi
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>32.319.931/0023-59</p></td>      <td rowspan="1" colspan="1"><p>217.921.549</p></td>      <td rowspan="1" colspan="1"><p>SCHLUMBERGER SERVICOS DE PETROLEO LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>17</td><td>BA</td><td>32.319.931/0023-59</td><td>217.921.549</td><td>SCHLUMBERGER SERVICOS DE PETROLEO LTDA.</td></tr>
+</table>
 
 ".
 

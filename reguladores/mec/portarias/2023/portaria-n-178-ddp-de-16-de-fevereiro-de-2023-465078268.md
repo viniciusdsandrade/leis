@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lilian de Pellegrini Elias</p></td>      <td rowspan="1" colspan="1"><p>9,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Jonathan Lautenschlage</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Lima Soares</p></td>      <td rowspan="1" colspan="1"><p>8,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Luís Eduardo Nunes</p></td>      <td rowspan="1" colspan="1"><p>8,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Mayra Bezerra Hartmann</p></td>      <td rowspan="1" colspan="1"><p>8,95</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Lilian de Pellegrini Elias | 9,32 |
+| 2º | Jonathan Lautenschlage | 9,00 |
+| 3º | Gustavo Lima Soares | 8,99 |
+| 4º | Luís Eduardo Nunes | 8,97 |
+| 5º | Mayra Bezerra Hartmann | 8,95 |
 
 CARLA CERDOTE DA SILVA

@@ -33,30 +33,103 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.</p></td>      <td rowspan="1" colspan="1"><p>LUANA LIMA DOS SANTOS 95096965287</p><p>CNPJ: 41.275.887/0001-08</p><p>IE: 05.430.017-7 EI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.</p></td>      <td rowspan="1" colspan="1"><p>NOVELO TRANSPORTE EIRELI</p><p>CNPJ: 37.738.056/0001-58</p><p>IE: 54234506</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AMAZONAS</td></tr>
+<tr><td>23.</td><td>LUANA LIMA DOS SANTOS 95096965287<br>CNPJ: 41.275.887/0001-08<br>IE: 05.430.017-7 EI</td></tr>
+<tr><td>24.</td><td>NOVELO TRANSPORTE EIRELI<br>CNPJ: 37.738.056/0001-58<br>IE: 54234506</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45.</p></td>      <td rowspan="1" colspan="1"><p>ASCENSUS COMERCIO EXTERIOR LTDA</p><p>CNPJ: 06.307.786/0001-70</p><p>IE: 082.457.11-5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESPÍRITO SANTO</td></tr>
+<tr><td>45.</td><td>ASCENSUS COMERCIO EXTERIOR LTDA<br>CNPJ: 06.307.786/0001-70<br>IE: 082.457.11-5</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66.</p></td>      <td rowspan="1" colspan="1"><p>PEC TÁXI AÉREO LTDA</p><p>CNPJ: 07.087.233/0001-12</p><p>IE: 10.473.824-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67.</p></td>      <td rowspan="1" colspan="1"><p>SAGGIO AVIACAO LTDA</p><p>CNPJ: 41.382.479/0001-55</p><p>IE: 10.838.383-0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>66.</td><td>PEC TÁXI AÉREO LTDA<br>CNPJ: 07.087.233/0001-12<br>IE: 10.473.824-3</td></tr>
+<tr><td>67.</td><td>SAGGIO AVIACAO LTDA<br>CNPJ: 41.382.479/0001-55<br>IE: 10.838.383-0</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MARANHÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>LIMA AEROPEÇAS LTDA</p><p>CNPJ: 19.128.562/0001-43</p><p>IE: 12.577.406-0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MARANHÃO</td></tr>
+<tr><td>10.</td><td>LIMA AEROPEÇAS LTDA<br>CNPJ: 19.128.562/0001-43<br>IE: 12.577.406-0</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.</p></td>      <td rowspan="1" colspan="1"><p>AVIAÇÃO AGRICOLA GAIVOTA LTDA</p><p>CNPJ: 48.429.252/0002-48</p><p>IE: 13.701.280-2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MATO GROSSO</td></tr>
+<tr><td>24.</td><td>AVIAÇÃO AGRICOLA GAIVOTA LTDA<br>CNPJ: 48.429.252/0002-48<br>IE: 13.701.280-2</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20.</p></td>      <td rowspan="1" colspan="1"><p>VITOR CESAR BERTIN ME</p><p>CNPJ: 26.959.904/0001-32</p><p>IE: 28.419.926-5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MATO GROSSO DO SUL</td></tr>
+<tr><td>20.</td><td>VITOR CESAR BERTIN ME<br>CNPJ: 26.959.904/0001-32<br>IE: 28.419.926-5</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76.</p></td>      <td rowspan="1" colspan="1"><p>ADS LATIN ASSISTÊNCIA E MANUTENÇÃO DE AERONAVES LTDA</p><p>CNPJ: 18.650.079/0001-61</p><p>IE: 22006830090</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77.</p></td>      <td rowspan="1" colspan="1"><p>AEROSERVICE COMÉRCIO DE PEÇAS E MANUTENÇÃO AERONÁUTICA LTDA</p><p>CNPJ: 18.203.372/0001-80</p><p>IE: 062.138665.0004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78.</p></td>      <td rowspan="1" colspan="1"><p>NESTOR HENRIQUE DE CARVALHO AGUIAR</p><p>CNPJ: 32.820.386/0001-74</p><p>IE: 003383422.00-00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>76.</td><td>ADS LATIN ASSISTÊNCIA E MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 18.650.079/0001-61<br>IE: 22006830090</td></tr>
+<tr><td>77.</td><td>AEROSERVICE COMÉRCIO DE PEÇAS E MANUTENÇÃO AERONÁUTICA LTDA<br>CNPJ: 18.203.372/0001-80<br>IE: 062.138665.0004</td></tr>
+<tr><td>78.</td><td>NESTOR HENRIQUE DE CARVALHO AGUIAR<br>CNPJ: 32.820.386/0001-74<br>IE: 003383422.00-00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.</p></td>      <td rowspan="1" colspan="1"><p>D JULIAN ALVES EIRELI</p><p>CNPJ: 37.762.773/0001-15</p><p>IE: 157054063</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.</p></td>      <td rowspan="1" colspan="1"><p>JACOB E WERLY ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA</p><p>CNPJ: 36.110.557/0001-22</p><p>IE: 15.678.210-3</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PARÁ</td></tr>
+<tr><td>14.</td><td>D JULIAN ALVES EIRELI<br>CNPJ: 37.762.773/0001-15<br>IE: 157054063</td></tr>
+<tr><td>15.</td><td>JACOB E WERLY ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 36.110.557/0001-22<br>IE: 15.678.210-3</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PERNAMBUCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.</p></td>      <td rowspan="1" colspan="1"><p>RUPERT INDÚSTRIA AERONÁUTICA LTDA</p><p>CNPJ: 08.672.131/0001-27</p><p>IE: 009642986</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PERNAMBUCO</td></tr>
+<tr><td>23.</td><td>RUPERT INDÚSTRIA AERONÁUTICA LTDA<br>CNPJ: 08.672.131/0001-27<br>IE: 009642986</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105.</p></td>      <td rowspan="1" colspan="1"><p>VEE ONE MANUTENÇÃO E SERVIÇOS ESPECIALIZADOS LTDA</p><p>CNPJ: 06.990.107/0001-00</p><p>IE: 78.046.937</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>105.</td><td>VEE ONE MANUTENÇÃO E SERVIÇOS ESPECIALIZADOS LTDA<br>CNPJ: 06.990.107/0001-00<br>IE: 78.046.937</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO GRANDE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55.</p></td>      <td rowspan="1" colspan="1"><p>AEREALS AVIACAO AGRICOLA LTDA</p><p>CNPJ: 10.487.786/0001-77</p><p>IE: 0650140583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.</p></td>      <td rowspan="1" colspan="1"><p>DRAYTON AEROSPACE SA</p><p>CNPJ: 32.997.995/0001-01</p><p>IE: 0963782932</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57.</p></td>      <td rowspan="1" colspan="1"><p>NATIVA AVIAÇÃO AGRICOLA LTDA</p><p>CNPJ: 94.565.249/0001-98</p><p>IE: 1150030388</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO GRANDE DO SUL</td></tr>
+<tr><td>55.</td><td>AEREALS AVIACAO AGRICOLA LTDA<br>CNPJ: 10.487.786/0001-77<br>IE: 0650140583</td></tr>
+<tr><td>56.</td><td>DRAYTON AEROSPACE SA<br>CNPJ: 32.997.995/0001-01<br>IE: 0963782932</td></tr>
+<tr><td>57.</td><td>NATIVA AVIAÇÃO AGRICOLA LTDA<br>CNPJ: 94.565.249/0001-98<br>IE: 1150030388</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RONDÔNIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>AVIAÇÃO AGRÍCOLA GAIVOTA LTDA</p><p>CNPJ: 48.429.252/0001-67</p><p>IE: 00000001.122.967</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>GREEN DISTRIBUIÇÃO IMPORTAÇÃO E EXPORTAÇÃO LTDA;</p><p>CNPJ: 05.898.253/0003-00;</p><p>IE: 4452593</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RONDÔNIA</td></tr>
+<tr><td>8.</td><td>AVIAÇÃO AGRÍCOLA GAIVOTA LTDA<br>CNPJ: 48.429.252/0001-67<br>IE: 00000001.122.967</td></tr>
+<tr><td>9.</td><td>GREEN DISTRIBUIÇÃO IMPORTAÇÃO E EXPORTAÇÃO LTDA;<br>CNPJ: 05.898.253/0003-00;<br>IE: 4452593</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.</p></td>      <td rowspan="1" colspan="1"><p>ASCENSUS COMÉRCIO EXTERIOR LTDA</p><p>CNPJ: 06.307.786/0002-51</p><p>IE: 258586230</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57.</p></td>      <td rowspan="1" colspan="1"><p>PLANE - IMPORTACAO E EXPORTACAO DE AERONAVES E PECAS LTDA.</p><p>CNPJ: 08.883.843/0002-76</p><p>IE: 261.082.620</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>56.</td><td>ASCENSUS COMÉRCIO EXTERIOR LTDA<br>CNPJ: 06.307.786/0002-51<br>IE: 258586230</td></tr>
+<tr><td>57.</td><td>PLANE - IMPORTACAO E EXPORTACAO DE AERONAVES E PECAS LTDA.<br>CNPJ: 08.883.843/0002-76<br>IE: 261.082.620</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>598.</p></td>      <td rowspan="1" colspan="1"><p>ASCENSUS COMÉRCIO EXTERIOR LTDA</p><p>CNPJ: 06.307.786/0005-02</p><p>IE: 127.211.731.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>599.</p></td>      <td rowspan="1" colspan="1"><p>COLUMBIA TRADING S/A</p><p>CNPJ: 46.548.574/0017-67</p><p>IE: 141.595.375.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>600.</p></td>      <td rowspan="1" colspan="1"><p>CRIAR SPACE SYSTEMS - TECNOLOGIA AEROESPACIAL EIRELLI</p><p>CNPJ: 31.786.487/0001-03</p><p>IE: 797422338113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>601.</p></td>      <td rowspan="1" colspan="1"><p>DNA AVIATION &amp; PARTS COMERCIO DE PEÇAS DE AERONAVES LTDA</p><p>CNPJ: 35.470.310/0001-54</p><p>IE: 797543428113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>602.</p></td>      <td rowspan="1" colspan="1"><p>LUNUS COMÉRCIO E REPRESENTAÇÃO EIRELI</p><p>CNPJ: 61.032.892/0001-05</p><p>IE: 645.140.386.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>603.</p></td>      <td rowspan="1" colspan="1"><p>NOVA AVIAÇÃO AGRÍCOLA LTDA.</p><p>CNPJ: 06.945.502/0001-71</p><p>IE: 621.048.285.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>604.</p></td>      <td rowspan="1" colspan="1"><p>R4 AIR SALVAGE COMERCIO E IMPORTACAO DE AERONAVES, SALVADOS E PECAS NOVAS E USADAS.</p><p>CNPJ: 41.675.181/0001-33</p><p>IE: 225.377.076.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>605.</p></td>      <td rowspan="1" colspan="1"><p>ROTORFLY TAXI AEREO E SERVIÇOS AEREOS ESPECIALIZADOS LTDA</p><p>CNPJ: 24.663.068/0001-19</p><p>IE: 255.507.492.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>606.</p></td>      <td rowspan="1" colspan="1"><p>SIERRA TÁXI AÉREO LTDA</p><p>CNPJ: 41.601.711/0001-07</p><p>IE: 206.684.951.113</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>598.</td><td>ASCENSUS COMÉRCIO EXTERIOR LTDA<br>CNPJ: 06.307.786/0005-02<br>IE: 127.211.731.110</td></tr>
+<tr><td>599.</td><td>COLUMBIA TRADING S/A<br>CNPJ: 46.548.574/0017-67<br>IE: 141.595.375.119</td></tr>
+<tr><td>600.</td><td>CRIAR SPACE SYSTEMS - TECNOLOGIA AEROESPACIAL EIRELLI<br>CNPJ: 31.786.487/0001-03<br>IE: 797422338113</td></tr>
+<tr><td>601.</td><td>DNA AVIATION &amp; PARTS COMERCIO DE PEÇAS DE AERONAVES LTDA<br>CNPJ: 35.470.310/0001-54<br>IE: 797543428113</td></tr>
+<tr><td>602.</td><td>LUNUS COMÉRCIO E REPRESENTAÇÃO EIRELI<br>CNPJ: 61.032.892/0001-05<br>IE: 645.140.386.116</td></tr>
+<tr><td>603.</td><td>NOVA AVIAÇÃO AGRÍCOLA LTDA.<br>CNPJ: 06.945.502/0001-71<br>IE: 621.048.285.110</td></tr>
+<tr><td>604.</td><td>R4 AIR SALVAGE COMERCIO E IMPORTACAO DE AERONAVES, SALVADOS E PECAS NOVAS E USADAS.<br>CNPJ: 41.675.181/0001-33<br>IE: 225.377.076.113</td></tr>
+<tr><td>605.</td><td>ROTORFLY TAXI AEREO E SERVIÇOS AEREOS ESPECIALIZADOS LTDA<br>CNPJ: 24.663.068/0001-19<br>IE: 255.507.492.110</td></tr>
+<tr><td>606.</td><td>SIERRA TÁXI AÉREO LTDA<br>CNPJ: 41.601.711/0001-07<br>IE: 206.684.951.113</td></tr>
+</table>

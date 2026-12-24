@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/26694/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/26694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "26694"
-sha256_texto: "3371238bd588cb0bb2bd788f34014a68fb98bcfe0fb504d5f7683038d69ddc33"
+sha256_texto: "4f14cde32784bad473eee6eac0995e64dbcfa91ad7b711454ffcee6ee15d81bb"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 328, de 28 de outubro de 2004
@@ -29,7 +29,9 @@ Valores em R$ milhões
 
 PERÍODO META GIFA PRO ABORE ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META até setembro 2004 207.264 210.253 101,44%
 
-<table>   <tbody><tr>    <td>    <p>PERÍODO</p>      </td>    <td>     <p>META GIFA PRO     ABORE</p>      </td>    <td>    <p>ARRECADAÇÃO    EFETIVA</p>      </td>    <td>     <p>ÍNDICE    REALIZAÇÃO DA META</p>      </td>    </tr>   <tr>    <td>    <p>até    setembro 2004 </p>      </td>    <td>     <p>207.264 </p>      </td>    <td>    <p>210.253 </p>      </td>    <td>    <p>101,44% </p>            </td>    </tr>  </tbody></table>
+| PERÍODO | META GIFA PRO ABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| até setembro 2004 | 207.264 | 210.253 | 101,44% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente ao mês de setembro de 2004, o percentual a ser atribuído aos integrantes da Carreira Auditoria da Receita Federal é de 45% (quarenta e cinco por cento), conforme art. 15 do Decreto nº 5.189, de 19 de agosto de 2004.
 

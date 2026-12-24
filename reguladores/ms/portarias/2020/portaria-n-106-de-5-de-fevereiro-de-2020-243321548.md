@@ -33,7 +33,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td></tr><tr><td><p>RJ</p></td><td><p>330070</p></td><td><p>CABO FRIO</p></td><td><p>CLÍNICA SANTA HELENA LTDA</p></td><td><p>2278170</p></td><td><p>MUNICIPAL</p></td><td><p>UTI II ADULTO</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>7</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330070 | CABO FRIO | CLÍNICA SANTA HELENA LTDA | 2278170 | MUNICIPAL | UTI II ADULTO | 26.01 - UTI II ADULTO | 7 | 0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

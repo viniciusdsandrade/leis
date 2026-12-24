@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45756/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45756/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45756"
-sha256_texto: "09b200524546db0e318f0eebbba21949022ea027a654260492645471610c0bb8"
+sha256_texto: "7b6f2bf21ac3bca599d33d81e965122ca46cc1cc0fe8b4bba9056ec200560343"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 185, de 5 de setembro de 2013
@@ -39,4 +39,11 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>    <td>    <p>MPF</p>    </td>   </tr>   <tr>    <td>    <p>04.519.576/0001-10</p>    </td>    <td>    <p>ULIAN    (VINHO FINO)</p>    </td>    <td>    <p>Acima    de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>H</p>    </td>    <td>    <p>10.1.06.00-2013-00605-6</p>    </td>   </tr>   <tr>    <td>    <p>74.102.500/0001-70</p>    </td>    <td>    <p>GAZZARO</p>    </td>    <td>    <p>De    671ml até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>M</p>    </td>    <td>    <p>10.1.06.00-2013-00533-5</p>    </td>   </tr>   <tr>    <td>    <p>87.547.428/0001-37</p>    </td>    <td>    <p>POÉTICA</p>    </td>    <td>    <p>De    671ml até 1000ml</p>    </td>    <td>    <p>2204.10.10</p>    </td>    <td>    <p>N</p>    </td>    <td>    <p>00.0.87.54-7428-00013-7</p>    </td>   </tr>   <tr>    <td>    <p>89.567.101/0001-52</p>    </td>    <td>    <p>CASA    MOTTER (VINHO COMUM)</p>    </td>    <td>    <p>De    671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>10.1.06.00-2013-00604-8</p>    </td>   </tr>   <tr>    <td>    <p>89.844.617/0001-05</p>    </td>    <td>    <p>ADEGA    CHESINI (LICOROSO) (VINHO LICOROSO DE UVA HIBRIDA)</p>    </td>    <td>    <p>Acima    de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>I</p>    </td>    <td>    <p>10.1.06.00-2013-00606-4</p>    </td>   </tr>   <tr>    <td>    <p>89.962.773/0001-62</p>    </td>    <td>    <p>PANIZZON    (VINHO FINO)</p>    </td>    <td>    <p>Acima    de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>I</p>    </td>    <td>    <p>10.1.06.00-2013-00610-2</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 04.519.576/0001-10 | ULIAN (VINHO FINO) | Acima de 2000ml | 2204.29.00 | H | 10.1.06.00-2013-00605-6 |
+| 74.102.500/0001-70 | GAZZARO | De 671ml até 1000ml | 2204.10.90 | M | 10.1.06.00-2013-00533-5 |
+| 87.547.428/0001-37 | POÉTICA | De 671ml até 1000ml | 2204.10.10 | N | 00.0.87.54-7428-00013-7 |
+| 89.567.101/0001-52 | CASA MOTTER (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E | 10.1.06.00-2013-00604-8 |
+| 89.844.617/0001-05 | ADEGA CHESINI (LICOROSO) (VINHO LICOROSO DE UVA HIBRIDA) | Acima de 2000ml | 2204.29.00 | I | 10.1.06.00-2013-00606-4 |
+| 89.962.773/0001-62 | PANIZZON (VINHO FINO) | Acima de 2000ml | 2204.29.00 | I | 10.1.06.00-2013-00610-2 |

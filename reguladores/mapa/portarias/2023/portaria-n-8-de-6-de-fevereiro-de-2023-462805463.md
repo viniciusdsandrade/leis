@@ -21,7 +21,13 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DO
 
 **Art. 1º** Cancelar a Habilitação dos(as) Médicos(as) Veterinários(as) listados abaixo, para fins de execução de atividades previstas no Regulamento Técnico do Programa Nacional de Controle e Erradicação de Brucelose e Tuberculose Animal- PNCEBT, no Estado do Pará, observando as normas e dispositivos legais em vigor. Motivo dos cancelamentos: Não atualização cadastral e não entrega de relatórios de utilização de antígenos e tuberculinas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÉDICO VETERINÁRIO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hilma Lúcia Tavares Dias- CRMV nº 0714</p></td>      <td rowspan="1" colspan="1"><p>115/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluísio Otávio Almeida da Silva- CRMV nº 0770</p></td>      <td rowspan="1" colspan="1"><p>68/2007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ângela Cira Lima de Queiroz- CRMV nº 0624</p></td>      <td rowspan="1" colspan="1"><p>111/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aliésio Cândido Chagas- CRMV nº 2512</p></td>      <td rowspan="1" colspan="1"><p>92/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldemir Cândido Pereira- CRMV nº 2006</p></td>      <td rowspan="1" colspan="1"><p>195/2007</p></td>     </tr>    </tbody>   </table>
+| MÉDICO VETERINÁRIO | PORTARIA DE HABILITAÇÃO |
+| --- | --- |
+| Hilma Lúcia Tavares Dias- CRMV nº 0714 | 115/2006 |
+| Aluísio Otávio Almeida da Silva- CRMV nº 0770 | 68/2007 |
+| Ângela Cira Lima de Queiroz- CRMV nº 0624 | 111/2006 |
+| Aliésio Cândido Chagas- CRMV nº 2512 | 92/2014 |
+| Aldemir Cândido Pereira- CRMV nº 2006 | 195/2007 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

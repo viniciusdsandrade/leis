@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69916/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69916/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69916"
-sha256_texto: "7ab091e6e627b718ddfc5bade3faa25905143feab4cd4417ed3026b270a3f6eb"
+sha256_texto: "0bccefd24e9248c3d4bccf907e0b5a42ad5237dc46939529437425a9a5ef3842"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 339, de 27 de novembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>26.880</p>  			</td>  			<td>  				<p>1.120</p>  			</td>  			<td>  				<p>Jack  				Daniel´s Black LB Square</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 24 garrafas de 375 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 26.880 | 1.120 | Jack Daniel´s Black LB Square | Uísque americano, em caixas de 24 garrafas de 375 ml, 40% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

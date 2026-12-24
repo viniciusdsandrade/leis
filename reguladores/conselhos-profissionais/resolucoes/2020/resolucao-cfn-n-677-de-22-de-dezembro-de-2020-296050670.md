@@ -21,7 +21,11 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-6 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 10.515.446,56</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 10.459.969,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.555.476,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 12.015.446,56</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 12.015.446,56</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 10.515.446,56 | Despesa Corrente: 10.459.969,62 |
+| Receita Capital: 1.500.000,00 | Despesa Capital: 1.555.476,64 |
+| TOTAL: 12.015.446,56 | TOTAL: 12.015.446,56 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO
 

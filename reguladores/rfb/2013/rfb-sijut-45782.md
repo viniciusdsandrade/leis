@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45782/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45782/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45782"
-sha256_texto: "40067325f0e6714fca64b76d10d62bb8826fa080d92d7b6c8222b41a16d24657"
+sha256_texto: "05ebc830b66afa45dfaf116729597d1685a5ebd44dad94209e54fc08ffc255ff"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 102, de 6 de setembro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2º da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>11707.720170/2012-15 </p>    </td>    <td>    <p>40.165.409/0001-82 </p>    </td>    <td>    <p>JANES CABELEIREIROS LTDA.    -ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.733115/2012-56 </p>    </td>    <td>    <p>08.711.615/0001-38 </p>    </td>    <td>    <p>VIA NASSER PROPAGANDA E    MARKETING LTDA. -ME </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720170/2012-15 | 40.165.409/0001-82 | JANES CABELEIREIROS LTDA. -ME |
+| 12448.733115/2012-56 | 08.711.615/0001-38 | VIA NASSER PROPAGANDA E MARKETING LTDA. -ME |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

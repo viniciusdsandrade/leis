@@ -29,7 +29,12 @@ Parágrafo 3 - A GTA mencionada neste artigo, deverá ser emitida com base na GT
 
 EGRESSOS DE EVENTOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>156 - SP</p></td><td><p>Maurício Antonio Trinca</p></td><td><p>20.975</p></td></tr><tr><td><p>1094 - SP</p></td><td><p>Caroline Pereira Trindade</p></td><td><p>39.324</p></td></tr><tr><td><p>1095 - SP</p></td><td><p>Luiz Henrique Moreno Andolfato</p></td><td><p>26.617</p></td></tr><tr><td><p>1096 - SP</p></td><td><p>Luiz Roberto Pena de Andrade Junior</p></td><td><p>36.652</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 156 - SP | Maurício Antonio Trinca | 20.975 |
+| 1094 - SP | Caroline Pereira Trindade | 39.324 |
+| 1095 - SP | Luiz Henrique Moreno Andolfato | 26.617 |
+| 1096 - SP | Luiz Roberto Pena de Andrade Junior | 36.652 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2020 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

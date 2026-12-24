@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54270/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54270/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54270"
-sha256_texto: "4f5f8e69299f46721f9159f6b79ee8df0fe601e1090b5cf082c363e83b205795"
+sha256_texto: "4b20d80e82d5b1ab7227646a3b864cf8d4b4be2b1845469f93e3d351906d4345"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 27, de 18 de julho de 2014
@@ -33,4 +33,10 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE BEBIDAS
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.371.120/0001-70</p>  		</td>  		<td>  			<p>MARAVILHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.371.120/0001-70</p>  		</td>  		<td>  			<p>PEROLA  			DO NORDESTE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.371.120/0001-70</p>  		</td>  		<td>  			<p>PEROLA  			DO NORDESTE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.371.120/0001-70</p>  		</td>  		<td>  			<p>PEROLA  			DO NORDESTE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.371.120/0001-70</p>  		</td>  		<td>  			<p>PEROLA  			DO NORDESTE</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 09.371.120/0001-70 | MARAVILHA | De 671ml até 1000ml | 2206.00.90 | D |
+| 09.371.120/0001-70 | PEROLA DO NORDESTE | De 671ml até 1000ml | 2206.00.90 | D |
+| 09.371.120/0001-70 | PEROLA DO NORDESTE | De 671ml até 1000ml | 2204.21.00 | D |
+| 09.371.120/0001-70 | PEROLA DO NORDESTE | De 671ml até 1000ml | 2204.21.00 | D |
+| 09.371.120/0001-70 | PEROLA DO NORDESTE | Acima de 1000ml | 2204.21.00 | D |

@@ -73,7 +73,15 @@ Diretora-Presidente
 
 ## ANEXO I — QUADRO DE PONTUAÇÃO POR ESTABELECIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farmácia / Drogaria</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farmácia Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidora / Transportadora / Importadora</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lab. Análises Clínicas/Postos de Coleta</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indústrias</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estabelecimentos Fechados</p></td>      <td rowspan="1" colspan="1"><p>01 (limite de 2 por plantão )</p></td>     </tr>    </tbody>   </table>
+| TIPO DE ESTABELECIMENTO | PONTOS |
+| --- | --- |
+| Farmácia / Drogaria | 01 |
+| Farmácia Hospitalar | 03 |
+| Distribuidora / Transportadora / Importadora | 02 |
+| Lab. Análises Clínicas/Postos de Coleta | 02 |
+| Indústrias | 02 |
+| Outros | 02 |
+| Estabelecimentos Fechados | 01 (limite de 2 por plantão ) |
 
 Obs 1: A pontuação total é obtida com a soma do número de estabelecimentos inspecionados de acordo com o tipo de estabelecimento e seu respectivo valor em pontos.
 

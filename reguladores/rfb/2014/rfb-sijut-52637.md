@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52637/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52637/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52637"
-sha256_texto: "4b29cdb29967f8c8966779c9ee38b6dbfd48e049e792f191a564c0df41a3a2f1"
+sha256_texto: "dd06b8cc74c79ba6bc93256388f8b1b6256069ff32b8b826899264d9b9483e99"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 24, de 20 de maio de 2014
@@ -43,4 +43,22 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01264419000113</p>    </td>   </tr>   <tr>    <td>    <p>02616283000126</p>    </td>   </tr>   <tr>    <td>    <p>73891988000108</p>    </td>   </tr>   <tr>    <td>    <p>75908087000107</p>    </td>   </tr>   <tr>    <td>    <p>76043850000139</p>    </td>   </tr>   <tr>    <td>    <p>77297349000161</p>    </td>   </tr>   <tr>    <td>    <p>77861425000110</p>    </td>   </tr>   <tr>    <td>    <p>78786613000193</p>    </td>   </tr>   <tr>    <td>    <p>81432056000117</p>    </td>   </tr>   <tr>    <td>    <p>84928191000146</p>    </td>   </tr>  </table>
+01264419000113
+
+02616283000126
+
+73891988000108
+
+75908087000107
+
+76043850000139
+
+77297349000161
+
+77861425000110
+
+78786613000193
+
+81432056000117
+
+84928191000146

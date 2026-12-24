@@ -51,4 +51,39 @@ RODRIGO SERGIO DIAS
 
 Municípios selecionados conforme Portaria Funasa nº 116 de 30 de agosto de 2017:
 
-<table><tr></tr><tr><td><p><strong>Classificação</strong></p></td><td><p><strong>Pontuação</strong></p></td></tr><tr><td><p>Jundiá</p></td><td><p>3,2749</p></td></tr><tr><td><p>Porto de Pedras</p></td><td><p>3,2713</p></td></tr><tr><td><p>Canapi</p></td><td><p>3,2116</p></td></tr><tr><td><p>Colônia Leopoldina</p></td><td><p>3,1808</p></td></tr><tr><td><p>Jacuípe</p></td><td><p>3,1794</p></td></tr><tr><td><p>São Sebastião</p></td><td><p>3,1771</p></td></tr><tr><td><p>Inhapi</p></td><td><p>3,1634</p></td></tr><tr><td><p>Coité do Nóia</p></td><td><p>3,1288</p></td></tr><tr><td><p>Joaquim Gomes</p></td><td><p>3,1051</p></td></tr><tr><td><p>Traipu</p></td><td><p>3,1026</p></td></tr><tr><td><p>São José da Tapera</p></td><td><p>3,0895</p></td></tr><tr><td><p>Campestre</p></td><td><p>3,0871</p></td></tr><tr><td><p>Paripueira</p></td><td><p>3,0848</p></td></tr><tr><td><p>Taquarana</p></td><td><p>3,0513</p></td></tr><tr><td><p>Lagoa da Canoa</p></td><td><p>3,048</p></td></tr><tr><td><p>Maribondo</p></td><td><p>3,0319</p></td></tr><tr><td><p>Maragogi</p></td><td><p>3,0114</p></td></tr><tr><td><p>Belém</p></td><td><p>2,9957</p></td></tr><tr><td><p>Estrela de Alagoas</p></td><td><p>2,9946</p></td></tr><tr><td><p>Barra de Santo Antonio</p></td><td><p>2,9723</p></td></tr><tr><td><p>Palestina</p></td><td><p>2,9181</p></td></tr><tr><td><p>Cajueiro</p></td><td><p>2,9167</p></td></tr><tr><td><p>São José da Laje</p></td><td><p>2,9064</p></td></tr><tr><td><p>Paulo Jacinto</p></td><td><p>2,8982</p></td></tr><tr><td><p>Viçosa</p></td><td><p>2,8863</p></td></tr><tr><td><p>Girau do Ponciano</p></td><td><p>2,8485</p></td></tr><tr><td><p>Limoeiro de Anadia</p></td><td><p>2,8399</p></td></tr><tr><td><p>Água Branca</p></td><td><p>2,7044</p></td></tr><tr><td><p>Porto Real do Colégio</p></td><td><p>2,6961</p></td></tr><tr><td><p>Pão de Açúcar</p></td><td><p>2,6775</p></td></tr><tr><td><p>Igaci</p></td><td><p>2,6563</p></td></tr><tr><td><p>Junqueiro</p></td><td><p>2,631</p></td></tr><tr><td><p>Barra de São Miguel</p></td><td><p>2,6118</p></td></tr><tr><td><p>Jequiá da Praia</p></td><td><p>2,3681</p></td></tr></table>
+| **Classificação** | **Pontuação** |
+| --- | --- |
+| Jundiá | 3,2749 |
+| Porto de Pedras | 3,2713 |
+| Canapi | 3,2116 |
+| Colônia Leopoldina | 3,1808 |
+| Jacuípe | 3,1794 |
+| São Sebastião | 3,1771 |
+| Inhapi | 3,1634 |
+| Coité do Nóia | 3,1288 |
+| Joaquim Gomes | 3,1051 |
+| Traipu | 3,1026 |
+| São José da Tapera | 3,0895 |
+| Campestre | 3,0871 |
+| Paripueira | 3,0848 |
+| Taquarana | 3,0513 |
+| Lagoa da Canoa | 3,048 |
+| Maribondo | 3,0319 |
+| Maragogi | 3,0114 |
+| Belém | 2,9957 |
+| Estrela de Alagoas | 2,9946 |
+| Barra de Santo Antonio | 2,9723 |
+| Palestina | 2,9181 |
+| Cajueiro | 2,9167 |
+| São José da Laje | 2,9064 |
+| Paulo Jacinto | 2,8982 |
+| Viçosa | 2,8863 |
+| Girau do Ponciano | 2,8485 |
+| Limoeiro de Anadia | 2,8399 |
+| Água Branca | 2,7044 |
+| Porto Real do Colégio | 2,6961 |
+| Pão de Açúcar | 2,6775 |
+| Igaci | 2,6563 |
+| Junqueiro | 2,631 |
+| Barra de São Miguel | 2,6118 |
+| Jequiá da Praia | 2,3681 |

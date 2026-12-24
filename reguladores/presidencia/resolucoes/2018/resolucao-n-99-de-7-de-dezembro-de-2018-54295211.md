@@ -25,7 +25,9 @@ Encerra o compromisso de preços homologado por meio da Resolução CAMEX nº 6,
 
 **Art. 2º** Fica aplicado direito definitivo às importações brasileiras de batatas congeladas, comumente classificadas no subitem 2004.10.00 da Nomenclatura Comum do Mercosul, quando exportados pela empresa Lutosa S.A., que passa a ser recolhido sob a forma de alíquota**ad valorem**, no montante abaixo especificado:
 
-<table><tr></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Direito Antidumping (%)</strong></p></td></tr><tr><td><p>Bélgica</p></td><td><p>Lutosa S.A.</p></td><td><p>11,2</p></td></tr></table>
+| **País** | **Produtor/Exportador** | **Direito Antidumping (%)** |
+| --- | --- | --- |
+| Bélgica | Lutosa S.A. | 11,2 |
 
 **Art. 3º** Tornar públicos os fatos que justificaram a decisão, conforme consta do Anexo.
 
@@ -55,7 +57,21 @@ No que tange à determinação final, tendo sido verificada a existência de dum
 
 **Direito Antidumping Definitivo**
 
-<table><tr></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Direito</strong></p><p>Antidumping (%)</p></td></tr><tr><td><p>Alemanha</p></td><td><p>Agrarfrost GMBH &amp; Co.</p></td><td><p>59,1</p></td></tr><tr><td></td><td><p>Wernsing Feinkost GMBH</p></td><td><p>6,5</p></td></tr><tr><td></td><td><p>Schne - Frost Ernst Schnetkamp GMBH &amp; CO</p></td><td><p>55,2</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>59,1</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Clarebout Potatoes NV</p></td><td><p>11,7</p></td></tr><tr><td></td><td><p>NV Mydibel SA</p></td><td><p>9,9</p></td></tr><tr><td></td><td><p>Agristo NV, Bart's Potato Company, Eurofreez NV, Farm Frites Belgium NV</p></td><td><p>13,3</p></td></tr><tr><td></td><td><p>Demais, exceto Ecofrost SA e Lutosa SA</p></td><td><p>24,8</p></td></tr><tr><td><p>França</p></td><td><p>Todas as empresas, exceto McCain Alimentaire SAS</p></td><td><p>133,2</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>Agristo BV</p></td><td><p>13,2</p></td></tr><tr><td></td><td><p>Bergia Distributiebedrijven BV</p></td><td><p>41,4</p></td></tr><tr><td></td><td><p>Aviko BV, Lamb Weston Meijer VOF, Mondial Foods BV, Oerlemans Foods Nederland BV</p></td><td><p>37,2</p></td></tr><tr><td></td><td><p>Demais, exceto Farm Frites BV e McCain Foods Holland BV</p></td><td><p>96,9</p></td></tr></table>
+| **País** | **Produtor/Exportador** | **Direito**<br>Antidumping (%) |
+| --- | --- | --- |
+| Alemanha | Agrarfrost GMBH &amp; Co. | 59,1 |
+|  | Wernsing Feinkost GMBH | 6,5 |
+|  | Schne - Frost Ernst Schnetkamp GMBH &amp; CO | 55,2 |
+|  | Demais | 59,1 |
+| Bélgica | Clarebout Potatoes NV | 11,7 |
+|  | NV Mydibel SA | 9,9 |
+|  | Agristo NV, Bart's Potato Company, Eurofreez NV, Farm Frites Belgium NV | 13,3 |
+|  | Demais, exceto Ecofrost SA e Lutosa SA | 24,8 |
+| França | Todas as empresas, exceto McCain Alimentaire SAS | 133,2 |
+| Países Baixos | Agristo BV | 13,2 |
+|  | Bergia Distributiebedrijven BV | 41,4 |
+|  | Aviko BV, Lamb Weston Meijer VOF, Mondial Foods BV, Oerlemans Foods Nederland BV | 37,2 |
+|  | Demais, exceto Farm Frites BV e McCain Foods Holland BV | 96,9 |
 
 Na mesma ocasião, conforme Anexo I da Resolução CAMEX no6, de 2017, homologou-se compromisso de preços para amparar as importações brasileiras de batatas congeladas, quando originárias de:
 
@@ -89,7 +105,21 @@ Diante do exposto, o direito antidumping definitivo aplicado, por um período de
 
 **Direito Antidumping Definitivo**
 
-<table><tr></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Direito</strong></p><p>Antidumping (%)</p></td></tr><tr><td><p>Alemanha</p></td><td><p>Agrarfrost GMBH &amp; Co.</p></td><td><p>39,7</p></td></tr><tr><td></td><td><p>Wernsing Feinkost GMBH</p></td><td><p>6,3</p></td></tr><tr><td></td><td><p>Schne - Frost Ernst Schnetkamp GMBH &amp; CO</p></td><td><p>40,5</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>43,2</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Clarebout Potatoes NV</p></td><td><p>9,4</p></td></tr><tr><td></td><td><p>NV Mydibel SA</p></td><td><p>8,4</p></td></tr><tr><td></td><td><p>Agristo NV, Bart's Potato Company, Eurofreez NV, Farm Frites Belgium NV</p></td><td><p>11,2</p></td></tr><tr><td></td><td><p>Demais, exceto Ecofrost SA e Lutosa SA</p></td><td><p>17,2</p></td></tr><tr><td><p>França</p></td><td><p>Todas as empresas, exceto McCain Alimentaire SAS</p></td><td><p>78,9</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>Agristo BV</p></td><td><p>11,5</p></td></tr><tr><td></td><td><p>Bergia Distributiebedrijven BV</p></td><td><p>41,4</p></td></tr><tr><td></td><td><p>Aviko BV, Lamb Weston Meijer VOF, Mondial Foods BV, Oerlemans Foods Nederland BV</p></td><td><p>28,7</p></td></tr><tr><td></td><td><p>Demais, exceto Farm Frites BV e McCain Foods Holland BV</p></td><td><p>73,6</p></td></tr></table>
+| **País** | **Produtor/Exportador** | **Direito**<br>Antidumping (%) |
+| --- | --- | --- |
+| Alemanha | Agrarfrost GMBH &amp; Co. | 39,7 |
+|  | Wernsing Feinkost GMBH | 6,3 |
+|  | Schne - Frost Ernst Schnetkamp GMBH &amp; CO | 40,5 |
+|  | Demais | 43,2 |
+| Bélgica | Clarebout Potatoes NV | 9,4 |
+|  | NV Mydibel SA | 8,4 |
+|  | Agristo NV, Bart's Potato Company, Eurofreez NV, Farm Frites Belgium NV | 11,2 |
+|  | Demais, exceto Ecofrost SA e Lutosa SA | 17,2 |
+| França | Todas as empresas, exceto McCain Alimentaire SAS | 78,9 |
+| Países Baixos | Agristo BV | 11,5 |
+|  | Bergia Distributiebedrijven BV | 41,4 |
+|  | Aviko BV, Lamb Weston Meijer VOF, Mondial Foods BV, Oerlemans Foods Nederland BV | 28,7 |
+|  | Demais, exceto Farm Frites BV e McCain Foods Holland BV | 73,6 |
 
 **2. DO COMPROMISSO DE PREÇOS**
 
@@ -209,7 +239,9 @@ Os cálculos desenvolvidos, no âmbito do referido processo, indicaram a existê
 
 **Margem de Dumping**
 
-<table><tr></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Margem de Dumping</strong></p><p>Absoluta</p><p><strong>(€/t)</strong></p></td><td><p><strong>Margem de Dumping</strong></p><p>Relativa</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Lutosa SA</p></td><td><p>109,13</p></td><td><p>23,8</p></td></tr></table>
+| **País** | **Produtor/Exportador** | **Margem de Dumping**<br>Absoluta<br>**(€/t)** | **Margem de Dumping**<br>Relativa |
+| --- | --- | --- | --- |
+| Bélgica | Lutosa SA | 109,13 | 23,8 |
 
 Entretanto, verificou-se que o montante de subcotação apurado para a empresa mostrou-se inferior à margem de dumping calculada na determinação final. A subcotação é calculada com base na comparação entre o preço médio ajustado de venda da indústria doméstica no mercado interno brasileiro e o preço CIF das operações de exportação da empresa, internado no mercado brasileiro.
 
@@ -217,7 +249,9 @@ Nesse contexto, o direito antidumping a ser aplicado à empresa Lutosa SA deve t
 
 **Direito Antidumping Definitivo**
 
-<table><tr></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Direito</strong></p><p>Antidumping (%)</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Lutosa</p></td><td><p>11,2</p></td></tr></table>
+| **País** | **Produtor/Exportador** | **Direito**<br>Antidumping (%) |
+| --- | --- | --- |
+| Bélgica | Lutosa | 11,2 |
 
 **5. DAS CONSIDERAÇÕES FINAIS**
 

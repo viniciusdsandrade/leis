@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 07 SP 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Olhos de Sorocaba / Bos São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 50.795.566/0007-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5281482</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Celso Garcia, nº 4.815, Bairro: Tatuapé, São Paulo/SP, CEP: 03.063-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 07 SP 09
+
+I - Denominação: Banco de Olhos de Sorocaba / Bos São Paulo
+
+II - CNPJ: 50.795.566/0007-10
+
+III - CNES: 5281482
+
+IV - Endereço: Avenida Celso Garcia, nº 4.815, Bairro: Tatuapé, São Paulo/SP, CEP: 03.063-000.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos.
 

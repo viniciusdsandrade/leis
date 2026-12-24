@@ -33,8 +33,17 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8483.10.19</p></td>      <td rowspan="1" colspan="1"><p>034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.29.93</p></td>      <td rowspan="1" colspan="1"><p>004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.29.99</p></td>      <td rowspan="1" colspan="1"><p>477</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.29</p></td>      <td rowspan="1" colspan="1"><p>284</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8483.10.19 | 034 |
+| 8708.29.93 | 004 |
+| 8708.29.99 | 477 |
+| 9032.89.29 | 284 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8483.10.19</p></td>      <td rowspan="1" colspan="1"><p>035</p></td>      <td rowspan="1" colspan="1"><p>Conjunto virabrequim em aço (S30CDY7A) forjado, montado com esferas de aço, utilizado em veículos automóveis de passageiro com motor de combustão interna, responsável pela transformação do movimento linear do pistão em movimento de rotação resultando na propulsão do veículo, peso de 9,3 kg a 10,93 kg, comprimento total de 429,5 mm e curso de 89,0 mm.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.29.99</p></td>      <td rowspan="1" colspan="1"><p>551</p></td>      <td rowspan="1" colspan="1"><p>Estrutura interna da porta para ser utilizada do lado direito ou esquerdo, fabricada predominantemente em material plástico com reforço de fibra de vidro (PP-GF30), com guia de alumínio (AW-5182), equipada com mecanismo de fixação e movimentação do vidro, com dimensões aproximadas entre 600 mm a 608 mm x 527 mm a 745mm x 114 mm a 155 mm e peso aproximado de 1,729 kg, utilizada em veículos automotivos para transporte de passageiros; PN: 5A64363; 9450783; 5A64364; 9450784; 5A64367; 9450785, 5A64368.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.29</p></td>      <td rowspan="1" colspan="1"><p>372</p></td>      <td rowspan="1" colspan="1"><p>Módulo (ECU) de gerenciamento do sistema de ar-condicionado, 12 V, em plástico e placa de circuito eletrônico, para o conforto dos passageiros em veículos automóveis; PN 9874189, 5A7ED88, 5A73335, 5A6DD91, 5B67023.</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Descrição |
+| --- | --- | --- |
+| 8483.10.19 | 035 | Conjunto virabrequim em aço (S30CDY7A) forjado, montado com esferas de aço, utilizado em veículos automóveis de passageiro com motor de combustão interna, responsável pela transformação do movimento linear do pistão em movimento de rotação resultando na propulsão do veículo, peso de 9,3 kg a 10,93 kg, comprimento total de 429,5 mm e curso de 89,0 mm. |
+| 8708.29.99 | 551 | Estrutura interna da porta para ser utilizada do lado direito ou esquerdo, fabricada predominantemente em material plástico com reforço de fibra de vidro (PP-GF30), com guia de alumínio (AW-5182), equipada com mecanismo de fixação e movimentação do vidro, com dimensões aproximadas entre 600 mm a 608 mm x 527 mm a 745mm x 114 mm a 155 mm e peso aproximado de 1,729 kg, utilizada em veículos automotivos para transporte de passageiros; PN: 5A64363; 9450783; 5A64364; 9450784; 5A64367; 9450785, 5A64368. |
+| 9032.89.29 | 372 | Módulo (ECU) de gerenciamento do sistema de ar-condicionado, 12 V, em plástico e placa de circuito eletrônico, para o conforto dos passageiros em veículos automóveis; PN 9874189, 5A7ED88, 5A73335, 5A6DD91, 5B67023. |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55008/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55008/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55008"
-sha256_texto: "f9b63b628c858e1e793c03e4d529a575f3a5bec228a9dd0f1979858c27cdf3be"
+sha256_texto: "e46116f54ed4a6470251bb57126c4b3714b8e3ac077bf8f198ffd876c0890e01"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 12, de 7 de agosto de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>732.556.291-87</p>  		</td>  		<td>  			<p>Renata  			Rosemeire de Arruda Pedroso</p>  		</td>  		<td>  			<p>10521.720606/2014-43</p>  		</td>  	</tr>  </table>
+| CPF | NOME | Nº PROCESSO |
+| --- | --- | --- |
+| 732.556.291-87 | Renata Rosemeire de Arruda Pedroso | 10521.720606/2014-43 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

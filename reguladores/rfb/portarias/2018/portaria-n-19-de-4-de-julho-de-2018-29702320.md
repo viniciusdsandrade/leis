@@ -23,7 +23,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DIVINÓPOLIS/MG, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no artigo 5º, inciso II, da lei nº 9.964/2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de agosto de 2018, conforme os Despachos Decisórios exarados nos respectivos processos.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>20.656.625/0001-13</p></td><td><p>Chulipa Eletro Industrial Ltda</p></td><td><p>12882.000035/2016-15</p></td></tr><tr><td><p>17.923.830/0001-93</p></td><td><p>Fundição Diadema Ltda</p></td><td><p>10665.721647/2018-46</p></td></tr><tr><td><p>23.356.033/0001-74</p></td><td><p>Jadir Batista dos Santos</p></td><td><p>10665.721644/2018-11</p></td></tr><tr><td><p>66.196.965/0001-00</p></td><td><p>Panificadora Unipão Ltda</p></td><td><p>10665.721645/2018-57</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 20.656.625/0001-13 | Chulipa Eletro Industrial Ltda | 12882.000035/2016-15 |
+| 17.923.830/0001-93 | Fundição Diadema Ltda | 10665.721647/2018-46 |
+| 23.356.033/0001-74 | Jadir Batista dos Santos | 10665.721644/2018-11 |
+| 66.196.965/0001-00 | Panificadora Unipão Ltda | 10665.721645/2018-57 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

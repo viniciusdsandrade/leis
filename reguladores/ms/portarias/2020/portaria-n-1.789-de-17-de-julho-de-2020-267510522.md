@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR (R$) CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>VALOR</p><p>R$</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>Teresina</p></td><td><p>Hospital Universitário da Universidade Federal do Piauí</p></td><td><p>3285391</p></td><td><p>Municipal</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>30</p></td><td><p>480.000,00</p></td><td><p>1.440.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR (R$) CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 221100 | Teresina | Hospital Universitário da Universidade Federal do Piauí | 3285391 | Municipal | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 30 | 480.000,00 | 1.440.000,00 |

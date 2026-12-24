@@ -31,4 +31,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.438059/2017-54</p></td>      <td rowspan="1" colspan="1"><p>XXX.655.954.XX</p></td>      <td rowspan="1" colspan="1"><p>JOÃO GUTHEMBERGUE FREITAS BATISTA</p></td>      <td rowspan="1" colspan="1"><p>3101859</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MONTES CLARO</p></td>      <td rowspan="1" colspan="1"><p>06/02/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.438059/2017-54 | XXX.655.954.XX | JOÃO GUTHEMBERGUE FREITAS BATISTA | 3101859 | MG | MONTES CLARO | 06/02/2023 |

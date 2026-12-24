@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Inforvix Serviços de Informática Ltda - ME</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>07.092.191/0001-08</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1832015, nome: PDV_PAF_EC, versão: 1.0.0.2, código MD-5:</p> <p>5dda9fc73367c0d18db17c3ecb4dc585</p> <p>* PDV_PAF_ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Inforvix Serviços de Informática Ltda - ME | 07.092.191/0001-08 | Laudo de Análise Funcional de PAF-ECF número: POL1832015, nome: PDV\_PAF\_EC, versão: 1.0.0.2, código MD-5:<br>5dda9fc73367c0d18db17c3ecb4dc585<br>\* PDV\_PAF\_ECF |
 
 2\. UNIVERSIDADE CATÓLICA DOM BOSCO - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SOFTAD INFORMÁTICA E TREINAMENTO LTDA.</p> <p> </p> </td> <td> <p> </p> <p>08.040.168/0001-32</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0072015, nome: ADShop, versão: 3.83, código MD-5:</p> <p>590452333BA7A08954C0BB044797E788</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFTAD INFORMÁTICA E TREINAMENTO LTDA. | 08.040.168/0001-32 | Laudo de Análise Funcional de PAF-ECF número: UDB0072015, nome: ADShop, versão: 3.83, código MD-5:<br>590452333BA7A08954C0BB044797E788 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

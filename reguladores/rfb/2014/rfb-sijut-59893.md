@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59893"
-sha256_texto: "70af387bf18aa76c89c76dfcf0db4a8b773a5e0b73653581496d7c5615d83db6"
+sha256_texto: "57cef6103178ed1e6ed263ce219b9bc727a1e080ec24c071bb3477cfdadb7974"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 56, de 29 de dezembro de 2014
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, O Delegado da Receita Federal do Bras
 
 **Art. 1º.** INAPTA a inscrição no CNPJ – Cadastro Nacional da Pessoa Jurídica, por motivo de não ter sido localizada no endereço constante no CNPJ, o contribuinte abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.900.306/0001-18</p>  		</td>  		<td>  			<p>BELLCAM  			– LIMPEZA E SANEAMENTO EIRELI-EPP</p>  		</td>  		<td>  			<p>10140.723049/2014-05</p>  		</td>  	</tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO ADMINISTRATIVO |
+| --- | --- | --- |
+| 05.900.306/0001-18 | BELLCAM – LIMPEZA E SANEAMENTO EIRELI-EPP | 10140.723049/2014-05 |
 
 **Art. 2º.** É considerado inidôneo, não produzindo efeitos tributários em favor de terceiro interessado, o documento emitido por pessoa jurídica cuja inscrição no CNPJ tenha sido declarada inapta.
 

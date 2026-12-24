@@ -49,7 +49,24 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Procedimento:</p> 			</td> 			<td> 			<p>07.02.09.010-7 - TROCA DO PROCESSADOR DE FALA P/ IMPLANTE COCLEAR MULTICANAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Descrição:</p> 			</td> 			<td> 			<p>Consiste na troca do componente externo do implante coclear</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Complexidade:</p> 			</td> 			<td> 			<p>Não se aplica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Modalidade:</p> 			</td> 			<td> 			<p>01 - Ambulatorial</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instrumento de Registro:</p> 			</td> 			<td> 			<p>APAC (Proc. Principal)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tipo de Financiamento:</p> 			</td> 			<td> 			<p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Ambulatorial SA:</p> 			</td> 			<td> 			<p>R$ 15.983,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Ambulatorial Total:</p> 			</td> 			<td> 			<p>R$ 15.983,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Hospitalar SP:</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Hospitalar SH:</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Hospitalar Total:</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sexo:</p> 			</td> 			<td> 			<p>Ambos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Idade Mínima:</p> 			</td> 			<td> 			<p>Não se aplica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Idade Máxima:</p> 			</td> 			<td> 			<p>Não se aplica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Quantidade Máxima:</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço/classificação:</p> 			</td> 			<td> 			<p>107/008 - Serviço Especializado de Atenção às pessoas com Deficiência Auditiva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Habilitação:</p> 			</td> 			<td> 			<p>0305 - Atenção Especializada às pessoas com Deficiência Auditiva</p> 			</td> 		</tr> 	</tbody> </table>
+| Procedimento: | 07.02.09.010-7 - TROCA DO PROCESSADOR DE FALA P/ IMPLANTE COCLEAR MULTICANAL |
+| --- | --- |
+| Descrição: | Consiste na troca do componente externo do implante coclear |
+| Complexidade: | Não se aplica |
+| Modalidade: | 01 - Ambulatorial |
+| Instrumento de Registro: | APAC (Proc. Principal) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Valor Ambulatorial SA: | R$ 15.983,33 |
+| Valor Ambulatorial Total: | R$ 15.983,33 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| Sexo: | Ambos |
+| Idade Mínima: | Não se aplica |
+| Idade Máxima: | Não se aplica |
+| Quantidade Máxima: | 2 |
+| Serviço/classificação: | 107/008 - Serviço Especializado de Atenção às pessoas com Deficiência Auditiva |
+| Habilitação: | 0305 - Atenção Especializada às pessoas com Deficiência Auditiva |
 
 ## ANEXO II — CRITÉRIOS PARA AS TROCAS DOS PROCESSADORES DE FALA
 

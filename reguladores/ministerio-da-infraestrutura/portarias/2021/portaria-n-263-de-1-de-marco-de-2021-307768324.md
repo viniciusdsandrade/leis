@@ -35,4 +35,15 @@ DIOGO PILONI E SILVA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TABELA DE COORDENADAS 5 A - 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>LONGITUDE</p></td>      <td rowspan="1" colspan="1"><p>LATITUDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A1</p></td>      <td rowspan="1" colspan="1"><p>48°29'35.89"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'19.87"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B1</p></td>      <td rowspan="1" colspan="1"><p>48°29'37.23"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'19.21"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C1</p></td>      <td rowspan="1" colspan="1"><p>48°29'36.42"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'16.22"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D1</p></td>      <td rowspan="1" colspan="1"><p>48°29'35.49"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'16.47"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E1</p></td>      <td rowspan="1" colspan="1"><p>48°29'35.97"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'18.08"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F1</p></td>      <td rowspan="1" colspan="1"><p>48°29'35.40"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'18.38"S</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TABELA DE COORDENADAS 5 A - 1</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>ITEM</td><td>LONGITUDE</td><td>LATITUDE</td></tr>
+<tr><td>A1</td><td>48°29'35.89"O</td><td>1°26'19.87"S</td></tr>
+<tr><td>B1</td><td>48°29'37.23"O</td><td>1°26'19.21"S</td></tr>
+<tr><td>C1</td><td>48°29'36.42"O</td><td>1°26'16.22"S</td></tr>
+<tr><td>D1</td><td>48°29'35.49"O</td><td>1°26'16.47"S</td></tr>
+<tr><td>E1</td><td>48°29'35.97"O</td><td>1°26'18.08"S</td></tr>
+<tr><td>F1</td><td>48°29'35.40"O</td><td>1°26'18.38"S</td></tr>
+</table>

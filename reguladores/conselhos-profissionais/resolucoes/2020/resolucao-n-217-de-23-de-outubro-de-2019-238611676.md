@@ -31,13 +31,29 @@ CONSIDERANDO a manifestação favorável da Câmara de Controle Interno, mediant
 
 RECEITA
 
-<table><tr></tr><tr><td><p>6.2.1</p></td><td><p>Receitas Correntes</p></td><td><p>7.554.220,00</p></td></tr><tr><td><p>6.2.1.1</p></td><td><p>Receitas de Contribuições</p></td><td><p>6.261.574,00</p></td></tr><tr><td><p>6.2.1.2</p></td><td><p>Exploração de Bens e Serviços</p></td><td><p>314.135,00</p></td></tr><tr><td><p>6.2.1.3</p></td><td><p>Financeiras</p></td><td><p>710,931,00</p></td></tr><tr><td><p>6.2.1.4</p></td><td><p>Transferências</p></td><td><p>141.521,00</p></td></tr><tr><td><p>6.2.1.9</p></td><td><p>Outras Receitas Correntes</p></td><td><p>126.059,00</p></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>7.554.220,00</p></td></tr></table>
+| 6.2.1 | Receitas Correntes | 7.554.220,00 |
+| --- | --- | --- |
+| 6.2.1.1 | Receitas de Contribuições | 6.261.574,00 |
+| 6.2.1.2 | Exploração de Bens e Serviços | 314.135,00 |
+| 6.2.1.3 | Financeiras | 710,931,00 |
+| 6.2.1.4 | Transferências | 141.521,00 |
+| 6.2.1.9 | Outras Receitas Correntes | 126.059,00 |
+|  | TOTAL | 7.554.220,00 |
 
 Artigo 3º- A Despesa será realizada com observância do seguinte desdobramento sintético:
 
 DESPESA
 
-<table><tr></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>7.438.620,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>3.814.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>2.017.752,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>105.000,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributária e Contributivas</p></td><td><p>1.464.168,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>37.700,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>115.600,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>115.600,00</p></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>7.554.220,00</p></td></tr></table>
+| 6.3.1 | Despesas Correntes | 7.438.620,00 |
+| --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 3.814.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 2.017.752,00 |
+| 6.3.1.4 | Financeiras | 105.000,00 |
+| 6.3.1.6 | Tributária e Contributivas | 1.464.168,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 37.700,00 |
+| 6.3.2 | Despesas de Capital | 115.600,00 |
+| 6.3.2.1 | Investimentos | 115.600,00 |
+|  | TOTAL | 7.554.220,00 |
 
 Artigo 4°- Para abertura de Crédito Adicional será indispensável a indicação das fontes de recursos, ficando o Presidente autorizado a abrir Créditos Suplementares até o limite de 30% (vinte por cento) da despesa fixada.
 

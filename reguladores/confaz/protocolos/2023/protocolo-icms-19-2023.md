@@ -95,6 +95,12 @@ II - a quantidade na unidade de medida tributável do item efetivamente exportad
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Estabelecimento(s) depositante(s)</p> </td> </tr><tr><td> <p>1 - Petróleo Brasileiro S/A – PETROBRAS (REPLAN/SP) - CNPJ 33.000.167/0643-47</p> </td> </tr><tr><td> <p>2 - Petróleo Brasileiro S/A – PETROBRAS (REPAR/PR) - CNPJ 33.000.167/0809-70</p> </td> </tr><tr><td> <p>3 - Petróleo Brasileiro S/A – PETROBRAS (REFAP/RS) - CNPJ 33.000.167/0102-55</p> </td> </tr></tbody></table>
+Estabelecimento(s) depositante(s)
+
+1 - Petróleo Brasileiro S/A – PETROBRAS (REPLAN/SP) - CNPJ 33.000.167/0643-47
+
+2 - Petróleo Brasileiro S/A – PETROBRAS (REPAR/PR) - CNPJ 33.000.167/0809-70
+
+3 - Petróleo Brasileiro S/A – PETROBRAS (REFAP/RS) - CNPJ 33.000.167/0102-55
 
 Paraná - Renê de Oliveira Garcia Junior, Rio Grande do Sul - Pricilla Maria Santana, Santa Catarina - Cleverson Siewert, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.

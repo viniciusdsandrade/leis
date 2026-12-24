@@ -29,10 +29,16 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ruan Fernando Waiss</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Wagner Marçal Gallo</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Kauana Possamai</p></td>      <td rowspan="1" colspan="1"><p>7,16</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Ruan Fernando Waiss | 8,67 |
+| 2º | Wagner Marçal Gallo | 8,02 |
+| 3º | Kauana Possamai | 7,16 |
 
 Lista candidatos negros:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Wagner Marçal Gallo</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Wagner Marçal Gallo | 8,02 |
 
 CARLA CERDOTE DA SILVA

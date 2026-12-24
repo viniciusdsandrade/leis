@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54336/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54336"
-sha256_texto: "5172b19fb4494a65e9600d97598e62b3d11e18240a1290f556adabbcb5c73d82"
+sha256_texto: "3e92ac4d4870954b908539dcb291716d4f88ec7eb235b83cac78d84950970102"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 7, de 21 de julho de 2014
@@ -29,6 +29,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da competência de
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANINHA  			DO INTERIOR 600 ML</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANINHA  			DO INTERIOR 500 ML</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANINHA  			DO INTERIOR 970 ML</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANINHA  			DO INTERIOR 970 ML</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BEIJO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VODKA  			BLOODY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BEIJO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INTEROFF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>S</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| CANINHA DO INTERIOR 600 ML | De 376ml até 670ml | 2208.40.00 | C |
+| CANINHA DO INTERIOR 500 ML | De 376ml até 670ml | 2208.40.00 | D |
+| CANINHA DO INTERIOR 970 ML | De 671ml até 1000ml | 2208.40.00 | F |
+| CANINHA DO INTERIOR 970 ML | De 671ml até 1000ml | 2208.40.00 | H |
+| BEIJO | De 671ml até 1000ml | 2208.70.00 | L |
+| VODKA BLOODY | De 671ml até 1000ml | 2208.60.00 | L |
+| BEIJO | De 376ml até 670ml | 2208.70.00 | I |
+| INTEROFF | De 671ml até 1000ml | 2208.60.00 | S |
 
 HERBERT CAVALCANTE VASCONCÉLOS

@@ -29,7 +29,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 Classe D I, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAURIÊ FERREIRA MARTINS DALLORTO</p></td>      <td rowspan="1" colspan="1"><p>8,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BARBARA DELGADO AZEVEDO</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LUÍS CARLOS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LAURIÊ FERREIRA MARTINS DALLORTO | 8,38 |
+| 2º | BARBARA DELGADO AZEVEDO | 8,15 |
+| 3º | LUÍS CARLOS DE OLIVEIRA | 8,08 |
 
 1.2 - DEPARTAMENTO DE MATEMÁTICA
 
@@ -37,7 +41,10 @@ Classe D I, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral,
 
 Classe D I, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DEBORAH COTTA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>9,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE DE PAULA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>9,09</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DEBORAH COTTA OLIVEIRA | 9,38 |
+| 2º | CAROLINE DE PAULA RIBEIRO | 9,09 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

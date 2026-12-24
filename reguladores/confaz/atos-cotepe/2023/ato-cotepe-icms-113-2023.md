@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado da Bahi
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>BA</p> </td> <td> <p>GASOLINA</p> </td> <td> <p>TRANSFERÊNCIA</p> </td> <td> <p>42.150.391/0001-70</p> </td> <td> <p>001027389</p> </td> <td> <p>BRASKEM S/A</p> </td> <td> <p>1º.07.23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>16</td><td>BA</td><td>GASOLINA</td><td>TRANSFERÊNCIA</td><td>42.150.391/0001-70</td><td>001027389</td><td>BRASKEM S/A</td><td>1º.07.23</td></tr>
+</table>
 
 ”.
 

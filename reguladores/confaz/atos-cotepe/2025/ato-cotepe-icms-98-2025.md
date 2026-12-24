@@ -31,7 +31,12 @@ CONSIDERANDO as solicitações recebidas da Secretaria da Fazenda do Estados de 
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO</p> <p>(IMPORTAÇÃO/</p> <p>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÕES INTERNAS</p> </td> <td> <p>29.316.596/0002- 04</p> </td> <td> <p>28.452.997-4</p> </td> <td> <p>INPASA AGROINDUSTRIAL S/A</p> </td> <td> <p>26.05.2025</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÕES INTERNAS</p> </td> <td> <p>29.316.596/0006-20</p> </td> <td> <p>28.475.562-1</p> </td> <td> <p>INPASA AGROINDUSTRIAL S/A</p> </td> <td> <p>22.05.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES INTERNAS</td><td>29.316.596/0002- 04</td><td>28.452.997-4</td><td>INPASA AGROINDUSTRIAL S/A</td><td>26.05.2025</td></tr>
+<tr><td>5</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES INTERNAS</td><td>29.316.596/0006-20</td><td>28.475.562-1</td><td>INPASA AGROINDUSTRIAL S/A</td><td>22.05.2025</td></tr>
+</table>
 
 ”.
 
@@ -41,7 +46,11 @@ I – o item 223 ao campo referente ao Estado de São Paulo do Anexo II:
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO</p> <p>(IMPORTAÇÃO/</p> <p>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>223</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>52.187.096/0001-42</p> </td> <td> <p>125.673.668.115</p> </td> <td> <p>EVOLUA ETANOL COMERCIO EXTERIOR S A</p> </td> <td> <p>24.07.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>223</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>52.187.096/0001-42</td><td>125.673.668.115</td><td>EVOLUA ETANOL COMERCIO EXTERIOR S A</td><td>24.07.2025</td></tr>
+</table>
 
 ”;
 
@@ -51,7 +60,12 @@ a) os itens 5 e 6 ao campo referente ao Estado do Mato Grosso do Sul:
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>29.316.596/0002-04</p> </td> <td> <p>28.452.997-4</p> </td> <td> <p>INPASA AGROINDUSTRIAL S/A</p> </td> <td> <p>26.05.2025</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>29.316.596/0006-20</p> </td> <td> <p>28.475.562-1</p> </td> <td> <p>INPASA AGROINDUSTRIAL S/A</p> </td> <td> <p>22.05.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>MS</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>29.316.596/0002-04</td><td>28.452.997-4</td><td>INPASA AGROINDUSTRIAL S/A</td><td>26.05.2025</td></tr>
+<tr><td>6</td><td>MS</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>29.316.596/0006-20</td><td>28.475.562-1</td><td>INPASA AGROINDUSTRIAL S/A</td><td>22.05.2025</td></tr>
+</table>
 
 ”;
 
@@ -59,7 +73,15 @@ b) o item 4 ao campo referente ao Estado do São Paulo:
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>51.843.514/0001-40</p> </td> <td> <p>505.000.323.110</p> </td> <td> <p>TIETE AGROINDUSTRIAL S.A</p> </td> <td> <p>3.07.2025</p> </td> </tr><tr><td colspan="8"> <p>Nova redação do item 5 dada pelo Ato COTEPE/ICMS 104/25, efeitos a partir de 21.08.25</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>51.843.514/0096-00</p> </td> <td> <p>765.052.980.115</p> </td> <td> <p>TIETE AGROINDUSTRIAL S.A</p> </td> <td> <p>3.07.2025</p> </td> </tr><tr><td colspan="8"> <p>Redação original do item 5, efeitos de 4.08.25 a 20.08.25</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>51.843.514/0001-40</p> </td> <td> <p>505.000.323.110</p> </td> <td> <p>TIETE AGROINDUSTRIAL S.A</p> </td> <td> <p>3.07.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>SP</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>51.843.514/0001-40</td><td>505.000.323.110</td><td>TIETE AGROINDUSTRIAL S.A</td><td>3.07.2025</td></tr>
+<tr><td colspan="8">Nova redação do item 5 dada pelo Ato COTEPE/ICMS 104/25, efeitos a partir de 21.08.25</td></tr>
+<tr><td>5</td><td>SP</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>51.843.514/0096-00</td><td>765.052.980.115</td><td>TIETE AGROINDUSTRIAL S.A</td><td>3.07.2025</td></tr>
+<tr><td colspan="8">Redação original do item 5, efeitos de 4.08.25 a 20.08.25</td></tr>
+<tr><td>5</td><td>SP</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>51.843.514/0001-40</td><td>505.000.323.110</td><td>TIETE AGROINDUSTRIAL S.A</td><td>3.07.2025</td></tr>
+</table>
 
 ”.
 

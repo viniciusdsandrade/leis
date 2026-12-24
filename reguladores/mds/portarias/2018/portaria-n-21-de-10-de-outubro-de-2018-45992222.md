@@ -37,4 +37,19 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>QUANTIDADE DE MENAL DE VAGAS ACEITAS</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td></tr><tr><td><p>1</p></td><td><p>CE</p></td><td><p>Brejo Santo</p></td><td><p>150</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>2</p></td><td><p>CE</p></td><td><p>Cairús</p></td><td><p>100</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>3</p></td><td><p>CE</p></td><td><p>Cascavel</p></td><td><p>400</p></td><td><p>28/09/2018</p></td></tr><tr><td><p>4</p></td><td><p>CE</p></td><td><p>Ipaumirim</p></td><td><p>100</p></td><td><p>28/09/2018</p></td></tr><tr><td><p>5</p></td><td><p>CE</p></td><td><p>Itatira</p></td><td><p>100</p></td><td><p>29/09/2018</p></td></tr><tr><td><p>6</p></td><td><p>CE</p></td><td><p>Porteiras</p></td><td><p>100</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>7</p></td><td><p>MA</p></td><td><p>Olho D'Água das Cunhãs</p></td><td><p>100</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>8</p></td><td><p>MA</p></td><td><p>Poção de Pedras</p></td><td><p>100</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>9</p></td><td><p>MA</p></td><td><p>Rosário</p></td><td><p>100</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>10</p></td><td><p>MA</p></td><td><p>São Domingos do Maranhão</p></td><td><p>150</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>11</p></td><td><p>MA</p></td><td><p>Tuntum</p></td><td><p>150</p></td><td><p>29/09/2018</p></td></tr><tr><td><p>12</p></td><td><p>MA</p></td><td><p>Vargem Grande</p></td><td><p>150</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>13</p></td><td><p>PB</p></td><td><p>Alagoa Grande</p></td><td><p>150</p></td><td><p>27/09/2018</p></td></tr><tr><td><p>14</p></td><td><p>PB</p></td><td><p>Guarabira</p></td><td><p>200</p></td><td><p>28/09/2018</p></td></tr></table>
+|  | UF | MUNICÍPIO | QUANTIDADE DE MENAL DE VAGAS ACEITAS | DATA PREENCHIMENTO GESTÃO |
+| --- | --- | --- | --- | --- |
+| 1 | CE | Brejo Santo | 150 | 27/09/2018 |
+| 2 | CE | Cairús | 100 | 27/09/2018 |
+| 3 | CE | Cascavel | 400 | 28/09/2018 |
+| 4 | CE | Ipaumirim | 100 | 28/09/2018 |
+| 5 | CE | Itatira | 100 | 29/09/2018 |
+| 6 | CE | Porteiras | 100 | 27/09/2018 |
+| 7 | MA | Olho D'Água das Cunhãs | 100 | 27/09/2018 |
+| 8 | MA | Poção de Pedras | 100 | 27/09/2018 |
+| 9 | MA | Rosário | 100 | 27/09/2018 |
+| 10 | MA | São Domingos do Maranhão | 150 | 27/09/2018 |
+| 11 | MA | Tuntum | 150 | 29/09/2018 |
+| 12 | MA | Vargem Grande | 150 | 27/09/2018 |
+| 13 | PB | Alagoa Grande | 150 | 27/09/2018 |
+| 14 | PB | Guarabira | 200 | 28/09/2018 |

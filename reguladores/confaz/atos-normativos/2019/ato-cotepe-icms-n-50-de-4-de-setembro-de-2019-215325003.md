@@ -31,9 +31,27 @@ Diretor do CONFAZ
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2020</p></td></tr><tr><td><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td></tr><tr><td><p>I</p></td><td><p>2</p></td><td><p>3</p></td><td><p>2</p></td><td><p>1</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>II</p></td><td><p>3</p></td><td><p>4</p></td><td><p>3 e 4</p></td><td><p>2 e 3</p></td><td><p>5</p></td><td><p>2 e 3</p></td></tr><tr><td><p>III</p></td><td><p>6</p></td><td><p>5</p></td><td><p>5</p></td><td><p>6</p></td><td><p>6</p></td><td><p>4</p></td></tr><tr><td><p>IV</p></td><td><p>2,3,6</p></td><td><p>3,4,5</p></td><td><p>2,3,4,5</p></td><td><p>2,3,6</p></td><td><p>4,5,6</p></td><td><p>1,2,3,4</p></td></tr><tr><td><p>V - a</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr><tr><td><p>V - b</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td></tr></table>
+| CALENDÁRIO 2020 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JAN | FEV | MAR | ABR | MAI | JUN |
+| I | 2 | 3 | 2 | 1 | 4 | 1 |
+| II | 3 | 4 | 3 e 4 | 2 e 3 | 5 | 2 e 3 |
+| III | 6 | 5 | 5 | 6 | 6 | 4 |
+| IV | 2,3,6 | 3,4,5 | 2,3,4,5 | 2,3,6 | 4,5,6 | 1,2,3,4 |
+| V - a | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
+| V - b | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 |
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2020</p></td></tr><tr><td><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>I</p></td><td><p>1</p></td><td><p>3</p></td><td><p>1</p></td><td><p>1</p></td><td><p>3</p></td><td><p>1</p></td></tr><tr><td><p>II</p></td><td><p>2 e 3</p></td><td><p>4 e 5</p></td><td><p>2</p></td><td><p>2 e 5</p></td><td><p>4</p></td><td><p>2 e 3</p></td></tr><tr><td><p>III</p></td><td><p>6</p></td><td><p>6</p></td><td><p>3</p></td><td><p>6</p></td><td><p>5</p></td><td><p>4</p></td></tr><tr><td><p>IV</p></td><td><p>1,2,3,6</p></td><td><p>3,4,5,6</p></td><td><p>1,2,3</p></td><td><p>1,2,5,6</p></td><td><p>3,4,5</p></td><td><p>1,2,3,4</p></td></tr><tr><td><p>V - a</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr><tr><td><p>V - b</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td></tr></table>
+| CALENDÁRIO 2020 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JUL | AGO | SET | OUT | NOV | DEZ |
+| I | 1 | 3 | 1 | 1 | 3 | 1 |
+| II | 2 e 3 | 4 e 5 | 2 | 2 e 5 | 4 | 2 e 3 |
+| III | 6 | 6 | 3 | 6 | 5 | 4 |
+| IV | 1,2,3,6 | 3,4,5,6 | 1,2,3 | 1,2,5,6 | 3,4,5 | 1,2,3,4 |
+| V - a | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
+| V - b | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 |
 
 ".
 

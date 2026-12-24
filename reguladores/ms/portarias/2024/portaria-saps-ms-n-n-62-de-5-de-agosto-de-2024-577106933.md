@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000008421/2018-47</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRO ROMERO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1300860</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MAUÉS</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000008421/2018-47 | ALESSANDRO ROMERO DE OLIVEIRA | 1300860 | AM | MAUÉS |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000008421/2018-47</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRO ROMERO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1300860</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>JUTAÍ</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000008421/2018-47 | ALESSANDRO ROMERO DE OLIVEIRA | 1300860 | AM | JUTAÍ |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>RJ</p> </td> <td> <p>05.635.291/0002-99</p> </td> <td> <p>77.553.240</p> </td> <td> <p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>RJ</p> </td> <td> <p>05.635.291/0012-60</p> </td> <td> <p>77.601.449</p> </td> <td> <p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>RJ</p> </td> <td> <p>30.392.823/0001-70</p> </td> <td> <p>83.962.062</p> </td> <td> <p>RENAVI ENGENHARIA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>37</td><td>RJ</td><td>05.635.291/0002-99</td><td>77.553.240</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>38</td><td>RJ</td><td>05.635.291/0012-60</td><td>77.601.449</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>39</td><td>RJ</td><td>30.392.823/0001-70</td><td>83.962.062</td><td>RENAVI ENGENHARIA LTDA</td></tr>
+</table>
 
 ”.
 

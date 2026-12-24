@@ -23,6 +23,8 @@ Considerando o que determina o Artigo 2o da Instrução Normativa nº 22, de 20 
 
 Habilitar o Médico Veterinário abaixo discriminado para realizar a emissão de Guia de Trânsito Animal/GTA para Equídeos e Ruminantes exclusivamente em eventos pecuários com aglomeração de animais no âmbito do Estado do Pará, no(s) município(s) de Rio Maria e Xinguara, conforme prevê a Instrução Normativa nº 22, de 20 de junho de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VP</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VS</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUSCELINO FERREIRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>0354</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>     </tr>    </tbody>   </table>
+| NOME | N° CRMV-VP | UF-VP | N° CRMV-VS | UF-VS |
+| --- | --- | --- | --- | --- |
+| JUSCELINO FERREIRA DE SOUZA | 0354 | PA | XXX | XXX |
 
 MILTON LEITE ALVES DA CUNHA

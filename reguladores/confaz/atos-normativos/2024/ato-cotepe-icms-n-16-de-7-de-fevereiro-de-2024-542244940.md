@@ -23,7 +23,9 @@ O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polític
 
 **Art. 1º** O item 18 fica acrescido ao Anexo IV do Ato COTEPE/ICMS nº 26, de 27 de outubro de 2016, com a seguinte redação: "ANEXO IV BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>POLE COFFEE EXPORTACAO E IMPORTACAO LTDA</p></td>      <td rowspan="1" colspan="1"><p>07.953.619/0002-40</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 18 | POLE COFFEE EXPORTACAO E IMPORTACAO LTDA | 07.953.619/0002-40 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

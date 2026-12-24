@@ -53,11 +53,13 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>               8517.19.99        </p><p></p>                  </td>     <td>      <p>               Outros aparelhos    telefônicos e videofones, exceto telefone celular        </p><p></p>                  </td>     <td>      <p>               37,59        </p><p></p>                  </td>    </tr></table>
+| 8517.19.99 | Outros aparelhos telefônicos e videofones, exceto telefone celular | 37,59 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>               85.44 7413.00.00 7605        <br>        7614        </p><p></p>                  </td>     <td>      <p>               Fios, cabos (incluídos    os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos    os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com    peças de conexão; fios e cabos telefônicos e para transmissão de dados; cabos    de fibras ópticas, constituídos de fibras embainhadas individualmente, mesmo    com condutores elétricos ou munidos de peças de conexão; cordas, cabos,    tranças e semelhantes, de alumínio, não isolados para uso elétricos                      exceto para uso automotivo                 </p><p></p>                          </td>     <td>      <p>               22,30        </p><p></p>                  </td>    </tr></table>
+| 85.44 7413.00.00 7605<br>7614 | Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com peças de conexão; fios e cabos telefônicos e para transmissão de dados; cabos de fibras ópticas, constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio, não isolados para uso elétricos exceto para uso automotivo | 22,30 |
+| --- | --- | --- |
 
 (...)”
 
@@ -65,15 +67,19 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>                        8517.18.99                              </p><p></p>                  </td>     <td>      <p>                        Outros    aparelhos telefônicos e videofones, exceto telefone celular                              </p><p></p>                  </td>     <td>      <p>               37,59        </p><p></p>                  </td>    </tr></table>
+| 8517.18.99 | Outros aparelhos telefônicos e videofones, exceto telefone celular | 37,59 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        85.44         </p><p></p>                           <p>                        7413.00.00    76.05         <br>         76.14         </p><p></p>                           <p>                        74.08                              </p><p></p>                  </td>     <td>      <p>                        Fios,    cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não,    para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou    oxidados anodicamente), mesmo com peças de conexão; fios e cabos telefônicos    e para transmissão de dados; cabos de fibras ópticas, constituídos de fibras    embainhadas individualmente, mesmo com condutores elétricos ou munidos de    peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio e de    cobre, não isolados para uso elétricos,                                       exceto para uso    automotivo                              </p><p></p>                  </td>     <td>      <p>               22,30        </p><p></p>                  </td>    </tr></table>
+| 85.44<br>7413.00.00 76.05<br>76.14<br>74.08 | Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com peças de conexão; fios e cabos telefônicos e para transmissão de dados; cabos de fibras ópticas, constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio e de cobre, não isolados para uso elétricos, exceto para uso automotivo | 22,30 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>               85.04        </p><p></p>                  </td>     <td>      <p>                        Transformadores,    conversores, retificadores, bobinas de reatância e de auto indução, exceto os    transformadores de potência superior a 16 KVA, classificados nas subposições    8504.33.00 e 8504.34.00, os da subposição 8504.3, os reatores para lâmpadas    elétricas de descarga classificados na subposição 8504.10.00, os carregadores    de acumuladores NCM 8504.40.10, os equipamentos de alimentação ininterrupta    de energia (UPS ou “no break”), subposição 8504.40.40 e                                       os produtos de uso automotivo.                              </p><p></p>                  </td>     <td>      <p>               55,66        </p><p></p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>                        85.47                              </p><p></p>                  </td>     <td>      <p>                        Peças isolantes inteiramente de matérias    isolantes, ou com simples peças metálicas de montagem (suportes roscados, por    exemplo) incorporadas na massa, para máquinas, aparelhos e instalações    elétricas; tubos isoladores e suas peças de ligação, de metais comuns,    isolados interiormente                              </p><p></p>                  </td>     <td>      <p>                        63,94                                                              </p><p></p>                   <p>               </p><p>                  </p>                  </td>    </tr></table>
+| 85.04 | Transformadores, conversores, retificadores, bobinas de reatância e de auto indução, exceto os transformadores de potência superior a 16 KVA, classificados nas subposições 8504.33.00 e 8504.34.00, os da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados na subposição 8504.10.00, os carregadores de acumuladores NCM 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), subposição 8504.40.40 e os produtos de uso automotivo. | 55,66 |
+| --- | --- | --- |
+| 85.47 | Peças isolantes inteiramente de matérias isolantes, ou com simples peças metálicas de montagem (suportes roscados, por exemplo) incorporadas na massa, para máquinas, aparelhos e instalações elétricas; tubos isoladores e suas peças de ligação, de metais comuns, isolados interiormente | 63,94 |
 
 ”
 

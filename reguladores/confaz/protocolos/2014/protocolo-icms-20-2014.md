@@ -29,6 +29,11 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      10     </p>    </td>    <td>     <p>      Partes dos Refrigeradores, Congeladores e Mini    Adegas, descritos nos itens 2, 3, 4, 5, 6, 7, 8 e 9     </p>    </td>    <td>     <p>      8418.99.00     </p>    </td>   </tr><tr><td>     <p>      14     </p>    </td>    <td>     <p>      Partes das secadoras de roupas e centrífugas de    uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens    11, 12 e 92”     </p>    </td>    <td>     <p>      8421.9     </p>    </td>   </tr><tr><td>     <p>      50     </p>    </td>    <td>     <p>      Partes das chaleiras, ferros, fornos e outros aparelhos    eletrotérmicos da posição 85.16, descritos nos itens 42, 43, 44, 45, 46, 47, 48    e 49”     </p>    </td>    <td>     <p>      8516.90.00     </p>    </td>   </tr><tr><td>     <p>      83     </p>    </td>    <td>     <p>      Ventiladores, exceto os produtos de uso agrícola.     </p>    </td>    <td>     <p>      8414.5     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 10 | Partes dos Refrigeradores, Congeladores e Mini Adegas, descritos nos itens 2, 3, 4, 5, 6, 7, 8 e 9 | 8418.99.00 |
+| 14 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens 11, 12 e 92” | 8421.9 |
+| 50 | Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos itens 42, 43, 44, 45, 46, 47, 48 e 49” | 8516.90.00 |
+| 83 | Ventiladores, exceto os produtos de uso agrícola. | 8414.5 |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia útil do segundo mês subsequente ao da publicação.

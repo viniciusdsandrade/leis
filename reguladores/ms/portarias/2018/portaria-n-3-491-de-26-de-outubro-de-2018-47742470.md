@@ -55,4 +55,9 @@ GILBERTO OCCHI
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PB</p></td><td><p>Itaporanga</p></td><td><p>250700</p></td><td><p>7334354</p></td><td><p>USA</p></td><td><p>25000.178939/2013- 32</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>17901</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>PB</p></td><td><p>Itaporanga</p></td><td><p>250700</p></td><td><p>7334389</p></td><td><p>USB</p></td><td><p>25000.178939/2013-32</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>17901</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>PB</p></td><td><p>Serra Grande</p></td><td><p>251570</p></td><td><p>6967159</p></td><td><p>USB</p></td><td><p>25000.178939/2013-32</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>17901</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 327.708,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Itaporanga | 250700 | 7334354 | USA | 25000.178939/2013- 32 | Municipal | 82.51 | 17901 | R$ 116.652,00 |
+| PB | Itaporanga | 250700 | 7334389 | USB | 25000.178939/2013-32 | Municipal | 82.51 | 17901 | R$ 105.528,00 |
+| PB | Serra Grande | 251570 | 6967159 | USB | 25000.178939/2013-32 | Municipal | 82.51 | 17901 | R$ 105.528,00 |
+|  | TOTAL/ ANUAL |  |  |  |  |  |  |  | R$ 327.708,00 |

@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de São
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>343</p></td><td><p>SP</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>05495024000344</p></td><td><p>170085200111</p></td><td><p>AGRICOLA PONTE ALTA LTDA</p></td></tr><tr><td><p>344</p></td><td><p>SP</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>05495024000425</p></td><td><p>334036933119</p></td><td><p>AGRICOLA PONTE ALTA LTDA</p></td></tr><tr><td><p>345</p></td><td><p>SP</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>05495024000506</p></td><td><p>535667292116</p></td><td><p>AGRICOLA PONTE ALTA LTDA</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 343 | SP | SIM | SIM | 05495024000344 | 170085200111 | AGRICOLA PONTE ALTA LTDA |
+| 344 | SP | SIM | SIM | 05495024000425 | 334036933119 | AGRICOLA PONTE ALTA LTDA |
+| 345 | SP | SIM | SIM | 05495024000506 | 535667292116 | AGRICOLA PONTE ALTA LTDA |
 
 "
 

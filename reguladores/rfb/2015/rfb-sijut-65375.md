@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65375/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65375/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65375"
-sha256_texto: "04eeecb72bae1178b86f7f6310465fb9a84ee63bcd8da98874bd48256af0c58f"
+sha256_texto: "898f908b48ead59f5cca3ed6a210944b79d4c8f6bbc610114f009596ff39895a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/REC nº 7, de 19 de junho de 2015
@@ -25,7 +25,10 @@ O Inspetor da Receita Federal do Brasil no Recife, no uso da competência que lh
 
 Incluir no Registro de Ajudantes de Despachantes Aduaneiros as pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INSCRIÇÃO  			Nº</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.636</p>  		</td>  		<td>  			<p>Rinaldo  			Santos de Santana</p>  		</td>  		<td>  			<p>709.377.024-04</p>  		</td>  		<td>  			<p>10480.724905/2015-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.637</p>  		</td>  		<td>  			<p>José  			Victor Gonçalves marinho</p>  		</td>  		<td>  			<p>099.270.564-94</p>  		</td>  		<td>  			<p>10480.725791/2015-77</p>  		</td>  	</tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4A.0.636 | Rinaldo Santos de Santana | 709.377.024-04 | 10480.724905/2015-61 |
+| 4A.0.637 | José Victor Gonçalves marinho | 099.270.564-94 | 10480.725791/2015-77 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

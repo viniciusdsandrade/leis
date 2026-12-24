@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.100391/2023-97</p></td>      <td rowspan="1" colspan="1"><p>XXX.680.359-XX</p></td>      <td rowspan="1" colspan="1"><p>GIOVANI CASTANHO FERRO COSTA</p></td>      <td rowspan="1" colspan="1"><p>1305682</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.168268/2023-73</p></td>      <td rowspan="1" colspan="1"><p>XXX.623.492-XX</p></td>      <td rowspan="1" colspan="1"><p>UISLEI INACIO DE MELO</p></td>      <td rowspan="1" colspan="1"><p>1306140</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.100391/2023-97 | XXX.680.359-XX | GIOVANI CASTANHO FERRO COSTA | 1305682 | AM | MANAUS | 04/09/2023 |
+| 25000.168268/2023-73 | XXX.623.492-XX | UISLEI INACIO DE MELO | 1306140 | AM | PRESIDENTE FIGUEIREDO | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.100391/2023-97</p></td>      <td rowspan="1" colspan="1"><p>XXX.680.359-XX</p></td>      <td rowspan="1" colspan="1"><p>GIOVANI CASTANHO FERRO COSTA</p></td>      <td rowspan="1" colspan="1"><p>1305682</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>18/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.168268/2023-73</p></td>      <td rowspan="1" colspan="1"><p>XXX.623.492-XX</p></td>      <td rowspan="1" colspan="1"><p>UISLEI INACIO DE MELO</p></td>      <td rowspan="1" colspan="1"><p>1306140</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>14/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.100391/2023-97 | XXX.680.359-XX | GIOVANI CASTANHO FERRO COSTA | 1305682 | AM | PRESIDENTE FIGUEIREDO | 18/11/2024 |
+| 25000.168268/2023-73 | XXX.623.492-XX | UISLEI INACIO DE MELO | 1306140 | AM | MANAUS | 14/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

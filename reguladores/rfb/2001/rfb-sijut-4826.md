@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4826/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4826/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4826"
-sha256_texto: "29e65be1068ea61b8b57917b983bd72bca084e37040e498a2f510d81c4a6118e"
+sha256_texto: "bbb97d9628a165bb850d10dea4f72999fb3d4232b91e3173622c2cf64a477cb7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 49, de 5 de dezembro de 2001
@@ -31,6 +31,13 @@ Novembro/2001
 
 ------------------------------------------------------------ Moeda Cotação Compra R$ Cotação Venda R$ ------------------------------------------------------------ Dólar dos Estados Unidos 2,52790 2,52870 Franco Francês 0,345317 0,346158 Franco Suíço 1,53782 1,54078 Iene Japonês 0,020449 0,020492 Libra Esterlina 3,60476 3,61202 Marco Alemão 1,15815 1,16097 ------------------------------------------------------------
 
-<table>   <tr>    <td>    <p><strong>Moeda</strong></p>    </td>    <td>    <p><strong>Cotação Compra R$</strong></p>    </td>    <td>    <p><strong>Cotação Venda R$</strong></p>    </td>   </tr>   <tr>    <td>Dólar dos Estados Unidos</td>    <td>2,52790</td>    <td>2,52870</td>   </tr>   <tr>    <td>Franco Francês</td>    <td>0,345317</td>    <td>0,346158</td>   </tr>   <tr>    <td>Franco Suíço</td>    <td>1,53782</td>    <td>1,54078</td>   </tr>   <tr>    <td>Iene Japonês</td>    <td>0,020449</td>    <td>0,020492</td>   </tr>   <tr>    <td>Libra Esterlina</td>    <td>3,60476</td>    <td>3,61202</td>   </tr>   <tr>    <td>Marco Alemão</td>    <td>1,15815</td>    <td>1,16097</td>   </tr>  </table>
+| **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,52790 | 2,52870 |
+| Franco Francês | 0,345317 | 0,346158 |
+| Franco Suíço | 1,53782 | 1,54078 |
+| Iene Japonês | 0,020449 | 0,020492 |
+| Libra Esterlina | 3,60476 | 3,61202 |
+| Marco Alemão | 1,15815 | 1,16097 |
 
 JOSEFA MARIA COELHO MARQUES

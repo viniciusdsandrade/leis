@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST consid
 
 **Art. 1º** Fixar o limite máximo para o quadro de pessoal próprio do Serviço Geológico do Brasil - CPRM conforme o número de vagas descrito a seguir:
 
-<table><tr></tr><tr><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Quadro Geral</p></td></tr><tr><td><p>1.748</p></td><td><p>4</p></td><td><p>1.752</p></td></tr></table>
+| Quadro Permanente | Anistiados | Quadro Geral |
+| --- | --- | --- |
+| 1.748 | 4 | 1.752 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais federais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, ingressantes por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados contratados por prazo determinado e os empregados que estão afastados por doença, por acidente de trabalho ou por qualquer outra razão.
 

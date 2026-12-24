@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57782/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57782/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57782"
-sha256_texto: "c1baf62e1d3f028d082566efac28b8835e5d314061d4e36c06f20254b6e0660f"
+sha256_texto: "73ed0f77ef09c3c4b63899744b1cada81edc3fb30bdbe834647fd9d043cacaca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 56, de 30 de outubro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>73.834.483/0001-01</p>  		</td>  		<td>  			<p>ASSEMP  			GESTAO EMPRESARIAL LTDA</p>  		</td>  		<td>  			<p>10580.728622/2014-80</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.640.918/0001-03</p>  		</td>  		<td>  			<p>TC  			LOC ENGENHARIA E SERVIÇOS AMBIENTAIS LTDA</p>  		</td>  		<td>  			<p>10580.728855/2014-82</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 73.834.483/0001-01 | ASSEMP GESTAO EMPRESARIAL LTDA | 10580.728622/2014-80 |
+| 00.640.918/0001-03 | TC LOC ENGENHARIA E SERVIÇOS AMBIENTAIS LTDA | 10580.728855/2014-82 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

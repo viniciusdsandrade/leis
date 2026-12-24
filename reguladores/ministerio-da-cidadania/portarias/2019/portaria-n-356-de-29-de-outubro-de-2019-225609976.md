@@ -21,7 +21,13 @@ O Presidente da Fundação Nacional de Artes - Funarte, no uso das atribuições
 
 Tornar público o resultado final, conforme cláusula 10.11 do edital:
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MÓDULO</p></td><td><p>PROPONENTE</p></td><td><p>TÍTULO DO PROJETO</p></td><td><p>UF</p></td><td><p>CIDADE</p></td><td><p>PONT. FINAL</p></td></tr><tr><td><p>08</p></td><td><p>1</p></td><td><p>Elson de Assis Rabelo</p></td><td><p>Recuperação do Acervo de Voltaire Fraga</p></td><td><p>BA</p></td><td><p>Salvador</p></td><td><p>66,83</p></td></tr><tr><td><p>11</p></td><td><p>1</p></td><td><p>Juliana Bittencourt Bovolenta</p></td><td><p>Identificação e caracterização de fotografias de Militão Augusto de Azevedo</p></td><td><p>SP</p></td><td><p>Osasco</p></td><td><p>66,33</p></td></tr><tr><td><p>35</p></td><td><p>2</p></td><td><p>Millard Wesley Long Schisler</p></td><td><p>Práticas para a preservação de fotografias nativo digitais</p></td><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>69,33</p></td></tr><tr><td><p>25</p></td><td><p>2</p></td><td><p>Guilherme Vieira Pinto da Cunha</p></td><td><p>Retratistas do Morro: Sistema Modular de Digitalização, Armazenamento e Distribuição de Imagem</p></td><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>62,50</p></td></tr><tr><td><p>44</p></td><td><p>3</p></td><td><p>Camila Targino e Souza</p></td><td><p>Ambrotipia, a imagem imortal: história, produção e salvaguarda</p></td><td><p>PE</p></td><td><p>Recife</p></td><td><p>65,40</p></td></tr></table>
+| N° | MÓDULO | PROPONENTE | TÍTULO DO PROJETO | UF | CIDADE | PONT. FINAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08 | 1 | Elson de Assis Rabelo | Recuperação do Acervo de Voltaire Fraga | BA | Salvador | 66,83 |
+| 11 | 1 | Juliana Bittencourt Bovolenta | Identificação e caracterização de fotografias de Militão Augusto de Azevedo | SP | Osasco | 66,33 |
+| 35 | 2 | Millard Wesley Long Schisler | Práticas para a preservação de fotografias nativo digitais | SP | São Paulo | 69,33 |
+| 25 | 2 | Guilherme Vieira Pinto da Cunha | Retratistas do Morro: Sistema Modular de Digitalização, Armazenamento e Distribuição de Imagem | MG | Belo Horizonte | 62,50 |
+| 44 | 3 | Camila Targino e Souza | Ambrotipia, a imagem imortal: história, produção e salvaguarda | PE | Recife | 65,40 |
 
 Essa portaria entra em vigor na data da sua publicação no DOU e disponível na página eletrônica da Funarte: www.funarte.gov.br/editais.
 

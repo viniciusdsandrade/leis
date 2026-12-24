@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51144/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51144/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51144"
-sha256_texto: "2533d9542936f2c39fc64963be5795b5b77dbf01d9a81eb8bbf3b705fc684167"
+sha256_texto: "e335993189e12de6b292590e4ffc07ac140789e0b1a327642a27955f20a53598"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 84, de 26 de março de 2014
@@ -43,4 +43,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.258.349/0001-28</p>    </td>    <td>    <p>00.335.287/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>00.737.487/0001-90</p>    </td>    <td>    <p>00.998.787/0001-22</p>    </td>   </tr>   <tr>    <td>    <p>01.145.288/0001-55</p>    </td>    <td>    <p>01.863.160/0001-27</p>    </td>   </tr>   <tr>    <td>    <p>03.301.556/0001-06</p>    </td>    <td>    <p>03.468.792/0001-11</p>    </td>   </tr>   <tr>    <td>    <p>44.072.023/0001-87</p>    </td>    <td>    <p>46.289.914/0001-15</p>    </td>   </tr>   <tr>    <td>    <p>48.207.344/0001-00</p>    </td>    <td>    <p>50.590.520/0001-70</p>    </td>   </tr>   <tr>    <td>    <p>52.211.828/0001-92</p>    </td>    <td>    <p>54.193.073/0001-76</p>    </td>   </tr>   <tr>    <td>    <p>55.819.411/0001-03</p>    </td>    <td>    <p>56.125.859/0001-81</p>    </td>   </tr>   <tr>    <td>    <p>57.765.224/0001-01</p>    </td>    <td>    <p>58.543.463/0001-80</p>    </td>   </tr>   <tr>    <td>    <p>59.436.774/0001-02</p>    </td>    <td>    <p>59.954.818/0001-96</p>    </td>   </tr>   <tr>    <td>    <p>62.667.928/0001-81</p>    </td>    <td>    <p>65.560.955/0001-49</p>    </td>   </tr>   <tr>    <td>    <p>68.155.787/0001-02</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.258.349/0001-28 | 00.335.287/0001-00 |
+| --- | --- |
+| 00.737.487/0001-90 | 00.998.787/0001-22 |
+| 01.145.288/0001-55 | 01.863.160/0001-27 |
+| 03.301.556/0001-06 | 03.468.792/0001-11 |
+| 44.072.023/0001-87 | 46.289.914/0001-15 |
+| 48.207.344/0001-00 | 50.590.520/0001-70 |
+| 52.211.828/0001-92 | 54.193.073/0001-76 |
+| 55.819.411/0001-03 | 56.125.859/0001-81 |
+| 57.765.224/0001-01 | 58.543.463/0001-80 |
+| 59.436.774/0001-02 | 59.954.818/0001-96 |
+| 62.667.928/0001-81 | 65.560.955/0001-49 |
+| 68.155.787/0001-02 |  |

@@ -23,7 +23,10 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Altera parcialmente a portaria 07 e torna público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitória/ES</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de dezembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linhares/ES</p></td>      <td rowspan="1" colspan="1"><p>12 de dezembro de 2024</p></td>     </tr>    </tbody>   </table>
+| UNIDADES | DATAS |
+| --- | --- |
+| Vitória/ES | 10 e 11 de dezembro de 2024 |
+| Linhares/ES | 12 de dezembro de 2024 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

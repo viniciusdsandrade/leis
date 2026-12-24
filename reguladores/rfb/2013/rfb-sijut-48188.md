@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48188/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48188/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48188"
-sha256_texto: "0d44ac45f8148cb8ea9dda5d2d35b20590df219cea6383a73993da7637162d0a"
+sha256_texto: "b11ae9065751f073fd48139750d33ee0388634bba993c959c48aaade3f2ce6f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 4, de 27 de novembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.169.100/0001-46 </p>    </td>    <td>    <p>66.159.294/0001-07 </p>    </td>   </tr>  </table>
+| 00.169.100/0001-46 | 66.159.294/0001-07 |
+| --- | --- |

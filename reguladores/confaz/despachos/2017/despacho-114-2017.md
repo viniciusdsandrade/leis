@@ -27,6 +27,10 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MDC13 Desenvolvimento de Software e Processamento de Dados Ltda</p> </td> <td> <p> </p> <p>06.353.488/0001-17</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1912016,nome: MDC POS, versão: 5.15, código MD-5:</p> <p>9ED1FAFDC1872D4C86EFB2581023F95F *MDCPOS5</p> </td> </tr><tr><td> <p> </p> <p>Totvs S.A.</p> </td> <td> <p> </p> <p>53.113.791/0001-22</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0852017R1,nome: Protheus, versão: POL0852017, código MD-5:</p> <p>318022D007DF354542FC2977A32A476B</p> <p>*SIGAPAF</p> </td> </tr><tr><td> <p> </p> <p>IS Tecnologia e Sistemas Ltda - EPP</p> </td> <td> <p> </p> <p>21.940.870/0001-10</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0892017,nome: IS-PDV, versão: 2.00, código MD-5:</p> <p>5EFC598BEDDDB1DE0AC30B22595FAC67 * MPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MDC13 Desenvolvimento de Software e Processamento de Dados Ltda | 06.353.488/0001-17 | Laudo de Análise Funcional de PAF-ECF número:POL1912016,nome: MDC POS, versão: 5.15, código MD-5:<br>9ED1FAFDC1872D4C86EFB2581023F95F \*MDCPOS5 |
+| Totvs S.A. | 53.113.791/0001-22 | Laudo de Análise Funcional de PAF-ECF número:POL0852017R1,nome: Protheus, versão: POL0852017, código MD-5:<br>318022D007DF354542FC2977A32A476B<br>\*SIGAPAF |
+| IS Tecnologia e Sistemas Ltda - EPP | 21.940.870/0001-10 | Laudo de Análise Funcional de PAF-ECF número:POL0892017,nome: IS-PDV, versão: 2.00, código MD-5:<br>5EFC598BEDDDB1DE0AC30B22595FAC67 \* MPDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

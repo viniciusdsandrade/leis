@@ -29,7 +29,15 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Esp�
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>ES</p> </td> <td> <p>09.589.793/0006-05</p> </td> <td> <p>084.957.48-4</p> </td> <td> <p>ENAUTA PETRÓLEO E GÁS LTDA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>ES</p> </td> <td> <p>04.033.930/0004-45</p> </td> <td> <p>084.817.42-9</p> </td> <td> <p>ONGC CAMPOS LTDA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>ES</p> </td> <td> <p>04.033.930/0005-26</p> </td> <td> <p>084.817.43-7</p> </td> <td> <p>ONGC CAMPOS LTDA</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>ES</p> </td> <td> <p>09.589.793/0004-43</p> </td> <td> <p>084.957.49-2</p> </td> <td> <p>ENAUTA PETRÓLEO E GÁS LTDA</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>ES</p> </td> <td> <p>09.589.793/0005-24</p> </td> <td> <p>084.957.47-6</p> </td> <td> <p>ENAUTA PETRÓLEO E GÁS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>4</td><td>ES</td><td>09.589.793/0006-05</td><td>084.957.48-4</td><td>ENAUTA PETRÓLEO E GÁS LTDA</td></tr>
+<tr><td>5</td><td>ES</td><td>04.033.930/0004-45</td><td>084.817.42-9</td><td>ONGC CAMPOS LTDA</td></tr>
+<tr><td>6</td><td>ES</td><td>04.033.930/0005-26</td><td>084.817.43-7</td><td>ONGC CAMPOS LTDA</td></tr>
+<tr><td>7</td><td>ES</td><td>09.589.793/0004-43</td><td>084.957.49-2</td><td>ENAUTA PETRÓLEO E GÁS LTDA</td></tr>
+<tr><td>8</td><td>ES</td><td>09.589.793/0005-24</td><td>084.957.47-6</td><td>ENAUTA PETRÓLEO E GÁS LTDA</td></tr>
+</table>
 
 ”.
 

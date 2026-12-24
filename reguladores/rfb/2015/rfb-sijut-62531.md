@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62531/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62531/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62531"
-sha256_texto: "1163830f101d45ee2cf2f7128326af034d848cd4bb949b2008cace4edc7d1674"
+sha256_texto: "75f4a15ceb6a7e9a3a2fee13ac577cf56e6f32ece6d07e3866f5fecea578754d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 87, de 23 de março de 2015
@@ -25,11 +25,15 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A BAIXA DE OFÍCIO da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme artigos 27, II, b (inexistente de fato, por não ter sido localizada no endereço constante no CNPJ, bem como por não terem sido localizados os integrantes do seu QSA, seu representante no CNPJ e o preposto dele) e 31 da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p> INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.734995/2012-88</p>  		</td>  		<td>  			<p>12.072.102/0001-00</p>  		</td>  		<td>  			<p>WALENTE  			SEGURANÇA PRIVADA LTDA   			</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.734995/2012-88 | 12.072.102/0001-00 | WALENTE SEGURANÇA PRIVADA LTDA |
 
 **Art. 2º** - PROMOVER A BAIXA DE OFÍCIO da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme artigos 27, II, c (inexistente de fato, por se encontrar com as atividades paralisadas) e 31 da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p> INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10090.000633/0914-81</p>  		</td>  		<td>  			<p>12.645.988/0001-25</p>  		</td>  		<td>  			<p>RIO  			PONTE OURO IMPORTAÇÃO, COMÉRCIO E  			DISTRIBUIÇÃO DE PRODUTOS IMPORTADOS LTDA</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10090.000633/0914-81 | 12.645.988/0001-25 | RIO PONTE OURO IMPORTAÇÃO, COMÉRCIO E DISTRIBUIÇÃO DE PRODUTOS IMPORTADOS LTDA |
 
 **Art. 3º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

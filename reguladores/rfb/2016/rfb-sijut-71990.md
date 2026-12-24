@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71990/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71990/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71990"
-sha256_texto: "66e3ddcd6f63a75d959fe6bc91643f3b6e06e8dc702c77b0b36502984650e1c4"
+sha256_texto: "4b3500fb454b3b335fb63552d05f11783901eef08da6e9e36f437543d0976cb8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 6, de 4 de março de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Fica excluído do Regime Especial Unificado de Arrecadação de T
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>ADOLFO  			JOSE DA SILVA FILHO DISTRIBUIDORA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>05.769.587/0001-11</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | ADOLFO JOSE DA SILVA FILHO DISTRIBUIDORA |
+| --- | --- |
+| CNPJ | 05.769.587/0001-11 |
 
 Art. 2~~º~~ - Os efeitos da exclusão dar-se-ão a partir de dia 01/01/2012, data da opção pelo Simples Nacional, conforme disposto no artigo 76, inciso III, alínea “a”, da Resolução CGSN n~~º~~ 94/2011.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48485"
-sha256_texto: "e813391439ead9cd3526c7730c7677980d420f51ac071a59724be6686624b2fc"
+sha256_texto: "fda00c3406034f2bbd2a5994ca4df2a51e94b875f008771c465c2aef48086701"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 284, de 6 de dezembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>DLSH COMÉRCIO DE ARTIGOS DE    VESTUÁRIO LTDA.</p>    </td>    <td>    <p>09.102.437/0001-00</p>    </td>    <td>    <p>19515.722093/2013-88</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| DLSH COMÉRCIO DE ARTIGOS DE VESTUÁRIO LTDA. | 09.102.437/0001-00 | 19515.722093/2013-88 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 54, de 1º de outubro de 2013, publicado no DOU nº 192, de 3 de outubro de 2013, pág. 101, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

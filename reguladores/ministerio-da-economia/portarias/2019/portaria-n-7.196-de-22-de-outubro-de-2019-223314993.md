@@ -31,8 +31,104 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2015</p></td><td><p>Fortalecimento do Sistema Único de Saúde (SUS)</p></td><td><p>550.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 303</p></td><td><p>2015 4705</p></td><td><p>Apoio Financeiro para Aquisição e Distribuição de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>50.000.000</p></td></tr><tr><td><p>10 303</p></td><td><p>2015 4705 0001</p></td><td><p>Apoio Financeiro para Aquisição e Distribuição de Medicamentos do Componente Especializado da Assistência Farmacêutica - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>6</p></td><td><p>151</p></td><td><p>50.000.000</p></td></tr><tr><td><p>10 302</p></td><td><p>2015 8585</p></td><td><p>Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>500.000.000</p></td></tr><tr><td><p>10 302</p></td><td><p>2015 8585 0001</p></td><td><p>Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>500.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>31</p></td><td><p>6</p></td><td><p>100</p></td><td><p>250.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>41</p></td><td><p>6</p></td><td><p>100</p></td><td><p>240.153.807</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>41</p></td><td><p>6</p></td><td><p>151</p></td><td><p>9.846.193</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>550.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>550.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52911 - Fundo Aeronáutico</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>3.082.517</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>2058 2048</p></td><td><p>Manutenção e Suprimento de Material Aeronáutico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.082.517</p></td></tr><tr><td><p>05 151</p></td><td><p>2058 2048 0001</p></td><td><p>Manutenção e Suprimento de Material Aeronáutico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.082.517</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>3.082.517</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.082.517</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.082.517</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55901 - Fundo Nacional de Assistência Social</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2037</p></td><td><p>Consolidação do Sistema Único de Assistência Social (SUAS)</p></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 244</p></td><td><p>2037 219F</p></td><td><p>Ações de Proteção Social Especial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td><p>08 244</p></td><td><p>2037 219F 0001</p></td><td><p>Ações de Proteção Social Especial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>41</p></td><td><p>0</p></td><td><p>100</p></td><td><p>30.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>30.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>30.000.000</p></td></tr></table>
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2015 | Fortalecimento do Sistema Único de Saúde (SUS) | 550.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 303 | 2015 4705 | Apoio Financeiro para Aquisição e Distribuição de Medicamentos do Componente Especializado da Assistência Farmacêutica |  |  |  |  |  |  | 50.000.000 |
+| 10 303 | 2015 4705 0001 | Apoio Financeiro para Aquisição e Distribuição de Medicamentos do Componente Especializado da Assistência Farmacêutica - Nacional |  |  |  |  |  |  | 50.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 6 | 151 | 50.000.000 |
+| 10 302 | 2015 8585 | Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade |  |  |  |  |  |  | 500.000.000 |
+| 10 302 | 2015 8585 0001 | Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional |  |  |  |  |  |  | 500.000.000 |
+|  |  |  | S | 3 | 1 | 31 | 6 | 100 | 250.000.000 |
+|  |  |  | S | 3 | 1 | 41 | 6 | 100 | 240.153.807 |
+|  |  |  | S | 3 | 1 | 41 | 6 | 151 | 9.846.193 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 550.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 550.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52911 - Fundo Aeronáutico |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 3.082.517 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 151 | 2058 2048 | Manutenção e Suprimento de Material Aeronáutico |  |  |  |  |  |  | 3.082.517 |
+| 05 151 | 2058 2048 0001 | Manutenção e Suprimento de Material Aeronáutico - Nacional |  |  |  |  |  |  | 3.082.517 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 3.082.517 |
+| TOTAL - FISCAL | 3.082.517 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.082.517 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55901 - Fundo Nacional de Assistência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2037 | Consolidação do Sistema Único de Assistência Social (SUAS) | 30.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 244 | 2037 219F | Ações de Proteção Social Especial |  |  |  |  |  |  | 30.000.000 |
+| 08 244 | 2037 219F 0001 | Ações de Proteção Social Especial - Nacional |  |  |  |  |  |  | 30.000.000 |
+|  |  |  | S | 3 | 2 | 41 | 0 | 100 | 30.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 30.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 30.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26101 - Ministério da Educação - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2109</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Educação</p></td><td><p>523.236.324</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 122</p></td><td><p>2109 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>523.236.324</p></td></tr><tr><td><p>12 122</p></td><td><p>2109 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>523.236.324</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>8</p></td><td><p>100</p></td><td><p>523.236.324</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>523.236.324</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>523.236.324</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36201 - Fundação Oswaldo Cruz</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2115</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Saúde</p></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 331</p></td><td><p>2115 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.000.000</p></td></tr><tr><td><p>10 331</p></td><td><p>2115 212B 0033</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>6</p></td><td><p>151</p></td><td><p>1.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36211 - Fundação Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2115</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Saúde</p></td><td><p>6.346.193</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 331</p></td><td><p>2115 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.346.193</p></td></tr><tr><td><p>10 331</p></td><td><p>2115 212B 0001</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.346.193</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>6</p></td><td><p>151</p></td><td><p>6.346.193</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>6.346.193</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.346.193</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2115</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Saúde</p></td><td><p>52.500.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 331</p></td><td><p>2115 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>52.500.000</p></td></tr><tr><td><p>10 331</p></td><td><p>2115 212B 0053</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>52.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>6</p></td><td><p>151</p></td><td><p>52.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>52.500.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>52.500.000</p></td></tr></table>
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 26101 - Ministério da Educação - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2109 | Programa de Gestão e Manutenção do Ministério da Educação | 523.236.324 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 122 | 2109 20TP | Ativos Civis da União |  |  |  |  |  |  | 523.236.324 |
+| 12 122 | 2109 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 523.236.324 |
+|  |  |  | F | 1 | 1 | 90 | 8 | 100 | 523.236.324 |
+| TOTAL - FISCAL | 523.236.324 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 523.236.324 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 36201 - Fundação Oswaldo Cruz |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2115 | Programa de Gestão e Manutenção do Ministério da Saúde | 1.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 331 | 2115 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 1.000.000 |
+| 10 331 | 2115 212B 0033 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - No Estado do Rio de Janeiro |  |  |  |  |  |  | 1.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 6 | 151 | 1.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 36211 - Fundação Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2115 | Programa de Gestão e Manutenção do Ministério da Saúde | 6.346.193 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 331 | 2115 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 6.346.193 |
+| 10 331 | 2115 212B 0001 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 6.346.193 |
+|  |  |  | S | 3 | 1 | 90 | 6 | 151 | 6.346.193 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 6.346.193 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.346.193 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2115 | Programa de Gestão e Manutenção do Ministério da Saúde | 52.500.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 331 | 2115 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 52.500.000 |
+| 10 331 | 2115 212B 0053 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - No Distrito Federal |  |  |  |  |  |  | 52.500.000 |
+|  |  |  | S | 3 | 1 | 90 | 6 | 151 | 52.500.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 52.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 52.500.000 |  |  |  |  |  |  |  |  |

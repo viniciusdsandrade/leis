@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56386/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56386/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56386"
-sha256_texto: "847cf810e6a23699a0a70631f48217a58418003dd631af61204ec08d7dc3efac"
+sha256_texto: "5fe4cc6ca5e9a5277f003e2865999853da5cdc685a93b6124e76e56da8a6008a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 20, de 18 de setembro de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>NOME</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>Processo</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Josiane  					Rodrigues de Quevedo</p>  				</td>  				<td>  					<p>017.599.790-07</p>  				</td>  				<td>  					<p>11050.721585/2014-30</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>José  					Gabriel Andrade da Silva</p>  				</td>  				<td>  					<p>985.314.920-68</p>  				</td>  				<td>  					<p>11050.721617/2014-05</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Nicole  					Barenho Domingues</p>  				</td>  				<td>  					<p>013.629.720-02</p>  				</td>  				<td>  					<p>11050.721630/2014-56</p>  				</td>  			</tr>  		</table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Josiane Rodrigues de Quevedo | 017.599.790-07 | 11050.721585/2014-30 |
+| José Gabriel Andrade da Silva | 985.314.920-68 | 11050.721617/2014-05 |
+| Nicole Barenho Domingues | 013.629.720-02 | 11050.721630/2014-56 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

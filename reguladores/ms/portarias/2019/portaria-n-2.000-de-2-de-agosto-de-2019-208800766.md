@@ -49,4 +49,7 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>HOSPITAL DAS CLÍNICAS FAEPA</p></td><td><p>2082187</p></td><td><p>ESTADUAL</p></td><td><p>1</p></td><td><p>22</p></td><td><p>21</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL - UCINCo</p></td><td><p>91.980,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>91.980,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS DESABILITADOS | Nº DE LEITOS EXISTENTES | TOTAL Nº DE LEITOS | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | VALOR A SER DEDUZIDO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | RIBEIRÃO PRETO | HOSPITAL DAS CLÍNICAS FAEPA | 2082187 | ESTADUAL | 1 | 22 | 21 | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL - UCINCo | 91.980,00 |
+| TOTAL | 91.980,00 |  |  |  |  |  |  |  |  |  |

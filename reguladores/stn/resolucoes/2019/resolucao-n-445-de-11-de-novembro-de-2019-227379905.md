@@ -27,7 +27,12 @@ Os benefícios da RD n° 47/85 ficam estendidos, excepcionalmente, para o primei
 
 **Art. 2º** Alterar a redação do Código 120 do Anexo XXVIII do RAFCVS, conforme disposto a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Data limite assinatura do Aditivo Contratual</p></td><td><p>Data limite para assinatura do requerimento/</p><p>solicitação</p></td><td><p>Legislação</p></td></tr><tr><td><p>120</p></td><td><p>até 31/10/1985</p></td><td><p>09.08.85</p></td><td><p>RD 47/85</p></td></tr><tr><td></td><td></td><td><p>RJ = R ou RR = 10 a 12</p></td><td></td></tr><tr><td></td><td></td><td><p>2º mês anterior ao reajustamento</p></td><td></td></tr><tr><td></td><td><p>até 31/03/1986</p></td><td><p>até 31.03.1986</p></td><td><p>DD 1045-62 de 17/12/1985 COHABs e Órgãos Assemelhados e Institutos de Previdência, com reajuste no primeiro trimestre de 1986.</p></td></tr></table>
+| Código | Data limite assinatura do Aditivo Contratual | Data limite para assinatura do requerimento/<br>solicitação | Legislação |
+| --- | --- | --- | --- |
+| 120 | até 31/10/1985 | 09.08.85 | RD 47/85 |
+|  |  | RJ = R ou RR = 10 a 12 |  |
+|  |  | 2º mês anterior ao reajustamento |  |
+|  | até 31/03/1986 | até 31.03.1986 | DD 1045-62 de 17/12/1985 COHABs e Órgãos Assemelhados e Institutos de Previdência, com reajuste no primeiro trimestre de 1986. |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

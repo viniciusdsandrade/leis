@@ -29,4 +29,6 @@ Arthur Lira
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AUTORIZAÇÃO EM 2023</p><p>(Anexo V - Lei n. 14.535 de 2023)</p></td>      <td rowspan="1" colspan="1"><p>PROVIMENTOS EM</p><p>2023</p><p>(Cargos efetivos)</p></td>      <td rowspan="1" colspan="1"><p>SALDO DA AUTORIZAÇÃO</p><p>DE 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>139</p></td>     </tr>    </tbody>   </table>
+| AUTORIZAÇÃO EM 2023<br>(Anexo V - Lei n. 14.535 de 2023) | PROVIMENTOS EM<br>2023<br>(Cargos efetivos) | SALDO DA AUTORIZAÇÃO<br>DE 2023 |
+| --- | --- | --- |
+| 140 | 1 | 139 |

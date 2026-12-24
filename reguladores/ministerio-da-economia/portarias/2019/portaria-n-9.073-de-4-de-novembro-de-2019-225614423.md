@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art. 1º da Portaria SDCI/MDIC nº 84, de 25 de setembro de 2017, o modelo de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho transmissor para comunicação com a central de alarme, via rádio-frequência (RF)</p></td><td><p>TRANSMISSOR UNIVERSAL TX 8000</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho transmissor para comunicação com a central de alarme, via rádio-frequência (RF) | TRANSMISSOR UNIVERSAL TX 8000 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

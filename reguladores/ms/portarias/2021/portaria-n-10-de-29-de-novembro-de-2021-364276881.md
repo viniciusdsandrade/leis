@@ -29,13 +29,42 @@ Considerando o constante dos autos do processo nº 25000.173216/2021-57, resolve
 
 GEAP Autogestão em Saúde - ANS nº 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Danielle da Silva Neto</p></td>      <td rowspan="1" colspan="1"><p>036.432.251-99</p></td>      <td rowspan="1" colspan="1"><p>CRM - MT 008321</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denise do Valle Galvão</p></td>      <td rowspan="1" colspan="1"><p>009.811.527-83</p></td>      <td rowspan="1" colspan="1"><p>CRM - ES 006801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elizabeth Souza Piccirilli</p></td>      <td rowspan="1" colspan="1"><p>051.570.324-98</p></td>      <td rowspan="1" colspan="1"><p>CRM - AC 0002168</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fabian Cuadal Navarro Magalhaes</p></td>      <td rowspan="1" colspan="1"><p>022.295.419-19</p></td>      <td rowspan="1" colspan="1"><p>CRM - MT 5220</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Giovana Teixeira de Sá</p></td>      <td rowspan="1" colspan="1"><p>146.968258-33</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.188.504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ingrid Brazuna Rosa</p></td>      <td rowspan="1" colspan="1"><p>877.881.791-91</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.204.499</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lais Amelia Moura de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>866.657.742-49</p></td>      <td rowspan="1" colspan="1"><p>CRM - RR 001550</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Aparecida de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>002.930.787-26</p></td>      <td rowspan="1" colspan="1"><p>CRM - ES 5646</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana da Costa Mattos</p></td>      <td rowspan="1" colspan="1"><p>074.590.957-45</p></td>      <td rowspan="1" colspan="1"><p>COREN - RR 000.120357</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Miriam Terezinha Tavares Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>282.039.398-56</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.156.877</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ronan Fernando de Andrade</p></td>      <td rowspan="1" colspan="1"><p>029.042.731-23</p></td>      <td rowspan="1" colspan="1"><p>CRM - TO 004421</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Veronica Nascimento Silva</p></td>      <td rowspan="1" colspan="1"><p>348.493.512-04</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 3047</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Danielle da Silva Neto | 036.432.251-99 | CRM - MT 008321 |
+| Denise do Valle Galvão | 009.811.527-83 | CRM - ES 006801 |
+| Elizabeth Souza Piccirilli | 051.570.324-98 | CRM - AC 0002168 |
+| Fabian Cuadal Navarro Magalhaes | 022.295.419-19 | CRM - MT 5220 |
+| Giovana Teixeira de Sá | 146.968258-33 | COREN - SP 000.188.504 |
+| Ingrid Brazuna Rosa | 877.881.791-91 | COREN - DF 000.204.499 |
+| Lais Amelia Moura de Oliveira | 866.657.742-49 | CRM - RR 001550 |
+| Luciana Aparecida de Oliveira | 002.930.787-26 | CRM - ES 5646 |
+| Luciana da Costa Mattos | 074.590.957-45 | COREN - RR 000.120357 |
+| Miriam Terezinha Tavares Rodrigues | 282.039.398-56 | COREN - RO 000.156.877 |
+| Ronan Fernando de Andrade | 029.042.731-23 | CRM - TO 004421 |
+| Veronica Nascimento Silva | 348.493.512-04 | CRM - RO 3047 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditores das Operadoras de Planos e Seguros de Saúde abaixo relacionados:
 
 GEAP Autogestão em Saúde - ANS nº 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andreia Freire Magalhães</p></td>      <td rowspan="1" colspan="1"><p>091.113.938-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela Carvalho Roque</p></td>      <td rowspan="1" colspan="1"><p>045.452.927-98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe Teixeira da Silva</p></td>      <td rowspan="1" colspan="1"><p>070.453.327-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Franciane Freitas Pereira Demuelenaere</p></td>      <td rowspan="1" colspan="1"><p>034.395.376-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabel Rosa Kamel Parslow</p></td>      <td rowspan="1" colspan="1"><p>122.068187-36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Izaque Benedito Miranda Batista</p></td>      <td rowspan="1" colspan="1"><p>080.211.357-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Santos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>095.350.287-23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Antonio Bataglin Dalcastel</p></td>      <td rowspan="1" colspan="1"><p>775.143.949-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Cesar Eduardo Ocampos Diaz</p></td>      <td rowspan="1" colspan="1"><p>982.686.601-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Margareth Lacerda Dutra</p></td>      <td rowspan="1" colspan="1"><p>958.756.036-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Elizabeth de Araujo</p></td>      <td rowspan="1" colspan="1"><p>600.127.907-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marlene Evangelista Breder</p></td>      <td rowspan="1" colspan="1"><p>610.137.651-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercia Maria Gomes Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>343.098.454-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nilmo Sabino de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>732.933.187-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vera Lucia Pinho Pimentel</p></td>      <td rowspan="1" colspan="1"><p>773.473.827-34</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| Andreia Freire Magalhães | 091.113.938-90 |
+| Daniela Carvalho Roque | 045.452.927-98 |
+| Felipe Teixeira da Silva | 070.453.327-85 |
+| Franciane Freitas Pereira Demuelenaere | 034.395.376-50 |
+| Isabel Rosa Kamel Parslow | 122.068187-36 |
+| Izaque Benedito Miranda Batista | 080.211.357-51 |
+| Luciana Santos Carvalho | 095.350.287-23 |
+| Luis Antonio Bataglin Dalcastel | 775.143.949-15 |
+| Luis Cesar Eduardo Ocampos Diaz | 982.686.601-63 |
+| Margareth Lacerda Dutra | 958.756.036-15 |
+| Maria Elizabeth de Araujo | 600.127.907-10 |
+| Marlene Evangelista Breder | 610.137.651-68 |
+| Mercia Maria Gomes Ribeiro | 343.098.454-87 |
+| Nilmo Sabino de Oliveira | 732.933.187-20 |
+| Vera Lucia Pinho Pimentel | 773.473.827-34 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

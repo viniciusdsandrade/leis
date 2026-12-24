@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67454/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67454/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67454"
-sha256_texto: "234b82e60fe09b279b9347b4f8ff7073ddb43927438f567e1c199d69e3d7206d"
+sha256_texto: "a6a4fadb364a1584d13fa66d137f03b4598b4aba25001e25ce5540770dd70d20"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 55, de 26 de agosto de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) das empresas abaixo identificadas, em virtude de não terem sido localizadas no endereço constante do CNPJ.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.598.966/0001-23</p>  		</td>  		<td>  			<p>MCL  			SALÃO DE BELEZA LTDA - ME</p>  		</td>  		<td>  			<p>10580.726933/2015-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.405.863/0001-50</p>  		</td>  		<td>  			<p>MERCADINHO  			INVICTO LTDA-ME</p>  		</td>  		<td>  			<p>10580.726935/2015-84</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.598.966/0001-23 | MCL SALÃO DE BELEZA LTDA - ME | 10580.726933/2015-95 |
+| 08.405.863/0001-50 | MERCADINHO INVICTO LTDA-ME | 10580.726935/2015-84 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -25,4 +25,27 @@ PEDRO CESAR NUNES F. M. DE SOUSA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>UNIDADE</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p>GABINETE PESSOAL DO PRESIDENTE DA REPÚBLICA</p></td><td><p>GPPR</p></td></tr><tr><td><p>GABINETE ADJUNTO DE GESTÃO INTERNA</p></td><td><p>GAGI</p></td></tr><tr><td><p>Coordenação-Geral de Administração Interna</p></td><td><p>CGAI</p></td></tr><tr><td><p>Coordenação de Pessoal e Logística</p></td><td><p>Copel</p></td></tr><tr><td><p>Divisão de Pessoal</p></td><td><p>DPe</p></td></tr><tr><td><p>Divisão de Diárias e Passagens</p></td><td><p>DDP</p></td></tr><tr><td><p>Divisão de Logística</p></td><td><p>DLog</p></td></tr><tr><td><p>Coordenação de Documentação Institucional e Protocolo</p></td><td><p>Codip</p></td></tr><tr><td><p>Divisão de Documentação Institucional</p></td><td><p>DDI</p></td></tr><tr><td><p>Divisão de Protocolo</p></td><td><p>DPro</p></td></tr><tr><td><p>GABINETE ADJUNTO DE DOCUMENTAÇÃO HISTÓRICA</p></td><td><p>GADH</p></td></tr><tr><td><p>Coordenação-Geral de Documentação Histórica</p></td><td><p>CGDH</p></td></tr><tr><td><p>Coordenação dos Acervos Arquivístico e Bibliográfico</p></td><td><p>CAAB</p></td></tr><tr><td><p>Coordenação de Administração</p></td><td><p>CA</p></td></tr><tr><td><p>Coordenação do Acervo Museológico</p></td><td><p>CAM</p></td></tr><tr><td><p>Divisão de Documentação do Acervo Museológico</p></td><td><p>DDAM</p></td></tr><tr><td><p>Serviço de Documentação do Acervo Arquivístico e Museológico</p></td><td><p>SDAAM</p></td></tr><tr><td><p>GABINETE REGIONAL DO RIO DE JANEIRO</p></td><td><p>GRRJ</p></td></tr><tr><td><p>AJUDÂNCIA DE ORDENS</p></td><td><p>AjO</p></td></tr><tr><td><p>GABINETE ADJUNTO DE AGENDA</p></td><td><p>GAA</p></td></tr><tr><td><p>GABINETE ADJUNTO DE INFORMAÇÕES</p></td><td><p>GAI</p></td></tr><tr><td><p>CERIMONIAL DA PRESIDÊNCIA DA REPÚBLICA</p></td><td><p>CPR</p></td></tr></table>
+| **UNIDADE** | **SIGLA** |
+| --- | --- |
+| GABINETE PESSOAL DO PRESIDENTE DA REPÚBLICA | GPPR |
+| GABINETE ADJUNTO DE GESTÃO INTERNA | GAGI |
+| Coordenação-Geral de Administração Interna | CGAI |
+| Coordenação de Pessoal e Logística | Copel |
+| Divisão de Pessoal | DPe |
+| Divisão de Diárias e Passagens | DDP |
+| Divisão de Logística | DLog |
+| Coordenação de Documentação Institucional e Protocolo | Codip |
+| Divisão de Documentação Institucional | DDI |
+| Divisão de Protocolo | DPro |
+| GABINETE ADJUNTO DE DOCUMENTAÇÃO HISTÓRICA | GADH |
+| Coordenação-Geral de Documentação Histórica | CGDH |
+| Coordenação dos Acervos Arquivístico e Bibliográfico | CAAB |
+| Coordenação de Administração | CA |
+| Coordenação do Acervo Museológico | CAM |
+| Divisão de Documentação do Acervo Museológico | DDAM |
+| Serviço de Documentação do Acervo Arquivístico e Museológico | SDAAM |
+| GABINETE REGIONAL DO RIO DE JANEIRO | GRRJ |
+| AJUDÂNCIA DE ORDENS | AjO |
+| GABINETE ADJUNTO DE AGENDA | GAA |
+| GABINETE ADJUNTO DE INFORMAÇÕES | GAI |
+| CERIMONIAL DA PRESIDÊNCIA DA REPÚBLICA | CPR |

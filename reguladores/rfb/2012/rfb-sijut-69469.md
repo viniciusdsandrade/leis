@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69469/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69469/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69469"
-sha256_texto: "31667dfeca9afb2bd2df1af4fedb709cf3f5fd39a85fe89e97e39a3d8beba80a"
+sha256_texto: "bd269256e112af81a5c59e8829f055b1d09bb9baabd15a1368264b7c8cca735e"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 86, de 21 de março de 2012
@@ -27,7 +27,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.126.683/0001-39  			  			</p>  		</td>  		<td>  			<p>FRIGORÍFICO  			TAQUARITINGA LTDA   			</p>  		</td>  		<td>  			<p>10880.001316/2007-99  			  			</p>  		</td>  		<td>  			<p>01/04/2012  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 72.126.683/0001-39 | FRIGORÍFICO TAQUARITINGA LTDA | 10880.001316/2007-99 | 01/04/2012 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

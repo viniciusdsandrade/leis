@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48668/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48668/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48668"
-sha256_texto: "b6d60b613b3e4a3bd96ce44d3f1afa817793b2258ee4dca5f9fb45baadb442b7"
+sha256_texto: "f827625c55dc69f29e81b2cf5d2527138c09bcd454782f83ce72aef767fbffab"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 79, de 12 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 Nulidade da empresa abaixo relacionada, em razão de vício no ato cadastral.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>16.669.118/0001-47 </p>    </td>    <td>    <p>GERALDO JOSÉ DE VASCONCELOS    SILVA 86160010778 </p>    </td>    <td>    <p>10580.730566/2013-62 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 16.669.118/0001-47 | GERALDO JOSÉ DE VASCONCELOS SILVA 86160010778 | 10580.730566/2013-62 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

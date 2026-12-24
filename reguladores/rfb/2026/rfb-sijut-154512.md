@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154512
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154512/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154512"
-sha256_texto: "5dbea7a4f46ea075a8a4afa3da34c5a3e8f0943b9ec7d527ed38602d6eb85f07"
+sha256_texto: "99ca101c67f0817d25ecae4413d97da9a94fd2998708fb44a2c925e040860aae"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Coana nº 148, de 9 de novembro de 2026
@@ -37,4 +37,10 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td colspan="3">    <p>CONTRATOS</p>    </td>   </tr>   <tr>    <td>    <p>EMPRESA    DE COMÉRCIO ELETRÔNICO</p>    </td>    <td colspan="2">    <p>DEMIAN E    FAGUNDES LTDA</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td colspan="2">    <p>60.716.323/0001-08</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>TRANSPORTADORA(S)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td>    <p>EMPRESA    BRASILEIRA DE CORREIOS E TELÉGRAFOS</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td>    <p>34.028.316/0001-03</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td>EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">DEMIAN E FAGUNDES LTDA</td></tr>
+<tr><td>CNPJ/TIN</td><td colspan="2">60.716.323/0001-08</td></tr>
+<tr><td rowspan="2">TRANSPORTADORA(S)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS</td></tr>
+<tr><td>CNPJ/TIN</td><td>34.028.316/0001-03</td></tr>
+</table>

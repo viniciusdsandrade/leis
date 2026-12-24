@@ -141,6 +141,10 @@ ANEXO ÚNICO
 
 RELAÇÃO DE CEINTS
 
-<table><tr></tr><tr><td><p>CEINT</p></td><td><p>CNPJ</p></td><td><p>COD RECINTO (*)</p></td></tr><tr><td><p>Empresa Brasileira de Correios e Telégrafos.</p><p>Centro Internacional de São Paulo Metropolitana - DR/SPM</p><p>Rua Mergenthaler, 568, Bloco III, 5º andar, Vila Leopoldina</p><p>05311-030 - São Paulo/SP</p></td><td><p>34.028.316/7105-85</p></td><td><p>0817900-0</p></td></tr><tr><td><p>Empresa Brasileira de Correios e Telégrafos</p><p>Centro Internacional de Curitiba - DR/PR</p><p>Rua Salgado Filho, 476, Jardim Amélia</p><p>83330-972 - Pinhais/PR</p></td><td><p>34.028.316/9148-22</p></td><td><p>0917900-3</p></td></tr><tr><td><p>Empresa Brasileira de Correios e Telégrafos</p><p>Centro Internacional do Rio de Janeiro - DR/RJ</p><p>Endereço: Est. Galeão, s/n, Ilha do Governador</p><p>21941-510 - Rio de Janeiro/RJ</p></td><td><p>34.028.316/7189-93</p></td><td><p>0717700-3</p></td></tr></table>
+| CEINT | CNPJ | COD RECINTO (\*) |
+| --- | --- | --- |
+| Empresa Brasileira de Correios e Telégrafos.<br>Centro Internacional de São Paulo Metropolitana - DR/SPM<br>Rua Mergenthaler, 568, Bloco III, 5º andar, Vila Leopoldina<br>05311-030 - São Paulo/SP | 34.028.316/7105-85 | 0817900-0 |
+| Empresa Brasileira de Correios e Telégrafos<br>Centro Internacional de Curitiba - DR/PR<br>Rua Salgado Filho, 476, Jardim Amélia<br>83330-972 - Pinhais/PR | 34.028.316/9148-22 | 0917900-3 |
+| Empresa Brasileira de Correios e Telégrafos<br>Centro Internacional do Rio de Janeiro - DR/RJ<br>Endereço: Est. Galeão, s/n, Ilha do Governador<br>21941-510 - Rio de Janeiro/RJ | 34.028.316/7189-93 | 0717700-3 |
 
 (\*) O código do recinto com o respectivo dígito verificador é de utilização obrigatória no preenchimento do campo "número de referência" do DARF.

@@ -35,7 +35,11 @@ CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 03 18 MG 08</p></td></tr><tr><td><p>XII - membro: Felipe Becker Magalhães, cirurgião cardiovascular, CRM 49990;</p></td></tr><tr><td><p>XIII - membro: Vinicius Gonçalves Loureiro, cirurgião cardiovascular, CRM 40244.</p></td></tr></table>
+Nº do SNT 1 03 18 MG 08
+
+XII - membro: Felipe Becker Magalhães, cirurgião cardiovascular, CRM 49990;
+
+XIII - membro: Vinicius Gonçalves Loureiro, cirurgião cardiovascular, CRM 40244.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 3° da Portaria nº 509/SAS/MS, de 17 de abril de 2019, publicada no Diário Oficial da União nº 79, de 25 de abril de 2019, Seção 1, página 50, o membro a seguir:
 
@@ -43,7 +47,9 @@ CORAÇÃO: 24.11
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 03 19 MS 02</p></td></tr><tr><td><p>VIII - membro: Eduardo Campos Valentim, cirurgião cardiovascular, CRM 6970.</p></td></tr></table>
+Nº do SNT 1 03 19 MS 02
+
+VIII - membro: Eduardo Campos Valentim, cirurgião cardiovascular, CRM 6970.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 15 da Portaria nº 1.962/SAS/MS, de 19 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, páginas 947 e 948, o membro a seguir:
 
@@ -51,7 +57,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 12 99 SP 66</p></td></tr><tr><td><p>XII - membro: Herton Rodrigo Tavares Costa, Ortopedista e Traumatologista, CRM 125898.</p></td></tr></table>
+Nº do SNT 1 12 99 SP 66
+
+XII - membro: Herton Rodrigo Tavares Costa, Ortopedista e Traumatologista, CRM 125898.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

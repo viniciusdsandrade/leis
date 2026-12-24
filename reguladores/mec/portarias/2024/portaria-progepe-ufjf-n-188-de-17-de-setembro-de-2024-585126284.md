@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 53: Departamento de Internato - Processo nº 23071.921092/2024-19 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUISA LEITÃO DE FARIA</p></td>      <td rowspan="1" colspan="1"><p>7,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA BASTOS LAPA</p></td>      <td rowspan="1" colspan="1"><p>5,88</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUISA LEITÃO DE FARIA | 7,67 |
+| 2º | CAMILA BASTOS LAPA | 5,88 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

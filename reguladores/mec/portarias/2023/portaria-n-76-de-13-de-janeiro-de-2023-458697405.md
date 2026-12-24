@@ -23,9 +23,57 @@ O REITOR DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA, no uso de suas atribui�
 
 Homologar o resultado final do Concurso Público de Provas e Títulos realizado por esta Universidade para os cargos da carreira do Magistério Superior, para exercício no Centro de Ciências Exatas e Tecnológicas, conforme Edital nº 02, de 09/06/2022, publicado no DOU de 10/06/2022, nº.110, página 107, e no sítio www.ufrb.edu.br/concursos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>CLASSIFICAÇÃO GERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Química e Bioquímica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00009491/2022-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Borges Filho</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciro Ribeiro Filadelfo</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniele de Vasconcellos Santos Batista</p></td>      <td rowspan="1" colspan="1"><p>PP</p></td>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Ciência da Computação/ Engenharia de Computação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00009598/2022-52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidatos aprovados.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Engenharia Civil/ Mecânica dos Sólidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00009597/2022-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ray Calazans dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Engenharia Elétrica/Máquinas Elétricas e Dispositivos de Potência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00009604/2022-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caio Marco dos Santos Junqueira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Engenharia Elétrica/ Conversão e Retificação da Energia Elétrica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00009605/2022-08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Cassio de Barros</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taniel Silva Franklin</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leandro Leysdian Oro Carralero</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Engenharia Sanitária/Planejamento Integrado dos Recursos Hídricos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00012716/2022-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cássia Juliana Fernandes Torres</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hugo de Oliveira Fagundes</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CLASSIFICAÇÃO GERAL</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Química e Bioquímica</td></tr>
+<tr><td colspan="4">Processo: 23007.00009491/2022-79</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Carlos Borges Filho</td><td>AC</td><td>1º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td>Ciro Ribeiro Filadelfo</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td>Daniele de Vasconcellos Santos Batista</td><td>PP</td><td>3º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Ciência da Computação/ Engenharia de Computação</td></tr>
+<tr><td colspan="4">Processo: 23007.00009598/2022-52</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td colspan="4">Não houve candidatos aprovados.</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Engenharia Civil/ Mecânica dos Sólidos</td></tr>
+<tr><td colspan="4">Processo: 23007.00009597/2022-30</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Ray Calazans dos Santos Silva</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Engenharia Elétrica/Máquinas Elétricas e Dispositivos de Potência</td></tr>
+<tr><td colspan="4">Processo: 23007.00009604/2022-35</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Caio Marco dos Santos Junqueira</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Engenharia Elétrica/ Conversão e Retificação da Energia Elétrica</td></tr>
+<tr><td colspan="4">Processo: 23007.00009605/2022-08</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Rodrigo Cassio de Barros</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Taniel Silva Franklin</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td>Leandro Leysdian Oro Carralero</td><td>AC</td><td>3º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Engenharia Sanitária/Planejamento Integrado dos Recursos Hídricos</td></tr>
+<tr><td colspan="4">Processo: 23007.00012716/2022-13</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Cássia Juliana Fernandes Torres</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Hugo de Oliveira Fagundes</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CANDIDATOS AUTODECLARADOS PRETOS OU PARDOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Área do conhecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>Daniele de Vasconcellos Santos Batista</p></td>      <td rowspan="1" colspan="1"><p>Química e Bioquímica</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CANDIDATOS AUTODECLARADOS PRETOS OU PARDOS</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Área do conhecimento</td></tr>
+<tr><td>1º Lugar</td><td>Daniele de Vasconcellos Santos Batista</td><td>Química e Bioquímica</td></tr>
+</table>
 
 1\. Os candidatos deverão manter atualizados seu endereço eletrônico e residencial, informando qualquer mudança à Coordenadoria de Desenvolvimento de Pessoal, através do e-mail concursos@progep.ufrb.edu.br.
 

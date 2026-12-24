@@ -37,7 +37,9 @@ O item 121 do Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, pas
 
 "
 
-<table><tr><td>                  <p>       Item      </p>     </td>     <td>                  <p>       Fármacos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Fármacos      </p>     </td>     <td>                  <p>       Medicamentos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Medicamentos      </p>     </td>    </tr><tr><td>                  <p>       121      </p>     </td>     <td>                  <p>       Everolimo      </p>     </td>     <td>                  <p>       2934.99.99      </p>     </td>     <td>                  <p>       Everolimo 1 mg - por comprimido      </p>      <p>       Everolimo 0,5 mg - por comprimido      </p>      <p>       Everolimo 0,75 mg - por comprimido      </p>      <p>       Everolimo 0,1 mg - por comprimido dispersível      </p>      <p>       Everolimo 0,25 mg - por comprimido dispersível      </p>     </td>     <td>                  <p>       3003.90.89/      </p>      <p>       3004.90.79      </p>     </td>    </tr></table>
+| Item | Fármacos | NBM/SH-NCM<br>Fármacos | Medicamentos | NBM/SH-NCM<br>Medicamentos |
+| --- | --- | --- | --- | --- |
+| 121 | Everolimo | 2934.99.99 | Everolimo 1 mg - por comprimido<br>Everolimo 0,5 mg - por comprimido<br>Everolimo 0,75 mg - por comprimido<br>Everolimo 0,1 mg - por comprimido dispersível<br>Everolimo 0,25 mg - por comprimido dispersível | 3003.90.89/<br>3004.90.79 |
 
 ".
 
@@ -47,7 +49,9 @@ O Anexo Único do Convênio ICMS 87/02 fica acrescido do item 123, com a seguint
 
 "
 
-<table><tr><td>                  <p>       Item      </p>     </td>     <td>                  <p>       Fármacos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Fármacos      </p>     </td>     <td>                  <p>       Medicamentos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Medicamentos      </p>     </td>    </tr><tr><td>                  <p>       123      </p>     </td>     <td>                  <p>       Verteporfina      </p>     </td>     <td>                  <p>       2933.99.99      </p>     </td>     <td>                  <p>       Verteporfina 15 mg pó liofilizado      </p>     </td>     <td>                  <p>       3003.90.79/      </p>      <p>       3004.90.69      </p>     </td>    </tr></table>
+| Item | Fármacos | NBM/SH-NCM<br>Fármacos | Medicamentos | NBM/SH-NCM<br>Medicamentos |
+| --- | --- | --- | --- | --- |
+| 123 | Verteporfina | 2933.99.99 | Verteporfina 15 mg pó liofilizado | 3003.90.79/<br>3004.90.69 |
 
 ".
 

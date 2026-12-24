@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53768/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53768/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53768"
-sha256_texto: "9df256ed24806be3d61ee67ef614be8bb3070ec89ef169feb25fbc4374cf8584"
+sha256_texto: "5a8340389db9c2c92623eacc8a9a4a5c64a1c51dac8f14d9a4a4ce781959abfa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 13, de 1º de julho de 2014
@@ -25,6 +25,8 @@ O CHEFE SUBSTITUTO DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por vício na inscrição, apurada no processo administrativo fiscal nº 10940.720223/2014-34:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSENEI  			SOARES RODRIGUES LEITE 04340023990</p>  		</td>  		<td>  			<p>13.853.555/0001-28</p>  		</td>  	</tr>  </table>
+| Contribuinte | CNPJ |
+| --- | --- |
+| JOSENEI SOARES RODRIGUES LEITE 04340023990 | 13.853.555/0001-28 |
 
 RUBEN E. BARROS DA SILVA

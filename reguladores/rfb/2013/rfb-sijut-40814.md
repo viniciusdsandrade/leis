@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40814/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40814/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40814"
-sha256_texto: "f76b050c6827bf5fc5bf4373f952964273e70bd2dffbf4676b8cd508af66d13b"
+sha256_texto: "7fe05823622fe45920d85a6a6155fc8cda5e5b8c77e3262a5393e67083318c26"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 92, de 2 de abril de 2013
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>DIEGO DE CASTRO VIEGAS </p>    </td>    <td>    <p>111.745.387-16 </p>    </td>    <td>    <p>10074.722312/2012-18</p>    </td>   </tr>   <tr>    <td>    <p>HUGO LEONARDO DA CONCEIÇÃO MENDES </p>    </td>    <td>    <p>095.702.827-03 </p>    </td>    <td>    <p>10074.720564/2013-85 </p>    </td>   </tr>   <tr>    <td>    <p>LUCIANO PINTO LOPES DA SILVA </p>    </td>    <td>    <p>035.355.037-01 </p>    </td>    <td>    <p>10074.722477/2012-81 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| DIEGO DE CASTRO VIEGAS | 111.745.387-16 | 10074.722312/2012-18 |
+| HUGO LEONARDO DA CONCEIÇÃO MENDES | 095.702.827-03 | 10074.720564/2013-85 |
+| LUCIANO PINTO LOPES DA SILVA | 035.355.037-01 | 10074.722477/2012-81 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

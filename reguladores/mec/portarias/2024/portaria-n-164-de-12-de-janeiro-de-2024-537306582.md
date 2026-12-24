@@ -27,7 +27,14 @@ I - Onde se lê:
 
 Área 20 - Psicologia Social: Comunidades, Movimentos Sociais e Políticas Públicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) Vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5251</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Roberti Junior</p></td>      <td rowspan="1" colspan="1"><p>15,13</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5278</p></td>      <td rowspan="1" colspan="1"><p>Cledione Jacinto de Freitas</p></td>      <td rowspan="1" colspan="1"><p>14,17</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5345</p></td>      <td rowspan="1" colspan="1"><p>Fabrício Ricardo Lopes</p></td>      <td rowspan="1" colspan="1"><p>9,57</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) Vaga(s)</td><td colspan="3">Cadastro de Reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5251</td><td>João Paulo Roberti Junior</td><td>15,13</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5278</td><td>Cledione Jacinto de Freitas</td><td>14,17</td><td>2º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5345</td><td>Fabrício Ricardo Lopes</td><td>9,57</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 [...]
 
@@ -37,7 +44,14 @@ II - Leia-se:
 
 Área 20 - Psicologia Social: Comunidades, Movimentos Sociais e Políticas Públicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) Vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5278</p></td>      <td rowspan="1" colspan="1"><p>Cledione Jacinto de Freitas</p></td>      <td rowspan="1" colspan="1"><p>14,17</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5345</p></td>      <td rowspan="1" colspan="1"><p>Fabrício Ricardo Lopes</p></td>      <td rowspan="1" colspan="1"><p>9,57</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5251</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Roberti Junior</p></td>      <td rowspan="1" colspan="1"><p>15,13</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) Vaga(s)</td><td colspan="3">Cadastro de Reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5278</td><td>Cledione Jacinto de Freitas</td><td>14,17</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5345</td><td>Fabrício Ricardo Lopes</td><td>9,57</td><td>2º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5251</td><td>João Paulo Roberti Junior</td><td>15,13</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 [...]
 

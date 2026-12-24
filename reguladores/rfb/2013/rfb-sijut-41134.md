@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41134/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41134/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41134"
-sha256_texto: "4cb875b27d716812d7a24fc1851d405e519c69dbaadb84049270328b2c04f419"
+sha256_texto: "6c31f932402e01701951e3624166ab011303060daef90a005e539d4c7db80503"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 1, de 15 de abril de 2013
@@ -25,11 +25,19 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º** INCLUIR no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11077.720109/2013-12</p>    </td>    <td>    <p>João    Jeanderson Correa Flores</p>    </td>    <td>    <p>000.891.070-71</p>    </td>   </tr>   <tr>    <td>    <p>11077.720103/2013-45</p>    </td>    <td>    <p>Sabrina    Lago Dotto</p>    </td>    <td>    <p>010.336.760-80</p>    </td>   </tr>   <tr>    <td>    <p>11077.720102/2013-09</p>    </td>    <td>    <p>João    Batista Moretti Lima Filho</p>    </td>    <td>    <p>004.604.290-35</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720109/2013-12 | João Jeanderson Correa Flores | 000.891.070-71 |
+| 11077.720103/2013-45 | Sabrina Lago Dotto | 010.336.760-80 |
+| 11077.720102/2013-09 | João Batista Moretti Lima Filho | 004.604.290-35 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas.
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.820</p>    </td>    <td>    <p>João    Jeanderson Correa Flores</p>    </td>    <td>    <p>000.891.070-71</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.080</p>    </td>    <td>    <p>Sabrina    Lago Dotto</p>    </td>    <td>    <p>010.336.760-80</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.059</p>    </td>    <td>    <p>João    Batista Moretti Lima Filho</p>    </td>    <td>    <p>004.604.290-35</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.03.820 | João Jeanderson Correa Flores | 000.891.070-71 |
+| 10A.03.080 | Sabrina Lago Dotto | 010.336.760-80 |
+| 10A.03.059 | João Batista Moretti Lima Filho | 004.604.290-35 |
 
 **Art. 3º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

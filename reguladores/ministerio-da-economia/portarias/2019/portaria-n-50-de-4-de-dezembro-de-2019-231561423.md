@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉR
 
 "CXV - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 17, de 28 novembro de 2019, publicada no D.O.U. de 03 de dezembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5303.10.10</p></td><td><p>Juta</p></td><td><p>2%</p></td><td><p>7.000 toneladas</p></td><td><p>28/12/2019 a</p><p>27/12/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5303.10.10 | Juta | 2% | 7.000 toneladas | 28/12/2019 a<br>27/12/2020 |
 
 ....................................................................................
 

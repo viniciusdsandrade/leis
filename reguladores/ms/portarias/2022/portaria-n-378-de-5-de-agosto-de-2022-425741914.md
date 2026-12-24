@@ -35,7 +35,27 @@ FÍGADO 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Bruno da Silveira Almeida, cirurgião geral, CRM 15730 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: membro: Paulo Lisboa Bittencourt, hepatologista e gastroenterologista, CRM 14498 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Liana Machado de Codes Foulon, hepatologista e gastroenterologista, CRM 12374 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Luiz Antônio Rodrigues Freitas, patologista, CRM 6077 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Manoel Rodrigues Medeiros Neto, anestesiologista, CRM 10112 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eron Garcia de Santana, anestesiologista, CRM 10553 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Jorge Luiz Andrade Bastos, cirurgião de fígado e vias biliares, CRM 6248 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Nayana Fonseca Vaz Drumond, gastroenterologista, CRM 25052 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Avio Mota Brasil Neto, cirurgião geral e cirurgião do aparelho digestivo, CRM 24126 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Daniel Francisco Viriato dos Santos, cirurgião geral, CRM 19656 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 BA 01
+
+I - responsável técnico: Bruno da Silveira Almeida, cirurgião geral, CRM 15730 - BA;
+
+II - membro: membro: Paulo Lisboa Bittencourt, hepatologista e gastroenterologista, CRM 14498 - BA;
+
+III - membro: Liana Machado de Codes Foulon, hepatologista e gastroenterologista, CRM 12374 - BA;
+
+IV - membro: Luiz Antônio Rodrigues Freitas, patologista, CRM 6077 - BA;
+
+V - membro: Manoel Rodrigues Medeiros Neto, anestesiologista, CRM 10112 - BA;
+
+VI - membro: Eron Garcia de Santana, anestesiologista, CRM 10553 - BA;
+
+VII - membro: Jorge Luiz Andrade Bastos, cirurgião de fígado e vias biliares, CRM 6248 - BA;
+
+VIII - membro: Nayana Fonseca Vaz Drumond, gastroenterologista, CRM 25052 - BA;
+
+IX - membro: Avio Mota Brasil Neto, cirurgião geral e cirurgião do aparelho digestivo, CRM 24126 - BA;
+
+X - membro: Daniel Francisco Viriato dos Santos, cirurgião geral, CRM 19656 - BA.
 
 (NR)".
 

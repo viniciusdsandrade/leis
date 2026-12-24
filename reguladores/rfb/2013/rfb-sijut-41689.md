@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41689/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41689/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41689"
-sha256_texto: "9884b84f184e7291526d9f0bd82045da6a10f0982a19a6a10d57b1f0d800e024"
+sha256_texto: "81a964e266a27a3b9a0111ef80a3f658a0351f408902b58722a65bed3df7facf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 4, de 3 de maio de 2013
@@ -25,7 +25,9 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. Incluídas, no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no artigo 810 do Regulamento Aduaneiro e Decreto 6.759/2009, com a redação dada pelo Decreto 7.213/2010, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Alessandra Conceição Vilela </p>    </td>    <td>    <p>284.337.128-70 </p>    </td>    <td>    <p>15924.720418/2011-53 </p>    </td>   </tr>   <tr>    <td>    <p>Rogério da Silva Cardoso </p>    </td>    <td>    <p>218.800.708-55 </p>    </td>    <td>    <p>15924.720594/2011-95 </p>    </td>   </tr>  </table>
+| Alessandra Conceição Vilela | 284.337.128-70 | 15924.720418/2011-53 |
+| --- | --- | --- |
+| Rogério da Silva Cardoso | 218.800.708-55 | 15924.720594/2011-95 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

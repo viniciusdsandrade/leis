@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66803/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66803/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66803"
-sha256_texto: "2e738178b16a8fbfc5af4447f03aa417ec3dcf303239062ec129193af92a0cd0"
+sha256_texto: "30c848e4108f1d0d5aa79bc0c290c4f74c8fde097dbf535b598eb6d2d42f0b7c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 13, de 3 de agosto de 2015
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO AEROPORTO INTERNA
 
 **Art. 1º** Incluídas, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CRISTIANE  			AUGUSTA RODRIGUES</p>  		</td>  		<td>  			<p>261.200.068-26</p>  		</td>  		<td>  			<p>10831.722702/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIOVERLAM  			DOS SANTOS PINHEIRO</p>  		</td>  		<td>  			<p>111.201.416-05</p>  		</td>  		<td>  			<p>10831.722703/2015-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUILHERME  			HENRIQUE CRUZ</p>  		</td>  		<td>  			<p>387.749.238-03</p>  		</td>  		<td>  			<p>10831.722925/2015-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IVAN  			LUIS DE MELLO VICENTE</p>  		</td>  		<td>  			<p>229.857.538-05</p>  		</td>  		<td>  			<p>10831.722953/2015-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NATALIA  			AMANDA BAPTISTA</p>  		</td>  		<td>  			<p>472.432.408-28</p>  		</td>  		<td>  			<p>10831.722673/2015-80</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WAGNER  			ADOLFO FERREIRA</p>  		</td>  		<td>  			<p>333.435.668-02</p>  		</td>  		<td>  			<p>10831.722701/2015-69</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| CRISTIANE AUGUSTA RODRIGUES | 261.200.068-26 | 10831.722702/2015-11 |
+| DIOVERLAM DOS SANTOS PINHEIRO | 111.201.416-05 | 10831.722703/2015-58 |
+| GUILHERME HENRIQUE CRUZ | 387.749.238-03 | 10831.722925/2015-71 |
+| IVAN LUIS DE MELLO VICENTE | 229.857.538-05 | 10831.722953/2015-98 |
+| NATALIA AMANDA BAPTISTA | 472.432.408-28 | 10831.722673/2015-80 |
+| WAGNER ADOLFO FERREIRA | 333.435.668-02 | 10831.722701/2015-69 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

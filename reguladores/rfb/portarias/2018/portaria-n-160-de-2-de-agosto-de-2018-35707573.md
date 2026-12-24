@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competên
 
 Art. 1oExcluir do Programa de Recuperação Fiscal - REFIS, a pedido, a pessoa jurídica relacionada no quadro abaixo, com efeito a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>10.923.316/0001-09</p></td><td><p>FRANCA &amp; CIA LTDA</p></td><td><p>10480.725454/2018-22</p></td><td><p>05/07/2018</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 10.923.316/0001-09 | FRANCA &amp; CIA LTDA | 10480.725454/2018-22 | 05/07/2018 |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

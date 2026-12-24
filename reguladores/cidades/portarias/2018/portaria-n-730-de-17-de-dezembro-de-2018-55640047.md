@@ -33,4 +33,12 @@ ALEXANDRE BALDY
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Titular do Projeto</p></td><td><p>CAB Atibaia S.A.</p></td></tr><tr><td><p>CNPJ</p></td><td><p>17.337.893/0001-68</p></td></tr><tr><td><p>Nome do Projeto</p></td><td><p>Projeto de esgotamento sanitário para o município de Atibaia/SP</p></td></tr><tr><td><p>Descrição do Projeto</p></td><td><p>Ampliação de coleta, afastamento e tratamento de esgoto sanitário nos subsistemas Estoril, Caetetuba, Portão, Tanque, Usina e Maracanã, compreendendo: execução de redes coletoras, ligações prediais, coletores-tronco, estações elevatórias, linhas de recalque e ETEs</p></td></tr><tr><td><p>Setor</p></td><td><p>Saneamento Básico</p></td></tr><tr><td><p>Modalidade</p></td><td><p>Esgotamento Sanitário</p></td></tr><tr><td><p>Local de implantação do projeto</p></td><td><p>Atibaia/SP</p></td></tr><tr><td><p>Processo Administrativo</p></td><td><p>80000.008682/2018-75</p></td></tr></table>
+| Titular do Projeto | CAB Atibaia S.A. |
+| --- | --- |
+| CNPJ | 17.337.893/0001-68 |
+| Nome do Projeto | Projeto de esgotamento sanitário para o município de Atibaia/SP |
+| Descrição do Projeto | Ampliação de coleta, afastamento e tratamento de esgoto sanitário nos subsistemas Estoril, Caetetuba, Portão, Tanque, Usina e Maracanã, compreendendo: execução de redes coletoras, ligações prediais, coletores-tronco, estações elevatórias, linhas de recalque e ETEs |
+| Setor | Saneamento Básico |
+| Modalidade | Esgotamento Sanitário |
+| Local de implantação do projeto | Atibaia/SP |
+| Processo Administrativo | 80000.008682/2018-75 |

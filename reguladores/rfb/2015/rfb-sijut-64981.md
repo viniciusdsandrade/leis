@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64981/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64981/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64981"
-sha256_texto: "642aa426c1031b427fefbbb01269bf13b2f8078ae8dd026406f7a135de77d08f"
+sha256_texto: "ce6e9ee46e1f39cb01d8f8d634dde47d816fe4c435c47c94fd6e886783012831"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 27, de 2 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO (CPF):</p>  		</td>  		<td>  			<p>NOME:</p>  		</td>  		<td>  			<p>Nº  			PROCESSO:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>092.043.846-62</p>  		</td>  		<td>  			<p>CINTHIA  			DE CASSIA OLIVEIRA REIS</p>  		</td>  		<td>  			<p>10660.720992/2015-60</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 092.043.846-62 | CINTHIA DE CASSIA OLIVEIRA REIS | 10660.720992/2015-60 |
 
 NEWTON KLEBER DE ABREU JUNIOR
 

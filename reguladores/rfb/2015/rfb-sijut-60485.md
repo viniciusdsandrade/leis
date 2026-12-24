@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60485"
-sha256_texto: "67cd52afccbe58c66442b46cd5b5ac4ddc6560cd1763f92c97b51f63cc864292"
+sha256_texto: "8e684a2715f991e1d8fb685b6fac123c9ca831494211f314c751041042a43e19"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 17, de 23 de janeiro de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 Autorizar o fornecimento de 8.640(oito mil, seiscentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa INTERNATIONAL COMMERCE RECIFE S/A., CNPJ n.º 04.665.157/0001-97, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/060, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de  Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			MACNISH</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos</p>  		</td>  		<td>  			<p>8.640</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRAND MACNISH | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 8.640 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

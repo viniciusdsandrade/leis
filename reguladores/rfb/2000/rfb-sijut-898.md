@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/898/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/898/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "898"
-sha256_texto: "11c90040d537124512c42a7e9c7d5492ff775b104008f436f9f716fa1739d301"
+sha256_texto: "caea6785a08528ce04289215a5846c327190a362bea3564977a256852d7e7125"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 12, de 24 de fevereiro de 2000
@@ -31,4 +31,4 @@ EVERARDO MACIEL
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/ IPI R$ UNIDADE RECIPIENTE \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 2202.90.00 Repositores hidroele- trolíticos 1. Garrafa de vidro,não- retornável 1.1. de 361 a 660 ml .... 0,24 12 2. Garrafa PET 2.1. de 361 a 660 ml ... 0,24 12 2.2. de 661 a 1.000 ml .. 0,48 12 3. Embalagem "tetra-pack" 3.1. de 261 a 360 ml ... 0,15 12 4. Saco plástico 4.1. de 461 a 660 ml ... 0,48 24 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>      <tbody>        <tr>          <td>            ________________________________________________________  CÓDIGO    TIPI DESCRIÇÃO DO PRODUTO/     IPI R$  UNIDADE                   RECIPIENTE  ________________________________________________________  2202.90.00     Repositores hidroele-                 trolíticos                1. Garrafa de vidro,não-                   retornável                1.1. de 361 a 660 ml ....  0,24     12                2. Garrafa PET                2.1. de 361 a 660 ml ...   0,24     12                2.2. de 661 a 1.000 ml ..  0,48     12                3. Embalagem "tetra-pack"                3.1. de 261 a 360 ml ...   0,15     12                4. Saco plástico                4.1. de 461 a 660 ml ...   0,48     24  _______________________________________________________            </td>        </tr>      </tbody>    </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/ IPI R$ UNIDADE RECIPIENTE \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 2202.90.00 Repositores hidroele- trolíticos 1. Garrafa de vidro,não- retornável 1.1. de 361 a 660 ml .... 0,24 12 2. Garrafa PET 2.1. de 361 a 660 ml ... 0,24 12 2.2. de 661 a 1.000 ml .. 0,48 12 3. Embalagem "tetra-pack" 3.1. de 261 a 360 ml ... 0,15 12 4. Saco plástico 4.1. de 461 a 660 ml ... 0,48 24 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

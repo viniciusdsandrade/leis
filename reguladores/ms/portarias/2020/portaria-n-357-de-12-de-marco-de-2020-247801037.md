@@ -41,4 +41,8 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>CNES</p></td><td><p>PORTARIA Nº</p></td><td><p>DATA PUBLICAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>1ª Região de Saúde</p></td><td><p>5408989</p></td><td><p>1.601/GM/MS</p></td><td><p>01/10/2015</p></td><td><p>Hospitalar</p></td><td><p>IV</p></td><td><p>939.600,00</p></td><td><p>78.300,00</p></td></tr><tr><td><p>1ª Região de Saúde</p></td><td><p>5408989</p></td><td><p>1.601/GM/MS</p></td><td><p>01/10/2015</p></td><td><p>Ambulatorial</p></td><td><p>IV</p></td><td><p>453.600,00</p></td><td><p>37.800,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.393.200,00</p></td><td><p>116.100,00</p></td></tr></table>
+| CENTRAL DE REGULAÇÃO | CNES | PORTARIA Nº | DATA PUBLICAÇÃO | TIPO DE CENTRAL | PORTE | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1ª Região de Saúde | 5408989 | 1.601/GM/MS | 01/10/2015 | Hospitalar | IV | 939.600,00 | 78.300,00 |
+| 1ª Região de Saúde | 5408989 | 1.601/GM/MS | 01/10/2015 | Ambulatorial | IV | 453.600,00 | 37.800,00 |
+| TOTAL | 1.393.200,00 | 116.100,00 |  |  |  |  |  |

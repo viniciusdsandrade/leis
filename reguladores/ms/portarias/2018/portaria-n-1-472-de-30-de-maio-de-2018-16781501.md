@@ -37,4 +37,8 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td></tr><tr><td><p>MT</p></td><td><p>510757</p></td><td><p>Rondolândia</p></td></tr><tr><td><p>RS</p></td><td><p>431848</p></td><td><p>São José do Hortêncio</p></td></tr><tr><td><p>RS</p></td><td><p>432218</p></td><td><p>Tupanci do Sul</p></td></tr></table>
+| UF | IBGE | Município |
+| --- | --- | --- |
+| MT | 510757 | Rondolândia |
+| RS | 431848 | São José do Hortêncio |
+| RS | 432218 | Tupanci do Sul |

@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110030</p></td>      <td rowspan="1" colspan="1"><p>VILHENA</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO DO RIM DE VILHENA</p></td>      <td rowspan="1" colspan="1"><p>4183061</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>186256</p></td>      <td rowspan="1" colspan="1"><p>15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p><p>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | 110030 | VILHENA | INSTITUTO DO RIM DE VILHENA | 4183061 | MUNICIPAL | 186256 | 15.04- ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE<br>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO |

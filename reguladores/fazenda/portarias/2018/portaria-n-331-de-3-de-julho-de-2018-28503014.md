@@ -1041,6 +1041,153 @@ ANEXO ÚNICO
 
 QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA SECRETARIA DA RECEITA FEDERAL DO BRASIL
 
-<table><tr></tr><tr><td><p><strong>UNIDADE</strong></p></td><td><p><strong>CARGO/</strong></p><p><strong>FUNÇÃO/</strong></p><p><strong>Nº</strong></p></td><td><p><strong>DENOMINAÇÃO</strong></p><p><strong>CARGO/FUNÇÃO</strong></p></td><td><p><strong>NE/DAS/</strong></p><p><strong>FCPE/FG</strong></p></td></tr><tr><td><p><strong>SECRETARIA DA RECEITA FEDERAL DO BRASIL</strong></p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>NE</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Secretário-Adjunto</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Ouvidoria</p></td><td><p>1</p></td><td><p>Ouvidor</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Equipe</p></td><td><p>6</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria de Acompanhamento Legislativo</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Corregedoria</p></td><td><p>1</p></td><td><p>Corregedor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Corregedor Adjunto</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Escritório de Corregedoria</p></td><td><p>10</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Seção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria Especial</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria de Relações Internacionais</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Planejamento, Organização e Avaliação Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Escritório</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Auditoria Interna e Gestão de Riscos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Gerência</p></td><td><p>4</p></td><td><p>Gerente</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Pesquisa e Investigação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Escritório</p></td><td><p>10</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo</p></td><td><p>5</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Seção Especial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Seção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Laboratório</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria de Comunicação Institucional</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Gerência de Projetos</p></td><td><p>1</p></td><td><p>Gerente</p></td><td><p>DAS 101.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria de Cooperação e Integração Fiscal</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Gerência</p></td><td><p>1</p></td><td><p>Gerente</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Centro de Estudos Tributários e Aduaneiros</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Gerência</p></td><td><p>3</p></td><td><p>Gerente</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE ARRECADAÇÃO, CADASTROS E ATENDIMENTO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Arrecadação e Cobrança</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>8</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Atendimento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>6</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão de Cadastros</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE TRIBUTAÇÃO E CONTENCIOSO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Tributação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>4</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>12</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| **UNIDADE** | **CARGO/**<br>**FUNÇÃO/**<br>**Nº** | **DENOMINAÇÃO**<br>**CARGO/FUNÇÃO** | **NE/DAS/**<br>**FCPE/FG** |
+| --- | --- | --- | --- |
+| **SECRETARIA DA RECEITA FEDERAL DO BRASIL** | 1 | Secretário | NE |
+|  | 1 | Secretário-Adjunto | DAS 101.5 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 3 | Assessor | DAS 102.4 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Ouvidoria | 1 | Ouvidor | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 3 | Chefe | FG-1 |
+| Equipe | 6 | Chefe | FG-1 |
+| Assessoria de Acompanhamento Legislativo | 1 | Chefe de Assessoria | DAS 101.3 |
+| Corregedoria | 1 | Corregedor | DAS 101.4 |
+|  | 1 | Corregedor Adjunto | DAS 101.3 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 3 | Chefe | DAS 101.2 |
+| Escritório de Corregedoria | 10 | Chefe | DAS 101.2 |
+| Serviço | 3 | Chefe | DAS 101.1 |
+| Seção | 1 | Chefe | FG-1 |
+| Assessoria Especial | 1 | Chefe de Assessoria | DAS 101.4 |
+|  | 2 | Assistente | DAS 102.2 |
+|  | 2 | Assistente Técnico | DAS 102.1 |
+| Assessoria de Relações Internacionais | 1 | Chefe de Assessoria | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Planejamento, Organização e Avaliação Institucional | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Escritório | 2 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Auditoria Interna e Gestão de Riscos | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Gerência | 4 | Gerente | DAS 101.2 |
+| Seção | 1 | Chefe | FG-1 |
+| Coordenação-Geral de Pesquisa e Investigação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Escritório | 10 | Chefe | DAS 101.2 |
+| Núcleo | 5 | Chefe | DAS 101.1 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Seção Especial | 1 | Chefe | FG-1 |
+| Seção | 1 | Chefe | FG-1 |
+| Laboratório | 1 | Chefe | FG-1 |
+| Assessoria de Comunicação Institucional | 1 | Chefe de Assessoria | DAS 101.4 |
+| Divisão | 3 | Chefe | DAS 101.2 |
+| Gerência de Projetos | 1 | Gerente | DAS 101.1 |
+| Assessoria de Cooperação e Integração Fiscal | 1 | Chefe de Assessoria | DAS 101.4 |
+| Gerência | 1 | Gerente | DAS 101.2 |
+| Centro de Estudos Tributários e Aduaneiros | 1 | Chefe | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Gerência | 3 | Gerente | DAS 101.2 |
+| SUBSECRETARIA DE ARRECADAÇÃO, CADASTROS E ATENDIMENTO | 1 | Subsecretário | DAS 101.5 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 3 | Chefe | FG-1 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Arrecadação e Cobrança | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 8 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Atendimento | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 6 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão de Cadastros | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| SUBSECRETARIA DE TRIBUTAÇÃO E CONTENCIOSO | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 3 | Chefe | FG-1 |
+| Coordenação-Geral de Tributação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 4 | Coordenador | DAS 101.3 |
+| Divisão | 12 | Chefe | DAS 101.2 |
 
-<table><tr></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Seção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Contencioso Administrativo e Judicial</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE FISCALIZAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Fiscalização</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>7</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Programação e Estudos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>6</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE ADMINISTRAÇÃO ADUANEIRA</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Administração Aduaneira</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>5</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Centro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Gerência</p></td><td><p>3</p></td><td><p>Gerente</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Combate ao Contrabando e Descaminho</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Centro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Centro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE GESTÃO CORPORATIVA</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Seção</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Programação e Logística</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>8</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Seção</p></td><td><p>6</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Tecnologia e Segurança da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>3</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>9</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Seção</p></td><td><p>8</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Equipe</p></td><td><p>16</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>8</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Seção</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p>83</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>5</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p>26</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Unidades Descentralizadas da Receita Federal do Brasil: Superintendência, Delegacia, Inspetoria, Alfândega e Agência</p></td><td><p>10</p></td><td><p>Superintendente</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>90</p></td><td><p>Superintendente-Adjunto e Delegado</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>76</p></td><td><p>Delegado e Delegado-Adjunto</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p>296</p></td><td><p>Delegado-Adjunto, Presidente de Turma e Chefe de Divisão</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p>569</p></td><td><p>Delegado, Delegado-Adjunto, Inspetor-Chefe, Presidente de Turma, Agente, Chefe de Centro de Atendimento ao Contribuinte, de Serviço e de Equipe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p>20</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1920</p></td><td><p>Delegado-Adjunto, Inspetor-Chefe, Agente, Chefe de Seção, de Centro de Atendimento ao Contribuinte e de Equipe e Assistente</p></td><td><p>FG-1</p></td></tr><tr><td></td><td><p>565</p></td><td><p>Agente, Chefe de Setor e de Equipe e Assistente</p></td><td><p>FG-2</p></td></tr><tr><td></td><td><p>597</p></td><td><p>Agente, Chefe de Posto de Atendimento ao Contribuinte, de Centro de Atendimento ao Contribuinte, de Equipe e de Núcleo e Assistente</p></td><td><p>FG-3</p></td></tr></table>
+| Serviço | 1 | Chefe | DAS 101.1 |
+| --- | --- | --- | --- |
+| Seção | 1 | Chefe | FG-1 |
+| Coordenação-Geral de Contencioso Administrativo e Judicial | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 4 | Chefe | DAS 101.2 |
+| SUBSECRETARIA DE FISCALIZAÇÃO | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 3 | Chefe | FG-1 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Fiscalização | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 7 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Programação e Estudos | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 6 | Chefe | DAS 101.2 |
+| SUBSECRETARIA DE ADMINISTRAÇÃO ADUANEIRA | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 3 | Chefe | FG-1 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 1 | Chefe | FG-1 |
+| Coordenação-Geral de Administração Aduaneira | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 5 | Chefe | DAS 101.2 |
+| Centro | 1 | Chefe | DAS 101.2 |
+| Seção | 1 | Chefe | FG-1 |
+| Gerência | 3 | Gerente | FG-1 |
+| Coordenação-Geral de Combate ao Contrabando e Descaminho | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Centro | 1 | Chefe | DAS 101.2 |
+| Divisão | 3 | Chefe | DAS 101.2 |
+| Centro | 1 | Chefe | DAS 101.1 |
+| SUBSECRETARIA DE GESTÃO CORPORATIVA | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Seção | 3 | Chefe | FG-1 |
+| Coordenação-Geral de Programação e Logística | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 8 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Seção | 6 | Chefe | FG-1 |
+| Coordenação-Geral de Tecnologia e Segurança da Informação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 3 | Coordenador | DAS 101.3 |
+| Divisão | 9 | Chefe | DAS 101.2 |
+| Serviço | 3 | Chefe | DAS 101.1 |
+| Seção | 8 | Chefe | FG-1 |
+| Equipe | 16 | Chefe | FG-1 |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 8 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Seção | 2 | Chefe | FG-1 |
+|  | 83 |  | FG-1 |
+|  | 5 |  | FG-2 |
+|  | 26 |  | FG-3 |
+| Unidades Descentralizadas da Receita Federal do Brasil: Superintendência, Delegacia, Inspetoria, Alfândega e Agência | 10 | Superintendente | DAS 101.4 |
+|  | 90 | Superintendente-Adjunto e Delegado | DAS 101.3 |
+|  | 76 | Delegado e Delegado-Adjunto | DAS 101.2 |
+|  | 296 | Delegado-Adjunto, Presidente de Turma e Chefe de Divisão | FCPE 101.2 |
+|  | 569 | Delegado, Delegado-Adjunto, Inspetor-Chefe, Presidente de Turma, Agente, Chefe de Centro de Atendimento ao Contribuinte, de Serviço e de Equipe | FCPE 101.1 |
+|  | 20 | Assistente Técnico | DAS 102.1 |
+|  | 1920 | Delegado-Adjunto, Inspetor-Chefe, Agente, Chefe de Seção, de Centro de Atendimento ao Contribuinte e de Equipe e Assistente | FG-1 |
+|  | 565 | Agente, Chefe de Setor e de Equipe e Assistente | FG-2 |
+|  | 597 | Agente, Chefe de Posto de Atendimento ao Contribuinte, de Centro de Atendimento ao Contribuinte, de Equipe e de Núcleo e Assistente | FG-3 |

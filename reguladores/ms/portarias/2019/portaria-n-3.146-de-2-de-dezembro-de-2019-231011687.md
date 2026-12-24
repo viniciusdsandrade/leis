@@ -57,4 +57,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMBIÊNCIA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>MALACACHETA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11483828000119001</p></td><td><p>23680010</p></td><td><p>235.000,00</p></td><td><p>235.000,00</p></td><td><p>10302201585350031</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>235.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | MALACACHETA | FUNDO MUNICIPAL DE SAUDE | 11483828000119001 | 23680010 | 235.000,00 | 235.000,00 | 10302201585350031 |
+| TOTAL | 1 PROPOSTAS |  | 235.000,00 |  |  |  |  |

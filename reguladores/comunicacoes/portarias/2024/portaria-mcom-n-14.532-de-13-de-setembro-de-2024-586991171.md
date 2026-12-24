@@ -23,9 +23,18 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elieser Damo Lutz</p></td>      <td rowspan="1" colspan="1"><p>15.553</p></td>      <td rowspan="1" colspan="1"><p>15.553,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Arquimedes Damo</p></td>      <td rowspan="1" colspan="1"><p>3.340</p></td>      <td rowspan="1" colspan="1"><p>3.340,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Eugência Machado Damo</p></td>      <td rowspan="1" colspan="1"><p>15.554</p></td>      <td rowspan="1" colspan="1"><p>15.554,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monique Damo Lutz</p></td>      <td rowspan="1" colspan="1"><p>15.553</p></td>      <td rowspan="1" colspan="1"><p>15.553,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natália Pretto Blasi</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Elieser Damo Lutz | 15.553 | 15.553,00 |
+| João Arquimedes Damo | 3.340 | 3.340,00 |
+| Maria Eugência Machado Damo | 15.554 | 15.554,00 |
+| Monique Damo Lutz | 15.553 | 15.553,00 |
+| Natália Pretto Blasi | 50.000 | 50.000,00 |
+| TOTAL | 100.000 | 100.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Arquimedes Damo</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| João Arquimedes Damo | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

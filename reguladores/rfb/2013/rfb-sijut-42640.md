@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42640/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42640/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42640"
-sha256_texto: "5527983d5157c4f14851c87918b3d603d7325ca45069c0c08c5e57033be4a407"
+sha256_texto: "bec269dae7fc6078e5e7e2566ddfc1233bee1a4b975a78b160e1934346975688"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 130, de 5 de junho de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 **Artigo 1º.** Fica prorrogado, por noventa dias, o prazo para efetuar o Registro de Importação, pelo estabelecimento importador Möet Hennessy do Brasil - Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior do uísque produzido por The Glenmorangie Company Ltda, localizado em The Alba Campus, Livingston, West Lothian, EH547LW, Scotland, UK, com as seguintes características e quantidades:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Uísque - Glenmorangie Ardberg, 10 YO </p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>46% </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Uísque -Glenmorangie Néctar D'Or Malt Scotch    Whis-ky </p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>46% </p>    </td>    <td>    <p>660 </p>    </td>   </tr>   <tr>    <td>    <p>Uísque - Glenmorangie The Original 10 YO </p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>43% </p>    </td>    <td>    <p>1.320 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Uísque - Glenmorangie Ardberg, 10 YO | Glenmorangie | 750 ml | 46% | 600 |
+| Uísque -Glenmorangie Néctar D'Or Malt Scotch Whis-ky | Glenmorangie | 750 ml | 46% | 660 |
+| Uísque - Glenmorangie The Original 10 YO | Glenmorangie | 750 ml | 43% | 1.320 |
 
 **Artigo 2º.** O Ato Declaratório Executivo DRF/CXL nº 58, de 04 de março de 2013, publicado no Diário Oficial da União nº 43, de 05 de março de 2013, autorizou o fornecimento de 2.580 selos de controle uísque amarelo, efetuado através da Guia de Fornecimento de Selos de Controle nºs 65/13 de 07/03/2013.
 

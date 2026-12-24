@@ -49,12 +49,29 @@ ONYX DORNELLES LORENZONI
 
 ## ANEXO I — FUNDO MUNICIPAL DE ARACAJU/SE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>ITEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..........................................</p></td>      <td rowspan="1" colspan="1"><p>..................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS DIVERSOS</p></td>      <td rowspan="1" colspan="1"><p>- FURADEIRA DE IMPACTO + 14 BROCAS</p><p>- TANQUE RESERVATÓRIO DE POLIETILENO</p><p>- TENDA SANFONADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- BARRACAS PARA FEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.................................................................................................</p></td>      <td rowspan="1" colspan="1"><p>.....................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 - MÁQUINAS E EQUIPAMENTOS AGRÍCOLAS E RODOVIÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>- MICRO TRATOR HP DIESEL ET PARTIDA ELÉTRICA</p><p>...................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................</p></td>      <td rowspan="1" colspan="1"><p>..................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9 - VEÍCULOS DE TRAÇÃO MECÂNICA</p></td>      <td rowspan="1" colspan="1"><p>- VEÍCULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.................................................................</p></td>      <td rowspan="1" colspan="1"><p>............................................</p></td>     </tr>    </tbody>   </table>
+| TIPO | ITEM |
+| --- | --- |
+| .......................................... | .................................................................. |
+| 2 - MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS DIVERSOS | - FURADEIRA DE IMPACTO + 14 BROCAS<br>- TANQUE RESERVATÓRIO DE POLIETILENO<br>- TENDA SANFONADA |
+|  | - BARRACAS PARA FEIRA |
+| ................................................................................................. | ..................................................... |
+| 5 - MÁQUINAS E EQUIPAMENTOS AGRÍCOLAS E RODOVIÁRIOS | - MICRO TRATOR HP DIESEL ET PARTIDA ELÉTRICA<br>................................................................... |
+| ........................................... | .................................................. |
+| 9 - VEÍCULOS DE TRAÇÃO MECÂNICA | - VEÍCULO |
+| ................................................................. | ............................................ |
 
 FUNDO MUNICIPAL DE BOA VISTA/RR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>ITEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.......................................</p></td>      <td rowspan="1" colspan="1"><p>...................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS DIVERSOS</p></td>      <td rowspan="1" colspan="1"><p>- BALCÃO QUENTE FRIO</p><p>- MÁQUINA DE COSTURA</p><p>- PASSADEIRA A VAPOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...............................................</p></td>      <td rowspan="1" colspan="1"><p>...........................................</p></td>     </tr>    </tbody>   </table>
+| TIPO | ITEM |
+| --- | --- |
+| ....................................... | ................................................... |
+| 3 - MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS DIVERSOS | - BALCÃO QUENTE FRIO<br>- MÁQUINA DE COSTURA<br>- PASSADEIRA A VAPOR |
+| ............................................... | ........................................... |
 
 FUNDO MUNICIPAL DE VIANA/ES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>ITEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................................................</p></td>      <td rowspan="1" colspan="1"><p>........................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS DIVERSOS</p></td>      <td rowspan="1" colspan="1"><p>- AR-CONDICIONADO</p><p>- ESTUFA ESTERILIZADOR PARA MANICURE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>......................................................</p></td>      <td rowspan="1" colspan="1"><p>....................................................</p></td>     </tr>    </tbody>   </table>
+| TIPO | ITEM |
+| --- | --- |
+| ........................................................................... | ........................................................ |
+| 2 - MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS DIVERSOS | - AR-CONDICIONADO<br>- ESTUFA ESTERILIZADOR PARA MANICURE |
+| ...................................................... | .................................................... |

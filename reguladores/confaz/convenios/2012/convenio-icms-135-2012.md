@@ -51,23 +51,96 @@ III - os Anexos I a IV:
 
 “ANEXO I DO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012
 
-<table><tbody><tr><td> <p>IDENTIFICAÇÃO DO FISCO</p> </td> </tr></tbody></table>
+IDENTIFICAÇÃO DO FISCO
 
-<table><tbody><tr><td> <p>AUTORIZAÇÃO PARA AQUISIÇÃO DE VEÍCULO COM ISENÇÃO DE ICMS</p> <p>PESSOA PORTADORA DE DEFICIÊNCIA FÍSICA, VISUAL, MENTAL SEVERA OU PROFUNDA, OU AUTISTA. CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012</p> </td> </tr><tr><td> <p> </p> <p>Em ______________</p> </td> </tr></tbody></table>
+AUTORIZAÇÃO PARA AQUISIÇÃO DE VEÍCULO COM ISENÇÃO DE ICMS
 
-<table><tbody><tr><td colspan="5"> <p>NOME DO(A) REQUERENTE</p> </td> <td colspan="3"> <p>CPF N°</p> </td> </tr><tr><td colspan="4"> <p>RUA, AVENIDA, PRAÇA, ETC.</p> </td> <td colspan="2"> <p>NÚMERO</p> </td> <td colspan="2"> <p>ANDAR, SALA, ETC.</p> </td> </tr><tr><td colspan="2" rowspan="2"> <p>BAIRRO/DISTRITO</p> </td> <td rowspan="2"> <p>MUNICÍPIO</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2" rowspan="2"> <p>CEP</p> </td> <td colspan="2"> <p>TELEFONE</p> </td> </tr><tr><td colspan="2"> <p>E-MAIL</p> </td> </tr><tr><td colspan="2"></td> <td></td> <td></td> <td colspan="2"></td> <td colspan="2"></td> </tr><tr><td colspan="8"> <p>TENDO EM VISTA O REQUERIMENTO APRESENTADO PELO(A) INTERESSADO(A) ACIMA IDENTIFICADO(A) E DOCUMENTOS ANEXOS</p> <p> </p> <p>1. RECONHEÇO O DIREITO À ISENÇÃO DO IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS E PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - ICMS - INSTITUÍDA PELO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012 E RESPECTIVA LEGISLAÇÃO ESTADUAL;</p> <p> </p> <p>2. AUTORIZO A AQUISIÇÃO DE VEÍCULO AUTOMOTOR NOVO, NAS CONDIÇÕES ACIMA, DESDE QUE O VALOR NÃO SEJA SUPERIOR A R$ 70.000,00 (setenta mil reais).</p> </td> </tr><tr><td></td> <td colspan="2"></td> <td></td> <td colspan="3"></td> <td></td> </tr><tr><td></td> <td colspan="6"> <p> </p> <p> </p> <p> </p> <p> </p> <p> </p> <p>ASSINATURA / CARIMBO / DATA / MATRÍCULA DA AUTORIDADE COMPETENTE</p> </td> <td></td> </tr><tr><td></td> <td colspan="2"></td> <td></td> <td colspan="3"></td> <td></td> </tr><tr><td colspan="8"> <p>OBS: A OCORRÊNCIA DE QUAISQUER DAS HIPÓTESES PREVISTAS NA CLÁUSULA QUINTA DO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012, ACARRETARÁ O RECOLHIMENTO DO IMPOSTO DISPENSADO, COM ATUALIZAÇÃO MONETÁRIA E ACRÉSCIMOS LEGAIS, SEM PREJUÍZO DAS SANÇÕES PENAIS CABÍVEIS.</p> <p>1ª VIA - INTERESSADO(A)</p> <p>2ª VIA - FABRICANTE</p> <p>3ª VIA - CONCESSIONÁRIA</p> <p>4º VIA - FISCO - DEVERÁ CONTER O RECIBO DA 1ª, 2ª e 3º VIAS ASSINADO PELO(A) INTERESSADO(A)</p> <p> </p> <p>ESTE DOCUMENTO SÓ TEM VALIDADE SE FOR O ORIGINAL.</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+PESSOA PORTADORA DE DEFICIÊNCIA FÍSICA, VISUAL, MENTAL SEVERA OU PROFUNDA, OU AUTISTA. CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012
+
+Em \_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+<table>
+<tr><td colspan="5">NOME DO(A) REQUERENTE</td><td colspan="3">CPF N°</td></tr>
+<tr><td colspan="4">RUA, AVENIDA, PRAÇA, ETC.</td><td colspan="2">NÚMERO</td><td colspan="2">ANDAR, SALA, ETC.</td></tr>
+<tr><td colspan="2" rowspan="2">BAIRRO/DISTRITO</td><td rowspan="2">MUNICÍPIO</td><td rowspan="2">UF</td><td colspan="2" rowspan="2">CEP</td><td colspan="2">TELEFONE</td></tr>
+<tr><td colspan="2">E-MAIL</td></tr>
+<tr><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="8">TENDO EM VISTA O REQUERIMENTO APRESENTADO PELO(A) INTERESSADO(A) ACIMA IDENTIFICADO(A) E DOCUMENTOS ANEXOS<br>1. RECONHEÇO O DIREITO À ISENÇÃO DO IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS E PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - ICMS - INSTITUÍDA PELO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012 E RESPECTIVA LEGISLAÇÃO ESTADUAL;<br>2. AUTORIZO A AQUISIÇÃO DE VEÍCULO AUTOMOTOR NOVO, NAS CONDIÇÕES ACIMA, DESDE QUE O VALOR NÃO SEJA SUPERIOR A R$ 70.000,00 (setenta mil reais).</td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td colspan="3"></td><td></td></tr>
+<tr><td></td><td colspan="6">ASSINATURA / CARIMBO / DATA / MATRÍCULA DA AUTORIDADE COMPETENTE</td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="8">OBS: A OCORRÊNCIA DE QUAISQUER DAS HIPÓTESES PREVISTAS NA CLÁUSULA QUINTA DO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012, ACARRETARÁ O RECOLHIMENTO DO IMPOSTO DISPENSADO, COM ATUALIZAÇÃO MONETÁRIA E ACRÉSCIMOS LEGAIS, SEM PREJUÍZO DAS SANÇÕES PENAIS CABÍVEIS.<br>1ª VIA - INTERESSADO(A)<br>2ª VIA - FABRICANTE<br>3ª VIA - CONCESSIONÁRIA<br>4º VIA - FISCO - DEVERÁ CONTER O RECIBO DA 1ª, 2ª e 3º VIAS ASSINADO PELO(A) INTERESSADO(A)<br>ESTE DOCUMENTO SÓ TEM VALIDADE SE FOR O ORIGINAL.</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ANEXO II DO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012
 
-<table><tbody><tr><td colspan="16"> <p>LAUDO DE AVALIAÇÃO</p> <p>DEFICIÊNCIA FISICA E/OU VISUAL</p> </td> </tr><tr><td colspan="8"> <p>Serviço Médico/Unidade de Saúde: _____________________________________</p> </td> <td colspan="8"> <p>Data: _______/_______/_______</p> </td> </tr><tr><td colspan="16"> <p>IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</p> </td> </tr><tr><td colspan="16"> <p>Nome:</p> </td> </tr><tr><td colspan="3"> <p>Data de Nascimento: / /</p> </td> <td colspan="3"> <p>Sexo: Masculino</p> </td> <td colspan="3"></td> <td colspan="2"> <p>Feminino</p> </td> <td></td> <td colspan="4"></td> </tr><tr><td colspan="3"> <p>Identidade nº</p> </td> <td colspan="7"> <p>Órgão Emissor:</p> </td> <td colspan="6"> <p>UF:</p> </td> </tr><tr><td colspan="16"> <p>Mãe:</p> </td> </tr><tr><td colspan="16"> <p>Pai:</p> </td> </tr><tr><td colspan="16"> <p>Responsável (Representante legal):</p> </td> </tr><tr><td colspan="16"> <p>Endereço:</p> </td> </tr><tr><td colspan="16"> <p>Bairro:</p> </td> </tr><tr><td colspan="2"> <p>Cidade</p> </td> <td colspan="11"> <p>CEP:</p> </td> <td colspan="3"> <p>UF:</p> </td> </tr><tr><td colspan="2"> <p>Fone:</p> </td> <td colspan="14"> <p>Email:</p> </td> </tr><tr><td colspan="16"> <p>Atestamos, para a finalidade de concessão do benefício previsto no Convênio ICMS 38/12, que o requerente retroqualificado possui a deficiência abaixo assinalada:</p> </td> </tr><tr><td colspan="5"> <p>Tipo de Deficiência</p> </td> <td colspan="11"> <p>Código Internacional de Doenças</p> <p>CID-10:</p> <p>(Preencher com tantos códigos quantos sejam necessários)</p> </td> </tr><tr><td colspan="5"> <p>Deficiência física*                       ☐</p> <p>Deficiência visual *                     ☐</p> <p> </p> <p>*observar as instruções deste anexo.</p> <p>OBS: É considerada pessoa portadora de deficiência física aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.</p> </td> <td colspan="11"> <p>Descrição detalhada da deficiência:</p> <p> </p> <p> </p> <p> </p> <p> </p> </td> </tr><tr><td colspan="4"></td> <td></td> <td colspan="11"></td> </tr><tr><td> <p> </p> <p> </p> <p>Nome:___________________________</p> <p> </p> <p>Endereço:________________________</p> </td> <td colspan="6"> <p>___________________________</p> <p>Assinatura</p> <p>Carimbo e registro do CRM</p> </td> <td colspan="9"> <p>Unidade Emissora do Laudo</p> <p>Identificação: __________________________</p> <p>CNPJ: _______________________________</p> <p>Nome e CPF do responsável:</p> <p>_____________________________________</p> <p> </p> <p> </p> <p>____________________________</p> <p>Assinatura do responsável</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td colspan="2"></td> <td colspan="3"></td> <td></td> <td></td> <td></td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="16">LAUDO DE AVALIAÇÃO<br>DEFICIÊNCIA FISICA E/OU VISUAL</td></tr>
+<tr><td colspan="8">Serviço Médico/Unidade de Saúde: _____________________________________</td><td colspan="8">Data: _______/_______/_______</td></tr>
+<tr><td colspan="16">IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</td></tr>
+<tr><td colspan="16">Nome:</td></tr>
+<tr><td colspan="3">Data de Nascimento: / /</td><td colspan="3">Sexo: Masculino</td><td colspan="3"></td><td colspan="2">Feminino</td><td></td><td colspan="4"></td></tr>
+<tr><td colspan="3">Identidade nº</td><td colspan="7">Órgão Emissor:</td><td colspan="6">UF:</td></tr>
+<tr><td colspan="16">Mãe:</td></tr>
+<tr><td colspan="16">Pai:</td></tr>
+<tr><td colspan="16">Responsável (Representante legal):</td></tr>
+<tr><td colspan="16">Endereço:</td></tr>
+<tr><td colspan="16">Bairro:</td></tr>
+<tr><td colspan="2">Cidade</td><td colspan="11">CEP:</td><td colspan="3">UF:</td></tr>
+<tr><td colspan="2">Fone:</td><td colspan="14">Email:</td></tr>
+<tr><td colspan="16">Atestamos, para a finalidade de concessão do benefício previsto no Convênio ICMS 38/12, que o requerente retroqualificado possui a deficiência abaixo assinalada:</td></tr>
+<tr><td colspan="5">Tipo de Deficiência</td><td colspan="11">Código Internacional de Doenças<br>CID-10:<br>(Preencher com tantos códigos quantos sejam necessários)</td></tr>
+<tr><td colspan="5">Deficiência física* ☐<br>Deficiência visual * ☐<br>*observar as instruções deste anexo.<br>OBS: É considerada pessoa portadora de deficiência física aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.</td><td colspan="11">Descrição detalhada da deficiência:</td></tr>
+<tr><td colspan="4"></td><td></td><td colspan="11"></td></tr>
+<tr><td>Nome:___________________________<br>Endereço:________________________</td><td colspan="6">___________________________<br>Assinatura<br>Carimbo e registro do CRM</td><td colspan="9">Unidade Emissora do Laudo<br>Identificação: __________________________<br>CNPJ: _______________________________<br>Nome e CPF do responsável:<br>_____________________________________<br>____________________________<br>Assinatura do responsável</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="3"></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ANEXO III DO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012
 
-<table><tbody><tr><td colspan="15"> <p>LAUDO DE AVALIAÇÃO</p> <p>DEFICIÊNCIA MENTAL (severa ou profunda)</p> </td> </tr><tr><td colspan="10"> <p>Serviço Médico/Unidade de Saúde: _____________________________________</p> </td> <td colspan="5"> <p>Data: _______/_______/_______</p> </td> </tr><tr><td colspan="15"> <p>IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</p> </td> </tr><tr><td colspan="15"> <p>Nome:</p> </td> </tr><tr><td colspan="5"> <p>Data de Nascimento: / /</p> </td> <td colspan="3"> <p>Sexo: Masculino</p> </td> <td colspan="2"></td> <td colspan="3"> <p>Feminino</p> </td> <td></td> <td></td> </tr><tr><td colspan="5"> <p>Identidade nº</p> </td> <td colspan="6"> <p>Órgão Emissor:</p> </td> <td colspan="4"> <p>UF:</p> </td> </tr><tr><td colspan="15"> <p>Mãe:</p> </td> </tr><tr><td colspan="15"> <p>Pai:</p> </td> </tr><tr><td colspan="15"> <p>Responsável (Representante legal):</p> </td> </tr><tr><td colspan="15"> <p>Endereço:</p> </td> </tr><tr><td colspan="15"> <p>Bairro:</p> </td> </tr><tr><td colspan="4"> <p>Cidade</p> </td> <td colspan="8"> <p>CEP:</p> </td> <td colspan="3"> <p>UF:</p> </td> </tr><tr><td colspan="4"> <p>Fone:</p> </td> <td colspan="11"> <p>Email:</p> </td> </tr><tr><td colspan="15"> <p>Atestamos, para a finalidade de concessão do benefício previsto no Convênio ICMS 38/12, que o requerente retroqualificado possui a deficiência abaixo assinalada:</p> </td> </tr><tr><td></td> <td></td> <td colspan="13"> <p>Deficiência mental severa / grave - F.72 (CID-10) - observadas as instruções deste anexo.</p> </td> </tr><tr><td></td> <td colspan="14"></td> </tr><tr><td></td> <td></td> <td colspan="13"> <p>Deficiência mental profunda - F.73 (CID-10) - observadas as instruções deste anexo.</p> </td> </tr><tr><td colspan="15"></td> </tr><tr><td colspan="15"> <p>Descrição detalhada da deficiência:</p> </td> </tr><tr><td colspan="6"></td> <td></td> <td colspan="8"></td> </tr><tr><td colspan="3"> <p> </p> <p> </p> <p> </p> <p>___________________________</p> <p>Assinatura</p> <p>Carimbo e registro do CRM</p> <p> </p> <p> </p> <p>Nome:___________________________</p> <p> </p> <p>Endereço:________________________</p> </td> <td colspan="6"> <p> </p> <p> </p> <p> </p> <p>___________________________</p> <p>Assinatura</p> <p>Carimbo e registro do CRP</p> <p> </p> <p> </p> <p>Nome:_________________________</p> <p> </p> <p>Endereço:______________________</p> </td> <td colspan="6"> <p> </p> <p>Unidade Emissora do Laudo</p> <p>Identificação: __________________________</p> <p>CNPJ: _______________________________</p> <p>Nome e CPF do responsável:</p> <p>_____________________________________</p> <p> </p> <p> </p> <p>____________________________</p> <p>Assinatura do responsável</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="15">LAUDO DE AVALIAÇÃO<br>DEFICIÊNCIA MENTAL (severa ou profunda)</td></tr>
+<tr><td colspan="10">Serviço Médico/Unidade de Saúde: _____________________________________</td><td colspan="5">Data: _______/_______/_______</td></tr>
+<tr><td colspan="15">IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</td></tr>
+<tr><td colspan="15">Nome:</td></tr>
+<tr><td colspan="5">Data de Nascimento: / /</td><td colspan="3">Sexo: Masculino</td><td colspan="2"></td><td colspan="3">Feminino</td><td></td><td></td></tr>
+<tr><td colspan="5">Identidade nº</td><td colspan="6">Órgão Emissor:</td><td colspan="4">UF:</td></tr>
+<tr><td colspan="15">Mãe:</td></tr>
+<tr><td colspan="15">Pai:</td></tr>
+<tr><td colspan="15">Responsável (Representante legal):</td></tr>
+<tr><td colspan="15">Endereço:</td></tr>
+<tr><td colspan="15">Bairro:</td></tr>
+<tr><td colspan="4">Cidade</td><td colspan="8">CEP:</td><td colspan="3">UF:</td></tr>
+<tr><td colspan="4">Fone:</td><td colspan="11">Email:</td></tr>
+<tr><td colspan="15">Atestamos, para a finalidade de concessão do benefício previsto no Convênio ICMS 38/12, que o requerente retroqualificado possui a deficiência abaixo assinalada:</td></tr>
+<tr><td></td><td></td><td colspan="13">Deficiência mental severa / grave - F.72 (CID-10) - observadas as instruções deste anexo.</td></tr>
+<tr><td></td><td colspan="14"></td></tr>
+<tr><td></td><td></td><td colspan="13">Deficiência mental profunda - F.73 (CID-10) - observadas as instruções deste anexo.</td></tr>
+<tr><td colspan="15"></td></tr>
+<tr><td colspan="15">Descrição detalhada da deficiência:</td></tr>
+<tr><td colspan="6"></td><td></td><td colspan="8"></td></tr>
+<tr><td colspan="3">___________________________<br>Assinatura<br>Carimbo e registro do CRM<br>Nome:___________________________<br>Endereço:________________________</td><td colspan="6">___________________________<br>Assinatura<br>Carimbo e registro do CRP<br>Nome:_________________________<br>Endereço:______________________</td><td colspan="6">Unidade Emissora do Laudo<br>Identificação: __________________________<br>CNPJ: _______________________________<br>Nome e CPF do responsável:<br>_____________________________________<br>____________________________<br>Assinatura do responsável</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ANEXO IV DO CONVÊNIO ICMS 38, DE 30 DE MARÇO DE 2012
 
-<table><tbody><tr><td colspan="7"> <p>LAUDO DE AVALIAÇÃO</p> <p>AUTISMO (Transtorno Autista e Autismo Atípico)</p> </td> </tr><tr><td colspan="3"> <p>Serviço Médico/Unidade de Saúde: _____________________________________</p> </td> <td colspan="4"> <p>Data: _______/_______/_______</p> </td> </tr><tr><td colspan="7"> <p>IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</p> </td> </tr><tr><td colspan="7"> <p>Nome:</p> </td> </tr><tr><td> <p>Data de Nascimento: / /</p> </td> <td> <p>Sexo: Masculino</p> </td> <td></td> <td colspan="2"> <p>Feminino</p> </td> <td></td> <td></td> </tr><tr><td> <p>Identidade nº</p> </td> <td colspan="3"> <p>Órgão Emissor:</p> </td> <td colspan="3"> <p>UF:</p> </td> </tr><tr><td colspan="7"> <p>Mãe:</p> </td> </tr><tr><td colspan="7"> <p>Pai:</p> </td> </tr><tr><td colspan="7"> <p>Responsável (Representante legal):</p> </td> </tr><tr><td colspan="7"> <p>Endereço:</p> </td> </tr><tr><td colspan="7"> <p>Bairro:</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="7">LAUDO DE AVALIAÇÃO<br>AUTISMO (Transtorno Autista e Autismo Atípico)</td></tr>
+<tr><td colspan="3">Serviço Médico/Unidade de Saúde: _____________________________________</td><td colspan="4">Data: _______/_______/_______</td></tr>
+<tr><td colspan="7">IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td>Data de Nascimento: / /</td><td>Sexo: Masculino</td><td></td><td colspan="2">Feminino</td><td></td><td></td></tr>
+<tr><td>Identidade nº</td><td colspan="3">Órgão Emissor:</td><td colspan="3">UF:</td></tr>
+<tr><td colspan="7">Mãe:</td></tr>
+<tr><td colspan="7">Pai:</td></tr>
+<tr><td colspan="7">Responsável (Representante legal):</td></tr>
+<tr><td colspan="7">Endereço:</td></tr>
+<tr><td colspan="7">Bairro:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ”.
 

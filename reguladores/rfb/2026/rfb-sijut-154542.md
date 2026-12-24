@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154542
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154542/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154542"
-sha256_texto: "4ea9f642c25e06c63ce9eb8dc9aef4df44e10c308268639959a63be331b55d63"
+sha256_texto: "5b7aea5b9864853ae74443bce1bbdf7aee849729b090f371b515fa37da1cc086"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 36, de 11 de novembro de 2026
@@ -27,13 +27,19 @@ A Delegada Adjunta da Receita Federal do Brasil em Florianópolis, no uso das at
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>Unidades</p>    </td>    <td>    <p>Caixas</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Característica    do Produto</p>    </td>   </tr>   <tr>    <td>    <p>14.520</p>    </td>    <td>    <p>1.210</p>    </td>    <td>    <p>JACK    DANIEL'S TENNESEE FIRE</p>    </td>    <td>    <p>Licor    americano de Canela, em caixas de 12 garrafas de 1000 ML 35.00% GL idade até    8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>304.920</p>    </td>    <td>    <p>25.410</p>    </td>    <td>    <p>JACK    DANIEL'S TENNESEE BLACKBERRY</p>    </td>    <td>    <p>Licor    americano de Amora, em caixas de 12 garrafas de 1000 ML 35.00% GL idade até 8    anos.</p>    </td>   </tr>  </table>
+| Unidades | Caixas | Marca Comercial | Característica do Produto |
+| --- | --- | --- | --- |
+| 14.520 | 1.210 | JACK DANIEL'S TENNESEE FIRE | Licor americano de Canela, em caixas de 12 garrafas de 1000 ML 35.00% GL idade até 8 anos. |
+| 304.920 | 25.410 | JACK DANIEL'S TENNESEE BLACKBERRY | Licor americano de Amora, em caixas de 12 garrafas de 1000 ML 35.00% GL idade até 8 anos. |
 
 **Art. 2º** Autorizado o fornecimento de 19.440 (dezenove mil, quatrocentos e quarenta) selos de controle tipo e cor BEBIDA ALCOÓLICA VERMELHO, para produto estrangeiro a ser selado no exterior, relativo ao pedido de compra PO 424/2027, Proforma Invoice CT1215-26, especificações e quantidades abaixo indicadas:
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>Unidades</p>    </td>    <td>    <p>Caixas</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Característica    do Produto</p>    </td>   </tr>   <tr>    <td>    <p>11.520</p>    </td>    <td>    <p>480</p>    </td>    <td>    <p>JACK    DANIEL'S TENNESSEE HONEY</p>    </td>    <td>    <p>Licor    americano de Mel, em caixas de 24 garrafas de 375 ML 35.00% GL, idade até 8    anos.</p>    </td>   </tr>   <tr>    <td>    <p>7.920</p>    </td>    <td>    <p>660</p>    </td>    <td>    <p>JACK    DANIEL'S TENNESSEE APPLE</p>    </td>    <td>    <p>Licor    americano de Maçã, em caixas de 12 garrafas de 1000ML 35.00% GL, idade até 8    anos.</p>    </td>   </tr>  </table>
+| Unidades | Caixas | Marca Comercial | Característica do Produto |
+| --- | --- | --- | --- |
+| 11.520 | 480 | JACK DANIEL'S TENNESSEE HONEY | Licor americano de Mel, em caixas de 24 garrafas de 375 ML 35.00% GL, idade até 8 anos. |
+| 7.920 | 660 | JACK DANIEL'S TENNESSEE APPLE | Licor americano de Maçã, em caixas de 12 garrafas de 1000ML 35.00% GL, idade até 8 anos. |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

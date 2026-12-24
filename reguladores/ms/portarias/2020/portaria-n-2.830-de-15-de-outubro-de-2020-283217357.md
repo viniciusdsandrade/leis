@@ -41,4 +41,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>TIPO DE INCENTIVO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO</p></td><td rowspan="1" colspan="1"><p>MODALIDADES</p></td><td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>CUSTEIO ANUAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>RO</p></td><td rowspan="1" colspan="1"><p>JI-PARANÁ</p></td><td rowspan="1" colspan="1"><p>OFICINA ORTOPÉDICA</p></td><td rowspan="1" colspan="1"><p>9534504</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>OFICINA ORTOPÉDICA</p></td><td rowspan="1" colspan="1"><p>8234</p></td><td rowspan="1" colspan="1"><p>OFICINA ORTOPÉDICA</p></td><td rowspan="1" colspan="1"><p>PORTARIA Nº 3.170/GM/MS, DE 3 DE DEZEMBRO DE 2019</p></td><td rowspan="1" colspan="1"><p>R$ 648.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO DE INCENTIVO | CÓDIGO DE INCENTIVO | MODALIDADES | PORTARIA DE HABILITAÇÃO | CUSTEIO ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | JI-PARANÁ | OFICINA ORTOPÉDICA | 9534504 | MUNICIPAL | OFICINA ORTOPÉDICA | 8234 | OFICINA ORTOPÉDICA | PORTARIA Nº 3.170/GM/MS, DE 3 DE DEZEMBRO DE 2019 | R$ 648.000,00 |

@@ -39,4 +39,7 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Barcelos</p></td>      <td rowspan="1" colspan="1"><p>130040</p></td>      <td rowspan="1" colspan="1"><p>R$ 93.097,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Tabatinga</p></td>      <td rowspan="1" colspan="1"><p>130406</p></td>      <td rowspan="1" colspan="1"><p>R$ 165.371,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AM | Barcelos | 130040 | R$ 93.097,00 |
+| AM | Tabatinga | 130406 | R$ 165.371,00 |

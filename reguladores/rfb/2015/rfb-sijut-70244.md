@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70244"
-sha256_texto: "71fdb61284714fe3fbb711dcb69df6769b1356e22256ab14ecc960cfc0d8eede"
+sha256_texto: "9395681eab01eaa54b4f0422f0173247319ccb775c723d882c1bd6721d99cdc4"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/PEL nº 129, de 9 de dezembro de 2015
@@ -27,7 +27,10 @@ A DELEGADA-ADJUNTA DA RECEITA FEDERAL DO BRASIL EM PELOTAS – RS, tendo em vist
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>94.800.059/0001-08</p>  			</td>  			<td>  				<p>JUSCINEIA  				NASCIMENTO VIANA &amp; CIA LTDA - ME</p>  			</td>  			<td>  				<p>11040.720219/2015-63</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>89.748.198/0001-08</p>  			</td>  			<td>  				<p>INDUSTRIA  				E COM DE PRODUTOS ALIMENTICIOS PIRES LTDA - ME</p>  			</td>  			<td>  				<p>11040.720206/2015-94</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 94.800.059/0001-08 | JUSCINEIA NASCIMENTO VIANA &amp; CIA LTDA - ME | 11040.720219/2015-63 |
+| 89.748.198/0001-08 | INDUSTRIA E COM DE PRODUTOS ALIMENTICIOS PIRES LTDA - ME | 11040.720206/2015-94 |
 
 Art 2º Esta Portaria entra em vigor na data de sua publicação.
 

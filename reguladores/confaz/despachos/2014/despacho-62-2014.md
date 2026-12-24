@@ -27,26 +27,41 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     B. K. G. BARBOSA BESSA - ME    </p>   </td>   <td>    <p>     10.967.245/0001-46    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número: POL0502014,  nome: ALLEN SOFTWARES, versão: 1.0, código MD-5:  771D3111EF04A8314764901E7FB04A4F *SIACPDV    </p>   </td>  </tr><tr><td>    <p>     RUDY CESAR SANTOS INFORMÁTICA-ME    </p>   </td>   <td>    <p>     15.307.014/0001-20    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0722014, nome: Agios PDV, versão: 5.0, código MD-5: 3406A8D016C7917CA2B3D3C1D1D6E4E0  *RRSOFTPDV    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| B. K. G. BARBOSA BESSA - ME | 10.967.245/0001-46 | Laudo de Análise Funcional de PAF-ECF número: POL0502014, nome: ALLEN SOFTWARES, versão: 1.0, código MD-5: 771D3111EF04A8314764901E7FB04A4F \*SIACPDV |
+| RUDY CESAR SANTOS INFORMÁTICA-ME | 15.307.014/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL0722014, nome: Agios PDV, versão: 5.0, código MD-5: 3406A8D016C7917CA2B3D3C1D1D6E4E0 \*RRSOFTPDV |
 
 2\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ELPIS INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     00.835.847/0001-96    </p>    <p>     </p><p>            </p>       </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FAE0072014, nome: Athenas Seven, versão: 2.01, código MD-5:                      85E0EEE1B69700F71400EA3B3B6042A5    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ELPIS INFORMÁTICA LTDA | 00.835.847/0001-96 | Laudo de Análise Funcional de PAF-ECF número: FAE0072014, nome: Athenas Seven, versão: 2.01, código MD-5: 85E0EEE1B69700F71400EA3B3B6042A5 |
 
 3\. Fundação Visconde de Cairu - FVC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ADM TECNOLOGIA EM INFORMATICA LTDA ME    </p>   </td>   <td>    <p>     14.225.720/0001-60    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FVC0172014, nome: ADM    </p>    <p>     versão: 1.1.161, código MD-5:  629D35C4B2FA80AE8DE7C5D49BA2B4EF AdmVendas    </p>   </td>  </tr><tr><td>    <p>     TRS PRODUÇOES DE EVENTOS E INFORMATICA LTDA    </p>   </td>   <td>    <p>     08.194.726/0001-14    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FVC0122014,                      nome: SIACPDV    </p>    <p>     versão: 1.1.1.0, código MD-5:  6EEC3D363195646EB90DF0B4CF24E088    </p>   </td>  </tr><tr><td>    <p>     SYNCTECH SOLUÇÕES EM INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     01.976.704/0001-67    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FVC0222014,                      nome: SYNCPDV    </p>    <p>     versão: 6.60, código MD-5:  0A2BDA6DA84DC22FF46F8B894546C08F    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ADM TECNOLOGIA EM INFORMATICA LTDA ME | 14.225.720/0001-60 | Laudo de Análise Funcional de PAF-ECF número FVC0172014, nome: ADM<br>versão: 1.1.161, código MD-5: 629D35C4B2FA80AE8DE7C5D49BA2B4EF AdmVendas |
+| TRS PRODUÇOES DE EVENTOS E INFORMATICA LTDA | 08.194.726/0001-14 | Laudo de Análise Funcional de PAF-ECF número: FVC0122014, nome: SIACPDV<br>versão: 1.1.1.0, código MD-5: 6EEC3D363195646EB90DF0B4CF24E088 |
+| SYNCTECH SOLUÇÕES EM INFORMÁTICA LTDA | 01.976.704/0001-67 | Laudo de Análise Funcional de PAF-ECF número FVC0222014, nome: SYNCPDV<br>versão: 6.60, código MD-5: 0A2BDA6DA84DC22FF46F8B894546C08F |
 
 4\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     JJW INFORMÁTICA LTDA - EPP    </p>   </td>   <td>    <p>     82.161.035/0001-77    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  TEC0052014, nome: JJW XP, versão: 3.3, código MD-5:  81ABE0B22D4C78D772B090F56E78AD26    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JJW INFORMÁTICA LTDA - EPP | 82.161.035/0001-77 | Laudo de Análise Funcional de PAF-ECF número: TEC0052014, nome: JJW XP, versão: 3.3, código MD-5: 81ABE0B22D4C78D772B090F56E78AD26 |
 
 5\. Instituto Filadélfia de Londrina - IFL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     RJK SISTEMAS LTDA - ME    </p>   </td>   <td>    <p>     19.242.409/0001-42    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  IFL9372013, nome: RJKPDV, versão: 1.0, código MD-5:    </p>    <p>     116B5606E0F4C705C4F41BD831A5807C    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RJK SISTEMAS LTDA - ME | 19.242.409/0001-42 | Laudo de Análise Funcional de PAF-ECF número: IFL9372013, nome: RJKPDV, versão: 1.0, código MD-5:<br>116B5606E0F4C705C4F41BD831A5807C |
 
 6\. Universidade Comunitária da Região de Chapecó -UNOCHAPECÓ
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     AMIGOS SISTEMAS DE INFORMÁTICA LTDA - ME    </p>   </td>   <td>    <p>     08.117.083/0001-05    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  UNO1362014, nome: BluPAFECF, versão: 4.0.0.0, código MD-5:  926D7125851F994541BED6218ECBFC74 *BLUPAFECF    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AMIGOS SISTEMAS DE INFORMÁTICA LTDA - ME | 08.117.083/0001-05 | Laudo de Análise Funcional de PAF-ECF número: UNO1362014, nome: BluPAFECF, versão: 4.0.0.0, código MD-5: 926D7125851F994541BED6218ECBFC74 \*BLUPAFECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41207/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41207/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41207"
-sha256_texto: "ea0bca7bc54b5d910320cf5ade3165343ff6edd81a1885bb32d5d8cb305251a2"
+sha256_texto: "cb5de5320ba62704bca5edf99dc243358f3dd1b4a984460e9019db2e891c3074"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 11, de 17 de abril de 2013
@@ -39,4 +39,11 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66</p>    </td>    <td>    <p>REALENSE    GENGIBRE</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66</p>    </td>    <td>    <p>REALENSE    GENGIBRE</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66</p>    </td>    <td>    <p>REALENSE    GENGIBRE</p>    </td>    <td>    <p>Acima de    1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66</p>    </td>    <td>    <p>REALENSE    CARVALHO</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66</p>    </td>    <td>    <p>REALENSE    CARVALHO</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66</p>    </td>    <td>    <p>REALENSE    CARVALHO</p>    </td>    <td>    <p>Acima de    1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 72.453.129/0001-66 | REALENSE GENGIBRE | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 72.453.129/0001-66 | REALENSE GENGIBRE | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 72.453.129/0001-66 | REALENSE GENGIBRE | Acima de 1000ml | 2206.00.90 Ex 01 | H |
+| 72.453.129/0001-66 | REALENSE CARVALHO | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 72.453.129/0001-66 | REALENSE CARVALHO | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 72.453.129/0001-66 | REALENSE CARVALHO | Acima de 1000ml | 2206.00.90 Ex 01 | H |

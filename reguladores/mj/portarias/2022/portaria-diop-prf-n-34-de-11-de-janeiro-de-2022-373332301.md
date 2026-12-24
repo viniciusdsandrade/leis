@@ -63,6 +63,30 @@ ANDRÉ LUIZ DE AZEVEDO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>DIA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DA RESTRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARNAVAL</p></td>      <td rowspan="1" colspan="1"><p>25/02/2022</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>26/02/2022</p></td>      <td rowspan="1" colspan="1"><p>sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>01/03/2022</p></td>      <td rowspan="1" colspan="1"><p>terça-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>02/03/2022</p></td>      <td rowspan="1" colspan="1"><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEMANA SANTA</p></td>      <td rowspan="1" colspan="1"><p>14/04/2022</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15/04/2022</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17/04/2022</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FIM DE ANO</p></td>      <td rowspan="1" colspan="1"><p>23/12/2022</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>24/12/2022</p></td>      <td rowspan="1" colspan="1"><p>sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25/12/2022</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>30/12/2022</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>31/12/2022</p></td>      <td rowspan="1" colspan="1"><p>sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>01/01/2023</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>OPERAÇÃO</td><td>DATA</td><td>DIA</td><td>HORÁRIO DA RESTRIÇÃO</td></tr>
+<tr><td>CARNAVAL</td><td>25/02/2022</td><td>sexta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>26/02/2022</td><td>sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>01/03/2022</td><td>terça-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>02/03/2022</td><td>quarta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>SEMANA SANTA</td><td>14/04/2022</td><td>quinta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>15/04/2022</td><td>sexta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>17/04/2022</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>FIM DE ANO</td><td>23/12/2022</td><td>sexta-feira</td><td>14:00 às 22:00</td></tr>
+<tr><td></td><td>24/12/2022</td><td>sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>25/12/2022</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>30/12/2022</td><td>sexta-feira</td><td>14:00 às 22:00</td></tr>
+<tr><td></td><td>31/12/2022</td><td>sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>01/01/2023</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FESTEJOS JUNINOS</p></td>      <td rowspan="1" colspan="1"><p>23/06/2022</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>24/06/2022</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>26/06/2022</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</td></tr>
+<tr><td>FESTEJOS JUNINOS</td><td>23/06/2022</td><td>quinta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>24/06/2022</td><td>sexta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>26/06/2022</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+</table>

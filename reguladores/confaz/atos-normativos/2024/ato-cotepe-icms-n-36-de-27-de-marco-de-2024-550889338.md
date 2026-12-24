@@ -29,7 +29,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="2"><p>TIPO DE ETANOL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>EHC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>362</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>61149589026498</p></td>      <td rowspan="1" colspan="1"><p>762014465113</p></td>      <td rowspan="1" colspan="1"><p>COOPERATIVA DE PRODUTORES DE CANA-DE-ACUCAR, ACUCAR E ALCOOL DO ESTADO DE SAO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>363</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>61149589026307</p></td>      <td rowspan="1" colspan="1"><p>536172010115</p></td>      <td rowspan="1" colspan="1"><p>COOPERATIVA DE PRODUTORES DE CANA-DE-ACUCAR, ACUCAR E ALCOOL DO ESTADO DE SAO PAULO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td colspan="2">TIPO DE ETANOL</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td></td><td></td><td>EAC</td><td>EHC</td><td></td><td></td><td></td></tr>
+<tr><td>362</td><td>SP</td><td>SIM</td><td>SIM</td><td>61149589026498</td><td>762014465113</td><td>COOPERATIVA DE PRODUTORES DE CANA-DE-ACUCAR, ACUCAR E ALCOOL DO ESTADO DE SAO PAULO</td></tr>
+<tr><td>363</td><td>SP</td><td>SIM</td><td>SIM</td><td>61149589026307</td><td>536172010115</td><td>COOPERATIVA DE PRODUTORES DE CANA-DE-ACUCAR, ACUCAR E ALCOOL DO ESTADO DE SAO PAULO</td></tr>
+</table>
 
 ".
 

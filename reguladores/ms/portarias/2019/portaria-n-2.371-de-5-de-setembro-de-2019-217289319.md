@@ -55,4 +55,11 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>NUP-SEI</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>221100</p></td><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>9038612</p></td><td><p>ESTADUAL</p></td><td><p>90955</p></td><td><p>AEROMÉDICO</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>25000.028743/2019-93</p></td><td><p>116.652,00</p></td></tr><tr><td><p>220020</p></td><td></td><td><p>ÁGUA BRANCA</p></td><td><p>7081103</p></td><td><p>MUNICIPAL</p></td><td><p>92435</p></td><td><p>USB</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>221060</p></td><td></td><td><p>SÃO RAIMUNDO NONATO</p></td><td><p>7113102</p></td><td><p>MUNICIPAL</p></td><td><p>42753</p></td><td><p>USB</p></td><td></td><td><p>25000.141430/2018-49</p></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7113153</p></td><td><p>MUNICIPAL</p></td><td><p>42774</p></td><td><p>USB</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7121261</p></td><td><p>MUNICIPAL</p></td><td><p>42733</p></td><td><p>USA</p></td><td></td><td></td><td><p>116.652,00</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | NUP-SEI | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 221100 | PI | TERESINA | 9038612 | ESTADUAL | 90955 | AEROMÉDICO | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | 25000.028743/2019-93 | 116.652,00 |
+| 220020 |  | ÁGUA BRANCA | 7081103 | MUNICIPAL | 92435 | USB |  |  | 105.528,00 |
+| 221060 |  | SÃO RAIMUNDO NONATO | 7113102 | MUNICIPAL | 42753 | USB |  | 25000.141430/2018-49 | 105.528,00 |
+|  |  |  | 7113153 | MUNICIPAL | 42774 | USB |  |  | 105.528,00 |
+|  |  |  | 7121261 | MUNICIPAL | 42733 | USA |  |  | 116.652,00 |
+| TOTAL |  |  |  |  |  |  |  |  |  |

@@ -23,7 +23,9 @@ O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso da competência de Mini
 
 **Art. 1º** Fica excluída do anexo Portaria nº 1.112/GM/MS, de 20 de abril de 2018, publicada no Diário Oficial da União nº 77, de 23 abril de 2018, Seção 1, páginas 209 a 211, a proposta seguir descrita:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>COD. EMENDA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMATICA</p></td></tr><tr><td><p>MG</p></td><td><p>SÃO VICENTE DE MINAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE SÃO VICENTE DE MINAS</p></td><td><p>36000192083201800</p></td><td><p>81785125</p></td><td><p>835.666,00</p></td><td><p>10122201545250001</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | COD. EMENDA | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | SÃO VICENTE DE MINAS | FUNDO MUNICIPAL DE SAÚDE DE SÃO VICENTE DE MINAS | 36000192083201800 | 81785125 | 835.666,00 | 10122201545250001 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

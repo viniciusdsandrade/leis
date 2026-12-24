@@ -33,6 +33,13 @@ O Presidente do Conselho Regional de Fisioterapia a Terapia Ocupacional da 18ª 
 
 **Art. 2º** - Todos os valores recebidos estão condicionados a apresentação de relatório em Reunião Plenária, bem como a prestação de contas no prazo de 15 dias após recebimento do mesmo.
 
-<table><tr></tr><tr><td></td><td><p>Dentro da Circunscrição AC/RO</p></td><td><p>Fora da Circunscrição AC/RO</p></td></tr><tr><td><p>Conselheiros e Colaboradores</p></td><td><p>Com pernoite: R$ 350,00</p></td><td><p>Com pernoite: R$ 350,00</p></td></tr><tr><td></td><td><p>Sem pernoite: 332,00</p></td><td><p>Sem pernoite R$ 332,00</p></td></tr><tr><td><p>Servidores</p></td><td><p>Com pernoite: 208,57</p></td><td><p>Com pernoite R$ 350,00</p></td></tr><tr><td></td><td><p>Sem pernoite R$ 163,70</p></td><td><p>Sem pernoite R$ 332,00</p></td></tr><tr><td><p>Auxílio Representação</p></td><td><p>No mesmo município ou região metropolitana em que o representante reside</p></td></tr><tr><td><p>Valor R$</p></td><td><p>75,00</p></td></tr></table>
+|  | Dentro da Circunscrição AC/RO | Fora da Circunscrição AC/RO |
+| --- | --- | --- |
+| Conselheiros e Colaboradores | Com pernoite: R$ 350,00 | Com pernoite: R$ 350,00 |
+|  | Sem pernoite: 332,00 | Sem pernoite R$ 332,00 |
+| Servidores | Com pernoite: 208,57 | Com pernoite R$ 350,00 |
+|  | Sem pernoite R$ 163,70 | Sem pernoite R$ 332,00 |
+| Auxílio Representação | No mesmo município ou região metropolitana em que o representante reside |  |
+| Valor R$ | 75,00 |  |
 
 RODRIGO MOREIRA CAMPOS

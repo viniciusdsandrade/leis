@@ -23,7 +23,11 @@ A Comissão Especial de Recursos (CER) do Programa de Garantia da Atividade Agro
 
 **Art. 1º** Dar provimento ao pedido de revisão, por unanimidade na votação, dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>N° CER</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mutuário</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Ref Bac</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Proagro</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.007012/2020-22</p></td>      <td rowspan="1" colspan="1"><p>Cirio Vorpagel Klein</p></td>      <td rowspan="1" colspan="1"><p>20200043016</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.005244/2020-46</p></td>      <td rowspan="1" colspan="1"><p>Jose Francisco Ghilardi</p></td>      <td rowspan="1" colspan="1"><p>20190570826</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.007168/2020-11</p></td>      <td rowspan="1" colspan="1"><p>Milton Carlos Munhoz</p></td>      <td rowspan="1" colspan="1"><p>20170521647</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| **Item** | **N° CER** | **Mutuário** | **Ref Bac** | **Proagro** |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.007012/2020-22 | Cirio Vorpagel Klein | 20200043016 | Mais |
+| 2 | 21066.005244/2020-46 | Jose Francisco Ghilardi | 20190570826 | Mais |
+| 3 | 21066.007168/2020-11 | Milton Carlos Munhoz | 20170521647 | Tradicional |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

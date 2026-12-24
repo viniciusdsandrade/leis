@@ -31,4 +31,48 @@ LEONARDO JOSÉ MATTOS SULTANI
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do ato</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>156-1984</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>634-1985</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>174-1985</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-1990</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32-1990</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>114-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7-1993</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9-1993</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-1994</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-2004</p></td>      <td rowspan="1" colspan="1"><p>Portaria Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-2009</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2649-2010</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5-2011</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-2013</p></td>      <td rowspan="1" colspan="1"><p>Orientação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>156-2014</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-2017</p></td>      <td rowspan="1" colspan="1"><p>Portaria Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7538-2018</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>    </tbody>   </table>
+| Número do ato | Espécie |
+| --- | --- |
+| 156-1984 | Instrução Normativa |
+| 634-1985 | Portaria |
+| 174-1985 | Instrução Normativa |
+| 4-1990 | Orientação Normativa |
+| 32-1990 | Orientação Normativa |
+| 43-1991 | Orientação Normativa |
+| 36-1991 | Orientação Normativa |
+| 96-1991 | Orientação Normativa |
+| 34-1991 | Orientação Normativa |
+| 40-1991 | Orientação Normativa |
+| 44-1991 | Orientação Normativa |
+| 45-1991 | Orientação Normativa |
+| 37-1991 | Orientação Normativa |
+| 41-1991 | Orientação Normativa |
+| 51-1991 | Orientação Normativa |
+| 58-1991 | Orientação Normativa |
+| 57-1991 | Orientação Normativa |
+| 56-1991 | Orientação Normativa |
+| 70-1991 | Orientação Normativa |
+| 69-1991 | Orientação Normativa |
+| 73-1991 | Orientação Normativa |
+| 82-1991 | Orientação Normativa |
+| 97-1991 | Orientação Normativa |
+| 95-1991 | Orientação Normativa |
+| 106-1991 | Orientação Normativa |
+| 99-1991 | Orientação Normativa |
+| 114-1991 | Orientação Normativa |
+| 7-1993 | Instrução Normativa |
+| 9-1993 | Instrução Normativa |
+| 4-1994 | Instrução Normativa |
+| 3-1997 | Orientação Consultiva |
+| 14-1997 | Orientação Consultiva |
+| 24-1997 | Orientação Consultiva |
+| 26-1997 | Orientação Consultiva |
+| 32-1997 | Orientação Consultiva |
+| 3-2004 | Portaria Normativa |
+| 3-2009 | Orientação Normativa |
+| 2649-2010 | Portaria |
+| 5-2011 | Orientação Normativa |
+| 2-2013 | Orientação |
+| 156-2014 | Portaria |
+| 2-2017 | Portaria Normativa |
+| 7538-2018 | Portaria |

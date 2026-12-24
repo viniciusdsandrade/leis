@@ -29,7 +29,12 @@ Considerando a solicitação recebida da Secretaria de Fazenda do Estado do Amaz
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>03.131.884/0004-54</p></td>      <td rowspan="1" colspan="1"><p>05.331.844-7</p></td>      <td rowspan="1" colspan="1"><p>GÁS FUTURO - SISTEMAS DE COMPRESSÃO - LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: AMAZONAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>AM</td><td>03.131.884/0004-54</td><td>05.331.844-7</td><td>GÁS FUTURO - SISTEMAS DE COMPRESSÃO - LTDA.</td></tr>
+</table>
 
 ".
 

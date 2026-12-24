@@ -27,10 +27,14 @@ baixado_em: 2026-11-28
 
 1\. Faculdades IntegradasEspírito-Santenses – FAESA
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           CEOSoftware Sistemas de  Informática Ltda      </p><p></p>            </td>   <td>    <p>           65.237.752/0001-16                </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número FAE0032012, nome: CSPDVenda, versão:  3.1.1, código MD-5: 1F010BB845F08A4B550E14BFBACDDBB0      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CEOSoftware Sistemas de Informática Ltda | 65.237.752/0001-16 | Laudo de Análise Funcional de PAF-ECF número FAE0032012, nome: CSPDVenda, versão: 3.1.1, código MD-5: 1F010BB845F08A4B550E14BFBACDDBB0 |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Rodobens  Caminhões Cirasa S/A      </strong></p><p></p>            </td>   <td>    <p>     <strong>      59.970.624/0001-84      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número FVC0132012, nome:     </strong>           Sistema Multibens      <strong>       , versão:      </strong>      A.20      <strong>       , código MD-5: ee77022c5b7971cc340e164511a779af       </strong></p><p></p>                   <p>                                                                                                                                                                                                                                                                                                                                                                    </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Rodobens Caminhões Cirasa S/A** | **59.970.624/0001-84** | **Laudo de Análise Funcional de PAF-ECF número FVC0132012, nome:** Sistema Multibens **, versão:** A.20 **, código MD-5: ee77022c5b7971cc340e164511a779af** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

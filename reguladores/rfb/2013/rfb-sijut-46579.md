@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46579/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46579/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46579"
-sha256_texto: "660f5af3b511c4fc0872823f9890c32f515f5d904c668ed72fc74b0030d2bce5"
+sha256_texto: "a0dbb0646f07ed27110cedbaa62bec65a3df68b4a4f9e7e3474c7228fcc9824e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 41, de 2 de outubro de 2013
@@ -27,7 +27,60 @@ Art. 1º.- O estabelecimento da empresa INDUSTRIA DE BEBIDAS CAMPOS LTDA, CNPJ 0
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DOS RECIPIENTES(    ml) </p>    </td>   </tr>   <tr>    <td>    <p>ABC Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>ABC Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>América Futebol Clube Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>América Futebol Clube Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Atlético Mineiro Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Atlético Mineiro Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Atlético Paranaense Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Atlético Paranaense Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Avaí Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Avaí Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Bahia Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Bahia Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Beata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Beata ( Tonéis de Carvalho) </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Botafogo Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Botafogo Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Ceará Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Ceará Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Clube do Remo Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Clube do Remo Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Corinthians Ouro </p>    </td>    <td>    <p>600 e750 </p>    </td>   </tr>   <tr>    <td>    <p>Corinthians Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Coritiba Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Coritiba Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Cruzeiro Esporte Clube Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Cruzeiro Esporte Clube Prata    </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Figueirense Futebol Clube    Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Figueirense Futebol Clube    Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Fluminense Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Fluminense Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Fortaleza Esporte Clube Ouro    </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Fortaleza Esporte Clube    Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Internacional Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Internacional Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Jacuba Prata </p>    </td>    <td>    <p>50 e 700 </p>    </td>   </tr>   <tr>    <td>    <p>Jacuba Ouro (Carvalho) </p>    </td>    <td>    <p>50 e 700 </p>    </td>   </tr>   <tr>    <td>    <p>Náutico Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Náutico Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Palmeiras Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Palmeiras Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Portuguesa de Desportos Ouro    </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Portuguesa de Desportos    Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Santos Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Santos Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>São Paulo Futebol Clube Ouro    </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>São Paulo Futebol Clube    Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Sport Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Sport Prata </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Vasco da Gama Ouro </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Vasco da Gama Prata </p>    </td>    <td>    <p>600 e 750 </p>    </td>   </tr>   <tr>    <td>    <p>Vitória Ouro </p>    </td>    <td>    <p>750 </p>    </td>   </tr>   <tr>    <td>    <p>Vitória Prata </p>    </td>    <td>    <p>600 </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DOS RECIPIENTES( ml) |
+| --- | --- |
+| ABC Ouro | 750 |
+| ABC Prata | 600 |
+| América Futebol Clube Ouro | 750 |
+| América Futebol Clube Prata | 600 |
+| Atlético Mineiro Ouro | 600 e 750 |
+| Atlético Mineiro Prata | 600 e 750 |
+| Atlético Paranaense Ouro | 600 e 750 |
+| Atlético Paranaense Prata | 600 e 750 |
+| Avaí Ouro | 750 |
+| Avaí Prata | 600 |
+| Bahia Ouro | 750 |
+| Bahia Prata | 600 |
+| Beata | 600 |
+| Beata ( Tonéis de Carvalho) | 600 |
+| Botafogo Ouro | 600 e 750 |
+| Botafogo Prata | 600 e 750 |
+| Ceará Ouro | 750 |
+| Ceará Prata | 600 |
+| Clube do Remo Ouro | 750 |
+| Clube do Remo Prata | 600 |
+| Corinthians Ouro | 600 e750 |
+| Corinthians Prata | 600 e 750 |
+| Coritiba Ouro | 600 e 750 |
+| Coritiba Prata | 600 e 750 |
+| Cruzeiro Esporte Clube Ouro | 600 e 750 |
+| Cruzeiro Esporte Clube Prata | 600 e 750 |
+| Figueirense Futebol Clube Prata | 600 |
+| Figueirense Futebol Clube Ouro | 750 |
+| Fluminense Ouro | 600 e 750 |
+| Fluminense Prata | 600 e 750 |
+| Fortaleza Esporte Clube Ouro | 750 |
+| Fortaleza Esporte Clube Prata | 600 |
+| Internacional Ouro | 600 e 750 |
+| Internacional Prata | 600 e 750 |
+| Jacuba Prata | 50 e 700 |
+| Jacuba Ouro (Carvalho) | 50 e 700 |
+| Náutico Ouro | 750 |
+| Náutico Prata | 600 |
+| Palmeiras Ouro | 600 e 750 |
+| Palmeiras Prata | 600 e 750 |
+| Portuguesa de Desportos Ouro | 600 e 750 |
+| Portuguesa de Desportos Prata | 600 e 750 |
+| Santos Ouro | 600 e 750 |
+| Santos Prata | 600 e 750 |
+| São Paulo Futebol Clube Ouro | 600 e 750 |
+| São Paulo Futebol Clube Prata | 600 e 750 |
+| Sport Ouro | 750 |
+| Sport Prata | 750 |
+| Vasco da Gama Ouro | 600 e 750 |
+| Vasco da Gama Prata | 600 e 750 |
+| Vitória Ouro | 750 |
+| Vitória Prata | 600 |
 
 **Art. 3º** - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

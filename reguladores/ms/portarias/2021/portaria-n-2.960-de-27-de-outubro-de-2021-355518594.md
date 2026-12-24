@@ -55,4 +55,9 @@ RODRIGO CRUZ
 
 Entes habilitados a receberem recursos federais destinados à execução de obras Fundo a Fundo de construção de Unidade Básica de Saúde Fluvial.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA DO RAMOS</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE - FMS</p></td>      <td rowspan="1" colspan="1"><p>11874038000121004</p></td>      <td rowspan="1" colspan="1"><p>81000792</p></td>      <td rowspan="1" colspan="1"><p>1.889.450,00</p></td>      <td rowspan="1" colspan="1"><p>1.889.450,00</p></td>      <td rowspan="1" colspan="1"><p>10301501985810001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>1.889.450,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>AM</td><td>BOA VISTA DO RAMOS</td><td>FUNDO MUNICIPAL DE SAUDE - FMS</td><td>11874038000121004</td><td>81000792</td><td>1.889.450,00</td><td>1.889.450,00</td><td>10301501985810001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>1.889.450,00</td><td></td></tr>
+</table>

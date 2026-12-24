@@ -49,10 +49,17 @@ Presidente
 
 ANEXO I - TABELA DE VALORES DE DIÁRIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="1"><p>DESLOCAMENTOS PARA AS CIDADES DE BRASILIA, RIO DE JANEIRO E SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS DESLOCAMENTOS NACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>DESLOCAMENTOS PARA BELO HORIZONTE E REGIÃO METROPOLITANA</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS DESLOCAMENTOS DENTRO DE MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegado Representante e Colaborador</p></td>      <td rowspan="1" colspan="1"><p>R$ 630,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 630,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionário</p></td>      <td rowspan="1" colspan="1"><p>R$ 630,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 630,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colaborador proveniente de outros estados*</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 630,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 630,00</p></td>     </tr>    </tbody>   </table>
+| CATEGORIA | DESLOCAMENTOS PARA AS CIDADES DE BRASILIA, RIO DE JANEIRO E SÃO PAULO | DEMAIS DESLOCAMENTOS NACIONAIS | DESLOCAMENTOS PARA BELO HORIZONTE E REGIÃO METROPOLITANA | DEMAIS DESLOCAMENTOS DENTRO DE MINAS GERAIS |
+| --- | --- | --- | --- | --- |
+| Conselheiro | R$ 800,00 | R$ 700,00 | R$ 500,00 | R$ 500,00 |
+| Delegado Representante e Colaborador | R$ 630,00 | R$ 630,00 | R$ 500,00 | R$ 400,00 |
+| Funcionário | R$ 630,00 | R$ 630,00 | - | R$ 400,00 |
+| Colaborador proveniente de outros estados\* | - | - | R$ 630,00 | R$ 630,00 |
 
 \* Conforme Art. 31 da Resolução CRCMG n.º 458/2023.
 
 ## ANEXO II — B) AUXÍLIO EMBARQUE E DESEMBARQUE PARA VIAGENS COM DESLOCAMENTO AÉREO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Para embarque e desembarque realizado no Aeroporto Internacional de Belo Horizonte em Confins.</p></td>      <td rowspan="1" colspan="1"><p>R$ 170,00, por embarque ou desembarque</p></td>     </tr>    </tbody>   </table>
+| AUXÍLIO | VALOR |
+| --- | --- |
+| Para embarque e desembarque realizado no Aeroporto Internacional de Belo Horizonte em Confins. | R$ 170,00, por embarque ou desembarque |

@@ -21,7 +21,10 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** º Fica outorgada autorização a FUNDAÇÃO CULTURAL SANTA MARIA DE DEUS, pessoa jurídica inscrita no CNPJ sob o nº 00.294.437/0001-85, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>JOÃO DOURADO</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>JAGUARETAMA</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| BA | JOÃO DOURADO | 36 |
+| CE | JAGUARETAMA | 51 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da FUNDAÇÃO CULTURAL SANTA MARIA DE DEUS, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 00.294.437/0001-85, cuja outorga foi deferida por meio do Decreto s/n, de 21 de março de 2002, publicado no Diário Oficial da União de 22 de março de 2002, e ratificado por meio do Decreto Legislativo nº 630, de 11 de setembro de 2023, publicado no Diário Oficial de 12 de setembro de 2023, para execução do serviço no município de São Mateus, estado do Espírito Santo.
 

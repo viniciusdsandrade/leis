@@ -23,10 +23,26 @@ A SECRETÁRIA NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL, no uso das atribui
 
 **Art. 1º** A Portaria nº 13, de 29 de janeiro de 2018, retificada em 18 de maio de 2018, da Secretaria Nacional de Segurança Alimentar e Nutricional, passa a vigorar com o seguinte Anexo II:
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>METAS DE EXECUÇÃO</p></td><td><p>LIMITES FINANCEIROS (em R$)</p></td><td><p>PARÂMETROS ADICIONAIS DE EXECUÇÃO</p></td></tr><tr><td></td><td><p>Número minimo de Beneficiários Fornecedores</p></td><td><p>Para pagamentos a fornecedores pelo Governo Federal</p></td><td><p>Percentual mínimo de Beneficiários Fornecedores Prioritários</p></td><td><p>Percentual mínimo de Beneficiárias Fornecedoras mulheres</p></td><td><p>Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos</p></td><td><p>Número de Municípios Envolvidos</p></td></tr><tr><td><p>DF</p></td><td><p>308</p></td><td><p>R$ 2.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>1</p></td></tr><tr><td><p>RJ</p></td><td><p>692</p></td><td><p>R$ 4.500.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>34</p></td></tr><tr><td><p>RR</p></td><td><p>231</p></td><td><p>R$ 1.500.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>15</p></td></tr><tr><td><p>TO</p></td><td><p>462</p></td><td><p>R$ 3.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>139</p></td></tr><tr><td><p>Total</p></td><td><p>1.693</p></td><td><p>R$ 11.000.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>189</p></td></tr></table>
+| Estado | METAS DE EXECUÇÃO | LIMITES FINANCEIROS (em R$) | PARÂMETROS ADICIONAIS DE EXECUÇÃO |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Número minimo de Beneficiários Fornecedores | Para pagamentos a fornecedores pelo Governo Federal | Percentual mínimo de Beneficiários Fornecedores Prioritários | Percentual mínimo de Beneficiárias Fornecedoras mulheres | Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos | Número de Municípios Envolvidos |
+| DF | 308 | R$ 2.000.000,00 | 40% | 40% | 5% | 1 |
+| RJ | 692 | R$ 4.500.000,00 | 40% | 40% | 5% | 34 |
+| RR | 231 | R$ 1.500.000,00 | 40% | 40% | 5% | 15 |
+| TO | 462 | R$ 3.000.000,00 | 40% | 40% | 5% | 139 |
+| Total | 1.693 | R$ 11.000.000,00 |  |  |  | 189 |
 
 **Art. 2º** A Portaria nº 14, de 1 de fevereiro de 2018, retificada em 18 de maio de 2018, da Secretaria Nacional de Segurança Alimentar e Nutricional, passa a vigorar com o seguinte Anexo II:
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>METAS DE EXECUÇÃO</p></td><td><p>LIMITES FINANCEIROS (em R$)</p></td><td><p>PARÂMETROS ADICIONAIS DE EXECUÇÃO</p></td></tr><tr><td></td><td><p>Número minimo de Beneficiários Fornecedores</p></td><td><p>Para pagamentos a fornecedores pelo Governo Federal</p></td><td><p>Percentual mínimo de Beneficiários Fornecedores Prioritários</p></td><td><p>Percentual mínimo de Beneficiárias Fornecedoras mulheres</p></td><td><p>Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos</p></td><td><p>Número de Municípios Envolvidos</p></td></tr><tr><td><p>AL</p></td><td><p>924</p></td><td><p>R$ 6.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>43</p></td></tr><tr><td><p>AM</p></td><td><p>616</p></td><td><p>R$ 4.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>62</p></td></tr><tr><td><p>AP</p></td><td><p>231</p></td><td><p>R$ 1.500.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>16</p></td></tr><tr><td><p>MA</p></td><td><p>770</p></td><td><p>R$ 5.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>36</p></td></tr><tr><td><p>PE</p></td><td><p>1385</p></td><td><p>R$ 9.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>179</p></td></tr><tr><td><p>PI</p></td><td><p>462</p></td><td><p>R$ 3.000.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td><td><p>120</p></td></tr><tr><td><p></p></td><td><p>4.388</p></td><td><p>R$ 28.500.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>456</p></td></tr></table>
+| Estado | METAS DE EXECUÇÃO | LIMITES FINANCEIROS (em R$) | PARÂMETROS ADICIONAIS DE EXECUÇÃO |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Número minimo de Beneficiários Fornecedores | Para pagamentos a fornecedores pelo Governo Federal | Percentual mínimo de Beneficiários Fornecedores Prioritários | Percentual mínimo de Beneficiárias Fornecedoras mulheres | Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos | Número de Municípios Envolvidos |
+| AL | 924 | R$ 6.000.000,00 | 40% | 40% | 5% | 43 |
+| AM | 616 | R$ 4.000.000,00 | 40% | 40% | 5% | 62 |
+| AP | 231 | R$ 1.500.000,00 | 40% | 40% | 5% | 16 |
+| MA | 770 | R$ 5.000.000,00 | 40% | 40% | 5% | 36 |
+| PE | 1385 | R$ 9.000.000,00 | 40% | 40% | 5% | 179 |
+| PI | 462 | R$ 3.000.000,00 | 40% | 40% | 5% | 120 |
+|  | 4.388 | R$ 28.500.000,00 |  |  |  | 456 |
 
 LILIAN DOS SANTOS RAHAL

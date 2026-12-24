@@ -21,7 +21,11 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Branco/AC</p></td>      <td rowspan="1" colspan="1"><p>27 e 28 de agosto de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Velho/RO</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boa vista/RR</p></td>      <td rowspan="1" colspan="1"><p>24 e 25 de setembro de 2024</p></td>     </tr>    </tbody>   </table>
+| UNIDADES | DATAS |
+| --- | --- |
+| Rio Branco/AC | 27 e 28 de agosto de 2024 |
+| Porto Velho/RO | 10 e 11 de setembro de 2024 |
+| Boa vista/RR | 24 e 25 de setembro de 2024 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

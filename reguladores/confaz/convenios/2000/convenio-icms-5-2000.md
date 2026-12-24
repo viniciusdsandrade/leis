@@ -119,4 +119,15 @@ ANEXO ÚNICO
 
 VACINAS
 
-<table><tbody><tr><td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH</p> </td> </tr><tr><td> <p>Vacinas contra Influenza ( gripe)</p> </td> <td> <p>3002.20.11</p> </td> </tr><tr><td> <p>Vacinas Tríplice(sarampo caxumba e rubéola)</p> </td> <td> <p>3002.20.16</p> </td> </tr><tr><td> <p>Vacinas contra Sarampo</p> </td> <td> <p>3002.20.14</p> </td> </tr><tr><td> <p>Vacinas c/ Haemóphilus Influenza “B”</p> </td> <td> <p>3002.20.19</p> </td> </tr><tr><td> <p>Vacinas Inativa contra Polio</p> </td> <td> <p>3002.20.12</p> </td> </tr><tr><td> <p>Vacinas contra Pneumococo</p> </td> <td> <p>3002.20.19</p> </td> </tr><tr><td> <p>Vacinas Oral contra Poliomielite</p> </td> <td> <p>3002.20.12</p> </td> </tr><tr><td> <p>Vacinas contra Meningite A + C</p> </td> <td> <p>3002.20.15</p> </td> </tr><tr><td> <p>Vacinas contra Meningite Z + C</p> </td> <td> <p>3002.20.15</p> </td> </tr><tr><td> <p>Vacinas contra Rubéola</p> </td> <td> <p>3002.20.19</p> </td> </tr></tbody></table>
+| DESCRIÇÃO | NBM/SH |
+| --- | --- |
+| Vacinas contra Influenza ( gripe) | 3002.20.11 |
+| Vacinas Tríplice(sarampo caxumba e rubéola) | 3002.20.16 |
+| Vacinas contra Sarampo | 3002.20.14 |
+| Vacinas c/ Haemóphilus Influenza “B” | 3002.20.19 |
+| Vacinas Inativa contra Polio | 3002.20.12 |
+| Vacinas contra Pneumococo | 3002.20.19 |
+| Vacinas Oral contra Poliomielite | 3002.20.12 |
+| Vacinas contra Meningite A + C | 3002.20.15 |
+| Vacinas contra Meningite Z + C | 3002.20.15 |
+| Vacinas contra Rubéola | 3002.20.19 |

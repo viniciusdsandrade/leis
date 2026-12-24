@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa ENGAGE INFO COMÉRCIO E SOLUÇÕES EM TECNOLOGIA EIRELI, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no24.867.555/0001-01, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO S</p></td></tr><tr><td><p>Unidade de processamento digital de pequena capacidade, baseada em microprocessador</p></td><td><p>ENGAGE GAMER; ENGAGE CORPORATE; ENGAGE POPULAR; ENGAGE HIGH END; ENGAGE STANDART; ENGAGE PREMIUM; ENGAGE FLEX; ENGAGE TOP</p></td></tr></table>
+| PRODUTO | MODELO S |
+| --- | --- |
+| Unidade de processamento digital de pequena capacidade, baseada em microprocessador | ENGAGE GAMER; ENGAGE CORPORATE; ENGAGE POPULAR; ENGAGE HIGH END; ENGAGE STANDART; ENGAGE PREMIUM; ENGAGE FLEX; ENGAGE TOP |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

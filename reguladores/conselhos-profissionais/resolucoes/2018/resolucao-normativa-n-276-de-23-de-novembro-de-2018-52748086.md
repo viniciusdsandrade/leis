@@ -73,7 +73,10 @@ DA CONCESSÃO DE DIÁRIAS
 
 **Art. 8º** O Presidente, os conselheiros federais efetivos e suplentes, colaboradores, gestores e demais convidados do Sistema CFQ/CRQs, quando em viagem nacional, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table><tr></tr><tr><td><p>ITENS</p></td><td><p>DIÁRIA NACIONAL</p></td><td><p>VALOR</p></td></tr><tr><td><p>I</p></td><td><p>Para Presidente, Conselheiros federais efetivos e suplentes do CFQ.</p></td><td><p>R$ 1.070,00</p></td></tr><tr><td><p>II</p></td><td><p>Para colaboradores, gestores e convidados.</p></td><td><p>R$ 802,50</p></td></tr></table>
+| ITENS | DIÁRIA NACIONAL | VALOR |
+| --- | --- | --- |
+| I | Para Presidente, Conselheiros federais efetivos e suplentes do CFQ. | R$ 1.070,00 |
+| II | Para colaboradores, gestores e convidados. | R$ 802,50 |
 
 **§ 1º** Quando o colaborador, gestor ou convidado estiver em viagem conjunta com conselheiro ou dirigente, o valor da diária a ser considerado deverá ser o descrito no Item I do quadro acima, para fins de isonomia de tratamento.
 
@@ -95,11 +98,17 @@ d) no caso da existência de pedágios e outras tarifas no trajeto, os mesmos se
 
 I - Presidente, Conselheiros efetivos e suplentes
 
-<table><tr></tr><tr><td><p>ITENS</p></td><td><p>DIÁRIA INTERNACIONAL</p></td><td><p>VALOR</p></td></tr><tr><td><p>A</p></td><td><p>Continentes Africano, Asiático, Europeu e Oceania.</p></td><td><p>500,00 E</p></td></tr><tr><td><p>B</p></td><td><p>Américas do Sul, Norte e Central.</p></td><td><p>US$ 500,00</p></td></tr></table>
+| ITENS | DIÁRIA INTERNACIONAL | VALOR |
+| --- | --- | --- |
+| A | Continentes Africano, Asiático, Europeu e Oceania. | 500,00 E |
+| B | Américas do Sul, Norte e Central. | US$ 500,00 |
 
 II - Gestores, colaboradores e convidados.
 
-<table><tr></tr><tr><td><p>ITENS</p></td><td><p>DIÁRIA INTERNACIONAL</p></td><td><p>VALOR</p></td></tr><tr><td><p>A</p></td><td><p>Continentes Africano, Asiático, Europeu e Oceania.</p></td><td><p>400,00 E</p></td></tr><tr><td><p>B</p></td><td><p>Américas do Sul, Norte e Central.</p></td><td><p>US$ 400,00</p></td></tr></table>
+| ITENS | DIÁRIA INTERNACIONAL | VALOR |
+| --- | --- | --- |
+| A | Continentes Africano, Asiático, Europeu e Oceania. | 400,00 E |
+| B | Américas do Sul, Norte e Central. | US$ 400,00 |
 
 **§ 1º** As diárias internacionais serão pagas em moeda corrente do país, conforme cotação do dia da operacionalização do pagamento, conforme regra contida no §1º do art. 8º desta resolução.
 

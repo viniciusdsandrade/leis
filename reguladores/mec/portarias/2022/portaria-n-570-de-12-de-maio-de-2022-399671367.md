@@ -23,6 +23,13 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto Multidisciplinar em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Instituto Multidisciplinar em Saúde</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Psicometria, Testes e Processos de Avaliação Psicológica em diversos contextos e níveis de investigação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.022277/2022-48</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>André Pereira Gonçalves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>Fernanda de Souza Brito</p></td>     </tr>    </tbody>   </table>
+| Campus: Vitória da Conquista | Unidade: Instituto Multidisciplinar em Saúde |
+| --- | --- |
+| Departamento: Instituto Multidisciplinar em Saúde | Área de Conhecimento: Psicometria, Testes e Processos de Avaliação Psicológica em diversos contextos e níveis de investigação |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.022277/2022-48 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | André Pereira Gonçalves |
+| 2° | Fernanda de Souza Brito |
 
 DENISE VIEIRA DA SILVA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56963/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56963/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56963"
-sha256_texto: "7421975e7d90fe491c570686574b43b09da61d1d89886ebad3897f0ee3ce0e9f"
+sha256_texto: "2fc76ccac05865132b7a72707ce450b359b66778821abdbb46756a61f735bff5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 48, de 1º de outubro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Nulidade do estabelecimento abaixo, em razão de vício verificado na sua constituição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.120.227/0001-21</p>  		</td>  		<td>  			<p>COMAP  			COMÉRCIO SERVIÇOS E PROJETOS LTDA</p>  		</td>  		<td>  			<p>13882.000716/2001-60</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.120.227/0001-21 | COMAP COMÉRCIO SERVIÇOS E PROJETOS LTDA | 13882.000716/2001-60 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

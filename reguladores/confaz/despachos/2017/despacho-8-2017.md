@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MARIA EURENICE DE OLIVEIRA LEITÃO – ME</p> </td> <td> <p>12.509.168/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2272016, nome: SIPDV, versão: 1.1.0.2, código MD5: 385E42EA6997F2AFCB40CE749438915F *SIPDV</p> </td> </tr><tr><td> <p>IMPAR TECNOLOGIA LTDA</p> </td> <td> <p>14.437.267/0001-55</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2032017, nome: PAFImpar, versão: 2.1, código MD5: F2BA11131504CAED4E7F202A9D96EA8C</p> <p>* PAFIMPAR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MARIA EURENICE DE OLIVEIRA LEITÃO – ME | 12.509.168/0001-06 | Laudo de Análise Funcional PAF-ECF número: POL2272016, nome: SIPDV, versão: 1.1.0.2, código MD5: 385E42EA6997F2AFCB40CE749438915F \*SIPDV |
+| IMPAR TECNOLOGIA LTDA | 14.437.267/0001-55 | Laudo de Análise Funcional PAF-ECF número: POL2032017, nome: PAFImpar, versão: 2.1, código MD5: F2BA11131504CAED4E7F202A9D96EA8C<br>\* PAFIMPAR |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

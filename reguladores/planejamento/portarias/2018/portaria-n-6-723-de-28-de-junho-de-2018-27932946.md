@@ -23,7 +23,10 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST consid
 
 **Art. 1º** Fixar o limite máximo do quadro de pessoal próprio da Amazonas Geração e Transmissão de Energia S.A - Amazonas GT e da Amazonas Distribuidora de Energia S.A. - AmE, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Empresa</p></td><td><p>Quadro de Pessoal</p></td></tr><tr><td><p>Amazonas GT</p></td><td><p>465</p></td></tr><tr><td><p>AmE</p></td><td><p>1.608</p></td></tr></table>
+| Empresa | Quadro de Pessoal |
+| --- | --- |
+| Amazonas GT | 465 |
+| AmE | 1.608 |
 
 **Art. 2º** Ao limite máximo de 1.608 vagas fixadas para a AmE ficam acrescidas 97 vagas temporárias, com vigência até 30 de junho de 2019.
 

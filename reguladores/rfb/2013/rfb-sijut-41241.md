@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41241/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41241/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41241"
-sha256_texto: "b156a101981eafe90c38a7c507e63dfa6006b272de67edf9fd09937a0a22a280"
+sha256_texto: "4b85e7a6cc884f54bc636adee4125f1f53a1a366e1eb2c0246132808a04815f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 59, de 18 de abril de 2013
@@ -27,7 +27,13 @@ O DELEGADO RECEITA FEDERAL DO BRASIL EM RECIFE, no uso das atribuições que lhe
 
 **Art. 2º.** Fica o benefício à redução, mencionado no artigo 1º, concedido apenas ao estabelecimento FILIAL, CNPJ nº 24.380.578/0020-41, localizado na Rodovia BR 101 Sul, km 17, nº 3333 - Prazeres - Jaboatão dos Guararapes, limitando-se apenas aos produtos/quantidades a seguir descritos, e conforme Laudo Constitutivo nº 0232/2012, ficando excluídas do benefício as demais atividades objetos da empresa em questão.
 
-<table>   <tr>    <td colspan="2">    <p>Fabricação de Gases Industriais, Medicinais e    Especiais </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>Oxigênio, Nitrogênio, Argônio, Dióxido de Carbono,    Acetileno e Misturas </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade Incentivada Anual </p>    </td>    <td>    <p>12.662.832 (metros cúbicos/anual) </p>    </td>   </tr>   <tr>    <td>    <p>Prazo de Vigência do Benefício </p>    </td>    <td>    <p>10 anos </p>    </td>   </tr>   <tr>    <td>    <p>Período de Fruição </p>    </td>    <td>    <p>01/01/2012 a 31/12/2021 </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">Fabricação de Gases Industriais, Medicinais e Especiais</td></tr>
+<tr><td colspan="2">Oxigênio, Nitrogênio, Argônio, Dióxido de Carbono, Acetileno e Misturas</td></tr>
+<tr><td>Capacidade Incentivada Anual</td><td>12.662.832 (metros cúbicos/anual)</td></tr>
+<tr><td>Prazo de Vigência do Benefício</td><td>10 anos</td></tr>
+<tr><td>Período de Fruição</td><td>01/01/2012 a 31/12/2021</td></tr>
+</table>
 
 **Art. 3º.** Demais critérios e condições deverão obedecer aos estabelecidos no Laudo Constitutivo nº 0232/2012 e na Instrução Normativa SRF nº 267/2002.
 

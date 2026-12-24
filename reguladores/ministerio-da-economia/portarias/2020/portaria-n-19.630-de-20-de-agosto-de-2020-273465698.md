@@ -35,70 +35,923 @@ JOÃO CARLOS GONTIJO DE AMORIM
 
 ## ANEXO I — Superintendência Regional do Trabalho NO ESTADO DE Minas Gerais
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Barão de Cocais</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Belo Horizonte</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Bom Jesus do Amparo</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Caeté</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Catas Altas</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Conceição do Mato Dentro</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Confins</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Itabira</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Itabirito</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Itambé do Mato Dentro</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Jaboticatubas</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Lagoa Santa</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Morro do Pilar</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Nova União</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Passabém</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Sabará</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Santa Bárbara</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Santa Luzia</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Santa Maria de Itabira</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Rio Abaixo</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>São Gonçalo do Rio Abaixo</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>São José da Lapa</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>São Sebastião do Rio Preto</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Taquaraçu de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Vespasiano</p></td></tr></table>
+| 1 | Barão de Cocais |
+| --- | --- |
+| 2 | Belo Horizonte |
+| 3 | Bom Jesus do Amparo |
+| 4 | Caeté |
+| 5 | Catas Altas |
+| 6 | Conceição do Mato Dentro |
+| 7 | Confins |
+| 8 | Itabira |
+| 9 | Itabirito |
+| 10 | Itambé do Mato Dentro |
+| 11 | Jaboticatubas |
+| 12 | Lagoa Santa |
+| 13 | Morro do Pilar |
+| 14 | Nova União |
+| 15 | Passabém |
+| 16 | Sabará |
+| 17 | Santa Bárbara |
+| 18 | Santa Luzia |
+| 19 | Santa Maria de Itabira |
+| 20 | Santo Antônio do Rio Abaixo |
+| 21 | São Gonçalo do Rio Abaixo |
+| 22 | São José da Lapa |
+| 23 | São Sebastião do Rio Preto |
+| 24 | Taquaraçu de Minas |
+| 25 | Vespasiano |
 
 Gerências Regionais:
 
 1\. BETIM
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Betim</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Bonfim</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Brumadinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Carmópolis de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Crucilândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Esmeraldas</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Florestal</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Ibirité</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Igarapé</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Itaguara</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Itatiaiuçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Juatuba</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Mário Campos</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Mateus Leme</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Nova Lima</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Passa Tempo</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Piedade dos Gerais</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Piracema</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Raposos</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Rio Acima</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Rio Manso</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>São Joaquim de Bicas</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Sarzedo</p></td></tr></table>
+| 1 | Betim |
+| --- | --- |
+| 2 | Bonfim |
+| 3 | Brumadinho |
+| 4 | Carmópolis de Minas |
+| 5 | Crucilândia |
+| 6 | Esmeraldas |
+| 7 | Florestal |
+| 8 | Ibirité |
+| 9 | Igarapé |
+| 10 | Itaguara |
+| 11 | Itatiaiuçu |
+| 12 | Juatuba |
+| 13 | Mário Campos |
+| 14 | Mateus Leme |
+| 15 | Nova Lima |
+| 16 | Passa Tempo |
+| 17 | Piedade dos Gerais |
+| 18 | Piracema |
+| 19 | Raposos |
+| 20 | Rio Acima |
+| 21 | Rio Manso |
+| 22 | São Joaquim de Bicas |
+| 23 | Sarzedo |
 
 2\. CONSELHEIRO LAFAIETE
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Alfredo Vasconcelos</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Alto Rio Doce</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Barroso</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Belo Vale</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Capela Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Caranaíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Carandaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Casa Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Catas Altas da Noruega</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Cipotânea</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Conceição da Barra de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Congonhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Conselheiro Lafaiete</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Coronel Xavier Chaves</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Cristiano Otoni</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Desterro de Entre Rios</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Desterro do Melo</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Dores de Campos</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Entre Rios de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Itaverava</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Jeceaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Lagoa Dourada</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Lamim</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Madre de Deus de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Mariana</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Moeda</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Ouro Branco</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Ouro Preto</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Piedade do Rio Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Piranga</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Prados</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Queluzito</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Resende Costa</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Ressaquinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Rio Espera</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Ritápolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Santa Cruz de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Santana dos Montes</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>São Brás do Suaçuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>São João Del Rei</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>São Tiago</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Senhora de Oliveira</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Senhora dos Remédios</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Tiradentes</p></td></tr></table>
+| 1 | Alfredo Vasconcelos |
+| --- | --- |
+| 2 | Alto Rio Doce |
+| 3 | Barroso |
+| 4 | Belo Vale |
+| 5 | Capela Nova |
+| 6 | Caranaíba |
+| 7 | Carandaí |
+| 8 | Casa Grande |
+| 9 | Catas Altas da Noruega |
+| 10 | Cipotânea |
+| 11 | Conceição da Barra de Minas |
+| 12 | Congonhas |
+| 13 | Conselheiro Lafaiete |
+| 14 | Coronel Xavier Chaves |
+| 15 | Cristiano Otoni |
+| 16 | Desterro de Entre Rios |
+| 17 | Desterro do Melo |
+| 18 | Dores de Campos |
+| 19 | Entre Rios de Minas |
+| 20 | Itaverava |
+| 21 | Jeceaba |
+| 22 | Lagoa Dourada |
+| 23 | Lamim |
+| 24 | Madre de Deus de Minas |
+| 25 | Mariana |
+| 26 | Moeda |
+| 27 | Ouro Branco |
+| 28 | Ouro Preto |
+| 29 | Piedade do Rio Grande |
+| 30 | Piranga |
+| 31 | Prados |
+| 32 | Queluzito |
+| 33 | Resende Costa |
+| 34 | Ressaquinha |
+| 35 | Rio Espera |
+| 36 | Ritápolis |
+| 37 | Santa Cruz de Minas |
+| 38 | Santana dos Montes |
+| 39 | São Brás do Suaçuí |
+| 40 | São João Del Rei |
+| 41 | São Tiago |
+| 42 | Senhora de Oliveira |
+| 43 | Senhora dos Remédios |
+| 44 | Tiradentes |
 
 3\. CONTAGEM
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Araçaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Augusto de Lima</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Baldim</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Buenópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Cachoeira da Prata</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Caetanópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Capim Branco</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Congonhas do Norte</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Contagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Cordisburgo</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Corinto</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Curvelo</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Datas</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Diamantina</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Felixlândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Fortuna de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Funilândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Gouveia</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Inhaúma</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Inimutaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Jequitibá</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Joaquim Felício</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Lassance</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Matozinhos</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Monjolos</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Morro da Garça</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Paraopeba</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Pedro Leopoldo</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Presidente Juscelino</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Presidente Kubitschek</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Prudente de Morais</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Ribeirão das Neves</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Santana de Pirapama</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Santana do Riacho</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Santo Hipólito</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Sete Lagoas</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Três Marias</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Várzea da Palma</p></td></tr></table>
+| 1 | Araçaí |
+| --- | --- |
+| 2 | Augusto de Lima |
+| 3 | Baldim |
+| 4 | Buenópolis |
+| 5 | Cachoeira da Prata |
+| 6 | Caetanópolis |
+| 7 | Capim Branco |
+| 8 | Congonhas do Norte |
+| 9 | Contagem |
+| 10 | Cordisburgo |
+| 11 | Corinto |
+| 12 | Curvelo |
+| 13 | Datas |
+| 14 | Diamantina |
+| 15 | Felixlândia |
+| 16 | Fortuna de Minas |
+| 17 | Funilândia |
+| 18 | Gouveia |
+| 19 | Inhaúma |
+| 20 | Inimutaba |
+| 21 | Jequitibá |
+| 22 | Joaquim Felício |
+| 23 | Lassance |
+| 24 | Matozinhos |
+| 25 | Monjolos |
+| 26 | Morro da Garça |
+| 27 | Paraopeba |
+| 28 | Pedro Leopoldo |
+| 29 | Presidente Juscelino |
+| 30 | Presidente Kubitschek |
+| 31 | Prudente de Morais |
+| 32 | Ribeirão das Neves |
+| 33 | Santana de Pirapama |
+| 34 | Santana do Riacho |
+| 35 | Santo Hipólito |
+| 36 | Sete Lagoas |
+| 37 | Três Marias |
+| 38 | Várzea da Palma |
 
 4\. DIVINÓPOLIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Abaeté</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Araújos</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Arcos</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Bambuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Biquinhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Bom Despacho</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Camacho</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Candeias</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Capitólio</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Carmo da Mata</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Carmo do Cajuru</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Cedro do Abaeté</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Cláudio</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Conceição do Pará</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Córrego Danta</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Córrego Fundo</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Divinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Dores do Indaiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Doresópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Estrela do Indaiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Formiga</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Igaratinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Iguatama</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Itapecerica</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Itaúna</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Japaraíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Lagoa da Prata</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Leandro Ferreira</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Luz</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Maravilhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Martinho Campos</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Medeiros</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Moema</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Morada Nova de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Nova Serrana</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Oliveira</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Onça de Pitangui</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Paineiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Pains</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Papagaios</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Pará de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Pedra do Indaiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Pequi</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Perdigão</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Pimenta</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Pitangui</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Piumhi</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Pompéu</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>Quartel Geral</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Monte</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>São Francisco de Paula</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>São Gonçalo do Pará</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>São José da Varginha</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>São Roque de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>São Sebastião do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Serra da Saudade</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Tapiraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Vargem Bonita</p></td></tr></table>
+| 1 | Abaeté |
+| --- | --- |
+| 2 | Araújos |
+| 3 | Arcos |
+| 4 | Bambuí |
+| 5 | Biquinhas |
+| 6 | Bom Despacho |
+| 7 | Camacho |
+| 8 | Candeias |
+| 9 | Capitólio |
+| 10 | Carmo da Mata |
+| 11 | Carmo do Cajuru |
+| 12 | Cedro do Abaeté |
+| 13 | Cláudio |
+| 14 | Conceição do Pará |
+| 15 | Córrego Danta |
+| 16 | Córrego Fundo |
+| 17 | Divinópolis |
+| 18 | Dores do Indaiá |
+| 19 | Doresópolis |
+| 20 | Estrela do Indaiá |
+| 21 | Formiga |
+| 22 | Igaratinga |
+| 23 | Iguatama |
+| 24 | Itapecerica |
+| 25 | Itaúna |
+| 26 | Japaraíba |
+| 27 | Lagoa da Prata |
+| 28 | Leandro Ferreira |
+| 29 | Luz |
+| 30 | Maravilhas |
+| 31 | Martinho Campos |
+| 32 | Medeiros |
+| 33 | Moema |
+| 34 | Morada Nova de Minas |
+| 35 | Nova Serrana |
+| 36 | Oliveira |
+| 37 | Onça de Pitangui |
+| 38 | Paineiras |
+| 39 | Pains |
+| 40 | Papagaios |
+| 41 | Pará de Minas |
+| 42 | Pedra do Indaiá |
+| 43 | Pequi |
+| 44 | Perdigão |
+| 45 | Pimenta |
+| 46 | Pitangui |
+| 47 | Piumhi |
+| 48 | Pompéu |
+| 49 | Quartel Geral |
+| 50 | Santo Antônio do Monte |
+| 51 | São Francisco de Paula |
+| 52 | São Gonçalo do Pará |
+| 53 | São José da Varginha |
+| 54 | São Roque de Minas |
+| 55 | São Sebastião do Oeste |
+| 56 | Serra da Saudade |
+| 57 | Tapiraí |
+| 58 | Vargem Bonita |
 
 5\. GOVERNADOR VALADARES
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Água Boa</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Águas Formosas</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Aimorés</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Almenara</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Alpercata</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Alvarenga</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Alvorada de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Angelândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Aricanduva</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Ataléia</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Bandeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Bertópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Bom Jesus do Galho</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Campanário</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Cantagalo</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Capelinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Capitão Andrade</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Caraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Caratinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Carlos Chagas</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Catuji</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Central de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Coluna</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Comercinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Conselheiro Pena</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Coroaci</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Crisólita</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Cuparaque</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Divino das Laranjeiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Divinolândia de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Dom Cavati</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Dom Joaquim</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Engenheiro Caldas</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Felisburgo</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Fernandes Tourinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Franciscópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Frei Gaspar</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Frei Inocêncio</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Frei Lagonegro</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Fronteira dos Vales</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Galiléia</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Goiabeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Gonzaga</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Governador Valadares</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Guanhães</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Imbé de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Inhapim</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Ipanema</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>Itabirinha de Mantena</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Itaipé</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>Itambacuri</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>Itanhomi</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>Itaobim</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>Itinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>Itueta</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Jacinto</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Jampruca</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Jenipapo de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>Jequitinhonha</p></td></tr><tr><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>Joaíma</p></td></tr><tr><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>Jordânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>José Raydan</p></td></tr><tr><td rowspan="1" colspan="1"><p>63</p></td><td rowspan="1" colspan="1"><p>Ladainha</p></td></tr><tr><td rowspan="1" colspan="1"><p>64</p></td><td rowspan="1" colspan="1"><p>Machacalis</p></td></tr><tr><td rowspan="1" colspan="1"><p>65</p></td><td rowspan="1" colspan="1"><p>Malacacheta</p></td></tr><tr><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>Mantena</p></td></tr><tr><td rowspan="1" colspan="1"><p>67</p></td><td rowspan="1" colspan="1"><p>Marilac</p></td></tr><tr><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>Mata Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>Materlândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>70</p></td><td rowspan="1" colspan="1"><p>Mathias Lobato</p></td></tr><tr><td rowspan="1" colspan="1"><p>71</p></td><td rowspan="1" colspan="1"><p>Medina</p></td></tr><tr><td rowspan="1" colspan="1"><p>72</p></td><td rowspan="1" colspan="1"><p>Mendes Pimentel</p></td></tr><tr><td rowspan="1" colspan="1"><p>73</p></td><td rowspan="1" colspan="1"><p>Monte Formoso</p></td></tr><tr><td rowspan="1" colspan="1"><p>74</p></td><td rowspan="1" colspan="1"><p>Nacip Raydan</p></td></tr><tr><td rowspan="1" colspan="1"><p>75</p></td><td rowspan="1" colspan="1"><p>Nanuque</p></td></tr><tr><td rowspan="1" colspan="1"><p>76</p></td><td rowspan="1" colspan="1"><p>Nova Belém</p></td></tr><tr><td rowspan="1" colspan="1"><p>77</p></td><td rowspan="1" colspan="1"><p>Nova Módica</p></td></tr><tr><td rowspan="1" colspan="1"><p>78</p></td><td rowspan="1" colspan="1"><p>Novo Cruzeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>79</p></td><td rowspan="1" colspan="1"><p>Novo Oriente de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>80</p></td><td rowspan="1" colspan="1"><p>Ouro Verde de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>81</p></td><td rowspan="1" colspan="1"><p>Padre Paraíso</p></td></tr><tr><td rowspan="1" colspan="1"><p>82</p></td><td rowspan="1" colspan="1"><p>Palmópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>83</p></td><td rowspan="1" colspan="1"><p>Paulistas</p></td></tr><tr><td rowspan="1" colspan="1"><p>84</p></td><td rowspan="1" colspan="1"><p>Pavão</p></td></tr><tr><td rowspan="1" colspan="1"><p>85</p></td><td rowspan="1" colspan="1"><p>Peçanha</p></td></tr><tr><td rowspan="1" colspan="1"><p>86</p></td><td rowspan="1" colspan="1"><p>Pescador</p></td></tr><tr><td rowspan="1" colspan="1"><p>87</p></td><td rowspan="1" colspan="1"><p>Piedade de Caratinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>88</p></td><td rowspan="1" colspan="1"><p>Pocrane</p></td></tr><tr><td rowspan="1" colspan="1"><p>89</p></td><td rowspan="1" colspan="1"><p>Ponto dos Volantes</p></td></tr><tr><td rowspan="1" colspan="1"><p>90</p></td><td rowspan="1" colspan="1"><p>Poté</p></td></tr><tr><td rowspan="1" colspan="1"><p>91</p></td><td rowspan="1" colspan="1"><p>Resplendor</p></td></tr><tr><td rowspan="1" colspan="1"><p>92</p></td><td rowspan="1" colspan="1"><p>Rio do Prado</p></td></tr><tr><td rowspan="1" colspan="1"><p>93</p></td><td rowspan="1" colspan="1"><p>Rio Vermelho</p></td></tr><tr><td rowspan="1" colspan="1"><p>94</p></td><td rowspan="1" colspan="1"><p>Rubim</p></td></tr><tr><td rowspan="1" colspan="1"><p>95</p></td><td rowspan="1" colspan="1"><p>Sabinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>96</p></td><td rowspan="1" colspan="1"><p>Salto da Divisa</p></td></tr><tr><td rowspan="1" colspan="1"><p>97</p></td><td rowspan="1" colspan="1"><p>Santa Efigênia de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>98</p></td><td rowspan="1" colspan="1"><p>Santa Helena de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>99</p></td><td rowspan="1" colspan="1"><p>Santa Maria do Salto</p></td></tr><tr><td rowspan="1" colspan="1"><p>100</p></td><td rowspan="1" colspan="1"><p>Santa Maria do Suaçuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>101</p></td><td rowspan="1" colspan="1"><p>Santa Rita do Itueto</p></td></tr><tr><td rowspan="1" colspan="1"><p>102</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Itambé</p></td></tr><tr><td rowspan="1" colspan="1"><p>103</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Jacinto</p></td></tr><tr><td rowspan="1" colspan="1"><p>104</p></td><td rowspan="1" colspan="1"><p>São Domingos das Dores</p></td></tr><tr><td rowspan="1" colspan="1"><p>105</p></td><td rowspan="1" colspan="1"><p>São Félix de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>106</p></td><td rowspan="1" colspan="1"><p>São Geraldo da Piedade</p></td></tr><tr><td rowspan="1" colspan="1"><p>107</p></td><td rowspan="1" colspan="1"><p>São Geraldo do Baixio</p></td></tr><tr><td rowspan="1" colspan="1"><p>108</p></td><td rowspan="1" colspan="1"><p>São João do Manteninha</p></td></tr><tr><td rowspan="1" colspan="1"><p>109</p></td><td rowspan="1" colspan="1"><p>São João Evangelista</p></td></tr><tr><td rowspan="1" colspan="1"><p>110</p></td><td rowspan="1" colspan="1"><p>São José da Safira</p></td></tr><tr><td rowspan="1" colspan="1"><p>111</p></td><td rowspan="1" colspan="1"><p>São José do Divino</p></td></tr><tr><td rowspan="1" colspan="1"><p>112</p></td><td rowspan="1" colspan="1"><p>São José do Jacuri</p></td></tr><tr><td rowspan="1" colspan="1"><p>113</p></td><td rowspan="1" colspan="1"><p>São Pedro do Suaçuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>114</p></td><td rowspan="1" colspan="1"><p>São Sebastião do Anta</p></td></tr><tr><td rowspan="1" colspan="1"><p>115</p></td><td rowspan="1" colspan="1"><p>São Sebastião do Maranhão</p></td></tr><tr><td rowspan="1" colspan="1"><p>116</p></td><td rowspan="1" colspan="1"><p>Sardoá</p></td></tr><tr><td rowspan="1" colspan="1"><p>117</p></td><td rowspan="1" colspan="1"><p>Senhora do Porto</p></td></tr><tr><td rowspan="1" colspan="1"><p>118</p></td><td rowspan="1" colspan="1"><p>Serra Azul de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>119</p></td><td rowspan="1" colspan="1"><p>Serra dos Aimorés</p></td></tr><tr><td rowspan="1" colspan="1"><p>120</p></td><td rowspan="1" colspan="1"><p>Serro</p></td></tr><tr><td rowspan="1" colspan="1"><p>121</p></td><td rowspan="1" colspan="1"><p>Setubinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>122</p></td><td rowspan="1" colspan="1"><p>Sobrália</p></td></tr><tr><td rowspan="1" colspan="1"><p>123</p></td><td rowspan="1" colspan="1"><p>Taparuba</p></td></tr><tr><td rowspan="1" colspan="1"><p>124</p></td><td rowspan="1" colspan="1"><p>Tarumirim</p></td></tr><tr><td rowspan="1" colspan="1"><p>125</p></td><td rowspan="1" colspan="1"><p>Teófilo Otoni</p></td></tr><tr><td rowspan="1" colspan="1"><p>126</p></td><td rowspan="1" colspan="1"><p>Tumiritinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>127</p></td><td rowspan="1" colspan="1"><p>Ubaporanga</p></td></tr><tr><td rowspan="1" colspan="1"><p>128</p></td><td rowspan="1" colspan="1"><p>Umburatiba</p></td></tr><tr><td rowspan="1" colspan="1"><p>129</p></td><td rowspan="1" colspan="1"><p>Virginópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>130</p></td><td rowspan="1" colspan="1"><p>Virgolândia</p></td></tr></table>
+| 1 | Água Boa |
+| --- | --- |
+| 2 | Águas Formosas |
+| 3 | Aimorés |
+| 4 | Almenara |
+| 5 | Alpercata |
+| 6 | Alvarenga |
+| 7 | Alvorada de Minas |
+| 8 | Angelândia |
+| 9 | Aricanduva |
+| 10 | Ataléia |
+| 11 | Bandeira |
+| 12 | Bertópolis |
+| 13 | Bom Jesus do Galho |
+| 14 | Campanário |
+| 15 | Cantagalo |
+| 16 | Capelinha |
+| 17 | Capitão Andrade |
+| 18 | Caraí |
+| 19 | Caratinga |
+| 20 | Carlos Chagas |
+| 21 | Catuji |
+| 22 | Central de Minas |
+| 23 | Coluna |
+| 24 | Comercinho |
+| 25 | Conselheiro Pena |
+| 26 | Coroaci |
+| 27 | Crisólita |
+| 28 | Cuparaque |
+| 29 | Divino das Laranjeiras |
+| 30 | Divinolândia de Minas |
+| 31 | Dom Cavati |
+| 32 | Dom Joaquim |
+| 33 | Engenheiro Caldas |
+| 34 | Felisburgo |
+| 35 | Fernandes Tourinho |
+| 36 | Franciscópolis |
+| 37 | Frei Gaspar |
+| 38 | Frei Inocêncio |
+| 39 | Frei Lagonegro |
+| 40 | Fronteira dos Vales |
+| 41 | Galiléia |
+| 42 | Goiabeira |
+| 43 | Gonzaga |
+| 44 | Governador Valadares |
+| 45 | Guanhães |
+| 46 | Imbé de Minas |
+| 47 | Inhapim |
+| 48 | Ipanema |
+| 49 | Itabirinha de Mantena |
+| 50 | Itaipé |
+| 51 | Itambacuri |
+| 52 | Itanhomi |
+| 53 | Itaobim |
+| 54 | Itinga |
+| 55 | Itueta |
+| 56 | Jacinto |
+| 57 | Jampruca |
+| 58 | Jenipapo de Minas |
+| 59 | Jequitinhonha |
+| 60 | Joaíma |
+| 61 | Jordânia |
+| 62 | José Raydan |
+| 63 | Ladainha |
+| 64 | Machacalis |
+| 65 | Malacacheta |
+| 66 | Mantena |
+| 67 | Marilac |
+| 68 | Mata Verde |
+| 69 | Materlândia |
+| 70 | Mathias Lobato |
+| 71 | Medina |
+| 72 | Mendes Pimentel |
+| 73 | Monte Formoso |
+| 74 | Nacip Raydan |
+| 75 | Nanuque |
+| 76 | Nova Belém |
+| 77 | Nova Módica |
+| 78 | Novo Cruzeiro |
+| 79 | Novo Oriente de Minas |
+| 80 | Ouro Verde de Minas |
+| 81 | Padre Paraíso |
+| 82 | Palmópolis |
+| 83 | Paulistas |
+| 84 | Pavão |
+| 85 | Peçanha |
+| 86 | Pescador |
+| 87 | Piedade de Caratinga |
+| 88 | Pocrane |
+| 89 | Ponto dos Volantes |
+| 90 | Poté |
+| 91 | Resplendor |
+| 92 | Rio do Prado |
+| 93 | Rio Vermelho |
+| 94 | Rubim |
+| 95 | Sabinópolis |
+| 96 | Salto da Divisa |
+| 97 | Santa Efigênia de Minas |
+| 98 | Santa Helena de Minas |
+| 99 | Santa Maria do Salto |
+| 100 | Santa Maria do Suaçuí |
+| 101 | Santa Rita do Itueto |
+| 102 | Santo Antônio do Itambé |
+| 103 | Santo Antônio do Jacinto |
+| 104 | São Domingos das Dores |
+| 105 | São Félix de Minas |
+| 106 | São Geraldo da Piedade |
+| 107 | São Geraldo do Baixio |
+| 108 | São João do Manteninha |
+| 109 | São João Evangelista |
+| 110 | São José da Safira |
+| 111 | São José do Divino |
+| 112 | São José do Jacuri |
+| 113 | São Pedro do Suaçuí |
+| 114 | São Sebastião do Anta |
+| 115 | São Sebastião do Maranhão |
+| 116 | Sardoá |
+| 117 | Senhora do Porto |
+| 118 | Serra Azul de Minas |
+| 119 | Serra dos Aimorés |
+| 120 | Serro |
+| 121 | Setubinha |
+| 122 | Sobrália |
+| 123 | Taparuba |
+| 124 | Tarumirim |
+| 125 | Teófilo Otoni |
+| 126 | Tumiritinga |
+| 127 | Ubaporanga |
+| 128 | Umburatiba |
+| 129 | Virginópolis |
+| 130 | Virgolândia |
 
 6\. IPATINGA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Açucena</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Antônio Dias</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Bela Vista de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Belo Oriente</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Braúnas</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Bugre</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Carmésia</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Coronel Fabriciano</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Córrego Novo</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Dionísio</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Dores de Guanhães</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Entre Folhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Ferros</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Iapu</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Ipaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Ipatinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Jaguaraçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Joanésia</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>João Monlevade</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Marliéria</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Mesquita</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Naque</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Nova Era</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Periquito</p></td></tr></table>
+| 1 | Açucena |
+| --- | --- |
+| 2 | Antônio Dias |
+| 3 | Bela Vista de Minas |
+| 4 | Belo Oriente |
+| 5 | Braúnas |
+| 6 | Bugre |
+| 7 | Carmésia |
+| 8 | Coronel Fabriciano |
+| 9 | Córrego Novo |
+| 10 | Dionísio |
+| 11 | Dores de Guanhães |
+| 12 | Entre Folhas |
+| 13 | Ferros |
+| 14 | Iapu |
+| 15 | Ipaba |
+| 16 | Ipatinga |
+| 17 | Jaguaraçu |
+| 18 | Joanésia |
+| 19 | João Monlevade |
+| 20 | Marliéria |
+| 21 | Mesquita |
+| 22 | Naque |
+| 23 | Nova Era |
+| 24 | Periquito |
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Pingo-d'Água</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Rio Piracicaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Santana do Paraíso</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>São Domingos do Prata</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>São João do Oriente</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Timóteo</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Vargem Alegre</p></td></tr></table>
+| 25 | Pingo-d'Água |
+| --- | --- |
+| 26 | Rio Piracicaba |
+| 27 | Santana do Paraíso |
+| 28 | São Domingos do Prata |
+| 29 | São João do Oriente |
+| 30 | Timóteo |
+| 31 | Vargem Alegre |
 
 7\. JUIZ DE FORA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Além Paraíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Andrelândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Antônio Carlos</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Aracitaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Arantina</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Argirita</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Astolfo Dutra</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Barão de Monte Alto</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Barbacena</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Belmiro Braga</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Bias Fortes</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Bicas</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Bocaina de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Bom Jardim de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Brás Pires</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Carvalhos</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Cataguases</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Chácara</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Chiador</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Coronel Pacheco</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Descoberto</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Divinésia</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Dona Eusébia</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Dores do Turvo</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Estrela Dalva</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Ewbank da Câmara</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Goianá</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Guarani</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Guarará</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Guidoval</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Guiricema</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Ibertioga</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Itamarati de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Juiz de Fora</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Laranjal</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Leopoldina</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Liberdade</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Lima Duarte</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Mar de Espanha</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Maripá de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Matias Barbosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Mercês</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Miraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Olaria</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Oliveira Fortes</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Paiva</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Palma</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Passa-Vinte</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>Pedro Teixeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Pequeri</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>Piau</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>Pirapetinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>Piraúba</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>Recreio</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>Rio Novo</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Rio Pomba</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Rio Preto</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Rochedo de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>Rodeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>Santa Bárbara do Monte Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>Santa Bárbara do Tugúrio</p></td></tr><tr><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>Santa Rita de Ibitipoca</p></td></tr><tr><td rowspan="1" colspan="1"><p>63</p></td><td rowspan="1" colspan="1"><p>Santa Rita de Jacutinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>64</p></td><td rowspan="1" colspan="1"><p>Santana de Cataguases</p></td></tr><tr><td rowspan="1" colspan="1"><p>65</p></td><td rowspan="1" colspan="1"><p>Santana do Deserto</p></td></tr><tr><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>Santana do Garambéu</p></td></tr><tr><td rowspan="1" colspan="1"><p>67</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Aventureiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>Santos Dumont</p></td></tr><tr><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>São João Nepomuceno</p></td></tr><tr><td rowspan="1" colspan="1"><p>70</p></td><td rowspan="1" colspan="1"><p>São Sebastião da Vargem Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>71</p></td><td rowspan="1" colspan="1"><p>Senador Cortes</p></td></tr><tr><td rowspan="1" colspan="1"><p>72</p></td><td rowspan="1" colspan="1"><p>Serranos</p></td></tr><tr><td rowspan="1" colspan="1"><p>73</p></td><td rowspan="1" colspan="1"><p>Silveirânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>74</p></td><td rowspan="1" colspan="1"><p>Simão Pereira</p></td></tr><tr><td rowspan="1" colspan="1"><p>75</p></td><td rowspan="1" colspan="1"><p>Tabuleiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>76</p></td><td rowspan="1" colspan="1"><p>Tocantins</p></td></tr><tr><td rowspan="1" colspan="1"><p>77</p></td><td rowspan="1" colspan="1"><p>Ubá</p></td></tr><tr><td rowspan="1" colspan="1"><p>78</p></td><td rowspan="1" colspan="1"><p>Visconde do Rio Branco</p></td></tr><tr><td rowspan="1" colspan="1"><p>79</p></td><td rowspan="1" colspan="1"><p>Volta Grande</p></td></tr></table>
+| 1 | Além Paraíba |
+| --- | --- |
+| 2 | Andrelândia |
+| 3 | Antônio Carlos |
+| 4 | Aracitaba |
+| 5 | Arantina |
+| 6 | Argirita |
+| 7 | Astolfo Dutra |
+| 8 | Barão de Monte Alto |
+| 9 | Barbacena |
+| 10 | Belmiro Braga |
+| 11 | Bias Fortes |
+| 12 | Bicas |
+| 13 | Bocaina de Minas |
+| 14 | Bom Jardim de Minas |
+| 15 | Brás Pires |
+| 16 | Carvalhos |
+| 17 | Cataguases |
+| 18 | Chácara |
+| 19 | Chiador |
+| 20 | Coronel Pacheco |
+| 21 | Descoberto |
+| 22 | Divinésia |
+| 23 | Dona Eusébia |
+| 24 | Dores do Turvo |
+| 25 | Estrela Dalva |
+| 26 | Ewbank da Câmara |
+| 27 | Goianá |
+| 28 | Guarani |
+| 29 | Guarará |
+| 30 | Guidoval |
+| 31 | Guiricema |
+| 32 | Ibertioga |
+| 33 | Itamarati de Minas |
+| 34 | Juiz de Fora |
+| 35 | Laranjal |
+| 36 | Leopoldina |
+| 37 | Liberdade |
+| 38 | Lima Duarte |
+| 39 | Mar de Espanha |
+| 40 | Maripá de Minas |
+| 41 | Matias Barbosa |
+| 42 | Mercês |
+| 43 | Miraí |
+| 44 | Olaria |
+| 45 | Oliveira Fortes |
+| 46 | Paiva |
+| 47 | Palma |
+| 48 | Passa-Vinte |
+| 49 | Pedro Teixeira |
+| 50 | Pequeri |
+| 51 | Piau |
+| 52 | Pirapetinga |
+| 53 | Piraúba |
+| 54 | Recreio |
+| 55 | Rio Novo |
+| 56 | Rio Pomba |
+| 57 | Rio Preto |
+| 58 | Rochedo de Minas |
+| 59 | Rodeiro |
+| 60 | Santa Bárbara do Monte Verde |
+| 61 | Santa Bárbara do Tugúrio |
+| 62 | Santa Rita de Ibitipoca |
+| 63 | Santa Rita de Jacutinga |
+| 64 | Santana de Cataguases |
+| 65 | Santana do Deserto |
+| 66 | Santana do Garambéu |
+| 67 | Santo Antônio do Aventureiro |
+| 68 | Santos Dumont |
+| 69 | São João Nepomuceno |
+| 70 | São Sebastião da Vargem Alegre |
+| 71 | Senador Cortes |
+| 72 | Serranos |
+| 73 | Silveirânia |
+| 74 | Simão Pereira |
+| 75 | Tabuleiro |
+| 76 | Tocantins |
+| 77 | Ubá |
+| 78 | Visconde do Rio Branco |
+| 79 | Volta Grande |
 
 8\. MONTES CLAROS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Águas Vermelhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Araçuaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Berilo</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Berizal</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Bocaiúva</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Bonito de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Botumirim</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Brasília de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Buritizeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Cachoeira de Pajeú</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Campo Azul</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Capitão Enéas</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Carbonita</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Catuti</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Chapada do Norte</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Claro dos Poções</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Cônego Marinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Coração de Jesus</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Coronel Murta</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Couto de Magalhães de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Cristália</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Curral de Dentro</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Divisa Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Divisópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Engenheiro Navarro</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Espinosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Felício dos Santos</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Francisco Badaró</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Francisco Dumont</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Francisco Sá</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Fruta de Leite</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Gameleiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Glaucilândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Grão Mogol</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Guaraciama</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Ibiaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Ibiracatu</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Icaraí de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Indaiabira</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Itacambira</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Itacarambi</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Itamarandiba</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Jaíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Janaúba</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Januária</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Japonvar</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Jequitaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>José Gonçalves de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>Josenópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Juramento</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>Juvenília</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>Lagoa dos Patos</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>Leme do Prado</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>Lontra</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>Luislândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Mamonas</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Manga</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Matias Cardoso</p></td></tr><tr><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>Mato Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>Minas Novas</p></td></tr><tr><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>Mirabela</p></td></tr><tr><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>Miravânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>63</p></td><td rowspan="1" colspan="1"><p>Montalvânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>64</p></td><td rowspan="1" colspan="1"><p>Monte Azul</p></td></tr><tr><td rowspan="1" colspan="1"><p>65</p></td><td rowspan="1" colspan="1"><p>Montes Claros</p></td></tr><tr><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>Montezuma</p></td></tr><tr><td rowspan="1" colspan="1"><p>67</p></td><td rowspan="1" colspan="1"><p>Ninheira</p></td></tr><tr><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>Nova Porteirinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>Novorizonte</p></td></tr><tr><td rowspan="1" colspan="1"><p>70</p></td><td rowspan="1" colspan="1"><p>Olhos-d'Água</p></td></tr><tr><td rowspan="1" colspan="1"><p>71</p></td><td rowspan="1" colspan="1"><p>Padre Carvalho</p></td></tr><tr><td rowspan="1" colspan="1"><p>72</p></td><td rowspan="1" colspan="1"><p>Pai Pedro</p></td></tr><tr><td rowspan="1" colspan="1"><p>73</p></td><td rowspan="1" colspan="1"><p>Patis</p></td></tr><tr><td rowspan="1" colspan="1"><p>74</p></td><td rowspan="1" colspan="1"><p>Pedra Azul</p></td></tr><tr><td rowspan="1" colspan="1"><p>75</p></td><td rowspan="1" colspan="1"><p>Pedras de Maria da Cruz</p></td></tr><tr><td rowspan="1" colspan="1"><p>76</p></td><td rowspan="1" colspan="1"><p>Pirapora</p></td></tr><tr><td rowspan="1" colspan="1"><p>77</p></td><td rowspan="1" colspan="1"><p>Ponto Chique</p></td></tr><tr><td rowspan="1" colspan="1"><p>78</p></td><td rowspan="1" colspan="1"><p>Porteirinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>79</p></td><td rowspan="1" colspan="1"><p>Riacho dos Machados</p></td></tr><tr><td rowspan="1" colspan="1"><p>80</p></td><td rowspan="1" colspan="1"><p>Rio Pardo de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>81</p></td><td rowspan="1" colspan="1"><p>Rubelita</p></td></tr><tr><td rowspan="1" colspan="1"><p>82</p></td><td rowspan="1" colspan="1"><p>Salinas</p></td></tr><tr><td rowspan="1" colspan="1"><p>83</p></td><td rowspan="1" colspan="1"><p>Santa Cruz de Salinas</p></td></tr><tr><td rowspan="1" colspan="1"><p>84</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Retiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>85</p></td><td rowspan="1" colspan="1"><p>São Francisco</p></td></tr><tr><td rowspan="1" colspan="1"><p>86</p></td><td rowspan="1" colspan="1"><p>São Gonçalo do Rio Preto</p></td></tr><tr><td rowspan="1" colspan="1"><p>87</p></td><td rowspan="1" colspan="1"><p>São João da Lagoa</p></td></tr><tr><td rowspan="1" colspan="1"><p>88</p></td><td rowspan="1" colspan="1"><p>São João da Ponte</p></td></tr><tr><td rowspan="1" colspan="1"><p>89</p></td><td rowspan="1" colspan="1"><p>São João das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>90</p></td><td rowspan="1" colspan="1"><p>São João do Pacuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>91</p></td><td rowspan="1" colspan="1"><p>São João do Paraíso</p></td></tr><tr><td rowspan="1" colspan="1"><p>92</p></td><td rowspan="1" colspan="1"><p>Senador Modestino Gonçalves</p></td></tr><tr><td rowspan="1" colspan="1"><p>93</p></td><td rowspan="1" colspan="1"><p>Serranópolis de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>94</p></td><td rowspan="1" colspan="1"><p>Taiobeiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>95</p></td><td rowspan="1" colspan="1"><p>Turmalina</p></td></tr><tr><td rowspan="1" colspan="1"><p>96</p></td><td rowspan="1" colspan="1"><p>Ubaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>97</p></td><td rowspan="1" colspan="1"><p>Vargem Grande do Rio Pardo</p></td></tr><tr><td rowspan="1" colspan="1"><p>98</p></td><td rowspan="1" colspan="1"><p>Varzelândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>99</p></td><td rowspan="1" colspan="1"><p>Verdelândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>100</p></td><td rowspan="1" colspan="1"><p>Veredinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>101</p></td><td rowspan="1" colspan="1"><p>Virgem da Lapa</p></td></tr></table>
+| 1 | Águas Vermelhas |
+| --- | --- |
+| 2 | Araçuaí |
+| 3 | Berilo |
+| 4 | Berizal |
+| 5 | Bocaiúva |
+| 6 | Bonito de Minas |
+| 7 | Botumirim |
+| 8 | Brasília de Minas |
+| 9 | Buritizeiro |
+| 10 | Cachoeira de Pajeú |
+| 11 | Campo Azul |
+| 12 | Capitão Enéas |
+| 13 | Carbonita |
+| 14 | Catuti |
+| 15 | Chapada do Norte |
+| 16 | Claro dos Poções |
+| 17 | Cônego Marinho |
+| 18 | Coração de Jesus |
+| 19 | Coronel Murta |
+| 20 | Couto de Magalhães de Minas |
+| 21 | Cristália |
+| 22 | Curral de Dentro |
+| 23 | Divisa Alegre |
+| 24 | Divisópolis |
+| 25 | Engenheiro Navarro |
+| 26 | Espinosa |
+| 27 | Felício dos Santos |
+| 28 | Francisco Badaró |
+| 29 | Francisco Dumont |
+| 30 | Francisco Sá |
+| 31 | Fruta de Leite |
+| 32 | Gameleiras |
+| 33 | Glaucilândia |
+| 34 | Grão Mogol |
+| 35 | Guaraciama |
+| 36 | Ibiaí |
+| 37 | Ibiracatu |
+| 38 | Icaraí de Minas |
+| 39 | Indaiabira |
+| 40 | Itacambira |
+| 41 | Itacarambi |
+| 42 | Itamarandiba |
+| 43 | Jaíba |
+| 44 | Janaúba |
+| 45 | Januária |
+| 46 | Japonvar |
+| 47 | Jequitaí |
+| 48 | José Gonçalves de Minas |
+| 49 | Josenópolis |
+| 50 | Juramento |
+| 51 | Juvenília |
+| 52 | Lagoa dos Patos |
+| 53 | Leme do Prado |
+| 54 | Lontra |
+| 55 | Luislândia |
+| 56 | Mamonas |
+| 57 | Manga |
+| 58 | Matias Cardoso |
+| 59 | Mato Verde |
+| 60 | Minas Novas |
+| 61 | Mirabela |
+| 62 | Miravânia |
+| 63 | Montalvânia |
+| 64 | Monte Azul |
+| 65 | Montes Claros |
+| 66 | Montezuma |
+| 67 | Ninheira |
+| 68 | Nova Porteirinha |
+| 69 | Novorizonte |
+| 70 | Olhos-d'Água |
+| 71 | Padre Carvalho |
+| 72 | Pai Pedro |
+| 73 | Patis |
+| 74 | Pedra Azul |
+| 75 | Pedras de Maria da Cruz |
+| 76 | Pirapora |
+| 77 | Ponto Chique |
+| 78 | Porteirinha |
+| 79 | Riacho dos Machados |
+| 80 | Rio Pardo de Minas |
+| 81 | Rubelita |
+| 82 | Salinas |
+| 83 | Santa Cruz de Salinas |
+| 84 | Santo Antônio do Retiro |
+| 85 | São Francisco |
+| 86 | São Gonçalo do Rio Preto |
+| 87 | São João da Lagoa |
+| 88 | São João da Ponte |
+| 89 | São João das Missões |
+| 90 | São João do Pacuí |
+| 91 | São João do Paraíso |
+| 92 | Senador Modestino Gonçalves |
+| 93 | Serranópolis de Minas |
+| 94 | Taiobeiras |
+| 95 | Turmalina |
+| 96 | Ubaí |
+| 97 | Vargem Grande do Rio Pardo |
+| 98 | Varzelândia |
+| 99 | Verdelândia |
+| 100 | Veredinha |
+| 101 | Virgem da Lapa |
 
 9\. PARACATU
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Arinos</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Bonfinópolis de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Brasilândia de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Buritis</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Cabeceira Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Carmo do Paranaíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Chapada Gaúcha</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Cruzeiro da Fortaleza</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Dom Bosco</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Formoso</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Guarda-Mor</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Guimarânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>João Pinheiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Lagamar</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Lagoa Formosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Lagoa Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Natalândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Paracatu</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Patos de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Patrocínio</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Pintópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Presidente Olegário</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Riachinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Santa Fé de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>São Gonçalo do Abaeté</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>São Romão</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Unaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Uruana de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Urucuia</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Varjão de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Vazante</p></td></tr></table>
+| 1 | Arinos |
+| --- | --- |
+| 2 | Bonfinópolis de Minas |
+| 3 | Brasilândia de Minas |
+| 4 | Buritis |
+| 5 | Cabeceira Grande |
+| 6 | Carmo do Paranaíba |
+| 7 | Chapada Gaúcha |
+| 8 | Cruzeiro da Fortaleza |
+| 9 | Dom Bosco |
+| 10 | Formoso |
+| 11 | Guarda-Mor |
+| 12 | Guimarânia |
+| 13 | João Pinheiro |
+| 14 | Lagamar |
+| 15 | Lagoa Formosa |
+| 16 | Lagoa Grande |
+| 17 | Natalândia |
+| 18 | Paracatu |
+| 19 | Patos de Minas |
+| 20 | Patrocínio |
+| 21 | Pintópolis |
+| 22 | Presidente Olegário |
+| 23 | Riachinho |
+| 24 | Santa Fé de Minas |
+| 25 | São Gonçalo do Abaeté |
+| 26 | São Romão |
+| 27 | Unaí |
+| 28 | Uruana de Minas |
+| 29 | Urucuia |
+| 30 | Varjão de Minas |
+| 31 | Vazante |
 
 10\. POÇOS DE CALDAS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Alpinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Alterosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Andradas</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Arceburgo</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Bandeira do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Bom Jesus da Penha</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Botelhos</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Cabo Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Caldas</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Campestre</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Capetinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Carmo do Rio Claro</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Carvalhópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Cássia</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Claraval</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Conceição da Aparecida</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Delfinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Divisa Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Fortaleza de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Guaranésia</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Guaxupé</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Ibiraci</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Ibitiúra de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Itamogi</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Itaú de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Jacuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Juruaia</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Machado</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Monte Belo</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Monte Santo de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Muzambinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Nova Resende</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Passos</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Poços de Caldas</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Pratápolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Santa Rita de Caldas</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>São João Batista do Glória</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>São José da Barra</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>São Pedro da União</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>São Sebastião do Paraíso</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>São Tomás de Aquino</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Serrania</p></td></tr></table>
+| 1 | Alpinópolis |
+| --- | --- |
+| 2 | Alterosa |
+| 3 | Andradas |
+| 4 | Arceburgo |
+| 5 | Bandeira do Sul |
+| 6 | Bom Jesus da Penha |
+| 7 | Botelhos |
+| 8 | Cabo Verde |
+| 9 | Caldas |
+| 10 | Campestre |
+| 11 | Capetinga |
+| 12 | Carmo do Rio Claro |
+| 13 | Carvalhópolis |
+| 14 | Cássia |
+| 15 | Claraval |
+| 16 | Conceição da Aparecida |
+| 17 | Delfinópolis |
+| 18 | Divisa Nova |
+| 19 | Fortaleza de Minas |
+| 20 | Guaranésia |
+| 21 | Guaxupé |
+| 22 | Ibiraci |
+| 23 | Ibitiúra de Minas |
+| 24 | Itamogi |
+| 25 | Itaú de Minas |
+| 26 | Jacuí |
+| 27 | Juruaia |
+| 28 | Machado |
+| 29 | Monte Belo |
+| 30 | Monte Santo de Minas |
+| 31 | Muzambinho |
+| 32 | Nova Resende |
+| 33 | Passos |
+| 34 | Poços de Caldas |
+| 35 | Pratápolis |
+| 36 | Santa Rita de Caldas |
+| 37 | São João Batista do Glória |
+| 38 | São José da Barra |
+| 39 | São Pedro da União |
+| 40 | São Sebastião do Paraíso |
+| 41 | São Tomás de Aquino |
+| 42 | Serrania |
 
 11\. PONTE NOVA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Abre Campo</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Acaiaca</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Alto Caparaó</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Alto Jequitibá</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Alvinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Amparo do Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Antônio Prado de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Araponga</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Barra Longa</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Caiana</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Cajuri</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Canaã</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Caparaó</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Caputira</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Carangola</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Chalé</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Coimbra</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Conceição de Ipanema</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Diogo de Vasconcelos</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Divino</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Dom Silvério</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Durandé</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Ervália</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Espera Feliz</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Eugenópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Faria Lemos</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Fervedouro</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Guaraciaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Jequeri</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Lajinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Luisburgo</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Manhuaçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Manhumirim</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Martins Soares</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Matipó</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Miradouro</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Muriaé</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Mutum</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Oratórios</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Orizânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Patrocínio do Muriaé</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Paula Cândido</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Pedra Bonita</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Pedra do Anta</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Pedra Dourada</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Piedade de Ponte Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Ponte Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Porto Firme</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>Presidente Bernardes</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Raul Soares</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>Reduto</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>Rio Casca</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>Rio Doce</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>Rosário da Limeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>Santa Bárbara do Leste</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Santa Cruz do Escalvado</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Santa Margarida</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Santa Rita de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>Santana do Manhuaçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Grama</p></td></tr><tr><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>São Francisco do Glória</p></td></tr><tr><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>São Geraldo</p></td></tr><tr><td rowspan="1" colspan="1"><p>63</p></td><td rowspan="1" colspan="1"><p>São João do Manhuaçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>64</p></td><td rowspan="1" colspan="1"><p>São José do Goiabal</p></td></tr><tr><td rowspan="1" colspan="1"><p>65</p></td><td rowspan="1" colspan="1"><p>São José do Mantimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>São Miguel do Anta</p></td></tr><tr><td rowspan="1" colspan="1"><p>67</p></td><td rowspan="1" colspan="1"><p>São Pedro dos Ferros</p></td></tr><tr><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>Sem-Peixe</p></td></tr><tr><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>Senador Firmino</p></td></tr><tr><td rowspan="1" colspan="1"><p>70</p></td><td rowspan="1" colspan="1"><p>Sericita</p></td></tr><tr><td rowspan="1" colspan="1"><p>71</p></td><td rowspan="1" colspan="1"><p>Simonésia</p></td></tr><tr><td rowspan="1" colspan="1"><p>72</p></td><td rowspan="1" colspan="1"><p>Teixeiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>73</p></td><td rowspan="1" colspan="1"><p>Tombos</p></td></tr><tr><td rowspan="1" colspan="1"><p>74</p></td><td rowspan="1" colspan="1"><p>Urucânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>75</p></td><td rowspan="1" colspan="1"><p>Vermelho Novo</p></td></tr><tr><td rowspan="1" colspan="1"><p>76</p></td><td rowspan="1" colspan="1"><p>Viçosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>77</p></td><td rowspan="1" colspan="1"><p>Vieiras</p></td></tr></table>
+| 1 | Abre Campo |
+| --- | --- |
+| 2 | Acaiaca |
+| 3 | Alto Caparaó |
+| 4 | Alto Jequitibá |
+| 5 | Alvinópolis |
+| 6 | Amparo do Serra |
+| 7 | Antônio Prado de Minas |
+| 8 | Araponga |
+| 9 | Barra Longa |
+| 10 | Caiana |
+| 11 | Cajuri |
+| 12 | Canaã |
+| 13 | Caparaó |
+| 14 | Caputira |
+| 15 | Carangola |
+| 16 | Chalé |
+| 17 | Coimbra |
+| 18 | Conceição de Ipanema |
+| 19 | Diogo de Vasconcelos |
+| 20 | Divino |
+| 21 | Dom Silvério |
+| 22 | Durandé |
+| 23 | Ervália |
+| 24 | Espera Feliz |
+| 25 | Eugenópolis |
+| 26 | Faria Lemos |
+| 27 | Fervedouro |
+| 28 | Guaraciaba |
+| 29 | Jequeri |
+| 30 | Lajinha |
+| 31 | Luisburgo |
+| 32 | Manhuaçu |
+| 33 | Manhumirim |
+| 34 | Martins Soares |
+| 35 | Matipó |
+| 36 | Miradouro |
+| 37 | Muriaé |
+| 38 | Mutum |
+| 39 | Oratórios |
+| 40 | Orizânia |
+| 41 | Patrocínio do Muriaé |
+| 42 | Paula Cândido |
+| 43 | Pedra Bonita |
+| 44 | Pedra do Anta |
+| 45 | Pedra Dourada |
+| 46 | Piedade de Ponte Nova |
+| 47 | Ponte Nova |
+| 48 | Porto Firme |
+| 49 | Presidente Bernardes |
+| 50 | Raul Soares |
+| 51 | Reduto |
+| 52 | Rio Casca |
+| 53 | Rio Doce |
+| 54 | Rosário da Limeira |
+| 55 | Santa Bárbara do Leste |
+| 56 | Santa Cruz do Escalvado |
+| 57 | Santa Margarida |
+| 58 | Santa Rita de Minas |
+| 59 | Santana do Manhuaçu |
+| 60 | Santo Antônio do Grama |
+| 61 | São Francisco do Glória |
+| 62 | São Geraldo |
+| 63 | São João do Manhuaçu |
+| 64 | São José do Goiabal |
+| 65 | São José do Mantimento |
+| 66 | São Miguel do Anta |
+| 67 | São Pedro dos Ferros |
+| 68 | Sem-Peixe |
+| 69 | Senador Firmino |
+| 70 | Sericita |
+| 71 | Simonésia |
+| 72 | Teixeiras |
+| 73 | Tombos |
+| 74 | Urucânia |
+| 75 | Vermelho Novo |
+| 76 | Viçosa |
+| 77 | Vieiras |
 
 12\. POUSO ALEGRE
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Albertina</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Bom Repouso</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Borda da Mata</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Brazópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Bueno Brandão</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Cachoeira de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Camanducaia</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Cambuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Careaçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Carmo de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Conceição das Pedras</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Conceição dos Ouros</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Congonhal</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Consolação</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Córrego do Bom Jesus</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Cristina</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Delfim Moreira</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Dom Viçoso</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Espírito Santo do Dourado</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Estiva</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Extrema</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Gonçalves</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Heliodora</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Inconfidentes</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Ipuiúna</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Itajubá</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Itamonte</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Itanhandu</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Itapeva</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Jacutinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Jesuânia</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Lambari</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Maria da Fé</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Marmelópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Monte Sião</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Munhoz</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Natércia</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Olímpio Noronha</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Ouro Fino</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Paraisópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Passa Quatro</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Pedralva</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Piranguçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Piranguinho</p></td></tr></table>
+| 1 | Albertina |
+| --- | --- |
+| 2 | Bom Repouso |
+| 3 | Borda da Mata |
+| 4 | Brazópolis |
+| 5 | Bueno Brandão |
+| 6 | Cachoeira de Minas |
+| 7 | Camanducaia |
+| 8 | Cambuí |
+| 9 | Careaçu |
+| 10 | Carmo de Minas |
+| 11 | Conceição das Pedras |
+| 12 | Conceição dos Ouros |
+| 13 | Congonhal |
+| 14 | Consolação |
+| 15 | Córrego do Bom Jesus |
+| 16 | Cristina |
+| 17 | Delfim Moreira |
+| 18 | Dom Viçoso |
+| 19 | Espírito Santo do Dourado |
+| 20 | Estiva |
+| 21 | Extrema |
+| 22 | Gonçalves |
+| 23 | Heliodora |
+| 24 | Inconfidentes |
+| 25 | Ipuiúna |
+| 26 | Itajubá |
+| 27 | Itamonte |
+| 28 | Itanhandu |
+| 29 | Itapeva |
+| 30 | Jacutinga |
+| 31 | Jesuânia |
+| 32 | Lambari |
+| 33 | Maria da Fé |
+| 34 | Marmelópolis |
+| 35 | Monte Sião |
+| 36 | Munhoz |
+| 37 | Natércia |
+| 38 | Olímpio Noronha |
+| 39 | Ouro Fino |
+| 40 | Paraisópolis |
+| 41 | Passa Quatro |
+| 42 | Pedralva |
+| 43 | Piranguçu |
+| 44 | Piranguinho |
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Poço Fundo</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Pouso Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Pouso Alto</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Santa Rita do Sapucaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>São João da Mata</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>São José do Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>São Lourenço</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>São Sebastião da Bela Vista</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>São Sebastião do Rio Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>Sapucaí-Mirim</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>Senador Amaral</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Senador José Bento</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Silvianópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Tocos do Moji</p></td></tr><tr><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>Toledo</p></td></tr><tr><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>Turvolândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>Virgínia</p></td></tr><tr><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>Wenceslau Braz</p></td></tr></table>
+| 45 | Poço Fundo |
+| --- | --- |
+| 46 | Pouso Alegre |
+| 47 | Pouso Alto |
+| 48 | Santa Rita do Sapucaí |
+| 49 | São João da Mata |
+| 50 | São José do Alegre |
+| 51 | São Lourenço |
+| 52 | São Sebastião da Bela Vista |
+| 53 | São Sebastião do Rio Verde |
+| 54 | Sapucaí-Mirim |
+| 55 | Senador Amaral |
+| 56 | Senador José Bento |
+| 57 | Silvianópolis |
+| 58 | Tocos do Moji |
+| 59 | Toledo |
+| 60 | Turvolândia |
+| 61 | Virgínia |
+| 62 | Wenceslau Braz |
 
 13\. UBERABA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Água Comprida</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Arapuá</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Araxá</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Campo Florido</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Campos Altos</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Carneirinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Comendador Gomes</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Conceição das Alagoas</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Conquista</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Delta</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Fronteira</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Frutal</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Ibiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Itapagipe</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Iturama</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Limeira do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Matutina</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Perdizes</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Pirajuba</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Planura</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Pratinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Rio Paranaíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Sacramento</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Santa Rosa da Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>São Francisco de Sales</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>São Gotardo</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Serra do Salitre</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Tapira</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Tiros</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Uberaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>União de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Veríssimo</p></td></tr></table>
+| 1 | Água Comprida |
+| --- | --- |
+| 2 | Arapuá |
+| 3 | Araxá |
+| 4 | Campo Florido |
+| 5 | Campos Altos |
+| 6 | Carneirinho |
+| 7 | Comendador Gomes |
+| 8 | Conceição das Alagoas |
+| 9 | Conquista |
+| 10 | Delta |
+| 11 | Fronteira |
+| 12 | Frutal |
+| 13 | Ibiá |
+| 14 | Itapagipe |
+| 15 | Iturama |
+| 16 | Limeira do Oeste |
+| 17 | Matutina |
+| 18 | Perdizes |
+| 19 | Pirajuba |
+| 20 | Planura |
+| 21 | Pratinha |
+| 22 | Rio Paranaíba |
+| 23 | Sacramento |
+| 24 | Santa Rosa da Serra |
+| 25 | São Francisco de Sales |
+| 26 | São Gotardo |
+| 27 | Serra do Salitre |
+| 28 | Tapira |
+| 29 | Tiros |
+| 30 | Uberaba |
+| 31 | União de Minas |
+| 32 | Veríssimo |
 
 14\. UBERLÂNDIA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Abadia dos Dourados</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Araguari</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Araporã</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Cachoeira Dourada</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Campina Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Canápolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Capinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Cascalho Rico</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Centralina</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Coromandel</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Douradoquara</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Estrela do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Grupiara</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Gurinhatã</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Indianópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Ipiaçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Iraí de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Ituiutaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Monte Alegre de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Monte Carmelo</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Nova Ponte</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Pedrinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Prata</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Romaria</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Santa Juliana</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Santa Vitória</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Tupaciguara</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Uberlândia</p></td></tr></table>
+| 1 | Abadia dos Dourados |
+| --- | --- |
+| 2 | Araguari |
+| 3 | Araporã |
+| 4 | Cachoeira Dourada |
+| 5 | Campina Verde |
+| 6 | Canápolis |
+| 7 | Capinópolis |
+| 8 | Cascalho Rico |
+| 9 | Centralina |
+| 10 | Coromandel |
+| 11 | Douradoquara |
+| 12 | Estrela do Sul |
+| 13 | Grupiara |
+| 14 | Gurinhatã |
+| 15 | Indianópolis |
+| 16 | Ipiaçu |
+| 17 | Iraí de Minas |
+| 18 | Ituiutaba |
+| 19 | Monte Alegre de Minas |
+| 20 | Monte Carmelo |
+| 21 | Nova Ponte |
+| 22 | Pedrinópolis |
+| 23 | Prata |
+| 24 | Romaria |
+| 25 | Santa Juliana |
+| 26 | Santa Vitória |
+| 27 | Tupaciguara |
+| 28 | Uberlândia |
 
 15\. VARGINHA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p><p>1</p></td><td rowspan="1" colspan="1"><p>Aguanil</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Aiuruoca</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Alagoa</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Alfenas</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Areado</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Baependi</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Boa Esperança</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Bom Sucesso</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Cambuquira</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Campanha</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Campo Belo</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Campo do Meio</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Campos Gerais</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Cana Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Carmo da Cachoeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Carrancas</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Caxambu</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Conceição do Rio Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Coqueiral</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Cordislândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Cristais</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Cruzília</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Elói Mendes</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Fama</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Guapé</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Ibituruna</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Ijaci</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Ilicínea</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Ingaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Itumirim</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Itutinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Lavras</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Luminárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Minduri</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Monsenhor Paulo</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Nazareno</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Nepomuceno</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Paraguaçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Perdões</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Ribeirão Vermelho</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Santana da Vargem</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Santana do Jacaré</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Santo Antônio do Amparo</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>São Bento Abade</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>São Gonçalo do Sapucaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>São Thomé das Letras</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>São Vicente de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Seritinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>Soledade de Minas</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Três Corações</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>Três Pontas</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>Varginha</p></td></tr></table>
+| 1<br>1 | Aguanil |
+| --- | --- |
+| 2 | Aiuruoca |
+| 3 | Alagoa |
+| 4 | Alfenas |
+| 5 | Areado |
+| 6 | Baependi |
+| 7 | Boa Esperança |
+| 8 | Bom Sucesso |
+| 9 | Cambuquira |
+| 10 | Campanha |
+| 11 | Campo Belo |
+| 12 | Campo do Meio |
+| 13 | Campos Gerais |
+| 14 | Cana Verde |
+| 15 | Carmo da Cachoeira |
+| 16 | Carrancas |
+| 17 | Caxambu |
+| 18 | Conceição do Rio Verde |
+| 19 | Coqueiral |
+| 20 | Cordislândia |
+| 21 | Cristais |
+| 22 | Cruzília |
+| 23 | Elói Mendes |
+| 24 | Fama |
+| 25 | Guapé |
+| 26 | Ibituruna |
+| 27 | Ijaci |
+| 28 | Ilicínea |
+| 29 | Ingaí |
+| 30 | Itumirim |
+| 31 | Itutinga |
+| 32 | Lavras |
+| 33 | Luminárias |
+| 34 | Minduri |
+| 35 | Monsenhor Paulo |
+| 36 | Nazareno |
+| 37 | Nepomuceno |
+| 38 | Paraguaçu |
+| 39 | Perdões |
+| 40 | Ribeirão Vermelho |
+| 41 | Santana da Vargem |
+| 42 | Santana do Jacaré |
+| 43 | Santo Antônio do Amparo |
+| 44 | São Bento Abade |
+| 45 | São Gonçalo do Sapucaí |
+| 46 | São Thomé das Letras |
+| 47 | São Vicente de Minas |
+| 48 | Seritinga |
+| 49 | Soledade de Minas |
+| 50 | Três Corações |
+| 51 | Três Pontas |
+| 52 | Varginha |

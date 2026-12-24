@@ -43,4 +43,3 @@ VI - 23/08, de 14 de março de 2008, que dispõe sobre a substituição tributá
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
 
-<table><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>   </tr></table>

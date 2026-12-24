@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>CS Comércio de Informática Ltda</p> </td> <td> <p>07.841.532/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0212017, nome: CES_PDV, versão: 5.0, código MD5:</p> <p>4B84FA9B810356009BBBD25E22DD1DC5</p> </td> </tr><tr><td> <p> </p> <p>GEW EMPREENDIMENTOS LTDA</p> </td> <td> <p>08.842.559/0001-70</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0222017, nome: PDV Gestor, versão: 5.0, código MD5:</p> <p>ED7DB56BB96D599A93CE7A77B15C38CB</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CS Comércio de Informática Ltda | 07.841.532/0001-09 | Laudo de Análise Funcional PAF-ECF número: IFL0212017, nome: CES\_PDV, versão: 5.0, código MD5:<br>4B84FA9B810356009BBBD25E22DD1DC5 |
+| GEW EMPREENDIMENTOS LTDA | 08.842.559/0001-70 | Laudo de Análise Funcional PAF-ECF número: IFL0222017, nome: PDV Gestor, versão: 5.0, código MD5:<br>ED7DB56BB96D599A93CE7A77B15C38CB |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Digisat Tecnologia Ltda</p> </td> <td> <p>81.783.912/0001-89</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2652017, nome: Sistema Comercial Geração 6, versão: 1.0.0.0, código MD5:</p> <p>616FB4A77B1775770A592AD097B785AE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Digisat Tecnologia Ltda | 81.783.912/0001-89 | Laudo de Análise Funcional PAF-ECF número: UNO2652017, nome: Sistema Comercial Geração 6, versão: 1.0.0.0, código MD5:<br>616FB4A77B1775770A592AD097B785AE |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

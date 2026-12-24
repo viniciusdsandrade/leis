@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71198/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71198/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71198"
-sha256_texto: "ef487ea376c0dcc730f9521d84ce03a19ac6c480cfc3503d5eb7fc1550091bd3"
+sha256_texto: "ddfb4763d6ab051e1e55183e414980adf74f9e1215d96446055c746701176fa3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 10, de 26 de janeiro de 2016
@@ -27,7 +27,9 @@ A DELEGADA-SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HIPERPLAN  			LOGÍSTICA LTDA - ME</p>  		</td>  		<td>  			<p>04.852.100/0001-05</p>  		</td>  		<td>  			<p>19515.721028/2015-05</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| HIPERPLAN LOGÍSTICA LTDA - ME | 04.852.100/0001-05 | 19515.721028/2015-05 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 52, de 6 de novembro de 2015, publicado no DOU nº 217, de 13 de novembro de 2015, pág. 131, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Nova Palmeira</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>024</p></td>      <td rowspan="1" colspan="1"><p>22/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038738/2024-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Cerro Corá</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>436</p></td>      <td rowspan="1" colspan="1"><p>24/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038727/2024-92</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PB | Nova Palmeira | Estiagem - 1.4.1.1.0 | 024 | 22/10/2024 | 59051.038738/2024-72 |
+| RN | Cerro Corá | Estiagem - 1.4.1.1.0 | 436 | 24/10/2024 | 59051.038727/2024-92 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68000/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68000/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68000"
-sha256_texto: "6b11afe8801777b27116adc3d020d149ae0ae5984db66927c2f62733d03ff272"
+sha256_texto: "6d25c2601a6efe041ab1ec3c80b8d73d04283f4bd64a518372ade351c94e3713"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 399, de 16 de setembro de 2015
@@ -31,7 +31,11 @@ DATA INÍCIO VIGÊNCIA: 31/08/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mark  			Johnathon Attard</p>  		</td>  		<td>  			<p>063.365.437-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sarah  			Lea Carmen Troxler</p>  		</td>  		<td>  			<p>063.380.317-02  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Scott  			Mcewan</p>  		</td>  		<td>  			<p>063.381.247-19</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| Mark Johnathon Attard | 063.365.437-06 |
+| Sarah Lea Carmen Troxler | 063.380.317-02 |
+| Scott Mcewan | 063.381.247-19 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

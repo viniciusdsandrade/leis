@@ -27,19 +27,29 @@ Considerando o constante dos autos do processo nº 25000.103435/2024-11, resolve
 
 Assim Saúde (Grupo Hospitalar do Rio de Janeiro) - ANS 309222
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flavio Dias Santos</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.209.497</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle Fernandes Borsato</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.559.776</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Flavio Dias Santos | COREN - RJ 000.209.497 |
+| Isabelle Fernandes Borsato | COREN - RJ 000.559.776 |
 
 Unimed Belo Horizonte Cooperativa de Trabalho Médico (Unimed BH) - ANS 34.388-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyntia do Carmo Costa</p></td>      <td rowspan="1" colspan="1"><p>COREN - MG 77284</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Maria Tuyama Barbosa</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 24846</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Cyntia do Carmo Costa | COREN - MG 77284 |
+| Ana Maria Tuyama Barbosa | CRM - MG 24846 |
 
 Plano Assistencial São Lucas Ltda. - ANS 36339-1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Talita Vieira Farias Quirino</p></td>      <td rowspan="1" colspan="1"><p>COREN - MG 693425</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Talita Vieira Farias Quirino | COREN - MG 693425 |
 
 Unihosp Saúde Ltda. - ANS 38.525-5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ronaldo Gomes Vasque</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 65102</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Ronaldo Gomes Vasque | CRM - SP 65102 |
 
 2º - Descadastrar os profissionais de saúde, da atribuição de auditores da Operadora de Plano e
 
@@ -47,7 +57,11 @@ Seguro de Saúde abaixo relacionado:
 
 Assim Saúde (Grupo Hospitalar do Rio de Janeiro) - ANS 309222
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruna Soares Ferreira</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.262.325</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glaucio Mamede Lemos</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.198.172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sheila Oliveira Tavares</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.417.082</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Bruna Soares Ferreira | COREN - RJ 000.262.325 |
+| Glaucio Mamede Lemos | COREN - RJ 000.198.172 |
+| Sheila Oliveira Tavares | COREN - RJ 000.417.082 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

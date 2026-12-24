@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PI</p></td><td><p>MIGUEL ALVES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MIGUEL ALVES PI</p></td><td><p>11586541000118012</p></td><td><p>11680007</p></td><td><p>71.419,00</p></td><td><p>71.419,00</p></td><td><p>10301201585810022</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA GERTRUDES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>13879576000118005</p></td><td><p>15680012</p></td><td><p>299.999,00</p></td><td><p>299.999,00</p></td><td><p>10301201585810035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>371.418,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | MIGUEL ALVES | FUNDO MUNICIPAL DE SAUDE DE MIGUEL ALVES PI | 11586541000118012 | 11680007 | 71.419,00 | 71.419,00 | 10301201585810022 |
+| SP | SANTA GERTRUDES | FUNDO MUNICIPAL DE SAUDE | 13879576000118005 | 15680012 | 299.999,00 | 299.999,00 | 10301201585810035 |
+| TOTAL | 2 PROPOSTAS |  | 371.418,00 |  |  |  |  |

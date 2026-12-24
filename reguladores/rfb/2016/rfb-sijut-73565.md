@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73565/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73565/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73565"
-sha256_texto: "a9aacf7db33906c829907f91e8ecabd4598a68c595b473d8ac7d90252ffc4d17"
+sha256_texto: "55567514e1c2cd806a7ee169058d136791165c6cc6af6cdb6ee827a98c80d442"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 182, de 19 de abril de 2016
@@ -33,7 +33,11 @@ ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAMES  			SCLATER</p>  		</td>  		<td>  			<p>063.460.097-45</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KEILA  			RAMIREZ</p>  		</td>  		<td>  			<p>063.460.157-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAKSIM  			KARMOKOV</p>  		</td>  		<td>  			<p>063.460.277-27</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| JAMES SCLATER | 063.460.097-45 |
+| KEILA RAMIREZ | 063.460.157-10 |
+| MAKSIM KARMOKOV | 063.460.277-27 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

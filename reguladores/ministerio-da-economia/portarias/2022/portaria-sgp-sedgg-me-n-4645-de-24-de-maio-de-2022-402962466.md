@@ -771,7 +771,36 @@ LEONARDO JOSÉ MATTOS SULTANI
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>REQUERIMENTO DE PENSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>1. DADOS DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome Civil:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Situação funcional na Data do Óbito:</p></td>      <td rowspan="1" colspan="2"><p>( ) Ativo</p></td>      <td rowspan="1" colspan="2"><p>( ) Aposentado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>2. PARENTESCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Lei nº 8.112, de 11 de dezembro 1990</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>( ) Companheiro</p></td>      <td rowspan="1" colspan="1"><p>( ) Ex-cônjuge ou ex-companheiro</p></td>      <td rowspan="1" colspan="1"><p>( ) Filho menor de 21 anos</p></td>      <td rowspan="1" colspan="1"><p>( ) Filho inválido</p></td>      <td rowspan="1" colspan="1"><p>( ) Outros:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Lei nº 3.373, de 12 de março de 1958</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) esposa</p></td>      <td rowspan="1" colspan="1"><p>( ) marido</p></td>      <td rowspan="1" colspan="1"><p>( ) pai</p></td>      <td rowspan="1" colspan="1"><p>( ) mãe</p></td>      <td rowspan="1" colspan="1"><p>( ) irmão</p></td>      <td rowspan="1" colspan="1"><p>( ) Filha maior solteira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>3. DADOS DO BENEFICIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome Civil:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CPF:</p></td>      <td rowspan="1" colspan="4"><p>Data de nascimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Título de Eleitor:</p></td>      <td rowspan="1" colspan="1"><p>Zona:</p></td>      <td rowspan="1" colspan="1"><p>Seção:</p></td>      <td rowspan="1" colspan="2"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nº Identidade / Órgão Expedidor/ Data de Expedição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Endereço Residencial (Rua, Praça, Nº , Bairro):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Município / Cidade:</p></td>      <td rowspan="1" colspan="2"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CEP:</p></td>      <td rowspan="1" colspan="2"><p>Telefone / Celular:</p></td>      <td rowspan="1" colspan="2"><p>E-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Banco:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Código Agência:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Conta Salário nº :</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade:</p></td>      <td rowspan="1" colspan="4"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>3. PROCURADOR/CURADOR*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>RG</p></td>      <td rowspan="1" colspan="2"><p>Data de expedição</p></td>      <td rowspan="1" colspan="2"><p>Órgão de expedição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>e-mail:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">REQUERIMENTO DE PENSÃO</td></tr>
+<tr><td colspan="6">1. DADOS DO SERVIDOR</td></tr>
+<tr><td colspan="6">Nome Civil:</td></tr>
+<tr><td colspan="6">CPF:</td></tr>
+<tr><td colspan="2">Situação funcional na Data do Óbito:</td><td colspan="2">( ) Ativo</td><td colspan="2">( ) Aposentado</td></tr>
+<tr><td colspan="6">2. PARENTESCO</td></tr>
+<tr><td colspan="6">Lei nº 8.112, de 11 de dezembro 1990</td></tr>
+<tr><td>( ) Cônjuge</td><td>( ) Companheiro</td><td>( ) Ex-cônjuge ou ex-companheiro</td><td>( ) Filho menor de 21 anos</td><td>( ) Filho inválido</td><td>( ) Outros:</td></tr>
+<tr><td colspan="6">Lei nº 3.373, de 12 de março de 1958</td></tr>
+<tr><td>( ) esposa</td><td>( ) marido</td><td>( ) pai</td><td>( ) mãe</td><td>( ) irmão</td><td>( ) Filha maior solteira</td></tr>
+<tr><td colspan="6">3. DADOS DO BENEFICIÁRIO</td></tr>
+<tr><td colspan="6">Nome Civil:</td></tr>
+<tr><td colspan="6">Nome Social:</td></tr>
+<tr><td colspan="2">CPF:</td><td colspan="4">Data de nascimento:</td></tr>
+<tr><td colspan="2">Título de Eleitor:</td><td>Zona:</td><td>Seção:</td><td colspan="2">UF:</td></tr>
+<tr><td colspan="6">Nº Identidade / Órgão Expedidor/ Data de Expedição:</td></tr>
+<tr><td colspan="6">Endereço Residencial (Rua, Praça, Nº , Bairro):</td></tr>
+<tr><td colspan="4">Município / Cidade:</td><td colspan="2">UF:</td></tr>
+<tr><td colspan="2">CEP:</td><td colspan="2">Telefone / Celular:</td><td colspan="2">E-mail</td></tr>
+<tr><td colspan="6">Banco:</td></tr>
+<tr><td colspan="6">Código Agência:</td></tr>
+<tr><td colspan="6">Conta Salário nº :</td></tr>
+<tr><td colspan="2">Cidade:</td><td colspan="4">UF:</td></tr>
+<tr><td colspan="6">3. PROCURADOR/CURADOR*</td></tr>
+<tr><td colspan="6">Nome:</td></tr>
+<tr><td>CPF:</td><td>RG</td><td colspan="2">Data de expedição</td><td colspan="2">Órgão de expedição</td></tr>
+<tr><td colspan="6">e-mail:</td></tr>
+</table>
 
 4.TERMO DE COMPROMISSO
 
@@ -995,7 +1024,30 @@ Assinatura do Procurador
 
 ## ANEXO VII — Tabela de Contribuição do Servidor
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de contribuição</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> &lt; =20 anos</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21 anos</p></td>      <td rowspan="1" colspan="1"><p>62%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22 anos</p></td>      <td rowspan="1" colspan="1"><p>64%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23 anos</p></td>      <td rowspan="1" colspan="1"><p>66%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24 anos</p></td>      <td rowspan="1" colspan="1"><p>68%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 anos</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 anos</p></td>      <td rowspan="1" colspan="1"><p>72%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27 anos</p></td>      <td rowspan="1" colspan="1"><p>74%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28 anos</p></td>      <td rowspan="1" colspan="1"><p>76%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29 anos</p></td>      <td rowspan="1" colspan="1"><p>78%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 anos</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31 anos</p></td>      <td rowspan="1" colspan="1"><p>82%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32 anos</p></td>      <td rowspan="1" colspan="1"><p>84%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33 anos</p></td>      <td rowspan="1" colspan="1"><p>86%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 anos</p></td>      <td rowspan="1" colspan="1"><p>88%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35 anos</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36 anos</p></td>      <td rowspan="1" colspan="1"><p>92%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37 anos</p></td>      <td rowspan="1" colspan="1"><p>94%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 anos</p></td>      <td rowspan="1" colspan="1"><p>96%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39 anos</p></td>      <td rowspan="1" colspan="1"><p>98%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40 anos</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt;40 anos</p></td>      <td rowspan="1" colspan="1"><p>Acréscimo de 2% para cada ano excedente</p></td>     </tr>    </tbody>   </table>
+| Tempo de contribuição | Percentual |
+| --- | --- |
+| &lt; =20 anos | 60% |
+| 21 anos | 62% |
+| 22 anos | 64% |
+| 23 anos | 66% |
+| 24 anos | 68% |
+| 25 anos | 70% |
+| 26 anos | 72% |
+| 27 anos | 74% |
+| 28 anos | 76% |
+| 29 anos | 78% |
+| 30 anos | 80% |
+| 31 anos | 82% |
+| 32 anos | 84% |
+| 33 anos | 86% |
+| 34 anos | 88% |
+| 35 anos | 90% |
+| 36 anos | 92% |
+| 37 anos | 94% |
+| 38 anos | 96% |
+| 39 anos | 98% |
+| 40 anos | 100% |
+| &gt;40 anos | Acréscimo de 2% para cada ano excedente |
 
 ## ANEXO VIIII — Minuta de Portaria de Concessão de Pensão
 

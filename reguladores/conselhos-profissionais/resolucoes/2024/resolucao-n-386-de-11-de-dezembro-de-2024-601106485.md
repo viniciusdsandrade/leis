@@ -25,7 +25,11 @@ O CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso de suas atribuições que lhe c
 
 CONSELHO FEDERAL DE BIOMEDICINA - ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>16.283.942,30</p></td>      <td rowspan="1" colspan="1"><p>12.283.942,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>17.283.942,30</p></td>      <td rowspan="1" colspan="1"><p>17.283.942,30</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 16.283.942,30 | 12.283.942,30 |
+| RECEITAS E DESPESAS DE CAPITAL | 1.000.000,00 | 5.000.000,00 |
+| TOTAL | 17.283.942,30 | 17.283.942,30 |
 
 EDGAR GARCEZ JUNIOR
 

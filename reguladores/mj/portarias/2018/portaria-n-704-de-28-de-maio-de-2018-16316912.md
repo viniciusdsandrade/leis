@@ -41,48 +41,371 @@ CLAUDENIR BRITO PEREIRA
 
 ASSESSOR ESPECIAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p>Assessor Especial</p></td><td><p>DAS 102.5</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+|  | 4 | Assessor Especial | DAS 102.5 |
 
 ## ANEXO II — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ASSESSORIA ESPECIAL DE CONTROLE INTERNO
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ASSESSORIA ESPECIAL DE CONTROLE INTERNO</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação de Controle e Gestão de Risco</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Controle, Transparência e Integridade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ASSESSORIA ESPECIAL DE CONTROLE INTERNO | 1 | Chefe de Assessoria | DAS 101.5 |
+| Coordenação de Controle e Gestão de Risco | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Controle, Transparência e Integridade | 1 | Coordenador | DAS 101.3 |
 
 ## ANEXO III — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ASSESSORIA ESPECIAL DE ASSUNTOS FEDERATIVOS E PARLAMENTARES
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ASSESSORIA ESPECIAL DE ASSUNTOS FEDERATIVOS E PARLAMENTARES</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Federativos e Parlamentares</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Análise e Acompanhamento Legislativo</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Acompanhamento Legislativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Acompanhamento Parlamentar</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ASSESSORIA ESPECIAL DE ASSUNTOS FEDERATIVOS E PARLAMENTARES | 1 | Chefe de Assessoria | DAS 101.5 |
+| Coordenação-Geral de Assuntos Federativos e Parlamentares | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Análise e Acompanhamento Legislativo | 1 | Coordenador | DAS 101.3 |
+| Divisão de Acompanhamento Legislativo | 1 | Chefe | DAS 101.2 |
+| Serviço de Acompanhamento Parlamentar | 1 | Chefe | DAS 101.1 |
 
 ## ANEXO IV — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO GABINETE DO MINISTRO
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>GABINETE DO MINISTRO</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Gabinete do Ministro</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Cerimonial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Cerimonial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação Administrativa e de Gestão Processual</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Apoio Administrativo e Patrimonial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Gestão de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Segurança Orgânica do Gabinete</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Documentação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Publicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Revisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Participação Social e de Conselhos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria-Geral</p></td><td><p>1</p></td><td><p>Corregedor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria Internacional</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Assuntos Internacionais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Relações Internacionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Publicidade e Promoção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Mídia Digital e Audiovisual</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Ouvidoria-Geral</p></td><td><p>1</p></td><td><p>Ouvidor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Transparência e Acesso à Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Ouvidoria</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>11</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p>7</p></td><td><p></p></td><td><p>FG-3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| GABINETE DO MINISTRO | 1 | Chefe de Gabinete | DAS 101.5 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral do Gabinete do Ministro | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Cerimonial | 1 | Chefe | DAS 101.2 |
+| Serviço de Cerimonial | 1 | Chefe | DAS 101.1 |
+| Coordenação Administrativa e de Gestão Processual | 1 | Coordenador | DAS 101.3 |
+| Divisão de Apoio Administrativo e Patrimonial | 1 | Chefe | DAS 101.2 |
+| Divisão de Gestão de Contratos | 1 | Chefe | DAS 101.2 |
+| Divisão de Execução Orçamentária e Financeira | 1 | Chefe | DAS 101.2 |
+| Divisão de Segurança Orgânica do Gabinete | 1 | Chefe | DAS 101.2 |
+| Divisão de Documentação | 1 | Chefe | DAS 101.2 |
+| Serviço de Publicação | 1 | Chefe | DAS 101.1 |
+| Serviço de Revisão | 1 | Chefe | DAS 101.1 |
+| Coordenação de Participação Social e de Conselhos | 1 | Coordenador | DAS 101.3 |
+| Corregedoria-Geral | 1 | Corregedor | DAS 101.4 |
+| Assessoria Internacional | 1 | Chefe de Assessoria | DAS 101.4 |
+| Coordenação de Assuntos Internacionais | 1 | Coordenador | DAS 101.3 |
+| Divisão de Relações Internacionais | 1 | Chefe | DAS 101.2 |
+| Assessoria de Comunicação Social | 1 | Chefe de Assessoria | DAS 101.4 |
+| Serviço de Publicidade e Promoção | 1 | Chefe | DAS 101.1 |
+| Serviço de Mídia Digital e Audiovisual | 1 | Chefe | DAS 101.1 |
+| Serviço de Apoio Administrativo | 1 | Chefe | DAS 101.1 |
+| Ouvidoria-Geral | 1 | Ouvidor | DAS 101.4 |
+| Serviço de Transparência e Acesso à Informação | 1 | Chefe | DAS 101.1 |
+| Serviço de Ouvidoria | 1 | Chefe | DAS 101.1 |
+|  | 11 |  | FG-2 |
+|  | 7 |  | FG-3 |
 
 ## ANEXO V — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>NE</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Secretário-Executivo Adjunto</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Documentação e Apoio Administrativo</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Análise Técnica</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>5</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Secretaria-Executiva do Conselho Nacional de Combate à Pirataria e Delitos contra a Propriedade Intelectual</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUBSECRETARIA DE ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Gabinete</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>7</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Documental e Serviços Gerais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Documentação e Informação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo Postal</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Serviço de Biblioteca</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Divisão de Arquivo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Protocolo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Suprimento e Serviços Gerais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Preparação de Aquisição e Contratação</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Material e Patrimônio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo de Almoxarifado</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Serviço de Patrimônio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Divisão de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo de Segurança Interna</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Serviço de Transporte</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Licitações e Contratos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Núcleo de Diárias e Passagens</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Serviço de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Procedimentos Licitatórios</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Conformidade de Pesquisa de Preço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Licitações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Contratações Diretas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Contratos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Núcleo de Penalidades</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Acompanhamento de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Núcleo de Conformidade</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Serviço de Liquidação de Pagamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Divisão de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Gestão da Informação Funcional</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Cadastro e Benefícios</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Aposentadorias e Pensões</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação de Pagamento e Execução Orçamentária e Financeira de Pessoal</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Benefícios Sociais e Informações</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Setor de Reposição ao Erário e Reversão de Crédito de Folha Pessoal</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Execução Orçamentária e Financeira de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Desenvolvimento Humano-Organizacional</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Capacitação, Desenvolvimento e Educação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Promoção à Saúde</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Arquitetura e Engenharia</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Apoio Operacional e Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Serviços e Projetos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Governança, Arquitetura Corporativa e Segurança da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Infraestrutura e Serviços de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Infraestrutura de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Operações de Serviços de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Desenvolvimento de Sistemas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Serviço de Desenvolvimento de Sistemas, Dados e Soluções de Apoio à Decisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUBSECRETARIA DE PLANEJAMENTO E ORÇAMENTO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Serviço de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Contabilidade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Análise e Acompanhamento Contábeis</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Apoio à Atividade Contábil</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Orçamento da Administração Indireta e Gestão da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Orçamento da Administração Direta</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Execução da Programação Orçamentária da Administração Direta</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Divisão de Programação Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Orçamento de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Gestão das Emendas Parlamentares</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>5</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Estratégica e Inovação Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Gestão Estratégica</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Planejamento, Informação e Inovação Institucional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Planejamento e Apoio à Gestão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Custos, Planejamento e Monitoramento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p></p></td><td><p>FG-3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | NE |
+|  | 1 | Secretário-Executivo Adjunto | DAS 101.6 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | FCPE 102.4 |
+|  | 1 | Assessor | FCPE 102.4 |
+|  | 1 | Assessor | FCPE 102.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| Coordenação de Documentação e Apoio Administrativo | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Análise Técnica | 1 | Coordenador | DAS 101.3 |
+|  | 5 |  | FG-2 |
+| Secretaria-Executiva do Conselho Nacional de Combate à Pirataria e Delitos contra a Propriedade Intelectual | 1 | Secretário-Executivo | DAS 101.4 |
+| SUBSECRETARIA DE ADMINISTRAÇÃO | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Gabinete | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Apoio Administrativo | 1 | Chefe | DAS 101.2 |
+| Serviço de Apoio Administrativo | 1 | Chefe | DAS 101.1 |
+|  | 7 |  | FG-3 |
+| Coordenação-Geral de Gestão Documental e Serviços Gerais | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Documentação e Informação | 1 | Coordenador | FCPE 101.3 |
+| Núcleo Postal | 1 |  | FG-3 |
+| Serviço de Biblioteca | 1 | Chefe | FCPE 101.1 |
+| Divisão de Arquivo | 1 | Chefe | FCPE 101.2 |
+| Divisão de Protocolo | 1 | Chefe | DAS 101.2 |
+| Coordenação de Suprimento e Serviços Gerais | 1 | Coordenador | FCPE 101.3 |
+| Núcleo de Preparação de Aquisição e Contratação | 1 |  | FG-3 |
+| Divisão de Material e Patrimônio | 1 | Chefe | DAS 101.2 |
+| Núcleo de Almoxarifado | 1 |  | FG-3 |
+| Serviço de Patrimônio | 1 | Chefe | FCPE 101.1 |
+| Divisão de Serviços Gerais | 1 | Chefe | DAS 101.2 |
+| Núcleo de Segurança Interna | 1 |  | FG-3 |
+| Serviço de Transporte | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Licitações e Contratos | 1 | Coordenador-Geral | DAS 101.4 |
+| Núcleo de Diárias e Passagens | 1 |  | FG-3 |
+| Serviço de Apoio Administrativo | 1 | Chefe | DAS 101.1 |
+| Coordenação de Procedimentos Licitatórios | 1 | Coordenador | DAS 101.3 |
+| Serviço de Conformidade de Pesquisa de Preço | 1 | Chefe | DAS 101.1 |
+| Divisão de Licitações | 1 | Chefe | DAS 101.2 |
+| Serviço de Contratações Diretas | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Contratos | 1 | Coordenador | DAS 101.3 |
+| Núcleo de Penalidades | 1 |  | FG-3 |
+| Divisão de Contratos | 1 | Chefe | DAS 101.2 |
+| Serviço de Acompanhamento de Contratos | 1 | Chefe | DAS 101.1 |
+| Coordenação de Execução Orçamentária e Financeira | 1 | Coordenador | DAS 101.3 |
+| Núcleo de Conformidade | 1 |  | FG-3 |
+| Serviço de Liquidação de Pagamento | 1 | Chefe | FCPE 101.1 |
+| Divisão de Execução Orçamentária e Financeira | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Gestão da Informação Funcional | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Cadastro e Benefícios | 1 | Chefe | FCPE 101.2 |
+| Divisão de Aposentadorias e Pensões | 1 | Chefe | FCPE 101.2 |
+| Coordenação de Pagamento e Execução Orçamentária e Financeira de Pessoal | 1 | Coordenador | FCPE 101.3 |
+| Núcleo de Benefícios Sociais e Informações | 1 |  | FG-3 |
+| Setor de Reposição ao Erário e Reversão de Crédito de Folha Pessoal | 1 |  | FG-2 |
+| Serviço de Execução Orçamentária e Financeira de Pessoal | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Desenvolvimento Humano-Organizacional | 1 | Coordenador | DAS 101.3 |
+| Divisão de Capacitação, Desenvolvimento e Educação | 1 | Chefe | DAS 101.2 |
+| Divisão de Promoção à Saúde | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Arquitetura e Engenharia | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço de Apoio Operacional e Administrativo | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Serviços e Projetos | 1 | Chefe | FCPE 101.2 |
+| Serviço de Governança, Arquitetura Corporativa e Segurança da Informação | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Infraestrutura e Serviços de Tecnologia da Informação | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Infraestrutura de Tecnologia da Informação | 1 | Chefe | FCPE 101.2 |
+| Divisão de Operações de Serviços de Tecnologia da Informação | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Desenvolvimento de Sistemas | 1 | Coordenador-Geral | FCPE 101.4 |
+| Serviço de Desenvolvimento de Sistemas, Dados e Soluções de Apoio à Decisão | 1 | Chefe | FCPE 101.1 |
+| SUBSECRETARIA DE PLANEJAMENTO E ORÇAMENTO | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Serviço de Apoio Técnico | 1 | Chefe | DAS 101.1 |
+| Coordenação de Contabilidade | 1 | Coordenador | DAS 101.3 |
+| Divisão de Análise e Acompanhamento Contábeis | 1 | Chefe | DAS 101.2 |
+| Serviço de Apoio à Atividade Contábil | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Orçamento e Finanças | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão de Orçamento da Administração Indireta e Gestão da Informação | 1 | Chefe | DAS 101.2 |
+| Divisão de Orçamento da Administração Direta | 1 | Chefe | DAS 101.2 |
+| Serviço de Execução da Programação Orçamentária da Administração Direta | 1 | Chefe | FCPE 101.1 |
+| Divisão de Programação Financeira | 1 | Chefe | FCPE 101.2 |
+| Divisão de Orçamento de Pessoal | 1 | Chefe | FCPE 101.2 |
+| Divisão de Gestão das Emendas Parlamentares | 1 | Chefe | FCPE 101.2 |
+|  | 5 |  | FG-2 |
+| Coordenação-Geral de Gestão Estratégica e Inovação Institucional | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Gestão Estratégica | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Planejamento, Informação e Inovação Institucional | 1 | Chefe | FCPE 101.2 |
+| Divisão de Planejamento e Apoio à Gestão | 1 | Chefe | FCPE 101.2 |
+| Divisão de Custos, Planejamento e Monitoramento | 1 | Chefe | DAS 101.2 |
+|  | 4 |  | FG-3 |
 
 ## ANEXO VI — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA CONSULTORIA JURÍDICA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>CONSULTORIA JURÍDICA</p></td><td><p>1</p></td><td><p>Consultor Jurídico</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Consultor Jurídico Adjunto</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação Administrativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Assuntos Disciplinares</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Contencioso Judicial</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Contencioso Judicial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>5</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Estudos e Elaboração Normativa</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Elaboração Normativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Finalísticos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Assuntos Finalísticos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Licitação e Contratos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Licitação e Contratos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Licitação e Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Atos Administrativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Estudos e Pareceres</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Análise de Projetos Legislativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Análise Legislativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| CONSULTORIA JURÍDICA | 1 | Consultor Jurídico | DAS 101.5 |
+|  | 1 | Consultor Jurídico Adjunto | DAS 101.4 |
+| Coordenação Administrativa | 1 | Coordenador | DAS 101.3 |
+| Divisão de Apoio Administrativo | 1 | Chefe | DAS 101.2 |
+| Coordenação de Assuntos Disciplinares | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Contencioso Judicial | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Contencioso Judicial | 1 | Chefe | FCPE 101.2 |
+|  | 5 |  | FG-3 |
+| Coordenação-Geral de Estudos e Elaboração Normativa | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Elaboração Normativa | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Assuntos Finalísticos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão de Assuntos Finalísticos | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Licitação e Contratos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Licitação e Contratos | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Licitação e Contratos | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Atos Administrativos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Estudos e Pareceres | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Análise de Projetos Legislativos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Análise Legislativa | 1 | Coordenador | FCPE 101.3 |
 
 ## ANEXO VII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA COMISSÃO DE ANISTIA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>COMISSÃO DE ANISTIA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Processual</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Gestão, Orçamento e Planejamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Julgamento e Finalização</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Informação Processual</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Análise Processual</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Registro e Controle Processual</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Gestão e Controle</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Arquivo e Memória</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>5</p></td><td><p></p></td><td><p>FG-1</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| COMISSÃO DE ANISTIA | 1 | Diretor | DAS 101.5 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| Serviço de Informação | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Gestão Processual | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Gestão, Orçamento e Planejamento | 1 | Chefe | DAS 101.2 |
+| Coordenação de Julgamento e Finalização | 1 | Coordenador | DAS 101.3 |
+| Divisão de Informação Processual | 1 | Chefe | DAS 101.2 |
+| Serviço de Apoio Administrativo | 1 | Chefe | DAS 101.1 |
+| Coordenação de Análise Processual | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Registro e Controle Processual | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Gestão e Controle | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Arquivo e Memória | 1 | Chefe | FCPE 101.2 |
+|  | 5 |  | FG-1 |
 
 ## ANEXO VIII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA NACIONAL DE JUSTIÇA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>SECRETARIA NACIONAL DE JUSTIÇA</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Planejamento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Gestão Interna</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Administração e Logística</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>5</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE RECUPERAÇÃO DE ATIVOS E COOPERAÇÃO JURÍDICA INTERNACIONAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Adoção e Subtração Internacional de Crianças e Adolescentes</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Subtração Internacional de Crianças e Adolescentes</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Recuperação de Ativos e Cooperação Jurídica Internacional em Matéria Penal</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Recuperação de Ativos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Extradição e Transferência de Pessoas Condenadas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Tratados e Foros Internacionais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Cooperação Jurídica Internacional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Cooperação Jurídica Internacional</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Cooperação Jurídica Internacional em Matéria Civil</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Auxílio Jurídico Mútuo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Articulação Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação da Rede Nacional de Laboratórios Contra a Lavagem de Dinheiro</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Difusão, Capacitação e Eventos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Projetos Institucionais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Prevenção e Combate à Corrupção e à Lavagem de Dinheiro</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Planejamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Administração</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE MIGRAÇÕES</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Política Migratória</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Nacionalidade e Naturalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Processos Migratórios</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Estudos, Pareceres e Parcerias</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Apoio à Gestão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Comitê Nacional para os Refugiados</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>Coordenação de Assuntos de Refúgio</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE PROMOÇÃO DE POLÍTICAS DE JUSTIÇA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Classificação Indicativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Classificação Indicativa</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Enfrentamento ao Tráfico de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Gestão da Política e dos Planos Nacionais de Enfrentamento ao Tráfico de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Articulação da Rede e Gestão do CONATRAP</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Judiciários</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Políticas de Justiça</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Assuntos Estratégicos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA NACIONAL DE JUSTIÇA | 1 | Secretário | DAS 101.6 |
+| Coordenação-Geral de Planejamento | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor | FCPE 102.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| Coordenação de Gestão Interna | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Administração e Logística | 1 | Chefe | DAS 101.2 |
+|  | 5 |  | FG-3 |
+| DEPARTAMENTO DE RECUPERAÇÃO DE ATIVOS E COOPERAÇÃO JURÍDICA INTERNACIONAL | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Adoção e Subtração Internacional de Crianças e Adolescentes | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Subtração Internacional de Crianças e Adolescentes | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Recuperação de Ativos e Cooperação Jurídica Internacional em Matéria Penal | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Recuperação de Ativos | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Extradição e Transferência de Pessoas Condenadas | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Tratados e Foros Internacionais | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Cooperação Jurídica Internacional | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Cooperação Jurídica Internacional | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Cooperação Jurídica Internacional em Matéria Civil | 1 | Chefe | DAS 101.2 |
+| Divisão de Auxílio Jurídico Mútuo | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Articulação Institucional | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação da Rede Nacional de Laboratórios Contra a Lavagem de Dinheiro | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Difusão, Capacitação e Eventos | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Projetos Institucionais | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Prevenção e Combate à Corrupção e à Lavagem de Dinheiro | 1 | Coordenador | DAS 101.3 |
+| Divisão de Planejamento | 1 | Chefe | DAS 101.2 |
+| Divisão de Administração | 1 | Chefe | DAS 101.2 |
+| DEPARTAMENTO DE MIGRAÇÕES | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Política Migratória | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão de Nacionalidade e Naturalização | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Processos Migratórios | 1 | Chefe | FCPE 101.2 |
+| Divisão de Estudos, Pareceres e Parcerias | 1 | Chefe | FCPE 101.2 |
+| Serviço de Apoio à Gestão | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral do Comitê Nacional para os Refugiados | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação de Assuntos de Refúgio | 1 | Coordenador | FCPE 101.3 |
+| DEPARTAMENTO DE PROMOÇÃO DE POLÍTICAS DE JUSTIÇA | 1 | Diretor | DAS 101.5 |
+| Coordenação de Classificação Indicativa | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Classificação Indicativa | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Enfrentamento ao Tráfico de Pessoas | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Gestão da Política e dos Planos Nacionais de Enfrentamento ao Tráfico de Pessoas | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Articulação da Rede e Gestão do CONATRAP | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Assuntos Judiciários | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Políticas de Justiça | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Assuntos Estratégicos | 1 | Chefe | FCPE 101.2 |
 
 ## ANEXO IX — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA NACIONAL DO CONSUMIDOR
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>SECRETARIA NACIONAL DO CONSUMIDOR</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Orçamento, Administração e Finanças</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Apoio Administrativo e Processual</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Direitos Difusos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Seleção e Monitoramento de Projetos de Direitos Difusos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Seleção e Monitoramento de Projetos de Direitos Difusos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Articulação e Relações Institucionais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Articulação e Relações Institucionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE PROTEÇÃO E DEFESA DO CONSUMIDOR</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Estudos e Monitoramento de Mercado</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Análise e Orientação Técnica em Defesa do Consumidor</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Análise e Orientação Técnica em Defesa do Consumidor</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Monitoramento de Mercado</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Análise e Gestão da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Consultoria Técnica e Sanções Administrativas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Consumo Seguro e Saúde</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Consumo Seguro e Saúde</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Sanções Administrativas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Sanções Administrativas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Investigação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Sistema Nacional de Informações de Defesa do Consumidor</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Apoio Técnico e Suporte a Integrados</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Apoio Técnico e Suporte a Integrados</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação de Integração e Harmonização de Procedimentos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Integração e Harmonização de Procedimentos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral da Escola Nacional de Defesa do Consumidor</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Educação e Capacitação em Defesa do Consumidor</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Gestão e Disseminação do Conhecimento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Projetos e Cooperação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA NACIONAL DO CONSUMIDOR | 1 | Secretário | DAS 101.6 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Orçamento, Administração e Finanças | 1 | Coordenador | DAS 101.3 |
+| Serviço de Apoio Administrativo e Processual | 1 | Chefe | DAS 101.1 |
+| Serviço de Orçamento e Finanças | 1 | Chefe | DAS 101.1 |
+| Coordenação de Direitos Difusos | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Seleção e Monitoramento de Projetos de Direitos Difusos | 1 | Chefe | DAS 101.2 |
+| Serviço de Seleção e Monitoramento de Projetos de Direitos Difusos | 1 | Chefe | DAS 101.1 |
+| Coordenação de Articulação e Relações Institucionais | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Articulação e Relações Institucionais | 1 | Chefe | DAS 101.1 |
+| DEPARTAMENTO DE PROTEÇÃO E DEFESA DO CONSUMIDOR | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Estudos e Monitoramento de Mercado | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Análise e Orientação Técnica em Defesa do Consumidor | 1 | Coordenador | DAS 101.3 |
+| Serviço de Análise e Orientação Técnica em Defesa do Consumidor | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Monitoramento de Mercado | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Análise e Gestão da Informação | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Consultoria Técnica e Sanções Administrativas | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Consumo Seguro e Saúde | 1 | Coordenador | DAS 101.3 |
+| Serviço de Consumo Seguro e Saúde | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Sanções Administrativas | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Sanções Administrativas | 1 | Chefe | DAS 101.2 |
+| Divisão de Investigação | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral do Sistema Nacional de Informações de Defesa do Consumidor | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Apoio Técnico e Suporte a Integrados | 1 | Coordenador | DAS 101.3 |
+| Divisão de Apoio Técnico e Suporte a Integrados | 1 | Chefe | FCPE 101.2 |
+| Coordenação de Integração e Harmonização de Procedimentos | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Integração e Harmonização de Procedimentos | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral da Escola Nacional de Defesa do Consumidor | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Educação e Capacitação em Defesa do Consumidor | 1 | Chefe | DAS 101.2 |
+| Divisão de Gestão e Disseminação do Conhecimento | 1 | Chefe | DAS 101.2 |
+| Divisão de Projetos e Cooperação | 1 | Chefe | DAS 101.2 |
 
 ## ANEXO X — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>FCPE 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Administração</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE ARTICULAÇÃO E PROJETOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Prevenção e Reinserção Social</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Pesquisa e Formação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE GESTÃO DE ATIVOS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão do Fundo Nacional Antidrogas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Coordenação de Formalização e Conclusão de Parcerias</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Destinação de Ativos e Capitalização do FUNAD</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Classificação e Acompanhamento de Ativos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Destinação de Ativos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE PLANEJAMENTO E AVALIAÇÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Parcerias e Instrumentos de Repasse</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Planejamento e Avaliação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS | 1 | Secretário | DAS 101.6 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assessor Técnico | FCPE 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Administração | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| DIRETORIA DE ARTICULAÇÃO E PROJETOS | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Prevenção e Reinserção Social | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Coordenação-Geral de Pesquisa e Formação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| DIRETORIA DE GESTÃO DE ATIVOS | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Gestão do Fundo Nacional Antidrogas | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Coordenação de Formalização e Conclusão de Parcerias | 1 | Coordenador | DAS 101.3 |
+| Coordenação Orçamentária e Financeira | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Destinação de Ativos e Capitalização do FUNAD | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Classificação e Acompanhamento de Ativos | 1 | Chefe | DAS 101.2 |
+| Divisão de Destinação de Ativos | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| DIRETORIA DE PLANEJAMENTO E AVALIAÇÃO | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Gestão de Parcerias e Instrumentos de Repasse | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Planejamento e Avaliação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
 
 ## ANEXO XI — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO ARQUIVO NACIONAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ARQUIVO NACIONAL</p></td><td><p>1</p></td><td><p>Diretor-Geral</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>Coordenação de Apoio ao Conselho Nacional de Arquivos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Documentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Processamento e Preservação do Acervo</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>Coordenação de Documentos Escritos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Documentos Audiovisuais e Cartográficos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Preservação do Acervo</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Acesso e Difusão Documental</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Consultas ao Acervo</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Pesquisa, Educação e Difusão do Acervo</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Administração</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Protocolo e Arquivo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Recursos Orçamentários e Financeiros</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Recursos Logísticos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>32</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Regional no Distrito Federal</p></td><td><p>1</p></td><td><p>Coordenador Regional</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ARQUIVO NACIONAL | 1 | Diretor-Geral | DAS 101.5 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação de Apoio ao Conselho Nacional de Arquivos | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Gestão de Documentos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação-Geral de Processamento e Preservação do Acervo | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação de Documentos Escritos | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Documentos Audiovisuais e Cartográficos | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Preservação do Acervo | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Acesso e Difusão Documental | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Consultas ao Acervo | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Pesquisa, Educação e Difusão do Acervo | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Administração | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Protocolo e Arquivo | 1 | Chefe | FCPE 101.2 |
+| Coordenação de Gestão de Pessoas | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Recursos Orçamentários e Financeiros | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Recursos Logísticos | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Tecnologia da Informação | 1 | Coordenador | DAS 101.3 |
+|  | 32 |  | FG-1 |
+| Coordenação-Regional no Distrito Federal | 1 | Coordenador Regional | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
 
 ## ANEXO XII — QUADRO DE PERMUTAS ENTRE CARGOS EM COMISSÃO DO GRUPO-DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS E FUNÇÕES COMISSIONADAS DO PODER EXECUTIVO - FCPE
 
-<table><tr></tr><tr><td><p>NÚMERO DO ANEXO</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ORIGEM DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ORIGEM DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p></td></tr><tr><td><p>ANEXO VIII</p></td><td><p>Divisão de Administração e Logística do Gabinete da Secretaria Nacional de Justiça.</p></td><td><p>FCPE 101.2</p></td><td><p>DAS 101.2</p></td><td><p>Divisão de Assuntos Estratégicos da Coordenação-Geral de Assuntos Judiciários do Departamento de Promoção de Políticas de Justiça da Secretaria Nacional de Justiça.</p></td><td><p>DAS 101.2</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>ANEXO XI</p></td><td><p>Coordenação de Apoio ao Conselho Nacional de Arquivos do Arquivo Nacional.</p></td><td><p>DAS 101.3</p></td><td><p>FCPE 101.3</p></td><td><p>Coordenação de Pesquisa, Educação e Difusão do Acervo da Coordenação-Geral de Acesso e Difusão Documental do Arquivo Nacional.</p></td><td><p>FCPE 101.3</p></td><td><p>DAS 101.3</p></td></tr><tr><td></td><td><p>Coordenação de Gestão de Pessoas da Coordenação-Geral de Administração do Arquivo Nacional.</p></td><td><p>DAS 101.3</p></td><td><p>FCPE 101.3</p></td><td><p>Coordenação de Tecnologia da Informação da Coordenação-Geral de Administração do Arquivo Nacional.</p></td><td><p>FCPE 101.3</p></td><td><p>DAS 101.3</p></td></tr></table>
+| NÚMERO DO ANEXO | NOME DO CARGO | CARGO DE ORIGEM DAS/FCPE | SITUAÇÃO ATUAL | NOME DO CARGO | CARGO DE ORIGEM DAS/FCPE | SITUAÇÃO ATUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| ANEXO VIII | Divisão de Administração e Logística do Gabinete da Secretaria Nacional de Justiça. | FCPE 101.2 | DAS 101.2 | Divisão de Assuntos Estratégicos da Coordenação-Geral de Assuntos Judiciários do Departamento de Promoção de Políticas de Justiça da Secretaria Nacional de Justiça. | DAS 101.2 | FCPE 101.2 |
+| ANEXO XI | Coordenação de Apoio ao Conselho Nacional de Arquivos do Arquivo Nacional. | DAS 101.3 | FCPE 101.3 | Coordenação de Pesquisa, Educação e Difusão do Acervo da Coordenação-Geral de Acesso e Difusão Documental do Arquivo Nacional. | FCPE 101.3 | DAS 101.3 |
+|  | Coordenação de Gestão de Pessoas da Coordenação-Geral de Administração do Arquivo Nacional. | DAS 101.3 | FCPE 101.3 | Coordenação de Tecnologia da Informação da Coordenação-Geral de Administração do Arquivo Nacional. | FCPE 101.3 | DAS 101.3 |

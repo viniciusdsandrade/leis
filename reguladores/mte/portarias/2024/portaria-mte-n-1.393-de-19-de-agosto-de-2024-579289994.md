@@ -205,4 +205,9 @@ A UNIÃO, por intermédio do MINISTÉRIO DO TRABALHO E EMPREGO - MTE, situado na
 
 E, assim, por estarem de acordo, firmam o presente TERMO conforme assinaturas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SENHOR(A)</p></td>      <td rowspan="1" colspan="1"><p>SENHOR(A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MINISTRO DE ESTADO DO TRABALHO E EMPREGO</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MINISTÉRIO DO TRABALHO E EMPREGO</p></td>      <td rowspan="1" colspan="1"><p>ENTE PÚBLICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOADOR</p></td>      <td rowspan="1" colspan="1"><p>DONATÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[ASSINADO ELETRONICAMENTE]</p></td>      <td rowspan="1" colspan="1"><p>[ASSINADO ELETRONICAMENTE]</p></td>     </tr>    </tbody>   </table>
+| SENHOR(A) | SENHOR(A) |
+| --- | --- |
+| MINISTRO DE ESTADO DO TRABALHO E EMPREGO | CARGO |
+| MINISTÉRIO DO TRABALHO E EMPREGO | ENTE PÚBLICO |
+| DOADOR | DONATÁRIO |
+| [ASSINADO ELETRONICAMENTE] | [ASSINADO ELETRONICAMENTE] |

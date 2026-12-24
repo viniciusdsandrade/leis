@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 079 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>Pama Print Ltda</p> </td> <td> <p>Av. Nildo Ribeiro da Rocha, nº1631 – CEP: 87.005-160 – Maringá - PR</p> <p> </p> </td> <td> <p>11.241.040/0001-41</p> </td> <td> <p>90498506-60</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| Pama Print Ltda | Av. Nildo Ribeiro da Rocha, nº1631 – CEP: 87.005-160 – Maringá - PR | 11.241.040/0001-41 | 90498506-60 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

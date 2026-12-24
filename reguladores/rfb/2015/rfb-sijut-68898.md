@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68898/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68898/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68898"
-sha256_texto: "231e8092cdd47389e4598844f3476900333d0f17f617d308f561fc39fe015b5d"
+sha256_texto: "2d9e98a21065c5d12105af26cdc0e30c3d3d24ed55b3e03afd58618fd51613fc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 13, de 27 de outubro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002.652.110-50</p>  		</td>  		<td>  			<p>CARMO  			ADILSON WEISS DHEIN</p>  		</td>  		<td>  			<p>10521.720618/2015-59</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 002.652.110-50 | CARMO ADILSON WEISS DHEIN | 10521.720618/2015-59 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Piauí a realizar os procedimentos para alienação onerosa do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública, nos termos das Leis nos8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Item</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Logradouro</p></td><td rowspan="1" colspan="1"><p>Matrícula</p></td><td rowspan="1" colspan="1"><p>Cartório</p></td><td rowspan="1" colspan="1"><p>Descrição</p></td><td rowspan="1" colspan="1"><p>Metragem</p></td></tr><tr><td rowspan="1" colspan="1"><p>01</p></td><td rowspan="1" colspan="1"><p>PI</p></td><td rowspan="1" colspan="1"><p>Parnaíba</p></td><td rowspan="1" colspan="1"><p>Km 08, da BR-343, Bairro Catanduvas, lado direito sentido Parnaíba-Luís Correia</p></td><td rowspan="1" colspan="1"><p>36.727</p></td><td rowspan="1" colspan="1"><p>1º Ofício de Registro de Imóveis</p></td><td rowspan="1" colspan="1"><p>Terreno</p></td><td rowspan="1" colspan="1"><p>16.458,02 m²</p></td></tr></table>
+| Item | UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | PI | Parnaíba | Km 08, da BR-343, Bairro Catanduvas, lado direito sentido Parnaíba-Luís Correia | 36.727 | 1º Ofício de Registro de Imóveis | Terreno | 16.458,02 m² |
 
 **Art. 2º** Revogar a autorização de alienação do item 05, do art. 1º, da Portaria nº 11.293, de 13 de maio de 2020, considerando alteração da área e demais informações contidas no processo 04905.001897/2012-06.
 

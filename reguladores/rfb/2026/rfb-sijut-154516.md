@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154516
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154516/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154516"
-sha256_texto: "1510e621f9132891fc3d132e4f84c47a832777b3e4552fa007f96b88dd4b4049"
+sha256_texto: "5491953d2647beab09695320b69ad6d6578a4f0096a0042e24fffbda86a56345"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Coana nº 152, de 9 de novembro de 2026
@@ -37,4 +37,10 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td colspan="3">    <p>CONTRATOS</p>    </td>   </tr>   <tr>    <td>    <p>EMPRESA    DE COMÉRCIO ELETRÔNICO</p>    </td>    <td colspan="2">    <p>SVM    BRASIL IMPORTADORA, EXPORTADORA E DISTRIBUIDORA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td colspan="2">    <p>43.953.377/0001-78</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>TRANSPORTADOR(ES)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td>    <p>EMPRESA    BRASILEIRA DE CORREIOS E TELÉGRAFOS</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td>    <p>34.028.316/0001-03</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td>EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">SVM BRASIL IMPORTADORA, EXPORTADORA E DISTRIBUIDORA LTDA</td></tr>
+<tr><td>CNPJ/TIN</td><td colspan="2">43.953.377/0001-78</td></tr>
+<tr><td rowspan="2">TRANSPORTADOR(ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS</td></tr>
+<tr><td>CNPJ/TIN</td><td>34.028.316/0001-03</td></tr>
+</table>

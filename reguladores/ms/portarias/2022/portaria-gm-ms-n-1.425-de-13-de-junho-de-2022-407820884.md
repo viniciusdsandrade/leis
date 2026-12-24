@@ -43,4 +43,10 @@ ARNALDO CORREIA DE MEDEIROS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>6.666.490,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>293330</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA DA CONQUISTA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>663.842,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>7.330.332,87</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>Gestão</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>BA</td><td>290000</td><td>BAHIA</td><td>E</td><td>6.666.490,48</td></tr>
+<tr><td>BA</td><td>293330</td><td>VITÓRIA DA CONQUISTA</td><td>M</td><td>663.842,39</td></tr>
+<tr><td colspan="4">Total</td><td>7.330.332,87</td></tr>
+</table>

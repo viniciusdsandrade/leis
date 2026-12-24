@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45346/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45346/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45346"
-sha256_texto: "22bca4197b62935e5ac6a2e8882dba1e5fc898b87150c27d3f8b5412cd53d6ca"
+sha256_texto: "7fd8e6355657aa9c549c1a0113f72a8e956bc557132c8ba8f02c37398eb1bf19"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FLO nº 5, de 29 de agosto de 2013
@@ -33,4 +33,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>00.599.072/0001-05 </p>    </td>    <td>    <p>CACHAÇA VALE DO SÃO VICENTE (RECIPIENTE NÃO-RETORNÁVEL) </p>    </td>    <td>    <p>De 671 ml até 1000 ml</p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 00.599.072/0001-05 | CACHAÇA VALE DO SÃO VICENTE (RECIPIENTE NÃO-RETORNÁVEL) | De 671 ml até 1000 ml | 2208.40.00 | N |

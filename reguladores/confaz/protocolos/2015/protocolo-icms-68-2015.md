@@ -27,11 +27,19 @@ Altera o Protocolo ICMS 196/09, que dispõe sobre a substituição tributária n
 
 **Cláusula primeira** O item 33 do Anexo Único do Protocolo ICMS 196/09, de 11 de dezembro de 2009, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>“33</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no código NCM/SH 6809.90.00”</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| “33 | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no código NCM/SH 6809.90.00” |
 
 **Cláusula segunda** Ficam acrescentados os itens 88 a 92 ao Anexo Único do Protocolo ICMS 196/09, com a seguinte redação:
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>“88</p> </td> <td> <p>6901.00.00</p> </td> <td> <p>Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis ("kieselghur", tripolita, diatomita, por exemplo) ou de terras siliciosas semelhantes”</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>69.02</p> </td> <td> <p>Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>69.04</p> </td> <td> <p>Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>69.05</p> </td> <td> <p>Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para construção civil</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>6906.00.00</p> </td> <td> <p>Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica”</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| “88 | 6901.00.00 | Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis ("kieselghur", tripolita, diatomita, por exemplo) ou de terras siliciosas semelhantes” |
+| 89 | 69.02 | Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes |
+| 90 | 69.04 | Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica |
+| 91 | 69.05 | Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para construção civil |
+| 92 | 6906.00.00 | Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica” |
 
 **Cláusula terceira** Fica revogado o item 87 do Anexo Único do Protocolo ICMS 196/09.
 

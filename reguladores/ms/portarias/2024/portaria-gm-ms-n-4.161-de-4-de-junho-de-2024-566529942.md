@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310350</p></td>      <td rowspan="1" colspan="1"><p>ARAGUARI</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE NEFROLOGIA DIÁLISE DORACI</p></td>      <td rowspan="1" colspan="1"><p>3417867</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>199806</p></td>      <td rowspan="1" colspan="1"><p>15.05- ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL</p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310350 | ARAGUARI | CENTRO DE NEFROLOGIA DIÁLISE DORACI | 3417867 | MUNICIPAL | 199806 | 15.05- ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL |

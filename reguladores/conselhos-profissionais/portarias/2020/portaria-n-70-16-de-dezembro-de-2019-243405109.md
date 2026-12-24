@@ -25,13 +25,58 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>50.800,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>50.800,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>6.106,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>6.106,00</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01.005</p></td><td><p>Férias</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.1.01.02</p></td><td><p>Encargos Patronais</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.1.01.02.002</p></td><td><p>FGTS</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>106,00</p></td></tr><tr><td><p>6.3.1.1.01.03.004</p></td><td><p>Plano Odontológico</p></td><td><p>106,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>11.342,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>11.342,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>11.342,00</p></td></tr><tr><td><p>6.3.1.3.02.01.040</p></td><td><p>Serviços de Energia Elétrica</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.033</p></td><td><p>Publicações Técnicas</p></td><td><p>8.342,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>Financeiras</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02</p></td><td><p>Serviços Bancários</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>Despesas com Cobrança</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>27.221,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Contributivas</p></td><td><p>27.221,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>Tributos</p></td><td><p>221,00</p></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>Impostos e Taxas</p></td><td><p>221,00</p></td></tr><tr><td><p>6.3.1.6.01.02</p></td><td><p>Contribuições</p></td><td><p>27.000,00</p></td></tr><tr><td><p>6.3.1.6.01.02.001</p></td><td><p>Cota Parte</p></td><td><p>27.000,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.131,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.131,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>2.131,00</p></td></tr><tr><td><p>6.3.1.9.01.01.002</p></td><td><p>Indenizações, Restituições e Reposições</p></td><td><p>2.131,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 50.800,00 |
+| 6.3.1 | Despesas Correntes | 50.800,00 |
+| 6.3.1.1 | Pessoal e Encargos | 6.106,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 6.106,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 2.000,00 |
+| 6.3.1.1.01.01.005 | Férias | 2.000,00 |
+| 6.3.1.1.01.02 | Encargos Patronais | 4.000,00 |
+| 6.3.1.1.01.02.002 | FGTS | 4.000,00 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 106,00 |
+| 6.3.1.1.01.03.004 | Plano Odontológico | 106,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 11.342,00 |
+| 6.3.1.3.02 | Serviços | 11.342,00 |
+| 6.3.1.3.02.01 | Serviços | 11.342,00 |
+| 6.3.1.3.02.01.040 | Serviços de Energia Elétrica | 3.000,00 |
+| 6.3.1.3.02.01.033 | Publicações Técnicas | 8.342,00 |
+| 6.3.1.4 | Financeiras | 4.000,00 |
+| 6.3.1.4.01 | Financeiras | 4.000,00 |
+| 6.3.1.4.01.02 | Serviços Bancários | 4.000,00 |
+| 6.3.1.4.01.02.002 | Despesas com Cobrança | 4.000,00 |
+| 6.3.1.6 | Tributárias e Contributivas | 27.221,00 |
+| 6.3.1.6.01 | Tributárias e Contributivas | 27.221,00 |
+| 6.3.1.6.01.01 | Tributos | 221,00 |
+| 6.3.1.6.01.01.002 | Impostos e Taxas | 221,00 |
+| 6.3.1.6.01.02 | Contribuições | 27.000,00 |
+| 6.3.1.6.01.02.001 | Cota Parte | 27.000,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 2.131,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 2.131,00 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 2.131,00 |
+| 6.3.1.9.01.01.002 | Indenizações, Restituições e Reposições | 2.131,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>50.800,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>17.000,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>17.000,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>17.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>13.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01.001</p></td><td><p>Salários</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01.004</p></td><td><p>Gratificação de Natal - 13º Salário</p></td><td><p>7.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03.002</p></td><td><p>Programa de Aliment. Ao Trabalhador - PAT</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>33.800,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>33.800,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>33.800,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>33.800,00</p></td></tr><tr><td><p>6.3.2.1.03.01.007</p></td><td><p>Sistemas de Proc. De Dados-Softwares</p></td><td><p>33.800,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 50.800,00 |
+| 6.3.1 | Despesas Correntes | 17.000,00 |
+| 6.3.1.1 | Pessoal e Encargos | 17.000,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 17.000,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 13.000,00 |
+| 6.3.1.1.01.01.001 | Salários | 6.000,00 |
+| 6.3.1.1.01.01.004 | Gratificação de Natal - 13º Salário | 7.000,00 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 4.000,00 |
+| 6.3.1.1.01.03.002 | Programa de Aliment. Ao Trabalhador - PAT | 4.000,00 |
+| 6.3.2 | Despesas de Capital | 33.800,00 |
+| 6.3.2.1 | Investimentos | 33.800,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 33.800,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 33.800,00 |
+| 6.3.2.1.03.01.007 | Sistemas de Proc. De Dados-Softwares | 33.800,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

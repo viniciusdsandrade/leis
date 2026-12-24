@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46172/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46172/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46172"
-sha256_texto: "03a955e9e243bc4f0140b438dd750e6a78dd13b8826614188b006a3a9881d021"
+sha256_texto: "2ca5464fd151361914bd62afb72032198824e9dda71071e4419c12a59e7d5a37"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 40, de 19 de setembro de 2013
@@ -39,4 +39,11 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>46.842.894/0001-68 </p>    </td>    <td>    <p>CONTINI (COQUETEL COMPOSTO) (Recipiente Não-Retornável) </p>    </td>    <td>    <p>De 376 até 670 </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>46.842.894/0001-68 </p>    </td>    <td>    <p>CONTINI (COQUETEL COMPOSTO) (Recipiente Não-Retornável) </p>    </td>    <td>    <p>De 1000 até 671 </p>    <p> </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>46.842.894/0001-68 </p>    </td>    <td>    <p>CONTINI (COQUETEL COMPOSTO) (Recipiente Retornável) </p>    </td>    <td>    <p>De 1000 até 671 </p>    <p> </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>46.842.894/0001-68 </p>    </td>    <td>    <p>CONTINI TRUE -(COQUETEL COMPOSTO) (Recipiente Não-Retornável) </p>    </td>    <td>    <p>De 376 até 670 </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>46.842.894/0001-68 </p>    </td>    <td>    <p>CONTINI TRUE -(COQUETEL COMPOSTO) (Recipiente Retornável) </p>    </td>    <td>    <p>De 1000 até 671 </p>    <p> </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>46.842.894/0001-68 </p>    </td>    <td>    <p>CONTINI TRUE -(COQUETEL COMPOSTO) (Recipiente Não-Retornável) </p>    </td>    <td>    <p>De 1000 até 671 </p>    <p> </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>I</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 46.842.894/0001-68 | CONTINI (COQUETEL COMPOSTO) (Recipiente Não-Retornável) | De 376 até 670 | 2206.00.90 | G |
+| 46.842.894/0001-68 | CONTINI (COQUETEL COMPOSTO) (Recipiente Não-Retornável) | De 1000 até 671 | 2206.00.90 | I |
+| 46.842.894/0001-68 | CONTINI (COQUETEL COMPOSTO) (Recipiente Retornável) | De 1000 até 671 | 2206.00.90 | H |
+| 46.842.894/0001-68 | CONTINI TRUE -(COQUETEL COMPOSTO) (Recipiente Não-Retornável) | De 376 até 670 | 2206.00.90 | G |
+| 46.842.894/0001-68 | CONTINI TRUE -(COQUETEL COMPOSTO) (Recipiente Retornável) | De 1000 até 671 | 2206.00.90 | H |
+| 46.842.894/0001-68 | CONTINI TRUE -(COQUETEL COMPOSTO) (Recipiente Não-Retornável) | De 1000 até 671 | 2206.00.90 | I |

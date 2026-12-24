@@ -39,4 +39,7 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>(201.182,40)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>352340</p></td>      <td rowspan="1" colspan="1"><p>ITATIBA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>201.182,40</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR R$ |
+| --- | --- | --- | --- | --- |
+| SP | 350000 | GESTÃO ESTADUAL | ESTADUAL | (201.182,40) |
+|  | 352340 | ITATIBA | MUNICIPAL | 201.182,40 |

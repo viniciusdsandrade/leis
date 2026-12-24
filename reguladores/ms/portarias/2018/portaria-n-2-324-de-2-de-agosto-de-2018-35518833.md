@@ -53,4 +53,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSI-FICAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>PMAQ-CEO HOMOLOGAÇÃO</p></td><td><p>Adesão a RCPD</p></td><td><p>RECURSO TOTAL PARA RESTITUIÇÃO (06/2017 a 06/2018)</p></td><td></td></tr><tr><td><p>PA</p></td><td><p>150797</p></td><td><p>TERRA SANTA</p></td><td><p>CEO CENTRO DE ESPECIALIDADES ODONTOLOGICAS</p></td><td><p>7497490</p></td><td><p>municipal</p></td><td><p>I</p></td><td><p>R$ 8.250,00</p></td><td><p>-</p></td><td></td><td><p>R$ 99.000,00</p></td><td><p>Nº 1180/GM/MS, de 29/05/14</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | NOME FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSI-FICAÇÃO | INCENTIVO (R$) | PORTARIA DE HABILITAÇÃO |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL | PMAQ-CEO HOMOLOGAÇÃO | Adesão a RCPD | RECURSO TOTAL PARA RESTITUIÇÃO (06/2017 a 06/2018) |  |
+| PA | 150797 | TERRA SANTA | CEO CENTRO DE ESPECIALIDADES ODONTOLOGICAS | 7497490 | municipal | I | R$ 8.250,00 | - |  | R$ 99.000,00 | Nº 1180/GM/MS, de 29/05/14 |

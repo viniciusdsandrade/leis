@@ -31,4 +31,6 @@ DANIEL DE OLIVEIRA DUARTE FERREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Trento</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>4252.2.0212/2021</p></td>      <td rowspan="1" colspan="1"><p>Qualificação Viária no Município de Nova Trento/SC</p></td>      <td rowspan="1" colspan="1"><p>BRDE - Banco Regional de Desenvolvimento do Extremo Sul</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.083.709,38</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Nova Trento | SC | 4252.2.0212/2021 | Qualificação Viária no Município de Nova Trento/SC | BRDE - Banco Regional de Desenvolvimento do Extremo Sul | R$ 10.083.709,38 |

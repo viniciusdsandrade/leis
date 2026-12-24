@@ -27,4 +27,62 @@ ABRÃO MIGUEL ÁRABE NETO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Código NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>TEC ATUAL (%)</p></td><td><p>TEC PROPOSTA (%)</p></td></tr><tr><td><p>2806.20.00</p></td><td><p>- Ácido clorossulfúrico</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2808.00.20</p></td><td><p>Ácidos sulfonítricos</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2811.11.00</p></td><td><p>-- Fluoreto de hidrogênio (ácido fluorídrico)</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2813.10.00</p></td><td><p>- Dissulfeto de carbono</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2826.19.20</p></td><td><p>Fluoreto ácido de amônio</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2826.30.00</p></td><td><p>- Hexafluoroaluminato de sódio (criolita sintética)</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2831.10.11</p></td><td><p>Estabilizados</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2831.10.19</p></td><td><p>Outros</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2831.10.21</p></td><td><p>Estabilizados com formaldeído</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2833.29.50</p></td><td><p>Neutro de chumbo</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2839.90.40</p></td><td><p>De chumbo</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2841.50.16</p></td><td><p>Cromato de chumbo</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2841.80.10</p></td><td><p>De amônio</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2841.80.20</p></td><td><p>De chumbo</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2853.90.12</p></td><td><p>De magnésio</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2902.19.10</p></td><td><p>Limoneno</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2903.22.00</p></td><td><p>-- Tricloroetileno</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2903.23.00</p></td><td><p>--Tetracloroetileno (percloroetileno)</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2903.77.11</p></td><td><p>Triclorofluorometano</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2903.77.12</p></td><td><p>Diclorodifluorometano</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2903.91.20</p></td><td><p>o-Diclorobenzeno</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2903.91.30</p></td><td><p>p-Diclorobenzeno</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2903.99.14</p></td><td><p>Triclorobenzenos</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2903.99.31</p></td><td><p>4-Cloro-alfa,alfa,alfa-trifluortolueno</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>2904.20.70</p></td><td><p>Mononitroetano; nitrometanos</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2905.19.12</p></td><td><p>Isodecanol</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2905.22.20</p></td><td><p>Geraniol</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2906.11.00</p></td><td><p>-- Mentol</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2906.21.00</p></td><td><p>-- Álcool benzílico</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2909.30.11</p></td><td><p>Anetol</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2912.19.21</p></td><td><p>Citral</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2914.29.10</p></td><td><p>Carvona</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2915.11.00</p></td><td><p>-- Ácido fórmico</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2915.12.10</p></td><td><p>De sódio</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2915.40.20</p></td><td><p>Monocloroacetato de sódio</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2918.16.10</p></td><td><p>Gluconato de cálcio</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2918.29.40</p></td><td><p>Tetrakis(3-(3,5-di-ter-butil-4-hidroxifenil)propionato) de pentaeritritila</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2918.29.50</p></td><td><p>3-(3,5-Di-ter-butil-4-hidroxifenil)propionato de octadecila</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2920.29.50</p></td><td><p>Fosfito de tris(2,4-di-ter-butilfenila)</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2920.90.31</p></td><td><p>De propatila</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.11.11</p></td><td><p>Monometilamina</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.11.31</p></td><td><p>Trimetilamina</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.11.32</p></td><td><p>Cloridrato de trimetilamina</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.12</p></td><td><p>Trietilamina</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.15</p></td><td><p>Dietilamina e seus sais, exceto etansilato (<em>ethamsylate</em>)</p></td><td><p>14</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.21</p></td><td><p>Mono-n-propilamina e seus sais</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.24</p></td><td><p>Diisopropilamina e seus sais</p></td><td><p>14</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.31</p></td><td><p>Diisobutilamina e seus sais</p></td><td><p>14</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.41</p></td><td><p>Metildialquilaminas</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.19.49</p></td><td><p>Outras</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2921.42.21</p></td><td><p>3,4-Dicloroanilina e seus sais</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2923.90.30</p></td><td><p>Cloreto de 3-cloro-2-hidroxipropiltrimetilamônio</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2924.19.22</p></td><td><p>N,N-Dimetilformamida</p></td><td><p>14</p></td><td><p>2</p></td></tr><tr><td><p>2925.29.50</p></td><td><p>N-(3,7-Dimetil-7-hidroxioctilideno)antranilato de metila</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2929.10.10</p></td><td><p>Diisocianato de difenilmetano</p></td><td><p>14</p></td><td><p>2</p></td></tr><tr><td><p>2932.99.92</p></td><td><p>1,3,4,6,7,8-Hexaidro-4,6,6,7,8,8-hexametilciclopenta-gama-2-benzopirano</p></td><td><p>12</p></td><td><p>2</p></td></tr><tr><td><p>2935.90.93</p></td><td><p>Toluenossulfonamidas</p></td><td><p>14</p></td><td><p>2</p></td></tr></table>
+| Código NCM | DESCRIÇÃO | TEC ATUAL (%) | TEC PROPOSTA (%) |
+| --- | --- | --- | --- |
+| 2806.20.00 | - Ácido clorossulfúrico | 10 | 2 |
+| 2808.00.20 | Ácidos sulfonítricos | 10 | 2 |
+| 2811.11.00 | -- Fluoreto de hidrogênio (ácido fluorídrico) | 10 | 2 |
+| 2813.10.00 | - Dissulfeto de carbono | 10 | 2 |
+| 2826.19.20 | Fluoreto ácido de amônio | 10 | 2 |
+| 2826.30.00 | - Hexafluoroaluminato de sódio (criolita sintética) | 10 | 2 |
+| 2831.10.11 | Estabilizados | 10 | 2 |
+| 2831.10.19 | Outros | 10 | 2 |
+| 2831.10.21 | Estabilizados com formaldeído | 10 | 2 |
+| 2833.29.50 | Neutro de chumbo | 10 | 2 |
+| 2839.90.40 | De chumbo | 10 | 2 |
+| 2841.50.16 | Cromato de chumbo | 10 | 2 |
+| 2841.80.10 | De amônio | 10 | 2 |
+| 2841.80.20 | De chumbo | 10 | 2 |
+| 2853.90.12 | De magnésio | 10 | 2 |
+| 2902.19.10 | Limoneno | 10 | 2 |
+| 2903.22.00 | -- Tricloroetileno | 10 | 2 |
+| 2903.23.00 | --Tetracloroetileno (percloroetileno) | 10 | 2 |
+| 2903.77.11 | Triclorofluorometano | 10 | 2 |
+| 2903.77.12 | Diclorodifluorometano | 10 | 2 |
+| 2903.91.20 | o-Diclorobenzeno | 12 | 2 |
+| 2903.91.30 | p-Diclorobenzeno | 12 | 2 |
+| 2903.99.14 | Triclorobenzenos | 12 | 2 |
+| 2903.99.31 | 4-Cloro-alfa,alfa,alfa-trifluortolueno | 10 | 2 |
+| 2904.20.70 | Mononitroetano; nitrometanos | 12 | 2 |
+| 2905.19.12 | Isodecanol | 12 | 2 |
+| 2905.22.20 | Geraniol | 12 | 2 |
+| 2906.11.00 | -- Mentol | 12 | 2 |
+| 2906.21.00 | -- Álcool benzílico | 12 | 2 |
+| 2909.30.11 | Anetol | 12 | 2 |
+| 2912.19.21 | Citral | 12 | 2 |
+| 2914.29.10 | Carvona | 12 | 2 |
+| 2915.11.00 | -- Ácido fórmico | 12 | 2 |
+| 2915.12.10 | De sódio | 12 | 2 |
+| 2915.40.20 | Monocloroacetato de sódio | 12 | 2 |
+| 2918.16.10 | Gluconato de cálcio | 12 | 2 |
+| 2918.29.40 | Tetrakis(3-(3,5-di-ter-butil-4-hidroxifenil)propionato) de pentaeritritila | 12 | 2 |
+| 2918.29.50 | 3-(3,5-Di-ter-butil-4-hidroxifenil)propionato de octadecila | 12 | 2 |
+| 2920.29.50 | Fosfito de tris(2,4-di-ter-butilfenila) | 12 | 2 |
+| 2920.90.31 | De propatila | 12 | 2 |
+| 2921.11.11 | Monometilamina | 12 | 2 |
+| 2921.11.31 | Trimetilamina | 12 | 2 |
+| 2921.11.32 | Cloridrato de trimetilamina | 12 | 2 |
+| 2921.19.12 | Trietilamina | 12 | 2 |
+| 2921.19.15 | Dietilamina e seus sais, exceto etansilato (*ethamsylate*) | 14 | 2 |
+| 2921.19.21 | Mono-n-propilamina e seus sais | 12 | 2 |
+| 2921.19.24 | Diisopropilamina e seus sais | 14 | 2 |
+| 2921.19.31 | Diisobutilamina e seus sais | 14 | 2 |
+| 2921.19.41 | Metildialquilaminas | 12 | 2 |
+| 2921.19.49 | Outras | 12 | 2 |
+| 2921.42.21 | 3,4-Dicloroanilina e seus sais | 12 | 2 |
+| 2923.90.30 | Cloreto de 3-cloro-2-hidroxipropiltrimetilamônio | 12 | 2 |
+| 2924.19.22 | N,N-Dimetilformamida | 14 | 2 |
+| 2925.29.50 | N-(3,7-Dimetil-7-hidroxioctilideno)antranilato de metila | 12 | 2 |
+| 2929.10.10 | Diisocianato de difenilmetano | 14 | 2 |
+| 2932.99.92 | 1,3,4,6,7,8-Hexaidro-4,6,6,7,8,8-hexametilciclopenta-gama-2-benzopirano | 12 | 2 |
+| 2935.90.93 | Toluenossulfonamidas | 14 | 2 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61892/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61892/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61892"
-sha256_texto: "48c1f24281dca57a3f6c969a1901c1c36e7c291a9f73dc59ceec7a320e7a8258"
+sha256_texto: "2bc207d23398edd60e234349e2535e8ca8a4f0264ffc7d1c20852343b5de80c1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 16, de 10 de março de 2015
@@ -41,4 +41,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CPF da pessoa física excluída.
 
-<table>  	<col>  	<tr>  		<td>  			<p>264.068.705-06  			  			</p>  		</td>  	</tr>  </table>
+264.068.705-06

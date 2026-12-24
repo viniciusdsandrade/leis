@@ -29,7 +29,17 @@ CONSIDERANDO as solicitações recebidas da Secretaria da Fazenda do Estado do R
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>05.242.560/0001-76</p> </td> <td> <p>327.057.130.110</p> </td> <td> <p>Usina Vertente LTDA.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0011-99</p> </td> <td> <p>487.007.761.118</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0009-74</p> </td> <td> <p>666.000.013.112</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0030-51</p> </td> <td> <p>681.088.850.110</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0033-02</p> </td> <td> <p>322.027.590.112</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0062-39</p> </td> <td> <p>268.025.153.110</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0061-58</p> </td> <td> <p>543.042.429.119</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>149</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>05.242.560/0001-76</td><td>327.057.130.110</td><td>Usina Vertente LTDA.</td><td>1º.06.2023</td></tr>
+<tr><td>150</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>47.080.619/0011-99</td><td>487.007.761.118</td><td>Tereos Açúcar e Energia Brasil S.A.</td><td>1º.06.2023</td></tr>
+<tr><td>151</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>47.080.619/0009-74</td><td>666.000.013.112</td><td>Tereos Açúcar e Energia Brasil S.A.</td><td>1º.06.2023</td></tr>
+<tr><td>152</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>47.080.619/0030-51</td><td>681.088.850.110</td><td>Tereos Açúcar e Energia Brasil S.A.</td><td>1º.06.2023</td></tr>
+<tr><td>153</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>47.080.619/0033-02</td><td>322.027.590.112</td><td>Tereos Açúcar e Energia Brasil S.A.</td><td>1º.06.2023</td></tr>
+<tr><td>154</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>47.080.619/0062-39</td><td>268.025.153.110</td><td>Tereos Açúcar e Energia Brasil S.A.</td><td>1º.06.2023</td></tr>
+<tr><td>155</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>47.080.619/0061-58</td><td>543.042.429.119</td><td>Tereos Açúcar e Energia Brasil S.A.</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +49,11 @@ I – o item 8 ao campo referente ao Estado do Rio Grande do Sul:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>RS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>47.067.525/0212-96</p> </td> <td> <p>128/0060368</p> </td> <td> <p>LOUIS DREYFUS COMPANY BRASIL S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>8</td><td>RS</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>47.067.525/0212-96</td><td>128/0060368</td><td>LOUIS DREYFUS COMPANY BRASIL S.A.</td><td>1º.06.2023</td></tr>
+</table>
 
 ”;
 
@@ -47,7 +61,12 @@ II – os itens 157 e 158 ao campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>00.372.496/0001-24</p> </td> <td> <p>511.004.897.115</p> </td> <td> <p>CENTRAL ENERGÉTICA VALE DO SAPUCAÍ LTDA. – CEVASA</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>54.470.679/0001-01</p> </td> <td> <p>208.014.261.118</p> </td> <td> <p>USINA BATATAIS S/A AÇÚCAR E ÁLCOOL</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>157</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>00.372.496/0001-24</td><td>511.004.897.115</td><td>CENTRAL ENERGÉTICA VALE DO SAPUCAÍ LTDA. – CEVASA</td><td>1º.06.2023</td></tr>
+<tr><td>158</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>54.470.679/0001-01</td><td>208.014.261.118</td><td>USINA BATATAIS S/A AÇÚCAR E ÁLCOOL</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Opção</p></td><td><p>CÓD</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>CE</p></td><td><p>Maracanaú</p></td><td><p>230765</p></td><td><p>9411798</p></td><td><p>VIII</p></td><td><p>82.43</p></td><td><p>Municipal</p></td><td><p>R$ 3.000.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Opção | CÓD | Gestão | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Maracanaú | 230765 | 9411798 | VIII | 82.43 | Municipal | R$ 3.000.000,00 |

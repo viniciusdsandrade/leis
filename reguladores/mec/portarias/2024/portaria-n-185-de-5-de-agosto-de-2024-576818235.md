@@ -33,4 +33,6 @@ RESULTADO FINAL
 
 CURSO/DISCIPLINA: Informática - 40H
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE TÍTULOS (PESO 4)</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE DESEMPENHO DIDÁTICO (PESO 6)</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO TOTAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | CANDIDATO | PROVA DE TÍTULOS (PESO 4) | PROVA DE DESEMPENHO DIDÁTICO (PESO 6) | PONTUAÇÃO TOTAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+|  | NÃO HOUVE CANDIDATO APROVADO |  |  |  |  |

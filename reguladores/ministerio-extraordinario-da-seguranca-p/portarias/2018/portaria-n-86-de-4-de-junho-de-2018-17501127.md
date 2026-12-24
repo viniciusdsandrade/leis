@@ -33,80 +33,1305 @@ RAUL JUNGMANN
 
 ## ANEXO I — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA ASSESSOR ESPECIAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/FCPE/FG</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>Assessor Especial</p></td><td><p>DAS 102.5</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/FCPE/FG |
+| --- | --- | --- | --- |
+|  | 3 | Assessor Especial | DAS 102.5 |
 
 ## ANEXO II — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ASSESSORIA ESPECIAL DE CONTROLE INTERNO
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ASSESSORIA ESPECIAL DE CONTROLE INTERNO</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.5</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ASSESSORIA ESPECIAL DE CONTROLE INTERNO | 1 | Chefe de Assessoria | DAS 101.5 |
 
 ## ANEXO III — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ASSESSORIA ESPECIAL INTERNACIONAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ASSESSORIA ESPECIAL INTERNACIONAL</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.5</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ASSESSORIA ESPECIAL INTERNACIONAL | 1 | Chefe de Assessoria | DAS 101.5 |
 
 ## ANEXO IV — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ASSESSORIA ESPECIAL DE ARTICULAÇÃO INSTITUCIONAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>ASSESSORIA ESPECIAL DE ARTICULAÇÃO INSTITUCIONAL</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.5</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| ASSESSORIA ESPECIAL DE ARTICULAÇÃO INSTITUCIONAL | 1 | Chefe de Assessoria | DAS 101.5 |
 
 ## ANEXO V — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO GABINETE DO MINISTRO
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>GABINETE</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação-Geral do Gabinete do Ministro</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Gestão Documental</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Protocolo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Apoio Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Apoio Administrativo e Cerimonial</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Cerimonial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria de Assuntos Federativos e Parlamentares</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria de Comunicação</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| GABINETE | 1 | Chefe de Gabinete | DAS 101.5 |
+| Coordenação-Geral do Gabinete do Ministro | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Gestão Documental | 1 | Coordenador | DAS 101.3 |
+| Divisão de Protocolo | 1 | Chefe | DAS 101.2 |
+| Serviço de Apoio Documental | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Apoio Administrativo e Cerimonial | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Cerimonial | 1 | Chefe | DAS 101.2 |
+| Assessoria de Assuntos Federativos e Parlamentares | 1 | Chefe de Assessoria | DAS 101.4 |
+| Assessoria de Comunicação | 1 | Chefe de Assessoria | DAS 101.4 |
 
 ## ANEXO VI — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>NE</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Secretário-Executivo Adjunto</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUBSECRETARIA DE ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUBSECRETARIA DE PLANEJAMENTO E ORÇAMENTO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação de Contabilidade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação-Geral de Orçamento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Orçamento</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | NE |
+|  | 1 | Secretário-Executivo Adjunto | DAS 101.6 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | DAS 102.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| SUBSECRETARIA DE ADMINISTRAÇÃO | 1 | Subsecretário | DAS 101.5 |
+| SUBSECRETARIA DE PLANEJAMENTO E ORÇAMENTO | 1 | Subsecretário | DAS 101.5 |
+| Coordenação de Contabilidade | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Orçamento | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Orçamento | 1 | Coordenador | DAS 101.3 |
 
 ## ANEXO VII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA CONSULTORIA JURÍDICA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>CONSULTORIA JURÍDICA</p></td><td><p>1</p></td><td><p>Consultor Jurídico</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação de Apoio Jurídico</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| CONSULTORIA JURÍDICA | 1 | Consultor Jurídico | DAS 101.5 |
+| Coordenação de Apoio Jurídico | 1 | Coordenador | DAS 101.3 |
 
 ## ANEXO VIII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA NACIONAL DE SEGURANÇA PÚBLICA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p>SECRETARIA NACIONAL DE SEGURANÇA PÚBLICA</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Secretário Adjunto</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Apoio Técnico e Administrativo</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação-Geral de Estratégia em Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Planejamento Estratégico e Avaliação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Legislação de Políticas de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Riscos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Acompanhamento e Avaliação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Riscos e Integridade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE POLÍTICAS DE SEGURANÇA PÚBLICA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Políticas de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>Coordenação de Políticas e Projetos de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Prevenção em Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Prevenção Social de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Prevenção nas Instituições de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Modernização das Instituições de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação de Implantação e Acompanhamento de Programas de Modernização em Instituições de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Modernização das Instituições de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Licitações e Contratos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Procedimentos Licitatórios</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Contratos e Gestão de Atas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Instrumentos de Repasse</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Celebração de Instrumentos de Repasse</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Acompanhamento e Fiscalização</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Acompanhamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação de Prestação de Contas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Suporte Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação de Apurações</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Orçamento</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Finanças</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Conformidade</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Logística</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Diárias e Passagens</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Suprimentos e Patrimônio</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Apoio Logístico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Controle Logístico de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE ENSINO, PESQUISA, ANÁLISE DA INFORMAÇÃO E DESENVOLVIMENTO DE PESSOAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Coordenação-Geral de Pesquisa e Inovação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Pesquisa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Ensino</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Ensino a Distância</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Ensino Presencial</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Sistema Nacional de Informações de Segurança Pública, Prisionais e sobre Drogas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Planejamento</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Implantação e Suporte</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DA FORÇA NACIONAL DE SEGURANÇA PÚBLICA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Planejamento e Operações da Força Nacional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Planejamento e de Operações</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Administração</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Logística, Convênios e Contratos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Suporte Operacional</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Gestão Administrativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Polícia Judiciária e Perícia</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Treinamento e Capacitação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA NACIONAL DE SEGURANÇA PÚBLICA | 1 | Secretário | DAS 101.6 |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 1 | Assessor | DAS 102.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Coordenação de Apoio Técnico e Administrativo | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Estratégia em Segurança Pública | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Planejamento Estratégico e Avaliação | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Legislação de Políticas de Segurança Pública | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Gestão de Riscos | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Acompanhamento e Avaliação | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Riscos e Integridade | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| DIRETORIA DE POLÍTICAS DE SEGURANÇA PÚBLICA | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Políticas de Segurança Pública | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação de Políticas e Projetos de Segurança Pública | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Prevenção em Segurança Pública | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Prevenção Social de Segurança Pública | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Prevenção nas Instituições de Segurança Pública | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Modernização das Instituições de Segurança Pública | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação de Implantação e Acompanhamento de Programas de Modernização em Instituições de Segurança Pública | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Modernização das Instituições de Segurança Pública | 1 | Coordenador | FCPE 101.3 |
+| DIRETORIA DE ADMINISTRAÇÃO | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Licitações e Contratos | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Procedimentos Licitatórios | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Contratos e Gestão de Atas | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Instrumentos de Repasse | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Celebração de Instrumentos de Repasse | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Acompanhamento e Fiscalização | 1 | Coordenador | DAS 101.3 |
+| Divisão de Acompanhamento | 1 | Chefe | FCPE 101.2 |
+| Coordenação de Prestação de Contas | 1 | Coordenador | DAS 101.3 |
+| Divisão de Suporte Técnico | 1 | Chefe | FCPE 101.2 |
+| Coordenação de Apurações | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Orçamento e Finanças | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Orçamento | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Finanças | 1 | Coordenador | DAS 101.3 |
+| Serviço de Conformidade | 1 | Chefe | DAS 101.1 |
+| Serviço de Execução Orçamentária e Financeira | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Logística | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Diárias e Passagens | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Suprimentos e Patrimônio | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Apoio Logístico | 1 | Chefe | FCPE 101.1 |
+| Serviço de Controle Logístico de Pessoal | 1 | Chefe | FCPE 101.1 |
+| DIRETORIA DE ENSINO, PESQUISA, ANÁLISE DA INFORMAÇÃO E DESENVOLVIMENTO DE PESSOAL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Pesquisa e Inovação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Pesquisa | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Ensino | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Ensino a Distância | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Ensino Presencial | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral do Sistema Nacional de Informações de Segurança Pública, Prisionais e sobre Drogas | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Planejamento | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Implantação e Suporte | 1 | Coordenador | DAS 101.3 |
+| DIRETORIA DA FORÇA NACIONAL DE SEGURANÇA PÚBLICA | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Planejamento e Operações da Força Nacional | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Planejamento e de Operações | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Administração | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Logística, Convênios e Contratos | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Suporte Operacional | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Gestão Administrativa | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Polícia Judiciária e Perícia | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Treinamento e Capacitação | 1 | Coordenador | DAS 101.3 |
 
-<table><tr></tr><tr><td><p>DIRETORIA DE OPERAÇÕES</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Planejamento Operacional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Normatização, Doutrina e Capacitação de Operações Integradas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Operações Integradas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Sistema Integrado de Comando e Controle</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Integração de Sistemas e Interoperabilidade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>DIRETORIA DE INTELIGÊNCIA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação Administrativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Assuntos Especializados</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Inteligência</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Integração ao Subsistema de Inteligência de Segurança Pública</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Capacitação de Inteligência</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Contrainteligência</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr></table>
+| DIRETORIA DE OPERAÇÕES | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Planejamento Operacional | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Normatização, Doutrina e Capacitação de Operações Integradas | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Operações Integradas | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral do Sistema Integrado de Comando e Controle | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Integração de Sistemas e Interoperabilidade | 1 | Coordenador | DAS 101.3 |
+| DIRETORIA DE INTELIGÊNCIA | 1 | Diretor | DAS 101.5 |
+| Coordenação Administrativa | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Assuntos Especializados | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Inteligência | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação-Geral de Integração ao Subsistema de Inteligência de Segurança Pública | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Capacitação de Inteligência | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Contrainteligência | 1 | Coordenador-Geral | DAS 101.4 |
 
 ## ANEXO IX — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO DEPARTAMENTO PENITENCIÁRIO NACIONAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/</p><p>FCPE/FG</p></td></tr><tr><td><p><strong>DEPARTAMENTO PENITENCIÁRIO NACIONAL</strong></p></td><td><p>1</p></td><td><p>Diretor-Geral</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assessoria de Informações Estratégicas</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Ouvidoria Nacional dos Serviços Penais</p></td><td><p>1</p></td><td><p>Ouvidor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria-Geral do Departamento Penitenciário Nacional</p></td><td><p>1</p></td><td><p>Corregedor-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Gestão Processual</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Relações Institucionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Diretor-Executivo</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação de Orçamento, Finanças, Planejamento e Controle</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Contabilidade e Controle</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Diárias e Passagens</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Estudos de Gestão de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Apoio à Gestão e Desligamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Pagamento e Execução Financeira e Orçamentária de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Logística</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Contratos e Licitações</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Processo Licitatório</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Patrimônio e Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Gestão de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>6</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE POLÍTICAS PENITENCIÁRIAS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação de Gabinete</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Projetos, Gerenciamento e Assessoria</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Políticas para Mulheres e Promoção das Diversidades</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação da Escola Nacional de Serviços Penais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Instrumentos de Repasse</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Análise e Acompanhamento de Instrumentos de Repasse</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Formalização e Acompanhamento de Instrumentos de Repasse</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Análise e Acompanhamento de Prestação de Contas e Tomada de Contas Especial</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Prestação de Contas e Tomada de Contas Especial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Modernização</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação do Sistema Nacional de Informação Penitenciária e Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Aparelhamento e Tecnologia</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Engenharia e Arquitetura</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Promoção da Cidadania</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Saúde</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Assistência Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Educação, Cultura e Esporte</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Trabalho e Renda</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Alternativas Penais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação do Sistema Nacional de Alternativas Penais</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação de Promoção da Política de Alternativas Penais e Atenção ao Egresso</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/<br>FCPE/FG |
+| --- | --- | --- | --- |
+| **DEPARTAMENTO PENITENCIÁRIO NACIONAL** | 1 | Diretor-Geral | DAS 101.6 |
+| Assessoria de Informações Estratégicas | 1 | Chefe de Assessoria | DAS 101.4 |
+| Ouvidoria Nacional dos Serviços Penais | 1 | Ouvidor | DAS 101.4 |
+|  | 2 |  | FG-3 |
+| Corregedoria-Geral do Departamento Penitenciário Nacional | 1 | Corregedor-Geral | DAS 101.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| Divisão de Gestão Processual | 1 | Chefe | DAS 101.2 |
+| Serviço de Relações Institucionais | 1 | Chefe | DAS 101.1 |
+| Serviço de Comunicação Social | 1 | Chefe | DAS 101.1 |
+|  | 4 |  | FG-3 |
+| DIRETORIA-EXECUTIVA | 1 | Diretor-Executivo | DAS 101.5 |
+| Coordenação de Orçamento, Finanças, Planejamento e Controle | 1 | Coordenador | DAS 101.3 |
+| Divisão de Execução Orçamentária e Financeira | 1 | Chefe | DAS 101.2 |
+| Divisão de Contabilidade e Controle | 1 | Chefe | DAS 101.2 |
+| Divisão de Diárias e Passagens | 1 | Chefe | DAS 101.2 |
+| Coordenação de Gestão de Pessoas | 1 | Coordenador | DAS 101.3 |
+| Divisão de Estudos de Gestão de Pessoal | 1 | Chefe | DAS 101.2 |
+| Serviço de Apoio à Gestão e Desligamento | 1 | Chefe | DAS 101.1 |
+| Divisão de Pagamento e Execução Financeira e Orçamentária de Pessoas | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Logística | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Contratos e Licitações | 1 | Coordenador | DAS 101.3 |
+| Divisão de Processo Licitatório | 1 | Chefe | DAS 101.2 |
+| Divisão de Patrimônio e Serviços Gerais | 1 | Chefe | DAS 101.2 |
+| Serviço de Gestão de Contratos | 1 | Chefe | FCPE 101.1 |
+|  | 6 |  | FG-3 |
+| DIRETORIA DE POLÍTICAS PENITENCIÁRIAS | 1 | Diretor | DAS 101.5 |
+| Coordenação de Gabinete | 1 | Coordenador | DAS 101.3 |
+| Divisão de Projetos, Gerenciamento e Assessoria | 1 | Chefe | DAS 101.2 |
+| Coordenação de Políticas para Mulheres e Promoção das Diversidades | 1 | Coordenador | DAS 101.3 |
+| Coordenação da Escola Nacional de Serviços Penais | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Gestão de Instrumentos de Repasse | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Análise e Acompanhamento de Instrumentos de Repasse | 1 | Coordenador | DAS 101.3 |
+| Divisão de Formalização e Acompanhamento de Instrumentos de Repasse | 1 | Chefe | DAS 101.2 |
+| Coordenação de Análise e Acompanhamento de Prestação de Contas e Tomada de Contas Especial | 1 | Coordenador | DAS 101.3 |
+| Divisão de Prestação de Contas e Tomada de Contas Especial | 1 | Chefe | DAS 101.2 |
+|  | 1 |  | FG-3 |
+| Coordenação-Geral de Modernização | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação do Sistema Nacional de Informação Penitenciária e Tecnologia da Informação | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Aparelhamento e Tecnologia | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Engenharia e Arquitetura | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Promoção da Cidadania | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Saúde | 1 | Coordenador | DAS 101.3 |
+| Divisão de Assistência Social | 1 | Chefe | DAS 101.2 |
+| Coordenação de Educação, Cultura e Esporte | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Trabalho e Renda | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Alternativas Penais | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação do Sistema Nacional de Alternativas Penais | 1 | Coordenador | DAS 101.3 |
+| Coordenação de Promoção da Política de Alternativas Penais e Atenção ao Egresso | 1 | Coordenador | DAS 101.3 |
 
-<table><tr></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DO SISTEMA PENITENCIÁRIO FEDERAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Classificação, Movimentação e Segurança Penitenciária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Classificação e Movimentação Penitenciária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Inteligência Penitenciária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Inteligência e Contrainteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assistências nas Penitenciárias</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Assistência Penitenciária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Diretoria do Presídio Federal de Campo Grande/MS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Segurança e Disciplina de Campo Grande/MS</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Reabilitação de Campo Grande/MS</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Saúde de Campo Grande/MS</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço Administrativo de Campo Grande/MS</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Diretoria do Presídio Federal de Catanduvas/PR</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Segurança e Disciplina de Catanduvas/PR</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Reabilitação de Catanduvas/PR</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Saúde de Catanduvas/PR</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço Administrativo de Catanduvas/PR</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Diretoria do Presídio Federal de Mossoró/RN</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Segurança e Disciplina de Mossoró/RN</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Reabilitação de Mossoró/RN</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Saúde de Mossoró/RN</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço Administrativo de Mossoró/RN</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Diretoria do Presídio Federal de Porto Velho/RO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Segurança e Disciplina de Porto Velho/RO</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Reabilitação de Porto Velho/RO</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Saúde de Porto Velho/RO</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço Administrativo de Porto Velho/RO</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr></table>
+|  | 1 |  | FG-3 |
+| --- | --- | --- | --- |
+| DIRETORIA DO SISTEMA PENITENCIÁRIO FEDERAL | 1 | Diretor | DAS 101.5 |
+|  | 2 |  | FG-3 |
+| Coordenação-Geral de Classificação, Movimentação e Segurança Penitenciária | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Classificação e Movimentação Penitenciária | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Inteligência Penitenciária | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Inteligência e Contrainteligência | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Assistências nas Penitenciárias | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Assistência Penitenciária | 1 | Chefe | DAS 101.2 |
+| Diretoria do Presídio Federal de Campo Grande/MS | 1 | Diretor | FCPE 101.4 |
+| Divisão de Segurança e Disciplina de Campo Grande/MS | 1 | Chefe | FCPE 101.2 |
+| Divisão de Reabilitação de Campo Grande/MS | 1 | Chefe | FCPE 101.2 |
+| Serviço de Saúde de Campo Grande/MS | 1 | Chefe | FCPE 101.1 |
+| Serviço Administrativo de Campo Grande/MS | 1 | Chefe | FCPE 101.1 |
+| Diretoria do Presídio Federal de Catanduvas/PR | 1 | Diretor | FCPE 101.4 |
+| Divisão de Segurança e Disciplina de Catanduvas/PR | 1 | Chefe | FCPE 101.2 |
+| Divisão de Reabilitação de Catanduvas/PR | 1 | Chefe | FCPE 101.2 |
+| Serviço de Saúde de Catanduvas/PR | 1 | Chefe | FCPE 101.1 |
+| Serviço Administrativo de Catanduvas/PR | 1 | Chefe | FCPE 101.1 |
+| Diretoria do Presídio Federal de Mossoró/RN | 1 | Diretor | FCPE 101.4 |
+| Divisão de Segurança e Disciplina de Mossoró/RN | 1 | Chefe | FCPE 101.2 |
+| Divisão de Reabilitação de Mossoró/RN | 1 | Chefe | FCPE 101.2 |
+| Serviço de Saúde de Mossoró/RN | 1 | Chefe | FCPE 101.1 |
+| Serviço Administrativo de Mossoró/RN | 1 | Chefe | FCPE 101.1 |
+| Diretoria do Presídio Federal de Porto Velho/RO | 1 | Diretor | FCPE 101.4 |
+| Divisão de Segurança e Disciplina de Porto Velho/RO | 1 | Chefe | FCPE 101.2 |
+| Divisão de Reabilitação de Porto Velho/RO | 1 | Chefe | FCPE 101.2 |
+| Serviço de Saúde de Porto Velho/RO | 1 | Chefe | FCPE 101.1 |
+| Serviço Administrativo de Porto Velho/RO | 1 | Chefe | FCPE 101.1 |
 
 ## ANEXO X — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO DEPARTAMENTO DE POLÍCIA FEDERAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/ FCPE/FG</p></td></tr><tr><td><p><strong>DEPARTAMENTO DE POLÍCIA FEDERAL</strong></p></td><td><p>1</p></td><td><p>Diretor-Geral</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Análise Administrativa</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Assuntos Parlamentares</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Gestão Estratégica</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Setor de Acompanhamento de Processos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Governança e Assessoramento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Diretor-Executivo</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Serviço de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação do Comando de Operações Táticas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Estratégias Táticas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Operações Táticas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Polícia Marítima Ostensiva e Operações Aquáticas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Aviação Operacional</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Manutenção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Operações Aéreas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Operações Aéreas Remotas e Imageamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Proteção à Pessoa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Proteção ao Depoente Especial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Segurança de Dignitários</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Polícia de Imigração</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Setor de Análise de Dados de Inteligência Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Registro Migratório</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Controle de Imigração e Segurança de Fronteiras</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Segurança Aeroportuária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Segurança Portuária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Alertas e Restrições</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Passaportes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Controle de Serviços e Produtos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Setor de Apoio Administrativo</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Controle de Produtos Químicos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo de Controle Operacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Cadastro e Licença</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Estudos, Legislação e Pareceres</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Controle e Fiscalização de Segurança Privada</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/ FCPE/FG |
+| --- | --- | --- | --- |
+| **DEPARTAMENTO DE POLÍCIA FEDERAL** | 1 | Diretor-Geral | DAS 101.6 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Análise Administrativa | 1 | Chefe | DAS 101.2 |
+| Divisão de Assuntos Parlamentares | 1 | Chefe | DAS 101.2 |
+| Coordenação de Gestão Estratégica | 1 | Coordenador | DAS 101.3 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Setor de Acompanhamento de Processos | 1 | Chefe | FG-2 |
+| Divisão de Comunicação Social | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Governança e Assessoramento | 1 | Coordenador-Geral | DAS 101.4 |
+| DIRETORIA-EXECUTIVA | 1 | Diretor-Executivo | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Serviço de Apoio Administrativo | 1 | Chefe | DAS 101.1 |
+| Coordenação do Comando de Operações Táticas | 1 | Coordenador | DAS 101.3 |
+| Serviço de Estratégias Táticas | 1 | Chefe | DAS 101.1 |
+| Serviço de Operações Táticas | 1 | Chefe | DAS 101.1 |
+| Serviço de Polícia Marítima Ostensiva e Operações Aquáticas | 1 | Chefe | DAS 101.1 |
+| Coordenação de Aviação Operacional | 1 | Coordenador | DAS 101.3 |
+| Serviço de Manutenção | 1 | Chefe | DAS 101.1 |
+| Serviço de Operações Aéreas | 1 | Chefe | DAS 101.1 |
+| Serviço de Operações Aéreas Remotas e Imageamento | 1 | Chefe | DAS 101.1 |
+| Coordenação de Proteção à Pessoa | 1 | Coordenador | DAS 101.3 |
+| Serviço de Proteção ao Depoente Especial | 1 | Chefe | DAS 101.1 |
+| Divisão de Segurança de Dignitários | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Polícia de Imigração | 1 | Coordenador-Geral | DAS 101.4 |
+| Setor de Análise de Dados de Inteligência Policial | 1 | Chefe | FG-2 |
+| Divisão de Registro Migratório | 1 | Chefe | DAS 101.2 |
+| Divisão de Controle de Imigração e Segurança de Fronteiras | 1 | Chefe | DAS 101.2 |
+| Serviço de Segurança Aeroportuária | 1 | Chefe | DAS 101.1 |
+| Serviço de Segurança Portuária | 1 | Chefe | DAS 101.1 |
+| Divisão de Alertas e Restrições | 1 | Chefe | DAS 101.2 |
+| Divisão de Passaportes | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Controle de Serviços e Produtos | 1 | Coordenador-Geral | DAS 101.4 |
+| Setor de Apoio Administrativo | 1 |  | FG-2 |
+| Divisão de Controle de Produtos Químicos | 1 | Chefe | DAS 101.2 |
+| Núcleo de Controle Operacional | 1 | Chefe | FG-3 |
+| Núcleo de Cadastro e Licença | 1 | Chefe | FG-3 |
+| Divisão de Estudos, Legislação e Pareceres | 1 | Chefe | DAS 101.2 |
+| Divisão de Controle e Fiscalização de Segurança Privada | 1 | Chefe | DAS 101.2 |
 
-<table><tr></tr><tr><td><p>Divisão de Processos Autorizativos de Segurança Privada</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão Nacional de Controle de Armas de Fogo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo de Controle de Instrutores de Tiro, Armeiros e Psicólogos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gerenciamento de Sistemas e Emissão de Documentos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Cooperação Internacional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Setor de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Apoio às Missões no Exterior</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Cooperação Policial Internacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Cooperação Jurídica Internacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo de Ações de Caráter Humanitário</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Relações Internacionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Instituto Nacional de Identificação</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Identificação, de Informações Criminais e de Estrangeiros</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Informações Criminais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Identificação de Impressões Digitais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Identificação Papiloscopista e Representação Facial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Documentos de Segurança</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Preparação e Expedição de Documentos Funcionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE INVESTIGAÇÃO E COMBATE AO CRIME ORGANIZADO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Serviço de Projetos Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Inquéritos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Polícia de Repressão a Drogas e Facções Criminosas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Análise de Dados de Inteligência Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Operações de Repressão a Drogas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Setor de Repressão aos Desvios de Produtos Químicos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Canil Central</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Repressão à Crimes Violentos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Repressão a Crimes Contra o Patrimônio e ao Tráfico de Armas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Polícia Fazendária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Análise de Dados de Inteligência Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Repressão a Crimes Cibernéticos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Repressão a Crimes Fazendários</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Repressão a Crimes Previdenciários</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Repressão a Crimes Contra o Meio Ambiente e Patrimônio Histórico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Defesa Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Direitos Humanos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Repressão ao Trabalho Forçado</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Assuntos Sociais e Políticos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Repressão a Crimes Cometidos Contra as Comunidades Indígenas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Repressão à Corrupção e Lavagem de Dinheiro</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Análise de Base de Dados</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Repressão à Corrupção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação de Repressão à Lavagem de Dinheiro</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Repressão a Crimes Financeiros</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CORREGEDORIA-GERAL DE POLÍCIA FEDERAL</p></td><td><p>1</p></td><td><p>Corregedor-Geral</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Setor de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Assuntos Internos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Investigação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Disciplina</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço Disciplinar</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Acompanhamento de Procedimentos Disciplinares</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Polícia Judiciária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Estudos, Legislação e Pareceres</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Correições Judiciárias e Inspeções</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE INTELIGÊNCIA POLICIAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Serviço de Análise Estratégica</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão Antiterrorismo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Doutrina e Capacitação em Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Inteligência</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Contrainteligência Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Operações de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Inteligência Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA TÉCNICO-CIENTÍFICA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Serviço de Logística</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Pesquisa, Padrões e Dados Criminalísticos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Instituto Nacional de Criminalística</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Perícias</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Perícias em Informática</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Perícias Contábeis e Econômicas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Perícias Documentoscópicas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Perícias em Audiovisual e Eletrônicos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Perícias de Engenharia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Perícias de Laboratório</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr></table>
+| Divisão de Processos Autorizativos de Segurança Privada | 1 | Chefe | DAS 101.2 |
+| --- | --- | --- | --- |
+| Divisão Nacional de Controle de Armas de Fogo | 1 | Chefe | DAS 101.2 |
+| Núcleo de Controle de Instrutores de Tiro, Armeiros e Psicólogos | 1 | Chefe | FG-3 |
+| Núcleo de Gerenciamento de Sistemas e Emissão de Documentos | 1 | Chefe | FG-3 |
+| Coordenação-Geral de Cooperação Internacional | 1 | Coordenador-Geral | DAS 101.4 |
+| Setor de Apoio Administrativo | 1 | Chefe | FG-2 |
+| Setor de Apoio às Missões no Exterior | 1 | Chefe | FG-2 |
+| Divisão de Cooperação Policial Internacional | 1 | Chefe | DAS 101.2 |
+| Divisão de Cooperação Jurídica Internacional | 1 | Chefe | DAS 101.2 |
+| Núcleo de Ações de Caráter Humanitário | 1 | Chefe | FG-3 |
+| Divisão de Relações Internacionais | 1 | Chefe | DAS 101.2 |
+| Instituto Nacional de Identificação | 1 | Diretor | DAS 101.4 |
+| Divisão de Identificação, de Informações Criminais e de Estrangeiros | 1 | Chefe | DAS 101.2 |
+| Serviço de Informações Criminais | 1 | Chefe | DAS 101.1 |
+| Serviço de Identificação de Impressões Digitais | 1 | Chefe | DAS 101.1 |
+| Serviço de Identificação Papiloscopista e Representação Facial | 1 | Chefe | DAS 101.1 |
+| Divisão de Documentos de Segurança | 1 | Chefe | DAS 101.2 |
+| Serviço de Preparação e Expedição de Documentos Funcionais | 1 | Chefe | DAS 101.1 |
+| DIRETORIA DE INVESTIGAÇÃO E COMBATE AO CRIME ORGANIZADO | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+| Serviço de Projetos Especiais | 1 | Chefe | DAS 101.1 |
+| Serviço de Inquéritos | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Polícia de Repressão a Drogas e Facções Criminosas | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço de Análise de Dados de Inteligência Policial | 1 | Chefe | DAS 101.1 |
+| Divisão de Operações de Repressão a Drogas | 1 | Chefe | DAS 101.2 |
+| Setor de Repressão aos Desvios de Produtos Químicos | 1 | Chefe | FG-2 |
+| Serviço de Canil Central | 1 | Chefe | DAS 101.1 |
+| Coordenação de Repressão à Crimes Violentos | 1 | Coordenador | DAS 101.3 |
+| Divisão de Repressão a Crimes Contra o Patrimônio e ao Tráfico de Armas | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Polícia Fazendária | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço de Análise de Dados de Inteligência Policial | 1 | Chefe | DAS 101.1 |
+| Serviço de Repressão a Crimes Cibernéticos | 1 | Chefe | DAS 101.1 |
+| Divisão de Repressão a Crimes Fazendários | 1 | Chefe | DAS 101.2 |
+| Divisão de Repressão a Crimes Previdenciários | 1 | Chefe | DAS 101.2 |
+| Divisão de Repressão a Crimes Contra o Meio Ambiente e Patrimônio Histórico | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Defesa Institucional | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Direitos Humanos | 1 | Chefe | DAS 101.2 |
+| Serviço de Repressão ao Trabalho Forçado | 1 | Chefe | DAS 101.1 |
+| Divisão de Assuntos Sociais e Políticos | 1 | Chefe | DAS 101.2 |
+| Serviço de Repressão a Crimes Cometidos Contra as Comunidades Indígenas | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Repressão à Corrupção e Lavagem de Dinheiro | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço de Análise de Base de Dados | 1 | Chefe | DAS 101.1 |
+| Divisão de Repressão à Corrupção | 1 | Chefe | DAS 101.2 |
+| Coordenação de Repressão à Lavagem de Dinheiro | 1 | Coordenador | DAS 101.3 |
+| Serviço de Repressão a Crimes Financeiros | 1 | Chefe | DAS 101.1 |
+| CORREGEDORIA-GERAL DE POLÍCIA FEDERAL | 1 | Corregedor-Geral | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+| Setor de Apoio Administrativo | 1 | Chefe | FG-2 |
+| Coordenação de Assuntos Internos | 1 | Coordenador | DAS 101.3 |
+| Serviço de Investigação | 1 | Chefe | DAS 101.1 |
+| Coordenação de Disciplina | 1 | Coordenador | DAS 101.3 |
+| Serviço Disciplinar | 1 | Chefe | DAS 101.1 |
+| Serviço de Acompanhamento de Procedimentos Disciplinares | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Polícia Judiciária | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço de Estudos, Legislação e Pareceres | 1 | Chefe | DAS 101.1 |
+| Divisão de Correições Judiciárias e Inspeções | 1 | Chefe | DAS 101.2 |
+| DIRETORIA DE INTELIGÊNCIA POLICIAL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+| Serviço de Análise Estratégica | 1 | Chefe | DAS 101.1 |
+| Divisão Antiterrorismo | 1 | Chefe | DAS 101.2 |
+| Divisão de Doutrina e Capacitação em Inteligência | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Inteligência | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Contrainteligência Policial | 1 | Chefe | DAS 101.2 |
+| Serviço de Operações de Inteligência | 1 | Chefe | DAS 101.1 |
+| Divisão de Inteligência Policial | 1 | Chefe | DAS 101.2 |
+| DIRETORIA TÉCNICO-CIENTÍFICA | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+| Serviço de Logística | 1 | Chefe | DAS 101.1 |
+| Divisão de Pesquisa, Padrões e Dados Criminalísticos | 1 | Chefe | DAS 101.2 |
+| Instituto Nacional de Criminalística | 1 | Diretor | DAS 101.4 |
+| Divisão de Perícias | 1 | Chefe | DAS 101.2 |
+| Serviço de Perícias em Informática | 1 | Chefe | DAS 101.1 |
+| Serviço de Perícias Contábeis e Econômicas | 1 | Chefe | DAS 101.1 |
+| Serviço de Perícias Documentoscópicas | 1 | Chefe | DAS 101.1 |
+| Serviço de Perícias em Audiovisual e Eletrônicos | 1 | Chefe | DAS 101.1 |
+| Serviço de Perícias de Engenharia | 1 | Chefe | DAS 101.1 |
+| Serviço de Perícias de Laboratório | 1 | Chefe | DAS 101.1 |
 
-<table><tr></tr><tr><td><p>DIRETORIA DE GESTÃO DE PESSOAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Recursos Humanos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Mobilização de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Saúde</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Estudos, Legislação e Pareceres</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Administração de Recursos Humanos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Setor de Avaliação e Promoção</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Aposentadorias e Pensões</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Cadastro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Movimentação e Designação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Pagamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Assistência e Benefícios</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Recrutamento e Seleção</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Planejamento e Execução de Concursos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Academia Nacional de Polícia</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Setor de Comunicação Social</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Administração</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Núcleo de Compras e Suporte ao Demandante</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Setor de Manutenção de Instalações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Recursos Humanos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Transportes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor Permanente de Licitações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Gestão de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação da Escola Superior de Polícia</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Setor de Cooperação Institucional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Biblioteca e Museu</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Pós-Graduação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Pesquisa e Publicações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Ensino</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Planejamento e Avaliação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Setor de Formação Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Capacitação e Ensino à Distância</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Desenvolvimento Humano</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Ensino Operacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Psicologia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Execução de Cursos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Educação Física</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Armamento e Tiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE ADMINISTRAÇÃO E LOGÍSTICA POLICIAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Orçamento, Finanças e Contabilidade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Serviço de Controle de Receitas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Programação Orçamentária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Programação Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Despesa de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Contabilidade</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Coordenação de Administração</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Setor de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Arquivo Central</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Relações Administrativas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Setor de Almoxarifado</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Patrimônio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Setor de Transportes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Administração de Instalações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Licitações e Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Contratos e Convênios</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Compras</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Setor de Controle de Diárias e Passagens</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Setor de Análise Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Execução Orçamentária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Núcleo de Execução de Despesa de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Serviço de Execução Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Planejamento e Modernização</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão de Organização e Métodos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Padronização e Normatização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Avaliação e Aperfeiçoamento Organizacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Planejamento e Controle da Logística Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Planejamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Controle da Logística Policial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Engenharia e Arquitetura</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Fiscalização de Obras</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE TECNOLOGIA DA INFORMAÇÃO E INOVAÇÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Setor de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Divisão de Informática</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Desenvolvimento de Sistemas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Suporte Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Telecomunicações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| DIRETORIA DE GESTÃO DE PESSOAL | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação de Recursos Humanos | 1 | Coordenador | DAS 101.3 |
+| Serviço de Mobilização de Pessoal | 1 | Chefe | DAS 101.1 |
+| Serviço de Saúde | 1 | Chefe | DAS 101.1 |
+| Divisão de Estudos, Legislação e Pareceres | 1 | Chefe | DAS 101.2 |
+| Divisão de Administração de Recursos Humanos | 1 | Chefe | DAS 101.2 |
+| Setor de Avaliação e Promoção | 1 | Chefe | FG-2 |
+| Serviço de Aposentadorias e Pensões | 1 | Chefe | DAS 101.1 |
+| Serviço de Cadastro | 1 | Chefe | DAS 101.1 |
+| Serviço de Movimentação e Designação | 1 | Chefe | DAS 101.1 |
+| Divisão de Pagamento | 1 | Chefe | DAS 101.2 |
+| Serviço de Assistência e Benefícios | 1 | Chefe | DAS 101.1 |
+| Coordenação de Recrutamento e Seleção | 1 | Coordenador | DAS 101.3 |
+| Divisão de Planejamento e Execução de Concursos | 1 | Chefe | DAS 101.2 |
+| Academia Nacional de Polícia | 1 | Diretor | DAS 101.4 |
+| Setor de Comunicação Social | 1 |  | FG-2 |
+| Divisão de Administração | 1 | Chefe | DAS 101.2 |
+| Núcleo de Compras e Suporte ao Demandante | 1 | Chefe | FG-3 |
+| Setor de Manutenção de Instalações | 1 | Chefe | FG-2 |
+| Setor de Recursos Humanos | 1 | Chefe | FG-2 |
+| Setor de Material | 1 | Chefe | FG-2 |
+| Setor de Transportes | 1 | Chefe | FG-2 |
+| Setor de Tecnologia da Informação | 1 | Chefe | FG-2 |
+| Setor Permanente de Licitações | 1 | Chefe | FG-2 |
+| Setor de Gestão de Contratos | 1 | Chefe | FG-2 |
+| Serviço de Execução Orçamentária e Financeira | 1 | Chefe | DAS 101.1 |
+| Coordenação da Escola Superior de Polícia | 1 | Coordenador | DAS 101.3 |
+| Setor de Cooperação Institucional | 1 | Chefe | FG-2 |
+| Setor de Biblioteca e Museu | 1 | Chefe | FG-2 |
+| Serviço de Pós-Graduação | 1 | Chefe | DAS 101.1 |
+| Serviço de Pesquisa e Publicações | 1 | Chefe | DAS 101.1 |
+| Coordenação de Ensino | 1 | Coordenador | DAS 101.3 |
+| Serviço de Planejamento e Avaliação | 1 | Chefe | DAS 101.1 |
+| Setor de Formação Policial | 1 | Chefe | FG-2 |
+| Serviço de Capacitação e Ensino à Distância | 1 | Chefe | DAS 101.1 |
+| Divisão de Desenvolvimento Humano | 1 | Chefe | DAS 101.2 |
+| Serviço de Ensino Operacional | 1 | Chefe | DAS 101.1 |
+| Serviço de Psicologia | 1 | Chefe | DAS 101.1 |
+| Serviço de Execução de Cursos | 1 | Chefe | DAS 101.1 |
+| Serviço de Educação Física | 1 | Chefe | DAS 101.1 |
+| Serviço de Armamento e Tiro | 1 | Chefe | DAS 101.1 |
+| DIRETORIA DE ADMINISTRAÇÃO E LOGÍSTICA POLICIAL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação de Orçamento, Finanças e Contabilidade | 1 | Coordenador | DAS 101.3 |
+| Serviço de Controle de Receitas | 1 | Chefe | DAS 101.1 |
+| Serviço de Programação Orçamentária | 1 | Chefe | DAS 101.1 |
+| Serviço de Programação Financeira | 1 | Chefe | DAS 101.1 |
+| Serviço de Despesa de Pessoal | 1 | Chefe | DAS 101.1 |
+| Serviço de Contabilidade | 1 | Chefe | DAS 101.1 |
+| Coordenação de Administração | 1 | Coordenador | DAS 101.3 |
+| Setor de Apoio Administrativo | 1 | Chefe | FG-2 |
+| Setor de Arquivo Central | 1 | Chefe | FG-2 |
+| Setor de Relações Administrativas | 1 | Chefe | FG-2 |
+| Divisão de Material | 1 | Chefe | DAS 101.2 |
+| Setor de Almoxarifado | 1 | Chefe | FG-2 |
+| Setor de Patrimônio | 1 | Chefe | FG-2 |
+| Divisão de Serviços Gerais | 1 | Chefe | DAS 101.2 |
+| Setor de Transportes | 1 | Chefe | FG-2 |
+| Setor de Administração de Instalações | 1 | Chefe | FG-2 |
+| Divisão de Licitações e Contratos | 1 | Chefe | DAS 101.2 |
+| Serviço de Contratos e Convênios | 1 | Chefe | DAS 101.1 |
+| Serviço de Compras | 1 | Chefe | DAS 101.1 |
+| Divisão de Execução Orçamentária e Financeira | 1 | Chefe | DAS 101.2 |
+| Setor de Controle de Diárias e Passagens | 1 | Chefe | FG-2 |
+| Setor de Análise Documental | 1 | Chefe | FG-2 |
+| Serviço de Execução Orçamentária | 1 | Chefe | DAS 101.1 |
+| Núcleo de Execução de Despesa de Pessoal | 1 | Chefe | FG-3 |
+| Serviço de Execução Financeira | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Planejamento e Modernização | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão de Organização e Métodos | 1 | Chefe | DAS 101.2 |
+| Serviço de Padronização e Normatização | 1 | Chefe | DAS 101.1 |
+| Serviço de Avaliação e Aperfeiçoamento Organizacional | 1 | Chefe | DAS 101.1 |
+| Divisão de Planejamento e Controle da Logística Policial | 1 | Chefe | DAS 101.2 |
+| Serviço de Planejamento | 1 | Chefe | DAS 101.1 |
+| Serviço de Controle da Logística Policial | 1 | Chefe | DAS 101.1 |
+| Divisão de Engenharia e Arquitetura | 1 | Chefe | DAS 101.2 |
+| Serviço de Fiscalização de Obras | 1 | Chefe | DAS 101.1 |
+| DIRETORIA DE TECNOLOGIA DA INFORMAÇÃO E INOVAÇÃO | 1 | Diretor | DAS 101.5 |
+| Setor de Apoio Administrativo | 1 | Chefe | FG-2 |
+| Divisão de Informática | 1 | Chefe | DAS 101.2 |
+| Serviço de Desenvolvimento de Sistemas | 1 | Chefe | DAS 101.1 |
+| Serviço de Suporte Técnico | 1 | Chefe | DAS 101.1 |
+| Divisão de Telecomunicações | 1 | Chefe | DAS 101.2 |
 
-<table><tr></tr><tr><td><p>Serviço Técnico e Operacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional de Polícia Federal no Rio de Janeiro</p></td><td><p>1</p></td><td><p>Superintendente Regional</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Delegacia Regional</p></td><td><p>1</p></td><td><p>Delegado Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Delegacia Regional</p></td><td><p>1</p></td><td><p>Delegado Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Corregedor Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>24</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p>35</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional de Polícia Federal em São Paulo</p></td><td><p>1</p></td><td><p>Superintendente Regional</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Delegacia Regional</p></td><td><p>1</p></td><td><p>Delegado Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Delegacia Regional</p></td><td><p>1</p></td><td><p>Delegado Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Corregedor Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>34</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p>52</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional de Polícia Federal</p></td><td><p>25</p></td><td><p>Superintendente Regional</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Delegacia Regional</p></td><td><p>50</p></td><td><p>Delegado Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>25</p></td><td><p>Corregedor Regional</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>143</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p>472</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Serviço Técnico e Operacional | 1 | Chefe | DAS 101.1 |
+| --- | --- | --- | --- |
+| Superintendência Regional de Polícia Federal no Rio de Janeiro | 1 | Superintendente Regional | DAS 101.4 |
+| Delegacia Regional | 1 | Delegado Regional | DAS 101.1 |
+| Delegacia Regional | 1 | Delegado Regional | DAS 101.1 |
+| Corregedoria Regional | 1 | Corregedor Regional | DAS 101.1 |
+|  | 24 |  | FG-2 |
+|  | 35 |  | FG-3 |
+| Superintendência Regional de Polícia Federal em São Paulo | 1 | Superintendente Regional | DAS 101.4 |
+| Delegacia Regional | 1 | Delegado Regional | DAS 101.1 |
+| Delegacia Regional | 1 | Delegado Regional | DAS 101.1 |
+| Corregedoria Regional | 1 | Corregedor Regional | DAS 101.1 |
+|  | 34 |  | FG-2 |
+|  | 52 |  | FG-3 |
+| Superintendência Regional de Polícia Federal | 25 | Superintendente Regional | DAS 101.3 |
+| Delegacia Regional | 50 | Delegado Regional | DAS 101.1 |
+| Corregedoria Regional | 25 | Corregedor Regional | DAS 101.1 |
+|  | 143 |  | FG-2 |
+|  | 472 |  | FG-3 |
 
 ## ANEXO XI — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO DEPARTAMENTO DE POLÍCIA RODOVIÁRIA FEDERAL
 
-<table><tr></tr><tr><td><p><strong>DEPARTAMENTO DE POLÍCIA RODOVIÁRIA FEDERAL</strong></p></td><td><p>1</p></td><td><p>Diretor-Geral</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Diretor-Executivo</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Divisão de Apoio Executivo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Apoio Técnico</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Governança, Integridade, Gestão de Riscos e Controle Interno</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Comunicação Social</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Operações</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Núcleo de Apoio Administrativo</p></td><td><p>1</p></td><td><p></p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Prevenção de Acidentes e Educação para o Trânsito</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Fiscalização de Trânsito e Transporte</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Seção de Normas e Fiscalização de Trânsito e Transporte</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Gestão e Processamento de Infrações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Processamento de Infrações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Coordenação de Planejamento e Controle Operacional</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo do Centro de Comando e Controle Nacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Planejamento Operacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Seção de Ciência de Dados Operacionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Coordenação de Operações Especializadas e de Fronteira</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Seção de Policiamento Especializado</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Seção de Motociclismo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Operações Aéreas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Segurança Operacional e Procedimentos Administrativos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Inteligência</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Gestão de Inteligência e Combate ao Crime Organizado</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Seção de Operações de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Contrainteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria-Geral</p></td><td><p>1</p></td><td><p>Corregedor-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Corregedoria</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Análise Processual</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Fiscalização e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Operações Correcionais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Gestão Correicional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo Cartorial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Administração e Logística</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão de Análise Processual e Normatização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Planejamento e Controle Orçamentário</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Seção de Execução Orçamentária</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Gerenciamento e Execução Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Gestão da Receita</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Execução Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Controle Logístico e Mobilização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Almoxarifado</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gerenciamento Logístico e Apoio Operacional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Contratações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Planejamento Logístico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Gestão da Frota Veicular</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Planejamento e Prospecção da Demanda</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Infraestrutura Predial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Administração Predial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Núcleo de Gestão e Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Orçamentária e Financeira de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Recursos Humanos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr></table>
+| **DEPARTAMENTO DE POLÍCIA RODOVIÁRIA FEDERAL** | 1 | Diretor-Geral | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente | FCPE 102.2 |
+| DIRETORIA-EXECUTIVA | 1 | Diretor-Executivo | DAS 101.5 |
+| Divisão de Apoio Executivo | 1 | Chefe | FCPE 101.2 |
+| Gabinete | 1 | Chefe de Gabinete | FCPE 101.4 |
+| Coordenação de Apoio Técnico | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Governança, Integridade, Gestão de Riscos e Controle Interno | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Comunicação Social | 1 | Coordenador | FCPE 101.3 |
+| Coordenação-Geral de Operações | 1 | Coordenador-Geral | FCPE 101.4 |
+| Núcleo de Apoio Administrativo | 1 |  | FG-3 |
+| Seção de Prevenção de Acidentes e Educação para o Trânsito | 1 | Chefe | FG-1 |
+| Divisão de Fiscalização de Trânsito e Transporte | 1 | Chefe | FCPE 101.2 |
+| Seção de Normas e Fiscalização de Trânsito e Transporte | 1 | Chefe | FG-1 |
+| Divisão de Gestão e Processamento de Infrações | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Processamento de Infrações | 1 | Chefe | FG-3 |
+| Coordenação de Planejamento e Controle Operacional | 1 | Coordenador | FCPE 101.3 |
+| Núcleo do Centro de Comando e Controle Nacional | 1 | Chefe | FG-3 |
+| Divisão de Planejamento Operacional | 1 | Chefe | FCPE 101.2 |
+| Seção de Ciência de Dados Operacionais | 1 | Chefe | FG-1 |
+| Coordenação de Operações Especializadas e de Fronteira | 1 | Coordenador | FCPE 101.3 |
+| Seção de Policiamento Especializado | 1 | Chefe | FG-1 |
+| Seção de Motociclismo | 1 | Chefe | FG-1 |
+| Divisão de Operações Aéreas | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Segurança Operacional e Procedimentos Administrativos | 1 | Chefe | FG-3 |
+| Coordenação-Geral de Inteligência | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Gestão de Inteligência e Combate ao Crime Organizado | 1 | Coordenador | FCPE 101.3 |
+| Seção de Operações de Inteligência | 1 | Chefe | FG-1 |
+| Divisão de Contrainteligência | 1 | Chefe | FCPE 101.2 |
+| Corregedoria-Geral | 1 | Corregedor-Geral | FCPE 101.4 |
+| Divisão de Corregedoria | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Análise Processual | 1 | Chefe | FG-3 |
+| Divisão de Fiscalização e Assuntos Internos | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Operações Correcionais | 1 | Chefe | FG-3 |
+| Divisão de Gestão Correicional | 1 | Chefe | FCPE 101.2 |
+| Núcleo Cartorial | 1 | Chefe | FG-3 |
+| Coordenação-Geral de Administração e Logística | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão de Análise Processual e Normatização | 1 | Chefe | FCPE 101.2 |
+| Divisão de Planejamento e Controle Orçamentário | 1 | Chefe | FCPE 101.2 |
+| Seção de Execução Orçamentária | 1 | Chefe | FG-1 |
+| Divisão de Gerenciamento e Execução Financeira | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Gestão da Receita | 1 | Chefe | FG-3 |
+| Seção de Execução Financeira | 1 | Chefe | FG-1 |
+| Divisão de Controle Logístico e Mobilização | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Almoxarifado | 1 | Chefe | FG-3 |
+| Núcleo de Gerenciamento Logístico e Apoio Operacional | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio | 1 | Chefe | FG-3 |
+| Divisão de Contratações | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Contratos | 1 | Chefe | FG-3 |
+| Divisão de Planejamento Logístico | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Gestão da Frota Veicular | 1 | Chefe | FG-3 |
+| Núcleo de Planejamento e Prospecção da Demanda | 1 | Chefe | FG-3 |
+| Divisão de Gestão Documental | 1 | Chefe | FCPE 101.2 |
+| Divisão de Infraestrutura Predial | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Administração Predial | 1 | Chefe | FG-3 |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | FCPE 101.4 |
+| Núcleo de Gestão e Apoio Administrativo | 1 | Chefe | FG-3 |
+| Seção Orçamentária e Financeira de Pessoal | 1 | Chefe | FG-1 |
+| Divisão de Recursos Humanos | 1 | Chefe | FCPE 101.2 |
 
-<table><tr></tr><tr><td><p>Seção de Aposentadorias e Pensões</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Cadastro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Cadastro e Lotação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Pagamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Contencioso Judicial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Saúde e Assistência Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Processos e Execução de Concursos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação da Academia Nacional da Polícia Rodoviária Federal</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Execução Administrativa</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Educação Corporativa</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Formação e Qualificação Profissional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Seção de Apoio à Gestão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Divisão de Infraestrutura e Serviços de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Telecomunicações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Divisão de Administração de Sistemas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Inovação e Tecnologias Estruturantes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Acre</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Administrativo e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Corregedoria e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Alagoas</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Amapá</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Administrativo e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Corregedoria e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Amazonas</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Administrativo e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Corregedoria e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal na Bahia</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr></table>
+| Seção de Aposentadorias e Pensões | 1 | Chefe | FG-1 |
+| --- | --- | --- | --- |
+| Divisão de Cadastro | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Cadastro e Lotação | 1 | Chefe | FG-3 |
+| Divisão de Pagamento | 1 | Chefe | FCPE 101.2 |
+| Divisão de Contencioso Judicial | 1 | Chefe | FCPE 101.2 |
+| Divisão de Saúde e Assistência Social | 1 | Chefe | FCPE 101.2 |
+| Divisão de Processos e Execução de Concursos | 1 | Chefe | FCPE 101.2 |
+| Coordenação da Academia Nacional da Polícia Rodoviária Federal | 1 | Coordenador | FCPE 101.3 |
+| Núcleo de Execução Administrativa | 1 | Chefe | FG-3 |
+| Divisão de Apoio Administrativo | 1 | Chefe | FCPE 101.2 |
+| Divisão de Educação Corporativa | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Formação e Qualificação Profissional | 1 | Chefe | FG-3 |
+| Coordenação-Geral de Tecnologia da Informação e Comunicação | 1 | Coordenador-Geral | DAS 101.4 |
+| Seção de Apoio à Gestão | 1 | Chefe | FG-1 |
+| Divisão de Infraestrutura e Serviços de Tecnologia da Informação | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Telecomunicações | 1 | Chefe | FG-3 |
+| Divisão de Administração de Sistemas | 1 | Chefe | FCPE 101.2 |
+| Divisão de Inovação e Tecnologias Estruturantes | 1 | Chefe | FCPE 101.2 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Acre | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Operações | 1 | Chefe | FG-3 |
+| Núcleo Administrativo e Financeiro | 1 | Chefe | FG-3 |
+| Núcleo de Corregedoria e Assuntos Internos | 1 | Chefe | FG-3 |
+| Núcleo de Gestão de Pessoas | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Alagoas | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Amapá | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Operações | 1 | Chefe | FG-3 |
+| Núcleo Administrativo e Financeiro | 1 | Chefe | FG-3 |
+| Núcleo de Corregedoria e Assuntos Internos | 1 | Chefe | FG-3 |
+| Núcleo de Gestão de Pessoas | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Amazonas | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Operações | 1 | Chefe | FG-3 |
+| Núcleo Administrativo e Financeiro | 1 | Chefe | FG-3 |
+| Núcleo de Corregedoria e Assuntos Internos | 1 | Chefe | FG-3 |
+| Núcleo de Gestão de Pessoas | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal na Bahia | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
 
-<table><tr></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>9ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>10ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Ceará</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Distrito Federal</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Administrativo e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Corregedoria e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Espírito Santo</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr></table>
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 9ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 10ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Ceará | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Distrito Federal | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Operações | 1 | Chefe | FG-3 |
+| Núcleo Administrativo e Financeiro | 1 | Chefe | FG-3 |
+| Núcleo de Corregedoria e Assuntos Internos | 1 | Chefe | FG-3 |
+| Núcleo de Gestão de Pessoas | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Espírito Santo | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
 
-<table><tr></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Goiás</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Maranhão</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr></table>
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Goiás | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Maranhão | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
 
-<table><tr></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Minas Gerais</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>9ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>10ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>11ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>12ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>13ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>14ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>15ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Mato Grosso</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr></table>
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Minas Gerais | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 9ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 10ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 11ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 12ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 13ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 14ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 15ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Mato Grosso | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
 
-<table><tr></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Mato Grosso do Sul</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>9ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Pará</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr></table>
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Mato Grosso do Sul | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 9ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Pará | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal na Paraíba</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Pernambuco</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| --- | --- | --- | --- |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal na Paraíba | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Pernambuco | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
 
-<table><tr></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Piauí</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Paraná</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Rio de Janeiro</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr></table>
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| --- | --- | --- | --- |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Piauí | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Paraná | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Rio de Janeiro | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
 
-<table><tr></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Rio Grande do Norte</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Rondônia</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr></table>
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| --- | --- | --- | --- |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Rio Grande do Norte | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Rondônia | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
 
-<table><tr></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Roraima</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Administrativo e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Corregedoria e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Rio Grande do Sul</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia: Eldorado do Sul</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>9ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>10ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>11ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>12ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>13ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Santa Catarina</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr></table>
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Roraima | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Operações | 1 | Chefe | FG-3 |
+| Núcleo Administrativo e Financeiro | 1 | Chefe | FG-3 |
+| Núcleo de Corregedoria e Assuntos Internos | 1 | Chefe | FG-3 |
+| Núcleo de Gestão de Pessoas | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Rio Grande do Sul | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia: Eldorado do Sul | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 9ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 10ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 11ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 12ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 13ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Santa Catarina | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
 
-<table><tr></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em Sergipe</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal em São Paulo</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Operações Especiais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Normas de Trânsito e Transporte e Gestão de Multas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Regional de Prevenção de Acidentes</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção Administrativa e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Tecnologia da Informação e Comunicação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Patrimônio e Material</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Serviços Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão Documental</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corregedoria Regional</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Seção de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Núcleo de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Legislação e Capacitação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr></table>
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em Sergipe | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal em São Paulo | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Apoio Técnico | 1 | Chefe | FG-3 |
+| Núcleo de Comunicação Social | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| Seção de Operações | 1 | Chefe | FG-1 |
+| Núcleo de Operações Especiais | 1 | Chefe | FG-3 |
+| Núcleo de Normas de Trânsito e Transporte e Gestão de Multas | 1 | Chefe | FG-3 |
+| Núcleo Regional de Prevenção de Acidentes | 1 | Chefe | FG-3 |
+| Seção Administrativa e Financeira | 1 | Chefe | FG-1 |
+| Núcleo de Tecnologia da Informação e Comunicação | 1 | Chefe | FG-3 |
+| Núcleo de Orçamento e Finanças | 1 | Chefe | FG-3 |
+| Núcleo de Patrimônio e Material | 1 | Chefe | FG-3 |
+| Núcleo de Serviços Gerais | 1 | Chefe | FG-3 |
+| Núcleo de Gestão Documental | 1 | Chefe | FG-3 |
+| Corregedoria Regional | 1 | Chefe | FG-1 |
+| Núcleo de Assuntos Internos | 1 | Chefe | FG-3 |
+| Seção de Gestão de Pessoas | 1 | Chefe | FG-1 |
+| Núcleo de Administração de Pessoal | 1 | Chefe | FG-3 |
+| Núcleo de Legislação e Capacitação de Pessoal | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 2ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 3ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 4ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 5ª Delegacia | 1 | Chefe | FG-2 |
 
-<table><tr></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>9ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência Regional da Polícia Rodoviária Federal no Tocantins</p></td><td><p>1</p></td><td><p>Superintendente</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Núcleo de Operações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo Administrativo e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Corregedoria e Assuntos Internos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p>Núcleo de Inteligência</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1ª Delegacia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Núcleo de Policiamento e Fiscalização</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-3</p></td></tr></table>
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| --- | --- | --- | --- |
+| 6ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 7ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 8ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| 9ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
+| Superintendência Regional da Polícia Rodoviária Federal no Tocantins | 1 | Superintendente | FCPE 101.3 |
+| Núcleo de Operações | 1 | Chefe | FG-3 |
+| Núcleo Administrativo e Financeiro | 1 | Chefe | FG-3 |
+| Núcleo de Corregedoria e Assuntos Internos | 1 | Chefe | FG-3 |
+| Núcleo de Gestão de Pessoas | 1 | Chefe | FG-3 |
+| Núcleo de Inteligência | 1 | Chefe | FG-3 |
+| 1ª Delegacia | 1 | Chefe | FG-2 |
+| Núcleo de Policiamento e Fiscalização | 1 | Chefe | FG-3 |
 
 ## ANEXO XII — QUADRO DE PERMUTAS ENTRE DAS E FCPE REALIZADAS NO ÂMBITO DO MINISTÉRIO EXTRAORDINÁRIO DA SEGURANÇA PÚBLICA
 
-<table><tr></tr><tr><td><p>NÚMERO DO ANEXO</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ORIGEM DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ORIGEM DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p></td></tr><tr><td><p>ANEXO VIII</p></td><td><p>Assistente Técnico do Gabinete da Secretaria Nacional de Segurança Pública.</p></td><td><p>FCPE 102.1</p></td><td><p>DAS 102.1</p></td><td><p>Assistente Técnico da Coordenação-Geral de Gestão de Riscos do Gabinete da Secretaria Nacional de Segurança Pública.</p></td><td><p>DAS 102.1</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>Assistente Técnico do Gabinete da Secretaria Nacional de Segurança Pública.</p></td><td><p>FCPE 102.1</p></td><td><p>DAS 102.1</p></td><td><p>Assistente Técnico da Coordenação-Geral de Políticas de Segurança Pública da Diretoria de Políticas de Segurança Pública da Secretaria Nacional de Segurança Pública.</p></td><td><p>DAS 102.1</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>Assistente Técnico da Diretoria de Administração da Secretaria Nacional de Segurança Pública.</p></td><td><p>FCPE 102.1</p></td><td><p>DAS 102.1</p></td><td><p>Assistente Técnico da Coordenação de Ensino Presencial da Coordenação-Geral de Ensino da Diretoria de Ensino, Pesquisa, Análise da Informação e Desenvolvimento de Pessoal da Secretaria Nacional de Segurança Pública.</p></td><td><p>DAS 102.1</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>ANEXO XI</p></td><td><p>Coordenação-Geral de Inteligência da Diretoria Executiva do Departamento de Polícia Rodoviária Federal</p></td><td><p>DAS 101.4</p></td><td><p>FCPE 101.4</p></td><td><p>Coordenação-Geral de Tecnologia da Informação e Comunicação da Diretoria Executiva do Departamento de Polícia Rodoviária Federal</p></td><td><p>FCPE 101.4</p></td><td><p>DAS 101.4</p></td></tr></table>
+| NÚMERO DO ANEXO | NOME DO CARGO | CARGO DE ORIGEM DAS/FCPE | SITUAÇÃO ATUAL | NOME DO CARGO | CARGO DE ORIGEM DAS/FCPE | SITUAÇÃO ATUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| ANEXO VIII | Assistente Técnico do Gabinete da Secretaria Nacional de Segurança Pública. | FCPE 102.1 | DAS 102.1 | Assistente Técnico da Coordenação-Geral de Gestão de Riscos do Gabinete da Secretaria Nacional de Segurança Pública. | DAS 102.1 | FCPE 102.1 |
+|  | Assistente Técnico do Gabinete da Secretaria Nacional de Segurança Pública. | FCPE 102.1 | DAS 102.1 | Assistente Técnico da Coordenação-Geral de Políticas de Segurança Pública da Diretoria de Políticas de Segurança Pública da Secretaria Nacional de Segurança Pública. | DAS 102.1 | FCPE 102.1 |
+|  | Assistente Técnico da Diretoria de Administração da Secretaria Nacional de Segurança Pública. | FCPE 102.1 | DAS 102.1 | Assistente Técnico da Coordenação de Ensino Presencial da Coordenação-Geral de Ensino da Diretoria de Ensino, Pesquisa, Análise da Informação e Desenvolvimento de Pessoal da Secretaria Nacional de Segurança Pública. | DAS 102.1 | FCPE 102.1 |
+| ANEXO XI | Coordenação-Geral de Inteligência da Diretoria Executiva do Departamento de Polícia Rodoviária Federal | DAS 101.4 | FCPE 101.4 | Coordenação-Geral de Tecnologia da Informação e Comunicação da Diretoria Executiva do Departamento de Polícia Rodoviária Federal | FCPE 101.4 | DAS 101.4 |

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 99, de 30 de outubro de 2018, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Aparelho para estação rádio-base de telefonia celular com funções de conversão e amplificação do sinal de Rádio Frequência (Unidade de Rádio Remota - RRU)</p></td><td><p>RRU5903</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Aparelho para estação rádio-base de telefonia celular com funções de conversão e amplificação do sinal de Rádio Frequência (Unidade de Rádio Remota - RRU) | RRU5903 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

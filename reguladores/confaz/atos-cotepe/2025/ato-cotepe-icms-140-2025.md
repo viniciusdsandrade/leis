@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: Bahia</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>BA</p> </td> <td> <p>00.350.763/0049-07</p> </td> <td> <p>232.589.263</p> </td> <td> <p>J&amp;F S.A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: Bahia</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>32</td><td>BA</td><td>00.350.763/0049-07</td><td>232.589.263</td><td>J&amp;F S.A</td></tr>
+</table>
 
 ”.
 

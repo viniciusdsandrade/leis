@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73373/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73373/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73373"
-sha256_texto: "0c069e3c7dcbc4f46f28e268dbe22bc1fe414731673e5126291dfaccccb3c7b4"
+sha256_texto: "816fec43da6611d23094468fae2edd3b8bde40f506b6961d0de2b4d3d8369e37"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 50, de 28 de abril de 2016
@@ -35,4 +35,12 @@ Relação de Registros Especiais de Bebidas, cancelados no ADE 50 de 28 de abril
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>RE  			10106/</p>  		</td>  		<td>  			<p>TIPO  			DE REGISTRO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p> NOME  			DA EMPRESA</p>  		</td>  		<td>  			<p>Nº  			DO ADE REVOGADO</p>  		</td>  		<td>  			<p>DATA  			DO ADE REVOGADO</p>  		</td>  		<td>  			<p>Nº  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>222</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>89.220.941/0001-44</p>  		</td>  		<td>  			<p>Indústria  			Vinícola Agostini Ltda.</p>  		</td>  		<td>  			<p>205</p>  		</td>  		<td>  			<p>03/10/2011</p>  		</td>  		<td>  			<p>13016.000590/2010-23</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>250</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>10.312.319/0001-06</p>  		</td>  		<td>  			<p>Vinícola  			Almaúnica Ltda.</p>  		</td>  		<td>  			<p>251  			e 212</p>  		</td>  		<td>  			<p>16/11/2011  			e 25/11/2014</p>  		</td>  		<td>  			<p>13016.000375/2010-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>253</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>91.319.392/0002-92</p>  		</td>  		<td>  			<p>Vinícola  			Perini Ltda.</p>  		</td>  		<td>  			<p>254  			e 67</p>  		</td>  		<td>  			<p>16/11/2011  			e 19/05/2015</p>  		</td>  		<td>  			<p>11020.003503/2010-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>295</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>03.794.429/0001-96</p>  		</td>  		<td>  			<p>Vinhos  			Larentis Ltda.</p>  		</td>  		<td>  			<p>72  			e 84</p>  		</td>  		<td>  			<p>27/04/2012  			e 15/06/2015</p>  		</td>  		<td>  			<p>13016.000602/2010-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>344</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>89.831.788/0001-91</p>  		</td>  		<td>  			<p>Vinícola  			Geisse Ltda.</p>  		</td>  		<td>  			<p>158  			e 66</p>  		</td>  		<td>  			<p>18/07/2012  			e 19/05/2015</p>  		</td>  		<td>  			<p>13016.000585/2010-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>473</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>02.825.037/0001-84</p>  		</td>  		<td>  			<p>Vinhos  			Megiolaro Ltda.</p>  		</td>  		<td>  			<p>166</p>  		</td>  		<td>  			<p>07/08/2013</p>  		</td>  		<td>  			<p>13016.000576/2010-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>497</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>14.092.603/0001-75</p>  		</td>  		<td>  			<p>Dorival  			Mattei</p>  		</td>  		<td>  			<p>48</p>  		</td>  		<td>  			<p>28/04/2014</p>  		</td>  		<td>  			<p>13016.720326/2013-52</p>  		</td>  	</tr>  </table>
+| RE 10106/ | TIPO DE REGISTRO | CNPJ | NOME DA EMPRESA | Nº DO ADE REVOGADO | DATA DO ADE REVOGADO | Nº DO PROCESSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 222 | Engarrafador | 89.220.941/0001-44 | Indústria Vinícola Agostini Ltda. | 205 | 03/10/2011 | 13016.000590/2010-23 |
+| 250 | Engarrafador | 10.312.319/0001-06 | Vinícola Almaúnica Ltda. | 251 e 212 | 16/11/2011 e 25/11/2014 | 13016.000375/2010-22 |
+| 253 | Engarrafador | 91.319.392/0002-92 | Vinícola Perini Ltda. | 254 e 67 | 16/11/2011 e 19/05/2015 | 11020.003503/2010-03 |
+| 295 | Engarrafador | 03.794.429/0001-96 | Vinhos Larentis Ltda. | 72 e 84 | 27/04/2012 e 15/06/2015 | 13016.000602/2010-10 |
+| 344 | Engarrafador | 89.831.788/0001-91 | Vinícola Geisse Ltda. | 158 e 66 | 18/07/2012 e 19/05/2015 | 13016.000585/2010-11 |
+| 473 | Engarrafador | 02.825.037/0001-84 | Vinhos Megiolaro Ltda. | 166 | 07/08/2013 | 13016.000576/2010-20 |
+| 497 | Engarrafador | 14.092.603/0001-75 | Dorival Mattei | 48 | 28/04/2014 | 13016.720326/2013-52 |

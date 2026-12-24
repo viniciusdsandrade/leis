@@ -39,9 +39,13 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Henrique de Rezende Guimaraes, ortopedista e traumatologista, CRM 72355 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 20 SP 35
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Renato Rodrigues Pereira, ortopedista e traumatologista, CRM 115947 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Ricardo Henrique de Rezende Guimaraes, ortopedista e traumatologista, CRM 72355 - SP.
+
+Nº do SNT: 1 12 20 SP 36
+
+I - responsável técnico: Renato Rodrigues Pereira, ortopedista e traumatologista, CRM 115947 - SP.
 
 **Art. 2º** A autorização concedida por meio desta Portaria - às equipes de saúde especializadas - terá validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

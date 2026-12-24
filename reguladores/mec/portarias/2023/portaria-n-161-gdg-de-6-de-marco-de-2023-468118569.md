@@ -23,22 +23,45 @@ Homologar o Resultado do Processo Seletivo Simplificado destinado à Contrataç�
 
 ÁREA DE ESTUDO/DISCIPLINA: Arquitetuta - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0061</p></td>      <td rowspan="1" colspan="1"><p>Michela Sagrillo Pegoretti Fadini</p></td>      <td rowspan="1" colspan="1"><p>92,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0044</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Seidel Fiorotti</p></td>      <td rowspan="1" colspan="1"><p>89,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0020</p></td>      <td rowspan="1" colspan="1"><p>Rovena Dantas Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>84,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0006</p></td>      <td rowspan="1" colspan="1"><p>Kamila Drago Bona</p></td>      <td rowspan="1" colspan="1"><p>82,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Schmitd Villaschi</p></td>      <td rowspan="1" colspan="1"><p>81,90</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0061 | Michela Sagrillo Pegoretti Fadini | 92,50 | 1º |
+| 0044 | Marcelo Seidel Fiorotti | 89,60 | 2º |
+| 0020 | Rovena Dantas Rodrigues | 84,60 | 3º |
+| 0006 | Kamila Drago Bona | 82,20 | 4º |
+| 0001 | Fernanda Schmitd Villaschi | 81,90 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Eletrotécnica - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0053</p></td>      <td rowspan="1" colspan="1"><p>Harrison Neves Marciano</p></td>      <td rowspan="1" colspan="1"><p>78,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0005</p></td>      <td rowspan="1" colspan="1"><p>José Denti Filho</p></td>      <td rowspan="1" colspan="1"><p>77,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0043</p></td>      <td rowspan="1" colspan="1"><p>Matheus Vieira Lessa Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>71,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0052</p></td>      <td rowspan="1" colspan="1"><p>Marcello Dório Queiroz</p></td>      <td rowspan="1" colspan="1"><p>62,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063</p></td>      <td rowspan="1" colspan="1"><p>Jonatas de Lira Rocha</p></td>      <td rowspan="1" colspan="1"><p>49,60</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0053 | Harrison Neves Marciano | 78,40 | 1º |
+| 0005 | José Denti Filho | 77,60 | 2º |
+| 0043 | Matheus Vieira Lessa Ribeiro | 71,20 | 3º |
+| 0052 | Marcello Dório Queiroz | 62,80 | 4º |
+| 0063 | Jonatas de Lira Rocha | 49,60 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Informática - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0068</p></td>      <td rowspan="1" colspan="1"><p>Hudson Ramos</p></td>      <td rowspan="1" colspan="1"><p>83,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0014</p></td>      <td rowspan="1" colspan="1"><p>Lucas Ribeiro Arêas</p></td>      <td rowspan="1" colspan="1"><p>59,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0068 | Hudson Ramos | 83,20 | 1º |
+| 0014 | Lucas Ribeiro Arêas | 59,60 | 2º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Letras-Português/Literatura - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0058</p></td>      <td rowspan="1" colspan="1"><p>Daniela Rebello Pereira Sylvestre</p></td>      <td rowspan="1" colspan="1"><p>81,10</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0011</p></td>      <td rowspan="1" colspan="1"><p>Marcela Alvarenga Toniato Cora</p></td>      <td rowspan="1" colspan="1"><p>48,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0058 | Daniela Rebello Pereira Sylvestre | 81,10 | 1º |
+| 0011 | Marcela Alvarenga Toniato Cora | 48,00 | 2º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Química - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0070</p></td>      <td rowspan="1" colspan="1"><p>Nayara Araújo dos Santos</p></td>      <td rowspan="1" colspan="1"><p>87,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0069</p></td>      <td rowspan="1" colspan="1"><p>Jenifer Rigo Almeida</p></td>      <td rowspan="1" colspan="1"><p>84,10</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036</p></td>      <td rowspan="1" colspan="1"><p>Jussara Soares da Silva</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002</p></td>      <td rowspan="1" colspan="1"><p>Sannya Maria Britto Côgo</p></td>      <td rowspan="1" colspan="1"><p>76,50</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0070 | Nayara Araújo dos Santos | 87,60 | 1º |
+| 0069 | Jenifer Rigo Almeida | 84,10 | 2º |
+| 0036 | Jussara Soares da Silva | 82,00 | 3º |
+| 0002 | Sannya Maria Britto Côgo | 76,50 | 4º |
 
 HUDSON LUIZ COGO

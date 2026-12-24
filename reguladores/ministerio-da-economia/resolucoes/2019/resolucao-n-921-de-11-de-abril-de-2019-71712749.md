@@ -25,7 +25,14 @@ Considerando a publicação do Decreto nº 9.737, de 26 de março de 2019, com a
 
 **Art. 1º** Fica aprovado o calendário de reuniões ordinárias do Conselho Curador do FGTS para o exercício de 2019, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Datas - Reuniões Ordinárias</p></td><td><p>Temas Relevantes</p></td></tr><tr><td><p>1ª Reunião - 11 de abril de 2019</p></td><td><p>Aprovação de Grupo de Trabalhos de reavaliação das diretrizes de aplicação e da Taxa de Administração do Agente Operador.</p></td></tr><tr><td><p>2ª Reunião - 28 de maio de 2019</p></td><td><p>Reformulação do Orçamento de 2019.</p></td></tr><tr><td><p>3ª Reunião - 23 de julho de 2019</p></td><td><p>Relatórios de Gestão do FGTS e do FI-FGTS e o Índice da distribuição de Resultados.</p><p>Deliberação dos resultados dos trabalhos do Grupo de reavaliação da Taxa de Administração do Agente Operador e da remuneração dos agentes financeiros.</p></td></tr><tr><td><p>4ª Reunião - 10 de setembro de 2019</p></td><td><p>Deliberação dos resultados dos trabalhos do Grupo de reavaliação das diretrizes de aplicação dos recursos do FGTS.</p></td></tr><tr><td><p>5ª Reunião - 29 de outubro de 2019</p></td><td><p>Orçamento 2020 e Orçamento Plurianual 2021/2023.</p></td></tr><tr><td><p>6ª Reunião - 10 de dezembro de 2019</p></td><td><p>Planejamento das atividades para o exercício de 2020.</p></td></tr></table>
+| Datas - Reuniões Ordinárias | Temas Relevantes |
+| --- | --- |
+| 1ª Reunião - 11 de abril de 2019 | Aprovação de Grupo de Trabalhos de reavaliação das diretrizes de aplicação e da Taxa de Administração do Agente Operador. |
+| 2ª Reunião - 28 de maio de 2019 | Reformulação do Orçamento de 2019. |
+| 3ª Reunião - 23 de julho de 2019 | Relatórios de Gestão do FGTS e do FI-FGTS e o Índice da distribuição de Resultados.<br>Deliberação dos resultados dos trabalhos do Grupo de reavaliação da Taxa de Administração do Agente Operador e da remuneração dos agentes financeiros. |
+| 4ª Reunião - 10 de setembro de 2019 | Deliberação dos resultados dos trabalhos do Grupo de reavaliação das diretrizes de aplicação dos recursos do FGTS. |
+| 5ª Reunião - 29 de outubro de 2019 | Orçamento 2020 e Orçamento Plurianual 2021/2023. |
+| 6ª Reunião - 10 de dezembro de 2019 | Planejamento das atividades para o exercício de 2020. |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

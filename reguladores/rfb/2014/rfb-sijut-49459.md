@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49459/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49459/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49459"
-sha256_texto: "906fe2b1ff0c8c00f9ce9dc82b3857369d3c90448cb64a51dd6a8ac77640ba59"
+sha256_texto: "c3e22d31d24f0f3740593ec6834ea5c9fcf55f9cae4673d8a473df9c1947648f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 6, de 22 de janeiro de 2014
@@ -39,8 +39,13 @@ ANEXO ÚNICO
 
 Relação dos CNPJs das pessoas jurídicas excluídas do Parcelamento Especial (Paes):
 
-<table>   <tr>    <td>    <p>03.465.050/0001-32</p>    </td>    <td>    <p>03.483.915/0001-93</p>    </td>   </tr>   <tr>    <td>    <p>74.016.882/0001-10</p>    </td>    <td>    <p>91.753.236/0001-54</p>    </td>   </tr>   <tr>    <td>    <p>94.533.833/0001-61</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 03.465.050/0001-32 | 03.483.915/0001-93 |
+| --- | --- |
+| 74.016.882/0001-10 | 91.753.236/0001-54 |
+| 94.533.833/0001-61 |  |
 
 Relação dos CPFs das pessoas físicas excluídas do Parcelamento Especial (Paes):
 
-<table>   <tr>    <td>    <p>102.396.931-91</p>    </td>    <td>    <p>181.359.350-72</p>    </td>   </tr>   <tr>    <td>    <p>721.171.410-72</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 102.396.931-91 | 181.359.350-72 |
+| --- | --- |
+| 721.171.410-72 |  |

@@ -37,7 +37,13 @@ PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT 1 04 12 SP 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Paulo Manuel Pego Fernandes, cirurgião torácico e cardiovascular, CRM: 45214 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Luis Gustavo Abdalla, cirurgião torácico, CRM: 96502 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Lucas Matos Fernandes, cirurgião torácico, CRM: 141598 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT 1 04 12 SP 40
+
+II - responsável técnico: Paulo Manuel Pego Fernandes, cirurgião torácico e cardiovascular, CRM: 45214 - SP;
+
+IV - membro: Luis Gustavo Abdalla, cirurgião torácico, CRM: 96502 - SP;
+
+XIX - membro: Lucas Matos Fernandes, cirurgião torácico, CRM: 141598 - SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

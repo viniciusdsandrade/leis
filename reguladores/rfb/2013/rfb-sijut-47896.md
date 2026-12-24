@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47896/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47896/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47896"
-sha256_texto: "bd4a9de469f88299a280ba31c241597b25c23c54ffb4abb0743e7434ea7f5dbc"
+sha256_texto: "a01fb3df769254c7fb91cb8c19abcebc2bf3ceb2353bc10ac228798e5af17c3c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 74, de 12 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Cancelamento, de ofício, do CPF abaixo relacionado, em razão de óbito:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>296.890.405-10 </p>    </td>    <td>    <p>JOÃO BOSCO PEREIRA CHAGAS </p>    </td>    <td>    <p>13571.000167/2003-07    </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 296.890.405-10 | JOÃO BOSCO PEREIRA CHAGAS | 13571.000167/2003-07 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

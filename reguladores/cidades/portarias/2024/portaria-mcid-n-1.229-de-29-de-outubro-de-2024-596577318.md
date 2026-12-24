@@ -37,4 +37,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor de Financiamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaboatão dos Guararapes/PE</p></td>      <td rowspan="1" colspan="1"><p>1470.5.0201/2018</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de Plano de Mobilidade Urbana do Município de Jaboatão dos Guararapes/PE.</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.617.414,32;</p></td>     </tr>    </tbody>   </table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Jaboatão dos Guararapes/PE | 1470.5.0201/2018 | Elaboração de Plano de Mobilidade Urbana do Município de Jaboatão dos Guararapes/PE. | Caixa Econômica Federal | R$ 1.617.414,32; |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56311/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56311/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56311"
-sha256_texto: "be6be9e1536b117576753fea9f78faa989bbaa0c4336fdbe6954e8cc4d392603"
+sha256_texto: "7784c9e719ed45fd0f8ac4f74129dd259fa3b30aef531fd5a753e8f5b49b6041"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 11, de 16 de setembro de 2014
@@ -39,4 +39,7 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>MARCA  					COMERCIAL</p>  				</td>  				<td>  					<p>CAPACIDADE  					(mililitros)</p>  				</td>  				<td>  					<p>CÓDIGO  					TIPI</p>  				</td>  				<td>  					<p>ENQUADRAMENTO  					(letra)</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>01.587.541/0001-20</p>  				</td>  				<td>  					<p>MAESTRALE  					INTEGRUS PINOT NOIR</p>  				</td>  				<td>  					<p>De  					671ml até 1000ml</p>  				</td>  				<td>  					<p>2204.21.00</p>  				</td>  				<td>  					<p>J</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>01.587.541/0001-20</p>  				</td>  				<td>  					<p>NÚBIO  					PINOT NOIR</p>  				</td>  				<td>  					<p>De  					671ml até 1000ml</p>  				</td>  				<td>  					<p>2204.21.00</p>  				</td>  				<td>  					<p>J</p>  				</td>  			</tr>  		</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.587.541/0001-20 | MAESTRALE INTEGRUS PINOT NOIR | De 671ml até 1000ml | 2204.21.00 | J |
+| 01.587.541/0001-20 | NÚBIO PINOT NOIR | De 671ml até 1000ml | 2204.21.00 | J |

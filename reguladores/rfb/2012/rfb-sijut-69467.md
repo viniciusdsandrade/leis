@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69467/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69467/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69467"
-sha256_texto: "203af465146fd4f28c2da8bb01f50ccdba9763d0ca639e1e9d3236de137aef74"
+sha256_texto: "beaa69faece48494f52c8b9dbc6d58b1fbcf28b3347ee0fb872c1ce79787082b"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SJR nº 43, de 20 de junho de 2012
@@ -27,7 +27,14 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP , tendo e
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.974.112/0001-56  			  			</p>  		</td>  		<td>  			<p>SEAROM  			CONFECÇÕES LTDA   			</p>  		</td>  		<td>  			<p>10850.721179/2012-27  			  			</p>  		</td>  		<td>  			<p>01/10/09  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.967.430/0001-20  			  			</p>  		</td>  		<td>  			<p>PANIFICADORA  			PETER PÃO LTDA   			</p>  		</td>  		<td>  			<p>10850.721185/2012-84  			  			</p>  		</td>  		<td>  			<p>01/10/08  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>65.941.221/0001-00  			  			</p>  		</td>  		<td>  			<p>C  			R CABRAL ME   			</p>  		</td>  		<td>  			<p>10850.721187/2012-73  			  			</p>  		</td>  		<td>  			<p>01/06/11  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>96.228.507/0001-76  			  			</p>  		</td>  		<td>  			<p>ARGIL  			AGRICOLA COMERCIO E TRANSPORTES LTDA ME   			</p>  		</td>  		<td>  			<p>10850.721192/2012-86  			  			</p>  		</td>  		<td>  			<p>01/10/09  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>66.602.921/0001-32  			  			</p>  		</td>  		<td>  			<p>JOÃO  			BATISTA BERNARDES MERCEARIA ME   			</p>  		</td>  		<td>  			<p>10850.721188/2012-18  			  			</p>  		</td>  		<td>  			<p>01/10/08  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.997.882/0001-54  			  			</p>  		</td>  		<td>  			<p>TECIDOS  			BOM PREÇO LTDA – EPP   			</p>  		</td>  		<td>  			<p>10850.721186/2012-29  			  			</p>  		</td>  		<td>  			<p>01/01/12  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 43.974.112/0001-56 | SEAROM CONFECÇÕES LTDA | 10850.721179/2012-27 | 01/10/09 |
+| 59.967.430/0001-20 | PANIFICADORA PETER PÃO LTDA | 10850.721185/2012-84 | 01/10/08 |
+| 65.941.221/0001-00 | C R CABRAL ME | 10850.721187/2012-73 | 01/06/11 |
+| 96.228.507/0001-76 | ARGIL AGRICOLA COMERCIO E TRANSPORTES LTDA ME | 10850.721192/2012-86 | 01/10/09 |
+| 66.602.921/0001-32 | JOÃO BATISTA BERNARDES MERCEARIA ME | 10850.721188/2012-18 | 01/10/08 |
+| 59.997.882/0001-54 | TECIDOS BOM PREÇO LTDA – EPP | 10850.721186/2012-29 | 01/01/12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

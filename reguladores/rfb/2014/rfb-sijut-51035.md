@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51035/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51035/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51035"
-sha256_texto: "70007b11cc196d8c63c90cc0465b28290da78615d1e88e0ac4329b8e2f91e999"
+sha256_texto: "bfdc396858c35dad0076be3d7290c575c3a7f7051cd8a27e6363b5211c56d364"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 55, de 20 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Empresa:</p>  				</td>  				<td>  					<p>CNPJ  					nº:</p>  				</td>  				<td>  					<p>Processo:</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>PICOLLI  					TELECOM COMÉRCIO E PRESTAÇÃO DE SERVIÇOS  					EM APARELHOS CELULARES LTDA.</p>  				</td>  				<td>  					<p>05.745.746/0001-48</p>  				</td>  				<td>  					<p>19515.723132/2013-64</p>  				</td>  			</tr>  		</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| PICOLLI TELECOM COMÉRCIO E PRESTAÇÃO DE SERVIÇOS EM APARELHOS CELULARES LTDA. | 05.745.746/0001-48 | 19515.723132/2013-64 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 4, de 22 de janeiro de 2014, publicado no DOU nº 19, de 28 de janeiro de 2014, pág. 76, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

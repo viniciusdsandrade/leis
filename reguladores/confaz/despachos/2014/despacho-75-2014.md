@@ -25,14 +25,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MENDES &amp; ALARCON SERVICOS DE TECNOLOGIA DA  INFORMAÇÃO LTDA    </p>   </td>   <td>    <p>     61.703.104/0001-57    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0812014, nome: Logus Frente de Caixa, versão: 3.71.1.4, código MD-5:  faf16233e31414f7fd14a331805de776 *vrjcaixa    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MENDES &amp; ALARCON SERVICOS DE TECNOLOGIA DA INFORMAÇÃO LTDA | 61.703.104/0001-57 | Laudo de Análise Funcional de PAF-ECF número: POL0812014, nome: Logus Frente de Caixa, versão: 3.71.1.4, código MD-5: faf16233e31414f7fd14a331805de776 \*vrjcaixa |
 
 2.Universidade Potiguar - UNP
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA           </p><p></p>            </td>   <td>    <p>     CNPJ           </p><p></p>            </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO           </p><p></p>            </td>  </tr><tr><td>    <p>     JOASIEL DE LIMA ANDRADE - ME (VIT INFORMÁTICA)    </p>   </td>   <td>    <p>     07.159.364/0001-68    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  UNP1082014, nome: VITPDV,    </p>    <p>     versão: 2.2, código MD-5:  c1a3e233f4878a7f341ea0bf58edbdfc*VitPDV    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JOASIEL DE LIMA ANDRADE - ME (VIT INFORMÁTICA) | 07.159.364/0001-68 | Laudo de Análise Funcional de PAF-ECF número: UNP1082014, nome: VITPDV,<br>versão: 2.2, código MD-5: c1a3e233f4878a7f341ea0bf58edbdfc\*VitPDV |
 
 3\. Instituto de Pesquisas Tecnológicas - IPT
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ERIS SISTEMAS INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     02.535.609/0001-90    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  IPT0612014, nome: Eris Loja,    </p>    <p>     versão: 6.0, código MD-5:    </p>    <p>     f94b315447c72a5bae8b2a2e3aa16e4e    </p>    <p>     ERIS_LOJA    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ERIS SISTEMAS INFORMÁTICA LTDA | 02.535.609/0001-90 | Laudo de Análise Funcional de PAF-ECF número: IPT0612014, nome: Eris Loja,<br>versão: 6.0, código MD-5:<br>f94b315447c72a5bae8b2a2e3aa16e4e<br>ERIS\_LOJA |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

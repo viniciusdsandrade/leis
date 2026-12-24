@@ -49,8 +49,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ATUAL DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>SP</p></td><td><p>354260</p></td><td><p>Registro</p></td><td><p>7467206</p></td><td><p>MUNICIPAL</p></td><td><p>99195</p></td><td><p>UPA 24h</p><p>Opção III</p></td><td><p>Opção V</p></td><td><p>82.41 HABILITAÇÃO UPA 24H NOVA OPÇÃO III</p></td><td><p>82.42 - HABILITAÇÃO UPA 24H NOVA OPÇÃO V</p></td><td><p>R$ 900.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ATUAL DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354260 | Registro | 7467206 | MUNICIPAL | 99195 | UPA 24h<br>Opção III | Opção V | 82.41 HABILITAÇÃO UPA 24H NOVA OPÇÃO III | 82.42 - HABILITAÇÃO UPA 24H NOVA OPÇÃO V | R$ 900.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ATUAL DA QUALIFICAÇÃO</p></td><td><p>OPÇÃO NOVA DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>SP</p></td><td><p>354260</p></td><td><p>Registro</p></td><td><p>7467206</p></td><td><p>MUNICIPAL</p></td><td><p>45378</p></td><td><p>UPA 24h</p><p>Opção III</p></td><td><p>Opção V</p></td><td><p>82.01 QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V</p></td><td><p>660.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ATUAL DA QUALIFICAÇÃO | OPÇÃO NOVA DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354260 | Registro | 7467206 | MUNICIPAL | 45378 | UPA 24h<br>Opção III | Opção V | 82.01 QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V | 660.000,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41360/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41360/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41360"
-sha256_texto: "cc17e5167209990359ceb520e7e825c6d58aeb59026bd119c6f6a886e8087db3"
+sha256_texto: "7357f69956ed3399a24ef75808065420be24f706fe8eabc6cad0d017c7e3c12a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 135, de 24 de abril de 2013
@@ -43,6 +43,9 @@ Dois meses consecutivos ou alternados sem recolhimento das parcelas do Paex ou c
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>75.023.093/0001-79</p>    </td>    <td>    <p>81.697.955/0001-41</p>    </td>   </tr>  </table>
+| 75.023.093/0001-79 | 81.697.955/0001-41 |
+| --- | --- |
 
-<table>   <tr>    <td>    <p>73.845.174/0001-29</p>    </td>    <td>    <p>81.331.068/0001-55</p>    </td>    <td>    <p>81.697.955/0001-41</p>    </td>   </tr>   <tr>    <td>    <p>95.433.058/0001-35</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 73.845.174/0001-29 | 81.331.068/0001-55 | 81.697.955/0001-41 |
+| --- | --- | --- |
+| 95.433.058/0001-35 |  |  |

@@ -27,6 +27,9 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Prim Janning</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Thaís Presa Martins</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Daniel Prim Janning | 9,20 |
+| 2º | Thaís Presa Martins | 9,00 |
 
 CARLA CERDOTE DA SILVA

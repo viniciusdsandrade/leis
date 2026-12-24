@@ -41,9 +41,25 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 99 SP 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Real e Benemerita Associação Portuguesa de Beneficência - Hospital BP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.599.908/0001-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2080575</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Maestro Cardim, nº 769, Bairro: Liberdade, São Paulo/SP, CEP: 01.323-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 99 SP 12
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 22 SP 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Excimer Laser Vale do Paraíba LTDA - Hospital de Olhos do Vale</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.291.010/0001-84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3346072</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Itajaí, nº 60, Bairro: Jardim Aquarius, São José dos Campos/SP, CEP: 12.246-858.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Real e Benemerita Associação Portuguesa de Beneficência - Hospital BP
+
+II - CNPJ: 61.599.908/0001-58
+
+III - CNES: 2080575
+
+IV - endereço: Rua Maestro Cardim, nº 769, Bairro: Liberdade, São Paulo/SP, CEP: 01.323-900.
+
+Nº do SNT: 2 11 22 SP 01
+
+I - denominação: Excimer Laser Vale do Paraíba LTDA - Hospital de Olhos do Vale
+
+II - CNPJ: 04.291.010/0001-84
+
+III - CNES: 3346072
+
+IV - endereço: Rua Itajaí, nº 60, Bairro: Jardim Aquarius, São José dos Campos/SP, CEP: 12.246-858.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -51,23 +67,39 @@ CÓRNEA/ESCLERA: 24.07
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Celso de Souza Dias Júnior, oftalmologista, CRM 4940 - SE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SE 01
+
+I - responsável técnico: Celso de Souza Dias Júnior, oftalmologista, CRM 4940 - SE.
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Laisa Gallon, oftalmologista, CRM 13815 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 ES 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 ES 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fabiano Cade Jorge, oftalmologista, CRM 8251 - ES.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Laisa Gallon, oftalmologista, CRM 13815 - ES.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 ES 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rodolpho Sueiro Felippe, oftalmologista, CRM 10619 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 ES 03
+
+I - responsável técnico: Fabiano Cade Jorge, oftalmologista, CRM 8251 - ES.
+
+Nº do SNT: 1 11 22 ES 04
+
+I - responsável técnico: Rodolpho Sueiro Felippe, oftalmologista, CRM 10619 - ES.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Gasparetto Bittar, oftalmologista, CRM 171189 - SP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fabio Kenji Matsumoto, oftalmologista, CRM 156469 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SP 10
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Giovanni Garotti, oftalmologista, CRM 183574 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Gustavo Gasparetto Bittar, oftalmologista, CRM 171189 - SP.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Adriano Biondi Monteiro Carneiro, oftalmologista, CRM 93970 - SP.</p></td>     </tr>    </tbody>   </table>
+II - membro: Fabio Kenji Matsumoto, oftalmologista, CRM 156469 - SP.
+
+Nº do SNT: 1 11 22 SP 11
+
+I - responsável técnico: Giovanni Garotti, oftalmologista, CRM 183574 - SP.
+
+Nº do SNT: 1 11 22 SP 12
+
+I - responsável técnico: Adriano Biondi Monteiro Carneiro, oftalmologista, CRM 93970 - SP.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -77,7 +109,11 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 22 PE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Monique Lima Martins Sampaio, cancerologista pediátrica, CRM 13843 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruna Accioly Souto, pediatra, CRM 22526 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 22 PE 02
+
+I - responsável técnico: Monique Lima Martins Sampaio, cancerologista pediátrica, CRM 13843 - PE;
+
+II - membro: Bruna Accioly Souto, pediatra, CRM 22526 - PE.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - aos estabelecimentos e equipes de saúde especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -31,4 +31,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>AUTO VIAÇÃO BRAGANÇA LTDA</p></td><td><p>45.605.755/0001-58</p></td><td><p>119</p></td></tr><tr><td><p>AUTO VIAÇÃO CRUZEIRO LIMITADA</p></td><td><p>10.791.861/0001-99</p></td><td><p>12</p></td></tr><tr><td><p>EXPRESSO TRANSPORTE E TURISMO LTDA</p></td><td><p>05.263.312/0001-01</p></td><td><p>93</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| AUTO VIAÇÃO BRAGANÇA LTDA | 45.605.755/0001-58 | 119 |
+| AUTO VIAÇÃO CRUZEIRO LIMITADA | 10.791.861/0001-99 | 12 |
+| EXPRESSO TRANSPORTE E TURISMO LTDA | 05.263.312/0001-01 | 93 |

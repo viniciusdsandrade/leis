@@ -27,7 +27,13 @@ A **Comissão Técnica Permanente do ICMS – COTEPE/ICMS**, no uso das atribui�
 
 “
 
-<table><tbody><tr><td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>REFINARIA DE PETRÓLEO OU BASE</p> </td> </tr><tr><td rowspan="3"> <p>TO</p> </td> <td> <p>Gasolina e Etanol Anidro Combustível, Diesel, Biodiesel e Gás Liquefeito de Petróleo, inclusive o derivado do gás natural.</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS</p> <p>CNPJ:33.000.167/1056-39</p> <p>Porto do Itaqui, Itaqui, São Luís/MA</p> <p>- CEP:65.085.370</p> </td> </tr><tr><td> <p>Querosene de Aviação</p> </td> <td> <p>A responsável por substituição tributária é a Distribuidora</p> </td> </tr><tr><td> <p>Óleo Combustível</p> </td> <td> <p>A responsável por substituição tributária é a Distribuidora</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>UF</td><td>PRODUTO</td><td>REFINARIA DE PETRÓLEO OU BASE</td></tr>
+<tr><td rowspan="3">TO</td><td>Gasolina e Etanol Anidro Combustível, Diesel, Biodiesel e Gás Liquefeito de Petróleo, inclusive o derivado do gás natural.</td><td>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS<br>CNPJ:33.000.167/1056-39<br>Porto do Itaqui, Itaqui, São Luís/MA<br>- CEP:65.085.370</td></tr>
+<tr><td>Querosene de Aviação</td><td>A responsável por substituição tributária é a Distribuidora</td></tr>
+<tr><td>Óleo Combustível</td><td>A responsável por substituição tributária é a Distribuidora</td></tr>
+</table>
 
 ”.
 

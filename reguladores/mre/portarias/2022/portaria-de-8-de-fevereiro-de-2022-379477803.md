@@ -21,6 +21,8 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do Passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristiano de Oliveira Lopes Cozer</p></td>      <td rowspan="1" colspan="1"><p>Procurador-Geral</p></td>      <td rowspan="1" colspan="1"><p>Banco Central do Brasil</p></td>      <td rowspan="1" colspan="1"><p>01/01/2025</p></td>     </tr>    </tbody>   </table>
+| Nome | Função | Órgão | Validade do Passaporte |
+| --- | --- | --- | --- |
+| Cristiano de Oliveira Lopes Cozer | Procurador-Geral | Banco Central do Brasil | 01/01/2025 |
 
 CARLOS ALBERTO FRANCO FRANÇA

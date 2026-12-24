@@ -33,19 +33,33 @@ ANEXO I do Convênio ICMS 03/99
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="3">            <p>     Álcool hidratado    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>   <td rowspan="2">            <p>     Internas    </p>   </td>   <td colspan="2">            <p>     Interestaduais    </p>   </td>   <td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     7%    </p>   </td>   <td>            <p>     12%    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     52,74%    </p>   </td>   <td>            <p>     103,66%    </p>   </td>   <td>            <p>     34,51%    </p>   </td>   <td>            <p>     66,80%    </p>   </td>   <td>            <p>     57,83%    </p>   </td>   <td>            <p>     9,96%    </p>   </td>   <td>            <p>     32,48%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="3">Álcool hidratado</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr><td>7%</td><td>12%</td></tr>
+<tr><td>RS</td><td>52,74%</td><td>103,66%</td><td>34,51%</td><td>66,80%</td><td>57,83%</td><td>9,96%</td><td>32,48%</td></tr>
+</table>
 
 ANEXO II do Convênio ICMS 03/99
 
 OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     GLP    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>   <td>            <p>     Gás Natural Veicular    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     98,10%    </p>   </td>   <td>            <p>     164,14%    </p>   </td>   <td>            <p>     29,05%    </p>   </td>   <td>            <p>     46,65%    </p>   </td>   <td>            <p>     105,31%    </p>   </td>   <td>            <p>     133,30%    </p>   </td>   <td>            <p>     30,70%    </p>   </td>   <td>            <p>     57,47    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr><tr><td>            <p>     RO    </p>   </td>   <td>            <p>     78,42%    </p>   </td>   <td>            <p>     137,90%    </p>   </td>   <td>            <p>     34,75%    </p>   </td>   <td>            <p>     62,35%    </p>   </td>   <td>            <p>     80,68%    </p>   </td>   <td>            <p>     105,32%    </p>   </td>   <td>            <p>     29,76%    </p>   </td>   <td>            <p>     58,34%    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td></tr>
+<tr><td>RS</td><td>98,10%</td><td>164,14%</td><td>29,05%</td><td>46,65%</td><td>105,31%</td><td>133,30%</td><td>30,70%</td><td>57,47</td><td>-</td></tr>
+<tr><td>RO</td><td>78,42%</td><td>137,90%</td><td>34,75%</td><td>62,35%</td><td>80,68%</td><td>105,32%</td><td>29,76%</td><td>58,34%</td><td>-</td></tr>
+</table>
 
 ANEXO III do Convênio ICMS 03/99
 
 OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     GLP    </p>   </td>   <td colspan="2">            <p>     QAV    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     98,10%    </p>   </td>   <td>            <p>     164,14%    </p>   </td>   <td>            <p>     29,05%    </p>   </td>   <td>            <p>     46,65%    </p>   </td>   <td>            <p>     105,31%    </p>   </td>   <td>            <p>     133,30%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">QAV</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>98,10%</td><td>164,14%</td><td>29,05%</td><td>46,65%</td><td>105,31%</td><td>133,30%</td><td>-</td><td>-</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -55,61 +69,105 @@ ANEXO I do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>   <td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr></tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     104,77%    </p>   </td>   <td>            <p>     173,03%    </p>   </td>   <td>            <p>     251,14%    </p>   </td>   <td>            <p>     323,07%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>RS</td><td>104,77%</td><td>173,03%</td><td>251,14%</td><td>323,07%</td></tr>
+</table>
 
 ANEXO II do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     G L P    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     169,03%    </p>   </td>   <td>            <p>     258,70%    </p>   </td>   <td>            <p>     39,44%    </p>   </td>   <td>            <p>     58,45%    </p>   </td>   <td>            <p>     105,31%    </p>   </td>   <td>            <p>     133,30%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">G L P</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>169,03%</td><td>258,70%</td><td>39,44%</td><td>58,45%</td><td>105,31%</td><td>133,30%</td><td>-</td><td>-</td></tr>
+</table>
 
 ANEXO III do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>   <td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr></tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     91,41%    </p>   </td>   <td>            <p>     155,21%    </p>   </td>   <td>            <p>     15,01%    </p>   </td>   <td>            <p>     38,57%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>RS</td><td>91,41%</td><td>155,21%</td><td>15,01%</td><td>38,57%</td></tr>
+</table>
 
 ANEXO IV do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     G L P    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     148,25%    </p>   </td>   <td>            <p>     231,00%    </p>   </td>   <td>            <p>     50,46%    </p>   </td>   <td>            <p>     70,98%    </p>   </td>   <td>            <p>     105,32%    </p>   </td>   <td>            <p>     133,31%    </p>   </td>   <td>            <p>     36,71%    </p>   </td>   <td>            <p>     64,71%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">G L P</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>148,25%</td><td>231,00%</td><td>50,46%</td><td>70,98%</td><td>105,32%</td><td>133,31%</td><td>36,71%</td><td>64,71%</td></tr>
+</table>
 
 ANEXO V do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>   <td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr></tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     156,61%    </p>   </td>   <td>            <p>     242,15%    </p>   </td>   <td>            <p>     267,30%    </p>   </td>   <td>            <p>     342,53%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>RS</td><td>156,61%</td><td>242,15%</td><td>267,30%</td><td>342,53%</td></tr>
+</table>
 
 ANEXO VI do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     G L P    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     237,13%    </p>   </td>   <td>            <p>     349,50%    </p>   </td>   <td>            <p>     62,57%    </p>   </td>   <td>            <p>     84,74%    </p>   </td>   <td>            <p>     145,48%    </p>   </td>   <td>            <p>     178,95%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">G L P</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>237,13%</td><td>349,50%</td><td>62,57%</td><td>84,74%</td><td>145,48%</td><td>178,95%</td><td>-</td><td>-</td></tr>
+</table>
 
 ANEXO VII do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     G L P    </p>   </td>   <td colspan="2">            <p>     QAV    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     169,03%    </p>   </td>   <td>            <p>     258,70%    </p>   </td>   <td>            <p>     39,44%    </p>   </td>   <td>            <p>     58,45%    </p>   </td>   <td>            <p>     105,31%    </p>   </td>   <td>            <p>     133,30%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">G L P</td><td colspan="2">QAV</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>169,03%</td><td>258,70%</td><td>39,44%</td><td>58,45%</td><td>105,31%</td><td>133,30%</td><td>-</td><td>-</td></tr>
+</table>
 
 ANEXO VIII do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     G L P    </p>   </td>   <td colspan="2">            <p>     QAV    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     148,25%    </p>   </td>   <td>            <p>     231,00%    </p>   </td>   <td>            <p>     50,46%    </p>   </td>   <td>            <p>     70,98%    </p>   </td>   <td>            <p>     105,32%    </p>   </td>   <td>            <p>     133,31%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">G L P</td><td colspan="2">QAV</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>148,25%</td><td>231,00%</td><td>50,46%</td><td>70,98%</td><td>105,32%</td><td>133,31%</td><td>-</td><td>-</td></tr>
+</table>
 
 ANEXO IX do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEL
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     G L P    </p>   </td>   <td colspan="2">            <p>     QAV    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     237,13%    </p>   </td>   <td>            <p>     349,50%    </p>   </td>   <td>            <p>     62,57%    </p>   </td>   <td>            <p>     84,74%    </p>   </td>   <td>            <p>     145,48%    </p>   </td>   <td>            <p>     178,95%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">G L P</td><td colspan="2">QAV</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>RS</td><td>237,13%</td><td>349,50%</td><td>62,57%</td><td>84,74%</td><td>145,48%</td><td>178,95%</td><td>-</td><td>-</td></tr>
+</table>
 
 ANEXO X do Convênio ICMS 140/02
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">                  <p>      </p>      <p>       UF      </p>     </td>     <td colspan="3">                  <p>       Álcool hidratado      </p>     </td>    </tr><tr><td rowspan="2">                  <p>       Internas      </p>     </td>     <td colspan="2">                  <p>       Interestaduais      </p>     </td>    </tr><tr><td>                  <p>       7%      </p>     </td>     <td>                  <p>       12%      </p>     </td>    </tr><tr><td>                  <p>       RS      </p>     </td>     <td>                  <p>       46,53%      </p>     </td>     <td>                  <p>       87,27%      </p>     </td>     <td>                  <p>       77,20%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="3">Álcool hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>7%</td><td>12%</td></tr>
+<tr><td>RS</td><td>46,53%</td><td>87,27%</td><td>77,20%</td></tr>
+</table>
 
 **Cláusula terceira**
 

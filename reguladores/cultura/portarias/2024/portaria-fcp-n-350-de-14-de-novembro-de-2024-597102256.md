@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 1º** Esta portaria certifica que a comunidade, a seguir identificada, se autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.101698/2024-87:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENGENHO-AÇUDE</p></td>      <td rowspan="1" colspan="1"><p>SANTA ROSA DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| ENGENHO-AÇUDE | SANTA ROSA DO TOCANTINS | TO |
 
 **Art. 2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 21, sob o n.º 3158, às fls. 182.
 

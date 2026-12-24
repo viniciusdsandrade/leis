@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 17 PR 04</p></td></tr><tr><td><p>VI - membro: Leandro Cavalcanti de Albuquerque Leite Barros, cirurgião geral, CRM 40201.</p></td></tr></table>
+I - Nº do SNT 1 02 17 PR 04
+
+VI - membro: Leandro Cavalcanti de Albuquerque Leite Barros, cirurgião geral, CRM 40201.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

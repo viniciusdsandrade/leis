@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68908/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68908/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68908"
-sha256_texto: "8175e4eb245e0214c9cc1e4bdaf57958d192bd982097c179ac5c397f79cd2941"
+sha256_texto: "9a99f4a5ff43fa9a5bd383eac804689441573295b42867ae914a8dc7a1c50d0c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 148, de 27 de outubro de 2015
@@ -27,6 +27,8 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROYAL  			SALUTE 21 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 700 ml, 40 GL, idade 21 anos</p>  		</td>  		<td>  			<p>2.970</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| ROYAL SALUTE 21 YEARS | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos | 2.970 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

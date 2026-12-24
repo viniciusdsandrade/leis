@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47171/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47171/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47171"
-sha256_texto: "7656499269b5b40542d086c494831584f3755429638d46d4ef597b882ff781cf"
+sha256_texto: "94873849b7ad30a0680b90f5d62dbd9433033ee1081e2fdcedc4095ce82b0a70"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 30, de 22 de outubro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 **Art. 1º** - Autorizado o fornecimento de 9.600 (nove mil e seiscentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9729-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>   <tr>    <td>    <p> MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO</p>    </td>    <td>    <p>QUANT. CAIXAS</p>    </td>    <td>    <p>QUANT. UNIDADES</p>    </td>   </tr>   <tr>    <td>    <p>Dewar’s White Label Scotch    Whisky</p>    </td>    <td>    <p>Caixa com 12 garrafas de 1 litro,    40 GL, idade até 8 anos</p>    </td>    <td>    <p>600</p>    </td>    <td>    <p>7.200</p>    </td>   </tr>   <tr>    <td>    <p>Dewar’s Special Reserve Scotch    Whisky</p>    </td>    <td>    <p>Caixa com 6 garrafas de 1 litro,    40 GL, idade até 12 anos</p>    </td>    <td>    <p>400</p>    </td>    <td>    <p>2.400</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| Dewar’s White Label Scotch Whisky | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 600 | 7.200 |
+| Dewar’s Special Reserve Scotch Whisky | Caixa com 6 garrafas de 1 litro, 40 GL, idade até 12 anos | 400 | 2.400 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

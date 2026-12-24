@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa VALID SOLUÇÕES S/A., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 33.113.309/0048-00, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Etiquetas de acionamento por aproximação</p></td><td><p>VLID10807-Ucode 8 - HSF; VLID9508-MR6 - HSF; VLID5030-CTC13002 - HSF; VLID7014-MR6 - HSF; VLID2817-E3 - HSF; VLID6819-E42 - HSF; VLID9314-CTC13002 - HSF; VLID2424-B44 - HSF; VLID7014-MR6 - HSF; VLID5307-M4E - HSF; VLID2714-CTA30021 - HSF; VLID2816-CTA30022 - HSF; VLID7014-CTA30020</p></td></tr><tr><td></td><td><p>- HSF; VLID11512-CTC13002 - HSF; VLID10506-E44 - HSF; ALN9770-Higgs4 - HSF; VLID8115-CTC13002- HSF; VLID9816 -CTC13002 - HSF; VLID3210-MR6 - HSF; VLID4015-MR6 - HSF; VLID7307-G2XL - HSF</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Etiquetas de acionamento por aproximação | VLID10807-Ucode 8 - HSF; VLID9508-MR6 - HSF; VLID5030-CTC13002 - HSF; VLID7014-MR6 - HSF; VLID2817-E3 - HSF; VLID6819-E42 - HSF; VLID9314-CTC13002 - HSF; VLID2424-B44 - HSF; VLID7014-MR6 - HSF; VLID5307-M4E - HSF; VLID2714-CTA30021 - HSF; VLID2816-CTA30022 - HSF; VLID7014-CTA30020 |
+|  | - HSF; VLID11512-CTC13002 - HSF; VLID10506-E44 - HSF; ALN9770-Higgs4 - HSF; VLID8115-CTC13002- HSF; VLID9816 -CTC13002 - HSF; VLID3210-MR6 - HSF; VLID4015-MR6 - HSF; VLID7307-G2XL - HSF |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

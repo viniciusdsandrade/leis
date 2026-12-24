@@ -29,7 +29,12 @@ CONSIDERANDO a deliberação da Assembleia de Delegados Regionais, em reunião r
 
 **Art. 1º** - Aprovar a Previsão Orçamentária do Conselho Federal de Psicologia, para o ano de 2020 em REAIS (R$), como segue:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>41.502.432,84</p></td><td><p>Despesa Corrente</p></td><td><p>40.759.433,06</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>374.500,22</p></td><td><p>Despesa de Capital</p></td><td><p>1.117.500,00</p></td></tr><tr><td><p>Receita Total</p></td><td><p>41.876.933,06</p></td><td><p>Despesa Total</p></td><td><p>41.876.933,06</p></td></tr><tr><td><p>Crédito Adicional por Fonte (Superávit Financeiro)</p></td><td><p>5.200.945,41</p></td></tr><tr><td><p>Orçamento Bruto</p></td><td><p>47.077.878,47</p></td></tr></table>
+| Receita Corrente | 41.502.432,84 | Despesa Corrente | 40.759.433,06 |
+| --- | --- | --- | --- |
+| Receita de Capital | 374.500,22 | Despesa de Capital | 1.117.500,00 |
+| Receita Total | 41.876.933,06 | Despesa Total | 41.876.933,06 |
+| Crédito Adicional por Fonte (Superávit Financeiro) | 5.200.945,41 |  |  |
+| Orçamento Bruto | 47.077.878,47 |  |  |
 
 **Art. 2º** Esta Resolução tem efeitos a partir de 1º de janeiro de 2020.
 

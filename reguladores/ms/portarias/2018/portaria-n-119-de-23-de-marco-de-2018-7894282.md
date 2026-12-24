@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.107176/2016-98</p></td><td><p>CLAUDINEIA VIEIRA DA SILVA</p></td><td><p>5100257</p></td><td><p>MT</p></td><td><p>SANTO ANTÔNIO DO LEST</p></td></tr></table>
+| ROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.107176/2016-98 | CLAUDINEIA VIEIRA DA SILVA | 5100257 | MT | SANTO ANTÔNIO DO LEST |

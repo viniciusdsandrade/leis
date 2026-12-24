@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46001/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46001/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46001"
-sha256_texto: "7656818565b40bded710b6020088ed6cf26221ed95919593d3507ef5b0565016"
+sha256_texto: "5fb5d3757cfb672aad62644e48d0c799ba11adaa63303ba8438b150194d520d9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 204, de 12 de setembro de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 80, de 18 de junho de 2013, publicado no Diário Oficial da União Nº 116, do dia 19 de junho de 2013, Seção 1, página 28, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's </p>    </td>    <td>    <p>440 </p>    </td>    <td>    <p>5.280 </p>    </td>    <td>    <p>Uísque americano em caixas de 12 garrafas de 1000 ml 40 GL, idade até    8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's Master Distiller </p>    </td>    <td>    <p>700 </p>    </td>    <td>    <p>8.400 </p>    </td>    <td>    <p>Uísque americano em caixas de 12 garrafas de 750 ml 43 GL idade até 8    anos. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Jack Daniel's | 440 | 5.280 | Uísque americano em caixas de 12 garrafas de 1000 ml 40 GL, idade até 8 anos. |
+| Jack Daniel's Master Distiller | 700 | 8.400 | Uísque americano em caixas de 12 garrafas de 750 ml 43 GL idade até 8 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

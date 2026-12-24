@@ -19,14 +19,102 @@ PORTARIA Nº 1, DE 3 DE JANEIRO DE 2020
 
 O Coordenador de Política de Classificação Indicativa Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr></tr><tr><td><p>Filme: BAD BOYS PARA SEMPRE (BAD BOYS FOR LIFE, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Produtor(es): Doug Belgrad</p></td></tr><tr><td><p>Diretor(es): Adil El Arbi/Billal Fallah</p></td></tr><tr><td><p>Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Comédia/Ação</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001624/2019-95</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr></table>
+Filme: BAD BOYS PARA SEMPRE (BAD BOYS FOR LIFE, Estados Unidos da América - 2019)
 
-<table><tr></tr><tr><td><p>Série: HOMENS DO CAMINHO - ROTAS HISTÓRICAS BRASILEIRAS NA COMPANHIA DO MANGALARGA MARCHADOR (Brasil - 2019)</p></td></tr><tr><td><p>Episódios: 1 a 3</p></td></tr><tr><td><p>Produtor(es): Canal Azul Produções Culturais Ltda</p></td></tr><tr><td><p>Diretor(es): Fabiano Maciel</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Contém: Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.001885/2019-13</p></td></tr><tr><td><p>Requerente: CANAL AZUL PRODUÇÕES CULTURAIS</p></td></tr><tr><td></td></tr></table>
+Produtor(es): Doug Belgrad
 
-<table><tr></tr><tr><td><p>Série: TRANSVERSAL DO TEMPO (Brasil - 2019)</p></td></tr><tr><td><p>Episódios: 1 a 13</p></td></tr><tr><td><p>Produtor(es): Caetano Simões Neto</p></td></tr><tr><td><p>Diretor(es): Sergio Roizenblit</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual e Violência</p></td></tr><tr><td><p>Processo: 08017.001902/2019-12</p></td></tr><tr><td><p>Requerente: Miração Filmes Ltda.</p></td></tr><tr><td></td></tr></table>
+Diretor(es): Adil El Arbi/Billal Fallah
 
-<table><tr></tr><tr><td><p>Filme: ANTES QUE ME ESQUEÇAM, MEU NOME É EDY STAR (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Vânia Alves Smith Lima/Taguay Tayussy Brandao Souza</p></td></tr><tr><td><p>Diretor(es): Fenando Moraes</p></td></tr><tr><td><p>Distribuidor(es): MUSIC BOX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001917/2019-72</p></td></tr><tr><td><p>Requerente: TÊM DENDÊ PRODUÇÕES LTDA. - ME</p></td></tr><tr><td></td></tr></table>
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
 
-<table><tr></tr><tr><td><p>Filme: OS DIAS QUE ESCONDEM AS NOITES (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Maria Fernanda Barreiras</p></td></tr><tr><td><p>Diretor(es): Rogerio Cavalcante e Castro</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001987/2019-21</p></td></tr><tr><td><p>Requerente: ROGERIO CAVALCANTE DE CASTRO</p></td></tr></table>
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Comédia/Ação
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas , Violência e Linguagem Imprópria
+
+Processo: 08017.001624/2019-95
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Série: HOMENS DO CAMINHO - ROTAS HISTÓRICAS BRASILEIRAS NA COMPANHIA DO MANGALARGA MARCHADOR (Brasil - 2019)
+
+Episódios: 1 a 3
+
+Produtor(es): Canal Azul Produções Culturais Ltda
+
+Diretor(es): Fabiano Maciel
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: livre
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001885/2019-13
+
+Requerente: CANAL AZUL PRODUÇÕES CULTURAIS
+
+Série: TRANSVERSAL DO TEMPO (Brasil - 2019)
+
+Episódios: 1 a 13
+
+Produtor(es): Caetano Simões Neto
+
+Diretor(es): Sergio Roizenblit
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Conteúdo Sexual e Violência
+
+Processo: 08017.001902/2019-12
+
+Requerente: Miração Filmes Ltda.
+
+Filme: ANTES QUE ME ESQUEÇAM, MEU NOME É EDY STAR (Brasil - 2019)
+
+Produtor(es): Vânia Alves Smith Lima/Taguay Tayussy Brandao Souza
+
+Diretor(es): Fenando Moraes
+
+Distribuidor(es): MUSIC BOX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Conteúdo Sexual , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.001917/2019-72
+
+Requerente: TÊM DENDÊ PRODUÇÕES LTDA. - ME
+
+Filme: OS DIAS QUE ESCONDEM AS NOITES (Brasil - 2019)
+
+Produtor(es): Maria Fernanda Barreiras
+
+Diretor(es): Rogerio Cavalcante e Castro
+
+Classificação Pretendida: livre
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Drogas , Violência e Linguagem Imprópria
+
+Processo: 08017.001987/2019-21
+
+Requerente: ROGERIO CAVALCANTE DE CASTRO
 
 EDUARDO DE ARAÚJO NEPOMUCENO

@@ -33,10 +33,146 @@ ROBERTO DE OLIVEIRA CAMPOS NETO
 
 ## ANEXO I — Quadro demonstrativo de cargos em comissão e funções de confiança da Unidade de Inteligência Financeira
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO/CARGO/FUNÇÃO</p></td><td><p>DAS/FG</p></td></tr><tr><td><p>UNIDADE DE INTELIGÊNCIA FINANCEIRA</p></td><td><p>1</p></td><td><p>Presidente</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão de Riscos Institucionais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Articulação Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Desenvolvimento Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE INTELIGÊNCIA FINANCEIRA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Inteligência Financeira</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Monitoramento e Risco</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Operações Especiais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DIRETORIA DE SUPERVISÃO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Fiscalização e Regulação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Processo Administrativo</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p>FG-2</p></td></tr><tr><td><p></p></td><td><p>64</p></td><td><p></p></td><td><p></p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO/CARGO/FUNÇÃO | DAS/FG |
+| --- | --- | --- | --- |
+| UNIDADE DE INTELIGÊNCIA FINANCEIRA | 1 | Presidente | DAS 101.6 |
+|  | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assistente | DAS 102.2 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| Coordenação-Geral de Gestão de Riscos Institucionais | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Articulação Institucional | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | DAS 101.5 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Desenvolvimento Institucional | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Serviço | 2 | Chefe | DAS 101.1 |
+|  | 2 |  | FG-1 |
+| Coordenação-Geral Tecnologia da Informação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| DIRETORIA DE INTELIGÊNCIA FINANCEIRA | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Inteligência Financeira | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Serviço | 2 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Gestão da Informação | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Coordenação-Geral de Monitoramento e Risco | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 2 | Chefe | DAS 101.1 |
+|  | 1 |  | FG-1 |
+| Coordenação-Geral de Operações Especiais | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 3 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| DIRETORIA DE SUPERVISÃO | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Fiscalização e Regulação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 1 |  | FG-1 |
+| Coordenação-Geral de Processo Administrativo | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 1 |  | FG-1 |
+|  | 1 |  | FG-2 |
+|  | 64 |  |  |
 
 ## ANEXO II — Estrutura regimental da Unidade de Inteligência Financeira
 
-<table><tr></tr><tr><td><p></p></td><td><p>UNIDADE</p></td><td><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td><p>DAS/FG</p></td></tr><tr><td><p></p></td><td><p>UNIDADE DE INTELIGÊNCIA FINANCEIRA</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1</p></td><td><p>Presidente</p></td><td><p>Presidente</p></td><td><p>DAS-101.6</p></td></tr><tr><td><p>2</p></td><td><p>Assessor</p></td><td><p>Assessor</p></td><td><p>DAS-102.4</p></td></tr><tr><td><p>3</p></td><td><p>Assistente</p></td><td><p>Assistente</p></td><td><p>DAS-102.2</p></td></tr><tr><td><p></p></td><td><p>Gabinete (GABIN)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p>Gabinete (Gabin)</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Gestão de Riscos Institucionais (CORIS)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5</p></td><td><p>Coordenação-Geral de Gestão de Riscos Institucionais (Coris)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>6</p></td><td><p>Divisão de Gestão de Riscos Institucionais (Diris)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>7</p></td><td><p>Serviço de Segurança Institucional (Sesei)</p></td><td><p>Chefe</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Articulação Institucional (COARI)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8</p></td><td><p>Coordenação-Geral de Articulação Institucional (Coari)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>9</p></td><td><p>Divisão de Articulação e Avaliação (Diara)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>10</p></td><td><p>Serviço de Representação Institucional (Serin)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr></table>
+|  | UNIDADE | DENOMINAÇÃO CARGO/FUNÇÃO | DAS/FG |
+| --- | --- | --- | --- |
+|  | UNIDADE DE INTELIGÊNCIA FINANCEIRA |  |  |
+| 1 | Presidente | Presidente | DAS-101.6 |
+| 2 | Assessor | Assessor | DAS-102.4 |
+| 3 | Assistente | Assistente | DAS-102.2 |
+|  | Gabinete (GABIN) |  |  |
+| 4 | Gabinete (Gabin) | Chefe de Gabinete | DAS-101.4 |
+|  | Coordenação-Geral de Gestão de Riscos Institucionais (CORIS) |  |  |
+| 5 | Coordenação-Geral de Gestão de Riscos Institucionais (Coris) | Coordenador-Geral | DAS-101.4 |
+| 6 | Divisão de Gestão de Riscos Institucionais (Diris) | Chefe de Divisão | DAS-101.2 |
+| 7 | Serviço de Segurança Institucional (Sesei) | Chefe | DAS-101.1 |
+|  | Coordenação-Geral de Articulação Institucional (COARI) |  |  |
+| 8 | Coordenação-Geral de Articulação Institucional (Coari) | Coordenador-Geral | DAS-101.4 |
+| 9 | Divisão de Articulação e Avaliação (Diara) | Chefe de Divisão | DAS-101.2 |
+| 10 | Serviço de Representação Institucional (Serin) | Chefe de Serviço | DAS-101.1 |
 
-<table><tr></tr><tr><td><p></p></td><td><p>SECRETARIA-EXECUTIVA - SECRE</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>Secretaria-Executiva</p></td><td><p>Secretário-Executivo</p></td><td><p>DAS-101.5</p></td></tr><tr><td><p></p></td><td><p>Divisão de atendimento (DIATE)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>12</p></td><td><p>Divisão de Atendimento (Diate)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>13</p></td><td><p>Assistente Técnico</p></td><td><p>Assistente Técnico</p></td><td><p>DAS -102.1</p></td></tr><tr><td><p>14</p></td><td><p>Serviço de Atendimento (Seate)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Desenvolvimento Institucional (CODES)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>15</p></td><td><p>Coordenação-Geral de Desenvolvimento Institucional (Codes)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>16</p></td><td><p>Coordenação de Gestão Estratégica (Coges)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>17</p></td><td><p>Coordenação de Gestão de Pessoas (Cogep)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>18</p></td><td><p>Divisão de Orçamento e Finanças (Diorf)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>19</p></td><td><p>Serviço de Administração e Logística (Selog)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>20</p></td><td><p>Divisão de Documentação e Arquivo (Didoc)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>21</p></td><td><p>Serviço de Documentação (Sedoc)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>22</p></td><td><p>Função Gratificada 1</p></td><td><p>Função Gratificada 1</p></td><td><p>FG-1</p></td></tr><tr><td><p>23</p></td><td><p>Função Gratificada 1</p></td><td><p>Função Gratificada 1</p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Tecnologia da Informação (COTIN)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>24</p></td><td><p>Coordenação-Geral de Tecnologia da Informação (Cotin)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>25</p></td><td><p>Assessor Técnico</p></td><td><p>Assessor Técnico</p></td><td><p>DAS-102.3</p></td></tr><tr><td><p>26</p></td><td><p>Divisão de Infraestrutura de Tecnologia da Informação (Ditin)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>27</p></td><td><p>Serviço de Suporte de Tecnologia da Informação (Setin)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p></p></td><td><p>DIRETORIA DE INTELIGÊNCIA FINANCEIRA (DIFIN)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>28</p></td><td><p>Diretoria de Inteligência Financeira (Difin)</p></td><td><p>Diretor</p></td><td><p>DAS-101.5</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Inteligência Financeira (COINF)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>29</p></td><td><p>Coordenação-Geral de Inteligência Financeira (Coinf)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>30</p></td><td><p>Coordenação de Inteligência Financeira (Cifin)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>31</p></td><td><p>Divisão de Análise Estratégica (Daest)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>32</p></td><td><p>Divisão de Análise Tática (Ditat)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>33</p></td><td><p>Serviço de Análise Estratégica (Saest)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>34</p></td><td><p>Serviço de Análise Tática (Setat)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Monitoramento e Risco (COMOR)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>35</p></td><td><p>Coordenação-Geral de Monitoramento e Risco (Comor)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>36</p></td><td><p>Coordenação de Intercâmbio (Coint)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>37</p></td><td><p>Chefe da Divisão de Monitoramento e Risco (Dimor)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>38</p></td><td><p>Chefe de Serviço de Monitoramento e Risco (Semor)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>39</p></td><td><p>Chefe de Serviço de Intercâmbio (Seint)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>40</p></td><td><p>Função Gratificada</p></td><td><p>Função Gratificada 1</p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Gestão da Informação (COGIN)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>41</p></td><td><p>Coordenação-Geral de Gestão da Informação (Cogin)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>42</p></td><td><p>Assessor Técnico</p></td><td><p>Assessor Técnico</p></td><td><p>DAS -102.3</p></td></tr><tr><td><p>43</p></td><td><p>Divisão de Análise de Dados (Diana)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>44</p></td><td><p>Divisão de Modelagem Preditiva (Dimop)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>45</p></td><td><p>Serviço de Análise de Dados (Serad)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Operações Especiais (COESP)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>46</p></td><td><p>Coordenação-Geral de Operações Especiais (Coesp)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>47</p></td><td><p>Coordenação de Operações Especiais (Copes)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>48</p></td><td><p>Divisão de Estudos Estratégicos (Diest)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>49</p></td><td><p>Divisão de Análise Operacional (Diaop)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>50</p></td><td><p>Divisão de Operações Integradas (Diopi)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>51</p></td><td><p>Serviço de Operações Integradas (Seopi)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p></p></td><td><p>DIRETORIA DE SUPERVISÃO (DISUP)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>52</p></td><td><p>Diretoria de Supervisão</p></td><td><p>Diretor</p></td><td><p>DAS-101.5</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Fiscalização e Regulação (Cofir)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>53</p></td><td><p>Coordenação-Geral de Fiscalização e Regulação (Cofir)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>54</p></td><td><p>Coordenação de Fiscalização e Regulação (Cofis)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>55</p></td><td><p>Divisão de Fiscalização (Difis)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>56</p></td><td><p>Divisão de Regulação (Direg)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>57</p></td><td><p>Serviço de Fiscalização e Regulação (Sefir)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>58</p></td><td><p>Função Gratificada 1</p></td><td><p>Função Gratificada 1</p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>Coordenação-Geral de Processo Administrativo (COPAD)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>59</p></td><td><p>Coordenação-Geral de Processo Administrativo (Copad)</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>60</p></td><td><p>Coordenação de Processo Administrativo Sancionador (Copas)</p></td><td><p>Coordenador</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>61</p></td><td><p>Divisão de Autuação e Controle de Processo Administrativo Sancionador (Dipas)</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS-101.2</p></td></tr><tr><td><p>62</p></td><td><p>Serviço de Controle de Processos (Secon)</p></td><td><p>Chefe de Serviço</p></td><td><p>DAS-101.1</p></td></tr><tr><td><p>63</p></td><td><p>Função Gratificada 1</p></td><td><p>Função Gratificada 1</p></td><td><p>FG-1</p></td></tr><tr><td><p>64</p></td><td><p>Função Gratificada 2</p></td><td><p>Função Gratificada 2</p></td><td><p>FG-2</p></td></tr><tr><td></td></tr></table>
+|  | SECRETARIA-EXECUTIVA - SECRE |  |  |
+| --- | --- | --- | --- |
+| 11 | Secretaria-Executiva | Secretário-Executivo | DAS-101.5 |
+|  | Divisão de atendimento (DIATE) |  |  |
+| 12 | Divisão de Atendimento (Diate) | Chefe de Divisão | DAS-101.2 |
+| 13 | Assistente Técnico | Assistente Técnico | DAS -102.1 |
+| 14 | Serviço de Atendimento (Seate) | Chefe de Serviço | DAS-101.1 |
+|  | Coordenação-Geral de Desenvolvimento Institucional (CODES) |  |  |
+| 15 | Coordenação-Geral de Desenvolvimento Institucional (Codes) | Coordenador-Geral | DAS-101.4 |
+| 16 | Coordenação de Gestão Estratégica (Coges) | Coordenador | DAS-101.3 |
+| 17 | Coordenação de Gestão de Pessoas (Cogep) | Coordenador | DAS-101.3 |
+| 18 | Divisão de Orçamento e Finanças (Diorf) | Chefe de Divisão | DAS-101.2 |
+| 19 | Serviço de Administração e Logística (Selog) | Chefe de Serviço | DAS-101.1 |
+| 20 | Divisão de Documentação e Arquivo (Didoc) | Chefe de Divisão | DAS-101.2 |
+| 21 | Serviço de Documentação (Sedoc) | Chefe de Serviço | DAS-101.1 |
+| 22 | Função Gratificada 1 | Função Gratificada 1 | FG-1 |
+| 23 | Função Gratificada 1 | Função Gratificada 1 | FG-1 |
+|  | Coordenação-Geral de Tecnologia da Informação (COTIN) |  |  |
+| 24 | Coordenação-Geral de Tecnologia da Informação (Cotin) | Coordenador-Geral | DAS-101.4 |
+| 25 | Assessor Técnico | Assessor Técnico | DAS-102.3 |
+| 26 | Divisão de Infraestrutura de Tecnologia da Informação (Ditin) | Chefe de Divisão | DAS-101.2 |
+| 27 | Serviço de Suporte de Tecnologia da Informação (Setin) | Chefe de Serviço | DAS-101.1 |
+|  | DIRETORIA DE INTELIGÊNCIA FINANCEIRA (DIFIN) |  |  |
+| 28 | Diretoria de Inteligência Financeira (Difin) | Diretor | DAS-101.5 |
+|  | Coordenação-Geral de Inteligência Financeira (COINF) |  |  |
+| 29 | Coordenação-Geral de Inteligência Financeira (Coinf) | Coordenador-Geral | DAS-101.4 |
+| 30 | Coordenação de Inteligência Financeira (Cifin) | Coordenador | DAS-101.3 |
+| 31 | Divisão de Análise Estratégica (Daest) | Chefe de Divisão | DAS-101.2 |
+| 32 | Divisão de Análise Tática (Ditat) | Chefe de Divisão | DAS-101.2 |
+| 33 | Serviço de Análise Estratégica (Saest) | Chefe de Serviço | DAS-101.1 |
+| 34 | Serviço de Análise Tática (Setat) | Chefe de Serviço | DAS-101.1 |
+|  | Coordenação-Geral de Monitoramento e Risco (COMOR) |  |  |
+| 35 | Coordenação-Geral de Monitoramento e Risco (Comor) | Coordenador-Geral | DAS-101.4 |
+| 36 | Coordenação de Intercâmbio (Coint) | Coordenador | DAS-101.3 |
+| 37 | Chefe da Divisão de Monitoramento e Risco (Dimor) | Chefe de Divisão | DAS-101.2 |
+| 38 | Chefe de Serviço de Monitoramento e Risco (Semor) | Chefe de Serviço | DAS-101.1 |
+| 39 | Chefe de Serviço de Intercâmbio (Seint) | Chefe de Serviço | DAS-101.1 |
+| 40 | Função Gratificada | Função Gratificada 1 | FG-1 |
+|  | Coordenação-Geral de Gestão da Informação (COGIN) |  |  |
+| 41 | Coordenação-Geral de Gestão da Informação (Cogin) | Coordenador-Geral | DAS-101.4 |
+| 42 | Assessor Técnico | Assessor Técnico | DAS -102.3 |
+| 43 | Divisão de Análise de Dados (Diana) | Chefe de Divisão | DAS-101.2 |
+| 44 | Divisão de Modelagem Preditiva (Dimop) | Chefe de Divisão | DAS-101.2 |
+| 45 | Serviço de Análise de Dados (Serad) | Chefe de Serviço | DAS-101.1 |
+|  | Coordenação-Geral de Operações Especiais (COESP) |  |  |
+| 46 | Coordenação-Geral de Operações Especiais (Coesp) | Coordenador-Geral | DAS-101.4 |
+| 47 | Coordenação de Operações Especiais (Copes) | Coordenador | DAS-101.3 |
+| 48 | Divisão de Estudos Estratégicos (Diest) | Chefe de Divisão | DAS-101.2 |
+| 49 | Divisão de Análise Operacional (Diaop) | Chefe de Divisão | DAS-101.2 |
+| 50 | Divisão de Operações Integradas (Diopi) | Chefe de Divisão | DAS-101.2 |
+| 51 | Serviço de Operações Integradas (Seopi) | Chefe de Serviço | DAS-101.1 |
+|  | DIRETORIA DE SUPERVISÃO (DISUP) |  |  |
+| 52 | Diretoria de Supervisão | Diretor | DAS-101.5 |
+|  | Coordenação-Geral de Fiscalização e Regulação (Cofir) |  |  |
+| 53 | Coordenação-Geral de Fiscalização e Regulação (Cofir) | Coordenador-Geral | DAS-101.4 |
+| 54 | Coordenação de Fiscalização e Regulação (Cofis) | Coordenador | DAS-101.3 |
+| 55 | Divisão de Fiscalização (Difis) | Chefe de Divisão | DAS-101.2 |
+| 56 | Divisão de Regulação (Direg) | Chefe de Divisão | DAS-101.2 |
+| 57 | Serviço de Fiscalização e Regulação (Sefir) | Chefe de Serviço | DAS-101.1 |
+| 58 | Função Gratificada 1 | Função Gratificada 1 | FG-1 |
+|  | Coordenação-Geral de Processo Administrativo (COPAD) |  |  |
+| 59 | Coordenação-Geral de Processo Administrativo (Copad) | Coordenador-Geral | DAS-101.4 |
+| 60 | Coordenação de Processo Administrativo Sancionador (Copas) | Coordenador | DAS-101.3 |
+| 61 | Divisão de Autuação e Controle de Processo Administrativo Sancionador (Dipas) | Chefe de Divisão | DAS-101.2 |
+| 62 | Serviço de Controle de Processos (Secon) | Chefe de Serviço | DAS-101.1 |
+| 63 | Função Gratificada 1 | Função Gratificada 1 | FG-1 |
+| 64 | Função Gratificada 2 | Função Gratificada 2 | FG-2 |

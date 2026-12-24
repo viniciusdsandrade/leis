@@ -29,7 +29,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>SERRA SUL INDUSTRIA E COMERCIO LTDA</p></td>      <td rowspan="1" colspan="1"><p>42.489.239/0002-06</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 22 | SERRA SUL INDUSTRIA E COMERCIO LTDA | 42.489.239/0002-06 |
 
 ".
 

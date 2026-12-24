@@ -41,7 +41,15 @@ BANCO DE TECIDO MUSCULOESQUELÉTICO: 24.15
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 52 05 RS 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II -Denominação: Associação Hospitalar Beneficente São Vicente de Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 92.021.062/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2246988</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Teixeira Soares, 808, Centro, Passo Fundo - RS, CEP: 99.010-080.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 52 05 RS 07
+
+II -Denominação: Associação Hospitalar Beneficente São Vicente de Paulo
+
+III - CNPJ: 92.021.062/0001-06
+
+IV - CNES: 2246988
+
+V - Endereço: Rua Teixeira Soares, 808, Centro, Passo Fundo - RS, CEP: 99.010-080.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

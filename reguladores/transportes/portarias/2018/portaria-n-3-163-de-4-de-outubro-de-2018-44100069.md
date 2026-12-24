@@ -33,7 +33,9 @@ HENRIQUE OLIVEIRA MENDES
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Unidade da Federação: ESPÍRITO SANTO</p>  			<p>Processo n.º 50000.039985/2017-98</p> 			</td> 		</tr> 	</tbody> </table>
+Unidade da Federação: ESPÍRITO SANTO
+
+Processo n.º 50000.039985/2017-98
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª Alteração
 
@@ -41,10 +43,19 @@ Relação de Empreendimentos
 
 A - Programa de Conservação da Malha Rodoviária Estadual
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Serviço</p> 			</td> 			<td> 			<p>Custo (R$ 1,00)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01. Conservação de rodovias, numa extensão total de 6.565,084 km</p> 			</td> 			<td> 			<p>28.010.805,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total do Programa</p> 			</td> 			<td> 			<p>28.010.805,98</p> 			</td> 		</tr> 	</tbody> </table>
+| Serviço | Custo (R$ 1,00) |
+| --- | --- |
+| 01. Conservação de rodovias, numa extensão total de 6.565,084 km | 28.010.805,98 |
+| Total do Programa | 28.010.805,98 |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Discriminação</p> 			</td> 			<td colspan="4"> 			<p>Trimestres</p> 			</td> 			<td> 			<p>Total Programa</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>1º</p> 			</td> 			<td> 			<p>2º</p> 			</td> 			<td> 			<p>3º</p> 			</td> 			<td> 			<p>4º</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Programa de Conservação da Malha Rodoviária</p> 			</td> 			<td> 			<p>3.369.723,19</p> 			</td> 			<td> 			<p>7.343.526,91</p> 			</td> 			<td> 			<p>7.083.301,21</p> 			</td> 			<td> 			<p>10.214.254,67</p> 			</td> 			<td> 			<p>28.010.805,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total da Unidade da Federação</p> 			</td> 			<td> 			<p>3.369.723,19</p> 			</td> 			<td> 			<p>7.343.526,91</p> 			</td> 			<td> 			<p>7.083.301,21</p> 			</td> 			<td> 			<p>10.214.254,67</p> 			</td> 			<td> 			<p>28.010.805,98</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestres</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Programa de Conservação da Malha Rodoviária</td><td>3.369.723,19</td><td>7.343.526,91</td><td>7.083.301,21</td><td>10.214.254,67</td><td>28.010.805,98</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>3.369.723,19</td><td>7.343.526,91</td><td>7.083.301,21</td><td>10.214.254,67</td><td>28.010.805,98</td></tr>
+</table>

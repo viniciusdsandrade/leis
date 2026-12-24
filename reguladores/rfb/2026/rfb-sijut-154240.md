@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154240
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154240/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154240"
-sha256_texto: "bc11a5025ba4e31b1e523d5d9b7067374740b25f9559b3ac86ff3b7580028a5f"
+sha256_texto: "0d002c6dd381d9ad6346718aa02530201eb10a28047e01d30753e936c084f0d3"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/REC nº 30, de 22 de outubro de 2026
@@ -27,13 +27,17 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso da atrib
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO Nº</p>    </td>   </tr>   <tr>    <td>    <p>MARCONE SANTOS DO    NASCIMENTO</p>    </td>    <td>    <p>XXX.550.014-XX</p>    </td>    <td>    <p>13083.136278/2026-31</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| MARCONE SANTOS DO NASCIMENTO | XXX.550.014-XX | 13083.136278/2026-31 |
 
 **Art. 2º** Incluir no Registro de Ajudantes de Despachantes Aduaneiros, a seguinte pessoa física:
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO Nº</p>    </td>   </tr>   <tr>    <td>    <p>CINTIA MOREIRA DE    LUNA</p>    </td>    <td>    <p>XXX.255.004-XX</p>    </td>    <td>    <p>15771.720993/2026-23</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| CINTIA MOREIRA DE LUNA | XXX.255.004-XX | 15771.720993/2026-23 |
 
 **Art. 3º** O Despachante Aduaneiro e a Ajudante de Despachante Aduaneiro supramencionados deverão incluir seus dados cadastrais, mediante utilização de certificado digital, nos Cadastros de Despachantes Aduaneiros e de Ajudantes de Despachantes Aduaneiros do Portal Único de Comércio Exterior (Pucomex), para fins de efetivação no Registro Informatizado de Despachantes Aduaneiros e no Registro Informatizado de Ajudantes de Despachantes Aduaneiros, cujos números de registro corresponderão ao mesmos números de seus Cadastros de Pessoa Física (CPF), na Receita Federal do Brasil, de acordo com o parágrafo 2º do art. 9º da IN-RFB nº 1.273, de 06 de junho de 2012.
 

@@ -29,4 +29,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>CAETANOS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000218188201800</p></td><td><p>81785125</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>10122201545250001</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CAETANOS | FUNDO MUNICIPAL DE SAUDE | 36000218188201800 | 81785125 | 300.000,00 | 300.000,00 | 10122201545250001 |

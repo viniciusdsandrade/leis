@@ -21,7 +21,10 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arapiraca/AL</p></td>      <td rowspan="1" colspan="1"><p>06 e 07 de dezembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maceió/AL</p></td>      <td rowspan="1" colspan="1"><p>08 a 10 de dezembro de 2021</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Arapiraca/AL | 06 e 07 de dezembro de 2021 |
+| Maceió/AL | 08 a 10 de dezembro de 2021 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

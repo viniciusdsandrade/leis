@@ -39,7 +39,37 @@ DEMONSTRAÇÕES CONSOLIDADAS
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 10 (IASB - BV 2012)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atingindo o objetivo</p></td>      <td rowspan="1" colspan="1"><p>2 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>4 - 4B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTROLE</p></td>      <td rowspan="1" colspan="1"><p>5 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poder</p></td>      <td rowspan="1" colspan="1"><p>10 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Retornos</p></td>      <td rowspan="1" colspan="1"><p>15 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação entre poder e retornos</p></td>      <td rowspan="1" colspan="1"><p>17 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUISITOS CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>19 - 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação de não controladores</p></td>      <td rowspan="1" colspan="1"><p>22 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perda de controle</p></td>      <td rowspan="1" colspan="1"><p>25 - 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - Definição de termos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE B - Guia de aplicação</p></td>      <td rowspan="1" colspan="1"><p>B1 - B99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação do controle</p></td>      <td rowspan="1" colspan="1"><p>B2 - B85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetivo e estrutura de investida</p></td>      <td rowspan="1" colspan="1"><p>B5 - B8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poder</p></td>      <td rowspan="1" colspan="1"><p>B9 - B54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exposição a, ou direitos sobre, retornos variáveis de investida</p></td>      <td rowspan="1" colspan="1"><p>B55 - B57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação entre poder e retornos</p></td>      <td rowspan="1" colspan="1"><p>B58 - B73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relacionamento com outras partes</p></td>      <td rowspan="1" colspan="1"><p>B73 - B85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Controle de ativos especificados</p></td>      <td rowspan="1" colspan="1"><p>B76 - B79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação contínua</p></td>      <td rowspan="1" colspan="1"><p>B80 - B85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos contábeis</p></td>      <td rowspan="1" colspan="1"><p>B86 - B99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimentos de consolidação</p></td>      <td rowspan="1" colspan="1"><p>B86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Políticas contábeis uniformes</p></td>      <td rowspan="1" colspan="1"><p>B87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração</p></td>      <td rowspan="1" colspan="1"><p>B88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direitos de voto potenciais</p></td>      <td rowspan="1" colspan="1"><p>B89 - B91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data das demonstrações contábeis</p></td>      <td rowspan="1" colspan="1"><p>B92 - B93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação de não controladores</p></td>      <td rowspan="1" colspan="1"><p>B94 - B96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perda de controle</p></td>      <td rowspan="1" colspan="1"><p>B97 - B99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE C - Data de vigência e transição</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 3 |
+| Atingindo o objetivo | 2 - 3 |
+| ALCANCE | 4 - 4B |
+| CONTROLE | 5 - 19 |
+| Poder | 10 - 14 |
+| Retornos | 15 - 16 |
+| Relação entre poder e retornos | 17 - 18 |
+| REQUISITOS CONTÁBEIS | 19 - 26 |
+| Participação de não controladores | 22 - 24 |
+| Perda de controle | 25 - 26 |
+| APÊNDICE A - Definição de termos |  |
+| APÊNDICE B - Guia de aplicação | B1 - B99 |
+| Avaliação do controle | B2 - B85 |
+| Objetivo e estrutura de investida | B5 - B8 |
+| Poder | B9 - B54 |
+| Exposição a, ou direitos sobre, retornos variáveis de investida | B55 - B57 |
+| Relação entre poder e retornos | B58 - B73 |
+| Relacionamento com outras partes | B73 - B85 |
+| Controle de ativos especificados | B76 - B79 |
+| Avaliação contínua | B80 - B85 |
+| Requisitos contábeis | B86 - B99 |
+| Procedimentos de consolidação | B86 |
+| Políticas contábeis uniformes | B87 |
+| Mensuração | B88 |
+| Direitos de voto potenciais | B89 - B91 |
+| Data das demonstrações contábeis | B92 - B93 |
+| Participação de não controladores | B94 - B96 |
+| Perda de controle | B97 - B99 |
+| APÊNDICE C - Data de vigência e transição |  |
 
 Objetivo
 

@@ -23,6 +23,12 @@ CONSIDERANDO o que consta no Processo nº. 23137.001309.2021-18, de 28/10/2021, 
 
 DOAR bens patrimoniais do Campus Pau dos Ferros deste Instituto Federal, constantes no processo supracitado, conforme descrição no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº PATRIMÔNIO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>275290</p></td>      <td rowspan="1" colspan="1"><p>R CONDICIONADO 48.000 BTU S. Marca: Midea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>305101</p></td>      <td rowspan="1" colspan="1"><p>AR CONDICIONADO CENTRAL, 48.000 BTU'S, Marca: ELGIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>148728</p></td>      <td rowspan="1" colspan="1"><p>APARELHO AR CONDICIONADO, CAPACIDADE 36000 BTU/H. Marca: BOSCH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>305100</p></td>      <td rowspan="1" colspan="1"><p>APARELHO AR CONDICIONADO, CAPACIDADE DE REFRIGERAÇÃO 9000 BTU/H. MARCA: SAMSUNG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140422</p></td>      <td rowspan="1" colspan="1"><p>APARELHO AR CONDICIONADO, CAPACIDADE REFRIGERAÇÃO 18.000 BTU/H, MARCA: LG</p></td>     </tr>    </tbody>   </table>
+| Nº PATRIMÔNIO | DESCRIÇÃO |
+| --- | --- |
+| 275290 | R CONDICIONADO 48.000 BTU S. Marca: Midea |
+| 305101 | AR CONDICIONADO CENTRAL, 48.000 BTU'S, Marca: ELGIN |
+| 148728 | APARELHO AR CONDICIONADO, CAPACIDADE 36000 BTU/H. Marca: BOSCH |
+| 305100 | APARELHO AR CONDICIONADO, CAPACIDADE DE REFRIGERAÇÃO 9000 BTU/H. MARCA: SAMSUNG |
+| 140422 | APARELHO AR CONDICIONADO, CAPACIDADE REFRIGERAÇÃO 18.000 BTU/H, MARCA: LG |
 
 RADYFRAN NASCIMENTO DE FRANÇA

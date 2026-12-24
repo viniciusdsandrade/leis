@@ -25,7 +25,25 @@ A DIRETORIA DE DESENVOLVIMENTO SETORIAL, no uso da competência que lhe confere 
 
 Anexo - Relatório de Divulgação de Resultados
 
-<table><tr></tr><tr><td><p>DIRETORIA: Diretoria de Desenvolvimento Setorial</p></td></tr><tr><td><p>PERÍODO DO TELETRABALHO:</p></td><td><p>01/04/2020 A 30/06/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE</p><p>ADMINISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>01/2019</p></td><td><p>COAEP/GEEIQ</p></td><td><p>1</p></td><td><p>112%</p></td></tr><tr><td><p>02/2019</p></td><td><p>COIME/GEEIQ</p></td><td><p>3</p></td><td><p>136%</p></td></tr><tr><td><p>03/2019</p></td><td><p>COAEO/GEEIQ</p></td><td><p>1</p></td><td><p>169%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COAIM/GEIRS</p></td><td><p>8</p></td><td><p>105%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COARE/GEIRS</p></td><td><p>2</p></td><td><p>104%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COGED/GEIRS</p></td><td><p>2</p></td><td><p>101%</p></td></tr><tr><td><p>01/2018</p></td><td><p>NÚCLEOS</p></td><td><p>29</p></td><td><p>108%</p></td></tr><tr><td><p>01/2019</p></td><td><p>COEAD/GEIRS</p></td><td><p>1</p></td><td><p>100%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COREP/GASNT</p></td><td><p>2</p></td><td><p>131%</p></td></tr><tr><td><p>02/2018</p></td><td><p>COCTT/GASNT</p></td><td><p>1</p></td><td><p>103%</p></td></tr><tr><td><p>01/2019</p></td><td><p>ASSNT/DIRAD-DIDES</p></td><td><p>1</p></td><td><p>102%</p></td></tr><tr><td><p>03/2019</p></td><td><p>CODAD/GEPIN</p></td><td><p>2</p></td><td><p>108%</p></td></tr><tr><td><p>05/2019</p></td><td><p>GEPIN</p></td><td><p>1</p></td><td><p>156%</p></td></tr><tr><td><p>03/2019</p></td><td><p>COEST/GEPIN</p></td><td><p>2</p></td><td><p>106%</p></td></tr><tr><td><p>04/2019</p></td><td><p>COINE/GEPIN</p></td><td><p>3</p></td><td><p>113%</p></td></tr></table>
+| DIRETORIA: Diretoria de Desenvolvimento Setorial |  |  |  |
+| --- | --- | --- | --- |
+| PERÍODO DO TELETRABALHO: | 01/04/2020 A 30/06/2020 |  |  |
+| Nº DO PLANO DE TRABALHO | UNIDADE<br>ADMINISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 01/2019 | COAEP/GEEIQ | 1 | 112% |
+| 02/2019 | COIME/GEEIQ | 3 | 136% |
+| 03/2019 | COAEO/GEEIQ | 1 | 169% |
+| 01/2018 | COAIM/GEIRS | 8 | 105% |
+| 01/2018 | COARE/GEIRS | 2 | 104% |
+| 01/2018 | COGED/GEIRS | 2 | 101% |
+| 01/2018 | NÚCLEOS | 29 | 108% |
+| 01/2019 | COEAD/GEIRS | 1 | 100% |
+| 01/2018 | COREP/GASNT | 2 | 131% |
+| 02/2018 | COCTT/GASNT | 1 | 103% |
+| 01/2019 | ASSNT/DIRAD-DIDES | 1 | 102% |
+| 03/2019 | CODAD/GEPIN | 2 | 108% |
+| 05/2019 | GEPIN | 1 | 156% |
+| 03/2019 | COEST/GEPIN | 2 | 106% |
+| 04/2019 | COINE/GEPIN | 3 | 113% |
 
 RODRIGO RODRIGUES DE AGUIAR
 

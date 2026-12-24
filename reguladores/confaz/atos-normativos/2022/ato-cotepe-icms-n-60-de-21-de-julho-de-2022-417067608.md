@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 **Art. 1º** O campo referente ao Estado de Minas Gerais, com o item 1, fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 3, de 13 de janeiro de 2022, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada:MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>10.144.628/0004-67</p></td>      <td rowspan="1" colspan="1"><p>PETROBRAS BIOCOMBUSTIVEL S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.07.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada:MINAS GERAIS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>MG</td><td>10.144.628/0004-67</td><td>PETROBRAS BIOCOMBUSTIVEL S/A</td><td>1º.07.2022</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

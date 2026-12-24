@@ -41,4 +41,27 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>TIPO DE REPASSE</p></td><td><p>Tipo de CEO</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>290650</p></td><td><p>BA</p></td><td><p>CANDEIAS</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5993709</p></td><td><p>R$17.600,00</p></td></tr><tr><td><p>290930</p></td><td><p>BA</p></td><td><p>CORRENTINA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>4024958</p></td><td><p>R$13.200,00</p></td></tr><tr><td><p>291470</p></td><td><p>BA</p></td><td><p>ITABERABA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>3858758</p></td><td><p>R$15.400,00</p></td></tr><tr><td><p>291560</p></td><td><p>BA</p></td><td><p>ITAMARAJU</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>6521754</p></td><td><p>R$13.200,00</p></td></tr><tr><td><p>292550</p></td><td><p>BA</p></td><td><p>PRADO</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>5060613</p></td><td><p>R$16.500,00</p></td></tr><tr><td><p>230800</p></td><td><p>CE</p></td><td><p>MASSAPÊ</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>3694682</p></td><td><p>R$11.550,00</p></td></tr><tr><td><p>520620</p></td><td><p>GO</p></td><td><p>CRISTALINA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>2438321</p></td><td><p>R$17.600,00</p></td></tr><tr><td><p>522045</p></td><td><p>GO</p></td><td><p>SENADOR CANEDO</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5681677</p></td><td><p>R$19.800,00</p></td></tr><tr><td><p>210550</p></td><td><p>MA</p></td><td><p>JOÃO LISBOA</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>6201539</p></td><td><p>R$8.250,00</p></td></tr><tr><td><p>210990</p></td><td><p>MA</p></td><td><p>SANTA INÊS</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5005388</p></td><td><p>R$17.600,00</p></td></tr><tr><td><p>313580</p></td><td><p>MG</p></td><td><p>JEQUITINHONHA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>6200397</p></td><td><p>R$13.200,00</p></td></tr><tr><td><p>500290</p></td><td><p>MS</p></td><td><p>CASSILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>5608767</p></td><td><p>R$13.200,00</p></td></tr><tr><td><p>510410</p></td><td><p>MT</p></td><td><p>GUARANTÃ DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5307155</p></td><td><p>R$11.000,00</p></td></tr><tr><td><p>150172</p></td><td><p>PA</p></td><td><p>BRASIL NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>6823009</p></td><td><p>R$11.550,00</p></td></tr><tr><td><p>251090</p></td><td><p>PB</p></td><td><p>PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>6806864</p></td><td><p>R$9.900,00</p></td></tr><tr><td><p>251650</p></td><td><p>PB</p></td><td><p>TAPEROÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5006651</p></td><td><p>R$19.800,00</p></td></tr><tr><td><p>330080</p></td><td><p>RJ</p></td><td><p>CACHOEIRAS DE MACACU</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>3890481</p></td><td><p>R$13.200,00</p></td></tr><tr><td><p>330550</p></td><td><p>RJ</p></td><td><p>SAQUAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>2274205</p></td><td><p>R$13.200,00</p></td></tr><tr><td><p>280120</p></td><td><p>SE</p></td><td><p>CANINDÉ DE SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>6086128</p></td><td><p>R$19.800,00</p></td></tr><tr><td><p>351560</p></td><td><p>SP</p></td><td><p>FERNANDO PRESTES</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>2036029</p></td><td><p>R$8.250,00</p></td></tr><tr><td><p>352930</p></td><td><p>SP</p></td><td><p>MATÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>2091062</p></td><td><p>R$17.600,00</p></td></tr><tr><td><p>355070</p></td><td><p>SP</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>2766086</p></td><td><p>R$13.200,00</p></td></tr></table>
+| IBGE | UF | Município | TIPO DE REPASSE | Tipo de CEO | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 290650 | BA | CANDEIAS | MUNICIPAL | 2 | 5993709 | R$17.600,00 |
+| 290930 | BA | CORRENTINA | MUNICIPAL | 2 | 4024958 | R$13.200,00 |
+| 291470 | BA | ITABERABA | MUNICIPAL | 2 | 3858758 | R$15.400,00 |
+| 291560 | BA | ITAMARAJU | MUNICIPAL | 2 | 6521754 | R$13.200,00 |
+| 292550 | BA | PRADO | MUNICIPAL | 1 | 5060613 | R$16.500,00 |
+| 230800 | CE | MASSAPÊ | MUNICIPAL | 1 | 3694682 | R$11.550,00 |
+| 520620 | GO | CRISTALINA | MUNICIPAL | 2 | 2438321 | R$17.600,00 |
+| 522045 | GO | SENADOR CANEDO | MUNICIPAL | 2 | 5681677 | R$19.800,00 |
+| 210550 | MA | JOÃO LISBOA | MUNICIPAL | 1 | 6201539 | R$8.250,00 |
+| 210990 | MA | SANTA INÊS | MUNICIPAL | 2 | 5005388 | R$17.600,00 |
+| 313580 | MG | JEQUITINHONHA | MUNICIPAL | 2 | 6200397 | R$13.200,00 |
+| 500290 | MS | CASSILÂNDIA | MUNICIPAL | 1 | 5608767 | R$13.200,00 |
+| 510410 | MT | GUARANTÃ DO NORTE | MUNICIPAL | 2 | 5307155 | R$11.000,00 |
+| 150172 | PA | BRASIL NOVO | MUNICIPAL | 1 | 6823009 | R$11.550,00 |
+| 251090 | PB | PAULISTA | MUNICIPAL | 1 | 6806864 | R$9.900,00 |
+| 251650 | PB | TAPEROÁ | MUNICIPAL | 2 | 5006651 | R$19.800,00 |
+| 330080 | RJ | CACHOEIRAS DE MACACU | MUNICIPAL | 2 | 3890481 | R$13.200,00 |
+| 330550 | RJ | SAQUAREMA | MUNICIPAL | 2 | 2274205 | R$13.200,00 |
+| 280120 | SE | CANINDÉ DE SÃO FRANCISCO | MUNICIPAL | 2 | 6086128 | R$19.800,00 |
+| 351560 | SP | FERNANDO PRESTES | MUNICIPAL | 1 | 2036029 | R$8.250,00 |
+| 352930 | SP | MATÃO | MUNICIPAL | 2 | 2091062 | R$17.600,00 |
+| 355070 | SP | SÃO SEBASTIÃO | MUNICIPAL | 2 | 2766086 | R$13.200,00 |

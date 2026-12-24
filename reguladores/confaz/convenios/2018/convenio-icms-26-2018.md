@@ -31,7 +31,18 @@ C O N V Ê N I O
 
 “
 
-<table><thead><tr><td rowspan="2"> <p><strong>Item</strong></p> </td> <td rowspan="2"> <p><strong>Fármacos</strong></p> </td> <td> <p><strong>NCM</strong></p> </td> <td rowspan="2"> <p><strong>Medicamentos</strong></p> </td> <td> <p><strong>NCM</strong></p> </td> </tr></thead><tbody><tr><td> <p><strong>Fármacos</strong></p> </td> <td> <p><strong>Medicamentos</strong></p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Adalimumabe</p> </td> <td> <p>2942.00.00</p> </td> <td> <p>Adalimumabe - injetável - 40mg - por seringa preenchida, caneta aplicadora ou frasco-ampola</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>Somatropina</p> </td> <td> <p>2937.11.00</p> </td> <td> <p>Somatropina - 4 UI - injetável - por frasco-ampola</p> </td> <td> <p>3003.39.11/ 3004.39.11</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Somatropina - 12 UI - Injetável - por frasco-ampola</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Somatropina - 15 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Somatropina - 16 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Somatropina - 18 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Somatropina - 24 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Somatropina - 30 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"><strong>Item</strong></td><td rowspan="2"><strong>Fármacos</strong></td><td><strong>NCM</strong></td><td rowspan="2"><strong>Medicamentos</strong></td><td><strong>NCM</strong></td></tr>
+<tr><td><strong>Fármacos</strong></td><td><strong>Medicamentos</strong></td></tr>
+<tr><td>3</td><td>Adalimumabe</td><td>2942.00.00</td><td>Adalimumabe - injetável - 40mg - por seringa preenchida, caneta aplicadora ou frasco-ampola</td><td>3002.10.39</td></tr>
+<tr><td>96</td><td>Somatropina</td><td>2937.11.00</td><td>Somatropina - 4 UI - injetável - por frasco-ampola</td><td>3003.39.11/ 3004.39.11</td></tr>
+<tr><td></td><td></td><td></td><td>Somatropina - 12 UI - Injetável - por frasco-ampola</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Somatropina - 15 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Somatropina - 16 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Somatropina - 18 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Somatropina - 24 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Somatropina - 30 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida</td><td></td></tr>
+</table>
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49705"
-sha256_texto: "c6be4b31837835ff443e656c07deea0909b4a8ed725f82babe64fe26ba542d2d"
+sha256_texto: "7d3ca2cda85e0e7f9767e6611a14a6cd7944917bff1255b204554b856e25d342"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 8, de 4 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA/SP, no uso de sua competênc
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>MICHEL FRANCISCO BORGES </p>    </td>    <td>    <p>216.973.258-66 </p>    </td>    <td>    <p>10831.724315/2013-40 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| MICHEL FRANCISCO BORGES | 216.973.258-66 | 10831.724315/2013-40 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

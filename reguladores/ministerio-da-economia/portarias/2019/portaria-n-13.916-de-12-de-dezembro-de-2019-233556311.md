@@ -33,7 +33,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>93.042</p></td></tr><tr><td><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>100.000</p></td></tr><tr><td><p>Total</p></td><td><p>193.042</p></td></tr></table>
+| ÓRGÃOS | Até Dez |
+| --- | --- |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 93.042 |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 100.000 |
+| Total | 193.042 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

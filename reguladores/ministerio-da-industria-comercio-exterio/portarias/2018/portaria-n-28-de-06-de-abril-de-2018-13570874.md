@@ -23,7 +23,13 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 **Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Pixel TI Indústria e Comércio e Produtos Eletrônicos Ltda, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 05.554.082/0001-30, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Modelo</p></td></tr><tr><td><p>Acionador infravermelho microcontrolado IoT</p></td><td><p>CMA130Z.</p></td></tr><tr><td><p>Acionador de motor microcontrolado IoT.</p></td><td><p>C020LOAD</p></td></tr><tr><td><p>Acionador de chave microcontrolado IoT.</p></td><td><p>CMA140Z.</p></td></tr><tr><td><p>Acionador de fogão microcontrolado IoT.</p></td><td><p>C023ACIF.</p></td></tr><tr><td><p>Acionador de fechadura microcontrolada IoT.</p></td><td><p>C021LOCK.</p></td></tr></table>
+| Produto | Modelo |
+| --- | --- |
+| Acionador infravermelho microcontrolado IoT | CMA130Z. |
+| Acionador de motor microcontrolado IoT. | C020LOAD |
+| Acionador de chave microcontrolado IoT. | CMA140Z. |
+| Acionador de fogão microcontrolado IoT. | C023ACIF. |
+| Acionador de fechadura microcontrolada IoT. | C021LOCK. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

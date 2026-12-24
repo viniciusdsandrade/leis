@@ -25,11 +25,19 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 5ª REGIÃO, com abra
 
 **Art. 2º** - A receita será realizada mediante a arrecadação da receita total:
 
-<table><tr></tr><tr><td><p>6.2.1.1.01</p></td><td><p>RECEITA CORRENTE</p></td><td><p>2.980.000,00</p></td></tr><tr><td><p>6.2.1.1.01.01</p></td><td><p>Contribuições</p></td><td><p>2. 779.675,27</p></td></tr><tr><td><p>6.2.1.1.01.04</p></td><td><p>Exploração Serviços</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.2.1.1.01.05</p></td><td><p>Financeiras</p></td><td><p>195.324,73</p></td></tr><tr><td></td><td><p>TOTAL RECEITA</p></td><td><p>2.980.000,00</p></td></tr></table>
+| 6.2.1.1.01 | RECEITA CORRENTE | 2.980.000,00 |
+| --- | --- | --- |
+| 6.2.1.1.01.01 | Contribuições | 2. 779.675,27 |
+| 6.2.1.1.01.04 | Exploração Serviços | 5.000,00 |
+| 6.2.1.1.01.05 | Financeiras | 195.324,73 |
+|  | TOTAL RECEITA | 2.980.000,00 |
 
 **Art. 3º** A despesa será realizada com observância ao seguinte desdobramento sintético:
 
-<table><tr></tr><tr><td><p>6.2.2.1.01.01</p></td><td><p>DESPESA CORRENTE</p></td><td><p>2.730.000,00</p></td></tr><tr><td><p>6.2.2.1.02.02</p></td><td><p>Despesa de Capital</p></td><td><p>250.000,00</p></td></tr><tr><td></td><td><p>TOTAL DESPESA</p></td><td><p>2.980.000,00</p></td></tr></table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | 2.730.000,00 |
+| --- | --- | --- |
+| 6.2.2.1.02.02 | Despesa de Capital | 250.000,00 |
+|  | TOTAL DESPESA | 2.980.000,00 |
 
 **Art.4º** Para a abertura de créditos adicionais será exigido, obrigatoriamente, a indicação das fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares, até o limite de 50% (cinquenta por cento) do total deste orçamento. Art. 5º - Esta Resolução entra em vigor na data de sua publicação, com efeito, a partir de 01 de janeiro de 2019.
 

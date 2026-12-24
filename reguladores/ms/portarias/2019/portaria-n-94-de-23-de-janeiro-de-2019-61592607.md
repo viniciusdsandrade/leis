@@ -31,7 +31,10 @@ Considerando a Resolução CIB/PR n° 32, de 6 de março de 2017, e a Resoluçã
 
 **Art. 1º** Fica transferido o recursos do limite financeiro da Média e Alta Complexidade - MAC do estado do Paraná, para o limite financeiro - MAC do município de Rio Negrinho - SC, no montante anual de R$ 41.286,60 (quarenta e um mil, duzentos e oitenta e seis reais e sessenta centavos), correspondente ao pacto interestadual da PPI Assistencial, alocando-o, a partir da 10ª parcela de 2016, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>410000</p></td><td><p>Gestão Estadual do Paraná - PR</p></td><td><p>(-41.286,60)</p></td></tr><tr><td><p>421500</p></td><td><p>Gestão Municipal de Rio Negrinho - SC</p></td><td><p>41.286,60</p></td></tr></table>
+| CÓDIGO | MUNICÍPIO | VALOR ANUAL |
+| --- | --- | --- |
+| 410000 | Gestão Estadual do Paraná - PR | (-41.286,60) |
+| 421500 | Gestão Municipal de Rio Negrinho - SC | 41.286,60 |
 
 **§ 1º** O município de Rio Negrinho/SC fará jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores descritos nos art. 1º desta Portaria.
 

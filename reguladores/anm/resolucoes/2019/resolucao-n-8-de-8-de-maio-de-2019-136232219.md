@@ -47,7 +47,127 @@ VICTOR HUGO FRONER BICCA
 
 ## ANEXO I — QUADRO DEMONSTRATIVO DE CARGOS DE LIVRE NOMEAÇÃO E COMISSIONADOS TÉCNICOS DA AGÊNCIA NACIONAL DE MINERAÇÃO
 
-<table><tr></tr><tr><td><p>UNIDADE ORGANIZACIONAL</p></td><td><p>SIGLAS</p></td><td><p>CARGO</p></td><td><p>QD</p></td></tr><tr><td><p>Diretor-Geral</p></td><td><p>DG</p></td><td><p>CD I</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria do Diretor-Geral</p></td><td><p></p></td><td><p>CA II</p></td><td><p>1</p></td></tr><tr><td><p>Diretores</p></td><td><p>Dir</p></td><td><p>CD II</p></td><td><p>4</p></td></tr><tr><td><p>Assessoria de Diretor</p></td><td><p></p></td><td><p>CA II</p></td><td><p>4</p></td></tr><tr><td><p>Assessoria Técnica de Diretor</p></td><td><p></p></td><td><p>CCT V</p></td><td><p>4</p></td></tr><tr><td><p>Gabinete do Diretor-Geral</p></td><td><p>GAB</p></td><td><p>CGE III</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p></p></td><td><p>CA III</p></td><td><p>3</p></td></tr><tr><td><p>Assistente</p></td><td><p></p></td><td><p>CAS I</p></td><td><p>1</p></td></tr><tr><td><p>Secretaria Geral</p></td><td><p>SG</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td><p></p></td><td><p>CAS I</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria de Planejamento Orçamentário e Financeiro</p></td><td><p>APOF</p></td><td><p>CA III</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria de Gerenciamento Estratégico</p></td><td><p>AGES</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria Parlamentar e de Comunicação Social</p></td><td><p>APCS</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria de Relações Institucionais</p></td><td><p>AREI</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Atendimento ao Usuário</p></td><td><p>SEAU</p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Ouvidoria</p></td><td><p>OUV</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Corregedoria</p></td><td><p>COR</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Procuradoria Federal Especializada</p></td><td><p>PFE</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Subprocuradoria Federal</p></td><td><p></p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Assuntos Administrativos e de Cobrança</p></td><td><p>CAC</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Assuntos Minerários</p></td><td><p>CAM</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td><p></p></td><td><p>CAS II</p></td><td><p>1</p></td></tr><tr><td><p>Setor Técnico</p></td><td><p>STPFE</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Auditoria Interna Governamental</p></td><td><p>AIG</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Superintendência de Desenvolvimento Institucional</p></td><td><p>SDI</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p></p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão da Integridade, Riscos e Controles Internos</p></td><td><p>DIRCI</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Processos Organizacionais</p></td><td><p>CPOR</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Projetos</p></td><td><p>CPRO</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Tecnologia, Gestão e Suporte à Informação</p></td><td><p>GTGS</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Projetos, Rede e Suporte</p></td><td><p>DPRS</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Desenvolvimento de Sistemas</p></td><td><p>DDSI</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Superintendência de Gestão de Pessoas</p></td><td><p>SGP</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td><p></p></td><td><p>CAS I</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Gestão das Informações Funcionais</p></td><td><p>CGINF</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria Técnica</p></td><td><p></p></td><td><p>CCT II</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Aposentados e Pensionistas</p></td><td><p>DAPEN</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Desenvolvimento de Pessoas</p></td><td><p>CODEP</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria Técnica</p></td><td><p></p></td><td><p>CCT II</p></td><td><p>1</p></td></tr><tr><td><p>Superintendência de Administração e Finanças</p></td><td><p>SAF</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p></p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão Nacional de Infraestrutura</p></td><td><p>DINFRA</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Infraestrutura Sede</p></td><td><p>DINSED</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão Nacional de Licitações</p></td><td><p>DINLIC</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Licitações Sede</p></td><td><p>DILICS</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Aquisições</p></td><td><p>NUAQ</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Contratos</p></td><td><p>SEGEC</p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Recursos Logísticos</p></td><td><p>DIREL</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Patrimônio</p></td><td><p>SEPA</p></td><td><p>CCT II</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Almoxarifado</p></td><td><p>NUAL</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Gestão Documental e Protocolo</p></td><td><p>NUGEP</p></td><td><p>CCT II</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Publicação Oficial</p></td><td><p>NUPUB</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Contabilidade</p></td><td><p>DICONT</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Conformidade de Registro de Gestão</p></td><td><p>NUCONF</p></td><td><p>CCT II</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Conformidade Contábil de Contratos</p></td><td><p>NUCON</p></td><td><p>CCT II</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Execução Orçamentaria e Financeira</p></td><td><p>CEOF</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Descentralização Orçamentária e Financeira</p></td><td><p>DIDOF</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Superintendência de Pesquisa e Recursos Minerais</p></td><td><p>SRM</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p></p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Controle de Áreas</p></td><td><p>DICOA</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Disponibilidade</p></td><td><p>CODISP</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Mediação de Conflitos e Ordenamento Mineral</p></td><td><p>CMCOM</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Pesquisa Mineral</p></td><td><p>GEPM</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Títulos de Pesquisa Mineral</p></td><td><p>DGTPM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Superintendência de Produção Mineral</p></td><td><p>SPM</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p></p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Paleontologia</p></td><td><p>DIPAL</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação de Outorga de Títulos de Lavra</p></td><td><p>COTIL</p></td><td><p>CCT V</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Segurança de Barragens de Mineração</p></td><td><p>GSBM</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão Executiva de Segurança de Barragens de Mineração</p></td><td><p>DISBM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Fiscalização do Aproveitamento Mineral</p></td><td><p>GFAM</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Arrecadação e CFEM</p></td><td><p>GAEM</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Emolumentos, Multas e Taxas</p></td><td><p>DEMUT</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Superintendência de Regulação e Desenvolvimento da Mineração</p></td><td><p>SRDM</p></td><td><p>CGE II</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p></p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão da Titularidade dos Direitos Minerários</p></td><td><p>DGTDM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Geoinformação Mineral</p></td><td><p>DIGEO</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Regulação</p></td><td><p>GREG</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Gerência de Economia Mineral</p></td><td><p>GEMI</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Gerência Regional Tipo I</p></td><td><p>GER/MG</p></td><td><p>CGE IV</p></td><td><p>1</p></td></tr><tr><td><p>Assessor Técnico</p></td><td><p>ASTEC</p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Setor de Controle e Registro</p></td><td><p>SECOR</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Setor de Gestão Documental</p></td><td><p>SEGDO</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração</p></td><td><p>DIADM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Setor de Logística</p></td><td><p>SELOG</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Setor de Execução Orçamentária e Financeira</p></td><td><p>SEOFI</p></td><td><p>CCT I</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Pesquisa e Recursos Minerais</p></td><td><p>DIREM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização da Mineração de Não Metálicos</p></td><td><p>DFMNM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização da Mineração de Metálicos</p></td><td><p>DFMIM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e CFEM</p></td><td><p>DIAEM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Emolumentos, Multas e Taxas</p></td><td><p>SETMU</p></td><td><p>CCT III</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Segurança de Barragens de Mineração</p></td><td><p>DISBM</p></td><td><p>CCT IV</p></td><td><p>1</p></td></tr><tr><td><p>Gerência Regional Tipo II</p></td><td><p>GER/UF</p></td><td><p>CGE IV</p></td><td><p>6</p></td></tr><tr><td><p>Divisão de Administração</p></td><td><p>DIADM</p></td><td><p>CCT IV</p></td><td><p>6</p></td></tr><tr><td><p>Setor de Logística</p></td><td><p>SELOG</p></td><td><p>CCT I</p></td><td><p>6</p></td></tr><tr><td><p>Setor de Execução Orçamentária e Financeira</p></td><td><p>SEOFI</p></td><td><p>CCT I</p></td><td><p>6</p></td></tr><tr><td><p>Divisão de Pesquisa e Recursos Minerais</p></td><td><p>DIREM</p></td><td><p>CCT IV</p></td><td><p>6</p></td></tr><tr><td><p>Divisão de Fiscalização do Aproveitamento Mineral</p></td><td><p>DIFAM</p></td><td><p>CCT IV</p></td><td><p>6</p></td></tr><tr><td><p>Divisão de Arrecadação e CFEM</p></td><td><p>DIAEM</p></td><td><p>CCT IV</p></td><td><p>6</p></td></tr><tr><td><p>Serviço de Segurança de Barragens de Mineração</p></td><td><p>SESBM</p></td><td><p>CCT III</p></td><td><p>3</p></td></tr><tr><td><p>Gerência Regional Tipo III</p></td><td><p>GER/UF</p></td><td><p>CCT V</p></td><td><p>4</p></td></tr><tr><td><p>Serviço de Administração</p></td><td><p>SEADM</p></td><td><p>CCT III</p></td><td><p>4</p></td></tr><tr><td><p>Setor de Logística</p></td><td><p>SELOG</p></td><td><p>CCT I</p></td><td><p>4</p></td></tr><tr><td><p>Setor de Execução Orçamentária e Financeira</p></td><td><p>SEOFI</p></td><td><p>CCT I</p></td><td><p>4</p></td></tr><tr><td><p>Serviço de Pesquisa e Recursos Minerais</p></td><td><p>SEREM</p></td><td><p>CCT III</p></td><td><p>4</p></td></tr><tr><td><p>Serviço de Fiscalização do Aproveitamento Mineral</p></td><td><p>SFAM</p></td><td><p>CCT III</p></td><td><p>4</p></td></tr><tr><td><p>Serviço de Arrecadação e CFEM</p></td><td><p>SEAEM</p></td><td><p>CCT III</p></td><td><p>4</p></td></tr><tr><td><p>Gerência Regional Tipo IV</p></td><td><p>GER/UF</p></td><td><p>CCT V</p></td><td><p>8</p></td></tr><tr><td><p>Serviço de Administração</p></td><td><p>SEADM</p></td><td><p>CCT III</p></td><td><p>8</p></td></tr><tr><td><p>Setor de Execução Orçamentária e Financeira</p></td><td><p>SEOFI</p></td><td><p>CCT I</p></td><td><p>8</p></td></tr><tr><td><p>Serviço de Pesquisa e Recursos Minerais</p></td><td><p>SEREM</p></td><td><p>CCT III</p></td><td><p>8</p></td></tr><tr><td><p>Serviço de Fiscalização do Aproveitamento Mineral</p></td><td><p>SEFAM</p></td><td><p>CCT III</p></td><td><p>8</p></td></tr><tr><td><p>Serviço de Arrecadação e CFEM</p></td><td><p>SEAEM</p></td><td><p>CCT III</p></td><td><p>8</p></td></tr><tr><td><p>Gerência Regional Tipo V</p></td><td><p>GER/UF</p></td><td><p>CCT V</p></td><td><p>5</p></td></tr><tr><td><p>Núcleo de Administração</p></td><td><p>NUADM</p></td><td><p>CCT II</p></td><td><p>5</p></td></tr><tr><td><p>Setor de Execução Orçamentária e Financeira</p></td><td><p>SEOFI</p></td><td><p>CCT I</p></td><td><p>5</p></td></tr><tr><td><p>Núcleo de Pesquisa e Fiscalização do Aproveitamento Mineral</p></td><td><p>NPFAM</p></td><td><p>CCT II</p></td><td><p>5</p></td></tr><tr><td><p>Núcleo de Arrecadação e CFEM</p></td><td><p>NUAEM</p></td><td><p>CCT II</p></td><td><p>5</p></td></tr><tr><td><p>Unidades Avançadas</p></td><td><p>UA</p></td><td><p>CCT IV</p></td><td><p>6</p></td></tr></table>
+| UNIDADE ORGANIZACIONAL | SIGLAS | CARGO | QD |
+| --- | --- | --- | --- |
+| Diretor-Geral | DG | CD I | 1 |
+| Assessoria do Diretor-Geral |  | CA II | 1 |
+| Diretores | Dir | CD II | 4 |
+| Assessoria de Diretor |  | CA II | 4 |
+| Assessoria Técnica de Diretor |  | CCT V | 4 |
+| Gabinete do Diretor-Geral | GAB | CGE III | 1 |
+| Assessor Técnico |  | CA III | 3 |
+| Assistente |  | CAS I | 1 |
+| Secretaria Geral | SG | CGE IV | 1 |
+| Assistente |  | CAS I | 1 |
+| Assessoria de Planejamento Orçamentário e Financeiro | APOF | CA III | 1 |
+| Assessoria de Gerenciamento Estratégico | AGES | CGE IV | 1 |
+| Assessoria Parlamentar e de Comunicação Social | APCS | CGE IV | 1 |
+| Assessoria de Relações Institucionais | AREI | CGE IV | 1 |
+| Serviço de Atendimento ao Usuário | SEAU | CCT III | 1 |
+| Ouvidoria | OUV | CGE II | 1 |
+| Corregedoria | COR | CGE IV | 1 |
+| Procuradoria Federal Especializada | PFE | CGE IV | 1 |
+| Subprocuradoria Federal |  | CCT V | 1 |
+| Coordenação de Assuntos Administrativos e de Cobrança | CAC | CCT V | 1 |
+| Coordenação de Assuntos Minerários | CAM | CCT V | 1 |
+| Assistente |  | CAS II | 1 |
+| Setor Técnico | STPFE | CCT I | 1 |
+| Auditoria Interna Governamental | AIG | CGE IV | 1 |
+| Superintendência de Desenvolvimento Institucional | SDI | CGE II | 1 |
+| Assessor Técnico |  | CCT III | 1 |
+| Divisão de Gestão da Integridade, Riscos e Controles Internos | DIRCI | CCT IV | 1 |
+| Coordenação de Processos Organizacionais | CPOR | CCT V | 1 |
+| Coordenação de Projetos | CPRO | CCT V | 1 |
+| Gerência de Tecnologia, Gestão e Suporte à Informação | GTGS | CGE IV | 1 |
+| Divisão de Projetos, Rede e Suporte | DPRS | CCT IV | 1 |
+| Divisão de Desenvolvimento de Sistemas | DDSI | CCT IV | 1 |
+| Superintendência de Gestão de Pessoas | SGP | CGE II | 1 |
+| Assistente |  | CAS I | 1 |
+| Coordenação de Gestão das Informações Funcionais | CGINF | CCT V | 1 |
+| Assessoria Técnica |  | CCT II | 1 |
+| Divisão de Aposentados e Pensionistas | DAPEN | CCT IV | 1 |
+| Coordenação de Desenvolvimento de Pessoas | CODEP | CCT V | 1 |
+| Assessoria Técnica |  | CCT II | 1 |
+| Superintendência de Administração e Finanças | SAF | CGE II | 1 |
+| Assessor Técnico |  | CCT IV | 1 |
+| Divisão de Gestão Nacional de Infraestrutura | DINFRA | CCT IV | 1 |
+| Divisão de Infraestrutura Sede | DINSED | CCT IV | 1 |
+| Divisão de Gestão Nacional de Licitações | DINLIC | CCT IV | 1 |
+| Divisão de Licitações Sede | DILICS | CCT IV | 1 |
+| Núcleo de Aquisições | NUAQ | CCT I | 1 |
+| Serviço de Gestão de Contratos | SEGEC | CCT III | 1 |
+| Divisão de Recursos Logísticos | DIREL | CCT IV | 1 |
+| Serviço de Patrimônio | SEPA | CCT II | 1 |
+| Núcleo de Almoxarifado | NUAL | CCT I | 1 |
+| Núcleo de Gestão Documental e Protocolo | NUGEP | CCT II | 1 |
+| Núcleo de Publicação Oficial | NUPUB | CCT I | 1 |
+| Divisão de Contabilidade | DICONT | CCT IV | 1 |
+| Núcleo de Conformidade de Registro de Gestão | NUCONF | CCT II | 1 |
+| Núcleo de Conformidade Contábil de Contratos | NUCON | CCT II | 1 |
+| Coordenação de Execução Orçamentaria e Financeira | CEOF | CCT V | 1 |
+| Divisão de Descentralização Orçamentária e Financeira | DIDOF | CCT IV | 1 |
+| Superintendência de Pesquisa e Recursos Minerais | SRM | CGE II | 1 |
+| Assessor Técnico |  | CCT III | 1 |
+| Divisão de Controle de Áreas | DICOA | CCT IV | 1 |
+| Coordenação de Disponibilidade | CODISP | CCT V | 1 |
+| Coordenação de Mediação de Conflitos e Ordenamento Mineral | CMCOM | CCT V | 1 |
+| Gerência de Pesquisa Mineral | GEPM | CGE IV | 1 |
+| Divisão de Gestão de Títulos de Pesquisa Mineral | DGTPM | CCT IV | 1 |
+| Superintendência de Produção Mineral | SPM | CGE II | 1 |
+| Assessor Técnico |  | CCT III | 1 |
+| Divisão de Paleontologia | DIPAL | CCT IV | 1 |
+| Coordenação de Outorga de Títulos de Lavra | COTIL | CCT V | 1 |
+| Gerência de Segurança de Barragens de Mineração | GSBM | CGE IV | 1 |
+| Divisão Executiva de Segurança de Barragens de Mineração | DISBM | CCT IV | 1 |
+| Gerência de Fiscalização do Aproveitamento Mineral | GFAM | CGE IV | 1 |
+| Gerência de Arrecadação e CFEM | GAEM | CGE IV | 1 |
+| Divisão de Emolumentos, Multas e Taxas | DEMUT | CCT IV | 1 |
+| Superintendência de Regulação e Desenvolvimento da Mineração | SRDM | CGE II | 1 |
+| Assessor Técnico |  | CCT III | 1 |
+| Divisão de Gestão da Titularidade dos Direitos Minerários | DGTDM | CCT IV | 1 |
+| Divisão de Geoinformação Mineral | DIGEO | CCT IV | 1 |
+| Gerência de Regulação | GREG | CGE IV | 1 |
+| Gerência de Economia Mineral | GEMI | CGE IV | 1 |
+| Gerência Regional Tipo I | GER/MG | CGE IV | 1 |
+| Assessor Técnico | ASTEC | CCT III | 1 |
+| Setor de Controle e Registro | SECOR | CCT I | 1 |
+| Setor de Gestão Documental | SEGDO | CCT I | 1 |
+| Divisão de Administração | DIADM | CCT IV | 1 |
+| Setor de Logística | SELOG | CCT I | 1 |
+| Setor de Execução Orçamentária e Financeira | SEOFI | CCT I | 1 |
+| Divisão de Pesquisa e Recursos Minerais | DIREM | CCT IV | 1 |
+| Divisão de Fiscalização da Mineração de Não Metálicos | DFMNM | CCT IV | 1 |
+| Divisão de Fiscalização da Mineração de Metálicos | DFMIM | CCT IV | 1 |
+| Divisão de Arrecadação e CFEM | DIAEM | CCT IV | 1 |
+| Serviço de Emolumentos, Multas e Taxas | SETMU | CCT III | 1 |
+| Divisão de Segurança de Barragens de Mineração | DISBM | CCT IV | 1 |
+| Gerência Regional Tipo II | GER/UF | CGE IV | 6 |
+| Divisão de Administração | DIADM | CCT IV | 6 |
+| Setor de Logística | SELOG | CCT I | 6 |
+| Setor de Execução Orçamentária e Financeira | SEOFI | CCT I | 6 |
+| Divisão de Pesquisa e Recursos Minerais | DIREM | CCT IV | 6 |
+| Divisão de Fiscalização do Aproveitamento Mineral | DIFAM | CCT IV | 6 |
+| Divisão de Arrecadação e CFEM | DIAEM | CCT IV | 6 |
+| Serviço de Segurança de Barragens de Mineração | SESBM | CCT III | 3 |
+| Gerência Regional Tipo III | GER/UF | CCT V | 4 |
+| Serviço de Administração | SEADM | CCT III | 4 |
+| Setor de Logística | SELOG | CCT I | 4 |
+| Setor de Execução Orçamentária e Financeira | SEOFI | CCT I | 4 |
+| Serviço de Pesquisa e Recursos Minerais | SEREM | CCT III | 4 |
+| Serviço de Fiscalização do Aproveitamento Mineral | SFAM | CCT III | 4 |
+| Serviço de Arrecadação e CFEM | SEAEM | CCT III | 4 |
+| Gerência Regional Tipo IV | GER/UF | CCT V | 8 |
+| Serviço de Administração | SEADM | CCT III | 8 |
+| Setor de Execução Orçamentária e Financeira | SEOFI | CCT I | 8 |
+| Serviço de Pesquisa e Recursos Minerais | SEREM | CCT III | 8 |
+| Serviço de Fiscalização do Aproveitamento Mineral | SEFAM | CCT III | 8 |
+| Serviço de Arrecadação e CFEM | SEAEM | CCT III | 8 |
+| Gerência Regional Tipo V | GER/UF | CCT V | 5 |
+| Núcleo de Administração | NUADM | CCT II | 5 |
+| Setor de Execução Orçamentária e Financeira | SEOFI | CCT I | 5 |
+| Núcleo de Pesquisa e Fiscalização do Aproveitamento Mineral | NPFAM | CCT II | 5 |
+| Núcleo de Arrecadação e CFEM | NUAEM | CCT II | 5 |
+| Unidades Avançadas | UA | CCT IV | 6 |
 
 ## ANEXO II — REGIMENTO INTERNO DA AGÊNCIA NACIONAL DE MINERAÇÃO
 

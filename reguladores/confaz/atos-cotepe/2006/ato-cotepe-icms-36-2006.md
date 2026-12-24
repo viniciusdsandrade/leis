@@ -28,43 +28,149 @@ Registro ECF n° 071. Registro Inicial de ECF da marca BEMATECH, tipo ECF-IF, mo
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>      1.1 Razão Social     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>   </tr><tr><td>     <p>      BEMATECH INDÚSTRIA E COMÉRCIO DE EQUIP. ELETR. S.A.     </p>    </td>    <td>     <p>      82.373.077/0001-71     </p>    </td>   </tr></table>
+| 1.1 Razão Social | CNPJ |
+| --- | --- |
+| BEMATECH INDÚSTRIA E COMÉRCIO DE EQUIP. ELETR. S.A. | 82.373.077/0001-71 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO:
 
-<table><tr><td colspan="3">     <p>      EQUIPAMENTO     </p>    </td>    <td colspan="3">     <p>      <em>       SOFTWARE      </em>      BÁSICO     </p>    </td>   </tr><tr><td>     <p>      MARCA     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      MODELO     </p>    </td>    <td>     <p>      VERSÃO     </p>    </td>    <td>     <p>      CHECKSUM     </p>    </td>    <td>     <p>      MEMÓRIA     </p>    </td>   </tr><tr><td>     <p>      BEMATECH     </p>    </td>    <td>     <p>             ECF-IF       </p><p></p>               </td>    <td>     <p>             MP-3000 TH    FI                               </p><p></p>               </td>    <td>     <p>      01.00.00     </p>    </td>    <td>     <p>      6F5B hex     </p>    </td>    <td>     <p>      27C040 ou similar     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3"><em>SOFTWARE</em> BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>BEMATECH</td><td>ECF-IF</td><td>MP-3000 TH FI</td><td>01.00.00</td><td>6F5B hex</td><td>27C040 ou similar</td></tr>
+</table>
 
 2.1. PARÂMETROS DE PROGRAMAÇÃO:
 
-<table><tr><td>     <p>      Desconto em ISSQN     </p>    </td>   </tr><tr><td>     <p>      Redução Z automática     </p>    </td>   </tr><tr><td>     <p>      Registro de prestação de serviços para transporte de    passageiro     </p>    </td>   </tr></table>
+Desconto em ISSQN
+
+Redução Z automática
+
+Registro de prestação de serviços para transporte de passageiro
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE BÁSICO:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CARACTERISTICAS     </p>    </td>    <td>     <p>      SITUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      3.1.     </p>    </td>    <td>     <p>      Cupom Fiscal para registro de prestação de serviço de    transporte de passageiro     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.2.       </p>    </td>    <td>     <p>      Símbolo de acumulação no Totalizador Geral     </p>    </td>    <td>     <p>                   </p>    </td>   </tr><tr><td>     <p>      3.3.       </p>    </td>    <td>     <p>      Cancelamento, acréscimo e desconto no Comprovante Não-Fiscal     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.4.       </p>    </td>    <td>     <p>      Identifica no documento fiscal o consumidor, pelo CNPJ ou    CPF, em campo próprio     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.5.       </p>    </td>    <td>     <p>      Autenticação     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td>     <p>      3.6.       </p>    </td>    <td>     <p>      Estorno de meio de pagamento     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.7.       </p>    </td>    <td>     <p>      Impressão de cheque     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Sim |
+| 3.2. | Símbolo de acumulação no Totalizador Geral |  |
+| 3.3. | Cancelamento, acréscimo e desconto no Comprovante Não-Fiscal | Sim |
+| 3.4. | Identifica no documento fiscal o consumidor, pelo CNPJ ou CPF, em campo próprio | Sim |
+| 3.5. | Autenticação | Não |
+| 3.6. | Estorno de meio de pagamento | Sim |
+| 3.7. | Impressão de cheque | Não |
 
 3.8. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO:
 
-<table><tr><td colspan="6">     <p>      CANCELAMENTO     </p>    </td>    <td colspan="4">     <p>      ACRÉSCIMO     </p>    </td>    <td colspan="4">     <p>      DESCONTO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom Emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em Emissão     </p>    </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>   </tr><tr><td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      PARAME-     </p>     <p>      TRIZÁVEL     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      PARAME-RIZÁVEL     </p>    </td>   </tr><tr><td colspan="2">     <p>      Observação:     </p>    </td>    <td colspan="12">     <p>      Admite desconto e acréscimo em valor ou em percentual.     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>PARAME-<br>TRIZÁVEL</td><td>Sim</td><td>PARAME-RIZÁVEL</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Admite desconto e acréscimo em valor ou em percentual.</td></tr>
+</table>
 
 3.9. TOTALIZADOR:
 
-<table><tr><td>     <p>      QTD     </p>    </td>    <td>     <p>      TOTALIZADOR     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TOTALIZADOR GERAL     </p>    </td>    <td>     <p>      “TOTALIZADOR GERAL” na Leitura X e “GT” na Leitura da Memória    Fiscal     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      VENDA BRUTA DIÁRIA     </p>    </td>    <td>     <p>      VENDA BRUTA DIÁRIA     </p>    </td>   </tr><tr><td>     <p>      16     </p>    </td>    <td>     <p>      PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO ICMS E    PELO ISSQN     </p>    </td>    <td>     <p>      Para o ICMS: T      <em>       nn,nn      </em>      %,    onde      <em>       nn,nn      </em>      é o valor da carga    tributária correspondente;     </p>     <p>      Para o ISSQN: S      <em>       nn,nn      </em>      %,    onde      <em>       nn,nn      </em>      é o valor da carga    tributária correspondente;             </p><p></p>               </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ISENTO ICMS     </p>    </td>    <td>     <p>      I1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      SUBSTITUIÇÃO TRIBUTÁRIA ICMS     </p>    </td>    <td>     <p>      F1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      NÃO INCIDÊNCIA ICMS     </p>    </td>    <td>     <p>      N1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ISENTO ISSQN     </p>    </td>    <td>     <p>      FS1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      SUBSTITUIÇÃO TRIBUTÁRIA ISSQN     </p>    </td>    <td>     <p>      FN1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      NÃO INCIDÊNCIA ISSQN     </p>    </td>    <td>     <p>      NS1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      DESCONTO ICMS     </p>    </td>    <td>     <p>      DESCONTO ICMS     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      DESCONTO ISSQN     </p>    </td>    <td>     <p>      DESCONTO DE ISSQN     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      DESCONTOS NÃO-FISCAIS     </p>    </td>    <td>     <p>      DESC NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ACRÉSCIMO ICMS     </p>    </td>    <td>     <p>      ACRÉSCIMO ICMS     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ACRÉSCIMO ISSQN     </p>    </td>    <td>     <p>      ACRÉSCIMO ISSQN     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ACRÉSCIMOS NÃO-FISCAIS     </p>    </td>    <td>     <p>      ACRE NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      CANCELAMENTO ICMS     </p>    </td>    <td>     <p>      CANCELAMENTO ICMS     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      CANCELAMENTO ISSQN     </p>    </td>    <td>     <p>      CANCELAMENTO ISSQN     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      CANCELAMENTOS NÃO-FISCAIS     </p>    </td>    <td>     <p>      CANC NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TOTAL DE ISSQN     </p>    </td>    <td>     <p>      Total de ISSQN     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TOTAL OPERAÇÕES NÃO-FISCAIS     </p>    </td>    <td>     <p>      “ON” na Leitura da Memória Fiscal e “Total Operações    Não-Fiscais” na Leitura X     </p>    </td>   </tr></table>
+| QTD | TOTALIZADOR | IDENTIFICAÇÃO |
+| --- | --- | --- |
+| 1 | TOTALIZADOR GERAL | “TOTALIZADOR GERAL” na Leitura X e “GT” na Leitura da Memória Fiscal |
+| 1 | VENDA BRUTA DIÁRIA | VENDA BRUTA DIÁRIA |
+| 16 | PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO ICMS E PELO ISSQN | Para o ICMS: T *nn,nn* %, onde *nn,nn* é o valor da carga tributária correspondente;<br>Para o ISSQN: S *nn,nn* %, onde *nn,nn* é o valor da carga tributária correspondente; |
+| 1 | ISENTO ICMS | I1 |
+| 1 | SUBSTITUIÇÃO TRIBUTÁRIA ICMS | F1 |
+| 1 | NÃO INCIDÊNCIA ICMS | N1 |
+| 1 | ISENTO ISSQN | FS1 |
+| 1 | SUBSTITUIÇÃO TRIBUTÁRIA ISSQN | FN1 |
+| 1 | NÃO INCIDÊNCIA ISSQN | NS1 |
+| 1 | DESCONTO ICMS | DESCONTO ICMS |
+| 1 | DESCONTO ISSQN | DESCONTO DE ISSQN |
+| 1 | DESCONTOS NÃO-FISCAIS | DESC NÃO-FISC |
+| 1 | ACRÉSCIMO ICMS | ACRÉSCIMO ICMS |
+| 1 | ACRÉSCIMO ISSQN | ACRÉSCIMO ISSQN |
+| 1 | ACRÉSCIMOS NÃO-FISCAIS | ACRE NÃO-FISC |
+| 1 | CANCELAMENTO ICMS | CANCELAMENTO ICMS |
+| 1 | CANCELAMENTO ISSQN | CANCELAMENTO ISSQN |
+| 1 | CANCELAMENTOS NÃO-FISCAIS | CANC NÃO-FISC |
+| 1 | TOTAL DE ISSQN | Total de ISSQN |
+| 1 | TOTAL OPERAÇÕES NÃO-FISCAIS | “ON” na Leitura da Memória Fiscal e “Total Operações Não-Fiscais” na Leitura X |
 
 3.10. CONTADOR:
 
-<table><tr><td>     <p>      CONTADOR     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE REINÍCIO DE OPERAÇÃO     </p>    </td>    <td>     <p>      “Contador de Reinício de Operação” e também “CRO” na Leitura    da memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE REDUÇÕES Z     </p>    </td>    <td>     <p>      Contador de reduções Z e também CRZ na Leitura da Memória    Fiscal     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE ORDEM DE OPERAÇÃO     </p>    </td>    <td>     <p>      COO     </p>    </td>   </tr><tr><td>     <p>      GERAL DE OPERAÇÃO NÃO-FISCAL     </p>    </td>    <td>     <p>      Geral de Operação Não Fiscal e GNF     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE CUPOM FISCAL     </p>    </td>    <td>     <p>      Contador de Cupom Fiscal e CCF     </p>    </td>   </tr><tr><td>     <p>      GERAL DE RELATÓRIO GERENCIAL     </p>    </td>    <td>     <p>      Geral de Relatório Gerencial e GRG     </p>    </td>   </tr><tr><td>     <p>      GERAL DE OPERAÇÃO NÃO-FISCAL CANCELADA     </p>    </td>    <td>     <p>      Geral de Oper. Não-Fiscal Canc. e NFC     </p>    </td>   </tr><tr><td>     <p>      CUPOM FISCAL CANCELADO     </p>    </td>    <td>     <p>      Cupom Fiscal Cancelado e CFC     </p>    </td>   </tr><tr><td>     <p>      ESPECÍFICOS DE OPERAÇÕES NÃO-FISCAIS (30 CONTADORES)     </p>    </td>    <td>     <p>      COM     </p>    </td>   </tr><tr><td>     <p>      ESPECÍFICOS DE RELATÓRIOS GERENCIAIS (20 CONTADORES)     </p>    </td>    <td>     <p>      CER     </p>    </td>   </tr><tr><td>     <p>      COMPROVANTE DE CRÉDITO OU DÉBITO     </p>    </td>    <td>     <p>      Comprovante de Crédito ou Débito e CDC     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE FITA-DETALHE     </p>    </td>    <td>     <p>      Contador de Fita Detalhe e CFD     </p>    </td>   </tr><tr><td>     <p>      Número de Comprovantes de Crédito ou Débito Não Emitidos     </p>    </td>    <td>     <p>      Comprovante Não Emitido     </p>    </td>   </tr></table>
+| CONTADOR | IDENTIFICAÇÃO |
+| --- | --- |
+| CONTADOR DE REINÍCIO DE OPERAÇÃO | “Contador de Reinício de Operação” e também “CRO” na Leitura da memória Fiscal |
+| CONTADOR DE REDUÇÕES Z | Contador de reduções Z e também CRZ na Leitura da Memória Fiscal |
+| CONTADOR DE ORDEM DE OPERAÇÃO | COO |
+| GERAL DE OPERAÇÃO NÃO-FISCAL | Geral de Operação Não Fiscal e GNF |
+| CONTADOR DE CUPOM FISCAL | Contador de Cupom Fiscal e CCF |
+| GERAL DE RELATÓRIO GERENCIAL | Geral de Relatório Gerencial e GRG |
+| GERAL DE OPERAÇÃO NÃO-FISCAL CANCELADA | Geral de Oper. Não-Fiscal Canc. e NFC |
+| CUPOM FISCAL CANCELADO | Cupom Fiscal Cancelado e CFC |
+| ESPECÍFICOS DE OPERAÇÕES NÃO-FISCAIS (30 CONTADORES) | COM |
+| ESPECÍFICOS DE RELATÓRIOS GERENCIAIS (20 CONTADORES) | CER |
+| COMPROVANTE DE CRÉDITO OU DÉBITO | Comprovante de Crédito ou Débito e CDC |
+| CONTADOR DE FITA-DETALHE | Contador de Fita Detalhe e CFD |
+| Número de Comprovantes de Crédito ou Débito Não Emitidos | Comprovante Não Emitido |
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="5">     <p>      LACRAÇÃO     </p>    </td>   </tr><tr><td>     <p>      Quantidade de Lacres: 01     </p>    </td>    <td colspan="4">     <p>      Externos: na parte frontal da lateral direita utilizando fio    que transpassa orifício do pino de lacração.     </p>    </td>   </tr><tr><td>     <p>      Quantidade de Lacres: 01     </p>    </td>    <td colspan="4">     <p>      Interno: Para lacração do dispositivo do software básico e do    dispositivo da memória de fita detalhe.     </p>    </td>   </tr><tr><td colspan="5">     <p>      PLAQUETA DE IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Material: Alumínio     </p>    </td>    <td>     <p>      Fixação: Rebitada     </p>    </td>    <td colspan="2">     <p>      Local: Parte lateral esquerda     </p>    </td>   </tr><tr><td colspan="5">     <p>      MECANISMO IMPRESSOR     </p>    </td>   </tr><tr><td colspan="2">     <p>      Marca: LABAU     </p>    </td>    <td>     <p>      Modelo: TM200     </p>    </td>    <td>     <p>      Impressão: térmico     </p>    </td>    <td>     <p>      Colunas: 48     </p>    </td>   </tr><tr><td colspan="5">     <p>      SENSOR DE PAPEL: Ótico     </p>    </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="5">LACRAÇÃO</td></tr>
+<tr><td>Quantidade de Lacres: 01</td><td colspan="4">Externos: na parte frontal da lateral direita utilizando fio que transpassa orifício do pino de lacração.</td></tr>
+<tr><td>Quantidade de Lacres: 01</td><td colspan="4">Interno: Para lacração do dispositivo do software básico e do dispositivo da memória de fita detalhe.</td></tr>
+<tr><td colspan="5">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Material: Alumínio</td><td>Fixação: Rebitada</td><td colspan="2">Local: Parte lateral esquerda</td></tr>
+<tr><td colspan="5">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: LABAU</td><td>Modelo: TM200</td><td>Impressão: térmico</td><td>Colunas: 48</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: Ótico</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      LOCAL     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      FUNÇÃO     </p>    </td>   </tr><tr><td>     <p>      JP1     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      BARRA DE PINOS 1X2     </p>    </td>    <td>     <p>      ALIMENTAÇÃO DA RAM     </p>    </td>   </tr><tr><td>     <p>      JP2     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      BARRA DE PINOS 1X3     </p>    </td>    <td>     <p>      ATIVAÇÃO DO MODO DE INTERVENÇÃO TÉCNICA     </p>    </td>   </tr><tr><td>     <p>      JP3     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      LIGA SAIDA DE 5V NAS INTERFACES SERIAIS     </p>    </td>   </tr><tr><td>     <p>      JP4     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      CONECTA SAIDA DO REGULADOR DE 3,3V     </p>    </td>   </tr><tr><td>     <p>      JP5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      ABERTO     </p>    </td>    <td>     <p>      SETA MODELO DE GAVETA     </p>    </td>   </tr><tr><td>     <p>      JP6     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      HABILITA GUILHOTINA     </p>    </td>   </tr><tr><td>     <p>      JP7     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      ABERTO     </p>    </td>    <td>     <p>      LIGA SAIDA DE 5V NA INTERFACE USB     </p>    </td>   </tr><tr><td>     <p>      JP8     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      CONECTA SAIDA DO REGULADOR DE 5V     </p>    </td>   </tr><tr><td>     <p>      JP9     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      CONECTA ALIMENTAÇÃO DE 24V     </p>    </td>   </tr><tr><td>     <p>      JP10     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      ABERTO     </p>    </td>    <td>     <p>      CONECTA TERRA INTERNO COM TERRA EXTERNO     </p>    </td>   </tr><tr><td>     <p>      JPF1     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO (2-3)     </p>    </td>    <td>     <p>      HABILITA PROTEÇÃO DA CABEÇA TÉRMICA     </p>    </td>   </tr><tr><td>     <p>      JPF2     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      CONECTA ALIMENTAÇÃO 3,3V ANALÓGICO     </p>    </td>   </tr><tr><td>     <p>      JPF3     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO (2-3)     </p>    </td>    <td>     <p>      SELECIONA TIPO DE INTERFACE DE DEBUG     </p>    </td>   </tr><tr><td>     <p>      JPF4     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      CONECTA GND ANALÓGICO COM GND DE POTÊNCIA     </p>    </td>   </tr><tr><td>     <p>      JPF5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      FECHADO     </p>    </td>    <td>     <p>      CONECTA GND DE SINAL COM GND DE POTÊNCIA     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN1     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      DB9-FÊMEA     </p>    </td>    <td>     <p>      INTERFACE SERIAL PARA USO DO APLICATIVO     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN2     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      BARRA DE PINOS 2X7     </p>    </td>    <td>     <p>      Conexão JTAG para depuração     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN3     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B2BPH” COM 2 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM O MOTOR DA GUILHOTINA     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN4     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B2BPH” COM 2 VIAS     </p>    </td>    <td>     <p>      SENSOR DA GUILHOTINA     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B4BPH” COM 4 VIAS     </p>    </td>    <td>     <p>      CONEXÃO PARA O MOTOR DE PASSO DO MECANISMO     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN6     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      BARRA DE PINOS 3X20     </p>    </td>    <td>     <p>      CONEXÃO COM A MFD     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN7     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      DB9-FÊMEA     </p>    </td>    <td>     <p>      INTERFACE SERIAL PARA USO DO FISCO     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN8     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B16BPH” COM 16 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM A CABEÇA THERMICA     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN9     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B4BPH” COM 4 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM SENSOR DE POUCO PAPEL     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN10     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B4BPH” COM 4 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM SENSOR DE POUCO PAPEL     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN11     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      USB TIPO B     </p>    </td>    <td>     <p>      INTERFACE USB PARA USO DO APLICATIVO     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN12     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      BARRA DE PINOS 1X7     </p>    </td>    <td>     <p>      CONEXÃO COM O TECLADO/LEDs     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN13     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B3BPH” COM 3 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM SENSOR DE FIM DE PAPEL     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN14     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B3BPH” COM 3 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM SENSOR DE TAMPA ABERTA     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN15     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      SOQUETE PARA BARRA DE PINOS 2X20     </p>    </td>    <td>     <p>      CONEXÃO COM A MEMÓRIA FISCAL     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN16     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      RJ-11     </p>    </td>    <td>     <p>      CONEXÃO COM A GAVETA     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN17     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B3BPH” COM 3 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM SENSOR DO LACRE ELETRÔNICO     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN18     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      “JST MODELO B2BPH” COM 2 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM O BOTÃO ON-OFF     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN19     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      CONECTOR CIRCULAR DE 3 PINOS     </p>    </td>    <td>     <p>      ENTRADA DE ALIMENTAÇÃO DA FONTE EXTERNA     </p>    </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| JP1 | INTERNO | BARRA DE PINOS 1X2 | ALIMENTAÇÃO DA RAM |
+| JP2 | INTERNO | BARRA DE PINOS 1X3 | ATIVAÇÃO DO MODO DE INTERVENÇÃO TÉCNICA |
+| JP3 | INTERNO | FECHADO | LIGA SAIDA DE 5V NAS INTERFACES SERIAIS |
+| JP4 | INTERNO | FECHADO | CONECTA SAIDA DO REGULADOR DE 3,3V |
+| JP5 | INTERNO | ABERTO | SETA MODELO DE GAVETA |
+| JP6 | INTERNO | FECHADO | HABILITA GUILHOTINA |
+| JP7 | INTERNO | ABERTO | LIGA SAIDA DE 5V NA INTERFACE USB |
+| JP8 | INTERNO | FECHADO | CONECTA SAIDA DO REGULADOR DE 5V |
+| JP9 | INTERNO | FECHADO | CONECTA ALIMENTAÇÃO DE 24V |
+| JP10 | INTERNO | ABERTO | CONECTA TERRA INTERNO COM TERRA EXTERNO |
+| JPF1 | INTERNO | FECHADO (2-3) | HABILITA PROTEÇÃO DA CABEÇA TÉRMICA |
+| JPF2 | INTERNO | FECHADO | CONECTA ALIMENTAÇÃO 3,3V ANALÓGICO |
+| JPF3 | INTERNO | FECHADO (2-3) | SELECIONA TIPO DE INTERFACE DE DEBUG |
+| JPF4 | INTERNO | FECHADO | CONECTA GND ANALÓGICO COM GND DE POTÊNCIA |
+| JPF5 | INTERNO | FECHADO | CONECTA GND DE SINAL COM GND DE POTÊNCIA |
+| CONECTOR CN1 | EXTERNO | DB9-FÊMEA | INTERFACE SERIAL PARA USO DO APLICATIVO |
+| CONECTOR CN2 | INTERNO | BARRA DE PINOS 2X7 | Conexão JTAG para depuração |
+| CONECTOR CN3 | INTERNO | “JST MODELO B2BPH” COM 2 VIAS | CONEXÃO COM O MOTOR DA GUILHOTINA |
+| CONECTOR CN4 | INTERNO | “JST MODELO B2BPH” COM 2 VIAS | SENSOR DA GUILHOTINA |
+| CONECTOR CN5 | INTERNO | “JST MODELO B4BPH” COM 4 VIAS | CONEXÃO PARA O MOTOR DE PASSO DO MECANISMO |
+| CONECTOR CN6 | INTERNO | BARRA DE PINOS 3X20 | CONEXÃO COM A MFD |
+| CONECTOR CN7 | EXTERNO | DB9-FÊMEA | INTERFACE SERIAL PARA USO DO FISCO |
+| CONECTOR CN8 | INTERNO | “JST MODELO B16BPH” COM 16 VIAS | CONEXÃO COM A CABEÇA THERMICA |
+| CONECTOR CN9 | INTERNO | “JST MODELO B4BPH” COM 4 VIAS | CONEXÃO COM SENSOR DE POUCO PAPEL |
+| CONECTOR CN10 | INTERNO | “JST MODELO B4BPH” COM 4 VIAS | CONEXÃO COM SENSOR DE POUCO PAPEL |
+| CONECTOR CN11 | EXTERNO | USB TIPO B | INTERFACE USB PARA USO DO APLICATIVO |
+| CONECTOR CN12 | INTERNO | BARRA DE PINOS 1X7 | CONEXÃO COM O TECLADO/LEDs |
+| CONECTOR CN13 | INTERNO | “JST MODELO B3BPH” COM 3 VIAS | CONEXÃO COM SENSOR DE FIM DE PAPEL |
+| CONECTOR CN14 | INTERNO | “JST MODELO B3BPH” COM 3 VIAS | CONEXÃO COM SENSOR DE TAMPA ABERTA |
+| CONECTOR CN15 | INTERNO | SOQUETE PARA BARRA DE PINOS 2X20 | CONEXÃO COM A MEMÓRIA FISCAL |
+| CONECTOR CN16 | EXTERNO | RJ-11 | CONEXÃO COM A GAVETA |
+| CONECTOR CN17 | INTERNO | “JST MODELO B3BPH” COM 3 VIAS | CONEXÃO COM SENSOR DO LACRE ELETRÔNICO |
+| CONECTOR CN18 | INTERNO | “JST MODELO B2BPH” COM 2 VIAS | CONEXÃO COM O BOTÃO ON-OFF |
+| CONECTOR CN19 | EXTERNO | CONECTOR CIRCULAR DE 3 PINOS | ENTRADA DE ALIMENTAÇÃO DA FONTE EXTERNA |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>      TIPO     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      CAPACIDADE     </p>    </td>    <td>     <p>      RECEPTÁCULO ADICIONAL     </p>    </td>   </tr><tr><td>     <p>      OTP PROM     </p>    </td>    <td>     <p>      27C4001     </p>    </td>    <td>     <p>      512 Kbytes     </p>    </td>    <td>     <p>      Um     </p>    </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP PROM | 27C4001 | 512 Kbytes | Um |
 
 4.3. MEMÓRIA DE FITA-DETALHE: possui cartucho removível com capacidade de armazenamento variável de 32MB a 4GB podendo ser substituído em caso de esgotamento ou dano.
 
@@ -170,7 +276,7 @@ Aguarde para NÃO Emitir Documentos. “
 
 6\. LEGISLAÇÃO ATENDIDA:
 
-<table><tr><td>     <p>      LEGISLAÇÃO     </p>    </td>    <td>     <p>      SITUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      Convênio ICMS n      <sup>       o      </sup>      85/01, de 28/09/2001 e 35/05 de    05 de abril de 2005     </p>    </td>    <td>     <p>      Atende     </p>    </td>   </tr></table>
+<table><tr><td> <p> LEGISLAÇÃO </p> </td> <td> <p> SITUAÇÃO </p> </td> </tr><tr><td> <p> Convênio ICMS n <sup> o </sup> 85/01, de 28/09/2001 e 35/05 de 05 de abril de 2005 </p> </td> <td> <p> Atende </p> </td> </tr></table>
 
 7\. DISPOSIÇÕES GERAIS:
 

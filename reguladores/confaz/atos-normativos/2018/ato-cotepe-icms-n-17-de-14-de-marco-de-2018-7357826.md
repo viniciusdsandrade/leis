@@ -23,7 +23,13 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 "
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2018</p></td></tr><tr><td><p>Contribuintes a que se refere o §2º da Cláusula Oitava</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUN</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td><td><p>4</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td><td><p>5</p></td></tr><tr><td><p>Refinarias</p></td><td><p>Até dia 13</p></td></tr></table>
+| CALENDÁRIO 2018 |  |
+| --- | --- |
+| Contribuintes a que se refere o §2º da Cláusula Oitava | MÊS DE TRANSMISSÃO |
+|  | JUN |
+| Distribuidores que adquiriram combustível de contribuinte substituído | 4 |
+| Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período. | 5 |
+| Refinarias | Até dia 13 |
 
 ".
 

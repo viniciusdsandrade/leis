@@ -31,7 +31,12 @@ A DIRETORIA DA AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS -
 
 "Tabela I - Especificação do óleo diesel BX a B30.
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td><p>S10</p></td><td><p>S500</p></td><td><p>S1800 não rodoviário</p></td><td></td></tr><tr><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td></tr><tr><td><p>Estabilidade à Oxidação.</p></td><td><p>h</p></td><td><p>ANOTAR</p></td><td><p>EN 15751</p></td></tr><tr><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td><td><p>(...)</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | S10 | S500 | S1800 não rodoviário |  |
+| (...) | (...) | (...) | (...) | (...) | (...) |
+| Estabilidade à Oxidação. | h | ANOTAR | EN 15751 |  |  |
+| (...) | (...) | (...) | (...) | (...) | (...) |
 
 "(NR)
 

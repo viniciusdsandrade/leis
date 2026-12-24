@@ -29,7 +29,10 @@ Considerando a necessidade de se alterar o texto normativo para se evitar possí
 
 **Art. 8º** Os Presidentes, conselheiros, efetivos e suplentes, colaboradores, gestores do Sistema CFQ/CRQ e demais convidados, quando em viagem nacional, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p><em>DIÁRIA NACIONAL</em></p></td><td><p>VALOR</p></td></tr><tr><td><p>I</p></td><td><p>Presidentes e Conselheiros, efetivos e suplentes, do Sistema CFQ/CRQ.</p></td><td><p>R$1.070,00</p></td></tr><tr><td><p>II</p></td><td><p>Colaboradores, gestores e convidados.</p></td><td><p>R$802,50</p></td></tr></table>
+| ITEM | *DIÁRIA NACIONAL* | VALOR |
+| --- | --- | --- |
+| I | Presidentes e Conselheiros, efetivos e suplentes, do Sistema CFQ/CRQ. | R$1.070,00 |
+| II | Colaboradores, gestores e convidados. | R$802,50 |
 
 **Art. 9º** Os Presidentes, os conselheiros, efetivos e suplentes, colaboradores, gestores do Sistema CFQ/CRQ e demais convidados, quando em viagem internacional, farão jus a percepção de diária, nos valores e condições a seguir:
 

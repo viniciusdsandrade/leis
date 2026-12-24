@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60022/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60022/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60022"
-sha256_texto: "90a17919acb1138ae72408fc684d79af07fad53aa95a171bf26fc59624cc174b"
+sha256_texto: "0c231e280119c4407e5e7c690f4eacf2076667c67638c41266db6fa2357b5bda"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 4, de 5 de janeiro de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MBF  			SERVIÇO E ASSESSORIA CADASTRAL LTDA.</p>  		</td>  		<td>  			<p>62.456.975/0001-86</p>  		</td>  		<td>  			<p>19515.720650/2014-15</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| MBF SERVIÇO E ASSESSORIA CADASTRAL LTDA. | 62.456.975/0001-86 | 19515.720650/2014-15 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 53, de 14 de outubro de 2014, publicado no DOU nº 202, de 20 de outubro de 2014, pág. 107, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

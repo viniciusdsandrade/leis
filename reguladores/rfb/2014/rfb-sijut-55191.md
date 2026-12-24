@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55191/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55191"
-sha256_texto: "b88c8f2bdcf66e081ce811b0f8b6ae2bb64e732c6d30c96d0036b2c6b82085d3"
+sha256_texto: "05a0960c0b6771d199c81c161919477da238813b8a3b1fcd64efd47b874c4b96"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/ANA nº 30, de 14 de agosto de 2014
@@ -25,7 +25,11 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM ANÁPOLIS/GO, tendo em vista a compe
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas nos incisos II e XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada abaixo, conforme proposta constante do processo administrativo 14088.000016/2014-18/PFSN/ANA-GO:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome:  			GRÃO MASTER COMERCIO DE CEREAIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			03.883.402/0001-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos:  			14/08/2014</p>  		</td>  	</tr>  </table>
+Nome: GRÃO MASTER COMERCIO DE CEREAIS
+
+CNPJ: 03.883.402/0001-70
+
+Efeitos: 14/08/2014
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação
 

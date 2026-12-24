@@ -37,4 +37,33 @@ DISTRIBUIÇÃO POR ENTE FEDERADO
 
 Tabela de percentuais dos recursos do FNSP a serem rateados por unidade da federação, na modalidade fundo a fundo, no exercício 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Percentuais de rateio do FNSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>4,25774</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>3,98375</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>3,96317</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>3,96099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>3,95058</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>3,91667</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>3,89498</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>3,87378</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>3,85154</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>3,84928</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>3,83845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>3,83012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>3,82895</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| UF | Percentuais de rateio do FNSP |
+| --- | --- |
+| São Paulo | 4,25774 |
+| Minas Gerais | 3,98375 |
+| Pará | 3,96317 |
+| Rio de Janeiro | 3,96099 |
+| Bahia | 3,95058 |
+| Rio Grande do Sul | 3,91667 |
+| Paraná | 3,89498 |
+| Amazonas | 3,87378 |
+| Acre | 3,85154 |
+| Pernambuco | 3,84928 |
+| Santa Catarina | 3,83845 |
+| Goiás | 3,83012 |
+| Maranhão | 3,82895 |
+| Alagoas | 3,5 |
+| Amapá | 3,5 |
+| Ceará | 3,5 |
+| Distrito Federal | 3,5 |
+| Espírito Santo | 3,5 |
+| Mato Grosso | 3,5 |
+| Mato Grosso do Sul | 3,5 |
+| Paraíba | 3,5 |
+| Piauí | 3,5 |
+| Rio Grande do Norte | 3,5 |
+| Rondônia | 3,5 |
+| Roraima | 3,5 |
+| Sergipe | 3,5 |
+| Tocantins | 3,5 |
+| TOTAL | 100 |

@@ -29,7 +29,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RAZÃO SOCIAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNPJ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>STEFENONI INTERAGRÍCOLA LTDA</p></td>      <td rowspan="1" colspan="1"><p>21.475.922/0001-25</p></td>     </tr>    </tbody>   </table>
+| **ITEM** | **RAZÃO SOCIAL** | **CNPJ** |
+| --- | --- | --- |
+| 30 | STEFENONI INTERAGRÍCOLA LTDA | 21.475.922/0001-25 |
 
 ".
 

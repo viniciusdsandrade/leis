@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69840/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69840/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69840"
-sha256_texto: "f4b64ae30c93eb838bbf9b0a819ad8075c207e175094c58d650c6e75cb7f1119"
+sha256_texto: "8119e0e72ce7f36194362948f21dba515e5cf976d234b3fbeb5db2f580d2b095"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STM nº 44, de 16 de outubro de 2015
@@ -35,4 +35,12 @@ ARAQUEM FERREIRA BRUM
 
 Relação de Registros Especiais de Bebidas Cancelados
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td rowspan="2">  				<p>RE  				10103/</p>  			</td>  			<td rowspan="2">  				<p>Tipo  				Registro</p>  			</td>  			<td rowspan="2">  				<p>CNPJ</p>  			</td>  			<td rowspan="2">  				<p>Empresa</p>  			</td>  			<td colspan="2">  				<p>ADE  				Revogado</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº</p>  			</td>  			<td>  				<p>Data</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>047</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>07.688.362/0001-66</p>  			</td>  			<td>  				<p>Ildo  				Dala Corte - ME</p>  			</td>  			<td>  				<p>5</p>  			</td>  			<td>  				<p>25/01/2012</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>049</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>89.047.054/0001-16</p>  			</td>  			<td>  				<p>Jorge  				Valentin  Pozzati - ME</p>  			</td>  			<td>  				<p>19</p>  			</td>  			<td>  				<p>23/05/2011</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>052</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>13.089.515/0001-51</p>  			</td>  			<td>  				<p>Vinícola  				Valle Veneta Ltda</p>  			</td>  			<td>  				<p>35</p>  			</td>  			<td>  				<p>17/10/2012</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>045</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>08.613.059/0001-67</p>  			</td>  			<td>  				<p>Vinhos  				Miotto Ltda - ME</p>  			</td>  			<td>  				<p>50</p>  			</td>  			<td>  				<p>05/10/2011</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>048</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>74.771.130/0001-64</p>  			</td>  			<td>  				<p>R  				A Beltrame</p>  			</td>  			<td>  				<p>8</p>  			</td>  			<td>  				<p>28/02/2012</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td rowspan="2">RE 10103/</td><td rowspan="2">Tipo Registro</td><td rowspan="2">CNPJ</td><td rowspan="2">Empresa</td><td colspan="2">ADE Revogado</td></tr>
+<tr><td>Nº</td><td>Data</td></tr>
+<tr><td>047</td><td>Engarrafador</td><td>07.688.362/0001-66</td><td>Ildo Dala Corte - ME</td><td>5</td><td>25/01/2012</td></tr>
+<tr><td>049</td><td>Engarrafador</td><td>89.047.054/0001-16</td><td>Jorge Valentin Pozzati - ME</td><td>19</td><td>23/05/2011</td></tr>
+<tr><td>052</td><td>Engarrafador</td><td>13.089.515/0001-51</td><td>Vinícola Valle Veneta Ltda</td><td>35</td><td>17/10/2012</td></tr>
+<tr><td>045</td><td>Engarrafador</td><td>08.613.059/0001-67</td><td>Vinhos Miotto Ltda - ME</td><td>50</td><td>05/10/2011</td></tr>
+<tr><td>048</td><td>Engarrafador</td><td>74.771.130/0001-64</td><td>R A Beltrame</td><td>8</td><td>28/02/2012</td></tr>
+</table>

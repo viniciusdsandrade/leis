@@ -29,13 +29,19 @@ P R O T O C O L O
 
 **Cláusula primeira** O item 1 do inciso VII – Produtos a base de trigo e farinhas – do Anexo Único do Protocolo ICMS 15/13, de 24 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p> “ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>19.02</p> </td> <td> <p>Massas alimentícias, mesmo cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, tais como espaguete, macarrão, aletria, lasanha, nhoque, ravioli e canelone; cuscuz, mesmo preparado, exceto as classificadas no subitem 1902.19.00 e 1902.20.00”</p> </td> </tr></tbody></table>
+| “ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 19.02 | Massas alimentícias, mesmo cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, tais como espaguete, macarrão, aletria, lasanha, nhoque, ravioli e canelone; cuscuz, mesmo preparado, exceto as classificadas no subitem 1902.19.00 e 1902.20.00” |
 
 **Cláusula segunda** O inciso IX – Produtos à base de carne e peixe – do Anexo Único do Protocolo ICMS 15/13 passa a vigorar com a seguinte redação:
 
 “IX – Produtos à base de carne e peixe
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>16.02</p> </td> <td> <p>Outras preparações e conservas de carne, miudezas ou de sangue, exceto as classificadas nos subitens 1602.31.00, 1602.32.10, 1602.32.20, 1602.41.00, 1602.49.00 e 1602.50.00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>16.04</p> </td> <td> <p>Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe, exceto as classificadas no subitem 1604.20.10”</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>16.05</p> </td> <td> <p>Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 16.02 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as classificadas nos subitens 1602.31.00, 1602.32.10, 1602.32.20, 1602.41.00, 1602.49.00 e 1602.50.00 |
+| 2 | 16.04 | Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe, exceto as classificadas no subitem 1604.20.10” |
+| 3 | 16.05 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas” |
 
 ”.
 

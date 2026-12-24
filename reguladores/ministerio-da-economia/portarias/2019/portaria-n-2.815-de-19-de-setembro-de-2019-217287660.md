@@ -45,13 +45,16 @@ Em 9 de dezembro de 2013, a Graftech Brasil Participações Ltda. ("Graftech") p
 
 Por meio da Resolução CAMEX nº 5, de 28 de janeiro de 2015, a medida foi prorrogada por um prazo de 5 anos (isto é, com vigência até 30 de janeiro de 2020) a todos os produtores/exportadores chineses, na mesma alíquota específica, conforme quadro abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Origem</p> 			</td> 			<td> 			<p>Produtor/Exportador</p> 			</td> 			<td> 			<p>Medida Antidumping Definitiva (em US$/t)</p> 			</td> 			<td> 			<p>Medida Antidumping Definitiva (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>Todos</p> 			</td> 			<td> 			<p>2.259,46</p> 			</td> 			<td> 			<p>145,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Origem | Produtor/Exportador | Medida Antidumping Definitiva (em US$/t) | Medida Antidumping Definitiva (%) |
+| --- | --- | --- | --- |
+| China | Todos | 2.259,46 | 145,3 |
 
 Vale lembrar que, em 1º de julho de 2015, a Graftech protocolou pleito solicitando a extensão da medida antidumping mencionada às importações de eletrodos de grafite menores provenientes dos Emirados Árabes Unidos e do Reino Unido. A Graftech fundamentou seu pedido na prática de circunvenção prevista no art. 121, II, do Decreto nº 8.058/2013, alegando que os exportadores dos Emirados Árabes Unidos e do Reino Unido estariam realizando importações de eletrodos de grafite menores não usinados (classificados na subposição 3801.10 do Sistema Harmonizado) originários da China e realizando apenas a etapa de usinagem em seu território, o que resultaria no eletrodo de grafite usinado (classificado na subposição 8545.11 do SH) exportado ao Brasil. Em 15 de fevereiro de 2016, a pedido da própria Graftech, o processo de revisão anticircunvenção foi encerrado, sem análise do mérito.
 
 Como referência, adotou-se, na investigação de interesse público de que trata esse documento, o período de análise da continuação ou retomada do dano examinado no processo de revisão de final de período (P1 a P5) e os períodos subsequentes até maio de 2019, de modo a dimensionar os impactos advindos da suspensão da medida de defesa comercial por razões de interesse público:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>P1 - outubro de 2008 a setembro de 2009</p>  			<p>P2 - outubro de 2009 a setembro de 2010</p>  			<p>P3 - outubro de 2010 a setembro de 2011</p>  			<p>P4 - outubro de 2011 a setembro de 2012</p>  			<p>P5 - outubro de 2012 a setembro de 2013</p> 			</td> 			<td> 			<p>P6 - outubro de 2013 a setembro de 2014</p>  			<p>P7 - outubro de 2014 a setembro de 2015</p>  			<p>P8 - outubro de 2015 a setembro de 2016</p>  			<p>P9 - outubro de 2016 a setembro de 2017</p>  			<p>P10- outubro de 2017 a setembro de 2018</p>  			<p>P11- outubro de 2018 a maio de 2019</p> 			</td> 		</tr> 	</tbody> </table>
+| P1 - outubro de 2008 a setembro de 2009<br>P2 - outubro de 2009 a setembro de 2010<br>P3 - outubro de 2010 a setembro de 2011<br>P4 - outubro de 2011 a setembro de 2012<br>P5 - outubro de 2012 a setembro de 2013 | P6 - outubro de 2013 a setembro de 2014<br>P7 - outubro de 2014 a setembro de 2015<br>P8 - outubro de 2015 a setembro de 2016<br>P9 - outubro de 2016 a setembro de 2017<br>P10- outubro de 2017 a setembro de 2018<br>P11- outubro de 2018 a maio de 2019 |
+| --- | --- |
 
 1.2 Primeira avaliação de interesse público
 
@@ -195,13 +198,55 @@ A Graftech corroborou a informação de que a partir de 2018 teria surgido a exp
 
 A Gerdau informou que a capacidade mundial de produção de eletrodos de grafite menores seria de aproximadamente 1.640 kton/ano, dividida da seguinte forma:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Origem</p> 			</td> 			<td> 			<p>Capacidade (kton/ano)</p> 			</td> 			<td> 			<p>Mundo (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>750</p> 			</td> 			<td> 			<p>46%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>165</p> 			</td> 			<td> 			<p>10%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>161</p> 			</td> 			<td> 			<p>10%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estados Unidos da América</p> 			</td> 			<td> 			<p>147</p> 			</td> 			<td> 			<p>9%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Alemanha</p> 			</td> 			<td> 			<p>78</p> 			</td> 			<td> 			<p>5%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resto do mundo</p> 			</td> 			<td> 			<p>339</p> 			</td> 			<td> 			<p>20%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>1640</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 	</tbody> </table>
+| Origem | Capacidade (kton/ano) | Mundo (%) |
+| --- | --- | --- |
+| China | 750 | 46% |
+| Índia | 165 | 10% |
+| Japão | 161 | 10% |
+| Estados Unidos da América | 147 | 9% |
+| Alemanha | 78 | 5% |
+| Resto do mundo | 339 | 20% |
+| Total | 1640 | 100% |
 
 Para além da análise dos dados de produção global, faz-se necessário caracterizar a capacidade exportadora dos principais países, a fim de avaliar se a produção é capaz de ser direcionada para exportação. Assim, tem-se, nos quadros a seguir, os quinze principais exportadores de eletrodos de grafite menores em 2018, conforme as informações do site Trade Map:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Países Exportadores</p> 			</td> 			<td> 			<p>Volume (ton)</p> 			</td> 			<td> 			<p>Participação nas exportações mundiais</p> 			</td> 			<td> 			<p>Preço FOB (US$/t)</p> 			</td> 			<td> 			<p>Balança Comercial (ton)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Mundo</p> 			</td> 			<td> 			<p>1.088.213</p> 			</td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>337.000</p> 			</td> 			<td> 			<p>31%</p> 			</td> 			<td> 			<p>8.749,00</p> 			</td> 			<td> 			<p>33.470,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Países Baixos</p> 			</td> 			<td> 			<p>160.375</p> 			</td> 			<td> 			<p>15%</p> 			</td> 			<td> 			<p>740,00</p> 			</td> 			<td> 			<p>11.821,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>104.705</p> 			</td> 			<td> 			<p>10%</p> 			</td> 			<td> 			<p>7.269,00</p> 			</td> 			<td> 			<p>8.527,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Espanha</p> 			</td> 			<td> 			<p>102.694</p> 			</td> 			<td> 			<p>9%</p> 			</td> 			<td> 			<p>9.214,00</p> 			</td> 			<td> 			<p>8.786,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>81.198</p> 			</td> 			<td> 			<p>7%</p> 			</td> 			<td> 			<p>13.116,00</p> 			</td> 			<td> 			<p>7.546,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Rússia</p> 			</td> 			<td> 			<p>47.447</p> 			</td> 			<td> 			<p>4%</p> 			</td> 			<td> 			<p>6.817,00</p> 			</td> 			<td> 			<p>-3.044,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>França</p> 			</td> 			<td> 			<p>40.472</p> 			</td> 			<td> 			<p>4%</p> 			</td> 			<td> 			<p>8.077,00</p> 			</td> 			<td> 			<p>2.390,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Alemanha</p> 			</td> 			<td> 			<p>36.829</p> 			</td> 			<td> 			<p>3%</p> 			</td> 			<td> 			<p>10.926,00</p> 			</td> 			<td> 			<p>1.008,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Malásia</p> 			</td> 			<td> 			<p>26.213</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>8.949,00</p> 			</td> 			<td> 			<p>1.859,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Áustria</p> 			</td> 			<td> 			<p>26.065</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>9.493,00</p> 			</td> 			<td> 			<p>2.283,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>México</p> 			</td> 			<td> 			<p>23.738</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>4.493,00</p> 			</td> 			<td> 			<p>-4.072,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Polônia</p> 			</td> 			<td> 			<p>16.332</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>3.369,00</p> 			</td> 			<td> 			<p>-1.735,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Estados Unidos</p> 			</td> 			<td> 			<p>15.954</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>9.564,00</p> 			</td> 			<td> 			<p>-5.081,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Lituânia</p> 			</td> 			<td> 			<p>15.696</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>8.938,00</p> 			</td> 			<td> 			<p>808,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Eslovênia</p> 			</td> 			<td> 			<p>10.474</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>3.348,00</p> 			</td> 			<td> 			<p>-615,08</p> 			</td> 		</tr> 	</tbody> </table>
+|  | Países Exportadores | Volume (ton) | Participação nas exportações mundiais | Preço FOB (US$/t) | Balança Comercial (ton) |
+| --- | --- | --- | --- | --- | --- |
+|  | Mundo | 1.088.213 |  |  |  |
+| 1 | China | 337.000 | 31% | 8.749,00 | 33.470,53 |
+| 2 | Países Baixos | 160.375 | 15% | 740,00 | 11.821,76 |
+| 3 | Japão | 104.705 | 10% | 7.269,00 | 8.527,89 |
+| 4 | Espanha | 102.694 | 9% | 9.214,00 | 8.786,17 |
+| 5 | Índia | 81.198 | 7% | 13.116,00 | 7.546,99 |
+| 6 | Rússia | 47.447 | 4% | 6.817,00 | -3.044,02 |
+| 7 | França | 40.472 | 4% | 8.077,00 | 2.390,42 |
+| 8 | Alemanha | 36.829 | 3% | 10.926,00 | 1.008,89 |
+| 9 | Malásia | 26.213 | 2% | 8.949,00 | 1.859,93 |
+| 10 | Áustria | 26.065 | 2% | 9.493,00 | 2.283,48 |
+| 11 | México | 23.738 | 2% | 4.493,00 | -4.072,51 |
+| 12 | Polônia | 16.332 | 2% | 3.369,00 | -1.735,65 |
+| 13 | Estados Unidos | 15.954 | 1% | 9.564,00 | -5.081,82 |
+| 14 | Lituânia | 15.696 | 1% | 8.938,00 | 808,89 |
+| 15 | Eslovênia | 10.474 | 1% | 3.348,00 | -615,08 |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Países Exportadores</p> 			</td> 			<td> 			<p>Volume (ton)</p> 			</td> 			<td> 			<p>Participação nas exportações mundiais</p> 			</td> 			<td> 			<p>Preço FOB (US$/t)</p> 			</td> 			<td> 			<p>Balança Comercial (ton)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Mundo</p> 			</td> 			<td> 			<p>712.378</p> 			</td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>287.031</p> 			</td> 			<td> 			<p>40%</p> 			</td> 			<td> 			<p>1.410,00</p> 			</td> 			<td> 			<p>192.287</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Espanha</p> 			</td> 			<td> 			<p>98.990</p> 			</td> 			<td> 			<p>14%</p> 			</td> 			<td> 			<p>1.713,00</p> 			</td> 			<td> 			<p>155.278</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Alemanha</p> 			</td> 			<td> 			<p>48.461</p> 			</td> 			<td> 			<p>7%</p> 			</td> 			<td> 			<p>2.721,00</p> 			</td> 			<td> 			<p>23.095</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Estados Unidos</p> 			</td> 			<td> 			<p>43.401</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>4.975,00</p> 			</td> 			<td> 			<p>-154.716</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>42.724</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>7.824,00</p> 			</td> 			<td> 			<p>152.925</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Rússia</p> 			</td> 			<td> 			<p>26.634</p> 			</td> 			<td> 			<p>4%</p> 			</td> 			<td> 			<p>560,00</p> 			</td> 			<td> 			<p>8.627</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>França</p> 			</td> 			<td> 			<p>26.123</p> 			</td> 			<td> 			<p>4%</p> 			</td> 			<td> 			<p>5.181,00</p> 			</td> 			<td> 			<p>88.218</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Noruega</p> 			</td> 			<td> 			<p>15.837</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>789,00</p> 			</td> 			<td> 			<p>10.470</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>13.396</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>1.763,00</p> 			</td> 			<td> 			<p>-3.029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>12.081</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>6.491,00</p> 			</td> 			<td> 			<p>-129.351</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Polônia</p> 			</td> 			<td> 			<p>10.884</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>3.618,00</p> 			</td> 			<td> 			<p>-16.966</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Irã</p> 			</td> 			<td> 			<p>10.620</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>29,00</p> 			</td> 			<td> 			<p>-848</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Brasil</p> 			</td> 			<td> 			<p>9.067</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>1.025,00</p> 			</td> 			<td> 			<p>-170.694</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>México</p> 			</td> 			<td> 			<p>8.732</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>2.037,00</p> 			</td> 			<td> 			<p>-7.557</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Romênia</p> 			</td> 			<td> 			<p>7.995</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>774,00</p> 			</td> 			<td> 			<p>4.855</p> 			</td> 		</tr> 	</tbody> </table>
+|  | Países Exportadores | Volume (ton) | Participação nas exportações mundiais | Preço FOB (US$/t) | Balança Comercial (ton) |
+| --- | --- | --- | --- | --- | --- |
+|  | Mundo | 712.378 |  |  |  |
+| 1 | China | 287.031 | 40% | 1.410,00 | 192.287 |
+| 2 | Espanha | 98.990 | 14% | 1.713,00 | 155.278 |
+| 3 | Alemanha | 48.461 | 7% | 2.721,00 | 23.095 |
+| 4 | Estados Unidos | 43.401 | 6% | 4.975,00 | -154.716 |
+| 5 | Japão | 42.724 | 6% | 7.824,00 | 152.925 |
+| 6 | Rússia | 26.634 | 4% | 560,00 | 8.627 |
+| 7 | França | 26.123 | 4% | 5.181,00 | 88.218 |
+| 8 | Noruega | 15.837 | 2% | 789,00 | 10.470 |
+| 9 | Índia | 13.396 | 2% | 1.763,00 | -3.029 |
+| 10 | Coreia do Sul | 12.081 | 2% | 6.491,00 | -129.351 |
+| 11 | Polônia | 10.884 | 2% | 3.618,00 | -16.966 |
+| 12 | Irã | 10.620 | 1% | 29,00 | -848 |
+| 13 | Brasil | 9.067 | 1% | 1.025,00 | -170.694 |
+| 14 | México | 8.732 | 1% | 2.037,00 | -7.557 |
+| 15 | Romênia | 7.995 | 1% | 774,00 | 4.855 |
 
 Ambos conjuntos de dados mostram uma variedade de produtores e exportadores mundiais, com maior ou menor grau de capacidade exportadora. A China, em específico, consta como a maior exportadora de eletrodos de grafite mundial, tanto de eletrodos usinados (31%) quando de não usinados (40%). Ressalta-se que, tanto as informações sobre produtores como as sobre exportadores referem-se a um escopo maior que o produto sob análise, englobando eletrodos maiores - e não só os menores, objeto do processo de que trata esse documento. Inclusive, esse fato explica, em parte, a grande variância de preços entre os exportadores mundiais.
 
@@ -209,7 +254,20 @@ Ademais, buscando avaliar a viabilidade de fornecimento por eventuais origens al
 
 Nesse contexto, passa-se a analisar as importações brasileiras de cada NCM em questão, a partir de dados do portal do Comexstat:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Ano</p> 			</td> 			<td> 			<p>Eletrodos não usinados</p> 			</td> 			<td> 			<p>Eletrodos usinados</p> 			</td> 			<td> 			<p>Importações totais de eletrodos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2008</p> 			</td> 			<td> 			<p>3.089</p> 			</td> 			<td> 			<p>25.443</p> 			</td> 			<td> 			<p>28.531</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2009</p> 			</td> 			<td> 			<p>1.159</p> 			</td> 			<td> 			<p>11.154</p> 			</td> 			<td> 			<p>12.313</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2010</p> 			</td> 			<td> 			<p>3.360</p> 			</td> 			<td> 			<p>18.741</p> 			</td> 			<td> 			<p>22.101</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2011</p> 			</td> 			<td> 			<p>4.396</p> 			</td> 			<td> 			<p>15.320</p> 			</td> 			<td> 			<p>19.716</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2012</p> 			</td> 			<td> 			<p>8.031</p> 			</td> 			<td> 			<p>14.134</p> 			</td> 			<td> 			<p>22.165</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2013</p> 			</td> 			<td> 			<p>8.255</p> 			</td> 			<td> 			<p>11.699</p> 			</td> 			<td> 			<p>19.954</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2014</p> 			</td> 			<td> 			<p>22.665</p> 			</td> 			<td> 			<p>9.076</p> 			</td> 			<td> 			<p>31.740</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2015</p> 			</td> 			<td> 			<p>17.346</p> 			</td> 			<td> 			<p>5.430</p> 			</td> 			<td> 			<p>22.776</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2016</p> 			</td> 			<td> 			<p>18.302</p> 			</td> 			<td> 			<p>7.673</p> 			</td> 			<td> 			<p>25.975</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2017</p> 			</td> 			<td> 			<p>20.577</p> 			</td> 			<td> 			<p>6.473</p> 			</td> 			<td> 			<p>27.051</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2018</p> 			</td> 			<td> 			<p>19.369</p> 			</td> 			<td> 			<p>16.190</p> 			</td> 			<td> 			<p>35.559</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2019</p> 			</td> 			<td> 			<p>14.551</p> 			</td> 			<td> 			<p>10.228</p> 			</td> 			<td> 			<p>24.779</p> 			</td> 		</tr> 	</tbody> </table>
+| Ano | Eletrodos não usinados | Eletrodos usinados | Importações totais de eletrodos |
+| --- | --- | --- | --- |
+| 2008 | 3.089 | 25.443 | 28.531 |
+| 2009 | 1.159 | 11.154 | 12.313 |
+| 2010 | 3.360 | 18.741 | 22.101 |
+| 2011 | 4.396 | 15.320 | 19.716 |
+| 2012 | 8.031 | 14.134 | 22.165 |
+| 2013 | 8.255 | 11.699 | 19.954 |
+| 2014 | 22.665 | 9.076 | 31.740 |
+| 2015 | 17.346 | 5.430 | 22.776 |
+| 2016 | 18.302 | 7.673 | 25.975 |
+| 2017 | 20.577 | 6.473 | 27.051 |
+| 2018 | 19.369 | 16.190 | 35.559 |
+| 2019 | 14.551 | 10.228 | 24.779 |
 
 De acordo com os dados da tabela acima, é possível notar que as importações brasileiras de eletrodos de grafite usinados e não usinados têm trajetórias opostas, desde 2008.
 
@@ -219,7 +277,16 @@ Por apresentarem trajetórias completamente distintas, as origens de importaçã
 
 O quadro abaixo mostra o comportamento das importações brasileiras de eletrodos de grafite não usinados:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Países</p> 			</td> 			<td> 			<p>Importações Graftech</p> 			</td> 			<td> 			<p>Importações totais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Espanha</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>9.674</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>México</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>4.748</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>2.351</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>França</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>1.122</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estados Unidos</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>1.017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Alemanha</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>345</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>111</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>19.369</p> 			</td> 		</tr> 	</tbody> </table>
+| Países | Importações Graftech | Importações totais |
+| --- | --- | --- |
+| Espanha | [CONFIDENCIAL] | 9.674 |
+| México | [CONFIDENCIAL] | 4.748 |
+| China | [CONFIDENCIAL] | 2.351 |
+| França | [CONFIDENCIAL] | 1.122 |
+| Estados Unidos | [CONFIDENCIAL] | 1.017 |
+| Alemanha | [CONFIDENCIAL] | 345 |
+| Outros | [CONFIDENCIAL] | 111 |
+| Total | [CONFIDENCIAL] | 19.369 |
 
 Do quadro acima, observa-se que [CONFIDENCIAL] das importações brasileiras de eletrodos não usinados originários das duas principais origens (Espanha e México) foram integralmente feitas pela própria Graftech. Além disso, [CONFIDENCIAL] das importações da França e [CONFIDENCIAL] das importações originárias dos Estados Unidos (quarta e quinta principais fontes exportadoras para o Brasil, respectivamente) também foram feitas pela Graftech. Do total das importações brasileiras de eletrodos de grafite não usinados em 2018, [CONFIDENCIAL] foram realizadas pela Graftech.
 
@@ -261,7 +328,12 @@ Primeiramente, observa-se que não há aplicação no Brasil de medidas de defes
 
 Além disso, verificou-se, em pesquisa ao site da Organização Mundial do Comércio (OMC), as medidas aplicadas por outros países aos códigos do Sistema Harmonizado 380110 e 854511, conforme quadro a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>País aplicador</p> 			</td> 			<td> 			<p>Tipo de medida e afetados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>União Europeia</p> 			</td> 			<td> 			<p><em>Antidumping</em>e medida compensatória contra a Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p><em>Antidumping</em>contra a China</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rússia</p> 			</td> 			<td> 			<p><em>Antidumping</em>contra a Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estados Unidos da América</p> 			</td> 			<td> 			<p><em>Antidumping</em>contra a China</p> 			</td> 		</tr> 	</tbody> </table>
+| País aplicador | Tipo de medida e afetados |
+| --- | --- |
+| União Europeia | *Antidumping*e medida compensatória contra a Índia |
+| Índia | *Antidumping*contra a China |
+| Rússia | *Antidumping*contra a Índia |
+| Estados Unidos da América | *Antidumping*contra a China |
 
 Assim, no âmbito do procedimento simplificado de avaliação sobre a prorrogação da suspensão ou extinção da medida de defesa comercial de que trata esse documento, não foram identificadas, nesse quesito, alterações no mercado, ocorridas desde a decisão pela suspensão, que possam impactar na revisão dessa decisão.
 
@@ -285,7 +357,27 @@ Assim, no âmbito do procedimento simplificado de avaliação sobre a prorrogaç
 
 Conforme informações da Gerdau, os acordos preferenciais em vigor são os que se segue:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Acordo Preferencial</p> 			</td> 			<td> 			<p>%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE18 (Mercosul)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE35 (Mercosul-Chile)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE36 (Mercosul - Bolívia)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE53 (Brasil-México)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE58 (Mercosul-Peru)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE59 (Colômbia-Brasil)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE59 (Mercosul-Equador)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACE59 (Mercosul-Venezuela)</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acordo de Livre Comércio (Israel-Brasil)</p> 			</td> 			<td> 			<p>75%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Argentina Brasil)</p> 			</td> 			<td> 			<p>20%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Bolívia - Brasil)</p> 			</td> 			<td> 			<p>48%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Cuba-Brasil)</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Equador-Brasil)</p> 			</td> 			<td> 			<p>40%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (México-Brasil)</p> 			</td> 			<td> 			<p>20%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Paraguai-Brasil)</p> 			</td> 			<td> 			<p>48%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Peru-Brasil)</p> 			</td> 			<td> 			<p>14%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Uruguai-Brasil)</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04 (Venezuela-Brasil)</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APTR04(Colômbia-Brasil)</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 	</tbody> </table>
+| Acordo Preferencial | % |
+| --- | --- |
+| ACE18 (Mercosul) | 100% |
+| ACE35 (Mercosul-Chile) | 100% |
+| ACE36 (Mercosul - Bolívia) | 100% |
+| ACE53 (Brasil-México) | 100% |
+| ACE58 (Mercosul-Peru) | 100% |
+| ACE59 (Colômbia-Brasil) | 100% |
+| ACE59 (Mercosul-Equador) | 100% |
+| ACE59 (Mercosul-Venezuela) | 100% |
+| Acordo de Livre Comércio (Israel-Brasil) | 75% |
+| APTR04 (Argentina Brasil) | 20% |
+| APTR04 (Bolívia - Brasil) | 48% |
+| APTR04 (Cuba-Brasil) | 28% |
+| APTR04 (Equador-Brasil) | 40% |
+| APTR04 (México-Brasil) | 20% |
+| APTR04 (Paraguai-Brasil) | 48% |
+| APTR04 (Peru-Brasil) | 14% |
+| APTR04 (Uruguai-Brasil) | 28% |
+| APTR04 (Venezuela-Brasil) | 28% |
+| APTR04(Colômbia-Brasil) | 28% |
 
 Quando da decisão de suspensão da medida antidumping, tais países já dispunham das referidas preferências tarifárias, de modo que, no âmbito do procedimento simplificado de avaliação sobre a prorrogação da suspensão ou extinção da medida de defesa comercial de que trata esse documento, não foram identificadas, nesse quesito, alterações no mercado, ocorridas desde a decisão pela suspensão, que possam impactar na revisão dessa decisão.
 
@@ -319,7 +411,13 @@ c) Altamente concentrados: HHI acima de 2.500.
 
 No caso em análise, o índice HHI foi calculado de forma mais ampla, englobando a participação das importações ao Brasil. Ainda, por falta de informações completas nos autos desse pedido de prorrogação de suspensão, as informações utilizadas foram as constantes no processo de revisão da medida antidumping (MDIC/SECEX 52272.003989/2013-30), constantes no Parecer DECOM n° 2/2015. Dessa forma, tem-se as seguintes participações no mercado e índices para cada período da investigação:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Origem</p> 			</td> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>Áustria</p> 			</td> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>Ucrânia</p> 			</td> 			<td> 			<p>Outras imp</p> 			</td> 			<td> 			<p>Vendas Internas</p> 			</td> 			<td> 			<p>Mercado Brasileiro</p> 			</td> 			<td> 			<p>HHI</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>42%</p> 			</td> 			<td> 			<p>3%</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>0%</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>52%</p> 			</td> 			<td> 			<p>100%</p> 			</td> 			<td> 			<p>4.432,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>25%</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>3%</p> 			</td> 			<td> 			<p>1%</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>63%</p> 			</td> 			<td> 			<p>100%</p> 			</td> 			<td> 			<p>4.605,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>13%</p> 			</td> 			<td> 			<p>3%</p> 			</td> 			<td> 			<p>5%</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>7%</p> 			</td> 			<td> 			<p>66%</p> 			</td> 			<td> 			<p>100%</p> 			</td> 			<td> 			<p>4.607,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>13%</p> 			</td> 			<td> 			<p>5%</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>7%</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>62%</p> 			</td> 			<td> 			<p>100%</p> 			</td> 			<td> 			<p>4.209,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>4%</p> 			</td> 			<td> 			<p>8%</p> 			</td> 			<td> 			<p>6%</p> 			</td> 			<td> 			<p>5%</p> 			</td> 			<td> 			<p>11%</p> 			</td> 			<td> 			<p>67%</p> 			</td> 			<td> 			<p>100%</p> 			</td> 			<td> 			<p>4.693,0</p> 			</td> 		</tr> 	</tbody> </table>
+| Origem | China | Áustria | Índia | Ucrânia | Outras imp | Vendas Internas | Mercado Brasileiro | HHI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P1 | 42% | 3% | 1% | 0% | 2% | 52% | 100% | 4.432,8 |
+| P2 | 25% | 2% | 3% | 1% | 6% | 63% | 100% | 4.605,4 |
+| P3 | 13% | 3% | 5% | 6% | 7% | 66% | 100% | 4.607,4 |
+| P4 | 13% | 5% | 6% | 7% | 6% | 62% | 100% | 4.209,8 |
+| P5 | 4% | 8% | 6% | 5% | 11% | 67% | 100% | 4.693,0 |
 
 Como é possível verificar, o mercado se manteve altamente concentrado ao longo de todo o período de investigação da revisão, mantendo níveis bastante superiores a 2.500 pontos (sempre acima de 4.000 pontos).
 

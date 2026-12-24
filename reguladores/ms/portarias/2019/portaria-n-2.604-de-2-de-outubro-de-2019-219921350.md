@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Itaboraí/RJ na Pro
 
 **Art. 1º** Fica habilitado o Serviço Residencial Terapêutico - SRT no Município de Itaboraí - RJ, para realizar os Procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, de acordo com a Portaria nº 857/SAS/MS, de 22 de agosto de 2012, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>Nº DE MORADORES</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>330190</p></td><td><p>RJ</p></td><td><p>ITABORAÍ</p></td><td><p>2693887</p></td><td><p>MUNICIPAL</p></td><td><p>15466</p></td><td><p>SRT II</p></td><td><p>10</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>240.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | Nº DE MORADORES | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330190 | RJ | ITABORAÍ | 2693887 | MUNICIPAL | 15466 | SRT II | 10 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 240.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, no montante anual de R$ 240.000,00 (duzentos e quarenta mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Rio de Janeiro e Município de Itaboraí - RJ.
 

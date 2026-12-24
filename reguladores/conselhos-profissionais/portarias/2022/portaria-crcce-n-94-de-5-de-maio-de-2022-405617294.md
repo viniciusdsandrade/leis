@@ -23,11 +23,18 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 10.000,00 (dez mil reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS JUDICIAIS</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **VALOR** |
+| --- | --- | --- |
+| 6.3.1.6.01.01.003 | DESPESAS JUDICIAIS | 10.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 10.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>INDENIZAÇÕES, REST. E REPOSIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>DESP. DE EXERCÍCIOS ANTERIORES</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | **VALOR** |
+| --- | --- | --- |
+| 6.3.1.9.01.01.002 | INDENIZAÇÕES, REST. E REPOSIÇÕES | 5.000,00 |
+| 6.3.1.9.01.01.003 | DESP. DE EXERCÍCIOS ANTERIORES | 5.000,00 |
+|  | TOTAL ANULAÇÃO | 10.000,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

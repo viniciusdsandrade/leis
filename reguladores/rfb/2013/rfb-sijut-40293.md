@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40293/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40293/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40293"
-sha256_texto: "c3ab5cf7f18cdf5431e17b844d6a4f45b28487fb9b64d4a112fe32df6f6fa344"
+sha256_texto: "5001ffb51d798f2b5c641cfed3aab955c623ef21588381b0b3424da95df762eb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 10, de 14 de março de 2013
@@ -41,4 +41,5 @@ Relação das pessoas excluídas do Parcelamento Especial (Paex). Duas parcelas 
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>31.438.849/0001-75 </p>    </td>    <td>    <p>40.327.033/0001-65 </p>    </td>    <td>    <p>X-X-X-X-X-X-X-X </p>    </td>   </tr>  </table>
+| 31.438.849/0001-75 | 40.327.033/0001-65 | X-X-X-X-X-X-X-X |
+| --- | --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42294/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42294/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42294"
-sha256_texto: "adc9d0f33bbd2bcb314c99b3787979b6bde0a9b2c7bdad45f01cc729c94ce1db"
+sha256_texto: "b1d98a0bb59d102e7043d20f1c89c7d89d78870bea8315ab282fd041a8037e20"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 6, de 24 de maio de 2013
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Fabrício Martins Calmon</p>    </td>    <td>    <p>021.143.170-21</p>    </td>    <td>    <p>11050.720603/2013-85</p>    </td>   </tr>   <tr>    <td>    <p>Jonas    da Silva Borges</p>    </td>    <td>    <p>020.548.010-11</p>    </td>    <td>    <p>11050.720661/2013-17</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Fabrício Martins Calmon | 021.143.170-21 | 11050.720603/2013-85 |
+| Jonas da Silva Borges | 020.548.010-11 | 11050.720661/2013-17 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

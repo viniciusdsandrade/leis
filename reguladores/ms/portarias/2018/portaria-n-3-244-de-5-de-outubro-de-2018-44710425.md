@@ -29,8 +29,17 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="8"> 			<p>PORTARIA Nº 2.337/GM/MS, DE 2 DE AGOSTO DE 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>GRAÇA ARANHA</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE GRAÇA ARANHA</p> 			</td> 			<td> 			<p>13892442000118008</p> 			</td> 			<td> 			<p>24360008</p> 			</td> 			<td> 			<p>147.000,00</p> 			</td> 			<td> 			<p>147.000,00</p> 			</td> 			<td> 			<p>10301201585810021</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="8">PORTARIA Nº 2.337/GM/MS, DE 2 DE AGOSTO DE 2018</td></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>MA</td><td>GRAÇA ARANHA</td><td>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE GRAÇA ARANHA</td><td>13892442000118008</td><td>24360008</td><td>147.000,00</td><td>147.000,00</td><td>10301201585810021</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="8"> 			<p>PORTARIA Nº 2.243/GM/MS, DE 24 DE JULHO DE 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>CAMPO LIMPO DE GOIAS</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE</p> 			</td> 			<td> 			<p>11211269000118003</p> 			</td> 			<td> 			<p>20210009</p> 			</td> 			<td> 			<p>170.000,00</p> 			</td> 			<td> 			<p>170.000,00</p> 			</td> 			<td> 			<p>10302201585350052</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">PORTARIA Nº 2.243/GM/MS, DE 24 DE JULHO DE 2018</td></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>GO</td><td>CAMPO LIMPO DE GOIAS</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>11211269000118003</td><td>20210009</td><td>170.000,00</td><td>170.000,00</td><td>10302201585350052</td></tr>
+</table>

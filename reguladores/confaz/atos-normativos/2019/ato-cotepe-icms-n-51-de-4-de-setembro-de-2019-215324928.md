@@ -31,8 +31,20 @@ Diretor do CONFAZ
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2020</p></td></tr><tr><td><p>Contribuintes</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td><td><p>3</p></td><td><p>4</p></td><td><p>3 e 4</p></td><td><p>2 e 3</p></td><td><p>5</p></td><td><p>2 e 3</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td><td><p>6</p></td><td><p>5</p></td><td><p>5</p></td><td><p>6</p></td><td><p>6</p></td><td><p>4</p></td></tr><tr><td><p>Refinarias</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr></table>
+| CALENDÁRIO 2020 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Contribuintes | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JAN | FEV | MAR | ABR | MAI | JUN |
+| Distribuidores que adquiriram combustível de contribuinte substituído | 3 | 4 | 3 e 4 | 2 e 3 | 5 | 2 e 3 |
+| Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período. | 6 | 5 | 5 | 6 | 6 | 4 |
+| Refinarias | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2020</p></td></tr><tr><td><p>Contribuintes</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td><td><p>2 e 3</p></td><td><p>4 e 5</p></td><td><p>2</p></td><td><p>2 e 5</p></td><td><p>4</p></td><td><p>2 e 3</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td><td><p>6</p></td><td><p>6</p></td><td><p>3</p></td><td><p>6</p></td><td><p>5</p></td><td><p>4</p></td></tr><tr><td><p>Refinarias</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr></table>
+| CALENDÁRIO 2020 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Contribuintes | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JUL | AGO | SET | OUT | NOV | DEZ |
+| Distribuidores que adquiriram combustível de contribuinte substituído | 2 e 3 | 4 e 5 | 2 | 2 e 5 | 4 | 2 e 3 |
+| Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período. | 6 | 6 | 3 | 6 | 5 | 4 |
+| Refinarias | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
 
 Diretor do CONFAZ e Presidente da COTEPE/ICMS - Bruno Pessanha Negris, Receita Federal do Brasil - Altemir Linhares de Melo, Procuradoria Geral da Fazenda Nacional - PGFN - Adriano Chiari da Silva, Acre - Maria José do Carmo Maia, Alagoas - Marcelo da Rocha Sampaio; Amapá - Robledo Gregório Trindade; Amazonas - Felipe Crespo Ferreira; Bahia - Ely Dantas de Souza Cruz; Ceará - Francisco Sebastião de Souza; Distrito Federal - Carlos Henrique de Azevedo Oliveira; Espírito Santo - Romulo Eugênio de Siqueira Chaves; Goiás - Elder Souto Silva Pinto; Maranhão - Luis Henrique Vigario Loureiro; Mato Grosso - Lucymar Regina Padovan Santiago Fróes; Mato Grosso do Sul - Miguel Antonio Marcon, Minas Gerais - Fausto Santana da Silva; Pará - Nilda Santos Baptista; Paraíba - Fernando Pires Marinho Junior, Paraná - Mailson Brito da Costa; Pernambuco - Nilo Otaviano da Silva Filho; Piauí - Maria das Graças Moraes Moreira Ramos; Rio Grande do Sul - Leonardo Gaffré Dias; Rio de Janeiro - Décio Gil de Oliveira, Rondônia - Roberto Carlos Barbosa; Santa Catarina - Ramon Santos de Medeiros; São Paulo - Luis Fernando dos Santos Martinelli; Sergipe - Rogério Luiz Santos Freitas; Tocantins - Márcia Mantovani.

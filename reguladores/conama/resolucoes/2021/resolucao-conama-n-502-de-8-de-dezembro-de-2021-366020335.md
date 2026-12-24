@@ -141,4 +141,78 @@ Presidente do Conselho
 
 FORMULÁRIO PARA CADASTRAMENTO NO CADASTRO NACIONAL DE ENTIDADES AMBIENTALISTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - IDENTIFICAÇÃO DA ENTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTRUTURA LEGAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DA FUNDAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO E DATA DO REGISTRO DE CONSTITUIÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO E DATA DO REGISTRO DO ESTATUTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRAZO DE MANDATO DA DIRETORIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALIDADE DO MANDATO DA ATUAL DIRETORIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO DE ASSOCIADOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO E FINALIDADE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABRANGÊNCIA DE ATUAÇÃO (NACIONAL, REGIONAL, LOCAL):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II- ENDEREÇO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONES:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WEBSITE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL(S):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - IDENTIFICAÇÃO DOS RESPONSÁVEIS LEGAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL LEGAL (TITULAR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL LEGAL (SUPLENTE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA: ___/___/___ ASSINATURA DO RESPONSÁVEL LEGAL:</p><p>_________________________________________________</p></td>     </tr>    </tbody>   </table>
+I - IDENTIFICAÇÃO DA ENTIDADE
+
+RAZÃO SOCIAL:
+
+SIGLA:
+
+ESTRUTURA LEGAL:
+
+CNPJ:
+
+DATA DA FUNDAÇÃO:
+
+NÚMERO E DATA DO REGISTRO DE CONSTITUIÇÃO:
+
+NÚMERO E DATA DO REGISTRO DO ESTATUTO:
+
+PRAZO DE MANDATO DA DIRETORIA:
+
+VALIDADE DO MANDATO DA ATUAL DIRETORIA:
+
+NÚMERO DE ASSOCIADOS:
+
+OBJETIVO E FINALIDADE:
+
+ABRANGÊNCIA DE ATUAÇÃO (NACIONAL, REGIONAL, LOCAL):
+
+II- ENDEREÇO
+
+ENDEREÇO:
+
+BAIRRO:
+
+REGIÃO
+
+UF:
+
+MUNICÍPIO:
+
+CEP:
+
+TELEFONES:
+
+WEBSITE:
+
+E-MAIL(S):
+
+III - IDENTIFICAÇÃO DOS RESPONSÁVEIS LEGAIS
+
+RESPONSÁVEL LEGAL (TITULAR)
+
+NOME:
+
+CPF:
+
+CARGO:
+
+TELEFONE:
+
+E-MAIL:
+
+RESPONSÁVEL LEGAL (SUPLENTE)
+
+NOME:
+
+CPF:
+
+CARGO:
+
+TELEFONE:
+
+E-MAIL:
+
+DATA: \_\_\_/\_\_\_/\_\_\_ ASSINATURA DO RESPONSÁVEL LEGAL:
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

@@ -31,11 +31,27 @@ Diretor-Geral
 
 1) Tabela de Referência das Tarifas de Transporte de Cargas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercadoria</p></td>      <td rowspan="1" colspan="2"><p></p><p>Parcela Fixa (R$/unidade)</p><p></p></td>      <td rowspan="1" colspan="2"><p></p><p>Parcela Variável (R$/unidade)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre</p></td>      <td rowspan="1" colspan="1"><p>16,04</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,0593</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferro Gusa</p></td>      <td rowspan="1" colspan="1"><p>24,74</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,0913</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gasolina</p></td>      <td rowspan="1" colspan="1"><p>47,67</p></td>      <td rowspan="1" colspan="1"><p>R$/m3</p></td>      <td rowspan="1" colspan="1"><p>0,1760</p></td>      <td rowspan="1" colspan="1"><p>R$/m3.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manganês</p></td>      <td rowspan="1" colspan="1"><p>11,26</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,0417</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minério de Ferro</p></td>      <td rowspan="1" colspan="1"><p>11,16</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,0411</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Óleo Diesel</p></td>      <td rowspan="1" colspan="1"><p>47,67</p></td>      <td rowspan="1" colspan="1"><p>R$/m3</p></td>      <td rowspan="1" colspan="1"><p>0,1760</p></td>      <td rowspan="1" colspan="1"><p>R$/m3.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais Produtos</p></td>      <td rowspan="1" colspan="1"><p>24,74</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,0913</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Mercadoria</td><td colspan="2">Parcela Fixa (R$/unidade)</td><td colspan="2">Parcela Variável (R$/unidade)</td></tr>
+<tr><td></td><td>Valor</td><td>Unidade</td><td>Valor</td><td>Unidade</td></tr>
+<tr><td>Cobre</td><td>16,04</td><td>R$/t</td><td>0,0593</td><td>R$/t.km</td></tr>
+<tr><td>Ferro Gusa</td><td>24,74</td><td>R$/t</td><td>0,0913</td><td>R$/t.km</td></tr>
+<tr><td>Gasolina</td><td>47,67</td><td>R$/m3</td><td>0,1760</td><td>R$/m3.km</td></tr>
+<tr><td>Manganês</td><td>11,26</td><td>R$/t</td><td>0,0417</td><td>R$/t.km</td></tr>
+<tr><td>Minério de Ferro</td><td>11,16</td><td>R$/t</td><td>0,0411</td><td>R$/t.km</td></tr>
+<tr><td>Óleo Diesel</td><td>47,67</td><td>R$/m3</td><td>0,1760</td><td>R$/m3.km</td></tr>
+<tr><td>Demais Produtos</td><td>24,74</td><td>R$/t</td><td>0,0913</td><td>R$/t.km</td></tr>
+</table>
 
 2) Tabela de Referência para o Direito de Passagem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercadoria</p></td>      <td rowspan="1" colspan="2"><p>Parcela Fixa (R$/unidade)</p></td>      <td rowspan="1" colspan="2"><p></p><p>Parcela Variável (R$/unidade)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todas</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,0235</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Mercadoria</td><td colspan="2">Parcela Fixa (R$/unidade)</td><td colspan="2">Parcela Variável (R$/unidade)</td></tr>
+<tr><td></td><td>Valor</td><td>Unidade</td><td>Valor</td><td>Unidade</td></tr>
+<tr><td>Todas</td><td>--</td><td>R$/t</td><td>0,0235</td><td>R$/t.km</td></tr>
+</table>
 
 Fórmula de Cálculo para as Tabelas de Referência 1 e 2:
 
@@ -53,7 +69,13 @@ Dist = distância em quilômetros, da estação de origem à estação de destin
 
 3) Tarifa de Referência para o Transporte de Passageiros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe de Serviço</p></td>      <td rowspan="1" colspan="2"><p></p><p>Parcela Fixa (R$/unidade)</p><p></p></td>      <td rowspan="1" colspan="2"><p>Parcela Variável (R$/unidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe Executiva</p></td>      <td rowspan="1" colspan="1"><p>24,53</p></td>      <td rowspan="1" colspan="1"><p>R$/pass</p></td>      <td rowspan="1" colspan="1"><p>0,3517</p></td>      <td rowspan="1" colspan="1"><p>R$/pass.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe Econômica</p></td>      <td rowspan="1" colspan="1"><p>9,14</p></td>      <td rowspan="1" colspan="1"><p>R$/pass</p></td>      <td rowspan="1" colspan="1"><p>0,1895</p></td>      <td rowspan="1" colspan="1"><p>R$/pass.km</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Classe de Serviço</td><td colspan="2">Parcela Fixa (R$/unidade)</td><td colspan="2">Parcela Variável (R$/unidade)</td></tr>
+<tr><td></td><td>Valor</td><td>Unidade</td><td>Valor</td><td>Unidade</td></tr>
+<tr><td>Classe Executiva</td><td>24,53</td><td>R$/pass</td><td>0,3517</td><td>R$/pass.km</td></tr>
+<tr><td>Classe Econômica</td><td>9,14</td><td>R$/pass</td><td>0,1895</td><td>R$/pass.km</td></tr>
+</table>
 
 Fórmula de Cálculo para a Tabela de Referência 3:
 

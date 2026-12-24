@@ -33,4 +33,6 @@ JORGE SEIF JÚNIOR
 
 RELAÇÃO DA INSCRIÇÃO NO REGISTRO GERAL DA ATIVIDADE PESQUEIRA - RGP E A LICENÇA DE PESCADORA PROFISSIONAL EFETIVADA NO ESTADO DA BAHIA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI</p></td>      <td rowspan="1" colspan="1"><p>RGP</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DO CANCELAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GILDECI INOCÊNCIA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>009.******66</p></td>      <td rowspan="1" colspan="1"><p>21000.029278/2021-71</p></td>      <td rowspan="1" colspan="1"><p>BA-P1091257-0</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Inciso III do Artigo 17 da Instrução Normativa MPA nº 6, de 29 de junho de 2012</p></td>     </tr>    </tbody>   </table>
+| Nome | CPF | PROCESSO SEI | RGP | UF | MOTIVO DO CANCELAMENTO |
+| --- | --- | --- | --- | --- | --- |
+| GILDECI INOCÊNCIA DA SILVA | 009.\*\*\*\*\*\*66 | 21000.029278/2021-71 | BA-P1091257-0 | BA | Inciso III do Artigo 17 da Instrução Normativa MPA nº 6, de 29 de junho de 2012 |

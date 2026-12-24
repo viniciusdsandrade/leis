@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51899"
-sha256_texto: "ece60e227d3f2a8a745cbb79d3efe8f6e40c0779a5739af3b30bd15a36848e90"
+sha256_texto: "7f99f50d7fc838f4bb6d4de0e4da1b53907897ab7322a5178ac0ea8100591e07"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 44, de 22 de abril de 2014
@@ -43,4 +43,15 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.522.238/0001-87    </p>    </td>    <td>    <p>56.716.327/0001-19    </p>    </td>   </tr>   <tr>    <td>    <p>00.623.758/0001-86    </p>    </td>    <td>    <p>58.268.657/0001-14</p>    </td>   </tr>   <tr>    <td>    <p>02.029.845/0001-35    </p>    </td>    <td>    <p>60.519.683/0001-10</p>    </td>   </tr>   <tr>    <td>    <p>45.410.792/0001-00</p>    </td>    <td>    <p>62.014.386/0001-48</p>    </td>   </tr>   <tr>    <td>    <p>46.388.435/0001-56    </p>    </td>    <td>    <p>62.181.607/0001-72</p>    </td>   </tr>   <tr>    <td>    <p>50.221.035/0001-29    </p>    </td>    <td>    <p>64.523.608/0001-83</p>    </td>   </tr>   <tr>    <td>    <p>50.223.403/0001-78    </p>    </td>    <td>    <p>65.068.314/0001-71</p>    </td>   </tr>   <tr>    <td>    <p>50.552.967/0001-54    </p>    </td>    <td>    <p>69.282.465/0001-89</p>    </td>   </tr>   <tr>    <td>    <p>53.435.673/0001-30    </p>    </td>    <td>    <p>71.557.680/0001-97</p>    </td>   </tr>   <tr>    <td>    <p>53.656.013/0001-80    </p>    </td>    <td>    <p>96.444.732/0001-40</p>    </td>   </tr>   <tr>    <td>    <p>54.210.232/0001-01    </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.522.238/0001-87 | 56.716.327/0001-19 |
+| --- | --- |
+| 00.623.758/0001-86 | 58.268.657/0001-14 |
+| 02.029.845/0001-35 | 60.519.683/0001-10 |
+| 45.410.792/0001-00 | 62.014.386/0001-48 |
+| 46.388.435/0001-56 | 62.181.607/0001-72 |
+| 50.221.035/0001-29 | 64.523.608/0001-83 |
+| 50.223.403/0001-78 | 65.068.314/0001-71 |
+| 50.552.967/0001-54 | 69.282.465/0001-89 |
+| 53.435.673/0001-30 | 71.557.680/0001-97 |
+| 53.656.013/0001-80 | 96.444.732/0001-40 |
+| 54.210.232/0001-01 |  |

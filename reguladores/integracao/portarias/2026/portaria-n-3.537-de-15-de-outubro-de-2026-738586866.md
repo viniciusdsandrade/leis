@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Cocalzinho de Goiás</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>476</p></td>      <td rowspan="1" colspan="1"><p>01/10/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048545/2026-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Monte Alegre de Goiás</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.2</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>28/09/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048536/2026-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Trombas</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>026</p></td>      <td rowspan="1" colspan="1"><p>28/09/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048531/2026-78</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| GO | Cocalzinho de Goiás | Estiagem - 1.4.1.1.0 | 476 | 01/10/2026 | 59051.048545/2026-91 |
+| GO | Monte Alegre de Goiás | Incêndio Florestal - 1.4.1.3.2 | 77 | 28/09/2026 | 59051.048536/2026-09 |
+| GO | Trombas | Estiagem - 1.4.1.1.0 | 026 | 28/09/2026 | 59051.048531/2026-78 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

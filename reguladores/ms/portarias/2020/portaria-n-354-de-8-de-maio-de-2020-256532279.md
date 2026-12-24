@@ -35,7 +35,14 @@ I - receber, em formato eletrônico, no âmbito do Sistema Eletrônico de Inform
 
 **Art. 5º** ....................................
 
-<table><tr></tr><tr><td><p>Área</p></td><td><p>Quantidade</p></td><td><p>Perfil</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Coordenador</p></td></tr><tr><td><p>Fundo Nacional de Saúde FNS/SE/MS</p></td><td><p>2</p></td><td><p>Administrativo</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Analista</p></td></tr><tr><td><p>Secretaria de Atenção Especializada à Saúde SAES/MS</p></td><td><p>5</p></td><td><p>Analista</p></td></tr><tr><td><p>Secretaria de Atenção Primária à Saúde SAPS/MS</p></td><td><p>10</p></td><td><p>Analista</p></td></tr><tr><td><p>Departamento Nacional de Auditoria do SUS DENASUS/MS</p></td><td><p>1</p></td><td><p>Analista</p></td></tr></table>
+| Área | Quantidade | Perfil |
+| --- | --- | --- |
+|  | 1 | Coordenador |
+| Fundo Nacional de Saúde FNS/SE/MS | 2 | Administrativo |
+|  | 2 | Analista |
+| Secretaria de Atenção Especializada à Saúde SAES/MS | 5 | Analista |
+| Secretaria de Atenção Primária à Saúde SAPS/MS | 10 | Analista |
+| Departamento Nacional de Auditoria do SUS DENASUS/MS | 1 | Analista |
 
 .......................................... (NR)".
 

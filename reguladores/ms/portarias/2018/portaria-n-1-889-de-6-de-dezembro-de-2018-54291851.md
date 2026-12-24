@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade da Fundação Hemocentro de Ribeirão Preto</p></td><td><p>CNPJ: 60.225.791/0001-22 CNES: 2047438</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade da Fundação Hemocentro de Ribeirão Preto | CNPJ: 60.225.791/0001-22 CNES: 2047438 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade da Fundação Hemocentro de Ribeirão Preto</p></td><td><p>CNPJ: 60.225.791/0001-22</p><p>CNES: 2047438</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade da Fundação Hemocentro de Ribeirão Preto | CNPJ: 60.225.791/0001-22<br>CNES: 2047438 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

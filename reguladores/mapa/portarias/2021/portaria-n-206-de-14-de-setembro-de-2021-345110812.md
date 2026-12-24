@@ -27,4 +27,12 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ORDEM</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>AIRTON FUR GAVA</p></td>      <td rowspan="1" colspan="1"><p>19536</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ANGÉLICA FREITAS VAZ</p></td>      <td rowspan="1" colspan="1"><p>19590</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>DIOGO BOITO</p></td>      <td rowspan="1" colspan="1"><p>9871</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO DA COSTA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>15285</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO SANTA HELENA FRANZMANN</p></td>      <td rowspan="1" colspan="1"><p>18737</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO PESSOA CALEFFI</p></td>      <td rowspan="1" colspan="1"><p>10674</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS SALLES RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>19471</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **ORDEM** | NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- | --- |
+| 1 | AIRTON FUR GAVA | 19536 | RS |
+| 2 | ANGÉLICA FREITAS VAZ | 19590 | RS |
+| 3 | DIOGO BOITO | 9871 | RS |
+| 4 | FERNANDO DA COSTA FERREIRA | 15285 | RS |
+| 5 | GUSTAVO SANTA HELENA FRANZMANN | 18737 | RS |
+| 6 | RODRIGO PESSOA CALEFFI | 10674 | RS |
+| 7 | VINICIUS SALLES RIBEIRO | 19471 | RS |

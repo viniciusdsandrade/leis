@@ -25,11 +25,17 @@ Art. Art. 1º O Anexo da Portaria SAPS/MS nº 10, de 08 de fevereiro de 2024 e d
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.041524/2014-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.301.471-XX</p></td>      <td rowspan="1" colspan="1"><p>FRANK EDGAR SALOMON MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>4305776</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>21/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.174619/2023-85</p></td>      <td rowspan="1" colspan="1"><p>XXX.302.316-XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE FREITAS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>3506966</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.041524/2014-95 | XXX.301.471-XX | FRANK EDGAR SALOMON MARTINEZ | 4305776 | RS | RIBEIRÃO GRANDE | 21/09/2023 |
+| 25000.174619/2023-85 | XXX.302.316-XX | CRISTIANE FREITAS SANTOS | 3506966 | SP | RIBEIRÃO GRANDE | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.041524/2014-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.301.471-XX</p></td>      <td rowspan="1" colspan="1"><p>FRANK EDGAR SALOMON MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>3507308</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>30/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.174619/2023-85</p></td>      <td rowspan="1" colspan="1"><p>XXX.302.316-XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE FREITAS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4306288</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>31/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.041524/2014-95 | XXX.301.471-XX | FRANK EDGAR SALOMON MARTINEZ | 3507308 | SP | RIBEIRÃO GRANDE | 30/10/2024 |
+| 25000.174619/2023-85 | XXX.302.316-XX | CRISTIANE FREITAS SANTOS | 4306288 | RS | RIBEIRÃO GRANDE | 31/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

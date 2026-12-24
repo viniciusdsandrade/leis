@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58544/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58544/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58544"
-sha256_texto: "58dc27d5179d80440ea95935ce9ca129f60d63d2e36ea7481881d02614dc375a"
+sha256_texto: "78c956bfea9157edb3fdc526c140ba1f776cfee35043cefeb5e2fd1836d76ac1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 185, de 21 de novembro de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>95.764.163/0001-57</p>  		</td>  		<td>  			<p>METRUM  			FORROS E DIVISORIAS LTDA - ME</p>  		</td>  	</tr>  </table>
+| 95.764.163/0001-57 | METRUM FORROS E DIVISORIAS LTDA - ME |
+| --- | --- |

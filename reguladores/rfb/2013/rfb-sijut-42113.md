@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42113/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42113/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42113"
-sha256_texto: "0a6f050254e03b87876b3b23f52cf5d9ef8474bd43bd002fe6e08edbfb950630"
+sha256_texto: "03478b2b2e61a189a2e1fc2f90bbd071b69013a1a8bc19d165c1658b669abdf7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 20, de 20 de maio de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE MANAUS/A
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica(m) inscrito(a)(s) no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o(a)(s) peticionário(a)(s) abaixo identificado(a)(s):
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF (REGISTRO) </p>    </td>    <td>    <p>N.º DO PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ISAAC SOUZA DE OLIVEIRA </p>    </td>    <td>    <p>654.095.822-68 </p>    </td>    <td>    <p>12266.721886/2013-10 </p>    </td>   </tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| ISAAC SOUZA DE OLIVEIRA | 654.095.822-68 | 12266.721886/2013-10 |
 
 Este(s) ato(s) entra(m) em vigor na data de sua publicação no Diário Oficial da União.
 

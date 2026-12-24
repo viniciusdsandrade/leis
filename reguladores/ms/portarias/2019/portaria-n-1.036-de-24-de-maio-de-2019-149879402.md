@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de qualificação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>Votuporanga</p></td><td><p>355710</p></td><td><p>6767400</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.202763/2012-66</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td><td><p>101013</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de qualificação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Votuporanga | 355710 | 6767400 | Opção III | 82.01 | 25000.202763/2012-66 | R$ 840.000,00 | Municipal | 101013 |

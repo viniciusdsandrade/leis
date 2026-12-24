@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44063/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44063/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44063"
-sha256_texto: "051d21ea7baef2f43995a60bf37016f8f56d8a81ca95c97aa311468947d634b3"
+sha256_texto: "4f780c936a6f280eb68be3aeb477c5d3337d6b63385faa4979913087b53e5e68"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 22, de 17 de julho de 2013
@@ -27,7 +27,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 2º** Os produtos engarrafados pelo estabelecimento e incluídos no registro são os seguintes:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DO RECEPIENTE </p>    </td>   </tr>   <tr>    <td>    <p>Espumante </p>    </td>    <td>    <p>Don Guerino </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Espumante </p>    </td>    <td>    <p>Ametista </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Espumante </p>    </td>    <td>    <p>Caves Brasil </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Espumante </p>    </td>    <td>    <p>Sardus </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Espumante </p>    </td>    <td>    <p>Doc Duo </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Espumante </p>    </td>    <td>    <p>Celebration </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Caves Brasil </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Alto Monte </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Weingut-Weinzierle </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Doc Duo </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Don Guerino </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Emma </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Maufer </p>    </td>    <td>    <p>Garrafa de 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Don Guerino </p>    </td>    <td>    <p>Bag in box 3.000 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino </p>    </td>    <td>    <p>Don Guerino </p>    </td>    <td>    <p>Bag in box 5.000 ml </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECEPIENTE |
+| --- | --- | --- |
+| Espumante | Don Guerino | Garrafa de 750 ml |
+| Espumante | Ametista | Garrafa de 750 ml |
+| Espumante | Caves Brasil | Garrafa de 750 ml |
+| Espumante | Sardus | Garrafa de 750 ml |
+| Espumante | Doc Duo | Garrafa de 750 ml |
+| Espumante | Celebration | Garrafa de 750 ml |
+| Vinho Fino | Caves Brasil | Garrafa de 750 ml |
+| Vinho Fino | Alto Monte | Garrafa de 750 ml |
+| Vinho Fino | Weingut-Weinzierle | Garrafa de 750 ml |
+| Vinho Fino | Doc Duo | Garrafa de 750 ml |
+| Vinho Fino | Don Guerino | Garrafa de 750 ml |
+| Vinho Fino | Emma | Garrafa de 750 ml |
+| Vinho Fino | Maufer | Garrafa de 750 ml |
+| Vinho Fino | Don Guerino | Bag in box 3.000 ml |
+| Vinho Fino | Don Guerino | Bag in box 5.000 ml |
 
 **Art. 3º** O Registro Especial poderá ser cancelado, a qualquer tempo, na ocorrência de uma das situações previstas no caput do art. 8º da referida IN, especialmente no caso de desatendimento ou inobservância dos requisitos que condicionaram sua concessão.
 

@@ -67,8 +67,13 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — CREDENCIAMENTO DE EQUIPE DE SAÚDE DA FAMÍLIA E EQUIPE DE SAÚDE BUCAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESF</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td></tr><tr><td></td><td></td><td></td><td><p>ESF Novo</p></td><td><p>ESF Total Credenciado</p></td><td><p>ESB1 Novo</p></td><td><p>ESB1 -Total Credenciado</p></td><td><p>ESB2_Represado</p></td><td><p>ESB2 -Total Credenciado</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>PAULISTA</p></td><td><p>1</p></td><td><p>45</p></td><td><p>2</p></td><td><p>24</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | Município | ESF | ESB1 | ESB2 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | ESF Novo | ESF Total Credenciado | ESB1 Novo | ESB1 -Total Credenciado | ESB2\_Represado | ESB2 -Total Credenciado |
+| PE | 261070 | PAULISTA | 1 | 45 | 2 | 24 | 0 | 0 |
 
 ## ANEXO II — UNIDADES DE SAÚDE DA FAMÍLIA COM ADESÃO AO PROGRAMA SAÚDE NA HORA HOMOLOGADAS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Quantidade de eSF</p></td><td><p>Quantidade de eSB</p></td><td><p>Formato de Funcionamento</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>PAULISTA</p></td><td><p>2348950</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com bucal</p><p></p></td></tr></table>
+| UF | IBGE | Município | CNES | Quantidade de eSF | Quantidade de eSB | Formato de Funcionamento |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | 261070 | PAULISTA | 2348950 | 3 | 2 | USF com 60 horas com bucal |

@@ -37,9 +37,29 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 01 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Inst de Olhos Vale do São Francisco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.929.606/0001-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2429985</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. Guararapes, nº 1.702, Bairro: Centro, Petrolina/PE, CEP: 56.302-970.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 01 PE 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Julio Emilio Lossio de Macedo, oftalmologista, CRM 11273 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Francisco Henrique Ferraz, oftalmologista, CRM 15672 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Germana Tereza Freitas Mourao, oftalmologista, CRM 18318 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: João Yure Duarte, oftalmologista, CRM 13950 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Igor Barbosa Mendes, oftalmologista, CRM 21181 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Monica de Faria Pombo Hilarião Pacheco, oftalmologista, CRM 21692 - PE.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Inst de Olhos Vale do São Francisco
+
+II - CNPJ: 01.929.606/0001-79
+
+III - CNES: 2429985
+
+IV - endereço: Av. Guararapes, nº 1.702, Bairro: Centro, Petrolina/PE, CEP: 56.302-970.
+
+Nº do SNT: 1 11 01 PE 01
+
+II - responsável técnico: Julio Emilio Lossio de Macedo, oftalmologista, CRM 11273 - PE;
+
+III - membro: Francisco Henrique Ferraz, oftalmologista, CRM 15672 - PE;
+
+IV - membro: Germana Tereza Freitas Mourao, oftalmologista, CRM 18318 - PE;
+
+V - membro: João Yure Duarte, oftalmologista, CRM 13950 - PE;
+
+VI - membro: Igor Barbosa Mendes, oftalmologista, CRM 21181 - PE;
+
+VII - membro: Monica de Faria Pombo Hilarião Pacheco, oftalmologista, CRM 21692 - PE.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

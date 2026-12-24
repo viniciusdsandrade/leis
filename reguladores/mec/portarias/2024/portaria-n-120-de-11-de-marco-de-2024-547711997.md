@@ -25,18 +25,41 @@ Homologar o Resultado Final do Processo Seletivo Simplificado destinado à Contr
 
 Área de Estudo/Disciplina: Administração - 40 horas (02 vagas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Sulyana Comério Margotto Borghi</p></td>      <td rowspan="1" colspan="1"><p>82,18</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Nayara Gonçalves Lauriano</p></td>      <td rowspan="1" colspan="1"><p>78,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Dantas Campostrini Vieira</p></td>      <td rowspan="1" colspan="1"><p>73,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Alexandro Stein Fernandes</p></td>      <td rowspan="1" colspan="1"><p>69,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Marcia Xavier Cardoso</p></td>      <td rowspan="1" colspan="1"><p>67,36</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Fábio Malze</p></td>      <td rowspan="1" colspan="1"><p>56,40</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Romario Furlan Maciel</p></td>      <td rowspan="1" colspan="1"><p>44,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 5 | Sulyana Comério Margotto Borghi | 82,18 | 1º |
+| 27 | Nayara Gonçalves Lauriano | 78,20 | 2º |
+| 23 | Dantas Campostrini Vieira | 73,80 | 3º |
+| 26 | Alexandro Stein Fernandes | 69,20 | 4º |
+| 9 | Marcia Xavier Cardoso | 67,36 | 5º |
+| 18 | Fábio Malze | 56,40 | 6º |
+| 24 | Romario Furlan Maciel | 44,00 | 7º |
 
 Área de Estudo/Disciplina: Arquitetura e Urbanismo - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Manoela Paulinelli Cunha Maiolli Monjardim</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Adriano Felipe Oliveira Lopes</p></td>      <td rowspan="1" colspan="1"><p>68,48</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Lizele Sthel Costa</p></td>      <td rowspan="1" colspan="1"><p>68,30</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Lílian de Oliveira Locatelli</p></td>      <td rowspan="1" colspan="1"><p>57,10</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 14 | Manoela Paulinelli Cunha Maiolli Monjardim | 75,00 | 1º |
+| 20 | Adriano Felipe Oliveira Lopes | 68,48 | 2º |
+| 2 | Lizele Sthel Costa | 68,30 | 3º |
+| 18 | Lílian de Oliveira Locatelli | 57,10 | 4º |
 
 Área de Estudo/Disciplina: Direito - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Tauã Lima Verdan Rangel</p></td>      <td rowspan="1" colspan="1"><p>91,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Carlos André Luís Araújo</p></td>      <td rowspan="1" colspan="1"><p>76,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Charles da Silva Nocelli</p></td>      <td rowspan="1" colspan="1"><p>71,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Paulo Sérgio Rizzo</p></td>      <td rowspan="1" colspan="1"><p>69,36</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Danilo Alves Duarte</p></td>      <td rowspan="1" colspan="1"><p>66,60</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 28 | Tauã Lima Verdan Rangel | 91,20 | 1º |
+| 47 | Carlos André Luís Araújo | 76,20 | 2º |
+| 48 | Charles da Silva Nocelli | 71,80 | 3º |
+| 17 | Paulo Sérgio Rizzo | 69,36 | 4º |
+| 35 | Danilo Alves Duarte | 66,60 | 5º |
 
 Área de Estudo/Disciplina: Física - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Laysa Gonçalves Martins</p></td>      <td rowspan="1" colspan="1"><p>83,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Camila Nunes Pinotti</p></td>      <td rowspan="1" colspan="1"><p>80,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Ramon Junio Gonçalves Rosa</p></td>      <td rowspan="1" colspan="1"><p>68,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 22 | Laysa Gonçalves Martins | 83,90 | 1º |
+| 14 | Camila Nunes Pinotti | 80,80 | 2º |
+| 17 | Ramon Junio Gonçalves Rosa | 68,20 | 3º |
 
 OCTAVIO CAVALARI JUNIOR

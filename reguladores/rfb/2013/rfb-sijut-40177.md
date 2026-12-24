@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40177/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40177/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40177"
-sha256_texto: "fa144259dba04b91349ba3c5ca306ce75902cbaddc1be482c542e0e018176f73"
+sha256_texto: "0404ca87735866dfe02e10a2de232d9771abc7bacee51dfc8200182a4f0256c9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 32, de 26 de fevereiro de 2013
@@ -25,6 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de números abaixo indicados, por estarem os referidos números cadastrais CANCELADOS na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>08.012.163/0001-04</p>    <p>19647.002693/2007-82</p>    </td>    <td>    <p>ARMARIO VEIGAS LTDA ME</p>    </td>   </tr>   <tr>    <td>    <p>12.765.293/0001-87</p>    <p>19647.002693/2007-82</p>    </td>    <td>    <p>UNDUSTRIA PERNAMBUCANA DE    JOIAS LTDA ME</p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 08.012.163/0001-04<br>19647.002693/2007-82 | ARMARIO VEIGAS LTDA ME |
+| 12.765.293/0001-87<br>19647.002693/2007-82 | UNDUSTRIA PERNAMBUCANA DE JOIAS LTDA ME |
 
 PAULO JOSÉ ANTUNES DE LIRA

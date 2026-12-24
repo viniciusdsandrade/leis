@@ -31,7 +31,11 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL BARBOSA FIALHO MARTINS</p></td>      <td rowspan="1" colspan="1"><p>8,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA DESSUPOIO CHAVES</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>TALISON PIRES VARDIERO</p></td>      <td rowspan="1" colspan="1"><p>7,39</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RAFAEL BARBOSA FIALHO MARTINS | 8,78 |
+| 2º | ANA PAULA DESSUPOIO CHAVES | 7,55 |
+| 3º | TALISON PIRES VARDIERO | 7,39 |
 
 2- FACULDADE DE MEDICINA
 
@@ -41,7 +45,13 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 40 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ISAAC EDUARDO ARANA</p></td>      <td rowspan="1" colspan="1"><p>7,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCELLA DOS REIS CANTAGALLI ALVIM</p></td>      <td rowspan="1" colspan="1"><p>7,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>TAÍS RHODES DE PAULA</p></td>      <td rowspan="1" colspan="1"><p>7,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ANA LUIZA DE SOUZA ALEXANDRE MESQUITA</p></td>      <td rowspan="1" colspan="1"><p>7,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>CRISTINA MARA NUNES DE PAULA COELHO</p></td>      <td rowspan="1" colspan="1"><p>7,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | ISAAC EDUARDO ARANA | 7,78 |
+| 2º | MARCELLA DOS REIS CANTAGALLI ALVIM | 7,54 |
+| 3º | TAÍS RHODES DE PAULA | 7,54 |
+| 4º | ANA LUIZA DE SOUZA ALEXANDRE MESQUITA | 7,50 |
+| 5º | CRISTINA MARA NUNES DE PAULA COELHO | 7,04 |
 
 3- INSTITUTO DE ARTES E DESIGN
 
@@ -51,7 +61,9 @@ Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 40 horas semanais.
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA ANDRADE DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | GABRIELA ANDRADE DE OLIVEIRA | 8,40 |
 
 B - CAMPUS GOVERNADOR VALADARES
 
@@ -63,7 +75,9 @@ B - CAMPUS GOVERNADOR VALADARES
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO PÔSSA DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>9,31</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | PEDRO PÔSSA DE CASTRO | 9,31 |
 
 1.2 - DEPARTAMENTO DE MEDICINA
 
@@ -71,7 +85,9 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ALINE SANCHES OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,64</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | ALINE SANCHES OLIVEIRA | 7,64 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

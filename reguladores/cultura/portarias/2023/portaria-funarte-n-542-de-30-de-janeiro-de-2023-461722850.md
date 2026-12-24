@@ -25,7 +25,9 @@ CONSIDERANDO:
 
 **Art. 1º** - Convocar o suplente:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Chave de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Região</p></td>      <td rowspan="1" colspan="1"><p>Proponente Empreendedor</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Pontuação média total/Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>149614</p></td>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>Mecenato Moderno Produção Cultural</p></td>      <td rowspan="1" colspan="1"><p>Dias Felizes</p></td>      <td rowspan="1" colspan="1"><p>9,79</p></td>     </tr>    </tbody>   </table>
+| Chave de Inscrição | Região | Proponente Empreendedor | Projeto | Pontuação média total/Situação |
+| --- | --- | --- | --- | --- |
+| 149614 | Sudeste | Mecenato Moderno Produção Cultural | Dias Felizes | 9,79 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data da sua publicação.
 

@@ -23,7 +23,27 @@ O DIRETOR-PRESIDENTE INTERINO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso da
 
 QUADRO DE DISTRIBUIÇÃO DOS QUANTITATIVOS DE CARGOS COMISSIONADOS DA ANCINE
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>DAS-UNITÁRIO</p></td><td><p>QTDE.</p></td><td><p>VALOR TOTAL</p></td></tr><tr><td><p>CD I</p></td><td><p>6,09</p></td><td><p>1</p></td><td><p>6,09</p></td></tr><tr><td><p>CD II</p></td><td><p>5,79</p></td><td><p>3</p></td><td><p>17,37</p></td></tr><tr><td><p>CGE I</p></td><td><p>5,48</p></td><td><p>5</p></td><td><p>27,40</p></td></tr><tr><td><p>CGE II</p></td><td><p>4,88</p></td><td><p>12</p></td><td><p>58,56</p></td></tr><tr><td><p>CGE III</p></td><td><p>4,57</p></td><td><p>3</p></td><td><p>13,71</p></td></tr><tr><td><p>CGE IV</p></td><td><p>3,05</p></td><td><p>14</p></td><td><p>42,70</p></td></tr><tr><td><p>CA I</p></td><td><p>4,88</p></td><td><p>9</p></td><td><p>43,92</p></td></tr><tr><td><p>CA II</p></td><td><p>4,57</p></td><td><p>1</p></td><td><p>4,57</p></td></tr><tr><td><p>CA III</p></td><td><p>1,3</p></td><td><p>7</p></td><td><p>9,10</p></td></tr><tr><td><p>CAS I</p></td><td><p>1,02</p></td><td><p>2</p></td><td><p>2,04</p></td></tr><tr><td><p>CAS II</p></td><td><p>0,88</p></td><td><p>5</p></td><td><p>4,40</p></td></tr><tr><td><p>SUBTOTAL I</p></td><td><p>62</p></td><td><p>229,86</p></td></tr><tr><td><p>CCT V</p></td><td><p>1,16</p></td><td><p>69</p></td><td><p>80,04</p></td></tr><tr><td><p>CCT IV</p></td><td><p>0,85</p></td><td><p>10</p></td><td><p>8,50</p></td></tr><tr><td><p>CCT III</p></td><td><p>0,45</p></td><td><p>39</p></td><td><p>17,55</p></td></tr><tr><td><p>CCT II</p></td><td><p>0,40</p></td><td><p>6</p></td><td><p>2,40</p></td></tr><tr><td><p>CCT I</p></td><td><p>0,36</p></td><td><p>6</p></td><td><p>2,16</p></td></tr><tr><td><p>SUBTOTAL II</p></td><td><p>130</p></td><td><p>110,65</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>340,51</p></td></tr></table>
+| CÓDIGO | DAS-UNITÁRIO | QTDE. | VALOR TOTAL |
+| --- | --- | --- | --- |
+| CD I | 6,09 | 1 | 6,09 |
+| CD II | 5,79 | 3 | 17,37 |
+| CGE I | 5,48 | 5 | 27,40 |
+| CGE II | 4,88 | 12 | 58,56 |
+| CGE III | 4,57 | 3 | 13,71 |
+| CGE IV | 3,05 | 14 | 42,70 |
+| CA I | 4,88 | 9 | 43,92 |
+| CA II | 4,57 | 1 | 4,57 |
+| CA III | 1,3 | 7 | 9,10 |
+| CAS I | 1,02 | 2 | 2,04 |
+| CAS II | 0,88 | 5 | 4,40 |
+| SUBTOTAL I | 62 | 229,86 |  |
+| CCT V | 1,16 | 69 | 80,04 |
+| CCT IV | 0,85 | 10 | 8,50 |
+| CCT III | 0,45 | 39 | 17,55 |
+| CCT II | 0,40 | 6 | 2,40 |
+| CCT I | 0,36 | 6 | 2,16 |
+| SUBTOTAL II | 130 | 110,65 |  |
+| TOTAL |  | 340,51 |  |
 
 **Art. 2º** Esta alteração não resulta em aumento de despesa, permanecendo um saldo remanescente de 0,33.
 

@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>667.</p> </td> <td> <p>VOLATO AVIÕES E COMPÓSITOS S/A</p> <p>CNPJ: 14.637.120/0001-09</p> <p>IE: 416.070.967.115</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>667.</td><td>VOLATO AVIÕES E COMPÓSITOS S/A<br>CNPJ: 14.637.120/0001-09<br>IE: 416.070.967.115</td></tr>
+</table>
 
 ”.
 

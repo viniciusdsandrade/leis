@@ -29,7 +29,13 @@ CONSIDERANDO as solicitações encaminhadas pela Secretaria de Fazenda do Estado
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>SÃO PAULO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>569.</p></td>      <td rowspan="1" colspan="1"><p>VMF AERONAUTICA LTDA. - CNPJ: 19.395.389/0002-20</p><p>IE: 669.901.829.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>570.</p></td>      <td rowspan="1" colspan="1"><p>GABARITO MANUTENÇÃO DE AERONAVES COMERCIAL EIRELI - CNPJ: 23.125.184/0001-11</p><p>IE: 141.043.113.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>571.</p></td>      <td rowspan="1" colspan="1"><p>BAYA COMERCIAL E IMPORTADORA LTDA. - CNPJ: 49.597.461/0001-82</p><p>IE: 115.410.060.112</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>569.</td><td>VMF AERONAUTICA LTDA. - CNPJ: 19.395.389/0002-20<br>IE: 669.901.829.110</td></tr>
+<tr><td>570.</td><td>GABARITO MANUTENÇÃO DE AERONAVES COMERCIAL EIRELI - CNPJ: 23.125.184/0001-11<br>IE: 141.043.113.113</td></tr>
+<tr><td>571.</td><td>BAYA COMERCIAL E IMPORTADORA LTDA. - CNPJ: 49.597.461/0001-82<br>IE: 115.410.060.112</td></tr>
+</table>
 
 ".
 

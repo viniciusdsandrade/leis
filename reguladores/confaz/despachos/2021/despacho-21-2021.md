@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Una Sistemas E Tecnologia Ltda</p> <p>Rua Terezina, SL 01, Nº 3003, Baixada Pioneira Pinhalzinho/SC</p> <p>CEP: 89870-000</p> </td> <td> <p>18.400.839/0001-82</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3732021</p> <p>Nome: SIGEUPPDV</p> <p>Versão: 2.0</p> <p>Código MD5: A152ED2D90160FF4ECC151CAE39709AE</p> <p>Data do término da análise: 29/03/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Una Sistemas E Tecnologia Ltda<br>Rua Terezina, SL 01, Nº 3003, Baixada Pioneira Pinhalzinho/SC<br>CEP: 89870-000 | 18.400.839/0001-82 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3732021<br>Nome: SIGEUPPDV<br>Versão: 2.0<br>Código MD5: A152ED2D90160FF4ECC151CAE39709AE<br>Data do término da análise: 29/03/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

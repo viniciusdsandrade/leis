@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27676/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27676/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27676"
-sha256_texto: "27114710e96787563be805521a2ff31b3bad5a6053778e56e464ba126a1bf671"
+sha256_texto: "5f224161812a5072376efd7c9e2df58d8dec690ef2d5a62d7d0827a2f153d116"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 422, de 15 de abril de 2004
@@ -27,7 +27,13 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições e tendo em vista 
 
 PERÍODO META DE ARRECADAÇÃO - GDAT (R$ MILHÕES) 1º TRIMESTRE 67.632 2º TRIMESTRE 68.650 3º TRIMESTRE 70.117 4º TRIMESTRE 77.052 ANO DE 2004 283.451
 
-<table>   <tbody><tr>    <td>    <p>PERÍODO</p>      </td>    <td>     <p>META DE ARRECADAÇÃO - GDAT</p>      <p>(R$ MILHÕES)</p>      </td>    </tr>   <tr>    <td>    <p>1º TRIMESTRE</p>       </td>    <td>    <p>67.632</p>      </td>    </tr>   <tr>    <td>    <p>2º TRIMESTRE</p>       </td>    <td>    <p>68.650</p>      </td>    </tr>   <tr>    <td>    <p>3º TRIMESTRE</p>       </td>    <td>    <p>70.117</p>      </td>    </tr>   <tr>    <td>    <p>4º TRIMESTRE</p>       </td>    <td>    <p>77.052</p>      </td>    </tr>   <tr>    <td>    <p>ANO DE 2004</p>       </td>    <td>    <p>283.451</p>      </td>    </tr>  </tbody></table>
+| PERÍODO | META DE ARRECADAÇÃO - GDAT<br>(R$ MILHÕES) |
+| --- | --- |
+| 1º TRIMESTRE | 67.632 |
+| 2º TRIMESTRE | 68.650 |
+| 3º TRIMESTRE | 70.117 |
+| 4º TRIMESTRE | 77.052 |
+| ANO DE 2004 | 283.451 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

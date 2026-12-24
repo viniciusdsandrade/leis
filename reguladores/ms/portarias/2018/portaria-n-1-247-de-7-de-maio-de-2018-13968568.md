@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o Hospital Regional Alto Vale, localizado no Município de Rio do Sul (SC), como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON (Código 17.06).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CCNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Regional Alto Vale - Rio do Sul/SC</p></td><td><p>2568713</p></td><td><p>UNACON</p></td><td><p>73.433.427/0001-57</p></td></tr></table>
+| Estabelecimento - Município/UF | CCNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital Regional Alto Vale - Rio do Sul/SC | 2568713 | UNACON | 73.433.427/0001-57 |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 4.736.003,76 (quatro milhões, setecentos e trinta e seis mil três reais e setenta e seis centavos) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de Santa Catarina e Município de Rio do Sul.
 

@@ -39,9 +39,21 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 21 SP 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro / Hospital Alemão Oswaldo Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.726.502/0007-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078597</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Vergueiro, nº 17, Bairro: Liberdade, São Paulo. CEP: 01504-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 21 SP 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Gasparetto Bittar, oftalmologista, CRM 171189-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fábio Kenji Matsumoto, oftalmologista, CRM 156469-SP.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro / Hospital Alemão Oswaldo Cruz
+
+II - CNPJ: 60.726.502/0007-11
+
+III - CNES: 2078597
+
+IV - endereço: Rua Vergueiro, nº 17, Bairro: Liberdade, São Paulo. CEP: 01504-000.
+
+Nº do SNT: 1 11 21 SP 08
+
+I - responsável técnico: Gustavo Gasparetto Bittar, oftalmologista, CRM 171189-SP;
+
+II - membro: Fábio Kenji Matsumoto, oftalmologista, CRM 156469-SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

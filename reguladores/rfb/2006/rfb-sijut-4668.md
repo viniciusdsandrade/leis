@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4668/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4668/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4668"
-sha256_texto: "ef90d239895a05908748d31f2406b92d1aabdd081b8585b08eea7d68d2db6d00"
+sha256_texto: "94405121c3dcaabc449f0a7f21714d3df1277cb4976954091879d9bcca124d57"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 41, de 15 de agosto de 2006
@@ -27,6 +27,11 @@ Artigo único. Os produtos relacionados neste Ato Declaratório Executivo, para 
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 2004 2005 89.962.781/0001 TAIMBÉ De 376 a 670 2208.90.00 - I 89.962.781/0001 TAIMBÉ De 671 a 1000 2208.90.00 L L
 
-<table>   <tbody><tr>    <td rowspan="2">    <p>CNPJ</p>    </td>     <td rowspan="2">    <p>MARCA COMERCIAL</p>    </td>    <td rowspan="2">    <p>CAPACIDADE (mililitros)</p>    </td>    <td rowspan="2">    <p>CÓDIGO</p>     <p>TIPI</p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO</p>    <p>(letra)</p>    </td>    </tr>    <tr>    <td>    <p>2004</p>    </td>    <td>    <p>2005</p>    </td>    </tr>    <tr>    <td>    <p>89.962.781/0001</p>    </td>    <td>    <p>TAIMBÉ</p>    </td>    <td>     <p>De 376 a 670</p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>-</p>     </td>    <td>    <p>I</p>    </td>    </tr>   <tr>    <td>    <p>89.962.781/0001</p>     </td>    <td>    <p>TAIMBÉ</p>    </td>    <td>    <p>De 671 a 1000</p>    </td>    <td>     <p>2208.90.00</p>    </td>    <td>    <p>L</p>    </td>    <td>    <p>L</p>     </td>    </tr>  </tbody></table>
+<table>
+<tr><td rowspan="2">CNPJ</td><td rowspan="2">MARCA COMERCIAL</td><td rowspan="2">CAPACIDADE (mililitros)</td><td rowspan="2">CÓDIGO<br>TIPI</td><td colspan="2">ENQUADRAMENTO<br>(letra)</td></tr>
+<tr><td>2004</td><td>2005</td></tr>
+<tr><td>89.962.781/0001</td><td>TAIMBÉ</td><td>De 376 a 670</td><td>2208.90.00</td><td>-</td><td>I</td></tr>
+<tr><td>89.962.781/0001</td><td>TAIMBÉ</td><td>De 671 a 1000</td><td>2208.90.00</td><td>L</td><td>L</td></tr>
+</table>
 
 PAULO RICARDO DE SOUZA CARDOSO

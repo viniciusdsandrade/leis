@@ -53,4 +53,24 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>Betim</p></td><td><p>1.041.485,04</p></td></tr><tr><td><p>MG</p></td><td><p>310900</p></td><td><p>Brumadinho</p></td><td><p>200.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312090</p></td><td><p>Curvelo</p></td><td><p>195.243,90</p></td></tr><tr><td><p>MG</p></td><td><p>312410</p></td><td><p>Esmeraldas</p></td><td><p>173.404,59</p></td></tr><tr><td><p>MG</p></td><td><p>312570</p></td><td><p>Felixlândia</p></td><td><p>50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312600</p></td><td><p>Florestal</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312640</p></td><td><p>Fortuna de Minas</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313010</p></td><td><p>Igarapé</p></td><td><p>100.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313665</p></td><td><p>Juatuba</p></td><td><p>75.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313970</p></td><td><p>Maravilhas</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314015</p></td><td><p>Mário Campos</p></td><td><p>50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314690</p></td><td><p>Papagaios</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314710</p></td><td><p>Pará de Minas</p></td><td><p>130.677,19</p></td></tr><tr><td><p>MG</p></td><td><p>314740</p></td><td><p>Paraopeba</p></td><td><p>50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314960</p></td><td><p>Pequi</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315200</p></td><td><p>Pompéu</p></td><td><p>50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316292</p></td><td><p>São Joaquim de Bicas</p></td><td><p>75.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316310</p></td><td><p>São José da Varginha</p></td><td><p>15.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.355.810,72</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | VALOR |
+| --- | --- | --- | --- |
+| MG | 310670 | Betim | 1.041.485,04 |
+| MG | 310900 | Brumadinho | 200.000,00 |
+| MG | 312090 | Curvelo | 195.243,90 |
+| MG | 312410 | Esmeraldas | 173.404,59 |
+| MG | 312570 | Felixlândia | 50.000,00 |
+| MG | 312600 | Florestal | 30.000,00 |
+| MG | 312640 | Fortuna de Minas | 30.000,00 |
+| MG | 313010 | Igarapé | 100.000,00 |
+| MG | 313665 | Juatuba | 75.000,00 |
+| MG | 313970 | Maravilhas | 30.000,00 |
+| MG | 314015 | Mário Campos | 50.000,00 |
+| MG | 314690 | Papagaios | 30.000,00 |
+| MG | 314710 | Pará de Minas | 130.677,19 |
+| MG | 314740 | Paraopeba | 50.000,00 |
+| MG | 314960 | Pequi | 30.000,00 |
+| MG | 315200 | Pompéu | 50.000,00 |
+| MG | 316292 | São Joaquim de Bicas | 75.000,00 |
+| MG | 316310 | São José da Varginha | 15.000,00 |
+| TOTAL | 2.355.810,72 |  |  |

@@ -21,7 +21,12 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar/transformar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível FC/descrição FC/localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível FC/descrição FC/localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7711</p></td>      <td rowspan="1" colspan="1"><p>FC-05, da Secretaria da Escola de Formação Judiciária - SEEF</p></td>      <td rowspan="1" colspan="1"><p>FC-05, de Supervisor do Núcleo de Comunicação e Mídias Digitais - NUMID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>7886</p></td>      <td rowspan="1" colspan="1"><p>FC-02, da Secretaria da Escola de Formação Judiciária - SEEF</p></td>      <td rowspan="1" colspan="1"><p>FC-02, Núcleo de Comunicação e Mídias Digitais - NUMID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p><p></p></td>      <td rowspan="1" colspan="1"><p>7884</p></td>      <td rowspan="1" colspan="1"><p>FC-03, da Secretaria da Escola de Formação Judiciária - SEEF</p></td>      <td rowspan="1" colspan="1"><p>FC-03, da Coordenadoria de Pesquisa, Planejamento e Inovação - COPLAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p><p></p></td>      <td rowspan="1" colspan="1"><p>7885</p></td>      <td rowspan="1" colspan="1"><p>FC-03, da Secretaria da Escola de Formação Judiciária - SEEF</p></td>      <td rowspan="1" colspan="1"><p>FC-03, do Núcleo de Atendimento e Apoio Logístico Educacional - NUAPE</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível FC/descrição FC/localização FC) | Destino (nível FC/descrição FC/localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7711 | FC-05, da Secretaria da Escola de Formação Judiciária - SEEF | FC-05, de Supervisor do Núcleo de Comunicação e Mídias Digitais - NUMID |
+| 2 | 7886 | FC-02, da Secretaria da Escola de Formação Judiciária - SEEF | FC-02, Núcleo de Comunicação e Mídias Digitais - NUMID |
+| 3 | 7884 | FC-03, da Secretaria da Escola de Formação Judiciária - SEEF | FC-03, da Coordenadoria de Pesquisa, Planejamento e Inovação - COPLAN |
+| 4 | 7885 | FC-03, da Secretaria da Escola de Formação Judiciária - SEEF | FC-03, do Núcleo de Atendimento e Apoio Logístico Educacional - NUAPE |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,4 +37,11 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>TO</p></td><td><p>171395</p></td><td><p>Muricilândia</p></td></tr><tr><td><p>PA</p></td><td><p>150770</p></td><td><p>São Sebastião da Boa Vista</p></td></tr><tr><td><p>PR</p></td><td><p>410310</p></td><td><p>Bocaiúva do Sul</p></td></tr><tr><td><p>PR</p></td><td><p>410620</p></td><td><p>Contenda</p></td></tr><tr><td><p>PR</p></td><td><p>412080</p></td><td><p>Quatro Barras</p></td></tr><tr><td><p>SP</p></td><td><p>355635</p></td><td><p>Vargem</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| TO | 171395 | Muricilândia |
+| PA | 150770 | São Sebastião da Boa Vista |
+| PR | 410310 | Bocaiúva do Sul |
+| PR | 410620 | Contenda |
+| PR | 412080 | Quatro Barras |
+| SP | 355635 | Vargem |

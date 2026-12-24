@@ -31,7 +31,8 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>195</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Linhas venosas.</p> </td> </tr></tbody></table>
+| 195 | 9018.90.99 | Linhas venosas. |
+| --- | --- | --- |
 
 ”.
 

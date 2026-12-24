@@ -35,7 +35,9 @@ Considerando o Termo de Ajustamento de Conduta - TAC e a Deliberação CIB-SP 10
 
 **Art. 1º** Fica desabilitada a Clínica Psiquiátrica Salto de Pirapora SC LTDA, localizada no Município de Salto de Pirapora/SP:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CGC/ CNPJ</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Especializado</p></td><td><p>2082918</p></td><td><p>47.820.279/0001-13</p></td><td><p>Salto de Pirapora</p></td><td><p>44.972</p></td><td><p>Estadual</p></td></tr></table>
+| UF | Tipo | CNES | CGC/ CNPJ | Município | IBGE | Gestão |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Hospital Especializado | 2082918 | 47.820.279/0001-13 | Salto de Pirapora | 44.972 | Estadual |
 
 **Art. 2º** O Município de Salto de Pirapora/SP, através da Comissão Intergestores Bipartite - CIB do Estado de São Paulo, deve informar à Coordenação Geral de Saúde Mental, Álcool e outras Drogas - CGMAD do Ministério da Saúde sobre o destino dos recursos correspondentes ao financiamento do equipamento ora descredenciado, que deverão ser aplicados na sua Rede de Atenção Psicossocial, para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

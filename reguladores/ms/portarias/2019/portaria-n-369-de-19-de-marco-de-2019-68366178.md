@@ -33,7 +33,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Clínicas Integradas Hospital Universitário Mário Palmério</p></td></tr><tr><td><p>II - CNPJ: 25.452.301/0005-00</p></td></tr><tr><td><p>III - CNES: 2195585</p></td></tr><tr><td><p>IV - endereço: Avenida Nene Sabino, n° 2.477, Bairro: Santos Dumont, Uberaba/MG, CEP: 38.050-501.</p></td></tr></table>
+I - denominação: Clínicas Integradas Hospital Universitário Mário Palmério
+
+II - CNPJ: 25.452.301/0005-00
+
+III - CNES: 2195585
+
+IV - endereço: Avenida Nene Sabino, n° 2.477, Bairro: Santos Dumont, Uberaba/MG, CEP: 38.050-501.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no §3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

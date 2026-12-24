@@ -41,11 +41,24 @@ CONSIDERANDO a deliberação do Plenário do Conselho Regional de Educação Fí
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.026.164,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA DE CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.987.226,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>RECEITA FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>R$ 320.058,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.06</p></td>      <td rowspan="1" colspan="1"><p>RECEITA DE TRANSFERENCIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 642.425,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"><p>RECEITA A CLASSIFICAR</p></td>      <td rowspan="1" colspan="1"><p>R$ 75.821,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.08</p></td>      <td rowspan="1" colspan="1"><p>INDENIZAÇÕES E RESTITUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 226,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.02</p></td>      <td rowspan="1" colspan="1"><p>RECEITA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.611.528,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.02.05</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.611.528,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.637.692,42</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1.01 | RECEITA CORRENTE | R$ 3.026.164,12 |
+| --- | --- | --- |
+| 6.2.1.1.01.01 | RECEITA DE CONTRIBUIÇÕES | R$ 1.987.226,00 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 408,00 |
+| 6.2.1.1.01.05 | RECEITA FINANCEIRA | R$ 320.058,00 |
+| 6.2.1.1.01.06 | RECEITA DE TRANSFERENCIA | R$ 642.425,12 |
+| 6.2.1.1.01.07 | RECEITA A CLASSIFICAR | R$ 75.821,00 |
+| 6.2.1.1.01.08 | INDENIZAÇÕES E RESTITUIÇÕES | R$ 226,00 |
+| 6.2.1.1.02 | RECEITA DE CAPITAL | R$ 1.611.528,30 |
+| 6.2.1.1.02.05 | TRANSFERÊNCIAS DE CAPITAL | R$ 1.611.528,30 |
+|  | TOTAL DA RECEITA | R$ 4.637.692,42 |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.933.541,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.704.150,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.637.692,42</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 2.933.541,70 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESA DE CAPITAL | R$ 1.704.150,72 |
+|  | TOTAL DA DESPESA | R$ 4.637.692,42 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/1964, será exigida, obrigatoriamente, a indicação das fontes de recursos.
 

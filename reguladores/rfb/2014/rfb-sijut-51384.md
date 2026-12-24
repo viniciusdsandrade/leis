@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51384/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51384/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51384"
-sha256_texto: "f8a5d2ee7d94bc7d370112505d609c75bc4d6162a2fa788139069d5882ab3fc8"
+sha256_texto: "5fe97ab4bfa928a22bf7f6a63c8b8bc3bce846f817efe28e73f936252c6e7183"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 4, de 4 de abril de 2014
@@ -25,7 +25,10 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluído no Registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CARLOS FERREIRA DA SILVA</p>    </td>    <td>    <p>455.955.933-34</p>    </td>    <td>    <p>11131.721611/2013-49</p>    </td>   </tr>   <tr>    <td>    <p>PAULO SÉRGIO DE OLIVEIRA</p>    </td>    <td>    <p>370.138.743-53</p>    </td>    <td>    <p>11131.720274/2014-53</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LUIZ CARLOS FERREIRA DA SILVA | 455.955.933-34 | 11131.721611/2013-49 |
+| PAULO SÉRGIO DE OLIVEIRA | 370.138.743-53 | 11131.720274/2014-53 |
 
 **Art. 2º** Os Despachantes Aduaneiros retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

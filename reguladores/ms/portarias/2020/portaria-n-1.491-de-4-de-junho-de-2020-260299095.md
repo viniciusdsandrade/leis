@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>Jataí</p></td><td><p>Hospital Padre Tiago na Providência de Deus</p></td><td><p>7532024</p></td><td><p>ESTADUAL</p></td><td><p>122.382</p></td><td><p>II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>7</p></td><td><p>7</p></td><td><p>978.503,68</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520000 | Jataí | Hospital Padre Tiago na Providência de Deus | 7532024 | ESTADUAL | 122.382 | II | 26.01 - UTI II ADULTO | 7 | 7 | 978.503,68 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72325/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72325/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72325"
-sha256_texto: "b5bbbee9690e4c6ab0d1367b642f92769092f6b184f4422fe8ca094ec807984e"
+sha256_texto: "52aaa94d2780371e08cb04a4cde7041c4ef42fbbd7f3e223a52d21fd3987669f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 27, de 16 de março de 2016
@@ -25,7 +25,11 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 Art.1~~º~~ Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIS  			ALBERTO SETTE COLLAZOS</p>  		</td>  		<td>  			<p>084.219.457-69</p>  		</td>  		<td>  			<p>10074.720147/2016-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODOLFO  			CARNEIRO DA MOTA</p>  		</td>  		<td>  			<p>101.783.327-39</p>  		</td>  		<td>  			<p>10074.720672/2015-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>YURI  			FONTES DIOGO</p>  		</td>  		<td>  			<p>163.959.827-88</p>  		</td>  		<td>  			<p>10074.720622/2015-32</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LUIS ALBERTO SETTE COLLAZOS | 084.219.457-69 | 10074.720147/2016-85 |
+| RODOLFO CARNEIRO DA MOTA | 101.783.327-39 | 10074.720672/2015-10 |
+| YURI FONTES DIOGO | 163.959.827-88 | 10074.720622/2015-32 |
 
 Art 2~~º~~ Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

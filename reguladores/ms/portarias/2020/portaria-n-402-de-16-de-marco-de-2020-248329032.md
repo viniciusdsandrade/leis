@@ -53,10 +53,416 @@ Considerando a Portaria nº 2.663/GM/MS, de 9 de outubro de 2019, que define os 
 
 LUIZ HENRIQUE MANDETTA
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>UF</p></td><td><p>Resolução CIB</p></td></tr><tr><td><p>PR</p></td><td><p>Resolução nº 18, de 3 de março de 2020</p></td></tr></table>
+| ANEXO I |  |
+| --- | --- |
+| UF | Resolução CIB |
+| PR | Resolução nº 18, de 3 de março de 2020 |
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p>ANEXO II</p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>SES/PR</p></td><td><p>7.615.471,34</p></td></tr><tr><td><p>PR</p></td><td><p>410010</p></td><td><p>Abatiá</p></td><td><p>15.536,00</p></td></tr><tr><td><p>PR</p></td><td><p>410020</p></td><td><p>Adrianópolis</p></td><td><p>23.014,72</p></td></tr><tr><td><p>PR</p></td><td><p>410030</p></td><td><p>Agudos do Sul</p></td><td><p>31.880,28</p></td></tr><tr><td><p>PR</p></td><td><p>410040</p></td><td><p>Almirante Tamandaré</p></td><td><p>308.021,88</p></td></tr><tr><td><p>PR</p></td><td><p>410045</p></td><td><p>Altamira do Paraná</p></td><td><p>10.347,48</p></td></tr><tr><td><p>PR</p></td><td><p>410050</p></td><td><p>Altônia</p></td><td><p>43.976,00</p></td></tr><tr><td><p>PR</p></td><td><p>410060</p></td><td><p>Alto Paraná</p></td><td><p>29.386,00</p></td></tr><tr><td><p>PR</p></td><td><p>410070</p></td><td><p>Alto Piquiri</p></td><td><p>20.444,00</p></td></tr><tr><td><p>PR</p></td><td><p>410080</p></td><td><p>Alvorada do Sul</p></td><td><p>22.474,00</p></td></tr><tr><td><p>PR</p></td><td><p>410090</p></td><td><p>Amaporã</p></td><td><p>12.168,00</p></td></tr><tr><td><p>PR</p></td><td><p>410100</p></td><td><p>Ampére</p></td><td><p>37.772,00</p></td></tr><tr><td><p>PR</p></td><td><p>410105</p></td><td><p>Anahy</p></td><td><p>10.530,63</p></td></tr><tr><td><p>PR</p></td><td><p>410110</p></td><td><p>Andirá</p></td><td><p>41.538,00</p></td></tr><tr><td><p>PR</p></td><td><p>410115</p></td><td><p>Ângulo</p></td><td><p>10.646,92</p></td></tr><tr><td><p>PR</p></td><td><p>410120</p></td><td><p>Antonina</p></td><td><p>49.326,80</p></td></tr><tr><td><p>PR</p></td><td><p>410130</p></td><td><p>Antônio Olinto</p></td><td><p>15.174,00</p></td></tr><tr><td><p>PR</p></td><td><p>410140</p></td><td><p>Apucarana</p></td><td><p>279.978,01</p></td></tr><tr><td><p>PR</p></td><td><p>410150</p></td><td><p>Arapongas</p></td><td><p>236.954,00</p></td></tr><tr><td><p>PR</p></td><td><p>410160</p></td><td><p>Arapoti</p></td><td><p>55.812,00</p></td></tr><tr><td><p>PR</p></td><td><p>410165</p></td><td><p>Arapuã</p></td><td><p>10.396,73</p></td></tr><tr><td><p>PR</p></td><td><p>410170</p></td><td><p>Araruna</p></td><td><p>28.196,00</p></td></tr><tr><td><p>PR</p></td><td><p>410180</p></td><td><p>Araucária</p></td><td><p>366.996,84</p></td></tr><tr><td><p>PR</p></td><td><p>410185</p></td><td><p>Ariranha do Ivaí</p></td><td><p>10.400,52</p></td></tr><tr><td><p>PR</p></td><td><p>410190</p></td><td><p>Assaí</p></td><td><p>31.998,00</p></td></tr><tr><td><p>PR</p></td><td><p>410200</p></td><td><p>Assis Chateaubriand</p></td><td><p>68.128,00</p></td></tr><tr><td><p>PR</p></td><td><p>410210</p></td><td><p>Astorga</p></td><td><p>52.392,00</p></td></tr><tr><td><p>PR</p></td><td><p>410220</p></td><td><p>Atalaia</p></td><td><p>10.557,36</p></td></tr><tr><td><p>PR</p></td><td><p>410230</p></td><td><p>Balsa Nova</p></td><td><p>33.647,34</p></td></tr><tr><td><p>PR</p></td><td><p>410240</p></td><td><p>Bandeirantes</p></td><td><p>80.565,28</p></td></tr><tr><td><p>PR</p></td><td><p>410250</p></td><td><p>Barbosa Ferraz</p></td><td><p>24.600,00</p></td></tr><tr><td><p>PR</p></td><td><p>410260</p></td><td><p>Barracão</p></td><td><p>20.628,00</p></td></tr><tr><td><p>PR</p></td><td><p>410270</p></td><td><p>Barra do Jacaré</p></td><td><p>10.633,28</p></td></tr><tr><td><p>PR</p></td><td><p>410275</p></td><td><p>Bela Vista da Caroba</p></td><td><p>10.416,24</p></td></tr><tr><td><p>PR</p></td><td><p>410280</p></td><td><p>Bela Vista do Paraíso</p></td><td><p>31.312,00</p></td></tr><tr><td><p>PR</p></td><td><p>410290</p></td><td><p>Bituruna</p></td><td><p>33.254,00</p></td></tr><tr><td><p>PR</p></td><td><p>410300</p></td><td><p>Boa Esperança</p></td><td><p>10.452,96</p></td></tr><tr><td><p>PR</p></td><td><p>410302</p></td><td><p>Boa Esperança do Iguaçu</p></td><td><p>10.443,61</p></td></tr><tr><td><p>PR</p></td><td><p>410304</p></td><td><p>Boa Ventura de São Roque</p></td><td><p>13.330,00</p></td></tr><tr><td><p>PR</p></td><td><p>410305</p></td><td><p>Boa Vista da Aparecida</p></td><td><p>15.822,00</p></td></tr><tr><td><p>PR</p></td><td><p>410310</p></td><td><p>Bocaiúva do Sul</p></td><td><p>42.421,80</p></td></tr><tr><td><p>PR</p></td><td><p>410315</p></td><td><p>Bom Jesus do Sul</p></td><td><p>10.489,73</p></td></tr><tr><td><p>PR</p></td><td><p>410320</p></td><td><p>Bom Sucesso</p></td><td><p>14.038,00</p></td></tr><tr><td><p>PR</p></td><td><p>410322</p></td><td><p>Bom Sucesso do Sul</p></td><td><p>10.544,12</p></td></tr><tr><td><p>PR</p></td><td><p>410330</p></td><td><p>Borrazópolis</p></td><td><p>14.560,00</p></td></tr><tr><td><p>PR</p></td><td><p>410335</p></td><td><p>Braganey</p></td><td><p>11.374,00</p></td></tr><tr><td><p>PR</p></td><td><p>410337</p></td><td><p>Brasilândia do Sul</p></td><td><p>10.359,36</p></td></tr><tr><td><p>PR</p></td><td><p>410340</p></td><td><p>Cafeara</p></td><td><p>18.251,97</p></td></tr><tr><td><p>PR</p></td><td><p>410345</p></td><td><p>Cafelândia</p></td><td><p>34.350,00</p></td></tr><tr><td><p>PR</p></td><td><p>410347</p></td><td><p>Cafezal do Sul</p></td><td><p>10.485,15</p></td></tr><tr><td><p>PR</p></td><td><p>410350</p></td><td><p>Califórnia</p></td><td><p>17.166,00</p></td></tr><tr><td><p>PR</p></td><td><p>410360</p></td><td><p>Cambará</p></td><td><p>50.802,00</p></td></tr><tr><td><p>PR</p></td><td><p>410370</p></td><td><p>Cambé</p></td><td><p>345.442,58</p></td></tr><tr><td><p>PR</p></td><td><p>410380</p></td><td><p>Cambira</p></td><td><p>15.616,00</p></td></tr><tr><td><p>PR</p></td><td><p>410390</p></td><td><p>Campina da Lagoa</p></td><td><p>30.084,00</p></td></tr><tr><td><p>PR</p></td><td><p>410395</p></td><td><p>Campina do Simão</p></td><td><p>10.520,58</p></td></tr><tr><td><p>PR</p></td><td><p>410400</p></td><td><p>Campina Grande do Sul</p></td><td><p>173.600,49</p></td></tr><tr><td><p>PR</p></td><td><p>410405</p></td><td><p>Campo Bonito</p></td><td><p>10.405,00</p></td></tr><tr><td><p>PR</p></td><td><p>410410</p></td><td><p>Campo do Tenente</p></td><td><p>20.903,43</p></td></tr><tr><td><p>PR</p></td><td><p>410420</p></td><td><p>Campo Largo</p></td><td><p>339.915,03</p></td></tr><tr><td><p>PR</p></td><td><p>410425</p></td><td><p>Campo Magro</p></td><td><p>77.953,44</p></td></tr><tr><td><p>PR</p></td><td><p>410430</p></td><td><p>Campo Mourão</p></td><td><p>308.306,00</p></td></tr><tr><td><p>PR</p></td><td><p>410440</p></td><td><p>Cândido de Abreu</p></td><td><p>32.118,00</p></td></tr><tr><td><p>PR</p></td><td><p>410442</p></td><td><p>Candói</p></td><td><p>31.956,00</p></td></tr><tr><td><p>PR</p></td><td><p>410445</p></td><td><p>Cantagalo</p></td><td><p>27.010,00</p></td></tr><tr><td><p>PR</p></td><td><p>410450</p></td><td><p>Capanema</p></td><td><p>38.728,00</p></td></tr><tr><td><p>PR</p></td><td><p>410460</p></td><td><p>Capitão Leônidas Marques</p></td><td><p>31.700,00</p></td></tr><tr><td><p>PR</p></td><td><p>410465</p></td><td><p>Carambeí</p></td><td><p>44.564,00</p></td></tr><tr><td><p>PR</p></td><td><p>410470</p></td><td><p>Carlópolis</p></td><td><p>37.087,67</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>Cascavel</p></td><td><p>787.980,72</p></td></tr><tr><td><p>PR</p></td><td><p>410490</p></td><td><p>Castro</p></td><td><p>179.002,00</p></td></tr><tr><td><p>PR</p></td><td><p>410500</p></td><td><p>Catanduvas</p></td><td><p>20.902,00</p></td></tr><tr><td><p>PR</p></td><td><p>410510</p></td><td><p>Centenário do Sul</p></td><td><p>22.492,00</p></td></tr><tr><td><p>PR</p></td><td><p>410520</p></td><td><p>Cerro Azul</p></td><td><p>59.378,20</p></td></tr><tr><td><p>PR</p></td><td><p>410530</p></td><td><p>Céu Azul</p></td><td><p>23.528,00</p></td></tr><tr><td><p>PR</p></td><td><p>410540</p></td><td><p>Chopinzinho</p></td><td><p>39.822,00</p></td></tr><tr><td><p>PR</p></td><td><p>410550</p></td><td><p>Cianorte</p></td><td><p>159.142,00</p></td></tr><tr><td><p>PR</p></td><td><p>410560</p></td><td><p>Cidade Gaúcha</p></td><td><p>24.652,00</p></td></tr><tr><td><p>PR</p></td><td><p>410570</p></td><td><p>Clevelândia</p></td><td><p>34.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410580</p></td><td><p>Colombo</p></td><td><p>633.863,34</p></td></tr><tr><td><p>PR</p></td><td><p>410590</p></td><td><p>Colorado</p></td><td><p>47.882,00</p></td></tr><tr><td><p>PR</p></td><td><p>410600</p></td><td><p>Congonhinhas</p></td><td><p>17.642,00</p></td></tr><tr><td><p>PR</p></td><td><p>410610</p></td><td><p>Conselheiro Mairinck</p></td><td><p>10.824,80</p></td></tr><tr><td><p>PR</p></td><td><p>410620</p></td><td><p>Contenda</p></td><td><p>59.810,13</p></td></tr><tr><td><p>PR</p></td><td><p>410630</p></td><td><p>Corbélia</p></td><td><p>34.386,00</p></td></tr><tr><td><p>PR</p></td><td><p>410640</p></td><td><p>Cornélio Procópio</p></td><td><p>97.354,00</p></td></tr><tr><td><p>PR</p></td><td><p>410645</p></td><td><p>Coronel Domingos Soares</p></td><td><p>21.659,89</p></td></tr><tr><td><p>PR</p></td><td><p>410650</p></td><td><p>Coronel Vivida</p></td><td><p>43.332,00</p></td></tr><tr><td><p>PR</p></td><td><p>410655</p></td><td><p>Corumbataí do Sul</p></td><td><p>10.344,62</p></td></tr><tr><td><p>PR</p></td><td><p>410657</p></td><td><p>Cruzeiro do Iguaçu</p></td><td><p>10.572,98</p></td></tr><tr><td><p>PR</p></td><td><p>410660</p></td><td><p>Cruzeiro do Oeste</p></td><td><p>42.474,00</p></td></tr><tr><td><p>PR</p></td><td><p>410670</p></td><td><p>Cruzeiro do Sul</p></td><td><p>10.531,32</p></td></tr><tr><td><p>PR</p></td><td><p>410680</p></td><td><p>Cruz Machado</p></td><td><p>47.645,64</p></td></tr><tr><td><p>PR</p></td><td><p>410685</p></td><td><p>Cruzmaltina</p></td><td><p>10.480,70</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>Curitiba</p></td><td><p>5.839.318,53</p></td></tr><tr><td><p>PR</p></td><td><p>410700</p></td><td><p>Curiúva</p></td><td><p>30.008,00</p></td></tr><tr><td><p>PR</p></td><td><p>410710</p></td><td><p>Diamante do Norte</p></td><td><p>12.718,04</p></td></tr><tr><td><p>PR</p></td><td><p>410712</p></td><td><p>Diamante do Sul</p></td><td><p>10.522,80</p></td></tr><tr><td><p>PR</p></td><td><p>410715</p></td><td><p>Diamante d'Oeste</p></td><td><p>11.646,80</p></td></tr><tr><td><p>PR</p></td><td><p>410720</p></td><td><p>Dois Vizinhos</p></td><td><p>79.712,00</p></td></tr><tr><td><p>PR</p></td><td><p>410725</p></td><td><p>Douradina</p></td><td><p>16.878,00</p></td></tr><tr><td><p>PR</p></td><td><p>410730</p></td><td><p>Doutor Camargo</p></td><td><p>12.138,00</p></td></tr><tr><td><p>PR</p></td><td><p>410740</p></td><td><p>Enéas Marques</p></td><td><p>12.336,00</p></td></tr><tr><td><p>PR</p></td><td><p>410750</p></td><td><p>Engenheiro Beltrão</p></td><td><p>28.628,00</p></td></tr><tr><td><p>PR</p></td><td><p>410752</p></td><td><p>Esperança Nova</p></td><td><p>10.408,24</p></td></tr><tr><td><p>PR</p></td><td><p>410753</p></td><td><p>Entre Rios do Oeste</p></td><td><p>11.235,30</p></td></tr><tr><td><p>PR</p></td><td><p>410754</p></td><td><p>Espigão Alto do Iguaçu</p></td><td><p>10.405,98</p></td></tr><tr><td><p>PR</p></td><td><p>410755</p></td><td><p>Farol</p></td><td><p>17.379,29</p></td></tr><tr><td><p>PR</p></td><td><p>410760</p></td><td><p>Faxinal</p></td><td><p>34.612,00</p></td></tr><tr><td><p>PR</p></td><td><p>410765</p></td><td><p>Fazenda Rio Grande</p></td><td><p>254.250,75</p></td></tr><tr><td><p>PR</p></td><td><p>410770</p></td><td><p>Fênix</p></td><td><p>10.530,70</p></td></tr><tr><td><p>PR</p></td><td><p>410773</p></td><td><p>Fernandes Pinheiro</p></td><td><p>17.948,16</p></td></tr></table>
+|  |  | ANEXO II |  |
+| --- | --- | --- | --- |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| PR | 410000 | SES/PR | 7.615.471,34 |
+| PR | 410010 | Abatiá | 15.536,00 |
+| PR | 410020 | Adrianópolis | 23.014,72 |
+| PR | 410030 | Agudos do Sul | 31.880,28 |
+| PR | 410040 | Almirante Tamandaré | 308.021,88 |
+| PR | 410045 | Altamira do Paraná | 10.347,48 |
+| PR | 410050 | Altônia | 43.976,00 |
+| PR | 410060 | Alto Paraná | 29.386,00 |
+| PR | 410070 | Alto Piquiri | 20.444,00 |
+| PR | 410080 | Alvorada do Sul | 22.474,00 |
+| PR | 410090 | Amaporã | 12.168,00 |
+| PR | 410100 | Ampére | 37.772,00 |
+| PR | 410105 | Anahy | 10.530,63 |
+| PR | 410110 | Andirá | 41.538,00 |
+| PR | 410115 | Ângulo | 10.646,92 |
+| PR | 410120 | Antonina | 49.326,80 |
+| PR | 410130 | Antônio Olinto | 15.174,00 |
+| PR | 410140 | Apucarana | 279.978,01 |
+| PR | 410150 | Arapongas | 236.954,00 |
+| PR | 410160 | Arapoti | 55.812,00 |
+| PR | 410165 | Arapuã | 10.396,73 |
+| PR | 410170 | Araruna | 28.196,00 |
+| PR | 410180 | Araucária | 366.996,84 |
+| PR | 410185 | Ariranha do Ivaí | 10.400,52 |
+| PR | 410190 | Assaí | 31.998,00 |
+| PR | 410200 | Assis Chateaubriand | 68.128,00 |
+| PR | 410210 | Astorga | 52.392,00 |
+| PR | 410220 | Atalaia | 10.557,36 |
+| PR | 410230 | Balsa Nova | 33.647,34 |
+| PR | 410240 | Bandeirantes | 80.565,28 |
+| PR | 410250 | Barbosa Ferraz | 24.600,00 |
+| PR | 410260 | Barracão | 20.628,00 |
+| PR | 410270 | Barra do Jacaré | 10.633,28 |
+| PR | 410275 | Bela Vista da Caroba | 10.416,24 |
+| PR | 410280 | Bela Vista do Paraíso | 31.312,00 |
+| PR | 410290 | Bituruna | 33.254,00 |
+| PR | 410300 | Boa Esperança | 10.452,96 |
+| PR | 410302 | Boa Esperança do Iguaçu | 10.443,61 |
+| PR | 410304 | Boa Ventura de São Roque | 13.330,00 |
+| PR | 410305 | Boa Vista da Aparecida | 15.822,00 |
+| PR | 410310 | Bocaiúva do Sul | 42.421,80 |
+| PR | 410315 | Bom Jesus do Sul | 10.489,73 |
+| PR | 410320 | Bom Sucesso | 14.038,00 |
+| PR | 410322 | Bom Sucesso do Sul | 10.544,12 |
+| PR | 410330 | Borrazópolis | 14.560,00 |
+| PR | 410335 | Braganey | 11.374,00 |
+| PR | 410337 | Brasilândia do Sul | 10.359,36 |
+| PR | 410340 | Cafeara | 18.251,97 |
+| PR | 410345 | Cafelândia | 34.350,00 |
+| PR | 410347 | Cafezal do Sul | 10.485,15 |
+| PR | 410350 | Califórnia | 17.166,00 |
+| PR | 410360 | Cambará | 50.802,00 |
+| PR | 410370 | Cambé | 345.442,58 |
+| PR | 410380 | Cambira | 15.616,00 |
+| PR | 410390 | Campina da Lagoa | 30.084,00 |
+| PR | 410395 | Campina do Simão | 10.520,58 |
+| PR | 410400 | Campina Grande do Sul | 173.600,49 |
+| PR | 410405 | Campo Bonito | 10.405,00 |
+| PR | 410410 | Campo do Tenente | 20.903,43 |
+| PR | 410420 | Campo Largo | 339.915,03 |
+| PR | 410425 | Campo Magro | 77.953,44 |
+| PR | 410430 | Campo Mourão | 308.306,00 |
+| PR | 410440 | Cândido de Abreu | 32.118,00 |
+| PR | 410442 | Candói | 31.956,00 |
+| PR | 410445 | Cantagalo | 27.010,00 |
+| PR | 410450 | Capanema | 38.728,00 |
+| PR | 410460 | Capitão Leônidas Marques | 31.700,00 |
+| PR | 410465 | Carambeí | 44.564,00 |
+| PR | 410470 | Carlópolis | 37.087,67 |
+| PR | 410480 | Cascavel | 787.980,72 |
+| PR | 410490 | Castro | 179.002,00 |
+| PR | 410500 | Catanduvas | 20.902,00 |
+| PR | 410510 | Centenário do Sul | 22.492,00 |
+| PR | 410520 | Cerro Azul | 59.378,20 |
+| PR | 410530 | Céu Azul | 23.528,00 |
+| PR | 410540 | Chopinzinho | 39.822,00 |
+| PR | 410550 | Cianorte | 159.142,00 |
+| PR | 410560 | Cidade Gaúcha | 24.652,00 |
+| PR | 410570 | Clevelândia | 34.500,00 |
+| PR | 410580 | Colombo | 633.863,34 |
+| PR | 410590 | Colorado | 47.882,00 |
+| PR | 410600 | Congonhinhas | 17.642,00 |
+| PR | 410610 | Conselheiro Mairinck | 10.824,80 |
+| PR | 410620 | Contenda | 59.810,13 |
+| PR | 410630 | Corbélia | 34.386,00 |
+| PR | 410640 | Cornélio Procópio | 97.354,00 |
+| PR | 410645 | Coronel Domingos Soares | 21.659,89 |
+| PR | 410650 | Coronel Vivida | 43.332,00 |
+| PR | 410655 | Corumbataí do Sul | 10.344,62 |
+| PR | 410657 | Cruzeiro do Iguaçu | 10.572,98 |
+| PR | 410660 | Cruzeiro do Oeste | 42.474,00 |
+| PR | 410670 | Cruzeiro do Sul | 10.531,32 |
+| PR | 410680 | Cruz Machado | 47.645,64 |
+| PR | 410685 | Cruzmaltina | 10.480,70 |
+| PR | 410690 | Curitiba | 5.839.318,53 |
+| PR | 410700 | Curiúva | 30.008,00 |
+| PR | 410710 | Diamante do Norte | 12.718,04 |
+| PR | 410712 | Diamante do Sul | 10.522,80 |
+| PR | 410715 | Diamante d'Oeste | 11.646,80 |
+| PR | 410720 | Dois Vizinhos | 79.712,00 |
+| PR | 410725 | Douradina | 16.878,00 |
+| PR | 410730 | Doutor Camargo | 12.138,00 |
+| PR | 410740 | Enéas Marques | 12.336,00 |
+| PR | 410750 | Engenheiro Beltrão | 28.628,00 |
+| PR | 410752 | Esperança Nova | 10.408,24 |
+| PR | 410753 | Entre Rios do Oeste | 11.235,30 |
+| PR | 410754 | Espigão Alto do Iguaçu | 10.405,98 |
+| PR | 410755 | Farol | 17.379,29 |
+| PR | 410760 | Faxinal | 34.612,00 |
+| PR | 410765 | Fazenda Rio Grande | 254.250,75 |
+| PR | 410770 | Fênix | 10.530,70 |
+| PR | 410773 | Fernandes Pinheiro | 17.948,16 |
 
-<table><tr></tr><tr><td><p>PR</p></td><td><p>410775</p></td><td><p>Figueira</p></td><td><p>16.354,00</p></td></tr><tr><td><p>PR</p></td><td><p>410780</p></td><td><p>Floraí</p></td><td><p>10.512,18</p></td></tr><tr><td><p>PR</p></td><td><p>410785</p></td><td><p>Flor da Serra do Sul</p></td><td><p>10.520,40</p></td></tr><tr><td><p>PR</p></td><td><p>410790</p></td><td><p>Floresta</p></td><td><p>14.262,48</p></td></tr><tr><td><p>PR</p></td><td><p>410800</p></td><td><p>Florestópolis</p></td><td><p>22.174,00</p></td></tr><tr><td><p>PR</p></td><td><p>410810</p></td><td><p>Flórida</p></td><td><p>10.814,97</p></td></tr><tr><td><p>PR</p></td><td><p>410820</p></td><td><p>Formosa do Oeste</p></td><td><p>20.400,38</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>Foz do Iguaçu</p></td><td><p>1.419.480,56</p></td></tr><tr><td><p>PR</p></td><td><p>410832</p></td><td><p>Francisco Alves</p></td><td><p>12.700,00</p></td></tr><tr><td><p>PR</p></td><td><p>410840</p></td><td><p>Francisco Beltrão</p></td><td><p>296.930,00</p></td></tr><tr><td><p>PR</p></td><td><p>410845</p></td><td><p>Foz do Jordão</p></td><td><p>10.411,95</p></td></tr><tr><td><p>PR</p></td><td><p>410850</p></td><td><p>General Carneiro</p></td><td><p>28.076,00</p></td></tr><tr><td><p>PR</p></td><td><p>410855</p></td><td><p>Godoy Moreira</p></td><td><p>10.423,84</p></td></tr><tr><td><p>PR</p></td><td><p>410860</p></td><td><p>Goioerê</p></td><td><p>59.328,00</p></td></tr><tr><td><p>PR</p></td><td><p>410865</p></td><td><p>Goioxim</p></td><td><p>14.896,00</p></td></tr><tr><td><p>PR</p></td><td><p>410870</p></td><td><p>Grandes Rios</p></td><td><p>12.334,00</p></td></tr><tr><td><p>PR</p></td><td><p>410880</p></td><td><p>Guaíra</p></td><td><p>65.948,00</p></td></tr><tr><td><p>PR</p></td><td><p>410890</p></td><td><p>Guairaçá</p></td><td><p>13.182,00</p></td></tr><tr><td><p>PR</p></td><td><p>410895</p></td><td><p>Guamiranga</p></td><td><p>17.238,00</p></td></tr><tr><td><p>PR</p></td><td><p>410900</p></td><td><p>Guapirama</p></td><td><p>10.543,12</p></td></tr><tr><td><p>PR</p></td><td><p>410910</p></td><td><p>Guaporema</p></td><td><p>10.566,12</p></td></tr><tr><td><p>PR</p></td><td><p>410920</p></td><td><p>Guaraci</p></td><td><p>10.984,00</p></td></tr><tr><td><p>PR</p></td><td><p>410930</p></td><td><p>Guaraniaçu</p></td><td><p>27.282,00</p></td></tr><tr><td><p>PR</p></td><td><p>410940</p></td><td><p>Guarapuava</p></td><td><p>480.728,00</p></td></tr><tr><td><p>PR</p></td><td><p>410950</p></td><td><p>Guaraqueçaba</p></td><td><p>15.846,00</p></td></tr><tr><td><p>PR</p></td><td><p>410960</p></td><td><p>Guaratuba</p></td><td><p>71.972,00</p></td></tr><tr><td><p>PR</p></td><td><p>410965</p></td><td><p>Honório Serpa</p></td><td><p>11.286,00</p></td></tr><tr><td><p>PR</p></td><td><p>410970</p></td><td><p>Ibaiti</p></td><td><p>62.190,00</p></td></tr><tr><td><p>PR</p></td><td><p>410975</p></td><td><p>Ibema</p></td><td><p>12.792,00</p></td></tr><tr><td><p>PR</p></td><td><p>410980</p></td><td><p>Ibiporã</p></td><td><p>106.712,00</p></td></tr><tr><td><p>PR</p></td><td><p>410990</p></td><td><p>Icaraíma</p></td><td><p>16.964,00</p></td></tr><tr><td><p>PR</p></td><td><p>411000</p></td><td><p>Iguaraçu</p></td><td><p>12.985,57</p></td></tr><tr><td><p>PR</p></td><td><p>411005</p></td><td><p>Iguatu</p></td><td><p>10.598,40</p></td></tr><tr><td><p>PR</p></td><td><p>411007</p></td><td><p>Imbaú</p></td><td><p>25.394,00</p></td></tr><tr><td><p>PR</p></td><td><p>411010</p></td><td><p>Imbituva</p></td><td><p>63.438,00</p></td></tr><tr><td><p>PR</p></td><td><p>411020</p></td><td><p>Inácio Martins</p></td><td><p>22.662,00</p></td></tr><tr><td><p>PR</p></td><td><p>411030</p></td><td><p>Inajá</p></td><td><p>10.728,54</p></td></tr><tr><td><p>PR</p></td><td><p>411040</p></td><td><p>Indianópolis</p></td><td><p>10.719,52</p></td></tr><tr><td><p>PR</p></td><td><p>411050</p></td><td><p>Ipiranga</p></td><td><p>30.278,00</p></td></tr><tr><td><p>PR</p></td><td><p>411060</p></td><td><p>Iporã</p></td><td><p>29.408,00</p></td></tr><tr><td><p>PR</p></td><td><p>411065</p></td><td><p>Iracema do Oeste</p></td><td><p>17.381,72</p></td></tr><tr><td><p>PR</p></td><td><p>411070</p></td><td><p>Irati</p></td><td><p>120.850,00</p></td></tr><tr><td><p>PR</p></td><td><p>411080</p></td><td><p>Iretama</p></td><td><p>21.216,00</p></td></tr><tr><td><p>PR</p></td><td><p>411090</p></td><td><p>Itaguajé</p></td><td><p>10.533,60</p></td></tr><tr><td><p>PR</p></td><td><p>411095</p></td><td><p>Itaipulândia</p></td><td><p>21.174,00</p></td></tr><tr><td><p>PR</p></td><td><p>411100</p></td><td><p>Itambaracá</p></td><td><p>13.638,00</p></td></tr><tr><td><p>PR</p></td><td><p>411110</p></td><td><p>Itambé</p></td><td><p>12.420,00</p></td></tr><tr><td><p>PR</p></td><td><p>411120</p></td><td><p>Itapejara d'Oeste</p></td><td><p>23.370,00</p></td></tr><tr><td><p>PR</p></td><td><p>411125</p></td><td><p>Itaperuçu</p></td><td><p>73.425,00</p></td></tr><tr><td><p>PR</p></td><td><p>411130</p></td><td><p>Itaúna do Sul</p></td><td><p>10.332,80</p></td></tr><tr><td><p>PR</p></td><td><p>411140</p></td><td><p>Ivaí</p></td><td><p>27.594,00</p></td></tr><tr><td><p>PR</p></td><td><p>411150</p></td><td><p>Ivaiporã</p></td><td><p>185.440,00</p></td></tr><tr><td><p>PR</p></td><td><p>411155</p></td><td><p>Ivaté</p></td><td><p>16.240,00</p></td></tr><tr><td><p>PR</p></td><td><p>411160</p></td><td><p>Ivatuba</p></td><td><p>10.918,80</p></td></tr><tr><td><p>PR</p></td><td><p>411170</p></td><td><p>Jaboti</p></td><td><p>10.877,85</p></td></tr><tr><td><p>PR</p></td><td><p>411180</p></td><td><p>Jacarezinho</p></td><td><p>116.526,00</p></td></tr><tr><td><p>PR</p></td><td><p>411190</p></td><td><p>Jaguapitã</p></td><td><p>26.796,00</p></td></tr><tr><td><p>PR</p></td><td><p>411200</p></td><td><p>Jaguariaíva</p></td><td><p>69.644,00</p></td></tr><tr><td><p>PR</p></td><td><p>411210</p></td><td><p>Jandaia do Sul</p></td><td><p>42.682,00</p></td></tr><tr><td><p>PR</p></td><td><p>411220</p></td><td><p>Janiópolis</p></td><td><p>11.794,00</p></td></tr><tr><td><p>PR</p></td><td><p>411230</p></td><td><p>Japira</p></td><td><p>10.625,56</p></td></tr><tr><td><p>PR</p></td><td><p>411240</p></td><td><p>Japurá</p></td><td><p>18.614,00</p></td></tr><tr><td><p>PR</p></td><td><p>411250</p></td><td><p>Jardim Alegre</p></td><td><p>24.038,00</p></td></tr><tr><td><p>PR</p></td><td><p>411260</p></td><td><p>Jardim Olinda</p></td><td><p>10.497,92</p></td></tr><tr><td><p>PR</p></td><td><p>411270</p></td><td><p>Jataizinho</p></td><td><p>25.230,00</p></td></tr><tr><td><p>PR</p></td><td><p>411275</p></td><td><p>Jesuítas</p></td><td><p>17.722,00</p></td></tr><tr><td><p>PR</p></td><td><p>411280</p></td><td><p>Joaquim Távora</p></td><td><p>23.462,00</p></td></tr><tr><td><p>PR</p></td><td><p>411290</p></td><td><p>Jundiaí do Sul</p></td><td><p>10.495,80</p></td></tr><tr><td><p>PR</p></td><td><p>411295</p></td><td><p>Juranda</p></td><td><p>15.300,00</p></td></tr><tr><td><p>PR</p></td><td><p>411300</p></td><td><p>Jussara</p></td><td><p>14.052,00</p></td></tr><tr><td><p>PR</p></td><td><p>411310</p></td><td><p>Kaloré</p></td><td><p>10.439,52</p></td></tr><tr><td><p>PR</p></td><td><p>411320</p></td><td><p>Lapa</p></td><td><p>140.355,64</p></td></tr><tr><td><p>PR</p></td><td><p>411325</p></td><td><p>Laranjal</p></td><td><p>12.410,00</p></td></tr><tr><td><p>PR</p></td><td><p>411330</p></td><td><p>Laranjeiras do Sul</p></td><td><p>64.758,00</p></td></tr><tr><td><p>PR</p></td><td><p>411340</p></td><td><p>Leópolis</p></td><td><p>10.492,74</p></td></tr><tr><td><p>PR</p></td><td><p>411342</p></td><td><p>Lidianópolis</p></td><td><p>10.363,46</p></td></tr><tr><td><p>PR</p></td><td><p>411345</p></td><td><p>Lindoeste</p></td><td><p>10.395,55</p></td></tr><tr><td><p>PR</p></td><td><p>411350</p></td><td><p>Loanda</p></td><td><p>45.806,00</p></td></tr><tr><td><p>PR</p></td><td><p>411360</p></td><td><p>Lobato</p></td><td><p>10.927,30</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>Londrina</p></td><td><p>2.380.249,66</p></td></tr><tr><td><p>PR</p></td><td><p>411373</p></td><td><p>Luiziana</p></td><td><p>14.910,00</p></td></tr><tr><td><p>PR</p></td><td><p>411375</p></td><td><p>Lunardelli</p></td><td><p>10.480,41</p></td></tr><tr><td><p>PR</p></td><td><p>411380</p></td><td><p>Lupionópolis</p></td><td><p>10.853,31</p></td></tr><tr><td><p>PR</p></td><td><p>411390</p></td><td><p>Mallet</p></td><td><p>27.476,00</p></td></tr><tr><td><p>PR</p></td><td><p>411400</p></td><td><p>Mamborê</p></td><td><p>27.596,00</p></td></tr><tr><td><p>PR</p></td><td><p>411410</p></td><td><p>Mandaguaçu</p></td><td><p>44.328,00</p></td></tr><tr><td><p>PR</p></td><td><p>411420</p></td><td><p>Mandaguari</p></td><td><p>69.118,00</p></td></tr><tr><td><p>PR</p></td><td><p>411430</p></td><td><p>Mandirituba</p></td><td><p>68.517,54</p></td></tr><tr><td><p>PR</p></td><td><p>411435</p></td><td><p>Manfrinópolis</p></td><td><p>10.356,82</p></td></tr><tr><td><p>PR</p></td><td><p>411440</p></td><td><p>Mangueirinha</p></td><td><p>34.538,00</p></td></tr><tr><td><p>PR</p></td><td><p>411450</p></td><td><p>Manoel Ribas</p></td><td><p>27.416,00</p></td></tr><tr><td><p>PR</p></td><td><p>411460</p></td><td><p>Marechal Cândido Rondon</p></td><td><p>103.590,00</p></td></tr><tr><td><p>PR</p></td><td><p>411470</p></td><td><p>Maria Helena</p></td><td><p>11.864,00</p></td></tr><tr><td><p>PR</p></td><td><p>411480</p></td><td><p>Marialva</p></td><td><p>69.910,00</p></td></tr><tr><td><p>PR</p></td><td><p>411490</p></td><td><p>Marilândia do Sul</p></td><td><p>18.136,00</p></td></tr><tr><td><p>PR</p></td><td><p>411500</p></td><td><p>Marilena</p></td><td><p>14.332,00</p></td></tr><tr><td><p>PR</p></td><td><p>411510</p></td><td><p>Mariluz</p></td><td><p>21.110,00</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>Maringá</p></td><td><p>1.074.724,60</p></td></tr><tr><td><p>PR</p></td><td><p>411530</p></td><td><p>Mariópolis</p></td><td><p>13.276,00</p></td></tr><tr><td><p>PR</p></td><td><p>411535</p></td><td><p>Maripá</p></td><td><p>11.552,00</p></td></tr><tr><td><p>PR</p></td><td><p>411540</p></td><td><p>Marmeleiro</p></td><td><p>29.078,00</p></td></tr><tr><td><p>PR</p></td><td><p>411545</p></td><td><p>Marquinho</p></td><td><p>10.442,25</p></td></tr><tr><td><p>PR</p></td><td><p>411550</p></td><td><p>Marumbi</p></td><td><p>10.625,95</p></td></tr><tr><td><p>PR</p></td><td><p>411560</p></td><td><p>Matelândia</p></td><td><p>35.280,00</p></td></tr><tr><td><p>PR</p></td><td><p>411570</p></td><td><p>Matinhos</p></td><td><p>66.900,00</p></td></tr><tr><td><p>PR</p></td><td><p>411573</p></td><td><p>Mato Rico</p></td><td><p>10.406,16</p></td></tr><tr><td><p>PR</p></td><td><p>411575</p></td><td><p>Mauá da Serra</p></td><td><p>20.078,00</p></td></tr><tr><td><p>PR</p></td><td><p>411580</p></td><td><p>Medianeira</p></td><td><p>91.172,00</p></td></tr><tr><td><p>PR</p></td><td><p>411585</p></td><td><p>Mercedes</p></td><td><p>11.006,76</p></td></tr><tr><td><p>PR</p></td><td><p>411590</p></td><td><p>Mirador</p></td><td><p>10.505,56</p></td></tr><tr><td><p>PR</p></td><td><p>411600</p></td><td><p>Miraselva</p></td><td><p>10.518,75</p></td></tr><tr><td><p>PR</p></td><td><p>411605</p></td><td><p>Missal</p></td><td><p>21.758,00</p></td></tr><tr><td><p>PR</p></td><td><p>411610</p></td><td><p>Moreira Sales</p></td><td><p>25.242,00</p></td></tr><tr><td><p>PR</p></td><td><p>411620</p></td><td><p>Morretes</p></td><td><p>33.080,00</p></td></tr><tr><td><p>PR</p></td><td><p>411630</p></td><td><p>Munhoz de Melo</p></td><td><p>10.924,08</p></td></tr><tr><td><p>PR</p></td><td><p>411640</p></td><td><p>Nossa Senhora das Graças</p></td><td><p>10.635,75</p></td></tr><tr><td><p>PR</p></td><td><p>411650</p></td><td><p>Nova Aliança do Ivaí</p></td><td><p>10.890,24</p></td></tr><tr><td><p>PR</p></td><td><p>411660</p></td><td><p>Nova América da Colina</p></td><td><p>10.564,10</p></td></tr><tr><td><p>PR</p></td><td><p>411670</p></td><td><p>Nova Aurora</p></td><td><p>22.600,00</p></td></tr><tr><td><p>PR</p></td><td><p>411680</p></td><td><p>Nova Cantu</p></td><td><p>13.030,65</p></td></tr><tr><td><p>PR</p></td><td><p>411690</p></td><td><p>Nova Esperança</p></td><td><p>56.168,00</p></td></tr><tr><td><p>PR</p></td><td><p>411695</p></td><td><p>Nova Esperança do Sudoeste</p></td><td><p>10.543,82</p></td></tr><tr><td><p>PR</p></td><td><p>411700</p></td><td><p>Nova Fátima</p></td><td><p>22.561,20</p></td></tr><tr><td><p>PR</p></td><td><p>411705</p></td><td><p>Nova Laranjeiras</p></td><td><p>23.854,00</p></td></tr><tr><td><p>PR</p></td><td><p>411710</p></td><td><p>Nova Londrina</p></td><td><p>26.972,00</p></td></tr><tr><td><p>PR</p></td><td><p>411720</p></td><td><p>Nova Olímpia</p></td><td><p>11.658,00</p></td></tr><tr><td><p>PR</p></td><td><p>411721</p></td><td><p>Nova Santa Bárbara</p></td><td><p>10.922,03</p></td></tr><tr><td><p>PR</p></td><td><p>411722</p></td><td><p>Nova Santa Rosa</p></td><td><p>16.372,00</p></td></tr><tr><td><p>PR</p></td><td><p>411725</p></td><td><p>Nova Prata do Iguaçu</p></td><td><p>21.490,00</p></td></tr><tr><td><p>PR</p></td><td><p>411727</p></td><td><p>Nova Tebas</p></td><td><p>12.996,00</p></td></tr><tr><td><p>PR</p></td><td><p>411729</p></td><td><p>Novo Itacolomi</p></td><td><p>10.556,04</p></td></tr><tr><td><p>PR</p></td><td><p>411730</p></td><td><p>Ortigueira</p></td><td><p>46.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>411740</p></td><td><p>Ourizona</p></td><td><p>10.621,76</p></td></tr><tr><td><p>PR</p></td><td><p>411745</p></td><td><p>Ouro Verde do Oeste</p></td><td><p>12.046,00</p></td></tr><tr><td><p>PR</p></td><td><p>411750</p></td><td><p>Paiçandu</p></td><td><p>80.312,00</p></td></tr><tr><td><p>PR</p></td><td><p>411760</p></td><td><p>Palmas</p></td><td><p>97.980,00</p></td></tr><tr><td><p>PR</p></td><td><p>411770</p></td><td><p>Palmeira</p></td><td><p>68.046,00</p></td></tr><tr><td><p>PR</p></td><td><p>411780</p></td><td><p>Palmital</p></td><td><p>28.378,00</p></td></tr><tr><td><p>PR</p></td><td><p>411790</p></td><td><p>Palotina</p></td><td><p>62.732,00</p></td></tr><tr><td><p>PR</p></td><td><p>411800</p></td><td><p>Paraíso do Norte</p></td><td><p>26.690,00</p></td></tr><tr><td><p>PR</p></td><td><p>411810</p></td><td><p>Paranacity</p></td><td><p>22.530,00</p></td></tr><tr><td><p>PR</p></td><td><p>411820</p></td><td><p>Paranaguá</p></td><td><p>305.950,00</p></td></tr><tr><td><p>PR</p></td><td><p>411830</p></td><td><p>Paranapoema</p></td><td><p>18.670,83</p></td></tr><tr><td><p>PR</p></td><td><p>411840</p></td><td><p>Paranavaí</p></td><td><p>295.700,00</p></td></tr><tr><td><p>PR</p></td><td><p>411845</p></td><td><p>Pato Bragado</p></td><td><p>11.298,56</p></td></tr><tr><td><p>PR</p></td><td><p>411850</p></td><td><p>Pato Branco</p></td><td><p>281.420,00</p></td></tr><tr><td><p>PR</p></td><td><p>411860</p></td><td><p>Paula Freitas</p></td><td><p>11.684,00</p></td></tr><tr><td><p>PR</p></td><td><p>411870</p></td><td><p>Paulo Frontin</p></td><td><p>20.313,60</p></td></tr><tr><td><p>PR</p></td><td><p>411880</p></td><td><p>Peabiru</p></td><td><p>28.396,00</p></td></tr><tr><td><p>PR</p></td><td><p>411885</p></td><td><p>Perobal</p></td><td><p>12.210,00</p></td></tr><tr><td><p>PR</p></td><td><p>411890</p></td><td><p>Pérola</p></td><td><p>22.202,00</p></td></tr><tr><td><p>PR</p></td><td><p>411900</p></td><td><p>Pérola d'Oeste</p></td><td><p>13.348,00</p></td></tr><tr><td><p>PR</p></td><td><p>411910</p></td><td><p>Piên</p></td><td><p>33.254,85</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>Pinhais</p></td><td><p>345.618,15</p></td></tr><tr><td><p>PR</p></td><td><p>411920</p></td><td><p>Pinhalão</p></td><td><p>12.880,00</p></td></tr><tr><td><p>PR</p></td><td><p>411925</p></td><td><p>Pinhal de São Bento</p></td><td><p>10.724,73</p></td></tr><tr><td><p>PR</p></td><td><p>411930</p></td><td><p>Pinhão</p></td><td><p>64.644,00</p></td></tr><tr><td><p>PR</p></td><td><p>411940</p></td><td><p>Piraí do Sul</p></td><td><p>50.554,00</p></td></tr><tr><td><p>PR</p></td><td><p>411950</p></td><td><p>Piraquara</p></td><td><p>287.695,17</p></td></tr><tr><td><p>PR</p></td><td><p>411960</p></td><td><p>Pitanga</p></td><td><p>64.030,00</p></td></tr><tr><td><p>PR</p></td><td><p>411965</p></td><td><p>Pitangueiras</p></td><td><p>11.209,80</p></td></tr><tr><td><p>PR</p></td><td><p>411970</p></td><td><p>Planaltina do Paraná</p></td><td><p>10.757,50</p></td></tr><tr><td><p>PR</p></td><td><p>411980</p></td><td><p>Planalto</p></td><td><p>27.778,00</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>Ponta Grossa</p></td><td><p>808.664,00</p></td></tr></table>
+| PR | 410775 | Figueira | 16.354,00 |
+| --- | --- | --- | --- |
+| PR | 410780 | Floraí | 10.512,18 |
+| PR | 410785 | Flor da Serra do Sul | 10.520,40 |
+| PR | 410790 | Floresta | 14.262,48 |
+| PR | 410800 | Florestópolis | 22.174,00 |
+| PR | 410810 | Flórida | 10.814,97 |
+| PR | 410820 | Formosa do Oeste | 20.400,38 |
+| PR | 410830 | Foz do Iguaçu | 1.419.480,56 |
+| PR | 410832 | Francisco Alves | 12.700,00 |
+| PR | 410840 | Francisco Beltrão | 296.930,00 |
+| PR | 410845 | Foz do Jordão | 10.411,95 |
+| PR | 410850 | General Carneiro | 28.076,00 |
+| PR | 410855 | Godoy Moreira | 10.423,84 |
+| PR | 410860 | Goioerê | 59.328,00 |
+| PR | 410865 | Goioxim | 14.896,00 |
+| PR | 410870 | Grandes Rios | 12.334,00 |
+| PR | 410880 | Guaíra | 65.948,00 |
+| PR | 410890 | Guairaçá | 13.182,00 |
+| PR | 410895 | Guamiranga | 17.238,00 |
+| PR | 410900 | Guapirama | 10.543,12 |
+| PR | 410910 | Guaporema | 10.566,12 |
+| PR | 410920 | Guaraci | 10.984,00 |
+| PR | 410930 | Guaraniaçu | 27.282,00 |
+| PR | 410940 | Guarapuava | 480.728,00 |
+| PR | 410950 | Guaraqueçaba | 15.846,00 |
+| PR | 410960 | Guaratuba | 71.972,00 |
+| PR | 410965 | Honório Serpa | 11.286,00 |
+| PR | 410970 | Ibaiti | 62.190,00 |
+| PR | 410975 | Ibema | 12.792,00 |
+| PR | 410980 | Ibiporã | 106.712,00 |
+| PR | 410990 | Icaraíma | 16.964,00 |
+| PR | 411000 | Iguaraçu | 12.985,57 |
+| PR | 411005 | Iguatu | 10.598,40 |
+| PR | 411007 | Imbaú | 25.394,00 |
+| PR | 411010 | Imbituva | 63.438,00 |
+| PR | 411020 | Inácio Martins | 22.662,00 |
+| PR | 411030 | Inajá | 10.728,54 |
+| PR | 411040 | Indianópolis | 10.719,52 |
+| PR | 411050 | Ipiranga | 30.278,00 |
+| PR | 411060 | Iporã | 29.408,00 |
+| PR | 411065 | Iracema do Oeste | 17.381,72 |
+| PR | 411070 | Irati | 120.850,00 |
+| PR | 411080 | Iretama | 21.216,00 |
+| PR | 411090 | Itaguajé | 10.533,60 |
+| PR | 411095 | Itaipulândia | 21.174,00 |
+| PR | 411100 | Itambaracá | 13.638,00 |
+| PR | 411110 | Itambé | 12.420,00 |
+| PR | 411120 | Itapejara d'Oeste | 23.370,00 |
+| PR | 411125 | Itaperuçu | 73.425,00 |
+| PR | 411130 | Itaúna do Sul | 10.332,80 |
+| PR | 411140 | Ivaí | 27.594,00 |
+| PR | 411150 | Ivaiporã | 185.440,00 |
+| PR | 411155 | Ivaté | 16.240,00 |
+| PR | 411160 | Ivatuba | 10.918,80 |
+| PR | 411170 | Jaboti | 10.877,85 |
+| PR | 411180 | Jacarezinho | 116.526,00 |
+| PR | 411190 | Jaguapitã | 26.796,00 |
+| PR | 411200 | Jaguariaíva | 69.644,00 |
+| PR | 411210 | Jandaia do Sul | 42.682,00 |
+| PR | 411220 | Janiópolis | 11.794,00 |
+| PR | 411230 | Japira | 10.625,56 |
+| PR | 411240 | Japurá | 18.614,00 |
+| PR | 411250 | Jardim Alegre | 24.038,00 |
+| PR | 411260 | Jardim Olinda | 10.497,92 |
+| PR | 411270 | Jataizinho | 25.230,00 |
+| PR | 411275 | Jesuítas | 17.722,00 |
+| PR | 411280 | Joaquim Távora | 23.462,00 |
+| PR | 411290 | Jundiaí do Sul | 10.495,80 |
+| PR | 411295 | Juranda | 15.300,00 |
+| PR | 411300 | Jussara | 14.052,00 |
+| PR | 411310 | Kaloré | 10.439,52 |
+| PR | 411320 | Lapa | 140.355,64 |
+| PR | 411325 | Laranjal | 12.410,00 |
+| PR | 411330 | Laranjeiras do Sul | 64.758,00 |
+| PR | 411340 | Leópolis | 10.492,74 |
+| PR | 411342 | Lidianópolis | 10.363,46 |
+| PR | 411345 | Lindoeste | 10.395,55 |
+| PR | 411350 | Loanda | 45.806,00 |
+| PR | 411360 | Lobato | 10.927,30 |
+| PR | 411370 | Londrina | 2.380.249,66 |
+| PR | 411373 | Luiziana | 14.910,00 |
+| PR | 411375 | Lunardelli | 10.480,41 |
+| PR | 411380 | Lupionópolis | 10.853,31 |
+| PR | 411390 | Mallet | 27.476,00 |
+| PR | 411400 | Mamborê | 27.596,00 |
+| PR | 411410 | Mandaguaçu | 44.328,00 |
+| PR | 411420 | Mandaguari | 69.118,00 |
+| PR | 411430 | Mandirituba | 68.517,54 |
+| PR | 411435 | Manfrinópolis | 10.356,82 |
+| PR | 411440 | Mangueirinha | 34.538,00 |
+| PR | 411450 | Manoel Ribas | 27.416,00 |
+| PR | 411460 | Marechal Cândido Rondon | 103.590,00 |
+| PR | 411470 | Maria Helena | 11.864,00 |
+| PR | 411480 | Marialva | 69.910,00 |
+| PR | 411490 | Marilândia do Sul | 18.136,00 |
+| PR | 411500 | Marilena | 14.332,00 |
+| PR | 411510 | Mariluz | 21.110,00 |
+| PR | 411520 | Maringá | 1.074.724,60 |
+| PR | 411530 | Mariópolis | 13.276,00 |
+| PR | 411535 | Maripá | 11.552,00 |
+| PR | 411540 | Marmeleiro | 29.078,00 |
+| PR | 411545 | Marquinho | 10.442,25 |
+| PR | 411550 | Marumbi | 10.625,95 |
+| PR | 411560 | Matelândia | 35.280,00 |
+| PR | 411570 | Matinhos | 66.900,00 |
+| PR | 411573 | Mato Rico | 10.406,16 |
+| PR | 411575 | Mauá da Serra | 20.078,00 |
+| PR | 411580 | Medianeira | 91.172,00 |
+| PR | 411585 | Mercedes | 11.006,76 |
+| PR | 411590 | Mirador | 10.505,56 |
+| PR | 411600 | Miraselva | 10.518,75 |
+| PR | 411605 | Missal | 21.758,00 |
+| PR | 411610 | Moreira Sales | 25.242,00 |
+| PR | 411620 | Morretes | 33.080,00 |
+| PR | 411630 | Munhoz de Melo | 10.924,08 |
+| PR | 411640 | Nossa Senhora das Graças | 10.635,75 |
+| PR | 411650 | Nova Aliança do Ivaí | 10.890,24 |
+| PR | 411660 | Nova América da Colina | 10.564,10 |
+| PR | 411670 | Nova Aurora | 22.600,00 |
+| PR | 411680 | Nova Cantu | 13.030,65 |
+| PR | 411690 | Nova Esperança | 56.168,00 |
+| PR | 411695 | Nova Esperança do Sudoeste | 10.543,82 |
+| PR | 411700 | Nova Fátima | 22.561,20 |
+| PR | 411705 | Nova Laranjeiras | 23.854,00 |
+| PR | 411710 | Nova Londrina | 26.972,00 |
+| PR | 411720 | Nova Olímpia | 11.658,00 |
+| PR | 411721 | Nova Santa Bárbara | 10.922,03 |
+| PR | 411722 | Nova Santa Rosa | 16.372,00 |
+| PR | 411725 | Nova Prata do Iguaçu | 21.490,00 |
+| PR | 411727 | Nova Tebas | 12.996,00 |
+| PR | 411729 | Novo Itacolomi | 10.556,04 |
+| PR | 411730 | Ortigueira | 46.400,00 |
+| PR | 411740 | Ourizona | 10.621,76 |
+| PR | 411745 | Ouro Verde do Oeste | 12.046,00 |
+| PR | 411750 | Paiçandu | 80.312,00 |
+| PR | 411760 | Palmas | 97.980,00 |
+| PR | 411770 | Palmeira | 68.046,00 |
+| PR | 411780 | Palmital | 28.378,00 |
+| PR | 411790 | Palotina | 62.732,00 |
+| PR | 411800 | Paraíso do Norte | 26.690,00 |
+| PR | 411810 | Paranacity | 22.530,00 |
+| PR | 411820 | Paranaguá | 305.950,00 |
+| PR | 411830 | Paranapoema | 18.670,83 |
+| PR | 411840 | Paranavaí | 295.700,00 |
+| PR | 411845 | Pato Bragado | 11.298,56 |
+| PR | 411850 | Pato Branco | 281.420,00 |
+| PR | 411860 | Paula Freitas | 11.684,00 |
+| PR | 411870 | Paulo Frontin | 20.313,60 |
+| PR | 411880 | Peabiru | 28.396,00 |
+| PR | 411885 | Perobal | 12.210,00 |
+| PR | 411890 | Pérola | 22.202,00 |
+| PR | 411900 | Pérola d'Oeste | 13.348,00 |
+| PR | 411910 | Piên | 33.254,85 |
+| PR | 411915 | Pinhais | 345.618,15 |
+| PR | 411920 | Pinhalão | 12.880,00 |
+| PR | 411925 | Pinhal de São Bento | 10.724,73 |
+| PR | 411930 | Pinhão | 64.644,00 |
+| PR | 411940 | Piraí do Sul | 50.554,00 |
+| PR | 411950 | Piraquara | 287.695,17 |
+| PR | 411960 | Pitanga | 64.030,00 |
+| PR | 411965 | Pitangueiras | 11.209,80 |
+| PR | 411970 | Planaltina do Paraná | 10.757,50 |
+| PR | 411980 | Planalto | 27.778,00 |
+| PR | 411990 | Ponta Grossa | 808.664,00 |
 
-<table><tr></tr><tr><td><p>PR</p></td><td><p>411995</p></td><td><p>Pontal do Paraná</p></td><td><p>50.786,00</p></td></tr><tr><td><p>PR</p></td><td><p>412000</p></td><td><p>Porecatu</p></td><td><p>27.508,00</p></td></tr><tr><td><p>PR</p></td><td><p>412010</p></td><td><p>Porto Amazonas</p></td><td><p>10.878,75</p></td></tr><tr><td><p>PR</p></td><td><p>412015</p></td><td><p>Porto Barreiro</p></td><td><p>10.438,09</p></td></tr><tr><td><p>PR</p></td><td><p>412020</p></td><td><p>Porto Rico</p></td><td><p>10.600,66</p></td></tr><tr><td><p>PR</p></td><td><p>412030</p></td><td><p>Porto Vitória</p></td><td><p>10.577,40</p></td></tr><tr><td><p>PR</p></td><td><p>412033</p></td><td><p>Prado Ferreira</p></td><td><p>10.968,10</p></td></tr><tr><td><p>PR</p></td><td><p>412035</p></td><td><p>Pranchita</p></td><td><p>10.954,00</p></td></tr><tr><td><p>PR</p></td><td><p>412040</p></td><td><p>Presidente Castelo Branco</p></td><td><p>11.028,97</p></td></tr><tr><td><p>PR</p></td><td><p>412050</p></td><td><p>Primeiro de Maio</p></td><td><p>22.572,00</p></td></tr><tr><td><p>PR</p></td><td><p>412060</p></td><td><p>Prudentópolis</p></td><td><p>104.250,00</p></td></tr><tr><td><p>PR</p></td><td><p>412065</p></td><td><p>Quarto Centenário</p></td><td><p>10.480,80</p></td></tr><tr><td><p>PR</p></td><td><p>412070</p></td><td><p>Quatiguá</p></td><td><p>14.944,00</p></td></tr><tr><td><p>PR</p></td><td><p>412080</p></td><td><p>Quatro Barras</p></td><td><p>74.521,79</p></td></tr><tr><td><p>PR</p></td><td><p>412085</p></td><td><p>Quatro Pontes</p></td><td><p>10.803,08</p></td></tr><tr><td><p>PR</p></td><td><p>412090</p></td><td><p>Quedas do Iguaçu</p></td><td><p>67.086,00</p></td></tr><tr><td><p>PR</p></td><td><p>412100</p></td><td><p>Querência do Norte</p></td><td><p>32.032,00</p></td></tr><tr><td><p>PR</p></td><td><p>412110</p></td><td><p>Quinta do Sol</p></td><td><p>10.430,61</p></td></tr><tr><td><p>PR</p></td><td><p>412120</p></td><td><p>Quitandinha</p></td><td><p>62.193,56</p></td></tr><tr><td><p>PR</p></td><td><p>412125</p></td><td><p>Ramilândia</p></td><td><p>10.910,10</p></td></tr><tr><td><p>PR</p></td><td><p>412130</p></td><td><p>Rancho Alegre</p></td><td><p>17.952,39</p></td></tr><tr><td><p>PR</p></td><td><p>412135</p></td><td><p>Rancho Alegre d'Oeste</p></td><td><p>10.472,00</p></td></tr><tr><td><p>PR</p></td><td><p>412140</p></td><td><p>Realeza</p></td><td><p>34.222,00</p></td></tr><tr><td><p>PR</p></td><td><p>412150</p></td><td><p>Rebouças</p></td><td><p>29.962,00</p></td></tr><tr><td><p>PR</p></td><td><p>412160</p></td><td><p>Renascença</p></td><td><p>13.958,00</p></td></tr><tr><td><p>PR</p></td><td><p>412170</p></td><td><p>Reserva</p></td><td><p>53.526,00</p></td></tr><tr><td><p>PR</p></td><td><p>412175</p></td><td><p>Reserva do Iguaçu</p></td><td><p>21.640,71</p></td></tr><tr><td><p>PR</p></td><td><p>412180</p></td><td><p>Ribeirão Claro</p></td><td><p>21.882,00</p></td></tr><tr><td><p>PR</p></td><td><p>412190</p></td><td><p>Ribeirão do Pinhal</p></td><td><p>27.114,00</p></td></tr><tr><td><p>PR</p></td><td><p>412200</p></td><td><p>Rio Azul</p></td><td><p>30.250,00</p></td></tr><tr><td><p>PR</p></td><td><p>412210</p></td><td><p>Rio Bom</p></td><td><p>10.511,55</p></td></tr><tr><td><p>PR</p></td><td><p>412215</p></td><td><p>Rio Bonito do Iguaçu</p></td><td><p>27.104,00</p></td></tr><tr><td><p>PR</p></td><td><p>412217</p></td><td><p>Rio Branco do Ivaí</p></td><td><p>10.791,78</p></td></tr><tr><td><p>PR</p></td><td><p>412220</p></td><td><p>Rio Branco do Sul</p></td><td><p>105.638,00</p></td></tr><tr><td><p>PR</p></td><td><p>412230</p></td><td><p>Rio Negro</p></td><td><p>90.398,19</p></td></tr><tr><td><p>PR</p></td><td><p>412240</p></td><td><p>Rolândia</p></td><td><p>129.452,00</p></td></tr><tr><td><p>PR</p></td><td><p>412250</p></td><td><p>Roncador</p></td><td><p>21.558,00</p></td></tr><tr><td><p>PR</p></td><td><p>412260</p></td><td><p>Rondon</p></td><td><p>25.581,27</p></td></tr><tr><td><p>PR</p></td><td><p>412265</p></td><td><p>Rosário do Ivaí</p></td><td><p>10.462,00</p></td></tr><tr><td><p>PR</p></td><td><p>412270</p></td><td><p>Sabáudia</p></td><td><p>13.404,00</p></td></tr><tr><td><p>PR</p></td><td><p>412280</p></td><td><p>Salgado Filho</p></td><td><p>10.327,74</p></td></tr><tr><td><p>PR</p></td><td><p>412290</p></td><td><p>Salto do Itararé</p></td><td><p>10.522,32</p></td></tr><tr><td><p>PR</p></td><td><p>412300</p></td><td><p>Salto do Lontra</p></td><td><p>29.426,00</p></td></tr><tr><td><p>PR</p></td><td><p>412310</p></td><td><p>Santa Amélia</p></td><td><p>10.412,67</p></td></tr><tr><td><p>PR</p></td><td><p>412320</p></td><td><p>Santa Cecília do Pavão</p></td><td><p>10.454,80</p></td></tr><tr><td><p>PR</p></td><td><p>412330</p></td><td><p>Santa Cruz de Monte Castelo</p></td><td><p>16.226,00</p></td></tr><tr><td><p>PR</p></td><td><p>412340</p></td><td><p>Santa Fé</p></td><td><p>23.382,00</p></td></tr><tr><td><p>PR</p></td><td><p>412350</p></td><td><p>Santa Helena</p></td><td><p>51.822,00</p></td></tr><tr><td><p>PR</p></td><td><p>412360</p></td><td><p>Santa Inês</p></td><td><p>10.413,81</p></td></tr><tr><td><p>PR</p></td><td><p>412370</p></td><td><p>Santa Isabel do Ivaí</p></td><td><p>17.716,00</p></td></tr><tr><td><p>PR</p></td><td><p>412380</p></td><td><p>Santa Izabel do Oeste</p></td><td><p>28.822,00</p></td></tr><tr><td><p>PR</p></td><td><p>412382</p></td><td><p>Santa Lúcia</p></td><td><p>10.520,30</p></td></tr><tr><td><p>PR</p></td><td><p>412385</p></td><td><p>Santa Maria do Oeste</p></td><td><p>21.432,00</p></td></tr><tr><td><p>PR</p></td><td><p>412390</p></td><td><p>Santa Mariana</p></td><td><p>24.614,00</p></td></tr><tr><td><p>PR</p></td><td><p>412395</p></td><td><p>Santa Mônica</p></td><td><p>11.079,45</p></td></tr><tr><td><p>PR</p></td><td><p>412400</p></td><td><p>Santana do Itararé</p></td><td><p>10.496,22</p></td></tr><tr><td><p>PR</p></td><td><p>412402</p></td><td><p>Santa Tereza do Oeste</p></td><td><p>20.942,00</p></td></tr><tr><td><p>PR</p></td><td><p>412405</p></td><td><p>Santa Terezinha de Itaipu</p></td><td><p>45.984,00</p></td></tr><tr><td><p>PR</p></td><td><p>412410</p></td><td><p>Santo Antônio da Platina</p></td><td><p>91.638,00</p></td></tr><tr><td><p>PR</p></td><td><p>412420</p></td><td><p>Santo Antônio do Caiuá</p></td><td><p>10.525,44</p></td></tr><tr><td><p>PR</p></td><td><p>412430</p></td><td><p>Santo Antônio do Paraíso</p></td><td><p>10.424,17</p></td></tr><tr><td><p>PR</p></td><td><p>412440</p></td><td><p>Santo Antônio do Sudoeste</p></td><td><p>40.316,00</p></td></tr><tr><td><p>PR</p></td><td><p>412450</p></td><td><p>Santo Inácio</p></td><td><p>11.012,00</p></td></tr><tr><td><p>PR</p></td><td><p>412460</p></td><td><p>São Carlos do Ivaí</p></td><td><p>13.678,00</p></td></tr><tr><td><p>PR</p></td><td><p>412470</p></td><td><p>São Jerônimo da Serra</p></td><td><p>23.038,00</p></td></tr><tr><td><p>PR</p></td><td><p>412480</p></td><td><p>São João</p></td><td><p>21.288,00</p></td></tr><tr><td><p>PR</p></td><td><p>412490</p></td><td><p>São João do Caiuá</p></td><td><p>12.050,00</p></td></tr><tr><td><p>PR</p></td><td><p>412500</p></td><td><p>São João do Ivaí</p></td><td><p>22.010,00</p></td></tr><tr><td><p>PR</p></td><td><p>412510</p></td><td><p>São João do Triunfo</p></td><td><p>29.854,00</p></td></tr><tr><td><p>PR</p></td><td><p>412520</p></td><td><p>São Jorge d'Oeste</p></td><td><p>18.582,00</p></td></tr><tr><td><p>PR</p></td><td><p>412530</p></td><td><p>São Jorge do Ivaí</p></td><td><p>11.352,00</p></td></tr><tr><td><p>PR</p></td><td><p>412535</p></td><td><p>São Jorge do Patrocínio</p></td><td><p>13.497,42</p></td></tr><tr><td><p>PR</p></td><td><p>412540</p></td><td><p>São José da Boa Vista</p></td><td><p>12.970,00</p></td></tr><tr><td><p>PR</p></td><td><p>412545</p></td><td><p>São José das Palmeiras</p></td><td><p>10.494,00</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>São José dos Pinhais</p></td><td><p>821.105,10</p></td></tr><tr><td><p>PR</p></td><td><p>412555</p></td><td><p>São Manoel do Paraná</p></td><td><p>10.682,32</p></td></tr><tr><td><p>PR</p></td><td><p>412560</p></td><td><p>São Mateus do Sul</p></td><td><p>90.796,00</p></td></tr><tr><td><p>PR</p></td><td><p>412570</p></td><td><p>São Miguel do Iguaçu</p></td><td><p>54.922,00</p></td></tr><tr><td><p>PR</p></td><td><p>412575</p></td><td><p>São Pedro do Iguaçu</p></td><td><p>12.572,00</p></td></tr><tr><td><p>PR</p></td><td><p>412580</p></td><td><p>São Pedro do Ivaí</p></td><td><p>21.856,00</p></td></tr><tr><td><p>PR</p></td><td><p>412590</p></td><td><p>São Pedro do Paraná</p></td><td><p>10.480,47</p></td></tr><tr><td><p>PR</p></td><td><p>412600</p></td><td><p>São Sebastião da Amoreira</p></td><td><p>17.970,00</p></td></tr><tr><td><p>PR</p></td><td><p>412610</p></td><td><p>São Tomé</p></td><td><p>11.430,00</p></td></tr><tr><td><p>PR</p></td><td><p>412620</p></td><td><p>Sapopema</p></td><td><p>13.810,00</p></td></tr><tr><td><p>PR</p></td><td><p>412625</p></td><td><p>Sarandi</p></td><td><p>308.362,00</p></td></tr><tr><td><p>PR</p></td><td><p>412627</p></td><td><p>Saudade do Iguaçu</p></td><td><p>10.950,48</p></td></tr><tr><td><p>PR</p></td><td><p>412630</p></td><td><p>Sengés</p></td><td><p>38.886,00</p></td></tr><tr><td><p>PR</p></td><td><p>412635</p></td><td><p>Serranópolis do Iguaçu</p></td><td><p>10.525,99</p></td></tr><tr><td><p>PR</p></td><td><p>412640</p></td><td><p>Sertaneja</p></td><td><p>11.266,00</p></td></tr><tr><td><p>PR</p></td><td><p>412650</p></td><td><p>Sertanópolis</p></td><td><p>32.970,00</p></td></tr><tr><td><p>PR</p></td><td><p>412660</p></td><td><p>Siqueira Campos</p></td><td><p>41.016,00</p></td></tr><tr><td><p>PR</p></td><td><p>412665</p></td><td><p>Sulina</p></td><td><p>17.366,58</p></td></tr><tr><td><p>PR</p></td><td><p>412667</p></td><td><p>Tamarana</p></td><td><p>28.286,00</p></td></tr><tr><td><p>PR</p></td><td><p>412670</p></td><td><p>Tamboara</p></td><td><p>10.988,88</p></td></tr><tr><td><p>PR</p></td><td><p>412680</p></td><td><p>Tapejara</p></td><td><p>31.924,00</p></td></tr><tr><td><p>PR</p></td><td><p>412690</p></td><td><p>Tapira</p></td><td><p>11.596,00</p></td></tr><tr><td><p>PR</p></td><td><p>412700</p></td><td><p>Teixeira Soares</p></td><td><p>23.668,00</p></td></tr><tr><td><p>PR</p></td><td><p>412710</p></td><td><p>Telêmaco Borba</p></td><td><p>154.552,00</p></td></tr><tr><td><p>PR</p></td><td><p>412720</p></td><td><p>Terra Boa</p></td><td><p>33.982,00</p></td></tr><tr><td><p>PR</p></td><td><p>412730</p></td><td><p>Terra Rica</p></td><td><p>33.156,00</p></td></tr><tr><td><p>PR</p></td><td><p>412740</p></td><td><p>Terra Roxa</p></td><td><p>35.254,00</p></td></tr><tr><td><p>PR</p></td><td><p>412750</p></td><td><p>Tibagi</p></td><td><p>41.124,00</p></td></tr><tr><td><p>PR</p></td><td><p>412760</p></td><td><p>Tijucas do Sul</p></td><td><p>43.649,16</p></td></tr><tr><td><p>PR</p></td><td><p>412770</p></td><td><p>Toledo</p></td><td><p>271.076,00</p></td></tr><tr><td><p>PR</p></td><td><p>412780</p></td><td><p>Tomazina</p></td><td><p>16.940,00</p></td></tr><tr><td><p>PR</p></td><td><p>412785</p></td><td><p>Três Barras do Paraná</p></td><td><p>24.512,00</p></td></tr><tr><td><p>PR</p></td><td><p>412788</p></td><td><p>Tunas do Paraná</p></td><td><p>28.417,32</p></td></tr><tr><td><p>PR</p></td><td><p>412790</p></td><td><p>Tuneiras do Oeste</p></td><td><p>17.666,00</p></td></tr><tr><td><p>PR</p></td><td><p>412795</p></td><td><p>Tupãssi</p></td><td><p>16.554,00</p></td></tr><tr><td><p>PR</p></td><td><p>412796</p></td><td><p>Turvo</p></td><td><p>27.280,00</p></td></tr><tr><td><p>PR</p></td><td><p>412800</p></td><td><p>Ubiratã</p></td><td><p>43.524,00</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>Umuarama</p></td><td><p>219.910,00</p></td></tr><tr><td><p>PR</p></td><td><p>412820</p></td><td><p>União da Vitória</p></td><td><p>234.054,00</p></td></tr><tr><td><p>PR</p></td><td><p>412830</p></td><td><p>Uniflor</p></td><td><p>10.803,31</p></td></tr><tr><td><p>PR</p></td><td><p>412840</p></td><td><p>Uraí</p></td><td><p>23.324,00</p></td></tr><tr><td><p>PR</p></td><td><p>412850</p></td><td><p>Wenceslau Braz</p></td><td><p>39.712,00</p></td></tr><tr><td><p>PR</p></td><td><p>412853</p></td><td><p>Ventania</p></td><td><p>22.814,00</p></td></tr><tr><td><p>PR</p></td><td><p>412855</p></td><td><p>Vera Cruz do Oeste</p></td><td><p>17.836,00</p></td></tr><tr><td><p>PR</p></td><td><p>412860</p></td><td><p>Verê</p></td><td><p>15.384,00</p></td></tr><tr><td><p>PR</p></td><td><p>412862</p></td><td><p>Alto Paraíso</p></td><td><p>10.389,33</p></td></tr><tr><td><p>PR</p></td><td><p>412863</p></td><td><p>Doutor Ulysses</p></td><td><p>21.212,76</p></td></tr><tr><td><p>PR</p></td><td><p>412865</p></td><td><p>Virmond</p></td><td><p>10.647,00</p></td></tr><tr><td><p>PR</p></td><td><p>412870</p></td><td><p>Vitorino</p></td><td><p>13.756,00</p></td></tr><tr><td><p>PR</p></td><td><p>412880</p></td><td><p>Xambrê</p></td><td><p>11.934,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL:</p></td><td><p>37.923.120,26</p></td></tr></table>
+| PR | 411995 | Pontal do Paraná | 50.786,00 |
+| --- | --- | --- | --- |
+| PR | 412000 | Porecatu | 27.508,00 |
+| PR | 412010 | Porto Amazonas | 10.878,75 |
+| PR | 412015 | Porto Barreiro | 10.438,09 |
+| PR | 412020 | Porto Rico | 10.600,66 |
+| PR | 412030 | Porto Vitória | 10.577,40 |
+| PR | 412033 | Prado Ferreira | 10.968,10 |
+| PR | 412035 | Pranchita | 10.954,00 |
+| PR | 412040 | Presidente Castelo Branco | 11.028,97 |
+| PR | 412050 | Primeiro de Maio | 22.572,00 |
+| PR | 412060 | Prudentópolis | 104.250,00 |
+| PR | 412065 | Quarto Centenário | 10.480,80 |
+| PR | 412070 | Quatiguá | 14.944,00 |
+| PR | 412080 | Quatro Barras | 74.521,79 |
+| PR | 412085 | Quatro Pontes | 10.803,08 |
+| PR | 412090 | Quedas do Iguaçu | 67.086,00 |
+| PR | 412100 | Querência do Norte | 32.032,00 |
+| PR | 412110 | Quinta do Sol | 10.430,61 |
+| PR | 412120 | Quitandinha | 62.193,56 |
+| PR | 412125 | Ramilândia | 10.910,10 |
+| PR | 412130 | Rancho Alegre | 17.952,39 |
+| PR | 412135 | Rancho Alegre d'Oeste | 10.472,00 |
+| PR | 412140 | Realeza | 34.222,00 |
+| PR | 412150 | Rebouças | 29.962,00 |
+| PR | 412160 | Renascença | 13.958,00 |
+| PR | 412170 | Reserva | 53.526,00 |
+| PR | 412175 | Reserva do Iguaçu | 21.640,71 |
+| PR | 412180 | Ribeirão Claro | 21.882,00 |
+| PR | 412190 | Ribeirão do Pinhal | 27.114,00 |
+| PR | 412200 | Rio Azul | 30.250,00 |
+| PR | 412210 | Rio Bom | 10.511,55 |
+| PR | 412215 | Rio Bonito do Iguaçu | 27.104,00 |
+| PR | 412217 | Rio Branco do Ivaí | 10.791,78 |
+| PR | 412220 | Rio Branco do Sul | 105.638,00 |
+| PR | 412230 | Rio Negro | 90.398,19 |
+| PR | 412240 | Rolândia | 129.452,00 |
+| PR | 412250 | Roncador | 21.558,00 |
+| PR | 412260 | Rondon | 25.581,27 |
+| PR | 412265 | Rosário do Ivaí | 10.462,00 |
+| PR | 412270 | Sabáudia | 13.404,00 |
+| PR | 412280 | Salgado Filho | 10.327,74 |
+| PR | 412290 | Salto do Itararé | 10.522,32 |
+| PR | 412300 | Salto do Lontra | 29.426,00 |
+| PR | 412310 | Santa Amélia | 10.412,67 |
+| PR | 412320 | Santa Cecília do Pavão | 10.454,80 |
+| PR | 412330 | Santa Cruz de Monte Castelo | 16.226,00 |
+| PR | 412340 | Santa Fé | 23.382,00 |
+| PR | 412350 | Santa Helena | 51.822,00 |
+| PR | 412360 | Santa Inês | 10.413,81 |
+| PR | 412370 | Santa Isabel do Ivaí | 17.716,00 |
+| PR | 412380 | Santa Izabel do Oeste | 28.822,00 |
+| PR | 412382 | Santa Lúcia | 10.520,30 |
+| PR | 412385 | Santa Maria do Oeste | 21.432,00 |
+| PR | 412390 | Santa Mariana | 24.614,00 |
+| PR | 412395 | Santa Mônica | 11.079,45 |
+| PR | 412400 | Santana do Itararé | 10.496,22 |
+| PR | 412402 | Santa Tereza do Oeste | 20.942,00 |
+| PR | 412405 | Santa Terezinha de Itaipu | 45.984,00 |
+| PR | 412410 | Santo Antônio da Platina | 91.638,00 |
+| PR | 412420 | Santo Antônio do Caiuá | 10.525,44 |
+| PR | 412430 | Santo Antônio do Paraíso | 10.424,17 |
+| PR | 412440 | Santo Antônio do Sudoeste | 40.316,00 |
+| PR | 412450 | Santo Inácio | 11.012,00 |
+| PR | 412460 | São Carlos do Ivaí | 13.678,00 |
+| PR | 412470 | São Jerônimo da Serra | 23.038,00 |
+| PR | 412480 | São João | 21.288,00 |
+| PR | 412490 | São João do Caiuá | 12.050,00 |
+| PR | 412500 | São João do Ivaí | 22.010,00 |
+| PR | 412510 | São João do Triunfo | 29.854,00 |
+| PR | 412520 | São Jorge d'Oeste | 18.582,00 |
+| PR | 412530 | São Jorge do Ivaí | 11.352,00 |
+| PR | 412535 | São Jorge do Patrocínio | 13.497,42 |
+| PR | 412540 | São José da Boa Vista | 12.970,00 |
+| PR | 412545 | São José das Palmeiras | 10.494,00 |
+| PR | 412550 | São José dos Pinhais | 821.105,10 |
+| PR | 412555 | São Manoel do Paraná | 10.682,32 |
+| PR | 412560 | São Mateus do Sul | 90.796,00 |
+| PR | 412570 | São Miguel do Iguaçu | 54.922,00 |
+| PR | 412575 | São Pedro do Iguaçu | 12.572,00 |
+| PR | 412580 | São Pedro do Ivaí | 21.856,00 |
+| PR | 412590 | São Pedro do Paraná | 10.480,47 |
+| PR | 412600 | São Sebastião da Amoreira | 17.970,00 |
+| PR | 412610 | São Tomé | 11.430,00 |
+| PR | 412620 | Sapopema | 13.810,00 |
+| PR | 412625 | Sarandi | 308.362,00 |
+| PR | 412627 | Saudade do Iguaçu | 10.950,48 |
+| PR | 412630 | Sengés | 38.886,00 |
+| PR | 412635 | Serranópolis do Iguaçu | 10.525,99 |
+| PR | 412640 | Sertaneja | 11.266,00 |
+| PR | 412650 | Sertanópolis | 32.970,00 |
+| PR | 412660 | Siqueira Campos | 41.016,00 |
+| PR | 412665 | Sulina | 17.366,58 |
+| PR | 412667 | Tamarana | 28.286,00 |
+| PR | 412670 | Tamboara | 10.988,88 |
+| PR | 412680 | Tapejara | 31.924,00 |
+| PR | 412690 | Tapira | 11.596,00 |
+| PR | 412700 | Teixeira Soares | 23.668,00 |
+| PR | 412710 | Telêmaco Borba | 154.552,00 |
+| PR | 412720 | Terra Boa | 33.982,00 |
+| PR | 412730 | Terra Rica | 33.156,00 |
+| PR | 412740 | Terra Roxa | 35.254,00 |
+| PR | 412750 | Tibagi | 41.124,00 |
+| PR | 412760 | Tijucas do Sul | 43.649,16 |
+| PR | 412770 | Toledo | 271.076,00 |
+| PR | 412780 | Tomazina | 16.940,00 |
+| PR | 412785 | Três Barras do Paraná | 24.512,00 |
+| PR | 412788 | Tunas do Paraná | 28.417,32 |
+| PR | 412790 | Tuneiras do Oeste | 17.666,00 |
+| PR | 412795 | Tupãssi | 16.554,00 |
+| PR | 412796 | Turvo | 27.280,00 |
+| PR | 412800 | Ubiratã | 43.524,00 |
+| PR | 412810 | Umuarama | 219.910,00 |
+| PR | 412820 | União da Vitória | 234.054,00 |
+| PR | 412830 | Uniflor | 10.803,31 |
+| PR | 412840 | Uraí | 23.324,00 |
+| PR | 412850 | Wenceslau Braz | 39.712,00 |
+| PR | 412853 | Ventania | 22.814,00 |
+| PR | 412855 | Vera Cruz do Oeste | 17.836,00 |
+| PR | 412860 | Verê | 15.384,00 |
+| PR | 412862 | Alto Paraíso | 10.389,33 |
+| PR | 412863 | Doutor Ulysses | 21.212,76 |
+| PR | 412865 | Virmond | 10.647,00 |
+| PR | 412870 | Vitorino | 13.756,00 |
+| PR | 412880 | Xambrê | 11.934,00 |
+|  |  | TOTAL: | 37.923.120,26 |

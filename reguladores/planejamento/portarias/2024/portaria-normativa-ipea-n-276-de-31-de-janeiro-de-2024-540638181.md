@@ -23,7 +23,11 @@ A PRESIDENTA DO INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA, no uso de suas
 
 **Art. 1º** Tornar público o resultado final da avaliação de desempenho institucional para efeito de cálculo da Gratificação de Desempenho de Atividades Específicas do IPEA - GDAIPEA, instituída pela Lei n° 11.890, de 24 de dezembro de 2008, aos servidores beneficiários desta Gratificação, referente ao percentual de cumprimento das metas globais e intermediárias do ano de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS DE DESEMPENHO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE CUMPRIMENTO DAS METAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS GLOBAIS</p></td>      <td rowspan="1" colspan="1"><p>138,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS INTERMEDIÁRIAS</p></td>      <td rowspan="1" colspan="1"><p>174,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>145,36</p></td>     </tr>    </tbody>   </table>
+| METAS DE DESEMPENHO INSTITUCIONAL | PERCENTUAL DE CUMPRIMENTO DAS METAS |
+| --- | --- |
+| METAS GLOBAIS | 138,14 |
+| METAS INTERMEDIÁRIAS | 174,24 |
+| RESULTADO FINAL DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL | 145,36 |
 
 Parágrafo Único. O resultado final da avaliação gerará efeitos financeiros a partir de fevereiro de 2024.
 

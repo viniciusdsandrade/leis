@@ -35,4 +35,13 @@ CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2020
 
 PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="2"><p>DESEMBOLSO ACUMULADO DOS MESES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>42.548.230</p></td>      <td rowspan="1" colspan="1"><p>30.350.095</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>51.548.230</p></td>      <td rowspan="1" colspan="1"><p>33.390.469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>53.674.991</p></td>      <td rowspan="1" colspan="1"><p>36.430.844</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação e recomposição de limitação de empenho e/ou créditos adicionais.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td>R$1,00</td></tr>
+<tr><td>MÊS</td><td colspan="2">DESEMBOLSO ACUMULADO DOS MESES</td></tr>
+<tr><td></td><td>PESSOAL E ENCARGOS SOCIAIS</td><td>OUTRAS DESPESAS CORRENTES E CAPITAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>ATÉ OUTUBRO</td><td>42.548.230</td><td>30.350.095</td></tr>
+<tr><td>ATÉ NOVEMBRO</td><td>51.548.230</td><td>33.390.469</td></tr>
+<tr><td>ATÉ DEZEMBRO</td><td>53.674.991</td><td>36.430.844</td></tr>
+<tr><td colspan="3">Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação e recomposição de limitação de empenho e/ou créditos adicionais.</td></tr>
+</table>

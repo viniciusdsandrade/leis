@@ -33,7 +33,9 @@ Considerando a Nota Técnica nº 48/2024-CGSNT/DAET/SAES/MS, constante no NUP/SE
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 11 da Portaria SAES/MS nº 1.668, de 14 de maio de 2024, publicada no Diário Oficial da União nº 96, de 20 de maio de 2024, seção 1, páginas 121 a 124, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Antonio Arruda Pecora, cirurgia do aparelho digestivo, CRM 93933-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 39
+
+I - responsável técnico: Rafael Antonio Arruda Pecora, cirurgia do aparelho digestivo, CRM 93933-SP.
 
 **Parágrafo único.** Alcides Augusto Salzedas Netto, cirurgião pediátrico, CRM 82653-SP, será excluído da referida equipe de transplante.
 

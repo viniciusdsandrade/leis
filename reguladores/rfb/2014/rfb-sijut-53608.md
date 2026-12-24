@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53608/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53608/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53608"
-sha256_texto: "f37545f004ac1bc1e19834010fd1c351e449857443b082bfc6cfbb2ec4f53d55"
+sha256_texto: "46d17b9ec523a8fef52809c7fdcd4b00bb18ef2825d08824bd981e88f57f81c6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 30, de 25 de junho de 2014
@@ -35,4 +35,9 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.362.059/0002-85</p>  		</td>  		<td>  			<p>CACHACA  			FRAZAO OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.362.059/0002-85</p>  		</td>  		<td>  			<p>CACHACA  			FRAZAO PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>O  			ANDANTE PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>O  			ANDANTE AMBURANA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 09.362.059/0002-85 | CACHACA FRAZAO OURO | De 376ml até 670ml | 2208.40.00 | N |
+| 09.362.059/0002-85 | CACHACA FRAZAO PRATA | De 376ml até 670ml | 2208.40.00 | N |
+| 13.085.837/0001-22 | O ANDANTE PRATA | De 671ml até 1000ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | O ANDANTE AMBURANA | De 671ml até 1000ml | 2208.40.00 | M |

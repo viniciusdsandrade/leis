@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 VI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 129, de 24 de dezembro de 2020, publicada no D.O.U. de 29 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0303.53.00</p></td>      <td rowspan="1" colspan="1"><p>-- Sardinhas (Sardina pilchardus, Sardinops spp., Sardinella spp.) (Sardinha (Sardina pilchardus) e sardinelas (Sardinops spp., Sardinella spp.)*), anchoveta (espadilha*) (Sprattus sprattus)</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>60.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/01/2021 a 30/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/07/2021 a 31/12/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 0303.53.00 | -- Sardinhas (Sardina pilchardus, Sardinops spp., Sardinella spp.) (Sardinha (Sardina pilchardus) e sardinelas (Sardinops spp., Sardinella spp.)\*), anchoveta (espadilha\*) (Sprattus sprattus) | 0% | 60.000 toneladas | 01/01/2021 a 30/06/2021 |
+|  |  |  | 60.000 toneladas | 01/07/2021 a 31/12/2021 |
 
 a) uma parcela de 57.000 toneladas, correspondente a 95% (noventa e cinco por cento) da cota global de cada período de concessão, será distribuída de acordo com a proporção, em quilogramas, das importações do produto realizadas pelas empresas interessadas, em relação à quantidade total importada pelo Brasil, desse produto, no período de dezembro de 2019 a novembro de 2020, e contemplará as empresas que tenham importado, no período pesquisado, quantidade igual ou superior a 2,0% (dois por cento) do total;
 
@@ -43,19 +46,28 @@ b) a quantidade remanescente de 3.000 toneladas, correspondente a 5% (cinco por 
 
 LI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 129, de 24 de dezembro de 2020, publicada no D.O.U. de 29 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7601.10.00</p></td>      <td rowspan="1" colspan="1"><p>- Alumínio não ligado</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>262.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/01/2021 a 31/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7601.10.00 | - Alumínio não ligado | 0% | 262.000 toneladas | 01/01/2021 a 31/12/2021 |
+|  | Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar |  |  |  |
 
 .....................................................................................
 
 CXXIV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 129, de 24 de dezembro de 2020, publicada no D.O.U. de 29 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4805.92.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>31.985 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/01/2021 a 31/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 4805.92.90 | Outros | 2% | 31.985 toneladas | 01/01/2021 a 31/12/2021 |
+|  | Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo |  |  |  |
 
 .....................................................................................
 
 CXXIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 129, de 24 de dezembro de 2020, publicada no D.O.U. de 29 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3206.11.10</p></td>      <td rowspan="1" colspan="1"><p>Pigmentos tipo rutilo</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>9.672 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/01/2021 a 31/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3206.11.10 | Pigmentos tipo rutilo | 0% | 9.672 toneladas | 01/01/2021 a 31/12/2021 |
+|  | Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1. |  |  |  |
 
 .....................................................................................
 

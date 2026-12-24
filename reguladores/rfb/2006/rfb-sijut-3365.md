@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3365/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3365/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3365"
-sha256_texto: "a89f394a72eb9a70431e09bb6a6886ba0d37c50641ab1e0d70cc7fa8ed1dfd8c"
+sha256_texto: "7d64b0c1a457c2fe6c7c7d5d1382dd1edb7bd3e91f3a028cab2e6de62907f2a0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 5, de 26 de janeiro de 2006
@@ -33,4 +33,6 @@ PAULO RICARDO DE SOUZA CARDOSO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA I DJARUM BALI 01/10/2005
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL </p>     </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>VIGÊNCIA </p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>DJARUM BALI </p>    </td>    <td>     <p>01/10/2005 </p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| I | DJARUM BALI | 01/10/2005 |

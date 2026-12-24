@@ -27,7 +27,15 @@ O SUPERINTENDENTE DO INMETRO/SURGO, no uso das atribuições legais que lhe conf
 
 **Art. 4°** Os agendamentos poderão ser realizados até o dia 25 de cada mês conforme cronograma apresentado, 40 táxis por dia.
 
-<table><tr></tr><tr><td><p>Autorizações</p></td><td><p>Período</p></td></tr><tr><td><p>000001 a 000500</p></td><td><p>01/03/2019 a 25/03/2019</p></td></tr><tr><td><p>000501 a 001000</p></td><td><p>01/04/2019 a 25/04/2019</p></td></tr><tr><td><p>001001 a 001500</p></td><td><p>01/05/2019 a 25/05/2019</p></td></tr><tr><td><p>001501 a 002000</p></td><td><p>01/06/2019 a 25/06/2019</p></td></tr><tr><td><p>002001 a 002500</p></td><td><p>01/07/2019 a 25/07/2019</p></td></tr><tr><td><p>002501 a 003000</p></td><td><p>01/08/2019 a 25/08/2019</p></td></tr><tr><td><p>003001 a 003400</p></td><td><p>01/09/2019 a 25/09/2019</p></td></tr></table>
+| Autorizações | Período |
+| --- | --- |
+| 000001 a 000500 | 01/03/2019 a 25/03/2019 |
+| 000501 a 001000 | 01/04/2019 a 25/04/2019 |
+| 001001 a 001500 | 01/05/2019 a 25/05/2019 |
+| 001501 a 002000 | 01/06/2019 a 25/06/2019 |
+| 002001 a 002500 | 01/07/2019 a 25/07/2019 |
+| 002501 a 003000 | 01/08/2019 a 25/08/2019 |
+| 003001 a 003400 | 01/09/2019 a 25/09/2019 |
 
 **Art. 5º** - Para verificação, os taxímetros deverão estar fixados na parte central do painel do veículo, ficando vedada a fixação no vidro, bem como em outros locais que dificultem a sua identificação, esta determinação visa proporcionar uma perfeita visualização pelo usuário dos valores a serem pagos, como também facilitar a identificação das marcas de verificação e lacres inseridos pelo INMETRO.
 

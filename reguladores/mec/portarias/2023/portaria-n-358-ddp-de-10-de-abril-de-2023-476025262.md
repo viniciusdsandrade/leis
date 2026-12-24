@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOICE ELOI GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉIA DA SILVA DALTOÉ</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>NATHALIA MULLER CAMOZZATO</p></td>      <td rowspan="1" colspan="1"><p>8,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO JORGE FERREIRA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>GIOVANE FERNANDES OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,84</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | JOICE ELOI GUIMARÃES | 9,33 |
+| 2º | ANDRÉIA DA SILVA DALTOÉ | 8,47 |
+| 3º | NATHALIA MULLER CAMOZZATO | 8,31 |
+| 4º | THIAGO JORGE FERREIRA SANTOS | 8,00 |
+| 5º | GIOVANE FERNANDES OLIVEIRA | 7,84 |
 
 Lista de Pessoas com Deficiência:
 

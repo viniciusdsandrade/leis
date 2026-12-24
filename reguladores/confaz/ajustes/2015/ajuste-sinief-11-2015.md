@@ -27,6 +27,10 @@ A J U S T E
 
 **Cláusula primeira** Ficam acrescentadas as alíneas “n”, “o”, “p” e “q” ao inciso I do § 1º do art. 88-A do Convênio SINIEF 06/89, de 21 de fevereiro de 1989, com as seguintes redações:
 
-<table><tbody><tr><td> <p>“n)</p> </td> <td> <p>ICMS Consumidor Final não contribuinte outra UF por Operação</p> </td> <td> <p>Código 10010-2;</p> </td> </tr><tr><td> <p>o)</p> </td> <td> <p>ICMS Consumidor Final não contribuinte outra UF por Apuração</p> </td> <td> <p>Código 10011-0;</p> </td> </tr><tr><td> <p>p)</p> </td> <td> <p>ICMS Fundo Estadual de Combate à Pobreza por Operação</p> </td> <td> <p>Código 10012-9;</p> </td> </tr><tr><td> <p>q)</p> </td> <td> <p>ICMS Fundo Estadual de Combate à Pobreza por Apuração</p> </td> <td> <p>Código 10013-7.”</p> </td> </tr></tbody></table>
+| “n) | ICMS Consumidor Final não contribuinte outra UF por Operação | Código 10010-2; |
+| --- | --- | --- |
+| o) | ICMS Consumidor Final não contribuinte outra UF por Apuração | Código 10011-0; |
+| p) | ICMS Fundo Estadual de Combate à Pobreza por Operação | Código 10012-9; |
+| q) | ICMS Fundo Estadual de Combate à Pobreza por Apuração | Código 10013-7.” |
 
 **Cláusula segunda** Este ajuste entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2016.

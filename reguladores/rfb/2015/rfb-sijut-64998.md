@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64998"
-sha256_texto: "0e48017f2958d7a8b8953d1e9b3c8b0c683aa8d1405335a23f3cc0065d9b8340"
+sha256_texto: "25ed92481557b772106a8d3743b491a7480d47456545e76b52a20bcaf8d40c2a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 3, de 2 de junho de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Ficam inscritas no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, as seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JANETE  			MARIA DE ALMEIDA DOS SANTOS</p>  		</td>  		<td>  			<p>019.189.919-44</p>  		</td>  		<td>  			<p>10921.720330/2015-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VALDINEIS  			FERREIRA DOS SANTOS</p>  		</td>  		<td>  			<p>017.247.129-00</p>  		</td>  		<td>  			<p>10921.720331/2015-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINICIUS  			LEITE DA SILVA</p>  		</td>  		<td>  			<p>151.588.417-13</p>  		</td>  		<td>  			<p>10921.720332/2015-61</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JANETE MARIA DE ALMEIDA DOS SANTOS | 019.189.919-44 | 10921.720330/2015-71 |
+| VALDINEIS FERREIRA DOS SANTOS | 017.247.129-00 | 10921.720331/2015-16 |
+| VINICIUS LEITE DA SILVA | 151.588.417-13 | 10921.720332/2015-61 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

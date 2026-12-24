@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47558/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47558/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47558"
-sha256_texto: "a925d205c07ad4229e36e76a0de42de4cc37cc610abbc92ea19df7f462a633c1"
+sha256_texto: "d997d1bd859a475feac7842ecbb63938fb91d656f6ea6a642dc87c6daa86ed24"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 287, de 5 de novembro de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por se encontrar cancelada/ extinta na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>FILTRORAMA COMÉRCIO DE    FILTROS LTDA</p>    </td>    <td>    <p>01.177.480/0001-23 </p>    </td>    <td>    <p>10950.726439/2013-11 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FILTRORAMA COMÉRCIO DE FILTROS LTDA | 01.177.480/0001-23 | 10950.726439/2013-11 |
 
 ARTHUR CEZAR ROCHA CAZELLA

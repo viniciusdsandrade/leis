@@ -21,7 +21,9 @@ A SECRETÁRIA DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE-Substituta, no us
 
 **Art. 1º** Ficam restabelecidos os efeitos e a validade do registro único para exercício da medicina concedido ao profissional RAMON ROSENDO RODRIGUEZ, para fins de atuação no Projeto Mais Médicos para o Brasil, por meio da Portaria nº 89/SGTES/MS, de 17 de abril de 2014, publicada no D.O.U nº 75, de 17 de abril de 2014, Seção 1, p. 51:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>RAMON ROSENDO RODRIGUEZ</p></td><td><p>V993630V</p></td><td><p>2300576</p></td><td><p>25000.047175/2014-15</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| RAMON ROSENDO RODRIGUEZ | V993630V | 2300576 | 25000.047175/2014-15 |
 
 **Art. 2º** Ficam revogadas as Portarias nº 208 e 210/SGTES/MS, publicadas no D.O.U nº 131, de 10 de julho de 2018, Seção 1, p. 82 e no DOU nº 132, de 11 de julho de 2018, seção 1, pág. 97, respectivamente.
 

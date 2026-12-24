@@ -27,7 +27,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 "
 
-<table><tr></tr><tr><td><p>Unidade Federada: MINAS GERAIS</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>MG</p></td><td><p>33.000.167/0093-20</p></td><td><p>067.055618.00-37</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: MINAS GERAIS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | MG | 33.000.167/0093-20 | 067.055618.00-37 | PETROLEO BRASILEIRO S/A - PETROBRAS |
 
 ".
 

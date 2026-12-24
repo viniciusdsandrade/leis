@@ -43,7 +43,15 @@ BANCO DE PELE: 24.19
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 13 11 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Irmandade da Santa Casa de Misericórdia de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 92.815.000/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2237253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Professor Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 13 11 RS 02
+
+II - Denominação: Irmandade da Santa Casa de Misericórdia de Porto Alegre
+
+III - CNPJ: 92.815.000/0001-68
+
+IV - CNES: 2237253
+
+V - Endereço: Rua Professor Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.
 
 **Art. 2º** A renovação de autorização concedida por meio desta portaria terá validade de quatro anos.
 

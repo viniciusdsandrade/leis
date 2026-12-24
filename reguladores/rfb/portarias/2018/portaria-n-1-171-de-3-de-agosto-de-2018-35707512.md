@@ -221,12 +221,551 @@ JORGE ANTONIO DEHER RACHID
 
 (Anexo IV da Portaria MF nº 430, de 9 de outubro de 2017)
 
-<table><tr></tr><tr><td><p>Unidades</p></td><td><p>Subordinação</p></td><td><p>Lotação</p></td><td><p>Localidade</p></td><td><p>UF</p></td></tr><tr><td><p>Escritório de Corregedoria da 1ª Região Fiscal (Escor01)</p></td><td><p>Coger</p></td><td><p>Escor01</p></td><td><p>Brasília</p></td><td><p>DF</p></td></tr><tr><td><p>Escritório de Corregedoria da 2ª Região Fiscal (Escor02)</p></td><td><p>Coger</p></td><td><p>Escor02</p></td><td><p>Belém</p></td><td><p>PA</p></td></tr><tr><td><p>Escritório de Corregedoria da 3ª Região Fiscal (Escor03)</p></td><td><p>Coger</p></td><td><p>Escor03</p></td><td><p>Fortaleza</p></td><td><p>CE</p></td></tr><tr><td><p>Escritório de Corregedoria da 4ª Região Fiscal (Escor04)</p></td><td><p>Coger</p></td><td><p>Escor04</p></td><td><p>Recife</p></td><td><p>PE</p></td></tr><tr><td><p>Escritório de Corregedoria da 5ª Região Fiscal (Escor05)</p></td><td><p>Coger</p></td><td><p>Escor05</p></td><td><p>Salvador</p></td><td><p>BA</p></td></tr><tr><td><p>Escritório de Corregedoria da 6ª Região Fiscal (Escor06)</p></td><td><p>Coger</p></td><td><p>Escor06</p></td><td><p>Belo Horizonte</p></td><td><p>MG</p></td></tr><tr><td><p>Escritório de Corregedoria da 7ª Região Fiscal (Escor07)</p></td><td><p>Coger</p></td><td><p>Escor07</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Escritório de Corregedoria da 8ª Região Fiscal (Escor08)</p></td><td><p>Coger</p></td><td><p>Escor08</p></td><td><p>São Paulo</p></td><td><p>SP</p></td></tr><tr><td><p>Escritório de Corregedoria da 9ª Região Fiscal (Escor09)</p></td><td><p>Coger</p></td><td><p>Escor09</p></td><td><p>Curitiba</p></td><td><p>PR</p></td></tr><tr><td><p>Escritório de Corregedoria da 10ª Região Fiscal (Escor10)</p></td><td><p>Coger</p></td><td><p>Escor10</p></td><td><p>Porto Alegre</p></td><td><p>RS</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 1ª Região Fiscal (Espei01)</p></td><td><p>Coope/Copei</p></td><td><p>Espei01</p></td><td><p>Brasília</p></td><td><p>DF</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 2ª Região Fiscal (Espei02)</p></td><td><p>Coope/Copei</p></td><td><p>Espei02</p></td><td><p>Belém</p></td><td><p>PA</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 3ª Região Fiscal (Espei03)</p></td><td><p>Coope/Copei</p></td><td><p>Espei03</p></td><td><p>Fortaleza</p></td><td><p>CE</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 4ª Região Fiscal (Espei04)</p></td><td><p>Coope/Copei</p></td><td><p>Espei04</p></td><td><p>Recife</p></td><td><p>PE</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 5ª Região Fiscal (Espei05)</p></td><td><p>Coope/Copei</p></td><td><p>Espei05</p></td><td><p>Salvador</p></td><td><p>BA</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 6ª Região Fiscal (Espei06)</p></td><td><p>Coope/Copei</p></td><td><p>Espei06</p></td><td><p>Belo Horizonte</p></td><td><p>MG</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 7ª Região Fiscal (Espei07)</p></td><td><p>Coope/Copei</p></td><td><p>Espei07</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 8ª Região Fiscal (Espei08)</p></td><td><p>Coope/Copei</p></td><td><p>Espei08</p></td><td><p>São Paulo</p></td><td><p>SP</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 9ª Região Fiscal (Espei09)</p></td><td><p>Coope/Copei</p></td><td><p>Espei09</p></td><td><p>Curitiba</p></td><td><p>PR</p></td></tr><tr><td><p>Escritório de Pesquisa e Investigação da 10ª Região Fiscal (Espei10)</p></td><td><p>Coope/Copei</p></td><td><p>Espei10</p></td><td><p>Porto Alegre</p></td><td><p>RS</p></td></tr><tr><td><p>Núcleo de Pesquisa e Investigação em Campo Grande (Nupei/CGE)</p></td><td><p>Coope/Copei</p></td><td><p>Nupei/CGE</p></td><td><p>Campo Grande</p></td><td><p>MS</p></td></tr><tr><td><p>Núcleo de Pesquisa e Investigação em Foz do Iguaçu (Nupei/FOZ)</p></td><td><p>Coope/Copei</p></td><td><p>Nupei/FOZ</p></td><td><p>Foz do Iguaçu</p></td><td><p>PR</p></td></tr><tr><td><p>Núcleo de Pesquisa e Investigação em Manaus (Nupei/MNS)</p></td><td><p>Coope/Copei</p></td><td><p>Nupei/MNS</p></td><td><p>Manaus</p></td><td><p>AM</p></td></tr><tr><td><p>Núcleo de Pesquisa e Investigação em Santos (Nupei/STS</p></td><td><p>Coope/Copei</p></td><td><p>Nupei/STS</p></td><td><p>Santos</p></td><td><p>SP</p></td></tr><tr><td><p>Núcleo de Pesquisa e Investigação em Vitória (Nupei/VIT)</p></td><td><p>Coope/Copei</p></td><td><p>Nupei/VIT</p></td><td><p>Vitória</p></td><td><p>ES</p></td></tr><tr><td><p>Seção Especial de Pesquisa e Investigação (Sapei)</p></td><td><p>Espei04/Coope/ Copei</p></td><td><p>Espei04</p></td><td><p>Natal</p></td><td><p>RN</p></td></tr><tr><td><p>Laboratório de Tecnologia Contra a Lavagem de Dinheiro (LabLD)</p></td><td><p>Coast/Copei</p></td><td><p>LabLD</p></td><td><p>São Paulo</p></td><td><p>SP</p></td></tr><tr><td><p>Centro Nacional de Operações Aéreas (Ceoar)</p></td><td><p>Corep</p></td><td><p>Ceoar</p></td><td><p>Curitiba</p></td><td><p>PR</p></td></tr><tr><td><p>Centro Nacional de Cães de Faro (CNK9)</p></td><td><p>Corep</p></td><td><p>CNK9</p></td><td><p>Vitória</p></td><td><p>ES</p></td></tr><tr><td><p>Seção de Estatísticas e Tabelas de Comércio Exterior (Sarex)</p></td><td><p>Cotad</p></td><td><p>Sarex</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Centro Nacional de Gestão de Riscos Aduaneiros (Cerad)</p></td><td><p>Copad/Coana</p></td><td><p>Cerad</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Gerência de Gestão de Riscos Aduaneiros 1 (Gard1)</p></td><td><p>Cerad/Copad/ Coana</p></td><td><p>Cerad</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Gerência de Gestão de Riscos Aduaneiros 2 (Gard2)</p></td><td><p>Cerad/Copad/ Coana</p></td><td><p>Cerad</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Gerência de Gestão de Riscos Aduaneiros 3 (Gard3)</p></td><td><p>Cerad/Copad/ Coana</p></td><td><p>Cerad</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 2ª Região Fiscal (Sarti02)</p></td><td><p>Cotec</p></td><td><p>Sarti02</p></td><td><p>Belém</p></td><td><p>PA</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 3ª Região Fiscal (Sarti03)</p></td><td><p>Cotec</p></td><td><p>Sarti03</p></td><td><p>Fortaleza</p></td><td><p>CE</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 4ª Região Fiscal (Sarti04)</p></td><td><p>Cotec</p></td><td><p>Sarti04</p></td><td><p>Recife</p></td><td><p>PE</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 5ª Região Fiscal (Sarti05)</p></td><td><p>Cotec</p></td><td><p>Sarti05</p></td><td><p>Salvador</p></td><td><p>BA</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 6ª Região Fiscal (Sarti06)</p></td><td><p>Cotec</p></td><td><p>Sarti06</p></td><td><p>Belo Horizonte</p></td><td><p>MG</p></td></tr><tr><td><p>Serviço Especial de Tecnologia da Informação da 7ª Região Fiscal (Serti07)</p></td><td><p>Cotec</p></td><td><p>Serti07</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 8ª Região Fiscal (Sarti08)</p></td><td><p>Cotec</p></td><td><p>Sarti08</p></td><td><p>São Paulo</p></td><td><p>SP</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 9ª Região Fiscal (Sarti09)</p></td><td><p>Cotec</p></td><td><p>Sarti09</p></td><td><p>Curitiba</p></td><td><p>PR</p></td></tr><tr><td><p>Seção Especial de Tecnologia da Informação da 10ª Região Fiscal (Sarti10)</p></td><td><p>Cotec</p></td><td><p>Sarti10</p></td><td><p>Porto Alegre</p></td><td><p>RS</p></td></tr><tr><td><p>Gerência de Auditoria Interna 1 (Gaud1)</p></td><td><p>Copea/Audit</p></td><td><p>Gaud1</p></td><td><p>Brasília</p></td><td><p>DF</p></td></tr><tr><td><p>Gerência de Auditoria Interna 2 (Gaud2)</p></td><td><p>Copea/Audit</p></td><td><p>Gaud2</p></td><td><p>Porto Alegre</p></td><td><p>RS</p></td></tr><tr><td><p>Gerência de Auditoria Interna 3 (Gaud3)</p></td><td><p>Copea/Audit</p></td><td><p>Gaud3</p></td><td><p>Belo Horizonte</p></td><td><p>MG</p></td></tr><tr><td><p>Gerência de Auditoria Interna 4 (Gaud4)</p></td><td><p>Copea/Audit</p></td><td><p>Gaud4</p></td><td><p>Recife</p></td><td><p>PE</p></td></tr><tr><td><p>Assessor Técnico (em número de um)</p></td><td><p>Gabin</p></td><td><p>Gabin</p></td><td><p>Salvador</p></td><td><p>BA</p></td></tr></table>
+| Unidades | Subordinação | Lotação | Localidade | UF |
+| --- | --- | --- | --- | --- |
+| Escritório de Corregedoria da 1ª Região Fiscal (Escor01) | Coger | Escor01 | Brasília | DF |
+| Escritório de Corregedoria da 2ª Região Fiscal (Escor02) | Coger | Escor02 | Belém | PA |
+| Escritório de Corregedoria da 3ª Região Fiscal (Escor03) | Coger | Escor03 | Fortaleza | CE |
+| Escritório de Corregedoria da 4ª Região Fiscal (Escor04) | Coger | Escor04 | Recife | PE |
+| Escritório de Corregedoria da 5ª Região Fiscal (Escor05) | Coger | Escor05 | Salvador | BA |
+| Escritório de Corregedoria da 6ª Região Fiscal (Escor06) | Coger | Escor06 | Belo Horizonte | MG |
+| Escritório de Corregedoria da 7ª Região Fiscal (Escor07) | Coger | Escor07 | Rio de Janeiro | RJ |
+| Escritório de Corregedoria da 8ª Região Fiscal (Escor08) | Coger | Escor08 | São Paulo | SP |
+| Escritório de Corregedoria da 9ª Região Fiscal (Escor09) | Coger | Escor09 | Curitiba | PR |
+| Escritório de Corregedoria da 10ª Região Fiscal (Escor10) | Coger | Escor10 | Porto Alegre | RS |
+| Escritório de Pesquisa e Investigação da 1ª Região Fiscal (Espei01) | Coope/Copei | Espei01 | Brasília | DF |
+| Escritório de Pesquisa e Investigação da 2ª Região Fiscal (Espei02) | Coope/Copei | Espei02 | Belém | PA |
+| Escritório de Pesquisa e Investigação da 3ª Região Fiscal (Espei03) | Coope/Copei | Espei03 | Fortaleza | CE |
+| Escritório de Pesquisa e Investigação da 4ª Região Fiscal (Espei04) | Coope/Copei | Espei04 | Recife | PE |
+| Escritório de Pesquisa e Investigação da 5ª Região Fiscal (Espei05) | Coope/Copei | Espei05 | Salvador | BA |
+| Escritório de Pesquisa e Investigação da 6ª Região Fiscal (Espei06) | Coope/Copei | Espei06 | Belo Horizonte | MG |
+| Escritório de Pesquisa e Investigação da 7ª Região Fiscal (Espei07) | Coope/Copei | Espei07 | Rio de Janeiro | RJ |
+| Escritório de Pesquisa e Investigação da 8ª Região Fiscal (Espei08) | Coope/Copei | Espei08 | São Paulo | SP |
+| Escritório de Pesquisa e Investigação da 9ª Região Fiscal (Espei09) | Coope/Copei | Espei09 | Curitiba | PR |
+| Escritório de Pesquisa e Investigação da 10ª Região Fiscal (Espei10) | Coope/Copei | Espei10 | Porto Alegre | RS |
+| Núcleo de Pesquisa e Investigação em Campo Grande (Nupei/CGE) | Coope/Copei | Nupei/CGE | Campo Grande | MS |
+| Núcleo de Pesquisa e Investigação em Foz do Iguaçu (Nupei/FOZ) | Coope/Copei | Nupei/FOZ | Foz do Iguaçu | PR |
+| Núcleo de Pesquisa e Investigação em Manaus (Nupei/MNS) | Coope/Copei | Nupei/MNS | Manaus | AM |
+| Núcleo de Pesquisa e Investigação em Santos (Nupei/STS | Coope/Copei | Nupei/STS | Santos | SP |
+| Núcleo de Pesquisa e Investigação em Vitória (Nupei/VIT) | Coope/Copei | Nupei/VIT | Vitória | ES |
+| Seção Especial de Pesquisa e Investigação (Sapei) | Espei04/Coope/ Copei | Espei04 | Natal | RN |
+| Laboratório de Tecnologia Contra a Lavagem de Dinheiro (LabLD) | Coast/Copei | LabLD | São Paulo | SP |
+| Centro Nacional de Operações Aéreas (Ceoar) | Corep | Ceoar | Curitiba | PR |
+| Centro Nacional de Cães de Faro (CNK9) | Corep | CNK9 | Vitória | ES |
+| Seção de Estatísticas e Tabelas de Comércio Exterior (Sarex) | Cotad | Sarex | Rio de Janeiro | RJ |
+| Centro Nacional de Gestão de Riscos Aduaneiros (Cerad) | Copad/Coana | Cerad | Rio de Janeiro | RJ |
+| Gerência de Gestão de Riscos Aduaneiros 1 (Gard1) | Cerad/Copad/ Coana | Cerad | Rio de Janeiro | RJ |
+| Gerência de Gestão de Riscos Aduaneiros 2 (Gard2) | Cerad/Copad/ Coana | Cerad | Rio de Janeiro | RJ |
+| Gerência de Gestão de Riscos Aduaneiros 3 (Gard3) | Cerad/Copad/ Coana | Cerad | Rio de Janeiro | RJ |
+| Seção Especial de Tecnologia da Informação da 2ª Região Fiscal (Sarti02) | Cotec | Sarti02 | Belém | PA |
+| Seção Especial de Tecnologia da Informação da 3ª Região Fiscal (Sarti03) | Cotec | Sarti03 | Fortaleza | CE |
+| Seção Especial de Tecnologia da Informação da 4ª Região Fiscal (Sarti04) | Cotec | Sarti04 | Recife | PE |
+| Seção Especial de Tecnologia da Informação da 5ª Região Fiscal (Sarti05) | Cotec | Sarti05 | Salvador | BA |
+| Seção Especial de Tecnologia da Informação da 6ª Região Fiscal (Sarti06) | Cotec | Sarti06 | Belo Horizonte | MG |
+| Serviço Especial de Tecnologia da Informação da 7ª Região Fiscal (Serti07) | Cotec | Serti07 | Rio de Janeiro | RJ |
+| Seção Especial de Tecnologia da Informação da 8ª Região Fiscal (Sarti08) | Cotec | Sarti08 | São Paulo | SP |
+| Seção Especial de Tecnologia da Informação da 9ª Região Fiscal (Sarti09) | Cotec | Sarti09 | Curitiba | PR |
+| Seção Especial de Tecnologia da Informação da 10ª Região Fiscal (Sarti10) | Cotec | Sarti10 | Porto Alegre | RS |
+| Gerência de Auditoria Interna 1 (Gaud1) | Copea/Audit | Gaud1 | Brasília | DF |
+| Gerência de Auditoria Interna 2 (Gaud2) | Copea/Audit | Gaud2 | Porto Alegre | RS |
+| Gerência de Auditoria Interna 3 (Gaud3) | Copea/Audit | Gaud3 | Belo Horizonte | MG |
+| Gerência de Auditoria Interna 4 (Gaud4) | Copea/Audit | Gaud4 | Recife | PE |
+| Assessor Técnico (em número de um) | Gabin | Gabin | Salvador | BA |
 
 ## ANEXO II — Estrutura das Superintendências da Receita Federal Do Brasil
 
 (Anexo XIV da Portaria MF nº 430, de 9 de outubro de 2017)
 
-<table><tr></tr><tr><td><p>Subunidades das Superintendências</p></td><td><p>Sigla</p></td><td><p>Cargo/Função</p></td><td><p>Qtd.</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>4</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>3</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 2ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente Técnico</p></td><td></td><td><p>DAS 102.1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>6</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Manaus-AM)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Macapá-AP)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 3ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>4</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Fortaleza-CE)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Teresina-PI)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr></table>
+| Subunidades das Superintendências | Sigla | Cargo/Função | Qtd. |
+| --- | --- | --- | --- |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente |  | FG-1 | 2 |
+| Assistente |  | FG-2 | 2 |
+| Assistente |  | FG-3 | 4 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 2 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal | Eqpac | FG-1 | 3 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 2 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 2ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente Técnico |  | DAS 102.1 | 1 |
+| Assistente |  | FG-2 | 1 |
+| Assistente |  | FG-3 | 6 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 1 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Manaus-AM) | Eqpac | FG-1 | 2 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Macapá-AP) | Eqpac | FG-1 | 1 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 1 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 3ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente |  | FG-2 | 1 |
+| Assistente |  | FG-3 | 4 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-3 | 2 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-3 | 1 |
+| Equipe de Cadastro | ECD | FG-3 | 1 |
+| Equipe de Tributação | ETR | FG-3 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Fortaleza-CE) | Eqpac | FG-1 | 2 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Teresina-PI) | Eqpac | FG-1 | 1 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 1 |
 
-<table><tr></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 4ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>4</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>3</p></td></tr><tr><td><p>Equipe de Informação Fiscal</p></td><td><p>EIF</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 5ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente Técnico</p></td><td></td><td><p>DAS 102.1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>6</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Salvador-BA)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Lauro de Freitas-BA)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-2</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 6ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente Técnico</p></td><td></td><td><p>DAS 102.1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>3</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente Técnico</p></td><td></td><td><p>DAS 102.1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>4</p></td></tr><tr><td><p>Divisão de Planejamento, Avaliação e Controle</p></td><td><p>Dipav</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Monitoramento dos Maiores Contribuintes</p></td><td><p>Dimac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>3</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>3</p></td></tr><tr><td><p>Assistente Técnico</p></td><td></td><td><p>DAS 102.1</p></td><td><p>3</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>Divisão de Planejamento, Avaliação e Controle</p></td><td><p>Dipav</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Projetos</p></td><td><p>Sproj</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Monitoramento dos Maiores Contribuintes</p></td><td><p>Dimac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FCPE 101.1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>3</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Fiscalização</p></td><td><p>EFI</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Fiscalização</p></td><td><p>EFI</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de São Paulo-SP)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Campinas-SP)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Jundiaí-SP)</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>4</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 9ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente Técnico</p></td><td></td><td><p>DAS 102.1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>7</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>3</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 10ª REGIÃO FISCAL</p></td></tr><tr><td><p>Superintendente</p></td><td></td><td><p>DAS 101.4</p></td><td><p>1</p></td></tr><tr><td><p>Superintendente-Adjunto</p></td><td></td><td><p>DAS 101.3</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-2</p></td><td><p>2</p></td></tr><tr><td><p>Assistente</p></td><td></td><td><p>FG-3</p></td><td><p>3</p></td></tr><tr><td><p>Seção de Planejamento, Avaliação e Controle</p></td><td><p>Sapav</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Comunicação Institucional</p></td><td><p>Sacin</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Arrecadação e Cobrança</p></td><td><p>Dirac</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Interação com o Cidadão</p></td><td><p>Divic</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tributação</p></td><td><p>Disit</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Monitoramento dos Maiores Contribuintes</p></td><td><p>Semac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Fiscalização</p></td><td><p>Difis</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Fiscalização dos Maiores Contribuintes</p></td><td><p>Sefim</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Sepac</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Administração Aduaneira</p></td><td><p>Diana</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Direp</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho</p></td><td><p>Saope</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Programação e Logística</p></td><td><p>Dipol</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Programação e Logística</p></td><td><p>Sepol</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Licitações</p></td><td><p>Salic</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Contratos</p></td><td><p>Sacon</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Obras e Serviços de Engenharia</p></td><td><p>Saeng</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Orçamento e Finanças</p></td><td><p>Saofi</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Contabilidade</p></td><td><p>Nutab</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Mercadorias Apreendidas</p></td><td><p>Semap</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Patrimônio</p></td><td><p>Nupat</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Tecnologia e Segurança da Informação</p></td><td><p>Ditec</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Tecnologia e Segurança da Informação</p></td><td><p>Setec</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão de Serviços</p></td><td><p>Sages</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional do Ambiente Informatizado</p></td><td><p>Sainf</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Gestão Regional de Segurança da Informação</p></td><td><p>Saseg</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Cadastramento Regional</p></td><td><p>Sacti</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Divisão de Gestão de Pessoas</p></td><td><p>Digep</p></td><td><p>FCPE 101.2</p></td><td><p>1</p></td></tr><tr><td><p>Serviço de Gestão de Pessoas</p></td><td><p>Segep</p></td><td><p>FCPE 101.1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Administração de Pessoas</p></td><td><p>Saape</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Pagamento de Pessoal</p></td><td><p>Sapag</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Desenvolvimento, Capacitação e Gestão de Desempenho</p></td><td><p>Sadec</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Núcleo de Valorização e Qualidade de Vida no Trabalho</p></td><td><p>Nuvaq</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>Seção de Legislação de Pessoal</p></td><td><p>Salep</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Arrecadação e Cobrança</p></td><td><p>EAC</p></td><td><p>FG-1</p></td><td><p>2</p></td></tr><tr><td><p>Equipe de Atendimento ao Contribuinte</p></td><td><p>EAT</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Cadastro</p></td><td><p>ECD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Tributação</p></td><td><p>ETR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal</p></td><td><p>Eqpac</p></td><td><p>FG-1</p></td><td><p>4</p></td></tr><tr><td><p>Equipe Aduaneira</p></td><td><p>EAD</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Vigilância e Repressão</p></td><td><p>EVR</p></td><td><p>FG-1</p></td><td><p>1</p></td></tr><tr><td><p>Equipe de Gestão Corporativa</p></td><td><p>EGC</p></td><td><p>FG-3</p></td><td><p>2</p></td></tr></table>
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 4ª REGIÃO FISCAL |  |  |  |
+| --- | --- | --- | --- |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente |  | FG-2 | 1 |
+| Assistente |  | FG-3 | 4 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-3 | 1 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal | Eqpac | FG-1 | 3 |
+| Equipe de Informação Fiscal | EIF | FG-1 | 1 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 2 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 5ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente Técnico |  | DAS 102.1 | 1 |
+| Assistente |  | FG-3 | 6 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-3 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 1 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Salvador-BA) | Eqpac | FG-1 | 2 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Lauro de Freitas-BA) | Eqpac | FG-1 | 2 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-2 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 1 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 6ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente Técnico |  | DAS 102.1 | 1 |
+| Assistente |  | FG-1 | 2 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 1 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal | Eqpac | FG-1 | 3 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 2 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente Técnico |  | DAS 102.1 | 1 |
+| Assistente |  | FG-1 | 1 |
+| Assistente |  | FG-2 | 1 |
+| Assistente |  | FG-3 | 4 |
+| Divisão de Planejamento, Avaliação e Controle | Dipav | FCPE 101.2 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Divisão de Monitoramento dos Maiores Contribuintes | Dimac | FCPE 101.2 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 1 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal | Eqpac | FG-1 | 3 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 2 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 3 |
+| Assistente Técnico |  | DAS 102.1 | 3 |
+| Assistente |  | FG-1 | 1 |
+| Assistente |  | FG-2 | 2 |
+| Assistente |  | FG-3 | 2 |
+| Divisão de Planejamento, Avaliação e Controle | Dipav | FCPE 101.2 | 1 |
+| Serviço de Gestão de Projetos | Sproj | FCPE 101.1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Divisão de Monitoramento dos Maiores Contribuintes | Dimac | FCPE 101.2 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FCPE 101.1 | 2 |
+| Equipe de Atendimento ao Contribuinte | EAT | FCPE 101.1 | 1 |
+| Equipe de Cadastro | ECD | FCPE 101.1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 3 |
+| Equipe de Tributação | ETR | FCPE 101.1 | 1 |
+| Equipe de Fiscalização | EFI | FCPE 101.1 | 1 |
+| Equipe de Fiscalização | EFI | FG-1 | 2 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de São Paulo-SP) | Eqpac | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Campinas-SP) | Eqpac | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal (localizada no Município de Jundiaí-SP) | Eqpac | FG-1 | 1 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe Aduaneira | EAD | FCPE 101.1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 2 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 4 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 9ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente Técnico |  | DAS 102.1 | 1 |
+| Assistente |  | FG-1 | 1 |
+| Assistente |  | FG-2 | 1 |
+| Assistente |  | FG-3 | 7 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 2 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal | Eqpac | FG-1 | 3 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 2 |
+| SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 10ª REGIÃO FISCAL |  |  |  |
+| Superintendente |  | DAS 101.4 | 1 |
+| Superintendente-Adjunto |  | DAS 101.3 | 2 |
+| Assistente |  | FCPE 101.1 | 1 |
+| Assistente |  | FG-2 | 2 |
+| Assistente |  | FG-3 | 3 |
+| Seção de Planejamento, Avaliação e Controle | Sapav | FG-1 | 1 |
+| Seção de Comunicação Institucional | Sacin | FG-1 | 1 |
+| Divisão de Arrecadação e Cobrança | Dirac | FCPE 101.2 | 1 |
+| Divisão de Interação com o Cidadão | Divic | FCPE 101.2 | 1 |
+| Divisão de Tributação | Disit | FCPE 101.2 | 1 |
+| Serviço de Monitoramento dos Maiores Contribuintes | Semac | FCPE 101.1 | 1 |
+| Divisão de Fiscalização | Difis | FCPE 101.2 | 1 |
+| Serviço de Fiscalização dos Maiores Contribuintes | Sefim | FCPE 101.1 | 1 |
+| Serviço Regional de Programação, Avaliação e Controle da Atividade Fiscal | Sepac | FCPE 101.1 | 1 |
+| Divisão de Administração Aduaneira | Diana | FCPE 101.2 | 1 |
+| Divisão de Vigilância e Repressão ao Contrabando e Descaminho | Direp | FCPE 101.2 | 1 |
+| Seção de Operações de Vigilância e Repressão ao Contrabando e Descaminho | Saope | FG-1 | 1 |
+| Divisão de Programação e Logística | Dipol | FCPE 101.2 | 1 |
+| Serviço de Programação e Logística | Sepol | FCPE 101.1 | 1 |
+| Seção de Licitações | Salic | FG-1 | 1 |
+| Seção de Contratos | Sacon | FG-1 | 1 |
+| Seção de Obras e Serviços de Engenharia | Saeng | FG-1 | 1 |
+| Seção de Orçamento e Finanças | Saofi | FG-1 | 1 |
+| Núcleo de Contabilidade | Nutab | FG-3 | 1 |
+| Serviço de Mercadorias Apreendidas | Semap | FCPE 101.1 | 1 |
+| Núcleo de Patrimônio | Nupat | FG-3 | 1 |
+| Divisão de Tecnologia e Segurança da Informação | Ditec | FCPE 101.2 | 1 |
+| Serviço de Tecnologia e Segurança da Informação | Setec | FCPE 101.1 | 1 |
+| Seção de Gestão de Serviços | Sages | FG-1 | 1 |
+| Seção de Gestão Regional do Ambiente Informatizado | Sainf | FG-1 | 1 |
+| Seção de Gestão Regional de Segurança da Informação | Saseg | FG-1 | 1 |
+| Seção de Cadastramento Regional | Sacti | FG-1 | 1 |
+| Divisão de Gestão de Pessoas | Digep | FCPE 101.2 | 1 |
+| Serviço de Gestão de Pessoas | Segep | FCPE 101.1 | 1 |
+| Seção de Administração de Pessoas | Saape | FG-1 | 1 |
+| Seção de Pagamento de Pessoal | Sapag | FG-1 | 1 |
+| Seção de Desenvolvimento, Capacitação e Gestão de Desempenho | Sadec | FG-1 | 1 |
+| Núcleo de Valorização e Qualidade de Vida no Trabalho | Nuvaq | FG-3 | 1 |
+| Seção de Legislação de Pessoal | Salep | FG-1 | 1 |
+| Equipe de Arrecadação e Cobrança | EAC | FG-1 | 2 |
+| Equipe de Atendimento ao Contribuinte | EAT | FG-1 | 1 |
+| Equipe de Cadastro | ECD | FG-1 | 1 |
+| Equipe de Tributação | ETR | FG-1 | 1 |
+| Equipe de Programação, Avaliação e Controle da Atividade Fiscal | Eqpac | FG-1 | 4 |
+| Equipe Aduaneira | EAD | FG-1 | 1 |
+| Equipe de Vigilância e Repressão | EVR | FG-1 | 1 |
+| Equipe de Gestão Corporativa | EGC | FG-3 | 2 |

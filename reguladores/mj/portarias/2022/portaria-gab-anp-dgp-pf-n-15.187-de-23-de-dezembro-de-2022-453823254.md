@@ -23,10 +23,80 @@ Homologar o resultado final de aprovados no XXXIX CURSO DE FORMAÇÃO PROFISSION
 
 Aprovados em situação REGULAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ADENILTON FIGUEIREDO DO CARMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ALBERTO MOURA LIMA JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA ARRAIS DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>AMADEU ROBSON MACHADO CORDEIRO FILHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>ANELISE SCHLICKMANN MARIANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>BERNARDO MARQUES PACHECO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>BRUNO ARNEIRO SOARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>BRUNO CESAR MUNIZ MACIEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>BRUNO RICARDO ALVES DE SOUZA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>CAMILA CANTANHEDE OLIVEIRA GONCALVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.</p></td>      <td rowspan="1" colspan="1"><p>CARLOS RIBEIRO FEIJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>CLEBER JUNIOR ARAUJO LEITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.</p></td>      <td rowspan="1" colspan="1"><p>CLEDSON JOSÉ DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.</p></td>      <td rowspan="1" colspan="1"><p>DANILO FELIX DE MATTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.</p></td>      <td rowspan="1" colspan="1"><p>DANILO GONÇALVES GOMES SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16.</p></td>      <td rowspan="1" colspan="1"><p>DIEGO DANTAS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17.</p></td>      <td rowspan="1" colspan="1"><p>DIEGO PIRES CAMARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS FERREIRA GOMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19.</p></td>      <td rowspan="1" colspan="1"><p>ERICO JULIO FLORES RODRIGUES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20.</p></td>      <td rowspan="1" colspan="1"><p>ERICO SALEME DE SOUZA DAVILA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21.</p></td>      <td rowspan="1" colspan="1"><p>ERIKA KAROLINE BASTOS DE CASTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22.</p></td>      <td rowspan="1" colspan="1"><p>ESTEVAO BAESSO GABRIEL DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.</p></td>      <td rowspan="1" colspan="1"><p>FELIPE FARIAS COIMBRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO FERREIRA DANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25.</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO DE PAULA DUTRA NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE VAZ DA COSTA DO MONTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27.</p></td>      <td rowspan="1" colspan="1"><p>HUGO LEONARDO LISITA LÔBO DE ANDRADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28.</p></td>      <td rowspan="1" colspan="1"><p>IANA CARLA SILVA ALVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29.</p></td>      <td rowspan="1" colspan="1"><p>ISAAC BUENO DA SILVA SEGASPINI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30.</p></td>      <td rowspan="1" colspan="1"><p>ISABELA MESQUITA DE BARROS EUSTAQUIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31.</p></td>      <td rowspan="1" colspan="1"><p>JOAQUIM CIRIACO RAMIRES FILHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32.</p></td>      <td rowspan="1" colspan="1"><p>JONATHAS EMERSON SOARES NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33.</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO HENRIQUE DA SILVA RIOS PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34.</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO SILVEIRA LONGEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35.</p></td>      <td rowspan="1" colspan="1"><p>MAIRA GRAZIELA LAZZARON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36.</p></td>      <td rowspan="1" colspan="1"><p>MANOEL GOMES DA SILVA NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37.</p></td>      <td rowspan="1" colspan="1"><p>MARCELA DIAS FONTES SANT'ANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38.</p></td>      <td rowspan="1" colspan="1"><p>MARCELO RIBEIRO DA SILVA JÚNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39.</p></td>      <td rowspan="1" colspan="1"><p>MARCOS VINICIUS ESTEVES CAVALCANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40.</p></td>      <td rowspan="1" colspan="1"><p>RAFAELLA BRAZ SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41.</p></td>      <td rowspan="1" colspan="1"><p>RAONI BARCELLOS GREGÓRIO PINTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42.</p></td>      <td rowspan="1" colspan="1"><p>RAPHAEL GONÇALVES DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43.</p></td>      <td rowspan="1" colspan="1"><p>RENATO LIMEIRA MUSSALLAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44.</p></td>      <td rowspan="1" colspan="1"><p>RICARDO NERY DE SOUSA PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45.</p></td>      <td rowspan="1" colspan="1"><p>ROBERTO MEYER ARGOLO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46.</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO CANELLA GABBI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47.</p></td>      <td rowspan="1" colspan="1"><p>ROGER MORGADO CARVALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48.</p></td>      <td rowspan="1" colspan="1"><p>ROGÉRIO LÁZARO JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49.</p></td>      <td rowspan="1" colspan="1"><p>ROLFF KEVEN SANTOS FERREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50.</p></td>      <td rowspan="1" colspan="1"><p>RONALDO DOS SANTOS CARNEIRO REIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51.</p></td>      <td rowspan="1" colspan="1"><p>RUAN DE SOUZA GUIMARÃES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52.</p></td>      <td rowspan="1" colspan="1"><p>THAMIRES ALVARENGA DUMONT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53.</p></td>      <td rowspan="1" colspan="1"><p>THIAGO DE FIGUEREDO RODRIGUES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54.</p></td>      <td rowspan="1" colspan="1"><p>THIAGO SILVA DE MIRANDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55.</p></td>      <td rowspan="1" colspan="1"><p>VANESSA CARLA KOCZICKI KOERNER</p></td>     </tr>    </tbody>   </table>
+| Nº | NOME |
+| --- | --- |
+| 1. | ADENILTON FIGUEIREDO DO CARMO |
+| 2. | ALBERTO MOURA LIMA JUNIOR |
+| 3. | ALESSANDRA ARRAIS DOS SANTOS |
+| 4. | AMADEU ROBSON MACHADO CORDEIRO FILHO |
+| 5. | ANELISE SCHLICKMANN MARIANO |
+| 6. | BERNARDO MARQUES PACHECO |
+| 7. | BRUNO ARNEIRO SOARES |
+| 8. | BRUNO CESAR MUNIZ MACIEL |
+| 9. | BRUNO RICARDO ALVES DE SOUZA |
+| 10. | CAMILA CANTANHEDE OLIVEIRA GONCALVES |
+| 11. | CARLOS RIBEIRO FEIJO |
+| 12. | CLEBER JUNIOR ARAUJO LEITE |
+| 13. | CLEDSON JOSÉ DA SILVA |
+| 14. | DANILO FELIX DE MATTOS |
+| 15. | DANILO GONÇALVES GOMES SILVA |
+| 16. | DIEGO DANTAS SANTOS |
+| 17. | DIEGO PIRES CAMARGO |
+| 18. | DOUGLAS FERREIRA GOMES |
+| 19. | ERICO JULIO FLORES RODRIGUES |
+| 20. | ERICO SALEME DE SOUZA DAVILA |
+| 21. | ERIKA KAROLINE BASTOS DE CASTRO |
+| 22. | ESTEVAO BAESSO GABRIEL DE OLIVEIRA |
+| 23. | FELIPE FARIAS COIMBRA |
+| 24. | FERNANDO FERREIRA DANTAS |
+| 25. | FRANCISCO DE PAULA DUTRA NETO |
+| 26. | HENRIQUE VAZ DA COSTA DO MONTE |
+| 27. | HUGO LEONARDO LISITA LÔBO DE ANDRADE |
+| 28. | IANA CARLA SILVA ALVES |
+| 29. | ISAAC BUENO DA SILVA SEGASPINI |
+| 30. | ISABELA MESQUITA DE BARROS EUSTAQUIO |
+| 31. | JOAQUIM CIRIACO RAMIRES FILHO |
+| 32. | JONATHAS EMERSON SOARES NASCIMENTO |
+| 33. | LEONARDO HENRIQUE DA SILVA RIOS PEREIRA |
+| 34. | LEONARDO SILVEIRA LONGEN |
+| 35. | MAIRA GRAZIELA LAZZARON |
+| 36. | MANOEL GOMES DA SILVA NETO |
+| 37. | MARCELA DIAS FONTES SANT'ANA |
+| 38. | MARCELO RIBEIRO DA SILVA JÚNIOR |
+| 39. | MARCOS VINICIUS ESTEVES CAVALCANTE |
+| 40. | RAFAELLA BRAZ SANTOS |
+| 41. | RAONI BARCELLOS GREGÓRIO PINTO |
+| 42. | RAPHAEL GONÇALVES DA SILVA |
+| 43. | RENATO LIMEIRA MUSSALLAM |
+| 44. | RICARDO NERY DE SOUSA PEREIRA |
+| 45. | ROBERTO MEYER ARGOLO |
+| 46. | RODRIGO CANELLA GABBI |
+| 47. | ROGER MORGADO CARVALHO |
+| 48. | ROGÉRIO LÁZARO JUNIOR |
+| 49. | ROLFF KEVEN SANTOS FERREIRA |
+| 50. | RONALDO DOS SANTOS CARNEIRO REIS |
+| 51. | RUAN DE SOUZA GUIMARÃES |
+| 52. | THAMIRES ALVARENGA DUMONT |
+| 53. | THIAGO DE FIGUEREDO RODRIGUES |
+| 54. | THIAGO SILVA DE MIRANDA |
+| 55. | VANESSA CARLA KOCZICKI KOERNER |
 
 Aprovados em situação SUB JUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>AMANNDA CORDEIRO DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ANA MARIA DE ASSIS LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>DANIELA APARECIDA MARTINS VALES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>EDSON PRATA OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO GONCALVES PEREZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO SCHMITT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>JESSICA VANESSA CARLOS VARELA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>PAULO HENRIQUE BUFÁIÇAL COBUCCI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>PAULO JOSÉ OLIVEIRA PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE MELO CARNEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.</p></td>      <td rowspan="1" colspan="1"><p>RHAFAEL REGIS GOMES ARAUJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>RICARDO FERRO COSTA SOUSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.</p></td>      <td rowspan="1" colspan="1"><p>VICTOR MONTEIRO FARIAS</p></td>     </tr>    </tbody>   </table>
+| Nº | NOME |
+| --- | --- |
+| 1. | AMANNDA CORDEIRO DE OLIVEIRA |
+| 2. | ANA MARIA DE ASSIS LIMA |
+| 3. | DANIELA APARECIDA MARTINS VALES |
+| 4. | EDSON PRATA OLIVEIRA |
+| 5. | FRANCISCO GONCALVES PEREZ |
+| 6. | LEONARDO SCHMITT |
+| 7. | JESSICA VANESSA CARLOS VARELA |
+| 8. | PAULO HENRIQUE BUFÁIÇAL COBUCCI |
+| 9. | PAULO JOSÉ OLIVEIRA PEREIRA |
+| 10. | PEDRO HENRIQUE MELO CARNEIRO |
+| 11. | RHAFAEL REGIS GOMES ARAUJO |
+| 12. | RICARDO FERRO COSTA SOUSA |
+| 13. | VICTOR MONTEIRO FARIAS |
 
 UMBERTO RAMOS RODRIGUES

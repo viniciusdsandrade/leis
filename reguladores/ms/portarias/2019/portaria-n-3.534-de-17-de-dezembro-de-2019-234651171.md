@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR R$ ANUAL</p></td></tr><tr><td><p>TO</p></td><td><p>171320</p></td><td><p>MIRACEMA DO TOCANTINS</p></td><td><p>CAPS I DONA VITURINA BORBA</p></td><td><p>7690657</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>40.758,96</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR R$ ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | 171320 | MIRACEMA DO TOCANTINS | CAPS I DONA VITURINA BORBA | 7690657 | MUNICIPAL | 81.04 - IAE - PI | 40.758,96 |

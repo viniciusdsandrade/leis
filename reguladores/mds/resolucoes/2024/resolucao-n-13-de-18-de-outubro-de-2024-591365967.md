@@ -23,7 +23,9 @@ A SECRETÁRIA NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL, no uso das atribui
 
 **Art. 1º** Homologar a solicitação de adesão à Rede Brasileira de Bancos de Alimentos listada abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REDE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>TERESINA</p></td>      <td rowspan="1" colspan="1"><p>OSC</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>49.36.059.0001-80</p></td>      <td rowspan="1" colspan="1"><p>71000.036460/2021-57</p></td>     </tr>    </tbody>   </table>
+| Nº | UF | MUNICÍPIO | CLASSIFICAÇÃO | REDE | CNPJ | PROCESSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | PI | TERESINA | OSC | - | 49.36.059.0001-80 | 71000.036460/2021-57 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

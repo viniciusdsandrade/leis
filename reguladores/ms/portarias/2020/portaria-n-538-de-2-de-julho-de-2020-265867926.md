@@ -39,7 +39,13 @@ NÍVEL B: 24.27
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - denominação: HGF Hospital Geral de Fortaleza/Secretaria Estadual de Saude do Ceara</p></td></tr><tr><td><p>II - CNPJ: 07.954.571/0014-29</p></td></tr><tr><td><p>III - CNES: 2497654</p></td></tr><tr><td><p>IV - endereço: Rua Ávila Goulart, n° 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-295.</p></td></tr></table>
+I - denominação: HGF Hospital Geral de Fortaleza/Secretaria Estadual de Saude do Ceara
+
+II - CNPJ: 07.954.571/0014-29
+
+III - CNES: 2497654
+
+IV - endereço: Rua Ávila Goulart, n° 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-295.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Evangélico de Vila Velha</p></td></tr><tr><td><p>II - CNPJ: 28.127.926/0001-61</p></td></tr><tr><td><p>III - CNES: 2494442</p></td></tr><tr><td><p>IV - endereço: Rua Venus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.</p></td></tr></table>
+I - denominação: Hospital Evangélico de Vila Velha
+
+II - CNPJ: 28.127.926/0001-61
+
+III - CNES: 2494442
+
+IV - endereço: Rua Venus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

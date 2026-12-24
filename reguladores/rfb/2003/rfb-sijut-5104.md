@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5104/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5104/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5104"
-sha256_texto: "bf73934910953898637de699bfb9fab27d4bf7d7e6321ba7721bbfe5115b60d3"
+sha256_texto: "43d9078e2eda064c6fb8037a342ed1a9aae68d5cf23232ca519b7f16911cf3e4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 64, de 11 de dezembro de 2003
@@ -27,6 +27,12 @@ Artigo único. Os produtos relacionados neste Ato Declaratório Executivo, para 
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 1999 2000 2001 2002 2003 31323157001315 Brandy Domecq Solera De 671 a 1000 2208.20.00 T S T T R 31323157001315 Teachers H.C. C/ Licorera De 671 a 1000 2208.30.20 - - - - U 31323157001315 Wall Street Mini Até 180 2208.30.20 D E - - E
 
-<table>    <tbody><tr>    <td rowspan="2">    <p><strong>CNPJ</strong></p>    </td>    <td rowspan="2">    <p><strong>MARCA    COMERCIAL</strong></p>    </td>    <td rowspan="2">     <p><strong>CAPACIDADE</strong><br><strong>    (mililitros)</strong></p>    </td>    <td rowspan="2">    <p><strong>CÓDIGO    TIPI</strong></p>    </td>    <td colspan="5">     <p><strong>ENQUADRAMENTO    (letra)</strong></p>    </td>    </tr>   <tr>    <td>    <p><strong>1999</strong></p>    </td>    <td>     <p><strong>2000</strong></p>    </td>    <td>    <p><strong>2001</strong></p>    </td>    <td>    <p><strong>2002</strong></p>     </td>    <td>    <p><strong>2003</strong></p>    </td>    </tr>   <tr>    <td>    <p>31323157001315</p>     </td>    <td>    <p>Brandy    Domecq Solera</p>    </td>    <td>    <p>De 671 a    1000</p>    </td>    <td>     <p>2208.20.00</p>    </td>    <td>    <p>T</p>    </td>    <td>    <p>S</p>     </td>    <td>    <p>T</p>    </td>    <td>    <p>T</p>    </td>    <td>     <p>R</p>    </td>    </tr>   <tr>    <td>    <p>31323157001315</p>    </td>    <td>     <p>Teachers H.C. C/ Licorera</p>    </td>    <td>    <p>De 671 a 1000</p>    </td>    <td>    <p>2208.30.20</p>     </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>     <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>U</p>     </td>    </tr>   <tr>    <td>    <p>31323157001315</p>    </td>    <td>    <p>Wall Street Mini</p>     </td>    <td>    <p>Até 180</p>    </td>    <td>    <p>2208.30.20</p>    </td>    <td>     <p>D</p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>-</p>     </td>    <td>    <p>-</p>    </td>    <td>    <p>E</p>    </td>    </tr>   </tbody></table>
+<table>
+<tr><td rowspan="2"><strong>CNPJ</strong></td><td rowspan="2"><strong>MARCA COMERCIAL</strong></td><td rowspan="2"><strong>CAPACIDADE</strong><br><strong>(mililitros)</strong></td><td rowspan="2"><strong>CÓDIGO TIPI</strong></td><td colspan="5"><strong>ENQUADRAMENTO (letra)</strong></td></tr>
+<tr><td><strong>1999</strong></td><td><strong>2000</strong></td><td><strong>2001</strong></td><td><strong>2002</strong></td><td><strong>2003</strong></td></tr>
+<tr><td>31323157001315</td><td>Brandy Domecq Solera</td><td>De 671 a 1000</td><td>2208.20.00</td><td>T</td><td>S</td><td>T</td><td>T</td><td>R</td></tr>
+<tr><td>31323157001315</td><td>Teachers H.C. C/ Licorera</td><td>De 671 a 1000</td><td>2208.30.20</td><td>-</td><td>-</td><td>-</td><td>-</td><td>U</td></tr>
+<tr><td>31323157001315</td><td>Wall Street Mini</td><td>Até 180</td><td>2208.30.20</td><td>D</td><td>E</td><td>-</td><td>-</td><td>E</td></tr>
+</table>
 
 JORGE ANTONIO DEHER RACHID

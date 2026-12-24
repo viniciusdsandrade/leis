@@ -21,7 +21,9 @@ A SECRETÁRIA DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE-Substituta, no us
 
 **Art. 1º** Ficam restabelecidos os efeitos e a validade do registro único para exercício da medicina concedido à profissional NATALIA VERIOSKAYA MONSALVE ARTHAHONA, para fins de atuação no Projeto Mais Médicos para o Brasil, por meio da Portaria nº 104/SGTES/MS, de 30 de abril de 2014, publicada no D.O.U nº 82, de 02 de maio de 2017, Seção 1, p. 46:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>NATALIA VERIOSKAYA MONSALVE ARTHAHONA</p></td><td><p>GO10144-R</p></td><td><p>4300645</p></td><td><p>25000.078224/2014-61</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| NATALIA VERIOSKAYA MONSALVE ARTHAHONA | GO10144-R | 4300645 | 25000.078224/2014-61 |
 
 **Art. 2º** Fica revogada a Portaria nº 198/SGTES/MS, de 21 de junho de 2018, publicada no D.O.U nº 122, de 21 de junho de 2018, Seção 1, p.47.
 

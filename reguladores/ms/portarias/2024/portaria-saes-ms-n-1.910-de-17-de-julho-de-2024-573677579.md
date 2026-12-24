@@ -37,9 +37,35 @@ TRANSPLANTE DE RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 14 SP 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Paulistano / ESHO Empresa de Serviços Hospitalares S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.435.005/0026-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2084376</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Martiniano de Carvalho, nº 741, Bairro: Bela Vista/SP, CEP: 01321- 001.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 14 SP 11
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 14 SP 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Riberto Garcia da Silva, nefrologista, CRM 77583-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Saurus Mayer Coutinho, nefrologista, CRM 131720-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Tércio Genzini, cirurgião do aparelho digestivo, CRM 66125-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Marcelo Perosa de Miranda, cirurgião do aparelho digestivo, CRM 65380-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marcos Joaquim de Castro, urologista, CRM 56073-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Juan Rafael Brañez Pereira, cirurgião do aparelho digestivo, CRM 131363-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Leonardo Toledo Mota, cirurgião geral, CRM 103122-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Beimar Edmundo Zeballos Sempertegui, cirurgião do aparelho digestivo, CRM 132247-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Fernanda Ribeiro Danziere, cirurgiã geral, CRM 155698-SP.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Paulistano / ESHO Empresa de Serviços Hospitalares S.A.
+
+II - CNPJ: 29.435.005/0026-87
+
+III - CNES: 2084376
+
+IV - endereço: Rua Martiniano de Carvalho, nº 741, Bairro: Bela Vista/SP, CEP: 01321- 001.
+
+Nº do SNT: 1 01 14 SP 38
+
+I - responsável técnico: Riberto Garcia da Silva, nefrologista, CRM 77583-SP;
+
+II - membro: Saurus Mayer Coutinho, nefrologista, CRM 131720-SP;
+
+III - membro: Tércio Genzini, cirurgião do aparelho digestivo, CRM 66125-SP;
+
+IV - membro: Marcelo Perosa de Miranda, cirurgião do aparelho digestivo, CRM 65380-SP;
+
+V - membro: Marcos Joaquim de Castro, urologista, CRM 56073-SP;
+
+VI - membro: Juan Rafael Brañez Pereira, cirurgião do aparelho digestivo, CRM 131363-SP;
+
+VII - membro: Leonardo Toledo Mota, cirurgião geral, CRM 103122-SP;
+
+VIII - membro: Beimar Edmundo Zeballos Sempertegui, cirurgião do aparelho digestivo, CRM 132247-SP;
+
+IX - membro: Fernanda Ribeiro Danziere, cirurgiã geral, CRM 155698-SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

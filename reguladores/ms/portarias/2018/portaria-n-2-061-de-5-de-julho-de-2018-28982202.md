@@ -49,4 +49,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p>Fernandópolis</p></td><td><p>351550</p></td><td><p>9067205</p></td><td><p>18999</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.077942/2018-44</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Fernandópolis | 351550 | 9067205 | 18999 | Opção III | 82.01 | 25000.077942/2018-44 | R$ 840.000,00 | Municipal |

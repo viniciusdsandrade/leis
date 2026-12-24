@@ -27,4 +27,11 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td></tr><tr><td><p>038.586.594-52</p></td><td><p>Aline Alves Barbosa Da Silveira</p></td></tr><tr><td><p>063.957.376-27</p></td><td><p>Diego Antonio França De Freitas</p></td></tr><tr><td><p>636.698.895-15</p></td><td><p>Ihanmarck Damasceno Dos Santos</p></td></tr><tr><td><p>712.161.201-10</p></td><td><p>Lavínnia Seabra</p></td></tr><tr><td><p>961.777.059-87</p></td><td><p>Osvaldo Mesquita Junior</p></td></tr><tr><td><p>714.277.834-20</p></td><td><p>Robson Xavier Da Costa</p></td></tr></table>
+| CPF | NOME |
+| --- | --- |
+| 038.586.594-52 | Aline Alves Barbosa Da Silveira |
+| 063.957.376-27 | Diego Antonio França De Freitas |
+| 636.698.895-15 | Ihanmarck Damasceno Dos Santos |
+| 712.161.201-10 | Lavínnia Seabra |
+| 961.777.059-87 | Osvaldo Mesquita Junior |
+| 714.277.834-20 | Robson Xavier Da Costa |

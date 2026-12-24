@@ -21,6 +21,8 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 PRORROGAR por 01 (um) ano, a validade do Processo Seletivo Simplificado para contratação de professor substituto, objeto do Edital Nº 010/2022, de 28/03/2022, publicado no D.O.U. em 29/03/2022, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Homologação nº</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faculdade de Letras</p></td>      <td rowspan="1" colspan="1"><p>Letras - Língua e Literatura Francesa</p></td>      <td rowspan="1" colspan="1"><p>Portaria GR n° 1009 de 27/05/2022, publicada no DOU em 30/05/2022</p></td>      <td rowspan="1" colspan="1"><p>31/05/2023</p></td>      <td rowspan="1" colspan="1"><p>31/05/2024</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área de Conhecimento | Portaria de Homologação nº | Prazo de validade (inicial) | Prazo de validade (final) |
+| --- | --- | --- | --- | --- |
+| Faculdade de Letras | Letras - Língua e Literatura Francesa | Portaria GR n° 1009 de 27/05/2022, publicada no DOU em 30/05/2022 | 31/05/2023 | 31/05/2024 |
 
 SYLVIO MÁRIO PUGA FERREIRA

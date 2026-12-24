@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51266/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51266/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51266"
-sha256_texto: "6d7b68c7206616cf5b6013b3a9b265d3e10fb2631949e9a7122f0df29bdaf04d"
+sha256_texto: "1fb851f41aed63939fed2ee02156eb1d9b2ab4af76a8d7de24bf2d2db71e0bf2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 2, de 26 de fevereiro de 2010
@@ -25,7 +25,13 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL, n
 
 **Art. 1º** O enquadramento fiscal de marcas de cigarro da empresa CIBAHIA TABACOS ESPECIAIS LTDA, inscrita no CNPJ sob o nº 96.833.058/0001-95, é o constante da seguinte tabela:
 
-<table>   <tr>    <td>    <p>Classe    Fiscal </p>    </td>    <td>    <p>Embalagem    </p>    </td>    <td>    <p>Marca    Comercial </p>    </td>    <td>    <p>Versão </p>    </td>    <td>    <p>Vigência    </p>    </td>   </tr>   <tr>    <td>    <p>I </p>    </td>    <td>    <p>Maço </p>    </td>    <td>    <p>Mistral </p>    </td>    <td>    <p>Vermelha    </p>    </td>    <td>    <p>25/02/2010    </p>    </td>   </tr>   <tr>    <td>    <p>I </p>    </td>    <td>    <p>Maço </p>    </td>    <td>    <p>Mistral </p>    </td>    <td>    <p>Azul    escuro </p>    </td>    <td>    <p>25/02/2010    </p>    </td>   </tr>   <tr>    <td>    <p>I </p>    </td>    <td>    <p>Maço </p>    </td>    <td>    <p>Mistral </p>    </td>    <td>    <p>Azul    claro </p>    </td>    <td>    <p>25/02/2010    </p>    </td>   </tr>   <tr>    <td>    <p>I </p>    </td>    <td>    <p>Maço </p>    </td>    <td>    <p>Vip </p>    </td>    <td>    <p>Azul com    vermelho </p>    </td>    <td>    <p>25/02/2010    </p>    </td>   </tr>   <tr>    <td>    <p>I </p>    </td>    <td>    <p>Maço </p>    </td>    <td>    <p>Vip </p>    </td>    <td>    <p>Azul    escuro com azul claro </p>    </td>    <td>    <p>25/02/2010 </p>    <p></p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Mistral | Vermelha | 25/02/2010 |
+| I | Maço | Mistral | Azul escuro | 25/02/2010 |
+| I | Maço | Mistral | Azul claro | 25/02/2010 |
+| I | Maço | Vip | Azul com vermelho | 25/02/2010 |
+| I | Maço | Vip | Azul escuro com azul claro | 25/02/2010 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

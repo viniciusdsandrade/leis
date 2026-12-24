@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48352/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48352/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48352"
-sha256_texto: "82127f0c56277f53c39b1319ba3f11bc1b5d13a08c4c9cd1760f3ebc16d9c319"
+sha256_texto: "0a9d5ba563f9476528320df149748c2aedd403c61dded9ba9775ed7f095d04fe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF05 nº 18, de 4 de dezembro de 2013
@@ -35,4 +35,12 @@ CARLOS ROMEU SILVA QUEIROZ
 
 ## ANEXO I
 
-<table>   <tr>    <td>    <p>CONTRATADO </p>    </td>    <td>    <p>CONTRATANTE </p>    </td>    <td>    <p>Nº DO CONTRATO </p>    </td>    <td>    <p>OBJETO CONTRATADO - NAVIO-SONDA </p>    </td>    <td>    <p>TERMO FINAL </p>    </td>   </tr>   <tr>    <td>    <p>ESTALEIRO ENSEADA DO PARAGUAÇU - CNPJ nº </p>    <p>12.243.301/0001-25</p>    </td>    <td>    <p>ONDINA DRILLING B.V. </p>    </td>    <td>    <p>015/2012 </p>    </td>    <td>    <p>DRU nº 1 - ONDINA </p>    </td>    <td>    <p>16/07/2017 </p>    </td>   </tr>   <tr>    <td rowspan="5">    <p> </p>    </td>    <td>    <p>PITUBA DRILLING B.V. </p>    </td>    <td>    <p>016/2012 </p>    </td>    <td>    <p>DRU nº 2 - PITUBA </p>    </td>    <td>    <p>12/05/2018 </p>    </td>   </tr>   <tr>    <td>    <p>BOIPEBA DRILLING B.V </p>    </td>    <td>    <p>017/2012 </p>    </td>    <td>    <p>DRU nº 3 - BOIPEBA </p>    </td>    <td>    <p>12/01/2019 </p>    </td>   </tr>   <tr>    <td>    <p>INTERLAGOS DRILLING B.V </p>    </td>    <td>    <p>018/2012 </p>    </td>    <td>    <p>DRU nº 4 - INTERLAGOS </p>    </td>    <td>    <p>14/09/2019 </p>    </td>   </tr>   <tr>    <td>    <p>ITAPEMA DRILLING B.V </p>    </td>    <td>    <p>019/2012 </p>    </td>    <td>    <p>DRU nº 5 - ITAPEMA </p>    </td>    <td>    <p>11/05/2020 </p>    </td>   </tr>   <tr>    <td>    <p>COMANDATUBA DRILLING B.V </p>    </td>    <td>    <p>020/2012 </p>    </td>    <td>    <p>DRU nº 6 - COMANDATUBA </p>    </td>    <td>    <p>11/01/2021 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CONTRATADO</td><td>CONTRATANTE</td><td>Nº DO CONTRATO</td><td>OBJETO CONTRATADO - NAVIO-SONDA</td><td>TERMO FINAL</td></tr>
+<tr><td>ESTALEIRO ENSEADA DO PARAGUAÇU - CNPJ nº<br>12.243.301/0001-25</td><td>ONDINA DRILLING B.V.</td><td>015/2012</td><td>DRU nº 1 - ONDINA</td><td>16/07/2017</td></tr>
+<tr><td rowspan="5"></td><td>PITUBA DRILLING B.V.</td><td>016/2012</td><td>DRU nº 2 - PITUBA</td><td>12/05/2018</td></tr>
+<tr><td>BOIPEBA DRILLING B.V</td><td>017/2012</td><td>DRU nº 3 - BOIPEBA</td><td>12/01/2019</td></tr>
+<tr><td>INTERLAGOS DRILLING B.V</td><td>018/2012</td><td>DRU nº 4 - INTERLAGOS</td><td>14/09/2019</td></tr>
+<tr><td>ITAPEMA DRILLING B.V</td><td>019/2012</td><td>DRU nº 5 - ITAPEMA</td><td>11/05/2020</td></tr>
+<tr><td>COMANDATUBA DRILLING B.V</td><td>020/2012</td><td>DRU nº 6 - COMANDATUBA</td><td>11/01/2021</td></tr>
+</table>

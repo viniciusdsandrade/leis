@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 33ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PRODE</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>TREINAMENTO E CAPACITAÇÃO EM ENGENHARIA DE SISTEMAS E GERENCIAMENTO DE PROJETOS APLICADO A DEFESA</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EZUTE</p><p>01.710.917/0001-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS RELACIONADOS AO RADH 0200 - RADAR OCEÂNICO</p></td>      <td rowspan="1" colspan="1"><p>IACIT SOLUCOES TECNOLOGICAS S.A.</p><p>56.035.876/0001-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS RELACIONADOS À RADAR DE VIGILÂNCIA CONTÍNUA COSTEIRA E TERRESTRE - ELM-2112</p></td>      <td rowspan="1" colspan="1"><p>IACIT SOLUCOES TECNOLOGICAS S.A.</p><p>56.035.876/0001-28</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PRODE | NOME EMPRESARIAL/CNPJ |
+| --- | --- | --- |
+| 1. | TREINAMENTO E CAPACITAÇÃO EM ENGENHARIA DE SISTEMAS E GERENCIAMENTO DE PROJETOS APLICADO A DEFESA | FUNDAÇÃO EZUTE<br>01.710.917/0001-42 |
+| 2. | SERVIÇOS RELACIONADOS AO RADH 0200 - RADAR OCEÂNICO | IACIT SOLUCOES TECNOLOGICAS S.A.<br>56.035.876/0001-28 |
+| 3. | SERVIÇOS RELACIONADOS À RADAR DE VIGILÂNCIA CONTÍNUA COSTEIRA E TERRESTRE - ELM-2112 | IACIT SOLUCOES TECNOLOGICAS S.A.<br>56.035.876/0001-28 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

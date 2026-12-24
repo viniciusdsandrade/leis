@@ -23,6 +23,8 @@ O CORDENADOR-GERAL DE FISCALIZAÇÃO, MONITORAMENTO E APURAÇÃO DE INFRAÇÕES,
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53575.000371/2019</p></td>      <td rowspan="1" colspan="1"><p>Associação da Rádio Comunitária Serrana Manganês</p></td>      <td rowspan="1" colspan="1"><p>RADCOM</p></td>      <td rowspan="1" colspan="1"><p>Serra do Navio</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>Advertência</p></td>      <td rowspan="1" colspan="1"><p>Art. 40, XII, do Decreto nº 2.615/98.</p></td>      <td rowspan="1" colspan="1"><p>Portaria CGFM n° 7298 de 19/04/2023</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MCOM n° 9018/2023</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53575.000371/2019 | Associação da Rádio Comunitária Serrana Manganês | RADCOM | Serra do Navio | AP | Advertência | Art. 40, XII, do Decreto nº 2.615/98. | Portaria CGFM n° 7298 de 19/04/2023 | Portaria GM/MCOM n° 9018/2023 |
 
 FERNANDO RIBEIRO RAMOS

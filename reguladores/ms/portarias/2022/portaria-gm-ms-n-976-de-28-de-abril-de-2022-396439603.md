@@ -35,7 +35,9 @@ Considerando o Parecer Técnico n° 120/2022-CGSPD/DAET/SAES/MS, constante no NU
 
 **Art. 1°** Fica desabilitada a proposta de construção da Oficina Ortopédica no Município descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Componente</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Proposta FAF</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Valor da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Valor Empenhado</p></td>      <td rowspan="1" colspan="1"><p>Valor Pago</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Maceió</p></td>      <td rowspan="1" colspan="1"><p>270430</p></td>      <td rowspan="1" colspan="1"><p>Oficina Ortopédica</p></td>      <td rowspan="1" colspan="1"><p>Construção</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>07792137000119007</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS n.° 3.924 de 30 de dezembro de 2019</p></td>      <td rowspan="1" colspan="1"><p>R$ 661.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 661.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Código IBGE | Componente | Objeto | Gestão | Nº Proposta FAF | Portaria de Habilitação | Valor da Proposta | Valor Empenhado | Valor Pago |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Maceió | 270430 | Oficina Ortopédica | Construção | Municipal | 07792137000119007 | Portaria GM/MS n.° 3.924 de 30 de dezembro de 2019 | R$ 661.000,00 | R$ 661.000,00 | R$ 0,00 |
 
 **Parágrafo único.** A desabilitação decorre do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência..
 

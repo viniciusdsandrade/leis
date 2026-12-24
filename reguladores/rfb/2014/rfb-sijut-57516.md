@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57516/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57516/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57516"
-sha256_texto: "7ac4fba333bb6333f32c7a4a9f650992a0498cbd6d6ceefea66ce1228681f00f"
+sha256_texto: "9f641513661562a8c56b78061c81618c3243c1100b0de76c89197205288353d9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PAN nº 5, de 17 de outubro de 2014
@@ -25,7 +25,10 @@ O Inspetor Chefe da Inspetoria da Receita Federal do Brasil em Parnamirim/RN, no
 
 **Art. 1º** Incluir no Registro de Ajudante de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.  			A.0614   			</p>  		</td>  		<td>  			<p>LAYRA  			ANGELINA DE ALBUQUERQUE COSTA   			</p>  		</td>  		<td>  			<p>013.757.834-24</p>  		</td>  		<td>  			<p>10469.725960/2014-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.  			A.0615   			</p>  		</td>  		<td>  			<p>GÉSSICA  			ARAÚJO DOS SANTOS   			</p>  		</td>  		<td>  			<p>086.159.904-76</p>  		</td>  		<td>  			<p>10469.725959/2014-11</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4. A.0614 | LAYRA ANGELINA DE ALBUQUERQUE COSTA | 013.757.834-24 | 10469.725960/2014-46 |
+| 4. A.0615 | GÉSSICA ARAÚJO DOS SANTOS | 086.159.904-76 | 10469.725959/2014-11 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

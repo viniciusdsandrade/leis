@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39717/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39717/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39717"
-sha256_texto: "123003643247207c02800ff227552b8c720cb31c319224c644e1fd8ba30853f4"
+sha256_texto: "2980951841a1ee26986091c02d9ee1ce693670c9c545b50eff55f8c7ab580a73"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 3, de 22 de fevereiro de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.078.096/0001-00 </p>    </td>    <td>    <p>RESTAURANTE CALAMARES LTDA    - EPP </p>    </td>   </tr>   <tr>    <td>    <p>00.230.762/0001-84 </p>    </td>    <td>    <p>4SIDE CONSTRUÇÕES LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>90.097.650/0001-90 </p>    </td>    <td>    <p>DROGAFAR DROG. E FARMACIAS    LTDA -ME </p>    </td>   </tr>   <tr>    <td>    <p>90.881.731/0001-86 </p>    </td>    <td>    <p>LINHA M - COMERCIO LTDA -    ME </p>    </td>   </tr>  </table>
+| 00.078.096/0001-00 | RESTAURANTE CALAMARES LTDA - EPP |
+| --- | --- |
+| 00.230.762/0001-84 | 4SIDE CONSTRUÇÕES LTDA - ME |
+| 90.097.650/0001-90 | DROGAFAR DROG. E FARMACIAS LTDA -ME |
+| 90.881.731/0001-86 | LINHA M - COMERCIO LTDA - ME |

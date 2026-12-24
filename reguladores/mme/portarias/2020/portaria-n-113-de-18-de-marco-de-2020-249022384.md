@@ -151,8 +151,27 @@ BENTO ALBUQUERQUE
 
 ## ANEXO i
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Igor Meyer Montenegro</p></td><td><p>CPF: 017.501.013-78</p></td></tr><tr><td><p>Responsável técnico: Mauricio Chinarelli Alves Silva</p></td><td><p>CPF: 349.609.718-35</p></td></tr><tr><td><p>Contador: Raul Pinheiro Gomes</p></td><td><p>CPF: 316.640.388-41</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>78.356.650,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>37.749.710,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.900.450,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>121.006.810,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>71.108.650,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>34.257.870,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.447.160,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>109.813.680,00</p></td></tr><tr><td><p>Período de execução do projeto: De 10 de fevereiro de 2023 a 10 de agosto de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Igor Meyer Montenegro | CPF: 017.501.013-78 |
+| Responsável técnico: Mauricio Chinarelli Alves Silva | CPF: 349.609.718-35 |
+| Contador: Raul Pinheiro Gomes | CPF: 316.640.388-41 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 78.356.650,00 |
+| Serviços | 37.749.710,00 |
+| Outros | 4.900.450,00 |
+| Total (1) | 121.006.810,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 71.108.650,00 |
+| Serviços | 34.257.870,00 |
+| Outros | 4.447.160,00 |
+| Total (2) | 109.813.680,00 |
+| Período de execução do projeto: De 10 de fevereiro de 2023 a 10 de agosto de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Canadian Solar Inc.</p><p>Enercom Energias Renováveis Ltda.</p></td><td><p>CNPJ</p><p>16.968.044/0001-40</p><p>27.167.636/0001-89</p></td><td><p>Participação</p><p>99,99%</p><p>0,01%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Canadian Solar Inc.<br>Enercom Energias Renováveis Ltda. | CNPJ<br>16.968.044/0001-40<br>27.167.636/0001-89 | Participação<br>99,99%<br>0,01% |

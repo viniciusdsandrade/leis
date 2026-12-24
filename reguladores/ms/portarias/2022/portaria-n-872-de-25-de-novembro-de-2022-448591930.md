@@ -37,7 +37,9 @@ PULMÃO: 24.10
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 17 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Ricardo Alexandre Schneider, cirurgião cardiovascular, CRM 17214 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 17 PR 05
+
+IX - membro: Ricardo Alexandre Schneider, cirurgião cardiovascular, CRM 17214 - PR.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

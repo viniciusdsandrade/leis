@@ -39,4 +39,16 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>BA</p></td><td><p>291955</p></td><td><p>Luís Eduardo Magalhães</p></td></tr><tr><td><p>BA</p></td><td><p>293070</p></td><td><p>Simões Filho</p></td></tr><tr><td><p>MA</p></td><td><p>210170</p></td><td><p>Barreirinhas</p></td></tr><tr><td><p>MA</p></td><td><p>211270</p></td><td><p>Vargem Grande</p></td></tr><tr><td><p>MG</p></td><td><p>311380</p></td><td><p>Carmésia</p></td></tr><tr><td><p>PE</p></td><td><p>260110</p></td><td><p>Araripina</p></td></tr><tr><td><p>PI</p></td><td><p>220400</p></td><td><p>Francinópolis</p></td></tr><tr><td><p>PI</p></td><td><p>220480</p></td><td><p>Ipiranga do Piauí</p></td></tr><tr><td><p>PI</p></td><td><p>220665</p></td><td><p>Morro Cabeça no Tempo</p></td></tr><tr><td><p>PI</p></td><td><p>220730</p></td><td><p>Paes Landim</p></td></tr><tr><td><p>RJ</p></td><td><p>330580</p></td><td><p>Teresópolis</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| BA | 291955 | Luís Eduardo Magalhães |
+| BA | 293070 | Simões Filho |
+| MA | 210170 | Barreirinhas |
+| MA | 211270 | Vargem Grande |
+| MG | 311380 | Carmésia |
+| PE | 260110 | Araripina |
+| PI | 220400 | Francinópolis |
+| PI | 220480 | Ipiranga do Piauí |
+| PI | 220665 | Morro Cabeça no Tempo |
+| PI | 220730 | Paes Landim |
+| RJ | 330580 | Teresópolis |

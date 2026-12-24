@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65730"
-sha256_texto: "d1e555465dfc44113dbbc62b6c51039b2288097c917794b2596dc2d1c0e5c057"
+sha256_texto: "3e5177293b4222e035e10998bca26b43dd6a7622a944dd931dc3f781e0886e4a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 341, de 12 de junho de 2015
@@ -27,11 +27,24 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA EM SÃO P
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código/TIPI</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FILME  			DE POLIPROPILENO BIORIENTADO:</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TRANSPARENTE  			PLANO OU COEXTRUXADO</p>  		</td>  		<td>  			<p>39202019</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>METALIZADO  			PLANO OU COEXTRUSADO</p>  		</td>  		<td>  			<p>39202019</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>METALIZADO/BRANCO  			PLANO OU COEXTRUSADO</p>  		</td>  		<td>  			<p>39202019</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> OPACO  			BRANCO PLANO OU COEXTRUSADO</p>  		</td>  		<td>  			<p>39202019</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> MATE  			PLANO OU COEXTRUSADO</p>  		</td>  		<td>  			<p>39202019</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> PEROLA/BRANCO  			PLANO OU COEXTRUSADO</p>  		</td>  		<td>  			<p>39202019</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| FILME DE POLIPROPILENO BIORIENTADO: |  |  |
+| TRANSPARENTE PLANO OU COEXTRUXADO | 39202019 | 15% |
+| METALIZADO PLANO OU COEXTRUSADO | 39202019 | 15% |
+| METALIZADO/BRANCO PLANO OU COEXTRUSADO | 39202019 | 15% |
+| OPACO BRANCO PLANO OU COEXTRUSADO | 39202019 | 15% |
+| MATE PLANO OU COEXTRUSADO | 39202019 | 15% |
+| PEROLA/BRANCO PLANO OU COEXTRUSADO | 39202019 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código/TIPI</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p>Embalagem  			impressa personalizada para produtos alimentícios,  			classificados nos capítulos da TIPI (descritos abaixo)  			como: Biscoitos, snacks, café, sorvete, cereais, sache de  			condimentos, sopa, caldo, em bobinas.</p>  		</td>  		<td rowspan="3">  			<p>Embalagem  			para produtos alimentícios</p>  		</td>  		<td>  			<p>39219090</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39201099</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>76071990</p>  		</td>  		<td>  			<p>5%</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Descrição do Produto</td><td>Finalidade</td><td>Código/TIPI</td><td>Alíquota</td></tr>
+<tr><td rowspan="3">Embalagem impressa personalizada para produtos alimentícios, classificados nos capítulos da TIPI (descritos abaixo) como: Biscoitos, snacks, café, sorvete, cereais, sache de condimentos, sopa, caldo, em bobinas.</td><td rowspan="3">Embalagem para produtos alimentícios</td><td>39219090</td><td>15%</td></tr>
+<tr><td>39201099</td><td>15%</td></tr>
+<tr><td>76071990</td><td>5%</td></tr>
+</table>
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

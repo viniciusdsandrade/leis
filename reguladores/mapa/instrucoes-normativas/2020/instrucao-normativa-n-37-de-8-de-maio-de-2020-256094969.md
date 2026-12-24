@@ -43,7 +43,48 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 ## ANEXO I — MODELO DO RELATÓRIO OPERACIONAL
 
-<table><tr></tr><tr><td><p></p></td><td><p>Contratante:</p></td></tr><tr><td></td><td><p>Propriedade:</p></td></tr><tr><td></td><td><p>Localização:</p></td></tr><tr><td></td><td><p>Município: UF:</p></td></tr><tr><td></td><td><p>CNPJ/CPF:</p></td></tr><tr><td><p>Tipo de serviço:</p></td><td><p>Produto</p></td><td><p>Formulação</p></td><td><p>Dosagem</p></td><td><p>Classe Toxicológica</p></td><td><p>Adjuvante</p></td></tr><tr><td><p>Cultura:</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Área (ha):</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Volume (litros ou kg/ha):</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Outros:</p></td><td><p>Receituário Agronômico nº: Emitido em: / /</p></td></tr><tr><td><p>Parâmetros Básicos de Aplicação</p></td><td><p></p></td></tr><tr><td><p>Temperatura Máxima</p></td><td><p></p></td></tr><tr><td><p>Unidade Relativa Mínima</p></td><td><p></p></td></tr><tr><td><p>Velocidade do Vento Máx.</p></td><td><p>Croqui da área com Indicador (®) da direção dos tiros e sentido do vento</p></td></tr><tr><td><p></p></td><td><p>Modelo:</p></td><td><p></p></td></tr><tr><td><p>Equipamento</p></td><td><p>Tipo:</p></td><td><p>N</p></td></tr><tr><td><p></p></td><td><p>Ângulo:</p></td><td><p></p></td></tr><tr><td><p>Altura de vôo:</p></td><td><p>S</p></td></tr><tr><td><p>Largura da faixa:</p></td><td><p></p></td></tr><tr><td><p>Data: / /</p></td><td><p>Coordenadas Geográficas:</p></td></tr><tr><td><p>Nome, assinatura e Conselho do profissional.</p></td><td><p></p></td></tr><tr><td><p>Condições Meteorológicas na Aplicação</p></td></tr><tr><td><p>Data: / /</p></td><td><p>Matutino</p></td><td><p>Vespertino</p></td><td><p>Início da aplicação: : horas</p><p>Término da aplicação: : horas</p></td></tr><tr><td></td><td><p>Inicial</p></td><td><p>Final</p></td><td><p>Inicial</p></td><td><p>Final</p></td><td></td></tr><tr><td><p>Temperatura ºC</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Início da aplicação: : horas</p><p>Término da aplicação: : horas</p></td></tr><tr><td><p>Umid. Relativa %</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Prefixo - Aeronave:</p></td><td><p>Emitiu relatório do DGPS?</p></td></tr><tr><td><p>Veloc. Vento - km/h</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Coordenadas da Pista:</p></td><td><p>( ) Sim ( ) Não</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Data: / /</p></td><td><p>Matutino</p></td><td><p>Vespertino</p></td><td><p>Início da aplicação: : horas</p><p>Término da aplicação: : horas</p></td></tr><tr><td></td><td><p>Inicial</p></td><td><p>Final</p></td><td><p>Inicial</p></td><td><p>Final</p></td><td></td></tr><tr><td><p>Temperatura ºC</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Início da aplicação: : horas</p><p>Término da aplicação: : horas</p></td></tr><tr><td><p>Umid. Relativa %</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Prefixo - Aronave:</p></td><td><p>Emitiu relatório do DGPS?</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Veloc. Vento- km/h</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Coordenadas da Pista:</p></td><td><p>( ) Sim ( ) Não</p></td></tr><tr><td><p>Observações:</p></td></tr><tr><td><p>Data: / /</p></td></tr><tr><td><p></p></td><td><p>Nome, assinatura, Conselho Técnico</p></td></tr><tr><td><p>Agrícola Executor</p></td><td></td></tr><tr><td><p></p></td><td><p>Nome, assinatura, registro profissional</p></td></tr><tr><td><p>Piloto Agrícola</p></td><td></td></tr><tr><td><p></p></td><td><p>Nome, assinatura Proprietário ou Preposto</p></td></tr><tr><td><p>Proprietário ou Preposto</p></td><td></td></tr><tr><td><p>Data: / /</p></td><td><p>Nome, assinatura e CREA do Engº Agrônomo:</p></td></tr></table>
+|  | Contratante: |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Propriedade: |  |  |  |  |  |
+|  | Localização: |  |  |  |  |  |
+|  | Município: UF: |  |  |  |  |  |
+|  | CNPJ/CPF: |  |  |  |  |  |
+| Tipo de serviço: | Produto | Formulação | Dosagem | Classe Toxicológica | Adjuvante |  |
+| Cultura: |  |  |  |  |  |  |
+| Área (ha): |  |  |  |  |  |  |
+| Volume (litros ou kg/ha): |  |  |  |  |  |  |
+| Outros: | Receituário Agronômico nº: Emitido em: / / |  |  |  |  |  |
+| Parâmetros Básicos de Aplicação |  |  |  |  |  |  |
+| Temperatura Máxima |  |  |  |  |  |  |
+| Unidade Relativa Mínima |  |  |  |  |  |  |
+| Velocidade do Vento Máx. | Croqui da área com Indicador (®) da direção dos tiros e sentido do vento |  |  |  |  |  |
+|  | Modelo: |  |  |  |  |  |
+| Equipamento | Tipo: | N |  |  |  |  |
+|  | Ângulo: |  |  |  |  |  |
+| Altura de vôo: | S |  |  |  |  |  |
+| Largura da faixa: |  |  |  |  |  |  |
+| Data: / / | Coordenadas Geográficas: |  |  |  |  |  |
+| Nome, assinatura e Conselho do profissional. |  |  |  |  |  |  |
+| Condições Meteorológicas na Aplicação |  |  |  |  |  |  |
+| Data: / / | Matutino | Vespertino | Início da aplicação: : horas<br>Término da aplicação: : horas |  |  |  |
+|  | Inicial | Final | Inicial | Final |  |  |
+| Temperatura ºC |  |  |  |  | Início da aplicação: : horas<br>Término da aplicação: : horas |  |
+| Umid. Relativa % |  |  |  |  | Prefixo - Aeronave: | Emitiu relatório do DGPS? |
+| Veloc. Vento - km/h |  |  |  |  | Coordenadas da Pista: | ( ) Sim ( ) Não |
+| Data: / / | Matutino | Vespertino | Início da aplicação: : horas<br>Término da aplicação: : horas |  |  |  |
+|  | Inicial | Final | Inicial | Final |  |  |
+| Temperatura ºC |  |  |  |  | Início da aplicação: : horas<br>Término da aplicação: : horas |  |
+| Umid. Relativa % |  |  |  |  | Prefixo - Aronave: | Emitiu relatório do DGPS? |
+| Veloc. Vento- km/h |  |  |  |  | Coordenadas da Pista: | ( ) Sim ( ) Não |
+| Observações: |  |  |  |  |  |  |
+| Data: / / |  |  |  |  |  |  |
+|  | Nome, assinatura, Conselho Técnico |  |  |  |  |  |
+| Agrícola Executor |  |  |  |  |  |  |
+|  | Nome, assinatura, registro profissional |  |  |  |  |  |
+| Piloto Agrícola |  |  |  |  |  |  |
+|  | Nome, assinatura Proprietário ou Preposto |  |  |  |  |  |
+| Proprietário ou Preposto |  |  |  |  |  |  |
+| Data: / / | Nome, assinatura e CREA do Engº Agrônomo: |  |  |  |  |  |
 
 ## ANEXO II — MODELO DE REQUERIMENTO DE AUTORIZAÇÃO PARA PRESTAÇÃO DE SERVIÇOS AEROAGRÍCOLAS
 

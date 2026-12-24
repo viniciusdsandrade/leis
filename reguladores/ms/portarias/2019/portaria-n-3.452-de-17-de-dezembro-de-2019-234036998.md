@@ -49,4 +49,11 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>Nº DE MORADORES</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR R$ ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>350700</p></td><td><p>BOITUVA</p></td><td><p>7010893</p></td><td><p>MUNICIPAL</p></td><td><p>12567</p></td><td><p>SRT II</p></td><td><p>5</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>120.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>COTIA</p></td><td><p>5680328</p></td><td><p>MUNICIPAL</p></td><td><p>12636</p></td><td><p>SRT II</p></td><td><p>10</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>240.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352050</p></td><td><p>INDAIATUBA</p></td><td><p>5530083</p></td><td><p>MUNICIPAL</p></td><td><p>11143</p></td><td><p>SRT II</p></td><td><p>8</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>192.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352050</p></td><td><p>INDAIATUBA</p></td><td><p>5530083</p></td><td><p>MUNICIPAL</p></td><td><p>11106</p></td><td><p>SRT II</p></td><td><p>8</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>192.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353420</p></td><td><p>ORINDIÚVA</p></td><td><p>7073607</p></td><td><p>MUNICIPAL</p></td><td><p>28573</p></td><td><p>SRT II</p></td><td><p>10</p></td><td><p>82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II</p></td><td><p>240.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>984.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | Nº DE MORADORES | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR R$ ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350700 | BOITUVA | 7010893 | MUNICIPAL | 12567 | SRT II | 5 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 120.000,00 |
+| SP | 351300 | COTIA | 5680328 | MUNICIPAL | 12636 | SRT II | 10 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 240.000,00 |
+| SP | 352050 | INDAIATUBA | 5530083 | MUNICIPAL | 11143 | SRT II | 8 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 192.000,00 |
+| SP | 352050 | INDAIATUBA | 5530083 | MUNICIPAL | 11106 | SRT II | 8 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 192.000,00 |
+| SP | 353420 | ORINDIÚVA | 7073607 | MUNICIPAL | 28573 | SRT II | 10 | 82.27 - RESIDÊNCIA TERAPÊUTICA TIPO II | 240.000,00 |
+| TOTAL | 984.000,00 |  |  |  |  |  |  |  |  |

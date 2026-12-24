@@ -23,7 +23,11 @@ A Diretoria do Conselho Federal de Nutricionistas (CFN), no exercício das compe
 
 CFN - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 15.196.174,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 15.196.174,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 7.230.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 7.230.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 22.426.174,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 22.426.174,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 15.196.174,00 | Despesa Corrente: 15.196.174,00 |
+| Receita Capital: 7.230.000,00 | Despesa Capital: 7.230.000,00 |
+| TOTAL: 22.426.174,00 | TOTAL: 22.426.174,00 |
 
 ÉLIDO BONOMO
 

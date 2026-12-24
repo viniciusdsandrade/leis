@@ -29,7 +29,9 @@ Parágrafo Único. As sugestões e comentários previstos no caput serão públi
 
 **Art. 3º** As sugestões de que trata o Art. 2° desta Portaria, tecnicamente fundamentadas, deverão ser apresentadas no formato de planilha editável, conforme exemplo abaixo, e deverão ser enviados para o e-mail: organico.sap@agricultura.gov.br.
 
-<table><tr></tr><tr><td><p>Identificação do artigo, inciso, parágrafo e alínea</p></td><td><p>Texto atual da minuta</p></td><td><p>Redação proposta</p></td><td><p>Justificativa técnica e legal</p></td><td><p>Dados do contribuinte</p></td></tr><tr><td><p>xxxxxxxxxxx</p></td><td><p>xxxxxxxxxxx</p></td><td><p>xxxxxxxxxxx</p></td><td><p>xxxxxxxxxxx</p></td><td><p>xxxxxxxxxxx</p></td></tr></table>
+| Identificação do artigo, inciso, parágrafo e alínea | Texto atual da minuta | Redação proposta | Justificativa técnica e legal | Dados do contribuinte |
+| --- | --- | --- | --- | --- |
+| xxxxxxxxxxx | xxxxxxxxxxx | xxxxxxxxxxx | xxxxxxxxxxx | xxxxxxxxxxx |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a obediência aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

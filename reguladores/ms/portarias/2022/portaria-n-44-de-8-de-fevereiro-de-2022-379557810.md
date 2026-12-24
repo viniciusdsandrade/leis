@@ -41,11 +41,27 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 99 SP 65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente Israelita Bras Hosp Albert Einstein / Hospital Israelita Albert Einstein</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.765.823/0001-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2058391</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Albert Einstein, nº 627, 701, Bairro: Morumbi, São Paulo/SP, CEP: 05.652-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 99 SP 65
+
+I - denominação: Sociedade Beneficente Israelita Bras Hosp Albert Einstein / Hospital Israelita Albert Einstein
+
+II - CNPJ: 60.765.823/0001-30
+
+III - CNES: 2058391
+
+IV - endereço: Avenida Albert Einstein, nº 627, 701, Bairro: Morumbi, São Paulo/SP, CEP: 05.652-900.
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 17 PB 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Provisão Hospital Oftalmológico da Paraíba LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 16.660.436/0001-47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7966822</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Antônio Rabelo Junior, nº 170, Sala 1.101 a 1.110, Bairro: Miramar, João Pessoa/PB, CEP: 58.032-090.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 17 PB 04
+
+I - denominação: Provisão Hospital Oftalmológico da Paraíba LTDA
+
+II - CNPJ: 16.660.436/0001-47
+
+III - CNES: 7966822
+
+IV - endereço: Antônio Rabelo Junior, nº 170, Sala 1.101 a 1.110, Bairro: Miramar, João Pessoa/PB, CEP: 58.032-090.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +71,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 13 SP 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação dos Fornecedores de Cana de Piracicaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 54.384.631/0002-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2087057</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Barão de Valença, nº 716, Bairro: Vila Rezende, Piracicaba/SP, CEP: 13.405-233.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 13 SP 12
+
+I - denominação: Associação dos Fornecedores de Cana de Piracicaba
+
+II - CNPJ: 54.384.631/0002-61
+
+III - CNES: 2087057
+
+IV - endereço: Avenida Barão de Valença, nº 716, Bairro: Vila Rezende, Piracicaba/SP, CEP: 13.405-233.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de rim às equipes de saúde a seguir identificadas:
 
@@ -63,11 +87,47 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 872652 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 885410 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 22 RJ 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 872652 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 885410 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 872652 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 885410 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ.</p></td>     </tr>    </tbody>   </table>
+II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;
+
+III - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;
+
+IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 872652 - RJ;
+
+V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 885410 - RJ;
+
+VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ.
+
+Nº do SNT: 1 01 22 RJ 03
+
+I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;
+
+II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;
+
+III - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;
+
+IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 872652 - RJ;
+
+V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 885410 - RJ;
+
+VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ.
+
+Nº do SNT: 1 01 22 RJ 04
+
+I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;
+
+II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;
+
+III - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;
+
+IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 872652 - RJ;
+
+V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 885410 - RJ;
+
+VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -75,7 +135,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carlos Yuji Nunomura, oftalmologista, CRM 161562 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SP 03
+
+I - responsável técnico: Carlos Yuji Nunomura, oftalmologista, CRM 161562 - SP.
 
 **Art. 5º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -83,7 +145,23 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 13 SP 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Enio Buffolo, cardiologista, CRM 11871 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Joao Nelson Rodrigues Branco, cirurgião cardiovascular, CRM 31854 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Nikkei Tamura, ciurgião geral e torácico, CRM 97288 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rosley Weber Alvarenga Fernandes, cardiologista, CRM 93177 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Milton de Macedo Soares Neto, cardiologista, CRM 45542 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Jose Daniel Braz Cardone, anestesiologista, CRM 119745 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Eduardo Jun Sadatsune, anestesiologista, CRM 131787 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Carlos Alberto Teles, cirurgião cardiovascular, CRM 43581 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 13 SP 30
+
+I - responsável técnico: Enio Buffolo, cardiologista, CRM 11871 - SP;
+
+II - membro: Joao Nelson Rodrigues Branco, cirurgião cardiovascular, CRM 31854 - SP;
+
+III - membro: Nikkei Tamura, ciurgião geral e torácico, CRM 97288 - SP;
+
+IV - membro: Rosley Weber Alvarenga Fernandes, cardiologista, CRM 93177 - SP;
+
+V - membro: Milton de Macedo Soares Neto, cardiologista, CRM 45542 - SP;
+
+VI - membro: Jose Daniel Braz Cardone, anestesiologista, CRM 119745 - SP;
+
+VII - membro: Eduardo Jun Sadatsune, anestesiologista, CRM 131787 - SP;
+
+VIII - membro: Carlos Alberto Teles, cirurgião cardiovascular, CRM 43581 - SP.
 
 **Art. 6º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -91,13 +169,33 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 SP 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luciene Barbosa de Sousa, oftalmologista, CRM 59853 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 SP 53
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 SP 191</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Luisa Hofling de Lima Farah, oftalmologista, CRM 37846 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Michelle de Lima Farah, oftalmologista, CRM 162623 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Murillo Santinello, oftalmologista, CRM 168489 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Julia de Lima Farah, oftalmologista, CRM 168426 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Jorge Agi, oftalmologista, CRM 153619 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Luciene Barbosa de Sousa, oftalmologista, CRM 59853 - SP.
+
+Nº do SNT: 1 11 02 SP 191
+
+I - responsável técnico: Ana Luisa Hofling de Lima Farah, oftalmologista, CRM 37846 - SP;
+
+II - membro: Michelle de Lima Farah, oftalmologista, CRM 162623 - SP;
+
+III - membro: Murillo Santinello, oftalmologista, CRM 168489 - SP;
+
+IV - membro: Julia de Lima Farah, oftalmologista, CRM 168426 - SP;
+
+V - membro: Jorge Agi, oftalmologista, CRM 153619 - SP.
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 PB 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Daniel Alves Montenegro, oftalmologista, CRM 5232 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Camila Vigolvino Lopes Pinto, oftalmologista, CRM 8414 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Aislan Saraiva Tavares, oftalmologista, CRM 6986 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rodrigo Rodrigues Cavalcante Leite, oftalmologista, CRM 7261 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 PB 04
+
+I - responsável técnico: Daniel Alves Montenegro, oftalmologista, CRM 5232 - PB;
+
+II - membro: Camila Vigolvino Lopes Pinto, oftalmologista, CRM 8414 - PB;
+
+III - membro: Aislan Saraiva Tavares, oftalmologista, CRM 6986 - PB;
+
+IV - membro: Rodrigo Rodrigues Cavalcante Leite, oftalmologista, CRM 7261 - PB.
 
 **Art. 7º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

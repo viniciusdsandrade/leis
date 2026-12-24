@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Coribe/BA solicitan
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>CORIBE</p></td><td><p>290910</p></td><td><p>CAPS I</p></td><td><p>7666713</p></td><td><p>RSM-RSME</p></td><td><p>11.254.491/0001-13</p></td><td><p>Municipal</p></td><td><p>4695</p></td><td><p>R$ 339.660,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CORIBE | 290910 | CAPS I | 7666713 | RSM-RSME | 11.254.491/0001-13 | Municipal | 4695 | R$ 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 339.660,00 (trezentos e trinta e nove mil seiscentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado da Bahia e do Município de Coribe.
 

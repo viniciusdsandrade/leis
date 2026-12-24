@@ -27,22 +27,42 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LOJAS AVENIDA S.A</p> </td> <td> <p>00.819.201/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2932014, nome: VAR, versão: 6.45 R001, código MD-5: F8F7B47E55E73BAE5CC956D4190D3DAA *MCASELI</p> </td> </tr><tr><td> <p>COMPUFOUR SOFTWARE LTDA</p> </td> <td> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2992014, nome: Clipp Store, versão: 2015, código MD-5: 466A20E6FDD07215AD61D6B4B570C500 *FISCAL</p> </td> </tr><tr><td> <p>COMPUFOUR SOFTWARE LTDA</p> </td> <td> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3002014, nome: Clipp Cheff, versão: 2015, código MD-5: 1B9131B956F31E03B3121149E5FA4129 *FISCAL</p> </td> </tr><tr><td> <p>COMPUFOUR SOFTWARE LTDA</p> </td> <td> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3012014, nome: Clipp Service, versão: 2015, código MD-5: 3009CC146C7D61AE13C2AB35FCB15687 *FISCAL</p> </td> </tr><tr><td> <p>SORTEE DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>02.169.778/0001-54</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3062014, nome: EMISSOR, versão: 8.0, código MD-5: 8E6E76ABB163081131A929B40170AA4B *EMISSOR</p> </td> </tr><tr><td> <p>VR SOFTWARE LTDA</p> </td> <td> <p>08.076.873/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3072014, nome: VRPDV, versão: 3.12.11, código MD-5: C02D9C98A2FF84237CF89E980323E252*VRPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LOJAS AVENIDA S.A | 00.819.201/0001-15 | Laudo de Análise Funcional de PAF-ECF número: POL2932014, nome: VAR, versão: 6.45 R001, código MD-5: F8F7B47E55E73BAE5CC956D4190D3DAA \*MCASELI |
+| COMPUFOUR SOFTWARE LTDA | 00.445.335/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL2992014, nome: Clipp Store, versão: 2015, código MD-5: 466A20E6FDD07215AD61D6B4B570C500 \*FISCAL |
+| COMPUFOUR SOFTWARE LTDA | 00.445.335/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL3002014, nome: Clipp Cheff, versão: 2015, código MD-5: 1B9131B956F31E03B3121149E5FA4129 \*FISCAL |
+| COMPUFOUR SOFTWARE LTDA | 00.445.335/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL3012014, nome: Clipp Service, versão: 2015, código MD-5: 3009CC146C7D61AE13C2AB35FCB15687 \*FISCAL |
+| SORTEE DESENVOLVIMENTO DE SISTEMAS LTDA | 02.169.778/0001-54 | Laudo de Análise Funcional de PAF-ECF número: POL3062014, nome: EMISSOR, versão: 8.0, código MD-5: 8E6E76ABB163081131A929B40170AA4B \*EMISSOR |
+| VR SOFTWARE LTDA | 08.076.873/0001-90 | Laudo de Análise Funcional de PAF-ECF número: POL3072014, nome: VRPDV, versão: 3.12.11, código MD-5: C02D9C98A2FF84237CF89E980323E252\*VRPDV |
 
 2\. Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DUFRY DO BRASIL DUTY FREE SHOP LTDA.</p> </td> <td> <p>27.197.888/0001-50</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0342014 , nome: PDVDUFRY, versão: 3.56 DF, código MD-5: 3ADB4BB15AD3F289D4BEEFADE062DBB1</p> </td> </tr><tr><td> <p>DUFRY DO BRASIL DUTY FREE SHOP LTDA.</p> </td> <td> <p>27.197.888/0001-50</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0332014 , nome: PDVDUFRY, versão: 3.56 DP, código MD-5: 445DA4F77645F8AF2B56239C351D2685</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DUFRY DO BRASIL DUTY FREE SHOP LTDA. | 27.197.888/0001-50 | Laudo de Análise Funcional de PAF-ECF número: INA0342014 , nome: PDVDUFRY, versão: 3.56 DF, código MD-5: 3ADB4BB15AD3F289D4BEEFADE062DBB1 |
+| DUFRY DO BRASIL DUTY FREE SHOP LTDA. | 27.197.888/0001-50 | Laudo de Análise Funcional de PAF-ECF número: INA0332014 , nome: PDVDUFRY, versão: 3.56 DP, código MD-5: 445DA4F77645F8AF2B56239C351D2685 |
 
 3\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AFIRMAÇÃO CONSULTORIA E DESENVOLVIMENTO DE SOFTWARE LTDA.</p> </td> <td> <p>00.515.317/0001-60</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0392014R1, nome: Cupom Legal , versão: 2014, código MD-5:  ee2ae590f3c83ad01b65f8e62b08bd4b *CupomLegal</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AFIRMAÇÃO CONSULTORIA E DESENVOLVIMENTO DE SOFTWARE LTDA. | 00.515.317/0001-60 | Laudo de Análise Funcional de PAF-ECF número: PRS0392014R1, nome: Cupom Legal , versão: 2014, código MD-5: ee2ae590f3c83ad01b65f8e62b08bd4b \*CupomLegal |
 
 4\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAXWEB TECNOLOGIA DA INFORMACAO LTDA</p> </td> <td> <p>12.188.109/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0442014,  nome: Easy, versão: 1.0,  código MD5:</p> <p>07FAFF4CFD782BB111BD39DE2B876FFA</p> </td> </tr><tr><td> <p>J.VIERA DO NASCIMENTO NETO INFORMÁTICA ME</p> </td> <td> <p>20.672.294/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0532014,  nome: FokusPDV, versão: 1.14.01,  código MD5: 1D24C41F497562701B7B77C458BB642D</p> </td> </tr><tr><td> <p>PORTAL SYSTEM LTDA</p> </td> <td> <p>77.614.717/0001-58</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0552014,  nome: PortalPDV, versão: 1.0.0,  código MD5: 07A192E9A58CEB609023C6F03EA4EA06</p> </td> </tr><tr><td> <p>TERASOFT SISTEMAS EM INFORMÁTICA LTDA</p> </td> <td> <p>09.020.312/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0562014,  nome: SysPAF, versão: 3.1,  código MD5: c8ea87454b4e4b15d76510e8518c9dcd</p> </td> </tr><tr><td> <p>REVOLUTION INFORMÁTICA LTDA</p> </td> <td> <p>03.758.188/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0582014,  nome: REVOL-ECFPAFTEF, versão: 2.5,  código MD5: 60B9FB870980B8B5B61E449C4F84A369</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAXWEB TECNOLOGIA DA INFORMACAO LTDA | 12.188.109/0001-83 | Laudo de Análise Funcional de PAF-ECF número: IFL0442014, nome: Easy, versão: 1.0, código MD5:<br>07FAFF4CFD782BB111BD39DE2B876FFA |
+| J.VIERA DO NASCIMENTO NETO INFORMÁTICA ME | 20.672.294/0001-05 | Laudo de Análise Funcional de PAF-ECF número: IFL0532014, nome: FokusPDV, versão: 1.14.01, código MD5: 1D24C41F497562701B7B77C458BB642D |
+| PORTAL SYSTEM LTDA | 77.614.717/0001-58 | Laudo de Análise Funcional de PAF-ECF número: IFL0552014, nome: PortalPDV, versão: 1.0.0, código MD5: 07A192E9A58CEB609023C6F03EA4EA06 |
+| TERASOFT SISTEMAS EM INFORMÁTICA LTDA | 09.020.312/0001-31 | Laudo de Análise Funcional de PAF-ECF número: IFL0562014, nome: SysPAF, versão: 3.1, código MD5: c8ea87454b4e4b15d76510e8518c9dcd |
+| REVOLUTION INFORMÁTICA LTDA | 03.758.188/0001-20 | Laudo de Análise Funcional de PAF-ECF número: IFL0582014, nome: REVOL-ECFPAFTEF, versão: 2.5, código MD5: 60B9FB870980B8B5B61E449C4F84A369 |
 
 5\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>STARTNET SOLUÇÕES EM INFORMÁTICA LTDA - ME</p> </td> <td> <p>05.273.006/0001-56</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FAE0312014, nome: STARWIN VENDAS, versão: 1.01, código MD-5: 9FEADC16B8BEBE8E116348CD67BC352C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| STARTNET SOLUÇÕES EM INFORMÁTICA LTDA - ME | 05.273.006/0001-56 | Laudo de Análise Funcional de PAF-ECF número FAE0312014, nome: STARWIN VENDAS, versão: 1.01, código MD-5: 9FEADC16B8BEBE8E116348CD67BC352C |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

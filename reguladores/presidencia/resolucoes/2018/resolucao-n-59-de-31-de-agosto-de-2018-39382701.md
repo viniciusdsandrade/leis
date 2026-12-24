@@ -71,7 +71,26 @@ Portanto, atualmente existem setes medidas de defesa comercial em vigor, sendo s
 
 **Tabela 1 - Histórico das Medidas de Defesa comercial para Filmes PET**
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p><strong>Medidas de Defesa Comercial</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ano</strong></p> 			</td> 			<td> 			<p><strong>Países</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2008</p> 			</td> 			<td> 			<p>Índia - Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2009</p> 			</td> 			<td> 			<p>Índia - Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2010</p> 			</td> 			<td> 			<p>Índia - Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2011</p> 			</td> 			<td> 			<p>Índia - Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2012</p> 			</td> 			<td> 			<p>Índia - Tailândia - EAU - México - Turquia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2013</p> 			</td> 			<td> 			<p>Índia - Tailândia - EAU - México - Turquia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2014</p> 			</td> 			<td> 			<p>EAU - México - Turquia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2015</p> 			</td> 			<td> 			<p>EAU - México - Turquia - China - Egito - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2016</p> 			</td> 			<td> 			<p>EAU - México - Turquia - China - Egito - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2017</p> 			</td> 			<td> 			<p>EAU - México - Turquia - China - Egito - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2018</p> 			</td> 			<td> 			<p>EAU - México - Turquia - China - Egito - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2019</p> 			</td> 			<td> 			<p>EAU - México - Turquia - China - Egito - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2020</p> 			</td> 			<td> 			<p>EAU - México - Turquia - China - Egito - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2021</p> 			</td> 			<td> 			<p>EAU - México - Turquia - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2022</p> 			</td> 			<td> 			<p>EAU - México - Turquia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2023</p> 			</td> 			<td> 			<p>EAU - México - Turquia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fonte: CAMEX</p> 			</td> 			<td> 			<p>Elaboração: Seprac/MF</p> 			</td> 		</tr> 	</tbody> </table>
+| **Medidas de Defesa Comercial** |  |
+| --- | --- |
+| **Ano** | **Países** |
+| 2008 | Índia - Tailândia |
+| 2009 | Índia - Tailândia |
+| 2010 | Índia - Tailândia |
+| 2011 | Índia - Tailândia |
+| 2012 | Índia - Tailândia - EAU - México - Turquia |
+| 2013 | Índia - Tailândia - EAU - México - Turquia |
+| 2014 | EAU - México - Turquia |
+| 2015 | EAU - México - Turquia - China - Egito - Índia |
+| 2016 | EAU - México - Turquia - China - Egito - Índia |
+| 2017 | EAU - México - Turquia - China - Egito - Índia |
+| 2018 | EAU - México - Turquia - China - Egito - Índia |
+| 2019 | EAU - México - Turquia - China - Egito - Índia |
+| 2020 | EAU - México - Turquia - China - Egito - Índia |
+| 2021 | EAU - México - Turquia - Índia |
+| 2022 | EAU - México - Turquia |
+| 2023 | EAU - México - Turquia |
+| Fonte: CAMEX | Elaboração: Seprac/MF |
 
 III - Situação de Abastecimento do Mercado Brasileiro de Filmes PET
 
@@ -85,7 +104,22 @@ Quando da aplicação sobre estes três últimos países, houve crescimento das 
 
 **Tabela 2 - Importações das NCMs 3920.62.19, 3920.62.91 e 3920.62.99por países selecionados (US$)**
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p><strong>Ano</strong></p> 			</td> 			<td> 			<p><strong>Índia</strong></p> 			</td> 			<td> 			<p><strong>Tai</strong></p> 			</td> 			<td> 			<p><strong>EAU</strong></p> 			</td> 			<td> 			<p><strong>México</strong></p> 			</td> 			<td> 			<p><strong>Turquia</strong></p> 			</td> 			<td> 			<p><strong>China</strong></p> 			</td> 			<td> 			<p><strong>Egito</strong></p> 			</td> 			<td> 			<p><strong>Bareine</strong></p> 			</td> 			<td> 			<p><strong>Peru</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2004</p> 			</td> 			<td> 			<p>4.604.323</p> 			</td> 			<td> 			<p>198.793</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>7.029</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2005</p> 			</td> 			<td> 			<p>7.105.081</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>36.574</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>100.548</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2006</p> 			</td> 			<td> 			<p>6.214.292</p> 			</td> 			<td> 			<p>87.630</p> 			</td> 			<td> 			<p>311.743</p> 			</td> 			<td> 			<p>1.921</p> 			</td> 			<td> 			<p>323.948</p> 			</td> 			<td> 			<p>105.838</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2007</p> 			</td> 			<td> 			<p>8.082.123</p> 			</td> 			<td> 			<p>755.522</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>22.563</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>226.324</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2008</p> 			</td> 			<td> 			<p>4.725.487</p> 			</td> 			<td> 			<p>552.104</p> 			</td> 			<td> 			<p>9.034.353</p> 			</td> 			<td> 			<p>9.825</p> 			</td> 			<td> 			<p>587.697</p> 			</td> 			<td> 			<p>1.017.650</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2009</p> 			</td> 			<td> 			<p>1.369.346</p> 			</td> 			<td> 			<p>219.811</p> 			</td> 			<td> 			<p>8.043.936</p> 			</td> 			<td> 			<p>6.269.471</p> 			</td> 			<td> 			<p>4.168.308</p> 			</td> 			<td> 			<p>1.334.433</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2010</p> 			</td> 			<td> 			<p>6.328.516</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>5.273.508</p> 			</td> 			<td> 			<p>9.203.394</p> 			</td> 			<td> 			<p>833.444</p> 			</td> 			<td> 			<p>3.492.405</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2011</p> 			</td> 			<td> 			<p>11.111.447</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>4.182.835</p> 			</td> 			<td> 			<p>13.798.295</p> 			</td> 			<td> 			<p>691.192</p> 			</td> 			<td> 			<p>6.462.304</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2012</p> 			</td> 			<td> 			<p>9.081.796</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>3.663.597</p> 			</td> 			<td> 			<p>879.616</p> 			</td> 			<td> 			<p>2.441.734</p> 			</td> 			<td> 			<p>8.166.733</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2013</p> 			</td> 			<td> 			<p>8.295.870</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>938.425</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>350.380</p> 			</td> 			<td> 			<p>3.147.304</p> 			</td> 			<td> 			<p>16.014.245</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>1.052.458</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2014</p> 			</td> 			<td> 			<p>8.133.208</p> 			</td> 			<td> 			<p>46.727</p> 			</td> 			<td> 			<p>461.015</p> 			</td> 			<td> 			<p>3.319</p> 			</td> 			<td> 			<p>214.764</p> 			</td> 			<td> 			<p>2.685.885</p> 			</td> 			<td> 			<p>15.097.084</p> 			</td> 			<td> 			<p>4.210.870</p> 			</td> 			<td> 			<p>7.163.976</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2015</p> 			</td> 			<td> 			<p>3.464.252</p> 			</td> 			<td> 			<p>1.168.380</p> 			</td> 			<td> 			<p>276.632</p> 			</td> 			<td> 			<p>14.675</p> 			</td> 			<td> 			<p>491.312</p> 			</td> 			<td> 			<p>2.428.156</p> 			</td> 			<td> 			<p>3.942.262</p> 			</td> 			<td> 			<p>4.815.926</p> 			</td> 			<td> 			<p>8.252.122</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2016</p> 			</td> 			<td> 			<p>2.258.978</p> 			</td> 			<td> 			<p>1.640.623</p> 			</td> 			<td> 			<p>509.837</p> 			</td> 			<td> 			<p>250.745</p> 			</td> 			<td> 			<p>1.396.275</p> 			</td> 			<td> 			<p>2.533.142</p> 			</td> 			<td> 			<p>639</p> 			</td> 			<td> 			<p>5.526.316</p> 			</td> 			<td> 			<p>15.325.364</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2017</p> 			</td> 			<td> 			<p>2.636.185</p> 			</td> 			<td> 			<p>755.566</p> 			</td> 			<td> 			<p>541.981</p> 			</td> 			<td> 			<p>443.050</p> 			</td> 			<td> 			<p>1.180.389</p> 			</td> 			<td> 			<p>2.314.038</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>5.093.648</p> 			</td> 			<td> 			<p>17.439.067</p> 			</td> 		</tr> 	</tbody> </table>
+| **Ano** | **Índia** | **Tai** | **EAU** | **México** | **Turquia** | **China** | **Egito** | **Bareine** | **Peru** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2004 | 4.604.323 | 198.793 | 0 | 0 | 0 | 7.029 | 0 | 0 | 0 |
+| 2005 | 7.105.081 | 0 | 0 | 36.574 | 0 | 100.548 | 0 | 0 | 0 |
+| 2006 | 6.214.292 | 87.630 | 311.743 | 1.921 | 323.948 | 105.838 | 0 | 0 | 0 |
+| 2007 | 8.082.123 | 755.522 | 0 | 22.563 | 0 | 226.324 | 0 | 0 | 0 |
+| 2008 | 4.725.487 | 552.104 | 9.034.353 | 9.825 | 587.697 | 1.017.650 | 0 | 0 | 0 |
+| 2009 | 1.369.346 | 219.811 | 8.043.936 | 6.269.471 | 4.168.308 | 1.334.433 | 0 | 0 | 0 |
+| 2010 | 6.328.516 | 0 | 5.273.508 | 9.203.394 | 833.444 | 3.492.405 | 0 | 0 | 0 |
+| 2011 | 11.111.447 | 0 | 4.182.835 | 13.798.295 | 691.192 | 6.462.304 | 0 | 0 | 0 |
+| 2012 | 9.081.796 | 0 | 0 | 3.663.597 | 879.616 | 2.441.734 | 8.166.733 | 0 | 0 |
+| 2013 | 8.295.870 | 0 | 938.425 | 0 | 350.380 | 3.147.304 | 16.014.245 | 0 | 1.052.458 |
+| 2014 | 8.133.208 | 46.727 | 461.015 | 3.319 | 214.764 | 2.685.885 | 15.097.084 | 4.210.870 | 7.163.976 |
+| 2015 | 3.464.252 | 1.168.380 | 276.632 | 14.675 | 491.312 | 2.428.156 | 3.942.262 | 4.815.926 | 8.252.122 |
+| 2016 | 2.258.978 | 1.640.623 | 509.837 | 250.745 | 1.396.275 | 2.533.142 | 639 | 5.526.316 | 15.325.364 |
+| 2017 | 2.636.185 | 755.566 | 541.981 | 443.050 | 1.180.389 | 2.314.038 | 0 | 5.093.648 | 17.439.067 |
 
 *Fonte: Comex Stat/MDIC Elaboração: Seprac/MF*
 
@@ -113,7 +147,16 @@ Ademais, ao analisar o potencial exportador das demais origens com participaçã
 
 Tabela 3 - Potencial exportador das origens remanescentes
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Exportadores</p> 			</td> 			<td> 			<p>Valor exportado em 2017 (mil USD)</p> 			</td> 			<td> 			<p>Balança comercial em 2017 (mil USD)</p> 			</td> 			<td> 			<p>Quantidade exportada em 2017 (tonelada)</p> 			</td> 			<td> 			<p>Valor por tonelada (USD/ tonelada)</p> 			</td> 			<td> 			<p>Participações nas exportações mundiais (%)</p> 			</td> 			<td> 			<p>Distância média dos países importadores (km)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coréia</p> 			</td> 			<td> 			<p>966088</p> 			</td> 			<td> 			<p>544872</p> 			</td> 			<td> 			<p>200091</p> 			</td> 			<td> 			<p>4828</p> 			</td> 			<td> 			<p>13.3</p> 			</td> 			<td> 			<p>3470</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estados Unidos</p> 			</td> 			<td> 			<p>548364</p> 			</td> 			<td> 			<p>-230200</p> 			</td> 			<td> 			<p>92580</p> 			</td> 			<td> 			<p>5923</p> 			</td> 			<td> 			<p>7.5</p> 			</td> 			<td> 			<p>6659</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Alemanha</p> 			</td> 			<td> 			<p>538172</p> 			</td> 			<td> 			<p>110187</p> 			</td> 			<td> 			<p>138692</p> 			</td> 			<td> 			<p>3880</p> 			</td> 			<td> 			<p>7.4</p> 			</td> 			<td> 			<p>2286</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipê Chinês</p> 			</td> 			<td> 			<p>414038</p> 			</td> 			<td> 			<p>276941</p> 			</td> 			<td> 			<p>121027</p> 			</td> 			<td> 			<p>3421</p> 			</td> 			<td> 			<p>5.7</p> 			</td> 			<td> 			<p>2847</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia</p> 			</td> 			<td> 			<p>182438</p> 			</td> 			<td> 			<p>99432</p> 			</td> 			<td> 			<p>104567</p> 			</td> 			<td> 			<p>1745</p> 			</td> 			<td> 			<p>2.5</p> 			</td> 			<td> 			<p>4585</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Itália</p> 			</td> 			<td> 			<p>167931</p> 			</td> 			<td> 			<p>-155685</p> 			</td> 			<td> 			<p>65330</p> 			</td> 			<td> 			<p>2571</p> 			</td> 			<td> 			<p>2.3</p> 			</td> 			<td> 			<p>2245</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Uruguai</p> 			</td> 			<td> 			<p>8873</p> 			</td> 			<td> 			<p>7816</p> 			</td> 			<td> 			<p>2166</p> 			</td> 			<td> 			<p>4096</p> 			</td> 			<td> 			<p>0.1</p> 			</td> 			<td> 			<p>4315</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chile</p> 			</td> 			<td> 			<p>8320</p> 			</td> 			<td> 			<p>-11677</p> 			</td> 			<td> 			<p>5048</p> 			</td> 			<td> 			<p>1648</p> 			</td> 			<td> 			<p>0.1</p> 			</td> 			<td> 			<p>6580</p> 			</td> 		</tr> 	</tbody> </table>
+| Exportadores | Valor exportado em 2017 (mil USD) | Balança comercial em 2017 (mil USD) | Quantidade exportada em 2017 (tonelada) | Valor por tonelada (USD/ tonelada) | Participações nas exportações mundiais (%) | Distância média dos países importadores (km) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Coréia | 966088 | 544872 | 200091 | 4828 | 13.3 | 3470 |
+| Estados Unidos | 548364 | -230200 | 92580 | 5923 | 7.5 | 6659 |
+| Alemanha | 538172 | 110187 | 138692 | 3880 | 7.4 | 2286 |
+| Taipê Chinês | 414038 | 276941 | 121027 | 3421 | 5.7 | 2847 |
+| Tailândia | 182438 | 99432 | 104567 | 1745 | 2.5 | 4585 |
+| Itália | 167931 | -155685 | 65330 | 2571 | 2.3 | 2245 |
+| Uruguai | 8873 | 7816 | 2166 | 4096 | 0.1 | 4315 |
+| Chile | 8320 | -11677 | 5048 | 1648 | 0.1 | 6580 |
 
 Ao avaliar as opções, tem-se o seguinte:
 

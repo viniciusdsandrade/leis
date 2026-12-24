@@ -25,6 +25,9 @@ Publicado no DOU de 27.02.15.
 
 **Nº 33 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>MARCELO CASELLATO ME</p> </td> <td> <p>03.138.496/0001-52</p> </td> <td> <p>AVENIDA FRANCISCO JOSE DE CAMARGO ANDRADE, 373, BAIRRO:JD.CHAPADÃO CAMPINAS/SP</p> <p>CEP: 13.070.055</p> </td> </tr><tr><td> <p>PROMOVERDE COMERCIO E SERVICOS DE JARDINAGEM LTDA ME</p> </td> <td> <p>18.607.414/0001-49</p> </td> <td> <p>Rua Rua Almirante Rufino, 1191 Vila União, Fortaleza-CE CEP:60.420-070.</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| MARCELO CASELLATO ME | 03.138.496/0001-52 | AVENIDA FRANCISCO JOSE DE CAMARGO ANDRADE, 373, BAIRRO:JD.CHAPADÃO CAMPINAS/SP<br>CEP: 13.070.055 |
+| PROMOVERDE COMERCIO E SERVICOS DE JARDINAGEM LTDA ME | 18.607.414/0001-49 | Rua Rua Almirante Rufino, 1191 Vila União, Fortaleza-CE CEP:60.420-070. |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

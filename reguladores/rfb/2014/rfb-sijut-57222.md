@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57222/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57222/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57222"
-sha256_texto: "4990ac997ab3bd55ab038e0725b8956c04102fc8f89f8acbc4cefe041d5e407f"
+sha256_texto: "62cb293f5bba6a6167620298e9a6c2f773fb1e1f2e7d3bb805c001e2cb284def"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 22, de 13 de outubro de 2014
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA-RJ, no uso das 
 
 **Art. 1º** - Fica incluído no REGISTRO ESPECIAL nº 07105/0028 em que se inscreve a empresa ECX CACHAÇAS ARTESANAIS LTDA. - ME, CNPJ 10.311.206/0001-96, o produto classificado no TIPI: 2208.40.00, cuja marca comercial está abaixo discriminada:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTOS/MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			WERNECK EXTRA PREMIUM</p>  		</td>  		<td>  			<p>700ml.</p>  		</td>  	</tr>  </table>
+| PRODUTOS/MARCA COMERCIAL | CAPACIDADE |
+| --- | --- |
+| CACHAÇA WERNECK EXTRA PREMIUM | 700ml. |
 
 **Art. 2º** - Este Ato Declaratório somente terá validade após a sua publicação no Diário Oficial da União.
 

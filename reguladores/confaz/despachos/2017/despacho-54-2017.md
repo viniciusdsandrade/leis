@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>APOLLO GESTÃO DE SISTEMAS LTDA.</p> </td> <td> <p>26.186.336/0001-84</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0022017, nome: Sicom, versão: 4.1.0.0, código MD5: 3adb54bf7da697a590ee3d7a74790757</p> <p>*Pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| APOLLO GESTÃO DE SISTEMAS LTDA. | 26.186.336/0001-84 | Laudo de Análise Funcional PAF-ECF número: UFG0022017, nome: Sicom, versão: 4.1.0.0, código MD5: 3adb54bf7da697a590ee3d7a74790757<br>\*Pdv |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TREE TOOLS INFORMÁTICA LTDA</p> </td> <td> <p>82.428.848/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0052017, nome: GESTO PDV, versão: 5.3.7, código MD5: 605ACECF7F3296B49CFE841B1AB6B3F5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TREE TOOLS INFORMÁTICA LTDA | 82.428.848/0001-80 | Laudo de Análise Funcional PAF-ECF número: IFL0052017, nome: GESTO PDV, versão: 5.3.7, código MD5: 605ACECF7F3296B49CFE841B1AB6B3F5 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

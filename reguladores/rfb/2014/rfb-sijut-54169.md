@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54169/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54169/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54169"
-sha256_texto: "78422f269fdcd8d5b82aa0ce917540131c4b799c97fc52a217e1eb03c5954965"
+sha256_texto: "e288573bf1720cff963986a509527705bc44a781cdaf25de27537b6b29a5ab4b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 221, de 15 de julho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 9.714 (nove mil, setecentos e quatorze) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.074</p>  		</td>  		<td>  			<p>179</p>  		</td>  		<td>  			<p>Jack  			Daniel´s – Single Barrel</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 06 garrafas de 750 ml 47 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8.640</p>  		</td>  		<td>  			<p>720</p>  		</td>  		<td>  			<p>Jack  			Daniel´s Black Upright Tin</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 12 garrafas de 1.000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 1.074 | 179 | Jack Daniel´s – Single Barrel | Uísque americano, em caixas de 06 garrafas de 750 ml 47 GL idade até 8 anos. |
+| 8.640 | 720 | Jack Daniel´s Black Upright Tin | Uísque americano, em caixas de 12 garrafas de 1.000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -27,4 +27,64 @@ ANDRÉ NUNES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (ACRÉSCIMO)</p></td></tr><tr><td><p></p></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td></tr><tr><td><p>6.9.0.0.00.00 - Outros Recursos de Longo Prazo</p></td></tr><tr><td><p>6.9.2.0.00.00 - Controladora</p></td></tr><tr><td><p>TOTAL GERAL</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td></tr><tr><td><p></p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (ACRÉSCIMO)</p></td></tr><tr><td><p></p></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td></tr><tr><td><p>6.9.0.0.00.00 - Outros Recursos de Longo Prazo</p></td></tr><tr><td><p>6.9.2.0.00.00 - Controladora</p></td></tr><tr><td><p>TOTAL GERAL</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32365 - Amazonas Geração e Transmissão de Energia S.A. - AmGT</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (ACRÉSCIMO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td></tr><tr><td><p>6.9.0.0.00.00 - Outros Recursos de Longo Prazo</p></td></tr><tr><td><p>6.9.2.0.00.00 - Controladora</p></td></tr><tr><td><p>TOTAL GERAL</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td></tr><tr><td><p></p></td></tr><tr><td><p>ANEXO II</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (REDUÇÃO)</p></td></tr><tr><td><p></p></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td></tr><tr><td><p>TOTAL GERAL</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td></tr><tr><td><p></p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>ANEXO II</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (REDUÇÃO)</p></td></tr><tr><td><p></p></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td></tr><tr><td><p>TOTAL GERAL</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32365 - Amazonas Geração e Transmissão de Energia S.A. - AmGT</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (REDUÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td></tr><tr><td><p>TOTAL GERAL</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td></tr><tr><td><p></p></td></tr></table>
+| ANEXO I |  |
+| --- | --- |
+| PROGRAMA DE TRABALHO (ACRÉSCIMO) |  |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento |  |
+| 6.9.0.0.00.00 - Outros Recursos de Longo Prazo |  |
+| 6.9.2.0.00.00 - Controladora |  |
+| TOTAL GERAL |  |
+| TOTAL DE RECEITAS CORRENTES |  |
+| TOTAL DE RECEITAS DE CAPITAL |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |
+| ANEXO I |  |
+| PROGRAMA DE TRABALHO (ACRÉSCIMO) |  |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento |  |
+| 6.9.0.0.00.00 - Outros Recursos de Longo Prazo |  |
+| 6.9.2.0.00.00 - Controladora |  |
+| TOTAL GERAL |  |
+| TOTAL DE RECEITAS CORRENTES |  |
+| TOTAL DE RECEITAS DE CAPITAL |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |
+| UNIDADE: 32365 - Amazonas Geração e Transmissão de Energia S.A. - AmGT |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO (ACRÉSCIMO) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento |  |
+| 6.9.0.0.00.00 - Outros Recursos de Longo Prazo |  |
+| 6.9.2.0.00.00 - Controladora |  |
+| TOTAL GERAL |  |
+| TOTAL DE RECEITAS CORRENTES |  |
+| TOTAL DE RECEITAS DE CAPITAL |  |
+| ANEXO II |  |
+| PROGRAMA DE TRABALHO (REDUÇÃO) |  |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento |  |
+| 6.1.0.0.00.00 - Recursos Próprios |  |
+| 6.1.1.0.00.00 - Geração Própria |  |
+| TOTAL GERAL |  |
+| TOTAL DE RECEITAS CORRENTES |  |
+| TOTAL DE RECEITAS DE CAPITAL |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |
+| ANEXO II |  |
+| PROGRAMA DE TRABALHO (REDUÇÃO) |  |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento |  |
+| 6.1.0.0.00.00 - Recursos Próprios |  |
+| 6.1.1.0.00.00 - Geração Própria |  |
+| TOTAL GERAL |  |
+| TOTAL DE RECEITAS CORRENTES |  |
+| TOTAL DE RECEITAS DE CAPITAL |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |
+| UNIDADE: 32365 - Amazonas Geração e Transmissão de Energia S.A. - AmGT |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO (REDUÇÃO) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento |  |
+| 6.1.0.0.00.00 - Recursos Próprios |  |
+| 6.1.1.0.00.00 - Geração Própria |  |
+| TOTAL GERAL |  |
+| TOTAL DE RECEITAS CORRENTES |  |
+| TOTAL DE RECEITAS DE CAPITAL |  |

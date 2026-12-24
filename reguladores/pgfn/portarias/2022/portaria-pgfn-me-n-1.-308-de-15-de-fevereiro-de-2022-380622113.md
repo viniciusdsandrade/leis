@@ -205,8 +205,6 @@ O(A) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 Para tanto, informa que deseja parcelar em \_\_\_\_\_\_\_\_\_ prestações as seguintes inscrições:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> </td> 		</tr> 	</tbody> </table>
-
 Em relação ao regime próprio de previdência social, declara que (\_\_) possui (\_\_) não possui.
 
 Na hipótese de possuir regime próprio de previdência social, afirma que atende às condições previstas no art. 115, incisos I a IV do Ato das Disposições Constitucionais Transitórias (juntar informações expedidas no sítio da internet da Secretaria de Previdência, nos termos do art. 5º-C, caput, da Portaria MPS nº 402, de 10 de julho de 2008 ou cópia do protocolo do pedido informando que atende às condições previstas no inciso III deste artigo, nos termos do art. 5º-C, §1º, da Portaria MPS nº 402, de 10 de julho de 2008).

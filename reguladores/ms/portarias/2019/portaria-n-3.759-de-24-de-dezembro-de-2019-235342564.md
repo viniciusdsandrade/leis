@@ -41,4 +41,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>ESTABELECIMENTO DE SAÚDE</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>NUP-SEI</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>MUNICIPAL</p></td><td><p>HOSPITAL UNIVERSITÁRIO DE BRASÍLIA</p></td><td><p>0010510</p></td><td><p>2.334.122,60</p></td><td><p>25000.055484/2018-92</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>MUNICIPAL</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE MACEIÓ</p></td><td><p>2007037</p></td><td><p>1.949.770,47</p></td><td><p>25000.171436/2018-41</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>MUNICIPAL</p></td><td><p>INSTITUTO BRASILEIRO DE CONTROLE DO CÂNCER - IBCC</p></td><td><p>2077590</p></td><td><p>1.796.957,03</p></td><td><p>25000.172180/2018-99</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO | GESTÃO | ESTABELECIMENTO DE SAÚDE | CNES | VALOR ANUAL R$ | NUP-SEI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | MUNICIPAL | HOSPITAL UNIVERSITÁRIO DE BRASÍLIA | 0010510 | 2.334.122,60 | 25000.055484/2018-92 |
+| AL | 270430 | MACEIÓ | MUNICIPAL | SANTA CASA DE MISERICÓRDIA DE MACEIÓ | 2007037 | 1.949.770,47 | 25000.171436/2018-41 |
+| SP | 355030 | SÃO PAULO | MUNICIPAL | INSTITUTO BRASILEIRO DE CONTROLE DO CÂNCER - IBCC | 2077590 | 1.796.957,03 | 25000.172180/2018-99 |

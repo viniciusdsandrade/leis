@@ -37,7 +37,13 @@ FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Andre Luiz Aleluia da Silva, cirurgião geral e cirurgião do aparelho digestivo, CRM 16638 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Avio Mota Brasil Neto, cirurgião geral e cirurgião do aparelho digestivo, CRM 24126 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Daniel Francisco Viriato dos Santos, cirurgião geral, CRM 19656 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 BA 01
+
+X - membro: Andre Luiz Aleluia da Silva, cirurgião geral e cirurgião do aparelho digestivo, CRM 16638 - BA;
+
+XI - membro: Avio Mota Brasil Neto, cirurgião geral e cirurgião do aparelho digestivo, CRM 24126 - BA;
+
+XII - membro: Daniel Francisco Viriato dos Santos, cirurgião geral, CRM 19656 - BA.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

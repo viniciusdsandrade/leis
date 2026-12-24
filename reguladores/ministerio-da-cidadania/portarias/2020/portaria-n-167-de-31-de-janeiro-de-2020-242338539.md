@@ -41,7 +41,9 @@ III - Parecer favorável do conselho municipal de assistência social.
 
 **Art. 3º** Está apto a receber o veículo padronizado no TIPO 2 - Veículo tipo micro-ônibus (zero quilômetro), conforme Unidade da Federação, município e quantidade, especificado na tabela a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE VEÍCULO</p></td><td><p>QUANTIDADE</p></td></tr><tr><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr></table>
+| UF | MUNICÍPIO | TIPO DE VEÍCULO | QUANTIDADE |
+| --- | --- | --- | --- |
+| DF | BRASÍLIA | MICRO-ÔNIBUS | 1 |
 
 **Art. 4º** A entrega e doação do veículo está condicionada à disponibilidade de recursos orçamentários.
 

@@ -21,6 +21,8 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Instituição solicitante</p></td>      <td rowspan="1" colspan="1"><p>Expediente</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ney Robinson Suassuna</p></td>      <td rowspan="1" colspan="1"><p>Senado Federal</p></td>      <td rowspan="1" colspan="1"><p>Ofício Nº 0057/2023PRVPRE da Primeira Vice-Presidência do Senado Federal datado de 1º/03/2023</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>     </tr>    </tbody>   </table>
+| Nome | Instituição solicitante | Expediente | Validade do passaporte |
+| --- | --- | --- | --- |
+| Ney Robinson Suassuna | Senado Federal | Ofício Nº 0057/2023PRVPRE da Primeira Vice-Presidência do Senado Federal datado de 1º/03/2023 | 2 anos |
 
 MAURO VIEIRA

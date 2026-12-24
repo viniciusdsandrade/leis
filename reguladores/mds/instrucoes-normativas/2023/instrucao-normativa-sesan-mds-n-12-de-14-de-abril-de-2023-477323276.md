@@ -75,7 +75,20 @@ Modelo da Tecnologia Social de Acesso à Água nº 21: Cisterna Calçadão de 52
 
 5\. Os valores unitários de referência para celebração de parcerias no âmbito do Programa Cisternas, para a implantação da tecnologia social, são os dispostos na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário Total com ISS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>25.920,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>26.919,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>26.973,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>25.956,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>27.303,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>26.373,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>26.980,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>27.699,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>26.467,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>26.696,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>26.387,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média</p></td>      <td rowspan="1" colspan="1"><p>26.698,18</p></td>     </tr>    </tbody>   </table>
+| Estado | Valor Unitário Total com ISS |
+| --- | --- |
+| Alagoas | 25.920,71 |
+| Bahia | 26.919,74 |
+| Ceará | 26.973,80 |
+| Maranhão | 25.956,32 |
+| Minas Gerais | 27.303,75 |
+| Paraíba | 26.373,23 |
+| Pernambuco | 26.980,32 |
+| Piauí | 27.699,80 |
+| Rio Grande do Norte | 26.467,75 |
+| Rio Grande do Sul | 26.696,93 |
+| Sergipe | 26.387,58 |
+| Média | 26.698,18 |
 
 5.1. Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados junto às entidades executoras deve considerar a exação efetiva do ISS em cada municipalidade.
 

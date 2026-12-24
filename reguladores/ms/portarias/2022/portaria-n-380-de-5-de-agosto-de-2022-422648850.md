@@ -39,11 +39,19 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HLA Diagnóstico LTDA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 01.719.693/0001-30</p><p>CNES: 2711842</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>HLA Diagnóstico LTDA</td><td>CNPJ: 01.719.693/0001-30<br>CNES: 2711842</td></tr>
+</table>
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Estadual de Londrina - Hospital Universitário Regional do Norte do Paraná</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 78.640.489/0003-15</p><p>CNES: 2781859</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Universidade Estadual de Londrina - Hospital Universitário Regional do Norte do Paraná</td><td>CNPJ: 78.640.489/0003-15<br>CNES: 2781859</td></tr>
+</table>
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -51,11 +59,19 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HLA Diagnóstico LTDA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 01.719.693/0001-30</p><p>CNES: 2711842</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>HLA Diagnóstico LTDA</td><td>CNPJ: 01.719.693/0001-30<br>CNES: 2711842</td></tr>
+</table>
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Estadual de Londrina - Hospital Universitário Regional do Norte do Paraná</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 78.640.489/0003-15</p><p>CNES: 2781859</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Universidade Estadual de Londrina - Hospital Universitário Regional do Norte do Paraná</td><td>CNPJ: 78.640.489/0003-15<br>CNES: 2781859</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de 4 (quatro) anos, renováveis por períodos iguais e sucessivos.
 

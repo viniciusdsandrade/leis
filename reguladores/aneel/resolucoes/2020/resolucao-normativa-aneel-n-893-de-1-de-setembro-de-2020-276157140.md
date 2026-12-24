@@ -89,4 +89,8 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ANEXO I Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Módulo</p></td><td rowspan="1" colspan="1"><p>Vigência</p></td><td rowspan="1" colspan="1"><p>Versão aprovada</p></td></tr><tr><td rowspan="1" colspan="1"><p>Consolidação de Resultados</p></td><td rowspan="1" colspan="1"><p>jan/21</p></td><td rowspan="1" colspan="1"><p>2021.1.0</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mecanismo de Compensação de Sobras e Déficits - MCSD</p></td><td rowspan="1" colspan="1"><p>out/20</p></td><td rowspan="1" colspan="1"><p>2020.5.0</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mecanismo de Venda de Excedentes</p></td><td rowspan="1" colspan="1"><p>jan/21</p></td><td rowspan="1" colspan="1"><p>2021.1.0</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Consolidação de Resultados | jan/21 | 2021.1.0 |
+| Mecanismo de Compensação de Sobras e Déficits - MCSD | out/20 | 2020.5.0 |
+| Mecanismo de Venda de Excedentes | jan/21 | 2021.1.0 |

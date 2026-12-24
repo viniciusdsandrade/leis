@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73323/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73323/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73323"
-sha256_texto: "97e9ffb95d59ff069e6acb1752efc041050982e93a82e9222c1bce383ab56b49"
+sha256_texto: "5930f4b94717e43119c03587c9604e77b87adfecb8ad188c349e5a9e20a376ce"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/AQA nº 13, de 25 de abril de 2016
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARARAQUARA/SP, tendo em vista a compe
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			ou Razão Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INDUSTRIA   			RICETTI LIMITADA - ME</p>  		</td>  		<td>  			<p>59.596.155/0001-85</p>  		</td>  		<td>  			<p>13851.720539/2016-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELETRICAMIL  			EQUIPAMENTOS ELETRICOS LTDA -ME</p>  		</td>  		<td>  			<p>59.566.281/0001-97</p>  		</td>  		<td>  			<p>13851.720540/2016-18</p>  		</td>  	</tr>  </table>
+| Nome ou Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| INDUSTRIA RICETTI LIMITADA - ME | 59.596.155/0001-85 | 13851.720539/2016-85 |
+| ELETRICAMIL EQUIPAMENTOS ELETRICOS LTDA -ME | 59.566.281/0001-97 | 13851.720540/2016-18 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

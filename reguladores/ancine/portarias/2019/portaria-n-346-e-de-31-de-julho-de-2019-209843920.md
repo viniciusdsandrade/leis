@@ -21,7 +21,10 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "XDS/External Development Summit", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE nº 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS INTERNACIONAIS 2019</p><p></p><p>XDS/ EXTERNAL DEVELOPMENT SUMMIT</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Flux Game Studio Jogos Digitais LTDA</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS INTERNACIONAIS 2019<br>XDS/ EXTERNAL DEVELOPMENT SUMMIT |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Flux Game Studio Jogos Digitais LTDA |
 
 **Art.2°** Esta Portaria entra em vigor na data de sua publicação.
 

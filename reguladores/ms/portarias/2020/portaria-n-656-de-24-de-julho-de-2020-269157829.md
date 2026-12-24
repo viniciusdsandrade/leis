@@ -39,7 +39,13 @@ HOSPITAL DIA: 12.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Vila Nova Star - Onco Star SP Oncologia LTDA</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 28.290.788/0001-37</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 9735372</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Doutor Alceu de Campos Rodrigues, nº 126, Bairro: Vila Nova Conceição, São Paulo/SP, CEP: 04.544-000.</p></td></tr></table>
+I - denominação: Hospital Vila Nova Star - Onco Star SP Oncologia LTDA
+
+II - CNPJ: 28.290.788/0001-37
+
+III - CNES: 9735372
+
+IV - endereço: Doutor Alceu de Campos Rodrigues, nº 126, Bairro: Vila Nova Conceição, São Paulo/SP, CEP: 04.544-000.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

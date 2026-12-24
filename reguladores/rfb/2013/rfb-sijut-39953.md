@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39953/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39953/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39953"
-sha256_texto: "eb49f218cdc6d209ffccb43ee2228ec2ce62b2129804208ec89fdde5ae734f45"
+sha256_texto: "85859689ed03fedcd6a93444cbe600461941ac6fe81d393599d491d7f03a06b5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 20, de 5 de março de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>81.389.249/0001-32 </p>    </td>    <td>    <p>82.977.018/0001-02 </p>    </td>    <td>    <p>83.846.865/0001-09 </p>    </td>   </tr>   <tr>    <td>    <p>82.850.553/0001-06 </p>    </td>    <td>    <p>83.551.440/0001-64 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 81.389.249/0001-32 | 82.977.018/0001-02 | 83.846.865/0001-09 |
+| --- | --- | --- |
+| 82.850.553/0001-06 | 83.551.440/0001-64 |  |

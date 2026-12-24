@@ -23,7 +23,9 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OCOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1209 - SP</p></td>      <td rowspan="1" colspan="1"><p>Bruna Nestlehner de Lima</p></td>      <td rowspan="1" colspan="1"><p>53.336</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1209 - SP | Bruna Nestlehner de Lima | 53.336 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

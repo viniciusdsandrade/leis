@@ -21,6 +21,18 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 03/2019, publicado no DOU de 29/11/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Química Analítica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Química Analítica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.003319/2022-41</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 03/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Ord Classif Negro</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1°</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Francisco Antonio da Silva Cunha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Elane Santos da Boa Morte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jany Hellen Ferreira de Jesus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4°</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Laís Araújo Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fabio Neves dos Santos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade: Instituto de Química</td></tr>
+<tr><td colspan="2">Departamento: Química Analítica</td><td>Área de Conhecimento: Química Analítica</td></tr>
+<tr><td colspan="2">Classe: Adjunto A</td><td>Regime de Trabalho: DE</td></tr>
+<tr><td colspan="2">Processo: 23066.003319/2022-41</td><td>Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 03/2019</td></tr>
+<tr><td>Ord Classif Geral</td><td>Ord Classif Negro</td><td>Nome</td></tr>
+<tr><td>1°</td><td></td><td>Francisco Antonio da Silva Cunha</td></tr>
+<tr><td>2°</td><td>1º</td><td>Elane Santos da Boa Morte</td></tr>
+<tr><td>3°</td><td></td><td>Jany Hellen Ferreira de Jesus</td></tr>
+<tr><td>4°</td><td></td><td>Laís Araújo Souza</td></tr>
+<tr><td>5º</td><td>2º</td><td>Fabio Neves dos Santos</td></tr>
+</table>
 
 DENISE VIEIRA DA SILVA

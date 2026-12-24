@@ -23,7 +23,9 @@ A SECRETÁRIA DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, SUBSTITUTA, no us
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Avantsec - Prestação de Serviços e Comércio de Produtos de Informática Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no17.625.177/0001-86, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO<strong>S</strong></p></td></tr><tr><td><p>Plataforma de medição e controle de energia</p></td><td><p>AvantMeter FCAMCG (F=1 a 5;C=1 a 100;A=1 a 10;M=1 a 10;C=1 a 25600;G=1 a 5)</p></td></tr></table>
+| PRODUTO | MODELO**S** |
+| --- | --- |
+| Plataforma de medição e controle de energia | AvantMeter FCAMCG (F=1 a 5;C=1 a 100;A=1 a 10;M=1 a 10;C=1 a 25600;G=1 a 5) |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

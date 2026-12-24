@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64261/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64261/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64261"
-sha256_texto: "5f185df002932b1269a9e6b2b87228f7b6b7a90145b71a2d7a366f3268736384"
+sha256_texto: "ca3b077610b8dd1e30fe84a2d4ca18a1ec226044393cd9354a54907659e7e73c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BRA nº 1, de 16 de maio de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM BRASILEIA/AC, no uso
 
 **Art. 1º** Nos termos do que dispõem os §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudante de Despachante Aduaneiro, mantido pela Secretaria da Receita Federal do Brasil, o(s) interessado(s) abaixo identificado(s):
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			do Interessado</p>  		</td>  		<td>  			<p>CPF/nº  			de Registro</p>  		</td>  		<td>  			<p>Nº  			do Processo Administrativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDREU  			LÚCIO COLFERAI</p>  		</td>  		<td>  			<p>814.963.462-20</p>  		</td>  		<td>  			<p>10231.720076/2015-80</p>  		</td>  	</tr>  </table>
+| Nome do Interessado | CPF/nº de Registro | Nº do Processo Administrativo |
+| --- | --- | --- |
+| ANDREU LÚCIO COLFERAI | 814.963.462-20 | 10231.720076/2015-80 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

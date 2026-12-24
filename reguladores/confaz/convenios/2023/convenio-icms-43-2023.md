@@ -31,7 +31,9 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>IITEM</p> </td> <td> <p>RADIOFÁRMACOS, RADIOISÓTOPOS E FÁRMACOS</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF</p> </td> <td> <p>2844.43.90</p> </td> </tr></tbody></table>
+| IITEM | RADIOFÁRMACOS, RADIOISÓTOPOS E FÁRMACOS | NCM/SH |
+| --- | --- | --- |
+| 1 | Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF | 2844.43.90 |
 
 ”.
 

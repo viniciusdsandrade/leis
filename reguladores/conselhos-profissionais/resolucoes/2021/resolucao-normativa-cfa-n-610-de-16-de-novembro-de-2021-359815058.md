@@ -47,11 +47,39 @@ Fica autorizado o parcelamento da anuidade do exercício vigente em até cinco v
 
 **Art. 4º** Os valores das anuidades, taxas e multas devidas por Pessoas Físicas são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Anuidades de Pessoas Físicas</p></td>      <td rowspan="1" colspan="1"><p>Registro Principal</p></td>      <td rowspan="1" colspan="1"><p>Registro Secundário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administrador</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,22</p></td>      <td rowspan="1" colspan="1"><p>R$ 250,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor Público</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bacharel em campo conexo à Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mestres e Doutores</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnólogo</p></td>      <td rowspan="1" colspan="1"><p>R$ 340,54</p></td>      <td rowspan="1" colspan="1"><p>R$170,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sequencial</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Administração (nível médio)</p></td>      <td rowspan="1" colspan="1"><p>R$ 249,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,75</p></td>     </tr>    </tbody>   </table>
+| I - Anuidades de Pessoas Físicas | Registro Principal | Registro Secundário |
+| --- | --- | --- |
+| Administrador | R$ 500,22 | R$ 250,11 |
+| Gestor Público |  |  |
+| Bacharel em campo conexo à Administração |  |  |
+| Mestres e Doutores |  |  |
+| Tecnólogo | R$ 340,54 | R$170,27 |
+| Sequencial |  |  |
+| Técnico em Administração (nível médio) | R$ 249,50 | R$ 124,75 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Taxas</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Registro Profissional com emissão da 1ª via da CIP</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Emissão de 2ª via da Carteira Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Cancelamento de Registro Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 177,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Licença de Registro Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Transferência de Registro Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) RRT (Registro de Responsabilidade Técnica)</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica)</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Certidões (de Regularidade, RCA, Acervo Técnico e outras)</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Visto em documentos expedidos por outros CRAs</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Remessa e Retorno (Processo em grau de recurso)</p></td>      <td rowspan="1" colspan="1"><p>R$ 204,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Cancelamento do Registro de Responsabilidade. Técnica - RRT</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Transferência de Acervo Técnico</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>    </tbody>   </table>
+| II - Taxas | Valor (R$) |
+| --- | --- |
+| a) Registro Profissional com emissão da 1ª via da CIP | R$ 88,34 |
+| b) Emissão de 2ª via da Carteira Profissional | R$ 43,65 |
+| c) Cancelamento de Registro Profissional | R$ 177,13 |
+| d) Licença de Registro Profissional | R$ 43,65 |
+| e) Transferência de Registro Profissional | R$ 43,65 |
+| f) RRT (Registro de Responsabilidade Técnica) | R$ 43,65 |
+| g) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica) | R$ 43,65 |
+| h) Certidões (de Regularidade, RCA, Acervo Técnico e outras) | R$ 43,65 |
+| i) Visto em documentos expedidos por outros CRAs | R$ 43,65 |
+| j) Remessa e Retorno (Processo em grau de recurso) | R$ 204,57 |
+| k) Cancelamento do Registro de Responsabilidade. Técnica - RRT | R$ 43,65 |
+| l) Transferência de Acervo Técnico | R$ 43,65 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Multas</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>a) Exercício ilegal da Profissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a.1) Falta de Registro Profissional no CRA</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a.2) Não Graduado em Administração</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.014,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Sonegação de informações/documentos - Embaraço à Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.014,27</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>III - Multas</td><td>Valor (R$)</td></tr>
+<tr><td colspan="2">a) Exercício ilegal da Profissão</td></tr>
+<tr><td>a.1) Falta de Registro Profissional no CRA</td><td>R$ 500,22</td></tr>
+<tr><td>a.2) Não Graduado em Administração</td><td>R$ 4.014,27</td></tr>
+<tr><td>b) Sonegação de informações/documentos - Embaraço à Fiscalização</td><td>R$ 4.014,27</td></tr>
+</table>
 
 **§ 1º** O valor da taxa prevista na alínea "j" do inciso II refere-se a um único documento, independente do número de folhas, devendo-se multiplicar o valor fixado pelo número de documentos anexados ao requerimento.
 
@@ -65,11 +93,45 @@ Fica autorizado o parcelamento da anuidade do exercício vigente em até cinco v
 
 **Art. 7º** Os valores das anuidades, taxas e multas devidas por Pessoas Jurídicas são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - ANUIDADES DE PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO PRINCIPAL</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO SECUNDÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 687,33</p></td>      <td rowspan="1" colspan="1"><p>R$ 343,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) De R$ 50.000,01 a R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 949,29</p></td>      <td rowspan="1" colspan="1"><p>R$ 474,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) De R$ 200.000,01 a R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.313,56</p></td>      <td rowspan="1" colspan="1"><p>R$ 656,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) De R$ 500.000,01 a R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.818,77</p></td>      <td rowspan="1" colspan="1"><p>R$ 909,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) De R$ 1.000.000,01 a R$ 2.000;000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.513,60</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.256,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) De R$ 2.000.000,01 a R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.476,62</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.738,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Acima de R$ 10.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 4,808,89</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.404,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Empresa Júnior, SEBRAE-UF</p></td>      <td rowspan="1" colspan="1"><p>R$ 699,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 349,90</p></td>     </tr>    </tbody>   </table>
+| I - ANUIDADES DE PESSOAS JURÍDICAS | REGISTRO PRINCIPAL | REGISTRO SECUNDÁRIO |
+| --- | --- | --- |
+| CAPITAL SOCIAL | R$ | R$ |
+| a) Até R$ 50.000,00 | R$ 687,33 | R$ 343,67 |
+| b) De R$ 50.000,01 a R$ 200.000,00 | R$ 949,29 | R$ 474,65 |
+| c) De R$ 200.000,01 a R$ 500.000,00 | R$ 1.313,56 | R$ 656,78 |
+| d) De R$ 500.000,01 a R$ 1.000.000,00 | R$ 1.818,77 | R$ 909,39 |
+| e) De R$ 1.000.000,01 a R$ 2.000;000,00 | R$ 2.513,60 | R$ 1.256,80 |
+| f) De R$ 2.000.000,01 a R$ 10.000.000,00 | R$ 3.476,62 | R$ 1.738,31 |
+| g) Acima de R$ 10.000.000,01 | R$ 4,808,89 | R$ 2.404,45 |
+| h) Empresa Júnior, SEBRAE-UF | R$ 699,80 | R$ 349,90 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>II - TAXAS</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Registro de Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 133,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Cancelamento de Registro de Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 177,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Certidões</p></td>      <td rowspan="1" colspan="1"><p>R$ 133,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica</p></td>      <td rowspan="1" colspan="1"><p>R$ 133,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Visto em documentos fornecidos por outros CRAs (valor por documento)</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Remessa de Retorno (processo em grau de recurso)</p></td>      <td rowspan="1" colspan="1"><p>R$ 204,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Licença de Registro de Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 177,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Transferência de Acervo Técnico</p></td>      <td rowspan="1" colspan="1"><p>R$ 133,47</p></td>     </tr>    </tbody>   </table>
+| II - TAXAS | R$ |
+| --- | --- |
+| a) Registro de Pessoa Jurídica | R$ 133,47 |
+| b) Cancelamento de Registro de Pessoa Jurídica | R$ 177,13 |
+| c) Certidões | R$ 133,47 |
+| d) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica | R$ 133,47 |
+| e) Visto em documentos fornecidos por outros CRAs (valor por documento) | R$ 43,65 |
+| f) Remessa de Retorno (processo em grau de recurso) | R$ 204,57 |
+| g) Licença de Registro de Pessoa Jurídica | R$ 177,13 |
+| h) Transferência de Acervo Técnico | R$ 133,47 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>III - MULTAS</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Falta de registro de Pessoa Jurídica no CRA</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.808,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Conivência com o exercício ilegal da Profissão de Administrador</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.014,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Falta do Administrador Responsável Técnico</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.402,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>d) Pela falta de pagamento da anuidade do CRA, de acordo com as seguintes classes de Capital Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.1) Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 687,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.2) De R$ 50.000,01 a R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 949,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.3) De R$ 200.000,01 a R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.312,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.4) De 500.000,01 a R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.818,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.5) De R$ 1.000.000,01 a R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.513,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.6) De R$ 2.000.000,01 a R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.476,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d.7) Acima de R$ 10.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.808,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Sonegação de informações/documentos-Embaraço à Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.014,27</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>III - MULTAS</td><td>R$</td></tr>
+<tr><td>a) Falta de registro de Pessoa Jurídica no CRA</td><td>R$ 4.808,89</td></tr>
+<tr><td>b) Conivência com o exercício ilegal da Profissão de Administrador</td><td>R$ 4.014,27</td></tr>
+<tr><td>c) Falta do Administrador Responsável Técnico</td><td>R$ 2.402,58</td></tr>
+<tr><td colspan="2">d) Pela falta de pagamento da anuidade do CRA, de acordo com as seguintes classes de Capital Social</td></tr>
+<tr><td>d.1) Até R$ 50.000,00</td><td>R$ 687,33</td></tr>
+<tr><td>d.2) De R$ 50.000,01 a R$ 200.000,00</td><td>R$ 949,29</td></tr>
+<tr><td>d.3) De R$ 200.000,01 a R$ 500.000,00</td><td>R$ 1.312,31</td></tr>
+<tr><td>d.4) De 500.000,01 a R$ 1.000.000,00</td><td>R$ 1.818,77</td></tr>
+<tr><td>d.5) De R$ 1.000.000,01 a R$ 2.000.000,00</td><td>R$ 2.513,60</td></tr>
+<tr><td>d.6) De R$ 2.000.000,01 a R$ 10.000.000,00</td><td>R$ 3.476,62</td></tr>
+<tr><td>d.7) Acima de R$ 10.000.000,01</td><td>R$ 4.808,89</td></tr>
+<tr><td>e) Sonegação de informações/documentos-Embaraço à Fiscalização</td><td>R$ 4.014,27</td></tr>
+</table>
 
 **§ 1º** A pessoa jurídica que não possuir capital social e aquela sem fins lucrativos pagará anuidade com base no inciso I, alínea "a".
 

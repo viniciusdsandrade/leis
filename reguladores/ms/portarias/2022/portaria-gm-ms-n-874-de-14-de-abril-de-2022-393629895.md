@@ -37,4 +37,16 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>MÃE DO RIO</p></td>      <td rowspan="1" colspan="1"><p>1504059</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CONCEIÇÃO DAS ALAGOAS</p></td>      <td rowspan="1" colspan="1"><p>3117306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>CRISTALINA</p></td>      <td rowspan="1" colspan="1"><p>5206206</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>ARACATI</p></td>      <td rowspan="1" colspan="1"><p>2301109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>RITÁPOLIS</p></td>      <td rowspan="1" colspan="1"><p>3156106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>CURIONÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>1502772</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>SANTO ANTÔNIO DO DESCOBERTO</p></td>      <td rowspan="1" colspan="1"><p>5219753</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>VASSOURAS</p></td>      <td rowspan="1" colspan="1"><p>3306206</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SERRO</p></td>      <td rowspan="1" colspan="1"><p>3167103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>CHARQUEADAS</p></td>      <td rowspan="1" colspan="1"><p>4305355</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PANTANO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>4313953</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| PA | MÃE DO RIO | 1504059 |
+| MG | CONCEIÇÃO DAS ALAGOAS | 3117306 |
+| GO | CRISTALINA | 5206206 |
+| CE | ARACATI | 2301109 |
+| MG | RITÁPOLIS | 3156106 |
+| PA | CURIONÓPOLIS | 1502772 |
+| GO | SANTO ANTÔNIO DO DESCOBERTO | 5219753 |
+| RJ | VASSOURAS | 3306206 |
+| MG | SERRO | 3167103 |
+| RS | CHARQUEADAS | 4305355 |
+| RS | PANTANO GRANDE | 4313953 |

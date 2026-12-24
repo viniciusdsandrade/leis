@@ -31,4 +31,8 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>       NOME      </p>     </td>     <td>      <p>       CNPJ      </p>     </td>    </tr><tr><td>      <p>       01.      </p>     </td>     <td>      <p>               FédérationInternationale    de Football Association FIFA        </p><p></p>                  </td>     <td>      <p>       10.454.133/0001-91      </p>     </td>    </tr><tr><td>      <p>       02.      </p>     </td>     <td>      <p>       FIFA World Cup Brazil Assessoria Ltda.      </p>     </td>     <td>      <p>       14.049.141/0001-03      </p>     </td>    </tr><tr><td>      <p>       03.      </p>     </td>     <td>      <p>       HBS BRASIL LTDA.      </p>     </td>     <td>      <p>       13.553.216/0001-26      </p>     </td>    </tr></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 01. | FédérationInternationale de Football Association FIFA | 10.454.133/0001-91 |
+| 02. | FIFA World Cup Brazil Assessoria Ltda. | 14.049.141/0001-03 |
+| 03. | HBS BRASIL LTDA. | 13.553.216/0001-26 |

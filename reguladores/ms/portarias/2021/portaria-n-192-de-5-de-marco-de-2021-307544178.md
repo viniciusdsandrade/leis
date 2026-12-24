@@ -37,4 +37,15 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>SECRETARIA DE ESTADO DA SAÚDE DE SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.536.929,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>280030</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.094.255,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>280210</p></td>      <td rowspan="1" colspan="1"><p>ESTANCIA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 205.091,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>280290</p></td>      <td rowspan="1" colspan="1"><p>ITABAIANA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 354.701,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>280350</p></td>      <td rowspan="1" colspan="1"><p>LAGARTO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 217.026,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>280480</p></td>      <td rowspan="1" colspan="1"><p>NOSSA SENHORA DO SOCORRO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 287.734,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>280570</p></td>      <td rowspan="1" colspan="1"><p>PROPRIA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 132.739,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.828.477,79</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>VALOR</td></tr>
+<tr><td>SE</td><td>280000</td><td>SECRETARIA DE ESTADO DA SAÚDE DE SERGIPE</td><td>ESTADUAL</td><td>R$ 1.536.929,90</td></tr>
+<tr><td></td><td>280030</td><td>ARACAJU</td><td>MUNICIPAL</td><td>R$ 1.094.255,04</td></tr>
+<tr><td></td><td>280210</td><td>ESTANCIA</td><td>MUNICIPAL</td><td>R$ 205.091,31</td></tr>
+<tr><td></td><td>280290</td><td>ITABAIANA</td><td>MUNICIPAL</td><td>R$ 354.701,50</td></tr>
+<tr><td></td><td>280350</td><td>LAGARTO</td><td>MUNICIPAL</td><td>R$ 217.026,29</td></tr>
+<tr><td></td><td>280480</td><td>NOSSA SENHORA DO SOCORRO</td><td>MUNICIPAL</td><td>R$ 287.734,25</td></tr>
+<tr><td></td><td>280570</td><td>PROPRIA</td><td>MUNICIPAL</td><td>R$ 132.739,50</td></tr>
+<tr><td colspan="4">TOTAL</td><td>R$ 3.828.477,79</td></tr>
+</table>

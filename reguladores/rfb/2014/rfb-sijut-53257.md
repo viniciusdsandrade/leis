@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53257/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53257/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53257"
-sha256_texto: "82fd37001d914d57ba2e0a66d9f6e424fc1ceeb759b0485ae43d28bfe4b6a021"
+sha256_texto: "e5dd9c20149f5316a46053ff54e412192533938bee070800930822e6dd2f453e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 122, de 10 de junho de 2014
@@ -25,7 +25,11 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.470/2014, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>12448.721887/2014-15</p>  			</td>  			<td>  				<p>01.620.154/0001-49</p>  			</td>  			<td>  				<p>SÓ  				FAMÍLIA REPRESENTAÇÕES TELECOMUNICAÇÃO  				E INFORMÁTICA LTDA. - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.730369/2013-01</p>  			</td>  			<td>  				<p>17.027.645/0001-10</p>  			</td>  			<td>  				<p>BRAVO  				SOLUÇÕES EMPRESARIAIS LTDA. - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16646.720050/2014-65</p>  			</td>  			<td>  				<p>07.583.034/0001-03</p>  			</td>  			<td>  				<p>R4-502  				TRANSPORTES LTDA. - ME</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.721887/2014-15 | 01.620.154/0001-49 | SÓ FAMÍLIA REPRESENTAÇÕES TELECOMUNICAÇÃO E INFORMÁTICA LTDA. - ME |
+| 12448.730369/2013-01 | 17.027.645/0001-10 | BRAVO SOLUÇÕES EMPRESARIAIS LTDA. - ME |
+| 16646.720050/2014-65 | 07.583.034/0001-03 | R4-502 TRANSPORTES LTDA. - ME |
 
 **Art.2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

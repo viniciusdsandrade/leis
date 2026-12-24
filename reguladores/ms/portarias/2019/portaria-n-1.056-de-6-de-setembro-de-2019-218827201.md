@@ -33,7 +33,15 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos de Unidade de Terapia Intensiva (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>DF</p></td></tr><tr><td><p>Município</p></td><td><p>Brasília</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOME HOSPITAL ORTOPÉDICO E MEDICINA ESPECIALIZADA</p></td></tr><tr><td><p>Gestão</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>CNES / IBGE</p></td><td><p>6243495 / 530010</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>03 LEITOS UTI II ADULTO - Cód. 26.01</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>03 LEITOS UTI II ADULTO - Cód. 26.01</p></td></tr><tr><td><p>TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>00 LEITOS UTI II ADULTO - Cód. 26.01</p></td></tr></table>
+| UF | DF |
+| --- | --- |
+| Município | Brasília |
+| Estabelecimento | HOME HOSPITAL ORTOPÉDICO E MEDICINA ESPECIALIZADA |
+| Gestão | ESTADUAL |
+| CNES / IBGE | 6243495 / 530010 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 03 LEITOS UTI II ADULTO - Cód. 26.01 |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 03 LEITOS UTI II ADULTO - Cód. 26.01 |
+| TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 00 LEITOS UTI II ADULTO - Cód. 26.01 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

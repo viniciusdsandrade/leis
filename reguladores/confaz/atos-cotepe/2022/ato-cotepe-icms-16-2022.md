@@ -31,7 +31,15 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estados de Sã
 
 “
 
-<table><tbody><tr><td colspan="7"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2"> <p>TIPO DE ETANOL</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> <td rowspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td rowspan="2"> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>EAC</p> </td> <td> <p>EHC</p> </td> </tr><tr><td> <p>354</p> </td> <td> <p>SP</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>08.070.508/0164-14</p> </td> <td> <p>181.499.410.113</p> </td> <td> <p>RAIZEN ENERGIA S.A</p> </td> </tr><tr><td> <p>355</p> </td> <td> <p>SP</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>09.538.989/0004-09</p> </td> <td> <p>503.122.867.118</p> </td> <td> <p>RAIZEN CAARAPÓ AÇUCAR E ÁLCOOL LTDA</p> </td> </tr><tr><td> <p>356</p> </td> <td> <p>SP</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>09.538.989/0007-51</p> </td> <td> <p>731.034.180.118</p> </td> <td> <p>RAIZEN CAARAPÓ AÇUCAR E ÁLCOOL LTDA</p> </td> </tr><tr><td> <p>357</p> </td> <td> <p>SP</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>09.538.989/0006-70</p> </td> <td> <p>436.031.790.113</p> </td> <td> <p>RAIZEN CAARAPÓ AÇUCAR E ÁLCOOL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">UF</td><td colspan="2">TIPO DE ETANOL</td><td rowspan="2">CNPJ</td><td rowspan="2">INSCRIÇÃO ESTADUAL</td><td rowspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>EAC</td><td>EHC</td></tr>
+<tr><td>354</td><td>SP</td><td>SIM</td><td>SIM</td><td>08.070.508/0164-14</td><td>181.499.410.113</td><td>RAIZEN ENERGIA S.A</td></tr>
+<tr><td>355</td><td>SP</td><td>SIM</td><td>SIM</td><td>09.538.989/0004-09</td><td>503.122.867.118</td><td>RAIZEN CAARAPÓ AÇUCAR E ÁLCOOL LTDA</td></tr>
+<tr><td>356</td><td>SP</td><td>SIM</td><td>SIM</td><td>09.538.989/0007-51</td><td>731.034.180.118</td><td>RAIZEN CAARAPÓ AÇUCAR E ÁLCOOL LTDA</td></tr>
+<tr><td>357</td><td>SP</td><td>SIM</td><td>SIM</td><td>09.538.989/0006-70</td><td>436.031.790.113</td><td>RAIZEN CAARAPÓ AÇUCAR E ÁLCOOL LTDA</td></tr>
+</table>
 
 ”.
 

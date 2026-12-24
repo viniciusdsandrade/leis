@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3398/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3398/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3398"
-sha256_texto: "4563cc14909c013f962ce29ac487363e128c97ea6a9b92e15c92b7021e7e0044"
+sha256_texto: "874f62375e39935394e12fdc995df3c91f45184f31e047f8e119c5641ad1fd58"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 6, de 18 de janeiro de 2002
@@ -27,7 +27,11 @@ A COORDENADORA-GERAL DE ADMINISTRAÇÃO ADUANEIRA, no uso de suas atribuições 
 
 Evento Período "Regata Oceânica Volvo Ocean Race" de 19/02 a 09/03/2002 "Grande Prêmio do Brasil de Formula 1" de 28/03 a 31/03/2002 "Grande Prêmio do Brasil de Formula 3000" de 29/03 a 30/03/2002
 
-<table>   <tbody><tr>     <td>    <p>Evento</p>      </td>    <td>    <p>Período</p>      </td>    </tr>   <tr>     <td>    <p>"Regata Oceânica Volvo Ocean Race"</p>      </td>    <td>    <p>de 19/02 a 09/03/2002</p>      </td>    </tr>   <tr>     <td>    <p>"Grande Prêmio do Brasil de Formula 1"</p>      </td>    <td>    <p>de 28/03 a 31/03/2002</p>      </td>    </tr>   <tr>     <td>    <p>"Grande Prêmio do Brasil de Formula 3000"</p>      </td>    <td>    <p>de 29/03 a 30/03/2002</p>           </td>     </tr>  </tbody></table>
+| Evento | Período |
+| --- | --- |
+| "Regata Oceânica Volvo Ocean Race" | de 19/02 a 09/03/2002 |
+| "Grande Prêmio do Brasil de Formula 1" | de 28/03 a 31/03/2002 |
+| "Grande Prêmio do Brasil de Formula 3000" | de 29/03 a 30/03/2002 |
 
 **Art. 2º** Este Ato Declaratório entra em vigor na data de sua publicação.
 

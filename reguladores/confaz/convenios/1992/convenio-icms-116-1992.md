@@ -37,7 +37,12 @@ CONVÊNIO
 
 Ficam os Estados e o Distrito Federal autorizados a alterar o percentual de redução da base de cálculo do ICMS dos produtos a seguir relacionados, constantes da lista anexa ao Convênio ICM 07/89 , de 27 de fevereiro de 1989, incorporada ao Convênio ICMS 15/91 , de 15 de abril de 1991, para até 100% (cem por cento).
 
-<table><tr><td>            <p>     MERCADORIAS    </p>   </td>   <td>            <p>     CÓDIGO NBM/SH    </p>   </td>  </tr><tr><td>            <p>     Painéis de partículas e painéis semelhantes, de madeiras ou de outras matérias lenhosas, mesmo aglomeradas com resinas ou com outros aglutinantes orgânicos;    </p>   </td>   <td>            <p>     4410    </p>   </td>  </tr><tr><td>            <p>     Painéis de fibras de madeira ou de outras matérias lenhosas, mesmo aglomeradas com resinas ou com outros aglutinantes orgânicos;    </p>   </td>   <td>            <p>     4411    </p>   </td>  </tr><tr><td>            <p>     Madeira compensada ou (contraplacada), madeira folheada, e madeiras estratificadas semelhantes;    </p>   </td>   <td>            <p>     4412    </p>   </td>  </tr><tr><td>            <p>     Madeira "densificada" em blocos, pranchas, lâminas ou perfis.    </p>   </td>   <td>            <p>     4413.00    </p>   </td>  </tr></table>
+| MERCADORIAS | CÓDIGO NBM/SH |
+| --- | --- |
+| Painéis de partículas e painéis semelhantes, de madeiras ou de outras matérias lenhosas, mesmo aglomeradas com resinas ou com outros aglutinantes orgânicos; | 4410 |
+| Painéis de fibras de madeira ou de outras matérias lenhosas, mesmo aglomeradas com resinas ou com outros aglutinantes orgânicos; | 4411 |
+| Madeira compensada ou (contraplacada), madeira folheada, e madeiras estratificadas semelhantes; | 4412 |
+| Madeira "densificada" em blocos, pranchas, lâminas ou perfis. | 4413.00 |
 
 **Cláusula segunda**
 

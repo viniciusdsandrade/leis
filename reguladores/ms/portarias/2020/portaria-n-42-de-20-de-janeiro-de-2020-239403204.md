@@ -35,7 +35,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 12 19 SC 04</p></td></tr><tr><td><p>III - membro: Adriana Ferraz, ortopedista e traumatologista, CRM 15877.</p></td></tr></table>
+Nº do SNT 1 12 19 SC 04
+
+III - membro: Adriana Ferraz, ortopedista e traumatologista, CRM 15877.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

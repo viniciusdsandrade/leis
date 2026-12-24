@@ -33,7 +33,12 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>44000 Ministério do Meio Ambiente</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>127.000</p></td><td><p>132.000</p></td><td><p>132.000</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>5.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td></tr><tr><td><p>Total</p></td><td><p>142.000</p></td><td><p>152.000</p></td><td><p>152.000</p></td></tr></table>
+| ÓRGÃOS | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- |
+| 44000 Ministério do Meio Ambiente | 10.000 | 10.000 | 10.000 |
+| 52000 Ministério da Defesa | 127.000 | 132.000 | 132.000 |
+| 55000 Ministério da Cidadania | 5.000 | 10.000 | 10.000 |
+| Total | 142.000 | 152.000 | 152.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +50,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>44000 Ministério do Meio Ambiente</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>127.000</p></td><td><p>132.000</p></td><td><p>132.000</p></td></tr><tr><td><p>Total</p></td><td><p>137.000</p></td><td><p>142.000</p></td><td><p>142.000</p></td></tr></table>
+| ÓRGÃOS | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- |
+| 44000 Ministério do Meio Ambiente | 10.000 | 10.000 | 10.000 |
+| 52000 Ministério da Defesa | 127.000 | 132.000 | 132.000 |
+| Total | 137.000 | 142.000 | 142.000 |
 
 1\. Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,6 +66,8 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>5.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td></tr></table>
+| ÓRGÃOS | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- |
+| 55000 Ministério da Cidadania | 5.000 | 10.000 | 10.000 |
 
 1\. Exclui emendas impositivas.

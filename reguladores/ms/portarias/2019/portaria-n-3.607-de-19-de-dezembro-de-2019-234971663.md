@@ -47,4 +47,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA SAIPS</p></td><td><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td><td><p>TOTAL ANUAL R$</p></td></tr><tr><td><p>520030</p></td><td><p>GO</p></td><td><p>ALEXÂNIA</p></td><td><p>6929869</p></td><td><p>USB</p></td><td><p>MUNICIPAL</p></td><td><p>104203</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td><td><p>263.028,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | DESCRIÇÃO | GESTÃO | PROPOSTA SAIPS | CÓDIGO DE INCENTIVO HABILITAÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ | TOTAL ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 520030 | GO | ALEXÂNIA | 6929869 | USB | MUNICIPAL | 104203 | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 157.500,00 | 105.528,00 | 263.028,00 |

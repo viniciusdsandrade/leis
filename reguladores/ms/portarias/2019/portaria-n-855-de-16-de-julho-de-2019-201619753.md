@@ -27,7 +27,11 @@ Considerando a Portaria nº 3.485/GM/MS de 18 de dezembro de 2017, que estabelec
 
 **Art.1º** Fica alterado o atributo referente ao valor do medicamento pertencente ao Componente Especializado da Assistência Farmacêutica - CEAF, conforme se segue:
 
-<table><tr></tr><tr><td><p>Procedimento Código/Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.02.001-5 DEFERASIROX 125 MG (POR COMPRIMIDO)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.02.002-3 DEFERASIROX 250 MG (POR COMPRIMIDO)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.02.003-1 DEFERASIROX 500 MG (POR COMPRIMIDO)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr></table>
+| Procedimento Código/Nome | Alterações |
+| --- | --- |
+| 06.04.02.001-5 DEFERASIROX 125 MG (POR COMPRIMIDO) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 06.04.02.002-3 DEFERASIROX 250 MG (POR COMPRIMIDO) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 06.04.02.003-1 DEFERASIROX 500 MG (POR COMPRIMIDO) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência agosto de 2019.
 

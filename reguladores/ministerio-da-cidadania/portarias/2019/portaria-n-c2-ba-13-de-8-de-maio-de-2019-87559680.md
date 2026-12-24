@@ -39,4 +39,48 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>NOME</p></td><td><p>DATA DE PREENCHIMENTO</p></td><td><p>VAGAS</p></td></tr><tr><td><p>1</p></td><td><p>AL</p></td><td><p>Paulo Jacinto</p></td><td><p>30/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>2</p></td><td><p>AL</p></td><td><p>Viçosa</p></td><td><p>09/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>3</p></td><td><p>AM</p></td><td><p>Autazes</p></td><td><p>24/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>4</p></td><td><p>AM</p></td><td><p>Canutama</p></td><td><p>09/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>5</p></td><td><p>AM</p></td><td><p>Novo Aripuanã</p></td><td><p>30/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>Água Fria</p></td><td><p>01/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Camamu</p></td><td><p>03/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>8</p></td><td><p>BA</p></td><td><p>Condeúba</p></td><td><p>01/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>BA</p></td><td><p>Elísio Medrado</p></td><td><p>08/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>10</p></td><td><p>BA</p></td><td><p>Ibicuí</p></td><td><p>02/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>BA</p></td><td><p>Itambé</p></td><td><p>10/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>12</p></td><td><p>BA</p></td><td><p>Lapão</p></td><td><p>16/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>13</p></td><td><p>BA</p></td><td><p>Tanhaçu</p></td><td><p>24/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>14</p></td><td><p>BA</p></td><td><p>Valente</p></td><td><p>25/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>15</p></td><td><p>CE</p></td><td><p>Baixio</p></td><td><p>23/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>16</p></td><td><p>MA</p></td><td><p>Bequimão</p></td><td><p>30/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>17</p></td><td><p>MG</p></td><td><p>Mantena</p></td><td><p>10/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>18</p></td><td><p>MG</p></td><td><p>Porteirinha</p></td><td><p>04/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>19</p></td><td><p>PA</p></td><td><p>Aurora do Pará</p></td><td><p>09/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>20</p></td><td><p>PA</p></td><td><p>Breves</p></td><td><p>02/04/2019</p></td><td><p>200</p></td></tr><tr><td><p>21</p></td><td><p>PB</p></td><td><p>Aparecida</p></td><td><p>09/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>22</p></td><td><p>PB</p></td><td><p>Juru</p></td><td><p>24/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>23</p></td><td><p>PB</p></td><td><p>Triunfo</p></td><td><p>30/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>24</p></td><td><p>PE</p></td><td><p>Orocó</p></td><td><p>24/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>25</p></td><td><p>PE</p></td><td><p>Trindade</p></td><td><p>02/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>26</p></td><td><p>PE</p></td><td><p>Verdejante</p></td><td><p>26/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>27</p></td><td><p>PI</p></td><td><p>Beneditinos</p></td><td><p>24/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>28</p></td><td><p>PI</p></td><td><p>Campo Alegre do Fidalgo</p></td><td><p>24/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>29</p></td><td><p>PI</p></td><td><p>Lagoa do Piauí</p></td><td><p>02/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>30</p></td><td><p>PI</p></td><td><p>Nazária</p></td><td><p>09/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>31</p></td><td><p>PI</p></td><td><p>Pio IX</p></td><td><p>23/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>32</p></td><td><p>PR</p></td><td><p>Francisco Beltrão</p></td><td><p>01/04/2019</p></td><td><p>200</p></td></tr><tr><td><p>33</p></td><td><p>RJ</p></td><td><p>Vassouras</p></td><td><p>02/04/2019</p></td><td><p>150</p></td></tr><tr><td><p>34</p></td><td><p>RN</p></td><td><p>Carnaubais</p></td><td><p>12/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>35</p></td><td><p>RN</p></td><td><p>Cruzeta</p></td><td><p>02/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>36</p></td><td><p>RN</p></td><td><p>Felipe Guerra</p></td><td><p>26/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>37</p></td><td><p>RN</p></td><td><p>Lajes Pintadas</p></td><td><p>04/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>38</p></td><td><p>RN</p></td><td><p>Martins</p></td><td><p>17/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>39</p></td><td><p>RN</p></td><td><p>Triunfo Potiguar</p></td><td><p>12/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>40</p></td><td><p>SE</p></td><td><p>Japoatã</p></td><td><p>01/04/2019</p></td><td><p>100</p></td></tr><tr><td><p>41</p></td><td><p>SP</p></td><td><p>Panorama</p></td><td><p>23/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>42</p></td><td><p>TO</p></td><td><p>Aguiarnópolis</p></td><td><p>25/04/2019</p></td><td><p>50</p></td></tr><tr><td><p>43</p></td><td><p>TO</p></td><td><p>Tocantínia</p></td><td><p>11/04/2019</p></td><td><p>100</p></td></tr></table>
+| ITEM | UF | NOME | DATA DE PREENCHIMENTO | VAGAS |
+| --- | --- | --- | --- | --- |
+| 1 | AL | Paulo Jacinto | 30/04/2019 | 100 |
+| 2 | AL | Viçosa | 09/04/2019 | 150 |
+| 3 | AM | Autazes | 24/04/2019 | 150 |
+| 4 | AM | Canutama | 09/04/2019 | 100 |
+| 5 | AM | Novo Aripuanã | 30/04/2019 | 150 |
+| 6 | BA | Água Fria | 01/04/2019 | 100 |
+| 7 | BA | Camamu | 03/04/2019 | 150 |
+| 8 | BA | Condeúba | 01/04/2019 | 100 |
+| 9 | BA | Elísio Medrado | 08/04/2019 | 50 |
+| 10 | BA | Ibicuí | 02/04/2019 | 100 |
+| 11 | BA | Itambé | 10/04/2019 | 50 |
+| 12 | BA | Lapão | 16/04/2019 | 150 |
+| 13 | BA | Tanhaçu | 24/04/2019 | 150 |
+| 14 | BA | Valente | 25/04/2019 | 150 |
+| 15 | CE | Baixio | 23/04/2019 | 50 |
+| 16 | MA | Bequimão | 30/04/2019 | 100 |
+| 17 | MG | Mantena | 10/04/2019 | 150 |
+| 18 | MG | Porteirinha | 04/04/2019 | 100 |
+| 19 | PA | Aurora do Pará | 09/04/2019 | 150 |
+| 20 | PA | Breves | 02/04/2019 | 200 |
+| 21 | PB | Aparecida | 09/04/2019 | 50 |
+| 22 | PB | Juru | 24/04/2019 | 100 |
+| 23 | PB | Triunfo | 30/04/2019 | 100 |
+| 24 | PE | Orocó | 24/04/2019 | 100 |
+| 25 | PE | Trindade | 02/04/2019 | 100 |
+| 26 | PE | Verdejante | 26/04/2019 | 100 |
+| 27 | PI | Beneditinos | 24/04/2019 | 100 |
+| 28 | PI | Campo Alegre do Fidalgo | 24/04/2019 | 50 |
+| 29 | PI | Lagoa do Piauí | 02/04/2019 | 50 |
+| 30 | PI | Nazária | 09/04/2019 | 100 |
+| 31 | PI | Pio IX | 23/04/2019 | 100 |
+| 32 | PR | Francisco Beltrão | 01/04/2019 | 200 |
+| 33 | RJ | Vassouras | 02/04/2019 | 150 |
+| 34 | RN | Carnaubais | 12/04/2019 | 100 |
+| 35 | RN | Cruzeta | 02/04/2019 | 50 |
+| 36 | RN | Felipe Guerra | 26/04/2019 | 50 |
+| 37 | RN | Lajes Pintadas | 04/04/2019 | 50 |
+| 38 | RN | Martins | 17/04/2019 | 50 |
+| 39 | RN | Triunfo Potiguar | 12/04/2019 | 50 |
+| 40 | SE | Japoatã | 01/04/2019 | 100 |
+| 41 | SP | Panorama | 23/04/2019 | 50 |
+| 42 | TO | Aguiarnópolis | 25/04/2019 | 50 |
+| 43 | TO | Tocantínia | 11/04/2019 | 100 |

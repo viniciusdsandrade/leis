@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141938/2023-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.647.002-XX</p></td>      <td rowspan="1" colspan="1"><p>ANNA LETYCIA DA COSTA GADELHA</p></td>      <td rowspan="1" colspan="1"><p>5205618</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>ÁGUAS LINDAS DE GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138170/2023-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.889.201-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCIA EUGENIA MORAIS DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4305930</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>ALVORADA</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141938/2023-12 | XXX.647.002-XX | ANNA LETYCIA DA COSTA GADELHA | 5205618 | GO | ÁGUAS LINDAS DE GOIÁS | 04/12/2023 |
+| 25000.138170/2023-91 | XXX.889.201-XX | MARCIA EUGENIA MORAIS DOS SANTOS | 4305930 | RS | ALVORADA | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141938/2023-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.647.002-XX</p></td>      <td rowspan="1" colspan="1"><p>ANNA LETYCIA DA COSTA GADELHA</p></td>      <td rowspan="1" colspan="1"><p>4306287</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>ALVORADA</p></td>      <td rowspan="1" colspan="1"><p>29/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138170/2023-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.889.201-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCIA EUGENIA MORAIS DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5205724</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>ÁGUAS LINDAS DE GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>31/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141938/2023-12 | XXX.647.002-XX | ANNA LETYCIA DA COSTA GADELHA | 4306287 | RS | ALVORADA | 29/10/2024 |
+| 25000.138170/2023-91 | XXX.889.201-XX | MARCIA EUGENIA MORAIS DOS SANTOS | 5205724 | GO | ÁGUAS LINDAS DE GOIÁS | 31/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

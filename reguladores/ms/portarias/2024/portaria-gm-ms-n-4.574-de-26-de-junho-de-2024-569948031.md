@@ -43,4 +43,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>317130</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Viçosa</p></td>      <td rowspan="1" colspan="1"><p>Hospital São Sebastião</p></td>      <td rowspan="1" colspan="1"><p>2099454</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>7.701.414,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>317130</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Viçosa</p></td>      <td rowspan="1" colspan="1"><p>Hospital São João Batista</p></td>      <td rowspan="1" colspan="1"><p>2099438</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>9.143.914,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>16.845.329,80</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>UF</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>VALOR ANUAL</td></tr>
+<tr><td>317130</td><td>MG</td><td>Viçosa</td><td>Hospital São Sebastião</td><td>2099454</td><td>M</td><td>7.701.414,84</td></tr>
+<tr><td>317130</td><td>MG</td><td>Viçosa</td><td>Hospital São João Batista</td><td>2099438</td><td>M</td><td>9.143.914,96</td></tr>
+<tr><td colspan="6">TOTAL GERAL</td><td>16.845.329,80</td></tr>
+</table>

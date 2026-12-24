@@ -31,4 +31,9 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>EXPRESSO METROPOLIS TRANSPORTES E VIAGENS LTDA.</p></td><td><p>05.939.969/0001-46</p></td><td><p>144</p></td><td><p>50500.313417/2019-95</p></td></tr><tr><td><p>GUACU TUR TRANSPORTES E TURISMO LTDA.</p></td><td><p>00.987.763/0001-78</p></td><td><p>151</p></td><td><p>50500.313420/2019-17</p></td></tr><tr><td><p>JANUÁRIA TRANSPORTES E TURISMO LTDA.</p></td><td><p>08.790.725/0001-32</p></td><td><p>111</p></td><td><p>50500.313418/2019-30</p></td></tr><tr><td><p>VIAÇÃO PRINCESA DOS INHAMUNS LTDA.</p></td><td><p>07.289.630/0001-77</p></td><td><p>163</p></td><td><p>50500.313419/2019-84</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| EXPRESSO METROPOLIS TRANSPORTES E VIAGENS LTDA. | 05.939.969/0001-46 | 144 | 50500.313417/2019-95 |
+| GUACU TUR TRANSPORTES E TURISMO LTDA. | 00.987.763/0001-78 | 151 | 50500.313420/2019-17 |
+| JANUÁRIA TRANSPORTES E TURISMO LTDA. | 08.790.725/0001-32 | 111 | 50500.313418/2019-30 |
+| VIAÇÃO PRINCESA DOS INHAMUNS LTDA. | 07.289.630/0001-77 | 163 | 50500.313419/2019-84 |

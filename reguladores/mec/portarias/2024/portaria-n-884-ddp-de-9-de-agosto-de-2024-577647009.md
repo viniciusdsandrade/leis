@@ -27,6 +27,9 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rúbia Nara de Souza</p></td>      <td rowspan="1" colspan="1"><p>9,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ivi Fuentealba Villar</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Rúbia Nara de Souza | 9,67 |
+| 2º | Ivi Fuentealba Villar | 7,69 |
 
 CARLA CERDOTE DA SILVA

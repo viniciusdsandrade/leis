@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Machado de Freitas</p></td>      <td rowspan="1" colspan="1"><p>8,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Alexandre da Silva Pires</p></td>      <td rowspan="1" colspan="1"><p>8,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Erves Ducati</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Fábio Minatto</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Kátia Dalcero</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Marcelo Machado de Freitas | 8,55 |
+| 2º | Paulo Alexandre da Silva Pires | 8,38 |
+| 3º | Erves Ducati | 8,33 |
+| 4º | Fábio Minatto | 8,17 |
+| 5º | Kátia Dalcero | 8,13 |
 
 CARLA CERDOTE DA SILVA

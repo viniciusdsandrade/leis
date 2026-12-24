@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42910/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42910/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42910"
-sha256_texto: "def8ee5639f4509872c762e2a72826fc4b63c631813dbb7bb1b75c64dc2eb84e"
+sha256_texto: "f47a0268c73bfe8c5e49467f96f2cd97772f32da28fae0e5aef01303b35bc01b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 58, de 10 de junho de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, no uso das atribuições q
 
 Artigo único. Fica autorizado o fornecimento de 9.840 (nove mil, oitocentos e quarenta e oito)selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Característica </p>    </td>    <td>    <p>Quantidade de Caixas </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>OLD PARR</p>    </td>    <td>    <p>Uísque 12 anos; 12x1000ML</p>    </td>    <td>    <p>820</p>    </td>    <td>    <p>9.840 </p>    </td>   </tr>   <tr>    <td>    <p>TOTAL </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>9.840 </p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| OLD PARR | Uísque 12 anos; 12x1000ML | 820 | 9.840 |
+| TOTAL | - | - | 9.840 |
 
 LEONARDO BARBOSA FROTA

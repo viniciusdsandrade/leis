@@ -27,15 +27,24 @@ Considerando o constante dos autos do processo nº 25000.113541/2024-11, resolve
 
 Hapvida Assistência Médica - ANS 36.825-3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Maria Silva Neto</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 244338</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| José Maria Silva Neto | CRM - SP 244338 |
 
 Rio Doce Saúde - ANS 42.135-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Fernando Pandolfi</p></td>      <td rowspan="1" colspan="1"><p>CRM - ES 1625</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tiago Barcellos Pandolfi</p></td>      <td rowspan="1" colspan="1"><p>COREN - ES 323150</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| José Fernando Pandolfi | CRM - ES 1625 |
+| Tiago Barcellos Pandolfi | COREN - ES 323150 |
 
 Unimed de Ubá Cooperativa de Trabalho Médico - ANS 36257-3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arnaldo Franco de Battisti</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 13184</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Lúcia Andrade Cantarino</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 18786</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rômulo Mendes D'Avila</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 7453</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Arnaldo Franco de Battisti | CRM - MG 13184 |
+| Maria Lúcia Andrade Cantarino | CRM - MG 18786 |
+| Rômulo Mendes D'Avila | CRM - MG 7453 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

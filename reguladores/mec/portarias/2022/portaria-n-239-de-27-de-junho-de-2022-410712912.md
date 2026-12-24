@@ -21,7 +21,13 @@ O REITOR DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍBA - UFDPar, nomeado pela Po
 
 **Art. 1º** Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Ciências Biológicas, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como segue
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TAIANE MARIA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BRUNA BRITO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>KEROLAYNE DE MELO NOGUEIRA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ANA CLARA DE SOUSA MEIRELLES</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>MATEUS OLIVEIRA DA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º | TAIANE MARIA DE OLIVEIRA | Aprovada/classificada |
+| 2º | BRUNA BRITO SANTOS | Aprovada |
+| 3º | KEROLAYNE DE MELO NOGUEIRA | Aprovada |
+| 4º | ANA CLARA DE SOUSA MEIRELLES | Aprovada |
+| 5º | MATEUS OLIVEIRA DA CRUZ | Aprovado |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

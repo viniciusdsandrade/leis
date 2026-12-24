@@ -37,7 +37,13 @@ NÍVEL C: 24.28
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Unimed de Sorocaba Cooperativa de Trabalho Médico / Hospital Unimed de Sorocaba Dr. Miguel Villa Nova Soeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.399.961/0002-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2708566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Antônia Dias Petri, nº 135, Bairro: Parque Santa Isabel, Sorocaba/SP, CEP: 18.052-210.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Unimed de Sorocaba Cooperativa de Trabalho Médico / Hospital Unimed de Sorocaba Dr. Miguel Villa Nova Soeiro
+
+II - CNPJ: 45.399.961/0002-30
+
+III - CNES: 2708566
+
+IV - endereço: Rua Antônia Dias Petri, nº 135, Bairro: Parque Santa Isabel, Sorocaba/SP, CEP: 18.052-210.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +51,13 @@ NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospital de Caridade Ijuí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 90.730.508/0001-38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2261057</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida David José Martins, nº 152, Caixa Postal 92, Bairro: Centro, Ijuí/RS, CEP: 98.700-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospital de Caridade Ijuí
+
+II - CNPJ: 90.730.508/0001-38
+
+III - CNES: 2261057
+
+IV - endereço: Avenida David José Martins, nº 152, Caixa Postal 92, Bairro: Centro, Ijuí/RS, CEP: 98.700-000.
 
 **Art. 3º** As classificações concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

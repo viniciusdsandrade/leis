@@ -335,11 +335,23 @@ COMPRAS DO PRODUTO NO MERCADO DOMÉSTICO (ANEXO E)
 
 73\. Para validar o montante com o Anexo B, tendo em conta que o último ano fiscal (abril de 2018 a março de 2019) é diferente do último período analisado (julho de 2018 a junho de 2019), a equipe de investigadores realizou a soma de ácido cítrico anidro adquirido em P2 e P3, conforme reportado no Anexo B, dividindo o total por 4 e multiplicando por 1 e por 3, respectivamente, para ajustar o período de análise, conforme segue abaixo:
 
-<table><tr></tr><tr><td><p>PERÍODO</p></td><td><p>INSUMO</p></td><td><p>ANEXO B</p></td></tr><tr><td><p>P2</p></td><td><p>Ácido Cítrico Anidro</p></td><td><p>SC = 91.858.098</p></td></tr><tr><td></td><td></td><td><p>CA = 112.471.032</p></td></tr><tr><td><p>P3</p></td><td></td><td><p>SC = 22.538.982</p></td></tr><tr><td></td><td></td><td><p>CA = 32.184.331</p></td></tr><tr><td><p>Total ajustado P2 = 204.329.130 rúpias / 4 x 1 = 51.082.282 rúpias</p><p>Total ajustado P3 = 54.723.313 rúpias / 4 x 3 = 41.042.484 rúpias</p><p>Total = 92.124.767 rúpias</p></td></tr></table>
+| PERÍODO | INSUMO | ANEXO B |
+| --- | --- | --- |
+| P2 | Ácido Cítrico Anidro | SC = 91.858.098 |
+|  |  | CA = 112.471.032 |
+| P3 |  | SC = 22.538.982 |
+|  |  | CA = 32.184.331 |
+| Total ajustado P2 = 204.329.130 rúpias / 4 x 1 = 51.082.282 rúpias<br>Total ajustado P3 = 54.723.313 rúpias / 4 x 3 = 41.042.484 rúpias<br>Total = 92.124.767 rúpias |  |  |
 
 74\. Por sua vez, quanto ao ácido cítrico monohidratado, afirma-se que dos produtos supracitados, dois apresentam esse material como insumo: o próprio ácido cítrico monohidratado e o citrato de sódio. Juntos, os produtos representaram percentual menor do faturamento da empresa. Portanto, aplicando-se esse percentual no custo de material apresentado no último ano fiscal da POSY, tem-se determinado montante.
 
-<table><tr></tr><tr><td><p>PERÍODO</p></td><td><p>INSUMO</p></td><td><p>ANEXO B</p></td></tr><tr><td><p>P2</p></td><td><p>Ácido Cítrico Monohidratado</p></td><td><p>SC = 70.937.603</p></td></tr><tr><td></td><td></td><td><p>CM = 11.836.661</p></td></tr><tr><td><p>P3</p></td><td></td><td><p>SC = 76.793.187</p></td></tr><tr><td></td><td></td><td><p>CM = 11.824.800</p></td></tr><tr><td><p>Total ajustado P2 = 82.774.264 rúpias / 4 x 1 = 20.693.566 rúpias</p><p>Total ajustado P3 = 88.617.987 rúpias / 4 x 3 = 66.463.490 rúpias</p><p>Total = 81.157.056 rúpias</p></td></tr></table>
+| PERÍODO | INSUMO | ANEXO B |
+| --- | --- | --- |
+| P2 | Ácido Cítrico Monohidratado | SC = 70.937.603 |
+|  |  | CM = 11.836.661 |
+| P3 |  | SC = 76.793.187 |
+|  |  | CM = 11.824.800 |
+| Total ajustado P2 = 82.774.264 rúpias / 4 x 1 = 20.693.566 rúpias<br>Total ajustado P3 = 88.617.987 rúpias / 4 x 3 = 66.463.490 rúpias<br>Total = 81.157.056 rúpias |  |  |
 
 75\. Assim, em ambos os insumos, o total ajustado reportado no Anexo B foi menor que o apresentado nos relatórios financeiros auditados, de forma que não houve omissão de informação.
 
@@ -397,7 +409,17 @@ Fatura Surpresa 161
 
 96\. Por sua vez, o coeficiente técnico do ácido cítrico foi calculado pelos analistas brasileiros pela média ponderada de utilização do insumo na produção de citrato de potássio, de acordo com quatro lotes escolhidos aleatoriamente.
 
-<table><tr></tr><tr><td><p>Coeficiente Técnico</p></td></tr><tr><td><p>1.500 kg / 2.024 kg = 74.1%</p></td></tr><tr><td><p>810 kg / 1.087 kg = 74.5%</p></td></tr><tr><td><p>1.500 kg / 2.009 kg = 74.7%</p></td></tr><tr><td><p>1.613 kg / 3.161 kg = 51.0%</p></td></tr><tr><td><p>5.423 kg / 8.281 kg = 65.5%</p></td></tr></table>
+Coeficiente Técnico
+
+1.500 kg / 2.024 kg = 74.1%
+
+810 kg / 1.087 kg = 74.5%
+
+1.500 kg / 2.009 kg = 74.7%
+
+1.613 kg / 3.161 kg = 51.0%
+
+5.423 kg / 8.281 kg = 65.5%
 
 97\. Assim, tendo em vista que para produzir 513.810 quilos de citrato de potássio seriam necessários 336.546 quilos e que, por sua vez, foram comprados 348.000 quilos, o teste de insumos indicou que a empresa adquiriu ácido cítrico suficiente para a produção reportada no período.
 
@@ -407,7 +429,13 @@ Fatura Surpresa 161
 
 100\. Desta forma, para validar os valores reportados nos anexos G (Vendas Domésticas) e F (Exportações), tendo em conta que o último ano fiscal (abril de 2018 a março de 2019) é diferente do último período analisado (julho de 2018 a junho de 2019), a equipe de investigadores realizou a soma de vendas em P2 e P3, conforme reportado nos citados anexos, dividindo o total por 4 e multiplicando por 1 e por 3, respectivamente, para ajustar o período de análise, conforme segue abaixo:
 
-<table><tr></tr><tr><td><p>PERÍODO</p></td><td><p>TIPO DE VENDAS</p></td><td><p>TOTAL</p></td></tr><tr><td><p>P2</p></td><td><p>Domésticas</p></td><td><p>213.043.801 rúpias</p></td></tr><tr><td></td><td><p>Exportações</p></td><td><p>49.098.780 rúpias</p></td></tr><tr><td><p>P3</p></td><td><p>Domésticas</p></td><td><p>186.487.132 rúpias</p></td></tr><tr><td></td><td><p>Exportações</p></td><td><p>84.414.402 rúpias</p></td></tr><tr><td><p>Total ajustado P2 = 262.142.581 rúpias / 4 x 1 = 65.535.645 rúpias</p><p>Total ajustado P3 = 270.901.534 rúpias / 4 x 3 = 203.176.150 rúpias</p><p>Total = 268.711.795 rúpias</p></td></tr></table>
+| PERÍODO | TIPO DE VENDAS | TOTAL |
+| --- | --- | --- |
+| P2 | Domésticas | 213.043.801 rúpias |
+|  | Exportações | 49.098.780 rúpias |
+| P3 | Domésticas | 186.487.132 rúpias |
+|  | Exportações | 84.414.402 rúpias |
+| Total ajustado P2 = 262.142.581 rúpias / 4 x 1 = 65.535.645 rúpias<br>Total ajustado P3 = 270.901.534 rúpias / 4 x 3 = 203.176.150 rúpias<br>Total = 268.711.795 rúpias |  |  |
 
 101\. Portanto, o total ajustado é superior ao montante constante dos relatórios auditados, de forma que fica evidenciado que não houve omissão de informação quando das respostas ao questionário do produtor.
 

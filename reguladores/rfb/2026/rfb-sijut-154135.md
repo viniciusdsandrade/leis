@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154135
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154135"
-sha256_texto: "660d8481d67234d84327946512676f3626d8824fadc49d746618211c26947ea9"
+sha256_texto: "796a5746fd9f1e23c6193d2e8480accae2bf67448d5d965664a84293bead2c47"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/BHE nº 63, de 14 de outubro de 2026
@@ -27,7 +27,9 @@ O Delegado da Alfândega da Receita Federal do Brasil em Belo Horizonte, uso da 
 
 Art. 1º
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME DO INTERESSADO</td><td colspan="1" rowspan="1">Nº do CPF</td><td colspan="1" rowspan="1">Nº DO PROCESSO</td></tr><tr><td colspan="1" rowspan="1">URIEL DE SOUZA SANTOS</td><td colspan="1" rowspan="1">***.249.***-**</td><td colspan="1" rowspan="1">13031.436009/2026-87</td></tr></table>
+| NOME DO INTERESSADO | Nº do CPF | Nº DO PROCESSO |
+| --- | --- | --- |
+| URIEL DE SOUZA SANTOS | \*\*\*.249.\*\*\*-\*\* | 13031.436009/2026-87 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Intervenientes do Portal Único do Comércio Exterior (Cadint/Pucomex), para fins de sua efetivação no Registro Informatizado de Ajudantes Despachantes Aduaneiros.
 

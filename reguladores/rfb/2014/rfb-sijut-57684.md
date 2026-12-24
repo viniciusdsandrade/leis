@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57684/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57684/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57684"
-sha256_texto: "1cf72a30c7225732d560b254b4c61766e7870ebb41961dda22e8740a0883dd53"
+sha256_texto: "33564d8f54c6429af7cac7288f3985b4612c10df632d3f7c581b56d59a8c6f62"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 59, de 27 de outubro de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.640.836/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.371.087/0001-31</p>  		</td>  	</tr>  </table>
+01.640.836/0001-13
+
+19.371.087/0001-31

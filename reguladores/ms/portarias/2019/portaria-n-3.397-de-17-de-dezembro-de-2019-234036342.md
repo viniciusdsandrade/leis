@@ -41,7 +41,9 @@ Considerando a manifestação da Secretaria Municipal de Saúde de Araraquara/SP
 
 **Art. 1º** Fica habilitada a Casa da Gestante, Bebê e Puérpera - CGBP vinculada ao estabelecimento de saúde, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE CAMAS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>350320</p></td><td><p>SP</p></td><td><p>ARARAQUARA</p></td><td><p>MATERNIDADE GOTA DE LEITE</p></td><td><p>6943284</p></td><td><p>MUNICIPAL</p></td><td><p>14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA</p></td><td><p>15</p></td><td><p>360.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE CAMAS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350320 | SP | ARARAQUARA | MATERNIDADE GOTA DE LEITE | 6943284 | MUNICIPAL | 14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA | 15 | 360.000,00 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção Primária à Saúde - SAPS/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

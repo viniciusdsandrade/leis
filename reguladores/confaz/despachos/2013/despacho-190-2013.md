@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SILVIA REDON - ME</p> </td> <td> <p>07.784.174/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0122013, nome: Manager Control, versão: 8.0, código: MD-5: FD43883C66AF05EEDDF45E5510DF20B2</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SILVIA REDON - ME | 07.784.174/0001-31 | Laudo de Análise Funcional de PAF-ECF número: TEC0122013, nome: Manager Control, versão: 8.0, código: MD-5: FD43883C66AF05EEDDF45E5510DF20B2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

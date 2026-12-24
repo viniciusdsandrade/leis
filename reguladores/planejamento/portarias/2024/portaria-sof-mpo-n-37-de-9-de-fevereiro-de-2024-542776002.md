@@ -23,11 +23,18 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, no uso das atribuições estabelecidas no i
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.1.1.15.0.0</p></td>      <td rowspan="1" colspan="1"><p>Multas auferidas pela União junto a operadoras ferroviárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.1.06.0.0</p></td>      <td rowspan="1" colspan="1"><p>Indenizações auferidas pela União junto a operadoras ferroviárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.9.9.22.0.0</p></td>      <td rowspan="1" colspan="1"><p>Valores não tributários auferidos pela União junto a operadoras ferroviárias</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.1.1.15.0.0 | Multas auferidas pela União junto a operadoras ferroviárias |
+| 1.9.2.1.06.0.0 | Indenizações auferidas pela União junto a operadoras ferroviárias |
+| 1.9.9.9.22.0.0 | Valores não tributários auferidos pela União junto a operadoras ferroviárias |
 
 **Art. 2º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, as seguintes Fontes/Destinações de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>180</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura logística ou de mobilidade ferroviária de titularidade pública</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>181</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura logística ou de mobilidade ferroviária de titularidade pública, nos termos do § 1º do art. 66 da Lei nº 14.273/2021</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 180 | Infraestrutura logística ou de mobilidade ferroviária de titularidade pública |
+| 181 | Infraestrutura logística ou de mobilidade ferroviária de titularidade pública, nos termos do § 1º do art. 66 da Lei nº 14.273/2021 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, aplicando efeitos a partir de 01 de janeiro de 2024.
 

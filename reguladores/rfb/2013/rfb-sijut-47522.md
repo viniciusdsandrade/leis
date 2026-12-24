@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47522/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47522/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47522"
-sha256_texto: "99c7ef06705b36d0455c6a001281ab20a9929793e2bee682057f30e6bca1be77"
+sha256_texto: "8b45c279b8be1d76e0a400c7f21cf026c1722cc4681e216c09d28d411a2e743d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 20, de 4 de novembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 Art. 1°.CANCELAR, a pedido da interessada, o Registro de Despachante Aduaneiro da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Inscrição </p>    </td>    <td>    <p>Processo </p>    </td>    <td>    <p>Interessado </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>10D.01.427 </p>    </td>    <td>    <p>11065.004029/2005-45 </p>    </td>    <td>    <p>LUCIANA EGGERS </p>    </td>    <td>    <p>830.134.310-91 </p>    </td>   </tr>  </table>
+| Inscrição | Processo | Interessado | CPF |
+| --- | --- | --- | --- |
+| 10D.01.427 | 11065.004029/2005-45 | LUCIANA EGGERS | 830.134.310-91 |
 
 **Art. 2°.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

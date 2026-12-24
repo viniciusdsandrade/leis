@@ -70,7 +70,8 @@ Prezados senhores,
 
 Em atendimento ao estabelecido no § 2º do artigo 15 da Circular n°3.996/2020, comunicamos a alteração das seguintes características dos valores mobiliários garantidores registrados n(o/a) (informar o nome da registradora) relacionados a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Código do valor mobiliário</p> 			</td> 			<td> 			<p>Valor atualizado (carteira ativa)</p> 			</td> 			<td> 			<p>Valor a vencer nos próximos 60 dias1</p> 			</td> 			<td> 			<p>Provisão constituída2</p> 			</td> 			<td> 			<p>Fator de desconto antes da alteração3</p> 			</td> 			<td> 			<p>Novo fator de desconto3</p> 			</td> 			<td> 			<p>Característica(s) alterada(s)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Código do valor mobiliário | Valor atualizado (carteira ativa) | Valor a vencer nos próximos 60 dias1 | Provisão constituída2 | Fator de desconto antes da alteração3 | Novo fator de desconto3 | Característica(s) alterada(s) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 Valores em R$ reais
 
@@ -110,7 +111,8 @@ Prezados senhores,
 
 Em atendimento ao estabelecido no artigo 18 da Circular n°3.996/2020, solicitamos a desconstituição de gravame sobre os valores mobiliários a seguir relacionados, garantidores de LTEL-LFG, registradas n(o/a) (informar o nome da registradora).
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Código do valor mobiliário</p> 			</td> 			<td> 			<p>Emissor</p> 			</td> 			<td> 			<p>Quantidade</p> 			</td> 			<td> 			<p>Valor (carteira ativa)</p> 			</td> 			<td> 			<p>Data do Gravame</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Código do valor mobiliário | Emissor | Quantidade | Valor (carteira ativa) | Data do Gravame |
+| --- | --- | --- | --- | --- |
 
 Atenciosamente,
 

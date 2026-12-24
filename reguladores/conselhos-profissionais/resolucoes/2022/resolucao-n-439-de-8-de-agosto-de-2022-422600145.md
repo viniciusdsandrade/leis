@@ -183,22 +183,35 @@ CLAUDIO AUGUSTO BOSCHI
 
 Dos valores da diária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação do Cargo/Emprego/Função</strong></p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para Brasília/Manaus/ Rio de Janeiro/ São Paulo</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para outras capitais de Estados</p></td>      <td rowspan="1" colspan="1"><p>Demais deslocamentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 920,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 822,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 726,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 788,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 705,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 622,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 722,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 646,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de cargo em comissão</p></td>      <td rowspan="1" colspan="1"><p>R$ 788,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 705,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 622,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada</p></td>      <td rowspan="1" colspan="1"><p>R$ 788,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 705,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 622,00</p></td>     </tr>    </tbody>   </table>
+| **Classificação do Cargo/Emprego/Função** | Deslocamentos para Brasília/Manaus/ Rio de Janeiro/ São Paulo | Deslocamentos para outras capitais de Estados | Demais deslocamentos |
+| --- | --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 920,00 | R$ 822,00 | R$ 726,00 |
+| Funcionários enquadrados na tabela de nível superior | R$ 788,00 | R$ 705,00 | R$ 622,00 |
+| Funcionários enquadrados na tabela de nível médio | R$ 722,00 | R$ 646,00 | R$ 570,00 |
+| Ocupantes de cargo em comissão | R$ 788,00 | R$ 705,00 | R$ 622,00 |
+| Ocupantes de função gratificada | R$ 788,00 | R$ 705,00 | R$ 622,00 |
 
 TABELA II
 
 Dos valores do auxílio representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Brasília/Manaus/ Rio de Janeiro / São Paulo</p></td>      <td rowspan="1" colspan="1"><p>Outras capitais de Estados</p></td>      <td rowspan="1" colspan="1"><p>Demais locais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 411,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 363,00</p></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/Função | Brasília/Manaus/ Rio de Janeiro / São Paulo | Outras capitais de Estados | Demais locais |
+| --- | --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 460,00 | R$ 411,00 | R$ 363,00 |
 
 TABELA III
 
 Dos valores da verba de representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação de forma presencial</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 1.500,00(um mil e quinhentos reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação em ambiente virtual</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00 (quatrocentos e sessenta reais)</p></td>     </tr>    </tbody>   </table>
+| Forma | Valor |
+| --- | --- |
+| Representação de forma presencial | Até R$ 1.500,00(um mil e quinhentos reais) |
+| Representação em ambiente virtual | R$ 460,00 (quatrocentos e sessenta reais) |
 
 TABELA IV
 
 Dos valores da gratificação por presença
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Brasília/Manaus/ Rio de Janeiro / São Paulo</strong></p></td>      <td rowspan="1" colspan="1"><p>Outras capitais de Estados</p></td>      <td rowspan="1" colspan="1"><p>Demais locais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 411,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 363,00</p></td>     </tr>    </tbody>   </table>
+| **Brasília/Manaus/ Rio de Janeiro / São Paulo** | Outras capitais de Estados | Demais locais |
+| --- | --- | --- |
+| R$ 460,00 | R$ 411,00 | R$ 363,00 |

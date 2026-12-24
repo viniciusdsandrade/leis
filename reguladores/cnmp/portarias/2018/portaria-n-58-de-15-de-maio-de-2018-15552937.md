@@ -31,4 +31,14 @@ CALENDÁRIO DE SESSÕES
 
 2º SEMESTRE - 2018
 
-<table><tr></tr><tr><td><p>DATA</p></td><td><p>EVENTO</p></td><td><p>INÍCIO</p></td></tr><tr><td><p>14/08/2018</p></td><td><p>12ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>28/08/2018</p></td><td><p>13ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>11/09/2018</p></td><td><p>14ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>25/09/2018</p></td><td><p>15ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>09/10/2018</p></td><td><p>16ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>23/10/2018</p></td><td><p>17ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>13/11/2018</p></td><td><p>18ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>27/11/2018</p></td><td><p>19ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>11/12/2018</p></td><td><p>20ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr></table>
+| DATA | EVENTO | INÍCIO |
+| --- | --- | --- |
+| 14/08/2018 | 12ª Sessão Ordinária | 9 horas |
+| 28/08/2018 | 13ª Sessão Ordinária | 9 horas |
+| 11/09/2018 | 14ª Sessão Ordinária | 9 horas |
+| 25/09/2018 | 15ª Sessão Ordinária | 9 horas |
+| 09/10/2018 | 16ª Sessão Ordinária | 9 horas |
+| 23/10/2018 | 17ª Sessão Ordinária | 9 horas |
+| 13/11/2018 | 18ª Sessão Ordinária | 9 horas |
+| 27/11/2018 | 19ª Sessão Ordinária | 9 horas |
+| 11/12/2018 | 20ª Sessão Ordinária | 9 horas |

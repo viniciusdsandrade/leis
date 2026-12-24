@@ -21,7 +21,17 @@ O REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, no uso de suas atribuições legais
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Arquitetura e Urbanismo/Campus de Laranjeiras, objeto do Edital nº 001/2022, publicado no D.O.U. em 21/01/2022, e no Correio de Sergipe em 22/01/2022, retificado através dos Editais de Retificação nº 1, 2 e 3, publicados no DOU em 10/02/2022, 07/03/2022 e 26/04/2022, respectivamente, e Edital Complementar, publicado no D.O.U em 18/03/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Matérias de Ensino</p></td>      <td rowspan="1" colspan="1"><p>Projetos de Arquitetura, Urbanismo e Paisagismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas</p></td>      <td rowspan="1" colspan="1"><p>Planejamento I, II, III, IV, V, VI e VII; Projeto Urbanístico I e II; Tópicos Especiais de Planejamento I e II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: LARISSA SCARANO PEREIRA MATOS DA SILVA - 81,35</p><p>2º LUGAR: MARILIA MOREIRA CAVALCANTE - 77,79</p><p>3º LUGAR: LILIANE DE ARAÚJO SILVA HOBEICA - 75,91</p><p>4º LUGAR: BIANCA JO SILVA - 72,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Lei nº 12.990/2014)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Decreto nº 3.298/1999)</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: MARILIA MOREIRA CAVALCANTE - 77,79</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Matérias de Ensino</td><td>Projetos de Arquitetura, Urbanismo e Paisagismo</td></tr>
+<tr><td>Disciplinas</td><td>Planejamento I, II, III, IV, V, VI e VII; Projeto Urbanístico I e II; Tópicos Especiais de Planejamento I e II</td></tr>
+<tr><td>Cargo/Nível</td><td>Adjunto-A - Nível I</td></tr>
+<tr><td>Regime de Trabalho</td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Resultado Final</td></tr>
+<tr><td>Ampla Concorrência</td><td>1º LUGAR: LARISSA SCARANO PEREIRA MATOS DA SILVA - 81,35<br>2º LUGAR: MARILIA MOREIRA CAVALCANTE - 77,79<br>3º LUGAR: LILIANE DE ARAÚJO SILVA HOBEICA - 75,91<br>4º LUGAR: BIANCA JO SILVA - 72,99</td></tr>
+<tr><td>Cotas (Lei nº 12.990/2014)</td><td>Nenhum candidato aprovado</td></tr>
+<tr><td>Cotas (Decreto nº 3.298/1999)</td><td>1º LUGAR: MARILIA MOREIRA CAVALCANTE - 77,79</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União
 

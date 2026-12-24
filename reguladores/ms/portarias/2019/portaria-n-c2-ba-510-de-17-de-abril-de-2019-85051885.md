@@ -37,7 +37,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 07 PR 04</p></td></tr><tr><td><p>II - denominação: Hospital INC/ Instituto de Neurologia de Curitiba Ltda</p></td></tr><tr><td><p>III - CNPJ: 00.942.063/0001-67</p></td></tr><tr><td><p>IV - CNES: 3160408</p></td></tr><tr><td><p>V - endereço: Rua Jeremias Maciel Perretto, nº 300, Bairro: Campo Comprido, Curitiba /PR, CEP: 81.210-310.</p></td></tr></table>
+I - Nº do SNT: 2 12 07 PR 04
+
+II - denominação: Hospital INC/ Instituto de Neurologia de Curitiba Ltda
+
+III - CNPJ: 00.942.063/0001-67
+
+IV - CNES: 3160408
+
+V - endereço: Rua Jeremias Maciel Perretto, nº 300, Bairro: Campo Comprido, Curitiba /PR, CEP: 81.210-310.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 07 PR 09</p></td></tr><tr><td><p>II - responsável técnico: Lucas de Almeida Vieira, ortopedista e traumatologista, CRM 26027.</p></td></tr></table>
+I - Nº do SNT: 1 12 07 PR 09
+
+II - responsável técnico: Lucas de Almeida Vieira, ortopedista e traumatologista, CRM 26027.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7º e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

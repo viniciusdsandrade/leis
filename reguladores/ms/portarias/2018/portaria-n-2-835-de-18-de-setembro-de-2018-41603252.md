@@ -29,7 +29,13 @@ Considerando o preenchimento dos requisitos e o cumprimento das etapas previstas
 
 **Art. 1º** Fica alterado o anexo da Portaria nº 126/GM/MS, de 11 de fevereiro de 2015, publicado no Diário Oficial da União nº 30, de 12 de fevereiro 2015, Seção 1, página 54, que passa a vigorar da seguinte forma:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>UNIDADE</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>Média de Adolescentes</p> 			</td> 			<td> 			<p>Valor mensal por Unidade (R$)</p> 			</td> 			<td> 			<p>Valor total a ser repassado mensalmente (R$)</p> 			</td> 		</tr> 		<tr> 			<td rowspan="3"> 			<p>GO</p> 			</td> 			<td rowspan="3"> 			<p>Goiânia</p> 			</td> 			<td> 			<p>Casa de semiliberdade de Goiânia</p> 			</td> 			<td rowspan="3"> 			<p>Municipal</p> 			</td> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>R$ 3.208,50</p> 			</td> 			<td rowspan="3"> 			<p>R$ 22.459,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Centro de Internação Provisória - CIP</p> 			</td> 			<td> 			<p>85</p> 			</td> 			<td> 			<p>R$ 8.556,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Centro de Atendimento Socioeducativo - CASE</p> 			</td> 			<td> 			<p>156</p> 			</td> 			<td> 			<p>R$ 10.695,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>UNIDADE</td><td>GESTÃO</td><td>Média de Adolescentes</td><td>Valor mensal por Unidade (R$)</td><td>Valor total a ser repassado mensalmente (R$)</td></tr>
+<tr><td rowspan="3">GO</td><td rowspan="3">Goiânia</td><td>Casa de semiliberdade de Goiânia</td><td rowspan="3">Municipal</td><td>20</td><td>R$ 3.208,50</td><td rowspan="3">R$ 22.459,50</td></tr>
+<tr><td>Centro de Internação Provisória - CIP</td><td>85</td><td>R$ 8.556,00</td></tr>
+<tr><td>Centro de Atendimento Socioeducativo - CASE</td><td>156</td><td>R$ 10.695,00</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,19 +37,28 @@ Inscrição SUFRAMA: 201134012
 
 CNPJ nº 07.130.025/0001-59
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0323</p></td><td><p>UNIDADE ACIONADORA DE DISCO MAGNÉTICO RÍGIDO (ACIMA DE 1GBYTE POR HDA)</p></td><td><p>0272/2010</p></td><td><p>RESOLUÇÃO</p></td><td><p>04/11/2010</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0323 | UNIDADE ACIONADORA DE DISCO MAGNÉTICO RÍGIDO (ACIMA DE 1GBYTE POR HDA) | 0272/2010 | RESOLUÇÃO | 04/11/2010 | Diversificação |
 
 Inscrição SUFRAMA: 201373017
 
 CNPJ nº 07.130.025/0005-82
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1712</p></td><td><p>AUTORRÁDIO COM DVD PLAYER</p></td><td><p>0190/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/08/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0589</p></td><td><p>CONTROLE REMOTO PARA APARELHOS ELÉTRICOS E ELETRÔNICOS</p></td><td><p>0190/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/08/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1856</p></td><td><p>DIGITAL VIDEO DISC - DVD PLAYER BLU RAY</p></td><td><p>0014/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/02/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>2048</p></td><td><p>LÂMPADA A LED, PARA ILUMINAÇÃO DE AMBIENTES, BASEADA EM TÉCNICA DIGITAL</p></td><td><p>0173/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>17/10/2013</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1712 | AUTORRÁDIO COM DVD PLAYER | 0190/2012 | RESOLUÇÃO | 30/08/2012 | Diversificação |
+| 0589 | CONTROLE REMOTO PARA APARELHOS ELÉTRICOS E ELETRÔNICOS | 0190/2012 | RESOLUÇÃO | 30/08/2012 | Diversificação |
+| 1856 | DIGITAL VIDEO DISC - DVD PLAYER BLU RAY | 0014/2012 | RESOLUÇÃO | 28/02/2012 | Diversificação |
+| 2048 | LÂMPADA A LED, PARA ILUMINAÇÃO DE AMBIENTES, BASEADA EM TÉCNICA DIGITAL | 0173/2013 | RESOLUÇÃO | 17/10/2013 | Diversificação |
 
 Inscrição SUFRAMA: 201490013
 
 CNPJ: 07.130.025/0008-25
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1987</p></td><td><p>MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC"</p></td><td><p>0082/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/04/2013</p></td><td><p>Implantação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1987 | MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC" | 0082/2013 | RESOLUÇÃO | 30/04/2013 | Implantação |
 
 ANEXO 2 - ENQUADRAMENTO NO ART. 47 DA RESOLUÇÃO Nº 204/2019
 
@@ -57,16 +66,33 @@ Inscrição SUFRAMA: 201134012
 
 CNPJ nº 07.130.025/0001-59
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1474</p></td><td><p>CONTROLADOR LÓGICO PROGRAMÁVE</p></td><td><p>0111/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>20/05/2011</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1831</p></td><td><p>DISPOSITIVO DE ARMAZENAMENTO NÃO-VOLÁTIL DE DADOS À BASE DE SEMICONDUTORES (PEN DRIVE) NCM 8523.51.00</p></td><td><p>0306/2009</p></td><td><p>RESOLUÇÃO</p></td><td><p>10/12/2009</p></td><td><p>Diversificação</p></td></tr><tr><td><p>2048</p></td><td><p>LÂMPADA A LED, PARA ILUMINAÇÃO DE AMBIENTES, BASEADA EM TÉCNICA DIGITAL</p></td><td><p>0417/2012</p></td><td><p>PORTARIA</p></td><td><p>26/09/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>2030</p></td><td><p>LOUSA DIGITAL INTERATIVA COM TECNOLOGIA DE POSICIONAMENTO DE COORDENADAS POR ULTRASSOM/INFRAVERMELHO</p></td><td><p>0089/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>09/05/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0307</p></td><td><p>MICROCOMPUTADOR PORTÁTIL)</p></td><td><p>0172/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>17/10/2013</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1987</p></td><td><p>MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC"</p></td><td><p>0098/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>20/05/2011</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0320</p></td><td><p>MONITOR DE VÍDEO COM TELA DE CRISTAL LÍQUIDO (USO EM INFORMÁTICA)</p></td><td><p>0220/2013</p></td><td><p>PORTARIA</p></td><td><p>07/06/2013</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0089</p></td><td><p>TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS</p></td><td><p>0021/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/02/2013</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1248</p></td><td><p>TELEVISOR EM CORES COM TELA DE CRISTAL LÍQUIDO</p></td><td><p>0195/2007</p></td><td><p>RESOLUÇÃO</p></td><td><p>31/10/2007</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1160</p></td><td><p>UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE COM MONITOR DE VÍDEO E UNIDADES DE MEMÓRIAS MONTADOS EM UM MESMO CORPO OU GABINETE</p></td><td><p>0139/2008</p></td><td><p>RESOLUÇÃO</p></td><td><p>19/06/2008</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0309</p></td><td><p>UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP)</p></td><td><p>0195/2007</p></td><td><p>RESOLUÇÃO</p></td><td><p>31/10/2007</p></td><td><p>Ampliação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1474 | CONTROLADOR LÓGICO PROGRAMÁVE | 0111/2011 | RESOLUÇÃO | 20/05/2011 | Diversificação |
+| 1831 | DISPOSITIVO DE ARMAZENAMENTO NÃO-VOLÁTIL DE DADOS À BASE DE SEMICONDUTORES (PEN DRIVE) NCM 8523.51.00 | 0306/2009 | RESOLUÇÃO | 10/12/2009 | Diversificação |
+| 2048 | LÂMPADA A LED, PARA ILUMINAÇÃO DE AMBIENTES, BASEADA EM TÉCNICA DIGITAL | 0417/2012 | PORTARIA | 26/09/2012 | Diversificação |
+| 2030 | LOUSA DIGITAL INTERATIVA COM TECNOLOGIA DE POSICIONAMENTO DE COORDENADAS POR ULTRASSOM/INFRAVERMELHO | 0089/2012 | RESOLUÇÃO | 09/05/2012 | Diversificação |
+| 0307 | MICROCOMPUTADOR PORTÁTIL) | 0172/2013 | RESOLUÇÃO | 17/10/2013 | Ampliação |
+| 1987 | MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC" | 0098/2011 | RESOLUÇÃO | 20/05/2011 | Diversificação |
+| 0320 | MONITOR DE VÍDEO COM TELA DE CRISTAL LÍQUIDO (USO EM INFORMÁTICA) | 0220/2013 | PORTARIA | 07/06/2013 | Diversificação |
+| 0089 | TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS | 0021/2013 | RESOLUÇÃO | 28/02/2013 | Ampliação |
+| 1248 | TELEVISOR EM CORES COM TELA DE CRISTAL LÍQUIDO | 0195/2007 | RESOLUÇÃO | 31/10/2007 | Ampliação |
+| 1160 | UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE COM MONITOR DE VÍDEO E UNIDADES DE MEMÓRIAS MONTADOS EM UM MESMO CORPO OU GABINETE | 0139/2008 | RESOLUÇÃO | 19/06/2008 | Diversificação |
+| 0309 | UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP) | 0195/2007 | RESOLUÇÃO | 31/10/2007 | Ampliação |
 
 Inscrição SUFRAMA: 201373017
 
 CNPJ nº 07.130.025/0005-82
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1931</p></td><td><p>DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO)</p></td><td><p>0213/2012</p></td><td><p>PORTARIA</p></td><td><p>14/05/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1248</p></td><td><p>TELEVISOR EM CORES COM TELA DE CRISTAL LÍQUIDO</p></td><td><p>0176/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>17/10/2013</p></td><td><p>Ampliação/Atualização</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1931 | DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO) | 0213/2012 | PORTARIA | 14/05/2012 | Diversificação |
+| 1248 | TELEVISOR EM CORES COM TELA DE CRISTAL LÍQUIDO | 0176/2013 | RESOLUÇÃO | 17/10/2013 | Ampliação/Atualização |
 
 Inscrição SUFRAMA: 201490013
 
 CNPJ: 07.130.025/0008-25
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0089</p></td><td><p>TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS</p></td><td><p>0082/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/04/2013</p></td><td><p>Implantação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0089 | TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS | 0082/2013 | RESOLUÇÃO | 30/04/2013 | Implantação |

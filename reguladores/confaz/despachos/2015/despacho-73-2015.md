@@ -29,15 +29,25 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SAFEI SOLUÇÕES COM DESENVOLVIMENTO DE SOFTWARE LTDA - ME</p> </td> <td> <p>08.944.375/0001-11</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0542015, nome: SAFEI PAF ECF, versão:  2.00, código MD-5:</p> <p>CAA5A6ECDE02936E2B4E76C6B72B1A39 *PONTODEVENDA</p> </td> </tr><tr><td> <p>AGILE TECNOLOGIA EM SISTEMAS LTDA - ME</p> </td> <td> <p>12.217.037/0001-55</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0672015, nome: AGILE PDV, versão:  3.0.4.41, código MD-5:</p> <p>F64F9FA616F3C2AFFC317571FAA *AGILEPDV</p> </td> </tr><tr><td> <p>PC SISTEMAS S.A</p> </td> <td> <p>22.003.149/0001-97</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0702015, nome: Winthor AutoServiço, versão: 24.0.0.1, código MD-5: 964693318D5FC3C4CE53963863AB35F2 *PCAUX2075</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0722015, nome: P2K - TELECOM, versão: 05.00.00, código MD-5: 114DAA3F5AAF10B6E0D5371037CC6626 *COMPONENTE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SAFEI SOLUÇÕES COM DESENVOLVIMENTO DE SOFTWARE LTDA - ME | 08.944.375/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL0542015, nome: SAFEI PAF ECF, versão: 2.00, código MD-5:<br>CAA5A6ECDE02936E2B4E76C6B72B1A39 \*PONTODEVENDA |
+| AGILE TECNOLOGIA EM SISTEMAS LTDA - ME | 12.217.037/0001-55 | Laudo de Análise Funcional de PAF-ECF número: POL0672015, nome: AGILE PDV, versão: 3.0.4.41, código MD-5:<br>F64F9FA616F3C2AFFC317571FAA \*AGILEPDV |
+| PC SISTEMAS S.A | 22.003.149/0001-97 | Laudo de Análise Funcional de PAF-ECF número: POL0702015, nome: Winthor AutoServiço, versão: 24.0.0.1, código MD-5: 964693318D5FC3C4CE53963863AB35F2 \*PCAUX2075 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: POL0722015, nome: P2K - TELECOM, versão: 05.00.00, código MD-5: 114DAA3F5AAF10B6E0D5371037CC6626 \*COMPONENTE |
 
 2\. Centro Universitário Filadelfia - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CONSISANET SISTEMAS DE INFORMAÇÃO LTDA</p> </td> <td> <p>07.784.629/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0282014Rn01, nome: PAFNET, versão: 2.1, código MD-5: 3E80B07357AEE8A3C62E9A293C86E09C</p> </td> </tr><tr><td> <p>4 MDK ASSISTENCIA, SUPORTE TECNICO E COMPUTADORES LTDA</p> </td> <td> <p>14.363.848/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0092015, nome: Solusys , versão: 1.0, código MD-5: 72E1B579516699EC5C7FC5A9E5994EA32</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CONSISANET SISTEMAS DE INFORMAÇÃO LTDA | 07.784.629/0001-19 | Laudo de Análise Funcional de PAF-ECF número: IFL0282014Rn01, nome: PAFNET, versão: 2.1, código MD-5: 3E80B07357AEE8A3C62E9A293C86E09C |
+| 4 MDK ASSISTENCIA, SUPORTE TECNICO E COMPUTADORES LTDA | 14.363.848/0001-90 | Laudo de Análise Funcional de PAF-ECF número: IFL0092015, nome: Solusys , versão: 1.0, código MD-5: 72E1B579516699EC5C7FC5A9E5994EA32 |
 
 3\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UNISYS BRASIL LTDA.</p> </td> <td> <p>33.426.420/0009-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0062015, nome: TPLinux_AT, versão: AT .9.c00, código MD-5: F58CAD835438B383DA02E4B958C60D2A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UNISYS BRASIL LTDA. | 33.426.420/0009-40 | Laudo de Análise Funcional PAF-ECF número: INA0062015, nome: TPLinux\_AT, versão: AT .9.c00, código MD-5: F58CAD835438B383DA02E4B958C60D2A |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

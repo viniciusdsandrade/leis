@@ -39,4 +39,16 @@ RICARDO SALLES
 
 Contratações autorizadas com fundamento no inciso IX do art. 2º da Lei nº 8.745, de 1993.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>FUNÇÃO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>QTDE.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BRIGADA NORMAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Brigadista</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>912</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Chefe de Esquadrão</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>160</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Chefe de Brigada</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>71</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BRIGADA ESPECIALIZADA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Brigadista</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>393</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Chefe de Esquadrão</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>53</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Chefe de Brigada</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>25</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>GERENTE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Estadual</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Federal</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>TOTAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1.659</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">FUNÇÃO</td><td>QTDE.</td></tr>
+<tr><td>BRIGADA NORMAL</td><td>Brigadista</td><td>912</td></tr>
+<tr><td></td><td>Chefe de Esquadrão</td><td>160</td></tr>
+<tr><td></td><td>Chefe de Brigada</td><td>71</td></tr>
+<tr><td>BRIGADA ESPECIALIZADA</td><td>Brigadista</td><td>393</td></tr>
+<tr><td></td><td>Chefe de Esquadrão</td><td>53</td></tr>
+<tr><td></td><td>Chefe de Brigada</td><td>25</td></tr>
+<tr><td>GERENTE</td><td>Estadual</td><td>40</td></tr>
+<tr><td></td><td>Federal</td><td>5</td></tr>
+<tr><td colspan="2">TOTAL</td><td>1.659</td></tr>
+</table>

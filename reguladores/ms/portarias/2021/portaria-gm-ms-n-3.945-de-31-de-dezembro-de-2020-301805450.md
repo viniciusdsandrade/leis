@@ -57,6 +57,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>261160</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE CÂNCER DE PERNAMBUCO</p></td>      <td rowspan="1" colspan="1"><p>0000582</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>104173</p></td>      <td rowspan="1" colspan="1"><p>543.564,09</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 261160 | RECIFE | HOSPITAL DE CÂNCER DE PERNAMBUCO | 0000582 | ESTADUAL | 104173 | 543.564,09 |
 
 Republicada por ter saído no DOU nº 250-E, de 31-12-2020, Edição Extra, Seção 1, pág. 30, com incorreção no original.

@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>EVILLA DA SILVA BEZERRA</p></td><td><p>439305620119</p></td><td><p>4301810</p></td><td><p>25000.435263/2017-13</p></td></tr></table>
+| NOME | RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| EVILLA DA SILVA BEZERRA | 439305620119 | 4301810 | 25000.435263/2017-13 |

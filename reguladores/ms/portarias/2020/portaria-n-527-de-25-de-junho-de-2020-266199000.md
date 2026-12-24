@@ -37,4 +37,30 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO</p><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>LIMITE FINANCEIRO R$</p></td></tr><tr><td><p>MT</p></td><td><p>510025</p></td><td><p>Alta Floresta</p></td><td><p>129.218,85</p></td></tr><tr><td><p>MT</p></td><td><p>510020</p></td><td><p>Água Boa</p></td><td><p>117.019,94</p></td></tr><tr><td><p>MT</p></td><td><p>510030</p></td><td><p>Alto Araguaia</p></td><td><p>25.559,43</p></td></tr><tr><td><p>MT</p></td><td><p>510060</p></td><td><p>Alto Taquari</p></td><td><p>13.906,63</p></td></tr><tr><td><p>MT</p></td><td><p>510180</p></td><td><p>Barra do Garças</p></td><td><p>151.636,65</p></td></tr><tr><td><p>MT</p></td><td><p>510250</p></td><td><p>Cáceres</p></td><td><p>237.941,51</p></td></tr><tr><td><p>MT</p></td><td><p>510267</p></td><td><p>Campo Verde</p></td><td><p>58.489,65</p></td></tr><tr><td><p>MT</p></td><td><p>510320</p></td><td><p>Colíder</p></td><td><p>82.988,26</p></td></tr><tr><td><p>MT</p></td><td><p>510335</p></td><td><p>Confresa</p></td><td><p>107.573,69</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>Cuiabá</p></td><td><p>1.205.862,66</p></td></tr><tr><td><p>MT</p></td><td><p>510350</p></td><td><p>Diamantino</p></td><td><p>121.188,03</p></td></tr><tr><td><p>MT</p></td><td><p>510460</p></td><td><p>Itiquira</p></td><td><p>100.860,12</p></td></tr><tr><td><p>MT</p></td><td><p>510480</p></td><td><p>Jaciara</p></td><td><p>67.773,42</p></td></tr><tr><td><p>MT</p></td><td><p>510510</p></td><td><p>Juara</p></td><td><p>64.814,40</p></td></tr><tr><td><p>MT</p></td><td><p>510515</p></td><td><p>Juína</p></td><td><p>196.192,08</p></td></tr><tr><td><p>MT</p></td><td><p>510637</p></td><td><p>Pedra Preta</p></td><td><p>24.052,38</p></td></tr><tr><td><p>MT</p></td><td><p>510642</p></td><td><p>Peixoto de Azevedo</p></td><td><p>126.542,40</p></td></tr><tr><td><p>MT</p></td><td><p>510675</p></td><td><p>Pontes e Lacerda</p></td><td><p>142.796,49</p></td></tr><tr><td><p>MT</p></td><td><p>510700</p></td><td><p>Poxoreu</p></td><td><p>22.714,34</p></td></tr><tr><td><p>MT</p></td><td><p>510760</p></td><td><p>Rondonópolis</p></td><td><p>316.913,03</p></td></tr><tr><td><p>MT</p></td><td><p>510785</p></td><td><p>São Félix do Araguaia</p></td><td><p>29.601,50</p></td></tr><tr><td><p>MT</p></td><td><p>510790</p></td><td><p>Sinop</p></td><td><p>38.428,46</p></td></tr><tr><td><p>MT</p></td><td><p>510792</p></td><td><p>Sorriso</p></td><td><p>471.013,21</p></td></tr><tr><td><p>MT</p></td><td><p>510795</p></td><td><p>Tangará da Serra</p></td><td><p>294.858,76</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p>4.147.945,89</p></td></tr></table>
+| UF | CÓDIGO<br>IBGE | MUNICÍPIO | LIMITE FINANCEIRO R$ |
+| --- | --- | --- | --- |
+| MT | 510025 | Alta Floresta | 129.218,85 |
+| MT | 510020 | Água Boa | 117.019,94 |
+| MT | 510030 | Alto Araguaia | 25.559,43 |
+| MT | 510060 | Alto Taquari | 13.906,63 |
+| MT | 510180 | Barra do Garças | 151.636,65 |
+| MT | 510250 | Cáceres | 237.941,51 |
+| MT | 510267 | Campo Verde | 58.489,65 |
+| MT | 510320 | Colíder | 82.988,26 |
+| MT | 510335 | Confresa | 107.573,69 |
+| MT | 510340 | Cuiabá | 1.205.862,66 |
+| MT | 510350 | Diamantino | 121.188,03 |
+| MT | 510460 | Itiquira | 100.860,12 |
+| MT | 510480 | Jaciara | 67.773,42 |
+| MT | 510510 | Juara | 64.814,40 |
+| MT | 510515 | Juína | 196.192,08 |
+| MT | 510637 | Pedra Preta | 24.052,38 |
+| MT | 510642 | Peixoto de Azevedo | 126.542,40 |
+| MT | 510675 | Pontes e Lacerda | 142.796,49 |
+| MT | 510700 | Poxoreu | 22.714,34 |
+| MT | 510760 | Rondonópolis | 316.913,03 |
+| MT | 510785 | São Félix do Araguaia | 29.601,50 |
+| MT | 510790 | Sinop | 38.428,46 |
+| MT | 510792 | Sorriso | 471.013,21 |
+| MT | 510795 | Tangará da Serra | 294.858,76 |
+|  | TOTAL | 4.147.945,89 |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71187/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71187/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71187"
-sha256_texto: "10c464439ea9afeee9fe72cf276ac1ecf645d0e941e279ada5daf88f5f39abda"
+sha256_texto: "e23ee836a5675a1a8051e4039a77d647357fbde196d4aa29a52cbd0003b2d2ff"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 2, de 21 de janeiro de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LETÍCIA  			GOMES DE OLIVEIRA</p>  		</td>  		<td>  			<p>065.974.019-21</p>  		</td>  		<td>  			<p>10921.720034/2016-51</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LETÍCIA GOMES DE OLIVEIRA | 065.974.019-21 | 10921.720034/2016-51 |
 
 **Art. 2º** O Despachante Aduaneiro acima mencionado, deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

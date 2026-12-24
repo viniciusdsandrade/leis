@@ -33,7 +33,10 @@ I - o item 54 do campo referente ao Estado de Goiás:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>54.</p> </td> <td> <p>W-AEROMOTOR LTDA</p> <p>CNPJ: 37.250.818/0001-72</p> <p>IE: 10.496.113-9</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>GOIÁS</strong></td></tr>
+<tr><td>54.</td><td>W-AEROMOTOR LTDA<br>CNPJ: 37.250.818/0001-72<br>IE: 10.496.113-9</td></tr>
+</table>
 
 ”;
 
@@ -41,7 +44,10 @@ II - o item 40 do campo referente ao Estado de Minas Gerais:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>40.</p> </td> <td> <p>NEP AVIATION COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA</p> <p>CNPJ: 22.501.334/0001-81</p> <p>IE: 2562377.00-02</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td>40.</td><td>NEP AVIATION COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 22.501.334/0001-81<br>IE: 2562377.00-02</td></tr>
+</table>
 
 ”;
 
@@ -49,7 +55,10 @@ III - o item 51 do campo referente ao Estado de Santa Catarina:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SANTA CATARINA</strong></p> </td> </tr><tr><td> <p>51.</p> </td> <td> <p>DOMAZZI S.A.</p> <p>CNPJ: 72.204.944/0001-91</p> <p>IE: 254201121</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SANTA CATARINA</strong></td></tr>
+<tr><td>51.</td><td>DOMAZZI S.A.<br>CNPJ: 72.204.944/0001-91<br>IE: 254201121</td></tr>
+</table>
 
 ”;
 
@@ -57,7 +66,10 @@ IV - o item 290 do campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>290.</p> </td> <td> <p>MARTE UPDATES &amp; AVIONICS LTDA</p> <p>CNPJ: 17.820.639/0001-16</p> <p>IE: 142.226.443.113</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>290.</td><td>MARTE UPDATES &amp; AVIONICS LTDA<br>CNPJ: 17.820.639/0001-16<br>IE: 142.226.443.113</td></tr>
+</table>
 
 ”.
 
@@ -79,16 +91,45 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>80.</p> </td> <td> <p>LEADER TECH - SERVICOS E PECAS AERONAUTICAS LTDA</p> <p>CNPJ: 03.145.340/0001-07</p> <p>IE: 10.329.959-9</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>GOIÁS</strong></td></tr>
+<tr><td>80.</td><td>LEADER TECH - SERVICOS E PECAS AERONAUTICAS LTDA<br>CNPJ: 03.145.340/0001-07<br>IE: 10.329.959-9</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="2"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>35.</p> </td> <td> <p>SKYTECH SERVIÇOS AERONÁUTICOS LTDA</p> <p>CNPJ: 46.744.765/0001-37</p> <p>IE: 28.472.466-1</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>35.</td><td>SKYTECH SERVIÇOS AERONÁUTICOS LTDA<br>CNPJ: 46.744.765/0001-37<br>IE: 28.472.466-1</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="2"> <p><strong>MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>91.</p> </td> <td> <p>TECNOAGRO PROJETOS E REPRESENTAÇÕES LTDA</p> <p>CNPJ: 05.295.219/0001-89</p> <p>IE: 062207596.00-37</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td>91.</td><td>TECNOAGRO PROJETOS E REPRESENTAÇÕES LTDA<br>CNPJ: 05.295.219/0001-89<br>IE: 062207596.00-37</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="2"> <p><strong>PARÁ</strong></p> </td> </tr><tr><td> <p>21.</p> </td> <td> <p>OPALAIR TAXI AEREO LTDA</p> <p>CNPJ: 25.164.879/0001-38</p> <p>IE: 15.531.022-4</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>PARÁ</strong></td></tr>
+<tr><td>21.</td><td>OPALAIR TAXI AEREO LTDA<br>CNPJ: 25.164.879/0001-38<br>IE: 15.531.022-4</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="2"> <p><strong>RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>59.</p> </td> <td> <p>TAEGUTEC DO BRASIL LTDA</p> <p>CNPJ: 04.306.120/0002-53</p> <p>IE: 024/0559363</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>59.</td><td>TAEGUTEC DO BRASIL LTDA<br>CNPJ: 04.306.120/0002-53<br>IE: 024/0559363</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="2"> <p><strong>SANTA CATARINA</strong></p> </td> </tr><tr><td> <p>82.</p> </td> <td> <p>DOMAER S.A.</p> <p>CNPJ: 49.839.252/0001-06</p> <p>IE: 262184958</p> </td> </tr><tr><td> <p>83.</p> </td> <td> <p>YAMAHA MOTOR DO BRASIL LTDA</p> <p>CNPJ: 62.934.252/0003-07</p> <p>IE: 260740861</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SANTA CATARINA</strong></td></tr>
+<tr><td>82.</td><td>DOMAER S.A.<br>CNPJ: 49.839.252/0001-06<br>IE: 262184958</td></tr>
+<tr><td>83.</td><td>YAMAHA MOTOR DO BRASIL LTDA<br>CNPJ: 62.934.252/0003-07<br>IE: 260740861</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>659.</p> </td> <td> <p>AEROMOTORS AVIAÇÃO LTDA.</p> <p>CNPJ: 39.467.456/0001-00</p> <p>IE: 165.530.593.116</p> </td> </tr><tr><td> <p>660.</p> </td> <td> <p>ATR TECHNICAL SOLUTIONS COMERCIO E SERVICOS EM EQUIPAMENTOS</p> <p>ELETRONICOS E ELETROTECNICOS LTDA</p> <p>CNPJ: 08.396.895/0001-37</p> <p>IE: 122.500.442.118</p> </td> </tr><tr><td> <p>661.</p> </td> <td> <p>AWS GROUP SERVICOS AERONAUTICOS, INDUSTRIAIS E COMERCIAIS LTDA</p> <p>CNPJ: 28.114.180/0001-51</p> <p>IE: 645.851.868.112</p> </td> </tr><tr><td> <p>662.</p> </td> <td> <p>MODERN TRANSPORTE AÉREO DE CARGA S.A.</p> <p>CNPJ: 03.887.831/0022-40</p> <p>IE: 122.838.968.113</p> </td> </tr><tr><td> <p>663.</p> </td> <td> <p>OULTON ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA.</p> <p>CNPJ: 34.900.110/0001-21</p> <p>IE: 126.774.991.113</p> </td> </tr><tr><td> <p>664.</p> </td> <td> <p>TRADENS PARTICIPAÇÕES, ADMINISTRAÇÃO E AGRONEGÓCIOS LTDA</p> <p>CNPJ: 15.647.856/0001-20</p> <p>IE: 120.693.917.114</p> </td> </tr><tr><td> <p>665.</p> </td> <td> <p>VERTICAL ESCOLA DE AVIAÇÃO CIVIL LTDA</p> <p>CNPJ: 17.446.696/0001-87</p> <p>IE: 206.837.136.118</p> </td> </tr><tr><td> <p>666.</p> </td> <td> <p>YAMAHA MOTOR DO BRASIL LTDA</p> <p>CNPJ: 62.934.252/0001-45</p> <p>IE: 336.068.540.113</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>659.</td><td>AEROMOTORS AVIAÇÃO LTDA.<br>CNPJ: 39.467.456/0001-00<br>IE: 165.530.593.116</td></tr>
+<tr><td>660.</td><td>ATR TECHNICAL SOLUTIONS COMERCIO E SERVICOS EM EQUIPAMENTOS<br>ELETRONICOS E ELETROTECNICOS LTDA<br>CNPJ: 08.396.895/0001-37<br>IE: 122.500.442.118</td></tr>
+<tr><td>661.</td><td>AWS GROUP SERVICOS AERONAUTICOS, INDUSTRIAIS E COMERCIAIS LTDA<br>CNPJ: 28.114.180/0001-51<br>IE: 645.851.868.112</td></tr>
+<tr><td>662.</td><td>MODERN TRANSPORTE AÉREO DE CARGA S.A.<br>CNPJ: 03.887.831/0022-40<br>IE: 122.838.968.113</td></tr>
+<tr><td>663.</td><td>OULTON ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA.<br>CNPJ: 34.900.110/0001-21<br>IE: 126.774.991.113</td></tr>
+<tr><td>664.</td><td>TRADENS PARTICIPAÇÕES, ADMINISTRAÇÃO E AGRONEGÓCIOS LTDA<br>CNPJ: 15.647.856/0001-20<br>IE: 120.693.917.114</td></tr>
+<tr><td>665.</td><td>VERTICAL ESCOLA DE AVIAÇÃO CIVIL LTDA<br>CNPJ: 17.446.696/0001-87<br>IE: 206.837.136.118</td></tr>
+<tr><td>666.</td><td>YAMAHA MOTOR DO BRASIL LTDA<br>CNPJ: 62.934.252/0001-45<br>IE: 336.068.540.113</td></tr>
+</table>

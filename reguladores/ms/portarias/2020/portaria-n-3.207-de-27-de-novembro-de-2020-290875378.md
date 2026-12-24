@@ -47,4 +47,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER SUSPENSO</p><p>(ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>420930</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>7240872</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 474/GM/MS, DE 20 DE MARÇO DE 2020</p></td>      <td rowspan="1" colspan="1"><p>105.528,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9019847</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 539/GM/MS, DE 20 DE MARÇO DE 2020</p></td>      <td rowspan="1" colspan="1"><p>105.528,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>211.056,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>UF</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>DESCRIÇÃO</td><td>PORTARIA QUALIFICAÇÃO EM CUSTEIO</td><td>VALOR A SER SUSPENSO<br>(ANUAL R$)</td></tr>
+<tr><td>420930</td><td>SC</td><td>LAGES</td><td>7240872</td><td>MUNICIPAL</td><td>USB</td><td>PORTARIA Nº 474/GM/MS, DE 20 DE MARÇO DE 2020</td><td>105.528,00</td></tr>
+<tr><td></td><td></td><td></td><td>9019847</td><td></td><td></td><td>PORTARIA Nº 539/GM/MS, DE 20 DE MARÇO DE 2020</td><td>105.528,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>211.056,00</td></tr>
+</table>

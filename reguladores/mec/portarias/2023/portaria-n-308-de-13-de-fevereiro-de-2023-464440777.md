@@ -29,31 +29,55 @@ Não houve candidato aprovado/classificado
 
 CARGO: TÉCNICO DE LABORATÓRIO (ÁREA: INFORMÁTICA) - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Luiz Peixoto Costa Junior</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Marcos Luiz Peixoto Costa Junior | AC | 61 | Aprovado |
 
 CARGO: TÉCNICO EM CONTABILIDADE - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Kleyton Willian Tressoldi Minas</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Taysllan Fâmela Brito Pessoa Silva</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Kleyton Willian Tressoldi Minas | AC | 80 | Aprovado |
+| 2º | Taysllan Fâmela Brito Pessoa Silva | Negros | 64 | Classificado |
 
 CARGO: TECNÓLOGO FORMAÇÃO (ÁREA: GESTÃO PÚBLICA) - NÍVEL "E"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Agueda Ribeiro da Silva</p></td>      <td rowspan="1" colspan="1"><p>(PcD)</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Aryel Cerqueira Alvares</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Neyssa Aparecida Filho Saccoman</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>André Galharde Barbosa</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Rosemary Conceição Medina Barbosa</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Eduardo Agueda Ribeiro da Silva | (PcD) | 73 | Aprovado |
+| 2º | Aryel Cerqueira Alvares | AC | 92 | Classificado |
+| 3º | Neyssa Aparecida Filho Saccoman | Negros | 80 | Classificado |
+| 4º | André Galharde Barbosa | AC | 91 | Classificado |
+| 5º | Rosemary Conceição Medina Barbosa | AC | 82 | Classificado |
 
 CAMPUS AVANÇADO GUARANTÃ DO NORTE
 
 CARGO: ASSISTENTE DE ALUNOS - NÍVEL "C"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Flávia Iara da Costa da Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Vittória Emanueli Gomes Batista</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Maria Eduarda Santos Aranega</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Flávia Iara da Costa da Silva | AC | 73 | Aprovado |
+| 2º | Vittória Emanueli Gomes Batista | AC | 63 | Classificado |
+| 3º | Maria Eduarda Santos Aranega | AC | 62 | Classificado |
 
 CAMPUS CAMPO NOVO DO PARECIS
 
 CARGO: ASSISTENTE EM ADMINISTRAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Nayara Flavia Fernandes Rondon</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Vanuza Rezende da Costa</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Macilia Tamires Praxedes da Silva</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Lais Dias Souza da Costa</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Maria de Fatima Pereira</p></td>      <td rowspan="1" colspan="1"><p>(PcD)</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Nayara Flavia Fernandes Rondon | AC | 80 | Aprovado |
+| 2º | Vanuza Rezende da Costa | AC | 80 | Classificado |
+| 3º | Macilia Tamires Praxedes da Silva | Negros | 60 | Classificado |
+| 4º | Lais Dias Souza da Costa | AC | 77 | Classificado |
+| 5º | Maria de Fatima Pereira | (PcD) | 72 | Classificado |
 
 CARGO: BIBLIOTECÁRIO-DOCUMENTALISTA - NÍVEL "E"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Valéria Oliveira Gomes</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Nádia Corinne Gasparotto Negrini</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Valéria Oliveira Gomes | AC | 68 | Aprovado |
+| 2º | Nádia Corinne Gasparotto Negrini | AC | 64 | Classificado |
 
 CAMPUS CONFRESA
 
@@ -63,7 +87,13 @@ Não houve candidato aprovado/classificado
 
 CARGO: ASSISTENTE EM ADMINISTRAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Alan Silva Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Paula de Oliveira Valandro</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Thayse Leonel Marques</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Andressa Stefanie da Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Leilane Paula Campos de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Alan Silva Rodrigues | AC | 71 | Aprovado |
+| 2º | Paula de Oliveira Valandro | AC | 70 | Classificado |
+| 3º | Thayse Leonel Marques | Negros | 67 | Classificado |
+| 4º | Andressa Stefanie da Silva | AC | 70 | Classificado |
+| 5º | Leilane Paula Campos de Oliveira | AC | 70 | Classificado |
 
 CARGO: BIBLIOTECÁRIO-DOCUMENTALISTA - NÍVEL "E"
 
@@ -71,7 +101,13 @@ Não houve candidato aprovado/classificado
 
 CARGO: PSICÓLOGO - NÍVEL "E"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Giovana Rodrigues Dall Apria Scarsi</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Neo Ramos Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Valéria Ventura Miranda</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo Augusto Couto Finelli</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Paula Raquel Pitaro</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Giovana Rodrigues Dall Apria Scarsi | AC | 79 | Aprovado |
+| 2º | Neo Ramos Rodrigues | AC | 75 | Classificado |
+| 3º | Valéria Ventura Miranda | Negros | 72 | Classificado |
+| 4º | Leonardo Augusto Couto Finelli | AC | 74 | Classificado |
+| 5º | Paula Raquel Pitaro | AC | 72 | Classificado |
 
 CARGO: TÉCNICO DE TECNOLOGIA DA INFORMÇÃO - NÍVEL "D"
 
@@ -79,23 +115,39 @@ Não houve candidato aprovado/classificado
 
 CARGO: TÉCNICO EM ASSUNTOS EDUCACIONAIS - NÍVEL "E"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Alessandro da Silva Gama</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kellen Cristine Caetano</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jonas Santos de Araújo</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>André Henrique Senhorino Teschke</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Marli Steffany Alves de Almeida Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Alessandro da Silva Gama | AC | 79 | Aprovado |
+| 2º | Kellen Cristine Caetano | AC | 79 | Classificado |
+| 3º | Jonas Santos de Araújo | Negros | 73 | Classificado |
+| 4º | André Henrique Senhorino Teschke | AC | 79 | Classificado |
+| 5º | Marli Steffany Alves de Almeida Gonçalves | AC | 77 | Classificado |
 
 CAMPUS CUIABÁ OCTAYDE JORGE
 
 CARGO: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Carina Monia da Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Carina Monia da Silva | AC | 60 | Aprovado |
 
 CAMPUS JUÍNA
 
 CARGO: ASSISTENTE EM ADMINISTRAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Joaquim Antonio de Moraes Paesano</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Tânia de Oliveira Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Taysa da Silva Reis</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Letícia Louzada Ferreira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Marilia Gabriela de Figueiredo Marisco</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Joaquim Antonio de Moraes Paesano | AC | 78 | Aprovado |
+| 2º | Tânia de Oliveira Silva | AC | 75 | Classificado |
+| 3º | Taysa da Silva Reis | AC | 72 | Classificado |
+| 4º | Letícia Louzada Ferreira | AC | 68 | Classificado |
+| 5º | Marilia Gabriela de Figueiredo Marisco | AC | 67 | Classificado |
 
 CARGO: TÉCNICO DE LABORATÓRIO (ÁREA: INFORMÁTICA) - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Alex Gustavo Pillon</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Alex Gustavo Pillon | AC | 61 | Aprovado |
 
 CARGO: TÉCNICO EM CONTABILIDADE - NÍVEL "D"
 
@@ -105,7 +157,13 @@ CAMPUS PONTES E LACERDA
 
 CARGO: ASSISTENTE EM ADMINISTRAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Joana Darc de Lourdes Magela</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Soares Alves</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Wemerson Ferreira da Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Roni Fidelis</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Bomfim da Cruz</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Joana Darc de Lourdes Magela | Negros | 70 | Aprovado |
+| 2º | João Paulo Soares Alves | AC | 78 | Classificado |
+| 3º | Wemerson Ferreira da Silva | AC | 65 | Classificado |
+| 4º | Roni Fidelis | AC | 65 | Classificado |
+| 5º | Matheus Bomfim da Cruz | AC | 65 | Classificado |
 
 CARGO: TÉCNICO DE LABORATÓRIO (ÁREA: INFORMÁTICA) - NÍVEL "D"
 
@@ -115,11 +173,23 @@ CAMPUS SÃO VICENTE
 
 CARGO: ASSISTENTE EM ADMINISTRAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rogério Wallace Feitosa Senra</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Alipio Saraiva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Elton Lopes Moreira</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Henrique Teixeira Lopes</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Danielly Maria Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Junior Silva e Souza</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>João Victor Ribeiro da Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Maria Clara Menezes de Souza</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Janderson Felipe Oliveira e Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Rogério Wallace Feitosa Senra | AC | 84 | Aprovado |
+| 2º | Alipio Saraiva | AC | 84 | Aprovado |
+| 3º | Elton Lopes Moreira | Negros | 79 | Classificado |
+| 4º | Lucas Henrique Teixeira Lopes | AC | 79 | Classificado |
+| 5º | Danielly Maria Gonçalves | AC | 78 | Classificado |
+| 6º | Matheus Junior Silva e Souza | AC | 78 | Classificado |
+| 7º | João Victor Ribeiro da Silva | AC | 75 | Classificado |
+| 8º | Maria Clara Menezes de Souza | AC | 75 | Classificado |
+| 9º | Janderson Felipe Oliveira e Silva | AC | 74 | Classificado |
 
 CARGO: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO - NÍVEL "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Julicleison Medice Vaz de Almeida</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Reserva de vaga | Pontuação Final | Situação |
+| --- | --- | --- | --- | --- |
+| 1º | Julicleison Medice Vaz de Almeida | AC | 60 | Aprovado |
 
 REITORIA
 

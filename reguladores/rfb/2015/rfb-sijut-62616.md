@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62616/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62616/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62616"
-sha256_texto: "53507382318ac013898bbf39614c84b254c184ec0c7185ba43149bde7040df72"
+sha256_texto: "a9817c182e33a6953665c3205a879c81475a363a0e26cd06cc6d8d006d564a8b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 10, de 30 de março de 2015
@@ -43,4 +43,5 @@ Inadimplência por 02 (dois) meses consecutivos ou alternados, relativamente às
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>50.166.412/0001-74</p>  		</td>  		<td>  			<p>67.718.023/0001-07</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 50.166.412/0001-74 | 67.718.023/0001-07 |
+| --- | --- |

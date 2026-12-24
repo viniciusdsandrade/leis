@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE ANDRÉ NODARI</p></td>      <td rowspan="1" colspan="1"><p>9,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCELO FREDDI LOTUFO</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARINA DOS SANTOS FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>MARYLLU DE OLIVEIRA CAIXETA</p></td>      <td rowspan="1" colspan="1"><p>7,91</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | ALEXANDRE ANDRÉ NODARI | 9,22 |
+| 2º | MARCELO FREDDI LOTUFO | 8,46 |
+| 3º | MARINA DOS SANTOS FERREIRA | 8,17 |
+| 4º | MARYLLU DE OLIVEIRA CAIXETA | 7,91 |
 
 Lista de Pessoas com Deficiência:
 

@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Valor anual de qualificação a ser incorporado</p></td></tr><tr><td><p>GO</p></td><td><p>522205</p></td><td><p>Vicentinópolis</p></td><td><p>Municipal</p></td><td><p>7416946</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>67654</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | IBGE | Município | Gestão | CNES | Descrição | Código de incentivo | Proposta | Valor anual de qualificação a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 522205 | Vicentinópolis | Municipal | 7416946 | USB | 82.51 | 67654 | R$ 105.528,00 |

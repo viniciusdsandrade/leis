@@ -21,7 +21,23 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Buritirama</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>037</p></td><td><p>27/11/2018</p></td><td><p>59051.006509/2019-21</p></td></tr><tr><td><p>BA</p></td><td><p>Vitória da Conquista</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>19.132</p></td><td><p>17/01/2019</p></td><td><p>59051.006491/2019-68</p></td></tr><tr><td><p>CE</p></td><td><p>Jucás</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>002</p></td><td><p>01/02/2019</p></td><td><p>59051.006530/2019-27</p></td></tr><tr><td><p>CE</p></td><td><p>Pentecoste</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>01</p></td><td><p>18/01/2019</p></td><td><p>59051.006497/2019-35</p></td></tr><tr><td><p>MG</p></td><td><p>Capitão Enéas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>097</p></td><td><p>09/01/2019</p></td><td><p>59051.006528/2019-58</p></td></tr><tr><td><p>MG</p></td><td><p>Indaiabira</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>32</p></td><td><p>19/12/2018</p></td><td><p>59051.006452/2019-61</p></td></tr><tr><td><p>MG</p></td><td><p>Manga</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>008</p></td><td><p>21/01/2019</p></td><td><p>59051.006495/2019-46</p></td></tr><tr><td><p>MG</p></td><td><p>Lontra</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>01</p></td><td><p>07/01/2019</p></td><td><p>59051.006522/2019-81</p></td></tr><tr><td><p>MG</p></td><td><p>Ubaí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>03</p></td><td><p>23/01/2019</p></td><td><p>59051.006523/2019-25</p></td></tr><tr><td><p>MG</p></td><td><p>Verdelândia</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>02</p></td><td><p>02/01/2019</p></td><td><p>59051.006521/2019-36</p></td></tr><tr><td><p>PI</p></td><td><p>Caracol</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>01</p></td><td><p>14/01/2019</p></td><td><p>59051.006460/2019-15</p></td></tr><tr><td><p>RS</p></td><td><p>Itaqui</p></td><td><p>Tempestade Local/Convectiva - Chuvas Intensas -1.3.2.1.4</p></td><td><p>7.597</p></td><td><p>19/01/2019</p></td><td><p>59051.006492/2019-11</p></td></tr><tr><td><p>RS</p></td><td><p>Pedras Altas</p></td><td><p>Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4</p></td><td><p>1.995</p></td><td><p>22/01/2019</p></td><td><p>59051.006538/2019-93</p></td></tr><tr><td><p>SE</p></td><td><p>Porto da Folha</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>003</p></td><td><p>24/01/2019</p></td><td><p>59051.006533/2019-61</p></td></tr><tr><td><p>SE</p></td><td><p>São Miguel do Aleixo</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>015</p></td><td><p>05/02/2019</p></td><td><p>59051.006529/2019-01</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Buritirama | Estiagem - 1.4.1.1.0 | 037 | 27/11/2018 | 59051.006509/2019-21 |
+| BA | Vitória da Conquista | Estiagem - 1.4.1.1.0 | 19.132 | 17/01/2019 | 59051.006491/2019-68 |
+| CE | Jucás | Seca - 1.4.1.2.0 | 002 | 01/02/2019 | 59051.006530/2019-27 |
+| CE | Pentecoste | Seca - 1.4.1.2.0 | 01 | 18/01/2019 | 59051.006497/2019-35 |
+| MG | Capitão Enéas | Estiagem - 1.4.1.1.0 | 097 | 09/01/2019 | 59051.006528/2019-58 |
+| MG | Indaiabira | Seca - 1.4.1.2.0 | 32 | 19/12/2018 | 59051.006452/2019-61 |
+| MG | Manga | Estiagem - 1.4.1.1.0 | 008 | 21/01/2019 | 59051.006495/2019-46 |
+| MG | Lontra | Estiagem - 1.4.1.1.0 | 01 | 07/01/2019 | 59051.006522/2019-81 |
+| MG | Ubaí | Estiagem - 1.4.1.1.0 | 03 | 23/01/2019 | 59051.006523/2019-25 |
+| MG | Verdelândia | Seca - 1.4.1.2.0 | 02 | 02/01/2019 | 59051.006521/2019-36 |
+| PI | Caracol | Estiagem - 1.4.1.1.0 | 01 | 14/01/2019 | 59051.006460/2019-15 |
+| RS | Itaqui | Tempestade Local/Convectiva - Chuvas Intensas -1.3.2.1.4 | 7.597 | 19/01/2019 | 59051.006492/2019-11 |
+| RS | Pedras Altas | Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4 | 1.995 | 22/01/2019 | 59051.006538/2019-93 |
+| SE | Porto da Folha | Seca - 1.4.1.2.0 | 003 | 24/01/2019 | 59051.006533/2019-61 |
+| SE | São Miguel do Aleixo | Seca - 1.4.1.2.0 | 015 | 05/02/2019 | 59051.006529/2019-01 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

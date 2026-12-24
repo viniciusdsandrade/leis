@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO ANO (R$)</p></td></tr><tr><td><p>210000</p></td><td><p>MA</p></td><td><p>PINHEIRO</p></td><td><p>HOSPITAL REGIONAL DA BAIXADA MARANHENSE DR JACKSON LAGO</p></td><td><p>7826060</p></td><td><p>ESTADUAL</p></td><td><p>19.111</p></td><td><p>UTI II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td></td><td></td><td><p>SANTA INES</p></td><td><p>HOSPITAL REGIONAL TOMAS MARTINS</p></td><td><p>9077413</p></td><td><p>ESTADUAL</p></td><td><p>19.125</p></td><td></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td><p>TOTAL</p></td><td><p>20</p></td><td><p>2.795.724,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO ANO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 210000 | MA | PINHEIRO | HOSPITAL REGIONAL DA BAIXADA MARANHENSE DR JACKSON LAGO | 7826060 | ESTADUAL | 19.111 | UTI II | 26.01 - UTI II ADULTO | 10 | 1.397.862,40 |
+|  |  | SANTA INES | HOSPITAL REGIONAL TOMAS MARTINS | 9077413 | ESTADUAL | 19.125 |  | 26.01 - UTI II ADULTO | 10 | 1.397.862,40 |
+| TOTAL | 20 | 2.795.724,80 |  |  |  |  |  |  |  |  |

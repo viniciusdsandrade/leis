@@ -31,7 +31,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica autorizada a liberação dos recursos financeiros para o Estado de Santa Catarina referente ao incentivo, previsto na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, seção XI, anexo LXIX, para implantação de Organização de Procura de Órgãos e Tecidos - OPO no Município a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Quantitativo de OPO</p></td><td><p>Valor do incentivo</p></td></tr><tr><td><p>Caçador</p></td><td><p>01</p></td><td><p>R$ 20.000,00</p></td></tr></table>
+| Município | Quantitativo de OPO | Valor do incentivo |
+| --- | --- | --- |
+| Caçador | 01 | R$ 20.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante de R$ 20.000,00 (vinte mil reais), a ser disponibilizado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, do Estado de Santa Catarina, em parcela única.
 

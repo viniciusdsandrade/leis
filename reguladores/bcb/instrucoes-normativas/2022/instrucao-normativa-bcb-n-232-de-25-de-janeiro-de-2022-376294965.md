@@ -75,7 +75,15 @@ VIII - depósito voluntário a prazo: o depósito voluntário a prazo, objeto da
 
 **Art. 6º** Os fatores de avaliação, segundo a condição da instituição, têm os seguintes pesos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fator de avaliação</p></td>      <td rowspan="1" colspan="1"><p>Definição</p></td>      <td rowspan="1" colspan="2"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Candidata</p></td>      <td rowspan="1" colspan="1"><p>Credenciada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Operações definitivas com participantes do mercado</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>15%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Operações compromissadas com participantes do mercado</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>35%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Operações conduzidas pelo Demab</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>15%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Relacionamento com o Demab</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>35%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Fator de avaliação</td><td>Definição</td><td colspan="2">Instituição</td></tr>
+<tr><td></td><td></td><td>Candidata</td><td>Credenciada</td></tr>
+<tr><td>1</td><td>Operações definitivas com participantes do mercado</td><td>25%</td><td>15%</td></tr>
+<tr><td>2</td><td>Operações compromissadas com participantes do mercado</td><td>50%</td><td>35%</td></tr>
+<tr><td>3</td><td>Operações conduzidas pelo Demab</td><td>25%</td><td>15%</td></tr>
+<tr><td>4</td><td>Relacionamento com o Demab</td><td>0%</td><td>35%</td></tr>
+</table>
 
 **Art. 7º** A avaliação de desempenho de cada instituição, na condição de candidata ou credenciada, será apurada em pontos, de acordo com a seguinte fórmula:
 

@@ -31,6 +31,9 @@ WALDERY RODRIGUES JÚNIOR
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - PAC (1) - ANEXO IV DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>R$ mil</p></td></tr><tr><td><p><strong>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</strong></p></td><td><p>Até Mar</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>53000 Ministério do Desenvolvimento Regional</p></td><td><p>450.000</p></td><td><p>450.000</p></td><td><p>450.000</p></td><td><p>450.000</p></td><td><p>450.000</p></td><td><p>450.000</p></td><td><p>450.000</p></td><td><p>300.000</p></td><td><p>150.000</p></td><td><p>-</p></td></tr></table>
+|  |  |  |  |  |  |  |  |  |  | R$ mil |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS** | Até Mar | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 53000 Ministério do Desenvolvimento Regional | 450.000 | 450.000 | 450.000 | 450.000 | 450.000 | 450.000 | 450.000 | 300.000 | 150.000 | - |
 
 1\. Não inclui emendas PAC.

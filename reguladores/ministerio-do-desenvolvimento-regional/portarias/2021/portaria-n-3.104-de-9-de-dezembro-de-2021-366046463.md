@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, por procedimento sumário, a Situação de Emergência nos Municípios do Estado da Bahia, relacionados no quadro abaixo, em decorrência de Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Eunápolis</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itarantim</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Mundo Nova</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Baixa Grande</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itambé</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Encruzilhada</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista do Tumpim</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4.</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre |
+| --- | --- | --- |
+| BA | Eunápolis | Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4. |
+| BA | Itarantim | Inundações - 1.2.1.0.0 |
+| BA | Mundo Nova | Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4. |
+| BA | Baixa Grande | Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4. |
+| BA | Itambé | Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4. |
+| BA | Encruzilhada | Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4. |
+| BA | Boa Vista do Tumpim | Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

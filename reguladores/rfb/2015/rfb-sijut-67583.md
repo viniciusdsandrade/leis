@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67583/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67583"
-sha256_texto: "5ec0d0bf7c577c42f9bc9f55301618a34a08f14c7020699ff433859a1c4c160e"
+sha256_texto: "105253e9e30bb9d5d0e6db001971aa9075618aecb341fcbf9c63d738295da5d4"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 1280, de 3 de setembro de 2015
@@ -31,11 +31,15 @@ Chefes de Equipe
 
 Onde se lê:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Região  				Fiscal</p>  			</td>  			<td>  				<p>Unidades</p>  			</td>  			<td>  				<p>Categoria</p>  			</td>  			<td>  				<p>Cargo/Função</p>  			</td>  			<td>  				<p>Quantidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2ª</p>  			</td>  			<td>  				<p>IRF  				– Almeirim (PA)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  	</table>
+| Região Fiscal | Unidades | Categoria | Cargo/Função | Quantidade |
+| --- | --- | --- | --- | --- |
+| 2ª | IRF – Almeirim (PA) | EAD | FG-3 | 1 |
 
 Leia-se:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Região  				Fiscal</p>  			</td>  			<td>  				<p>Unidades</p>  			</td>  			<td>  				<p>Categoria</p>  			</td>  			<td>  				<p>Cargo/Função</p>  			</td>  			<td>  				<p>Quantidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2ª</p>  			</td>  			<td>  				<p>IRF  				– Itacoatiara (AM)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  	</table>
+| Região Fiscal | Unidades | Categoria | Cargo/Função | Quantidade |
+| --- | --- | --- | --- | --- |
+| 2ª | IRF – Itacoatiara (AM) | EAD | FG-3 | 1 |
 
 **Art. 2º.** Esta Portaria entra em vigor 20 dias após a data de sua publicação.
 

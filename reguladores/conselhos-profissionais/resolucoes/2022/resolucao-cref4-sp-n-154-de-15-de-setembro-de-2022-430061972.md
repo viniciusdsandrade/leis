@@ -35,9 +35,25 @@ Art. 1°- Proceder abertura de crédito adicional especial, no orçamento do Con
 
 Parágrafo Único - A abertura do presente Crédito Adicional Especial terá como Fonte de Recurso a anulação parcial de dotação orçamentária do exercício de 2022, embasado no Inciso III, §1º, do art. 43 da Lei 4.320/64, conforme especificado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>CRÉDITO ADICIONAL ESPECIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>CC</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.013</p></td>      <td rowspan="1" colspan="1"><p>Verba de Representação a Colaboradores</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.014</p></td>      <td rowspan="1" colspan="1"><p>Verba de Representação a Delegados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 4.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.015</p></td>      <td rowspan="1" colspan="1"><p>Verba de Representação a Funcionários</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.016</p></td>      <td rowspan="1" colspan="1"><p>Gratificação por Presença - Conselheiros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 108.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DOS CRÉDITOS ADICIONAIS ESPECIAIS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 115.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CRÉDITO ADICIONAL ESPECIAL</td></tr>
+<tr><td>Conta</td><td>Descrição</td><td>CC</td><td>Valor</td></tr>
+<tr><td>6.2.2.1.1.01.04.03.006.013</td><td>Verba de Representação a Colaboradores</td><td></td><td>R$ 1.500,00</td></tr>
+<tr><td>6.2.2.1.1.01.04.03.006.014</td><td>Verba de Representação a Delegados</td><td></td><td>R$ 4.500,00</td></tr>
+<tr><td>6.2.2.1.1.01.04.03.006.015</td><td>Verba de Representação a Funcionários</td><td></td><td>R$ 1.500,00</td></tr>
+<tr><td>6.2.2.1.1.01.04.03.006.016</td><td>Gratificação por Presença - Conselheiros</td><td></td><td>R$ 108.100,00</td></tr>
+<tr><td colspan="2">TOTAL DOS CRÉDITOS ADICIONAIS ESPECIAIS</td><td></td><td>R$ 115.600,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>FONTE DE RECURSO POR ANULAÇÃO PARCIAL DE DOTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>CC</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.012</p></td>      <td rowspan="1" colspan="1"><p>Diárias a Delegados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 35.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.026</p></td>      <td rowspan="1" colspan="1"><p>Congressos, Conferências e Eventos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DAS ANULAÇÕES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 115.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">FONTE DE RECURSO POR ANULAÇÃO PARCIAL DE DOTAÇÃO</td></tr>
+<tr><td>Conta</td><td>Descrição</td><td>CC</td><td>Valor</td></tr>
+<tr><td>6.2.2.1.1.01.04.03.006.012</td><td>Diárias a Delegados</td><td></td><td>R$ 35.600,00</td></tr>
+<tr><td>6.2.2.1.1.01.04.04.026</td><td>Congressos, Conferências e Eventos</td><td></td><td>R$ 80.000,00</td></tr>
+<tr><td colspan="2">TOTAL DAS ANULAÇÕES</td><td></td><td>R$ 115.600,00</td></tr>
+</table>
 
 **Art. 2º** - Esta Resolução entra em vigor nesta data.
 

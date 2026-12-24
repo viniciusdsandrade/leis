@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 07 SP 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Fundação Faculdade Regional de Medicina de São José do Rio P - Hospital de Base de São José do Rio Preto - FUNFARME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.003.761/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077396</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Brigadeiro Faria Lima, nº 5.544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 07 SP 09
+
+I - Denominação: Fundação Faculdade Regional de Medicina de São José do Rio P - Hospital de Base de São José do Rio Preto - FUNFARME
+
+II - CNPJ: 60.003.761/0001-29
+
+III - CNES: 2077396
+
+IV - Endereço: Avenida Brigadeiro Faria Lima, nº 5.544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos.
 

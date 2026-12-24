@@ -41,7 +41,9 @@ Considerando a necessidade de aperfeiçoamento e adequação do modelo de atenç
 
 **Art. 2º** Fica estabelecida a dedução de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 254.395,92 (duzentos e cinquenta e quatro mil trezentos e noventa e cinco reais e noventa e dois centavos), incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Rio Grande do Norte e Município de Parnamirim, em decorrência da desabilitação de que trata o art. 1º, descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO DO IBGE</p></td><td><p>TIPO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p><p>(R$)</p></td></tr><tr><td><p>RN</p></td><td><p>Parnamirim</p></td><td><p>240325</p></td><td><p>CAPS II</p></td><td><p>2473186</p></td><td><p>23.148.526/0001-19</p></td><td><p>Municipal</p></td><td><p>254.395,92</p></td></tr></table>
+| UF | MUNICÍPIO | CÓDIGO DO IBGE | TIPO | CNES | CNPJ | GESTÃO | VALOR ANUAL<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | Parnamirim | 240325 | CAPS II | 2473186 | 23.148.526/0001-19 | Municipal | 254.395,92 |
 
 **Art. 3º** Os recursos orçamentários do Ministério da Saúde, objeto desta Portaria, deixarão de onerar o Programa de Trabalho 10.302.5018-8585 - Atenção à Saúde da População para Procedimentos de Média e Alta Complexidade - Plano Orçamentário 0000.
 

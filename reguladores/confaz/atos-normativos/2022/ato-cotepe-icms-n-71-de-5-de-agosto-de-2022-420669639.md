@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Cear
 
 **Art. 1º** Os itens 9 e 10 ficam acrescidos ao campo referente ao Estado do Ceará do Anexo Único do Ato COTEPE/ICMS nº 2, de 3 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: CEARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>73.759.185/0001-96</p></td>      <td rowspan="1" colspan="1"><p>06.925.863-5</p></td>      <td rowspan="1" colspan="1"><p>COMPANHIA DE GAS DO CEARA - CEGAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>30.759.670/0001-57</p></td>      <td rowspan="1" colspan="1"><p>07.050.718-0</p></td>      <td rowspan="1" colspan="1"><p>POTIGUAR E&amp;P SA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: CEARÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>9</td><td>CE</td><td>73.759.185/0001-96</td><td>06.925.863-5</td><td>COMPANHIA DE GAS DO CEARA - CEGAS</td></tr>
+<tr><td>10</td><td>CE</td><td>30.759.670/0001-57</td><td>07.050.718-0</td><td>POTIGUAR E&amp;P SA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

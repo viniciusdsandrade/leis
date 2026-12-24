@@ -45,13 +45,29 @@ Diretora-Secretária
 
 Tabela 1 - Níveis máximos de pressão sonora permissíveis para o ruído ambiente, Lmax, em bandas de 1/3 de oitava para a audiometria por via aérea, quando fones de ouvido supra-aurais típicos são utilizados.
 
-<table><tr></tr><tr><td><p>Frequência central</p><p>da banda de 1/3 de</p><p>oitava</p><p>Hz</p></td><td><p>Níveis máximos de pressão sonora permitidos para o ruído ambiente Lmax (referência: 20 mPa)</p><p>(dB)</p></td></tr><tr><td></td><td><p>Faixa de frequências do tom de teste</p></td></tr><tr><td></td><td><p>125 Hz a 8.000 Hz</p></td><td><p>250 Hz a 8.000 Hz</p></td><td><p>500 Hz a 8.000 Hz</p></td></tr><tr><td><p>31,5</p><p>40</p><p>50</p><p>63</p><p>80</p></td><td><p>56</p><p>52</p><p>47</p><p>42</p><p>38</p></td><td><p>66</p><p>62</p><p>57</p><p>52</p><p>48</p></td><td><p>78</p><p>73</p><p>68</p><p>64</p><p>59</p></td></tr><tr><td><p>100</p><p>125</p><p>160</p><p>200</p><p>250</p></td><td><p>33</p><p>28</p><p>23</p><p>20</p><p>19</p></td><td><p>43</p><p>39</p><p>30</p><p>20</p><p>19</p></td><td><p>55</p><p>51</p><p>47</p><p>42</p><p>37</p></td></tr><tr><td><p>315</p><p>400</p><p>500</p><p>630</p><p>500</p></td><td><p>18</p><p>18</p><p>18</p><p>18</p><p>20</p></td><td><p>18</p><p>18</p><p>18</p><p>18</p><p>20</p></td><td><p>33</p><p>24</p><p>18</p><p>18</p><p>20</p></td></tr><tr><td><p>1.000</p><p>1.250</p><p>1.600</p><p>2.000</p><p>2.500</p></td><td><p>23</p><p>25</p><p>27</p><p>30</p><p>32</p></td><td><p>23</p><p>25</p><p>27</p><p>30</p><p>32</p></td><td><p>23</p><p>25</p><p>27</p><p>30</p><p>32</p></td></tr><tr><td><p>3.150</p><p>4.000</p><p>5.000</p><p>6.300</p><p>8.000</p></td><td><p>34</p><p>36</p><p>35</p><p>34</p><p>33</p></td><td><p>34</p><p>36</p><p>35</p><p>34</p><p>33</p></td><td><p>34</p><p>36</p><p>35</p><p>34</p><p>33</p></td></tr></table>
+| Frequência central<br>da banda de 1/3 de<br>oitava<br>Hz | Níveis máximos de pressão sonora permitidos para o ruído ambiente Lmax (referência: 20 mPa)<br>(dB) |  |  |
+| --- | --- | --- | --- |
+|  | Faixa de frequências do tom de teste |  |  |
+|  | 125 Hz a 8.000 Hz | 250 Hz a 8.000 Hz | 500 Hz a 8.000 Hz |
+| 31,5<br>40<br>50<br>63<br>80 | 56<br>52<br>47<br>42<br>38 | 66<br>62<br>57<br>52<br>48 | 78<br>73<br>68<br>64<br>59 |
+| 100<br>125<br>160<br>200<br>250 | 33<br>28<br>23<br>20<br>19 | 43<br>39<br>30<br>20<br>19 | 55<br>51<br>47<br>42<br>37 |
+| 315<br>400<br>500<br>630<br>500 | 18<br>18<br>18<br>18<br>20 | 18<br>18<br>18<br>18<br>20 | 33<br>24<br>18<br>18<br>20 |
+| 1.000<br>1.250<br>1.600<br>2.000<br>2.500 | 23<br>25<br>27<br>30<br>32 | 23<br>25<br>27<br>30<br>32 | 23<br>25<br>27<br>30<br>32 |
+| 3.150<br>4.000<br>5.000<br>6.300<br>8.000 | 34<br>36<br>35<br>34<br>33 | 34<br>36<br>35<br>34<br>33 | 34<br>36<br>35<br>34<br>33 |
 
 Nota: Utilizando-se os valores acima, o menor nível do limiar auditivo a ser medido é de 0db, com uma incerteza máxima de + 2 db devida ao ruído ambiente. Se uma incerteza máxima de + 5 db devido ao ruído ambiente é permitida, os valores podem ser incrementados em 8 db.
 
 Tabela 2 - Níveis máximos de pressão sonora permissíveis para o ruído ambiente, Lmax, em bandas de 1/3 de oitava para a audiometria por via óssea.
 
-<table><tr></tr><tr><td><p>Frequência central</p><p>da banda de 1/3 de</p><p>oitava</p><p>(Hz)</p></td><td><p>Níveis máximos de pressão sonora permitidos para o ruído ambiente Lmax (referência: 20 mPa)</p><p>(dB)</p></td></tr><tr><td></td><td><p>Faixa de frequências do tom de teste</p></td></tr><tr><td></td><td><p>125 Hz a 8.000 Hz</p></td><td><p>250 Hz a 8.000 Hz</p></td><td></td></tr><tr><td><p>31</p><p>40</p><p>50</p><p>63</p><p>80</p></td><td><p>55</p><p>47</p><p>41</p><p>35</p><p>30</p></td><td><p>63</p><p>56</p><p>49</p><p>44</p><p>39</p></td></tr><tr><td><p>100</p><p>125</p><p>160</p><p>200</p><p>250</p></td><td><p>25</p><p>20</p><p>17</p><p>15</p><p>13</p></td><td><p>35</p><p>28</p><p>21</p><p>15</p><p>13</p></td></tr><tr><td><p>315</p><p>400</p><p>500</p><p>630</p><p>800</p></td><td><p>11</p><p>9</p><p>8</p><p>8</p><p>7</p></td><td><p>11</p><p>9</p><p>8</p><p>8</p><p>7</p></td></tr><tr><td><p>1.000</p><p>1.250</p><p>1.600</p><p>2.000</p><p>2.500</p></td><td><p>7</p><p>7</p><p>8</p><p>8</p><p>6</p></td><td><p>7</p><p>7</p><p>8</p><p>8</p><p>6</p></td></tr><tr><td><p>3.150</p><p>4.000</p><p>5.000</p><p>6.300</p><p>8.000</p></td><td><p>4</p><p>2</p><p>4</p><p>9</p><p>15</p></td><td><p>4</p><p>2</p><p>4</p><p>9</p><p>15</p></td></tr></table>
+| Frequência central<br>da banda de 1/3 de<br>oitava<br>(Hz) | Níveis máximos de pressão sonora permitidos para o ruído ambiente Lmax (referência: 20 mPa)<br>(dB) |  |
+| --- | --- | --- |
+|  | Faixa de frequências do tom de teste |  |
+|  | 125 Hz a 8.000 Hz | 250 Hz a 8.000 Hz |
+| 31<br>40<br>50<br>63<br>80 | 55<br>47<br>41<br>35<br>30 | 63<br>56<br>49<br>44<br>39 |
+| 100<br>125<br>160<br>200<br>250 | 25<br>20<br>17<br>15<br>13 | 35<br>28<br>21<br>15<br>13 |
+| 315<br>400<br>500<br>630<br>800 | 11<br>9<br>8<br>8<br>7 | 11<br>9<br>8<br>8<br>7 |
+| 1.000<br>1.250<br>1.600<br>2.000<br>2.500 | 7<br>7<br>8<br>8<br>6 | 7<br>7<br>8<br>8<br>6 |
+| 3.150<br>4.000<br>5.000<br>6.300<br>8.000 | 4<br>2<br>4<br>9<br>15 | 4<br>2<br>4<br>9<br>15 |
 
 Notas:
 

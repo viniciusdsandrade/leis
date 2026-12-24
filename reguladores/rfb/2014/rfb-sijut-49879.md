@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49879/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49879/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49879"
-sha256_texto: "c80423086b163c8ce2d1aea60ce469557d91a7545227d5608d7dabe047c311e6"
+sha256_texto: "46207b3348657957915eca261f613813179983d12bbaaad8598b04e75b1bd6ce"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 10, de 11 de fevereiro de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>18.714.998/0001-51</p>    </td>    <td>    <p>DINAL DISTRIBUIDORA NACIONAL    DE PRODUT</p>    </td>   </tr>  </table>
+| 18.714.998/0001-51 | DINAL DISTRIBUIDORA NACIONAL DE PRODUT |
+| --- | --- |

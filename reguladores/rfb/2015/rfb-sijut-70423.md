@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70423/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70423/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70423"
-sha256_texto: "608534da2c2f3a59bc6b7d5a8715674f5721c46195dc88b7dd48f762999fa085"
+sha256_texto: "ddf8dfd9b6f8c996439b0148dac92b77003f756811305079be4c4a54ae4586dd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 9, de 17 de dezembro de 2015
@@ -45,4 +45,5 @@ ao fixado nos incisos II e III do § 3~~º~~, incisos I e II do § 4~~º~~ e § 
 
 Relação do CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.701.025/0001-48  			  			</p>  		</td>  		<td>  			<p>69.018.166/0001-31  			  			</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 02.701.025/0001-48 | 69.018.166/0001-31 |
+| --- | --- |

@@ -25,27 +25,45 @@ CÓD 102 - ATIVIDADES TÉCNICAS DE FORMAÇÃO ESPECÍFICA - NÍVEL INTERMEDIÁRI
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32º</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL WILLIAN PAIVA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>*** . 470.223 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34º</p></td>      <td rowspan="1" colspan="1"><p>GIOVANA VALÉRIA FERREIRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>*** . 703.951 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35º</p></td>      <td rowspan="1" colspan="1"><p>IANN PEREIRA BALDOINO ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>*** . 904.871 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 32º | GABRIEL WILLIAN PAIVA MARTINS | \*\*\* . 470.223 - \*\* |
+| 34º | GIOVANA VALÉRIA FERREIRA DE SOUZA | \*\*\* . 703.951 - \*\* |
+| 35º | IANN PEREIRA BALDOINO ANDRADE | \*\*\* . 904.871 - \*\* |
 
 CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO I
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126º</p></td>      <td rowspan="1" colspan="1"><p>PAULO ARTUR NETO DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>*** . 806.811 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>127º</p></td>      <td rowspan="1" colspan="1"><p>KENYA GOMES DE AZEVEDO SILVA</p></td>      <td rowspan="1" colspan="1"><p>*** . 601.311 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>128º</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA VIEIRA ALVES</p></td>      <td rowspan="1" colspan="1"><p>*** . 453.821 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA SILVA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>*** . 531.761 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 126º | PAULO ARTUR NETO DE ANDRADE | \*\*\* . 806.811 - \*\* |
+| 127º | KENYA GOMES DE AZEVEDO SILVA | \*\*\* . 601.311 - \*\* |
+| 128º | LUCIANA VIEIRA ALVES | \*\*\* . 453.821 - \*\* |
+| 130º | GABRIELA SILVA FERREIRA | \*\*\* . 531.761 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30º</p></td>      <td rowspan="1" colspan="1"><p>ALUÍZIO DE SOUSA LUSTOSA</p></td>      <td rowspan="1" colspan="1"><p>*** . 429.101 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 30º | ALUÍZIO DE SOUSA LUSTOSA | \*\*\* . 429.101 - \*\* |
 
 Candidatos - vagas para PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>ALYSSON DE SA ALVES</p></td>      <td rowspan="1" colspan="1"><p>*** . 307.031 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 11º | ALYSSON DE SA ALVES | \*\*\* . 307.031 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>142º</p></td>      <td rowspan="1" colspan="1"><p>VANESSA LIMA SANTORO</p></td>      <td rowspan="1" colspan="1"><p>*** . 160.141 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>143º</p></td>      <td rowspan="1" colspan="1"><p>AMANDA BARBOSA MACHADO</p></td>      <td rowspan="1" colspan="1"><p>*** . 611.671 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>144º</p></td>      <td rowspan="1" colspan="1"><p>DEISE HIKARI INAKURA</p></td>      <td rowspan="1" colspan="1"><p>*** . 368.608 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>145º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE PEREIRA MATOS</p></td>      <td rowspan="1" colspan="1"><p>*** . 418.941 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 142º | VANESSA LIMA SANTORO | \*\*\* . 160.141 - \*\* |
+| 143º | AMANDA BARBOSA MACHADO | \*\*\* . 611.671 - \*\* |
+| 144º | DEISE HIKARI INAKURA | \*\*\* . 368.608 - \*\* |
+| 145º | PEDRO HENRIQUE PEREIRA MATOS | \*\*\* . 418.941 - \*\* |
 
 **Art. 2º** Os candidatos convocados substituirão aqueles relacionados a seguir, pelo período remanescente da vaga, em razão da desistência da vaga ou por motivo de rescisão contratual:
 
@@ -53,27 +71,45 @@ CÓD 102 - ATIVIDADES TÉCNICAS DE FORMAÇÃO ESPECÍFICA - NÍVEL INTERMEDIÁRI
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PHILIPP DE SOUZA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>*** . 880.017 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>YKARO CUNHA LIMA</p></td>      <td rowspan="1" colspan="1"><p>*** . 820.981 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ LUCAS CARVALHO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>*** . 451.261 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 1º | PHILIPP DE SOUZA RIBEIRO | \*\*\* . 880.017 - \*\* |
+| 29º | YKARO CUNHA LIMA | \*\*\* . 820.981 - \*\* |
+| 30º | ANDRÉ LUCAS CARVALHO DA SILVA | \*\*\* . 451.261 - \*\* |
 
 CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO I
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26º</p></td>      <td rowspan="1" colspan="1"><p>VIVIANE GONÇALVES MENDES DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>*** . 899.801 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>122º</p></td>      <td rowspan="1" colspan="1"><p>DIEGO CASTRO MAGALHÃES</p></td>      <td rowspan="1" colspan="1"><p>*** . 853.811 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>123º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS SALOMÃO GODOI CASCARDO</p></td>      <td rowspan="1" colspan="1"><p>*** . 737.061 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>125º</p></td>      <td rowspan="1" colspan="1"><p>VALQUÍRIA FRANCO FERREIRA BRITO</p></td>      <td rowspan="1" colspan="1"><p>*** . 890.826 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 26º | VIVIANE GONÇALVES MENDES DA COSTA | \*\*\* . 899.801 - \*\* |
+| 122º | DIEGO CASTRO MAGALHÃES | \*\*\* . 853.811 - \*\* |
+| 123º | LUCAS SALOMÃO GODOI CASCARDO | \*\*\* . 737.061 - \*\* |
+| 125º | VALQUÍRIA FRANCO FERREIRA BRITO | \*\*\* . 890.826 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>NAIDIA DE OLIVEIRA SOARES BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>*** . 773.681 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 29º | NAIDIA DE OLIVEIRA SOARES BARBOSA | \*\*\* . 773.681 - \*\* |
 
 Candidatos - vagas para PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>ELIANE MARTINS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>*** . 485.711 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 10º | ELIANE MARTINS DA SILVA | \*\*\* . 485.711 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31º</p></td>      <td rowspan="1" colspan="1"><p>VANESSA DOS SANTOS ARRUDA</p></td>      <td rowspan="1" colspan="1"><p>*** . 078.791 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>138º</p></td>      <td rowspan="1" colspan="1"><p>TIAGO ESTEVES TÁVORA</p></td>      <td rowspan="1" colspan="1"><p>*** . 909.454 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140º</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL FANUCHY RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>*** . 556.851 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>141º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE ALEIXO SILVA</p></td>      <td rowspan="1" colspan="1"><p>*** . 905.591 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 31º | VANESSA DOS SANTOS ARRUDA | \*\*\* . 078.791 - \*\* |
+| 138º | TIAGO ESTEVES TÁVORA | \*\*\* . 909.454 - \*\* |
+| 140º | RAFAEL FANUCHY RIBEIRO | \*\*\* . 556.851 - \*\* |
+| 141º | PEDRO HENRIQUE ALEIXO SILVA | \*\*\* . 905.591 - \*\* |
 
 **Art. 3º** Os candidatos convocados deverão entrar em contato com o Departamento de Gestão de Pessoas, por meio do telefone (61) 2021-5243 ou do endereço eletrônico codef.cgcpq@mte.gov.br, para orientações acerca do agendamento de perícia médica e para assinatura do contrato.
 
@@ -91,4 +127,24 @@ FRANCISCO MACENA DA SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELAÇÃO DE EXAMES ADMISSIONAIS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hemograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lipidograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para LUES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para Chagas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triglicerídeos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urina: EAS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ureia, creatinina e ácido úrico;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transaminases (TGO e TGP);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raio X de tórax em PA e perfil;</p></td>     </tr>    </tbody>   </table>
+RELAÇÃO DE EXAMES ADMISSIONAIS:
+
+Hemograma completo;
+
+Lipidograma completo;
+
+Sorologia para LUES;
+
+Sorologia para Chagas;
+
+Glicose;
+
+Triglicerídeos;
+
+Urina: EAS;
+
+Ureia, creatinina e ácido úrico;
+
+Transaminases (TGO e TGP);
+
+Raio X de tórax em PA e perfil;

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56484/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56484"
-sha256_texto: "5fafa413e05a36b287828e4db977aaafcdaa40909a85483f98becd644f322398"
+sha256_texto: "ea7d4834597ba64b936841b8b3367967eb5949bd8c8cb6390c3b682857152151"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 98, de 23 de setembro de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>00.030.177/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.369.714/0001-34</p>  		</td>  	</tr>  </table>
+00.030.177/0001-30
+
+01.369.714/0001-34

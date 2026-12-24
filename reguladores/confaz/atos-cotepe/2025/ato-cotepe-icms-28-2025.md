@@ -31,7 +31,19 @@ Considerando a ocorrência de problemas técnicos com o servidor do Sistema de C
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>CALENDÁRIO 2025</p> </td> </tr><tr><td> <p>INCISOS DO §1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS nº 110/07;</p> </td> <td rowspan="3"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p>INCISOS DO §1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 199/22;</p> </td> </tr><tr><td> <p>INCISOS DO §1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 15/23</p> </td> </tr><tr><td></td> <td> <p>MAR</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>3</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>4 e 5</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>6</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>3,4,5 e 6</p> </td> </tr><tr><td> <p>V - a</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V - b</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">CALENDÁRIO 2025</td></tr>
+<tr><td>INCISOS DO §1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS nº 110/07;</td><td rowspan="3">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td>INCISOS DO §1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 199/22;</td></tr>
+<tr><td>INCISOS DO §1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 15/23</td></tr>
+<tr><td></td><td>MAR</td></tr>
+<tr><td>I</td><td>3</td></tr>
+<tr><td>II</td><td>4 e 5</td></tr>
+<tr><td>III</td><td>6</td></tr>
+<tr><td>IV</td><td>3,4,5 e 6</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td></tr>
+</table>
 
 ”.
 

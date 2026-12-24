@@ -27,7 +27,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado de Minas Gerais,
 
 "
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>ITEM</p> 			</td> 			<td> 			<p>RAZÃO SOCIAL</p> 			</td> 			<td> 			<p>CNPJ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>116</p> 			</td> 			<td> 			<p>Branco peres agro s/a</p> 			</td> 			<td> 			<p>43.619.832/0066-49</p> 			</td> 		</tr> 	</tbody> </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 116 | Branco peres agro s/a | 43.619.832/0066-49 |
 
 ".
 

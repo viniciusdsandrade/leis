@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3666/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3666/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3666"
-sha256_texto: "92fab91ac2c2deb10a57895589ae7aac8d1eb7be1fa4446c40db826f16982153"
+sha256_texto: "90d69756caa80f8c77defc883453a3bb4b1320e7cb2060c0a9207b1c60549088"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 11, de 19 de agosto de 2011
@@ -29,7 +29,12 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe con
 
 Nome CNPJ ou CPF do Responsável Fedération Internationale de Football Association Fifa 10.454.133/0001-91 Fifa World Cup Brazil Assessoria Ltda 806.255.847/91 FWC 2014 Assessoria Ltda 12.595.637/0001-57 Match Serviços de Eventos Ltda 10.696.657/0001-99
 
-<table>    <tbody>      <tr>        <td>          <p>Nome</p>          <div>          </div>        </td>        <td>          <p>CNPJ           ou CPF do Responsável</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Fedération           Internationale de Football Association Fifa                    </p>          <div>          </div>        </td>        <td>          <p>10.454.133/0001-91                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Fifa           World Cup Brazil Assessoria Ltda                    </p>          <div>          </div>        </td>        <td>          <p>806.255.847/91</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>FWC           2014 Assessoria Ltda</p>          <div>          </div>        </td>        <td>          <p>12.595.637/0001-57</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Match           Serviços de Eventos Ltda</p>          <div>          </div>        </td>        <td>          <p>10.696.657/0001-99</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Nome | CNPJ ou CPF do Responsável |
+| --- | --- |
+| Fedération Internationale de Football Association Fifa | 10.454.133/0001-91 |
+| Fifa World Cup Brazil Assessoria Ltda | 806.255.847/91 |
+| FWC 2014 Assessoria Ltda | 12.595.637/0001-57 |
+| Match Serviços de Eventos Ltda | 10.696.657/0001-99 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação, gerando efeitos a partir de 22 de julho de 2011.
 

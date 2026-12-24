@@ -49,12 +49,39 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Trigo em grão com origem em Estado não Signatário do Protocolo ICMS nº 46/00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Peso/Embalagem</p></td>      <td rowspan="1" colspan="1"><p>Valor de Referência do ICMS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trigo Panificável</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>835,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trigo Brando</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>828,92</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Trigo em grão com origem em Estado não Signatário do Protocolo ICMS nº 46/00</td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td>Trigo Panificável</td><td>kg</td><td>1.000</td><td>835,59</td></tr>
+<tr><td>Trigo Brando</td><td></td><td></td><td>828,92</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Farinha de trigo com origem no Exterior ou em Estado não Signatário do Protocolo ICMS nº 46/00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Peso/Embalagem</p></td>      <td rowspan="1" colspan="1"><p>Valor de Referência do ICMS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especial</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>51,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>25,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comum</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>48,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>24,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pré-mistura/mistura</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>60,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>29,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doméstica Especial</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>12,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doméstica c/ Fermento</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>12,77</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Farinha de trigo com origem no Exterior ou em Estado não Signatário do Protocolo ICMS nº 46/00</td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td>Especial</td><td>kg</td><td>50</td><td>51,33</td></tr>
+<tr><td></td><td></td><td>25</td><td>25,67</td></tr>
+<tr><td></td><td></td><td>5</td><td>5,08</td></tr>
+<tr><td>Comum</td><td>kg</td><td>50</td><td>48,98</td></tr>
+<tr><td></td><td></td><td>25</td><td>24,57</td></tr>
+<tr><td>Pré-mistura/mistura</td><td>kg</td><td>50</td><td>60,30</td></tr>
+<tr><td></td><td></td><td>25</td><td>29,97</td></tr>
+<tr><td>Doméstica Especial</td><td>kg</td><td>10</td><td>12,51</td></tr>
+<tr><td>Doméstica c/ Fermento</td><td>kg</td><td>10</td><td>12,77</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Farinha de trigo com origem em Estado Signatário do Protocolo ICMS nº 46/00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Peso/Embalagem</p></td>      <td rowspan="1" colspan="1"><p>Valor de Referência</p></td>      <td rowspan="1" colspan="1"><p>ICMS a ser repassado(70% do Valor de Referência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos</p></td>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4,83</p></td>      <td rowspan="1" colspan="1"><p>3,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>9,66</p></td>      <td rowspan="1" colspan="1"><p>6,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>22,13</p></td>      <td rowspan="1" colspan="1"><p>15,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>46,74</p></td>      <td rowspan="1" colspan="1"><p>32,72</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Farinha de trigo com origem em Estado Signatário do Protocolo ICMS nº 46/00</td></tr>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência</td><td>ICMS a ser repassado(70% do Valor de Referência)</td></tr>
+<tr><td>Todos</td><td>kg</td><td>5</td><td>4,83</td><td>3,38</td></tr>
+<tr><td></td><td></td><td>10</td><td>9,66</td><td>6,76</td></tr>
+<tr><td></td><td></td><td>25</td><td>22,13</td><td>15,49</td></tr>
+<tr><td></td><td></td><td>50</td><td>46,74</td><td>32,72</td></tr>
+</table>

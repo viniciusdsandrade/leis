@@ -27,24 +27,35 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ThR Solucoes Ltda ME</p> <p>Rua Borges de Medeiros, 110, Centro</p> <p>Laranjal Paulista/SP</p> <p>CEP: 18.500-000</p> </td> <td> <p>09.464.761/0001-79</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0122018</p> <p>Nome: ThR SODIE</p> <p>Versão: 2.4.0.0</p> <p>Código MD5: efc3a171cae6efdb1e1bcf11250393a7 PafEcf</p> <p>Data do término da análise: 22/11/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ThR Solucoes Ltda ME<br>Rua Borges de Medeiros, 110, Centro<br>Laranjal Paulista/SP<br>CEP: 18.500-000 | 09.464.761/0001-79 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0122018<br>Nome: ThR SODIE<br>Versão: 2.4.0.0<br>Código MD5: efc3a171cae6efdb1e1bcf11250393a7 PafEcf<br>Data do término da análise: 22/11/2018 |
 
 b) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Method Comércio e Serviço de Informatica  Ltda</p> <p>Rua Prefeito Helmuth Fallgater, 2031, Boa Vista</p> <p>Joinville/SC</p> <p>CEP: 89.206-101</p> </td> <td> <p>82.882.903/0001-08</p> <p></p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0472018</p> <p>Nome: SGM</p> <p>Versão: 2.6</p> <p>Código MD5: 5255bedc0906195e4266ec00d95d1e81 uSGM</p> <p>Data do término da análise: 07/11/2018</p> </td> </tr><tr><td> <p>EDM Softwares Ltda</p> <p>Rua Bernardino Vaz, 92, Estreito</p> <p>Florianópolis/SC</p> <p>CEP: 88.075-090</p> </td> <td> <p>82.930.678/0001-38</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0502018</p> <p>Nome: EDMPDV</p> <p>Versão: 5.0.19-00</p> <p>Código MD5: c99bb1644dff3ae7c05ae04cdfc3dbe3 EdmPDV</p> <p>Data do término da análise: 29/11/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Method Comércio e Serviço de Informatica Ltda<br>Rua Prefeito Helmuth Fallgater, 2031, Boa Vista<br>Joinville/SC<br>CEP: 89.206-101 | 82.882.903/0001-08 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0472018<br>Nome: SGM<br>Versão: 2.6<br>Código MD5: 5255bedc0906195e4266ec00d95d1e81 uSGM<br>Data do término da análise: 07/11/2018 |
+| EDM Softwares Ltda<br>Rua Bernardino Vaz, 92, Estreito<br>Florianópolis/SC<br>CEP: 88.075-090 | 82.930.678/0001-38 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0502018<br>Nome: EDMPDV<br>Versão: 5.0.19-00<br>Código MD5: c99bb1644dff3ae7c05ae04cdfc3dbe3 EdmPDV<br>Data do término da análise: 29/11/2018 |
 
 c) Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Londrisoft Informa tica Ltda<br> Rua Bélgica, 871, Jardim Villas Boas</p> <p>Londrina/PR</p> <p>CEP: 86.046-280</p> </td> <td> <p>80.928.989/0001-37</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0272018</p> <p>Nome: VENDA BALCAO</p> <p>Versão: 5.07.001</p> <p>Código MD5: f7f33fef025065aaae5838a77af92e16</p> <p>Data do término da análise: 20/11/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Londrisoft Informa tica Ltda<br>Rua Bélgica, 871, Jardim Villas Boas<br>Londrina/PR<br>CEP: 86.046-280 | 80.928.989/0001-37 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0272018<br>Nome: VENDA BALCAO<br>Versão: 5.07.001<br>Código MD5: f7f33fef025065aaae5838a77af92e16<br>Data do término da análise: 20/11/2018 |
 
 d) Pontíficia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Linx Sistemas e Consultoria Ltda</p> <p>Avenida das Nações Unidas, 7221, 4º, 5º, 6º, 7º e 14º And., Pinheiros</p> <p>São Paulo/SP</p> <p>CEP: 05.425-902</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0352018</p> <p>Nome: P2K RETAIL SUITE</p> <p>Versão: B22V001</p> <p>Código MD5: 208738765269702A908AA5F0652D0BE2</p> <p>Data do término da análise: 26/11/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda<br>Avenida das Nações Unidas, 7221, 4º, 5º, 6º, 7º e 14º And., Pinheiros<br>São Paulo/SP<br>CEP: 05.425-902 | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0352018<br>Nome: P2K RETAIL SUITE<br>Versão: B22V001<br>Código MD5: 208738765269702A908AA5F0652D0BE2<br>Data do término da análise: 26/11/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Universidade Católica Dom Bosco - UCDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Astemac Automação Comercial</p> <p>Ltda</p> <p>Av. Mato Grosso, 2621, Vila Célia Campo Grande/MS</p> <p>CEP: 79.020-200</p> </td> <td> <p>15.439.136/0001-70</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0022018</p> <p>Nome: MercatoPDV</p> <p>Versão: 4.0.0.0</p> <p>Código MD5: 0F2D17168894DBDBAFD47BEC9C039F76</p> <p>Data do término da análise: 24/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Astemac Automação Comercial<br>Ltda<br>Av. Mato Grosso, 2621, Vila Célia Campo Grande/MS<br>CEP: 79.020-200 | 15.439.136/0001-70 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0022018<br>Nome: MercatoPDV<br>Versão: 4.0.0.0<br>Código MD5: 0F2D17168894DBDBAFD47BEC9C039F76<br>Data do término da análise: 24/08/2018 |
 
 BRUNO PESSANHA NEGRIS

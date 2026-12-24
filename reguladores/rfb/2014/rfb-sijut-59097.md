@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59097/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59097/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59097"
-sha256_texto: "0558cb5c03f2360df1953b5a6f7077c648f4cf5a6bae8cc1d4e7098bf8ff6863"
+sha256_texto: "f7c55e509708272684c812bbe2ed953b9c63a1dd3987e3123192b0c119b1ea2d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 449, de 3 de dezembro de 2014
@@ -31,7 +31,13 @@ DATA INÍCIO VIGÊNCIA: 25/11/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIAMANTIS  			DIAMANTOPOULOS</p>  		</td>  		<td>  			<p>063.034.437-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NAOMI  			CHIEKO VALENZO AOKI</p>  		</td>  		<td>  			<p>063.014.077-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAUL  			MALCOLM DAVIS</p>  		</td>  		<td>  			<p>063.034.387-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSEPH  			ANDREW OAKESHOTT</p>  		</td>  		<td>  			<p>062.270.417-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>STELLA  			LEIVADI</p>  		</td>  		<td>  			<p>063.034.317-98</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| DIAMANTIS DIAMANTOPOULOS | 063.034.437-02 |
+| NAOMI CHIEKO VALENZO AOKI | 063.014.077-41 |
+| PAUL MALCOLM DAVIS | 063.034.387-09 |
+| JOSEPH ANDREW OAKESHOTT | 062.270.417-69 |
+| STELLA LEIVADI | 063.034.317-98 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

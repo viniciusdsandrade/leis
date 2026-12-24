@@ -27,7 +27,10 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>CIRION TECHNOLOGIES DO BRASIL LTDA</p> </td> <td> <p>72.843.212/0001-41</p> </td> <td> <p>São Paulo – SP</p> </td> <td> <p>AM, AP, CE, DF, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS e SP</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>SPIN TELECOMUNICAÇÕES E REPRESENTAÇÕES LTDA</p> </td> <td> <p>08.922.377/0001-00</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AM, AP, MS, MT, PB e RR</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 58 | CIRION TECHNOLOGIES DO BRASIL LTDA | 72.843.212/0001-41 | São Paulo – SP | AM, AP, CE, DF, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS e SP |
+| 80 | SPIN TELECOMUNICAÇÕES E REPRESENTAÇÕES LTDA | 08.922.377/0001-00 | São Paulo - SP | AM, AP, MS, MT, PB e RR |
 
 ”.
 

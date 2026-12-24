@@ -21,11 +21,16 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>UF</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Município</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desastre</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Decreto</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Data</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Processo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Darcinópolis</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>057</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30/06/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>59051.012361/2021-89</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Porto Nacional</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>669</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>29/06/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>59051.012290/2021-14</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| TO | Darcinópolis | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 057 | 30/06/2021 | 59051.012361/2021-89 |
+| TO | Porto Nacional | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 669 | 29/06/2021 | 59051.012290/2021-14 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>UF</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Município</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desastre</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Decreto</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Data</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Processo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Rio Sono</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>001</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>24/06/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>59051.012366/2021-10</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| TO | Rio Sono | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 001 | 24/06/2021 | 59051.012366/2021-10 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

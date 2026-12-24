@@ -33,8 +33,179 @@ Ministro de Estado da Economia
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>400.000</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>6.583.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>400.000</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>6.583.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0035- Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>6.983.218</p></td></tr><tr><td><p>3001- Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>400.000</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>6.583.218</p></td></tr><tr><td><p>752 - Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>400.000</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>6.583.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>6.983.218</p></td></tr><tr><td><p>3001 - Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32228 - FURNAS - Centrais Elétricas S.A.</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>400.000</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>6.583.218</p></td></tr><tr><td><p>752 - Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>400.000</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>6.583.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>6.983.218</p></td></tr><tr><td><p>3001 - Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0035</p></td><td><p>Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>6.983.218</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 122</p></td><td><p>0035 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>400.000</p></td></tr><tr><td><p>25 122</p></td><td><p>0035 4102 0001</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>400.000</p></td></tr><tr><td><p>25 126</p></td><td><p>0035 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.583.218</p></td></tr><tr><td><p>25 126</p></td><td><p>0035 4103 0001</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.583.218</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>6.583.218</p></td></tr><tr><td><p>3001</p></td><td><p>Energia Elétrica</p></td><td><p>20.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 752</p></td><td><p>3001 3414</p></td><td><p>Ampliação da Capacidade da Usina Termelétrica Santa Cruz - Fase 1 - com acréscimo de 350 MW , através de Ciclo Combinado (RJ)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>20.000.000</p></td></tr><tr><td><p>25 752</p></td><td><p>3001 3414 0033</p></td><td><p>Ampliação da Capacidade da Usina Termelétrica Santa Cruz - Fase 1 - com acréscimo de 350 MW , através de Ciclo Combinado (RJ) - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>20.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>20.000.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>26.983.218</p><p></p></td></tr></table>
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 400.000 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 6.583.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 400.000 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 6.583.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0035- Programa de Gestão e Manutenção das Empresas Estatais Federais | 6.983.218 |  |  |  |  |  |  |  |  |
+| 3001- Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 400.000 |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 6.583.218 |  |  |  |  |  |  |  |  |
+| 752 - Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 400.000 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 6.583.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais | 6.983.218 |  |  |  |  |  |  |  |  |
+| 3001 - Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32228 - FURNAS - Centrais Elétricas S.A. | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A. |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 400.000 |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 6.583.218 |  |  |  |  |  |  |  |  |
+| 752 - Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 400.000 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 6.583.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais | 6.983.218 |  |  |  |  |  |  |  |  |
+| 3001 - Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A. |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0035 | Programa de Gestão e Manutenção das Empresas Estatais Federais | 6.983.218 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 122 | 0035 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 400.000 |
+| 25 122 | 0035 4102 0001 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional |  |  |  |  |  |  | 400.000 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 400.000 |
+| 25 126 | 0035 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 6.583.218 |
+| 25 126 | 0035 4103 0001 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional |  |  |  |  |  |  | 6.583.218 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 6.583.218 |
+| 3001 | Energia Elétrica | 20.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 25 752 | 3001 3414 | Ampliação da Capacidade da Usina Termelétrica Santa Cruz - Fase 1 - com acréscimo de 350 MW , através de Ciclo Combinado (RJ) |  |  |  |  |  |  | 20.000.000 |
+| 25 752 | 3001 3414 0033 | Ampliação da Capacidade da Usina Termelétrica Santa Cruz - Fase 1 - com acréscimo de 350 MW , através de Ciclo Combinado (RJ) - No Estado do Rio de Janeiro |  |  |  |  |  |  | 20.000.000 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 20.000.000 |
+| TOTAL - INVESTIMENTOS | 26.983.218 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3001- Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>752 - Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3001 - Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32228 - FURNAS - Centrais Elétricas S.A.</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>752 - Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>26.983.218</p></td></tr><tr><td><p>752- Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3001 - Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>26.983.218</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3001</p></td><td><p>Energia Elétrica</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 752</p></td><td><p>3001 4478</p></td><td><p>Manutenção do Sistema de Transmissão de Energia Elétrica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>26.983.218</p></td></tr><tr><td><p>25 752</p></td><td><p>3001 4478 0001</p></td><td><p>Manutenção do Sistema de Transmissão de Energia Elétrica - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>26.983.218</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>26.983.218</p></td></tr><tr><td></td><td></td></tr></table>
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 3001- Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 752 - Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 3001 - Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32228 - FURNAS - Centrais Elétricas S.A. | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A. |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 752 - Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 26.983.218 |  |  |  |  |  |  |  |  |
+| 752- Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 3001 - Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 26.983.218 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 26.983.218 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A. |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3001 | Energia Elétrica | 26.983.218 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 752 | 3001 4478 | Manutenção do Sistema de Transmissão de Energia Elétrica |  |  |  |  |  |  | 26.983.218 |
+| 25 752 | 3001 4478 0001 | Manutenção do Sistema de Transmissão de Energia Elétrica - Nacional |  |  |  |  |  |  | 26.983.218 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 26.983.218 |
+| TOTAL - INVESTIMENTOS | 26.983.218 |  |  |  |  |  |  |  |  |

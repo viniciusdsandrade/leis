@@ -25,10 +25,26 @@ Retificar a Portaria Nº 61, de 07 de fevereiro de 2022, publicada no D.O.U. de 
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Atenção Primária a Saúde/ Práticas do Cuidado em Saúde Processo principal: 23007.000027849/2021-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime:</p><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Centro:</p><p>CCS</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>ANDRÉ LUÍS MELO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>23007.00027851/2021-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="4"><p>JOSÉ VENÂNCIO BONFIM ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>23007.00027852/2021-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="4"><p>FERNANDA ALMEIDA DO VALLE</p></td>      <td rowspan="1" colspan="1"><p>23007.00027853/2021-75</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">(...)</td></tr>
+<tr><td colspan="6">Atenção Primária a Saúde/ Práticas do Cuidado em Saúde Processo principal: 23007.000027849/2021-86</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Assistente A</td><td>Regime:<br>DE</td><td>Centro:<br>CCS</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">ANDRÉ LUÍS MELO DOS SANTOS</td><td>23007.00027851/2021-32</td></tr>
+<tr><td>2º Lugar</td><td colspan="4">JOSÉ VENÂNCIO BONFIM ANDRADE</td><td>23007.00027852/2021-05</td></tr>
+<tr><td>3º Lugar</td><td colspan="4">FERNANDA ALMEIDA DO VALLE</td><td>23007.00027853/2021-75</td></tr>
+</table>
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Atenção Primária a Saúde/ Práticas do Cuidado em Saúde Processo principal: 23007.000027849/2021-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Auxiliar A</p></td>      <td rowspan="1" colspan="1"><p>Regime:</p><p>20h</p></td>      <td rowspan="1" colspan="1"><p>Centro:</p><p>CCS</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>ANDRÉ LUÍS MELO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>23007.00027851/2021-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="4"><p>JOSÉ VENÂNCIO BOMFIM ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>23007.00027852/2021-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="4"><p>FERNANDA ALMEIDA DO VALLE</p></td>      <td rowspan="1" colspan="1"><p>23007.00027853/2021-75</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">(...)</td></tr>
+<tr><td colspan="6">Atenção Primária a Saúde/ Práticas do Cuidado em Saúde Processo principal: 23007.000027849/2021-86</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Auxiliar A</td><td>Regime:<br>20h</td><td>Centro:<br>CCS</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">ANDRÉ LUÍS MELO DOS SANTOS</td><td>23007.00027851/2021-32</td></tr>
+<tr><td>2º Lugar</td><td colspan="4">JOSÉ VENÂNCIO BOMFIM ANDRADE</td><td>23007.00027852/2021-05</td></tr>
+<tr><td>3º Lugar</td><td colspan="4">FERNANDA ALMEIDA DO VALLE</td><td>23007.00027853/2021-75</td></tr>
+</table>
 
 FÁBIO JOSUÉ SOUZA DOS SANTOS

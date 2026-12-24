@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70361/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70361/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70361"
-sha256_texto: "dd2543999fa2c7cf100d0d18ea26f10ab71170c226feb33df3b815e3a3c25458"
+sha256_texto: "6f6835ba514ef81acd7baa5b653e12fafcee390c0b48b816df173377e6361861"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 5, de 16 de novembro de 2015
@@ -39,4 +39,17 @@ Anexo Único
 
 Relação das pessoas jurídicas excluídas do Parcelamento Especial (Paes)
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td colspan="3">  				<p>Parcelamento  				Especial (Paes)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.885.148/0001-50</p>  			</td>  			<td>  				<p>LOCPECAS  				MAQ E EQUIPAMENTOS LTDA</p>  			</td>  			<td>  				<p>10380.725965/2015-20</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.342.284/0001-20</p>  			</td>  			<td>  				<p>VALOR  				ASSESSORIA FINANCEIRA SC LTDA</p>  			</td>  			<td>  				<p>10380.725954/2015-40</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.117.828/0001-12</p>  			</td>  			<td>  				<p>FORTALEZA  				ADMINISTRACAO DE BENS LTDA</p>  			</td>  			<td>  				<p>10380.725964/2015-85</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>05.372438/0001-14</p>  			</td>  			<td>  				<p>IND  				E COM DE CALCADOS DOLMINE LTDA EPP</p>  			</td>  			<td>  				<p>10380.725969/2015-16</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12.291.209/0001-30</p>  			</td>  			<td>  				<p>TRANSIMOVEL  				LTDA EPP</p>  			</td>  			<td>  				<p>10380.725952/2015-51</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>23.532.609/0001-07</p>  			</td>  			<td>  				<p>DEAL  				FOMENTO MERCANTIL LTDA ME</p>  			</td>  			<td>  				<p>10380.725956/2015-39</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>23.556.566/0001-08</p>  			</td>  			<td>  				<p>CASTELO  				BRANCO ENGENHARIA LTDA ME</p>  			</td>  			<td>  				<p>10380.725962/2015-96</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.000.686/0001-03</p>  			</td>  			<td>  				<p>CASA  				DO ORTICULTOR COM E REPRES LTDA EPP</p>  			</td>  			<td>  				<p>10380.725969/2015-16</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.217.769/0001-40</p>  			</td>  			<td>  				<p>COML  				VIEIRA DE MEDICAMENTOS LTDA ME</p>  			</td>  			<td>  				<p>10380.725961/2015-41</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>97.400.063/0001-77</p>  			</td>  			<td>  				<p>ETHICALL  				FARM DE MANIPULACAO LTDA EPP</p>  			</td>  			<td>  				<p>10380.725957/2015-83</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td colspan="3">Parcelamento Especial (Paes)</td></tr>
+<tr><td>CNPJ</td><td>NOME</td><td>PROCESSO</td></tr>
+<tr><td>00.885.148/0001-50</td><td>LOCPECAS MAQ E EQUIPAMENTOS LTDA</td><td>10380.725965/2015-20</td></tr>
+<tr><td>02.342.284/0001-20</td><td>VALOR ASSESSORIA FINANCEIRA SC LTDA</td><td>10380.725954/2015-40</td></tr>
+<tr><td>03.117.828/0001-12</td><td>FORTALEZA ADMINISTRACAO DE BENS LTDA</td><td>10380.725964/2015-85</td></tr>
+<tr><td>05.372438/0001-14</td><td>IND E COM DE CALCADOS DOLMINE LTDA EPP</td><td>10380.725969/2015-16</td></tr>
+<tr><td>12.291.209/0001-30</td><td>TRANSIMOVEL LTDA EPP</td><td>10380.725952/2015-51</td></tr>
+<tr><td>23.532.609/0001-07</td><td>DEAL FOMENTO MERCANTIL LTDA ME</td><td>10380.725956/2015-39</td></tr>
+<tr><td>23.556.566/0001-08</td><td>CASTELO BRANCO ENGENHARIA LTDA ME</td><td>10380.725962/2015-96</td></tr>
+<tr><td>35.000.686/0001-03</td><td>CASA DO ORTICULTOR COM E REPRES LTDA EPP</td><td>10380.725969/2015-16</td></tr>
+<tr><td>35.217.769/0001-40</td><td>COML VIEIRA DE MEDICAMENTOS LTDA ME</td><td>10380.725961/2015-41</td></tr>
+<tr><td>97.400.063/0001-77</td><td>ETHICALL FARM DE MANIPULACAO LTDA EPP</td><td>10380.725957/2015-83</td></tr>
+</table>

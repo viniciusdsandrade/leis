@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4126/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4126/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4126"
-sha256_texto: "287807297e4d2ecf8e5a68ed0afb52547f63caa4f11b8ebfba88ce6b94514f49"
+sha256_texto: "1cc4bc00a8abed56b3af8e342247c1b03742d4ed573e2379dc50b211f43b60b5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 24, de 31 de maio de 2004
@@ -35,4 +35,6 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-R WEST QUICKIES RED 11/03/2004
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>    <td>    <p>MARCA COMERCIAL</p>     </td>    <td>    <p>VERSÃO</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>    <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>WEST QUICKIES</p>    </td>    <td>     <p>RED</p>    </td>    <td>    <p>11/03/2004</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | WEST QUICKIES | RED | 11/03/2004 |

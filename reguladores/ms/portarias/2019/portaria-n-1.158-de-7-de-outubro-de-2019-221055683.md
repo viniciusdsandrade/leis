@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 19 DF 06</p></td></tr><tr><td><p>II - denominação: Viva Oftalmo Brasilia Eye Center/ Viva Oftalmo Medicina Especializada S S LTDA</p></td></tr><tr><td><p>III - CNPJ: 22.041.509/0001-15</p></td></tr><tr><td><p>IV - CNES: 9064613</p></td></tr><tr><td><p>V - endereço: SGAS 616 Quadra 616 Av. L 2 Sul, Bairro: Asa Sul, Brasilia/DF, CEP: 70.200-760.</p></td></tr></table>
+I - Nº do SNT: 2 11 19 DF 06
+
+II - denominação: Viva Oftalmo Brasilia Eye Center/ Viva Oftalmo Medicina Especializada S S LTDA
+
+III - CNPJ: 22.041.509/0001-15
+
+IV - CNES: 9064613
+
+V - endereço: SGAS 616 Quadra 616 Av. L 2 Sul, Bairro: Asa Sul, Brasilia/DF, CEP: 70.200-760.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +57,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 19 SC 06</p></td></tr><tr><td><p>II - denominação: Hospital Unimed/Unimed Grande Florianópolis Cooperativa de Trabalho Médico</p></td></tr><tr><td><p>III - CNPJ: 77.858.611/0014-14</p></td></tr><tr><td><p>IV - CNES: 9671145</p></td></tr><tr><td><p>V - endereço: Rua Manoel Loureiro, nº 1.909, Bairro: Barreiros, São José/SC, CEP: 88.117-330.</p></td></tr></table>
+I - Nº do SNT: 2 12 19 SC 06
+
+II - denominação: Hospital Unimed/Unimed Grande Florianópolis Cooperativa de Trabalho Médico
+
+III - CNPJ: 77.858.611/0014-14
+
+IV - CNES: 9671145
+
+V - endereço: Rua Manoel Loureiro, nº 1.909, Bairro: Barreiros, São José/SC, CEP: 88.117-330.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -57,17 +73,25 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 DF 10</p></td></tr><tr><td><p>II - responsável técnico: Angel Augusto Barreto Cadena, oftalmologista, CRM 11629.</p></td></tr></table>
+I - Nº do SNT: 1 11 19 DF 10
+
+II - responsável técnico: Angel Augusto Barreto Cadena, oftalmologista, CRM 11629.
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 ES 03</p></td></tr><tr><td><p>II - responsável técnico: Wagner Jordão Rodrigues dos Santos, oftalmologista, CRM 11461.</p></td></tr></table>
+I - Nº do SNT: 1 11 19 ES 03
+
+II - responsável técnico: Wagner Jordão Rodrigues dos Santos, oftalmologista, CRM 11461.
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 MG 22</p></td></tr><tr><td><p>II - responsável técnico: Bernardo Franco de Carvalho Tom Back, oftalmologista, CRM 61733.</p></td></tr></table>
+I - Nº do SNT: 1 11 19 MG 22
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 MG 23</p></td></tr><tr><td><p>II - responsável técnico: Cristiane Samara Botteon, oftalmologista, CRM 52578.</p></td></tr></table>
+II - responsável técnico: Bernardo Franco de Carvalho Tom Back, oftalmologista, CRM 61733.
+
+I - Nº do SNT: 1 11 19 MG 23
+
+II - responsável técnico: Cristiane Samara Botteon, oftalmologista, CRM 52578.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -75,7 +99,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 SC 06</p></td></tr><tr><td><p>II - responsável técnico: André Luis Fernandes Andújar, ortopedista e traumatologista, CRM 6736;</p></td></tr><tr><td><p>III - membro: Daniel Araujo Fernandes, ortopedista e traumatologista, CRM 18567;</p></td></tr><tr><td><p>IV - membro: Daniel Teixeira de Oliveira, ortopedista e traumatologista, CRM 15856;</p></td></tr><tr><td><p>V - membro: Thiago Martins Teixeira, ortopedista e traumatologista, CRM 19034.</p></td></tr></table>
+I - Nº do SNT: 1 12 19 SC 06
+
+II - responsável técnico: André Luis Fernandes Andújar, ortopedista e traumatologista, CRM 6736;
+
+III - membro: Daniel Araujo Fernandes, ortopedista e traumatologista, CRM 18567;
+
+IV - membro: Daniel Teixeira de Oliveira, ortopedista e traumatologista, CRM 15856;
+
+V - membro: Thiago Martins Teixeira, ortopedista e traumatologista, CRM 19034.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -87,7 +119,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 03 RN 02</p></td></tr><tr><td><p>II - denominação: Hospital Rio Grande/ Natal Hospital Center S A</p></td></tr><tr><td><p>III - CNPJ: 02.109.397/0001-80</p></td></tr><tr><td><p>IV - CNES: 2656930</p></td></tr><tr><td><p>V - endereço: Avenida Afonso Pena, nº 754, Bairro: Tirol, Natal/RN, CEP: 59.020-100.</p></td></tr></table>
+I - Nº do SNT: 2 21 03 RN 02
+
+II - denominação: Hospital Rio Grande/ Natal Hospital Center S A
+
+III - CNPJ: 02.109.397/0001-80
+
+IV - CNES: 2656930
+
+V - endereço: Avenida Afonso Pena, nº 754, Bairro: Tirol, Natal/RN, CEP: 59.020-100.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -95,7 +135,13 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 SP 10</p></td></tr><tr><td><p>II - responsável técnico: Wallace Chamon Alves de Siqueira, oftalmologista, CRM 57398;</p></td></tr><tr><td><p>III - membro: Lauro Augusto Oliveira, oftalmologista, CRM 98796;</p></td></tr><tr><td><p>IV - membro: Norma Allemann, oftalmologista, CRM 57661.</p></td></tr></table>
+I - Nº do SNT: 1 11 19 SP 10
+
+II - responsável técnico: Wallace Chamon Alves de Siqueira, oftalmologista, CRM 57398;
+
+III - membro: Lauro Augusto Oliveira, oftalmologista, CRM 98796;
+
+IV - membro: Norma Allemann, oftalmologista, CRM 57661.
 
 **Art. 7°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -107,7 +153,13 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 17 RN 02</p></td></tr><tr><td><p>II - responsável técnico: Rodolfo Daniel de Almeida Soares, hematologista e hemoterapeuta, CRM 4973;</p></td></tr><tr><td><p>III - membro: James Farley Rafael Maciel, hemoterapeuta, CRM 4453;</p></td></tr><tr><td><p>IV - membro: Luciana de Aguiar Corrêa, onco hematologista pediátrica, CRM 4625.</p></td></tr></table>
+I - Nº do SNT: 1 21 17 RN 02
+
+II - responsável técnico: Rodolfo Daniel de Almeida Soares, hematologista e hemoterapeuta, CRM 4973;
+
+III - membro: James Farley Rafael Maciel, hemoterapeuta, CRM 4453;
+
+IV - membro: Luciana de Aguiar Corrêa, onco hematologista pediátrica, CRM 4625.
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada de órgãos e tecidos à equipe de saúde a seguir identificada:
 
@@ -115,7 +167,23 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 71 16 RJ 52</p></td></tr><tr><td><p>II - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral, CRM 52871850;</p></td></tr><tr><td><p>III - membro: Rafael Perez dos Santos, cirurgião geral, CRM 52927341;</p></td></tr><tr><td><p>IV - membro: Daniel Barbosa Nogueira, cirurgião geral, CRM 52739758;</p></td></tr><tr><td><p>V - membro: Moacyr Simas Moreira, cirurgião geral, CRM 52848182;</p></td></tr><tr><td><p>VI - membro: Alan Marcel Ribeiro de Abreu Barbosa, cirurgião geral, CRM 52341439;</p></td></tr><tr><td><p>VII - membro: Thiago de Almeida Pinhel, cirurgião geral, CRM 528500098;</p></td></tr><tr><td><p>VIII - membro: Pedro Boechat de Souza, cirurgião geral, CRM 52906174;</p></td></tr><tr><td><p>IX - membro: Victor Antonucci Fonseca, cirurgião geral, CRM 52909025.</p></td></tr></table>
+I - Nº do SNT: 1 71 16 RJ 52
+
+II - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral, CRM 52871850;
+
+III - membro: Rafael Perez dos Santos, cirurgião geral, CRM 52927341;
+
+IV - membro: Daniel Barbosa Nogueira, cirurgião geral, CRM 52739758;
+
+V - membro: Moacyr Simas Moreira, cirurgião geral, CRM 52848182;
+
+VI - membro: Alan Marcel Ribeiro de Abreu Barbosa, cirurgião geral, CRM 52341439;
+
+VII - membro: Thiago de Almeida Pinhel, cirurgião geral, CRM 528500098;
+
+VIII - membro: Pedro Boechat de Souza, cirurgião geral, CRM 52906174;
+
+IX - membro: Victor Antonucci Fonseca, cirurgião geral, CRM 52909025.
 
 Art 9° As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

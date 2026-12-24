@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47503/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47503/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47503"
-sha256_texto: "f85f91f727e8cd521468f95c522c4fd8b3192c4bf28916352b30c6be817b3d5c"
+sha256_texto: "22d9cd6e73711c487ada66c340998c8b4c00317557b068cf0c105af46f143c63"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 187, de 4 de novembro de 2013
@@ -39,4 +39,12 @@ ANEXO ÚNICO
 
 Relação dos Contribuintes Excluídos do Parcelamento Especial (Paes)
 
-<table>   <tr>    <td>    <p>NI </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>00.285.244/0001-68 </p>    </td>    <td>    <p>J2B ENGENHARIA E CONSULTORIA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.880.707/0001-30 </p>    </td>    <td>    <p>ANTILHAS MODAS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>01.503.567/0001-43 </p>    </td>    <td>    <p>ENCONTRO DOS SABORES    FASTFOOD LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.100.255/0001-51 </p>    </td>    <td>    <p>DISK BASES LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>36.192.789/0001-77 </p>    </td>    <td>    <p>GALAO TINTAS LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>42.307.041/0001-75 </p>    </td>    <td>    <p>MARPEL PAPEIS E ARTIGOS DE    ESCRITORIO LTDA </p>    </td>   </tr>   <tr>    <td>    <p>73.905.887/0001-30 </p>    </td>    <td>    <p>HEITALIA IND. E COMERCIO DE    MARMORES E GRANITOS LTDA</p>    </td>   </tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 00.285.244/0001-68 | J2B ENGENHARIA E CONSULTORIA LTDA - ME |
+| 00.880.707/0001-30 | ANTILHAS MODAS LTDA |
+| 01.503.567/0001-43 | ENCONTRO DOS SABORES FASTFOOD LTDA - ME |
+| 02.100.255/0001-51 | DISK BASES LTDA - EPP |
+| 36.192.789/0001-77 | GALAO TINTAS LTDA - EPP |
+| 42.307.041/0001-75 | MARPEL PAPEIS E ARTIGOS DE ESCRITORIO LTDA |
+| 73.905.887/0001-30 | HEITALIA IND. E COMERCIO DE MARMORES E GRANITOS LTDA |

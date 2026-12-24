@@ -33,4 +33,8 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açailândia - Porto Nacional</p></td>      <td rowspan="1" colspan="1"><p>5.219.983.474</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal Suzano</p></td>      <td rowspan="1" colspan="1"><p>30.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>5.250.783.474</p></td>     </tr>    </tbody>   </table>
+| Trecho | Meta (TKU) |
+| --- | --- |
+| Açailândia - Porto Nacional | 5.219.983.474 |
+| Ramal Suzano | 30.800.000 |
+| Total | 5.250.783.474 |

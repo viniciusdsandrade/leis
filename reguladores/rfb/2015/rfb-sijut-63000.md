@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63000/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63000/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63000"
-sha256_texto: "2569d06f15fda1cfd521219d05f8a38f9b006b72493775145d1f5c2013e86693"
+sha256_texto: "07516374426b2fbc4f340deb54ee533662c77b141ba2c278f1ca51a667f7bc68"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SHA nº 1, de 19 de fevereiro de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM SANTA HELENA/PR, no 
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro, a seguinte inscrição :
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEOMIR  			FORLIN HARTMANN</p>  		</td>  		<td>  			<p>10955.720005/2015-11</p>  		</td>  		<td>  			<p>064.264.279-69</p>  		</td>  	</tr>  </table>
+| NOME | PROCESSO | CPF |
+| --- | --- | --- |
+| LEOMIR FORLIN HARTMANN | 10955.720005/2015-11 | 064.264.279-69 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

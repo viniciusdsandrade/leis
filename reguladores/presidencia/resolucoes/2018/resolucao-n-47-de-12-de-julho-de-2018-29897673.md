@@ -99,7 +99,12 @@ Destaca-se, ainda, que o volume das importações brasileiras de sal grosso prod
 
 Quadro 4 - Volume das importações brasileiras de sal grosso em toneladas (antes da aplicação da medida)
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>2005</p></td><td><p>2006</p></td><td><p>2007</p></td><td><p>2008</p></td><td><p>2009</p></td></tr><tr><td><p>Argentina</p></td><td><p>-</p></td><td><p>15.704</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Chile</p></td><td><p>272.110</p></td><td><p>293.180</p></td><td><p>262.267</p></td><td><p>451.579</p></td><td><p>447.729</p></td></tr><tr><td><p>Dinamarca</p></td><td><p>0,05</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>272.110</p></td><td><p>308.884</p></td><td><p>262.267</p></td><td><p>451.579</p></td><td><p>447.729</p></td></tr></table>
+| Origem | 2005 | 2006 | 2007 | 2008 | 2009 |
+| --- | --- | --- | --- | --- | --- |
+| Argentina | - | 15.704 | - | - | - |
+| Chile | 272.110 | 293.180 | 262.267 | 451.579 | 447.729 |
+| Dinamarca | 0,05 | - | - | - | - |
+| Total | 272.110 | 308.884 | 262.267 | 451.579 | 447.729 |
 
 Fonte: Receita Federal do Brasil
 
@@ -107,7 +112,10 @@ Elaboração: Decom
 
 Quadro 5 - Volume das importações brasileiras de sal grosso em toneladas (durante a aplicação da medida)
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>2011</p></td><td><p>2012</p></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td></tr><tr><td><p>Chile</p></td><td><p>496.124,20</p></td><td><p>607.472,00</p></td><td><p>496.169,00</p></td><td><p>507.135,00</p></td><td><p>519.790,00</p></td></tr><tr><td><p>Total</p></td><td><p>496.124,20</p></td><td><p>607.472,00</p></td><td><p>496.169,00</p></td><td><p>507.135,00</p></td><td><p>519.790,00</p></td></tr></table>
+| Origem | 2011 | 2012 | 2013 | 2014 | 2015 |
+| --- | --- | --- | --- | --- | --- |
+| Chile | 496.124,20 | 607.472,00 | 496.169,00 | 507.135,00 | 519.790,00 |
+| Total | 496.124,20 | 607.472,00 | 496.169,00 | 507.135,00 | 519.790,00 |
 
 Fonte: Receita Federal do Brasil
 
@@ -117,7 +125,13 @@ Ademais, os quadros 6 e 7 mostram que, mesmo com o aumento no volume de importa�
 
 Quadro 6 - Participação das vendas da indústria doméstica no mercado brasileiro (antes da aplicação da medida)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas Indústria Doméstica (t)</p></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Participação</p></td></tr><tr><td><p>2005</p></td><td><p>879.923,16</p></td><td><p>1.252.301</p></td><td><p>70,30%</p></td></tr><tr><td><p>2006</p></td><td><p>573.833,77</p></td><td><p>953.844</p></td><td><p>60,20%</p></td></tr><tr><td><p>2007</p></td><td><p>535.579,75</p></td><td><p>837.205</p></td><td><p>64,00%</p></td></tr><tr><td><p>2008</p></td><td><p>387.278,69</p></td><td><p>893.634</p></td><td><p>43,30%</p></td></tr><tr><td><p>2009</p></td><td><p>425.715,17</p></td><td><p>917.129</p></td><td><p>46,40%</p></td></tr></table>
+| Período | Vendas Indústria Doméstica (t) | Mercado Brasileiro (t) | Participação |
+| --- | --- | --- | --- |
+| 2005 | 879.923,16 | 1.252.301 | 70,30% |
+| 2006 | 573.833,77 | 953.844 | 60,20% |
+| 2007 | 535.579,75 | 837.205 | 64,00% |
+| 2008 | 387.278,69 | 893.634 | 43,30% |
+| 2009 | 425.715,17 | 917.129 | 46,40% |
 
 Fonte: Indústria Doméstica e Receita Federal do Brasil
 
@@ -125,7 +139,13 @@ Elaboração: Decom
 
 Quadro 7 - Participação das vendas da indústria doméstica no mercado brasileiro (durante a aplicação da medida)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>2011</p></td><td><p>529.595,00</p></td><td><p>1.027.505,20</p></td><td><p>51,50</p></td></tr><tr><td><p>2012</p></td><td><p>564.303,10</p></td><td><p>1.172.213,10</p></td><td><p>48,10</p></td></tr><tr><td><p>2013</p></td><td><p>528.017,00</p></td><td><p>1.025.100,00</p></td><td><p>51,50</p></td></tr><tr><td><p>2014</p></td><td><p>525.490,30</p></td><td><p>1.032.625,30</p></td><td><p>50,90</p></td></tr><tr><td><p>2015</p></td><td><p>578.555,00</p></td><td><p>1.098.345,00</p></td><td><p>52,70</p></td></tr></table>
+| Período | Vendas no Mercado Interno (t) | Mercado Brasileiro (t) | Participação (%) |
+| --- | --- | --- | --- |
+| 2011 | 529.595,00 | 1.027.505,20 | 51,50 |
+| 2012 | 564.303,10 | 1.172.213,10 | 48,10 |
+| 2013 | 528.017,00 | 1.025.100,00 | 51,50 |
+| 2014 | 525.490,30 | 1.032.625,30 | 50,90 |
+| 2015 | 578.555,00 | 1.098.345,00 | 52,70 |
 
 Ou seja: mesmo com aplicação da medida, houve aumento das importações, e esse aumento, por sua vez, não impediu o crescimento da participação da indústria doméstica.
 
@@ -171,7 +191,13 @@ Segundo informações da própria Sabesp, tem-se o seguinte a respeito dos custo
 
 Quadro 8 - Custos da Sabesp com material de tratamento em R$
 
-<table><tr></tr><tr><td><p></p></td><td><p>2011</p></td><td><p>2012</p></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td></tr><tr><td><p>Material de tratamento</p></td><td><p>154.748.294,31</p></td><td><p>177.453.188,50</p></td><td><p>240.729.542,87</p></td><td><p>261.205.612,56</p></td><td><p>269.294.374,02</p></td></tr><tr><td><p>Hipoclorito de Sódio</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td></tr><tr><td><p>Cloro</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td></tr><tr><td><p>Soma dos valores de hipoclorito de sódio e cloro</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td></tr><tr><td><p>Participação do hipoclorito de sódio e do cloro nos custos com material de tratamento</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td><td><p>&lt;CONFIDENCIAL&gt;</p></td></tr></table>
+|  | 2011 | 2012 | 2013 | 2014 | 2015 |
+| --- | --- | --- | --- | --- | --- |
+| Material de tratamento | 154.748.294,31 | 177.453.188,50 | 240.729.542,87 | 261.205.612,56 | 269.294.374,02 |
+| Hipoclorito de Sódio | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; |
+| Cloro | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; |
+| Soma dos valores de hipoclorito de sódio e cloro | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; |
+| Participação do hipoclorito de sódio e do cloro nos custos com material de tratamento | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; | &lt;CONFIDENCIAL&gt; |
 
 Assim, considerando os percentuais citados, a imposição da medida antidumping gerou um incremento médio de 1,92% no preço do cloro e da soda, e de 1,87% no preço do hipoclorito de sódio. Com isso, usando dados fornecidos pela Sabesp, verifica-se que houve um incremento médio de 0,42% nos custos dessa empresa com material de tratamento, o que resultou, de 2011 a 2015, período em que a medida esteve aplicada, em uma quantia acumulada de R$ 4.607.765,33 gasta a mais, em função do estabelecimento do compromisso de preços.
 
@@ -245,7 +271,33 @@ No tocante à questão de acessibilidade do produto, observa-se que, em termos d
 
 Quadro 9 - Produtores mundiais de sal (em mil toneladas)
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Volume de Produção de Sal*</p></td><td><p>% NA PRODUÇÃO MUNDIAL 2014</p></td></tr><tr><td></td><td><p>2011</p></td><td><p>2012</p></td><td><p>2013</p></td><td><p>2014</p></td><td></td></tr><tr><td><p>China</p></td><td><p>67.420</p></td><td><p>69.120</p></td><td><p>73.676</p></td><td><p>70.497</p></td><td><p>25,9%</p></td></tr><tr><td><p>EUA</p></td><td><p>44.955</p></td><td><p>37.155</p></td><td><p>39.855</p></td><td><p>45.255</p></td><td><p>16,6%</p></td></tr><tr><td><p>Índia</p></td><td><p>16.000</p></td><td><p>17.000</p></td><td><p>18.000</p></td><td><p>17.000</p></td><td><p>6,3%</p></td></tr><tr><td><p>Canadá</p></td><td><p>12.625</p></td><td><p>10.845</p></td><td><p>12.210</p></td><td><p>13.876</p></td><td><p>5,1%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>17.443</p></td><td><p>14.656</p></td><td><p>17.396</p></td><td><p>13.338</p></td><td><p>4,9%</p></td></tr><tr><td><p>Austrália</p></td><td><p>12.250</p></td><td><p>12.500</p></td><td><p>12.900</p></td><td><p>13.000</p></td><td><p>4,8%</p></td></tr><tr><td><p>Chile</p></td><td><p>9.966</p></td><td><p>8.057</p></td><td><p>6.577</p></td><td><p>10.533</p></td><td><p>3,9%</p></td></tr><tr><td><p>México</p></td><td><p>8.812</p></td><td><p>8.730</p></td><td><p>9.461</p></td><td><p>10.251</p></td><td><p>3,8%</p></td></tr><tr><td><p>Brasil</p></td><td><p>6.164</p></td><td><p>7.482</p></td><td><p>7.275</p></td><td><p>7.300</p></td><td><p>2,7%</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>6.060</p></td><td><p>6.152</p></td><td><p>6.601</p></td><td><p>6.600</p></td><td><p>2,4%</p></td></tr><tr><td><p>Turquia</p></td><td><p>6.546</p></td><td><p>5.255</p></td><td><p>5.565</p></td><td><p>5.932</p></td><td><p>2,2%</p></td></tr><tr><td><p>França</p></td><td><p>5.430</p></td><td><p>5.457</p></td><td><p>5.893</p></td><td><p>5.809</p></td><td><p>2,1%</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>5.938</p></td><td><p>6.189</p></td><td><p>5.796</p></td><td><p>4.800</p></td><td><p>1,8%</p></td></tr><tr><td><p>Espanha</p></td><td><p>4.503</p></td><td><p>4.109</p></td><td><p>4.278</p></td><td><p>4.300</p></td><td><p>1,6%</p></td></tr><tr><td><p>Polônia</p></td><td><p>4.282</p></td><td><p>4.342</p></td><td><p>4.741</p></td><td><p>4.217</p></td><td><p>1,6%</p></td></tr><tr><td><p>Paquistão</p></td><td><p>2.488</p></td><td><p>2.383</p></td><td><p>2.560</p></td><td><p>2.541</p></td><td><p>0,9%</p></td></tr><tr><td><p>Bielo-Rússia</p></td><td><p>2.576</p></td><td><p>2.177</p></td><td><p>2.625</p></td><td><p>2.510</p></td><td><p>0,9%</p></td></tr><tr><td><p>Peru</p></td><td><p>1.565</p></td><td><p>1.200</p></td><td><p>2.263</p></td><td><p>2.241</p></td><td><p>0,8%</p></td></tr><tr><td><p>Romênia</p></td><td><p>2.540</p></td><td><p>2.240</p></td><td><p>2.240</p></td><td><p>2.240</p></td><td><p>0,8%</p></td></tr><tr><td><p>Bulgária</p></td><td><p>2.200</p></td><td><p>2.100</p></td><td><p>2.100</p></td><td><p>2.200</p></td><td><p>0,8%</p></td></tr><tr><td><p>Egito</p></td><td><p>2.809</p></td><td><p>2.802</p></td><td><p>2.194</p></td><td><p>2.200</p></td><td><p>0,8%</p></td></tr><tr><td><p>Irã</p></td><td><p>2.776</p></td><td><p>2.962</p></td><td><p>2.079</p></td><td><p>2.100</p></td><td><p>0,8%</p></td></tr><tr><td><p>Outros (*)</p></td><td><p>26.652</p></td><td><p>26.087</p></td><td><p>26.715</p></td><td><p>23.260</p></td><td><p>8,6%</p></td></tr><tr><td><p>TOTAL</p></td><td><p>272.000</p></td><td><p>259.000</p></td><td><p>273.000</p></td><td><p>272.000</p></td><td><p>100,0%</p></td></tr></table>
+| País | Volume de Produção de Sal\* | % NA PRODUÇÃO MUNDIAL 2014 |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 2011 | 2012 | 2013 | 2014 |  |
+| China | 67.420 | 69.120 | 73.676 | 70.497 | 25,9% |
+| EUA | 44.955 | 37.155 | 39.855 | 45.255 | 16,6% |
+| Índia | 16.000 | 17.000 | 18.000 | 17.000 | 6,3% |
+| Canadá | 12.625 | 10.845 | 12.210 | 13.876 | 5,1% |
+| Alemanha | 17.443 | 14.656 | 17.396 | 13.338 | 4,9% |
+| Austrália | 12.250 | 12.500 | 12.900 | 13.000 | 4,8% |
+| Chile | 9.966 | 8.057 | 6.577 | 10.533 | 3,9% |
+| México | 8.812 | 8.730 | 9.461 | 10.251 | 3,8% |
+| Brasil | 6.164 | 7.482 | 7.275 | 7.300 | 2,7% |
+| Reino Unido | 6.060 | 6.152 | 6.601 | 6.600 | 2,4% |
+| Turquia | 6.546 | 5.255 | 5.565 | 5.932 | 2,2% |
+| França | 5.430 | 5.457 | 5.893 | 5.809 | 2,1% |
+| Ucrânia | 5.938 | 6.189 | 5.796 | 4.800 | 1,8% |
+| Espanha | 4.503 | 4.109 | 4.278 | 4.300 | 1,6% |
+| Polônia | 4.282 | 4.342 | 4.741 | 4.217 | 1,6% |
+| Paquistão | 2.488 | 2.383 | 2.560 | 2.541 | 0,9% |
+| Bielo-Rússia | 2.576 | 2.177 | 2.625 | 2.510 | 0,9% |
+| Peru | 1.565 | 1.200 | 2.263 | 2.241 | 0,8% |
+| Romênia | 2.540 | 2.240 | 2.240 | 2.240 | 0,8% |
+| Bulgária | 2.200 | 2.100 | 2.100 | 2.200 | 0,8% |
+| Egito | 2.809 | 2.802 | 2.194 | 2.200 | 0,8% |
+| Irã | 2.776 | 2.962 | 2.079 | 2.100 | 0,8% |
+| Outros (\*) | 26.652 | 26.087 | 26.715 | 23.260 | 8,6% |
+| TOTAL | 272.000 | 259.000 | 273.000 | 272.000 | 100,0% |
 
 Fonte: U.S. Geological Survey Mineral Yearbook 2014
 
@@ -261,7 +313,19 @@ O Quadro 10 apresenta o valor das importações de sal em USD nos últimos dez a
 
 Quadro 10 - Valor das Importações de Sal (em USD)
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>Importação Total</p></td><td><p>Importação do Chile</p></td><td><p>Participação do Chile%</p></td></tr><tr><td><p>2007</p></td><td><p>4.182.636</p></td><td><p>4.095.567</p></td><td><p>97,9</p></td></tr><tr><td><p>2008</p></td><td><p>7.051.559</p></td><td><p>6.176.779</p></td><td><p>87,6</p></td></tr><tr><td><p>2009</p></td><td><p>8.286.967</p></td><td><p>7.369.926</p></td><td><p>88,9</p></td></tr><tr><td><p>2010</p></td><td><p>16.556.006</p></td><td><p>15.926.949</p></td><td><p>96,2</p></td></tr><tr><td><p>2011</p></td><td><p>17.085.163</p></td><td><p>16.708.305</p></td><td><p>97,8</p></td></tr><tr><td><p>2012</p></td><td><p>22.663.835</p></td><td><p>22.518.667</p></td><td><p>99,4</p></td></tr><tr><td><p>2013</p></td><td><p>18.667.530</p></td><td><p>18.641.440</p></td><td><p>99,9</p></td></tr><tr><td><p>2014</p></td><td><p>18.945.878</p></td><td><p>18.844.186</p></td><td><p>99,5</p></td></tr><tr><td><p>2015</p></td><td><p>17.950.650</p></td><td><p>17.837.984</p></td><td><p>99,4</p></td></tr><tr><td><p>2016</p></td><td><p>14.126.860</p></td><td><p>14.083.863</p></td><td><p>99,7</p></td></tr><tr><td><p>2017</p></td><td><p>14.110.168</p></td><td><p>13.778.745</p></td><td><p>97,7</p></td></tr></table>
+| Ano | Importação Total | Importação do Chile | Participação do Chile% |
+| --- | --- | --- | --- |
+| 2007 | 4.182.636 | 4.095.567 | 97,9 |
+| 2008 | 7.051.559 | 6.176.779 | 87,6 |
+| 2009 | 8.286.967 | 7.369.926 | 88,9 |
+| 2010 | 16.556.006 | 15.926.949 | 96,2 |
+| 2011 | 17.085.163 | 16.708.305 | 97,8 |
+| 2012 | 22.663.835 | 22.518.667 | 99,4 |
+| 2013 | 18.667.530 | 18.641.440 | 99,9 |
+| 2014 | 18.945.878 | 18.844.186 | 99,5 |
+| 2015 | 17.950.650 | 17.837.984 | 99,4 |
+| 2016 | 14.126.860 | 14.083.863 | 99,7 |
+| 2017 | 14.110.168 | 13.778.745 | 97,7 |
 
 Fonte: Aliceweb.
 

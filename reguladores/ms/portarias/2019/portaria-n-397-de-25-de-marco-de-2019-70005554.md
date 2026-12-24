@@ -23,17 +23,97 @@ O Secretário de Atenção à Saúde no uso de suas atribuições, e considerand
 
 **Art.1º** Ficam incluídos na Tabela de Procedimentos do SUS, no Grupo 06-Medicamentos, Subgrupo 04- Componente Especializado da Assistência Farmacêutica, na Forma de Organização 76 - Outros Antivirais os medicamentos a seguir relacionados:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.76.005-1 - LEDIPASVIR 90 MG / SOFOSBUVIR 400 MG (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem:</p></td><td></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>31</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>12 Ano(s)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Ano(s)</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>B17.1, B18.2</p></td></tr><tr><td><p>CBO:</p></td><td></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.76.005-1 - LEDIPASVIR 90 MG / SOFOSBUVIR 400 MG (POR COMPRIMIDO) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 31 |
+| Sexo: | Ambos |
+| Idade Mínima | 12 Ano(s) |
+| Idade Máxima | 130 Ano(s) |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | B17.1, B18.2 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.76.006-0 - ELBASVIR 50 MG / GRAZOPREVIR 100 MG (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem:</p></td><td></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02 - Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>31</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>18 Ano(s)</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130 Ano(s)</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>B17.1, B18.2</p></td></tr><tr><td><p>CBO:</p></td><td></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.76.006-0 - ELBASVIR 50 MG / GRAZOPREVIR 100 MG (POR COMPRIMIDO) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02 - Assistência Farmacêutica |
+| Quantidade Máxima: | 31 |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 Ano(s) |
+| Idade Máxima: | 130 Ano(s) |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | B17.1, B18.2 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.76.007-8 - GLECAPREVIR 100 MG + PIBRENTASVIR 40 MG (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem:</p></td><td></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02 - Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>93</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>18 Ano(s)</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130 Ano(s)</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>B17.1, B18.2</p></td></tr><tr><td><p>CBO:</p></td><td></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.76.007-8 - GLECAPREVIR 100 MG + PIBRENTASVIR 40 MG (POR COMPRIMIDO) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02 - Assistência Farmacêutica |
+| Quantidade Máxima: | 93 |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 Ano(s) |
+| Idade Máxima: | 130 Ano(s) |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | B17.1, B18.2 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.76.008-6 - SOFOSBUVIR 400 MG + VELPATASVIR 100 MG (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem:</p></td><td></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02 - Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>31</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>18 Ano(s)</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130 Ano(s)</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>B17.1, B18.2</p></td></tr><tr><td><p>CBO:</p></td><td></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.76.008-6 - SOFOSBUVIR 400 MG + VELPATASVIR 100 MG (POR COMPRIMIDO) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02 - Assistência Farmacêutica |
+| Quantidade Máxima: | 31 |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 Ano(s) |
+| Idade Máxima: | 130 Ano(s) |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | B17.1, B18.2 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 **Art. 2º** Fica alterado o atributo referente a "CID" conforme se segue:
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.76.001-9 - SOFOSBUVIR 400 MG (POR COMPRIMIDO REVESTIDO)</p></td><td><p>Incluir: B17.1 - Hepatite viral aguda C</p></td></tr><tr><td><p>06.04.76.002-7 - DACLATASVIR 60 MG (POR COMPRIMIDO REVESTIDO)</p></td><td><p>Incluir: B17.1 - Hepatite viral aguda C</p></td></tr><tr><td><p>06.04.76.003-5 - DACLATASVIR 30 MG (POR COMPRIMIDO REVESTIDO)</p></td><td><p>Incluir: B17.1 - Hepatite viral aguda C</p></td></tr></table>
+| Procedimento | Alterações |
+| --- | --- |
+| 06.04.76.001-9 - SOFOSBUVIR 400 MG (POR COMPRIMIDO REVESTIDO) | Incluir: B17.1 - Hepatite viral aguda C |
+| 06.04.76.002-7 - DACLATASVIR 60 MG (POR COMPRIMIDO REVESTIDO) | Incluir: B17.1 - Hepatite viral aguda C |
+| 06.04.76.003-5 - DACLATASVIR 30 MG (POR COMPRIMIDO REVESTIDO) | Incluir: B17.1 - Hepatite viral aguda C |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência abril de 2019.
 

@@ -393,4 +393,11 @@ JOSÉ WELLINGTON BARROSO DE ARAÚJO DIAS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Acompanhamento de famílias em fase de suspensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios de Pequeno Porte I e II</p></td>      <td rowspan="1" colspan="1"><p>Acompanhamento mínimo de 30%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios de Médio Porte</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios de Grande Porte</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios Metrópoles</p></td>      <td rowspan="1" colspan="1"><p>Acompanhamento mínimo de 10%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Acompanhamento de famílias em fase de suspensão</td></tr>
+<tr><td>Municípios de Pequeno Porte I e II</td><td>Acompanhamento mínimo de 30%</td></tr>
+<tr><td>Municípios de Médio Porte</td><td></td></tr>
+<tr><td>Municípios de Grande Porte</td><td></td></tr>
+<tr><td>Municípios Metrópoles</td><td>Acompanhamento mínimo de 10%</td></tr>
+</table>

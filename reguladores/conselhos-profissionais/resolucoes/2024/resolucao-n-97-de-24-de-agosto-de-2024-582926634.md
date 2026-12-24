@@ -43,12 +43,43 @@ Francisco Borges de Araújo
 
 RECEITAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1. RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANUIDADES PF/PJ</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.336.876,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APLICAÇÕES FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 550.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MULTAS/JUROS</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 278.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.180.876,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1. RECEITA</td></tr>
+<tr><td>ANUIDADES PF/PJ</td><td>R$ 3.336.876,00</td></tr>
+<tr><td>INSCRIÇÕES</td><td>R$ 16.000,00</td></tr>
+<tr><td>APLICAÇÕES FINANCEIRAS</td><td>R$ 550.000,00</td></tr>
+<tr><td>MULTAS/JUROS</td><td>R$ 100.000,00</td></tr>
+<tr><td>TRANSFERÊNCIAS CORRENTES</td><td>R$ 278.000,00</td></tr>
+<tr><td>RECEITA DE CAPITAL</td><td>R$ 100.000,00</td></tr>
+<tr><td>TRANSFERÊNCIA DE CAPITAL</td><td>R$ 800.000,00</td></tr>
+<tr><td>TOTAL</td><td>R$ 5.180.876,00</td></tr>
+</table>
 
 DESPESAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>2. DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.057.535,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATERIAL CONSUMO</p></td>      <td rowspan="1" colspan="1"><p>R$ 312.231,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE TERCEIROS E ENCARGOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.078.925,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTROS SERVIÇOS E ENCARGOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 692.183,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL 1</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.340.876,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">2. DESPESAS</td></tr>
+<tr><td>PESSOAL</td><td>R$ 2.057.535,94</td></tr>
+<tr><td>MATERIAL CONSUMO</td><td>R$ 312.231,14</td></tr>
+<tr><td>SERVIÇOS DE TERCEIROS E ENCARGOS</td><td>R$ 1.078.925,32</td></tr>
+<tr><td>OUTROS SERVIÇOS E ENCARGOS</td><td>R$ 692.183,61</td></tr>
+<tr><td>TRANSFERÊNCIAS CORRENTES</td><td>R$ 200.000,00</td></tr>
+<tr><td>SUBTOTAL 1</td><td>R$ 4.340.876,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>3. DESPESAS DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBRAS, INSTALAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFORMAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 180.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS E MATERIAL PERMANENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 440.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>R$ 180.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SISTEMAS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL 2</p></td>      <td rowspan="1" colspan="1"><p>R$ 840.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">3. DESPESAS DE CAPITAL</td></tr>
+<tr><td>INVESTIMENTOS</td><td></td></tr>
+<tr><td>OBRAS, INSTALAÇÕES</td><td>R$ 20.000,00</td></tr>
+<tr><td>REFORMAS</td><td>R$ 180.000,00</td></tr>
+<tr><td>EQUIPAMENTOS E MATERIAL PERMANENTE</td><td>R$ 440.000,00</td></tr>
+<tr><td>EQUIPAMENTOS DE INFORMÁTICA</td><td>R$ 180.000,00</td></tr>
+<tr><td>SISTEMAS DE INFORMÁTICA</td><td>R$ 20.000,00</td></tr>
+<tr><td>SUBTOTAL 2</td><td>R$ 840.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESA TOTAL (SUBTOTAL 1 + SUBTOTAL 2)</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.180.876,00</p></td>     </tr>    </tbody>   </table>
+| DESPESA TOTAL (SUBTOTAL 1 + SUBTOTAL 2) | R$ 5.180.876,00 |
+| --- | --- |

@@ -26,14 +26,20 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Nagirre Consultoria de Software Ltda</p> <p>Rua Angaturama, 1074, Ipiranga</p> <p>São Paulo/SP</p> <p>CEP: 04.164-010</p> </td> <td> <p>05.899.902/0001-25</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0122019</p> <p>Nome: WEBBSYS</p> <p>Versão: 6.0</p> <p>Código MD5: 39b08aeaf4e98a496aae81cbfa41c9bd POS</p> <p>Data do término da análise: 29/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Nagirre Consultoria de Software Ltda<br>Rua Angaturama, 1074, Ipiranga<br>São Paulo/SP<br>CEP: 04.164-010 | 05.899.902/0001-25 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0122019<br>Nome: WEBBSYS<br>Versão: 6.0<br>Código MD5: 39b08aeaf4e98a496aae81cbfa41c9bd POS<br>Data do término da análise: 29/08/2019 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Adm Informática Ltda</p> <p>Av. Independência, 960, sala 3 e 4, La Salle</p> <p>Xanxerê/SC</p> <p>CEP: 89.820-000</p> </td> <td> <p>72.195.316/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3272019</p> <p>Nome: ADMECF</p> <p>Versão: 6.0</p> <p>Código MD5: 088CE4246E02650066629AC51ED3F22C</p> <p>Data do término da análise: 29/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Adm Informática Ltda<br>Av. Independência, 960, sala 3 e 4, La Salle<br>Xanxerê/SC<br>CEP: 89.820-000 | 72.195.316/0001-97 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3272019<br>Nome: ADMECF<br>Versão: 6.0<br>Código MD5: 088CE4246E02650066629AC51ED3F22C<br>Data do término da análise: 29/08/2019 |
 
 c) Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>OCTAL Informática Ltda ME</p> <p>Av. Getulio Vargas, 755, Sala 108, Centro</p> <p>Araranguá/SC</p> <p>CEP: 88.900-037</p> </td> <td> <p>00.212.503/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0172019</p> <p>Nome: kontro</p> <p>Versão: 02.00</p> <p>Código MD5: ef63b00f1ca1c3e6c20bfcfb0bbffc11 *Executáveis/kontro</p> <p>Data do término da análise: 27/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| OCTAL Informática Ltda ME<br>Av. Getulio Vargas, 755, Sala 108, Centro<br>Araranguá/SC<br>CEP: 88.900-037 | 00.212.503/0001-20 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0172019<br>Nome: kontro<br>Versão: 02.00<br>Código MD5: ef63b00f1ca1c3e6c20bfcfb0bbffc11 \*Executáveis/kontro<br>Data do término da análise: 27/08/2019 |
 
 BRUNO PESSANHA NEGRIS

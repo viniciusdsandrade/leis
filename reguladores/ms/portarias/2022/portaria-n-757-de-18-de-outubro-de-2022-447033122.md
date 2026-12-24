@@ -29,7 +29,9 @@ Considerando a avaliação das áreas técnicas do Departamento de Saúde da Fam
 
 **Art. 1º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde (SUS), os atributos dos procedimentos a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código e Nome do procedimento</p></td>      <td rowspan="1" colspan="1"><p>Alteração de atributos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>02.01.02.003-3 -COLETA DE MATERIAL DO COLO DE ÚTERO PARA EXAME CITOPATOLÓGICO</p></td>      <td rowspan="1" colspan="1"><p>Exclui CBO:</p><p>322205 (Técnico de Enfermagem),</p><p>322230 (Auxiliar de Enfermagem),</p><p>322245 (Técnico de Enfermagem da Estratégia Saúde da Família),</p><p>322250 (Auxiliar de Enfermagem da Estratégia de Saúde da Família)</p></td>     </tr>    </tbody>   </table>
+| Código e Nome do procedimento | Alteração de atributos |
+| --- | --- |
+| 02.01.02.003-3 -COLETA DE MATERIAL DO COLO DE ÚTERO PARA EXAME CITOPATOLÓGICO | Exclui CBO:<br>322205 (Técnico de Enfermagem),<br>322230 (Auxiliar de Enfermagem),<br>322245 (Técnico de Enfermagem da Estratégia Saúde da Família),<br>322250 (Auxiliar de Enfermagem da Estratégia de Saúde da Família) |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informação em Saúde do Departamento de Regulação Assistencial e Controle (CGSI/DRAC/SAES) a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos do SUS (SIGTAP), e o Repositório de Terminologias em Saúde (RTS), e os Sistemas de Informações Ambulatoriais e Hospitalares - SIA/SUS e SIH/SUS, com vistas a implantar as alterações definidas por esta Portaria.
 

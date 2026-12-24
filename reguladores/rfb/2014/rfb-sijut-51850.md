@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51850/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51850/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51850"
-sha256_texto: "8d5db5fdfb28d8dba72c833bed698a145ec718af5071e931ff33ba369b278135"
+sha256_texto: "65288b7a5d11004d8a1f271f2df45728aab763ce174d84018caedc7056a75701"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 77, de 17 de abril de 2014
@@ -39,4 +39,8 @@ ANEXO ÚNICO
 
 Relação das pessoas jurídicas excluídas do Parcelamento Especial (Paex) Inadimplência de parcelas – duas ou mais parcelas devedoras, consecutivas ou não:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME</p>    </td>   </tr>   <tr>    <td>    <p>02.620.463/0001-81</p>    </td>    <td>    <p>BARRAMERICA SERVICOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>33.614.009/0001-41</p>    </td>    <td>    <p>FUNERARIA N S DAS GRACAS DE MARECHAL HERMES LTDA</p>    </td>   </tr>   <tr>    <td>    <p>68.573.948/0001-70</p>    </td>    <td>    <p>STS ESCOLA DE AVIACAO CIVIL LTDA - EPP</p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 02.620.463/0001-81 | BARRAMERICA SERVICOS LTDA - ME |
+| 33.614.009/0001-41 | FUNERARIA N S DAS GRACAS DE MARECHAL HERMES LTDA |
+| 68.573.948/0001-70 | STS ESCOLA DE AVIACAO CIVIL LTDA - EPP |

@@ -49,8 +49,13 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p><p></p></td>      <td rowspan="1" colspan="1"><p>530010</p><p></p></td>      <td rowspan="1" colspan="1"><p>BRASILIA</p><p></p></td>      <td rowspan="1" colspan="1"><p>NEPHRON BRASILIA SERVICOS MEDICOS</p><p></p></td>      <td rowspan="1" colspan="1"><p>0011304</p><p></p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15.05 - ATENCAO ESPECIALIZADA EM DRC COM DIALISE PERITONEAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| DF | 530010 | BRASILIA | NEPHRON BRASILIA SERVICOS MEDICOS | 0011304 | ESTADUAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |
+|  |  |  |  |  |  | 15.05 - ATENCAO ESPECIALIZADA EM DRC COM DIALISE PERITONEAL |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>530010</p></td>      <td rowspan="1" colspan="1"><p>BRASILIA</p></td>      <td rowspan="1" colspan="1"><p>NEPHRON BRASILIA SERVICOS MEDICOS</p></td>      <td rowspan="1" colspan="1"><p>3459918</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>158150</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530010 | BRASILIA | NEPHRON BRASILIA SERVICOS MEDICOS | 3459918 | ESTADUAL | 158150 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |

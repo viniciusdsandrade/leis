@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Opção</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de qualificação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p></p><p>Assis</p><p></p></td><td><p></p><p>350400</p><p></p></td><td><p>7640307</p></td><td><p>V</p></td><td><p>82.02</p></td><td><p>25000.106675/2015-87</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>61073</p></td></tr></table>
+| UF | Município | IBGE | CNES | Opção | Código de Incentivo | SIPAR | Valor anual de qualificação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Assis | 350400 | 7640307 | V | 82.02 | 25000.106675/2015-87 | R$ 1.500.000,00 | Municipal | 61073 |

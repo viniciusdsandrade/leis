@@ -425,7 +425,11 @@ I - DADOS PESSOAIS
 
 O Titular autoriza a Ouvidoria a realizar o tratamento, ou seja, a utilizar os seguintes dados pessoais, para os fins que serão relacionados no item II:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Números de telefone:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereços de e-mail:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome completo:
+
+Números de telefone:
+
+Endereços de e-mail:
 
 II - FINALIDADE
 

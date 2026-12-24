@@ -33,8 +33,151 @@ WAGNER LENHART
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Espécie</p></td><td><p>Número do Ato</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>04-2015</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>05-2012</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>01-2009</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>06-2009</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>41-2001</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>11-1991</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>13-1990</p></td></tr><tr><td><p>Portaria</p></td><td><p>202-1990</p></td></tr><tr><td><p>Portaria</p></td><td><p>1502-1980</p></td></tr></table>
+| Espécie | Número do Ato |
+| --- | --- |
+| Orientação Normativa | 04-2015 |
+| Portaria Normativa | 05-2012 |
+| Portaria Normativa | 01-2009 |
+| Portaria Normativa | 06-2009 |
+| Ofício-Circular | 41-2001 |
+| Ofício-Circular | 11-1991 |
+| Orientação Normativa | 13-1990 |
+| Portaria | 202-1990 |
+| Portaria | 1502-1980 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Espécie</p></td><td><p>Número do Ato</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>4.478-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>24.195-2018</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>818-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>5.340-2016</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>850-2015</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>1.879-2016</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>1.736-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>6.197-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>2.539-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>47-2015</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>69-2015</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>65-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>12-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>146-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>83-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>59-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>50-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>08-2014</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>758-2012</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>533-2013</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>15-2013</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>02-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>169-2011</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>806-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>290-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>280-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>225-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>199-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>150-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>30-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>101-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>40-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>103-2011</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>03-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>227-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>218-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>190-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>03-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>1.094-2010</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>709-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>1.086-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>775-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>905-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>875-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>861-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>802-2010</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>369-2010</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>98-2010</p></td></tr><tr><td><p>Nota Informativa</p></td><td><p>436-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>553-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>420-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>380-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>294-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>254-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>128-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>02-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>850-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>818-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>730-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>721-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>693-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>667-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>662-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>01-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>456-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>433-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>409-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>408-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>28-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>203-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>187-2009</p></td></tr><tr><td><p>Despacho</p></td><td><p>4.500.003.769-2007</p></td></tr><tr><td><p>Ofício</p></td><td><p>60-2007</p></td></tr><tr><td><p>Despacho</p></td><td><p>4.500.004.183-2007</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>08-2008</p></td></tr><tr><td><p>Despacho</p></td><td><p>80.000.010.384-2008</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>07-2007</p></td></tr><tr><td><p>Ofício</p></td><td><p>332-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>101-2007</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>10-2007</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>02-2009</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>25-2004</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>39-2003</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>46-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>339-2002</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>41-2002</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>57-2001</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>48-2001</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>17-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>31-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>314-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>275-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>262-2002</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>36-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>200-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>176-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>162-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>153-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>146-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>14-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>135-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>121-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>56-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>77-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>78-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>92-2002</p></td></tr><tr><td><p>Despacho</p></td><td><p>4.500.000.564-2002</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>11-1991</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>02-1991</p></td></tr><tr><td><p>Portaria</p></td><td><p>469-2006</p></td></tr><tr><td><p>Ofício</p></td><td><p>237-2002</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>40-2003</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>70-1995</p></td></tr><tr><td><p>Nota</p></td><td><p>74-2004</p></td></tr><tr><td><p>Ofício</p></td><td><p>276-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>255-2003</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>75-1991</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>18-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>371-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>365-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>354-2002</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>37-2002</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>14-2004</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>55-1996</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>10-2007</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>01-2009</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>02-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>08-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>12-2015</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>09-2008</p></td></tr><tr><td><p>Orientação Normativa</p></td><td><p>01-2013</p></td></tr><tr><td><p>Ofício-Circular</p></td><td><p>03-2011</p></td></tr></table>
+| Espécie | Número do Ato |
+| --- | --- |
+| Nota Técnica | 4.478-2016 |
+| Nota Técnica | 24.195-2018 |
+| Ofício-Circular | 818-2016 |
+| Nota Técnica | 5.340-2016 |
+| Nota Informativa | 850-2015 |
+| Nota Informativa | 1.879-2016 |
+| Nota Informativa | 1.736-2016 |
+| Nota Técnica | 6.197-2015 |
+| Nota Técnica | 2.539-2015 |
+| Nota Técnica | 47-2015 |
+| Nota Informativa | 69-2015 |
+| Nota Informativa | 65-2015 |
+| Nota Técnica | 12-2015 |
+| Nota Técnica | 146-2014 |
+| Nota Técnica | 83-2014 |
+| Nota Técnica | 59-2014 |
+| Nota Técnica | 50-2014 |
+| Nota Técnica | 08-2014 |
+| Nota Informativa | 758-2012 |
+| Nota Informativa | 533-2013 |
+| Orientação Normativa | 15-2013 |
+| Orientação Normativa | 02-2013 |
+| Nota Técnica | 169-2011 |
+| Nota Informativa | 806-2012 |
+| Nota Técnica | 290-2012 |
+| Nota Técnica | 280-2012 |
+| Nota Técnica | 225-2012 |
+| Nota Técnica | 199-2012 |
+| Nota Técnica | 150-2012 |
+| Nota Técnica | 30-2012 |
+| Nota Técnica | 101-2011 |
+| Nota Técnica | 40-2011 |
+| Nota Técnica | 103-2011 |
+| Ofício-Circular | 03-2011 |
+| Nota Técnica | 227-2011 |
+| Nota Técnica | 218-2011 |
+| Nota Técnica | 190-2011 |
+| Nota Técnica | 03-2011 |
+| Nota Técnica | 1.094-2010 |
+| Nota Informativa | 709-2010 |
+| Nota Técnica | 1.086-2010 |
+| Nota Técnica | 775-2009 |
+| Nota Técnica | 905-2010 |
+| Nota Técnica | 875-2010 |
+| Nota Técnica | 861-2010 |
+| Nota Técnica | 802-2010 |
+| Nota Informativa | 369-2010 |
+| Nota Informativa | 98-2010 |
+| Nota Informativa | 436-2010 |
+| Nota Técnica | 553-2010 |
+| Nota Técnica | 420-2010 |
+| Nota Técnica | 380-2010 |
+| Nota Técnica | 294-2010 |
+| Nota Técnica | 254-2010 |
+| Nota Técnica | 128-2010 |
+| Nota Técnica | 02-2010 |
+| Nota Técnica | 850-2009 |
+| Nota Técnica | 818-2009 |
+| Nota Técnica | 730-2009 |
+| Nota Técnica | 721-2009 |
+| Nota Técnica | 693-2009 |
+| Nota Técnica | 667-2009 |
+| Nota Técnica | 662-2009 |
+| Nota Técnica | 01-2009 |
+| Nota Técnica | 456-2009 |
+| Nota Técnica | 433-2009 |
+| Nota Técnica | 409-2009 |
+| Nota Técnica | 408-2009 |
+| Nota Técnica | 28-2009 |
+| Nota Técnica | 203-2009 |
+| Nota Técnica | 187-2009 |
+| Despacho | 4.500.003.769-2007 |
+| Ofício | 60-2007 |
+| Despacho | 4.500.004.183-2007 |
+| Orientação Normativa | 08-2008 |
+| Despacho | 80.000.010.384-2008 |
+| Orientação Normativa | 07-2007 |
+| Ofício | 332-2000 |
+| Ofício | 101-2007 |
+| Ofício-Circular | 10-2007 |
+| Instrução Normativa | 02-2009 |
+| Ofício-Circular | 25-2004 |
+| Ofício-Circular | 39-2003 |
+| Ofício-Circular | 46-2002 |
+| Ofício | 339-2002 |
+| Ofício-Circular | 41-2002 |
+| Ofício-Circular | 57-2001 |
+| Ofício-Circular | 48-2001 |
+| Ofício-Circular | 17-2001 |
+| Ofício | 31-2002 |
+| Ofício | 314-2001 |
+| Ofício | 275-2002 |
+| Ofício | 262-2002 |
+| Nota Técnica | 36-2002 |
+| Ofício | 200-2001 |
+| Ofício | 176-2002 |
+| Ofício | 162-2002 |
+| Ofício | 153-2002 |
+| Ofício | 146-2000 |
+| Ofício | 14-2002 |
+| Ofício | 135-2002 |
+| Ofício | 121-2002 |
+| Ofício | 56-2002 |
+| Ofício | 77-2002 |
+| Ofício | 78-2002 |
+| Ofício | 92-2002 |
+| Despacho | 4.500.000.564-2002 |
+| Ofício-Circular | 11-1991 |
+| Ofício-Circular | 02-1991 |
+| Portaria | 469-2006 |
+| Ofício | 237-2002 |
+| Ofício-Circular | 40-2003 |
+| Ofício-Circular | 70-1995 |
+| Nota | 74-2004 |
+| Ofício | 276-2003 |
+| Ofício | 255-2003 |
+| Orientação Normativa | 75-1991 |
+| Ofício-Circular | 18-2003 |
+| Ofício | 371-2002 |
+| Ofício | 365-2002 |
+| Ofício | 354-2002 |
+| Ofício-Circular | 37-2002 |
+| Ofício-Circular | 14-2004 |
+| Ofício-Circular | 55-1996 |
+| Ofício-Circular | 10-2007 |
+| Nota Técnica | 01-2009 |
+| Nota Técnica | 02-2010 |
+| Nota Técnica | 08-2014 |
+| Nota Técnica | 12-2015 |
+| Orientação Normativa | 09-2008 |
+| Orientação Normativa | 01-2013 |
+| Ofício-Circular | 03-2011 |

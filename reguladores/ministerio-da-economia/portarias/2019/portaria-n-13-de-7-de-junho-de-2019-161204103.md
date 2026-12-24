@@ -39,8 +39,41 @@ FERNANDO ANTÔNIO RIBEIRO SOARES
 
 Quadro I
 
-<table><tr></tr><tr><td><p>Empresa Estatal Federal</p></td><td><p>Quadro Permanente</p></td><td><p>Quadro Transitório</p></td><td><p>Quadro</p><p>Total</p></td></tr><tr><td></td><td></td><td><p>(não substituíveis)</p></td><td></td></tr><tr><td></td><td></td><td><p>Anistiados</p></td><td><p>RJU</p><p>(não substituíveis)</p></td><td></td></tr><tr><td><p>Banco Nacional de Desenvolvimento Econômico e Social - BNDES (Grupo)</p></td><td><p>2.599</p></td><td><p>76</p></td><td><p>-</p></td><td><p>2.675</p></td></tr><tr><td><p>BB Tecnologia e Serviços S.A. - BBTS</p></td><td><p>3.301</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.301</p></td></tr><tr><td><p>Casa da Moeda do Brasil - CMB</p></td><td><p>1.986</p></td><td><p>128</p></td><td><p>-</p></td><td><p>2.114</p></td></tr><tr><td><p>Centrais de Abastecimento de Minas Gerais S.A - Ceasaminas</p></td><td><p>246</p></td><td><p>-</p></td><td><p>-</p></td><td><p>246</p></td></tr><tr><td><p>Centrais Elétrica do Norte do Brasil - Eletronorte</p></td><td><p>2.743</p></td><td><p>168</p></td><td><p>-</p></td><td><p>2.911</p></td></tr><tr><td><p>Centrais Elétricas Brasileiras - Eletrobras (inclui a Eletropar)</p></td><td><p>778</p></td><td><p>123</p></td><td><p>-</p></td><td><p>901</p></td></tr><tr><td><p>Centro Nacional de Tecnologia Eletrônica Avançada S. A. - Ceitec</p></td><td><p>192</p></td><td><p>-</p></td><td><p>-</p></td><td><p>192</p></td></tr><tr><td><p>Companhia de Entrepostos e Armazéns Gerais de São Paulo - Ceagesp</p></td><td><p>618</p></td><td><p>-</p></td><td><p>-</p></td><td><p>618</p></td></tr><tr><td><p>Companhia de Geração Térmica de Energia Elétrica - CGTEE</p></td><td><p>346</p></td><td><p>-</p></td><td><p>-</p></td><td><p>346</p></td></tr><tr><td><p>Companhia Docas do Ceará - CDC</p></td><td><p>130</p></td><td><p>-</p></td><td><p>-</p></td><td><p>130</p></td></tr><tr><td><p>Companhia Docas do Espírito Santo - Codesa</p></td><td><p>300</p></td><td><p>11</p></td><td><p>-</p></td><td><p>311</p></td></tr><tr><td><p>Companhia Docas do Estado de São Paulo - Codesp</p></td><td><p>1.274</p></td><td><p>71</p></td><td><p>-</p></td><td><p>1.345</p></td></tr><tr><td><p>Companhia Docas do Rio de Janeiro - CDRJ</p></td><td><p>816</p></td><td><p>31</p></td><td><p>-</p></td><td><p>847</p></td></tr><tr><td><p>Companhia Docas do Rio Grande do Norte - Codern</p></td><td><p>313</p></td><td><p>3</p></td><td><p>-</p></td><td><p>316</p></td></tr><tr><td><p>Companhia Hidro Elétrica do São Francisco - Chesf</p></td><td><p>3.844</p></td><td><p>59</p></td><td><p>-</p></td><td><p>3.903</p></td></tr><tr><td><p>Companhia Nacional de Abastecimento - Conab</p></td><td><p>2.274</p></td><td><p>1.726</p></td><td><p>-</p></td><td><p>4.000</p></td></tr><tr><td><p>Eletrobrás Termonuclear S.A - Eletronuclear</p></td><td><p>1.792</p></td><td><p>38</p></td><td><p>-</p></td><td><p>1.830</p></td></tr><tr><td><p>Empresa Brasileira de Comunicação S.A - EBC</p></td><td><p>1.787</p></td><td><p>48</p></td><td><p>158</p></td><td><p>1.993</p></td></tr><tr><td><p>Empresa Brasileira de Correios e Telégrafos - ECT</p></td><td><p>104.852</p></td><td><p>170</p></td><td><p>-</p></td><td><p>105.022</p></td></tr><tr><td><p>Empresa Brasileira de Hemoderivados e Biotecnologia - Hemobras</p></td><td><p>208</p></td><td><p>-</p></td><td><p>-</p></td><td><p>208</p></td></tr><tr><td><p>Empresa Brasileira de Infra-Estrutura Aeroportuária - Infraero</p></td><td><p>9.134</p></td><td><p>112</p></td><td><p>-</p></td><td><p>9.246</p></td></tr><tr><td><p>Empresa Brasileira de Pesquisa Agropecuária - Embrapa</p></td><td><p>9.188</p></td><td><p>46</p></td><td><p>-</p></td><td><p>9.234</p></td></tr><tr><td><p>Empresa de Trens Urbanos de Porto Alegre S.A - Trensurb</p></td><td><p>1.090</p></td><td><p>21</p></td><td><p>-</p></td><td><p>1.111</p></td></tr><tr><td><p>Nuclebrás Equipamentos Pesados S.A - Nuclep</p></td><td><p>936</p></td><td><p>3</p></td><td><p>-</p></td><td><p>939</p></td></tr><tr><td><p>Serviços Federal de Processamento de Dados - Serpro</p></td><td><p>8.483</p></td><td><p>664</p></td><td><p>-</p></td><td><p>9.147</p></td></tr><tr><td><p>Telecomunicações Brasileiras S.A - Telebras</p></td><td><p>428</p></td><td><p>-</p></td><td><p>-</p></td><td><p>428</p></td></tr></table>
+| Empresa Estatal Federal | Quadro Permanente | Quadro Transitório | Quadro<br>Total |  |
+| --- | --- | --- | --- | --- |
+|  |  | (não substituíveis) |  |  |
+|  |  | Anistiados | RJU<br>(não substituíveis) |  |
+| Banco Nacional de Desenvolvimento Econômico e Social - BNDES (Grupo) | 2.599 | 76 | - | 2.675 |
+| BB Tecnologia e Serviços S.A. - BBTS | 3.301 | - | - | 3.301 |
+| Casa da Moeda do Brasil - CMB | 1.986 | 128 | - | 2.114 |
+| Centrais de Abastecimento de Minas Gerais S.A - Ceasaminas | 246 | - | - | 246 |
+| Centrais Elétrica do Norte do Brasil - Eletronorte | 2.743 | 168 | - | 2.911 |
+| Centrais Elétricas Brasileiras - Eletrobras (inclui a Eletropar) | 778 | 123 | - | 901 |
+| Centro Nacional de Tecnologia Eletrônica Avançada S. A. - Ceitec | 192 | - | - | 192 |
+| Companhia de Entrepostos e Armazéns Gerais de São Paulo - Ceagesp | 618 | - | - | 618 |
+| Companhia de Geração Térmica de Energia Elétrica - CGTEE | 346 | - | - | 346 |
+| Companhia Docas do Ceará - CDC | 130 | - | - | 130 |
+| Companhia Docas do Espírito Santo - Codesa | 300 | 11 | - | 311 |
+| Companhia Docas do Estado de São Paulo - Codesp | 1.274 | 71 | - | 1.345 |
+| Companhia Docas do Rio de Janeiro - CDRJ | 816 | 31 | - | 847 |
+| Companhia Docas do Rio Grande do Norte - Codern | 313 | 3 | - | 316 |
+| Companhia Hidro Elétrica do São Francisco - Chesf | 3.844 | 59 | - | 3.903 |
+| Companhia Nacional de Abastecimento - Conab | 2.274 | 1.726 | - | 4.000 |
+| Eletrobrás Termonuclear S.A - Eletronuclear | 1.792 | 38 | - | 1.830 |
+| Empresa Brasileira de Comunicação S.A - EBC | 1.787 | 48 | 158 | 1.993 |
+| Empresa Brasileira de Correios e Telégrafos - ECT | 104.852 | 170 | - | 105.022 |
+| Empresa Brasileira de Hemoderivados e Biotecnologia - Hemobras | 208 | - | - | 208 |
+| Empresa Brasileira de Infra-Estrutura Aeroportuária - Infraero | 9.134 | 112 | - | 9.246 |
+| Empresa Brasileira de Pesquisa Agropecuária - Embrapa | 9.188 | 46 | - | 9.234 |
+| Empresa de Trens Urbanos de Porto Alegre S.A - Trensurb | 1.090 | 21 | - | 1.111 |
+| Nuclebrás Equipamentos Pesados S.A - Nuclep | 936 | 3 | - | 939 |
+| Serviços Federal de Processamento de Dados - Serpro | 8.483 | 664 | - | 9.147 |
+| Telecomunicações Brasileiras S.A - Telebras | 428 | - | - | 428 |
 
 Quadro II
 
-<table><tr></tr><tr><td><p>Empresa Estatal Federal</p></td><td><p>Quadro Permanente</p></td><td><p>Quadro Transitório (não substituíveis)</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Valec</p></td><td><p>Rede Ferroviária Federal S.A. - RFFSA</p></td><td><p>Grupo Executivo de Integração da Política</p><p>- Geipot</p></td><td><p></p><p></p><p>782</p></td></tr><tr><td></td><td></td><td><p>Anistiados</p></td><td><p>Quadro</p></td><td><p>Anistiados</p></td><td><p>Quadro</p></td><td><p>Anistiados</p></td><td></td></tr><tr><td><p>Engenharia, Construções e Ferrovias S.A. - Valec</p></td><td><p>491</p></td><td><p>34</p></td><td><p>189</p></td><td><p>9</p></td><td><p>44</p></td><td><p>15</p></td><td></td></tr></table>
+| Empresa Estatal Federal | Quadro Permanente | Quadro Transitório (não substituíveis) | Total |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | Valec | Rede Ferroviária Federal S.A. - RFFSA | Grupo Executivo de Integração da Política<br>- Geipot | 782 |  |
+|  |  | Anistiados | Quadro | Anistiados | Quadro | Anistiados |
+| Engenharia, Construções e Ferrovias S.A. - Valec | 491 | 34 | 189 | 9 | 44 | 15 |

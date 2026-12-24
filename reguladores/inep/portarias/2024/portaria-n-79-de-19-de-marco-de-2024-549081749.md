@@ -29,4 +29,6 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 RESULTADOS FINAIS - PARTICIPANTES APROVADOS SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>231120210791155</p></td>      <td rowspan="1" colspan="1"><p>YANARA CUESTA PEREZ</p></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 231120210791155 | YANARA CUESTA PEREZ |

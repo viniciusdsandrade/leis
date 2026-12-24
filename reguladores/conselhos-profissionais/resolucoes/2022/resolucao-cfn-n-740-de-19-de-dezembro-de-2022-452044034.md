@@ -23,7 +23,15 @@ O Presidente do Conselho Federal de Nutricionistas (CFN), no exercício das comp
 
 **Art. 1°** A tabela anexa à Resolução CFN n° 628, de 25 de abril de 2019, passa a vigorar com a seguinte redação e valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item/Discriminação</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Diárias dentro do território nacional</p></td>      <td rowspan="1" colspan="1"><p>R$ 596,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Diárias internacionais</p></td>      <td rowspan="1" colspan="1"><p>U$ 297,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Deslocamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Desdobramento do deslocamento</p></td>      <td rowspan="1" colspan="1"><p>R$ 225,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-1 - Ajuda de custo para o comparecimento em reuniões plenárias, de diretoria, de comissões e a representações oficiais com tempo de duração superior a quatro horas</p></td>      <td rowspan="1" colspan="1"><p>R$ 298,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-2 - Ajuda de custo para o comparecimento em reuniões plenárias, de diretoria, de comissões e a representações oficiais com tempo de duração até quatro horas</p></td>      <td rowspan="1" colspan="1"><p>R$ 149,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F - Ajuda de custo para a execução de atos administrativos do Sistema CFN/CRN</p></td>      <td rowspan="1" colspan="1"><p>R$ 149,00</p></td>     </tr>    </tbody>   </table>
+| Item/Discriminação | Valor |
+| --- | --- |
+| A - Diárias dentro do território nacional | R$ 596,00 |
+| B - Diárias internacionais | U$ 297,44 |
+| C - Deslocamentos | R$ 450,00 |
+| D - Desdobramento do deslocamento | R$ 225,00 |
+| E-1 - Ajuda de custo para o comparecimento em reuniões plenárias, de diretoria, de comissões e a representações oficiais com tempo de duração superior a quatro horas | R$ 298,00 |
+| E-2 - Ajuda de custo para o comparecimento em reuniões plenárias, de diretoria, de comissões e a representações oficiais com tempo de duração até quatro horas | R$ 149,00 |
+| F - Ajuda de custo para a execução de atos administrativos do Sistema CFN/CRN | R$ 149,00 |
 
 **Art. 2º** Fica revogada:
 

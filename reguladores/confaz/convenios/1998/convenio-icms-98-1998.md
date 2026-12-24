@@ -35,7 +35,14 @@ CONVÊNIO
 
 Ficam acrescentados os itens a seguir indicados no Anexo I do Convênio ICM 04/89 , de 21 de fevereiro de 1989:
 
-<table><tr><td>            <p>     SEQ.    </p>   </td>   <td>            <p>     ENTIDADE    </p>   </td>   <td>            <p>     NATUREZA    </p>   </td>   <td>            <p>     SEDE    </p>   </td>  </tr><tr><td>            <p>     103    </p>   </td>   <td>            <p>     SERCOMTEL CELULAR S.A.    </p>   </td>   <td>            <p>     4    </p>   </td>   <td>            <p>     Londrina-PR    </p>   </td>  </tr><tr><td>            <p>     104    </p>   </td>   <td>            <p>     GLOBAL TELECOM LTDA    </p>   </td>   <td>            <p>     4    </p>   </td>   <td>            <p>     Curitiba-PR    </p>   </td>  </tr><tr><td>            <p>     105    </p>   </td>   <td>            <p>     TESS S.A.    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     São Paulo – SP    </p>   </td>  </tr><tr><td>            <p>     106    </p>   </td>   <td>            <p>     ATL - Algar Telecom Leste S.A.    </p>   </td>   <td>            <p>     4    </p>   </td>   <td>            <p>     Rio de Janeiro – RJ    </p>   </td>  </tr><tr><td>            <p>     107    </p>   </td>   <td>            <p>     TELET S.A.    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     Porto Alegre – RS    </p>   </td>  </tr><tr><td>            <p>     108    </p>   </td>   <td>            <p>     IRIDIUM do Brasil S.A.    </p>   </td>   <td>            <p>     4    </p>   </td>   <td>            <p>     Rio de Janeiro – RJ    </p>   </td>  </tr></table>
+| SEQ. | ENTIDADE | NATUREZA | SEDE |
+| --- | --- | --- | --- |
+| 103 | SERCOMTEL CELULAR S.A. | 4 | Londrina-PR |
+| 104 | GLOBAL TELECOM LTDA | 4 | Curitiba-PR |
+| 105 | TESS S.A. | 1 | São Paulo – SP |
+| 106 | ATL - Algar Telecom Leste S.A. | 4 | Rio de Janeiro – RJ |
+| 107 | TELET S.A. | 1 | Porto Alegre – RS |
+| 108 | IRIDIUM do Brasil S.A. | 4 | Rio de Janeiro – RJ |
 
 Cláusula segunda
 

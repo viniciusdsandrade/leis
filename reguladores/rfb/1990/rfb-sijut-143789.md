@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143789
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143789/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143789"
-sha256_texto: "0530d670dc978f8bdce3aec4a6e8eb66b1654af8a5421a55e3dab49dd17b13a3"
+sha256_texto: "fda2b191063f5b4e29b415e08a80547c1c4781c21d86c26fa4a6aaa11df162ac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 39, de 23 de fevereiro de 1990
@@ -25,7 +25,17 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO-SUBSTITUTO, no uso de suas atribuiçõe
 
 DECLARA que o valor do BTN Fiscal, no período de 20 a 28 de fevereiro de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>20.02.90</p>    </td>    <td>    <p>25,1453</p>    </td>   </tr>   <tr>    <td>    <p>21.02.90</p>    </td>    <td>    <p>25,9871</p>    </td>   </tr>   <tr>    <td>    <p>22.02.90</p>    </td>    <td>    <p>26,8571</p>    </td>   </tr>   <tr>    <td>    <p>23.02.90</p>    </td>    <td>    <p>27,7563</p>    </td>   </tr>   <tr>    <td>    <p>24.02.90</p>    </td>    <td>    <p>28,6855</p>    </td>   </tr>   <tr>    <td>    <p>25.02.90</p>    </td>    <td>    <p>28,6855</p>    </td>   </tr>   <tr>    <td>    <p>26.02.90</p>    </td>    <td>    <p>28,6855</p>    </td>   </tr>   <tr>    <td>    <p>27.02.90</p>    </td>    <td>    <p>28,6855</p>    </td>   </tr>   <tr>    <td>    <p>28.02.90</p>    </td>    <td>    <p>28,6855</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 20.02.90 | 25,1453 |
+| 21.02.90 | 25,9871 |
+| 22.02.90 | 26,8571 |
+| 23.02.90 | 27,7563 |
+| 24.02.90 | 28,6855 |
+| 25.02.90 | 28,6855 |
+| 26.02.90 | 28,6855 |
+| 27.02.90 | 28,6855 |
+| 28.02.90 | 28,6855 |
 
 PAULO BALTAZAR CARNEIRO
 

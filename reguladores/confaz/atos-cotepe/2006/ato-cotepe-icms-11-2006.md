@@ -25,31 +25,64 @@ Registro ECF n° 048. Revisão do ECF de marca DARUMA, tipo ECF-IF, modelo FS200
 
 1\. IDENTIFICAÇÃO DO FABRICANTE
 
-<table><tr><td>     <p>             1.1.    Razão Social       </p><p></p>               </td>    <td>     <p>             1.2.    CNPJ       </p><p></p>               </td>   </tr><tr><td>     <p>             DARUMA    TELECOMUNICAÇÕES E INFORMÁTICA S.A.       </p><p></p>               </td>    <td>     <p>             45.170.289/0001-25       </p><p></p>               </td>   </tr></table>
+| 1.1. Razão Social | 1.2. CNPJ |
+| --- | --- |
+| DARUMA TELECOMUNICAÇÕES E INFORMÁTICA S.A. | 45.170.289/0001-25 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>             EQUIPAMENTO       </p><p></p>               </td>    <td colspan="3">     <p>             SOFTWARE    BÁSICO       </p><p></p>               </td>   </tr><tr><td>     <p>             MARCA       </p><p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             MODELO       </p><p></p>               </td>    <td>     <p>             VERSÃO       </p><p></p>               </td>    <td>     <p>             CHECKSUM       </p><p></p>               </td>    <td>     <p>             MEMÓRIA       </p><p></p>               </td>   </tr><tr><td>     <p>             DARUMA       </p><p></p>               </td>    <td>     <p>             ECF-IF       </p><p></p>               </td>    <td>     <p>             FS2000       </p><p></p>               </td>    <td>     <p>             1.01       </p><p></p>               </td>    <td>     <p>             5CB9    hex       </p><p></p>               </td>    <td>     <p>             27C010    ou equivalente       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>DARUMA</td><td>ECF-IF</td><td>FS2000</td><td>1.01</td><td>5CB9 hex</td><td>27C010 ou equivalente</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE BÁSICO
 
-<table><tr><td>     <p>             ITEM       </p><p></p>               </td>    <td>     <p>             CARACTERISTICAS       </p><p></p>               </td>    <td>     <p>             SITUAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             3.1.       </p><p></p>               </td>    <td>     <p>             Autenticação       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr><tr><td>     <p>             3.2.       </p><p></p>               </td>    <td>     <p>             Impressão    de cheque       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Autenticação | Sim |
+| 3.2. | Impressão de cheque | Sim |
 
 3.3. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO
 
-<table><tr><td colspan="6">     <p>             CANCELAMENTO       </p><p></p>               </td>    <td colspan="4">     <p>             ACRÉSCIMO       </p><p></p>               </td>    <td colspan="4">     <p>             DESCONTO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Cupom    Emitido       </p><p></p>               </td>    <td colspan="2">     <p>             Cupom em    Emissão       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>   </tr><tr><td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             parâmetro       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             parâmetro       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>parâmetro</td><td>Sim</td><td>parâmetro</td></tr>
+</table>
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="5">     <p>             LACRAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             Quantidade    de Lacre: 01       </p><p></p>               </td>    <td colspan="4">     <p>             Externo:    na parte posterior inferior do equipamento transpassando o pino de lacração    existente.       </p><p></p>               </td>   </tr><tr><td colspan="5">     <p>             PLAQUETA    DE IDENTIFICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Material:    Alumínio       </p><p></p>               </td>    <td>     <p>             Fixação:    Rebitada       </p><p></p>               </td>    <td colspan="2">     <p>             Local:    Parte posterior do equipamento       </p><p></p>               </td>   </tr><tr><td colspan="5">     <p>             MECANISMO    IMPRESSOR       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Marca:    OKIDATA       </p><p></p>               </td>    <td>     <p>             Modelo:    PD425       </p><p></p>               </td>    <td>     <p>             Impressão:    impacto       </p><p></p>               </td>    <td>     <p>             Colunas:    48       </p><p></p>               </td>   </tr><tr><td colspan="5">     <p>             SENSOR    DE PAPEL: Ótico de fim de papel e mecânico de presença de bobina de papel       </p><p></p>               </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="5">LACRAÇÃO</td></tr>
+<tr><td>Quantidade de Lacre: 01</td><td colspan="4">Externo: na parte posterior inferior do equipamento transpassando o pino de lacração existente.</td></tr>
+<tr><td colspan="5">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Material: Alumínio</td><td>Fixação: Rebitada</td><td colspan="2">Local: Parte posterior do equipamento</td></tr>
+<tr><td colspan="5">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: OKIDATA</td><td>Modelo: PD425</td><td>Impressão: impacto</td><td>Colunas: 48</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: Ótico de fim de papel e mecânico de presença de bobina de papel</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>             LOCAL       </p><p></p>               </td>    <td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             FUNÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             Externa       </p><p></p>               </td>    <td>     <p>             CN1       </p><p></p>               </td>    <td>     <p>             DB9    fêmea       </p><p></p>               </td>    <td>     <p>             Comunicação    RS232       </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             CN3       </p><p></p>               </td>    <td>     <p>             Conector    Ribon 2x10       </p><p></p>               </td>    <td>     <p>             Conexão    da Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             CN4       </p><p></p>               </td>    <td>     <p>             Conector    Ribon 2x 8       </p><p></p>               </td>    <td>     <p>             Conexão    da Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             CN5       </p><p></p>               </td>    <td>     <p>             Conector    modular 2x20       </p><p></p>               </td>    <td>     <p>             Conexão    com o módulo impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             JP1       </p><p></p>               </td>    <td>     <p>             Barra    de pinos 1X2       </p><p></p>               </td>    <td>     <p>             Jumper    para seleção da tensão de programação       </p><p></p>               </td>   </tr><tr><td>     <p>             Externa       </p><p></p>               </td>    <td>     <p>             CN6       </p><p></p>               </td>    <td>     <p>             Jack    RJ11       </p><p></p>               </td>    <td>     <p>             Conexão    da gaveta       </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             JP2       </p><p></p>               </td>    <td>     <p>             Barra    de pinos 1X2       </p><p></p>               </td>    <td>     <p>             Jumper    para seleção do tipo de EPROM       </p><p></p>               </td>   </tr></table>
+| LOCAL | IDENTIFICAÇÃO | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| Externa | CN1 | DB9 fêmea | Comunicação RS232 |
+| Interna | CN3 | Conector Ribon 2x10 | Conexão da Memória Fiscal |
+| Interna | CN4 | Conector Ribon 2x 8 | Conexão da Memória Fiscal |
+| Interna | CN5 | Conector modular 2x20 | Conexão com o módulo impressor |
+| Interna | JP1 | Barra de pinos 1X2 | Jumper para seleção da tensão de programação |
+| Externa | CN6 | Jack RJ11 | Conexão da gaveta |
+| Interna | JP2 | Barra de pinos 1X2 | Jumper para seleção do tipo de EPROM |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             CAPACIDADE       </p><p></p>               </td>    <td>     <p>             RECEPTÁCULO    ADCIONAL       </p><p></p>               </td>   </tr><tr><td>     <p>             PROM       </p><p></p>               </td>    <td>     <p>             27C080 ou    equivalente       </p><p></p>               </td>    <td>     <p>             1MB       </p><p></p>               </td>    <td>     <p>             um       </p><p></p>               </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADCIONAL |
+| --- | --- | --- | --- |
+| PROM | 27C080 ou equivalente | 1MB | um |
 
 4.3. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS NO ECF:
 

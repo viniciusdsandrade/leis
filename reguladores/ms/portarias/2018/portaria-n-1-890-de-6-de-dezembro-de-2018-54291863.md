@@ -33,11 +33,23 @@ NÍVEL D: 24.29
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: Associação Beneficente de Campo Grande</p></td></tr><tr><td><p>II - CNPJ: 03.276.524/0001-06</p></td></tr><tr><td><p>III - CNES: 0009717</p></td></tr><tr><td><p>IV - endereço: Rua Eduardo Santos Pereira, n° 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.</p></td></tr></table>
+I - denominação: Associação Beneficente de Campo Grande
+
+II - CNPJ: 03.276.524/0001-06
+
+III - CNES: 0009717
+
+IV - endereço: Rua Eduardo Santos Pereira, n° 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São Paulo</p></td></tr><tr><td><p>II - CNPJ: 62.779.145/0001-90</p></td></tr><tr><td><p>III - CNES: 2688689</p></td></tr><tr><td><p>IV - endereço: Avenida Dr. Cesario Motta Junior, n° 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.</p></td></tr></table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de São Paulo
+
+II - CNPJ: 62.779.145/0001-90
+
+III - CNES: 2688689
+
+IV - endereço: Avenida Dr. Cesario Motta Junior, n° 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

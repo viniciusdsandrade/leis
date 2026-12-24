@@ -45,7 +45,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 19 RN 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Casa de Saude São Lucas S. A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 08.319.329/0001-21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2654016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Maxaranguape, nº 614, Bairro: Tirol, Natal/RN. CEP: 59020-160.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 19 RN 02
+
+I - denominação: Casa de Saude São Lucas S. A
+
+II - CNPJ: 08.319.329/0001-21
+
+III - CNES: 2654016
+
+IV - endereço: Rua Maxaranguape, nº 614, Bairro: Tirol, Natal/RN. CEP: 59020-160.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -57,7 +65,21 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 RN 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Henrique Eduardo Macedo Fonseca, hematologista e hemoterapista, CRM 2986-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcos Dias Leão, hematologista e hemoterapista, CRM 2037-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Edlene Melo Reis do Nascimento, hematologista pediátrica, CRM 3741-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Felipe Costa de Andrade Marinho, intensivista, CRM 4897-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Flávio Ribeiro Dantas de Aguiar, nefrologista, CRM 4703-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Kleber Giovanni Luz, infectologista, CRM 2602-RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Roberto Duarte Galvão, cirurgião geral, CRM 2071-RN.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 RN 03
+
+I - responsável técnico: Henrique Eduardo Macedo Fonseca, hematologista e hemoterapista, CRM 2986-RN;
+
+II - membro: Marcos Dias Leão, hematologista e hemoterapista, CRM 2037-RN;
+
+III - membro: Edlene Melo Reis do Nascimento, hematologista pediátrica, CRM 3741-RN;
+
+IV - membro: Felipe Costa de Andrade Marinho, intensivista, CRM 4897-RN;
+
+V - membro: Flávio Ribeiro Dantas de Aguiar, nefrologista, CRM 4703-RN;
+
+VI - membro: Kleber Giovanni Luz, infectologista, CRM 2602-RN;
+
+VII - membro: Roberto Duarte Galvão, cirurgião geral, CRM 2071-RN.
 
 **Art. 3º** A renovação da autorização concedida por meio desta Portaria para o estabelecimento de saúde e a equipe especializada terá validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -33,196 +33,475 @@ COMPOSIÇÃO DOS ÓRGÃOS COLEGIADOS DO CARF
 
 I - Primeira Seção de Julgamento 1ª Turma CSRF - 9101
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Higino Ribeiro de Alencar</p><p>(Presidente do CARF)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO (Vice-Presidente do CARF)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edeli Pereira Bessa</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Brasil de Oliveira Pinto</p><p>(Presidente da 1ª Seção)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Adolfo dos Santos Mendes</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Tadeu Matosinho Machado</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciano Bernart</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Henrique Marotti Toselli</p><p>(Vice-Presidente da 1ª Seção)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Carolinha Maldonado Mendonça Kraljevic</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviani Aparecida Bacchmi</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Carlos Higino Ribeiro de Alencar<br>(Presidente do CARF) | Fazenda Nacional |
+| VAGO (Vice-Presidente do CARF) | Contribuintes |
+| Edeli Pereira Bessa | Fazenda Nacional |
+| Fernando Brasil de Oliveira Pinto<br>(Presidente da 1ª Seção) | Fazenda Nacional |
+| Guilherme Adolfo dos Santos Mendes | Fazenda Nacional |
+| Luiz Tadeu Matosinho Machado | Fazenda Nacional |
+| Luciano Bernart | Contribuintes - CNC |
+| Luis Henrique Marotti Toselli<br>(Vice-Presidente da 1ª Seção) | Contribuintes - CNI |
+| Maria Carolinha Maldonado Mendonça Kraljevic | Contribuintes - CNC |
+| Viviani Aparecida Bacchmi | Contribuintes - CNF |
 
 1ª Câmara da 1ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edeli Pereira Bessa (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Henrique Marotti Toselli (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Edeli Pereira Bessa (Presidente) | Fazenda Nacional |
+| Luis Henrique Marotti Toselli (Vice-Presidente) | Contribuintes - CNI |
 
 2ª Câmara da 1ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Adolfo dos santos Mendes (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviani Aparecida Bacchmi (Vice- Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p><p></p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Guilherme Adolfo dos santos Mendes (Presidente) | Fazenda Nacional |
+| Viviani Aparecida Bacchmi (Vice- Presidente) | Contribuintes - CNF |
 
 1ª Turma Ordinária da 2ª Câmara da 1ª Seção - 1201
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Evaristo Pinto (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fábio de Tarsis Gama Cordeiro</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fredy José Gomes de Albuquerque</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNT</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Alexandre Evaristo Pinto (Vice-Presidente) | Contribuintes - CNF |
+| Fábio de Tarsis Gama Cordeiro | Fazenda Nacional |
+| Fredy José Gomes de Albuquerque | Contribuintes - CNT |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>José Eduardo Genero Serra</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Issa Halah</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Neudson Cavalcante Albuquerque (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| José Eduardo Genero Serra | Fazenda Nacional |
+| --- | --- |
+| Lucas Issa Halah | Contribuintes - CNC |
+| Neudson Cavalcante Albuquerque (Presidente) | Fazenda Nacional |
 
 3ª Câmara da 1ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Brasil de Oliveira Pinto (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Carolina Maldonado Mendonça Kraljevic</p><p>(Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Fernando Brasil de Oliveira Pinto (Presidente) | Fazenda Nacional |
+| Maria Carolina Maldonado Mendonça Kraljevic<br>(Vice-Presidente) | Contribuintes - CNC |
 
 1ª Turma Ordinária da 3ª Câmara da 1ª Seção - 1301
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduardo Monteiro Cardoso</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iágaro Jung Martins</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Eduardo Dornelas Souza (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNSaúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lizandro Rodrigues de Sousa</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo José Luz de Macedo</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rafael Taranto Malheiros (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Eduardo Monteiro Cardoso | Contribuintes - CNF |
+| Iágaro Jung Martins | Fazenda Nacional |
+| José Eduardo Dornelas Souza (Vice-Presidente) | Contribuintes - CNSaúde |
+| Lizandro Rodrigues de Sousa | Fazenda Nacional |
+| Marcelo José Luz de Macedo | Contribuintes - CNI |
+| Rafael Taranto Malheiros (Presidente) | Fazenda Nacional |
 
 2ª Turma Ordinária da 3ª Câmara da 1ª Seção - 1302
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heldo Jorge dos Santos Pereira</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Angélica Echer Ferreira Feijó</p><p>(Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Henrique Silva Figueiredo (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sávio Salomão de Almeida Nóbrega</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wilson Kazumi Nakayama</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Heldo Jorge dos Santos Pereira | Contribuintes - CNF |
+| Marcelo Oliveira | Fazenda Nacional |
+| Maria Angélica Echer Ferreira Feijó<br>(Vice-Presidente) | Contribuintes - CNC |
+| Paulo Henrique Silva Figueiredo (Presidente) | Fazenda Nacional |
+| Sávio Salomão de Almeida Nóbrega | Contribuintes - CNC |
+| Wilson Kazumi Nakayama | Fazenda Nacional |
 
 4ª Câmara da 1ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Tadeu Matosinho Machado (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciano Bernart (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Luiz Tadeu Matosinho Machado (Presidente) | Fazenda Nacional |
+| Luciano Bernart (Vice-Presidente) | Contribuintes - CNC |
 
 1ª Turma Ordinária da 4ª Câmara da 1ª Seção - 1401
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Luis Ulrich Pinto</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNA</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| André Luis Ulrich Pinto | Contribuintes - CNA |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>André Severo Chaves</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cláudio de Andrade Camerano</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Ribeiro Silva (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Augusto Carvalho de Souza</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Augusto de Souza Gonçalves (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| André Severo Chaves | Contribuintes - CNC |
+| --- | --- |
+| Cláudio de Andrade Camerano | Fazenda Nacional |
+| Daniel Ribeiro Silva (Vice-Presidente) | Contribuintes - CNI |
+| Fernando Augusto Carvalho de Souza | Fazenda Nacional |
+| Luiz Augusto de Souza Gonçalves (Presidente) | Fazenda Nacional |
 
 2ª Turma Ordinária da 4ª Câmara da 1ª Seção - 1402
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessandro Bruno Macêdo Pinto</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Iabrudi Catunda</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jandir José Dalle Lucca (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maurício Novaes Ferreira</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Mateus Ciccone (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Piza di Giovanni</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Alessandro Bruno Macêdo Pinto | Contribuintes - CNI |
+| Alexandre Iabrudi Catunda | Fazenda Nacional |
+| Jandir José Dalle Lucca (Vice-Presidente) | Contribuintes - CNC |
+| Maurício Novaes Ferreira | Fazenda Nacional |
+| Paulo Mateus Ciccone (Presidente) | Fazenda Nacional |
+| Ricardo Piza di Giovanni | Contribuintes - CNI |
 
 1ª Turma Extraordinária da 1ª Seção - 1001
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Roberto Adelino da Silva</p><p>(Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rafael Zedral (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roney Sandro Freire Corrêa</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rycardo Henrique Magalhães de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| José Roberto Adelino da Silva<br>(Vice-Presidente) | Contribuintes - CNF |
+| Rafael Zedral (Presidente) | Fazenda Nacional |
+| Roney Sandro Freire Corrêa | Fazenda Nacional |
+| Rycardo Henrique Magalhães de Oliveira | Contribuintes - CNC |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
 
 2ª Turma Extraordinária da 1ª Seção - 1002
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ailton Neves da Silva (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fellipe Honório Rodrigues da Costa (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fenelon Moscoso de Almeida</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Miriam Costa Faccin</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Ailton Neves da Silva (Presidente) | Fazenda Nacional |
+| Fellipe Honório Rodrigues da Costa (Vice-Presidente) | Contribuintes - CNI |
+| Fenelon Moscoso de Almeida | Fazenda Nacional |
+| Miriam Costa Faccin | Contribuintes - CNC |
+| VAGO | Contribuintes |
+| VAGO | Fazenda Nacional |
 
 3ª Turma Extraordinária da 1ª Seção - 1003
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carmen Ferreira Saraiva (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gustavo de Oliveira Machado</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Márcio Avito Ribeiro Faria</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mauritânia Elvira de Sousa Mendonça</p><p>(Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNSaúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Carmen Ferreira Saraiva (Presidente) | Fazenda Nacional |
+| Gustavo de Oliveira Machado | Contribuintes - CNI |
+| Márcio Avito Ribeiro Faria | Fazenda Nacional |
+| Mauritânia Elvira de Sousa Mendonça<br>(Vice-Presidente) | Contribuintes - CNSaúde |
+| VAGO | Contribuintes |
+| VAGO | Fazenda Nacional |
 
 4ª Turma Extraordinária da 1ª Seção - 1004
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diljesse de Moura Pessoa de Vasconcelos Filho</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Efigênio de Freitas Júnior (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Beltcher da Silva</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Henrique Nimer Chamas</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itamar Artur Magalhães Alves Ruga</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jeferson Teodorovicz (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Diljesse de Moura Pessoa de Vasconcelos Filho | Contribuintes - CNI |
+| Efigênio de Freitas Júnior (Presidente) | Fazenda Nacional |
+| Fernando Beltcher da Silva | Fazenda Nacional |
+| Henrique Nimer Chamas | Contribuintes - CNC |
+| Itamar Artur Magalhães Alves Ruga | Fazenda Nacional |
+| Jeferson Teodorovicz (Vice-Presidente) | Contribuintes - CNI |
 
 5ª Turma Extraordinária da 1ª Seção - 1005
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
 
 II- Segunda Seção de Julgamento
 
 2ª Turma CSRF - 9202
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Higino Ribeiro de Alencar</p><p>(Presidente do CARF)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO (Vice-Presidente do CARF)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regis Xavier Holanda (Presidente da 2ª Seção)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sheila Aires Cartaxo Gomes</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mário Hermes Soares Campos</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Carlos Higino Ribeiro de Alencar<br>(Presidente do CARF) | Fazenda Nacional |
+| VAGO (Vice-Presidente do CARF) | Contribuintes |
+| Regis Xavier Holanda (Presidente da 2ª Seção) | Fazenda Nacional |
+| Sheila Aires Cartaxo Gomes | Fazenda Nacional |
+| Mário Hermes Soares Campos | Fazenda Nacional |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Maurício Nogueira Righetti</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ludmila Mara Monteiro de Oliveira</p><p>(Vice-Presidente da 2ª Seção)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CUT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Monteiro Loureiro Amorim</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leonam Rocha de Medeiros</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Melo Leal</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| Maurício Nogueira Righetti | Fazenda Nacional |
+| --- | --- |
+| Ludmila Mara Monteiro de Oliveira<br>(Vice-Presidente da 2ª Seção) | Contribuintes - CUT |
+| Rodrigo Monteiro Loureiro Amorim | Contribuintes - CNI |
+| Leonam Rocha de Medeiros | Contribuintes - CNI |
+| Fernanda Melo Leal | Contribuintes - CNC |
 
 1ª Câmara da 2ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maurício Nogueira Righetti (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leonam Rocha de Medeiros (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Maurício Nogueira Righetti (Presidente) | Fazenda Nacional |
+| Leonam Rocha de Medeiros (Vice-Presidente) | Contribuintes - CNI |
 
 2ª Câmara da 2ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regis Xavier Holanda (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ludmila Mara Monteiro de Oliveira</p><p>(Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CUT</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Regis Xavier Holanda (Presidente) | Fazenda Nacional |
+| Ludmila Mara Monteiro de Oliveira<br>(Vice-Presidente) | Contribuintes - CUT |
 
 1ª Turma Ordinária da 2ª Câmara da 2ª Seção - 2201
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Fagundes de Paula</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CSB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Débora Fófano dos Santos</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thiago Álvares Feital (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Gomes Favacho</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisco Nogueira Guarita</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco Aurélio de Oliveira Barbosa (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Carlos Eduardo Fagundes de Paula | Contribuintes - CSB |
+| Débora Fófano dos Santos | Fazenda Nacional |
+| Thiago Álvares Feital (Vice-Presidente) | Contribuintes - CNI |
+| Fernando Gomes Favacho | Contribuintes - CNC |
+| Francisco Nogueira Guarita | Fazenda Nacional |
+| Marco Aurélio de Oliveira Barbosa (Presidente) | Fazenda Nacional |
 
 2ª Turma Ordinária da 2ª Câmara da 2ª Seção - 2202
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alfredo Jorge Madeira Rosa</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Ricardo Fahrion Nüske</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Milton da Silva Risso</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sara Maria de Almeida Carneiro Silva</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sônia de Queiroz Accioly (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thiago Buschinelli Sorrentino (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNA</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Alfredo Jorge Madeira Rosa | Fazenda Nacional |
+| João Ricardo Fahrion Nüske | Contribuintes - CNI |
+| Marcelo Milton da Silva Risso | Contribuintes - CNC |
+| Sara Maria de Almeida Carneiro Silva | Fazenda Nacional |
+| Sônia de Queiroz Accioly (Presidente) | Fazenda Nacional |
+| Thiago Buschinelli Sorrentino (Vice-Presidente) | Contribuintes - CNA |
 
 3ª Câmara da 2ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mário Hermes Soares Campos (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Monteiro Loureiro Amorim</p><p>(Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Mário Hermes Soares Campos (Presidente) | Fazenda Nacional |
+| Rodrigo Monteiro Loureiro Amorim<br>(Vice-Presidente) | Contribuintes - CNI |
 
 1ª Turma Ordinária da 3ª Câmara da 2ª Seção - 2301
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angélica Carolina Oliveira Duarte Toledo</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flávia Lilian Selmer Dias</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Maurício Vital (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mônica Renata Mello Ferreira Stoll</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Kaeda Bulara de Andrade</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wesley Rocha (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Angélica Carolina Oliveira Duarte Toledo | Contribuintes - CNI |
+| Flávia Lilian Selmer Dias | Fazenda Nacional |
+| João Maurício Vital (Presidente) | Fazenda Nacional |
+| Mônica Renata Mello Ferreira Stoll | Fazenda Nacional |
+| Vanessa Kaeda Bulara de Andrade | Contribuintes - CNF |
+| Wesley Rocha (Vice-Presidente) | Contribuintes - CNC |
 
 4ª Câmara da 2ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sheila Aires Cartaxo Gomes (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Melo Leal (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Sheila Aires Cartaxo Gomes (Presidente) | Fazenda Nacional |
+| Fernanda Melo Leal (Vice-Presidente) | Contribuintes - CNC |
 
 1ª Turma Ordinária da 4ª Câmara da 2ª Seção - 2401
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Carolina Silva Barbosa</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - FS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Paes de Barros Geraldi</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Luis Hentsch Benjamin Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Márcio Bittes</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matheus Soares Leite (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Miriam Denise Xavier (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Ana Carolina Silva Barbosa | Contribuintes - FS |
+| Guilherme Paes de Barros Geraldi | Contribuintes - CNC |
+| José Luis Hentsch Benjamin Pinheiro | Fazenda Nacional |
+| José Márcio Bittes | Fazenda Nacional |
+| Matheus Soares Leite (Vice-Presidente) | Contribuintes - CNT |
+| Miriam Denise Xavier (Presidente) | Fazenda Nacional |
 
 2ª Turma Ordinária da 4ª Câmara da 2ª Seção - 2402
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Cláudia Borges de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diogo Cristian Denny</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisco Ibiapino Luz (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gregório Rechmann Junior (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNA</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Ana Cláudia Borges de Oliveira | Contribuintes - CNC |
+| Diogo Cristian Denny | Fazenda Nacional |
+| Francisco Ibiapino Luz (Presidente) | Fazenda Nacional |
+| Gregório Rechmann Junior (Vice-Presidente) | Contribuintes - CNA |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Duarte Firmino</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Rigo Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CTB</p></td>     </tr>    </tbody>   </table>
+| Rodrigo Duarte Firmino | Fazenda Nacional |
+| --- | --- |
+| Rodrigo Rigo Pinheiro | Contribuintes - CTB |
 
 1ª Turma Extraordinária da 2ª Seção - 2001
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Honório Albuquerque de Brito (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maurício Dalri Timm do Valle</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Alexandre Lazaro Pinto (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wilsom de Moraes Filho</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Honório Albuquerque de Brito (Presidente) | Fazenda Nacional |
+| Maurício Dalri Timm do Valle | Contribuintes - CNI |
+| Rodrigo Alexandre Lazaro Pinto (Vice-Presidente) | Contribuintes - CNC |
+| VAGO | Contribuintes |
+| VAGO | Fazenda Nacional |
+| Wilsom de Moraes Filho | Fazenda Nacional |
 
 2ª Turma Extraordinária da 2ª Seção - 2002
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gleison Pimenta Sousa</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo de Sousa Sáteles (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Freitas de Souza Costa (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Gleison Pimenta Sousa | Fazenda Nacional |
+| Marcelo de Sousa Sáteles (Presidente) | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| Marcelo Freitas de Souza Costa (Vice-Presidente) | Contribuintes - CNC |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
 
 3ª Turma Extraordinária da 2ª Seção - 2003
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cleber Ferreira Nunes Leite</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Chiavegatto de Lima (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wilderson Botto (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Cleber Ferreira Nunes Leite | Fazenda Nacional |
+| Ricardo Chiavegatto de Lima (Presidente) | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
+| Wilderson Botto (Vice-Presidente) | Contribuintes - CNF |
 
 4ª Turma Extraordinária da 2ª Seção - 2004
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| VAGO | Contribuintes |
+| --- | --- |
+| VAGO | Contribuintes |
 
 5ª Turma Extraordinária da 2ª Seção - 2005
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
 
 II - Terceira Seção de Julgamento 3ª Turma CSRF - 9303
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Higino Ribeiro de Alencar</p><p>(Presidente do CARF)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO (Vice-Presidente do CARF)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO (Vice-Presidente da 3ª Seção)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liziane Angelotti Meira (Presidente da 3ª Seção)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosaldo Trevisan</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oswaldo Gonçalves de Castro Neto</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinícius Guimarães</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tatiana Josefovicz Belisário</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gilson Macedo Rosenburg Filho</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Freitas Costa</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNT</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Carlos Higino Ribeiro de Alencar<br>(Presidente do CARF) | Fazenda Nacional |
+| VAGO (Vice-Presidente do CARF) | Contribuintes |
+| VAGO (Vice-Presidente da 3ª Seção) | Contribuintes |
+| Liziane Angelotti Meira (Presidente da 3ª Seção) | Fazenda Nacional |
+| Rosaldo Trevisan | Fazenda Nacional |
+| Oswaldo Gonçalves de Castro Neto | Contribuintes - CNC |
+| Vinícius Guimarães | Fazenda Nacional |
+| Tatiana Josefovicz Belisário | Contribuintes - CNF |
+| Gilson Macedo Rosenburg Filho | Fazenda Nacional |
+| Alexandre Freitas Costa | Contribuintes - CNT |
 
 1ª Câmara da 3ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gilson Macedo Rosenburg Filho (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tatiana Josefovicz Belisário (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Gilson Macedo Rosenburg Filho (Presidente) | Fazenda Nacional |
+| Tatiana Josefovicz Belisário (Vice-Presidente) | Contribuintes - CNF |
 
 2ª Câmara da 3ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinícius Guimarães (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Vinícius Guimarães (Presidente) | Fazenda Nacional |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Oswaldo Gonçalves de Castro Neto</p><p>(Vice- Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| Oswaldo Gonçalves de Castro Neto<br>(Vice- Presidente) | Contribuintes - CNC |
+| --- | --- |
 
 1ª Turma Ordinária da 2ª Câmara da 3ª Seção - 3201
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Paula Pedrosa Giglio</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Helcio Lafetá Reis (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joana Maria de Oliveira Guimarães</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Márcio Robson Costa (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mateus Soares de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Sierra Fernandes</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Ana Paula Pedrosa Giglio | Fazenda Nacional |
+| Helcio Lafetá Reis (Presidente) | Fazenda Nacional |
+| Joana Maria de Oliveira Guimarães | Contribuintes - CNC |
+| Márcio Robson Costa (Vice-Presidente) | Contribuintes - CNF |
+| Mateus Soares de Oliveira | Contribuintes - CNC |
+| Ricardo Sierra Fernandes | Fazenda Nacional |
 
 3ª Câmara da 3ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liziane Angelotti Meira (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Freitas Costa (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNT</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Liziane Angelotti Meira (Presidente) | Fazenda Nacional |
+| Alexandre Freitas Costa (Vice-Presidente) | Contribuintes - CNT |
 
 1ª Turma Ordinária da 3ª Câmara da 3ª Seção - 3301
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juciléia de Souza Lima</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laércio Cruz Uliana Júnior (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Lorenzon Yunan Gassibe (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wagner Mota Momesso de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Contribuintes |
+| Juciléia de Souza Lima | Contribuintes - CNC |
+| Laércio Cruz Uliana Júnior (Vice-Presidente) | Contribuintes - CNI |
+| Rodrigo Lorenzon Yunan Gassibe (Presidente) | Fazenda Nacional |
+| Wagner Mota Momesso de Oliveira | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
 
 2ª Turma Ordinária da 3ª Câmara da 3ª Seção - 3302
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aniello Miranda Aufiero Júnior</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Celso José Ferreira de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denise Madalena Green</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flávio José Passos Coelho (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Renato Pereira de Deus (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariel Orsi Gameiro</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Aniello Miranda Aufiero Júnior | Fazenda Nacional |
+| Celso José Ferreira de Oliveira | Fazenda Nacional |
+| Denise Madalena Green | Contribuintes - CNI |
+| Flávio José Passos Coelho (Presidente) | Fazenda Nacional |
+| José Renato Pereira de Deus (Vice-Presidente) | Contribuintes - CNC |
+| Mariel Orsi Gameiro | Contribuintes - CNC |
 
 4ª Câmara da 3ª Seção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosaldo Trevisan (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Rosaldo Trevisan (Presidente) | Fazenda Nacional |
+| VAGO (Vice-Presidente) | Contribuintes |
 
 1ª Turma Ordinária da 4ª Câmara da 3ª Seção - 3401
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Roberto da Silva (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matheus Schwertner Ziccarelli Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renan Gomes Rego</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sabrina Coutinho Barbosa (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Contribuintes |
+| Marcos Roberto da Silva (Presidente) | Fazenda Nacional |
+| Matheus Schwertner Ziccarelli Rodrigues | Contribuintes - CNC |
+| Renan Gomes Rego | Fazenda Nacional |
+| Sabrina Coutinho Barbosa (Vice-Presidente) | Contribuintes - CNC |
+| VAGO | Fazenda Nacional |
 
 2ª Turma Ordinária da 4ª Câmara da 3ª Seção - 3402
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anna Dolores Barros de Oliveira Sá Malta</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cynthia Elena de Campos (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jorge Luís Cabral</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lázaro Antônio Souza Soares</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marina Righi Rodrigues Lara</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedro Sousa Bispo (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Anna Dolores Barros de Oliveira Sá Malta | Contribuintes - CNI |
+| Cynthia Elena de Campos (Vice-Presidente) | Contribuintes - CNC |
+| Jorge Luís Cabral | Fazenda Nacional |
+| Lázaro Antônio Souza Soares | Fazenda Nacional |
+| Marina Righi Rodrigues Lara | Contribuintes - CNI |
+| Pedro Sousa Bispo (Presidente) | Fazenda Nacional |
 
 1ª Turma Extraordinária da 3ª Seção - 3001
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João José Schini Norbiato (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wilson Antonio Souza Corrêa (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisca Elizabeth Barreto</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laura Baptista Borges</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Minoru Takii</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| João José Schini Norbiato (Presidente) | Fazenda Nacional |
+| Wilson Antonio Souza Corrêa (Vice-Presidente) | Contribuintes - CNC |
+| Francisca Elizabeth Barreto | Fazenda Nacional |
+| Laura Baptista Borges | Contribuintes - CNF |
+| Bruno Minoru Takii | Contribuintes - CNI |
+| VAGO | Fazenda Nacional |
 
 2ª Turma Extraordinária da 3ª Seção - 3002
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| VAGO | Fazenda Nacional |
+| --- | --- |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
 
 3ª Turma Extraordinária da 3ª Seção - 3003
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Antônio Borges (Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Keli Campos de Lima</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Onízia de Miranda Aguiar Pignataro (Vice-Presidente)</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Rocha de Holanda Coutinho</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>George da Silva Santos</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes - CNF</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| Marcos Antônio Borges (Presidente) | Fazenda Nacional |
+| Keli Campos de Lima | Contribuintes - CNT |
+| Onízia de Miranda Aguiar Pignataro (Vice-Presidente) | Contribuintes - CNC |
+| Ricardo Rocha de Holanda Coutinho | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| George da Silva Santos | Contribuintes - CNF |
 
 4ª Turma Extraordinária da 3ª Seção - 3004
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
 
 5ª Turma Extraordinária da 3ª Seção - 3005
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>     </tr>    </tbody>   </table>
+| NOME | REPRESENTAÇÃO |
+| --- | --- |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Fazenda Nacional |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |
+| VAGO | Contribuintes |

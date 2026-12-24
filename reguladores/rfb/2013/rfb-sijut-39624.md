@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39624"
-sha256_texto: "5f12c9481dca3ab8f71ab95881902d6b92512e4d4759c3a5bb67f0ceb687e6d0"
+sha256_texto: "3f502ed3c709d198349ca1c647ff2e20d6b918f2e47fd54407e4cce09d18c1b5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 3, de 14 de fevereiro de 2013
@@ -25,7 +25,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura - REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>   <tr>    <td>    <p>Nome empresarial </p>    </td>    <td>    <p>COMPANHIA ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE    ENERGIA ELÉTRICA - CEEE-GT</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>92.715.812/0001-31 </p>    </td>   </tr>   <tr>    <td>    <p>Número da Matrícula CEI </p>    </td>    <td>    <p>-</p>    </td>   </tr>   <tr>    <td>    <p>Nome do projeto </p>    </td>    <td>    <p>Projeto de Reforços e Melhorias em Instalações de    Transmissão de Energia Elétrica, </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>composto por: </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>I - Subestação Campo Bom </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>II - Subestação Ijuí </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>III - Subestação Nova Prata 2 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>IV - Subestação Quinta </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>V - Linha de Transmissão, em 69 kV, Lajeado 2 -    Lajeado 1 C1/C2 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>VI - Subestação Porto Alegre 13 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>VII - Subestação Bagé 2 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>VIII - Subestação Eldorado do Sul </p>    </td>   </tr>   <tr>    <td>    <p>Número da portaria de aprovação do projeto </p>    </td>    <td>    <p>Portaria MME nº 43, de 07/02/12 </p>    </td>   </tr>   <tr>    <td>    <p>Setor de infra-estrutura favorecido </p>    </td>    <td>    <p>Energia </p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução da obra </p>    </td>    <td>    <p>20/02/2012 a 20/12/2013 </p>    </td>   </tr>  </table>
+| Nome empresarial | COMPANHIA ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA ELÉTRICA - CEEE-GT |
+| --- | --- |
+| CNPJ | 92.715.812/0001-31 |
+| Número da Matrícula CEI | - |
+| Nome do projeto | Projeto de Reforços e Melhorias em Instalações de Transmissão de Energia Elétrica, |
+|  | composto por: |
+|  | I - Subestação Campo Bom |
+|  | II - Subestação Ijuí |
+|  | III - Subestação Nova Prata 2 |
+|  | IV - Subestação Quinta |
+|  | V - Linha de Transmissão, em 69 kV, Lajeado 2 - Lajeado 1 C1/C2 |
+|  | VI - Subestação Porto Alegre 13 |
+|  | VII - Subestação Bagé 2 |
+|  | VIII - Subestação Eldorado do Sul |
+| Número da portaria de aprovação do projeto | Portaria MME nº 43, de 07/02/12 |
+| Setor de infra-estrutura favorecido | Energia |
+| Prazo estimado para execução da obra | 20/02/2012 a 20/12/2013 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

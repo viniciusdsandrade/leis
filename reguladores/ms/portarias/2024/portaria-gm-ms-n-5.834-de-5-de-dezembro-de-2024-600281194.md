@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500000</p></td>      <td rowspan="1" colspan="1"><p>Antônio João</p></td>      <td rowspan="1" colspan="1"><p>2376806</p></td>      <td rowspan="1" colspan="1"><p>estadual</p></td>      <td rowspan="1" colspan="1"><p>Hospital Doutor Altair de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 2.726 de 18/10/2019</p></td>      <td rowspan="1" colspan="1"><p>R$ 148.500,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÃO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500000 | Antônio João | 2376806 | estadual | Hospital Doutor Altair de Oliveira | Portaria GM/MS nº 2.726 de 18/10/2019 | R$ 148.500,00 |

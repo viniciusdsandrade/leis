@@ -49,4 +49,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>9891943</p></td><td><p>ESTADUAL</p></td><td><p>120962</p></td><td><p>AEROMÉDICO</p></td><td><p>NÃO</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>116.652,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | 9891943 | ESTADUAL | 120962 | AEROMÉDICO | NÃO | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 116.652,00 |

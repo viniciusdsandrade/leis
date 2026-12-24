@@ -23,11 +23,15 @@ O VICE-REITOR, NO EXERCÍCIO DA REITORIA, DA UNIVERSIDADE FEDERAL DO DELTA DO PA
 
 I - ÁREA DE CIÊNCIA DA COMPUTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>      <td rowspan="1" colspan="1"><p>LEINYLSON FONTINELE PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>Habilitado/Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º lugar | LEINYLSON FONTINELE PEREIRA | Habilitado/Classificado |
 
 II - ÁREA DE MATEMÁTICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>      <td rowspan="1" colspan="1"><p>SÉRGIO MADEIRA RIBEIRO JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>Habilitado/Classificado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º lugar | SÉRGIO MADEIRA RIBEIRO JÚNIOR | Habilitado/Classificado |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

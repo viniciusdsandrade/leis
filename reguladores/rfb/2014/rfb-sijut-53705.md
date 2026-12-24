@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53705"
-sha256_texto: "f987509c4adf79764347c69392b105c7965724da8e9ed4cae5e91751122435f0"
+sha256_texto: "2d86c09c7a1ead076a44c28c5aa3d917d225a32ff51d5a3f26a34b82a6435af0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 84, de 26 de junho de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.025.215/0001-92</p>  		</td>  		<td>  			<p>77.797.793/0001-46</p>  		</td>  	</tr>  </table>
+| 02.025.215/0001-92 | 77.797.793/0001-46 |
+| --- | --- |
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>000.496.899-91  			  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+000.496.899-91

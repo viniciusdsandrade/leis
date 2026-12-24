@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2469/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2469/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2469"
-sha256_texto: "fdf920a8e1edaf899e5d3582868d4d6f4bb7c52101af0d7784cdeeb737add3f7"
+sha256_texto: "90cca6593347bd01a53e7b21c0517a7bb20d9d3156dcc00062fda2fc444ed332"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 90, de 5 de julho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 6, 7 e 8 de julho d
 
 DIA Cr$ 06/07/93 33.942,57 07/07/93 34.349,78 08/07/93 34.761,88
 
-<table>        <tbody>          <tr>            <td>                           DIA                       Cr$                          06/07/93                 33.942,57                          07/07/93                 34.349,78                          08/07/93                 34.761,88            </td>          </tr>        </tbody>      </table>
+DIA Cr$ 06/07/93 33.942,57 07/07/93 34.349,78 08/07/93 34.761,88
 
 OSIRIS DE AZEVEDO LOPES FILHO

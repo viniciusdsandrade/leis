@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68415/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68415/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68415"
-sha256_texto: "9ef947221c47f07cc6ae1ceaa8b6cd8cde9cae9c6ca551b9f29ca7beba283ca0"
+sha256_texto: "2403d25a7248ebaec6b1df9c775c9b57b0a7a51a120c285d90abd3b538945b3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 11, de 6 de outubro de 2015
@@ -25,11 +25,21 @@ O ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>327.119.248-07</p>  		</td>  		<td>  			<p>JOYCE  			GARRIDO PARIZ</p>  		</td>  		<td>  			<p>10314.726055/2015-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>388.352.558-80</p>  		</td>  		<td>  			<p>EDNEIA  			ROSA PAVAO</p>  		</td>  		<td>  			<p>10314.726056/2015-01   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>263.674.268-92</p>  		</td>  		<td>  			<p>WILLIAM  			FALZOI</p>  		</td>  		<td>  			<p>10314.726086/2015-17   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>385.082.648-10</p>  		</td>  		<td>  			<p>ALINE  			RAMIRES DA SILVA</p>  		</td>  		<td>  			<p>10314.726149/2015-27   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>225.958.128-58</p>  		</td>  		<td>  			<p>ALEXANDRE  			ZYRIANOFF   			</p>  		</td>  		<td>  			<p>10314.726154/2015-30  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>413.506.658-51</p>  		</td>  		<td>  			<p>THAIS  			DOS SANTOS</p>  		</td>  		<td>  			<p>10314.726382/2015-18   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>310.585.728-14</p>  		</td>  		<td>  			<p>LEANDRO  			GIJON NOGUEIRA</p>  		</td>  		<td>  			<p>10314.726470/2015-10   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 327.119.248-07 | JOYCE GARRIDO PARIZ | 10314.726055/2015-58 |
+| 388.352.558-80 | EDNEIA ROSA PAVAO | 10314.726056/2015-01 |
+| 263.674.268-92 | WILLIAM FALZOI | 10314.726086/2015-17 |
+| 385.082.648-10 | ALINE RAMIRES DA SILVA | 10314.726149/2015-27 |
+| 225.958.128-58 | ALEXANDRE ZYRIANOFF | 10314.726154/2015-30 |
+| 413.506.658-51 | THAIS DOS SANTOS | 10314.726382/2015-18 |
+| 310.585.728-14 | LEANDRO GIJON NOGUEIRA | 10314.726470/2015-10 |
 
 2\. Cancelar, no Registro de Despachantes Aduaneiros, as seguintes inscrições, em virtude de falecimento:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>397.113.078-04</p>  		</td>  		<td>  			<p>CARLOS  			ALBERTO DE MATTOS</p>  		</td>  		<td>  			<p>10314.726413/2015-22   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 397.113.078-04 | CARLOS ALBERTO DE MATTOS | 10314.726413/2015-22 |
 
 MARCELO BORTOLOTI WETLER
 

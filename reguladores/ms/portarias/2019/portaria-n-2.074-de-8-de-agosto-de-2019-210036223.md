@@ -49,6 +49,37 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>eSF com credenciamento automático</p></td><td><p>Total de eSF credenciada*</p></td></tr><tr><td><p>AM</p></td><td><p>Manaus</p></td><td><p>130260</p></td><td><p>5</p></td><td><p>292</p></td></tr><tr><td><p>CE</p></td><td><p>Juazeiro do Norte</p></td><td><p>230730</p></td><td><p>1</p></td><td><p>75</p></td></tr><tr><td><p>ES</p></td><td><p>Ecoporanga</p></td><td><p>320210</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>GO</p></td><td><p>Novo Gama</p></td><td><p>521523</p></td><td><p>4</p></td><td><p>19</p></td></tr><tr><td><p>MG</p></td><td><p>Sabará</p></td><td><p>315670</p></td><td><p>3</p></td><td><p>18</p></td></tr><tr><td><p>MG</p></td><td><p>Santos Dumont</p></td><td><p>316070</p></td><td><p>3</p></td><td><p>13</p></td></tr><tr><td><p>MG</p></td><td><p>São Tiago</p></td><td><p>316500</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>MT</p></td><td><p>Canarana</p></td><td><p>510270</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>PA</p></td><td><p>Afuá</p></td><td><p>150030</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>PA</p></td><td><p>Irituia</p></td><td><p>150350</p></td><td><p>1</p></td><td><p>9</p></td></tr><tr><td><p>PR</p></td><td><p>Ramilândia</p></td><td><p>412125</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>PR</p></td><td><p>Toledo</p></td><td><p>412770</p></td><td><p>1</p></td><td><p>19</p></td></tr><tr><td><p>RJ</p></td><td><p>Campos dos Goytacazes</p></td><td><p>330100</p></td><td><p>1</p></td><td><p>26</p></td></tr><tr><td><p>RO</p></td><td><p>Candeias do Jamari</p></td><td><p>110080</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>RO</p></td><td><p>Rolim de Moura</p></td><td><p>110028</p></td><td><p>1</p></td><td><p>13</p></td></tr><tr><td><p>RR</p></td><td><p>Amajari</p></td><td><p>140002</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>RS</p></td><td><p>Camaquã</p></td><td><p>430350</p></td><td><p>7</p></td><td><p>7</p></td></tr><tr><td><p>RS</p></td><td><p>Maquiné</p></td><td><p>431177</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>RS</p></td><td><p>Viamão</p></td><td><p>432300</p></td><td><p>1</p></td><td><p>35</p></td></tr><tr><td><p>SP</p></td><td><p>Araçoiaba da Serra</p></td><td><p>350290</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>SP</p></td><td><p>Bananal</p></td><td><p>350490</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>SP</p></td><td><p>Guarujá</p></td><td><p>351870</p></td><td><p>1</p></td><td><p>43</p></td></tr><tr><td><p>SP</p></td><td><p>Itanhaém</p></td><td><p>352210</p></td><td><p>1</p></td><td><p>24</p></td></tr><tr><td><p>SP</p></td><td><p>Jandira</p></td><td><p>352500</p></td><td><p>1</p></td><td><p>16</p></td></tr><tr><td><p>SP</p></td><td><p>Miracatu</p></td><td><p>352990</p></td><td><p>1</p></td><td><p>10</p></td></tr><tr><td><p>SP</p></td><td><p>Osasco</p></td><td><p>353440</p></td><td><p>30</p></td><td><p>34</p></td></tr><tr><td><p>SP</p></td><td><p>Ribeirão Branco</p></td><td><p>354300</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>SP</p></td><td><p>Ribeirão Pires</p></td><td><p>354330</p></td><td><p>4</p></td><td><p>14</p></td></tr><tr><td><p>SP</p></td><td><p>Rio Grande da Serra</p></td><td><p>354410</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>TOTAL</p></td><td><p>82</p></td><td><p>726</p></td></tr></table>
+| UF | Município | IBGE | eSF com credenciamento automático | Total de eSF credenciada\* |
+| --- | --- | --- | --- | --- |
+| AM | Manaus | 130260 | 5 | 292 |
+| CE | Juazeiro do Norte | 230730 | 1 | 75 |
+| ES | Ecoporanga | 320210 | 1 | 8 |
+| GO | Novo Gama | 521523 | 4 | 19 |
+| MG | Sabará | 315670 | 3 | 18 |
+| MG | Santos Dumont | 316070 | 3 | 13 |
+| MG | São Tiago | 316500 | 1 | 4 |
+| MT | Canarana | 510270 | 1 | 6 |
+| PA | Afuá | 150030 | 0 | 3 |
+| PA | Irituia | 150350 | 1 | 9 |
+| PR | Ramilândia | 412125 | 1 | 2 |
+| PR | Toledo | 412770 | 1 | 19 |
+| RJ | Campos dos Goytacazes | 330100 | 1 | 26 |
+| RO | Candeias do Jamari | 110080 | 1 | 8 |
+| RO | Rolim de Moura | 110028 | 1 | 13 |
+| RR | Amajari | 140002 | 1 | 5 |
+| RS | Camaquã | 430350 | 7 | 7 |
+| RS | Maquiné | 431177 | 1 | 3 |
+| RS | Viamão | 432300 | 1 | 35 |
+| SP | Araçoiaba da Serra | 350290 | 1 | 6 |
+| SP | Bananal | 350490 | 1 | 4 |
+| SP | Guarujá | 351870 | 1 | 43 |
+| SP | Itanhaém | 352210 | 1 | 24 |
+| SP | Jandira | 352500 | 1 | 16 |
+| SP | Miracatu | 352990 | 1 | 10 |
+| SP | Osasco | 353440 | 30 | 34 |
+| SP | Ribeirão Branco | 354300 | 1 | 4 |
+| SP | Ribeirão Pires | 354330 | 4 | 14 |
+| SP | Rio Grande da Serra | 354410 | 6 | 6 |
+| TOTAL | 82 | 726 |  |  |
 
 \* Considera o credenciamento autorizado na respectiva portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

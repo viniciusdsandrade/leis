@@ -23,6 +23,8 @@ O DIRETOR DO DEPARTAMENTO DE INOVAÇÃO, REGULAMENTAÇÃO E FISCALIZAÇÃO, no u
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01250.063482/2017</p></td>      <td rowspan="1" colspan="1"><p>Conselho Comunitário de Radiodifusão Campestre</p></td>      <td rowspan="1" colspan="1"><p>RADCOM</p></td>      <td rowspan="1" colspan="1"><p>Campestre</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>667,90</p></td>      <td rowspan="1" colspan="1"><p>Art. 40, XIII, do Decreto nº 2.615/98.</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 4375 de 08/03/2022</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 294/2015</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Valor (R$) | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01250.063482/2017 | Conselho Comunitário de Radiodifusão Campestre | RADCOM | Campestre | MG | Multa | 667,90 | Art. 40, XIII, do Decreto nº 2.615/98. | Portaria DEIRF n° 4375 de 08/03/2022 | Portaria MC n° 112/2013<br>Portaria MC n° 294/2015 |
 
 OTAVIO VIEGAS CAIXETA

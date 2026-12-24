@@ -33,4 +33,9 @@ NÍSIA TRINDADE LIMA
 
 ALTERAÇÃO QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MINISTÉRIO DA SAÚDE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>SITUAÇÃO ATUAL</p></td>      <td rowspan="1" colspan="4"><p>SITUAÇÃO NOVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inovação em Saúde Digital</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inovação em Saúde Digital</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Telessaúde</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Telessaúde</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">SITUAÇÃO ATUAL</td><td colspan="4">SITUAÇÃO NOVA</td></tr>
+<tr><td>Coordenação-Geral de Inovação em Saúde Digital</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td><td>Coordenação-Geral de Inovação em Saúde Digital</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>Coordenação-Geral de Telessaúde</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td><td>Coordenação-Geral de Telessaúde</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+</table>

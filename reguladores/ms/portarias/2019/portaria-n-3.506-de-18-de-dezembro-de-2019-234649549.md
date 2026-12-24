@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>Recurso mensal (Dedução)</p></td><td><p>Recurso Total para restituição (junho outubro de 2019)</p></td></tr><tr><td><p>PR</p></td><td><p>410855</p></td><td><p>Godoy Moreira</p></td><td><p>Municipal</p></td><td><p>Portaria nº 2.759/GM/MS, de 12 de dezembro de 2014.</p></td><td><p>R$ 7.500,00</p></td><td><p>R$ 37.500,00</p></td></tr></table>
+| UF | CÓDIGO | MUNICÍPIO | GESTÃO | PORTARIA DE HABILITAÇÃO | Recurso mensal (Dedução) | Recurso Total para restituição (junho outubro de 2019) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 410855 | Godoy Moreira | Municipal | Portaria nº 2.759/GM/MS, de 12 de dezembro de 2014. | R$ 7.500,00 | R$ 37.500,00 |

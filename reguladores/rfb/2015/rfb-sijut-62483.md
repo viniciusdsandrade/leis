@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62483/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62483/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62483"
-sha256_texto: "4c080269d0f24915f52337fde6cea26c032f495027b609ee06a0bebe43257164"
+sha256_texto: "4ca0d013d59e5b465b855d2af8487daf6ec89307bb3397ae0b68eceace902f5e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 2, de 24 de março de 2015
@@ -25,11 +25,15 @@ O INSPETOR CHEFE ADJUNTO DA IRFBHE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM
 
 **Art. 1º** Excluído do Cadastro de Ajudante de Despachante Aduaneiro, a pedido, por ter sido aprovado para o cargo, de Despachante Aduaneiro razão de Concurso ESAF, o abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/REGISTRO</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carlos  			Eduardo da Silva</p>  		</td>  		<td>  			<p>6A/001494</p>  		</td>  		<td>  			<p>10680.720825/2015-81</p>  		</td>  	</tr>  </table>
+| NOME | CPF/REGISTRO | Nº PROCESSO |
+| --- | --- | --- |
+| Carlos Eduardo da Silva | 6A/001494 | 10680.720825/2015-81 |
 
 **Art. 2º** Incluir no Cadastro de Despachante Aduaneiro, a pedido:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/REGISTRO</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carlos  			Eduardo da Silva</p>  		</td>  		<td>  			<p>044.027.006-55</p>  		</td>  		<td>  			<p>10680.720825/2015-81</p>  		</td>  	</tr>  </table>
+| NOME | CPF/REGISTRO | Nº PROCESSO |
+| --- | --- | --- |
+| Carlos Eduardo da Silva | 044.027.006-55 | 10680.720825/2015-81 |
 
 ORLANDO SOARES DOS SANTOS
 

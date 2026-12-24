@@ -29,8 +29,23 @@ HENILTON PARENTE DE MENEZES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FRANQUILANDIA GONCALVES RANGEL</p></td>      <td rowspan="1" colspan="1"><p>017.***.***-82</p></td>      <td rowspan="1" colspan="1"><p>Artes Visuais</p></td>      <td rowspan="1" colspan="1"><p>Empreend Ações Educ-Cult/Capacitação/Treinamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exposição Cultural / Artística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Humanidades</p></td>      <td rowspan="1" colspan="1"><p>DocumentDigitaliz d Acervo;Pesquis;Sist d Informaç</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Empreendedorismo Cultural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ações Capacit/Treinament p/ManuAcervBiblArqPúblico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Doação ou Aquis Acervos p/ Bibli e Arquiv públicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PreservaçRegistrPromoç d Acervo BibliogrArquivísti</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Museus e Memória</p></td>      <td rowspan="1" colspan="1"><p>Doação/Aquis Acervos p/Museus e Inst. Pres Memória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DocumentDigitaliz d Acervo;Pesquis;Sist d Informaç</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Expo realiz em Museu ou c/ Acervo d Museu+Museogra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ações Educ-Cult/Capacitação/Treinamento de pessoal</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ÁREA | SEGMENTO |
+| --- | --- | --- | --- |
+| FRANQUILANDIA GONCALVES RANGEL | 017.\*\*\*.\*\*\*-82 | Artes Visuais | Empreend Ações Educ-Cult/Capacitação/Treinamento |
+|  |  |  | Exposição Cultural / Artística |
+|  |  | Humanidades | DocumentDigitaliz d Acervo;Pesquis;Sist d Informaç |
+|  |  |  | Empreendedorismo Cultural |
+|  |  |  | Ações Capacit/Treinament p/ManuAcervBiblArqPúblico |
+|  |  |  | Doação ou Aquis Acervos p/ Bibli e Arquiv públicos |
+|  |  |  | PreservaçRegistrPromoç d Acervo BibliogrArquivísti |
+|  |  | Museus e Memória | Doação/Aquis Acervos p/Museus e Inst. Pres Memória |
+|  |  |  | DocumentDigitaliz d Acervo;Pesquis;Sist d Informaç |
+|  |  |  | Expo realiz em Museu ou c/ Acervo d Museu+Museogra |
+|  |  |  | Ações Educ-Cult/Capacitação/Treinamento de pessoal |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RODRIGO LOURENCO KAMINSKI</p></td>      <td rowspan="1" colspan="1"><p>632.***.***-34</p></td>      <td rowspan="1" colspan="1"><p>Artes Visuais</p></td>      <td rowspan="1" colspan="1"><p>Exposição Cultural/Artística;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Empreend Ações</p><p>Educ-Cult/Capacitação/ Treinamento</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ÁREA | SEGMENTO |
+| --- | --- | --- | --- |
+| RODRIGO LOURENCO KAMINSKI | 632.\*\*\*.\*\*\*-34 | Artes Visuais | Exposição Cultural/Artística; |
+|  |  |  | Empreend Ações<br>Educ-Cult/Capacitação/ Treinamento |

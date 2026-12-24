@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63431/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63431/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63431"
-sha256_texto: "e27d2e6ce30da127c3372b7f0f7c94d3d609c42e71eca77c0970bf65747a5dec"
+sha256_texto: "01d73cbbc754de195b9ca1e16c50296578a29995f3c61384dc5bccf41f8e2f8a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 15, de 23 de abril de 2015
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ e CPF das pessoas jurídicas e físicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>67.462.176/0001-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>072.904.068-26</p>  		</td>  	</tr>  </table>
+67.462.176/0001-36
+
+072.904.068-26

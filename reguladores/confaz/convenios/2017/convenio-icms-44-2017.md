@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>7.0</p> </td> <td> <p>11.007.00</p> </td> <td> <p>3402</p> </td> <td> <p>Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto os produtos descritos nos CEST 11.001.00, 11.004.00, 11.005.00 e 11.006.00; em embalagem de conteúdo inferior ou igual a 50 litros ou 50 kg</p> </td> </tr></tbody></table>
+| 7.0 | 11.007.00 | 3402 | Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto os produtos descritos nos CEST 11.001.00, 11.004.00, 11.005.00 e 11.006.00; em embalagem de conteúdo inferior ou igual a 50 litros ou 50 kg |
+| --- | --- | --- | --- |
 
 ”
 
@@ -45,10 +46,10 @@ Na Tabela constante da cláusula primeira do Convênio ICMS 44/17, de 19 de abri
 
 **onde se lê:** “
 
-<table><tbody><tr><td> <p>77.0</p> </td> </tr></tbody></table>
+77.0
 
 .” , **leia-se** “
 
-<table><tbody><tr><td> <p>7.0</p> </td> </tr></tbody></table>
+7.0
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

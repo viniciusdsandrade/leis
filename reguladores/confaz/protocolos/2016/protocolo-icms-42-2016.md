@@ -27,6 +27,13 @@ Publicado no DOU de 20.07.16, pelo Despacho 116/16.
 
 **Cláusula primeira** Ficam revogados os seguintes itens do anexo único do Protocolo ICMS 114/11, de 16 de dezembro de 2011:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="4"> <p>III - LATICÍNIOS E MATINAIS</p> </td> </tr><tr><td> <p>25.0</p> </td> <td> <p>17.025.00</p> </td> <td> <p>0405.10.00</p> </td> <td> <p>Manteiga, em embalagem de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</p> </td> </tr><tr><td> <p>26.0</p> </td> <td> <p>17.026.00</p> </td> <td> <p>1517.10.00</p> </td> <td> <p>Margarina em recipiente de conteúdo inferior ou igual a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</p> </td> </tr><tr><td> <p>27.0</p> </td> <td> <p>17.027.00</p> </td> <td> <p>1517.10.00</p> </td> <td> <p>Margarina, em recipiente de conteúdo superior a 500 g e inferior a 1 kg, creme vegetal em recipiente de conteúdo inferior a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">III - LATICÍNIOS E MATINAIS</td></tr>
+<tr><td>25.0</td><td>17.025.00</td><td>0405.10.00</td><td>Manteiga, em embalagem de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</td></tr>
+<tr><td>26.0</td><td>17.026.00</td><td>1517.10.00</td><td>Margarina em recipiente de conteúdo inferior ou igual a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</td></tr>
+<tr><td>27.0</td><td>17.027.00</td><td>1517.10.00</td><td>Margarina, em recipiente de conteúdo superior a 500 g e inferior a 1 kg, creme vegetal em recipiente de conteúdo inferior a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Cláusula segunda** Este protocolo entra em vigor na data da publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da sua publicação.

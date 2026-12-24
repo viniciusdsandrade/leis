@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52644/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52644/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52644"
-sha256_texto: "4e7df1aaeb67d3c3c86a21ff301e320715b234bf0491c004456086d27a1a887e"
+sha256_texto: "9335d48907f8413796844ca3157a316efdebd220d5eb13669483d0b7db9bf77d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 62, de 20 de maio de 2014
@@ -25,7 +25,13 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 **Art. 1º** Fica autorizado o fornecimento de 2.112 (dois mil cento e doze) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Bodegas Y Viñedos San Pólo S.A, localizado em Mitre 2818 5500 – Mendoza – Argentina:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cosecha Nocturna</p>    </td>    <td>    <p>Auka</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>180</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino Chardonnay </p>    </td>    <td>    <p>Zentas</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>13,5%</p>    </td>    <td>    <p>900</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cosecha Nocturna</p>    </td>    <td>    <p>Zentas</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>180</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec Reserve</p>    </td>    <td>    <p>Zentas</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2012</p>    </td>    <td>    <p>13,9%</p>    </td>    <td>    <p>672</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec Grand Reserve</p>    </td>    <td>    <p>Zentas</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14,3%</p>    </td>    <td>    <p>180</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Cosecha Nocturna | Auka | 750 ml | 2011 | 14% | 180 |
+| Vinho Branco Seco Fino Chardonnay | Zentas | 750 ml | 2013 | 13,5% | 900 |
+| Vinho Tinto Seco Fino Cosecha Nocturna | Zentas | 750 ml | 2011 | 14% | 180 |
+| Vinho Tinto Seco Fino Malbec Reserve | Zentas | 750 ml | 2012 | 13,9% | 672 |
+| Vinho Tinto Seco Fino Malbec Grand Reserve | Zentas | 750 ml | 2011 | 14,3% | 180 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

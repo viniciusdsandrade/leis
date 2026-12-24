@@ -33,7 +33,9 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: Sergipe</p><p>Processo nº: 50000.037760/2018-88</p></td></tr></table>
+Unidade da Federação: Sergipe
+
+Processo nº: 50000.037760/2018-88
 
 PROGRAMA DE TRABALHO PARA 2019 - 1ª alteração
 
@@ -41,14 +43,28 @@ Relação de Empreendimentos
 
 A - Programa de Conservação e Manutenção da Rede Estadual de Rodovias
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>01. Serviços de manutenção (conservação/recuperação) preventiva e corretiva nas rodovias estaduais pavimentadas e não pavimentadas, com extensão total de 1.600,00 km</p></td><td><p>17.956.276,75</p></td></tr><tr><td><p>02. Serviços de melhoramento e manutenção de sinalização horizontal, vertical e dispositivos de segurança viária na malha rodoviária estadual.</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>Total do p rograma:</p></td><td><p>18.956.276,75</p></td></tr></table>
+| Descrição | Custo<br>(R$1,00) |
+| --- | --- |
+| 01. Serviços de manutenção (conservação/recuperação) preventiva e corretiva nas rodovias estaduais pavimentadas e não pavimentadas, com extensão total de 1.600,00 km | 17.956.276,75 |
+| 02. Serviços de melhoramento e manutenção de sinalização horizontal, vertical e dispositivos de segurança viária na malha rodoviária estadual. | 1.000.000,00 |
+| Total do p rograma: | 18.956.276,75 |
 
 B - Programa de Implantação de Rodovias na Rede Estadual
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>03. Implantação de rodovia interligando o Povoado Cruz das Graças à rodovia SE-175 (estaca 356 a estaca 540+7,53) no município de Nossa Senhora Aparecida, com extensão total de 3,69 km.</p></td><td><p>900.000,00</p></td></tr><tr><td><p>04. Implantação da Rodovia SE-170, trecho SE-200 - Povoado Carro Quebrado - Povoado Escurial, com extensão total de 13,40 km</p></td><td><p>5.155.809,53</p></td></tr><tr><td><p>05. Implantação da Rodovia SE-290, trecho Urbano da Sede do Município de Umbaúba até o Povoado de Queimada Grande, com extensão total de 4,03 km.</p></td><td><p>7.089.516,29</p></td></tr><tr><td><p>Total do p rograma:</p></td><td><p>13.243.022,23</p></td></tr></table>
+| Descrição | Custo<br>(R$1,00) |
+| --- | --- |
+| 03. Implantação de rodovia interligando o Povoado Cruz das Graças à rodovia SE-175 (estaca 356 a estaca 540+7,53) no município de Nossa Senhora Aparecida, com extensão total de 3,69 km. | 900.000,00 |
+| 04. Implantação da Rodovia SE-170, trecho SE-200 - Povoado Carro Quebrado - Povoado Escurial, com extensão total de 13,40 km | 5.155.809,53 |
+| 05. Implantação da Rodovia SE-290, trecho Urbano da Sede do Município de Umbaúba até o Povoado de Queimada Grande, com extensão total de 4,03 km. | 7.089.516,29 |
+| Total do p rograma: | 13.243.022,23 |
 
 CRONOGRAMA FINANCEIRO
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total</p><p>Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td><p></p></td></tr><tr><td><p>A - Programa de Conservação e Manutenção da Rede Estadual de Rodovias</p></td><td><p>0,00</p></td><td><p>3.980.734,16</p></td><td><p>7.487.771,30</p></td><td><p>7.487.771,29</p></td><td><p>18.956.276,75</p></td></tr><tr><td><p>B - Programa de Implantação de Rodovias na Rede Estadual</p></td><td><p>0,00</p></td><td><p>1.755.809,53</p></td><td><p>5.743.606,35</p></td><td><p>5.743.606,35</p></td><td><p>13.243.022,23</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>0,00</p></td><td><p>5.736.543,69</p></td><td><p>13.231.377,65</p></td><td><p>13.231.377,64</p></td><td><p>32.199.298,98</p></td></tr></table>
+| Discriminação | Trimestre | Total<br>Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de Conservação e Manutenção da Rede Estadual de Rodovias | 0,00 | 3.980.734,16 | 7.487.771,30 | 7.487.771,29 | 18.956.276,75 |
+| B - Programa de Implantação de Rodovias na Rede Estadual | 0,00 | 1.755.809,53 | 5.743.606,35 | 5.743.606,35 | 13.243.022,23 |
+| Total da Unidade da Federação | 0,00 | 5.736.543,69 | 13.231.377,65 | 13.231.377,64 | 32.199.298,98 |

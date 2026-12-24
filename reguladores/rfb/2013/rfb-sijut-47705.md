@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47705"
-sha256_texto: "432d5dc522a80aa86ae79dd3cc1e67c6399ebd0c9a417f5d474ae4bbf96b5549"
+sha256_texto: "df6fc2a3948349ea99d82b3c5fae00b724af874baf40962502840a83dcee8203"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 66, de 11 de novembro de 2013
@@ -29,7 +29,10 @@ O Delegado da Receita Federal do Brasil em Sorocaba/SP, no uso das atribuições
 
 3\. Este registro abrange os produtos abaixo descritos:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>TRES CORONÉIS </p>    </td>    <td>    <p>50 ml, 160 ml, 500 ml, 670    ml e 750 ml </p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA </p>    </td>    <td>    <p>COLOMI ROSA </p>    </td>    <td>    <p>670 ml </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE |
+| --- | --- | --- |
+| CACHAÇA | TRES CORONÉIS | 50 ml, 160 ml, 500 ml, 670 ml e 750 ml |
+| CACHAÇA | COLOMI ROSA | 670 ml |
 
 4\. Fica revogado o Ato Declaratório Executivo nº 37, de 11 de julho de 2013.
 

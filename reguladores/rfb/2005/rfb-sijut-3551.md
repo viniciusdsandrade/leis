@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3551/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3551/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3551"
-sha256_texto: "87e3259230ff95eba7bf15f891f54e41c18ce2f90b366c50feedc9224c083d5f"
+sha256_texto: "1285cbf207ddf56262eca155a9589bc4eefaf80df89d89db7aa4edfeeaa8f090"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 9, de 2 de março de 2005
@@ -31,6 +31,12 @@ Fevereiro/2005
 
 Moeda COTAÇÃO COMPRA R$ Cotação Venda R$ Dólar dos Estados Unidos 2,59420 2,59500 Euro 3,43327 3,44035 Franco Suíço 2,23046 2,23530 Iene Japonês 0,024770 0,024826 Libra Esterlina 4,98434 4,99345
 
-<table>    <tbody><tr>       <td>     <p>Moeda </p>        </td>          <td>     <p>COTAÇÃO COMPRA R$ </p>        </td>          <td>     <p>Cotação Venda R$ </p>          </td>         </tr>    <tr>     <td>     <p>Dólar dos Estados Unidos </p>        </td>          <td>     <p>2,59420 </p>          </td>          <td>     <p>2,59500 </p>        </td>         </tr>    <tr>     <td>     <p>Euro </p>          </td>          <td>     <p>3,43327 </p>        </td>          <td>     <p>3,44035 </p>        </td>         </tr>      <tr>     <td>     <p>Franco Suíço </p>        </td>          <td>     <p>2,23046 </p>        </td>          <td>       <p>2,23530 </p>        </td>         </tr>    <tr>     <td>     <p>Iene Japonês </p>        </td>          <td>       <p>0,024770 </p>        </td>          <td>     <p>0,024826 </p>        </td>         </tr>    <tr>     <td>       <p>Libra Esterlina </p>        </td>          <td>     <p>4,98434 </p>        </td>          <td>     <p>4,99345 </p>          </td>         </tr>   </tbody></table>
+| Moeda | COTAÇÃO COMPRA R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,59420 | 2,59500 |
+| Euro | 3,43327 | 3,44035 |
+| Franco Suíço | 2,23046 | 2,23530 |
+| Iene Japonês | 0,024770 | 0,024826 |
+| Libra Esterlina | 4,98434 | 4,99345 |
 
 REGINA MARIA FERNANDES BARROSO

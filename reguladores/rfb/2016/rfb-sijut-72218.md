@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72218/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72218/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72218"
-sha256_texto: "699f36fccf794957388efedfbeea18a4a727bf8a87244320422dbe7500fb6e2c"
+sha256_texto: "d9192a316274256adc116e5de2e846ed1382c0c84d70b72303a096f529ea371b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/POA nº 3, de 10 de março de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>030.181.550-09</p>  		</td>  		<td>  			<p>DORA  			PORTO MOREIRA</p>  		</td>  		<td>  			<p>10521.720024/2016-29</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 030.181.550-09 | DORA PORTO MOREIRA | 10521.720024/2016-29 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

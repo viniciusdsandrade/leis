@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Gestor Local do Sistema Único de
 
 **Art. 1º** HFica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, o Ambulatório de Especialidades de Ribeirão Preto (SP), conforme descrito a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO PRETO</p></td>      <td rowspan="1" colspan="1"><p>4390563</p></td>      <td rowspan="1" colspan="1"><p>AMBULATÓRIO DE ESPECIALIDADES DE RIBEIRÃO PRETO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>205982</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | RIBEIRÃO PRETO | 4390563 | AMBULATÓRIO DE ESPECIALIDADES DE RIBEIRÃO PRETO | ESTADUAL | 20 | 205982 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao estado e/ou município, conforme dispõe o art. 7º , do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

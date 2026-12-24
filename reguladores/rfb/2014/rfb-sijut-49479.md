@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49479/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49479/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49479"
-sha256_texto: "973ff0c826bf489f61f99206a56416f5d077b96f605b93a209ff6a3eeb38fe57"
+sha256_texto: "634f813b699d8f3961cf02e8b3903323ffd0a39c957baa40fc275135040c38f2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/IMP nº 1, de 24 de janeiro de 2014
@@ -43,8 +43,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.361.859/0001-99 </p>    </td>    <td>    <p>01.766.300/0001-49 </p>    </td>    <td>    <p>02.479.057/0001-40 </p>    </td>   </tr>   <tr>    <td>    <p>05.634.647/0001-99 </p>    </td>    <td>    <p>23.431.497/0001-06 </p>    </td>    <td>    <p>23.439.177/0001-94 </p>    </td>   </tr>   <tr>    <td>    <p>35.161.728/0001-80 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 01.361.859/0001-99 | 01.766.300/0001-49 | 02.479.057/0001-40 |
+| --- | --- | --- |
+| 05.634.647/0001-99 | 23.431.497/0001-06 | 23.439.177/0001-94 |
+| 35.161.728/0001-80 |  |  |
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>056.914.351-91 </p>    </td>    <td>    <p>089.329.053-04 </p>    </td>    <td>    <p>175.577.633-00 </p>    </td>   </tr>   <tr>    <td>    <p>402.307.163-34 </p>    </td>    <td>    <p>413.212.513-00 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 056.914.351-91 | 089.329.053-04 | 175.577.633-00 |
+| --- | --- | --- |
+| 402.307.163-34 | 413.212.513-00 |  |

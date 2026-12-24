@@ -35,4 +35,7 @@ PAULO GUEDES
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Número de Vagas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Analista I</p> 			</td> 			<td> 			<p>104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Técnico I</p> 			</td> 			<td> 			<p>176</p> 			</td> 		</tr> 	</tbody> </table>
+| Cargo | Número de Vagas |
+| --- | --- |
+| Analista I | 104 |
+| Técnico I | 176 |

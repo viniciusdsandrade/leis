@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71210/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71210/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71210"
-sha256_texto: "ef5d48e1cd6600ca29a5d63ecd9bbe1a673f98d0d60f3c16c6e3f6f8c5064916"
+sha256_texto: "affe071903fd51823411273352a635d1aeecd72eb49544c3cd1a053712a7e256"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 1, de 26 de janeiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.489.281/0001-30</p>  		</td>  		<td>  			<p>GUAI  			MARMORES E GRANITOS LTDA – ME   			</p>  		</td>  		<td>  			<p>10580.729.846/2015-90</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 13.489.281/0001-30 | GUAI MARMORES E GRANITOS LTDA – ME | 10580.729.846/2015-90 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

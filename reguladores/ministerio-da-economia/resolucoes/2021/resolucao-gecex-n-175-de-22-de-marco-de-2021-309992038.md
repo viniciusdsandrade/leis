@@ -23,7 +23,16 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p><p></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA%</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p><p></p></td>      <td rowspan="1" colspan="1"><p>Outros</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> </p></td>      <td rowspan="1" colspan="1"><p> Ex 033 - Risanquizumabe</p><p></p></td>      <td rowspan="1" colspan="1"><p>0</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> </p></td>      <td rowspan="1" colspan="1"><p>Ex 034 - Ranibizumabe</p><p></p></td>      <td rowspan="1" colspan="1"><p>0</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.90.92</p><p></p></td>      <td rowspan="1" colspan="1"><p>Para a saúde humana</p><p></p></td>      <td rowspan="1" colspan="1"><p>4</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> </p></td>      <td rowspan="1" colspan="1"><p>Ex 003 - Cápsulas de lisado bacteriano de Escherichia Coli</p><p></p></td>      <td rowspan="1" colspan="1"><p>0</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9022.19.99 </p><p></p></td>      <td rowspan="1" colspan="1"><p>Outros</p><p></p></td>      <td rowspan="1" colspan="1"><p>0</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> </p></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Aparelhos de raios X dos tipos utilizados para inspeção de segurança de bagagens, exceto os do subitem 902219.91, volumes e cargas, com tensão inferior ou igual 0320 kV, com capacidade de carga de até 5000 kg.</p><p></p></td>      <td rowspan="1" colspan="1"><p>4</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> </p></td>      <td rowspan="1" colspan="1"><p>Ex 003 - Aparelhos de raios X, com acelerador de elétrons de energia do feixe inferior ou igual a 9.0 MeV, dos tipos utilizados para inspeção de segurança de veículo.</p><p></p></td>      <td rowspan="1" colspan="1"><p>4</p><p></p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALIQUOTA% |
+| --- | --- | --- |
+| 3002.15.90 | Outros | 2 |
+|  | Ex 033 - Risanquizumabe | 0 |
+|  | Ex 034 - Ranibizumabe | 0 |
+| 3002.90.92 | Para a saúde humana | 4 |
+|  | Ex 003 - Cápsulas de lisado bacteriano de Escherichia Coli | 0 |
+| 9022.19.99 | Outros | 0 |
+|  | Ex 002 - Aparelhos de raios X dos tipos utilizados para inspeção de segurança de bagagens, exceto os do subitem 902219.91, volumes e cargas, com tensão inferior ou igual 0320 kV, com capacidade de carga de até 5000 kg. | 4 |
+|  | Ex 003 - Aparelhos de raios X, com acelerador de elétrons de energia do feixe inferior ou igual a 9.0 MeV, dos tipos utilizados para inspeção de segurança de veículo. | 4 |
 
 **Art. 2º.** Esta Resolução entrará em vigor em 1º de abril de 2021.
 

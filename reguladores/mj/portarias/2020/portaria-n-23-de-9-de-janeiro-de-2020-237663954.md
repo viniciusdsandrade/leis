@@ -27,4 +27,56 @@ WASHINGTON LEONARDO GUANAES BONINI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UO</p></td><td><p>Processo SEI</p></td><td><p>Teletrabalhadores</p></td><td><p>Período de aferido</p></td></tr><tr><td><p>Assessoria Especial de Assuntos Federativos e Parlamentares</p></td><td><p>08027.000556/2018-47</p></td><td><p>Thulio de Andrade Novais Dantas</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td><p>Consultoria Jurídica</p></td><td><p>08003.000052/2019-86</p></td><td><p>Liliam Regina Martins Marçal</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08003.000051/2019-31</p></td><td><p>Stéphani Patrícia Nogueira</p></td><td></td></tr><tr><td></td><td><p>08003.000447/2016-36</p></td><td><p>Carolina Nunes Barbosa de Sousa</p></td><td></td></tr><tr><td></td><td><p>08003.000444/2016-01</p></td><td><p>Rafaela Maia Valença</p></td><td></td></tr><tr><td><p>Corregedoria- Geral</p></td><td><p>08001.000511/2017-80</p></td><td><p>Alvacira Lopes de Souza Ribeiro</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td></td><td><p>Eduardo Benedito Curtolo</p></td><td></td></tr><tr><td><p>Gabinete do Ministro</p></td><td><p>08001.004928/2018-01</p></td><td><p>Raquel Conceição Avelar Sinfrônio</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08001.004947/2018-29</p></td><td><p>Maria Luiza Bueno Benevides</p></td><td></td></tr><tr><td><p>Subsecretaria de Administração</p><p></p></td><td><p>08007.002259/2016-11</p></td><td><p>Fernanda Orlandini Faneco</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td></td><td><p>Mylene Ozório Corrêa Fernandes</p></td><td></td></tr><tr><td></td><td><p>08007.003762/2019-80</p></td><td><p>Laila de Melo Barbosa</p></td><td><p>01/08 a 31/08/2019</p></td></tr><tr><td></td><td><p>08007.003666/2019-80</p></td><td><p>Camila Magalhães Scafuto</p></td><td><p>01/08 a 31/08/2019</p></td></tr><tr><td></td><td><p>08007.006834/2017-27</p></td><td><p>Hellen Primo Teixeira</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td></td><td><p>Priscila Alves de Oliveira Andriazzi</p></td><td></td></tr><tr><td></td><td><p>08008.000225/2018-35</p></td><td><p>Ilaine Coelho dos Santos Amorim</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08008.000010/2019-03</p></td><td><p>Renata Maria Cavalcanti de Moura Canjerana</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08000.005845/2019-11</p></td><td><p>Samuel Rios Teixeira</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08004.000465/2019-51</p></td><td><p>Thaís Sabará Vieira de Goes</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td><p>Secretaria Nacional de Justiça</p></td><td><p>08004.000275/2016-91</p></td><td><p>Bruna Pereira Farias</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td></td><td><p>José Eustáquio Magalhães Fideles</p></td><td></td></tr><tr><td></td><td></td><td><p>Marcelo Lopes Cançado</p></td><td></td></tr><tr><td></td><td><p>08071.000143/2017-46</p></td><td><p>Elisa Rachadel Andrijic Petro</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.000318/2019-21</p></td><td><p>Bassam Jamaluddin Junior</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.005625/2016-56</p></td><td><p>Déborah Cristina Coêlho de Oliveira Machado</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td></td><td><p>Ismael Silva Macedo</p></td><td></td></tr><tr><td></td><td></td><td><p>Bianca Botelho Puntel Eloy</p></td><td></td></tr><tr><td></td><td></td><td><p>Sandra Maria Mendes Adjafre Sindeaux</p></td><td></td></tr><tr><td></td><td><p>08026.000012/2019-76</p></td><td><p>David Leandro Silva Cabral</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08017.000456/2019-11</p></td><td><p>Paula Lacerda Rezende</p></td><td><p>01/07 a 31/08/2019</p></td></tr><tr><td></td><td><p>08017.000715/2019-11</p></td><td><p>Marcela Fernades Costa Lemos</p></td><td><p>01/07 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.002779/2019-39</p></td><td><p>Jutahi de Macedo Matos</p></td><td><p>01 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.002780/2019-63</p></td><td><p>Lady Ana Campos Guiotti</p></td><td><p>01 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.002782/2019-52</p></td><td><p>Luis Henrique Lago Lima</p></td><td><p>01 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.002787/2019-85</p></td><td><p>Vanessa Maciel Rocha Caxeta Gomes</p></td><td><p>01 a 31/08/2019</p></td></tr><tr><td></td><td><p>08018.002787/2019-85</p></td><td><p>Layane Pires Oliveira</p></td><td><p>01 a 31/08/2019</p></td></tr><tr><td></td><td><p>08099.010696/2018-80</p></td><td><p>Gustavo Piccinini Dullius</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td><p>Secretaria Nacional de Políticas sobre Drogas</p></td><td><p>08129.006382/2017-05</p></td><td><p>Sueli Souza Silva</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08129.015560/2017-81</p></td><td><p>André Luciano Araujo Gama</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08129.000834/2018-18</p></td><td><p>Danilo Shimabukuro Lins</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08129.000679/2018-30</p></td><td><p>Alexandre Luis Ferreira Rodrigues</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08129.006500/2018-58</p></td><td><p>Gianni Santos Sales</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08129.009033/2018-18</p></td><td><p>Luiz Carmargo de Miranda</p></td><td><p>01/07 a 31/08/2019</p></td></tr><tr><td></td><td><p>08129.009033/2018-18</p></td><td><p>Yana de Faria</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td><p>Secretaria Nacional de Segurança Pública</p></td><td><p>08020.002327/2017-46</p></td><td><p>Lenise de Almeida Santana</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08020.002063/2017-21</p></td><td><p>Lucimeire Ferreira Machado</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08020.000098/2018-14</p></td><td><p>Maria Fernanda Castro Velloso</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08020.002943/2018-88</p></td><td><p>Katherine Formiga Queiroga Dalla Corte</p></td><td><p>01/06 a 03/07/2019</p></td></tr><tr><td></td><td><p>08020.001250/2018-78</p></td><td><p>João Paulo Montenegro Coelho</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td></td><td><p>08020.003938/2018-92</p></td><td><p>Thely Ribeiro Chaves</p></td><td><p>01/06 a 31/08/2019</p></td></tr><tr><td><p>Secretaria Nacional do Consumidor</p></td><td><p>08012.000226/2017-30</p></td><td><p>Gustavo Gonçalinho da Mota Gomes</p></td><td><p>01/06 a 31/08/2019</p></td></tr></table>
+| UO | Processo SEI | Teletrabalhadores | Período de aferido |
+| --- | --- | --- | --- |
+| Assessoria Especial de Assuntos Federativos e Parlamentares | 08027.000556/2018-47 | Thulio de Andrade Novais Dantas | 01/06 a 31/08/2019 |
+| Consultoria Jurídica | 08003.000052/2019-86 | Liliam Regina Martins Marçal | 01/06 a 31/08/2019 |
+|  | 08003.000051/2019-31 | Stéphani Patrícia Nogueira |  |
+|  | 08003.000447/2016-36 | Carolina Nunes Barbosa de Sousa |  |
+|  | 08003.000444/2016-01 | Rafaela Maia Valença |  |
+| Corregedoria- Geral | 08001.000511/2017-80 | Alvacira Lopes de Souza Ribeiro | 01/06 a 31/08/2019 |
+|  |  | Eduardo Benedito Curtolo |  |
+| Gabinete do Ministro | 08001.004928/2018-01 | Raquel Conceição Avelar Sinfrônio | 01/06 a 31/08/2019 |
+|  | 08001.004947/2018-29 | Maria Luiza Bueno Benevides |  |
+| Subsecretaria de Administração | 08007.002259/2016-11 | Fernanda Orlandini Faneco | 01/06 a 31/08/2019 |
+|  |  | Mylene Ozório Corrêa Fernandes |  |
+|  | 08007.003762/2019-80 | Laila de Melo Barbosa | 01/08 a 31/08/2019 |
+|  | 08007.003666/2019-80 | Camila Magalhães Scafuto | 01/08 a 31/08/2019 |
+|  | 08007.006834/2017-27 | Hellen Primo Teixeira | 01/06 a 31/08/2019 |
+|  |  | Priscila Alves de Oliveira Andriazzi |  |
+|  | 08008.000225/2018-35 | Ilaine Coelho dos Santos Amorim | 01/06 a 31/08/2019 |
+|  | 08008.000010/2019-03 | Renata Maria Cavalcanti de Moura Canjerana | 01/06 a 31/08/2019 |
+|  | 08000.005845/2019-11 | Samuel Rios Teixeira | 01/06 a 31/08/2019 |
+|  | 08004.000465/2019-51 | Thaís Sabará Vieira de Goes | 01/06 a 31/08/2019 |
+| Secretaria Nacional de Justiça | 08004.000275/2016-91 | Bruna Pereira Farias | 01/06 a 31/08/2019 |
+|  |  | José Eustáquio Magalhães Fideles |  |
+|  |  | Marcelo Lopes Cançado |  |
+|  | 08071.000143/2017-46 | Elisa Rachadel Andrijic Petro | 01/06 a 31/08/2019 |
+|  | 08018.000318/2019-21 | Bassam Jamaluddin Junior | 01/06 a 31/08/2019 |
+|  | 08018.005625/2016-56 | Déborah Cristina Coêlho de Oliveira Machado | 01/06 a 31/08/2019 |
+|  |  | Ismael Silva Macedo |  |
+|  |  | Bianca Botelho Puntel Eloy |  |
+|  |  | Sandra Maria Mendes Adjafre Sindeaux |  |
+|  | 08026.000012/2019-76 | David Leandro Silva Cabral | 01/06 a 31/08/2019 |
+|  | 08017.000456/2019-11 | Paula Lacerda Rezende | 01/07 a 31/08/2019 |
+|  | 08017.000715/2019-11 | Marcela Fernades Costa Lemos | 01/07 a 31/08/2019 |
+|  | 08018.002779/2019-39 | Jutahi de Macedo Matos | 01 a 31/08/2019 |
+|  | 08018.002780/2019-63 | Lady Ana Campos Guiotti | 01 a 31/08/2019 |
+|  | 08018.002782/2019-52 | Luis Henrique Lago Lima | 01 a 31/08/2019 |
+|  | 08018.002787/2019-85 | Vanessa Maciel Rocha Caxeta Gomes | 01 a 31/08/2019 |
+|  | 08018.002787/2019-85 | Layane Pires Oliveira | 01 a 31/08/2019 |
+|  | 08099.010696/2018-80 | Gustavo Piccinini Dullius | 01/06 a 31/08/2019 |
+| Secretaria Nacional de Políticas sobre Drogas | 08129.006382/2017-05 | Sueli Souza Silva | 01/06 a 31/08/2019 |
+|  | 08129.015560/2017-81 | André Luciano Araujo Gama | 01/06 a 31/08/2019 |
+|  | 08129.000834/2018-18 | Danilo Shimabukuro Lins | 01/06 a 31/08/2019 |
+|  | 08129.000679/2018-30 | Alexandre Luis Ferreira Rodrigues | 01/06 a 31/08/2019 |
+|  | 08129.006500/2018-58 | Gianni Santos Sales | 01/06 a 31/08/2019 |
+|  | 08129.009033/2018-18 | Luiz Carmargo de Miranda | 01/07 a 31/08/2019 |
+|  | 08129.009033/2018-18 | Yana de Faria | 01/06 a 31/08/2019 |
+| Secretaria Nacional de Segurança Pública | 08020.002327/2017-46 | Lenise de Almeida Santana | 01/06 a 31/08/2019 |
+|  | 08020.002063/2017-21 | Lucimeire Ferreira Machado | 01/06 a 31/08/2019 |
+|  | 08020.000098/2018-14 | Maria Fernanda Castro Velloso | 01/06 a 31/08/2019 |
+|  | 08020.002943/2018-88 | Katherine Formiga Queiroga Dalla Corte | 01/06 a 03/07/2019 |
+|  | 08020.001250/2018-78 | João Paulo Montenegro Coelho | 01/06 a 31/08/2019 |
+|  | 08020.003938/2018-92 | Thely Ribeiro Chaves | 01/06 a 31/08/2019 |
+| Secretaria Nacional do Consumidor | 08012.000226/2017-30 | Gustavo Gonçalinho da Mota Gomes | 01/06 a 31/08/2019 |

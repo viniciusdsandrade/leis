@@ -25,11 +25,15 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° TRANSFEREGOV</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>NOME DO PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>EMPREENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000009580/2023</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO DE SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>CAPS</p></td>     </tr>    </tbody>   </table>
+| N° TRANSFEREGOV | UF | NOME DO PROPONENTE | MUNICÍPIO | EMPREENDIMENTO |
+| --- | --- | --- | --- | --- |
+| 36000009580/2023 | SP | MUNICÍPIO DE SÃO PAULO | SÃO PAULO | CAPS |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° TRANSFEREGOV</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>NOME DO PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>EMPREENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000006997/2023</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO DE JOSÉ BONIFÁCIO</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ BONIFÁCIO</p></td>      <td rowspan="1" colspan="1"><p>CAPS</p></td>     </tr>    </tbody>   </table>
+| N° TRANSFEREGOV | UF | NOME DO PROPONENTE | MUNICÍPIO | EMPREENDIMENTO |
+| --- | --- | --- | --- | --- |
+| 36000006997/2023 | SP | MUNICÍPIO DE JOSÉ BONIFÁCIO | JOSÉ BONIFÁCIO | CAPS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

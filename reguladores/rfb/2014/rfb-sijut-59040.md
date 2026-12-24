@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59040"
-sha256_texto: "6b9c5d7a2c47ebc9249b9cc523702c6d2e707d30da025f13cb8c946ad7098ddc"
+sha256_texto: "4a3257c6600a17c7709c144d04da328ef7c3cb5556b8ec7fcec6ef77b1577672"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 151, de 3 de dezembro de 2014
@@ -43,4 +43,39 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ/CPF das pessoas jurídicas e físicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ/CEI</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.925.912/0001-74</p>  		</td>  		<td>  			<p>Antônio  			José Rezende Bregeiro – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.363.924/0001-15</p>  		</td>  		<td>  			<p>Vera  			Lúcia Gomes Tonon – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.570.412/0001-20</p>  		</td>  		<td>  			<p>Arizona  			Representações Ltda -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.628.440/0001-50</p>  		</td>  		<td>  			<p>Leonarda  			Gomes da Cunha -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.947.208/0001-85</p>  		</td>  		<td>  			<p>AFC  			Distribuidora de Bebidas Ltda – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.148.307/0001-60</p>  		</td>  		<td>  			<p>Serviços  			de Tratores de Esteira Aguiar</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.192.440/0001-13</p>  		</td>  		<td>  			<p>Deuel  			Cruvinel da Silva – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.305.179/0001-10</p>  		</td>  		<td>  			<p>Indústria  			e Comércio de Calçados Oldbu</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.395.586/0001-66</p>  		</td>  		<td>  			<p>Ademar  			José de Oliveira -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.544.454/0001-59</p>  		</td>  		<td>  			<p>Lúcio  			André Cardoso -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.363.283/0001-24</p>  		</td>  		<td>  			<p>Iguata  			Luiz Franco de Lima &amp; Rocha Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.585.369/0001-00</p>  		</td>  		<td>  			<p>Indústria  			e Editora de Mídia Impressa</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.686.231/0001-99</p>  		</td>  		<td>  			<p>Nutribem  			Restaurante Ltda – EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.612.201/0001-09</p>  		</td>  		<td>  			<p>Anderson  			Marcelino Ribeiro</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.140.095/0001-04</p>  		</td>  		<td>  			<p>Indústria  			de Calçados Maurinho Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20.000.980/0001-30</p>  		</td>  		<td>  			<p>Terezinha  			Ribeiro de Paiva Silva – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.463.559/0001-28</p>  		</td>  		<td>  			<p>Mauro  			Roberto de Lima -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22.663.611/0001-52</p>  		</td>  		<td>  			<p>Jucilene  			Cortes -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23.169.501/0001-00</p>  		</td>  		<td>  			<p>Aguiar  			Serviços Empresariais Ltda – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23.351.687/0001-05</p>  		</td>  		<td>  			<p>Lázara  			Maria de Oliveira Santana - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>25.370.354/0001-59</p>  		</td>  		<td>  			<p>Tocantins  			Comércio de Calçados Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26.298.877/0001-02</p>  		</td>  		<td>  			<p>Paulo  			Elias Ferreira – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26.345.017/0001-74</p>  		</td>  		<td>  			<p>Samuel  			Bernardes de Oliveira – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.262.066/0001-32</p>  		</td>  		<td>  			<p>Maria  			Izabel Rezende dos Santos – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>71.145.718/0001-14</p>  		</td>  		<td>  			<p>Madereira  			Adriana Márcia Materiais Para Construção Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>86.520.590/0001-07</p>  		</td>  		<td>  			<p>Oliveira  			Guimarães Serviços Técnicos de Seguros Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>86.530.722/0001-73</p>  		</td>  		<td>  			<p>Genilda  			Sene Santos – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>055.244.826-53</p>  		</td>  		<td>  			<p>Stoessel  			de Oliveira Naves</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>069.182.508-41</p>  		</td>  		<td>  			<p>Terezinha  			Maria de Avila</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>145.843.366-87</p>  		</td>  		<td>  			<p>Ronaldo  			Geraldo de Melo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>158.205.158-54</p>  		</td>  		<td>  			<p>Sérgio  			Shigueru Hasui</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>170.349.576-49</p>  		</td>  		<td>  			<p>Silvio  			Gomes Brito</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>211.372.856-72</p>  		</td>  		<td>  			<p>Telma  			da Costa Machado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>361.436.346-53</p>  		</td>  		<td>  			<p>Marialice  			Alves Luiz</p>  		</td>  	</tr>  </table>
+| CNPJ/CEI | Nome |
+| --- | --- |
+| 00.925.912/0001-74 | Antônio José Rezende Bregeiro – ME |
+| 01.363.924/0001-15 | Vera Lúcia Gomes Tonon – ME |
+| 01.570.412/0001-20 | Arizona Representações Ltda -ME |
+| 01.628.440/0001-50 | Leonarda Gomes da Cunha -ME |
+| 01.947.208/0001-85 | AFC Distribuidora de Bebidas Ltda – ME |
+| 02.148.307/0001-60 | Serviços de Tratores de Esteira Aguiar |
+| 02.192.440/0001-13 | Deuel Cruvinel da Silva – ME |
+| 02.305.179/0001-10 | Indústria e Comércio de Calçados Oldbu |
+| 02.395.586/0001-66 | Ademar José de Oliveira -ME |
+| 02.544.454/0001-59 | Lúcio André Cardoso -ME |
+| 03.363.283/0001-24 | Iguata Luiz Franco de Lima &amp; Rocha Ltda |
+| 03.585.369/0001-00 | Indústria e Editora de Mídia Impressa |
+| 03.686.231/0001-99 | Nutribem Restaurante Ltda – EPP |
+| 04.612.201/0001-09 | Anderson Marcelino Ribeiro |
+| 18.140.095/0001-04 | Indústria de Calçados Maurinho Ltda |
+| 20.000.980/0001-30 | Terezinha Ribeiro de Paiva Silva – ME |
+| 21.463.559/0001-28 | Mauro Roberto de Lima -ME |
+| 22.663.611/0001-52 | Jucilene Cortes -ME |
+| 23.169.501/0001-00 | Aguiar Serviços Empresariais Ltda – ME |
+| 23.351.687/0001-05 | Lázara Maria de Oliveira Santana - ME |
+| 25.370.354/0001-59 | Tocantins Comércio de Calçados Ltda |
+| 26.298.877/0001-02 | Paulo Elias Ferreira – ME |
+| 26.345.017/0001-74 | Samuel Bernardes de Oliveira – ME |
+| 64.262.066/0001-32 | Maria Izabel Rezende dos Santos – ME |
+| 71.145.718/0001-14 | Madereira Adriana Márcia Materiais Para Construção Ltda |
+| 86.520.590/0001-07 | Oliveira Guimarães Serviços Técnicos de Seguros Ltda |
+| 86.530.722/0001-73 | Genilda Sene Santos – ME |
+| 055.244.826-53 | Stoessel de Oliveira Naves |
+| 069.182.508-41 | Terezinha Maria de Avila |
+| 145.843.366-87 | Ronaldo Geraldo de Melo |
+| 158.205.158-54 | Sérgio Shigueru Hasui |
+| 170.349.576-49 | Silvio Gomes Brito |
+| 211.372.856-72 | Telma da Costa Machado |
+| 361.436.346-53 | Marialice Alves Luiz |

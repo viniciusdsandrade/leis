@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54003/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54003/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54003"
-sha256_texto: "eb9635d4b146595b426f3f86097ec9b485ddd733585880e507bb8dd19a37b439"
+sha256_texto: "3003e30a930cda3e42bb709e038c01962f406684dbe7eaa6ec95ae0a284b17eb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 7, de 10 de julho de 2014
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ de pessoa jurídica excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>13.937.222/0001-87</p>  		</td>  	</tr>  </table>
+13.937.222/0001-87

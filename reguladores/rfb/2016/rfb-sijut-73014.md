@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73014/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73014/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73014"
-sha256_texto: "6b4ba85dec8b4f75c22e57e7a36934828ef8fe770b3a50f5d320b9bdc171aac3"
+sha256_texto: "e2dd71c65ff27cb264d361ed5d141f56f4b1f54bce4d862260f6369052ce1967"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 38, de 13 de abril de 2016
@@ -29,7 +29,22 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			de vinho branco com suco de pêssego</p>  		</td>  		<td>  			<p>Del  			Prado</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			de vinho branco com suco de pêssego</p>  		</td>  		<td>  			<p>Del  			Prado</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			de vinho branco com suco de pêssego</p>  		</td>  		<td>  			<p>Del  			Prado</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			de vinho rosado com suco de pêssego</p>  		</td>  		<td>  			<p>Del  			Prado</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			de vinho rosado com suco de pêssego</p>  		</td>  		<td>  			<p>Del  			Prado</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			de vinho rosado com suco de pêssego</p>  		</td>  		<td>  			<p>Del  			Prado</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho branco, suco de maçã e xarope de laranja</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho branco, suco de maçã e xarope de laranja  			(adoçado)</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho branco, suco de pêssego e xarope de laranja   			</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho rosado, suco de pêssego e xarope de laranja</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho tinto, suco de maçã e xarope de laranja</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho tinto, suco de maçã e xarope de laranja  			(adoçado)</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho tinto, suco de maçã, xarope de laranja e  			extrato de catuaba</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>900  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista - coquetel de fermentado de maçã,  			aguardente de cana e gengibre</p>  		</td>  		<td>  			<p>Pio  			XII</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>790  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Cooler de vinho branco com suco de pêssego | Del Prado | 2206.00.90 | retornável | 4.500 ml |
+| Cooler de vinho branco com suco de pêssego | Del Prado | 2206.00.90 | não retornável | 1.500 ml |
+| Cooler de vinho branco com suco de pêssego | Del Prado | 2206.00.90 | não retornável | 750 ml |
+| Cooler de vinho rosado com suco de pêssego | Del Prado | 2206.00.90 | retornável | 4.500 ml |
+| Cooler de vinho rosado com suco de pêssego | Del Prado | 2206.00.90 | não retornável | 1.500 ml |
+| Cooler de vinho rosado com suco de pêssego | Del Prado | 2206.00.90 | não retornável | 750 ml |
+| Coquetel de vinho branco, suco de maçã e xarope de laranja | Pio XII | 2206.00.90 | retornável | 4.500 ml |
+| Coquetel de vinho branco, suco de maçã e xarope de laranja (adoçado) | Pio XII | 2206.00.90 | retornável | 4.500 ml |
+| Coquetel de vinho branco, suco de pêssego e xarope de laranja | Pio XII | 2206.00.90 | retornável | 4.500 ml |
+| Coquetel de vinho rosado, suco de pêssego e xarope de laranja | Pio XII | 2206.00.90 | retornável | 4.500 ml |
+| Coquetel de vinho tinto, suco de maçã e xarope de laranja | Pio XII | 2206.00.90 | retornável | 4.500 ml |
+| Coquetel de vinho tinto, suco de maçã e xarope de laranja (adoçado) | Pio XII | 2206.00.90 | retornável | 4.500 ml |
+| Coquetel de vinho tinto, suco de maçã, xarope de laranja e extrato de catuaba | Pio XII | 2206.00.90 | não retornável | 900 ml |
+| Bebida Alcoólica Mista - coquetel de fermentado de maçã, aguardente de cana e gengibre | Pio XII | 2208.90.00 | não retornável | 790 ml |
 
 “
 

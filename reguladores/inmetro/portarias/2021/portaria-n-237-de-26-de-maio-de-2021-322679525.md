@@ -25,11 +25,31 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 CURSO TÉCNICO EM METROLOGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Alicia Medina Santos da Rocha Nunes</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Augusto Franco Benvindo</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iuri da Hora Dias da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jhony Luis Ozório Corrêa</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kauã Gonçalves Fernandes Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Larissa Beatriz Carvalho da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas do Nascimento Santana</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcio Vieira da Silva Filho</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Vilella Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Ana Alicia Medina Santos da Rocha Nunes | DCT - 10 |
+| Augusto Franco Benvindo | DCT - 10 |
+| Iuri da Hora Dias da Silva | DCT - 10 |
+| Jhony Luis Ozório Corrêa | DCT - 10 |
+| Kauã Gonçalves Fernandes Ferreira | DCT - 10 |
+| Larissa Beatriz Carvalho da Silva | DCT - 10 |
+| Lucas do Nascimento Santana | DCT - 10 |
+| Marcio Vieira da Silva Filho | DCT - 10 |
+| Ricardo Vilella Ferreira | DCT - 10 |
 
 CURSO TÉCNICO EM BIOTECNOLOGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emylene Mota Wanderley</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ingrid Assis da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jovanna da Silva Romanholi Saar</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lilianne Virgens Arsenio dos Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mayara Vitória de Santana da Cruz</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Melissa dos Santos Rocha</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Miriam Cristina da Silva Freitas</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedro Henrique de Queiroz Pereira</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitória Jemima Anjos dos Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT - 10</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Emylene Mota Wanderley | DCT - 10 |
+| Ingrid Assis da Silva | DCT - 10 |
+| Jovanna da Silva Romanholi Saar | DCT - 10 |
+| Lilianne Virgens Arsenio dos Santos | DCT - 10 |
+| Mayara Vitória de Santana da Cruz | DCT - 10 |
+| Melissa dos Santos Rocha | DCT - 10 |
+| Miriam Cristina da Silva Freitas | DCT - 10 |
+| Pedro Henrique de Queiroz Pereira | DCT - 10 |
+| Vitória Jemima Anjos dos Santos | DCT - 10 |
 
 **Art. 2º** As bolsas terão duração de 8 (oito) meses, a contar de Maio/2021, condicionadas à disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades dos cursos.
 

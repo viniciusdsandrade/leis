@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa RIO BRANCO COMERCIO E INDUSTRIA DE PAPEIS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 50.596.790/0019-17, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>DISPOSITIVO DE ARMAZENAMENTO DE DADOS NÃO VOLATIL A BASE DE SEMICONDUTORES</p></td><td><p>Twist 4gb; Twist 8gb; Twist 16gb; Twist 32gb; Twist 64gb; Twist 128gb; Twist 256gb;</p></td></tr><tr><td><p>ROTEADOR DIGITAL</p></td><td><p>MAXLINK 3003A; MAXLINK 3002A;MAXLINK AC750D;MAXLINK AC1200D;MAXLINK AC1200G</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| DISPOSITIVO DE ARMAZENAMENTO DE DADOS NÃO VOLATIL A BASE DE SEMICONDUTORES | Twist 4gb; Twist 8gb; Twist 16gb; Twist 32gb; Twist 64gb; Twist 128gb; Twist 256gb; |
+| ROTEADOR DIGITAL | MAXLINK 3003A; MAXLINK 3002A;MAXLINK AC750D;MAXLINK AC1200D;MAXLINK AC1200G |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

@@ -29,7 +29,9 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</p> </td> <td> <p>40.875.704/0001-22</p> </td> <td> <p>084.049.71-5</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA | 40.875.704/0001-22 | 084.049.71-5 |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70243/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70243/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70243"
-sha256_texto: "68cdd7f75d271fdb65c0c95f9e02882fccc7e68d00c7b6c7419bab5ce46fe617"
+sha256_texto: "bf475ba741433ffa10168c1b2a007e6f80a22a9ab77afbf5729afcb4e04940a0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/LON nº 78, de 9 de dezembro de 2015
@@ -29,6 +29,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA-PR, no uso das atribuições
 
 a
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>EMPRESA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.563.373/0001-69</p>  			</td>  			<td>  				<p>GRAFICA  				E EDITORA METALGRAF LTDA. - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.442.817/0001-08</p>  			</td>  			<td>  				<p>JOSÉ  				APARECIDO PORTO – ME</p>  			</td>  		</tr>  	</table>
+| CNPJ | EMPRESA |
+| --- | --- |
+| 03.563.373/0001-69 | GRAFICA E EDITORA METALGRAF LTDA. - ME |
+| 03.442.817/0001-08 | JOSÉ APARECIDO PORTO – ME |
 
 LUIZ FERNANDO DA SILVA COSTA

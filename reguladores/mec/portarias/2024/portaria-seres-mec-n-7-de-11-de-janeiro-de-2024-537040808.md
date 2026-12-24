@@ -27,4 +27,6 @@ HELENA SAMPAIO
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201902347</p></td>      <td rowspan="1" colspan="1"><p>DIREITO (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE THEMIS</p></td>      <td rowspan="1" colspan="1"><p>FADAC - SOCIEDADE EDUCACIONAL LTDA</p></td>      <td rowspan="1" colspan="1"><p>AVENIDA ANÍSIO HADDAD, 6751, - ATÉ 7165 - LADO ÍMPAR, JARDIM FRANCISCO FERNANDES, SÃO JOSÉ DO RIO PRETO/SP</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201902347 | DIREITO (Bacharelado) | 120 | FACULDADE THEMIS | FADAC - SOCIEDADE EDUCACIONAL LTDA | AVENIDA ANÍSIO HADDAD, 6751, - ATÉ 7165 - LADO ÍMPAR, JARDIM FRANCISCO FERNANDES, SÃO JOSÉ DO RIO PRETO/SP |

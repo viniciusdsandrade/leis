@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível FC/descrição FC/localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível FC/descrição FC/localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>514</p></td>      <td rowspan="1" colspan="1"><p>FC-05, da Coordenadoria de Projetos e Gestão de Contratos de Obras - COOB</p></td>      <td rowspan="1" colspan="1"><p>FC-05, da Secretaria de Administração Predial - SEAP</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível FC/descrição FC/localização FC) | Destino (nível FC/descrição FC/localização FC) |
+| --- | --- | --- | --- |
+| 1 | 514 | FC-05, da Coordenadoria de Projetos e Gestão de Contratos de Obras - COOB | FC-05, da Secretaria de Administração Predial - SEAP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

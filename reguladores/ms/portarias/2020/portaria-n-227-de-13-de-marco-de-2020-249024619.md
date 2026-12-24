@@ -37,4 +37,139 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>LIMITE FINANCEIRO R$</p></td></tr><tr><td><p>SP</p></td><td><p>350010</p></td><td><p>Adamantina</p></td><td><p>Municipal</p></td><td><p>129.772,60</p></td></tr><tr><td></td><td><p>350160</p></td><td><p>Americana</p></td><td><p>Municipal</p></td><td><p>285.023,02</p></td></tr><tr><td></td><td><p>350190</p></td><td><p>Amparo</p></td><td><p>Municipal</p></td><td><p>113.612,12</p></td></tr><tr><td></td><td><p>350270</p></td><td><p>Apiaí</p></td><td><p>Municipal</p></td><td><p>53.393,84</p></td></tr><tr><td></td><td><p>350320</p></td><td><p>Araraquara</p></td><td><p>Municipal</p></td><td><p>144.937,20</p></td></tr><tr><td></td><td><p>350340</p></td><td><p>Arealva</p></td><td><p>Municipal</p></td><td><p>145.326,64</p></td></tr><tr><td></td><td><p>350400</p></td><td><p>Assis</p></td><td><p>Municipal</p></td><td><p>45.961,61</p></td></tr><tr><td></td><td><p>350420</p></td><td><p>Auriflama</p></td><td><p>Municipal</p></td><td><p>6.265,59</p></td></tr><tr><td></td><td><p>350450</p></td><td><p>Avaré</p></td><td><p>Municipal</p></td><td><p>34.739,24</p></td></tr><tr><td></td><td><p>350520</p></td><td><p>Bariri</p></td><td><p>Municipal</p></td><td><p>34.233,82</p></td></tr><tr><td></td><td><p>350550</p></td><td><p>Barretos</p></td><td><p>Municipal</p></td><td><p>288.290,56</p></td></tr><tr><td></td><td><p>350590</p></td><td><p>Batatais</p></td><td><p>Municipal</p></td><td><p>134.880,05</p></td></tr><tr><td></td><td><p>350635</p></td><td><p>Bertioga</p></td><td><p>Municipal</p></td><td><p>60.151,61</p></td></tr><tr><td></td><td><p>350650</p></td><td><p>Birigui</p></td><td><p>Municipal</p></td><td><p>147.078,96</p></td></tr><tr><td></td><td><p>350740</p></td><td><p>Borborema</p></td><td><p>Municipal</p></td><td><p>18.188,17</p></td></tr><tr><td></td><td><p>350810</p></td><td><p>Buritama</p></td><td><p>Municipal</p></td><td><p>53.863,60</p></td></tr><tr><td></td><td><p>350940</p></td><td><p>Cajuru</p></td><td><p>Municipal</p></td><td><p>33.315,37</p></td></tr><tr><td></td><td><p>350950</p></td><td><p>Campinas</p></td><td><p>Municipal</p></td><td><p>1.432.357,36</p></td></tr><tr><td></td><td><p>350960</p></td><td><p>Campo Limpo Paulista</p></td><td><p>Municipal</p></td><td><p>126.826,15</p></td></tr><tr><td></td><td><p>351020</p></td><td><p>Capão Bonito</p></td><td><p>Municipal</p></td><td><p>65.202,81</p></td></tr><tr><td></td><td><p>351050</p></td><td><p>Caraguatatuba</p></td><td><p>Municipal</p></td><td><p>65.771,83</p></td></tr><tr><td></td><td><p>351080</p></td><td><p>Casa Branca</p></td><td><p>Municipal</p></td><td><p>36.139,85</p></td></tr><tr><td></td><td><p>351110</p></td><td><p>Catanduva</p></td><td><p>Municipal</p></td><td><p>144.966,24</p></td></tr><tr><td></td><td><p>351140</p></td><td><p>Cerqueira César</p></td><td><p>Municipal</p></td><td><p>26.916,06</p></td></tr><tr><td></td><td><p>351150</p></td><td><p>Cerquilho</p></td><td><p>Municipal</p></td><td><p>35.769,20</p></td></tr><tr><td></td><td><p>351160</p></td><td><p>Cesário Lange</p></td><td><p>Municipal</p></td><td><p>21.588,74</p></td></tr><tr><td></td><td><p>351170</p></td><td><p>Charqueada</p></td><td><p>Municipal</p></td><td><p>18.793,92</p></td></tr><tr><td></td><td><p>351200</p></td><td><p>Colina</p></td><td><p>Municipal</p></td><td><p>9.969,41</p></td></tr><tr><td></td><td><p>351220</p></td><td><p>Conchal</p></td><td><p>Municipal</p></td><td><p>30.667,22</p></td></tr><tr><td></td><td><p>351280</p></td><td><p>Cosmópolis</p></td><td><p>Municipal</p></td><td><p>85.950,51</p></td></tr><tr><td></td><td><p>351350</p></td><td><p>Cubatão</p></td><td><p>Municipal</p></td><td><p>124.304,29</p></td></tr><tr><td></td><td><p>351360</p></td><td><p>Cunha</p></td><td><p>Municipal</p></td><td><p>25.632,16</p></td></tr><tr><td></td><td><p>351380</p></td><td><p>Diadema</p></td><td><p>Municipal</p></td><td><p>365.259,15</p></td></tr><tr><td></td><td><p>351500</p></td><td><p>Embu das Artes</p></td><td><p>Municipal</p></td><td><p>150.000,00</p></td></tr><tr><td></td><td><p>351630</p></td><td><p>Francisco Morato</p></td><td><p>Municipal</p></td><td><p>429.361,94</p></td></tr><tr><td></td><td><p>351670</p></td><td><p>Garça</p></td><td><p>Municipal</p></td><td><p>11.036,80</p></td></tr><tr><td></td><td><p>351740</p></td><td><p>Guaíra</p></td><td><p>Municipal</p></td><td><p>103.549,57</p></td></tr><tr><td></td><td><p>351820</p></td><td><p>Guararapes</p></td><td><p>Municipal</p></td><td><p>40.691,23</p></td></tr><tr><td></td><td><p>351840</p></td><td><p>Guaratinguetá</p></td><td><p>Municipal</p></td><td><p>144.890,10</p></td></tr><tr><td></td><td><p>351860</p></td><td><p>Guariba</p></td><td><p>Municipal</p></td><td><p>47.708,65</p></td></tr><tr><td></td><td><p>351870</p></td><td><p>Guarujá</p></td><td><p>Municipal</p></td><td><p>304.765,82</p></td></tr><tr><td></td><td><p>351880</p></td><td><p>Guarulhos</p></td><td><p>Municipal</p></td><td><p>672.408,89</p></td></tr><tr><td></td><td><p>351907</p></td><td><p>Hortolândia</p></td><td><p>Municipal</p></td><td><p>274.618,84</p></td></tr><tr><td></td><td><p>351940</p></td><td><p>Ibirá</p></td><td><p>Municipal</p></td><td><p>14.742,63</p></td></tr><tr><td></td><td><p>351960</p></td><td><p>Ibitinga</p></td><td><p>Municipal</p></td><td><p>48.435,34</p></td></tr><tr><td></td><td><p>352010</p></td><td><p>Igarapava</p></td><td><p>Municipal</p></td><td><p>36.201,71</p></td></tr><tr><td></td><td><p>352050</p></td><td><p>Indaiatuba</p></td><td><p>Municipal</p></td><td><p>299.333,83</p></td></tr><tr><td></td><td><p>352070</p></td><td><p>Indiaporã</p></td><td><p>Municipal</p></td><td><p>4.635,85</p></td></tr><tr><td></td><td><p>352220</p></td><td><p>Itapecerica da Serra</p></td><td><p>Municipal</p></td><td><p>187.466,20</p></td></tr><tr><td></td><td><p>352260</p></td><td><p>Itapira</p></td><td><p>Municipal</p></td><td><p>88.949,47</p></td></tr><tr><td></td><td><p>352270</p></td><td><p>Itápolis</p></td><td><p>Municipal</p></td><td><p>51.295,27</p></td></tr><tr><td></td><td><p>352280</p></td><td><p>Itaporanga</p></td><td><p>Municipal</p></td><td><p>12.662,41</p></td></tr><tr><td></td><td><p>352320</p></td><td><p>Itararé</p></td><td><p>Municipal</p></td><td><p>129.001,55</p></td></tr><tr><td></td><td><p>352340</p></td><td><p>Itatiba</p></td><td><p>Municipal</p></td><td><p>143.771,89</p></td></tr><tr><td></td><td><p>352400</p></td><td><p>Itupeva</p></td><td><p>Municipal</p></td><td><p>66.456,26</p></td></tr><tr><td></td><td><p>352410</p></td><td><p>Ituverava</p></td><td><p>Municipal</p></td><td><p>52.137,06</p></td></tr><tr><td></td><td><p>352430</p></td><td><p>Jaboticabal</p></td><td><p>Municipal</p></td><td><p>91.911,56</p></td></tr><tr><td></td><td><p>352440</p></td><td><p>Jacareí</p></td><td><p>Municipal</p></td><td><p>246.462,79</p></td></tr><tr><td></td><td><p>352470</p></td><td><p>Jaguariúna</p></td><td><p>Municipal</p></td><td><p>86.147,98</p></td></tr><tr><td></td><td><p>352530</p></td><td><p>Jaú</p></td><td><p>Municipal</p></td><td><p>307.389,77</p></td></tr><tr><td></td><td><p>352590</p></td><td><p>Jundiaí</p></td><td><p>Municipal</p></td><td><p>466.350,85</p></td></tr><tr><td></td><td><p>352680</p></td><td><p>Lençóis Paulista</p></td><td><p>Municipal</p></td><td><p>194.472,88</p></td></tr><tr><td></td><td><p>352690</p></td><td><p>Limeira</p></td><td><p>Municipal</p></td><td><p>334.676,12</p></td></tr><tr><td></td><td><p>352710</p></td><td><p>Lins</p></td><td><p>Municipal</p></td><td><p>125.023,30</p></td></tr><tr><td></td><td><p>352720</p></td><td><p>Lorena</p></td><td><p>Municipal</p></td><td><p>105.524,08</p></td></tr><tr><td></td><td><p>352730</p></td><td><p>Louveira</p></td><td><p>Municipal</p></td><td><p>246.200,28</p></td></tr><tr><td></td><td><p>352850</p></td><td><p>Mairiporã</p></td><td><p>Municipal</p></td><td><p>100.386,33</p></td></tr><tr><td></td><td><p>352900</p></td><td><p>Marília</p></td><td><p>Municipal</p></td><td><p>357.526,80</p></td></tr><tr><td></td><td><p>352940</p></td><td><p>Mauá</p></td><td><p>Municipal</p></td><td><p>393.801,11</p></td></tr><tr><td></td><td><p>353030</p></td><td><p>Mirassol</p></td><td><p>Municipal</p></td><td><p>71.166,24</p></td></tr><tr><td></td><td><p>353050</p></td><td><p>Mococa</p></td><td><p>Municipal</p></td><td><p>81.945,14</p></td></tr><tr><td></td><td><p>353070</p></td><td><p>Mogi Guaçu</p></td><td><p>Municipal</p></td><td><p>194.132,13</p></td></tr><tr><td></td><td><p>353080</p></td><td><p>Moji Mirim</p></td><td><p>Municipal</p></td><td><p>110.857,02</p></td></tr><tr><td></td><td><p>353130</p></td><td><p>Monte Alto</p></td><td><p>Municipal</p></td><td><p>60.072,09</p></td></tr><tr><td></td><td><p>353350</p></td><td><p>Novo Horizonte</p></td><td><p>Municipal</p></td><td><p>48.835,19</p></td></tr><tr><td></td><td><p>353390</p></td><td><p>Olímpia</p></td><td><p>Municipal</p></td><td><p>33.466,86</p></td></tr><tr><td></td><td><p>353440</p></td><td><p>Osasco</p></td><td><p>Municipal</p></td><td><p>830.833,48</p></td></tr><tr><td></td><td><p>353460</p></td><td><p>Osvaldo Cruz</p></td><td><p>Municipal</p></td><td><p>34.904,01</p></td></tr><tr><td></td><td><p>353470</p></td><td><p>Ourinhos</p></td><td><p>Municipal</p></td><td><p>159.313,44</p></td></tr><tr><td></td><td><p>353475</p></td><td><p>Ouroeste</p></td><td><p>Municipal</p></td><td><p>12.325,38</p></td></tr><tr><td></td><td><p>353550</p></td><td><p>Paraguaçu Paulista</p></td><td><p>Municipal</p></td><td><p>69.497,09</p></td></tr><tr><td></td><td><p>353650</p></td><td><p>Paulínia</p></td><td><p>Municipal</p></td><td><p>130.170,07</p></td></tr><tr><td></td><td><p>353670</p></td><td><p>Pederneiras</p></td><td><p>Municipal</p></td><td><p>55.538,55</p></td></tr><tr><td></td><td><p>353710</p></td><td><p>Pedreira</p></td><td><p>Municipal</p></td><td><p>57.004,13</p></td></tr><tr><td></td><td><p>353730</p></td><td><p>Penápolis</p></td><td><p>Municipal</p></td><td><p>152.987,67</p></td></tr><tr><td></td><td><p>353780</p></td><td><p>Piedade</p></td><td><p>Municipal</p></td><td><p>96.684,42</p></td></tr><tr><td></td><td><p>353800</p></td><td><p>Pindamonhangaba</p></td><td><p>Municipal</p></td><td><p>176.893,39</p></td></tr><tr><td></td><td><p>353880</p></td><td><p>Piraju</p></td><td><p>Municipal</p></td><td><p>8.332,78</p></td></tr><tr><td></td><td><p>353890</p></td><td><p>Pirajuí</p></td><td><p>Municipal</p></td><td><p>19.983,10</p></td></tr><tr><td></td><td><p>353950</p></td><td><p>Pitangueiras</p></td><td><p>Municipal</p></td><td><p>47.249,46</p></td></tr><tr><td></td><td><p>354000</p></td><td><p>Pompéia</p></td><td><p>Municipal</p></td><td><p>96.000,00</p></td></tr><tr><td></td><td><p>354020</p></td><td><p>Pontal</p></td><td><p>Municipal</p></td><td><p>59.433,28</p></td></tr><tr><td></td><td><p>354040</p></td><td><p>Populina</p></td><td><p>Municipal</p></td><td><p>4.959,42</p></td></tr><tr><td></td><td><p>354060</p></td><td><p>Porto Feliz</p></td><td><p>Municipal</p></td><td><p>63.165,03</p></td></tr><tr><td></td><td><p>354070</p></td><td><p>Porto Ferreira</p></td><td><p>Municipal</p></td><td><p>43.936,87</p></td></tr><tr><td></td><td><p>354100</p></td><td><p>Praia Grande</p></td><td><p>Municipal</p></td><td><p>309.153,98</p></td></tr><tr><td></td><td><p>354130</p></td><td><p>Presidente Epitácio</p></td><td><p>Municipal</p></td><td><p>94.478,72</p></td></tr><tr><td></td><td><p>354330</p></td><td><p>Ribeirão Pires</p></td><td><p>Municipal</p></td><td><p>88.072,50</p></td></tr><tr><td></td><td><p>354340</p></td><td><p>Ribeirão Preto</p></td><td><p>Municipal</p></td><td><p>600.477,56</p></td></tr><tr><td></td><td><p>354580</p></td><td><p>Santa Bárbara d'Oeste</p></td><td><p>Municipal</p></td><td><p>728.785,28</p></td></tr><tr><td></td><td><p>354660</p></td><td><p>Santa Fé do Sul</p></td><td><p>Municipal</p></td><td><p>56.828,07</p></td></tr><tr><td></td><td><p>354680</p></td><td><p>Santa Isabel</p></td><td><p>Municipal</p></td><td><p>68.266,00</p></td></tr><tr><td></td><td><p>354760</p></td><td><p>Santa Rosa de Viterbo</p></td><td><p>Municipal</p></td><td><p>20.762,51</p></td></tr><tr><td></td><td><p>354780</p></td><td><p>Santo André</p></td><td><p>Municipal</p></td><td><p>885.290,70</p></td></tr><tr><td></td><td><p>354850</p></td><td><p>Santos</p></td><td><p>Municipal</p></td><td><p>412.091,39</p></td></tr><tr><td></td><td><p>354870</p></td><td><p>São Bernardo do Campo</p></td><td><p>Municipal</p></td><td><p>1.086.950,80</p></td></tr><tr><td></td><td><p>354880</p></td><td><p>São Caetano do Sul</p></td><td><p>Municipal</p></td><td><p>191.675,62</p></td></tr><tr><td></td><td><p>354890</p></td><td><p>São Carlos</p></td><td><p>Municipal</p></td><td><p>286.415,63</p></td></tr><tr><td></td><td><p>354970</p></td><td><p>São José do Rio Pardo</p></td><td><p>Municipal</p></td><td><p>65.363,40</p></td></tr><tr><td></td><td><p>354980</p></td><td><p>São José do Rio Preto</p></td><td><p>Municipal</p></td><td><p>548.011,21</p></td></tr><tr><td></td><td><p>354990</p></td><td><p>São José dos Campos</p></td><td><p>Municipal</p></td><td><p>858.819,85</p></td></tr><tr><td></td><td><p>355010</p></td><td><p>São Manuel</p></td><td><p>Municipal</p></td><td><p>95.556,53</p></td></tr><tr><td></td><td><p>355020</p></td><td><p>São Miguel Arcanjo</p></td><td><p>Municipal</p></td><td><p>44.068,30</p></td></tr><tr><td></td><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>Municipal</p></td><td><p>8.050.301,57</p></td></tr><tr><td></td><td><p>355040</p></td><td><p>São Pedro</p></td><td><p>Municipal</p></td><td><p>1.350.442,19</p></td></tr><tr><td></td><td><p>355060</p></td><td><p>São Roque</p></td><td><p>Municipal</p></td><td><p>142.998,55</p></td></tr><tr><td></td><td><p>355070</p></td><td><p>São Sebastião</p></td><td><p>Municipal</p></td><td><p>59.882,29</p></td></tr><tr><td></td><td><p>355100</p></td><td><p>São Vicente</p></td><td><p>Municipal</p></td><td><p>347.884,64</p></td></tr><tr><td></td><td><p>355170</p></td><td><p>Sertãozinho</p></td><td><p>Municipal</p></td><td><p>226.012,05</p></td></tr><tr><td></td><td><p>355220</p></td><td><p>Sorocaba</p></td><td><p>Municipal</p></td><td><p>229.580,80</p></td></tr><tr><td></td><td><p>355230</p></td><td><p>Sud Mennucci</p></td><td><p>Municipal</p></td><td><p>9.181,28</p></td></tr><tr><td></td><td><p>355250</p></td><td><p>Suzano</p></td><td><p>Municipal</p></td><td><p>354.067,00</p></td></tr><tr><td></td><td><p>355270</p></td><td><p>Tabatinga</p></td><td><p>Municipal</p></td><td><p>2.921,77</p></td></tr><tr><td></td><td><p>355280</p></td><td><p>Taboão da Serra</p></td><td><p>Municipal</p></td><td><p>100.839,36</p></td></tr><tr><td></td><td><p>355330</p></td><td><p>Tambaú</p></td><td><p>Municipal</p></td><td><p>27.606,90</p></td></tr><tr><td></td><td><p>355370</p></td><td><p>Taquaritinga</p></td><td><p>Municipal</p></td><td><p>71.584,34</p></td></tr><tr><td></td><td><p>355380</p></td><td><p>Taquarituba</p></td><td><p>Municipal</p></td><td><p>26.919,27</p></td></tr><tr><td></td><td><p>355400</p></td><td><p>Tatuí</p></td><td><p>Municipal</p></td><td><p>174.946,43</p></td></tr><tr><td></td><td><p>355410</p></td><td><p>Taubaté</p></td><td><p>Municipal</p></td><td><p>185.565,28</p></td></tr><tr><td></td><td><p>355450</p></td><td><p>Tietê</p></td><td><p>Municipal</p></td><td><p>50.053,33</p></td></tr><tr><td></td><td><p>355670</p></td><td><p>Vinhedo</p></td><td><p>Municipal</p></td><td><p>93.654,31</p></td></tr><tr><td></td><td><p>355700</p></td><td><p>Votorantim</p></td><td><p>Municipal</p></td><td><p>144.457,23</p></td></tr><tr><td></td><td><p>350000</p></td><td><p>Gestão estadual</p></td><td><p>Estadual</p></td><td><p>23.100.203,04</p></td></tr><tr><td><p>TOTAL</p></td><td><p>54.625.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | LIMITE FINANCEIRO R$ |
+| --- | --- | --- | --- | --- |
+| SP | 350010 | Adamantina | Municipal | 129.772,60 |
+|  | 350160 | Americana | Municipal | 285.023,02 |
+|  | 350190 | Amparo | Municipal | 113.612,12 |
+|  | 350270 | Apiaí | Municipal | 53.393,84 |
+|  | 350320 | Araraquara | Municipal | 144.937,20 |
+|  | 350340 | Arealva | Municipal | 145.326,64 |
+|  | 350400 | Assis | Municipal | 45.961,61 |
+|  | 350420 | Auriflama | Municipal | 6.265,59 |
+|  | 350450 | Avaré | Municipal | 34.739,24 |
+|  | 350520 | Bariri | Municipal | 34.233,82 |
+|  | 350550 | Barretos | Municipal | 288.290,56 |
+|  | 350590 | Batatais | Municipal | 134.880,05 |
+|  | 350635 | Bertioga | Municipal | 60.151,61 |
+|  | 350650 | Birigui | Municipal | 147.078,96 |
+|  | 350740 | Borborema | Municipal | 18.188,17 |
+|  | 350810 | Buritama | Municipal | 53.863,60 |
+|  | 350940 | Cajuru | Municipal | 33.315,37 |
+|  | 350950 | Campinas | Municipal | 1.432.357,36 |
+|  | 350960 | Campo Limpo Paulista | Municipal | 126.826,15 |
+|  | 351020 | Capão Bonito | Municipal | 65.202,81 |
+|  | 351050 | Caraguatatuba | Municipal | 65.771,83 |
+|  | 351080 | Casa Branca | Municipal | 36.139,85 |
+|  | 351110 | Catanduva | Municipal | 144.966,24 |
+|  | 351140 | Cerqueira César | Municipal | 26.916,06 |
+|  | 351150 | Cerquilho | Municipal | 35.769,20 |
+|  | 351160 | Cesário Lange | Municipal | 21.588,74 |
+|  | 351170 | Charqueada | Municipal | 18.793,92 |
+|  | 351200 | Colina | Municipal | 9.969,41 |
+|  | 351220 | Conchal | Municipal | 30.667,22 |
+|  | 351280 | Cosmópolis | Municipal | 85.950,51 |
+|  | 351350 | Cubatão | Municipal | 124.304,29 |
+|  | 351360 | Cunha | Municipal | 25.632,16 |
+|  | 351380 | Diadema | Municipal | 365.259,15 |
+|  | 351500 | Embu das Artes | Municipal | 150.000,00 |
+|  | 351630 | Francisco Morato | Municipal | 429.361,94 |
+|  | 351670 | Garça | Municipal | 11.036,80 |
+|  | 351740 | Guaíra | Municipal | 103.549,57 |
+|  | 351820 | Guararapes | Municipal | 40.691,23 |
+|  | 351840 | Guaratinguetá | Municipal | 144.890,10 |
+|  | 351860 | Guariba | Municipal | 47.708,65 |
+|  | 351870 | Guarujá | Municipal | 304.765,82 |
+|  | 351880 | Guarulhos | Municipal | 672.408,89 |
+|  | 351907 | Hortolândia | Municipal | 274.618,84 |
+|  | 351940 | Ibirá | Municipal | 14.742,63 |
+|  | 351960 | Ibitinga | Municipal | 48.435,34 |
+|  | 352010 | Igarapava | Municipal | 36.201,71 |
+|  | 352050 | Indaiatuba | Municipal | 299.333,83 |
+|  | 352070 | Indiaporã | Municipal | 4.635,85 |
+|  | 352220 | Itapecerica da Serra | Municipal | 187.466,20 |
+|  | 352260 | Itapira | Municipal | 88.949,47 |
+|  | 352270 | Itápolis | Municipal | 51.295,27 |
+|  | 352280 | Itaporanga | Municipal | 12.662,41 |
+|  | 352320 | Itararé | Municipal | 129.001,55 |
+|  | 352340 | Itatiba | Municipal | 143.771,89 |
+|  | 352400 | Itupeva | Municipal | 66.456,26 |
+|  | 352410 | Ituverava | Municipal | 52.137,06 |
+|  | 352430 | Jaboticabal | Municipal | 91.911,56 |
+|  | 352440 | Jacareí | Municipal | 246.462,79 |
+|  | 352470 | Jaguariúna | Municipal | 86.147,98 |
+|  | 352530 | Jaú | Municipal | 307.389,77 |
+|  | 352590 | Jundiaí | Municipal | 466.350,85 |
+|  | 352680 | Lençóis Paulista | Municipal | 194.472,88 |
+|  | 352690 | Limeira | Municipal | 334.676,12 |
+|  | 352710 | Lins | Municipal | 125.023,30 |
+|  | 352720 | Lorena | Municipal | 105.524,08 |
+|  | 352730 | Louveira | Municipal | 246.200,28 |
+|  | 352850 | Mairiporã | Municipal | 100.386,33 |
+|  | 352900 | Marília | Municipal | 357.526,80 |
+|  | 352940 | Mauá | Municipal | 393.801,11 |
+|  | 353030 | Mirassol | Municipal | 71.166,24 |
+|  | 353050 | Mococa | Municipal | 81.945,14 |
+|  | 353070 | Mogi Guaçu | Municipal | 194.132,13 |
+|  | 353080 | Moji Mirim | Municipal | 110.857,02 |
+|  | 353130 | Monte Alto | Municipal | 60.072,09 |
+|  | 353350 | Novo Horizonte | Municipal | 48.835,19 |
+|  | 353390 | Olímpia | Municipal | 33.466,86 |
+|  | 353440 | Osasco | Municipal | 830.833,48 |
+|  | 353460 | Osvaldo Cruz | Municipal | 34.904,01 |
+|  | 353470 | Ourinhos | Municipal | 159.313,44 |
+|  | 353475 | Ouroeste | Municipal | 12.325,38 |
+|  | 353550 | Paraguaçu Paulista | Municipal | 69.497,09 |
+|  | 353650 | Paulínia | Municipal | 130.170,07 |
+|  | 353670 | Pederneiras | Municipal | 55.538,55 |
+|  | 353710 | Pedreira | Municipal | 57.004,13 |
+|  | 353730 | Penápolis | Municipal | 152.987,67 |
+|  | 353780 | Piedade | Municipal | 96.684,42 |
+|  | 353800 | Pindamonhangaba | Municipal | 176.893,39 |
+|  | 353880 | Piraju | Municipal | 8.332,78 |
+|  | 353890 | Pirajuí | Municipal | 19.983,10 |
+|  | 353950 | Pitangueiras | Municipal | 47.249,46 |
+|  | 354000 | Pompéia | Municipal | 96.000,00 |
+|  | 354020 | Pontal | Municipal | 59.433,28 |
+|  | 354040 | Populina | Municipal | 4.959,42 |
+|  | 354060 | Porto Feliz | Municipal | 63.165,03 |
+|  | 354070 | Porto Ferreira | Municipal | 43.936,87 |
+|  | 354100 | Praia Grande | Municipal | 309.153,98 |
+|  | 354130 | Presidente Epitácio | Municipal | 94.478,72 |
+|  | 354330 | Ribeirão Pires | Municipal | 88.072,50 |
+|  | 354340 | Ribeirão Preto | Municipal | 600.477,56 |
+|  | 354580 | Santa Bárbara d'Oeste | Municipal | 728.785,28 |
+|  | 354660 | Santa Fé do Sul | Municipal | 56.828,07 |
+|  | 354680 | Santa Isabel | Municipal | 68.266,00 |
+|  | 354760 | Santa Rosa de Viterbo | Municipal | 20.762,51 |
+|  | 354780 | Santo André | Municipal | 885.290,70 |
+|  | 354850 | Santos | Municipal | 412.091,39 |
+|  | 354870 | São Bernardo do Campo | Municipal | 1.086.950,80 |
+|  | 354880 | São Caetano do Sul | Municipal | 191.675,62 |
+|  | 354890 | São Carlos | Municipal | 286.415,63 |
+|  | 354970 | São José do Rio Pardo | Municipal | 65.363,40 |
+|  | 354980 | São José do Rio Preto | Municipal | 548.011,21 |
+|  | 354990 | São José dos Campos | Municipal | 858.819,85 |
+|  | 355010 | São Manuel | Municipal | 95.556,53 |
+|  | 355020 | São Miguel Arcanjo | Municipal | 44.068,30 |
+|  | 355030 | São Paulo | Municipal | 8.050.301,57 |
+|  | 355040 | São Pedro | Municipal | 1.350.442,19 |
+|  | 355060 | São Roque | Municipal | 142.998,55 |
+|  | 355070 | São Sebastião | Municipal | 59.882,29 |
+|  | 355100 | São Vicente | Municipal | 347.884,64 |
+|  | 355170 | Sertãozinho | Municipal | 226.012,05 |
+|  | 355220 | Sorocaba | Municipal | 229.580,80 |
+|  | 355230 | Sud Mennucci | Municipal | 9.181,28 |
+|  | 355250 | Suzano | Municipal | 354.067,00 |
+|  | 355270 | Tabatinga | Municipal | 2.921,77 |
+|  | 355280 | Taboão da Serra | Municipal | 100.839,36 |
+|  | 355330 | Tambaú | Municipal | 27.606,90 |
+|  | 355370 | Taquaritinga | Municipal | 71.584,34 |
+|  | 355380 | Taquarituba | Municipal | 26.919,27 |
+|  | 355400 | Tatuí | Municipal | 174.946,43 |
+|  | 355410 | Taubaté | Municipal | 185.565,28 |
+|  | 355450 | Tietê | Municipal | 50.053,33 |
+|  | 355670 | Vinhedo | Municipal | 93.654,31 |
+|  | 355700 | Votorantim | Municipal | 144.457,23 |
+|  | 350000 | Gestão estadual | Estadual | 23.100.203,04 |
+| TOTAL | 54.625.000,00 |  |  |  |

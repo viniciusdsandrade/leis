@@ -25,4 +25,7 @@ ANDERSON ROZENO BOZETTI BATISTA
 
 ## ANEXO I — CURSO/DISCIPLINA: ENGENHARIA CIVIL - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>KESLEY ANTONIO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>61,68</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>LUCIANO GONÇALVES DILLEM</p></td>      <td rowspan="1" colspan="1"><p>39,79</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº. INSCRIÇÃO | NOME | PONTUAÇÃO | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 004 | KESLEY ANTONIO SANTOS | 61,68 | 1º |
+| 002 | LUCIANO GONÇALVES DILLEM | 39,79 | 2º |

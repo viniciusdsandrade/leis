@@ -155,14 +155,55 @@ Presidente do Conselho
 
 Anexo I Requerimento/Ato de Concessão de rubricas indenizatórias e de gratificações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4ª REGIÃO - CREFITO-4 MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>REQUERIMENTO DE CONCESSÃO Nº /ANO/SETOR OU DEPARTAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PROPONENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. NOME:</p></td>      <td rowspan="1" colspan="1"><p>2. CARGO/FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>AGENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. NOME:</p></td>      <td rowspan="1" colspan="1"><p>2. CARGO/FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. LOCAL (se houver):</p></td>      <td rowspan="1" colspan="1"><p>4. DATA IDA:</p><p>5. DATA VOLTA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6. OBJETIVO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>7. TIPO DE RUBRICA, QUANTIDADE E VALORES:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. ASSINATURA DO(A) PROPONENTE:</p></td>      <td rowspan="1" colspan="1"><p>9. DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATO DE CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. VISTO DO(A) PRESIDENTE:</p></td>      <td rowspan="1" colspan="1"><p>2. VISTO DO(A) TESOUREIRO(A):</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4ª REGIÃO - CREFITO-4 MG</td></tr>
+<tr><td colspan="2">REQUERIMENTO DE CONCESSÃO Nº /ANO/SETOR OU DEPARTAMENTO</td></tr>
+<tr><td colspan="2">PROPONENTE</td></tr>
+<tr><td>1. NOME:</td><td>2. CARGO/FUNÇÃO:</td></tr>
+<tr><td colspan="2">AGENTE</td></tr>
+<tr><td>1. NOME:</td><td>2. CARGO/FUNÇÃO:</td></tr>
+<tr><td>3. LOCAL (se houver):</td><td>4. DATA IDA:<br>5. DATA VOLTA:</td></tr>
+<tr><td colspan="2">6. OBJETIVO:</td></tr>
+<tr><td colspan="2">7. TIPO DE RUBRICA, QUANTIDADE E VALORES:</td></tr>
+<tr><td>8. ASSINATURA DO(A) PROPONENTE:</td><td>9. DATA:</td></tr>
+<tr><td colspan="2">ATO DE CONCESSÃO</td></tr>
+<tr><td>1. VISTO DO(A) PRESIDENTE:</td><td>2. VISTO DO(A) TESOUREIRO(A):</td></tr>
+</table>
 
 Anexo II Descrição dos valores de rubricas indenizatórias e de gratificação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIAS</p></td>      <td rowspan="1" colspan="1"><p>Diretoria e Conselheiros(as)</p></td>      <td rowspan="1" colspan="1"><p>Empregados com Dedicação Integral e Colaboradores(as)</p></td>      <td rowspan="1" colspan="1"><p>Empregados(as)</p><p>com Fiscalização de Jornada</p></td>      <td rowspan="1" colspan="1"><p>Fiscais e Motorista</p></td>      <td rowspan="1" colspan="1"><p>Fiscais e Motorista com Diretoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COM PERNOITE</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Na UF de origem</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.388,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outra UF</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.388,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEM PERNOITE</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Na UF de origem</p></td>      <td rowspan="1" colspan="1"><p>R$ 694,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 550,00</p></td>      <td rowspan="1" colspan="1"><p>-</p><p><em>*Hora extra, se houver.</em></p></td>      <td rowspan="1" colspan="1"><p>-</p><p><em>*Hora extra, se houver.</em></p></td>      <td rowspan="1" colspan="1"><p>-</p><p><em>*Hora extra, se houver.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outra UF</p></td>      <td rowspan="1" colspan="1"><p>R$ 694,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 550,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 550,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 550,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 550,00</p></td>     </tr>    </tbody>   </table>
+| DIÁRIAS | Diretoria e Conselheiros(as) | Empregados com Dedicação Integral e Colaboradores(as) | Empregados(as)<br>com Fiscalização de Jornada | Fiscais e Motorista | Fiscais e Motorista com Diretoria |
+| --- | --- | --- | --- | --- | --- |
+| COM PERNOITE |  |  |  |  |  |
+| Na UF de origem | R$ 1.388,00 | R$ 1.100,00 | R$ 1.100,00 | R$ 350,00 | R$ 500,00 |
+| Outra UF | R$ 1.388,00 | R$ 1.100,00 | R$ 1.100,00 | R$ 1.100,00 | R$ 1.100,00 |
+| SEM PERNOITE |  |  |  |  |  |
+| Na UF de origem | R$ 694,00 | R$ 550,00 | -<br>*\*Hora extra, se houver.* | -<br>*\*Hora extra, se houver.* | -<br>*\*Hora extra, se houver.* |
+| Outra UF | R$ 694,00 | R$ 550,00 | R$ 550,00 | R$ 550,00 | R$ 550,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Diária Internacional</p></td>      <td rowspan="1" colspan="2"><p>Diretoria, Conselheiros(as) titulares e suplentes</p></td>      <td rowspan="1" colspan="2"><p>Colaboradores(as) eventuais e Empregados(as)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>U$727,00</p></td>      <td rowspan="1" colspan="2"><p>U$691,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jeton</p></td>      <td rowspan="1" colspan="5"><p>Diretoria e demais conselheiros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="5"><p>R$ 950,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Auxílio Representação</p></td>      <td rowspan="1" colspan="2"><p>Diretoria, Conselheiros(as) titulares e suplentes</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores(as) eventuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="2"><p>R$ 690,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Diária Internacional</td><td colspan="2">Diretoria, Conselheiros(as) titulares e suplentes</td><td colspan="2">Colaboradores(as) eventuais e Empregados(as)</td></tr>
+<tr><td colspan="2"></td><td colspan="2">U$727,00</td><td colspan="2">U$691,00</td></tr>
+<tr><td>Jeton</td><td colspan="5">Diretoria e demais conselheiros</td></tr>
+<tr><td></td><td colspan="5">R$ 950,00</td></tr>
+<tr><td colspan="3">Auxílio Representação</td><td colspan="2">Diretoria, Conselheiros(as) titulares e suplentes</td><td>Colaboradores(as) eventuais</td></tr>
+<tr><td colspan="3"></td><td colspan="2">R$ 690,00</td><td>R$ 500,00</td></tr>
+</table>
 
 Anexo III Relatório de atividades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4ª REGIÃO - CREFITO-4 MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RELATÓRIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. NOME:</p></td>      <td rowspan="1" colspan="2"><p>2. CARGO/FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. CPF:</p></td>      <td rowspan="1" colspan="2"><p>4. DADOS BANCÁRIOS (banco, agência e conta corrente - se for conjunta, informar o(a) outro titular):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>5. DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. LOCAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>7. TRECHO VIAJADO COM DATA DE IDA E DE RETORNO (se houver):</p><p>IDA:</p><p>RETORNO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>8. DESCRIÇÃO DAS ATIVIDADES DESENVOLVIDAS (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>9. DECLARO QUE REALIZEI A ATIVIDADE ANTERIORMENTE MENCIONADA E QUE NÃO RECEBI VERBA DE AUXÍLIO DE REPRESENTAÇÃO, DIÁRIA OU JETON DE OUTRO ÓRGÃO PÚBLICO NA(S) DATA(S) REFERIDA(S).</p><p>ASSINATURA:</p></td>      <td rowspan="1" colspan="1"><p>10. DATA DA ENTREGA DO RELATÓRIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>11. VISTO DA PRESIDÊNCIA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4ª REGIÃO - CREFITO-4 MG</td></tr>
+<tr><td colspan="3">RELATÓRIO DE ATIVIDADES</td></tr>
+<tr><td>1. NOME:</td><td colspan="2">2. CARGO/FUNÇÃO:</td></tr>
+<tr><td>3. CPF:</td><td colspan="2">4. DADOS BANCÁRIOS (banco, agência e conta corrente - se for conjunta, informar o(a) outro titular):</td></tr>
+<tr><td colspan="3">5. DATA:</td></tr>
+<tr><td colspan="3">6. LOCAL:</td></tr>
+<tr><td colspan="3">7. TRECHO VIAJADO COM DATA DE IDA E DE RETORNO (se houver):<br>IDA:<br>RETORNO:</td></tr>
+<tr><td colspan="3">8. DESCRIÇÃO DAS ATIVIDADES DESENVOLVIDAS (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</td></tr>
+<tr><td colspan="2">9. DECLARO QUE REALIZEI A ATIVIDADE ANTERIORMENTE MENCIONADA E QUE NÃO RECEBI VERBA DE AUXÍLIO DE REPRESENTAÇÃO, DIÁRIA OU JETON DE OUTRO ÓRGÃO PÚBLICO NA(S) DATA(S) REFERIDA(S).<br>ASSINATURA:</td><td>10. DATA DA ENTREGA DO RELATÓRIO:</td></tr>
+<tr><td colspan="3">11. VISTO DA PRESIDÊNCIA:</td></tr>
+</table>

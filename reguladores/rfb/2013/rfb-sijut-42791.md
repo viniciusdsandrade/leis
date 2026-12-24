@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42791/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42791/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42791"
-sha256_texto: "b45ec87e1de1387ebe6803f2a51ba0081bb8e425afef0480974b460be61ec003"
+sha256_texto: "cb0055a6a996d324f35b0b07692b1b0ad19c6e24c526b87227856e05c438aec9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 26, de 11 de junho de 2013
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, o Delegado da Receita Federal do Bras
 
 **Art. 1º** - INAPTA a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, por motivo de não ter sido localizada no endereço constante no CNPJ, o contribuinte abaixo
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>10.538.755/0001-06</p>    </td>    <td>    <p>PESS &amp; HANKE LTDA</p>    </td>    <td>    <p>10140.720449/2013-70</p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 10.538.755/0001-06 | PESS &amp; HANKE LTDA | 10140.720449/2013-70 |
 
 **Art. 2º** - É considerado inidôneo, não produzindo efeitos tributários em favor de terceiro interessado, o documento emitido por pessoa jurídica cuja inscrição no CNPJ tenha sido declarada inapta.
 

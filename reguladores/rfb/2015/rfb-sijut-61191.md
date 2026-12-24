@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61191/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61191"
-sha256_texto: "c48f106fdeed5cf018555caef048f71bd902f8049726eb30839b92b66632cfbc"
+sha256_texto: "432ea5512a32d7f0f1ad9e7d06a82b62e066f9b3292fb4db5a84b1e017ed8228"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 8, de 12 de fevereiro de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCELA  			STORCK BOHN</p>  		</td>  		<td>  			<p>014.070.240-78</p>  		</td>  		<td>  			<p>11065.724786/2014-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MOISELE  			LAGES RODRIGUES</p>  		</td>  		<td>  			<p>004.494.130-71</p>  		</td>  		<td>  			<p>11065.724787/2014-74</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARCELA STORCK BOHN | 014.070.240-78 | 11065.724786/2014-20 |
+| MOISELE LAGES RODRIGUES | 004.494.130-71 | 11065.724787/2014-74 |
 
 **Art. 2º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

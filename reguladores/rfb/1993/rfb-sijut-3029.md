@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3029/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3029/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3029"
-sha256_texto: "e59010a0a2e8d08a9bcb5177a52a5b101f6a3a0e3dfa00f602683c1795069a9a"
+sha256_texto: "d78b4317fe466d2f9b170bde57410c7b0eb799e9d47047a73e10c53f2c0ba825"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 191, de 29 de dezembro de 1993
@@ -27,6 +27,6 @@ declara a expressão monetária da UFIR diária para os dias abaixo:
 
 DIA DIA 04/01/94 190,64 05/01/94 193,55 06/01/94 196,51 07/01/94 199,51 10/01/94 202,56
 
-<table>              <tbody>                <tr>                  <td>                                          DIA                     DIA                                        04/01/94                 190,64                                        05/01/94                 193,55                                        06/01/94                 196,51                                        07/01/94                 199,51                                        10/01/94                 202,56                  </td>                </tr>              </tbody>            </table>
+DIA DIA 04/01/94 190,64 05/01/94 193,55 06/01/94 196,51 07/01/94 199,51 10/01/94 202,56
 
 OSIRIS DE AZEVEDO LOPES FILHO

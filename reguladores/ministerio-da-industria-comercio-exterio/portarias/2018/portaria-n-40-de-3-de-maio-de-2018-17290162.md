@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa FAE - Sistemas de Medição S/A., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 07.281.413/0001-30, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho para medição de vazão volumétrica de água, baseado em técnica digital</p></td><td><p>FLUXUS RF; FLUXUS PULSO</p></td></tr><tr><td><p>Aparelho emissor com receptor incorporado, próprio para comunicação de dados a partir de equipamentos elétricos, baseado em técnica digital</p></td><td><p>HYDRA RF; HYDRA PULSO</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho para medição de vazão volumétrica de água, baseado em técnica digital | FLUXUS RF; FLUXUS PULSO |
+| Aparelho emissor com receptor incorporado, próprio para comunicação de dados a partir de equipamentos elétricos, baseado em técnica digital | HYDRA RF; HYDRA PULSO |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

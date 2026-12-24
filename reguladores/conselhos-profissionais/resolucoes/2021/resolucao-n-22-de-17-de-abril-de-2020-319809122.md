@@ -27,7 +27,15 @@ CONSIDERANDO a necessidade de se implementar meio eficaz para que profissionais 
 
 **Art. 2º** O valor da taxa do TRT-CR será equivalente ao somatório das taxas aplicáveis para cada um dos projetos informados, em conformidade com a faixa em que, pelo seu valor, estejam inseridos, até o limite global de R$ 800.000,00 (oitocentos mil reais):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Projeto de Crédito Rural</p></td>      <td rowspan="1" colspan="1"><p>Valor do TRT-CR (em Reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 15,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 10.001,00 até 30.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 30.000,01 até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 25,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 50.000,01 até 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 100.000,01 até 400.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 35,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 400.000,01 até 800.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual ou superior a R$ 800.000,01</p></td>      <td rowspan="1" colspan="1"><p>Obrigatória a utilização do TRT de Obra/Serviço</p></td>     </tr>    </tbody>   </table>
+| Valor do Projeto de Crédito Rural | Valor do TRT-CR (em Reais) |
+| --- | --- |
+| até R$ 10.000,00 | R$ 15,00 |
+| de R$ 10.001,00 até 30.000,00 | R$ 20,00 |
+| de R$ 30.000,01 até 50.000,00 | R$ 25,00 |
+| De R$ 50.000,01 até 100.000,00 | R$ 30,00 |
+| de R$ 100.000,01 até 400.000,00 | R$ 35,00 |
+| de R$ 400.000,01 até 800.000,00 | R$ 40,00 |
+| Igual ou superior a R$ 800.000,01 | Obrigatória a utilização do TRT de Obra/Serviço |
 
 **Art. 3º** O preenchimento das informações relativas aos projetos contratados e a quitação da respectiva taxa do TRT-CR, para o seu registro definitivo, deverão observar as seguintes regras:
 

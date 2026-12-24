@@ -31,23 +31,54 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.003 - Salário Substituição</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.606,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.005 - Gratificação por Tempo de Serviço</p></td>      <td rowspan="1" colspan="1"><p>R$ 23.155,37</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.003 - Salário Substituição | R$ 12.606,20 |
+| 6.2.2.1.1.01.01.01.005 - Gratificação por Tempo de Serviço | R$ 23.155,37 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.01 - BENEFICIOS A PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.01.002 - Vale Refeição</p></td>      <td rowspan="1" colspan="1"><p>R$ 138.461,86</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| --- | --- |
+| 6.2.2.1.1.01.04.01 - BENEFICIOS A PESSOAL |  |
+| 6.2.2.1.1.01.04.01.002 - Vale Refeição | R$ 138.461,86 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.008 - Peças e Acessórios para Viaturas</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.540,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.014 - Aquisição de Softwares de Base</p></td>      <td rowspan="1" colspan="1"><p>R$ 194.870,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| --- | --- |
+| 6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO |  |
+| 6.2.2.1.1.01.04.03.001.008 - Peças e Acessórios para Viaturas | R$ 21.540,14 |
+| 6.2.2.1.1.01.04.03.001.014 - Aquisição de Softwares de Base | R$ 194.870,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.040 - Serviços de Assessoria e Consultoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.044 - Reparos, Manutenção e Conservação de Veículos</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.327,14</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| --- | --- |
+| 6.2.2.1.1.01.04.040 - Serviços de Assessoria e Consultoria | R$ 20.000,00 |
+| 6.2.2.1.1.01.04.044 - Reparos, Manutenção e Conservação de Veículos | R$ 13.327,14 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.07 - SERVIÇOS BANCÁRIOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.07.001 - Tarifas Bancárias</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.218,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.07.002 - Tarifas sobre Cobrança</p></td>      <td rowspan="1" colspan="1"><p>R$ 118.044,28</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01.04.07 - SERVIÇOS BANCÁRIOS |  |
+| --- | --- |
+| 6.2.2.1.1.01.04.07.001 - Tarifas Bancárias | R$ 3.218,80 |
+| 6.2.2.1.1.01.04.07.002 - Tarifas sobre Cobrança | R$ 118.044,28 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02 - INVERSÕES FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02 - AQUISIÇÃO DE IMÓVEIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02.001 - Aquisição de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 8.545.223,79</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL |  |
+| --- | --- |
+| 6.2.2.1.1.02.02 - INVERSÕES FINANCEIRAS |  |
+| 6.2.2.1.1.02.02.02 - AQUISIÇÃO DE IMÓVEIS |  |
+| 6.2.2.1.1.02.02.02.001 - Aquisição de Imóveis | R$ 8.000.000,00 |
+| **TOTAL** | **R$ 8.545.223,79** |
 
 **Artigo 2** º - Aprovar a anulação de dotação orçamentária do exercício de 2021, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 545.223,79 (quinhentos e quarenta e cinco mil duzentos e vinte e três reais e setenta e nove centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.009 - Serviço de Correios</p></td>      <td rowspan="1" colspan="1"><p>R$ 149.430,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.012 - Serviços de Informática</p></td>      <td rowspan="1" colspan="1"><p>R$ 207.638,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.013 - Passagens Aéreas, Terrestres e Marítimas</p></td>      <td rowspan="1" colspan="1"><p>R$ 117.390,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.018 - Serviços de Apoio Administrativo e Operacional</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.764,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 545.223,79</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.009 - Serviço de Correios | R$ 149.430,29 |
+| 6.2.2.1.1.01.04.012 - Serviços de Informática | R$ 207.638,54 |
+| 6.2.2.1.1.01.04.013 - Passagens Aéreas, Terrestres e Marítimas | R$ 117.390,90 |
+| 6.2.2.1.1.01.04.018 - Serviços de Apoio Administrativo e Operacional | R$ 70.764,06 |
+| **TOTAL** | **R$ 545.223,79** |
 
 **Artigo 3º** - Os valores dos presentes créditos serão cobertos com recursos provenientes da parte do superávit financeiro do exercício anterior, da anulação que trata o Artigo 2º.
 

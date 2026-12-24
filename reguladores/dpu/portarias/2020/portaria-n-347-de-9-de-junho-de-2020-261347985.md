@@ -31,4 +31,30 @@ Considerando o Processo Administrativo SEI nº 08038.017100/2020-10 , resolve:
 
 GABRIEL FARIA OLIVEIRA
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0030</p></td><td><p>Programa de Gestão e Manutenção da Defensoria Pública da União</p></td><td><p>910.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>03 301</p></td><td><p>0030 2004</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>910.000</p></td></tr><tr><td><p>03 301</p></td><td><p>0030 2004 0001</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>910.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>910.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>910.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>910.000</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0030</p></td><td><p>Programa de Gestão e Manutenção da Defensoria Pública da União</p></td><td><p>910.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>03 331</p></td><td><p>0030 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>910.000</p></td></tr><tr><td><p>03 331</p></td><td><p>0030 212B 0001</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>910.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>910.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>910.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>910.000</p></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0030 | Programa de Gestão e Manutenção da Defensoria Pública da União | 910.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 301 | 0030 2004 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 910.000 |
+| 03 301 | 0030 2004 0001 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 910.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 910.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 910.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 910.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0030 | Programa de Gestão e Manutenção da Defensoria Pública da União | 910.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 331 | 0030 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 910.000 |
+| 03 331 | 0030 212B 0001 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 910.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 910.000 |
+| TOTAL - FISCAL | 910.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 910.000 |  |  |  |  |  |  |  |  |

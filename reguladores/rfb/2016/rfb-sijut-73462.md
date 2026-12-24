@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73462/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73462/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73462"
-sha256_texto: "1bfd1eabc704f680ff9fc25d8c73fd3be8ba769f86ad35c28839063e011db239"
+sha256_texto: "97831209faec0b72b8ea3765297c0b6f2994565606eb08870ddc39c01f0cb0d5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 137, de 7 de abril de 2016
@@ -45,4 +45,14 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>RELAÇÃO  			DOS CNPJ DAS PESSOAS EXCLUÍDAS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DRF  			07108 RIO DE JANEIRO I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PARCELAMENTO  			EM 130 MESES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LOTE  			25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.704.927/0001-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.031.628/0001-65</p>  		</td>  	</tr>  </table>
+RELAÇÃO DOS CNPJ DAS PESSOAS EXCLUÍDAS
+
+DRF 07108 RIO DE JANEIRO I
+
+PARCELAMENTO EM 130 MESES
+
+LOTE 25
+
+00.704.927/0001-02
+
+72.031.628/0001-65

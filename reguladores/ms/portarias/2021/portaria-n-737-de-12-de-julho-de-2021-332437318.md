@@ -39,7 +39,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 52 17 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Instituto Presbiteriano Mackenzie / Hospital Universitario Evangélico Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Augusto Stellfeld, n° 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 52 17 PR 01
+
+I - Denominação: Instituto Presbiteriano Mackenzie / Hospital Universitario Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - Endereço: Augusto Stellfeld, n° 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2°** A autorização concedida por meio desta Portaria terá validade de um ano.
 

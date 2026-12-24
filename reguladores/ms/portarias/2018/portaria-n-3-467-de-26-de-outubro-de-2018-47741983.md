@@ -37,7 +37,9 @@ Considerando as documentações apresentadas pelos Municípios do Estado de São
 
 **Art. 1º** Fica habilitado o Serviço Hospitalar de Referência para atenção às pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas listado a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>Registro</p></td><td><p>354260</p></td><td><p>5</p></td><td><p>ASSOC DE PROT E ASSIT A MATERNIDADE E A INFANCIA DE REGISTRO</p></td><td><p>2079593</p></td><td><p>Estadual</p></td><td><p>636</p></td><td><p>1812</p></td><td><p>336.606,60</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Registro | 354260 | 5 | ASSOC DE PROT E ASSIT A MATERNIDADE E A INFANCIA DE REGISTRO | 2079593 | Estadual | 636 | 1812 | 336.606,60 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 336.606,60 (trezentos e trinta e seis mil seiscentos e seis reais e sessenta centavos) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo.
 

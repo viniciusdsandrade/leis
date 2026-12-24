@@ -29,7 +29,12 @@ I - o item 3 ao campo referente ao Estado de Amazonas:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>21.996.818/0001-86</p></td>      <td rowspan="1" colspan="1"><p>05.365.168-5</p></td>      <td rowspan="1" colspan="1"><p>AMAZONIA ENERGIA INDUSTRIA E COMERCIO DE COMBUSTIVEIS LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">AMAZONAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>AM</td><td>EAC</td><td>IMPORTAÇÃO</td><td>21.996.818/0001-86</td><td>05.365.168-5</td><td>AMAZONIA ENERGIA INDUSTRIA E COMERCIO DE COMBUSTIVEIS LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ";
 
@@ -37,7 +42,12 @@ II - o item 3 ao campo referente ao Estado de Sergipe:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>SERGIPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>45.335.934/0046-14</p></td>      <td rowspan="1" colspan="1"><p>27.207.898-0</p></td>      <td rowspan="1" colspan="1"><p>ECE S.A.</p></td>      <td rowspan="1" colspan="1"><p>1º.03.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">SERGIPE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>SE</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÃO INTERNA</td><td>45.335.934/0046-14</td><td>27.207.898-0</td><td>ECE S.A.</td><td>1º.03.2024</td></tr>
+</table>
 
 ".
 

@@ -25,7 +25,10 @@ CONSIDERANDO as solicitações encaminhadas pela Secretaria de Fazenda do Estado
 
 **Art. 1º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, os itens 526 e 527 no campo referente ao Estado de São Paulo.
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>526.</p></td><td><p>COP SERVIÇOS AEREOS ESPECIALIZADOS LTDA</p><p>CNPJ: 03.753.049/0001-03</p><p>I.E: 148.309.590.118</p></td></tr><tr><td><p>527.</p></td><td><p>PLANIFER-FERRAMENTARIA ESTAMPARIA LTDA</p><p>CNPJ: 58.903.915/0001-97</p><p>I.E: 244.319.964.114</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 526. | COP SERVIÇOS AEREOS ESPECIALIZADOS LTDA<br>CNPJ: 03.753.049/0001-03<br>I.E: 148.309.590.118 |
+| 527. | PLANIFER-FERRAMENTARIA ESTAMPARIA LTDA<br>CNPJ: 58.903.915/0001-97<br>I.E: 244.319.964.114 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. InstitutoFiladélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Sigha  Equipamentos e Serviços de Informatica Ltda       </p><p></p>               </td>    <td>     <p>             04.924.757/0001-22       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0532011, nome: SIGHAPAF , versão:  3.1.09 , código MD-5: 483B76EE0C0E25E523263841DC57A72A       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sigha Equipamentos e Serviços de Informatica Ltda | 04.924.757/0001-22 | Laudo de Análise Funcional de PAF-ECF número IFL0532011, nome: SIGHAPAF , versão: 3.1.09 , código MD-5: 483B76EE0C0E25E523263841DC57A72A |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

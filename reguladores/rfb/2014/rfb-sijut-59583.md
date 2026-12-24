@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59583/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59583"
-sha256_texto: "641611d7ed27266af92ab195a21a7c31c519b80d95473dfee04ccbb4b254b26d"
+sha256_texto: "9949eb39298ce02fbbd235e17a9c01d05ea1aa6b41031ea1ceb587311ed67920"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FNS nº 128, de 18 de dezembro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS/SC, tendo em vista a c
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de janeiro de 20015, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>77.912.616/0001-63</p>  		</td>  		<td>  			<p>SANT’ANA  			CONSTRUÇÕES E INCORPORAÇÕES DE IMÓVEIS  			LTDA</p>  		</td>  		<td>  			<p>11516.723881/2014-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>87.430.955/0001-67</p>  		</td>  		<td>  			<p>TRANSPORTADORA  			DE CARGAS MERCOSUL LTDA - ME</p>  		</td>  		<td>  			<p>11516.723893/2014-85</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 77.912.616/0001-63 | SANT’ANA CONSTRUÇÕES E INCORPORAÇÕES DE IMÓVEIS LTDA | 11516.723881/2014-51 |
+| 87.430.955/0001-67 | TRANSPORTADORA DE CARGAS MERCOSUL LTDA - ME | 11516.723893/2014-85 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

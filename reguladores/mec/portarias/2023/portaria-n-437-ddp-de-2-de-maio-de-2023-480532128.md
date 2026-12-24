@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Tauana Prestes Schmidt</p></td>      <td rowspan="1" colspan="1"><p>9,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Franciele da Silva Pereira</p></td>      <td rowspan="1" colspan="1"><p>8,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Robson Pacheco</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Nícolas Kickhofel Weisshahn</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Letícia Martins Cândido</p></td>      <td rowspan="1" colspan="1"><p>7,46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Tauana Prestes Schmidt | 9,09 |
+| 2º | Franciele da Silva Pereira | 8,39 |
+| 3º | Robson Pacheco | 8,13 |
+| 4º | Nícolas Kickhofel Weisshahn | 8,07 |
+| 5º | Letícia Martins Cândido | 7,46 |
 
 CARLA CERDOTE DA SILVA

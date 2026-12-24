@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41321/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41321/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41321"
-sha256_texto: "61730f45fac89edf312564d2d831a20190310014058146b064ffe7e1e92d7b18"
+sha256_texto: "642160f3b20a546d50e3a7fbbd51d1a72805b965f36ee2301e576b998ed3eb12"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 22, de 22 de abril de 2013
@@ -43,4 +43,4 @@ Duas parcelas alternadas sem recolhimento.
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>00.073.255/0001-84</p>    </td>   </tr>  </table>
+00.073.255/0001-84

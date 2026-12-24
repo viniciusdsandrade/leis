@@ -27,7 +27,13 @@ I - Onde se lê:
 
 Área 09 - Reprodução Animal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) Vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5197</p></td>      <td rowspan="1" colspan="1"><p>Denise Silva Okano</p></td>      <td rowspan="1" colspan="1"><p>14,55</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5328</p></td>      <td rowspan="1" colspan="1"><p>Audrey Bagon</p></td>      <td rowspan="1" colspan="1"><p>11,24</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) Vaga(s)</td><td colspan="3">Cadastro de Reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5197</td><td>Denise Silva Okano</td><td>14,55</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5328</td><td>Audrey Bagon</td><td>11,24</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 [...]
 
@@ -37,7 +43,13 @@ II - Leia-se:
 
 Área 09 - Reprodução Animal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) Vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5328</p></td>      <td rowspan="1" colspan="1"><p>Audrey Bagon</p></td>      <td rowspan="1" colspan="1"><p>11,24</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5197</p></td>      <td rowspan="1" colspan="1"><p>Denise Silva Okano</p></td>      <td rowspan="1" colspan="1"><p>14,55</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) Vaga(s)</td><td colspan="3">Cadastro de Reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5328</td><td>Audrey Bagon</td><td>11,24</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5197</td><td>Denise Silva Okano</td><td>14,55</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 \* Reclassificada de acordo com o processo administrativo 23107.001700/2024-12.
 

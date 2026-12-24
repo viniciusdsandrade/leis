@@ -124,13 +124,21 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 114/13, efeitos a partir de 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>Suportes para cama (somiês), inclusive “box”</p> </td> <td> <p>143,06</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>9404.2</p> </td> <td> <p>Colchões</p> </td> <td> <p>76,87</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>Travesseiros, <em>pillow </em>e protetores de colchões</p> </td> <td> <p>83,54</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 9404.10.00 | Suportes para cama (somiês), inclusive “box” | 143,06 |
+| 2 | 9404.2 | Colchões | 76,87 |
+| 3 | 9404.90.00 | Travesseiros, *pillow* e protetores de colchões | 83,54 |
 
 Redação anterior dada ao Anexo Único pelo Prot. ICMS 99/11, efeitos de 01.03.12 a 30.11.13 e para RJ de 01.03.12 até a data anterior a prevista em decreto do Poder Executivo.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>9404.10.00</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>143,06</p> </td> </tr><tr><td> <p>9404.2</p> </td> <td> <p>Colchões, inclusive box</p> </td> <td> <p>76,87</p> </td> </tr><tr><td> <p>9404.90.00</p> </td> <td> <p>Travesseiros, <em>pillow </em>e protetores de colchões</p> </td> <td> <p>83,54</p> </td> </tr></tbody></table>
+| CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- |
+| 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 9404.2 | Colchões, inclusive box | 76,87 |
+| 9404.90.00 | Travesseiros, *pillow* e protetores de colchões | 83,54 |
 
 Redação anterior dada ao Anexo Único pelo Prot. ICMS 04/10, efeitos, em relação às operações destinadas ao PR, RJ e SC, a partir de 01.03.10, e a MG, a partir da data prevista em decreto do Poder Executivo.
 
@@ -138,10 +146,18 @@ Vide a cláusula oitava, relativamente aos efeitos.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>9404.10.00</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>143,06</p> </td> </tr><tr><td> <p>9404.2</p> </td> <td> <p>Colchões, inclusive box</p> </td> <td> <p>76,87</p> </td> </tr><tr><td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e <em>pillow</em></p> </td> <td> <p>83,54</p> </td> </tr></tbody></table>
+| CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- |
+| 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 9404.2 | Colchões, inclusive box | 76,87 |
+| 9404.90.00 | Travesseiros e *pillow* | 83,54 |
 
 Redação original, não produziu efeitos.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>9404.10.00</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>65,86</p> </td> </tr><tr><td> <p>9404.2</p> </td> <td> <p>Colchões, inclusive box</p> </td> <td> <p>76,87</p> </td> </tr><tr><td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e <em>pillow</em></p> </td> <td> <p>83,54</p> </td> </tr></tbody></table>
+| CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- |
+| 9404.10.00 | Suportes elásticos para cama | 65,86 |
+| 9404.2 | Colchões, inclusive box | 76,87 |
+| 9404.90.00 | Travesseiros e *pillow* | 83,54 |

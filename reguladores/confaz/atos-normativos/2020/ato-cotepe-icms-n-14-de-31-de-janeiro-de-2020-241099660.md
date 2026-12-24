@@ -27,7 +27,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 **Art. 1º** Fica acrescido o item 10 à "Relação de contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, no campo referente ao Estado de Mato Grosso, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>10</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>08.070.566/0017-69</p></td><td><p>13.356.794-0</p></td><td><p>BRENCO - COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 10 | MT | SIM | SIM | 08.070.566/0017-69 | 13.356.794-0 | BRENCO - COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

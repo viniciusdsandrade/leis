@@ -87,11 +87,22 @@ Redação anterior do item 1.7, efeitos de 09.04.14 a 30.04.21
 
 1.8. No campo período deverá ser indicado o mês de referência do relatório por extenso e o ano com 4 dígitos (XXXX).
 
-<table><tbody><tr><td> <p>PERÍODO:</p> </td> <td> <p>JUNHO DE 2002</p> </td> <td> <p> </p> </td> <td> <p>UF DE DESTINO:</p> </td> <td> <p>AC</p> </td> <td> <p> </p> </td> <td> <p>FLS.</p> </td> <td> <p>1/8</p> </td> </tr></tbody></table>
+| PERÍODO: | JUNHO DE 2002 | UF DE DESTINO: | AC | FLS. | 1/8 |
+| --- | --- | --- | --- | --- | --- |
 
 1.9. O quadro relativo aos “DADOS DO EMITENTE DO RELATÓRIO”, deverá ser preenchido com os dados cadastrais do contribuinte emitente do relatório, devendo no campo destinado a “INSCRIÇÃO ESTADUAL” ser indicado o número de inscrição do emitente no cadastro de contribuintes da unidade federada destinatária do relatório. Na hipótese do emitente não ser inscrito nessa unidade federada, esse campo deverá ficar em branco.
 
-<table><tbody><tr><td colspan="15"> <p>DADOS DO EMITENTE DO RELATÓRIO</p> </td> </tr><tr><td colspan="4"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td colspan="3"> <p>99.999.999/0001-99</p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td colspan="7"> <p>999.999.999.999</p> </td> </tr><tr><td colspan="4"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>RAZÃO SOCIAL:</p> </td> <td colspan="13"> <p>DISTRIBUIDORA DE COMBUSTÍVEIS EXEMPLO LTDA.</p> </td> </tr><tr><td colspan="5"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p>ENDEREÇO:</p> </td> <td colspan="6"> <p>Av. dos Expedicionários, 1200 - Centro - Rio Branco</p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p>UF:</p> </td> <td colspan="2"> <p>AC</p> </td> </tr><tr><td colspan="5"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="15">DADOS DO EMITENTE DO RELATÓRIO</td></tr>
+<tr><td colspan="4"></td><td colspan="2"></td><td colspan="4"></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td>CNPJ</td><td colspan="3">99.999.999/0001-99</td><td colspan="2"></td><td colspan="2">INSCRIÇÃO ESTADUAL</td><td colspan="7">999.999.999.999</td></tr>
+<tr><td colspan="4"></td><td colspan="2"></td><td colspan="4"></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">RAZÃO SOCIAL:</td><td colspan="13">DISTRIBUIDORA DE COMBUSTÍVEIS EXEMPLO LTDA.</td></tr>
+<tr><td colspan="5"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="3">ENDEREÇO:</td><td colspan="6">Av. dos Expedicionários, 1200 - Centro - Rio Branco</td><td colspan="2"></td><td colspan="2">UF:</td><td colspan="2">AC</td></tr>
+<tr><td colspan="5"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Acrescido o item 1.9.1 pelo Ato COTEPE/ICMS 39/15, efeitos a partir de 23.10.15
 
@@ -185,7 +196,12 @@ Redação original, efeitos de 09.04.14 a 31.12.2015
 
 QUADRO 2 - APURAÇÃO DA PROPORCIONALIDADE POR FORNECEDOR
 
-<table><tbody><tr><td> <p>CNPJ</p> </td> <td> <p>ESTOQUE INICIAL</p> </td> <td> <p>RECEBIMENTOS</p> </td> <td> <p>TOTAL DISPONÍVEL</p> </td> </tr><tr><td> <p>999.999.999/9999-99</p> </td> <td> <p>10000</p> </td> <td> <p>0</p> </td> <td> <p>10000</p> </td> </tr><tr><td> <p>888.888.888/8888-88</p> </td> <td> <p>0</p> </td> <td> <p>20000</p> </td> <td> <p>20000</p> </td> </tr><tr><td> <p>777.777.777/7777-77</p> </td> <td> <p>40000</p> </td> <td> <p>50000</p> </td> <td> <p>90000</p> </td> </tr><tr><td> <p>SOMA</p> </td> <td> <p>50000</p> </td> <td> <p>70000</p> </td> <td> <p>120000</p> </td> </tr></tbody></table>
+| CNPJ | ESTOQUE INICIAL | RECEBIMENTOS | TOTAL DISPONÍVEL |
+| --- | --- | --- | --- |
+| 999.999.999/9999-99 | 10000 | 0 | 10000 |
+| 888.888.888/8888-88 | 0 | 20000 | 20000 |
+| 777.777.777/7777-77 | 40000 | 50000 | 90000 |
+| SOMA | 50000 | 70000 | 120000 |
 
 2.8.3.8. As duas últimas colunas somente serão preenchidas com base na soma anterior, apurando a proporção de participação de cada fornecedor nas operações do contribuinte e, conseqüentemente em seu estoque final.
 

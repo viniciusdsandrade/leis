@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72888/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72888/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72888"
-sha256_texto: "bde652fe2642a1dcbd8ec038fafd54bb578e7bb7698fd39b8f4352ecd1c0f5dd"
+sha256_texto: "66a43f126fa015b8feccb13b56f8262807efd2f2d4ddc737d219a893136bed17"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JNE nº 5, de 1º de abril de 2016
@@ -43,4 +43,4 @@ Relação dos CPF das pessoas físicas excluídas
 
 A
 
-<table>  	<col>  	<tr>  		<td>  			<p>056.259.553/87</p>  		</td>  	</tr>  </table>
+056.259.553/87

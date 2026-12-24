@@ -31,4 +31,6 @@ JOSÉ PEREIRA DE BARROS NETO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>META</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>Análise e Elaboração de Processos de Correição</p></td><td><p>1,00</p></td><td><p>1,12</p></td></tr></table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| Análise e Elaboração de Processos de Correição | 1,00 | 1,12 |

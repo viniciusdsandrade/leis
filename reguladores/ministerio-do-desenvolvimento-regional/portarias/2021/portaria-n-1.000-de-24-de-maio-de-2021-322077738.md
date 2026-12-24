@@ -21,7 +21,11 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Francisco Macedo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>06/05/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011802/2021-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São José do Campestre</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>29/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011648/2021-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Chapecó</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>40.683</p></td>      <td rowspan="1" colspan="1"><p>10/05/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011776/2021-35</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PI | Francisco Macedo | Estiagem - 1.4.1.1.0 | 33 | 06/05/2021 | 59051.011802/2021-25 |
+| RN | São José do Campestre | Estiagem - 1.4.1.1.0 | 08 | 29/04/2021 | 59051.011648/2021-91 |
+| SC | Chapecó | Estiagem - 1.4.1.1.0 | 40.683 | 10/05/2021 | 59051.011776/2021-35 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

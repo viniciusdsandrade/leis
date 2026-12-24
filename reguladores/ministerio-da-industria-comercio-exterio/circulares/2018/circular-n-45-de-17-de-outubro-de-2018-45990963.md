@@ -123,7 +123,13 @@ Sobre os requisitos para a aplicação de medida antidumping provisória, entend
 
 São apresentados no quadro a seguir os prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013, conforme estabelecido pelo § 5odo art. 65 do Regulamento Brasileiro. Recorde-se que tais prazos servirão de parâmetro para o restante da presente investigação:
 
-<table><tr></tr><tr><td><p>Disposição legal</p><p>Decreto no8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 59</p></td><td><p>Encerramento da fase probatória da investigação</p></td><td><p>23 de novembro de 2018</p></td></tr><tr><td><p>Art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>13 de dezembro de 2018</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>11 de janeiro de 2019</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo</p></td><td><p>31 de janeiro de 2019</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pelo DECOM, do Parecer de determinação final</p></td><td><p>20 de fevereiro de 2019</p></td></tr></table>
+| Disposição legal<br>Decreto no8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 59 | Encerramento da fase probatória da investigação | 23 de novembro de 2018 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 13 de dezembro de 2018 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 11 de janeiro de 2019 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo | 31 de janeiro de 2019 |
+| Art. 63 | Expedição, pelo DECOM, do Parecer de determinação final | 20 de fevereiro de 2019 |
 
 Esclareça-se que os prazos anteriores poderão ser modificados em decorrência de instabilidades no Sistema DECOM Digital.
 
@@ -239,7 +245,21 @@ Durante o período de análise de dano a alíquota do Imposto de Importação do
 
 Foram identificadas as seguintes preferências tarifárias:
 
-<table><tr><td><p>Preferências Tarifárias</p><p>NCM 7303.00.00</p></td></tr><tr><td><p>País</p></td><td><p>Base Legal</p></td><td><p>Preferência (%)</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE 36 - Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE 35 - Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE 72 - Mercosul - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>ACE 62 - Mercosul - Cuba</p></td><td><p>100%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59 - Mercosul - Equador</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC-Mercosul-Israel</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58 - Mercosul-Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28%</p></td></tr></table>
+| Preferências Tarifárias<br>NCM 7303.00.00 |  |  |
+| --- | --- | --- |
+| País | Base Legal | Preferência (%) |
+| Argentina | ACE 18 - Mercosul | 100% |
+| Bolívia | ACE 36 - Mercosul-Bolívia | 100% |
+| Chile | ACE 35 - Mercosul-Chile | 100% |
+| Colômbia | ACE 72 - Mercosul - Colômbia | 100% |
+| Cuba | ACE 62 - Mercosul - Cuba | 100% |
+| Equador | ACE 59 - Mercosul - Equador | 100% |
+| Israel | ALC-Mercosul-Israel | 100% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE 18 - Mercosul | 100% |
+| Peru | ACE 58 - Mercosul-Peru | 100% |
+| Uruguai | ACE 18 - Mercosul | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28% |
 
 2.4. Da similaridade
 
@@ -333,27 +353,66 @@ Os preços das principais matérias-primas (carvão vegetal, minérios, sucata d
 
 Para confecção deste documento foram utilizados dados atualizados para o período de outubro de 2016 a setembro de 2017, detalhados a seguir:
 
-<table><tr><td><p>Preço das matérias-primas</p></td></tr><tr><td><p>Produto</p></td><td><p>Origem</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>Myanmar</p></td><td><p>4402.90</p></td><td><p>192,02</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>Austrália</p></td><td><p>2601.11</p></td><td><p>68,32</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>Coreia do Sul</p></td><td><p>7204.29</p></td><td><p>360,25</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>Malásia</p></td><td><p>2523.29</p></td><td><p>625,34</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>Países Baixos</p></td><td><p>2523.30</p></td><td><p>702,87</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>Coreia do Sul</p></td><td><p>7904.00</p></td><td><p>3.018,04</p></td></tr></table>
+| Preço das matérias-primas |  |  |  |
+| --- | --- | --- | --- |
+| Produto | Origem | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| Carvão vegetal | Myanmar | 4402.90 | 192,02 |
+| Minério de ferro | Austrália | 2601.11 | 68,32 |
+| Sucata de aço | Coreia do Sul | 7204.29 | 360,25 |
+| Cimento Portland | Malásia | 2523.29 | 625,34 |
+| Cimento aluminoso | Países Baixos | 2523.30 | 702,87 |
+| Arame de zinco | Coreia do Sul | 7904.00 | 3.018,04 |
 
 Ao preço CIF (US$/t) obtido para cada matéria-prima foram acrescidos montantes relativos ao imposto de importação. A alíquota de imposto de importação vigente na China para cada produto foi obtida no sítio eletrônico da Organização Mundial de Comércio - OMC - e aplicado ao preço CIF unitário das matérias-primas supramencionadas:
 
-<table><tr><td><p>Imposto de Importação</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF (US$/t)</p></td><td><p>Alíquota II</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>192,02</p></td><td><p>10,5%</p></td><td><p>20,16</p></td><td><p>212,18</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>68,32</p></td><td><p>0,0%</p></td><td><p>-</p></td><td><p>68,32</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>360,25</p></td><td><p>0,0%</p></td><td><p>-</p></td><td><p>360,25</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>625,34</p></td><td><p>8,0%</p></td><td><p>50,03</p></td><td><p>675,36</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>702,87</p></td><td><p>6,0%</p></td><td><p>42,17</p></td><td><p>745,05</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.018,04</p></td><td><p>6,0%</p></td><td><p>181,08</p></td><td><p>3.199,12</p></td></tr></table>
+| Imposto de Importação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Produto | Preço CIF (US$/t) | Alíquota II | Imposto de Importação (US$/t) | Preço CIF<br>com II (US$/t) |
+| Carvão vegetal | 192,02 | 10,5% | 20,16 | 212,18 |
+| Minério de ferro | 68,32 | 0,0% | - | 68,32 |
+| Sucata de aço | 360,25 | 0,0% | - | 360,25 |
+| Cimento Portland | 625,34 | 8,0% | 50,03 | 675,36 |
+| Cimento aluminoso | 702,87 | 6,0% | 42,17 | 745,05 |
+| Arame de zinco | 3.018,04 | 6,0% | 181,08 | 3.199,12 |
 
 Em seguida, foram adicionados montantes relativos a despesas de internação e frete interno. Como fonte das despesas de internação, a Saint-Gobain utilizou dados do Banco Mundial. Ressalte-se que os dados disponíveis mais atuais são os de 2014 e que os montantes se referem à internação de um contêiner de 20 pés. A peticionária considerou que um contêiner de 20 pés possuiria capacidade de 23,5 t em média. No entanto, para apuração de montante de despesa de internação unitária por tonelada, considerou-se, de forma mais conservadora, que um contêiner de 20 pés possui capacidade para 28,3t. Tal informação foi retirada do sítio eletrônico da empresa Maersk Line, uma das maiores empresas de transporte marítimo do mundo.
 
-<table><tr><td><p>Despesas de internação</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td><td><p>Despesa de internação por contêiner (US$)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço CIF internado (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>212,18</p></td><td><p>800,00</p></td><td><p>28,27</p></td><td><p>240,45</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>68,32</p></td><td></td><td></td><td><p>96,58</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>360,25</p></td><td></td><td></td><td><p>388,52</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>675,36</p></td><td></td><td></td><td><p>703,63</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>745,05</p></td><td></td><td></td><td><p>773,31</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.199,12</p></td><td></td><td></td><td><p>3.227,39</p></td></tr></table>
+| Despesas de internação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Produto | Preço CIF<br>com II (US$/t) | Despesa de internação por contêiner (US$) | Despesa de internação (US$/t) | Preço CIF internado (US$/t) |
+| Carvão vegetal | 212,18 | 800,00 | 28,27 | 240,45 |
+| Minério de ferro | 68,32 |  |  | 96,58 |
+| Sucata de aço | 360,25 |  |  | 388,52 |
+| Cimento Portland | 675,36 |  |  | 703,63 |
+| Cimento aluminoso | 745,05 |  |  | 773,31 |
+| Arame de zinco | 3.199,12 |  |  | 3.227,39 |
 
 Para apuração do frete interno até o cliente, foi sugerida a utilização de cotação de empresa [CONFIDENCIAL]. O transporte rodoviário entre [CONFIDENCIAL] de um contêiner com capacidade para 20 t foi cotado em US$ [CONFIDENCIAL], o equivalente a US$ [CONFIDENCIAL]/t.
 
 Sobre o preço CIF unitário internado de cada matéria-prima, adicionado de montante de frete interno correspondente, aplicou-se coeficiente técnico para produção de uma tonelada de tubos de ferro. Esses coeficientes foram obtidos a partir da estrutura de custos da Saint-Gobain. A estimativa do custo unitário de cada matéria-prima resultou da aplicação dos coeficientes, a saber:
 
-<table><tr><td><p>Custo das Matérias-Primas Principais</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF internado (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>240,45</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>96,58</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>388,52</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>703,63</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>773,31</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.227,39</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Total</p></td><td></td><td></td><td></td><td></td><td><p>[CONF.]</p></td></tr></table>
+| Custo das Matérias-Primas Principais |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Produto | Preço CIF internado (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| Carvão vegetal | 240,45 | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Minério de ferro | 96,58 |  | [CONF.] | [CONF.] | [CONF.] |
+| Sucata de aço | 388,52 |  | [CONF.] | [CONF.] | [CONF.] |
+| Cimento Portland | 703,63 |  | [CONF.] | [CONF.] | [CONF.] |
+| Cimento aluminoso | 773,31 |  | [CONF.] | [CONF.] | [CONF.] |
+| Arame de zinco | 3.227,39 |  | [CONF.] | [CONF.] | [CONF.] |
+| Total |  |  |  |  | [CONF.] |
 
 Para o cálculo do custo das demais matérias-primas, a foram feitas as seguintes sugestões: i) a rubrica "Outras MP's metal" calculada sobre o total das rubricas referentes a carvão vegetal, minérios e sucata de aço e ii) as rubricas coquilhas, tintas, areias e outras MP's calculadas sobre o total das rubricas referentes carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso, arame de zinco e "outras MP's metal".
 
 A fim de harmonizar a metodologia, a autoridade investigadora optou por calcular o custo das demais matérias-primas a partir da representatividade dessas rubricas em comparação às matérias-primas principais (carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso e arame de zinco). Foi utilizada como base o custo de produção do produto similar da peticionária no período de análise de dumping. Os percentuais estão detalhados a seguir:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Percentual</p></td><td><p>Custo apurado (US$/t)</p></td></tr><tr><td><p>Outras MP's metal</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Coquilhas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Tintas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Areia</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Outras matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Produto | Percentual | Custo apurado (US$/t) |
+| --- | --- | --- |
+| Outras MP's metal | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Coquilhas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Tintas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Areia | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Outras matérias-primas | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Para estimar o preço da energia elétrica na China a peticionária sugeriu publicação de estudo da Firjan (Federação das Indústrias do Estado do Rio de Janeiro) veiculado pela revista Veja, de 21 de janeiro de 2015. Esse estudo divulgou lista do custo de energia elétrica em vários países e de acordo com o mesmo, na China, 1 MWh custaria R$ 201,50, o equivalente a R$ 0,20/kWh. O valor em reais foi convertido para dólares estadunidenses, com a taxa de câmbio fornecida pelo Banco Central do Brasil do dia 9 de janeiro de 2015 - data da fonte da informação utilizada pela revista - R$ 2,66/US$, apurando-se assim o custo de US$ 0,08/kWh. O coeficiente técnico para cálculo do custo dessa rubrica foi extraído da estrutura de custos da Saint-Gobain, a saber [CONFIDENCIAL] kWh/t. Assim, o custo com energia elétrica foi estimado em US$ [CONFIDENCIAL]/t para a produção de uma tonelada de tubos de ferro.
 
@@ -389,7 +448,33 @@ Por fim, a margem de lucro foi calculada por meio da divisão do lucro (antes do
 
 Nesse contexto, o valor normal construído para a China para fins de início da investigação foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - China</p><p>Tubos de Ferro</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matéria-prima: Carvão vegetal</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.2) Matéria-prima: Minérios</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.3) Matéria-prima: Sucata de aço</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.4) Matéria-prima: Outras matérias-primas metal</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.5) Matéria-prima: Cimento Portland</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.6) Matéria-prima: Cimento aluminoso</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.7) Matéria-prima: Arame de zinco</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.8) Matéria-prima: Coquilhas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.9) Matéria-prima: Tintas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.10) Matéria-prima: Areias</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.11) Matéria-prima: Demais matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>497,45</p></td></tr><tr><td><p>(B) Mão de Obra Direta</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.1) Utilidades - Energia Elétrica</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.2) Insumos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.3) Manutenção</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.4) Outros custos fixos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A+B+C) MPs, MDO, Utilidades, Outros custos: Total</p></td><td><p>898,59</p></td></tr><tr><td><p>(D) Depreciação</p></td><td><p>60,21</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td><p>958,79</p></td></tr><tr><td><p>(F) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>559,02</p></td></tr><tr><td><p>(G) Custo Total (E+F)</p></td><td><p>1.517,81</p></td></tr><tr><td><p>(H) Lucro</p></td><td><p>278,37</p></td></tr><tr><td><p>(I) Preço (G+H)</p></td><td><p>1.796,18</p></td></tr></table>
+| Valor Normal Construído - China<br>Tubos de Ferro |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matéria-prima: Carvão vegetal | [CONFIDENCIAL] |
+| (A.2) Matéria-prima: Minérios | [CONFIDENCIAL] |
+| (A.3) Matéria-prima: Sucata de aço | [CONFIDENCIAL] |
+| (A.4) Matéria-prima: Outras matérias-primas metal | [CONFIDENCIAL] |
+| (A.5) Matéria-prima: Cimento Portland | [CONFIDENCIAL] |
+| (A.6) Matéria-prima: Cimento aluminoso | [CONFIDENCIAL] |
+| (A.7) Matéria-prima: Arame de zinco | [CONFIDENCIAL] |
+| (A.8) Matéria-prima: Coquilhas | [CONFIDENCIAL] |
+| (A.9) Matéria-prima: Tintas | [CONFIDENCIAL] |
+| (A.10) Matéria-prima: Areias | [CONFIDENCIAL] |
+| (A.11) Matéria-prima: Demais matérias-primas | [CONFIDENCIAL] |
+| (A) Matérias-primas: Total | 497,45 |
+| (B) Mão de Obra Direta | [CONFIDENCIAL] |
+| (C.1) Utilidades - Energia Elétrica | [CONFIDENCIAL] |
+| (C.2) Insumos | [CONFIDENCIAL] |
+| (C.3) Manutenção | [CONFIDENCIAL] |
+| (C.4) Outros custos fixos | [CONFIDENCIAL] |
+| (A+B+C) MPs, MDO, Utilidades, Outros custos: Total | 898,59 |
+| (D) Depreciação | 60,21 |
+| (E) Custo de Produção (A+B+C+D) | 958,79 |
+| (F) Despesas Gerais, Administrativas e Comerciais | 559,02 |
+| (G) Custo Total (E+F) | 1.517,81 |
+| (H) Lucro | 278,37 |
+| (I) Preço (G+H) | 1.796,18 |
 
 Assim, apurou-se o valor normal construído para a China de US$ 1.796,18/t (mil e setecentos e noventa e seis dólares estadunidenses e dezoito centavos por tonelada), na condição delivered.
 
@@ -401,7 +486,10 @@ Para fins de apuração do preço de exportação de tubos de ferro fundido da C
 
 Obteve-se, assim, o preço de exportação apurado para a China de US$ 501,22/t (quinhentos e um dólares estadunidenses e vinte e dois centavos por tonelada), na condição FOB, cujo cálculo se detalha na tabela a seguir:
 
-<table><tr><td><p>Preço de Exportação</p></td></tr><tr><td><p>Valor FOB (US$)</p></td><td><p>Volume (t)</p></td><td><p>Preço de Exportação FOB (US$/t)</p></td></tr><tr><td><p>1.026.667,25</p></td><td><p>2.048,33</p></td><td><p>501,22</p></td></tr></table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 1.026.667,25 | 2.048,33 | 501,22 |
 
 4.1.1.3. Da margem de dumping
 
@@ -411,7 +499,10 @@ Considerou-se que a apuração do preço de exportação, em base FOB, seria com
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a China.
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal (US$/t)</p></td><td><p>Preço de Exportação</p><p>(US$/t)</p></td><td><p>Margem de Dumping Absoluta (US$/t)</p></td><td><p>Margem de Dumping Relativa (%)</p></td></tr><tr><td><p>1.796,18</p></td><td><p>501,22</p></td><td><p>1.294,96</p></td><td><p>258,4%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal (US$/t) | Preço de Exportação<br>(US$/t) | Margem de Dumping Absoluta (US$/t) | Margem de Dumping Relativa (%) |
+| 1.796,18 | 501,22 | 1.294,96 | 258,4% |
 
 4.1.2. Dos Emirados Árabes Unidos
 
@@ -449,27 +540,66 @@ Os preços das principais matérias-primas (carvão vegetal, minérios, sucata d
 
 Para a confecção deste documento foram utilizados dados atualizados para o período de outubro de 2016 a setembro de 2017, detalhados a seguir:
 
-<table><tr><td><p>Preço das matérias-primas</p></td></tr><tr><td><p>Produto</p></td><td><p>Origem</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>Indonésia</p></td><td><p>4402.90</p></td><td><p>486,64</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>Brasil</p></td><td><p>2601.11</p></td><td><p>30,32</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>África do Sul</p></td><td><p>7204.29</p></td><td><p>219,47</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>Reino Unido</p></td><td><p>2523.29</p></td><td><p>702,33</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>Croácia</p></td><td><p>2523.30</p></td><td><p>508,66</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>Índia</p></td><td><p>7904.00</p></td><td><p>3.574,29</p></td></tr></table>
+| Preço das matérias-primas |  |  |  |
+| --- | --- | --- | --- |
+| Produto | Origem | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| Carvão vegetal | Indonésia | 4402.90 | 486,64 |
+| Minério de ferro | Brasil | 2601.11 | 30,32 |
+| Sucata de aço | África do Sul | 7204.29 | 219,47 |
+| Cimento Portland | Reino Unido | 2523.29 | 702,33 |
+| Cimento aluminoso | Croácia | 2523.30 | 508,66 |
+| Arame de zinco | Índia | 7904.00 | 3.574,29 |
 
 Ao preço CIF (US$/t) obtido para cada matéria-prima foram acrescidos montantes relativos ao imposto de importação. A alíquota de imposto de importação vigente nos EAU para cada produto foi obtida no sítio eletrônico da Organização Mundial de Comércio - OMC - e aplicado ao preço CIF unitário das matérias-primas supramencionadas:
 
-<table><tr><td><p>Imposto de Importação</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF (US$/t)</p></td><td><p>Alíquota II</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Preço CIF com II (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>486,64</p></td><td><p>0%</p></td><td><p>-</p></td><td><p>486,64</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>30,32</p></td><td><p>5%</p></td><td><p>1,52</p></td><td><p>31,84</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>219,47</p></td><td><p>5%</p></td><td><p>10,97</p></td><td><p>230,45</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>702,33</p></td><td><p>5%</p></td><td><p>35,12</p></td><td><p>737,45</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>508,66</p></td><td><p>5%</p></td><td><p>25,43</p></td><td><p>534,09</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.574,29</p></td><td><p>5%</p></td><td><p>178,71</p></td><td><p>3.753,00</p></td></tr></table>
+| Imposto de Importação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Produto | Preço CIF (US$/t) | Alíquota II | Imposto de Importação (US$/t) | Preço CIF com II (US$/t) |
+| Carvão vegetal | 486,64 | 0% | - | 486,64 |
+| Minério de ferro | 30,32 | 5% | 1,52 | 31,84 |
+| Sucata de aço | 219,47 | 5% | 10,97 | 230,45 |
+| Cimento Portland | 702,33 | 5% | 35,12 | 737,45 |
+| Cimento aluminoso | 508,66 | 5% | 25,43 | 534,09 |
+| Arame de zinco | 3.574,29 | 5% | 178,71 | 3.753,00 |
 
 Em seguida, foram adicionados montantes relativos a despesas de internação e frete interno. Como fonte das despesas de internação, a Saint-Gobain utilizou dados do Banco Mundial. Ressalte-se que os dados mais atuais são os de 2014 e que os montantes se referem à internação de um contêiner de 20 pés. A peticionária considerou que um contêiner de 20 pés possuiria capacidade de 23,5 t em média. No entanto, para apuração de montante de despesa de internação unitária por tonelada, considerou-se, de forma mais conservadora, que um contêiner de 20 pés possui capacidade para 28,3t. Tal informação foi retirada do sítio eletrônico da empresa Maersk Line, uma das maiores empresas de transporte marítimo do mundo.
 
-<table><tr><td><p>Despesas de internação</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF com II (US$/t)</p></td><td><p>Despesa de internação por contêiner (US$)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço CIF internado (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>486,64</p></td><td><p>625,00</p></td><td><p>22,08</p></td><td><p>508,72</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>31,84</p></td><td></td><td></td><td><p>53,93</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>230,45</p></td><td></td><td></td><td><p>252,53</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>737,45</p></td><td></td><td></td><td><p>759,53</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>534,09</p></td><td></td><td></td><td><p>556,18</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.753,00</p></td><td></td><td></td><td><p>3.775,08</p></td></tr></table>
+| Despesas de internação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Produto | Preço CIF com II (US$/t) | Despesa de internação por contêiner (US$) | Despesa de internação (US$/t) | Preço CIF internado (US$/t) |
+| Carvão vegetal | 486,64 | 625,00 | 22,08 | 508,72 |
+| Minério de ferro | 31,84 |  |  | 53,93 |
+| Sucata de aço | 230,45 |  |  | 252,53 |
+| Cimento Portland | 737,45 |  |  | 759,53 |
+| Cimento aluminoso | 534,09 |  |  | 556,18 |
+| Arame de zinco | 3.753,00 |  |  | 3.775,08 |
 
 Para apuração do frete interno até o cliente, a peticionária sugeriu utilização de cotação de empresa [CONFIDENCIAL]. O transporte rodoviário entre o porto de [CONFIDENCIAL] e [CONFIDENCIAL] de carga de 20 t foi cotado em US$ [CONFIDENCIAL], o equivalente a US$ [CONFIDENCIAL]/t.
 
 Sobre o preço CIF unitário internado de cada matéria-prima, adicionado de montante de frete interno correspondente, aplicou-se coeficiente técnico para produção de uma tonelada de tubos de ferro. Esses coeficientes foram obtidos a partir da estrutura de custos da peticionária. A aplicação dos coeficientes resultou a estimativa do custo unitário de cada matéria-prima, a saber:
 
-<table><tr><td><p>Custo das Matérias-Primas Principais</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF internado (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>508,72</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>53,93</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>252,53</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>759,53</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>556,18</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.775,08</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Total</p></td><td></td><td></td><td></td><td></td><td><p>[CONF.]</p></td></tr></table>
+| Custo das Matérias-Primas Principais |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Produto | Preço CIF internado (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| Carvão vegetal | 508,72 | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Minério de ferro | 53,93 |  | [CONF.] | [CONF.] | [CONF.] |
+| Sucata de aço | 252,53 |  | [CONF.] | [CONF.] | [CONF.] |
+| Cimento Portland | 759,53 |  | [CONF.] | [CONF.] | [CONF.] |
+| Cimento aluminoso | 556,18 |  | [CONF.] | [CONF.] | [CONF.] |
+| Arame de zinco | 3.775,08 |  | [CONF.] | [CONF.] | [CONF.] |
+| Total |  |  |  |  | [CONF.] |
 
 Para o cálculo do custo das demais matérias-primas, a peticionária fez as seguintes sugestões: i) a rubrica "Outras MP's metal" calculada sobre o total das rubricas referentes a carvão vegetal, minérios e sucata de aço; ii) as rubricas coquilhas, tintas, areias e outras MP's calculadas sobre o total das rubricas referentes carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso, arame de zinco e "outras MP's metal".
 
 A fim de harmonizar a metodologia, a autoridade investigadora optou por calcular o custo das demais matérias-primas a partir da representatividade dessas rubricas em comparação às matérias-primas principais (carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso e arame de zinco). Foi utilizada como base o custo de produção do produto similar da peticionária no período de análise de dumping. Os percentuais estão detalhados a seguir:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Percentual</p></td><td><p>Custo apurado (US$/t)</p></td></tr><tr><td><p>Outras MP's metal</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Coquilhas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Tintas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Areia</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Outras matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Produto | Percentual | Custo apurado (US$/t) |
+| --- | --- | --- |
+| Outras MP's metal | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Coquilhas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Tintas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Areia | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Outras matérias-primas | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 A peticionária argumentou não ter encontrado fonte de preço de energia elétrica nos EAU e sugeriu que fosse utilizado o preço na Índia considerando-se que a empresa Jindal, principal exportadora dos EAU, possui planta na Índia.
 
@@ -481,7 +611,18 @@ A peticionária sugeriu correção inflacionária do salário, no entanto, a aut
 
 Ressalte-se, entretanto, que em consulta ao mesmo sítio eletrônico foi encontrado estudo denominado Percentage Distribution of Employed 15 Years and Over by Monthly Wage Groups and Occupation - Emirate of Dubai (2016), do qual consta a distribuição dos trabalhadores por tipo de ocupação e faixa salarial:
 
-<table><tr></tr><tr><td><p>Percentage Distribution of Employed 15 Years and Over by Monthly</p><p>Wage Groups and Occupation - Emirate of Dubai (2016)</p></td></tr><tr><td><p>Monthly Wage Groups(In AED)</p></td><td><p>Occupation</p></td><td><p>Total</p></td></tr><tr><td></td><td><p>Managers</p></td><td><p>Professionals</p></td><td><p>Technicians &amp; associate professionals</p></td><td><p>Clerical support workers</p></td><td><p>Service &amp; sales workers</p></td><td><p>Skilled agricultural, forestry &amp; fishery workers</p></td><td><p>Craft and related trades workers</p></td><td><p>Plant and machine operators, &amp; assemblers</p></td><td><p>Elementary occupations</p></td><td></td></tr><tr><td><p>2499-</p></td><td><p>.0</p></td><td><p>04</p></td><td><p>23</p></td><td><p>12.3</p></td><td><p>54.6</p></td><td><p>85.8</p></td><td><p>90.2</p></td><td><p>39.6</p></td><td><p>90.2</p></td><td><p>48.2</p></td></tr><tr><td><p>2500-4999</p></td><td><p>.6</p></td><td><p>87</p></td><td><p>27.4</p></td><td><p>39.9</p></td><td><p>23.2</p></td><td><p>50</p></td><td><p>.2</p></td><td><p>56.0</p></td><td><p>.2</p></td><td><p>17.4</p></td></tr><tr><td><p>5000-9999</p></td><td><p>.6</p></td><td><p>26.8</p></td><td><p>34.9</p></td><td><p>25.2</p></td><td><p>98</p></td><td><p>58</p></td><td><p>.0</p></td><td><p>39</p></td><td><p>04</p></td><td><p>11.2</p></td></tr><tr><td><p>10000-19999</p></td><td><p>25.8</p></td><td><p>29.0</p></td><td><p>19.6</p></td><td><p>13.8</p></td><td><p>56</p></td><td><p>15</p></td><td><p>04</p></td><td><p>01</p></td><td><p>02</p></td><td><p>97</p></td></tr><tr><td><p>20000-34999</p></td><td><p>26.5</p></td><td><p>18.1</p></td><td><p>77</p></td><td><p>45</p></td><td><p>.2</p></td><td><p>03</p></td><td><p>00</p></td><td><p>.0</p></td><td><p>.0</p></td><td><p>61</p></td></tr><tr><td><p>35000+</p></td><td><p>27.7</p></td><td><p>.8</p></td><td><p>.8</p></td><td><p>.8</p></td><td><p>.7</p></td><td><p>03</p></td><td><p>02</p></td><td><p>00</p></td><td><p>.0</p></td><td><p>45</p></td></tr><tr><td><p>Refusal</p></td><td><p>98</p></td><td><p>.2</p></td><td><p>43</p></td><td><p>.5</p></td><td><p>29</p></td><td><p>13</p></td><td><p>00</p></td><td><p>.4</p></td><td><p>00</p></td><td><p>.9</p></td></tr><tr><td><p>Total</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td><td><p>100.0</p></td></tr></table>
+| Percentage Distribution of Employed 15 Years and Over by Monthly<br>Wage Groups and Occupation - Emirate of Dubai (2016) |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Monthly Wage Groups(In AED) | Occupation | Total |  |  |  |  |  |  |  |  |
+|  | Managers | Professionals | Technicians &amp; associate professionals | Clerical support workers | Service &amp; sales workers | Skilled agricultural, forestry &amp; fishery workers | Craft and related trades workers | Plant and machine operators, &amp; assemblers | Elementary occupations |  |
+| 2499- | .0 | 04 | 23 | 12.3 | 54.6 | 85.8 | 90.2 | 39.6 | 90.2 | 48.2 |
+| 2500-4999 | .6 | 87 | 27.4 | 39.9 | 23.2 | 50 | .2 | 56.0 | .2 | 17.4 |
+| 5000-9999 | .6 | 26.8 | 34.9 | 25.2 | 98 | 58 | .0 | 39 | 04 | 11.2 |
+| 10000-19999 | 25.8 | 29.0 | 19.6 | 13.8 | 56 | 15 | 04 | 01 | 02 | 97 |
+| 20000-34999 | 26.5 | 18.1 | 77 | 45 | .2 | 03 | 00 | .0 | .0 | 61 |
+| 35000+ | 27.7 | .8 | .8 | .8 | .7 | 03 | 02 | 00 | .0 | 45 |
+| Refusal | 98 | .2 | 43 | .5 | 29 | 13 | 00 | .4 | 00 | .9 |
+| Total | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 |
 
 A autoridade investigadora optou por utilizar esses dados que são mais recentes e mais conservadores que aqueles sugeridos pela peticionária.
 
@@ -513,7 +654,33 @@ Por fim, a margem de lucro foi calculada por meio da divisão do lucro (antes do
 
 Nesse contexto, o valor normal construído para os Emirados Árabes Unidos para fins de início da investigação foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - EAU</p><p>Tubos de Ferro</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matéria-prima: Carvão vegetal</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.2) Matéria-prima: Minérios</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.3) Matéria-prima: Sucata de aço</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.4) Matéria-prima: Outras matérias-primas metal</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.5) Matéria-prima: Cimento Portland</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.6) Matéria-prima: Cimento aluminoso</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.7) Matéria-prima: Arame de zinco</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.8) Matéria-prima: Coquilhas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.9) Matéria-prima: Tintas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.10) Matéria-prima: Areias</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.11) Matéria-prima: Demais matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>574,53</p></td></tr><tr><td><p>(B) Mão de Obra Direta</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.1) Utilidades - Energia Elétrica</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.2) Insumos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.3) Manutenção</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.4) Outros custos fixos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A+B+C) MPs, MDO, Utilidades, Outros custos : Total</p></td><td><p>1.128,43</p></td></tr><tr><td><p>(D) Depreciação</p></td><td><p>75,60</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td><p>1.204,03</p></td></tr><tr><td><p>(F) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>702,00</p></td></tr><tr><td><p>(G) Custo Total (E+F)</p></td><td><p>1.906,03</p></td></tr><tr><td><p>(H) Lucro</p></td><td><p>349,57</p></td></tr><tr><td><p>(I) Preço (G+H)</p></td><td><p>2.255,60</p></td></tr></table>
+| Valor Normal Construído - EAU<br>Tubos de Ferro |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matéria-prima: Carvão vegetal | [CONFIDENCIAL] |
+| (A.2) Matéria-prima: Minérios | [CONFIDENCIAL] |
+| (A.3) Matéria-prima: Sucata de aço | [CONFIDENCIAL] |
+| (A.4) Matéria-prima: Outras matérias-primas metal | [CONFIDENCIAL] |
+| (A.5) Matéria-prima: Cimento Portland | [CONFIDENCIAL] |
+| (A.6) Matéria-prima: Cimento aluminoso | [CONFIDENCIAL] |
+| (A.7) Matéria-prima: Arame de zinco | [CONFIDENCIAL] |
+| (A.8) Matéria-prima: Coquilhas | [CONFIDENCIAL] |
+| (A.9) Matéria-prima: Tintas | [CONFIDENCIAL] |
+| (A.10) Matéria-prima: Areias | [CONFIDENCIAL] |
+| (A.11) Matéria-prima: Demais matérias-primas | [CONFIDENCIAL] |
+| (A) Matérias-primas: Total | 574,53 |
+| (B) Mão de Obra Direta | [CONFIDENCIAL] |
+| (C.1) Utilidades - Energia Elétrica | [CONFIDENCIAL] |
+| (C.2) Insumos | [CONFIDENCIAL] |
+| (C.3) Manutenção | [CONFIDENCIAL] |
+| (C.4) Outros custos fixos | [CONFIDENCIAL] |
+| (A+B+C) MPs, MDO, Utilidades, Outros custos : Total | 1.128,43 |
+| (D) Depreciação | 75,60 |
+| (E) Custo de Produção (A+B+C+D) | 1.204,03 |
+| (F) Despesas Gerais, Administrativas e Comerciais | 702,00 |
+| (G) Custo Total (E+F) | 1.906,03 |
+| (H) Lucro | 349,57 |
+| (I) Preço (G+H) | 2.255,60 |
 
 Assim, apurou-se o valor normal construído para os Emirados Árabes Unidos de US$ 2.255,60/t (dois mil e duzentos e cinquenta e cinco dólares estadunidenses e sessenta centavos por tonelada), na condição delivered.
 
@@ -523,7 +690,10 @@ Para fins de apuração do preço de exportação de tubos de ferro fundido dos 
 
 Obteve-se, assim, o preço de exportação apurado para os Emirados Árabes Unidos de US$ 577,71 /t (quinhentos e setenta e sete dólares estadunidenses e setenta e um centavos por tonelada), na condição FOB, cujo cálculo se detalha na tabela a seguir:
 
-<table><tr><td><p>Preço de Exportação</p></td></tr><tr><td><p>Valor FOB (US$)</p></td><td><p>Volume (t)</p></td><td><p>Preço de Exportação FOB (US$/t)</p></td></tr><tr><td><p>2.502,95</p></td><td><p>4.332,55</p></td><td><p>577,71</p></td></tr></table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 2.502,95 | 4.332,55 | 577,71 |
 
 4.1.2.3. Da margem de dumping
 
@@ -533,7 +703,10 @@ Considerou-se que a apuração do preço de exportação, em base FOB, seria com
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para os Emirados Árabes Unidos:
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal (US$/t)</p></td><td><p>Preço de Exportação (US$/t)</p></td><td><p>Margem de Dumping Absoluta (US$/t)</p></td><td><p>Margem de Dumping Relativa (%)</p></td></tr><tr><td><p>2.255,60</p></td><td><p>577,71</p></td><td><p>1.677,89</p></td><td><p>290,4%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal (US$/t) | Preço de Exportação (US$/t) | Margem de Dumping Absoluta (US$/t) | Margem de Dumping Relativa (%) |
+| 2.255,60 | 577,71 | 1.677,89 | 290,4% |
 
 4.1.3. Da Índia
 
@@ -571,27 +744,66 @@ Tendo em vista a impossibilidade de obtenção dos detalhes da estrutura de cust
 
 Os preços das principais matérias-primas (carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso e arame de zinco), por sua vez, foram obtidos a partir dos dados de importação desses produtos pela Índia fornecidos pelo TradeMap, fonte oficial de divulgação de informações estatísticas do comércio exterior mundial. Foi selecionado o principal país fornecedor em quantidade no período de outubro de 2016 a setembro de 2017, detalhados a seguir:
 
-<table><tr><td><p>Preço das matérias-primas</p></td></tr><tr><td><p>Produto</p></td><td><p>Origem</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>China</p></td><td><p>4402.90</p></td><td><p>183,75</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>África do Sul</p></td><td><p>2601.11</p></td><td><p>80,68</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>EUA</p></td><td><p>7204.29</p></td><td><p>614,43</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>Paquistão</p></td><td><p>2523.29</p></td><td><p>60,21</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>China</p></td><td><p>2523.30</p></td><td><p>682,65</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>Alemanha</p></td><td><p>7904.00</p></td><td><p>3.624,21</p></td></tr></table>
+| Preço das matérias-primas |  |  |  |
+| --- | --- | --- | --- |
+| Produto | Origem | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| Carvão vegetal | China | 4402.90 | 183,75 |
+| Minério de ferro | África do Sul | 2601.11 | 80,68 |
+| Sucata de aço | EUA | 7204.29 | 614,43 |
+| Cimento Portland | Paquistão | 2523.29 | 60,21 |
+| Cimento aluminoso | China | 2523.30 | 682,65 |
+| Arame de zinco | Alemanha | 7904.00 | 3.624,21 |
 
 Ao preço CIF (US$/t) obtido para cada matéria-prima foram acrescidos montantes relativos ao imposto de importação. A alíquota de imposto de importação vigente nos EAU para cada produto foi obtida no sítio eletrônico da Organização Mundial de Comércio - OMC - e aplicado ao preço CIF unitário das matérias-primas supramencionadas:
 
-<table><tr><td><p>Imposto de Importação</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF</p><p>(US$/t)</p></td><td><p>Alíquota II</p></td><td><p>Imposto de Importação</p><p>(US$/t)</p></td><td><p>Preço CIF com II (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>183,75</p></td><td><p>5%</p></td><td><p>9,19</p></td><td><p>192,94</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>80,68</p></td><td><p>2,5%</p></td><td><p>2,02</p></td><td><p>82,70</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>614,43</p></td><td><p>10%</p></td><td><p>61,44</p></td><td><p>675,87</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>60,21</p></td><td><p>0%</p></td><td><p>-</p></td><td><p>60,21</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>682,65</p></td><td><p>10%</p></td><td><p>68,27</p></td><td><p>750,92</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.624,21</p></td><td><p>5%</p></td><td><p>181,21</p></td><td><p>3.805,42</p></td></tr></table>
+| Imposto de Importação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Produto | Preço CIF<br>(US$/t) | Alíquota II | Imposto de Importação<br>(US$/t) | Preço CIF com II (US$/t) |
+| Carvão vegetal | 183,75 | 5% | 9,19 | 192,94 |
+| Minério de ferro | 80,68 | 2,5% | 2,02 | 82,70 |
+| Sucata de aço | 614,43 | 10% | 61,44 | 675,87 |
+| Cimento Portland | 60,21 | 0% | - | 60,21 |
+| Cimento aluminoso | 682,65 | 10% | 68,27 | 750,92 |
+| Arame de zinco | 3.624,21 | 5% | 181,21 | 3.805,42 |
 
 Em seguida, foram adicionados montantes relativos a despesas de internação e frete interno. Como fonte das despesas de internação, a Saint-Gobain utilizou dados do Banco Mundial. Ressalte-se que os dados mais atuais são os de 2014 e que os montantes se referem à internação de um contêiner de 20 pés. A peticionária considerou que um contêiner de 20 pés possuiria capacidade de 23,5 t em média. No entanto, para apuração de montante de despesa de internação unitária por tonelada, considerou-se, de forma mais conservadora, que um contêiner de 20 pés possui capacidade para 28,3t. Tal informação foi retirada do sítio eletrônico da empresa Maersk Line, uma das maiores empresas de transporte marítimo do mundo.
 
-<table><tr><td><p>Despesas de internação</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF com II (US$/t)</p></td><td><p>Despesa de internação por contêiner (US$)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço CIF internado (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>192,94</p></td><td><p>1.462,00</p></td><td><p>51,66</p></td><td><p>244,60</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>82,70</p></td><td></td><td></td><td><p>134,36</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>675,87</p></td><td></td><td></td><td><p>727,53</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>60,21</p></td><td></td><td></td><td><p>111,88</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>750,92</p></td><td></td><td></td><td><p>802,58</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.805,42</p></td><td></td><td></td><td><p>3.857,08</p></td></tr></table>
+| Despesas de internação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Produto | Preço CIF com II (US$/t) | Despesa de internação por contêiner (US$) | Despesa de internação (US$/t) | Preço CIF internado (US$/t) |
+| Carvão vegetal | 192,94 | 1.462,00 | 51,66 | 244,60 |
+| Minério de ferro | 82,70 |  |  | 134,36 |
+| Sucata de aço | 675,87 |  |  | 727,53 |
+| Cimento Portland | 60,21 |  |  | 111,88 |
+| Cimento aluminoso | 750,92 |  |  | 802,58 |
+| Arame de zinco | 3.805,42 |  |  | 3.857,08 |
 
 Para apuração do frete interno até o cliente, a peticionária sugeriu utilização de cotação de empresa [CONFIDENCIAL]. O transporte rodoviário entre [CONFIDENCIAL] de carga de 21 t foi cotado em INR [CONFIDENCIAL], o equivalente a US$ [CONFIDENCIAL]- valor unitário US$ [CONFIDENCIAL]/t. Foi efetuada conversão da cotação em rúpias indianas para dólares estadunidenses utilizando-se a taxa de câmbio da data da cotação - 1ode março de 2018 - INR 65,22/US$, disponibilizada pelo Banco Central do Brasil.
 
 Sobre o preço CIF unitário internado de cada matéria-prima, adicionado de montante de frete interno correspondente, aplicou-se coeficiente técnico para produção de uma tonelada de tubos de ferro. Esses coeficientes foram obtidos a partir da estrutura de custos da peticionária. A aplicação dos coeficientes resultou a estimativa do custo unitário de cada matéria-prima, a saber:
 
-<table><tr><td><p>Custo das Matérias-Primas Principais</p></td></tr><tr><td><p>Produto</p></td><td><p>Preço CIF internado (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Carvão vegetal</p></td><td><p>266,04</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Minério de ferro</p></td><td><p>155,80</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sucata de aço</p></td><td><p>748,97</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Cimento Portland</p></td><td><p>133,31</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Cimento aluminoso</p></td><td><p>824,02</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Arame de zinco</p></td><td><p>3.878,52</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Total</p></td><td></td><td></td><td></td><td></td><td><p>[CONF.]</p></td></tr></table>
+| Custo das Matérias-Primas Principais |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Produto | Preço CIF internado (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| Carvão vegetal | 266,04 | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Minério de ferro | 155,80 |  | [CONF.] | [CONF.] | [CONF.] |
+| Sucata de aço | 748,97 |  | [CONF.] | [CONF.] | [CONF.] |
+| Cimento Portland | 133,31 |  | [CONF.] | [CONF.] | [CONF.] |
+| Cimento aluminoso | 824,02 |  | [CONF.] | [CONF.] | [CONF.] |
+| Arame de zinco | 3.878,52 |  | [CONF.] | [CONF.] | [CONF.] |
+| Total |  |  |  |  | [CONF.] |
 
 Para o cálculo do custo das demais matérias-primas, a peticionária fez as seguintes sugestões: i) a rubrica "Outras MP's metal" calculada sobre o total das rubricas referentes a carvão vegetal, minérios e sucata de aço; ii) as rubricas coquilhas, tintas, areias e outras MP's calculadas sobre o total das rubricas referentes carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso, arame de zinco e "outras MP's metal".
 
 A fim de harmonizar a metodologia, a autoridade investigadora optou por calcular o custo das demais matérias-primas a partir da representatividade dessas rubricas em comparação às matérias-primas principais (carvão vegetal, minérios, sucata de aço, cimento Portland, cimento aluminoso e arame de zinco). Foi utilizada como base o custo de produção do produto similar da peticionária no período de análise de dumping. Os percentuais estão detalhados a seguir:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Percentual</p></td><td><p>Custo apurado (US$/t)</p></td></tr><tr><td><p>Outras MP's metal</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Coquilhas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Tintas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Areia</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Outras matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Produto | Percentual | Custo apurado (US$/t) |
+| --- | --- | --- |
+| Outras MP's metal | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Coquilhas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Tintas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Areia | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Outras matérias-primas | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Para estimar o preço da energia elétrica na Índia a peticionária sugeriu publicação de estudo da Firjan veiculado pela revista Veja, de 21 de janeiro de 2015. Esse estudo divulgou lista do custo de energia elétrica em vários países e de acordo com o qual, na Índia, 1 MWh custaria R$ 597,00, o equivalente a R$ 0,60/kWh. O valor em reais foi convertido para dólares estadunidenses, com a taxa de câmbio fornecida pelo Banco Central do Brasil do dia 9 de janeiro de 2015 - data da fonte da informação utilizada pela revista - R$ 2,66/US$, apurando-se assim o custo de US$ 0,22/kWh. O coeficiente técnico para cálculo do custo dessa rubrica foi extraído da estrutura de custos da Saint-Gobain, a saber [CONFIDENCIAL] kWh/t. Assim, o custo com energia elétrica foi estimado em US$ [CONFIDENCIAL]/t para a produção de uma tonelada de tubos de ferro.
 
@@ -623,7 +835,33 @@ Por fim, a margem de lucro foi calculada por meio da divisão entre do lucro (an
 
 Nesse contexto, o valor normal construído para a Índia para fins de início da investigação foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - Índia</p><p>Tubos de Ferro</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matéria-prima: Carvão vegetal</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.2) Matéria-prima: Minérios</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.3) Matéria-prima: Sucata de aço</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.4) Matéria-prima: Outras matérias-primas metal</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.5) Matéria-prima: Cimento Portland</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.6) Matéria-prima: Cimento aluminoso</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.7) Matéria-prima: Arame de zinco</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.8) Matéria-prima: Coquilhas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.9) Matéria-prima: Tintas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.10) Matéria-prima: Areias</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A.11) Matéria-prima: Demais matérias-primas</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>722,44</p></td></tr><tr><td><p>(B) Mão de Obra Direta</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.1) Utilidades - Energia Elétrica</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.2) Insumos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.3) Manutenção</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(C.4) Outros custos fixos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>(A+B+C) MPs, MDO, Utilidades, Outros custos : Total</p></td><td><p>1.289,68</p></td></tr><tr><td><p>(D) Depreciação</p></td><td><p>86,41</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td><p>1.376,09</p></td></tr><tr><td><p>(F) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>802,32</p></td></tr><tr><td><p>(G) Custo Total (E+F)</p></td><td><p>2.178,41</p></td></tr><tr><td><p>(H) Lucro</p></td><td><p>399,52</p></td></tr><tr><td><p>(I) Preço (G+H)</p></td><td><p>2.577,93</p></td></tr></table>
+| Valor Normal Construído - Índia<br>Tubos de Ferro |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matéria-prima: Carvão vegetal | [CONFIDENCIAL] |
+| (A.2) Matéria-prima: Minérios | [CONFIDENCIAL] |
+| (A.3) Matéria-prima: Sucata de aço | [CONFIDENCIAL] |
+| (A.4) Matéria-prima: Outras matérias-primas metal | [CONFIDENCIAL] |
+| (A.5) Matéria-prima: Cimento Portland | [CONFIDENCIAL] |
+| (A.6) Matéria-prima: Cimento aluminoso | [CONFIDENCIAL] |
+| (A.7) Matéria-prima: Arame de zinco | [CONFIDENCIAL] |
+| (A.8) Matéria-prima: Coquilhas | [CONFIDENCIAL] |
+| (A.9) Matéria-prima: Tintas | [CONFIDENCIAL] |
+| (A.10) Matéria-prima: Areias | [CONFIDENCIAL] |
+| (A.11) Matéria-prima: Demais matérias-primas | [CONFIDENCIAL] |
+| (A) Matérias-primas: Total | 722,44 |
+| (B) Mão de Obra Direta | [CONFIDENCIAL] |
+| (C.1) Utilidades - Energia Elétrica | [CONFIDENCIAL] |
+| (C.2) Insumos | [CONFIDENCIAL] |
+| (C.3) Manutenção | [CONFIDENCIAL] |
+| (C.4) Outros custos fixos | [CONFIDENCIAL] |
+| (A+B+C) MPs, MDO, Utilidades, Outros custos : Total | 1.289,68 |
+| (D) Depreciação | 86,41 |
+| (E) Custo de Produção (A+B+C+D) | 1.376,09 |
+| (F) Despesas Gerais, Administrativas e Comerciais | 802,32 |
+| (G) Custo Total (E+F) | 2.178,41 |
+| (H) Lucro | 399,52 |
+| (I) Preço (G+H) | 2.577,93 |
 
 Assim, apurou-se o valor normal construído para a Índia de US$ 2.577,93 /t (dois mil e quinhentos e setenta e sete dólares estadunidenses e noventa e três centavos por tonelada), na condição delivered.
 
@@ -635,7 +873,10 @@ Para fins de apuração do preço de exportação de tubos de ferro da Índia pa
 
 Obteve-se, assim, o preço de exportação apurado para a Índia de US$ 584,64/t (quinhentos e oitenta e quatro dólares estadunidenses e sessenta e quatro centavos por tonelada), na condição FOB, cujo cálculo se detalha na tabela a seguir:
 
-<table><tr><td><p>Preço de Exportação</p></td></tr><tr><td><p>Valor FOB (mil US$)</p></td><td><p>Volume (t)</p></td><td><p>Preço de Exportação FOB (US$/t)</p></td></tr><tr><td><p>1.040,18</p></td><td><p>1.779,18</p></td><td><p>584,64</p></td></tr></table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (mil US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 1.040,18 | 1.779,18 | 584,64 |
 
 4.1.3.3. Da margem de dumping
 
@@ -643,7 +884,10 @@ Para fins de início da investigação, considerou-se que a apuração do preço
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a Índia:
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal (US$/t)</p></td><td><p>Preço de Exportação (US$/t)</p></td><td><p>Margem de Dumping Absoluta (US$/t)</p></td><td><p>Margem de Dumping Relativa (%)</p></td></tr><tr><td><p>2.577,93</p></td><td><p>584,64</p></td><td><p>1.993,29</p></td><td><p>340,9%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal (US$/t) | Preço de Exportação (US$/t) | Margem de Dumping Absoluta (US$/t) | Margem de Dumping Relativa (%) |
+| 2.577,93 | 584,64 | 1.993,29 | 340,9% |
 
 4.1.4. Das manifestações acerca do valor normal para os Emirados Árabes Unidos e a Índia
 
@@ -673,7 +917,10 @@ Conforme consta dos questionários disponibilizados pelo DECOM às partes intere
 
 Tendo em vista que as empresas chinesas identificadas pela autoridade investigadora não apresentaram resposta ao questionário do produtor/exportador, conforme já evidenciado neste documento, a margem de dumping para a China foi apurada com base na melhor informação disponível, em atendimento ao estabelecido no § 3odo art. 50 do Decreto no8.058, de 2013, qual seja, a margem de dumping apurada quando do início da investigação, apresentada a seguir.
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal (US$/t)</p></td><td><p>Preço de Exportação (US$/t)</p></td><td><p>Margem de Dumping Absoluta (US$/t)</p></td><td><p>Margem de Dumping Relativa (%)</p></td></tr><tr><td><p>1.796,18</p></td><td><p>501,22</p></td><td><p>1.294,96</p></td><td><p>258,4%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal (US$/t) | Preço de Exportação (US$/t) | Margem de Dumping Absoluta (US$/t) | Margem de Dumping Relativa (%) |
+| 1.796,18 | 501,22 | 1.294,96 | 258,4% |
 
 4.2.1.1. Das manifestações acerca da margem de dumping da China
 
@@ -723,7 +970,10 @@ No presente caso, comparou-se o valor normal construído médio ponderado e a m�
 
 A seguir, apresenta-se o resultado alcançado com a comparação:
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal (US$/t)</p></td><td><p>Preço de Exportação</p><p>(US$/t)</p></td><td><p>Margem de Dumping Absoluta (US$/t)</p></td><td><p>Margem de Dumping Relativa (%)</p></td></tr><tr><td><p>708,20</p></td><td><p>611,40</p></td><td><p>96,81</p></td><td><p>15,8%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal (US$/t) | Preço de Exportação<br>(US$/t) | Margem de Dumping Absoluta (US$/t) | Margem de Dumping Relativa (%) |
+| 708,20 | 611,40 | 96,81 | 15,8% |
 
 Concluiu-se, preliminarmente, pela existência de dumping de US$ 96,81/t (noventa e seis dólares estadunidenses e oitenta e um centavos por tonelada) nas exportações da JSG para o Brasil, o equivalente à margem relativa de dumping de 15,8%.
 
@@ -765,7 +1015,10 @@ No presente caso, comparou-se o valor normal construído médio ponderado e a m�
 
 A seguir, apresenta-se o resultado alcançado com a comparação:
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal (US$/t)</p></td><td><p>Preço de Exportação (US$/t)</p></td><td><p>Margem de Dumping Absoluta (US$/t)</p></td><td><p>Margem de Dumping Relativa (%)</p></td></tr><tr><td><p>934,28</p></td><td><p>579,75</p></td><td><p>354,53</p></td><td><p>61,2%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal (US$/t) | Preço de Exportação (US$/t) | Margem de Dumping Absoluta (US$/t) | Margem de Dumping Relativa (%) |
+| 934,28 | 579,75 | 354,53 | 61,2% |
 
 Concluiu-se, preliminarmente, pela existência de dumping de US$ 354,53/t (trezentos e cinquenta e quatro dólares estadunidenses e cinquenta e três centavos por tonelada) nas exportações da JSL para o Brasil, o equivalente à margem relativa de dumping de 61,2%.
 
@@ -811,7 +1064,20 @@ iii) a avaliação cumulativa dos efeitos das importações foi considerada apro
 
 O quadro seguinte apresenta os volumes de importações totais de tubos de ferro fundido no período de investigação de dano à indústria doméstica.
 
-<table><tr></tr><tr><td><p>Importações totais (em número-índice de toneladas)</p></td></tr><tr><td><p>País</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>129,4</p></td><td><p>328,8</p></td><td><p>57,3</p></td><td><p>133,4</p></td></tr><tr><td><p>Emirados Árabes Unidos</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>592,1</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>80,8</p></td><td><p>158,8</p></td><td><p>58,2</p></td><td><p>94,6</p></td></tr><tr><td><p>Total (origens investigadas)</p></td><td><p>100,0</p></td><td><p>102,7</p></td><td><p>235,2</p></td><td><p>79,2</p></td><td><p>238,9</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>719,8</p></td><td><p>237,9</p></td><td><p>-</p></td><td><p>3,4</p></td></tr><tr><td><p>Espanha</p></td><td><p>100,0</p></td><td><p>889,8</p></td><td><p>131,3</p></td><td><p>-</p></td><td><p>0,0</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>19.702.288,6</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países1</p></td><td><p>100,0</p></td><td><p>65,1</p></td><td><p>6,2</p></td><td><p>38,8</p></td><td><p>13,3</p></td></tr><tr><td><p>Total (exceto investigadas)</p></td><td><p>100,0</p></td><td><p>827,5</p></td><td><p>131,8</p></td><td><p>5,3</p></td><td><p>2,4</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>498,1</p></td><td><p>178,8</p></td><td><p>38,9</p></td><td><p>109,9</p></td></tr><tr><td><p>1 Demais Países: Argentina, Bélgica, Coreia do Norte, Coreia do Sul, Estados Unidos da América, Hong Kong, Itália, Jamaica, Japão, Líbano e Portugal.</p></td></tr></table>
+| Importações totais (em número-índice de toneladas) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| País | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 129,4 | 328,8 | 57,3 | 133,4 |
+| Emirados Árabes Unidos | - | - | - | 100,0 | 592,1 |
+| Índia | 100,0 | 80,8 | 158,8 | 58,2 | 94,6 |
+| Total (origens investigadas) | 100,0 | 102,7 | 235,2 | 79,2 | 238,9 |
+| França | 100,0 | 719,8 | 237,9 | - | 3,4 |
+| Espanha | 100,0 | 889,8 | 131,3 | - | 0,0 |
+| Alemanha | 100,0 | 19.702.288,6 | - | - | - |
+| Demais Países1 | 100,0 | 65,1 | 6,2 | 38,8 | 13,3 |
+| Total (exceto investigadas) | 100,0 | 827,5 | 131,8 | 5,3 | 2,4 |
+| Total Geral | 100,0 | 498,1 | 178,8 | 38,9 | 109,9 |
+| 1 Demais Países: Argentina, Bélgica, Coreia do Norte, Coreia do Sul, Estados Unidos da América, Hong Kong, Itália, Jamaica, Japão, Líbano e Portugal. |  |  |  |  |  |
 
 O volume das importações brasileiras de tubos de ferro fundido das origens investigadas aumentou 2,7% de P1 para P2, 129,1% de P2 para P3, e 201,6% de P4 para P5. A única queda foi registrada de P3 para P4, quando as importações investigadas diminuíram 66,3%. Ao se considerar todo o período de análise, observou-se aumento acumulado no volume importado de 138,9%.
 
@@ -827,9 +1093,35 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 Os quadros a seguir apresentam a evolução do valor total e do preço CIF das importações totais de tubos de ferro fundido no período de investigação de dano à indústria doméstica.
 
-<table><tr><td><p>Valor das importações totais (em número-índice de Mil US$ CIF)</p></td></tr><tr><td><p>País</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>127,0</p></td><td><p>280,1</p></td><td><p>39,1</p></td><td><p>96,0</p></td></tr><tr><td><p>Emirados Árabes Unidos</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>546,5</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>114,4</p></td><td><p>40,5</p></td><td><p>62,0</p></td></tr><tr><td><p>Total (origens investigadas)</p></td><td><p>100,0</p></td><td><p>96,9</p></td><td><p>185,5</p></td><td><p>55,4</p></td><td><p>161,4</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>475,4</p></td><td><p>116,6</p></td><td><p>-</p></td><td><p>2,5</p></td></tr><tr><td><p>Espanha</p></td><td><p>100,0</p></td><td><p>678,4</p></td><td><p>103,0</p></td><td><p>-</p></td><td><p>0,0</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>670.527,7</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países1</p></td><td><p>100,0</p></td><td><p>66,3</p></td><td><p>2,6</p></td><td><p>23,2</p></td><td><p>10,7</p></td></tr><tr><td><p>Total (exceto investigadas)</p></td><td><p>100,0</p></td><td><p>615,8</p></td><td><p>93,2</p></td><td><p>3,0</p></td><td><p>2,0</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>422,1</p></td><td><p>127,6</p></td><td><p>22,6</p></td><td><p>61,5</p></td></tr><tr><td><p>1 Demais Países: Argentina, Bélgica, Coreia do Norte, Coreia do Sul, Estados Unidos da América, Hong Kong, Itália, Jamaica, Japão, Líbano e Portugal.</p></td></tr></table>
+| Valor das importações totais (em número-índice de Mil US$ CIF) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| País | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 127,0 | 280,1 | 39,1 | 96,0 |
+| Emirados Árabes Unidos | - | - | - | 100,0 | 546,5 |
+| Índia | 100,0 | 74,2 | 114,4 | 40,5 | 62,0 |
+| Total (origens investigadas) | 100,0 | 96,9 | 185,5 | 55,4 | 161,4 |
+| França | 100,0 | 475,4 | 116,6 | - | 2,5 |
+| Espanha | 100,0 | 678,4 | 103,0 | - | 0,0 |
+| Alemanha | 100,0 | 670.527,7 | - | - | - |
+| Demais Países1 | 100,0 | 66,3 | 2,6 | 23,2 | 10,7 |
+| Total (exceto investigadas) | 100,0 | 615,8 | 93,2 | 3,0 | 2,0 |
+| Total Geral | 100,0 | 422,1 | 127,6 | 22,6 | 61,5 |
+| 1 Demais Países: Argentina, Bélgica, Coreia do Norte, Coreia do Sul, Estados Unidos da América, Hong Kong, Itália, Jamaica, Japão, Líbano e Portugal. |  |  |  |  |  |
 
-<table><tr><td><p>Preço das importações totais (em número-índice de US$ CIF/t)</p></td></tr><tr><td><p>País</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>98,2</p></td><td><p>85,2</p></td><td><p>68,2</p></td><td><p>72,0</p></td></tr><tr><td><p>Emirados Árabes Unidos</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>92,3</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>91,7</p></td><td><p>72,1</p></td><td><p>69,7</p></td><td><p>65,5</p></td></tr><tr><td><p>Total (origens investigadas)</p></td><td><p>100,0</p></td><td><p>94,3</p></td><td><p>78,9</p></td><td><p>70,0</p></td><td><p>67,5</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>66,0</p></td><td><p>49,0</p></td><td><p>-</p></td><td><p>74,5</p></td></tr><tr><td><p>Espanha</p></td><td><p>100,0</p></td><td><p>76,2</p></td><td><p>78,4</p></td><td><p>-</p></td><td><p>158,4</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>3,4</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países1</p></td><td><p>100,0</p></td><td><p>101,9</p></td><td><p>41,1</p></td><td><p>59,9</p></td><td><p>80,4</p></td></tr><tr><td><p>Total (exceto investigadas)</p></td><td><p>100,0</p></td><td><p>74,4</p></td><td><p>70,7</p></td><td><p>56,0</p></td><td><p>82,1</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>84,8</p></td><td><p>71,4</p></td><td><p>58,0</p></td><td><p>55,9</p></td></tr><tr><td><p>1 Demais Países: Argentina, Bélgica, Coreia do Norte, Coreia do Sul, Estados Unidos da América, Hong Kong, Itália, Jamaica, Japão, Líbano e Portugal.</p></td></tr></table>
+| Preço das importações totais (em número-índice de US$ CIF/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| País | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 98,2 | 85,2 | 68,2 | 72,0 |
+| Emirados Árabes Unidos | - | - | - | 100,0 | 92,3 |
+| Índia | 100,0 | 91,7 | 72,1 | 69,7 | 65,5 |
+| Total (origens investigadas) | 100,0 | 94,3 | 78,9 | 70,0 | 67,5 |
+| França | 100,0 | 66,0 | 49,0 | - | 74,5 |
+| Espanha | 100,0 | 76,2 | 78,4 | - | 158,4 |
+| Alemanha | 100,0 | 3,4 | - | - | - |
+| Demais Países1 | 100,0 | 101,9 | 41,1 | 59,9 | 80,4 |
+| Total (exceto investigadas) | 100,0 | 74,4 | 70,7 | 56,0 | 82,1 |
+| Total Geral | 100,0 | 84,8 | 71,4 | 58,0 | 55,9 |
+| 1 Demais Países: Argentina, Bélgica, Coreia do Norte, Coreia do Sul, Estados Unidos da América, Hong Kong, Itália, Jamaica, Japão, Líbano e Portugal. |  |  |  |  |  |
 
 Observou-se que o preço CIF médio por tonelada das importações de tubos de ferro fundido das origens investigadas reduziu-se 32,5% em P5, comparativamente a P1. Com efeito, houve queda no preço em todos os períodos: 5,7% de P1 para P2, 16,4% de P2 para P3, 11,3% de P3 para P4 e 3,5% de P4 para P5.
 
@@ -845,7 +1137,14 @@ Para dimensionar o mercado brasileiro de tubos de ferro fundido, foram considera
 
 As vendas internas da indústria doméstica apresentadas na tabela a seguir incluem apenas as vendas de fabricação própria. As revendas de produtos importados não foram incluídas na coluna relativa às vendas internas pois já estão incluídas na coluna relativa às importações.
 
-<table><tr><td><p>Mercado Brasileiro (em número-índice de toneladas)</p></td></tr><tr><td></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Importações Origens Investigadas</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>99,5</p></td><td><p>102,7</p></td><td><p>827,5</p></td><td><p>122,3</p></td></tr><tr><td><p>P3</p></td><td><p>61,2</p></td><td><p>235,2</p></td><td><p>131,8</p></td><td><p>68,0</p></td></tr><tr><td><p>P4</p></td><td><p>55,5</p></td><td><p>79,2</p></td><td><p>5,3</p></td><td><p>54,6</p></td></tr><tr><td><p>P5</p></td><td><p>62,0</p></td><td><p>238,9</p></td><td><p>2,4</p></td><td><p>64,7</p></td></tr></table>
+| Mercado Brasileiro (em número-índice de toneladas) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Vendas Indústria Doméstica | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 99,5 | 102,7 | 827,5 | 122,3 |
+| P3 | 61,2 | 235,2 | 131,8 | 68,0 |
+| P4 | 55,5 | 79,2 | 5,3 | 54,6 |
+| P5 | 62,0 | 238,9 | 2,4 | 64,7 |
 
 Observou-se, dessa maneira, que o mercado brasileiro de tubos de ferro fundido apresentou crescimento de 22,3% de P1 para P2 seguido de quedas de 44,4% de P2 para P3 e de 19,7% de P3 para P4. No período seguinte, de P4 para P5, foi registrado crescimento de 18,6%. De P1 para P5 o mercado brasileiro de tubos de ferro fundido apresentou queda de 35,3%
 
@@ -855,7 +1154,14 @@ Observou-se, dessa maneira, que o mercado brasileiro de tubos de ferro fundido a
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de tubos de ferro fundido.
 
-<table><tr><td><p>Participação das Importações no Mercado Brasileiro (em número-índice de toneladas)</p></td></tr><tr><td></td><td><p>Mercado Brasileiro (A)</p></td><td><p>Importações origens investigadas (B)</p></td><td><p>Participação no Mercado Brasileiro (%) (B/A)</p></td><td><p>Importações outras origens (C)</p></td><td><p>Participação no Mercado Brasileiro (%) (C/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>122,3</p></td><td><p>102,7</p></td><td><p>84,0</p></td><td><p>827,5</p></td><td><p>676,8</p></td></tr><tr><td><p>P3</p></td><td><p>68,0</p></td><td><p>235,2</p></td><td><p>346,0</p></td><td><p>131,8</p></td><td><p>194,0</p></td></tr><tr><td><p>P4</p></td><td><p>54,6</p></td><td><p>79,2</p></td><td><p>145,2</p></td><td><p>5,3</p></td><td><p>9,8</p></td></tr><tr><td><p>P5</p></td><td><p>64,7</p></td><td><p>238,9</p></td><td><p>369,2</p></td><td><p>2,4</p></td><td><p>3,7</p></td></tr></table>
+| Participação das Importações no Mercado Brasileiro (em número-índice de toneladas) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Mercado Brasileiro (A) | Importações origens investigadas (B) | Participação no Mercado Brasileiro (%) (B/A) | Importações outras origens (C) | Participação no Mercado Brasileiro (%) (C/A) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 122,3 | 102,7 | 84,0 | 827,5 | 676,8 |
+| P3 | 68,0 | 235,2 | 346,0 | 131,8 | 194,0 |
+| P4 | 54,6 | 79,2 | 145,2 | 5,3 | 9,8 |
+| P5 | 64,7 | 238,9 | 369,2 | 2,4 | 3,7 |
 
 A participação das importações investigadas no mercado brasileiro registrou queda de [RESTRITO] p.p. de P1 para P2, aumento de [RESTRITO] p.p. de P2 para P3, seguida de nova queda de [RESTRITO] p.p. de P3 para P4 e posterior aumento de [RESTRITO] p.p. de P4 para P5. Considerando todo o período, de P1 para P5, a participação das importações investigadas no mercado brasileiro aumentou [RESTRITO] p.p.
 
@@ -865,7 +1171,14 @@ Já a participação das demais importações aumentou [RESTRITO] p.p. de P1 par
 
 A tabela a seguir apresenta a relação entre as importações investigadas e a produção nacional de tubos de ferro fundido.
 
-<table><tr><td><p>Relação entre as importações investigadas e a produção nacional (em número-índice de toneladas)</p></td></tr><tr><td></td><td><p>Produção Nacional (A)</p></td><td><p>Importações origens investigadas (B)</p></td><td><p>Relação (%) (B/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>104,3</p></td><td><p>102,7</p></td><td><p>98,5</p></td></tr><tr><td><p>P3</p></td><td><p>84,1</p></td><td><p>235,2</p></td><td><p>279,5</p></td></tr><tr><td><p>P4</p></td><td><p>68,1</p></td><td><p>79,2</p></td><td><p>116,3</p></td></tr><tr><td><p>P5</p></td><td><p>71,2</p></td><td><p>238,9</p></td><td><p>335,7</p></td></tr></table>
+| Relação entre as importações investigadas e a produção nacional (em número-índice de toneladas) |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção Nacional (A) | Importações origens investigadas (B) | Relação (%) (B/A) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 104,3 | 102,7 | 98,5 |
+| P3 | 84,1 | 235,2 | 279,5 |
+| P4 | 68,1 | 79,2 | 116,3 |
+| P5 | 71,2 | 238,9 | 335,7 |
 
 Observou-se que a relação entre as importações investigadas e a produção nacional manteve-se estável de P1 para P2, apresentou crescimento de [RESTRITO] p.p. de P2 para P3, queda de [RESTRITO] p.p. de P3 para P5 e aumento de [RESTRITO] p.p. de P4 para P5. Assim, ao considerar-se todo o período de análise, essa relação, que era de 2,7% em P1, passou a 9,2% em P5, representando aumento acumulado de [RESTRITO] p.p.
 
@@ -903,7 +1216,14 @@ De acordo com a metodologia aplicada, os valores em reais correntes de cada per�
 
 A tabela a seguir apresenta as vendas da indústria doméstica de fabricação própria, destinadas ao mercado interno e ao mercado externo. As vendas apresentadas estão líquidas de devoluções.
 
-<table><tr><td><p>Vendas da Indústria Doméstica (em número-índice)</p></td></tr><tr><td></td><td><p>Vendas Totais (t)</p></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Participação no Total (%)</p></td><td><p>Vendas no Mercado Externo (t)</p></td><td><p>Participação no Total (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>104,0</p></td><td><p>99,5</p></td><td><p>95,7</p></td><td><p>278,3</p></td><td><p>267,6</p></td></tr><tr><td><p>P3</p></td><td><p>77,9</p></td><td><p>61,2</p></td><td><p>78,6</p></td><td><p>721,7</p></td><td><p>926,3</p></td></tr><tr><td><p>P4</p></td><td><p>67,0</p></td><td><p>55,5</p></td><td><p>82,8</p></td><td><p>511,8</p></td><td><p>763,7</p></td></tr><tr><td><p>P5</p></td><td><p>64,4</p></td><td><p>62,0</p></td><td><p>96,2</p></td><td><p>158,4</p></td><td><p>246,0</p></td></tr></table>
+| Vendas da Indústria Doméstica (em número-índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas Totais (t) | Vendas no Mercado Interno (t) | Participação no Total (%) | Vendas no Mercado Externo (t) | Participação no Total (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 104,0 | 99,5 | 95,7 | 278,3 | 267,6 |
+| P3 | 77,9 | 61,2 | 78,6 | 721,7 | 926,3 |
+| P4 | 67,0 | 55,5 | 82,8 | 511,8 | 763,7 |
+| P5 | 64,4 | 62,0 | 96,2 | 158,4 | 246,0 |
 
 Observou-se que o volume de vendas destinado ao mercado interno apresentou quedas sucessivas: 0,5% de P1 para P2, 38,4% de P2 para P3 e 9,4% de P3 para P4. De P4 para P5 foi observado o único crescimento da série, de 11,6%. Ao se considerar todo o período de investigação (de P1 para P5), o volume de vendas da indústria doméstica para o mercado interno caiu 38%.
 
@@ -913,13 +1233,27 @@ Já as vendas no mercado externo cresceram nos dois primeiros períodos, apresen
 
 A tabela a seguir apresenta a participação das vendas da indústria doméstica no mercado brasileiro.
 
-<table><tr><td><p>Participação das Vendas da Indústria Doméstica no Mercado Brasileiro (em número-índice)</p></td></tr><tr><td></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>99,5</p></td><td><p>122,3</p></td><td><p>81,3</p></td></tr><tr><td><p>P3</p></td><td><p>61,2</p></td><td><p>68,0</p></td><td><p>90,1</p></td></tr><tr><td><p>P4</p></td><td><p>55,5</p></td><td><p>54,6</p></td><td><p>101,7</p></td></tr><tr><td><p>P5</p></td><td><p>62,0</p></td><td><p>64,7</p></td><td><p>95,8</p></td></tr></table>
+| Participação das Vendas da Indústria Doméstica no Mercado Brasileiro (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+|  | Vendas no Mercado Interno (t) | Mercado Brasileiro (t) | Participação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 99,5 | 122,3 | 81,3 |
+| P3 | 61,2 | 68,0 | 90,1 |
+| P4 | 55,5 | 54,6 | 101,7 |
+| P5 | 62,0 | 64,7 | 95,8 |
 
 A participação das vendas da indústria doméstica no mercado brasileiro apresentou queda de [RESTRITO]p.p. de P1 para P2 e de [RESTRITO] p.p de P4 para P5 e crescimento de [RESTRITO] p.p de P2 para P3 e de [RESTRITO] p.p de P3 para P4. Considerando-se todo o período de investigação (P1 a P5), verificou-se redução de [RESTRITO] p.p. na participação das vendas da indústria doméstica no mercado brasileiro.
 
 A tabela seguinte esboça a distribuição do mercado brasileiro de tubos de ferro fundido consideradas as parcelas que couberam às vendas da indústria doméstica de fabricação própria, bem como as pertinentes às importações das origens investigadas e das demais origens.
 
-<table><tr><td><p>Mercado Brasileiro (em número-índice de %)</p></td></tr><tr><td><p>Período</p></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Importações Origens Investigadas</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>81,3</p></td><td><p>84,0</p></td><td><p>676,8</p></td><td><p>100,0</p></td></tr><tr><td><p>P3</p></td><td><p>90,1</p></td><td><p>346,0</p></td><td><p>194,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P4</p></td><td><p>101,7</p></td><td><p>145,2</p></td><td><p>9,8</p></td><td><p>100,0</p></td></tr><tr><td><p>P5</p></td><td><p>95,8</p></td><td><p>369,2</p></td><td><p>3,7</p></td><td><p>100,0</p></td></tr></table>
+| Mercado Brasileiro (em número-índice de %) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Período | Vendas Indústria Doméstica | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 81,3 | 84,0 | 676,8 | 100,0 |
+| P3 | 90,1 | 346,0 | 194,0 | 100,0 |
+| P4 | 101,7 | 145,2 | 9,8 | 100,0 |
+| P5 | 95,8 | 369,2 | 3,7 | 100,0 |
 
 A participação das importações investigadas no mercado brasileiro registrou queda de [RESTRITO] p.p. de P1 para P2, aumento de [RESTRITO] p.p. de P2 para P3, seguida de nova queda de [RESTRITO] p.p. de P3 para P4 e posterior aumento de [RESTRITO] p.p. de P4 para P5. Considerando todo o período, de P1 para P5, a participação das importações investigadas no mercado brasileiro aumentou [RESTRITO] p.p. Por sua vez, a participação das importações das outras origens, a despeito do pico observado em P2, caiu [RESTRITO] p.p. de P1 para P5, passando a representar apenas [RESTRITO]% do mercado brasileiro.
 
@@ -931,7 +1265,14 @@ Para a capacidade efetiva, o potencial de fornecimento de metal, de [CONFIDENCIA
 
 A capacidade instalada efetiva da indústria doméstica, bem como o volume de produção do produto similar nacional e o grau de ocupação estão expostos na tabela a seguir. Destaque-se que a linha de produção de tubos de ferro fundido é exclusiva para a fabricação desse produto, razão pela qual não foi incluída a produção de outros produtos.
 
-<table><tr><td><p>Capacidade Instalada, Produção e Grau de Ocupação (em número-índice de toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção (Produto Similar)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,0</p></td><td><p>104,3</p></td><td><p>104,3</p></td></tr><tr><td><p>P3</p></td><td><p>100,0</p></td><td><p>84,1</p></td><td><p>84,1</p></td></tr><tr><td><p>P4</p></td><td><p>100,0</p></td><td><p>68,1</p></td><td><p>68,1</p></td></tr><tr><td><p>P5</p></td><td><p>100,0</p></td><td><p>71,2</p></td><td><p>71,2</p></td></tr></table>
+| Capacidade Instalada, Produção e Grau de Ocupação (em número-índice de toneladas) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Capacidade Instalada Efetiva | Produção (Produto Similar) | Grau de ocupação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 100,0 | 104,3 | 104,3 |
+| P3 | 100,0 | 84,1 | 84,1 |
+| P4 | 100,0 | 68,1 | 68,1 |
+| P5 | 100,0 | 71,2 | 71,2 |
 
 A capacidade instalada, manteve-se constante durante todo o período de análise de dano. Por sua vez, o volume de produção do produto similar da indústria doméstica apresentou crescimento de 4,3% de P1 para P2, quedas de 19,3% de P2 para P3 e de 19,1% de P3 para P4, seguido de aumento de 4,5% de P4 para P5. De P1 para P5, o volume de produção diminuiu em 28,8%.
 
@@ -941,13 +1282,27 @@ O grau de ocupação da capacidade instalada cresceu de [RESTRITO] p.p. de P1 pa
 
 A tabela a seguir indica o estoque acumulado no final de cada período investigado, considerando o estoque inicial, em P1, de [RESTRITO] toneladas. Destaque-se que as vendas internas e externas estão líquidas de devolução. As outras entradas/saídas referem-se a [CONFIDENCIAL].
 
-<table><tr><td><p>Estoques (em número-índice de toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>Produção (+)</p></td><td><p>Vendas Mercado Interno (-)</p></td><td><p>Vendas Mercado Externo (-)</p></td><td><p>Importações/ Revendas (+/-)</p></td><td><p>Outras Entradas/ Saídas</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>104,3</p></td><td><p>99,5</p></td><td><p>278,3</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>69,3</p></td></tr><tr><td><p>P3</p></td><td><p>84,1</p></td><td><p>61,2</p></td><td><p>721,7</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>172,8</p></td></tr><tr><td><p>P4</p></td><td><p>68,1</p></td><td><p>55,5</p></td><td><p>511,8</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>161,8</p></td></tr><tr><td><p>P5</p></td><td><p>71,2</p></td><td><p>62,0</p></td><td><p>158,4</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>265,9</p></td></tr></table>
+| Estoques (em número-índice de toneladas) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Período | Produção (+) | Vendas Mercado Interno (-) | Vendas Mercado Externo (-) | Importações/ Revendas (+/-) | Outras Entradas/ Saídas | Estoque Final |
+| P1 | 100,0 | 100,0 | 100,0 | [CONF.] | [CONF.] | 100,0 |
+| P2 | 104,3 | 99,5 | 278,3 | [CONF.] | [CONF.] | 69,3 |
+| P3 | 84,1 | 61,2 | 721,7 | [CONF.] | [CONF.] | 172,8 |
+| P4 | 68,1 | 55,5 | 511,8 | [CONF.] | [CONF.] | 161,8 |
+| P5 | 71,2 | 62,0 | 158,4 | [CONF.] | [CONF.] | 265,9 |
 
 O volume do estoque final de tubos de ferro fundido da Saint-Gobain diminuiu 30,7% de P1 para P2, cresceu 149,3% de P2 para P3, com nova queda de 6,3% de P3 para P4, seguido de aumento de 64,3% de P4 para P5. Ao se considerar o período como um todo, de P1 para P5 o volume do estoque final da empresa aumentou 165,9%.
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de análise:
 
-<table><tr><td><p>Relação Estoque Final/Produção (em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Estoque Final (t) (A)</p></td><td><p>Produção (t) (B)</p></td><td><p>Relação (A/B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>69,3</p></td><td><p>104,3</p></td><td><p>66,5</p></td></tr><tr><td><p>P3</p></td><td><p>172,8</p></td><td><p>84,1</p></td><td><p>205,4</p></td></tr><tr><td><p>P4</p></td><td><p>161,8</p></td><td><p>68,1</p></td><td><p>237,7</p></td></tr><tr><td><p>P5</p></td><td><p>265,9</p></td><td><p>71,2</p></td><td><p>373,6</p></td></tr></table>
+| Relação Estoque Final/Produção (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Estoque Final (t) (A) | Produção (t) (B) | Relação (A/B) (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 69,3 | 104,3 | 66,5 |
+| P3 | 172,8 | 84,1 | 205,4 |
+| P4 | 161,8 | 68,1 | 237,7 |
+| P5 | 265,9 | 71,2 | 373,6 |
 
 A relação estoque final/produção diminuiu [RESTRITO] p.p. de P1 para P2 e aumentou nos períodos seguintes: [RESTRITO] p.p., de P2 para P3; [RESTRITO] p.p., de P3 para P4; e [RESTRITO] p.p., de P4 para P5. Considerando-se todo o período de análise de dano, a relação estoque final/produção teve aumento de [RESTRITO] p.p.
 
@@ -957,13 +1312,21 @@ As tabelas a seguir apresentam o número de empregados, a produtividade e a mass
 
 O número total de empregados da empresa pode ser observado no quadro a seguir:
 
-<table><tr><td><p>Número Total de Empregados</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Total empresa</p></td><td><p>100,0</p></td><td><p>106,1</p></td><td><p>76,4</p></td><td><p>80,4</p></td><td><p>73,1</p></td></tr></table>
+| Número Total de Empregados |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Total empresa | 100,0 | 106,1 | 76,4 | 80,4 | 73,1 |
 
 Constatou-se que o número total de empregados da Saint-Gobain aumentou 6,6% de P1 para P2, caiu 29,2% de P2 para P3, aumentou 2,7% de P3 para P4 e sofreu nova redução de 4,4% de P4 para P5. De P1 para P5 o número total de empregados caiu 22,6%.
 
 Os dados relativos ao número de empregados e à massa salarial dos empregados envolvidos diretamente na linha de produção foram identificados da seguinte forma: (1) para o setor de metalurgia, tendo em vista que o setor produz metal para a produção do produto similar e outros produtos, os efetivos e a massa salarial desse setor foram rateados de acordo com as despesas apropriadas ao custo de produção dos tubos de ferro fundido que, por sua vez, foram rateadas levando em conta a produção e; (2) para as despesas gerais da usina os efetivos e a massa salarial foram rateados de acordo com as despesas apropriadas ao custo do produto similar, as quais foram rateadas de acordo com uma porcentagem fixa determinada no orçamento da empresa e calculada a partir da massa salarial e depreciação. Para os dados referente aos setores de administração e vendas, os efetivos e a massa salarial foram rateados de acordo com o faturamento do produto similar.
 
-<table><tr><td><p>Número de Empregados (em número-índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>105,9</p></td><td><p>73,3</p></td><td><p>77,8</p></td><td><p>71,0</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>109,3</p></td><td><p>107,0</p></td><td><p>105,8</p></td><td><p>93,0</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>106,1</p></td><td><p>76,5</p></td><td><p>80,5</p></td><td><p>73,1</p></td></tr></table>
+| Número de Empregados (em número-índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 105,9 | 73,3 | 77,8 | 71,0 |
+| Administração e Vendas | 100,0 | 109,3 | 107,0 | 105,8 | 93,0 |
+| Total | 100,0 | 106,1 | 76,5 | 80,5 | 73,1 |
 
 Verificou-se que o número de empregados que atuam na linha de produção aumentou 5,9% de P1 para P2, caiu 30,8% de P2 para P3, aumentou 6,1% de P3 para P4 e sofreu nova redução de 8,7% de P4 para P5. De P1 para P5 o número de empregados alocados na produção de tubos de ferro fundido caiu 29%. O comportamento do número de empregados da linha de produção seguiu a mesma tendência do comportamento do número total de empregados.
 
@@ -971,13 +1334,25 @@ Por sua vez, o número de empregados em administração e vendas cresceu 9,3% de
 
 Tendo em vista que a empresa emprega proporcionalmente mais empregados no setor de produção do que nos setores de administração e vendas, o número total de empregados apresentou variação semelhante à verificada para os funcionários da produção: aumentos de 6,1% de P1 para P2 e de 5,2% de P3 para P4 e quedas de 27,9% de P2 para P3 e de 9,1% de P4 para P5. De P1 para P5 o número total de empregados caiu 26,9%.
 
-<table><tr><td><p>Produtividade por Empregado (em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Empregados ligados à produção</p></td><td><p>Produção (t)</p></td><td><p>Produção (t) por empregado ligado à produção</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>105,9</p></td><td><p>104,3</p></td><td><p>98,5</p></td></tr><tr><td><p>P3</p></td><td><p>73,3</p></td><td><p>84,1</p></td><td><p>114,9</p></td></tr><tr><td><p>P4</p></td><td><p>77,8</p></td><td><p>68,1</p></td><td><p>87,6</p></td></tr><tr><td><p>P5</p></td><td><p>71,0</p></td><td><p>71,2</p></td><td><p>100,3</p></td></tr></table>
+| Produtividade por Empregado (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Empregados ligados à produção | Produção (t) | Produção (t) por empregado ligado à produção |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 105,9 | 104,3 | 98,5 |
+| P3 | 73,3 | 84,1 | 114,9 |
+| P4 | 77,8 | 68,1 | 87,6 |
+| P5 | 71,0 | 71,2 | 100,3 |
 
 A produtividade por empregado ligado à produção caiu de P1 para P2 (-[CONFIDENCIAL]%), aumentou de P2 para P3 (+[CONFIDENCIAL]%), caiu de P3 para P4 (-[CONFIDENCIAL]%) e aumentou de P4 para P5 (+[CONFIDENCIAL]%). Considerando-se todo o período de análise de dano, a produtividade por empregado ligado à produção manteve-se praticamente estável, aumentando apenas [CONFIDENCIAL]%, como consequência de uma queda na produção ligeiramente inferior à redução do número de empregados.
 
 As informações sobre a massa salarial relacionada à produção/venda de tubos de ferro fundido encontram-se apresentadas no quadro a seguir.
 
-<table><tr><td><p>Massa Salarial (em número-índice de mil R$ atualizados)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>108,4</p></td><td><p>100,5</p></td><td><p>91,7</p></td><td><p>93,8</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>106,7</p></td><td><p>110,2</p></td><td><p>108,3</p></td><td><p>114,4</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>108,0</p></td><td><p>102,7</p></td><td><p>95,5</p></td><td><p>98,5</p></td></tr></table>
+| Massa Salarial (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 108,4 | 100,5 | 91,7 | 93,8 |
+| Administração e Vendas | 100,0 | 106,7 | 110,2 | 108,3 | 114,4 |
+| Total | 100,0 | 108,0 | 102,7 | 95,5 | 98,5 |
 
 Sobre o comportamento da massa salarial dos empregados da linha de produção, em reais atualizados, observou-se aumento de 8,4%, de P1 para P2, seguido por reduções de 7,3%, de P2 para P3, e 8,8%, de P3 para P4. De P4 para P5 registrou-se novo crescimento, de 2,3%. Na análise dos extremos da série, a massa salarial da linha de produção caiu 6,2%.
 
@@ -991,7 +1366,15 @@ Com relação à massa salarial total, observou-se queda de 1,5% ao longo do per
 
 O quadro a seguir indica as receitas líquidas obtidas pela Saint-Gobain com a venda do produto similar nos mercados interno e externo. Cabe ressaltar que as receitas líquidas apresentadas a seguir estão deduzidas dos valores de fretes incorridos sobre essas vendas.
 
-<table><tr><td><p>Receita Líquida (em número-índice de mil R$ atualizados)</p></td></tr><tr><td></td><td></td><td><p>Mercado Interno</p></td><td><p>Mercado Externo</p></td></tr><tr><td></td><td><p>Receita Total</p></td><td><p>Valor</p></td><td><p>% total</p></td><td><p>Valor</p></td><td><p>% total</p></td></tr><tr><td><p>P1</p></td><td><p>[CONFID.]</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONFID.]</p></td><td><p>94,8</p></td><td><p>[CONFID.]</p></td><td><p>238,5</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONFID.]</p></td><td><p>61,6</p></td><td><p>[CONFID.]</p></td><td><p>669,5</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONFID.]</p></td><td><p>56,1</p></td><td><p>[CONFID.]</p></td><td><p>393,2</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONFID.]</p></td><td><p>60,6</p></td><td><p>[CONFID.]</p></td><td><p>149,4</p></td><td><p>[CONFID.]</p></td></tr></table>
+| Receita Líquida (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Mercado Interno | Mercado Externo |  |  |
+|  | Receita Total | Valor | % total | Valor | % total |
+| P1 | [CONFID.] | 100,0 | [CONFID.] | 100,0 | [CONFID.] |
+| P2 | [CONFID.] | 94,8 | [CONFID.] | 238,5 | [CONFID.] |
+| P3 | [CONFID.] | 61,6 | [CONFID.] | 669,5 | [CONFID.] |
+| P4 | [CONFID.] | 56,1 | [CONFID.] | 393,2 | [CONFID.] |
+| P5 | [CONFID.] | 60,6 | [CONFID.] | 149,4 | [CONFID.] |
 
 Conforme quadro anterior, a receita líquida em reais atualizados referente às vendas no mercado interno apresentou quedas consecutivas até P4: 5,2% de P1 para P2, 35% de P2 para P3 e 8,9% de P3 para P4. A única variação positiva do indicador ocorreu de P4 para P5, quando este cresceu 7,9%. De P1 para P5 a receita líquida com as vendas no mercado interno caiu 39,4%.
 
@@ -1003,7 +1386,14 @@ A receita líquida total, por sua vez, caiu durante todo o período de análise:
 
 Os preços médios ponderados de venda, constantes do quadro a seguir, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas de tubos de ferro fundido, líquidas de devolução, apresentadas anteriormente.
 
-<table><tr><td><p>Preço Médio de Venda da Indústria Doméstica (em número-índice de R$ atualizados/t)</p></td></tr><tr><td><p>Período</p></td><td><p>Preço de Venda Mercado Interno</p></td><td><p>Preço de Venda Mercado Externo</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>95,3</p></td><td><p>85,7</p></td></tr><tr><td><p>P3</p></td><td><p>100,6</p></td><td><p>92,8</p></td></tr><tr><td><p>P4</p></td><td><p>101,1</p></td><td><p>76,8</p></td></tr><tr><td><p>P5</p></td><td><p>97,8</p></td><td><p>94,3</p></td></tr></table>
+| Preço Médio de Venda da Indústria Doméstica (em número-índice de R$ atualizados/t) |  |  |
+| --- | --- | --- |
+| Período | Preço de Venda Mercado Interno | Preço de Venda Mercado Externo |
+| P1 | 100,0 | 100,0 |
+| P2 | 95,3 | 85,7 |
+| P3 | 100,6 | 92,8 |
+| P4 | 101,1 | 76,8 |
+| P5 | 97,8 | 94,3 |
 
 O preço médio de venda no mercado interno caiu 4,7% de P1 para P2, quando então sofreu dois aumentos sucessivos, de 5,5% de P2 para P3 e de 0,5% de P3 para P4. No intervalo seguinte, de P4 para P5, foi registrada queda de 3,3%. Nos extremos da série (P1 para P5), o indicador acumulou queda de 2,2%.
 
@@ -1015,7 +1405,20 @@ O quadro a seguir apresenta o demonstrativo de resultado, obtido com a venda de 
 
 As receitas e despesas operacionais foram calculadas com base em rateio, feito pela divisão do valor de cada bloco de despesa ou receita operacional pela receita bruta de vendas global da Saint-Gobain. Os fatores resultantes foram então multiplicados pela receita bruta de venda de tubos de ferro fundido.
 
-<table><tr><td><p>Demonstrativo de Resultados (em número-índice de mil R$ atualizados)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>94,8</p></td><td><p>61,6</p></td><td><p>56,1</p></td><td><p>60,6</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>66,2</p></td><td><p>61,8</p></td><td><p>72,5</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>84,7</p></td><td><p>52,7</p></td><td><p>45,1</p></td><td><p>37,2</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>84,5</p></td><td><p>60,0</p></td><td><p>42,2</p></td><td><p>49,9</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>80,7</p></td><td><p>108,8</p></td><td><p>105,2</p></td><td><p>114,2</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>90,0</p></td><td><p>74,6</p></td><td><p>53,8</p></td><td><p>56,5</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>67,0</p></td><td><p>70,3</p></td><td><p>(32,4)</p></td><td><p>(12,5)</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>91,2</p></td><td><p>(117,0)</p></td><td><p>(46,1)</p></td><td><p>(35,8)</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>84,8</p></td><td><p>44,7</p></td><td><p>48,3</p></td><td><p>23,3</p></td></tr><tr><td><p>Resultado Operacional s/RF</p></td><td><p>100,0</p></td><td><p>82,4</p></td><td><p>48,2</p></td><td><p>37,2</p></td><td><p>18,4</p></td></tr><tr><td><p>Resultado Operacional s/RF e OD</p></td><td><p>100,0</p></td><td><p>83,3</p></td><td><p>31,8</p></td><td><p>28,9</p></td><td><p>13,0</p></td></tr></table>
+| Demonstrativo de Resultados (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 94,8 | 61,6 | 56,1 | 60,6 |
+| CPV | 100,0 | 100,0 | 66,2 | 61,8 | 72,5 |
+| Resultado Bruto | 100,0 | 84,7 | 52,7 | 45,1 | 37,2 |
+| Despesas Operacionais | 100,0 | 84,5 | 60,0 | 42,2 | 49,9 |
+| Despesas administrativas | 100,0 | 80,7 | 108,8 | 105,2 | 114,2 |
+| Despesas com vendas | 100,0 | 90,0 | 74,6 | 53,8 | 56,5 |
+| Resultado financeiro (RF) | 100,0 | 67,0 | 70,3 | (32,4) | (12,5) |
+| Outras despesas (OD) | 100,0 | 91,2 | (117,0) | (46,1) | (35,8) |
+| Resultado Operacional | 100,0 | 84,8 | 44,7 | 48,3 | 23,3 |
+| Resultado Operacional s/RF | 100,0 | 82,4 | 48,2 | 37,2 | 18,4 |
+| Resultado Operacional s/RF e OD | 100,0 | 83,3 | 31,8 | 28,9 | 13,0 |
 
 O resultado bruto da indústria doméstica variou negativamente em todos os períodos: 15,3% de P1 para P2, 37,8% de P2 para P3, 14,4% de P3 para P4 e 17,5% de P4 para P5. Ao longo do período completo de análise (P1 para P5), o resultado bruto com a venda de tubos de ferro fundido pela Saint-Gobain sofreu queda de 62,8%.
 
@@ -1027,7 +1430,13 @@ Por fim, o resultado operacional da Saint-Gobain, exceto resultado financeiro e 
 
 Encontram-se apresentadas, no quadro a seguir, as margens de lucro associadas aos resultados vistos anteriormente.
 
-<table><tr><td><p>Margens de Lucro (em %)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional s/RF</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional s/RF e OD</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr></table>
+| Margens de Lucro (em %) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional s/RF | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional s/RF e OD | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
 
 A margem bruta caiu em todos os períodos: [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3,[CONFIDENCIAL] p.p. de P3 para P4, e [CONFIDENCIAL] p.p. de P4 para P5. De P1 para P5 a margem bruta da indústria doméstica sofreu diminuição de [CONFIDENCIAL] p.p.
 
@@ -1039,7 +1448,20 @@ A margem operacional, exceto resultado financeiro e outras despesas, também apr
 
 O quadro a seguir apresenta o demonstrativo de resultados obtido com a venda do produto similar no mercado interno, por tonelada vendida.
 
-<table><tr><td><p>Demonstrativo de Resultados (em R$ atualizados/t)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>95,3</p></td><td><p>100,6</p></td><td><p>101,1</p></td><td><p>97,8</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>100,5</p></td><td><p>108,0</p></td><td><p>111,3</p></td><td><p>117,0</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>85,1</p></td><td><p>86,1</p></td><td><p>81,3</p></td><td><p>60,1</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>85,0</p></td><td><p>97,9</p></td><td><p>76,1</p></td><td><p>80,5</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>81,2</p></td><td><p>177,6</p></td><td><p>189,5</p></td><td><p>184,3</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>90,5</p></td><td><p>121,8</p></td><td><p>97,0</p></td><td><p>91,2</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>67,3</p></td><td><p>114,9</p></td><td><p>(58,3)</p></td><td><p>(20,1)</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>91,7</p></td><td><p>(191,0)</p></td><td><p>(83,1)</p></td><td><p>(57,8)</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>85,3</p></td><td><p>73,0</p></td><td><p>87,0</p></td><td><p>37,7</p></td></tr><tr><td><p>Resultado Operacional s/RF</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>78,8</p></td><td><p>67,0</p></td><td><p>29,7</p></td></tr><tr><td><p>Resultado Operacional s/RF e OD</p></td><td><p>100,0</p></td><td><p>83,7</p></td><td><p>51,9</p></td><td><p>52,1</p></td><td><p>21,0</p></td></tr></table>
+| Demonstrativo de Resultados (em R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 95,3 | 100,6 | 101,1 | 97,8 |
+| CPV | 100,0 | 100,5 | 108,0 | 111,3 | 117,0 |
+| Resultado Bruto | 100,0 | 85,1 | 86,1 | 81,3 | 60,1 |
+| Despesas Operacionais | 100,0 | 85,0 | 97,9 | 76,1 | 80,5 |
+| Despesas administrativas | 100,0 | 81,2 | 177,6 | 189,5 | 184,3 |
+| Despesas com vendas | 100,0 | 90,5 | 121,8 | 97,0 | 91,2 |
+| Resultado financeiro (RF) | 100,0 | 67,3 | 114,9 | (58,3) | (20,1) |
+| Outras despesas (OD) | 100,0 | 91,7 | (191,0) | (83,1) | (57,8) |
+| Resultado Operacional | 100,0 | 85,3 | 73,0 | 87,0 | 37,7 |
+| Resultado Operacional s/RF | 100,0 | 82,8 | 78,8 | 67,0 | 29,7 |
+| Resultado Operacional s/RF e OD | 100,0 | 83,7 | 51,9 | 52,1 | 21,0 |
 
 O CPV unitário, apresentou crescimento de 0,5% de P1 para P2, 7,5% de P2 para P3, 3,0% de P3 para P4 e 5,2% P4 para P5. Dessa forma, quando comparados os extremos da série, de P1 para P5 o CPV unitário cresceu 17%.
 
@@ -1057,7 +1479,21 @@ O resultado operacional unitário, exceto resultado financeiro e outras despesas
 
 A tabela a seguir apresenta o custo de produção associado à fabricação de tubos de ferro fundido pela indústria doméstica. Destaque-se que a quantidade produzida utilizada para os cálculos do custo unitário difere da quantidade produzida apontada nos tópicos anteriores, pois [CONFIDENCIAL].
 
-<table><tr><td><p>Evolução dos Custos (em número-índice de R$ atualizados/t)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1. Custos Variáveis</p></td><td><p>100,0</p></td><td><p>102,7</p></td><td><p>101,8</p></td><td><p>102,4</p></td><td><p>101,5</p></td></tr><tr><td><p>1.1 Matéria-prima1</p></td><td><p>100,0</p></td><td><p>104,4</p></td><td><p>90,3</p></td><td><p>78,3</p></td><td><p>79,9</p></td></tr><tr><td><p>1.2 Outros Insumos2</p></td><td><p>100,0</p></td><td><p>126,0</p></td><td><p>133,4</p></td><td><p>152,1</p></td><td><p>142,6</p></td></tr><tr><td><p>1.3 Utilidades3</p></td><td><p>100,0</p></td><td><p>86,5</p></td><td><p>111,9</p></td><td><p>141,0</p></td><td><p>135,7</p></td></tr><tr><td><p>1.4 Outros custos variáveis4</p></td><td><p>100,0</p></td><td><p>128,7</p></td><td><p>164,5</p></td><td><p>114,6</p></td><td><p>132,6</p></td></tr><tr><td><p>2. Custos Fixos</p></td><td><p>100,0</p></td><td><p>91,0</p></td><td><p>111,4</p></td><td><p>125,9</p></td><td><p>119,1</p></td></tr><tr><td><p>2.1 Depreciação</p></td><td><p>100,0</p></td><td><p>69,2</p></td><td><p>64,2</p></td><td><p>88,3</p></td><td><p>75,7</p></td></tr><tr><td><p>2.2 Mão de obra direta</p></td><td><p>100,0</p></td><td><p>102,0</p></td><td><p>114,1</p></td><td><p>130,7</p></td><td><p>113,4</p></td></tr><tr><td><p>2.3 Mão de obra indireta</p></td><td><p>100,0</p></td><td><p>94,7</p></td><td><p>124,5</p></td><td><p>170,6</p></td><td><p>144,5</p></td></tr><tr><td><p>2.4 Outros custos fixos</p></td><td><p>100,0</p></td><td><p>94,6</p></td><td><p>130,3</p></td><td><p>78,0</p></td><td><p>120,9</p></td></tr><tr><td><p>3. Custo de Produção (1+2)</p></td><td><p>100,0</p></td><td><p>98,8</p></td><td><p>105,0</p></td><td><p>110,2</p></td><td><p>107,4</p></td></tr><tr><td><p>1 Nota: A rubrica "matéria-prima" inclui carvão vegetal, minério, pelota, sucata de aço e outras matérias primas para fabricação do metal.</p><p>2Nota: A rubrica "outros insumos" inclui cimento, zinco, coquilhas, tintas, areia e outros insumos.</p><p>3Nota: A rubrica "utilidades" inclui outros insumos, manutenção e energia elétrica.</p><p>4Nota: A rubrica "outros custos variáveis" inclui os custos de transformação dos tubos em tubos com flange e os custos com contraflanges.</p></td></tr></table>
+| Evolução dos Custos (em número-índice de R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| 1. Custos Variáveis | 100,0 | 102,7 | 101,8 | 102,4 | 101,5 |
+| 1.1 Matéria-prima1 | 100,0 | 104,4 | 90,3 | 78,3 | 79,9 |
+| 1.2 Outros Insumos2 | 100,0 | 126,0 | 133,4 | 152,1 | 142,6 |
+| 1.3 Utilidades3 | 100,0 | 86,5 | 111,9 | 141,0 | 135,7 |
+| 1.4 Outros custos variáveis4 | 100,0 | 128,7 | 164,5 | 114,6 | 132,6 |
+| 2. Custos Fixos | 100,0 | 91,0 | 111,4 | 125,9 | 119,1 |
+| 2.1 Depreciação | 100,0 | 69,2 | 64,2 | 88,3 | 75,7 |
+| 2.2 Mão de obra direta | 100,0 | 102,0 | 114,1 | 130,7 | 113,4 |
+| 2.3 Mão de obra indireta | 100,0 | 94,7 | 124,5 | 170,6 | 144,5 |
+| 2.4 Outros custos fixos | 100,0 | 94,6 | 130,3 | 78,0 | 120,9 |
+| 3. Custo de Produção (1+2) | 100,0 | 98,8 | 105,0 | 110,2 | 107,4 |
+| 1 Nota: A rubrica "matéria-prima" inclui carvão vegetal, minério, pelota, sucata de aço e outras matérias primas para fabricação do metal.<br>2Nota: A rubrica "outros insumos" inclui cimento, zinco, coquilhas, tintas, areia e outros insumos.<br>3Nota: A rubrica "utilidades" inclui outros insumos, manutenção e energia elétrica.<br>4Nota: A rubrica "outros custos variáveis" inclui os custos de transformação dos tubos em tubos com flange e os custos com contraflanges. |  |  |  |  |  |
 
 Verificou-se que o custo de produção unitário caiu 1,2% de P1 para P2 e aumentou nos intervalos seguintes: 6,2% de P2 para P3 e 5% de P3 para P4. No intervalo posterior, de P4 para P5, o custo de produção caiu 2,6%. Ao se considerar os extremos da série, o custo de produção aumentou 7,4% de P1 para P5.
 
@@ -1067,7 +1503,14 @@ A elevação no custo de produção unitário é decorrente do aumento dos outro
 
 A relação entre o custo de produção e o preço indica a participação desse custo no preço de venda da indústria doméstica, no mercado interno, ao longo do período de investigação de dano.
 
-<table><tr><td><p>Participação do Custo de Produção no Preço de Venda (em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Custo de Produção (A) (R$ atualizados/t)</p></td><td><p>Preço no Mercado Interno (B) (R$ atualizados/t)</p></td><td><p>(A) / (B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>98,8</p></td><td><p>95,3</p></td><td><p>103,7</p></td></tr><tr><td><p>P3</p></td><td><p>105,0</p></td><td><p>100,6</p></td><td><p>104,3</p></td></tr><tr><td><p>P4</p></td><td><p>110,2</p></td><td><p>101,1</p></td><td><p>109,0</p></td></tr><tr><td><p>P5</p></td><td><p>107,4</p></td><td><p>97,8</p></td><td><p>109,8</p></td></tr></table>
+| Participação do Custo de Produção no Preço de Venda (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Custo de Produção (A) (R$ atualizados/t) | Preço no Mercado Interno (B) (R$ atualizados/t) | (A) / (B) (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 98,8 | 95,3 | 103,7 |
+| P3 | 105,0 | 100,6 | 104,3 |
+| P4 | 110,2 | 101,1 | 109,0 |
+| P5 | 107,4 | 97,8 | 109,8 |
 
 A participação do custo no preço de venda aumentou em todos os intervalos analisados, em [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3, [CONFIDENCIAL] p.p. de P3 para P4 e [CONFIDENCIAL] p.p. de P4 para P5. Ao longo do período completo de análise, a participação do custo de produção no preço de venda no mercado interno cresceu [CONFIDENCIAL] p.p.
 
@@ -1087,7 +1530,17 @@ Em seguida, dividiu-se cada valor total supramencionado pelo volume total de imp
 
 O quadro a seguir demonstra os cálculos efetuados e os valores de subcotação obtidos para cada período de análise de dano à indústria doméstica.
 
-<table><tr><td><p>Subcotação do Preço das Importações das Origens Investigadas (em número-índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>CIF (R$/t)</p></td><td><p>100,0</p></td><td><p>102,2</p></td><td><p>111,9</p></td><td><p>122,7</p></td><td><p>102,6</p></td></tr><tr><td><p>Imposto de Importação (R$/t)</p></td><td><p>100,0</p></td><td><p>51,3</p></td><td><p>53,7</p></td><td><p>58,9</p></td><td><p>49,2</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>100,0</p></td><td><p>77,4</p></td><td><p>109,1</p></td><td><p>105,3</p></td><td><p>92,2</p></td></tr><tr><td><p>Despesas de Internação (R$/t)</p></td><td><p>100,0</p></td><td><p>102,2</p></td><td><p>111,9</p></td><td><p>122,7</p></td><td><p>102,5</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>100,0</p></td><td><p>92,7</p></td><td><p>101,7</p></td><td><p>111,1</p></td><td><p>93,0</p></td></tr><tr><td><p>CIF Internado (R$ atualizados/t)</p></td><td><p>100,0</p></td><td><p>87,0</p></td><td><p>92,8</p></td><td><p>92,9</p></td><td><p>74,7</p></td></tr><tr><td><p>Preço Ind. Doméstica (R$ atualizados/t)</p></td><td><p>100,0</p></td><td><p>103,6</p></td><td><p>111,9</p></td><td><p>113,4</p></td><td><p>101,6</p></td></tr><tr><td><p>Subcotação (R$ atualizados/t)</p></td><td><p>100,0</p></td><td><p>462,6</p></td><td><p>526,9</p></td><td><p>558,7</p></td><td><p>685,5</p></td></tr></table>
+| Subcotação do Preço das Importações das Origens Investigadas (em número-índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| CIF (R$/t) | 100,0 | 102,2 | 111,9 | 122,7 | 102,6 |
+| Imposto de Importação (R$/t) | 100,0 | 51,3 | 53,7 | 58,9 | 49,2 |
+| AFRMM (R$/t) | 100,0 | 77,4 | 109,1 | 105,3 | 92,2 |
+| Despesas de Internação (R$/t) | 100,0 | 102,2 | 111,9 | 122,7 | 102,5 |
+| CIF Internado (R$/t) | 100,0 | 92,7 | 101,7 | 111,1 | 93,0 |
+| CIF Internado (R$ atualizados/t) | 100,0 | 87,0 | 92,8 | 92,9 | 74,7 |
+| Preço Ind. Doméstica (R$ atualizados/t) | 100,0 | 103,6 | 111,9 | 113,4 | 101,6 |
+| Subcotação (R$ atualizados/t) | 100,0 | 462,6 | 526,9 | 558,7 | 685,5 |
 
 Da análise do quadro, constatou-se que o preço médio ponderado do produto importado das origens investigadas, internado no Brasil, esteve subcotado em relação ao preço da indústria doméstica em todos os períodos. É importante observar que o montante da subcotação apresentou sucessivos aumentos durante o período de análise de dano: 362,6% de P1 para P2, 13,9% de P2 para P3, 6% de P3 para P4 e 22,7% de P4 para P5. Considerando o intervalo de P1 para P5, a subcotação aumentou 585,5%.
 
@@ -1125,7 +1578,13 @@ A partir da metodologia descrita anteriormente, constatou-se que, na ausência d
 
 A tabela a seguir mostra o fluxo de caixa apresentado pela indústria doméstica. Tendo em vista a impossibilidade de a empresa apresentar fluxos de caixa completos e exclusivos para a linha de produção de tubos de ferro fundido, a análise do fluxo de caixa foi realizada em função dos dados relativos à totalidade dos negócios da peticionária.
 
-<table><tr><td><p>Fluxo de Caixa (em número-índice de mil R$ atualizados)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa Líquido Gerado pelas Atividades Operacionais</p></td><td><p>100,0</p></td><td><p>833,9</p></td><td><p>162,0</p></td><td><p>650,1</p></td><td><p>(394,3)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Investimentos</p></td><td><p>(100,0)</p></td><td><p>(118,1)</p></td><td><p>(92,0)</p></td><td><p>(66,1)</p></td><td><p>(52,3)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Financiamento</p></td><td><p>100,0</p></td><td><p>(43,5)</p></td><td><p>182,9</p></td><td><p>(170,1)</p></td><td><p>31,1</p></td></tr><tr><td><p>Aumento (Redução) Líquido (a) nas Disponibilidades</p></td><td><p>100,0</p></td><td><p>395,5</p></td><td><p>636,4</p></td><td><p>(214,0)</p></td><td><p>(712,6)</p></td></tr></table>
+| Fluxo de Caixa (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | 833,9 | 162,0 | 650,1 | (394,3) |
+| Caixa Líquido das Atividades de Investimentos | (100,0) | (118,1) | (92,0) | (66,1) | (52,3) |
+| Caixa Líquido das Atividades de Financiamento | 100,0 | (43,5) | 182,9 | (170,1) | 31,1 |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | 100,0 | 395,5 | 636,4 | (214,0) | (712,6) |
 
 Observou-se que o aumento (ou redução) líquido nas disponibilidades da Saint-Gobain, que começou positivo em P1, teve variação negativa de 812,6%, passando a ser negativo em P5. Nos dois primeiros períodos o indicador apresentou aumentos de 295,5% de P1 para P2 e de 60,9% de P2 para P3. Nos períodos seguintes foram registradas quedas de 133,6% de P3 para P4 e de 233% de P4 para P5.
 
@@ -1133,7 +1592,12 @@ Observou-se que o aumento (ou redução) líquido nas disponibilidades da Saint-
 
 A tabela a seguir apresenta o retorno sobre investimentos, considerando a divisão dos valores dos lucros líquidos da indústria doméstica pelos valores do ativo total de cada período, constantes das demonstrações financeiras da empresa. Ou seja, o cálculo refere-se aos lucros e ativos da empresa como um todo, e não somente os relacionados ao produto similar.
 
-<table><tr><td><p>Retorno dos Investimentos (em número-índice de mil R$)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro Líquido (A)</p></td><td><p>100,0</p></td><td><p>53,8</p></td><td><p>3,9</p></td><td><p>46,5</p></td><td><p>(2,6)</p></td></tr><tr><td><p>Ativo Total (B)</p></td><td><p>100,0</p></td><td><p>129,3</p></td><td><p>130,3</p></td><td><p>134,0</p></td><td><p>133,6</p></td></tr><tr><td><p>Retorno (A/B) (%)</p></td><td><p>100,0</p></td><td><p>41,6</p></td><td><p>3,0</p></td><td><p>34,7</p></td><td><p>(1,9)</p></td></tr></table>
+| Retorno dos Investimentos (em número-índice de mil R$) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro Líquido (A) | 100,0 | 53,8 | 3,9 | 46,5 | (2,6) |
+| Ativo Total (B) | 100,0 | 129,3 | 130,3 | 134,0 | 133,6 |
+| Retorno (A/B) (%) | 100,0 | 41,6 | 3,0 | 34,7 | (1,9) |
 
 A taxa de retorno sobre investimentos da Saint-Gobain decresceu [CONFIDENCIAL] p.p. de P1 para P2 e [CONFIDENCIAL] p.p. de P2 para P3. Já de P3 para P4, aumentou [CONFIDENCIAL] p.p., voltando a apresentar queda de P4 para P5 (-[CONFIDENCIAL] p.p.), quando se tornou negativa. Considerando os extremos do período de análise de dano, de P1 para P5 houve queda de [CONFIDENCIAL] p.p. do indicador em questão.
 
@@ -1143,7 +1607,15 @@ Para avaliar a capacidade de captar recursos, foram calculados os índices de li
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table><tr><td><p>Capacidade de captar recursos ou investimentos (em número-índice de mil R$ atualizados)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Ativo Circulante</p></td><td><p>100,0</p></td><td><p>123,5</p></td><td><p>121,6</p></td><td><p>120,4</p></td><td><p>113,9</p></td></tr><tr><td><p>Ativo Realizável a Longo Prazo</p></td><td><p>100,0</p></td><td><p>102,0</p></td><td><p>125,0</p></td><td><p>121,2</p></td><td><p>109,4</p></td></tr><tr><td><p>Passivo Circulante</p></td><td><p>100,0</p></td><td><p>150,2</p></td><td><p>146,1</p></td><td><p>81,7</p></td><td><p>75,1</p></td></tr><tr><td><p>Passivo Não Circulante</p></td><td><p>100,0</p></td><td><p>31,6</p></td><td><p>64,2</p></td><td><p>89,9</p></td><td><p>78,0</p></td></tr><tr><td><p>Índice de Liquidez Geral</p></td><td><p>100,0</p></td><td><p>93,1</p></td><td><p>93,8</p></td><td><p>144,7</p></td><td><p>149,1</p></td></tr><tr><td><p>Índice de Liquidez Corrente</p></td><td><p>100,0</p></td><td><p>82,2</p></td><td><p>83,2</p></td><td><p>147,3</p></td><td><p>151,5</p></td></tr></table>
+| Capacidade de captar recursos ou investimentos (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Ativo Circulante | 100,0 | 123,5 | 121,6 | 120,4 | 113,9 |
+| Ativo Realizável a Longo Prazo | 100,0 | 102,0 | 125,0 | 121,2 | 109,4 |
+| Passivo Circulante | 100,0 | 150,2 | 146,1 | 81,7 | 75,1 |
+| Passivo Não Circulante | 100,0 | 31,6 | 64,2 | 89,9 | 78,0 |
+| Índice de Liquidez Geral | 100,0 | 93,1 | 93,8 | 144,7 | 149,1 |
+| Índice de Liquidez Corrente | 100,0 | 82,2 | 83,2 | 147,3 | 151,5 |
 
 O índice de liquidez geral diminuiu 6,3% de P1 para P2 e apresentou aumento contínuo desde então: 0,8% de P2 para P3, 53,3% de P3 para P4 e de 3,3% de P4 para P5. Ao se considerar todo o período de análise, de P1 para P5, esse indicador cresceu 49,6%.
 
@@ -1275,7 +1747,17 @@ Enquanto o volume das importações das origens investigadas apresentou aumento 
 
 Ademais, observaram-se as seguintes relações entre os preços das demais origens com os preços da indústria doméstica:
 
-<table><tr><td><p>Subcotação do Preço das Importações das Outras Origens (em número-índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>CIF (R$/t)</p></td><td><p>100,0</p></td><td><p>83,4</p></td><td><p>88,1</p></td><td><p>95,6</p></td><td><p>128,8</p></td></tr><tr><td><p>Imposto de Importação (R$/t)</p></td><td><p>100,0</p></td><td><p>40,1</p></td><td><p>42,2</p></td><td><p>32,2</p></td><td><p>25,7</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>100,0</p></td><td><p>77,1</p></td><td><p>90,4</p></td><td><p>28,8</p></td><td><p>46,1</p></td></tr><tr><td><p>Despesas de Internação (R$/t)</p></td><td><p>100,0</p></td><td><p>83,4</p></td><td><p>88,1</p></td><td><p>95,6</p></td><td><p>128,8</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>100,0</p></td><td><p>75,6</p></td><td><p>80,1</p></td><td><p>82,9</p></td><td><p>108,8</p></td></tr><tr><td><p>CIF Internado (R$ atualizados/t)</p></td><td><p>100,0</p></td><td><p>71,0</p></td><td><p>73,1</p></td><td><p>69,3</p></td><td><p>87,4</p></td></tr><tr><td><p>Preço Ind. Doméstica (R$ atualizados/t)</p></td><td><p>100,0</p></td><td><p>88,2</p></td><td><p>97,5</p></td><td><p>105,8</p></td><td><p>107,2</p></td></tr><tr><td><p>Subcotação (R$ atualizados/t)</p></td><td><p>(100,0)</p></td><td><p>52,9</p></td><td><p>102,8</p></td><td><p>193,5</p></td><td><p>54,8</p></td></tr></table>
+| Subcotação do Preço das Importações das Outras Origens (em número-índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| CIF (R$/t) | 100,0 | 83,4 | 88,1 | 95,6 | 128,8 |
+| Imposto de Importação (R$/t) | 100,0 | 40,1 | 42,2 | 32,2 | 25,7 |
+| AFRMM (R$/t) | 100,0 | 77,1 | 90,4 | 28,8 | 46,1 |
+| Despesas de Internação (R$/t) | 100,0 | 83,4 | 88,1 | 95,6 | 128,8 |
+| CIF Internado (R$/t) | 100,0 | 75,6 | 80,1 | 82,9 | 108,8 |
+| CIF Internado (R$ atualizados/t) | 100,0 | 71,0 | 73,1 | 69,3 | 87,4 |
+| Preço Ind. Doméstica (R$ atualizados/t) | 100,0 | 88,2 | 97,5 | 105,8 | 107,2 |
+| Subcotação (R$ atualizados/t) | (100,0) | 52,9 | 102,8 | 193,5 | 54,8 |
 
 O preço CIF internado ponderado em reais por tonelada das origens não investigadas teve comportamento decrescente de P1 para P5 e esteve subcotado em relação ao preço ponderado da indústria doméstica entre P2 e P5. Apesar da subcotação observada neste período, contudo, estas importações praticamente foram eliminadas do mercado, já que se reduziram em 99,7%, enquanto que as importações investigadas cresceram 132,7%. Destaca-se apenas que o pico no volume observado em P2 foi ocasionado por importações realizadas para atender à própria indústria doméstica, que à época teve que recorrer às importações para atender a demanda nacional por conta de incêndio ocorrido na planta da Saint-Gobain.
 
@@ -1297,25 +1779,72 @@ Para fins de início da investigação, buscando remover os efeitos da contraç�
 
 Para tanto, as vendas da indústria doméstica foram fixadas no mesmo nível de P1, pois este foi o período em que a indústria doméstica apresentou seu maior volume de vendas. A tabela a seguir demonstra essa primeira etapa do exercício:
 
-<table><tr><td><p>(em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Vendas Internas Indústria Doméstica (t)</p></td><td><p>Vendas Indústria Doméstica Ajustadas (t)</p></td><td><p>Aumento nas Vendas Internas da ID (t)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P2</p></td><td><p>99,5</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P3</p></td><td><p>61,2</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P4</p></td><td><p>55,5</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P5</p></td><td><p>62,0</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td></tr></table>
+| (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Vendas Internas Indústria Doméstica (t) | Vendas Indústria Doméstica Ajustadas (t) | Aumento nas Vendas Internas da ID (t) |
+| P1 | 100,0 | 100,0 | [CONFID.] |
+| P2 | 99,5 | 100,0 | [CONFID.] |
+| P3 | 61,2 | 100,0 | [CONFID.] |
+| P4 | 55,5 | 100,0 | [CONFID.] |
+| P5 | 62,0 | 100,0 | [CONFID.] |
 
 Adicionalmente, tendo em vista que a indústria doméstica atingiu seu pico de exportações em P3, para eliminar os efeitos da contração das exportações, considerou-se que o volume de exportações da indústria doméstica de P4 e P5 seria idêntico ao observado em P3, conforme se observa na tabela a seguir:
 
-<table><tr><td><p>(em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Exportações ID (t) (a)</p></td><td><p>Exportações ID com ajuste (t) (b)</p></td><td><p>Aumento nas exportações da ID (t) (c) = (a) - (b)</p></td></tr><tr><td><p>P1</p></td><td><p>100,00</p></td><td><p>100,00</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P2</p></td><td><p>278,3</p></td><td><p>278,3</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P3</p></td><td><p>721,7</p></td><td><p>721,7</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P4</p></td><td><p>511,8</p></td><td><p>721,7</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>P5</p></td><td><p>158,4</p></td><td><p>721,7</p></td><td><p>[CONFID.]</p></td></tr></table>
+| (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Exportações ID (t) (a) | Exportações ID com ajuste (t) (b) | Aumento nas exportações da ID (t) (c) = (a) - (b) |
+| P1 | 100,00 | 100,00 | [CONFID.] |
+| P2 | 278,3 | 278,3 | [CONFID.] |
+| P3 | 721,7 | 721,7 | [CONFID.] |
+| P4 | 511,8 | 721,7 | [CONFID.] |
+| P5 | 158,4 | 721,7 | [CONFID.] |
 
 Após a obtenção dos novos volumes, calculou-se em quanto a produção da indústria doméstica deveria aumentar:
 
-<table><tr><td><p>(em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Produção (t)</p></td><td><p>Aumento nas vendas internas da ID (t)</p></td><td><p>Aumento nas exportações da ID (t)</p></td><td><p>Produção ajustada (t)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>104,2</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>106,0</p></td></tr><tr><td><p>P3</p></td><td><p>84,2</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>122,5</p></td></tr><tr><td><p>P4</p></td><td><p>67,9</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>117,2</p></td></tr><tr><td><p>P5</p></td><td><p>71,5</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>123,4</p></td></tr></table>
+| (em número-índice) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Período | Produção (t) | Aumento nas vendas internas da ID (t) | Aumento nas exportações da ID (t) | Produção ajustada (t) |
+| P1 | 100,0 | [CONFID.] | [CONFID.] | 100,0 |
+| P2 | 104,2 | [CONFID.] | [CONFID.] | 106,0 |
+| P3 | 84,2 | [CONFID.] | [CONFID.] | 122,5 |
+| P4 | 67,9 | [CONFID.] | [CONFID.] | 117,2 |
+| P5 | 71,5 | [CONFID.] | [CONFID.] | 123,4 |
 
 Considerando que o aumento do volume de produção leva à diluição dos custos fixos, foi necessário calcular qual o impacto deste aumento no custo total da empresa. Uma vez calculada a produção ajustada, o valor total do custo fixo da indústria doméstica foi dividido pela produção ajustada para se calcular o custo fixo unitário ajustado. Este, por sua vez, foi somado ao custo variável unitário real para a obtenção do custo de produção unitário ajustado, conforme tabela a seguir. Observe-se que, para fins deste exercício, a mão de obra direta foi considerada como custo variável, pois este possui características que lhe conferem natureza mais assemelhada a de um custo variável.
 
-<table><tr><td><p>(em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Produção ajustada (t) (a)</p></td><td><p>Custo fixo real (mil R$) (b)</p></td><td><p>Custo fixo unitário ajustado (R$/t) (c) = (b)/(a)</p></td><td><p>Custo variável unitário real (R$/t) (d)</p></td><td><p>Custo unitário ajustado (R$/t) (e) = (c) + (d)</p></td><td><p>Custo unitário real (R$/t)</p></td><td><p>Diferença entre custo real e ajustado (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>0,0%</p></td></tr><tr><td><p>P2</p></td><td><p>106,0</p></td><td><p>91,9</p></td><td><p>86,7</p></td><td><p>102,1</p></td><td><p>98,0</p></td><td><p>98,4</p></td><td><p>-0,1%</p></td></tr><tr><td><p>P3</p></td><td><p>122,5</p></td><td><p>93,1</p></td><td><p>76,1</p></td><td><p>101,7</p></td><td><p>94,8</p></td><td><p>104,1</p></td><td><p>-8,7%</p></td></tr><tr><td><p>P4</p></td><td><p>117,2</p></td><td><p>84,6</p></td><td><p>72,2</p></td><td><p>104,9</p></td><td><p>96,1</p></td><td><p>110,2</p></td><td><p>-12,6%</p></td></tr><tr><td><p>P5</p></td><td><p>123,4</p></td><td><p>86,1</p></td><td><p>69,8</p></td><td><p>102,0</p></td><td><p>93,4</p></td><td><p>107,0</p></td><td><p>-12,5%</p></td></tr></table>
+| (em número-índice) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Período | Produção ajustada (t) (a) | Custo fixo real (mil R$) (b) | Custo fixo unitário ajustado (R$/t) (c) = (b)/(a) | Custo variável unitário real (R$/t) (d) | Custo unitário ajustado (R$/t) (e) = (c) + (d) | Custo unitário real (R$/t) | Diferença entre custo real e ajustado (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 0,0% |
+| P2 | 106,0 | 91,9 | 86,7 | 102,1 | 98,0 | 98,4 | -0,1% |
+| P3 | 122,5 | 93,1 | 76,1 | 101,7 | 94,8 | 104,1 | -8,7% |
+| P4 | 117,2 | 84,6 | 72,2 | 104,9 | 96,1 | 110,2 | -12,6% |
+| P5 | 123,4 | 86,1 | 69,8 | 102,0 | 93,4 | 107,0 | -12,5% |
 
 Após a obtenção do custo de produção ajustado, este foi comparado com o custo unitário real e a diferença foi aplicada diretamente ao CPV da indústria doméstica para a confecção da DRE ajustada. Além disso, as despesas operacionais foram objeto de novo rateio, utilizando os mesmos critérios utilizados pela Saint-Gobain para o rateio dessas despesas, alterando, porém [CONFIDENCIAL] para refletir o aumento hipotético das vendas da indústria doméstica, conforme tabela a seguir:
 
-<table><tr><td><p>Demonstrativo de Resultados (em número-índice de R$ atualizados/t)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>95,3</p></td><td><p>100,6</p></td><td><p>101,1</p></td><td><p>97,8</p></td></tr><tr><td><p>CPV Ajustado</p></td><td><p>100,0</p></td><td><p>104,3</p></td><td><p>103,7</p></td><td><p>100,3</p></td><td><p>99,0</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>81,5</p></td><td><p>94,6</p></td><td><p>108,7</p></td><td><p>78,0</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>85,0</p></td><td><p>68,7</p></td><td><p>50,0</p></td><td><p>58,6</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>81,1</p></td><td><p>124,2</p></td><td><p>121,8</p></td><td><p>128,3</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>90,7</p></td><td><p>86,9</p></td><td><p>65,1</p></td><td><p>69,9</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>68,0</p></td><td><p>75,5</p></td><td><p>(32,5)</p></td><td><p>(12,1)</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>91,6</p></td><td><p>(133,5)</p></td><td><p>(53,4)</p></td><td><p>(40,2)</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>77,7</p></td><td><p>123,2</p></td><td><p>173,6</p></td><td><p>99,4</p></td></tr><tr><td><p>Resultado Operacional s/RF</p></td><td><p>100,0</p></td><td><p>76,3</p></td><td><p>116,2</p></td><td><p>143,5</p></td><td><p>83,1</p></td></tr><tr><td><p>Resultado Operacional s/RF e OD</p></td><td><p>100,0</p></td><td><p>77,8</p></td><td><p>91,6</p></td><td><p>124,1</p></td><td><p>71,0</p></td></tr></table>
+| Demonstrativo de Resultados (em número-índice de R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 95,3 | 100,6 | 101,1 | 97,8 |
+| CPV Ajustado | 100,0 | 104,3 | 103,7 | 100,3 | 99,0 |
+| Resultado Bruto | 100,0 | 81,5 | 94,6 | 108,7 | 78,0 |
+| Despesas Operacionais | 100,0 | 85,0 | 68,7 | 50,0 | 58,6 |
+| Despesas administrativas | 100,0 | 81,1 | 124,2 | 121,8 | 128,3 |
+| Despesas com vendas | 100,0 | 90,7 | 86,9 | 65,1 | 69,9 |
+| Resultado financeiro (RF) | 100,0 | 68,0 | 75,5 | (32,5) | (12,1) |
+| Outras despesas (OD) | 100,0 | 91,6 | (133,5) | (53,4) | (40,2) |
+| Resultado Operacional | 100,0 | 77,7 | 123,2 | 173,6 | 99,4 |
+| Resultado Operacional s/RF | 100,0 | 76,3 | 116,2 | 143,5 | 83,1 |
+| Resultado Operacional s/RF e OD | 100,0 | 77,8 | 91,6 | 124,1 | 71,0 |
 
-<table><tr><td><p>Margens de Lucro (em número-índice de %)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional s/RF</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional s/RF e OD</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr></table>
+| Margens de Lucro (em número-índice de %) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional s/RF | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional s/RF e OD | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
 
 A análise dos dados ajustados indica que, mesmo que o mercado não tivesse se contraído e mesmo que as exportações da Saint-Gobain não tivessem diminuído, ainda assim a indústria doméstica experimentaria os efeitos danosos das importações a preço de dumping. De P4 para P5, quando as importações investigadas aumentaram 201,6%, seriam observadas quedas em todas as margens: margem bruta ([CONFIDENCIAL] p.p.), margem operacional ([CONFIDENCIAL] p.p.), margem operacional exceto resultado financeiro ([CONFIDENCIAL] p.p.) e margem operacional exceto resultado financeiro e outras despesas ([CONFIDENCIAL] p.p.). De P1 para P5 seriam observadas quedas na margem bruta ([CONFIDENCIAL] p.p.) e na margem operacional exceto resultado financeiro e outras despesas ([CONFIDENCIAL] p.p.).
 
@@ -1323,19 +1852,52 @@ Dessa forma, mesmo que a redução do mercado verificada em P5 possa ter impacta
 
 De forma a aprofundar a análise da contração da demanda no mercado brasileiro, foi realizado novo exercício. No que tange à análise realizada para fins de início da investigação, a acumulação dos efeitos da contração de mercado e da queda das exportações estaria sobrestimando os efeitos desses outros fatores, uma vez que a própria contração da demanda interna (principal destino das vendas domésticas) aumentou a disponibilidade do produto similar. Assim, essa situação contribuiu para a elevação das exportações da indústria doméstica como forma de reduzir os custos relacionados à estocagem do produto. Para fins de determinação preliminar, a metodologia utilizada foi idêntica à apresentada no exercício anterior, porém foi considerado que os impactos da queda do mercado tiveram reflexos diretos na produção. Dessa forma, de modo a separar e distinguir os efeitos da contração do mercado sobre os indicadores de custo e rentabilidade da indústria doméstica, considerou-se, para fins de determinação preliminar, mais apropriado fixar a produção no nível de P2, período que apresentou o segundo maior volume de vendas no mercado brasileiro e maior volume de produção por parte da indústria doméstica.
 
-<table><tr><td><p>(em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Produção (t)</p></td><td><p>Produção ajustada (t)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>104,2</p></td><td><p>104,2</p></td></tr><tr><td><p>P3</p></td><td><p>84,2</p></td><td><p>104,2</p></td></tr><tr><td><p>P4</p></td><td><p>67,9</p></td><td><p>104,2</p></td></tr><tr><td><p>P5</p></td><td><p>71,5</p></td><td><p>104,2</p></td></tr></table>
+| (em número-índice) |  |  |
+| --- | --- | --- |
+| Período | Produção (t) | Produção ajustada (t) |
+| P1 | 100,0 | 100,0 |
+| P2 | 104,2 | 104,2 |
+| P3 | 84,2 | 104,2 |
+| P4 | 67,9 | 104,2 |
+| P5 | 71,5 | 104,2 |
 
 Novamente, considerando que o aumento do volume de produção leva à diluição dos custos fixos, foi necessário calcular qual o impacto deste aumento no custo total da empresa. Uma vez calculada a produção ajustada, o valor total do custo fixo da indústria doméstica foi dividido pela produção ajustada para se calcular o custo fixo unitário ajustado. Este, por sua vez, foi somado ao custo variável unitário real para a obtenção do custo de produção unitário ajustado, conforme tabela a seguir.
 
-<table><tr><td><p>(em número-índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Produção ajustada (t) (a)</p></td><td><p>Custo fixo real (mil R$) (b)</p></td><td><p>Custo fixo unitário ajustado (R$/t) (c) = (b)/(a)</p></td><td><p>Custo variável unitário real (R$/t) (d)</p></td><td><p>Custo unitário ajustado (R$/t) (e) = (c) + (d)</p></td><td><p>Custo unitário real (R$/t)</p></td><td><p>Diferença entre custo real e ajustado (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>0,0%</p></td></tr><tr><td><p>P2</p></td><td><p>104,2</p></td><td><p>91,9</p></td><td><p>88,2</p></td><td><p>102,6</p></td><td><p>98,8</p></td><td><p>98,8</p></td><td><p>0,0%</p></td></tr><tr><td><p>P3</p></td><td><p>104,2</p></td><td><p>93,1</p></td><td><p>89,4</p></td><td><p>102,9</p></td><td><p>99,3</p></td><td><p>105,0</p></td><td><p>-5,4%</p></td></tr><tr><td><p>P4</p></td><td><p>104,2</p></td><td><p>84,6</p></td><td><p>81,2</p></td><td><p>105,1</p></td><td><p>98,8</p></td><td><p>110,2</p></td><td><p>-10,4%</p></td></tr><tr><td><p>P5</p></td><td><p>104,2</p></td><td><p>86,1</p></td><td><p>82,6</p></td><td><p>102,6</p></td><td><p>97,3</p></td><td><p>107,4</p></td><td><p>-9,3%</p></td></tr></table>
+| (em número-índice) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Período | Produção ajustada (t) (a) | Custo fixo real (mil R$) (b) | Custo fixo unitário ajustado (R$/t) (c) = (b)/(a) | Custo variável unitário real (R$/t) (d) | Custo unitário ajustado (R$/t) (e) = (c) + (d) | Custo unitário real (R$/t) | Diferença entre custo real e ajustado (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 0,0% |
+| P2 | 104,2 | 91,9 | 88,2 | 102,6 | 98,8 | 98,8 | 0,0% |
+| P3 | 104,2 | 93,1 | 89,4 | 102,9 | 99,3 | 105,0 | -5,4% |
+| P4 | 104,2 | 84,6 | 81,2 | 105,1 | 98,8 | 110,2 | -10,4% |
+| P5 | 104,2 | 86,1 | 82,6 | 102,6 | 97,3 | 107,4 | -9,3% |
 
 Foram executadas as mesmas etapas do exercício anterior e as despesas operacionais foram objeto de novo rateio, utilizando os mesmos critérios utilizados pela Saint-Gobain para o rateio dessas despesas, alterando, porém [CONFIDENCIAL]. Considerou-se que o aumento da produção levaria ao aumento das vendas internas e para calcular o novo volume de vendas internas foi utilizada a participação das vendas, nos mercados interno e externo, no total de vendas da indústria doméstica, tal como apresentado no item 6.1.1 deste documento.
 
 Dessa forma, como resultado no aumento da produção, o demonstrativo de resultados e as margens apresentariam a seguinte evolução:
 
-<table><tr><td><p>Demonstrativo de Resultados (em número-índice de R$ atualizados/t)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>95,3</p></td><td><p>100,6</p></td><td><p>101,1</p></td><td><p>97,8</p></td></tr><tr><td><p>CPV Ajustado</p></td><td><p>100,0</p></td><td><p>100,5</p></td><td><p>102,2</p></td><td><p>99,7</p></td><td><p>106,1</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>85,1</p></td><td><p>97,4</p></td><td><p>104,0</p></td><td><p>81,4</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>85,0</p></td><td><p>68,7</p></td><td><p>49,9</p></td><td><p>61,1</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>81,2</p></td><td><p>124,1</p></td><td><p>121,4</p></td><td><p>133,8</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>90,8</p></td><td><p>86,9</p></td><td><p>64,9</p></td><td><p>72,9</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>68,0</p></td><td><p>75,4</p></td><td><p>-32,4</p></td><td><p>-12,6</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>91,7</p></td><td><p>-133,5</p></td><td><p>-53,3</p></td><td><p>-42,0</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>85,3</p></td><td><p>129,7</p></td><td><p>164,9</p></td><td><p>104,3</p></td></tr><tr><td><p>Resultado Operacional s/RF</p></td><td><p>100,0</p></td><td><p>82,7</p></td><td><p>121,6</p></td><td><p>135,6</p></td><td><p>86,9</p></td></tr><tr><td><p>Resultado Operacional s/RF e OD</p></td><td><p>100,0</p></td><td><p>83,6</p></td><td><p>96,2</p></td><td><p>116,7</p></td><td><p>74,1</p></td></tr></table>
+| Demonstrativo de Resultados (em número-índice de R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 95,3 | 100,6 | 101,1 | 97,8 |
+| CPV Ajustado | 100,0 | 100,5 | 102,2 | 99,7 | 106,1 |
+| Resultado Bruto | 100,0 | 85,1 | 97,4 | 104,0 | 81,4 |
+| Despesas Operacionais | 100,0 | 85,0 | 68,7 | 49,9 | 61,1 |
+| Despesas administrativas | 100,0 | 81,2 | 124,1 | 121,4 | 133,8 |
+| Despesas com vendas | 100,0 | 90,8 | 86,9 | 64,9 | 72,9 |
+| Resultado financeiro (RF) | 100,0 | 68,0 | 75,4 | -32,4 | -12,6 |
+| Outras despesas (OD) | 100,0 | 91,7 | -133,5 | -53,3 | -42,0 |
+| Resultado Operacional | 100,0 | 85,3 | 129,7 | 164,9 | 104,3 |
+| Resultado Operacional s/RF | 100,0 | 82,7 | 121,6 | 135,6 | 86,9 |
+| Resultado Operacional s/RF e OD | 100,0 | 83,6 | 96,2 | 116,7 | 74,1 |
 
-<table><tr><td><p>Margens de Lucro (em %)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional s/RF</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>Margem Operacional s/RF e OD</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td><td><p>[CONFID.]</p></td></tr></table>
+| Margens de Lucro (em %) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional s/RF | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
+| Margem Operacional s/RF e OD | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] | [CONFID.] |
 
 A análise dos dados ajustados indica que, se a produção da Saint-Gobain tivesse se mantido no patamar de P2, ainda assim a indústria doméstica experimentaria os efeitos danosos das importações a preço de dumping. De P4 para P5, quando as importações investigadas aumentaram 201,6%, seriam observadas quedas em todas as margens: margem bruta ([CONFIDENCIAL] p.p.), margem operacional ([CONFIDENCIAL] p.p.), margem operacional exceto resultado financeiro ([CONFIDENCIAL] p.p.) e margem operacional exceto resultado financeiro e outras despesas ([CONFIDENCIAL] p.p.). De P1 para P5 seriam observadas quedas na margem bruta ([CONFIDENCIAL] p.p.) e na margem operacional exceto resultado financeiro e outras despesas ([CONFIDENCIAL] p.p.).
 

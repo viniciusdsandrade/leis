@@ -23,7 +23,9 @@ O SECRETÁRIO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Empresa Brasileira de Infraestrutura Aeroportuária - Infraero, conforme disposto no quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Quadro em Extinção</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Infraero</p></td>      <td rowspan="1" colspan="1"><p>7.300</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>7.350</p></td>     </tr>    </tbody>   </table>
+| Empresa | Quadro Permanente | Quadro em Extinção | Quadro Total |
+| --- | --- | --- | --- |
+| Infraero | 7.300 | 50 | 7.350 |
 
 Parágrafo Primeiro: As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria como "Quadro em Extinção", deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

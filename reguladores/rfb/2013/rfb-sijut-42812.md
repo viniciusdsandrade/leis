@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42812/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42812/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42812"
-sha256_texto: "969da93c43005553aecb7587662872bed6743195e847051bb45e5f6209b5eb1b"
+sha256_texto: "41f7182edd46c92f610551d11e3a1d224e79ece02a207d51d3a55b2f545d8cb3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 4, de 11 de junho de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>81.419.277/0001-55 </p>    </td>    <td>    <p>76.718.006/0001-60 </p>    </td>   </tr>  </table>
+| 81.419.277/0001-55 | 76.718.006/0001-60 |
+| --- | --- |

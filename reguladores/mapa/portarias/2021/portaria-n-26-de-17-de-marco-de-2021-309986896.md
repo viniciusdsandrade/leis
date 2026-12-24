@@ -23,6 +23,8 @@ Considerando o que determina o § 3º do Artigo 3º e Artigo 4º, da Instrução
 
 Habilitar o Médico Veterinário para realizar a identificação de animais, colheita e remessa de material para diagnóstico de mormo no âmbito do Estado do Pará, conforme prevê o Programa Nacional de Sanidade dos Equídeos, aprovados pela Instrução Normativa nº 06, de 16 de janeiro de 2018 e demais dispositivos complementares, abaixo listado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>Nº CRMV Primário</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>Nº CRMV Secundário</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DAVID ANDRADE DE ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>01245-VP</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NOME | Nº CRMV Primário | UF-VP | Nº CRMV Secundário | UF-VS |
+| --- | --- | --- | --- | --- |
+| DAVID ANDRADE DE ARAÚJO | 01245-VP | PA | - | - |
 
 LUIZ PINTO DE OLIVEIRA

@@ -25,7 +25,21 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.1.1.01.01.007</p></td><td><p>HORAS EXTRAS</p></td><td><p>20.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.033</p></td><td><p>SERVIÇOS DE ÁGUA E ESGOTO</p></td><td><p>12.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.009</p></td><td><p>SERV. DE SEGURANÇA PREDIAL E PREVENTIVA</p></td><td><p>105.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>IMPOSTOS E TAXAS</p></td><td><p>9.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.01.003</p></td><td><p>DESPESAS JUDICIAIS</p></td><td><p>10.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.010</p></td><td><p>INDENIZAÇÕES TRABALHISTAS</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.018</p></td><td><p>SERVIÇO DE DIVULGAÇÃO INSTITUCIONAL</p></td><td></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td><td></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.037</p></td><td><p>SERVIÇOS DE INTERNET</p></td><td></td><td><p>53.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.010</p></td><td><p>SERVIÇOS DE MEDICINA DO TRABALHO</p></td><td></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>GÊNEROS DE ALIMENTAÇÃO</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>SERVIÇOS DE INSTRUTORES</p></td><td></td><td><p>33.000,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.1.1.01.01.007 | HORAS EXTRAS | 20.000,00 |  |
+| 6.3.1.3.02.01.033 | SERVIÇOS DE ÁGUA E ESGOTO | 12.000,00 |  |
+| 6.3.1.3.02.01.009 | SERV. DE SEGURANÇA PREDIAL E PREVENTIVA | 105.000,00 |  |
+| 6.3.1.6.01.01.002 | IMPOSTOS E TAXAS | 9.000,00 |  |
+| 6.3.1.6.01.01.003 | DESPESAS JUDICIAIS | 10.000,00 |  |
+| 6.3.1.1.01.01.010 | INDENIZAÇÕES TRABALHISTAS |  | 10.000,00 |
+| 6.3.1.3.02.01.018 | SERVIÇO DE DIVULGAÇÃO INSTITUCIONAL |  | 15.000,00 |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA |  | 20.000,00 |
+| 6.3.1.3.02.01.037 | SERVIÇOS DE INTERNET |  | 53.000,00 |
+| 6.3.1.3.02.01.010 | SERVIÇOS DE MEDICINA DO TRABALHO |  | 5.000,00 |
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS |  | 10.000,00 |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO |  | 10.000,00 |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES |  | 33.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

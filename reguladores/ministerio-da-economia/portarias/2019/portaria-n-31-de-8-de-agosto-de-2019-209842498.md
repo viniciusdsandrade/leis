@@ -27,7 +27,10 @@ resolve:
 
 "LI - Portaria SECINT nº 523, de 2 de agosto de 2019, publicada no D.O.U. de 5 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7601.10.00</p></td><td><p>- Alumínio não ligado</p></td><td><p>0%</p></td><td><p>141.250 toneladas</p></td><td><p>07/08/2019 a 31/12/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7601.10.00 | - Alumínio não ligado | 0% | 141.250 toneladas | 07/08/2019 a 31/12/2019 |
+|  | Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar |  |  |  |
 
 ...............................................................................
 
@@ -39,7 +42,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXIV - Portaria SECINT nº 523, de 2 de agosto de 2019, publicada no D.O.U. de 5 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>4805.92.90</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>15.993 toneladas</p></td><td><p>07/08/2019 a 31/12/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 4805.92.90 | Outros | 2% | 15.993 toneladas | 07/08/2019 a 31/12/2019 |
+|  | Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo |  |  |  |
 
 ...............................................................................
 
@@ -51,7 +57,12 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXVIII - Resolução CAMEX nº 63, de 10 de setembro de 2018, publicada no D.O.U. de 12 de setembro de 2018, e Portaria SECINT nº 523, de 2 de agosto de 2019, publicada no D.O.U. de 5 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3206.11.10</p></td><td><p>Pigmentos tipo rutilo</p></td><td><p>6%</p></td><td><p>33.334 toneladas</p></td><td><p>12/09/2018 a 11/01/2019</p></td></tr><tr><td></td><td></td><td></td><td><p>33.333 toneladas</p></td><td><p>12/01/2019 a 11/05/2019</p></td></tr><tr><td></td><td></td><td></td><td><p>33.333 toneladas</p></td><td><p>12/05/2019 a 11/09/2019</p></td></tr><tr><td></td><td></td><td></td><td><p>30.000 toneladas</p></td><td><p>12/09/2019 a 31/12/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3206.11.10 | Pigmentos tipo rutilo | 6% | 33.334 toneladas | 12/09/2018 a 11/01/2019 |
+|  |  |  | 33.333 toneladas | 12/01/2019 a 11/05/2019 |
+|  |  |  | 33.333 toneladas | 12/05/2019 a 11/09/2019 |
+|  |  |  | 30.000 toneladas | 12/09/2019 a 31/12/2019 |
 
 a) a cota prevista neste inciso será distribuída em 4 (quatro) períodos, conforme tabela acima;
 
@@ -87,7 +98,12 @@ i) eventuais saldos remanescentes da cota que não tiverem sido objeto de pedido
 
 "CXXIX - Resolução CAMEX nº 63, de 10 de setembro de 2018, publicada no D.O.U. de 12 de setembro de 2018, e Portaria SECINT nº 523, de 2 de agosto de 2019, publicada no D.O.U. de 5 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3206.11.10</p></td><td><p>Pigmentos tipo rutilo</p></td><td><p>2%</p></td><td><p>12.580 toneladas</p></td><td><p>12/09/2018 a 31/12/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3206.11.10 | Pigmentos tipo rutilo | 2% | 12.580 toneladas | 12/09/2018 a 31/12/2019 |
+|  | Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base |  |  |  |
+|  | única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos |  |  |  |
+|  | orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1 |  |  |  |
 
 ...............................................................................
 

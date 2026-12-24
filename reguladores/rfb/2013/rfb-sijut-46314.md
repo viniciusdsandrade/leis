@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46314/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46314/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46314"
-sha256_texto: "b8fd051be03c817cb61c14cbb5d396e358c2f658e41d5d8146f9307605b31fde"
+sha256_texto: "a247eaaa951aacdcfaf6f71ff213806834ffdd14f02c4a16f4ebe155e7b346aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 12, de 11 de setembro de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LAGES, no uso das suas atribuições 
 
 **Art. 1º** Declarar, com fundamento no art. 3º da IN SRF Nº 504, de 3 de fevereiro de 2005, CONCEDIDO o REQUERIMENTO DE INCLUSÃO DE NOVOS PRODUTOS AO REGISTRO ESPECIAL DE ENGARRAFADOR de bebidas alcoólicas, sob o número 09205/0011, referente ao estabelecimento da empresa QUINTA DA NEVE - VINHOS FINOS LTDA ME, CNPJ nº 04.350.929/0002-82, situado à Estrada Localidade Lomba Seca, s/n, Rodovia SJM 270, km 15, bairro Interior, CEP 88600-000, São Joaquim-SC.
 
-<table>   <tr>    <td>    <p>PRODUTOS</p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACID. RECIPIENTE</p>    </td>   </tr>   <tr>    <td>    <p>Quinta da Neve - Assemblage </p>    </td>    <td>    <p>QUINTA DA NEVE </p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Matiz - Touriga Nacional </p>    </td>    <td>    <p>HERMANN - MATIZ </p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Matiz - Cabernet Sauvignon </p>    </td>    <td>    <p>HERMANN - MATIZ </p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Matiz - Assemblage </p>    </td>    <td>    <p>HERMANN - MATIZ </p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>  </table>
+| PRODUTOS | MARCA COMERCIAL | CAPACID. RECIPIENTE |
+| --- | --- | --- |
+| Quinta da Neve - Assemblage | QUINTA DA NEVE | 750 ml |
+| Matiz - Touriga Nacional | HERMANN - MATIZ | 750 ml |
+| Matiz - Cabernet Sauvignon | HERMANN - MATIZ | 750 ml |
+| Matiz - Assemblage | HERMANN - MATIZ | 750 ml |
 
 **Art. 2º** Fica revogado o Ato Declaratório Executivo DRF/LAG nº 008, de 19 de julho de 2013, publicado na página 27, Seção 1, do Diário Oficial da União de 11 de setembro de 2013.
 

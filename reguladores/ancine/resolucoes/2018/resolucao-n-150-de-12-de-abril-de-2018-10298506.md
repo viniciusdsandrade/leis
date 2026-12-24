@@ -51,6 +51,13 @@ NÃO: multiplica a pontuação por 1,0
 
 VI - Foram aprovados os seguintes fatores de multiplicação para aferição da base de cálculo inicial de pontuação:
 
-<table><tr></tr><tr><td><p><strong>Receita bruta</strong></p></td><td><p><strong>Fator de multiplicação</strong></p></td></tr><tr><td><p>Até R$ 500.000,00</p></td><td><p>1,6</p></td></tr><tr><td><p>de R$ 500.000,00 até R$1.600.000,00</p></td><td><p>1,4</p></td></tr><tr><td><p>de R$ 1.600.000.000,00 até R$ 7.000.000,00</p></td><td><p>1,2</p></td></tr><tr><td><p>de R$ 7.000.000,00 até R$ 12.000.000,00</p></td><td><p>1,0</p></td></tr><tr><td><p>de R$ 12.000.000,00 até R$ 22.000.000,00</p></td><td><p>0,8</p></td></tr><tr><td><p>acima de R$ 22.000.000,00</p></td><td><p>0,6</p></td></tr></table>
+| **Receita bruta** | **Fator de multiplicação** |
+| --- | --- |
+| Até R$ 500.000,00 | 1,6 |
+| de R$ 500.000,00 até R$1.600.000,00 | 1,4 |
+| de R$ 1.600.000.000,00 até R$ 7.000.000,00 | 1,2 |
+| de R$ 7.000.000,00 até R$ 12.000.000,00 | 1,0 |
+| de R$ 12.000.000,00 até R$ 22.000.000,00 | 0,8 |
+| acima de R$ 22.000.000,00 | 0,6 |
 
 CHRISTIAN DE CASTRO

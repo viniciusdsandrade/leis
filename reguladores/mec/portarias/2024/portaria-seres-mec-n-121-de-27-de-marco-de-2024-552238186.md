@@ -29,4 +29,8 @@ MARTA ABRAMO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e- MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201930945</p></td>      <td rowspan="1" colspan="1"><p>CIÊNCIAS CONTÁBEIS (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DO BAIXO PARNAÍBA</p></td>      <td rowspan="1" colspan="1"><p>CENTRO REGIONAL DE ENSINO SUPERIOR LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>201904741</p></td>      <td rowspan="1" colspan="1"><p>NATUROLOGIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE INNAP</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE INNAP LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>201925755</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO EMPRESARIAL (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO SOUSÂNDRADE DE ENSINO E GESTÃO EDUCACIONAL</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO SOUSANDRADE DE APOIO AO DESENVOL DA UFMA</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e- MEC nº | Curso | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- |
+| 1 | 201930945 | CIÊNCIAS CONTÁBEIS (Bacharelado) | FACULDADE DO BAIXO PARNAÍBA | CENTRO REGIONAL DE ENSINO SUPERIOR LTDA |
+| 2 | 201904741 | NATUROLOGIA (Bacharelado) | FACULDADE INNAP | FACULDADE INNAP LTDA |
+| 3 | 201925755 | GESTÃO EMPRESARIAL (Tecnológico) | INSTITUTO SOUSÂNDRADE DE ENSINO E GESTÃO EDUCACIONAL | FUNDACAO SOUSANDRADE DE APOIO AO DESENVOL DA UFMA |

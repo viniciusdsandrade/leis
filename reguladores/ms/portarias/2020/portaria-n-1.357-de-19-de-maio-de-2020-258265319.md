@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>VALOR MENSAL R$</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>Florianópolis / Santa Catarina</p></td><td><p>Municipal</p></td><td><p>Municipal</p></td><td><p>Ambulatorial</p></td><td><p>IV</p></td><td><p>Portaria nº 2.975/GM/MS, de 21/12/2012 (DOU de 24/12/2012)</p></td><td><p>5089778</p></td><td><p>453.600,00</p></td><td><p>37.800,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL R$ | VALOR MENSAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420540 | Florianópolis / Santa Catarina | Municipal | Municipal | Ambulatorial | IV | Portaria nº 2.975/GM/MS, de 21/12/2012 (DOU de 24/12/2012) | 5089778 | 453.600,00 | 37.800,00 |

@@ -43,4 +43,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>530010</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>R$ 553.559,36</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- |
+| DF | 530010 | BRASÍLIA | E | R$ 553.559,36 |

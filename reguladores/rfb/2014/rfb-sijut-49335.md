@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49335/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49335/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49335"
-sha256_texto: "4aa19224bf7369cadcf2bbd7f864d284b7b107b61f78395810f8283dd2690d7a"
+sha256_texto: "92ac2e2d4be584b84def0107533927b7d436e76f8295fb8961489d3480506ce1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 5, de 20 de janeiro de 2014
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das 
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>RENATA VIEIRA FAGUNDES </p>    </td>    <td>    <p>016.782.330-21 </p>    </td>    <td>    <p>11080.733664/2013-55 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RENATA VIEIRA FAGUNDES | 016.782.330-21 | 11080.733664/2013-55 |
 
 **Art. 2º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

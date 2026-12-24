@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Procfit Gestão Orientada a Processos Ltda</p> </td> <td> <p> 09.067.820/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1212017, nome: Point Of Sales versão: 1.086.000, código MD-5: 1AD7EB0235EC13AAB32F58AF45134562 *ERPM_PDV</p> </td> </tr><tr><td> <p>Procfit Gestão Orientada a Processos Ltda</p> </td> <td> <p> 09.067.820/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1222017, nome: Point Of Sales For Linux versão: 2.1.0, código MD-5: E9703FD9C0C18436F484FA3046777B08 *ERPM_PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Procfit Gestão Orientada a Processos Ltda | 09.067.820/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL1212017, nome: Point Of Sales versão: 1.086.000, código MD-5: 1AD7EB0235EC13AAB32F58AF45134562 \*ERPM\_PDV |
+| Procfit Gestão Orientada a Processos Ltda | 09.067.820/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL1222017, nome: Point Of Sales For Linux versão: 2.1.0, código MD-5: E9703FD9C0C18436F484FA3046777B08 \*ERPM\_PDV |
 
 BRUNO PESSANHA NEGRIS

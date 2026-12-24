@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: MINAS GERAIS</p><p>Processo nº 50000.032872/2023-18</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: MINAS GERAIS
+
+Processo nº 50000.032872/2023-18
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,17 @@ Relação do Empreendimento
 
 Programa de Obras e Serviços de Infraestrutura
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação da Malha Rodoviária Pavimentada e</p><p>Não Pavimentada no Estado</p></td>      <td rowspan="1" colspan="1"><p>97.711.814,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>97.711.814,29</p></td>     </tr>    </tbody>   </table>
+| Investimento | Valor R$ |
+| --- | --- |
+| Conservação da Malha Rodoviária Pavimentada e<br>Não Pavimentada no Estado | 97.711.814,29 |
+| Total do Programa | 97.711.814,29 |
 
 Cronograma Físico-Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestres</p></td>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação e Manutenção Rodoviária da Malha Rodoviária Pavimentada e Não Pavimentada (25.475,207 Km)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>48.855.907,15</p></td>      <td rowspan="1" colspan="1"><p>48.855.907,14</p></td>      <td rowspan="1" colspan="1"><p>97.711.814,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>48.855.907,15</p></td>      <td rowspan="1" colspan="1"><p>48.855.907,14</p></td>      <td rowspan="1" colspan="1"><p>97.711.814,29</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestres</td><td>Total do Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Conservação e Manutenção Rodoviária da Malha Rodoviária Pavimentada e Não Pavimentada (25.475,207 Km)</td><td></td><td></td><td>48.855.907,15</td><td>48.855.907,14</td><td>97.711.814,29</td></tr>
+<tr><td>Total Geral</td><td></td><td></td><td>48.855.907,15</td><td>48.855.907,14</td><td>97.711.814,29</td></tr>
+</table>

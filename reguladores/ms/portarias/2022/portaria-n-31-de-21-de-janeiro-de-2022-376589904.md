@@ -39,7 +39,19 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 13 SP 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Adriano Miziara Gonzalez, cirurgião do aparelho digestivo, CRM 76192 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Alcides Augusto Salzedas Netto, cirurgião pediátrico, CRM 82653 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carla Adriana Loureiro de Matos, hepatologista, CRM 85908 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Jose Daniel Braz Cardone, anestesiologista, CRM 119745 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Eduardo Jun Sadatsune, anestesiologista, CRM 131787 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 13 SP 29
+
+I - responsável técnico: Adriano Miziara Gonzalez, cirurgião do aparelho digestivo, CRM 76192 - SP;
+
+II - membro: Alcides Augusto Salzedas Netto, cirurgião pediátrico, CRM 82653 - SP;
+
+III - membro: Carla Adriana Loureiro de Matos, hepatologista, CRM 85908 - SP;
+
+IV - membro: Jose Daniel Braz Cardone, anestesiologista, CRM 119745 - SP;
+
+V - membro: Eduardo Jun Sadatsune, anestesiologista, CRM 131787 - SP;
+
+VI - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696 - SP.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria - para a equipe de saúde especializada - terá validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

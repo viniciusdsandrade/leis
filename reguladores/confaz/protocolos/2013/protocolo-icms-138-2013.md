@@ -31,13 +31,17 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CÓDIGO NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "1     </p>    </td>    <td>     <p>      3924.10.00     </p>    </td>    <td>     <p>      Serviços de mesa e outros utensílios de mesa    ou de cozinha, de plástico, não descartáveis"     </p>    </td>   </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "1 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis" |
 
 **Cláusula segunda** Fica acrescentado o item 1.1 ao **Anexo Único do** Protocolo ICMS 86/09 **, de 23 de julho de 2009:**
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CÓDIGO NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "1.1     </p>    </td>    <td>     <p>      3924.10.00     </p>    </td>    <td>     <p>      Serviços de mesa e outros utensílios de mesa    ou de cozinha, de plástico, descartáveis"     </p>    </td>   </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "1.1 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis" |
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

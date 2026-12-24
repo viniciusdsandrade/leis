@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64693/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64693/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64693"
-sha256_texto: "54771b8a00067d162c632bd0ab81a69b8769ef440aa8b04f6b42ae2f28199776"
+sha256_texto: "1fa8f208f545a9a20e3732925ae3081378d845e2384822d6f452ff2bca74dc71"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 17, de 28 de maio de 2015
@@ -25,7 +25,13 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 **Art. 1º** Os produtos relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a serem classificados conforme os seguintes enquadramentos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			(mililitros)</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  		<td>  			<p>Enquadramento  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.677.757/0001-78</p>  		</td>  		<td>  			<p>PUNAÚ</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.558.439/0001-37</p>  		</td>  		<td>  			<p>MIL  			CAMINHOS BRANCO</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.558.439/0001-37</p>  		</td>  		<td>  			<p>MINA  			VELHA ROSE</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.558.439/0001-37</p>  		</td>  		<td>  			<p>QUINTA  			DE SÃO SEBASTIÃO</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.558.439/0001-37</p>  		</td>  		<td>  			<p>QUINTA  			DE SÃO SEBASTIÃO BRANCO</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 10.677.757/0001-78 | PUNAÚ | De 671 até 1000 ml | 2208.40.00 | P |
+| 17.558.439/0001-37 | MIL CAMINHOS BRANCO | De 671 até 1000 ml | 2204.21.00 | J |
+| 17.558.439/0001-37 | MINA VELHA ROSE | De 671 até 1000 ml | 2204.21.00 | J |
+| 17.558.439/0001-37 | QUINTA DE SÃO SEBASTIÃO | De 671 até 1000 ml | 2204.21.00 | J |
+| 17.558.439/0001-37 | QUINTA DE SÃO SEBASTIÃO BRANCO | De 671 até 1000 ml | 2204.21.00 | J |
 
 **Art. 2º** As classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo retornável.
 

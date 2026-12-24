@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42990/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42990/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42990"
-sha256_texto: "23b47d85087d9d7cf722cfa016d4e08c9d020a75d888e0cb5143905eda60ff8c"
+sha256_texto: "00256fb4b911edd3a4d7e8f19c74afdd256eb0588ca554181e4ceee957480d77"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/AQA nº 2, de 13 de junho de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARARAQUARA/SP, tendo em vista a compe
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - sem receita bruta por nove meses - as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos:
 
-<table>   <tr>    <td>    <p>Nome ou Razão Social </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>FRIGORÍFICO TAQUARITINGA LTDA EPP </p>    </td>    <td>    <p>72.126.683/0001-39 </p>    </td>    <td>    <p>10880.001316/2007-99 </p>    </td>   </tr>   <tr>    <td>    <p>ISMAIL APARECIDO DE OLIVEIRA E OLIVEIRA LTDA ME </p>    </td>    <td>    <p>54.491.576/0001-28 </p>    </td>    <td>    <p>12931.000099/2011-89 </p>    </td>   </tr>  </table>
+| Nome ou Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| FRIGORÍFICO TAQUARITINGA LTDA EPP | 72.126.683/0001-39 | 10880.001316/2007-99 |
+| ISMAIL APARECIDO DE OLIVEIRA E OLIVEIRA LTDA ME | 54.491.576/0001-28 | 12931.000099/2011-89 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

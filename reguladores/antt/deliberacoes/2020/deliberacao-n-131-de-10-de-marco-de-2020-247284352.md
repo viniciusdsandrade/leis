@@ -39,4 +39,9 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>4 IRMÃOS TRANSPORTES E TURISMO EIRELI</p></td><td><p>07.622.365/0001-05</p></td><td><p>311</p></td><td><p>50500.016825/2020-35</p></td></tr><tr><td><p>CIDADE VERDE TRANSPORTE RODOVIÁRIO LTDA</p></td><td><p>72.073.117/0001-06</p></td><td><p>312</p></td><td><p>50500.016822/2020-00</p></td></tr><tr><td><p>TRANSPORTE COLETIVO CIDADE CANÇÃO LTDA</p></td><td><p>79.118.311/0001-00</p></td><td><p>313</p></td><td><p>50500.016824/2020-91</p></td></tr><tr><td><p>GTE LOCADORA TURÍSTICA LTDA</p></td><td><p>16.517.193/0001-92</p></td><td><p>314</p></td><td><p>50500.013731/2020-12</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| 4 IRMÃOS TRANSPORTES E TURISMO EIRELI | 07.622.365/0001-05 | 311 | 50500.016825/2020-35 |
+| CIDADE VERDE TRANSPORTE RODOVIÁRIO LTDA | 72.073.117/0001-06 | 312 | 50500.016822/2020-00 |
+| TRANSPORTE COLETIVO CIDADE CANÇÃO LTDA | 79.118.311/0001-00 | 313 | 50500.016824/2020-91 |
+| GTE LOCADORA TURÍSTICA LTDA | 16.517.193/0001-92 | 314 | 50500.013731/2020-12 |

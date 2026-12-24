@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64809"
-sha256_texto: "26369a771154e9053c284b490229dad841bbb327e3a99d5bfb8c7fdaf5cb45d0"
+sha256_texto: "ebeeb992d72dfe60b734ec83eb82450c29f0f377ef5e55c152f2f539da823e83"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 26, de 2 de junho de 2015
@@ -37,4 +37,7 @@ ANEXO ÚNICO
 
 Relação das pessoas jurídicas excluídas do Parcelamento PAEX:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>87.085.668/0001-67  			  			</p>  		</td>  		<td>  			<p>INDUSTRIA  			DE MOVEIS LA PROVENCE LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.755.042/0001-25  			  			</p>  		</td>  		<td>  			<p>ARTIFEX  			CENTRAL DE FREIOS LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.499.846/0001-07  			  			</p>  		</td>  		<td>  			<p>VIENA  			EQUIPAMENTOS HIDRAULICOS EIRELI</p>  		</td>  	</tr>  </table>
+| 87.085.668/0001-67 | INDUSTRIA DE MOVEIS LA PROVENCE LTDA |
+| --- | --- |
+| 90.755.042/0001-25 | ARTIFEX CENTRAL DE FREIOS LTDA |
+| 93.499.846/0001-07 | VIENA EQUIPAMENTOS HIDRAULICOS EIRELI |

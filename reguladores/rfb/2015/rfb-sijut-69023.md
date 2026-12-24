@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69023/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69023"
-sha256_texto: "c0bd487ab528766b4d7ccd6806d235d3ec2e28b5580af12e1c95cb6e3eeecca5"
+sha256_texto: "3e98c61a78f13848152f32900e92995742a4c8896394aa02bbaf04b66017bf92"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 67, de 4 de novembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 1\. Incluir no Registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>  			Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SILVIA  			DIAS ARANTES</p>  		</td>  		<td>  			<p>314.033.828-75</p>  		</td>  		<td>  			<p> 13839.721595/2015-14</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| SILVIA DIAS ARANTES | 314.033.828-75 | 13839.721595/2015-14 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

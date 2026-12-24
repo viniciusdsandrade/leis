@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56699/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56699"
-sha256_texto: "68452e013911bfc1d3cd0d804974725527f862caa45792c0eea23f6ce0ada7fb"
+sha256_texto: "dfd9dedfbf154d816ecbafcea01d6fd3fd972f532a5bf85dd533ec1b29a1d459"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 79, de 22 de setembro de 2014
@@ -31,7 +31,24 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.999.708/0001-51</p>  		</td>  		<td>  			<p>SAO  			BENTO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.999.708/0001-51</p>  		</td>  		<td>  			<p>PINGO  			DE MINAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27.405.109/0001-65</p>  		</td>  		<td>  			<p>SAO  			BENEDITO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.470.024/0001-38</p>  		</td>  		<td>  			<p>VIANINHA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.470.024/0001-38</p>  		</td>  		<td>  			<p>VIANINHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.470.024/0001-38</p>  		</td>  		<td>  			<p>CARIACICA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.470.024/0001-38</p>  		</td>  		<td>  			<p>CARIACICA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.470.024/0001-38</p>  		</td>  		<td>  			<p>REGGIANI  			JURUBEBA COQUETEL</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.470.024/0001-38</p>  		</td>  		<td>  			<p>REGGIANI  			JURUBEBA COQUETEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>PASTOFF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>DINDAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>SUPERMENT</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>PASTOZANO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>SÃO  			JOÃO FELIZ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>GENGIBAR</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>GREEM  			APPLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.999.708/0001-51 | SAO BENTO | De 671ml até 1000ml | 2208.40.00 | J |
+| 10.999.708/0001-51 | PINGO DE MINAS | De 671ml até 1000ml | 2208.40.00 | J |
+| 27.405.109/0001-65 | SAO BENEDITO | De 376ml até 670ml | 2208.40.00 | H |
+| 31.470.024/0001-38 | VIANINHA | De 376ml até 670ml | 2208.40.00 | D |
+| 31.470.024/0001-38 | VIANINHA | De 671ml até 1000ml | 2208.40.00 | H |
+| 31.470.024/0001-38 | CARIACICA | De 376ml até 670ml | 2208.40.00 | D |
+| 31.470.024/0001-38 | CARIACICA | De 671ml até 1000ml | 2208.40.00 | H |
+| 31.470.024/0001-38 | REGGIANI JURUBEBA COQUETEL | De 376ml até 670ml | 2206.00.90 | C |
+| 31.470.024/0001-38 | REGGIANI JURUBEBA COQUETEL | De 671ml até 1000ml | 2206.00.90 | D |
+| 39.310.081/0001-61 | PASTOFF | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 39.310.081/0001-61 | DINDAL | De 671ml até 1000ml | 2206.00.90 Ex 01 | J |
+| 39.310.081/0001-61 | SUPERMENT | De 671ml até 1000ml | 2206.00.90 Ex 01 | J |
+| 39.310.081/0001-61 | PASTOZANO | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 39.310.081/0001-61 | SÃO JOÃO FELIZ | De 671ml até 1000ml | 2208.90.00 | L |
+| 39.310.081/0001-61 | GENGIBAR | De 671ml até 1000ml | 2206.00.90 | D |
+| 39.310.081/0001-61 | GREEM APPLE | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
 
 LUIZ ANTONIO BOSSER
 

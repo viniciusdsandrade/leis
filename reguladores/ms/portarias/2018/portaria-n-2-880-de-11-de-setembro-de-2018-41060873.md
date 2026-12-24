@@ -61,4 +61,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PA</p></td><td><p>BREVES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>17298800000118008</p></td><td><p>440.000,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td><p>440.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | BREVES | FUNDO MUNICIPAL DE SAUDE | 17298800000118008 | 440.000,00 | 0000 | 10302201520R40001 |
+| TOTAL | 1 PROPOSTAS | 440.000,00 |  |  |  |  |

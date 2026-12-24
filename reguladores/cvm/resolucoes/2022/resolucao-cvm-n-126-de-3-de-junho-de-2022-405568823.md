@@ -39,7 +39,17 @@ Direitos a Participações Decorrentes de Fundos de Desativação, Restauração
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>4 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>7 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contabilização de participação em fundo</p></td>      <td rowspan="1" colspan="1"><p>7 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contabilização de obrigação de fazer contribuições adicionais</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação</p></td>      <td rowspan="1" colspan="1"><p>11 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 - 3 |
+| ALCANCE | 4 - 5 |
+| QUESTÕES | 6 |
+| CONSENSO | 7 - 13 |
+| Contabilização de participação em fundo | 7 - 9 |
+| Contabilização de obrigação de fazer contribuições adicionais | 10 |
+| Divulgação | 11 - 13 |
+| VIGÊNCIA | 14 |
 
 Referências
 

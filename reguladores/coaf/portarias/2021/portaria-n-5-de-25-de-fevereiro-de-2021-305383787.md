@@ -31,4 +31,21 @@ RICARDO LIÁO
 
 ETAPAS E PRAZOS PARA PUBLICAÇÃO DOS ATOS NORMATIVOS REVISADOS E CONSOLIDADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ETAPA</p></td>      <td rowspan="1" colspan="1"><p>ATO NORMATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª etapa: até 30 de novembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>Carta-Circular nº 1, de 2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª etapa: até 26 de fevereiro de 2021</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa Interna nº 10, de 2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª etapa: até 31 de maio de 2021</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa nº 4, de 2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Portaria nº 10, de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Portaria nº 13, de 2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 7, de 1999</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 10, de 2001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 11, de 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª etapa: até 31 de agosto de 2021</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 19, de 2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 21, de 2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 23, de 2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 25, de 2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª etapa: até 30 de novembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>Instrução Interna nº 1, de 2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 29, de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 30, de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resolução nº 31, de 2019</p></td>     </tr>    </tbody>   </table>
+| ETAPA | ATO NORMATIVO |
+| --- | --- |
+| 1ª etapa: até 30 de novembro de 2020 | Carta-Circular nº 1, de 2014 |
+| 2ª etapa: até 26 de fevereiro de 2021 | Instrução Normativa Interna nº 10, de 2008 |
+| 3ª etapa: até 31 de maio de 2021 | Instrução Normativa nº 4, de 2015 |
+|  | Portaria nº 10, de 2017 |
+|  | Portaria nº 13, de 2013 |
+|  | Resolução nº 7, de 1999 |
+|  | Resolução nº 10, de 2001 |
+|  | Resolução nº 11, de 2005 |
+| 4ª etapa: até 31 de agosto de 2021 | Resolução nº 19, de 2011 |
+|  | Resolução nº 21, de 2012 |
+|  | Resolução nº 23, de 2012 |
+|  | Resolução nº 25, de 2013 |
+| 5ª etapa: até 30 de novembro de 2021 | Instrução Interna nº 1, de 2014 |
+|  | Resolução nº 29, de 2017 |
+|  | Resolução nº 30, de 2018 |
+|  | Resolução nº 31, de 2019 |

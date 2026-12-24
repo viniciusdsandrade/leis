@@ -27,10 +27,16 @@ José Rosilônio Magalhães de Araújo
 
 ANEXO I - VALORE DA TARIFA D ÁGUA, PARCELA K2, PARA O PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2020.
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Projeto de Irrigação</p></td><td><p>Tarifa d'água K2</p></td></tr><tr><td></td><td></td><td><p>K2.1 (R$/1000m3)</p></td><td><p>K2.2 (R$/ha/mês)</p></td></tr><tr><td><p>CEST-CE</p></td><td><p>Tabuleiros de Russas(pequenos produtores e técnicos</p></td><td><p>22,24</p></td><td><p>18,76</p></td></tr><tr><td></td><td><p>Tabuleiros de Russas (empresa e propriedades adjacentes)</p></td><td><p>35,07</p></td><td><p>22,54</p></td></tr></table>
+| Coordenadoria | Projeto de Irrigação | Tarifa d'água K2 |  |
+| --- | --- | --- | --- |
+|  |  | K2.1 (R$/1000m3) | K2.2 (R$/ha/mês) |
+| CEST-CE | Tabuleiros de Russas(pequenos produtores e técnicos | 22,24 | 18,76 |
+|  | Tabuleiros de Russas (empresa e propriedades adjacentes) | 35,07 | 22,54 |
 
 ANEXO II - PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DOS PROJETOS PÚBLICOS DE IRRIGAÇÃO DO DNOCS - PLANOS OPERATIVOS DE 2020
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Perímetro Irrigado</p></td><td><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$)</p></td></tr><tr><td><p>CEST-CE</p></td><td><p>Tabuleiros de Russas</p></td><td><p>R$ 1.019.458,33</p></td><td><p>R$ 1.627.014,53</p></td><td><p>R$ 2.646.472,85</p></td></tr></table>
+| Coordenadoria | Perímetro Irrigado | Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$) |  |  |
+| --- | --- | --- | --- | --- |
+| CEST-CE | Tabuleiros de Russas | R$ 1.019.458,33 | R$ 1.627.014,53 | R$ 2.646.472,85 |
 
 José Rosilônio Magalhães de Araújo

@@ -31,4 +31,6 @@ SANDOVAL DE ARAÚJO FEITOSA NETO
 
 ## ANEXO I — Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/18</p></td><td><p>2018.1.2</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Receita de Venda de CCEAR | jan/18 | 2018.1.2 |

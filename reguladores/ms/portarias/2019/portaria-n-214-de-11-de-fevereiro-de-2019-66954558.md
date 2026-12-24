@@ -39,7 +39,9 @@ Considerando a necessidade de monitoramento da Política Nacional de Atenção B
 
 **Art. 1º** Fica descredenciadas as Equipes de Saúde da Família (eSF) do Município conforme quadro a seguir, em razão do descumprimento do prazo estabelecido na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, para cadastramento no Sistema de Cadastro Nacional de Estabelecimentos de Saúde ( SCNES):
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>eSF-Descredenciadas</p></td><td><p>Total de eSF Credenciadas</p></td></tr><tr><td><p>130260</p></td><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>62</p></td><td><p>230</p></td></tr></table>
+| IBGE | UF | Município | eSF-Descredenciadas | Total de eSF Credenciadas |
+| --- | --- | --- | --- | --- |
+| 130260 | AM | MANAUS | 62 | 230 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

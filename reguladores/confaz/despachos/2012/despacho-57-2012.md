@@ -27,10 +27,15 @@ baixado_em: 2026-11-28
 
 **1.Escola Politécnica de Minas Gerais –POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           João P Veloso Nogueira  ME                </p><p></p>            </td>   <td>    <p>           14.544.680/0001-19                </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1212012, nome:                DiaPDV                , versão:                3.0                , código MD-5:                4AC424E73CF46478BAC0FE9DBF6DB823 *DiaPDV                </p><p></p>            </td>  </tr><tr><td>    <p>           RMS Software S/A                </p><p></p>            </td>   <td>    <p>           05.320.808/0001-70                </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1362012, nome:                RMS PDV XXI                , versão:                2.1.0.0                , código MD-5:                C6B326152C0526D19FB8F6C9983B49A4 *MainUnit                </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| João P Veloso Nogueira ME | 14.544.680/0001-19 | Laudo de Análise Funcional de PAF-ECF número POL1212012, nome: DiaPDV , versão: 3.0 , código MD-5: 4AC424E73CF46478BAC0FE9DBF6DB823 \*DiaPDV |
+| RMS Software S/A | 05.320.808/0001-70 | Laudo de Análise Funcional de PAF-ECF número POL1362012, nome: RMS PDV XXI , versão: 2.1.0.0 , código MD-5: C6B326152C0526D19FB8F6C9983B49A4 \*MainUnit |
 
 **2. PontíficiaUniversidade Católica do Rio Grande do Sul - PUCRS**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           CPR Informatica  Ltda      </p><p></p>             <p>                 </p><p></p>            </td>   <td>    <p>     <strong>      05.289.548/0001-17      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de PAF-ECF número:  PRS0152012 nome: BeeFCX, versão: 1.0.49.3, código MD-5: 764288996c29138440ce2457335312b7      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CPR Informatica Ltda | **05.289.548/0001-17** | **Laudo de Análise Funcional de PAF-ECF número: PRS0152012 nome: BeeFCX, versão: 1.0.49.3, código MD-5: 764288996c29138440ce2457335312b7** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

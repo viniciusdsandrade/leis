@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DAUERTEC LTDA</p> </td> <td> <p>00.521.123/0001-78</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0102017, nome:</p> <p>DAUERVEN, versão: 3.9, código MD-5:</p> <p>fd661170d30f7c4f33cde23f3b77b15a</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DAUERTEC LTDA | 00.521.123/0001-78 | Laudo de Análise Funcional de PAF-ECF número TEC0102017, nome:<br>DAUERVEN, versão: 3.9, código MD-5:<br>fd661170d30f7c4f33cde23f3b77b15a |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

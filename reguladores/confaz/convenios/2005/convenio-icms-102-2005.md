@@ -33,7 +33,11 @@ Cláusula primeira
 
 O Anexo II do Convênio ICMS 52/91 , de 26 de setembro de 1991, fica acrescido dos itens 31, 32, 33 e 34, com as seguintes redações:
 
-<table><tr><td>                     <p>        "31 - Aparelho de Radionavegação para uso agrícola       </p>      </td>      <td>                     <p>        8526.91.00       </p>      </td>     </tr><tr><td>                     <p>        32 - Estufa agrícola pré-fabricada em estrutura de aço ou alumínio, com coberturas e fechamentos em filmes, telas ou placas de plástico, opcionalmente com janelas e cortinas de acionamento manual ou motorizado, exaustores, iluminação elétrica, bancadas de cultivo e sistemas de aquecimento.       </p>      </td>      <td>                     <p>        9406.00.10       </p>      </td>     </tr><tr><td>                     <p>        33 - Troncos (Bretes) de contenção bovina       </p>      </td>      <td>                     <p>        4421.90.00       </p>      </td>     </tr><tr><td>                     <p>        34 - Balanças bovinas mecânicas ou eletrônicas       </p>      </td>      <td>                     <p>        8423.30.90       </p>       <p>        8423.82.00".       </p>      </td>     </tr></table>
+| "31 - Aparelho de Radionavegação para uso agrícola | 8526.91.00 |
+| --- | --- |
+| 32 - Estufa agrícola pré-fabricada em estrutura de aço ou alumínio, com coberturas e fechamentos em filmes, telas ou placas de plástico, opcionalmente com janelas e cortinas de acionamento manual ou motorizado, exaustores, iluminação elétrica, bancadas de cultivo e sistemas de aquecimento. | 9406.00.10 |
+| 33 - Troncos (Bretes) de contenção bovina | 4421.90.00 |
+| 34 - Balanças bovinas mecânicas ou eletrônicas | 8423.30.90<br>8423.82.00". |
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional.
 

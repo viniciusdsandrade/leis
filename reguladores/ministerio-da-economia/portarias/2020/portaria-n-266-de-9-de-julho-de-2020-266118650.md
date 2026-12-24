@@ -31,20 +31,268 @@ PAULO ROBERTO NUNES GUEDES
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05- Defesa Nacional</p></td><td><p>89.083.726</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>96.269.231</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>88.705.449</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>378.277</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>96.269.231</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05- Defesa Nacional</p></td><td><p>89.083.726</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>88.705.449</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>378.277</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>96.269.231</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0035- Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>402.277</p></td></tr><tr><td><p>3004- Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td><p>6012- Defesa Nacional</p></td><td><p>88.681.449</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>96.269.231</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>39000- Ministério da Infraestrutura</p></td><td><p>7.185.505</p></td></tr><tr><td><p>52000- Ministério da Defesa</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>96.269.231</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>96.269.231</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>96.269.231</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>89.083.726</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>89.083.726</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr></table>
+| ANEXO I | Crédito Suplementar |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 05- Defesa Nacional | 89.083.726 |
+| 26- Transporte | 7.185.505 |
+| TOTAL GERAL | 96.269.231 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122- Administração Geral | 88.705.449 |
+| 126- Tecnologia da Informação | 378.277 |
+| 781- Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 96.269.231 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 05- Defesa Nacional | 89.083.726 |
+| 122- Administração Geral | 88.705.449 |
+| 126- Tecnologia da Informação | 378.277 |
+| 26- Transporte | 7.185.505 |
+| 781- Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 96.269.231 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0035- Programa de Gestão e Manutenção das Empresas Estatais Federais | 402.277 |
+| 3004- Aviação Civil | 7.185.505 |
+| 6012- Defesa Nacional | 88.681.449 |
+| TOTAL GERAL | 96.269.231 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 39000- Ministério da Infraestrutura | 7.185.505 |
+| 52000- Ministério da Defesa | 89.083.726 |
+| TOTAL GERAL | 96.269.231 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 96.269.231 |
+| TOTAL GERAL | 96.269.231 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 89.083.726 |
+| 6.1.0.0.00.00 - Recursos Próprios | 89.083.726 |
+| 6.1.1.0.00.00 - Geração Própria | 89.083.726 |
+| TOTAL GERAL | 89.083.726 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>89.083.726</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 89.083.726 |
+| --- | --- |
 
-<table><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3004 - Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3004 - Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr></table>
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| --- | --- |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO I | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26 - Transporte | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781 - Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26 - Transporte | 7.185.505 |
+| 781- Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 3004 - Aviação Civil | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |
+| 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |
+| ANEXO I | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26 - Transporte | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781 - Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26 - Transporte | 7.185.505 |
+| 781- Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 3004 - Aviação Civil | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3004</p></td><td><p>Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 781</p></td><td><p>3004 157L</p></td><td><p>Adequação da Infraestrutura Aeroportuária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.185.505</p></td></tr><tr><td><p>26 781</p></td><td><p>3004 157L 0001</p></td><td><p>Adequação da Infraestrutura Aeroportuária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td><td><p>Aeroporto adequado (unidade): 1</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>88.705.449</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>378.277</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>89.083.726</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>88.705.449</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>378.277</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>402.277</p></td></tr><tr><td><p>6012 - Defesa Nacional</p></td><td><p>88.681.449</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>89.083.726</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>89.083.726</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3004 | Aviação Civil | 7.185.505 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 781 | 3004 157L | Adequação da Infraestrutura Aeroportuária |  |  |  |  |  |  | 7.185.505 |
+| 26 781 | 3004 157L 0001 | Adequação da Infraestrutura Aeroportuária - Nacional |  |  |  |  |  |  | 7.185.505 |
+|  |  | Aeroporto adequado (unidade): 1 | I | 4-INV | 2 | 90 | 0 | 495 | 7.185.505 |
+| TOTAL - INVESTIMENTOS | 7.185.505 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 89.083.726 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 88.705.449 |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 378.277 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 05 - Defesa Nacional | 89.083.726 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 88.705.449 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 378.277 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais | 402.277 |  |  |  |  |  |  |  |  |
+| 6012 - Defesa Nacional | 88.681.449 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON | 89.083.726 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 89.083.726 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 89.083.726 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 89.083.726 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 89.083.726 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 89.083.726 |  |  |  |  |  |  |  |  |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>88.705.449</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>378.277</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>05 - Defesa Nacional</p></td><td><p>89.083.726</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>88.705.449</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>378.277</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>402.277</p></td></tr><tr><td><p>6012 - Defesa Nacional</p></td><td><p>88.681.449</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>89.083.726</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>89.083.726</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>89.083.726</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 89.083.726 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |
+| ANEXO I | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 05 - Defesa Nacional | 89.083.726 |
+| TOTAL GERAL | 89.083.726 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122 - Administração Geral | 88.705.449 |
+| 126 - Tecnologia da Informação | 378.277 |
+| TOTAL GERAL | 89.083.726 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 05 - Defesa Nacional | 89.083.726 |
+| 122- Administração Geral | 88.705.449 |
+| 126- Tecnologia da Informação | 378.277 |
+| TOTAL GERAL | 89.083.726 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0035 - Programa de Gestão e Manutenção das Empresas Estatais Federais | 402.277 |
+| 6012 - Defesa Nacional | 88.681.449 |
+| TOTAL GERAL | 89.083.726 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 89.083.726 |
+| TOTAL GERAL | 89.083.726 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 89.083.726 |
+| 6.1.0.0.00.00 - Recursos Próprios | 89.083.726 |
+| 6.1.1.0.00.00 - Geração Própria | 89.083.726 |
+| TOTAL GERAL | 89.083.726 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>89.083.726</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0035</p></td><td><p>Programa de Gestão e Manutenção das Empresas Estatais Federais</p></td><td><p>402.277</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 122</p></td><td><p>0035 4101</p></td><td><p>Manutenção e Adequação de Bens Imóveis</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.500</p></td></tr><tr><td><p>05 122</p></td><td><p>0035 4101 0001</p></td><td><p>Manutenção e Adequação de Bens Imóveis - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.500</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>7.500</p></td></tr><tr><td><p>05 122</p></td><td><p>0035 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.500</p></td></tr><tr><td><p>05 122</p></td><td><p>0035 4102 0033</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.500</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>16.500</p></td></tr><tr><td><p>05 126</p></td><td><p>0035 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>378.277</p></td></tr><tr><td><p>05 126</p></td><td><p>0035 4103 0033</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>378.277</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>378.277</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>88.681.449</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 122</p></td><td><p>6012 15OZ</p></td><td><p>Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>88.681.449</p></td></tr><tr><td><p>05 122</p></td><td><p>6012 15OZ 0001</p></td><td><p>Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>88.681.449</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>88.681.449</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>89.083.726</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 89.083.726 |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0035 | Programa de Gestão e Manutenção das Empresas Estatais Federais | 402.277 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 122 | 0035 4101 | Manutenção e Adequação de Bens Imóveis |  |  |  |  |  |  | 7.500 |
+| 05 122 | 0035 4101 0001 | Manutenção e Adequação de Bens Imóveis - Nacional |  |  |  |  |  |  | 7.500 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 7.500 |
+| 05 122 | 0035 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 16.500 |
+| 05 122 | 0035 4102 0033 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - No Estado do Rio de Janeiro |  |  |  |  |  |  | 16.500 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 16.500 |
+| 05 126 | 0035 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 378.277 |
+| 05 126 | 0035 4103 0033 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - No Estado do Rio de Janeiro |  |  |  |  |  |  | 378.277 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 378.277 |
+| 6012 | Defesa Nacional | 88.681.449 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 122 | 6012 15OZ | Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT) |  |  |  |  |  |  | 88.681.449 |
+| 05 122 | 6012 15OZ 0001 | Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT) - Nacional |  |  |  |  |  |  | 88.681.449 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 88.681.449 |
+| TOTAL - INVESTIMENTOS | 89.083.726 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3004- Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>39000- Ministério da Infraestrutura</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr></table>
+| ANEXO II | Crédito Suplementar |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 26- Transporte | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 781- Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 26- Transporte | 7.185.505 |
+| 781- Transporte Aéreo | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 3004- Aviação Civil | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 39000- Ministério da Infraestrutura | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 7.185.505 |
+| TOTAL GERAL | 7.185.505 |
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3004 - Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>781 - Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>7.185.505</p></td></tr><tr><td><p>781- Transporte Aéreo</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>3004 - Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.185.505</p></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3004</p></td><td><p>Aviação Civil</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 781</p></td><td><p>3004 2041</p></td><td><p>Manutenção dos Sistemas de Proteção ao Voo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.185.505</p></td></tr><tr><td><p>26 781</p></td><td><p>3004 2041 0001</p></td><td><p>Manutenção dos Sistemas de Proteção ao Voo - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>7.185.505</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>7.185.505</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 781 - Transporte Aéreo | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 7.185.505 |  |  |  |  |  |  |  |  |
+| 781- Transporte Aéreo | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 3004 - Aviação Civil | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 781 - Transporte Aéreo | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 7.185.505 |  |  |  |  |  |  |  |  |
+| 781- Transporte Aéreo | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 3004 - Aviação Civil | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 7.185.505 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 7.185.505 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3004 | Aviação Civil | 7.185.505 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 26 781 | 3004 2041 | Manutenção dos Sistemas de Proteção ao Voo |  |  |  |  |  |  | 7.185.505 |
+| 26 781 | 3004 2041 0001 | Manutenção dos Sistemas de Proteção ao Voo - Nacional |  |  |  |  |  |  | 7.185.505 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 7.185.505 |
+| TOTAL - INVESTIMENTOS | 7.185.505 |  |  |  |  |  |  |  |  |

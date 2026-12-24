@@ -35,4 +35,7 @@ JUSCELINO FILHO
 
 RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Reuso de Canal</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BARROSO</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Dores de Campos/MG</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G07288</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MAR DE ESPANHA</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G07298</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Reuso de Canal | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MG | BARROSO | 30 (trinta) | Dores de Campos/MG | SEQ-G07288 |
+| MG | MAR DE ESPANHA | 38 (trinta e oito) | Não | SEQ-G07298 |

@@ -24,14 +24,22 @@ Publicado no DOU de 04.04.16.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Distribuidora Big Benn S/A</p> </td> <td> <p> </p> <p>83.754.234/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0272016, nome: SIG/6 Módulo POS, versão: 2.5, código MD5: 2850F774010FEE59CADC3C9B92DC7429 *SIG_POS_PDV</p> </td> </tr><tr><td> <p> </p> <p>Autobyte Comercio e Informática Ltda</p> </td> <td> <p> </p> <p>62.204.821/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0202016, nome: Autobyte PAF, versão: H6 TEFD, código MD5: 36933855649ED48D284F988686BFB141 *ATBTPAF</p> </td> </tr><tr><td> <p> </p> <p>Millennium Network Ltda</p> </td> <td> <p> </p> <p>73.831.265/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0352016, nome: Millennium PDV, versão: M16, código MD5: E2AF61C0490F6A65D7CEBB51C924BC60 *PDVBROWSER</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Distribuidora Big Benn S/A | 83.754.234/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL0272016, nome: SIG/6 Módulo POS, versão: 2.5, código MD5: 2850F774010FEE59CADC3C9B92DC7429 \*SIG\_POS\_PDV |
+| Autobyte Comercio e Informática Ltda | 62.204.821/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL0202016, nome: Autobyte PAF, versão: H6 TEFD, código MD5: 36933855649ED48D284F988686BFB141 \*ATBTPAF |
+| Millennium Network Ltda | 73.831.265/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL0352016, nome: Millennium PDV, versão: M16, código MD5: E2AF61C0490F6A65D7CEBB51C924BC60 \*PDVBROWSER |
 
 2\. Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>BEMASOFT INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>05.828.526-0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0032016, nome: BEMASOFT AUTOMAÇÃO COMERCIAL, versão: 2.2.200, código MD5:</p> <p>d017a877ae23976985ad7a462278c38</p> <p>*PAF_automação</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BEMASOFT INFORMÁTICA LTDA | 05.828.526-0001-88 | Laudo de Análise Funcional PAF-ECF número: UFG0032016, nome: BEMASOFT AUTOMAÇÃO COMERCIAL, versão: 2.2.200, código MD5:<br>d017a877ae23976985ad7a462278c38<br>\*PAF\_automação |
 
 3\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> Highsoft Sistemas Ltda</p> </td> <td> <p> </p> <p> 02.994.444/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0052016, nome:</p> <p> HSPAFECF Programa Aplicativo Fiscal, versão:  510.10, código MD5:</p> <p>9f82e829922359ae33ee7292087505d1</p> <p>HSPafECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Highsoft Sistemas Ltda | 02.994.444/0001-15 | Laudo de Análise Funcional PAF-ECF número: UNS0052016, nome:<br>HSPAFECF Programa Aplicativo Fiscal, versão: 510.10, código MD5:<br>9f82e829922359ae33ee7292087505d1<br>HSPafECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

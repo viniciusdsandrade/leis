@@ -27,7 +27,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 18: Departamento de Matemática - Processo nº 23071.907358/2022-62 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>BÁRBARA ALVIM MARQUES</p></td>      <td rowspan="1" colspan="1"><p>7,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA TASSI NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>7,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | BÁRBARA ALVIM MARQUES | 7,70 |
+| 2º | CAMILA TASSI NASCIMENTO | 7,36 |
 
 2 - Edital nº 28/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 21: Departamento de Música - Processo nº 23071.908344/2022-18 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ALINE PARREIRAS GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LARISSA DA COSTA NOVO</p></td>      <td rowspan="1" colspan="1"><p>8,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MICHELE IRMA SANTANA MANICA</p></td>      <td rowspan="1" colspan="1"><p>8,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ALINE PARREIRAS GONÇALVES | 8,63 |
+| 2º | LARISSA DA COSTA NOVO | 8,12 |
+| 3º | MICHELE IRMA SANTANA MANICA | 8,04 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

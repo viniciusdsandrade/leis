@@ -29,4 +29,6 @@ RICARDO FADEL RIHAN
 
 Projetos qualificados em caráter final:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Categoria aprovada</p></td><td><p>Valor aprovado pela Comissão</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td></tr><tr><td><p>on-1617246153</p></td><td><p>FICCIONALIZAR - Ficcionalização para Séries de Documentários para TV - LABs e Encontro com Players</p></td><td><p>BABA PRODUCOES CINEMATOGRAFICAS E ARTISTICAS LTDA - ME</p></td><td><p>PE</p></td><td><p>C. R$100.000,00 até R$200.000,00</p></td><td><p>R$ 120.000,00</p></td><td><p>9</p></td><td><p>6</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>20</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Categoria aprovada | Valor aprovado pela Comissão | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-1617246153 | FICCIONALIZAR - Ficcionalização para Séries de Documentários para TV - LABs e Encontro com Players | BABA PRODUCOES CINEMATOGRAFICAS E ARTISTICAS LTDA - ME | PE | C. R$100.000,00 até R$200.000,00 | R$ 120.000,00 | 9 | 6 | 0 | 2 | 3 | 20 |

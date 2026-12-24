@@ -27,18 +27,31 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MP Freitas Ltda</p> </td> <td> <p>02.830.322/0001-93</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0012016, nome: Sismille PDV, versão: 5.0, código MD-5:</p> <p>E94FED45B36CEF4CCE90AE4169B85CF1</p> <p>* CAIXA</p> </td> </tr><tr><td> <p>VVS Sistemas Comercio e Serviços de Informática Ltda</p> </td> <td> <p>06.022.681/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2492015, nome: C-Plus PDV, versão: 1.0.11.0, código MD-5:</p> <p>A178F3E7DDF473A4E7FDEF7EF00DA708 *CPLUSPDV</p> </td> </tr><tr><td> <p>Procfit Gestão Orientada a Processos Ltda</p> </td> <td> <p>09.067.820/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0082016, nome: Point Of Sales For Linux, versão: 2.0.0, código MD-5:</p> <p>45D19B3C802D531C8AE104CA689B7289 *ERPM_PDV</p> </td> </tr><tr><td> <p>Procfit Gestao Orientada a Processos Ltda</p> </td> <td> <p>09.067.820/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0092016, nome: POINT OF SALES, versão: 1.085.000, código MD-5:</p> <p>36EE73253E074D90D98079CAE7EAE38D *ERPM_PDV</p> </td> </tr><tr><td> <p>Danilo Caetano Borges 01755533195</p> </td> <td> <p>14.477.824/0001-61</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL1792015, nome: Siga3 Gestor, versão: 1.02, código MD-5:</p> <p>4492e5349143540258df56f3a818c5c9</p> <p>* PDV</p> </td> </tr><tr><td> <p>Mhacker Consultoria e Auditoria de Sistemas Ltda</p> </td> <td> <p>01.112.035/0001-85</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0042016, nome: Stock Total ECF, versão: 10.0, código MD-5:</p> <p>A58B2A30697BB7320E12627D1E7E4816</p> <p>* CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MP Freitas Ltda | 02.830.322/0001-93 | Laudo de Análise Funcional de PAF-ECF número: POL0012016, nome: Sismille PDV, versão: 5.0, código MD-5:<br>E94FED45B36CEF4CCE90AE4169B85CF1<br>\* CAIXA |
+| VVS Sistemas Comercio e Serviços de Informática Ltda | 06.022.681/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL2492015, nome: C-Plus PDV, versão: 1.0.11.0, código MD-5:<br>A178F3E7DDF473A4E7FDEF7EF00DA708 \*CPLUSPDV |
+| Procfit Gestão Orientada a Processos Ltda | 09.067.820/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL0082016, nome: Point Of Sales For Linux, versão: 2.0.0, código MD-5:<br>45D19B3C802D531C8AE104CA689B7289 \*ERPM\_PDV |
+| Procfit Gestao Orientada a Processos Ltda | 09.067.820/0001-75 | Laudo de Análise Funcional de PAF-ECF número POL0092016, nome: POINT OF SALES, versão: 1.085.000, código MD-5:<br>36EE73253E074D90D98079CAE7EAE38D \*ERPM\_PDV |
+| Danilo Caetano Borges 01755533195 | 14.477.824/0001-61 | Laudo de Análise Funcional de PAF-ECF número POL1792015, nome: Siga3 Gestor, versão: 1.02, código MD-5:<br>4492e5349143540258df56f3a818c5c9<br>\* PDV |
+| Mhacker Consultoria e Auditoria de Sistemas Ltda | 01.112.035/0001-85 | Laudo de Análise Funcional de PAF-ECF número POL0042016, nome: Stock Total ECF, versão: 10.0, código MD-5:<br>A58B2A30697BB7320E12627D1E7E4816<br>\* CAIXA |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>OKI Brasil Industria e Comercio de Produtos e Tecnologia em Automação S.A</p> </td> <td> <p>16.564.682.0028-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número INA0012016, nome: SAC C&amp;A, versão: 11.0 R03, código MD-5:</p> <p>a33ab202532550db8e5f90d65bda07ac</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| OKI Brasil Industria e Comercio de Produtos e Tecnologia em Automação S.A | 16.564.682.0028-15 | Laudo de Análise Funcional de PAF-ECF número INA0012016, nome: SAC C&amp;A, versão: 11.0 R03, código MD-5:<br>a33ab202532550db8e5f90d65bda07ac |
 
 3\. Pontifícia Universidade católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Linx Sistemas e Consultoria LTDA.</p> <p> </p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número PRS0012016, nome:SELLER PDV, versão: 7.02.4000, código MD-5:</p> <p>Bb18adc4521e5a0ad8b8816836ed8616</p> <p>*Pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria LTDA. | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número PRS0012016, nome:SELLER PDV, versão: 7.02.4000, código MD-5:<br>Bb18adc4521e5a0ad8b8816836ed8616<br>\*Pdv |
 
 4\. Instituto de Tecnologia d Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Softecsul Tecnologia Ltda - EPP</p> </td> <td> <p>73.922.916/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0012016, nome: Company, versão: 8.11.0.0, código MD-5:</p> <p>C6cae26ea9f692f646d8f817ca1c6cf5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softecsul Tecnologia Ltda - EPP | 73.922.916/0001-72 | Laudo de Análise Funcional de PAF-ECF número TEC0012016, nome: Company, versão: 8.11.0.0, código MD-5:<br>C6cae26ea9f692f646d8f817ca1c6cf5 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

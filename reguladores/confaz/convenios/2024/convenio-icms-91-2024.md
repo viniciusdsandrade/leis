@@ -33,7 +33,27 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>Vacina BCG</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina BCG</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>Vacina contra Febre Amarela</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina contra Febre Amarela</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>Vacina contra Haemóphilus</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina contra Haemóphilus</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>Vacina contra Hepatite B</p> </td> <td> <p>3002.41.23</p> </td> <td> <p>Vacina contra Hepatite B</p> </td> <td> <p>3002.41.23</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>Vacina contra Influenza</p> </td> <td> <p>3002.41.21</p> </td> <td> <p>Vacina contra Influenza</p> </td> <td> <p>3002.41.21</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>Vacina contra Poliomielite</p> </td> <td> <p>3002.41.22</p> </td> <td> <p>Vacina contra Poliomielite</p> </td> <td> <p>3002.41.22</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>Vacina contra Raiva Canina</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina contra Raiva Canina</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>Vacina contra Raiva Vero</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina contra Raiva Vero</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>Vacina Dupla Adulto</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina Dupla Adulto</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>Vacina Dupla Infantil</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina Dupla Infantil</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>Vacina Tetravalente</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacina Tetravalente</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>Vacina Tríplice DPT</p> </td> <td> <p>3002.41.27</p> </td> <td> <p>Vacina Tríplice DPT</p> </td> <td> <p>3002.41.27</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>Vacina Tríplice Viral</p> </td> <td> <p>3002.41.26</p> </td> <td> <p>Vacina Tríplice Viral</p> </td> <td> <p>3002.41.26</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>Vacinas - Outras vacinas para medicina humana</p> </td> <td> <p>3002.41.29</p> </td> <td> <p>Vacinas - Outras vacinas para medicina humana</p> </td> <td> <p>3002.41.29</p> </td> </tr><tr><td rowspan="3"> <p>135</p> </td> <td rowspan="3"> <p>Fosfato de Oseltamivir</p> </td> <td rowspan="3"> <p>2924.29.49</p> </td> <td> <p>Fosfato de Oseltamivir 30 mg - cápsula dura ou cápsula gelatinosa dura</p> </td> <td rowspan="3"> <p>3003.90.59/</p> <p>3004.90.49</p> </td> </tr><tr><td> <p>Fosfato de Oseltamivir 45 mg - cápsula dura ou cápsula gelatinosa dura</p> </td> </tr><tr><td> <p>Fosfato de Oseltamivir 75 mg - cápsula dura ou cápsula gelatinosa dura</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>121</td><td>Vacina BCG</td><td>3002.41.29</td><td>Vacina BCG</td><td>3002.41.29</td></tr>
+<tr><td>122</td><td>Vacina contra Febre Amarela</td><td>3002.41.29</td><td>Vacina contra Febre Amarela</td><td>3002.41.29</td></tr>
+<tr><td>123</td><td>Vacina contra Haemóphilus</td><td>3002.41.29</td><td>Vacina contra Haemóphilus</td><td>3002.41.29</td></tr>
+<tr><td>124</td><td>Vacina contra Hepatite B</td><td>3002.41.23</td><td>Vacina contra Hepatite B</td><td>3002.41.23</td></tr>
+<tr><td>125</td><td>Vacina contra Influenza</td><td>3002.41.21</td><td>Vacina contra Influenza</td><td>3002.41.21</td></tr>
+<tr><td>126</td><td>Vacina contra Poliomielite</td><td>3002.41.22</td><td>Vacina contra Poliomielite</td><td>3002.41.22</td></tr>
+<tr><td>127</td><td>Vacina contra Raiva Canina</td><td>3002.41.29</td><td>Vacina contra Raiva Canina</td><td>3002.41.29</td></tr>
+<tr><td>128</td><td>Vacina contra Raiva Vero</td><td>3002.41.29</td><td>Vacina contra Raiva Vero</td><td>3002.41.29</td></tr>
+<tr><td>129</td><td>Vacina Dupla Adulto</td><td>3002.41.29</td><td>Vacina Dupla Adulto</td><td>3002.41.29</td></tr>
+<tr><td>130</td><td>Vacina Dupla Infantil</td><td>3002.41.29</td><td>Vacina Dupla Infantil</td><td>3002.41.29</td></tr>
+<tr><td>131</td><td>Vacina Tetravalente</td><td>3002.41.29</td><td>Vacina Tetravalente</td><td>3002.41.29</td></tr>
+<tr><td>132</td><td>Vacina Tríplice DPT</td><td>3002.41.27</td><td>Vacina Tríplice DPT</td><td>3002.41.27</td></tr>
+<tr><td>133</td><td>Vacina Tríplice Viral</td><td>3002.41.26</td><td>Vacina Tríplice Viral</td><td>3002.41.26</td></tr>
+<tr><td>134</td><td>Vacinas - Outras vacinas para medicina humana</td><td>3002.41.29</td><td>Vacinas - Outras vacinas para medicina humana</td><td>3002.41.29</td></tr>
+<tr><td rowspan="3">135</td><td rowspan="3">Fosfato de Oseltamivir</td><td rowspan="3">2924.29.49</td><td>Fosfato de Oseltamivir 30 mg - cápsula dura ou cápsula gelatinosa dura</td><td rowspan="3">3003.90.59/<br>3004.90.49</td></tr>
+<tr><td>Fosfato de Oseltamivir 45 mg - cápsula dura ou cápsula gelatinosa dura</td></tr>
+<tr><td>Fosfato de Oseltamivir 75 mg - cápsula dura ou cápsula gelatinosa dura</td></tr>
+</table>
 
 ”.
 
@@ -41,7 +61,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>275</p> </td> <td> <p>Cladribina</p> </td> <td> <p>2934.99.99</p> </td> <td> <p>Cladribina - 10 mg - comprimido</p> </td> <td> <p>3004.90.79</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>275</td><td>Cladribina</td><td>2934.99.99</td><td>Cladribina - 10 mg - comprimido</td><td>3004.90.79</td></tr>
+</table>
 
 ”.
 

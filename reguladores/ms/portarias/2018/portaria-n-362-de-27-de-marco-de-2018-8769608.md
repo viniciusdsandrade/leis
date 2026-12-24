@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 16 PR 01</p></td></tr><tr><td><p>II - Denominação: PUC PR Campus Curitiba - Associação Paranaense de Cultura</p></td></tr><tr><td><p>III - CNPJ: 76.659.820/0003-13</p><p>IV - CNES: 0015482</p><p>V - Endereço: Rua Imaculada Conceição, n° 1.155, Bairro: Prado Velho, Curitiba/PR, CEP: 80.215-901.</p></td></tr></table>
+I - Nº do SNT 3 51 16 PR 01
+
+II - Denominação: PUC PR Campus Curitiba - Associação Paranaense de Cultura
+
+III - CNPJ: 76.659.820/0003-13
+
+IV - CNES: 0015482
+
+V - Endereço: Rua Imaculada Conceição, n° 1.155, Bairro: Prado Velho, Curitiba/PR, CEP: 80.215-901.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

@@ -213,7 +213,13 @@ X – o Anexo III:
 
 **MODELO DE RELATÓRIO DE CONTROLE DE ESTOQUE DE GÁS NATURAL NÃO PROCESSADO DOS DEMAIS AUTORES DA ENCOMENDA AUTORIZADOS**
 
-<table><tbody><tr><td> <p>LOGO</p> </td> <td> <p>Nome/Razão Social</p> </td> <td colspan="2"> <p>RELATÓRIO DE BALANÇO ENERGÉTICO DE GÁS NATURAL NÃO PROCESSADO REMETIDO PARA INDUSTRIALIZAÇÃO</p> <p>AJUSTE SINIEF 01/21 – ANEXO IV</p> <p>DEMAIS AUTORES DA ENCOMENDA AUTORIZADOS</p> <p>COMPETÊNCIA: XX/XXXX</p> </td> <td> <p> </p> </td> <td></td> </tr><tr><td rowspan="3"> <p>EMPRESA</p> </td> <td rowspan="3"> <p>ESTADO</p> </td> <td rowspan="2"> <p>OPERAÇÕES DE COMPRA E VENDA</p> </td> <td rowspan="2"> <p>REMESSA PARA INDUSTRIALIZAÇÃO</p> </td> <td> <p> </p> </td> <td></td> </tr><tr><td></td> <td></td> </tr><tr><td> <p>MMBTU</p> </td> <td> <p>MMBTU</p> </td> <td></td> <td></td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td>LOGO</td><td>Nome/Razão Social</td><td colspan="2">RELATÓRIO DE BALANÇO ENERGÉTICO DE GÁS NATURAL NÃO PROCESSADO REMETIDO PARA INDUSTRIALIZAÇÃO<br>AJUSTE SINIEF 01/21 – ANEXO IV<br>DEMAIS AUTORES DA ENCOMENDA AUTORIZADOS<br>COMPETÊNCIA: XX/XXXX</td><td></td><td></td></tr>
+<tr><td rowspan="3">EMPRESA</td><td rowspan="3">ESTADO</td><td rowspan="2">OPERAÇÕES DE COMPRA E VENDA</td><td rowspan="2">REMESSA PARA INDUSTRIALIZAÇÃO</td><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>MMBTU</td><td>MMBTU</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ”.
 

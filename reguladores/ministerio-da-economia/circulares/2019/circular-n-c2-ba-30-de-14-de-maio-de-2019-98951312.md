@@ -21,6 +21,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉ
 
 Adicionalmente, decide tornar públicos o prazo para manifestações acerca da Nota Técnica SDCOM no13/2019 e o novo prazo para expedição, pela SDCOM, do parecer de determinação final:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações acerca da Nota Técnica SDCOM n o 13/2019</p></td><td><p>3 de junho de 2019</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final</p></td><td><p>24 de junho de 2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 62 | Encerramento do prazo para apresentação das manifestações acerca da Nota Técnica SDCOM n o 13/2019 | 3 de junho de 2019 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 24 de junho de 2019 |
 
 HERLON ALVES BRANDÃO

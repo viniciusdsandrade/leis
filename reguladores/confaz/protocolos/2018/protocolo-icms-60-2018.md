@@ -27,6 +27,8 @@ P R O T O C O L O
 
 **Cláusula primeira** Fica alterado o item 14 do Anexo Único do Protocolo ICMS 98/09, de 23 de julho de 2009, que passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p></p> <p> </p> </td> <td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>14</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós, incluídos os compactos</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| 14 | 3304.91.00 | Pós, incluídos os compactos |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.

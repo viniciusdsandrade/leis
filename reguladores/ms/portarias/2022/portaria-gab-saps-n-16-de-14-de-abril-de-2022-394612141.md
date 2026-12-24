@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000010824/2018-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.462.502-XX</p></td>      <td rowspan="1" colspan="1"><p>ÉRICO ROBERTO ROCHA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>1200382</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>BUJARI</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000010824/2018-56 | XXX.462.502-XX | ÉRICO ROBERTO ROCHA DE SOUZA | 1200382 | AC | BUJARI |

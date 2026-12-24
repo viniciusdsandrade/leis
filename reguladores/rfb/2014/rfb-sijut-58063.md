@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58063/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58063/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58063"
-sha256_texto: "80eb987e7c091b1535464275ec08f6afc29eb7f7a81540d741f942d17bdf178d"
+sha256_texto: "4f2e3ba198a792001437c32bcefc4edaba69b5d77242520a749eab042c8ac759"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOB nº 12, de 7 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOBRAL-CE no uso das atribuições co
 
 **Art. 1.º** Fica concedido à pessoa jurídica BENDIZ INDUSTRIA DE BEBIDAS LTDA, estabelecida na ROD CE 179, 380, DISTRITO INDUSTRIAL, SOBRAL-CE, CEP: 62.010-970, inscrita no CNPJ sob n.º 18.754.559/0001-72, o Registro Especial, previsto no art.1.º, §6º, do Decreto-Lei nº1.593/1977, com a redação dada pela Lei n.º 10.833, de 29 de dezembro de 2003, c/c os arts. 1º ao 13, da supracitada Instrução Normativa, sob o n.º03103/004 como ENGARRAFADOR do produto a seguir descrito:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Preço  			de Venda (R$)</p>  		</td>  		<td>  			<p>Tipo  			Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoolica Mista com zimbro</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Zinebra  			Galia</p>  		</td>  		<td>  			<p>1,25</p>  		</td>  		<td>  			<p>Vidro</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Classificação Fiscal | Marca Comercial | Preço de Venda (R$) | Tipo Recipiente | Capacidade Recipiente |
+| --- | --- | --- | --- | --- | --- |
+| Bebida Alcoolica Mista com zimbro | 2208.90.00 | Zinebra Galia | 1,25 | Vidro | 960 ml |
 
 **Art. 2.º** O Registro Especial conferido por este ato refere-se somente ao estabelecimento acima, sendo especifíco por tipo de atividade desenvolvida. Sua extensão a outros estabelecimentos da empresa dependerá de novo ato concessivo, junto à Delegacia ou Inspetoria da Receita Federal de jurisdição correspondente;
 

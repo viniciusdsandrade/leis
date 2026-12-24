@@ -37,6 +37,8 @@ Medidas corretivas e respectivos prazos relacionados a descumprimentos de nature
 
 Tabela 1: Medidas corretivas e prazos para saneamento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Item/Trecho</p></td>      <td rowspan="1" colspan="1"><p>Obrigação</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Trecho Engenheiro Bhering - Varginha</p></td>      <td rowspan="1" colspan="1"><p>Recapacitação para a circulação de veículos ferroviários de inspeção com capacidade máxima de 18 toneladas por eixo e velocidade máxima autorizada de 25 km/h, conforme parâmetros de via permanente.</p></td>      <td rowspan="1" colspan="1"><p>Suspenso até a aprovação do relatório final da Audiência Pública nº 12/2020, realizada com vistas a colher sugestões para o aprimoramento dos estudos efetivados para a prorrogação do contrato da Concessionária Ferrovia Centro-Atlântica S/A.</p></td>     </tr>    </tbody>   </table>
+| Item | Item/Trecho | Obrigação | Prazo |
+| --- | --- | --- | --- |
+| 12 | Trecho Engenheiro Bhering - Varginha | Recapacitação para a circulação de veículos ferroviários de inspeção com capacidade máxima de 18 toneladas por eixo e velocidade máxima autorizada de 25 km/h, conforme parâmetros de via permanente. | Suspenso até a aprovação do relatório final da Audiência Pública nº 12/2020, realizada com vistas a colher sugestões para o aprimoramento dos estudos efetivados para a prorrogação do contrato da Concessionária Ferrovia Centro-Atlântica S/A. |
 
 " (NR)

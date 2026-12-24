@@ -31,7 +31,10 @@ Parágrafo Único: A critério do Ibama, poderão ser convidados a participar da
 
 **Art.3º** Divulgar modelo de pauta das reuniões organizadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Nº processo Ibama</p></td>      <td rowspan="1" colspan="1"><p>Empreendedor</p></td>      <td rowspan="1" colspan="1"><p>Órgão Demandado</p></td>      <td rowspan="1" colspan="1"><p>Nº Ofício Ibama com a Demanda</p></td>      <td rowspan="1" colspan="1"><p>Demanda</p></td>      <td rowspan="1" colspan="1"><p>Prazo Legal/Normativo</p></td>      <td rowspan="1" colspan="1"><p>Encaminhamentos / Deliberações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº | Empreendimento | Nº processo Ibama | Empreendedor | Órgão Demandado | Nº Ofício Ibama com a Demanda | Demanda | Prazo Legal/Normativo | Encaminhamentos / Deliberações |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |  |
 
 **Art. 4º** Divulgar agenda anual, ano 2023, das reuniões a serem conduzidas pelo Ibama para articulação institucional no âmbito do processo de licenciamento ambiental federal:
 

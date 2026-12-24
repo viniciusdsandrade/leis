@@ -25,7 +25,10 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Acrescentar ao Anexo Único do Ato COTEPE/ICMS 50/13, de 21 de novembro 2013, a seguinte pessoa beneficiada:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p><strong>NOME</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Japan Football Association</p> </td> <td> <p>19.940.382/0001-61</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Deutscher Fubball-Bund E.V.</p> </td> <td> <p>19.924.538/0001-10</p> </td> </tr></tbody></table>
+|  | **NOME** | **CNPJ** |
+| --- | --- | --- |
+| 17 | Japan Football Association | 19.940.382/0001-61 |
+| 18 | Deutscher Fubball-Bund E.V. | 19.924.538/0001-10 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

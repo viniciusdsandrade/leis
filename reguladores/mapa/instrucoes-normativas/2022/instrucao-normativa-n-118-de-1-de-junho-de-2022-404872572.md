@@ -137,7 +137,12 @@ VIII - licença para tratar de interesses particulares.
 
 Tabela 1 - Fator Produtividade e Comportamento no Trabalho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONCEITOS</p></td>      <td rowspan="1" colspan="1"><p>DEFINIÇÃO DOS CONCEITOS</p></td>      <td rowspan="1" colspan="1"><p>NOTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R = Raramente</p></td>      <td rowspan="1" colspan="1"><p>Sem rendimento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E = Esporadicamente</p></td>      <td rowspan="1" colspan="1"><p>Abaixo do exigido</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P = Periodicamente</p></td>      <td rowspan="1" colspan="1"><p>Conforme o exigido</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F = Frequentemente</p></td>      <td rowspan="1" colspan="1"><p>Acima do exigido</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| CONCEITOS | DEFINIÇÃO DOS CONCEITOS | NOTAS |
+| --- | --- | --- |
+| R = Raramente | Sem rendimento | 1 |
+| E = Esporadicamente | Abaixo do exigido | 2 |
+| P = Periodicamente | Conforme o exigido | 3 |
+| F = Frequentemente | Acima do exigido | 4 |
 
 **Parágrafo único.** O avaliador deverá, obrigatoriamente, justificar sempre que atribuir ao avaliado os conceitos "R" ou "F".
 
@@ -155,7 +160,23 @@ Tabela 1 - Fator Produtividade e Comportamento no Trabalho
 
 Tabela 2 - Tempo de Serviço no Cargo\* Tabela 3 - Tempo de Serviço no Incra\*
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TEMPO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TEMPO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 01 até 02 anos</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De 01 até 02 anos</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 02 anos até 04 anos</p></td>      <td rowspan="1" colspan="1"><p>3,29</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 02 anos até 04 anos</p></td>      <td rowspan="1" colspan="1"><p>3,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 04 anos até 06 anos</p></td>      <td rowspan="1" colspan="1"><p>4,57</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 04 anos até 06 anos</p></td>      <td rowspan="1" colspan="1"><p>4,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 06 anos até 08 anos</p></td>      <td rowspan="1" colspan="1"><p>5,86</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 06 anos até 08 anos</p></td>      <td rowspan="1" colspan="1"><p>5,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 08 anos até 10 anos</p></td>      <td rowspan="1" colspan="1"><p>7,15</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 08 anos até 10 anos</p></td>      <td rowspan="1" colspan="1"><p>7,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 10 anos até 12 anos</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 10 anos até 12 anos</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 12 anos até 14 anos</p></td>      <td rowspan="1" colspan="1"><p>9,73</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 12 anos até 14 anos</p></td>      <td rowspan="1" colspan="1"><p>9,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 14 anos até 16 anos</p></td>      <td rowspan="1" colspan="1"><p>11,02</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 14 anos até 16 anos</p></td>      <td rowspan="1" colspan="1"><p>11,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 16 anos até 18 anos</p></td>      <td rowspan="1" colspan="1"><p>12,31</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 16 anos até 18 anos</p></td>      <td rowspan="1" colspan="1"><p>12,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 18 anos até 20 anos</p></td>      <td rowspan="1" colspan="1"><p>13,60</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 18 anos até 20 anos</p></td>      <td rowspan="1" colspan="1"><p>13,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 20 anos até 22 anos</p></td>      <td rowspan="1" colspan="1"><p>14,89</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 20 anos até 22 anos</p></td>      <td rowspan="1" colspan="1"><p>14,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 22 anos até 24 anos</p></td>      <td rowspan="1" colspan="1"><p>16,18</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 22 anos até 24 anos</p></td>      <td rowspan="1" colspan="1"><p>16,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 24 anos até 26 anos</p></td>      <td rowspan="1" colspan="1"><p>17,47</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 24 anos até 26 anos</p></td>      <td rowspan="1" colspan="1"><p>17,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 26 anos até 28 anos</p></td>      <td rowspan="1" colspan="1"><p>18,76</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 26 anos até 28 anos</p></td>      <td rowspan="1" colspan="1"><p>18,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 28 anos</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais de 28 anos</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>    </tbody>   </table>
+| TEMPO | PONTOS | TEMPO | PONTOS |
+| --- | --- | --- | --- |
+| De 01 até 02 anos | 2,00 | De 01 até 02 anos | 2,00 |
+| Mais de 02 anos até 04 anos | 3,29 | Mais de 02 anos até 04 anos | 3,29 |
+| Mais de 04 anos até 06 anos | 4,57 | Mais de 04 anos até 06 anos | 4,57 |
+| Mais de 06 anos até 08 anos | 5,86 | Mais de 06 anos até 08 anos | 5,86 |
+| Mais de 08 anos até 10 anos | 7,15 | Mais de 08 anos até 10 anos | 7,15 |
+| Mais de 10 anos até 12 anos | 8,44 | Mais de 10 anos até 12 anos | 8,44 |
+| Mais de 12 anos até 14 anos | 9,73 | Mais de 12 anos até 14 anos | 9,73 |
+| Mais de 14 anos até 16 anos | 11,02 | Mais de 14 anos até 16 anos | 11,02 |
+| Mais de 16 anos até 18 anos | 12,31 | Mais de 16 anos até 18 anos | 12,31 |
+| Mais de 18 anos até 20 anos | 13,60 | Mais de 18 anos até 20 anos | 13,60 |
+| Mais de 20 anos até 22 anos | 14,89 | Mais de 20 anos até 22 anos | 14,89 |
+| Mais de 22 anos até 24 anos | 16,18 | Mais de 22 anos até 24 anos | 16,18 |
+| Mais de 24 anos até 26 anos | 17,47 | Mais de 24 anos até 26 anos | 17,47 |
+| Mais de 26 anos até 28 anos | 18,76 | Mais de 26 anos até 28 anos | 18,76 |
+| Mais de 28 anos | 20,00 | Mais de 28 anos | 20,00 |
 
 \* A contagem terá início a partir da data em que o servidor entrou em exercício.
 
@@ -163,7 +184,12 @@ Tabela 2 - Tempo de Serviço no Cargo\* Tabela 3 - Tempo de Serviço no Incra\*
 
 Tabela 4 - Pontuação - Fatores Produtividade e Comportamento no Trabalho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÉDIA DAS NOTAS</p></td>      <td rowspan="1" colspan="1"><p>PONTOS (PA)* (para cada fator)</p></td>      <td rowspan="1" colspan="1"><p>PONTOS (para cada indicador do fator Produtividade)</p></td>      <td rowspan="1" colspan="1"><p>PONTOS (para cada indicador do fator Comportamento no Trabalho)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual a 1</p></td>      <td rowspan="1" colspan="1"><p>4,00</p></td>      <td rowspan="1" colspan="1"><p>2,000</p></td>      <td rowspan="1" colspan="1"><p>0,800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 1 até 2</p></td>      <td rowspan="1" colspan="1"><p>12,67</p></td>      <td rowspan="1" colspan="1"><p>6,335</p></td>      <td rowspan="1" colspan="1"><p>2,534</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 2 até 3</p></td>      <td rowspan="1" colspan="1"><p>21,34</p></td>      <td rowspan="1" colspan="1"><p>10,670</p></td>      <td rowspan="1" colspan="1"><p>4,268</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 3 até 4</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>      <td rowspan="1" colspan="1"><p>15,000</p></td>      <td rowspan="1" colspan="1"><p>6,000</p></td>     </tr>    </tbody>   </table>
+| MÉDIA DAS NOTAS | PONTOS (PA)\* (para cada fator) | PONTOS (para cada indicador do fator Produtividade) | PONTOS (para cada indicador do fator Comportamento no Trabalho) |
+| --- | --- | --- | --- |
+| Igual a 1 | 4,00 | 2,000 | 0,800 |
+| Acima de 1 até 2 | 12,67 | 6,335 | 2,534 |
+| Acima de 2 até 3 | 21,34 | 10,670 | 4,268 |
+| Acima de 3 até 4 | 30,00 | 15,000 | 6,000 |
 
 \* Progressão Aritmética com variação de 08,67
 
@@ -171,7 +197,13 @@ Tabela 4 - Pontuação - Fatores Produtividade e Comportamento no Trabalho
 
 Tabela 5 - Fatores de Avaliação de Desempenho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FATORES</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>      <td rowspan="1" colspan="1"><p>Nº MÁXIMO DE PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Produtividade</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Comportamento no Trabalho</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Tempo de Serviço no Cargo</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Tempo de Serviço no Incra</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| FATORES | % | Nº MÁXIMO DE PONTOS |
+| --- | --- | --- |
+| I - Produtividade | 30 | 30 |
+| II - Comportamento no Trabalho | 30 | 30 |
+| III - Tempo de Serviço no Cargo | 20 | 20 |
+| IV - Tempo de Serviço no Incra | 20 | 20 |
+| TOTAL | 100 | 100 |
 
 **Art. 14.** A Coordenação-Geral de Gestão de Pessoas divulgará a relação final dos servidores promovidos, cujo efeito financeiro será a partir de 1° de abril, conforme estabelecido no art. 4°.
 
@@ -189,9 +221,19 @@ GERALDO JOSÉ DA CÂMARA FERREIRA DE MELO FILHO
 
 FICHA DE AVALIAÇÃO DE PESSOAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>      <td rowspan="1" colspan="3"><p>INTERSTÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO-EMPREGO:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOTAÇÃO:</p></td>      <td rowspan="1" colspan="1"><p>CLASSE:</p></td>      <td rowspan="1" colspan="1"><p>PADRÃO</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>MATRÍCULA:</td><td colspan="3">INTERSTÍCIO:</td></tr>
+<tr><td colspan="4">NOME:</td></tr>
+<tr><td>CARGO-EMPREGO:</td><td colspan="3"></td></tr>
+<tr><td>LOTAÇÃO:</td><td>CLASSE:</td><td>PADRÃO</td><td>UF:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO P/ FATORES I E II</p><p>R=RARAMENTE, E=ESPORADICAMENTE, P=PERIODICAMENTE, F=REQUENTEMENTE</p><p>OBS: JUSTIFICAR SEMPRE QUE OCORRER PONTUAÇÃO "R" OU "F"</p></td>     </tr>    </tbody>   </table>
+PONTUAÇÃO P/ FATORES I E II
+
+R=RARAMENTE, E=ESPORADICAMENTE, P=PERIODICAMENTE, F=REQUENTEMENTE
+
+OBS: JUSTIFICAR SEMPRE QUE OCORRER PONTUAÇÃO "R" OU "F"
 
 I) FATOR PRODUTIVIDADE
 

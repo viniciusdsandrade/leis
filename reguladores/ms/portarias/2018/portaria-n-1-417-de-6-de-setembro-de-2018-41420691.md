@@ -31,7 +31,10 @@ Considerando a Resolução CIB/TO n° 105/2018, de 09 de maio de 2018 e a Resolu
 
 **Art. 1º** Fica remanejado recursos do limite financeiro da Média e Alta Complexidade - MAC do estado do Tocantins, para o limite financeiro - MAC do município de Goiânia-GO, no montante anual de R$ 1.200.000,00 (um milhão e duzentos mil reais), conforme detalhamento no quadro a seguir:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>170000</p></td><td></td><td><p>Gestão Estadual do Tocantins - TO</p></td><td><p>(1.200.000,00)</p></td></tr><tr><td><p>520870</p></td><td></td><td><p>Gestão Municipal de Goiânia - GO</p></td><td><p>1.200.000,00</p></td></tr></table>
+| CÓDIGO | MUNICÍPIO | VALOR ANUAL |
+| --- | --- | --- |
+| 170000 | Gestão Estadual do Tocantins - TO | (1.200.000,00) |
+| 520870 | Gestão Municipal de Goiânia - GO | 1.200.000,00 |
 
 **§ 1º** O remanejamento de recursos de que trata este art. 1º corresponde a pactuação interestadual da Programação Assistencial e será efetuado a partir da 4° parcela de 2018 até a 3° parcela de 2019, sendo transferido ao Fundo Municipal de Saúde de Goiânia em parcelas mensais de 1/12 (um doze avos) do valor anual pactuado.
 

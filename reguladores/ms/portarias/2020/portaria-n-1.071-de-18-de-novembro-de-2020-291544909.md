@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação Coordenação-Geral de Gestão de Si
 
 **Art. 1º** Fica alterado, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o procedimento 01.01.01.009-5 "PREVENÇÃO AO COVID-19 NAS ESCOLAS", conforme se seguem.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.01.009-5 PREVENÇÃO AO COVID-19 NAS ESCOLAS</p></td>      <td rowspan="1" colspan="1"><p>Incluir CBO : 515105 e 232120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Incluir Categoria de CBO: 1312, 2212, 2241, 2252, 2263,3222 e 3224</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÕES |
+| --- | --- |
+| 01.01.01.009-5 PREVENÇÃO AO COVID-19 NAS ESCOLAS | Incluir CBO : 515105 e 232120 |
+|  | Incluir Categoria de CBO: 1312, 2212, 2241, 2252, 2263,3222 e 3224 |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde (CGSI/DRAC/SAES) a adoção das providências necessárias no sentido de adequar a Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, no Sistema de Gerenciamento /SIGTAP e o Repositório de Terminologias em Saúde-RTS com vistas a implantar as alterações definidas por esta Portaria.
 

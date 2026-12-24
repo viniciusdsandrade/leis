@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional – PAF – ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Ponteware  Software Ltda      </p><p></p>            </td>   <td>    <p>           00.243.582/0001-37      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5292010, nome: ECFMAX, versão:  1.0.0.0, código MD-5: 742BB36F13931AA4E13E93298D0B8212 *ECFMAX      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ponteware Software Ltda | 00.243.582/0001-37 | Laudo de Análise Funcional de PAF-ECF número POL5292010, nome: ECFMAX, versão: 1.0.0.0, código MD-5: 742BB36F13931AA4E13E93298D0B8212 \*ECFMAX |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

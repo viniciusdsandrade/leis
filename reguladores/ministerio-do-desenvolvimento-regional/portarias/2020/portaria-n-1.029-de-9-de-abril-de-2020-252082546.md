@@ -21,11 +21,19 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>ES</p></td><td><p>São Mateus</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>11.367</p></td><td><p>31/03/2020</p></td><td><p>59051.008393/2020-07</p></td></tr><tr><td><p>RN</p></td><td><p>Mossoró</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>5631</p></td><td><p>23/03/2020</p></td><td><p>59051.008392/2020-54</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| ES | São Mateus | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 11.367 | 31/03/2020 | 59051.008393/2020-07 |
+| RN | Mossoró | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 5631 | 23/03/2020 | 59051.008392/2020-54 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Parintins</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>023</p></td><td><p>07/04/2020</p></td><td><p>59051.008376/2020-61</p></td></tr><tr><td><p>PR</p></td><td><p>Curitiba</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>478</p></td><td><p>31/03/2020</p></td><td><p>59051.008321/2020-51</p></td></tr><tr><td><p>PR</p></td><td><p>São José dos Pinhais</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>3.769</p></td><td><p>03/04/2020</p></td><td><p>59051.008385/2020-52</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>47263</p></td><td><p>17/03/2020</p></td><td><p>59051.008361/2020-01</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Parintins | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 023 | 07/04/2020 | 59051.008376/2020-61 |
+| PR | Curitiba | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 478 | 31/03/2020 | 59051.008321/2020-51 |
+| PR | São José dos Pinhais | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 3.769 | 03/04/2020 | 59051.008385/2020-52 |
+| RJ | Rio de Janeiro | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 47263 | 17/03/2020 | 59051.008361/2020-01 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

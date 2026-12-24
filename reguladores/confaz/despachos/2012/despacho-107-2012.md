@@ -27,18 +27,27 @@ baixado_em: 2026-11-28
 
 **1. Escola Politécnica de MinasGerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           M C  Passos Aragão ME      </p><p></p>            </td>   <td>    <p>           08.474.328/0001-51      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número:                          POL2252012, nome: CONTROLPDV, versão: 08.00, código MD-5: AF8E29FB7454D3AE9BF5457EB2768BDF  *SCEPDV      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| M C Passos Aragão ME | 08.474.328/0001-51 | Laudo de Análise Funcional de PAF-ECF número: POL2252012, nome: CONTROLPDV, versão: 08.00, código MD-5: AF8E29FB7454D3AE9BF5457EB2768BDF \*SCEPDV |
 
 **2. Pontíficia Universidade Católicado Rio Grande do Sul – PUCRS**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      OM  Comercio de Sistemas e Equipamentos de Informatica Ltda      </strong></p><p></p>            </td>   <td>    <p>           94.301.421/0001-04      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF  número: PRS0272012, nome: SIGIN, versão:                2.03                , código: MD-5: 9fa46ea6cda140119e044e273206eb37      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Server  Informatica Ltda      </strong></p><p></p>            </td>   <td>    <p>           93.483.238/0001-04      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número:  PRS0282012, nome: BUSINESS SHOP, versão:                4.70.04                , código: MD-5: faae0b2f57870aa5bbabc56abc751899      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **OM Comercio de Sistemas e Equipamentos de Informatica Ltda** | 94.301.421/0001-04 | Laudo de Análise Funcional de PAF-ECF número: PRS0272012, nome: SIGIN, versão: 2.03 , código: MD-5: 9fa46ea6cda140119e044e273206eb37 |
+| **Server Informatica Ltda** | 93.483.238/0001-04 | Laudo de Análise Funcional de PAF-ECF número: PRS0282012, nome: BUSINESS SHOP, versão: 4.70.04 , código: MD-5: faae0b2f57870aa5bbabc56abc751899 |
 
 3\. **UniversidadeComunitária Regional de Chapecó – UNOCHAPECÓ**
 
-<table><tr><td>    <p>     <strong>      EMPRESA DESENVOLVEDORA      </strong></p><p></p>            </td>   <td>    <p>     <strong>      CNPJ      </strong></p><p></p>            </td>   <td>    <p>     <strong>      ESPECIFICAÇÕES DO LAUDO      </strong></p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      RP  Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      82.454.265/0001-24      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número UNO0802012, nome:     </strong>           WRPDV      <strong>       , versão:      </strong>      1.12.09A      <strong>       ,  código MD-5:      </strong>      A3E2E40AA42E92D233D94CEEC6FAFF8F             </p><p></p>                  </td>  </tr></table>
+| **EMPRESA DESENVOLVEDORA** | **CNPJ** | **ESPECIFICAÇÕES DO LAUDO** |
+| --- | --- | --- |
+| **RP Informática Ltda** | **82.454.265/0001-24** | **Laudo de Análise Funcional de PAF-ECF número UNO0802012, nome:** WRPDV **, versão:** 1.12.09A **, código MD-5:** A3E2E40AA42E92D233D94CEEC6FAFF8F |
 
 **4.** Fundação EducacionalSerra dos Órgãos – FESO
 
-<table><tr><td>    <p>     <strong>      EMPRESA DESENVOLVEDORA      </strong></p><p></p>            </td>   <td>    <p>     <strong>      CNPJ      </strong></p><p></p>            </td>   <td>    <p>     <strong>      ESPECIFICAÇÕES DO LAUDO      </strong></p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      MSL Comércio  de Sistemas e Equipamentos de Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      07.802.727/0001-31      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número FSO0392012, nome:     </strong>           TI-PDV      <strong>       , versão:      </strong>      2.12      <strong>       , código  MD-5: 0fbd4128485aff1d4e1c206ff3fb55e6       </strong></p><p></p>                  </td>  </tr></table>
+| **EMPRESA DESENVOLVEDORA** | **CNPJ** | **ESPECIFICAÇÕES DO LAUDO** |
+| --- | --- | --- |
+| **MSL Comércio de Sistemas e Equipamentos de Informática Ltda** | **07.802.727/0001-31** | **Laudo de Análise Funcional de PAF-ECF número FSO0392012, nome:** TI-PDV **, versão:** 2.12 **, código MD-5: 0fbd4128485aff1d4e1c206ff3fb55e6** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

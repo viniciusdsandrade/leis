@@ -25,15 +25,27 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/BA - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>3.516.275,00</p></td><td><p>Despesa Corrente</p></td><td><p>3.516.275,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>2.560.000,00</p></td><td><p>Despesa Capital</p></td><td><p>2.560.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>6.076.275,00</p></td><td><p>Total</p></td><td><p>6.076.275,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 3.516.275,00 | Despesa Corrente | 3.516.275,00 |
+| Receita Capital | 2.560.000,00 | Despesa Capital | 2.560.000,00 |
+| Total | 6.076.275,00 | Total | 6.076.275,00 |
 
 CAU/SP - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>47.023.183,00</p></td><td><p>Despesa Corrente</p></td><td><p>47.023.183,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>53.294.000,00</p></td><td><p>Despesa Capital</p></td><td><p>53.294.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>100.317.183,00</p></td><td><p>Total</p></td><td><p>100.317.183,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 47.023.183,00 | Despesa Corrente | 47.023.183,00 |
+| Receita Capital | 53.294.000,00 | Despesa Capital | 53.294.000,00 |
+| Total | 100.317.183,00 | Total | 100.317.183,00 |
 
 CAU/RJ - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>11.985.225,00</p></td><td><p>Despesa Corrente</p></td><td><p>12.848.842,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>1.863.617,00</p></td><td><p>Despesa Capital</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>13.848.842,00</p></td><td><p>Total</p></td><td><p>13.848.842,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 11.985.225,00 | Despesa Corrente | 12.848.842,00 |
+| Receita Capital | 1.863.617,00 | Despesa Capital | 1.000.000,00 |
+| Total | 13.848.842,00 | Total | 13.848.842,00 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

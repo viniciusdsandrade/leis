@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1121/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1121/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1121"
-sha256_texto: "9349d0e12ccf6e85680611bab7a38c7e2ddf67e3c9a81363500b8cadac7fbdd7"
+sha256_texto: "0f28b7e2529598b15ee5838dcaf09f4edc2ceb0ee666ce502f7d2f88beafcf79"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Cosar nº 18, de 2 de maio de 1997
@@ -29,6 +29,6 @@ O COORDENADOR-GERAL DO SISTEMA DE ARRECADAÇÃO E COBRANÇA, no uso de suas atri
 
 DATA DO VARIAÇÃO DATA DO VARIAÇÃO PAGAMENTO ACUMULADA (%) PAGAMENTO ACUMULADA (%) 01 1,66 16 0,78 02 1,58 17 0,70 03 1,51 18 0,62 04 1,43 19 - 05 - 20 - 06 - 21 - 07 1,35 22 0,54 08 1,27 23 0,46 09 1,19 24 0,38 10 1,11 25 0,31 11 1,03 26 - 12 - 27 - 13 - 28 0,23 14 0,95 29 0,15 15 0,86 30 0,08
 
-<table>            <tr>            <td>               DATA DO      VARIAÇÃO        DATA DO      VARIAÇÃO              PAGAMENTO    ACUMULADA (%)   PAGAMENTO    ACUMULADA (%)                  01         1,66              16          0,78                  02         1,58              17          0,70                  03         1,51              18          0,62                  04         1,43              19            -                  05           -               20            -                  06           -               21            -                  07         1,35              22          0,54                  08         1,27              23          0,46                  09         1,19              24          0,38                  10         1,11              25          0,31                  11         1,03              26            -                  12           -               27            -                  13           -               28          0,23                  14         0,95              29          0,15                  15         0,86              30          0,08            </td>          </tr>        </table>
+DATA DO VARIAÇÃO DATA DO VARIAÇÃO PAGAMENTO ACUMULADA (%) PAGAMENTO ACUMULADA (%) 01 1,66 16 0,78 02 1,58 17 0,70 03 1,51 18 0,62 04 1,43 19 - 05 - 20 - 06 - 21 - 07 1,35 22 0,54 08 1,27 23 0,46 09 1,19 24 0,38 10 1,11 25 0,31 11 1,03 26 - 12 - 27 - 13 - 28 0,23 14 0,95 29 0,15 15 0,86 30 0,08
 
 MICHIAKI HASHIMURA

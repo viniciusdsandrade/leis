@@ -33,4 +33,46 @@ GERALDO JOSÉ DA CAMARA FERREIRA DE MELO FILHO
 
 ## ANEXO I — Pontuação da Avaliação de Desempenho Institucional relativa ao 9º Ciclo de Avaliação (01/05/2019 a 30/04/20)
 
-<table><tr></tr><tr><td><p>Unidade de Avaliação</p></td><td><p>Percentual</p></td><td><p>Pontuação</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p>Intermediária</p></td><td><p>Global</p></td><td><p>Total</p></td><td><p></p></td></tr><tr><td><p>SR 01/PA</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 02/CE</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 03/PE</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 04/GO</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 05/BA</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 06/MG</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 07/RJ</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 08/SP</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 09/PR</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 10/SC</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 11/RS</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 12/MA</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 13/MT</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 14/AC</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 15/AM</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 16/MS</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 17/RO</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 18/PB</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 19/RN</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 20/ES</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 21/AP</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 22/AL</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 23/SE</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 24/PI</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 25/RR</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 26/TO</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 27/MBA</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 28/DFE</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 29/MSF</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>SR 30/STM</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>Altamira</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>DA - Diretoria de Gestão Administrativa</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>DD - Diretoria de Des. de Projetos de Assentamento</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>DE - Diretoria de Gestão Estratégica</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>DF - Diretoria de Ordenamento da Estrutura Fundiária</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>DT - Diretoria de Obtenção de Terras</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>AI - Auditoria Interna</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>GAB - Gabinete da Presidência</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>PFE - Procuradoria Federal Especializada</p></td><td><p>84,42%</p></td><td><p>*</p></td><td><p>80</p></td><td><p>80</p></td><td><p></p></td></tr><tr><td><p>* Conforme disposto no art. 3º da Resolução nº 28, de 19 de novembro de 2019, as Superintendências Regionais, as Diretorias/sede, Gabinete da Presidência, Auditoria Interna, Procuradoria Federal Especializada e a Unidade Avançada Especial de Altamira foram avaliadas pelo percentual de cumprimento das metas globais.</p></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr></table>
+| Unidade de Avaliação | Percentual | Pontuação |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | Intermediária | Global | Total |
+| SR 01/PA | 84,42% | \* | 80 | 80 |
+| SR 02/CE | 84,42% | \* | 80 | 80 |
+| SR 03/PE | 84,42% | \* | 80 | 80 |
+| SR 04/GO | 84,42% | \* | 80 | 80 |
+| SR 05/BA | 84,42% | \* | 80 | 80 |
+| SR 06/MG | 84,42% | \* | 80 | 80 |
+| SR 07/RJ | 84,42% | \* | 80 | 80 |
+| SR 08/SP | 84,42% | \* | 80 | 80 |
+| SR 09/PR | 84,42% | \* | 80 | 80 |
+| SR 10/SC | 84,42% | \* | 80 | 80 |
+| SR 11/RS | 84,42% | \* | 80 | 80 |
+| SR 12/MA | 84,42% | \* | 80 | 80 |
+| SR 13/MT | 84,42% | \* | 80 | 80 |
+| SR 14/AC | 84,42% | \* | 80 | 80 |
+| SR 15/AM | 84,42% | \* | 80 | 80 |
+| SR 16/MS | 84,42% | \* | 80 | 80 |
+| SR 17/RO | 84,42% | \* | 80 | 80 |
+| SR 18/PB | 84,42% | \* | 80 | 80 |
+| SR 19/RN | 84,42% | \* | 80 | 80 |
+| SR 20/ES | 84,42% | \* | 80 | 80 |
+| SR 21/AP | 84,42% | \* | 80 | 80 |
+| SR 22/AL | 84,42% | \* | 80 | 80 |
+| SR 23/SE | 84,42% | \* | 80 | 80 |
+| SR 24/PI | 84,42% | \* | 80 | 80 |
+| SR 25/RR | 84,42% | \* | 80 | 80 |
+| SR 26/TO | 84,42% | \* | 80 | 80 |
+| SR 27/MBA | 84,42% | \* | 80 | 80 |
+| SR 28/DFE | 84,42% | \* | 80 | 80 |
+| SR 29/MSF | 84,42% | \* | 80 | 80 |
+| SR 30/STM | 84,42% | \* | 80 | 80 |
+| Altamira | 84,42% | \* | 80 | 80 |
+| DA - Diretoria de Gestão Administrativa | 84,42% | \* | 80 | 80 |
+| DD - Diretoria de Des. de Projetos de Assentamento | 84,42% | \* | 80 | 80 |
+| DE - Diretoria de Gestão Estratégica | 84,42% | \* | 80 | 80 |
+| DF - Diretoria de Ordenamento da Estrutura Fundiária | 84,42% | \* | 80 | 80 |
+| DT - Diretoria de Obtenção de Terras | 84,42% | \* | 80 | 80 |
+| AI - Auditoria Interna | 84,42% | \* | 80 | 80 |
+| GAB - Gabinete da Presidência | 84,42% | \* | 80 | 80 |
+| PFE - Procuradoria Federal Especializada | 84,42% | \* | 80 | 80 |
+| \* Conforme disposto no art. 3º da Resolução nº 28, de 19 de novembro de 2019, as Superintendências Regionais, as Diretorias/sede, Gabinete da Presidência, Auditoria Interna, Procuradoria Federal Especializada e a Unidade Avançada Especial de Altamira foram avaliadas pelo percentual de cumprimento das metas globais. |  |  |  |  |

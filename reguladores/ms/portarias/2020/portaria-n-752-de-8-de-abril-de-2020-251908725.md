@@ -45,4 +45,34 @@ LUIZ HENRIQUE MANDETTA
 
 TABELA DE IMPACTO FINANCEIRO DO PROCEDIMENTO ULTRASSONOGRAFIA DOPPLER COLORIDO DE VASOS, DE ACORDO COM A NECESSIDADE DE CADA ESTADO.
 
-<table><tr></tr><tr><td><p>Unidade da Federação</p></td><td><p>Nascimento por ocorrência</p></td><td><p>Necessidade do exame de cada 2 (dois) RN a cada 1.000 recém-nascidos vivos</p></td><td><p>Consolidado Brasil</p></td><td><p>ULTRASSONOGRAFIA DOPPLER COLORIDO DE VASOS</p></td><td></td></tr><tr><td></td><td></td><td></td><td><p>Necessidade do exame</p></td><td><p>Valor do procedimento na tabela</p></td><td><p>Valor do impacto</p></td></tr><tr><td><p>ACRE</p></td><td><p>17.676</p></td><td><p>35</p></td><td><p>35</p></td><td><p>39,6</p></td><td><p>1.399,94</p></td></tr><tr><td><p>ALAGOAS</p></td><td><p>51.774</p></td><td><p>104</p></td><td><p>104</p></td><td><p>39,6</p></td><td><p>4.100,50</p></td></tr><tr><td><p>AMAPÁ</p></td><td><p>17.100</p></td><td><p>34</p></td><td><p>34</p></td><td><p>39,6</p></td><td><p>1.354,32</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>79.531</p></td><td><p>159</p></td><td><p>159</p></td><td><p>39,6</p></td><td><p>6.298,86</p></td></tr><tr><td><p>BAHIA</p></td><td><p>204.207</p></td><td><p>408</p></td><td><p>408</p></td><td><p>39,6</p></td><td><p>16.173,19</p></td></tr><tr><td><p>CEARÁ</p></td><td><p>132.721</p></td><td><p>265</p></td><td><p>265</p></td><td><p>39,6</p></td><td><p>10.511,50</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>59.659</p></td><td><p>119</p></td><td><p>119</p></td><td><p>39,6</p></td><td><p>4.724,99</p></td></tr><tr><td><p>ESPÍRITO SANTO</p></td><td><p>56.399</p></td><td><p>113</p></td><td><p>113</p></td><td><p>39,6</p></td><td><p>4.466,80</p></td></tr><tr><td><p>GOIÁS</p></td><td><p>87.673</p></td><td><p>175</p></td><td><p>175</p></td><td><p>39,6</p></td><td><p>6.943,70</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>115.893</p></td><td><p>232</p></td><td><p>232</p></td><td><p>39,6</p></td><td><p>9.178,73</p></td></tr><tr><td><p>MATO GROSSO</p></td><td><p>56.617</p></td><td><p>113</p></td><td><p>113</p></td><td><p>39,6</p></td><td><p>4.484,07</p></td></tr><tr><td><p>MATO GROSSO DO SUL</p></td><td><p>43.665</p></td><td><p>87</p></td><td><p>87</p></td><td><p>39,6</p></td><td><p>3.458,27</p></td></tr><tr><td><p>MINAS GERAIS</p></td><td><p>267.873</p></td><td><p>536</p></td><td><p>536</p></td><td><p>39,6</p></td><td><p>21.215,54</p></td></tr><tr><td><p>PARÁ</p></td><td><p>141.556</p></td><td><p>283</p></td><td><p>283</p></td><td><p>39,6</p></td><td><p>11.211,24</p></td></tr><tr><td><p>PARAÍBA</p></td><td><p>58.828</p></td><td><p>118</p></td><td><p>118</p></td><td><p>39,6</p></td><td><p>4.659,18</p></td></tr><tr><td><p>PARANÁ</p></td><td><p>160.403</p></td><td><p>321</p></td><td><p>321</p></td><td><p>39,6</p></td><td><p>12.703,92</p></td></tr><tr><td><p>PERNAMBUCO</p></td><td><p>146.209</p></td><td><p>292</p></td><td><p>292</p></td><td><p>39,6</p></td><td><p>11.579,75</p></td></tr><tr><td><p>PIAUÍ</p></td><td><p>51.716</p></td><td><p>103</p></td><td><p>103</p></td><td><p>39,6</p></td><td><p>4.095,91</p></td></tr><tr><td><p>RIO DE JANEIRO</p></td><td><p>237.071</p></td><td><p>474</p></td><td><p>474</p></td><td><p>39,6</p></td><td><p>18.776,02</p></td></tr><tr><td><p>RIO GRANDE DO NORTE</p></td><td><p>49.527</p></td><td><p>99</p></td><td><p>99</p></td><td><p>39,6</p></td><td><p>3.922,54</p></td></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>148.415</p></td><td><p>297</p></td><td><p>297</p></td><td><p>39,6</p></td><td><p>11.754,47</p></td></tr><tr><td><p>RONDÔNIA</p></td><td><p>27.889</p></td><td><p>56</p></td><td><p>56</p></td><td><p>39,6</p></td><td><p>2.208,81</p></td></tr><tr><td><p>RORAÍMA</p></td><td><p>11.409</p></td><td><p>23</p></td><td><p>23</p></td><td><p>39,6</p></td><td><p>903,59</p></td></tr><tr><td><p>SANTA CATARINA</p></td><td><p>97.414</p></td><td><p>195</p></td><td><p>195</p></td><td><p>39,6</p></td><td><p>7.715,19</p></td></tr><tr><td><p>SÃO PAULO</p></td><td><p>635.627</p></td><td><p>1.271</p></td><td><p>1.271</p></td><td><p>39,6</p></td><td><p>50.341,66</p></td></tr><tr><td><p>SERGIPE</p></td><td><p>36.207</p></td><td><p>72</p></td><td><p>72</p></td><td><p>39,6</p></td><td><p>2.867,59</p></td></tr><tr><td><p>TOCANTINS</p></td><td><p>24.609</p></td><td><p>49</p></td><td><p>49</p></td><td><p>39,6</p></td><td><p>1.949,03</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.017.668</p></td><td><p>6.033</p></td><td><p>6.035</p></td><td><p>1.069,20</p></td><td><p>238.999,31</p></td></tr></table>
+| Unidade da Federação | Nascimento por ocorrência | Necessidade do exame de cada 2 (dois) RN a cada 1.000 recém-nascidos vivos | Consolidado Brasil | ULTRASSONOGRAFIA DOPPLER COLORIDO DE VASOS |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Necessidade do exame | Valor do procedimento na tabela | Valor do impacto |
+| ACRE | 17.676 | 35 | 35 | 39,6 | 1.399,94 |
+| ALAGOAS | 51.774 | 104 | 104 | 39,6 | 4.100,50 |
+| AMAPÁ | 17.100 | 34 | 34 | 39,6 | 1.354,32 |
+| AMAZONAS | 79.531 | 159 | 159 | 39,6 | 6.298,86 |
+| BAHIA | 204.207 | 408 | 408 | 39,6 | 16.173,19 |
+| CEARÁ | 132.721 | 265 | 265 | 39,6 | 10.511,50 |
+| DISTRITO FEDERAL | 59.659 | 119 | 119 | 39,6 | 4.724,99 |
+| ESPÍRITO SANTO | 56.399 | 113 | 113 | 39,6 | 4.466,80 |
+| GOIÁS | 87.673 | 175 | 175 | 39,6 | 6.943,70 |
+| MARANHÃO | 115.893 | 232 | 232 | 39,6 | 9.178,73 |
+| MATO GROSSO | 56.617 | 113 | 113 | 39,6 | 4.484,07 |
+| MATO GROSSO DO SUL | 43.665 | 87 | 87 | 39,6 | 3.458,27 |
+| MINAS GERAIS | 267.873 | 536 | 536 | 39,6 | 21.215,54 |
+| PARÁ | 141.556 | 283 | 283 | 39,6 | 11.211,24 |
+| PARAÍBA | 58.828 | 118 | 118 | 39,6 | 4.659,18 |
+| PARANÁ | 160.403 | 321 | 321 | 39,6 | 12.703,92 |
+| PERNAMBUCO | 146.209 | 292 | 292 | 39,6 | 11.579,75 |
+| PIAUÍ | 51.716 | 103 | 103 | 39,6 | 4.095,91 |
+| RIO DE JANEIRO | 237.071 | 474 | 474 | 39,6 | 18.776,02 |
+| RIO GRANDE DO NORTE | 49.527 | 99 | 99 | 39,6 | 3.922,54 |
+| RIO GRANDE DO SUL | 148.415 | 297 | 297 | 39,6 | 11.754,47 |
+| RONDÔNIA | 27.889 | 56 | 56 | 39,6 | 2.208,81 |
+| RORAÍMA | 11.409 | 23 | 23 | 39,6 | 903,59 |
+| SANTA CATARINA | 97.414 | 195 | 195 | 39,6 | 7.715,19 |
+| SÃO PAULO | 635.627 | 1.271 | 1.271 | 39,6 | 50.341,66 |
+| SERGIPE | 36.207 | 72 | 72 | 39,6 | 2.867,59 |
+| TOCANTINS | 24.609 | 49 | 49 | 39,6 | 1.949,03 |
+| TOTAL | 3.017.668 | 6.033 | 6.035 | 1.069,20 | 238.999,31 |

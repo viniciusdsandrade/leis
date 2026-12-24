@@ -23,11 +23,17 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, substituto, no uso das atribuições estabe
 
 **Art. 1º** Excluir, no Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.0.0</p></td>      <td rowspan="1" colspan="1"><p>Alienação de Bens e Mercadorias Apreendidos por Infrações à Legislação Aduaneira</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.3.1.02.0.0 | Alienação de Bens e Mercadorias Apreendidos por Infrações à Legislação Aduaneira |
 
 **Art. 2º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.0.0</p></td>      <td rowspan="1" colspan="1"><p>Apreensão de Bens, Mercadorias e Moedas por Infrações à Legislação Aduaneira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.1.0</p></td>      <td rowspan="1" colspan="1"><p>Alienação de Bens e Mercadorias Apreendidos por Infrações à Legislação Aduaneira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.2.0</p></td>      <td rowspan="1" colspan="1"><p>Valores em Moeda Apreendidos por Infrações à Legislação Aduaneira</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.3.1.02.0.0 | Apreensão de Bens, Mercadorias e Moedas por Infrações à Legislação Aduaneira |
+| 1.9.3.1.02.1.0 | Alienação de Bens e Mercadorias Apreendidos por Infrações à Legislação Aduaneira |
+| 1.9.3.1.02.2.0 | Valores em Moeda Apreendidos por Infrações à Legislação Aduaneira |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os seus efeitos a partir do exercício financeiro de 2025, inclusive no que se refere à elaboração do Projeto de Lei Orçamentária Anual de 2025 (PLOA-2025).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69472/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69472/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69472"
-sha256_texto: "ce17905aaa8c9e41ee614e4839b0bef3bb106a3acde5bab3e9493af0cdb2c6ad"
+sha256_texto: "0dcf1208585285e62f24a4c261cdad05f994e0970a87647439cbf04846f3a057"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 170, de 12 de novembro de 2015
@@ -43,8 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da Pessoa Jurídica excluída
 
-<table>  						<col>  						<tr>  							<td>  								<p>04.161.550/0001-43</p>  							</td>  						</tr>  					</table>
+04.161.550/0001-43
 
 CPF da Pessoa Física excluída
 
-<table>  						<col>  						<tr>  							<td>  								<p>001.927.322-34</p>  							</td>  						</tr>  					</table>
+001.927.322-34

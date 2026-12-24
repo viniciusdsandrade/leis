@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435181/2017-79</p></td><td><p>EDMILSON DOS SANTOS NASCIMENTO</p></td><td><p>1501246</p></td><td><p>PA</p></td><td><p>BREU BRANCO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435181/2017-79 | EDMILSON DOS SANTOS NASCIMENTO | 1501246 | PA | BREU BRANCO |

@@ -119,31 +119,61 @@ FICHA DE APRESENTAÇÃO PARA PROVA DE VIDA
 
 (PREENCHER TODOS OS CAMPOS COM LETRA DE FORMA)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>OM/Órgão recadastrador:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Data:</p> 			</td> 		</tr> 	</tbody> </table>
+| OM/Órgão recadastrador: | Data: |
+| --- | --- |
 
 1\. Dados do Recadastrador:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3" rowspan="1"> 			<p>Nome:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Posto/Graduação:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Identidade:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Órgão emissor:</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nome:</td></tr>
+<tr><td>Posto/Graduação:</td><td>Identidade:</td><td>Órgão emissor:</td></tr>
+</table>
 
 2\. Dados do Apresentado:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Militar</p>  			<p>Inativo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Pensionista</p>  			<p>Militar</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Ex-combatente e pensionistas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Anistiado político e dependentes</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Pensionista</p>  			<p>especial</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Militar<br>Inativo | Pensionista<br>Militar | Ex-combatente e pensionistas | Anistiado político e dependentes | Pensionista<br>especial |
+| --- | --- | --- | --- | --- |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="4" rowspan="1"> 			<p>Nome:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>CPF:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Posto/Grad.:</p> 			</td> 			<td colspan="3" rowspan="1"> 			<p>Idt:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Órgão emissor:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tel: ( )</p> 			</td> 			<td colspan="3" rowspan="1"> 			<p>Cel: ( )</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Data Nascimento:</p> 			</td> 		</tr> 		<tr> 			<td colspan="4" rowspan="1"> 			<p>Endereço:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Bairro:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Município:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>UF:</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>CEP:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tel: ( )</p> 			</td> 		</tr> 		<tr> 			<td colspan="3" rowspan="1"> 			<p>Nome da mãe:</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>E-mail:</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Nome:</td><td>CPF:</td></tr>
+<tr><td>Posto/Grad.:</td><td colspan="3">Idt:</td><td>Órgão emissor:</td></tr>
+<tr><td>Tel: ( )</td><td colspan="3">Cel: ( )</td><td>Data Nascimento:</td></tr>
+<tr><td colspan="4">Endereço:</td><td>Bairro:</td></tr>
+<tr><td>Município:</td><td>UF:</td><td colspan="2">CEP:</td><td>Tel: ( )</td></tr>
+<tr><td colspan="3">Nome da mãe:</td><td colspan="2">E-mail:</td></tr>
+</table>
 
 3\. Dados do Representante Legal (quando for o caso):
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Procurador</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tutor</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Curador</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Procurador | Tutor | Curador |
+| --- | --- | --- |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="6" rowspan="1"> 			<p>Nome do Representante Legal:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CPF:</p> 			</td> 			<td colspan="4" rowspan="1"> 			<p>Idt:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Órgão emissor:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tel: ( )</p> 			</td> 			<td colspan="4" rowspan="1"> 			<p>Cel: ( )</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Data Nascimento:</p> 			</td> 		</tr> 		<tr> 			<td colspan="5" rowspan="1"> 			<p>Endereço:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Bairro:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Município:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>UF:</p> 			</td> 			<td colspan="3" rowspan="1"> 			<p>CEP:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tel: ( )</p> 			</td> 		</tr> 		<tr> 			<td colspan="4" rowspan="1"> 			<p>Nome da mãe:</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>E-mail:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Dados da Procuração/Tutela/Curatela:</p> 			</td> 			<td colspan="4" rowspan="1"> 			<p>Emissão:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Expira em:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Número:</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>Ato:</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>Livro:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Folha:</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Nome do Representante Legal:</td></tr>
+<tr><td>CPF:</td><td colspan="4">Idt:</td><td>Órgão emissor:</td></tr>
+<tr><td>Tel: ( )</td><td colspan="4">Cel: ( )</td><td>Data Nascimento:</td></tr>
+<tr><td colspan="5">Endereço:</td><td>Bairro:</td></tr>
+<tr><td>Município:</td><td>UF:</td><td colspan="3">CEP:</td><td>Tel: ( )</td></tr>
+<tr><td colspan="4">Nome da mãe:</td><td colspan="2">E-mail:</td></tr>
+<tr><td>Dados da Procuração/Tutela/Curatela:</td><td colspan="4">Emissão:</td><td>Expira em:</td></tr>
+<tr><td>Número:</td><td colspan="2">Ato:</td><td colspan="2">Livro:</td><td>Folha:</td></tr>
+</table>
 
 4\. Declaração de beneficiários:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Houve apresentação de nova declaração de beneficiários (anexar):</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>NÃO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>SIM</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Houve apresentação de nova declaração de beneficiários (anexar): | NÃO | SIM |
+| --- | --- | --- |
 
 5\. Fecho:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Data desta apresentação:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Mês e ano da próxima apresentação:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Declaro, sob as penas da lei, que verifiquei a documentação apresentada.</p>  			<p> </p>  			<p>RESPONSÁVEL PELA CONFERÊNCIA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Declaro, sob as penas da lei, que os dados informados correspondem à</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>expressão da verdade.</p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>APRESENTADO OU REPRESENTANTE LEGAL</p> 			</td> 		</tr> 	</tbody> </table>
+| Data desta apresentação: | Mês e ano da próxima apresentação: |
+| --- | --- |
+| Declaro, sob as penas da lei, que verifiquei a documentação apresentada.<br>RESPONSÁVEL PELA CONFERÊNCIA | Declaro, sob as penas da lei, que os dados informados correspondem à |
+|  | expressão da verdade. |
+|  | APRESENTADO OU REPRESENTANTE LEGAL |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -151,4 +181,11 @@ FICHA DE APRESENTAÇÃO PARA PROVA DE VIDA
 
 COMPROVANTE DE APRESENTAÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>OM:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tel: ( )</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nome do Apresentado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Identidade:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Data da apresentação:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Mês e ano da próxima apresentação:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nome do responsável pela conferência:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Identidade:</p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p> </p>  			<p>(assinatura do responsável pela conferência)</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>OM:</td><td>Tel: ( )</td></tr>
+<tr><td>Nome do Apresentado</td><td>Identidade:</td></tr>
+<tr><td>Data da apresentação:</td><td>Mês e ano da próxima apresentação:</td></tr>
+<tr><td>Nome do responsável pela conferência:</td><td>Identidade:</td></tr>
+<tr><td colspan="2">(assinatura do responsável pela conferência)</td></tr>
+</table>

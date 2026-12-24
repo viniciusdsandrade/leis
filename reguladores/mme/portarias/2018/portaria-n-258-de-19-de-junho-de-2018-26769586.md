@@ -117,14 +117,53 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Laura Cristina da Fonseca Porto.</p></td><td><p>CPF: 321.157.765-34.</p></td></tr><tr><td><p>Representante legal: Mariane Carvalho Medeiros.</p></td><td><p>CPF: 034.248.937-22.</p></td></tr><tr><td><p>Responsável técnico: Laura Cristina da Fonseca Porto.</p></td><td><p>CPF: 321.157.765-34.</p></td></tr><tr><td><p>Contador: Vivian Paim Lopes.</p></td><td><p>CPF: 096.573.257-65.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>228.816.580,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>37.155.420,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>5.117.250,00.</p></td></tr><tr><td><p><strong>Total (1)</strong></p></td><td><p><strong>271.089.250,00.</strong></p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>207.651.050,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>33.718.540,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>4.643.910,00.</p></td></tr><tr><td><p><strong>Total (2)</strong></p></td><td><p><strong>246.013.500,00.</strong></p></td></tr><tr><td><p>Período de execução do projeto: De 1º de setembro de 2021 a 1º de setembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Laura Cristina da Fonseca Porto. | CPF: 321.157.765-34. |
+| Representante legal: Mariane Carvalho Medeiros. | CPF: 034.248.937-22. |
+| Responsável técnico: Laura Cristina da Fonseca Porto. | CPF: 321.157.765-34. |
+| Contador: Vivian Paim Lopes. | CPF: 096.573.257-65. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 228.816.580,00. |
+| Serviços | 37.155.420,00. |
+| Outros | 5.117.250,00. |
+| **Total (1)** | **271.089.250,00.** |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 207.651.050,00. |
+| Serviços | 33.718.540,00. |
+| Outros | 4.643.910,00. |
+| **Total (2)** | **246.013.500,00.** |
+| Período de execução do projeto: De 1º de setembro de 2021 a 1º de setembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Força Eólica do Brasil S.A.</p></td><td><p>CNPJ</p><p>12.227.426/0001-61.</p></td><td><p>Participação</p><p>100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Força Eólica do Brasil S.A. | CNPJ<br>12.227.426/0001-61. | Participação<br>100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Chafariz 2</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>733623</p></td><td><p>9225908</p></td></tr><tr><td><p>2</p></td><td><p>733477</p></td><td><p>9225644</p></td></tr><tr><td><p>3</p></td><td><p>733328</p></td><td><p>9225396</p></td></tr><tr><td><p>4</p></td><td><p>733083</p></td><td><p>9225201</p></td></tr><tr><td><p>5</p></td><td><p>732735</p></td><td><p>9225080</p></td></tr><tr><td><p>6</p></td><td><p>732642</p></td><td><p>9224765</p></td></tr><tr><td><p>7</p></td><td><p>732509</p></td><td><p>9224470</p></td></tr><tr><td><p>8</p></td><td><p>732145</p></td><td><p>9224303</p></td></tr><tr><td><p>9</p></td><td><p>731980</p></td><td><p>9224040</p></td></tr><tr><td><p>10</p></td><td><p>731789</p></td><td><p>9223783</p></td></tr><tr><td><p>11</p></td><td><p>731647</p></td><td><p>9223459</p></td></tr><tr><td><p>12</p></td><td><p>732358</p></td><td><p>9223122</p></td></tr><tr><td><p>13</p></td><td><p>732166</p></td><td><p>9222895</p></td></tr><tr><td><p>14</p></td><td><p>731422</p></td><td><p>9224881</p></td></tr><tr><td><p>15</p></td><td><p>731655</p></td><td><p>9225133</p></td></tr><tr><td><p>16</p></td><td><p>732176</p></td><td><p>9225465</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Chafariz 2 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 733623 | 9225908 |
+| 2 | 733477 | 9225644 |
+| 3 | 733328 | 9225396 |
+| 4 | 733083 | 9225201 |
+| 5 | 732735 | 9225080 |
+| 6 | 732642 | 9224765 |
+| 7 | 732509 | 9224470 |
+| 8 | 732145 | 9224303 |
+| 9 | 731980 | 9224040 |
+| 10 | 731789 | 9223783 |
+| 11 | 731647 | 9223459 |
+| 12 | 732358 | 9223122 |
+| 13 | 732166 | 9222895 |
+| 14 | 731422 | 9224881 |
+| 15 | 731655 | 9225133 |
+| 16 | 732176 | 9225465 |
 
 Fuso/Datum: 24S/SIRGAS2000.

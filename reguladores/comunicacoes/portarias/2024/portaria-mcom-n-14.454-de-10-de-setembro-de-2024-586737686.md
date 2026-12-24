@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização à FUNDAÇÃO CULTURAL FOZ DO RIO DOCE, pessoa jurídica inscrita no CNPJ sob o nº 03.537.777/0001-88, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>MANIFESTAÇÃO DE INTERESSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BURITIRAMA</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>85131</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL | MANIFESTAÇÃO DE INTERESSE |
+| --- | --- | --- | --- |
+| BA | BURITIRAMA | 39 | 85131 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e objetiva-se a retransmitir os sinais provenientes da FUNDAÇÃO CULTURAL FOZ DO RIO DOCE, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 03.537.777/0001-88, cuja outorga foi deferida por meio do Decreto s/n, de 15 de abril de 2002, publicado no Diário Oficial da União de 16 de abril de 2002, e ratificado por meio do Decreto Legislativo nº 328, de 10 de agosto de 2004, publicado no Diário Oficial de 11 de agosto de 2004, para execução do serviço no município de Linhares, estado do Espírito Santo.
 

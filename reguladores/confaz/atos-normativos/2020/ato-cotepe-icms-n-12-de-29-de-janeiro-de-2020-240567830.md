@@ -27,11 +27,26 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - os itens 6 a 14, no campo referente ao Estado do Rio de Janeiro:
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO DE JANEIRO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>6</p></td><td><p>RJ</p></td><td><p>33.000.167/0125-41</p></td><td><p>78.398.604</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>7</p></td><td><p>RJ</p></td><td><p>33.000.167/0142-42</p></td><td><p>78.544.830</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>8</p></td><td><p>RJ</p></td><td><p>33.000.167/0088-62</p></td><td><p>80.170.270</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>9</p></td><td><p>RJ</p></td><td><p>33.000.167/1044-03</p></td><td><p>80.931.638</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>10</p></td><td><p>RJ</p></td><td><p>33.000.167/0749-03</p></td><td><p>80.350.791</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>11</p></td><td><p>RJ</p></td><td><p>33.000.167/0238-29</p></td><td><p>79.568.376</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>12</p></td><td><p>RJ</p></td><td><p>33.000.167/0091-68</p></td><td><p>78.253.061</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>13</p></td><td><p>RJ</p></td><td><p>33.000.167/0087-81</p></td><td><p>78.267.046</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>14</p></td><td><p>RJ</p></td><td><p>33.000.167/0092-49</p></td><td><p>78.253.070</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: RIO DE JANEIRO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 6 | RJ | 33.000.167/0125-41 | 78.398.604 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 7 | RJ | 33.000.167/0142-42 | 78.544.830 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 8 | RJ | 33.000.167/0088-62 | 80.170.270 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 9 | RJ | 33.000.167/1044-03 | 80.931.638 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 10 | RJ | 33.000.167/0749-03 | 80.350.791 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 11 | RJ | 33.000.167/0238-29 | 79.568.376 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 12 | RJ | 33.000.167/0091-68 | 78.253.061 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 13 | RJ | 33.000.167/0087-81 | 78.267.046 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 14 | RJ | 33.000.167/0092-49 | 78.253.070 | PETROLEO BRASILEIRO S/A - PETROBRAS |
 
 II - os itens 2 e 3, no campo referente ao Estado de Sergipe:
 
-<table><tr></tr><tr><td><p>Unidade Federada: SERGIPE</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>2</p></td><td><p>SE</p></td><td><p>33.000.167/1123-33</p></td><td><p>27.058.587-7</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>SE</p></td><td><p>33.000.167/0577-23</p></td><td><p>27.050.998-4</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: SERGIPE |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 2 | SE | 33.000.167/1123-33 | 27.058.587-7 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 3 | SE | 33.000.167/0577-23 | 27.050.998-4 | PETROLEO BRASILEIRO S/A - PETROBRAS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial.
 

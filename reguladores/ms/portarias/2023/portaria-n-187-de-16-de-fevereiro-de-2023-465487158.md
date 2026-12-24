@@ -39,9 +39,51 @@ RIM/PÂNCREAS: 24.05
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 31 09 SC 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Municipal São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 84.703.248/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2436469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Getúlio Vargas, nº 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 31 09 SC 06
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 09 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luciane Monica Deboni, nefrologista, CRM 6828 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Christian Evangelista Garcia, cirurgião do aparelho digestivo, CRM 12224 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marina de Almeida Abritta Hanauer, nefrologista, CRM 15178 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Alberto Rost, nefrologista, CRM 6738 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Hercilio Alexandre da Luz Filho, nefrologista, CRM 2297 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Jose Aluisio Vieira, nefrologista, CRM 1423 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcos Alexandre Vieira, nefrologista, CRM 9581 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Jean Cristovao Pereira Guterres, urologista, CRM 7924 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Andre Carminati Lima, cirurgião do aparelho digestivo, CRM 16831 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Artur Ricardo Wendhausen, nefrologista pediátrico, CRM 5027 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Gabriela Sevignani Bernardi, nefrologista, CRM 25640 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Franco Silveira da Mota Kruger, nefrologista, CRM 15126 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Ana Carolina Dias Campos, nefrologista, CRM 17395 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Daniel Fonseca Zandona, nefrologista, CRM 24407 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Stephanie Emanuela Araujo Santana, nefrologista, CRM 19899 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Norberto Chella Junior, anestesiologista, CRM 13644 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Gilmara Juliane Zuffa, endocrinologista e metabologista, CRM 18100 - SC.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Municipal São José
+
+II - CNPJ: 84.703.248/0001-09
+
+III - CNES: 2436469
+
+IV - endereço: Avenida Getúlio Vargas, nº 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.
+
+Nº do SNT: 1 31 09 SC 04
+
+I - responsável técnico: Luciane Monica Deboni, nefrologista, CRM 6828 - SC;
+
+II - membro: Christian Evangelista Garcia, cirurgião do aparelho digestivo, CRM 12224 - SC;
+
+III - membro: Marina de Almeida Abritta Hanauer, nefrologista, CRM 15178 - SC;
+
+IV - membro: Carlos Alberto Rost, nefrologista, CRM 6738 - SC;
+
+V - membro: Hercilio Alexandre da Luz Filho, nefrologista, CRM 2297 - SC;
+
+VI - membro: Jose Aluisio Vieira, nefrologista, CRM 1423 - SC;
+
+VII - membro: Marcos Alexandre Vieira, nefrologista, CRM 9581 - SC;
+
+VIII - membro: Jean Cristovao Pereira Guterres, urologista, CRM 7924 - SC;
+
+IX - membro: Andre Carminati Lima, cirurgião do aparelho digestivo, CRM 16831 - SC;
+
+X - membro: Artur Ricardo Wendhausen, nefrologista pediátrico, CRM 5027 - SC;
+
+XI - membro: Gabriela Sevignani Bernardi, nefrologista, CRM 25640 - SC;
+
+XII - membro: Franco Silveira da Mota Kruger, nefrologista, CRM 15126 - SC;
+
+XIII - membro: Ana Carolina Dias Campos, nefrologista, CRM 17395 - SC;
+
+XIV - membro: Daniel Fonseca Zandona, nefrologista, CRM 24407 - SC;
+
+XV - membro: Stephanie Emanuela Araujo Santana, nefrologista, CRM 19899 - SC;
+
+XVI - membro: Norberto Chella Junior, anestesiologista, CRM 13644 - SC;
+
+XVII - membro: Gilmara Juliane Zuffa, endocrinologista e metabologista, CRM 18100 - SC.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

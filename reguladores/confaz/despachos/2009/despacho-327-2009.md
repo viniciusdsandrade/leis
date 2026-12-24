@@ -26,6 +26,12 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 327 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     ITECWEB SERVIÇOS E COMÈRCIO LTDA ME    </p>   </td>   <td>    <p>     04.836.914/0001-48    </p>   </td>   <td>    <p>     Rua João Martins Filho, 154 A - Bairro Sagrada  Família em Jaboticabas - MG    </p>    <p>     CEP: 35.830-000    </p>   </td>  </tr><tr><td>    <p>     SELMA APARECIDA NUNES EURICO - ME    </p>   </td>   <td>    <p>     05.544.428/0001-19    </p>   </td>   <td>    <p>     Rua Nossa Senhora de Lourdes nº 752    </p>    <p>     Juiz de Fora - MG    </p>    <p>     CEP: 36070-450    </p>   </td>  </tr><tr><td>    <p>     LOGÃO MANAUS COM. DE TECIDOS CONF. LTDA    </p>   </td>   <td>    <p>     09.943.413/0001-84    </p>   </td>   <td>    <p>     Rua Mal.Deodoro 290    </p>    <p>     Manaus - AM    </p>   </td>  </tr><tr><td>    <p>     DIGIMAC ELETRÔNICA LTDA    </p>   </td>   <td>    <p>     01.085.737/0001-17    </p>   </td>   <td>    <p>     Rua                      Dom  Aquino LTDA 733    </p>    <p>     Centro Corumbá - MS    </p>    <p>     CEP: 79301-040    </p>   </td>  </tr><tr><td>    <p>     OLIPASSOS ASSISTÊNCIA TÉCNICA DE EQUIPAMENTO DE  ESCRITÓRIO LTDA    </p>   </td>   <td>    <p>     94.362.944/0001-52    </p>   </td>   <td>    <p>     Av. Julio de Castilho 1600 loja 1    </p>    <p>     Rio Grande do Sul - RS    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ITECWEB SERVIÇOS E COMÈRCIO LTDA ME | 04.836.914/0001-48 | Rua João Martins Filho, 154 A - Bairro Sagrada Família em Jaboticabas - MG<br>CEP: 35.830-000 |
+| SELMA APARECIDA NUNES EURICO - ME | 05.544.428/0001-19 | Rua Nossa Senhora de Lourdes nº 752<br>Juiz de Fora - MG<br>CEP: 36070-450 |
+| LOGÃO MANAUS COM. DE TECIDOS CONF. LTDA | 09.943.413/0001-84 | Rua Mal.Deodoro 290<br>Manaus - AM |
+| DIGIMAC ELETRÔNICA LTDA | 01.085.737/0001-17 | Rua Dom Aquino LTDA 733<br>Centro Corumbá - MS<br>CEP: 79301-040 |
+| OLIPASSOS ASSISTÊNCIA TÉCNICA DE EQUIPAMENTO DE ESCRITÓRIO LTDA | 94.362.944/0001-52 | Av. Julio de Castilho 1600 loja 1<br>Rio Grande do Sul - RS |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

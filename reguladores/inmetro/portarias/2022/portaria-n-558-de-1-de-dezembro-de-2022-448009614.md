@@ -23,7 +23,10 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a concessão de bolsa para aluno(a) do curso de Mestrado Profissional do Programa de Pós-Graduação em Metrologia e Qualidade, mantido pelo Inmetro, matriculado(a) na Turma 2022, em preenchimento à bolsa aprovada na Portaria nº 210, de 11/05/2022, publicada no DOU de 19/05/2022, para aluno que não teve o auxílio implementado, conforme descrito abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do(a) Aluno(a)</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Status da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renato Antônio de Araujo Cavalcanti</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>      <td rowspan="1" colspan="1"><p>cancelamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raissa Bosich Antunes Jambo</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>      <td rowspan="1" colspan="1"><p>concessão</p></td>     </tr>    </tbody>   </table>
+| Nome do(a) Aluno(a) | Nível da Bolsa | Status da Bolsa |
+| --- | --- | --- |
+| Renato Antônio de Araujo Cavalcanti | DCT-7A 100% | cancelamento |
+| Raissa Bosich Antunes Jambo | DCT-7A 100% | concessão |
 
 **Art. 2º** A bolsa terá vigência inicial de 12 (doze) meses, a contar de Dezembro/2022, condicionada à disponibilidade orçamentária e financeira, não ultrapassando o limite de 24 (vinte e quatro) meses de prazo regulamentar previsto para cumprimento do cronograma de atividades do curso.
 

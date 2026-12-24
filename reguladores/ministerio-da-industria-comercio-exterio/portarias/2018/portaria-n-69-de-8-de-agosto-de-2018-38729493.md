@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa PAUTA DISTRIBUIÇÃO E LOGISTICA S.A., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 83.064.741/0003-25, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Unidade de processamento digital, de pequena capacidade, baseada em microprocessadores</p></td><td><p>PC PAUTA HOME; PC PAUTA WORK; PC PAUTA POWER;</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Unidade de processamento digital, de pequena capacidade, baseada em microprocessadores | PC PAUTA HOME; PC PAUTA WORK; PC PAUTA POWER; |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -27,6 +27,8 @@ A Secretária Nacional de Esporte, Educação, Lazer e Inclusão Social - Substi
 
 CLASSIFICAÇÃO PRELIMINAR DO EDITAL DE CHAMADA PÚBLICA Nº 02/2018
 
-<table><tr></tr><tr><td><p>CLASSIFICAÇÃO</p></td><td><p>PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>NOTA</p></td></tr><tr><td><p>1º</p></td><td><p>042881/2018</p></td><td><p>CONFEDERAÇÃO BRASILEIRA DO DESPORTO ESCOLAR - CBDE</p></td><td><p>48</p></td></tr></table>
+| CLASSIFICAÇÃO | PROPOSTA | ENTIDADE | NOTA |
+| --- | --- | --- | --- |
+| 1º | 042881/2018 | CONFEDERAÇÃO BRASILEIRA DO DESPORTO ESCOLAR - CBDE | 48 |
 
 ANDREA BARBOSA ANDRADE DE FARIA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67765/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67765"
-sha256_texto: "fc6840d0200525530c5a0ad719018e2637e9e3c4e44b535bfe7d4b9d16d03e65"
+sha256_texto: "8c262c202743c64e75fa7f536a1e597c30b5ef124d2aebc794da19a61b892182"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SLS nº 3, de 14 de setembro de 2015
@@ -29,7 +29,10 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil do Porto de São Lu�
 
 Candidato Credenciado:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td colspan="2">  				<p>Classificação  				/  Pontuação</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>HÉLIO  				ANTONIO FERNANDES RODRIGUES</p>  			</td>  			<td>  				<p>178.105.743-53</p>  			</td>  			<td>  				<p>10</p>  			</td>  			<td>  				<p>3</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td>NOME</td><td>CPF</td><td colspan="2">Classificação / Pontuação</td></tr>
+<tr><td>HÉLIO ANTONIO FERNANDES RODRIGUES</td><td>178.105.743-53</td><td>10</td><td>3</td></tr>
+</table>
 
 **Art. 3º** – Esta Ato Declaratório Executivo entrará em vigor na data de sua publicação.
 

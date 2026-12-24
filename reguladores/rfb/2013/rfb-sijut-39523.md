@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39523/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39523/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39523"
-sha256_texto: "36fa590971db6e2120ea1d94533f328c25715fb928960723cc2221aac5b564f1"
+sha256_texto: "39aabdcba75d6e06006f8dad6345e26f5b12d3b5405ea17af8652e8a5d8ee423"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 11, de 18 de fevereiro de 2013
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL 
 
 **Art. 1º** Inscrito no Registro Especial instituído pelo art. 1º do Decreto-lei nº 1.593, de 21 de dezembro de 1977, com redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, o estabelecimento abaixo especificado, para a atividade de engarrafador de bebidas alcoólicas, sob nº 05102/0057, de que trata o inciso II do § 1º do art. 2º da Instrução Normativa SRF nº 504, de 3 de fevereiro de 2005, e alterações posteriores.
 
-<table>   <tr>    <td>    <p>Nome empresarial </p>    </td>    <td>    <p>Cooperativa dos Produtores Associados de Canae seus    Derivados da Micro Região de Abaíra -Coopama </p>    </td>   </tr>   <tr>    <td>    <p>Endereço </p>    </td>    <td>    <p>Rodovia BA 148, Km 124, Fazenda Salgado -Abaíra-BA </p>    </td>   </tr>   <tr>    <td>    <p>Nº do CNPJ </p>    </td>    <td>    <p>06.090.261/0001-26 </p>    </td>   </tr>   <tr>    <td>    <p>Nº do processo </p>    </td>    <td>    <p>10530.726195/2012-29 </p>    </td>   </tr>   <tr>    <td>    <p>Nº do Registro Especial </p>    </td>    <td>    <p>05102/0057 </p>    </td>   </tr>  </table>
+| Nome empresarial | Cooperativa dos Produtores Associados de Canae seus Derivados da Micro Região de Abaíra -Coopama |
+| --- | --- |
+| Endereço | Rodovia BA 148, Km 124, Fazenda Salgado -Abaíra-BA |
+| Nº do CNPJ | 06.090.261/0001-26 |
+| Nº do processo | 10530.726195/2012-29 |
+| Nº do Registro Especial | 05102/0057 |
 
 **Art. 2º** Este Ato Declaratório Executivo autoriza o estabelecimento acima a engarrafar os produtos “aguardente de cana” e/ou “cachaça”, classificação fiscal TIPI nº 2208.40.00, próprios ou de terceiros.
 

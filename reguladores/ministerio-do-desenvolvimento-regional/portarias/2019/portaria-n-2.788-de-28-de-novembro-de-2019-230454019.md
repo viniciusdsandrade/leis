@@ -37,4 +37,6 @@ RICARDO CAIADO DE ALVARENGA
 
 SELEÇÃO DE PROPOSTA REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIO BENEFICIADO</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Empresa de Transportes Flores Ltda</p></td><td><p>Aquisição de 50 ônibus</p></td><td><p>Banco Mercedes Benz Brasil S.A</p></td><td><p>R$ 18.311.250,00</p></td><td><p>São João do Meriti/ Duque de Caxias/ Nova Iguaçu/ Belford Roxo/ Nilópolis/ Itaguaí/Rio de Janeiro./ RJ .</p></td><td><p>59000.027990/2019-94</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIO BENEFICIADO | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Empresa de Transportes Flores Ltda | Aquisição de 50 ônibus | Banco Mercedes Benz Brasil S.A | R$ 18.311.250,00 | São João do Meriti/ Duque de Caxias/ Nova Iguaçu/ Belford Roxo/ Nilópolis/ Itaguaí/Rio de Janeiro./ RJ . | 59000.027990/2019-94 |

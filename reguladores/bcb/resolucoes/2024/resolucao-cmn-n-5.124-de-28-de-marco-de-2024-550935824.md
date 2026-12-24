@@ -31,7 +31,13 @@ I - TBF corresponde à TBF relativa ao dia de referência; e
 
 II - "a" e "b" correspondem aos valores obtidos na tabela abaixo em função da TBF relativa ao dia de referência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TBF (% a.m.)</p></td>      <td rowspan="1" colspan="1"><p>a</p></td>      <td rowspan="1" colspan="1"><p>b</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TBF maior ou igual a 1,3134%</p></td>      <td rowspan="1" colspan="1"><p>1,00500000</p></td>      <td rowspan="1" colspan="1"><p>0,48000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TBF menor que 1,3134% e maior ou igual a 0,9856%</p></td>      <td rowspan="1" colspan="1"><p>0,99869130</p></td>      <td rowspan="1" colspan="1"><p>0,96034591</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TBF menor que 0,9856% e maior ou igual a 0,8462%</p></td>      <td rowspan="1" colspan="1"><p>1,00500000</p></td>      <td rowspan="1" colspan="1"><p>0,32000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TBF menor que 0,8462% e maior ou igual a 0,7323%</p></td>      <td rowspan="1" colspan="1"><p>1,00010877</p></td>      <td rowspan="1" colspan="1"><p>0,89838243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TBF menor que 0,7323%</p></td>      <td rowspan="1" colspan="1"><p>1,00500000</p></td>      <td rowspan="1" colspan="1"><p>0,23000000</p></td>     </tr>    </tbody>   </table>
+| TBF (% a.m.) | a | b |
+| --- | --- | --- |
+| TBF maior ou igual a 1,3134% | 1,00500000 | 0,48000000 |
+| TBF menor que 1,3134% e maior ou igual a 0,9856% | 0,99869130 | 0,96034591 |
+| TBF menor que 0,9856% e maior ou igual a 0,8462% | 1,00500000 | 0,32000000 |
+| TBF menor que 0,8462% e maior ou igual a 0,7323% | 1,00010877 | 0,89838243 |
+| TBF menor que 0,7323% | 1,00500000 | 0,23000000 |
 
 **§ 2º** O Banco Central do Brasil deve calcular o redutor "R" utilizando, no processo, todas as casas decimais dos valores envolvidos, procedendo ao arredondamento do valor final para oito casas decimais, com utilização das Regras de Arredondamento na Numeração Decimal (NBR 5891/14) estabelecidas pela Associação Brasileira de Normas Técnicas (ABNT).
 

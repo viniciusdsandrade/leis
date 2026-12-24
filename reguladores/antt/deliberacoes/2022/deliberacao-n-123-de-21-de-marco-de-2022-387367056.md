@@ -43,4 +43,10 @@ Diretor-Geral
 
 Quadro 1: PAS transitado em julgado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>VENCIMENTO GRU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50520.014892/2017-81</p></td>      <td rowspan="1" colspan="1"><p>R$ 395.930,80</p></td>      <td rowspan="1" colspan="1"><p>18/06/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50520.026895/2017-68</p></td>      <td rowspan="1" colspan="1"><p>R$ 395.930,80</p></td>      <td rowspan="1" colspan="1"><p>05/06/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50501.317844/2018-51</p></td>      <td rowspan="1" colspan="1"><p>R$ 319.384,18</p></td>      <td rowspan="1" colspan="1"><p>30/08/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.131323/2013-12</p></td>      <td rowspan="1" colspan="1"><p>R$ 791.861,60</p></td>      <td rowspan="1" colspan="1"><p>30/08/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$1.903.107,38</p></td>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | VALOR | VENCIMENTO GRU |
+| --- | --- | --- |
+| 50520.014892/2017-81 | R$ 395.930,80 | 18/06/2020 |
+| 50520.026895/2017-68 | R$ 395.930,80 | 05/06/2020 |
+| 50501.317844/2018-51 | R$ 319.384,18 | 30/08/2020 |
+| 50500.131323/2013-12 | R$ 791.861,60 | 30/08/2020 |
+| Total | R$1.903.107,38 | ------------------------- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41400/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41400/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41400"
-sha256_texto: "e7435fc4e784b61f6cb9aea2deb5a4cbffc0dbb6a419b30f636a990181964a50"
+sha256_texto: "5e87cef69952ac90b8f7bef5ae1d1a9f2ad1807a2956892bd64efa81dde650d6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SHA nº 1, de 24 de abril de 2013
@@ -25,7 +25,9 @@ O INSPETOR DA RECEITA FEDERAL DO BRASIL EM SANTA HELENA/PR, no uso da competênc
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>01</p>    <p> </p>    </td>    <td>    <p>LEOMAR    SÉRGIO CAMPOS</p>    </td>    <td>    <p>081.535.359-60</p>    </td>   </tr>  </table>
+| Nº | NOME | CPF |
+| --- | --- | --- |
+| 01 | LEOMAR SÉRGIO CAMPOS | 081.535.359-60 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

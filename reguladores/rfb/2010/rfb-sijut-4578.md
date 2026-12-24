@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4578/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4578"
-sha256_texto: "06c528d78c3998faa27ffebc0b4560dd053adf642935e28dd69c643be32b71f7"
+sha256_texto: "2b16127c7136efe8673cd3aef7384e251e865a9589ff18e862658ae85b715121"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 37, de 21 de dezembro de 2010
@@ -37,27 +37,47 @@ Relação de Ajustes e Alterações ao Leiaute da EFD-PIS/Cofins na versão 1.01
 
 2.6.1.1 - Abertura do arquivo digital e Bloco 0
 
-<table>    <tbody>      <tr>        <td>          <p>Bloco</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Registro</p>        </td>        <td>          <p>Nível</p>        </td>        <td>          <p>Ocorrência</p>        </td>        <td>          <p>Obrigatoriedade           do Registro</p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>0</p>        </td>        <td rowspan="2">          <p>Tabela           de Receita Bruta Mensal para Fins de Rateio de Créditos Comuns</p>        </td>        <td rowspan="2">          <p>0111</p>        </td>        <td rowspan="2">          <p>3</p>        </td>        <td rowspan="2">          <p>1:1</p>        </td>        <td>          <p>O           (se no registro 0110 o Campo "COD_INC_TRIB" = 1 ou 3 e o Campo           "IND_APRO_CRED" = 2)</p>        </td>      </tr>      <tr>        <td>          <p>N           (se no registro 0110 o Campo "COD_INC_TRIB" = 2 ou o Campo           "IND_APRO_CRED" = 1)</p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td>Bloco</td><td>Descrição</td><td>Registro</td><td>Nível</td><td>Ocorrência</td><td>Obrigatoriedade do Registro</td></tr>
+<tr><td rowspan="2">0</td><td rowspan="2">Tabela de Receita Bruta Mensal para Fins de Rateio de Créditos Comuns</td><td rowspan="2">0111</td><td rowspan="2">3</td><td rowspan="2">1:1</td><td>O (se no registro 0110 o Campo "COD_INC_TRIB" = 1 ou 3 e o Campo "IND_APRO_CRED" = 2)</td></tr>
+<tr><td>N (se no registro 0110 o Campo "COD_INC_TRIB" = 2 ou o Campo "IND_APRO_CRED" = 1)</td></tr>
+</table>
 
 2.6.1.4 - Bloco D
 
-<table>    <tbody>      <tr>        <td rowspan="2">          <p>Bloco</p>        </td>        <td rowspan="2">          <p>Descrição</p>        </td>        <td rowspan="2">          <p>Registro</p>        </td>        <td rowspan="2">          <p>Nível</p>        </td>        <td rowspan="2">          <p>Ocorrência</p>        </td>        <td rowspan="2">          <p>Obrigatoriedade           do Registro</p>        </td>        <td colspan="2">          <p>Escrituração</p>        </td>      </tr>      <tr>        <td>          <p>Contribuição           Social</p>        </td>        <td>          <p>Crédito</p>        </td>      </tr>      <tr>        <td>          <p>D</p>        </td>        <td>          <p>Resumo           da Escrituração Diária (Códigos 13, 14, 15, 16 e 18).</p>        </td>        <td>          <p>D300</p>        </td>        <td>          <p>3</p>        </td>        <td>          <p>1:N</p>        </td>        <td>          <p>OC</p>        </td>        <td>          <p>S</p>        </td>        <td>          <p>N</p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td rowspan="2">Bloco</td><td rowspan="2">Descrição</td><td rowspan="2">Registro</td><td rowspan="2">Nível</td><td rowspan="2">Ocorrência</td><td rowspan="2">Obrigatoriedade do Registro</td><td colspan="2">Escrituração</td></tr>
+<tr><td>Contribuição Social</td><td>Crédito</td></tr>
+<tr><td>D</td><td>Resumo da Escrituração Diária (Códigos 13, 14, 15, 16 e 18).</td><td>D300</td><td>3</td><td>1:N</td><td>OC</td><td>S</td><td>N</td></tr>
+</table>
 
 2.6.1.5 - Bloco F
 
-<table>    <tbody>      <tr>        <td rowspan="2">          <p>Bloco</p>        </td>        <td rowspan="2">          <p>Descrição</p>        </td>        <td rowspan="2">          <p>Registro</p>        </td>        <td rowspan="2">          <p>Nível</p>        </td>        <td rowspan="2">          <p>Ocorrência</p>        </td>        <td rowspan="2">          <p>Obrigatoriedade           do Registro</p>        </td>        <td colspan="2">          <p>Escrituração</p>        </td>      </tr>      <tr>        <td>          <p>Contribuição           Social</p>        </td>        <td>          <p>Crédito</p>        </td>      </tr>      <tr>        <td>          <p>F</p>        </td>        <td>          <p>Operações           da Atividade Imobiliária - Custo Incorrido da Unidade Imobiliária</p>        </td>        <td>          <p>F205</p>        </td>        <td>          <p>4</p>        </td>        <td>          <p>1:N</p>        </td>        <td>          <p>OC</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>S</p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td rowspan="2">Bloco</td><td rowspan="2">Descrição</td><td rowspan="2">Registro</td><td rowspan="2">Nível</td><td rowspan="2">Ocorrência</td><td rowspan="2">Obrigatoriedade do Registro</td><td colspan="2">Escrituração</td></tr>
+<tr><td>Contribuição Social</td><td>Crédito</td></tr>
+<tr><td>F</td><td>Operações da Atividade Imobiliária - Custo Incorrido da Unidade Imobiliária</td><td>F205</td><td>4</td><td>1:N</td><td>OC</td><td>N</td><td>S</td></tr>
+</table>
 
 2.6.1.6 - Bloco M
 
-<table>    <tbody>      <tr>        <td>          <p>Bloco</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Registro</p>        </td>        <td>          <p>Nível</p>        </td>        <td>          <p>Ocorrência</p>        </td>        <td>          <p>Obrigatoriedade           do Registro</p>        </td>      </tr>      <tr>        <td>          <p>M</p>        </td>        <td>          <p>Detalhamento           da Contribuição para o PIS/PASEP do Período</p>        </td>        <td>          <p>M210</p>        </td>        <td>          <p>3</p>        </td>        <td>          <p>1:N</p>        </td>        <td>          <p>O           (se escriturados registros nos Blocos A, C, D ou F com CST =           "01", "02", "03" ou "05" (operações           praticadas pelo substituto tributário))</p>        </td>      </tr>      <tr>        <td>          <p>M</p>        </td>        <td>          <p>Detalhamento           da Contribuição para a Seguridade Social - COFINS do Período</p>        </td>        <td>          <p>M610</p>        </td>        <td>          <p>3</p>        </td>        <td>          <p>1:N</p>        </td>        <td>          <p>O           (se escriturados registros nos Blocos A, C, D ou F com CST =           "01", "02", "03" ou "05" (operações           praticadas pelo substituto tributário))</p>        </td>      </tr>    </tbody>  </table>
+| Bloco | Descrição | Registro | Nível | Ocorrência | Obrigatoriedade do Registro |
+| --- | --- | --- | --- | --- | --- |
+| M | Detalhamento da Contribuição para o PIS/PASEP do Período | M210 | 3 | 1:N | O (se escriturados registros nos Blocos A, C, D ou F com CST = "01", "02", "03" ou "05" (operações praticadas pelo substituto tributário)) |
+| M | Detalhamento da Contribuição para a Seguridade Social - COFINS do Período | M610 | 3 | 1:N | O (se escriturados registros nos Blocos A, C, D ou F com CST = "01", "02", "03" ou "05" (operações praticadas pelo substituto tributário)) |
 
 3.1.1- Tabela Versão do Leiaute
 
-<table>    <tbody>      <tr>        <td>          <p>Código</p>        </td>        <td>          <p>Versão</p>        </td>        <td>          <p>Leiaute           Instituído por</p>        </td>        <td>          <p>Início</p>        </td>      </tr>      <tr>        <td>          <p>001</p>        </td>        <td>          <p>1.00</p>        </td>        <td>          <p>ADE           Cofis n<del>º</del> 31/2010</p>        </td>        <td>          <p>01/01/2011</p>        </td>      </tr>      <tr>        <td>          <p>002</p>        </td>        <td>          <p>1.01</p>        </td>        <td>          <p>ADE           Cofis n<del>º</del> 34/2010</p>        </td>        <td>          <p>01/01/2011</p>        </td>      </tr>    </tbody>  </table>
+| Código | Versão | Leiaute Instituído por | Início |
+| --- | --- | --- | --- |
+| 001 | 1.00 | ADE Cofis n~~º~~ 31/2010 | 01/01/2011 |
+| 002 | 1.01 | ADE Cofis n~~º~~ 34/2010 | 01/01/2011 |
 
 Registros A111, C111, C188, C198, C489, C499, C509, C609, D111, D209, D309, D359, D509, D609, F111, F129, F139, F211, 1010, 1020 e 1809: Alteração do tamanho do Campo 02, conforme abaixo:
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>02</p>        </td>        <td>          <p>NUM_PROC</p>        </td>        <td>          <p>Identificação           do processo ou ato concessório</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>020</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 02 | NUM\_PROC | Identificação do processo ou ato concessório | C | 020 | - |
 
 REGISTRO 0150: TABELA DE CADASTRO DO PARTICIPANTE
 
@@ -67,27 +87,41 @@ Observações:
 
 REGISTRO A170: COMPLEMENTO DO DOCUMENTO - ITENS DO DOCUMENTO
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>06</p>        </td>        <td>          <p>VL_DESC</p>        </td>        <td>          <p>Valor           do desconto do item / Exclusão</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 06 | VL\_DESC | Valor do desconto do item / Exclusão | N | - | 02 |
 
 REGISTRO C181: DETALHAMENTO DA CONSOLIDAÇÃO - OPERAÇÕES DE VENDAS - PIS/PASEP
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_DESC</p>        </td>        <td>          <p>Valor           do desconto comercial / Exclusão</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 05 | VL\_DESC | Valor do desconto comercial / Exclusão | N | - | 02 |
 
 REGISTRO C185: DETALHAMENTO DA CONSOLIDAÇÃO - OPERAÇÕES DE VENDAS - COFINS
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_DESC</p>        </td>        <td>          <p>Valor           do desconto comercial / Exclusão</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 05 | VL\_DESC | Valor do desconto comercial / Exclusão | N | - | 02 |
 
 REGISTRO C191: DETALHAMENTO DA CONSOLIDAÇÃO - OPERAÇÕES DE AQUISIÇÃO COM DIREITO A CRÉDITO, E OPERAÇÕES DE DEVOLUÇÃO DE COMPRAS E VENDAS - PIS/PASEP
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>02                                        </p>        </td>        <td>          <p>CNPJ_CPF_PART                                        </p>        </td>        <td>          <p>CNPJ/CPF           do Participante a que se referem as operações consolidadas neste           registro (pessoa jurídica ou pessoa física vendedora/remetente)</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>014</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>06</p>        </td>        <td>          <p>VL_DESC</p>        </td>        <td>          <p>Valor           do desconto comercial / Exclusão</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 02 | CNPJ\_CPF\_PART | CNPJ/CPF do Participante a que se referem as operações consolidadas neste registro (pessoa jurídica ou pessoa física vendedora/remetente) | C | 014 | - |
+| 06 | VL\_DESC | Valor do desconto comercial / Exclusão | N | - | 02 |
 
 REGISTRO C195: DETALHAMENTO DA CONSOLIDAÇÃO - OPERAÇÕES DE AQUISIÇÃO COM DIREITO A CRÉDITO, E OPERAÇÕES DE DEVOLUÇÃO DE COMPRAS E VENDAS - COFINS
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>02                                        </p>        </td>        <td>          <p>CNPJ_CPF_PART                                        </p>        </td>        <td>          <p>CNPJ/CPF           do Participante a que se referem as operações consolidadas neste           registro (pessoa jurídica ou pessoa física vendedora/remetente)</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>014</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>06</p>        </td>        <td>          <p>VL_DESC</p>        </td>        <td>          <p>Valor           do desconto comercial / Exclusão</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 02 | CNPJ\_CPF\_PART | CNPJ/CPF do Participante a que se referem as operações consolidadas neste registro (pessoa jurídica ou pessoa física vendedora/remetente) | C | 014 | - |
+| 06 | VL\_DESC | Valor do desconto comercial / Exclusão | N | - | 02 |
 
 REGISTRO C199: COMPLEMENTO DO DOCUMENTO - OPERAÇÕES DE IMPORTAÇÃO (CÓDIGO 55)
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>06</p>        </td>        <td>          <p>NUM_ACDRAW</p>        </td>        <td>          <p>Número           do Ato Concessório do regime Drawback</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>020</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 06 | NUM\_ACDRAW | Número do Ato Concessório do regime Drawback | C | 020 | - |
 
 REGISTRO C380: NOTA FISCAL DE VENDA A CONSUMIDOR (CÓDIGO 02) - CONSOLIDAÇÃO DE DOCUMENTOS EMITIDOS.
 
@@ -101,25 +135,38 @@ Observações:
 
 REGISTRO D209: PROCESSO REFERENCIADO
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>01</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "D209"</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>004*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "D209" | C | 004\* | - |
 
 REGISTRO D300: RESUMO DA ESCRITURAÇÃO DIÁRIA - BILHETES CONSOLIDADOS DE PASSAGEM RODOVIÁRIO (CÓDIGO 13), DE PASSAGEM AQUAVIÁRIO (CÓDIGO 14), DE PASSAGEM E NOTA DE BAGAGEM (CÓDIGO 15), DE PASSAGEM FERROVIÁRIO (CÓDIGO 16) E RESUMO DE MOVIMENTO DIÁRIO (CÓDIGO 18)
 
 REGISTRO D359: PROCESSO REFERENCIADO
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>01</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "D359"</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>004*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "D359" | C | 004\* | - |
 
 REGISTRO D509: PROCESSO REFERENCIADO
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>01</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "D509"</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>004*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "D509" | C | 004\* | - |
 
 REGISTRO D609: PROCESSO REFERENCIADO
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>01</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "D609"</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>004*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "D609" | C | 004\* | - |
 
 REGISTRO F100: DEMAIS DOCUMENTOS E OPERAÇÕES GERADORAS DE CONTRIBUIÇÃO E CRÉDITOS
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>08</p>        </td>        <td>          <p>VL_BC_PIS</p>        </td>        <td>          <p>Base           de cálculo do PIS/PASEP</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>09</p>        </td>        <td>          <p>ALIQ_PIS</p>        </td>        <td>          <p>Alíquota           do PIS/PASEP</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>12</p>        </td>        <td>          <p>VL_BC_COFINS</p>        </td>        <td>          <p>Base           de cálculo da COFINS</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>13</p>        </td>        <td>          <p>ALIQ_COFINS</p>        </td>        <td>          <p>Alíquota           da COFINS</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008</p>        </td>        <td>          <p>04</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 08 | VL\_BC\_PIS | Base de cálculo do PIS/PASEP | N | - | 04 |
+| 09 | ALIQ\_PIS | Alíquota do PIS/PASEP | N | 008 | 04 |
+| 12 | VL\_BC\_COFINS | Base de cálculo da COFINS | N | - | 04 |
+| 13 | ALIQ\_COFINS | Alíquota da COFINS | N | 008 | 04 |
 
 Observações:
 
@@ -141,15 +188,27 @@ Observações:
 
 REGISTRO F111: PROCESSO REFERENCIADO
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>001</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "F111"</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>004*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 001 | REG | Texto fixo contendo "F111" | C | 004\* | - |
 
 REGISTRO F200: OPERAÇÕES DA ATIVIDADE IMOBILIÁRIA - UNIDADE IMOBILIÁRIA VENDIDA
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>09</p>        </td>        <td>          <p>VL_TOT_VEND</p>        </td>        <td>          <p>Valor           total da unidade imobiliária vendida</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>20</p>        </td>        <td>          <p>PERC_REC_RECEB</p>        </td>        <td>          <p>Percentual           da receita total recebida até o mês, da unidade imobiliária vendida           ((Campo 10 + Campo 11) / Campo 09)</p>        </td>        <td>          <p>N                    </p>        </td>        <td>          <p>006                    </p>        </td>        <td>          <p>02                    </p>        </td>      </tr>      <tr>        <td>          <p>21                                        </p>        </td>        <td>          <p>IND_NAT_EMP                                        </p>        </td>        <td>          <p>Indicador           da Natureza Específica do Empreendimento:</p>          <p>1           - Consórcio</p>          <p>2           - SCP</p>          <p>3           - Incorporação em Condomínio</p>          <p>4           - Outras</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>001*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 09 | VL\_TOT\_VEND | Valor total da unidade imobiliária vendida | N | - | 02 |
+| 20 | PERC\_REC\_RECEB | Percentual da receita total recebida até o mês, da unidade imobiliária vendida ((Campo 10 + Campo 11) / Campo 09) | N | 006 | 02 |
+| 21 | IND\_NAT\_EMP | Indicador da Natureza Específica do Empreendimento:<br>1 - Consórcio<br>2 - SCP<br>3 - Incorporação em Condomínio<br>4 - Outras | N | 001\* | - |
 
 REGISTRO F205: OPERAÇÕES DA ATIVIDADE IMOBILIÁRIA - CUSTO INCORRIDO DA UNIDADE IMOBILIÁRIA
 
-<table>    <tbody>      <tr>        <td>          <p>04</p>        </td>        <td>          <p>VL_CUS_INC_ACUM</p>        </td>        <td>          <p>Valor           Total do Custo Incorrido da unidade imobiliária, acumulado até o mês           da escrituração (Campo 02 + 03)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>14</p>        </td>        <td>          <p>ALIQ_COFINS</p>        </td>        <td>          <p>Alíquota           do COFINS (em percentual)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>15</p>        </td>        <td>          <p>VL_CRED_COFINS_ACUM</p>        </td>        <td>          <p>Valor           Total do Crédito Acumulado sobre o custo incorrido - COFINS (Campo 06 x           14)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>16                    </p>        </td>        <td>          <p>VL_CRED_COFINS_DESC_ANT                    </p>        </td>        <td>          <p>Parcela           do crédito descontada até o período anterior da escrituração -           COFINS (proporcional à receita recebida até o mês anterior).</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>17</p>        </td>        <td>          <p>VL_CRED_COFINS_DESC</p>        </td>        <td>          <p>Parcela           a descontar no período da escrituração            - COFINS (proporcional à receita recebida no mês).</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>18</p>        </td>        <td>          <p>VL_CRED_COFINS_DESC_FUT</p>        </td>        <td>          <p>Parcela           a descontar em períodos futuros - COFINS (Campo 15 - 16 - 17).</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| 04 | VL\_CUS\_INC\_ACUM | Valor Total do Custo Incorrido da unidade imobiliária, acumulado até o mês da escrituração (Campo 02 + 03) | N | - | 02 |
+| --- | --- | --- | --- | --- | --- |
+| 14 | ALIQ\_COFINS | Alíquota do COFINS (em percentual) | N | 008 | 04 |
+| 15 | VL\_CRED\_COFINS\_ACUM | Valor Total do Crédito Acumulado sobre o custo incorrido - COFINS (Campo 06 x 14) | N | - | 02 |
+| 16 | VL\_CRED\_COFINS\_DESC\_ANT | Parcela do crédito descontada até o período anterior da escrituração - COFINS (proporcional à receita recebida até o mês anterior). | N | - | 02 |
+| 17 | VL\_CRED\_COFINS\_DESC | Parcela a descontar no período da escrituração - COFINS (proporcional à receita recebida no mês). | N | - | 02 |
+| 18 | VL\_CRED\_COFINS\_DESC\_FUT | Parcela a descontar em períodos futuros - COFINS (Campo 15 - 16 - 17). | N | - | 02 |
 
 Nível hierárquico - 4
 
@@ -157,7 +216,19 @@ Ocorrência - 1:N
 
 REGISTRO F210: OPERAÇÕES DA ATIVIDADE IMOBILIÁRIA - CUSTO ORÇADO DA UNIDADE IMOBILIÁRIA VENDIDA
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>01</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "F210"</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>004*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>02</p>        </td>        <td>          <p>VL_CUS_ORC</p>        </td>        <td>          <p>Valor           Total do Custo Orçado para Conclusão da Unidade Vendida</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>03</p>        </td>        <td>          <p>VL_EXC</p>        </td>        <td>          <p>Valores           Referentes a Pagamentos a Pessoas Físicas, Encargos Trabalhistas,           Sociais e Previdenciários e à aquisição de bens e serviços não           sujeitos ao pagamento das contribuições</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>04</p>        </td>        <td>          <p>VL_CUS_ORC_AJU</p>        </td>        <td>          <p>Valor           da Base de Calculo do Crédito sobre o Custo Orçado Ajustado (Campo 04           - 05).</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_BC_CRED</p>        </td>        <td>          <p>Valor           da Base de Cálculo do Crédito sobre o Custo Orçado referente ao mês           da escrituração,           proporcionalizada em função da receita recebida no mês.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>06</p>        </td>        <td>          <p>CST_PIS</p>        </td>        <td>          <p>Código           da Situação Tributária referente ao PIS/PASEP, conforme a Tabela           indicada no item 4.3.3.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>002*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>07</p>        </td>        <td>          <p>ALIQ_PIS</p>        </td>        <td>          <p>Alíquota           do PIS/PASEP (em percentual)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>08                    </p>        </td>        <td>          <p>VL_CRED_PIS_UTIL                    </p>        </td>        <td>          <p>Valor           do Crédito sobre o custo orçado a ser utilizado no período da           escrituração - PIS/PASEP (Campo 07 x 09)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>09</p>        </td>        <td>          <p>CST_COFINS</p>        </td>        <td>          <p>Código           da Situação Tributária referente a COFINS, conforme a Tabela indicada           no item 4.3.4.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>002*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>10</p>        </td>        <td>          <p>ALIQ_COFINS</p>        </td>        <td>          <p>Alíquota           da COFINS (em percentual)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>11</p>        </td>        <td>          <p>VL_CRED_COFINS_UTIL</p>        </td>        <td>          <p>Valor           do Crédito sobre o custo orçado a ser utilizado no período da           escrituração - COFINS (Campo 07 x 12)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "F210" | C | 004\* | - |
+| 02 | VL\_CUS\_ORC | Valor Total do Custo Orçado para Conclusão da Unidade Vendida | N | - | 02 |
+| 03 | VL\_EXC | Valores Referentes a Pagamentos a Pessoas Físicas, Encargos Trabalhistas, Sociais e Previdenciários e à aquisição de bens e serviços não sujeitos ao pagamento das contribuições | N | - | 02 |
+| 04 | VL\_CUS\_ORC\_AJU | Valor da Base de Calculo do Crédito sobre o Custo Orçado Ajustado (Campo 04 - 05). | N | - | 02 |
+| 05 | VL\_BC\_CRED | Valor da Base de Cálculo do Crédito sobre o Custo Orçado referente ao mês da escrituração, proporcionalizada em função da receita recebida no mês. | N | - | 02 |
+| 06 | CST\_PIS | Código da Situação Tributária referente ao PIS/PASEP, conforme a Tabela indicada no item 4.3.3. | N | 002\* | - |
+| 07 | ALIQ\_PIS | Alíquota do PIS/PASEP (em percentual) | N | 008 | 04 |
+| 08 | VL\_CRED\_PIS\_UTIL | Valor do Crédito sobre o custo orçado a ser utilizado no período da escrituração - PIS/PASEP (Campo 07 x 09) | N | - | 02 |
+| 09 | CST\_COFINS | Código da Situação Tributária referente a COFINS, conforme a Tabela indicada no item 4.3.4. | N | 002\* | - |
+| 10 | ALIQ\_COFINS | Alíquota da COFINS (em percentual) | N | 008 | 04 |
+| 11 | VL\_CRED\_COFINS\_UTIL | Valor do Crédito sobre o custo orçado a ser utilizado no período da escrituração - COFINS (Campo 07 x 12) | N | - | 02 |
 
 Observações:
 
@@ -179,7 +250,22 @@ Ocorrência - 1:N
 
 REGISTRO F600: CONTRIBUIÇÃO RETIDA NA FONTE
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>    </tbody><thead>      <tr>        <td>          <p>01</p>        </td>        <td>          <p>REG</p>        </td>        <td>          <p>Texto           fixo contendo "F600"</p>        </td>        <td>          <p>C                                        </p>        </td>        <td>          <p>004*                                        </p>        </td>        <td>          <p>-                                        </p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>02                                        </p>        </td>        <td rowspan="2">          <p>IND_NAT_RET                                        </p>        </td>        <td>          <p>Indicador           de Natureza da Retenção na Fonte:</p>          <p>01           - Retenção por Órgãos, Autarquias e Fundações Federais</p>          <p>02           - Retenção por outras Entidades da Administração Pública Federal</p>        </td>        <td rowspan="2">          <p>N</p>        </td>        <td rowspan="2">          <p>002*</p>        </td>        <td rowspan="2">          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>03           - Retenção por Pessoas Jurídicas de Direito Privado</p>          <p>04           - Recolhimento por Sociedade Cooperativa</p>          <p>05           - Retenção por Fabricante de Máquinas e Veículos</p>          <p>99           - Outras Retenções</p>        </td>      </tr>      <tr>        <td>          <p>03</p>        </td>        <td>          <p>DT_RET</p>        </td>        <td>          <p>Data           da Retenção</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>04                    </p>        </td>        <td>          <p>VL_BC_RET                    </p>        </td>        <td>          <p>Valor           da base de calculo da retenção ou do recolhimento (sociedade           cooperativa)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>04</p>        </td>      </tr>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_RET</p>        </td>        <td>          <p>Valor           Total Retido na Fonte / Recolhido (sociedade cooperativa)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>06</p>        </td>        <td>          <p>COD_REC</p>        </td>        <td>          <p>Código           da Receita</p>        </td>        <td>          <p>C                                        </p>        </td>        <td>          <p>004                                        </p>        </td>        <td>          <p>-                                        </p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>07                                        </p>        </td>        <td>          <p>IND_NAT_REC                                        </p>        </td>        <td>          <p>Indicador           da Natureza da Receita:</p>          <p>0           - Receita de Natureza Não Cumulativa</p>          <p>1           - Receita de Natureza Cumulativa</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>001*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>08</p>        </td>        <td rowspan="2">          <p>CNPJ</p>        </td>        <td>          <p>CNPJ           referente a:</p>          <p>-           Fonte Pagadora Responsável pela Retenção / Recolhimento (no caso de o           registro ser escriturado pela pessoa jurídica beneficiária da retenção);           ou</p>        </td>        <td rowspan="2">          <p>N</p>        </td>        <td rowspan="2">          <p>014*</p>        </td>        <td rowspan="2">          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>-           Pessoa Jurídica Beneficiária da Retenção / Recolhimento (no caso de           o registro ser escriturado pela pessoa jurídica responsável pela retenção).</p>        </td>      </tr>      <tr>        <td>          <p>09                                        </p>        </td>        <td>          <p>VL_RET_PIS                                        </p>        </td>        <td>          <p>Valor           Retido na Fonte - Parcela Referente ao PIS/Pasep</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>10</p>        </td>        <td>          <p>VL_RET_COFINS</p>        </td>        <td>          <p>Valor           Retido na Fonte - Parcela Referente a COFINS</p>        </td>        <td>          <p>N                                        </p>        </td>        <td>          <p>-                                        </p>        </td>        <td>          <p>02                                        </p>        </td>      </tr>      <tr>        <td>          <p>11                                        </p>        </td>        <td>          <p>IND_DEC                                        </p>        </td>        <td>          <p>Indicador           da condição da pessoa jurídica declarante:</p>          <p>0           - Beneficiária da Retenção / Recolhimento</p>          <p>1-           Responsável pela Retenção / Recolhimento                    </p>        </td>                                <td>          <p>                     </p>        </td>                                <td>          <p>                     </p>        </td>                                <td>          <p>                     </p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td>N<del>º</del></td><td>Campo</td><td>Descrição</td><td>Tipo</td><td>Tam</td><td><strong>Dec</strong></td></tr>
+<tr><td>01</td><td>REG</td><td>Texto fixo contendo "F600"</td><td>C</td><td>004*</td><td>-</td></tr>
+<tr><td rowspan="2">02</td><td rowspan="2">IND_NAT_RET</td><td>Indicador de Natureza da Retenção na Fonte:<br>01 - Retenção por Órgãos, Autarquias e Fundações Federais<br>02 - Retenção por outras Entidades da Administração Pública Federal</td><td rowspan="2">N</td><td rowspan="2">002*</td><td rowspan="2">-</td></tr>
+<tr><td>03 - Retenção por Pessoas Jurídicas de Direito Privado<br>04 - Recolhimento por Sociedade Cooperativa<br>05 - Retenção por Fabricante de Máquinas e Veículos<br>99 - Outras Retenções</td></tr>
+<tr><td>03</td><td>DT_RET</td><td>Data da Retenção</td><td>N</td><td>008*</td><td>-</td></tr>
+<tr><td>04</td><td>VL_BC_RET</td><td>Valor da base de calculo da retenção ou do recolhimento (sociedade cooperativa)</td><td>N</td><td>-</td><td>04</td></tr>
+<tr><td>05</td><td>VL_RET</td><td>Valor Total Retido na Fonte / Recolhido (sociedade cooperativa)</td><td>N</td><td>-</td><td>02</td></tr>
+<tr><td>06</td><td>COD_REC</td><td>Código da Receita</td><td>C</td><td>004</td><td>-</td></tr>
+<tr><td>07</td><td>IND_NAT_REC</td><td>Indicador da Natureza da Receita:<br>0 - Receita de Natureza Não Cumulativa<br>1 - Receita de Natureza Cumulativa</td><td>N</td><td>001*</td><td>-</td></tr>
+<tr><td rowspan="2">08</td><td rowspan="2">CNPJ</td><td>CNPJ referente a:<br>- Fonte Pagadora Responsável pela Retenção / Recolhimento (no caso de o registro ser escriturado pela pessoa jurídica beneficiária da retenção); ou</td><td rowspan="2">N</td><td rowspan="2">014*</td><td rowspan="2">-</td></tr>
+<tr><td>- Pessoa Jurídica Beneficiária da Retenção / Recolhimento (no caso de o registro ser escriturado pela pessoa jurídica responsável pela retenção).</td></tr>
+<tr><td>09</td><td>VL_RET_PIS</td><td>Valor Retido na Fonte - Parcela Referente ao PIS/Pasep</td><td>N</td><td>-</td><td>02</td></tr>
+<tr><td>10</td><td>VL_RET_COFINS</td><td>Valor Retido na Fonte - Parcela Referente a COFINS</td><td>N</td><td>-</td><td>02</td></tr>
+<tr><td>11</td><td>IND_DEC</td><td>Indicador da condição da pessoa jurídica declarante:<br>0 - Beneficiária da Retenção / Recolhimento<br>1- Responsável pela Retenção / Recolhimento</td><td></td><td></td><td></td></tr>
+</table>
 
 Observações:
 
@@ -195,19 +281,28 @@ Ocorrência - 1:N
 
 REGISTRO F700: DEDUÇÕES DIVERSAS
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>      <tr>        <td>          <p>06                                        </p>        </td>        <td>          <p>VL_BC_OPER                                        </p>        </td>        <td>          <p>Valor           da Base de Cálculo da Operação que ensejou o Valor a Deduzir           informado nos Campos 04 e 05</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>07</p>        </td>        <td>          <p>CNPJ</p>        </td>        <td>          <p>CNPJ           da Pessoa Jurídica relacionada à Operação           que ensejou o Valor a Deduzir informado nos Campos 04 e 05.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>014*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>08</p>        </td>        <td>          <p>INF_COMP</p>        </td>        <td>          <p>Informações           Complementares do Documento/Operação que ensejou o Valor           a Deduzir informado nos Campos 04 e 05.</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>090</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 06 | VL\_BC\_OPER | Valor da Base de Cálculo da Operação que ensejou o Valor a Deduzir informado nos Campos 04 e 05 | N | - | 02 |
+| 07 | CNPJ | CNPJ da Pessoa Jurídica relacionada à Operação que ensejou o Valor a Deduzir informado nos Campos 04 e 05. | N | 014\* | - |
+| 08 | INF\_COMP | Informações Complementares do Documento/Operação que ensejou o Valor a Deduzir informado nos Campos 04 e 05. | C | 090 | - |
 
 Observações: O Campo 07 (CNPJ) não é de preenchimento obrigatório, quando o indicador de origem da operação informado no Campo 02 (IND\_ORI\_DED) for igual a "01 - Créditos Presumidos - Medicamentos" .
 
 REGISTRO F800: CRÉDITOS DECORRENTES DE EVENTOS DE INCORPORAÇÃO, FUSÃO E CISÃO
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>07</p>        </td>        <td>          <p>VL_CRED_PIS</p>        </td>        <td>          <p>Valor           do Crédito Transferido de PIS/Pasep</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-                                        </p>        </td>        <td>          <p>02                                        </p>        </td>      </tr>      <tr>        <td>          <p>08                                        </p>        </td>        <td>          <p>VL_CRED_COFINS                                        </p>        </td>        <td>          <p>Valor           do Crédito Transferido de Cofins</p>        </td>        <td>          <p>N                                        </p>        </td>        <td>          <p>-                                        </p>        </td>        <td>          <p>02                                        </p>        </td>      </tr>      <tr>        <td>          <p>09                                        </p>        </td>        <td>          <p>PER_CRED_CIS                                        </p>        </td>        <td>          <p>Percentual           do crédito original transferido, no caso de evento de Cisão.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>006</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 07 | VL\_CRED\_PIS | Valor do Crédito Transferido de PIS/Pasep | N | - | 02 |
+| 08 | VL\_CRED\_COFINS | Valor do Crédito Transferido de Cofins | N | - | 02 |
+| 09 | PER\_CRED\_CIS | Percentual do crédito original transferido, no caso de evento de Cisão. | N | 006 | 02 |
 
 Observações: Devem ser escriturados neste registro os créditos oriundos da versão de bens e direitos referidos no art. 3~~º~~ das Leis n~~º~~ 10.637/02 e n~~º~~ 10.833/03, em eventos de sucessão decorrentes de fusão, incorporação e cisão de pessoa jurídica domiciliada no País, relacionando-os por cada tipo, conforme Tabela 4.3.6. da EFD-PIS/Cofins.
 
 REGISTRO M100: CRÉDITO DE PIS/PASEP RELATIVO AO PERÍODO
 
-<table>    <tbody>      <tr>        <td>          <p>14</p>        </td>        <td>          <p>VL_CRED_DESC</p>        </td>        <td>          <p>Valor           do Crédito disponível, descontado da contribuição apurada no próprio           período.</p>          <p>Se           IND_DESC_CRED=0, informar o valor total do Campo 12;</p>          <p>Se           IND_DESC_CRED=1, informar o valor parcial do Campo 12.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| 14 | VL\_CRED\_DESC | Valor do Crédito disponível, descontado da contribuição apurada no próprio período.<br>Se IND\_DESC\_CRED=0, informar o valor total do Campo 12;<br>Se IND\_DESC\_CRED=1, informar o valor parcial do Campo 12. | N | - | 02 |
+| --- | --- | --- | --- | --- | --- |
 
 Observações:
 
@@ -221,13 +316,20 @@ Observações:
 
 REGISTRO M300: CONTRIBUIÇÃO DE PIS/PASEP DIFERIDA EM PERÍODOS ANTERIORES - VALORES A PAGAR NO PERÍODO.
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>      <tr>        <td>          <p>03</p>        </td>        <td>          <p>VL_CONT_APUR_DIFER_</p>        </td>        <td>          <p>Valor           da Contribuição Apurada, diferida em períodos anteriores.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_CRED_DESC_DIFER</p>        </td>        <td>          <p>Valor           do Crédito a Descontar vinculado à contribuição diferida.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>06                    </p>        </td>        <td>          <p>VL_CONT_DIFER_ANT                    </p>        </td>        <td>          <p>Valor           da Contribuição a Recolher, diferida em períodos anteriores (Campo 03           - Campo 05)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>07</p>        </td>        <td>          <p>PER_APUR</p>        </td>        <td>          <p>Período           de apuração da contribuição social e dos créditos diferidos (MMAAAA)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>006*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>08</p>        </td>        <td>          <p>DT_RECEB</p>        </td>        <td>          <p>Data           de recebimento da receita, objeto de diferimento</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 03 | VL\_CONT\_APUR\_DIFER\_ | Valor da Contribuição Apurada, diferida em períodos anteriores. | N | - | 02 |
+| 05 | VL\_CRED\_DESC\_DIFER | Valor do Crédito a Descontar vinculado à contribuição diferida. | N | - | 02 |
+| 06 | VL\_CONT\_DIFER\_ANT | Valor da Contribuição a Recolher, diferida em períodos anteriores (Campo 03 - Campo 05) | N | - | 02 |
+| 07 | PER\_APUR | Período de apuração da contribuição social e dos créditos diferidos (MMAAAA) | N | 006\* | - |
+| 08 | DT\_RECEB | Data de recebimento da receita, objeto de diferimento | N | 008\* | - |
 
 Observações: O valor do Campo 06 (VL\_CONT\_DIFER\_ANT) será recuperado no registro M210, Campo 12, que detalha a contribuição devida no período da escrituração.
 
 REGISTRO M500: CRÉDITO DE COFINS RELATIVO AO PERÍODO
 
-<table>    <tbody>      <tr>        <td>          <p>14</p>        </td>        <td>          <p>VL_CRED_DESC</p>        </td>        <td>          <p>Valor           do Crédito disponível, descontado da contribuição apurada no próprio           período.</p>          <p>Se           IND_DESC_CRED=0, informar o valor total do Campo 12;</p>          <p>Se           IND_DESC_CRED=1, informar o valor parcial do Campo 12.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+| 14 | VL\_CRED\_DESC | Valor do Crédito disponível, descontado da contribuição apurada no próprio período.<br>Se IND\_DESC\_CRED=0, informar o valor total do Campo 12;<br>Se IND\_DESC\_CRED=1, informar o valor parcial do Campo 12. | N | - | 02 |
+| --- | --- | --- | --- | --- | --- |
 
 Observações:
 
@@ -241,26 +343,48 @@ Observações:
 
 REGISTRO M620: AJUSTES DA COFINS APURADA
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>04</p>        </td>        <td>          <p>COD_AJ</p>        </td>        <td>          <p>Código           do ajuste, conforme a Tabela indicada no item 4.3.8.</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>002*                    </p>        </td>                                <td>          <p>                     </p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 04 | COD\_AJ | Código do ajuste, conforme a Tabela indicada no item 4.3.8. | C | 002\* |  |
 
 REGISTRO M700: COFINS DIFERIDA EM PERÍODOS ANTERIORES - VALORES A PAGAR NO PERÍODO.
 
-<table>    <thead>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p><strong>Dec</strong></p>        </td>      </tr>      <tr>        <td>          <p>03</p>        </td>        <td>          <p>VL_CONT_APUR_DIFER</p>        </td>        <td>          <p>Valor           da Contribuição Apurada, diferida em períodos anteriores.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </thead>    <tbody>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_CRED_DESC_DIFER</p>        </td>        <td>          <p>Valor           do Crédito a Descontar vinculado à contribuição diferida.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>06                    </p>        </td>        <td>          <p>VL_CONT_DIFER_ANT                    </p>        </td>        <td>          <p>Valor           da Contribuição a Recolher, diferida em períodos anteriores (Campo 03           - Campo 05)</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>      <tr>        <td>          <p>07</p>        </td>        <td>          <p>PER_APUR</p>        </td>        <td>          <p>Período           de apuração da contribuição social e dos créditos diferidos (MMAAAA).</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>006*</p>        </td>        <td>          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>08</p>        </td>        <td>          <p>DT_RECEB</p>        </td>        <td>          <p>Data           de recebimento da receita, objeto de diferimento.</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>008*</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | **Dec** |
+| --- | --- | --- | --- | --- | --- |
+| 03 | VL\_CONT\_APUR\_DIFER | Valor da Contribuição Apurada, diferida em períodos anteriores. | N | - | 02 |
+| 05 | VL\_CRED\_DESC\_DIFER | Valor do Crédito a Descontar vinculado à contribuição diferida. | N | - | 02 |
+| 06 | VL\_CONT\_DIFER\_ANT | Valor da Contribuição a Recolher, diferida em períodos anteriores (Campo 03 - Campo 05) | N | - | 02 |
+| 07 | PER\_APUR | Período de apuração da contribuição social e dos créditos diferidos (MMAAAA). | N | 006\* | - |
+| 08 | DT\_RECEB | Data de recebimento da receita, objeto de diferimento. | N | 008\* | - |
 
 Observações: O valor do Campo 06 (VL\_CONT\_DIFER\_ANT) será recuperado no registro M610, Campo 12, que detalha a contribuição devida no período da escrituração.
 
 REGISTRO 1010: PROCESSO REFERENCIADO - AÇÃO JUDICIAL
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>02</p>        </td>        <td>          <p>NUM_PROC</p>        </td>        <td>          <p>Identificação           do Numero do Processo Judicial</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>020</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 02 | NUM\_PROC | Identificação do Numero do Processo Judicial | C | 020 | - |
 
 REGISTRO 1020: PROCESSO REFERENCIADO - PROCESSO ADMINISTRATIVO
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td>          <p>02</p>        </td>        <td>          <p>NUM_PROC</p>        </td>        <td>          <p>Identificação           do Processo Administrativo ou da Decisão Administrativa</p>        </td>        <td>          <p>C</p>        </td>        <td>          <p>020</p>        </td>        <td>          <p>-</p>        </td>      </tr>    </tbody>  </table>
+| N~~º~~ | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 02 | NUM\_PROC | Identificação do Processo Administrativo ou da Decisão Administrativa | C | 020 | - |
 
 REGISTRO 1300: CONTROLE DOS VALORES RETIDOS NA FONTE - PIS/PASEP
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>02                                        </p>        </td>        <td rowspan="2">          <p>IND_NAT_RET                                        </p>        </td>        <td>          <p>Indicador           de Natureza da Retenção na Fonte:                                        </p>          <p>01           - Retenção por Órgãos, Autarquias e Fundações Federais                                        </p>          <p>02           - Retenção por outras Entidades da Administração Pública Federal                    </p>          <p>03           - Retenção por Pessoas Jurídicas de Direito Privado                                        </p>        </td>        <td rowspan="2">          <p>N</p>        </td>        <td rowspan="2">          <p>002*</p>        </td>        <td rowspan="2">          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>04           - Recolhimento por Sociedade Cooperativa                                        </p>          <p>05           - Retenção por Fabricante de Máquinas e Veículos                                        </p>          <p>99           - Outras Retenções                                        </p>        </td>      </tr>      <tr>        <td>          <p>05                    </p>        </td>        <td>          <p>VL_RET_DED                    </p>        </td>        <td>          <p>Valor           da Retenção deduzida da Contribuição Devida</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td>N<del>º</del></td><td>Campo</td><td>Descrição</td><td>Tipo</td><td>Tam</td><td>Dec</td></tr>
+<tr><td rowspan="2">02</td><td rowspan="2">IND_NAT_RET</td><td>Indicador de Natureza da Retenção na Fonte:<br>01 - Retenção por Órgãos, Autarquias e Fundações Federais<br>02 - Retenção por outras Entidades da Administração Pública Federal<br>03 - Retenção por Pessoas Jurídicas de Direito Privado</td><td rowspan="2">N</td><td rowspan="2">002*</td><td rowspan="2">-</td></tr>
+<tr><td>04 - Recolhimento por Sociedade Cooperativa<br>05 - Retenção por Fabricante de Máquinas e Veículos<br>99 - Outras Retenções</td></tr>
+<tr><td>05</td><td>VL_RET_DED</td><td>Valor da Retenção deduzida da Contribuição Devida</td><td>N</td><td>-</td><td>02</td></tr>
+</table>
 
 REGISTRO 1700: CONTROLE DOS VALORES RETIDOS NA FONTE - COFINS
 
-<table>    <tbody>      <tr>        <td>          <p>N<del>º</del></p>        </td>        <td>          <p>Campo</p>        </td>        <td>          <p>Descrição</p>        </td>        <td>          <p>Tipo</p>        </td>        <td>          <p>Tam</p>        </td>        <td>          <p>Dec</p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>02                                        </p>        </td>        <td rowspan="2">          <p>IND_NAT_RET                                        </p>        </td>        <td>          <p>Indicador           de Natureza da Retenção na Fonte:                    </p>          <p>01           - Retenção por Órgãos, Autarquias e Fundações Federais                    </p>          <p>02           - Retenção por outras Entidades da Administração Pública Federal                    </p>          <p>03           - Retenção por Pessoas Jurídicas de Direito Privado</p>        </td>        <td rowspan="2">          <p>N</p>        </td>        <td rowspan="2">          <p>002*</p>        </td>        <td rowspan="2">          <p>-</p>        </td>      </tr>      <tr>        <td>          <p>04           - Recolhimento por Sociedade Cooperativa</p>          <p>05           - Retenção por Fabricante de Máquinas e Veículos</p>          <p>99           - Outras Retenções</p>        </td>      </tr>      <tr>        <td>          <p>05</p>        </td>        <td>          <p>VL_RET_DED</p>        </td>        <td>          <p>Valor           da Retenção deduzida da Contribuição Devida</p>        </td>        <td>          <p>N</p>        </td>        <td>          <p>-</p>        </td>        <td>          <p>02</p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td>N<del>º</del></td><td>Campo</td><td>Descrição</td><td>Tipo</td><td>Tam</td><td>Dec</td></tr>
+<tr><td rowspan="2">02</td><td rowspan="2">IND_NAT_RET</td><td>Indicador de Natureza da Retenção na Fonte:<br>01 - Retenção por Órgãos, Autarquias e Fundações Federais<br>02 - Retenção por outras Entidades da Administração Pública Federal<br>03 - Retenção por Pessoas Jurídicas de Direito Privado</td><td rowspan="2">N</td><td rowspan="2">002*</td><td rowspan="2">-</td></tr>
+<tr><td>04 - Recolhimento por Sociedade Cooperativa<br>05 - Retenção por Fabricante de Máquinas e Veículos<br>99 - Outras Retenções</td></tr>
+<tr><td>05</td><td>VL_RET_DED</td><td>Valor da Retenção deduzida da Contribuição Devida</td><td>N</td><td>-</td><td>02</td></tr>
+</table>

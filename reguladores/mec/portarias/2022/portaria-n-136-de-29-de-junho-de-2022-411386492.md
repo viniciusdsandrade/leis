@@ -25,6 +25,10 @@ Homologar o Resultado Final do Processo Seletivo Simplificado destinado à contr
 
 Área de Estudo/Disciplina: ATENDIMENTO EDUCACIONAL ESPECIALIZADO - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INSC.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL DE PONTOS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A-05</p></td>      <td rowspan="1" colspan="1"><p>Ludmila Lins Bezerra</p></td>      <td rowspan="1" colspan="1"><p>78,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A-08</p></td>      <td rowspan="1" colspan="1"><p>Beatriz Alves Silva</p></td>      <td rowspan="1" colspan="1"><p>66,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A-04</p></td>      <td rowspan="1" colspan="1"><p>Talys Moratti Lemos de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>44,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| **INSC.** | **NOME** | **TOTAL DE PONTOS** | **CLASSIFICAÇÃO** |
+| --- | --- | --- | --- |
+| A-05 | Ludmila Lins Bezerra | 78,80 | 1º |
+| A-08 | Beatriz Alves Silva | 66,80 | 2º |
+| A-04 | Talys Moratti Lemos de Oliveira | 44,00 | 3º |
 
 FABIO LYRIO SANTOS

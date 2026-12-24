@@ -21,6 +21,8 @@ O SECRETÁRIO DE COMUNICAÇÃO SOCIAL ELETRÔNICA DO MINISTÉRIO DAS COMUNICAÇ�
 
 **Art. 1º** O Anexo da Portaria MCOM nº 12.219, de 19 de fevereiro de 2024, passa a vigorar com o acréscimo de dispensa da obrigação de transmitir o Programa Oficial de Informações dos Poderes da República (A Voz do Brasil), nos dias 13, 16, 17, 18, 19 e 20 de setembro de 2024, com abrangência restrita ao estado do Rio Grande do Sul, em decorrência da realização da Semana Farroupilha de Piratini, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semana Farroupilha de Piratini</p></td>      <td rowspan="1" colspan="1"><p>13, 16, 17, 18, 19 e 20 de setembro de 2024</p></td>      <td rowspan="1" colspan="1"><p>Dispensa</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | UF |
+| --- | --- | --- | --- | --- |
+| Semana Farroupilha de Piratini | 13, 16, 17, 18, 19 e 20 de setembro de 2024 | Dispensa | Estadual | RS |
 
 Wilson Diniz Wellisch

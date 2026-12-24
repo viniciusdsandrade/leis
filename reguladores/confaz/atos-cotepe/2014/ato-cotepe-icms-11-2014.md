@@ -36,4 +36,248 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td></td> <td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>CNPJ BASE</strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>ABENGOA BIOENERGIA AGROINDÚSTRIA LTDA</p> </td> <td> <p>6.252.818</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>ACOL DISTRIBUIDORA DE COMBUSTÍVEL LTDA</p> </td> <td> <p>7.013.489</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>AÇÚCAR E ÁLCOOL OSWALDO RIBEIRO DE MENDONÇA LTDA</p> </td> <td> <p>51.990.778</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>AÇUCAREIRA QUATÁ S/A</p> </td> <td> <p>60.855.574</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>AÇUCAREIRA VIRGOLINO DE OLIVEIRA S/A</p> </td> <td> <p>7.024.792</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>AÇUCAREIRA ZILLO LORENZETTI S/A</p> </td> <td> <p>51.422.988</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>ADEAGRO VALE DO IVINHEMA S.A.</p> </td> <td> <p>7.903.169</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>AGRO ENERGIA SANTA LUZIA S.A.</p> </td> <td> <p>8.906.558</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>AGRO INDUSTRIAL VISTA ALEGRE LTDA</p> </td> <td> <p>44.836.856</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>AGROINDUSTRIAL OESTE PAULISTA LTDA     </p> </td> <td> <p>4.282.818</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>AGROINDUSTRIAL SANTA JULIANA S/A</p> </td> <td> <p>5.980.986</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>AGROPÉU AGRO INDUSTRIAL DE POMPÉU S/A</p> </td> <td> <p>16.617.789</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>ALCOAZUL S/A - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>44.776.409</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>ALCOESTE - DESTILARIA FERNANDÓPOLIS S/A  </p> </td> <td> <p>43.545.284</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>ALCOOLPETRO DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</p> </td> <td> <p>8.569.652</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ALCOOLVALE S/A ALCOOL E ACUCAR</p> </td> <td> <p>15.444.904</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>ALE COMBUSTÍVEIS S/A</p> </td> <td> <p>1.136.598</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>ALESAT COMBUSTÍVEIS S/A</p> </td> <td> <p>23.314.594</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>ANDRADE AÇÚCAR E ÁLCOOL S/A</p> </td> <td> <p>54.929.021</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>ANTONIO FERNANDO TIROLLI &amp; CIA LTDA</p> </td> <td> <p>53.800.207</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>ANTONIO RUETTE AGROINDUSTRIAL LTDA</p> </td> <td> <p>51.843.514</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>ARALCO S/A - INDÚSTRIA E COMÉRCIO</p> </td> <td> <p>51.086.080</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>ATENA TECNOLOGIAS EM ENERGIA NATURAL LTDA</p> </td> <td> <p>7.458.537</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>ATLANTA DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>1.595.949</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>BAMBUÍ BIOENERGIA S.A.</p> </td> <td> <p>7.930.999</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>BIOENERGETICA AROEIRA S.A.</p> </td> <td> <p>8.355.201</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>BIOENERGÉTICA BOA ESPERANÇA LTDA</p> </td> <td> <p>14.060.293</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>BIOENERGETICA VALE DO PARACATU SA</p> </td> <td> <p>8.793.343</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>BIOENERGIA DO BRASIL S/A</p> </td> <td> <p>8.046.650</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>BIOPETRÓLEO DO BRASIL DISTRIB COMB LTDA</p> </td> <td> <p>13.485.658</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>BIOSAURO - ÁLCOOIS E BIODIESEL LTDA</p> </td> <td> <p>7.508.218</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>BIOSEV BIOENERGIA S/A (NOME EMPRESARIAL ANTERIOR: LDC-SEV BIOENERGIA S/A)</p> </td> <td> <p>49.213.747</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>BIOSEV S.A.</p> </td> <td> <p>15.527.906</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>BIOSEV S.A. FILIAL RIO BRILHANTE</p> </td> <td> <p>15.527.90</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>BP BRASIL LTDA</p> </td> <td> <p>2.420.391</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>BRANCO PERES AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>43.619.832</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>CACU COMERCIO E INDUSTRIA DE ACUCAR E ALCOOL LTDA</p> </td> <td> <p>7.996.345</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>CAFEALCOOL AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>55.090.971</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>CENTRAL ENERGÉTICA ACUCAR E ALCOOL LTDA</p> </td> <td> <p>8.057.019</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>CENTRAL ENERGÉTICA MORENO AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>45.765.914</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>CENTRAL ENERGÉTICA MORENO DE MONTE APRAZÍVEL AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>4.171.382</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>CENTRAL ENERGÉTICA VALE DO SAPUCAÍ LTDA</p> </td> <td> <p>00.372.496</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>CEREALE BRASIL AGROINDUSTRIAL LTDA</p> </td> <td> <p>7.825.834</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>CERRADINHO AÇÚCAR, ETANOL E ENERGIA S/A</p> </td> <td> <p>47.062.997</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>CIAPETRO DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</p> </td> <td> <p>1.466.091</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>CLEALCO AÇÚCAR E ÁLCOOL S/A</p> </td> <td> <p>45.483.450</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>COCAL - COMÉRCIO INDÚSTRIA CANAÃ AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>44.373.108</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>COMPANHIA AGRÍCOLA PONTENOVENSE</p> </td> <td> <p>23.796.998</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>COMPANHIA BRASILEIRA DE AÇÚCAR E ÁLCOOL</p> </td> <td> <p>2.995.097</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>COMPANHIA ENERGÉTICA SÃO JOSÉ</p> </td> <td> <p>5.266.880</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>COMPANHIA ENERGETICA VALE DO SÃO SIMAO</p> </td> <td> <p>8.215.996</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>COOPERATIVA DE PRODUTORES DE CANA-DE-ACUCAR, ACUCAR E ALCOOL DO ESTADO DE SP</p> </td> <td> <p>61.149.589</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>COPERCANA DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</p> </td> <td> <p>10.204.914</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>COPERSUCAR S.A.</p> </td> <td> <p>10.265.949</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>COPLASA AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>5.928.246</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>COSAN CENTROESTE ACUCAR E ACOOL LTDA</p> </td> <td> <p>8.619.844</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>CRUZ DE MALTA DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>7.723.581</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>DA MATA S/A AÇÚCAR E ÁLCOOL</p> </td> <td> <p>8.110.543</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>DASA DESTILARIA DE ÁLCOOL SERRA DOS AIMORES S/A</p> </td> <td> <p>18.054.379</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>DELLA COLETTA BIOENERGIA S/A</p> </td> <td> <p>44.691.236</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>DELOS - DESTILARIA LOPES DA SILVA LTDA</p> </td> <td> <p>71.322.523</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>DESTILARIA ÁGUA BONITA LTDA</p> </td> <td> <p>50.227.255</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>DESTILARIA ALCÍDIA S/A</p> </td> <td> <p>46.448.270</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>DESTILARIA GENERALCO S/A</p> </td> <td> <p>44.845.915</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>DESTILARIA GRIZZO LTDA</p> </td> <td> <p>50.749.399</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>DESTILARIA LONDRA LTDA</p> </td> <td> <p>49.605.157</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>DESTILARIA PYLES LTDA</p> </td> <td> <p>49.381.734</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>DESTILARIA SANTA CLARA LTDA</p> </td> <td> <p>56.732.928</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>DESTILARIA VALE DO PARACATU - AGROENERGIA LTDA</p> </td> <td> <p>7.459.492</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>DESTILARIA VEREDAS INDÚSTRIA DE AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>10.452.413</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>DIANA - DESTILARIA DE ÁLCOOL NOVA AVANHANDAVA LTDA</p> </td> <td> <p>45.902.707</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>DISTRIBUIDORA DE COMBUSTÍVEIS MASUT LTDA</p> </td> <td> <p>2.368.373</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>DISTRIBUIDORA DE COMBUSTÍVEIS TORRÃO LTDA</p> </td> <td> <p>1.902.563</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>DISTRIBUIDORA MONTEPETRO DE PETRÓLEO LTDA</p> </td> <td> <p>1.911.853</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>DISTRIBUIDORA RIO BRANCO DE PETRÓLEO LTDA</p> </td> <td> <p>1.256.137</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>DMAIS DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>3.565.937</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>ENERGETICA SÃO SIMAO S/A </p> </td> <td> <p>2.348.861</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>FERRARI AGROINDÚSTRIA S/A</p> </td> <td> <p>54.846.951</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>FIGUEIRA INDÚSTRIA E COMÉRCIO S/A (NOME EMPRESARIAL ANTERIOR: ARALCO S/A - AÇÚCAR E ÁLCOOL)</p> </td> <td> <p>8.391.345</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>FISCHER S/A - COM IND E AGRICULTURA</p> </td> <td> <p>33.010.786</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>FLEXPETRO DISTRIB DERIV PETRÓLEO LTDA</p> </td> <td> <p>8.892.436</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>FLORESTA S/A ACUCAR E ALCOOL</p> </td> <td> <p>8.048.772</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>GOIASA GOIATUBA ALCOOL LTDA</p> </td> <td> <p>02.773.95</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>GOL COMBUSTÍVEIS LTDA</p> </td> <td> <p>6.983.874</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>GUARANI S/A (NOME EMPRESARIAL ANTERIOR: AÇÚCAR GUARANI S/A)</p> </td> <td> <p>47.080.619</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>IACO AGRICOLA S/A</p> </td> <td> <p>7.895.728</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>IBÉRIA INDUSTRIAL E COMERCIAL LTDA</p> </td> <td> <p>4.839.268</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>IDAZA DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</p> </td> <td> <p>1.787.793</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>INDÚSTRIA E COMÉRCIO DE AGUARDENTE E ÁLCOOL FOLTRAN LTDA</p> </td> <td> <p>51.382.935</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>IPIRANGA PRODUTOS DE PETRÓLEO S/A</p> </td> <td> <p>33.337.122</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>IRMÃOS MALOSSO LTDA</p> </td> <td> <p>49.976.251</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>IRMÃOS TONIELLO LTDA</p> </td> <td> <p>71.321.566</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>ITUIUTABA BIOENERGIA LTDA</p> </td> <td> <p>8.164.344</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>IVINHEMA AGROENERGIA S.A.</p> </td> <td> <p>7.636.071</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>J PILON S/A - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>47.254.396</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>JALLES MACHADO S.A.</p> </td> <td> <p>2.635.522</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>JOSÉ GRANELLI &amp; FILHOS LTDA</p> </td> <td> <p>56.624.174</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>LIDERPETRO DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>1.083.568</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>LOGUM LOGISTICA SA</p> </td> <td> <p>9.584.935</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>MONTEVERDE AGRO-ENERGETICA S.A</p> </td> <td> <p>00.143.381</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>MORANTE BERGAMASCHI &amp; CIA LTDA</p> </td> <td> <p>53.592.226</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>NARDINI AGROINDÚSTRIA LTDA.</p> </td> <td> <p>48.708.267</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>NG BIOENERGIA S/A</p> </td> <td> <p>12.877.416</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>NOBLE BRASIL LTDA</p> </td> <td> <p>6.315.338</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>NOROESTE DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</p> </td> <td> <p>1.966.325</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>PARAÍSO BIOENERGIA LTDA</p> </td> <td> <p>46.363.016</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>PARAPUÃ AGROINDUSTRIAL S/A</p> </td> <td> <p>7.969.961</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>PEDRA AGROINDUSTRIAL S/A</p> </td> <td> <p>71.304.687</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>PETROBRAS DISTRIBUIDORA S/A</p> </td> <td> <p>34.274.233</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>PETROEXPRESS DISTRIB DE COMBUSTÍVEIS E DERIVADOS DE PETRÓLEO LTDA</p> </td> <td> <p>2.924.588</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>PETROLUZ DISTRIBUIDORA LTDA</p> </td> <td> <p>3.016.811</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>PETROMAIS DISTRIB DE PETRÓLEO LTDA</p> </td> <td> <p>5.594.763</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>PETRONAC DIST NAC DER PETR ALC LTDA</p> </td> <td> <p>2.123.223</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>PIONEIROS BIOENERGIA S/A</p> </td> <td> <p>51.096.477</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>PITANGUEIRAS AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>44.870.939</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>POTENCIAL PETRÓLEO LTDA</p> </td> <td> <p>80.795.727</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>RAÍZEN ARARAQUARA AÇÚC E ÁLC LTDA (NOME EMP. ANTERIOR: COSAN ARARAQUARA A. A. LTDA)</p> </td> <td> <p>43.960.335</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>RAÍZEN CARAAPÓ S.A. AÇÚCAR E ÁLCOOL</p> </td> <td> <p>9.538.989</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>RAÍZEN COMBUSTÍVEIS S.A.</p> </td> <td> <p>33.453.598</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>RAÍZEN ENERGIA S/A (NOME EMPRESARIAL ANTERIOR: COSAN S/A AÇÚCAR E ÁLCOOL)</p> </td> <td> <p>8.070.508</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>RAÍZEN PARAGUAÇU S/A (NOME EMPRESARIAL ANTERIOR: COSAN PARAGUAÇU S/A)</p> </td> <td> <p>52.189.420</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>RAÍZEN TARUMÃ S/A (NOME EMPRESARIAL ANTERIOR: COSAN ALIMENTOS S/A)</p> </td> <td> <p>62.092.739</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>REÁLCOOL DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>11.428.668</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>REDE SOL FUEL DISTRIBUIDORA LTDA</p> </td> <td> <p>2.913.444</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>RENUKA DO BRASIL S/A (NOME EMPRESARIAL ANTERIOR: EQUIPAV S/A AÇÚCAR E ÁLCOOL)</p> </td> <td> <p>43.932.102</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>REVATI S/A AÇÚCAR E ÁLCOOL (NOME EMPRESARIAL ANTERIOR: BIOPAV S/A AÇÚCAR E ÁLCOOL)</p> </td> <td> <p>8.614.277</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>RIO CLARO AGROINDUSTRIAL S.A.</p> </td> <td> <p>8.598.391</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>RIO VERMELHO AÇÚCAR E ÁLCOOL S/A</p> </td> <td> <p>68.316.801</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>ROYAL FIC DISTR DERIVADOS PETRÓLEO LTDA</p> </td> <td> <p>1.349.764</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>RUFF CJ DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>00.756.149</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>RUMOS DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>10.767.247</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>S A USINA CORURIPE ACUCAR E ALCOOL</p> </td> <td> <p>12.229.415</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>SADA BIO-ENERGIA E AGRICULTURA LTDA</p> </td> <td> <p>6.044.698</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>SANTA CRUZ S/A - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>43.948.488</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>SANTA MARIA INDÚSTRIA DE ÁLCOOL LTDA</p> </td> <td> <p>6.046.699</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>SÃO MARTINHO S/A</p> </td> <td> <p>51.466.860</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>SÃO PEDRO BIOENERGIA S/A (NOME EMPRESARIAL ANTERIOR: ALFA AGROENERGIA S/A)</p> </td> <td> <p>51.050.763</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>SIMARELLI DISTRIBUIDORA DE DERIVADOS DE PETRÓLEO LTDA</p> </td> <td> <p>00.942.246</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>SP INDÚSTRIA E DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>1.387.400</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>STOCK DISTRIBUIDORA DE PETRÓLEO LTDA</p> </td> <td> <p>14.546.191</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>TGM IND E COM DE ÁLCOOL E AGUARDENTE LTDA</p> </td> <td> <p>47.233.416</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>TOBRÁS DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</p> </td> <td> <p>5.759.383</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>TONON BIOENERGIA S.A.</p> </td> <td> <p>7.914.230</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>U.S.J. - ACUCAR E ALCOOL S/A</p> </td> <td> <p>44.209.336</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>UMOE BIOENERGY S/A (NOME EMPRESARIAL ANTERIOR: DESTILARIA PARANAPANEMA S/A)</p> </td> <td> <p>3.445.208</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>UNIALCO S/A ÁLCOOL E AÇÚCAR</p> </td> <td> <p>44.984.490</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>UNIDADE CENTRAL ITUMBIARA</p> </td> <td> <p>8.517.600</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>UNIDADE ITUIUTABA BIOENERGIA</p> </td> <td> <p>8.164.344</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>UNIDADE TROPICAL</p> </td> <td> <p>8.195.806</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>USA - USINA SANTO ÂNGELO LTDA</p> </td> <td> <p>19.537.471</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>USINA AÇUCAREIRA ESTER S/A</p> </td> <td> <p>60.892.098</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>USINA AÇUCAREIRA GUAÍRA LTDA</p> </td> <td> <p>44.346.583</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>USINA AÇUCAREIRA SÃO MANOEL S/A</p> </td> <td> <p>60.329.174</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>USINA ALTA MOGIANA S/A AÇÚCAR E ÁLCOOL</p> </td> <td> <p>53.009.825</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>USINA ALTO ALEGRE S/A - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>48.295.562</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>USINA ARAGUARI LTDA</p> </td> <td> <p>8.415.816</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>USINA BARRA GRANDE DE LENCÓIS S/A</p> </td> <td> <p>51.422.921</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>USINA BATATAIS S/A - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>54.470.679</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>USINA BAZAN S/A</p> </td> <td> <p>55.109.565</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>USINA BELA VISTA S/A</p> </td> <td> <p>4.969.941</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>USINA CAETE S A</p> </td> <td> <p>12.282.034</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>USINA CERRADÃO LTDA</p> </td> <td> <p>8.056.257</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>USINA COLOMBO S/A AÇUCAR E ALCOOL</p> </td> <td> <p>44.330.975</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>USINA CONQUISTA DE MINAS LTDA.</p> </td> <td> <p>13.756.458</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>USINA CONQUISTA DO PONTAL S/A</p> </td> <td> <p>7.298.800</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>USINA CONTINENTAL S/A</p> </td> <td> <p>6.026.236</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>USINA DELTA S/A</p> </td> <td> <p>13.537.735</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>USINA ELDORADO S.A.</p> </td> <td> <p>5.620.523</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>USINA FRUTAL ACUCAR E ALCOOL LTDA.</p> </td> <td> <p>7.455.944</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>USINA GOIANESIA S/A</p> </td> <td> <p>2.460.988</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>USINA GUARIROBA LTDA</p> </td> <td> <p>7.398.533</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>USINA IACANGA DE AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>7.280.328</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>USINA IPIRANGA DE AÇÚCAR E ÁLCOOL S/A</p> </td> <td> <p>47.544.176</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>USINA ITAJOBI LTDA - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>43.533.819</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>USINA ITAPAGIPE ACUCAR E ALCOOL LTDA</p> </td> <td> <p>6.059.962</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>USINA JJ - ETANOL E AÇÚCAR LTDA</p> </td> <td> <p>7.964.642</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>USINA MOEMA AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>49.972.326</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>USINA MONTE ALEGRE LTDA</p> </td> <td> <p>22.587.68</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>USINA OUROESTE AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>5.553.456</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>USINA PANORAMA S/A </p> </td> <td> <p>8.704.527</p> </td> </tr><tr><td> <p>181</p> </td> <td> <p>USINA RIO PARDO LTDA</p> </td> <td> <p>8.657.268</p> </td> </tr><tr><td> <p>182</p> </td> <td> <p>USINA RIO VERDE LTDA</p> </td> <td> <p>2.043.917</p> </td> </tr><tr><td> <p>183</p> </td> <td> <p>USINA SANTA ADÉLIA S/A</p> </td> <td> <p>50.376.938</p> </td> </tr><tr><td> <p>184</p> </td> <td> <p>USINA SANTA FÉ S/A</p> </td> <td> <p>45.281.813</p> </td> </tr><tr><td> <p>185</p> </td> <td> <p>USINA SANTA HELENA DE ACUCAR E ALCOOL S/A</p> </td> <td> <p>2.673.754</p> </td> </tr><tr><td> <p>186</p> </td> <td> <p>USINA SANTA ISABEL S/A             </p> </td> <td> <p>47.524.632</p> </td> </tr><tr><td> <p>187</p> </td> <td> <p>USINA SANTA LUCIA S/A</p> </td> <td> <p>44.207.249</p> </td> </tr><tr><td> <p>188</p> </td> <td> <p>USINA SANTA ROSA LTDA</p> </td> <td> <p>45.483.146</p> </td> </tr><tr><td> <p>189</p> </td> <td> <p>USINA SANTO ANTÔNIO S/A</p> </td> <td> <p>71.324.784</p> </td> </tr><tr><td> <p>190</p> </td> <td> <p>USINA SÃO DOMINGOS - AÇÚCAR E ÁLCOOL S/A </p> </td> <td> <p>47.063.128</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>USINA SÃO FRANCISCO S/A</p> </td> <td> <p>71.324.792</p> </td> </tr><tr><td> <p>192</p> </td> <td> <p>USINA SÃO JOSÉ DA ESTIVA S/A - AÇÚCAR E ÁLCOOL</p> </td> <td> <p>53.172.300</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>USINA SÃO JOSÉ S/A AÇÚCAR E ÁLCOOL</p> </td> <td> <p>56.563.729</p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>USINA SAO LUIZ S/A</p> </td> <td> <p>53.408.860</p> </td> </tr><tr><td> <p>195</p> </td> <td> <p>USINA SÃO MARTINHO S/A</p> </td> <td> <p>48.663.421</p> </td> </tr><tr><td> <p>196</p> </td> <td> <p>USINA SÃO PAULO ENERGIA E ETANOL S.A.</p> </td> <td> <p>5.935.048</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>USINA UBERABA S/A</p> </td> <td> <p>7.674.341</p> </td> </tr><tr><td> <p>198</p> </td> <td> <p>USINA VERTENTE LTDA</p> </td> <td> <p>5.242.560</p> </td> </tr><tr><td> <p>199</p> </td> <td> <p>VALE DO PARANÁ S/A ÁLCOOL E AÇÚCAR</p> </td> <td> <p>5.938.884</p> </td> </tr><tr><td> <p>200</p> </td> <td> <p>VALE DO TIJUCO ACUCAR E ALCOOL S.A. </p> </td> <td> <p>8.493.354</p> </td> </tr><tr><td> <p>201</p> </td> <td> <p>VALE DO VERDAO SOCIEDADE ANONIMA ACUCAR E ALCOOL</p> </td> <td> <p>2.859.452</p> </td> </tr><tr><td> <p>202</p> </td> <td> <p>VIRALCOOL AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>53.811.006</p> </td> </tr><tr><td> <p>203</p> </td> <td> <p>VIRGOLINO DE OLIVEIRA S/A - AÇÚCAR E ÁLCOOL </p> </td> <td> <p>49.911.589</p> </td> </tr><tr><td> <p>204</p> </td> <td> <p>VREC INDUSTRIAL E ACUCAR E ALCOOL LTDA.</p> </td> <td> <p>10.889.759</p> </td> </tr><tr><td> <p>205</p> </td> <td> <p>ZAMBIANCO AÇÚCAR E ÁLCOOL LTDA</p> </td> <td> <p>72.455.876</p> </td> </tr><tr><td> <p>206</p> </td> <td> <p>ZEMA CIA DE PETRÓLEO LTDA</p> </td> <td> <p>00.647.154</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 207, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>207</p> </td> <td> <p>USINA BARRALCOOL S/A </p> </td> <td> <p>33.664.228</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 208, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>208</p> </td> <td> <p>USINA BOA VISTA S/A </p> </td> <td> <p>07.603.999</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 209, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>209</p> </td> <td> <p>BRENCO - COMPANHIA BRASILEIRA DE ENERGIA RENOVAVEL </p> </td> <td> <p>08.070.566</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 210, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>210</p> </td> <td> <p>BOM SUCESSO AGROINDUSTRIA LTDA </p> </td> <td> <p>11.092.881</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 211, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>211</p> </td> <td> <p>CENTRAL ENERGETICA PARAISO S/A </p> </td> <td> <p>07.752.894</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 212, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>212</p> </td> <td> <p>COOPERATIVA AGROINDUSTRIAL DE RUBIATABA LTDA </p> </td> <td> <p>03.347.747</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 213, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>213</p> </td> <td> <p>CRV INDUSTRIAL LTDA</p> </td> <td> <p>03.937.452</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 214, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>214</p> </td> <td> <p>DENUSA DESTILARIA NOVA UNIAO S/A </p> </td> <td> <p>00.595.322</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 215, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>215</p> </td> <td> <p>USINA ACUCAREIRA FURLAN SOCIEDADE ANONIMA </p> </td> <td> <p>56.723.257</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 216, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>216</p> </td> <td> <p>GOIASA GOIATUBA ALCOOL LTDA </p> </td> <td> <p>02.773.950</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 217, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>217</p> </td> <td> <p>ENERGETICA SANTA HELENA S/A</p> </td> <td> <p>37.216.363</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 218, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>218</p> </td> <td> <p>ENERGETICA SERRANOPOLIS LTDA </p> </td> <td> <p>05.643.160</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 219, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>219</p> </td> <td> <p>SJC BIOENERGIA LTDA </p> </td> <td> <p>10.249.419</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 220, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>220</p> </td> <td> <p>URUACU ACUCAR E ALCOOL LTDA - ME </p> </td> <td> <p>07.987.748</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 221, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>221</p> </td> <td> <p>COMPANHIA BRASILEIRA DE PETROLEO IPIRANGA</p> </td> <td> <p>33.069.766</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 222, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>222</p> </td> <td> <p>COSAN COMBUSTÍVEIS E LUBRIFICANTES S.A.</p> </td> <td> <p>33.000.092</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 223, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>223</p> </td> <td> <p>REDEPETRO DISTRIBUIDORA DE PETRÓLEO LTDA.</p> </td> <td> <p>03.980.754</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 224, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</p> </td> </tr><tr><td> <p>224</p> </td> <td> <p>ODEBRECHT AGROINDUSTRIAL PARTICIPAÇÕES S.A.</p> </td> <td> <p>08.842.690</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td><strong>RAZÃO SOCIAL</strong></td><td><strong>CNPJ BASE</strong></td></tr>
+<tr><td>1</td><td>ABENGOA BIOENERGIA AGROINDÚSTRIA LTDA</td><td>6.252.818</td></tr>
+<tr><td>2</td><td>ACOL DISTRIBUIDORA DE COMBUSTÍVEL LTDA</td><td>7.013.489</td></tr>
+<tr><td>3</td><td>AÇÚCAR E ÁLCOOL OSWALDO RIBEIRO DE MENDONÇA LTDA</td><td>51.990.778</td></tr>
+<tr><td>4</td><td>AÇUCAREIRA QUATÁ S/A</td><td>60.855.574</td></tr>
+<tr><td>5</td><td>AÇUCAREIRA VIRGOLINO DE OLIVEIRA S/A</td><td>7.024.792</td></tr>
+<tr><td>6</td><td>AÇUCAREIRA ZILLO LORENZETTI S/A</td><td>51.422.988</td></tr>
+<tr><td>7</td><td>ADEAGRO VALE DO IVINHEMA S.A.</td><td>7.903.169</td></tr>
+<tr><td>8</td><td>AGRO ENERGIA SANTA LUZIA S.A.</td><td>8.906.558</td></tr>
+<tr><td>9</td><td>AGRO INDUSTRIAL VISTA ALEGRE LTDA</td><td>44.836.856</td></tr>
+<tr><td>10</td><td>AGROINDUSTRIAL OESTE PAULISTA LTDA</td><td>4.282.818</td></tr>
+<tr><td>11</td><td>AGROINDUSTRIAL SANTA JULIANA S/A</td><td>5.980.986</td></tr>
+<tr><td>12</td><td>AGROPÉU AGRO INDUSTRIAL DE POMPÉU S/A</td><td>16.617.789</td></tr>
+<tr><td>13</td><td>ALCOAZUL S/A - AÇÚCAR E ÁLCOOL</td><td>44.776.409</td></tr>
+<tr><td>14</td><td>ALCOESTE - DESTILARIA FERNANDÓPOLIS S/A</td><td>43.545.284</td></tr>
+<tr><td>15</td><td>ALCOOLPETRO DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</td><td>8.569.652</td></tr>
+<tr><td>16</td><td>ALCOOLVALE S/A ALCOOL E ACUCAR</td><td>15.444.904</td></tr>
+<tr><td>17</td><td>ALE COMBUSTÍVEIS S/A</td><td>1.136.598</td></tr>
+<tr><td>18</td><td>ALESAT COMBUSTÍVEIS S/A</td><td>23.314.594</td></tr>
+<tr><td>19</td><td>ANDRADE AÇÚCAR E ÁLCOOL S/A</td><td>54.929.021</td></tr>
+<tr><td>20</td><td>ANTONIO FERNANDO TIROLLI &amp; CIA LTDA</td><td>53.800.207</td></tr>
+<tr><td>21</td><td>ANTONIO RUETTE AGROINDUSTRIAL LTDA</td><td>51.843.514</td></tr>
+<tr><td>22</td><td>ARALCO S/A - INDÚSTRIA E COMÉRCIO</td><td>51.086.080</td></tr>
+<tr><td>23</td><td>ATENA TECNOLOGIAS EM ENERGIA NATURAL LTDA</td><td>7.458.537</td></tr>
+<tr><td>24</td><td>ATLANTA DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>1.595.949</td></tr>
+<tr><td>25</td><td>BAMBUÍ BIOENERGIA S.A.</td><td>7.930.999</td></tr>
+<tr><td>26</td><td>BIOENERGETICA AROEIRA S.A.</td><td>8.355.201</td></tr>
+<tr><td>27</td><td>BIOENERGÉTICA BOA ESPERANÇA LTDA</td><td>14.060.293</td></tr>
+<tr><td>28</td><td>BIOENERGETICA VALE DO PARACATU SA</td><td>8.793.343</td></tr>
+<tr><td>29</td><td>BIOENERGIA DO BRASIL S/A</td><td>8.046.650</td></tr>
+<tr><td>30</td><td>BIOPETRÓLEO DO BRASIL DISTRIB COMB LTDA</td><td>13.485.658</td></tr>
+<tr><td>31</td><td>BIOSAURO - ÁLCOOIS E BIODIESEL LTDA</td><td>7.508.218</td></tr>
+<tr><td>32</td><td>BIOSEV BIOENERGIA S/A (NOME EMPRESARIAL ANTERIOR: LDC-SEV BIOENERGIA S/A)</td><td>49.213.747</td></tr>
+<tr><td>33</td><td>BIOSEV S.A.</td><td>15.527.906</td></tr>
+<tr><td>34</td><td>BIOSEV S.A. FILIAL RIO BRILHANTE</td><td>15.527.90</td></tr>
+<tr><td>35</td><td>BP BRASIL LTDA</td><td>2.420.391</td></tr>
+<tr><td>36</td><td>BRANCO PERES AÇÚCAR E ÁLCOOL LTDA</td><td>43.619.832</td></tr>
+<tr><td>37</td><td>CACU COMERCIO E INDUSTRIA DE ACUCAR E ALCOOL LTDA</td><td>7.996.345</td></tr>
+<tr><td>38</td><td>CAFEALCOOL AÇÚCAR E ÁLCOOL LTDA</td><td>55.090.971</td></tr>
+<tr><td>39</td><td>CENTRAL ENERGÉTICA ACUCAR E ALCOOL LTDA</td><td>8.057.019</td></tr>
+<tr><td>40</td><td>CENTRAL ENERGÉTICA MORENO AÇÚCAR E ÁLCOOL LTDA</td><td>45.765.914</td></tr>
+<tr><td>41</td><td>CENTRAL ENERGÉTICA MORENO DE MONTE APRAZÍVEL AÇÚCAR E ÁLCOOL LTDA</td><td>4.171.382</td></tr>
+<tr><td>42</td><td>CENTRAL ENERGÉTICA VALE DO SAPUCAÍ LTDA</td><td>00.372.496</td></tr>
+<tr><td>43</td><td>CEREALE BRASIL AGROINDUSTRIAL LTDA</td><td>7.825.834</td></tr>
+<tr><td>44</td><td>CERRADINHO AÇÚCAR, ETANOL E ENERGIA S/A</td><td>47.062.997</td></tr>
+<tr><td>45</td><td>CIAPETRO DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</td><td>1.466.091</td></tr>
+<tr><td>46</td><td>CLEALCO AÇÚCAR E ÁLCOOL S/A</td><td>45.483.450</td></tr>
+<tr><td>47</td><td>COCAL - COMÉRCIO INDÚSTRIA CANAÃ AÇÚCAR E ÁLCOOL LTDA</td><td>44.373.108</td></tr>
+<tr><td>48</td><td>COMPANHIA AGRÍCOLA PONTENOVENSE</td><td>23.796.998</td></tr>
+<tr><td>49</td><td>COMPANHIA BRASILEIRA DE AÇÚCAR E ÁLCOOL</td><td>2.995.097</td></tr>
+<tr><td>50</td><td>COMPANHIA ENERGÉTICA SÃO JOSÉ</td><td>5.266.880</td></tr>
+<tr><td>51</td><td>COMPANHIA ENERGETICA VALE DO SÃO SIMAO</td><td>8.215.996</td></tr>
+<tr><td>52</td><td>COOPERATIVA DE PRODUTORES DE CANA-DE-ACUCAR, ACUCAR E ALCOOL DO ESTADO DE SP</td><td>61.149.589</td></tr>
+<tr><td>53</td><td>COPERCANA DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</td><td>10.204.914</td></tr>
+<tr><td>54</td><td>COPERSUCAR S.A.</td><td>10.265.949</td></tr>
+<tr><td>55</td><td>COPLASA AÇÚCAR E ÁLCOOL LTDA</td><td>5.928.246</td></tr>
+<tr><td>56</td><td>COSAN CENTROESTE ACUCAR E ACOOL LTDA</td><td>8.619.844</td></tr>
+<tr><td>57</td><td>CRUZ DE MALTA DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>7.723.581</td></tr>
+<tr><td>58</td><td>DA MATA S/A AÇÚCAR E ÁLCOOL</td><td>8.110.543</td></tr>
+<tr><td>59</td><td>DASA DESTILARIA DE ÁLCOOL SERRA DOS AIMORES S/A</td><td>18.054.379</td></tr>
+<tr><td>60</td><td>DELLA COLETTA BIOENERGIA S/A</td><td>44.691.236</td></tr>
+<tr><td>61</td><td>DELOS - DESTILARIA LOPES DA SILVA LTDA</td><td>71.322.523</td></tr>
+<tr><td>62</td><td>DESTILARIA ÁGUA BONITA LTDA</td><td>50.227.255</td></tr>
+<tr><td>63</td><td>DESTILARIA ALCÍDIA S/A</td><td>46.448.270</td></tr>
+<tr><td>64</td><td>DESTILARIA GENERALCO S/A</td><td>44.845.915</td></tr>
+<tr><td>65</td><td>DESTILARIA GRIZZO LTDA</td><td>50.749.399</td></tr>
+<tr><td>66</td><td>DESTILARIA LONDRA LTDA</td><td>49.605.157</td></tr>
+<tr><td>67</td><td>DESTILARIA PYLES LTDA</td><td>49.381.734</td></tr>
+<tr><td>68</td><td>DESTILARIA SANTA CLARA LTDA</td><td>56.732.928</td></tr>
+<tr><td>69</td><td>DESTILARIA VALE DO PARACATU - AGROENERGIA LTDA</td><td>7.459.492</td></tr>
+<tr><td>70</td><td>DESTILARIA VEREDAS INDÚSTRIA DE AÇÚCAR E ÁLCOOL LTDA</td><td>10.452.413</td></tr>
+<tr><td>71</td><td>DIANA - DESTILARIA DE ÁLCOOL NOVA AVANHANDAVA LTDA</td><td>45.902.707</td></tr>
+<tr><td>72</td><td>DISTRIBUIDORA DE COMBUSTÍVEIS MASUT LTDA</td><td>2.368.373</td></tr>
+<tr><td>73</td><td>DISTRIBUIDORA DE COMBUSTÍVEIS TORRÃO LTDA</td><td>1.902.563</td></tr>
+<tr><td>74</td><td>DISTRIBUIDORA MONTEPETRO DE PETRÓLEO LTDA</td><td>1.911.853</td></tr>
+<tr><td>75</td><td>DISTRIBUIDORA RIO BRANCO DE PETRÓLEO LTDA</td><td>1.256.137</td></tr>
+<tr><td>76</td><td>DMAIS DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>3.565.937</td></tr>
+<tr><td>77</td><td>ENERGETICA SÃO SIMAO S/A</td><td>2.348.861</td></tr>
+<tr><td>78</td><td>FERRARI AGROINDÚSTRIA S/A</td><td>54.846.951</td></tr>
+<tr><td>79</td><td>FIGUEIRA INDÚSTRIA E COMÉRCIO S/A (NOME EMPRESARIAL ANTERIOR: ARALCO S/A - AÇÚCAR E ÁLCOOL)</td><td>8.391.345</td></tr>
+<tr><td>80</td><td>FISCHER S/A - COM IND E AGRICULTURA</td><td>33.010.786</td></tr>
+<tr><td>81</td><td>FLEXPETRO DISTRIB DERIV PETRÓLEO LTDA</td><td>8.892.436</td></tr>
+<tr><td>82</td><td>FLORESTA S/A ACUCAR E ALCOOL</td><td>8.048.772</td></tr>
+<tr><td>83</td><td>GOIASA GOIATUBA ALCOOL LTDA</td><td>02.773.95</td></tr>
+<tr><td>84</td><td>GOL COMBUSTÍVEIS LTDA</td><td>6.983.874</td></tr>
+<tr><td>85</td><td>GUARANI S/A (NOME EMPRESARIAL ANTERIOR: AÇÚCAR GUARANI S/A)</td><td>47.080.619</td></tr>
+<tr><td>86</td><td>IACO AGRICOLA S/A</td><td>7.895.728</td></tr>
+<tr><td>87</td><td>IBÉRIA INDUSTRIAL E COMERCIAL LTDA</td><td>4.839.268</td></tr>
+<tr><td>88</td><td>IDAZA DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</td><td>1.787.793</td></tr>
+<tr><td>89</td><td>INDÚSTRIA E COMÉRCIO DE AGUARDENTE E ÁLCOOL FOLTRAN LTDA</td><td>51.382.935</td></tr>
+<tr><td>90</td><td>IPIRANGA PRODUTOS DE PETRÓLEO S/A</td><td>33.337.122</td></tr>
+<tr><td>91</td><td>IRMÃOS MALOSSO LTDA</td><td>49.976.251</td></tr>
+<tr><td>92</td><td>IRMÃOS TONIELLO LTDA</td><td>71.321.566</td></tr>
+<tr><td>93</td><td>ITUIUTABA BIOENERGIA LTDA</td><td>8.164.344</td></tr>
+<tr><td>94</td><td>IVINHEMA AGROENERGIA S.A.</td><td>7.636.071</td></tr>
+<tr><td>95</td><td>J PILON S/A - AÇÚCAR E ÁLCOOL</td><td>47.254.396</td></tr>
+<tr><td>96</td><td>JALLES MACHADO S.A.</td><td>2.635.522</td></tr>
+<tr><td>97</td><td>JOSÉ GRANELLI &amp; FILHOS LTDA</td><td>56.624.174</td></tr>
+<tr><td>98</td><td>LIDERPETRO DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>1.083.568</td></tr>
+<tr><td>99</td><td>LOGUM LOGISTICA SA</td><td>9.584.935</td></tr>
+<tr><td>100</td><td>MONTEVERDE AGRO-ENERGETICA S.A</td><td>00.143.381</td></tr>
+<tr><td>101</td><td>MORANTE BERGAMASCHI &amp; CIA LTDA</td><td>53.592.226</td></tr>
+<tr><td>102</td><td>NARDINI AGROINDÚSTRIA LTDA.</td><td>48.708.267</td></tr>
+<tr><td>103</td><td>NG BIOENERGIA S/A</td><td>12.877.416</td></tr>
+<tr><td>104</td><td>NOBLE BRASIL LTDA</td><td>6.315.338</td></tr>
+<tr><td>105</td><td>NOROESTE DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</td><td>1.966.325</td></tr>
+<tr><td>106</td><td>PARAÍSO BIOENERGIA LTDA</td><td>46.363.016</td></tr>
+<tr><td>107</td><td>PARAPUÃ AGROINDUSTRIAL S/A</td><td>7.969.961</td></tr>
+<tr><td>108</td><td>PEDRA AGROINDUSTRIAL S/A</td><td>71.304.687</td></tr>
+<tr><td>109</td><td>PETROBRAS DISTRIBUIDORA S/A</td><td>34.274.233</td></tr>
+<tr><td>110</td><td>PETROEXPRESS DISTRIB DE COMBUSTÍVEIS E DERIVADOS DE PETRÓLEO LTDA</td><td>2.924.588</td></tr>
+<tr><td>111</td><td>PETROLUZ DISTRIBUIDORA LTDA</td><td>3.016.811</td></tr>
+<tr><td>112</td><td>PETROMAIS DISTRIB DE PETRÓLEO LTDA</td><td>5.594.763</td></tr>
+<tr><td>113</td><td>PETRONAC DIST NAC DER PETR ALC LTDA</td><td>2.123.223</td></tr>
+<tr><td>114</td><td>PIONEIROS BIOENERGIA S/A</td><td>51.096.477</td></tr>
+<tr><td>115</td><td>PITANGUEIRAS AÇÚCAR E ÁLCOOL LTDA</td><td>44.870.939</td></tr>
+<tr><td>116</td><td>POTENCIAL PETRÓLEO LTDA</td><td>80.795.727</td></tr>
+<tr><td>117</td><td>RAÍZEN ARARAQUARA AÇÚC E ÁLC LTDA (NOME EMP. ANTERIOR: COSAN ARARAQUARA A. A. LTDA)</td><td>43.960.335</td></tr>
+<tr><td>118</td><td>RAÍZEN CARAAPÓ S.A. AÇÚCAR E ÁLCOOL</td><td>9.538.989</td></tr>
+<tr><td>119</td><td>RAÍZEN COMBUSTÍVEIS S.A.</td><td>33.453.598</td></tr>
+<tr><td>120</td><td>RAÍZEN ENERGIA S/A (NOME EMPRESARIAL ANTERIOR: COSAN S/A AÇÚCAR E ÁLCOOL)</td><td>8.070.508</td></tr>
+<tr><td>121</td><td>RAÍZEN PARAGUAÇU S/A (NOME EMPRESARIAL ANTERIOR: COSAN PARAGUAÇU S/A)</td><td>52.189.420</td></tr>
+<tr><td>122</td><td>RAÍZEN TARUMÃ S/A (NOME EMPRESARIAL ANTERIOR: COSAN ALIMENTOS S/A)</td><td>62.092.739</td></tr>
+<tr><td>123</td><td>REÁLCOOL DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>11.428.668</td></tr>
+<tr><td>124</td><td>REDE SOL FUEL DISTRIBUIDORA LTDA</td><td>2.913.444</td></tr>
+<tr><td>125</td><td>RENUKA DO BRASIL S/A (NOME EMPRESARIAL ANTERIOR: EQUIPAV S/A AÇÚCAR E ÁLCOOL)</td><td>43.932.102</td></tr>
+<tr><td>126</td><td>REVATI S/A AÇÚCAR E ÁLCOOL (NOME EMPRESARIAL ANTERIOR: BIOPAV S/A AÇÚCAR E ÁLCOOL)</td><td>8.614.277</td></tr>
+<tr><td>127</td><td>RIO CLARO AGROINDUSTRIAL S.A.</td><td>8.598.391</td></tr>
+<tr><td>128</td><td>RIO VERMELHO AÇÚCAR E ÁLCOOL S/A</td><td>68.316.801</td></tr>
+<tr><td>129</td><td>ROYAL FIC DISTR DERIVADOS PETRÓLEO LTDA</td><td>1.349.764</td></tr>
+<tr><td>130</td><td>RUFF CJ DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>00.756.149</td></tr>
+<tr><td>131</td><td>RUMOS DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>10.767.247</td></tr>
+<tr><td>132</td><td>S A USINA CORURIPE ACUCAR E ALCOOL</td><td>12.229.415</td></tr>
+<tr><td>133</td><td>SADA BIO-ENERGIA E AGRICULTURA LTDA</td><td>6.044.698</td></tr>
+<tr><td>134</td><td>SANTA CRUZ S/A - AÇÚCAR E ÁLCOOL</td><td>43.948.488</td></tr>
+<tr><td>135</td><td>SANTA MARIA INDÚSTRIA DE ÁLCOOL LTDA</td><td>6.046.699</td></tr>
+<tr><td>136</td><td>SÃO MARTINHO S/A</td><td>51.466.860</td></tr>
+<tr><td>137</td><td>SÃO PEDRO BIOENERGIA S/A (NOME EMPRESARIAL ANTERIOR: ALFA AGROENERGIA S/A)</td><td>51.050.763</td></tr>
+<tr><td>138</td><td>SIMARELLI DISTRIBUIDORA DE DERIVADOS DE PETRÓLEO LTDA</td><td>00.942.246</td></tr>
+<tr><td>139</td><td>SP INDÚSTRIA E DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>1.387.400</td></tr>
+<tr><td>140</td><td>STOCK DISTRIBUIDORA DE PETRÓLEO LTDA</td><td>14.546.191</td></tr>
+<tr><td>141</td><td>TGM IND E COM DE ÁLCOOL E AGUARDENTE LTDA</td><td>47.233.416</td></tr>
+<tr><td>142</td><td>TOBRÁS DISTRIBUIDORA DE COMBUSTÍVEIS LTDA</td><td>5.759.383</td></tr>
+<tr><td>143</td><td>TONON BIOENERGIA S.A.</td><td>7.914.230</td></tr>
+<tr><td>144</td><td>U.S.J. - ACUCAR E ALCOOL S/A</td><td>44.209.336</td></tr>
+<tr><td>145</td><td>UMOE BIOENERGY S/A (NOME EMPRESARIAL ANTERIOR: DESTILARIA PARANAPANEMA S/A)</td><td>3.445.208</td></tr>
+<tr><td>146</td><td>UNIALCO S/A ÁLCOOL E AÇÚCAR</td><td>44.984.490</td></tr>
+<tr><td>147</td><td>UNIDADE CENTRAL ITUMBIARA</td><td>8.517.600</td></tr>
+<tr><td>148</td><td>UNIDADE ITUIUTABA BIOENERGIA</td><td>8.164.344</td></tr>
+<tr><td>149</td><td>UNIDADE TROPICAL</td><td>8.195.806</td></tr>
+<tr><td>150</td><td>USA - USINA SANTO ÂNGELO LTDA</td><td>19.537.471</td></tr>
+<tr><td>151</td><td>USINA AÇUCAREIRA ESTER S/A</td><td>60.892.098</td></tr>
+<tr><td>152</td><td>USINA AÇUCAREIRA GUAÍRA LTDA</td><td>44.346.583</td></tr>
+<tr><td>153</td><td>USINA AÇUCAREIRA SÃO MANOEL S/A</td><td>60.329.174</td></tr>
+<tr><td>154</td><td>USINA ALTA MOGIANA S/A AÇÚCAR E ÁLCOOL</td><td>53.009.825</td></tr>
+<tr><td>155</td><td>USINA ALTO ALEGRE S/A - AÇÚCAR E ÁLCOOL</td><td>48.295.562</td></tr>
+<tr><td>156</td><td>USINA ARAGUARI LTDA</td><td>8.415.816</td></tr>
+<tr><td>157</td><td>USINA BARRA GRANDE DE LENCÓIS S/A</td><td>51.422.921</td></tr>
+<tr><td>158</td><td>USINA BATATAIS S/A - AÇÚCAR E ÁLCOOL</td><td>54.470.679</td></tr>
+<tr><td>159</td><td>USINA BAZAN S/A</td><td>55.109.565</td></tr>
+<tr><td>160</td><td>USINA BELA VISTA S/A</td><td>4.969.941</td></tr>
+<tr><td>161</td><td>USINA CAETE S A</td><td>12.282.034</td></tr>
+<tr><td>162</td><td>USINA CERRADÃO LTDA</td><td>8.056.257</td></tr>
+<tr><td>163</td><td>USINA COLOMBO S/A AÇUCAR E ALCOOL</td><td>44.330.975</td></tr>
+<tr><td>164</td><td>USINA CONQUISTA DE MINAS LTDA.</td><td>13.756.458</td></tr>
+<tr><td>165</td><td>USINA CONQUISTA DO PONTAL S/A</td><td>7.298.800</td></tr>
+<tr><td>166</td><td>USINA CONTINENTAL S/A</td><td>6.026.236</td></tr>
+<tr><td>167</td><td>USINA DELTA S/A</td><td>13.537.735</td></tr>
+<tr><td>168</td><td>USINA ELDORADO S.A.</td><td>5.620.523</td></tr>
+<tr><td>169</td><td>USINA FRUTAL ACUCAR E ALCOOL LTDA.</td><td>7.455.944</td></tr>
+<tr><td>170</td><td>USINA GOIANESIA S/A</td><td>2.460.988</td></tr>
+<tr><td>171</td><td>USINA GUARIROBA LTDA</td><td>7.398.533</td></tr>
+<tr><td>172</td><td>USINA IACANGA DE AÇÚCAR E ÁLCOOL LTDA</td><td>7.280.328</td></tr>
+<tr><td>173</td><td>USINA IPIRANGA DE AÇÚCAR E ÁLCOOL S/A</td><td>47.544.176</td></tr>
+<tr><td>174</td><td>USINA ITAJOBI LTDA - AÇÚCAR E ÁLCOOL</td><td>43.533.819</td></tr>
+<tr><td>175</td><td>USINA ITAPAGIPE ACUCAR E ALCOOL LTDA</td><td>6.059.962</td></tr>
+<tr><td>176</td><td>USINA JJ - ETANOL E AÇÚCAR LTDA</td><td>7.964.642</td></tr>
+<tr><td>177</td><td>USINA MOEMA AÇÚCAR E ÁLCOOL LTDA</td><td>49.972.326</td></tr>
+<tr><td>178</td><td>USINA MONTE ALEGRE LTDA</td><td>22.587.68</td></tr>
+<tr><td>179</td><td>USINA OUROESTE AÇÚCAR E ÁLCOOL LTDA</td><td>5.553.456</td></tr>
+<tr><td>180</td><td>USINA PANORAMA S/A</td><td>8.704.527</td></tr>
+<tr><td>181</td><td>USINA RIO PARDO LTDA</td><td>8.657.268</td></tr>
+<tr><td>182</td><td>USINA RIO VERDE LTDA</td><td>2.043.917</td></tr>
+<tr><td>183</td><td>USINA SANTA ADÉLIA S/A</td><td>50.376.938</td></tr>
+<tr><td>184</td><td>USINA SANTA FÉ S/A</td><td>45.281.813</td></tr>
+<tr><td>185</td><td>USINA SANTA HELENA DE ACUCAR E ALCOOL S/A</td><td>2.673.754</td></tr>
+<tr><td>186</td><td>USINA SANTA ISABEL S/A</td><td>47.524.632</td></tr>
+<tr><td>187</td><td>USINA SANTA LUCIA S/A</td><td>44.207.249</td></tr>
+<tr><td>188</td><td>USINA SANTA ROSA LTDA</td><td>45.483.146</td></tr>
+<tr><td>189</td><td>USINA SANTO ANTÔNIO S/A</td><td>71.324.784</td></tr>
+<tr><td>190</td><td>USINA SÃO DOMINGOS - AÇÚCAR E ÁLCOOL S/A</td><td>47.063.128</td></tr>
+<tr><td>191</td><td>USINA SÃO FRANCISCO S/A</td><td>71.324.792</td></tr>
+<tr><td>192</td><td>USINA SÃO JOSÉ DA ESTIVA S/A - AÇÚCAR E ÁLCOOL</td><td>53.172.300</td></tr>
+<tr><td>193</td><td>USINA SÃO JOSÉ S/A AÇÚCAR E ÁLCOOL</td><td>56.563.729</td></tr>
+<tr><td>194</td><td>USINA SAO LUIZ S/A</td><td>53.408.860</td></tr>
+<tr><td>195</td><td>USINA SÃO MARTINHO S/A</td><td>48.663.421</td></tr>
+<tr><td>196</td><td>USINA SÃO PAULO ENERGIA E ETANOL S.A.</td><td>5.935.048</td></tr>
+<tr><td>197</td><td>USINA UBERABA S/A</td><td>7.674.341</td></tr>
+<tr><td>198</td><td>USINA VERTENTE LTDA</td><td>5.242.560</td></tr>
+<tr><td>199</td><td>VALE DO PARANÁ S/A ÁLCOOL E AÇÚCAR</td><td>5.938.884</td></tr>
+<tr><td>200</td><td>VALE DO TIJUCO ACUCAR E ALCOOL S.A.</td><td>8.493.354</td></tr>
+<tr><td>201</td><td>VALE DO VERDAO SOCIEDADE ANONIMA ACUCAR E ALCOOL</td><td>2.859.452</td></tr>
+<tr><td>202</td><td>VIRALCOOL AÇÚCAR E ÁLCOOL LTDA</td><td>53.811.006</td></tr>
+<tr><td>203</td><td>VIRGOLINO DE OLIVEIRA S/A - AÇÚCAR E ÁLCOOL</td><td>49.911.589</td></tr>
+<tr><td>204</td><td>VREC INDUSTRIAL E ACUCAR E ALCOOL LTDA.</td><td>10.889.759</td></tr>
+<tr><td>205</td><td>ZAMBIANCO AÇÚCAR E ÁLCOOL LTDA</td><td>72.455.876</td></tr>
+<tr><td>206</td><td>ZEMA CIA DE PETRÓLEO LTDA</td><td>00.647.154</td></tr>
+<tr><td colspan="3">Acrescido o item 207, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>207</td><td>USINA BARRALCOOL S/A</td><td>33.664.228</td></tr>
+<tr><td colspan="3">Acrescido o item 208, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>208</td><td>USINA BOA VISTA S/A</td><td>07.603.999</td></tr>
+<tr><td colspan="3">Acrescido o item 209, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>209</td><td>BRENCO - COMPANHIA BRASILEIRA DE ENERGIA RENOVAVEL</td><td>08.070.566</td></tr>
+<tr><td colspan="3">Acrescido o item 210, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>210</td><td>BOM SUCESSO AGROINDUSTRIA LTDA</td><td>11.092.881</td></tr>
+<tr><td colspan="3">Acrescido o item 211, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>211</td><td>CENTRAL ENERGETICA PARAISO S/A</td><td>07.752.894</td></tr>
+<tr><td colspan="3">Acrescido o item 212, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>212</td><td>COOPERATIVA AGROINDUSTRIAL DE RUBIATABA LTDA</td><td>03.347.747</td></tr>
+<tr><td colspan="3">Acrescido o item 213, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>213</td><td>CRV INDUSTRIAL LTDA</td><td>03.937.452</td></tr>
+<tr><td colspan="3">Acrescido o item 214, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>214</td><td>DENUSA DESTILARIA NOVA UNIAO S/A</td><td>00.595.322</td></tr>
+<tr><td colspan="3">Acrescido o item 215, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>215</td><td>USINA ACUCAREIRA FURLAN SOCIEDADE ANONIMA</td><td>56.723.257</td></tr>
+<tr><td colspan="3">Acrescido o item 216, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>216</td><td>GOIASA GOIATUBA ALCOOL LTDA</td><td>02.773.950</td></tr>
+<tr><td colspan="3">Acrescido o item 217, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>217</td><td>ENERGETICA SANTA HELENA S/A</td><td>37.216.363</td></tr>
+<tr><td colspan="3">Acrescido o item 218, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>218</td><td>ENERGETICA SERRANOPOLIS LTDA</td><td>05.643.160</td></tr>
+<tr><td colspan="3">Acrescido o item 219, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>219</td><td>SJC BIOENERGIA LTDA</td><td>10.249.419</td></tr>
+<tr><td colspan="3">Acrescido o item 220, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>220</td><td>URUACU ACUCAR E ALCOOL LTDA - ME</td><td>07.987.748</td></tr>
+<tr><td colspan="3">Acrescido o item 221, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>221</td><td>COMPANHIA BRASILEIRA DE PETROLEO IPIRANGA</td><td>33.069.766</td></tr>
+<tr><td colspan="3">Acrescido o item 222, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>222</td><td>COSAN COMBUSTÍVEIS E LUBRIFICANTES S.A.</td><td>33.000.092</td></tr>
+<tr><td colspan="3">Acrescido o item 223, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>223</td><td>REDEPETRO DISTRIBUIDORA DE PETRÓLEO LTDA.</td><td>03.980.754</td></tr>
+<tr><td colspan="3">Acrescido o item 224, pelo Ato COTEPE/ICMS 26/14, efeitos a partir de 16.06.14.</td></tr>
+<tr><td>224</td><td>ODEBRECHT AGROINDUSTRIAL PARTICIPAÇÕES S.A.</td><td>08.842.690</td></tr>
+</table>

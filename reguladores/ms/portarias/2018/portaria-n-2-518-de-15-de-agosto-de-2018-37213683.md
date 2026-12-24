@@ -39,4 +39,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>CE</p></td><td><p>230110</p></td><td><p>Aracati</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| CE | 230110 | Aracati |

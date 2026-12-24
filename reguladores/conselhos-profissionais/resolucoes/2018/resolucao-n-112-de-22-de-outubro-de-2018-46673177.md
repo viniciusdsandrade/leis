@@ -37,7 +37,10 @@ CONSIDERANDO a deliberação pelo Plenário do Conselho Regional de Educação F
 
 **§ 1º** - O pagamento da anuidade a que se refere este artigo poderá ser efetuado nos seguintes prazos e condições:
 
-<table><tr></tr><tr><td><p>Pagamento com desconto até 31/01/2019</p></td><td><p>Pagamento com desconto até 28/02/2019</p></td><td><p>Pagamento com desconto</p><p>até 29/03/2019</p></td><td><p>Pagamento sem desconto</p><p>até 30/04/2019</p></td></tr><tr><td><p>Desconto de 4 1%</p></td><td><p>Desc onto de 4 0%</p></td><td><p>Desc onto de 35 %</p></td><td><p>Sem desconto</p></td></tr><tr><td><p>R$ 355,81</p></td><td><p>R$ 361,84</p></td><td><p>R$ 392,00</p></td><td><p>R$ 603,07</p></td></tr></table>
+| Pagamento com desconto até 31/01/2019 | Pagamento com desconto até 28/02/2019 | Pagamento com desconto<br>até 29/03/2019 | Pagamento sem desconto<br>até 30/04/2019 |
+| --- | --- | --- | --- |
+| Desconto de 4 1% | Desc onto de 4 0% | Desc onto de 35 % | Sem desconto |
+| R$ 355,81 | R$ 361,84 | R$ 392,00 | R$ 603,07 |
 
 I - até 31 de janeiro de 2019, com 41% de desconto, totalizando o valor de R$ 355,81 (trezentos e cinquenta e cinco reais e oitenta e um centavos), em parcela única;
 
@@ -65,7 +68,11 @@ V - em 05 (cinco) parcelas mensais, iguais e sucessivas, sem juros e sem multa, 
 
 **§ 1º** À pessoa jurídica serão concedidos descontos a serem aplicados conforme a quantidade de Profissionais de Educação Física inscritos no respectivo quadro técnico, e ainda em virtude da data de pagamento antecipado, conforme a tabela abaixo:
 
-<table><tr></tr><tr><td><p>Quantidade de profissionais</p></td><td><p>Pagamento a vista até 31/01/2019</p></td><td><p>Pagamento a vista até 28/02/2019</p></td><td><p>Pagamento a vista até 29 /03/2019</p></td><td><p>Pagamento a vista até 30/04/2019</p><p>Parcela única</p></td><td><p>Pagamento em 05 parcelas, com início em abril de 2019</p></td></tr><tr><td><p>até 10</p></td><td><p>R$ 387,50 (desconto de 74%)</p></td><td><p>R$ 447,12 (desconto de 70%)</p></td><td><p>R$ 521,64 (desconto de 65%)</p></td><td><p>R$ 1.490,40 (sem desconto)</p></td><td><p>5 x R$ 298,08</p></td></tr><tr><td><p>de 11 a 30</p></td><td><p>R$ 536,54 (desconto de 64%)</p></td><td><p>R$ 596,16 (desconto de 60%)</p></td><td><p>R$ 670,68 (desconto de 55%)</p></td><td><p>R$ 1.490,40 (sem desconto)</p></td><td><p>5 x R$ 298,08</p></td></tr><tr><td><p>Acima de 3 1</p></td><td><p>R$ 745,20 (desconto de 50%)</p></td><td><p>R$ 819,72 (desconto de 45%)</p></td><td><p>R$ 894,24 (desconto de 40%)</p></td><td><p>R$ 1.490,40 (sem desconto)</p></td><td><p>5 x R$ 298,08</p></td></tr></table>
+| Quantidade de profissionais | Pagamento a vista até 31/01/2019 | Pagamento a vista até 28/02/2019 | Pagamento a vista até 29 /03/2019 | Pagamento a vista até 30/04/2019<br>Parcela única | Pagamento em 05 parcelas, com início em abril de 2019 |
+| --- | --- | --- | --- | --- | --- |
+| até 10 | R$ 387,50 (desconto de 74%) | R$ 447,12 (desconto de 70%) | R$ 521,64 (desconto de 65%) | R$ 1.490,40 (sem desconto) | 5 x R$ 298,08 |
+| de 11 a 30 | R$ 536,54 (desconto de 64%) | R$ 596,16 (desconto de 60%) | R$ 670,68 (desconto de 55%) | R$ 1.490,40 (sem desconto) | 5 x R$ 298,08 |
+| Acima de 3 1 | R$ 745,20 (desconto de 50%) | R$ 819,72 (desconto de 45%) | R$ 894,24 (desconto de 40%) | R$ 1.490,40 (sem desconto) | 5 x R$ 298,08 |
 
 **§ 2º** - O pagamento da anuidade da pessoa jurídica poderá ser efetuado em até 5 (cinco) parcelas mensais, iguais e sucessivas, sem desconto, sem juros e sem multa, com primeiro vencimento em 30 de abril de 2019.
 
@@ -77,7 +84,9 @@ V - em 05 (cinco) parcelas mensais, iguais e sucessivas, sem juros e sem multa, 
 
 **§ 1º** - Aos registros de pessoas jurídicas efetivados a partir de 1º de abril de 2019, será concedido desconto para pagamento da anuidade do exercício de 2019 em parcela única, conforme tabela abaixo, considerado ainda o valor proporcional ao período restante do ano em relação à data de inscrição:
 
-<table><tr></tr><tr><td><p>Quantidade de profissionais</p></td><td><p>Até 10</p></td><td><p>De 11 a 30</p></td><td><p>Acima de 3 1</p></td></tr><tr><td><p>Desconto</p></td><td><p>70%</p></td><td><p>55%</p></td><td><p>40%</p></td></tr></table>
+| Quantidade de profissionais | Até 10 | De 11 a 30 | Acima de 3 1 |
+| --- | --- | --- | --- |
+| Desconto | 70% | 55% | 40% |
 
 **§ 2º** - Perderá o direito ao benefício estabelecido no parágrafo anterior, a pessoa jurídica que não efetuar o pagamento da respectiva anuidade em obediência à data de vencimento estabelecida pelo CREF4/SP no ato do registro.
 

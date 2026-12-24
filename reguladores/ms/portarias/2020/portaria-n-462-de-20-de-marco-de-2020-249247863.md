@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>431340</p></td><td><p>RS</p></td><td><p>Novo Hamburgo</p></td><td><p>9361413</p></td><td><p>Municipal</p></td><td><p>103035</p></td><td><p>NÃO</p></td><td><p>Opção V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V</p></td><td><p>R$ 1.500.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | AMAZÔNIA LEGAL | OPÇÃO | CÓDIGO DE INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 431340 | RS | Novo Hamburgo | 9361413 | Municipal | 103035 | NÃO | Opção V | 82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V | R$ 1.500.000,00 |

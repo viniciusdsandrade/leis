@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65154/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65154/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65154"
-sha256_texto: "0904694cff9479a72cc9c22b8b979fcb96a44ba70bad3e8d902349b6f242a635"
+sha256_texto: "922902167582773adfe3c4f7f6a2c90e754063c20bd6d8afda83c60b7440b6d2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 9, de 12 de junho de 2015
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 **Art. 1º** INCLUIR no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>946.468.800-91</p>  		</td>  		<td>  			<p>MAURÍCIO  			LUIZ SEBASTIANY ALVES</p>  		</td>  		<td>  			<p>10521.720134/2015-18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>654.154.850-15</p>  		</td>  		<td>  			<p>EDUARDO  			KNEBEL PIRES</p>  		</td>  		<td>  			<p>10521.720135/2015-54</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 946.468.800-91 | MAURÍCIO LUIZ SEBASTIANY ALVES | 10521.720134/2015-18 |
+| 654.154.850-15 | EDUARDO KNEBEL PIRES | 10521.720135/2015-54 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudantes de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			DE REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.03.332</p>  		</td>  		<td>  			<p>MAURÍCIO  			LUIZ SEBASTIANY ALVES</p>  		</td>  		<td>  			<p>946.468.800-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.00.665</p>  		</td>  		<td>  			<p>EDUARDO  			KNEBEL PIRES</p>  		</td>  		<td>  			<p>654.154.850-15</p>  		</td>  	</tr>  </table>
+| Nº DE REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.03.332 | MAURÍCIO LUIZ SEBASTIANY ALVES | 946.468.800-91 |
+| 10A.00.665 | EDUARDO KNEBEL PIRES | 654.154.850-15 |
 
 **Art. 3º** O Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

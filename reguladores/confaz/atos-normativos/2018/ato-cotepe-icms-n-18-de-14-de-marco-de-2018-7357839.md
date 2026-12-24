@@ -23,7 +23,16 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 "
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2018</p></td></tr><tr><td><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUN</p></td></tr><tr><td><p>I</p></td><td><p>1</p></td></tr><tr><td><p>II</p></td><td><p>4</p></td></tr><tr><td><p>III</p></td><td><p>5</p></td></tr><tr><td><p>IV</p></td><td><p>1,4,5</p></td></tr><tr><td><p>V - a</p></td><td><p>Até dia 13</p></td></tr><tr><td><p>V - b</p></td><td><p>Até dia 23</p></td></tr></table>
+| CALENDÁRIO 2018 |  |
+| --- | --- |
+| INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA | MÊS DE TRANSMISSÃO |
+|  | JUN |
+| I | 1 |
+| II | 4 |
+| III | 5 |
+| IV | 1,4,5 |
+| V - a | Até dia 13 |
+| V - b | Até dia 23 |
 
 ".
 

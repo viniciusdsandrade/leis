@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64218/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64218/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64218"
-sha256_texto: "7ca5fdf23f58343675a0a37b7db7033307e0e92d81b288a7360a8164655ed976"
+sha256_texto: "bd7207304398cf0c7b17992c6e6779e51c31bd895d737123a40ed342f9b603df"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FLO nº 1, de 29 de abril de 2015
@@ -43,8 +43,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p> CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JACARANDA  			CONSTRUÇÕES E SERVIÇOS LTDA-ME</p>  		</td>  		<td>  			<p>00.136.182/0001-22</p>  		</td>  	</tr>  </table>
+| NOME | CNPJ |
+| --- | --- |
+| JACARANDA CONSTRUÇÕES E SERVIÇOS LTDA-ME | 00.136.182/0001-22 |
 
 Relação das pessoas físicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p> NOME</p>  		</td>  		<td>  			<p> CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			DO CARMO DIAS</p>  		</td>  		<td>  			<p>305.767.763-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALDENORA  			ANA LEAL SILVA</p>  		</td>  		<td>  			<p>473.817.603-04</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| MARIA DO CARMO DIAS | 305.767.763-00 |
+| ALDENORA ANA LEAL SILVA | 473.817.603-04 |

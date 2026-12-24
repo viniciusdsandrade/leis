@@ -29,19 +29,29 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EVERTON PATRÍCIO PEREIRA ME</p> </td> <td> <p>12.981.373/0001-70</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0942015, nome: IMPERIO PDV, versão: 2.0.0, código MD-5:</p> <p>58F73AA6746CDCD47C161E5A899522B9</p> <p>* IMPERIOPDV</p> </td> </tr><tr><td> <p>WORLD CLICK DESENVOLVEDORA DE SOFTWARES LTDA - ME</p> </td> <td> <p>13.117.948/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2482014R1, nome: Webcontrol-PAF-ECF, versão: 1.0., código MD-5:</p> <p>FAB4A838767A59E00E826CA0F672BF54</p> <p>* WEBCONTROL</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EVERTON PATRÍCIO PEREIRA ME | 12.981.373/0001-70 | Laudo de Análise Funcional PAF-ECF número: POL0942015, nome: IMPERIO PDV, versão: 2.0.0, código MD-5:<br>58F73AA6746CDCD47C161E5A899522B9<br>\* IMPERIOPDV |
+| WORLD CLICK DESENVOLVEDORA DE SOFTWARES LTDA - ME | 13.117.948/0001-73 | Laudo de Análise Funcional PAF-ECF número: POL2482014R1, nome: Webcontrol-PAF-ECF, versão: 1.0., código MD-5:<br>FAB4A838767A59E00E826CA0F672BF54<br>\* WEBCONTROL |
 
 2\. Instituto Federal de Educação, Ciência e Tecnologia da Paraíba - IPB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>KAMALEON TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p>12.891.006/0001-85</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPB0042015, nome: Kamaleon ERP, versão: 4.0, código MD-5: F8F6CA4F5F9CD7B6F79F351153073803</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| KAMALEON TECNOLOGIA DA INFORMAÇÃO LTDA | 12.891.006/0001-85 | Laudo de Análise Funcional PAF-ECF número: IPB0042015, nome: Kamaleon ERP, versão: 4.0, código MD-5: F8F6CA4F5F9CD7B6F79F351153073803 |
 
 3\. Instituto de Pesquisas Tecnológicas do Estado de927EEC3177E04B São Paulo SA - IPT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TDS TECNOLOGIA DE INFORMAÇÃO LTDA.</p> </td> <td> <p>08.381.654/0001-14</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPT0682015, nome: SELF SYSTEM, versão 04A02, código MD-5: 9947a522eca62b39b3fa7812d2dbb705</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TDS TECNOLOGIA DE INFORMAÇÃO LTDA. | 08.381.654/0001-14 | Laudo de Análise Funcional PAF-ECF número: IPT0682015, nome: SELF SYSTEM, versão 04A02, código MD-5: 9947a522eca62b39b3fa7812d2dbb705 |
 
 4\. Universidade Luterana do Brasl - ULB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DATAWEB TECNOLOGIA LTDA -ME</p> </td> <td> <p>09.321.296/0001-17</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB0022014RN01, nome: DATAWEB COMMERCIO, versão: 2014.1, código MD-5:</p> <p>6927EEC3177E04BA0201E7CE9F0B95AB</p> </td> </tr><tr><td> <p>INFO WORD TECNNOLOGIA E INFORMÁTICA LTDA - ME</p> </td> <td> <p>00.959.246/0001-95</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB00322014RN01, nome: AUTOMAFACIL PDV, versão: 4.0.40, código MD-5:</p> <p>f4423cf5784675075424400a4812d9dea</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DATAWEB TECNOLOGIA LTDA -ME | 09.321.296/0001-17 | Laudo de Análise Funcional PAF-ECF número: ULB0022014RN01, nome: DATAWEB COMMERCIO, versão: 2014.1, código MD-5:<br>6927EEC3177E04BA0201E7CE9F0B95AB |
+| INFO WORD TECNNOLOGIA E INFORMÁTICA LTDA - ME | 00.959.246/0001-95 | Laudo de Análise Funcional PAF-ECF número: ULB00322014RN01, nome: AUTOMAFACIL PDV, versão: 4.0.40, código MD-5:<br>f4423cf5784675075424400a4812d9dea |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

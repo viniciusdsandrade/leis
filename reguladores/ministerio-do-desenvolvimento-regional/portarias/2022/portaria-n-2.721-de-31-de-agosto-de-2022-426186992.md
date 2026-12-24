@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pedro Alexandre</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>0425</p></td>      <td rowspan="1" colspan="1"><p>25/07/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017269/2022-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Rafael</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>015</p></td>      <td rowspan="1" colspan="1"><p>08/08/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017154/2022-00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Pedro Alexandre | Estiagem - 1.4.1.1.0 | 0425 | 25/07/2022 | 59051.017269/2022-96 |
+| RN | São Rafael | Estiagem - 1.4.1.1.0 | 015 | 08/08/2022 | 59051.017154/2022-00 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.178050/2023-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.632.394-XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE MEIRE SOUZA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2605842</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>GARANHUNS</p></td>      <td rowspan="1" colspan="1"><p>09/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.145166/2023-80</p></td>      <td rowspan="1" colspan="1"><p>XXX.992.442-XX</p></td>      <td rowspan="1" colspan="1"><p>SAMARA TAVARES ANUTE</p></td>      <td rowspan="1" colspan="1"><p>2605779</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.178050/2023-27 | XXX.632.394-XX | CRISTIANE MEIRE SOUZA DA SILVA | 2605842 | PE | GARANHUNS | 09/01/2024 |
+| 25000.145166/2023-80 | XXX.992.442-XX | SAMARA TAVARES ANUTE | 2605779 | PE | RECIFE | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.178050/2023-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.632.394-XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE MEIRE SOUZA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2605842</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>04/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.145166/2023-80</p></td>      <td rowspan="1" colspan="1"><p>XXX.992.442-XX</p></td>      <td rowspan="1" colspan="1"><p>SAMARA TAVARES ANUTE</p></td>      <td rowspan="1" colspan="1"><p>2605779</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>GARANHUNS</p></td>      <td rowspan="1" colspan="1"><p>05/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.178050/2023-27 | XXX.632.394-XX | CRISTIANE MEIRE SOUZA DA SILVA | 2605842 | PE | RECIFE | 04/11/2024 |
+| 25000.145166/2023-80 | XXX.992.442-XX | SAMARA TAVARES ANUTE | 2605779 | PE | GARANHUNS | 05/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

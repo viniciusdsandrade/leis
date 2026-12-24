@@ -25,18 +25,28 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1 . EscolaPolitécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             VR  System Tecnologia Ltda       </p><p></p>               </td>    <td>     <p>             05.384.914/0001-17       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4632011, nome:                   Fácil – Automação Comercial                   , versão:                   4.11.11                   , código MD-5:                   D75F66394F46FA63B939A3D0CFD488A3*PDV       </p><p></p>               </td>   </tr><tr><td>     <p>             Ponto  Azi Software Ltda       </p><p></p>               </td>    <td>     <p>             07.919.032/0001-34       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4652011, nome: Frente.Azi, versão:  2.0, código MD-5: 4569E6E13A19E7B21F54F28354C461D1*frente       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VR System Tecnologia Ltda | 05.384.914/0001-17 | Laudo de Análise Funcional de PAF-ECF número POL4632011, nome: Fácil – Automação Comercial , versão: 4.11.11 , código MD-5: D75F66394F46FA63B939A3D0CFD488A3\*PDV |
+| Ponto Azi Software Ltda | 07.919.032/0001-34 | Laudo de Análise Funcional de PAF-ECF número POL4652011, nome: Frente.Azi, versão: 2.0, código MD-5: 4569E6E13A19E7B21F54F28354C461D1\*frente |
 
 2\. InstitutoFiladélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>             SetaDigital  Sistemas Gerenciais Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             07.615.950/0001-70                   </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0472011, nome:                   SetaERP                   , versão: 3                   .02                   , código MD-5:       </p><p></p>                <p>             e0447df91628ec309dca4624f49778d5       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SetaDigital Sistemas Gerenciais Ltda | 07.615.950/0001-70 | Laudo de Análise Funcional de PAF-ECF número IFL0472011, nome: SetaERP , versão: 3 .02 , código MD-5:<br>e0447df91628ec309dca4624f49778d5 |
 
 3 . FundaçãoInstituto Nacional de Telecomunicações – INATEL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Globex  Utilidades SA       </p><p></p>               </td>    <td>     <p>             33.041.260/0652-90       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0832011, nome:                   JPDV                   , versão:                   2011.325                   , código MD-5:                   A9FDE3D4210CBFC3F14462BB4D70EAE7       </p><p></p>               </td>   </tr><tr><td>     <p>             Nova  Casa Bahia SA       </p><p></p>               </td>    <td>     <p>             10.757.237/0001-75       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0822011, nome: JPDV, versão:  2011.326, código MD-5: C6B0D36F88E560766D31534D4A80E4CC       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Globex Utilidades SA | 33.041.260/0652-90 | Laudo de Análise Funcional de PAF-ECF número INA0832011, nome: JPDV , versão: 2011.325 , código MD-5: A9FDE3D4210CBFC3F14462BB4D70EAE7 |
+| Nova Casa Bahia SA | 10.757.237/0001-75 | Laudo de Análise Funcional de PAF-ECF número INA0822011, nome: JPDV, versão: 2011.326, código MD-5: C6B0D36F88E560766D31534D4A80E4CC |
 
 4.Pontíficia Universidade Católica do Rio Grande do Sul - PUCRS
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>             Smart  Sistemas Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             06.079.307/0001-06                   </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0792011, nome:                   SMART SIGA,                   versão: 12.001.02                               , código MD-5:       </p><p></p>                <p>             fad4dbcdf519ae3bbdc51149815c8975       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smart Sistemas Ltda | 06.079.307/0001-06 | Laudo de Análise Funcional de PAF-ECF número PRS0792011, nome: SMART SIGA, versão: 12.001.02 , código MD-5:<br>fad4dbcdf519ae3bbdc51149815c8975 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

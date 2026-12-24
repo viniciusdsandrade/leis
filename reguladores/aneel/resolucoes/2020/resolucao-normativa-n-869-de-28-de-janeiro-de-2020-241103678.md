@@ -529,8 +529,42 @@ RODRIGO LIMP NASCIMENTO
 
 ## ANEXO I — Módulos das Regras de Comercialização versão 2020
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td><td><p>Houve alteração</p></td></tr><tr><td><p>Preço de liquidação das Diferenças</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Medição Física</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Medição Contábil</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Garantia Física</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Mecanismo de Realocação de Energia - MRE</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Contratos</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Balanço Energético</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Tratamento de Exposições</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Encargos</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Consolidação de Resultados</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Liquidação</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Ajuste de Contabilização e Recontabilização</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Penalidades de Energia</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Cálculo do Desconto Aplicado à TUSD/TUST</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Reajuste dos Parâmetros da Receita de CCEAR</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Mecanismo de Compensação de Sobras e Déficits - MCSD</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Votos e Contribuição Associativa</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Alocação de Geração Própria - AGP</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr><tr><td><p>Penalidade de Energia de Reserva</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Regime de Cotas de Garantia Física e Energia Nuclear</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Repasse do Risco Hidrológico do ACR</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Não</p></td></tr><tr><td><p>Mecanismo de Venda de Excedentes</p></td><td><p>jan/2020</p></td><td><p>2020.2.0</p></td><td><p>Sim</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada | Houve alteração |
+| --- | --- | --- | --- |
+| Preço de liquidação das Diferenças | jan/2020 | 2020.2.0 | Sim |
+| Medição Física | jan/2020 | 2020.2.0 | Não |
+| Medição Contábil | jan/2020 | 2020.2.0 | Sim |
+| Garantia Física | jan/2020 | 2020.2.0 | Não |
+| Mecanismo de Realocação de Energia - MRE | jan/2020 | 2020.2.0 | Não |
+| Contratos | jan/2020 | 2020.2.0 | Sim |
+| Balanço Energético | jan/2020 | 2020.2.0 | Não |
+| Tratamento de Exposições | jan/2020 | 2020.2.0 | Sim |
+| Comprometimento de Usinas | jan/2020 | 2020.2.0 | Sim |
+| Encargos | jan/2020 | 2020.2.0 | Sim |
+| Consolidação de Resultados | jan/2020 | 2020.2.0 | Sim |
+| Liquidação | jan/2020 | 2020.2.0 | Não |
+| Ajuste de Contabilização e Recontabilização | jan/2020 | 2020.2.0 | Não |
+| Penalidades de Energia | jan/2020 | 2020.2.0 | Sim |
+| Cálculo do Desconto Aplicado à TUSD/TUST | jan/2020 | 2020.2.0 | Sim |
+| Reajuste dos Parâmetros da Receita de CCEAR | jan/2020 | 2020.2.0 | Sim |
+| Receita de Venda de CCEAR | jan/2020 | 2020.2.0 | Sim |
+| Contratação de Energia de Reserva | jan/2020 | 2020.2.0 | Sim |
+| Mecanismo de Compensação de Sobras e Déficits - MCSD | jan/2020 | 2020.2.0 | Sim |
+| Votos e Contribuição Associativa | jan/2020 | 2020.2.0 | Não |
+| Alocação de Geração Própria - AGP | jan/2020 | 2020.2.0 | Sim |
+| Penalidade de Energia de Reserva | jan/2020 | 2020.2.0 | Não |
+| Regime de Cotas de Garantia Física e Energia Nuclear | jan/2020 | 2020.2.0 | Não |
+| Repasse do Risco Hidrológico do ACR | jan/2020 | 2020.2.0 | Não |
+| Mecanismo de Venda de Excedentes | jan/2020 | 2020.2.0 | Sim |
 
 ## ANEXO II — Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>ago/2016</p></td><td><p>2016.2.6</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>jan/2017</p></td><td><p>2017.2.4</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>jan/2018</p></td><td><p>2018.1.4</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>set/2018</p></td><td><p>2018.2.1</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>jan/2019</p></td><td><p>2019.2.2</p></td></tr><tr><td><p>Alocação de Geração Própria - AGP</p></td><td><p>jan/2017</p></td><td><p>2017.2.4</p></td></tr><tr><td><p>Alocação de Geração Própria - AGP</p></td><td><p>jan/2019</p></td><td><p>2019.2.2</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Contratação de Energia de Reserva | ago/2016 | 2016.2.6 |
+| Contratação de Energia de Reserva | jan/2017 | 2017.2.4 |
+| Contratação de Energia de Reserva | jan/2018 | 2018.1.4 |
+| Contratação de Energia de Reserva | set/2018 | 2018.2.1 |
+| Contratação de Energia de Reserva | jan/2019 | 2019.2.2 |
+| Alocação de Geração Própria - AGP | jan/2017 | 2017.2.4 |
+| Alocação de Geração Própria - AGP | jan/2019 | 2019.2.2 |

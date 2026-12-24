@@ -115,6 +115,28 @@ b) Realizar as PICS conforme seu grau de habilitação, sob supervisão e orient
 
 Recomenda-se a carga horária mínima para atuação dos profissionais de Enfermagem capacitados por meio de cursos livres em Práticas Integrativas e Complementares em Saúde (PICS):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PRÁTICA INTEGRATIVA E COMPLEMENTAR EM SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA MÍNIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apiterapia</p></td>      <td rowspan="1" colspan="1"><p>80 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aromaterapia</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arteterapia</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auriculoterapia</p></td>      <td rowspan="1" colspan="1"><p>80 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bioenergética</p></td>      <td rowspan="1" colspan="1"><p>80 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Constelação Familiar</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cromoterapia</p></td>      <td rowspan="1" colspan="1"><p>60 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dança Circular</p></td>      <td rowspan="1" colspan="1"><p>40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geoterapia</p></td>      <td rowspan="1" colspan="1"><p>40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hipnoterapia</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imposição de mãos (inclui Toque Terapêutico, Reiki, toque quântico e outros)</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Massoterapia</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meditação</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Musicoterapia</p></td>      <td rowspan="1" colspan="1"><p>180 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ozonioterapia*</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Práticas Corporais da Medicina Tradicional Chinesa (inclui Tai Chi Chuan, Chi-Kun e Nai-Kun)</p></td>      <td rowspan="1" colspan="1"><p>80 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reflexologia</p></td>      <td rowspan="1" colspan="1"><p>60 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shantala</p></td>      <td rowspan="1" colspan="1"><p>40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terapia Comunitária Integrativa</p></td>      <td rowspan="1" colspan="1"><p>240 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terapia Floral</p></td>      <td rowspan="1" colspan="1"><p>120 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Yoga*</p></td>      <td rowspan="1" colspan="1"><p>180 horas</p></td>     </tr>    </tbody>   </table>
+| PRÁTICA INTEGRATIVA E COMPLEMENTAR EM SAÚDE | CARGA HORÁRIA MÍNIMA |
+| --- | --- |
+| Apiterapia | 80 horas |
+| Aromaterapia | 120 horas |
+| Arteterapia | 120 horas |
+| Auriculoterapia | 80 horas |
+| Bioenergética | 80 horas |
+| Constelação Familiar | 120 horas |
+| Cromoterapia | 60 horas |
+| Dança Circular | 40 horas |
+| Geoterapia | 40 horas |
+| Hipnoterapia | 120 horas |
+| Imposição de mãos (inclui Toque Terapêutico, Reiki, toque quântico e outros) | 120 horas |
+| Massoterapia | 120 horas |
+| Meditação | 120 horas |
+| Musicoterapia | 180 horas |
+| Ozonioterapia\* | 120 horas |
+| Práticas Corporais da Medicina Tradicional Chinesa (inclui Tai Chi Chuan, Chi-Kun e Nai-Kun) | 80 horas |
+| Reflexologia | 60 horas |
+| Shantala | 40 horas |
+| Terapia Comunitária Integrativa | 240 horas |
+| Terapia Floral | 120 horas |
+| Yoga\* | 180 horas |
 
 \*Ozonioterapia e Yoga são práticas exclusivas do enfermeiro no âmbito da equipe de enfermagem.

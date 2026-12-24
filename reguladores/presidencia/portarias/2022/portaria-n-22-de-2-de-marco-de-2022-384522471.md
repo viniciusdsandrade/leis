@@ -29,4 +29,44 @@ WALDEMAR GONÇALVES ORTUNHO JUNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHO DIRETOR</p></td>      <td rowspan="1" colspan="1"><p>CD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Setor de Documentação do Conselho Diretor</p></td>      <td rowspan="1" colspan="1"><p>SEDOC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE DO DIRETOR-PRESIDENTE</p></td>      <td rowspan="1" colspan="1"><p>GABPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-GERAL</p></td>      <td rowspan="1" colspan="1"><p>SG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>ASJUR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Consultivo</p></td>      <td rowspan="1" colspan="1"><p>COAJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUVIDORIA</p></td>      <td rowspan="1" colspan="1"><p>OUV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>CA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Serviço de Métodos e Qualidade</p></td>      <td rowspan="1" colspan="1"><p>SEMEQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Setor de Apoio Processual</p></td>      <td rowspan="1" colspan="1"><p>SEAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORREGEDORIA</p></td>      <td rowspan="1" colspan="1"><p>CORREG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de apoio à Corregedoria</p></td>      <td rowspan="1" colspan="1"><p>COAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE ADMINISTRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Logística</p></td>      <td rowspan="1" colspan="1"><p>CLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Divisão de Compras</p></td>      <td rowspan="1" colspan="1"><p>DICOMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Serviço de Contratos</p></td>      <td rowspan="1" colspan="1"><p>SERCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Serviço de Infraestrutura, Materiais e Patrimônio</p></td>      <td rowspan="1" colspan="1"><p>SEIMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Divisão de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>DGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Serviço de Administração de Recursos Humanos</p></td>      <td rowspan="1" colspan="1"><p>SARH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Serviço de Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>SED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Divisão de Orçamento e Finanças</p></td>      <td rowspan="1" colspan="1"><p>DIOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Serviço Orçamentário</p></td>      <td rowspan="1" colspan="1"><p>SEORC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Serviço Financeiro</p></td>      <td rowspan="1" colspan="1"><p>SEF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE TECNOLOGIA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CGTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Infraestrutura e Segurança de TI</p></td>      <td rowspan="1" colspan="1"><p>CIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Divisão de Desenvolvimento e Sustentação de Sistemas</p></td>      <td rowspan="1" colspan="1"><p>DDSS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE TECNOLOGIA E PESQUISA</p></td>      <td rowspan="1" colspan="1"><p>CGTP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Inovação e Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>CIP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Divisão de Tecnologia</p></td>      <td rowspan="1" colspan="1"><p>DIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE NORMATIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CGN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Normatização 1</p></td>      <td rowspan="1" colspan="1"><p>CON1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Coordenação de Normatização 2</p></td>      <td rowspan="1" colspan="1"><p>CON2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE FISCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CGF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>FIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Coordenação de Tratamento de Incidentes de Segurança</p></td>      <td rowspan="1" colspan="1"><p>TIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Divisão de Monitoramento</p></td>      <td rowspan="1" colspan="1"><p>DIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE RELAÇÕES INSTITUCIONAIS E INTERNACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>CGRII</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Coordenação de Relações Institucionais</p></td>      <td rowspan="1" colspan="1"><p>CRI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Coordenação de Assuntos internacionais</p></td>      <td rowspan="1" colspan="1"><p>CAI</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| CONSELHO DIRETOR | CD |
+| I - Setor de Documentação do Conselho Diretor | SEDOC |
+| GABINETE DO DIRETOR-PRESIDENTE | GABPR |
+| SECRETARIA-GERAL | SG |
+| ASSESSORIA JURÍDICA | ASJUR |
+| I - Coordenação de Consultivo | COAJ |
+| OUVIDORIA | OUV |
+| I - Coordenação de Atendimento | CA |
+| II - Serviço de Métodos e Qualidade | SEMEQ |
+| III - Setor de Apoio Processual | SEAP |
+| CORREGEDORIA | CORREG |
+| I - Coordenação de apoio à Corregedoria | COAC |
+| COORDENAÇÃO-GERAL DE ADMINISTRAÇÃO | CGA |
+| I - Coordenação de Logística | CLOG |
+| a) Divisão de Compras | DICOMP |
+| b) Serviço de Contratos | SERCO |
+| c) Serviço de Infraestrutura, Materiais e Patrimônio | SEIMP |
+| II - Divisão de Gestão de Pessoas | DGP |
+| a) Serviço de Administração de Recursos Humanos | SARH |
+| b) Serviço de Desenvolvimento | SED |
+| III - Divisão de Orçamento e Finanças | DIOF |
+| a) Serviço Orçamentário | SEORC |
+| b) Serviço Financeiro | SEF |
+| COORDENAÇÃO-GERAL DE TECNOLOGIA DA INFORMAÇÃO | CGTI |
+| I - Coordenação de Infraestrutura e Segurança de TI | CIS |
+| II - Divisão de Desenvolvimento e Sustentação de Sistemas | DDSS |
+| COORDENAÇÃO-GERAL DE TECNOLOGIA E PESQUISA | CGTP |
+| I - Coordenação de Inovação e Pesquisa | CIP |
+| II - Divisão de Tecnologia | DIT |
+| COORDENAÇÃO-GERAL DE NORMATIZAÇÃO | CGN |
+| I - Coordenação de Normatização 1 | CON1 |
+| II - Coordenação de Normatização 2 | CON2 |
+| COORDENAÇÃO-GERAL DE FISCALIZAÇÃO | CGF |
+| I - Coordenação de Fiscalização | FIS |
+| II - Coordenação de Tratamento de Incidentes de Segurança | TIS |
+| III - Divisão de Monitoramento | DIM |
+| COORDENAÇÃO-GERAL DE RELAÇÕES INSTITUCIONAIS E INTERNACIONAIS | CGRII |
+| I - Coordenação de Relações Institucionais | CRI |
+| II - Coordenação de Assuntos internacionais | CAI |

@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejameto do Estado d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>727.</p></td>      <td rowspan="1" colspan="1"><p>DALLAS AERONAUTICAL SERVICES DO BRASIL S.A.</p><p>CNPJ: 19.123.907/0001-76</p><p>IE: 645.721.635.117</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>727.</td><td>DALLAS AERONAUTICAL SERVICES DO BRASIL S.A.<br>CNPJ: 19.123.907/0001-76<br>IE: 645.721.635.117</td></tr>
+</table>
 
 ".
 

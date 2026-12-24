@@ -73,7 +73,9 @@ ENDEREÇO E TELEFONE DA EXPORTADORA
 
 NÚMERO DA DU-E 19BR000.000.000-0 (tamanho da fonte acima de 24)
 
-<table><tr></tr><tr><td><p>DATA</p></td><td><p>Nº NOTAFISCAL</p></td><td><p>QUANTIDADE</p><p>VOLUMES</p></td><td><p>PESO LÍQUIDO</p></td><td><p>PESO BRUTO</p></td><td><p>VALOR</p></td></tr><tr><td><p>XX/XX/XX</p></td><td><p>XX.XXX</p></td><td><p>XX,</p></td><td><p>XXXX,XX</p></td><td><p>X.XXX,XX</p></td><td><p>X.XXX,XX</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| DATA | Nº NOTAFISCAL | QUANTIDADE<br>VOLUMES | PESO LÍQUIDO | PESO BRUTO | VALOR |
+| --- | --- | --- | --- | --- | --- |
+| XX/XX/XX | XX.XXX | XX, | XXXX,XX | X.XXX,XX | X.XXX,XX |
 
 RESUMO
 

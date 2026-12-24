@@ -53,4 +53,12 @@ LILIAN DOS SANTOS RAHAL
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ente Federativo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>R$2.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>R$1.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Ente Federativo | Limite financeiro de pagamentos a fornecedores pelo Governo Federal |
+| --- | --- |
+| Minas Gerais | R$ 1.500.000,00 |
+| Pernambuco | R$ 2.000.000,00 |
+| Piauí | R$ 1.000.000,00 |
+| Rio Grande do Norte | R$ 1.500.000,00 |
+| Rondônia | R$2.500.000,00 |
+| Tocantins | R$1.500.000,00 |
+|  | R$ 10.000.000,00 |

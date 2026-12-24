@@ -23,6 +23,8 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 458** – **O Secretário Executivo do ConselhoNacional de Política Fazendária** – **CONFAZ,** no uso das atribuições quelhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e emcumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     MDF INFORMÁTICA SOLUÇÕES INTEGRADAS LTDA-    </p>    <p>     EPP    </p>   </td>   <td>    <p>     07.733.038/0001-12    </p>   </td>   <td>    <p>     Calçada das anêmonas, nº 72,-Térreo – Alphaville  Comercial    </p>    <p>     Barueri - SP    </p>    <p>     CEP: 06.453-005    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| MDF INFORMÁTICA SOLUÇÕES INTEGRADAS LTDA-<br>EPP | 07.733.038/0001-12 | Calçada das anêmonas, nº 72,-Térreo – Alphaville Comercial<br>Barueri - SP<br>CEP: 06.453-005 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

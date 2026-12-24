@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CXLII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 86, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.20.21</p></td>      <td rowspan="1" colspan="1"><p>Contra a gripe</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>20.000.000 de doses</p></td>      <td rowspan="1" colspan="1"><p>26/11/2020 a 25/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Vacinas influenza trivalentes</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.21 | Contra a gripe | 0% | 20.000.000 de doses | 26/11/2020 a 25/11/2021 |
+|  | Ex 001 - Vacinas influenza trivalentes |  |  |  |
 
 ..................................." (NR)
 

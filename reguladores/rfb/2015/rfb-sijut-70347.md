@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70347/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70347/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70347"
-sha256_texto: "0177bc3c784c35098f332b6c04b30683492e16f9e781ce8f4b7a545d375e90dd"
+sha256_texto: "5f810b57b54f63c2f5b7f9cc89c6404fa5613f9537a1f61e9debcd7bba18b880"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 113, de 10 de dezembro de 2015
@@ -27,7 +27,19 @@ Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>EMPRESA:  				STK SISTEMAS DO BRASIL LTDA   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				: 10.842.207/0001-67</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CEI:   				51.215.84124/72</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ENQUADRAMENTO  				AO REIDI: Portaria SPDE/MME nº 277, de 10 de maio de 2012,  				publicada no DOU de 11 de maio de 2012, autorizada pelo Despacho  				SCG/ANEEL Nº 1.648, de 18 de abril de 2011 (Requerimento de  				Outorga), de titularidade da empresa CAMPOS DOS VENTOS III  				ENERGIAS RENOVAVEIS S/A, CNPJ 10.797.891/0001-02, habilitada ao  				REIDI pelo ADE da Delegacia da Receita Federal do Brasil de  				Administração Tributária em São Paulo  				nº 54, de 25 de março de 2013, publicado no DOU de 28  				de março de 2013.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DESCRIÇÃO  				DO PROJETO: EOL CAMPOS DOS VENTOS III</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PRAZO  				ESTIMADO DE EXECUÇÃO: 27/12/2016 ( OBRAS CIVIS)   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SETOR  				DE INFRAESTRUTURA: Energia</p>  			</td>  		</tr>  	</table>
+EMPRESA: STK SISTEMAS DO BRASIL LTDA
+
+CNPJ : 10.842.207/0001-67
+
+CEI: 51.215.84124/72
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 277, de 10 de maio de 2012, publicada no DOU de 11 de maio de 2012, autorizada pelo Despacho SCG/ANEEL Nº 1.648, de 18 de abril de 2011 (Requerimento de Outorga), de titularidade da empresa CAMPOS DOS VENTOS III ENERGIAS RENOVAVEIS S/A, CNPJ 10.797.891/0001-02, habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil de Administração Tributária em São Paulo nº 54, de 25 de março de 2013, publicado no DOU de 28 de março de 2013.
+
+DESCRIÇÃO DO PROJETO: EOL CAMPOS DOS VENTOS III
+
+PRAZO ESTIMADO DE EXECUÇÃO: 27/12/2016 ( OBRAS CIVIS)
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

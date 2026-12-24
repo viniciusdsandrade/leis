@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55699/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55699"
-sha256_texto: "1b9e135a86fb3d8b656296469c630df624879c8f39bc19b07402813f0eb5031e"
+sha256_texto: "fbc0bd6fc490363f28dd47bb79dd7edbe82dfccff8fa9d1856d74c28d27269cc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 31, de 25 de agosto de 2014
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ANDRÉ-SP, no uso das atribuiç
 
 **Art. 1º** Cancelado o número do Registro Especial do estabelecimento abaixo indicado, na atividade de Gráfica – GP 08114/00111 concedido pelo ADE nº 061/2011.
 
-<table>  												<col>  												<tr>  													<td>  														<p>  														INTERESSADO:  														INTERCOM PROPAGANDA LTDA</p>  													</td>  												</tr>  												<tr>  													<td>  														<p>  														CPF/CNPJ:  														05.396.274/0001-65</p>  													</td>  												</tr>  												<tr>  													<td>  														<p>  														ENDEREÇO:  														RUA INGÁ, 376 – BAIRRO OSVALDO CRUZ   														</p>  													</td>  												</tr>  												<tr>  													<td>  														<p>  														CEP:  														09571-040 — SÃO CAETANO DO SUL – SP</p>  													</td>  												</tr>  											</table>
+INTERESSADO: INTERCOM PROPAGANDA LTDA
+
+CPF/CNPJ: 05.396.274/0001-65
+
+ENDEREÇO: RUA INGÁ, 376 – BAIRRO OSVALDO CRUZ
+
+CEP: 09571-040 — SÃO CAETANO DO SUL – SP
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

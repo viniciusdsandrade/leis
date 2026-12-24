@@ -65,7 +65,33 @@ CONVÊNIO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>ITENS</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>CAMINHÃO SCÂNIA 20m3</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>PA CARREGADEIRA MCA CATEPILAR MOD 966H</p> </td> <td> <p>8429.51.99</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>TRATOR DE ESTEIRA MCA CAT MOD D8T</p> </td> <td> <p>8429.51.91</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>PATROL MCA CATEPILAR MOD 140M</p> </td> <td> <p>8429.20.90</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>RETRO ESVADEIRA MCA VOLVO MOD EC700BLC</p> </td> <td> <p>8429.52.12</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>RETRO ESVADEIRA MCA VOLVO MOD EC360BLC</p> </td> <td> <p>8429.52.12</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>CAMINHÃO CARROCERIA BASCULANTE 8 X 4</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>CAÇAMBA BASCULANTE</p> </td> <td> <p>8704.23.20</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>COMPRESSOR DE AR MCA ATLAS COPCO MOD XAS420CUD</p> </td> <td> <p>8414.40.20</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>MAQUINA PERFURATRIZ MCA PH HIDROP.MOD PWH 5000</p> </td> <td> <p>8430.49.90</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CAMINHAO/TANQUE MCA M.BENZ MOD 2423 K</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>CAMINHAO/AB/M POR MCA M.BENZ MOD 1318 - MUNK</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>CAMINHÃO 2726 6x4 Pipa 02</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>CAMINHAO/CARROCERIA MCA M.BENZ MOD 710</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>CAMINHOTE TOYOTA  CD 4X4 STD</p> </td> <td> <p>8704.21.90</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>CAÇAMBAS PARA ESCAVADEIRA EC-700</p> </td> <td> <p>8704.23.20</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>CAÇAMBAS PARA CARREGADEIRA 966</p> </td> <td> <p>8704.23.20</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>CAÇAMBAS PARA CARREGADEIRA 988</p> </td> <td> <p>8704.23.20</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>GERADOR 400 Kva</p> </td> <td> <p>8502.11.10</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>VEICULOS UTILITÁRIOS LEVES</p> </td> <td> <p>8704.21.90</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>COMPRESSOR XA 420</p> </td> <td> <p>8414.40.20</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>CAVALO MECANICO, MODELO G480 CA6X4</p> </td> <td> <p>8704.23.10</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>CAIXA PARA CAMINHÃO</p> </td> <td> <p>8704.23.20</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>MOTO-BOMBA</p> </td> <td> <p>8431.81.00</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>ROLO-COMPACTADOR</p> </td> <td> <p>8430.61.00</p> </td> </tr></tbody></table>
+|  | ITENS | NCM |
+| --- | --- | --- |
+| 01 | CAMINHÃO SCÂNIA 20m3 | 8704.23.10 |
+| 02 | PA CARREGADEIRA MCA CATEPILAR MOD 966H | 8429.51.99 |
+| 03 | TRATOR DE ESTEIRA MCA CAT MOD D8T | 8429.51.91 |
+| 04 | PATROL MCA CATEPILAR MOD 140M | 8429.20.90 |
+| 05 | RETRO ESVADEIRA MCA VOLVO MOD EC700BLC | 8429.52.12 |
+| 06 | RETRO ESVADEIRA MCA VOLVO MOD EC360BLC | 8429.52.12 |
+| 07 | CAMINHÃO CARROCERIA BASCULANTE 8 X 4 | 8704.23.10 |
+| 08 | CAÇAMBA BASCULANTE | 8704.23.20 |
+| 09 | COMPRESSOR DE AR MCA ATLAS COPCO MOD XAS420CUD | 8414.40.20 |
+| 10 | MAQUINA PERFURATRIZ MCA PH HIDROP.MOD PWH 5000 | 8430.49.90 |
+| 11 | CAMINHAO/TANQUE MCA M.BENZ MOD 2423 K | 8704.23.10 |
+| 12 | CAMINHAO/AB/M POR MCA M.BENZ MOD 1318 - MUNK | 8704.23.10 |
+| 13 | CAMINHÃO 2726 6x4 Pipa 02 | 8704.23.10 |
+| 14 | CAMINHAO/CARROCERIA MCA M.BENZ MOD 710 | 8704.23.10 |
+| 15 | CAMINHOTE TOYOTA CD 4X4 STD | 8704.21.90 |
+| 16 | CAÇAMBAS PARA ESCAVADEIRA EC-700 | 8704.23.20 |
+| 17 | CAÇAMBAS PARA CARREGADEIRA 966 | 8704.23.20 |
+| 18 | CAÇAMBAS PARA CARREGADEIRA 988 | 8704.23.20 |
+| 19 | GERADOR 400 Kva | 8502.11.10 |
+| 20 | VEICULOS UTILITÁRIOS LEVES | 8704.21.90 |
+| 21 | COMPRESSOR XA 420 | 8414.40.20 |
+| 22 | CAVALO MECANICO, MODELO G480 CA6X4 | 8704.23.10 |
+| 23 | CAIXA PARA CAMINHÃO | 8704.23.20 |
+| 24 | MOTO-BOMBA | 8431.81.00 |
+| 25 | ROLO-COMPACTADOR | 8430.61.00 |
 
 RETIFICAÇÃO
 

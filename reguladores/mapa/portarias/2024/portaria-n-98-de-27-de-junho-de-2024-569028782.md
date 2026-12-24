@@ -29,6 +29,20 @@ ANEXO I À PORTARIA Nº 98, DE 27 DE JUNHO DE 2024.
 
 MÉDICOS VETERINÁRIOS HABILITADOS PARA A EMISSÃO DE GUIA DE TRÂNSITO ANIMAL NO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004157/2024-73</p></td>      <td rowspan="1" colspan="1"><p>BRUNA MARTINS PARODES</p></td>      <td rowspan="1" colspan="1"><p>21723</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004224/2024-50</p></td>      <td rowspan="1" colspan="1"><p>LETÍCIA GALVAN DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>22738</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004653/2024-27</p></td>      <td rowspan="1" colspan="1"><p>TAYLA VIEIRA LANGHANZ</p></td>      <td rowspan="1" colspan="1"><p>19625</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004863/2024-15</p></td>      <td rowspan="1" colspan="1"><p>FELIPE TORMA DE MOURA</p></td>      <td rowspan="1" colspan="1"><p>22806</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005358/2024-98</p></td>      <td rowspan="1" colspan="1"><p>ELISETE SCHREINIR DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>22811</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005359/2024-32</p></td>      <td rowspan="1" colspan="1"><p>THAÍS GABRIELE SEIBERT</p></td>      <td rowspan="1" colspan="1"><p>22834</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005361/2024-10</p></td>      <td rowspan="1" colspan="1"><p>EMERSON BERNARDI FILIPIN</p></td>      <td rowspan="1" colspan="1"><p>22873</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005363/2024-09</p></td>      <td rowspan="1" colspan="1"><p>WILLIAN NUNES BILO</p></td>      <td rowspan="1" colspan="1"><p>22474</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005365/2024-90</p></td>      <td rowspan="1" colspan="1"><p>IGOR DOS SANTOS CANABARRO</p></td>      <td rowspan="1" colspan="1"><p>22695</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005464/2024-71</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCA CORRÊA BALDINO</p></td>      <td rowspan="1" colspan="1"><p>22330</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005465/2024-16</p></td>      <td rowspan="1" colspan="1"><p>PAULA IVANIR SCHIMITES</p></td>      <td rowspan="1" colspan="1"><p>13633</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005530/2024-11</p></td>      <td rowspan="1" colspan="1"><p>WESLEM GUEDES LIMA</p></td>      <td rowspan="1" colspan="1"><p>19738</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.005544/2024-27</p></td>      <td rowspan="1" colspan="1"><p>DIEGO DONAZZOLO</p></td>      <td rowspan="1" colspan="1"><p>18455</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | CRMV-RS |
+| --- | --- | --- |
+| 21042.004157/2024-73 | BRUNA MARTINS PARODES | 21723 |
+| 21042.004224/2024-50 | LETÍCIA GALVAN DE OLIVEIRA | 22738 |
+| 21042.004653/2024-27 | TAYLA VIEIRA LANGHANZ | 19625 |
+| 21042.004863/2024-15 | FELIPE TORMA DE MOURA | 22806 |
+| 21042.005358/2024-98 | ELISETE SCHREINIR DE OLIVEIRA | 22811 |
+| 21042.005359/2024-32 | THAÍS GABRIELE SEIBERT | 22834 |
+| 21042.005361/2024-10 | EMERSON BERNARDI FILIPIN | 22873 |
+| 21042.005363/2024-09 | WILLIAN NUNES BILO | 22474 |
+| 21042.005365/2024-90 | IGOR DOS SANTOS CANABARRO | 22695 |
+| 21042.005464/2024-71 | FRANCISCA CORRÊA BALDINO | 22330 |
+| 21042.005465/2024-16 | PAULA IVANIR SCHIMITES | 13633 |
+| 21042.005530/2024-11 | WESLEM GUEDES LIMA | 19738 |
+| 21042.005544/2024-27 | DIEGO DONAZZOLO | 18455 |
 
 JOSÉ CLEBER DIAS DE SOUZA

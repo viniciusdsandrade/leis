@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61189/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61189/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61189"
-sha256_texto: "0dae496f56ebbb0391cc43442f11f6d3bcb425785038f43e859dc7d4c228412a"
+sha256_texto: "6218010ad175dc67e1849e21c9fa1969c47a6fa61ee78db5285f2a9b7048a8de"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 8, de 13 de fevereiro de 2015
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** - Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir identificada, nos termos do artigo 27, inciso IV, da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, tendo em vista a decisão do presidente da Junta Comercial do Estado de São Paulo que determinou o cancelamento do ato constitutivo da sociedade, conforme consta do processo administrativo nº 15289.720008/2013-15:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALPHA  			PRECATÓRIOS LTDA</p>  		</td>  		<td>  			<p>11.740.138/0001-43</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| ALPHA PRECATÓRIOS LTDA | 11.740.138/0001-43 |
 
 **Art. 2º** - Este ato produzirá efeitos a partir de 29/01/2013, data da decisão da Junta Comercial que cancelou o registro do ato constitutivo.
 

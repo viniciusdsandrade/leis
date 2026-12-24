@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68791/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68791/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68791"
-sha256_texto: "3279164adc56cab3615880b3347bf351a1e5e8f5b1fb3f23d59ca0c3329f59ed"
+sha256_texto: "48ce57aa3e71cbc2800ef85ed9ef7aed1ce510cdbca0a4134ad2cc692561cb3f"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 2, de 19 de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5~~º~~ da Lei n~~º~~ 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, relativamente às parcelas mensais do REFIS ou a impostos, contribuições ou exações de competência da Secretaria da Receita Federal do Brasil - as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Razão  			Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIO  			DE GENEROS ALIMENTICIOS MARILENA LTDA - ME</p>  		</td>  		<td>  			<p>82.248.410/0001-10  			  			</p>  		</td>  		<td>  			<p>10950.724.751/2015-24</p>  		</td>  	</tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| COMERCIO DE GENEROS ALIMENTICIOS MARILENA LTDA - ME | 82.248.410/0001-10 | 10950.724.751/2015-24 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,51 +23,99 @@ O PRESIDENTEDO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA 19ª REGIÃO - CREF19/AL,
 
 **Art. 2º** - O pagamento das anuidades das Pessoas Físicas e Jurídicas será feito em uma das seguintes formas: I) PESSOA FÍSICA: a) de 01/01/2023 até 10/02/2023, para pagamento em parcela única no boleto, no valor de R$ 422,15 (quatrocentos e vinte e dois reais e quinze centavos); b) de 01/01/2023 até 10/02/2023, para pagamento em parcela única no cartão de crédito, no valor de R$ 434,21 (quatrocentos e trinta e quatro reais e vinte e um centavos); c) de 01/01/2023 até 10/02/2023, o valor será de R$ 434,21 (quatrocentos e trinta e quatro reais e vinte e um centavos) para pagamento parcelado no boleto, em 04 (quatro) parcelas iguais e consecutivas; d) de 01/01/2023 até 10/02/2023, o valor será de R$ 464,36 (quatrocentos e sessenta e quatro reais e trinta e seis centavos) para pagamento parcelado no cartão de crédito, em 06 (seis) parcelas iguais e consecutivas; e) de 11/02/2023 até 10/03/2023, para pagamento em parcela única no boleto, no valor de R$ 482,46 (quatrocentos e oitenta e dois reais e quarenta e seis centavos); f) de 11/02/2023 até 10/03/2023, para pagamento em parcela única no cartão de crédito, no valor de R$ 494,52 (quatrocentos e noventa e quatro reais e cinquenta e dois reais); g) de 11/02/2023 até 10/03/2023, o valor será de R$ 494,52 (quatrocentos e noventa e quatro reais e cinquenta e dois centavos) para pagamento parcelado no boleto, em 04 (quatro) parcelas iguais e consecutivas; h) de 11/02/2023 até 10/03/2023, o valor será de R$ 524,67 (quinhentos e vinte e quatro reais e sessenta e sete centavos) para pagamento parcelado no cartão de crédito, em 06 (seis) parcelas iguais e consecutivas; i) de 11/03/2023 a 10/04/2023, para pagamento em parcela única no boleto, no valor de R$ 542,76 (quinhentos e quarenta e dois reais e setenta e seis centavos); j) de 11/03/2023 até 10/04/2023, para pagamento em parcela única no cartão de crédito, no valor de R$ 554,82 (quinhentos e cinquenta e quatro reais e oitenta e dois reais); k) de 11/03/2023 a 10/04/2023, o valor será de R$ 554,82 (quinhentos e cinquenta e quatro reais e oitenta e dois centavos) para pagamento parcelado no boleto, em 04 (quatro) parcelas iguais e consecutivos; l) de 11/03/2023 até 10/04/2023, o valor será de R$ 584,98 (quinhentos e oitenta e quatro reais e noventa e oito centavos) para pagamento parcelado no cartão de crédito, em 06 (seis) parcelas iguais e consecutivas; II - PESSOA JURÍDICA: a) para pagamento em parcela única no boleto no período de 01/01/2023 até 10/02/2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.237,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.237,03 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.296,65 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.356,28 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.415,88 |
 
 b) para pagamento em parcela única no cartão de crédito no período de 01/01/2023 até 10/02/2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.266,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.266,84 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.326,46 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 |
 
 c) para pagamento parcelado no boleto no período de 01/01/2023 até 10/02/2023, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.266,84 ou</p><p>4 x R$ 316,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46 ou</p><p>4 x R$ 331,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,17 ou</p><p>4 x R$ 342,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>4 x R$ 350,25</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.266,84 ou<br>4 x R$ 316,71 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.326,46 ou<br>4 x R$ 331,62 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.371,17 ou<br>4 x R$ 342,80 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.400,98 ou<br>4 x R$ 350,25 |
 
 d) para pagamento parcelado no cartão de crédito no período de 01/01/2023 até 10/02/2023, podendo ser dividido em até 6 (seis) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296,65 ou</p><p>6 x R$ 216,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26 ou</p><p>6 x R$ 226,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>6 x R$ 233,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78 ou</p><p>6 x R$ 238,46</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.296,65 ou<br>6 x R$ 216,11 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.356,26 ou<br>6 x R$ 226,04 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.400,98 ou<br>6 x R$ 233,50 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.430,78 ou<br>6 x R$ 238,46 |
 
 e) para pagamento em parcela única no boleto no período de 11/02/2023 até 10/03/2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.311,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.311,55 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.341,36 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.371,17 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.430,78 |
 
 f) para pagamento em parcela única no cartão de crédito no período de 11/02/2023 até 10/03/2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.341,36 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.371,17 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.400,98 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.430,78 |
 
 g) para pagamento em parcela no boleto no período de 11/02/2023 até 10/03/2023, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.326,46 ou</p><p>4 x R$ 331,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371 17</p><p>4 x R$ 342,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>4 x R$ 350,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78 ou</p><p>4 x R$ 357,70</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.326,46 ou<br>4 x R$ 331,62 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.371 17<br>4 x R$ 342,79 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.400,98 ou<br>4 x R$ 350,25 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.430,78 ou<br>4 x R$ 357,70 |
 
 h) para pagamento parcelado no cartão de crédito no período de 11/02/2023 até 10/03/2023, podendo ser dividido em até 06 (seis) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.356,26 ou</p><p>6 x R$ 226,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>6 x R$ 233,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78 ou</p><p>6 x R$ 238,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69 ou</p><p>6 x R$ 240,95</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.356,26 ou<br>6 x R$ 226,04 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.400,98 ou<br>6 x R$ 233,50 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.430,78 ou<br>6 x R$ 238,46 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 ou<br>6 x R$ 240,95 |
 
 i) para pagamento em parcela única no boleto no período de 11/03/2023 até 10/04/2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.371,17 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.400,98 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.430,78 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 |
 
 j) para pagamento em parcela única no cartão de crédito no período de 11/03/2023 até 10/04/2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.400,98, |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.415,88 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.430,78 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 |
 
 k) para pagamento parcelado no boleto no período de 11/03/2023 até 10/04/2023, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,17 ou</p><p>4 x R$ 342,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>4 x R$ 350,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78 ou</p><p>4 x R$ 357,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69 ou</p><p>4 x R$ 361,42</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.371,17 ou<br>4 x R$ 342,79 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.400,98 ou<br>4 x R$ 350,25 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.430,78 ou<br>4 x R$ 357,70 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.445,69 ou<br>4 x R$ 361,42 |
 
 l) para pagamento parcelado no cartão de crédito no período de 11/03/2023 até 10/04/2023, podendo ser dividido em até 06 (seis) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>6 x R$ 233,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78 ou</p><p>6 x R$ 238,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.445,69 ou</p><p>6 x R$ 240,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.460,59 ou</p><p>6 x R$ 243,43</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.400,98 ou<br>6 x R$ 233,50 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.430,78 ou<br>6 x R$ 238,46 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.445,69 ou<br>6 x R$ 240,95 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.460,59 ou<br>6 x R$ 243,43 |
 
 **Art. 3º** - Após o vencimento da anuidade em 10 de abril de 2023, as Pessoas Físicas e Jurídicas perderão os descontos concedidos no Art. 2º. § 1º A partir de 11/04/2023, para pagamento em parcela única ou parcelado, em até 04 (quatro) vezes, o valor de R$ 1.490,40 (hum mil quatrocentos e noventa reais e quarenta centavos), será sem desconto e com acréscimos legais de multa de 2% sobre o valor do débito, acrescido de juros moratórios de 1% ao mês, incluindo o mês do pagamento e correção monetária pelo IPCA, ou outro que venha substituí-lo. §2º Para fins de cobrança e/ou execução extra e/ou judicial, a anuidade do exercício de 2023 vencerá no dia 31 de dezembro de 2023.
 

@@ -31,7 +31,14 @@ CONSIDERANDO, o norteamento dos princípios e diretrizes estabelecidos no Plano 
 
 1\. Inserção de uma nova classe, que será denominada de E1, com os seguintes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE</p></td>      <td rowspan="1" colspan="5"><p>SALÁRIOS/FAIXAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E1</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>V</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.785,00</p></td>      <td rowspan="1" colspan="1"><p>7.122,00</p></td>      <td rowspan="1" colspan="1"><p>7.480,00</p></td>      <td rowspan="1" colspan="1"><p>7.854,00</p></td>      <td rowspan="1" colspan="1"><p>8.248,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>VIII</p></td>      <td rowspan="1" colspan="1"><p>IX</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8.660,00</p></td>      <td rowspan="1" colspan="1"><p>9.096,00</p></td>      <td rowspan="1" colspan="1"><p>9.551,00</p></td>      <td rowspan="1" colspan="1"><p>10.028,00</p></td>      <td rowspan="1" colspan="1"><p>10.531,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CLASSE</td><td colspan="5">SALÁRIOS/FAIXAS</td></tr>
+<tr><td>E1</td><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td></tr>
+<tr><td></td><td>6.785,00</td><td>7.122,00</td><td>7.480,00</td><td>7.854,00</td><td>8.248,00</td></tr>
+<tr><td></td><td>VI</td><td>VII</td><td>VIII</td><td>IX</td><td>X</td></tr>
+<tr><td></td><td>8.660,00</td><td>9.096,00</td><td>9.551,00</td><td>10.028,00</td><td>10.531,00</td></tr>
+</table>
 
 2\. Alterar a nomenclatura da antiga E1 para E2, E2 para E3 e assim sucessivamente.
 
@@ -45,7 +52,9 @@ CONSIDERANDO, o norteamento dos princípios e diretrizes estabelecidos no Plano 
 
 2\. Gratificação Técnica Específica: É a vantagem pecuniária paga ao empregado em razão do exercício de funções específicas e técnicas, exclusivamente voltadas a área de tecnologia da informação e que não fazem parte do escopo de sua descrição funcional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade desenvolvida</p></td>      <td rowspan="1" colspan="1"><p>Gratificação pelo exercício da atividade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auxilio no Suporte Técnico de Softwares, Redes e Segurança</p></td>      <td rowspan="1" colspan="1"><p>50% do piso salarial CRCSP (R$ 957,00)</p></td>     </tr>    </tbody>   </table>
+| Atividade desenvolvida | Gratificação pelo exercício da atividade |
+| --- | --- |
+| Auxilio no Suporte Técnico de Softwares, Redes e Segurança | 50% do piso salarial CRCSP (R$ 957,00) |
 
 **Artigo 4º.** Aprovar a tabela de gratificação para Fiscais e Gestores de Contratos, a saber:
 
@@ -53,7 +62,11 @@ CONSIDERANDO, o norteamento dos princípios e diretrizes estabelecidos no Plano 
 
 2\. Gratificação para Fiscais e Gestores de Contratos: É a vantagem pecuniária paga ao empregado em razão do exercício de funções de Gestão e Fiscalização de Contratos e que não fazem parte do escopo de sua descrição funcional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade Desenvolvida</p></td>      <td rowspan="1" colspan="1"><p>Gratificação pelo exercício da atividade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor e/ou Fiscal de Contrato - Serviço Continuado</p></td>      <td rowspan="1" colspan="1"><p>15% do piso salarial CRCSP (R$ 287,10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor e/ou Fiscal de Contrato - Serviço Continuado com Cessão de Mão de Obra Exclusiva</p></td>      <td rowspan="1" colspan="1"><p>25% do piso salarial CRCSP (R$ 478,50)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor e/ou Fiscal de Contrato - Obra e Reforma de grande vulto (contrato com valor acima de R$650.000,00)</p></td>      <td rowspan="1" colspan="1"><p>40% do piso salarial CRCSP (R$ 765,60)</p></td>     </tr>    </tbody>   </table>
+| Atividade Desenvolvida | Gratificação pelo exercício da atividade |
+| --- | --- |
+| Gestor e/ou Fiscal de Contrato - Serviço Continuado | 15% do piso salarial CRCSP (R$ 287,10) |
+| Gestor e/ou Fiscal de Contrato - Serviço Continuado com Cessão de Mão de Obra Exclusiva | 25% do piso salarial CRCSP (R$ 478,50) |
+| Gestor e/ou Fiscal de Contrato - Obra e Reforma de grande vulto (contrato com valor acima de R$650.000,00) | 40% do piso salarial CRCSP (R$ 765,60) |
 
 **Artigo 5º.** Aprovar a extinção do cargo de Controlador de Frota e consequentemente fazer o enquadramento como Assistente Administrativo.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55444/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55444/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55444"
-sha256_texto: "faa0e6e0bacdad1ac72e5398e11dc5f4ddc3070df02211aa5ec64318a89c2e8b"
+sha256_texto: "f9e735a66b421f006bf2359c0b14082410129b40306b9533aeddb1cd4313d4c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 22, de 22 de agosto de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>17.077.355/0001-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.162.777/0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.762.766/0001-06</p>  		</td>  	</tr>  </table>
+17.077.355/0001-81
+
+17.162.777/0001-55
+
+17.762.766/0001-06

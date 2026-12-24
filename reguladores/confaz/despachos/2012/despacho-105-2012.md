@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 105 - O Secretário Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso de suas atribuições que lhe são conferidas pelo inciso IX doart. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11do Ato COTEPE ICMS 4/10 , de11 de março de 2010, publica o credenciamento da empresa fabricante -convertedora a seguir identificada para fabricação de bobinas depapel para uso em equipamento Emissor de Cupom Fiscal - ECF:**
 
-<table><tr><td>    <p>           EMPRESA      </p><p></p>            </td>   <td>    <p>           ENDEREÇO      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           INSC.  ESTADUAL      </p><p></p>            </td>  </tr><tr><td>    <p>           MEG FLEXO IND. E COM. DE ROTULOS E ETIQUETAS LTDA.      </p><p></p>            </td>   <td>    <p>           RUA NILO PEÇANHA, 632 – 88.803-050 –CRICIÚMA/SC      </p><p></p>            </td>   <td>    <p>           11.945.708/0001-31      </p><p></p>            </td>   <td>    <p>           25.609.436-5      </p><p></p>            </td>  </tr></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| MEG FLEXO IND. E COM. DE ROTULOS E ETIQUETAS LTDA. | RUA NILO PEÇANHA, 632 – 88.803-050 –CRICIÚMA/SC | 11.945.708/0001-31 | 25.609.436-5 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -29,7 +29,12 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do R
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>RJ</p> </td> <td> <p>03.798.100/0001-01</p> </td> <td> <p>77.071.270</p> </td> <td> <p>INDÚSTRIAS FAP DO BRASIL</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>RJ</p> </td> <td> <p>04.121.064/0001-00</p> </td> <td> <p>12.453.51-5</p> </td> <td> <p>EPM ENGENHARIA DE INSPEÇÃO, PLANEJAMENTO E MANUTENÇÃO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>22</td><td>RJ</td><td>03.798.100/0001-01</td><td>77.071.270</td><td>INDÚSTRIAS FAP DO BRASIL</td></tr>
+<tr><td>23</td><td>RJ</td><td>04.121.064/0001-00</td><td>12.453.51-5</td><td>EPM ENGENHARIA DE INSPEÇÃO, PLANEJAMENTO E MANUTENÇÃO LTDA</td></tr>
+</table>
 
 ”.
 

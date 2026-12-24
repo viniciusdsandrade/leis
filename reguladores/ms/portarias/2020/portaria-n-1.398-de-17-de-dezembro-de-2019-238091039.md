@@ -37,7 +37,9 @@ Considerando a avaliação técnica realizada pela Coordenação Geral de Saúde
 
 **Art. 1º** Fica habilitado, como Centro de Reabilitação Auditiva na Alta Complexidade para realizar serviço de reabilitação, o estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>MODALIDADE</p></td><td><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td><p>SC</p></td><td><p>Criciúma</p></td><td><p>Otocenter Clínica de Otorrinolaringologia</p></td><td><p>7381565</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação</p></td><td><p>Auditiva</p></td><td><p>22.05 (Centro de Reabilitação Auditiva na Alta Complexidade)</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | MODALIDADE | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Criciúma | Otocenter Clínica de Otorrinolaringologia | 7381565 | Municipal | Centro de Reabilitação | Auditiva | 22.05 (Centro de Reabilitação Auditiva na Alta Complexidade) |
 
 **Art. 2º** A habilitação listada no art 1º será monitorada e caso apresente irregularidades na prestação dos serviços, o gestor responsável pelo estabelecimento será notificado, ficando a cargo da Coordenação Geral de Saúde da Pessoa com Deficiência - CGSPD/DAPES/SAES/MS, analisar sobre a continuidade ou não da habilitação.
 

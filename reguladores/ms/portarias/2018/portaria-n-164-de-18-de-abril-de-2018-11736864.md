@@ -29,4 +29,23 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.056472/2018-85</p></td><td><p>ARIAGNA GARRIDO REYES</p></td><td><p>1300856</p></td><td><p>AM</p></td><td><p>BARREIRINHA</p></td></tr><tr><td><p>25000.057249/2018-55</p></td><td><p>MAGELA CHINEA BARRERAS</p></td><td><p>1300857</p></td><td><p>AM</p></td><td><p>BENJAMIN CONSTANT</p></td></tr><tr><td><p>25000.057252/2018-79</p></td><td><p>OLGA LIDIA CAMPO OLIVA</p></td><td><p>2301233</p></td><td><p>CE</p></td><td><p>PEDRA BRANCA</p></td></tr><tr><td><p>25000.057261/2018-60</p></td><td><p>YENISEY RAVELO MELENDREZ</p></td><td><p>2101219</p></td><td><p>MA</p></td><td><p>DUQUE BACELAR</p></td></tr><tr><td><p>25000.056224/2018-34</p></td><td><p>ANA BELKIS VALDES CATURLA</p></td><td><p>3101903</p></td><td><p>MG</p></td><td><p>CAMPOS GERAIS</p></td></tr><tr><td><p>25000.057246/2018-11</p></td><td><p>IDALYS PLANELLS ORTIZ</p></td><td><p>3101904</p></td><td><p>MG</p></td><td><p>CAMPOS GERAIS</p></td></tr><tr><td><p>25000.056485/2018-54</p></td><td><p>CHABELY SANCHEZ MORERA</p></td><td><p>1501303</p></td><td><p>PA</p></td><td><p>ALENQUER</p></td></tr><tr><td><p>25000.056458/2018-81</p></td><td><p>ANNELLYS FORTUN LEIVA</p></td><td><p>1501302</p></td><td><p>PA</p></td><td><p>BAIAO</p></td></tr><tr><td><p>25000.057251/2018-24</p></td><td><p>MARIULI ARIAS ARIAS</p></td><td><p>2601079</p></td><td><p>PE</p></td><td><p>IGARASSU</p></td></tr><tr><td><p>25000.057262/2018-12</p></td><td><p>YESSICA MARIA PINTO SEGURA</p></td><td><p>2601080</p></td><td><p>PE</p></td><td><p>MORENO</p></td></tr><tr><td><p>25000.057253/2018-13</p></td><td><p>REINALDO CASTRO MACHADO</p></td><td><p>3300835</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>25000.057254/2018-68</p></td><td><p>RONALD RODRIGUEZ ROSALES</p></td><td><p>3300834</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>25000.057256/2018-57</p></td><td><p>YANET DESPAIGNE CASTELLANOS</p></td><td><p>2400386</p></td><td><p>RN</p></td><td><p>LAJES</p></td></tr><tr><td><p>25000.057255/2018-11</p></td><td><p>YAKELIN FRENES CABRERA</p></td><td><p>4301924</p></td><td><p>RS</p></td><td><p>IBIRUBA</p></td></tr><tr><td><p>25000.057260/2018-15</p></td><td><p>YASMILA HERNANDEZ VALDES</p></td><td><p>4301927</p></td><td><p>RS</p></td><td><p>PELOTAS</p></td></tr><tr><td><p>25000.057257/2018-00</p></td><td><p>YANIXY HEREDIA CRUZ</p></td><td><p>4301925</p></td><td><p>RS</p></td><td><p>TRES COROAS</p></td></tr><tr><td><p>25000.057258/2018-46</p></td><td><p>YANKA MERCEDES HERRERA CARDENAS</p></td><td><p>4301926</p></td><td><p>RS</p></td><td><p>VIAMAO</p></td></tr><tr><td><p>25000.057259/2018-91</p></td><td><p>YARILEISY SUAREZ BORGES</p></td><td><p>3503887</p></td><td><p>SP</p></td><td><p>BURITIZAL</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.056472/2018-85 | ARIAGNA GARRIDO REYES | 1300856 | AM | BARREIRINHA |
+| 25000.057249/2018-55 | MAGELA CHINEA BARRERAS | 1300857 | AM | BENJAMIN CONSTANT |
+| 25000.057252/2018-79 | OLGA LIDIA CAMPO OLIVA | 2301233 | CE | PEDRA BRANCA |
+| 25000.057261/2018-60 | YENISEY RAVELO MELENDREZ | 2101219 | MA | DUQUE BACELAR |
+| 25000.056224/2018-34 | ANA BELKIS VALDES CATURLA | 3101903 | MG | CAMPOS GERAIS |
+| 25000.057246/2018-11 | IDALYS PLANELLS ORTIZ | 3101904 | MG | CAMPOS GERAIS |
+| 25000.056485/2018-54 | CHABELY SANCHEZ MORERA | 1501303 | PA | ALENQUER |
+| 25000.056458/2018-81 | ANNELLYS FORTUN LEIVA | 1501302 | PA | BAIAO |
+| 25000.057251/2018-24 | MARIULI ARIAS ARIAS | 2601079 | PE | IGARASSU |
+| 25000.057262/2018-12 | YESSICA MARIA PINTO SEGURA | 2601080 | PE | MORENO |
+| 25000.057253/2018-13 | REINALDO CASTRO MACHADO | 3300835 | RJ | RIO DE JANEIRO |
+| 25000.057254/2018-68 | RONALD RODRIGUEZ ROSALES | 3300834 | RJ | RIO DE JANEIRO |
+| 25000.057256/2018-57 | YANET DESPAIGNE CASTELLANOS | 2400386 | RN | LAJES |
+| 25000.057255/2018-11 | YAKELIN FRENES CABRERA | 4301924 | RS | IBIRUBA |
+| 25000.057260/2018-15 | YASMILA HERNANDEZ VALDES | 4301927 | RS | PELOTAS |
+| 25000.057257/2018-00 | YANIXY HEREDIA CRUZ | 4301925 | RS | TRES COROAS |
+| 25000.057258/2018-46 | YANKA MERCEDES HERRERA CARDENAS | 4301926 | RS | VIAMAO |
+| 25000.057259/2018-91 | YARILEISY SUAREZ BORGES | 3503887 | SP | BURITIZAL |

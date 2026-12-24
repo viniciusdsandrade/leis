@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41356/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41356/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41356"
-sha256_texto: "365ee93852543592758b1d4300fe1a4590d979795a14395cbb9ee1a716fcf958"
+sha256_texto: "b1cbeca486c3e385d3b7ef9ea53fb14a43a604409f720505ad23dde20f95659c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 116, de 19 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ    nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>VÍNCULO DISTRIBUIDORA DE PRODUTOS    ALIMENTÍCIOS E MIUDEZAS LTDA. ME </p>    </td>    <td>    <p>08.795.471/0001-45</p>    </td>    <td>    <p>19515.720756/2013-20    </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| VÍNCULO DISTRIBUIDORA DE PRODUTOS ALIMENTÍCIOS E MIUDEZAS LTDA. ME | 08.795.471/0001-45 | 19515.720756/2013-20 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

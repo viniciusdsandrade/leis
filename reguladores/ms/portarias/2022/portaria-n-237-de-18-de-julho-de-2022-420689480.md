@@ -41,7 +41,15 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 04 22 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Clementino Fraga Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 33.663.683/0053-47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2280167</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Professor Rodolpho Paulo Rocco, nº 255, Cidade Universitária, Bairro: Ilha do Fundão, Rio de Janeiro/RJ, CEP: 21.941-590.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 04 22 RJ 02
+
+I - denominação: Hospital Universitário Clementino Fraga Filho
+
+II - CNPJ: 33.663.683/0053-47
+
+III - CNES: 2280167
+
+IV - endereço: Rua Professor Rodolpho Paulo Rocco, nº 255, Cidade Universitária, Bairro: Ilha do Fundão, Rio de Janeiro/RJ, CEP: 21.941-590.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de pulmão à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,25 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 22 RJ 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carlos Henrique Ribeiro Boasquevisque, cirurgião torácico, CRM 443276 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Mario Celso Martins Reis, cirurgião torácico, CRM 377323 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Antonio Miraldi Clemente, cirurgião torácico, CRM 399951 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Paula dos Santos Marsico Pereira da Silva, cirurgiã torácica, CRM 818224 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Eduardo da Costa Rodrigues, cirurgião cardiovascular, CRM 655724 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Diamantino Ribeiro Salgado, intensivista, CRM 626813 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Luiz Paulo Pinheiro Loivos, pneumologista, CRM 551520 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Viviana Ugenti, anestesiologista, CRM 677582 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Victor Amoedo Cheng, anestesiologista, CRM 1087355 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 22 RJ 06
+
+I - responsável técnico: Carlos Henrique Ribeiro Boasquevisque, cirurgião torácico, CRM 443276 - RJ;
+
+II - membro: Mario Celso Martins Reis, cirurgião torácico, CRM 377323 - RJ;
+
+III - membro: Antonio Miraldi Clemente, cirurgião torácico, CRM 399951 - RJ;
+
+IV - membro: Paula dos Santos Marsico Pereira da Silva, cirurgiã torácica, CRM 818224 - RJ;
+
+V - membro: Eduardo da Costa Rodrigues, cirurgião cardiovascular, CRM 655724 - RJ;
+
+VI - membro: Diamantino Ribeiro Salgado, intensivista, CRM 626813 - RJ;
+
+VII - membro: Luiz Paulo Pinheiro Loivos, pneumologista, CRM 551520 - RJ;
+
+VIII - membro: Viviana Ugenti, anestesiologista, CRM 677582 - RJ;
+
+IX - membro: Victor Amoedo Cheng, anestesiologista, CRM 1087355 - RJ.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

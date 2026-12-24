@@ -23,11 +23,15 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 Onde se lê EQUÍDEOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>1104 - SP</p></td><td><p>Murillo Alves Macedo</p></td><td><p>27.345</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1104 - SP | Murillo Alves Macedo | 27.345 |
 
 Leia-se EGRESSOS DE EVENTOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>1104 - SP</p></td><td><p>Murillo Alves Macedo</p></td><td><p>27.345</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1104 - SP | Murillo Alves Macedo | 27.345 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

@@ -57,4 +57,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>110010</p></td><td><p>RO</p></td><td><p>GUAJARÁ-MIRIM</p></td><td><p>HOSPITAL BOM PASTOR</p></td><td><p>6804497</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>469.200,04</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 110010 | RO | GUAJARÁ-MIRIM | HOSPITAL BOM PASTOR | 6804497 | MUNICIPAL | 81.04 - IAE - PI | 469.200,04 |

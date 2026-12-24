@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1.Pontíficia Universidade Católica do Rio Grande do Sul - PUCRS
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>      Smart Sistemas Ltda     </p>     <p>             </p><p></p>         </td>    <td>     <p>      06.079.307/0001-06     </p>     <p>             </p><p></p>         </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  PRS0812011, nome: SMART SIGA, versão: 12.001.02, código MD-5:  fad4dbcdf519ae3bbdc51149815c8975     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smart Sistemas Ltda | 06.079.307/0001-06 | Laudo de Análise Funcional de PAF-ECF número: PRS0812011, nome: SMART SIGA, versão: 12.001.02, código MD-5: fad4dbcdf519ae3bbdc51149815c8975 |
 
 2\. InstitutoFiladélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Delsoft  Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             73.593.857/0001-36       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0492011, nome: Delsoft Web, versão:  2012, código MD-5: de2d62b0d41ee4a3040d606db0178a26       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Delsoft Sistemas Ltda | 73.593.857/0001-36 | Laudo de Análise Funcional de PAF-ECF número IFL0492011, nome: Delsoft Web, versão: 2012, código MD-5: de2d62b0d41ee4a3040d606db0178a26 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

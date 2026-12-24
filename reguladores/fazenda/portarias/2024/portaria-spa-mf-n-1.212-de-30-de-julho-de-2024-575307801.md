@@ -57,6 +57,22 @@ RECOLHIMENTO POR MEIO DE DARF
 
 I. Os repasses feitos para a Conta Única do Tesouro Nacional mediante recolhimento por DARF deverão observar os seguintes códigos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Receita de contribuição - Código 9197 (CONTRIB.S/RECEITA LOTERIAS APOSTAS QUOTA FIXA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>Dispositivo da</p><p>Lei nº 13.756/2018</p><p>(de acordo com a</p><p>Lei nº 14.790/2023)</p></td>      <td rowspan="1" colspan="1"><p>Percentual na Lei</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seguridade Social</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, IV-A</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, VI</p></td>      <td rowspan="1" colspan="1"><p>1%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Receita de contribuição - Código 9197 (CONTRIB.S/RECEITA LOTERIAS APOSTAS QUOTA FIXA)</td></tr>
+<tr><td>Beneficiário</td><td>Dispositivo da<br>Lei nº 13.756/2018<br>(de acordo com a<br>Lei nº 14.790/2023)</td><td>Percentual na Lei</td></tr>
+<tr><td>Seguridade Social</td><td>Art. 30, §1º-A, IV-A</td><td>10%</td></tr>
+<tr><td>Ministério da Saúde</td><td>Art. 30, §1º-A, VI</td><td>1%</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Receita de participação patrimonial - Código 5862 (PARTICIP.UNIÃO REC.LOTER.APOSTAS QUOTA FIXA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>Dispositivo da</p><p>Lei nº 13.756/2018</p><p>(de acordo com a Lei nº 14.790/2023)</p></td>      <td rowspan="1" colspan="1"><p>Percentual na Lei</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FNSP</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, II, "<em>a"</em></p></td>      <td rowspan="1" colspan="1"><p>12,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sisfron</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, II,<em>"b"</em></p></td>      <td rowspan="1" colspan="1"><p>1,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério do Esporte</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, III,<em>"h"</em></p></td>      <td rowspan="1" colspan="1"><p>22,20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretarias de esporte dos Estados e do DF</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, III,<em>"i"</em></p></td>      <td rowspan="1" colspan="1"><p>0,70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Embratur</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, V,<em>"a"</em></p></td>      <td rowspan="1" colspan="1"><p>5,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, V,<em>"b"</em></p></td>      <td rowspan="1" colspan="1"><p>22,40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funapol</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, VIII</p></td>      <td rowspan="1" colspan="1"><p>0,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABDI</p></td>      <td rowspan="1" colspan="1"><p>Art. 30, §1º-A, IX</p></td>      <td rowspan="1" colspan="1"><p>0,40%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Receita de participação patrimonial - Código 5862 (PARTICIP.UNIÃO REC.LOTER.APOSTAS QUOTA FIXA)</td></tr>
+<tr><td>Beneficiário</td><td>Dispositivo da<br>Lei nº 13.756/2018<br>(de acordo com a Lei nº 14.790/2023)</td><td>Percentual na Lei</td></tr>
+<tr><td>FNSP</td><td>Art. 30, §1º-A, II, "<em>a"</em></td><td>12,60%</td></tr>
+<tr><td>Sisfron</td><td>Art. 30, §1º-A, II,<em>"b"</em></td><td>1,00%</td></tr>
+<tr><td>Ministério do Esporte</td><td>Art. 30, §1º-A, III,<em>"h"</em></td><td>22,20%</td></tr>
+<tr><td>Secretarias de esporte dos Estados e do DF</td><td>Art. 30, §1º-A, III,<em>"i"</em></td><td>0,70%</td></tr>
+<tr><td>Embratur</td><td>Art. 30, §1º-A, V,<em>"a"</em></td><td>5,60%</td></tr>
+<tr><td>Ministério do Turismo</td><td>Art. 30, §1º-A, V,<em>"b"</em></td><td>22,40%</td></tr>
+<tr><td>Funapol</td><td>Art. 30, §1º-A, VIII</td><td>0,50%</td></tr>
+<tr><td>ABDI</td><td>Art. 30, §1º-A, IX</td><td>0,40%</td></tr>
+</table>

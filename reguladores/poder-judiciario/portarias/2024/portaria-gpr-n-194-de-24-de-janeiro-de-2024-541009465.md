@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Remanejar as Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>4810</p></td>      <td rowspan="1" colspan="1"><p>FC-04 de Supervisor do Núcleo de Gravação, Degravação e Videoconferência Judicial - NUDEV</p></td>      <td rowspan="1" colspan="1"><p>FC-04 de Supervisor do Núcleo de Cadastro de Parceiros Eletrônicos e de Apoio da Corregedoria - NUCAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2496</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo de Gravação, Degravação e Videoconferência Judicial - NUDEV</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo de Cadastro de Parceiros Eletrônicos e de Apoio da Corregedoria - NUCAP</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 4810 | FC-04 de Supervisor do Núcleo de Gravação, Degravação e Videoconferência Judicial - NUDEV | FC-04 de Supervisor do Núcleo de Cadastro de Parceiros Eletrônicos e de Apoio da Corregedoria - NUCAP |
+| 2 | 2496 | FC-02 do Núcleo de Gravação, Degravação e Videoconferência Judicial - NUDEV | FC-02 do Núcleo de Cadastro de Parceiros Eletrônicos e de Apoio da Corregedoria - NUCAP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

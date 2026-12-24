@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154179
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154179/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154179"
-sha256_texto: "7900fcd5cb1a236d3b80da18ca170812d02b40a99d93e5fba4026154d5020e04"
+sha256_texto: "b1c19d4e538ae502d1ea6c6d7d43d5424d829c7f3e0e0f5b7e199b0b8cb860ce"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 34, de 20 de outubro de 2026
@@ -25,7 +25,11 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS/SC, no uso da 
 
 **Art. 1º** Autorizado o fornecimento de 27.900 (vinte e sete mil e novecentas) unidades de selos de controle tipo e cor UÍSQUE AMARELO, para produto estrangeiro a ser selado no exterior, relativos aos pedidos de compra Proforma Invoices nº C378598 e nº C378603, especificações e quantidades abaixo indicadas:
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">Unidades</td><td colspan="1" rowspan="1">Caixas</td><td colspan="1" rowspan="1">Marca Comercial</td><td colspan="1" rowspan="1">Características do produto</td></tr><tr><td colspan="1" rowspan="1">26.580</td><td colspan="1" rowspan="1">2.215</td><td colspan="1" rowspan="1">Grants Triple Wood - Referência 321901</td><td colspan="1" rowspan="1">Caixa com 12 garrafas de Uísque com 1L cada, graduação alcoólica 40%.</td></tr><tr><td colspan="1" rowspan="1">720</td><td colspan="1" rowspan="1">60</td><td colspan="1" rowspan="1">Glenfiddich 18 - Referência 290841</td><td colspan="1" rowspan="1">Caixa com 12 garrafas de Uísque com 750ml cada, graduação alcoólica 40%.</td></tr><tr><td colspan="1" rowspan="1">600</td><td colspan="1" rowspan="1">50</td><td colspan="1" rowspan="1">Glenfiddich 15 - Referência 285672</td><td colspan="1" rowspan="1">Caixa com 12 garrafas de Uísque com 750ml cada, graduação alcoólica 40%.</td></tr></table>
+| Unidades | Caixas | Marca Comercial | Características do produto |
+| --- | --- | --- | --- |
+| 26.580 | 2.215 | Grants Triple Wood - Referência 321901 | Caixa com 12 garrafas de Uísque com 1L cada, graduação alcoólica 40%. |
+| 720 | 60 | Glenfiddich 18 - Referência 290841 | Caixa com 12 garrafas de Uísque com 750ml cada, graduação alcoólica 40%. |
+| 600 | 50 | Glenfiddich 15 - Referência 285672 | Caixa com 12 garrafas de Uísque com 750ml cada, graduação alcoólica 40%. |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

@@ -25,7 +25,10 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>DB3 SERVICOS DE TELECOMUNICACOES LTDA</p></td>      <td rowspan="1" colspan="1"><p>41.644.220/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza - CE</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, BA, CE, DF, MA, MS, MT, PA, PB, PE, PI, RJ, RO, RR, SE e SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>144</p></td>      <td rowspan="1" colspan="1"><p>EQUATORIAL TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.995.526/0001-02</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUÍS -MA</p></td>      <td rowspan="1" colspan="1"><p>MA, PA e PI</p></td>     </tr>    </tbody>   </table>
+| ITEM | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 25 | DB3 SERVICOS DE TELECOMUNICACOES LTDA | 41.644.220/0001-35 | Fortaleza - CE | AM, AP, BA, CE, DF, MA, MS, MT, PA, PB, PE, PI, RJ, RO, RR, SE e SP |
+| 144 | EQUATORIAL TELECOMUNICAÇÕES LTDA | 10.995.526/0001-02 | SÃO LUÍS -MA | MA, PA e PI |
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41722/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41722/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41722"
-sha256_texto: "fbf81e4bd3452b0c67bd4cdbf2052f2e464cba6fae631a22fb64fd4548668d72"
+sha256_texto: "723aca8ec5cc080fdd8735949685eec4a54dcee2163be736e6a4060e95948684"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 63, de 6 de maio de 2013
@@ -25,6 +25,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 1\. Autorizar o fornecimento de 270(duzentos e setenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>ROYAL SALUTE 21 YO</p>    </td>    <td>    <p>Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos</p>    </td>    <td>    <p>270</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| ROYAL SALUTE 21 YO | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos | 270 |
 
 MARTA AQUINO DE OLIVEIRA REGO

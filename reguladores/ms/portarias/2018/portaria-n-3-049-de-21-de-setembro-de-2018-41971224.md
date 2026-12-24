@@ -39,4 +39,90 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>CÓDIGO IBGE</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>270240</p> 			</td> 			<td> 			<p>Delmiro Gouveia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130060</p> 			</td> 			<td> 			<p>Benjamin Constant</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130080</p> 			</td> 			<td> 			<p>Borba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130353</p> 			</td> 			<td> 			<p>Presidente Figueiredo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130356</p> 			</td> 			<td> 			<p>Rio Preto da Eva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>130390</p> 			</td> 			<td> 			<p>São Paulo de Olivença</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>290490</p> 			</td> 			<td> 			<p>Cachoeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>290780</p> 			</td> 			<td> 			<p>Cícero Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>291120</p> 			</td> 			<td> 			<p>Gandu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>291700</p> 			</td> 			<td> 			<p>Itiúba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>291770</p> 			</td> 			<td> 			<p>Jaguarari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>292520</p> 			</td> 			<td> 			<p>Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>292860</p> 			</td> 			<td> 			<p>Santo Amaro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>292920</p> 			</td> 			<td> 			<p>São Francisco do Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>230700</p> 			</td> 			<td> 			<p>Jaguaruana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>230750</p> 			</td> 			<td> 			<p>Lavras da Mangabeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>230850</p> 			</td> 			<td> 			<p>Mombaça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ES</p> 			</td> 			<td> 			<p>320320</p> 			</td> 			<td> 			<p>Linhares</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>210095</p> 			</td> 			<td> 			<p>Arame</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>210210</p> 			</td> 			<td> 			<p>Brejo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>211050</p> 			</td> 			<td> 			<p>São Bento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>310170</p> 			</td> 			<td> 			<p>Almenara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>310820</p> 			</td> 			<td> 			<p>Bonfinópolis de Minas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>311330</p> 			</td> 			<td> 			<p>Carangola</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>312247</p> 			</td> 			<td> 			<p>Dom Bosco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>312430</p> 			</td> 			<td> 			<p>Espinosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>313440</p> 			</td> 			<td> 			<p>Iturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>313900</p> 			</td> 			<td> 			<p>Machado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>315200</p> 			</td> 			<td> 			<p>Pompéu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>316935</p> 			</td> 			<td> 			<p>Três Marias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MS</p> 			</td> 			<td> 			<p>500330</p> 			</td> 			<td> 			<p>Coxim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MT</p> 			</td> 			<td> 			<p>510267</p> 			</td> 			<td> 			<p>Campo Verde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MT</p> 			</td> 			<td> 			<p>510320</p> 			</td> 			<td> 			<p>Colíder</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MT</p> 			</td> 			<td> 			<p>510515</p> 			</td> 			<td> 			<p>Juína</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MT</p> 			</td> 			<td> 			<p>510642</p> 			</td> 			<td> 			<p>Peixoto de Azevedo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150120</p> 			</td> 			<td> 			<p>Baião</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150195</p> 			</td> 			<td> 			<p>Cachoeira do Piriá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150280</p> 			</td> 			<td> 			<p>Curralinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150310</p> 			</td> 			<td> 			<p>Gurupá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150375</p> 			</td> 			<td> 			<p>Jacareacanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150490</p> 			</td> 			<td> 			<p>Muaná</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150619</p> 			</td> 			<td> 			<p>Rurópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150620</p> 			</td> 			<td> 			<p>Salinópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>251390</p> 			</td> 			<td> 			<p>São Bento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>251620</p> 			</td> 			<td> 			<p>Sousa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260005</p> 			</td> 			<td> 			<p>Abreu e Lima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260040</p> 			</td> 			<td> 			<p>Água Preta</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260070</p> 			</td> 			<td> 			<p>Aliança</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260510</p> 			</td> 			<td> 			<p>Custódia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260880</p> 			</td> 			<td> 			<p>Lajedo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>261180</p> 			</td> 			<td> 			<p>Ribeirão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>261540</p> 			</td> 			<td> 			<p>Toritama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>220890</p> 			</td> 			<td> 			<p>Ribeiro Gonçalves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>220970</p> 			</td> 			<td> 			<p>São Francisco do Piauí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>221065</p> 			</td> 			<td> 			<p>Sigefredo Pacheco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>410400</p> 			</td> 			<td> 			<p>Campina Grande do Sul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>411420</p> 			</td> 			<td> 			<p>Mandaguari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330260</p> 			</td> 			<td> 			<p>Mangaratiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330480</p> 			</td> 			<td> 			<p>São Fidélis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330520</p> 			</td> 			<td> 			<p>São Pedro da Aldeia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>240720</p> 			</td> 			<td> 			<p>Macau</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>241120</p> 			</td> 			<td> 			<p>Santa Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>241440</p> 			</td> 			<td> 			<p>Touros</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RO</p> 			</td> 			<td> 			<p>110013</p> 			</td> 			<td> 			<p>Machadinho D'Oeste</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RO</p> 			</td> 			<td> 			<p>110015</p> 			</td> 			<td> 			<p>Ouro Preto do Oeste</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>430543</p> 			</td> 			<td> 			<p>Chuí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>430910</p> 			</td> 			<td> 			<p>Gramado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>431390</p> 			</td> 			<td> 			<p>Panambi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>431760</p> 			</td> 			<td> 			<p>Santo Antônio da Patrulha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>420360</p> 			</td> 			<td> 			<p>Campos Novos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>420550</p> 			</td> 			<td> 			<p>Fraiburgo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>421720</p> 			</td> 			<td> 			<p>São Miguel do Oeste</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>421820</p> 			</td> 			<td> 			<p>Timbó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>280710</p> 			</td> 			<td> 			<p>Simão Dias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350010</p> 			</td> 			<td> 			<p>Adamantina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351050</p> 			</td> 			<td> 			<p>Caraguatatuba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351150</p> 			</td> 			<td> 			<p>Cerquilho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351860</p> 			</td> 			<td> 			<p>Guariba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352040</p> 			</td> 			<td> 			<p>Ilhabela</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354130</p> 			</td> 			<td> 			<p>Presidente Epitácio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354150</p> 			</td> 			<td> 			<p>Presidente Venceslau</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354410</p> 			</td> 			<td> 			<p>Rio Grande da Serra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355150</p> 			</td> 			<td> 			<p>Serrana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355450</p> 			</td> 			<td> 			<p>Tietê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>171610</p> 			</td> 			<td> 			<p>Paraíso do Tocantins</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AL | 270240 | Delmiro Gouveia |
+| AM | 130060 | Benjamin Constant |
+| AM | 130080 | Borba |
+| AM | 130353 | Presidente Figueiredo |
+| AM | 130356 | Rio Preto da Eva |
+| AM | 130390 | São Paulo de Olivença |
+| BA | 290490 | Cachoeira |
+| BA | 290780 | Cícero Dantas |
+| BA | 291120 | Gandu |
+| BA | 291700 | Itiúba |
+| BA | 291770 | Jaguarari |
+| BA | 292520 | Pojuca |
+| BA | 292860 | Santo Amaro |
+| BA | 292920 | São Francisco do Conde |
+| CE | 230700 | Jaguaruana |
+| CE | 230750 | Lavras da Mangabeira |
+| CE | 230850 | Mombaça |
+| ES | 320320 | Linhares |
+| MA | 210095 | Arame |
+| MA | 210210 | Brejo |
+| MA | 211050 | São Bento |
+| MG | 310170 | Almenara |
+| MG | 310820 | Bonfinópolis de Minas |
+| MG | 311330 | Carangola |
+| MG | 312247 | Dom Bosco |
+| MG | 312430 | Espinosa |
+| MG | 313440 | Iturama |
+| MG | 313900 | Machado |
+| MG | 315200 | Pompéu |
+| MG | 316935 | Três Marias |
+| MS | 500330 | Coxim |
+| MT | 510267 | Campo Verde |
+| MT | 510320 | Colíder |
+| MT | 510515 | Juína |
+| MT | 510642 | Peixoto de Azevedo |
+| PA | 150120 | Baião |
+| PA | 150195 | Cachoeira do Piriá |
+| PA | 150280 | Curralinho |
+| PA | 150310 | Gurupá |
+| PA | 150375 | Jacareacanga |
+| PA | 150490 | Muaná |
+| PA | 150619 | Rurópolis |
+| PA | 150620 | Salinópolis |
+| PB | 251390 | São Bento |
+| PB | 251620 | Sousa |
+| PE | 260005 | Abreu e Lima |
+| PE | 260040 | Água Preta |
+| PE | 260070 | Aliança |
+| PE | 260510 | Custódia |
+| PE | 260880 | Lajedo |
+| PE | 261180 | Ribeirão |
+| PE | 261540 | Toritama |
+| PI | 220890 | Ribeiro Gonçalves |
+| PI | 220970 | São Francisco do Piauí |
+| PI | 221065 | Sigefredo Pacheco |
+| PR | 410400 | Campina Grande do Sul |
+| PR | 411420 | Mandaguari |
+| RJ | 330260 | Mangaratiba |
+| RJ | 330480 | São Fidélis |
+| RJ | 330520 | São Pedro da Aldeia |
+| RN | 240720 | Macau |
+| RN | 241120 | Santa Cruz |
+| RN | 241440 | Touros |
+| RO | 110013 | Machadinho D'Oeste |
+| RO | 110015 | Ouro Preto do Oeste |
+| RS | 430543 | Chuí |
+| RS | 430910 | Gramado |
+| RS | 431390 | Panambi |
+| RS | 431760 | Santo Antônio da Patrulha |
+| SC | 420360 | Campos Novos |
+| SC | 420550 | Fraiburgo |
+| SC | 421720 | São Miguel do Oeste |
+| SC | 421820 | Timbó |
+| SE | 280710 | Simão Dias |
+| SP | 350010 | Adamantina |
+| SP | 351050 | Caraguatatuba |
+| SP | 351150 | Cerquilho |
+| SP | 351860 | Guariba |
+| SP | 352040 | Ilhabela |
+| SP | 354130 | Presidente Epitácio |
+| SP | 354150 | Presidente Venceslau |
+| SP | 354410 | Rio Grande da Serra |
+| SP | 355150 | Serrana |
+| SP | 355450 | Tietê |
+| TO | 171610 | Paraíso do Tocantins |

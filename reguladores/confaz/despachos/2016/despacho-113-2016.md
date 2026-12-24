@@ -27,18 +27,32 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>J A RODRIGUES PORTO</p> </td> <td> <p> </p> <p>03.703.802/0001-56</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0952016, nome: GERCOMWIN, versão: 3.6, código MD5:</p> <p>296B8475207688F70F10B3ABFE36A081 *GERCOMWIN</p> </td> </tr><tr><td> <p> </p> <p>INFANTE E SÁ SISTEMAS LTDA</p> </td> <td> <p> </p> <p>03.751.937/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0532016, nome: FDC PDV, versão: 1.1.1.0, código MD5:</p> <p>83BBEB4DAAC45FE1ED0671117172A5EC *FDCPDV</p> </td> </tr><tr><td> <p> </p> <p>CASA DE SOFTWARE S/A</p> </td> <td> <p> </p> <p>23.326.549/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1182016, nome: Sistema de Venda de Passagens, versão: 19, código MD5:</p> <p>A226726E51A5E4C8CFFA953A15AA89EB *VPECF</p> </td> </tr><tr><td> <p> </p> <p>TEKNISA SOFTWARE LTDA</p> </td> <td> <p> </p> <p>26.269.316/0001-77</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0992016, nome: FORSALE, versão: 6.05.001, código MD5:</p> <p>8AE40E8D436BC7AB000A1E44179725CF</p> <p>*FOS</p> </td> </tr><tr><td> <p> </p> <p>LINUX INFORMÁTICA LTDA - ME</p> </td> <td> <p> </p> <p>03.982.599/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0862016, nome: Automotivo PAF-ECF, versão: 01.00.07, código MD5:</p> <p>909575B0AB8BD74DAF4D1B6DC20CF19C *AUTOMOTIVOPAF-ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| J A RODRIGUES PORTO | 03.703.802/0001-56 | Laudo de Análise Funcional PAF-ECF número: POL0952016, nome: GERCOMWIN, versão: 3.6, código MD5:<br>296B8475207688F70F10B3ABFE36A081 \*GERCOMWIN |
+| INFANTE E SÁ SISTEMAS LTDA | 03.751.937/0001-97 | Laudo de Análise Funcional PAF-ECF número: POL0532016, nome: FDC PDV, versão: 1.1.1.0, código MD5:<br>83BBEB4DAAC45FE1ED0671117172A5EC \*FDCPDV |
+| CASA DE SOFTWARE S/A | 23.326.549/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL1182016, nome: Sistema de Venda de Passagens, versão: 19, código MD5:<br>A226726E51A5E4C8CFFA953A15AA89EB \*VPECF |
+| TEKNISA SOFTWARE LTDA | 26.269.316/0001-77 | Laudo de Análise Funcional PAF-ECF número: POL0992016, nome: FORSALE, versão: 6.05.001, código MD5:<br>8AE40E8D436BC7AB000A1E44179725CF<br>\*FOS |
+| LINUX INFORMÁTICA LTDA - ME | 03.982.599/0001-02 | Laudo de Análise Funcional PAF-ECF número: POL0862016, nome: Automotivo PAF-ECF, versão: 01.00.07, código MD5:<br>909575B0AB8BD74DAF4D1B6DC20CF19C \*AUTOMOTIVOPAF-ECF |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LMD DESENVOLVIMENTO DE SISTEMAS DE INFORMÁTICA LTDA ME</p> </td> <td> <p> </p> <p>03.659.735/0001-10</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0092016, nome:</p> <p>LMD-SHOP, versão: 2.100, código MD5:</p> <p>E07A21134F15AB0AB0059C5F76BBA959</p> </td> </tr><tr><td> <p> </p> <p>SABIUM SISTEMAS E TECNOLOGIA DE INFORMATICA</p> <p>LTDA</p> </td> <td> <p> </p> <p>07.182.507/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0102016, nome:</p> <p>Sabium PAF, versão: 5.0, código MD5:</p> <p>33d7093c2c9ea85506ef78d61bc42e19</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LMD DESENVOLVIMENTO DE SISTEMAS DE INFORMÁTICA LTDA ME | 03.659.735/0001-10 | Laudo de Análise Funcional PAF-ECF número: IFL0092016, nome:<br>LMD-SHOP, versão: 2.100, código MD5:<br>E07A21134F15AB0AB0059C5F76BBA959 |
+| SABIUM SISTEMAS E TECNOLOGIA DE INFORMATICA<br>LTDA | 07.182.507/0001-52 | Laudo de Análise Funcional PAF-ECF número: IFL0102016, nome:<br>Sabium PAF, versão: 5.0, código MD5:<br>33d7093c2c9ea85506ef78d61bc42e19 |
 
 3\. Fundação Instituto Nacional de Telecomunicações – INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>WBAGESTÃO TECNOLOGIA E SOFTWARE LTDA</p> <p> </p> </td> <td> <p> </p> <p>08.754.527/0001-13</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0082016, nome:</p> <p>PDVWBA TS SW2000 , versão: 8.1.205.4, código MD5:</p> <p>4C4B64600E792237A4A8A1E246B12110</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WBAGESTÃO TECNOLOGIA E SOFTWARE LTDA | 08.754.527/0001-13 | Laudo de Análise Funcional PAF-ECF número: INA0082016, nome:<br>PDVWBA TS SW2000 , versão: 8.1.205.4, código MD5:<br>4C4B64600E792237A4A8A1E246B12110 |
 
 4\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>AFL SERVICOS EIRELI</p> </td> <td> <p> </p> <p>07.620.257/0001-95</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UDB0062016, nome:</p> <p>SCV PDV SETA, versão: 4.3, código MD5:</p> <p>A5A41A0772F8D45267089793970718B3</p> </td> </tr><tr><td> <p> </p> <p>CONTTRADE SISTEMAS PARA GESTÃO LTDA - ME</p> </td> <td> <p> </p> <p>06.101.762/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UDB0072016, nome:</p> <p>CTPAF, versão: 4.1, código MD5:</p> <p>77B117C0B5592B04A830874E2483D6F6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AFL SERVICOS EIRELI | 07.620.257/0001-95 | Laudo de Análise Funcional PAF-ECF número: UDB0062016, nome:<br>SCV PDV SETA, versão: 4.3, código MD5:<br>A5A41A0772F8D45267089793970718B3 |
+| CONTTRADE SISTEMAS PARA GESTÃO LTDA - ME | 06.101.762/0001-60 | Laudo de Análise Funcional PAF-ECF número: UDB0072016, nome:<br>CTPAF, versão: 4.1, código MD5:<br>77B117C0B5592B04A830874E2483D6F6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

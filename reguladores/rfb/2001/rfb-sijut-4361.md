@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4361/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4361/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4361"
-sha256_texto: "ef02b68141328bfe8ad089eea686a9e9b7db7bcdd538d2bd35c519a72e02716d"
+sha256_texto: "d86aed3ca2b92adade951b3c076dc0b5a287ee4229dda88d178016c6eb96c1f8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 31, de 3 de agosto de 2001
@@ -29,6 +29,13 @@ A COORDENADORA-GERAL SUBSTITUTA DO SISTEMA DE TRIBUTAÇÃO, no uso da atribuiç�
 
 --------------------------------------------------------- Moeda Cotação Compra Cotação Venda R$ R$ --------------------------------------------------------- Dólar dos Estados Unidos 2,43050 2,43130 Franco Francês 0,324346 0,325148 Franco Suíço 1,40486 1,40754 Iene Japonês 0,019403 0,019445 Libra Esterlina 3,46417 3,47119 Marco Alemão 1,08781 1,09050 --------------------------------------------------------
 
-<table>   <tr>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>Dólar dos Estados Unidos</td>    <td>2,43050</td>    <td>2,43130</td>   </tr>   <tr>    <td>Franco Francês</td>    <td>0,324346</td>    <td>0,325148</td>   </tr>   <tr>    <td>Franco Suíço</td>    <td>1,40486</td>    <td>1,40754</td>   </tr>   <tr>    <td>Iene Japonês</td>    <td>0,019403</td>    <td>0,019445</td>   </tr>   <tr>    <td>Libra Esterlina</td>    <td>3,46417</td>    <td>3,47119</td>   </tr>   <tr>    <td>    <p>Marco    Alemão</p>    </td>    <td>    <p>1,08781</p>    </td>    <td>    <p>1,09050</p>    </td>   </tr>  </table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,43050 | 2,43130 |
+| Franco Francês | 0,324346 | 0,325148 |
+| Franco Suíço | 1,40486 | 1,40754 |
+| Iene Japonês | 0,019403 | 0,019445 |
+| Libra Esterlina | 3,46417 | 3,47119 |
+| Marco Alemão | 1,08781 | 1,09050 |
 
 ANA MARIA RIBEIRO DOS REIS

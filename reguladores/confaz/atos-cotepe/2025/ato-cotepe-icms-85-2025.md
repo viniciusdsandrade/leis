@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda e Plane
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA<br> INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/</p> <p>TRANSFERÊNCIA/</p> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>47.080.619/0009-74</p> </td> <td> <p>666.000.013.112</p> </td> <td> <p>Tereos Açúcar e Energia Brasil S.A</p> </td> <td> <p>1°.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA<br>INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>151</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA</td><td>47.080.619/0009-74</td><td>666.000.013.112</td><td>Tereos Açúcar e Energia Brasil S.A</td><td>1°.06.2023</td></tr>
+</table>
 
 ”.
 
@@ -37,7 +41,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda e Plane
 
 ## ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL/ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>222</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/</p> <p>TRANSFERENCIA/</p> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>10.265.949/0064-50</p> </td> <td> <p>563.180.030.119</p> </td> <td> <p>COPERSUCAR S.A.</p> </td> <td> <p>13.06.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL/ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>222</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERENCIA/<br>OPERAÇÃO INTERNA</td><td>10.265.949/0064-50</td><td>563.180.030.119</td><td>COPERSUCAR S.A.</td><td>13.06.2025</td></tr>
+</table>
 
 **Art. 3º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União
 

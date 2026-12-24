@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Centro de Referência em Alta Complexidade Cardiovascular (0802).
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Fundação Instituto Clínico de Juiz de Fora/Juiz de Fora/MG</p></td><td><p>2153114</p></td><td><p>21.565.783/0001-20</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Fundação Instituto Clínico de Juiz de Fora/Juiz de Fora/MG | 2153114 | 21.565.783/0001-20 |
 
 **Art. 2º** A habilitação de que trata o art. 1º não acarretará impacto para o Ministério da Saúde.
 

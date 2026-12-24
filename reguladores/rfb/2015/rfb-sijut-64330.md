@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64330/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64330"
-sha256_texto: "2f0c15e3e948b0f1bb8fcc444038a5d96b6963ff51f7d796b9a29a11d64ef6cf"
+sha256_texto: "3e97758ba9cfd33567b52ddff4f3fa58002be1eb7b49e07b4e344bb168bdcde4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 10, de 20 de maio de 2015
@@ -27,7 +27,10 @@ Art.1º.- O estabelecimento da empresa BERNARDO PANCONI SACCHETTO - ME, CNPJ 86.
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CABILÊ</p>  		</td>  		<td>  			<p>50,160  			e 700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CABILÊ  			OURO</p>  		</td>  		<td>  			<p>50,  			160 e 700</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| CABILÊ | 50,160 e 700 |
+| CABILÊ OURO | 50, 160 e 700 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 **Art. 1º** O item 5 fica acrescido no campo referente ao Estado da Bahia do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>05.124.161/0001-00</p></td>      <td rowspan="1" colspan="1"><p>058.056.079</p></td>      <td rowspan="1" colspan="1"><p>WEB NORDESTE LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>BA</td><td>05.124.161/0001-00</td><td>058.056.079</td><td>WEB NORDESTE LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

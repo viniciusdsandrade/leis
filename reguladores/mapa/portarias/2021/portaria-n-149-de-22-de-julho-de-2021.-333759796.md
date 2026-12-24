@@ -27,4 +27,12 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEXANDRE MOREIRA DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>6606</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANGELO MARASCA HAMMACHER</p></td>      <td rowspan="1" colspan="1"><p>18933</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNO LUZARDO BERTOLDO</p></td>      <td rowspan="1" colspan="1"><p>17138</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIANA ROSSATO KREBS</p></td>      <td rowspan="1" colspan="1"><p>18827</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUANA MARASCA HAMMACHER</p></td>      <td rowspan="1" colspan="1"><p>19118</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA PASSOS PERES</p></td>      <td rowspan="1" colspan="1"><p>19124</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WILLIAN ANTÔNIO BONN</p></td>      <td rowspan="1" colspan="1"><p>18107</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALEXANDRE MOREIRA DA COSTA | 6606 | RS |
+| ANGELO MARASCA HAMMACHER | 18933 | RS |
+| BRUNO LUZARDO BERTOLDO | 17138 | RS |
+| JULIANA ROSSATO KREBS | 18827 | RS |
+| LUANA MARASCA HAMMACHER | 19118 | RS |
+| RENATA PASSOS PERES | 19124 | RS |
+| WILLIAN ANTÔNIO BONN | 18107 | RS |

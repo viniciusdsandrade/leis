@@ -25,11 +25,48 @@ O Plenário do CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SÃO PAULO, usand
 
 **Art. 2º** - A receita será realizada mediante a arrecadação das receitas correntes, observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2</p></td>      <td rowspan="1" colspan="1"><p>Execução da Receita</p></td>      <td rowspan="1" colspan="1"><p>76.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>76.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Contribuições</p></td>      <td rowspan="1" colspan="1"><p>66.243.168,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Anuidades</p></td>      <td rowspan="1" colspan="1"><p>66.243.168,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.052.719,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.052.719,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>6.923.524,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Juros de Mora</p></td>      <td rowspan="1" colspan="1"><p>2.860.687,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03</p></td>      <td rowspan="1" colspan="1"><p>Atualização Monetária</p></td>      <td rowspan="1" colspan="1"><p>1.559.834,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.04</p></td>      <td rowspan="1" colspan="1"><p>Multas e Encargos</p></td>      <td rowspan="1" colspan="1"><p>350.409,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.05</p></td>      <td rowspan="1" colspan="1"><p>Remuneração de Dep. Banc. e Aplic. Financeiras</p></td>      <td rowspan="1" colspan="1"><p>2.152.593,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>86.980,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>86.980,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.693.605,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01</p></td>      <td rowspan="1" colspan="1"><p>Multas</p></td>      <td rowspan="1" colspan="1"><p>1.641.528,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.03</p></td>      <td rowspan="1" colspan="1"><p>Receitas não Identificadas</p></td>      <td rowspan="1" colspan="1"><p>52.076,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>76.000.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2 | Execução da Receita | 76.000.000,00 |
+| --- | --- | --- |
+| 6.2.1 | Receitas Correntes | 76.000.000,00 |
+| 6.2.1.1 | Contribuições | 66.243.168,99 |
+| 6.2.1.1.01 | Anuidades | 66.243.168,99 |
+| 6.2.1.2 | Exploração de Bens e Serviços | 1.052.719,65 |
+| 6.2.1.2.02 | Exploração de Serviços | 1.052.719,65 |
+| 6.2.1.3 | Financeiras | 6.923.524,77 |
+| 6.2.1.3.02 | Juros de Mora | 2.860.687,53 |
+| 6.2.1.3.03 | Atualização Monetária | 1.559.834,06 |
+| 6.2.1.3.04 | Multas e Encargos | 350.409,72 |
+| 6.2.1.3.05 | Remuneração de Dep. Banc. e Aplic. Financeiras | 2.152.593,46 |
+| 6.2.1.4 | Transferências | 86.980,97 |
+| 6.2.1.4.01 | Transferências | 86.980,97 |
+| 6.2.1.9 | Outras Receitas Correntes | 1.693.605,62 |
+| 6.2.1.9.01 | Multas | 1.641.528,75 |
+| 6.2.1.9.03 | Receitas não Identificadas | 52.076,87 |
+|  | TOTAL DA RECEITA | 76.000.000,00 |
 
 **Art. 3º** - A despesa será realizada em observância do seguinte desdobramento:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>76.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>73.985.309,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>37.866.984,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>37.866.984,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.2</p></td>      <td rowspan="1" colspan="1"><p>Benefícios Assistenciais</p></td>      <td rowspan="1" colspan="1"><p>238.619,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.2.01</p></td>      <td rowspan="1" colspan="1"><p>Benefícios Assistenciais</p></td>      <td rowspan="1" colspan="1"><p>238.619,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>19.819.226,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>504.282,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>19.314.944,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>703.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>703.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributarias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>15.274.479,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>Tributarias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>15.274.479,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>83.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>83.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.014.690,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>2.014.690,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>1.067.430,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05</p></td>      <td rowspan="1" colspan="1"><p>Intangível</p></td>      <td rowspan="1" colspan="1"><p>947.260,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>76.000.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3 | Execução da Despesa | 76.000.000,00 |
+| --- | --- | --- |
+| 6.3.1 | Despesas Correntes | 73.985.309,37 |
+| 6.3.1.1 | Pessoal e Encargos | 37.866.984,02 |
+| 6.3.1.1.01 | Pessoal e Encargos | 37.866.984,02 |
+| 6.3.1.2 | Benefícios Assistenciais | 238.619,00 |
+| 6.3.1.2.01 | Benefícios Assistenciais | 238.619,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 19.819.226,63 |
+| 6.3.1.3.01 | Material de Consumo | 504.282,00 |
+| 6.3.1.3.02 | Serviços | 19.314.944,63 |
+| 6.3.1.4 | Financeiras | 703.000,00 |
+| 6.3.1.4.01 | Financeiras | 703.000,00 |
+| 6.3.1.6 | Tributarias e Contributivas | 15.274.479,72 |
+| 6.3.1.6.01 | Tributarias e Contributivas | 15.274.479,72 |
+| 6.3.1.9 | Outras Despesas Correntes | 83.000,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 83.000,00 |
+| 6.3.2 | Despesas de Capital | 2.014.690,63 |
+| 6.3.2.1 | Investimentos | 2.014.690,63 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 1.067.430,00 |
+| 6.3.2.1.05 | Intangível | 947.260,63 |
+|  | TOTAL DA DESPESA | 76.000.000,00 |
 
 **Art. 4º** - Fica o Presidente autorizado a abrir durante o exercício financeiro de 2021, créditos adicionais suplementares até o limite de 25% (vinte e cinco por cento) do total do orçamento fixado.
 

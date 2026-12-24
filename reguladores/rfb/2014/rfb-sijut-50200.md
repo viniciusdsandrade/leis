@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50200/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50200/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50200"
-sha256_texto: "c6d834d355e3115fc0a52d709ae73cbb81d2d1e93db93d681d72410747b3fc12"
+sha256_texto: "92036784d35f016f89be657e93b5cef68687598907998e7039479509e5a1143c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 32, de 18 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>ANA PAULA BIANCHINI DE    AGUIAR SOUZA DESCARTÁVEIS – ME</p>    </td>    <td>    <p>09.621.322/0001-22</p>    </td>    <td>    <p>19515.721910/2013-81</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ANA PAULA BIANCHINI DE AGUIAR SOUZA DESCARTÁVEIS – ME | 09.621.322/0001-22 | 19515.721910/2013-81 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 62, de 10 de dezembro de 2013, publicado no DOU nº 243, de 16 de dezembro de 2013, pág. 80, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

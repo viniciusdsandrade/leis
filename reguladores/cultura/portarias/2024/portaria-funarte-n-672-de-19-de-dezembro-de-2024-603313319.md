@@ -25,15 +25,25 @@ CONSIDERANDO: a cláusula nº 2 Dos Recursos Orçamentários do subitem 2.6 do E
 
 Premiação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>359268</p></td>      <td rowspan="1" colspan="1"><p>Celso de Oliveira Silva</p></td>      <td rowspan="1" colspan="1"><p>Encantado</p></td>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>47,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>355563</p></td>      <td rowspan="1" colspan="1"><p>Paulo Henrique da Costa Silva</p></td>      <td rowspan="1" colspan="1"><p>"Amazônidas acreanos: um povo protagonista da sua própria história"</p></td>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>37,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>350399</p></td>      <td rowspan="1" colspan="1"><p>Isabela Tozini Silva</p></td>      <td rowspan="1" colspan="1"><p>CORPES Dissidentes</p></td>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>45,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>354454</p></td>      <td rowspan="1" colspan="1"><p>Carolina Foes Krieger</p></td>      <td rowspan="1" colspan="1"><p>Nostalgia da Clareira</p></td>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>41,74</p></td>     </tr>    </tbody>   </table>
+| ID | PROPONENTE | PROPOSTA | TIPO DE INSCRIÇÃO | REGIÃO | NOTA |
+| --- | --- | --- | --- | --- | --- |
+| 359268 | Celso de Oliveira Silva | Encantado | Ampla Concorrência | Nordeste | 47,40 |
+| 355563 | Paulo Henrique da Costa Silva | "Amazônidas acreanos: um povo protagonista da sua própria história" | Ampla Concorrência | Norte | 37,96 |
+| 350399 | Isabela Tozini Silva | CORPES Dissidentes | Ampla Concorrência | Sudeste | 45,84 |
+| 354454 | Carolina Foes Krieger | Nostalgia da Clareira | Ampla Concorrência | Sul | 41,74 |
 
 Bolsa Criação de Obras Fotográficas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>360489</p></td>      <td rowspan="1" colspan="1"><p>José Alves Pimenta Junior</p></td>      <td rowspan="1" colspan="1"><p>Abrasar</p></td>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>41,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358590</p></td>      <td rowspan="1" colspan="1"><p>Luciana Whitaker de Assumpção Dias Garcia</p></td>      <td rowspan="1" colspan="1"><p>Vestígios</p></td>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>49,12</p></td>     </tr>    </tbody>   </table>
+| ID | PROPONENTE | PROPOSTA | TIPO DE INSCRIÇÃO | REGIÃO | NOTA |
+| --- | --- | --- | --- | --- | --- |
+| 360489 | José Alves Pimenta Junior | Abrasar | Ampla Concorrência | Nordeste | 41,94 |
+| 358590 | Luciana Whitaker de Assumpção Dias Garcia | Vestígios | Ampla Concorrência | Sudeste | 49,12 |
 
 Bolsa Criação e Reflexão Crítica Sobre a Fotografia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>347839</p></td>      <td rowspan="1" colspan="1"><p>Yuri Silva Martins</p></td>      <td rowspan="1" colspan="1"><p>Corpo Fotoperformático</p></td>      <td rowspan="1" colspan="1"><p>Negro(a)</p></td>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>34,08</p></td>     </tr>    </tbody>   </table>
+| ID | PROPONENTE | PROPOSTA | TIPO DE INSCRIÇÃO | REGIÃO | NOTA |
+| --- | --- | --- | --- | --- | --- |
+| 347839 | Yuri Silva Martins | Corpo Fotoperformático | Negro(a) | Centro-Oeste | 34,08 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

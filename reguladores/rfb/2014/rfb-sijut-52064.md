@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52064/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52064/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52064"
-sha256_texto: "0829979df2f8dc3dae40f037bd150046c74f6b9f538b15b042b60288da89eb32"
+sha256_texto: "2adcee9cd3a8b486bbd3e27e304eca5c34884d2fb83050b3553c35425d799b23"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 49, de 29 de abril de 2014
@@ -39,4 +39,9 @@ ANEXO ÚNICO
 
 Relação dos CNPJs das pessoas jurídicas excluídas do Parcelamento Especial (Paes):
 
-<table>   <tr>    <td>    <p>00.847.613/0001-69</p>    </td>    <td>    <p>87.868.584/0001-08</p>    </td>    <td>    <p>90.076.910/0001-40</p>    </td>   </tr>   <tr>    <td>    <p>02.823.678/0001-08</p>    </td>    <td>    <p>88.892.450/0001-87</p>    </td>    <td>    <p>91.071.134/0001-59</p>    </td>   </tr>   <tr>    <td>    <p>03.111.824/0001-27</p>    </td>    <td>    <p>89.086.763/0001-00</p>    </td>    <td>    <p>91.208.678/0001-10</p>    </td>   </tr>   <tr>    <td>    <p>03.246.723/0001-63</p>    </td>    <td>    <p>89.752.182/0001-60</p>    </td>    <td>    <p>94.819.240/0001-66</p>    </td>   </tr>   <tr>    <td>    <p>87.209.417/0001-47</p>    </td>    <td>    <p>89.950.158/0001-36</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.847.613/0001-69 | 87.868.584/0001-08 | 90.076.910/0001-40 |
+| --- | --- | --- |
+| 02.823.678/0001-08 | 88.892.450/0001-87 | 91.071.134/0001-59 |
+| 03.111.824/0001-27 | 89.086.763/0001-00 | 91.208.678/0001-10 |
+| 03.246.723/0001-63 | 89.752.182/0001-60 | 94.819.240/0001-66 |
+| 87.209.417/0001-47 | 89.950.158/0001-36 |  |

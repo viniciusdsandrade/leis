@@ -29,7 +29,10 @@ C O N V Ê N I O
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>28.016.00</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 28.016.01</p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>28.017.00</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 28.017.01</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 16.0 | 28.016.00 | 3307.20.10 | Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 28.016.01 |
+| 17.0 | 28.017.00 | 3307.20.90 | Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 28.017.01 |
 
 ”;
 
@@ -39,7 +42,9 @@ I - o item 46.15 ao Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>46.15</p> </td> <td> <p>17.046.15</p> </td> <td> <p>1901.20.00 1901.90.90</p> </td> <td> <p>Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os previstos nos CEST 17.046.00 a 17.046.14 e 17.109.00</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 46.15 | 17.046.15 | 1901.20.00 1901.90.90 | Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os previstos nos CEST 17.046.00 a 17.046.14 e 17.109.00 |
 
 ”;
 
@@ -47,7 +52,12 @@ II – os itens 16.1, 16.2, 17.1 e 17.2 ao Anexo XXVI:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>16.1</p> </td> <td> <p>28.016.01</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Loções e óleos desodorantes hidratantes líquidos</p> </td> </tr><tr><td> <p>16.2</p> </td> <td> <p>28.016.02</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Antiperspirantes líquidos</p> </td> </tr><tr><td> <p>17.1</p> </td> <td> <p>28.017.01</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outras loções e óleos desodorantes hidratantes</p> </td> </tr><tr><td> <p>17.2</p> </td> <td> <p>28.017.02</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outros antiperspirantes</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 16.1 | 28.016.01 | 3307.20.10 | Loções e óleos desodorantes hidratantes líquidos |
+| 16.2 | 28.016.02 | 3307.20.10 | Antiperspirantes líquidos |
+| 17.1 | 28.017.01 | 3307.20.90 | Outras loções e óleos desodorantes hidratantes |
+| 17.2 | 28.017.02 | 3307.20.90 | Outros antiperspirantes |
 
 ”;
 
@@ -55,7 +65,9 @@ III – o item 50 em “PRODUTOS DE PADARIA E DA INDÚSTRIA DE BOLACHAS E BISCOI
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>17.046.15</p> </td> <td> <p>1901.20.00 1901.90.90</p> </td> <td> <p>Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os previstos nos CEST 17.046.00 a 17.046.14</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 50 | 17.046.15 | 1901.20.00 1901.90.90 | Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os previstos nos CEST 17.046.00 a 17.046.14 |
 
 ”.
 

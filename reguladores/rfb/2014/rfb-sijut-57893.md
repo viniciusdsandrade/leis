@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57893"
-sha256_texto: "449fe31597730d2d76836bcfba7e1883e41db8bc3650d3915b513dd0c1841c6c"
+sha256_texto: "dd5cbe927801856e6958a442a272d00c44626e984802db858fbee37000dfaffb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 59, de 4 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade da empresa abaixo relacionada, em razão de multiplicidade de inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.276.680/0001-10</p>  		</td>  		<td>  			<p>SACRAMENTO  			E MENDONCA  LTDA   			</p>  		</td>  		<td>  			<p>10580.723611/2011-61</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.276.680/0001-10 | SACRAMENTO E MENDONCA LTDA | 10580.723611/2011-61 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

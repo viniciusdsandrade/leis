@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72938/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72938/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72938"
-sha256_texto: "1ce4cf6e0d4054c930f6d5fa96bd55322f875ffe7f7beea21a5bb05bf3b37b9b"
+sha256_texto: "31df7368c4a32982f6e4cee02d0cf375b2e349659c84cbd15cf44be5a1e5b708"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 124, de 5 de abril de 2016
@@ -27,7 +27,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10030.000594/0914-26</p>  		</td>  		<td>  			<p>42.266.312/0001-91</p>  		</td>  		<td>  			<p> LANCHONETE  			FACHO LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.735465/2011-76</p>  		</td>  		<td>  			<p>29.862.364/0001-62</p>  		</td>  		<td>  			<p> REALIZAÇÃO  			EMPREENDIMENTOS IMOBILIÁRIOS LTDA - ME</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10030.000594/0914-26 | 42.266.312/0001-91 | LANCHONETE FACHO LTDA |
+| 12448.735465/2011-76 | 29.862.364/0001-62 | REALIZAÇÃO EMPREENDIMENTOS IMOBILIÁRIOS LTDA - ME |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente, Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam dos processos administrativos relacionados.
 

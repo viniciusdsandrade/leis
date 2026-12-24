@@ -37,4 +37,35 @@ JOÃO PEDRO BARROSO NASCIMENTO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TITULARES DOS COMPONENTES ORGANIZACIONAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>Gerência Geral de Processos - GGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>Gabinete da Presidência - CGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência Administrativo-Financeiro - SAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Capacitação e Desenvolvimento de Pessoas - DICAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Desenvolvimento de Mercado - SDM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Desenvolvimento de Normas 1 - GDN-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Desenvolvimento de Normas 2 - GDN-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Proteção e Orientação aos Investidores - SOI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Educação Financeira - COE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Gestão da Informação - DINF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Registro de Valores Mobiliários - SRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Registros - 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Registros - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Registros - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Relações com Empresas - SEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Empresas - 1 - GEA-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Empresas - 2 - GEA-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Empresas - 3 - GEA-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Empresas - 4 - GEA-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Empresas - 5 - GEA-5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Supervisão de Investidores Institucionais - SIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Fundos - GIFI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Acompanhamento de Investidores Institucionais - GAIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Supervisão de Securitização - SSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Supervisão de Securitização 1 - GSEC-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Supervisão de Securitização 2 - GSEC-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27.</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Supervisão de Securitização - DSEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28.</p></td>      <td rowspan="1" colspan="1"><p>Superintendência de Tecnologia da Informação - STI</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TITULARES DOS COMPONENTES ORGANIZACIONAIS</td></tr>
+<tr><td>1.</td><td>Gerência Geral de Processos - GGE</td></tr>
+<tr><td>2.</td><td>Gabinete da Presidência - CGP</td></tr>
+<tr><td>3.</td><td>Superintendência Administrativo-Financeiro - SAD</td></tr>
+<tr><td>4.</td><td>Divisão de Capacitação e Desenvolvimento de Pessoas - DICAD</td></tr>
+<tr><td>5.</td><td>Superintendência de Desenvolvimento de Mercado - SDM</td></tr>
+<tr><td>6.</td><td>Gerência de Desenvolvimento de Normas 1 - GDN-1</td></tr>
+<tr><td>7.</td><td>Gerência de Desenvolvimento de Normas 2 - GDN-2</td></tr>
+<tr><td>8.</td><td>Superintendência de Proteção e Orientação aos Investidores - SOI</td></tr>
+<tr><td>9.</td><td>Divisão de Educação Financeira - COE</td></tr>
+<tr><td>10.</td><td>Divisão de Gestão da Informação - DINF</td></tr>
+<tr><td>11.</td><td>Superintendência de Registro de Valores Mobiliários - SRE</td></tr>
+<tr><td>12.</td><td>Gerência de Registros - 1</td></tr>
+<tr><td>13.</td><td>Gerência de Registros - 2</td></tr>
+<tr><td>14.</td><td>Gerência de Registros - 3</td></tr>
+<tr><td>15.</td><td>Superintendência de Relações com Empresas - SEP</td></tr>
+<tr><td>16.</td><td>Gerência de Acompanhamento de Empresas - 1 - GEA-1</td></tr>
+<tr><td>17.</td><td>Gerência de Acompanhamento de Empresas - 2 - GEA-2</td></tr>
+<tr><td>18.</td><td>Gerência de Acompanhamento de Empresas - 3 - GEA-3</td></tr>
+<tr><td>19.</td><td>Gerência de Acompanhamento de Empresas - 4 - GEA-4</td></tr>
+<tr><td>20.</td><td>Gerência de Acompanhamento de Empresas - 5 - GEA-5</td></tr>
+<tr><td>21.</td><td>Superintendência de Supervisão de Investidores Institucionais - SIN</td></tr>
+<tr><td>22.</td><td>Gerência de Acompanhamento de Fundos - GIFI</td></tr>
+<tr><td>23.</td><td>Gerência de Acompanhamento de Investidores Institucionais - GAIN</td></tr>
+<tr><td>24.</td><td>Superintendência de Supervisão de Securitização - SSE</td></tr>
+<tr><td>25.</td><td>Gerência de Supervisão de Securitização 1 - GSEC-1</td></tr>
+<tr><td>26.</td><td>Gerência de Supervisão de Securitização 2 - GSEC-2</td></tr>
+<tr><td>27.</td><td>Divisão de Supervisão de Securitização - DSEC</td></tr>
+<tr><td>28.</td><td>Superintendência de Tecnologia da Informação - STI</td></tr>
+</table>

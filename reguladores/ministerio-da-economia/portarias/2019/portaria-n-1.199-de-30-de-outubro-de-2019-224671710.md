@@ -29,4 +29,12 @@ RÓGERIO MARINHO
 
 Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>519</p></td><td><p>CONDNREP 3000 Micro 1ABO</p></td></tr><tr><td><p>520</p></td><td><p>CONDNREP 3000 Micro1AXO</p></td></tr><tr><td><p>521</p></td><td><p>CONDNREP 3000 Micro 1BBO</p></td></tr><tr><td><p>522</p></td><td><p>CONDNREP 3000 Micro 1BXO</p></td></tr><tr><td><p>523</p></td><td><p>CONDNREP 3000 Micro 1CBO</p></td></tr><tr><td><p>524</p></td><td><p>CONDNREP 3000 Micro 1CXO</p></td></tr><tr><td><p>525</p></td><td><p>CONDNREP 3000 Micro 1XBO</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 519 | CONDNREP 3000 Micro 1ABO |
+| 520 | CONDNREP 3000 Micro1AXO |
+| 521 | CONDNREP 3000 Micro 1BBO |
+| 522 | CONDNREP 3000 Micro 1BXO |
+| 523 | CONDNREP 3000 Micro 1CBO |
+| 524 | CONDNREP 3000 Micro 1CXO |
+| 525 | CONDNREP 3000 Micro 1XBO |

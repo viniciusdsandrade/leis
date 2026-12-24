@@ -23,7 +23,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, sumariamente, a Situação de Emergência em Municípios do Estado do Paraná/PR, conforme quadro abaixo, em decorrência de Tempestade Local/Convectiva - Chuvas Intensas, COBRADE - 1.3.2.1.4, Decreto Estadual nº 12383, de 14 de outubro de 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO<strong>S</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Itapejara D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Salgado Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>União da Vitória</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIO**S** |
+| --- | --- |
+| 01 | Itapejara D\`Oeste |
+| 02 | Salgado Filho |
+| 03 | União da Vitória |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

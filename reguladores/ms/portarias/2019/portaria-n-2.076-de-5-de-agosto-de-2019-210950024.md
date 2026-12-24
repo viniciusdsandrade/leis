@@ -61,10 +61,213 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — INCENTIVO AOS ESTADOS E DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Porte populacional</p><p>(IBGE, 2018)</p></td><td><p>Valor de repasse</p></td><td><p>Estados</p></td><td><p>Valor total de repasse</p></td></tr><tr><td><p>&lt; 2,5 milhões de hab.</p></td><td><p>R$ 90.000,00</p></td><td><p>RR, AP, AC, TO, RO, SE</p></td><td><p>R$ 540.000,00</p></td></tr><tr><td><p>2,5 milhões a &lt; 4 milhões de hab.</p></td><td><p>R$ 110.000,00</p></td><td><p>MS, DF, PI, MT, AL, RN, ES, PB</p></td><td><p>R$ 880.000,00</p></td></tr><tr><td><p>4 milhões a 9 milhões de hab.</p></td><td><p>R$ 130.000,00</p></td><td><p>AM, GO, MA, SC, PA</p></td><td><p>R$ 650.000,00</p></td></tr><tr><td><p>&gt; 9 milhões de hab.</p></td><td><p>R$ 150.000,00</p></td><td><p>CE, PE, PR, RS, BA, RJ, MG, SP</p></td><td><p>R$ 1.200.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>27</p></td><td><p>R$ 3.270.000,00</p></td></tr></table>
+| Porte populacional<br>(IBGE, 2018) | Valor de repasse | Estados | Valor total de repasse |
+| --- | --- | --- | --- |
+| &lt; 2,5 milhões de hab. | R$ 90.000,00 | RR, AP, AC, TO, RO, SE | R$ 540.000,00 |
+| 2,5 milhões a &lt; 4 milhões de hab. | R$ 110.000,00 | MS, DF, PI, MT, AL, RN, ES, PB | R$ 880.000,00 |
+| 4 milhões a 9 milhões de hab. | R$ 130.000,00 | AM, GO, MA, SC, PA | R$ 650.000,00 |
+| &gt; 9 milhões de hab. | R$ 150.000,00 | CE, PE, PR, RS, BA, RJ, MG, SP | R$ 1.200.000,00 |
+| TOTAL |  | 27 | R$ 3.270.000,00 |
 
 ## ANEXO II — INCENTIVO AOS MUNICÍPIOS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>POPULAÇÃO ESTIMADA</p><p>(IBGE 2018)</p></td><td><p>VALOR</p></td></tr><tr><td><p>AC</p></td><td><p>120040</p></td><td><p>Rio Branco</p></td><td><p>401.155</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>Arapiraca</p></td><td><p>230.417</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>Maceió</p></td><td><p>1.012.382</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>Manaus</p></td><td><p>2.145.444</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>Macapá</p></td><td><p>493.634</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290070</p></td><td><p>Alagoinhas</p></td><td><p>150.832</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290320</p></td><td><p>Barreiras</p></td><td><p>153.831</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>Camaçari</p></td><td><p>293.723</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291080</p></td><td><p>Feira de Santana</p></td><td><p>609.913</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>Ilhéus</p></td><td><p>164.844</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291480</p></td><td><p>Itabuna</p></td><td><p>212.740</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291800</p></td><td><p>Jequié</p></td><td><p>155.800</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291840</p></td><td><p>Juazeiro</p></td><td><p>215.183</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>Lauro de Freitas</p></td><td><p>195.095</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>Salvador</p></td><td><p>2.857.329</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293135</p></td><td><p>Teixeira de Freitas</p></td><td><p>158.445</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293330</p></td><td><p>Vitória da Conquista</p></td><td><p>338.885</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230370</p></td><td><p>Caucaia</p></td><td><p>363.982</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>Fortaleza</p></td><td><p>2.643.247</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230730</p></td><td><p>Juazeiro do Norte</p></td><td><p>271.926</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230765</p></td><td><p>Maracanaú</p></td><td><p>226.128</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>231290</p></td><td><p>Sobral</p></td><td><p>206.644</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320120</p></td><td><p>Cachoeiro de Itapemirim</p></td><td><p>207.324</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>Cariacica</p></td><td><p>378.603</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>Linhares</p></td><td><p>170.364</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>Serra</p></td><td><p>507.598</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320520</p></td><td><p>Vila Velha</p></td><td><p>486.208</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>Vitória</p></td><td><p>358.267</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>Águas Lindas de Goiás</p></td><td><p>207.070</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>Anápolis</p></td><td><p>381.970</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520140</p></td><td><p>Aparecida de Goiânia</p></td><td><p>565.957</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>Goiânia</p></td><td><p>1.495.705</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521250</p></td><td><p>Luziânia</p></td><td><p>205.023</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521880</p></td><td><p>Rio Verde</p></td><td><p>229.651</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>522185</p></td><td><p>Valparaíso de Goiás</p></td><td><p>164.723</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>Caxias</p></td><td><p>164.224</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210530</p></td><td><p>Imperatriz</p></td><td><p>258.016</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>São José de Ribamar</p></td><td><p>176.321</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>São Luís</p></td><td><p>1.094.667</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211220</p></td><td><p>Timon</p></td><td><p>167.973</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>Belo Horizonte</p></td><td><p>2.501.576</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>Betim</p></td><td><p>432.575</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>659.070</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312230</p></td><td><p>Divinópolis</p></td><td><p>235.977</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>278.685</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312980</p></td><td><p>Ibirité</p></td><td><p>179.015</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>Ipatinga</p></td><td><p>261.344</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313670</p></td><td><p>Juiz de Fora</p></td><td><p>564.310</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>404.804</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314800</p></td><td><p>Patos de Minas</p></td><td><p>150.833</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315180</p></td><td><p>Poços de Caldas</p></td><td><p>166.111</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315460</p></td><td><p>Ribeirão das Neves</p></td><td><p>331.045</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>Santa Luzia</p></td><td><p>218.147</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316720</p></td><td><p>Sete Lagoas</p></td><td><p>237.286</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317010</p></td><td><p>Uberaba</p></td><td><p>330.361</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>Uberlândia</p></td><td><p>683.247</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>Campo Grande</p></td><td><p>885.711</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500370</p></td><td><p>Dourados</p></td><td><p>220.965</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>Cuiabá</p></td><td><p>607.153</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510760</p></td><td><p>Rondonópolis</p></td><td><p>228.857</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510840</p></td><td><p>Várzea Grande</p></td><td><p>282.009</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150010</p></td><td><p>Abaetetuba</p></td><td><p>156.292</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150080</p></td><td><p>Ananindeua</p></td><td><p>525.566</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>Belém</p></td><td><p>1.485.732</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150240</p></td><td><p>Castanhal</p></td><td><p>198.294</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150420</p></td><td><p>Marabá</p></td><td><p>275.086</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150553</p></td><td><p>Parauapebas</p></td><td><p>202.882</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>Santarém</p></td><td><p>302.667</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250400</p></td><td><p>Campina Grande</p></td><td><p>407.472</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>João Pessoa</p></td><td><p>800.323</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260290</p></td><td><p>Cabo de Santo Agostinho</p></td><td><p>205.112</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260345</p></td><td><p>Camaragibe</p></td><td><p>156.736</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>Caruaru</p></td><td><p>356.872</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260790</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>697.636</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260960</p></td><td><p>Olinda</p></td><td><p>391.835</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>Paulista</p></td><td><p>329.117</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261110</p></td><td><p>Petrolina</p></td><td><p>343.865</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>Recife</p></td><td><p>1.637.834</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220770</p></td><td><p>Parnaíba</p></td><td><p>152.653</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>Teresina</p></td><td><p>861.442</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>Cascavel</p></td><td><p>324.476</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410580</p></td><td><p>Colombo</p></td><td><p>240.840</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>Curitiba</p></td><td><p>1.917.185</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>Foz do Iguaçu</p></td><td><p>258.823</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410940</p></td><td><p>Guarapuava</p></td><td><p>180.334</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>Londrina</p></td><td><p>563.943</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>Maringá</p></td><td><p>417.010</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411820</p></td><td><p>Paranaguá</p></td><td><p>153.666</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>Ponta Grossa</p></td><td><p>348.043</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>São José dos Pinhais</p></td><td><p>317.476</p></td><td><p>R$ 35.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | POPULAÇÃO ESTIMADA<br>(IBGE 2018) | VALOR |
+| --- | --- | --- | --- | --- |
+| AC | 120040 | Rio Branco | 401.155 | R$ 40.000,00 |
+| AL | 270030 | Arapiraca | 230.417 | R$ 30.000,00 |
+| AL | 270430 | Maceió | 1.012.382 | R$ 80.000,00 |
+| AM | 130260 | Manaus | 2.145.444 | R$ 80.000,00 |
+| AP | 160030 | Macapá | 493.634 | R$ 40.000,00 |
+| BA | 290070 | Alagoinhas | 150.832 | R$ 20.000,00 |
+| BA | 290320 | Barreiras | 153.831 | R$ 20.000,00 |
+| BA | 290570 | Camaçari | 293.723 | R$ 30.000,00 |
+| BA | 291080 | Feira de Santana | 609.913 | R$ 60.000,00 |
+| BA | 291360 | Ilhéus | 164.844 | R$ 20.000,00 |
+| BA | 291480 | Itabuna | 212.740 | R$ 30.000,00 |
+| BA | 291800 | Jequié | 155.800 | R$ 20.000,00 |
+| BA | 291840 | Juazeiro | 215.183 | R$ 30.000,00 |
+| BA | 291920 | Lauro de Freitas | 195.095 | R$ 20.000,00 |
+| BA | 292740 | Salvador | 2.857.329 | R$ 100.000,00 |
+| BA | 293135 | Teixeira de Freitas | 158.445 | R$ 20.000,00 |
+| BA | 293330 | Vitória da Conquista | 338.885 | R$ 35.000,00 |
+| CE | 230370 | Caucaia | 363.982 | R$ 35.000,00 |
+| CE | 230440 | Fortaleza | 2.643.247 | R$ 100.000,00 |
+| CE | 230730 | Juazeiro do Norte | 271.926 | R$ 30.000,00 |
+| CE | 230765 | Maracanaú | 226.128 | R$ 30.000,00 |
+| CE | 231290 | Sobral | 206.644 | R$ 30.000,00 |
+| ES | 320120 | Cachoeiro de Itapemirim | 207.324 | R$ 30.000,00 |
+| ES | 320130 | Cariacica | 378.603 | R$ 35.000,00 |
+| ES | 320320 | Linhares | 170.364 | R$ 20.000,00 |
+| ES | 320500 | Serra | 507.598 | R$ 50.000,00 |
+| ES | 320520 | Vila Velha | 486.208 | R$ 40.000,00 |
+| ES | 320530 | Vitória | 358.267 | R$ 35.000,00 |
+| GO | 520025 | Águas Lindas de Goiás | 207.070 | R$ 30.000,00 |
+| GO | 520110 | Anápolis | 381.970 | R$ 35.000,00 |
+| GO | 520140 | Aparecida de Goiânia | 565.957 | R$ 50.000,00 |
+| GO | 520870 | Goiânia | 1.495.705 | R$ 80.000,00 |
+| GO | 521250 | Luziânia | 205.023 | R$ 30.000,00 |
+| GO | 521880 | Rio Verde | 229.651 | R$ 30.000,00 |
+| GO | 522185 | Valparaíso de Goiás | 164.723 | R$ 20.000,00 |
+| MA | 210300 | Caxias | 164.224 | R$ 20.000,00 |
+| MA | 210530 | Imperatriz | 258.016 | R$ 30.000,00 |
+| MA | 211120 | São José de Ribamar | 176.321 | R$ 20.000,00 |
+| MA | 211130 | São Luís | 1.094.667 | R$ 80.000,00 |
+| MA | 211220 | Timon | 167.973 | R$ 20.000,00 |
+| MG | 310620 | Belo Horizonte | 2.501.576 | R$ 100.000,00 |
+| MG | 310670 | Betim | 432.575 | R$ 40.000,00 |
+| MG | 311860 | Contagem | 659.070 | R$ 60.000,00 |
+| MG | 312230 | Divinópolis | 235.977 | R$ 30.000,00 |
+| MG | 312770 | Governador Valadares | 278.685 | R$ 30.000,00 |
+| MG | 312980 | Ibirité | 179.015 | R$ 20.000,00 |
+| MG | 313130 | Ipatinga | 261.344 | R$ 30.000,00 |
+| MG | 313670 | Juiz de Fora | 564.310 | R$ 50.000,00 |
+| MG | 314330 | Montes Claros | 404.804 | R$ 40.000,00 |
+| MG | 314800 | Patos de Minas | 150.833 | R$ 20.000,00 |
+| MG | 315180 | Poços de Caldas | 166.111 | R$ 20.000,00 |
+| MG | 315460 | Ribeirão das Neves | 331.045 | R$ 35.000,00 |
+| MG | 315780 | Santa Luzia | 218.147 | R$ 30.000,00 |
+| MG | 316720 | Sete Lagoas | 237.286 | R$ 30.000,00 |
+| MG | 317010 | Uberaba | 330.361 | R$ 35.000,00 |
+| MG | 317020 | Uberlândia | 683.247 | R$ 60.000,00 |
+| MS | 500270 | Campo Grande | 885.711 | R$ 60.000,00 |
+| MS | 500370 | Dourados | 220.965 | R$ 30.000,00 |
+| MT | 510340 | Cuiabá | 607.153 | R$ 60.000,00 |
+| MT | 510760 | Rondonópolis | 228.857 | R$ 30.000,00 |
+| MT | 510840 | Várzea Grande | 282.009 | R$ 30.000,00 |
+| PA | 150010 | Abaetetuba | 156.292 | R$ 20.000,00 |
+| PA | 150080 | Ananindeua | 525.566 | R$ 50.000,00 |
+| PA | 150140 | Belém | 1.485.732 | R$ 80.000,00 |
+| PA | 150240 | Castanhal | 198.294 | R$ 20.000,00 |
+| PA | 150420 | Marabá | 275.086 | R$ 30.000,00 |
+| PA | 150553 | Parauapebas | 202.882 | R$ 30.000,00 |
+| PA | 150680 | Santarém | 302.667 | R$ 35.000,00 |
+| PB | 250400 | Campina Grande | 407.472 | R$ 40.000,00 |
+| PB | 250750 | João Pessoa | 800.323 | R$ 60.000,00 |
+| PE | 260290 | Cabo de Santo Agostinho | 205.112 | R$ 30.000,00 |
+| PE | 260345 | Camaragibe | 156.736 | R$ 20.000,00 |
+| PE | 260410 | Caruaru | 356.872 | R$ 35.000,00 |
+| PE | 260790 | Jaboatão dos Guararapes | 697.636 | R$ 60.000,00 |
+| PE | 260960 | Olinda | 391.835 | R$ 35.000,00 |
+| PE | 261070 | Paulista | 329.117 | R$ 35.000,00 |
+| PE | 261110 | Petrolina | 343.865 | R$ 35.000,00 |
+| PE | 261160 | Recife | 1.637.834 | R$ 80.000,00 |
+| PI | 220770 | Parnaíba | 152.653 | R$ 20.000,00 |
+| PI | 221100 | Teresina | 861.442 | R$ 60.000,00 |
+| PR | 410480 | Cascavel | 324.476 | R$ 35.000,00 |
+| PR | 410580 | Colombo | 240.840 | R$ 30.000,00 |
+| PR | 410690 | Curitiba | 1.917.185 | R$ 80.000,00 |
+| PR | 410830 | Foz do Iguaçu | 258.823 | R$ 30.000,00 |
+| PR | 410940 | Guarapuava | 180.334 | R$ 20.000,00 |
+| PR | 411370 | Londrina | 563.943 | R$ 50.000,00 |
+| PR | 411520 | Maringá | 417.010 | R$ 40.000,00 |
+| PR | 411820 | Paranaguá | 153.666 | R$ 20.000,00 |
+| PR | 411990 | Ponta Grossa | 348.043 | R$ 35.000,00 |
+| PR | 412550 | São José dos Pinhais | 317.476 | R$ 35.000,00 |
 
-<table><tr></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>Angra dos Reis</p></td><td><p>200.407</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330040</p></td><td><p>Barra Mansa</p></td><td><p>183.976</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>Belford Roxo</p></td><td><p>508.614</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330070</p></td><td><p>Cabo Frio</p></td><td><p>222.528</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330100</p></td><td><p>Campos dos Goytacazes</p></td><td><p>503.424</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330170</p></td><td><p>Duque de Caxias</p></td><td><p>914.383</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330190</p></td><td><p>Itaboraí</p></td><td><p>238.695</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330240</p></td><td><p>Macaé</p></td><td><p>251.631</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>Magé</p></td><td><p>243.657</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>Maricá</p></td><td><p>157.789</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>Mesquita</p></td><td><p>175.620</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330320</p></td><td><p>Nilópolis</p></td><td><p>162.269</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330330</p></td><td><p>Niterói</p></td><td><p>511.786</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330340</p></td><td><p>Nova Friburgo</p></td><td><p>190.084</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330350</p></td><td><p>Nova Iguaçu</p></td><td><p>818.875</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330390</p></td><td><p>Petrópolis</p></td><td><p>305.687</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>Rio de Janeiro</p></td><td><p>6.688.927</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330490</p></td><td><p>São Gonçalo</p></td><td><p>1.077.687</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330510</p></td><td><p>São João de Meriti</p></td><td><p>471.888</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330580</p></td><td><p>Teresópolis</p></td><td><p>180.886</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330630</p></td><td><p>Volta Redonda</p></td><td><p>271.998</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240800</p></td><td><p>Mossoró</p></td><td><p>294.076</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>Natal</p></td><td><p>877.640</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240325</p></td><td><p>Parnamirim</p></td><td><p>255.793</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>Porto Velho</p></td><td><p>519.531</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>Boa Vista</p></td><td><p>375.374</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430060</p></td><td><p>Alvorada</p></td><td><p>209.213</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>Canoas</p></td><td><p>344.957</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>Caxias do Sul</p></td><td><p>504.069</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430920</p></td><td><p>Gravataí</p></td><td><p>279.398</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431340</p></td><td><p>Novo Hamburgo</p></td><td><p>246.452</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431410</p></td><td><p>Passo Fundo</p></td><td><p>201.767</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>Pelotas</p></td><td><p>341.648</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>Porto Alegre</p></td><td><p>1.479.101</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431560</p></td><td><p>Rio Grande</p></td><td><p>210.005</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431690</p></td><td><p>Santa Maria</p></td><td><p>280.505</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431870</p></td><td><p>São Leopoldo</p></td><td><p>234.947</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>432300</p></td><td><p>Viamão</p></td><td><p>254.101</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>Blumenau</p></td><td><p>352.460</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420420</p></td><td><p>Chapecó</p></td><td><p>216.654</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420460</p></td><td><p>Criciúma</p></td><td><p>213.023</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>Florianópolis</p></td><td><p>492.977</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420820</p></td><td><p>Itajaí</p></td><td><p>215.895</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420890</p></td><td><p>Jaraguá do Sul</p></td><td><p>174.158</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>Joinville</p></td><td><p>583.144</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420930</p></td><td><p>Lages</p></td><td><p>157.743</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>Palhoça</p></td><td><p>168.259</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>São José</p></td><td><p>242.927</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>Aracaju</p></td><td><p>648.939</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280480</p></td><td><p>Nossa Senhora do Socorro</p></td><td><p>181.503</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350160</p></td><td><p>Americana</p></td><td><p>237.112</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350280</p></td><td><p>Araçatuba</p></td><td><p>195.874</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350320</p></td><td><p>Araraquara</p></td><td><p>233.744</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350570</p></td><td><p>Barueri</p></td><td><p>271.306</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>Bauru</p></td><td><p>374.272</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350760</p></td><td><p>Bragança Paulista</p></td><td><p>166.753</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>Campinas</p></td><td><p>1.194.094</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>Carapicuíba</p></td><td><p>398.611</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>Cotia</p></td><td><p>244.694</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351380</p></td><td><p>Diadema</p></td><td><p>420.934</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351500</p></td><td><p>Embu das Artes</p></td><td><p>270.843</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351570</p></td><td><p>Ferraz de Vasconcelos</p></td><td><p>191.993</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351620</p></td><td><p>Franca</p></td><td><p>350.400</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351630</p></td><td><p>Francisco Morato</p></td><td><p>174.008</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>Franco da Rocha</p></td><td><p>152.433</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>Guarujá</p></td><td><p>318.107</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>Guarulhos</p></td><td><p>1.365.899</p></td><td><p>R$ 80.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>Hortolândia</p></td><td><p>227.353</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352050</p></td><td><p>Indaiatuba</p></td><td><p>246.908</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352220</p></td><td><p>Itapecerica da Serra</p></td><td><p>173.672</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352230</p></td><td><p>Itapetininga</p></td><td><p>162.231</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352250</p></td><td><p>Itapevi</p></td><td><p>234.352</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352310</p></td><td><p>Itaquaquecetuba</p></td><td><p>366.519</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352390</p></td><td><p>Itu</p></td><td><p>172.268</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352440</p></td><td><p>Jacareí</p></td><td><p>231.863</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>Jundiaí</p></td><td><p>414.810</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352690</p></td><td><p>Limeira</p></td><td><p>303.682</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>Marília</p></td><td><p>237.130</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>Mauá</p></td><td><p>468.148</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353060</p></td><td><p>Mogi das Cruzes</p></td><td><p>440.769</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353070</p></td><td><p>Mogi Guaçu</p></td><td><p>150.713</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>Osasco</p></td><td><p>696.850</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353800</p></td><td><p>Pindamonhangaba</p></td><td><p>166.475</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353870</p></td><td><p>Piracicaba</p></td><td><p>400.949</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354100</p></td><td><p>Praia Grande</p></td><td><p>319.146</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354140</p></td><td><p>Presidente Prudente</p></td><td><p>227.072</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>Ribeirão Preto</p></td><td><p>694.534</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354390</p></td><td><p>Rio Claro</p></td><td><p>204.797</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>Santa Bárbara d'Oeste</p></td><td><p>192.536</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>Santo André</p></td><td><p>716.109</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354850</p></td><td><p>Santos</p></td><td><p>432.957</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>São Bernardo do Campo</p></td><td><p>833.240</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354880</p></td><td><p>São Caetano do Sul</p></td><td><p>160.275</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>São Carlos</p></td><td><p>249.415</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>São José do Rio Preto</p></td><td><p>456.245</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354990</p></td><td><p>São José dos Campos</p></td><td><p>713.943</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>12.176.866</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355100</p></td><td><p>São Vicente</p></td><td><p>363.173</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355220</p></td><td><p>Sorocaba</p></td><td><p>671.186</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>Sumaré</p></td><td><p>278.571</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355250</p></td><td><p>Suzano</p></td><td><p>294.638</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355280</p></td><td><p>Taboão da Serra</p></td><td><p>285.570</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>Taubaté</p></td><td><p>311.854</p></td><td><p>R$ 35.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>Araguaína</p></td><td><p>177.517</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>Palmas</p></td><td><p>291.855</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>195 municípios</p></td><td><p>R$ 7.385.000,00</p></td></tr></table>
+| RJ | 330010 | Angra dos Reis | 200.407 | R$ 30.000,00 |
+| --- | --- | --- | --- | --- |
+| RJ | 330040 | Barra Mansa | 183.976 | R$ 20.000,00 |
+| RJ | 330045 | Belford Roxo | 508.614 | R$ 50.000,00 |
+| RJ | 330070 | Cabo Frio | 222.528 | R$ 30.000,00 |
+| RJ | 330100 | Campos dos Goytacazes | 503.424 | R$ 50.000,00 |
+| RJ | 330170 | Duque de Caxias | 914.383 | R$ 60.000,00 |
+| RJ | 330190 | Itaboraí | 238.695 | R$ 30.000,00 |
+| RJ | 330240 | Macaé | 251.631 | R$ 30.000,00 |
+| RJ | 330250 | Magé | 243.657 | R$ 30.000,00 |
+| RJ | 330270 | Maricá | 157.789 | R$ 20.000,00 |
+| RJ | 330285 | Mesquita | 175.620 | R$ 20.000,00 |
+| RJ | 330320 | Nilópolis | 162.269 | R$ 20.000,00 |
+| RJ | 330330 | Niterói | 511.786 | R$ 50.000,00 |
+| RJ | 330340 | Nova Friburgo | 190.084 | R$ 20.000,00 |
+| RJ | 330350 | Nova Iguaçu | 818.875 | R$ 60.000,00 |
+| RJ | 330390 | Petrópolis | 305.687 | R$ 35.000,00 |
+| RJ | 330455 | Rio de Janeiro | 6.688.927 | R$ 100.000,00 |
+| RJ | 330490 | São Gonçalo | 1.077.687 | R$ 80.000,00 |
+| RJ | 330510 | São João de Meriti | 471.888 | R$ 40.000,00 |
+| RJ | 330580 | Teresópolis | 180.886 | R$ 20.000,00 |
+| RJ | 330630 | Volta Redonda | 271.998 | R$ 30.000,00 |
+| RN | 240800 | Mossoró | 294.076 | R$ 30.000,00 |
+| RN | 240810 | Natal | 877.640 | R$ 60.000,00 |
+| RN | 240325 | Parnamirim | 255.793 | R$ 30.000,00 |
+| RO | 110020 | Porto Velho | 519.531 | R$ 50.000,00 |
+| RR | 140010 | Boa Vista | 375.374 | R$ 35.000,00 |
+| RS | 430060 | Alvorada | 209.213 | R$ 30.000,00 |
+| RS | 430460 | Canoas | 344.957 | R$ 35.000,00 |
+| RS | 430510 | Caxias do Sul | 504.069 | R$ 50.000,00 |
+| RS | 430920 | Gravataí | 279.398 | R$ 30.000,00 |
+| RS | 431340 | Novo Hamburgo | 246.452 | R$ 30.000,00 |
+| RS | 431410 | Passo Fundo | 201.767 | R$ 30.000,00 |
+| RS | 431440 | Pelotas | 341.648 | R$ 35.000,00 |
+| RS | 431490 | Porto Alegre | 1.479.101 | R$ 80.000,00 |
+| RS | 431560 | Rio Grande | 210.005 | R$ 30.000,00 |
+| RS | 431690 | Santa Maria | 280.505 | R$ 30.000,00 |
+| RS | 431870 | São Leopoldo | 234.947 | R$ 30.000,00 |
+| RS | 432300 | Viamão | 254.101 | R$ 30.000,00 |
+| SC | 420240 | Blumenau | 352.460 | R$ 35.000,00 |
+| SC | 420420 | Chapecó | 216.654 | R$ 30.000,00 |
+| SC | 420460 | Criciúma | 213.023 | R$ 30.000,00 |
+| SC | 420540 | Florianópolis | 492.977 | R$ 40.000,00 |
+| SC | 420820 | Itajaí | 215.895 | R$ 30.000,00 |
+| SC | 420890 | Jaraguá do Sul | 174.158 | R$ 20.000,00 |
+| SC | 420910 | Joinville | 583.144 | R$ 50.000,00 |
+| SC | 420930 | Lages | 157.743 | R$ 20.000,00 |
+| SC | 421190 | Palhoça | 168.259 | R$ 20.000,00 |
+| SC | 421660 | São José | 242.927 | R$ 30.000,00 |
+| SE | 280030 | Aracaju | 648.939 | R$ 60.000,00 |
+| SE | 280480 | Nossa Senhora do Socorro | 181.503 | R$ 20.000,00 |
+| SP | 350160 | Americana | 237.112 | R$ 30.000,00 |
+| SP | 350280 | Araçatuba | 195.874 | R$ 20.000,00 |
+| SP | 350320 | Araraquara | 233.744 | R$ 30.000,00 |
+| SP | 350570 | Barueri | 271.306 | R$ 30.000,00 |
+| SP | 350600 | Bauru | 374.272 | R$ 35.000,00 |
+| SP | 350760 | Bragança Paulista | 166.753 | R$ 20.000,00 |
+| SP | 350950 | Campinas | 1.194.094 | R$ 80.000,00 |
+| SP | 351060 | Carapicuíba | 398.611 | R$ 35.000,00 |
+| SP | 351300 | Cotia | 244.694 | R$ 30.000,00 |
+| SP | 351380 | Diadema | 420.934 | R$ 40.000,00 |
+| SP | 351500 | Embu das Artes | 270.843 | R$ 30.000,00 |
+| SP | 351570 | Ferraz de Vasconcelos | 191.993 | R$ 20.000,00 |
+| SP | 351620 | Franca | 350.400 | R$ 35.000,00 |
+| SP | 351630 | Francisco Morato | 174.008 | R$ 20.000,00 |
+| SP | 351640 | Franco da Rocha | 152.433 | R$ 20.000,00 |
+| SP | 351870 | Guarujá | 318.107 | R$ 35.000,00 |
+| SP | 351880 | Guarulhos | 1.365.899 | R$ 80.000,00 |
+| SP | 351907 | Hortolândia | 227.353 | R$ 30.000,00 |
+| SP | 352050 | Indaiatuba | 246.908 | R$ 30.000,00 |
+| SP | 352220 | Itapecerica da Serra | 173.672 | R$ 20.000,00 |
+| SP | 352230 | Itapetininga | 162.231 | R$ 20.000,00 |
+| SP | 352250 | Itapevi | 234.352 | R$ 30.000,00 |
+| SP | 352310 | Itaquaquecetuba | 366.519 | R$ 35.000,00 |
+| SP | 352390 | Itu | 172.268 | R$ 20.000,00 |
+| SP | 352440 | Jacareí | 231.863 | R$ 30.000,00 |
+| SP | 352590 | Jundiaí | 414.810 | R$ 40.000,00 |
+| SP | 352690 | Limeira | 303.682 | R$ 35.000,00 |
+| SP | 352900 | Marília | 237.130 | R$ 30.000,00 |
+| SP | 352940 | Mauá | 468.148 | R$ 40.000,00 |
+| SP | 353060 | Mogi das Cruzes | 440.769 | R$ 40.000,00 |
+| SP | 353070 | Mogi Guaçu | 150.713 | R$ 20.000,00 |
+| SP | 353440 | Osasco | 696.850 | R$ 60.000,00 |
+| SP | 353800 | Pindamonhangaba | 166.475 | R$ 20.000,00 |
+| SP | 353870 | Piracicaba | 400.949 | R$ 40.000,00 |
+| SP | 354100 | Praia Grande | 319.146 | R$ 35.000,00 |
+| SP | 354140 | Presidente Prudente | 227.072 | R$ 30.000,00 |
+| SP | 354340 | Ribeirão Preto | 694.534 | R$ 60.000,00 |
+| SP | 354390 | Rio Claro | 204.797 | R$ 30.000,00 |
+| SP | 354580 | Santa Bárbara d'Oeste | 192.536 | R$ 20.000,00 |
+| SP | 354780 | Santo André | 716.109 | R$ 60.000,00 |
+| SP | 354850 | Santos | 432.957 | R$ 40.000,00 |
+| SP | 354870 | São Bernardo do Campo | 833.240 | R$ 60.000,00 |
+| SP | 354880 | São Caetano do Sul | 160.275 | R$ 20.000,00 |
+| SP | 354890 | São Carlos | 249.415 | R$ 30.000,00 |
+| SP | 354980 | São José do Rio Preto | 456.245 | R$ 40.000,00 |
+| SP | 354990 | São José dos Campos | 713.943 | R$ 60.000,00 |
+| SP | 355030 | São Paulo | 12.176.866 | R$ 100.000,00 |
+| SP | 355100 | São Vicente | 363.173 | R$ 35.000,00 |
+| SP | 355220 | Sorocaba | 671.186 | R$ 60.000,00 |
+| SP | 355240 | Sumaré | 278.571 | R$ 30.000,00 |
+| SP | 355250 | Suzano | 294.638 | R$ 30.000,00 |
+| SP | 355280 | Taboão da Serra | 285.570 | R$ 30.000,00 |
+| SP | 355410 | Taubaté | 311.854 | R$ 35.000,00 |
+| TO | 170210 | Araguaína | 177.517 | R$ 20.000,00 |
+| TO | 172100 | Palmas | 291.855 | R$ 30.000,00 |
+| TOTAL | 195 municípios | R$ 7.385.000,00 |  |  |

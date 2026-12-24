@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49145/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49145/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49145"
-sha256_texto: "ac6bd9c1e03f4181a0fc188244c31ffe21d3303eaf658cc6a5aeb4e2218a3bb3"
+sha256_texto: "5dc85eaba53eb5dad4ee729a5f9e6383ca8b64ff5766b9f7a79d71bd82a511a6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 2, de 13 de janeiro de 2014
@@ -43,8 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>048.542.764-87 </p>    </td>   </tr>  </table>
+048.542.764-87
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>12.612.933/0001-19</p>    </td>   </tr>  </table>
+12.612.933/0001-19

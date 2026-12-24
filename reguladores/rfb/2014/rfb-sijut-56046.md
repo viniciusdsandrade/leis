@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56046/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56046/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56046"
-sha256_texto: "2cabb689de94c354219bf4ff90b55b0ad8e6df386c13f27445baee3367c85bc4"
+sha256_texto: "f09260a02ec8c29de15502f6527a2d9e0fb7788dec7bad6f7a84bfc44f0a306c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 22, de 5 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DE PONTA GROSSA – PR, no uso das atribuições q
 
 Artigo único. Declarar nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por vício no ato cadastral, conforme disposto no artigo 33, inciso II, da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RONERLANE  			DA S TABORDA TERRAPLENAGEM - EPP</p>  		</td>  		<td>  			<p>18.408.570/0001-80</p>  		</td>  		<td>  			<p>13931.720248/2014-35</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO Nº |
+| --- | --- | --- |
+| RONERLANE DA S TABORDA TERRAPLENAGEM - EPP | 18.408.570/0001-80 | 13931.720248/2014-35 |
 
 GUSTAVO LUIS HORN

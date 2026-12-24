@@ -119,14 +119,52 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Robert David Klein</p> 			</td> 			<td> 			<p>CPF: 056.185.937-00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Nicolas Paul Antoine Thouverez</p> 			</td> 			<td> 			<p>CPF: 233.971.118-54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Vitor Rodrigo Alves Emerenciano</p> 			</td> 			<td> 			<p>CPF: 046.596.904-66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Olivia Raquel Vieira dos Santos</p> 			</td> 			<td> 			<p>CPF: 118.055.627-54</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>117.479.090,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>3.147.090,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>7.271.330,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>127.897.510,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>106.612.280,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>2.855.980,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>6.598.710,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>116.066.970,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Robert David Klein</td><td>CPF: 056.185.937-00</td></tr>
+<tr><td>Representante legal: Nicolas Paul Antoine Thouverez</td><td>CPF: 233.971.118-54</td></tr>
+<tr><td>Responsável técnico: Vitor Rodrigo Alves Emerenciano</td><td>CPF: 046.596.904-66</td></tr>
+<tr><td>Contador: Olivia Raquel Vieira dos Santos</td><td>CPF: 118.055.627-54</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>117.479.090,00</td></tr>
+<tr><td>Serviços</td><td>3.147.090,00</td></tr>
+<tr><td>Outros</td><td>7.271.330,00</td></tr>
+<tr><td>Total (1)</td><td>127.897.510,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>106.612.280,00</td></tr>
+<tr><td>Serviços</td><td>2.855.980,00</td></tr>
+<tr><td>Outros</td><td>6.598.710,00</td></tr>
+<tr><td>Total (2)</td><td>116.066.970,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social</p>  			<p>Voltalia Energia do Brasil Ltda.</p> 			</td> 			<td> 			<p>CNPJ</p>  			<p>08.351.042/0001-89</p> 			</td> 			<td> 			<p>Participação</p>  			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>Voltalia Energia do Brasil Ltda.</td><td>CNPJ<br>08.351.042/0001-89</td><td>Participação<br>100 %</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Maranhão I</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Aerogerador</p> 			</td> 			<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.438.539</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.438.833</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.439.127</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.439.421</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.439.715</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.440.009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>723.996</p> 			</td> 			<td> 			<p>9.440.303</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>724.240</p> 			</td> 			<td> 			<p>9.440.568</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>724.240</p> 			</td> 			<td> 			<p>9.440.856</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Maranhão I</td></tr>
+<tr><td>Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td></td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>723.996</td><td>9.438.539</td></tr>
+<tr><td>2</td><td>723.996</td><td>9.438.833</td></tr>
+<tr><td>3</td><td>723.996</td><td>9.439.127</td></tr>
+<tr><td>4</td><td>723.996</td><td>9.439.421</td></tr>
+<tr><td>5</td><td>723.996</td><td>9.439.715</td></tr>
+<tr><td>6</td><td>723.996</td><td>9.440.009</td></tr>
+<tr><td>7</td><td>723.996</td><td>9.440.303</td></tr>
+<tr><td>8</td><td>724.240</td><td>9.440.568</td></tr>
+<tr><td>9</td><td>724.240</td><td>9.440.856</td></tr>
+</table>
 
 Fuso/Datum: 24S/SIRGAS2000.

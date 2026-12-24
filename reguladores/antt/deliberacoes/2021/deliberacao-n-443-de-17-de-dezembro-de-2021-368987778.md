@@ -39,14 +39,109 @@ Diretor-Geral
 
 Viaduto rodoviário sobre ferrovia no quilômetro ferroviário 123 + 350m
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VÉRTICE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA NORTE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA LESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7.357.470,47</p></td>      <td rowspan="1" colspan="1"><p>354.170,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.357.436,23</p></td>      <td rowspan="1" colspan="1"><p>354.163,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.357.437,04</p></td>      <td rowspan="1" colspan="1"><p>354.169,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7.357.426,95</p></td>      <td rowspan="1" colspan="1"><p>354.207,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7.357.408,77</p></td>      <td rowspan="1" colspan="1"><p>354.298,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7.357.405,10</p></td>      <td rowspan="1" colspan="1"><p>354.301,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>7.357.393,49</p></td>      <td rowspan="1" colspan="1"><p>354.298,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7.357.373,20</p></td>      <td rowspan="1" colspan="1"><p>354.399,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7.357.397,54</p></td>      <td rowspan="1" colspan="1"><p>354.409,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>7.357.399,44</p></td>      <td rowspan="1" colspan="1"><p>354.405,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>7.357.559,23</p></td>      <td rowspan="1" colspan="1"><p>354.473,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>7.357.572,47</p></td>      <td rowspan="1" colspan="1"><p>354.468,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>7.357.582,29</p></td>      <td rowspan="1" colspan="1"><p>354.444,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>7.357.562,12</p></td>      <td rowspan="1" colspan="1"><p>354.439,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>7.357.586,29</p></td>      <td rowspan="1" colspan="1"><p>354.341,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>7.357.582,17</p></td>      <td rowspan="1" colspan="1"><p>354.334,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>7.357.514,33</p></td>      <td rowspan="1" colspan="1"><p>354.321,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>7.357.451,78</p></td>      <td rowspan="1" colspan="1"><p>354.306,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>7.357.461,99</p></td>      <td rowspan="1" colspan="1"><p>354.252,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>7.357.461,60</p></td>      <td rowspan="1" colspan="1"><p>354.241,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>7.357.459,31</p></td>      <td rowspan="1" colspan="1"><p>354.230,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>7.357.457,00</p></td>      <td rowspan="1" colspan="1"><p>354.220,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>29.368,214m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>VÉRTICE</td><td>COORDENADA NORTE</td><td>COORDENADA LESTE</td></tr>
+<tr><td>1</td><td>7.357.470,47</td><td>354.170,69</td></tr>
+<tr><td>2</td><td>7.357.436,23</td><td>354.163,78</td></tr>
+<tr><td>3</td><td>7.357.437,04</td><td>354.169,03</td></tr>
+<tr><td>4</td><td>7.357.426,95</td><td>354.207,24</td></tr>
+<tr><td>5</td><td>7.357.408,77</td><td>354.298,10</td></tr>
+<tr><td>6</td><td>7.357.405,10</td><td>354.301,56</td></tr>
+<tr><td>7</td><td>7.357.393,49</td><td>354.298,79</td></tr>
+<tr><td>8</td><td>7.357.373,20</td><td>354.399,06</td></tr>
+<tr><td>9</td><td>7.357.397,54</td><td>354.409,79</td></tr>
+<tr><td>10</td><td>7.357.399,44</td><td>354.405,55</td></tr>
+<tr><td>11</td><td>7.357.559,23</td><td>354.473,17</td></tr>
+<tr><td>12</td><td>7.357.572,47</td><td>354.468,12</td></tr>
+<tr><td>13</td><td>7.357.582,29</td><td>354.444,58</td></tr>
+<tr><td>14</td><td>7.357.562,12</td><td>354.439,68</td></tr>
+<tr><td>15</td><td>7.357.586,29</td><td>354.341,17</td></tr>
+<tr><td>16</td><td>7.357.582,17</td><td>354.334,85</td></tr>
+<tr><td>17</td><td>7.357.514,33</td><td>354.321,19</td></tr>
+<tr><td>18</td><td>7.357.451,78</td><td>354.306,25</td></tr>
+<tr><td>19</td><td>7.357.461,99</td><td>354.252,26</td></tr>
+<tr><td>20</td><td>7.357.461,60</td><td>354.241,03</td></tr>
+<tr><td>21</td><td>7.357.459,31</td><td>354.230,68</td></tr>
+<tr><td>22</td><td>7.357.457,00</td><td>354.220,90</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>29.368,214m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VÉRTICE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA NORTE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA LESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>7.357.501,34</p></td>      <td rowspan="1" colspan="1"><p>354.492,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>7.357.391,10</p></td>      <td rowspan="1" colspan="1"><p>354.446,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>7.357.393,10</p></td>      <td rowspan="1" colspan="1"><p>354.440,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>7.357.368,18</p></td>      <td rowspan="1" colspan="1"><p>354.423,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>7.357.353,96</p></td>      <td rowspan="1" colspan="1"><p>354.494,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>7.357.365,00</p></td>      <td rowspan="1" colspan="1"><p>354.498,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>7.357.367,50</p></td>      <td rowspan="1" colspan="1"><p>354.501,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>7.357.368,10</p></td>      <td rowspan="1" colspan="1"><p>354.504,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>7.357.313,35</p></td>      <td rowspan="1" colspan="1"><p>354.781,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>7.357.345,55</p></td>      <td rowspan="1" colspan="1"><p>354.787,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>7.357.353,18</p></td>      <td rowspan="1" colspan="1"><p>354.749,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>7.357.445,78</p></td>      <td rowspan="1" colspan="1"><p>354.729,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>7.357.414,01</p></td>      <td rowspan="1" colspan="1"><p>354.581,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>7.357.491,18</p></td>      <td rowspan="1" colspan="1"><p>354.533,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>30.610,421m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>VÉRTICE</td><td>COORDENADA NORTE</td><td>COORDENADA LESTE</td></tr>
+<tr><td>23</td><td>7.357.501,34</td><td>354.492,26</td></tr>
+<tr><td>24</td><td>7.357.391,10</td><td>354.446,42</td></tr>
+<tr><td>25</td><td>7.357.393,10</td><td>354.440,79</td></tr>
+<tr><td>26</td><td>7.357.368,18</td><td>354.423,84</td></tr>
+<tr><td>27</td><td>7.357.353,96</td><td>354.494,10</td></tr>
+<tr><td>28</td><td>7.357.365,00</td><td>354.498,83</td></tr>
+<tr><td>29</td><td>7.357.367,50</td><td>354.501,23</td></tr>
+<tr><td>30</td><td>7.357.368,10</td><td>354.504,52</td></tr>
+<tr><td>31</td><td>7.357.313,35</td><td>354.781,61</td></tr>
+<tr><td>32</td><td>7.357.345,55</td><td>354.787,77</td></tr>
+<tr><td>33</td><td>7.357.353,18</td><td>354.749,07</td></tr>
+<tr><td>34</td><td>7.357.445,78</td><td>354.729,50</td></tr>
+<tr><td>35</td><td>7.357.414,01</td><td>354.581,85</td></tr>
+<tr><td>36</td><td>7.357.491,18</td><td>354.533,61</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>30.610,421m²</td></tr>
+</table>
 
 ## ANEXO 2
 
 Viaduto rodoviário sobre ferrovia no quilômetro ferroviário 123 + 650m
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VÉRTICE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA NORTE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA LESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7.357.615,16</p></td>      <td rowspan="1" colspan="1"><p>354.348,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.357.633,53</p></td>      <td rowspan="1" colspan="1"><p>354.375,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.357.665,43</p></td>      <td rowspan="1" colspan="1"><p>354.429,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7.357.689,86</p></td>      <td rowspan="1" colspan="1"><p>354.461,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7.357.725,24</p></td>      <td rowspan="1" colspan="1"><p>354.498,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7.357.745,28</p></td>      <td rowspan="1" colspan="1"><p>354.521,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>7.357.745,46</p></td>      <td rowspan="1" colspan="1"><p>354.548,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7.357.727,54</p></td>      <td rowspan="1" colspan="1"><p>354.541,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7.357.528,91</p></td>      <td rowspan="1" colspan="1"><p>354.548,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>7.357.723,70</p></td>      <td rowspan="1" colspan="1"><p>354.543,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>7.357.718,89</p></td>      <td rowspan="1" colspan="1"><p>354.523,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>7.357.696,50</p></td>      <td rowspan="1" colspan="1"><p>354.516,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>7.357.698,22</p></td>      <td rowspan="1" colspan="1"><p>354.524,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>7.357.657,45</p></td>      <td rowspan="1" colspan="1"><p>354.518,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>7.357.656,21</p></td>      <td rowspan="1" colspan="1"><p>354.514,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>7.357.619,65</p></td>      <td rowspan="1" colspan="1"><p>354.498,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>7.357.592,84</p></td>      <td rowspan="1" colspan="1"><p>354.381,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>7.357.597,93</p></td>      <td rowspan="1" colspan="1"><p>354.339,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>12.001,000m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>VÉRTICE</td><td>COORDENADA NORTE</td><td>COORDENADA LESTE</td></tr>
+<tr><td>1</td><td>7.357.615,16</td><td>354.348,46</td></tr>
+<tr><td>2</td><td>7.357.633,53</td><td>354.375,39</td></tr>
+<tr><td>3</td><td>7.357.665,43</td><td>354.429,22</td></tr>
+<tr><td>4</td><td>7.357.689,86</td><td>354.461,70</td></tr>
+<tr><td>5</td><td>7.357.725,24</td><td>354.498,02</td></tr>
+<tr><td>6</td><td>7.357.745,28</td><td>354.521,53</td></tr>
+<tr><td>7</td><td>7.357.745,46</td><td>354.548,98</td></tr>
+<tr><td>8</td><td>7.357.727,54</td><td>354.541,84</td></tr>
+<tr><td>9</td><td>7.357.528,91</td><td>354.548,57</td></tr>
+<tr><td>10</td><td>7.357.723,70</td><td>354.543,42</td></tr>
+<tr><td>11</td><td>7.357.718,89</td><td>354.523,64</td></tr>
+<tr><td>12</td><td>7.357.696,50</td><td>354.516,54</td></tr>
+<tr><td>13</td><td>7.357.698,22</td><td>354.524,75</td></tr>
+<tr><td>14</td><td>7.357.657,45</td><td>354.518,65</td></tr>
+<tr><td>15</td><td>7.357.656,21</td><td>354.514,25</td></tr>
+<tr><td>16</td><td>7.357.619,65</td><td>354.498,60</td></tr>
+<tr><td>17</td><td>7.357.592,84</td><td>354.381,25</td></tr>
+<tr><td>18</td><td>7.357.597,93</td><td>354.339,93</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>12.001,000m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VÉRTICE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA NORTE</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA LESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>7.357.747,61</p></td>      <td rowspan="1" colspan="1"><p>354.593,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>7.357.750,67</p></td>      <td rowspan="1" colspan="1"><p>354.606,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>7.357.763,75</p></td>      <td rowspan="1" colspan="1"><p>354.669,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>7.357.711,72</p></td>      <td rowspan="1" colspan="1"><p>354.682,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>7.357.707,61</p></td>      <td rowspan="1" colspan="1"><p>354.687,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>7.357.727,93</p></td>      <td rowspan="1" colspan="1"><p>354.783,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>7.357.714,32</p></td>      <td rowspan="1" colspan="1"><p>354.786,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>7.357.693,20</p></td>      <td rowspan="1" colspan="1"><p>354.687,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>7.357.690,65</p></td>      <td rowspan="1" colspan="1"><p>354.686,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>7.357.653,47</p></td>      <td rowspan="1" colspan="1"><p>354.695,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>7.357.726,48</p></td>      <td rowspan="1" colspan="1"><p>354.560,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>7.357.633,42</p></td>      <td rowspan="1" colspan="1"><p>354.558,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>7.357.629,05</p></td>      <td rowspan="1" colspan="1"><p>354.541,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>7.357.630,63</p></td>      <td rowspan="1" colspan="1"><p>354.536,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>7.357.661,50</p></td>      <td rowspan="1" colspan="1"><p>354.550,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>7.357.660,29</p></td>      <td rowspan="1" colspan="1"><p>354.553,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>7.357.680,63</p></td>      <td rowspan="1" colspan="1"><p>354.562,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>7.357.683,34</p></td>      <td rowspan="1" colspan="1"><p>354.575,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>7.357.710,55</p></td>      <td rowspan="1" colspan="1"><p>354.569,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>7.357.735,96</p></td>      <td rowspan="1" colspan="1"><p>354.579,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>7.357.737,36</p></td>      <td rowspan="1" colspan="1"><p>354.588,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>15.114,000m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>VÉRTICE</td><td>COORDENADA NORTE</td><td>COORDENADA LESTE</td></tr>
+<tr><td>19</td><td>7.357.747,61</td><td>354.593,51</td></tr>
+<tr><td>20</td><td>7.357.750,67</td><td>354.606,99</td></tr>
+<tr><td>21</td><td>7.357.763,75</td><td>354.669,75</td></tr>
+<tr><td>22</td><td>7.357.711,72</td><td>354.682,74</td></tr>
+<tr><td>23</td><td>7.357.707,61</td><td>354.687,17</td></tr>
+<tr><td>24</td><td>7.357.727,93</td><td>354.783,98</td></tr>
+<tr><td>25</td><td>7.357.714,32</td><td>354.786,90</td></tr>
+<tr><td>26</td><td>7.357.693,20</td><td>354.687,70</td></tr>
+<tr><td>27</td><td>7.357.690,65</td><td>354.686,07</td></tr>
+<tr><td>28</td><td>7.357.653,47</td><td>354.695,05</td></tr>
+<tr><td>29</td><td>7.357.726,48</td><td>354.560,48</td></tr>
+<tr><td>30</td><td>7.357.633,42</td><td>354.558,88</td></tr>
+<tr><td>31</td><td>7.357.629,05</td><td>354.541,00</td></tr>
+<tr><td>32</td><td>7.357.630,63</td><td>354.536,90</td></tr>
+<tr><td>33</td><td>7.357.661,50</td><td>354.550,52</td></tr>
+<tr><td>34</td><td>7.357.660,29</td><td>354.553,69</td></tr>
+<tr><td>35</td><td>7.357.680,63</td><td>354.562,22</td></tr>
+<tr><td>36</td><td>7.357.683,34</td><td>354.575,19</td></tr>
+<tr><td>37</td><td>7.357.710,55</td><td>354.569,18</td></tr>
+<tr><td>38</td><td>7.357.735,96</td><td>354.579,75</td></tr>
+<tr><td>39</td><td>7.357.737,36</td><td>354.588,97</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>15.114,000m²</td></tr>
+</table>

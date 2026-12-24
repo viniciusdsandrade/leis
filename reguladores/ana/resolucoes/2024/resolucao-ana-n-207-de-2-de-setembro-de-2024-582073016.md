@@ -53,7 +53,11 @@ Região 2: densidade de um ponto a cada 2.000 Km 2 do território, totalizando a
 
 A implementação da RNQA será realizada em etapas e deverá considerar, no estabelecimento de metas mínimas, os seguintes grupos de Unidades da Federação, que poderão ser atualizados em função da evolução percebida nas Unidades da Federação com a implantação do Programa QUALIÁGUA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p><em>Unidades da Federação</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>CE, DF, MG e SP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>BA, ES, GO, MT, MS, PB, PR, PE, RJ, RN e RS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AP, AM, MA, PA, PI, RO, RR, SC, SE e TO.</p></td>     </tr>    </tbody>   </table>
+| Grupo | *Unidades da Federação* |
+| --- | --- |
+| I | CE, DF, MG e SP. |
+| II | BA, ES, GO, MT, MS, PB, PR, PE, RJ, RN e RS. |
+| III | AC, AL, AP, AM, MA, PA, PI, RO, RR, SC, SE e TO. |
 
 .............................................................................................................................."
 

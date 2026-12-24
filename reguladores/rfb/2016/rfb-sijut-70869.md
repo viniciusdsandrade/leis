@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70869/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70869/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70869"
-sha256_texto: "3705dc92d3c4094f6762788711d01a500dfe2eb9795f804343300a2939a0ffa1"
+sha256_texto: "c20605321f17151a8067d112bb6bf289d0a83ebb84a8dd8186badded6c68b72f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 2, de 11 de janeiro de 2016
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BOA VISTA, Estado de Roraima, no uso 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GÉLLYS  			DA SILVA GUARIBA    			</p>  		</td>  		<td>  			<p>701.885.952-28</p>  		</td>  		<td>  			<p>14411-720.050/2015-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOTERLANDE  			DA SILVA LIMA    			</p>  		</td>  		<td>  			<p>700.364.332-41   			  			</p>  		</td>  		<td>  			<p>14411.720.051/2015-19</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| GÉLLYS DA SILVA GUARIBA | 701.885.952-28 | 14411-720.050/2015-74 |
+| JOTERLANDE DA SILVA LIMA | 700.364.332-41 | 14411.720.051/2015-19 |
 
 **Art. 2º.** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo seus efeitos retroativos à data de assinatura do mesmo.
 

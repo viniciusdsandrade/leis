@@ -35,7 +35,9 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Bahia</p><p>Processo nº 50000.027496/2021-70</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Bahia
+
+Processo nº 50000.027496/2021-70
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -43,8 +45,25 @@ Relação de Empreendimentos
 
 Programa A - Restauração e Manutenção da malha rodoviária estadual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>BA-290</p></td>      <td rowspan="1" colspan="1"><p>Pavimentação BA-290 - Acesso a Vila Resende - Itanhém</p></td>      <td rowspan="1" colspan="1"><p>14.792.189,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>BA-270</p></td>      <td rowspan="1" colspan="1"><p>Restauração da BA-270, Mangerona - Maiquinique</p></td>      <td rowspan="1" colspan="1"><p>3.980.233,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>BA-120</p></td>      <td rowspan="1" colspan="1"><p>Restauração - Entroncamento BA-026, Santa Terezinha - Elísio Medrado BA-120</p></td>      <td rowspan="1" colspan="1"><p>6.737.646,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>BA-120</p></td>      <td rowspan="1" colspan="1"><p>Recuperação na rodovia BA-120, Gandu-Ibirataia</p></td>      <td rowspan="1" colspan="1"><p>8.206.270,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL A</p></td>      <td rowspan="1" colspan="1"><p>33.716.339,56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>RODOVIA</td><td>DETALHAMENTO DO TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>1</td><td>BA-290</td><td>Pavimentação BA-290 - Acesso a Vila Resende - Itanhém</td><td>14.792.189,17</td></tr>
+<tr><td>2</td><td>BA-270</td><td>Restauração da BA-270, Mangerona - Maiquinique</td><td>3.980.233,17</td></tr>
+<tr><td>3</td><td>BA-120</td><td>Restauração - Entroncamento BA-026, Santa Terezinha - Elísio Medrado BA-120</td><td>6.737.646,66</td></tr>
+<tr><td>4</td><td>BA-120</td><td>Recuperação na rodovia BA-120, Gandu-Ibirataia</td><td>8.206.270,56</td></tr>
+<tr><td colspan="3">TOTAL A</td><td>33.716.339,56</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA A</p></td>      <td rowspan="1" colspan="4"><p>TRIMESTRE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>5.298.040,66</p></td>      <td rowspan="1" colspan="1"><p>4.477.083,50</p></td>      <td rowspan="1" colspan="1"><p>5.017.065,01</p></td>      <td rowspan="1" colspan="1"><p>14.792.189,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3.980.233,17</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>3.980.233,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>737.646,66</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>6.737.646,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>5.694.830,99</p></td>      <td rowspan="1" colspan="1"><p>2.511.439.57</p></td>      <td rowspan="1" colspan="1"><p>8.206.270,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>9.980.233,17</p></td>      <td rowspan="1" colspan="1"><p>6.035.687,32</p></td>      <td rowspan="1" colspan="1"><p>10.171.914,49</p></td>      <td rowspan="1" colspan="1"><p>7.528.504,58</p></td>      <td rowspan="1" colspan="1"><p>33.716.339,56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>PROGRAMA A</td><td colspan="4">TRIMESTRE</td><td>TOTAL (R$)</td></tr>
+<tr><td>ITEM</td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>1</td><td>0,00</td><td>5.298.040,66</td><td>4.477.083,50</td><td>5.017.065,01</td><td>14.792.189,17</td></tr>
+<tr><td>2</td><td>3.980.233,17</td><td>0,00</td><td>0,00</td><td>0,00</td><td>3.980.233,17</td></tr>
+<tr><td>3</td><td>6.000.000,00</td><td>737.646,66</td><td>0,00</td><td>0,00</td><td>6.737.646,66</td></tr>
+<tr><td>4</td><td>0,00</td><td>0,00</td><td>5.694.830,99</td><td>2.511.439.57</td><td>8.206.270,56</td></tr>
+<tr><td>TOTAL (R$)</td><td>9.980.233,17</td><td>6.035.687,32</td><td>10.171.914,49</td><td>7.528.504,58</td><td>33.716.339,56</td></tr>
+</table>

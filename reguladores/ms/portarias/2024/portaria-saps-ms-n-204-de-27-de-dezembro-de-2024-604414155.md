@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141429/2023-81</p></td>      <td rowspan="1" colspan="1"><p>XXX.335.145-XX</p></td>      <td rowspan="1" colspan="1"><p>JOÃO MARCELO DE OLIVEIRA MASCARENHAS</p></td>      <td rowspan="1" colspan="1"><p>3305808</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>CAMPOS DOS GOYTACAZES</p></td>      <td rowspan="1" colspan="1"><p>07/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143500/2023-61</p></td>      <td rowspan="1" colspan="1"><p>XXX.328.095-XX</p></td>      <td rowspan="1" colspan="1"><p>QUÉSIA MACEDO DA SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>3305834</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>CAMPOS DOS GOYTACAZES</p></td>      <td rowspan="1" colspan="1"><p>07/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141429/2023-81 | XXX.335.145-XX | JOÃO MARCELO DE OLIVEIRA MASCARENHAS | 3305808 | RJ | CAMPOS DOS GOYTACAZES | 07/12/2023 |
+| 25000.143500/2023-61 | XXX.328.095-XX | QUÉSIA MACEDO DA SILVA SANTOS | 3305834 | RJ | CAMPOS DOS GOYTACAZES | 07/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141429/2023-81</p></td>      <td rowspan="1" colspan="1"><p>XXX.335.145-XX</p></td>      <td rowspan="1" colspan="1"><p>JOÃO MARCELO DE OLIVEIRA MASCARENHAS</p></td>      <td rowspan="1" colspan="1"><p>2905986</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FEIRA DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>21/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143500/2023-61</p></td>      <td rowspan="1" colspan="1"><p>XXX.328.095-XX</p></td>      <td rowspan="1" colspan="1"><p>QUÉSIA MACEDO DA SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>2905987</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FEIRA DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>21/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141429/2023-81 | XXX.335.145-XX | JOÃO MARCELO DE OLIVEIRA MASCARENHAS | 2905986 | BA | FEIRA DE SANTANA | 21/10/2024 |
+| 25000.143500/2023-61 | XXX.328.095-XX | QUÉSIA MACEDO DA SILVA SANTOS | 2905987 | BA | FEIRA DE SANTANA | 21/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

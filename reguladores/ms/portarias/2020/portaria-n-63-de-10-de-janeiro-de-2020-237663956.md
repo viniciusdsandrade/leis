@@ -39,7 +39,9 @@ Considerando a falta de informação de produção no Sistema de Informação em
 
 **Art. 1º** Fica desabilitada a Unidade de Pronto Atendimento (UPA 24h) Dr. Pedro Valadares, do Município de Simão Dias/SE, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>OPÇÃO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO REPASSE A SER DEDUZIDO (ANUAL)</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SIMÃO DIAS</p></td><td><p>2546000</p></td><td><p>ESTADUAL</p></td><td><p>III</p></td><td><p>PORTARIA Nº 4.122, DE 17 DE DEZEMBRO DE 2010</p></td><td><p>R$ 1.200.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | OPÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | VALOR DO REPASSE A SER DEDUZIDO (ANUAL) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280000 | SIMÃO DIAS | 2546000 | ESTADUAL | III | PORTARIA Nº 4.122, DE 17 DE DEZEMBRO DE 2010 | R$ 1.200.000,00 |
 
 **Art. 2º** Fica estabelecida a dedução de recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de Sergipe, no montante anual de R$ 1.200.000,00 (um milhão e duzentos mil reais), e cessa os efeitos da suspensão constante da Portaria nº 1.401/GM/MS, de 18 de junho de 2019.
 

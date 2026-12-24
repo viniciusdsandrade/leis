@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>RN</p></td><td><p>Canguaretama</p></td><td><p>Erosão Costeira/Marinha - 1.1.4.1.0</p></td><td><p>36</p></td><td><p>21/12/2018</p></td><td><p>59051.006394/2019-75</p></td></tr><tr><td><p>RS</p></td><td><p>Barra do Quaraí</p></td><td><p>Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4</p></td><td><p>02</p></td><td><p>15/01/2019</p></td><td><p>59051.006470/2019-42</p></td></tr><tr><td><p>RS</p></td><td><p>Caçapava do Sul</p></td><td><p>Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4</p></td><td><p>4.168</p></td><td><p>14/01/2019</p></td><td><p>59051.006456/2019-49</p></td></tr><tr><td><p>SP</p></td><td><p>Capivari</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>6.735</p></td><td><p>09/01/2019</p></td><td><p>59051.006449/2019-47</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RN | Canguaretama | Erosão Costeira/Marinha - 1.1.4.1.0 | 36 | 21/12/2018 | 59051.006394/2019-75 |
+| RS | Barra do Quaraí | Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4 | 02 | 15/01/2019 | 59051.006470/2019-42 |
+| RS | Caçapava do Sul | Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4 | 4.168 | 14/01/2019 | 59051.006456/2019-49 |
+| SP | Capivari | Inundações - 1.2.1.0.0 | 6.735 | 09/01/2019 | 59051.006449/2019-47 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

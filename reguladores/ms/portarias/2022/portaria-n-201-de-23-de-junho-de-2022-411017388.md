@@ -41,7 +41,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Base de São José do Rio Preto/Fundação Faculdade Regional de Medicina de São José do Rio Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.003.761/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077396</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Brigadeiro Faria Lima, n° 5.544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital de Base de São José do Rio Preto/Fundação Faculdade Regional de Medicina de São José do Rio Preto
+
+II - CNPJ: 60.003.761/0001-29
+
+III - CNES: 2077396
+
+IV - endereço: Avenida Brigadeiro Faria Lima, n° 5.544, Bairro: São Pedro, São José do Rio Preto/SP, CEP: 15.090-000.
 
 **Art. 2º** Fica concedida a renovação da classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +55,13 @@ NÍVEL B: 24.27
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HGF Hospital Geral de Fortaleza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.954.571/0014-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2497654</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Avila Goulart, nº 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-295.</p></td>     </tr>    </tbody>   </table>
+I - denominação: HGF Hospital Geral de Fortaleza
+
+II - CNPJ: 07.954.571/0014-29
+
+III - CNES: 2497654
+
+IV - endereço: Rua Avila Goulart, nº 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-295.
 
 **Art. 3º** Fica concedida a renovação da classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -57,7 +69,13 @@ NÍVEL C: 24.28
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Evangélico de Vila Velha - Associação Evangélica Beneficente Espírito Santense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.127.926/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2494442</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Vênus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Evangélico de Vila Velha - Associação Evangélica Beneficente Espírito Santense
+
+II - CNPJ: 28.127.926/0001-61
+
+III - CNES: 2494442
+
+IV - endereço: Rua Vênus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.
 
 **Art. 4º** As renovações de classificação concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

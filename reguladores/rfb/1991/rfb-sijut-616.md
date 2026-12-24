@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/616/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/616/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "616"
-sha256_texto: "2e2b626766b62dba3c8d5c78aa392fed382b0320fdbf2ed10527863cc7927dfb"
+sha256_texto: "750417874d918dabaa86996a2adcd4437b260034e0ed1ab7c0503384cb1f32f7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 7, de 18 de janeiro de 1991
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 15 a 21 de janeiro de 1991 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>15/01/91</p>    </td>    <td>    <p>112,1399</p>    </td>   </tr>   <tr>    <td>    <p>16/01/91</p>    </td>    <td>    <p>112,8990</p>    </td>   </tr>   <tr>    <td>    <p>17/01/91</p>    </td>    <td>    <p>113,6633</p>    </td>   </tr>   <tr>    <td>    <p>18/01/91</p>    </td>    <td>    <p>114,4327</p>    </td>   </tr>   <tr>    <td>    <p>19/01/91</p>    </td>    <td>    <p>115,2073</p>    </td>   </tr>   <tr>    <td>    <p>20/01/91</p>    </td>    <td>    <p>115,2073</p>    </td>   </tr>   <tr>    <td>    <p>21/01/91</p>    </td>    <td>    <p>115,2073</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 15/01/91 | 112,1399 |
+| 16/01/91 | 112,8990 |
+| 17/01/91 | 113,6633 |
+| 18/01/91 | 114,4327 |
+| 19/01/91 | 115,2073 |
+| 20/01/91 | 115,2073 |
+| 21/01/91 | 115,2073 |
 
 SANDRO MARTINS SILVA
 

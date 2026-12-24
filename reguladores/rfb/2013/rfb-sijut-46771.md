@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46771/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46771/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46771"
-sha256_texto: "03c7d98bea3c93465c118b4e43af2f2aab03f8edb1fe5a97844df5fbcc111dda"
+sha256_texto: "e8bbde39d06e6a801cb38ddfb788325c1a4f26cbdc6f557b45e6b3eecdc918ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 23, de 7 de outubro de 2013
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>EDILSON    SANTOS DE CARVALHO</p>    </td>    <td>    <p>117.089.327-98</p>    </td>    <td>    <p>12466.722033/2012-68</p>    </td>   </tr>   <tr>    <td>    <p>THALITA    DE SIQUEIRA LISBOA</p>    </td>    <td>    <p>059.029.547-03</p>    </td>    <td>    <p>12466.723030/2013-22</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDILSON SANTOS DE CARVALHO | 117.089.327-98 | 12466.722033/2012-68 |
+| THALITA DE SIQUEIRA LISBOA | 059.029.547-03 | 12466.723030/2013-22 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

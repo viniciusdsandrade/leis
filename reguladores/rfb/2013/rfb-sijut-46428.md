@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46428/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46428"
-sha256_texto: "0c162db0098bb89df6b6d4203fb68592dacf62b7651045aa3d36ab97e06f1e6a"
+sha256_texto: "63e13192749a6d0b050c689a909cd0abf244e45ed3fdd76693f7a5f179562e45"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 184, de 27 de setembro de 2013
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituo da Seção de Programação, Avaliaç
 
 Autorizar o fornecimento de 46.080 (quarenta e seis mil e oitenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY BALLANTINE'S FINEST </p>    </td>    <td>    <p>Caixas de 12 garrafas de 1000 ml, 40 GL, idade 3 ANOS </p>    </td>    <td>    <p>46080 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| WHISKY BALLANTINE'S FINEST | Caixas de 12 garrafas de 1000 ml, 40 GL, idade 3 ANOS | 46080 |
 
 DANIEL DE SOUZA TRIGUEIRO

@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Apucarana</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>699</p></td>      <td rowspan="1" colspan="1"><p>13/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037708/2024-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Pato Branco</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>10.034</p></td>      <td rowspan="1" colspan="1"><p>19/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037691/2024-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Tapira</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>2605</p></td>      <td rowspan="1" colspan="1"><p>24/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037814/2024-22</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Apucarana | Estiagem - 1.4.1.1.0 | 699 | 13/09/2024 | 59051.037708/2024-49 |
+| PR | Pato Branco | Vendaval - 1.3.2.1.5 | 10.034 | 19/09/2024 | 59051.037691/2024-20 |
+| PR | Tapira | Estiagem - 1.4.1.1.0 | 2605 | 24/09/2024 | 59051.037814/2024-22 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

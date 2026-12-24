@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa OMNISYS ENGENHARIA LTDA, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 01.773.463/0001-59, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho automático digital para monitoramento, controle, detecção e envio de dados de medidores de energia elétrica via rede de telefonia celular</p></td><td><p>GT650 3G</p></td></tr><tr><td><p>Computador de bordo</p></td><td><p>MAGX - EHS6, MAGX - LE910C1-LA, MAGX - LE910-NA1 (S. SKU), MAGX - PLS62-W, MAGX - UE910-GL</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho automático digital para monitoramento, controle, detecção e envio de dados de medidores de energia elétrica via rede de telefonia celular | GT650 3G |
+| Computador de bordo | MAGX - EHS6, MAGX - LE910C1-LA, MAGX - LE910-NA1 (S. SKU), MAGX - PLS62-W, MAGX - UE910-GL |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

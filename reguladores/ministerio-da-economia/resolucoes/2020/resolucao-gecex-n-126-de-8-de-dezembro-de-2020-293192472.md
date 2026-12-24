@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluído no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, o código 9302.00.00 da Nomenclatura Comum do Mercosul (NCM), conforme descrição e alíquota a seguir discriminada.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Tarifa (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9302.00.00</p></td>      <td rowspan="1" colspan="1"><p>Revólveres e pistolas, exceto os das posições 93.03 ou 93.04.</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | Tarifa (%) |
+| --- | --- | --- |
+| 9302.00.00 | Revólveres e pistolas, exceto os das posições 93.03 ou 93.04. | 0 |
 
 **Art. 2º** No Anexo I da Resolução da Câmara de Comercio Exterior nº 125, de 2016, a alíquota correspondente ao código 9302.00.00 da Nomenclatura Comum do Mercosul - NCM fica assinalada com o sinal gráfico "#".
 

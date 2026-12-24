@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40921/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40921/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40921"
-sha256_texto: "58f10c4669328d1a7798cfa910fb067c514e4dbbad9bfecae2a79eaf1ed94db8"
+sha256_texto: "ecbbce7391b123a5946646793dafeb9350a282f6a913bd9a63a3636483c08df0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 12, de 5 de abril de 2013
@@ -25,7 +25,11 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso de sua c
 
 **Art. 1º** - Fica a empresa Cowan Petróleo e Gás S.A, inscrita no CNPJ sob o nº 08.560.890/0001-06, habilitada a utilizar o regime aduaneiro especial de exportação e de importação de bens destinados às atividades de pesquisa e de lavra das jazidas de petróleo e de gás natural - Repetro, de que trata a IN RFB nº 844, de 9 de maio de 2008, e alterações posteriores, na execução do contrato a seguir relacionado, até o termo final estabelecido, ou, se for o caso, determinado em sua prorrogação:
 
-<table>   <tr>    <td>    <p>EXTRATO    BLOCO / IDENTIFICAÇÃO </p>    </td>    <td>    <p>88/2008,    RIOP-T-75, BT-RIOP-1 </p>    </td>   </tr>   <tr>    <td>    <p>CONTRATO    DE CONCESSÃO ANP </p>    </td>    <td>    <p>48610.001448/2008-54</p>    </td>   </tr>   <tr>    <td>    <p>DESCRIÇÃO    DO BEM </p>    </td>    <td>    <p>01(uma)    sonda de perfuração "900 HP Carrier Mobil Land Rig", denominada    CW-01,conforme descrito no Anexo I do Contrato de Comodato assinado com o    Fornecedor e anexado ao processo administrativo em destaque.</p>    </td>   </tr>   <tr>    <td>    <p>TERMO    FINAL </p>    </td>    <td>    <p>20 de    julho de 2013 </p>    </td>   </tr>  </table>
+| EXTRATO BLOCO / IDENTIFICAÇÃO | 88/2008, RIOP-T-75, BT-RIOP-1 |
+| --- | --- |
+| CONTRATO DE CONCESSÃO ANP | 48610.001448/2008-54 |
+| DESCRIÇÃO DO BEM | 01(uma) sonda de perfuração "900 HP Carrier Mobil Land Rig", denominada CW-01,conforme descrito no Anexo I do Contrato de Comodato assinado com o Fornecedor e anexado ao processo administrativo em destaque. |
+| TERMO FINAL | 20 de julho de 2013 |
 
 Art. 2º- Sem prejuízo da aplicação de penalidade específica, a habilitação para utilizar o REPETRO poderá ser suspensa ou cancelada, na hipótese de ocorrência de situações previstas na IN RFB nº 844, de 09 de maio de 2008.
 

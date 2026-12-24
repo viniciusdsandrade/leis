@@ -29,4 +29,10 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>82.984.725/0001-26</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO EDUCACIONAL LUTERANA</p></td>      <td rowspan="1" colspan="1"><p>Brusque/SC</p></td>      <td rowspan="1" colspan="1"><p>23000.013948/2021-63</p></td>      <td rowspan="1" colspan="1"><p>410/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>61.825.675/0001-64</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO ESCOLA SUPERIOR DE PROPAGANDA E MARKETING</p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.032309/2020-16</p></td>      <td rowspan="1" colspan="1"><p>447/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>03.887.815/0001-22</p></td>      <td rowspan="1" colspan="1"><p>ESCOLA CRECHE SAO FRANCISCO DE ASSIS</p></td>      <td rowspan="1" colspan="1"><p>Catalão/GO</p></td>      <td rowspan="1" colspan="1"><p>23000.031153/2020-56</p></td>      <td rowspan="1" colspan="1"><p>450/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>82.984.725/0001-26</td><td>FUNDACAO EDUCACIONAL LUTERANA</td><td>Brusque/SC</td><td>23000.013948/2021-63</td><td>410/2022</td></tr>
+<tr><td>2</td><td>61.825.675/0001-64</td><td>ASSOCIACAO ESCOLA SUPERIOR DE PROPAGANDA E MARKETING</td><td>São Paulo/SP</td><td>23000.032309/2020-16</td><td>447/2022</td></tr>
+<tr><td>3</td><td>03.887.815/0001-22</td><td>ESCOLA CRECHE SAO FRANCISCO DE ASSIS</td><td>Catalão/GO</td><td>23000.031153/2020-56</td><td>450/2022</td></tr>
+</table>

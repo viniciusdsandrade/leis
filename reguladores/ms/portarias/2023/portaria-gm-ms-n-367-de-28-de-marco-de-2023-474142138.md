@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL ESTIMADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>521150</p></td>      <td rowspan="1" colspan="1"><p>ITUMBIARA</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DE AÇÕES BÁSICAS DE SAÚDE/NABS</p></td>      <td rowspan="1" colspan="1"><p>4071468</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>30.02 - ATENÇÃO ESPECIALIZADA NO PROCESSO TRANSEXUALIZADOR - MODALIDADE AMBULATORIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.874,16</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL ESTIMADO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 521150 | ITUMBIARA | NÚCLEO DE AÇÕES BÁSICAS DE SAÚDE/NABS | 4071468 | MUNICIPAL | 30.02 - ATENÇÃO ESPECIALIZADA NO PROCESSO TRANSEXUALIZADOR - MODALIDADE AMBULATORIAL | R$ 64.874,16 |

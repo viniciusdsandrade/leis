@@ -27,6 +27,11 @@ ANEXO I À PORTARIA Nº 88, DE 23 DE ABRIL DE 2021.
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JACQUELINE ACUNHA PIUMA</p></td>      <td rowspan="1" colspan="1"><p>11790</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOANA CLOSS ENGLHARDT</p></td>      <td rowspan="1" colspan="1"><p>18791</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINE HERBER</p></td>      <td rowspan="1" colspan="1"><p>19217</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LENISE COSTA SOUZA</p></td>      <td rowspan="1" colspan="1"><p>18831</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| JACQUELINE ACUNHA PIUMA | 11790 | RS |
+| JOANA CLOSS ENGLHARDT | 18791 | RS |
+| KARINE HERBER | 19217 | RS |
+| LENISE COSTA SOUZA | 18831 | RS |
 
 Helena Pan Rugeri

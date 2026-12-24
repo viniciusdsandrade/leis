@@ -31,7 +31,18 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Tabela</p></td><td><p>Parcela Fixa</p></td><td><p>Parcela Variável</p></td></tr><tr><td></td><td><p>Valor</p></td><td><p>Unidade</p></td><td><p>Faixa 1</p></td><td><p>Faixa 2</p></td><td><p>Faixa 3</p></td><td><p>Faixa 4</p></td><td><p>Unidade</p></td></tr><tr><td></td><td></td><td></td><td><p>0-400 km</p></td><td><p>401-800 km</p></td><td><p>801-1600 km</p></td><td><p>Acima 1600 km</p></td><td></td></tr><tr><td><p>Álcool</p></td><td><p>16,43</p></td><td><p>R$/m3</p></td><td><p>0,1149</p></td><td><p>0,1035</p></td><td><p>0,0920</p></td><td><p>0,0689</p></td><td><p>R$/m3.km</p></td></tr><tr><td><p>Areia</p></td><td><p>13,14</p></td><td><p>R$/t</p></td><td><p>0,1959</p></td><td><p>0,1763</p></td><td><p>0,1568</p></td><td><p>0,1176</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Celulose</p></td><td><p>13,14</p></td><td><p>R$/t</p></td><td><p>0,1412</p></td><td><p>0,1271</p></td><td><p>0,1130</p></td><td><p>0,0847</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Demais produtos</p></td><td><p>18,84</p></td><td><p>R$/t</p></td><td><p>0,1724</p></td><td><p>0,1551</p></td><td><p>0,1380</p></td><td><p>0,1035</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>FerroGusa</p></td><td><p>13,14</p></td><td><p>R$/t</p></td><td><p>0,1212</p></td><td><p>0,1090</p></td><td><p>0,0969</p></td><td><p>0,0727</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Minério de Ferro</p></td><td><p>13,14</p></td><td><p>R$/t</p></td><td><p>0,1026</p></td><td><p>0,0923</p></td><td><p>0,0821</p></td><td><p>0,0615</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Produtos siderúrgicos</p></td><td><p>13,14</p></td><td><p>R$/t</p></td><td><p>0,1266</p></td><td><p>0,1140</p></td><td><p>0,1012</p></td><td><p>0,0760</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Soja</p></td><td><p>13,14</p></td><td><p>R$/t</p></td><td><p>0,1236</p></td><td><p>0,1113</p></td><td><p>0,0990</p></td><td><p>0,0742</p></td><td><p>R$/t.km</p></td></tr></table>
+| Tabela | Parcela Fixa | Parcela Variável |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Valor | Unidade | Faixa 1 | Faixa 2 | Faixa 3 | Faixa 4 | Unidade |
+|  |  |  | 0-400 km | 401-800 km | 801-1600 km | Acima 1600 km |  |
+| Álcool | 16,43 | R$/m3 | 0,1149 | 0,1035 | 0,0920 | 0,0689 | R$/m3.km |
+| Areia | 13,14 | R$/t | 0,1959 | 0,1763 | 0,1568 | 0,1176 | R$/t.km |
+| Celulose | 13,14 | R$/t | 0,1412 | 0,1271 | 0,1130 | 0,0847 | R$/t.km |
+| Demais produtos | 18,84 | R$/t | 0,1724 | 0,1551 | 0,1380 | 0,1035 | R$/t.km |
+| FerroGusa | 13,14 | R$/t | 0,1212 | 0,1090 | 0,0969 | 0,0727 | R$/t.km |
+| Minério de Ferro | 13,14 | R$/t | 0,1026 | 0,0923 | 0,0821 | 0,0615 | R$/t.km |
+| Produtos siderúrgicos | 13,14 | R$/t | 0,1266 | 0,1140 | 0,1012 | 0,0760 | R$/t.km |
+| Soja | 13,14 | R$/t | 0,1236 | 0,1113 | 0,0990 | 0,0742 | R$/t.km |
 
 Fórmula de Cálculo:
 

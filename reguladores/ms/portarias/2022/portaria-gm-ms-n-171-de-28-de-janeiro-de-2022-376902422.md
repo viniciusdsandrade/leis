@@ -43,4 +43,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE SUSPENSÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER RESTABELECIDO</p><p>(ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220760</p></td>      <td rowspan="1" colspan="1"><p>PARNAGUÁ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>7948662</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS Nº 665, DE 6 DE MARÇO DE 2017</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>CNES</td><td>DESCRIÇÃO</td><td>AMAZÔNIA LEGAL</td><td>PORTARIA DE SUSPENSÃO</td><td>VALOR A SER RESTABELECIDO<br>(ANUAL R$)</td></tr>
+<tr><td>PI</td><td>220760</td><td>PARNAGUÁ</td><td>MUNICIPAL</td><td>7948662</td><td>USB</td><td>NÃO</td><td>PORTARIA GM/MS Nº 665, DE 6 DE MARÇO DE 2017</td><td>157.500,00</td></tr>
+<tr><td colspan="8">TOTAL (R$)</td><td>157.500,00</td></tr>
+</table>

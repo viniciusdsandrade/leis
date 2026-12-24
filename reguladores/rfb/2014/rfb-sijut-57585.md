@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57585/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57585"
-sha256_texto: "a431d8543b8b307f7d25a5d6342e76b6bd96477c614cc6231efdd8a73a9e3e8d"
+sha256_texto: "f89718a2fe4bb9878e5716425306eb7c9e8a9f6ff103eac5b44a8f686184edc7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 21, de 23 de outubro de 2014
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Maurício  			Telles Machado</p>  		</td>  		<td>  			<p>004.043.670-54</p>  		</td>  		<td>  			<p>11050.721748/2014-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Leandro  			Rodrigues Rodrigues</p>  		</td>  		<td>  			<p>024.749.310-40</p>  		</td>  		<td>  			<p>11050.721773/2014-68</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Maurício Telles Machado | 004.043.670-54 | 11050.721748/2014-84 |
+| Leandro Rodrigues Rodrigues | 024.749.310-40 | 11050.721773/2014-68 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

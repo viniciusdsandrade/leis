@@ -39,27 +39,75 @@ QUALIDOT NÍVEL A: 24.31
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Dr. Amaral Carvalho - Hospital Amaral Carvalho Jaú</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 50.753.755/0001-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2083086</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dona Silveria, nº 150, Bairro: Chac Braz Miraglia, Jaú/SP, CEP: 17.210-080.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Dr. Amaral Carvalho - Hospital Amaral Carvalho Jaú
+
+II - CNPJ: 50.753.755/0001-35
+
+III - CNES: 2083086
+
+IV - endereço: Rua Dona Silveria, nº 150, Bairro: Chac Braz Miraglia, Jaú/SP, CEP: 17.210-080.
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Liga Paranaense de Combate ao Câncer - Hospital Erasto Gaertner</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.591.049/0001-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015644</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Liga Paranaense de Combate ao Câncer - Hospital Erasto Gaertner
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar de Proteção a Infancia Dr. Raul Carneir - Hospital Infantil Pequeno Príncipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.591.569/0001-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015563</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Desembargador Motta, nº 1.070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 76.591.049/0001-28
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Complexo do Hospital de Clínicas da UFPR e MVFA - EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0024-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2384299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua General Carneiro, nº 181, Bairro: Alto da Glória, Curitiba/PR, CEP: 80.060-900.</p></td>     </tr>    </tbody>   </table>
+III - CNES: 0015644
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.613.835/0001-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praça Rui Barbosa, nº 245, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.</p></td>     </tr>    </tbody>   </table>
+IV - endereço: Rua Dr. Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Nossa Senhora das Graças - HNSG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.562.198/0001-69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015318</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Alcides Munhoz, nº 433, Bairro: Merces, Curitiba/PR, CEP: 80.810-040.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospitalar de Proteção a Infancia Dr. Raul Carneir - Hospital Infantil Pequeno Príncipe
+
+II - CNPJ: 76.591.569/0001-30
+
+III - CNES: 0015563
+
+IV - endereço: Desembargador Motta, nº 1.070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.
+
+I - denominação: Complexo do Hospital de Clínicas da UFPR e MVFA - EBSERH
+
+II - CNPJ: 15.126.437/0024-30
+
+III - CNES: 2384299
+
+IV - endereço: Rua General Carneiro, nº 181, Bairro: Alto da Glória, Curitiba/PR, CEP: 80.060-900.
+
+I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba
+
+II - CNPJ: 76.613.835/0001-89
+
+III - CNES: 0015334
+
+IV - endereço: Praça Rui Barbosa, nº 245, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.
+
+I - denominação: Hospital Nossa Senhora das Graças - HNSG
+
+II - CNPJ: 76.562.198/0001-69
+
+III - CNES: 0015318
+
+IV - endereço: Rua Alcides Munhoz, nº 433, Bairro: Merces, Curitiba/PR, CEP: 80.810-040.
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Belo Horizonte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.209.891/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0027014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Francisco Sales, nº 1.111, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.150-221.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Santa Casa de Misericórdia de Belo Horizonte
+
+II - CNPJ: 17.209.891/0001-93
+
+III - CNES: 0027014
+
+IV - endereço: Avenida Francisco Sales, nº 1.111, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.150-221.
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Real Hospital Português de Beneficiência em PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.892.164/0001-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0001120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Governador Agamenon Magalhães, nº 4.760, Bairro: Paissandu, Recife/PE, CEP: 52.010-902.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Real Hospital Português de Beneficiência em PE
+
+II - CNPJ: 10.892.164/0001-24
+
+III - CNES: 0001120
+
+IV - endereço: Avenida Governador Agamenon Magalhães, nº 4.760, Bairro: Paissandu, Recife/PE, CEP: 52.010-902.
 
 **Art. 2º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -67,23 +115,59 @@ QUALIDOT NÍVEL B: 24.32
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Presbiteriano Mackenzie - Hospital Universitário Evangélico Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto Presbiteriano Mackenzie - Hospital Universitário Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar Lenoir Vargas Ferreira - Hospital Regional do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.122.913/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2537788</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Florianópolis, nº 1.448, Bairro: Santa Maria, Chapecó/SC, CEP: 89.812-505.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospitalar Lenoir Vargas Ferreira - Hospital Regional do Oeste
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Congregação de Santa Catarina - Hospital Santa Isabel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.922.168/0052-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2558246</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Floriano Peixoto, nº 300, Bairro: Centro, Blumenau/SC, CEP: 89.010-506.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 02.122.913/0001-06
+
+III - CNES: 2537788
+
+IV - endereço: Rua Florianópolis, nº 1.448, Bairro: Santa Maria, Chapecó/SC, CEP: 89.812-505.
+
+I - denominação: Associação Congregação de Santa Catarina - Hospital Santa Isabel
+
+II - CNPJ: 60.922.168/0052-26
+
+III - CNES: 2558246
+
+IV - endereço: Rua Floriano Peixoto, nº 300, Bairro: Centro, Blumenau/SC, CEP: 89.010-506.
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hosp das Clínicas da Univ Fed de Minas Gerais - EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0015-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0027049</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Sta Efigenia, Belo Horizonte/MG, CEP: 30.130-100.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hosp das Clínicas da Univ Fed de Minas Gerais - EBSERH
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade Nossa Senhora das Merces de Montes Claros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 22.669.931/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2149990</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praça Honorato Alves, nº 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 15.126.437/0015-49
+
+III - CNES: 0027049
+
+IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Sta Efigenia, Belo Horizonte/MG, CEP: 30.130-100.
+
+I - denominação: Irmandade Nossa Senhora das Merces de Montes Claros
+
+II - CNPJ: 22.669.931/0001-10
+
+III - CNES: 2149990
+
+IV - endereço: Praça Honorato Alves, nº 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HC da FMUSP Instituto do Coração Incor São Paulo - Fundação Zerbini</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 50.644.053/0001-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2071568</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dr. Eneas de Carvalho Aguiar, nº 44, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: HC da FMUSP Instituto do Coração Incor São Paulo - Fundação Zerbini
+
+II - CNPJ: 50.644.053/0001-13
+
+III - CNES: 2071568
+
+IV - endereço: Avenida Dr. Eneas de Carvalho Aguiar, nº 44, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-000.
 
 **Art. 3º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -91,11 +175,23 @@ QUALIDOT NÍVEL C: 24.33
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação de Integração Social de Itajubá - AISI Hospital de Clínicas de Itajubá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 21.040.696/0003-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2208857</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Miguel Viana, nº 420, Bairro: Morro Chic, Itajubá/MG, CEP: 37.500-080.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação de Integração Social de Itajubá - AISI Hospital de Clínicas de Itajubá
+
+II - CNPJ: 21.040.696/0003-11
+
+III - CNES: 2208857
+
+IV - endereço: Rua Miguel Viana, nº 420, Bairro: Morro Chic, Itajubá/MG, CEP: 37.500-080.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar São José de Jaraguá do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.846.027/0001-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2306336</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Waldemiro Mazurechen, nº 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospitalar São José de Jaraguá do Sul
+
+II - CNPJ: 12.846.027/0001-89
+
+III - CNES: 2306336
+
+IV - endereço: Rua Waldemiro Mazurechen, nº 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.
 
 **Art. 4º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -103,15 +199,33 @@ QUALIDOT NÍVEL D: 24.34
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: CEPONSC - Secretaria de Estado da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 82.951.245/0023-74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0019445</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rodovia Admar Gonzaga, nº 655, Bairro: Itacorubi, Florianópolis/SC, CEP: 88.034-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: CEPONSC - Secretaria de Estado da Saúde
+
+II - CNPJ: 82.951.245/0023-74
+
+III - CNES: 0019445
+
+IV - endereço: Rodovia Admar Gonzaga, nº 655, Bairro: Itacorubi, Florianópolis/SC, CEP: 88.034-000.
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Conferência São José do Avaí - Hospital São José do Avaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.640.612/0001-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2278855</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Coronel Luiz Ferraz, nº 397, Bairro: Centro, Itaperuna/RJ, CEP: 28.300-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Conferência São José do Avaí - Hospital São José do Avaí
+
+II - CNPJ: 29.640.612/0001-20
+
+III - CNES: 2278855
+
+IV - endereço: Rua Coronel Luiz Ferraz, nº 397, Bairro: Centro, Itaperuna/RJ, CEP: 28.300-000.
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Base do Distrito Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.481.233/0001-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0010456</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SMHS Quadra 101 Área Especial 01, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital de Base do Distrito Federal
+
+II - CNPJ: 28.481.233/0001-72
+
+III - CNES: 0010456
+
+IV - endereço: SMHS Quadra 101 Área Especial 01, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.
 
 **Art. 5º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -119,7 +233,13 @@ QUALIDOT NÍVEL E: 24.35
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Universidade de Brasília - Hospital Universitário de Brasília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.038.174/0006-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0010510</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SGAN Quadra 605, S/N, Unidade 3 HUB, Bairro: Asa Norte, Brasília/DF, CEP: 70.310-500.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Universidade de Brasília - Hospital Universitário de Brasília
+
+II - CNPJ: 00.038.174/0006-58
+
+III - CNES: 0010510
+
+IV - endereço: SGAN Quadra 605, S/N, Unidade 3 HUB, Bairro: Asa Norte, Brasília/DF, CEP: 70.310-500.
 
 **Art. 6º** As classificações concedidas aos estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70514/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70514/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70514"
-sha256_texto: "5af2868954299daffdb7983862d588c28c20d26cb46f193102d666944bc628f5"
+sha256_texto: "f0a3b9bbcae09505748df2b45f67ca9a3340190c1e0a84aa752a01c2c96d3160"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 27, de 18 de setembro de 2015
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe confer
 
 A nulidade dos atos cadastrais no CNPJ abaixo relacionados, tendo em vista o disposto no inciso II do Art. 33 da IN RFB n~~º~~ 1.470, de 30 de maio de 2014:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>ARQUIV.  				JUCERGS</p>  			</td>  			<td>  				<p>DATA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11065.723099/2015-78</p>  			</td>  			<td>  				<p>LEONICE  				SEVERO SOARES - ME</p>  			</td>  			<td>  				<p>03.502.675/0001-27</p>  			</td>  			<td>  				<p>3876053</p>  			</td>  			<td>  				<p>12/11/2013</p>  			</td>  		</tr>  	</table>
+| PROCESSO | NOME EMPRESARIAL | CNPJ | ARQUIV. JUCERGS | DATA |
+| --- | --- | --- | --- | --- |
+| 11065.723099/2015-78 | LEONICE SEVERO SOARES - ME | 03.502.675/0001-27 | 3876053 | 12/11/2013 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

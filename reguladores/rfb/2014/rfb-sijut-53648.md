@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53648/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53648/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53648"
-sha256_texto: "378f8c705efd9cfe27350742339e36c5024f090f736ba7623c2c3f1e17d51b4c"
+sha256_texto: "2bc321be0f2afd406bc94c89578c252d7051d31eb1e0c7affb8ddb302226a08c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 110, de 26 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU - PR, no uso das atrib
 
 **Art. 1º** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, alínea “b”, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MONALISA  			COMERCIO DE CEREAIS LTDA</p>  		</td>  		<td>  			<p>13.554.161/0001-79</p>  		</td>  		<td>  			<p>10925-720702/2014-49</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| MONALISA COMERCIO DE CEREAIS LTDA | 13.554.161/0001-79 | 10925-720702/2014-49 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 161 - O Secretário Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso de suas atribuições que lhe são conferidas pelo inciso IX doart. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 doAto COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresafabricante - convertedora a seguir identificada para fabricação debobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:**
 
-<table><tr><td>    <p>           DENOMINAÇÃO      </p><p></p>            </td>   <td>    <p>           ENDEREÇO      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           INSC. ESTADUAL      </p><p></p>            </td>  </tr><tr><td>    <p>           BOBINAS ANHANGUERA LTDA      </p><p></p>            </td>   <td>    <p>           Rua  Benedito Luciano Alves, SN, Qd. de Chácara 5, Lt. 5B, Parque Isabel, Abadia  de Goiás, GO.      </p><p></p>            </td>   <td>    <p>           14.157.107/0001-52      </p><p></p>            </td>   <td>    <p>           10.510.518-0      </p><p></p>            </td>  </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| BOBINAS ANHANGUERA LTDA | Rua Benedito Luciano Alves, SN, Qd. de Chácara 5, Lt. 5B, Parque Isabel, Abadia de Goiás, GO. | 14.157.107/0001-52 | 10.510.518-0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

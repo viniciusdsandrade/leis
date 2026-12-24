@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59450/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59450/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59450"
-sha256_texto: "37dc76334e470a2e5672cb2375fa18c57dee540116c8511136b14bcf3e266f05"
+sha256_texto: "5f936255b6b3cca834a7a7cf9fb5955342122188654c74e9eece32f0d09ac312"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 365, de 15 de dezembro de 2014
@@ -25,7 +25,11 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO
 
 Declarar INAPTA a inscrição abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por localização desconhecida, nos termos do inciso II do artigo 37 e do artigo 39 da supracitada IN.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 10814.729948/2014-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			CASSIDY EMPORIUM COMÉRCIO, IMPORTAÇÃO E  			EXPORTAÇÃO LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			61.887.824/0001-10</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 10814.729948/2014-33
+
+CONTRIBUINTE: CASSIDY EMPORIUM COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA - ME
+
+CNPJ: 61.887.824/0001-10
 
 Efeitos a partir da publicação deste.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55124/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55124/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55124"
-sha256_texto: "8008e94cff9e961fcf44477749ddc35ad49ad22e36eb3fea8de8218a3ecb7595"
+sha256_texto: "cec7e71b2d3d4f6292d24d921482553f5b02833892566cf0586c40b4740c2301"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 88, de 13 de agosto de 2014
@@ -25,7 +25,19 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL DE LONDRINA - PR, no uso das atr
 
 **Art.1º.** Para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o artigo 1º. Da Lei nº. 7.798, de 10 de julho de 1989, os produtos a seguir passam a ser classificados ou a ter sua classificação alterada nos seguintes termos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.485.089/0001-11</p>  		</td>  		<td>  			<p>CACHAÇA  			TELECO TECO Recipiente Não-Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.485.089/0001-11</p>  		</td>  		<td>  			<p>CANINHA  			ONCINHA  Recipiente Não-Retornável</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.485.089/0001-11</p>  		</td>  		<td>  			<p>CANINHA  			ONCINHA  Recipiente Retornável</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.485.089/0001-11</p>  		</td>  		<td>  			<p>CACHAÇATELECO  			TECO Recipiente Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			Recipiente Não-Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			LIMAO  Recipiente Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			FRUTAS VERMELHAS Recipiente Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			FRUTAS VERMELHAS Recipiente Não Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			MARACUJA  Recipiente Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			MARACUJA  Recipiente Não Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			LIMAO  Recipiente Não Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.485.089/0001-11 | CACHAÇA TELECO TECO Recipiente Não-Retornável | De 671ml até 1000ml | 2208.40.00 | K |
+| 03.485.089/0001-11 | CANINHA ONCINHA Recipiente Não-Retornável | De 376ml até 670ml | 2208.40.00 | I |
+| 03.485.089/0001-11 | CANINHA ONCINHA Recipiente Retornável | De 376ml até 670ml | 2208.40.00 | C |
+| 03.485.089/0001-11 | CACHAÇATELECO TECO Recipiente Retornável | De 671ml até 1000ml | 2208.40.00 | G |
+| 10.656.672/0001-03 | BAMBOA Recipiente Não-Retornável | De 671ml até 1000ml | 2208.60.00 | L |
+| 10.656.672/0001-03 | BAMBOA LIMAO Recipiente Retornável | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | BAMBOA FRUTAS VERMELHAS Recipiente Retornável | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | BAMBOA FRUTAS VERMELHAS Recipiente Não Retornável | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | BAMBOA MARACUJA Recipiente Retornável | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | BAMBOA MARACUJA Recipiente Não Retornável | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | BAMBOA LIMAO Recipiente Não Retornável | De 671ml até 1000ml | 2206.00.90 | D |
 
 **Parágrafo único.** A presente classificação não convalida a Classificação Fiscal informada pelo contribuinte, tampouco produz os efeitos de Solução de Consulta sobre Classificação de Mercadorias.
 

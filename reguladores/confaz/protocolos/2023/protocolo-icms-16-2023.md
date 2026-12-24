@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>BW ENERGY MAROMBA DO BRASIL LTDA</p> </td> <td> <p>04.672.503/0002-45</p> </td> <td> <p>083.939.07-5</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| BW ENERGY MAROMBA DO BRASIL LTDA | 04.672.503/0002-45 | 083.939.07-5 |
 
 ”.
 

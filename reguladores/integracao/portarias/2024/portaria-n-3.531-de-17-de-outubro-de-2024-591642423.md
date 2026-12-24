@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Batalha</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>020</p></td>      <td rowspan="1" colspan="1"><p>30/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038110/2024-77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Mata Grande</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>041</p></td>      <td rowspan="1" colspan="1"><p>06/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037732/2024-88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Caetanos</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>020</p></td>      <td rowspan="1" colspan="1"><p>03/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038117/2024-99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Irauçuba</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>20/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037916/2024-48</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AL | Batalha | Estiagem - 1.4.1.1.0 | 020 | 30/09/2024 | 59051.038110/2024-77 |
+| AL | Mata Grande | Estiagem - 1.4.1.1.0 | 041 | 06/09/2024 | 59051.037732/2024-88 |
+| BA | Caetanos | Estiagem - 1.4.1.1.0 | 020 | 03/10/2024 | 59051.038117/2024-99 |
+| CE | Irauçuba | Estiagem - 1.4.1.1.0 | 62 | 20/09/2024 | 59051.037916/2024-48 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

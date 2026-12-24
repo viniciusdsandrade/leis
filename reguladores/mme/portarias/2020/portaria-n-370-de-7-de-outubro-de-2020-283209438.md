@@ -31,4 +31,10 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Usina Termelétrica</p></td><td rowspan="1" colspan="1"><p>Código Único de Empreendimentos de Geração (CEG)</p></td><td rowspan="1" colspan="1"><p>Potência (kW)</p></td></tr><tr><td rowspan="1" colspan="1"><p>UTE Cidade Nova</p></td><td rowspan="1" colspan="1"><p>UTE.PE.AM.028923-0.01</p></td><td rowspan="1" colspan="1"><p>17.600</p></td></tr><tr><td rowspan="1" colspan="1"><p>UTE Electron (TG)</p></td><td rowspan="1" colspan="1"><p>UTE.PE.AM.027120-9.01</p></td><td rowspan="1" colspan="1"><p>121.116</p></td></tr><tr><td rowspan="1" colspan="1"><p>UTE Flores</p></td><td rowspan="1" colspan="1"><p>UTE.PE.AM.029192-7.01</p></td><td rowspan="1" colspan="1"><p>95.400</p></td></tr><tr><td rowspan="1" colspan="1"><p>UTE Mauá</p></td><td rowspan="1" colspan="1"><p>UTE.PE.AM.002952-1.01, UTE.PE.AM.030273-2.01 e UTE.PE.AM.030274-0.01</p></td><td rowspan="1" colspan="1"><p>552.564</p></td></tr><tr><td rowspan="1" colspan="1"><p>UTE São José</p></td><td rowspan="1" colspan="1"><p>UTE.PE.AM.028922-1.01</p></td><td rowspan="1" colspan="1"><p>41.600</p></td></tr></table>
+| Usina Termelétrica | Código Único de Empreendimentos de Geração (CEG) | Potência (kW) |
+| --- | --- | --- |
+| UTE Cidade Nova | UTE.PE.AM.028923-0.01 | 17.600 |
+| UTE Electron (TG) | UTE.PE.AM.027120-9.01 | 121.116 |
+| UTE Flores | UTE.PE.AM.029192-7.01 | 95.400 |
+| UTE Mauá | UTE.PE.AM.002952-1.01, UTE.PE.AM.030273-2.01 e UTE.PE.AM.030274-0.01 | 552.564 |
+| UTE São José | UTE.PE.AM.028922-1.01 | 41.600 |

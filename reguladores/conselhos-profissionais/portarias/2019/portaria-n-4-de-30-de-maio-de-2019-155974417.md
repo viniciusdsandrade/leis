@@ -75,4 +75,17 @@ Jader Pereira de Farias Neto
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td></td><td><p>Valor Dentro da Circunscrição</p></td><td><p>Valor Fora da Circunscrição</p></td></tr><tr><td><p>CONSELHEIROS</p></td></tr><tr><td><p>Diária com Pernoite</p></td><td><p>R$ 508,25</p></td><td><p>R$ 588,74</p></td></tr><tr><td><p>Diária sem Pernoite</p></td><td><p>R$ 367,24</p></td><td><p>R$ 425,40</p></td></tr><tr><td><p>AUXÍLIO REPRESENTAÇÃO</p></td><td><p>R$ 250,00</p></td></tr><tr><td><p>JETON - CONSELHEIROS E DIRETORIA</p></td><td><p>R$ 408,50</p></td></tr><tr><td><p>ASSESSORES DE NÍVEL SUPERIOR, FUNCIONÁRIOS COM FUNÇÃO DE NÍVEL SUPERIOR, AGENTES FISCAIS E PROFISSIONAIS FISIOTERAPEUTAS E TERAPEUTAS OCUPACIONAIS COLABORADORES OU CONVIDADOS</p></td></tr><tr><td><p>Diária com Pernoite</p></td><td><p>R$ 419,27</p></td><td><p>R$ 485,66</p></td></tr><tr><td><p>Diária sem Pernoite</p></td><td><p>R$ 308,00</p></td><td><p>R$ 353,07</p></td></tr><tr><td><p>AUXÍLIO REPRESENTAÇÃO</p></td><td><p>R$ 150,00</p></td></tr><tr><td><p>ASSESSORES DE NÍVEL MÉDIO E FUNCIONÁRIOS COM FUNÇÃO DE NÍVEL MÉDIO</p></td></tr><tr><td><p>Diária com Pernoite</p></td><td><p>R$ 319,38</p></td><td><p>R$ 406,95</p></td></tr><tr><td><p>Diária sem Pernoite</p></td><td><p>R$ 250,00</p></td><td><p>R$ 318,55</p></td></tr></table>
+|  | Valor Dentro da Circunscrição | Valor Fora da Circunscrição |
+| --- | --- | --- |
+| CONSELHEIROS |  |  |
+| Diária com Pernoite | R$ 508,25 | R$ 588,74 |
+| Diária sem Pernoite | R$ 367,24 | R$ 425,40 |
+| AUXÍLIO REPRESENTAÇÃO | R$ 250,00 |  |
+| JETON - CONSELHEIROS E DIRETORIA | R$ 408,50 |  |
+| ASSESSORES DE NÍVEL SUPERIOR, FUNCIONÁRIOS COM FUNÇÃO DE NÍVEL SUPERIOR, AGENTES FISCAIS E PROFISSIONAIS FISIOTERAPEUTAS E TERAPEUTAS OCUPACIONAIS COLABORADORES OU CONVIDADOS |  |  |
+| Diária com Pernoite | R$ 419,27 | R$ 485,66 |
+| Diária sem Pernoite | R$ 308,00 | R$ 353,07 |
+| AUXÍLIO REPRESENTAÇÃO | R$ 150,00 |  |
+| ASSESSORES DE NÍVEL MÉDIO E FUNCIONÁRIOS COM FUNÇÃO DE NÍVEL MÉDIO |  |  |
+| Diária com Pernoite | R$ 319,38 | R$ 406,95 |
+| Diária sem Pernoite | R$ 250,00 | R$ 318,55 |

@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 XXVIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 135, de 24 de dezembro de 2020, publicada no D.O.U. de 29 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001.19.00</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>750.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>Anual (01/01 a 31/12 do ano calendário)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001.99.00</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1001.19.00 | Outros | 0% | 750.000 toneladas | Anual (01/01 a 31/12 do ano calendário) |
+| 1001.99.00 | Outros |  |  |  |
 
 a) uma parcela de 600.000 toneladas, correspondente a 80% (oitenta por cento) da cota global de cada período de concessão, será distribuída de acordo com a proporção, em quilogramas, das importações do produto, em conjunto para ambos os códigos, realizadas pelas empresas interessadas, em relação à quantidade total importada pelo Brasil, desse produto, nos 36 (trinta e seis) meses imediatamente anteriores ao mês de término de cada período de concessão da cota, e contemplará as empresas que tenham importado, no período pesquisado, quantidade igual ou superior a 2,0% (dois por cento) do total;
 

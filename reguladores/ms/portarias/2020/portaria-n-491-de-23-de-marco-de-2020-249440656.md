@@ -37,4 +37,21 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>Centro de Internação Provisória Dom Bosco/CEIP</p></td><td><p>Municipal</p></td><td><p>130</p></td><td><p>R$ 10.695,00</p></td><td><p>R$ 98.394,00</p><p></p></td></tr><tr><td></td><td></td><td><p>Centro de Internação Provisória São Benedito</p></td><td></td><td><p>59</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Internação do Adolescente São Jerônimo/CRSSJ</p></td><td></td><td><p>56</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Internação Sanção</p></td><td></td><td><p>18</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Internação do Adolescente Santa Terezinha</p></td><td></td><td><p>45</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Internação Horto</p></td><td></td><td><p>72</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Internação Santa Helena</p></td><td></td><td><p>40</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Atendimento ao Adolescente/CEAD</p></td><td></td><td><p>40</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Internação Santa Clara</p></td><td></td><td><p>73</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Ipiranga</p></td><td></td><td><p>20</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade São Luiz</p></td><td></td><td><p>18</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Letícia</p></td><td></td><td><p>20</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Planalto</p></td><td></td><td><p>17</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Santa Amélia</p></td><td></td><td><p>07</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade São João Batista</p></td><td></td><td><p>19</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Venda Nova</p></td><td></td><td><p>18</p></td><td><p>R$ 3.208,50</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | Belo Horizonte | Centro de Internação Provisória Dom Bosco/CEIP | Municipal | 130 | R$ 10.695,00 | R$ 98.394,00 |
+|  |  | Centro de Internação Provisória São Benedito |  | 59 | R$ 8.556,00 |  |
+|  |  | Centro de Internação do Adolescente São Jerônimo/CRSSJ |  | 56 | R$ 8.556,00 |  |
+|  |  | Centro de Internação Sanção |  | 18 | R$ 7.486,50 |  |
+|  |  | Centro de Internação do Adolescente Santa Terezinha |  | 45 | R$ 8.556,00 |  |
+|  |  | Centro de Internação Horto |  | 72 | R$ 8.556,00 |  |
+|  |  | Centro de Internação Santa Helena |  | 40 | R$ 7.486,50 |  |
+|  |  | Centro de Atendimento ao Adolescente/CEAD |  | 40 | R$ 7.486,50 |  |
+|  |  | Centro de Internação Santa Clara |  | 73 | R$ 8.556,00 |  |
+|  |  | Casa de Semiliberdade Ipiranga |  | 20 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade São Luiz |  | 18 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade Letícia |  | 20 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade Planalto |  | 17 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade Santa Amélia |  | 07 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade São João Batista |  | 19 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade Venda Nova |  | 18 | R$ 3.208,50 |  |

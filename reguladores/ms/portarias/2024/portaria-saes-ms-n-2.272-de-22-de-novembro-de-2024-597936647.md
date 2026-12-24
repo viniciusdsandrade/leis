@@ -37,7 +37,9 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 99 SP 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rodrigo Moreira Castro, cirurgião cardiovascular, CRM 84251-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 99 SP 39
+
+I - responsável técnico: Rodrigo Moreira Castro, cirurgião cardiovascular, CRM 84251-SP.
 
 **Parágrafo único.** José Francisco Baumgratz, cirurgião cardiovascular, CRM 35812-SP, deverá ser excluído da referida equipe.
 
@@ -51,7 +53,9 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Sérgio Blumm Ferreira, hematologista e hemoterapeuta, CRM 11650 - DF;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 DF 08
+
+I - responsável técnico: Fernando Sérgio Blumm Ferreira, hematologista e hemoterapeuta, CRM 11650 - DF;
 
 **Parágrafo único.** Gustavo Bettarello, hematologista e hemoterapeuta, CRM 13639 - DF passa a atuar como membro da referida equipe de transplante.
 
@@ -61,7 +65,9 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 22 MG 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444-MG;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 22 MG 01
+
+I - responsável técnico: Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444-MG;
 
 **Parágrafo único.** Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562-MG passa a atuar como membro da referida equipe de transplante.
 
@@ -71,7 +77,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Lemos Uliano, nefrologista, CRM 31900-RS</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 RS 05
+
+I - responsável técnico: Gustavo Lemos Uliano, nefrologista, CRM 31900-RS
 
 **Parágrafo único.** Maristela Bohlke, nefrologista, CRM 20541-RS, passa a atuar como membro da referida equipe de transplante.
 

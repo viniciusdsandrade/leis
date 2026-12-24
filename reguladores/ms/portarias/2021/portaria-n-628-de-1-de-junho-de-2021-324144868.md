@@ -43,7 +43,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 12 PR 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Michel Michels de Oliveira, hematologista e hemoterapeuta, CRM 18284 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 12 PR 09
+
+VII - membro: Michel Michels de Oliveira, hematologista e hemoterapeuta, CRM 18284 - PR.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada no art. 10 da Portaria SAS/MS nº 1.675, de 27 de outubro de 2017, publicada no Diário Oficial da União (DOU) nº 210, de 01 de novembro de 2017, seção 1, página 59, os membros a seguir:
 
@@ -51,7 +53,11 @@ CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 05 DF 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Bruno Sepulveda Reis, cirurgião geral e cardiovascular, CRM 16098 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Elson Borges Lima, cirurgião geral e cardiovascular, CRM 12063 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 05 DF 08
+
+IV - membro: Bruno Sepulveda Reis, cirurgião geral e cardiovascular, CRM 16098 - DF;
+
+V - membro: Elson Borges Lima, cirurgião geral e cardiovascular, CRM 12063 - DF.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 11 da Portaria SAS/MS nº 368, de 28 de março de 2018, publicada no Diário Oficial da União (DOU) nº 63, de 03 de abril de 2018, seção 1, página 54, o membro a seguir:
 
@@ -59,7 +65,9 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 08 DF 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Manoel Paulo Souza de Sena Júnior, oftalmologista, CRM 13367 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 08 DF 02
+
+IV - membro: Manoel Paulo Souza de Sena Júnior, oftalmologista, CRM 13367 - DF.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

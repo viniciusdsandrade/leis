@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54537/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54537/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54537"
-sha256_texto: "6e0ae19254716e851e70a621c12e3d9de38ed35b6b8f114e83c3007ea4018e05"
+sha256_texto: "9d1295620e03e72e689a180698378bdc9244bb0fcbeea412dabcee9aa266d7ca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 120, de 25 de julho de 2014
@@ -25,7 +25,20 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE 
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Alex  			do Carmo Sampaio</p>  		</td>  		<td>  			<p>056.863.977-40</p>  		</td>  		<td>  			<p>10074.720859/2014-32</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bhreno  			Alves de Magalhães</p>  		</td>  		<td>  			<p>108.394.177-13</p>  		</td>  		<td>  			<p>18470.724512/2014-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Evandro  			Oliveira dos Santos</p>  		</td>  		<td>  			<p>021.076.287-00</p>  		</td>  		<td>  			<p>10074.720858/2014-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Marcelo  			Sarto Bastos</p>  		</td>  		<td>  			<p>008.376.567-02</p>  		</td>  		<td>  			<p>10074.720968/2014-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Marconi  			Miller Passos Pereira</p>  		</td>  		<td>  			<p>118.722.827-33</p>  		</td>  		<td>  			<p>10074.720680/2014-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nayara  			Karina Tavares de Jesus</p>  		</td>  		<td>  			<p>108.814.517-54</p>  		</td>  		<td>  			<p>10074.720837/2014-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Patrick  			Guyot da Silva</p>  		</td>  		<td>  			<p>126.202.287-86</p>  		</td>  		<td>  			<p>10074.721187/2014-82</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pedro  			Vicente Pereira</p>  		</td>  		<td>  			<p>733.962.657-34</p>  		</td>  		<td>  			<p>10074.720660/2014-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tayane  			de Oliveira Dias</p>  		</td>  		<td>  			<p>152.693.397-73</p>  		</td>  		<td>  			<p>10074.721309/2014-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Viviane  			Costa Dias</p>  		</td>  		<td>  			<p>098.459.397-75</p>  		</td>  		<td>  			<p>10074.721225/2014-05</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Washington  			Gonçalves de Castro</p>  		</td>  		<td>  			<p>076.512.237-56</p>  		</td>  		<td>  			<p>10074.721027/2014-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Wellington  			Aquino Bolckau Junior</p>  		</td>  		<td>  			<p>100.000.667-02</p>  		</td>  		<td>  			<p>10074.720911/2014-51</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| Alex do Carmo Sampaio | 056.863.977-40 | 10074.720859/2014-32 |
+| Bhreno Alves de Magalhães | 108.394.177-13 | 18470.724512/2014-06 |
+| Evandro Oliveira dos Santos | 021.076.287-00 | 10074.720858/2014-98 |
+| Marcelo Sarto Bastos | 008.376.567-02 | 10074.720968/2014-50 |
+| Marconi Miller Passos Pereira | 118.722.827-33 | 10074.720680/2014-85 |
+| Nayara Karina Tavares de Jesus | 108.814.517-54 | 10074.720837/2014-72 |
+| Patrick Guyot da Silva | 126.202.287-86 | 10074.721187/2014-82 |
+| Pedro Vicente Pereira | 733.962.657-34 | 10074.720660/2014-12 |
+| Tayane de Oliveira Dias | 152.693.397-73 | 10074.721309/2014-31 |
+| Viviane Costa Dias | 098.459.397-75 | 10074.721225/2014-05 |
+| Washington Gonçalves de Castro | 076.512.237-56 | 10074.721027/2014-33 |
+| Wellington Aquino Bolckau Junior | 100.000.667-02 | 10074.720911/2014-51 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

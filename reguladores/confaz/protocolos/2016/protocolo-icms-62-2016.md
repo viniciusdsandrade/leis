@@ -31,7 +31,11 @@ P R O T O C O L O
 
 “§ 1º Na hipótese de não haver preço máximo ou sugerido de venda a varejo fixado nos termos do caput desta cláusula, a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual indicado na tabela a seguir:
 
-<table><tbody><tr><td rowspan="2"> <p> </p> </td> <td colspan="2"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>21%</p> </td> <td> <p>29%</p> </td> </tr><tr><td> <p>MVA aplicável à Alíquota interestadual de 7%</p> </td> <td> <p>44,52%</p> </td> <td> <p>60,00%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="2">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>21%</td><td>29%</td></tr>
+<tr><td>MVA aplicável à Alíquota interestadual de 7%</td><td>44,52%</td><td>60,00%</td></tr>
+</table>
 
 ”.
 

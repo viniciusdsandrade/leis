@@ -51,4 +51,6 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>AP</p></td><td><p>160000</p></td><td><p>MACAPÁ</p></td><td><p>SES AP HOSPITAL DE CLINICAS DOUTOR ALBERTO LIMA</p></td><td><p>2020645</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>22</p></td><td><p>32</p></td><td><p>R$ 1.056.000,00</p></td><td><p>R$ 3.168.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | 160000 | MACAPÁ | SES AP HOSPITAL DE CLINICAS DOUTOR ALBERTO LIMA | 2020645 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 22 | 32 | R$ 1.056.000,00 | R$ 3.168.000,00 |

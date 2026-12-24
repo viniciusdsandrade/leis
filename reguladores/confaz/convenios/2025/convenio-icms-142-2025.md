@@ -31,7 +31,15 @@ CONVÊNIO
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Conjunto para hidrocefalia de baixo perfil</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>3926.90.40</p> </td> <td> <p>Coletor para unidade de drenagem externa</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>"Shunt" lombo-peritonial</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>3917.40</p> </td> <td> <p>Conector em “Y”</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>9021.90.19 e 9021.90.80</p> </td> <td> <p>Conjunto para hidrocefalia "standard"</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>9021.90.19 e 9021.90.89</p> </td> <td> <p>Válvula hidrocefalia</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Válvula para tratamento de ascite</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 174 | 9021.90.19 | Conjunto para hidrocefalia de baixo perfil |
+| 175 | 3926.90.40 | Coletor para unidade de drenagem externa |
+| 176 | 9021.90.19 | "Shunt" lombo-peritonial |
+| 177 | 3917.40 | Conector em “Y” |
+| 178 | 9021.90.19 e 9021.90.80 | Conjunto para hidrocefalia "standard" |
+| 179 | 9021.90.19 e 9021.90.89 | Válvula hidrocefalia |
+| 180 | 9021.90.19 | Válvula para tratamento de ascite |
 
 ”.
 

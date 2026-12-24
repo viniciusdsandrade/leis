@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53731/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53731/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53731"
-sha256_texto: "1da681418deb53ec9ffdb5ab0bb10c0e738f3499614556ec6e47fdbf3a2aa44a"
+sha256_texto: "79f8081a4b8c99778e77f69ba6c838617facb5ed697d0b0a0f9377e0ff10a209"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 18, de 27 de junho de 2014
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das 
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NILSON  			TAFAREL DE QUADROS</p>  		</td>  		<td>  			<p>014.976.650-51</p>  		</td>  		<td>  			<p>11065.722235/2014-21</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| NILSON TAFAREL DE QUADROS | 014.976.650-51 | 11065.722235/2014-21 |
 
 **Art. 2º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

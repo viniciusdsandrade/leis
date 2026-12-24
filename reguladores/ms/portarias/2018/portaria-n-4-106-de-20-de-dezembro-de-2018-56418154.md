@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>GUARATINGUETA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE GUARATINGUETA</p></td><td><p>13847642000118017</p></td><td><p>333.926,00</p></td><td><p>0007</p></td><td><p>103012015219A0001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>1 PROPOSTA(S)</p></td><td><p>333.926,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | GUARATINGUETA | FUNDO MUNICIPAL DE SAUDE DE GUARATINGUETA | 13847642000118017 | 333.926,00 | 0007 | 103012015219A0001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 333.926,00 |  |  |

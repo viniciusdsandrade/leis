@@ -47,8 +47,23 @@ MARCOS HELENO GUERSON DE OLIVEIRA JUNIOR
 
 Quadro 1 - Diretoria de Metrologia Científica e Tecnologia - DIMCI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexander Martins da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Vinício Rodriguez Ron</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Claudia Cipriano Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-4A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fábio André Ludolf Cacais</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leonardo da Silva Pardellas</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Márcia Silva da Rocha</p></td>      <td rowspan="1" colspan="1"><p>DCT-2B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sidney Pereira Sobral</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tatiane dos Santos Mazioli</p></td>      <td rowspan="1" colspan="1"><p>DCT-6A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanderson Morgado Teixeira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviane Fernandes Mello</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa |
+| --- | --- |
+| Alexander Martins da Silva | DCT-3A 100% |
+| Carlos Vinício Rodriguez Ron | DCT-3A 100% |
+| Claudia Cipriano Ribeiro | DCT-4A 100% |
+| Fábio André Ludolf Cacais | DCT-3A 100% |
+| Leonardo da Silva Pardellas | DCT-5A 100% |
+| Márcia Silva da Rocha | DCT-2B 100% |
+| Sidney Pereira Sobral | DCT-3C 100% |
+| Tatiane dos Santos Mazioli | DCT-6A 100% |
+| Vanderson Morgado Teixeira | DCT-3B 100% |
+| Viviane Fernandes Mello | DCT-3B 100% |
 
 Quadro 2 - Diretoria de Metrologia Aplicada às Ciências da Vida - DIMAV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gonzalo Guillermo Visbal Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-2A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manuela Leal da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raquel Soares da Cunha</p></td>      <td rowspan="1" colspan="1"><p>DCT-6A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa |
+| --- | --- |
+| Gonzalo Guillermo Visbal Silva | DCT-2A 100% |
+| Manuela Leal da Silva | DCT-3B 20% |
+| Raquel Soares da Cunha | DCT-6A 100% |

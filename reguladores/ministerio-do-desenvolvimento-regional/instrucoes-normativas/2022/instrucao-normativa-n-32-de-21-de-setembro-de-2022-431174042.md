@@ -31,7 +31,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.1 Por Regiões Geográficas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Habitação Popular*</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>6.369.502</p></td>      <td rowspan="1" colspan="1"><p>115.400</p></td>      <td rowspan="1" colspan="1"><p>154.600</p></td>      <td rowspan="1" colspan="1"><p>876.064</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>12.777.835</p></td>      <td rowspan="1" colspan="1"><p>402.647</p></td>      <td rowspan="1" colspan="1"><p>310.142</p></td>      <td rowspan="1" colspan="1"><p>1.757.469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>28.897.354</p></td>      <td rowspan="1" colspan="1"><p>377.690</p></td>      <td rowspan="1" colspan="1"><p>701.392</p></td>      <td rowspan="1" colspan="1"><p>3.974.555</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>8.056.955</p></td>      <td rowspan="1" colspan="1"><p>105.000</p></td>      <td rowspan="1" colspan="1"><p>450.581</p></td>      <td rowspan="1" colspan="1"><p>1.136.627</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>5.391.361</p></td>      <td rowspan="1" colspan="1"><p>56.256</p></td>      <td rowspan="1" colspan="1"><p>233.285</p></td>      <td rowspan="1" colspan="1"><p>755.285</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>61.493.007</p></td>      <td rowspan="1" colspan="1"><p>1.056.993</p></td>      <td rowspan="1" colspan="1"><p>1.850.000</p></td>      <td rowspan="1" colspan="1"><p>8.500.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Habitação Popular\* | Pró-Moradia | Pró-Cotista | Descontos |
+| --- | --- | --- | --- | --- |
+| Norte | 6.369.502 | 115.400 | 154.600 | 876.064 |
+| Nordeste | 12.777.835 | 402.647 | 310.142 | 1.757.469 |
+| Sudeste | 28.897.354 | 377.690 | 701.392 | 3.974.555 |
+| Sul | 8.056.955 | 105.000 | 450.581 | 1.136.627 |
+| Centro-Oeste | 5.391.361 | 56.256 | 233.285 | 755.285 |
+| TOTAL | 61.493.007 | 1.056.993 | 1.850.000 | 8.500.000 |
 
 \*Exceto programa Pró-Moradia
 
@@ -41,7 +48,11 @@ Distribuição efetuada de acordo com a demanda projetada pelo Agente Operador d
 
 1.2 Por programas da área de Habitação Popular, exceto Pró-Moradia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>38.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>22.693.007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 38.500.000 |
+| Carta de Crédito Individual | 22.693.007 |
+| Carta de Crédito Associativo | 300.000 |
 
 ......................" (NR)
 
@@ -53,7 +64,10 @@ Unidades Habitacionais - UH produzidas/Famílias Atendidas e Postos de Emprego g
 
 (quantidade)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas físicas (1)</p></td>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UH produzidas/Famílias Atendidas (2)</p></td>      <td rowspan="1" colspan="1"><p>238.417</p></td>      <td rowspan="1" colspan="1"><p>209.649</p></td>      <td rowspan="1" colspan="1"><p>4.794</p></td>      <td rowspan="1" colspan="1"><p>27.500</p></td>      <td rowspan="1" colspan="1"><p>11.228</p></td>      <td rowspan="1" colspan="1"><p>491.588</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Postos de emprego gerados</p></td>      <td rowspan="1" colspan="1"><p>889.350</p></td>      <td rowspan="1" colspan="1"><p>524.208</p></td>      <td rowspan="1" colspan="1"><p>6.930</p></td>      <td rowspan="1" colspan="1"><p>25.410</p></td>      <td rowspan="1" colspan="1"><p>42.735</p></td>      <td rowspan="1" colspan="1"><p>1.488.633</p></td>     </tr>    </tbody>   </table>
+| Metas físicas (1) | Apoio à Produção de Habitações | Carta de Crédito Individual | Carta de Crédito Associativo | Pró-Moradia | Pró-Cotista | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| UH produzidas/Famílias Atendidas (2) | 238.417 | 209.649 | 4.794 | 27.500 | 11.228 | 491.588 |
+| Postos de emprego gerados | 889.350 | 524.208 | 6.930 | 25.410 | 42.735 | 1.488.633 |
 
 Notas:
 

@@ -78,7 +78,25 @@ Endereço Eletrônico para Solução de Dúvidas sobre a Remessa e Preenchimento
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					05.1.3.015-7</p> 			</td> 			<td> 				<p> 					Agências de Fomento ou de Desenvolvimento</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					12.1.3.274-6</p> 			</td> 			<td> 				<p> 					Associações de Poupança e Empréstimo</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					20.1.3.273-8</p> 			</td> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					21.1.3.005-2</p> 			</td> 			<td> 				<p> 					Sociedades Corretoras de Câmbio</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					22.1.3.272-9</p> 			</td> 			<td> 				<p> 					Bancos de Desenvolvimento</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					24.1.3.479-4</p> 			</td> 			<td> 				<p> 					Bancos de Investimento</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					26.1.3.275-6</p> 			</td> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					27.1.3.012-8</p> 			</td> 			<td> 				<p> 					Bancos de Câmbio</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					28.1.3.003-1</p> 			</td> 			<td> 				<p> 					Banco Nacional de Desenvolvimento Econômico e Social</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					38.1.3.004-5</p> 			</td> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					39.1.3.035-0</p> 			</td> 			<td> 				<p> 					Companhias Hipotecárias</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					42.1.3.271-6</p> 			</td> 			<td> 				<p> 					Conglomerados Financeiros</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					77.1.3.272-9</p> 			</td> 			<td> 				<p> 					Sociedades de Arrendamento Mercantil</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					79.1.3.474-9</p> 			</td> 			<td> 				<p> 					Sociedades Corretoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					81.1.3.272-2</p> 			</td> 			<td> 				<p> 					Sociedades de Crédito, Financiamento e Investimento</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					83.1.3.274-4</p> 			</td> 			<td> 				<p> 					Sociedades de Crédito Imobiliário</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					85.1.3.474-0</p> 				<p> 					 </p> 			</td> 			<td> 				<p> 					Sociedades Distribuidoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 05.1.3.015-7 | Agências de Fomento ou de Desenvolvimento | (\*) (\*\*) |
+| 12.1.3.274-6 | Associações de Poupança e Empréstimo | (\*) (\*\*) |
+| 20.1.3.273-8 | Bancos Comerciais | (\*) (\*\*) |
+| 21.1.3.005-2 | Sociedades Corretoras de Câmbio | (\*) (\*\*) |
+| 22.1.3.272-9 | Bancos de Desenvolvimento | (\*) (\*\*) |
+| 24.1.3.479-4 | Bancos de Investimento | (\*) (\*\*) |
+| 26.1.3.275-6 | Bancos Múltiplos | (\*) (\*\*) |
+| 27.1.3.012-8 | Bancos de Câmbio | (\*) (\*\*) |
+| 28.1.3.003-1 | Banco Nacional de Desenvolvimento Econômico e Social | Instituição única |
+| 38.1.3.004-5 | Caixa Econômica Federal | Instituição única |
+| 39.1.3.035-0 | Companhias Hipotecárias | (\*) (\*\*) |
+| 42.1.3.271-6 | Conglomerados Financeiros | (\*) |
+| 77.1.3.272-9 | Sociedades de Arrendamento Mercantil | (\*) (\*\*) |
+| 79.1.3.474-9 | Sociedades Corretoras de Títulos e Valores Mobiliários | (\*) (\*\*) |
+| 81.1.3.272-2 | Sociedades de Crédito, Financiamento e Investimento | (\*) (\*\*) |
+| 83.1.3.274-4 | Sociedades de Crédito Imobiliário | (\*) (\*\*) |
+| 85.1.3.474-0 | Sociedades Distribuidoras de Títulos e Valores Mobiliários | (\*) (\*\*) |
 
 (\*) instituição líder de conglomerado financeiro, quando as informações a ele estiverem relacionadas ou
 

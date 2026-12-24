@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64270/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64270/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64270"
-sha256_texto: "15d07e96a2a5fb5dfda14be23e9877f05ef13eca5a20bdcc0fe893537c146a3b"
+sha256_texto: "756e3344309f3dd029e783aed13b72c6862915d810f8707e436acc287eaa11cf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 40, de 14 de maio de 2015
@@ -31,4 +31,11 @@ MAURÍCIO SOUZA ARGOLLO
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Parque  			Eólico Assuruá I S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>19.969.288/0001-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.228.69259/71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL Assuruá I.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 362, de 09 de Dezembro de 2014, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 10 de dezembro de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>30  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | Parque Eólico Assuruá I S.A. |
+| --- | --- |
+| CNPJ | 19.969.288/0001-35 |
+| CEI (Cadastro Específico do INSS) | 51.228.69259/71 |
+| Projeto | Projeto da Central Geradora Eólica – EOL Assuruá I. |
+| Nº da Portaria de Aprovação | Portaria Nº 362, de 09 de Dezembro de 2014, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 10 de dezembro de 2014. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 30 meses |

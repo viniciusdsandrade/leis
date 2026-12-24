@@ -41,7 +41,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 04 PR 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Erasto Gaertner / Liga Paranaense de Combate ao Câncer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.591.049/0001-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015644</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 04 PR 09
+
+I - denominação: Hospital Erasto Gaertner / Liga Paranaense de Combate ao Câncer
+
+II - CNPJ: 76.591.049/0001-28
+
+III - CNES: 0015644
+
+IV - endereço: Rua Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 04 PR 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Glauco Jose Pauka Mello, ortopedista e traumatologista, CRM 5636 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Pedro Reggiani Anzuategui, ortopedista e traumatologista, CRM 22734 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Ana Valeria Rigolino Teixeira, ortopedista e traumatologista, CRM 34654 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 04 PR 09
+
+I - responsável técnico: Glauco Jose Pauka Mello, ortopedista e traumatologista, CRM 5636 - PR;
+
+II - membro: Pedro Reggiani Anzuategui, ortopedista e traumatologista, CRM 22734 - PR;
+
+III - membro: Ana Valeria Rigolino Teixeira, ortopedista e traumatologista, CRM 34654 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

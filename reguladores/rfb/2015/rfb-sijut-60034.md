@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60034/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60034/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60034"
-sha256_texto: "f31f0152aed7d6edd5328d35e19073e09bea2d49b085b5ed3d34db6f4363a898"
+sha256_texto: "1c97bf711b394c9fb0cd110ccf9a12a90b9d94fa68e992c1c818677a36e246c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 1, de 6 de janeiro de 2015
@@ -25,7 +25,9 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT - DE PONTA
 
 **Art. 1º** Declarar nulo, de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por inscrição indevida.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COLÉGIO  			COMERCIAL ESTADUAL CEL. DAVID CARNEIRO</p>  		</td>  		<td>  			<p>81.648.784/0001-60</p>  		</td>  		<td>  			<p>10010.021372/1214-90</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| COLÉGIO COMERCIAL ESTADUAL CEL. DAVID CARNEIRO | 81.648.784/0001-60 | 10010.021372/1214-90 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

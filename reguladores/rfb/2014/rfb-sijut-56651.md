@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56651/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56651/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56651"
-sha256_texto: "b130acdc6e704455a03c124b1becf645001dacc338199d46535d01e0304731fd"
+sha256_texto: "8801f94dfc6701d4c1021d3517f541d189a9bca0a1077312e62a279e9a089d71"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 313, de 24 de setembro de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 21/08/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHRISTY  			MARIE NICOLAY</p>  		</td>  		<td>  			<p>060.517.367-27</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| CHRISTY MARIE NICOLAY | 060.517.367-27 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

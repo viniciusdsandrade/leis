@@ -29,4 +29,11 @@ RICARDO PENA PINHEIRO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dispositivo Legal</p></td>      <td rowspan="1" colspan="1"><p>Valor Atualizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arts. 65, 66, 69, 72, 76, 77, 84, 90, 92, 93, 97, 98, 104, 105, 106, 107, 108 e 110</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.022,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arts. 67, 70, 75, 79, 80, 81, 82, 83, 87, 88 e 109</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.034,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arts. 63, 64, 71, 73, 74, 78, 85, 86, 89, 91, 94, 95, 96, 99, 100 e 103</p></td>      <td rowspan="1" colspan="1"><p>R$ 84.045,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arts. 68 e 101</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.056,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Art. 102</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.553,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Art. 22, IV, c/c art. 26, § 2º</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.276.728,38</p></td>     </tr>    </tbody>   </table>
+| Dispositivo Legal | Valor Atualizado |
+| --- | --- |
+| Arts. 65, 66, 69, 72, 76, 77, 84, 90, 92, 93, 97, 98, 104, 105, 106, 107, 108 e 110 | R$ 42.022,72 |
+| Arts. 67, 70, 75, 79, 80, 81, 82, 83, 87, 88 e 109 | R$ 63.034,12 |
+| Arts. 63, 64, 71, 73, 74, 78, 85, 86, 89, 91, 94, 95, 96, 99, 100 e 103 | R$ 84.045,49 |
+| Arts. 68 e 101 | R$ 105.056,85 |
+| Art. 102 | R$ 8.553,49 |
+| Art. 22, IV, c/c art. 26, § 2º | R$ 4.276.728,38 |

@@ -49,4 +49,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p><p>R$</p></td></tr><tr><td><p>BA</p></td><td><p>291460</p></td><td><p>IRECÊ</p></td><td><p>7103840</p></td><td><p>MUNICIPAL</p></td><td><p>1002208</p></td><td><p>OPÇÃO III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO III</p></td><td><p>840.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 291460 | IRECÊ | 7103840 | MUNICIPAL | 1002208 | OPÇÃO III | 82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO III | 840.000,00 |

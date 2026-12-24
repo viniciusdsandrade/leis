@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56385/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56385/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56385"
-sha256_texto: "e6b7876effbc5d6909f72fc308069953fbab2b7221da63fd1b623398e6e671cd"
+sha256_texto: "503aac9ed19c8609650c3ddf88e89def2cc15ba1f69c9c345d05fc922bfc026f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 115, de 17 de setembro de 2014
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por esta empresa, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>CONTRIBUINTE</p>  				</td>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>TRANSPORTADORA  					GRAMADO LTDA</p>  				</td>  				<td>  					<p>77.728.475/0001-23</p>  				</td>  				<td>  					<p>10980.723213/2013-01</p>  				</td>  			</tr>  		</table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| TRANSPORTADORA GRAMADO LTDA | 77.728.475/0001-23 | 10980.723213/2013-01 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -21,7 +21,17 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua 378ª Re
 
 **Art. 1º** Homologar o resultado final do Concurso Público de Provas e Títulos para o cargo de Professor do Magistério Superior, Classe A, denominação Adjunto A, Nível 1, área de Geociências/Metalogenia, do Departamento de Geologia (DEGEO), da Escola de Minas (EM), Item 25 do Edital PROGEP nº 79/2023, de 17 de novembro de 2023, publicado no Diário Oficial da União (DOU) em 20 de novembro de 2023, com as respectivas retificações, no qual foram aprovados os seguintes candidatos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Flávia Compassi da Costa</p></td>      <td rowspan="1" colspan="1"><p>27,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Fernandes Dutra</p></td>      <td rowspan="1" colspan="1"><p>22,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CANDIDATOS QUE SE DECLARARAM NEGROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CANDIDATOS COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>ORDEM</td><td>CANDIDATO</td><td>NOTA</td></tr>
+<tr><td>1º</td><td>Flávia Compassi da Costa</td><td>27,80</td></tr>
+<tr><td>2º</td><td>Luiz Fernandes Dutra</td><td>22,04</td></tr>
+<tr><td colspan="3">CANDIDATOS QUE SE DECLARARAM NEGROS</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados.</td></tr>
+<tr><td colspan="3">CANDIDATOS COM DEFICIÊNCIA</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados.</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos de que trata esta Resolução é de 01 (um) ano, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União (DOU), conforme o disposto no item 11.4 do Edital PROGEP nº 79/2023.
 

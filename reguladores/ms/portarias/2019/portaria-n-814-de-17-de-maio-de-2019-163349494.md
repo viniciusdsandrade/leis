@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>Código de incentivo</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>Osasco</p></td><td><p>353440</p></td><td><p>7996802</p></td><td><p>Opção VIII</p></td><td><p>9 (nove)</p></td><td><p>82.43</p></td><td><p>25000.210880/2018-99</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td><td><p>15415</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | Código de incentivo | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Osasco | 353440 | 7996802 | Opção VIII | 9 (nove) | 82.43 | 25000.210880/2018-99 | R$ 3.000.000,00 | Municipal | 15415 |

@@ -19,6 +19,12 @@ Portaria GM/MS Nº 6.273, DE 26 DE dezembro DE 2024
 
 (Publicada no DOU nº 249-B, de 28-12-2024, Seção 1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>ANEXO I (*)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>RECURSO INCENTIVO À IMPLEMENTAÇÃO DOS NÚCLEOS DE GESTÃO E REGULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CODMUN_GESTOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.860.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">ANEXO I (*)</td></tr>
+<tr><td colspan="5">RECURSO INCENTIVO À IMPLEMENTAÇÃO DOS NÚCLEOS DE GESTÃO E REGULAÇÃO</td></tr>
+<tr><td>UF</td><td>CODMUN_GESTOR</td><td>DESCRIÇÃO DO GESTOR</td><td>GESTÃO</td><td>VALOR</td></tr>
+<tr><td>PR</td><td>410000</td><td>Paraná</td><td>ESTADUAL</td><td>R$ 4.860.000,00</td></tr>
+</table>
 
 Republicado por ter saído, no DOU nº 249-B, de 28-12-2024, Seção 1, págs. 151 a 155, com incorreções no original.

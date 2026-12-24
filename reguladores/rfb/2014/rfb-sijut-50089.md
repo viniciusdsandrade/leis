@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50089/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50089/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50089"
-sha256_texto: "e564b3a441186597fa83fabf62bc86d13dd95d5367a7e8693401bd6ff1df1645"
+sha256_texto: "ff017ff616e5b49007bba8264daf9424822db615faef1edb92613e7b319ccd79"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 31, de 17 de fevereiro de 2014
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>60.158.177/0001-42 </p>    </td>    <td>    <p>FREE ROOL SERVIÇO DE    DIGITAÇÃO LTDA - ME </p>    </td>    <td>    <p>19651-720.009/2014-16 </p>    </td>    <td>    <p>Parágrafo Único </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 60.158.177/0001-42 | FREE ROOL SERVIÇO DE DIGITAÇÃO LTDA - ME | 19651-720.009/2014-16 | Parágrafo Único |
 
 **Art. 2º** É facultado ao sujeito passivo, no prazo de 15 (quinze) dias, contados da data da publicação desta portaria, apresentar recurso administrativo dirigido ao Delegado da Receita Federal do Brasil em Ribeirão Preto, na Av. Doutor Francisco Junqueira, 2625, Jardim Macedo, Ribeirão Preto/ SP.
 

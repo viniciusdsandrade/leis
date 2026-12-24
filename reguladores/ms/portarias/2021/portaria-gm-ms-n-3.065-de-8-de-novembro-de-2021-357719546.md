@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>NO_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CODIGO_EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL_PROGRAMATICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>FONTE BOA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>12993727000121005</p></td>      <td rowspan="1" colspan="1"><p>299.711,00</p></td>      <td rowspan="1" colspan="1"><p>40680005</p></td>      <td rowspan="1" colspan="1"><p>299.711,00</p></td>      <td rowspan="1" colspan="1"><p>10301501985810197</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CODIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | FONTE BOA | FUNDO MUNICIPAL DE SAUDE | 12993727000121005 | 299.711,00 | 40680005 | 299.711,00 | 10301501985810197 |

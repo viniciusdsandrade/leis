@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41562/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41562/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41562"
-sha256_texto: "f2d65a54672bed71ce9b43ac09796f88c5046eb0a422be099a83c32b032dcfda"
+sha256_texto: "289d9a5e80b8d3a09e66ef0f7582aa8fdb527b1059ed4202bd5aee8595877e9d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 56, de 30 de abril de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 112.308 (cento e doze mil, trezentos e oito) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>14.592</p>    </td>    <td>    <p>1.216</p>    </td>    <td>    <p>Uísque    J&amp;B Rare</p>    </td>    <td>    <p>Em caixas    de 12 garrafas de 1000 ml 40GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>46.692</p>    </td>    <td>    <p>7.782</p>    </td>    <td>    <p>Uísque    Black &amp; White</p>    </td>    <td>    <p>Em caixas    de 6 garrafas de 1000 ml 40GL idade até 8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>47.760</p>    </td>    <td>    <p>3.980</p>    </td>    <td>    <p>Uísque    Johnnie Walker Double Black</p>    </td>    <td>    <p>Em caixas    de 12 garrafas de 1000 ml 40GL idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>3.264</p>    </td>    <td>    <p>272</p>    </td>    <td>    <p>Uísque    Johnnie Walker Swing</p>    </td>    <td>    <p>Em caixas    de 12 garrafas de 750 ml 40GL idade acima de 12 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 14.592 | 1.216 | Uísque J&amp;B Rare | Em caixas de 12 garrafas de 1000 ml 40GL idade até 8 anos. |
+| 46.692 | 7.782 | Uísque Black &amp; White | Em caixas de 6 garrafas de 1000 ml 40GL idade até 8 anos. |
+| 47.760 | 3.980 | Uísque Johnnie Walker Double Black | Em caixas de 12 garrafas de 1000 ml 40GL idade até 12 anos. |
+| 3.264 | 272 | Uísque Johnnie Walker Swing | Em caixas de 12 garrafas de 750 ml 40GL idade acima de 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

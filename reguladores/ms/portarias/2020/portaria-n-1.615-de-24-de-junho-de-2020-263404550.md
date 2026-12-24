@@ -49,4 +49,7 @@ PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DE EMENDAS PARLAMENTARES DESTINADOS AO ENFRENTAMENTO DO CORONAVíRUS § COVID 19
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>FUNDO ESTADUAL DE SAUDE</p></td><td><p>19000326188202000</p></td><td><p>71050002</p></td><td><p>16.842.159,00</p></td><td><p>16.842.159,00</p></td><td><p>10122501821C06520</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>16.842.159,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | MACAPA | FUNDO ESTADUAL DE SAUDE | 19000326188202000 | 71050002 | 16.842.159,00 | 16.842.159,00 | 10122501821C06520 |
+| TOTAL | 1 PROPOSTAS |  | 16.842.159,00 |  |  |  |  |

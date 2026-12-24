@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48955/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48955/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48955"
-sha256_texto: "b3592c9d7a7a4f4643467f169adceec8e58e08f01611b27ff153675ce1b7fd5c"
+sha256_texto: "defe4b5fbec779f8aecf39e4af8a4ba339972e860f68169d8273f2ec5eacc7de"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 34, de 23 de dezembro de 2013
@@ -27,11 +27,24 @@ A Delegada-Adjunta da Receita Federal do Brasil em São Bernardo do Campo - SP, 
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Bopp (larguras diversas)</p>    </td>    <td>    <p>3920.20.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Bopp plano (larguras diversas)</p>    </td>    <td>    <p>3920.10.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Bopp Opaco (larguras diversas)</p>    </td>    <td>    <p>3919.90.00</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Bopp Coex (larguras diversas)</p>    </td>    <td>    <p>3920.62.99</p>    </td>    <td>    <p>15%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Bopp (larguras diversas) | 3920.20.19 | 15% |
+| Bopp plano (larguras diversas) | 3920.10.19 | 15% |
+| Bopp Opaco (larguras diversas) | 3919.90.00 | 15% |
+| Bopp Coex (larguras diversas) | 3920.62.99 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Finalidade</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Folhas, tiras e lâminas de plásticos</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3921.90.90</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos com pouco volume de    alumínio</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7607.20.00</p>    </td>    <td>    <p>5%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, auto-adesivas</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3919.10.00</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, alveolares (pequena    cavidade), reforçadas ou estratificadas (separadas)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3920.20.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, alveolares (pequena    cavidade), reforçadas ou estratificadas (separadas)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3920.62.99</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Rolos ou folhas de papéis calandrados transparentes    ou translúcidos </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>4806.40.00</p>    </td>    <td>    <p>5%</p>    </td>   </tr>   <tr>    <td>    <p>Rolos ou folhas de papéis ondulados, encrespados,    plissados, gofrados, estampados ou perfurados</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>4908.90.00</p>    </td>    <td>    <p>0%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Folhas, tiras e lâminas de plásticos | Industrialização | 3921.90.90 | 15% |
+| Folhas e tiras de plásticos com pouco volume de alumínio | Industrialização | 7607.20.00 | 5% |
+| Folhas e tiras de plásticos, auto-adesivas | Industrialização | 3919.10.00 | 15% |
+| Folhas e tiras de plásticos, alveolares (pequena cavidade), reforçadas ou estratificadas (separadas) | Industrialização | 3920.20.19 | 15% |
+| Folhas e tiras de plásticos, alveolares (pequena cavidade), reforçadas ou estratificadas (separadas) | Industrialização | 3920.62.99 | 15% |
+| Rolos ou folhas de papéis calandrados transparentes ou translúcidos | Industrialização | 4806.40.00 | 5% |
+| Rolos ou folhas de papéis ondulados, encrespados, plissados, gofrados, estampados ou perfurados | Industrialização | 4908.90.00 | 0% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

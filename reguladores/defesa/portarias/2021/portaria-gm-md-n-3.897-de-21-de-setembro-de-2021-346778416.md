@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** O anexo da Portaria nº 2.056/MD, de 15 de agosto de 2014, publicada no DOU nº 158, de 19 de agosto de 2014, Seção 1, pág. 15, passa a vigorar acrescido da Empresa de Defesa - ED, constante no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>HI TECHNOLOGIES LTDA</p></td>      <td rowspan="1" colspan="1"><p>07.111.023/0001-12</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | HI TECHNOLOGIES LTDA | 07.111.023/0001-12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

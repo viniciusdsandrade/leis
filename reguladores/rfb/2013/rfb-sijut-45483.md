@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45483/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45483/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45483"
-sha256_texto: "6ce9af730492d205941e14792bf6ac5a1a1d7c59cf94065fbae72bf8e0d0c581"
+sha256_texto: "ce66454279cd3812b2092ae5602e5d9be6bfbfdcd2d02f5fd08855420cbdc1e9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOB nº 5, de 27 de agosto de 2013
@@ -39,7 +39,13 @@ A empresa AQUACULTURA FORTALEZA AQUAFORT S.A faz jus à redução do imposto de 
 
 1 - Produção de camarão em cativeiro
 
-<table>   <tr>    <td>    <p>Capacidade Instalada Atual    (anual) </p>    </td>    <td>    <p>2.243.000 (quilograma) </p>    </td>    <td>    <p>Cap. instalada anterior    (anual) </p>    </td>    <td>    <p>1.178.033 </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade Incentivada    (anual) </p>    </td>    <td>    <p>1.064.967 (quilograma) </p>    </td>    <td>    <p>Percentual de acréscimo </p>    </td>    <td>    <p>90,40% </p>    </td>   </tr>   <tr>    <td>    <p>Descrição da Atividade </p>    </td>    <td colspan="3">    <p>Criação de camarões em água    salgada e salobra (Aquicultura) </p>    </td>   </tr>   <tr>    <td>    <p>Enquadramento do Setor    Prioritário </p>    </td>    <td colspan="3">    <p>Da agroindústria vinculados    à aquicultura (Decreto 4.213, Art.2º, Inciso III) </p>    </td>   </tr>   <tr>    <td>    <p>Ano em que entrou em    operação </p>    </td>    <td>    <p>2011 </p>    </td>    <td>    <p>Prazo de vigência do    benefício </p>    </td>    <td>    <p>10 anos </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Capacidade Instalada Atual (anual)</td><td>2.243.000 (quilograma)</td><td>Cap. instalada anterior (anual)</td><td>1.178.033</td></tr>
+<tr><td>Capacidade Incentivada (anual)</td><td>1.064.967 (quilograma)</td><td>Percentual de acréscimo</td><td>90,40%</td></tr>
+<tr><td>Descrição da Atividade</td><td colspan="3">Criação de camarões em água salgada e salobra (Aquicultura)</td></tr>
+<tr><td>Enquadramento do Setor Prioritário</td><td colspan="3">Da agroindústria vinculados à aquicultura (Decreto 4.213, Art.2º, Inciso III)</td></tr>
+<tr><td>Ano em que entrou em operação</td><td>2011</td><td>Prazo de vigência do benefício</td><td>10 anos</td></tr>
+</table>
 
 7\. Período de fruição do benefício (ano calendário):01/01/2013 a 31/12/2022;
 

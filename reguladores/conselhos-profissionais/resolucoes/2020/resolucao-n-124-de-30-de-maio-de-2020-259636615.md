@@ -37,11 +37,15 @@ Parágrafo Único: A prorrogação do pagamento prevista no caput não se aplica
 
 PESSOA FÍSICA
 
-<table><tr></tr><tr><td><p>Pagamento a vista, parcela única e com desconto, até 15/12/2020</p></td><td><p>Pagamento em 05 parcelas, sem desconto, com início em agosto de 2020</p></td><td><p>Pagamento sem desconto, parcela única, de 16/12 a 31/12/2020</p></td></tr><tr><td><p>R$ 392,00</p><p>(Desconto de 35%)</p></td><td><p>5x R$120,61</p></td><td><p>R$ 603,07</p></td></tr></table>
+| Pagamento a vista, parcela única e com desconto, até 15/12/2020 | Pagamento em 05 parcelas, sem desconto, com início em agosto de 2020 | Pagamento sem desconto, parcela única, de 16/12 a 31/12/2020 |
+| --- | --- | --- |
+| R$ 392,00<br>(Desconto de 35%) | 5x R$120,61 | R$ 603,07 |
 
 PESSOA JURÍDICA
 
-<table><tr></tr><tr><td><p>Pagamento a vista, parcela única e com desconto, até 15/12/2020</p></td><td><p>Pagamento parcelado em 5X até 31/07/2020</p></td><td><p>Pagamento em 05 parcelas, sem desconto, com início em agosto de 2020</p></td><td><p>Pagamento a vista, parcela única e sem desconto, de 16 a 31/12/2020</p></td></tr><tr><td><p>R$ 745,20 (desconto de 50%)</p></td><td><p>5 x R$ 149,04</p><p>(desconto de 50%)</p></td><td><p>5 x R$ 298,08</p></td><td><p>R$ 1.490,40</p></td></tr></table>
+| Pagamento a vista, parcela única e com desconto, até 15/12/2020 | Pagamento parcelado em 5X até 31/07/2020 | Pagamento em 05 parcelas, sem desconto, com início em agosto de 2020 | Pagamento a vista, parcela única e sem desconto, de 16 a 31/12/2020 |
+| --- | --- | --- | --- |
+| R$ 745,20 (desconto de 50%) | 5 x R$ 149,04<br>(desconto de 50%) | 5 x R$ 298,08 | R$ 1.490,40 |
 
 **Art. 2º** - Ficam suspensos os prazos de todos os processos administrativos e éticos em curso no CREF4/SP, até 01/07/2020.
 

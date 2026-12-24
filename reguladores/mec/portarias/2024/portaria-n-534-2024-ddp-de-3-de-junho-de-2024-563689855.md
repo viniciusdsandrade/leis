@@ -29,6 +29,11 @@ Nº de Vagas: 01 (uma)
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Aline Rubiane Arnemann</p></td>      <td rowspan="1" colspan="1"><p>9,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Vicente Prilla</p></td>      <td rowspan="1" colspan="1"><p>8,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Rafaella Machado</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Cristina Carvalho Gonçalves dos Santos</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Aline Rubiane Arnemann | 9,86 |
+| 2º | João Paulo Vicente Prilla | 8,65 |
+| 3º | Rafaella Machado | 8,51 |
+| 4º | Gabriela Cristina Carvalho Gonçalves dos Santos | 7,59 |
 
 CARLA CERDOTE DA SILVA

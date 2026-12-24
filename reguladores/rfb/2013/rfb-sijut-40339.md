@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40339/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40339/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40339"
-sha256_texto: "247c278ac6f66310d751f3aeafad74eb7396c6adc3ab745d2abae7d3d69aacc5"
+sha256_texto: "851e8b53760306f607ea5714636eac6e9b83c914c3ca463cf01a89b83053be54"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 88, de 11 de março de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Nome Empresarial </p>    </td>    <td>    <p>Processo </p>    </td>    <td>    <p>Dt. Efeito </p>    </td>   </tr>   <tr>    <td>    <p>67.031.187/0001-61</p>    </td>    <td>    <p>Peres Junior Construtora    Ltda - ME</p>    </td>    <td>    <p>19839-001.539/2010-31</p>    </td>    <td>    <p>01/04/2013</p>    </td>   </tr>  </table>
+| CNPJ | Nome Empresarial | Processo | Dt. Efeito |
+| --- | --- | --- | --- |
+| 67.031.187/0001-61 | Peres Junior Construtora Ltda - ME | 19839-001.539/2010-31 | 01/04/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

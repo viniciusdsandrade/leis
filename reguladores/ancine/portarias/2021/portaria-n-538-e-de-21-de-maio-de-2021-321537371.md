@@ -23,7 +23,26 @@ O DIRETOR-PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso 
 
 QUADRO DE DISTRIBUIÇÃO DOS QUANTITATIVOSDE CARGOS COMISSIONADOS DA ANCINE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>QTDE.</p></td>      <td rowspan="1" colspan="1"><p>VALOR FINANCEIRO TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.432,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD II</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>R$ 49.681,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE I</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>R$ 78.444,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE II</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>R$ 181.294,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.148,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>R$ 130.740,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA I</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>R$ 125.511,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.074,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA III</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.758,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.506,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS II</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.931,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL I</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>R$ 672.524,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>R$ 178.972,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT IV</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.988,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT III</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.915,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.083,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL II</p></td>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>R$ 295.152,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>R$ 967.676,60</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | QTDE. | VALOR FINANCEIRO TOTAL |
+| --- | --- | --- |
+| CD I | 1 | R$ 17.432,15 |
+| CD II | 3 | R$ 49.681,62 |
+| CGE I | 5 | R$ 78.444,60 |
+| CGE II | 13 | R$ 181.294,23 |
+| CGE III | 2 | R$ 26.148,20 |
+| CGE IV | 15 | R$ 130.740,90 |
+| CA I | 9 | R$ 125.511,39 |
+| CA II | 1 | R$ 13.074,10 |
+| CA III | 9 | R$ 32.758,56 |
+| CAS I | 2 | R$ 5.506,84 |
+| CAS II | 5 | R$ 11.931,45 |
+| SUBTOTAL I | 65 | R$ 672.524,04 |
+| CCT V | 54 | R$ 178.972,20 |
+| CCT IV | 46 | R$ 108.988,20 |
+| CCT III | 3 | R$ 4.915,76 |
+| CCT II | 1 | R$ 1.083,38 |
+| SUBTOTAL II | 104 | R$ 295.152,56 |
+| TOTAL | 169 | R$ 967.676,60 |
 
 **Art. 2º** Esta alteração não resulta em aumento de despesa, permanecendo um saldo financeiro remanescente de R$ 707,39 (setecentos e sete reais e trinta e nove centavos)
 

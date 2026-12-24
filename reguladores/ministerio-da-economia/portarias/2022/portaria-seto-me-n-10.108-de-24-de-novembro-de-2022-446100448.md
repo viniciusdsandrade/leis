@@ -31,7 +31,14 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 REDUÇÃO NO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres*</p></td>      <td rowspan="1" colspan="1"><p>541</p></td>      <td rowspan="1" colspan="1"><p>541</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39254 Agência Nacional de Aviação Civil*</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3.041</p></td>      <td rowspan="1" colspan="1"><p>3.041</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres*</td><td>541</td><td>541</td></tr>
+<tr><td>39254 Agência Nacional de Aviação Civil*</td><td>2.500</td><td>2.500</td></tr>
+<tr><td>Total</td><td>3.041</td><td>3.041</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -43,7 +50,15 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>202.500</p></td>      <td rowspan="1" colspan="1"><p>202.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>      <td rowspan="1" colspan="1"><p>121.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>647.500</p></td>      <td rowspan="1" colspan="1"><p>323.900</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>25000 Ministério da Economia</td><td>202.500</td><td>202.500</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>400.000</td><td>-</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>45.000</td><td>121.400</td></tr>
+<tr><td>Total</td><td>647.500</td><td>323.900</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -53,7 +68,12 @@ ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 REDUÇÃO NO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>25000 Ministério da Economia</td><td>200.000</td><td>200.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -63,7 +83,12 @@ REDUÇÃO NO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 ACRÉSCIMO AO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>210.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>210.000</td><td>-</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -73,7 +98,12 @@ ACRÉSCIMO AO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALO
 
 ACRÉSCIMO AO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20.800</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>-</td><td>20.800</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -83,7 +113,12 @@ ACRÉSCIMO AO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 ACRÉSCIMO AO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres*</p></td>      <td rowspan="1" colspan="1"><p>541</p></td>      <td rowspan="1" colspan="1"><p>541</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres*</td><td>541</td><td>541</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -93,6 +128,11 @@ ACRÉSCIMO AO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 REDUÇÃO NO ANEXO XV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XVIII, DAS FONTES ESPECIFICADAS (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>142.200</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>15.000</td><td>142.200</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

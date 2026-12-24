@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 34, de 21 de março de 2017, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>CONVERSOR ESTÁTICO, DE CORRENTE ALTERNADA PARA CORRENTE CONTÍNUA, BASEADO EM TÉCNICA DIGITAL</p></td><td><p>VB 1001 WP; VB 3004 WP; VB 3008 WP; VB 3016 WP.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| CONVERSOR ESTÁTICO, DE CORRENTE ALTERNADA PARA CORRENTE CONTÍNUA, BASEADO EM TÉCNICA DIGITAL | VB 1001 WP; VB 3004 WP; VB 3008 WP; VB 3016 WP. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

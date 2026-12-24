@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR A SER DEDUZIDO ( ANO)</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>UMUARAMA</p></td><td><p>INSTITUTO NOSSA SENHORA APARECIDA</p></td><td><p>2594366</p></td><td><p>MUNICIPAL</p></td><td><p>UTIN TIPO II</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td><td><p>2</p></td><td><p>0</p></td><td><p>R$ 843.586,56</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS | VALOR A SER DEDUZIDO ( ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 412810 | UMUARAMA | INSTITUTO NOSSA SENHORA APARECIDA | 2594366 | MUNICIPAL | UTIN TIPO II | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II | 2 | 0 | R$ 843.586,56 |

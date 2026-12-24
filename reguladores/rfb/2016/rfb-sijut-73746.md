@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73746/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73746/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73746"
-sha256_texto: "871bd97902c09793d526c367915722590158ff7882fcc25c53f64eb69cb23fb7"
+sha256_texto: "59b558a2a48736a26ecfc0b6b924cf37e05e6d1ae11014f75286340be059ab75"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 14, de 9 de maio de 2016
@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: COOPERATIVA CENTRAL MINEIRA DE LATICÍNIO LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			42.942.235/0001-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Edital  			de Aprovação de Projeto emitido pela Secretaria do  			Produtor Rural e Cooperativismo, subordinada ao Ministério  			da Agricultura, Pecuária e Abastecimento, publicado no DOU  			nº 75, de 20 de abril de 2016, seção 3, pág.  			7.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Período  			de vigência do Projeto: 01/10/2015 a 30/06/2017.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: COOPERATIVA CENTRAL MINEIRA DE LATICÍNIO LTDA.
+
+CNPJ: 42.942.235/0001-42
+
+Edital de Aprovação de Projeto emitido pela Secretaria do Produtor Rural e Cooperativismo, subordinada ao Ministério da Agricultura, Pecuária e Abastecimento, publicado no DOU nº 75, de 20 de abril de 2016, seção 3, pág. 7.
+
+Período de vigência do Projeto: 01/10/2015 a 30/06/2017.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

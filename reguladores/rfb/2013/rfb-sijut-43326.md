@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43326/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43326/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43326"
-sha256_texto: "b83ce5f01089b1289365cd54815b89a1fe94c9261bfe3dba4fd52cd6a7f9b12a"
+sha256_texto: "1dc339526521ab4538b8e19b5e098f71128cd513dcbdbebc7ff3c7315e5d1184"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 38, de 26 de junho de 2013
@@ -25,7 +25,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso da compet
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, os seguintes CPF:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ALINE PAES PINTO </p>    </td>    <td>    <p>058.676.887-47 </p>    </td>    <td>    <p>10074.721114/2013-18 </p>    </td>   </tr>   <tr>    <td>    <p>PETERSON DE OLIVEIRA BARROS </p>    </td>    <td>    <p>137.234.457-80 </p>    </td>    <td>    <p>10730.723758/2013-51 </p>    </td>   </tr>   <tr>    <td>    <p>ALESSANDRO JOSÉ NASCIMENTO </p>    </td>    <td>    <p>042.563.197-43 </p>    </td>    <td>    <p>10730.723925/2013-64 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ALINE PAES PINTO | 058.676.887-47 | 10074.721114/2013-18 |
+| PETERSON DE OLIVEIRA BARROS | 137.234.457-80 | 10730.723758/2013-51 |
+| ALESSANDRO JOSÉ NASCIMENTO | 042.563.197-43 | 10730.723925/2013-64 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

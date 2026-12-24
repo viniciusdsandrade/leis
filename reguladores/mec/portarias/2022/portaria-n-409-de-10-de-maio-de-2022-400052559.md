@@ -21,7 +21,17 @@ O REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, no uso de suas atribuições legais
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Terapia Ocupacional/Campus Universitário Prof. José Aloísio de Campos, objeto do Edital nº 001/2022, publicado no D.O.U. em 21/01/2022, e no Correio de Sergipe em 22/01/2022, retificado através dos Editais de Retificação nº 1, 2 e 3, publicados no DOU em 10/02/2022, 07/03/2022 e 26/04/2022, respectivamente, e Edital Complementar, publicado no D.O.U em 18/03/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Matérias de Ensino</strong></p></td>      <td rowspan="1" colspan="1"><p>I, II, III e IV Ciclos de Terapia Ocupacional (Terapia Ocupacional na infância e adolescência).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas</p></td>      <td rowspan="1" colspan="1"><p>Sessões tutoriais; Habilidades Profissionais I e II; Palestras; Prática de Integração EnsinoServiço em Terapia Ocupacional I e II; laboratório de Pesquisa em Terapia Ocupacional I e II; Estágio Supervisionado em Terapia Ocupacional I e II; Trabalho de Conclusão de curso I e II e Optativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Assistente-A-Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: STEPHANY CONCEIÇÃO CORREIA ALVES GUEDES REIS - 77,43</p><p>2º LUGAR: THAÍS THALER SOUZA - 75,02</p><p>3º LUGAR: BIBIANA MAYER STECKEL - 66,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Lei nº12.990/2014)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Decreto nº3.298/1999 e Decreto nº 9.508/2018)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Matérias de Ensino</strong></td><td>I, II, III e IV Ciclos de Terapia Ocupacional (Terapia Ocupacional na infância e adolescência).</td></tr>
+<tr><td>Disciplinas</td><td>Sessões tutoriais; Habilidades Profissionais I e II; Palestras; Prática de Integração EnsinoServiço em Terapia Ocupacional I e II; laboratório de Pesquisa em Terapia Ocupacional I e II; Estágio Supervisionado em Terapia Ocupacional I e II; Trabalho de Conclusão de curso I e II e Optativa.</td></tr>
+<tr><td>Cargo/Nível</td><td>Assistente-A-Nível I</td></tr>
+<tr><td>Regime de Trabalho</td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Resultado Final</td></tr>
+<tr><td>Ampla Concorrência</td><td>1º LUGAR: STEPHANY CONCEIÇÃO CORREIA ALVES GUEDES REIS - 77,43<br>2º LUGAR: THAÍS THALER SOUZA - 75,02<br>3º LUGAR: BIBIANA MAYER STECKEL - 66,73</td></tr>
+<tr><td>Cotas (Lei nº12.990/2014)</td><td>Nenhum candidato aprovado</td></tr>
+<tr><td>Cotas (Decreto nº3.298/1999 e Decreto nº 9.508/2018)</td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

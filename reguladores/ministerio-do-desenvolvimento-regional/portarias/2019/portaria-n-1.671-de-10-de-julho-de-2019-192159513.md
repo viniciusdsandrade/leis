@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>MA</p></td><td><p>Primeira Cruz</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>24</p></td><td><p>22/05/2019</p></td><td><p>59051.007050/2019-83</p></td></tr><tr><td><p>SE</p></td><td><p>Poço Redondo</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>010</p></td><td><p>24/05/2019</p></td><td><p>59051.007101/2019-77</p></td></tr><tr><td><p>SC</p></td><td><p>Sangão</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>39</p></td><td><p>27/05/19</p></td><td><p>59051.007092/2019-14</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MA | Primeira Cruz | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 24 | 22/05/2019 | 59051.007050/2019-83 |
+| SE | Poço Redondo | Seca - 1.4.1.2.0 | 010 | 24/05/2019 | 59051.007101/2019-77 |
+| SC | Sangão | Enxurradas - 1.2.2.0.0 | 39 | 27/05/19 | 59051.007092/2019-14 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

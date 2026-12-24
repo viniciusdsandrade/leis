@@ -25,6 +25,12 @@ Aprovar o Orçamento Programa do Conselho Regional de Química da 5ª Região, p
 
 RESUMO DO ORÇAMENTO PROGRAMA - EXERCÍCIO 2020
 
-<table><tr></tr><tr><td><p>Receita corrente</p></td><td><p>11.000.000,00</p></td><td><p>Despesas correntes</p></td><td><p>10.955.000,00</p></td></tr><tr><td><p>Receita de contribuições</p></td><td><p>7.445.000,00</p></td><td><p>Pessoal e encargos sociais</p></td><td><p>5.507.000,00</p></td></tr><tr><td><p>Receitas patrimoniais</p></td><td><p>150.000,00</p></td><td><p>Outras despesas correntes</p></td><td><p>5.448.000,00</p></td></tr><tr><td><p>Receitas de serviços</p></td><td><p>2.355.000,00</p></td><td><p>Despesas de capital</p></td><td><p>45.000,00</p></td></tr><tr><td><p>Outras receitas correntes</p></td><td><p>1.050.000,00</p></td><td><p>Investimentos</p></td><td><p>45.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>11.000.000,00</p></td><td><p>Total</p></td><td><p>11.000.000,00</p></td></tr></table>
+| Receita corrente | 11.000.000,00 | Despesas correntes | 10.955.000,00 |
+| --- | --- | --- | --- |
+| Receita de contribuições | 7.445.000,00 | Pessoal e encargos sociais | 5.507.000,00 |
+| Receitas patrimoniais | 150.000,00 | Outras despesas correntes | 5.448.000,00 |
+| Receitas de serviços | 2.355.000,00 | Despesas de capital | 45.000,00 |
+| Outras receitas correntes | 1.050.000,00 | Investimentos | 45.000,00 |
+| Total | 11.000.000,00 | Total | 11.000.000,00 |
 
 Paulo Roberto Bello Fallavena

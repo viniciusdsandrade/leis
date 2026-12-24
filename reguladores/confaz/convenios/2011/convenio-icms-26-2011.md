@@ -29,6 +29,13 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido dos itens 163 e 164, com a seguinte redação:
 
-<table><tbody><tr><td rowspan="2"> <p> Item </p><p></p>  </td> <td rowspan="2"> <p> Fármacos </p><p></p>  </td> <td> <p> NCM </p><p></p>  </td> <td rowspan="2"> <p> Medicamentos </p><p></p>  </td> <td> <p> NCM </p><p></p>  </td> </tr><tr><td> <p> Fármacos </p><p></p>  </td> <td> <p> Medicamentos </p><p></p>  </td> </tr><tr><td rowspan="2"> <p>163</p> </td> <td rowspan="2"> <p>Insulina Humana</p> </td> <td rowspan="2"> <p> 2937.12.00 </p><p></p>  </td> <td> <p>Novolin N - Frasco 100 UI/mL - 10 mL</p> </td> <td rowspan="2"> <p> 3004.31.00 </p><p></p>  </td> </tr><tr><td> <p>Novolin N - Penfill 100 UI/mL - 3 mL - caixa com 5 refis</p> </td> </tr><tr><td rowspan="2"> <p>164</p> </td> <td rowspan="2"> <p>Insulina Humana (Ação rápida)</p> </td> <td rowspan="2"> <p> 2937.12.00 </p><p></p>  </td> <td> <p>Novolin R - Frasco 100 UI/mL - 10 mL</p> </td> <td rowspan="2"> <p> 3004.31.00 </p><p></p>  </td> </tr><tr><td> <p>Novolin R - Penfill 100 UI/mL - 3 mL, caixa com 5 refis.</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="2">163</td><td rowspan="2">Insulina Humana</td><td rowspan="2">2937.12.00</td><td>Novolin N - Frasco 100 UI/mL - 10 mL</td><td rowspan="2">3004.31.00</td></tr>
+<tr><td>Novolin N - Penfill 100 UI/mL - 3 mL - caixa com 5 refis</td></tr>
+<tr><td rowspan="2">164</td><td rowspan="2">Insulina Humana (Ação rápida)</td><td rowspan="2">2937.12.00</td><td>Novolin R - Frasco 100 UI/mL - 10 mL</td><td rowspan="2">3004.31.00</td></tr>
+<tr><td>Novolin R - Penfill 100 UI/mL - 3 mL, caixa com 5 refis.</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.

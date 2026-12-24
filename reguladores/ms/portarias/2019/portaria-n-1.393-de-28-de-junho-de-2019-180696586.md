@@ -45,4 +45,6 @@ JOÃO GABBARDO DOS REIS
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Valor ANUAL do repasse do custeio a ser suspenso</p></td></tr><tr><td><p>BA</p></td><td><p>Rodelas</p></td><td><p>292710</p></td><td><p>USB</p></td><td><p>6976867</p></td><td><p>Municipal</p></td><td><p>Portaria nº 3.187/GM/MS, de 29/12/2011</p></td><td><p>R$ 157.500,00</p></td></tr></table>
+| UF | Município | IBGE | Descrição | CNES | Gestão | Portaria de habilitação em custeio | Valor ANUAL do repasse do custeio a ser suspenso |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Rodelas | 292710 | USB | 6976867 | Municipal | Portaria nº 3.187/GM/MS, de 29/12/2011 | R$ 157.500,00 |

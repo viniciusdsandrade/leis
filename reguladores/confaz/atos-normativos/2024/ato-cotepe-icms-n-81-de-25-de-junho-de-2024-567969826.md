@@ -29,7 +29,14 @@ I - os itens 5 a 7 ao campo referente ao Estado do Amazonas:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1131-43</p></td>      <td rowspan="1" colspan="1"><p>04.139.949-8</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1119-57</p></td>      <td rowspan="1" colspan="1"><p>04.105.038-0</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1118-76</p></td>      <td rowspan="1" colspan="1"><p>04.196.471-3</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: AMAZONAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>AM</td><td>33.000.167/1131-43</td><td>04.139.949-8</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td></tr>
+<tr><td>6</td><td>AM</td><td>33.000.167/1119-57</td><td>04.105.038-0</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td></tr>
+<tr><td>7</td><td>AM</td><td>33.000.167/1118-76</td><td>04.196.471-3</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td></tr>
+</table>
 
 ";
 
@@ -37,7 +44,12 @@ II - o item 80 ao campo referente ao Estado de Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.650.425/0001-71</p></td>      <td rowspan="1" colspan="1"><p>75.993.757</p></td>      <td rowspan="1" colspan="1"><p>NATIONAL OILWELL VARCO DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>80</td><td>RJ</td><td>02.650.425/0001-71</td><td>75.993.757</td><td>NATIONAL OILWELL VARCO DO BRASIL LTDA</td></tr>
+</table>
 
 ".
 

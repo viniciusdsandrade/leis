@@ -31,7 +31,9 @@ Considerando a Portaria GM/MS nº 4.045, de 27 de dezembro de 2018, que habilita
 
 **Art. 1º** Fica desabilitado o Município a seguir descrito do recebimento de recursos financeiros de capital destinados à execução de obras de construção de Oficina Ortopédica:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Componente</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Proposta FNS</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Valor da Proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Dourados</p></td>      <td rowspan="1" colspan="1"><p>500370</p></td>      <td rowspan="1" colspan="1"><p>Oficina Ortopédica</p></td>      <td rowspan="1" colspan="1"><p>Construção</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>13896863000118003</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 4.045/GM/MS, de 27/12/2018</p></td>      <td rowspan="1" colspan="1"><p>R$ 723.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Código IBGE | Componente | Objeto | Gestão | Nº Proposta FNS | Portaria de Habilitação | Valor da Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | Dourados | 500370 | Oficina Ortopédica | Construção | Municipal | 13896863000118003 | Portaria nº 4.045/GM/MS, de 27/12/2018 | R$ 723.000,00 |
 
 Paragrafo único. A desabilitação se deu em razão do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência.
 

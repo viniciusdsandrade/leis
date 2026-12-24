@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48070/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48070/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48070"
-sha256_texto: "f2fef3097fc65606cd2a3eaec4e4b50fd33e55f88a55ea4c2537e8fce84fc8b7"
+sha256_texto: "a42f218ff51dfbf26cd0131a9a3bd022d3160643fdef96abe4910d8a6d2020aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 46, de 25 de novembro de 2013
@@ -39,4 +39,12 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PERDICAO </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PAULISTA </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PAULISTA </p>    </td>    <td>    <p>De 376 até 670 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PAULIZANO PRATA </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PAULISTA PRATA </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PAULIZANO OURO </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>48.188.171/0001-12 </p>    </td>    <td>    <p>PAULISTA OURO </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 48.188.171/0001-12 | PERDICAO | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.171/0001-12 | PAULISTA | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.171/0001-12 | PAULISTA | De 376 até 670 | 2208.90.00 | I |
+| 48.188.171/0001-12 | PAULIZANO PRATA | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.171/0001-12 | PAULISTA PRATA | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.171/0001-12 | PAULIZANO OURO | De 671 até 1000 | 2208.90.00 | L |
+| 48.188.171/0001-12 | PAULISTA OURO | De 671 até 1000 | 2208.90.00 | L |

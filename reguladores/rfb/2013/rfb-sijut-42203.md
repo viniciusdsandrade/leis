@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42203/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42203/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42203"
-sha256_texto: "6901b7257218ddd8ecb7e2f4ad0df69f29b3f9f3ecfb1b5eeaa4897af5ddbb97"
+sha256_texto: "f3818afb782f0bcca9afd2d01c448f7f8661f69c10e50c9e5ab534810d680ef1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MCA nº 7, de 23 de maio de 2013
@@ -41,4 +41,5 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>   <tr>    <td>    <p>05.126.396/0001-31</p>    </td>    <td>    <p>34.936.211/0001-52</p>    </td>   </tr>  </table>
+| 05.126.396/0001-31 | 34.936.211/0001-52 |
+| --- | --- |

@@ -25,7 +25,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 "Art.1º Ficam incluídos no Anexo II da Resolução nº 125, de 15 de dezembro de 2016, os códigos da Nomenclatura Comum do Mercosul cujas descrições e alíquota são a seguir discriminadas, para as importações objeto de declarações de importação registradas até o dia 31 de dezembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALIQUOTA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1006.10.92</p></td><td rowspan="1" colspan="1"><p>Não parboilizado</p></td><td rowspan="1" colspan="1"><p>0%</p></td></tr><tr><td rowspan="1" colspan="1"><p>1006.30.21</p></td><td rowspan="1" colspan="1"><p>Polido ou brunido</p></td><td rowspan="1" colspan="1"><p>0%</p></td></tr></table>
+| NCM | DESCRIÇÃO | ALIQUOTA |
+| --- | --- | --- |
+| 1006.10.92 | Não parboilizado | 0% |
+| 1006.30.21 | Polido ou brunido | 0% |
 
 **§ 1º** A redução de que trata o caput deste artigo, referente aos códigos 1006.10.92 e 1006.30.21 da Nomenclatura Comum do Mercosul, está limitada a uma quota de 400.000 (quatrocentas mil) toneladas, em conjunto para ambos os códigos.
 

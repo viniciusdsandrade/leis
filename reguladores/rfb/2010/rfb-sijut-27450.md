@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27450/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27450/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27450"
-sha256_texto: "e063b074d35cf0881fc03249c1bc6c1441ba9aa5f16a29890fd0bec5d985768c"
+sha256_texto: "193a03365bc10a9fe2944072b8ad737c52b3cf982e2e9da841ead11c8f7586ee"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 400, de 12 de março de 2010
@@ -37,4 +37,5 @@ Relação de processos a serem transferidos da DRJ RECIFE (PE) para a DRJ RIO DE
 
 10435.003559/2008-09 10435.003548/2008-11 10435.001230/2009-86
 
-<table>      <tbody><tr>     <td>     <p>10435.003559/2008-09     </p>     </td>          <td>     <p>10435.003548/2008-11     </p>     </td>          <td>       <p>10435.001230/2009-86     </p>     </td>         </tr>   </tbody></table>
+| 10435.003559/2008-09 | 10435.003548/2008-11 | 10435.001230/2009-86 |
+| --- | --- | --- |

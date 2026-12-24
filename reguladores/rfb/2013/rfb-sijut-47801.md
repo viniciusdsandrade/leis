@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47801/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47801/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47801"
-sha256_texto: "0bd4dd94a88bbbec6727709fc6766d7d85b8374641797bd4c23f771ff3d7720d"
+sha256_texto: "3f5a060ce7bf69ee6296573751c5354b08cca63035b2c367424df60e80ff5236"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 267, de 8 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>AAIPHARMA PESQUISA CLÍNICA    LTDA. </p>    </td>    <td>    <p>04.443.617/0001-32 </p>    </td>    <td>    <p>19515.721372/2013-24 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| AAIPHARMA PESQUISA CLÍNICA LTDA. | 04.443.617/0001-32 | 19515.721372/2013-24 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 48, de 28 de agosto de 2013, publicado no DOU nº 176, de 11 de setembro de 2013, pág. 102, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

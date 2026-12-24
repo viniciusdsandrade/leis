@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia do Hemocentro da FUNFARME - Fundação Faculdade Regional de Medicina de São Jose do Rio Preto</p></td><td><p>CNPJ: 60.003.761/0001-29</p><p>CNES: 2077396</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia do Hemocentro da FUNFARME - Fundação Faculdade Regional de Medicina de São Jose do Rio Preto | CNPJ: 60.003.761/0001-29<br>CNES: 2077396 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia do Hemocentro da FUNFARME - Fundação Faculdade Regional de Medicina de São Jose do Rio Preto</p></td><td><p>CNPJ: 60.003.761/0001-29</p><p>CNES: 2077396</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia do Hemocentro da FUNFARME - Fundação Faculdade Regional de Medicina de São Jose do Rio Preto | CNPJ: 60.003.761/0001-29<br>CNES: 2077396 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

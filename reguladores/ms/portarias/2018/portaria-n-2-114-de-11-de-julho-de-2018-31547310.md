@@ -45,4 +45,7 @@ GILBERTO OCCHI
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para o cancelamento do repasse</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Período referenciado para devolução</p></td><td><p>Valor mensal do incentivo de custeio repassado</p></td></tr><tr><td><p>RS</p></td><td><p>Santa Rosa</p></td><td><p>6979238</p></td><td><p>Motolância</p></td><td><p>Portaria nº 1.022/GM/MS, de 24 de maio de 2012</p></td><td><p>de janeiro de 2018 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 7.000,00</p></td></tr><tr><td><p>Total mensal</p></td><td><p>R$ 7.000,00</p></td></tr></table>
+| UF | Município para o cancelamento do repasse | CNES | Descrição | Portaria de habilitação em custeio | Período referenciado para devolução | Valor mensal do incentivo de custeio repassado |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | Santa Rosa | 6979238 | Motolância | Portaria nº 1.022/GM/MS, de 24 de maio de 2012 | de janeiro de 2018 (até a publicação da Portaria de desabilitação) | R$ 7.000,00 |
+| Total mensal | R$ 7.000,00 |  |  |  |  |  |

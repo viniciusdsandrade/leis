@@ -55,4 +55,13 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 Cronograma de Projeto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de Publicação do Edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POA01</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2021</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>STS53</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RDJ06</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RDJ06A</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SSD04</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ILH01</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUC03</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IQI14</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de Publicação do Edital | Estimativa de leilão |
+| --- | --- | --- |
+| POA01 | 3º trimestre/2021 | 4º trimestre/2021 |
+| STS53 | 1º trimestre/2022 | 2º trimestre/2022 |
+| RDJ06 | 2º trimestre/2022 | 3º trimestre/2022 |
+| RDJ06A | 2º trimestre/2022 | 3º trimestre/2022 |
+| SSD04 | 2º trimestre/2022 | 4º trimestre/2022 |
+| ILH01 | 2º trimestre/2022 | 4º trimestre/2022 |
+| MUC03 | 2º trimestre/2022 | 4º trimestre/2022 |
+| IQI14 | 3º trimestre/2022 | 4º trimestre/2022 |

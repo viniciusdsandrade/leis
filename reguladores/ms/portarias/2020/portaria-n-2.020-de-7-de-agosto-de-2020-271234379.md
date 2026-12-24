@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>Nº DE LEITOS</p></td><td rowspan="1" colspan="1"><p>VALOR CUSTEIO COVID-19 (MES)</p></td><td rowspan="1" colspan="1"><p>VALOR</p></td></tr><tr><td rowspan="1" colspan="1"><p>AL</p></td><td rowspan="1" colspan="1"><p>270170</p></td><td rowspan="1" colspan="1"><p>Capela</p></td><td rowspan="1" colspan="1"><p>Hospital Municipal Dr. José Vânio de Barros Morais</p></td><td rowspan="1" colspan="1"><p>2719010</p></td><td rowspan="1" colspan="1"><p>Municipal</p></td><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>R$ 294.000,00</p></td><td rowspan="1" colspan="1"><p>R$ 882.000,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS | VALOR CUSTEIO COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270170 | Capela | Hospital Municipal Dr. José Vânio de Barros Morais | 2719010 | Municipal | 49 | R$ 294.000,00 | R$ 882.000,00 |

@@ -49,4 +49,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>353800</p></td>      <td rowspan="1" colspan="1"><p>PINDAMONHANGABA</p></td>      <td rowspan="1" colspan="1"><p>9693637</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>140692</p></td>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V</p></td>      <td rowspan="1" colspan="1"><p>1.500.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 353800 | PINDAMONHANGABA | 9693637 | MUNICIPAL | 140692 | V | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V | 1.500.000,00 |

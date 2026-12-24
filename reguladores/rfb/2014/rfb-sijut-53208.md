@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53208"
-sha256_texto: "e19423723769794c2bad08dfb4df2c26e1f9b0a74ba1b54ecbd92082cefd6fd5"
+sha256_texto: "ae9b1b938c575f7249ca669242141be66912285ac7fead018431b83fa1201c7c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 45, de 9 de junho de 2014
@@ -25,7 +25,11 @@ A Chefe do SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA RECEITA FEDERAL 
 
 **Art. 1º** CANCELADAS, por motivo de multiplicidade no Cadastro de Pessoas Físicas – CPF, as inscrições:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome  			contribuinte   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>032.036.751-70</p>  		</td>  		<td>  			<p>Cleiber  			Maciel da Silva</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>033.399.571-69</p>  		</td>  		<td>  			<p>Cleiber  			Maciel da Silva</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>404.293.278-97</p>  		</td>  		<td>  			<p>Cleiber  			Maciel da Silva</p>  		</td>  	</tr>  </table>
+| CPF | Nome contribuinte |
+| --- | --- |
+| 032.036.751-70 | Cleiber Maciel da Silva |
+| 033.399.571-69 | Cleiber Maciel da Silva |
+| 404.293.278-97 | Cleiber Maciel da Silva |
 
 **Art. 2º** Permanece ativa para o contribuinte a inscrição do CPF nº 179.799.878-10.
 

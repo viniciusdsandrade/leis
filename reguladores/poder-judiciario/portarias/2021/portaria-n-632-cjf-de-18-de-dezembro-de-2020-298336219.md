@@ -23,7 +23,18 @@ O PRESIDENTE DO CONSELHO DA JUSTIÇA FEDERAL, usando de suas atribuições legai
 
 **Art. 1º** Estabelecer as datas das sessões ordinárias e virtuais do Plenário para o ano de 2021, conforme o que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Sessões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 15</p><p>Sessão virtual: iniciando dia 22 às 9h, e encerrando no dia 24, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 26</p><p>Sessão virtual: iniciando dia 12, às 9h, e encerrando no dia 14, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 31</p><p>Sessão virtual: iniciando dia 17, às 9h, e encerrando no dia 19, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 28</p><p>Sessão virtual: iniciando dia 14, às 9h, e encerrando no dia 16, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 30</p><p>Sessão virtual: iniciando dia 16, às 9h, e encerrando no dia 18, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 27</p><p>Sessão virtual: iniciando dia 13, às 9h, e encerrando no dia 15, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 25</p><p>Sessão virtual: iniciando dia 13, às 9h, e encerrando no dia 15, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 29</p><p>Sessão virtual: iniciando dia 17, às 9h, e encerrando no dia 19, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão Ordinária: dia 13</p><p>Sessão virtual: iniciando dia 1º, às 9h, e encerrando no dia 3, às 18h</p></td>     </tr>    </tbody>   </table>
+| Mês | Sessões |
+| --- | --- |
+| Fevereiro | Sessão Ordinária: dia 22 |
+| Março | Sessão Ordinária: dia 15<br>Sessão virtual: iniciando dia 22 às 9h, e encerrando no dia 24, às 18h |
+| Abril | Sessão Ordinária: dia 26<br>Sessão virtual: iniciando dia 12, às 9h, e encerrando no dia 14, às 18h |
+| Maio | Sessão Ordinária: dia 31<br>Sessão virtual: iniciando dia 17, às 9h, e encerrando no dia 19, às 18h |
+| Junho | Sessão Ordinária: dia 28<br>Sessão virtual: iniciando dia 14, às 9h, e encerrando no dia 16, às 18h |
+| Agosto | Sessão Ordinária: dia 30<br>Sessão virtual: iniciando dia 16, às 9h, e encerrando no dia 18, às 18h |
+| Setembro | Sessão Ordinária: dia 27<br>Sessão virtual: iniciando dia 13, às 9h, e encerrando no dia 15, às 18h |
+| Outubro | Sessão Ordinária: dia 25<br>Sessão virtual: iniciando dia 13, às 9h, e encerrando no dia 15, às 18h |
+| Novembro | Sessão Ordinária: dia 29<br>Sessão virtual: iniciando dia 17, às 9h, e encerrando no dia 19, às 18h |
+| Dezembro | Sessão Ordinária: dia 13<br>Sessão virtual: iniciando dia 1º, às 9h, e encerrando no dia 3, às 18h |
 
 **Art. 2º** Os dias e horários das sessões poderão ser alterados, caso haja necessidade.
 

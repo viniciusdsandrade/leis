@@ -27,7 +27,9 @@ Considerando a documentação apresentada pelo Gestor Local do Sistema Único de
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, a Policlinica Lindolf Bell (SC), conforme descrito a seguir :
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>BLUMENAU</p></td>      <td rowspan="1" colspan="1"><p>2552841</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA LINDOLF BELL</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>204123</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | BLUMENAU | 2552841 | POLICLINICA LINDOLF BELL | MUNICIPAL | 02 | 204123 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao Estado e/ou Município, conforme dispõe o art. 7º V, 1, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

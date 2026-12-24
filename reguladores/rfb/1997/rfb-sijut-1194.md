@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1194/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1194/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1194"
-sha256_texto: "e02ae956cf6eb81fd4a7bb19e33b702d5a0e18e5a3f9a38864bbf618af26c987"
+sha256_texto: "0f9618d22c6e61395999b19f1f98e2f863a4c8778116a252ff7591910e0e2783"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 20, de 18 de abril de 1997
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 EMPRESA CLASSES VALOR VIGÊNCIA Ciamérica-Cigarros Americana Ltda. A R$ 36,36 22 de abril de 1997
 
-<table>    <tbody>      <tr>        <td>          <div>            EMPRESA               CLASSES    VALOR         VIGÊNCIA  Ciamérica-Cigarros  Americana Ltda.          A      R$ 36,36   22 de abril de 1997            </div>        </td>      </tr>    </tbody>  </table>
+EMPRESA CLASSES VALOR VIGÊNCIA Ciamérica-Cigarros Americana Ltda. A R$ 36,36 22 de abril de 1997
 
 PAULO BALTAZAR CARNEIRO

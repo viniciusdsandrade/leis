@@ -25,7 +25,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV - CE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.433.956,78</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.477.956,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>618.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>574.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.052.456,78</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.052.456,78</p></td>     </tr>    </tbody>   </table>
+| Receitas Correntes | 2.433.956,78 | Despesas Correntes | 2.477.956,78 |
+| --- | --- | --- | --- |
+| Receitas de Capital | 618.500,00 | Despesas de Capital | 574.500,00 |
+| TOTAL | 3.052.456,78 | TOTAL | 3.052.456,78 |
 
 **Art. 2º** - Julgar regular a Prestação de Contas referente ao exercício de 2019 do Conselho Regional de Medicina Veterinária do Estado do Mato Grosso do Sul.
 

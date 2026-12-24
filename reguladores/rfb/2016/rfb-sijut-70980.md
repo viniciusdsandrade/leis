@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70980/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70980/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70980"
-sha256_texto: "af88e67f8dc0de1ef6e0db349435d16eb92e47d475074cd4fbcd3b21e00f5e5c"
+sha256_texto: "bb93a6dae26fb4698efe69921e9eeb5e81c19c5e1ba4f59eef237fa91fbba5fd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 3, de 15 de janeiro de 2016
@@ -29,7 +29,13 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 240
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sangria  			com vinho branco seco</p>  		</td>  		<td>  			<p>Monte  			Roma</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sangria  			com vinho branco suave</p>  		</td>  		<td>  			<p>Monte  			Roma</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sangria  			com vinho rosado suave</p>  		</td>  		<td>  			<p>Monte  			Roma</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sangria  			com vinho tinto seco</p>  		</td>  		<td>  			<p>Monte  			Roma</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sangria  			com vinho tinto suave</p>  		</td>  		<td>  			<p>Monte  			Roma</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Sangria com vinho branco seco | Monte Roma | 2206.0090 | retornável | 4.600 ml |
+| Sangria com vinho branco suave | Monte Roma | 2206.0090 | retornável | 4.600 ml |
+| Sangria com vinho rosado suave | Monte Roma | 2206.0090 | retornável | 4.600 ml |
+| Sangria com vinho tinto seco | Monte Roma | 2206.0090 | retornável | 4.600 ml |
+| Sangria com vinho tinto suave | Monte Roma | 2206.0090 | retornável | 4.600 ml |
 
 ”
 

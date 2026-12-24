@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: José Newton Dias da Escóssia, oftalmologista, CRM 11604 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 CE 02
+
+I - responsável técnico: José Newton Dias da Escóssia, oftalmologista, CRM 11604 - CE.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

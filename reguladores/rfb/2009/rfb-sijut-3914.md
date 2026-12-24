@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3914/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3914"
-sha256_texto: "3f5acde531c22ea4b29543ca2254f0903190ebb309f098ecae4158edc28fca6d"
+sha256_texto: "439dda54cb157f30173f85f35050eda97c365a92d5fe41d51db6eb0fc9f53d50"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 18, de 24 de março de 2009
@@ -35,7 +35,10 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA , no uso de suas atribuições,
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 31 Declaração Anual do Simples Nacional - DASN Ano-calendário de 2008
 
-<table>   <tbody><tr>    <td>     <p>Data de    Apresentação </p>      </td>    <td>    <p>Declarações,    Demonstrativos e Documentos </p>      </td>    <td>    <p>Período    de Apuração </p>       </td>    </tr>   <tr>    <td>    <p> </p>      </td>    <td>    <p>De    Interesse Principal das Pessoas Jurídicas </p>       </td>    <td>    <p> </p>      </td>    </tr>   <tr>    <td>    <p>31 </p>       </td>    <td>    <p>Declaração    Anual do Simples Nacional - DASN </p>      </td>    <td>    <p>Ano-calendário    de 2008 </p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 31 | Declaração Anual do Simples Nacional - DASN | Ano-calendário de 2008 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

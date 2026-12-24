@@ -41,7 +41,15 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 04 22 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Copa Dor - Rede Dor São Luiz S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0009-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3005992</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Figueredo de Magalhães, nº 875, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-011.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 04 22 RJ 04
+
+I - denominação: Hospital Copa Dor - Rede Dor São Luiz S A
+
+II - CNPJ: 06.047.087/0009-96
+
+III - CNES: 3005992
+
+IV - endereço: Rua Figueredo de Magalhães, nº 875, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-011.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de pulmão à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,19 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 22 RJ 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Eduardo Fontena, cirurgião geral e cirurgião torácico, CRM 1205439 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruno Miranda Marques, cirurgião cardiovascular, CRM 743321 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Gabriel Ferreira Santiago, pneumologista, CRM 900516 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Galhardo Junior, anestesiologista, CRM 588954 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Luciana Tagliari, intensivista, CRM 1205420 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marcelo Ramalho Fernandes, anestesiologista, CRM 584519 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 22 RJ 08
+
+I - responsável técnico: Eduardo Fontena, cirurgião geral e cirurgião torácico, CRM 1205439 - RJ;
+
+II - membro: Bruno Miranda Marques, cirurgião cardiovascular, CRM 743321 - RJ;
+
+III - membro: Gabriel Ferreira Santiago, pneumologista, CRM 900516 - RJ;
+
+IV - membro: Carlos Galhardo Junior, anestesiologista, CRM 588954 - RJ;
+
+V - membro: Luciana Tagliari, intensivista, CRM 1205420 - RJ;
+
+VI - membro: Marcelo Ramalho Fernandes, anestesiologista, CRM 584519 - RJ.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

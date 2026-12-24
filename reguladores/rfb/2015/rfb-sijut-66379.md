@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66379/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66379/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66379"
-sha256_texto: "09705c4d4770c91fc40fa01ea0ff95ff7240b3c18953b811bc5c30a948615e46"
+sha256_texto: "332074ae359813db3c76b91bde819a64c21eb667612aa702fc103ee7aa67d2bc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 8, de 20 de julho de 2015
@@ -25,13 +25,19 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENATO  			COELHO LOPES DE MESQUITA</p>  		</td>  		<td>  			<p>038.194.433-63</p>  		</td>  		<td>  			<p>11131.720593/2015-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROBSON  			LOPES PEREIRA</p>  		</td>  		<td>  			<p>955.106.563-87</p>  		</td>  		<td>  			<p>11131.720641/2015-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WULDSON  			SOUSA SANTOS   			</p>  		</td>  		<td>  			<p>344.457.735-49</p>  		</td>  		<td>  			<p>11131.720634/2015-06</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RENATO COELHO LOPES DE MESQUITA | 038.194.433-63 | 11131.720593/2015-40 |
+| ROBSON LOPES PEREIRA | 955.106.563-87 | 11131.720641/2015-08 |
+| WULDSON SOUSA SANTOS | 344.457.735-49 | 11131.720634/2015-06 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro e Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 
 **Art. 3º** Excluído do Registro de Ajudante de Despachante Aduaneiro, após solicitação do Interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>UITALO  			DA SILVA MONTEIRO</p>  		</td>  		<td>  			<p>023.704.463-31</p>  		</td>  		<td>  			<p>11131.720015/2014-22</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| UITALO DA SILVA MONTEIRO | 023.704.463-31 | 11131.720015/2014-22 |
 
 **Art. 4º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

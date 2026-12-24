@@ -51,4 +51,47 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>ANEXO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Ente Federado</p> 			</td> 			<td> 			<p>Valor (R$):</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350000</p> 			</td> 			<td> 			<p>SES/SP</p> 			</td> 			<td> 			<p>2.000.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350410</p> 			</td> 			<td> 			<p>Atibaia</p> 			</td> 			<td> 			<p>20.889,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350570</p> 			</td> 			<td> 			<p>Barueri</p> 			</td> 			<td> 			<p>45.398,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350850</p> 			</td> 			<td> 			<p>Caçapava</p> 			</td> 			<td> 			<p>13.699,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350900</p> 			</td> 			<td> 			<p>Caieiras</p> 			</td> 			<td> 			<p>15.307,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350950</p> 			</td> 			<td> 			<p>Campinas</p> 			</td> 			<td> 			<p>192.425,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351060</p> 			</td> 			<td> 			<p>Carapicuíba</p> 			</td> 			<td> 			<p>67.020,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351380</p> 			</td> 			<td> 			<p>Diadema</p> 			</td> 			<td> 			<p>70.319,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351500</p> 			</td> 			<td> 			<p>Embu das Artes</p> 			</td> 			<td> 			<p>44.509,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351520</p> 			</td> 			<td> 			<p>Estrela d'Oeste</p> 			</td> 			<td> 			<p>1.172,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351550</p> 			</td> 			<td> 			<p>Fernandópolis</p> 			</td> 			<td> 			<p>8.692,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351630</p> 			</td> 			<td> 			<p>Francisco Morato</p> 			</td> 			<td> 			<p>29.191,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351880</p> 			</td> 			<td> 			<p>Guarulhos</p> 			</td> 			<td> 			<p>216.689,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351907</p> 			</td> 			<td> 			<p>Hortolândia</p> 			</td> 			<td> 			<p>37.126,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352050</p> 			</td> 			<td> 			<p>Indaiatuba</p> 			</td> 			<td> 			<p>34.909,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352230</p> 			</td> 			<td> 			<p>Itapetininga</p> 			</td> 			<td> 			<p>25.361,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352310</p> 			</td> 			<td> 			<p>Itaquaquecetuba</p> 			</td> 			<td> 			<p>60.062,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352480</p> 			</td> 			<td> 			<p>Jales</p> 			</td> 			<td> 			<p>6.754,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352590</p> 			</td> 			<td> 			<p>Jundiaí</p> 			</td> 			<td> 			<p>60.615,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352850</p> 			</td> 			<td> 			<p>Mairiporã</p> 			</td> 			<td> 			<p>13.556,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>352940</p> 			</td> 			<td> 			<p>Mauá</p> 			</td> 			<td> 			<p>76.414,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>353060</p> 			</td> 			<td> 			<p>Mogi das Cruzes</p> 			</td> 			<td> 			<p>65.966,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>353440</p> 			</td> 			<td> 			<p>Osasco</p> 			</td> 			<td> 			<p>115.082,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>353760</p> 			</td> 			<td> 			<p>Peruíbe</p> 			</td> 			<td> 			<p>8.519,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>353800</p> 			</td> 			<td> 			<p>Pindamonhangaba</p> 			</td> 			<td> 			<p>24.470,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354100</p> 			</td> 			<td> 			<p>Praia Grande</p> 			</td> 			<td> 			<p>74.138,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354330</p> 			</td> 			<td> 			<p>Ribeirão Pires</p> 			</td> 			<td> 			<p>18.925,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354340</p> 			</td> 			<td> 			<p>Ribeirão Preto</p> 			</td> 			<td> 			<p>107.070,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354410</p> 			</td> 			<td> 			<p>Rio Grande da Serra</p> 			</td> 			<td> 			<p>7.974,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354780</p> 			</td> 			<td> 			<p>Santo André</p> 			</td> 			<td> 			<p>108.482,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354850</p> 			</td> 			<td> 			<p>Santos</p> 			</td> 			<td> 			<p>94.892,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354870</p> 			</td> 			<td> 			<p>São Bernardo do Campo</p> 			</td> 			<td> 			<p>130.487,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354880</p> 			</td> 			<td> 			<p>São Caetano do Sul</p> 			</td> 			<td> 			<p>21.259,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354980</p> 			</td> 			<td> 			<p>São José do Rio Preto</p> 			</td> 			<td> 			<p>67.941,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354990</p> 			</td> 			<td> 			<p>São José dos Campos</p> 			</td> 			<td> 			<p>110.921,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355030</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 			<td> 			<p>1.893.639,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355220</p> 			</td> 			<td> 			<p>Sorocaba</p> 			</td> 			<td> 			<p>102.780,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355240</p> 			</td> 			<td> 			<p>Sumaré</p> 			</td> 			<td> 			<p>44.335,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355280</p> 			</td> 			<td> 			<p>Taboão da Serra</p> 			</td> 			<td> 			<p>44.612,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355410</p> 			</td> 			<td> 			<p>Taubaté</p> 			</td> 			<td> 			<p>47.522,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor total:</p> 			</td> 			<td> 			<p>6.129.140,98</p> 			</td> 		</tr> 	</tbody> </table>
+| ANEXO |  |  |
+| --- | --- | --- |
+| IBGE | Ente Federado | Valor (R$): |
+| 350000 | SES/SP | 2.000.000,00 |
+| 350410 | Atibaia | 20.889,62 |
+| 350570 | Barueri | 45.398,14 |
+| 350850 | Caçapava | 13.699,20 |
+| 350900 | Caieiras | 15.307,57 |
+| 350950 | Campinas | 192.425,41 |
+| 351060 | Carapicuíba | 67.020,81 |
+| 351380 | Diadema | 70.319,20 |
+| 351500 | Embu das Artes | 44.509,85 |
+| 351520 | Estrela d'Oeste | 1.172,67 |
+| 351550 | Fernandópolis | 8.692,37 |
+| 351630 | Francisco Morato | 29.191,63 |
+| 351880 | Guarulhos | 216.689,90 |
+| 351907 | Hortolândia | 37.126,50 |
+| 352050 | Indaiatuba | 34.909,80 |
+| 352230 | Itapetininga | 25.361,76 |
+| 352310 | Itaquaquecetuba | 60.062,19 |
+| 352480 | Jales | 6.754,20 |
+| 352590 | Jundiaí | 60.615,58 |
+| 352850 | Mairiporã | 13.556,65 |
+| 352940 | Mauá | 76.414,56 |
+| 353060 | Mogi das Cruzes | 65.966,62 |
+| 353440 | Osasco | 115.082,58 |
+| 353760 | Peruíbe | 8.519,40 |
+| 353800 | Pindamonhangaba | 24.470,40 |
+| 354100 | Praia Grande | 74.138,44 |
+| 354330 | Ribeirão Pires | 18.925,23 |
+| 354340 | Ribeirão Preto | 107.070,41 |
+| 354410 | Rio Grande da Serra | 7.974,61 |
+| 354780 | Santo André | 108.482,67 |
+| 354850 | Santos | 94.892,53 |
+| 354870 | São Bernardo do Campo | 130.487,19 |
+| 354880 | São Caetano do Sul | 21.259,58 |
+| 354980 | São José do Rio Preto | 67.941,25 |
+| 354990 | São José dos Campos | 110.921,56 |
+| 355030 | São Paulo | 1.893.639,98 |
+| 355220 | Sorocaba | 102.780,43 |
+| 355240 | Sumaré | 44.335,82 |
+| 355280 | Taboão da Serra | 44.612,51 |
+| 355410 | Taubaté | 47.522,16 |
+| Valor total: | 6.129.140,98 |  |

@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>FORTALEZA AGRO MERCANTIL LTDA</p> </td> <td> <p>05.735.193/0007-38</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 57 | FORTALEZA AGRO MERCANTIL LTDA | 05.735.193/0007-38 |
 
 ”.
 

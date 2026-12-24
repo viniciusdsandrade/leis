@@ -31,7 +31,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Mato
 
 “
 
-<table><tbody><tr><td colspan="7"> <p><strong>Unidade Federada: MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2"> <p>TIPO DE ETANOL</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> <td rowspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td rowspan="2"> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>EAC</p> </td> <td> <p>EHC</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>MS</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>37216363000250</p> </td> <td> <p>283226579</p> </td> <td> <p>ENERGÉTICA SANTA HELENA S/A EM RECUPERAÇÃO JUDICIAL</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>Unidade Federada: MATO GROSSO DO SUL</strong></td></tr>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">UF</td><td colspan="2">TIPO DE ETANOL</td><td rowspan="2">CNPJ</td><td rowspan="2">INSCRIÇÃO ESTADUAL</td><td rowspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>EAC</td><td>EHC</td></tr>
+<tr><td>12</td><td>MS</td><td>SIM</td><td>SIM</td><td>37216363000250</td><td>283226579</td><td>ENERGÉTICA SANTA HELENA S/A EM RECUPERAÇÃO JUDICIAL</td></tr>
+</table>
 
 ”.
 

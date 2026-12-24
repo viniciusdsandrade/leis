@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62246/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62246/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62246"
-sha256_texto: "19e3f8e4634c7fea4081ab9e503e85bfb8bd96c9eb66b611866049676dccd19f"
+sha256_texto: "68bed1701261a34d97160abc9a884d0e09c3e09a387e821b052f0c1a067a05ae"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 40, de 16 de março de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHOKR  			COMÉRCIO DE ELETRO ELETRÔNICOS LTDA</p>  		</td>  		<td>  			<p>02.410.411/0001-80</p>  		</td>  		<td>  			<p>19515.720940/2014-51</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| CHOKR COMÉRCIO DE ELETRO ELETRÔNICOS LTDA | 02.410.411/0001-80 | 19515.720940/2014-51 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 68, de 23 de dezembro de 2014, publicado no DOU nº 251, de 29 de dezembro de 2014, pág.44, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

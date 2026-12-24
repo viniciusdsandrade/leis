@@ -29,7 +29,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda da Bahi
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>BA</p> </td> <td> <p>42.150.391/0001-70</p> </td> <td> <p>001.027.389</p> </td> <td> <p>BRASKEM S/A.</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>BA</p> </td> <td> <p>42.150.391/0017-38</p> </td> <td> <p>001.377.354</p> </td> <td> <p>BRASKEM S/A.</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>BA</p> </td> <td> <p>42.150.391/0032-77</p> </td> <td> <p>073.927.916</p> </td> <td> <p>BRASKEM S/A.</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>BA</p> </td> <td> <p>42.150.391/0030-05</p> </td> <td> <p>069.512.867</p> </td> <td> <p>BRASKEM S/A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>21</td><td>BA</td><td>42.150.391/0001-70</td><td>001.027.389</td><td>BRASKEM S/A.</td></tr>
+<tr><td>22</td><td>BA</td><td>42.150.391/0017-38</td><td>001.377.354</td><td>BRASKEM S/A.</td></tr>
+<tr><td>23</td><td>BA</td><td>42.150.391/0032-77</td><td>073.927.916</td><td>BRASKEM S/A.</td></tr>
+<tr><td>24</td><td>BA</td><td>42.150.391/0030-05</td><td>069.512.867</td><td>BRASKEM S/A.</td></tr>
+</table>
 
 ”.
 

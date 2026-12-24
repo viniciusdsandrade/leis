@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CPN</p></td><td><p>Nº DE QUARTOS PPP</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL GERAL DE SAO MATEUS SAO PAULO</p></td><td><p>2077493</p></td><td><p>ESTADUAL</p></td><td><p>14856</p></td><td><p>INTRA-HOSPITALAR TIPO II</p></td><td><p>5</p></td><td><p>14.19 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA-HOSPITALAR TIPO II 5PPP</p></td><td><p>840.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CPN | Nº DE QUARTOS PPP | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350000 | SÃO PAULO | HOSPITAL GERAL DE SAO MATEUS SAO PAULO | 2077493 | ESTADUAL | 14856 | INTRA-HOSPITALAR TIPO II | 5 | 14.19 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA-HOSPITALAR TIPO II 5PPP | 840.000,00 |

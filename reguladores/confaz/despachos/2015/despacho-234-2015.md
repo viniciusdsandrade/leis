@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>COMPUFOUR SOFTWARE LTDA</p> </td> <td> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2162015, nome: Clipp Store, versão: 2016, código MD-5:</p> <p>2D6D1D58169B5A0EC65F6C073FC8AE4F *FISCAL</p> </td> </tr><tr><td> <p>COMPUFOUR SOFTWARE LTDA</p> </td> <td> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2172015, nome: Clipp Cheff, versão: 2016, código MD-5:</p> <p>8A54C9E2901BFACB467CAE83392B7358 *FISCAL</p> </td> </tr><tr><td> <p>COMPUFOUR SOFTWARE LTDA</p> </td> <td> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2182015, nome: Clipp Service, versão: 2016, código MD-5:</p> <p>735819503392E78DCE91E993DAA69A4E *FISCAL</p> </td> </tr><tr><td> <p>PANICO E MASSARICO SISTEMAS LTDA</p> </td> <td> <p>17.580.237/0001-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2282015, nome: Pegasus LP - Gerenciamento Comercial, versão: 2.0, código MD-5:</p> <p>63B13EC5F2ECEA953CE3ADA95FE5F785 *PEGASUS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMPUFOUR SOFTWARE LTDA | 00.445.335/0001-13 | Laudo de Análise Funcional PAF-ECF número: POL2162015, nome: Clipp Store, versão: 2016, código MD-5:<br>2D6D1D58169B5A0EC65F6C073FC8AE4F \*FISCAL |
+| COMPUFOUR SOFTWARE LTDA | 00.445.335/0001-13 | Laudo de Análise Funcional PAF-ECF número: POL2172015, nome: Clipp Cheff, versão: 2016, código MD-5:<br>8A54C9E2901BFACB467CAE83392B7358 \*FISCAL |
+| COMPUFOUR SOFTWARE LTDA | 00.445.335/0001-13 | Laudo de Análise Funcional PAF-ECF número: POL2182015, nome: Clipp Service, versão: 2016, código MD-5:<br>735819503392E78DCE91E993DAA69A4E \*FISCAL |
+| PANICO E MASSARICO SISTEMAS LTDA | 17.580.237/0001-91 | Laudo de Análise Funcional PAF-ECF número: POL2282015, nome: Pegasus LP - Gerenciamento Comercial, versão: 2.0, código MD-5:<br>63B13EC5F2ECEA953CE3ADA95FE5F785 \*PEGASUS |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>WIEBBELLING KW INFORMTICA LTDA</p> </td> <td> <p>03.995.946/0001-23</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0242015, nome: PoSKW, versão: 5.00.01, código MD-5:</p> <p>3a5100ce6e2cfc3f777ed43e4f2a66f5</p> <p>*pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WIEBBELLING KW INFORMTICA LTDA | 03.995.946/0001-23 | Laudo de Análise Funcional PAF-ECF número: PRS0242015, nome: PoSKW, versão: 5.00.01, código MD-5:<br>3a5100ce6e2cfc3f777ed43e4f2a66f5<br>\*pdv |
 
 3\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SISGRI SISTEMAS DE GESTÃO LTDA.</p> </td> <td> <p>02.435.301/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0032015R02, nome: SISGRI AGRIBUSINESS - PONTO DE VENDAS, versão: 3.5.17.2, código MD-5:</p> <p>69878722b61836d8feeef9cff95c358b</p> <p>*SAgrVecf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SISGRI SISTEMAS DE GESTÃO LTDA. | 02.435.301/0001-73 | Laudo de Análise Funcional PAF-ECF número: UFG0032015R02, nome: SISGRI AGRIBUSINESS - PONTO DE VENDAS, versão: 3.5.17.2, código MD-5:<br>69878722b61836d8feeef9cff95c358b<br>\*SAgrVecf |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

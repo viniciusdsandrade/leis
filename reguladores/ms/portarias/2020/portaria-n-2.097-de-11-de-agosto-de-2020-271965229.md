@@ -57,12 +57,23 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — Município com adequação de ESFR
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>ESFR</p></td></tr><tr><td rowspan="1" colspan="1"><p>PA</p></td><td rowspan="1" colspan="1"><p>1502509</p></td><td rowspan="1" colspan="1"><p>Chaves</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr><tr><td rowspan="1" colspan="3"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>ESFR</td></tr>
+<tr><td>PA</td><td>1502509</td><td>Chaves</td><td>2</td></tr>
+<tr><td colspan="3">TOTAL</td><td>2</td></tr>
+</table>
 
 ## ANEXO II — Embarcação de pequeno porte e Unidades de Apoio das ESFR
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>INE da ESFR</p></td><td rowspan="1" colspan="1"><p>Quantidade de Unidade de Apoio</p></td><td rowspan="1" colspan="1"><p>Quantidade de Embarcação</p></td></tr><tr><td rowspan="1" colspan="1"><p>PA</p></td><td rowspan="1" colspan="1"><p>1502509</p></td><td rowspan="1" colspan="1"><p>Chaves</p></td><td rowspan="1" colspan="1"><p>0001609602</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>4</p></td></tr><tr><td rowspan="1" colspan="1"><p>PA</p></td><td rowspan="1" colspan="1"><p>1502509</p></td><td rowspan="1" colspan="1"><p>Chaves</p></td><td rowspan="1" colspan="1"><p>0001528068</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Quantidade de Unidade de Apoio | Quantidade de Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| PA | 1502509 | Chaves | 0001609602 | 4 | 4 |
+| PA | 1502509 | Chaves | 0001528068 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima das ESFR
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>INE da ESFR</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Agente Comunitário de Saúde</p></td><td rowspan="1" colspan="1"><p>Microscopista</p></td><td rowspan="1" colspan="1"><p>Auxiliar ou Técnico de Enfermagem</p></td><td rowspan="1" colspan="1"><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td rowspan="1" colspan="1"><p>Profissional de nível superior</p></td></tr><tr><td rowspan="1" colspan="1"><p>PA</p></td><td rowspan="1" colspan="1"><p>1502509</p></td><td rowspan="1" colspan="1"><p>0001609602</p></td><td rowspan="1" colspan="1"><p>Chaves</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr><tr><td rowspan="1" colspan="1"><p>PA</p></td><td rowspan="1" colspan="1"><p>1502509</p></td><td rowspan="1" colspan="1"><p>0001528068</p></td><td rowspan="1" colspan="1"><p>Chaves</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr></table>
+| UF | IBGE | INE da ESFR | Município | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1502509 | 0001609602 | Chaves | 0 | 0 | 4 | 1 | 2 |
+| PA | 1502509 | 0001528068 | Chaves | 0 | 0 | 4 | 1 | 2 |

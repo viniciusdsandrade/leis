@@ -33,7 +33,9 @@ Considerando as documentações apresentadas pelo Municípios de CAPANEMA/PR cit
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>Capanema</p></td><td><p>410450</p></td><td><p>CAPS I</p></td><td><p>7463685</p></td><td><p>RSM-RSME</p></td><td><p>09.157.931/0001-72</p></td><td><p>Municipal</p></td><td><p>3581</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Capanema | 410450 | CAPS I | 7463685 | RSM-RSME | 09.157.931/0001-72 | Municipal | 3581 | 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 339.660,00 (trezentos e trinta e nove mil, seiscentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Paraná e Município de Capanema.
 

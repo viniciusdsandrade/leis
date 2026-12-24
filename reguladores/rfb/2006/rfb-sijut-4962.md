@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4962/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4962/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4962"
-sha256_texto: "5e3150476162ccf9bcb430c21af3fdf3cecc0fe4c3e772fe26bfc9e12637ef85"
+sha256_texto: "12f3f1fca8432a3401fc8675c910368d58fea595cd2dc61a76b2980c18b38da0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 55, de 27 de novembro de 2006
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: escolar Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (Total Flex - gasolina/álcool) Cilindradas: 1390 cm³ Marca: VW Fabricante: Volkswagen do Brasil Indústria de Veículos Ltda. Ano/modelo: 2007 Nome do veículo: Kombi Versão: lotação Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (Total Flex - gasolina/álcool) Cilindradas: 1390 cm³ Marca: VW Fabricante: Volkswagen do Brasil Indústria de Veículos Ltda. Ano/modelo: 2007
 
-<table>   <tbody><tr>    <td>     <p>Nome do veículo: Kombi</p>    <p>Versão: escolar</p>    <p>Capacidade de transporte:    15 (quinze) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por    centelha (Total Flex - gasolina/álcool)</p>    <p>Cilindradas: 1390 cm³</p>    <p>Marca: VW</p>     <p>Fabricante: Volkswagen do    Brasil Indústria de Veículos Ltda.</p>    <p>Ano/modelo: 2007</p>    </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Kombi</p>     <p>Versão: lotação</p>    <p>Capacidade de transporte:    12 (doze) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por    centelha (Total Flex - gasolina/álcool)</p>    <p>Cilindradas: 1390 cm³</p>    <p>Marca: VW</p>    <p>Fabricante: Volkswagen do    Brasil Indústria de Veículos Ltda.</p>     <p>Ano/modelo: 2007</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Kombi
+
+Versão: escolar
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (Total Flex - gasolina/álcool)
+
+Cilindradas: 1390 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Ltda.
+
+Ano/modelo: 2007
+
+Nome do veículo: Kombi
+
+Versão: lotação
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (Total Flex - gasolina/álcool)
+
+Cilindradas: 1390 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Ltda.
+
+Ano/modelo: 2007

@@ -27,7 +27,9 @@ Considerando a avaliação do Departamento de Economia da Saúde, Investimentos 
 
 **Art. 1º** Fica alterado na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do Sistema Único de Saúde (SUS), o valor do procedimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>CÓDIGO DO PROCEDIMENTO</p></td><td><p>PROCEDIMENTO</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>07.02.09.001-8</p></td><td><p>Prótese de aço-teflon</p></td><td><p>1.135,55</p></td></tr></table>
+| CÓDIGO DO PROCEDIMENTO | PROCEDIMENTO | VALOR R$ |
+| --- | --- | --- |
+| 07.02.09.001-8 | Prótese de aço-teflon | 1.135,55 |
 
 **Art. 2º** Fica estabelecido recurso do bloco de custeio das ações e serviços públicos de saúde - Grupo de Atenção de Média e Alta complexidade ambulatorial e hospitalar, a ser incorporado ao limite financeiro dos estados, do Distrito Federal e dos municípios, no montante anual de R$ 526.362,44 (quinhentos e vinte seis mil trezentos e sessenta e dois reais e quarenta e quatro centavos).
 
@@ -43,4 +45,45 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. GESTOR</p></td><td><p>GESTOR</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIO</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>AL Total</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>GESTAO ESTADUAL BAHIA</p></td><td><p>R$ 45.342,08</p></td></tr><tr><td><p>BA Total</p></td><td><p>R$ 45.342,08</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>R$ 11.828,37</p></td></tr><tr><td><p>CE Total</p></td><td><p>R$ 11.828,37</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>GESTAO DISTRITO FEDERAL</p></td><td><p>R$ 22.671,04</p></td></tr><tr><td><p>DF Total</p></td><td><p>R$ 22.671,04</p></td></tr><tr><td><p>ES</p></td><td><p>320000</p></td><td><p>GESTAO ESTADUAL ESPIRITO SANTO</p></td><td><p>R$ 1.971,39</p></td></tr><tr><td><p>ES Total</p></td><td><p>R$ 1.971,39</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>GOIANIA</p></td><td><p>R$ 13.799,76</p></td></tr><tr><td><p>GO Total</p></td><td><p>R$ 13.799,76</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td><p>R$ 35.485,11</p></td></tr><tr><td></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>R$ 5.914,18</p></td></tr><tr><td></td><td><p>316720</p></td><td><p>SETE LAGOAS</p></td><td><p>R$ 5.914,18</p></td></tr><tr><td><p>MG Total</p></td><td><p>R$ 47.313,48</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>R$ 8.871,28</p></td></tr><tr><td><p>MS Total</p></td><td><p>R$ 8.871,28</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOAO PESSOA</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>PB Total</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>R$ 10.842,67</p></td></tr><tr><td><p>PI Total</p></td><td><p>R$ 10.842,67</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>GESTAO ESTADUAL PARANA</p></td><td><p>R$ 5.914,18</p></td></tr><tr><td></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>PR Total</p></td><td><p>R$ 6.899,88</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td><p>R$ 15.771,16</p></td></tr><tr><td><p>RJ Total</p></td><td><p>R$ 15.771,16</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>RN Total</p></td><td><p>R$ 985,70</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>CANOAS</p></td><td><p>R$ 8.871,28</p></td></tr><tr><td></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td><p>R$ 88.712,77</p></td></tr><tr><td><p>RS Total</p></td><td><p>R$ 97.584,05</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>GESTAO ESTADUAL SANTA CATARINA</p></td><td><p>R$ 8.871,28</p></td></tr><tr><td><p>SC Total</p></td><td><p>R$ 8.871,28</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>GESTAO ESTADUAL SÃO PAULO</p></td><td><p>R$ 204.039,37</p></td></tr><tr><td></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>R$ 985,70</p></td></tr><tr><td></td><td><p>352690</p></td><td><p>LIMEIRA</p></td><td><p>R$ 7.885,58</p></td></tr><tr><td></td><td><p>355220</p></td><td><p>SOROCABA</p></td><td><p>R$ 18.728,25</p></td></tr><tr><td><p>SP Total</p></td><td><p>R$ 231.638,90</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>R$ 526.362,44</p></td></tr></table>
+| UF | CÓD. GESTOR | GESTOR | VALOR ANUAL |
+| --- | --- | --- | --- |
+| AL | 270430 | MACEIO | R$ 985,70 |
+| AL Total | R$ 985,70 |  |  |
+| BA | 290000 | GESTAO ESTADUAL BAHIA | R$ 45.342,08 |
+| BA Total | R$ 45.342,08 |  |  |
+| CE | 230440 | FORTALEZA | R$ 11.828,37 |
+| CE Total | R$ 11.828,37 |  |  |
+| DF | 530000 | GESTAO DISTRITO FEDERAL | R$ 22.671,04 |
+| DF Total | R$ 22.671,04 |  |  |
+| ES | 320000 | GESTAO ESTADUAL ESPIRITO SANTO | R$ 1.971,39 |
+| ES Total | R$ 1.971,39 |  |  |
+| GO | 520870 | GOIANIA | R$ 13.799,76 |
+| GO Total | R$ 13.799,76 |  |  |
+| MG | 310620 | BELO HORIZONTE | R$ 35.485,11 |
+|  | 313130 | IPATINGA | R$ 5.914,18 |
+|  | 316720 | SETE LAGOAS | R$ 5.914,18 |
+| MG Total | R$ 47.313,48 |  |  |
+| MS | 500270 | CAMPO GRANDE | R$ 8.871,28 |
+| MS Total | R$ 8.871,28 |  |  |
+| PB | 250750 | JOAO PESSOA | R$ 985,70 |
+| PB Total | R$ 985,70 |  |  |
+| PI | 221100 | TERESINA | R$ 10.842,67 |
+| PI Total | R$ 10.842,67 |  |  |
+| PR | 410000 | GESTAO ESTADUAL PARANA | R$ 5.914,18 |
+|  | 410690 | CURITIBA | R$ 985,70 |
+| PR Total | R$ 6.899,88 |  |  |
+| RJ | 330455 | RIO DE JANEIRO | R$ 15.771,16 |
+| RJ Total | R$ 15.771,16 |  |  |
+| RN | 240810 | NATAL | R$ 985,70 |
+| RN Total | R$ 985,70 |  |  |
+| RS | 430460 | CANOAS | R$ 8.871,28 |
+|  | 431490 | PORTO ALEGRE | R$ 88.712,77 |
+| RS Total | R$ 97.584,05 |  |  |
+| SC | 420000 | GESTAO ESTADUAL SANTA CATARINA | R$ 8.871,28 |
+| SC Total | R$ 8.871,28 |  |  |
+| SP | 350000 | GESTAO ESTADUAL SÃO PAULO | R$ 204.039,37 |
+|  | 351880 | GUARULHOS | R$ 985,70 |
+|  | 352690 | LIMEIRA | R$ 7.885,58 |
+|  | 355220 | SOROCABA | R$ 18.728,25 |
+| SP Total | R$ 231.638,90 |  |  |
+| TOTAL GERAL | R$ 526.362,44 |  |  |

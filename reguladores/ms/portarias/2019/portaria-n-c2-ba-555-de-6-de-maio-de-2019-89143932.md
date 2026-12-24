@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado de São Paulo fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>3.949.422.175,91</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>5.143.044.492,21</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9.092.466.668,10</p></td></tr></table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 3.949.422.175,91 |
+| Fundos Municipais de Saúde | 5.143.044.492,21 |
+| TOTAL | 9.092.466.668,10 |
 
 **§ 2º** O Estado e os Municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br
 

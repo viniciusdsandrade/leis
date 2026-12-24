@@ -27,4 +27,6 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTES APROVADOS SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>231120210790629</p></td>      <td rowspan="1" colspan="1"><p>VICTORIA RODRIGUES SCHAFER</p></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 231120210790629 | VICTORIA RODRIGUES SCHAFER |

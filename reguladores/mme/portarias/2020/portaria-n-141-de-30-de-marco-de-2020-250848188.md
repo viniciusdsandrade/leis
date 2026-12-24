@@ -165,12 +165,46 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: André Luiz Balestero</p></td><td><p>CPF: 005.012.709-81</p></td></tr><tr><td><p>Responsável técnico: André Luiz Balestero</p></td><td><p>CPF: 005.012.709-81</p></td></tr><tr><td><p>Contador: Ronaldo Bosco Soares</p></td><td><p>CPF: 604.517.001-63</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>123.723.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>30.931.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>154.654.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>117.661.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>30.915.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>148.576.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 20 de dezembro de 2022 a 20 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: André Luiz Balestero | CPF: 005.012.709-81 |
+| Responsável técnico: André Luiz Balestero | CPF: 005.012.709-81 |
+| Contador: Ronaldo Bosco Soares | CPF: 604.517.001-63 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 123.723.000,00 |
+| Serviços | 30.931.000,00 |
+| Outros | 0,00 |
+| Total (1) | 154.654.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 117.661.000,00 |
+| Serviços | 30.915.000,00 |
+| Outros | 0,00 |
+| Total (2) | 148.576.000,00 |
+| Período de execução do projeto: De 20 de dezembro de 2022 a 20 de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Copel Geração e Transmissão S.A.</p><p>Cutia Empreendimentos Eólicos S.A.</p></td><td><p>CNPJ</p><p>04.370.282/0001-70</p><p>10.979.076/0001-64</p></td><td><p>Participação</p><p>99,90%</p><p>0,10%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Copel Geração e Transmissão S.A.<br>Cutia Empreendimentos Eólicos S.A. | CNPJ<br>04.370.282/0001-70<br>10.979.076/0001-64 | Participação<br>99,90%<br>0,10% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Jandaíra II</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>832.132</p></td><td><p>9.395.017</p></td></tr><tr><td><p>2</p></td><td><p>832.301</p></td><td><p>9.395.141</p></td></tr><tr><td><p>3</p></td><td><p>832.383</p></td><td><p>9.395.534</p></td></tr><tr><td><p>4</p></td><td><p>832.452</p></td><td><p>9.395.854</p></td></tr><tr><td><p>5</p></td><td><p>831.465</p></td><td><p>9.395.431</p></td></tr><tr><td><p>6</p></td><td><p>831.605</p></td><td><p>9.395.834</p></td></tr><tr><td><p>7</p></td><td><p>831.799</p></td><td><p>9.396.155</p></td></tr><tr><td><p>8</p></td><td><p>832.090</p></td><td><p>9.396.431</p></td></tr><tr><td><p>9</p></td><td><p>831.013</p></td><td><p>9.395.977</p></td></tr><tr><td><p>10</p></td><td><p>831.083</p></td><td><p>9.396.336</p></td></tr><tr><td><p>11</p></td><td><p>831.204</p></td><td><p>9.396.600</p></td></tr><tr><td><p>12</p></td><td><p>831.401</p></td><td><p>9.396.792</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Jandaíra II |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 832.132 | 9.395.017 |
+| 2 | 832.301 | 9.395.141 |
+| 3 | 832.383 | 9.395.534 |
+| 4 | 832.452 | 9.395.854 |
+| 5 | 831.465 | 9.395.431 |
+| 6 | 831.605 | 9.395.834 |
+| 7 | 831.799 | 9.396.155 |
+| 8 | 832.090 | 9.396.431 |
+| 9 | 831.013 | 9.395.977 |
+| 10 | 831.083 | 9.396.336 |
+| 11 | 831.204 | 9.396.600 |
+| 12 | 831.401 | 9.396.792 |

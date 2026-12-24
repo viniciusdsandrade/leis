@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>MIRACATU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MIRACATU</p></td><td><p>36000230131201800</p></td><td><p>17990007</p></td><td><p>190.000,00</p></td><td><p>190.000,00</p></td><td><p>10122201545250035</p></td></tr><tr><td><p>TO</p></td><td><p>ESPERANTINA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000226955201800</p></td><td><p>23590008</p></td><td><p>500.000,00</p></td><td><p>500.000,00</p></td><td><p>10122201545250017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>690.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | MIRACATU | FUNDO MUNICIPAL DE SAUDE DE MIRACATU | 36000230131201800 | 17990007 | 190.000,00 | 190.000,00 | 10122201545250035 |
+| TO | ESPERANTINA | FUNDO MUNICIPAL DE SAUDE | 36000226955201800 | 23590008 | 500.000,00 | 500.000,00 | 10122201545250017 |
+| TOTAL | 2 PROPOSTAS |  | 690.000,00 |  |  |  |  |

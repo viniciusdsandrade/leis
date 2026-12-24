@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59336/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59336"
-sha256_texto: "36f91b686d0748d6c28c9b7ce3bf23b6742eda7ea428d143d46ee395c1eeae14"
+sha256_texto: "de570f633aa83d1965cb8ac4ae640c50ce2a48d5eaf4e08d094fcf97f50806c6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 161, de 10 de dezembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONDOMÍNIO  			EDIFÍCIO DANTE ALIGHIERI</p>  		</td>  		<td>  			<p>68.731.678/0001-88</p>  		</td>  		<td>  			<p>10980.000636/2003-70</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CONDOMÍNIO EDIFÍCIO DANTE ALIGHIERI | 68.731.678/0001-88 | 10980.000636/2003-70 |
 
 ARTHUR CEZAR ROCHA CAZELLA

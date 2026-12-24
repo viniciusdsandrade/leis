@@ -99,7 +99,53 @@ PARTE 4
 
 "4.1.4.1 ..................................................................................................................................................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>P801 INSTRUÇÃO PARA EMBALAGEM P801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Esta instrução se aplica aos números ONU 2794, 2795 ou 3028 e a baterias usadas nº ONU 2800.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São permitidas as embalagens a seguir, desde que as disposições gerais dos itens 4.1.1, 4.1.1.2, 4.1.1.6 e 4.1.3 sejam atendidas:</p><p>(1) Embalagens externas rígidas, grades de madeira ou paletes.</p><p>Adicionalmente, as seguintes condições devem ser atendidas:</p><p>1. As baterias sujeitas a empilhamento devem estar acondicionadas de maneira adequada, em vários níveis, separados por camadas de material não condutor elétrico;</p><p>2. Os terminais das baterias não devem em caso algum suportar o peso de outros elementos que lhe estejam sobrepostos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. As baterias devem ser embaladas ou acondicionadas de modo a impedir qualquer movimento acidental;</p><p>4. As baterias não devem vazar em condições normais de transporte ou devem ser tomadas medidas apropriadas para evitar a liberação de eletrólito do volume (por exemplo, embalagem individual das baterias ou outros métodos igualmente eficazes); e</p><p>5. As baterias devem estar protegidas contra os curto-circuitos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) Para o transporte de baterias usada, podem ser utilizadas caixas de aço inoxidável ou de material plástico rígido;</p><p>Adicionalmente, as seguintes condições devem ser atendidas:</p><p>1. As caixas devem ser resistentes aos eletrólitos contidos nas baterias;</p><p>2. As caixas não podem ser enchidas a uma altura maior do que a altura de suas laterais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. As partes externas das caixas devem estar livres de resíduos de eletrólitos contidos nas baterias;</p><p>4. Não pode haver vazamento de eletrólitos das caixas em condições normais de transporte;</p><p>5. Medidas devem ser tomadas para garantir que as caixas cheias não percam seu conteúdo; e</p><p>6. Medidas devem ser tomadas para evitar curto-circuito (por exemplo, baterias descarregadas, proteção individual nos terminais das baterias, etc.).</p><p>7. As caixas para as baterias devem estar cobertas ou serem transportadas em veículos ou contentores fechados ou cobertos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exigências Adicionais:</p><p>1. As baterias devem ser protegidas contra curtos-circuitos.</p><p>2. Baterias empilhadas devem ser adequadamente presas em camadas separadas por uma camada de material não-condutor.</p><p>3. Os terminais das baterias não devem suportar o peso de outros elementos sobre eles.</p><p>4. As baterias devem ser embaladas ou fixadas para evitar movimento acidental.</p></td>     </tr>    </tbody>   </table>
+P801 INSTRUÇÃO PARA EMBALAGEM P801
+
+Esta instrução se aplica aos números ONU 2794, 2795 ou 3028 e a baterias usadas nº ONU 2800.
+
+São permitidas as embalagens a seguir, desde que as disposições gerais dos itens 4.1.1, 4.1.1.2, 4.1.1.6 e 4.1.3 sejam atendidas:
+
+(1) Embalagens externas rígidas, grades de madeira ou paletes.
+
+Adicionalmente, as seguintes condições devem ser atendidas:
+
+1. As baterias sujeitas a empilhamento devem estar acondicionadas de maneira adequada, em vários níveis, separados por camadas de material não condutor elétrico;
+
+2. Os terminais das baterias não devem em caso algum suportar o peso de outros elementos que lhe estejam sobrepostos;
+
+3. As baterias devem ser embaladas ou acondicionadas de modo a impedir qualquer movimento acidental;
+
+4. As baterias não devem vazar em condições normais de transporte ou devem ser tomadas medidas apropriadas para evitar a liberação de eletrólito do volume (por exemplo, embalagem individual das baterias ou outros métodos igualmente eficazes); e
+
+5. As baterias devem estar protegidas contra os curto-circuitos.
+
+(2) Para o transporte de baterias usada, podem ser utilizadas caixas de aço inoxidável ou de material plástico rígido;
+
+Adicionalmente, as seguintes condições devem ser atendidas:
+
+1. As caixas devem ser resistentes aos eletrólitos contidos nas baterias;
+
+2. As caixas não podem ser enchidas a uma altura maior do que a altura de suas laterais;
+
+3. As partes externas das caixas devem estar livres de resíduos de eletrólitos contidos nas baterias;
+
+4. Não pode haver vazamento de eletrólitos das caixas em condições normais de transporte;
+
+5. Medidas devem ser tomadas para garantir que as caixas cheias não percam seu conteúdo; e
+
+6. Medidas devem ser tomadas para evitar curto-circuito (por exemplo, baterias descarregadas, proteção individual nos terminais das baterias, etc.).
+
+7. As caixas para as baterias devem estar cobertas ou serem transportadas em veículos ou contentores fechados ou cobertos.
+
+Exigências Adicionais:
+
+1. As baterias devem ser protegidas contra curtos-circuitos.
+
+2. Baterias empilhadas devem ser adequadamente presas em camadas separadas por uma camada de material não-condutor.
+
+3. Os terminais das baterias não devem suportar o peso de outros elementos sobre eles.
+
+4. As baterias devem ser embaladas ou fixadas para evitar movimento acidental.
 
 ........................................................................................................................................................................................................................................................................" (NR)
 
@@ -127,15 +173,26 @@ RELAÇÃO DE PRODUTOS PERIGOSOS
 
 .................................................................................................................................................................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1197</p></td>      <td rowspan="1" colspan="1"><p>EXTRATOS, LÍQUIDOS para aromas e fragrâncias</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>333</p></td>      <td rowspan="1" colspan="1"><p>5 L</p></td>      <td rowspan="1" colspan="1"><p>P001</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>T4</p></td>      <td rowspan="1" colspan="1"><p>TP1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>IBC02</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TP8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>223</p></td>      <td rowspan="1" colspan="1"><p>1000</p></td>      <td rowspan="1" colspan="1"><p>5 L</p></td>      <td rowspan="1" colspan="1"><p>P001</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>T2</p></td>      <td rowspan="1" colspan="1"><p>TP1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>IBC03</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LP01</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| 1197 | EXTRATOS, LÍQUIDOS para aromas e fragrâncias | 3 | 33 | II |  | 333 | 5 L | P001 | T4 | TP1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  | IBC02 |  | TP8 |
+|  |  | 3 | 30 | III | 223 | 1000 | 5 L | P001 | T2 | TP1 |
+|  |  |  |  |  |  |  |  | IBC03 |  |  |
+|  |  |  |  |  |  |  |  | LP01 |  |  |
 
 .................................................................................................................................................................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1856</p></td>      <td rowspan="1" colspan="1"><p>TRAPOS, OLEOSOS</p></td>      <td rowspan="1" colspan="1"><p>PRODUTO NÃO SUJEITO À REGULAMENTAÇÃO DO TRANSPORTE RODOVIÁRIO DE PRODUTOS PERIGOSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1857</p></td>      <td rowspan="1" colspan="1"><p>RESÍDUOS TÊXTEIS, ÚMIDOS</p></td>      <td rowspan="1" colspan="1"><p>PRODUTO NÃO SUJEITO À REGULAMENTAÇÃO DO TRANSPORTE RODOVIÁRIO DE PRODUTOS PERIGOSOS</p></td>     </tr>    </tbody>   </table>
+| 1856 | TRAPOS, OLEOSOS | PRODUTO NÃO SUJEITO À REGULAMENTAÇÃO DO TRANSPORTE RODOVIÁRIO DE PRODUTOS PERIGOSOS |
+| --- | --- | --- |
+| 1857 | RESÍDUOS TÊXTEIS, ÚMIDOS | PRODUTO NÃO SUJEITO À REGULAMENTAÇÃO DO TRANSPORTE RODOVIÁRIO DE PRODUTOS PERIGOSOS |
 
 ................................................................................................................................................................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2880</p></td>      <td rowspan="1" colspan="1"><p>HIPOCLORITO DE CÁLCIO, HIDRATADO, ou MISTURA DE HIPOCLORITO DE CÁLCIO, HIDRATADA com 5,5% ou mais e até 16% de água</p></td>      <td rowspan="1" colspan="1"><p>5.1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>314</p></td>      <td rowspan="1" colspan="1"><p>333</p></td>      <td rowspan="1" colspan="1"><p>1 kg</p></td>      <td rowspan="1" colspan="1"><p>P002</p></td>      <td rowspan="1" colspan="1"><p>PP85</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>322</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>IBC08</p></td>      <td rowspan="1" colspan="1"><p>B2, B4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5.1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>223</p></td>      <td rowspan="1" colspan="1"><p>1000</p></td>      <td rowspan="1" colspan="1"><p>5 kg</p></td>      <td rowspan="1" colspan="1"><p>P002</p></td>      <td rowspan="1" colspan="1"><p>PP85</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>314</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>IBC08</p></td>      <td rowspan="1" colspan="1"><p>B4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| 2880 | HIPOCLORITO DE CÁLCIO, HIDRATADO, ou MISTURA DE HIPOCLORITO DE CÁLCIO, HIDRATADA com 5,5% ou mais e até 16% de água | 5.1 | 50 | II | 314 | 333 | 1 kg | P002 | PP85 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 322 |  |  | IBC08 | B2, B4 |
+|  |  | 5.1 | 50 | III | 223 | 1000 | 5 kg | P002 | PP85 |
+|  |  |  |  |  | 314 |  |  | IBC08 | B4 |
 
 ..................................................................................................................................................................................................................................................................." (NR)
 

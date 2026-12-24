@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69659/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69659/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69659"
-sha256_texto: "d41eeaaa71f939290864db00b5b6209560d9ffc0f5f7e7939d847a195c4b6df8"
+sha256_texto: "da051a45b2f3c5abe692512fd361871f5c24a45803a89d17ea8adffc54bb6e5e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 71, de 18 de novembro de 2015
@@ -33,7 +33,14 @@ Endereço: RUA MORRO DA ESTRELA, SN, BAIRRO SÃO VICENTE – PARAMIRIM / BA – 
 
 Art. 2~~º~~ O presente Ato Declaratório autoriza o estabelecimento supracitado a adquirir selos de controle nos termos da IN RFB n~~º~~ 1432, de 2013, bem como discrimina abaixo a relação dos produtos informados à Delegacia da Receita Federal em Vitória da Conquista.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Produto</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Capacidade  				do recipiente</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cachaça  				Ouro</p>  			</td>  			<td>  				<p>Paramirim</p>  			</td>  			<td>  				<p>50  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cachaça  				Ouro</p>  			</td>  			<td>  				<p>Paramirim</p>  			</td>  			<td>  				<p>275   				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cachaça  				Ouro</p>  			</td>  			<td>  				<p>Paramirim</p>  			</td>  			<td>  				<p>670  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cachaça  				Prata</p>  			</td>  			<td>  				<p>Paramirim</p>  			</td>  			<td>  				<p>50  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cachaça  				Prata</p>  			</td>  			<td>  				<p>Paramirim</p>  			</td>  			<td>  				<p>275   				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cachaça  				Prata</p>  			</td>  			<td>  				<p>Paramirim</p>  			</td>  			<td>  				<p>670  				ml</p>  			</td>  		</tr>  	</table>
+| Produto | Marca Comercial | Capacidade do recipiente |
+| --- | --- | --- |
+| Cachaça Ouro | Paramirim | 50 ml |
+| Cachaça Ouro | Paramirim | 275 ml |
+| Cachaça Ouro | Paramirim | 670 ml |
+| Cachaça Prata | Paramirim | 50 ml |
+| Cachaça Prata | Paramirim | 275 ml |
+| Cachaça Prata | Paramirim | 670 ml |
 
 Art. 3~~º~~ O estabelecimento fica obrigado a comunicar a esta Delegacia as alterações verificadas nos elementos constantes do art. 4~~º~~ da IN RFB n~~º~~ 1432, de 2013, conforme dispõe o art. 9~~º~~ da referida Instrução Normativa.
 

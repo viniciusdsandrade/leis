@@ -23,7 +23,19 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no exercício d
 
 **Art. 1º** Fica alterada para dois por cento, por um período de doze meses, conforme quota e início de vigência discriminados na tabela abaixo, a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td><td><p>Início da vigência</p></td></tr><tr><td><p>8505.11.00</p></td><td><p>De metal</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 003 - Imã permanente de neodímio-ferro-boro (NdFeB) ou outra composição de metais de terras raras, para geração de campo magnético de alta performance, do tipo utilizado em motores e geradores</p></td><td><p>360.000 unidades</p></td><td><p>A partir de 27/05/2020</p></td></tr><tr><td><p>8535.90.00</p></td><td><p>- Outros</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A</p></td><td><p>500 unidades</p></td><td><p>A partir de 27/05/2020</p></td></tr><tr><td><p>2823.00.10</p></td><td><p>Tipo anatase</p></td><td><p>12.000 toneladas</p></td><td><p>A partir de 27/05/2020</p></td></tr><tr><td><p>3909.31.00</p></td><td><p>-- Poli (isocianato de fenil metileno) (MDI bruto, MDI polimérico)</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga</p></td><td><p>105.000 toneladas</p></td><td><p>A partir de 27/05/2020</p></td></tr><tr><td><p>1513.29.10</p></td><td><p>De amêndoa de palma (palmiste) (coconote)</p></td><td><p>224.785 toneladas</p></td><td><p>A partir de 27/05/2020</p></td></tr><tr><td><p>3302.90.90</p></td><td><p>Outras</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza</p></td><td><p>1.250 toneladas</p></td><td><p>A partir de 27/05/2020</p></td></tr><tr><td><p>5402.46.00</p></td><td><p>-- Outros, de poliésteres, parcialmente orientados</p></td><td><p>127.575 toneladas</p></td><td><p>A partir de 04/07/2020</p></td></tr></table>
+| NCM | Descrição | Quota | Início da vigência |
+| --- | --- | --- | --- |
+| 8505.11.00 | De metal |  |  |
+|  | Ex 003 - Imã permanente de neodímio-ferro-boro (NdFeB) ou outra composição de metais de terras raras, para geração de campo magnético de alta performance, do tipo utilizado em motores e geradores | 360.000 unidades | A partir de 27/05/2020 |
+| 8535.90.00 | - Outros |  |  |
+|  | Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A | 500 unidades | A partir de 27/05/2020 |
+| 2823.00.10 | Tipo anatase | 12.000 toneladas | A partir de 27/05/2020 |
+| 3909.31.00 | -- Poli (isocianato de fenil metileno) (MDI bruto, MDI polimérico) |  |  |
+|  | Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga | 105.000 toneladas | A partir de 27/05/2020 |
+| 1513.29.10 | De amêndoa de palma (palmiste) (coconote) | 224.785 toneladas | A partir de 27/05/2020 |
+| 3302.90.90 | Outras |  |  |
+|  | Ex 001 - Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza | 1.250 toneladas | A partir de 27/05/2020 |
+| 5402.46.00 | -- Outros, de poliésteres, parcialmente orientados | 127.575 toneladas | A partir de 04/07/2020 |
 
 **Art. 2º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

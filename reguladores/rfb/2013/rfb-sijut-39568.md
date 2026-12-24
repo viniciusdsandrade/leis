@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39568/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39568/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39568"
-sha256_texto: "04f373ca52b4ebfa0507b12414b2266fd2941f397c35385376003b5501a63038"
+sha256_texto: "1f10fdc908287877609a2eb60892d687e8ca4602cd57ece435654648322c6f30"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 14, de 8 de fevereiro de 2013
@@ -27,11 +27,25 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA E
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>FILME DE POLIPROPILENO    BIORIENTADO:</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>TRANSPARENTE PLANO OU    COEXTRUXADO </p>    </td>    <td>    <p>39202019 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>METALIZADO PLANO OU    COEXTRUSADO </p>    </td>    <td>    <p>39202019 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>METALIZADO/BRANCO PLANO OU    COEXTRUSADO </p>    </td>    <td>    <p>39202019 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>OPACO BRANCO PLANO OU    COEXTRUSADO </p>    </td>    <td>    <p>39202019 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>MATE PLANO OU COEXTRUSADO </p>    </td>    <td>    <p>39202019 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>PEROLA/BRANCO PLANO OU    COEXTRUSADO </p>    </td>    <td>    <p>39202019 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| FILME DE POLIPROPILENO BIORIENTADO: |  |  |
+| TRANSPARENTE PLANO OU COEXTRUXADO | 39202019 | 15% |
+| METALIZADO PLANO OU COEXTRUSADO | 39202019 | 15% |
+| METALIZADO/BRANCO PLANO OU COEXTRUSADO | 39202019 | 15% |
+| OPACO BRANCO PLANO OU COEXTRUSADO | 39202019 | 15% |
+| MATE PLANO OU COEXTRUSADO | 39202019 | 15% |
+| PEROLA/BRANCO PLANO OU COEXTRUSADO | 39202019 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Embalagem impressa    personalizada para produtos alimentícios, classificados nos capítulos da TIPI    (descritos abaixo) como: Biscoitos, snacks, café, sorvete, cereais, sache de    condimentos, sopa, caldo, em bobinas. </p>    </td>    <td rowspan="4">    <p>Embalagem para produtos    alimentícios </p>    </td>    <td>    <p>39219090 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>39201099 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>76071990 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Descrição do Produto</td><td>Finalidade</td><td>Código/TIPI</td><td>Alíquota</td></tr>
+<tr><td rowspan="4">Embalagem impressa personalizada para produtos alimentícios, classificados nos capítulos da TIPI (descritos abaixo) como: Biscoitos, snacks, café, sorvete, cereais, sache de condimentos, sopa, caldo, em bobinas.</td><td rowspan="4">Embalagem para produtos alimentícios</td><td>39219090</td><td>15%</td></tr>
+<tr><td>39201099</td><td>15%</td></tr>
+<tr><td>76071990</td><td>5%</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

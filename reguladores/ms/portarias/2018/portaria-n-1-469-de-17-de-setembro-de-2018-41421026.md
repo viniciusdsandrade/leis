@@ -35,7 +35,11 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 07 CE 01</p></td></tr><tr><td><p>II - membro: Marcídia Soares Peixoto, oftalmologista, CRM 11658;</p><p>III - membro: Monike de Paula Gomes Vieira, oftalmologista, CRM 10192.</p></td></tr></table>
+I - Nº do SNT: 1 11 07 CE 01
+
+II - membro: Marcídia Soares Peixoto, oftalmologista, CRM 11658;
+
+III - membro: Monike de Paula Gomes Vieira, oftalmologista, CRM 10192.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 675/SAS/MS, de 21 de maio de 2018, publicada no Diário Oficial da União nº 104, de 1 de junho de 2018, Seção 1, página 86 e 87, o membro a seguir:
 
@@ -43,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 SC 06</p></td></tr><tr><td><p>II - membro: Maiara Dalcegio Favretto, oftalmologista, CRM 15895.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 SC 06
+
+II - membro: Maiara Dalcegio Favretto, oftalmologista, CRM 15895.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 400/SAS/MS, de 09 de abril de 2018, publicada no Diário Oficial da União nº 72, de 16 de abril de 2018, Seção 1, página 41 e 42, o membro a seguir:
 
@@ -51,7 +57,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 09 SP 53</p></td></tr><tr><td><p>II - membro: Ademar Jaime Carneiro, oftalmologista, CRM 103740.</p></td></tr></table>
+I - Nº do SNT: 1 11 09 SP 53
+
+II - membro: Ademar Jaime Carneiro, oftalmologista, CRM 103740.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 878/SAS/MS, de 12 de maio de 2017, publicada no Diário Oficial da União nº 95, de 19 de maio de 2017, Seção 1, página 49, o membro a seguir:
 
@@ -59,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 SP 14</p></td></tr><tr><td><p>II - membro: Denise Emico Hirashima Meirelles, oftalmologista, CRM 89473.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 SP 14
+
+II - membro: Denise Emico Hirashima Meirelles, oftalmologista, CRM 89473.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.606/SAS/MS, de 13 de outubro de 2017, publicada no Diário Oficial da União nº 202, de 20 de outubro de 2017, Seção 1, página 174, os membros a seguir:
 
@@ -67,7 +77,11 @@ PULMÃO: 24.10
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 04 17 PR 05</p></td></tr><tr><td><p>II - membro: Kátia Garbini Gonçalves, cirurgiã torácica, CRM 39845;</p><p>III - membro: Adriano Erlon Fonseca, pneumologista, CRM 29423.</p></td></tr></table>
+I - Nº do SNT: 1 04 17 PR 05
+
+II - membro: Kátia Garbini Gonçalves, cirurgiã torácica, CRM 39845;
+
+III - membro: Adriano Erlon Fonseca, pneumologista, CRM 29423.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pela Portaria nº 214/SAS/MS, de 16 de fevereiro de 2018, publicada no Diário Oficial da União nº 35, de 21 de fevereiro de 2018, Seção 1, página 36 e 37, os membros a seguir:
 
@@ -75,7 +89,13 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 03 SP 57</p></td></tr><tr><td><p>II - membro: Eder Silveira Brazão Junior, urologista, CRM 150152;</p><p>III - membro: Luis Eduardo Murgel de Castro Santos, urologista, CRM 71471;</p><p>IV - membro: Luiz Felipe Murgel de Castro, urologista, CRM, 107896.</p></td></tr></table>
+I - Nº do SNT: 1 01 03 SP 57
+
+II - membro: Eder Silveira Brazão Junior, urologista, CRM 150152;
+
+III - membro: Luis Eduardo Murgel de Castro Santos, urologista, CRM 71471;
+
+IV - membro: Luiz Felipe Murgel de Castro, urologista, CRM, 107896.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.364/SAS/MS, de 31 de agosto de 2018, publicada no Diário Oficial da União nº 171, de 4 de setembro de 2018, Seção 1, página 32 e 33, o membro a seguir:
 
@@ -83,7 +103,9 @@ FÍGADO: 24.09
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 10 PE 06</p></td></tr><tr><td><p>II - membro: Norma Thome Juca, patologista, CRM 4802.</p></td></tr></table>
+I - Nº do SNT: 1 02 10 PE 06
+
+II - membro: Norma Thome Juca, patologista, CRM 4802.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

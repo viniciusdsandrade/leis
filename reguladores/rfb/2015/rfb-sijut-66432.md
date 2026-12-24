@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66432/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66432"
-sha256_texto: "e1bb3860ef5885fe44b454de946f28bf45667da688be47dd4aeb25ba2cd78c94"
+sha256_texto: "a72f36f4649453ef62e3811b866ff845d2b0fb8ebd530b6f631e9a80aa45c1ae"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 5, de 20 de julho de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no uso das atribui�
 
 **Art. 1º.** O perdimento dos seguintes valores em papel-moeda apreendidos no curso dos processos administrativos fiscais:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PAF</p>  		</td>  		<td>  			<p>Moedas</p>  		</td>  		<td>  			<p>Total  			a ser convertido p/ União</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077.720167/2015-16</p>  		</td>  		<td>  			<p>Reais</p>  		</td>  		<td>  			<p>R$  			19.433,01</p>  		</td>  	</tr>  </table>
+| PAF | Moedas | Total a ser convertido p/ União |
+| --- | --- | --- |
+| 11077.720167/2015-16 | Reais | R$ 19.433,01 |
 
 **Art. 2º.** A conversão dos valores supramencionados em renda para a União, no código de receita 3304 – FUNDAF – Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização.
 

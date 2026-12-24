@@ -39,4 +39,10 @@ ADOLFO SACHSIDA
 
 Sistemas Isolados a Serem Interligados ao SIN por meio da Subestação Feijó, em 230/69kV.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Sistema Isolado</p></td>      <td rowspan="1" colspan="1"><p>Investimentos Estimados para a Interligação ao SIN (em milhões)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para Interligação</p></td>      <td rowspan="1" colspan="1"><p>Distribuidora Responsável pela Execução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>Feijó</p></td>      <td rowspan="1" colspan="1"><p>Feijó</p></td>      <td rowspan="1" colspan="1"><p>R$ 31,09</p></td>      <td rowspan="1" colspan="1"><p>maio/2023</p></td>      <td rowspan="1" colspan="1"><p>Energisa Acre - Distribuidora de Energia S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tarauacá</p></td>      <td rowspan="1" colspan="1"><p>Tarauacá</p></td>      <td rowspan="1" colspan="1"><p>R$ 32,20</p></td>      <td rowspan="1" colspan="1"><p>maio/2023</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 63,29</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Estado</td><td>Município</td><td>Sistema Isolado</td><td>Investimentos Estimados para a Interligação ao SIN (em milhões)</td><td>Prazo para Interligação</td><td>Distribuidora Responsável pela Execução</td></tr>
+<tr><td>Acre</td><td>Feijó</td><td>Feijó</td><td>R$ 31,09</td><td>maio/2023</td><td>Energisa Acre - Distribuidora de Energia S.A.</td></tr>
+<tr><td></td><td>Tarauacá</td><td>Tarauacá</td><td>R$ 32,20</td><td>maio/2023</td><td></td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 63,29</td><td>-</td><td>-</td></tr>
+</table>

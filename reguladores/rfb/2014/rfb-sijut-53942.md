@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53942"
-sha256_texto: "fd1cd154d9a17a36380e92109a917da88b266df3ff069647fd36dcd47246cce6"
+sha256_texto: "ca9821007f9dac3e3f2d0755b6711ec78c14a3336732cee0bfd9404939414951"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 177, de 2 de julho de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 16/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAQUEL  			CAVACO RICARDO NUNES   			</p>  		</td>  		<td>  			<p>062.726.807-24  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| RAQUEL CAVACO RICARDO NUNES | 062.726.807-24 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

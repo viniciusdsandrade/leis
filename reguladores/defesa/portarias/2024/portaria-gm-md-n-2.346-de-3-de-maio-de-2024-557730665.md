@@ -25,41 +25,57 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO (SEI) Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>COPLATEX INDÚSTRIA E COMÉRCIO DE TECIDOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>14.533.049/0002-03</p></td>      <td rowspan="1" colspan="1"><p>60314.000120/2020-57</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | NOME EMPRESARIAL | CNPJ | PROCESSO (SEI) Nº |
+| --- | --- | --- | --- |
+| 2. | COPLATEX INDÚSTRIA E COMÉRCIO DE TECIDOS LTDA. | 14.533.049/0002-03 | 60314.000120/2020-57 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO (SEI) Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>COPLATEX INDÚSTRIA E COMÉRCIO DE TECIDOS S. A.</p></td>      <td rowspan="1" colspan="1"><p>14.533.049/0002-03</p></td>      <td rowspan="1" colspan="1"><p>60314.000120/2020-57</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | NOME EMPRESARIAL | CNPJ | PROCESSO (SEI) Nº |
+| --- | --- | --- | --- |
+| 2. | COPLATEX INDÚSTRIA E COMÉRCIO DE TECIDOS S. A. | 14.533.049/0002-03 | 60314.000120/2020-57 |
 
 **Art. 2º** Alterar o anexo da Portaria nº 1.346/MD, de 28 de maio de 2014, publicada no Diário Oficial da União nº 102, de 30 de maio de 2014, seção 1, página 61, conforme informações constantes nas tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23/04/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000173/2014-20</p></td>      <td rowspan="1" colspan="1"><p>NOVAER CRAFT</p></td>      <td rowspan="1" colspan="1"><p>02.447.516/0001-04</p></td>      <td rowspan="1" colspan="1"><p>NOVAER CRAFT EMPREENDIMENTOS AERONÁUTICOS S. A.</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 23/04/2014 | 60314.000173/2014-20 | NOVAER CRAFT | 02.447.516/0001-04 | NOVAER CRAFT EMPREENDIMENTOS AERONÁUTICOS S. A. |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23/04/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000173/2014-20</p></td>      <td rowspan="1" colspan="1"><p>NOVAER CRAFT</p></td>      <td rowspan="1" colspan="1"><p>02.447.516/0001-04</p></td>      <td rowspan="1" colspan="1"><p>NOVAER CRAFT EMPREENDIMENTOS AERONÁUTICOS LTDA.</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 23/04/2014 | 60314.000173/2014-20 | NOVAER CRAFT | 02.447.516/0001-04 | NOVAER CRAFT EMPREENDIMENTOS AERONÁUTICOS LTDA. |
 
 **Art. 3º** Alterar a Portaria nº 2.912/GM-MD, de 3 de julho de 2019, publicada no Diário Oficial da União nº 137, de 18 de julho de 2019, seção 1, página 15, conforme informações constantes nas tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000177/2019-12</p></td>      <td rowspan="1" colspan="1"><p>GNZ-11 EMPREENDIMENTOS AERONÁUTICOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>13.985.065/0001-85</p></td>      <td rowspan="1" colspan="1"><p>GNZ-11 EMPREENDIMENTOS AERONÁUTICOS LTDA.</p></td>     </tr>    </tbody>   </table>
+| PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- |
+| 60314.000177/2019-12 | GNZ-11 EMPREENDIMENTOS AERONÁUTICOS LTDA. | 13.985.065/0001-85 | GNZ-11 EMPREENDIMENTOS AERONÁUTICOS LTDA. |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000177/2019-12</p></td>      <td rowspan="1" colspan="1"><p>GN-Z11 PARTICIPAÇÃO S. A.</p></td>      <td rowspan="1" colspan="1"><p>13.985.065/0001-85</p></td>      <td rowspan="1" colspan="1"><p>GN-Z11 PARTICIPAÇÃO S. A.</p></td>     </tr>    </tbody>   </table>
+| PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- |
+| 60314.000177/2019-12 | GN-Z11 PARTICIPAÇÃO S. A. | 13.985.065/0001-85 | GN-Z11 PARTICIPAÇÃO S. A. |
 
 **Art. 4º** Alterar a Portaria GM-MD nº 4.789, de 12 de setembro de 2022, publicada no Diário Oficial da União nº 176, de 15 de setembro de 2022, seção 1, página 20, conforme informações constantes nas tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ADVANCED TECHNOLOGIES COMÉRCIO E INDÚSTRIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>37.229.774/0001-07</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | ADVANCED TECHNOLOGIES COMÉRCIO E INDÚSTRIA LTDA. | 37.229.774/0001-07 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ADVANCED TECHNOLOGIES COMÉRCIO E INDÚSTRIA STARTUP LTDA.</p></td>      <td rowspan="1" colspan="1"><p>37.229.774/0001-07</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | ADVANCED TECHNOLOGIES COMÉRCIO E INDÚSTRIA STARTUP LTDA. | 37.229.774/0001-07 |
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

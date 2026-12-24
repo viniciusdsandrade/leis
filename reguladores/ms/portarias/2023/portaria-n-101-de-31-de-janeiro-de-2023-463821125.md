@@ -39,7 +39,13 @@ RIM: 24.08
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 12 PA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Ana Paula de Sousa Monteiro, nefrologista, CRM 8577 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Sidney Antônio Cruz, urologista, CRM 4792 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Viviane de Paiva Rego, nefrologista, CRM 9117 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 12 PA 05
+
+X - membro: Ana Paula de Sousa Monteiro, nefrologista, CRM 8577 - PA;
+
+XI - membro: Sidney Antônio Cruz, urologista, CRM 4792 - PA;
+
+XII - membro: Viviane de Paiva Rego, nefrologista, CRM 9117 - PA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 13, da Portaria SAES/MS nº 205, de 28 de junho de 2022, publicada no Diário Oficial da União nº 122, de 30 de junho de 2022, seção 1, páginas 138 a 141, o membro a seguir:
 
@@ -47,7 +53,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 08 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Silvio Passarini de Resende Júnior, ortopedista e traumatologista, CRM 24058 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 08 SC 04
+
+VIII - membro: Silvio Passarini de Resende Júnior, ortopedista e traumatologista, CRM 24058 - SC.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 10, da Portaria SAES/MS nº 196, de 23 de junho de 2022, publicada no Diário Oficial da União nº 122, de 30 de junho de 2022, seção 1, páginas 135 a 137, o membro a seguir:
 
@@ -55,7 +63,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Bernardo Menelau Cavalcanti, oftalmologista, CRM 16348 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 PE 06
+
+XIV - membro: Bernardo Menelau Cavalcanti, oftalmologista, CRM 16348 - PE.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 7, da Portaria SAES/MS nº 143, de 29 de abril de 2022, publicada no Diário Oficial da União nº 82, de 3 de maio de 2022, seção 1, páginas 74 a 77, o membro a seguir:
 
@@ -63,7 +73,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 14 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Pedro Veras Franco, oftalmologista, CRM 14705 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 14 CE 01
+
+V - membro: Pedro Veras Franco, oftalmologista, CRM 14705 - CE.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 8, da Portaria SAES/MS nº 18, de 23 de janeiro de 2023, publicada no Diário Oficial da União nº 19, de 26 de janeiro de 2023, seção 1, páginas 34 a 36, o membro a seguir:
 
@@ -71,7 +83,9 @@ FÍGADO: 24.09
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 9681 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 SC 02
+
+VI - membro: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 9681 - SC.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

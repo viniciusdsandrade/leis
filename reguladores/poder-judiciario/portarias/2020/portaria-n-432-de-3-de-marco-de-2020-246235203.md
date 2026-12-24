@@ -21,7 +21,11 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS no u
 
 **Art. 1º** Remanejar as Funções Comissionadas, abaixo relacionadas, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>tem</p></td><td><p>Origem</p></td><td><p>Destino</p></td></tr><tr><td><p>01</p></td><td><p>01 (uma) FC-03 do Gabinete da Corregedoria - GC (seq. 4374)</p></td><td><p>01 (uma) FC-03 de Encarregado do posto da Diretoria do Fórum do Itapoã.</p><p></p></td></tr><tr><td><p>02</p></td><td><p>01 (uma) FC-03 do Gabinete da Presidência - GPR (seq.2283)</p></td><td><p>01 (uma) FC-03 de Encarregado do Posto de Serviço Predial do Itapoã.</p><p></p></td></tr><tr><td><p>03</p></td><td><p>01 (uma) FC-03 criada de acordo com o anexo I - Área de Apoio (Postos de Serviço de Saúde), da Lei n. 13.057, de 22/12/2014, publicada no DOU de 23/12/2014, Seção 1, fls. 01/02. (seq.4422)</p></td><td><p>01 (uma) FC-03 de Encarregado do Posto de Serviço de Saúde do Itapoã.</p></td></tr></table>
+| tem | Origem | Destino |
+| --- | --- | --- |
+| 01 | 01 (uma) FC-03 do Gabinete da Corregedoria - GC (seq. 4374) | 01 (uma) FC-03 de Encarregado do posto da Diretoria do Fórum do Itapoã. |
+| 02 | 01 (uma) FC-03 do Gabinete da Presidência - GPR (seq.2283) | 01 (uma) FC-03 de Encarregado do Posto de Serviço Predial do Itapoã. |
+| 03 | 01 (uma) FC-03 criada de acordo com o anexo I - Área de Apoio (Postos de Serviço de Saúde), da Lei n. 13.057, de 22/12/2014, publicada no DOU de 23/12/2014, Seção 1, fls. 01/02. (seq.4422) | 01 (uma) FC-03 de Encarregado do Posto de Serviço de Saúde do Itapoã. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

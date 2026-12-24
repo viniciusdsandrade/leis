@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/380/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/380/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "380"
-sha256_texto: "17e9a819796f86da3c6d5202d8c00876329010d808fd6d46c31821bfce486f8c"
+sha256_texto: "a13510eb9da510dcf301cf5897f0e28c90321cfb224974b50e9ce5b87e6dc38d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CCA nº 3, de 3 de janeiro de 1991
@@ -29,7 +29,11 @@ O COORDENADOR DO SISTEMA ADUANEIRO, no uso de suas atribuições, tendo em vista
 
 embarque em contêiner com embarque direto com classi- classificação de tipo cificação de tipo teste de degustação teste de degustação com sem com sem Cr$30,60/saca Cr$27,44/saca Cr$26,38/saca Cr$23,22/saca
 
-<table>   <tr>    <td colspan="2">embarque em contêniner com  classificação de tipo  teste de degustação</td>    <td colspan="2">embarque direto com classificação de tipo teste de degustação</td>   </tr>   <tr>    <td> com            </td>    <td>sem</td>    <td>com             </td>    <td>sem</td>   </tr>   <tr>    <td>Cr$ 30,60/saca</td>    <td>Cr$ 27,44/saca</td>    <td>Cr$ 26,38/saca  </td>    <td>Cr$ 23,22/saca</td>   </tr>  </table>
+<table>
+<tr><td colspan="2">embarque em contêniner com classificação de tipo teste de degustação</td><td colspan="2">embarque direto com classificação de tipo teste de degustação</td></tr>
+<tr><td>com</td><td>sem</td><td>com</td><td>sem</td></tr>
+<tr><td>Cr$ 30,60/saca</td><td>Cr$ 27,44/saca</td><td>Cr$ 26,38/saca</td><td>Cr$ 23,22/saca</td></tr>
+</table>
 
 1.2 Para o café em grão declarado como de variedade robusta ("conillon").
 

@@ -85,13 +85,23 @@ CRHP (custo de recursos humanos do projeto): valor calculado em horas trabalhada
 
 Tabela 1: Valor da hora da equipe modular do projeto
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do DAS 5</p></td><td rowspan="1" colspan="1"><p>R$ 81,74</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do DAS 4</p></td><td rowspan="1" colspan="1"><p>R$ 62,24</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do DAS 3</p></td><td rowspan="1" colspan="1"><p>R$ 34,12</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do Técnico em Assuntos Educacionais</p></td><td rowspan="1" colspan="1"><p>R$ 57,66</p></td></tr></table>
+| Valor hora do DAS 5 | R$ 81,74 |
+| --- | --- |
+| Valor hora do DAS 4 | R$ 62,24 |
+| Valor hora do DAS 3 | R$ 34,12 |
+| Valor hora do Técnico em Assuntos Educacionais | R$ 57,66 |
 
 ODCP (outras despesas de custeio do projeto): outras despesas diretas de custeio da Enap decorrentes da execução do projeto. Este valor está parametrizado. Será o custo por turno de uso (manhã, tarde e noite) das instalações da Enap usada diretamente para a execução do projeto. São as salas de aula, laboratórios, auditório etc. Não envolve as áreas de expediente administrativo.
 
 Tabela 2: Valor de uso das instalações de ensino por turno
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>TIPO DE INSTALAÇÃO</p></td><td rowspan="1" colspan="1"><p>VALOR POR TURNO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sala pequena</p></td><td rowspan="1" colspan="1"><p>R$ 218,78</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sala média</p></td><td rowspan="1" colspan="1"><p>R$ 444,25</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sala grande</p></td><td rowspan="1" colspan="1"><p>R$ 883,83</p></td></tr><tr><td rowspan="1" colspan="1"><p>Salas especiais (Nexo e Inovatio)</p></td><td rowspan="1" colspan="1"><p>R$ 986,71</p></td></tr><tr><td rowspan="1" colspan="1"><p>Auditório</p></td><td rowspan="1" colspan="1"><p>R$ 2.908,22</p></td></tr></table>
+| TIPO DE INSTALAÇÃO | VALOR POR TURNO |
+| --- | --- |
+| Sala pequena | R$ 218,78 |
+| Sala média | R$ 444,25 |
+| Sala grande | R$ 883,83 |
+| Salas especiais (Nexo e Inovatio) | R$ 986,71 |
+| Auditório | R$ 2.908,22 |
 
 Cálculo da parcela de depreciação proporcional do patrimônio da Escola gerada pelo projeto (DPP):
 
@@ -115,7 +125,9 @@ Para se ter o valor das unidades de ensino por unidade de tempo, dividiu‐se o 
 
 Tabela 3: Valor patrimonial das instalações de ensino por turno
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Sala Pequena</p></td><td rowspan="1" colspan="1"><p>Sala Média</p></td><td rowspan="1" colspan="1"><p>Sala Grande</p></td><td rowspan="1" colspan="1"><p>Salas Especiais</p></td><td rowspan="1" colspan="1"><p>Auditório</p></td></tr><tr><td rowspan="1" colspan="1"><p>R$ 689,18</p></td><td rowspan="1" colspan="1"><p>R$ 1.399,47</p></td><td rowspan="1" colspan="1"><p>R$ 2.784,20</p></td><td rowspan="1" colspan="1"><p>R$ 3.108,29</p></td><td rowspan="1" colspan="1"><p>R$ 9.162,83</p></td></tr></table>
+| Sala Pequena | Sala Média | Sala Grande | Salas Especiais | Auditório |
+| --- | --- | --- | --- | --- |
+| R$ 689,18 | R$ 1.399,47 | R$ 2.784,20 | R$ 3.108,29 | R$ 9.162,83 |
 
 NTUL (número de turno de uso do local): definido pelo coordenador em função da natureza e características de cada projeto. Ou seja, quantas manhãs, tardes e noites o projeto vai usar as instalações.
 
@@ -177,7 +189,11 @@ DOPP = (DOTU \* (CRHP) ) / CTRH
 
 Tabela 1: Valor da hora da equipe modular do projeto
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do DAS 5</p></td><td rowspan="1" colspan="1"><p>R$ 81,74</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do DAS 4</p></td><td rowspan="1" colspan="1"><p>R$ 62,24</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do DAS 3</p></td><td rowspan="1" colspan="1"><p>R$ 34,12</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor hora do Técnico em Assuntos Educacionais</p></td><td rowspan="1" colspan="1"><p>R$ 57,66</p></td></tr></table>
+| Valor hora do DAS 5 | R$ 81,74 |
+| --- | --- |
+| Valor hora do DAS 4 | R$ 62,24 |
+| Valor hora do DAS 3 | R$ 34,12 |
+| Valor hora do Técnico em Assuntos Educacionais | R$ 57,66 |
 
 3\. Determinação do valor de parcela do ativo intangível (PAI):
 

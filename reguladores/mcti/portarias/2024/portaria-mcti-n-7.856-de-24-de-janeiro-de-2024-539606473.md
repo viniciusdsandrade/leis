@@ -41,6 +41,17 @@ CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
 A) ASSISTÊNCIA DIRETA E IMEDIATA À SECRETARIA-EXECUTIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEXEC</p></td>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASEST</p></td>      <td rowspan="1" colspan="1"><p>Assessoria de Estratégia e Governança</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASEST</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COAAP</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Avaliação e Análise Prospectiva</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COAAP</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>SEXEC</td><td>SECRETARIA-EXECUTIVA</td><td>1</td><td>Secretário-Executivo</td><td>CCE 1.18</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>ASEST</td><td>Assessoria de Estratégia e Governança</td><td>1</td><td>Chefe de Assessoria</td><td>CCE 1.13</td></tr>
+<tr><td>ASEST</td><td></td><td>1</td><td>Assistente Técnico</td><td>FCE 2.05</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>COAAP</td><td>Coordenação de Avaliação e Análise Prospectiva</td><td>1</td><td>Coordenador</td><td>CCE 1.10</td></tr>
+<tr><td>COAAP</td><td></td><td>1</td><td>Assistente Técnico</td><td>FCE 2.02</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ....................................................................................................................." (NR)

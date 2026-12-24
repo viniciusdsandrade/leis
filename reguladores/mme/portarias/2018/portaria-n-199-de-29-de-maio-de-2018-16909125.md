@@ -115,4 +115,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Fernando Maggi Scheffer.</p></td><td><p>CPF: 353.455.601-10.</p></td></tr><tr><td><p>Representante legal: Leonardo Rossato.</p></td><td><p>CPF: 024.715.539-07.</p></td></tr><tr><td><p>Responsável técnico: Celso Rubens Vareta.</p></td><td><p>CPF: 828.584.468-49.</p></td></tr><tr><td><p>Contador: Giancarlo Morini Marques.</p></td><td><p>CPF: 034.732.889-00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>50.640.810,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>126.794.140,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>13.977.380,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>191.412.330,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>45.956.540,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>115.065.680,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>13.977.380,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>174.999.600,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de abril de 2020 a 1º de janeiro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Fernando Maggi Scheffer. | CPF: 353.455.601-10. |
+| Representante legal: Leonardo Rossato. | CPF: 024.715.539-07. |
+| Responsável técnico: Celso Rubens Vareta. | CPF: 828.584.468-49. |
+| Contador: Giancarlo Morini Marques. | CPF: 034.732.889-00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 50.640.810,00. |
+| Serviços | 126.794.140,00. |
+| Outros | 13.977.380,00. |
+| Total (1) | 191.412.330,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 45.956.540,00. |
+| Serviços | 115.065.680,00. |
+| Outros | 13.977.380,00. |
+| Total (2) | 174.999.600,00. |
+| Período de execução do projeto: De 1º de abril de 2020 a 1º de janeiro de 2022. |  |

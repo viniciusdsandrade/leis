@@ -39,7 +39,11 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 13 MG 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Ariane Gillian Leles Henriques de Azevedo, oftalmologista, CRM 34480 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Gustavo de Queiroz, oftalmologista, CRM 31686 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 13 MG 14
+
+III - membro: Ariane Gillian Leles Henriques de Azevedo, oftalmologista, CRM 34480 - MG;
+
+IV - membro: Carlos Gustavo de Queiroz, oftalmologista, CRM 31686 - MG.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada pelo art. 8º, da Portaria SAES/MS nº 1.267, de 1º de novembro de 2019, publicada no Diário Oficial da União nº 215, de 6 de novembro de 2019, seção 1, páginas 199 e 200, os membros a seguir:
 
@@ -47,7 +51,23 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 09 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ajacio Bandeira de Mello Brandão, gastroenterologista e hepatologista, CRM 3450 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: André Schwertner, anestesiologista, CRM 36939 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Cláudio Augusto Marroni, gastroenterologista e hepatologista, CRM 3478 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Eduardo Soares Schlindwein, cirurgião geral, CRM 18036 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Guillermo Kiss, cirurgião geral, CRM 23546 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Ian Leipnitz, cirurgião geral, CRM 21389 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Mario Henrique Mendes de Mattos Meine, cirurgião geral, CRM 22253 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Pedro Henrique Iaione Beltrame, anestesiologista, CRM 34398 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 09 RS 03
+
+II - membro: Ajacio Bandeira de Mello Brandão, gastroenterologista e hepatologista, CRM 3450 - RS;
+
+V - membro: André Schwertner, anestesiologista, CRM 36939 - RS;
+
+VII - membro: Cláudio Augusto Marroni, gastroenterologista e hepatologista, CRM 3478 - RS;
+
+VIII - membro: Eduardo Soares Schlindwein, cirurgião geral, CRM 18036 - RS;
+
+IX - membro: Guillermo Kiss, cirurgião geral, CRM 23546 - RS;
+
+X - membro: Ian Leipnitz, cirurgião geral, CRM 21389 - RS;
+
+XVI - membro: Mario Henrique Mendes de Mattos Meine, cirurgião geral, CRM 22253 - RS;
+
+XVII - membro: Pedro Henrique Iaione Beltrame, anestesiologista, CRM 34398 - RS.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada pelo art. 7º, da Portaria SAES/MS nº 939, de 16 de setembro de 2021, publicada no Diário Oficial da União nº 179, de 21 de setembro de 2021, seção 1, página 86, o membro a seguir:
 
@@ -55,7 +75,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 09 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: William Foerster Silvano, cirurgião geral e do aparelho digestivo, CRM 39257 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 09 RS 03
+
+XXI - membro: William Foerster Silvano, cirurgião geral e do aparelho digestivo, CRM 39257 - RS.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

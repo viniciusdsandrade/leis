@@ -27,7 +27,8 @@ Altera o Ato COTEPE ICMS 17/12, que divulga relação das empresas nacionais que
 
 No Estado de São Paulo:
 
-<table><tbody><tr><td> <p>TR INDÚSTRIA MECÂNICA AEROESPACIAL LTDA</p> <p>CNPJ: 65.871.261/0001-22</p> <p>I.E.: 645.263.335.111</p> <p>RUA APORÉS, 320</p> <p>VILA SÃO BENTO CEP: 12231-390</p> <p>SÃO JOSÉ DOS CAMPOS ( SP )</p> </td> <td> <p>FABRICAÇÃO DE FECHO DE CAPÔ, ABRAÇADEIRAS,<br> TOMADAS DE CO E COMPONENTES SEPARADOS<br> PARA USO AERONÁUTICO.</p> <p>P.A.1348/CDI/2010</p> </td> </tr></tbody></table>
+| TR INDÚSTRIA MECÂNICA AEROESPACIAL LTDA<br>CNPJ: 65.871.261/0001-22<br>I.E.: 645.263.335.111<br>RUA APORÉS, 320<br>VILA SÃO BENTO CEP: 12231-390<br>SÃO JOSÉ DOS CAMPOS ( SP ) | FABRICAÇÃO DE FECHO DE CAPÔ, ABRAÇADEIRAS,<br>TOMADAS DE CO E COMPONENTES SEPARADOS<br>PARA USO AERONÁUTICO.<br>P.A.1348/CDI/2010 |
+| --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

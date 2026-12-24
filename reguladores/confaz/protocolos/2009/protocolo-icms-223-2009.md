@@ -29,7 +29,11 @@ baixado_em: 2026-11-23
 
 **“ANEXO ÚNICO**
 
-<table><tr><td rowspan="2">      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>               9503.00        </p><p></p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                  </td>     <td>      <p>               Triciclos, patinetes, carros de pedais e outros brinquedos    semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos,    modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e    quebra-cabeças (“puzzles”) de qualquer tipo.        </p><p></p>                  </td>     <td>      <p>               57        </p><p></p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                   <p>               </p><p>                  </p>                  </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>CÓDIGO NCM/SH</strong></td><td rowspan="2"><strong>DESCRIÇÃO</strong></td><td rowspan="2"><strong>MVA (%) ORIGINAL</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>9503.00</td><td>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo.</td><td>57</td><td></td></tr>
+</table>
 
 ”
 

@@ -25,7 +25,12 @@ O SECRETÁRIO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS
 
 **Parágrafo único.** Do total de 53 vagas, 23 possuem prazos de vigência limitados, e serão extintas conforme o cronograma de redução apresentado no quadro abaixo:
 
-<table><tr></tr><tr><td><p>Prazo de vigência</p></td><td><p>Limite máximo para o quadro de pessoal</p></td></tr><tr><td><p>a partir da data de publicação desta Portaria</p></td><td><p>53</p></td></tr><tr><td><p>a partir de 1º.10.2022</p></td><td><p>46</p></td></tr><tr><td><p>a partir de 1º.11.2022</p></td><td><p>39</p></td></tr><tr><td><p>a partir de 1º.4.2023</p></td><td><p>30</p></td></tr></table>
+| Prazo de vigência | Limite máximo para o quadro de pessoal |
+| --- | --- |
+| a partir da data de publicação desta Portaria | 53 |
+| a partir de 1º.10.2022 | 46 |
+| a partir de 1º.11.2022 | 39 |
+| a partir de 1º.4.2023 | 30 |
 
 **Art. 2º** Do limite de vagas fixado no art. 1odesta Portaria, ficam acrescidas 14 vagas de Assistente, destinadas à contratação de profissionais, por prazo determinado, nos termos do art. 15 da Lei nº 12.304, de 2.8.2010.
 

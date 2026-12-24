@@ -33,7 +33,11 @@ Considerando Ata de Assembleia, da empresa Genomika Diagnósticos S.A, de 31 de 
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sociedade Beneficente Israelita Albert Einstein</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.765.823/0062-51</p><p>CNES: 0519499</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Sociedade Beneficente Israelita Albert Einstein</td><td>CNPJ: 60.765.823/0062-51<br>CNES: 0519499</td></tr>
+</table>
 
 (NR).
 
@@ -45,7 +49,11 @@ PERNAMBUCO
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sociedade Beneficente Israelita Albert Einstein</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.765.823/0062-51</p><p>CNES: 0519499</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Sociedade Beneficente Israelita Albert Einstein</td><td>CNPJ: 60.765.823/0062-51<br>CNES: 0519499</td></tr>
+</table>
 
 (NR).
 

@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL DO INCREMENTO DE CUSTEIO DA PORTARIA N° 1.589/2005</p></td><td><p>VALOR ANUAL DO INCREMENTO DE CUSTEIO DA PORTARIA N° 1473/2013</p></td><td><p>VALOR CUSTEIO A SER RESTABELECIDO (R$ ANO)</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>Brasília</p></td><td><p>7990804</p></td><td><p>Estadual</p></td><td><p>USA</p></td><td><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td><td><p>R$ 330.000,00</p></td><td><p>R$ 132.000,00</p></td><td><p>R$ 462.000,00</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>Brasília</p></td><td><p>7991452</p></td><td><p>Estadual</p></td><td><p>USA</p></td><td><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td><td><p>R$ 330.000,00</p></td><td><p>R$132.000,00</p></td><td><p>R$ 462.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 924.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL DO INCREMENTO DE CUSTEIO DA PORTARIA N° 1.589/2005 | VALOR ANUAL DO INCREMENTO DE CUSTEIO DA PORTARIA N° 1473/2013 | VALOR CUSTEIO A SER RESTABELECIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 530010 | DF | Brasília | 7990804 | Estadual | USA | 82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192 | R$ 330.000,00 | R$ 132.000,00 | R$ 462.000,00 |
+| 530010 | DF | Brasília | 7991452 | Estadual | USA | 82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192 | R$ 330.000,00 | R$132.000,00 | R$ 462.000,00 |
+| TOTAL | R$ 924.000,00 |  |  |  |  |  |  |  |  |

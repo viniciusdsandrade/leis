@@ -27,7 +27,10 @@ Considerando o previsto na Cláusula Décima Sexta dos Termos de Convênio nº 8
 
 **Art. 1º** Extinguir os processos listados nesta Portaria por solicitação do Convenente.
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>CONVÊNIO</p></td><td><p>ENTE</p></td><td><p>CONVENENTE</p></td><td><p>UF</p></td></tr><tr><td><p>71001.002411/2016-43</p></td><td><p>827811/2016</p></td><td><p>Município</p></td><td><p>Governador Valadares</p></td><td><p>MG</p></td></tr><tr><td><p>71001.052051/2016-21</p></td><td><p>841890/2016</p></td><td><p>Município</p></td><td><p>Santo Ângelo</p></td><td><p>RS</p></td></tr></table>
+| PROCESSO | CONVÊNIO | ENTE | CONVENENTE | UF |
+| --- | --- | --- | --- | --- |
+| 71001.002411/2016-43 | 827811/2016 | Município | Governador Valadares | MG |
+| 71001.052051/2016-21 | 841890/2016 | Município | Santo Ângelo | RS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50347/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50347/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50347"
-sha256_texto: "23364c24f7c9211890948ccc0917dceacb85e84736f3f005ea382b6f29dbd5b6"
+sha256_texto: "cb49548e926e86a64880d77d3e6680b9775d310b297a3ac247da85b1af0ca925"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 1, de 25 de fevereiro de 2014
@@ -43,8 +43,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>200.510.852-91 </p>    </td>    <td>    <p>218.750.814-53 </p>    </td>    <td>    <p>382.393.612-34 </p>    </td>   </tr>   <tr>    <td>    <p>201.277.902-68 </p>    </td>    <td>    <p>294.642.691-20 </p>    </td>    <td>    <p>655.610.582-15 </p>    </td>   </tr>   <tr>    <td>    <p>794.174.931-91 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 200.510.852-91 | 218.750.814-53 | 382.393.612-34 |
+| --- | --- | --- |
+| 201.277.902-68 | 294.642.691-20 | 655.610.582-15 |
+| 794.174.931-91 |  |  |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>84.021.724/0001-01</p>    </td>    <td>    <p>84.055.573/0001-02</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 84.021.724/0001-01 | 84.055.573/0001-02 |
+| --- | --- |

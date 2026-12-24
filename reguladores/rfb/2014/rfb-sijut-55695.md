@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55695/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55695/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55695"
-sha256_texto: "db790b695a295977de0b2c8078b8e7fe5aa87cec098e5f736c05c0b44b687a9f"
+sha256_texto: "90e1fdf33d335a0cce20841fb2f55c196563fc1b4144dddbf5d97073a4aba60c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 15, de 29 de agosto de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachantes Aduaneiros:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>638.406.770-68</p>    </td>    <td>    <p>PATRÍCIA    CANDIDO DOS ANJOS</p>    </td>    <td>    <p>10521.720656/2014-21</p>    </td>   </tr>   <tr>    <td>    <p>029.654.330-66</p>    </td>    <td>    <p>MARCELA    MACHADO CASELLI</p>    </td>    <td>    <p>10521.720657/2014-75</p>    </td>   </tr>   <tr>    <td>    <p>031.031.140-36</p>    </td>    <td>    <p>RODRIGO    AFFONSO SOARES PEREIRA</p>    </td>    <td>    <p>10521.720658/2014-10</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 638.406.770-68 | PATRÍCIA CANDIDO DOS ANJOS | 10521.720656/2014-21 |
+| 029.654.330-66 | MARCELA MACHADO CASELLI | 10521.720657/2014-75 |
+| 031.031.140-36 | RODRIGO AFFONSO SOARES PEREIRA | 10521.720658/2014-10 |
 
 **Art. 2º** Os Ajudantes de Despachantes Aduaneiros deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

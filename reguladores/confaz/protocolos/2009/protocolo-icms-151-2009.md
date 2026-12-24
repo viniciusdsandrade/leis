@@ -61,7 +61,12 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota prevista para
 
 ANEXO ÚNICO
 
-<table><tr><td rowspan="2">      <p>       Código NCM/SH      </p>     </td>     <td rowspan="2">      <p>       Descrição      </p>     </td>     <td rowspan="2">      <p>       MVA (%) Original      </p>     </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>       8712.00      </p>      <p>       </p><p>                </p>            <p>       </p><p>                </p>           </td>     <td>      <p>       Bicicletas e outros ciclos (incluídos os    triciclos) sem motor.      </p>     </td>     <td>      <p>       47,00      </p>     </td>     <td>     </td>    </tr><tr><td>      <p>       8512.10.00      </p>      <p>       8714.9 4011.50.00      </p>      <p>       4013.20.00      </p>     </td>     <td>      <p>       Partes, peças e acessórios, incluídos pneus novos    e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta e aparelhos    de iluminação e sinalização dos tipos utilizados em bicicleta      </p>     </td>     <td>      <p>       64,67      </p>     </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td rowspan="2">MVA (%) Original</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>8712.00</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</td><td>47,00</td><td></td></tr>
+<tr><td>8512.10.00<br>8714.9 4011.50.00<br>4013.20.00</td><td>Partes, peças e acessórios, incluídos pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta e aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta</td><td>64,67</td><td></td></tr>
+</table>
 
 “.
 

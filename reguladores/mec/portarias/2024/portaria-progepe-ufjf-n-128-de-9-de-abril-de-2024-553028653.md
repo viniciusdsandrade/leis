@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 07: Departamento de Medicina - Processo nº 23071.904377/2024-87 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LETHÍCIA SILVA SÃO JOAQUIM BESSA</p></td>      <td rowspan="1" colspan="1"><p>6,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ÁLVARO HENRIQUE CORREIA DA SILVA BARCELLOS</p></td>      <td rowspan="1" colspan="1"><p>5,68</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LETHÍCIA SILVA SÃO JOAQUIM BESSA | 6,80 |
+| 2º | ÁLVARO HENRIQUE CORREIA DA SILVA BARCELLOS | 5,68 |
 
 2 - Edital nº 13/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 09: Departamento de Matemática - Processo nº 23071.905235/2024-37 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>EVELAINE CRUZ DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,34</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | EVELAINE CRUZ DOS SANTOS | 7,34 |
 
 3 - Edital nº 22/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,7 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 17: Departamento de Cirurgia - Processo nº 23071.900287/2024-17 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

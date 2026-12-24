@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, Substituto, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Duque Bacelar</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>20/04/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.020915/2023-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Itaituba</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>069</p></td>      <td rowspan="1" colspan="1"><p>12/05/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.021066/2023-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Salgueiro</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>133</p></td>      <td rowspan="1" colspan="1"><p>08/05/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.021065/2023-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Pedro</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>016</p></td>      <td rowspan="1" colspan="1"><p>16/05/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.021029/2023-77</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MA | Duque Bacelar | Chuvas Intensas - 1.3.2.1.4 | 10 | 20/04/2023 | 59051.020915/2023-83 |
+| PA | Itaituba | Chuvas Intensas - 1.3.2.1.4 | 069 | 12/05/2023 | 59051.021066/2023-85 |
+| PE | Salgueiro | Estiagem - 1.4.1.1.0 | 133 | 08/05/2023 | 59051.021065/2023-31 |
+| RN | São Pedro | Estiagem - 1.4.1.1.0 | 016 | 16/05/2023 | 59051.021029/2023-77 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

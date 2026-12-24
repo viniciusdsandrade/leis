@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71671/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71671/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71671"
-sha256_texto: "09f02c86256fece78138f3bdc04d3baa2aeb10068fc142e68287aa1680acf5e2"
+sha256_texto: "3d5f7a2795177c116df59a029977d6510bc14e668ad3906a3017b8a947f72ddd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 13, de 17 de fevereiro de 2016
@@ -27,7 +27,17 @@ Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			FASTTEL ENGENHARIA LTDA, empresa líder do CONSORICO  			FASTTEL/BRAFER, CNPJ 21.557.679/0001-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 80.527.104/0001-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.228.69538/75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME nº 346, de 02 de dezembro de  			2014, publicada no DOU de de 04 de dezembro de 2014, de  			titularidade da empresa COPEL GERAÇÃO E TRANSMISSÃO  			S/A, CNPJ 04.370.282/0001-70, habilitada ao REIDI pelo ADE da  			Delegacia da Receita Federal do Brasil em Curitiba nº 92, de  			19 de outubro de 2015, publicado no DOU de de 23 de outubro de  			2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: conforme contrato seria de   			470(quatrocentos e setenta dias) a contar da data de emissão  			das ordens de execução, e conforme consta no ADE da  			Delegacia da Receita Federal do Brasil em Curitiba nº  			92/2015, tem estimativa até 05/03/2017.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia</p>  		</td>  	</tr>  </table>
+EMPRESA: FASTTEL ENGENHARIA LTDA, empresa líder do CONSORICO FASTTEL/BRAFER, CNPJ 21.557.679/0001-94
+
+CNPJ : 80.527.104/0001-98
+
+CEI: 51.228.69538/75
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 346, de 02 de dezembro de 2014, publicada no DOU de de 04 de dezembro de 2014, de titularidade da empresa COPEL GERAÇÃO E TRANSMISSÃO S/A, CNPJ 04.370.282/0001-70, habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil em Curitiba nº 92, de 19 de outubro de 2015, publicado no DOU de de 23 de outubro de 2015.
+
+PRAZO ESTIMADO DE EXECUÇÃO: conforme contrato seria de 470(quatrocentos e setenta dias) a contar da data de emissão das ordens de execução, e conforme consta no ADE da Delegacia da Receita Federal do Brasil em Curitiba nº 92/2015, tem estimativa até 05/03/2017.
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

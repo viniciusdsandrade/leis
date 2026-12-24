@@ -30,31 +30,66 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 41/06 ,m
 
 1\. Termo Descritivo Funcional:
 
-<table><tr><td>     <p>      Número             </p><p></p>               </td>    <td>     <p>      Data da emissão             </p><p></p>               </td>    <td>     <p>      Finalidade (análise inicial ou de revisão)             </p><p></p>               </td>    <td>     <p>      Legislação aplicável             </p><p></p>               </td>    <td>     <p>      Laudo da análise estrutural             </p><p></p>               </td>   </tr><tr><td>     <p>      015/2011             </p><p></p>               </td>    <td>     <p>      16/09/2011             </p><p></p>               </td>    <td>     <p>      Revisão             </p><p></p>               </td>    <td>     <p>                     Conv.ICMS 85/01                          </p><p></p>               </td>    <td>     <p>      UDESC/FITEJ 006/2004             </p><p></p>               </td>   </tr></table>
+| Número | Data da emissão | Finalidade (análise inicial ou de revisão) | Legislação aplicável | Laudo da análise estrutural |
+| --- | --- | --- | --- | --- |
+| 015/2011 | 16/09/2011 | Revisão | Conv.ICMS 85/01 | UDESC/FITEJ 006/2004 |
 
 2\. Identificação do equipamento e do Software Básico:
 
-<table><tr><td colspan="4">     <p>      Equipamento             </p><p></p>               </td>    <td colspan="3">     <p>      Software básico             </p><p></p>               </td>   </tr><tr><td>     <p>      Tipo             </p><p></p>               </td>    <td colspan="2">     <p>      Marca             </p><p></p>               </td>    <td>     <p>      Modelo             </p><p></p>               </td>    <td>     <p>      Versão             </p><p></p>               </td>    <td>     <p>      Checksum             </p><p></p>               </td>    <td>     <p>      Dispositivo             </p><p></p>               </td>   </tr><tr><td>     <p>      ECF-IF             </p><p></p>               </td>    <td colspan="2">     <p>      Bematech             </p><p></p>               </td>    <td>     <p>             MP-2000  TH FI                   </p><p></p>               </td>    <td>     <p>      01.03.04             </p><p></p>               </td>    <td>     <p>      ACE9             </p><p></p>               </td>    <td>     <p>      UV EPROM, 27C040 ou equivalente, com 512 KB                                  </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>      Autenticação do arquivo binário do Software  Básico: Autenticações do Software Básico através de algoritmos com função de  hash obtidos com a utilização do programa Hex Workshop:     </p>    </td>   </tr><tr><td colspan="7">     <p>      MD5: 2B752BF298C162D2035B7D99F8EB007B             </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>      SHA1: 808A6D26D5965CAD56F869BCA1342E379349C0A5             </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>      MÓDULO DA CHAVE PÚBLICA                          (da DLL do programa aplicativo eECFc previsto no Ato  COTEPE/ICMS 17/04)             </p><p></p>               </td>    <td colspan="5">     <p>                     </p><p></p>                <p>      6F145B30002E300BD49279DAF920E6512CC395CC89355DA87     </p>     <p>      92C671A01A7DF93FEF8DCBE19BE939B4F4DE7E2D4D8AACB     </p>     <p>      A7D11E1F80C8904763529740D63EF16BA7138007A83CE5E753     </p>     <p>      960C8F4491DA32E09BE16C41DFFC296EF174DC62399D3D303     </p>     <p>      20789F9425ED54C1C8117BC8EF53E7B27A2FCD2F9E5AC4DFB     </p>     <p>      FBA0971B00F9     </p>     <p>                    </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>      EXPOENTE DA CHAVE PÚBLICA             </p><p></p>               </td>    <td colspan="5">     <p>                     </p><p></p>                <p>      03             </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>      O código nacional de identificação de equipamento  ecf (cniee) para este modelo e versão de software básico é: 03.08.07             </p><p></p>               </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="4">Equipamento</td><td colspan="3">Software básico</td></tr>
+<tr><td>Tipo</td><td colspan="2">Marca</td><td>Modelo</td><td>Versão</td><td>Checksum</td><td>Dispositivo</td></tr>
+<tr><td>ECF-IF</td><td colspan="2">Bematech</td><td>MP-2000 TH FI</td><td>01.03.04</td><td>ACE9</td><td>UV EPROM, 27C040 ou equivalente, com 512 KB</td></tr>
+<tr><td colspan="7">Autenticação do arquivo binário do Software Básico: Autenticações do Software Básico através de algoritmos com função de hash obtidos com a utilização do programa Hex Workshop:</td></tr>
+<tr><td colspan="7">MD5: 2B752BF298C162D2035B7D99F8EB007B</td></tr>
+<tr><td colspan="7">SHA1: 808A6D26D5965CAD56F869BCA1342E379349C0A5</td></tr>
+<tr><td colspan="2">MÓDULO DA CHAVE PÚBLICA (da DLL do programa aplicativo eECFc previsto no Ato COTEPE/ICMS 17/04)</td><td colspan="5">6F145B30002E300BD49279DAF920E6512CC395CC89355DA87<br>92C671A01A7DF93FEF8DCBE19BE939B4F4DE7E2D4D8AACB<br>A7D11E1F80C8904763529740D63EF16BA7138007A83CE5E753<br>960C8F4491DA32E09BE16C41DFFC296EF174DC62399D3D303<br>20789F9425ED54C1C8117BC8EF53E7B27A2FCD2F9E5AC4DFB<br>FBA0971B00F9</td></tr>
+<tr><td colspan="2">EXPOENTE DA CHAVE PÚBLICA</td><td colspan="5">03</td></tr>
+<tr><td colspan="7">O código nacional de identificação de equipamento ecf (cniee) para este modelo e versão de software básico é: 03.08.07</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DEFABRICAÇÃO DO EQUIPAMENTO:
 
-<table><tr><td>     <p>             FORMATAÇAO  GERAL:       </p><p></p>                <p>             FFMMAALLLLLLLLLLLLLL       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>   </tr><tr><td>     <p>             FF  (COD. FABRICANTE):       </p><p></p>               </td>    <td>     <p>             BE       </p><p></p>               </td>   </tr><tr><td>     <p>             MM  (MODELO):       </p><p></p>               </td>    <td>     <p>             03       </p><p></p>               </td>   </tr><tr><td>     <p>             AA       </p><p></p>               </td>    <td>     <p>             ANO  DE FABRICAÇÃO DO EQUIPAMENTO       </p><p></p>               </td>   </tr><tr><td>     <p>             LLLLLLLLLLLLLL       </p><p></p>               </td>    <td>     <p>             Caracteres  seqüenciais livres atribuídos pelo fabricante       </p><p></p>               </td>   </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL |  |
+| --- | --- |
+| FF (COD. FABRICANTE): | BE |
+| MM (MODELO): | 03 |
+| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3.IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>             RAZÃO  SOCIAL       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             INSCRIÇÃO  ESTADUAL       </p><p></p>               </td>   </tr><tr><td>     <p>             BEMATECH  S.A.       </p><p></p>               </td>    <td>     <p>             82.373.077/0001-71       </p><p></p>               </td>    <td>     <p>             101.814.65-30       </p><p></p>               </td>   </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| BEMATECH S.A. | 82.373.077/0001-71 | 101.814.65-30 |
 
 4\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWAREBÁSICO:
 
-<table><tr><td>     <p>      ITEM             </p><p></p>               </td>    <td>     <p>      CARACTERISTICAS             </p><p></p>               </td>    <td>     <p>      SITUAÇÃO             </p><p></p>               </td>   </tr><tr><td>     <p>      4.1.             </p><p></p>               </td>    <td>     <p>      Cupom Fiscal para registro de prestação de serviço  de transporte de passageiro             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>   </tr><tr><td>     <p>      4.2.             </p><p></p>               </td>    <td>     <p>      Autenticação             </p><p></p>               </td>    <td>     <p>      Não             </p><p></p>               </td>   </tr><tr><td>     <p>      4.3.             </p><p></p>               </td>    <td>     <p>      Impressão de cheque             </p><p></p>               </td>    <td>     <p>      Não             </p><p></p>               </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 4.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Sim |
+| 4.2. | Autenticação | Não |
+| 4.3. | Impressão de cheque | Não |
 
 4.4 OPERAÇÃO DE CANCELAMENTOS
 
-<table><tr><td colspan="14">     <p>             CANCELAMENTOS       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>      ITEM             </p><p></p>               </td>    <td colspan="2">     <p>      CUPOM EMITIDO             </p><p></p>               </td>    <td colspan="2">     <p>      CUPOM EM EMISSÃO             </p><p></p>               </td>    <td colspan="2">     <p>      OPERAÇÃO ACRÉSCIMO ITEM             </p><p></p>               </td>    <td colspan="2">     <p>      OPERAÇÃO     </p>     <p>      DESCONTO ITEM             </p><p></p>               </td>    <td colspan="2">     <p>      OPERAÇÃO ACRÉSCIMO SUBTOTAL             </p><p></p>               </td>    <td colspan="2">     <p>      OPERAÇÃO DESCONTO     </p>     <p>      SUBTOTAL             </p><p></p>               </td>   </tr><tr><td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>    <td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>    <td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>    <td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>    <td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>    <td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>    <td>     <p>      ICMS             </p><p></p>               </td>    <td>     <p>      ISSQN             </p><p></p>               </td>   </tr><tr><td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>    <td>     <p>      Sim             </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRÉSCIMO ITEM</td><td colspan="2">OPERAÇÃO<br>DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRÉSCIMO SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO<br>SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+</table>
 
 4.5.OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS
 
-<table><tr><td colspan="4">     <p>             ACRÉSCIMOS       </p><p></p>               </td>    <td colspan="4">     <p>             DESCONTOS       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             ITEM       </p><p></p>               </td>    <td colspan="2">     <p>             SUBTOTAL       </p><p></p>               </td>    <td colspan="2">     <p>             ITEM       </p><p></p>               </td>    <td colspan="2">     <p>             SUBTOTAL       </p><p></p>               </td>   </tr><tr><td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             *Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             *Sim       </p><p></p>               </td>   </tr><tr><td colspan="8">     <p>             *  Parametrizável       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>*Sim</td><td>Sim</td><td>*Sim</td></tr>
+<tr><td colspan="8">* Parametrizável</td></tr>
+</table>
 
 5\. TOTALIZADORES:
 
@@ -70,35 +105,62 @@ As identificações textuais e siglas dos indicadoresobedecem as disposições d
 
 8.SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADOR GERAL (GT):
 
-<table><tr><td>     <p>             SÍMBOLO:       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             LOCAL  DE IMPRESSÃO NO CUPOM FISCAL:       </p><p></p>               </td>    <td>     <p>             Junto  e após o valor do item       </p><p></p>               </td>   </tr></table>
+| SÍMBOLO: | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | Junto e após o valor do item |
+| --- | --- | --- |
 
 9\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELOHARDWARE:
 
 9.1. SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>     <p>             QUANTIDADE  DE LACRES       </p><p></p>               </td>    <td>     <p>      LOCAL DE INSTALAÇÃO             </p><p></p>               </td>   </tr><tr><td>     <p>             02  EXTERNO       </p><p></p>               </td>    <td>     <p>             na  posição central das laterais do ECF utilizando-se haste metálico que  transpassa orifício do pino metálico de lacração.       </p><p></p>               </td>   </tr><tr><td>     <p>             01  INTERNO       </p><p></p>               </td>    <td>     <p>             Sobre  a placa controladora fiscal fixando o invólucro plástico que contém o  dispositivo de MFD e a EPROM que contém o software básico através de pino  plástico perfurado.       </p><p></p>               </td>   </tr></table>
+| QUANTIDADE DE LACRES | LOCAL DE INSTALAÇÃO |
+| --- | --- |
+| 02 EXTERNO | na posição central das laterais do ECF utilizando-se haste metálico que transpassa orifício do pino metálico de lacração. |
+| 01 INTERNO | Sobre a placa controladora fiscal fixando o invólucro plástico que contém o dispositivo de MFD e a EPROM que contém o software básico através de pino plástico perfurado. |
 
 9.2. PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>     <p>             MATERIAL       </p><p></p>               </td>    <td>     <p>             FIXAÇÃO       </p><p></p>               </td>    <td>     <p>             LOCALIZAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             Alumínio       </p><p></p>               </td>    <td>     <p>      Rebitada             </p><p></p>               </td>    <td>     <p>             Posição  lateral direita do gabinete do ECF       </p><p></p>               </td>   </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Alumínio | Rebitada | Posição lateral direita do gabinete do ECF |
 
 9.3.MECANISMO IMPRESSOR:
 
-<table><tr><td>     <p>             MARCA       </p><p></p>               </td>    <td>     <p>             MODELO       </p><p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             COLUNAS       </p><p></p>               </td>    <td>     <p>             ALIMENTAÇÃO  DE PAPEL       </p><p></p>               </td>   </tr><tr><td>     <p>             BEMATECH       </p><p></p>               </td>    <td>     <p>             LT-388       </p><p></p>               </td>    <td>     <p>             Térmico       </p><p></p>               </td>    <td>     <p>             48       </p><p></p>               </td>    <td>     <p>             Sensor  de ausência de papel do tipo óptico       </p><p></p>               </td>   </tr></table>
+| MARCA | MODELO | TIPO | COLUNAS | ALIMENTAÇÃO DE PAPEL |
+| --- | --- | --- | --- | --- |
+| BEMATECH | LT-388 | Térmico | 48 | Sensor de ausência de papel do tipo óptico |
 
 9.4.MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>             TIPO  DE DISPOSITIVO       </p><p></p>               </td>    <td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             CAPACIDADE       </p><p></p>               </td>    <td>     <p>             RECEPTÁCULO  ADICIONAL       </p><p></p>               </td>   </tr><tr><td>     <p>      OTP PROM             </p><p></p>               </td>    <td>     <p>      27C4001 ou equivalente             </p><p></p>               </td>    <td>     <p>      512 KB             </p><p></p>               </td>    <td>     <p>      Um             </p><p></p>               </td>   </tr></table>
+| TIPO DE DISPOSITIVO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP PROM | 27C4001 ou equivalente | 512 KB | Um |
 
 9.5. MEMÓRIA DE FITA-DETALHE:
 
-<table><tr><td>     <p>      TIPO DE DISPOSITIVO             </p><p></p>               </td>    <td>     <p>      IDENTIFICAÇÃO             </p><p></p>               </td>    <td>     <p>      CAPACIDADE             </p><p></p>               </td>    <td>     <p>      RECEPTÁCULO ADICIONAL             </p><p></p>               </td>    <td>     <p>      TIPO DE FIXAÇÃO             </p><p></p>               </td>   </tr><tr><td>     <p>      MEMÓRIA NAND FLASH             </p><p></p>               </td>    <td>     <p>      *VÁRIOS MODELOS             </p><p></p>               </td>    <td>     <p>      VARIÁVEL DE 8 A 32 MB             </p><p></p>               </td>    <td>     <p>      NÃO SE APLICA             </p><p></p>               </td>    <td>     <p>      REMOVÍVEL COM LACRE             </p><p></p>               </td>   </tr><tr><td colspan="5">     <p>      Observações: *Conforme relacionado nas disposições  gerais, subitem 11.7.             </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td>TIPO DE DISPOSITIVO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td><td>TIPO DE FIXAÇÃO</td></tr>
+<tr><td>MEMÓRIA NAND FLASH</td><td>*VÁRIOS MODELOS</td><td>VARIÁVEL DE 8 A 32 MB</td><td>NÃO SE APLICA</td><td>REMOVÍVEL COM LACRE</td></tr>
+<tr><td colspan="5">Observações: *Conforme relacionado nas disposições gerais, subitem 11.7.</td></tr>
+</table>
 
 9.6. PORTAS
 
 9.6.1. PLACA CONTROLADORA :
 
-<table><tr><td>     <p>      IDENTIFICAÇÃO             </p><p></p>               </td>    <td>     <p>      LOCAL             </p><p></p>               </td>    <td>     <p>      TIPO             </p><p></p>               </td>    <td>     <p>      FUNÇÃO             </p><p></p>               </td>   </tr><tr><td>     <p>      CN1             </p><p></p>               </td>    <td>     <p>      externo             </p><p></p>               </td>    <td>     <p>      conector circular de 3 pinos             </p><p></p>               </td>    <td>     <p>      entrada de alimentação da fonte externa             </p><p></p>               </td>   </tr><tr><td>     <p>      CN2             </p><p></p>               </td>    <td>     <p>      externo             </p><p></p>               </td>    <td>     <p>      RJ-11             </p><p></p>               </td>    <td>     <p>      conexão com a gaveta             </p><p></p>               </td>   </tr><tr><td>     <p>      CN4             </p><p></p>               </td>    <td>     <p>      externo             </p><p></p>               </td>    <td>     <p>      DB9-fêmea             </p><p></p>               </td>    <td>     <p>      interface serial para uso exclusivo do FISCO             </p><p></p>               </td>   </tr><tr><td>     <p>      CN5             </p><p></p>               </td>    <td>     <p>      externo             </p><p></p>               </td>    <td>     <p>      DB9-fêmea             </p><p></p>               </td>    <td>     <p>      interface serial para uso do aplicativo             </p><p></p>               </td>   </tr><tr><td>     <p>      CN8             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      barra de pinos 1x3             </p><p></p>               </td>    <td>     <p>      sinais NMI, RESET e GND             </p><p></p>               </td>   </tr><tr><td>     <p>      CN10             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      barra de pinos 2x20             </p><p></p>               </td>    <td>     <p>      conexão com a Memória de Fita-detalhe (MFD)             </p><p></p>               </td>   </tr><tr><td>     <p>      CN12             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      soquete para barra de pinos 2x20             </p><p></p>               </td>    <td>     <p>      conexão com a Memória Fiscal (MF)             </p><p></p>               </td>   </tr><tr><td>     <p>      CN16             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      barra de pinos 1x4             </p><p></p>               </td>    <td>     <p>      conexão com a guilhotina             </p><p></p>               </td>   </tr><tr><td>     <p>      CN17             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      barra de pinos 1x6             </p><p></p>               </td>    <td>     <p>      conexão com o sensor de papel e                          head up.             </p><p></p>               </td>   </tr><tr><td>     <p>      CN18             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      “flat cable” com 28 vias             </p><p></p>               </td>    <td>     <p>      conexão com o mecanismo impressor             </p><p></p>               </td>   </tr><tr><td>     <p>      CN19             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      barra de pinos 1x4             </p><p></p>               </td>    <td>     <p>      conexão com o mecanismo impressor             </p><p></p>               </td>   </tr><tr><td>     <p>      CN22             </p><p></p>               </td>    <td>     <p>      interno             </p><p></p>               </td>    <td>     <p>      barra de pinos 1x7             </p><p></p>               </td>    <td>     <p>      conexão com o teclado             </p><p></p>               </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| CN1 | externo | conector circular de 3 pinos | entrada de alimentação da fonte externa |
+| CN2 | externo | RJ-11 | conexão com a gaveta |
+| CN4 | externo | DB9-fêmea | interface serial para uso exclusivo do FISCO |
+| CN5 | externo | DB9-fêmea | interface serial para uso do aplicativo |
+| CN8 | interno | barra de pinos 1x3 | sinais NMI, RESET e GND |
+| CN10 | interno | barra de pinos 2x20 | conexão com a Memória de Fita-detalhe (MFD) |
+| CN12 | interno | soquete para barra de pinos 2x20 | conexão com a Memória Fiscal (MF) |
+| CN16 | interno | barra de pinos 1x4 | conexão com a guilhotina |
+| CN17 | interno | barra de pinos 1x6 | conexão com o sensor de papel e head up. |
+| CN18 | interno | “flat cable” com 28 vias | conexão com o mecanismo impressor |
+| CN19 | interno | barra de pinos 1x4 | conexão com o mecanismo impressor |
+| CN22 | interno | barra de pinos 1x7 | conexão com o teclado |
 
 10\. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS:
 

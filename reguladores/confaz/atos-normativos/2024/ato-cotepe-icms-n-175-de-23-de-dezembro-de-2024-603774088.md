@@ -31,7 +31,12 @@ a) o item 10 ao campo referente ao Estado de Mato Grosso:
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA/OPERAÇÃO INTERNA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>Importação, Transferência e operação interna</p></td>      <td rowspan="1" colspan="1"><p>08.070.566/0017-69</p></td>      <td rowspan="1" colspan="1"><p>13.356.794-0</p></td>      <td rowspan="1" colspan="1"><p>ATVOS BIOENERGIA BRENCO S.A.</p></td>      <td rowspan="1" colspan="1"><p>11.09.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA/OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>10</td><td>MT</td><td>EAC</td><td>Importação, Transferência e operação interna</td><td>08.070.566/0017-69</td><td>13.356.794-0</td><td>ATVOS BIOENERGIA BRENCO S.A.</td><td>11.09.2024</td></tr>
+</table>
 
 ";
 
@@ -39,7 +44,13 @@ b) os itens 5 e 6 ao campo referente ao Estado de Mato Grosso do Sul:
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA/OPERAÇÃO INTERNA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÕES INTERNAS</p></td>      <td rowspan="1" colspan="1"><p>15.527.906/0007-21</p></td>      <td rowspan="1" colspan="1"><p>28.224.376-3</p></td>      <td rowspan="1" colspan="1"><p>RAIZEN CENTRO-SUL S/A</p></td>      <td rowspan="1" colspan="1"><p>3.12.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÕES INTERNAS</p></td>      <td rowspan="1" colspan="1"><p>15.527.906/0035-85</p></td>      <td rowspan="1" colspan="1"><p>28.340.504-0</p></td>      <td rowspan="1" colspan="1"><p>RAIZEN CENTRO-SUL S/A</p></td>      <td rowspan="1" colspan="1"><p>3.12.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA/OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÕES INTERNAS</td><td>15.527.906/0007-21</td><td>28.224.376-3</td><td>RAIZEN CENTRO-SUL S/A</td><td>3.12.2024</td></tr>
+<tr><td>6</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÕES INTERNAS</td><td>15.527.906/0035-85</td><td>28.340.504-0</td><td>RAIZEN CENTRO-SUL S/A</td><td>3.12.2024</td></tr>
+</table>
 
 ";
 
@@ -47,7 +58,12 @@ II - o item 11 ao campo referente ao Estado de Mato Grosso no Anexo IV:
 
 "ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>Operação interna e Interestadual armazenagem</p></td>      <td rowspan="1" colspan="1"><p>08.070.566/0017-69</p></td>      <td rowspan="1" colspan="1"><p>13.356.794-0</p></td>      <td rowspan="1" colspan="1"><p>ATVOS BIOENERGIA BRENCO S.A.</p></td>      <td rowspan="1" colspan="1"><p>11.09.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>11</td><td>MT</td><td>EAC</td><td>Operação interna e Interestadual armazenagem</td><td>08.070.566/0017-69</td><td>13.356.794-0</td><td>ATVOS BIOENERGIA BRENCO S.A.</td><td>11.09.2024</td></tr>
+</table>
 
 ".
 

@@ -45,7 +45,10 @@ Redação original, efeitos até 20.10.97.
 
 Cláusula primeira Fica o Estado de Minas Gerais autorizado a dispensar, nos percentuais abaixo indicados, os créditos tributários, constituídos ou não, cujos fatos geradores do ICMS tenham ocorrido no período de 16 de abril de 1991 a 16 de setembro de 1996, bem como a dispensar a cobrança de juros e multas, referentes às operações de exportação dos seguintes produtos semi-elaborados:
 
-<table><tr><td>                <p>      Descrição     </p>    </td>    <td>                <p>      Posição NBM/SH     </p>    </td>    <td>                <p>      Percentual de Redução %     </p>    </td>   </tr><tr><td>                <p>      Ferroligas e ferro gusa     </p>    </td>    <td>                <p>      7201 e 7202     </p>    </td>    <td>                <p>      85     </p>    </td>   </tr><tr><td>                <p>      Minérios e seus concentrados e aglomerados     </p>    </td>    <td>                <p>      2502 a 2512, 2601 a 2615 e 2617     </p>    </td>    <td>                <p>      60     </p>    </td>   </tr></table>
+| Descrição | Posição NBM/SH | Percentual de Redução % |
+| --- | --- | --- |
+| Ferroligas e ferro gusa | 7201 e 7202 | 85 |
+| Minérios e seus concentrados e aglomerados | 2502 a 2512, 2601 a 2615 e 2617 | 60 |
 
 Cláusula segunda
 

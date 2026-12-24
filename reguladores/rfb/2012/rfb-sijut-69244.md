@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69244"
-sha256_texto: "42f39f50175d7f2cf2b92ac73b553d77a0b33676c8afc7124840c856055a2f78"
+sha256_texto: "d982083aacb7ec16013131e7360ea457946cfeb27cec56e25b758a1e996afaaa"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/STM nº 17, de 20 de abril de 2012
@@ -27,7 +27,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS , tendo em vista a co
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>  				PROCESSO  				  				</p>  			</td>  			<td>  				<p>  				DT.  				EFEITO   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.192.890/0001-80  				  				</p>  			</td>  			<td>  				<p>MARENG  				TRANSPORTES E COMERCIO LTDA   				</p>  			</td>  			<td>  				<p>11070.720.767/2012-93  				  				</p>  			</td>  			<td>  				<p>02/05/2012  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>93.767.044/0001-22  				  				</p>  			</td>  			<td>  				<p>ISAIAS  				SOUZA POSPICH ME   				</p>  			</td>  			<td>  				<p>11070.720.715/2012-17  				  				</p>  			</td>  			<td>  				<p>02/05/2012  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 00.192.890/0001-80 | MARENG TRANSPORTES E COMERCIO LTDA | 11070.720.767/2012-93 | 02/05/2012 |
+| 93.767.044/0001-22 | ISAIAS SOUZA POSPICH ME | 11070.720.715/2012-17 | 02/05/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

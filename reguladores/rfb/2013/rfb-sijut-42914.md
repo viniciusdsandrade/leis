@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42914"
-sha256_texto: "14e58b40c81bb62567e7d2aee5fd488e9515e3d572123d8db35f24905acd669d"
+sha256_texto: "8b8b3c40f534e834f989dce7fc79a078aadbd9428122386b0cba10a35ab95473"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 63, de 10 de junho de 2013
@@ -25,6 +25,14 @@ O DELEGADO DA RECEITA FEDERAL EM MANAUS, no uso das atribuições que lhe confer
 
 Artigo único. Fica autorizado o fornecimento de 4.560 (quatro mil, quinhentos e sessenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Característica </p>    </td>    <td>    <p>Quantidade    de Caixas</p>    </td>    <td>    <p>Quantidade    de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>BUCHANAS SPECIAL RESERVE </p>    </td>    <td>    <p>Uísque 18 anos; 6x750ML </p>    </td>    <td>    <p>120</p>    </td>    <td>    <p>720</p>    </td>   </tr>   <tr>    <td>    <p>JOHNNIE WALKER DOUBLE BLACK LABEL </p>    </td>    <td>    <p>Uísque 12 anos; 12x1000ML </p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>2.400</p>    </td>   </tr>   <tr>    <td>    <p>JOHNNIE WALKER GOLD RESERVE </p>    </td>    <td>    <p>Uísque 15 anos; 6x750ML </p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>JOHNNIE WALKER PLATINUM LABEL </p>    </td>    <td>    <p>Uísque 18 anos; 6x750ML </p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>JOHNNIE WALKER SWING </p>    </td>    <td>    <p>Uísque 15 anos; 12x750ML </p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>JOHNNIE WALKER BLUE </p>    </td>    <td>    <p>Uísque 21 anos; 6x750ML </p>    </td>    <td>    <p>40</p>    </td>    <td>    <p>240</p>    </td>   </tr>   <tr>    <td>    <p>TOTAL </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>4.560</p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| BUCHANAS SPECIAL RESERVE | Uísque 18 anos; 6x750ML | 120 | 720 |
+| JOHNNIE WALKER DOUBLE BLACK LABEL | Uísque 12 anos; 12x1000ML | 200 | 2.400 |
+| JOHNNIE WALKER GOLD RESERVE | Uísque 15 anos; 6x750ML | 50 | 300 |
+| JOHNNIE WALKER PLATINUM LABEL | Uísque 18 anos; 6x750ML | 50 | 300 |
+| JOHNNIE WALKER SWING | Uísque 15 anos; 12x750ML | 50 | 600 |
+| JOHNNIE WALKER BLUE | Uísque 21 anos; 6x750ML | 40 | 240 |
+| TOTAL | - | - | 4.560 |
 
 LEONARDO BARBOSA FROTA

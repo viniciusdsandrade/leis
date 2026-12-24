@@ -41,10 +41,196 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26241 - Universidade Federal do Paraná</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>4.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.000.000</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0041</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Paraná</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>650</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>681</p></td><td><p>2.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>265.634</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>265.634</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0043</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>265.634</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>681</p></td><td><p>3.813</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>681</p></td><td><p>261.821</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>265.634</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>265.634</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26284 - Fundação Universidade Federal de Ciências da Saúde de Porto Alegre</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>593.745</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>593.745</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0043</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>593.745</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>593.745</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>593.745</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>593.745</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26404 - Instituto Federal Baiano</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>350.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>350.000</p></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL 0029</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado da Bahia</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>350.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>650</p></td><td><p>350.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>350.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>350.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26405 - Instituto Federal do Ceará</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>303.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>303.000</p></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL 0023</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado do Ceará</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>303.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>650</p></td><td><p>303.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>303.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>303.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26447 - Universidade Federal do Oeste da Bahia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>104.500</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 14XN</p></td><td><p>Implantação da Universidade Federal do Oeste da Bahia - UFOB</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.500</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 14XN 0029</p></td><td><p>Implantação da Universidade Federal do Oeste da Bahia - UFOB - No Estado da Bahia</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>681</p></td><td><p>104.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>104.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>104.500</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>37.435.364.665</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>37.435.364.665</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>37.435.364.665</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>344</p></td><td><p>37.435.364.665</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>37.435.364.665</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>37.435.364.665</p></td></tr></table>
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 26241 - Universidade Federal do Paraná |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 4.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 4.000.000 |
+| 12 364 | 2080 20RK 0041 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Paraná |  |  |  |  |  |  | 4.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 650 | 2.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 681 | 2.000.000 |
+| TOTAL - FISCAL | 4.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 265.634 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 265.634 |
+| 12 364 | 2080 20RK 0043 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul |  |  |  |  |  |  | 265.634 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 681 | 3.813 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 681 | 261.821 |
+| TOTAL - FISCAL | 265.634 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 265.634 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26284 - Fundação Universidade Federal de Ciências da Saúde de Porto Alegre |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 593.745 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 593.745 |
+| 12 364 | 2080 20RK 0043 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul |  |  |  |  |  |  | 593.745 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 593.745 |
+| TOTAL - FISCAL | 593.745 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 593.745 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26404 - Instituto Federal Baiano |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 350.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 363 | 2080 20RL | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica |  |  |  |  |  |  | 350.000 |
+| 12 363 | 2080 20RL 0029 | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado da Bahia |  |  |  |  |  |  | 350.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 650 | 350.000 |
+| TOTAL - FISCAL | 350.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 350.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26405 - Instituto Federal do Ceará |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 303.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 363 | 2080 20RL | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica |  |  |  |  |  |  | 303.000 |
+| 12 363 | 2080 20RL 0023 | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado do Ceará |  |  |  |  |  |  | 303.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 650 | 303.000 |
+| TOTAL - FISCAL | 303.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 303.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26447 - Universidade Federal do Oeste da Bahia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 104.500 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 12 364 | 2080 14XN | Implantação da Universidade Federal do Oeste da Bahia - UFOB |  |  |  |  |  |  | 104.500 |
+| 12 364 | 2080 14XN 0029 | Implantação da Universidade Federal do Oeste da Bahia - UFOB - No Estado da Bahia |  |  |  |  |  |  | 104.500 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 681 | 104.500 |
+| TOTAL - FISCAL | 104.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 104.500 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 37.435.364.665 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 37.435.364.665 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 37.435.364.665 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 344 | 37.435.364.665 |
+| TOTAL - FISCAL | 37.435.364.665 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 37.435.364.665 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26241 - Universidade Federal do Paraná</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>4.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.000.000</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0041</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Paraná</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>281</p></td><td><p>2.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.000.000</p></td></tr></table>
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 26241 - Universidade Federal do Paraná |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 4.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 4.000.000 |
+| 12 364 | 2080 20RK 0041 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Paraná |  |  |  |  |  |  | 4.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 2.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 281 | 2.000.000 |
+| TOTAL - FISCAL | 4.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.000.000 |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>265.634</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>265.634</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0043</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>265.634</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>281</p></td><td><p>3.813</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>281</p></td><td><p>261.821</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>265.634</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>265.634</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26284 - Fundação Universidade Federal de Ciências da Saúde de Porto Alegre</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>593.745</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>593.745</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0043</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>593.745</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>280</p></td><td><p>593.745</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>593.745</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>593.745</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26404 - Instituto Federal Baiano</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>350.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>350.000</p></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL 0029</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado da Bahia</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>350.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>350.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>350.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>350.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26405 - Instituto Federal do Ceará</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>303.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>303.000</p></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL 0023</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado do Ceará</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>303.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>303.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>303.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>303.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26447 - Universidade Federal do Oeste da Bahia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>104.500</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 14XN</p></td><td><p>Implantação da Universidade Federal do Oeste da Bahia - UFOB</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.500</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 14XN 0029</p></td><td><p>Implantação da Universidade Federal do Oeste da Bahia - UFOB - No Estado da Bahia</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>104.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>104.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>104.500</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>37.435.364.665</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>37.435.364.665</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>37.435.364.665</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>37.435.364.665</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>37.435.364.665</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>37.435.364.665</p></td></tr></table>
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 265.634 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 265.634 |
+| 12 364 | 2080 20RK 0043 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul |  |  |  |  |  |  | 265.634 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 281 | 3.813 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 281 | 261.821 |
+| TOTAL - FISCAL | 265.634 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 265.634 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26284 - Fundação Universidade Federal de Ciências da Saúde de Porto Alegre |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 593.745 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 593.745 |
+| 12 364 | 2080 20RK 0043 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul |  |  |  |  |  |  | 593.745 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 280 | 593.745 |
+| TOTAL - FISCAL | 593.745 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 593.745 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26404 - Instituto Federal Baiano |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 350.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 363 | 2080 20RL | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica |  |  |  |  |  |  | 350.000 |
+| 12 363 | 2080 20RL 0029 | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado da Bahia |  |  |  |  |  |  | 350.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 350.000 |
+| TOTAL - FISCAL | 350.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 350.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26405 - Instituto Federal do Ceará |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 303.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 363 | 2080 20RL | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica |  |  |  |  |  |  | 303.000 |
+| 12 363 | 2080 20RL 0023 | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado do Ceará |  |  |  |  |  |  | 303.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 303.000 |
+| TOTAL - FISCAL | 303.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 303.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26447 - Universidade Federal do Oeste da Bahia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2080 | Educação de qualidade para todos | 104.500 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 12 364 | 2080 14XN | Implantação da Universidade Federal do Oeste da Bahia - UFOB |  |  |  |  |  |  | 104.500 |
+| 12 364 | 2080 14XN 0029 | Implantação da Universidade Federal do Oeste da Bahia - UFOB - No Estado da Bahia |  |  |  |  |  |  | 104.500 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 104.500 |
+| TOTAL - FISCAL | 104.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 104.500 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 37.435.364.665 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 37.435.364.665 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 37.435.364.665 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 144 | 37.435.364.665 |
+| TOTAL - FISCAL | 37.435.364.665 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 37.435.364.665 |  |  |  |  |  |  |  |  |

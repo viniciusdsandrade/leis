@@ -115,7 +115,63 @@ Cláusula Primeira: O Município/Estado solicitante se compromete a executar as 
 
 Cláusula Segunda: Com a finalidade de otimizar tempo de resposta e logística para o atendimento das demandas por cestas emergenciais, o Ministério da Cidadania dividiu o país em 7 regiões e 55 municípios-polos onde serão entregues as cestas emergenciais doadas pelo Ministério e onde deverão ser retirados os alimentos pelos entes federativos solicitantes das cestas, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTADOS</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS-POLO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE 1</p></td>      <td rowspan="1" colspan="1"><p>ACRE</p></td>      <td rowspan="1" colspan="1"><p>Rio Branco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cruzeiro do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AMAZONAS</p></td>      <td rowspan="1" colspan="1"><p>Manaus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Parintins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Barcelos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Humaitá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tabatinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RONDÔNIA</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vilhena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RORAIMA</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE 2</p></td>      <td rowspan="1" colspan="1"><p>AMAPÁ</p></td>      <td rowspan="1" colspan="1"><p>Macapá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PARÁ</p></td>      <td rowspan="1" colspan="1"><p>Belém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Santarém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>Palmas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>São Luís</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Imperatriz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Codó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>MATO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>Cuiabá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MATO GROSSO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dourados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>Goiânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE 1</p></td>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>Salvador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vitória da Conquista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Juazeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Irecê</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>Aracajú</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ALAGOAS</p></td>      <td rowspan="1" colspan="1"><p>Maceió</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Arapiraca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE 2</p></td>      <td rowspan="1" colspan="1"><p>PARAÍBA</p></td>      <td rowspan="1" colspan="1"><p>João Pessoa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Patos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PERNAMBUCO</p></td>      <td rowspan="1" colspan="1"><p>Recife</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Petrolina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>Natal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CEARÁ</p></td>      <td rowspan="1" colspan="1"><p>Maracanaú</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Crato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Crateús</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PIAUÍ</p></td>      <td rowspan="1" colspan="1"><p>Teresina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Parnaíba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>Campinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ESPÍRITO SANTO</p></td>      <td rowspan="1" colspan="1"><p>Vitória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MINAS GERAIS</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Montes Claros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Uberlândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO SUL</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pelotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Passo Fundo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Santa Maria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SANTA CATARINA</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chapecó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Joinville</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PARANÁ</p></td>      <td rowspan="1" colspan="1"><p>Curitiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Londrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cascavel</p></td>     </tr>    </tbody>   </table>
+| REGIÃO | ESTADOS | MUNICÍPIOS-POLO |
+| --- | --- | --- |
+| NORTE 1 | ACRE | Rio Branco |
+|  |  | Cruzeiro do Sul |
+|  | AMAZONAS | Manaus |
+|  |  | Parintins |
+|  |  | Barcelos |
+|  |  | Humaitá |
+|  |  | Tabatinga |
+|  | RONDÔNIA | Porto Velho |
+|  |  | Vilhena |
+|  | RORAIMA | Boa Vista |
+| NORTE 2 | AMAPÁ | Macapá |
+|  | PARÁ | Belém |
+|  |  | Santarém |
+|  | TOCANTINS | Palmas |
+|  | MARANHÃO | São Luís |
+|  |  | Imperatriz |
+|  |  | Codó |
+| CENTRO-OESTE | MATO GROSSO | Cuiabá |
+|  | MATO GROSSO DO SUL | Campo Grande |
+|  |  | Dourados |
+|  | GOIÁS | Goiânia |
+| NORDESTE 1 | BAHIA | Salvador |
+|  |  | Vitória da Conquista |
+|  |  | Juazeiro |
+|  |  | Irecê |
+|  | SERGIPE | Aracajú |
+|  | ALAGOAS | Maceió |
+|  |  | Arapiraca |
+| NORDESTE 2 | PARAÍBA | João Pessoa |
+|  |  | Patos |
+|  | PERNAMBUCO | Recife |
+|  |  | Petrolina |
+|  | RIO GRANDE DO NORTE | Natal |
+|  | CEARÁ | Maracanaú |
+|  |  | Crato |
+|  |  | Crateús |
+|  | PIAUÍ | Teresina |
+|  |  | Parnaíba |
+| SUDESTE | SÃO PAULO | Campinas |
+|  | ESPÍRITO SANTO | Vitória |
+|  | RIO DE JANEIRO | Rio de Janeiro |
+|  | MINAS GERAIS | Belo Horizonte |
+|  |  | Montes Claros |
+|  |  | Uberlândia |
+|  |  | Juiz de Fora |
+| SUL | RIO GRANDE DO SUL | Porto Alegre |
+|  |  | Pelotas |
+|  |  | Passo Fundo |
+|  |  | Santa Maria |
+|  | SANTA CATARINA | Florianópolis |
+|  |  | Chapecó |
+|  |  | Joinville |
+|  | PARANÁ | Curitiba |
+|  |  | Londrina |
+|  |  | Cascavel |
 
 Cláusula Terceira - Das obrigações do ente federativo solicitante
 
@@ -163,7 +219,8 @@ Cláusula Sétima: O foro para dirimir quaisquer questões oriundas da assinatur
 
 Nesses termos, esse ente federativo manifesta interesse em participar da Ação de Distribuição de Alimentos em caráter emergencial e complementar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e Data:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura e carimbo do Chefe do Poder Executivo do ente federativo:</p></td>     </tr>    </tbody>   </table>
+| Local e Data: | Assinatura e carimbo do Chefe do Poder Executivo do ente federativo: |
+| --- | --- |
 
 ANEXO II - FORMULÁRIO PARA DEMANDA DE CESTAS EMERGENCIAIS
 
@@ -171,16 +228,64 @@ Este Formulário tem por objetivo identificar a demanda por cestas emergenciais 
 
 Preencha abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1. INFORMAÇÕES GERAIS DO ENTE FEDERATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do Município ou Estado/DF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Código do IBGE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ do Município ou Estado/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço da Prefeitura ou Governo de Estado:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do(a) Prefeito(a) ou Governador(a):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefones de contato com DDD:</p><p>( )</p><p>( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>E-mail:</em></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1. INFORMAÇÕES GERAIS DO ENTE FEDERATIVO</td></tr>
+<tr><td colspan="2">Nome do Município ou Estado/DF:</td></tr>
+<tr><td colspan="2">Código do IBGE:</td></tr>
+<tr><td colspan="2">CNPJ do Município ou Estado/DF</td></tr>
+<tr><td>Endereço da Prefeitura ou Governo de Estado:</td><td>CEP:</td></tr>
+<tr><td colspan="2">Nome do(a) Prefeito(a) ou Governador(a):</td></tr>
+<tr><td colspan="2">Telefones de contato com DDD:<br>( )<br>( )</td></tr>
+<tr><td colspan="2"><em>E-mail:</em></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2. DOCUMENTO DE RECONHECIMENTO DA EMERGÊNCIA OU ESTADO DE CALAMIDADE PÚBLICA</p><p>(Decreto, Portaria, outros)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+2. DOCUMENTO DE RECONHECIMENTO DA EMERGÊNCIA OU ESTADO DE CALAMIDADE PÚBLICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3. SETOR RESPONSÁVEL PELA AÇÃO DE DISTRIBUIÇÃO DE CESTAS EMERGENCIAIS</p><p>(Secretaria, Diretoria, Coordenação, outros)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
+(Decreto, Portaria, outros)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>4. COORDENADOR(A) GERAL DA AÇÃO DE DISTRIBUIÇÃO DE CESTAS EMERGENCIAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>E-mail:</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone de contato com DDD:</p><p>( )</p><p>( )</p></td>     </tr>    </tbody>   </table>
+3. SETOR RESPONSÁVEL PELA AÇÃO DE DISTRIBUIÇÃO DE CESTAS EMERGENCIAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5. QUANTIDADE DE CESTAS EMERGENCIAIS PLEITEADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de cestas:</p></td>     </tr>    </tbody>   </table>
+(Secretaria, Diretoria, Coordenação, outros)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>6. LOCAL DE ARMAZENAMENTO DAS CESTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do Local:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complemento:</p></td>      <td rowspan="1" colspan="1"><p>Bairro:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município/UF:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>    </tbody>   </table>
+4. COORDENADOR(A) GERAL DA AÇÃO DE DISTRIBUIÇÃO DE CESTAS EMERGENCIAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>7. DADOS DO ÓRGÃO DE CONTROLE SOCIAL</p><p>(Relatório de execução, lista de beneficiários e demais informações pertinentes deverão ser submetidos ao conselho).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome da Entidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complemento:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município:</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone Fixo (com DDD):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone Celular (com DDD):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail: (informe apenas um)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Dirigente/representante: (nome e cargo):</p></td>     </tr>    </tbody>   </table>
+Nome:
+
+CPF:
+
+Cargo/Função:
+
+*E-mail:*
+
+Telefone de contato com DDD:
+
+( )
+
+( )
+
+5. QUANTIDADE DE CESTAS EMERGENCIAIS PLEITEADAS
+
+Número de cestas:
+
+<table>
+<tr></tr>
+<tr><td colspan="2">6. LOCAL DE ARMAZENAMENTO DAS CESTAS</td></tr>
+<tr><td colspan="2">Nome do Local:</td></tr>
+<tr><td colspan="2">Endereço:</td></tr>
+<tr><td>Complemento:</td><td>Bairro:</td></tr>
+<tr><td>Município/UF:</td><td>CEP:</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="2">7. DADOS DO ÓRGÃO DE CONTROLE SOCIAL<br>(Relatório de execução, lista de beneficiários e demais informações pertinentes deverão ser submetidos ao conselho).</td></tr>
+<tr><td colspan="2">Nome da Entidade:</td></tr>
+<tr><td colspan="2">Endereço:</td></tr>
+<tr><td>Complemento:</td><td>CEP:</td></tr>
+<tr><td>Município:</td><td>UF:</td></tr>
+<tr><td colspan="2">Telefone Fixo (com DDD):</td></tr>
+<tr><td colspan="2">Telefone Celular (com DDD):</td></tr>
+<tr><td colspan="2">E-mail: (informe apenas um)</td></tr>
+<tr><td colspan="2">Dirigente/representante: (nome e cargo):</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62909/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62909"
-sha256_texto: "35a4d8b385a7d6d8f4e3b48f3b24715fccb8187737946cc2f18c17a9c4559d9d"
+sha256_texto: "28f78ed9368f953af99dae165f7a99ae74fb0d5e55b2ffc0fd0f7cb4c00c1be3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 55, de 7 de abril de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 150(cento e cinqüenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			Marca  			Comercial  		</td>  		<td>  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			CHIVAS  			REGAL 18 YEARS  		</td>  		<td>  			Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos  		</td>  		<td>  			<p>150</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 150 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

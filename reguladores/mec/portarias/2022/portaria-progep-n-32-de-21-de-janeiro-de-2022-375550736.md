@@ -23,7 +23,9 @@ A PRÓ-REITORA DE GESTÃO DE PESSOAS EM EXERCÍCIO DA UNIVERSIDADE FEDERAL DE UB
 
 **Art. 1º** PRORROGAR, por mais 02 (dois) anos o prazo de validade dos Concursos Públicos e Processos Seletivos Simplificados regidos pelos seguintes editais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Número do edital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Tipo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Unidade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Área/Subárea</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Publicação da homologação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Validade inicial</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nova validade após suspensão (COVID-19)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Novo prazo de validade</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57/2019</p></td>      <td rowspan="1" colspan="1"><p>Professor Visitante</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Ciências Humanas Pontal</p></td>      <td rowspan="1" colspan="1"><p>Dinâmicas socioambientais</p></td>      <td rowspan="1" colspan="1"><p>01/07/2019</p></td>      <td rowspan="1" colspan="1"><p>01/07/2021</p></td>      <td rowspan="1" colspan="1"><p>04/02/2022</p></td>      <td rowspan="1" colspan="1"><p>04/02/2024</p></td>     </tr>    </tbody>   </table>
+| **Número do edital** | **Tipo** | **Unidade** | **Área/Subárea** | **Publicação da homologação** | **Validade inicial** | **Nova validade após suspensão (COVID-19)** | **Novo prazo de validade** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 57/2019 | Professor Visitante | Instituto de Ciências Humanas Pontal | Dinâmicas socioambientais | 01/07/2019 | 01/07/2021 | 04/02/2022 | 04/02/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor nesta data.
 

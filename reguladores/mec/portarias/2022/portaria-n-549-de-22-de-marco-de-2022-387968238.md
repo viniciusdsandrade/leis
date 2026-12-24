@@ -31,7 +31,12 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>      <td rowspan="1" colspan="1"><p>Tipo (Concessão/Renovação)</p></td>      <td rowspan="1" colspan="1"><p>Período de Certificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>90.094.137/0001-45</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO CULTURAL E BENEFICENTE JARDIM DE INFANCIA PINOQUIO</p></td>      <td rowspan="1" colspan="1"><p>Canoas/RS</p></td>      <td rowspan="1" colspan="1"><p>23000.028428/2020-74</p></td>      <td rowspan="1" colspan="1"><p>269/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>15/12/2020 a 14/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>12.360.871/0001-03</p></td>      <td rowspan="1" colspan="1"><p>PATRONATO PADRE LUIZ BARBOSA MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza/CE</p></td>      <td rowspan="1" colspan="1"><p>23000.028423/2020-41</p></td>      <td rowspan="1" colspan="1"><p>271/2022</p></td>      <td rowspan="1" colspan="1"><p>Concessão</p></td>      <td rowspan="1" colspan="1"><p>3 (três) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>56.720.774/0001-41</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO ROMI</p></td>      <td rowspan="1" colspan="1"><p>Santa Bárbara D'Oeste/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.011101/2021-44</p></td>      <td rowspan="1" colspan="1"><p>267/2022</p></td>      <td rowspan="1" colspan="1"><p>Concessão</p></td>      <td rowspan="1" colspan="1"><p>3 (três) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>95.431.284/0001-87</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE ESCOLAR DE SANTA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz do Sul/RS</p></td>      <td rowspan="1" colspan="1"><p>23000.000103/2019-93</p></td>      <td rowspan="1" colspan="1"><p>278/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>1º/01/2019 a 31/12/2021</p></td>     </tr>    </tbody>   </table>
+|  | CNPJ | Nome da Entidade | Local | Nº do Processo | Nota Técnica | Tipo (Concessão/Renovação) | Período de Certificação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 90.094.137/0001-45 | ASSOCIACAO CULTURAL E BENEFICENTE JARDIM DE INFANCIA PINOQUIO | Canoas/RS | 23000.028428/2020-74 | 269/2022 | Renovação | 15/12/2020 a 14/12/2025 |
+| 2 | 12.360.871/0001-03 | PATRONATO PADRE LUIZ BARBOSA MOREIRA | Fortaleza/CE | 23000.028423/2020-41 | 271/2022 | Concessão | 3 (três) anos |
+| 3 | 56.720.774/0001-41 | FUNDACAO ROMI | Santa Bárbara D'Oeste/SP | 23000.011101/2021-44 | 267/2022 | Concessão | 3 (três) anos |
+| 4 | 95.431.284/0001-87 | SOCIEDADE ESCOLAR DE SANTA CRUZ | Santa Cruz do Sul/RS | 23000.000103/2019-93 | 278/2022 | Renovação | 1º/01/2019 a 31/12/2021 |
 
 PORTARIA Nº 550, DE 22 DE MARÇO DE 2022
 
@@ -51,11 +56,19 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>      <td rowspan="1" colspan="1"><p>Tipo (Concessão/Renovação)</p></td>      <td rowspan="1" colspan="1"><p>Período de Certificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>00.109.322/0001-73</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO SOCIAL PAX</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>      <td rowspan="1" colspan="1"><p>23000.024113/2020-58</p></td>      <td rowspan="1" colspan="1"><p>142/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>19/10/2020 a 18/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>29.098.381/0001-75</p></td>      <td rowspan="1" colspan="1"><p>UNIAO ASSISTENCIAL SAO JOSE</p></td>      <td rowspan="1" colspan="1"><p>Campo dos Goytacazes/RJ</p></td>      <td rowspan="1" colspan="1"><p>23000.011856/2015-09</p></td>      <td rowspan="1" colspan="1"><p>257/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>21/09/2015 a 20/09/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>50.226.117/0001-66</p></td>      <td rowspan="1" colspan="1"><p>IRMANDADE DA SANTA CASA DE MISERICORDIA DE ITU</p></td>      <td rowspan="1" colspan="1"><p>Itu/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.013841/2017-39</p></td>      <td rowspan="1" colspan="1"><p>259/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>1º/01/2015 a 31/12/2017</p></td>     </tr>    </tbody>   </table>
+|  | CNPJ | Nome da Entidade | Local | Nº do Processo | Nota Técnica | Tipo (Concessão/Renovação) | Período de Certificação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 00.109.322/0001-73 | INSTITUTO SOCIAL PAX | Brasília/DF | 23000.024113/2020-58 | 142/2022 | Renovação | 19/10/2020 a 18/10/2023 |
+| 2 | 29.098.381/0001-75 | UNIAO ASSISTENCIAL SAO JOSE | Campo dos Goytacazes/RJ | 23000.011856/2015-09 | 257/2022 | Renovação | 21/09/2015 a 20/09/2018 |
+| 3 | 50.226.117/0001-66 | IRMANDADE DA SANTA CASA DE MISERICORDIA DE ITU | Itu/SP | 23000.013841/2017-39 | 259/2022 | Renovação | 1º/01/2015 a 31/12/2017 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do(s) Processo(s) Arquivado(s)</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>50.226.117/0001-66</p></td>      <td rowspan="1" colspan="1"><p>IRMANDADE DA SANTA CASA DE MISERICORDIA DE ITU</p></td>      <td rowspan="1" colspan="1"><p>Itu/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.002728/2015-66</p></td>      <td rowspan="1" colspan="1"><p>259/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do(s) Processo(s) Arquivado(s)</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>50.226.117/0001-66</td><td>IRMANDADE DA SANTA CASA DE MISERICORDIA DE ITU</td><td>Itu/SP</td><td>23000.002728/2015-66</td><td>259/2022</td></tr>
+</table>
 
 PORTARIA Nº 551, DE 22 DE MARÇO DE 2022
 
@@ -73,7 +86,11 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>      <td rowspan="1" colspan="1"><p>Tipo (Concessão/Renovação)</p></td>      <td rowspan="1" colspan="1"><p>Período de Certificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>23.253.255/0001-61</p></td>      <td rowspan="1" colspan="1"><p>CRECHE ETELVINA CAETANO DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte/MG</p></td>      <td rowspan="1" colspan="1"><p>23000.025889/2018-71</p></td>      <td rowspan="1" colspan="1"><p>274/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>19/08/2018 a 18/08/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>57.048.571/0001-13</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE APOIO A INFANCIA</p></td>      <td rowspan="1" colspan="1"><p>Itu/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.016703/2020-15</p></td>      <td rowspan="1" colspan="1"><p>276/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>13/11/2020 a 14/11/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>84.791.664/0001-06</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO IRMAS CAVANIS</p></td>      <td rowspan="1" colspan="1"><p>Castro/PR</p></td>      <td rowspan="1" colspan="1"><p>23000.025279/2020-91</p></td>      <td rowspan="1" colspan="1"><p>285/2022</p></td>      <td rowspan="1" colspan="1"><p>Renovação</p></td>      <td rowspan="1" colspan="1"><p>28/11/2020 a 27/11/2025</p></td>     </tr>    </tbody>   </table>
+|  | CNPJ | Nome da Entidade | Local | Nº do Processo | Nota Técnica | Tipo (Concessão/Renovação) | Período de Certificação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 23.253.255/0001-61 | CRECHE ETELVINA CAETANO DE JESUS | Belo Horizonte/MG | 23000.025889/2018-71 | 274/2022 | Renovação | 19/08/2018 a 18/08/2023 |
+| 2 | 57.048.571/0001-13 | CENTRO DE APOIO A INFANCIA | Itu/SP | 23000.016703/2020-15 | 276/2022 | Renovação | 13/11/2020 a 14/11/2025 |
+| 3 | 84.791.664/0001-06 | ASSOCIACAO IRMAS CAVANIS | Castro/PR | 23000.025279/2020-91 | 285/2022 | Renovação | 28/11/2020 a 27/11/2025 |
 
 PORTARIA Nº 552, DE 22 DE MARÇO DE 2022
 
@@ -89,7 +106,13 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>24.993.878/0001-33</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO INOVAR DE EDUCACAO INTERNACIONAL</p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.024110/2020-14</p></td>      <td rowspan="1" colspan="1"><p>264/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>92.034.321/0001-25</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO UNIVERSIDADE DE PASSO FUNDO</p></td>      <td rowspan="1" colspan="1"><p>Passo Fundo/RS</p></td>      <td rowspan="1" colspan="1"><p>23000.040577/2018-97</p></td>      <td rowspan="1" colspan="1"><p>251/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>76.753.086/0001-95</p></td>      <td rowspan="1" colspan="1"><p>UNIAO PARANAENSE DE ENSINO E CULTURA - UNIPEC</p></td>      <td rowspan="1" colspan="1"><p>Curitiba/PR</p></td>      <td rowspan="1" colspan="1"><p>23000.032396/2020-10</p></td>      <td rowspan="1" colspan="1"><p>256/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>24.993.878/0001-33</td><td>INSTITUTO INOVAR DE EDUCACAO INTERNACIONAL</td><td>São Paulo/SP</td><td>23000.024110/2020-14</td><td>264/2022</td></tr>
+<tr><td>2</td><td>92.034.321/0001-25</td><td>FUNDACAO UNIVERSIDADE DE PASSO FUNDO</td><td>Passo Fundo/RS</td><td>23000.040577/2018-97</td><td>251/2022</td></tr>
+<tr><td>3</td><td>76.753.086/0001-95</td><td>UNIAO PARANAENSE DE ENSINO E CULTURA - UNIPEC</td><td>Curitiba/PR</td><td>23000.032396/2020-10</td><td>256/2022</td></tr>
+</table>
 
 PORTARIA Nº 553, DE 22 DE MARÇO DE 2022
 
@@ -105,7 +128,13 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21.677.752/0001-61</p></td>      <td rowspan="1" colspan="1"><p>CRECHE COMUNITARIA AURELIO PIRES</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte/MG</p></td>      <td rowspan="1" colspan="1"><p>23000.025019/2020-16</p></td>      <td rowspan="1" colspan="1"><p>270/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>75.759.480/0001-78</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO NOSSA SENHORA AUXILIADORA</p></td>      <td rowspan="1" colspan="1"><p>Cambé/PR</p></td>      <td rowspan="1" colspan="1"><p>23000.029068/2020-28</p></td>      <td rowspan="1" colspan="1"><p>273/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>96.745.427/0001-98</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO EVANGELICA DE ENSINO</p></td>      <td rowspan="1" colspan="1"><p>Ivoti/RS</p></td>      <td rowspan="1" colspan="1"><p>23000.000038/2021-11</p></td>      <td rowspan="1" colspan="1"><p>279/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>21.677.752/0001-61</td><td>CRECHE COMUNITARIA AURELIO PIRES</td><td>Belo Horizonte/MG</td><td>23000.025019/2020-16</td><td>270/2022</td></tr>
+<tr><td>2</td><td>75.759.480/0001-78</td><td>INSTITUTO NOSSA SENHORA AUXILIADORA</td><td>Cambé/PR</td><td>23000.029068/2020-28</td><td>273/2022</td></tr>
+<tr><td>3</td><td>96.745.427/0001-98</td><td>ASSOCIACAO EVANGELICA DE ENSINO</td><td>Ivoti/RS</td><td>23000.000038/2021-11</td><td>279/2022</td></tr>
+</table>
 
 PORTARIA Nº 554, DE 22 DE MARÇO DE 2022
 
@@ -119,4 +148,7 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>85.322.188/0001-47</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE EDUCACAO INFANTIL RENASCER</p></td>      <td rowspan="1" colspan="1"><p>São José/SC</p></td>      <td rowspan="1" colspan="1"><p>23000.020677/2018-05</p></td>      <td rowspan="1" colspan="1"><p>266/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>19.492.677/0001-12</p></td>      <td rowspan="1" colspan="1"><p>SICRA SOCIEDADE IRMAOS DAS CRIANCAS</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte/MG</p></td>      <td rowspan="1" colspan="1"><p>23000.010903/2021-37</p></td>      <td rowspan="1" colspan="1"><p>246/2022</p></td>     </tr>    </tbody>   </table>
+|  | CNPJ | Nome da Entidade | Local | Nº do Processo | Nota Técnica |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 85.322.188/0001-47 | CENTRO DE EDUCACAO INFANTIL RENASCER | São José/SC | 23000.020677/2018-05 | 266/2022 |
+| 2 | 19.492.677/0001-12 | SICRA SOCIEDADE IRMAOS DAS CRIANCAS | Belo Horizonte/MG | 23000.010903/2021-37 | 246/2022 |

@@ -37,7 +37,10 @@ Considerando a necessidade de acelerar a estruturação e a consolidação da re
 
 **Art. 1º** Ficam habilitados os Serviços Residenciais Terapêuticos (SRT), descritos a seguir, para realizarem os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS), de acordo com a Portaria nº 857/SAS/MS, de 22 de agosto de 2012.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão do Serviço</p></td><td><p>Tipo</p></td><td><p>Código</p></td><td><p>SAIPS</p></td><td><p>Nº de Moradores</p></td><td><p>Valor Mensal</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>SP</p></td><td><p>Araçatuba</p></td><td><p>350280</p></td><td><p>9314903</p></td><td><p>11.834.275/0001-47</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.27</p></td><td><p>26273</p></td><td><p>10</p></td><td><p>R$ 20.000,00</p></td><td><p>R$ 240.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Araçatuba</p></td><td><p>350280</p></td><td><p>9314903</p></td><td><p>11.834.275/0001-47</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.27</p></td><td><p>19848</p></td><td><p>10</p></td><td><p>R$ 20.000,00</p></td><td><p>R$ 240.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | CNPJ | Gestão do Serviço | Tipo | Código | SAIPS | Nº de Moradores | Valor Mensal | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Araçatuba | 350280 | 9314903 | 11.834.275/0001-47 | Municipal | SRT II | 82.27 | 26273 | 10 | R$ 20.000,00 | R$ 240.000,00 |
+| SP | Araçatuba | 350280 | 9314903 | 11.834.275/0001-47 | Municipal | SRT II | 82.27 | 19848 | 10 | R$ 20.000,00 | R$ 240.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - (MAC), no montante anual de R$ 480.000,00 (quatrocentos e oitenta mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC) do Estado de São Paulo e Município de Araçatuba.
 

@@ -33,4 +33,11 @@ ANTECIPAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 (Anexo I do Decreto nº 9.711, de 15 de fevereiro de 2019)
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>PAC</p> 			</td> 			<td> 			<p>Emendas Impositivas</p> 			</td> 			<td> 			<p>Demais</p> 			</td> 			<td colspan="2"> 			<p>Total</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> 			<p>Individuais</p> 			</td> 			<td> 			<p>Bancada</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>I - LIMITE ATÉ MARÇO</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35000 Ministério das Relações Exteriores</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>59.000.000</p> 			</td> 			<td> 			<p>59.000.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL ATÉ MARÇO</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>59.000.000</p> 			</td> 			<td> 			<p>59.000.000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">R$ 1,00</td></tr>
+<tr><td>Órgão</td><td>PAC</td><td>Emendas Impositivas</td><td>Demais</td><td colspan="2">Total</td></tr>
+<tr><td></td><td></td><td>Individuais</td><td>Bancada</td><td></td><td></td></tr>
+<tr><td>I - LIMITE ATÉ MARÇO</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td></td><td></td><td></td><td>59.000.000</td><td>59.000.000</td></tr>
+<tr><td>TOTAL ATÉ MARÇO</td><td></td><td></td><td></td><td>59.000.000</td><td>59.000.000</td></tr>
+</table>

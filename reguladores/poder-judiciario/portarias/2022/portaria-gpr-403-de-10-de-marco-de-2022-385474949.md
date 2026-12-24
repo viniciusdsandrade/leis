@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>item</em></p></td>      <td rowspan="1" colspan="1"><p><em>código FC</em></p></td>      <td rowspan="1" colspan="1"><p><em>nível, descrição e origem FC</em></p></td>      <td rowspan="1" colspan="1"><p><em>nível, descrição e destino FC</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>4225</p></td>      <td rowspan="1" colspan="1"><p>FC-04 do Gabinete da Secretaria-Geral Corregedoria - GSGC</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Assessoria de Assuntos Corporativos da Corregedoria - AACC</p></td>     </tr>    </tbody>   </table>
+| *item* | *código FC* | *nível, descrição e origem FC* | *nível, descrição e destino FC* |
+| --- | --- | --- | --- |
+| 1 | 4225 | FC-04 do Gabinete da Secretaria-Geral Corregedoria - GSGC | FC-04 da Assessoria de Assuntos Corporativos da Corregedoria - AACC |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

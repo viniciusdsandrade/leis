@@ -85,7 +85,25 @@ Especificações dos combustíveis de referência a serem utilizados nos ensaios
 
 Tabela 1 - Especificação do etanol anidro de referência (EAR).
 
-<table><tr></tr><tr><td><p>Característica</p></td><td><p>Unidade</p></td><td><p>Limites</p></td><td><p>Métodos</p></td></tr><tr><td></td><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td></td></tr><tr><td><p>Aspecto</p></td><td><p>-</p></td><td><p>LIMP (1)</p></td><td><p>Visual</p></td></tr><tr><td><p>Cor</p></td><td><p>-</p></td><td><p>Incolor</p></td><td><p>Visual</p></td></tr><tr><td><p>Massa específica a 20 °C</p></td><td><p>kg/m³</p></td><td><p>-</p></td><td><p>791,5</p></td><td><p>NBR 5992</p><p>NBR 15639</p><p>ASTM D4052</p></td></tr><tr><td><p>Teor alcoólico</p></td><td><p>% m/m</p></td><td><p>99,3</p></td><td><p>-</p></td><td><p>NBR 5992</p><p>NBR 15639</p></td></tr><tr><td><p>Condutividade elétrica</p></td><td><p>μS/m</p></td><td><p>-</p></td><td><p>300</p></td><td><p>NBR 10547</p><p>ISO 17308</p></td></tr><tr><td><p>Índice de acidez</p><p>(em miligramas de ácido acético)</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>30</p></td><td><p>NBR 9866</p><p>ISO 17315</p></td></tr><tr><td><p>Teor de aldeídos (calculado como acetaldeído)</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>60</p></td><td><p>ISO 1388-4 (2)</p></td></tr><tr><td><p>Teor de álcoois superiores</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>500</p></td><td><p>EN 15721 (2)</p></td></tr><tr><td><p>Teor de ésteres (calculado como acetato de etila)</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>100</p></td><td><p>ASTM D1617 (2)</p></td></tr><tr><td><p>Resíduo por evaporação</p></td><td><p>mg/100 mL</p></td><td><p>-</p></td><td><p>5</p></td><td><p>NBR 8644</p></td></tr><tr><td><p>Teor de sulfato</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>4</p></td><td><p>NBR 10894</p></td></tr><tr><td><p>Teor de sódio</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>2</p></td><td><p>NBR 10422</p></td></tr><tr><td><p>Teor de hidrocarbonetos</p></td><td><p>% v/v</p></td><td><p>não detectado</p></td><td><p>NBR 13993</p></td></tr><tr><td><p>Teor de metanol</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>0,5</p></td><td><p>NBR 16041</p></td></tr><tr><td><p>Teor de etanol (3)</p></td><td><p>% v/v</p></td><td><p>98,0</p></td><td><p>-</p></td><td><p>NBR 16041</p><p>ASTM D5501</p></td></tr><tr><td><p>Teor de água (3)</p></td><td><p>% m/m</p></td><td><p>-</p></td><td><p>0,7</p></td><td><p>NBR 15531</p><p>NBR 15888</p><p>ASTM E203</p><p>ASTM E1064</p></td></tr></table>
+| Característica | Unidade | Limites | Métodos |  |
+| --- | --- | --- | --- | --- |
+|  |  | Mínimo | Máximo |  |
+| Aspecto | - | LIMP (1) | Visual |  |
+| Cor | - | Incolor | Visual |  |
+| Massa específica a 20 °C | kg/m³ | - | 791,5 | NBR 5992<br>NBR 15639<br>ASTM D4052 |
+| Teor alcoólico | % m/m | 99,3 | - | NBR 5992<br>NBR 15639 |
+| Condutividade elétrica | μS/m | - | 300 | NBR 10547<br>ISO 17308 |
+| Índice de acidez<br>(em miligramas de ácido acético) | mg/L | - | 30 | NBR 9866<br>ISO 17315 |
+| Teor de aldeídos (calculado como acetaldeído) | mg/L | - | 60 | ISO 1388-4 (2) |
+| Teor de álcoois superiores | mg/L | - | 500 | EN 15721 (2) |
+| Teor de ésteres (calculado como acetato de etila) | mg/L | - | 100 | ASTM D1617 (2) |
+| Resíduo por evaporação | mg/100 mL | - | 5 | NBR 8644 |
+| Teor de sulfato | mg/kg | - | 4 | NBR 10894 |
+| Teor de sódio | mg/kg | - | 2 | NBR 10422 |
+| Teor de hidrocarbonetos | % v/v | não detectado | NBR 13993 |  |
+| Teor de metanol | % v/v | - | 0,5 | NBR 16041 |
+| Teor de etanol (3) | % v/v | 98,0 | - | NBR 16041<br>ASTM D5501 |
+| Teor de água (3) | % m/m | - | 0,7 | NBR 15531<br>NBR 15888<br>ASTM E203<br>ASTM E1064 |
 
 (1) Límpido e isento de material particulado, conforme condições determinadas nos métodos especificados para avaliação do Aspecto.
 
@@ -95,7 +113,26 @@ Tabela 1 - Especificação do etanol anidro de referência (EAR).
 
 Tabela 2 - Especificação do etanol hidratado de referência (EHR).
 
-<table><tr></tr><tr><td><p>Característica</p></td><td><p>Unidade</p></td><td><p>Limites</p></td><td><p>Métodos</p></td></tr><tr><td></td><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td></td></tr><tr><td><p>Aspecto</p></td><td><p>-</p></td><td><p>LIMP (1)</p></td><td><p>Visual</p></td></tr><tr><td><p>Cor</p></td><td><p>-</p></td><td><p>Incolor</p></td><td><p>Visual</p></td></tr><tr><td><p>Potencial hidrogeniônico (pH) a 20 °C</p></td><td><p>-</p></td><td><p>6,0</p></td><td><p>8,0</p></td><td><p>NBR 10891</p></td></tr><tr><td><p>Massa específica a 20 °C</p></td><td><p>kg/m³</p></td><td><p>805,2</p></td><td><p>811,2</p></td><td><p>NBR 5992</p><p>NBR 15639</p><p>ASTM D4052</p></td></tr><tr><td><p>Teor alcoólico</p></td><td><p>% m/m</p></td><td><p>92,5</p></td><td><p>94,6</p></td><td><p>NBR 5992</p><p>NBR 15639</p></td></tr><tr><td><p>Condutividade elétrica</p></td><td><p>μS/m</p></td><td><p>-</p></td><td><p>300</p></td><td><p>NBR 10547</p><p>ISO 17308</p></td></tr><tr><td><p>Índice de acidez</p><p>(em miligramas de ácido acético)</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>30</p></td><td><p>NBR 9866</p><p>ISO 17315</p></td></tr><tr><td><p>Teor de aldeídos (calculado como acetaldeído)</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>60</p></td><td><p>ISO 1388-4 (2)</p></td></tr><tr><td><p>Teor de álcoois superiores</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>500</p></td><td><p>EN 15721 (2)</p></td></tr><tr><td><p>Teor de ésteres (calculado como acetato de etila)</p></td><td><p>mg/L</p></td><td><p>-</p></td><td><p>100</p></td><td><p>ASTM D1617 (2)</p></td></tr><tr><td><p>Resíduo por evaporação</p></td><td><p>mg/100 mL</p></td><td><p>-</p></td><td><p>5</p></td><td><p>NBR 8644</p></td></tr><tr><td><p>Teor de sulfato</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>4</p></td><td><p>NBR 10894</p></td></tr><tr><td><p>Teor de sódio</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>2</p></td><td><p>NBR 10422</p></td></tr><tr><td><p>Teor de hidrocarbonetos</p></td><td><p>% v/v</p></td><td><p>não detectado</p></td><td><p>NBR 13993</p></td></tr><tr><td><p>Teor de metanol</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>0,5</p></td><td><p>NBR 16041</p></td></tr><tr><td><p>Teor de etanol (3)</p></td><td><p>% v/v</p></td><td><p>94,5</p></td><td><p>-</p></td><td><p>NBR 16041</p><p>ASTM D5501</p></td></tr><tr><td><p>Teor de água (3)</p></td><td><p>% m/m</p></td><td><p>-</p></td><td><p>7,5</p></td><td><p>NBR 15531</p><p>NBR 15888</p><p>ASTM E203</p></td></tr></table>
+| Característica | Unidade | Limites | Métodos |  |
+| --- | --- | --- | --- | --- |
+|  |  | Mínimo | Máximo |  |
+| Aspecto | - | LIMP (1) | Visual |  |
+| Cor | - | Incolor | Visual |  |
+| Potencial hidrogeniônico (pH) a 20 °C | - | 6,0 | 8,0 | NBR 10891 |
+| Massa específica a 20 °C | kg/m³ | 805,2 | 811,2 | NBR 5992<br>NBR 15639<br>ASTM D4052 |
+| Teor alcoólico | % m/m | 92,5 | 94,6 | NBR 5992<br>NBR 15639 |
+| Condutividade elétrica | μS/m | - | 300 | NBR 10547<br>ISO 17308 |
+| Índice de acidez<br>(em miligramas de ácido acético) | mg/L | - | 30 | NBR 9866<br>ISO 17315 |
+| Teor de aldeídos (calculado como acetaldeído) | mg/L | - | 60 | ISO 1388-4 (2) |
+| Teor de álcoois superiores | mg/L | - | 500 | EN 15721 (2) |
+| Teor de ésteres (calculado como acetato de etila) | mg/L | - | 100 | ASTM D1617 (2) |
+| Resíduo por evaporação | mg/100 mL | - | 5 | NBR 8644 |
+| Teor de sulfato | mg/kg | - | 4 | NBR 10894 |
+| Teor de sódio | mg/kg | - | 2 | NBR 10422 |
+| Teor de hidrocarbonetos | % v/v | não detectado | NBR 13993 |  |
+| Teor de metanol | % v/v | - | 0,5 | NBR 16041 |
+| Teor de etanol (3) | % v/v | 94,5 | - | NBR 16041<br>ASTM D5501 |
+| Teor de água (3) | % m/m | - | 7,5 | NBR 15531<br>NBR 15888<br>ASTM E203 |
 
 (1) Límpido e isento de material particulado, conforme condições determinadas nos métodos especificados para avaliação do Aspecto.
 
@@ -105,13 +142,59 @@ Tabela 2 - Especificação do etanol hidratado de referência (EHR).
 
 Tabela 3 - Especificação do gás combustível veicular de referência (GVR).
 
-<table><tr></tr><tr><td><p>Tipo</p></td><td><p>Característica</p></td><td><p>Unidade</p></td><td><p>Limites</p></td><td><p>Métodos</p></td></tr><tr><td></td><td></td><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td></td></tr><tr><td><p>Veículos leves</p></td><td><p>Índice de Wobbe (1)</p></td><td><p>MJ/m³</p></td><td><p>48,0</p></td><td><p>50,0</p></td><td><p>NBR 15213</p><p>ISO 6976</p></td></tr><tr><td></td><td><p>Teor de metano</p></td><td><p>% mol/mol</p></td><td><p>86,0</p></td><td><p>-</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de etano</p></td><td><p>% mol/mol</p></td><td><p>-</p></td><td><p>10,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de inertes isentos de nitrogênio e hidrocarbonetos mais pesados que etano</p></td><td><p>% mol/mol</p></td><td><p>-</p></td><td><p>3,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de nitrogênio</p></td><td><p>% mol/mol</p></td><td><p>-</p></td><td><p>2,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de enxofre total (1)</p></td><td><p>mg/m³</p></td><td><p>-</p></td><td><p>10</p></td><td><p>ASTM D5504</p><p>ISO 6326-5</p></td></tr><tr><td><p>GR</p></td><td><p>Teor de metano</p></td><td><p>% mol/mol</p></td><td><p>84,0</p></td><td><p>89,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de etano</p></td><td><p>% mol/mol</p></td><td><p>11,0</p></td><td><p>15,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de inertes e hidrocarbonetos mais pesados que etano</p></td><td><p>% mol/mol</p></td><td><p>-</p></td><td><p>1,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de enxofre total (1)</p></td><td><p>mg/m³</p></td><td><p>-</p></td><td><p>10</p></td><td><p>ASTM D5504</p><p>ISO 6326-5</p></td></tr><tr><td><p>G23</p></td><td><p>Teor de metano</p></td><td><p>% mol/mol</p></td><td><p>91,5</p></td><td><p>93,5</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de inertes isentos de nitrogênio e hidrocarbonetos mais pesados que metano</p></td><td><p>% mol/mol</p></td><td><p>-</p></td><td><p>1,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de enxofre total (1)</p></td><td><p>mg/m³</p></td><td><p>-</p></td><td><p>10</p></td><td><p>ASTM D5504</p><p>ISO 6326-5</p></td></tr><tr><td></td><td><p>Teor de nitrogênio</p></td><td><p>% mol/mol</p></td><td><p>6,5</p></td><td><p>8,5</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td><p>G25</p></td><td><p>Teor de metano</p></td><td><p>% mol/mol</p></td><td><p>84,0</p></td><td><p>88,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de inertes e hidrocarbonetos mais pesados que etano</p></td><td><p>% mol/mol</p></td><td><p>-</p></td><td><p>1,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr><tr><td></td><td><p>Teor de enxofre total (1)</p></td><td><p>mg/m³</p></td><td><p>-</p></td><td><p>10</p></td><td><p>ASTM D5504</p><p>ISO 6326-5</p></td></tr><tr><td></td><td><p>Teor de nitrogênio</p></td><td><p>% mol/mol</p></td><td><p>12,0</p></td><td><p>16,0</p></td><td><p>NBR 14903</p><p>ASTM D1945</p><p>ISO 6974</p></td></tr></table>
+| Tipo | Característica | Unidade | Limites | Métodos |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Mínimo | Máximo |  |
+| Veículos leves | Índice de Wobbe (1) | MJ/m³ | 48,0 | 50,0 | NBR 15213<br>ISO 6976 |
+|  | Teor de metano | % mol/mol | 86,0 | - | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de etano | % mol/mol | - | 10,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de inertes isentos de nitrogênio e hidrocarbonetos mais pesados que etano | % mol/mol | - | 3,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de nitrogênio | % mol/mol | - | 2,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de enxofre total (1) | mg/m³ | - | 10 | ASTM D5504<br>ISO 6326-5 |
+| GR | Teor de metano | % mol/mol | 84,0 | 89,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de etano | % mol/mol | 11,0 | 15,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de inertes e hidrocarbonetos mais pesados que etano | % mol/mol | - | 1,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de enxofre total (1) | mg/m³ | - | 10 | ASTM D5504<br>ISO 6326-5 |
+| G23 | Teor de metano | % mol/mol | 91,5 | 93,5 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de inertes isentos de nitrogênio e hidrocarbonetos mais pesados que metano | % mol/mol | - | 1,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de enxofre total (1) | mg/m³ | - | 10 | ASTM D5504<br>ISO 6326-5 |
+|  | Teor de nitrogênio | % mol/mol | 6,5 | 8,5 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+| G25 | Teor de metano | % mol/mol | 84,0 | 88,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de inertes e hidrocarbonetos mais pesados que etano | % mol/mol | - | 1,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
+|  | Teor de enxofre total (1) | mg/m³ | - | 10 | ASTM D5504<br>ISO 6326-5 |
+|  | Teor de nitrogênio | % mol/mol | 12,0 | 16,0 | NBR 14903<br>ASTM D1945<br>ISO 6974 |
 
 (1) As condições de temperatura, pressão absoluta e umidade de referência requerida para o cálculo do índice de Wobbe e do teor de enxofre total são 293,15 K, 101,325 kPa e base seca.
 
 Tabela 4 - Especificação da gasolina de referência.
 
-<table><tr></tr><tr><td><p>Característica</p></td><td><p>Unidade</p></td><td><p>Limites</p></td><td><p>Métodos</p></td></tr><tr><td></td><td></td><td><p>Gasolina E0</p></td><td><p>Gasolina E22</p></td><td></td></tr><tr><td></td><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td></td></tr><tr><td><p>Aspecto</p></td><td><p>-</p></td><td><p>LIMP (1)</p></td><td><p>LIMP (1)</p></td><td><p>NBR 14954</p><p>ASTM D4176</p></td></tr><tr><td><p>Massa específica a 20 °C</p></td><td><p>kg/m³</p></td><td><p>720,0</p></td><td><p>758,0</p></td><td><p>735,0</p></td><td><p>765,0</p></td><td><p>NBR 7148</p><p>NBR 14065</p><p>ASTM D1298</p><p>ASTM D4052</p><p>ISO 3675</p><p>ISO 12185</p></td></tr><tr><td><p>Destilação</p></td><td><p>Ponto inicial de ebulição (PIE)</p></td><td><p>°C</p></td><td><p>30,0</p></td><td><p>40,0</p></td><td><p>30,0</p></td><td><p>40,0</p></td><td><p>NBR 9619</p><p>ASTM D86</p></td></tr><tr><td></td><td><p>10 % v/v evaporados (T10%)</p></td><td><p>°C</p></td><td><p>45,0</p></td><td><p>60,0</p></td><td><p>45,0</p></td><td><p>60,0</p></td><td></td></tr><tr><td></td><td><p>50 % v/v evaporados (T50%)</p></td><td><p>°C</p></td><td><p>90,0</p></td><td><p>110,0</p></td><td><p>65,0</p></td><td><p>80,0</p></td><td></td></tr><tr><td></td><td><p>90 % v/v evaporados (T90%)</p></td><td><p>°C</p></td><td><p>149,0</p></td><td><p>170,0</p></td><td><p>149,0</p></td><td><p>170,0</p></td><td></td></tr><tr><td></td><td><p>Ponto final de ebulição (PFE)</p></td><td><p>°C</p></td><td><p>195,0</p></td><td><p>213,0</p></td><td><p>195,0</p></td><td><p>213,0</p></td><td></td></tr><tr><td></td><td><p>Resíduo</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>2,0</p></td><td><p>-</p></td><td><p>2,0</p></td><td></td></tr><tr><td><p>Número de Octano</p></td><td><p>RON</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>93,0</p></td><td><p>-</p></td><td><p>ASTM D2699</p></td></tr><tr><td></td><td><p>MON</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>82,0</p></td><td><p>-</p></td><td><p>ASTM D2700</p></td></tr><tr><td><p>Pressão de vapor a 37,8 °C</p></td><td><p>kPa</p></td><td><p>-</p></td><td><p>-</p></td><td><p>54,0</p></td><td><p>64,0</p></td><td><p>NBR 14149</p><p>NBR 14156</p><p>ASTM D4953</p><p>ASTM D5190</p><p>ASTM D5191</p><p>ASTM D5482</p></td></tr><tr><td><p>Goma atual lavada</p></td><td><p>mg/100 mL</p></td><td><p>-</p></td><td><p>4,0</p></td><td></td><td></td><td><p>NBR 14525</p><p>ASTM D381</p></td></tr><tr><td><p>Período de indução a 100 °C</p></td><td><p>minutos</p></td><td><p>1.000</p></td><td><p>-</p></td><td></td><td></td><td><p>NBR 14478</p><p>ASTM D525</p></td></tr><tr><td><p>Corrosividade ao cobre à 3h e 50 °C</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td></td><td></td><td><p>NBR 14359</p><p>ASTM D130</p><p>ISO 2160</p></td></tr><tr><td><p>Teor de enxofre</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>50,0</p></td><td><p>ASTM D5453</p><p>ASTM D2622</p><p>ASTM D3120</p><p>ASTM D7039</p></td></tr><tr><td><p>Teor de benzeno</p></td><td><p>% v/v</p></td><td></td><td></td><td><p>-</p></td><td><p>1,0</p></td><td><p>NBR 15289</p><p>NBR 15441</p><p>ASTM D3606</p><p>ASTM D5443</p><p>ASTM D6277</p></td></tr><tr><td><p>Hidrocar-bonetos</p></td><td><p>Aromáticos (2)</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>35,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>NBR 14932</p><p>ASTM D1319</p></td></tr><tr><td></td><td><p>Olefínicos (2)</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>15,0</p></td><td><p>-</p></td><td><p>-</p></td><td></td></tr><tr><td></td><td><p>Saturados (2)</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>Anotar</p></td><td><p>-</p></td><td><p>-</p></td><td></td></tr><tr><td><p>Contami-nantes</p></td><td><p>Chumbo (3)</p></td><td><p>g/L</p></td><td><p>-</p></td><td><p>0,005</p></td><td><p>-</p></td><td><p>-</p></td><td><p>ASTM D3237</p></td></tr><tr><td></td><td><p>Fósforo (3)</p></td><td><p>g/L</p></td><td><p>-</p></td><td><p>0,005</p></td><td><p>-</p></td><td><p>-</p></td><td><p>ASTM D3231</p></td></tr><tr><td><p>Teor de EAR (4)</p></td><td><p>% v/v</p></td><td><p>isento</p></td><td><p>21</p></td><td><p>23</p></td><td><p>NBR 13992</p></td></tr><tr><td><p>Teor de Metanol</p></td><td><p>% v/v</p></td><td><p>-</p></td><td><p>0,5</p></td><td><p>-</p></td><td><p>0,5</p></td><td><p>NBR 16041</p></td></tr></table>
+| Característica | Unidade | Limites | Métodos |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Gasolina E0 | Gasolina E22 |  |  |  |  |
+|  |  | Mínimo | Máximo | Mínimo | Máximo |  |  |
+| Aspecto | - | LIMP (1) | LIMP (1) | NBR 14954<br>ASTM D4176 |  |  |  |
+| Massa específica a 20 °C | kg/m³ | 720,0 | 758,0 | 735,0 | 765,0 | NBR 7148<br>NBR 14065<br>ASTM D1298<br>ASTM D4052<br>ISO 3675<br>ISO 12185 |  |
+| Destilação | Ponto inicial de ebulição (PIE) | °C | 30,0 | 40,0 | 30,0 | 40,0 | NBR 9619<br>ASTM D86 |
+|  | 10 % v/v evaporados (T10%) | °C | 45,0 | 60,0 | 45,0 | 60,0 |  |
+|  | 50 % v/v evaporados (T50%) | °C | 90,0 | 110,0 | 65,0 | 80,0 |  |
+|  | 90 % v/v evaporados (T90%) | °C | 149,0 | 170,0 | 149,0 | 170,0 |  |
+|  | Ponto final de ebulição (PFE) | °C | 195,0 | 213,0 | 195,0 | 213,0 |  |
+|  | Resíduo | % v/v | - | 2,0 | - | 2,0 |  |
+| Número de Octano | RON | - | - | - | 93,0 | - | ASTM D2699 |
+|  | MON | - | - | - | 82,0 | - | ASTM D2700 |
+| Pressão de vapor a 37,8 °C | kPa | - | - | 54,0 | 64,0 | NBR 14149<br>NBR 14156<br>ASTM D4953<br>ASTM D5190<br>ASTM D5191<br>ASTM D5482 |  |
+| Goma atual lavada | mg/100 mL | - | 4,0 |  |  | NBR 14525<br>ASTM D381 |  |
+| Período de indução a 100 °C | minutos | 1.000 | - |  |  | NBR 14478<br>ASTM D525 |  |
+| Corrosividade ao cobre à 3h e 50 °C | - | - | 1 |  |  | NBR 14359<br>ASTM D130<br>ISO 2160 |  |
+| Teor de enxofre | mg/kg | - | - | - | 50,0 | ASTM D5453<br>ASTM D2622<br>ASTM D3120<br>ASTM D7039 |  |
+| Teor de benzeno | % v/v |  |  | - | 1,0 | NBR 15289<br>NBR 15441<br>ASTM D3606<br>ASTM D5443<br>ASTM D6277 |  |
+| Hidrocar-bonetos | Aromáticos (2) | % v/v | - | 35,0 | - | - | NBR 14932<br>ASTM D1319 |
+|  | Olefínicos (2) | % v/v | - | 15,0 | - | - |  |
+|  | Saturados (2) | % v/v | - | Anotar | - | - |  |
+| Contami-nantes | Chumbo (3) | g/L | - | 0,005 | - | - | ASTM D3237 |
+|  | Fósforo (3) | g/L | - | 0,005 | - | - | ASTM D3231 |
+| Teor de EAR (4) | % v/v | isento | 21 | 23 | NBR 13992 |  |  |
+| Teor de Metanol | % v/v | - | 0,5 | - | 0,5 | NBR 16041 |  |
 
 (1) Límpido e isento de água ou material particulado, conforme condições determinadas nos métodos especificados para avaliação do Aspecto.
 
@@ -123,7 +206,31 @@ Tabela 4 - Especificação da gasolina de referência.
 
 Tabela 5 - Especificação do óleo diesel de referência B7.
 
-<table><tr></tr><tr><td><p>Característica</p></td><td><p>Unidade</p></td><td><p>Limites</p></td><td><p>Métodos</p></td></tr><tr><td></td><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td></td></tr><tr><td><p>Aspecto</p></td><td><p>-</p></td><td><p>LIMP (1)</p></td><td><p>NBR 14954</p><p>ASTM D4176</p></td></tr><tr><td><p>Cor ASTM</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td><td><p>NBR 14483</p><p>ASTM D1500</p></td></tr><tr><td><p>Massa específica a 20 °C (2)</p></td><td><p>kg/m³</p></td><td><p>829,0</p></td><td><p>834,0</p></td><td><p>NBR 7148</p><p>NBR 14065</p><p>ASTM D1298</p><p>ASTM D4052</p><p>ISO 3675</p><p>ISO 12185</p></td></tr><tr><td><p>Teor de enxofre</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>10</p></td><td><p>ASTM D5453</p><p>ISO 20846</p><p>ISO 20884</p><p>ASTM D7039</p></td></tr><tr><td><p>Destilação</p></td><td><p>50 % v/v recuperados (T50%)</p></td><td><p>°C</p></td><td><p>245</p></td><td><p>-</p></td><td><p>NBR 9619</p><p>ASTM D86</p><p>ISO 3405</p></td></tr><tr><td></td><td><p>95 % v/v recuperados (T95%)</p></td><td><p>°C</p></td><td><p>345</p></td><td><p>360</p></td><td></td></tr><tr><td></td><td><p>Ponto final de ebulição (PFE)</p></td><td><p>°C</p></td><td><p>-</p></td><td><p>370</p></td><td></td></tr><tr><td><p>Ponto de fulgor</p></td><td><p>°C</p></td><td><p>55</p></td><td><p>-</p></td><td><p>NBR 14598</p><p>ASTM D93</p><p>ISO 2719</p></td></tr><tr><td><p>Viscosidade cinemática a 40 °C</p></td><td><p>mm²/s</p></td><td><p>2,3</p></td><td><p>3,3</p></td><td><p>NBR 10441</p><p>ASTM D445</p><p>ISO 3104</p></td></tr><tr><td><p>Número de cetano</p></td><td><p>-</p></td><td><p>52</p></td><td><p>56</p></td><td><p>ASTM D613</p><p>ISO 5165</p></td></tr><tr><td><p>Ponto de entupimento de filtro a frio</p></td><td><p>°C</p></td><td><p>-</p></td><td><p>5</p></td><td><p>NBR 14747</p><p>ASTM D6371</p><p>EN 116</p></td></tr><tr><td><p>Hidrocarbonetos policíclicos aromáticos (HPA)</p></td><td><p>% m/m</p></td><td><p>2</p></td><td><p>4</p></td><td><p>ASTM D5186</p><p>EN 12916</p></td></tr><tr><td><p>Resíduo de carbono Conradson (10% no resíduo de destilação)</p></td><td><p>% m/m</p></td><td><p>-</p></td><td><p>0,2</p></td><td><p>NBR 15586</p><p>ISO 10370</p><p>ISO 6615</p><p>ASTM D4530</p><p>ASTM D189</p></td></tr><tr><td><p>Teor de cinzas</p></td><td><p>% m/m</p></td><td><p>-</p></td><td><p>0,01</p></td><td><p>NBR 9842</p><p>ASTM D482</p><p>ISO 6245</p></td></tr><tr><td><p>Corrosividade ao cobre à 3h e 50 °C</p></td><td><p>-</p></td><td><p>1</p></td><td><p>NBR 14359</p><p>ASTM D130</p><p>ISO 2160</p></td></tr><tr><td><p>Teor de água</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>200</p></td><td><p>NBR 11348</p><p>ASTM D6304</p><p>ISO 12937</p></td></tr><tr><td><p>Número de acidez</p></td><td><p>mg KOH/g</p></td><td><p>-</p></td><td><p>0,10</p></td><td><p>NBR 14248</p><p>ASTM D974</p></td></tr><tr><td><p>Estabilidade à oxidação (3)</p></td><td><p>mg/100 mL</p></td><td><p>-</p></td><td><p>2,5</p></td><td><p>ASTM D2274</p><p>ASTM D5304</p><p>ISO 12205</p></td></tr><tr><td><p>Estabilidade à oxidação a 110 °C</p></td><td><p>h</p></td><td><p>20,0</p></td><td></td><td><p>EN 15751</p></td></tr><tr><td><p>Lubricidade (4)</p></td><td><p>um</p></td><td><p>-</p></td><td><p>400</p></td><td><p>ISO 12156-1</p><p>ASTM D6079</p><p>ASTM D7688</p></td></tr><tr><td><p>Contaminação Total</p></td><td><p>mg/kg</p></td><td><p>-</p></td><td><p>24</p></td><td><p>EN 12662</p></td></tr><tr><td><p>Teor de biodiesel</p></td><td><p>% v/v</p></td><td><p>6,0</p></td><td><p>7,0</p></td><td><p>EN 14078</p></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>
+| Característica | Unidade | Limites | Métodos |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Mínimo | Máximo |  |  |
+| Aspecto | - | LIMP (1) | NBR 14954<br>ASTM D4176 |  |  |
+| Cor ASTM | - | - | 3 | NBR 14483<br>ASTM D1500 |  |
+| Massa específica a 20 °C (2) | kg/m³ | 829,0 | 834,0 | NBR 7148<br>NBR 14065<br>ASTM D1298<br>ASTM D4052<br>ISO 3675<br>ISO 12185 |  |
+| Teor de enxofre | mg/kg | - | 10 | ASTM D5453<br>ISO 20846<br>ISO 20884<br>ASTM D7039 |  |
+| Destilação | 50 % v/v recuperados (T50%) | °C | 245 | - | NBR 9619<br>ASTM D86<br>ISO 3405 |
+|  | 95 % v/v recuperados (T95%) | °C | 345 | 360 |  |
+|  | Ponto final de ebulição (PFE) | °C | - | 370 |  |
+| Ponto de fulgor | °C | 55 | - | NBR 14598<br>ASTM D93<br>ISO 2719 |  |
+| Viscosidade cinemática a 40 °C | mm²/s | 2,3 | 3,3 | NBR 10441<br>ASTM D445<br>ISO 3104 |  |
+| Número de cetano | - | 52 | 56 | ASTM D613<br>ISO 5165 |  |
+| Ponto de entupimento de filtro a frio | °C | - | 5 | NBR 14747<br>ASTM D6371<br>EN 116 |  |
+| Hidrocarbonetos policíclicos aromáticos (HPA) | % m/m | 2 | 4 | ASTM D5186<br>EN 12916 |  |
+| Resíduo de carbono Conradson (10% no resíduo de destilação) | % m/m | - | 0,2 | NBR 15586<br>ISO 10370<br>ISO 6615<br>ASTM D4530<br>ASTM D189 |  |
+| Teor de cinzas | % m/m | - | 0,01 | NBR 9842<br>ASTM D482<br>ISO 6245 |  |
+| Corrosividade ao cobre à 3h e 50 °C | - | 1 | NBR 14359<br>ASTM D130<br>ISO 2160 |  |  |
+| Teor de água | mg/kg | - | 200 | NBR 11348<br>ASTM D6304<br>ISO 12937 |  |
+| Número de acidez | mg KOH/g | - | 0,10 | NBR 14248<br>ASTM D974 |  |
+| Estabilidade à oxidação (3) | mg/100 mL | - | 2,5 | ASTM D2274<br>ASTM D5304<br>ISO 12205 |  |
+| Estabilidade à oxidação a 110 °C | h | 20,0 |  | EN 15751 |  |
+| Lubricidade (4) | um | - | 400 | ISO 12156-1<br>ASTM D6079<br>ASTM D7688 |  |
+| Contaminação Total | mg/kg | - | 24 | EN 12662 |  |
+| Teor de biodiesel | % v/v | 6,0 | 7,0 | EN 14078 |  |
 
 (1)Límpido e isento de água ou material particulado, conforme condições determinadas nos métodos especificados para avaliação do Aspecto.
 

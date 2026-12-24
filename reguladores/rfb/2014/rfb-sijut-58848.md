@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58848/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58848/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58848"
-sha256_texto: "afa729caaae387c37eef2d4eb80bf76c8a138e4204ce53fd2a5ca0582559a521"
+sha256_texto: "069e34080b5bd3a8b5ccb7929d6ada7a3a8a4d035e2698c4d2b2290fcfc34d59"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BLU nº 61, de 26 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso da competência c
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>004.980.629-70</p>  		</td>  		<td>  			<p>RAFAEL  			SPENGLER CAMINHA</p>  		</td>  		<td>  			<p>13971.724239/2014-47</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 004.980.629-70 | RAFAEL SPENGLER CAMINHA | 13971.724239/2014-47 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

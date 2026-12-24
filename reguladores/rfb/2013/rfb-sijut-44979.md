@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44979/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44979"
-sha256_texto: "8ffb79d58df37f4d7b7ba5639ca1ac044ee3b9e947ea670fd75b9f0df587c4a0"
+sha256_texto: "a6bf2afbd8b12d94a115036044ae2a5344d16022e3e7c7fe4f43bee2d465a77e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 113, de 10 de julho de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Tornar cancelada a inscrição no CPF de númeroabaixo indicado, por multiplicidade de inscrição.
 
-<table>   <tr>    <td>    <p>CPF CANCELADO </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>   </tr>   <tr>    <td>    <p>102.781.844-72 </p>    </td>    <td>    <p>ADACI VICTOR DE SANTANA </p>    </td>   </tr>  </table>
+| CPF CANCELADO | CONTRIBUINTE |
+| --- | --- |
+| 102.781.844-72 | ADACI VICTOR DE SANTANA |
 
 PAULO JOSÉ ANTUNES DE LIRA

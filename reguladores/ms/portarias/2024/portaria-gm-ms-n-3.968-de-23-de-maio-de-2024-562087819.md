@@ -53,4 +53,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NOVO CÓDIGO DE INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE CUSTEIO ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311120</p></td>      <td rowspan="1" colspan="1"><p>CAMPO BELO</p></td>      <td rowspan="1" colspan="1"><p>2192020</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE CAMPO BELO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>82.13 PORTA DE ENTRADA HOSPITALAR DE URGÊNCIA - TIPO I</p></td>      <td rowspan="1" colspan="1"><p>2.400.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | NOVO CÓDIGO DE INCENTIVO | VALOR DE CUSTEIO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 311120 | CAMPO BELO | 2192020 | SANTA CASA DE CAMPO BELO | MUNICIPAL | 82.13 PORTA DE ENTRADA HOSPITALAR DE URGÊNCIA - TIPO I | 2.400.000,00 |

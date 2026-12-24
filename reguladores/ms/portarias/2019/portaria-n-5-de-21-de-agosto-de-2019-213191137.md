@@ -29,25 +29,47 @@ Considerando o constante dos autos do processo nº 25000.125027/2019-53, resolve
 
 Unimed Joinville Cooperativa de Trabalho Médico - ANS nº 321273
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Iara Machado Marasciulo</p></td><td><p>276.545.830-87</p></td><td><p>CRM - SC 3035</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Iara Machado Marasciulo | 276.545.830-87 | CRM - SC 3035 |
 
 Unimed Porto Velho - Sociedade Cooperativa Médica - ANS nº 33737-4
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Sidrack Gomes da Silva</p></td><td><p>027.465.732-53</p></td><td><p>CRM - RO 682</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Sidrack Gomes da Silva | 027.465.732-53 | CRM - RO 682 |
 
 Casa de Saúde São Bernardo S.A. - ANS nº 36.376-6
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Leandro Gadelha Braun</p></td><td><p>073.942.306-19</p></td><td><p>COREN - ES 185.197</p></td></tr><tr><td><p>Diogo Cosme</p></td><td><p>078.044.507-45</p></td><td><p>COREN - ES 206.118</p></td></tr><tr><td><p>Lucimar Maria Silva Padilha</p></td><td><p>417.057.777-91</p></td><td><p>CRM - ES 2913</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Leandro Gadelha Braun | 073.942.306-19 | COREN - ES 185.197 |
+| Diogo Cosme | 078.044.507-45 | COREN - ES 206.118 |
+| Lucimar Maria Silva Padilha | 417.057.777-91 | CRM - ES 2913 |
 
 Central Nacional Unimed - Cooperativa Central - ANS nº 33967-9
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Marcia Aparecida Ridolfi</p></td><td><p>074.521.788-58</p></td><td><p>CRM - SP 48.887</p></td></tr><tr><td><p>Daniela Alves de Oliveira</p></td><td><p>268.413.568-10</p></td><td><p>COREN - SP 546.637</p></td></tr><tr><td><p>Joana Batista de Sousa</p></td><td><p>276.128.678-26</p></td><td><p>COREN - SP 343.728</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Marcia Aparecida Ridolfi | 074.521.788-58 | CRM - SP 48.887 |
+| Daniela Alves de Oliveira | 268.413.568-10 | COREN - SP 546.637 |
+| Joana Batista de Sousa | 276.128.678-26 | COREN - SP 343.728 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditores das Operadoras de Planos e Seguros de Saúde abaixo relacionados:
 
 Unimed de Feira de Santana - Cooperativa de Trabalho Médico - ANS n° 32226-1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Newton Dias Falcão</p></td><td><p>083.845.175-68</p></td><td><p>CRM - BA 3883</p></td></tr><tr><td><p>João Pinto de Queiroz Falcão</p></td><td><p>097.153.475-68</p></td><td><p>CRM - BA 5890</p></td></tr><tr><td><p>Adriano Leite Soares</p></td><td><p>245.752.162-91</p></td><td><p>CRM - SP 67727</p></td></tr><tr><td><p>Kaline Portugal dos Santos</p></td><td><p>023.285.625-74</p></td><td><p>CREFITO - BA 161381 - F</p></td></tr><tr><td><p>Viviane da Silva Souza</p></td><td><p>009.844.405-00</p></td><td><p>COREN - BA 375896</p></td></tr><tr><td><p>Laíse Santos Santana</p></td><td><p>016.617.415-76</p></td><td><p>COREN - BA 372174</p></td></tr><tr><td><p>Luana Moura Pinho Grassi</p></td><td><p>002.049.405-08</p></td><td><p>COREN - BA 147100</p></td></tr><tr><td><p>José Fransmir Santos Silva Junior</p></td><td><p>776.296.045-72</p></td><td><p>CRM - BA 22769</p></td></tr><tr><td><p>Juliana Closs</p></td><td><p>667.520.942-68</p></td><td><p>CRM - BA 20219</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Newton Dias Falcão | 083.845.175-68 | CRM - BA 3883 |
+| João Pinto de Queiroz Falcão | 097.153.475-68 | CRM - BA 5890 |
+| Adriano Leite Soares | 245.752.162-91 | CRM - SP 67727 |
+| Kaline Portugal dos Santos | 023.285.625-74 | CREFITO - BA 161381 - F |
+| Viviane da Silva Souza | 009.844.405-00 | COREN - BA 375896 |
+| Laíse Santos Santana | 016.617.415-76 | COREN - BA 372174 |
+| Luana Moura Pinho Grassi | 002.049.405-08 | COREN - BA 147100 |
+| José Fransmir Santos Silva Junior | 776.296.045-72 | CRM - BA 22769 |
+| Juliana Closs | 667.520.942-68 | CRM - BA 20219 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

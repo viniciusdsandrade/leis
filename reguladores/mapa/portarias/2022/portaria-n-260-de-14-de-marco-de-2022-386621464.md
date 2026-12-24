@@ -25,7 +25,9 @@ O SECRETÁRIO DE INOVAÇÃO, DESENVOLVIMENTO SUSTENTÁVEL E IRRIGAÇÃO DO MINIS
 
 **Art. 3°** A manifestação de que trata o artigo 2° desta Portaria deve ser apresentada no formato de planilha editável, conforme exemplo abaixo, devendo ser enviada para o e-mail: cgpa.decap@agro.gov.br.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do artigo, parágrafo, inciso e alínea</p></td>      <td rowspan="1" colspan="1"><p>Texto atual</p></td>      <td rowspan="1" colspan="1"><p>Proposta de alteração ou inclusão</p></td>      <td rowspan="1" colspan="1"><p>Justificativa técnica e legal para a alteração</p></td>      <td rowspan="1" colspan="1"><p>Dados do Contribuinte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXX</p></td>     </tr>    </tbody>   </table>
+| Identificação do artigo, parágrafo, inciso e alínea | Texto atual | Proposta de alteração ou inclusão | Justificativa técnica e legal para a alteração | Dados do Contribuinte |
+| --- | --- | --- | --- | --- |
+| XXXXXXXXXXX | XXXXXXX | XXXXXXXX | XXXXXXXXXXX | XXXXXXXXXXX |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a observância aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 
@@ -53,4 +55,11 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 São requisitos mínimos para qualificação da captura e estocagem de carbono pelo processamento de produtos agropecuários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Requisitos por área temática/prática agropecuária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obrigatório</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Garantia da origem do produto agropecuário.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.1. Registro da propriedade no Sistema Nacional de Cadastro Ambiental Rural (SICAR).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.2. Propriedade de origem com implantação de projeto de intensificação sustentável.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Cálculo da captura e estocagem de carbono, realizado a partir da mensuração da quantidade de CO2 líquido ou gasoso capturado pela tecnologia de bioenergia com captura e estocagem de carbono.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"></td><td>Requisitos por área temática/prática agropecuária</td></tr>
+<tr><td>Obrigatório</td><td>1</td><td>Garantia da origem do produto agropecuário.</td></tr>
+<tr><td></td><td></td><td>1.1. Registro da propriedade no Sistema Nacional de Cadastro Ambiental Rural (SICAR).</td></tr>
+<tr><td></td><td></td><td>1.2. Propriedade de origem com implantação de projeto de intensificação sustentável.</td></tr>
+<tr><td></td><td>2</td><td>Cálculo da captura e estocagem de carbono, realizado a partir da mensuração da quantidade de CO2 líquido ou gasoso capturado pela tecnologia de bioenergia com captura e estocagem de carbono.</td></tr>
+</table>

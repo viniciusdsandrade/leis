@@ -31,4 +31,11 @@ WALDEMAR GONÇALVES ORTUNHO JUNIOR
 
 PERMUTA DE CARGO COMISSIONADO EXECUTIVO E DE FUNÇÃO COMISSIONADA EXECUTIVA DA AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS PREVISTOS NO QUADRO "A" DO ANEXO II AO DECRETO Nº 10.474, DE 26 DE AGOSTO DE 2020.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DA AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS</p></td>      <td rowspan="1" colspan="3"><p>SITUAÇÃO ATUAL</p></td>      <td rowspan="1" colspan="4"><p>SITUAÇÃO NOVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="2"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO - GERAL DE ADMINISTRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="2"><p>CCE 1.13</p></td>     </tr>     <tr></tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADES DA AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS</td><td colspan="3">SITUAÇÃO ATUAL</td><td colspan="4">SITUAÇÃO NOVA</td></tr>
+<tr><td></td><td>CARGO/ FUNÇÃO</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CÓDIGO</td><td>CARGO/ FUNÇÃO</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td colspan="2">CÓDIGO</td></tr>
+<tr><td>GABINETE</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.13</td><td>1</td><td>Chefe de Gabinete</td><td colspan="2">FCE 1.13</td></tr>
+<tr><td>COORDENAÇÃO - GERAL DE ADMINISTRAÇÃO</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td><td>1</td><td>Coordenador-Geral</td><td colspan="2">CCE 1.13</td></tr>
+<tr></tr>
+</table>

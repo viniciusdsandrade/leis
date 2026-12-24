@@ -121,4 +121,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Vilson Marcos Testa.</p></td><td><p>CPF: 303.187.930-91.</p></td></tr><tr><td><p>Representante legal: Neimar Brusamarello.</p></td><td><p>CPF: 481.680.179-00.</p></td></tr><tr><td><p>Responsável técnico: Paulo Victor Azevedo Viana.</p></td><td><p>CPF: 113.628.346-37.</p></td></tr><tr><td><p>Contador: Sedirlei Roseli Grunitzki Dagort.</p></td><td><p>CPF: 629.328.709-63.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>22.875.640,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>45.751.270,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>7.625.210,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>76.252.120,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>20.759.640,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>41.519.280,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>6.919.880,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>69.198.800,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 15 de março de 2020 a 15 de dezembro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Vilson Marcos Testa. | CPF: 303.187.930-91. |
+| Representante legal: Neimar Brusamarello. | CPF: 481.680.179-00. |
+| Responsável técnico: Paulo Victor Azevedo Viana. | CPF: 113.628.346-37. |
+| Contador: Sedirlei Roseli Grunitzki Dagort. | CPF: 629.328.709-63. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 22.875.640,00. |
+| Serviços | 45.751.270,00. |
+| Outros | 7.625.210,00. |
+| Total (1) | 76.252.120,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 20.759.640,00. |
+| Serviços | 41.519.280,00. |
+| Outros | 6.919.880,00. |
+| Total (2) | 69.198.800,00. |
+| Período de execução do projeto: De 15 de março de 2020 a 15 de dezembro de 2021. |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43214/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43214/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43214"
-sha256_texto: "2a476d72cce6df67317da8404940654fb500b732f977ff55db980d83995cc8bd"
+sha256_texto: "c7f6d2c94bcaf2cd30c85035dfdbdf52e9deb1cbbd9480fb67fbc1d21624dae5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 74, de 24 de junho de 2013
@@ -41,6 +41,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS, no uso das atribuições que 
 
 BELLVIN - INDÚSTRIA E COMÉRCIO DE VINHOS LTDA. - EPP
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Capacidade    do Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Vinho tinto de mesa                   suave </p>    </td>    <td>    <p>Rio Preto</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho tinto de mesa suave </p>    </td>    <td>    <p>Rio Preto</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho tinto de mesa suave </p>    </td>    <td>    <p>Rio Preto</p>    </td>    <td>    <p>4.000 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho tinto de mesa seco </p>    </td>    <td>    <p>Rio Preto</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>4.000 ml</p>    </td>   </tr>   <tr>    <td>    <p>Sangria </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Bebida alcoólica mista </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Bebida alcoólica mista </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Bebida  alcoólica    de Jurubeba </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>275 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel composto (de catuaba) </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>500 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel composto  (de catuaba) </p>    </td>    <td>    <p>Da Eva</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade do Recipiente |
+| --- | --- | --- |
+| Vinho tinto de mesa suave | Rio Preto | 750 ml |
+| Vinho tinto de mesa suave | Rio Preto | 880 ml |
+| Vinho tinto de mesa suave | Rio Preto | 4.000 ml |
+| Vinho tinto de mesa seco | Rio Preto | 750 ml |
+| Sangria | Da Eva | 4.000 ml |
+| Sangria | Da Eva | 880 ml |
+| Bebida alcoólica mista | Da Eva | 500 ml |
+| Bebida alcoólica mista | Da Eva | 880 ml |
+| Bebida alcoólica de Jurubeba | Da Eva | 275 ml |
+| Coquetel composto (de catuaba) | Da Eva | 500 ml |
+| Coquetel composto (de catuaba) | Da Eva | 880 ml |
 
 LEONARDO BARBOSA FROTA

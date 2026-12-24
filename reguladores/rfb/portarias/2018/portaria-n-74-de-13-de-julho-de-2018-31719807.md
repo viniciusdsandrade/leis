@@ -23,7 +23,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 -, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01 de agosto de 2018, conforme Despachos Decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>Nº DO PROCESSO</p></td></tr><tr><td><p>88.230.610/0001-22</p></td><td><p>EDITORA RIGEL LTDA</p></td><td><p>11080.724400/2018-15</p></td></tr><tr><td><p>97.340.608/0001-05</p></td><td><p>MACOR ENGENHARIA E SERVIÇOS CONSULTIVOS LTDA</p></td><td><p>11080.729422/2013-67</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | Nº DO PROCESSO |
+| --- | --- | --- |
+| 88.230.610/0001-22 | EDITORA RIGEL LTDA | 11080.724400/2018-15 |
+| 97.340.608/0001-05 | MACOR ENGENHARIA E SERVIÇOS CONSULTIVOS LTDA | 11080.729422/2013-67 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

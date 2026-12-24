@@ -37,7 +37,18 @@ CONSIDERNADO o ofício circular n.º 15680-2017/PRES/CFF, que determina o valor 
 
 **Art. 1º** - Dar publicidade aos valores de anuidades para o exercício de 2021, conforme tabela que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Capital Social (R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor da Anuidade</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA</p><p>NIVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>543,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA</p><p>NIVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>271,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>50 % dos respectivos valores para nível superior e para nível médio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA</p><p>JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>754,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 50.000,00 e a até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.508,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 200.000,00 e até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.262,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 500.000,00 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>3.017,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 1.000.000,00 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>3.771,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima 2.000.000,00 de até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.525,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.034,41</p></td>     </tr>    </tbody>   </table>
+|  | Capital Social (R$) | Valor da Anuidade<br>(R$) |
+| --- | --- | --- |
+| PESSOA FÍSICA<br>NIVEL SUPERIOR |  | 543,08 |
+| PESSOA FÍSICA<br>NIVEL MÉDIO |  | 271,53 |
+| 1° INSCRIÇÃO |  | 50 % dos respectivos valores para nível superior e para nível médio |
+| PESSOA<br>JURÍDICA | Até 50.000,00 | 754,29 |
+|  | Acima de 50.000,00 e a até 200.000,00 | 1.508,61 |
+|  | Acima de 200.000,00 e até 200.000,00 | 2.262,90 |
+|  | Acima de 500.000,00 até 1.000.000,00 | 3.017,20 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | 3.771,53 |
+|  | Acima 2.000.000,00 de até 10.000.000,00 | 4.525,82 |
+|  | Acima de 10.000.000,00 | 6.034,41 |
 
 Parágrafo Primeiro - Parágrafo Primeiro - Cada filial de pessoa jurídica que não possuir capital social destacado pagará anuidade referente a 1ª faixa de capital social (até R$ 50.000,00), correspondente a R$ 754,29.
 
@@ -45,11 +56,23 @@ Parágrafo Segundo - A filial de pessoa jurídica que possuir capital social des
 
 I - Referentes às Pessoas Físicas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/RS -PESSOA FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição ou Substituição de Cédula de Identidade</p></td>      <td rowspan="1" colspan="1"><p>87,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição ou Substituição de Carteira de Identidade Profissional</p></td>      <td rowspan="1" colspan="1"><p>87,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certidões</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição de 2ª Via</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição PF - nível superior</p></td>      <td rowspan="1" colspan="1"><p>30,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição PF - nível médio</p></td>      <td rowspan="1" colspan="1"><p>15,32</p></td>     </tr>    </tbody>   </table>
+| ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/RS -PESSOA FÍSICA | VALOR R$ |
+| --- | --- |
+| Expedição ou Substituição de Cédula de Identidade | 87,12 |
+| Expedição ou Substituição de Carteira de Identidade Profissional | 87,12 |
+| Certidões | 18,39 |
+| Expedição de 2ª Via | 18,39 |
+| Inscrição PF - nível superior | 30,64 |
+| Inscrição PF - nível médio | 15,32 |
 
 II - Referentes às Pessoas Juridicas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/RS -PESSOA JURIDICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certidões</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição PJ</p></td>      <td rowspan="1" colspan="1"><p>61,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição de 2ª Via</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renovação CRT</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>    </tbody>   </table>
+| ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/RS -PESSOA JURIDICA | VALOR R$ |
+| --- | --- |
+| Certidões | 18,39 |
+| Inscrição PJ | 61,28 |
+| Expedição de 2ª Via | 18,39 |
+| Renovação CRT | 18,39 |
 
 (1MVR = R$ 19,00 + correção monetária IPCA-e a partir de 11/2000, atualizado até setembro de 2020 - 1 MVR = R$ 61,28).
 

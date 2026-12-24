@@ -21,7 +21,10 @@ O PRESIDENTE DO CONSELHO FEDERAL DE BIOLOGIA - CFBio, Autarquia Federal, com per
 
 CONSELHO FEDERAL DE BIOLOGIA - CFBio
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td></td><td><p>DESPESAS</p></td><td></td></tr><tr><td><p>Receitas Correntes</p><p>Receitas de Capital</p></td><td><p>7.810.000,00</p><p>1.290.000,00</p></td><td><p>Despesas Correntes</p><p>Despesas de Capital</p></td><td><p>6.184.000,00</p><p>2.916.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9.100.000,00</p></td><td></td><td><p>9.100.000,00</p></td></tr></table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes<br>Receitas de Capital | 7.810.000,00<br>1.290.000,00 | Despesas Correntes<br>Despesas de Capital | 6.184.000,00<br>2.916.000,00 |
+| TOTAL | 9.100.000,00 |  | 9.100.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

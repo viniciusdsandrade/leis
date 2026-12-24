@@ -35,7 +35,13 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 02 MG 52</p></td></tr><tr><td><p>II - membro: Sérgio Figueiredo Campos Christo, cirurgia cardiovascular, CRM 18672;</p></td></tr><tr><td><p>III - membro: Carlos Alberto Campos, anestesiologista, CRM 25352;</p></td></tr><tr><td><p>IV - membro: Flávio William Barbosa Moreira, anestesiologista, CRM 35539.</p></td></tr></table>
+I - Nº do SNT 1 01 02 MG 52
+
+II - membro: Sérgio Figueiredo Campos Christo, cirurgia cardiovascular, CRM 18672;
+
+III - membro: Carlos Alberto Campos, anestesiologista, CRM 25352;
+
+IV - membro: Flávio William Barbosa Moreira, anestesiologista, CRM 35539.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.038/SAS/MS, de 5 de junho de 2017, publicada no Diário Oficial da União nº 107, de 6 de junho de 2017, Seção 1, página 53, o membro a seguir:
 
@@ -43,7 +49,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 09 PR 03</p></td></tr><tr><td><p>II - membro: Tomás Seibel, ortopedista, CRM 36495.</p></td></tr></table>
+I - Nº do SNT 1 12 09 PR 03
+
+II - membro: Tomás Seibel, ortopedista, CRM 36495.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 563/SAS/MS, de 9 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, Seção 1, página 43, o membro a seguir:
 
@@ -53,7 +61,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 08 SP 28</p></td></tr><tr><td><p>II - membro: Roberto Buessio, hematologista, CRM 51734.</p></td></tr></table>
+I - Nº do SNT 1 21 08 SP 28
+
+II - membro: Roberto Buessio, hematologista, CRM 51734.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

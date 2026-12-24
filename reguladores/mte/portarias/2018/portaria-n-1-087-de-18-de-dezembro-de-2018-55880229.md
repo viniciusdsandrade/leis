@@ -127,7 +127,13 @@ CG - Centro de gravidade dos dispositivos de obstrução basculantes frontais (1
 
 Tabela 1 - Medidas de altura e distâncias (medidas em milímetros)
 
-<table><tr></tr><tr><td><p>A</p></td><td><p>&lt;</p></td><td><p>320</p></td></tr><tr><td><p>B</p></td><td><p>³</p></td><td><p>850</p></td></tr><tr><td><p>C</p></td><td><p>³</p></td><td><p>550</p></td></tr><tr><td><p>D</p></td><td><p>&lt;</p></td><td><p>5</p></td></tr><tr><td><p>E</p></td><td><p>³</p></td><td><p>10</p></td></tr><tr><td><p>F</p></td><td><p>³</p></td><td><p>65</p></td></tr></table>
+| A | &lt; | 320 |
+| --- | --- | --- |
+| B | ³ | 850 |
+| C | ³ | 550 |
+| D | &lt; | 5 |
+| E | ³ | 10 |
+| F | ³ | 65 |
 
 1.5.4.1.1 Podem ser adotados outros dispositivos de obstrução, observados o item 12.5 e o subitem 12.38.1 da NR-12, desde que garantam a mesma eficácia dos mencionados neste item e atendam ao disposto nas normas técnicas oficiais vigentes tipos A e B e, na ausência dessas, normas internacionais ou europeias harmonizadas aplicáveis.
 

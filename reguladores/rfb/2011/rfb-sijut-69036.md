@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69036/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69036/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69036"
-sha256_texto: "46116782110ae2dac96131c1e9534d31cd38133a2a98a2db5633102eb315ac75"
+sha256_texto: "d9b215e5a2f6adec447a6c486544454d8a5a2b3bd8752eb5f61faaae983f3548"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/CGD nº 51, de 17 de novembro de 2011
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPINA GRANDE/PB , tendo em vista a
 
 **Art. 1** º Tornar insubsistente a exclusão das pessoas jurídicas relacionadas no quadro abaixo, conforme propostas exaradas nos processos administrativos a seguir indicados.
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PORTARIA  			 DE EXCLUSÃO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.717.522/0001-10  			  			</p>  		</td>  		<td>  			<p>11784.000.260/2010-10  			  			</p>  		</td>  		<td>  			<p>JOSE  			GOMES MACIEL   			</p>  		</td>  		<td>  			<p>2360/2010  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.921.540/0001-97  			  			</p>  		</td>  		<td>  			<p>11784.000.259/2010-87  			  			</p>  		</td>  		<td>  			<p>SOLON  			GOMES DE FIGUEIREDO   			</p>  		</td>  		<td>  			<p>2360/2010  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 08.717.522/0001-10 | 11784.000.260/2010-10 | JOSE GOMES MACIEL | 2360/2010 |
+| 12.921.540/0001-97 | 11784.000.259/2010-87 | SOLON GOMES DE FIGUEIREDO | 2360/2010 |
 
 **Art. 2** o Esta Portaria entra em vigor na data de sua publicação.
 

@@ -41,17 +41,41 @@ HOSPITAL DIA: 12.04
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Universidade de Brasília - Hospital Universitário de Brasília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.038.174/0006-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0010510</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SGAN Quadra 605, S/N, Bairro: Asa Norte, Brasília/DF, CEP: 70.310-500.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Universidade de Brasília - Hospital Universitário de Brasília
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Marta Taguatinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.610.980/0001-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2649497</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: QSE Área Especial 01 E, nº 17, Setor E Sul, Bairro: Taguatinga Sul, Brasília/DF, CEP: 72.025-110.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 00.038.174/0006-58
+
+III - CNES: 0010510
+
+IV - endereço: SGAN Quadra 605, S/N, Bairro: Asa Norte, Brasília/DF, CEP: 70.310-500.
+
+I - denominação: Hospital Santa Marta Taguatinga
+
+II - CNPJ: 00.610.980/0001-44
+
+III - CNES: 2649497
+
+IV - endereço: QSE Área Especial 01 E, nº 17, Setor E Sul, Bairro: Taguatinga Sul, Brasília/DF, CEP: 72.025-110.
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica São Carlos S A - São Carlos Saúde Oncológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 33.804.212/0001-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3009947</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Humaita, nº 296, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.261-001.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Clínica São Carlos S A - São Carlos Saúde Oncológica
+
+II - CNPJ: 33.804.212/0001-80
+
+III - CNES: 3009947
+
+IV - endereço: Rua Humaita, nº 296, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.261-001.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto do Câncer do Estado de São Paulo - Secretaria de Estado da Saúde de São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.374.500/0164-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6123740</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dr. Arnaldo, nº 251, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.246-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto do Câncer do Estado de São Paulo - Secretaria de Estado da Saúde de São Paulo
+
+II - CNPJ: 46.374.500/0164-30
+
+III - CNES: 6123740
+
+IV - endereço: Avenida Dr. Arnaldo, nº 251, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.246-000.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

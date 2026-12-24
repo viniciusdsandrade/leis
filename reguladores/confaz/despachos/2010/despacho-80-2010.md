@@ -25,6 +25,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 80 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     FAGGIO COMÉRCIO E SRVIÇOS DE NFORMÁTICA LTDA.- ME    </p>   </td>   <td>    <p>     01.380.277/0001-50    </p>   </td>   <td>    <p>     Rua Barbosa Lima, 250 - Centro    </p>    <p>     Juiz de Fora - MG    </p>    <p>     CEP: 36.010-050    </p>   </td>  </tr><tr><td>    <p>     TECNOFAM DO BRASIL TECNOLOGIA E INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     10.984.120/0003-96    </p>   </td>   <td>    <p>     Rua Francisco Fonseca, 86 - Lojas 01 e 02    </p>    <p>     Bacaxá - Saquarema    </p>    <p>     Araruama - RJ    </p>   </td>  </tr><tr><td>    <p>     TECNOFAM DO BRASIL TECNOLOGIA E INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     10.984.120/0002 -05    </p>   </td>   <td>    <p>     Rua Teixeira e Sousa, 174 - Lojas I - Centro    </p>    <p>     Cabo Frio    </p>    <p>     Araruama - RJ    </p>   </td>  </tr><tr><td>    <p>     MDCNET 25 INFORMATICA LTDA    </p>   </td>   <td>    <p>     04.601.967/0001-80    </p>   </td>   <td>    <p>     Rua General Venâncio Flores, 561 Sobrado    </p>    <p>     Duque de Caxias - RJ    </p>    <p>     CEP: 25071-230    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| FAGGIO COMÉRCIO E SRVIÇOS DE NFORMÁTICA LTDA.- ME | 01.380.277/0001-50 | Rua Barbosa Lima, 250 - Centro<br>Juiz de Fora - MG<br>CEP: 36.010-050 |
+| TECNOFAM DO BRASIL TECNOLOGIA E INFORMÁTICA LTDA | 10.984.120/0003-96 | Rua Francisco Fonseca, 86 - Lojas 01 e 02<br>Bacaxá - Saquarema<br>Araruama - RJ |
+| TECNOFAM DO BRASIL TECNOLOGIA E INFORMÁTICA LTDA | 10.984.120/0002 -05 | Rua Teixeira e Sousa, 174 - Lojas I - Centro<br>Cabo Frio<br>Araruama - RJ |
+| MDCNET 25 INFORMATICA LTDA | 04.601.967/0001-80 | Rua General Venâncio Flores, 561 Sobrado<br>Duque de Caxias - RJ<br>CEP: 25071-230 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

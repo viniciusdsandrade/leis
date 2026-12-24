@@ -29,7 +29,8 @@ CONVÊNIO
 
 O item 74 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      74     </p>    </td>    <td>               <p>      VÉSPER S.A     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      RJ, MG, ES, SE,AL, BA, PE, CE, PB, RN, PI, MA, PA, AM, AP, RR     </p>    </td>   </tr></table>
+| 74 | VÉSPER S.A | Rio de Janeiro - RJ | RJ, MG, ES, SE,AL, BA, PE, CE, PB, RN, PI, MA, PA, AM, AP, RR |
+| --- | --- | --- | --- |
 
 **Cláusula segunda**
 

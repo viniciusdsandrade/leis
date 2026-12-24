@@ -27,14 +27,21 @@ baixado_em: 2026-11-28
 
 **1. Escola Politécnica deMinas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Funbuffet  Restaurante Ltda ME      </p><p></p>            </td>   <td>    <p>           09.334.407/0002-00      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL3322012, nome: PDV, versão: 1.0,  código MD-5: 214FFD75B6BCA19F495D4665D4680F84 *PDV      </p><p></p>            </td>  </tr><tr><td>    <p>           Tek-System Informática  LTDA      </p><p></p>            </td>   <td>    <p>           86.682.093/0001-05      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL3422012, nome: PVDECF, versão: 5.0,  código MD-5: 712a7de522797cfa36dc45958bfb9458*pdvecf      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Funbuffet Restaurante Ltda ME | 09.334.407/0002-00 | Laudo de Análise Funcional de PAF-ECF número POL3322012, nome: PDV, versão: 1.0, código MD-5: 214FFD75B6BCA19F495D4665D4680F84 \*PDV |
+| Tek-System Informática LTDA | 86.682.093/0001-05 | Laudo de Análise Funcional de PAF-ECF número POL3422012, nome: PVDECF, versão: 5.0, código MD-5: 712a7de522797cfa36dc45958bfb9458\*pdvecf |
 
 **2.** Fundação Universidade Regional de Blumenau – FURB
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Megasul Informatica  Ltda      </p><p></p>            </td>   <td>    <p>           80.967.805/0001-48      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0682012, nome: SPDV Cooper, versão:  2.4.3.11, código MD-5: e0116beac528dbdd9b359d40208890ea      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Megasul Informatica Ltda | 80.967.805/0001-48 | Laudo de Análise Funcional de PAF-ECF número URB0682012, nome: SPDV Cooper, versão: 2.4.3.11, código MD-5: e0116beac528dbdd9b359d40208890ea |
 
 3\. FundaçãoEducacional Serra dos Órgãos – FESO
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Altc Developer Ltda      </strong></p><p></p>            </td>   <td>    <p>           07.002.549/0001-64      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: FSO0532012, nome: CtrlCash, versão:  3.3,                          código: MD-5:                          4ee90fc5bb763555a26c02dd7313ebc8      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Altc Developer Ltda** | 07.002.549/0001-64 | Laudo de Análise Funcional de PAF-ECF número: FSO0532012, nome: CtrlCash, versão: 3.3, código: MD-5: 4ee90fc5bb763555a26c02dd7313ebc8 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

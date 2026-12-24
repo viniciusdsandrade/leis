@@ -23,11 +23,32 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$ 705.000,00 (setecentos e cinco mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>233.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>83.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de consumo</p></td>      <td rowspan="1" colspan="1"><p>83.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>471.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>471.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>471.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>705.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>233.400,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>83.400,00</td></tr>
+<tr><td>6.3.1.3.01</td><td>Material de consumo</td><td>83.400,00</td></tr>
+<tr><td>6.3.1.5</td><td>Transferências Correntes</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.5.01</td><td>Transferências Correntes</td><td>150.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de Capital</td><td>471.600,00</td></tr>
+<tr><td>6.3.2.1</td><td>Investimentos</td><td>471.600,00</td></tr>
+<tr><td>6.3.2.1.03</td><td>Equipamentos e Materiais Permanentes</td><td>471.600,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>705.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>705.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>705.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>705.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de Bens e Serviços</td><td>705.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>705.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>705.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 09 de maio de 2024.
 

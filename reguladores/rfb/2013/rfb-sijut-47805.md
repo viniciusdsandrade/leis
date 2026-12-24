@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47805/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47805/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47805"
-sha256_texto: "7d9bc2852b3f43bf94cec3720db6db1b142e8a10ad1b69006ead53826dbb3e50"
+sha256_texto: "5162f4a65d8e3c0e05ec89ca94aa0c4ad71ab77b86c9bc6937581b3466ece026"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BLU nº 76, de 13 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso da competência c
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>004.397.049-44</p>    </td>    <td>    <p>LEONARDO RAPHAEL ULLER    BUGMANN</p>    </td>    <td>    <p>13971.723990/2013-45</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 004.397.049-44 | LEONARDO RAPHAEL ULLER BUGMANN | 13971.723990/2013-45 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

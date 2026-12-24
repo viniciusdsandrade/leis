@@ -39,7 +39,18 @@ Hedge de Investimento Líquido em Operação no Exterior
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 16
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTECEDENTES</p></td>      <td rowspan="1" colspan="1"><p>1 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>7 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>10 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza do risco protegido e montante do item protegido para o qual uma relação de<em>hedge</em>pode ser designada</p></td>      <td rowspan="1" colspan="1"><p>10 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Onde o instrumento de<em>hedge</em>pode ser mantido</p></td>      <td rowspan="1" colspan="1"><p>14 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Baixa de<em>hedge</em>de operação no exterior</p></td>      <td rowspan="1" colspan="1"><p>16 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE - GUIA DE APLICAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| ANTECEDENTES | 1 - 6 |
+| ALCANCE | 7 - 8 |
+| QUESTÕES | 9 |
+| CONSENSO | 10 - 18 |
+| Natureza do risco protegido e montante do item protegido para o qual uma relação de*hedge*pode ser designada | 10 - 13 |
+| Onde o instrumento de*hedge*pode ser mantido | 14 - 15 |
+| Baixa de*hedge*de operação no exterior | 16 - 18 |
+| TRANSIÇÃO | 19 |
+| APÊNDICE - GUIA DE APLICAÇÃO |  |
 
 Referências
 

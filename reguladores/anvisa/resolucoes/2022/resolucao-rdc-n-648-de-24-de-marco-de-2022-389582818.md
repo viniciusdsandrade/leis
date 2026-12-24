@@ -69,7 +69,12 @@ I - advertências gerais:
 
 a)"ANTES DE USAR LEIA AS INSTRUÇÕES DO RÓTULO.", em destaque e caixa alta com altura mínima das letras conforme o disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conteúdo líquido em gramas ou mililitros</p></td>      <td rowspan="1" colspan="1"><p>Altura mínima das letras em milímetros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menor ou igual a 50</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 50 e menor ou igual a 200</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 200 e menor ou igual a 1000</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 1000</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+| Conteúdo líquido em gramas ou mililitros | Altura mínima das letras em milímetros |
+| --- | --- |
+| Menor ou igual a 50 | 2 |
+| Maior que 50 e menor ou igual a 200 | 3 |
+| Maior que 200 e menor ou igual a 1000 | 4 |
+| Maior que 1000 | 6 |
 
 b) "ATENÇÃO: MANTER FORA DO ALCANCE DE CRIANÇAS E ANIMAIS DOMÉSTICOS.", em destaque, caixa alta e negrito.
 

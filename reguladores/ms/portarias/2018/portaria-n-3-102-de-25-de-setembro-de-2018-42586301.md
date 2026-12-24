@@ -63,4 +63,8 @@ ADEILSON CAVALCANTE
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MA</p></td><td><p>CONCEICAO DO LAGO-ACU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CONCEICAO DO LAGO ACU</p></td><td><p>36000221156201800</p></td><td><p>36980005</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>10122201545250021</p></td></tr><tr><td><p>MG</p></td><td><p>RIBEIRAO DAS NEVES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE RIBEIRAO DAS NEVES</p></td><td><p>36000221133201800</p></td><td><p>37130002</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>10122201545250031</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>400.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | CONCEICAO DO LAGO-ACU | FUNDO MUNICIPAL DE SAUDE DE CONCEICAO DO LAGO ACU | 36000221156201800 | 36980005 | 300.000,00 | 300.000,00 | 10122201545250021 |
+| MG | RIBEIRAO DAS NEVES | FUNDO MUNICIPAL DE SAUDE DE RIBEIRAO DAS NEVES | 36000221133201800 | 37130002 | 100.000,00 | 100.000,00 | 10122201545250031 |
+| TOTAL | 2 PROPOSTAS |  | 400.000,00 |  |  |  |  |

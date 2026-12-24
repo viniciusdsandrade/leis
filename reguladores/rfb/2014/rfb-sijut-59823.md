@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59823/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59823/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59823"
-sha256_texto: "c87af35876cbd2592836c8a651c07716cc42fdb0144694c52cda1782c4428bbc"
+sha256_texto: "8d6272ce2d814bcf6b407cd6f5c6e3efaa2892835eedf5b4b82ce6fa459c09e6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 13, de 23 de dezembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Fica inscrito no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, a seguinte pessoa física:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			ANGÉLICA ALVES DOS SANTOS</p>  		</td>  		<td>  			<p>040.254.449-84</p>  		</td>  		<td>  			<p>10921.720737/2014-18</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARIA ANGÉLICA ALVES DOS SANTOS | 040.254.449-84 | 10921.720737/2014-18 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro acima mencionada, deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

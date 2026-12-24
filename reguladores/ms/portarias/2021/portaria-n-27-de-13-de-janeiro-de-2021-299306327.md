@@ -37,7 +37,11 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Fabio Crescentini, cirurgião do aparelho digestivo, CRM 102070 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Lisa Rodrigues da Cunha Saud, hepatologista, CRM 154484 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 58
+
+IX - membro: Fabio Crescentini, cirurgião do aparelho digestivo, CRM 102070 - SP;
+
+X - membro: Lisa Rodrigues da Cunha Saud, hepatologista, CRM 154484 - SP.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 3° da Portaria nº 41/SAES/MS, de 20 de janeiro de 2020, publicada no Diário Oficial da União nº 16, de 23 de janeiro de 2020, Seção 1, página 84, o membro a seguir:
 
@@ -45,7 +49,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 MT 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 20 MT 01
+
+III - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 8° da Portaria nº 139/SAS/MS, de 28 de janeiro de 2019, publicada no Diário Oficial da União nº 23, de 1º de fevereiro de 2019, Seção 1, páginas 60 e 61, o membro a seguir:
 
@@ -53,7 +59,9 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Juliana Papatella Araujo, gastroenterologista, CRM 61883 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 MG 04
+
+X - membro: Juliana Papatella Araujo, gastroenterologista, CRM 61883 - MG.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47909/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47909"
-sha256_texto: "ec4aef775084b18cf9514c73e490e7720b0b4e6c1072ec0950eea4f5eeadfbc5"
+sha256_texto: "401ddb8535ed7ef4e774860e4db9b8077869dbe58f97914b280164ee977dca2e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 43, de 18 de novembro de 2013
@@ -25,6 +25,8 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Fica baixada a inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, nos termos do inciso II, alínea “b” do artigo 27, da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011, por não ser localizada no endereço constante do CNPJ, além de não ser localizado o seu representante legal, conforme apurado no processo administrativo nº 10845.724596/2013-81:
 
-<table>   <tr>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>INSCRIÇÃO NO CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>JOSE SANTOS AMORIM NETTO    00512318832 </p>    </td>    <td>    <p>11.975.119/0001-04 </p>    </td>   </tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| JOSE SANTOS AMORIM NETTO 00512318832 | 11.975.119/0001-04 |
 
 AMELIA RIVERA SALGADO GOTARDI

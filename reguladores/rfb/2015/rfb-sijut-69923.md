@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69923/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69923/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69923"
-sha256_texto: "c6f9568d0f244dd2ef6bbd934bcfa5c868089729a39b57ba8f94a34edd09003c"
+sha256_texto: "4144cfd08ab64054b53be00589216bbf8109f7b9a156457a7d8fabaffc67b923"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 346, de 27 de novembro de 2015
@@ -27,7 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.620</p>  			</td>  			<td>  				<p>385</p>  			</td>  			<td>  				<p>Jack  				Daniel´s   				</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.752</p>  			</td>  			<td>  				<p>448</p>  			</td>  			<td>  				<p> Jack  				Daniel´s Black LB Square</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 24 garrafas de 375 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>7.056</p>  			</td>  			<td>  				<p>147</p>  			</td>  			<td>  				<p>Jack  				Daniel´s Black LB   				</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 48 garrafas de 200 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 4.620 | 385 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até 8 anos. |
+| 10.752 | 448 | Jack Daniel´s Black LB Square | Uísque americano, em caixas de 24 garrafas de 375 ml, 40% GL idade até 8 anos. |
+| 7.056 | 147 | Jack Daniel´s Black LB | Uísque americano, em caixas de 48 garrafas de 200 ml, 40% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

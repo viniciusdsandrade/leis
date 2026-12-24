@@ -115,10 +115,27 @@ EDUARDO REFINETTI GUARDIA
 
 ## ANEXO I — FATOR DE REAJUSTE DOS BENEFÍCIOS CONCEDIDOS DE ACORDO COM AS RESPECTIVAS DATAS DE INÍCIO, APLICÁVEL A PARTIR DE JANEIRO DE 2018
 
-<table><tr></tr><tr><td><p>DATA DE INÍCIO DO BENEFÍCIO</p></td><td><p>REAJUSTE (%)</p></td></tr><tr><td><p>Até janeiro de 2017</p></td><td><p>2,07</p></td></tr><tr><td><p>em fevereiro de 2017</p></td><td><p>1,64</p></td></tr><tr><td><p>em março de 2017</p></td><td><p>1,40</p></td></tr><tr><td><p>em abril de 2017</p></td><td><p>1,07</p></td></tr><tr><td><p>em maio de 2017</p></td><td><p>0,99</p></td></tr><tr><td><p>em junho de 2017</p></td><td><p>0,63</p></td></tr><tr><td><p>em julho de 2017</p></td><td><p>0,93</p></td></tr><tr><td><p>em agosto de 2017</p></td><td><p>0,76</p></td></tr><tr><td><p>em setembro de 2017</p></td><td><p>0,79</p></td></tr><tr><td><p>em outubro de 2017</p></td><td><p>0,81</p></td></tr><tr><td><p>em novembro de 2017</p></td><td><p>0,44</p></td></tr><tr><td><p>em dezembro de 2017</p></td><td><p>0,26</p></td></tr></table>
+| DATA DE INÍCIO DO BENEFÍCIO | REAJUSTE (%) |
+| --- | --- |
+| Até janeiro de 2017 | 2,07 |
+| em fevereiro de 2017 | 1,64 |
+| em março de 2017 | 1,40 |
+| em abril de 2017 | 1,07 |
+| em maio de 2017 | 0,99 |
+| em junho de 2017 | 0,63 |
+| em julho de 2017 | 0,93 |
+| em agosto de 2017 | 0,76 |
+| em setembro de 2017 | 0,79 |
+| em outubro de 2017 | 0,81 |
+| em novembro de 2017 | 0,44 |
+| em dezembro de 2017 | 0,26 |
 
 ## ANEXO II — TABELA DE CONTRIBUIÇÃO DOS SEGURADOS EMPREGADO, EMPREGADO DOMÉSTICO E TRABALHADOR AVULSO, PARA PAGAMENTO DE REMUNERAÇÃO A PARTIR DE 1º DE JANEIRO DE 2018
 
-<table><tr></tr><tr><td><p>SALÁRIO-DE-CONTRIBUIÇÃO (R$)</p></td><td><p>ALÍQUOTA PARA FINS DE RECOLHIMENTO AO INSS</p></td></tr><tr><td><p>até 1.693,72</p></td><td><p>8%</p></td></tr><tr><td><p>de 1.693,73 até 2.822,90</p></td><td><p>9%</p></td></tr><tr><td><p>de 2.822,91 até 5.645,80</p></td><td><p>11%</p></td></tr></table>
+| SALÁRIO-DE-CONTRIBUIÇÃO (R$) | ALÍQUOTA PARA FINS DE RECOLHIMENTO AO INSS |
+| --- | --- |
+| até 1.693,72 | 8% |
+| de 1.693,73 até 2.822,90 | 9% |
+| de 2.822,91 até 5.645,80 | 11% |
 
 Republicada por ter saído, no DOU de 17-1-2018, Edição 12, Seção 1, pág. 28-29, com incorreção na original.

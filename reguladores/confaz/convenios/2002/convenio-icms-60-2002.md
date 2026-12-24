@@ -31,7 +31,11 @@ Fica incluído no Anexo II do Convênio ICMS 03/99 , de 16 de abril de 1999, o p
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td>                  <p>       Gás Natural Veicular      </p>     </td>    </tr><tr><td>                  <p>       Interna      </p>     </td>    </tr><tr><td>                  <p>       AL      </p>     </td>     <td>                  <p>       306,58%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Interna</td></tr>
+<tr><td>AL</td><td>306,58%</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -39,7 +43,11 @@ Fica incluído no Anexo II do Convênio ICMS 37/00 , de 26 de junho de 2000, o p
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td>                  <p>       Gás Natural Veicular      </p>     </td>    </tr><tr><td>                  <p>       Interna      </p>     </td>    </tr><tr><td>                  <p>       AL      </p>     </td>     <td>                  <p>       306,58%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Interna</td></tr>
+<tr><td>AL</td><td>306,58%</td></tr>
+</table>
 
 **Cláusula terceira**
 

@@ -31,7 +31,12 @@ I - o item 19, no campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: BAHIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>40.606.305/0002-47</p></td>      <td rowspan="1" colspan="1"><p>186.862.090</p></td>      <td rowspan="1" colspan="1"><p>EXCELERATE ENERGY COMERCIALIZADORA DE GAS NATURAL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>19</td><td>BA</td><td>40.606.305/0002-47</td><td>186.862.090</td><td>EXCELERATE ENERGY COMERCIALIZADORA DE GAS NATURAL LTDA</td></tr>
+</table>
 
 ";
 
@@ -39,7 +44,13 @@ II - os itens 3 e 4, no campo referente ao Estado de Santa Catarina:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: SANTA CATARINA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>44.305.287/0001-33</p></td>      <td rowspan="1" colspan="1"><p>26.142.275-8</p></td>      <td rowspan="1" colspan="1"><p>ENERGIAS DE GASPAR SPE LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>24.360.766/0002-26</p></td>      <td rowspan="1" colspan="1"><p>25.890.431-3</p></td>      <td rowspan="1" colspan="1"><p>NFE POWER LATAM PARTICIPACOES E COMERCIO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: SANTA CATARINA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>SC</td><td>44.305.287/0001-33</td><td>26.142.275-8</td><td>ENERGIAS DE GASPAR SPE LTDA</td></tr>
+<tr><td>4</td><td>SC</td><td>24.360.766/0002-26</td><td>25.890.431-3</td><td>NFE POWER LATAM PARTICIPACOES E COMERCIO LTDA</td></tr>
+</table>
 
 ".
 

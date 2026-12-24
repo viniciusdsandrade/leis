@@ -23,7 +23,13 @@ Permutas de Cargos e Funções Comissionadas do Poder Executivo Federal junto ao
 
 **Art. 1º** Em atendimento ao artigo 16 do nº Decreto 9.739, de 28 de março de 2019, ficam efetivadas as seguintes permutas entre cargos em comissão do Grupo - Direção e Assessoramento Superiores - DAS e Funções Comissionadas do Poder Executivo - FCPE, no âmbito da estrutura organizacional desta Autarquia, conforme discriminado abaixo:
 
-<table><tr></tr><tr><td><p>UNIDADE ORGANIZACIONAL</p></td><td><p>DAS/FCPE/NÍVEL</p></td></tr><tr><td></td><td><p>SITUAÇÃO</p><p>ATUAL</p></td><td><p>SITUAÇÃO</p><p>NOVA</p></td></tr><tr><td><p>Coordenação-Geral de Operações- CGOPE - DINFRA</p></td><td><p>FCPE-101.4</p></td><td><p>DAS-101.4</p></td></tr><tr><td><p>Coordenação-Geral de Planejamento, Orçamento e</p><p>Administração - CGPOA</p></td><td><p>DAS-101.4</p></td><td><p>FCPE-101.4</p></td></tr><tr><td><p>Coordenação de Operação da AC Raiz - COACR, da</p><p>Coordenação-Geral de Operações-CGOPE, - DINFRA</p></td><td><p>FCPE-101.3</p></td><td><p>DAS-101.3</p></td></tr><tr><td><p>Coordenação de Infraestrutura Tecnológica - COTEC,</p><p>da Coordenação-Geral de Segurança da Informação-CGISI - DINFRA</p></td><td><p>DAS-101.3</p></td><td><p>FCPE-101.3</p></td></tr></table>
+| UNIDADE ORGANIZACIONAL | DAS/FCPE/NÍVEL |  |
+| --- | --- | --- |
+|  | SITUAÇÃO<br>ATUAL | SITUAÇÃO<br>NOVA |
+| Coordenação-Geral de Operações- CGOPE - DINFRA | FCPE-101.4 | DAS-101.4 |
+| Coordenação-Geral de Planejamento, Orçamento e<br>Administração - CGPOA | DAS-101.4 | FCPE-101.4 |
+| Coordenação de Operação da AC Raiz - COACR, da<br>Coordenação-Geral de Operações-CGOPE, - DINFRA | FCPE-101.3 | DAS-101.3 |
+| Coordenação de Infraestrutura Tecnológica - COTEC,<br>da Coordenação-Geral de Segurança da Informação-CGISI - DINFRA | DAS-101.3 | FCPE-101.3 |
 
 **Art. 2º** Esta Portaria entra em vigor em 6 de setembro de 2019.
 

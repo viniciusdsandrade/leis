@@ -33,8 +33,19 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE MORENA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>BELÉM RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RC RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA | HABILITADA |
+| 2° LUGAR (EMPATE) | FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL | HABILITADA |
+| 2° LUGAR (EMPATE) | RÁDIO CIDADE MORENA FM LTDA. | HABILITADA |
+| 2° LUGAR (EMPATE) | BELÉM RADIODIFUSÃO LTDA. | HABILITADA |
+| 2° LUGAR (EMPATE) | RÁDIO GUAJARÁ LTDA. | HABILITADA |
+| 6° LUGAR | RC RADIODIFUSÃO LTDA. | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 75/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.007220/2020-95.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO CIDADE MORENA FM LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 75/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.007220/2020-95. |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO CIDADE MORENA FM LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

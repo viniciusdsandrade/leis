@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 **Art. 1°** Aprovar a proposta formulada pela Secretaria-Executiva do Colegiado, conforme Parecer Condel nº. 12, de 1º dezembro de 2022, a fim de estabelecer o calendário de reuniões ordinárias do Comitê para o exercício de 2023, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>18.04.2023</p></td>      <td rowspan="1" colspan="1"><p>Terça-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>17.10.2023</p></td>      <td rowspan="1" colspan="1"><p>Terça-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 9ª Reunião Ordinária | 18.04.2023 | Terça-Feira | Brasília/DF |
+| 10ª Reunião Ordinária | 17.10.2023 | Terça-Feira | Brasília/DF |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

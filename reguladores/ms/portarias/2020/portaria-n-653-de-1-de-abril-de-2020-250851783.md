@@ -59,4 +59,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>PIRAJUBA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11294369000120003</p></td><td><p>41400004</p></td><td><p>199.985,00</p></td><td><p>199.985,00</p></td><td><p>10301501985810031</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>199.985,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | PIRAJUBA | FUNDO MUNICIPAL DE SAUDE | 11294369000120003 | 41400004 | 199.985,00 | 199.985,00 | 10301501985810031 |
+| TOTAL | 1 PROPOSTAS |  | 199.985,00 |  |  |  |  |

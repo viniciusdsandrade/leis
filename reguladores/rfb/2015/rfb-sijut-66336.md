@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66336/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66336"
-sha256_texto: "329b32b23d7cb68240dfb0523441844171d6c090fd90de6edd28edcf205341c1"
+sha256_texto: "8c3840d35f105f6491f8b9eed172cc924c30f5ef961a7116e9b6b77c490c641b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 41, de 16 de julho de 2015
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001412015-88888694, expedida em 07 de maio de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.019.55726/62</p>  		</td>  		<td>  			<p>EDILSON  			EDUARDO BIAGIOTTI</p>  		</td>  		<td>  			<p>10010.021026/0715-52</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 50.019.55726/62 | EDILSON EDUARDO BIAGIOTTI | 10010.021026/0715-52 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

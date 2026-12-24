@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.219388/2013-74</p></td><td><p>DANIELLIS AGUERO RODRIGUEZ</p></td><td><p>2902270</p></td><td><p>BA</p></td><td><p>LIVRAMENTO DE NOSSA SENHORA/BA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.219388/2013-74 | DANIELLIS AGUERO RODRIGUEZ | 2902270 | BA | LIVRAMENTO DE NOSSA SENHORA/BA |

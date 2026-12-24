@@ -223,42 +223,97 @@ Secretário Executivo
 
 1\. NOME DA ENTIDADE:
 
-<table><tr></tr><tr><td></td></tr></table>
-
 2\. SEGMENTO AO QUAL PRETENDE SE HABILITAR:
 
 A) USUÁRIOS:
 
-<table><tr></tr><tr><td></td><td><p>Irrigantes</p></td></tr><tr><td></td><td><p>Instituições Encarregadas da Prestação de Serviço Público de Água e Esgotamento Sanitário</p></td></tr><tr><td></td><td><p>Concessionárias e Autorizadas de Geração Hidrelétrica</p></td></tr><tr><td></td><td><p>Hidroviários</p></td></tr><tr><td></td><td><p>Indústrias</p></td></tr><tr><td></td><td><p>Pescadores e Usuários de Recursos Hídricos com Finalidade de Lazer ou Turismo</p></td></tr></table>
+Irrigantes
+
+Instituições Encarregadas da Prestação de Serviço Público de Água e Esgotamento Sanitário
+
+Concessionárias e Autorizadas de Geração Hidrelétrica
+
+Hidroviários
+
+Indústrias
+
+Pescadores e Usuários de Recursos Hídricos com Finalidade de Lazer ou Turismo
 
 B) ORGANIZAÇÕES CIVIS:
 
-<table><tr></tr><tr><td></td><td><p>Comitês, Consórcios e Associações Intermunicipais de Bacias Hidrográficas</p></td></tr><tr><td></td><td><p>Organizações Técnicas de Ensino e Pesquisa com Interesse e Atuação na Área de Recursos Hídricos</p></td></tr><tr><td></td><td><p>Organizações Não-Governamentais com Objetivos, Interesses e Atuação na Área de Recursos Hídricos</p></td></tr></table>
+Comitês, Consórcios e Associações Intermunicipais de Bacias Hidrográficas
+
+Organizações Técnicas de Ensino e Pesquisa com Interesse e Atuação na Área de Recursos Hídricos
+
+Organizações Não-Governamentais com Objetivos, Interesses e Atuação na Área de Recursos Hídricos
 
 3\. REGIÃO GEOGRÁFICA DE ATUAÇÃO:
 
-<table><tr></tr><tr><td></td></tr></table>
-
 4\. OBJETO SOCIAL:
-
-<table><tr></tr><tr><td></td></tr></table>
 
 5\. ENDEREÇO DA ENTIDADE:
 
-<table><tr></tr><tr><td><p>Rua/Av:</p></td><td><p>no:</p></td></tr><tr><td><p>CEP:</p></td><td><p>Município:</p></td><td><p>UF:</p></td></tr><tr><td><p>Telefone (S):</p></td><td><p>E-mail:</p></td></tr><tr><td><p>CNPJ:</p></td></tr><tr><td><p>Nome do Representante Legal:</p></td></tr><tr><td><p>Assinatura do Representante Legal:</p></td></tr></table>
+| Rua/Av: | no: |  |
+| --- | --- | --- |
+| CEP: | Município: | UF: |
+| Telefone (S): | E-mail: |  |
+| CNPJ: |  |  |
+| Nome do Representante Legal: |  |  |
+| Assinatura do Representante Legal: |  |  |
 
 6\. A INSTITUIÇÃO É REGISTRADA EM CARTÓRIO?
 
-<table><tr></tr><tr><td><p>( )Sim ( ) Não</p></td><td><p>Data do Registro:</p></td></tr></table>
+| ( )Sim ( ) Não | Data do Registro: |
+| --- | --- |
 
 7\. OUTRO REPRESENTANTE PARA CONTATO:
 
-<table><tr></tr><tr><td><p>Nome:</p></td></tr><tr><td><p>Rua/Av:</p></td><td><p>no:</p></td></tr><tr><td><p>CEP:</p></td><td><p>Município:</p></td><td><p>UF:</p></td></tr><tr><td><p>Telefone (s):</p></td><td><p>E-mail:</p></td></tr></table>
+| Nome: |  |  |
+| --- | --- | --- |
+| Rua/Av: | no: |  |
+| CEP: | Município: | UF: |
+| Telefone (s): | E-mail: |  |
 
 8\. OBSERVAÇÕES:
 
-<table><tr></tr><tr><td></td></tr></table>
-
 ## ANEXO II — FORMULÁRIO PARA CADASTRAMENTO NO COREH - CADASTRO NACIONAL DE ORGANIZAÇÕES CIVIS DE RECURSOS HÍDRICOS
 
-<table><tr></tr><tr><td><p>I - IDENTIFICAÇÃO</p><p>RAZÃO SOCIAL: ________________________________ SIGLA: _____________________________</p></td></tr><tr><td><p>II - ENDEREÇO</p><p>RUA: ______________________ BAIRRO: ________________ MUNICÍPIO: ____________ UF: ____</p><p>CEP: __________ FONE: _____________ FAX: ________________ CAIXA POSTAL: ______ E-MAIL: ____________________________ PÁGINA NA INTERNET: _________________________</p></td></tr><tr><td><p>III - REGISTRO DATA DA FUNDAÇÃO: ______/______/______</p><p>NoCNPJ: ___________________________</p><p>NoE DATA DO REGISTRO DE CONSTITUIÇÃO: _______________________________</p><p>NoE DATA DO REGISTRO DO ESTATUTO: ____________________________________</p></td></tr><tr><td><p>IV - OBJETIVO E FINALIDADE PREVISTOS NO ESTATUTO ________________________________________________________</p></td></tr><tr><td><p>V - PRINCIPAIS ATIVIDADES DESENVOLVIDAS NO ÚLTIMO ANO E ORIGEM DOS RESPECTIVOS RECURSOS FINANCEIROS. ________________________________________________________</p></td></tr><tr><td><p>VI - DECLARO, SOB AS PENAS DA LEI, QUE OS DOCUMENTOS APRESENTADOS, EM ATENDIMENTO, CONSTITUEM CÓPIAS AUTÊNTICAS DOS ORIGINAIS</p><p>___________________________________________________</p><p>ASSINATURA DO RESPONSÁVEL LEGAL</p><p>DATA: ______________________</p></td></tr><tr><td><p>RESPONSÁVEL(EIS) LEGAL(IS) PELA ENTIDADE:</p><p>________________________________________________________</p><p>CARGO: _____________________</p><p>ENDEREÇO: _____________________________</p><p>TELEFONE(S): ________________________</p></td></tr></table>
+I - IDENTIFICAÇÃO
+
+RAZÃO SOCIAL: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ SIGLA: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+II - ENDEREÇO
+
+RUA: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ BAIRRO: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ MUNICÍPIO: \_\_\_\_\_\_\_\_\_\_\_\_ UF: \_\_\_\_
+
+CEP: \_\_\_\_\_\_\_\_\_\_ FONE: \_\_\_\_\_\_\_\_\_\_\_\_\_ FAX: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CAIXA POSTAL: \_\_\_\_\_\_ E-MAIL: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ PÁGINA NA INTERNET: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+III - REGISTRO DATA DA FUNDAÇÃO: \_\_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_
+
+NoCNPJ: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+NoE DATA DO REGISTRO DE CONSTITUIÇÃO: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+NoE DATA DO REGISTRO DO ESTATUTO: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+IV - OBJETIVO E FINALIDADE PREVISTOS NO ESTATUTO \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+V - PRINCIPAIS ATIVIDADES DESENVOLVIDAS NO ÚLTIMO ANO E ORIGEM DOS RESPECTIVOS RECURSOS FINANCEIROS. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+VI - DECLARO, SOB AS PENAS DA LEI, QUE OS DOCUMENTOS APRESENTADOS, EM ATENDIMENTO, CONSTITUEM CÓPIAS AUTÊNTICAS DOS ORIGINAIS
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+ASSINATURA DO RESPONSÁVEL LEGAL
+
+DATA: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+RESPONSÁVEL(EIS) LEGAL(IS) PELA ENTIDADE:
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+CARGO: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+ENDEREÇO: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+TELEFONE(S): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

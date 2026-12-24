@@ -33,38 +33,454 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 PONTUAÇÃO DE SERVIÇOS E TAREFAS
 
-<table><tr></tr><tr><td><p>SERVIÇO</p></td><td><p>PONTUAÇÃO</p></td></tr><tr><td><p>Abertura de Exigência (Computado apenas uma vez por processo)</p></td><td><p>0,20</p></td></tr><tr><td><p>Abertura de fase do programa de RP</p></td><td><p>0,50</p></td></tr><tr><td><p>Abertura do programa de RP</p></td><td><p>0,50</p></td></tr><tr><td><p>Abertura e tramitação de processos no SEI referentes ao PRP</p></td><td><p>0,33</p></td></tr><tr><td><p>Acertos para marcação de Perícia Médica</p></td><td><p>0,33</p></td></tr></table>
+| SERVIÇO | PONTUAÇÃO |
+| --- | --- |
+| Abertura de Exigência (Computado apenas uma vez por processo) | 0,20 |
+| Abertura de fase do programa de RP | 0,50 |
+| Abertura do programa de RP | 0,50 |
+| Abertura e tramitação de processos no SEI referentes ao PRP | 0,33 |
+| Acertos para marcação de Perícia Médica | 0,33 |
 
-<table><tr></tr><tr><td><p>Acompanhamento de Indicadores ITC-GDASS</p></td><td><p>0,17</p></td></tr><tr><td><p>Acompanhamento de Indicadores Mobilização</p></td><td><p>0,17</p></td></tr><tr><td><p>Acompanhamento de Produtividade de Servidores (FACILITA)</p></td><td><p>0,17</p></td></tr><tr><td><p>Acompanhamento dos Circuitos de Dados (COCAR)</p></td><td><p>0,17</p></td></tr><tr><td><p>Acompanhamento Processo SEI</p></td><td><p>0,50</p></td></tr><tr><td><p>Acompanhamento, Suporte e Resposta via E-mail</p></td><td><p>0,33</p></td></tr><tr><td><p>Acordo Internacional - Aposentadoria por Idade Rural</p></td><td><p>1,05</p></td></tr><tr><td><p>Acordo Internacional - Aposentadoria por Idade Urbana</p></td><td><p>1,00</p></td></tr><tr><td><p>Acordo Internacional - Aposentadoria por Incapacidade Permanente</p></td><td><p>0,75</p></td></tr><tr><td><p>Acordo Internacional - Aposentadoria por Tempo de Contribuição</p></td><td><p>1,05</p></td></tr><tr><td><p>Acordo Internacional - Auxílio por Incapacidade Temporária</p></td><td><p>0,75</p></td></tr><tr><td><p>Acordo Internacional - Declaração de Filiação ao RGPS</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Formalização de análise ao Órgão de Ligação</p></td><td><p>0,25</p></td></tr><tr><td><p>Acordo Internacional - Pensão por Morte Rural</p></td><td><p>0,74</p></td></tr><tr><td><p>Acordo Internacional - Pensão por Morte Urbana</p></td><td><p>0,74</p></td></tr><tr><td><p>Acordo Internacional - Revisão</p></td><td><p>1,00</p></td></tr><tr><td><p>Acordo Internacional - Salário-Maternidade</p></td><td><p>0,75</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Alteração do Certificado de Deslocamento Temporário</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Atualização de Atestado de Vida</p></td><td><p>0,20</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Atualização de Dados Cadastrais e/ou Bancários</p></td><td><p>0,33</p></td></tr></table>
+| Acompanhamento de Indicadores ITC-GDASS | 0,17 |
+| --- | --- |
+| Acompanhamento de Indicadores Mobilização | 0,17 |
+| Acompanhamento de Produtividade de Servidores (FACILITA) | 0,17 |
+| Acompanhamento dos Circuitos de Dados (COCAR) | 0,17 |
+| Acompanhamento Processo SEI | 0,50 |
+| Acompanhamento, Suporte e Resposta via E-mail | 0,33 |
+| Acordo Internacional - Aposentadoria por Idade Rural | 1,05 |
+| Acordo Internacional - Aposentadoria por Idade Urbana | 1,00 |
+| Acordo Internacional - Aposentadoria por Incapacidade Permanente | 0,75 |
+| Acordo Internacional - Aposentadoria por Tempo de Contribuição | 1,05 |
+| Acordo Internacional - Auxílio por Incapacidade Temporária | 0,75 |
+| Acordo Internacional - Declaração de Filiação ao RGPS | 0,50 |
+| Acordo Internacional - Formalização de análise ao Órgão de Ligação | 0,25 |
+| Acordo Internacional - Pensão por Morte Rural | 0,74 |
+| Acordo Internacional - Pensão por Morte Urbana | 0,74 |
+| Acordo Internacional - Revisão | 1,00 |
+| Acordo Internacional - Salário-Maternidade | 0,75 |
+| Acordo Internacional - Solicitar Alteração do Certificado de Deslocamento Temporário | 0,50 |
+| Acordo Internacional - Solicitar Atualização de Atestado de Vida | 0,20 |
+| Acordo Internacional - Solicitar Atualização de Dados Cadastrais e/ou Bancários | 0,33 |
 
-<table><tr></tr><tr><td><p>Acordo Internacional - Solicitar Atualização de Dados de Imposto de Renda</p></td><td><p>0,23</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Benefício Exclusivo do País Acordante</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Certificado de Contribuições em País Acordante</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Certificado de Deslocamento Temporário Inicial</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Certificado de Prorrogação de Deslocamento Temporário</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Certificado Retificação de Deslocamento Temporário</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Histórico de Seguro em País Acordante</p></td><td><p>1,17</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Reativação de Benefício</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Regularização de Pagamentos em Atraso</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Transferência de Benefício de residente no exterior para Recebimento no Brasil</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Solicitar Transferência de Benefício para Recebimento em Banco no Exterior</p></td><td><p>0,50</p></td></tr><tr><td><p>Acordo Internacional - Aposentadoria da Pessoa com Deficiência por Idade</p></td><td><p>0,79</p></td></tr><tr><td><p>Acordo Internacional - Aposentadoria da Pessoa com Deficiência por tempo de contribuição</p></td><td><p>0,96</p></td></tr><tr><td><p>Acumulação Indevida de Benefícios</p></td><td><p>0,25</p></td></tr><tr><td><p>Aeronauta Gestante - Auxílio-Doença</p></td><td><p>0,75</p></td></tr><tr><td><p>Alterar Local ou Forma de Pagamento</p></td><td><p>0,20</p></td></tr><tr><td><p>Alterar Status de Pagamento</p></td><td><p>0,25</p></td></tr><tr><td><p>Analisar Solicitação de Reclamação sobre Glosa de Empréstimo Consignado</p></td><td><p>0,25</p></td></tr><tr><td><p>Análise Antecipação Calamidade</p></td><td><p>0,20</p></td></tr><tr><td><p>Análise de acórdão recursal</p></td><td><p>0,75</p></td></tr><tr><td><p>Análise de redimensionamento da rede de atendimento</p></td><td><p>1,00</p></td></tr><tr><td><p>Antecipação de Benefício Assistencial (B16)</p></td><td><p>0,80</p></td></tr><tr><td><p>Aposentadoria da pessoa com deficiência por idade</p></td><td><p>0,79</p></td></tr><tr><td><p>Aposentadoria da pessoa com deficiência por tempo de contribuição</p></td><td><p>0,96</p></td></tr><tr><td><p>Aposentadoria por idade rural</p></td><td><p>1,05</p></td></tr><tr><td><p>Aposentadoria por idade urbana</p></td><td><p>1,00</p></td></tr></table>
+| Acordo Internacional - Solicitar Atualização de Dados de Imposto de Renda | 0,23 |
+| --- | --- |
+| Acordo Internacional - Solicitar Benefício Exclusivo do País Acordante | 0,50 |
+| Acordo Internacional - Solicitar Certificado de Contribuições em País Acordante | 0,50 |
+| Acordo Internacional - Solicitar Certificado de Deslocamento Temporário Inicial | 0,50 |
+| Acordo Internacional - Solicitar Certificado de Prorrogação de Deslocamento Temporário | 0,50 |
+| Acordo Internacional - Solicitar Certificado Retificação de Deslocamento Temporário | 0,50 |
+| Acordo Internacional - Solicitar Histórico de Seguro em País Acordante | 1,17 |
+| Acordo Internacional - Solicitar Reativação de Benefício | 0,50 |
+| Acordo Internacional - Solicitar Regularização de Pagamentos em Atraso | 0,50 |
+| Acordo Internacional - Solicitar Transferência de Benefício de residente no exterior para Recebimento no Brasil | 0,50 |
+| Acordo Internacional - Solicitar Transferência de Benefício para Recebimento em Banco no Exterior | 0,50 |
+| Acordo Internacional - Aposentadoria da Pessoa com Deficiência por Idade | 0,79 |
+| Acordo Internacional - Aposentadoria da Pessoa com Deficiência por tempo de contribuição | 0,96 |
+| Acumulação Indevida de Benefícios | 0,25 |
+| Aeronauta Gestante - Auxílio-Doença | 0,75 |
+| Alterar Local ou Forma de Pagamento | 0,20 |
+| Alterar Status de Pagamento | 0,25 |
+| Analisar Solicitação de Reclamação sobre Glosa de Empréstimo Consignado | 0,25 |
+| Análise Antecipação Calamidade | 0,20 |
+| Análise de acórdão recursal | 0,75 |
+| Análise de redimensionamento da rede de atendimento | 1,00 |
+| Antecipação de Benefício Assistencial (B16) | 0,80 |
+| Aposentadoria da pessoa com deficiência por idade | 0,79 |
+| Aposentadoria da pessoa com deficiência por tempo de contribuição | 0,96 |
+| Aposentadoria por idade rural | 1,05 |
+| Aposentadoria por idade urbana | 1,00 |
 
-<table><tr></tr><tr><td><p>Aposentadoria por tempo de contribuição</p></td><td><p>1,05</p></td></tr><tr><td><p>Apresentar Defesa MOB</p></td><td><p>0,19</p></td></tr><tr><td><p>Apuração de Batimento Contínuo</p></td><td><p>0,19</p></td></tr><tr><td><p>Apuração de irregularidade</p></td><td><p>2,00</p></td></tr><tr><td><p>Atendimento de Expedientes de Órgãos Externos e Internos</p></td><td><p>0,33</p></td></tr><tr><td><p>Atendimento por Decisão Judicial</p></td><td><p>0,20</p></td></tr><tr><td><p>Atividades Administrativas da Unidade</p></td><td><p>0,25</p></td></tr><tr><td><p>Atividades de Gestão e Acesso aos Sistemas Corporativos de sua Competência</p></td><td><p>0,25</p></td></tr><tr><td><p>Atividades de Supervisão Técnica</p></td><td><p>1,00</p></td></tr><tr><td><p>Atos Normativos do Suporte Técnico da Área de Atendimento</p></td><td><p>0,50</p></td></tr><tr><td><p>Atualização de Cadastro para Emissão de Senha de Meu INSS</p></td><td><p>0,33</p></td></tr><tr><td><p>Atualização de Código de Atividade</p></td><td><p>0,50</p></td></tr><tr><td><p>Atualização de Dados Cadastrais</p></td><td><p>0,33</p></td></tr><tr><td><p>Atualização de Tempo de Contribuição</p></td><td><p>0,12</p></td></tr><tr><td><p>Atualizações de base de dados SDC</p></td><td><p>0,17</p></td></tr><tr><td><p>Atualizar Atestado de Vida no Exterior</p></td><td><p>0,20</p></td></tr><tr><td><p>Atualizar Dados Cadastrais do Beneficiário</p></td><td><p>0,21</p></td></tr><tr><td><p>Atualizar Dados do Imposto de Renda Direto na Fonte (DIRF)</p></td><td><p>0,23</p></td></tr><tr><td><p>Atualizar Dados do Instituidor e Dependentes (RELAC/IUB)</p></td><td><p>0,25</p></td></tr><tr><td><p>Atualizar Dependentes para Imposto de Renda</p></td><td><p>0,23</p></td></tr><tr><td><p>Atualizar o Imposto de Renda para Declaração de Saída Definitiva do País</p></td><td><p>0,25</p></td></tr><tr><td><p>Atualizar Vínculos e Remunerações</p></td><td><p>0,50</p></td></tr><tr><td><p>Auditar Pagamento</p></td><td><p>0,25</p></td></tr><tr><td><p>Autenticação de Documentos</p></td><td><p>0,12</p></td></tr><tr><td><p>Autorização de Pagamento - Cadastro e encaminhamento no APWeb</p></td><td><p>0,25</p></td></tr><tr><td><p>Auxílio-Acidente</p></td><td><p>0,33</p></td></tr><tr><td><p>Auxílio-Doença - Rural (Pós-perícia)</p></td><td><p>0,50</p></td></tr><tr><td><p>Auxílio-Doença - Urbano (Pós-perícia)</p></td><td><p>0,33</p></td></tr><tr><td><p>Auxílio-Doença com Documento Médico</p></td><td><p>0,80</p></td></tr></table>
+| Aposentadoria por tempo de contribuição | 1,05 |
+| --- | --- |
+| Apresentar Defesa MOB | 0,19 |
+| Apuração de Batimento Contínuo | 0,19 |
+| Apuração de irregularidade | 2,00 |
+| Atendimento de Expedientes de Órgãos Externos e Internos | 0,33 |
+| Atendimento por Decisão Judicial | 0,20 |
+| Atividades Administrativas da Unidade | 0,25 |
+| Atividades de Gestão e Acesso aos Sistemas Corporativos de sua Competência | 0,25 |
+| Atividades de Supervisão Técnica | 1,00 |
+| Atos Normativos do Suporte Técnico da Área de Atendimento | 0,50 |
+| Atualização de Cadastro para Emissão de Senha de Meu INSS | 0,33 |
+| Atualização de Código de Atividade | 0,50 |
+| Atualização de Dados Cadastrais | 0,33 |
+| Atualização de Tempo de Contribuição | 0,12 |
+| Atualizações de base de dados SDC | 0,17 |
+| Atualizar Atestado de Vida no Exterior | 0,20 |
+| Atualizar Dados Cadastrais do Beneficiário | 0,21 |
+| Atualizar Dados do Imposto de Renda Direto na Fonte (DIRF) | 0,23 |
+| Atualizar Dados do Instituidor e Dependentes (RELAC/IUB) | 0,25 |
+| Atualizar Dependentes para Imposto de Renda | 0,23 |
+| Atualizar o Imposto de Renda para Declaração de Saída Definitiva do País | 0,25 |
+| Atualizar Vínculos e Remunerações | 0,50 |
+| Auditar Pagamento | 0,25 |
+| Autenticação de Documentos | 0,12 |
+| Autorização de Pagamento - Cadastro e encaminhamento no APWeb | 0,25 |
+| Auxílio-Acidente | 0,33 |
+| Auxílio-Doença - Rural (Pós-perícia) | 0,50 |
+| Auxílio-Doença - Urbano (Pós-perícia) | 0,33 |
+| Auxílio-Doença com Documento Médico | 0,80 |
 
-<table><tr></tr><tr><td><p>Auxílio-Reclusão Rural</p></td><td><p>0,74</p></td></tr><tr><td><p>Auxílio-Reclusão Urbano</p></td><td><p>0,74</p></td></tr><tr><td><p>Avaliação Social B87</p></td><td><p>0,50</p></td></tr><tr><td><p>Avaliação Social B87 - Recurso</p></td><td><p>0,50</p></td></tr><tr><td><p>Avaliação Social B87 - Revisão</p></td><td><p>0,50</p></td></tr><tr><td><p>Avaliação Social B87 - Revisão Judicial</p></td><td><p>0,50</p></td></tr><tr><td><p>Avaliação Social da Aposentadoria da Pessoa com Deficiência</p></td><td><p>0,50</p></td></tr><tr><td><p>Avaliação Social da Aposentadoria da Pessoa com Deficiência - Recurso</p></td><td><p>0,50</p></td></tr><tr><td><p>Benefício Assistencial à Pessoa com Deficiência</p></td><td><p>1,05</p></td></tr><tr><td><p>Benefício Assistencial à Pessoa com Deficiência - Microcefalia</p></td><td><p>1,05</p></td></tr><tr><td><p>Benefício Assistencial ao Idoso</p></td><td><p>1,05</p></td></tr><tr><td><p>Benefício Assistencial ao Trabalhador Portuário</p></td><td><p>1,05</p></td></tr><tr><td><p>Benefício de Origem sem PA Relacionada</p></td><td><p>0,42</p></td></tr><tr><td><p>Benefício de Pensão por Morte Desdobradas Relacionadas com Múltiplo Pagamento Integral de Cotas</p></td><td><p>0,61</p></td></tr><tr><td><p>Benefícios Ativos com Gênero de Titulares com Divergências</p></td><td><p>0,21</p></td></tr><tr><td><p>Benefícios com Comprovação de Vida/Data de Renovação de Senha Zerada</p></td><td><p>0,33</p></td></tr><tr><td><p>Benefícios com Data de Nascimento Válida Divergente do MDM</p></td><td><p>0,21</p></td></tr><tr><td><p>Benefícios Concedidos com a Utilização de NIT Faixa Crítica</p></td><td><p>0,21</p></td></tr><tr><td><p>Benefícios de Após, por Idade Concedidos para Nomes Masculinos mas Consta Sexo Feminino</p></td><td><p>0,21</p></td></tr><tr><td><p>Benefícios de Após, Tempo de Contribuição Concedidos para Nomes Masculinos mas Consta Sexo Feminino</p></td><td><p>0,21</p></td></tr><tr><td><p>Benefícios de Pensão por Morte sem Informação do Instituidor</p></td><td><p>0,25</p></td></tr><tr><td><p>Bloquear/Desbloquear Benefício para Empréstimo Consignado</p></td><td><p>0,16</p></td></tr><tr><td><p>Cadastramento de Ação Regressiva</p></td><td><p>0,33</p></td></tr><tr><td><p>Cadastramento de Máquinas para Utilização do Seguro Defeso</p></td><td><p>0,17</p></td></tr><tr><td><p>Cadastramento de Pedidos de Gravação do 135 (E-Integração)</p></td><td><p>0,17</p></td></tr><tr><td><p>Cadastramento de Servidores no SAG Gestão</p></td><td><p>0,17</p></td></tr><tr><td><p>Cadastrar Consignação em Benefício por Ordem Judicial</p></td><td><p>0,33</p></td></tr></table>
+| Auxílio-Reclusão Rural | 0,74 |
+| --- | --- |
+| Auxílio-Reclusão Urbano | 0,74 |
+| Avaliação Social B87 | 0,50 |
+| Avaliação Social B87 - Recurso | 0,50 |
+| Avaliação Social B87 - Revisão | 0,50 |
+| Avaliação Social B87 - Revisão Judicial | 0,50 |
+| Avaliação Social da Aposentadoria da Pessoa com Deficiência | 0,50 |
+| Avaliação Social da Aposentadoria da Pessoa com Deficiência - Recurso | 0,50 |
+| Benefício Assistencial à Pessoa com Deficiência | 1,05 |
+| Benefício Assistencial à Pessoa com Deficiência - Microcefalia | 1,05 |
+| Benefício Assistencial ao Idoso | 1,05 |
+| Benefício Assistencial ao Trabalhador Portuário | 1,05 |
+| Benefício de Origem sem PA Relacionada | 0,42 |
+| Benefício de Pensão por Morte Desdobradas Relacionadas com Múltiplo Pagamento Integral de Cotas | 0,61 |
+| Benefícios Ativos com Gênero de Titulares com Divergências | 0,21 |
+| Benefícios com Comprovação de Vida/Data de Renovação de Senha Zerada | 0,33 |
+| Benefícios com Data de Nascimento Válida Divergente do MDM | 0,21 |
+| Benefícios Concedidos com a Utilização de NIT Faixa Crítica | 0,21 |
+| Benefícios de Após, por Idade Concedidos para Nomes Masculinos mas Consta Sexo Feminino | 0,21 |
+| Benefícios de Após, Tempo de Contribuição Concedidos para Nomes Masculinos mas Consta Sexo Feminino | 0,21 |
+| Benefícios de Pensão por Morte sem Informação do Instituidor | 0,25 |
+| Bloquear/Desbloquear Benefício para Empréstimo Consignado | 0,16 |
+| Cadastramento de Ação Regressiva | 0,33 |
+| Cadastramento de Máquinas para Utilização do Seguro Defeso | 0,17 |
+| Cadastramento de Pedidos de Gravação do 135 (E-Integração) | 0,17 |
+| Cadastramento de Servidores no SAG Gestão | 0,17 |
+| Cadastrar Consignação em Benefício por Ordem Judicial | 0,33 |
 
-<table><tr></tr><tr><td><p>Cadastrar ou Atualizar Dependentes para Salário-Família</p></td><td><p>0,25</p></td></tr><tr><td><p>Cadastrar ou Renovar Procuração</p></td><td><p>0,33</p></td></tr><tr><td><p>Cadastrar ou Renovar Representante Legal</p></td><td><p>0,33</p></td></tr><tr><td><p>Cadastrar/Alterar/Excluir Pensão Alimentícia</p></td><td><p>0,40</p></td></tr><tr><td><p>Carta de Concessão do Benefício</p></td><td><p>0,05</p></td></tr><tr><td><p>Certidão de Tempo de Contribuição</p></td><td><p>1,17</p></td></tr><tr><td><p>Compensação Previdenciária - RI</p></td><td><p>1,00</p></td></tr><tr><td><p>Comprev - RO</p></td><td><p>1,00</p></td></tr><tr><td><p>Comunicação à DIRAT de Eventualidades de Fechamento de Unidade de Atendimento</p></td><td><p>0,17</p></td></tr><tr><td><p>Concessão e Gestão de Acessos ao GERID GPA, GID e GERID MTE</p></td><td><p>0,17</p></td></tr><tr><td><p>Configuração de Servidores no SAG Gestão</p></td><td><p>0,17</p></td></tr><tr><td><p>Contrarrazões de Recuso Especial</p></td><td><p>1,00</p></td></tr><tr><td><p>Convocação para apoio às atividades de gestão da Reabilitação Profissional</p></td><td><p>4,26</p></td></tr><tr><td><p>Cópia de Laudos Médicos</p></td><td><p>0,09</p></td></tr><tr><td><p>Cópia de Processo</p></td><td><p>0,25</p></td></tr><tr><td><p>Cópia de Processo - Entidade Conveniada</p></td><td><p>0,25</p></td></tr><tr><td><p>CPF Não Consta na Base de Dados da RFB</p></td><td><p>0,21</p></td></tr><tr><td><p>CPF Usado por Diferentes Segurados</p></td><td><p>0,21</p></td></tr><tr><td><p>CPF Zerado</p></td><td><p>0,21</p></td></tr><tr><td><p>Cumprimento de Exigência</p></td><td><p>0,14</p></td></tr><tr><td><p>Cumprimento de Exigência - Processo Físico</p></td><td><p>0,25</p></td></tr><tr><td><p>Dados de Instituidores Faltantes ou Inconsistentes</p></td><td><p>0,25</p></td></tr><tr><td><p>Dados do Representante Legal Faltantes</p></td><td><p>0,17</p></td></tr><tr><td><p>Data de Nascimento Zerada ou Inconsistente</p></td><td><p>0,21</p></td></tr><tr><td><p>Declaração de Benefício - Consta/Nada Consta</p></td><td><p>0,05</p></td></tr><tr><td><p>Declaração de Regularidade do Contribuinte Individual - DRSCI</p></td><td><p>0,14</p></td></tr><tr><td><p>Despacho de evolução do caso</p></td><td><p>0,17</p></td></tr><tr><td><p>Despacho e conclusão do caso</p></td><td><p>0,33</p></td></tr><tr><td><p>Devolução de Documentos ou Processos</p></td><td><p>0,17</p></td></tr></table>
+| Cadastrar ou Atualizar Dependentes para Salário-Família | 0,25 |
+| --- | --- |
+| Cadastrar ou Renovar Procuração | 0,33 |
+| Cadastrar ou Renovar Representante Legal | 0,33 |
+| Cadastrar/Alterar/Excluir Pensão Alimentícia | 0,40 |
+| Carta de Concessão do Benefício | 0,05 |
+| Certidão de Tempo de Contribuição | 1,17 |
+| Compensação Previdenciária - RI | 1,00 |
+| Comprev - RO | 1,00 |
+| Comunicação à DIRAT de Eventualidades de Fechamento de Unidade de Atendimento | 0,17 |
+| Concessão e Gestão de Acessos ao GERID GPA, GID e GERID MTE | 0,17 |
+| Configuração de Servidores no SAG Gestão | 0,17 |
+| Contrarrazões de Recuso Especial | 1,00 |
+| Convocação para apoio às atividades de gestão da Reabilitação Profissional | 4,26 |
+| Cópia de Laudos Médicos | 0,09 |
+| Cópia de Processo | 0,25 |
+| Cópia de Processo - Entidade Conveniada | 0,25 |
+| CPF Não Consta na Base de Dados da RFB | 0,21 |
+| CPF Usado por Diferentes Segurados | 0,21 |
+| CPF Zerado | 0,21 |
+| Cumprimento de Exigência | 0,14 |
+| Cumprimento de Exigência - Processo Físico | 0,25 |
+| Dados de Instituidores Faltantes ou Inconsistentes | 0,25 |
+| Dados do Representante Legal Faltantes | 0,17 |
+| Data de Nascimento Zerada ou Inconsistente | 0,21 |
+| Declaração de Benefício - Consta/Nada Consta | 0,05 |
+| Declaração de Regularidade do Contribuinte Individual - DRSCI | 0,14 |
+| Despacho de evolução do caso | 0,17 |
+| Despacho e conclusão do caso | 0,33 |
+| Devolução de Documentos ou Processos | 0,17 |
 
-<table><tr></tr><tr><td><p>Digitalização de Documentos</p></td><td><p>0,13</p></td></tr><tr><td><p>Distribuição, Validação e Acompanhamento de Manifestações na Ouvidoria (SouWeb)</p></td><td><p>0,17</p></td></tr><tr><td><p>Elaboração de BERP</p></td><td><p>4,00</p></td></tr><tr><td><p>Elaboração de Ofícios</p></td><td><p>0,50</p></td></tr><tr><td><p>Emissão 2ª Via de Certidão de Tempo de Contribuição</p></td><td><p>0,25</p></td></tr><tr><td><p>Encaminhamento - Ampliação e Consolidação do Acesso à Previdência Social</p></td><td><p>0,33</p></td></tr><tr><td><p>Encaminhamento - Direito das Pessoas com Deficiência e das Pessoas Idosas</p></td><td><p>0,33</p></td></tr><tr><td><p>Encaminhamento - Segurança e Saúde do Trabalhador</p></td><td><p>0,33</p></td></tr><tr><td><p>Encaminhamentos do Processo de Apuração - MOB</p></td><td><p>0,75</p></td></tr><tr><td><p>Entrega de Documentos para Requerimento de Pensão Por Morte</p></td><td><p>0,13</p></td></tr><tr><td><p>Envio de Documentos para Auxílio-Doença Rural</p></td><td><p>0,50</p></td></tr><tr><td><p>Estudo dirigido</p></td><td><p>1,00</p></td></tr><tr><td><p>Excluir Procurador/Representante Legal</p></td><td><p>0,28</p></td></tr><tr><td><p>Execução de Atividades de Informações do Segurado</p></td><td><p>0,50</p></td></tr><tr><td><p>Execução de Atividades de Manutenção de Direitos</p></td><td><p>0,50</p></td></tr><tr><td><p>Execução de Atividades de Reconhecimento de Direitos</p></td><td><p>0,50</p></td></tr><tr><td><p>Extrato de Pagamento de Benefício (HISCRE)</p></td><td><p>0,05</p></td></tr><tr><td><p>Extrato para Imposto de Renda (IR)</p></td><td><p>0,05</p></td></tr><tr><td><p>Extrato Previdenciário (CNIS)</p></td><td><p>0,05</p></td></tr><tr><td><p>Fornecer Subsídios a partir de Quesitos Formulados (Computado Apenas uma Vez por Processo Judicial)</p></td><td><p>0,50</p></td></tr><tr><td><p>Gestão de acessos ao SIRC</p></td><td><p>0,33</p></td></tr><tr><td><p>Gestão de acessos ao SISOBI pelos Cartórios</p></td><td><p>0,33</p></td></tr><tr><td><p>Gestão de Agendas/Vagas de Atendimento (SAG Gestão)</p></td><td><p>0,33</p></td></tr><tr><td><p>Gestão do Estoque de Tarefas em Conjunto com ELAB MAN, ELAB RD, ELAB DJ e APS (GET Gestão)</p></td><td><p>0,17</p></td></tr><tr><td><p>Gestão do Estoque de Tarefas no Âmbito da Superintendência Regional</p></td><td><p>0,17</p></td></tr><tr><td><p>Gestão e Operacionalização do Serviço de Habilitação e Reabilitação Profissional</p></td><td><p>0,50</p></td></tr><tr><td><p>Gestão e Operacionalização do Serviço Social</p></td><td><p>0,50</p></td></tr><tr><td><p>Histórico de Consignações - HISCON</p></td><td><p>0,05</p></td></tr></table>
+| Digitalização de Documentos | 0,13 |
+| --- | --- |
+| Distribuição, Validação e Acompanhamento de Manifestações na Ouvidoria (SouWeb) | 0,17 |
+| Elaboração de BERP | 4,00 |
+| Elaboração de Ofícios | 0,50 |
+| Emissão 2ª Via de Certidão de Tempo de Contribuição | 0,25 |
+| Encaminhamento - Ampliação e Consolidação do Acesso à Previdência Social | 0,33 |
+| Encaminhamento - Direito das Pessoas com Deficiência e das Pessoas Idosas | 0,33 |
+| Encaminhamento - Segurança e Saúde do Trabalhador | 0,33 |
+| Encaminhamentos do Processo de Apuração - MOB | 0,75 |
+| Entrega de Documentos para Requerimento de Pensão Por Morte | 0,13 |
+| Envio de Documentos para Auxílio-Doença Rural | 0,50 |
+| Estudo dirigido | 1,00 |
+| Excluir Procurador/Representante Legal | 0,28 |
+| Execução de Atividades de Informações do Segurado | 0,50 |
+| Execução de Atividades de Manutenção de Direitos | 0,50 |
+| Execução de Atividades de Reconhecimento de Direitos | 0,50 |
+| Extrato de Pagamento de Benefício (HISCRE) | 0,05 |
+| Extrato para Imposto de Renda (IR) | 0,05 |
+| Extrato Previdenciário (CNIS) | 0,05 |
+| Fornecer Subsídios a partir de Quesitos Formulados (Computado Apenas uma Vez por Processo Judicial) | 0,50 |
+| Gestão de acessos ao SIRC | 0,33 |
+| Gestão de acessos ao SISOBI pelos Cartórios | 0,33 |
+| Gestão de Agendas/Vagas de Atendimento (SAG Gestão) | 0,33 |
+| Gestão do Estoque de Tarefas em Conjunto com ELAB MAN, ELAB RD, ELAB DJ e APS (GET Gestão) | 0,17 |
+| Gestão do Estoque de Tarefas no Âmbito da Superintendência Regional | 0,17 |
+| Gestão e Operacionalização do Serviço de Habilitação e Reabilitação Profissional | 0,50 |
+| Gestão e Operacionalização do Serviço Social | 0,50 |
+| Histórico de Consignações - HISCON | 0,05 |
 
-<table><tr></tr><tr><td><p>Homologação Eventualidade de Feriado Estadual</p></td><td><p>0,17</p></td></tr><tr><td><p>Homologação Eventualidades SAGGESTÃO</p></td><td><p>0,17</p></td></tr><tr><td><p>Implantar Decisão Judicial Referente à Cessação, Restabelecimento, Emissão de Créditos de Benefícios, Isenções Fiscais, Consignações e Emissão de Documentos de Arrecadação</p></td><td><p>0,25</p></td></tr><tr><td><p>Incompatibilidade entre Tratamento e Espécie</p></td><td><p>0,61</p></td></tr><tr><td><p>Inscrição Junto à Previdência Social</p></td><td><p>0,12</p></td></tr><tr><td><p>Instrução de Processo de Recurso</p></td><td><p>0,20</p></td></tr><tr><td><p>Internacional - Aposentadoria por Incapacidade Permanente - Relatório Médico no Exterior</p></td><td><p>0,75</p></td></tr><tr><td><p>Internacional - Auxílio por Incapacidade Temporária - Relatório Médico no Exterior</p></td><td><p>0,75</p></td></tr><tr><td><p>JUD - Agendar Justificação Administrativa</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Agendar Perícia Médica Revis em Benef por Incapacidade Jud por Solicitação da Procuradoria</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Agendar Reabilitação Profissional por Determinação Judicial</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Analisar/Autorizar Crédito</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Art. 535 CPC - Fornecer simulação de RMI</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Cancelar Averbação (PRISMA ou CNIS)</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Cancelar CTC</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Cancelar/Bloquear Crédito</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Cessar Benefício</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Comunicar Encerramento de Tarefa Sem Cumprimento - Aguardando Parâmetros</p></td><td><p>0,20</p></td></tr><tr><td><p>JUD - Comunicar Revogação de Tutela</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Desfazer Desaposentação</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Emitir Averbação (PRISMA ou CNIS)</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Emitir Crédito</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Emitir CTC</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Emitir GPS</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Excluir Consignação</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Fornecer Análise da Validação de Recolhimentos de Facultativo de Baixa Renda</p></td><td><p>0,50</p></td></tr></table>
+| Homologação Eventualidade de Feriado Estadual | 0,17 |
+| --- | --- |
+| Homologação Eventualidades SAGGESTÃO | 0,17 |
+| Implantar Decisão Judicial Referente à Cessação, Restabelecimento, Emissão de Créditos de Benefícios, Isenções Fiscais, Consignações e Emissão de Documentos de Arrecadação | 0,25 |
+| Incompatibilidade entre Tratamento e Espécie | 0,61 |
+| Inscrição Junto à Previdência Social | 0,12 |
+| Instrução de Processo de Recurso | 0,20 |
+| Internacional - Aposentadoria por Incapacidade Permanente - Relatório Médico no Exterior | 0,75 |
+| Internacional - Auxílio por Incapacidade Temporária - Relatório Médico no Exterior | 0,75 |
+| JUD - Agendar Justificação Administrativa | 0,10 |
+| JUD - Agendar Perícia Médica Revis em Benef por Incapacidade Jud por Solicitação da Procuradoria | 0,10 |
+| JUD - Agendar Reabilitação Profissional por Determinação Judicial | 0,10 |
+| JUD - Analisar/Autorizar Crédito | 0,25 |
+| JUD - Art. 535 CPC - Fornecer simulação de RMI | 0,50 |
+| JUD - Cancelar Averbação (PRISMA ou CNIS) | 0,25 |
+| JUD - Cancelar CTC | 0,25 |
+| JUD - Cancelar/Bloquear Crédito | 0,25 |
+| JUD - Cessar Benefício | 0,25 |
+| JUD - Comunicar Encerramento de Tarefa Sem Cumprimento - Aguardando Parâmetros | 0,20 |
+| JUD - Comunicar Revogação de Tutela | 0,25 |
+| JUD - Desfazer Desaposentação | 0,25 |
+| JUD - Emitir Averbação (PRISMA ou CNIS) | 0,50 |
+| JUD - Emitir Crédito | 0,25 |
+| JUD - Emitir CTC | 1,00 |
+| JUD - Emitir GPS | 0,25 |
+| JUD - Excluir Consignação | 0,25 |
+| JUD - Fornecer Análise da Validação de Recolhimentos de Facultativo de Baixa Renda | 0,50 |
 
-<table><tr></tr><tr><td><p>JUD - Fornecer Análise da Validação de Recolhimentos de Facultativo de Baixa Renda à Procuradoria</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Fornecer Análise da Validação de Recolhimentos de Facultativo de Baixa Renda ao Judiciário</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Fornecer Dossiê de Cumprimento Judicial</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Informações/Despacho</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Laudo Médico</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Laudo Social</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário - CTC</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário - CTC ao Judiciário</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário - GET</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário - SIPPS</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário ao Judiciário</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Processo Administrativo Previdenciário ao Judiciário - GET</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Prontuário de Reabilitação Profissional à Procuradoria</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Prontuário de Reabilitação Profissional ao Poder Judiciário</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Fornecer Telas dos Sistemas Previdenciários</p></td><td><p>0,10</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria Especial</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Idade da Pessoa com Deficiência</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Idade Rural</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Idade Urbana</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Invalidez</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Invalidez Acidentária</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição da Pessoa com Deficiência</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição do Professor</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição Rural</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição Urbana</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Auxílio-Acidente</p></td><td><p>0,50</p></td></tr></table>
+| JUD - Fornecer Análise da Validação de Recolhimentos de Facultativo de Baixa Renda à Procuradoria | 0,50 |
+| --- | --- |
+| JUD - Fornecer Análise da Validação de Recolhimentos de Facultativo de Baixa Renda ao Judiciário | 0,50 |
+| JUD - Fornecer Dossiê de Cumprimento Judicial | 0,10 |
+| JUD - Fornecer Informações/Despacho | 0,10 |
+| JUD - Fornecer Laudo Médico | 0,10 |
+| JUD - Fornecer Laudo Social | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário - CTC | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário - CTC ao Judiciário | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário - GET | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário - SIPPS | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário ao Judiciário | 0,10 |
+| JUD - Fornecer Processo Administrativo Previdenciário ao Judiciário - GET | 0,10 |
+| JUD - Fornecer Prontuário de Reabilitação Profissional à Procuradoria | 0,10 |
+| JUD - Fornecer Prontuário de Reabilitação Profissional ao Poder Judiciário | 0,10 |
+| JUD - Fornecer Telas dos Sistemas Previdenciários | 0,10 |
+| JUD - Implantar Benefício - Aposentadoria Especial | 1,00 |
+| JUD - Implantar Benefício - Aposentadoria por Idade da Pessoa com Deficiência | 0,50 |
+| JUD - Implantar Benefício - Aposentadoria por Idade Rural | 0,40 |
+| JUD - Implantar Benefício - Aposentadoria por Idade Urbana | 0,50 |
+| JUD - Implantar Benefício - Aposentadoria por Invalidez | 0,50 |
+| JUD - Implantar Benefício - Aposentadoria por Invalidez Acidentária | 0,50 |
+| JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição da Pessoa com Deficiência | 1,00 |
+| JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição do Professor | 1,00 |
+| JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição Rural | 1,00 |
+| JUD - Implantar Benefício - Aposentadoria por Tempo de Contribuição Urbana | 1,00 |
+| JUD - Implantar Benefício - Auxílio-Acidente | 0,50 |
 
-<table><tr></tr><tr><td><p>JUD - Implantar Benefício - Auxílio-Acidente Decorrente de Acidente de Qualquer Natureza</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Auxílio-Doença</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Auxílio-Doença Acidentário</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício - Auxílio-Reclusão</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Implantar Benefício - Pensão Especial Hanseníase</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Implantar Benefício - Pensão Mensal Vitalícia do Seringueiro (Soldado da Borracha)</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Pensão Mensal Vitalícia por Síndrome de Talidomida</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Implantar Benefício - Pensão por Morte</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Implantar Benefício - Pensão por Morte Acidentária</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Implantar Benefício - Pensão por Morte de Ex-Combatente</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Implantar Benefício - Prorrogação de Salário-Maternidade</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício - Salário-Maternidade</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício - Seguro-Defeso</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício Assistencial</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício Assistencial à Pessoa Com Deficiência</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício Assistencial ao Idoso</p></td><td><p>0,40</p></td></tr><tr><td><p>JUD - Implantar Benefício por Incapacidade Acidentário</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Implantar Benefício por Incapacidade Previdenciário</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Incluir Consignação</p></td><td><p>0,25</p></td></tr></table>
+| JUD - Implantar Benefício - Auxílio-Acidente Decorrente de Acidente de Qualquer Natureza | 0,50 |
+| --- | --- |
+| JUD - Implantar Benefício - Auxílio-Doença | 0,50 |
+| JUD - Implantar Benefício - Auxílio-Doença Acidentário | 0,50 |
+| JUD - Implantar Benefício - Auxílio-Reclusão | 0,60 |
+| JUD - Implantar Benefício - Pensão Especial Hanseníase | 0,60 |
+| JUD - Implantar Benefício - Pensão Mensal Vitalícia do Seringueiro (Soldado da Borracha) | 1,00 |
+| JUD - Implantar Benefício - Pensão Mensal Vitalícia por Síndrome de Talidomida | 1,00 |
+| JUD - Implantar Benefício - Pensão por Morte | 0,60 |
+| JUD - Implantar Benefício - Pensão por Morte Acidentária | 0,60 |
+| JUD - Implantar Benefício - Pensão por Morte de Ex-Combatente | 0,60 |
+| JUD - Implantar Benefício - Prorrogação de Salário-Maternidade | 0,40 |
+| JUD - Implantar Benefício - Salário-Maternidade | 0,40 |
+| JUD - Implantar Benefício - Seguro-Defeso | 0,40 |
+| JUD - Implantar Benefício Assistencial | 0,40 |
+| JUD - Implantar Benefício Assistencial à Pessoa Com Deficiência | 0,40 |
+| JUD - Implantar Benefício Assistencial ao Idoso | 0,40 |
+| JUD - Implantar Benefício por Incapacidade Acidentário | 0,50 |
+| JUD - Implantar Benefício por Incapacidade Previdenciário | 0,50 |
+| JUD - Incluir Consignação | 0,25 |
 
-<table><tr></tr><tr><td><p>JUD - Inserir Majoração de 25% em Benefício</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Inserir/Retirar Isenção de Imposto de Renda</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Prestar Subsídios</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Prestar Subsídios - Teto no Buraco Negro</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Prestar Subsídios - Teto no Período Pré-Constitucional</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Processar Desaposentação</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Realizar Justificação Administrativa</p></td><td><p>2,00</p></td></tr><tr><td><p>JUD - Restabelecer Benefício</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Restabelecer Benefício por Incapacidade ou Assistencial</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Revisar Benefício - Excluir /Alterar Múltipla Atividade</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar Benefício - Incluir ou Excluir Auxílio-Acidente do Período Básico de Cálculo</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar Benefício - IRSM/ORTN</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar benefício - Revisão da vida toda/inteira</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar Benefício (Teto no Buraco Negro)</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar Benefício (Teto no Período Pré-Constitucional)</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar Benefício para alterar Data do Direito Adquirido/ DDA ou Alterar competência final/PBC</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD - Revisar Benefício Por Incapacidade ou Benefício Assistencial</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Revisar Benefício Programado</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Revisar Consignação</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD - Revisar CTC</p></td><td><p>0,60</p></td></tr><tr><td><p>JUD - Simular Tempo de Contribuição</p></td><td><p>0,50</p></td></tr><tr><td><p>JUD - Suspender Benefício</p></td><td><p>0,25</p></td></tr><tr><td><p>JUD Implantar Benefício - Pensão Mensal Vitalícia do Dependente do Seringueiro (Soldado da Borracha)</p></td><td><p>1,00</p></td></tr><tr><td><p>JUD- Revisar Averbação (PRISMA ou CNIS)</p></td><td><p>0,50</p></td></tr><tr><td><p>Justificação Administrativa</p></td><td><p>2,00</p></td></tr><tr><td><p>Justificação Judicial</p></td><td><p>2,00</p></td></tr><tr><td><p>LISVER</p></td><td><p>0,18</p></td></tr></table>
+| JUD - Inserir Majoração de 25% em Benefício | 0,25 |
+| --- | --- |
+| JUD - Inserir/Retirar Isenção de Imposto de Renda | 0,25 |
+| JUD - Prestar Subsídios | 0,50 |
+| JUD - Prestar Subsídios - Teto no Buraco Negro | 0,50 |
+| JUD - Prestar Subsídios - Teto no Período Pré-Constitucional | 0,50 |
+| JUD - Processar Desaposentação | 1,00 |
+| JUD - Realizar Justificação Administrativa | 2,00 |
+| JUD - Restabelecer Benefício | 0,25 |
+| JUD - Restabelecer Benefício por Incapacidade ou Assistencial | 0,50 |
+| JUD - Revisar Benefício - Excluir /Alterar Múltipla Atividade | 1,00 |
+| JUD - Revisar Benefício - Incluir ou Excluir Auxílio-Acidente do Período Básico de Cálculo | 1,00 |
+| JUD - Revisar Benefício - IRSM/ORTN | 1,00 |
+| JUD - Revisar benefício - Revisão da vida toda/inteira | 1,00 |
+| JUD - Revisar Benefício (Teto no Buraco Negro) | 1,00 |
+| JUD - Revisar Benefício (Teto no Período Pré-Constitucional) | 1,00 |
+| JUD - Revisar Benefício para alterar Data do Direito Adquirido/ DDA ou Alterar competência final/PBC | 1,00 |
+| JUD - Revisar Benefício Por Incapacidade ou Benefício Assistencial | 0,50 |
+| JUD - Revisar Benefício Programado | 0,60 |
+| JUD - Revisar Consignação | 0,25 |
+| JUD - Revisar CTC | 0,60 |
+| JUD - Simular Tempo de Contribuição | 0,50 |
+| JUD - Suspender Benefício | 0,25 |
+| JUD Implantar Benefício - Pensão Mensal Vitalícia do Dependente do Seringueiro (Soldado da Borracha) | 1,00 |
+| JUD- Revisar Averbação (PRISMA ou CNIS) | 0,50 |
+| Justificação Administrativa | 2,00 |
+| Justificação Judicial | 2,00 |
+| LISVER | 0,18 |
 
-<table><tr></tr><tr><td><p>Marcação Junta Médica</p></td><td><p>0,17</p></td></tr><tr><td><p>Marcação ou Remarcação de Perícia</p></td><td><p>0,09</p></td></tr><tr><td><p>Marcação, Remarcação, Cancelamento e Consulta de Agendamento</p></td><td><p>0,09</p></td></tr><tr><td><p>Migração de processo físico</p></td><td><p>1,00</p></td></tr><tr><td><p>MOB - Atendimento Presencial</p></td><td><p>0,22</p></td></tr><tr><td><p>Monitoramento do Upload Assíncrono e Exigência Offline (SAT Central)</p></td><td><p>0,17</p></td></tr><tr><td><p>Monitorar e Acompanhar o Processamento de Tarefas de SD</p></td><td><p>0,50</p></td></tr><tr><td><p>NIT Inconsistente</p></td><td><p>0,21</p></td></tr><tr><td><p>NIT Usado por Diferentes Segurados</p></td><td><p>0,21</p></td></tr><tr><td><p>NIT Zerado</p></td><td><p>0,17</p></td></tr><tr><td><p>Nome da Mãe Inconsistente</p></td><td><p>0,21</p></td></tr><tr><td><p>Nome do Titular Igual ao Nome da Mãe</p></td><td><p>0,21</p></td></tr><tr><td><p>Nome do Titular Igual ao Nome do Instituidor</p></td><td><p>0,21</p></td></tr><tr><td><p>Nome do Titular Igual ao Nome do Procurador</p></td><td><p>0,21</p></td></tr><tr><td><p>Nome do Titular Igual ao Nome do Representante Legal</p></td><td><p>0,21</p></td></tr><tr><td><p>Nome do Titular Inconsistente</p></td><td><p>0,21</p></td></tr><tr><td><p>Notificação de Cartório</p></td><td><p>0,25</p></td></tr><tr><td><p>Orientação de Informação - Protocolo</p></td><td><p>0,09</p></td></tr><tr><td><p>Orientação quanto acertos no SISOBI ou SIRC</p></td><td><p>0,50</p></td></tr><tr><td><p>Orientação quanto aos Fluxos e Sistemas de Atendimento</p></td><td><p>0,50</p></td></tr></table>
+| Marcação Junta Médica | 0,17 |
+| --- | --- |
+| Marcação ou Remarcação de Perícia | 0,09 |
+| Marcação, Remarcação, Cancelamento e Consulta de Agendamento | 0,09 |
+| Migração de processo físico | 1,00 |
+| MOB - Atendimento Presencial | 0,22 |
+| Monitoramento do Upload Assíncrono e Exigência Offline (SAT Central) | 0,17 |
+| Monitorar e Acompanhar o Processamento de Tarefas de SD | 0,50 |
+| NIT Inconsistente | 0,21 |
+| NIT Usado por Diferentes Segurados | 0,21 |
+| NIT Zerado | 0,17 |
+| Nome da Mãe Inconsistente | 0,21 |
+| Nome do Titular Igual ao Nome da Mãe | 0,21 |
+| Nome do Titular Igual ao Nome do Instituidor | 0,21 |
+| Nome do Titular Igual ao Nome do Procurador | 0,21 |
+| Nome do Titular Igual ao Nome do Representante Legal | 0,21 |
+| Nome do Titular Inconsistente | 0,21 |
+| Notificação de Cartório | 0,25 |
+| Orientação de Informação - Protocolo | 0,09 |
+| Orientação quanto acertos no SISOBI ou SIRC | 0,50 |
+| Orientação quanto aos Fluxos e Sistemas de Atendimento | 0,50 |
 
-<table><tr></tr><tr><td><p>Orientações aos Servidores quanto a Normativos e Comunicados da Área de Atendimento</p></td><td><p>0,33</p></td></tr></table>
+| Orientações aos Servidores quanto a Normativos e Comunicados da Área de Atendimento | 0,33 |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>Outros Extratos - Serviços</p></td><td><p>0,08</p></td></tr><tr><td><p>Parecer da Área Técnica</p></td><td><p>1,00</p></td></tr><tr><td><p>Participação em supervisão técnica online</p></td><td><p>0,50</p></td></tr><tr><td><p>Participação em Videoconferências/Teleconferência</p></td><td><p>2,00</p></td></tr><tr><td><p>Pecúlio</p></td><td><p>1,00</p></td></tr><tr><td><p>Pensão Alimentícia não Relacionada com o Instituidor</p></td><td><p>0,21</p></td></tr><tr><td><p>Pensão Especial - Crianças com Microcefalia decorrente do Zika Vírus</p></td><td><p>0,75</p></td></tr><tr><td><p>Pensão Especial - Síndrome da Talidomida</p></td><td><p>0,75</p></td></tr><tr><td><p>Pensão por Morte com Instituidor com Outro Benefício</p></td><td><p>0,25</p></td></tr><tr><td><p>Pensão por Morte Desdobrada e Não-Relacionada</p></td><td><p>0,42</p></td></tr><tr><td><p>Pensão por Morte Rural</p></td><td><p>0,74</p></td></tr><tr><td><p>Pensão por Morte sem Dependentes Válidos</p></td><td><p>0,25</p></td></tr><tr><td><p>Pensão por Morte Urbana</p></td><td><p>0,74</p></td></tr><tr><td><p>Pensões por Morte não Relacionadas com Múltiplo Pagamento Integral das Cotas</p></td><td><p>0,61</p></td></tr><tr><td><p>Pesquisa de fixação</p></td><td><p>0,33</p></td></tr><tr><td><p>Produção e Extração de Relatórios do BGINSS</p></td><td><p>0,50</p></td></tr><tr><td><p>Produção e Extração de Relatórios do E-tarefas</p></td><td><p>0,25</p></td></tr><tr><td><p>Produção e Extração de Relatórios do GETGestão</p></td><td><p>0,50</p></td></tr><tr><td><p>Produção e Extração de Relatórios do SIGMA e Novo SIGMA</p></td><td><p>0,50</p></td></tr><tr><td><p>Prospecção para Acordos de Cooperação Técnica (Forma Remota)</p></td><td><p>0,50</p></td></tr><tr><td><p>Protocolo de Requerimento</p></td><td><p>0,12</p></td></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Acumulação Indevida</p></td><td><p>0,33</p></td></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Inconsistências de Dados Cadastrais</p></td><td><p>0,17</p></td></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Inconsistências de Valores</p></td><td><p>0,42</p></td></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Inconsistências no Pagamento</p></td><td><p>0,33</p></td></tr></table>
+| Outros Extratos - Serviços | 0,08 |
+| --- | --- |
+| Parecer da Área Técnica | 1,00 |
+| Participação em supervisão técnica online | 0,50 |
+| Participação em Videoconferências/Teleconferência | 2,00 |
+| Pecúlio | 1,00 |
+| Pensão Alimentícia não Relacionada com o Instituidor | 0,21 |
+| Pensão Especial - Crianças com Microcefalia decorrente do Zika Vírus | 0,75 |
+| Pensão Especial - Síndrome da Talidomida | 0,75 |
+| Pensão por Morte com Instituidor com Outro Benefício | 0,25 |
+| Pensão por Morte Desdobrada e Não-Relacionada | 0,42 |
+| Pensão por Morte Rural | 0,74 |
+| Pensão por Morte sem Dependentes Válidos | 0,25 |
+| Pensão por Morte Urbana | 0,74 |
+| Pensões por Morte não Relacionadas com Múltiplo Pagamento Integral das Cotas | 0,61 |
+| Pesquisa de fixação | 0,33 |
+| Produção e Extração de Relatórios do BGINSS | 0,50 |
+| Produção e Extração de Relatórios do E-tarefas | 0,25 |
+| Produção e Extração de Relatórios do GETGestão | 0,50 |
+| Produção e Extração de Relatórios do SIGMA e Novo SIGMA | 0,50 |
+| Prospecção para Acordos de Cooperação Técnica (Forma Remota) | 0,50 |
+| Protocolo de Requerimento | 0,12 |
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Acumulação Indevida | 0,33 |
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Inconsistências de Dados Cadastrais | 0,17 |
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Inconsistências de Valores | 0,42 |
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Inconsistências no Pagamento | 0,33 |
 
-<table><tr></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Inconsistências no Relacionamento</p></td><td><p>0,42</p></td></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Inconsistências nos Dados do Benefício</p></td><td><p>0,33</p></td></tr><tr><td><p>Qualificação da Folha de Pagamento_SVCBEN/Painel QDBEN_Inconsistências Relativas ao Óbito</p></td><td><p>0,42</p></td></tr><tr><td><p>Qualificação da Folha de Pagamentos_Apuração de Irregularidade</p></td><td><p>1,00</p></td></tr><tr><td><p>Qualificação da Folha de Pagamentos_Cobrança</p></td><td><p>1,00</p></td></tr><tr><td><p>Qualificação da Folha de Pagamentos_Revisão</p></td><td><p>1,00</p></td></tr><tr><td><p>Realizar Prova de Vida (Situações Excepcionais)</p></td><td><p>0,33</p></td></tr><tr><td><p>Reativação de BPC Após Atualização do CADÚnico</p></td><td><p>0,23</p></td></tr><tr><td><p>Reativar Benefício</p></td><td><p>0,25</p></td></tr><tr><td><p>Reativar Benefício Assistencial Suspenso por Inclusão no Mercado de Trabalho</p></td><td><p>0,23</p></td></tr><tr><td><p>Recepção de Dúvidas, Sugestões e Encaminhamento para a DIRAT</p></td><td><p>0,17</p></td></tr><tr><td><p>Recurso - Cumprimento de Acórdão com Implantação de Benefício</p></td><td><p>1,00</p></td></tr><tr><td><p>Recurso - Cumprimento de Acórdão com Implantação de Benefício/BI</p></td><td><p>0,75</p></td></tr><tr><td><p>Recurso - Cumprimento de Acórdão com Implantação de Benefício/Defeso</p></td><td><p>0,33</p></td></tr><tr><td><p>Recurso - Cumprimento de Acórdão com Implantação de Benefício/LOAS</p></td><td><p>0,75</p></td></tr><tr><td><p>Recurso - Cumprimento de Acórdão de Apuração de Irregularidade - MOB</p></td><td><p>0,50</p></td></tr><tr><td><p>Recurso - Cumprimento de Diligência</p></td><td><p>0,50</p></td></tr></table>
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Inconsistências no Relacionamento | 0,42 |
+| --- | --- |
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Inconsistências nos Dados do Benefício | 0,33 |
+| Qualificação da Folha de Pagamento\_SVCBEN/Painel QDBEN\_Inconsistências Relativas ao Óbito | 0,42 |
+| Qualificação da Folha de Pagamentos\_Apuração de Irregularidade | 1,00 |
+| Qualificação da Folha de Pagamentos\_Cobrança | 1,00 |
+| Qualificação da Folha de Pagamentos\_Revisão | 1,00 |
+| Realizar Prova de Vida (Situações Excepcionais) | 0,33 |
+| Reativação de BPC Após Atualização do CADÚnico | 0,23 |
+| Reativar Benefício | 0,25 |
+| Reativar Benefício Assistencial Suspenso por Inclusão no Mercado de Trabalho | 0,23 |
+| Recepção de Dúvidas, Sugestões e Encaminhamento para a DIRAT | 0,17 |
+| Recurso - Cumprimento de Acórdão com Implantação de Benefício | 1,00 |
+| Recurso - Cumprimento de Acórdão com Implantação de Benefício/BI | 0,75 |
+| Recurso - Cumprimento de Acórdão com Implantação de Benefício/Defeso | 0,33 |
+| Recurso - Cumprimento de Acórdão com Implantação de Benefício/LOAS | 0,75 |
+| Recurso - Cumprimento de Acórdão de Apuração de Irregularidade - MOB | 0,50 |
+| Recurso - Cumprimento de Diligência | 0,50 |
 
-<table><tr></tr><tr><td><p>Recurso - Instrução (Análise de novos documentos juntados após decisão administrativa, com manutenção do indeferimento e envio à JRPS/CRPS)</p></td><td><p>0,20</p></td></tr><tr><td><p>Recurso - Cumprimento de Acórdão sem Implantação de Benefício</p></td><td><p>0,50</p></td></tr><tr><td><p>Reemitir Parcelas - Seguro Defeso</p></td><td><p>0,09</p></td></tr><tr><td><p>Registo e Monitoramento de SIM</p></td><td><p>0,17</p></td></tr><tr><td><p>Registro de acertos de cadastro dos Cartórios</p></td><td><p>0,25</p></td></tr><tr><td><p>Registro SDM</p></td><td><p>0,17</p></td></tr><tr><td><p>Renovar Declaração de Cárcere/Reclusão</p></td><td><p>0,17</p></td></tr><tr><td><p>Renunciar Cota de Pensão por Morte ou Auxílio-Reclusão</p></td><td><p>0,24</p></td></tr><tr><td><p>Requerimento de Antecipação de Pagamento da Revisão do Art. 29</p></td><td><p>0,33</p></td></tr><tr><td><p>Resposta Ouvidoria</p></td><td><p>0,25</p></td></tr><tr><td><p>Respostas a Ofício (Judicial/Mandado Segurança)</p></td><td><p>0,33</p></td></tr><tr><td><p>Resultado de Perícia Médica</p></td><td><p>0,08</p></td></tr><tr><td><p>Reuniões técnicas online</p></td><td><p>1,00</p></td></tr><tr><td><p>Revisão</p></td><td><p>1,00</p></td></tr><tr><td><p>Revisão - Entidade Conveniada</p></td><td><p>1,00</p></td></tr><tr><td><p>Revisão Administrativa de Benefício por Incapacidade</p></td><td><p>0,33</p></td></tr><tr><td><p>Revisão Administrativa em Fase Recursal</p></td><td><p>0,75</p></td></tr><tr><td><p>Revisão de Ofício</p></td><td><p>1,00</p></td></tr><tr><td><p>Revisão Legado</p></td><td><p>1,00</p></td></tr></table>
+| Recurso - Instrução (Análise de novos documentos juntados após decisão administrativa, com manutenção do indeferimento e envio à JRPS/CRPS) | 0,20 |
+| --- | --- |
+| Recurso - Cumprimento de Acórdão sem Implantação de Benefício | 0,50 |
+| Reemitir Parcelas - Seguro Defeso | 0,09 |
+| Registo e Monitoramento de SIM | 0,17 |
+| Registro de acertos de cadastro dos Cartórios | 0,25 |
+| Registro SDM | 0,17 |
+| Renovar Declaração de Cárcere/Reclusão | 0,17 |
+| Renunciar Cota de Pensão por Morte ou Auxílio-Reclusão | 0,24 |
+| Requerimento de Antecipação de Pagamento da Revisão do Art. 29 | 0,33 |
+| Resposta Ouvidoria | 0,25 |
+| Respostas a Ofício (Judicial/Mandado Segurança) | 0,33 |
+| Resultado de Perícia Médica | 0,08 |
+| Reuniões técnicas online | 1,00 |
+| Revisão | 1,00 |
+| Revisão - Entidade Conveniada | 1,00 |
+| Revisão Administrativa de Benefício por Incapacidade | 0,33 |
+| Revisão Administrativa em Fase Recursal | 0,75 |
+| Revisão de Ofício | 1,00 |
+| Revisão Legado | 1,00 |
 
-<table><tr></tr><tr><td><p>Salário-Maternidade Rural</p></td><td><p>0,75</p></td></tr><tr><td><p>Salário-Maternidade Urbano</p></td><td><p>0,75</p></td></tr><tr><td><p>Seguro Defeso - Pescador Artesanal</p></td><td><p>0,11</p></td></tr><tr><td><p>Senha Inicial Para o Meu INSS (Central de Serviços)</p></td><td><p>0,05</p></td></tr><tr><td><p>Serviços Recursos - AIS</p></td><td><p>0,50</p></td></tr><tr><td><p>Simulação de Tempo de Contribuição e/ou Renda Inicial ACP Goiás</p></td><td><p>0,17</p></td></tr><tr><td><p>Socialização de Informações (Serviço Social) - Coletivo</p></td><td><p>0,50</p></td></tr><tr><td><p>Socialização de Informações (Serviço Social) - Individual</p></td><td><p>0,25</p></td></tr><tr><td><p>Solicitação de Acréscimo de 25%</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitação de Exclusão de Empréstimo Consignado</p></td><td><p>0,25</p></td></tr><tr><td><p>Solicitação de Exclusão de Empréstimo Consignado Judicial</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitação de Informação de Valor Residual de Benefício Cessado por Óbito</p></td><td><p>0,17</p></td></tr><tr><td><p>Solicitação de Isenção de IR</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitação de Reativação de Empréstimo Consignado Judicial</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitar Alta a Pedido</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitar Alteração de Código de Pagamento</p></td><td><p>0,50</p></td></tr><tr><td><p>Solicitar Cálculo de Complementação</p></td><td><p>0,50</p></td></tr><tr><td><p>Solicitar Cálculo de Contribuição em Atraso, Emissão e/ou Cálculo de GPS</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitar Cálculo de Período Decadente</p></td><td><p>0,50</p></td></tr><tr><td><p>Solicitar Certidão de Inexistência de Dependentes Habilitados à Pensão por Morte</p></td><td><p>0,18</p></td></tr><tr><td><p>Solicitar Certidão para Saque de PIS/PASEP/FGTS</p></td><td><p>0,18</p></td></tr><tr><td><p>Solicitar Contestação de NTEP</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitar Desistência do Benefício</p></td><td><p>0,24</p></td></tr><tr><td><p>Solicitar Encerramento do Benefício por Óbito</p></td><td><p>0,18</p></td></tr><tr><td><p>Solicitar Exclusão de Mensalidade de Associação ou Sindicato no Benefício</p></td><td><p>0,18</p></td></tr><tr><td><p>Solicitar Pagamento de Benefício Não Recebido</p></td><td><p>0,33</p></td></tr><tr><td><p>Solicitar Prova de Vida - Dificuldade de Locomoção</p></td><td><p>0,23</p></td></tr><tr><td><p>Solicitar Prova de Vida - Maior de 80 anos</p></td><td><p>0,23</p></td></tr><tr><td><p>Solicitar Retroação da Data do Início da Contribuição - DIC</p></td><td><p>0,50</p></td></tr></table>
+| Salário-Maternidade Rural | 0,75 |
+| --- | --- |
+| Salário-Maternidade Urbano | 0,75 |
+| Seguro Defeso - Pescador Artesanal | 0,11 |
+| Senha Inicial Para o Meu INSS (Central de Serviços) | 0,05 |
+| Serviços Recursos - AIS | 0,50 |
+| Simulação de Tempo de Contribuição e/ou Renda Inicial ACP Goiás | 0,17 |
+| Socialização de Informações (Serviço Social) - Coletivo | 0,50 |
+| Socialização de Informações (Serviço Social) - Individual | 0,25 |
+| Solicitação de Acréscimo de 25% | 0,33 |
+| Solicitação de Exclusão de Empréstimo Consignado | 0,25 |
+| Solicitação de Exclusão de Empréstimo Consignado Judicial | 0,33 |
+| Solicitação de Informação de Valor Residual de Benefício Cessado por Óbito | 0,17 |
+| Solicitação de Isenção de IR | 0,33 |
+| Solicitação de Reativação de Empréstimo Consignado Judicial | 0,33 |
+| Solicitar Alta a Pedido | 0,33 |
+| Solicitar Alteração de Código de Pagamento | 0,50 |
+| Solicitar Cálculo de Complementação | 0,50 |
+| Solicitar Cálculo de Contribuição em Atraso, Emissão e/ou Cálculo de GPS | 0,33 |
+| Solicitar Cálculo de Período Decadente | 0,50 |
+| Solicitar Certidão de Inexistência de Dependentes Habilitados à Pensão por Morte | 0,18 |
+| Solicitar Certidão para Saque de PIS/PASEP/FGTS | 0,18 |
+| Solicitar Contestação de NTEP | 0,33 |
+| Solicitar Desistência do Benefício | 0,24 |
+| Solicitar Encerramento do Benefício por Óbito | 0,18 |
+| Solicitar Exclusão de Mensalidade de Associação ou Sindicato no Benefício | 0,18 |
+| Solicitar Pagamento de Benefício Não Recebido | 0,33 |
+| Solicitar Prova de Vida - Dificuldade de Locomoção | 0,23 |
+| Solicitar Prova de Vida - Maior de 80 anos | 0,23 |
+| Solicitar Retroação da Data do Início da Contribuição - DIC | 0,50 |
 
-<table><tr></tr><tr><td><p>Solicitar Valor não Recebido até a Data do Óbito do Beneficiário</p></td><td><p>0,25</p></td></tr><tr><td><p>Solução de Manifestações na Ouvidoria (SouWeb)</p></td><td><p>0,17</p></td></tr><tr><td><p>Subsídio Técnico - AIS</p></td><td><p>0,50</p></td></tr><tr><td><p>Subsídio Técnico - MAN</p></td><td><p>0,50</p></td></tr><tr><td><p>Subsídio Técnico - RD</p></td><td><p>0,50</p></td></tr><tr><td><p>Supervisão do envio de informações ao SIRC</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B21 - SUPERTEC21</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B25 - SUPERTEC25</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B41 - SUPERTEC41</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B42 - SUPERTEC42</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B46 - SUPERTEC46</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B57 - SUPERTEC57</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B80 - SUPERTEC80</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B87 - SUPERTEC87</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica B88 - SUPERTEC88</p></td><td><p>1,00</p></td></tr><tr><td><p>Supervisão Técnica CTC - SUPERTECCTC</p></td><td><p>1,00</p></td></tr><tr><td><p>Suporte à Acordos de Cooperação Técnica (Forma Remota)</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte aos Sistemas de Atendimento (GET, GET Gestão, SAG Gestão, SAG, SAT, SAT Central)</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Operacional - SABI</p></td><td><p>1,00</p></td></tr><tr><td><p>Suporte quanto a utilização do SIRC</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico à Gerência-Executiva</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico à Superintendência Regional</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico ao Coordenador da ELAB</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico ao Coordenador das CEABs</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico ao Gerente Executivo</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico ao Gestor de Aps</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico ao Serviço de Atendimento</p></td><td><p>0,50</p></td></tr><tr><td><p>Suporte Técnico para Entidade Conveniada (Forma Remota)</p></td><td><p>0,50</p></td></tr><tr><td><p>Suspender o Benefício Assistencial à Pessoa com Deficiência para Inclusão no Mercado de Trabalho</p></td><td><p>0,28</p></td></tr><tr><td><p>Tramitação de Pedidos de Gravação do 135 (E-Integração)</p></td><td><p>0,17</p></td></tr><tr><td><p>Transferir Benefício para Conta Corrente</p></td><td><p>0,20</p></td></tr><tr><td><p>Transferir Benefício para Outra Agência do INSS</p></td><td><p>0,25</p></td></tr><tr><td><p>Treinamento para Entidade Conveniada (Forma Remota)</p></td><td><p>4,00</p></td></tr><tr><td><p>Utilização de uma Mesma Conta-Corrente por Vários Beneficiários</p></td><td><p>0,20</p></td></tr><tr><td><p>Validação Facultativo Baixa Renda</p></td><td><p>0,33</p></td></tr><tr><td><p>Valor Acima do Salário Mínimo - Tratamento 19</p></td><td><p>0,61</p></td></tr><tr><td><p>Valor Acima do Salário Mínimo - Tratamento 80 e 81</p></td><td><p>0,61</p></td></tr><tr><td><p>Valor Acima do Salário Mínimo - Tratamento 80 e 81 com NB Anterior</p></td><td><p>0,61</p></td></tr><tr><td><p>Valor Acima do Teto do Ministro do STF</p></td><td><p>0,61</p></td></tr><tr><td><p>Valor Acima do Teto Previdenciário</p></td><td><p>0,61</p></td></tr><tr><td><p>Vista / Carga de Processos</p></td><td><p>0,17</p></td></tr></table>
+| Solicitar Valor não Recebido até a Data do Óbito do Beneficiário | 0,25 |
+| --- | --- |
+| Solução de Manifestações na Ouvidoria (SouWeb) | 0,17 |
+| Subsídio Técnico - AIS | 0,50 |
+| Subsídio Técnico - MAN | 0,50 |
+| Subsídio Técnico - RD | 0,50 |
+| Supervisão do envio de informações ao SIRC | 1,00 |
+| Supervisão Técnica B21 - SUPERTEC21 | 1,00 |
+| Supervisão Técnica B25 - SUPERTEC25 | 1,00 |
+| Supervisão Técnica B41 - SUPERTEC41 | 1,00 |
+| Supervisão Técnica B42 - SUPERTEC42 | 1,00 |
+| Supervisão Técnica B46 - SUPERTEC46 | 1,00 |
+| Supervisão Técnica B57 - SUPERTEC57 | 1,00 |
+| Supervisão Técnica B80 - SUPERTEC80 | 1,00 |
+| Supervisão Técnica B87 - SUPERTEC87 | 1,00 |
+| Supervisão Técnica B88 - SUPERTEC88 | 1,00 |
+| Supervisão Técnica CTC - SUPERTECCTC | 1,00 |
+| Suporte à Acordos de Cooperação Técnica (Forma Remota) | 0,50 |
+| Suporte aos Sistemas de Atendimento (GET, GET Gestão, SAG Gestão, SAG, SAT, SAT Central) | 0,50 |
+| Suporte Operacional - SABI | 1,00 |
+| Suporte quanto a utilização do SIRC | 0,50 |
+| Suporte Técnico à Gerência-Executiva | 0,50 |
+| Suporte Técnico à Superintendência Regional | 0,50 |
+| Suporte Técnico ao Coordenador da ELAB | 0,50 |
+| Suporte Técnico ao Coordenador das CEABs | 0,50 |
+| Suporte Técnico ao Gerente Executivo | 0,50 |
+| Suporte Técnico ao Gestor de Aps | 0,50 |
+| Suporte Técnico ao Serviço de Atendimento | 0,50 |
+| Suporte Técnico para Entidade Conveniada (Forma Remota) | 0,50 |
+| Suspender o Benefício Assistencial à Pessoa com Deficiência para Inclusão no Mercado de Trabalho | 0,28 |
+| Tramitação de Pedidos de Gravação do 135 (E-Integração) | 0,17 |
+| Transferir Benefício para Conta Corrente | 0,20 |
+| Transferir Benefício para Outra Agência do INSS | 0,25 |
+| Treinamento para Entidade Conveniada (Forma Remota) | 4,00 |
+| Utilização de uma Mesma Conta-Corrente por Vários Beneficiários | 0,20 |
+| Validação Facultativo Baixa Renda | 0,33 |
+| Valor Acima do Salário Mínimo - Tratamento 19 | 0,61 |
+| Valor Acima do Salário Mínimo - Tratamento 80 e 81 | 0,61 |
+| Valor Acima do Salário Mínimo - Tratamento 80 e 81 com NB Anterior | 0,61 |
+| Valor Acima do Teto do Ministro do STF | 0,61 |
+| Valor Acima do Teto Previdenciário | 0,61 |
+| Vista / Carga de Processos | 0,17 |

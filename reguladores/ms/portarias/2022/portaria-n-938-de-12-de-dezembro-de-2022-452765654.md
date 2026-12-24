@@ -37,11 +37,23 @@ QUALIDOT NÍVEL B: 24.32
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S A - Hospital do Rocio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 75.802.348/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0013846</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Maria Aparecida de Oliveira, nº 599, Estrada da Lagoa, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83.606-177.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S A - Hospital do Rocio
+
+II - CNPJ: 75.802.348/0001-00
+
+III - CNES: 0013846
+
+IV - endereço: Rua Maria Aparecida de Oliveira, nº 599, Estrada da Lagoa, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83.606-177.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Literaria e Caritativa Santo Agostinho - Hospital São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.736.040/0008-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2758164</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Coronel Pedro Benedet, nº 630, Bairro: Centro, Criciuma/SC, CEP: 88.811-508.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Literaria e Caritativa Santo Agostinho - Hospital São José
+
+II - CNPJ: 92.736.040/0008-90
+
+III - CNES: 2758164
+
+IV - endereço: Coronel Pedro Benedet, nº 630, Bairro: Centro, Criciuma/SC, CEP: 88.811-508.
 
 **Art. 2º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +61,13 @@ QUALIDOT NÍVEL C: 24.33
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação de Estudos das Doenças do Fígado Koutoulas Ribei - Hospital São Vicente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 81.190.449/0002-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3075516</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Vicente Machado, nº 401, Bairro: Centro, Curitiba/PR, CEP: 80.420-010.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação de Estudos das Doenças do Fígado Koutoulas Ribei - Hospital São Vicente
+
+II - CNPJ: 81.190.449/0002-42
+
+III - CNES: 3075516
+
+IV - endereço: Avenida Vicente Machado, nº 401, Bairro: Centro, Curitiba/PR, CEP: 80.420-010.
 
 **Art. 3º** As adesões e classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

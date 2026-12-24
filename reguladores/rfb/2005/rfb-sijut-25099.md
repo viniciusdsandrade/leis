@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/25099/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/25099/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "25099"
-sha256_texto: "aa189e25d8d9b9265b9e8580f5c802a6259c2dbd7adad8620f61bacd17852c12"
+sha256_texto: "ef9a0bd5b3c807648a94bea484b47c8f025da5873184d619f5226aad2317fc6b"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 224, de 30 de junho de 2005
@@ -29,7 +29,9 @@ Valores em R$ Milhões
 
 PERÍODO META GIFA PRÓ-LABORE ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META até maio 2005 126.954 133.727 105,33%
 
-<table>    <tbody><tr>    <td>    <p>PERÍODO </p>      </td>    <td>    <p>META GIFA    PRÓ-LABORE </p>      </td>    <td>     <p>ARRECADAÇÃO    EFETIVA </p>      </td>    <td>    <p>ÍNDICE    REALIZAÇÃO DA META </p>      </td>    </tr>   <tr>    <td>     <p>até maio 2005 </p>      </td>    <td>    <p>126.954 </p>      </td>    <td>    <p>133.727 </p>       </td>    <td>    <p>105,33% </p>           </td>    </tr>  </tbody></table>
+| PERÍODO | META GIFA PRÓ-LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| até maio 2005 | 126.954 | 133.727 | 105,33% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente ao mês de maio de 2005, o percentual a ser atribuído aos integrantes da Carreira Auditoria da Receita Federal é de 35% (trinta e cinco por cento), conforme art. 2º do Decreto nº 5.189, de 19 de agosto de 2004.
 

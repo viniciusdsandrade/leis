@@ -29,10 +29,19 @@ FERNANDO MARCONDES DE ARAÚJO LEÃO
 
 Valor da Tarifa d'água, parcela k2, para o Projeto Público de Irrigação do DNOCS - Plano Operativo de 2021/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria CEST/CE</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Araras Norte</p></td>      <td rowspan="1" colspan="1"><p>0,17</p></td>      <td rowspan="1" colspan="1"><p>45,72</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria CEST/CE</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Araras Norte</td><td>0,17</td><td>45,72</td></tr>
+</table>
 
 ## ANEXO II
 
 Previsão de Arrecadação da Tarifa k2 do Projeto Público de Irrigação do DNOCS - Plano Operativo de 2021/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Araras Norte</p></td>      <td rowspan="1" colspan="1"><p>1.141.511,38</p></td>      <td rowspan="1" colspan="1"><p>581.497,44</p></td>      <td rowspan="1" colspan="1"><p>1.723.008,82</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Araras Norte</td><td>1.141.511,38</td><td>581.497,44</td><td>1.723.008,82</td></tr>
+</table>

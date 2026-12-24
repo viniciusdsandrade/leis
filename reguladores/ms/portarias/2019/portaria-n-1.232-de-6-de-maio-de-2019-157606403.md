@@ -53,4 +53,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>330610</p></td><td><p>RJ</p></td><td><p>Valença</p></td><td><p>2292912</p></td><td><p>Hospital Escola Luiz Gioseffi Jannuzzi</p></td><td><p>Municipal</p></td><td><p>82.15</p></td><td><p>20</p></td><td><p>20</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>R$ 1.861.500,00</p></td><td><p>R$ 1.241.000,00</p></td><td><p>R$ 3.102.500,00</p></td></tr></table>
+| IBGE | UF | Município | CNES | Estabelecimento | Gestão | Código de incentivo | Leitos de enfermaria clínica de retaguarda | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | Novos | Qualificados |
+| 330610 | RJ | Valença | 2292912 | Hospital Escola Luiz Gioseffi Jannuzzi | Municipal | 82.15 | 20 | 20 |
+|  | R$ 1.861.500,00 | R$ 1.241.000,00 | R$ 3.102.500,00 |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44186/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44186/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44186"
-sha256_texto: "e899b6fb7a4742bbdbf68631f4f8c52001a67137d4981722202d02854adcf3a5"
+sha256_texto: "3ef024a7dae4bbe572eeb77976d49edf302c9a047a56adbc3384e536130e1059"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 20, de 26 de julho de 2013
@@ -25,7 +25,9 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SECAT, no uso das
 
 NULA em virtude de ter sido constatado VÍCIO no ato cadastral, a inscrição no Cadastro Nacional das Pessoas Jurídicas a pessoa jurídica a seguir mencionada:
 
-<table>   <tr>    <td>    <p>EMPRESA:</p>    </td>    <td>    <p>CONSTRUTORA    VALADARES GONTIJO S/A</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ:</p>    </td>    <td>    <p>41.829.870/0013-99</p>    </td>   </tr>  </table>
+| EMPRESA: | CONSTRUTORA VALADARES GONTIJO S/A |
+| --- | --- |
+| CNPJ: | 41.829.870/0013-99 |
 
 E são considerados tributariamente ineficazes (desde 13/03/2013) os documentos emitidos com utilização da inscrição CNPJ acima mencionada (Processo 10830.723647/2013-17).
 

@@ -25,7 +25,9 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24 da Resolução CAS nº 7
 
 **Art. 1º** Suspender, por 90 dias, com base § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha do produto, abaixo listado, da empresa TOTAL FITAS DA AMAZÔNIA EIRELI-EPP, beneficiária do incentivo previsto 7º da Decreto-Lei nº 288, de 28 de fevereiro de 1967, que deixou de realizar investimentos em P&D conforme dispõe o art. 3º da Portaria Interministerial nº 141 de 08 de maio de 2013.
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DO PRODUTO CÓDIGO SUFRAMA</p></td><td><p>DESCRIÇÃO DO PRODUTO NCM</p></td><td><p>DOCUMENTO APROBATÓRIO</p></td></tr><tr><td><p>1257</p></td><td><p>FITA PARA IMPRESSÃO DE POLIESTER (Código Suframa nº 1257</p></td><td><p>Resolução nº 205 DE 28/11/2013</p></td></tr></table>
+| DESCRIÇÃO DO PRODUTO CÓDIGO SUFRAMA | DESCRIÇÃO DO PRODUTO NCM | DOCUMENTO APROBATÓRIO |
+| --- | --- | --- |
+| 1257 | FITA PARA IMPRESSÃO DE POLIESTER (Código Suframa nº 1257 | Resolução nº 205 DE 28/11/2013 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, em conformidade com o estabelecido pelo art. 24 da Resolução CAS nº 71 de 06 de maio de 2016.
 

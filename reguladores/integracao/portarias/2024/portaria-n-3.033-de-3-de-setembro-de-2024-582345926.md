@@ -23,7 +23,114 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Seca, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Acauã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Alagoinha do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Alegrete do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Alvorada do Gurguéia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Anísio de Abreu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Aroeiras do Itaim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Avelino Lopes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Baixa Grande do Ribeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Barreiras do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Bela Vista do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Belém do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Bertolínia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Betânia do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Bocaina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Bonfim do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Brejo do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Caldeirão Grande do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Campinas do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Campo Alegre do Fidalgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Canto do Buriti</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Capitão Gervásio Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Caracol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Caridade do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Colônia do Gurguéia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Canindé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Coronel José Dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Corrente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Cristalândia do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Cristino Castro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Curimatá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Currais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Curral Novo do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Dirceu Arcoverde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Dom Inocêncio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Eliseu Martins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>Fartura do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>Floresta do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Francisco Macedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Francisco Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Fronteiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Geminiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Gilbués</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>Guaribas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Isaías Coelho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Itainópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Jacobina do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>Jaicós</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>João Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Júlio Borges</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>Jurema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>Lagoa do Barro do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>Manoel Emídio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>Marcolândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>Massapê do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>Monsenhor Hipólito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>Monte Alegre do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>Morro Cabeça do Tempo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Nova Santa Rita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Padre Marcos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>Paes Landim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>Palmeira do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Paquetá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Parnaguá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>Patos do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Paulistana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Pavussu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>Pedro Laurentino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Picos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>Pimenteiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Pio IX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Queimada Nova</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Redenção do Gurguéia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Riacho Frio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>Ribeira do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Ribeiro Gonçalves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Santa Filomena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Santa Luz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>Santana do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio de Lisboa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>Santo Inácio do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>São Braz do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>São Francisco de Assis do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>São Gonçalo do Gurguéia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87</p></td>      <td rowspan="1" colspan="1"><p>São João da Canabrava</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>São João do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89</p></td>      <td rowspan="1" colspan="1"><p>São José do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>São Julião</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>São Lourenço do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>São Luís do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Fidalgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94</p></td>      <td rowspan="1" colspan="1"><p>São Raimundo Nonato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>Sebastião Barros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>Sebastião Leal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>Simões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>Simplício Mendes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>Socorro do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>Sussuapara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>Tamboril do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>Uruçuí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>Várzea Branca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>Vera Mendes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>Vila Nova do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106</p></td>      <td rowspan="1" colspan="1"><p>Wall Ferraz</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Acauã |
+| 02 | Alagoinha do Piauí |
+| 03 | Alegrete do Piauí |
+| 04 | Alvorada do Gurguéia |
+| 05 | Anísio de Abreu |
+| 06 | Aroeiras do Itaim |
+| 07 | Avelino Lopes |
+| 08 | Baixa Grande do Ribeiro |
+| 09 | Barreiras do Piauí |
+| 10 | Bela Vista do Piauí |
+| 11 | Belém do Piauí |
+| 12 | Bertolínia |
+| 13 | Betânia do Piauí |
+| 14 | Bocaina |
+| 15 | Bom Jesus |
+| 16 | Bonfim do Piauí |
+| 17 | Brejo do Piauí |
+| 18 | Caldeirão Grande do Piauí |
+| 19 | Campinas do Piauí |
+| 20 | Campo Alegre do Fidalgo |
+| 21 | Campo Grande do Piauí |
+| 22 | Canto do Buriti |
+| 23 | Capitão Gervásio Oliveira |
+| 24 | Caracol |
+| 25 | Caridade do Piauí |
+| 26 | Colônia do Gurguéia |
+| 27 | Conceição do Canindé |
+| 28 | Coronel José Dias |
+| 29 | Corrente |
+| 30 | Cristalândia do Piauí |
+| 31 | Cristino Castro |
+| 32 | Curimatá |
+| 33 | Currais |
+| 34 | Curral Novo do Piauí |
+| 35 | Dirceu Arcoverde |
+| 36 | Dom Inocêncio |
+| 37 | Eliseu Martins |
+| 38 | Fartura do Piauí |
+| 39 | Floresta do Piauí |
+| 40 | Francisco Macedo |
+| 41 | Francisco Santos |
+| 42 | Fronteiras |
+| 43 | Geminiano |
+| 44 | Gilbués |
+| 45 | Guaribas |
+| 46 | Isaías Coelho |
+| 47 | Itainópolis |
+| 48 | Jacobina do Piauí |
+| 49 | Jaicós |
+| 50 | João Costa |
+| 51 | Júlio Borges |
+| 52 | Jurema |
+| 53 | Lagoa do Barro do Piauí |
+| 54 | Manoel Emídio |
+| 55 | Marcolândia |
+| 56 | Massapê do Piauí |
+| 57 | Monsenhor Hipólito |
+| 58 | Monte Alegre do Piauí |
+| 59 | Morro Cabeça do Tempo |
+| 60 | Nova Santa Rita |
+| 61 | Padre Marcos |
+| 62 | Paes Landim |
+| 63 | Palmeira do Piauí |
+| 64 | Paquetá |
+| 65 | Parnaguá |
+| 66 | Patos do Piauí |
+| 67 | Paulistana |
+| 68 | Pavussu |
+| 69 | Pedro Laurentino |
+| 70 | Picos |
+| 71 | Pimenteiras |
+| 72 | Pio IX |
+| 73 | Queimada Nova |
+| 74 | Redenção do Gurguéia |
+| 75 | Riacho Frio |
+| 76 | Ribeira do Piauí |
+| 77 | Ribeiro Gonçalves |
+| 78 | Santa Cruz do Piauí |
+| 79 | Santa Filomena |
+| 80 | Santa Luz |
+| 81 | Santana do Piauí |
+| 82 | Santo Antônio de Lisboa |
+| 83 | Santo Inácio do Piauí |
+| 84 | São Braz do Piauí |
+| 85 | São Francisco de Assis do Piauí |
+| 86 | São Gonçalo do Gurguéia |
+| 87 | São João da Canabrava |
+| 88 | São João do Piauí |
+| 89 | São José do Piauí |
+| 90 | São Julião |
+| 91 | São Lourenço do Piauí |
+| 92 | São Luís do Piauí |
+| 93 | São Miguel do Fidalgo |
+| 94 | São Raimundo Nonato |
+| 95 | Sebastião Barros |
+| 96 | Sebastião Leal |
+| 97 | Simões |
+| 98 | Simplício Mendes |
+| 99 | Socorro do Piauí |
+| 100 | Sussuapara |
+| 101 | Tamboril do Piauí |
+| 102 | Uruçuí |
+| 103 | Várzea Branca |
+| 104 | Vera Mendes |
+| 105 | Vila Nova do Piauí |
+| 106 | Wall Ferraz |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

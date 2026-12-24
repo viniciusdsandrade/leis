@@ -33,7 +33,10 @@ A J U S T E
 
 “**ANEXO V**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZAO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>GOL Transportes Aéreos</p> </td> <td> <p>04.020.028/0001 41</p> </td> <td> <p>Rua Helena nº 335, 3º andar, conjunto 32, Vila Olímpia, São Paulo, SP</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>TRIP Transporte Aéreo Regional do Interior Paulista Ltda</p> </td> <td> <p>02.428.624/0001 30</p> </td> <td> <p>Av. Francisco Glicério, n 1.308, Centro, Campinas, SP</p> </td> </tr></tbody></table>
+| ITEM | RAZAO SOCIAL | CNPJ | ENDEREÇO |
+| --- | --- | --- | --- |
+| 1 | GOL Transportes Aéreos | 04.020.028/0001 41 | Rua Helena nº 335, 3º andar, conjunto 32, Vila Olímpia, São Paulo, SP |
+| 2 | TRIP Transporte Aéreo Regional do Interior Paulista Ltda | 02.428.624/0001 30 | Av. Francisco Glicério, n 1.308, Centro, Campinas, SP |
 
 **Cláusula terceira** Os Anexos I a III do Ajuste SINIEF 05/01, de 6 de julho de 2001, ficam substituídos pelos Anexos I a III apensos a este ajuste.
 
@@ -49,11 +52,29 @@ São Luís, MA, 10 de outubro de 2003.
 
 **Número do Agente: 99999**
 
-<table><tbody><tr><td> Nome do Passageiro </td> <td> <p> </p> </td> <td> <p><strong>Número de Confirmação:</strong></p> </td> <td> <p><strong>X0X0XX</strong></p> </td> </tr><tr><td> <p><strong>Endereço do Passageiro, 999</strong></p> </td> <td> <p> </p> </td> <td> <p><strong>Data da Reserva:</strong></p> </td> <td> <p><strong>dd/mm/aa</strong></p> </td> </tr><tr><td> <p><strong>Cidade do Passageiro – UF</strong></p> </td> <td> <p> </p> </td> <td> <p><strong>Modificado em:</strong></p> </td> <td> <p><strong>dd/mm/aa</strong></p> </td> </tr><tr><td> <p><strong>Cep</strong></p> </td> <td> <p> </p> </td> <td> <p><strong>Reservado por:</strong></p> </td> <td> <p><strong>Nome</strong></p> </td> </tr></tbody></table>
+| Nome do Passageiro | **Número de Confirmação:** | **X0X0XX** |
+| --- | --- | --- |
+| **Endereço do Passageiro, 999** | **Data da Reserva:** | **dd/mm/aa** |
+| **Cidade do Passageiro – UF** | **Modificado em:** | **dd/mm/aa** |
+| **Cep** | **Reservado por:** | **Nome** |
 
 Boa Viagem: Nome do Passageiro
 
-<table><tbody><tr><td> <p><strong>Data</strong></p> </td> <td> <p><strong>Vôo</strong></p> </td> <td colspan="2"> <p><strong>Embarque</strong></p> </td> <td colspan="2"> <p><strong>Desembarque</strong></p> </td> <td> <p><strong>Conex</strong></p> </td> </tr><tr><td> <p><strong>-----------</strong></p> </td> <td> <p><strong>----</strong></p> </td> <td colspan="2"> <p><strong>---------------------</strong></p> </td> <td colspan="2"> <p><strong>------------------------</strong></p> </td> <td> <p><strong>-----</strong></p> </td> </tr><tr><td> <p><strong>Dia 00mes00</strong></p> </td> <td> <p><strong>9999</strong></p> </td> <td> <p><strong>Partida (XXX)</strong></p> </td> <td> <p><strong>Hh:mm</strong></p> </td> <td> <p><strong>Chegada (XXX)</strong></p> </td> <td> <p><strong>hh:mm</strong></p> </td> <td> <p><strong>0</strong></p> </td> </tr><tr><td> <p><strong>* Conexão *</strong></p> </td> <td> <p><strong>9990</strong></p> </td> <td> <p><strong>Partida (ZZZ)</strong></p> </td> <td> <p><strong>Hh:mm</strong></p> </td> <td> <p><strong>Chegada (ZZZ)</strong></p> </td> <td> <p><strong>hh:mm</strong></p> </td> <td> <p><strong>0</strong></p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p><strong>Total para 1 cliente</strong></p> </td> <td> <p><strong>Tarifa:</strong></p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p><strong>Taxa:</strong></p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p><strong>-------------</strong></p> </td> </tr><tr><td colspan="3"> <p> </p> </td> <td> <p> </p> </td> <td> <p><strong>Total:</strong></p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p><strong>Ligue grátis: </strong></p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p><strong>Visite nosso site: </strong></p> </td> <td> <p> </p> </td> <td> <p><strong>Total Pago:</strong></p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p><strong>-------------</strong></p> </td> </tr><tr><td colspan="3"> <p> </p> </td> <td> <p> </p> </td> <td> <p><strong>Saldo a Pagar:</strong></p> </td> <td colspan="2"> <p><strong>0,00</strong></p> </td> </tr></tbody></table>
+<table>
+<tr><td><strong>Data</strong></td><td><strong>Vôo</strong></td><td colspan="2"><strong>Embarque</strong></td><td colspan="2"><strong>Desembarque</strong></td><td><strong>Conex</strong></td></tr>
+<tr><td><strong>-----------</strong></td><td><strong>----</strong></td><td colspan="2"><strong>---------------------</strong></td><td colspan="2"><strong>------------------------</strong></td><td><strong>-----</strong></td></tr>
+<tr><td><strong>Dia 00mes00</strong></td><td><strong>9999</strong></td><td><strong>Partida (XXX)</strong></td><td><strong>Hh:mm</strong></td><td><strong>Chegada (XXX)</strong></td><td><strong>hh:mm</strong></td><td><strong>0</strong></td></tr>
+<tr><td><strong>* Conexão *</strong></td><td><strong>9990</strong></td><td><strong>Partida (ZZZ)</strong></td><td><strong>Hh:mm</strong></td><td><strong>Chegada (ZZZ)</strong></td><td><strong>hh:mm</strong></td><td><strong>0</strong></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="2"><strong>Total para 1 cliente</strong></td><td><strong>Tarifa:</strong></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td colspan="2"></td><td><strong>Taxa:</strong></td><td colspan="2"></td></tr>
+<tr><td colspan="3"></td><td></td><td></td><td colspan="2"><strong>-------------</strong></td></tr>
+<tr><td colspan="3"></td><td></td><td><strong>Total:</strong></td><td colspan="2"></td></tr>
+<tr><td colspan="3"><strong>Ligue grátis:</strong></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="3"><strong>Visite nosso site:</strong></td><td></td><td><strong>Total Pago:</strong></td><td colspan="2"></td></tr>
+<tr><td colspan="3"></td><td></td><td></td><td colspan="2"><strong>-------------</strong></td></tr>
+<tr><td colspan="3"></td><td></td><td><strong>Saldo a Pagar:</strong></td><td colspan="2"><strong>0,00</strong></td></tr>
+</table>
 
 **Obs.: 1) Apresentação de documento de identificação obrigatória no check-in.**
 
@@ -147,7 +168,16 @@ ddMESaa
 
 **+ Flight Key: aaaammddXXXYYY 9999 XXX YYY**
 
-<table><tbody><tr><td> <p><strong>Nome do Passageiro</strong></p> </td> <td> <p><strong>Titulo</strong></p> </td> <td> <p><strong>Data de Confirm</strong></p> </td> <td colspan="2"> <p><strong>Classe Tarifa</strong></p> </td> <td> <p><strong>NºOrdem</strong></p> <p><strong>Bilhete/RecPass</strong></p> </td> <td> <p><strong>Numero de Confirm</strong></p> </td> <td> <p><strong>Status Cupom</strong></p> </td> <td> <p><strong>Código SSR</strong></p> </td> <td> Assento </td> </tr><tr><td> <p><strong>XXXX, A</strong></p> <p><strong>   XXXYYY dd,MÊS hh:mm</strong></p> </td> <td> <p><strong>MR</strong></p> </td> <td> <p><strong>01AGO00</strong></p> </td> <td colspan="2"> <p><strong>Y</strong></p> </td> <td> <p> </p> </td> <td> <p><strong>X9XXXX</strong></p> </td> <td> <p><strong>FF</strong></p> <p><strong>Moeda</strong></p> </td> <td> <p> </p> <p><strong>BRL</strong></p> </td> <td> 99X </td> </tr><tr><td colspan="10"> <p><strong> Custo Total:     Taxa Total:      </strong></p> </td> </tr><tr><td> <p><strong>YYYYYYYY, B</strong></p> <p><strong>    XXXYYY ddMES hh:mm</strong></p> </td> <td> <p><strong>MR</strong></p> </td> <td colspan="2"> <p><strong>21JUL00</strong></p> </td> <td> <p><strong>Y</strong></p> </td> <td> <p> </p> </td> <td> <p><strong>Y9YYYY</strong></p> </td> <td> <p><strong>FF</strong></p> <p><strong>Moeda</strong></p> </td> <td> <p> </p> <p><strong>BRL</strong></p> </td> <td> 99X </td> </tr><tr><td colspan="10"> <p><strong> Custo Total:     Taxa Total:      </strong></p> </td> </tr><tr><td> <p><strong>ZZZZZZ, C</strong></p> <p><strong>    XXXYYY ddMES hh:mm</strong></p> </td> <td> <p><strong>MR</strong></p> </td> <td colspan="2"> <p><strong>18JUL00</strong></p> </td> <td> <p><strong>Y</strong></p> </td> <td> <p> </p> </td> <td> <p><strong>Z9ZZZZ</strong></p> </td> <td> <p><strong>FF</strong></p> <p><strong>Moeda</strong></p> </td> <td> <p> </p> <p><strong>BRL</strong></p> </td> <td> 99X </td> </tr><tr><td colspan="10"> <p><strong> Custo Total:     Taxa Total:      </strong></p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td><strong>Nome do Passageiro</strong></td><td><strong>Titulo</strong></td><td><strong>Data de Confirm</strong></td><td colspan="2"><strong>Classe Tarifa</strong></td><td><strong>NºOrdem</strong><br><strong>Bilhete/RecPass</strong></td><td><strong>Numero de Confirm</strong></td><td><strong>Status Cupom</strong></td><td><strong>Código SSR</strong></td><td>Assento</td></tr>
+<tr><td><strong>XXXX, A</strong><br><strong>XXXYYY dd,MÊS hh:mm</strong></td><td><strong>MR</strong></td><td><strong>01AGO00</strong></td><td colspan="2"><strong>Y</strong></td><td></td><td><strong>X9XXXX</strong></td><td><strong>FF</strong><br><strong>Moeda</strong></td><td><strong>BRL</strong></td><td>99X</td></tr>
+<tr><td colspan="10"><strong>Custo Total: Taxa Total:</strong></td></tr>
+<tr><td><strong>YYYYYYYY, B</strong><br><strong>XXXYYY ddMES hh:mm</strong></td><td><strong>MR</strong></td><td colspan="2"><strong>21JUL00</strong></td><td><strong>Y</strong></td><td></td><td><strong>Y9YYYY</strong></td><td><strong>FF</strong><br><strong>Moeda</strong></td><td><strong>BRL</strong></td><td>99X</td></tr>
+<tr><td colspan="10"><strong>Custo Total: Taxa Total:</strong></td></tr>
+<tr><td><strong>ZZZZZZ, C</strong><br><strong>XXXYYY ddMES hh:mm</strong></td><td><strong>MR</strong></td><td colspan="2"><strong>18JUL00</strong></td><td><strong>Y</strong></td><td></td><td><strong>Z9ZZZZ</strong></td><td><strong>FF</strong><br><strong>Moeda</strong></td><td><strong>BRL</strong></td><td>99X</td></tr>
+<tr><td colspan="10"><strong>Custo Total: Taxa Total:</strong></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **+ fim de relatório +**
 

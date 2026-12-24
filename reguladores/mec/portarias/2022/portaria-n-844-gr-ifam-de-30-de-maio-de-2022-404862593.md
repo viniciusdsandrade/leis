@@ -21,7 +21,13 @@ O REITOR PRO TEMPORE DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 I ALTERAR a estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/campus Parintins, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>De</strong></p></td>      <td rowspan="1" colspan="1"><p>Para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Execução Orçamentária</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DESCRIÇÃO</td><td colspan="2">CÓDIGO</td></tr>
+<tr><td></td><td><strong>De</strong></td><td>Para</td></tr>
+<tr><td>Coordenação de Execução Orçamentária</td><td>FG-01</td><td>FG-02</td></tr>
+<tr><td>Coordenação de Gestão de Pessoas</td><td>FG-02</td><td>FG-01</td></tr>
+</table>
 
 II. Os efeitos financeiros dessa alteração entram em vigor a partir desta data.
 

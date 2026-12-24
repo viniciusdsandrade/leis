@@ -37,7 +37,10 @@ Considerando a decisão em tutela de urgência nos autos do Processo nº 5000935
 
 **Art. 1º** Fica alterada a classificação do estabelecimento de saúde descrito a seguir, para Nível I - ESTABELECIMENTO DE SAÚDE COM NÚMERO DE LEITOS DE PSIQUIATRIA ATÉ 160:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO EXISTENTE</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL</p></td><td><p>Nº de leitos existentes: 160 (código 47) e 160 (código 34) - CNES 15/05/2019</p></td><td><p>Leitos código 47 - SUS - CNES 15/05/2019</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>35000</p></td><td><p>SP</p></td><td><p>ARARAS</p></td><td><p>CLÍNICA ANTONIO LUIZ SAYÃO ACOMPANHAMENTO PSIQUIÁTRICO</p></td><td><p>2082470</p></td><td><p>ESTADUAL</p></td><td><p>06.34 - NÍVEL IV</p></td><td><p>06.31 - NÍVEL I - ESTABELECIMENTO DE SAÚDE COM NÚMERO DE LEITOS DE PSIQUIATRIA ATÉ 160</p></td><td><p>160</p></td><td><p>42</p></td><td><p>9. 640,80</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>9.640,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO EXISTENTE | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL | Nº de leitos existentes: 160 (código 47) e 160 (código 34) - CNES 15/05/2019 | Leitos código 47 - SUS - CNES 15/05/2019 | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 35000 | SP | ARARAS | CLÍNICA ANTONIO LUIZ SAYÃO ACOMPANHAMENTO PSIQUIÁTRICO | 2082470 | ESTADUAL | 06.34 - NÍVEL IV | 06.31 - NÍVEL I - ESTABELECIMENTO DE SAÚDE COM NÚMERO DE LEITOS DE PSIQUIATRIA ATÉ 160 | 160 | 42 | 9. 640,80 |
+| TOTAL |  |  | 9.640,80 |  |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar -, no montante anual de 9.640,80 (nove mil seiscentos quarenta reais e oitenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo, em consequência do impacto financeiro ao Ministério da Saúde gerado pela alteração da classificação hospitalar.
 

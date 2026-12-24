@@ -25,7 +25,21 @@ O Chefe do Departamento de Regulação do Sistema Financeiro (Denor), no uso da 
 
 **Art. 2º** Para fins do disposto no § 1º do art. 7º da Resolução nº 4.881, de 2020, o valor em reais de cada componente do fluxo de recebimentos e de pagamentos e os respectivos percentuais em relação ao valor total devido, bem como o valor do somatório das parcelas, podem ser apresentados no demonstrativo do CET da operação na forma do exemplo a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação dos valores</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor solicitado:</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor financiado:</p></td>      <td rowspan="1" colspan="1"><p>1.080,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de juros:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1% a.m. / 12,68% a.a.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas:</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor da parcela:</p></td>      <td rowspan="1" colspan="1"><p>50,84</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total das parcelas:</p></td>      <td rowspan="1" colspan="1"><p>1.220,16</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) valor total devido do empréstimo ou financiamento ou arrendamento mercantil financeiro no ato da contratação:</p></td>      <td rowspan="1" colspan="1"><p>1.080,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) valor liberado ao cliente ou vendedor:</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>      <td rowspan="1" colspan="1"><p>92,6% (b/a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) despesas vinculadas à concessão do crédito:</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>7,4% (c/a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c1) tarifas (especificar), quando houver:</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>      <td rowspan="1" colspan="1"><p>2,8% (c1/a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c2) tributos (especificar), quando houver:</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>      <td rowspan="1" colspan="1"><p>0,9% (c2/a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c3) seguro (especificar), quando houver:</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>- (c3/a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c4) outros (especificar), quando houver:</p></td>      <td rowspan="1" colspan="1"><p>40,00</p></td>      <td rowspan="1" colspan="1"><p>3,7% (c4/a)</p></td>     </tr>    </tbody>   </table>
+| Discriminação dos valores | R$ | % |
+| --- | --- | --- |
+| Valor solicitado: | 1.000,00 |  |
+| Valor financiado: | 1.080,00 |  |
+| Taxa de juros: |  | 1% a.m. / 12,68% a.a. |
+| Quantidade de parcelas: | 24 |  |
+| Valor da parcela: | 50,84 | - |
+| Valor total das parcelas: | 1.220,16 | - |
+| a) valor total devido do empréstimo ou financiamento ou arrendamento mercantil financeiro no ato da contratação: | 1.080,00 | - |
+| b) valor liberado ao cliente ou vendedor: | 1.000,00 | 92,6% (b/a) |
+| c) despesas vinculadas à concessão do crédito: | 80,00 | 7,4% (c/a) |
+| c1) tarifas (especificar), quando houver: | 30,00 | 2,8% (c1/a) |
+| c2) tributos (especificar), quando houver: | 10,00 | 0,9% (c2/a) |
+| c3) seguro (especificar), quando houver: | - | - (c3/a) |
+| c4) outros (especificar), quando houver: | 40,00 | 3,7% (c4/a) |
 
 **Art. 3º** Ficam revogadas:
 

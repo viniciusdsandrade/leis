@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49161/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49161/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49161"
-sha256_texto: "b68171f311457434e62d00fafa45c32765672bcb9ecb7b9af0ad528e5b5e9587"
+sha256_texto: "af427463663f497998f68a48d2e688fc02475cc889fbae5366dddad5b2d4b005"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SJR nº 3, de 10 de janeiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP, tendo em 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5o da Lei no 9.964, de 10 de abril de 2000 - Inadimplência, por três meses consecutivos ou seis meses alternados, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>59.967.992/0001-73 </p>    </td>    <td>    <p>TARRAF FILHOS &amp; CIA LTDA    - EPP </p>    </td>    <td>    <p>10850.720054/2014-41 </p>    </td>    <td>    <p>01/02/2014 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 59.967.992/0001-73 | TARRAF FILHOS &amp; CIA LTDA - EPP | 10850.720054/2014-41 | 01/02/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

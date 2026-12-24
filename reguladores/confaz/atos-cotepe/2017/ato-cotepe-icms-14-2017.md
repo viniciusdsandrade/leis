@@ -27,7 +27,55 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “**DISTRITO FEDERAL**
 
-<table><tbody><tr><td> <p>LÍDER SIGNATURE S/A</p> <p>CNPJ: 04.146.040/0007-92 I.E: 07.429.483/002-64</p> <p>AEROPORTO INTERNACIONAL DE BRASÍLIA, S/Nº - HANGAR 16 - LAGO SUL</p> <p>CEP:71609-970 Brasília (DF)</p> <p>Aplicável para fatos geradores ocorridos de 12/12/2016 até 29/05/2017</p> </td> </tr><tr><td> <p>LÍDER TÁXI AÉREO S.A. - AIR BRASIL</p> <p>CNPJ: 17.162.579/0008-68 I.E: 07.353.263/003-90</p> <p>AEROPORTO INTERNACIONAL PRES. JUSCELINO KUBITSCHEK, S/Nº - SETOR HANGARES, LOTE 16 - LAGO SUL</p> <p>CEP:71608-900 Brasília (DF)</p> <p>Aplicável para fatos geradores ocorridos de 12/12/2016 até 02/03/2017</p> </td> </tr><tr><td> <p>PÁSSARO AZUL TÁXI AÉREO LTDA</p> <p>CNPJ: 02.173.634/0001-71 I.E: 07.378.709/001-30</p> <p>AEROPORTO INTERNACIONAL DE BRASÍLIA, LOTE 26 – SALA 12, SETOR DE HANGARES – AEROPORTO</p> <p>CEP:71608-900 Brasília (DF)</p> <p>Aplicável para fatos geradores ocorridos de 12/12/2016 até 02/03/2017</p> </td> </tr><tr><td> <p>SIDERAL LINHAS AÉREAS LTDA</p> <p>CNPJ: 10.919.908/0011-29 I.E: 07.639.770/002-41</p> <p>SRTVN, QUADRA 701 - CONJ "C", 124,  ALA "B"- SALA 421 - PARTE "E" - ED. CENTRO EMPRESARIAL NORTE - ASA NORTE</p> <p>CEP:70719-903 Brasília (DF)</p> <p>Aplicável para fatos geradores ocorridos de 12/12/2016 até 31/05/2017</p> </td> </tr><tr><td> <p>STERNA LINHAS AÉREAS LTDA</p> <p>CNPJ: 18.200.200/0001-53 I.E: 07.715.019/001-64</p> <p>SBS QUADRA 02, LOTE 15, BLOCO E, SALA 909 - ED. PRIME BUSINESS CONVENIENCE - ASA SUL</p> <p>CEP:70070-120 Brasília (DF)</p> <p>Aplicável para fatos geradores ocorridos de 12/12/2016 até 02/03/2017</p> </td> </tr></tbody></table>
+LÍDER SIGNATURE S/A
+
+CNPJ: 04.146.040/0007-92 I.E: 07.429.483/002-64
+
+AEROPORTO INTERNACIONAL DE BRASÍLIA, S/Nº - HANGAR 16 - LAGO SUL
+
+CEP:71609-970 Brasília (DF)
+
+Aplicável para fatos geradores ocorridos de 12/12/2016 até 29/05/2017
+
+LÍDER TÁXI AÉREO S.A. - AIR BRASIL
+
+CNPJ: 17.162.579/0008-68 I.E: 07.353.263/003-90
+
+AEROPORTO INTERNACIONAL PRES. JUSCELINO KUBITSCHEK, S/Nº - SETOR HANGARES, LOTE 16 - LAGO SUL
+
+CEP:71608-900 Brasília (DF)
+
+Aplicável para fatos geradores ocorridos de 12/12/2016 até 02/03/2017
+
+PÁSSARO AZUL TÁXI AÉREO LTDA
+
+CNPJ: 02.173.634/0001-71 I.E: 07.378.709/001-30
+
+AEROPORTO INTERNACIONAL DE BRASÍLIA, LOTE 26 – SALA 12, SETOR DE HANGARES – AEROPORTO
+
+CEP:71608-900 Brasília (DF)
+
+Aplicável para fatos geradores ocorridos de 12/12/2016 até 02/03/2017
+
+SIDERAL LINHAS AÉREAS LTDA
+
+CNPJ: 10.919.908/0011-29 I.E: 07.639.770/002-41
+
+SRTVN, QUADRA 701 - CONJ "C", 124, ALA "B"- SALA 421 - PARTE "E" - ED. CENTRO EMPRESARIAL NORTE - ASA NORTE
+
+CEP:70719-903 Brasília (DF)
+
+Aplicável para fatos geradores ocorridos de 12/12/2016 até 31/05/2017
+
+STERNA LINHAS AÉREAS LTDA
+
+CNPJ: 18.200.200/0001-53 I.E: 07.715.019/001-64
+
+SBS QUADRA 02, LOTE 15, BLOCO E, SALA 909 - ED. PRIME BUSINESS CONVENIENCE - ASA SUL
+
+CEP:70070-120 Brasília (DF)
+
+Aplicável para fatos geradores ocorridos de 12/12/2016 até 02/03/2017
 
 ”
 

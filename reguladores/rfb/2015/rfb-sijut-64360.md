@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64360/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64360/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64360"
-sha256_texto: "d0ae7447948ebc2617b35e801581afbfc535a0e1d451b28c6de9f65f0a84f837"
+sha256_texto: "a80bd2fe2f5262da359507e24b141a91a6d6c119bd008b53b6a97f6b51094a4d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 69, de 20 de maio de 2015
@@ -43,4 +43,4 @@ Inadimplência do sujeito passivo por dois meses consecutivos ou alternados, rel
 
 Relação dos CNPJs das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>88.439.997/0001-21</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+88.439.997/0001-21

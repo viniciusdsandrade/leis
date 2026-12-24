@@ -23,7 +23,12 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>3215.11.00</p></td><td><p>-- Pretas</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Ex 001 - Para estamparia digital têxtil, exceto as reativas</p></td><td><p>545 toneladas</p></td></tr><tr><td><p>3215.19.00</p></td><td><p>-- Outras</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Ex 001 - Para estamparia digital têxtil, exceto as reativas</p></td><td><p>860 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 3215.11.00 | -- Pretas |  |
+|  | Ex 001 - Para estamparia digital têxtil, exceto as reativas | 545 toneladas |
+| 3215.19.00 | -- Outras |  |
+|  | Ex 001 - Para estamparia digital têxtil, exceto as reativas | 860 toneladas |
 
 **Art. 2º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

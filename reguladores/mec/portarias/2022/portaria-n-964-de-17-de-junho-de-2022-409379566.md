@@ -21,7 +21,14 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE
 
 **Art. 1º** Fica alterada a estrutura organizacional das unidades Campus Porto Velho Calama e Campus Jaru, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Código/Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>Porto</p><p>Velho Calama</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Pesquisa, Inovação e Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>CD-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assessoria Especial do Departamento de Apoio ao Ensino</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Comunicação e Eventos</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>Jaru</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Compras e Licitações</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Educação a Distância</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Patrimônio e Almoxarifado</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>     </tr>    </tbody>   </table>
+| Unidade | Setor - Estrutura Organizacional | Código/Função |
+| --- | --- | --- |
+| *Campus*Porto<br>Velho Calama | Departamento de Pesquisa, Inovação e Pós-Graduação | CD-3 |
+|  | Assessoria Especial do Departamento de Apoio ao Ensino | CD-4 |
+|  | Coordenação de Comunicação e Eventos | FG-1 |
+| *Campus*Jaru | Coordenação de Compras e Licitações | FG-2 |
+|  | Coordenação de Educação a Distância | FG-2 |
+|  | Coordenação de Patrimônio e Almoxarifado | FG-2 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

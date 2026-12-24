@@ -33,4 +33,6 @@ HELENA MARIA SANTANA SAMPAIO ANDERY
 
 (RENOVAÇÃO DE RECONHECIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Número do processo e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso (Grau)</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida (cód)</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202301078</p></td>      <td rowspan="1" colspan="1"><p>Gestão Hospitalar (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>200 (duzentas)</p></td>      <td rowspan="1" colspan="1"><p>Faculdade Pan Amazônica (2911)</p></td>      <td rowspan="1" colspan="1"><p>Assobes Ensino Superior Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Travessa Vileta, 1100 - Pedreira, Belém/PA</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Número do processo e-MEC | Curso (Grau) | Nº vagas totais anuais | Mantida (cód) | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202301078 | Gestão Hospitalar (Tecnológico) | 200 (duzentas) | Faculdade Pan Amazônica (2911) | Assobes Ensino Superior Ltda. | Travessa Vileta, 1100 - Pedreira, Belém/PA |

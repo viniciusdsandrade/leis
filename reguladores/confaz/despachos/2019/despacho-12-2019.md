@@ -26,12 +26,16 @@ I - Não constatado “não conformidade”
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIMADRI Serviços em Informática Ltda</p> <p>Rua João Bauer, 499, Centro</p> <p>Brusque/SC</p> <p>CEP: 88.350-100</p> </td> <td> <p>07.218.898/0001-18</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0032019</p> <p>Nome: MAGNUS II</p> <p>Versão: 5.1</p> <p>Código MD5: 45a3586f254f807ac201655f686ce55a UPDVSIMADRI</p> <p>Data do término da análise: 18/03/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIMADRI Serviços em Informática Ltda<br>Rua João Bauer, 499, Centro<br>Brusque/SC<br>CEP: 88.350-100 | 07.218.898/0001-18 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0032019<br>Nome: MAGNUS II<br>Versão: 5.1<br>Código MD5: 45a3586f254f807ac201655f686ce55a UPDVSIMADRI<br>Data do término da análise: 18/03/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TI Soluções Empresariais Ltda</p> <p>Rua Montana, 15, Dos Estados</p> <p>Indaial/SC</p> <p>CEP: 89.086-841</p> </td> <td> <p>10.990.048/0001-48</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0012019</p> <p>Nome: TI CORPORATIVO PDV</p> <p>Versão: 3.2</p> <p>Código MD5: e1e5681b5dfdc5b12a785db7d620d46e</p> <p>Data do término da análise: 01/02/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TI Soluções Empresariais Ltda<br>Rua Montana, 15, Dos Estados<br>Indaial/SC<br>CEP: 89.086-841 | 10.990.048/0001-48 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0012019<br>Nome: TI CORPORATIVO PDV<br>Versão: 3.2<br>Código MD5: e1e5681b5dfdc5b12a785db7d620d46e<br>Data do término da análise: 01/02/2019 |
 
 BRUNO PESSANHA NEGRIS

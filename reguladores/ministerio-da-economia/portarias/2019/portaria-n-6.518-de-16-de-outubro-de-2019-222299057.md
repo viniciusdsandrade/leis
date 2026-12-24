@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria nº 142-SEI, de 15 de março de 2019, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Distribuidor interno de rede de comunicação por fibra óptica</p></td><td><p>CDOI-F12(40); CDOI-C08A+PIG(40);CDOI-C12A-S:01:08(40)</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Distribuidor interno de rede de comunicação por fibra óptica | CDOI-F12(40); CDOI-C08A+PIG(40);CDOI-C12A-S:01:08(40) |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73199/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73199/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73199"
-sha256_texto: "6df0bb243598b35747222df0b7955a259409b3a0aebebd81c87eacb457380ee7"
+sha256_texto: "87349289b08e6aaefc4159a659baf0c6b7da6472be9fed88441ff84467f14ce9"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 10, de 19 de abril de 2016
@@ -27,7 +27,17 @@ Art. 1~~º~~ Habilitada a pessoa jurídica abaixo identificada no Regime Especia
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			SANTA FÉ ENERGÉTICA LTDA. - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			05.932.450/0001-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENDEREÇO:  			Lote de Terras sob nº 67, S/N, 5a. Seção da  			Gleba Interventor, Zona Rural, Santa Fé-PR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: PCH Salto Bandeirantes (autorizada pela Resolução  			Autorizativa ANEEL nº 1.295, de 11 de março de 2008,  			alterada pelo Despacho SCG/ANEEL nº 912, de 1º de abril  			de 2015, pelo Despacho SCG/ANEEL nº 1.737, de 28 de maio de  			2015, e pela Resolução Autorizativa nº 5.593,  			de 15 de dezembro de 2015).</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PORTARIA  			DE APROVAÇÃO DO PROJETO: Portaria nº 5, de 8 de  			janeiro de 2016, publicada no DOU de 12.01.2016, do Ministério  			das Minas e Energia.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia.</p>  		</td>  	</tr>  </table>
+EMPRESA: SANTA FÉ ENERGÉTICA LTDA. - ME
+
+CNPJ: 05.932.450/0001-36
+
+ENDEREÇO: Lote de Terras sob nº 67, S/N, 5a. Seção da Gleba Interventor, Zona Rural, Santa Fé-PR
+
+NOME DO PROJETO: PCH Salto Bandeirantes (autorizada pela Resolução Autorizativa ANEEL nº 1.295, de 11 de março de 2008, alterada pelo Despacho SCG/ANEEL nº 912, de 1º de abril de 2015, pelo Despacho SCG/ANEEL nº 1.737, de 28 de maio de 2015, e pela Resolução Autorizativa nº 5.593, de 15 de dezembro de 2015).
+
+PORTARIA DE APROVAÇÃO DO PROJETO: Portaria nº 5, de 8 de janeiro de 2016, publicada no DOU de 12.01.2016, do Ministério das Minas e Energia.
+
+SETOR DE INFRAESTRUTURA: Energia.
 
 Art. 2~~º~~ A presente habilitação será cancelada de ofício, caso se apure que o beneficiário não satisfazia ou deixou de satisfazer, ou não cumpria ou deixou de cumprir os requisitos para habilitação ao regime (inciso II, artigo 10, do decreto n~~º~~ 6.144/07).
 

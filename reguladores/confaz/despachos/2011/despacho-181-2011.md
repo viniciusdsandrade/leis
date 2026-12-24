@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Institutode Tecnologia do Paraná - TECPAR
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Mannesoft  Informática Ltda       </p><p></p>               </td>    <td>     <p>             72.112.733/0001-29       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número TEC0182011, nome: PDV MANNESOFT,  versão: 3.6, código MD-5: 6F879D9C39162B79E10B89C33579C1F9       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Mannesoft Informática Ltda | 72.112.733/0001-29 | Laudo de Análise Funcional de PAF-ECF número TEC0182011, nome: PDV MANNESOFT, versão: 3.6, código MD-5: 6F879D9C39162B79E10B89C33579C1F9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

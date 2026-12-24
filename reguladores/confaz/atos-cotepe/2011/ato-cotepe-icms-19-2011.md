@@ -27,7 +27,7 @@ Acrescenta item ao anexo único do Ato COTEPE/ICMS 2/08 que divulga relação da
 
 “
 
-<table><tr><td>      <p>              </p>     </td>     <td>      <p>       EMPRESA      </p>     </td>     <td>      <p>       ENDEREÇO      </p>     </td>     <td>      <p>       INSCRIÇÃO ESTADUAL      </p>     </td>     <td>      <p>               C.N.P.J.        </p><p></p>                  </td>     <td>      <p>       COR DOS ”PALETES” E “CONTENTORES”      </p>     </td>     <td>      <p>       MARCA DISTINTIVA      </p>     </td>    </tr><tr><td>      <p>       12      </p>     </td>     <td>      <p>       PORT ROLL       <sup>        TM       </sup></p>     </td>     <td>      <p>       Av. Pacaembu, n. 1674, sala 1, Bairro Pacaembu,    São Paulo.      </p>      <p>              </p>     </td>     <td>      <p>       148.952.322.113      </p>     </td>     <td>      <p>       10.440.914/0001-27      </p>     </td>     <td>      <p>       preta      </p>     </td>     <td>      <p>       “PORT ROLL       <sup>        TM       </sup>       ”      </p>     </td>    </tr></table>
+<table><tr><td> <p> </p> </td> <td> <p> EMPRESA </p> </td> <td> <p> ENDEREÇO </p> </td> <td> <p> INSCRIÇÃO ESTADUAL </p> </td> <td> <p> C.N.P.J. </p><p></p> </td> <td> <p> COR DOS ”PALETES” E “CONTENTORES” </p> </td> <td> <p> MARCA DISTINTIVA </p> </td> </tr><tr><td> <p> 12 </p> </td> <td> <p> PORT ROLL <sup> TM </sup></p> </td> <td> <p> Av. Pacaembu, n. 1674, sala 1, Bairro Pacaembu, São Paulo. </p> <p> </p> </td> <td> <p> 148.952.322.113 </p> </td> <td> <p> 10.440.914/0001-27 </p> </td> <td> <p> preta </p> </td> <td> <p> “PORT ROLL <sup> TM </sup> ” </p> </td> </tr></table>
 
 ”.
 

@@ -21,7 +21,12 @@ O REITOR PRO TEMPORE DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 I. ALTERAR na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/campus Manaus Distrito Industrial, os Departamentos conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Automação e Produção</p></td>      <td rowspan="1" colspan="1"><p>DIREN</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino Superior</p></td>      <td rowspan="1" colspan="1"><p>DIREN</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Eletrônica e Telecomunicações</p></td>      <td rowspan="1" colspan="1"><p>DIREN</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino Técnico</p></td>      <td rowspan="1" colspan="1"><p>DIREN</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>    </tbody>   </table>
+|  | **NOMENCLATURA** | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- | --- |
+| DE | Departamento de Automação e Produção | DIREN | CD-04 |
+| PARA | Departamento de Ensino Superior | DIREN | CD-04 |
+| DE | Departamento de Eletrônica e Telecomunicações | DIREN | CD-04 |
+| PARA | Departamento de Ensino Técnico | DIREN | CD-04 |
 
 II. Os efeitos financeiros dessa alteração entram em vigor a partir desta data.
 

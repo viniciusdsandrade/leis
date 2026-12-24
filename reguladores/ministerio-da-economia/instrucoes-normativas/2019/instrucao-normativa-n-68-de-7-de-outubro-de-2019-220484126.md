@@ -65,6 +65,115 @@ ANDRÉ LUIZ SANTA CRUZ RAMOS
 
 ATOS INTEGRANTES DA TABELA DE PREÇOS DOS SERVIÇOS DO REGISTRO PÚBLICO DE EMPRESAS MERCANTIS E ATIVIDADES AFINS
 
-<table><tr></tr><tr><td><p>ATOS</p></td><td><p>PREÇOS</p></td></tr><tr><td><p>SERVIÇOS PRESTADOS PELAS JUNTAS COMERCIAIS</p></td><td><p>Normal</p></td><td><p>ME</p></td><td><p>EPP</p></td><td><p>DREI</p></td></tr><tr><td><p>1. EMPRESÁRIO</p></td></tr><tr><td><p>Inscrição.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Alterações (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias).</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Transformação de registro (cobrar-se-á pela natureza do tipo jurídico anterior).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>2. EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA - EIRELI</p></td></tr><tr><td><p>Ato Constitutivo.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Alterações ou Decisões do Titular (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias).</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Transformação (cobrar-se-á pela natureza do tipo jurídico anterior).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Incorporação, Fusão, Cisão (serão cobradas por ato).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>3. SOCIEDADES EMPRESÁRIAS, EXCETO AS POR AÇÕES</p></td></tr><tr><td><p>Contrato Social.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Alterações Contratuais (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Atas de Reunião ou Assembleia ou Documento Substitutivo da ata.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias).</p><p>Obs.: Aplicável apenas para sociedade limitada - Ltda.</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Transformação (cobrar-se-á pela natureza do tipo jurídico anterior).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Incorporação, Fusão, Cisão (serão cobradas por ato).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>4. SOCIEDADES POR AÇÕES E EMPRESAS PÚBLICAS</p></td></tr><tr><td><p>Ato Constitutivo.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Atas de Assembleia ou Reunião (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Transformação (cobrar-se-á pela natureza do tipo jurídico anterior).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Incorporação, Fusão, Cisão (serão cobradas por ato).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>5. COOPERATIVA</p></td></tr><tr><td><p>Ato constitutivo.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Atas de Reunião ou Assembleia (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias).</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Incorporação, Fusão, Cisão (desmembramento) - (serão cobradas por ato).</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>6. FILIAL DE EMPRESA ESTRANGEIRA</p><p>* Cobra-se o preço de acordo com a natureza jurídica.</p></td></tr><tr><td><p>Abertura de filial autorizada a funcionar no País.</p></td><td><p>P</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>240,00</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>240,00</p></td></tr><tr><td><p>Modificações posteriores à autorização.</p></td><td><p>P</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>160,00</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>160,00</p></td></tr><tr><td><p>Cancelamento de autorização.</p></td><td><p>P</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>160,00</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>160,00</p></td></tr><tr><td><p>Nacionalização.</p></td><td><p>P</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>175,00</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>175,00</p></td></tr><tr><td><p>7. CONSÓRCIO E GRUPO DE SOCIEDADES</p></td></tr><tr><td><p>Constituição.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Alterações.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Cancelamento.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>8. PROTEÇÃO AO NOME EMPRESARIAL</p></td></tr><tr><td><p>Registro, Alteração e Cancelamento.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>9. REGISTRO DE ESCRITURA DE EMISSÃO DE DEBÊNTURES</p></td></tr><tr><td><p>Escritura de Emissão de Debêntures.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Aditamento de Escritura de Emissão de Debêntures.</p></td><td><p>P</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td></td><td><p>I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>10. DOCUMENTOS DE ARQUIVAMENTO OBRIGATÓRIO OU DE INTERESSE DA SOCIEDADE EMPRESÁRIA/EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA/ EMPRESÁRIO/ SÓCIO/ LEILOEIRO/ TRADUTOR PÚBLICO/ ADMINISTRADOR DE ARMAZÉM GERAL</p></td></tr><tr><td><p>Procuração, Emancipação, Instrumento de Nomeação, Renúncia e Destituição de Administrador, Nomeação e Destituição de Gerente por Representante ou Assistente, Declaração de Exclusividade, Alvará, Publicação ou anotação de publicação de ato de sociedade,</p></td><td><p>P</p></td><td></td><td></td><td></td><td><p>--</p></td></tr><tr><td><p>empresa individual de responsabilidade limitada ou de empresário, Ata de Reunião de Conselho Fiscal, Acordo de Acionistas ou Cotistas, Comunicação de Funcionamento, Comunicação de Paralisação Temporária de Atividades, Balanço Patrimonial e ou Balanço de Resultado Econômico, pacto ou declaração antenupcial de</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>empresário, título de doação, herança, ou legado, de bens clausulados de incomunicabilidade ou inalienabilidade, sentença de decretação ou de homologação de separação judicial do empresário e de homologação de ato de reconciliação; contrato de alienação,</p></td><td><p>I</p></td><td></td><td></td><td></td><td><p>--</p></td></tr><tr><td><p>usufruto ou arrendamento de estabelecimento, documentos de interesse de Leiloeiro, Tradutor Público e Intérprete Comercial, Administrador de Armazém-Geral.</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| ATOS | PREÇOS |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| SERVIÇOS PRESTADOS PELAS JUNTAS COMERCIAIS | Normal | ME | EPP | DREI |  |
+| 1. EMPRESÁRIO |  |  |  |  |  |
+| Inscrição. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Alterações (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| \*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias). | -- | -- | -- | -- |  |
+| Transformação de registro (cobrar-se-á pela natureza do tipo jurídico anterior). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 2. EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA - EIRELI |  |  |  |  |  |
+| Ato Constitutivo. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Alterações ou Decisões do Titular (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| \*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias). | -- | -- | -- | -- |  |
+| Transformação (cobrar-se-á pela natureza do tipo jurídico anterior). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Incorporação, Fusão, Cisão (serão cobradas por ato). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 3. SOCIEDADES EMPRESÁRIAS, EXCETO AS POR AÇÕES |  |  |  |  |  |
+| Contrato Social. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Alterações Contratuais (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Atas de Reunião ou Assembleia ou Documento Substitutivo da ata. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| \*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias).<br>Obs.: Aplicável apenas para sociedade limitada - Ltda. | -- | -- | -- | -- |  |
+| Transformação (cobrar-se-á pela natureza do tipo jurídico anterior). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Incorporação, Fusão, Cisão (serão cobradas por ato). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 4. SOCIEDADES POR AÇÕES E EMPRESAS PÚBLICAS |  |  |  |  |  |
+| Ato Constitutivo. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Atas de Assembleia ou Reunião (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Transformação (cobrar-se-á pela natureza do tipo jurídico anterior). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Incorporação, Fusão, Cisão (serão cobradas por ato). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 5. COOPERATIVA |  |  |  |  |  |
+| Ato constitutivo. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Atas de Reunião ou Assembleia (Incluindo abertura, alteração e exclusão de filiais; e transferência de sede para outra Unidade da Federação). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| \*Apresentação de ato sanatório para o registro automático (dentro do prazo de 10 dias). |  | -- | -- | -- | -- |
+| Incorporação, Fusão, Cisão (desmembramento) - (serão cobradas por ato). | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 6. FILIAL DE EMPRESA ESTRANGEIRA<br>\* Cobra-se o preço de acordo com a natureza jurídica. |  |  |  |  |  |
+| Abertura de filial autorizada a funcionar no País. | P |  | -- | -- | 240,00 |
+|  | I |  | -- | -- | 240,00 |
+| Modificações posteriores à autorização. | P |  | -- | -- | 160,00 |
+|  | I |  | -- | -- | 160,00 |
+| Cancelamento de autorização. | P |  | -- | -- | 160,00 |
+|  | I |  | -- | -- | 160,00 |
+| Nacionalização. | P |  | -- | -- | 175,00 |
+|  | I |  | -- | -- | 175,00 |
+| 7. CONSÓRCIO E GRUPO DE SOCIEDADES |  |  |  |  |  |
+| Constituição. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Alterações. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Cancelamento. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 8. PROTEÇÃO AO NOME EMPRESARIAL |  |  |  |  |  |
+| Registro, Alteração e Cancelamento. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 9. REGISTRO DE ESCRITURA DE EMISSÃO DE DEBÊNTURES |  |  |  |  |  |
+| Escritura de Emissão de Debêntures. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| Aditamento de Escritura de Emissão de Debêntures. | P |  |  |  | -- |
+|  | I |  |  |  | -- |
+| 10. DOCUMENTOS DE ARQUIVAMENTO OBRIGATÓRIO OU DE INTERESSE DA SOCIEDADE EMPRESÁRIA/EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA/ EMPRESÁRIO/ SÓCIO/ LEILOEIRO/ TRADUTOR PÚBLICO/ ADMINISTRADOR DE ARMAZÉM GERAL |  |  |  |  |  |
+| Procuração, Emancipação, Instrumento de Nomeação, Renúncia e Destituição de Administrador, Nomeação e Destituição de Gerente por Representante ou Assistente, Declaração de Exclusividade, Alvará, Publicação ou anotação de publicação de ato de sociedade, | P |  |  |  | -- |
+| empresa individual de responsabilidade limitada ou de empresário, Ata de Reunião de Conselho Fiscal, Acordo de Acionistas ou Cotistas, Comunicação de Funcionamento, Comunicação de Paralisação Temporária de Atividades, Balanço Patrimonial e ou Balanço de Resultado Econômico, pacto ou declaração antenupcial de |  |  |  |  |  |
+| empresário, título de doação, herança, ou legado, de bens clausulados de incomunicabilidade ou inalienabilidade, sentença de decretação ou de homologação de separação judicial do empresário e de homologação de ato de reconciliação; contrato de alienação, | I |  |  |  | -- |
+| usufruto ou arrendamento de estabelecimento, documentos de interesse de Leiloeiro, Tradutor Público e Intérprete Comercial, Administrador de Armazém-Geral. |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>11. TRADUTOR PÚBLICO / ADMINISTRADOR DE ARMAZÉM GERAL</p></td></tr><tr><td><p>Matrícula.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Pedido de transferência de matrícula.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Cancelamento de matrícula.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Inclusão de Novos Idiomas à Matrícula de Tradutor e Intérprete Comercial.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Nomeação "<em>ad hoc</em>" de Tradutor e Intérprete Comercial.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Expedição de carteira de exercício profissional.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>12. LEILOEIRO</p></td></tr><tr><td><p>Matrícula.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Cancelamento de Matrícula.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>Expedição de carteira de exercício profissional.</p></td><td><p></p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td></tr><tr><td><p>13. PROCESSO REVISIONAL</p></td></tr><tr><td><p>Pedido de Reconsideração.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Recurso ao Plenário.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Recurso ao DREI.</p></td><td><p>--</p></td><td><p>--</p></td><td><p>--</p></td><td><p>125,00</p></td></tr><tr><td><p>14. CONSULTA A DOCUMENTOS</p><p>(Por ato arquivado).</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>15. CERTIDÕES</p></td></tr><tr><td><p>Certidão Simplificada.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Certidão de Inteiro Teor (por ato arquivado e por folha, quando física).</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Certidão Específica (inclusive relação de livros autenticados - por folha, quando física).</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>16. AUTENTICAÇÃO DE INSTRUMENTOS DE ESCRITURAÇÃO DE EMPRESÁRIO, EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA, SOCIEDADE EMPRESÁRIA, COOPERATIVA E DE LEILOEIRO/TRADUTOR PÚBLICO/ADMINISTRADOR DE ARMAZÉM GERAL</p><p>Obs.: A autenticação dos livros "Registro de Tradução", dos Tradutores Públicos e Intérpretes Comerciais é isenta de pagamento de preço.</p></td></tr><tr><td><p>Livro, conjunto de folhas encadernadas sob forma de livro ou conjunto de folhas contínuas.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Livro digital.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Conjunto de folhas soltas ou de fichas - por conjunto de até 100 folhas.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Microficha "COM" - por conjunto de até 100 microfichas.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>17. INFORMAÇÕES CADASTRAIS - CADASTRO ESTADUAL DE EMPRESAS</p><p>Segundo orçamentos e tabela de preços própria, aprovada pela Junta Comercial.</p></td></tr><tr><td><p>Informações fornecidas através de relatórios em papel, meio magnético ou CD.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Prestação contínua de informações (assinatura), mediante acesso eletrônico.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Prestação de informações mediante acesso eletrônico.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>18. DIVULGAÇÃO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr><tr><td><p>Revistas, periódicos, publicações diversas, informações em mídia eletrônica e outros assemelhados.</p><p>Segundo tabela de preços própria, aprovada pela Junta Comercial.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>--</p></td></tr></table>
+| 11. TRADUTOR PÚBLICO / ADMINISTRADOR DE ARMAZÉM GERAL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Matrícula. |  | -- | -- | -- |
+| Pedido de transferência de matrícula. |  | -- | -- | -- |
+| Cancelamento de matrícula. |  | -- | -- | -- |
+| Inclusão de Novos Idiomas à Matrícula de Tradutor e Intérprete Comercial. |  | -- | -- | -- |
+| Nomeação "*ad hoc*" de Tradutor e Intérprete Comercial. |  | -- | -- | -- |
+| Expedição de carteira de exercício profissional. |  | -- | -- | -- |
+| 12. LEILOEIRO |  |  |  |  |
+| Matrícula. |  | -- | -- | -- |
+| Cancelamento de Matrícula. |  | -- | -- | -- |
+| Expedição de carteira de exercício profissional. |  | -- | -- | -- |
+| 13. PROCESSO REVISIONAL |  |  |  |  |
+| Pedido de Reconsideração. |  |  |  | -- |
+| Recurso ao Plenário. |  |  |  | -- |
+| Recurso ao DREI. | -- | -- | -- | 125,00 |
+| 14. CONSULTA A DOCUMENTOS<br>(Por ato arquivado). |  |  |  | -- |
+| 15. CERTIDÕES |  |  |  |  |
+| Certidão Simplificada. |  |  |  | -- |
+| Certidão de Inteiro Teor (por ato arquivado e por folha, quando física). |  |  |  | -- |
+| Certidão Específica (inclusive relação de livros autenticados - por folha, quando física). |  |  |  | -- |
+| 16. AUTENTICAÇÃO DE INSTRUMENTOS DE ESCRITURAÇÃO DE EMPRESÁRIO, EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA, SOCIEDADE EMPRESÁRIA, COOPERATIVA E DE LEILOEIRO/TRADUTOR PÚBLICO/ADMINISTRADOR DE ARMAZÉM GERAL<br>Obs.: A autenticação dos livros "Registro de Tradução", dos Tradutores Públicos e Intérpretes Comerciais é isenta de pagamento de preço. |  |  |  |  |
+| Livro, conjunto de folhas encadernadas sob forma de livro ou conjunto de folhas contínuas. |  |  |  | -- |
+| Livro digital. |  |  |  | -- |
+| Conjunto de folhas soltas ou de fichas - por conjunto de até 100 folhas. |  |  |  | -- |
+| Microficha "COM" - por conjunto de até 100 microfichas. |  |  |  | -- |
+| 17. INFORMAÇÕES CADASTRAIS - CADASTRO ESTADUAL DE EMPRESAS<br>Segundo orçamentos e tabela de preços própria, aprovada pela Junta Comercial. |  |  |  |  |
+| Informações fornecidas através de relatórios em papel, meio magnético ou CD. |  |  |  | -- |
+| Prestação contínua de informações (assinatura), mediante acesso eletrônico. |  |  |  | -- |
+| Prestação de informações mediante acesso eletrônico. |  |  |  | -- |
+| 18. DIVULGAÇÃO |  |  |  | -- |
+| Revistas, periódicos, publicações diversas, informações em mídia eletrônica e outros assemelhados.<br>Segundo tabela de preços própria, aprovada pela Junta Comercial. |  |  |  | -- |

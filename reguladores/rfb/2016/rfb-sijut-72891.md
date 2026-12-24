@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72891/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72891/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72891"
-sha256_texto: "9fd712b4b1c23a19d4cb95353bfd585ba6de04b7a2fc1e08c4bec5cc928ea8c1"
+sha256_texto: "9b613e5a03aeb350dd15d84cae57cbdce6c973bedcaf00a809ed9cd40de4f9f1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 8, de 6 de abril de 2016
@@ -41,4 +41,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>759.413.255-68</p>  		</td>  		<td>  			<p> 568.178.355-34</p>  		</td>  		<td>  			<p>036.265.635-53</p>  		</td>  		<td>  			<p>050.994.805-78</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>131.560.475-20</p>  		</td>  		<td>  			<p>133.125.535-04</p>  		</td>  		<td>  			<p>071.544.295-34</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 759.413.255-68 | 568.178.355-34 | 036.265.635-53 | 050.994.805-78 |
+| --- | --- | --- | --- |
+| 131.560.475-20 | 133.125.535-04 | 071.544.295-34 |  |

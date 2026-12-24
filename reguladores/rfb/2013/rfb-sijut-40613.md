@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40613/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40613/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40613"
-sha256_texto: "dfa885987bb450eea026631128d44bcdc32620985a1366ee882350bcb9842338"
+sha256_texto: "ace37b9e43e841e5324765bda9cb9977d29f0345baf260bfc11253e346296e6b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 46, de 27 de março de 2013
@@ -27,6 +27,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 Marca Comercial Características do Produto Quantidade de Unidades HIGHLAND BIRD Caixas de 12 garrafas de 1 litro, 40 GL, idade até 3 anos 11.088
 
-<table>   <tr>    <td>    Marca    Comercial    </td>    <td>    Características    do Produto    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    HIGHLAND BIRD    </td>    <td>    Caixas de    12 garrafas de 1 litro, 40 GL, idade até 3 anos    </td>    <td>    <p>11.088</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| HIGHLAND BIRD | Caixas de 12 garrafas de 1 litro, 40 GL, idade até 3 anos | 11.088 |
 
 MARTA AQUINO DE OLIVEIRA REGO

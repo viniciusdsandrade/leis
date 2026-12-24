@@ -45,4 +45,40 @@ Motivação: Considerando que os Respiradores para Particulados (N95, PFF2 ou eq
 
 A medida de fiscalização pode ser reconsiderada caso laudo emitido por Laboratório acreditado pelo Inmetro ateste eficiência de filtração em concordância com o padrão requerido para Respiradores para Particulados (N95, PFF2 ou equivalente).
 
-<table><tr></tr><tr><td><p>Fabricante</p></td><td><p>Modelo</p></td><td><p>País de Fabricação</p></td></tr><tr><td><p>Anhui Baishidun Protective Equipment Co., Ltd.</p></td><td><p>Baishidun FFP2</p></td><td><p>China</p></td></tr><tr><td><p>Anhui RYZUR Medical Equipment Manufacturing Co., Ltd.</p></td><td><p>KN95B</p></td><td><p>China</p></td></tr><tr><td><p>Changning Lingjiakang Protective Products Factory</p></td><td><p>KN95 Stereo Protective Mask</p></td><td><p>China</p></td></tr><tr><td><p>Daddybaby Co., Ltd.</p></td><td><p>KN95 4-PLY</p></td><td><p>China</p></td></tr><tr><td><p>Dongguan Oukangda Medical Technology Co., Ltd.</p></td><td><p>Self-Priming Filter Respirator Kangerda KN95 Particulate Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Dongguan Xianda Medical Equipment Co., Ltd.</p></td><td><p>KN95 Protective Mask</p></td><td><p>China</p></td></tr><tr><td><p>Garry Galaxy Biotechnology Co., Ltd.</p></td><td><p>Respirator Mask With TruTone Technology</p></td><td><p>China</p></td></tr><tr><td><p>Guangdong Fei Fan Mstar Technology LTD</p></td><td><p>Purvigor KN95</p></td><td><p>China</p></td></tr><tr><td><p>Guangdong Nafei Industrial Holding Co., Ltd.</p></td><td><p>E cient Nursing Protective Mask NAFY Protective Mask</p></td><td><p>China</p></td></tr><tr><td><p>Guangdong Qian Jing Testing Co., LTD.</p></td><td><p>DNW Protective Mask</p></td><td><p>China</p></td></tr><tr><td><p>Guangdong Shantou Machinery</p></td><td><p>KN95 Mask</p></td><td><p>China</p></td></tr><tr><td><p>Guangdong Zhizhen Biological Medicine Co., Ltd.</p></td><td><p>KN95 Three- Dimensional Protective Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Guangzhou Huashan Biotechnology Co., Ltd.</p></td><td><p>GF-Mask KN95 Mask</p></td><td><p>China</p></td></tr><tr><td><p>Guangzhou Sunjoy Auto Supplies Co., Ltd.</p></td><td><p>K1 Self Suction Filter Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Guanyang Yuhan Textile Co., Ltd.</p></td><td><p>KN95 Protective Face Mask</p></td><td><p>China</p></td></tr><tr><td><p>Hangzhou Senrunqing Technology Co., Ltd.</p></td><td><p>KN95 Mask-C</p></td><td><p>China</p></td></tr><tr><td><p>Huizhou Huinuo Technology Co., Ltd.</p></td><td><p>HV-N White KN95</p></td><td><p>China</p></td></tr><tr><td><p>Huizhou Zhongna Medical Technology Co., Ltd</p></td><td><p>Anysound KN95 Self- Priming Filter &amp; Anti- Particle Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Jining Jianda Medical Device Technology Co., Ltd.</p></td><td><p>PM2.5 KN95</p></td><td><p>China</p></td></tr><tr><td><p>Kindly Care Products Co., Ltd.</p></td><td><p>Y-9500</p></td><td><p>China</p></td></tr><tr><td><p>Kindly Care Products Co., Ltd.</p></td><td><p>Y-9500</p></td><td><p>China</p></td></tr><tr><td><p>King Year and Packaging Co., Ltd.</p></td><td><p>Self-Breathing Filtration Particle- Preventive Respirator</p></td><td><p>China</p></td></tr><tr><td><p>King Year and Packaging Co., Ltd.</p></td><td><p>Self-Breathing Filtration Particle- Preventive Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Nantong Gold-Sufang Weaving Co. Ltd.</p></td><td><p>KN95 Face Mask</p></td><td><p>China</p></td></tr><tr><td><p>Ningbo Green Health Science &amp; Technology Co., Ltd.</p></td><td><p>KN95 Protective Mask Disposable Protective Mask (Non-Medical)</p></td><td><p>China</p></td></tr><tr><td><p>Ningbo YiXin Intelligentized Science and Technology Co. Ltd.</p></td><td><p>KN95 (Non-medical)</p></td><td><p>China</p></td></tr><tr><td><p>Purvigor</p></td><td><p>KN95 Antibacterial Mask</p></td><td><p>China</p></td></tr><tr><td><p>San Jiao</p></td><td><p>JS95-01</p></td><td><p>China</p></td></tr><tr><td><p>Shenzhen Hangsen Star Technology Co., Ltd.</p></td><td><p>Alchemy KN95 Face Mask A1</p></td><td><p>China</p></td></tr><tr><td><p>Shenzhen Sanai Medical Devices Group Co., Ltd.</p></td><td><p>Disposable Protective Mask</p></td><td><p>China</p></td></tr><tr><td><p>Sinpup Health (Shenzhen) Co., Ltd.</p></td><td><p>Face Mask KN95</p></td><td><p>China</p></td></tr><tr><td><p>Tongcheng Chengfeng Protective Equipment Co., Ltd.</p></td><td><p>Wanhuizhong Anti- Dust Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Zhejiang Kanghao Medical Instruments Co., Ltd.</p></td><td><p>KN95 Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Zhongshan Cassiey Biotechnology Co., Ltd.</p></td><td><p>N95 Masks + Particulate Protection Respirator</p></td><td><p>China</p></td></tr><tr><td><p>Zhongshan Zhongxin Medical Technology Co., Ltd.</p></td><td><p>Protective Mask</p></td><td><p>China</p></td></tr></table>
+| Fabricante | Modelo | País de Fabricação |
+| --- | --- | --- |
+| Anhui Baishidun Protective Equipment Co., Ltd. | Baishidun FFP2 | China |
+| Anhui RYZUR Medical Equipment Manufacturing Co., Ltd. | KN95B | China |
+| Changning Lingjiakang Protective Products Factory | KN95 Stereo Protective Mask | China |
+| Daddybaby Co., Ltd. | KN95 4-PLY | China |
+| Dongguan Oukangda Medical Technology Co., Ltd. | Self-Priming Filter Respirator Kangerda KN95 Particulate Respirator | China |
+| Dongguan Xianda Medical Equipment Co., Ltd. | KN95 Protective Mask | China |
+| Garry Galaxy Biotechnology Co., Ltd. | Respirator Mask With TruTone Technology | China |
+| Guangdong Fei Fan Mstar Technology LTD | Purvigor KN95 | China |
+| Guangdong Nafei Industrial Holding Co., Ltd. | E cient Nursing Protective Mask NAFY Protective Mask | China |
+| Guangdong Qian Jing Testing Co., LTD. | DNW Protective Mask | China |
+| Guangdong Shantou Machinery | KN95 Mask | China |
+| Guangdong Zhizhen Biological Medicine Co., Ltd. | KN95 Three- Dimensional Protective Respirator | China |
+| Guangzhou Huashan Biotechnology Co., Ltd. | GF-Mask KN95 Mask | China |
+| Guangzhou Sunjoy Auto Supplies Co., Ltd. | K1 Self Suction Filter Respirator | China |
+| Guanyang Yuhan Textile Co., Ltd. | KN95 Protective Face Mask | China |
+| Hangzhou Senrunqing Technology Co., Ltd. | KN95 Mask-C | China |
+| Huizhou Huinuo Technology Co., Ltd. | HV-N White KN95 | China |
+| Huizhou Zhongna Medical Technology Co., Ltd | Anysound KN95 Self- Priming Filter &amp; Anti- Particle Respirator | China |
+| Jining Jianda Medical Device Technology Co., Ltd. | PM2.5 KN95 | China |
+| Kindly Care Products Co., Ltd. | Y-9500 | China |
+| Kindly Care Products Co., Ltd. | Y-9500 | China |
+| King Year and Packaging Co., Ltd. | Self-Breathing Filtration Particle- Preventive Respirator | China |
+| King Year and Packaging Co., Ltd. | Self-Breathing Filtration Particle- Preventive Respirator | China |
+| Nantong Gold-Sufang Weaving Co. Ltd. | KN95 Face Mask | China |
+| Ningbo Green Health Science &amp; Technology Co., Ltd. | KN95 Protective Mask Disposable Protective Mask (Non-Medical) | China |
+| Ningbo YiXin Intelligentized Science and Technology Co. Ltd. | KN95 (Non-medical) | China |
+| Purvigor | KN95 Antibacterial Mask | China |
+| San Jiao | JS95-01 | China |
+| Shenzhen Hangsen Star Technology Co., Ltd. | Alchemy KN95 Face Mask A1 | China |
+| Shenzhen Sanai Medical Devices Group Co., Ltd. | Disposable Protective Mask | China |
+| Sinpup Health (Shenzhen) Co., Ltd. | Face Mask KN95 | China |
+| Tongcheng Chengfeng Protective Equipment Co., Ltd. | Wanhuizhong Anti- Dust Respirator | China |
+| Zhejiang Kanghao Medical Instruments Co., Ltd. | KN95 Respirator | China |
+| Zhongshan Cassiey Biotechnology Co., Ltd. | N95 Masks + Particulate Protection Respirator | China |
+| Zhongshan Zhongxin Medical Technology Co., Ltd. | Protective Mask | China |

@@ -47,7 +47,9 @@ III – emissão de nota fiscal de exportação ou de nota fiscal de remessa par
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Ferrovia Centro-Atlantica S.A</p> </td> <td> <p>00.924.429/0012-28</p> </td> <td> <p>325.037.062.113</p> </td> <td> <p>Guará-SP</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 8 | Ferrovia Centro-Atlantica S.A | 00.924.429/0012-28 | 325.037.062.113 | Guará-SP |
 
 ”.
 

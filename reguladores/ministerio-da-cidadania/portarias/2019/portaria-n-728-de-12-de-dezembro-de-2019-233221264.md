@@ -27,4 +27,6 @@ CAMILO CALANDRELI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>ÁREA</p></td><td><p>SEGMENTO</p></td><td><p>NÍVEL</p></td></tr><tr><td><p>GISELE PETTY</p></td><td><p>29736185842</p></td><td><p>Artes Cênicas</p></td><td><p>Teatro - Dança</p></td><td><p>Nível I</p></td></tr></table>
+| NOME | CPF | ÁREA | SEGMENTO | NÍVEL |
+| --- | --- | --- | --- | --- |
+| GISELE PETTY | 29736185842 | Artes Cênicas | Teatro - Dança | Nível I |

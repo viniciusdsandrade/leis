@@ -33,4 +33,7 @@ ALESSANDRO SERAFIN OCTAVIANI LUIS
 
 Macroprocesso: Gestão do desenvolvimento sustentável dos mercados de seguros, resseguros, previdência complementar abeta e capitalização
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regular dos mercados</p></td>      <td rowspan="1" colspan="1"><p>Índice de desenvolvimento do Plano de Regulação da Susep</p></td>      <td rowspan="1" colspan="1"><p>Executar, no mínimo, 70% das entregas previstas no Plano de Regulação da Susep 2025.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisionar os mercados</p></td>      <td rowspan="1" colspan="1"><p>Índice de execução dos Planos de Supervisão da Susep em 2025.</p></td>      <td rowspan="1" colspan="1"><p>Alcançar a nota 10 na execução dos Planos de Supervisão da Susep vigentes em 2025.</p></td>     </tr>    </tbody>   </table>
+| Processo | Indicador | Meta |
+| --- | --- | --- |
+| Regular dos mercados | Índice de desenvolvimento do Plano de Regulação da Susep | Executar, no mínimo, 70% das entregas previstas no Plano de Regulação da Susep 2025. |
+| Supervisionar os mercados | Índice de execução dos Planos de Supervisão da Susep em 2025. | Alcançar a nota 10 na execução dos Planos de Supervisão da Susep vigentes em 2025. |

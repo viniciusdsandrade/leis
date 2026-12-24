@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>PERÍODO REFERENCIADO DA HABILITAÇÃO EM CUSTEIO</p></td><td><p>VALOR MENSAL DE CUSTEIO A SER DEVOLVIDO</p></td><td><p>PERÍODO REFERENCIADO DA HABILITAÇÃO EM CUSTEIO</p></td><td><p>VALOR MENSAL DE QUALIFICAÇÃO A SER DEVOLVIDO</p></td></tr><tr><td><p>352330</p></td><td><p>SP</p></td><td><p>ITARIRI</p></td><td><p>7279361</p></td><td><p>USB</p></td><td><p>DE OUTUBRO DE 2015 À NOVEMBRO DE 2016</p></td><td><p>13.125,00</p></td><td><p>DE OUTUBRO DE 2015 À JANEIRO DE 2017</p></td><td><p>8.794,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | DESCRIÇÃO | PERÍODO REFERENCIADO DA HABILITAÇÃO EM CUSTEIO | VALOR MENSAL DE CUSTEIO A SER DEVOLVIDO | PERÍODO REFERENCIADO DA HABILITAÇÃO EM CUSTEIO | VALOR MENSAL DE QUALIFICAÇÃO A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 352330 | SP | ITARIRI | 7279361 | USB | DE OUTUBRO DE 2015 À NOVEMBRO DE 2016 | 13.125,00 | DE OUTUBRO DE 2015 À JANEIRO DE 2017 | 8.794,00 |

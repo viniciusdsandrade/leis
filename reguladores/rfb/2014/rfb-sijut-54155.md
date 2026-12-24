@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54155/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54155/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54155"
-sha256_texto: "3fc7095cba1790bfb2a31350f58346766af12fff953c764703f1955a10d654d1"
+sha256_texto: "c864dea441cef49ae79a8c4d9a0b553a1bcb7ca2564c74da317fbc3b48a17aaa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 61, de 15 de julho de 2014
@@ -37,4 +37,9 @@ ANEXO:
 
 IRMÃOS ZAMBIANCO LTDA ME
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.062.590/0001-38</p>  		</td>  		<td>  			<p>TULINHA  			( 470 ml)    			</p>  		</td>  		<td>  			<p>De  			376ml até 6700ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.062.590/0001-38</p>  		</td>  		<td>  			<p>TULINHA  			(900 ml)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.062.590/0001-38</p>  		</td>  		<td>  			<p>TULA  			BRASIL (670 ml)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.062.590/0001-38</p>  		</td>  		<td>  			<p>TULA  			BRASIL - CACHAÇA ENVELHECIDA (670 ml)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 04.062.590/0001-38 | TULINHA ( 470 ml) | De 376ml até 6700ml | 2208.40.00 | D |
+| 04.062.590/0001-38 | TULINHA (900 ml) | De 671ml até 1000ml | 2208.40.00 | H |
+| 04.062.590/0001-38 | TULA BRASIL (670 ml) | De 376ml até 670ml | 2208.40.00 | D |
+| 04.062.590/0001-38 | TULA BRASIL - CACHAÇA ENVELHECIDA (670 ml) | De 376ml até 670ml | 2208.40.00 | D |

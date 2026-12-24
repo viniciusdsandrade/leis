@@ -25,12 +25,25 @@ ROMULO MATOS DE MORAES
 
 ## ANEXO I — ÁREA DE ESTUDO: BIOQUÍMICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Total de Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAYRA NICOLI MOURA</p></td>      <td rowspan="1" colspan="1"><p>71,0</p></td>      <td rowspan="1" colspan="1"><p>83,33</p></td>      <td rowspan="1" colspan="1"><p>78,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGINA WESTPHAL</p></td>      <td rowspan="1" colspan="1"><p>65,0</p></td>      <td rowspan="1" colspan="1"><p>85,33</p></td>      <td rowspan="1" colspan="1"><p>77,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SULUSMON CÉSAR LUZ</p></td>      <td rowspan="1" colspan="1"><p>56,6</p></td>      <td rowspan="1" colspan="1"><p>89,33</p></td>      <td rowspan="1" colspan="1"><p>76,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nome | Prova de Títulos | Prova de Desempenho Didático | Total de Pontos | Classificação |
+| --- | --- | --- | --- | --- |
+| MAYRA NICOLI MOURA | 71,0 | 83,33 | 78,40 | 1º |
+| REGINA WESTPHAL | 65,0 | 85,33 | 77,20 | 2º |
+| SULUSMON CÉSAR LUZ | 56,6 | 89,33 | 76,20 | 3º |
 
 ÁREA DE ESTUDO: LETRAS - PORTUGUÊS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Total de Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELÍCIO OSCAR DELEPRANI</p></td>      <td rowspan="1" colspan="1"><p>54,80</p></td>      <td rowspan="1" colspan="1"><p>93,17</p></td>      <td rowspan="1" colspan="1"><p>77,82</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEAN CARLOS PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>63,0</p></td>      <td rowspan="1" colspan="1"><p>86,50</p></td>      <td rowspan="1" colspan="1"><p>77,10</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELISA MARIA RAMALHO ORTIGÃO</p></td>      <td rowspan="1" colspan="1"><p>76,4</p></td>      <td rowspan="1" colspan="1"><p>70,17</p></td>      <td rowspan="1" colspan="1"><p>72,66</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÁDIA MARIA RAMPE REIS</p></td>      <td rowspan="1" colspan="1"><p>72,92</p></td>      <td rowspan="1" colspan="1"><p>61,83</p></td>      <td rowspan="1" colspan="1"><p>66,28</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PENHA GANDINI BARRETO DAM</p></td>      <td rowspan="1" colspan="1"><p>64,6</p></td>      <td rowspan="1" colspan="1"><p>60,33</p></td>      <td rowspan="1" colspan="1"><p>62,04</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nome | Prova de Títulos | Prova de Desempenho Didático | Total de Pontos | Classificação |
+| --- | --- | --- | --- | --- |
+| FELÍCIO OSCAR DELEPRANI | 54,80 | 93,17 | 77,82 | 1º |
+| JEAN CARLOS PEREIRA | 63,0 | 86,50 | 77,10 | 2º |
+| ELISA MARIA RAMALHO ORTIGÃO | 76,4 | 70,17 | 72,66 | 3º |
+| NÁDIA MARIA RAMPE REIS | 72,92 | 61,83 | 66,28 | 4º |
+| PENHA GANDINI BARRETO DAM | 64,6 | 60,33 | 62,04 | 5º |
 
 ÁREA DE ESTUDO: MATEMÁTICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Total de Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIELE DA ROCHA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>80,75</p></td>      <td rowspan="1" colspan="1"><p>62,67</p></td>      <td rowspan="1" colspan="1"><p>69,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISÓSTOMO PEIXOTO LOPES</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>      <td rowspan="1" colspan="1"><p>87,0</p></td>      <td rowspan="1" colspan="1"><p>58,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nome | Prova de Títulos | Prova de Desempenho Didático | Total de Pontos | Classificação |
+| --- | --- | --- | --- | --- |
+| DANIELE DA ROCHA FONSECA | 80,75 | 62,67 | 69,90 | 1º |
+| CRISÓSTOMO PEIXOTO LOPES | 15,0 | 87,0 | 58,20 | 2º |

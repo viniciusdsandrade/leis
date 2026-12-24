@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67569/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67569/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67569"
-sha256_texto: "f9a3b7094952c332ee0cf5f8afbea7f4118ba6bd48f48ada1db5abc7187e96c4"
+sha256_texto: "2ad45c409db4696c648cd893917e12ad819339474cfd695233cd3a9dc49bce6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 88, de 2 de setembro de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL, EM FORTALEZA-CE, no uso das atribuiçõ
 
 NULA a inscrição no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda CNPJ, conforme relação abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME  			DO MEI</p>  		</td>  		<td>  			<p>Nº  			CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.725039/2014-73</p>  		</td>  		<td>  			<p>ANA  			PAULA CASTELO BRANCO ALBUQUERQUE</p>  		</td>  		<td>  			<p>18.925.058/0001-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.721090/2015-97</p>  		</td>  		<td>  			<p>ANTONIA  			JESSICA RAMALHO DIEB VENUTO</p>  		</td>  		<td>  			<p>19.082.373/0001-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.721072/2015-13</p>  		</td>  		<td>  			<p>MARCOS  			PAULO DO NASCIMENTO DOS SANTOS   			</p>  		</td>  		<td>  			<p>17.103.421/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13309.720023/2015-14</p>  		</td>  		<td>  			<p>DELCIO  			DE QUEIROZ PEREIRA</p>  		</td>  		<td>  			<p>19.287.726/0001-85</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME DO MEI | Nº CNPJ |
+| --- | --- | --- |
+| 10380.725039/2014-73 | ANA PAULA CASTELO BRANCO ALBUQUERQUE | 18.925.058/0001-01 |
+| 10380.721090/2015-97 | ANTONIA JESSICA RAMALHO DIEB VENUTO | 19.082.373/0001-87 |
+| 10380.721072/2015-13 | MARCOS PAULO DO NASCIMENTO DOS SANTOS | 17.103.421/0001-40 |
+| 13309.720023/2015-14 | DELCIO DE QUEIROZ PEREIRA | 19.287.726/0001-85 |
 
 Haja vista ter sido constatado vício no ato cadastral das supracitadas pessoas jurídicas.
 

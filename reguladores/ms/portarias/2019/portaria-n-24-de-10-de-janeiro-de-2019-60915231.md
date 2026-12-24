@@ -37,13 +37,27 @@ Considerando a solicitação da Secretaria Estadual de Saúde do Distrito Federa
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência em Triagem Neonatal - SRTN no Distrito Federal:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>2649527</p></td></tr><tr><td><p>Município:</p></td><td><p>Distrito Federal</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Hospital de Apoio de Brasília</p></td></tr><tr><td><p>Razão Social:</p></td><td><p>Hospital de Apoio de Brasília</p></td></tr><tr><td><p>CNPJ:</p></td><td><p>00.394.700/0021-51</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>14.06 Centro de Referência em Triagem Neonatal/ Acompanhamento e Tratamento - Doenças Falciformes e Outras Hemoglobinopatias</p></td></tr><tr><td></td><td><p>14.07 Centro de Referência em Triagem Neonatal/Acompanhamento e Tratamento - Fibrose Cística</p></td></tr><tr><td></td><td><p>14.08 Triagem Neonatal Fase IV</p></td></tr></table>
+| CNES: | 2649527 |
+| --- | --- |
+| Município: | Distrito Federal |
+| Nome Empresarial: | Hospital de Apoio de Brasília |
+| Razão Social: | Hospital de Apoio de Brasília |
+| CNPJ: | 00.394.700/0021-51 |
+| Habilitação: | 14.06 Centro de Referência em Triagem Neonatal/ Acompanhamento e Tratamento - Doenças Falciformes e Outras Hemoglobinopatias |
+|  | 14.07 Centro de Referência em Triagem Neonatal/Acompanhamento e Tratamento - Fibrose Cística |
+|  | 14.08 Triagem Neonatal Fase IV |
 
 **Parágrafo único.** Os procedimentos complementares não disponíveis no SRTN devem ser assegurados através da rede assistencial complementar, que garante atenção integral aos pacientes triados no SRTN.
 
 **Art. 2º** Fica desabilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência em Triagem Neonatal - SRTN no Distrito Federal:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>6876617</p></td></tr><tr><td><p>Município:</p></td><td><p>Distrito Federal</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Hospital da Criança de Brasília José Alencar</p></td></tr><tr><td><p>Razão Social:</p></td><td><p>Instituto Câncer Infantil e Pediatria Especializada - ICIPE</p></td></tr><tr><td><p>CNPJ:</p></td><td><p>10.942.995/0001-63</p></td></tr><tr><td><p>Códigos:</p></td><td><p>14.05, 14.06, 14.07 e 14.08</p></td></tr></table>
+| CNES: | 6876617 |
+| --- | --- |
+| Município: | Distrito Federal |
+| Nome Empresarial: | Hospital da Criança de Brasília José Alencar |
+| Razão Social: | Instituto Câncer Infantil e Pediatria Especializada - ICIPE |
+| CNPJ: | 10.942.995/0001-63 |
+| Códigos: | 14.05, 14.06, 14.07 e 14.08 |
 
 **Art. 3º** Para esta habilitação não haverá impacto financeiro por parte do Ministério da Saúde, uma vez que a transferência de recursos para o prestador de serviços por meio da Portaria nº 2.834/GM/MS, de 14 de dezembro de 2012, ficando sob a responsabilidade do Distrito Federal a formalização da contratualização com o Hospital de Apoio de Brasília.
 

@@ -21,6 +21,9 @@ O DIRETOR-GERAL DO CAMPUS PIÚMA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E 
 
 **Art. 1º** Homologar o resultado do Processo Seletivo Simplificado destinado à contratação de Professor Substituto de Atendimento Educacional Especializado (AEE), referente ao Edital nº 09/2023 do Ifes - Campus Piúma, conforme relação abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Nota Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PIAEE092023008</p></td>      <td rowspan="1" colspan="1"><p>Roberta Marvila dos Santos</p></td>      <td rowspan="1" colspan="1"><p>33,75</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>64,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PIAEE092023005</p></td>      <td rowspan="1" colspan="1"><p>Geane Ferreira Santos</p></td>      <td rowspan="1" colspan="1"><p>47,00</p></td>      <td rowspan="1" colspan="1"><p>60,67</p></td>      <td rowspan="1" colspan="1"><p>55,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Inscrição | Nome | Nota prova de Títulos | Nota Prova de Desempenho Didático | Nota Final |
+| --- | --- | --- | --- | --- | --- |
+| 1º | PIAEE092023008 | Roberta Marvila dos Santos | 33,75 | 85,00 | 64,70 |
+| 2º | PIAEE092023005 | Geane Ferreira Santos | 47,00 | 60,67 | 55,20 |
 
 MARCELO FANTTINI POLESE

@@ -33,7 +33,10 @@ CONSIDERANDO o decidido no Processo SEI n. 0000380-98.2022.4.90.8000, na sessão
 
 "Art. 1º Fixar os limites máximos para a realização e apuração das despesas de pessoal para cada Tribunal Regional Federal e para o Conselho da Justiça Federal, segundo os parâmetros da Resolução CNJ n. 177/2013, nos seguintes percentuais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>LIMITES</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CJF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TRF 1ª</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TRF 2ª</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TRF 3ª</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TRF 4ª</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TRF 5ª</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TRF 6ª</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite Legal</p></td>      <td rowspan="1" colspan="1"><p>0,024639%</p></td>      <td rowspan="1" colspan="1"><p>0,346402%</p></td>      <td rowspan="1" colspan="1"><p>0,256773%</p></td>      <td rowspan="1" colspan="1"><p>0,355468%</p></td>      <td rowspan="1" colspan="1"><p>0,305833%</p></td>      <td rowspan="1" colspan="1"><p>0,228829%</p></td>      <td rowspan="1" colspan="1"><p>0,110992%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite Prudencial</p></td>      <td rowspan="1" colspan="1"><p>0,023407%</p></td>      <td rowspan="1" colspan="1"><p>0,329082%</p></td>      <td rowspan="1" colspan="1"><p>0,243934%</p></td>      <td rowspan="1" colspan="1"><p>0,337695%</p></td>      <td rowspan="1" colspan="1"><p>0,290541%</p></td>      <td rowspan="1" colspan="1"><p>0,217388%</p></td>      <td rowspan="1" colspan="1"><p>0,105443%</p></td>     </tr>    </tbody>   </table>
+| **LIMITES** | **CJF** | **TRF 1ª** | **TRF 2ª** | **TRF 3ª** | **TRF 4ª** | **TRF 5ª** | **TRF 6ª** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Limite Legal | 0,024639% | 0,346402% | 0,256773% | 0,355468% | 0,305833% | 0,228829% | 0,110992% |
+| Limite Prudencial | 0,023407% | 0,329082% | 0,243934% | 0,337695% | 0,290541% | 0,217388% | 0,105443% |
 
 [...]" (NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72935/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72935/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72935"
-sha256_texto: "d7d3667906f3f5ab371c61eb22b28329eb0cddde63d7c5c880aca2fbfd8c7ed0"
+sha256_texto: "30292200821817c94b38bdbc559e41e5ea37239a2cfafe1da694fa73c3665bee"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 34, de 11 de abril de 2016
@@ -45,4 +45,8 @@ Relação dos CNPJ das pessoas jurídicas excluídas:
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>18.909.341/0001-40  			DROGAFLORA REGINA LTDA - ME            			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22.254.726/0001-93  			PUBLIMINAS PUBLICACOES LTDA - ME        			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>65.154.197/0001-69  			HIDROPROJETOS ENGENHARIA LTDA - ME      			</p>  		</td>  	</tr>  </table>
+18.909.341/0001-40 DROGAFLORA REGINA LTDA - ME
+
+22.254.726/0001-93 PUBLIMINAS PUBLICACOES LTDA - ME
+
+65.154.197/0001-69 HIDROPROJETOS ENGENHARIA LTDA - ME

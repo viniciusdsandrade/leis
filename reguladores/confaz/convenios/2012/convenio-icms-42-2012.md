@@ -65,4 +65,44 @@ II - destinados a Centrais Geradoras Hidrelétricas - CGHs ou a Pequenas Centrai
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> Item </p><p></p>  </td> <td> <p> Descrição </p><p></p>  </td> <td> <p> Classificação na NBM/SH-NCM </p><p></p>  </td> </tr><tr><td colspan="3"> <p> Nova redação dada ao item 1 pelo Conv. ICMS 114/13, efeitos a partir de 01.01.14. </p><p></p>  </td> </tr><tr><td> <p>1</p> </td> <td> <p>Conduto</p> </td> <td> <p>7305.12.00</p> <p>7305.31.00</p> <p>7306.90.90</p> </td> </tr><tr><td colspan="3"> <p> Redação original, efeitos até 31.12.13. </p><p></p>  </td> </tr><tr><td> <p> 1 </p><p></p>  </td> <td> <p> Conduto </p><p></p>  </td> <td> <p> 7305.12.00 </p><p></p>  </td> </tr><tr><td> <p> 2 </p><p></p>  </td> <td> <p> Canalização/Tubulação </p><p></p>  </td> <td> <p> 7305.19.00 </p><p></p>  </td> </tr><tr><td> <p> 3 </p><p></p>  </td> <td> <p> Chaminé de equilíbrio - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.10 </p><p></p>  </td> </tr><tr><td> <p> 4 </p><p></p>  </td> <td> <p> Comportas - Grade tomada d’água - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td> <p> 5 </p><p></p>  </td> <td> <p> Comportas ensecadeiras - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td> <p> 6 </p><p></p>  </td> <td> <p> Comportas segmento - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td> <p> 7 </p><p></p>  </td> <td> <p> Comportas vagão - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td> <p> 8 </p><p></p>  </td> <td> <p> Comportas gaveta - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td> <p> 9 </p><p></p>  </td> <td> <p> Juntas de dilatação - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td> <p> 10 </p><p></p>  </td> <td> <p> Comporta hidráulica - Hidromecânico </p><p></p>  </td> <td> <p> 7308.90.90 </p><p></p>  </td> </tr><tr><td colspan="3"> <p> Nova redação dada ao item 11 pelo Conv. ICMS 114/13, efeitos a partir de 01.01.14. </p><p></p>  </td> </tr><tr><td> <p>11</p> </td> <td> <p>Turbina hidráulica até 1.000 kW</p> <p>Turbina hidráulica de 1.000 kW até 10.000 kW</p> <p>Turbina hidráulica acima de 10.000 kW</p> </td> <td> <p>8410.11.00</p> <p>8410.12.00</p> <p>8410.13.00</p> </td> </tr><tr><td colspan="3"> <p> Redação original, efeitos até 31.12.13. </p><p></p>  </td> </tr><tr><td> <p> 11 </p><p></p>  </td> <td> <p> Turbina hidráulica </p><p></p>  </td> <td> <p> 8410.11.00 </p><p></p>  </td> </tr><tr><td> <p> 12 </p><p></p>  </td> <td> <p> Regulador de velocidade - Parte turbina </p><p></p>  </td> <td> <p> 8410.90.00 </p><p></p>  </td> </tr><tr><td> <p> 13 </p><p></p>  </td> <td> <p> CPU regulador de velocidade - Parte turbina </p><p></p>  </td> <td> <p> 8410.90.00 </p><p></p>  </td> </tr><tr><td> <p> 14 </p><p></p>  </td> <td> <p> Partes de uma turbina </p><p></p>  </td> <td> <p> 8410.90.00 </p><p></p>  </td> </tr><tr><td> <p> 15 </p><p></p>  </td> <td> <p> Tubos ou curvas de sucção - Partes turbina </p><p></p>  </td> <td> <p> 8410.90.00 </p><p></p>  </td> </tr><tr><td> <p> 16 </p><p></p>  </td> <td> <p> Pontes e vigas rolantes </p><p></p>  </td> <td> <p> 8426.11.00 </p><p></p>  </td> </tr><tr><td> <p> 17 </p><p></p>  </td> <td> <p> Pórtico rolante </p><p></p>  </td> <td> <p> 8426.30.00 </p><p></p>  </td> </tr><tr><td> <p> 18 </p><p></p>  </td> <td> <p> Limpa-grades - Hidromecânico </p><p></p>  </td> <td> <p> 8428.39.10 </p><p></p>  </td> </tr><tr><td> <p> 19 </p><p></p>  </td> <td> <p> Unidade hidráulica </p><p></p>  </td> <td> <p> 8479.89.99 </p><p></p>  </td> </tr><tr><td> <p> 20 </p><p></p>  </td> <td> <p> Válvula borboleta </p><p></p>  </td> <td> <p> 8481.80.97 </p><p></p>  </td> </tr><tr><td> <p> 21 </p><p></p>  </td> <td> <p> Gerador de potência não superior a 75kVA </p><p></p>  </td> <td> <p> 8501.61.00 </p><p></p>  </td> </tr><tr><td> <p> 22 </p><p></p>  </td> <td> <p> Gerador de potência superior a 75kVA, mas não superior a 375kVA </p><p></p>  </td> <td> <p> 8501.62.00 </p><p></p>  </td> </tr><tr><td> <p> 23 </p><p></p>  </td> <td> <p> Gerador de potência superior a 375kVA, mas não superior a 750kVA </p><p></p>  </td> <td> <p> 8501.63.00 </p><p></p>  </td> </tr><tr><td> <p> 24 </p><p></p>  </td> <td> <p> Gerador de potência superior a 750kVA </p><p></p>  </td> <td> <p> 8501.64.00 </p><p></p>  </td> </tr><tr><td> <p> 25 </p><p></p>  </td> <td> <p> Transformadores de potência não superior a 650kVA </p><p></p>  </td> <td> <p> 8504.21.00 </p><p></p>  </td> </tr><tr><td> <p> 26 </p><p></p>  </td> <td> <p> Transformadores de potência superior a 650kVA, mas não superior a 10.000kVA </p><p></p>  </td> <td> <p> 8504.22.00 </p><p></p>  </td> </tr><tr><td> <p> 27 </p><p></p>  </td> <td> <p> Transformadores de potência superior a 10.000kVA </p><p></p>  </td> <td> <p> 8504.23.00 </p><p></p>  </td> </tr><tr><td> <p> 28 </p><p></p>  </td> <td> <p> Quadro de comando de BT e MT </p><p></p>  </td> <td> <p> 8537.10.90 </p><p></p>  </td> </tr><tr><td> <p> 29 </p><p></p>  </td> <td> <p> Quadro de comando </p><p></p>  </td> <td> <p> 8537.20.00 </p><p></p>  </td> </tr><tr><td> <p> 30 </p><p></p>  </td> <td> <p> Quadro de comando de NT e MT </p><p></p>  </td> <td> <p> 8537.20.00 </p><p></p>  </td> </tr><tr><td> <p> 31 </p><p></p>  </td> <td> <p> Condutores elétricos para linha de transmissão </p><p></p>  </td> <td> <p> 8544.60.00 </p><p></p>  </td> </tr><tr><td> <p> 32 </p><p></p>  </td> <td> <p> Excitatriz estática - Reguladores de voltagem </p><p></p>  </td> <td> <p> 9032.89.11 </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>Descrição</td><td>Classificação na NBM/SH-NCM</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 1 pelo Conv. ICMS 114/13, efeitos a partir de 01.01.14.</td></tr>
+<tr><td>1</td><td>Conduto</td><td>7305.12.00<br>7305.31.00<br>7306.90.90</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.12.13.</td></tr>
+<tr><td>1</td><td>Conduto</td><td>7305.12.00</td></tr>
+<tr><td>2</td><td>Canalização/Tubulação</td><td>7305.19.00</td></tr>
+<tr><td>3</td><td>Chaminé de equilíbrio - Hidromecânico</td><td>7308.90.10</td></tr>
+<tr><td>4</td><td>Comportas - Grade tomada d’água - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td>5</td><td>Comportas ensecadeiras - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td>6</td><td>Comportas segmento - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td>7</td><td>Comportas vagão - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td>8</td><td>Comportas gaveta - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td>9</td><td>Juntas de dilatação - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td>10</td><td>Comporta hidráulica - Hidromecânico</td><td>7308.90.90</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 11 pelo Conv. ICMS 114/13, efeitos a partir de 01.01.14.</td></tr>
+<tr><td>11</td><td>Turbina hidráulica até 1.000 kW<br>Turbina hidráulica de 1.000 kW até 10.000 kW<br>Turbina hidráulica acima de 10.000 kW</td><td>8410.11.00<br>8410.12.00<br>8410.13.00</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.12.13.</td></tr>
+<tr><td>11</td><td>Turbina hidráulica</td><td>8410.11.00</td></tr>
+<tr><td>12</td><td>Regulador de velocidade - Parte turbina</td><td>8410.90.00</td></tr>
+<tr><td>13</td><td>CPU regulador de velocidade - Parte turbina</td><td>8410.90.00</td></tr>
+<tr><td>14</td><td>Partes de uma turbina</td><td>8410.90.00</td></tr>
+<tr><td>15</td><td>Tubos ou curvas de sucção - Partes turbina</td><td>8410.90.00</td></tr>
+<tr><td>16</td><td>Pontes e vigas rolantes</td><td>8426.11.00</td></tr>
+<tr><td>17</td><td>Pórtico rolante</td><td>8426.30.00</td></tr>
+<tr><td>18</td><td>Limpa-grades - Hidromecânico</td><td>8428.39.10</td></tr>
+<tr><td>19</td><td>Unidade hidráulica</td><td>8479.89.99</td></tr>
+<tr><td>20</td><td>Válvula borboleta</td><td>8481.80.97</td></tr>
+<tr><td>21</td><td>Gerador de potência não superior a 75kVA</td><td>8501.61.00</td></tr>
+<tr><td>22</td><td>Gerador de potência superior a 75kVA, mas não superior a 375kVA</td><td>8501.62.00</td></tr>
+<tr><td>23</td><td>Gerador de potência superior a 375kVA, mas não superior a 750kVA</td><td>8501.63.00</td></tr>
+<tr><td>24</td><td>Gerador de potência superior a 750kVA</td><td>8501.64.00</td></tr>
+<tr><td>25</td><td>Transformadores de potência não superior a 650kVA</td><td>8504.21.00</td></tr>
+<tr><td>26</td><td>Transformadores de potência superior a 650kVA, mas não superior a 10.000kVA</td><td>8504.22.00</td></tr>
+<tr><td>27</td><td>Transformadores de potência superior a 10.000kVA</td><td>8504.23.00</td></tr>
+<tr><td>28</td><td>Quadro de comando de BT e MT</td><td>8537.10.90</td></tr>
+<tr><td>29</td><td>Quadro de comando</td><td>8537.20.00</td></tr>
+<tr><td>30</td><td>Quadro de comando de NT e MT</td><td>8537.20.00</td></tr>
+<tr><td>31</td><td>Condutores elétricos para linha de transmissão</td><td>8544.60.00</td></tr>
+<tr><td>32</td><td>Excitatriz estática - Reguladores de voltagem</td><td>9032.89.11</td></tr>
+</table>

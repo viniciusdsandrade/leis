@@ -33,15 +33,39 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 03 ES 01</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos do Espírito Santo - Hospital Universitário Cassiano Antônio de Moraes</p></td></tr><tr><td><p>III - CNPJ: 32.479.164/0001-30</p><p>IV - CNES: 4044916</p><p>V - Endereço: Avenida Marechal Campos, n° 1.355, Bairro: Santa Cecília, Vitória/ES, CEP: 29.043-260.</p></td></tr></table>
+I - Nº do SNT 3 51 03 ES 01
+
+II - Denominação: Banco de Olhos do Espírito Santo - Hospital Universitário Cassiano Antônio de Moraes
+
+III - CNPJ: 32.479.164/0001-30
+
+IV - CNES: 4044916
+
+V - Endereço: Avenida Marechal Campos, n° 1.355, Bairro: Santa Cecília, Vitória/ES, CEP: 29.043-260.
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 04 RS 07</p></td></tr><tr><td><p>II - Denominação: Hospital de Clínicas de Porto Alegre</p></td></tr><tr><td><p>III - CNPJ: 87.020.517/0001-20</p><p>IV - CNES: 2237601</p><p>V - Endereço: Rua Ramiro Barcelos, n°2.350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.</p></td></tr></table>
+I - Nº do SNT 3 51 04 RS 07
+
+II - Denominação: Hospital de Clínicas de Porto Alegre
+
+III - CNPJ: 87.020.517/0001-20
+
+IV - CNES: 2237601
+
+V - Endereço: Rua Ramiro Barcelos, n°2.350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 09 SC 01</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos do Hospital Regional de São José</p></td></tr><tr><td><p>III - CNPJ: 82.951.245/0010-50</p><p>IV - CNES: 2555646</p><p>V - Endereço: Rua Adolfo Donato da Silva, s/n°, Bairro: Praia Comprida, São José/SC, CEP: 88.103-901.</p></td></tr></table>
+I - Nº do SNT 3 51 09 SC 01
+
+II - Denominação: Banco de Olhos do Hospital Regional de São José
+
+III - CNPJ: 82.951.245/0010-50
+
+IV - CNES: 2555646
+
+V - Endereço: Rua Adolfo Donato da Silva, s/n°, Bairro: Praia Comprida, São José/SC, CEP: 88.103-901.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Válvula Cardíaca do estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +73,15 @@ BANCO DE VÁLVULA CARDÍACA: 24.14
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 41 00 PR 01</p></td></tr><tr><td><p>II - Denominação: Associação Paranaense de Cultura</p></td></tr><tr><td><p>III - CNPJ: 76.659.820/0003-13</p><p>IV - CNES: 0015482</p><p>V - Endereço: Rua Imaculada Conceição, nº 1.155, Bairro: Prado Velho, Curitiva/PR, CEP: 80.215-901.</p></td></tr></table>
+I - Nº do SNT 3 41 00 PR 01
+
+II - Denominação: Associação Paranaense de Cultura
+
+III - CNPJ: 76.659.820/0003-13
+
+IV - CNES: 0015482
+
+V - Endereço: Rua Imaculada Conceição, nº 1.155, Bairro: Prado Velho, Curitiva/PR, CEP: 80.215-901.
 
 **Art. 3º** As renovações de autorização concedidas por meio desta Portaria terão validade de quatro anos a contar da data de publicação.
 

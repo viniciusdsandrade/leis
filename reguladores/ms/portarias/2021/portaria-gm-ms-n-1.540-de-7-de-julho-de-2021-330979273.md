@@ -39,4 +39,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 NÚMERO DE UOM DESCREDENCIADA POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Descredenciamento</p></td>      <td rowspan="1" colspan="1"><p>Credenciado atual após Descredenciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>170550</p></td>      <td rowspan="1" colspan="1"><p>Colinas do Tocantins</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>Descredenciamento</td><td>Credenciado atual após Descredenciamento</td></tr>
+<tr><td>TO</td><td>170550</td><td>Colinas do Tocantins</td><td>1</td><td>0</td></tr>
+<tr><td>Total</td><td colspan="2">1 Município</td><td>1</td><td>0</td></tr>
+</table>

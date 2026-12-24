@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Angelina Caron/Sociedade Hospitalar Angelina Caron</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 07.088.017/0001-91</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 0013633</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rodovia do Caqui, n° 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83430-000.</p></td></tr></table>
+I - denominação: Hospital Angelina Caron/Sociedade Hospitalar Angelina Caron
+
+II - CNPJ: 07.088.017/0001-91
+
+III - CNES: 0013633
+
+IV - endereço: Rodovia do Caqui, n° 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83430-000.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

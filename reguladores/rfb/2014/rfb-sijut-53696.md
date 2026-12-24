@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53696/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53696/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53696"
-sha256_texto: "e12a1b10edc99191b197cb13f4548d223100ecce5de01105eb81b8f01670be0c"
+sha256_texto: "d9f87fdc961a87437e00cceb0471c178851cdb8cc4e6179a03a67c18d8eb4f34"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 5, de 30 de junho de 2014
@@ -25,19 +25,34 @@ A INSPETORA-CHEFE ADJUNTA DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃO PAU
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>260.463.488-03</p>  		</td>  		<td>  			<p>SIMONE  			DOS SANTOS CARDOSO</p>  		</td>  		<td>  			<p>10314.722129/2014-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>357.440.128-00</p>  		</td>  		<td>  			<p>AMANDA  			PINHO ORA</p>  		</td>  		<td>  			<p>10314.723181/2014-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>011.045.998-99</p>  		</td>  		<td>  			<p>DORIVAL  			GALDINO DE ARAUJO</p>  		</td>  		<td>  			<p>10314.723538/2014-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>337.361.878-90</p>  		</td>  		<td>  			<p>JEFERSON  			ALEXANDRE MARQUES</p>  		</td>  		<td>  			<p>10314.723573/2014-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>165.152.038-02  			  			</p>  		</td>  		<td>  			<p>PATRICIA  			DI DIO DE SANTIS LIMA   			</p>  		</td>  		<td>  			<p>10314.723592/2014-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>286.110.168-74</p>  		</td>  		<td>  			<p>EMERSON  			ALMEIDA DA SILVA</p>  		</td>  		<td>  			<p>10314.723700/2014-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>373.543.078-31</p>  		</td>  		<td>  			<p>DIEGO  			FERREIRA ALENCAR   			</p>  		</td>  		<td>  			<p>10314.723711/2014-80</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>014.122.068-63</p>  		</td>  		<td>  			<p>CICERO  			PAULO DA SILVA</p>  		</td>  		<td>  			<p>10314.723710/2014-35</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 260.463.488-03 | SIMONE DOS SANTOS CARDOSO | 10314.722129/2014-04 |
+| 357.440.128-00 | AMANDA PINHO ORA | 10314.723181/2014-70 |
+| 011.045.998-99 | DORIVAL GALDINO DE ARAUJO | 10314.723538/2014-10 |
+| 337.361.878-90 | JEFERSON ALEXANDRE MARQUES | 10314.723573/2014-39 |
+| 165.152.038-02 | PATRICIA DI DIO DE SANTIS LIMA | 10314.723592/2014-65 |
+| 286.110.168-74 | EMERSON ALMEIDA DA SILVA | 10314.723700/2014-08 |
+| 373.543.078-31 | DIEGO FERREIRA ALENCAR | 10314.723711/2014-80 |
+| 014.122.068-63 | CICERO PAULO DA SILVA | 10314.723710/2014-35 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>050.099.558-30</p>  		</td>  		<td>  			<p>SIDNEI  			FRANCISCO DE ALMEIDA CALVO</p>  		</td>  		<td>  			<p>10314.723722/2014-60</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 050.099.558-30 | SIDNEI FRANCISCO DE ALMEIDA CALVO | 10314.723722/2014-60 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>050.099.558-30</p>  		</td>  		<td>  			<p>SIDNEI  			FRANCISCO DE ALMEIDA CALVO</p>  		</td>  		<td>  			<p>10314.723722/2014-60</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 050.099.558-30 | SIDNEI FRANCISCO DE ALMEIDA CALVO | 10314.723722/2014-60 |
 
 4\. Cancelar, no Registro de Despachantes Aduaneiros, as seguintes inscrições, em virtude de renúncia expressa dos interessados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118.693.058-68  			  			</p>  		</td>  		<td>  			<p>JOSE  			ANTONIO BUTENAS   			</p>  		</td>  		<td>  			<p>10314.723739/2014-17  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 118.693.058-68 | JOSE ANTONIO BUTENAS | 10314.723739/2014-17 |
 
 GEORGIA IBANEZ PAVARINI
 

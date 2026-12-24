@@ -25,7 +25,32 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.1.3.01.02.001</p></td><td><p>COMBUSTÍVEIS E LUBRIFICANTES</p></td><td><p>3.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.007</p></td><td><p>HORAS EXTRAS</p></td><td><p>20.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.004</p></td><td><p>GRATIFICAÇÃO DE NATAL-13º SALÁRIO</p></td><td><p>6.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.005</p></td><td><p>FÉRIAS</p></td><td><p>22.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.02.001</p></td><td><p>INSS ENTIDADE</p></td><td><p>33.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.02.002</p></td><td><p>FGTS</p></td><td><p>11.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.02.003</p></td><td><p>PIS SOBRE FOLHA DE PAGAMENTO</p></td><td><p>2.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.03.003</p></td><td><p>PLANO DE SAÚDE</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.03.004</p></td><td><p>PLANO ODONTOLÓGICO</p></td><td><p>1.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.02.002</p></td><td><p>FIDES</p></td><td><p>6.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.003</p></td><td><p>INSTALAÇÕES</p></td><td><p>10.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.01.01.007</p></td><td><p>MATERIAL PARA DIVULGAÇÃO</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.040</p></td><td><p>PUBLICAÇÕES TÉCNICAS</p></td><td><p>10.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td><td><p>10.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.02.001</p></td><td><p>COTA PARTE</p></td><td><p>50.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.033</p></td><td><p>SERVIÇOS DE ÁGUA E ESGOTO</p></td><td><p>3.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS</p></td><td></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>LOCAÇÃO DE BENS IMÓVEIS</p></td><td></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03.002</p></td><td><p>PROGRAMA DE ALIMENT. AO TRABALHADOR-PAT</p></td><td></td><td><p>22.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01.006</p></td><td><p>ABONO PECUNIÁRIO DE FÉRIAS</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>DESPESAS COM COBRANÇA</p></td><td></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01.003</p></td><td><p>GRATIFICAÇÃO POR EXERCÍCIO DE CARGOS</p></td><td></td><td><p>25.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>SERVIÇOS DE INFORMÁTICA</p></td><td></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>SERVIÇOS DE INSTRUTORES</p></td><td></td><td><p>25.000,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.1.3.01.02.001 | COMBUSTÍVEIS E LUBRIFICANTES | 3.000,00 |  |
+| 6.3.1.1.01.01.007 | HORAS EXTRAS | 20.000,00 |  |
+| 6.3.1.1.01.01.004 | GRATIFICAÇÃO DE NATAL-13º SALÁRIO | 6.000,00 |  |
+| 6.3.1.1.01.01.005 | FÉRIAS | 22.000,00 |  |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE | 33.000,00 |  |
+| 6.3.1.1.01.02.002 | FGTS | 11.000,00 |  |
+| 6.3.1.1.01.02.003 | PIS SOBRE FOLHA DE PAGAMENTO | 2.000,00 |  |
+| 6.3.1.1.01.03.003 | PLANO DE SAÚDE | 5.000,00 |  |
+| 6.3.1.1.01.03.004 | PLANO ODONTOLÓGICO | 1.000,00 |  |
+| 6.3.1.6.01.02.002 | FIDES | 6.000,00 |  |
+| 6.3.2.1.03.01.003 | INSTALAÇÕES | 10.000,00 |  |
+| 6.3.1.3.01.01.007 | MATERIAL PARA DIVULGAÇÃO | 5.000,00 |  |
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 10.000,00 |  |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA | 10.000,00 |  |
+| 6.3.1.6.01.02.001 | COTA PARTE | 50.000,00 |  |
+| 6.3.1.3.02.01.033 | SERVIÇOS DE ÁGUA E ESGOTO | 3.000,00 |  |
+| 6.3.1.3.02.01.030 | MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS |  | 30.000,00 |
+| 6.3.1.3.02.01.027 | LOCAÇÃO DE BENS IMÓVEIS |  | 30.000,00 |
+| 6.3.1.1.01.03.002 | PROGRAMA DE ALIMENT. AO TRABALHADOR-PAT |  | 22.000,00 |
+| 6.3.1.1.01.01.006 | ABONO PECUNIÁRIO DE FÉRIAS |  | 10.000,00 |
+| 6.3.1.4.01.02.002 | DESPESAS COM COBRANÇA |  | 15.000,00 |
+| 6.3.1.1.01.01.003 | GRATIFICAÇÃO POR EXERCÍCIO DE CARGOS |  | 25.000,00 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA |  | 40.000,00 |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES |  | 25.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

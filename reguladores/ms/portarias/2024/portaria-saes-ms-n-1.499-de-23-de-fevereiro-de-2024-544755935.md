@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Gestor Local do Sistema Único de
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos em Regime de Hospital Dia, o estabelecimento a seguir relacionado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>SANTO AMARO DA IMPERATRIZ</p></td>      <td rowspan="1" colspan="1"><p>2418177</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SÃO FRANCISCO DE ASSIS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>194175</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | SANTO AMARO DA IMPERATRIZ | 2418177 | HOSPITAL SÃO FRANCISCO DE ASSIS | MUNICIPAL | 05 | 194175 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no limite financeiro de média e alta complexidade-MAC do Município, conforme dispõe o inciso V do art. 7º, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação nº 2, de 28 de setembro de 2017.
 

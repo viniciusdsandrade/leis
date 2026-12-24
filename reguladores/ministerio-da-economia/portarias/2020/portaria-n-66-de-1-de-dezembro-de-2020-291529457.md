@@ -33,13 +33,18 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 XIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 119, de 11 de novembro de 2020, publicada no D.O.U. de 16 de novembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3920.20.19</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>600 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/12/2020 a 30/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3920.20.19 | Outros | 2% | 600 toneladas | 01/12/2020 a 30/11/2021 |
+|  | Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos |  |  |  |
 
 .....................................................................................
 
 LXVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 119, de 11 de novembro de 2020, publicada no D.O.U. de 16 de novembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3707.90.21</p></td>      <td rowspan="1" colspan="1"><p>À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução de documentos por processo eletrostático</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>1.700 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/12/2020 a 30/11/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3707.90.21 | À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução de documentos por processo eletrostático | 2% | 1.700 toneladas | 01/12/2020 a 30/11/2021 |
 
 .....................................................................................
 
@@ -49,13 +54,18 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 LXXIV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 119, de 11 de novembro de 2020, publicada no D.O.U. de 16 de novembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5503.30.00</p></td>      <td rowspan="1" colspan="1"><p>- Acrílicas ou modacrílicas</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>9.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/12/2020 a 30/11/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5503.30.00 | - Acrílicas ou modacrílicas | 0% | 9.000 toneladas | 01/12/2020 a 30/11/2021 |
 
 .....................................................................................
 
 CXXXV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 119, de 11 de novembro de 2020, publicada no D.O.U. de 16 de novembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.20.39</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>2.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/12/2020 a 30/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Poliacetal poliéter (PAPE), em solução aquosa</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3907.20.39 | Outros | 0% | 2.000 toneladas | 01/12/2020 a 30/11/2021 |
+|  | Ex 001 - Poliacetal poliéter (PAPE), em solução aquosa |  |  |  |
 
 .....................................................................................
 
@@ -67,7 +77,10 @@ c) será concedida inicialmente a cada empresa uma cota máxima de 400 toneladas
 
 "CLIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 119, de 11 de novembro de 2020, publicada no D.O.U. de 16 de novembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4811.90.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>6.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/12/2020 a 30/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Papéis termossensíveis, em rolos de largura igual ou superior a 400mm, mas inferior ou igual a 1.520mm, livres de Bisfenol A (BPA), com gramatura inferior ou igual a 47g/m2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 4811.90.90 | Outros | 2% | 6.000 toneladas | 01/12/2020 a 30/11/2021 |
+|  | Ex 001 - Papéis termossensíveis, em rolos de largura igual ou superior a 400mm, mas inferior ou igual a 1.520mm, livres de Bisfenol A (BPA), com gramatura inferior ou igual a 47g/m2 |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

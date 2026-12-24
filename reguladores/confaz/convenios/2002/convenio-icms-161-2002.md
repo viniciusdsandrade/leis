@@ -29,7 +29,9 @@ CONVÊNIO
 
 O item 20 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      20     </p>    </td>    <td>               <p>      Telecomunicações de São Paulo S.A. - TELESP     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      Todo o território nacional     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 20 | Telecomunicações de São Paulo S.A. - TELESP | São Paulo - SP | Todo o território nacional |
 
 **Cláusula segunda**
 

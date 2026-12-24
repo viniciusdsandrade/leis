@@ -115,14 +115,43 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Renato Volponi Lício.</p></td><td><p>CPF: 245.721.287-15.</p></td></tr><tr><td><p>Representante legal: Filipe Alves Domingues.</p></td><td><p>CPF: 068.779.441-27.</p></td></tr><tr><td><p>Responsável técnico: Gustavo Mallet Gaspar.</p></td><td><p>CPF: 360.029.548/99.</p></td></tr><tr><td><p>Contador: Alfredo Antonio Tessari Neto.</p></td><td><p>CPF: 162.979.298-58.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>58.760.560,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>14.312.490,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>2.928.450,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>76.001.500,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>53.325.200,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.988.590,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>2.928.450,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>69.242.240,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 30 de setembro de 2021 a 30 de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Renato Volponi Lício. | CPF: 245.721.287-15. |
+| Representante legal: Filipe Alves Domingues. | CPF: 068.779.441-27. |
+| Responsável técnico: Gustavo Mallet Gaspar. | CPF: 360.029.548/99. |
+| Contador: Alfredo Antonio Tessari Neto. | CPF: 162.979.298-58. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 58.760.560,00. |
+| Serviços | 14.312.490,00. |
+| Outros | 2.928.450,00. |
+| Total (1) | 76.001.500,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 53.325.200,00. |
+| Serviços | 12.988.590,00. |
+| Outros | 2.928.450,00. |
+| Total (2) | 69.242.240,00. |
+| Período de execução do projeto: De 30 de setembro de 2021 a 30 de dezembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>EDP Renováveis Brasil S.A.</p></td><td><p>CNPJ</p><p>09.334.083/0001-20.</p></td><td><p>Participação</p><p>100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>EDP Renováveis Brasil S.A. | CNPJ<br>09.334.083/0001-20. | Participação<br>100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Santa Rosa e Mundo Novo IV</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>802670</p></td><td><p>9349939</p></td></tr><tr><td><p>2</p></td><td><p>802550</p></td><td><p>9349608</p></td></tr><tr><td><p>3</p></td><td><p>802416</p></td><td><p>9349378</p></td></tr><tr><td><p>4</p></td><td><p>802296</p></td><td><p>9349142</p></td></tr><tr><td><p>5</p></td><td><p>802169</p></td><td><p>9348906</p></td></tr><tr><td><p>6</p></td><td><p>802049</p></td><td><p>9348669</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Santa Rosa e Mundo Novo IV |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 802670 | 9349939 |
+| 2 | 802550 | 9349608 |
+| 3 | 802416 | 9349378 |
+| 4 | 802296 | 9349142 |
+| 5 | 802169 | 9348906 |
+| 6 | 802049 | 9348669 |
 
 Fuso/Datum: 24S/SIRGAS2000.

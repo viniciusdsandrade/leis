@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72748/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72748/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72748"
-sha256_texto: "3ccfced4ad36f9f1b0fc95fa7b47653624e7f6b74190fd78e8e6edcaabae710d"
+sha256_texto: "62feac35c9d7d7c55a13cec46f21bc8756bd4204daad1890166ab508e15723f5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 5, de 31 de março de 2016
@@ -25,19 +25,32 @@ A ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>420.870.948-02</p>  		</td>  		<td>  			<p>WILLIAM  			VAZ CORREA</p>  		</td>  		<td>  			<p>10314.720151/2016-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>140.140.048-56</p>  		</td>  		<td>  			<p>ANDREA  			CHRISTIANO MARINOVIC</p>  		</td>  		<td>  			<p>10314.720165/2016-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>074.613.928-40</p>  		</td>  		<td>  			<p>ADEMILDE  			DA SILVA TOMAZ MARCHINI</p>  		</td>  		<td>  			<p>10314.720213/2016-47</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>173.516.558-12</p>  		</td>  		<td>  			<p>JORGE  			FABIO RODRIGUES MEDEIROS</p>  		</td>  		<td>  			<p>10314.720215/2016-36</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 420.870.948-02 | WILLIAM VAZ CORREA | 10314.720151/2016-73 |
+| 140.140.048-56 | ANDREA CHRISTIANO MARINOVIC | 10314.720165/2016-97 |
+| 074.613.928-40 | ADEMILDE DA SILVA TOMAZ MARCHINI | 10314.720213/2016-47 |
+| 173.516.558-12 | JORGE FABIO RODRIGUES MEDEIROS | 10314.720215/2016-36 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>287.652.198-99</p>  		</td>  		<td>  			<p>DOUGLAS  			PASSOS DA SILVA</p>  		</td>  		<td>  			<p>10314.728547/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>290.986.418-90</p>  		</td>  		<td>  			<p>WILLIAN  			FIORILO</p>  		</td>  		<td>  			<p>10314.720403/2016-64</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 287.652.198-99 | DOUGLAS PASSOS DA SILVA | 10314.728547/2015-88 |
+| 290.986.418-90 | WILLIAN FIORILO | 10314.720403/2016-64 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>287.652.198-99</p>  		</td>  		<td>  			<p>DOUGLAS  			PASSOS DA SILVA</p>  		</td>  		<td>  			<p>10314.728547/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>290.986.418-90</p>  		</td>  		<td>  			<p>WILLIAN  			FIORILO</p>  		</td>  		<td>  			<p>10314.720403/2016-64</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 287.652.198-99 | DOUGLAS PASSOS DA SILVA | 10314.728547/2015-88 |
+| 290.986.418-90 | WILLIAN FIORILO | 10314.720403/2016-64 |
 
 4\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, a seguinte inscrição, em virtude de renúncia expressa do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>356.388.838-86</p>  		</td>  		<td>  			<p>NORBERTO  			RIBEIRO NETO</p>  		</td>  		<td>  			<p>10314.720402/2016-10</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 356.388.838-86 | NORBERTO RIBEIRO NETO | 10314.720402/2016-10 |
 
 LUCIANA COUTO MARTINS
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55819"
-sha256_texto: "cf58e61941da6cc701ab9bc5c3dd720df522336ee9c5836e88a6f699a06af52e"
+sha256_texto: "027e91832b089085045ca8248992bfc96615e37f0646efeab2b03f1314c56cb7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 43, de 3 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Empresa  				- Nome Empresarial</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.661.389/0001-41</p>  			</td>  			<td>  				<p>ASEC  				- INDÚSTRIA E COMÉRCIO DE AUTO PEÇAS LTDA -  				ME</p>  			</td>  		</tr>  	</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 02.661.389/0001-41 | ASEC - INDÚSTRIA E COMÉRCIO DE AUTO PEÇAS LTDA - ME |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

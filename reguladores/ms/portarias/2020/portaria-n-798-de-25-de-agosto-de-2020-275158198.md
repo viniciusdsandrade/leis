@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 01 PR 07</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Evangélico Mackenzie</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Alameda Augusto Stellfeld, n° 1.908, Bairro: Birroguilho, Curitiba/PR, CEP:80.730-150.</p></td></tr></table>
+Nº do SNT: 2 11 01 PR 07
+
+I - denominação: Hospital Universitário Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Alameda Augusto Stellfeld, n° 1.908, Bairro: Birroguilho, Curitiba/PR, CEP:80.730-150.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,17 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Leon Grupenmacher, oftalmologista, CRM 12816 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Eduardo Miranda, oftalmologista, CRM 14223 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Lea Grupenmacher Iankilevich,oftalmologista, CRM 30847 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Maiara Radigonda, oftalmologista, CRM 32670 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Ana Paula Fraga Santini Canto, oftalmologista, CRM 23759 - PR.</p></td></tr></table>
+Nº do SNT: 1 11 01 PR 01
+
+I - responsável técnico: Leon Grupenmacher, oftalmologista, CRM 12816 - PR;
+
+II - membro: Eduardo Miranda, oftalmologista, CRM 14223 - PR;
+
+III - membro: Lea Grupenmacher Iankilevich,oftalmologista, CRM 30847 - PR;
+
+IV - membro: Maiara Radigonda, oftalmologista, CRM 32670 - PR;
+
+V - membro: Ana Paula Fraga Santini Canto, oftalmologista, CRM 23759 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

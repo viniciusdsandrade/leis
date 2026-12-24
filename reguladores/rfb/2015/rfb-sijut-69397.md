@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69397/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69397/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69397"
-sha256_texto: "6ba245064f7a876a2aed5ab02a3c2c22dddc9badf38d19ac9dcbba2550de6614"
+sha256_texto: "0baa9a341316e832dca41512f81a4ecc41d411cf82a9853fa4c76ea612ad9bdf"
 baixado_em: "2026-10-20"
 ---
 # Portaria Sutri nº 1566, de 10 de novembro de 2015
@@ -35,4 +35,11 @@ ANEXO ÚNICO
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Delegacia  				de Julgamento</p>  			</td>  			<td>  				<p>Ganho  				de produtividade alcançado pelos julgadores que se  				encontram em Teletrabalho - 2<del>º </del>trimestre de  				2015</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Brasília</p>  			</td>  			<td>  				<p>18,20%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Fortaleza</p>  			</td>  			<td>  				<p>(12,13%)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Rio  				de Janeiro</p>  			</td>  			<td>  				<p>0,37%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Salvador</p>  			</td>  			<td>  				<p>(25,98%)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>São  				Paulo</p>  			</td>  			<td>  				<p>22,48%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nacional</p>  			</td>  			<td>  				<p>8,39%</p>  			</td>  		</tr>  	</table>
+| Delegacia de Julgamento | Ganho de produtividade alcançado pelos julgadores que se encontram em Teletrabalho - 2~~º~~ trimestre de 2015 |
+| --- | --- |
+| Brasília | 18,20% |
+| Fortaleza | (12,13%) |
+| Rio de Janeiro | 0,37% |
+| Salvador | (25,98%) |
+| São Paulo | 22,48% |
+| Nacional | 8,39% |

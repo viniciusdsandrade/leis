@@ -31,7 +31,22 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos para filtrar ou depurar água – Depuradores de água, exceto os elétricos</p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos para filtrar ou depurar água - Filtros de barro</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>8421.39.30</p> </td> <td> <p>Concentradores de oxigênio por depuração do ar, com capacidade de saída inferior ou igual a 6 litros por minuto</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>8423.10.00</p> </td> <td> <p>Balanças para pessoas, incluídas as balanças para bebês; balanças de uso doméstico</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>8424.20.00</p> </td> <td> <p>Pistolas aerográficas e aparelhos semelhantes</p> </td> </tr><tr><td> <p>6.</p> </td> <td> <p>8424.30.10<br> 8424.30.90<br> 8424.90.90</p> </td> <td> <p>Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão</p> </td> </tr><tr><td> <p>7.</p> </td> <td> <p>8443.12.00</p> </td> <td> <p>Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas</p> </td> </tr><tr><td> <p>8.</p> </td> <td> <p>84.67</p> </td> <td> <p>Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto os produtos de uso agrícola e as furadeiras elétricas classificadas na NCM 8467.21.00</p> </td> </tr><tr><td> <p>9.</p> </td> <td> <p>8468.10.00 8468.90.10</p> </td> <td> <p>Maçaricos de uso manual e suas partes</p> </td> </tr><tr><td> <p>10.</p> </td> <td> <p>8468.20.00 8468.90.90</p> </td> <td> <p>Máquinas e aparelhos a gás e suas partes</p> </td> </tr><tr><td> <p>11.</p> </td> <td> <p>8515.1</p> </td> <td> <p>Máquinas e aparelhos para soldadura forte ou fraca</p> </td> </tr><tr><td> <p>12.</p> </td> <td> <p>8515.2</p> </td> <td> <p>Máquinas e aparelhos para soldar metais por resistência</p> </td> </tr><tr><td> <p>13.</p> </td> <td> <p>84.25</p> </td> <td> <p>Talhas, cadernais e moitões</p> </td> </tr><tr><td> <p>14.</p> </td> <td> <p>8515.90</p> </td> <td> <p>Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1. | 8421.21.00 | Aparelhos para filtrar ou depurar água – Depuradores de água, exceto os elétricos |
+| 2. | 8421.21.00 | Aparelhos para filtrar ou depurar água - Filtros de barro |
+| 3. | 8421.39.30 | Concentradores de oxigênio por depuração do ar, com capacidade de saída inferior ou igual a 6 litros por minuto |
+| 4. | 8423.10.00 | Balanças para pessoas, incluídas as balanças para bebês; balanças de uso doméstico |
+| 5. | 8424.20.00 | Pistolas aerográficas e aparelhos semelhantes |
+| 6. | 8424.30.10<br>8424.30.90<br>8424.90.90 | Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão |
+| 7. | 8443.12.00 | Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas |
+| 8. | 84.67 | Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto os produtos de uso agrícola e as furadeiras elétricas classificadas na NCM 8467.21.00 |
+| 9. | 8468.10.00 8468.90.10 | Maçaricos de uso manual e suas partes |
+| 10. | 8468.20.00 8468.90.90 | Máquinas e aparelhos a gás e suas partes |
+| 11. | 8515.1 | Máquinas e aparelhos para soldadura forte ou fraca |
+| 12. | 8515.2 | Máquinas e aparelhos para soldar metais por resistência |
+| 13. | 84.25 | Talhas, cadernais e moitões |
+| 14. | 8515.90 | Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil” |
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

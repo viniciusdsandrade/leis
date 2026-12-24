@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante do Anexo da Portaria GM/MS nº 3.673, de 29 de abril de 2024, publicada no Diário Oficial da União nº 83, de 30 de abril de 2024, Seção 1, página 222.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SAO BENTO DO UNA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE SAO BENTO DO UNA</p></td>      <td rowspan="1" colspan="1"><p>36000599688202400</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>      <td rowspan="1" colspan="1"><p>71160001</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900025</p></td>      <td rowspan="1" colspan="1"><p>3034739</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | SAO BENTO DO UNA | FUNDO MUNICIPAL DE SAUDE DE SAO BENTO DO UNA | 36000599688202400 | 500.000,00 | 71160001 | 500.000,00 | 1030251182E900025 | 3034739 | 500.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data dee sua publicação.
 

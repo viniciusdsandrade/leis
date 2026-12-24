@@ -39,8 +39,23 @@ Considerando a Portarias nº 1.568/SAS/MS, de 6 de outubro de 2017, que definira
 
 FRANCISCO DE ASSIS FIGUEIREDO
 
-<table><tr></tr><tr><td><p>ANEXO ÚNICO</p><p>CIB/SP nº 63 de 16 de outubro de 2017 e CIB/SP nº 69 de 8 de novembro de 2017 - Estado de São Paulo</p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>TETO ATUAL</p></td></tr><tr><td><p>350001</p></td><td><p>SÃO PAULO</p></td><td><p>ESTADUAL</p></td><td><p>R$ 23.159.144,40</p></td></tr><tr><td><p>350300</p></td><td><p>Aramina</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>350820</p></td><td><p>Buritizal</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>351770</p></td><td><p>Guara</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>352410</p></td><td><p>Ituverava</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 158.281,84</p></td></tr><tr><td><p>352540</p></td><td><p>Jeriquara</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>352970</p></td><td><p>Miguelópolis</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>353430</p></td><td><p>Orlândia</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>354490</p></td><td><p>Sales Oliveira</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr></table>
+| ANEXO ÚNICO<br>CIB/SP nº 63 de 16 de outubro de 2017 e CIB/SP nº 69 de 8 de novembro de 2017 - Estado de São Paulo |  |  |  |
+| --- | --- | --- | --- |
+| IBGE | MUNICIPIO | GESTÃO | TETO ATUAL |
+| 350001 | SÃO PAULO | ESTADUAL | R$ 23.159.144,40 |
+| 350300 | Aramina | MUNICIPAL | R$ - |
+| 350820 | Buritizal | MUNICIPAL | R$ - |
+| 351770 | Guara | MUNICIPAL | R$ - |
+| 352410 | Ituverava | MUNICIPAL | R$ 158.281,84 |
+| 352540 | Jeriquara | MUNICIPAL | R$ - |
+| 352970 | Miguelópolis | MUNICIPAL | R$ - |
+| 353430 | Orlândia | MUNICIPAL | R$ - |
+| 354490 | Sales Oliveira | MUNICIPAL | R$ - |
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Total</p></td></tr><tr><td><p>SP</p></td><td><p>354910</p></td><td><p>São João da Boa Vista</p></td><td><p>(75.233,66)</p></td></tr><tr><td><p>SP</p></td><td><p>353080</p></td><td><p>Mogi Mirim</p></td><td><p>75.233,66</p></td></tr><tr><td><p>Total Geral</p></td><td><p>0,00</p></td></tr></table>
+| UF | IBGE | Município | Total |
+| --- | --- | --- | --- |
+| SP | 354910 | São João da Boa Vista | (75.233,66) |
+| SP | 353080 | Mogi Mirim | 75.233,66 |
+| Total Geral | 0,00 |  |  |

@@ -29,7 +29,8 @@ CONVÊNIO
 
 Fica acrescentado o item 81 ao Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, com a seguinte redação:
 
-<table><tr><td>            <p>     81    </p>   </td>   <td>            <p>     GLOBAL VILLAGE TELECOM LTDA.    </p>   </td>   <td>            <p>     Maringá-PR    </p>   </td>   <td>            <p>     PR,  SC, RS, GO,  TO,    </p>    <p>     MT, MS, RO, AC e DF    </p>   </td>  </tr></table>
+| 81 | GLOBAL VILLAGE TELECOM LTDA. | Maringá-PR | PR, SC, RS, GO, TO,<br>MT, MS, RO, AC e DF |
+| --- | --- | --- | --- |
 
 Cláusula segunda
 

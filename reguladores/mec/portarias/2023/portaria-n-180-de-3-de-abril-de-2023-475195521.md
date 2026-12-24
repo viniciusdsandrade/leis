@@ -71,4 +71,12 @@ FERNANDA MARA DE OLIVEIRA MACEDO CARNEIRO PACOBAHYBA
 
 ## ANEXO I — Composição do Comitê de Compra Nacional - CDCN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Membro Representante</p></td>      <td rowspan="1" colspan="1"><p>Membro Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>Presidente</p></td>      <td rowspan="1" colspan="1"><p>Presidente Substituto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRAD</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a)</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a) Substituto(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIGAP</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a)</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a) Substituto(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRAE</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a)</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a) Substituto(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRTI</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a)</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a) Substituto(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIGEF</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a)</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a) Substituto(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIFIN</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a)</p></td>      <td rowspan="1" colspan="1"><p>Diretor(a) Substituto(a)</p></td>     </tr>    </tbody>   </table>
+| Unidade | Membro Representante | Membro Suplente |
+| --- | --- | --- |
+| Presidência | Presidente | Presidente Substituto |
+| DIRAD | Diretor(a) | Diretor(a) Substituto(a) |
+| DIGAP | Diretor(a) | Diretor(a) Substituto(a) |
+| DIRAE | Diretor(a) | Diretor(a) Substituto(a) |
+| DIRTI | Diretor(a) | Diretor(a) Substituto(a) |
+| DIGEF | Diretor(a) | Diretor(a) Substituto(a) |
+| DIFIN | Diretor(a) | Diretor(a) Substituto(a) |

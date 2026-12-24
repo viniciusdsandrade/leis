@@ -21,7 +21,14 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MINAS GERA
 
 Art 1º Revogar as portarias listadas abaixo, que tratam de prorrogação de validade dos editais do IFMG:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>PUBLICAÇÃO NO DOU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>690 de 4/10/2021</p></td>      <td rowspan="1" colspan="1"><p>Edição 195 página 28 de 15/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>736 de 05/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Edição 209 página 34 de 08/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>792 de 30/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Edição 227 página 135 de 03/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>811 de 09/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Edição 232 página 66 de 10/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>833 de 14/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Edição 235 página 108 de 15/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>133 de 01/02/2022</p></td>      <td rowspan="1" colspan="1"><p>Edição 24 página 56 de 03/02/2022</p></td>     </tr>    </tbody>   </table>
+| PORTARIA | PUBLICAÇÃO NO DOU |
+| --- | --- |
+| 690 de 4/10/2021 | Edição 195 página 28 de 15/10/2021 |
+| 736 de 05/11/2021 | Edição 209 página 34 de 08/11/2021 |
+| 792 de 30/11/2021 | Edição 227 página 135 de 03/12/2021 |
+| 811 de 09/12/2021 | Edição 232 página 66 de 10/12/2021 |
+| 833 de 14/12/2021 | Edição 235 página 108 de 15/12/2021 |
+| 133 de 01/02/2022 | Edição 24 página 56 de 03/02/2022 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

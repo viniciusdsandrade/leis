@@ -31,15 +31,25 @@ Os percentuais constantes nas tabelas I, II e III do Anexo Único ao Convênio I
 
 TABELA I
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td>            <p>     Álcool Hidratado    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     28,07%    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+| Unidades Federadas | Gasolina Automotiva e Álcool Anidro | Álcool Hidratado |
+| --- | --- | --- |
+| Mato Grosso do Sul | 28,07% | - |
 
 TABELA II
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td colspan="2">            <p>     Álcool Hidratado    </p>   </td>   <td>            <p>     Gasolina Automotiva e    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>   <td>            <p>     Álcool Anidro    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     70,76%    </p>   </td>  </tr></table>
+<table>
+<tr><td>Unidades Federadas</td><td colspan="2">Álcool Hidratado</td><td>Gasolina Automotiva e</td></tr>
+<tr><td></td><td>Alíquota 7%</td><td>Alíquota 12%</td><td>Álcool Anidro</td></tr>
+<tr><td>Mato Grosso do Sul</td><td>-</td><td>-</td><td>70,76%</td></tr>
+</table>
 
 TABELA III
 
-<table><tr><td>        </td>   <td colspan="2">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Operações Internas    </p>   </td>   <td>            <p>     Operações Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     122,01%    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td>Unidades Federadas</td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>Mato Grosso do Sul</td><td>-</td><td>122,01%</td></tr>
+</table>
 
 Cláusula segunda
 

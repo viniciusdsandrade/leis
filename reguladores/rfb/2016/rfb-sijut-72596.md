@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72596"
-sha256_texto: "57f1efb7fdea1538584f0057dda3fc46204a687fe8fc47e90baa8c3a70bea8c4"
+sha256_texto: "378196e21a0216b58e8d2c6c6a027353d055dd726788e78f0012d5794d4189cb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 12, de 28 de março de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 Art. 1~~º~~ Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº   			REGISTRO (CPF):</p>  		</td>  		<td>  			<p>NOME:</p>  		</td>  		<td>  			<p>Nº  			PROCESSO:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>128.983.726-09</p>  		</td>  		<td>  			<p>TATIANA  			HONORIO PEREIRA</p>  		</td>  		<td>  			<p>10660.720252/2016-12</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 128.983.726-09 | TATIANA HONORIO PEREIRA | 10660.720252/2016-12 |
 
 LUIZ GONZAGA VENTURA LEITE JUNIOR
 

@@ -33,10 +33,24 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, REFERENTES AO PERÍODO DAS COMPETÊNCIAS DO SISTEMA DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE (SCNES) DE JUNHO DE 2021 A JUNHO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314587</p></td>      <td rowspan="1" colspan="1"><p>ORIZÂNIA</p></td>      <td rowspan="1" colspan="1"><p>7484127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352940</p></td>      <td rowspan="1" colspan="1"><p>MAUÁ</p></td>      <td rowspan="1" colspan="1"><p>7517580</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352940</p></td>      <td rowspan="1" colspan="1"><p>MAUÁ</p></td>      <td rowspan="1" colspan="1"><p>7492162</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>3 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>MG</td><td>314587</td><td>ORIZÂNIA</td><td>7484127</td></tr>
+<tr><td>SP</td><td>352940</td><td>MAUÁ</td><td>7517580</td></tr>
+<tr><td>SP</td><td>352940</td><td>MAUÁ</td><td>7492162</td></tr>
+<tr><td colspan="2">TOTAL</td><td colspan="2">3 POLOS</td></tr>
+</table>
 
 ## ANEXO II
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, REFERENTES AO PERÍODO DAS COMPETÊNCIAS DO SISTEMA DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE (SCNES) DE JULHO DE 2021 A JULHO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430613</p></td>      <td rowspan="1" colspan="1"><p>CRUZALTENSE</p></td>      <td rowspan="1" colspan="1"><p>7985738</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420810</p></td>      <td rowspan="1" colspan="1"><p>ITAIÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>7366566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>353550</p></td>      <td rowspan="1" colspan="1"><p>PARAGUAÇU PAULISTA</p></td>      <td rowspan="1" colspan="1"><p>7935099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>3 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>RS</td><td>430613</td><td>CRUZALTENSE</td><td>7985738</td></tr>
+<tr><td>SC</td><td>420810</td><td>ITAIÓPOLIS</td><td>7366566</td></tr>
+<tr><td>SP</td><td>353550</td><td>PARAGUAÇU PAULISTA</td><td>7935099</td></tr>
+<tr><td colspan="2">TOTAL</td><td colspan="2">3 POLOS</td></tr>
+</table>

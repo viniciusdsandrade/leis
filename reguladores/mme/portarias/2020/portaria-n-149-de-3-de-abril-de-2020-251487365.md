@@ -157,14 +157,39 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Eugenio Pacelli Mendonça Dupin</p></td><td><p>CPF: 486.116.706-04</p></td></tr><tr><td><p>Representante legal: Sergio Armando Benevides Filho</p></td><td><p>CPF: 492.446.203-91</p></td></tr><tr><td><p>Responsável técnico: Paulo Henrique Valente Campos</p></td><td><p>CPF: 015.324.331-74</p></td></tr><tr><td><p>Contador: Eugenio Pacelli Mendonça Dupin</p></td><td><p>CPF: 486.116.706-04</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>28.022.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>4.872.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>706.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>33.600.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>25.435.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>4.738.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>706.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>30.879.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2024 a 1º de janeiro de 2025.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Eugenio Pacelli Mendonça Dupin | CPF: 486.116.706-04 |
+| Representante legal: Sergio Armando Benevides Filho | CPF: 492.446.203-91 |
+| Responsável técnico: Paulo Henrique Valente Campos | CPF: 015.324.331-74 |
+| Contador: Eugenio Pacelli Mendonça Dupin | CPF: 486.116.706-04 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 28.022.000,00 |
+| Serviços | 4.872.000,00 |
+| Outros | 706.000,00 |
+| Total (1) | 33.600.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 25.435.000,00 |
+| Serviços | 4.738.000,00 |
+| Outros | 706.000,00 |
+| Total (2) | 30.879.000,00 |
+| Período de execução do projeto: De 1º de janeiro de 2024 a 1º de janeiro de 2025. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Ventos de Santa Léia Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>17.875.381/0001-55</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Ventos de Santa Léia Energias Renováveis S.A. | CNPJ<br>17.875.381/0001-55 | Participação<br>100% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Leia 14</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>821.095</p></td><td><p>9.360.916</p></td></tr><tr><td><p>2</p></td><td><p>821.293</p></td><td><p>9.361.239</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Leia 14 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 821.095 | 9.360.916 |
+| 2 | 821.293 | 9.361.239 |
 
 Fuso/Datum: 24S/SIRGAS2000.

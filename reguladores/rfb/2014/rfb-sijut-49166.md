@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49166/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49166/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49166"
-sha256_texto: "3b18d131b8ae608c1b8ae0833b54cd5acb8f54fdd7a01aa0e7e175027d29050f"
+sha256_texto: "ad2a25a9eab70e12abcd684ff2286cff29ec91e5e5917ca3a507c7da92899d13"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 1, de 10 de janeiro de 2014
@@ -25,11 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Incluídas no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>VANDERSON ANTONIO MORAES    AMBROSIO </p>    </td>    <td>    <p>000.236.460-39 </p>    </td>    <td>    <p>11065.722865/2013-15 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VANDERSON ANTONIO MORAES AMBROSIO | 000.236.460-39 | 11065.722865/2013-15 |
 
 **Art. 2º** Cancelada a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>VANDERSON ANTONIO MORAES    AMBROSIO </p>    </td>    <td>    <p>000.236.460-39 </p>    </td>    <td>    <p>11065.722865/2013-15 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VANDERSON ANTONIO MORAES AMBROSIO | 000.236.460-39 | 11065.722865/2013-15 |
 
 **Art. 3º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

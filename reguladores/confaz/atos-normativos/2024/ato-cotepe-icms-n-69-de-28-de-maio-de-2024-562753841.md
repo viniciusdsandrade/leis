@@ -25,7 +25,9 @@ O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polític
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1</p></td>      <td rowspan="1" colspan="1"><p>SubGT Layout DFe</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor matérias relacionadas à criação de campos para emissão nos Documentos Fiscais Eletrônicos de informações referentes ao IBS e CBS.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 2.1 | SubGT Layout DFe | Debater, promover estudos e propor matérias relacionadas à criação de campos para emissão nos Documentos Fiscais Eletrônicos de informações referentes ao IBS e CBS. |
 
 ".
 

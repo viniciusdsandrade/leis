@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53338/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53338/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53338"
-sha256_texto: "512c368d37aa8ad85e50808f40a59359d4c3caff89fd15dd415f782273e162de"
+sha256_texto: "cc2f7134b26647a9bdc923613c9b93d3ea1ad81e6ef62cba4ad20f1f49e5ba10"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 29, de 22 de maio de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA/SC, no uso da competência c
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DAIANE  			LOCATELLI</p>  		</td>  		<td>  			<p>058.050.979-66</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| DAIANE LOCATELLI | 058.050.979-66 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

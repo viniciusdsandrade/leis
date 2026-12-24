@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4037/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4037/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4037"
-sha256_texto: "3ccf7da606ad5eed74c4b467f6de0da835e202fc3f279c4c039952dfead42bd9"
+sha256_texto: "e2e2c89e50d4c010cb98a6428399853f2775ceabb3be3ce302ee810d79b259a5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 21, de 15 de outubro de 2010
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: FORD TRANSIT Versão: 350L BUS Capacidade de transporte: 14 (quatorze) pessoas sentadas, incluindo o condutor Tipo de ignição: por compressão (diesel) Cilindradas: 2.402 cm³ Marca: Ford Motor Company Fabricante: Ford Motor Company Ano/modelo: 2010/2011
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: FORD TRANSIT<br>     Versão: 350L BUS<br>    Capacidade de transporte: 14 (quatorze) pessoas sentadas, incluindo o    condutor<br>    Tipo de ignição: por compressão (diesel)<br>    Cilindradas: 2.402 cm³ <br>    Marca: Ford Motor Company<br>    Fabricante: Ford Motor Company<br>     Ano/modelo: 2010/2011 </p>    </td>    </tr>  </tbody></table>
+Nome do veículo: FORD TRANSIT
+
+Versão: 350L BUS
+
+Capacidade de transporte: 14 (quatorze) pessoas sentadas, incluindo o condutor
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.402 cm³
+
+Marca: Ford Motor Company
+
+Fabricante: Ford Motor Company
+
+Ano/modelo: 2010/2011

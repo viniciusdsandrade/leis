@@ -41,7 +41,11 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 22 PE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Monique Lima Martins Sampaio, cancerologista pediátrica, CRM 13843 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruna Accioly Souto, pediatra, CRM 22526 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 22 PE 02
+
+I - responsável técnico: Monique Lima Martins Sampaio, cancerologista pediátrica, CRM 13843 - PE;
+
+II - membro: Bruna Accioly Souto, pediatra, CRM 22526 - PE.
 
 **Art. 2º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

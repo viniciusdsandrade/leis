@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 153 - O Secretário Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso de suas atribuições que lhe são conferidas pelo inciso IX doart. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 doAto COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresafabricante - convertedora a seguir identificada para fabricação debobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:**
 
-<table><tr><td>    <p>           DENOMINAÇÃO      </p><p></p>            </td>   <td>    <p>           ENDEREÇO      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           INSC. ESTADUAL      </p><p></p>            </td>  </tr><tr><td>    <p>           VITOPEL – COMÉRCIO E  INDÚSTRIA DE EMBALAGENS LTDA – ME      </p><p></p>            </td>   <td>    <p>           Rua 15,  SN, Qd 45, Lt 18, Novo Jardim Oriente, Valparaíso de Goiás, GO.      </p><p></p>            </td>   <td>    <p>           11.032.768/0001-63      </p><p></p>            </td>   <td>    <p>           10.452.585-1      </p><p></p>            </td>  </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| VITOPEL – COMÉRCIO E INDÚSTRIA DE EMBALAGENS LTDA – ME | Rua 15, SN, Qd 45, Lt 18, Novo Jardim Oriente, Valparaíso de Goiás, GO. | 11.032.768/0001-63 | 10.452.585-1 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

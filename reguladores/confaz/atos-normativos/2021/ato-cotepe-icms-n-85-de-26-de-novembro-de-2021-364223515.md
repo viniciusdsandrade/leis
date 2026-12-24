@@ -23,7 +23,11 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** Os itens 153, 154 e 155 do Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, passam a vigorar com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>153</p></td>      <td rowspan="1" colspan="1"><p>COZANI RJ INFRAESTRUTURA E REDES DE TELECOMUNICAÇÕES S.A.</p></td>      <td rowspan="1" colspan="1"><p>36.012.579/0001-50</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MT, MS, PA, PI, PR, RJ, RN, RO, RR, RS, SC, SE e SP, TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>154</p></td>      <td rowspan="1" colspan="1"><p>JONAVA RJ INFRAESTRUTURA E REDES DE TELECOMUNICAÇÕES S.A.</p></td>      <td rowspan="1" colspan="1"><p>37.185.266/0001-66</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MT, MS, PA, PI, PR, RJ, RN, RO, RR, RS, SC, SE e SP, TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>155</p></td>      <td rowspan="1" colspan="1"><p>GARLIAVA RJ INFRAESTRUTURA E REDES DE TELECOMUNICAÇÕES S.A.</p></td>      <td rowspan="1" colspan="1"><p>37.178.485/0001-18</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MT, MS, PA, PI, PR, RJ, RN, RO, RR, RS, SC, SE e SP, TO</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 153 | COZANI RJ INFRAESTRUTURA E REDES DE TELECOMUNICAÇÕES S.A. | 36.012.579/0001-50 | Rio de Janeiro - RJ | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MT, MS, PA, PI, PR, RJ, RN, RO, RR, RS, SC, SE e SP, TO |
+| 154 | JONAVA RJ INFRAESTRUTURA E REDES DE TELECOMUNICAÇÕES S.A. | 37.185.266/0001-66 | Rio de Janeiro - RJ | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MT, MS, PA, PI, PR, RJ, RN, RO, RR, RS, SC, SE e SP, TO |
+| 155 | GARLIAVA RJ INFRAESTRUTURA E REDES DE TELECOMUNICAÇÕES S.A. | 37.178.485/0001-18 | Rio de Janeiro - RJ | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MT, MS, PA, PI, PR, RJ, RN, RO, RR, RS, SC, SE e SP, TO |
 
 **Art. 2º** Os dispositivos a seguir indicados ficam acrescidos ao Ato COTEPE/ICMS nº 13/13 com as seguintes redações:
 
@@ -33,7 +37,9 @@ I - o § 8º ao art. 1º:
 
 II - o item 156 ao Anexo Único:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>156</p></td>      <td rowspan="1" colspan="1"><p>101TELECOM SERVIÇOS DE COMUNICAÇÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>31.063.800/0001-85</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 156 | 101TELECOM SERVIÇOS DE COMUNICAÇÃO LTDA | 31.063.800/0001-85 | São Paulo - SP | SP |
 
 **Art. 3º** Os itens 2, 65, e 139 do Anexo Único do Ato COTEPE/ICMS nº 13/13 ficam revogados.
 

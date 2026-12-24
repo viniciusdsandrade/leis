@@ -33,4 +33,42 @@ ANTÔNIO LEITE DOS SANTOS FILHO
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS INFERIORES A DECRETO REVOGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2002</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 1/DG, de 07/06/2002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2002</p></td>      <td rowspan="1" colspan="1"><p>Resolução 3/CA/DNIT, de 09/07/2002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2003</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 12/DG, de 03/10/2003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2003</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 9/DG, de 22/07/2003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2004</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 2/DG, de 14/06/2004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2004</p></td>      <td rowspan="1" colspan="1"><p>Resolução 7/DIREX, de 22/06/2004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2004</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 5/DG, de 01/09/2004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2004</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 6/DG, de 06/09/2004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2005</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 2/DG, de 15/03/2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2005</p></td>      <td rowspan="1" colspan="1"><p>Instrução de serviço 04/DG, de 29/06/2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 5/DG, de 30/05/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 6/DG, de 01/06/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2008</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 11/DG, de 16/07/2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2009</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 136, de 12/02/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2009</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 5/DG, de 14/05/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2009</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Serviço 003/DG, de 30/12/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2011</p></td>      <td rowspan="1" colspan="1"><p>Resolução 1/DIRCOLEG, de 15/07/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2011</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 39/DIREX, de 17/10/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2012</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 6/DG, de 23/03/2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2012</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 12/DG, de 20/11/2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2015</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 29/DIREX, de 18/09/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2015</p></td>      <td rowspan="1" colspan="1"><p>Resolução 23/CA/DNIT, de 16/06/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Resolução 2/DG, de 25/02/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando 598 /2017/DIREX/DNIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 60/2017/DIREX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 687/DIREX, de 16/03/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 746/2018/DIREX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 951/DIREX, de 12/04/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Despacho 28/COLEG, de 21/02/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 2207/DIREX, de 12/07/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Relato 28/DIREX, de 20/02/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 1451/2017/ASSAD/GAB-DG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando 1942/2018/DIREX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular 1175/2019/AJEX/DIREX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Resolução 33/CA/DNIT, de 13/05/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Resolução 34/CA/DNIT, de 13/05/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Resolução 37/CA/DNIT, de 05/03/2020</p></td>     </tr>    </tbody>   </table>
+| Ano | Normativo |
+| --- | --- |
+| 2002 | Instrução de Serviço 1/DG, de 07/06/2002 |
+| 2002 | Resolução 3/CA/DNIT, de 09/07/2002 |
+| 2003 | Instrução de Serviço 12/DG, de 03/10/2003 |
+| 2003 | Instrução de Serviço 9/DG, de 22/07/2003 |
+| 2004 | Instrução de Serviço 2/DG, de 14/06/2004 |
+| 2004 | Resolução 7/DIREX, de 22/06/2004 |
+| 2004 | Instrução de Serviço 5/DG, de 01/09/2004 |
+| 2004 | Instrução de Serviço 6/DG, de 06/09/2004 |
+| 2005 | Instrução de Serviço 2/DG, de 15/03/2005 |
+| 2005 | Instrução de serviço 04/DG, de 29/06/2005 |
+| 2006 | Instrução de Serviço 5/DG, de 30/05/2006 |
+| 2006 | Instrução de Serviço 6/DG, de 01/06/2006 |
+| 2008 | Instrução de Serviço 11/DG, de 16/07/2008 |
+| 2009 | Portaria nº 136, de 12/02/2009 |
+| 2009 | Instrução de Serviço 5/DG, de 14/05/2009 |
+| 2009 | Ordem de Serviço 003/DG, de 30/12/2009 |
+| 2011 | Resolução 1/DIRCOLEG, de 15/07/2011 |
+| 2011 | Memorando-Circular 39/DIREX, de 17/10/2011 |
+| 2012 | Instrução de Serviço 6/DG, de 23/03/2012 |
+| 2012 | Instrução de Serviço nº 12/DG, de 20/11/2012 |
+| 2015 | Memorando-Circular 29/DIREX, de 18/09/2015 |
+| 2015 | Resolução 23/CA/DNIT, de 16/06/2015 |
+| 2016 | Resolução 2/DG, de 25/02/2016 |
+| 2017 | Memorando 598 /2017/DIREX/DNIT |
+| 2017 | Memorando-Circular 60/2017/DIREX |
+| 2018 | Memorando-Circular 687/DIREX, de 16/03/2018 |
+| 2018 | Memorando-Circular 746/2018/DIREX |
+| 2018 | Memorando-Circular 951/DIREX, de 12/04/2018 |
+| 2018 | Despacho 28/COLEG, de 21/02/2018 |
+| 2018 | Memorando-Circular 2207/DIREX, de 12/07/2018 |
+| 2018 | Relato 28/DIREX, de 20/02/2018 |
+| 2017 | Memorando-Circular 1451/2017/ASSAD/GAB-DG |
+| 2018 | Memorando 1942/2018/DIREX |
+| 2019 | Ofício-Circular 1175/2019/AJEX/DIREX |
+| 2019 | Resolução 33/CA/DNIT, de 13/05/2019 |
+| 2019 | Resolução 34/CA/DNIT, de 13/05/2019 |
+| 2020 | Resolução 37/CA/DNIT, de 05/03/2020 |

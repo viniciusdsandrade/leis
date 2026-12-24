@@ -25,7 +25,11 @@ O SUPERINTENDENTE DE TRANSPORTE FERROVIÁRIO DA AGÊNCIA NACIONAL DE TRANSPORTES
 
 Rumo Malha Central S/A - RMC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTT</p></td>      <td rowspan="1" colspan="1"><p>Luiz Carlos Alexandrino de Lima</p></td>      <td rowspan="1" colspan="1"><p>Jorge Carlos Chaves de Lyra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia</p></td>      <td rowspan="1" colspan="1"><p>Cassia Regina Malacarne Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Ticiano Augusto Callai Bragatto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário</p></td>      <td rowspan="1" colspan="1"><p>Daniel Furlan Amaral</p></td>      <td rowspan="1" colspan="1"><p>Bernardo José Figueiredo Gonçalves de Oliveira</p></td>     </tr>    </tbody>   </table>
+| Representante | Titular | Suplente |
+| --- | --- | --- |
+| ANTT | Luiz Carlos Alexandrino de Lima | Jorge Carlos Chaves de Lyra |
+| Ferrovia | Cassia Regina Malacarne Oliveira | Ticiano Augusto Callai Bragatto |
+| Usuário | Daniel Furlan Amaral | Bernardo José Figueiredo Gonçalves de Oliveira |
 
 [...]" (NR)
 

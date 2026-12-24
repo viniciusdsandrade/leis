@@ -35,4 +35,27 @@ Rodrigo Sergio Dias
 
 ## ANEXO I — MUNICÍPIOS SELECIONADOS NO ESTADO DO TOCANTINS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Ordem</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>Nota</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1º</p> 			</td> 			<td> 			<p>Figueirópolis</p> 			</td> 			<td> 			<p>5,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2º</p> 			</td> 			<td> 			<p>São Sebastião do Tocantins</p> 			</td> 			<td> 			<p>5,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3º</p> 			</td> 			<td> 			<p>Araguatins</p> 			</td> 			<td> 			<p>4,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4º</p> 			</td> 			<td> 			<p>Campos Lindos</p> 			</td> 			<td> 			<p>4,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5º</p> 			</td> 			<td> 			<p>Goiatins</p> 			</td> 			<td> 			<p>4,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6º</p> 			</td> 			<td> 			<p>Pedro Afonso</p> 			</td> 			<td> 			<p>4,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7º</p> 			</td> 			<td> 			<p>Conceição do Tocantins</p> 			</td> 			<td> 			<p>4,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8º</p> 			</td> 			<td> 			<p>Sítio Novo do Tocantins</p> 			</td> 			<td> 			<p>4,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9º</p> 			</td> 			<td> 			<p>São Miguel do Tocantins</p> 			</td> 			<td> 			<p>4,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10º</p> 			</td> 			<td> 			<p>Almas</p> 			</td> 			<td> 			<p>4,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11º</p> 			</td> 			<td> 			<p>Darcinópolis</p> 			</td> 			<td> 			<p>4,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12º</p> 			</td> 			<td> 			<p>Filadélfia</p> 			</td> 			<td> 			<p>4,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13º</p> 			</td> 			<td> 			<p>Itacajá</p> 			</td> 			<td> 			<p>4,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14º</p> 			</td> 			<td> 			<p>Lavanderia</p> 			</td> 			<td> 			<p>4,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15º</p> 			</td> 			<td> 			<p>Augustinópolis</p> 			</td> 			<td> 			<p>4,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16º</p> 			</td> 			<td> 			<p>Cachoeirinha</p> 			</td> 			<td> 			<p>4,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17º</p> 			</td> 			<td> 			<p>Palmeiras do Tocantins</p> 			</td> 			<td> 			<p>4,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18º</p> 			</td> 			<td> 			<p>Carrasco Bonito</p> 			</td> 			<td> 			<p>4,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19º</p> 			</td> 			<td> 			<p>Rio Sono</p> 			</td> 			<td> 			<p>4,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20º</p> 			</td> 			<td> 			<p>Nazaré</p> 			</td> 			<td> 			<p>4,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21º</p> 			</td> 			<td> 			<p>Chapada de Areia</p> 			</td> 			<td> 			<p>3,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22º</p> 			</td> 			<td> 			<p>Cólmeia</p> 			</td> 			<td> 			<p>3,73</p> 			</td> 		</tr> 	</tbody> </table>
+| Ordem | Município | Nota |
+| --- | --- | --- |
+| 1º | Figueirópolis | 5,72 |
+| 2º | São Sebastião do Tocantins | 5,26 |
+| 3º | Araguatins | 4,93 |
+| 4º | Campos Lindos | 4,88 |
+| 5º | Goiatins | 4,84 |
+| 6º | Pedro Afonso | 4,81 |
+| 7º | Conceição do Tocantins | 4,76 |
+| 8º | Sítio Novo do Tocantins | 4,75 |
+| 9º | São Miguel do Tocantins | 4,74 |
+| 10º | Almas | 4,73 |
+| 11º | Darcinópolis | 4,69 |
+| 12º | Filadélfia | 4,68 |
+| 13º | Itacajá | 4,64 |
+| 14º | Lavanderia | 4,61 |
+| 15º | Augustinópolis | 4,57 |
+| 16º | Cachoeirinha | 4,50 |
+| 17º | Palmeiras do Tocantins | 4,37 |
+| 18º | Carrasco Bonito | 4,27 |
+| 19º | Rio Sono | 4,23 |
+| 20º | Nazaré | 4,17 |
+| 21º | Chapada de Areia | 3,88 |
+| 22º | Cólmeia | 3,73 |

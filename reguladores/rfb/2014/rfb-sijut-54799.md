@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54799/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54799/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54799"
-sha256_texto: "9c82d53eafa585f0e044756e952d859721330db550f97d982d774c352a1d75cb"
+sha256_texto: "ef588ec4c4438826316a5423245df01e085dafa791411b3777c0fdddbd4d9367"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 7, de 4 de agosto de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>74.111.204/0001-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>83.453.647/0001-04</p>  		</td>  	</tr>  </table>
+74.111.204/0001-36
+
+83.453.647/0001-04

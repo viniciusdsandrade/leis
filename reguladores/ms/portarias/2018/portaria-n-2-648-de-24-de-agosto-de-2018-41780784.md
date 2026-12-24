@@ -43,7 +43,9 @@ Considerando a necessidade de acelerar a estruturação e a consolidação da re
 
 **Art. 1º** Fica habilitado o Serviço Residencial Terapêutico - SRT no Município relacionado, para realizar os Procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, conforme Portaria nº 857/SAS/MS, de 22 de agosto de 2012:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão do Serviço</p></td><td><p>Tipo</p></td><td><p>Código</p></td><td><p>SAIPS</p></td><td><p>Nº de Moradores</p></td><td><p>Valor Mensal</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>355030</p></td><td><p>2067811</p></td><td><p>46.392.130.0003-80</p></td><td><p>Municipal</p></td><td><p>SRT I</p></td><td><p>82.26</p></td><td><p>12768</p></td><td><p>8</p></td><td><p>R$ 8.000,00</p></td><td><p>R$ 96.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | CNPJ | Gestão do Serviço | Tipo | Código | SAIPS | Nº de Moradores | Valor Mensal | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São Paulo | 355030 | 2067811 | 46.392.130.0003-80 | Municipal | SRT I | 82.26 | 12768 | 8 | R$ 8.000,00 | R$ 96.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 96.000,00 (noventa e seis mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado e Município de São Paulo.
 

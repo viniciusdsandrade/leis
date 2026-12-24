@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43066/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43066/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43066"
-sha256_texto: "722440e7b52a6a9e2dd40537410eb92dbfea5cca6d22a75c9ee1bedc675c81d0"
+sha256_texto: "f0c3edfb0de64ec32baf7698c02001c442f44a6b3374746416e0f8aec6a599f8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 139, de 17 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>CPF Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Nº do Processo</p>    </td>   </tr>   <tr>    <td>    <p>035.340.930-89</p>    </td>    <td>    <p><strong>ANDRESSA PIRES HAAS</strong></p>    </td>    <td>    <p>11020-721.780/2013-36</p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do Processo |
+| --- | --- | --- |
+| 035.340.930-89 | **ANDRESSA PIRES HAAS** | 11020-721.780/2013-36 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

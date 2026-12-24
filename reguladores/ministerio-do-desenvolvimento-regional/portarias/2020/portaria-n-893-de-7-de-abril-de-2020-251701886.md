@@ -21,7 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>RS</p></td><td><p>Alto Alegre</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3137</p></td><td><p>09/03/2020</p></td><td><p>59051.008358/2020-80</p></td></tr><tr><td><p>RS</p></td><td><p>Arroio do Meio</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.538</p></td><td><p>10/01/2020</p></td><td><p>59051.008354/2020-00</p></td></tr><tr><td><p>RS</p></td><td><p>Arroio do Padre</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.040</p></td><td><p>04/03/2020</p></td><td><p>59051.008098/2020-42</p></td></tr><tr><td><p>RS</p></td><td><p>Charrua</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.684</p></td><td><p>18/03/2020</p></td><td><p>59051.008348/2020-44</p></td></tr><tr><td><p>RS</p></td><td><p>Cruzaltense</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.072</p></td><td><p>24/03/2020</p></td><td><p>59051.008357/2020-35</p></td></tr><tr><td><p>RS</p></td><td><p>Ipê</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.292</p></td><td><p>16/03/2020</p></td><td><p>59051.008374/2020-72</p></td></tr><tr><td><p>RS</p></td><td><p>São João da Urtiga</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2107</p></td><td><p>19/03/2020</p></td><td><p>59051.008294/2020-17</p></td></tr><tr><td><p>SE</p></td><td><p>Gararu</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>328</p></td><td><p>17/03/2020</p></td><td><p>59051.008372/2020-83</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Alto Alegre | Estiagem - 1.4.1.1.0 | 3137 | 09/03/2020 | 59051.008358/2020-80 |
+| RS | Arroio do Meio | Estiagem - 1.4.1.1.0 | 2.538 | 10/01/2020 | 59051.008354/2020-00 |
+| RS | Arroio do Padre | Estiagem - 1.4.1.1.0 | 3.040 | 04/03/2020 | 59051.008098/2020-42 |
+| RS | Charrua | Estiagem - 1.4.1.1.0 | 1.684 | 18/03/2020 | 59051.008348/2020-44 |
+| RS | Cruzaltense | Estiagem - 1.4.1.1.0 | 1.072 | 24/03/2020 | 59051.008357/2020-35 |
+| RS | Ipê | Estiagem - 1.4.1.1.0 | 1.292 | 16/03/2020 | 59051.008374/2020-72 |
+| RS | São João da Urtiga | Estiagem - 1.4.1.1.0 | 2107 | 19/03/2020 | 59051.008294/2020-17 |
+| SE | Gararu | Seca - 1.4.1.2.0 | 328 | 17/03/2020 | 59051.008372/2020-83 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -55,4 +55,11 @@ NÍSIA TRINDADE LIMA
 
 Identificações Nacionais de Equipe - INE por município referente às equipes Multiprofissionais - eMulti para fins da transferência dos incentivos de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510665</p></td>      <td rowspan="1" colspan="1"><p>PONTAL DO ARAGUAIA</p></td>      <td rowspan="1" colspan="1"><p>0002435322</p></td>      <td rowspan="1" colspan="1"><p>eMulti Estratégica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260170</p></td>      <td rowspan="1" colspan="1"><p>BELO JARDIM</p></td>      <td rowspan="1" colspan="1"><p>0001487825</p></td>      <td rowspan="1" colspan="1"><p>eMulti Ampliada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>241200</p></td>      <td rowspan="1" colspan="1"><p>SÃO GONÇALO DO AMARANTE</p></td>      <td rowspan="1" colspan="1"><p>0002374021</p></td>      <td rowspan="1" colspan="1"><p>eMulti Ampliada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3 Municípios</p></td>      <td rowspan="1" colspan="2"><p>3 eMulti</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td></tr>
+<tr><td>MT</td><td>510665</td><td>PONTAL DO ARAGUAIA</td><td>0002435322</td><td>eMulti Estratégica</td></tr>
+<tr><td>PE</td><td>260170</td><td>BELO JARDIM</td><td>0001487825</td><td>eMulti Ampliada</td></tr>
+<tr><td>RN</td><td>241200</td><td>SÃO GONÇALO DO AMARANTE</td><td>0002374021</td><td>eMulti Ampliada</td></tr>
+<tr><td colspan="3">3 Municípios</td><td colspan="2">3 eMulti</td></tr>
+</table>

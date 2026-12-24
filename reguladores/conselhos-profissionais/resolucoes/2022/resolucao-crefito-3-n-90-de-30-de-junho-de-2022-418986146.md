@@ -31,13 +31,49 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.010 - Serviços Extraordinários</p></td>      <td rowspan="1" colspan="1"><p>R$17.764,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.01 - BENEFICIOS A PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.01.005 - Vale Alimentação</p></td>      <td rowspan="1" colspan="1"><p>R$22.880,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.004 - SERVIÇOS TERCEIROS - PESSOA FÍSICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.004.001 - Remuneração de Serviços Pessoais</p></td>      <td rowspan="1" colspan="1"><p>R$24.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.004.002 - INSS - Autônomos</p></td>      <td rowspan="1" colspan="1"><p>R$4.160,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.009 - DESPESA COM LOCOMOÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.009.005 - Pedágios</p></td>      <td rowspan="1" colspan="1"><p>R$3.564,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.008 - Serviços de Energia Elétrica e Gás</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.268,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.012 - Serviços de Informática</p></td>      <td rowspan="1" colspan="1"><p>R$372.002,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.013 - Passagens Aéreas, Terrestres e Marítimas</p></td>      <td rowspan="1" colspan="1"><p>R$181.753,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.030 - Serviços de Medicina do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>R$2.570,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.042 - Reparos, Manutenção e Conservação de Bens Móveis</p></td>      <td rowspan="1" colspan="1"><p>R$13.078,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$52.695,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.047 - Seguros de Bens Móveis</p></td>      <td rowspan="1" colspan="1"><p>R$963,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05.001 - TRIBUTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05.001.001 - Impostos e Taxas</p></td>      <td rowspan="1" colspan="1"><p>R$275.399,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06.001 - Sentenças Judiciais</p></td>      <td rowspan="1" colspan="1"><p>R$21.567,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06.004 - Despesas Miúdas de Pronto Pagamento</p></td>      <td rowspan="1" colspan="1"><p>R$119.532,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$1.167.521,70</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.010 - Serviços Extraordinários | R$17.764,23 |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.01 - BENEFICIOS A PESSOAL |  |
+| 6.2.2.1.1.01.04.01.005 - Vale Alimentação | R$22.880,33 |
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| 6.2.2.1.1.01.04.03.004 - SERVIÇOS TERCEIROS - PESSOA FÍSICAS |  |
+| 6.2.2.1.1.01.04.03.004.001 - Remuneração de Serviços Pessoais | R$24.320,00 |
+| 6.2.2.1.1.01.04.03.004.002 - INSS - Autônomos | R$4.160,00 |
+| 6.2.2.1.1.01.04.03.009 - DESPESA COM LOCOMOÇÃO |  |
+| 6.2.2.1.1.01.04.03.009.005 - Pedágios | R$3.564,43 |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.008 - Serviços de Energia Elétrica e Gás | R$ 55.268,65 |
+| 6.2.2.1.1.01.04.012 - Serviços de Informática | R$372.002,78 |
+| 6.2.2.1.1.01.04.013 - Passagens Aéreas, Terrestres e Marítimas | R$181.753,56 |
+| 6.2.2.1.1.01.04.030 - Serviços de Medicina do Trabalho | R$2.570,05 |
+| 6.2.2.1.1.01.04.042 - Reparos, Manutenção e Conservação de Bens Móveis | R$13.078,27 |
+| 6.2.2.1.1.01.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis | R$52.695,59 |
+| 6.2.2.1.1.01.04.047 - Seguros de Bens Móveis | R$963,61 |
+| 6.2.2.1.1.01.04.05.001 - TRIBUTOS |  |
+| 6.2.2.1.1.01.04.05.001.001 - Impostos e Taxas | R$275.399,95 |
+| 6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06.001 - Sentenças Judiciais | R$21.567,97 |
+| 6.2.2.1.1.01.04.06.004 - Despesas Miúdas de Pronto Pagamento | R$119.532,28 |
+| **TOTAL** | **R$1.167.521,70** |
 
 **Artigo 2º** - Aprovar a anulação de dotação orçamentária do exercício de 2022, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 1.167.521,70 (hum milhão cento e sessenta e sete mil quinhentos e vinte e um reais e setenta centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.001 - Salários</p></td>      <td rowspan="1" colspan="1"><p>R$40.644,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.017 - Serviços de Divulgação, Publicação e Publicidade</p></td>      <td rowspan="1" colspan="1"><p>R$632.918,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.040 - Serviços de Assessoria e Consultoria</p></td>      <td rowspan="1" colspan="1"><p>R$345.446,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.050 - Serviços de Seleção, Treinamento e Orientação Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$148.513,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$1.167.521,70</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.001 - Salários | R$40.644,56 |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.017 - Serviços de Divulgação, Publicação e Publicidade | R$632.918,14 |
+| 6.2.2.1.1.01.04.040 - Serviços de Assessoria e Consultoria | R$345.446,00 |
+| 6.2.2.1.1.01.04.050 - Serviços de Seleção, Treinamento e Orientação Profissional | R$148.513,00 |
+| **TOTAL** | **R$1.167.521,70** |
 
 **Artigo 3º** - O valor dos presentes créditos será coberto com recursos provenientes da anulação que trata o Artigo 2º.
 

@@ -37,4 +37,145 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>0101010010 - ATIVIDADE EDUCATIVA / ORIENTAÇÃO EM GRUPO NA ATENÇÃO BÁSICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0101010036 - PRÁTICA CORPORAL / ATIVIDADE FÍSICA EM GRUPO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0101030029 - VISITA DOMICILIAR/INSTITUCIONAL POR PROFISSIONAL DE NÍVEL SUPERIOR</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0101040024 - AVALIAÇÃO ANTROPOMÉTRICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0201020041 - COLETA DE MATERIAL P/ EXAME LABORATORIAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0201020050 - COLETA DE SANGUE P/ TRIAGEM NEONATAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0214010066 - TESTE RÁPIDO DE GRAVIDEZ</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301010013 - CONSULTA AO PACIENTE CURADO DE TUBERCULOSE (TRATAMENTO SUPERVISIONADO)</p></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301010021 - CONSULTA C/ IDENTIFICAÇÃO DE CASOS NOVOS DE TUBERCULOSE</p></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301010080 - CONSULTA P/ ACOMPANHAMENTO DE CRESCIMENTO E DESENVOLVIMENTO (PUERICULTURA)</p></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301010110 - CONSULTA PRE-NATAL</p></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301010129 - CONSULTA PUERPERAL</p></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301010196 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 1-ANOMAILIAS CONGENITAS OU DE MANIFESTAÇÃO TARDIA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301010200 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 2- DEFICIENCIA INTELECTUAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301010218 - AVALIAÇÃO CLÍNICA DE DIAGNÓSTICO DE DOENÇAS RARAS EIXO I: 3 - ERROS INATOS DE METABOLISSMO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301040010 - ATENDIMENTO CLINICO PARA INDICAÇÃO E FORNECIMENTO DO DIAFRAGMA UTERINO</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301040028 - ATENDIMENTO CLINICO P/ INDICACAO, FORNECIMENTO E INSERCAO DO DISPOSITIVO INTRA-UTERINO (DIU)</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301060037 - ATENDIMENTO DE URGÊNCIA EM ATENÇÃO BÁSICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301060045 - ATENDIMENTO DE URGÊNCIA EM ATENÇÃO BÁSICA COM OBSERVAÇÃO ATÉ 8 HORAS</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td><p>0301050082 - ANTIBIOTICOTERAPIA PARENTERAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301050090 - ATENDIMENTO MEDICO COM FINALIDADE DE ATESTAR OBITO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301050104 - VISITA DOMICILIAR POS OBITO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301050120 - TERAPIA DE REIDRATAÇÃO PARENTERAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301050139 - BUSCA ATIVA</p></td><td><p>Inclui CBO: 225125 Médico clínico</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301050147 - VISITA DOMICILIAR POR PROFISSIONAL DE NIVEL SUPERIOR</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td><p>0301060053 - ATENDIMENTO DE URGÊNCIA EM ATENÇÃO BÁSICA COM REMOÇÃO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td><p>0301070040 - ACOMPANHAMENTO NEUROPSICOLOGICO DE PACIENTE EM REABILITACAO</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301070202 - ESTIMULAÇÃO PRECOCE PARA DESENVOLVIMENTO NEUROPSICOMOTOR</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301080011 - ABORDAGEM COGNITIVA COMPORTAMENTAL DO FUMANTE (POR ATENDIMENTO / PACIENTE)</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301100020 - ADMINISTRACAO DE MEDICAMENTOS EM ATENCAO BASICA (POR PACIENTE)</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301100039 - AFERICAO DE PRESSAO ARTERIAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301100047 - CATETERISMO VESICAL DE ALIVIO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301100055 - CATETERISMO VESICAL DE DEMORA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td><p>0301100101 - INALACAO / NEBULIZACAO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0301100179 - SONDAGEM GASTRICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301120013 - ACOMPANHAMENTO DE PACIENTE C/ FENILCETONURIA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301120021 - ACOMPANHAMENTO DE PACIENTE C/ FIBROSE CISTICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301120030 - ACOMPANHAMENTO DE PACIENTE COM HEMOGLOBINOPATIAS</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301120048 - ACOMPANHAMENTO DE PACIENTE C/ HIPOTIREOIDISMO CONGENITO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301120056 - ACOMPANHAMENTO DE PACIENTE POS-CIRURGIA BARIATRICA POR EQUIPE MULTIPROFISSIONAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301120080 - ACOMPANHAMENTO DE PACIENTE PRÉ-CIRURGIA BARIÁTRICA POR EQUIPE MULTIPROFISSIONAL</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0301130043 - ACOMPANHAMENTO NO PROCESSO TRANSEXUALIZADOR EXCLUSIVO NAS ETAPAS DO PRÉ E PÓS-OPERATORIO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0303030089 - TRATAMENTO HORMONAL PREPARATÓRIO PARA CIRURGIA DE REDESIGNAÇÃO SEXUAL NO PROCESSO TRANSEXUALIZADOR</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0303030097 - TERAPIA HORMONAL NO PROCESSO TRANSEXUALIZADOR</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0303040068 - TRATAMENTO CONSERVADOR DA DOR REBELDE DE ORIGEM CENTRAL OU NEOPLASICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0401010023 - CURATIVO GRAU I C/ OU S/ DEBRIDAMENTO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0401010031 - DRENAGEM DE ABSCESSO</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0310010012 - ASSISTÊNCIA AO PARTO SEM DISTOCIA</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0401010066 - EXCISAO E/OU SUTURA SIMPLES DE PEQUENAS LESOES / FERIMENTOS DE PELE / ANEXOS E MUCOSA</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0401010082 - FRENECTOMIA</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td><p>0303180013 - TRATAMENTO DE AFECÇÕES ASSOCIADAS AO HIV/AIDS</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0303180030 - TRATAMENTO DE AFECÇÕES DO APARELHO DIGESTIVO EM HIV/AIDS</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0303180048 - TRATAMENTO DE AFECÇÕES DO SISTEMA NERVOSO EM HIV/AIDS</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0303180056 - TRATAMENTO DE AFECÇÕES DO SISTEMA RESPIRATÓRIO EM HIV/AIDS</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0303180064 - TRATAMENTO DE DOENÇAS DISSEMINADAS EM AIDS</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0303180072 - TRATAMENTO DE HIV / AIDS</p></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td><p>0303070137 - TRATAMENTO DE INTERCORRÊNCIA CLINICA PÓS-CIRURGIA BARIÁTRICA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 2231F9 Médico pediatra</p></td></tr><tr><td></td><td><p>Inclui CBO: 225125 Médico clínico</p></td></tr><tr><td></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td><p>0413010023 - ATENDIMENTO DE URGÊNCIA EM PEQUENO QUEIMADO</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0414020170 - GLOSSORRAFIA</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0801010012 - ADESAO A ASSISTENCIA PRE-NATAL - INCENTIVO PHPN (COMPONENTE I)</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0801010020 - CONCLUSAO DA ASSISTENCIA PRE-NATAL (INCENTIVO)</p></td><td><p>Inclui CBO: 2231F9 Médico residente</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td><p>0204010063 - RADIOGRAFIA DE CAVUM (LATERAL + HIRTZ)</p></td><td><p>Inclui CBO: 225142 Médico da estratégia de saúde da família.</p></td></tr><tr><td></td><td><p>Inclui CBO: 225139 Médico sanitarista</p></td></tr><tr><td></td><td><p>Inclui CBO: 225130 Médico de família e comunidade</p></td></tr></table>
+| NOME | ALTERAÇÕES |
+| --- | --- |
+| 0101010010 - ATIVIDADE EDUCATIVA / ORIENTAÇÃO EM GRUPO NA ATENÇÃO BÁSICA | Inclui CBO: 2231F9 Médico residente |
+| 0101010036 - PRÁTICA CORPORAL / ATIVIDADE FÍSICA EM GRUPO | Inclui CBO: 2231F9 Médico residente |
+| 0101030029 - VISITA DOMICILIAR/INSTITUCIONAL POR PROFISSIONAL DE NÍVEL SUPERIOR | Inclui CBO: 2231F9 Médico residente |
+| 0101040024 - AVALIAÇÃO ANTROPOMÉTRICA | Inclui CBO: 2231F9 Médico residente |
+| 0201020041 - COLETA DE MATERIAL P/ EXAME LABORATORIAL | Inclui CBO: 2231F9 Médico residente |
+| 0201020050 - COLETA DE SANGUE P/ TRIAGEM NEONATAL | Inclui CBO: 2231F9 Médico residente |
+| 0214010066 - TESTE RÁPIDO DE GRAVIDEZ | Inclui CBO: 2231F9 Médico residente |
+| 0301010013 - CONSULTA AO PACIENTE CURADO DE TUBERCULOSE (TRATAMENTO SUPERVISIONADO) | Inclui CBO: 225139 Médico sanitarista |
+| 0301010021 - CONSULTA C/ IDENTIFICAÇÃO DE CASOS NOVOS DE TUBERCULOSE | Inclui CBO: 225139 Médico sanitarista |
+| 0301010080 - CONSULTA P/ ACOMPANHAMENTO DE CRESCIMENTO E DESENVOLVIMENTO (PUERICULTURA) | Inclui CBO: 225139 Médico sanitarista |
+| 0301010110 - CONSULTA PRE-NATAL | Inclui CBO: 225139 Médico sanitarista |
+| 0301010129 - CONSULTA PUERPERAL | Inclui CBO: 225139 Médico sanitarista |
+| 0301010196 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 1-ANOMAILIAS CONGENITAS OU DE MANIFESTAÇÃO TARDIA | Inclui CBO: 2231F9 Médico residente |
+| 0301010200 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 2- DEFICIENCIA INTELECTUAL | Inclui CBO: 2231F9 Médico residente |
+| 0301010218 - AVALIAÇÃO CLÍNICA DE DIAGNÓSTICO DE DOENÇAS RARAS EIXO I: 3 - ERROS INATOS DE METABOLISSMO | Inclui CBO: 2231F9 Médico residente |
+| 0301040010 - ATENDIMENTO CLINICO PARA INDICAÇÃO E FORNECIMENTO DO DIAFRAGMA UTERINO | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301040028 - ATENDIMENTO CLINICO P/ INDICACAO, FORNECIMENTO E INSERCAO DO DISPOSITIVO INTRA-UTERINO (DIU) | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301060037 - ATENDIMENTO DE URGÊNCIA EM ATENÇÃO BÁSICA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301060045 - ATENDIMENTO DE URGÊNCIA EM ATENÇÃO BÁSICA COM OBSERVAÇÃO ATÉ 8 HORAS | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+| 0301050082 - ANTIBIOTICOTERAPIA PARENTERAL | Inclui CBO: 2231F9 Médico residente |
+| 0301050090 - ATENDIMENTO MEDICO COM FINALIDADE DE ATESTAR OBITO | Inclui CBO: 2231F9 Médico residente |
+| 0301050104 - VISITA DOMICILIAR POS OBITO | Inclui CBO: 2231F9 Médico residente |
+| 0301050120 - TERAPIA DE REIDRATAÇÃO PARENTERAL | Inclui CBO: 2231F9 Médico residente |
+| 0301050139 - BUSCA ATIVA | Inclui CBO: 225125 Médico clínico |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 2231F9 Médico residente |
+| 0301050147 - VISITA DOMICILIAR POR PROFISSIONAL DE NIVEL SUPERIOR | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+| 0301060053 - ATENDIMENTO DE URGÊNCIA EM ATENÇÃO BÁSICA COM REMOÇÃO | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+| 0301070040 - ACOMPANHAMENTO NEUROPSICOLOGICO DE PACIENTE EM REABILITACAO | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301070202 - ESTIMULAÇÃO PRECOCE PARA DESENVOLVIMENTO NEUROPSICOMOTOR | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301080011 - ABORDAGEM COGNITIVA COMPORTAMENTAL DO FUMANTE (POR ATENDIMENTO / PACIENTE) | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301100020 - ADMINISTRACAO DE MEDICAMENTOS EM ATENCAO BASICA (POR PACIENTE) | Inclui CBO: 2231F9 Médico residente |
+| 0301100039 - AFERICAO DE PRESSAO ARTERIAL | Inclui CBO: 2231F9 Médico residente |
+| 0301100047 - CATETERISMO VESICAL DE ALIVIO | Inclui CBO: 2231F9 Médico residente |
+| 0301100055 - CATETERISMO VESICAL DE DEMORA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+| 0301100101 - INALACAO / NEBULIZACAO | Inclui CBO: 2231F9 Médico residente |
+| 0301100179 - SONDAGEM GASTRICA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301120013 - ACOMPANHAMENTO DE PACIENTE C/ FENILCETONURIA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301120021 - ACOMPANHAMENTO DE PACIENTE C/ FIBROSE CISTICA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301120030 - ACOMPANHAMENTO DE PACIENTE COM HEMOGLOBINOPATIAS | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301120048 - ACOMPANHAMENTO DE PACIENTE C/ HIPOTIREOIDISMO CONGENITO | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301120056 - ACOMPANHAMENTO DE PACIENTE POS-CIRURGIA BARIATRICA POR EQUIPE MULTIPROFISSIONAL | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301120080 - ACOMPANHAMENTO DE PACIENTE PRÉ-CIRURGIA BARIÁTRICA POR EQUIPE MULTIPROFISSIONAL | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0301130043 - ACOMPANHAMENTO NO PROCESSO TRANSEXUALIZADOR EXCLUSIVO NAS ETAPAS DO PRÉ E PÓS-OPERATORIO | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0303030089 - TRATAMENTO HORMONAL PREPARATÓRIO PARA CIRURGIA DE REDESIGNAÇÃO SEXUAL NO PROCESSO TRANSEXUALIZADOR | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0303030097 - TERAPIA HORMONAL NO PROCESSO TRANSEXUALIZADOR | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0303040068 - TRATAMENTO CONSERVADOR DA DOR REBELDE DE ORIGEM CENTRAL OU NEOPLASICA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0401010023 - CURATIVO GRAU I C/ OU S/ DEBRIDAMENTO | Inclui CBO: 2231F9 Médico residente |
+| 0401010031 - DRENAGEM DE ABSCESSO | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 2231F9 Médico residente |
+| 0310010012 - ASSISTÊNCIA AO PARTO SEM DISTOCIA | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 2231F9 Médico residente |
+| 0401010066 - EXCISAO E/OU SUTURA SIMPLES DE PEQUENAS LESOES / FERIMENTOS DE PELE / ANEXOS E MUCOSA | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 2231F9 Médico residente |
+| 0401010082 - FRENECTOMIA | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 2231F9 Médico residente |
+| 0303180013 - TRATAMENTO DE AFECÇÕES ASSOCIADAS AO HIV/AIDS | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0303180030 - TRATAMENTO DE AFECÇÕES DO APARELHO DIGESTIVO EM HIV/AIDS | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0303180048 - TRATAMENTO DE AFECÇÕES DO SISTEMA NERVOSO EM HIV/AIDS | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0303180056 - TRATAMENTO DE AFECÇÕES DO SISTEMA RESPIRATÓRIO EM HIV/AIDS | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0303180064 - TRATAMENTO DE DOENÇAS DISSEMINADAS EM AIDS | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0303180072 - TRATAMENTO DE HIV / AIDS | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+| 0303070137 - TRATAMENTO DE INTERCORRÊNCIA CLINICA PÓS-CIRURGIA BARIÁTRICA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 2231F9 Médico pediatra |
+|  | Inclui CBO: 225125 Médico clínico |
+|  | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+| 0413010023 - ATENDIMENTO DE URGÊNCIA EM PEQUENO QUEIMADO | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0414020170 - GLOSSORRAFIA | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0801010012 - ADESAO A ASSISTENCIA PRE-NATAL - INCENTIVO PHPN (COMPONENTE I) | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0801010020 - CONCLUSAO DA ASSISTENCIA PRE-NATAL (INCENTIVO) | Inclui CBO: 2231F9 Médico residente |
+|  | Inclui CBO: 225130 Médico de família e comunidade |
+|  | Inclui CBO: 225139 Médico sanitarista |
+| 0204010063 - RADIOGRAFIA DE CAVUM (LATERAL + HIRTZ) | Inclui CBO: 225142 Médico da estratégia de saúde da família. |
+|  | Inclui CBO: 225139 Médico sanitarista |
+|  | Inclui CBO: 225130 Médico de família e comunidade |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69318/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69318/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69318"
-sha256_texto: "4d5d9aa2269a169f3171139823b9896cb1b4e78b8013caeef546f738cbd4bb01"
+sha256_texto: "9b5ca0317c3085e1cb983f7f79c5513d3b15c0f30af79dc98e6c93937528dcbe"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SAO nº 7, de 12 de janeiro de 2012
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS, tendo em vista a co
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSOS  				  				</p>  			</td>  			<td>  				<p>DATA  				DE EFEITO   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>94.859.188/0001-71  				  				</p>  			</td>  			<td>  				<p>JOSÉ  				ADOLFO SANDERSON   				</p>  			</td>  			<td>  				<p>11070.720864/2011-03  				  				</p>  			</td>  			<td>  				<p>24/05/2011  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSOS | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 94.859.188/0001-71 | JOSÉ ADOLFO SANDERSON | 11070.720864/2011-03 | 24/05/2011 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

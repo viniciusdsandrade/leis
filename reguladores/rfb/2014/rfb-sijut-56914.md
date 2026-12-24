@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56914"
-sha256_texto: "6e386893043a8abc1b55b95fef18417f604d4e3ddefdabe99144b175e4a8474b"
+sha256_texto: "95c032be38972bbca67dcb13ed4253566fc3cc11141eca389220c38ab4ea837e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 299, de 3 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 21.108 (vinte um mil, cento e oito) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.108</p>  		</td>  		<td>  			<p>3.518</p>  		</td>  		<td>  			<p>Gold  			Label Reserve Bullion</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 6 garrafas de 750 ml 40 GL idade acima  			de 12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 21.108 | 3.518 | Gold Label Reserve Bullion | Uísque escocês em caixas com 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
 
 AUGUSTO DE SOUZA GONÇALVES

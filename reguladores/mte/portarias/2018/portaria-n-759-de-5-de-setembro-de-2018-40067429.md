@@ -73,13 +73,24 @@ d) luvas de proteção contra vibração - somente ensaios da norma ISO 10819.
 
 ## ANEXO II — NORMAS TÉCNICAS APLICÁVEIS AOS EPI
 
-<table><tr></tr><tr><td><p>Equipamento de Proteção Individual - EPI</p></td><td><p>Enquadramento na NR 06 - Anexo I</p></td><td><p>Norma Técnica Aplicável</p></td><td><p>Especificidades</p></td></tr><tr><td><p>C - PROTEÇÃO AUDITIVA</p></td></tr><tr><td><p>C.1. PROTETOR AUDITIVO</p></td><td><p>C.1.1. Circum-auricular;</p><p>de inserção e semi-auricular para proteção contra níveis</p></td><td><p>ABNT NBR 16076:2016 ou alteração posterior</p></td><td><p>Método B - Método do Ouvido Real - Colocação pelo Ouvinte.</p></td></tr><tr><td></td><td><p>de pressão sonora superiores aos valores limites de exposição diária.</p></td><td></td><td></td></tr></table>
+| Equipamento de Proteção Individual - EPI | Enquadramento na NR 06 - Anexo I | Norma Técnica Aplicável | Especificidades |
+| --- | --- | --- | --- |
+| C - PROTEÇÃO AUDITIVA |  |  |  |
+| C.1. PROTETOR AUDITIVO | C.1.1. Circum-auricular;<br>de inserção e semi-auricular para proteção contra níveis | ABNT NBR 16076:2016 ou alteração posterior | Método B - Método do Ouvido Real - Colocação pelo Ouvinte. |
+|  | de pressão sonora superiores aos valores limites de exposição diária. |  |  |
 
 **Art. 7º** Alterar os itens D.1.1, D.1.2, D.1.3 e F.1.7 da Tabela constante do Anexo II da Portaria SIT n.º 452, de 20 de novembro de 2014, que estabelece as normas técnicas aplicáveis aos Equipamentos de Proteção Individual - EPI, que passam a vigorar com as seguintes alterações:
 
 ## ANEXO II — NORMAS TÉCNICAS APLICÁVEIS AOS EPI
 
-<table><tr></tr><tr><td><p>Equipamento de Proteção Individual - EPI</p></td><td><p>Enquadramento na NR 06 - Anexo I</p></td><td><p>Norma Técnica Aplicável</p></td><td><p>Especificidades</p></td></tr><tr><td><p>D - PROTEÇÃO RESPIRATÓRIA</p></td></tr><tr><td><p>D.1.</p><p>RESPIRADOR PURIFICADOR DE AR NÃO MOTORIZADO</p></td><td><p>Proteção das vias respiratórias contra:</p></td></tr><tr><td></td><td><p>D.1.1. Poeiras e névoas</p></td><td><p>NBR 13698:2011 RAC - Portaria INMETRO n.º 561/2014</p></td><td><p>Peça semifacial filtrante (PFF1) Avaliação no âmbito do SINMETRO.</p></td></tr><tr><td></td><td><p>D.1.2. Poeiras, névoas e fumos</p></td><td><p>NBR 13698:2011 RAC - Portaria INMETRO n.º 561/2014</p></td><td><p>Peça semifacial filtrante (PFF2) Avaliação no âmbito do SINMETRO.</p></td></tr><tr><td></td><td><p>D.1.3. Poeiras, névoas, fumos e radionuclídeos</p></td><td><p>NBR 13698:2011 RAC - Portaria INMETRO n.º 561/2014</p></td><td><p>Peça semifacial filtrante (PFF3) Avaliação no âmbito do SINMETRO.</p></td></tr><tr><td><p>F.1. LUVA</p></td><td><p>F.1.7. Agentes biológicos</p></td><td><p>Portaria DSST/SIT n.º 127, de 02/12/2009</p><p>RAC - Portaria INMETRO n.º 123/2015</p></td><td><p>Luvas não sujeitas ao regime da vigilância sanitária. Avaliação no âmbito do SINMETRO.</p></td></tr></table>
+| Equipamento de Proteção Individual - EPI | Enquadramento na NR 06 - Anexo I | Norma Técnica Aplicável | Especificidades |
+| --- | --- | --- | --- |
+| D - PROTEÇÃO RESPIRATÓRIA |  |  |  |
+| D.1.<br>RESPIRADOR PURIFICADOR DE AR NÃO MOTORIZADO | Proteção das vias respiratórias contra: |  |  |
+|  | D.1.1. Poeiras e névoas | NBR 13698:2011 RAC - Portaria INMETRO n.º 561/2014 | Peça semifacial filtrante (PFF1) Avaliação no âmbito do SINMETRO. |
+|  | D.1.2. Poeiras, névoas e fumos | NBR 13698:2011 RAC - Portaria INMETRO n.º 561/2014 | Peça semifacial filtrante (PFF2) Avaliação no âmbito do SINMETRO. |
+|  | D.1.3. Poeiras, névoas, fumos e radionuclídeos | NBR 13698:2011 RAC - Portaria INMETRO n.º 561/2014 | Peça semifacial filtrante (PFF3) Avaliação no âmbito do SINMETRO. |
+| F.1. LUVA | F.1.7. Agentes biológicos | Portaria DSST/SIT n.º 127, de 02/12/2009<br>RAC - Portaria INMETRO n.º 123/2015 | Luvas não sujeitas ao regime da vigilância sanitária. Avaliação no âmbito do SINMETRO. |
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -41,4 +41,75 @@ São Paulo, SP, 15 de março de 2002.
 
 ANEXO ÚNICO
 
-<table><tr><td>                  <p>       DESCRIÇÃO      </p>     </td>     <td>                  <p>       CÓDIGO NBM/SH      </p>     </td>    </tr><tr><td>                  <p>       Afastador para isolador      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Alça pré-formada de distribuição para cabo CA e CAA      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Alça pré-formada para estai      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Alça para cabo de alumínio      </p>     </td>     <td>                  <p>       7616.99.00      </p>     </td>    </tr><tr><td>                  <p>       Arame farpado      </p>     </td>     <td>                  <p>       7313.00.00      </p>     </td>    </tr><tr><td>                  <p>       Arruela quadrada      </p>     </td>     <td>                  <p>       7318.21.00      </p>     </td>    </tr><tr><td>                  <p>       Cabo de alumínio CAA      </p>     </td>     <td>                  <p>       7614.10.10      </p>     </td>    </tr><tr><td>                  <p>       Cabo de cobre      </p>     </td>     <td>                  <p>       7408.19.00      </p>     </td>    </tr><tr><td>                  <p>       Cartucho ampact      </p>     </td>     <td>                  <p>       9306.10.00      </p>     </td>    </tr><tr><td>                  <p>       Chapa de estai      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Chapa zincado      </p>     </td>     <td>                  <p>       7905.00.00      </p>     </td>    </tr><tr><td>                  <p>       Chave de aterramento rápido      </p>     </td>     <td>                  <p>       8535.30.29      </p>     </td>    </tr><tr><td>                  <p>       Chave fusível      </p>     </td>     <td>                  <p>       8535.30.12      </p>     </td>    </tr><tr><td>                  <p>       Chave fusível tipo estação      </p>     </td>     <td>                  <p>       8535.30.29      </p>     </td>    </tr><tr><td>                  <p>       Chave seccionadora monopolar tipo faca      </p>     </td>     <td>                  <p>       8535.30.11      </p>     </td>    </tr><tr><td>                  <p>       Chave seccionadora tripolar      </p>     </td>     <td>                  <p>       8535.30.11      </p>     </td>    </tr><tr><td>                  <p>       Conector cunha      </p>     </td>     <td>                  <p>       8535.90.00      </p>     </td>    </tr><tr><td>                  <p>       Conector estribo      </p>     </td>     <td>                  <p>       8535.90.00      </p>     </td>    </tr><tr><td>                  <p>       Conector parafuso fendido      </p>     </td>     <td>                  <p>       8535.90.99      </p>     </td>    </tr><tr><td>                  <p>       Conector Terminal de pressão - barra cabo      </p>     </td>     <td>                  <p>       8535.90.00      </p>     </td>    </tr><tr><td>                  <p>       Cordoalha de aço galvanizado      </p>     </td>     <td>                  <p>       7312.10.90      </p>     </td>    </tr><tr><td>                  <p>       Cruzeta de madeira de lei      </p>     </td>     <td>                  <p>       4406.90.00      </p>     </td>    </tr><tr><td>                  <p>       Cubículo metal - Enclosed      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Disjuntor tripolar      </p>     </td>     <td>                  <p>       8535.29.00      </p>     </td>    </tr><tr><td>                  <p>       Emenda total para cabo de alumínio      </p>     </td>     <td>                  <p>       7614.90.90      </p>     </td>    </tr><tr><td>                  <p>       Espaçador para isolador      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Fio de cobre      </p>     </td>     <td>                  <p>       7408.19.00      </p>     </td>    </tr><tr><td>                  <p>       Gancho olhal      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Grampo de aterramento para haste aço e ou cobre      </p>     </td>     <td>                  <p>       8535.29.00      </p>     </td>    </tr><tr><td>                  <p>       Grampo de linha viva      </p>     </td>     <td>                  <p>       8535.90.00      </p>     </td>    </tr><tr><td>                  <p>       Haste de âncora      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Haste de aterramento aço e ou cobre      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Haste de aterramento tipo cantoneira      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Isolador de disco - porcelana      </p>     </td>     <td>                  <p>       8546.20.00      </p>     </td>    </tr><tr><td>                  <p>       Isolador de pino - porcelana      </p>     </td>     <td>                  <p>       8546.20.00      </p>     </td>    </tr><tr><td>                  <p>       Isolador de disco - vidro      </p>     </td>     <td>                  <p>       8546.10.00      </p>     </td>    </tr><tr><td>                  <p>       Isolador de pino - vidro      </p>     </td>     <td>                  <p>       8546.10.00      </p>     </td>    </tr><tr><td>                  <p>       Laço pré-formado distribuição para cabo CAA      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Luva-emenda para haste aterramento aço e ou cobre      </p>     </td>     <td>                  <p>       7307.92.00      </p>     </td>    </tr><tr><td>                  <p>       Manilha tipo sapatilha      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Mão-francesa      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Olhal para parafuso diâmetro 18 mm      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Pára-raios tipo distribuição      </p>     </td>     <td>                  <p>       8535.40.10      </p>     </td>    </tr><tr><td>                  <p>       Pára-raios tipo estação      </p>     </td>     <td>                  <p>       8535.40.10      </p>     </td>    </tr><tr><td>                  <p>       Parafuso de aço      </p>     </td>     <td>                  <p>       7318.15.00      </p>     </td>    </tr><tr><td>                  <p>       Parafuso cravação para haste de aterramento      </p>     </td>     <td>                  <p>       7318.15.00      </p>     </td>    </tr><tr><td>                  <p>       Parafuso cabeça abaulada      </p>     </td>     <td>                  <p>       7318.15.00      </p>     </td>    </tr><tr><td>                  <p>       Parafuso cabeça quadrada      </p>     </td>     <td>                  <p>       7318.15.00      </p>     </td>    </tr><tr><td>                  <p>       Parafuso de metal      </p>     </td>     <td>                  <p>       7318.15.00      </p>     </td>    </tr><tr><td>                  <p>       Parafuso rosca dupla      </p>     </td>     <td>                  <p>       7318.15.00      </p>     </td>    </tr><tr><td>                  <p>       Pino de isolador      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Pino de isolador de chumbo      </p>     </td>     <td>                  <p>       8546.90.00      </p>     </td>    </tr><tr><td>                  <p>       Pino de topo      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Placa e poste de concreto      </p>     </td>     <td>                  <p>       6810.91.00      </p>     </td>    </tr><tr><td>                  <p>       Religador automático trifásico      </p>     </td>     <td>                  <p>       8541.40.16      </p>     </td>    </tr><tr><td>                  <p>       Sapatilha para cabo de aço ¼      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Sapatilha para cabo de aço 3/8      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Seccionador pré-formado para cerca de arame      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Seccionador monopolar      </p>     </td>     <td>                  <p>       8535.30.29      </p>     </td>    </tr><tr><td>                  <p>       Seccionador tripolar      </p>     </td>     <td>                  <p>       8535.30.29      </p>     </td>    </tr><tr><td>                  <p>       Suporte para fixação de chave      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Suporte para fixação de transformador      </p>     </td>     <td>                  <p>       7326.90.00      </p>     </td>    </tr><tr><td>                  <p>       Suporte para poste de concreto      </p>     </td>     <td>                  <p>       6810.91.00      </p>     </td>    </tr><tr><td>                  <p>       Transformador de corrente      </p>     </td>     <td>                  <p>       8504.31.11      </p>     </td>    </tr><tr><td>                  <p>       Transformador de potencial      </p>     </td>     <td>                  <p>       8504.31.19      </p>     </td>    </tr><tr><td>                  <p>       Transformador de distribuição monofásico - 15 KVA      </p>     </td>     <td>                  <p>       8504.21.00      </p>     </td>    </tr><tr><td>                  <p>       Transformador de distribuição trifásico - 30KVA      </p>     </td>     <td>                  <p>       8504.21.00      </p>     </td>    </tr><tr><td>                  <p>       Transformador de distribuição trifásico - 75KVA      </p>     </td>     <td>                  <p>       8504.21.00      </p>     </td>    </tr><tr><td>                  <p>       Transformador de força - 1,25 MVA      </p>     </td>     <td>                  <p>       8504.22.00      </p>     </td>    </tr><tr><td>                  <p>       Transformador de força - 10/12,5 MVA      </p>     </td>     <td>                  <p>       8504.23.00      </p>     </td>    </tr></table>
+| DESCRIÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Afastador para isolador | 7326.90.00 |
+| Alça pré-formada de distribuição para cabo CA e CAA | 7326.90.00 |
+| Alça pré-formada para estai | 7326.90.00 |
+| Alça para cabo de alumínio | 7616.99.00 |
+| Arame farpado | 7313.00.00 |
+| Arruela quadrada | 7318.21.00 |
+| Cabo de alumínio CAA | 7614.10.10 |
+| Cabo de cobre | 7408.19.00 |
+| Cartucho ampact | 9306.10.00 |
+| Chapa de estai | 7326.90.00 |
+| Chapa zincado | 7905.00.00 |
+| Chave de aterramento rápido | 8535.30.29 |
+| Chave fusível | 8535.30.12 |
+| Chave fusível tipo estação | 8535.30.29 |
+| Chave seccionadora monopolar tipo faca | 8535.30.11 |
+| Chave seccionadora tripolar | 8535.30.11 |
+| Conector cunha | 8535.90.00 |
+| Conector estribo | 8535.90.00 |
+| Conector parafuso fendido | 8535.90.99 |
+| Conector Terminal de pressão - barra cabo | 8535.90.00 |
+| Cordoalha de aço galvanizado | 7312.10.90 |
+| Cruzeta de madeira de lei | 4406.90.00 |
+| Cubículo metal - Enclosed | 7326.90.00 |
+| Disjuntor tripolar | 8535.29.00 |
+| Emenda total para cabo de alumínio | 7614.90.90 |
+| Espaçador para isolador | 7326.90.00 |
+| Fio de cobre | 7408.19.00 |
+| Gancho olhal | 7326.90.00 |
+| Grampo de aterramento para haste aço e ou cobre | 8535.29.00 |
+| Grampo de linha viva | 8535.90.00 |
+| Haste de âncora | 7326.90.00 |
+| Haste de aterramento aço e ou cobre | 7326.90.00 |
+| Haste de aterramento tipo cantoneira | 7326.90.00 |
+| Isolador de disco - porcelana | 8546.20.00 |
+| Isolador de pino - porcelana | 8546.20.00 |
+| Isolador de disco - vidro | 8546.10.00 |
+| Isolador de pino - vidro | 8546.10.00 |
+| Laço pré-formado distribuição para cabo CAA | 7326.90.00 |
+| Luva-emenda para haste aterramento aço e ou cobre | 7307.92.00 |
+| Manilha tipo sapatilha | 7326.90.00 |
+| Mão-francesa | 7326.90.00 |
+| Olhal para parafuso diâmetro 18 mm | 7326.90.00 |
+| Pára-raios tipo distribuição | 8535.40.10 |
+| Pára-raios tipo estação | 8535.40.10 |
+| Parafuso de aço | 7318.15.00 |
+| Parafuso cravação para haste de aterramento | 7318.15.00 |
+| Parafuso cabeça abaulada | 7318.15.00 |
+| Parafuso cabeça quadrada | 7318.15.00 |
+| Parafuso de metal | 7318.15.00 |
+| Parafuso rosca dupla | 7318.15.00 |
+| Pino de isolador | 7326.90.00 |
+| Pino de isolador de chumbo | 8546.90.00 |
+| Pino de topo | 7326.90.00 |
+| Placa e poste de concreto | 6810.91.00 |
+| Religador automático trifásico | 8541.40.16 |
+| Sapatilha para cabo de aço ¼ | 7326.90.00 |
+| Sapatilha para cabo de aço 3/8 | 7326.90.00 |
+| Seccionador pré-formado para cerca de arame | 7326.90.00 |
+| Seccionador monopolar | 8535.30.29 |
+| Seccionador tripolar | 8535.30.29 |
+| Suporte para fixação de chave | 7326.90.00 |
+| Suporte para fixação de transformador | 7326.90.00 |
+| Suporte para poste de concreto | 6810.91.00 |
+| Transformador de corrente | 8504.31.11 |
+| Transformador de potencial | 8504.31.19 |
+| Transformador de distribuição monofásico - 15 KVA | 8504.21.00 |
+| Transformador de distribuição trifásico - 30KVA | 8504.21.00 |
+| Transformador de distribuição trifásico - 75KVA | 8504.21.00 |
+| Transformador de força - 1,25 MVA | 8504.22.00 |
+| Transformador de força - 10/12,5 MVA | 8504.23.00 |

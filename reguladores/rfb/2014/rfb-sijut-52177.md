@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52177/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52177/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52177"
-sha256_texto: "d0f7cea31e3f10ee273b3b6b231b6e9b2cd2f20d6615add7c3188c0e6203d4d0"
+sha256_texto: "89ab590411ddd3c9792d1118ff09598b48ac093366a75f417c1f0d977bfc6bca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 70, de 17 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>SOLUTIONS 4 NET SERVIÇOS, PROJETOS, REPRESENTAÇÃO COMERCIAL E    CONSULTORIA EM INTERNET E TV POR ASSINATURA LTDA. EPP.</p>    </td>    <td>    <p>08.471.431/0001-48</p>    </td>    <td>    <p>19515.722827/2013-29</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| SOLUTIONS 4 NET SERVIÇOS, PROJETOS, REPRESENTAÇÃO COMERCIAL E CONSULTORIA EM INTERNET E TV POR ASSINATURA LTDA. EPP. | 08.471.431/0001-48 | 19515.722827/2013-29 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 10, de 17 de fevereiro de 2014, publicado no DOU nº 38, de 24 de fevereiro de 2014, pág. 104, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

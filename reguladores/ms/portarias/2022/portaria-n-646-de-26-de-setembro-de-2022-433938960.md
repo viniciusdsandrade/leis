@@ -27,7 +27,9 @@ Considerando a documentação apresentada pelo Gestor Local do SUS e a correspon
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Leitos</p></td>      <td rowspan="1" colspan="1"><p>Proposta SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Joinville</p></td>      <td rowspan="1" colspan="1"><p>9359397</p></td>      <td rowspan="1" colspan="1"><p>Hospital da Visao Joinville - Clinica de Oftalmologia e Correcao da Visao Ltda</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>112574</p></td>     </tr>    </tbody>   </table>
+| UF | Município | CNES | Estabelecimento | Gestão | Nº Leitos | Proposta SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | Joinville | 9359397 | Hospital da Visao Joinville - Clinica de Oftalmologia e Correcao da Visao Ltda | Municipal | 1 | 112574 |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará impacto financeiro ao Estado e/ou Município, conforme disposto no art. 7º, inciso V do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

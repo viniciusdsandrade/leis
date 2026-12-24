@@ -29,8 +29,68 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>1.162.500</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2021 212H</p></td><td><p>Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.162.500</p></td></tr><tr><td><p>19 571</p></td><td><p>2021 212H 0001</p></td><td><p>Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.162.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>50</p></td><td><p>0</p></td><td><p>178</p></td><td><p>1.162.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.162.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.162.500</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24201 - Conselho Nacional de Desenvolvimento Científico e Tecnológico</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>82.540.507</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2021 00LV</p></td><td><p>Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>82.540.507</p></td></tr><tr><td><p>19 571</p></td><td><p>2021 00LV 0001</p></td><td><p>Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>82.540.507</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>68.881.063</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>13.659.444</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>82.540.507</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>82.540.507</p><p></p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 1.162.500 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 571 | 2021 212H | Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998) |  |  |  |  |  |  | 1.162.500 |
+| 19 571 | 2021 212H 0001 | Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998) - Nacional |  |  |  |  |  |  | 1.162.500 |
+|  |  |  | F | 3 | 2 | 50 | 0 | 178 | 1.162.500 |
+| TOTAL - FISCAL | 1.162.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.162.500 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 24201 - Conselho Nacional de Desenvolvimento Científico e Tecnológico |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 82.540.507 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 19 571 | 2021 00LV | Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação |  |  |  |  |  |  | 82.540.507 |
+| 19 571 | 2021 00LV 0001 | Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação - Nacional |  |  |  |  |  |  | 82.540.507 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 68.881.063 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 13.659.444 |
+| TOTAL - FISCAL | 82.540.507 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 82.540.507 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2050</p></td><td><p>Mudança do Clima</p></td><td><p>1.162.500</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2050 20VA</p></td><td><p>Apoio a Estudos e Projetos de Pesquisa e Desenvolvimento Relacionados à Mudança do Clima</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.162.500</p></td></tr><tr><td><p>19 571</p></td><td><p>2050 20VA 0001</p></td><td><p>Apoio a Estudos e Projetos de Pesquisa e Desenvolvimento Relacionados à Mudança do Clima - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.162.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>178</p></td><td><p>1.162.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.162.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.162.500</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24201 - Conselho Nacional de Desenvolvimento Científico e Tecnológico</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>82.540.507</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2021 20US</p></td><td><p>Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>73.563.985</p></td></tr><tr><td><p>19 571</p></td><td><p>2021 20US 0001</p></td><td><p>Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>73.563.985</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>43.576.041</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>7.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>16.328.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>6.159.444</p></td></tr><tr><td><p>19 573</p></td><td><p>2021 6702</p></td><td><p>Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.976.522</p></td></tr><tr><td><p>19 573</p></td><td><p>2021 6702 0001</p></td><td><p>Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.976.522</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>50</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>6.476.522</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>82.540.507</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>82.540.507</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2050 | Mudança do Clima | 1.162.500 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 571 | 2050 20VA | Apoio a Estudos e Projetos de Pesquisa e Desenvolvimento Relacionados à Mudança do Clima |  |  |  |  |  |  | 1.162.500 |
+| 19 571 | 2050 20VA 0001 | Apoio a Estudos e Projetos de Pesquisa e Desenvolvimento Relacionados à Mudança do Clima - Nacional |  |  |  |  |  |  | 1.162.500 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 178 | 1.162.500 |
+| TOTAL - FISCAL | 1.162.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.162.500 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 24201 - Conselho Nacional de Desenvolvimento Científico e Tecnológico |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 82.540.507 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 571 | 2021 20US | Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores |  |  |  |  |  |  | 73.563.985 |
+| 19 571 | 2021 20US 0001 | Fomento à Pesquisa Voltada para a Geração de Conhecimento, Novas Tecnologias, Produtos e Processos Inovadores - Nacional |  |  |  |  |  |  | 73.563.985 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 43.576.041 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 7.500.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 16.328.500 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 280 | 6.159.444 |
+| 19 573 | 2021 6702 | Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação |  |  |  |  |  |  | 8.976.522 |
+| 19 573 | 2021 6702 0001 | Apoio a Projetos e Eventos de Educação, Divulgação e Popularização da Ciência, Tecnologia e Inovação - Nacional |  |  |  |  |  |  | 8.976.522 |
+|  |  |  | F | 3 | 2 | 50 | 0 | 100 | 2.500.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 6.476.522 |
+| TOTAL - FISCAL | 82.540.507 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 82.540.507 |  |  |  |  |  |  |  |  |

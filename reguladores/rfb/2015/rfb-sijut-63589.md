@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63589/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63589/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63589"
-sha256_texto: "d032c02755e7e26fc3892637656c7c0a4fd155d27da8a7bf0dd18fa2a1eecec6"
+sha256_texto: "41c214d7b10443f215862868d9409a1b4b4d0064f75ed7d89c0b2a9b5e28e6fd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 28, de 29 de abril de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Multimídia S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.622.116/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto “Distribuição Internet  			BSA/GNA”</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			1.261, de 18 de março de 2015, do Departamento de  			Indústria, Ciência e Tecnologia do Ministério  			das Comunicações, publicada no DOU de 19 de março  			de 2015, seção 1, pág. 44.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 08/02/2016 a 12/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto “Distribuição Internet BSA/GNA”
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 1.261, de 18 de março de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 19 de março de 2015, seção 1, pág. 44.
+
+Prazo Estimado do Projeto: 08/02/2016 a 12/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

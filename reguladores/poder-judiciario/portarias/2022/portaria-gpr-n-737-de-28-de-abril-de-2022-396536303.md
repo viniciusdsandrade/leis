@@ -21,7 +21,11 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a Função Comissionada e os Cargos em Comissão abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC/CJ</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem FC/CJ</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino FC/CJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5951</p></td>      <td rowspan="1" colspan="1"><p>FC-05 do Gabinete da Secretaria Especial da Presidência - GJP</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Assessoria da Secretaria Especial da Presidência - ASP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5958</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Assessoria da Secretaria Especial da Presidência - ASP</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 Gabinete dos Juízes Auxiliares da Presidência - GJP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5955</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Assessoria da Secretaria Especial da Presidência - ASP</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 Gabinete dos Juízes Auxiliares da Presidência - GJP</p></td>     </tr>    </tbody>   </table>
+| item | código FC/CJ | nível, descrição e origem FC/CJ | nível, descrição e destino FC/CJ |
+| --- | --- | --- | --- |
+| 1 | 5951 | FC-05 do Gabinete da Secretaria Especial da Presidência - GJP | FC-05 da Assessoria da Secretaria Especial da Presidência - ASP |
+| 2 | 5958 | CJ-01 da Assessoria da Secretaria Especial da Presidência - ASP | CJ-01 Gabinete dos Juízes Auxiliares da Presidência - GJP |
+| 3 | 5955 | CJ-01 da Assessoria da Secretaria Especial da Presidência - ASP | CJ-01 Gabinete dos Juízes Auxiliares da Presidência - GJP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -39,4 +39,7 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA ABRIL 2020
 
 (Safra 2018/2019)
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>Município</strong></p></td><td><p><strong>IBGE</strong></p></td></tr><tr><td><p>BA</p></td><td><p>Mairi</p></td><td><p>2920106</p></td></tr><tr><td><p>MG</p></td><td><p>Almenara</p></td><td><p>3101706</p></td></tr></table>
+| **UF** | **Município** | **IBGE** |
+| --- | --- | --- |
+| BA | Mairi | 2920106 |
+| MG | Almenara | 3101706 |

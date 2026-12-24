@@ -23,7 +23,18 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL DO MINISTÉRIO DA INTEGRAÇ�
 
 **Art. 2º** O Grupo de Trabalho será composto pelos seguintes representantes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reinaldo Santos Pereira</p></td>      <td rowspan="1" colspan="1"><p>MDR/SEDEC/DAG</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carolina de Sousa Aquino</p></td>      <td rowspan="1" colspan="1"><p>MDR/SEDEC/DAG</p></td>      <td rowspan="1" colspan="1"><p>Suplente do Coordenador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lidiane Natalie de Souza</p></td>      <td rowspan="1" colspan="1"><p>MDR/SEDEC/DAG</p></td>      <td rowspan="1" colspan="1"><p>Membro Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Mikoz</p></td>      <td rowspan="1" colspan="1"><p>MDR/SEDEC/DAG</p></td>      <td rowspan="1" colspan="1"><p>Membro Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel de Oliveira Martins</p></td>      <td rowspan="1" colspan="1"><p>MDR/SEDEC/CENAD</p></td>      <td rowspan="1" colspan="1"><p>Membro Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monica Curcio Souza de Mattos</p></td>      <td rowspan="1" colspan="1"><p>MDR/SEDEC/CENAD</p></td>      <td rowspan="1" colspan="1"><p>Membro Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anderson Gomes das Neves</p></td>      <td rowspan="1" colspan="1"><p>Centro Estadual de Gerenciamento de Riscos e Desastres - Paraná</p></td>      <td rowspan="1" colspan="1"><p>Membro Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Misael Márcio Ferreira Borges</p></td>      <td rowspan="1" colspan="1"><p>Sistema Federal de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>Membro Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natália Leite de Morais</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Prevenção da COMDEC- São Paulo</p></td>      <td rowspan="1" colspan="1"><p>Membro Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thais Feitosa Trevisani</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Prevenção da COMDEC- São Paulo</p></td>      <td rowspan="1" colspan="1"><p>Membro Suplente</p></td>     </tr>    </tbody>   </table>
+| NOME | INSTITUIÇÃO | SITUAÇÃO |
+| --- | --- | --- |
+| Reinaldo Santos Pereira | MDR/SEDEC/DAG | Coordenador |
+| Carolina de Sousa Aquino | MDR/SEDEC/DAG | Suplente do Coordenador |
+| Lidiane Natalie de Souza | MDR/SEDEC/DAG | Membro Titular |
+| Lucas Mikoz | MDR/SEDEC/DAG | Membro Titular |
+| Daniel de Oliveira Martins | MDR/SEDEC/CENAD | Membro Titular |
+| Monica Curcio Souza de Mattos | MDR/SEDEC/CENAD | Membro Titular |
+| Anderson Gomes das Neves | Centro Estadual de Gerenciamento de Riscos e Desastres - Paraná | Membro Titular |
+| Misael Márcio Ferreira Borges | Sistema Federal de Proteção e Defesa Civil | Membro Suplente |
+| Natália Leite de Morais | Divisão de Prevenção da COMDEC- São Paulo | Membro Titular |
+| Thais Feitosa Trevisani | Divisão de Prevenção da COMDEC- São Paulo | Membro Suplente |
 
 **Art. 3º** Fixo a data de 23 de agosto de 2023 para a conclusão dos trabalhos.
 

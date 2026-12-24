@@ -35,4 +35,7 @@ TABELA SALARIAL DE AUXILIARES LOCAIS NA
 
 REPRESENTAÇÃO DO BRASIL NA JUNTA INTERAMERICANA DE DEFESA - RBJID
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Mínimo (US$)</p></td>      <td rowspan="1" colspan="1"><p>Máximo (US$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auxiliar de Apoio</p></td>      <td rowspan="1" colspan="1"><p>2.567,75</p></td>      <td rowspan="1" colspan="1"><p>5.135,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auxiliar Administrativo</p></td>      <td rowspan="1" colspan="1"><p>2.853,06</p></td>      <td rowspan="1" colspan="1"><p>5.820,24</p></td>     </tr>    </tbody>   </table>
+| Categoria | Mínimo (US$) | Máximo (US$) |
+| --- | --- | --- |
+| Auxiliar de Apoio | 2.567,75 | 5.135,50 |
+| Auxiliar Administrativo | 2.853,06 | 5.820,24 |

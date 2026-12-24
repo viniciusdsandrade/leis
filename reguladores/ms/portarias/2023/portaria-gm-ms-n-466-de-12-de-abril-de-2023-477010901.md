@@ -35,4 +35,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>ESTADO</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total R$ 4.000.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>ESTADO</td><td>Valor (R$)</td></tr>
+<tr><td>ES</td><td>320000</td><td>Espírito Santo</td><td>1.000.000,00</td></tr>
+<tr><td>MG</td><td>310000</td><td>Minas Gerais</td><td>1.000.000,00</td></tr>
+<tr><td>SC</td><td>420000</td><td>Santa Catarina</td><td>1.000.000,00</td></tr>
+<tr><td>TO</td><td>170000</td><td>Tocantins</td><td>1.000.000,00</td></tr>
+<tr><td colspan="4">Total R$ 4.000.000,00</td></tr>
+</table>

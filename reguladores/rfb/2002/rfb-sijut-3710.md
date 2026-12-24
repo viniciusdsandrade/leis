@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3710/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3710/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3710"
-sha256_texto: "2db9519f6bcde0f5a04329b1ddafaa13808056a99faa8d7208bc8cb82f8e7d3f"
+sha256_texto: "c329087100289198c6c835a97f6676c2969ffda315a058d0b7dbad3ce3dc3d63"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 13, de 25 de março de 2002
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: H100 GLS Versão: GLS Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.477cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: H100 GLS<br>     Versão: GLS<br>    Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o    motorista<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.477cm³<br>    Marca: Hyundai<br>    Fabricante: Hyundai Motor Company - Coréia do Sul<br>     Ano/modelo: 2002</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: H100 GLS
+
+Versão: GLS
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.477cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2002

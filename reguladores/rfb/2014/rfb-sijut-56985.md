@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56985/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56985/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56985"
-sha256_texto: "0f0926d923e83851afd52ce5849025e9ab64770d1b7680060b80c2272310d8ed"
+sha256_texto: "b6f2f02deba3c5748e3cd2e0ac52541f8d75d3e3d940eacc3cd05bace613c678"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 123, de 6 de outubro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar as nulidades das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELCIO  			BENEDITO DE AZEVEDO MERCEARIA –ME</p>  		</td>  		<td>  			<p>14.532.996/0001-90</p>  		</td>  		<td>  			<p>19985.721345/2014-04</p>  		</td>  		<td>  			<p>20/07/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>REGINA  			MOREIRA ALVES DA COSTA 04541140950</p>  		</td>  		<td>  			<p>20.447.088/0001-00</p>  		</td>  		<td>  			<p>19985.722577/2014-71</p>  		</td>  		<td>  			<p>13/06/2014</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| ELCIO BENEDITO DE AZEVEDO MERCEARIA –ME | 14.532.996/0001-90 | 19985.721345/2014-04 | 20/07/2011 |
+| REGINA MOREIRA ALVES DA COSTA 04541140950 | 20.447.088/0001-00 | 19985.722577/2014-71 | 13/06/2014 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -39,4 +39,14 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Jacinto</p></td>      <td rowspan="1" colspan="1"><p>313470</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.840,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Perdões</p></td>      <td rowspan="1" colspan="1"><p>314990</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião do Rio Verde</p></td>      <td rowspan="1" colspan="1"><p>316490</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.252,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Imbituva</p></td>      <td rowspan="1" colspan="1"><p>411010</p></td>      <td rowspan="1" colspan="1"><p>R$ 47.905,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Pato Branco</p></td>      <td rowspan="1" colspan="1"><p>411850</p></td>      <td rowspan="1" colspan="1"><p>R$ 304.405,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Santa Helena</p></td>      <td rowspan="1" colspan="1"><p>412350</p></td>      <td rowspan="1" colspan="1"><p>R$ 45.051,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Umuarama</p></td>      <td rowspan="1" colspan="1"><p>412810</p></td>      <td rowspan="1" colspan="1"><p>R$ 177.953,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Belford Roxo</p></td>      <td rowspan="1" colspan="1"><p>330045</p></td>      <td rowspan="1" colspan="1"><p>R$ 871.278,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Tijucas</p></td>      <td rowspan="1" colspan="1"><p>421800</p></td>      <td rowspan="1" colspan="1"><p>R$ 114.807,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| MG | Jacinto | 313470 | R$ 30.840,00 |
+| MG | Perdões | 314990 | R$ 30.750,00 |
+| MG | São Sebastião do Rio Verde | 316490 | R$ 5.252,00 |
+| PR | Imbituva | 411010 | R$ 47.905,00 |
+| PR | Pato Branco | 411850 | R$ 304.405,00 |
+| PR | Santa Helena | 412350 | R$ 45.051,00 |
+| PR | Umuarama | 412810 | R$ 177.953,00 |
+| RJ | Belford Roxo | 330045 | R$ 871.278,00 |
+| SC | Tijucas | 421800 | R$ 114.807,00 |

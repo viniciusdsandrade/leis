@@ -95,37 +95,82 @@ A análise das informações apresentadas pela ABINT indicou divergências signi
 
 A tabela a seguir apresenta o volume de vendas reportado:
 
-<table><tr><td rowspan="1" colspan="5"><p>Vendas no mercado interno</p><p>[RESTRITO]</p><p>Em toneladas</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="2"><p>Para fins de início</p></td><td rowspan="1" colspan="2"><p>Para o período atualizado</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Vendas</p></td><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fonte: Indústria doméstica.</p><p>Elaboração: SDCOM</p></td></tr></table>
+<table>
+<tr><td colspan="5">Vendas no mercado interno<br>[RESTRITO]<br>Em toneladas</td></tr>
+<tr><td></td><td colspan="2">Para fins de início</td><td colspan="2">Para o período atualizado</td></tr>
+<tr><td></td><td>2017</td><td>2018</td><td>2017</td><td>2018</td></tr>
+<tr><td>Vendas</td><td>[RESTRITO]</td><td>[RESTRITO]</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+<tr><td colspan="5">Fonte: Indústria doméstica.<br>Elaboração: SDCOM</td></tr>
+</table>
 
 A diferença entre as quantidades reportadas de vendas no mercado interno para fins de início de investigação e aquelas reportadas para período atualizado foram de 14,2%, para 2017, e 24,4%, para 2018.
 
 A tabela a seguir apresenta a capacidade de produção e a produção reportados:
 
-<table><tr><td rowspan="1" colspan="5"><p>Capacidade efetiva e Produção</p><p>[RESTRITO]</p><p><em>Em toneladas</em></p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="2"><p>Para fins de início</p></td><td rowspan="1" colspan="2"><p>Para o período atualizado</p></td></tr><tr><td rowspan="1" colspan="1"><p>Período</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capacidade instalada efetiva</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td></tr><tr><td rowspan="1" colspan="1"><p>Produção</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fonte: Indústria doméstica.</p><p>Elaboração: SDCOM</p></td></tr></table>
+<table>
+<tr><td colspan="5">Capacidade efetiva e Produção<br>[RESTRITO]<br><em>Em toneladas</em></td></tr>
+<tr><td></td><td colspan="2">Para fins de início</td><td colspan="2">Para o período atualizado</td></tr>
+<tr><td>Período</td><td>2017</td><td>2018</td><td>2017</td><td>2018</td></tr>
+<tr><td>Capacidade instalada efetiva</td><td>[Restrito]</td><td>[Restrito]</td><td>[Restrito]</td><td>[Restrito]</td></tr>
+<tr><td>Produção</td><td>[Restrito]</td><td>[Restrito]</td><td>[Restrito]</td><td>[Restrito]</td></tr>
+<tr><td colspan="5">Fonte: Indústria doméstica.<br>Elaboração: SDCOM</td></tr>
+</table>
 
 Em relação à capacidade instalada, a diferença entre as quantidades reportadas de para fins de início de investigação e aquelas reportadas para o período atualizado foram de 8,4%, para 2017, e 26,0%, para 2018. Em relação à produção as diferenças foram 20,5%, para 2017, e 21,2%, para 2018.
 
 A tabela a seguir apresenta o número de empregados reportado:
 
-<table><tr><td rowspan="1" colspan="5"><p>Número de Empregados</p><p>[RESTRITO]</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="2"><p>Para fins de início da investigação</p></td><td rowspan="1" colspan="2"><p>Para o período atualizado</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Linha de Produção</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Administração e Vendas</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td><td rowspan="1" colspan="1"><p>Rest.</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fonte: Indústria doméstica.</p><p>Elaboração: SDCOM.</p></td></tr></table>
+<table>
+<tr><td colspan="5">Número de Empregados<br>[RESTRITO]</td></tr>
+<tr><td></td><td colspan="2">Para fins de início da investigação</td><td colspan="2">Para o período atualizado</td></tr>
+<tr><td></td><td>2017</td><td>2018</td><td>2017</td><td>2018</td></tr>
+<tr><td>Linha de Produção</td><td>Rest.</td><td>Rest.</td><td>Rest.</td><td>Rest.</td></tr>
+<tr><td>Administração e Vendas</td><td>Rest.</td><td>Rest.</td><td>Rest.</td><td>Rest.</td></tr>
+<tr><td>Total</td><td>Rest.</td><td>Rest.</td><td>Rest.</td><td>Rest.</td></tr>
+<tr><td colspan="5">Fonte: Indústria doméstica.<br>Elaboração: SDCOM.</td></tr>
+</table>
 
 Em relação ao número de empregados na linha de produção, observou-se divergência de 20,9%, para 2017, e 56,2%, para 2018; em relação aos empregados na administração e vendas, as diferenças foram de 23,5%, para 2017, e 27,6%, para 2018. Em relação ao número total e empregados, a divergência foi de 7,1%, para 2017, e 25,3%, para 2018.
 
 A tabela a seguir apresenta a massa salarial reportada:
 
-<table><tr><td rowspan="1" colspan="5"><p>Massa Salarial</p><p>[CONFIDENCIAL]</p><p>Em mil R$ atualizados</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="2"><p>Para fins de início da investigação</p></td><td rowspan="1" colspan="2"><p>Para o período atualizado</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Linha de Produção</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td></tr><tr><td rowspan="1" colspan="1"><p>Administração e Vendas</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fonte: Indústria doméstica.</p><p>Elaboração: SDCOM.</p></td></tr></table>
+<table>
+<tr><td colspan="5">Massa Salarial<br>[CONFIDENCIAL]<br>Em mil R$ atualizados</td></tr>
+<tr><td></td><td colspan="2">Para fins de início da investigação</td><td colspan="2">Para o período atualizado</td></tr>
+<tr><td></td><td>2017</td><td>2018</td><td>2017</td><td>2018</td></tr>
+<tr><td>Linha de Produção</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td></tr>
+<tr><td>Administração e Vendas</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td></tr>
+<tr><td>Total</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td></tr>
+<tr><td colspan="5">Fonte: Indústria doméstica.<br>Elaboração: SDCOM.</td></tr>
+</table>
 
 Em relação à massa salarial da linha de produção, observou-se divergência de 112,6%, para 2017, e 140,7%, para 2018; em relação à massa vinculada aos empregados na administração e vendas, as diferenças foram de 12,3%, para 2017, e 32,6%, para 2018. Deste modo, a divergência entre a massa salarial total foi de58,2%, para 2017, e 81,0%, para 2018.
 
 A tabela a seguir apresenta as margens de lucro reportadas:
 
-<table><tr><td rowspan="1" colspan="5"><p>Margens de Lucro</p><p>[CONFIDENCIAL]</p><p>Em %</p></td></tr><tr><td rowspan="1" colspan="1"><p>---</p></td><td rowspan="1" colspan="2"><p>Início da investigação</p></td><td rowspan="1" colspan="2"><p>Período atualizado</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Margem Bruta</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td></tr><tr><td rowspan="1" colspan="1"><p>Margem Operacional</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td></tr><tr><td rowspan="1" colspan="1"><p>Margem Operacional s/RF</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td></tr><tr><td rowspan="1" colspan="1"><p>Margem Operacional s/RF e OD</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td><td rowspan="1" colspan="1"><p>Conf</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fonte: Indústria doméstica.</p><p>Elaboração: SDCOM</p></td></tr></table>
+<table>
+<tr><td colspan="5">Margens de Lucro<br>[CONFIDENCIAL]<br>Em %</td></tr>
+<tr><td>---</td><td colspan="2">Início da investigação</td><td colspan="2">Período atualizado</td></tr>
+<tr><td></td><td>2017</td><td>2018</td><td>2017</td><td>2018</td></tr>
+<tr><td>Margem Bruta</td><td>Conf</td><td>Conf</td><td>Conf</td><td>Conf</td></tr>
+<tr><td>Margem Operacional</td><td>Conf</td><td>Conf</td><td>Conf</td><td>Conf</td></tr>
+<tr><td>Margem Operacional s/RF</td><td>Conf</td><td>Conf</td><td>Conf</td><td>Conf</td></tr>
+<tr><td>Margem Operacional s/RF e OD</td><td>Conf</td><td>Conf</td><td>Conf</td><td>Conf</td></tr>
+<tr><td colspan="5">Fonte: Indústria doméstica.<br>Elaboração: SDCOM</td></tr>
+</table>
 
 Em relação à margem bruta reportada para o período atualizado, observou-se divergência de 15,6%, para 2017, e 1,2%, para 2018, em relação aos dados previamente reportados para fins de início da investigação; em relação à margem operacional, as diferenças foram de 211,1%, para 2017, e 43,5%, para 2018. Já a margem operacional exceto resultado financeiro divergiu 38,0|%, para 2017, e 12,4%, para 2018; a margem operacional exceto resultado financeiro e outras despesas divergiu 28,1%, para 2017, e 13,0%, para 2018, sempre em relação aos dados previamente reportados e que foram utilizados para fins de início da investigação.
 
 A tabela a seguir apresenta o custo de produção e o preço de venda reportados:
 
-<table><tr><td rowspan="1" colspan="5"><p>Custo de produção e Preço de Venda no mercado interno [CONFIDENCIAL/RESTRITO]</p><p>(R$ correntes/t)</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="2"><p>Para fins de início de investigação</p></td><td rowspan="1" colspan="2"><p>Para o período atualizado</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Custo de produção</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td><td rowspan="1" colspan="1"><p>[CONF.]</p></td></tr><tr><td rowspan="1" colspan="1"><p>Preço de venda no mercado interno</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td><td rowspan="1" colspan="1"><p>[Restrito]</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fonte: Indústria doméstica.</p><p>Elaboração: SDCOM</p></td></tr></table>
+<table>
+<tr><td colspan="5">Custo de produção e Preço de Venda no mercado interno [CONFIDENCIAL/RESTRITO]<br>(R$ correntes/t)</td></tr>
+<tr><td></td><td colspan="2">Para fins de início de investigação</td><td colspan="2">Para o período atualizado</td></tr>
+<tr><td></td><td>2017</td><td>2018</td><td>2017</td><td>2018</td></tr>
+<tr><td>Custo de produção</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td><td>[CONF.]</td></tr>
+<tr><td>Preço de venda no mercado interno</td><td>[Restrito]</td><td>[Restrito]</td><td>[Restrito]</td><td>[Restrito]</td></tr>
+<tr><td colspan="5">Fonte: Indústria doméstica.<br>Elaboração: SDCOM</td></tr>
+</table>
 
 Em relação ao custo de produção reportado para o período atualizado, a divergência foi -3,2%, para 2017, e 8,3%, para 2018, sempre em relação aos dados reportados para fins de início da investigação.
 

@@ -31,15 +31,29 @@ O PRESIDENTE DO INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA, no uso de suas
 
 CARLOS VON DOELLINGER
 
-## ANEXO l — <table><tr><td><p>PLANO DE METAS DE DESEMPENHO INSTITUCIONAL</p></td></tr><tr><td></td></tr><tr><td><p>Metas Globais 2020</p></td></tr></table>
+## ANEXO l —
 
-<table><tr></tr><tr><td><p>Descrição da Meta</p></td><td><p>Quantidade</p></td></tr><tr><td><p>META 1: : Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais</p></td><td><p>61</p></td></tr><tr><td><p>META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td><td><p>476</p></td></tr><tr><td><p>META 3: Apresentação de estudos e pesquisas em eventos externos</p></td><td><p>52</p></td></tr><tr><td><p>META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td><td><p>76</p></td></tr></table>
+PLANO DE METAS DE DESEMPENHO INSTITUCIONAL
 
-<table><tr></tr><tr><td><p>Metas Intermediárias 2020</p></td></tr></table>
+Metas Globais 2020
+
+| Descrição da Meta | Quantidade |
+| --- | --- |
+| META 1: : Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais | 61 |
+| META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 476 |
+| META 3: Apresentação de estudos e pesquisas em eventos externos | 52 |
+| META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 76 |
+
+Metas Intermediárias 2020
 
 Metas Finalísticas
 
-<table><tr></tr><tr><td><p>Descrição da meta</p></td><td><p>DIEST1</p></td><td><p>DIMAC2</p></td><td><p>DINTE3</p></td><td><p>DIRUR4</p></td><td><p>DISET5</p></td><td><p>DISOC6</p></td><td><p>ASTEC7</p></td></tr><tr><td><p>META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais</p></td><td><p>08</p></td><td><p>04</p></td><td><p>15</p></td><td><p>12</p></td><td><p>02</p></td><td><p>20</p></td><td><p>0</p></td></tr><tr><td><p>META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td><td><p>100</p></td><td><p>100</p></td><td><p>65</p></td><td><p>68</p></td><td><p>60</p></td><td><p>80</p></td><td><p>03</p></td></tr><tr><td><p>META 3: Apresentação de estudos e pesquisas em eventos externos</p></td><td><p>08</p></td><td><p>10</p></td><td><p>15</p></td><td><p>07</p></td><td><p>02</p></td><td><p>10</p></td><td><p>0</p></td></tr><tr><td><p>META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td><td><p>12</p></td><td><p>20</p></td><td><p>20</p></td><td><p>06</p></td><td><p>08</p></td><td><p>10</p></td><td><p>0</p></td></tr></table>
+| Descrição da meta | DIEST1 | DIMAC2 | DINTE3 | DIRUR4 | DISET5 | DISOC6 | ASTEC7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais | 08 | 04 | 15 | 12 | 02 | 20 | 0 |
+| META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 100 | 100 | 65 | 68 | 60 | 80 | 03 |
+| META 3: Apresentação de estudos e pesquisas em eventos externos | 08 | 10 | 15 | 07 | 02 | 10 | 0 |
+| META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 12 | 20 | 20 | 06 | 08 | 10 | 0 |
 
 1\. Diretoria de Estudos e Políticas do Estado, das Instituições e da Democracia.
 
@@ -55,4 +69,28 @@ Metas Finalísticas
 
 7\. Assessoria Técnica da Presidência.
 
-<table><tr><td><p>Metas de Gestão 2020</p></td></tr><tr><td></td></tr><tr><td><p>Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Realização de monitoramento de riscos nas diretorias da área finalística, assessorias e unidades seccionais de auditoria interna, corregedoria e ouvidoria</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Assessoria de Imprensa e Comunicação - ASCOM</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Elaboração de uma proposta de Manual do Ipea para Atendimento à Imprensa</p></td><td><p>100%</p></td></tr><tr><td><p>Elaboração de uma proposta de Manual do Ipea para a Realização de Eventos</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Diretoria de Desenvolvimento Institucional - DIDES</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Implementação de novo modelo de gestão institucional, mediante a adoção de 8 (oito) procedimentos setorizados de modernização gerencial</p></td><td><p>100%</p></td></tr><tr><td><p>Produção de um livro sobre cenários prospectivos para as Bibliotecas da Administração Pública Federal</p></td><td><p>85%</p></td></tr><tr><td></td></tr><tr><td><p>Auditoria Interna - AUDIN</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Execução do Plano Anual de Atividades de Auditoria - PAIN/2020 aprovado pela Controladoria Geral da União - CGU</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Corregedoria - COREG</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Gerenciamento, acompanhamento e promoção da condução de atividades correcionais em atendimento a demandas do ano de 2020, consoante competências previstas no Decreto nº 5.480, de 30/06/2005, na Instrução Normativa CGU nº 14, de 14/11/2018 e demais legislação correlata</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Ouvidoria - OUVID</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União - CGU</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Unidade Descentralizada do IPEA no Rio de Janeiro</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Implementação de novo modelo de gestão institucional, mediante a adoção de 8 (oito) procedimentos setorizados de modernização gerencial</p></td><td><p>100%</p></td></tr></table>
+| Metas de Gestão 2020 |  |
+| --- | --- |
+| Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA |  |
+| Descrição da meta | Meta |
+| Realização de monitoramento de riscos nas diretorias da área finalística, assessorias e unidades seccionais de auditoria interna, corregedoria e ouvidoria | 100% |
+| Assessoria de Imprensa e Comunicação - ASCOM |  |
+| Descrição da meta | Meta |
+| Elaboração de uma proposta de Manual do Ipea para Atendimento à Imprensa | 100% |
+| Elaboração de uma proposta de Manual do Ipea para a Realização de Eventos | 100% |
+| Diretoria de Desenvolvimento Institucional - DIDES |  |
+| Descrição da meta | Meta |
+| Implementação de novo modelo de gestão institucional, mediante a adoção de 8 (oito) procedimentos setorizados de modernização gerencial | 100% |
+| Produção de um livro sobre cenários prospectivos para as Bibliotecas da Administração Pública Federal | 85% |
+| Auditoria Interna - AUDIN |  |
+| Descrição da meta | Meta |
+| Execução do Plano Anual de Atividades de Auditoria - PAIN/2020 aprovado pela Controladoria Geral da União - CGU | 100% |
+| Corregedoria - COREG |  |
+| Descrição da meta | Meta |
+| Gerenciamento, acompanhamento e promoção da condução de atividades correcionais em atendimento a demandas do ano de 2020, consoante competências previstas no Decreto nº 5.480, de 30/06/2005, na Instrução Normativa CGU nº 14, de 14/11/2018 e demais legislação correlata | 100% |
+| Ouvidoria - OUVID |  |
+| Descrição da meta | Meta |
+| Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União - CGU | 100% |
+| Unidade Descentralizada do IPEA no Rio de Janeiro |  |
+| Descrição da meta | Meta |
+| Implementação de novo modelo de gestão institucional, mediante a adoção de 8 (oito) procedimentos setorizados de modernização gerencial | 100% |

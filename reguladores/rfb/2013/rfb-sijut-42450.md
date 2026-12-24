@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42450/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42450/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42450"
-sha256_texto: "346f12c7cabd669f082c0ab39ec73187c80f8716b9768952f0b17451e19cb0ec"
+sha256_texto: "793fdae733b0659bc50a667347132f1f2511e7eee25419694c51b4239a737fed"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 13, de 28 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>033.489.821-89 </p>    </td>    <td>    <p>PATROCINIO GONZALES LUGO </p>    </td>    <td>    <p>18358.720010/2012-22 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 033.489.821-89 | PATROCINIO GONZALES LUGO | 18358.720010/2012-22 |
 
 ELVIS CAIÇARA DA SILVA
 

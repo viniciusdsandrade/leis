@@ -45,8 +45,12 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROGRAMA UPA 24h</p></td><td><p>CATEGORIA</p></td><td><p>PROPOSTA</p></td><td><p>NUP-SEI</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA</p><p>PROPOSTA R$</p></td><td><p>VALOR</p><p>REPASSADO R$</p></td></tr><tr><td><p>SP</p></td><td><p>Santo André</p></td><td><p>354780</p></td><td><p>2013 PAC2</p></td><td><p>Ampliada</p><p>Porte II</p></td><td><p>11243.645000/1130-04</p></td><td><p>25000.110995/2013-70</p></td><td><p>Item do anexo da Portaria nº 1.580, de 1º de agosto de 2013</p></td><td><p>361.836,00</p></td><td><p>361.836,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROGRAMA UPA 24h | CATEGORIA | PROPOSTA | NUP-SEI | PORTARIA DE HABILITAÇÃO | VALOR DA<br>PROPOSTA R$ | VALOR<br>REPASSADO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Santo André | 354780 | 2013 PAC2 | Ampliada<br>Porte II | 11243.645000/1130-04 | 25000.110995/2013-70 | Item do anexo da Portaria nº 1.580, de 1º de agosto de 2013 | 361.836,00 | 361.836,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROGRAMA</p><p>UPA 24h</p></td><td><p>CATEGORIA</p></td><td><p>PROPOSTA</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA PROPOSTA</p><p>R$</p></td><td><p>VALOR</p><p>REPASSADO</p><p>R$</p></td></tr><tr><td><p>SP</p></td><td><p>Santo André</p></td><td><p>354780</p></td><td><p>2013 PAC2</p></td><td><p>Ampliada</p><p>Porte II</p></td><td><p>11243.645000/1130-34</p></td><td><p>Anexo da Portaria nº 3.176/GM/MS, de 26 de dezembro de 2013</p></td><td><p></p><p>752.884,00</p></td><td><p></p><p>752.884,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROGRAMA<br>UPA 24h | CATEGORIA | PROPOSTA | PORTARIA DE HABILITAÇÃO | VALOR DA PROPOSTA<br>R$ | VALOR<br>REPASSADO<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Santo André | 354780 | 2013 PAC2 | Ampliada<br>Porte II | 11243.645000/1130-34 | Anexo da Portaria nº 3.176/GM/MS, de 26 de dezembro de 2013 | 752.884,00 | 752.884,00 |

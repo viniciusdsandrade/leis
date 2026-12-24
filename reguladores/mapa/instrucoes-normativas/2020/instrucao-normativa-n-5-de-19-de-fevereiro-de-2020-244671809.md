@@ -47,4 +47,8 @@ JOSÉ GUILHERME TOLLSTADIUS LEAL
 
 "O envio foi fumigado com brometo de metila (especificar: dose ou concentração, temperatura, tempo de exposição) para o controle de*Lobesia botrana*, sob supervisão oficial", conforme quadro abaixo.
 
-<table><tr></tr><tr><td><p>Temperatura (°C)</p></td><td><p>Dose(g/m3)</p></td><td><p>Leituras mínimas de concentração (g):</p></td></tr><tr><td></td><td></td><td><p>0,5 horas</p></td><td><p>3 horas</p></td></tr><tr><td><p>&gt; 10</p></td><td><p>56</p></td><td><p>50</p></td><td><p>40</p></td></tr><tr><td><p>&gt; 4,5</p></td><td><p>64</p></td><td><p>55</p></td><td><p>45</p></td></tr></table>
+| Temperatura (°C) | Dose(g/m3) | Leituras mínimas de concentração (g): |  |
+| --- | --- | --- | --- |
+|  |  | 0,5 horas | 3 horas |
+| &gt; 10 | 56 | 50 | 40 |
+| &gt; 4,5 | 64 | 55 | 45 |

@@ -27,10 +27,15 @@ baixado_em: 2026-11-28
 
 **1.Escola Politécnica de Minas Gerais –POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Procfit  Gestão Orientada a Processos Ltda      </strong></p><p></p>            </td>   <td>    <p>           09.067.820/0001-75      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1522012, nome:                ERPM PDV                , versão:                1.082                , código MD-5:                2B4F192E09A24AF7A462532AE37F901F  *ERPM_PDV      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Procfit Gestão Orientada a Processos Ltda** | 09.067.820/0001-75 | Laudo de Análise Funcional de PAF-ECF número POL1522012, nome: ERPM PDV , versão: 1.082 , código MD-5: 2B4F192E09A24AF7A462532AE37F901F \*ERPM\_PDV |
 
 **2. Instituto Filadélfiade Londrina – IFL**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      EC  Sistemas de Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>           00.464.720/0001-08      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número IFL0202012, nome:                ECOPAF                , versão:                1.2                , código MD-5:                B4699931E0415B28B902371F4B7FBE34      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Mercodata  Engenharia de Sistemas Ltda      </strong></p><p></p>            </td>   <td>    <p>           00.606.458/0001-99      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número IFL0192012, nome: ECOPAF, versão: 1.2,  código MD-5: B4699931E0415B28B902371F4B7FBE34      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **EC Sistemas de Informática Ltda** | 00.464.720/0001-08 | Laudo de Análise Funcional de PAF-ECF número IFL0202012, nome: ECOPAF , versão: 1.2 , código MD-5: B4699931E0415B28B902371F4B7FBE34 |
+| **Mercodata Engenharia de Sistemas Ltda** | 00.606.458/0001-99 | Laudo de Análise Funcional de PAF-ECF número IFL0192012, nome: ECOPAF, versão: 1.2, código MD-5: B4699931E0415B28B902371F4B7FBE34 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

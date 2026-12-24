@@ -23,7 +23,10 @@ A DELEGADA-ADJUNTA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE -RS, usando da c
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II, do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000- as pessoas jurídicas abaixo relacionadas, com efeitos a partir de mês subseqüente à publicação deste ano, conforme Despachos Decisórios exarados nos respectivos processos administrativos.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CONTRIBUINTE</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>92.690.106/0001-82</p></td><td><p>FASTENER COMERCIAL DE FERRAGENS E FERRAMENTAS -EIRELI</p></td><td><p>11080-731701/2014-71</p></td></tr><tr><td><p>88.918.339/0001/12</p></td><td><p>TEXSUL ENGENHARIA LTDA</p></td><td><p>11080-721474/2020-14</p></td></tr></table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 92.690.106/0001-82 | FASTENER COMERCIAL DE FERRAGENS E FERRAMENTAS -EIRELI | 11080-731701/2014-71 |
+| 88.918.339/0001/12 | TEXSUL ENGENHARIA LTDA | 11080-721474/2020-14 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

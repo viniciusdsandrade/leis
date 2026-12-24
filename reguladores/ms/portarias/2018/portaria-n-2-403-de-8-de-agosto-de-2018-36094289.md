@@ -33,7 +33,10 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Associação de Pais e Amigos dos Excepcionais - APAE Parnaíba como Centro Especializado em Reabilitação CER II, conforme Anexo VI da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Tipo de Incentivo</p></td><td><p>Modalidades</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>PI</p></td><td><p>Parnaíba</p></td><td><p>17946</p></td><td><p>Associação de Pais e Amigos dos Excepcionais - APAE Parnaíba</p></td><td><p>3344045</p></td><td><p>Municipal</p></td><td><p>Centro Especializado em Reabilitação tipo II (82.23)</p></td><td><p>Centro Especializado em Reabilitação (CER) - modalidade física (22.08) e</p></td><td><p>R$ 1.680.000,00</p></td><td><p>R$ 140.000,00</p></td><td><p>19.374.673/0001-30</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Centro Especializado em Reabilitação (CER) - modalidade intelectual (22.09)</p></td><td></td><td></td><td></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Tipo de Incentivo | Modalidades | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | Parnaíba | 17946 | Associação de Pais e Amigos dos Excepcionais - APAE Parnaíba | 3344045 | Municipal | Centro Especializado em Reabilitação tipo II (82.23) | Centro Especializado em Reabilitação (CER) - modalidade física (22.08) e | R$ 1.680.000,00 | R$ 140.000,00 | 19.374.673/0001-30 |
+|  |  |  |  |  |  |  | Centro Especializado em Reabilitação (CER) - modalidade intelectual (22.09) |  |  |  |
 
 **Art. 2º** Fica estabelecido no recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde o acréscimo no montante anual de R$ 1.680.000,00 (um milhão, seiscentos e oitenta mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Piauí e Município de Parnaíba.
 

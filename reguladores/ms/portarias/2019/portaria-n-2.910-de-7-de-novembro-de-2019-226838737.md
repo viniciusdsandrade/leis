@@ -61,4 +61,11 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE OFICINA ORTOPÉDICA
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA OR<strong>ÇAMENTÁRIO</strong></p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>FUNDO ESTADUAL DE SAUDE - FES</p></td><td><p>06023708000119005</p></td><td><p>724.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>PB</p></td><td><p>JOAO PESSOA</p></td><td><p>FUNDO ESTADUAL DE SAUDE DO ESTADO DA PARAIBA - FESEP</p></td><td><p>03609595000119003</p></td><td><p>661.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>FUNDO DE SAUDE DO ESTADO DO PIAUI</p></td><td><p>06206659000119017</p></td><td><p>661.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>RN</p></td><td><p>GUAMARE</p></td><td><p>FUNDO DE SAUDE DE GUAMARE - PREFEITURA</p></td><td><p>12184274000119002</p></td><td><p>661.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO ESTADUAL DE SAUDE</p></td><td><p>04384829000119006</p></td><td><p>661.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>5 PROPOSTA(S)</p></td><td><p>3.368.000,00</p></td><td></td><td></td></tr></table>
+| **UF** | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA OR**ÇAMENTÁRIO** | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | MANAUS | FUNDO ESTADUAL DE SAUDE - FES | 06023708000119005 | 724.000,00 | 0004 | 10302201585350001 |
+| PB | JOAO PESSOA | FUNDO ESTADUAL DE SAUDE DO ESTADO DA PARAIBA - FESEP | 03609595000119003 | 661.000,00 | 0004 | 10302201585350001 |
+| PI | TERESINA | FUNDO DE SAUDE DO ESTADO DO PIAUI | 06206659000119017 | 661.000,00 | 0004 | 10302201585350001 |
+| RN | GUAMARE | FUNDO DE SAUDE DE GUAMARE - PREFEITURA | 12184274000119002 | 661.000,00 | 0004 | 10302201585350001 |
+| SE | ARACAJU | FUNDO ESTADUAL DE SAUDE | 04384829000119006 | 661.000,00 | 0004 | 10302201585350001 |
+|  |  | TOTAL | 5 PROPOSTA(S) | 3.368.000,00 |  |  |

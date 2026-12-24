@@ -137,13 +137,33 @@ ANEXO I DA PORTARIA PGR/MPF Nº 655/2012
 
 REMUNERAÇÃO DAS ATIVIDADES DAS COMISSÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>% do Subsídio de Procurador da República</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questões da prova objetiva</p></td>      <td rowspan="1" colspan="1"><p>questão</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto do resultado da prova objetiva</p></td>      <td rowspan="1" colspan="1"><p>questão por recurso</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de tema de dissertação das provas subjetivas</p></td>      <td rowspan="1" colspan="1"><p>dissertação</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questões das provas subjetivas</p></td>      <td rowspan="1" colspan="1"><p>questão</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção das provas subjetivas</p></td>      <td rowspan="1" colspan="1"><p>prova</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto do resultado das provas subjetivas</p></td>      <td rowspan="1" colspan="1"><p>questão por recurso</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto do resultado das provas subjetivas</p></td>      <td rowspan="1" colspan="1"><p>redação de texto</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arguição de candidato sobre pontos sorteados nas provas orais</p></td>      <td rowspan="1" colspan="1"><p>integrante da comissão/por candidato</p></td>      <td rowspan="1" colspan="1"><p>1,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto do resultado das provas orais</p></td>      <td rowspan="1" colspan="1"><p>recurso por disciplina</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de títulos</p></td>      <td rowspan="1" colspan="1"><p>por candidato</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto do resultado final do concurso referente à nota de título</p></td>      <td rowspan="1" colspan="1"><p>por recurso</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento de Heteroidentificação</p></td>      <td rowspan="1" colspan="1"><p>integrante da comissão/por candidato</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto da decisão proferida pela Comissão de Heteroidentificação</p></td>      <td rowspan="1" colspan="1"><p>por recurso</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento da Comissão Especial de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>por candidato</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto da decisão proferida pela Comissão Especial de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>por recurso</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento da Comissão Indígena</p></td>      <td rowspan="1" colspan="1"><p>integrante da comissão/por candidato</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apreciação de recurso interposto da decisão proferida pela Comissão Indígena</p></td>      <td rowspan="1" colspan="1"><p>por recurso</p></td>      <td rowspan="1" colspan="1"><p>1,47</p></td>     </tr>    </tbody>   </table>
+| Atividade | Unidade de Medida | % do Subsídio de Procurador da República |
+| --- | --- | --- |
+| Elaboração de questões da prova objetiva | questão | 1,47 |
+| Apreciação de recurso interposto do resultado da prova objetiva | questão por recurso | 0,60 |
+| Elaboração de tema de dissertação das provas subjetivas | dissertação | 1,47 |
+| Elaboração de questões das provas subjetivas | questão | 1,47 |
+| Correção das provas subjetivas | prova | 1,47 |
+| Apreciação de recurso interposto do resultado das provas subjetivas | questão por recurso | 1,47 |
+| Apreciação de recurso interposto do resultado das provas subjetivas | redação de texto | 1,47 |
+| Arguição de candidato sobre pontos sorteados nas provas orais | integrante da comissão/por candidato | 1,37 |
+| Apreciação de recurso interposto do resultado das provas orais | recurso por disciplina | 1,47 |
+| Apreciação de títulos | por candidato | 0,80 |
+| Apreciação de recurso interposto do resultado final do concurso referente à nota de título | por recurso | 1,47 |
+| Procedimento de Heteroidentificação | integrante da comissão/por candidato | 1,47 |
+| Apreciação de recurso interposto da decisão proferida pela Comissão de Heteroidentificação | por recurso | 1,47 |
+| Procedimento da Comissão Especial de Avaliação | por candidato | 1,47 |
+| Apreciação de recurso interposto da decisão proferida pela Comissão Especial de Avaliação | por recurso | 1,47 |
+| Procedimento da Comissão Indígena | integrante da comissão/por candidato | 1,47 |
+| Apreciação de recurso interposto da decisão proferida pela Comissão Indígena | por recurso | 1,47 |
 
 ANEXO II DA PORTARIA PGR/MPF Nº 655/2012
 
 REMUNERAÇÃO DE SERVIÇOS DE APLICAÇÃO DAS PROVAS OBJETIVAS E SUBJETIVAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>% do Subsídio de Procurador da República</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor de sala</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>     </tr>    </tbody>   </table>
+| Função | Unidade de Medida | % do Subsídio de Procurador da República |
+| --- | --- | --- |
+| Supervisor de sala | hora | 0,80 |
 
 (1) O valor da jornada/dia trabalhada terá como fator de multiplicação o coeficiente 7 (tempo de realização das provas = sete horas)
 
@@ -153,7 +173,21 @@ REMUNERAÇÃO PARA EXECUÇÃO E APLICAÇÃO DAS PROVAS
 
 Servidores do MPF, da Administração Pública e Colaboradores sem Vínculo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>% do Subsídio de Procurador da República</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Executor</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Médico</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fiscal de Mesa</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fiscal Itinerante</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fiscal de Sala</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enfermeiro</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auxiliar de Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Motorista</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garçom</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigilante/Segurança</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recepcionista</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Copeira</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servente</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>     </tr>    </tbody>   </table>
+| Função | Unidade de Medida | % do Subsídio de Procurador da República |
+| --- | --- | --- |
+| Executor | hora | 0,50 |
+| Médico | hora | 0,50 |
+| Fiscal de Mesa | hora | 0,35 |
+| Fiscal Itinerante | hora | 0,30 |
+| Fiscal de Sala | hora | 0,30 |
+| Enfermeiro | hora | 0,35 |
+| Auxiliar de Enfermagem | hora | 0,25 |
+| Motorista | hora | 0,25 |
+| Garçom | hora | 0,20 |
+| Vigilante/Segurança | hora | 0,20 |
+| Recepcionista | hora | 0,15 |
+| Copeira | hora | 0,15 |
+| Servente | hora | 0,15 |
 
 (1) O valor da jornada/dia trabalhada terá como fator de multiplicação o coeficiente 7 (tempo de realização das provas = sete horas).
 
@@ -163,6 +197,15 @@ ANEXO IV DA PORTARIA PGR/MPF Nº 655/2012
 
 REMUNERAÇÃO DE SERVIÇOS DE COORDENAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>% do Subsídio de Procurador da República</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Nacional</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Nacional Adjunto</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente de TI, Logística, Documentação e Orçamento</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente Adjunto</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente da Subcomissão Estadual</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro da Subcomissão Estadual</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretário da Comissão Estadual</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretário da Comissão Estadual Substituto</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>     </tr>    </tbody>   </table>
+| Função | Unidade de Medida | % do Subsídio de Procurador da República |
+| --- | --- | --- |
+| Coordenador Nacional | hora | 0,80 |
+| Coordenador Nacional Adjunto | hora | 0,70 |
+| Gerente de TI, Logística, Documentação e Orçamento | hora | 0,70 |
+| Gerente Adjunto | hora | 0,60 |
+| Presidente da Subcomissão Estadual | hora | 0,70 |
+| Membro da Subcomissão Estadual | hora | 0,50 |
+| Secretário da Comissão Estadual | hora | 0,40 |
+| Secretário da Comissão Estadual Substituto | hora | 0,30 |
 
 (1) Nos casos em que houver substituição, os ocupantes de cargos de Adjunto receberão a gratificação devida ao Titular, sendo vedada a acumulação.

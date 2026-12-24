@@ -39,7 +39,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 SC 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Carla Zamin Munaretto, oftalmologista, CRM 23319-SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 SC 06
+
+XVI - membro: Carla Zamin Munaretto, oftalmologista, CRM 23319-SC.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 4º, da Portaria SAES/MS nº 743, de 12 de julho de 2021, art. 4º, publicada no Diário Oficial da União nº 133, de 16 de julho de 2021, Seção 1, página 70, o membro a seguir:
 
@@ -47,7 +49,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 SP 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alexandre Xavier da Costa, oftalmologista, CRM 148674-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 SP 34
+
+III - membro: Alexandre Xavier da Costa, oftalmologista, CRM 148674-SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

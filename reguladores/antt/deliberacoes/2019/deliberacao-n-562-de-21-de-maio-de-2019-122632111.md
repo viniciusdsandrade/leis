@@ -31,4 +31,14 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>TAF</p></td><td><p>Nú mero Processo</p></td></tr><tr><td><p>ALVES ROCHA &amp; SILVA LTDA.</p></td><td><p>04.289.440/0001-61</p></td><td><p>52.9362</p></td><td><p>50500.314900/2019-97</p></td></tr><tr><td><p>BASTOS TURISMO NACIONAL E INTERNACIONAL LTDA. - ME</p></td><td><p>00.692.669/0001-91</p></td><td><p>42.0943</p></td><td><p>50500.314906/2019-64</p></td></tr><tr><td><p>CALADO VANS LTDA.</p></td><td><p>23.347.402/0001-62</p></td><td><p>35.9520</p></td><td><p>50500.314902/2019-86</p></td></tr><tr><td><p>CRISTIAN DE MENDONÇA OLIVEIRA - EIRELI - ME</p></td><td><p>20.263.365/0001-16</p></td><td><p>41.9156</p></td><td><p>50500.314908/2019-53</p></td></tr><tr><td><p>E. MACIEL DE BARROS &amp; CIA LTDA</p></td><td><p>47.759.204/0001-74</p></td><td><p>35.2150</p></td><td><p>50500.314901/2019-31</p></td></tr><tr><td><p>RADA TRANSPORTE E TURISMO LTDA.</p></td><td><p>01.613.995/0001-29</p></td><td><p>43.3135</p></td><td><p>50500.314904/2019-75</p></td></tr><tr><td><p>SANTANATUR VIAGENS E TURISMO LTDA. - ME</p></td><td><p>05.769.322/0001-13</p></td><td><p>31.8335</p></td><td><p>50500.314907/2019-17</p></td></tr><tr><td><p>STREETTUR VIAGENS LTDA. - ME</p></td><td><p>06.988.988/0001-25</p></td><td><p>31.4322</p></td><td><p>50500.314903/2019-21</p></td></tr><tr><td><p>WESCHENFELDER TURISMO LTDA.</p></td><td><p>03.330.983/0001-12</p></td><td><p>43.1299</p></td><td><p>50500.314905/2019-10</p></td></tr></table>
+| Razão Social | CNPJ | TAF | Nú mero Processo |
+| --- | --- | --- | --- |
+| ALVES ROCHA &amp; SILVA LTDA. | 04.289.440/0001-61 | 52.9362 | 50500.314900/2019-97 |
+| BASTOS TURISMO NACIONAL E INTERNACIONAL LTDA. - ME | 00.692.669/0001-91 | 42.0943 | 50500.314906/2019-64 |
+| CALADO VANS LTDA. | 23.347.402/0001-62 | 35.9520 | 50500.314902/2019-86 |
+| CRISTIAN DE MENDONÇA OLIVEIRA - EIRELI - ME | 20.263.365/0001-16 | 41.9156 | 50500.314908/2019-53 |
+| E. MACIEL DE BARROS &amp; CIA LTDA | 47.759.204/0001-74 | 35.2150 | 50500.314901/2019-31 |
+| RADA TRANSPORTE E TURISMO LTDA. | 01.613.995/0001-29 | 43.3135 | 50500.314904/2019-75 |
+| SANTANATUR VIAGENS E TURISMO LTDA. - ME | 05.769.322/0001-13 | 31.8335 | 50500.314907/2019-17 |
+| STREETTUR VIAGENS LTDA. - ME | 06.988.988/0001-25 | 31.4322 | 50500.314903/2019-21 |
+| WESCHENFELDER TURISMO LTDA. | 03.330.983/0001-12 | 43.1299 | 50500.314905/2019-10 |

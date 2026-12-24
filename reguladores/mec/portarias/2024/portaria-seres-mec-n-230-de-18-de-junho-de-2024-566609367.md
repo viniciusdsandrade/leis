@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202110271</p></td>      <td rowspan="1" colspan="1"><p>PEDAGOGIA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>80 (oitenta)</p></td>      <td rowspan="1" colspan="1"><p>Faculdade São Joaquim da Barra</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO EDUCACIONAL DE ITUVERAVA</p></td>      <td rowspan="1" colspan="1"><p>RUA RIO GRANDE DO NORTE, 1470, , CENTRO, SÃO JOAQUIM DA BARRA/SP</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202110271 | PEDAGOGIA (Licenciatura) | 80 (oitenta) | Faculdade São Joaquim da Barra | FUNDACAO EDUCACIONAL DE ITUVERAVA | RUA RIO GRANDE DO NORTE, 1470, , CENTRO, SÃO JOAQUIM DA BARRA/SP |

@@ -53,9 +53,26 @@ VII - Participar de eventos científicos sobre Segurança do Paciente em Serviç
 
 **Art. 6º** Além de representantes contidos no art. 5º, a COVISS poderá contar com a participação de representantes das seguintes instituições, na condição de convidado para reunião específica:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTES TITULARES NA QUALIDADE DE CONVIDADO</p><p></p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.Luciana Yumi Ue</p><p></p></td>      <td rowspan="1" colspan="1"><p>Ministério da Saúde - MS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Ana Paula Silva Cavalcante</p><p></p></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Saúde Suplementar - ANS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.Thatianny Tanferri de Brito Paranaguá</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rede Brasileira de Enfermagem e Segurança do Paciente (REBRAENSP)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Zenewton André da Silva Gama</p><p></p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Rio Grande do Norte (UFRN)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Fernanda Raphael Escobar Gimenes de Sousa</p><p></p></td>      <td rowspan="1" colspan="1"><p>Universidade de São Paulo (USP) - Ribeirão Preto/SP</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Mavilde da Luz Gonçalves Pedreira</p><p></p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de São Paulo (UNIFESP)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Ana Elisa Bauer de Camargo Silva </p><p></p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Goiás (UFG)</p><p></p></td>     </tr>    </tbody>   </table>
+| REPRESENTANTES TITULARES NA QUALIDADE DE CONVIDADO | INSTITUIÇÃO |
+| --- | --- |
+| 1.Luciana Yumi Ue | Ministério da Saúde - MS |
+| 2. Ana Paula Silva Cavalcante | Agência Nacional de Saúde Suplementar - ANS |
+| 3.Thatianny Tanferri de Brito Paranaguá | Rede Brasileira de Enfermagem e Segurança do Paciente (REBRAENSP) |
+| 4. Zenewton André da Silva Gama | Universidade Federal do Rio Grande do Norte (UFRN) |
+| 5. Fernanda Raphael Escobar Gimenes de Sousa | Universidade de São Paulo (USP) - Ribeirão Preto/SP |
+| 6. Mavilde da Luz Gonçalves Pedreira | Universidade Federal de São Paulo (UNIFESP) |
+| 7. Ana Elisa Bauer de Camargo Silva | Universidade Federal de Goiás (UFG) |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTES SUPLENTES NA QUALIDADE DE CONVIDADO</p><p></p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.Marcio André Heidtmann Monteiro</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Estado do Amazonas </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.Ana Paula Ferreira Ribeiro</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Estado da Bahia</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.Maria de Lourdes de Oliveira Moura</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Estado do Rio de Janeiro</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.Márcia Corrêa de Araújo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Estado de São Paulo</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.Aline Schio de Souza</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Estado do Mato Grosso do Sul</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.Virginia Dobkowski Franco dos Santos</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Estado do Paraná</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.Taís Fernanda da Silva Anelo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Vigilância Sanitária do Município de Porto Alegre/RS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Ricardo de Souza Kuchenbecker</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sociedade Brasileira para a Qualidade do Cuidado e Segurança do Paciente - SOBRASP</p><p></p></td>     </tr>    </tbody>   </table>
+| REPRESENTANTES SUPLENTES NA QUALIDADE DE CONVIDADO | INSTITUIÇÃO |
+| --- | --- |
+| 1.Marcio André Heidtmann Monteiro | Vigilância Sanitária do Estado do Amazonas |
+| 2.Ana Paula Ferreira Ribeiro | Vigilância Sanitária do Estado da Bahia |
+| 3.Maria de Lourdes de Oliveira Moura | Vigilância Sanitária do Estado do Rio de Janeiro |
+| 4.Márcia Corrêa de Araújo | Vigilância Sanitária do Estado de São Paulo |
+| 5.Aline Schio de Souza | Vigilância Sanitária do Estado do Mato Grosso do Sul |
+| 6.Virginia Dobkowski Franco dos Santos | Vigilância Sanitária do Estado do Paraná |
+| 7.Taís Fernanda da Silva Anelo | Vigilância Sanitária do Município de Porto Alegre/RS |
+| 8. Ricardo de Souza Kuchenbecker | Sociedade Brasileira para a Qualidade do Cuidado e Segurança do Paciente - SOBRASP |
 
 **Art. 7º** A participação de representantes de outros órgãos ou entidades na COVISS, na condição de convidado, conforme indicado no art. 6º, deverá obedecer ao regramento do parágrafo único do art. 12 desta Portaria.
 

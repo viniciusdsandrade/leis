@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4374/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4374/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4374"
-sha256_texto: "82dc7a43f46605cff889f46e742687056c5e48649a8fe16acabe68d183518478"
+sha256_texto: "dc005bf20b7ce05d1cac7d93c4df3ccfca1c95e9bc829e7aec33533207c9d2ce"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 31, de 6 de abril de 2006
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA SUBSTITUTO, no uso de suas at
 
 Data de Apresentação Declarações, demonstrativos e documentos Períodos de Apuração De Interesse Principal das Pessoas Jurídicas 7 Dacon Semestral - Demonstrativo de Apuração de Contribuições Sociais Julho a Dezembro/2005
 
-<table>    <tbody><tr>     <td>     <p>Data de Apresentação </p>        </td>          <td>     <p>Declarações, demonstrativos e documentos </p>          </td>          <td>     <p>Períodos de Apuração </p>        </td>         </tr>    <tr>     <td>     <p> </p>          </td>          <td>     <p>De Interesse Principal das Pessoas Jurídicas </p>        </td>          <td>     <p> </p>        </td>         </tr>      <tr>     <td>     <p>7 </p>        </td>          <td>     <p>Dacon Semestral - Demonstrativo de Apuração de     Contribuições Sociais </p>        </td>          <td>       <p>Julho a Dezembro/2005 </p>              </td>         </tr>   </tbody></table>
+| Data de Apresentação | Declarações, demonstrativos e documentos | Períodos de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 7 | Dacon Semestral - Demonstrativo de Apuração de Contribuições Sociais | Julho a Dezembro/2005 |
 
 **Art. 2º** Este ADE entra em vigor na data de sua publicação.
 

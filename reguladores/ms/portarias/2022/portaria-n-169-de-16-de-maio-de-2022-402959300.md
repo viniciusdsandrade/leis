@@ -39,4 +39,8 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/PB</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Recife/PE</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>HLA Diagnóstico LTDA</p></td>      <td rowspan="1" colspan="1"><p>2711842</p></td>      <td rowspan="1" colspan="1"><p>2.125</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 105/2022</p></td>      <td rowspan="1" colspan="1"><p>Barretos/SP</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Fundação Pio XII Barretos</p></td>      <td rowspan="1" colspan="1"><p>2090236</p></td>      <td rowspan="1" colspan="1"><p>1.063</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Porto Velho/RO</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Nativida - Núcleo de Atendimento em Triagem Neonatal LTDA</p></td>      <td rowspan="1" colspan="1"><p>2807203</p></td>      <td rowspan="1" colspan="1"><p>1.063</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/PB | Município/UF | Gestão | Laboratório | CNES | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- | --- |
+|  | Recife/PE | Estadual | HLA Diagnóstico LTDA | 2711842 | 2.125 |
+| Nº 105/2022 | Barretos/SP | Estadual | Fundação Pio XII Barretos | 2090236 | 1.063 |
+|  | Porto Velho/RO | Estadual | Nativida - Núcleo de Atendimento em Triagem Neonatal LTDA | 2807203 | 1.063 |

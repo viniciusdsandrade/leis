@@ -21,11 +21,19 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS no uso d
 
 **Art. 1º** Agregar os valores abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código FC</p></td><td><p>nível e descrição FC</p></td><td><p>origem</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>5224</p></td><td><p>FC-02</p></td><td><p>Gabinete da Presidência - GPR</p></td><td><p>1.185,05</p></td></tr><tr><td><p>2</p></td><td><p>Saldo decorrente do remanejamento efetuado pela Portaria GPR n. 2423/19, de 17/12/2019, publicada no DOU de 19/12/2019, Seção 1, fl.201.</p></td><td><p>233,27</p></td></tr><tr><td><p>total</p></td><td><p>1.418,32</p></td></tr></table>
+| item | código FC | nível e descrição FC | origem | valor R$ |
+| --- | --- | --- | --- | --- |
+| 1 | 5224 | FC-02 | Gabinete da Presidência - GPR | 1.185,05 |
+| 2 | Saldo decorrente do remanejamento efetuado pela Portaria GPR n. 2423/19, de 17/12/2019, publicada no DOU de 19/12/2019, Seção 1, fl.201. | 233,27 |  |  |
+| total | 1.418,32 |  |  |  |
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação da Função Comissionada abaixo relacionada, destinando-a conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>nível e descrição FC</p></td><td><p>destino</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>FC-03</p></td><td><p>Gabinete da Presidência - GPR</p></td><td><p>1.379,07</p></td></tr><tr><td><p>total</p></td><td><p>1.379,07</p></td></tr><tr><td><p>saldo</p></td><td><p>39,25</p></td></tr></table>
+| item | nível e descrição FC | destino | valor R$ |
+| --- | --- | --- | --- |
+| 1 | FC-03 | Gabinete da Presidência - GPR | 1.379,07 |
+| total | 1.379,07 |  |  |
+| saldo | 39,25 |  |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

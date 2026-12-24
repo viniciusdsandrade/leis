@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>09.493.879/0001-25</p></td>      <td rowspan="1" colspan="1"><p>082.583.67-6</p></td>      <td rowspan="1" colspan="1"><p>HKM EMPREENDIMENTOS E PARTICIPAÇÕES S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>36.892.549/0003-47</p></td>      <td rowspan="1" colspan="1"><p>084.316.74-8</p></td>      <td rowspan="1" colspan="1"><p>YINSON BERGENIA SERVIÇOS DE OPERAÇÃO LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>26</td><td>ES</td><td>09.493.879/0001-25</td><td>082.583.67-6</td><td>HKM EMPREENDIMENTOS E PARTICIPAÇÕES S/A</td></tr>
+<tr><td>27</td><td>ES</td><td>36.892.549/0003-47</td><td>084.316.74-8</td><td>YINSON BERGENIA SERVIÇOS DE OPERAÇÃO LTDA.</td></tr>
+</table>
 
 ".
 

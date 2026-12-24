@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60434/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60434/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60434"
-sha256_texto: "ac74c17a129a6fe69e853c205ccb0b3eefcd27cf88a3f15d4ae1a0b32f42e0fc"
+sha256_texto: "f327fca0258d7dc01cde4347d0f6bb11e10a17b94257fbe8861574874844355c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 9, de 21 de janeiro de 2015
@@ -39,4 +39,7 @@ ARI SILVIO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.731.172/0001-06</p>  		</td>  		<td>  			<p>MASTER  			GOLD</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  		<td>  			<p>06498003748079</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>01.731.172/0001-06</td><td>MASTER GOLD</td><td>De 671ml até 1000ml</td><td>2206.00.90 Ex 01</td><td>H</td><td>06498003748079</td></tr>
+</table>

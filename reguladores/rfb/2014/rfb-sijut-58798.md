@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58798/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58798/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58798"
-sha256_texto: "03d8cc7101b9b3b56911ccb9ace6dfe2cddd893632440a7aa5bbfe661712a6e1"
+sha256_texto: "f4ef250fa6cc9a3799cba55626580499d906d238563e3ee44271a54e795cbf3f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 32, de 28 de novembro de 2014
@@ -27,7 +27,9 @@ Art.1º.- O estabelecimento da empresa INDÚSTRIA DE AGUARDENTE E COM. DE HORTIF
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar o produto abaixo discriminado:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FLOR  			DA MANTIQUEIA</p>  		</td>  		<td>  			<p>50  			e 700</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| FLOR DA MANTIQUEIA | 50 e 700 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

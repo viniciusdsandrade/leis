@@ -59,8 +59,16 @@ LUIZ HENRIQUE MANDETTA
 
 ANEXO IHABILITAÇÃO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>351907</p></td><td><p>SP</p></td><td><p>HORTOLÂNDIA</p></td><td><p>2087693</p></td><td><p>MUNICIPAL</p></td><td><p>100195</p></td><td><p>UPA 24H PORTE I OPÇÃO III</p></td><td><p>UPA 24H OPÇÃO VI</p></td><td><p>82.41 - UPA 24H NOVA OPÇÃO III</p></td><td><p>82.69 - UPA 24H NOVA OPÇÃO VI</p></td><td><p>1.002.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7428707</p></td><td></td><td><p>100197</p></td><td></td><td></td><td></td><td></td><td><p>1.002.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.004.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ANTERIOR DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351907 | SP | HORTOLÂNDIA | 2087693 | MUNICIPAL | 100195 | UPA 24H PORTE I OPÇÃO III | UPA 24H OPÇÃO VI | 82.41 - UPA 24H NOVA OPÇÃO III | 82.69 - UPA 24H NOVA OPÇÃO VI | 1.002.000,00 |
+|  |  |  | 7428707 |  | 100197 |  |  |  |  | 1.002.000,00 |
+| TOTAL | 2.004.000,00 |  |  |  |  |  |  |  |  |  |
 
 ANEXO IIQUALIFICAÇÃO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ANTERIOR DA QUALIFICAÇÃO</p></td><td><p>OPÇÃO NOVA DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>351907</p></td><td><p>SP</p></td><td><p>HORTOLÂNDIA</p></td><td><p>2087693</p></td><td><p>MUNICIPAL</p></td><td><p>100195</p></td><td><p>UPA 24H PORTE I OPÇÃO III</p></td><td><p>UPA 24H OPÇÃO VI</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III</p></td><td><p>82.59 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VI</p></td><td><p>1.362.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7428707</p></td><td></td><td><p>100197</p></td><td></td><td></td><td></td><td></td><td><p>1.362.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.724.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ANTERIOR DA QUALIFICAÇÃO | OPÇÃO NOVA DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351907 | SP | HORTOLÂNDIA | 2087693 | MUNICIPAL | 100195 | UPA 24H PORTE I OPÇÃO III | UPA 24H OPÇÃO VI | 82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III | 82.59 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VI | 1.362.000,00 |
+|  |  |  | 7428707 |  | 100197 |  |  |  |  | 1.362.000,00 |
+| TOTAL | 2.724.000,00 |  |  |  |  |  |  |  |  |  |

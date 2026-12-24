@@ -175,33 +175,98 @@ FORMULÁRIO DE SOLICITAÇÃO DE AFASTAMENTO DO PAÍS
 
 Dados do servidor ou empregado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome completo do Servidor/Empregado (sem abreviatura):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome Social (Decreto nº 8.727, de 28 de abril de 2016):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Emprego:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Regime Jurídico: ( ) Estatutário ( ) Celetista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE nº:</p></td>      <td rowspan="1" colspan="1"><p>RG nº e Órgão Expedidor:</p></td>      <td rowspan="1" colspan="1"><p>CPF nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de origem:</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Exercício:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nome completo do Servidor/Empregado (sem abreviatura):</td></tr>
+<tr><td colspan="3">Nome Social (Decreto nº 8.727, de 28 de abril de 2016):</td></tr>
+<tr><td colspan="3">Cargo ou Emprego:</td></tr>
+<tr><td colspan="3">Regime Jurídico: ( ) Estatutário ( ) Celetista</td></tr>
+<tr><td>Matrícula SIAPE nº:</td><td>RG nº e Órgão Expedidor:</td><td>CPF nº:</td></tr>
+<tr><td>Órgão de origem:</td><td>Unidade de Exercício:</td><td>Telefone:</td></tr>
+</table>
 
 Tipo de Afastamento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>I - COM ÔNUS: quando implicarem direito a passagens e diárias, assegurados ao servidor o vencimento ou salário e demais vantagens do cargo, função ou emprego.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>II - COM ÔNUS LIMITADO: quando implicarem direito apenas ao vencimento ou salário e demais vantagens do cargo, função ou emprego.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>III - SEM ÔNUS: quando implicarem perda total do vencimento ou salário e demais vantagens do cargo, função ou emprego, e não acarretarem qualquer despesa para a Administração.</p></td>     </tr>    </tbody>   </table>
+I - COM ÔNUS: quando implicarem direito a passagens e diárias, assegurados ao servidor o vencimento ou salário e demais vantagens do cargo, função ou emprego.
+
+II - COM ÔNUS LIMITADO: quando implicarem direito apenas ao vencimento ou salário e demais vantagens do cargo, função ou emprego.
+
+III - SEM ÔNUS: quando implicarem perda total do vencimento ou salário e demais vantagens do cargo, função ou emprego, e não acarretarem qualquer despesa para a Administração.
 
 Natureza do Afastamento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Seminário/Congresso ( ) Reunião ( ) Missão ( ) Outros. Especificar:</p></td>     </tr>    </tbody>   </table>
+( ) Seminário/Congresso ( ) Reunião ( ) Missão ( ) Outros. Especificar:
 
 Enquadramento do afastamento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>I - negociação ou formalização de contratações internacionais que, comprovadamente, não possam ser realizadas no Brasil ou por intermédio de embaixadas, representações ou escritórios sediados no exterior.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>II - serviço ou aperfeiçoamento relacionado com a atividade fim do órgão ou entidade, de necessidade reconhecida pelo Ministro de Estado (Decreto nº 2.349, de 15.10.1999);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>III - intercâmbio cultural, científico ou tecnológico, acordado com interveniência do Ministério das Relações Exteriores ou de utilidade reconhecida pelo Ministro de Estado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Natureza do Evento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão ou entidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>O afastamento destina-se a apresentação de trabalho no exterior? ( ) Sim ( )Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Título do trabalho:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>IV - bolsas de estudo para curso de pós-graduação stricto sensu.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Área do conhecimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>( ) Pós-Doutorado ( ) Doutorado ( ) Mestrado ( ) Especialização ( ) Estágio ( ) Outro. Especificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Período do afastamento anterior: Início _____/_____/_______ Término: _____/_____/_______ DOU: ____/_____/_______</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>V - Licença para Capacitação (Decreto nº 9.991, de 2019)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Período: ( ) Integral: 3 meses ( ) Parcelado. Especificar:</p></td>     </tr>    </tbody>   </table>
+I - negociação ou formalização de contratações internacionais que, comprovadamente, não possam ser realizadas no Brasil ou por intermédio de embaixadas, representações ou escritórios sediados no exterior.
+
+II - serviço ou aperfeiçoamento relacionado com a atividade fim do órgão ou entidade, de necessidade reconhecida pelo Ministro de Estado (Decreto nº 2.349, de 15.10.1999);
+
+III - intercâmbio cultural, científico ou tecnológico, acordado com interveniência do Ministério das Relações Exteriores ou de utilidade reconhecida pelo Ministro de Estado;
+
+Natureza do Evento:
+
+Órgão ou entidade:
+
+O afastamento destina-se a apresentação de trabalho no exterior? ( ) Sim ( )Não
+
+Título do trabalho:
+
+IV - bolsas de estudo para curso de pós-graduação stricto sensu.
+
+Área do conhecimento:
+
+( ) Pós-Doutorado ( ) Doutorado ( ) Mestrado ( ) Especialização ( ) Estágio ( ) Outro. Especificar:
+
+Período do afastamento anterior: Início \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_\_ Término: \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_\_ DOU: \_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_\_
+
+V - Licença para Capacitação (Decreto nº 9.991, de 2019)
+
+Período: ( ) Integral: 3 meses ( ) Parcelado. Especificar:
 
 Dados do Afastamento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Período do evento: Início: _____/_____/_______ Término: _____/_____/_______</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período total do afastamento (inclusive trânsito)1: Início: _____/_____/_______ Término: _____/_____/_______</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade de Destino:</p></td>      <td rowspan="1" colspan="1"><p>País:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justificativa para o embarque ocorrer 2 (dois) ou mais dias antes e/ou depois do início ou término do evento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justificativa para solicitação da viagem em desacordo com o § 1º do art. 9º da Portaria a qual este formulário está apenso.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Período do evento: Início: _____/_____/_______ Término: _____/_____/_______</td></tr>
+<tr><td colspan="2">Período total do afastamento (inclusive trânsito)1: Início: _____/_____/_______ Término: _____/_____/_______</td></tr>
+<tr><td>Cidade de Destino:</td><td>País:</td></tr>
+<tr><td colspan="2">Justificativa para o embarque ocorrer 2 (dois) ou mais dias antes e/ou depois do início ou término do evento:</td></tr>
+<tr><td colspan="2">Justificativa para solicitação da viagem em desacordo com o § 1º do art. 9º da Portaria a qual este formulário está apenso.</td></tr>
+</table>
 
 1) Iniciar-se-á no dia da partida do território nacional e finalizar-se-á no dia da chegada ao território nacional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Finalidade do afastamento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informar a pertinência do conteúdo programático (se evento de aperfeiçoamento e/ou capacitação) com as atividades desempenhadas pelo proposto, estabelecendo vínculos com metas e objetivos institucionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informar se haverá oportunidade de melhoria no processo de trabalho do proposto após a participação no evento bem como a relevância do evento para o MDR e suas vinculadas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve participação de outro(s) servidor(es) em evento(s) semelhante(s) ou correlato(s)? ( ) Não ( ) Sim. Em caso afirmativo, informar o nome do servidor e a data da participação: Nome:________________________________________________________________________ Data: _____/_____/______</p></td>     </tr>    </tbody>   </table>
+Finalidade do afastamento:
+
+Informar a pertinência do conteúdo programático (se evento de aperfeiçoamento e/ou capacitação) com as atividades desempenhadas pelo proposto, estabelecendo vínculos com metas e objetivos institucionais:
+
+Informar se haverá oportunidade de melhoria no processo de trabalho do proposto após a participação no evento bem como a relevância do evento para o MDR e suas vinculadas:
+
+Houve participação de outro(s) servidor(es) em evento(s) semelhante(s) ou correlato(s)? ( ) Não ( ) Sim. Em caso afirmativo, informar o nome do servidor e a data da participação: Nome:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Data: \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_
 
 Financiamento do afastamento do País
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ministério do Desenvolvimento Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Entidade vinculada. Especificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Financiadora de Estudos e Projetos - FINEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Outro órgão da Administração Pública federal direta ou indireta. Especificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Entidade ou organismo internacional. Especificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Outro órgão não listado. Especificar:</p></td>     </tr>    </tbody>   </table>
+Ministério do Desenvolvimento Regional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convite, Convocatória, Carta de Aceite ou documento equivalente dirigido(a) à unidade administrativa/Entidade proponente2.</p></td>      <td rowspan="1" colspan="1"><p>( ) Sim. Especificar: ____________________________. ( ) Não. Justificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programação, agenda do evento ou documento equivalente2.</p></td>      <td rowspan="1" colspan="1"><p>( ) Sim. Especificar: ____________________________. ( ) Não. Justificar:</p></td>     </tr>    </tbody>   </table>
+Entidade vinculada. Especificar:
+
+Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq
+
+Financiadora de Estudos e Projetos - FINEP
+
+Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES
+
+Outro órgão da Administração Pública federal direta ou indireta. Especificar:
+
+Entidade ou organismo internacional. Especificar:
+
+Outro órgão não listado. Especificar:
+
+| Convite, Convocatória, Carta de Aceite ou documento equivalente dirigido(a) à unidade administrativa/Entidade proponente2. | ( ) Sim. Especificar: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. ( ) Não. Justificar: |
+| --- | --- |
+| Programação, agenda do evento ou documento equivalente2. | ( ) Sim. Especificar: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. ( ) Não. Justificar: |
 
 (2) Quando em idioma estrangeiro, deverão vir acompanhados das respectivas traduções para o português, por força do § 1º do art. 22 da Lei nº 9.784, de 29 de janeiro de 1999.
 
@@ -209,4 +274,6 @@ Financiamento do afastamento do País
 
 Despacho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ao Senhor Secretário de Coordenação Estrutural e Gestão Corporativa da Secretaria-Executiva do MDR, para adoção das providências pertinentes. Em, __/__/____.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>_____________________________________________________ Assinatura do responsável pela solicitação e da chefia imediata</p></td>     </tr>    </tbody>   </table>
+Ao Senhor Secretário de Coordenação Estrutural e Gestão Corporativa da Secretaria-Executiva do MDR, para adoção das providências pertinentes. Em, \_\_/\_\_/\_\_\_\_.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura do responsável pela solicitação e da chefia imediata

@@ -29,7 +29,8 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 No Mato Grosso:
 
-<table><tbody><tr><td> <p><strong> AMÉRICA SUL MATERIAIS AERONÁUTICOS LTDA </strong>  </p><p></p>  <p>CNPJ: 94.121.803/0002-29 </p><p></p> <p>I.E.: 131969927 </p><p></p> <p>AV. GOVERNADOR PONCE DE ARRUDA, S/N -     AEROPORTO MARECHAL RONDON </p><p></p> <p>JARDIM AEROPORTO CEP: 78110-375 </p><p></p> <p>VÁRZEA GRANDE                 ( MT )</p> </td> <td> <p>IMPORTAÇÃO E COMERCIALIZAÇÃO DE PARTES, PEÇAS E ACESSÓRIOS DE AERONAVES, SEUS MOTORES E HÉLICES. </p><p></p> <p>P.A. 0191A</p> </td> </tr></tbody></table>
+| **AMÉRICA SUL MATERIAIS AERONÁUTICOS LTDA**<br>CNPJ: 94.121.803/0002-29<br>I.E.: 131969927<br>AV. GOVERNADOR PONCE DE ARRUDA, S/N - AEROPORTO MARECHAL RONDON<br>JARDIM AEROPORTO CEP: 78110-375<br>VÁRZEA GRANDE ( MT ) | IMPORTAÇÃO E COMERCIALIZAÇÃO DE PARTES, PEÇAS E ACESSÓRIOS DE AERONAVES, SEUS MOTORES E HÉLICES.<br>P.A. 0191A |
+| --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 4 de abril de 2014.
 

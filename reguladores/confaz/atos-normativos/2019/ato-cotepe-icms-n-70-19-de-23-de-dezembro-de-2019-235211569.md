@@ -35,8 +35,15 @@ BRUNO PESSANHA NEGRIS
 
 ## ANEXO
 
-<table><tr><td><p><strong>MINAS GERAIS</strong></p></td></tr><tr><td><p>59.</p></td><td><p>HELICÓPTEROS DO BRASIL S/A - HELIBRAS</p><p><strong>CNPJ:</strong>20.367.629/0001-81</p><p><strong>I.E:</strong>324.262.204.0006</p></td></tr></table>
+| **MINAS GERAIS** |  |
+| --- | --- |
+| 59. | HELICÓPTEROS DO BRASIL S/A - HELIBRAS<br>**CNPJ:**20.367.629/0001-81<br>**I.E:**324.262.204.0006 |
 
-<table><tr><td><p><strong>PARANÁ</strong></p></td></tr><tr><td><p>51.</p></td><td><p>ESCOLA PARANAENSE DE AVIAÇÃO LTDA</p><p>CNPJ: 75.263.921/0001-46</p><p><strong>I.E:</strong>90.536.143-00</p></td></tr></table>
+| **PARANÁ** |  |
+| --- | --- |
+| 51. | ESCOLA PARANAENSE DE AVIAÇÃO LTDA<br>CNPJ: 75.263.921/0001-46<br>**I.E:**90.536.143-00 |
 
-<table><tr><td><p><strong>SÃO PAULO</strong></p></td></tr><tr><td><p>507.</p></td><td><p>DORMER PRAMET SOLUCOES PARA USINAGEM LTDA</p><p>CNPJ: 60.875.580/0004-35</p><p><strong>I.E:</strong>407.654.932.110</p></td></tr><tr><td><p>508.</p></td><td><p>KENNAMETAL DO BRASIL LTDA</p><p><strong>CNPJ:</strong>02.696.800/0001-14</p><p><strong>I.E:</strong>353.233.493.110</p></td></tr></table>
+| **SÃO PAULO** |  |
+| --- | --- |
+| 507. | DORMER PRAMET SOLUCOES PARA USINAGEM LTDA<br>CNPJ: 60.875.580/0004-35<br>**I.E:**407.654.932.110 |
+| 508. | KENNAMETAL DO BRASIL LTDA<br>**CNPJ:**02.696.800/0001-14<br>**I.E:**353.233.493.110 |

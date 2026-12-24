@@ -51,4 +51,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210750</p></td>      <td rowspan="1" colspan="1"><p>PACO DO LUMIAR</p></td>      <td rowspan="1" colspan="1"><p>MATERNIDADE PACO DO LUMIAR</p></td>      <td rowspan="1" colspan="1"><p>6209688</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>14.16 - HOSPITAL AMIGO DA CRIANÇA</p></td>      <td rowspan="1" colspan="1"><p>24.415,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>211130</p></td>      <td rowspan="1" colspan="1"><p>SAO LUIS</p></td>      <td rowspan="1" colspan="1"><p>COMPLEXO HOSPITALAR MATERNO INFANTIL DO MARANHAO</p></td>      <td rowspan="1" colspan="1"><p>2702886</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>14.16 - HOSPITAL AMIGO DA CRIANÇA</p></td>      <td rowspan="1" colspan="1"><p>166.280,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>190.695,76</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>MA</td><td>210750</td><td>PACO DO LUMIAR</td><td>MATERNIDADE PACO DO LUMIAR</td><td>6209688</td><td>ESTADUAL</td><td>14.16 - HOSPITAL AMIGO DA CRIANÇA</td><td>24.415,26</td></tr>
+<tr><td>MA</td><td>211130</td><td>SAO LUIS</td><td>COMPLEXO HOSPITALAR MATERNO INFANTIL DO MARANHAO</td><td>2702886</td><td>ESTADUAL</td><td>14.16 - HOSPITAL AMIGO DA CRIANÇA</td><td>166.280,50</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>190.695,76</td></tr>
+</table>

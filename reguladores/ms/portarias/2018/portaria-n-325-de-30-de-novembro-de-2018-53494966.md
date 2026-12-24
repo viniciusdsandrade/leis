@@ -27,4 +27,7 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>MARIUSKA LAMBERT MENGANA</p></td><td><p>G275665-Z</p></td><td><p>2500213</p></td><td><p>25000.113968/2016-00</p></td></tr><tr><td><p>ALFONSO CALZADA RODRIGUEZ</p></td><td><p>G313664-2</p></td><td><p>1500897</p></td><td><p>25000.192202/2016-75</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| MARIUSKA LAMBERT MENGANA | G275665-Z | 2500213 | 25000.113968/2016-00 |
+| ALFONSO CALZADA RODRIGUEZ | G313664-2 | 1500897 | 25000.192202/2016-75 |

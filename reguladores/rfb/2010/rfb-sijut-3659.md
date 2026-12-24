@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3659/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3659/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3659"
-sha256_texto: "f02341b53d6f75fd4d83988708107f2b805c313a6bd7aa7b160abd90b60a0f5b"
+sha256_texto: "b0912ca933f721474c5766cf0b845865fddb4c1abed18e03259f58799eba4aec"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 11, de 24 de fevereiro de 2010
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 26 DIF Papel Imune - Declaração Especial de Informações Relativas ao Controle de Papel Imune Agosto de 2009 a Janeiro de 2010
 
-<table>   <tbody><tr>     <td>    <p>Data de apresentação </p>      </td>    <td>    <p>Declarações, Demonstrativos e Documentos </p>      </td>    <td>    <p>Período de Apuração </p>       </td>    </tr>   <tr>    <td>    <p> </p>      </td>    <td>    <p>De    Interesse Principal das Pessoas Jurídicas </p>       </td>    <td>    <p> </p>      </td>    </tr>   <tr>    <td>    <p>26 </p>       </td>    <td>    <p>DIF Papel Imune - Declaração Especial de    Informações Relativas ao Controle de Papel Imune </p>      </td>    <td>    <p>Agosto de 2009 a Janeiro de 2010</p>            </td>    </tr>  </tbody></table>
+| Data de apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 26 | DIF Papel Imune - Declaração Especial de Informações Relativas ao Controle de Papel Imune | Agosto de 2009 a Janeiro de 2010 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

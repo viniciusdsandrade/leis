@@ -27,4 +27,15 @@ RAFAEL JOSE BOTELHO FARIA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendário de Atividades</p><p>Aeroportos Coordenados e de Interesse</p><p>Resolução no338/2014</p></td>      <td rowspan="1" colspan="1"><p>Verão 2023 (S23)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Declaração de Capacidade</p></td>      <td rowspan="1" colspan="1"><p>05/09/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Lista de Histórico (SHL)</p></td>      <td rowspan="1" colspan="1"><p>12/09/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para Validação dos Históricos de Slot (AHD)</p></td>      <td rowspan="1" colspan="1"><p>29/09/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para a Submissão Inicial (ISD)</p></td>      <td rowspan="1" colspan="1"><p>06/10/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Alocação Inicial (SAL)</p></td>      <td rowspan="1" colspan="1"><p>03/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conferência Internacional de Slot (SC)</p></td>      <td rowspan="1" colspan="1"><p>15/11/2022 a 18/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para Devolução de Slot (SRD)</p></td>      <td rowspan="1" colspan="1"><p>15/01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conferência Nacional de Slot (SCB)</p></td>      <td rowspan="1" colspan="1"><p>18/01/2023 a 20/01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Base de Referência (BDR)</p></td>      <td rowspan="1" colspan="1"><p>31/01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigência da Temporada</p></td>      <td rowspan="1" colspan="1"><p>26/03/2023 a 28/10/2023</p></td>     </tr>    </tbody>   </table>
+| Calendário de Atividades<br>Aeroportos Coordenados e de Interesse<br>Resolução no338/2014 | Verão 2023 (S23) |
+| --- | --- |
+| Divulgação da Declaração de Capacidade | 05/09/2022 |
+| Divulgação da Lista de Histórico (SHL) | 12/09/2022 |
+| Limite para Validação dos Históricos de Slot (AHD) | 29/09/2022 |
+| Limite para a Submissão Inicial (ISD) | 06/10/2022 |
+| Divulgação da Alocação Inicial (SAL) | 03/11/2022 |
+| Conferência Internacional de Slot (SC) | 15/11/2022 a 18/11/2022 |
+| Limite para Devolução de Slot (SRD) | 15/01/2023 |
+| Conferência Nacional de Slot (SCB) | 18/01/2023 a 20/01/2023 |
+| Divulgação da Base de Referência (BDR) | 31/01/2023 |
+| Vigência da Temporada | 26/03/2023 a 28/10/2023 |

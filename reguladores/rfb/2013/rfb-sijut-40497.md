@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40497/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40497/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40497"
-sha256_texto: "366a56205fe022301bf8dea6d5c836c7ecdd1b65ada9de5eec4101cd968d766a"
+sha256_texto: "c8a5d6bca1208b9a5029b5a22add5aa91cb1a911bbd646c13b6d73a92f235d58"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGZ nº 6, de 20 de março de 2013
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>28.892.842/0001-14</p>    </td>    <td>    <p>35.824.671/0001-51</p>    </td>    <td>    <p>36.568.335/0001-58</p>    </td>   </tr>  </table>
+| 28.892.842/0001-14 | 35.824.671/0001-51 | 36.568.335/0001-58 |
+| --- | --- | --- |

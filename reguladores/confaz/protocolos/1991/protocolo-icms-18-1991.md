@@ -66,9 +66,21 @@ Brasília, DF, 18 de julho de 1991.
 
 RELAÇÃO DE MERCADORIAS E TERMO DE DESLACRE
 
-<table><tr><td colspan="5">            <p>     REMETENTE    </p>   </td>   <td colspan="2">            <p>     DESTINATÁRIO    </p>   </td>  </tr><tr><td>            <p>     Inscrição    </p>   </td>   <td>            <p>     UF    </p>   </td>   <td>            <p>     Nota Fiscal nº    </p>   </td>   <td>            <p>     Valor    </p>   </td>   <td>            <p>     Mercadoria    </p>   </td>   <td>            <p>     Inscrição    </p>   </td>   <td>            <p>     UF    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td colspan="5">REMETENTE</td><td colspan="2">DESTINATÁRIO</td></tr>
+<tr><td>Inscrição</td><td>UF</td><td>Nota Fiscal nº</td><td>Valor</td><td>Mercadoria</td><td>Inscrição</td><td>UF</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tr><td>            <p>     OBSERVAÇÕES    </p>   </td>   <td>            <p>     DESLACRE    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     TERMO DE DESLACRE    </p>   </td>  </tr><tr><td>            <p>     ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________    </p>    <p>    </p>   </td>   <td>            <p>     Nesta data, efetuamos o deslacre do veículo identificado no anverso deste, nada_tendo constatado de irregular com a carga.    </p>    <p>     .............................,.....de............de199...    </p>    <p>     Nome:____________________________    </p>    <p>     Cadastro:_________________________    </p>    <p>     Assinatura:_________________________    </p>   </td>  </tr></table>
+| OBSERVAÇÕES | DESLACRE |
+| --- | --- |
+|  | TERMO DE DESLACRE |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Nesta data, efetuamos o deslacre do veículo identificado no anverso deste, nada\_tendo constatado de irregular com a carga.<br>.............................,.....de............de199...<br>Nome:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Cadastro:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
 
 GOVERNO DO ESTADO DE ......................
 

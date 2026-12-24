@@ -25,7 +25,12 @@ Considerando a reunião do CDR, havida na data de 13 de novembro de 2018,
 
 Considerando o contido na planilha abaixo,
 
-<table><tr></tr><tr><td><p>Município/UF</p></td><td><p>Projeto de Assentamento</p></td><td><p>Valor mínimo PPR (R$)</p></td><td><p>Valor Aplicável Artigo 38 do Decreto 9311/18(R$)</p></td></tr><tr><td><p>Planaltina de Goiás/GO</p></td><td><p>União Flor da Serra</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Flores de Goiás/GO</p></td><td><p>São Vicente</p></td><td><p>1.581,00</p></td><td><p>158,10</p></td></tr><tr><td><p>Água Fria de Goiás/GO</p></td><td><p>Cigano</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Buritis/MG</p></td><td><p>Mãe das Conquistas</p><p>Gado Bravo</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr></table>
+| Município/UF | Projeto de Assentamento | Valor mínimo PPR (R$) | Valor Aplicável Artigo 38 do Decreto 9311/18(R$) |
+| --- | --- | --- | --- |
+| Planaltina de Goiás/GO | União Flor da Serra | 2.151,00 | 215,10 |
+| Flores de Goiás/GO | São Vicente | 1.581,00 | 158,10 |
+| Água Fria de Goiás/GO | Cigano | 2.151,00 | 215,10 |
+| Buritis/MG | Mãe das Conquistas<br>Gado Bravo | 1.655,00 | 165,50 |
 
 **Art. 1º** Decide, aprovar os valores para a Titulação de PA's conforme planilha, a qual encontra-se em consonância com o Artigo nº 38 do Decreto 9.311/2018 e Instrução Normativa 90 de 03 de abril de 2018.
 

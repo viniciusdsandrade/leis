@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 **Art. 1º** O item 16 fica acrescido no campo referente ao Estado do Rio de Janeiro do Anexo Único do Ato COTEPE/ICMS nº 25, de 7 de junho de 2021, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>04.580.657/0001-26</p></td>      <td rowspan="1" colspan="1"><p>77.271.856</p></td>      <td rowspan="1" colspan="1"><p>EQUINOR ENERGY DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>16</td><td>RJ</td><td>04.580.657/0001-26</td><td>77.271.856</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

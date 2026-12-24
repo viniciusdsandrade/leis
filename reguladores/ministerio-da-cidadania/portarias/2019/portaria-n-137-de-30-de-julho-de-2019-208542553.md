@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.101181/2019-21:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>OLARIA/BAGRE</p></td><td><p>SALINAS</p></td><td><p>MG</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| OLARIA/BAGRE | SALINAS | MG |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.768, às fls. 190.
 

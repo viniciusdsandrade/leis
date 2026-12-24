@@ -29,15 +29,27 @@ CONSIDERANDO as manifestações das unidades federadas registradas no processo S
 
 I - o item 22 no campo referente ao Estado de Goiás:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22.</p></td>      <td rowspan="1" colspan="1"><p>DIAMOND AVIAÇÃO EIRELI</p><p>CNPJ: 01.538.574/0001-80</p><p>IE: 10.288.152-9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>22.</td><td>DIAMOND AVIAÇÃO EIRELI<br>CNPJ: 01.538.574/0001-80<br>IE: 10.288.152-9</td></tr>
+</table>
 
 II - o item 46 no campo referente ao Estado do Paraná:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46.</p></td>      <td rowspan="1" colspan="1"><p>VIAER SOLUÇÕES AERONÁUTICAS E AEROFOTOGRAFIA LTDA</p><p>CNPJ: 05.108.291/0001-50</p><p>IE: 90371239-24</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PARANÁ</td></tr>
+<tr><td>46.</td><td>VIAER SOLUÇÕES AERONÁUTICAS E AEROFOTOGRAFIA LTDA<br>CNPJ: 05.108.291/0001-50<br>IE: 90371239-24</td></tr>
+</table>
 
 III - o item 480 no campo referente ao Estado de São Paulo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>480.</p></td>      <td rowspan="1" colspan="1"><p>VILA SUÍSSA COMÉRCIO DE EQUIPAMENTOS INDUSTRIAIS LTDA</p><p>CNPJ: 16.667.804/0001-89</p><p>IE: 454.235.792.118</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>480.</td><td>VILA SUÍSSA COMÉRCIO DE EQUIPAMENTOS INDUSTRIAIS LTDA<br>CNPJ: 16.667.804/0001-89<br>IE: 454.235.792.118</td></tr>
+</table>
 
 **Art. 2º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, os itens relacionados no Anexo Único deste ato.
 
@@ -49,18 +61,63 @@ Substituta
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ACRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>RIO ACRE AEROTAXI LTDA</p><p>CNPJ: 09.235.989/0001-97</p><p>IE: 01.021.420/001-60</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ACRE</td></tr>
+<tr><td>4.</td><td>RIO ACRE AEROTAXI LTDA<br>CNPJ: 09.235.989/0001-97<br>IE: 01.021.420/001-60</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21.</p></td>      <td rowspan="1" colspan="1"><p>PARADISE SERVIÇOS AERONÁUTICOS LTDA</p><p>CNPJ: 33.513.274/0001-33</p><p>IE: 168.762.898</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BAHIA</td></tr>
+<tr><td>21.</td><td>PARADISE SERVIÇOS AERONÁUTICOS LTDA<br>CNPJ: 33.513.274/0001-33<br>IE: 168.762.898</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57.</p></td>      <td rowspan="1" colspan="1"><p>ENHANCED WORKS LTDA - EPP</p><p>CNPJ: 28.591.928/0001-07</p><p>IE: 10.704.032-8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58.</p></td>      <td rowspan="1" colspan="1"><p>GOIÁS AVIAÇÃO LTDA</p><p>CNPJ: 34.546.159/0001-28</p><p>IE: 10.771.033-1</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>57.</td><td>ENHANCED WORKS LTDA - EPP<br>CNPJ: 28.591.928/0001-07<br>IE: 10.704.032-8</td></tr>
+<tr><td>58.</td><td>GOIÁS AVIAÇÃO LTDA<br>CNPJ: 34.546.159/0001-28<br>IE: 10.771.033-1</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.</p></td>      <td rowspan="1" colspan="1"><p>SERRANA AVIAÇÃO AGRÍCOLA LTDA</p><p>CNPJ: 02.640.577/0001-93</p><p>IE: 28.384.299-7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MATO GROSSO DO SUL</td></tr>
+<tr><td>18.</td><td>SERRANA AVIAÇÃO AGRÍCOLA LTDA<br>CNPJ: 02.640.577/0001-93<br>IE: 28.384.299-7</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.</p></td>      <td rowspan="1" colspan="1"><p>IVAÍ AEROAGRÍCOLA LTDA</p><p>CNPJ: 06.100.777/0001-04</p><p>IE: 90851205-70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PARANÁ</td></tr>
+<tr><td>56.</td><td>IVAÍ AEROAGRÍCOLA LTDA<br>CNPJ: 06.100.777/0001-04<br>IE: 90851205-70</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98.</p></td>      <td rowspan="1" colspan="1"><p>A&amp;E ACESSÓRIOS TESTES E APOIO A MANUTENÇÃO AERONÁUTICA LTDA</p><p>CNPJ: 26.677.515/0001-14</p><p>IE: 87.285.928</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99.</p></td>      <td rowspan="1" colspan="1"><p>L.A.M. CARLOS INTERMEDIAÇÃO DE NEGÓCIOS LTDA</p><p>CNPJ: 37.181.249/0001-50</p><p>IE: 11.712.312</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>98.</td><td>A&amp;E ACESSÓRIOS TESTES E APOIO A MANUTENÇÃO AERONÁUTICA LTDA<br>CNPJ: 26.677.515/0001-14<br>IE: 87.285.928</td></tr>
+<tr><td>99.</td><td>L.A.M. CARLOS INTERMEDIAÇÃO DE NEGÓCIOS LTDA<br>CNPJ: 37.181.249/0001-50<br>IE: 11.712.312</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52.</p></td>      <td rowspan="1" colspan="1"><p>HORUS FERRAMENTAS E PEÇAS EIRELI</p><p>CNPJ: 01.407.940/0001-62</p><p>IE: 253901715</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>52.</td><td>HORUS FERRAMENTAS E PEÇAS EIRELI<br>CNPJ: 01.407.940/0001-62<br>IE: 253901715</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>545.</p></td>      <td rowspan="1" colspan="1"><p>AERO AVIONICS SERVIÇOS AERONÁUTICOS LTDA</p><p>CNPJ: 32.780.230/0001-07</p><p>IE: 798.219.378.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>546.</p></td>      <td rowspan="1" colspan="1"><p>AEROTÉCNICA PAULISTA SERVIÇOS E COMÉRCIO DE PEÇAS EIRELI.</p><p>CNPJ: 61.137.782/0001-08</p><p>IE: 111.270.404.112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>547.</p></td>      <td rowspan="1" colspan="1"><p>AURIAN SERVIÇOS AERONÁUTICOS EIRELI</p><p>CNPJ: 31.280.013/0001-95</p><p>IE: 119.858.749.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>548.</p></td>      <td rowspan="1" colspan="1"><p>AZUL LINHAS AÉREAS BRASILEIRAS S/A</p><p>CNPJ: 09.296.295/0148-96</p><p>IE: 795.635.929.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>549.</p></td>      <td rowspan="1" colspan="1"><p>F. LIST BRASIL INTERIORES DE AERONAVES LTDA</p><p>CNPJ: 15.339.944/0001-65</p><p>IE: 798.364.730.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>550.</p></td>      <td rowspan="1" colspan="1"><p>MASTER OFICINA MANUTENÇÃO DE AERONAVES LTDA</p><p>CNPJ: 10.142.869/0002-05</p><p>IE: 206.577.880.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>551.</p></td>      <td rowspan="1" colspan="1"><p>SIEMENS INFRAESTRUTURA E INDÚSTRIA LTDA</p><p>CNPJ: 34.776.007/0003-83</p><p>IE: 233.058.853.118</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>552.</p></td>      <td rowspan="1" colspan="1"><p>SIEMENS INFRAESTRUTURA E INDÚSTRIA LTDA.</p><p>CNPJ: 34.776.007/0004-64</p><p>IE: 407.728.573.112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>553.</p></td>      <td rowspan="1" colspan="1"><p>SIEMENS INFRAESTRUTURA E INDÚSTRIA LTDA.</p><p>CNPJ: 34.776.007/0002-00</p><p>IE: 407.728.564.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>554.</p></td>      <td rowspan="1" colspan="1"><p>T-NAX OIL &amp; GAS LTDA</p><p>CNPJ: 27.314.690/0001-00</p><p>IE: 415.108.180.114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>555.</p></td>      <td rowspan="1" colspan="1"><p>T-NAX OIL &amp; GAS LTDA</p><p>CNPJ: 27.314.690/0002-90</p><p>IE: 606.289.940.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>556.</p></td>      <td rowspan="1" colspan="1"><p>TOM AVIAÇÃO AGRÍCOLA LTDA</p><p>CNPJ: 06.952.358/0001-09</p><p>IE: 375.080.468.118</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>545.</td><td>AERO AVIONICS SERVIÇOS AERONÁUTICOS LTDA<br>CNPJ: 32.780.230/0001-07<br>IE: 798.219.378.111</td></tr>
+<tr><td>546.</td><td>AEROTÉCNICA PAULISTA SERVIÇOS E COMÉRCIO DE PEÇAS EIRELI.<br>CNPJ: 61.137.782/0001-08<br>IE: 111.270.404.112</td></tr>
+<tr><td>547.</td><td>AURIAN SERVIÇOS AERONÁUTICOS EIRELI<br>CNPJ: 31.280.013/0001-95<br>IE: 119.858.749.113</td></tr>
+<tr><td>548.</td><td>AZUL LINHAS AÉREAS BRASILEIRAS S/A<br>CNPJ: 09.296.295/0148-96<br>IE: 795.635.929.110</td></tr>
+<tr><td>549.</td><td>F. LIST BRASIL INTERIORES DE AERONAVES LTDA<br>CNPJ: 15.339.944/0001-65<br>IE: 798.364.730.119</td></tr>
+<tr><td>550.</td><td>MASTER OFICINA MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 10.142.869/0002-05<br>IE: 206.577.880.111</td></tr>
+<tr><td>551.</td><td>SIEMENS INFRAESTRUTURA E INDÚSTRIA LTDA<br>CNPJ: 34.776.007/0003-83<br>IE: 233.058.853.118</td></tr>
+<tr><td>552.</td><td>SIEMENS INFRAESTRUTURA E INDÚSTRIA LTDA.<br>CNPJ: 34.776.007/0004-64<br>IE: 407.728.573.112</td></tr>
+<tr><td>553.</td><td>SIEMENS INFRAESTRUTURA E INDÚSTRIA LTDA.<br>CNPJ: 34.776.007/0002-00<br>IE: 407.728.564.111</td></tr>
+<tr><td>554.</td><td>T-NAX OIL &amp; GAS LTDA<br>CNPJ: 27.314.690/0001-00<br>IE: 415.108.180.114</td></tr>
+<tr><td>555.</td><td>T-NAX OIL &amp; GAS LTDA<br>CNPJ: 27.314.690/0002-90<br>IE: 606.289.940.115</td></tr>
+<tr><td>556.</td><td>TOM AVIAÇÃO AGRÍCOLA LTDA<br>CNPJ: 06.952.358/0001-09<br>IE: 375.080.468.118</td></tr>
+</table>

@@ -23,6 +23,8 @@ O CORDENADOR-GERAL DE FISCALIZAÇÃO, MONITORAMENTO E APURAÇÃO DE INFRAÇÕES,
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53900.000965/2016</p></td>      <td rowspan="1" colspan="1"><p>Rádio Cultura de Aracati Ltda</p></td>      <td rowspan="1" colspan="1"><p>OM</p></td>      <td rowspan="1" colspan="1"><p>Aracati</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Advertência</p></td>      <td rowspan="1" colspan="1"><p>Art. 55 do Decreto nº 52.795/63</p></td>      <td rowspan="1" colspan="1"><p>Portaria CGFM n° 7692 de 07/12/2022</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53900.000965/2016 | Rádio Cultura de Aracati Ltda | OM | Aracati | CE | Advertência | Art. 55 do Decreto nº 52.795/63 | Portaria CGFM n° 7692 de 07/12/2022 | Portaria MC n° 112/2013 |
 
 FERNANDO RIBEIRO RAMOS

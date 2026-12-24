@@ -23,7 +23,9 @@ Informasobre alteração de local e endereço do Estado do Rio Grande do Sul par
 
 **Nº 09 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** , no uso de suas atribuições que lhe são conferidas peloinciso IX, do art. 5º do Regimento desse Conselho e tendo em vista o dispostona cláusula décima-primeira do Convênio ICMS 54/02, de 28 de junho de 2002,divulga, a seguir, a alteração nos locais e endereços no Estado do Rio Grandedo Sul para remessa dos relatórios previstos de que trata esse Convênio:
 
-<table><tr><td>               UF      <p></p>            </td>   <td>               LOCAIS  E ENDEREÇOS      <p></p>            </td>  </tr><tr><td>               RS      <p></p>            </td>   <td>    <p>           Secretaria da Fazenda do Estado do  Rio Grande do Sul 1ª Delegacia/Centro/NESUT      </p><p></p>             <p>           Rua General Câmara n º 156, 9º andar  – Centro - CEP 90016-900 - Porto Alegre (RS)      </p><p></p>            </td>  </tr></table>
+| UF | LOCAIS E ENDEREÇOS |
+| --- | --- |
+| RS | Secretaria da Fazenda do Estado do Rio Grande do Sul 1ª Delegacia/Centro/NESUT<br>Rua General Câmara n º 156, 9º andar – Centro - CEP 90016-900 - Porto Alegre (RS) |
 
 Brasília (DF), 11 de setembro de 2006.
 

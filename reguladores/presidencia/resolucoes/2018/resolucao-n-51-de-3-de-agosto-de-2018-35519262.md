@@ -23,7 +23,9 @@ Altera a Lista Brasileira de Exceções à Tarifa Externa Comum do Mercosul.
 
 **Art. 1º** Na Lista de Exceções à Tarifa Externa Comum, de que trata o Anexo II da Resolução CAMEX no125, de 2016, fica incluído, por um período de seis meses, com alíquota do Imposto de Importação de zero por cento, o código da Nomenclatura Comum do Mercosul conforme descrição e quota a seguir discriminada:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>0303.53.00</p></td><td><p>-- Sardinhas (<em>Sardina pilchardus</em>,<em>Sardinops</em>spp.,<em>Sardinella</em>spp.) (Sardinha (<em>Sardina pilchardus</em>) e sardinelas (<em>Sardinops</em>spp.,<em>Sardinella</em>spp.)*), anchoveta (espadilha*) (<em>Sprattus sprattus</em>)</p></td><td><p>50.000 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 0303.53.00 | -- Sardinhas (*Sardina pilchardus*,*Sardinops*spp.,*Sardinella*spp.) (Sardinha (*Sardina pilchardus*) e sardinelas (*Sardinops*spp.,*Sardinella*spp.)\*), anchoveta (espadilha\*) (*Sprattus sprattus*) | 50.000 toneladas |
 
 **Parágrafo único.** O disposto no inciso Iestá limitado a uma quota de 25 mil toneladas (vinte e cinco mil toneladas) trimestrais em importações licenciadas.
 

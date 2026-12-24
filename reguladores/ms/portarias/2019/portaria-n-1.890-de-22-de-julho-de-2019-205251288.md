@@ -55,4 +55,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>EBSERH HOSP. UNIV. MARIA APARECIDA PEDROSSIAN</p></td><td><p>0009709</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>13</p></td><td><p>1.372.026,24</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>UTI PEDIÁTRICO</p></td><td><p></p></td><td><p>4</p></td><td><p>422.161,92</p></td></tr><tr><td><p>TOTAL</p></td><td><p>17</p></td><td><p>1.794.188,16</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS QUALIFICADOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500270 | MS | CAMPO GRANDE | EBSERH HOSP. UNIV. MARIA APARECIDA PEDROSSIAN | 0009709 | MUNICIPAL | UTI ADULTO | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 13 | 1.372.026,24 |
+|  |  |  |  |  |  | UTI PEDIÁTRICO |  | 4 | 422.161,92 |
+| TOTAL | 17 | 1.794.188,16 |  |  |  |  |  |  |  |

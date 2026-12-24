@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64964/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64964/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64964"
-sha256_texto: "3f44590cc676da6be33509310d58c955de7dd5befffb83d8f7da6a3f8948738f"
+sha256_texto: "1818d11bd59c0bd7f2fe3958178262c3ecc7ce699d32dd34a0989e86c6f9c2c8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 10, de 8 de junho de 2015
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11075.720899/2015-18</p>  		</td>  		<td>  			<p>EMILIANO  			BORGES FLORES</p>  		</td>  		<td>  			<p>810.605.300-82</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720899/2015-18 | EMILIANO BORGES FLORES | 810.605.300-82 |
 
 **Art.2.** CANCELAR a inscrição no Registro de Ajudante de Despachante Aduaneiro, em razão da inclusão no Registro de Despachante Aduaneiro, a seguinte pessoa.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11075.001507/2006-27</p>  		</td>  		<td>  			<p>EMILIANO  			BORGES FLORES</p>  		</td>  		<td>  			<p>810.605.300-82</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.001507/2006-27 | EMILIANO BORGES FLORES | 810.605.300-82 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56309/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56309/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56309"
-sha256_texto: "b4044cd2871b42b0fc36f2c5142355e9782d7cff60e96dbe6d5349c5e4449285"
+sha256_texto: "3a69d7732e44ea1622ff417b2a0ef52ea2815c7378e036cb3980b5ddaf57d35d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 56, de 15 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE/SC, no uso da at
 
 **Art. 1º** A baixa de ofício da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da empresa abaixo relacionada por cancelamento no órgão de registro, conforme disposto no inciso IV do art. 27 da Instrução Normativa RFB nº 1.470 de 30 de maio de 2014, com efeitos a partir de 07/01/2013.
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Nome  					do contribuinte</p>  				</td>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>Processo  					Administrativo</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>TELE  					CAÇAMBA LTDA</p>  				</td>  				<td>  					<p>00.384.341/0001-08</p>  				</td>  				<td>  					<p>10920.722499/2014-95</p>  				</td>  			</tr>  		</table>
+| Nome do contribuinte | CNPJ | Processo Administrativo |
+| --- | --- | --- |
+| TELE CAÇAMBA LTDA | 00.384.341/0001-08 | 10920.722499/2014-95 |
 
 **Art. 2º** Este Ato declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

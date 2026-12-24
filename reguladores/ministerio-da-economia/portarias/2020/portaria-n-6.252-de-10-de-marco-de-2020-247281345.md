@@ -29,8 +29,34 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2209</p></td><td><p>Brasil, Nosso Propósito</p></td><td><p>6.200.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4</p></td><td><p>Governança do Patrimônio Imobiliário da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.200.000</p></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4 0001</p></td><td><p>Governança do Patrimônio Imobiliário da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.200.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>170</p></td><td><p>6.200.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>6.200.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.200.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2209 | Brasil, Nosso Propósito | 6.200.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 127 | 2209 20U4 | Governança do Patrimônio Imobiliário da União |  |  |  |  |  |  | 6.200.000 |
+| 04 127 | 2209 20U4 0001 | Governança do Patrimônio Imobiliário da União - Nacional |  |  |  |  |  |  | 6.200.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 170 | 6.200.000 |
+| TOTAL - FISCAL | 6.200.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.200.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2209</p></td><td><p>Brasil, Nosso Propósito</p></td><td><p>6.200.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4</p></td><td><p>Governança do Patrimônio Imobiliário da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.200.000</p></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4 0001</p></td><td><p>Governança do Patrimônio Imobiliário da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>6.200.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>6.200.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>6.200.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>6.200.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2209 | Brasil, Nosso Propósito | 6.200.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 127 | 2209 20U4 | Governança do Patrimônio Imobiliário da União |  |  |  |  |  |  | 6.200.000 |
+| 04 127 | 2209 20U4 0001 | Governança do Patrimônio Imobiliário da União - Nacional |  |  |  |  |  |  | 6.200.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 150 | 6.200.000 |
+| TOTAL - FISCAL | 6.200.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 6.200.000 |  |  |  |  |  |  |  |  |

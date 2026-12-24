@@ -35,7 +35,9 @@ MARCELLO DA COSTA VIEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Bahia</p><p>Processo nº 50000.031823/2020-15</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Bahia
+
+Processo nº 50000.031823/2020-15
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2021
 
@@ -43,6 +45,28 @@ Relação de Empreendimentos
 
 Programa A - Restauração e Manutenção da malha rodoviária estadual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td>      <td rowspan="1" colspan="2"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>BA-290</p></td>      <td rowspan="1" colspan="1"><p>Pavimentação BA-290 - Acesso a Vila Resende - Itanhém</p></td>      <td rowspan="1" colspan="2"><p>14.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>BA-723</p></td>      <td rowspan="1" colspan="1"><p>Restauração BA-723 - entroncamento BR 235 (Caraíbas) - Bem Bom</p></td>      <td rowspan="1" colspan="2"><p>7.540.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>BA-120</p></td>      <td rowspan="1" colspan="1"><p>Restauração - Entroncamento BA-026, Santa Terezinha - Elísio Medrado BA-120</p></td>      <td rowspan="1" colspan="2"><p>6.122.761,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>BA-270</p></td>      <td rowspan="1" colspan="1"><p>Restauração da BA-270, Mangerona -Maiquinique</p></td>      <td rowspan="1" colspan="2"><p>7.850.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>BA-504</p></td>      <td rowspan="1" colspan="1"><p>Rodovia BA-504 - Itanagra (Linha Verde) - BA-099</p></td>      <td rowspan="1" colspan="2"><p>10.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>BA-263</p></td>      <td rowspan="1" colspan="1"><p>Rodovia BA-263 - Entroncamento BA-156 (Prox. Licínio de Almeida) - Urandi</p></td>      <td rowspan="1" colspan="2"><p>8.579.253,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL A</p></td>      <td rowspan="1" colspan="2"><p>54.092.014,57</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>RODOVIA</td><td>DETALHAMENTO DO TRECHO</td><td colspan="2">CUSTO (R$)</td></tr>
+<tr><td>1</td><td>BA-290</td><td>Pavimentação BA-290 - Acesso a Vila Resende - Itanhém</td><td colspan="2">14.000.000,00</td></tr>
+<tr><td>2</td><td>BA-723</td><td>Restauração BA-723 - entroncamento BR 235 (Caraíbas) - Bem Bom</td><td colspan="2">7.540.000,00</td></tr>
+<tr><td>3</td><td>BA-120</td><td>Restauração - Entroncamento BA-026, Santa Terezinha - Elísio Medrado BA-120</td><td colspan="2">6.122.761,00</td></tr>
+<tr><td>4</td><td>BA-270</td><td>Restauração da BA-270, Mangerona -Maiquinique</td><td colspan="2">7.850.000,00</td></tr>
+<tr><td>5</td><td>BA-504</td><td>Rodovia BA-504 - Itanagra (Linha Verde) - BA-099</td><td colspan="2">10.000.000,00</td></tr>
+<tr><td>6</td><td>BA-263</td><td>Rodovia BA-263 - Entroncamento BA-156 (Prox. Licínio de Almeida) - Urandi</td><td colspan="2">8.579.253,57</td></tr>
+<tr><td colspan="3">TOTAL A</td><td colspan="2">54.092.014,57</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Cronograma Financeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA A</p></td>      <td rowspan="1" colspan="4"><p>TRIMESTRE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1500.000,00</p></td>      <td rowspan="1" colspan="1"><p>3.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>14.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.600.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.670.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.670.000,00</p></td>      <td rowspan="1" colspan="1"><p>7.540.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.312.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.310.761,00</p></td>      <td rowspan="1" colspan="1"><p>6.122.761,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>1.000.000.00</p></td>      <td rowspan="1" colspan="1"><p>2.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.275.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.275.000,00</p></td>      <td rowspan="1" colspan="1"><p>7.850.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>10.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>3.800.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.779.253,57</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>8.579.253,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>12.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>17.679.253,57</p></td>      <td rowspan="1" colspan="1"><p>12.007.000,00</p></td>      <td rowspan="1" colspan="1"><p>12.005.761,00</p></td>      <td rowspan="1" colspan="1"><p>54.092.014,57</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Cronograma Financeiro</td></tr>
+<tr><td>PROGRAMA A</td><td colspan="4">TRIMESTRE</td><td>TOTAL (R$)</td></tr>
+<tr><td>ITEM</td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>1</td><td>1500.000,00</td><td>3.000.000,00</td><td>4.750.000,00</td><td>4.750.000,00</td><td>14.000.000,00</td></tr>
+<tr><td>2</td><td>600.000,00</td><td>1.600.000,00</td><td>2.670.000,00</td><td>2.670.000,00</td><td>7.540.000,00</td></tr>
+<tr><td>3</td><td>500.000,00</td><td>1.000.000,00</td><td>2.312.000,00</td><td>2.310.761,00</td><td>6.122.761,00</td></tr>
+<tr><td>4</td><td>1.000.000.00</td><td>2.300.000,00</td><td>2.275.000,00</td><td>2.275.000,00</td><td>7.850.000,00</td></tr>
+<tr><td>5</td><td>5.000.000,00</td><td>5.000.000,00</td><td>0,00</td><td>0,00</td><td>10.000.000,00</td></tr>
+<tr><td>6</td><td>3.800.000,00</td><td>4.779.253,57</td><td>0,00</td><td>0,00</td><td>8.579.253,57</td></tr>
+<tr><td>TOTAL (R$)</td><td>12.400.000,00</td><td>17.679.253,57</td><td>12.007.000,00</td><td>12.005.761,00</td><td>54.092.014,57</td></tr>
+</table>

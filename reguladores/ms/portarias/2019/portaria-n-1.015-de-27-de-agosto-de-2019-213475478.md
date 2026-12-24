@@ -35,7 +35,11 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 14 SP 22</p></td></tr><tr><td><p>II - membro: Guilherme Mainardi Aguiar da Silva, cirurgião cardiovascular, CRM 153329;</p></td></tr><tr><td><p>III - membro: Almiro Carlos Ferro Júnior, cirurgião cardiovascular, CRM 141284.</p></td></tr></table>
+I - Nº do SNT 1 03 14 SP 22
+
+II - membro: Guilherme Mainardi Aguiar da Silva, cirurgião cardiovascular, CRM 153329;
+
+III - membro: Almiro Carlos Ferro Júnior, cirurgião cardiovascular, CRM 141284.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

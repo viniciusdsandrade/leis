@@ -29,6 +29,11 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jordana Senff</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Pretto Zatt</p></td>      <td rowspan="1" colspan="1"><p>8,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>Ligia Figueiredo Valesan</p></td>      <td rowspan="1" colspan="1"><p>8,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Pâmela Aires Ribas de Andrade Jacques</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Jordana Senff | 9,40 |
+| 2º | Fernanda Pretto Zatt | 8,39 |
+| 3° | Ligia Figueiredo Valesan | 8,31 |
+| 4º | Pâmela Aires Ribas de Andrade Jacques | 8,15 |
 
 CARLA CERDOTE DA SILVA

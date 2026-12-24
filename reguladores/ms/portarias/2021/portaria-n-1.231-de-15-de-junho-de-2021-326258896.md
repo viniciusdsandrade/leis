@@ -51,4 +51,10 @@ MARCELO ANTONIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355030</p></td>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>2077485</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>CAPS II</p></td>      <td rowspan="1" colspan="1"><p>06.17 - CAPS II</p></td>      <td rowspan="1" colspan="1"><p>R$ 397.035,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355030</p></td>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>2077485</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>06.19 - CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>R$ 477.360,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 874.395,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</td><td>VALOR A SER DEDUZIDO (R$ ANO)</td></tr>
+<tr><td>SP</td><td>355030</td><td>SÃO PAULO</td><td>2077485</td><td>ESTADUAL</td><td>CAPS II</td><td>06.17 - CAPS II</td><td>R$ 397.035,00</td></tr>
+<tr><td>SP</td><td>355030</td><td>SÃO PAULO</td><td>2077485</td><td>ESTADUAL</td><td>CAPS AD</td><td>06.19 - CAPS AD</td><td>R$ 477.360,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>R$ 874.395,00</td></tr>
+</table>

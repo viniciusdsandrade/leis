@@ -35,8 +35,152 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 16000 - Justiça do Distrito Federal e dos Territórios</p></td></tr><tr><td><p>UNIDADE: 16101 - Tribunal de Justiça do Distrito Federal</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 061</p></td><td><p>0033 4234</p></td><td><p>Apreciação e Julgamento de Causas no Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td><p>02 061</p></td><td><p>0033 4234 0053</p></td><td><p>Apreciação e Julgamento de Causas no Distrito Federal - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>381</p></td><td><p>7.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2209</p></td><td><p>Brasil, Nosso Propósito</p></td><td><p>632.755</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4</p></td><td><p>Governança do Patrimônio Imobiliário da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>632.755</p></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4 0001</p></td><td><p>Governança do Patrimônio Imobiliário da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>632.755</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>333</p></td><td><p>632.755</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>632.755</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>632.755</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26238 - Universidade Federal de Minas Gerais</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5013</p></td><td><p>Educação Superior - Graduação, Pós-Graduação, Ensino, Pesquisa e Extensão</p></td><td><p>1.547.388</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>5013 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.547.388</p></td></tr><tr><td><p>12 364</p></td><td><p>5013 20RK 0031</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.547.388</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>281</p></td><td><p>1.259.888</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>281</p></td><td><p>287.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.547.388</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.547.388</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30907 - Fundo Penitenciário Nacional</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5016</p></td><td><p>Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento</p></td><td><p>40.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 421</p></td><td><p>5016 21BP</p></td><td><p>Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.437.767</p></td></tr><tr><td><p>06 421</p></td><td><p>5016 21BP 0001</p></td><td><p>Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.437.767</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>350</p></td><td><p>23.437.767</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 421</p></td><td><p>5016 00R3</p></td><td><p>Racionalização e Modernização do Sistema Penal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.562.233</p></td></tr><tr><td><p>06 421</p></td><td><p>5016 00R3 0001</p></td><td><p>Racionalização e Modernização do Sistema Penal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.562.233</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>374</p></td><td><p>6.443.630</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>380</p></td><td><p>10.118.603</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52911 - Fundo Aeronáutico</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>5.651.722</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>6012 21A0</p></td><td><p>Aprestamento das Forças</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.651.722</p></td></tr><tr><td><p>05 151</p></td><td><p>6012 21A0 0001</p></td><td><p>Aprestamento das Forças - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.651.722</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>2.771.813</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>2.879.909</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>5.651.722</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.651.722</p></td></tr></table>
+| ÓRGÃO: 16000 - Justiça do Distrito Federal e dos Territórios |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 16101 - Tribunal de Justiça do Distrito Federal |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 7.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 061 | 0033 4234 | Apreciação e Julgamento de Causas no Distrito Federal |  |  |  |  |  |  | 7.000.000 |
+| 02 061 | 0033 4234 0053 | Apreciação e Julgamento de Causas no Distrito Federal - No Distrito Federal |  |  |  |  |  |  | 7.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 381 | 7.000.000 |
+| TOTAL - FISCAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2209 | Brasil, Nosso Propósito | 632.755 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 127 | 2209 20U4 | Governança do Patrimônio Imobiliário da União |  |  |  |  |  |  | 632.755 |
+| 04 127 | 2209 20U4 0001 | Governança do Patrimônio Imobiliário da União - Nacional |  |  |  |  |  |  | 632.755 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 333 | 632.755 |
+| TOTAL - FISCAL | 632.755 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 632.755 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26238 - Universidade Federal de Minas Gerais |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5013 | Educação Superior - Graduação, Pós-Graduação, Ensino, Pesquisa e Extensão | 1.547.388 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 5013 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 1.547.388 |
+| 12 364 | 5013 20RK 0031 | Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais |  |  |  |  |  |  | 1.547.388 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 281 | 1.259.888 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 281 | 287.500 |
+| TOTAL - FISCAL | 1.547.388 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.547.388 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 30907 - Fundo Penitenciário Nacional |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5016 | Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento | 40.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 06 421 | 5016 21BP | Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária |  |  |  |  |  |  | 23.437.767 |
+| 06 421 | 5016 21BP 0001 | Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária - Nacional |  |  |  |  |  |  | 23.437.767 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 350 | 23.437.767 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 06 421 | 5016 00R3 | Racionalização e Modernização do Sistema Penal |  |  |  |  |  |  | 16.562.233 |
+| 06 421 | 5016 00R3 0001 | Racionalização e Modernização do Sistema Penal - Nacional |  |  |  |  |  |  | 16.562.233 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 374 | 6.443.630 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 380 | 10.118.603 |
+| TOTAL - FISCAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52911 - Fundo Aeronáutico |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 5.651.722 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 151 | 6012 21A0 | Aprestamento das Forças |  |  |  |  |  |  | 5.651.722 |
+| 05 151 | 6012 21A0 0001 | Aprestamento das Forças - Nacional |  |  |  |  |  |  | 5.651.722 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 2.771.813 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 280 | 2.879.909 |
+| TOTAL - FISCAL | 5.651.722 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.651.722 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 16000 - Justiça do Distrito Federal e dos Territórios</p></td></tr><tr><td><p>UNIDADE: 16101 - Tribunal de Justiça do Distrito Federal</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 061</p></td><td><p>0033 4234</p></td><td><p>Apreciação e Julgamento de Causas no Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td><p>02 061</p></td><td><p>0033 4234 0053</p></td><td><p>Apreciação e Julgamento de Causas no Distrito Federal - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>181</p></td><td><p>7.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2209</p></td><td><p>Brasil, Nosso Propósito</p></td><td><p>632.755</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4</p></td><td><p>Governança do Patrimônio Imobiliário da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>632.755</p></td></tr><tr><td><p>04 127</p></td><td><p>2209 20U4 0001</p></td><td><p>Governança do Patrimônio Imobiliário da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>632.755</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>632.755</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>632.755</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>632.755</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26238 - Universidade Federal de Minas Gerais</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5013</p></td><td><p>Educação Superior - Graduação, Pós-Graduação, Ensino, Pesquisa e Extensão</p></td><td><p>1.547.388</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>5013 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.547.388</p></td></tr><tr><td><p>12 364</p></td><td><p>5013 20RK 0031</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.547.388</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>1.259.888</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>287.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.547.388</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.547.388</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30907 - Fundo Penitenciário Nacional</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5016</p></td><td><p>Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento</p></td><td><p>40.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 421</p></td><td><p>5016 21BP</p></td><td><p>Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.437.767</p></td></tr><tr><td><p>06 421</p></td><td><p>5016 21BP 0001</p></td><td><p>Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.437.767</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>118</p></td><td><p>23.437.767</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 421</p></td><td><p>5016 00R3</p></td><td><p>Racionalização e Modernização do Sistema Penal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.562.233</p></td></tr><tr><td><p>06 421</p></td><td><p>5016 00R3 0001</p></td><td><p>Racionalização e Modernização do Sistema Penal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.562.233</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>174</p></td><td><p>6.443.630</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>180</p></td><td><p>10.118.603</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>40.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52911 - Fundo Aeronáutico</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>5.651.722</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>6012 21A0</p></td><td><p>Aprestamento das Forças</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.651.722</p></td></tr><tr><td><p>05 151</p></td><td><p>6012 21A0 0001</p></td><td><p>Aprestamento das Forças - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.651.722</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>281</p></td><td><p>2.771.813</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>281</p></td><td><p>2.879.909</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>5.651.722</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.651.722</p></td></tr></table>
+| ÓRGÃO: 16000 - Justiça do Distrito Federal e dos Territórios |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 16101 - Tribunal de Justiça do Distrito Federal |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 7.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 061 | 0033 4234 | Apreciação e Julgamento de Causas no Distrito Federal |  |  |  |  |  |  | 7.000.000 |
+| 02 061 | 0033 4234 0053 | Apreciação e Julgamento de Causas no Distrito Federal - No Distrito Federal |  |  |  |  |  |  | 7.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 181 | 7.000.000 |
+| TOTAL - FISCAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2209 | Brasil, Nosso Propósito | 632.755 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 127 | 2209 20U4 | Governança do Patrimônio Imobiliário da União |  |  |  |  |  |  | 632.755 |
+| 04 127 | 2209 20U4 0001 | Governança do Patrimônio Imobiliário da União - Nacional |  |  |  |  |  |  | 632.755 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 150 | 632.755 |
+| TOTAL - FISCAL | 632.755 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 632.755 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26238 - Universidade Federal de Minas Gerais |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5013 | Educação Superior - Graduação, Pós-Graduação, Ensino, Pesquisa e Extensão | 1.547.388 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 5013 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 1.547.388 |
+| 12 364 | 5013 20RK 0031 | Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais |  |  |  |  |  |  | 1.547.388 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 1.259.888 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 250 | 287.500 |
+| TOTAL - FISCAL | 1.547.388 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.547.388 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 30907 - Fundo Penitenciário Nacional |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5016 | Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento | 40.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 06 421 | 5016 21BP | Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária |  |  |  |  |  |  | 23.437.767 |
+| 06 421 | 5016 21BP 0001 | Aprimoramento do Sistema Penitenciário Nacional e Incentivo ao Desenvolvimento da Inteligência Penitenciária - Nacional |  |  |  |  |  |  | 23.437.767 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 118 | 23.437.767 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 06 421 | 5016 00R3 | Racionalização e Modernização do Sistema Penal |  |  |  |  |  |  | 16.562.233 |
+| 06 421 | 5016 00R3 0001 | Racionalização e Modernização do Sistema Penal - Nacional |  |  |  |  |  |  | 16.562.233 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 174 | 6.443.630 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 180 | 10.118.603 |
+| TOTAL - FISCAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 40.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52911 - Fundo Aeronáutico |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 5.651.722 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 151 | 6012 21A0 | Aprestamento das Forças |  |  |  |  |  |  | 5.651.722 |
+| 05 151 | 6012 21A0 0001 | Aprestamento das Forças - Nacional |  |  |  |  |  |  | 5.651.722 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 281 | 2.771.813 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 281 | 2.879.909 |
+| TOTAL - FISCAL | 5.651.722 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.651.722 |  |  |  |  |  |  |  |  |

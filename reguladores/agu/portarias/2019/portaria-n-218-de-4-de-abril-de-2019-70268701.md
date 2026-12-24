@@ -105,8 +105,20 @@ ANDRÉ LUIZ DE ALMEIDA MENDONÇA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td></td><td><p>ATÉ</p><p>AJUIZAMENTO</p></td><td><p>ATÉ</p><p>CONTESTAÇÃO</p></td><td><p>ATÉ</p><p>SENTENÇA</p></td><td><p>ATÉ</p><p>ACÓRDÃO</p></td><td><p>NA</p><p>EXECUÇÃO</p></td></tr><tr><td><p>À VISTA</p></td><td><p>20%</p></td><td><p>15%</p></td><td><p>10%</p></td><td><p>5%</p></td><td><p>-</p></td></tr><tr><td><p>18 VEZES</p></td><td><p>17,5%</p></td><td><p>12,5%</p></td><td><p>7,5%</p></td><td><p>2,5%</p></td><td><p>-</p></td></tr><tr><td><p>36 VEZES</p></td><td><p>15%</p></td><td><p>10%</p></td><td><p>5%</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>48 VEZES</p></td><td><p>12,5%</p></td><td><p>7,5%</p></td><td><p>2,5%</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>60 VEZES</p></td><td><p>10%</p></td><td><p>5%</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+|  | ATÉ<br>AJUIZAMENTO | ATÉ<br>CONTESTAÇÃO | ATÉ<br>SENTENÇA | ATÉ<br>ACÓRDÃO | NA<br>EXECUÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| À VISTA | 20% | 15% | 10% | 5% | - |
+| 18 VEZES | 17,5% | 12,5% | 7,5% | 2,5% | - |
+| 36 VEZES | 15% | 10% | 5% | - | - |
+| 48 VEZES | 12,5% | 7,5% | 2,5% | - | - |
+| 60 VEZES | 10% | 5% | - | - | - |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p></p></td><td><p>ATÉ</p><p>AJUIZAMENTO</p></td><td><p>ATÉ</p><p>CONTESTAÇÃO</p></td><td><p>ATÉ</p><p>SENTENÇA</p></td><td><p>ATÉ</p><p>ACÓRDÃO</p></td><td><p>NA</p><p>EXECUÇÃO</p></td></tr><tr><td><p>À VISTA</p></td><td><p>25%</p></td><td><p>20%</p></td><td><p>15%</p></td><td><p>10%</p></td><td><p>-</p></td></tr><tr><td><p>18 VEZES</p></td><td><p>22,5%</p></td><td><p>17,5%</p></td><td><p>12,5%</p></td><td><p>7,5%</p></td><td><p>-</p></td></tr><tr><td><p>36 VEZES</p></td><td><p>20%</p></td><td><p>15%</p></td><td><p>10%</p></td><td><p>5%</p></td><td><p>-</p></td></tr><tr><td><p>48 VEZES</p></td><td><p>17,5%</p></td><td><p>12,5%</p></td><td><p>7,5%</p></td><td><p>2,5%</p></td><td><p>-</p></td></tr><tr><td><p>60 VEZES</p></td><td><p>15%</p></td><td><p>10%</p></td><td><p>5%</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+|  | ATÉ<br>AJUIZAMENTO | ATÉ<br>CONTESTAÇÃO | ATÉ<br>SENTENÇA | ATÉ<br>ACÓRDÃO | NA<br>EXECUÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| À VISTA | 25% | 20% | 15% | 10% | - |
+| 18 VEZES | 22,5% | 17,5% | 12,5% | 7,5% | - |
+| 36 VEZES | 20% | 15% | 10% | 5% | - |
+| 48 VEZES | 17,5% | 12,5% | 7,5% | 2,5% | - |
+| 60 VEZES | 15% | 10% | 5% | - | - |

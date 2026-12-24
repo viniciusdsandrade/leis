@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43987/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43987/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43987"
-sha256_texto: "25ac7618989d8c7d761f4c092d9561abba49881ca5a3cb844941e92eb37f5bec"
+sha256_texto: "3ad580b23abee7b85ea740ec077883abc5b8942d1dd4389d1f826eb61e89e6a1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 25, de 12 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Nulidade do estabelecimento abaixo, em razão de vício verificado na sua constituição:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>14.070.605/0001-63 </p>    </td>    <td>    <p>EDMILSON DE JESUS PEREIRA 82607702534 </p>    </td>    <td>    <p>10580.721808/2012-46 </p>    </td>   </tr>  </table>
+| CNPJ |  | PROCESSO |
+| --- | --- | --- |
+| 14.070.605/0001-63 | EDMILSON DE JESUS PEREIRA 82607702534 | 10580.721808/2012-46 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

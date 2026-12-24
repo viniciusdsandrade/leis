@@ -27,7 +27,15 @@ O **Diretor da Secretaria-Executiva do Conselho Nacional de Política Fazendári
 
 “
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>REFINARIA DE PETRÓLEO OU BASE</p> </td> </tr><tr><td rowspan="6"> <p>RR</p> </td> <td> <p>Óleo Diesel</p> </td> <td> <p>REFINARIA DE MANAUS S.A.</p> <p>CNPJ 40.180.943/0001-68</p> <p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM</p> <p>CEP: 69.072-070</p> </td> </tr><tr><td> <p>Gasolina Automotiva</p> </td> <td> <p>REFINARIA DE MANAUS S.A.</p> <p>CNPJ 40.180.943/0001-68</p> <p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM</p> <p>CEP: 69.072-070</p> </td> </tr><tr><td> <p>Gasolina de Aviação</p> </td> <td> <p>REFINARIA DE MANAUS S.A.</p> <p>CNPJ 40.180.943/0001-68</p> <p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM</p> <p>CEP: 69.072-070</p> </td> </tr><tr><td> <p>Querosene de Aviação</p> </td> <td> <p>REFINARIA DE MANAUS S.A.</p> <p>CNPJ 40.180.943/0001-68</p> <p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM</p> <p>CEP: 69.072-070</p> </td> </tr><tr><td> <p>Gás Liquefeito de Petróleo - GLP</p> </td> <td> <p>REFINARIA DE MANAUS S.A.</p> <p>CNPJ 40.180.943/0001-68</p> <p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM</p> <p>CEP: 69.072-070</p> </td> </tr><tr><td> <p>Óleo Combustível</p> </td> <td> <p>A responsável por substituição tributária não é a Refinaria</p> </td> </tr></tbody></table>
+<table>
+<tr><td>UF</td><td>PRODUTO</td><td>REFINARIA DE PETRÓLEO OU BASE</td></tr>
+<tr><td rowspan="6">RR</td><td>Óleo Diesel</td><td>REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM<br>CEP: 69.072-070</td></tr>
+<tr><td>Gasolina Automotiva</td><td>REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM<br>CEP: 69.072-070</td></tr>
+<tr><td>Gasolina de Aviação</td><td>REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM<br>CEP: 69.072-070</td></tr>
+<tr><td>Querosene de Aviação</td><td>REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM<br>CEP: 69.072-070</td></tr>
+<tr><td>Gás Liquefeito de Petróleo - GLP</td><td>REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM<br>CEP: 69.072-070</td></tr>
+<tr><td>Óleo Combustível</td><td>A responsável por substituição tributária não é a Refinaria</td></tr>
+</table>
 
 ”.
 

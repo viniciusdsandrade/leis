@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54550/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54550/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54550"
-sha256_texto: "e19c2dc917b23980fe329756a17740b9fe43bebdf0c3ed3f134de429cef70de1"
+sha256_texto: "e887ac09e52fda2de0b3a5c53edca31b4a76f805975a5e5ca9cdc32b6a0b17e2"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CXL nº 53, de 28 de julho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após de 29 de fevereiro de 2000 – as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de agosto de 2014, conforme proposta exarada nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.208.398/0001-49</p>  		</td>  		<td>  			<p>MOTORIZZI-COMÉRCIO  			E REPRESENTAÇÕES LTDA - ME</p>  		</td>  		<td>  			<p>11020.722075/2014-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>94.972.403/0001-46</p>  		</td>  		<td>  			<p>MÓVEIS  			FOGAÇA LTDA – EPP</p>  		</td>  		<td>  			<p>11020.722135/2014-11</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 90.208.398/0001-49 | MOTORIZZI-COMÉRCIO E REPRESENTAÇÕES LTDA - ME | 11020.722075/2014-37 |
+| 94.972.403/0001-46 | MÓVEIS FOGAÇA LTDA – EPP | 11020.722135/2014-11 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

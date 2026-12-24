@@ -35,7 +35,15 @@ IV - 35% (trinta e cinco por cento), equivalentes a US$ 417.640.000,00 (quatroce
 
 **§ 2º** A parcela da cota a que se referem os incisos II, III e IV será distribuída conforme a tabela abaixo.
 
-<table><tr></tr><tr><td><p><strong>Empresas</strong></p></td><td><p><strong>Total US$</strong></p></td></tr><tr><td><p>FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA.</p></td><td><p>269.871.000,00</p></td></tr><tr><td><p>GENERAL MOTORS DO BRASIL LTDA</p></td><td><p>235.580.000,00</p></td></tr><tr><td><p>MAN LATIN AMÉRICA INDÚSTRIA E COMÉRCIO DE VEÍCULOS LTDA</p></td><td><p>45.718.000,00</p></td></tr><tr><td><p>NISSAN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>65.393.000,00</p></td></tr><tr><td><p>RENAULT DO BRASIL S.A</p></td><td><p>115.701.000,00</p></td></tr><tr><td><p>VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA</p></td><td><p>341.669.000,00</p></td></tr><tr><td><p><strong>Total Geral</strong></p></td><td><p>1.073.932.000,00</p></td></tr></table>
+| **Empresas** | **Total US$** |
+| --- | --- |
+| FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA. | 269.871.000,00 |
+| GENERAL MOTORS DO BRASIL LTDA | 235.580.000,00 |
+| MAN LATIN AMÉRICA INDÚSTRIA E COMÉRCIO DE VEÍCULOS LTDA | 45.718.000,00 |
+| NISSAN DO BRASIL AUTOMÓVEIS LTDA | 65.393.000,00 |
+| RENAULT DO BRASIL S.A | 115.701.000,00 |
+| VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA | 341.669.000,00 |
+| **Total Geral** | 1.073.932.000,00 |
 
 **§ 3º** Serão redistribuídos para a reserva técnica, nos dias 4 de setembro de 2018 e 10 de janeiro de 2019, os saldos de cota para os quais não houver intenção de utilização por parte das empresas contempladas, bem como os saldos de cota das empresas que não se manifestarem na forma prevista no §4º.
 

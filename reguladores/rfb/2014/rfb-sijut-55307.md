@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55307/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55307/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55307"
-sha256_texto: "5b733724e255dad8b13e10033511a2c768a02bd31376e26383cd32b0fb0c953c"
+sha256_texto: "d6e7015862809d4d6fdd92a008c5b0da4bdf6850ddb63abc2ad0cb1d2520a814"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 185, de 13 de agosto de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA DE TRIGUEIRO, Chefe Substituto da Seção de Programação, Aval
 
 Autorizar o fornecimento de 24.552( vinte e quatro mil, quinhentos e cinquenta e dois) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 1.000 ml, 40 GL, idade 12anos</p>  		</td>  		<td>  			<p>24.552</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 12 YEARS | Caixas de 6 garrafas de 1.000 ml, 40 GL, idade 12anos | 24.552 |
 
 DANIEL DE SOUZA DE TRIGUEIRO

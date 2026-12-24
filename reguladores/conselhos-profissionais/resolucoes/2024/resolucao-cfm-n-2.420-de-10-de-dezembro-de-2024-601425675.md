@@ -37,115 +37,206 @@ Tesoureiro do CFM
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO ACRE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>4.552.880,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>4.456.580,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>22.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>118.799,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4.575.380,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4.575.380,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 4.552.880,00 | Despesas correntes | 4.456.580,50 |
+| --- | --- | --- | --- |
+| Receitas de capital | 22.500,00 | Despesas de capital | 118.799,50 |
+| Total | 4.575.380,00 | Total | 4.575.380,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>18.877.849,62</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>12.596.849,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.020.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>7.301.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>19.897.849,62</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>19.897.849,62</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 18.877.849,62 | Despesas correntes | 12.596.849,62 |
+| --- | --- | --- | --- |
+| Receitas de capital | 1.020.000,00 | Despesas de capital | 7.301.000,00 |
+| Total | 19.897.849,62 | Total | 19.897.849,62 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>8.928.537,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>8.781.507,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>147.030,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.928.537,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.928.537,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 8.928.537,00 | Despesas correntes | 8.781.507,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 147.030,00 |
+| Total | 8.928.537,00 | Total | 8.928.537,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO AMAPÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>5.006.188,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>5.006.188,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>4.860.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>4.860.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.866.188,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.866.188,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 5.006.188,00 | Despesas correntes | 5.006.188,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 4.860.000,00 | Despesas de capital | 4.860.000,00 |
+| Total | 9.866.188,00 | Total | 9.866.188,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DA BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>47.441.254,67</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>47.441.254,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>23.153.518,68</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>23.153.519,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>70.594.773,35</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>70.594.773,35</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 47.441.254,67 | Despesas correntes | 47.441.254,03 |
+| --- | --- | --- | --- |
+| Receitas de capital | 23.153.518,68 | Despesas de capital | 23.153.519,32 |
+| Total | 70.594.773,35 | Total | 70.594.773,35 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>22.333.875,43</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>22.288.875,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>45.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>22.333.875,43</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>22.333.875,43</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 22.333.875,43 | Despesas correntes | 22.288.875,43 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 45.000,00 |
+| Total | 22.333.875,43 | Total | 22.333.875,43 |
 
 CONSELHO REGIONAL DE MEDICINA DO DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>27.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>27.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>27.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>27.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 27.000.000,00 | Despesas correntes | 27.000.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 0,00 |
+| Total | 27.000.000,00 | Total | 27.000.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>20.979.897,34</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>20.915.497,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>259.011,32</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>323.411,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>21.238.908,66</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>21.238.908,66</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 20.979.897,34 | Despesas correntes | 20.915.497,34 |
+| --- | --- | --- | --- |
+| Receitas de capital | 259.011,32 | Despesas de capital | 323.411,32 |
+| Total | 21.238.908,66 | Total | 21.238.908,66 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>36.130.888,60</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>35.334.327,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>796.560,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>36.130.888,60</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>36.130.888,60</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 36.130.888,60 | Despesas correntes | 35.334.327,65 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 796.560,95 |
+| Total | 36.130.888,60 | Total | 36.130.888,60 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.741.630,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.741.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>15.741.630,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>15.741.630,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 15.741.630,00 | Despesas correntes | 15.741.630,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 0,00 |
+| Total | 15.741.630,00 | Total | 15.741.630,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.655.855,50</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.235.855,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>3.530.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>3.530.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>420.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>19.185.855,50</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>19.185.855,50</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 15.655.855,50 | Despesas correntes | 15.235.855,50 |
+| --- | --- | --- | --- |
+| Receitas de capital | 3.530.000,00 | Despesas de capital | 3.530.000,00 |
+|  |  | Reserva de Contingência | 420.000,00 |
+| Total | 19.185.855,50 | Total | 19.185.855,50 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>92.793.100,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>90.521.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>2.271.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>92.793.100,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>92.793.100,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 92.793.100,00 | Despesas correntes | 90.521.600,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 2.271.500,00 |
+| Total | 92.793.100,00 | Total | 92.793.100,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.305.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.255.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>2.950.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>2.950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>18.255.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>18.255.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 15.305.000,00 | Despesas correntes | 15.255.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 2.950.000,00 | Despesas de capital | 2.950.000,00 |
+|  |  | Reserva de Contingência | 50.000,00 |
+| Total | 18.255.000,00 | Total | 18.255.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>16.117.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>15.960.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.384.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.241.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>17.501.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>17.501.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 16.117.000,00 | Despesas correntes | 15.960.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 1.384.000,00 | Despesas de capital | 1.241.000,00 |
+|  |  | Reserva de Contingência | 300.000,00 |
+| Total | 17.501.000,00 | Total | 17.501.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DA PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>14.851.094,67</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>14.719.848,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>106.479,70</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>237.725,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>14.957.574,37</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>14.957.574,37</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 14.851.094,67 | Despesas correntes | 14.719.848,60 |
+| --- | --- | --- | --- |
+| Receitas de capital | 106.479,70 | Despesas de capital | 237.725,77 |
+| Total | 14.957.574,37 | Total | 14.957.574,37 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>31.628.163,97</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>31.628.163,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>31.628.163,97</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>31.628.163,97</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 31.628.163,97 | Despesas correntes | 31.628.163,97 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 0,00 |
+| Total | 31.628.163,97 | Total | 31.628.163,97 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>60.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>57.188.489,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>2.811.510,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>60.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>60.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 60.000.000,00 | Despesas correntes | 57.188.489,56 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 2.811.510,44 |
+| Total | 60.000.000,00 | Total | 60.000.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>9.286.860,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>9.061.908,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>277.698,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>47.253,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.386.860,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.386.860,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 9.286.860,00 | Despesas correntes | 9.061.908,42 |
+| --- | --- | --- | --- |
+| Receitas de capital | 100.000,00 | Despesas de capital | 277.698,38 |
+|  |  | Reserva de Contingência | 47.253,20 |
+| Total | 9.386.860,00 | Total | 9.386.860,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>94.377.590,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>90.965.721,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.411.869,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>3.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>95.377.590,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>95.377.590,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 94.377.590,00 | Despesas correntes | 90.965.721,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 1.000.000,00 | Despesas de capital | 1.411.869,00 |
+|  |  | Reserva de Contingência | 3.000.000,00 |
+| Total | 95.377.590,00 | Total | 95.377.590,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>13.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>13.090.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>210.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.300.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 13.300.000,00 | Despesas correntes | 13.090.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 210.000,00 |
+| Total | 13.300.000,00 | Total | 13.300.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE RONDÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>10.516.694,54</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>9.977.984,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>482.290,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.021.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>10.998.984,54</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>10.998.984,54</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 10.516.694,54 | Despesas correntes | 9.977.984,54 |
+| --- | --- | --- | --- |
+| Receitas de capital | 482.290,00 | Despesas de capital | 1.021.000,00 |
+| Total | 10.998.984,54 | Total | 10.998.984,54 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE RORAIMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>4.887.646,98</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>4.822.646,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>65.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4.887.646,98</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4.887.646,98</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 4.887.646,98 | Despesas correntes | 4.822.646,98 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 65.000,00 |
+| Total | 4.887.646,98 | Total | 4.887.646,98 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>50.417.890,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>50.417.890,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>51.417.890,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>51.417.890,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 50.417.890,00 | Despesas correntes | 50.417.890,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 1.000.000,00 | Despesas de capital | 1.000.000,00 |
+| Total | 51.417.890,00 | Total | 51.417.890,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>39.185.583,14</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>39.185.583,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>39.205.583,14</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>39.205.583,14</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 39.185.583,14 | Despesas correntes | 39.185.583,14 |
+| --- | --- | --- | --- |
+| Receitas de capital | 20.000,00 | Despesas de capital | 20.000,00 |
+| Total | 39.205.583,14 | Total | 39.205.583,14 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>272.137.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>259.734.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>11.902.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>272.137.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>272.137.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 272.137.000,00 | Despesas correntes | 259.734.800,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 0,00 | Despesas de capital | 11.902.200,00 |
+|  |  | Reserva de Contingência | 500.000,00 |
+| Total | 272.137.000,00 | Total | 272.137.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>9.647.382,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>9.201.396,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>85.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>530.986,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.732.382,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.732.382,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 9.647.382,00 | Despesas correntes | 9.201.396,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 85.000,00 | Despesas de capital | 530.986,00 |
+| Total | 9.732.382,00 | Total | 9.732.382,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>8.657.852,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>8.579.602,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>5.258.358,52</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>5.286.608,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.916.210,52</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.916.210,52</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 8.657.852,00 | Despesas correntes | 8.579.602,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 5.258.358,52 | Despesas de capital | 5.286.608,52 |
+|  |  | Reserva de Contingência | 50.000,00 |
+| Total | 13.916.210,52 | Total | 13.916.210,52 |
 
 CONSELHO FEDERAL DE MEDICINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>309.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>261.749.082,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>47.650.917,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>309.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>309.400.000,00</p></td>     </tr>    </tbody>   </table>
+| Receitas correntes | 309.400.000,00 | Despesas correntes | 261.749.082,94 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 47.650.917,06 |
+| Total | 309.400.000,00 | Total | 309.400.000,00 |
 
 JOSÉ HIRAN DA SILVA GALLO
 

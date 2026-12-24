@@ -31,7 +31,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Etanercepte</p> </td> <td> <p>2942.00.00</p> </td> <td> <p>Etanercepte 25 mg – injetável por frasco-ampola, seringa ou caneta preenchida.</p> <p> </p> <p>Etanercepte 50 mg – injetável por frasco-ampola, seringa ou caneta preenchida.</p> </td> <td> <p>3002.15.20</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>36</td><td>Etanercepte</td><td>2942.00.00</td><td>Etanercepte 25 mg – injetável por frasco-ampola, seringa ou caneta preenchida.<br>Etanercepte 50 mg – injetável por frasco-ampola, seringa ou caneta preenchida.</td><td>3002.15.20</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +43,13 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="2"> <p>271</p> </td> <td> <p>Heparina Sódica</p> </td> <td rowspan="2"> <p>3001.90.10</p> </td> <td rowspan="2"> <p>5.000 unidades internacionais/0,25 mL - solução injetável</p> </td> <td rowspan="2"> <p>3003.90.99<br>3004.90.99</p> </td> </tr><tr><td> <p>Contendo Heparina</p> </td> </tr><tr><td> <p>272</p> </td> <td> <p>Dapagliflozina</p> </td> <td> <p>2939.80.00</p> </td> <td> <p>10 mg - comprimido ou comprimido revestido</p> </td> <td> <p>3003.90.69<br> 3004.90.59</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="2">271</td><td>Heparina Sódica</td><td rowspan="2">3001.90.10</td><td rowspan="2">5.000 unidades internacionais/0,25 mL - solução injetável</td><td rowspan="2">3003.90.99<br>3004.90.99</td></tr>
+<tr><td>Contendo Heparina</td></tr>
+<tr><td>272</td><td>Dapagliflozina</td><td>2939.80.00</td><td>10 mg - comprimido ou comprimido revestido</td><td>3003.90.69<br>3004.90.59</td></tr>
+</table>
 
 ”.
 

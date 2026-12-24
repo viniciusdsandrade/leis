@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.437519/2017-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.797.763-XX</p></td>      <td rowspan="1" colspan="1"><p>AYLANNE PEREIRA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>2105639</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SANTO AMARO DO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>20/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.437519/2017-27 | XXX.797.763-XX | AYLANNE PEREIRA CARVALHO | 2105639 | MA | SANTO AMARO DO MARANHÃO | 20/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.437519/2017-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.797.763-XX</p></td>      <td rowspan="1" colspan="1"><p>AYLANNE PEREIRA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>2105639</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUÍS</p></td>      <td rowspan="1" colspan="1"><p>17/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.437519/2017-27 | XXX.797.763-XX | AYLANNE PEREIRA CARVALHO | 2105639 | MA | SÃO LUÍS | 17/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

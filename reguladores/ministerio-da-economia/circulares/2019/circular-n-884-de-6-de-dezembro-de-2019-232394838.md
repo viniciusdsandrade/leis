@@ -23,7 +23,18 @@ Divulgação do orçamento de novação por grupo de instituições credoras e d
 
 1.1 Distribuição do orçamento de novação por grupo de instituições credoras
 
-<table><tr></tr><tr><td><p>GRUPO</p></td><td><p>SALDO DOS CRÉDITOS EM</p><p>RCV* (R$)</p></td><td><p>% SALDO DOS CRÉDITOS EM RCV*</p></td><td><p>ALOCAÇÃO ORÇAMENTO</p><p>POR GRUPO (R$)</p></td></tr><tr><td></td><td></td><td></td><td><p>Posição: 1º/12/2019</p></td></tr><tr><td><p>CAIXA EMGEA</p></td><td><p>13.363.826.918</p></td><td><p>18,8%</p></td><td><p>2.633.425.918</p></td></tr><tr><td><p>FUNDOS SFH</p></td><td><p>3.333.942.033</p></td><td><p>4,7%</p></td><td><p>536.655.260</p></td></tr><tr><td><p>COHAB</p></td><td><p>4.016.219.994</p></td><td><p>5,6%</p></td><td><p>2.072.678.889</p></td></tr><tr><td><p>BANCOS PRI</p></td><td><p>631.651.700</p></td><td><p>0,9%</p></td><td><p>137.229.389</p></td></tr><tr><td><p>ENTES PUBLICOS</p></td><td><p>4.572.649.708</p></td><td><p>6,4%</p></td><td><p>589.324.353</p></td></tr><tr><td><p>LIQUIDANDAS</p></td><td><p>40.752.021.929</p></td><td><p>57,2%</p></td><td><p>5.277.013.766</p></td></tr><tr><td><p>APE REPASSADORAS</p></td><td><p>925.577.268</p></td><td><p>1,3%</p></td><td><p>116.872.696</p></td></tr><tr><td><p>OUTROS</p></td><td><p>3.674.480.426</p></td><td><p>5,2%</p></td><td><p>636.799.729</p></td></tr><tr><td><p>TOTAL</p></td><td><p>71.270.369.975</p></td><td></td><td><p>12.000.000.000</p></td></tr></table>
+| GRUPO | SALDO DOS CRÉDITOS EM<br>RCV\* (R$) | % SALDO DOS CRÉDITOS EM RCV\* | ALOCAÇÃO ORÇAMENTO<br>POR GRUPO (R$) |
+| --- | --- | --- | --- |
+|  |  |  | Posição: 1º/12/2019 |
+| CAIXA EMGEA | 13.363.826.918 | 18,8% | 2.633.425.918 |
+| FUNDOS SFH | 3.333.942.033 | 4,7% | 536.655.260 |
+| COHAB | 4.016.219.994 | 5,6% | 2.072.678.889 |
+| BANCOS PRI | 631.651.700 | 0,9% | 137.229.389 |
+| ENTES PUBLICOS | 4.572.649.708 | 6,4% | 589.324.353 |
+| LIQUIDANDAS | 40.752.021.929 | 57,2% | 5.277.013.766 |
+| APE REPASSADORAS | 925.577.268 | 1,3% | 116.872.696 |
+| OUTROS | 3.674.480.426 | 5,2% | 636.799.729 |
+| TOTAL | 71.270.369.975 |  | 12.000.000.000 |
 
 \*RCV - Relação de Créditos Validados
 
@@ -37,46 +48,484 @@ Diretor-Executivo
 
 ANEXO I - CAIXA/EMGEA
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>85047</p></td><td><p>00028</p></td><td><p>EMGEA / CAIXA / COHAB/PE</p></td><td><p>1,00000000</p></td></tr><tr><td><p>2º</p></td><td><p>85049</p></td><td><p>00001</p></td><td><p>EMGEA / CAIXA / COHAB/RS</p></td><td><p>1,00000000</p></td></tr><tr><td><p>3º</p></td><td><p>85050</p></td><td><p>00020</p></td><td><p>EMGEA / CAIXA / COHAB/SC</p></td><td><p>1,00000000</p></td></tr><tr><td><p>4º</p></td><td><p>85094</p></td><td><p>50132</p></td><td><p>EMGEA DELFIN</p></td><td><p>0,99047619</p></td></tr><tr><td><p>5º</p></td><td><p>85047</p></td><td><p>85047</p></td><td><p>EMGEA / CAIXA / COHAB/PE</p></td><td><p>0,95911602</p></td></tr><tr><td><p>6º</p></td><td><p>85037</p></td><td><p>51020</p></td><td><p>EMGEA / CAIXA / BANACRE</p></td><td><p>0,93814433</p></td></tr><tr><td><p>7º</p></td><td><p>85050</p></td><td><p>85050</p></td><td><p>EMGEA / CAIXA / COHAB/SC</p></td><td><p>0,93705623</p></td></tr><tr><td><p>8º</p></td><td><p>85056</p></td><td><p>00042</p></td><td><p>EMGEA / CAIXA / CDHU</p></td><td><p>0,93553114</p></td></tr><tr><td><p>9º</p></td><td><p>85054</p></td><td><p>51000</p></td><td><p>EMGEA / CAIXA / PARAIBAM</p></td><td><p>0,93467337</p></td></tr><tr><td><p>10º</p></td><td><p>85046</p></td><td><p>00017</p></td><td><p>EMGEA / CAIXA / COHAB/MT</p></td><td><p>0,91851852</p></td></tr><tr><td><p>11º</p></td><td><p>85048</p></td><td><p>85048</p></td><td><p>EMGEA / CAIXA / COHAB/RO</p></td><td><p>0,91346154</p></td></tr><tr><td><p>12º</p></td><td><p>85000</p></td><td><p>50173</p></td><td><p>EMGEA</p></td><td><p>0,90083530</p></td></tr><tr><td><p>13º</p></td><td><p>85000</p></td><td><p>50177</p></td><td><p>EMGEA</p></td><td><p>0,90083530</p></td></tr><tr><td><p>14º</p></td><td><p>85000</p></td><td><p>54420</p></td><td><p>EMGEA</p></td><td><p>0,90083530</p></td></tr><tr><td><p>15º</p></td><td><p>85060</p></td><td><p>50156</p></td><td><p>EMGEA/CAIXA/HABITASUL</p></td><td><p>0,89529590</p></td></tr><tr><td><p>16º</p></td><td><p>85000</p></td><td><p>50153</p></td><td><p>EMGEA</p></td><td><p>0,89350161</p></td></tr><tr><td><p>17º</p></td><td><p>85000</p></td><td><p>50140</p></td><td><p>EMGEA</p></td><td><p>0,88878710</p></td></tr><tr><td><p>18º</p></td><td><p>85058</p></td><td><p>85058</p></td><td><p>EMGEA / CAIXA / BEA</p></td><td><p>0,86948357</p></td></tr><tr><td><p>19º</p></td><td><p>99185</p></td><td><p>50010</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,86171340</p></td></tr><tr><td><p>20º</p></td><td><p>99185</p></td><td><p>52103</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,86171340</p></td></tr><tr><td><p>21º</p></td><td><p>85049</p></td><td><p>85049</p></td><td><p>EMGEA / CAIXA / COHAB/RS</p></td><td><p>0,86169648</p></td></tr><tr><td><p>22º</p></td><td><p>85056</p></td><td><p>85056</p></td><td><p>EMGEA / CAIXA / CDHU</p></td><td><p>0,86164623</p></td></tr><tr><td><p>23º</p></td><td><p>99185</p></td><td><p>50156</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,85816730</p></td></tr><tr><td><p>24º</p></td><td><p>85053</p></td><td><p>52101</p></td><td><p>EMGEA / CAIXA / MINAS CAIXA</p></td><td><p>0,85809988</p></td></tr><tr><td><p>25º</p></td><td><p>85000</p></td><td><p>52101</p></td><td><p>EMGEA</p></td><td><p>0,84212500</p></td></tr><tr><td><p>26º</p></td><td><p>85040</p></td><td><p>85040</p></td><td><p>EMGEA / CAIXA / BEC</p></td><td><p>0,83750000</p></td></tr><tr><td><p>27º</p></td><td><p>85036</p></td><td><p>50173</p></td><td><p>EMGEA / CAIXA / BAMERINDUS</p></td><td><p>0,83652430</p></td></tr><tr><td><p>28º</p></td><td><p>99185</p></td><td><p>53146</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,83036861</p></td></tr><tr><td><p>29º</p></td><td><p>85046</p></td><td><p>85046</p></td><td><p>EMGEA / CAIXA / COHAB/MT</p></td><td><p>0,81708449</p></td></tr><tr><td><p>30º</p></td><td><p>85000</p></td><td><p>00038</p></td><td><p>EMGEA</p></td><td><p>0,81324798</p></td></tr><tr><td><p>31º</p></td><td><p>85056</p></td><td><p>53167</p></td><td><p>EMGEA / CAIXA / CDHU</p></td><td><p>0,79000827</p></td></tr><tr><td><p>32º</p></td><td><p>85045</p></td><td><p>00013</p></td><td><p>EMGEA / CAIXA / COHAB/ES</p></td><td><p>0,76915799</p></td></tr><tr><td><p>33º</p></td><td><p>99185</p></td><td><p>85053</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,76647530</p></td></tr><tr><td><p>34º</p></td><td><p>85035</p></td><td><p>53132</p></td><td><p>EMGEA / CAIXA / APEPE</p></td><td><p>0,75000000</p></td></tr><tr><td><p>35º</p></td><td><p>85042</p></td><td><p>52103</p></td><td><p>EMGEA / CAIXA / CAIXEGO</p></td><td><p>0,74396135</p></td></tr><tr><td><p>36º</p></td><td><p>99185</p></td><td><p>85058</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,74195292</p></td></tr><tr><td><p>37º</p></td><td><p>85000</p></td><td><p>50158</p></td><td><p>EMGEA</p></td><td><p>0,74008373</p></td></tr><tr><td><p>38º</p></td><td><p>85054</p></td><td><p>85054</p></td><td><p>EMGEA / CAIXA / PARAIBAM</p></td><td><p>0,73786408</p></td></tr><tr><td><p>39º</p></td><td><p>85044</p></td><td><p>85044</p></td><td><p>EMGEA / CAIXA / COHAB/CE</p></td><td><p>0,73382255</p></td></tr><tr><td><p>40º</p></td><td><p>85057</p></td><td><p>85057</p></td><td><p>EMGEA / CAIXA / CEHOP - SE</p></td><td><p>0,72448980</p></td></tr><tr><td><p>41º</p></td><td><p>85058</p></td><td><p>53169</p></td><td><p>EMGEA / CAIXA / BEA</p></td><td><p>0,72222222</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 85047 | 00028 | EMGEA / CAIXA / COHAB/PE | 1,00000000 |
+| 2º | 85049 | 00001 | EMGEA / CAIXA / COHAB/RS | 1,00000000 |
+| 3º | 85050 | 00020 | EMGEA / CAIXA / COHAB/SC | 1,00000000 |
+| 4º | 85094 | 50132 | EMGEA DELFIN | 0,99047619 |
+| 5º | 85047 | 85047 | EMGEA / CAIXA / COHAB/PE | 0,95911602 |
+| 6º | 85037 | 51020 | EMGEA / CAIXA / BANACRE | 0,93814433 |
+| 7º | 85050 | 85050 | EMGEA / CAIXA / COHAB/SC | 0,93705623 |
+| 8º | 85056 | 00042 | EMGEA / CAIXA / CDHU | 0,93553114 |
+| 9º | 85054 | 51000 | EMGEA / CAIXA / PARAIBAM | 0,93467337 |
+| 10º | 85046 | 00017 | EMGEA / CAIXA / COHAB/MT | 0,91851852 |
+| 11º | 85048 | 85048 | EMGEA / CAIXA / COHAB/RO | 0,91346154 |
+| 12º | 85000 | 50173 | EMGEA | 0,90083530 |
+| 13º | 85000 | 50177 | EMGEA | 0,90083530 |
+| 14º | 85000 | 54420 | EMGEA | 0,90083530 |
+| 15º | 85060 | 50156 | EMGEA/CAIXA/HABITASUL | 0,89529590 |
+| 16º | 85000 | 50153 | EMGEA | 0,89350161 |
+| 17º | 85000 | 50140 | EMGEA | 0,88878710 |
+| 18º | 85058 | 85058 | EMGEA / CAIXA / BEA | 0,86948357 |
+| 19º | 99185 | 50010 | CEF PRIMEIRA LINHA | 0,86171340 |
+| 20º | 99185 | 52103 | CEF PRIMEIRA LINHA | 0,86171340 |
+| 21º | 85049 | 85049 | EMGEA / CAIXA / COHAB/RS | 0,86169648 |
+| 22º | 85056 | 85056 | EMGEA / CAIXA / CDHU | 0,86164623 |
+| 23º | 99185 | 50156 | CEF PRIMEIRA LINHA | 0,85816730 |
+| 24º | 85053 | 52101 | EMGEA / CAIXA / MINAS CAIXA | 0,85809988 |
+| 25º | 85000 | 52101 | EMGEA | 0,84212500 |
+| 26º | 85040 | 85040 | EMGEA / CAIXA / BEC | 0,83750000 |
+| 27º | 85036 | 50173 | EMGEA / CAIXA / BAMERINDUS | 0,83652430 |
+| 28º | 99185 | 53146 | CEF PRIMEIRA LINHA | 0,83036861 |
+| 29º | 85046 | 85046 | EMGEA / CAIXA / COHAB/MT | 0,81708449 |
+| 30º | 85000 | 00038 | EMGEA | 0,81324798 |
+| 31º | 85056 | 53167 | EMGEA / CAIXA / CDHU | 0,79000827 |
+| 32º | 85045 | 00013 | EMGEA / CAIXA / COHAB/ES | 0,76915799 |
+| 33º | 99185 | 85053 | CEF PRIMEIRA LINHA | 0,76647530 |
+| 34º | 85035 | 53132 | EMGEA / CAIXA / APEPE | 0,75000000 |
+| 35º | 85042 | 52103 | EMGEA / CAIXA / CAIXEGO | 0,74396135 |
+| 36º | 99185 | 85058 | CEF PRIMEIRA LINHA | 0,74195292 |
+| 37º | 85000 | 50158 | EMGEA | 0,74008373 |
+| 38º | 85054 | 85054 | EMGEA / CAIXA / PARAIBAM | 0,73786408 |
+| 39º | 85044 | 85044 | EMGEA / CAIXA / COHAB/CE | 0,73382255 |
+| 40º | 85057 | 85057 | EMGEA / CAIXA / CEHOP - SE | 0,72448980 |
+| 41º | 85058 | 53169 | EMGEA / CAIXA / BEA | 0,72222222 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>42º</p></td><td><p>85000</p></td><td><p>50424</p></td><td><p>EMGEA</p></td><td><p>0,70457361</p></td></tr><tr><td><p>43º</p></td><td><p>85034</p></td><td><p>85034</p></td><td><p>EMGEA / CAIXA / ECONOMICO</p></td><td><p>0,69405242</p></td></tr><tr><td><p>44º</p></td><td><p>85049</p></td><td><p>53150</p></td><td><p>EMGEA / CAIXA / COHAB/RS</p></td><td><p>0,68488520</p></td></tr><tr><td><p>45º</p></td><td><p>85037</p></td><td><p>53136</p></td><td><p>EMGEA / CAIXA / BANACRE</p></td><td><p>0,68156425</p></td></tr><tr><td><p>46º</p></td><td><p>85034</p></td><td><p>50158</p></td><td><p>EMGEA / CAIXA / ECONOMICO</p></td><td><p>0,67289248</p></td></tr><tr><td><p>47º</p></td><td><p>85050</p></td><td><p>53151</p></td><td><p>EMGEA / CAIXA / COHAB/SC</p></td><td><p>0,65432099</p></td></tr><tr><td><p>48º</p></td><td><p>99185</p></td><td><p>53164</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,64742769</p></td></tr><tr><td><p>49º</p></td><td><p>85036</p></td><td><p>53135</p></td><td><p>EMGEA / CAIXA / BAMERINDUS</p></td><td><p>0,64285714</p></td></tr><tr><td><p>50º</p></td><td><p>85000</p></td><td><p>85000</p></td><td><p>EMGEA</p></td><td><p>0,62939775</p></td></tr><tr><td><p>51º</p></td><td><p>85038</p></td><td><p>85038</p></td><td><p>EMGEA / CAIXA / BANDEPE</p></td><td><p>0,62500000</p></td></tr><tr><td><p>52º</p></td><td><p>99188</p></td><td><p>50169</p></td><td><p>CAIXA - CEDIDOS SOCILAR</p></td><td><p>0,62015504</p></td></tr><tr><td><p>53º</p></td><td><p>85037</p></td><td><p>85037</p></td><td><p>EMGEA / CAIXA / BANACRE</p></td><td><p>0,61333333</p></td></tr><tr><td><p>54º</p></td><td><p>99185</p></td><td><p>53136</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,61171340</p></td></tr><tr><td><p>55º</p></td><td><p>85058</p></td><td><p>43500</p></td><td><p>EMGEA / CAIXA / BEA</p></td><td><p>0,60377358</p></td></tr><tr><td><p>56º</p></td><td><p>85053</p></td><td><p>53163</p></td><td><p>EMGEA / CAIXA / MINAS CAIXA</p></td><td><p>0,59705718</p></td></tr><tr><td><p>57º</p></td><td><p>99185</p></td><td><p>53137</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,59570355</p></td></tr><tr><td><p>58º</p></td><td><p>85042</p></td><td><p>53142</p></td><td><p>EMGEA / CAIXA / CAIXEGO</p></td><td><p>0,59019608</p></td></tr><tr><td><p>59º</p></td><td><p>85055</p></td><td><p>85055</p></td><td><p>EMGEA / CAIXA / RONDONPOUP</p></td><td><p>0,58620690</p></td></tr><tr><td><p>60º</p></td><td><p>85045</p></td><td><p>85045</p></td><td><p>EMGEA / CAIXA / COHAB/ES</p></td><td><p>0,58397535</p></td></tr><tr><td><p>61º</p></td><td><p>99882</p></td><td><p>50188</p></td><td><p>EMGEA</p></td><td><p>0,57284768</p></td></tr><tr><td><p>62º</p></td><td><p>85047</p></td><td><p>53148</p></td><td><p>EMGEA / CAIXA / COHAB/PE</p></td><td><p>0,57142857</p></td></tr><tr><td><p>63º</p></td><td><p>85055</p></td><td><p>53165</p></td><td><p>EMGEA / CAIXA / RONDONPOUP</p></td><td><p>0,57142857</p></td></tr><tr><td><p>64º</p></td><td><p>99185</p></td><td><p>53149</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,55263883</p></td></tr><tr><td><p>65º</p></td><td><p>99185</p></td><td><p>85040</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,55002509</p></td></tr><tr><td><p>66º</p></td><td><p>99185</p></td><td><p>53143</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,54752990</p></td></tr><tr><td><p>67º</p></td><td><p>99186</p></td><td><p>90023</p></td><td><p>CAIXA - CEDIDOS PREVHAB</p></td><td><p>0,53671792</p></td></tr><tr><td><p>68º</p></td><td><p>85060</p></td><td><p>85060</p></td><td><p>EMGEA/CAIXA/HABITASUL</p></td><td><p>0,53462289</p></td></tr><tr><td><p>69º</p></td><td><p>85060</p></td><td><p>53131</p></td><td><p>EMGEA/CAIXA/HABITASUL</p></td><td><p>0,52898551</p></td></tr><tr><td><p>70º</p></td><td><p>85044</p></td><td><p>53145</p></td><td><p>EMGEA / CAIXA / COHAB/CE</p></td><td><p>0,52739726</p></td></tr><tr><td><p>71º</p></td><td><p>85043</p></td><td><p>85043</p></td><td><p>EMGEA / CAIXA / SULCAIXA</p></td><td><p>0,52456418</p></td></tr><tr><td><p>72º</p></td><td><p>99185</p></td><td><p>53135</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,50858593</p></td></tr><tr><td><p>73º</p></td><td><p>99185</p></td><td><p>53138</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,50248766</p></td></tr><tr><td><p>74º</p></td><td><p>85039</p></td><td><p>40491</p></td><td><p>EMGEA / CAIXA / BANORTE</p></td><td><p>0,50000000</p></td></tr><tr><td><p>75º</p></td><td><p>99185</p></td><td><p>53162</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,49810531</p></td></tr><tr><td><p>76º</p></td><td><p>85046</p></td><td><p>53147</p></td><td><p>EMGEA / CAIXA / COHAB/MT</p></td><td><p>0,48437500</p></td></tr><tr><td><p>77º</p></td><td><p>85035</p></td><td><p>85035</p></td><td><p>EMGEA / CAIXA / APEPE</p></td><td><p>0,47597598</p></td></tr><tr><td><p>78º</p></td><td><p>85042</p></td><td><p>85042</p></td><td><p>EMGEA / CAIXA / CAIXEGO</p></td><td><p>0,47554348</p></td></tr><tr><td><p>79º</p></td><td><p>99185</p></td><td><p>51175</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,46636456</p></td></tr><tr><td><p>80º</p></td><td><p>85036</p></td><td><p>85036</p></td><td><p>EMGEA / CAIXA / BAMERINDUS</p></td><td><p>0,46136492</p></td></tr><tr><td><p>81º</p></td><td><p>99185</p></td><td><p>85043</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,45996668</p></td></tr><tr><td><p>82º</p></td><td><p>99185</p></td><td><p>53140</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,43732777</p></td></tr><tr><td><p>83º</p></td><td><p>85052</p></td><td><p>85052</p></td><td><p>EMGEA / CAIXA / BANEB</p></td><td><p>0,43507973</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 42º | 85000 | 50424 | EMGEA | 0,70457361 |
+| 43º | 85034 | 85034 | EMGEA / CAIXA / ECONOMICO | 0,69405242 |
+| 44º | 85049 | 53150 | EMGEA / CAIXA / COHAB/RS | 0,68488520 |
+| 45º | 85037 | 53136 | EMGEA / CAIXA / BANACRE | 0,68156425 |
+| 46º | 85034 | 50158 | EMGEA / CAIXA / ECONOMICO | 0,67289248 |
+| 47º | 85050 | 53151 | EMGEA / CAIXA / COHAB/SC | 0,65432099 |
+| 48º | 99185 | 53164 | CEF PRIMEIRA LINHA | 0,64742769 |
+| 49º | 85036 | 53135 | EMGEA / CAIXA / BAMERINDUS | 0,64285714 |
+| 50º | 85000 | 85000 | EMGEA | 0,62939775 |
+| 51º | 85038 | 85038 | EMGEA / CAIXA / BANDEPE | 0,62500000 |
+| 52º | 99188 | 50169 | CAIXA - CEDIDOS SOCILAR | 0,62015504 |
+| 53º | 85037 | 85037 | EMGEA / CAIXA / BANACRE | 0,61333333 |
+| 54º | 99185 | 53136 | CEF PRIMEIRA LINHA | 0,61171340 |
+| 55º | 85058 | 43500 | EMGEA / CAIXA / BEA | 0,60377358 |
+| 56º | 85053 | 53163 | EMGEA / CAIXA / MINAS CAIXA | 0,59705718 |
+| 57º | 99185 | 53137 | CEF PRIMEIRA LINHA | 0,59570355 |
+| 58º | 85042 | 53142 | EMGEA / CAIXA / CAIXEGO | 0,59019608 |
+| 59º | 85055 | 85055 | EMGEA / CAIXA / RONDONPOUP | 0,58620690 |
+| 60º | 85045 | 85045 | EMGEA / CAIXA / COHAB/ES | 0,58397535 |
+| 61º | 99882 | 50188 | EMGEA | 0,57284768 |
+| 62º | 85047 | 53148 | EMGEA / CAIXA / COHAB/PE | 0,57142857 |
+| 63º | 85055 | 53165 | EMGEA / CAIXA / RONDONPOUP | 0,57142857 |
+| 64º | 99185 | 53149 | CEF PRIMEIRA LINHA | 0,55263883 |
+| 65º | 99185 | 85040 | CEF PRIMEIRA LINHA | 0,55002509 |
+| 66º | 99185 | 53143 | CEF PRIMEIRA LINHA | 0,54752990 |
+| 67º | 99186 | 90023 | CAIXA - CEDIDOS PREVHAB | 0,53671792 |
+| 68º | 85060 | 85060 | EMGEA/CAIXA/HABITASUL | 0,53462289 |
+| 69º | 85060 | 53131 | EMGEA/CAIXA/HABITASUL | 0,52898551 |
+| 70º | 85044 | 53145 | EMGEA / CAIXA / COHAB/CE | 0,52739726 |
+| 71º | 85043 | 85043 | EMGEA / CAIXA / SULCAIXA | 0,52456418 |
+| 72º | 99185 | 53135 | CEF PRIMEIRA LINHA | 0,50858593 |
+| 73º | 99185 | 53138 | CEF PRIMEIRA LINHA | 0,50248766 |
+| 74º | 85039 | 40491 | EMGEA / CAIXA / BANORTE | 0,50000000 |
+| 75º | 99185 | 53162 | CEF PRIMEIRA LINHA | 0,49810531 |
+| 76º | 85046 | 53147 | EMGEA / CAIXA / COHAB/MT | 0,48437500 |
+| 77º | 85035 | 85035 | EMGEA / CAIXA / APEPE | 0,47597598 |
+| 78º | 85042 | 85042 | EMGEA / CAIXA / CAIXEGO | 0,47554348 |
+| 79º | 99185 | 51175 | CEF PRIMEIRA LINHA | 0,46636456 |
+| 80º | 85036 | 85036 | EMGEA / CAIXA / BAMERINDUS | 0,46136492 |
+| 81º | 99185 | 85043 | CEF PRIMEIRA LINHA | 0,45996668 |
+| 82º | 99185 | 53140 | CEF PRIMEIRA LINHA | 0,43732777 |
+| 83º | 85052 | 85052 | EMGEA / CAIXA / BANEB | 0,43507973 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>84º</p></td><td><p>99185</p></td><td><p>70073</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,43239403</p></td></tr><tr><td><p>85º</p></td><td><p>99185</p></td><td><p>53147</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,42713396</p></td></tr><tr><td><p>86º</p></td><td><p>85043</p></td><td><p>53143</p></td><td><p>EMGEA / CAIXA / SULCAIXA</p></td><td><p>0,42424242</p></td></tr><tr><td><p>87º</p></td><td><p>99185</p></td><td><p>53139</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,42422769</p></td></tr><tr><td><p>88º</p></td><td><p>99185</p></td><td><p>53131</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,42171340</p></td></tr><tr><td><p>89º</p></td><td><p>85034</p></td><td><p>53139</p></td><td><p>EMGEA / CAIXA / ECONOMICO</p></td><td><p>0,40787090</p></td></tr><tr><td><p>90º</p></td><td><p>99185</p></td><td><p>85036</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,39001529</p></td></tr><tr><td><p>91º</p></td><td><p>85053</p></td><td><p>85053</p></td><td><p>EMGEA / CAIXA / MINAS CAIXA</p></td><td><p>0,38423735</p></td></tr><tr><td><p>92º</p></td><td><p>85054</p></td><td><p>53164</p></td><td><p>EMGEA / CAIXA / PARAIBAM</p></td><td><p>0,38418079</p></td></tr><tr><td><p>93º</p></td><td><p>99185</p></td><td><p>53141</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,37114736</p></td></tr><tr><td><p>94º</p></td><td><p>99185</p></td><td><p>85042</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,36171340</p></td></tr><tr><td><p>95º</p></td><td><p>99185</p></td><td><p>53165</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,32018516</p></td></tr><tr><td><p>96º</p></td><td><p>99185</p></td><td><p>53142</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,31840631</p></td></tr><tr><td><p>97º</p></td><td><p>85039</p></td><td><p>85039</p></td><td><p>EMGEA / CAIXA / BANORTE</p></td><td><p>0,31016043</p></td></tr><tr><td><p>98º</p></td><td><p>99185</p></td><td><p>99185</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,30314911</p></td></tr><tr><td><p>99º</p></td><td><p>99185</p></td><td><p>53169</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,26171340</p></td></tr><tr><td><p>100º</p></td><td><p>99185</p></td><td><p>40491</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,26148299</p></td></tr><tr><td><p>101º</p></td><td><p>99185</p></td><td><p>43496</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,24939456</p></td></tr><tr><td><p>102º</p></td><td><p>99185</p></td><td><p>85044</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,24559966</p></td></tr><tr><td><p>103º</p></td><td><p>85040</p></td><td><p>53140</p></td><td><p>EMGEA / CAIXA / BEC</p></td><td><p>0,24166667</p></td></tr><tr><td><p>104º</p></td><td><p>99185</p></td><td><p>50177</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,23726780</p></td></tr><tr><td><p>105º</p></td><td><p>85052</p></td><td><p>53162</p></td><td><p>EMGEA / CAIXA / BANEB</p></td><td><p>0,21506683</p></td></tr><tr><td><p>106º</p></td><td><p>85038</p></td><td><p>53137</p></td><td><p>EMGEA / CAIXA / BANDEPE</p></td><td><p>0,20809249</p></td></tr><tr><td><p>107º</p></td><td><p>99185</p></td><td><p>85037</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,19504673</p></td></tr><tr><td><p>108º</p></td><td><p>99185</p></td><td><p>50158</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,19231896</p></td></tr><tr><td><p>109º</p></td><td><p>85041</p></td><td><p>85041</p></td><td><p>EMGEA / CAIXA / BEM</p></td><td><p>0,17894737</p></td></tr><tr><td><p>110º</p></td><td><p>99185</p></td><td><p>50174</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,15832357</p></td></tr><tr><td><p>111º</p></td><td><p>99185</p></td><td><p>50165</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,14780264</p></td></tr><tr><td><p>112º</p></td><td><p>99185</p></td><td><p>00006</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,13828660</p></td></tr><tr><td><p>113º</p></td><td><p>99185</p></td><td><p>43500</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,13828660</p></td></tr><tr><td><p>114º</p></td><td><p>99185</p></td><td><p>53171</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,13828660</p></td></tr><tr><td><p>115º</p></td><td><p>99185</p></td><td><p>50440</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,12833635</p></td></tr><tr><td><p>116º</p></td><td><p>99185</p></td><td><p>50436</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,12382609</p></td></tr><tr><td><p>117º</p></td><td><p>99185</p></td><td><p>50169</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11581469</p></td></tr><tr><td><p>118º</p></td><td><p>99185</p></td><td><p>54419</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11537909</p></td></tr><tr><td><p>119º</p></td><td><p>99185</p></td><td><p>50140</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11397569</p></td></tr><tr><td><p>120º</p></td><td><p>99185</p></td><td><p>50131</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11337303</p></td></tr><tr><td><p>121º</p></td><td><p>99185</p></td><td><p>50150</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11303408</p></td></tr><tr><td><p>122º</p></td><td><p>99185</p></td><td><p>50188</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11196428</p></td></tr><tr><td><p>123º</p></td><td><p>99185</p></td><td><p>50136</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,11085952</p></td></tr><tr><td><p>124º</p></td><td><p>99185</p></td><td><p>50027</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,10648813</p></td></tr><tr><td><p>125º</p></td><td><p>99185</p></td><td><p>50173</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,10241790</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 84º | 99185 | 70073 | CEF PRIMEIRA LINHA | 0,43239403 |
+| 85º | 99185 | 53147 | CEF PRIMEIRA LINHA | 0,42713396 |
+| 86º | 85043 | 53143 | EMGEA / CAIXA / SULCAIXA | 0,42424242 |
+| 87º | 99185 | 53139 | CEF PRIMEIRA LINHA | 0,42422769 |
+| 88º | 99185 | 53131 | CEF PRIMEIRA LINHA | 0,42171340 |
+| 89º | 85034 | 53139 | EMGEA / CAIXA / ECONOMICO | 0,40787090 |
+| 90º | 99185 | 85036 | CEF PRIMEIRA LINHA | 0,39001529 |
+| 91º | 85053 | 85053 | EMGEA / CAIXA / MINAS CAIXA | 0,38423735 |
+| 92º | 85054 | 53164 | EMGEA / CAIXA / PARAIBAM | 0,38418079 |
+| 93º | 99185 | 53141 | CEF PRIMEIRA LINHA | 0,37114736 |
+| 94º | 99185 | 85042 | CEF PRIMEIRA LINHA | 0,36171340 |
+| 95º | 99185 | 53165 | CEF PRIMEIRA LINHA | 0,32018516 |
+| 96º | 99185 | 53142 | CEF PRIMEIRA LINHA | 0,31840631 |
+| 97º | 85039 | 85039 | EMGEA / CAIXA / BANORTE | 0,31016043 |
+| 98º | 99185 | 99185 | CEF PRIMEIRA LINHA | 0,30314911 |
+| 99º | 99185 | 53169 | CEF PRIMEIRA LINHA | 0,26171340 |
+| 100º | 99185 | 40491 | CEF PRIMEIRA LINHA | 0,26148299 |
+| 101º | 99185 | 43496 | CEF PRIMEIRA LINHA | 0,24939456 |
+| 102º | 99185 | 85044 | CEF PRIMEIRA LINHA | 0,24559966 |
+| 103º | 85040 | 53140 | EMGEA / CAIXA / BEC | 0,24166667 |
+| 104º | 99185 | 50177 | CEF PRIMEIRA LINHA | 0,23726780 |
+| 105º | 85052 | 53162 | EMGEA / CAIXA / BANEB | 0,21506683 |
+| 106º | 85038 | 53137 | EMGEA / CAIXA / BANDEPE | 0,20809249 |
+| 107º | 99185 | 85037 | CEF PRIMEIRA LINHA | 0,19504673 |
+| 108º | 99185 | 50158 | CEF PRIMEIRA LINHA | 0,19231896 |
+| 109º | 85041 | 85041 | EMGEA / CAIXA / BEM | 0,17894737 |
+| 110º | 99185 | 50174 | CEF PRIMEIRA LINHA | 0,15832357 |
+| 111º | 99185 | 50165 | CEF PRIMEIRA LINHA | 0,14780264 |
+| 112º | 99185 | 00006 | CEF PRIMEIRA LINHA | 0,13828660 |
+| 113º | 99185 | 43500 | CEF PRIMEIRA LINHA | 0,13828660 |
+| 114º | 99185 | 53171 | CEF PRIMEIRA LINHA | 0,13828660 |
+| 115º | 99185 | 50440 | CEF PRIMEIRA LINHA | 0,12833635 |
+| 116º | 99185 | 50436 | CEF PRIMEIRA LINHA | 0,12382609 |
+| 117º | 99185 | 50169 | CEF PRIMEIRA LINHA | 0,11581469 |
+| 118º | 99185 | 54419 | CEF PRIMEIRA LINHA | 0,11537909 |
+| 119º | 99185 | 50140 | CEF PRIMEIRA LINHA | 0,11397569 |
+| 120º | 99185 | 50131 | CEF PRIMEIRA LINHA | 0,11337303 |
+| 121º | 99185 | 50150 | CEF PRIMEIRA LINHA | 0,11303408 |
+| 122º | 99185 | 50188 | CEF PRIMEIRA LINHA | 0,11196428 |
+| 123º | 99185 | 50136 | CEF PRIMEIRA LINHA | 0,11085952 |
+| 124º | 99185 | 50027 | CEF PRIMEIRA LINHA | 0,10648813 |
+| 125º | 99185 | 50173 | CEF PRIMEIRA LINHA | 0,10241790 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>126º</p></td><td><p>85039</p></td><td><p>53138</p></td><td><p>EMGEA / CAIXA / BANORTE</p></td><td><p>0,09278351</p></td></tr><tr><td><p>127º</p></td><td><p>99185</p></td><td><p>85038</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,08965458</p></td></tr><tr><td><p>128º</p></td><td><p>99185</p></td><td><p>50035</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,07888066</p></td></tr><tr><td><p>129º</p></td><td><p>99185</p></td><td><p>53151</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,06671423</p></td></tr><tr><td><p>130º</p></td><td><p>99185</p></td><td><p>00018</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,06307908</p></td></tr><tr><td><p>131º</p></td><td><p>99185</p></td><td><p>53167</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,06171340</p></td></tr><tr><td><p>132º</p></td><td><p>85000</p></td><td><p>99185</p></td><td><p>EMGEA</p></td><td><p>0,05786009</p></td></tr><tr><td><p>133º</p></td><td><p>99185</p></td><td><p>50007</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,04445282</p></td></tr><tr><td><p>134º</p></td><td><p>99185</p></td><td><p>51017</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,04202992</p></td></tr><tr><td><p>135º</p></td><td><p>99185</p></td><td><p>85045</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,04190106</p></td></tr><tr><td><p>136º</p></td><td><p>99185</p></td><td><p>53163</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,04042062</p></td></tr><tr><td><p>137º</p></td><td><p>99185</p></td><td><p>00028</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,03927670</p></td></tr><tr><td><p>138º</p></td><td><p>99185</p></td><td><p>53148</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,03652640</p></td></tr><tr><td><p>139º</p></td><td><p>99185</p></td><td><p>54416</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,02928186</p></td></tr><tr><td><p>140º</p></td><td><p>99185</p></td><td><p>50424</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,02673282</p></td></tr><tr><td><p>141º</p></td><td><p>99185</p></td><td><p>53150</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,02630293</p></td></tr><tr><td><p>142º</p></td><td><p>99185</p></td><td><p>53132</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,02231946</p></td></tr><tr><td><p>143º</p></td><td><p>99185</p></td><td><p>85000</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,01747029</p></td></tr><tr><td><p>144º</p></td><td><p>99185</p></td><td><p>51004</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,01328660</p></td></tr><tr><td><p>145º</p></td><td><p>99185</p></td><td><p>50430</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,01232915</p></td></tr><tr><td><p>146º</p></td><td><p>99185</p></td><td><p>50163</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,00582643</p></td></tr><tr><td><p>147º</p></td><td><p>99185</p></td><td><p>50431</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,00560847</p></td></tr><tr><td><p>148º</p></td><td><p>99185</p></td><td><p>54420</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,00516972</p></td></tr><tr><td><p>149º</p></td><td><p>99185</p></td><td><p>52104</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,00273904</p></td></tr><tr><td><p>150º</p></td><td><p>99185</p></td><td><p>53145</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,00244230</p></td></tr><tr><td><p>151º</p></td><td><p>99185</p></td><td><p>50145</p></td><td><p>CEF PRIMEIRA LINHA</p></td><td><p>0,00192296</p></td></tr><tr><td><p>152º</p></td><td><p>85048</p></td><td><p>53149</p></td><td><p>EMGEA / CAIXA / COHAB/RO</p></td><td><p>0,00000000</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 126º | 85039 | 53138 | EMGEA / CAIXA / BANORTE | 0,09278351 |
+| 127º | 99185 | 85038 | CEF PRIMEIRA LINHA | 0,08965458 |
+| 128º | 99185 | 50035 | CEF PRIMEIRA LINHA | 0,07888066 |
+| 129º | 99185 | 53151 | CEF PRIMEIRA LINHA | 0,06671423 |
+| 130º | 99185 | 00018 | CEF PRIMEIRA LINHA | 0,06307908 |
+| 131º | 99185 | 53167 | CEF PRIMEIRA LINHA | 0,06171340 |
+| 132º | 85000 | 99185 | EMGEA | 0,05786009 |
+| 133º | 99185 | 50007 | CEF PRIMEIRA LINHA | 0,04445282 |
+| 134º | 99185 | 51017 | CEF PRIMEIRA LINHA | 0,04202992 |
+| 135º | 99185 | 85045 | CEF PRIMEIRA LINHA | 0,04190106 |
+| 136º | 99185 | 53163 | CEF PRIMEIRA LINHA | 0,04042062 |
+| 137º | 99185 | 00028 | CEF PRIMEIRA LINHA | 0,03927670 |
+| 138º | 99185 | 53148 | CEF PRIMEIRA LINHA | 0,03652640 |
+| 139º | 99185 | 54416 | CEF PRIMEIRA LINHA | 0,02928186 |
+| 140º | 99185 | 50424 | CEF PRIMEIRA LINHA | 0,02673282 |
+| 141º | 99185 | 53150 | CEF PRIMEIRA LINHA | 0,02630293 |
+| 142º | 99185 | 53132 | CEF PRIMEIRA LINHA | 0,02231946 |
+| 143º | 99185 | 85000 | CEF PRIMEIRA LINHA | 0,01747029 |
+| 144º | 99185 | 51004 | CEF PRIMEIRA LINHA | 0,01328660 |
+| 145º | 99185 | 50430 | CEF PRIMEIRA LINHA | 0,01232915 |
+| 146º | 99185 | 50163 | CEF PRIMEIRA LINHA | 0,00582643 |
+| 147º | 99185 | 50431 | CEF PRIMEIRA LINHA | 0,00560847 |
+| 148º | 99185 | 54420 | CEF PRIMEIRA LINHA | 0,00516972 |
+| 149º | 99185 | 52104 | CEF PRIMEIRA LINHA | 0,00273904 |
+| 150º | 99185 | 53145 | CEF PRIMEIRA LINHA | 0,00244230 |
+| 151º | 99185 | 50145 | CEF PRIMEIRA LINHA | 0,00192296 |
+| 152º | 85048 | 53149 | EMGEA / CAIXA / COHAB/RO | 0,00000000 |
 
 ANEXO II - Fundos do SFH (FGTS, FGDLI/FGC)
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>99385</p></td><td><p>43086</p></td><td><p>FGC/FGDLI</p></td><td><p>0,97272151</p></td></tr><tr><td><p>2º</p></td><td><p>99385</p></td><td><p>50149</p></td><td><p>FGC/FGDLI</p></td><td><p>0,97272151</p></td></tr><tr><td><p>3º</p></td><td><p>99385</p></td><td><p>50176</p></td><td><p>FGC/FGDLI</p></td><td><p>0,97194751</p></td></tr><tr><td><p>4º</p></td><td><p>99385</p></td><td><p>50132</p></td><td><p>FGC/FGDLI</p></td><td><p>0,97100329</p></td></tr><tr><td><p>5º</p></td><td><p>99385</p></td><td><p>22001</p></td><td><p>FGC/FGDLI</p></td><td><p>0,96557865</p></td></tr><tr><td><p>6º</p></td><td><p>99285</p></td><td><p>00022</p></td><td><p>FGTS</p></td><td><p>0,95340864</p></td></tr><tr><td><p>7º</p></td><td><p>99285</p></td><td><p>50169</p></td><td><p>FGTS</p></td><td><p>0,95228258</p></td></tr><tr><td><p>8º</p></td><td><p>99285</p></td><td><p>50136</p></td><td><p>FGTS</p></td><td><p>0,94142250</p></td></tr><tr><td><p>9º</p></td><td><p>99285</p></td><td><p>50436</p></td><td><p>FGTS</p></td><td><p>0,93540913</p></td></tr><tr><td><p>10º</p></td><td><p>99285</p></td><td><p>00039</p></td><td><p>FGTS</p></td><td><p>0,91499393</p></td></tr><tr><td><p>11º</p></td><td><p>99385</p></td><td><p>50156</p></td><td><p>FGC/FGDLI</p></td><td><p>0,90656374</p></td></tr><tr><td><p>12º</p></td><td><p>99285</p></td><td><p>50424</p></td><td><p>FGTS</p></td><td><p>0,88991266</p></td></tr><tr><td><p>13º</p></td><td><p>99385</p></td><td><p>50188</p></td><td><p>FGC/FGDLI</p></td><td><p>0,88895187</p></td></tr><tr><td><p>14º</p></td><td><p>99285</p></td><td><p>50163</p></td><td><p>FGTS</p></td><td><p>0,86377109</p></td></tr><tr><td><p>15º</p></td><td><p>99285</p></td><td><p>50145</p></td><td><p>FGTS</p></td><td><p>0,85050098</p></td></tr><tr><td><p>16º</p></td><td><p>99385</p></td><td><p>50142</p></td><td><p>FGC/FGDLI</p></td><td><p>0,82986436</p></td></tr><tr><td><p>17º</p></td><td><p>99385</p></td><td><p>50165</p></td><td><p>FGC/FGDLI</p></td><td><p>0,82771209</p></td></tr><tr><td><p>18º</p></td><td><p>99285</p></td><td><p>50132</p></td><td><p>FGTS</p></td><td><p>0,82328217</p></td></tr><tr><td><p>19º</p></td><td><p>99285</p></td><td><p>50140</p></td><td><p>FGTS</p></td><td><p>0,79891537</p></td></tr><tr><td><p>20º</p></td><td><p>99385</p></td><td><p>50145</p></td><td><p>FGC/FGDLI</p></td><td><p>0,73078602</p></td></tr><tr><td><p>21º</p></td><td><p>99385</p></td><td><p>50150</p></td><td><p>FGC/FGDLI</p></td><td><p>0,71817605</p></td></tr><tr><td><p>22º</p></td><td><p>99285</p></td><td><p>50156</p></td><td><p>FGTS</p></td><td><p>0,71350200</p></td></tr><tr><td><p>23º</p></td><td><p>99285</p></td><td><p>54416</p></td><td><p>FGTS</p></td><td><p>0,70100053</p></td></tr><tr><td><p>24º</p></td><td><p>99881</p></td><td><p>50188</p></td><td><p>FGTS - CEDIDOS PELO BRJ</p></td><td><p>0,70000000</p></td></tr><tr><td><p>25º</p></td><td><p>99385</p></td><td><p>50153</p></td><td><p>FGC/FGDLI</p></td><td><p>0,67094636</p></td></tr><tr><td><p>26º</p></td><td><p>99285</p></td><td><p>50131</p></td><td><p>FGTS</p></td><td><p>0,63433386</p></td></tr><tr><td><p>27º</p></td><td><p>99285</p></td><td><p>70828</p></td><td><p>FGTS</p></td><td><p>0,63433386</p></td></tr><tr><td><p>28º</p></td><td><p>99385</p></td><td><p>50177</p></td><td><p>FGC/FGDLI</p></td><td><p>0,60908514</p></td></tr><tr><td><p>29º</p></td><td><p>99385</p></td><td><p>50140</p></td><td><p>FGC/FGDLI</p></td><td><p>0,58874360</p></td></tr><tr><td><p>30º</p></td><td><p>99385</p></td><td><p>50167</p></td><td><p>FGC/FGDLI</p></td><td><p>0,54018182</p></td></tr><tr><td><p>31º</p></td><td><p>99285</p></td><td><p>50188</p></td><td><p>FGTS</p></td><td><p>0,52981376</p></td></tr><tr><td><p>32º</p></td><td><p>99285</p></td><td><p>54420</p></td><td><p>FGTS</p></td><td><p>0,50612873</p></td></tr><tr><td><p>33º</p></td><td><p>90577</p></td><td><p>52103</p></td><td><p>GP FIDIC/CAIXEGO</p></td><td><p>0,50000000</p></td></tr><tr><td><p>34º</p></td><td><p>99285</p></td><td><p>99185</p></td><td><p>FGTS</p></td><td><p>0,44486713</p></td></tr><tr><td><p>35º</p></td><td><p>99285</p></td><td><p>50177</p></td><td><p>FGTS</p></td><td><p>0,42083940</p></td></tr><tr><td><p>36º</p></td><td><p>78014</p></td><td><p>53131</p></td><td><p>FGTS/HABITASUL</p></td><td><p>0,35220838</p></td></tr><tr><td><p>37º</p></td><td><p>99385</p></td><td><p>50174</p></td><td><p>FGC/FGDLI</p></td><td><p>0,34527052</p></td></tr><tr><td><p>38º</p></td><td><p>99285</p></td><td><p>54419</p></td><td><p>FGTS</p></td><td><p>0,34429057</p></td></tr><tr><td><p>39º</p></td><td><p>99285</p></td><td><p>50430</p></td><td><p>FGTS</p></td><td><p>0,25543698</p></td></tr><tr><td><p>40º</p></td><td><p>99285</p></td><td><p>50431</p></td><td><p>FGTS</p></td><td><p>0,17819351</p></td></tr><tr><td><p>41º</p></td><td><p>99385</p></td><td><p>50163</p></td><td><p>FGC/FGDLI</p></td><td><p>0,17272151</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 99385 | 43086 | FGC/FGDLI | 0,97272151 |
+| 2º | 99385 | 50149 | FGC/FGDLI | 0,97272151 |
+| 3º | 99385 | 50176 | FGC/FGDLI | 0,97194751 |
+| 4º | 99385 | 50132 | FGC/FGDLI | 0,97100329 |
+| 5º | 99385 | 22001 | FGC/FGDLI | 0,96557865 |
+| 6º | 99285 | 00022 | FGTS | 0,95340864 |
+| 7º | 99285 | 50169 | FGTS | 0,95228258 |
+| 8º | 99285 | 50136 | FGTS | 0,94142250 |
+| 9º | 99285 | 50436 | FGTS | 0,93540913 |
+| 10º | 99285 | 00039 | FGTS | 0,91499393 |
+| 11º | 99385 | 50156 | FGC/FGDLI | 0,90656374 |
+| 12º | 99285 | 50424 | FGTS | 0,88991266 |
+| 13º | 99385 | 50188 | FGC/FGDLI | 0,88895187 |
+| 14º | 99285 | 50163 | FGTS | 0,86377109 |
+| 15º | 99285 | 50145 | FGTS | 0,85050098 |
+| 16º | 99385 | 50142 | FGC/FGDLI | 0,82986436 |
+| 17º | 99385 | 50165 | FGC/FGDLI | 0,82771209 |
+| 18º | 99285 | 50132 | FGTS | 0,82328217 |
+| 19º | 99285 | 50140 | FGTS | 0,79891537 |
+| 20º | 99385 | 50145 | FGC/FGDLI | 0,73078602 |
+| 21º | 99385 | 50150 | FGC/FGDLI | 0,71817605 |
+| 22º | 99285 | 50156 | FGTS | 0,71350200 |
+| 23º | 99285 | 54416 | FGTS | 0,70100053 |
+| 24º | 99881 | 50188 | FGTS - CEDIDOS PELO BRJ | 0,70000000 |
+| 25º | 99385 | 50153 | FGC/FGDLI | 0,67094636 |
+| 26º | 99285 | 50131 | FGTS | 0,63433386 |
+| 27º | 99285 | 70828 | FGTS | 0,63433386 |
+| 28º | 99385 | 50177 | FGC/FGDLI | 0,60908514 |
+| 29º | 99385 | 50140 | FGC/FGDLI | 0,58874360 |
+| 30º | 99385 | 50167 | FGC/FGDLI | 0,54018182 |
+| 31º | 99285 | 50188 | FGTS | 0,52981376 |
+| 32º | 99285 | 54420 | FGTS | 0,50612873 |
+| 33º | 90577 | 52103 | GP FIDIC/CAIXEGO | 0,50000000 |
+| 34º | 99285 | 99185 | FGTS | 0,44486713 |
+| 35º | 99285 | 50177 | FGTS | 0,42083940 |
+| 36º | 78014 | 53131 | FGTS/HABITASUL | 0,35220838 |
+| 37º | 99385 | 50174 | FGC/FGDLI | 0,34527052 |
+| 38º | 99285 | 54419 | FGTS | 0,34429057 |
+| 39º | 99285 | 50430 | FGTS | 0,25543698 |
+| 40º | 99285 | 50431 | FGTS | 0,17819351 |
+| 41º | 99385 | 50163 | FGC/FGDLI | 0,17272151 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>42º</p></td><td><p>99285</p></td><td><p>53131</p></td><td><p>FGTS</p></td><td><p>0,15773055</p></td></tr><tr><td><p>43º</p></td><td><p>99385</p></td><td><p>99185</p></td><td><p>FGC/FGDLI</p></td><td><p>0,06938231</p></td></tr><tr><td><p>44º</p></td><td><p>99285</p></td><td><p>53132</p></td><td><p>FGTS</p></td><td><p>0,02029877</p></td></tr><tr><td><p>45º</p></td><td><p>99285</p></td><td><p>50024</p></td><td><p>FGTS</p></td><td><p>0,00516719</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 42º | 99285 | 53131 | FGTS | 0,15773055 |
+| 43º | 99385 | 99185 | FGC/FGDLI | 0,06938231 |
+| 44º | 99285 | 53132 | FGTS | 0,02029877 |
+| 45º | 99285 | 50024 | FGTS | 0,00516719 |
 
 ANEXO III - COHABs
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>00040</p></td><td><p>00040</p></td><td><p>AGENCIA GOIANA DE HABITACAO - AGH</p></td><td><p>0,98841382</p></td></tr><tr><td><p>2º</p></td><td><p>00027</p></td><td><p>00027</p></td><td><p>COHAB POP BAURU</p></td><td><p>0,98571046</p></td></tr><tr><td><p>3º</p></td><td><p>00014</p></td><td><p>00014</p></td><td><p>EMGERPI- EX-COHAB/PI</p></td><td><p>0,97622453</p></td></tr><tr><td><p>4º</p></td><td><p>00028</p></td><td><p>00028</p></td><td><p>COHAB POP EST PERNAMBUCO</p></td><td><p>0,96776584</p></td></tr><tr><td><p>5º</p></td><td><p>00006</p></td><td><p>00006</p></td><td><p>COHAB CEARA</p></td><td><p>0,96147362</p></td></tr><tr><td><p>6º</p></td><td><p>00003</p></td><td><p>00003</p></td><td><p>COHAB BAIXADA SANTISTA</p></td><td><p>0,93977695</p></td></tr><tr><td><p>7º</p></td><td><p>00020</p></td><td><p>00020</p></td><td><p>COHAB EST SANTA CATARINA</p></td><td><p>0,93750000</p></td></tr><tr><td><p>8º</p></td><td><p>00043</p></td><td><p>00043</p></td><td><p>CIA REGIONAL HABITACOES INTERESSE SOCIAL CRHIS</p></td><td><p>0,92950449</p></td></tr><tr><td><p>9º</p></td><td><p>00039</p></td><td><p>00039</p></td><td><p>COHAB RIBEIRAO PRETO</p></td><td><p>0,92913963</p></td></tr><tr><td><p>10º</p></td><td><p>00029</p></td><td><p>00029</p></td><td><p>CODHAB/DF CIA. DESENVOLVIMENTO HAB. - EX IDHAB</p></td><td><p>0,89567402</p></td></tr><tr><td><p>11º</p></td><td><p>00009</p></td><td><p>00009</p></td><td><p>COHAB POP CURITIBA</p></td><td><p>0,89302508</p></td></tr><tr><td><p>12º</p></td><td><p>00001</p></td><td><p>00001</p></td><td><p>COHAB RIO GRANDE SUL</p></td><td><p>0,88604771</p></td></tr><tr><td><p>13º</p></td><td><p>00037</p></td><td><p>00037</p></td><td><p>COHAB LONDRINA</p></td><td><p>0,88142271</p></td></tr><tr><td><p>14º</p></td><td><p>00024</p></td><td><p>00024</p></td><td><p>CIA METROPOLITANA HAB SAO PAULO</p></td><td><p>0,87518988</p></td></tr><tr><td><p>15º</p></td><td><p>00007</p></td><td><p>00007</p></td><td><p>COMPANHIA DE HABITACAO DO ESTADO DO PARA</p></td><td><p>0,86280786</p></td></tr><tr><td><p>16º</p></td><td><p>00038</p></td><td><p>00038</p></td><td><p>DEPARTAMENTO MUNICIPAL DE HABITACAO</p></td><td><p>0,81585366</p></td></tr><tr><td><p>17º</p></td><td><p>00045</p></td><td><p>00045</p></td><td><p>CIA HABITACAO POP DE RONDONIA COHAB RONDONIA</p></td><td><p>0,79179811</p></td></tr><tr><td><p>18º</p></td><td><p>00016</p></td><td><p>00016</p></td><td><p>COHAB EST MINAS GERAIS</p></td><td><p>0,78725676</p></td></tr><tr><td><p>19º</p></td><td><p>00041</p></td><td><p>00041</p></td><td><p>CIA DESENV HABITACIONAL EST SAO PAULO CDH</p></td><td><p>0,78035714</p></td></tr><tr><td><p>20º</p></td><td><p>00030</p></td><td><p>00030</p></td><td><p>DATANORTE-INCORPORAÇÃO COHAB/RN</p></td><td><p>0,75941837</p></td></tr><tr><td><p>21º</p></td><td><p>00018</p></td><td><p>00018</p></td><td><p>DEHOP - DEPARTAMENTO DE HABITACAO E OBRAS PUBLICAS</p></td><td><p>0,74882075</p></td></tr><tr><td><p>22º</p></td><td><p>00012</p></td><td><p>00012</p></td><td><p>URBIS HAB URBAN BAHIA</p></td><td><p>0,74498151</p></td></tr><tr><td><p>23º</p></td><td><p>00008</p></td><td><p>00008</p></td><td><p>COHAB POP CAMPINAS</p></td><td><p>0,74466369</p></td></tr><tr><td><p>24º</p></td><td><p>00023</p></td><td><p>00023</p></td><td><p>COHAB ALAGOAS</p></td><td><p>0,68985976</p></td></tr><tr><td><p>25º</p></td><td><p>00015</p></td><td><p>00015</p></td><td><p>SOC HAB EST AMAZONAS SHAM</p></td><td><p>0,65253968</p></td></tr><tr><td><p>26º</p></td><td><p>00022</p></td><td><p>00022</p></td><td><p>COHAB VOLTA REDONDA</p></td><td><p>0,58768407</p></td></tr><tr><td><p>27º</p></td><td><p>00042</p></td><td><p>00042</p></td><td><p>AGEHAB - AGENCIA DE HABITACAO POPULAR DO MS/CDHU</p></td><td><p>0,53560372</p></td></tr><tr><td><p>28º</p></td><td><p>00031</p></td><td><p>00031</p></td><td><p>COHAB/MA - EMAHRP</p></td><td><p>0,51684453</p></td></tr><tr><td><p>29º</p></td><td><p>00033</p></td><td><p>00033</p></td><td><p>COHAPAR COHAB PARANA</p></td><td><p>0,50850950</p></td></tr><tr><td><p>30º</p></td><td><p>00034</p></td><td><p>00034</p></td><td><p>COHAB POP BANDEIRANTE</p></td><td><p>0,45072160</p></td></tr><tr><td><p>31º</p></td><td><p>00035</p></td><td><p>00035</p></td><td><p>COHAB ACRE</p></td><td><p>0,43413007</p></td></tr><tr><td><p>32º</p></td><td><p>00004</p></td><td><p>00004</p></td><td><p>CIA ESTL HAB RJ CEHAB RJ</p></td><td><p>0,40928854</p></td></tr><tr><td><p>33º</p></td><td><p>00046</p></td><td><p>00046</p></td><td><p>COMPANHIA MUNICIPAL HABITACAO - COHAB SALVADOR</p></td><td><p>0,26271186</p></td></tr><tr><td><p>34º</p></td><td><p>00017</p></td><td><p>00017</p></td><td><p>COHAB POP EST MATO GROSSO</p></td><td><p>0,01985040</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 00040 | 00040 | AGENCIA GOIANA DE HABITACAO - AGH | 0,98841382 |
+| 2º | 00027 | 00027 | COHAB POP BAURU | 0,98571046 |
+| 3º | 00014 | 00014 | EMGERPI- EX-COHAB/PI | 0,97622453 |
+| 4º | 00028 | 00028 | COHAB POP EST PERNAMBUCO | 0,96776584 |
+| 5º | 00006 | 00006 | COHAB CEARA | 0,96147362 |
+| 6º | 00003 | 00003 | COHAB BAIXADA SANTISTA | 0,93977695 |
+| 7º | 00020 | 00020 | COHAB EST SANTA CATARINA | 0,93750000 |
+| 8º | 00043 | 00043 | CIA REGIONAL HABITACOES INTERESSE SOCIAL CRHIS | 0,92950449 |
+| 9º | 00039 | 00039 | COHAB RIBEIRAO PRETO | 0,92913963 |
+| 10º | 00029 | 00029 | CODHAB/DF CIA. DESENVOLVIMENTO HAB. - EX IDHAB | 0,89567402 |
+| 11º | 00009 | 00009 | COHAB POP CURITIBA | 0,89302508 |
+| 12º | 00001 | 00001 | COHAB RIO GRANDE SUL | 0,88604771 |
+| 13º | 00037 | 00037 | COHAB LONDRINA | 0,88142271 |
+| 14º | 00024 | 00024 | CIA METROPOLITANA HAB SAO PAULO | 0,87518988 |
+| 15º | 00007 | 00007 | COMPANHIA DE HABITACAO DO ESTADO DO PARA | 0,86280786 |
+| 16º | 00038 | 00038 | DEPARTAMENTO MUNICIPAL DE HABITACAO | 0,81585366 |
+| 17º | 00045 | 00045 | CIA HABITACAO POP DE RONDONIA COHAB RONDONIA | 0,79179811 |
+| 18º | 00016 | 00016 | COHAB EST MINAS GERAIS | 0,78725676 |
+| 19º | 00041 | 00041 | CIA DESENV HABITACIONAL EST SAO PAULO CDH | 0,78035714 |
+| 20º | 00030 | 00030 | DATANORTE-INCORPORAÇÃO COHAB/RN | 0,75941837 |
+| 21º | 00018 | 00018 | DEHOP - DEPARTAMENTO DE HABITACAO E OBRAS PUBLICAS | 0,74882075 |
+| 22º | 00012 | 00012 | URBIS HAB URBAN BAHIA | 0,74498151 |
+| 23º | 00008 | 00008 | COHAB POP CAMPINAS | 0,74466369 |
+| 24º | 00023 | 00023 | COHAB ALAGOAS | 0,68985976 |
+| 25º | 00015 | 00015 | SOC HAB EST AMAZONAS SHAM | 0,65253968 |
+| 26º | 00022 | 00022 | COHAB VOLTA REDONDA | 0,58768407 |
+| 27º | 00042 | 00042 | AGEHAB - AGENCIA DE HABITACAO POPULAR DO MS/CDHU | 0,53560372 |
+| 28º | 00031 | 00031 | COHAB/MA - EMAHRP | 0,51684453 |
+| 29º | 00033 | 00033 | COHAPAR COHAB PARANA | 0,50850950 |
+| 30º | 00034 | 00034 | COHAB POP BANDEIRANTE | 0,45072160 |
+| 31º | 00035 | 00035 | COHAB ACRE | 0,43413007 |
+| 32º | 00004 | 00004 | CIA ESTL HAB RJ CEHAB RJ | 0,40928854 |
+| 33º | 00046 | 00046 | COMPANHIA MUNICIPAL HABITACAO - COHAB SALVADOR | 0,26271186 |
+| 34º | 00017 | 00017 | COHAB POP EST MATO GROSSO | 0,01985040 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>35º</p></td><td><p>00013</p></td><td><p>00013</p></td><td><p>COHAB ESPIRITO SANTO</p></td><td><p>0,00000000</p></td></tr><tr><td><p>36º</p></td><td><p>00017</p></td><td><p>53147</p></td><td><p>COHAB POP EST MATO GROSSO</p></td><td><p>0,00000000</p></td></tr><tr><td><p>37º</p></td><td><p>00044</p></td><td><p>00044</p></td><td><p>CIA FLUMINENSE DE HABITACAO</p></td><td><p>0,00000000</p></td></tr><tr><td><p>38º</p></td><td><p>72007</p></td><td><p>72007</p></td><td><p>CIA DES DE RORAIMA CODESAIMA</p></td><td><p>0,00000000</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 35º | 00013 | 00013 | COHAB ESPIRITO SANTO | 0,00000000 |
+| 36º | 00017 | 53147 | COHAB POP EST MATO GROSSO | 0,00000000 |
+| 37º | 00044 | 00044 | CIA FLUMINENSE DE HABITACAO | 0,00000000 |
+| 38º | 72007 | 72007 | CIA DES DE RORAIMA CODESAIMA | 0,00000000 |
 
 ANEXO IV - Bancos Privados
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>50141</p></td><td><p>00026</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>1,00000000</p></td></tr><tr><td><p>2º</p></td><td><p>50141</p></td><td><p>70084</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>1,00000000</p></td></tr><tr><td><p>3º</p></td><td><p>51017</p></td><td><p>51017</p></td><td><p>BANCO SANTANDER MERIDIONAL S.A.</p></td><td><p>1,00000000</p></td></tr><tr><td><p>4º</p></td><td><p>50016</p></td><td><p>00012</p></td><td><p>BCO DO ESTADO DE SAO PAULO S/A CRED IMOB POUPANCA</p></td><td><p>0,99989095</p></td></tr><tr><td><p>5º</p></td><td><p>50186</p></td><td><p>22002</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,98175666</p></td></tr><tr><td><p>6º</p></td><td><p>50186</p></td><td><p>52101</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,98175666</p></td></tr><tr><td><p>7º</p></td><td><p>40024</p></td><td><p>40024</p></td><td><p>BANCO SUDAMERIS BRASIL SA</p></td><td><p>0,96551724</p></td></tr><tr><td><p>8º</p></td><td><p>50141</p></td><td><p>50035</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,94888179</p></td></tr><tr><td><p>9º</p></td><td><p>50141</p></td><td><p>43521</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,94736842</p></td></tr><tr><td><p>10º</p></td><td><p>50141</p></td><td><p>93101</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,93333333</p></td></tr><tr><td><p>11º</p></td><td><p>50141</p></td><td><p>00012</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,92592593</p></td></tr><tr><td><p>12º</p></td><td><p>50141</p></td><td><p>50163</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,91639871</p></td></tr><tr><td><p>13º</p></td><td><p>50186</p></td><td><p>90586</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,91032809</p></td></tr><tr><td><p>14º</p></td><td><p>50141</p></td><td><p>50141</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,87640449</p></td></tr><tr><td><p>15º</p></td><td><p>50142</p></td><td><p>50142</p></td><td><p>ITAÚ/UNIBANCO</p></td><td><p>0,08618176</p></td></tr><tr><td><p>16º</p></td><td><p>50137</p></td><td><p>52101</p></td><td><p>BANCO REAL S/A</p></td><td><p>0,85291523</p></td></tr><tr><td><p>17º</p></td><td><p>50147</p></td><td><p>50147</p></td><td><p>BANCO SAFRA S/A</p></td><td><p>0,85289592</p></td></tr><tr><td><p>18º</p></td><td><p>50137</p></td><td><p>50137</p></td><td><p>BANCO REAL S/A</p></td><td><p>0,83278008</p></td></tr><tr><td><p>19º</p></td><td><p>22000</p></td><td><p>22000</p></td><td><p>BANCO UBS PACTUAL/PREVISUL</p></td><td><p>0,82758621</p></td></tr><tr><td><p>20º</p></td><td><p>50013</p></td><td><p>50013</p></td><td><p>BANCO DE CREDITO NACIONAL S/A</p></td><td><p>0,80123544</p></td></tr><tr><td><p>21º</p></td><td><p>50141</p></td><td><p>70080</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,80000000</p></td></tr><tr><td><p>22º</p></td><td><p>50048</p></td><td><p>50048</p></td><td><p>BANCO SANTANDER BRASIL S/A</p></td><td><p>0,77613468</p></td></tr><tr><td><p>23º</p></td><td><p>50141</p></td><td><p>43496</p></td><td><p>BRADESCO S/A CRED IMOB</p></td><td><p>0,75000000</p></td></tr><tr><td><p>24º</p></td><td><p>50186</p></td><td><p>00012</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,71252589</p></td></tr><tr><td><p>25º</p></td><td><p>50186</p></td><td><p>50163</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,69940372</p></td></tr><tr><td><p>26º</p></td><td><p>52126</p></td><td><p>52126</p></td><td><p>BANCO DO BRASIL/NOSSACAIXA</p></td><td><p>0,67761807</p></td></tr><tr><td><p>27º</p></td><td><p>50160</p></td><td><p>50160</p></td><td><p>BANCO MERCANTIL FINASA S/A - SAO PAULO</p></td><td><p>0,64426238</p></td></tr><tr><td><p>28º</p></td><td><p>40139</p></td><td><p>50188</p></td><td><p>BANCO PACTUAL SA</p></td><td><p>0,41891892</p></td></tr><tr><td><p>29º</p></td><td><p>50186</p></td><td><p>50186</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,35675666</p></td></tr><tr><td><p>30º</p></td><td><p>50176</p></td><td><p>50176</p></td><td><p>UNICARD BANCO MULTIPLO S.A/BANCO BANDEIRANTES</p></td><td><p>0,33683508</p></td></tr><tr><td><p>31º</p></td><td><p>22001</p></td><td><p>22001</p></td><td><p>BANCO ITAU/BANESTADO</p></td><td><p>0,21981982</p></td></tr><tr><td><p>32º</p></td><td><p>50149</p></td><td><p>50149</p></td><td><p>BANCO ITAU S/A</p></td><td><p>0,17108434</p></td></tr><tr><td><p>33º</p></td><td><p>51173</p></td><td><p>51173</p></td><td><p>BANCO DO BRASIL/BESC S/A CRED IMOB</p></td><td><p>0,14408519</p></td></tr><tr><td><p>34º</p></td><td><p>43086</p></td><td><p>43086</p></td><td><p>BANCO ITAU/BANESTADO</p></td><td><p>0,11515243</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 50141 | 00026 | BRADESCO S/A CRED IMOB | 1,00000000 |
+| 2º | 50141 | 70084 | BRADESCO S/A CRED IMOB | 1,00000000 |
+| 3º | 51017 | 51017 | BANCO SANTANDER MERIDIONAL S.A. | 1,00000000 |
+| 4º | 50016 | 00012 | BCO DO ESTADO DE SAO PAULO S/A CRED IMOB POUPANCA | 0,99989095 |
+| 5º | 50186 | 22002 | BANCO ITAU S/A | 0,98175666 |
+| 6º | 50186 | 52101 | BANCO ITAU S/A | 0,98175666 |
+| 7º | 40024 | 40024 | BANCO SUDAMERIS BRASIL SA | 0,96551724 |
+| 8º | 50141 | 50035 | BRADESCO S/A CRED IMOB | 0,94888179 |
+| 9º | 50141 | 43521 | BRADESCO S/A CRED IMOB | 0,94736842 |
+| 10º | 50141 | 93101 | BRADESCO S/A CRED IMOB | 0,93333333 |
+| 11º | 50141 | 00012 | BRADESCO S/A CRED IMOB | 0,92592593 |
+| 12º | 50141 | 50163 | BRADESCO S/A CRED IMOB | 0,91639871 |
+| 13º | 50186 | 90586 | BANCO ITAU S/A | 0,91032809 |
+| 14º | 50141 | 50141 | BRADESCO S/A CRED IMOB | 0,87640449 |
+| 15º | 50142 | 50142 | ITAÚ/UNIBANCO | 0,08618176 |
+| 16º | 50137 | 52101 | BANCO REAL S/A | 0,85291523 |
+| 17º | 50147 | 50147 | BANCO SAFRA S/A | 0,85289592 |
+| 18º | 50137 | 50137 | BANCO REAL S/A | 0,83278008 |
+| 19º | 22000 | 22000 | BANCO UBS PACTUAL/PREVISUL | 0,82758621 |
+| 20º | 50013 | 50013 | BANCO DE CREDITO NACIONAL S/A | 0,80123544 |
+| 21º | 50141 | 70080 | BRADESCO S/A CRED IMOB | 0,80000000 |
+| 22º | 50048 | 50048 | BANCO SANTANDER BRASIL S/A | 0,77613468 |
+| 23º | 50141 | 43496 | BRADESCO S/A CRED IMOB | 0,75000000 |
+| 24º | 50186 | 00012 | BANCO ITAU S/A | 0,71252589 |
+| 25º | 50186 | 50163 | BANCO ITAU S/A | 0,69940372 |
+| 26º | 52126 | 52126 | BANCO DO BRASIL/NOSSACAIXA | 0,67761807 |
+| 27º | 50160 | 50160 | BANCO MERCANTIL FINASA S/A - SAO PAULO | 0,64426238 |
+| 28º | 40139 | 50188 | BANCO PACTUAL SA | 0,41891892 |
+| 29º | 50186 | 50186 | BANCO ITAU S/A | 0,35675666 |
+| 30º | 50176 | 50176 | UNICARD BANCO MULTIPLO S.A/BANCO BANDEIRANTES | 0,33683508 |
+| 31º | 22001 | 22001 | BANCO ITAU/BANESTADO | 0,21981982 |
+| 32º | 50149 | 50149 | BANCO ITAU S/A | 0,17108434 |
+| 33º | 51173 | 51173 | BANCO DO BRASIL/BESC S/A CRED IMOB | 0,14408519 |
+| 34º | 43086 | 43086 | BANCO ITAU/BANESTADO | 0,11515243 |
 
 ANEXO V - Entes Públicos
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>43026</p></td><td><p>43026</p></td><td><p>BANCO DO ESTADO DE MINAS GERAIS S/A</p></td><td><p>1,00000000</p></td></tr><tr><td><p>2º</p></td><td><p>99486</p></td><td><p>50153</p></td><td><p>BACEN - FGDLI - ECONOMISA</p></td><td><p>1,00000000</p></td></tr><tr><td><p>3º</p></td><td><p>70084</p></td><td><p>70084</p></td><td><p>FUNDO CUSTEIO PREV SOC SERV PUBL EST BA _ FUNPREV</p></td><td><p>0,99277978</p></td></tr><tr><td><p>4º</p></td><td><p>43497</p></td><td><p>43521</p></td><td><p>BRB BANCO DE BRASILIA S/A</p></td><td><p>0,98701338</p></td></tr><tr><td><p>5º</p></td><td><p>43496</p></td><td><p>43496</p></td><td><p>BANCO DO ESTADO DA BAHIA S/A</p></td><td><p>0,97039624</p></td></tr><tr><td><p>6º</p></td><td><p>70830</p></td><td><p>70830</p></td><td><p>INSTITUTO DE ASSISTENCIA E PREVIDENCIA EST PIAUI</p></td><td><p>0,96250000</p></td></tr><tr><td><p>7º</p></td><td><p>99485</p></td><td><p>51017</p></td><td><p>B A C E N</p></td><td><p>0,95628532</p></td></tr><tr><td><p>8º</p></td><td><p>51005</p></td><td><p>51005</p></td><td><p>BANCO DO ESTADO DO PARA S/A</p></td><td><p>0,95256722</p></td></tr><tr><td><p>9º</p></td><td><p>90409</p></td><td><p>90409</p></td><td><p>CART HIPOT IMOB CLUBE NAVAL</p></td><td><p>0,94044419</p></td></tr><tr><td><p>10º</p></td><td><p>70086</p></td><td><p>70086</p></td><td><p>INST PAG ESP SP (EX INST PREV EST SP) - IPESP</p></td><td><p>0,92646803</p></td></tr><tr><td><p>11º</p></td><td><p>70827</p></td><td><p>70827</p></td><td><p>INST DE PREV DO EST DO RIO G NORTE</p></td><td><p>0,90931967</p></td></tr><tr><td><p>12º</p></td><td><p>51001</p></td><td><p>51001</p></td><td><p>BANESE CRED IMOB S/A</p></td><td><p>0,85927933</p></td></tr><tr><td><p>13º</p></td><td><p>43500</p></td><td><p>43500</p></td><td><p>BANCO DO ESTADO DO AMAZONAS S/A</p></td><td><p>0,83284673</p></td></tr><tr><td><p>14º</p></td><td><p>70071</p></td><td><p>70071</p></td><td><p>INST PREVID EST CE - IPEC</p></td><td><p>0,83238124</p></td></tr><tr><td><p>15º</p></td><td><p>70837</p></td><td><p>70837</p></td><td><p>INST MUN DE ASSIST SAUDE FUNCIONALISMO - IMASF</p></td><td><p>0,81944444</p></td></tr><tr><td><p>16º</p></td><td><p>90023</p></td><td><p>90023</p></td><td><p>ASSOC DE PREVIDENCIA DOS EMPREGADOS DO BNH PREVHAB</p></td><td><p>0,81250000</p></td></tr><tr><td><p>17º</p></td><td><p>90046</p></td><td><p>90046</p></td><td><p>FUNDACAO HABITACIONAL DO EXERCITO</p></td><td><p>0,77240664</p></td></tr><tr><td><p>18º</p></td><td><p>51176</p></td><td><p>51176</p></td><td><p>GOVERNO DO ESTADO DO CEARA/BEC</p></td><td><p>0,74505018</p></td></tr><tr><td><p>19º</p></td><td><p>43466</p></td><td><p>52104</p></td><td><p>BANCO ESTADO RIO GRANDE DO SUL S/A BANCO MULTIPLO</p></td><td><p>0,74205084</p></td></tr><tr><td><p>20º</p></td><td><p>90075</p></td><td><p>90075</p></td><td><p>CX DE FINANCIAMENTO IMOB DA AERONAUTICA CFIAE</p></td><td><p>0,69777514</p></td></tr><tr><td><p>21º</p></td><td><p>43451</p></td><td><p>43451</p></td><td><p>BANCO DA AMAZONIA S/A - BASA</p></td><td><p>0,69508197</p></td></tr><tr><td><p>22º</p></td><td><p>99485</p></td><td><p>99185</p></td><td><p>B A C E N</p></td><td><p>0,67609590</p></td></tr><tr><td><p>23º</p></td><td><p>43497</p></td><td><p>43497</p></td><td><p>BRB BANCO DE BRASILIA S/A</p></td><td><p>0,67100506</p></td></tr><tr><td><p>24º</p></td><td><p>43110</p></td><td><p>43110</p></td><td><p>BANCO DO NORDESTE DO BRASIL S/A</p></td><td><p>0,66840369</p></td></tr><tr><td><p>25º</p></td><td><p>43485</p></td><td><p>43485</p></td><td><p>BANCO DO ESTADO DO ESPIRITO SANTO S/A</p></td><td><p>0,63231031</p></td></tr><tr><td><p>26º</p></td><td><p>70075</p></td><td><p>70075</p></td><td><p>INST PREVID SERVD EST PE IPSEP</p></td><td><p>0,62480935</p></td></tr><tr><td><p>27º</p></td><td><p>90404</p></td><td><p>90404</p></td><td><p>CART HIPOT IMOB CLUBE MIL</p></td><td><p>0,61160183</p></td></tr><tr><td><p>29º</p></td><td><p>70081</p></td><td><p>70081</p></td><td><p>INST DE PREVID E ASSIST DOS SERVD DO ESTADO PARA</p></td><td><p>0,54350736</p></td></tr><tr><td><p>30º</p></td><td><p>43466</p></td><td><p>43466</p></td><td><p>BANCO ESTADO RIO GRANDE DO SUL S/A BANCO MULTIPLO</p></td><td><p>0,53056982</p></td></tr><tr><td><p>31º</p></td><td><p>90402</p></td><td><p>90402</p></td><td><p>CX CONST CASAS P/PESSOAL MINISTERIO MAR</p></td><td><p>0,45916931</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 43026 | 43026 | BANCO DO ESTADO DE MINAS GERAIS S/A | 1,00000000 |
+| 2º | 99486 | 50153 | BACEN - FGDLI - ECONOMISA | 1,00000000 |
+| 3º | 70084 | 70084 | FUNDO CUSTEIO PREV SOC SERV PUBL EST BA \_ FUNPREV | 0,99277978 |
+| 4º | 43497 | 43521 | BRB BANCO DE BRASILIA S/A | 0,98701338 |
+| 5º | 43496 | 43496 | BANCO DO ESTADO DA BAHIA S/A | 0,97039624 |
+| 6º | 70830 | 70830 | INSTITUTO DE ASSISTENCIA E PREVIDENCIA EST PIAUI | 0,96250000 |
+| 7º | 99485 | 51017 | B A C E N | 0,95628532 |
+| 8º | 51005 | 51005 | BANCO DO ESTADO DO PARA S/A | 0,95256722 |
+| 9º | 90409 | 90409 | CART HIPOT IMOB CLUBE NAVAL | 0,94044419 |
+| 10º | 70086 | 70086 | INST PAG ESP SP (EX INST PREV EST SP) - IPESP | 0,92646803 |
+| 11º | 70827 | 70827 | INST DE PREV DO EST DO RIO G NORTE | 0,90931967 |
+| 12º | 51001 | 51001 | BANESE CRED IMOB S/A | 0,85927933 |
+| 13º | 43500 | 43500 | BANCO DO ESTADO DO AMAZONAS S/A | 0,83284673 |
+| 14º | 70071 | 70071 | INST PREVID EST CE - IPEC | 0,83238124 |
+| 15º | 70837 | 70837 | INST MUN DE ASSIST SAUDE FUNCIONALISMO - IMASF | 0,81944444 |
+| 16º | 90023 | 90023 | ASSOC DE PREVIDENCIA DOS EMPREGADOS DO BNH PREVHAB | 0,81250000 |
+| 17º | 90046 | 90046 | FUNDACAO HABITACIONAL DO EXERCITO | 0,77240664 |
+| 18º | 51176 | 51176 | GOVERNO DO ESTADO DO CEARA/BEC | 0,74505018 |
+| 19º | 43466 | 52104 | BANCO ESTADO RIO GRANDE DO SUL S/A BANCO MULTIPLO | 0,74205084 |
+| 20º | 90075 | 90075 | CX DE FINANCIAMENTO IMOB DA AERONAUTICA CFIAE | 0,69777514 |
+| 21º | 43451 | 43451 | BANCO DA AMAZONIA S/A - BASA | 0,69508197 |
+| 22º | 99485 | 99185 | B A C E N | 0,67609590 |
+| 23º | 43497 | 43497 | BRB BANCO DE BRASILIA S/A | 0,67100506 |
+| 24º | 43110 | 43110 | BANCO DO NORDESTE DO BRASIL S/A | 0,66840369 |
+| 25º | 43485 | 43485 | BANCO DO ESTADO DO ESPIRITO SANTO S/A | 0,63231031 |
+| 26º | 70075 | 70075 | INST PREVID SERVD EST PE IPSEP | 0,62480935 |
+| 27º | 90404 | 90404 | CART HIPOT IMOB CLUBE MIL | 0,61160183 |
+| 29º | 70081 | 70081 | INST DE PREVID E ASSIST DOS SERVD DO ESTADO PARA | 0,54350736 |
+| 30º | 43466 | 43466 | BANCO ESTADO RIO GRANDE DO SUL S/A BANCO MULTIPLO | 0,53056982 |
+| 31º | 90402 | 90402 | CX CONST CASAS P/PESSOAL MINISTERIO MAR | 0,45916931 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>32º</p></td><td><p>43091</p></td><td><p>43091</p></td><td><p>BANCO DO ESTADO DE SERGIPE S/A</p></td><td><p>0,44106640</p></td></tr><tr><td><p>33º</p></td><td><p>70835</p></td><td><p>70835</p></td><td><p>INST PREVID MUN FORTALEZA - IPM</p></td><td><p>0,26967375</p></td></tr><tr><td><p>34º</p></td><td><p>70001</p></td><td><p>70001</p></td><td><p>EMP DE GESTÃO DE RH E PAT EGRHP/MS - EX PREVISUL</p></td><td><p>0,15582688</p></td></tr><tr><td><p>35º</p></td><td><p>70079</p></td><td><p>70079</p></td><td><p>INST PREVID MUNL SAO PAULO IPREM</p></td><td><p>0,12156863</p></td></tr><tr><td><p>36º</p></td><td><p>43466</p></td><td><p>70073</p></td><td><p>BANCO ESTADO RIO GRANDE DO SUL S/A BANCO MULTIPLO</p></td><td><p>0,08711909</p></td></tr><tr><td><p>37º</p></td><td><p>43521</p></td><td><p>43521</p></td><td><p>BANCO DO ESTADO DO RIO DE JANEIRO S/A</p></td><td><p>0,07692308</p></td></tr><tr><td><p>38º</p></td><td><p>70073</p></td><td><p>70073</p></td><td><p>INST PREVID EST RS</p></td><td><p>0,00738907</p></td></tr><tr><td><p>39º</p></td><td><p>70828</p></td><td><p>70828</p></td><td><p>INST PREVID ASSIST SERVID EST AL</p></td><td><p>0,00340935</p></td></tr><tr><td><p>40º</p></td><td><p>51004</p></td><td><p>51004</p></td><td><p>BEM CREDITO IMOBILIARIO S/A</p></td><td><p>0,00000000</p></td></tr><tr><td><p>41º</p></td><td><p>51175</p></td><td><p>51175</p></td><td><p>EX BANDEPE CRED IMOB AT BCO EST PE CART CRED IMOB</p></td><td><p>0,00000000</p></td></tr><tr><td><p>42º</p></td><td><p>70078</p></td><td><p>70078</p></td><td><p>INST BENEF ASSIST SERVD MUNL NITEROI RJ-IBASM</p></td><td><p>0,00000000</p></td></tr><tr><td><p>43º</p></td><td><p>70083</p></td><td><p>70083</p></td><td><p>INST PREVID EST SC</p></td><td><p>0,00000000</p></td></tr><tr><td><p>44º</p></td><td><p>70825</p></td><td><p>70825</p></td><td><p>INSTITUTO NACIONAL DO SEGURO SOCIAL</p></td><td><p>0,00000000</p></td></tr><tr><td><p>45º</p></td><td><p>70826</p></td><td><p>70826</p></td><td><p>INSTITUTO DE PREVIDENCIA DO ESTADO MARANHAO IPEM</p></td><td><p>0,00000000</p></td></tr><tr><td><p>46º</p></td><td><p>71698</p></td><td><p>71698</p></td><td><p>GOVERNO DO ESTADO DO AMAPA</p></td><td><p>0,00000000</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 32º | 43091 | 43091 | BANCO DO ESTADO DE SERGIPE S/A | 0,44106640 |
+| 33º | 70835 | 70835 | INST PREVID MUN FORTALEZA - IPM | 0,26967375 |
+| 34º | 70001 | 70001 | EMP DE GESTÃO DE RH E PAT EGRHP/MS - EX PREVISUL | 0,15582688 |
+| 35º | 70079 | 70079 | INST PREVID MUNL SAO PAULO IPREM | 0,12156863 |
+| 36º | 43466 | 70073 | BANCO ESTADO RIO GRANDE DO SUL S/A BANCO MULTIPLO | 0,08711909 |
+| 37º | 43521 | 43521 | BANCO DO ESTADO DO RIO DE JANEIRO S/A | 0,07692308 |
+| 38º | 70073 | 70073 | INST PREVID EST RS | 0,00738907 |
+| 39º | 70828 | 70828 | INST PREVID ASSIST SERVID EST AL | 0,00340935 |
+| 40º | 51004 | 51004 | BEM CREDITO IMOBILIARIO S/A | 0,00000000 |
+| 41º | 51175 | 51175 | EX BANDEPE CRED IMOB AT BCO EST PE CART CRED IMOB | 0,00000000 |
+| 42º | 70078 | 70078 | INST BENEF ASSIST SERVD MUNL NITEROI RJ-IBASM | 0,00000000 |
+| 43º | 70083 | 70083 | INST PREVID EST SC | 0,00000000 |
+| 44º | 70825 | 70825 | INSTITUTO NACIONAL DO SEGURO SOCIAL | 0,00000000 |
+| 45º | 70826 | 70826 | INSTITUTO DE PREVIDENCIA DO ESTADO MARANHAO IPEM | 0,00000000 |
+| 46º | 71698 | 71698 | GOVERNO DO ESTADO DO AMAPA | 0,00000000 |
 
 ANEXO VI - Instituições em Regime Especial - Liquidandas
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>90052</p></td><td><p>90052</p></td><td><p>CEPLUS INST CEPLAC DE SEGURIDADE SOCIAL</p></td><td><p>0,99697047</p></td></tr><tr><td><p>2º</p></td><td><p>40491</p></td><td><p>43086</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,99395770</p></td></tr><tr><td><p>3º</p></td><td><p>40491</p></td><td><p>50176</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,99395770</p></td></tr><tr><td><p>4º</p></td><td><p>40491</p></td><td><p>50186</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,99395770</p></td></tr><tr><td><p>5º</p></td><td><p>50189</p></td><td><p>52126</p></td><td><p>ECONOMICO - NOSSA CAIXA NOSSO BANCO</p></td><td><p>0,99177364</p></td></tr><tr><td><p>6º</p></td><td><p>40491</p></td><td><p>50142</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,98215829</p></td></tr><tr><td><p>7º</p></td><td><p>40491</p></td><td><p>50149</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,98097069</p></td></tr><tr><td><p>8º</p></td><td><p>40069</p></td><td><p>40069</p></td><td><p>AGROBANCO-BANCO COMERCIAL S/A EM L. ORDINARIA</p></td><td><p>0,96774194</p></td></tr><tr><td><p>9º</p></td><td><p>40491</p></td><td><p>22001</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,96764191</p></td></tr><tr><td><p>10º</p></td><td><p>52103</p></td><td><p>85042</p></td><td><p>CAIXA E. DO ESTADO DE GOIAS EM LIQ. EXTRAJUDICIAL</p></td><td><p>0,96746157</p></td></tr><tr><td><p>11º</p></td><td><p>52101</p></td><td><p>52101</p></td><td><p>CX ECON EST MINAS GERAIS</p></td><td><p>0,92952887</p></td></tr><tr><td><p>12º</p></td><td><p>51177</p></td><td><p>51177</p></td><td><p>PRODUBAN CRED IMOB S/A</p></td><td><p>0,92324758</p></td></tr><tr><td><p>13º</p></td><td><p>50157</p></td><td><p>50176</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91732129</p></td></tr><tr><td><p>14º</p></td><td><p>50157</p></td><td><p>52101</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91732129</p></td></tr><tr><td><p>15º</p></td><td><p>50157</p></td><td><p>52103</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91732129</p></td></tr><tr><td><p>16º</p></td><td><p>50157</p></td><td><p>93100</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91732129</p></td></tr><tr><td><p>17º</p></td><td><p>50157</p></td><td><p>50013</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91665933</p></td></tr><tr><td><p>18º</p></td><td><p>50157</p></td><td><p>22002</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91621357</p></td></tr><tr><td><p>19º</p></td><td><p>50157</p></td><td><p>90586</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91597811</p></td></tr><tr><td><p>20º</p></td><td><p>50184</p></td><td><p>50165</p></td><td><p>BANCO ECONOMICO - COMIND</p></td><td><p>0,91580756</p></td></tr><tr><td><p>21º</p></td><td><p>50157</p></td><td><p>50186</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91527630</p></td></tr><tr><td><p>22º</p></td><td><p>50157</p></td><td><p>50142</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91514738</p></td></tr><tr><td><p>23º</p></td><td><p>50157</p></td><td><p>50160</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91315896</p></td></tr><tr><td><p>24º</p></td><td><p>50157</p></td><td><p>43086</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91288342</p></td></tr><tr><td><p>25º</p></td><td><p>50157</p></td><td><p>22001</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91275117</p></td></tr><tr><td><p>26º</p></td><td><p>50157</p></td><td><p>50149</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91038706</p></td></tr><tr><td><p>27º</p></td><td><p>50157</p></td><td><p>50141</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,91014434</p></td></tr><tr><td><p>28º</p></td><td><p>50157</p></td><td><p>50430</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,90854936</p></td></tr><tr><td><p>29º</p></td><td><p>50157</p></td><td><p>93101</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,90435449</p></td></tr><tr><td><p>30º</p></td><td><p>50157</p></td><td><p>70080</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,89191713</p></td></tr><tr><td><p>31º</p></td><td><p>50157</p></td><td><p>70084</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,89117750</p></td></tr><tr><td><p>32º</p></td><td><p>50001</p></td><td><p>00028</p></td><td><p>ECONOMICO - COHAB/PE</p></td><td><p>0,87041467</p></td></tr><tr><td><p>33º</p></td><td><p>51002</p></td><td><p>51002</p></td><td><p>BANDERN CREDITO IMOBIL S/A EM LIQ EXTRAJUDICIAL</p></td><td><p>0,85372698</p></td></tr><tr><td><p>34º</p></td><td><p>50157</p></td><td><p>50137</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,84974163</p></td></tr><tr><td><p>35º</p></td><td><p>50157</p></td><td><p>50157</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,83712897</p></td></tr><tr><td><p>36º</p></td><td><p>52103</p></td><td><p>52103</p></td><td><p>CAIXA E. DO ESTADO DE GOIAS EM LIQ. EXTRAJUDICIAL</p></td><td><p>0,83412823</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 90052 | 90052 | CEPLUS INST CEPLAC DE SEGURIDADE SOCIAL | 0,99697047 |
+| 2º | 40491 | 43086 | BANCO BANORTE S/A | 0,99395770 |
+| 3º | 40491 | 50176 | BANCO BANORTE S/A | 0,99395770 |
+| 4º | 40491 | 50186 | BANCO BANORTE S/A | 0,99395770 |
+| 5º | 50189 | 52126 | ECONOMICO - NOSSA CAIXA NOSSO BANCO | 0,99177364 |
+| 6º | 40491 | 50142 | BANCO BANORTE S/A | 0,98215829 |
+| 7º | 40491 | 50149 | BANCO BANORTE S/A | 0,98097069 |
+| 8º | 40069 | 40069 | AGROBANCO-BANCO COMERCIAL S/A EM L. ORDINARIA | 0,96774194 |
+| 9º | 40491 | 22001 | BANCO BANORTE S/A | 0,96764191 |
+| 10º | 52103 | 85042 | CAIXA E. DO ESTADO DE GOIAS EM LIQ. EXTRAJUDICIAL | 0,96746157 |
+| 11º | 52101 | 52101 | CX ECON EST MINAS GERAIS | 0,92952887 |
+| 12º | 51177 | 51177 | PRODUBAN CRED IMOB S/A | 0,92324758 |
+| 13º | 50157 | 50176 | BANCO NACIONAL S/A | 0,91732129 |
+| 14º | 50157 | 52101 | BANCO NACIONAL S/A | 0,91732129 |
+| 15º | 50157 | 52103 | BANCO NACIONAL S/A | 0,91732129 |
+| 16º | 50157 | 93100 | BANCO NACIONAL S/A | 0,91732129 |
+| 17º | 50157 | 50013 | BANCO NACIONAL S/A | 0,91665933 |
+| 18º | 50157 | 22002 | BANCO NACIONAL S/A | 0,91621357 |
+| 19º | 50157 | 90586 | BANCO NACIONAL S/A | 0,91597811 |
+| 20º | 50184 | 50165 | BANCO ECONOMICO - COMIND | 0,91580756 |
+| 21º | 50157 | 50186 | BANCO NACIONAL S/A | 0,91527630 |
+| 22º | 50157 | 50142 | BANCO NACIONAL S/A | 0,91514738 |
+| 23º | 50157 | 50160 | BANCO NACIONAL S/A | 0,91315896 |
+| 24º | 50157 | 43086 | BANCO NACIONAL S/A | 0,91288342 |
+| 25º | 50157 | 22001 | BANCO NACIONAL S/A | 0,91275117 |
+| 26º | 50157 | 50149 | BANCO NACIONAL S/A | 0,91038706 |
+| 27º | 50157 | 50141 | BANCO NACIONAL S/A | 0,91014434 |
+| 28º | 50157 | 50430 | BANCO NACIONAL S/A | 0,90854936 |
+| 29º | 50157 | 93101 | BANCO NACIONAL S/A | 0,90435449 |
+| 30º | 50157 | 70080 | BANCO NACIONAL S/A | 0,89191713 |
+| 31º | 50157 | 70084 | BANCO NACIONAL S/A | 0,89117750 |
+| 32º | 50001 | 00028 | ECONOMICO - COHAB/PE | 0,87041467 |
+| 33º | 51002 | 51002 | BANDERN CREDITO IMOBIL S/A EM LIQ EXTRAJUDICIAL | 0,85372698 |
+| 34º | 50157 | 50137 | BANCO NACIONAL S/A | 0,84974163 |
+| 35º | 50157 | 50157 | BANCO NACIONAL S/A | 0,83712897 |
+| 36º | 52103 | 52103 | CAIXA E. DO ESTADO DE GOIAS EM LIQ. EXTRAJUDICIAL | 0,83412823 |
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>37º</p></td><td><p>50157</p></td><td><p>43496</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,82764738</p></td></tr><tr><td><p>38º</p></td><td><p>40022</p></td><td><p>40022</p></td><td><p>BBC-ADMINISTRAÇÃO E PARTICIPAÇÕES S/A - LIQ.ORD.</p></td><td><p>0,82100761</p></td></tr><tr><td><p>39º</p></td><td><p>50151</p></td><td><p>51175</p></td><td><p>ECONOMICO - BANDEPE</p></td><td><p>0,82005900</p></td></tr><tr><td><p>40º</p></td><td><p>50157</p></td><td><p>00026</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,79932302</p></td></tr><tr><td><p>41º</p></td><td><p>50157</p></td><td><p>51175</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,76586144</p></td></tr><tr><td><p>42º</p></td><td><p>50157</p></td><td><p>54420</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,75648213</p></td></tr><tr><td><p>43º</p></td><td><p>50157</p></td><td><p>50163</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,75018777</p></td></tr><tr><td><p>44º</p></td><td><p>50173</p></td><td><p>50173</p></td><td><p>BAMERINDUS DO BRASIL S/A</p></td><td><p>0,74540279</p></td></tr><tr><td><p>45º</p></td><td><p>50157</p></td><td><p>00012</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,68655532</p></td></tr><tr><td><p>46º</p></td><td><p>43482</p></td><td><p>43482</p></td><td><p>BANDERN S/A</p></td><td><p>0,67534813</p></td></tr><tr><td><p>47º</p></td><td><p>52104</p></td><td><p>52104</p></td><td><p>CX ECON ESTL RIO GRANDE DO SUL</p></td><td><p>0,66989013</p></td></tr><tr><td><p>48º</p></td><td><p>50157</p></td><td><p>70083</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,58398796</p></td></tr><tr><td><p>49º</p></td><td><p>50169</p></td><td><p>50169</p></td><td><p>SOCILAR CRED IMOB S/A EM LIQ ORDINARIA</p></td><td><p>0,51861252</p></td></tr><tr><td><p>50º</p></td><td><p>54400</p></td><td><p>54400</p></td><td><p>ARUAQUE - APE DO ACRE. EM LIQUIDACAO ORDINARIA</p></td><td><p>0,50000000</p></td></tr><tr><td><p>51º</p></td><td><p>50157</p></td><td><p>53142</p></td><td><p>BANCO NACIONAL S/A</p></td><td><p>0,45578283</p></td></tr><tr><td><p>52º</p></td><td><p>51006</p></td><td><p>51006</p></td><td><p>RONDONIA CREDITO IMOBILIARIO S.A. RONDONPOUP</p></td><td><p>0,44791667</p></td></tr><tr><td><p>53º</p></td><td><p>50158</p></td><td><p>50158</p></td><td><p>BANCO ECONOMICO S/A</p></td><td><p>0,43222971</p></td></tr><tr><td><p>54º</p></td><td><p>52103</p></td><td><p>53142</p></td><td><p>CAIXA E. DO ESTADO DE GOIAS EM LIQ. EXTRAJUDICIAL</p></td><td><p>0,39603299</p></td></tr><tr><td><p>55º</p></td><td><p>43514</p></td><td><p>43514</p></td><td><p>BANCO DO ESTADO DO PIAUI S/A</p></td><td><p>0,27009415</p></td></tr><tr><td><p>56º</p></td><td><p>51000</p></td><td><p>51000</p></td><td><p>PARAIBAN CRED IMOB S/A EM LIQ EXTRAJUDICIAL S/A</p></td><td><p>0,03030303</p></td></tr><tr><td><p>57º</p></td><td><p>40491</p></td><td><p>40491</p></td><td><p>BANCO BANORTE S/A</p></td><td><p>0,02904542</p></td></tr><tr><td><p>58º</p></td><td><p>52104</p></td><td><p>53143</p></td><td><p>CX ECON ESTL RIO GRANDE DO SUL</p></td><td><p>0,02205300</p></td></tr><tr><td><p>59º</p></td><td><p>52104</p></td><td><p>85043</p></td><td><p>CX ECON ESTL RIO GRANDE DO SUL</p></td><td><p>0,02205300</p></td></tr><tr><td><p>60º</p></td><td><p>40517</p></td><td><p>40517</p></td><td><p>BANCO DO PROGRESSO SA</p></td><td><p>0,00000000</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 37º | 50157 | 43496 | BANCO NACIONAL S/A | 0,82764738 |
+| 38º | 40022 | 40022 | BBC-ADMINISTRAÇÃO E PARTICIPAÇÕES S/A - LIQ.ORD. | 0,82100761 |
+| 39º | 50151 | 51175 | ECONOMICO - BANDEPE | 0,82005900 |
+| 40º | 50157 | 00026 | BANCO NACIONAL S/A | 0,79932302 |
+| 41º | 50157 | 51175 | BANCO NACIONAL S/A | 0,76586144 |
+| 42º | 50157 | 54420 | BANCO NACIONAL S/A | 0,75648213 |
+| 43º | 50157 | 50163 | BANCO NACIONAL S/A | 0,75018777 |
+| 44º | 50173 | 50173 | BAMERINDUS DO BRASIL S/A | 0,74540279 |
+| 45º | 50157 | 00012 | BANCO NACIONAL S/A | 0,68655532 |
+| 46º | 43482 | 43482 | BANDERN S/A | 0,67534813 |
+| 47º | 52104 | 52104 | CX ECON ESTL RIO GRANDE DO SUL | 0,66989013 |
+| 48º | 50157 | 70083 | BANCO NACIONAL S/A | 0,58398796 |
+| 49º | 50169 | 50169 | SOCILAR CRED IMOB S/A EM LIQ ORDINARIA | 0,51861252 |
+| 50º | 54400 | 54400 | ARUAQUE - APE DO ACRE. EM LIQUIDACAO ORDINARIA | 0,50000000 |
+| 51º | 50157 | 53142 | BANCO NACIONAL S/A | 0,45578283 |
+| 52º | 51006 | 51006 | RONDONIA CREDITO IMOBILIARIO S.A. RONDONPOUP | 0,44791667 |
+| 53º | 50158 | 50158 | BANCO ECONOMICO S/A | 0,43222971 |
+| 54º | 52103 | 53142 | CAIXA E. DO ESTADO DE GOIAS EM LIQ. EXTRAJUDICIAL | 0,39603299 |
+| 55º | 43514 | 43514 | BANCO DO ESTADO DO PIAUI S/A | 0,27009415 |
+| 56º | 51000 | 51000 | PARAIBAN CRED IMOB S/A EM LIQ EXTRAJUDICIAL S/A | 0,03030303 |
+| 57º | 40491 | 40491 | BANCO BANORTE S/A | 0,02904542 |
+| 58º | 52104 | 53143 | CX ECON ESTL RIO GRANDE DO SUL | 0,02205300 |
+| 59º | 52104 | 85043 | CX ECON ESTL RIO GRANDE DO SUL | 0,02205300 |
+| 60º | 40517 | 40517 | BANCO DO PROGRESSO SA | 0,00000000 |
 
 ANEXO VII - Sociedades de Crédito Imobiliário (SCI), Associações de Poupança e Empréstimo (APE) e Repassadoras
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>50035</p></td><td><p>50035</p></td><td><p>FAMILIA PAULISTA CREDITO IMOBILIARIO S/A</p></td><td><p>1,00000000</p></td></tr><tr><td><p>2º</p></td><td><p>50167</p></td><td><p>50167</p></td><td><p>TRADICAO S/A CRED IMOB</p></td><td><p>1,00000000</p></td></tr><tr><td><p>3º</p></td><td><p>50424</p></td><td><p>54433</p></td><td><p>DOMUS COMPANHIA HIPOTECARIA</p></td><td><p>1,00000000</p></td></tr><tr><td><p>4º</p></td><td><p>50431</p></td><td><p>50163</p></td><td><p>CHB/APERN S/A CRED IMOB</p></td><td><p>1,00000000</p></td></tr><tr><td><p>5º</p></td><td><p>50431</p></td><td><p>50440</p></td><td><p>CHB/APERN S/A CRED IMOB</p></td><td><p>1,00000000</p></td></tr><tr><td><p>6º</p></td><td><p>50131</p></td><td><p>54433</p></td><td><p>MORADA S/A CREDITO IMOBILIARIO</p></td><td><p>0,99695900</p></td></tr><tr><td><p>7º</p></td><td><p>50436</p></td><td><p>50436</p></td><td><p>APEMAT CREDITO IMOBILIARIO S/A</p></td><td><p>0,97560976</p></td></tr><tr><td><p>8º</p></td><td><p>50163</p></td><td><p>50163</p></td><td><p>LARCKY - SOC. DE CREDITO IMOBILIARIO S/A</p></td><td><p>0,94082840</p></td></tr><tr><td><p>9º</p></td><td><p>50166</p></td><td><p>50166</p></td><td><p>TERRA CIA DE CRED IMOBILIARIO</p></td><td><p>0,92712067</p></td></tr><tr><td><p>10º</p></td><td><p>50153</p></td><td><p>50153</p></td><td><p>ECONOMISA</p></td><td><p>0,90462203</p></td></tr><tr><td><p>11º</p></td><td><p>50430</p></td><td><p>50430</p></td><td><p>FIN HAB CRED IMOB S/A</p></td><td><p>0,88235294</p></td></tr><tr><td><p>12º</p></td><td><p>50431</p></td><td><p>50431</p></td><td><p>CHB/APERN S/A CRED IMOB</p></td><td><p>0,85714286</p></td></tr><tr><td><p>15º</p></td><td><p>50150</p></td><td><p>50150</p></td><td><p>TABAJARA S/A CRED IMOB</p></td><td><p>0,77777778</p></td></tr><tr><td><p>17º</p></td><td><p>50188</p></td><td><p>50188</p></td><td><p>BANCO BRJ S/A</p></td><td><p>0,68666667</p></td></tr><tr><td><p>18º</p></td><td><p>50145</p></td><td><p>50145</p></td><td><p>LETRA S/A CRED IMOB</p></td><td><p>0,62485066</p></td></tr><tr><td><p>19º</p></td><td><p>54433</p></td><td><p>54433</p></td><td><p>VIVENDA ASSOCIACAO DE POUPANCA E EMPRESTIMO</p></td><td><p>0,59310604</p></td></tr><tr><td><p>20º</p></td><td><p>50174</p></td><td><p>50174</p></td><td><p>TRADICAO S/A (EX TROPICAL CIA CRED IMOB)</p></td><td><p>0,50000000</p></td></tr><tr><td><p>22º</p></td><td><p>50136</p></td><td><p>50136</p></td><td><p>URBANIZADORA CONTINENTAL S/A</p></td><td><p>0,43093923</p></td></tr><tr><td><p>23º</p></td><td><p>54999</p></td><td><p>54999</p></td><td><p>APE POUPEX</p></td><td><p>0,24082714</p></td></tr><tr><td><p>25º</p></td><td><p>50131</p></td><td><p>50131</p></td><td><p>MORADA S/A CREDITO IMOBILIARIO</p></td><td><p>0,10291926</p></td></tr><tr><td><p>26º</p></td><td><p>50424</p></td><td><p>50424</p></td><td><p>DOMUS COMPANHIA HIPOTECARIA</p></td><td><p>0,00000000</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 50035 | 50035 | FAMILIA PAULISTA CREDITO IMOBILIARIO S/A | 1,00000000 |
+| 2º | 50167 | 50167 | TRADICAO S/A CRED IMOB | 1,00000000 |
+| 3º | 50424 | 54433 | DOMUS COMPANHIA HIPOTECARIA | 1,00000000 |
+| 4º | 50431 | 50163 | CHB/APERN S/A CRED IMOB | 1,00000000 |
+| 5º | 50431 | 50440 | CHB/APERN S/A CRED IMOB | 1,00000000 |
+| 6º | 50131 | 54433 | MORADA S/A CREDITO IMOBILIARIO | 0,99695900 |
+| 7º | 50436 | 50436 | APEMAT CREDITO IMOBILIARIO S/A | 0,97560976 |
+| 8º | 50163 | 50163 | LARCKY - SOC. DE CREDITO IMOBILIARIO S/A | 0,94082840 |
+| 9º | 50166 | 50166 | TERRA CIA DE CRED IMOBILIARIO | 0,92712067 |
+| 10º | 50153 | 50153 | ECONOMISA | 0,90462203 |
+| 11º | 50430 | 50430 | FIN HAB CRED IMOB S/A | 0,88235294 |
+| 12º | 50431 | 50431 | CHB/APERN S/A CRED IMOB | 0,85714286 |
+| 15º | 50150 | 50150 | TABAJARA S/A CRED IMOB | 0,77777778 |
+| 17º | 50188 | 50188 | BANCO BRJ S/A | 0,68666667 |
+| 18º | 50145 | 50145 | LETRA S/A CRED IMOB | 0,62485066 |
+| 19º | 54433 | 54433 | VIVENDA ASSOCIACAO DE POUPANCA E EMPRESTIMO | 0,59310604 |
+| 20º | 50174 | 50174 | TRADICAO S/A (EX TROPICAL CIA CRED IMOB) | 0,50000000 |
+| 22º | 50136 | 50136 | URBANIZADORA CONTINENTAL S/A | 0,43093923 |
+| 23º | 54999 | 54999 | APE POUPEX | 0,24082714 |
+| 25º | 50131 | 50131 | MORADA S/A CREDITO IMOBILIARIO | 0,10291926 |
+| 26º | 50424 | 50424 | DOMUS COMPANHIA HIPOTECARIA | 0,00000000 |
 
 ANEXO VIII - Outros
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p>CESSIONARIO</p></td><td><p>ORIGEM</p></td><td><p>NOME</p></td><td><p>ÍNDICE PRIORIDADE</p></td></tr><tr><td><p>1º</p></td><td><p>77895</p></td><td><p>77895</p></td><td><p>ADM DELTA SERVICOS E NEGOCIOS LTDA</p></td><td><p>1,00000000</p></td></tr><tr><td><p>2º</p></td><td><p>90570</p></td><td><p>77895</p></td><td><p>ASM/ADM DELTA</p></td><td><p>1,00000000</p></td></tr><tr><td><p>3º</p></td><td><p>90572</p></td><td><p>52101</p></td><td><p>GP FIDCRECUPERARE/NB2/GRAÇA/</p><p>BOP/URBIS /MGI/ IPREV</p></td><td><p>1,00000000</p></td></tr><tr><td><p>4º</p></td><td><p>90581</p></td><td><p>70828</p></td><td><p>GP FUNDO INVEST DIREITOS CRED FCVS 2/IPASEAL</p></td><td><p>1,00000000</p></td></tr><tr><td><p>5º</p></td><td><p>90583</p></td><td><p>00012</p></td><td><p>GP FUNDO INVEST DIREITOS CRED/EST.BA</p></td><td><p>1,00000000</p></td></tr><tr><td><p>6º</p></td><td><p>90586</p></td><td><p>70083</p></td><td><p>GP FIDC RECUPERARE/NB2/GRAÇA/BOP/ URBIS/ MGI/IPREV</p></td><td><p>1,00000000</p></td></tr><tr><td><p>7º</p></td><td><p>90586</p></td><td><p>90586</p></td><td><p>GP FIDC RECUPERARE/NB2/GRAÇA/BOP/ URBIS/ MGI/IPREV</p></td><td><p>1,00000000</p></td></tr><tr><td><p>8º</p></td><td><p>90573</p></td><td><p>00012</p></td><td><p>GP FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS 1</p></td><td><p>0,99989327</p></td></tr><tr><td><p>9º</p></td><td><p>90574</p></td><td><p>00012</p></td><td><p>GP FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS 2</p></td><td><p>0,99981985</p></td></tr><tr><td><p>10º</p></td><td><p>99187</p></td><td><p>90609</p></td><td><p>PFN/SP/USIMINAS</p></td><td><p>0,99782609</p></td></tr><tr><td><p>11º</p></td><td><p>90571</p></td><td><p>43521</p></td><td><p>TETTO HABITACAO</p></td><td><p>0,95478261</p></td></tr><tr><td><p>12º</p></td><td><p>90056</p></td><td><p>90056</p></td><td><p>COMPANHIA VALE DO RIO DOCE</p></td><td><p>0,95075090</p></td></tr><tr><td><p>13º</p></td><td><p>90421</p></td><td><p>90569</p></td><td><p>FM2 - FUNDO DE INV MULTIMERCADO/ ASM/BERJ</p></td><td><p>0,94117647</p></td></tr><tr><td><p>14º</p></td><td><p>90584</p></td><td><p>52101</p></td><td><p>GP FUNDO INVEST DIREITOS CRED/EST MG</p></td><td><p>0,93125000</p></td></tr><tr><td><p>15º</p></td><td><p>57006</p></td><td><p>90569</p></td><td><p>AIMORES/ASM/BERJ</p></td><td><p>0,91666667</p></td></tr><tr><td><p>16º</p></td><td><p>90582</p></td><td><p>00012</p></td><td><p>GP AETATIS II FUNDO INVEST EM DIREITOS CRED IMOB</p></td><td><p>0,90000000</p></td></tr><tr><td><p>17º</p></td><td><p>90401</p></td><td><p>43521</p></td><td><p>FM1-FUNDO DE INV MULTIMERCADO/ ASM/BERJ</p></td><td><p>0,89662338</p></td></tr><tr><td><p>18º</p></td><td><p>90569</p></td><td><p>90569</p></td><td><p>ASM/BERJ</p></td><td><p>0,89473684</p></td></tr><tr><td><p>19º</p></td><td><p>90585</p></td><td><p>50169</p></td><td><p>VS ADM DE CARTEIRAS DE TITULOS E VAL MOB LTDA</p></td><td><p>0,89345119</p></td></tr><tr><td><p>20º</p></td><td><p>90576</p></td><td><p>90576</p></td><td><p>FGC-LETRA</p></td><td><p>0,89185185</p></td></tr><tr><td><p>21º</p></td><td><p>90579</p></td><td><p>51175</p></td><td><p>GP FUNDO INVEST DIREITOS CRED. FCVS/ CS PART. LTDA</p></td><td><p>0,72413793</p></td></tr><tr><td><p>22º</p></td><td><p>90569</p></td><td><p>43521</p></td><td><p>ASM/BERJ</p></td><td><p>0,71437253</p></td></tr><tr><td><p>23º</p></td><td><p>90421</p></td><td><p>43521</p></td><td><p>FM2 - FUNDO DE INV MULTIMERCADO/ ASM/BERJ</p></td><td><p>0,69565217</p></td></tr><tr><td><p>24º</p></td><td><p>51182</p></td><td><p>90569</p></td><td><p>VISION/CEHAP/IPEPB</p></td><td><p>0,50000000</p></td></tr><tr><td><p>25º</p></td><td><p>90580</p></td><td><p>43514</p></td><td><p>GP FUNDO INVEST DIREITOS CRED/BEP</p></td><td><p>0,50000000</p></td></tr><tr><td><p>26º</p></td><td><p>90609</p></td><td><p>90609</p></td><td><p>USINAS SIDERURGICA MG S/A USIMINAS GPO SIDEBRAS</p></td><td><p>0,43613707</p></td></tr><tr><td><p>27º</p></td><td><p>99127</p></td><td><p>50140</p></td><td><p>ADVOCEF</p></td><td><p>0,33333333</p></td></tr><tr><td><p>28º</p></td><td><p>90053</p></td><td><p>90053</p></td><td><p>SERPROS INSTITUTO SERPRO SEGURIDADE SOCIAL</p></td><td><p>0,00000000</p></td></tr></table>
+| ORDEM | CESSIONARIO | ORIGEM | NOME | ÍNDICE PRIORIDADE |
+| --- | --- | --- | --- | --- |
+| 1º | 77895 | 77895 | ADM DELTA SERVICOS E NEGOCIOS LTDA | 1,00000000 |
+| 2º | 90570 | 77895 | ASM/ADM DELTA | 1,00000000 |
+| 3º | 90572 | 52101 | GP FIDCRECUPERARE/NB2/GRAÇA/<br>BOP/URBIS /MGI/ IPREV | 1,00000000 |
+| 4º | 90581 | 70828 | GP FUNDO INVEST DIREITOS CRED FCVS 2/IPASEAL | 1,00000000 |
+| 5º | 90583 | 00012 | GP FUNDO INVEST DIREITOS CRED/EST.BA | 1,00000000 |
+| 6º | 90586 | 70083 | GP FIDC RECUPERARE/NB2/GRAÇA/BOP/ URBIS/ MGI/IPREV | 1,00000000 |
+| 7º | 90586 | 90586 | GP FIDC RECUPERARE/NB2/GRAÇA/BOP/ URBIS/ MGI/IPREV | 1,00000000 |
+| 8º | 90573 | 00012 | GP FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS 1 | 0,99989327 |
+| 9º | 90574 | 00012 | GP FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS 2 | 0,99981985 |
+| 10º | 99187 | 90609 | PFN/SP/USIMINAS | 0,99782609 |
+| 11º | 90571 | 43521 | TETTO HABITACAO | 0,95478261 |
+| 12º | 90056 | 90056 | COMPANHIA VALE DO RIO DOCE | 0,95075090 |
+| 13º | 90421 | 90569 | FM2 - FUNDO DE INV MULTIMERCADO/ ASM/BERJ | 0,94117647 |
+| 14º | 90584 | 52101 | GP FUNDO INVEST DIREITOS CRED/EST MG | 0,93125000 |
+| 15º | 57006 | 90569 | AIMORES/ASM/BERJ | 0,91666667 |
+| 16º | 90582 | 00012 | GP AETATIS II FUNDO INVEST EM DIREITOS CRED IMOB | 0,90000000 |
+| 17º | 90401 | 43521 | FM1-FUNDO DE INV MULTIMERCADO/ ASM/BERJ | 0,89662338 |
+| 18º | 90569 | 90569 | ASM/BERJ | 0,89473684 |
+| 19º | 90585 | 50169 | VS ADM DE CARTEIRAS DE TITULOS E VAL MOB LTDA | 0,89345119 |
+| 20º | 90576 | 90576 | FGC-LETRA | 0,89185185 |
+| 21º | 90579 | 51175 | GP FUNDO INVEST DIREITOS CRED. FCVS/ CS PART. LTDA | 0,72413793 |
+| 22º | 90569 | 43521 | ASM/BERJ | 0,71437253 |
+| 23º | 90421 | 43521 | FM2 - FUNDO DE INV MULTIMERCADO/ ASM/BERJ | 0,69565217 |
+| 24º | 51182 | 90569 | VISION/CEHAP/IPEPB | 0,50000000 |
+| 25º | 90580 | 43514 | GP FUNDO INVEST DIREITOS CRED/BEP | 0,50000000 |
+| 26º | 90609 | 90609 | USINAS SIDERURGICA MG S/A USIMINAS GPO SIDEBRAS | 0,43613707 |
+| 27º | 99127 | 50140 | ADVOCEF | 0,33333333 |
+| 28º | 90053 | 90053 | SERPROS INSTITUTO SERPRO SEGURIDADE SOCIAL | 0,00000000 |

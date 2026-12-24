@@ -27,18 +27,30 @@ Publicado no DOU de 27.02.15.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PRESENCE TECNOLOGIA E APLICATIVOS LTDA</p> </td> <td> <p>64.048.192/0001-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0342015, nome: Elbrus 7, versão: 7.4.0.4, código MD-5:</p> <p>5E67EC34021217DD8571E26A6C65EEBB *ELBRUS7PAF</p> </td> </tr><tr><td> <p>AVANÇO INFORMÁTICA LTDA</p> </td> <td> <p>42.790.097/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0412015, nome: Frente Avanço Windows, versão: 7.2.82  , código MD-5:</p> <p>F465AFACE338C6BC4E3E250A805B125D</p> <p>* FRENTEAVANCO</p> </td> </tr><tr><td> <p>AVANÇO INFORMÁTICA LTDA</p> </td> <td> <p>42.790.097/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0422015, nome: Frente Avanço Linux, versão: 1.2.82, código MD-5:</p> <p>E34B895643A044888DCE3D7983D015AD</p> <p>* PDV</p> </td> </tr><tr><td> <p>MC TECNOLOGIA EM GESTÃO EMPRESARIAL LTDA-ME</p> </td> <td> <p>12.255.868/0001-11</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0222015, nome: PDV SISTEM (ECF), versão: 1.0, código MD-5:</p> <p>E2D84042FA09DFE4FFA7578D094BFA94</p> <p>* PDVSISTEM</p> </td> </tr><tr><td> <p>SYSTEM ONE AUTOMAÇÃO LTDA ME</p> </td> <td> <p>13.669.214/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0272015, nome: FC, versão: 2.0.0, código MD-5:</p> <p>CCA7BB969C85D9B5C4CB79A09DF0FFC2</p> <p>* SOFC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRESENCE TECNOLOGIA E APLICATIVOS LTDA | 64.048.192/0001-99 | Laudo de Análise Funcional de PAF-ECF número: POL0342015, nome: Elbrus 7, versão: 7.4.0.4, código MD-5:<br>5E67EC34021217DD8571E26A6C65EEBB \*ELBRUS7PAF |
+| AVANÇO INFORMÁTICA LTDA | 42.790.097/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL0412015, nome: Frente Avanço Windows, versão: 7.2.82 , código MD-5:<br>F465AFACE338C6BC4E3E250A805B125D<br>\* FRENTEAVANCO |
+| AVANÇO INFORMÁTICA LTDA | 42.790.097/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL0422015, nome: Frente Avanço Linux, versão: 1.2.82, código MD-5:<br>E34B895643A044888DCE3D7983D015AD<br>\* PDV |
+| MC TECNOLOGIA EM GESTÃO EMPRESARIAL LTDA-ME | 12.255.868/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL0222015, nome: PDV SISTEM (ECF), versão: 1.0, código MD-5:<br>E2D84042FA09DFE4FFA7578D094BFA94<br>\* PDVSISTEM |
+| SYSTEM ONE AUTOMAÇÃO LTDA ME | 13.669.214/0001-05 | Laudo de Análise Funcional de PAF-ECF número: POL0272015, nome: FC, versão: 2.0.0, código MD-5:<br>CCA7BB969C85D9B5C4CB79A09DF0FFC2<br>\* SOFC |
 
 2\. Centro Universitário Filadélfia - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MGA SISTEMAS DE AUTOMACAO LTDA - ME</p> </td> <td> <p>20.783.933/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0032015, nome: MGA, versão: 1.0 , código MD-5:</p> <p>F1B3F8F894F429578C47F7FE02273812</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MGA SISTEMAS DE AUTOMACAO LTDA - ME | 20.783.933/0001-00 | Laudo de Análise Funcional de PAF-ECF número: IFL0032015, nome: MGA, versão: 1.0 , código MD-5:<br>F1B3F8F894F429578C47F7FE02273812 |
 
 3\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>POLIMPORT COMÉRCIO E EXPORTAÇÃO LTDA</p> </td> <td> <p>00.436.042/0047-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0572014, nome: SIP , versão: 1.5.11.14 , código MD-5:</p> <p>86c1aaa0a9609260addf4aa98799f274</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| POLIMPORT COMÉRCIO E EXPORTAÇÃO LTDA | 00.436.042/0047-52 | Laudo de Análise Funcional PAF-ECF número: PSP0572014, nome: SIP , versão: 1.5.11.14 , código MD-5:<br>86c1aaa0a9609260addf4aa98799f274 |
 
 4\. Fundação Visconde Caiurú - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAQSERVICE COM. E SERV. EM MAQ. REGISTRADORAS LTDA</p> </td> <td> <p>23.532.237/0001-19</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0122015, nome: IO-PAF , versão: 5.0, código MD-5:</p> <p>8527B593E7CE275719F4B1CAD3878464 IOPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAQSERVICE COM. E SERV. EM MAQ. REGISTRADORAS LTDA | 23.532.237/0001-19 | Laudo de Análise Funcional PAF-ECF número: FVC0122015, nome: IO-PAF , versão: 5.0, código MD-5:<br>8527B593E7CE275719F4B1CAD3878464 IOPAF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

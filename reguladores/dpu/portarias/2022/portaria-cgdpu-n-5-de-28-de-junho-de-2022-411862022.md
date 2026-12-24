@@ -21,7 +21,22 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Unidades</strong></p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Velho / RO</p></td>      <td rowspan="1" colspan="1"><p>08 e 09 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorocaba / SP</p></td>      <td rowspan="1" colspan="1"><p>10 a 12 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boa Vista / RR</p></td>      <td rowspan="1" colspan="1"><p>22 e 23 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manaus / AM</p></td>      <td rowspan="1" colspan="1"><p>24 a 26 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília / DF 2ª categoria</p></td>      <td rowspan="1" colspan="1"><p>29 e 30 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília / DF 1ª categoria</p></td>      <td rowspan="1" colspan="1"><p>31 de agosto a 02 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Macapá / AP</p></td>      <td rowspan="1" colspan="1"><p>12 e 13 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belém / PA</p></td>      <td rowspan="1" colspan="1"><p>14 a 16 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santarém / PA</p></td>      <td rowspan="1" colspan="1"><p>19 e 20 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Altamira / PA</p></td>      <td rowspan="1" colspan="1"><p>21 a 23 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Branco / AC</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mogi das Cruzes / SP</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro / SP</p></td>      <td rowspan="1" colspan="1"><p>17 e 18 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São José dos Campos / SP</p></td>      <td rowspan="1" colspan="1"><p>19 a 21 de outubro de 2022</p></td>     </tr>    </tbody>   </table>
+| **Unidades** | Datas |
+| --- | --- |
+| Porto Velho / RO | 08 e 09 de agosto de 2022 |
+| Sorocaba / SP | 10 a 12 de agosto de 2022 |
+| Boa Vista / RR | 22 e 23 de agosto de 2022 |
+| Manaus / AM | 24 a 26 de agosto de 2022 |
+| Brasília / DF 2ª categoria | 29 e 30 de agosto de 2022 |
+| Brasília / DF 1ª categoria | 31 de agosto a 02 de setembro de 2022 |
+| Macapá / AP | 12 e 13 de setembro de 2022 |
+| Belém / PA | 14 a 16 de setembro de 2022 |
+| Santarém / PA | 19 e 20 de setembro de 2022 |
+| Altamira / PA | 21 a 23 de setembro de 2022 |
+| Rio Branco / AC | 10 e 11 de outubro de 2022 |
+| Mogi das Cruzes / SP | 13 e 14 de outubro de 2022 |
+| Registro / SP | 17 e 18 de outubro de 2022 |
+| São José dos Campos / SP | 19 a 21 de outubro de 2022 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

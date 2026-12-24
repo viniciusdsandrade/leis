@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42897/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42897"
-sha256_texto: "fcb778e87074a2f85c05018ba63c938ccec5f1e9193d2c3a06cfb584dfd134a4"
+sha256_texto: "414d0d6f0929dee5857513e911fa1a7395cea7191a7bb2f8eaf2749948b0048f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 18, de 11 de junho de 2013
@@ -25,7 +25,13 @@ O AUDITOR FISCAL DA RECEITA FEDERAL DO BRASIL, lotado e em exercício no Serviç
 
 **Art. 1º** - Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – SIMPLES NACIONAL – (Lei Complementar 123/2006), a partir de 01/01/2009, a empresa abaixo identificada, pela ocorrência da situação excludente conforme a seguir:
 
-<table>   <tr>    <td>    <p> Razão Social:</p>    </td>    <td>    <p>RESTAURANTE MANILA LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ:</p>    </td>    <td>    <p>00.001.561/0001-05</p>    </td>   </tr>   <tr>    <td>    <p>Endereço:</p>    </td>    <td>    <p>Rua Sete de Setembro, 164 – Centro – Valinhos – SP –    13.270-100</p>    </td>   </tr>   <tr>    <td>    <p>Descrição da situação excludente:</p>    </td>    <td>    <p>Falta de escrituração do livro-caixa ou escrituração que    não permita a identificação da movimentação financeira, inclusive bancária.</p>    </td>   </tr>   <tr>    <td>    <p>Período Excluído:</p>    </td>    <td>    <p>01/01/2009 a 31/12/2012</p>    </td>   </tr>   <tr>    <td>    <p>Fundamentação legal da exclusão:</p>    </td>    <td>    <p>Inciso VIII do art. 29 da Lei Complementar 123, de    14/12/2006.</p>    </td>   </tr>  </table>
+| Razão Social: | RESTAURANTE MANILA LTDA - EPP |
+| --- | --- |
+| CNPJ: | 00.001.561/0001-05 |
+| Endereço: | Rua Sete de Setembro, 164 – Centro – Valinhos – SP – 13.270-100 |
+| Descrição da situação excludente: | Falta de escrituração do livro-caixa ou escrituração que não permita a identificação da movimentação financeira, inclusive bancária. |
+| Período Excluído: | 01/01/2009 a 31/12/2012 |
+| Fundamentação legal da exclusão: | Inciso VIII do art. 29 da Lei Complementar 123, de 14/12/2006. |
 
 **Art. 2º** - Poderá o contribuinte, dentro do prazo de trinta dias deste Ato Declaratório Executivo, manifestar sua inconformidade, por escrito, assegurados o contraditório e a ampla defesa, nos termos do Decreto nº 70.235, de 6 de março de 1972, e do art. 39 da Lei Complementar nº 123/2006, relativamente ao procedimento acima, à Delegacia da Receita Federal de Julgamento em Campinas.
 

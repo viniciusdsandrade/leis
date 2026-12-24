@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45986/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45986/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45986"
-sha256_texto: "bf56ee5018d3ec022591310c7bea733b9c7bd0bf5a6824157e37cd6c96002e88"
+sha256_texto: "d216a384af1035e5034c472b3eeb37d3a884a15b433de8b2d4a6e442f7032183"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 38, de 13 de setembro de 2013
@@ -27,7 +27,17 @@ Art.1º.- O estabelecimento da empresa MWBX AGRONEGÓCIOS LTDA- EPP, CNPJ 11.288
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade de Recipientes(ml) </p>    </td>   </tr>   <tr>    <td>    <p>ARMAZÉM DO MINEIRO OURO    (Carvalho) </p>    </td>    <td>    <p>160,300 e 600 </p>    </td>   </tr>   <tr>    <td>    <p>ARMAZÉM DO MINEIRO PRATA </p>    </td>    <td>    <p>160,300 e 600 </p>    </td>   </tr>   <tr>    <td>    <p>AROEIRINHA </p>    </td>    <td>    <p>50, 160, 300, 500 e 670 </p>    </td>   </tr>   <tr>    <td>    <p>ARRUMAÇÃO OURO (Carvalho) </p>    </td>    <td>    <p>50,160,300 e 670 </p>    </td>   </tr>   <tr>    <td>    <p>ARRUMAÇÃO PRATA </p>    </td>    <td>    <p>50,160,300 e 670 </p>    </td>   </tr>   <tr>    <td>    <p>CONFRARIA CHICO MINEIRO    OURO(Carvalho) </p>    </td>    <td>    <p>160,300 e 670 </p>    </td>   </tr>   <tr>    <td>    <p>CONFRARIA CHICO MINEIRO    PRATA </p>    </td>    <td>    <p>160,300 e 670 </p>    </td>   </tr>   <tr>    <td>    <p>SI SOBRÁ NOIS VENDI </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>VELHA AROEIRA (Carvalho) </p>    </td>    <td>    <p>50, 160,    300, 500 e 670 </p>    </td>   </tr>  </table>
+| Marca Comercial | Capacidade de Recipientes(ml) |
+| --- | --- |
+| ARMAZÉM DO MINEIRO OURO (Carvalho) | 160,300 e 600 |
+| ARMAZÉM DO MINEIRO PRATA | 160,300 e 600 |
+| AROEIRINHA | 50, 160, 300, 500 e 670 |
+| ARRUMAÇÃO OURO (Carvalho) | 50,160,300 e 670 |
+| ARRUMAÇÃO PRATA | 50,160,300 e 670 |
+| CONFRARIA CHICO MINEIRO OURO(Carvalho) | 160,300 e 670 |
+| CONFRARIA CHICO MINEIRO PRATA | 160,300 e 670 |
+| SI SOBRÁ NOIS VENDI | 600 |
+| VELHA AROEIRA (Carvalho) | 50, 160, 300, 500 e 670 |
 
 **Art. 3º** - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

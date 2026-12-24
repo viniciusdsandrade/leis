@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46879/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46879/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46879"
-sha256_texto: "18c0dab55a5ca9731ba28fddef7b64a746d80b4bb3685c897d632f87678ac11a"
+sha256_texto: "c5df9acd420dc7f174f48c742acc439573ff058f2ec6e51451c23df530e36ec5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 17, de 11 de outubro de 2013
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 **Art. 1°.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>Interessado </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>300.027.100-72 </p>    </td>    <td>    <p>MAURO JOSE MENTZ </p>    </td>    <td>    <p>10521.721041/2013-31 </p>    </td>   </tr>  </table>
+| CPF | Interessado | Processo |
+| --- | --- | --- |
+| 300.027.100-72 | MAURO JOSE MENTZ | 10521.721041/2013-31 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudante de Despachante Aduaneiro, em razão da inclusão no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Inscrição </p>    </td>    <td>    <p>Processo </p>    </td>    <td>    <p>Interessado </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>10A.01.759 </p>    </td>    <td>    <p>10494.000186/2001-35 </p>    </td>    <td>    <p>MAURO JOSE MENTZ </p>    </td>    <td>    <p>300.027.100-72 </p>    </td>   </tr>  </table>
+| Inscrição | Processo | Interessado | CPF |
+| --- | --- | --- | --- |
+| 10A.01.759 | 10494.000186/2001-35 | MAURO JOSE MENTZ | 300.027.100-72 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

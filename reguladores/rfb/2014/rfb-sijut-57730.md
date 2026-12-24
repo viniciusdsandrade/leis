@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57730"
-sha256_texto: "59b80289f1b03e0e733962ddc6b74613bff2db685868293328094742144d9ebd"
+sha256_texto: "c0832763a80b7c971cfb9a3b934652ad85414f2140a8c3b369c1cb627dcd2f09"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 65, de 27 de outubro de 2014
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art. 1º** Declarar o CANCELAMENTO de ofício da inscrição abaixo relacionada no Cadastro de Pessoas Físicas, por haver sido atribuído mais de um número de inscrição para a mesma pessoa física:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>234.468.188-47  			  			</p>  		</td>  		<td>  			<p>CICERO  			BRANDAO   			</p>  		</td>  	</tr>  </table>
+| CPF | TITULAR |
+| --- | --- |
+| 234.468.188-47 | CICERO BRANDAO |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

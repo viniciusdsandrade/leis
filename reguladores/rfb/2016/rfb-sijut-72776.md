@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72776/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72776/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72776"
-sha256_texto: "a82bb44578c9079b72377bf70c2ed0ae7927f776309221e9e6e81a8b8b87a4c3"
+sha256_texto: "6e771b57f18eeea6badb9787a12882b2fe57d5892e4af36849f6f4c7a65c24ce"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 4, de 1º de abril de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no u
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>E-Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>227.556.238-96</p>  		</td>  		<td>  			<p>Simone  			Rocha Giannetti</p>  		</td>  		<td>  			<p>10916.720006/2016-11</p>  		</td>  	</tr>  </table>
+| CPF | Nome | E-Processo |
+| --- | --- | --- |
+| 227.556.238-96 | Simone Rocha Giannetti | 10916.720006/2016-11 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

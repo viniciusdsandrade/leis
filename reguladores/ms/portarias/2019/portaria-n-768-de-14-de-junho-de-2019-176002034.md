@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado do Rio de Janeiro fica assim distribuído:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Destinação</p> 			</td> 			<td> 			<p>Valor Anual (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fundo Estadual de Saúde</p> 			</td> 			<td> 			<p>594.477.638,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fundos Municipais de Saúde</p> 			</td> 			<td> 			<p>2.983.329.986,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>3.577.807.625,44</p> 			</td> 		</tr> 	</tbody> </table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 594.477.638,63 |
+| Fundos Municipais de Saúde | 2.983.329.986,81 |
+| TOTAL | 3.577.807.625,44 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

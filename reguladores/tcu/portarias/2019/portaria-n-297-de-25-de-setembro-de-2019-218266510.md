@@ -31,8 +31,42 @@ JOSÉ MUCIO MONTEIRO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>28.500.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>28.500.000</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 0001</p></td><td><p>Aposentadorias e Pensões Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>28.500.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>28.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>28.500.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>28.500.000</p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 28.500.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 28.500.000 |
+| 09 272 | 0089 0181 0001 | Aposentadorias e Pensões Civis da União - Nacional |  |  |  |  |  |  | 28.500.000 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 28.500.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 28.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 28.500.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0550</p></td><td><p>Controle Externo</p></td><td><p>28.500.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>01 122</p></td><td><p>0550 20TP</p></td><td><p>Ativos Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>10.000.000</p></td></tr><tr><td><p>01 122</p></td><td><p>0550 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>10.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>10.000.000</p></td></tr><tr><td><p>01 122</p></td><td><p>0550 216H</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1.000.000</p></td></tr><tr><td><p>01 122</p></td><td><p>0550 216H 0001</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.000.000</p></td></tr><tr><td><p>01 032</p></td><td><p>0550 4018</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>17.500.000</p></td></tr><tr><td><p>01 032</p></td><td><p>0550 4018 0001</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>17.500.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>15.231.136</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>91</p></td><td><p>0</p></td><td><p>100</p></td><td><p>429.864</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.839.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>28.500.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>28.500.000</p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0550 | Controle Externo | 28.500.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 122 | 0550 20TP | Ativos Civis da União |  |  |  |  |  |  | 10.000.000 |
+| 01 122 | 0550 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 10.000.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 10.000.000 |
+| 01 122 | 0550 216H | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos |  |  |  |  |  |  | 1.000.000 |
+| 01 122 | 0550 216H 0001 | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional |  |  |  |  |  |  | 1.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.000.000 |
+| 01 032 | 0550 4018 | Fiscalização da Aplicação dos Recursos Públicos Federais |  |  |  |  |  |  | 17.500.000 |
+| 01 032 | 0550 4018 0001 | Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional |  |  |  |  |  |  | 17.500.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 15.231.136 |
+|  |  |  | F | 3 | 2 | 91 | 0 | 100 | 429.864 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.839.000 |
+| TOTAL - FISCAL | 28.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 28.500.000 |  |  |  |  |  |  |  |  |

@@ -35,7 +35,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: CEARÁ</p><p>Processo nº: 50000.039983/2017-07</p></td></tr></table>
+Unidade da Federação: CEARÁ
+
+Processo nº: 50000.039983/2017-07
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª ALTERAÇÃO
 
@@ -43,10 +45,28 @@ Relação de empreendimentos
 
 A - Programa de conservação e manutenção de rodovias estaduais
 
-<table><tr></tr><tr><td><p>Distrito Operacional</p></td><td><p>Extensão (Km)</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td></td><td><p>Pavimentada</p></td><td><p>Não Pavimentada</p></td><td></td></tr><tr><td><p>01. Maranguape</p></td><td><p>955,75</p></td><td><p>130,56</p></td><td><p>12.183.416,00</p></td></tr><tr><td><p>02. Aracoiaba</p></td><td><p>528,78</p></td><td><p>138,86</p></td><td><p>1.844.818,00</p></td></tr><tr><td><p>03. Itapipoca</p></td><td><p>824,78</p></td><td><p>338,35</p></td><td><p>3.187.103,00</p></td></tr><tr><td><p>04. Limoeiro do Norte</p></td><td><p>927,26</p></td><td><p>290,50</p></td><td><p>5.593.202,00</p></td></tr><tr><td><p>05. Santa Quitéria</p></td><td><p>806,13</p></td><td><p>343,06</p></td><td><p>1.937.597,00</p></td></tr><tr><td><p>06. Quixeramobim</p></td><td><p>580,30</p></td><td><p>611,80</p></td><td><p>2.649.799,00</p></td></tr><tr><td><p>07. Sobral</p></td><td><p>1.179,67</p></td><td><p>377,37</p></td><td><p>8.896.702,00</p></td></tr><tr><td><p>08. Crateús</p></td><td><p>350,85</p></td><td><p>258,31</p></td><td><p>2.941.845,00</p></td></tr><tr><td><p>09. Iguatu</p></td><td><p>752,35</p></td><td><p>352,60</p></td><td><p>3.191.571,00</p></td></tr><tr><td><p>10. Crato</p></td><td><p>856,16</p></td><td><p>470,60</p></td><td><p>5.026.225,00</p></td></tr><tr><td><p>11. Tauá</p></td><td><p>413,35</p></td><td><p>376,19</p></td><td><p>2.105.955,00</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>49.558.233,00</p></td></tr></table>
+| Distrito Operacional | Extensão (Km) | Custo (R$1,00) |  |
+| --- | --- | --- | --- |
+|  | Pavimentada | Não Pavimentada |  |
+| 01. Maranguape | 955,75 | 130,56 | 12.183.416,00 |
+| 02. Aracoiaba | 528,78 | 138,86 | 1.844.818,00 |
+| 03. Itapipoca | 824,78 | 338,35 | 3.187.103,00 |
+| 04. Limoeiro do Norte | 927,26 | 290,50 | 5.593.202,00 |
+| 05. Santa Quitéria | 806,13 | 343,06 | 1.937.597,00 |
+| 06. Quixeramobim | 580,30 | 611,80 | 2.649.799,00 |
+| 07. Sobral | 1.179,67 | 377,37 | 8.896.702,00 |
+| 08. Crateús | 350,85 | 258,31 | 2.941.845,00 |
+| 09. Iguatu | 752,35 | 352,60 | 3.191.571,00 |
+| 10. Crato | 856,16 | 470,60 | 5.026.225,00 |
+| 11. Tauá | 413,35 | 376,19 | 2.105.955,00 |
+| Total do Programa | 49.558.233,00 |  |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestres</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de conservação e manutenção de Rodovias estaduais</p></td><td><p>11.794.473,</p></td><td><p>10.252.593,</p></td><td><p>10.228.754,</p></td><td><p>17.282.413,</p></td><td><p>49.558.233,</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>11.794.473,</p></td><td><p>10.252.593,</p></td><td><p>10.228.754,</p></td><td><p>17.282.413,</p></td><td><p>49.558.233,</p></td></tr></table>
+| Discriminação | Trimestres | Total Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de conservação e manutenção de Rodovias estaduais | 11.794.473, | 10.252.593, | 10.228.754, | 17.282.413, | 49.558.233, |
+| Total da Unidade da Federação | 11.794.473, | 10.252.593, | 10.228.754, | 17.282.413, | 49.558.233, |

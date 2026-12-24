@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.193213/2016-72</p></td><td><p>LEANDRIS ALMIRA CUENCA</p></td><td><p>2301232</p></td><td><p>CE</p></td><td><p>PENTECOSTE</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.193213/2016-72 | LEANDRIS ALMIRA CUENCA | 2301232 | CE | PENTECOSTE |

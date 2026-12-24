@@ -35,8 +35,13 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2931.49.14</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3,8</p></td>      <td rowspan="1" colspan="1"><p>Glifosato e seu sal de monoisopropilamina</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15/02/2025</p></td>      <td rowspan="1" colspan="1"><p>14/08/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2931.49.14 | - | 3,8 | Glifosato e seu sal de monoisopropilamina | - | 15/02/2025 | 14/08/2025 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8544.70.10</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Cabos de fibras ópticas revestimento externo de material dielétrico</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>21/10/2024</p></td>      <td rowspan="1" colspan="1"><p>20/04/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001.10.11</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Fibras ópticas, com diâmetro de núcleo inferior a 11 micrômetros (mícrons)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>21/10/2024</p></td>      <td rowspan="1" colspan="1"><p>20/04/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 8544.70.10 | - | 35 | Cabos de fibras ópticas revestimento externo de material dielétrico | - | 21/10/2024 | 20/04/2025 |
+| 9001.10.11 | - | 35 | Fibras ópticas, com diâmetro de núcleo inferior a 11 micrômetros (mícrons) | - | 21/10/2024 | 20/04/2025 |

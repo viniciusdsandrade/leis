@@ -35,11 +35,21 @@ Os percentuais constantes nas Tabelas V e VI do Anexo I do Convênio 105/92 , de
 
 TABELA V
 
-<table><tr><td colspan="3">               <p>      ÓLEO DIESEL     </p>    </td>   </tr><tr><td>               <p>      Unidade Federada     </p>    </td>    <td colspan="2">               <p>      *Valor Agregado Pela Refinaria     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      78,52%     </p>    </td>    <td>               <p>      100,98%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">ÓLEO DIESEL</td></tr>
+<tr><td>Unidade Federada</td><td colspan="2">*Valor Agregado Pela Refinaria</td></tr>
+<tr><td></td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>GO</td><td>78,52%</td><td>100,98%</td></tr>
+</table>
 
 TABELA VI
 
-<table><tr><td colspan="3">               <p>      GÁS LIQÜEFEITO DE PETRÓLEO     </p>    </td>   </tr><tr><td>               <p>      Unidades Federadas     </p>    </td>    <td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      315,77%     </p>    </td>    <td>               <p>      366,90%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      238,54%     </p>    </td>    <td>               <p>      284,84     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">GÁS LIQÜEFEITO DE PETRÓLEO</td></tr>
+<tr><td>Unidades Federadas</td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>GO</td><td>315,77%</td><td>366,90%</td></tr>
+<tr><td>SE</td><td>238,54%</td><td>284,84</td></tr>
+</table>
 
 Cláusula segunda
 

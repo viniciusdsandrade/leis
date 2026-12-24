@@ -33,7 +33,11 @@ Considerando a inserção de leitos de enfermaria clínica de retaguarda no Cada
 
 **Art. 1º** Ficam habilitados 40 (novos) leitos e qualificam 40 (existentes) leitos de enfermaria clínica de retaguarda da Santa Casa de Misericórdia de Passo/MG, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td></tr><tr><td><p>MG</p></td><td><p>Passos</p></td><td><p>2775999</p></td><td><p>Santa Casa de Misericórdia de Passos</p></td><td><p>Municipal</p></td><td><p>40</p></td><td><p>40</p></td></tr><tr><td><p>VALOR R$</p></td><td><p>3.723.000,00</p></td><td><p>2.482.000,00</p></td></tr></table>
+| UF | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Novos | Qualificados |
+| MG | Passos | 2775999 | Santa Casa de Misericórdia de Passos | Municipal | 40 | 40 |
+| VALOR R$ | 3.723.000,00 | 2.482.000,00 |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso no montante anual de R$ 6.205.000,00 (seis milhões, duzentos e cinco mil reais) do Bloco de Custeio das Ações e Serviços Públicos de Saúde a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado de Minas Gerais e do Município de Passos.
 

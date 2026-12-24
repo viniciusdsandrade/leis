@@ -29,10 +29,18 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Pablo Perez Navarro</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>José Bento Rosa da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marina Poggi</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Renata Agnieszka Siuda-Ambroziak</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Claudete Beise Ulrich</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Pablo Perez Navarro | 9,40 |
+| 2º | José Bento Rosa da Silva | 9,20 |
+| 3º | Marina Poggi | 9,20 |
+| 4º | Renata Agnieszka Siuda-Ambroziak | 9,00 |
+| 5º | Claudete Beise Ulrich | 8,80 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Bento Rosa da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | José Bento Rosa da Silva | 9,20 |
 
 CARLA CERDOTE DA SILVA

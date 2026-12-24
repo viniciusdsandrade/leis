@@ -31,7 +31,11 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Urgência 
 
 **Art. 1º** Ficam habilitados os leitos da Unidade de Cuidado Intermediário Neonatal Convencional (UCINCo) e os leitos da Unidade de Cuidado Intermediário Neonatal Canguru (UCINCa), do estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>São Paulo</p></td><td><p>CONJUNTO HOSPITALAR DO MANDAQUI</p></td><td><p>2077574</p><p></p></td><td><p>ESTADUAL</p></td><td><p>98337</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>06</p></td><td><p>06</p></td><td><p>315.360,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>São Paulo</p></td><td><p>CONJUNTO HOSPITALAR DO MANDAQUI</p></td><td><p>2077574</p></td><td><p>ESTADUAL</p></td><td><p>98338</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>03</p></td><td><p>03</p></td><td><p>147.825,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>463.185,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350000 | São Paulo | CONJUNTO HOSPITALAR DO MANDAQUI | 2077574 | ESTADUAL | 98337 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 06 | 06 | 315.360,00 |
+| SP | 350000 | São Paulo | CONJUNTO HOSPITALAR DO MANDAQUI | 2077574 | ESTADUAL | 98338 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 03 | 03 | 147.825,00 |
+| TOTAL |  |  | 463.185,00 |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** As referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

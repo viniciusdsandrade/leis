@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: MARANHÃO</p><p>Processo nº 50000.031679/2023-51</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: MARANHÃO
+
+Processo nº 50000.031679/2023-51
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,20 @@ Relação de Empreendimentos
 
 Programa de Conservação de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diversas</p></td>      <td rowspan="1" colspan="1"><p>Regional Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>2.736.410,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Diversas</p></td>      <td rowspan="1" colspan="1"><p>Regional Lençois</p></td>      <td rowspan="1" colspan="1"><p>4.098.213,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>6.834.624,23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>Diversas</td><td>Regional Imperatriz</td><td>2.736.410,97</td></tr>
+<tr><td>2</td><td>Diversas</td><td>Regional Lençois</td><td>4.098.213,26</td></tr>
+<tr><td colspan="3">Total do Programa</td><td>6.834.624,23</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Programa de Conservação de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.834.624,23</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.834.624,23</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.834.624,23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>A - Programa de Conservação de Rodovias</td><td>-</td><td>6.834.624,23</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>-</td><td>6.834.624,23</td><td>-</td><td>-</td><td>6.834.624,23</td></tr>
+</table>

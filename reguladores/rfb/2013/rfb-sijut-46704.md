@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46704/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46704/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46704"
-sha256_texto: "d4de7ebb9a1839aac23ccc141a579968e6bf0a8f5750decc800f108a42f12de6"
+sha256_texto: "ce10d62a1d6b36c2d323f1db9999f820aba3e182bef88c0c3ba75e1d39fc35e3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 341, de 4 de outubro de 2013
@@ -25,7 +25,10 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Rafael José de Souza Diniz</p>    </td>    <td>    <p>069.923.217-14</p>    </td>    <td>    <p>10074.721867/2013-15</p>    </td>   </tr>   <tr>    <td>    <p>Leonardo Viola Rezende</p>    </td>    <td>    <p>080.902.876-03</p>    </td>    <td>    <p>10074.722148/2013-11</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| Rafael José de Souza Diniz | 069.923.217-14 | 10074.721867/2013-15 |
+| Leonardo Viola Rezende | 080.902.876-03 | 10074.722148/2013-11 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

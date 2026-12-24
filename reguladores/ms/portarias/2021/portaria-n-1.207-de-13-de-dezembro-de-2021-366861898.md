@@ -37,7 +37,11 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir informado, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), código 17.06 e como Atenção Especializada em DRC com Hemodiálise, código 15.04 e Atenção Especializada em DRC com Diálise Peritoneal, código 15.05:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Casa de Saude e Maternidade Afra Barbosa Ltda/Hospital Memorial Djacy Barbosa/ Arapiraca/AL</p></td>      <td rowspan="1" colspan="1"><p>2004976</p></td>      <td rowspan="1" colspan="1"><p>12.171.534/0001-60</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Oncologia (UNACON)</p></td>      <td rowspan="1" colspan="1"><p>17.06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atenção Especializada em DRC com Hemodiálise</p></td>      <td rowspan="1" colspan="1"><p>15.04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atenção Especializada em DRC com Diálise Peritoneal</p></td>      <td rowspan="1" colspan="1"><p>15.05</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| Casa de Saude e Maternidade Afra Barbosa Ltda/Hospital Memorial Djacy Barbosa/ Arapiraca/AL | 2004976 | 12.171.534/0001-60 | Unidade de Assistência de Alta Complexidade em Oncologia (UNACON) | 17.06 |
+|  |  |  | Atenção Especializada em DRC com Hemodiálise | 15.04 |
+|  |  |  | Atenção Especializada em DRC com Diálise Peritoneal | 15.05 |
 
 **Art. 2º** Fica excluído o código de habilitação 17.06 - como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), o código 15.04 como Atenção Especializada em DRC com Hemodiálise e o código 15.05 como Atenção Especializada em DRC com Diálise Peritoneal do Hospital Memorial Djacy Barbosa.
 

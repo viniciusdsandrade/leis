@@ -35,7 +35,9 @@ Considerando a Nota Técnica nº 77, de 20 de junho de 2020, da Coordenação-Ge
 
 **Art. 1º** Fica restabelecida a transferência do recurso incluído no Bloco de de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporado ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Caruaru (PE), destinado ao custeio da Central de Regulação, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CIDADE / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>VALOR MENSAL R$</p></td><td><p>PORTARIA DE SUSPENSÃO</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>Caruaru/PE</p></td><td><p>Municipal</p></td><td><p>Municipal</p></td><td><p>Ambulatorial</p></td><td><p>III</p></td><td><p>Portaria nº 802/GM/MS, de 18 de junho de 2015</p></td><td><p>2819260</p></td><td><p>334.800,00</p></td><td><p>27.900,00</p></td><td><p>Portaria nº 1517/GM/MS, de 09 de junho de 2020</p></td></tr></table>
+| UF | IBGE | CIDADE / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL R$ | VALOR MENSAL R$ | PORTARIA DE SUSPENSÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260410 | Caruaru/PE | Municipal | Municipal | Ambulatorial | III | Portaria nº 802/GM/MS, de 18 de junho de 2015 | 2819260 | 334.800,00 | 27.900,00 | Portaria nº 1517/GM/MS, de 09 de junho de 2020 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para o restabelecimento, regular e automático, do montantes constante no art. 1 ° desta Portaria, em parcelas mensais, para o respectivo Fundo Municipal de Saúde.
 

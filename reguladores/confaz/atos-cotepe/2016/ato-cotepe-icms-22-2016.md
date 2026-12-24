@@ -25,13 +25,23 @@ Altera o Anexo Único do Ato COTEPE/ICMS 13/13, que relaciona as empresas presta
 
 **Art. 1º.** Ficam acrescidos os itens 138 a 140 ao Anexo Único do Ato COTEPE/ICMS 13/13, de 13 de março de 2013, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>AEROTECH TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>86.734.597/0001-13</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>EUTV CONSULTORIA E INTERMEDIAÇÃO DE NEGÓCIOS S.A.</p> </td> <td> <p>10.455.746/0001-43</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>SITECNET INFORMÁTICA LTDA</p> </td> <td> <p>06.346.446/0001-59</p> </td> <td> <p>João Pessoa - PB</p> </td> <td> <p>PB</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 138 | AEROTECH TELECOMUNICAÇÕES LTDA | 86.734.597/0001-13 | São Paulo - SP | SP |
+| 139 | EUTV CONSULTORIA E INTERMEDIAÇÃO DE NEGÓCIOS S.A. | 10.455.746/0001-43 | São Paulo - SP | SP |
+| 140 | SITECNET INFORMÁTICA LTDA | 06.346.446/0001-59 | João Pessoa - PB | PB |
 
 **Art. 2º.** Os itens 9, 22, 45, 118 e 132, do Anexo Único do Ato COTEPE/ICMS 13/13, passam a vigorar com a seguinte redação:
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>BRASIL DIGITAL TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>11.966.640.0001-77</p> </td> <td> <p>Porto Alegre - RS</p> </td> <td> <p>AM, AP, BA, CE, DF, MA, MS, MT, PB, PR, RO, RR, RS, SC e SP</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>DATORA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>39.495.486/0001-11</p> </td> <td> <p>Rio de Janeiro - RJ</p> </td> <td> <p>AM, AP,CE, DF, GO,MG, MS, MT, PB, PE, RJ, RN, RO, RR, RS e SP</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>gt group international brasil telecomunicações</p> </td> <td> <p>05.663.379/0001-33</p> </td> <td> <p>São Paulo/ SP</p> </td> <td> <p>AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RO, RR, RN, RS, RS, SE e SP</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>datora mobile telecomunicações ltda</p> </td> <td> <p>18.384.930/0001-51</p> </td> <td> <p>Belo Horizonte - MG</p> </td> <td> <p>GO, MG, RJ e SP</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>Maxis telecomunicações</p> </td> <td> <p>19.694.566/0001-99</p> </td> <td> <p>Cássia-MG</p> </td> <td> <p>MG e SP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 9 | BRASIL DIGITAL TELECOMUNICAÇÕES LTDA | 11.966.640.0001-77 | Porto Alegre - RS | AM, AP, BA, CE, DF, MA, MS, MT, PB, PR, RO, RR, RS, SC e SP |
+| 22 | DATORA TELECOMUNICAÇÕES LTDA | 39.495.486/0001-11 | Rio de Janeiro - RJ | AM, AP,CE, DF, GO,MG, MS, MT, PB, PE, RJ, RN, RO, RR, RS e SP |
+| 45 | gt group international brasil telecomunicações | 05.663.379/0001-33 | São Paulo/ SP | AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RO, RR, RN, RS, RS, SE e SP |
+| 118 | datora mobile telecomunicações ltda | 18.384.930/0001-51 | Belo Horizonte - MG | GO, MG, RJ e SP |
+| 132 | Maxis telecomunicações | 19.694.566/0001-99 | Cássia-MG | MG e SP |
 
 ”.
 

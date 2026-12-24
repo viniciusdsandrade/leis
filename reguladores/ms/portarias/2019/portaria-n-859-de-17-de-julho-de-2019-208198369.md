@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada - C
 
 **Art. 1º** Fica reabilitado o Hospital de Clinicas de Passo Fundo, CNES 2246929, CNPJ 92.030.543/0001-70, localizado no Município de Passo Fundo/RS, sob gestão estadual, como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON, com código 1706.
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL DE CLINICAS DE PASSO FUNDO/RS</p></td><td><p>2246929</p></td><td><p>UNACON (código de habilitação 1706)</p></td><td><p>92.030.543/0001-70</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| HOSPITAL DE CLINICAS DE PASSO FUNDO/RS | 2246929 | UNACON (código de habilitação 1706) | 92.030.543/0001-70 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

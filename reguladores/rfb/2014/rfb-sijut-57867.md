@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57867/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57867/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57867"
-sha256_texto: "1e02aef09c03902a0b4400a26cdbfbe3478b5011cff18f4d623f9f3be251de1f"
+sha256_texto: "c81ed170223d6e429511c53531aee6e4338e62d806e35a93318b916fa067ff6d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 11, de 31 de outubro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Fica inscrita no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, a seguinte pessoa física:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TATHIANIZE  			SILVA BONFIM</p>  		</td>  		<td>  			<p>021.674.019-30</p>  		</td>  		<td>  			<p>10921.720617/2014-11</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| TATHIANIZE SILVA BONFIM | 021.674.019-30 | 10921.720617/2014-11 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro acima mencionada, deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

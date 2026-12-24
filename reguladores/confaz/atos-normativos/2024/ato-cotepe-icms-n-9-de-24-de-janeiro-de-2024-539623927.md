@@ -25,25 +25,33 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>GT75 - Imposto sobre Bens e Serviços - IBS</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojetos de leis complementares necessários à implementação do Imposto sobre Bens e Serviços - IBS, objeto da Emenda Constitucional nº 132, de 2023; imunidades; coordenação da regulamentação e interpretação da legislação do IBS; outras matérias não atribuídas aos Subgupos deste GT. Harmonização com a Contribuição sobre Bens e Serviços - CBS.</p></td>     </tr>    </tbody>   </table>
+| 39 | GT75 - Imposto sobre Bens e Serviços - IBS | Debater, promover estudos e propor anteprojetos de leis complementares necessários à implementação do Imposto sobre Bens e Serviços - IBS, objeto da Emenda Constitucional nº 132, de 2023; imunidades; coordenação da regulamentação e interpretação da legislação do IBS; outras matérias não atribuídas aos Subgupos deste GT. Harmonização com a Contribuição sobre Bens e Serviços - CBS. |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.2</p></td>      <td rowspan="1" colspan="1"><p>- Regimes Específicos: Serviços Financeiros e planos de saúde</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar referente ao Regime Específico do IBS incidente sobre serviços financeiros, em suas diversas modalidades, planos de assistência à saúde. Harmonização com a CBS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39.3</p></td>      <td rowspan="1" colspan="1"><p>Regimes Específicos: Operações com bens imóveis</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar referente ao Regime Específico do IBS incidente sobre operações com bens imóveis, bem como referente ao Regime Específico de Concursos e Prognósticos. Harmonização com a CBS.</p></td>     </tr>    </tbody>   </table>
+| 39.2 | - Regimes Específicos: Serviços Financeiros e planos de saúde | Debater, promover estudos e propor anteprojeto de lei complementar referente ao Regime Específico do IBS incidente sobre serviços financeiros, em suas diversas modalidades, planos de assistência à saúde. Harmonização com a CBS. |
+| --- | --- | --- |
+| 39.3 | Regimes Específicos: Operações com bens imóveis | Debater, promover estudos e propor anteprojeto de lei complementar referente ao Regime Específico do IBS incidente sobre operações com bens imóveis, bem como referente ao Regime Específico de Concursos e Prognósticos. Harmonização com a CBS. |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.4</p></td>      <td rowspan="1" colspan="1"><p>SubGT Regimes Específicos: Combustíveis e Lubrificantes</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar referente ao Regime Específico do IBS incidente sobre operações com combustíveis e lubrificantes. Harmonização com a CBS.</p></td>     </tr>    </tbody>   </table>
+| 39.4 | SubGT Regimes Específicos: Combustíveis e Lubrificantes | Debater, promover estudos e propor anteprojeto de lei complementar referente ao Regime Específico do IBS incidente sobre operações com combustíveis e lubrificantes. Harmonização com a CBS. |
+| --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.5</p></td>      <td rowspan="1" colspan="1"><p>SubGT Reequilíbrio de contratos de longo prazo</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar para estabelecer instrumentos de ajustes nos contratos firmados anteriormente à entrada em vigor da lei instituidora do IBS, inclusive concessões públicas. Harmonização com a CBS.</p></td>     </tr>    </tbody>   </table>
+| 39.5 | SubGT Reequilíbrio de contratos de longo prazo | Debater, promover estudos e propor anteprojeto de lei complementar para estabelecer instrumentos de ajustes nos contratos firmados anteriormente à entrada em vigor da lei instituidora do IBS, inclusive concessões públicas. Harmonização com a CBS. |
+| --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.6</p></td>      <td rowspan="1" colspan="1"><p>SubGT Regimes Específicos: Outros</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar referente a outros Regimes Específicos do IBS, tais como: Simples Nacional; cooperativas; turismo, esporte, entretenimento e alimentação; transporte de passageiros e aviação; reciclagem e economia circular; créditos presumidos de produtor rural e de transportador autônomo. Harmonização com a CBS</p></td>     </tr>    </tbody>   </table>
+| 39.6 | SubGT Regimes Específicos: Outros | Debater, promover estudos e propor anteprojeto de lei complementar referente a outros Regimes Específicos do IBS, tais como: Simples Nacional; cooperativas; turismo, esporte, entretenimento e alimentação; transporte de passageiros e aviação; reciclagem e economia circular; créditos presumidos de produtor rural e de transportador autônomo. Harmonização com a CBS |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.14</p></td>      <td rowspan="1" colspan="1"><p>SubGT Regulamentação do Comitê Gestor do IBS</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar referente à regulamentação do Comitê Gestor, especialmente quanto à sua governança, estrutura organizacional e natureza jurídica de entidade pública sob regime especial, com independência técnica, administrativa, orçamentária e financeira. Distinguir matérias que devem ser tratadas na lei complementar de regência do Comitê Gestor daquelas que deverão ser tratadas em seu regimento interno.</p></td>     </tr>    </tbody>   </table>
+| 39.14 | SubGT Regulamentação do Comitê Gestor do IBS | Debater, promover estudos e propor anteprojeto de lei complementar referente à regulamentação do Comitê Gestor, especialmente quanto à sua governança, estrutura organizacional e natureza jurídica de entidade pública sob regime especial, com independência técnica, administrativa, orçamentária e financeira. Distinguir matérias que devem ser tratadas na lei complementar de regência do Comitê Gestor daquelas que deverão ser tratadas em seu regimento interno. |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.19</p></td>      <td rowspan="1" colspan="1"><p>SubGT Gestão Fiscal, Financeira e Contábil dos Recursos do IBS e do Comitê Gestor do imposto.</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar para disciplinar os aspectos contábil, financeiro e orçamentário do IBS e de seu Comitê Gestor, no tocante à Administração Financeira dos entes subnacionais, inclusive quanto à distribuição e vinculações dos recursos do IBS. Harmonização com a CBS e a Administração Tributária e Financeira da União e com o Comitê Gestor do IBS.</p></td>     </tr>    </tbody>   </table>
+| 39.19 | SubGT Gestão Fiscal, Financeira e Contábil dos Recursos do IBS e do Comitê Gestor do imposto. | Debater, promover estudos e propor anteprojeto de lei complementar para disciplinar os aspectos contábil, financeiro e orçamentário do IBS e de seu Comitê Gestor, no tocante à Administração Financeira dos entes subnacionais, inclusive quanto à distribuição e vinculações dos recursos do IBS. Harmonização com a CBS e a Administração Tributária e Financeira da União e com o Comitê Gestor do IBS. |
+| --- | --- | --- |
 
 (...)
 
@@ -53,7 +61,8 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>39.22</p></td>      <td rowspan="1" colspan="1"><p>SubGT Coordenação da Fiscalização do IBS</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor anteprojeto de lei complementar referente à coordenação das atividades de fiscalização e lançamento tributário do IBS; integração com a Administração Tributária da União relativamente à CBS.</p></td>     </tr>    </tbody>   </table>
+| 39.22 | SubGT Coordenação da Fiscalização do IBS | Debater, promover estudos e propor anteprojeto de lei complementar referente à coordenação das atividades de fiscalização e lançamento tributário do IBS; integração com a Administração Tributária da União relativamente à CBS. |
+| --- | --- | --- |
 
 ".
 

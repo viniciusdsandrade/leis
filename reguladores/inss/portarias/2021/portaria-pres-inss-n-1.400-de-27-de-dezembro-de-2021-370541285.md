@@ -51,4 +51,10 @@ PORTARIA PRES/INSS Nº 1.366, DE 14 DE OUTUBRO DE 2021
 
 CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Competência de vencimento da comprovação de vida</p></td>      <td rowspan="1" colspan="1"><p>Competência de bloqueio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até dezembro/2020</p></td>      <td rowspan="1" colspan="1"><p>Fevereiro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro a junho/2021</p></td>      <td rowspan="1" colspan="1"><p>Março/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho e agosto/2021</p></td>      <td rowspan="1" colspan="1"><p>Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro e outubro/2021</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro e dezembro/2021</p></td>      <td rowspan="1" colspan="1"><p>Junho/2022</p></td>     </tr>    </tbody>   </table>
+| Competência de vencimento da comprovação de vida | Competência de bloqueio |
+| --- | --- |
+| Até dezembro/2020 | Fevereiro/2022 |
+| Janeiro a junho/2021 | Março/2022 |
+| Julho e agosto/2021 | Abril/2022 |
+| Setembro e outubro/2021 | Maio/2022 |
+| Novembro e dezembro/2021 | Junho/2022 |

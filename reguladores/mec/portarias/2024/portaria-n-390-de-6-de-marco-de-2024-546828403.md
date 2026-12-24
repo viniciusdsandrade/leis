@@ -21,6 +21,10 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 PRORROGAR por 01 (um) ano, a validade do Processo Seletivo Simplificado para contratação de professor substituto, objeto do Edital Nº 003/2023, de 06/01/2023, publicado no D.O.U. em 06/01/2023, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Homologação Nº</p></td>      <td rowspan="1" colspan="1"><p>Prazo de Validade (Inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de Validade (Final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICET</p></td>      <td rowspan="1" colspan="1"><p>Física</p></td>      <td rowspan="1" colspan="1"><p>Portaria Nº 515/2023, DE 10/03/2023; Publicada no DOU em 14/03/2023.</p></td>      <td rowspan="1" colspan="1"><p>15/03/2024</p></td>      <td rowspan="1" colspan="1"><p>15/03/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICET</p></td>      <td rowspan="1" colspan="1"><p>Informática</p></td>      <td rowspan="1" colspan="1"><p>Portaria Nº 515/2023, DE 10/03/2023; Publicada no DOU em 14/03/2023.</p></td>      <td rowspan="1" colspan="1"><p>15/03/2024</p></td>      <td rowspan="1" colspan="1"><p>15/03/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICET</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Sanitária I</p></td>      <td rowspan="1" colspan="1"><p>Portaria Nº 515/2023, DE 10/03/2023; Publicada no DOU em 14/03/2023.</p></td>      <td rowspan="1" colspan="1"><p>15/03/2024</p></td>      <td rowspan="1" colspan="1"><p>15/03/2025</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área de Conhecimento | Portaria de Homologação Nº | Prazo de Validade (Inicial) | Prazo de Validade (Final) |
+| --- | --- | --- | --- | --- |
+| ICET | Física | Portaria Nº 515/2023, DE 10/03/2023; Publicada no DOU em 14/03/2023. | 15/03/2024 | 15/03/2025 |
+| ICET | Informática | Portaria Nº 515/2023, DE 10/03/2023; Publicada no DOU em 14/03/2023. | 15/03/2024 | 15/03/2025 |
+| ICET | Engenharia Sanitária I | Portaria Nº 515/2023, DE 10/03/2023; Publicada no DOU em 14/03/2023. | 15/03/2024 | 15/03/2025 |
 
 SYLVIO MÁRIO PUGA FERREIRA

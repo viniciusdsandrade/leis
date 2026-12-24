@@ -35,8 +35,46 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y(N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7.560.726,527</p></td>      <td rowspan="1" colspan="1"><p>201.618,405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.560.726,683</p></td>      <td rowspan="1" colspan="1"><p>201.622,429</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.560.728,709</p></td>      <td rowspan="1" colspan="1"><p>201.522,363</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7.560.725,061</p></td>      <td rowspan="1" colspan="1"><p>201.605,401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7.560.704,634</p></td>      <td rowspan="1" colspan="1"><p>201.585,778</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7.560.696,841</p></td>      <td rowspan="1" colspan="1"><p>201.589,772</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>7.560.686,824</p></td>      <td rowspan="1" colspan="1"><p>201.597,429</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7.560.695,261</p></td>      <td rowspan="1" colspan="1"><p>201.602,795</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>589,57 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA A</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y(N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>7.560.726,527</td><td>201.618,405</td></tr>
+<tr><td>2</td><td>7.560.726,683</td><td>201.622,429</td></tr>
+<tr><td>3</td><td>7.560.728,709</td><td>201.522,363</td></tr>
+<tr><td>4</td><td>7.560.725,061</td><td>201.605,401</td></tr>
+<tr><td>5</td><td>7.560.704,634</td><td>201.585,778</td></tr>
+<tr><td>6</td><td>7.560.696,841</td><td>201.589,772</td></tr>
+<tr><td>7</td><td>7.560.686,824</td><td>201.597,429</td></tr>
+<tr><td>8</td><td>7.560.695,261</td><td>201.602,795</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>589,57 m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y(N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7.560.665,868</p></td>      <td rowspan="1" colspan="1"><p>201.584,663</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.560.681,833</p></td>      <td rowspan="1" colspan="1"><p>201.572,461</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.560.653,751</p></td>      <td rowspan="1" colspan="1"><p>201.550,772</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7.560.577,865</p></td>      <td rowspan="1" colspan="1"><p>201.500,243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7.560.571,125</p></td>      <td rowspan="1" colspan="1"><p>201.501,367</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7.560.571,298</p></td>      <td rowspan="1" colspan="1"><p>201.502,040</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>7.560.577,658</p></td>      <td rowspan="1" colspan="1"><p>201.505,377</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7.560.647,831</p></td>      <td rowspan="1" colspan="1"><p>201.571,410</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7.560.659,680</p></td>      <td rowspan="1" colspan="1"><p>201.580,599</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>1.598,05 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA B</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y(N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>7.560.665,868</td><td>201.584,663</td></tr>
+<tr><td>2</td><td>7.560.681,833</td><td>201.572,461</td></tr>
+<tr><td>3</td><td>7.560.653,751</td><td>201.550,772</td></tr>
+<tr><td>4</td><td>7.560.577,865</td><td>201.500,243</td></tr>
+<tr><td>5</td><td>7.560.571,125</td><td>201.501,367</td></tr>
+<tr><td>6</td><td>7.560.571,298</td><td>201.502,040</td></tr>
+<tr><td>7</td><td>7.560.577,658</td><td>201.505,377</td></tr>
+<tr><td>8</td><td>7.560.647,831</td><td>201.571,410</td></tr>
+<tr><td>9</td><td>7.560.659,680</td><td>201.580,599</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>1.598,05 m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y(N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7.560.570,115</p></td>      <td rowspan="1" colspan="1"><p>201.492,266</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.560.558,752</p></td>      <td rowspan="1" colspan="1"><p>201.484,543</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.560.557,996</p></td>      <td rowspan="1" colspan="1"><p>201.486,655</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7.560.549,955</p></td>      <td rowspan="1" colspan="1"><p>201.500,411</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7.560.551,588</p></td>      <td rowspan="1" colspan="1"><p>201.501,565</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7.560.555,685</p></td>      <td rowspan="1" colspan="1"><p>201.497,634</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>121,75 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA C</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y(N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>7.560.570,115</td><td>201.492,266</td></tr>
+<tr><td>2</td><td>7.560.558,752</td><td>201.484,543</td></tr>
+<tr><td>3</td><td>7.560.557,996</td><td>201.486,655</td></tr>
+<tr><td>4</td><td>7.560.549,955</td><td>201.500,411</td></tr>
+<tr><td>5</td><td>7.560.551,588</td><td>201.501,565</td></tr>
+<tr><td>6</td><td>7.560.555,685</td><td>201.497,634</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>121,75 m²</td></tr>
+</table>

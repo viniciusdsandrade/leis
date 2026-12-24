@@ -27,6 +27,13 @@ ELGIN -Identificação eletrônica de arquivos do eECFc
 
 **Nº 391 - O Secretário Executivo doConselho Nacional de Política Fazendária - CONFAZ** , em conformidade com o disposto noinciso I do art. 3º do Ato COTEPE/ICMS nº 10/09, de 19 de março de 2009,divulga a identificação eletrônica por meio do código MD-5 (Message Digest-5)dos arquivos DLL (Dynamic Link Library) e demais arquivos auxiliaresnecessários ao funcionamento do programa eECFc com os equipamentos ECF da marcaELGIN, fabricados pela Elgin Industrial da Amazônia S/A, CNPJ nº14.200.166/0001-66, ficando cancelado o Despachonº 66, de 19 de março de 2009 :
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      DLLeECFc.dll     </p>    </td>    <td>     <p>      03/02/2009     </p>    </td>    <td>     <p>      83B000236CBD93A1EC2718582FAF05CD     </p>    </td>   </tr><tr><td>     <p>      DLLG2.dll     </p>    </td>    <td>     <p>      10/03/2008     </p>    </td>    <td>     <p>      C7C6301ACC0BB5FEA69198956352AD23     </p>    </td>   </tr><tr><td>     <p>      Leitura.dll     </p>    </td>    <td>     <p>      03/02/2009     </p>    </td>    <td>     <p>      74DB18B4C001320D2D4DD34D9F2AE9CF     </p>    </td>   </tr><tr><td>     <p>      ZPMirror.dll     </p>    </td>    <td>     <p>      05/02/2009     </p>    </td>    <td>     <p>      8D3E72AA4B3165BADE59EB085B385FB1     </p>    </td>   </tr><tr><td>     <p>      Ato17.dll     </p>    </td>    <td>     <p>      25/08/2009     </p>    </td>    <td>     <p>      FEE8D64919A77C66C3ECAAB9AA18C100     </p>    </td>   </tr><tr><td>     <p>      BmpZPM.exe     </p>    </td>    <td>     <p>      05/02/2009     </p>    </td>    <td>     <p>      CAE137644808B89E3E05E6B0D1BEDA44     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| DLLeECFc.dll | 03/02/2009 | 83B000236CBD93A1EC2718582FAF05CD |
+| DLLG2.dll | 10/03/2008 | C7C6301ACC0BB5FEA69198956352AD23 |
+| Leitura.dll | 03/02/2009 | 74DB18B4C001320D2D4DD34D9F2AE9CF |
+| ZPMirror.dll | 05/02/2009 | 8D3E72AA4B3165BADE59EB085B385FB1 |
+| Ato17.dll | 25/08/2009 | FEE8D64919A77C66C3ECAAB9AA18C100 |
+| BmpZPM.exe | 05/02/2009 | CAE137644808B89E3E05E6B0D1BEDA44 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47563/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47563/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47563"
-sha256_texto: "77e087aeca7cd31e969c3e262d3af7bba38f72e793846c43e51921855cfc583c"
+sha256_texto: "45eb82842932bc564d462560d8ba8f0fee56e4c39a5b98ad7478d6808a6ee907"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 69, de 1º de novembro de 2013
@@ -41,4 +41,5 @@ Relação da pessoa jurídica excluída do Parcelamento Especial (Paes).
 
 Relação do CNPJ da pessoa jurídica:
 
-<table>   <tr>    <td>    <p>80.700.271/0001-99 </p>    </td>    <td>    <p>COMERCIAL DE MÁQUINAS    INDUSTRIAIS MA-QUINÉ LTDA ME </p>    </td>   </tr>  </table>
+| 80.700.271/0001-99 | COMERCIAL DE MÁQUINAS INDUSTRIAIS MA-QUINÉ LTDA ME |
+| --- | --- |

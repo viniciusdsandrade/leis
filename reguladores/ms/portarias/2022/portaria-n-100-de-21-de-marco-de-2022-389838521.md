@@ -43,4 +43,6 @@ MAíRA BATISTA BOTELHO
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CIB/RN</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 1744/2021</p></td>      <td rowspan="1" colspan="1"><p>Aparecida de Goiânia/GO</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>HLAGYN, Laboratório de Imunologia de Transplantes de Goiás, CNES: 3781453</p></td>      <td rowspan="1" colspan="1"><p>2.679</p></td>     </tr>    </tbody>   </table>
+| Deliberação CIB/RN | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 1744/2021 | Aparecida de Goiânia/GO | Municipal | HLAGYN, Laboratório de Imunologia de Transplantes de Goiás, CNES: 3781453 | 2.679 |

@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 2º** A bolsa terá vigência inicial de até 12 (doze) meses, a contar de 01 de outubro de 2024, admitida 1 (uma) renovação por igual período, não ultrapassando o limite máximo de 24 (vinte e quatro) meses conforme previsto em norma vigente e, condicionada à disponibilidade orçamentária e financeira do Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato aprovado para Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ricardo Alves de Farias</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>    </tbody>   </table>
+| Candidato aprovado para Bolsa | Nível da Bolsa |
+| --- | --- |
+| Ricardo Alves de Farias | DCT-4 100% |
 
 **Art. 3º** Fica revogada a Portaria Inmetro nº 412, de 05 de agosto de 2024, publicada no Diário Oficial da União de 12 de agosto de 2024, Seção 1, página 22, em virtude da desistência da candidata Mylena Kathleen Mosqueira de Assis, anteriormente aprovada para a bolsa em epígrafe.
 

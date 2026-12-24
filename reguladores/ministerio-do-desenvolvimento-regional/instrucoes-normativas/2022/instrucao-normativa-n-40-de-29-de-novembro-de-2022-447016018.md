@@ -93,7 +93,14 @@ DANIEL DE OLIVEIRA DUARTE FERREIRA
 
 1.1 Por Regiões Geográficas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Orçamento Oneroso*</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>6.895.141</p></td>      <td rowspan="1" colspan="1"><p>141.625</p></td>      <td rowspan="1" colspan="1"><p>979.131</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>13.832.316</p></td>      <td rowspan="1" colspan="1"><p>487.761</p></td>      <td rowspan="1" colspan="1"><p>1.964.230</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>31.282.086</p></td>      <td rowspan="1" colspan="1"><p>365.087</p></td>      <td rowspan="1" colspan="1"><p>4.442.150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>8.945.925</p></td>      <td rowspan="1" colspan="1"><p>119.207</p></td>      <td rowspan="1" colspan="1"><p>1.270.348</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>5.944.532</p></td>      <td rowspan="1" colspan="1"><p>86.320</p></td>      <td rowspan="1" colspan="1"><p>844.141</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>66.900.000</p></td>      <td rowspan="1" colspan="1"><p>1.200.000</p></td>      <td rowspan="1" colspan="1"><p>9.500.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Orçamento Oneroso\* | Pró-Moradia | Descontos |
+| --- | --- | --- | --- |
+| Norte | 6.895.141 | 141.625 | 979.131 |
+| Nordeste | 13.832.316 | 487.761 | 1.964.230 |
+| Sudeste | 31.282.086 | 365.087 | 4.442.150 |
+| Sul | 8.945.925 | 119.207 | 1.270.348 |
+| Centro-Oeste | 5.944.532 | 86.320 | 844.141 |
+| TOTAL | 66.900.000 | 1.200.000 | 9.500.000 |
 
 \*Programas: Apoio à Produção de Habitações, Carta de Crédito Individual, Carta de Crédito Associativo e Pró-Cotista.
 
@@ -105,7 +112,12 @@ Para o programa Pró-Moradia, a distribuição foi efetuada a partir da estimati
 
 1.2 Por programas da área de Habitação Popular, exceto Pró-Moradia, e Pró-Cotista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>42.900.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>21.700.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 42.900.000 |
+| Carta de Crédito Individual | 21.700.000 |
+| Carta de Crédito Associativo | 300.000 |
+| Pró-Cotista | 2.000.000 |
 
 ## ANEXO II — METAS FÍSICAS (1)
 
@@ -113,7 +125,9 @@ Unidades Habitacionais (UH) produzidas/Famílias Atendidas (2) e Postos de Empre
 
 (quantidade)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UH produzidas/Famílias atendidas</p></td>      <td rowspan="1" colspan="1"><p>465.972</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Postos de emprego gerados</p></td>      <td rowspan="1" colspan="1"><p>1.573.110</p></td>     </tr>    </tbody>   </table>
+| UH produzidas/Famílias atendidas | 465.972 |
+| --- | --- |
+| Postos de emprego gerados | 1.573.110 |
 
 (1) As metas físicas "UH produzidas/Famílias Atendidas" e "Postos de Emprego Gerados" são calculadas utilizando-se parâmetros nacionais e sua distribuição por Regiões Geográficas guarda direta proporcionalidade com os recursos a elas alocados, a favor dos programas dispostos no Anexo I desta Instrução Normativa.
 

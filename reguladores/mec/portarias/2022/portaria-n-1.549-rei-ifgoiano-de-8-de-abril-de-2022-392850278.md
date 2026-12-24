@@ -23,11 +23,17 @@ I - ESTABELECER que os prazos de validade dos concursos públicos vigentes em 20
 
 CONCURSO PARA PROFESSOR DE ENSINO BÁSICO, TÉCNICO E TECNOLÓGICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de abertura</p></td>      <td rowspan="1" colspan="1"><p>Data de homologação no DOU</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade inicial até:</p></td>      <td rowspan="1" colspan="1"><p>Data de prorrogação no DOU</p></td>      <td rowspan="1" colspan="2"><p>Prazo de validade final previsto</p></td>      <td rowspan="1" colspan="1"><p>Período de suspensão dos concursos vigentes em 20/03/2020</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade final fica estendido até</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 29/2018</p></td>      <td rowspan="1" colspan="1"><p>DOU. nº 240,</p><p>de 14/12/2018, Seção 3,</p><p>páginas 44 a</p><p>48</p></td>      <td rowspan="1" colspan="1"><p>14/12/2019</p></td>      <td rowspan="1" colspan="2"><p>DOU nº 240,</p><p>de 12/12/2019,</p><p>seção 2,</p><p>página 17</p></td>      <td rowspan="1" colspan="1"><p>14/12/2020</p></td>      <td rowspan="1" colspan="1"><p>28/05/2020 a</p><p>31/12/2021</p></td>      <td rowspan="1" colspan="1"><p>20/07/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Edital de abertura</td><td>Data de homologação no DOU</td><td>Prazo de validade inicial até:</td><td>Data de prorrogação no DOU</td><td colspan="2">Prazo de validade final previsto</td><td>Período de suspensão dos concursos vigentes em 20/03/2020</td><td>Prazo de validade final fica estendido até</td></tr>
+<tr><td>Nº 29/2018</td><td>DOU. nº 240,<br>de 14/12/2018, Seção 3,<br>páginas 44 a<br>48</td><td>14/12/2019</td><td colspan="2">DOU nº 240,<br>de 12/12/2019,<br>seção 2,<br>página 17</td><td>14/12/2020</td><td>28/05/2020 a<br>31/12/2021</td><td>20/07/2022</td></tr>
+</table>
 
 CONCURSO PARA TÉCNICOS ADMINISTRATIVOS EM EDUCAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de abertura</p></td>      <td rowspan="1" colspan="1"><p>Data de homologação no DOU</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade inicial até:</p></td>      <td rowspan="1" colspan="1"><p>Data de prorrogação no DOU</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade final previsto</p></td>      <td rowspan="1" colspan="1"><p>Período de suspensão dos concursos vigentes em 20/03/2020</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade final fica estendido até</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 35/2018</p></td>      <td rowspan="1" colspan="1"><p>DOU. nº 152, de</p><p>08.08.2019,</p><p>Seção 3,</p><p>páginas 53 a</p><p>55</p></td>      <td rowspan="1" colspan="1"><p>08/08/2020</p></td>      <td rowspan="1" colspan="1"><p>DOU nº 48, de 12/03/202112/12/2019,</p><p>seção 2, página 17</p></td>      <td rowspan="1" colspan="1"><p>14/03/2021</p></td>      <td rowspan="1" colspan="1"><p>28/05/2020</p><p>a 31/12/2021</p></td>      <td rowspan="1" colspan="1"><p>14/03/2023</p></td>     </tr>    </tbody>   </table>
+| Edital de abertura | Data de homologação no DOU | Prazo de validade inicial até: | Data de prorrogação no DOU | Prazo de validade final previsto | Período de suspensão dos concursos vigentes em 20/03/2020 | Prazo de validade final fica estendido até |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nº 35/2018 | DOU. nº 152, de<br>08.08.2019,<br>Seção 3,<br>páginas 53 a<br>55 | 08/08/2020 | DOU nº 48, de 12/03/202112/12/2019,<br>seção 2, página 17 | 14/03/2021 | 28/05/2020<br>a 31/12/2021 | 14/03/2023 |
 
 II - REVOGAR, com efeitos a partir desta data, a Portaria nº 954, de 9 de junho de 2020, publicada no DOU nº 125, de 15 de junho de 2020, seção 1, página 112.
 

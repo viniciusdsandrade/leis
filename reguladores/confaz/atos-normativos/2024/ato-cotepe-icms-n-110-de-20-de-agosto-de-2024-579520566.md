@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado do Rio de Janei
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120.</p></td>      <td rowspan="1" colspan="1"><p>AVIATION CENTER COMÉRCIO E SERVIÇOS LTDA</p><p>CNPJ: 73.698.565/0001-68</p><p>IE: 85.088.408</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>120.</td><td>AVIATION CENTER COMÉRCIO E SERVIÇOS LTDA<br>CNPJ: 73.698.565/0001-68<br>IE: 85.088.408</td></tr>
+</table>
 
 ".
 

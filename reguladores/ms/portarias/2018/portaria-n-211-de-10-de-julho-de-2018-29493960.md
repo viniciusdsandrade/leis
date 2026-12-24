@@ -29,4 +29,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.087475/2018-61</p></td><td><p>JOSE LUIS DIAZ PADRON</p></td><td><p>4101498</p></td><td><p>PR</p></td><td><p>IBEMA</p></td></tr><tr><td><p>25000.087406/2018-57</p></td><td><p>YINET CARDENAS PEREZ</p></td><td><p>2200536</p></td><td><p>PI</p></td><td><p>ITAINOPOLIS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.087475/2018-61 | JOSE LUIS DIAZ PADRON | 4101498 | PR | IBEMA |
+| 25000.087406/2018-57 | YINET CARDENAS PEREZ | 2200536 | PI | ITAINOPOLIS |

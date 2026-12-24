@@ -31,78 +31,932 @@ JOÃO CARLOS GONTIJO DE AMORIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>BARÃO DE COCAIS</p></td></tr><tr><td><p>2</p></td><td><p>BELO HORIZONTE</p></td></tr><tr><td><p>3</p></td><td><p>BOM JESUS DO AMPARO</p></td></tr><tr><td><p>4</p></td><td><p>CAETÉ</p></td></tr><tr><td><p>5</p></td><td><p>CATAS ALTAS</p></td></tr><tr><td><p>6</p></td><td><p>confins</p></td></tr><tr><td><p>7</p></td><td><p>jaboticatubas</p></td></tr><tr><td><p>8</p></td><td><p>lagoa santa</p></td></tr><tr><td><p>9</p></td><td><p>NOVA UNIÃO</p></td></tr><tr><td><p>10</p></td><td><p>sabará</p></td></tr><tr><td><p>11</p></td><td><p>SANTA BÁRBARA</p></td></tr><tr><td><p>12</p></td><td><p>santa luzia</p></td></tr><tr><td><p>13</p></td><td><p>SÃO GONÇALO DO RIO ABAIXO</p></td></tr><tr><td><p>14</p></td><td><p>sÃO JOSÉ DA LAPA</p></td></tr><tr><td><p>15</p></td><td><p>TAQUARAÇU DE MINAS</p></td></tr><tr><td><p>16</p></td><td><p>VESPASIANO</p></td></tr></table>
+| 1 | BARÃO DE COCAIS |
+| --- | --- |
+| 2 | BELO HORIZONTE |
+| 3 | BOM JESUS DO AMPARO |
+| 4 | CAETÉ |
+| 5 | CATAS ALTAS |
+| 6 | confins |
+| 7 | jaboticatubas |
+| 8 | lagoa santa |
+| 9 | NOVA UNIÃO |
+| 10 | sabará |
+| 11 | SANTA BÁRBARA |
+| 12 | santa luzia |
+| 13 | SÃO GONÇALO DO RIO ABAIXO |
+| 14 | sÃO JOSÉ DA LAPA |
+| 15 | TAQUARAÇU DE MINAS |
+| 16 | VESPASIANO |
 
 Gerências Regionais:
 
 1\. BETIM
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>BETIM</p></td></tr><tr><td><p>2</p></td><td><p>BONFIM</p></td></tr><tr><td><p>3</p></td><td><p>BRUMADINHO</p></td></tr><tr><td><p>4</p></td><td><p>CARMÓPOLIS DE MINAS</p></td></tr><tr><td><p>5</p></td><td><p>CRUCILÂNDIA</p></td></tr><tr><td><p>6</p></td><td><p>ESMERALDAS</p></td></tr><tr><td><p>7</p></td><td><p>FLORESTAL</p></td></tr><tr><td><p>8</p></td><td><p>IGARAPÉ</p></td></tr><tr><td><p>9</p></td><td><p>ITAGUARA</p></td></tr><tr><td><p>10</p></td><td><p>ITATIAIUÇU</p></td></tr><tr><td><p>11</p></td><td><p>JUATUBA</p></td></tr><tr><td><p>12</p></td><td><p>MÁRIO CAMPOS</p></td></tr><tr><td><p>13</p></td><td><p>MATEUS LEME</p></td></tr><tr><td><p>14</p></td><td><p>PASSA TEMPO</p></td></tr><tr><td><p>15</p></td><td><p>PIEDADE DOS GERAIS</p></td></tr><tr><td><p>16</p></td><td><p>PIRACEMA</p></td></tr><tr><td><p>17</p></td><td><p>RIO MANSO</p></td></tr><tr><td><p>18</p></td><td><p>SÃO JOAQUIM DE BICAS</p></td></tr></table>
+| 1 | BETIM |
+| --- | --- |
+| 2 | BONFIM |
+| 3 | BRUMADINHO |
+| 4 | CARMÓPOLIS DE MINAS |
+| 5 | CRUCILÂNDIA |
+| 6 | ESMERALDAS |
+| 7 | FLORESTAL |
+| 8 | IGARAPÉ |
+| 9 | ITAGUARA |
+| 10 | ITATIAIUÇU |
+| 11 | JUATUBA |
+| 12 | MÁRIO CAMPOS |
+| 13 | MATEUS LEME |
+| 14 | PASSA TEMPO |
+| 15 | PIEDADE DOS GERAIS |
+| 16 | PIRACEMA |
+| 17 | RIO MANSO |
+| 18 | SÃO JOAQUIM DE BICAS |
 
 2.CONSELHEIRO LAFAIETE
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALFREDO VASCONCELOS</p></td></tr><tr><td><p>2</p></td><td><p>ALTO RIO DOCE</p></td></tr><tr><td><p>3</p></td><td><p>barroso</p></td></tr><tr><td><p>4</p></td><td><p>BELO VALE</p></td></tr><tr><td><p>5</p></td><td><p>CAPELA NOVA</p></td></tr><tr><td><p>6</p></td><td><p>CARANAÍBA</p></td></tr><tr><td><p>7</p></td><td><p>CARANDAÍ</p></td></tr><tr><td><p>8</p></td><td><p>CASA GRANDE</p></td></tr><tr><td><p>9</p></td><td><p>CATAS ALTAS DA NORUEGA</p></td></tr><tr><td><p>10</p></td><td><p>CIPOTANEA</p></td></tr><tr><td><p>11</p></td><td><p>CONCEICAO DA BARRA DE MINAS</p></td></tr><tr><td><p>12</p></td><td><p>CONGONHAS</p></td></tr><tr><td><p>13</p></td><td><p>CONSELHEIRO LAFAIETE</p></td></tr><tr><td><p>14</p></td><td><p>CORONEL XAVIER CHAVES</p></td></tr><tr><td><p>15</p></td><td><p>CRISTIANO OTONI</p></td></tr><tr><td><p>16</p></td><td><p>DESTERRO DE ENTRE RIOS</p></td></tr><tr><td><p>17</p></td><td><p>DESTERRO DO MELO</p></td></tr><tr><td><p>18</p></td><td><p>DORES DE CAMPOS</p></td></tr><tr><td><p>19</p></td><td><p>ENTRE RIOS DE MINAS</p></td></tr><tr><td><p>20</p></td><td><p>ITABIRITO</p></td></tr><tr><td><p>21</p></td><td><p>ITAVERAVA</p></td></tr><tr><td><p>22</p></td><td><p>JECEABA</p></td></tr><tr><td><p>23</p></td><td><p>LAGOA DOURADA</p></td></tr><tr><td><p>24</p></td><td><p>LAMIM</p></td></tr><tr><td><p>25</p></td><td><p>MADRE DE DEUS DE MINAS</p></td></tr><tr><td><p>26</p></td><td><p>MARIANA</p></td></tr><tr><td><p>27</p></td><td><p>MOEDA</p></td></tr><tr><td><p>28</p></td><td><p>OURO BRANCO</p></td></tr><tr><td><p>29</p></td><td><p>OURO PRETO</p></td></tr><tr><td><p>30</p></td><td><p>PIEDADE DO RIO GRANDE</p></td></tr><tr><td><p>31</p></td><td><p>PIRANGA</p></td></tr><tr><td><p>32</p></td><td><p>PRADOS</p></td></tr><tr><td><p>33</p></td><td><p>QUELUZITO</p></td></tr><tr><td><p>34</p></td><td><p>RESENDE COSTA</p></td></tr><tr><td><p>35</p></td><td><p>RESSAQUINHA</p></td></tr><tr><td><p>36</p></td><td><p>RIO ESPERA</p></td></tr><tr><td><p>37</p></td><td><p>RITÁPOLIS</p></td></tr><tr><td><p>38</p></td><td><p>SANTA CRUZ DE MINAS</p></td></tr><tr><td><p>39</p></td><td><p>SANTAN A DOS MONTES</p></td></tr><tr><td><p>40</p></td><td><p>SÃO BRÁS DO SUAÇUÍ</p></td></tr><tr><td><p>41</p></td><td><p>SÃO JOÃO DEL REI</p></td></tr><tr><td><p>42</p></td><td><p>SÃO TIAGO</p></td></tr><tr><td><p>43</p></td><td><p>SENHORA DE OLIVEIRA</p></td></tr><tr><td><p>44</p></td><td><p>SENHORA DOS REMÉDIOS</p></td></tr><tr><td><p>45</p></td><td><p>TIRADENTES</p></td></tr></table>
+| 1 | ALFREDO VASCONCELOS |
+| --- | --- |
+| 2 | ALTO RIO DOCE |
+| 3 | barroso |
+| 4 | BELO VALE |
+| 5 | CAPELA NOVA |
+| 6 | CARANAÍBA |
+| 7 | CARANDAÍ |
+| 8 | CASA GRANDE |
+| 9 | CATAS ALTAS DA NORUEGA |
+| 10 | CIPOTANEA |
+| 11 | CONCEICAO DA BARRA DE MINAS |
+| 12 | CONGONHAS |
+| 13 | CONSELHEIRO LAFAIETE |
+| 14 | CORONEL XAVIER CHAVES |
+| 15 | CRISTIANO OTONI |
+| 16 | DESTERRO DE ENTRE RIOS |
+| 17 | DESTERRO DO MELO |
+| 18 | DORES DE CAMPOS |
+| 19 | ENTRE RIOS DE MINAS |
+| 20 | ITABIRITO |
+| 21 | ITAVERAVA |
+| 22 | JECEABA |
+| 23 | LAGOA DOURADA |
+| 24 | LAMIM |
+| 25 | MADRE DE DEUS DE MINAS |
+| 26 | MARIANA |
+| 27 | MOEDA |
+| 28 | OURO BRANCO |
+| 29 | OURO PRETO |
+| 30 | PIEDADE DO RIO GRANDE |
+| 31 | PIRANGA |
+| 32 | PRADOS |
+| 33 | QUELUZITO |
+| 34 | RESENDE COSTA |
+| 35 | RESSAQUINHA |
+| 36 | RIO ESPERA |
+| 37 | RITÁPOLIS |
+| 38 | SANTA CRUZ DE MINAS |
+| 39 | SANTAN A DOS MONTES |
+| 40 | SÃO BRÁS DO SUAÇUÍ |
+| 41 | SÃO JOÃO DEL REI |
+| 42 | SÃO TIAGO |
+| 43 | SENHORA DE OLIVEIRA |
+| 44 | SENHORA DOS REMÉDIOS |
+| 45 | TIRADENTES |
 
 3.CONTAGEM
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>CONTAGEM</p></td></tr><tr><td><p>2</p></td><td><p>IBIRITÉ</p></td></tr><tr><td><p>3</p></td><td><p>NOVA LIMA</p></td></tr><tr><td><p>4</p></td><td><p>RAPOSOS</p></td></tr><tr><td><p>5</p></td><td><p>RIBEIRÃO DAS NEVES</p></td></tr><tr><td><p>6</p></td><td><p>RIO ACIMA</p></td></tr><tr><td><p>7</p></td><td><p>SARZEDO</p></td></tr></table>
+| 1 | CONTAGEM |
+| --- | --- |
+| 2 | IBIRITÉ |
+| 3 | NOVA LIMA |
+| 4 | RAPOSOS |
+| 5 | RIBEIRÃO DAS NEVES |
+| 6 | RIO ACIMA |
+| 7 | SARZEDO |
 
 4\. DIVINÓPOLIS
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ABAETÉ</p></td></tr><tr><td><p>2</p></td><td><p>ARAÚJOS</p></td></tr><tr><td><p>3</p></td><td><p>ARCOS</p></td></tr><tr><td><p>4</p></td><td><p>BAMBUÍ</p></td></tr><tr><td><p>5</p></td><td><p>BOM DESPACHO</p></td></tr><tr><td><p>6</p></td><td><p>CAMACHO</p></td></tr><tr><td><p>7</p></td><td><p>CANDEIAS</p></td></tr><tr><td><p>8</p></td><td><p>CAPITÓLIO</p></td></tr><tr><td><p>9</p></td><td><p>CARMO DA MATA</p></td></tr><tr><td><p>10</p></td><td><p>CARMO DO CAJURU</p></td></tr><tr><td><p>11</p></td><td><p>CLÁUDIO</p></td></tr><tr><td><p>12</p></td><td><p>CONCEIÇÃO DO PARÁ</p></td></tr><tr><td><p>13</p></td><td><p>CÓRREGO DANTA</p></td></tr><tr><td><p>14</p></td><td><p>CÓRREGO FUNDO</p></td></tr><tr><td><p>15</p></td><td><p>DIVINÓPOLIS</p></td></tr><tr><td><p>16</p></td><td><p>DORESÓPOLIS</p></td></tr><tr><td><p>17</p></td><td><p>FORMIGA</p></td></tr><tr><td><p>18</p></td><td><p>IGARATINGA</p></td></tr><tr><td><p>19</p></td><td><p>IGUATAMA</p></td></tr><tr><td><p>20</p></td><td><p>ITAPECERICA</p></td></tr><tr><td><p>21</p></td><td><p>ITAÚNA</p></td></tr><tr><td><p>22</p></td><td><p>JAPARAÍBA</p></td></tr><tr><td><p>23</p></td><td><p>LAGOA DA PRATA</p></td></tr><tr><td><p>24</p></td><td><p>LEANDRO FERREIRA</p></td></tr><tr><td><p>25</p></td><td><p>LUZ</p></td></tr><tr><td><p>26</p></td><td><p>MEDEIROS</p></td></tr><tr><td><p>27</p></td><td><p>MOEMA</p></td></tr><tr><td><p>28</p></td><td><p>NOVA SERRANA</p></td></tr><tr><td><p>29</p></td><td><p>OLIVEIRA</p></td></tr><tr><td><p>30</p></td><td><p>ONÇA DE PITANGUI</p></td></tr><tr><td><p>31</p></td><td><p>PAINEIRAS</p></td></tr><tr><td><p>32</p></td><td><p>PAINS</p></td></tr><tr><td><p>33</p></td><td><p>PARÁ DE MINAS</p></td></tr><tr><td><p>34</p></td><td><p>PEDRA DO INDAIÁ</p></td></tr><tr><td><p>35</p></td><td><p>PEQUI</p></td></tr><tr><td><p>36</p></td><td><p>PERDIGÃO</p></td></tr><tr><td><p>37</p></td><td><p>PIMENTA</p></td></tr><tr><td><p>38</p></td><td><p>PITANGUI</p></td></tr><tr><td><p>39</p></td><td><p>PIUMHI</p></td></tr><tr><td><p>40</p></td><td><p>SANTO ANTONIO DO MONTE</p></td></tr><tr><td><p>41</p></td><td><p>SÃO FRANCISCO DE PAULA</p></td></tr><tr><td><p>42</p></td><td><p>SÃO GONÇALO DO PARÁ</p></td></tr><tr><td><p>43</p></td><td><p>SÃO JOSÉ DA VARGINHA</p></td></tr><tr><td><p>44</p></td><td><p>SÃO ROQUE DE MINAS</p></td></tr><tr><td><p>45</p></td><td><p>SÃO SEBASTIÃO DO OESTE</p></td></tr><tr><td><p>46</p></td><td><p>TAPIRAÍ</p></td></tr><tr><td><p>47</p></td><td><p>VARGEM BONITA</p></td></tr></table>
+| 1 | ABAETÉ |
+| --- | --- |
+| 2 | ARAÚJOS |
+| 3 | ARCOS |
+| 4 | BAMBUÍ |
+| 5 | BOM DESPACHO |
+| 6 | CAMACHO |
+| 7 | CANDEIAS |
+| 8 | CAPITÓLIO |
+| 9 | CARMO DA MATA |
+| 10 | CARMO DO CAJURU |
+| 11 | CLÁUDIO |
+| 12 | CONCEIÇÃO DO PARÁ |
+| 13 | CÓRREGO DANTA |
+| 14 | CÓRREGO FUNDO |
+| 15 | DIVINÓPOLIS |
+| 16 | DORESÓPOLIS |
+| 17 | FORMIGA |
+| 18 | IGARATINGA |
+| 19 | IGUATAMA |
+| 20 | ITAPECERICA |
+| 21 | ITAÚNA |
+| 22 | JAPARAÍBA |
+| 23 | LAGOA DA PRATA |
+| 24 | LEANDRO FERREIRA |
+| 25 | LUZ |
+| 26 | MEDEIROS |
+| 27 | MOEMA |
+| 28 | NOVA SERRANA |
+| 29 | OLIVEIRA |
+| 30 | ONÇA DE PITANGUI |
+| 31 | PAINEIRAS |
+| 32 | PAINS |
+| 33 | PARÁ DE MINAS |
+| 34 | PEDRA DO INDAIÁ |
+| 35 | PEQUI |
+| 36 | PERDIGÃO |
+| 37 | PIMENTA |
+| 38 | PITANGUI |
+| 39 | PIUMHI |
+| 40 | SANTO ANTONIO DO MONTE |
+| 41 | SÃO FRANCISCO DE PAULA |
+| 42 | SÃO GONÇALO DO PARÁ |
+| 43 | SÃO JOSÉ DA VARGINHA |
+| 44 | SÃO ROQUE DE MINAS |
+| 45 | SÃO SEBASTIÃO DO OESTE |
+| 46 | TAPIRAÍ |
+| 47 | VARGEM BONITA |
 
 5.GOVERNADOR VALADARES
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>AIMORÉS</p></td></tr><tr><td><p>2</p></td><td><p>ALPERCATA</p></td></tr><tr><td><p>3</p></td><td><p>ALVARENGA</p></td></tr><tr><td><p>4</p></td><td><p>ALVORADA DE MINAS</p></td></tr><tr><td><p>5</p></td><td><p>BOM JESUS DO GALHO</p></td></tr><tr><td><p>6</p></td><td><p>CANTAGALO</p></td></tr><tr><td><p>7</p></td><td><p>CAPITÃO ANDRADE</p></td></tr><tr><td><p>8</p></td><td><p>CARATINGA</p></td></tr><tr><td><p>9</p></td><td><p>CENTRAL DE MINAS</p></td></tr><tr><td><p>10</p></td><td><p>CONSELHEIRO PENA</p></td></tr><tr><td><p>11</p></td><td><p>COROACI</p></td></tr><tr><td><p>12</p></td><td><p>CUPARAQUE</p></td></tr><tr><td><p>13</p></td><td><p>DIVINO DAS LARANJEIRAS</p></td></tr><tr><td><p>14</p></td><td><p>DIVINOLÂNDIA DE MINAS</p></td></tr><tr><td><p>15</p></td><td><p>DOM CAVATI</p></td></tr><tr><td><p>16</p></td><td><p>DOM JOAQUIM</p></td></tr><tr><td><p>17</p></td><td><p>ENGENHEIRO CALDAS</p></td></tr><tr><td><p>18</p></td><td><p>FERNANDES TOURINHO</p></td></tr><tr><td><p>19</p></td><td><p>FREI INOCÊNCIO</p></td></tr><tr><td><p>20</p></td><td><p>FREI LAGONEGRO</p></td></tr><tr><td><p>21</p></td><td><p>GALILÉIA</p></td></tr><tr><td><p>22</p></td><td><p>GOIABEIRA</p></td></tr><tr><td><p>23</p></td><td><p>GONZAGA</p></td></tr><tr><td><p>24</p></td><td><p>GOVERNADOR VALADARES</p></td></tr><tr><td><p>25</p></td><td><p>GUANHÃES</p></td></tr><tr><td><p>26</p></td><td><p>IMBÉ DE MINAS</p></td></tr><tr><td><p>27</p></td><td><p>INHAPIM</p></td></tr><tr><td><p>28</p></td><td><p>Ipanema</p></td></tr><tr><td><p>29</p></td><td><p>ITABIRINHA</p></td></tr><tr><td><p>30</p></td><td><p>ITANHOMI</p></td></tr><tr><td><p>31</p></td><td><p>ITUETA</p></td></tr><tr><td><p>32</p></td><td><p>JAMPRUCA</p></td></tr><tr><td><p>33</p></td><td><p>JOSÉ RAYDAN</p></td></tr><tr><td><p>34</p></td><td><p>MANTENA</p></td></tr><tr><td><p>35</p></td><td><p>MARILAC</p></td></tr><tr><td><p>36</p></td><td><p>MATERLÂNDIA</p></td></tr><tr><td><p>37</p></td><td><p>MATHIAS LOBATO</p></td></tr><tr><td><p>38</p></td><td><p>MENDES PIMENTEL</p></td></tr><tr><td><p>39</p></td><td><p>MUTUM</p></td></tr><tr><td><p>40</p></td><td><p>NACIP RAYDAN</p></td></tr><tr><td><p>41</p></td><td><p>NOVA BELÉM</p></td></tr><tr><td><p>42</p></td><td><p>NOVA MÓDICA</p></td></tr><tr><td><p>43</p></td><td><p>PAULISTAS</p></td></tr><tr><td><p>44</p></td><td><p>PEÇANHA</p></td></tr><tr><td><p>45</p></td><td><p>PERIQUITO</p></td></tr><tr><td><p>46</p></td><td><p>PIEDADE DE CARATINGA</p></td></tr><tr><td><p>47</p></td><td><p>POCRANE</p></td></tr><tr><td><p>48</p></td><td><p>RESPLENDOR</p></td></tr><tr><td><p>49</p></td><td><p>RIO VERMELHO</p></td></tr><tr><td><p>50</p></td><td><p>SABINÓPOLIS</p></td></tr><tr><td><p>51</p></td><td><p>SANTA BÁRBARA DO LESTE</p></td></tr><tr><td><p>52</p></td><td><p>SANTA EFIGÊNIA DE MINAS</p></td></tr><tr><td><p>53</p></td><td><p>SANTA RITA DE MINAS</p></td></tr><tr><td><p>54</p></td><td><p>SANTA RITA DO ITUETO</p></td></tr><tr><td><p>55</p></td><td><p>SANTO ANTÔNIO DO ITAMBÉ</p></td></tr><tr><td><p>56</p></td><td><p>SÃO DOMINGOS DAS DORES</p></td></tr><tr><td><p>57</p></td><td><p>SÃO FÉLIX DE MINAS</p></td></tr><tr><td><p>58</p></td><td><p>SÃO GERALDO DA PIEDADE</p></td></tr><tr><td><p>59</p></td><td><p>SÃO GERALDO DO BAIXIO</p></td></tr><tr><td><p>60</p></td><td><p>SÃO JOÃO DO MANTENINHA</p></td></tr><tr><td><p>61</p></td><td><p>SÃO JOÃO EVANGELISTA</p></td></tr><tr><td><p>62</p></td><td><p>SÃO JOSÉ DO DIVINO</p></td></tr><tr><td><p>63</p></td><td><p>SÃO JOSÉ DA SAFIRA</p></td></tr><tr><td><p>64</p></td><td><p>SÃO SEBASTIÃO DO ANTA</p></td></tr><tr><td><p>65</p></td><td><p>SARDOÁ</p></td></tr><tr><td><p>66</p></td><td><p>SENHORA DO PORTO</p></td></tr><tr><td><p>67</p></td><td><p>SERRA AZUL DE MINAS</p></td></tr><tr><td><p>68</p></td><td><p>SERRO</p></td></tr><tr><td><p>69</p></td><td><p>SOBRÁLIA</p></td></tr><tr><td><p>70</p></td><td><p>TARUMIRIM</p></td></tr><tr><td><p>71</p></td><td><p>taparuba</p></td></tr><tr><td><p>72</p></td><td><p>TUMIRITINGA</p></td></tr><tr><td><p>73</p></td><td><p>UBAPORANGA</p></td></tr><tr><td><p>74</p></td><td><p>VIRGINÓPOLIS</p></td></tr><tr><td><p>75</p></td><td><p>VIRGOLÂNDIA</p></td></tr></table>
+| 1 | AIMORÉS |
+| --- | --- |
+| 2 | ALPERCATA |
+| 3 | ALVARENGA |
+| 4 | ALVORADA DE MINAS |
+| 5 | BOM JESUS DO GALHO |
+| 6 | CANTAGALO |
+| 7 | CAPITÃO ANDRADE |
+| 8 | CARATINGA |
+| 9 | CENTRAL DE MINAS |
+| 10 | CONSELHEIRO PENA |
+| 11 | COROACI |
+| 12 | CUPARAQUE |
+| 13 | DIVINO DAS LARANJEIRAS |
+| 14 | DIVINOLÂNDIA DE MINAS |
+| 15 | DOM CAVATI |
+| 16 | DOM JOAQUIM |
+| 17 | ENGENHEIRO CALDAS |
+| 18 | FERNANDES TOURINHO |
+| 19 | FREI INOCÊNCIO |
+| 20 | FREI LAGONEGRO |
+| 21 | GALILÉIA |
+| 22 | GOIABEIRA |
+| 23 | GONZAGA |
+| 24 | GOVERNADOR VALADARES |
+| 25 | GUANHÃES |
+| 26 | IMBÉ DE MINAS |
+| 27 | INHAPIM |
+| 28 | Ipanema |
+| 29 | ITABIRINHA |
+| 30 | ITANHOMI |
+| 31 | ITUETA |
+| 32 | JAMPRUCA |
+| 33 | JOSÉ RAYDAN |
+| 34 | MANTENA |
+| 35 | MARILAC |
+| 36 | MATERLÂNDIA |
+| 37 | MATHIAS LOBATO |
+| 38 | MENDES PIMENTEL |
+| 39 | MUTUM |
+| 40 | NACIP RAYDAN |
+| 41 | NOVA BELÉM |
+| 42 | NOVA MÓDICA |
+| 43 | PAULISTAS |
+| 44 | PEÇANHA |
+| 45 | PERIQUITO |
+| 46 | PIEDADE DE CARATINGA |
+| 47 | POCRANE |
+| 48 | RESPLENDOR |
+| 49 | RIO VERMELHO |
+| 50 | SABINÓPOLIS |
+| 51 | SANTA BÁRBARA DO LESTE |
+| 52 | SANTA EFIGÊNIA DE MINAS |
+| 53 | SANTA RITA DE MINAS |
+| 54 | SANTA RITA DO ITUETO |
+| 55 | SANTO ANTÔNIO DO ITAMBÉ |
+| 56 | SÃO DOMINGOS DAS DORES |
+| 57 | SÃO FÉLIX DE MINAS |
+| 58 | SÃO GERALDO DA PIEDADE |
+| 59 | SÃO GERALDO DO BAIXIO |
+| 60 | SÃO JOÃO DO MANTENINHA |
+| 61 | SÃO JOÃO EVANGELISTA |
+| 62 | SÃO JOSÉ DO DIVINO |
+| 63 | SÃO JOSÉ DA SAFIRA |
+| 64 | SÃO SEBASTIÃO DO ANTA |
+| 65 | SARDOÁ |
+| 66 | SENHORA DO PORTO |
+| 67 | SERRA AZUL DE MINAS |
+| 68 | SERRO |
+| 69 | SOBRÁLIA |
+| 70 | TARUMIRIM |
+| 71 | taparuba |
+| 72 | TUMIRITINGA |
+| 73 | UBAPORANGA |
+| 74 | VIRGINÓPOLIS |
+| 75 | VIRGOLÂNDIA |
 
 6.IPATINGA
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>AÇUCENA</p></td></tr><tr><td><p>2</p></td><td><p>ANTÔNIO DIAS</p></td></tr><tr><td><p>3</p></td><td><p>BELA VISTA DE MINAS</p></td></tr><tr><td><p>4</p></td><td><p>BELO ORIENTE</p></td></tr><tr><td><p>5</p></td><td><p>BRAÚNAS</p></td></tr><tr><td><p>6</p></td><td><p>BUGRE</p></td></tr><tr><td><p>7</p></td><td><p>CARMÉSIA</p></td></tr><tr><td><p>8</p></td><td><p>CONCEIÇÃO DO MATO DENTRO</p></td></tr><tr><td><p>9</p></td><td><p>CORONEL FABRICIANO</p></td></tr><tr><td><p>10</p></td><td><p>CÓRREGO NOVO</p></td></tr><tr><td><p>11</p></td><td><p>DIONÍSIO</p></td></tr><tr><td><p>12</p></td><td><p>DORES DE GUANHÃES</p></td></tr><tr><td><p>13</p></td><td><p>ENTRE FOLHAS</p></td></tr><tr><td><p>14</p></td><td><p>FERROS</p></td></tr><tr><td><p>15</p></td><td><p>IAPU</p></td></tr><tr><td><p>16</p></td><td><p>IPABA</p></td></tr><tr><td><p>17</p></td><td><p>IPATINGA</p></td></tr><tr><td><p>18</p></td><td><p>ITABIRA</p></td></tr><tr><td><p>19</p></td><td><p>ITAMBÉ DO MATO DENTRO</p></td></tr><tr><td><p>20</p></td><td><p>JAGUARAÇU</p></td></tr><tr><td><p>21</p></td><td><p>JOANÉSIA</p></td></tr><tr><td><p>22</p></td><td><p>JOÃO MONLEVADE</p></td></tr><tr><td><p>23</p></td><td><p>MARLIÉRIA</p></td></tr><tr><td><p>24</p></td><td><p>MESQUITA</p></td></tr><tr><td><p>25</p></td><td><p>MORRO DO PILAR</p></td></tr><tr><td><p>26</p></td><td><p>NAQUE</p></td></tr><tr><td><p>27</p></td><td><p>NOVA ERA</p></td></tr><tr><td><p>28</p></td><td><p>PASSABÉM</p></td></tr><tr><td><p>29</p></td><td><p>PINGO-D'ÁGUA</p></td></tr><tr><td><p>30</p></td><td><p>RIO PIRACICABA</p></td></tr><tr><td><p>31</p></td><td><p>SANTA BÁRBARA DO LESTE</p></td></tr><tr><td><p>32</p></td><td><p>SANTA MARIA DE ITABIRA</p></td></tr><tr><td><p>33</p></td><td><p>SANTANA DO PARAÍSO</p></td></tr><tr><td><p>34</p></td><td><p>SANTO ANTONIO DO RIO ABAIXO</p></td></tr><tr><td><p>35</p></td><td><p>SÃO DOMINGOS DO PRATA</p></td></tr><tr><td><p>36</p></td><td><p>SÃO JOÃO DO ORIENTE</p></td></tr><tr><td><p>37</p></td><td><p>SÃO SEBASTIÃO DO RIO PRETO</p></td></tr><tr><td><p>38</p></td><td><p>TIMÓTEO</p></td></tr><tr><td><p>39</p></td><td><p>VARGEM ALEGRE</p></td></tr></table>
+| 1 | AÇUCENA |
+| --- | --- |
+| 2 | ANTÔNIO DIAS |
+| 3 | BELA VISTA DE MINAS |
+| 4 | BELO ORIENTE |
+| 5 | BRAÚNAS |
+| 6 | BUGRE |
+| 7 | CARMÉSIA |
+| 8 | CONCEIÇÃO DO MATO DENTRO |
+| 9 | CORONEL FABRICIANO |
+| 10 | CÓRREGO NOVO |
+| 11 | DIONÍSIO |
+| 12 | DORES DE GUANHÃES |
+| 13 | ENTRE FOLHAS |
+| 14 | FERROS |
+| 15 | IAPU |
+| 16 | IPABA |
+| 17 | IPATINGA |
+| 18 | ITABIRA |
+| 19 | ITAMBÉ DO MATO DENTRO |
+| 20 | JAGUARAÇU |
+| 21 | JOANÉSIA |
+| 22 | JOÃO MONLEVADE |
+| 23 | MARLIÉRIA |
+| 24 | MESQUITA |
+| 25 | MORRO DO PILAR |
+| 26 | NAQUE |
+| 27 | NOVA ERA |
+| 28 | PASSABÉM |
+| 29 | PINGO-D'ÁGUA |
+| 30 | RIO PIRACICABA |
+| 31 | SANTA BÁRBARA DO LESTE |
+| 32 | SANTA MARIA DE ITABIRA |
+| 33 | SANTANA DO PARAÍSO |
+| 34 | SANTO ANTONIO DO RIO ABAIXO |
+| 35 | SÃO DOMINGOS DO PRATA |
+| 36 | SÃO JOÃO DO ORIENTE |
+| 37 | SÃO SEBASTIÃO DO RIO PRETO |
+| 38 | TIMÓTEO |
+| 39 | VARGEM ALEGRE |
 
 7.JUIZ DE FORA
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALÉM PARAIBA</p></td></tr><tr><td><p>2</p></td><td><p>ANDRELÂNDIA</p></td></tr><tr><td><p>3</p></td><td><p>ANTÔNIO CARLOS</p></td></tr><tr><td><p>4</p></td><td><p>ARACITABA</p></td></tr><tr><td><p>5</p></td><td><p>ARANTINA</p></td></tr><tr><td><p>6</p></td><td><p>ARGIRITA</p></td></tr><tr><td><p>7</p></td><td><p>ASTOLFO DUTRA</p></td></tr><tr><td><p>8</p></td><td><p>BARÃO DO MONTE ALTO</p></td></tr><tr><td><p>9</p></td><td><p>BARBACENA</p></td></tr><tr><td><p>10</p></td><td><p>BELMIRO BRAGA</p></td></tr><tr><td><p>11</p></td><td><p>BIAS FORTES</p></td></tr><tr><td><p>12</p></td><td><p>BICAS</p></td></tr><tr><td><p>13</p></td><td><p>BOCAINA DE MINAS</p></td></tr><tr><td><p>14</p></td><td><p>BOM JARDIM DE MINAS</p></td></tr><tr><td><p>15</p></td><td><p>BRÁS PIRES</p></td></tr><tr><td><p>16</p></td><td><p>CARVALHOS</p></td></tr><tr><td><p>17</p></td><td><p>CATAGUASES</p></td></tr><tr><td><p>18</p></td><td><p>CHÁCARA</p></td></tr><tr><td><p>19</p></td><td><p>CHIADOR</p></td></tr><tr><td><p>20</p></td><td><p>CORONEL PACHECO</p></td></tr><tr><td><p>21</p></td><td><p>DESCOBERTO</p></td></tr><tr><td><p>22</p></td><td><p>DIVINÉSIA</p></td></tr><tr><td><p>23</p></td><td><p>DONA EUZÉBIA</p></td></tr><tr><td><p>24</p></td><td><p>DORES DO TURVO</p></td></tr><tr><td><p>25</p></td><td><p>ESTRELA DALVA</p></td></tr><tr><td><p>26</p></td><td><p>EWBANK DA CÂMARA</p></td></tr><tr><td><p>27</p></td><td><p>GOIANÁ</p></td></tr><tr><td><p>28</p></td><td><p>GUARANI</p></td></tr><tr><td><p>29</p></td><td><p>GUARARÁ</p></td></tr><tr><td><p>30</p></td><td><p>GUIDOVAL</p></td></tr><tr><td><p>31</p></td><td><p>GUIRICEMA</p></td></tr><tr><td><p>32</p></td><td><p>IBERTIOGA</p></td></tr><tr><td><p>33</p></td><td><p>ITAMARATI DE MINAS</p></td></tr><tr><td><p>34</p></td><td><p>JUIZ DE FORA</p></td></tr><tr><td><p>35</p></td><td><p>LARANJAL</p></td></tr><tr><td><p>36</p></td><td><p>LEOPOLDINA</p></td></tr><tr><td><p>37</p></td><td><p>LIBERDADE</p></td></tr><tr><td><p>38</p></td><td><p>LIMA DUARTE</p></td></tr><tr><td><p>39</p></td><td><p>MAR DE ESPANHA</p></td></tr><tr><td><p>40</p></td><td><p>MARIPÁ DE MINAS</p></td></tr><tr><td><p>41</p></td><td><p>MATIAS BARBOSA</p></td></tr><tr><td><p>42</p></td><td><p>MERCÊS</p></td></tr><tr><td><p>43</p></td><td><p>MIRAÍ</p></td></tr><tr><td><p>44</p></td><td><p>OLARIA</p></td></tr><tr><td><p>45</p></td><td><p>OLIVEIRA FORTES</p></td></tr><tr><td><p>46</p></td><td><p>PAIVA</p></td></tr><tr><td><p>47</p></td><td><p>PALMA</p></td></tr><tr><td><p>48</p></td><td><p>PASSA-VINTE</p></td></tr><tr><td><p>49</p></td><td><p>PEDRO TEIXEIRA</p></td></tr><tr><td><p>50</p></td><td><p>PEQUERI</p></td></tr><tr><td><p>51</p></td><td><p>PIAU</p></td></tr><tr><td><p>52</p></td><td><p>PIRAPETINGA</p></td></tr><tr><td><p>53</p></td><td><p>PIRAÚBA</p></td></tr><tr><td><p>54</p></td><td><p>RECREIO</p></td></tr><tr><td><p>55</p></td><td><p>RIO NOVO</p></td></tr><tr><td><p>56</p></td><td><p>RIO POMBA</p></td></tr><tr><td><p>57</p></td><td><p>RIO PRETO</p></td></tr><tr><td><p>58</p></td><td><p>ROCHEDO DE MINAS</p></td></tr><tr><td><p>59</p></td><td><p>RODEIRO</p></td></tr><tr><td><p>60</p></td><td><p>SANTA BÁRBARA DO MONTE VERDE</p></td></tr><tr><td><p>61</p></td><td><p>SANTA BÁRBARA DO TUGURIO</p></td></tr><tr><td><p>62</p></td><td><p>SANTA RITA DE IBITIPOCA</p></td></tr><tr><td><p>63</p></td><td><p>SANTA RITA DE JACUTINGA</p></td></tr><tr><td><p>64</p></td><td><p>SANTANA DE CATAGUASES</p></td></tr><tr><td><p>65</p></td><td><p>SANTANA DO DESERTO</p></td></tr><tr><td><p>66</p></td><td><p>SANTANA DO GARAMBÉU</p></td></tr><tr><td><p>67</p></td><td><p>SANTO ANTÔNIO DO AVENTUREIRO</p></td></tr><tr><td><p>68</p></td><td><p>SANTOS DUMONT</p></td></tr><tr><td><p>69</p></td><td><p>SÃO JOÃO NEPOMUCENO</p></td></tr><tr><td><p>70</p></td><td><p>SÃO SEBASTIÃO DA VARGEM ALEGRE</p></td></tr><tr><td><p>71</p></td><td><p>SENADOR CORTES</p></td></tr><tr><td><p>72</p></td><td><p>SERRANOS</p></td></tr><tr><td><p>73</p></td><td><p>SILVEIRÂNIA</p></td></tr><tr><td><p>74</p></td><td><p>SIMÃO PEREIRA</p></td></tr><tr><td><p>75</p></td><td><p>TABULEIRO</p></td></tr><tr><td><p>76</p></td><td><p>TOCANTINS</p></td></tr><tr><td><p>77</p></td><td><p>UBÁ</p></td></tr><tr><td><p>78</p></td><td><p>VISCONDE DO RIO BRANCO</p></td></tr><tr><td><p>79</p></td><td><p>VOLTA GRANDE</p></td></tr></table>
+| 1 | ALÉM PARAIBA |
+| --- | --- |
+| 2 | ANDRELÂNDIA |
+| 3 | ANTÔNIO CARLOS |
+| 4 | ARACITABA |
+| 5 | ARANTINA |
+| 6 | ARGIRITA |
+| 7 | ASTOLFO DUTRA |
+| 8 | BARÃO DO MONTE ALTO |
+| 9 | BARBACENA |
+| 10 | BELMIRO BRAGA |
+| 11 | BIAS FORTES |
+| 12 | BICAS |
+| 13 | BOCAINA DE MINAS |
+| 14 | BOM JARDIM DE MINAS |
+| 15 | BRÁS PIRES |
+| 16 | CARVALHOS |
+| 17 | CATAGUASES |
+| 18 | CHÁCARA |
+| 19 | CHIADOR |
+| 20 | CORONEL PACHECO |
+| 21 | DESCOBERTO |
+| 22 | DIVINÉSIA |
+| 23 | DONA EUZÉBIA |
+| 24 | DORES DO TURVO |
+| 25 | ESTRELA DALVA |
+| 26 | EWBANK DA CÂMARA |
+| 27 | GOIANÁ |
+| 28 | GUARANI |
+| 29 | GUARARÁ |
+| 30 | GUIDOVAL |
+| 31 | GUIRICEMA |
+| 32 | IBERTIOGA |
+| 33 | ITAMARATI DE MINAS |
+| 34 | JUIZ DE FORA |
+| 35 | LARANJAL |
+| 36 | LEOPOLDINA |
+| 37 | LIBERDADE |
+| 38 | LIMA DUARTE |
+| 39 | MAR DE ESPANHA |
+| 40 | MARIPÁ DE MINAS |
+| 41 | MATIAS BARBOSA |
+| 42 | MERCÊS |
+| 43 | MIRAÍ |
+| 44 | OLARIA |
+| 45 | OLIVEIRA FORTES |
+| 46 | PAIVA |
+| 47 | PALMA |
+| 48 | PASSA-VINTE |
+| 49 | PEDRO TEIXEIRA |
+| 50 | PEQUERI |
+| 51 | PIAU |
+| 52 | PIRAPETINGA |
+| 53 | PIRAÚBA |
+| 54 | RECREIO |
+| 55 | RIO NOVO |
+| 56 | RIO POMBA |
+| 57 | RIO PRETO |
+| 58 | ROCHEDO DE MINAS |
+| 59 | RODEIRO |
+| 60 | SANTA BÁRBARA DO MONTE VERDE |
+| 61 | SANTA BÁRBARA DO TUGURIO |
+| 62 | SANTA RITA DE IBITIPOCA |
+| 63 | SANTA RITA DE JACUTINGA |
+| 64 | SANTANA DE CATAGUASES |
+| 65 | SANTANA DO DESERTO |
+| 66 | SANTANA DO GARAMBÉU |
+| 67 | SANTO ANTÔNIO DO AVENTUREIRO |
+| 68 | SANTOS DUMONT |
+| 69 | SÃO JOÃO NEPOMUCENO |
+| 70 | SÃO SEBASTIÃO DA VARGEM ALEGRE |
+| 71 | SENADOR CORTES |
+| 72 | SERRANOS |
+| 73 | SILVEIRÂNIA |
+| 74 | SIMÃO PEREIRA |
+| 75 | TABULEIRO |
+| 76 | TOCANTINS |
+| 77 | UBÁ |
+| 78 | VISCONDE DO RIO BRANCO |
+| 79 | VOLTA GRANDE |
 
 8.MONTES CLAROS
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>BERIZAL</p></td></tr><tr><td><p>2</p></td><td><p>BOCAIÚVA</p></td></tr><tr><td><p>3</p></td><td><p>BONITO DE MINAS</p></td></tr><tr><td><p>4</p></td><td><p>BOTUMIRIM</p></td></tr><tr><td><p>5</p></td><td><p>BRASÍLIA DE MINAS</p></td></tr><tr><td><p>6</p></td><td><p>buenópolis</p></td></tr><tr><td><p>7</p></td><td><p>BURITIZEIRO</p></td></tr><tr><td><p>8</p></td><td><p>CAMPO AZUL</p></td></tr><tr><td><p>9</p></td><td><p>CAPITÃO ENÉAS</p></td></tr><tr><td><p>10</p></td><td><p>carbonita</p></td></tr><tr><td><p>11</p></td><td><p>CATUTI</p></td></tr><tr><td><p>12</p></td><td><p>CLARO DOS POÇÕES</p></td></tr><tr><td><p>13</p></td><td><p>CÔNEGO MARINHO</p></td></tr><tr><td><p>14</p></td><td><p>CORAÇÃO DE JESUS</p></td></tr><tr><td><p>15</p></td><td><p>couto de magalhães de minas</p></td></tr><tr><td><p>16</p></td><td><p>CRISTÁLIA</p></td></tr><tr><td><p>17</p></td><td><p>diamantina</p></td></tr><tr><td><p>18</p></td><td><p>ENGENHEIRO NAVARRO</p></td></tr><tr><td><p>19</p></td><td><p>ESPINOSA</p></td></tr><tr><td><p>20</p></td><td><p>felicio dos santos</p></td></tr><tr><td><p>21</p></td><td><p>FRANCISCO DUMONT</p></td></tr><tr><td><p>22</p></td><td><p>FRANCISCO SÁ</p></td></tr><tr><td><p>23</p></td><td><p>FRUTA DE LEITE</p></td></tr><tr><td><p>24</p></td><td><p>GAMELEIRAS</p></td></tr><tr><td><p>25</p></td><td><p>GLAUCILÂNDIA</p></td></tr><tr><td><p>26</p></td><td><p>GRÃO MOGOL</p></td></tr><tr><td><p>27</p></td><td><p>GUARACIAMA</p></td></tr><tr><td><p>28</p></td><td><p>IBIAÍ</p></td></tr><tr><td><p>29</p></td><td><p>IBIRACATU</p></td></tr><tr><td><p>30</p></td><td><p>ICARAÍ DE MINAS</p></td></tr><tr><td><p>31</p></td><td><p>INDAIABIRA</p></td></tr><tr><td><p>32</p></td><td><p>ITACAMBIRA</p></td></tr><tr><td><p>33</p></td><td><p>ITACARAMBI</p></td></tr><tr><td><p>34</p></td><td><p>itamarandiba</p></td></tr><tr><td><p>35</p></td><td><p>JAÍBA</p></td></tr><tr><td><p>36</p></td><td><p>JANAÚBA</p></td></tr><tr><td><p>37</p></td><td><p>JANUÁRIA</p></td></tr><tr><td><p>38</p></td><td><p>JAPONVAR</p></td></tr><tr><td><p>39</p></td><td><p>JEQUITAÍ</p></td></tr><tr><td><p>40</p></td><td><p>joaquim felício</p></td></tr><tr><td><p>41</p></td><td><p>JOSÉ GONÇALVES DE MINAS</p></td></tr><tr><td><p>42</p></td><td><p>JOSENÓPOLIS</p></td></tr><tr><td><p>43</p></td><td><p>JURAMENTO</p></td></tr><tr><td><p>44</p></td><td><p>JUVENÍLIA</p></td></tr><tr><td><p>45</p></td><td><p>LAGOA DOS PATOS</p></td></tr><tr><td><p>46</p></td><td><p>lassance</p></td></tr><tr><td><p>47</p></td><td><p>LEME DO PRADO</p></td></tr><tr><td><p>48</p></td><td><p>LONTRA</p></td></tr><tr><td><p>49</p></td><td><p>LUISLÂNDIA</p></td></tr><tr><td><p>50</p></td><td><p>MAMONAS</p></td></tr><tr><td><p>51</p></td><td><p>MANGA</p></td></tr><tr><td><p>52</p></td><td><p>MATIAS CARDOSO</p></td></tr><tr><td><p>53</p></td><td><p>MATO VERDE</p></td></tr><tr><td><p>54</p></td><td><p>MIRABELA</p></td></tr><tr><td><p>55</p></td><td><p>MIRAVÂNIA</p></td></tr><tr><td><p>56</p></td><td><p>MONTALVÂNIA</p></td></tr><tr><td><p>57</p></td><td><p>MONTE AZUL</p></td></tr><tr><td><p>58</p></td><td><p>MONTES CLAROS</p></td></tr><tr><td><p>59</p></td><td><p>MONTEZUMA</p></td></tr><tr><td><p>60</p></td><td><p>NINHEIRA</p></td></tr><tr><td><p>61</p></td><td><p>NOVA PORTEIRINHA</p></td></tr><tr><td><p>62</p></td><td><p>NOVORIZONTE</p></td></tr><tr><td><p>63</p></td><td><p>OLHOS-D'ÁGUA</p></td></tr><tr><td><p>64</p></td><td><p>PADRE CARVALHO</p></td></tr><tr><td><p>65</p></td><td><p>PAI PEDRO</p></td></tr><tr><td><p>66</p></td><td><p>PATIS</p></td></tr><tr><td><p>67</p></td><td><p>PEDRAS DE MARIA DA CRUZ</p></td></tr><tr><td><p>68</p></td><td><p>PIRAPORA</p></td></tr><tr><td><p>69</p></td><td><p>PONTO CHIQUE</p></td></tr><tr><td><p>70</p></td><td><p>PORTEIRINHA</p></td></tr><tr><td><p>71</p></td><td><p>RIACHO DOS MACHADOS</p></td></tr><tr><td><p>72</p></td><td><p>RIO PARDO DE MINAS</p></td></tr><tr><td><p>73</p></td><td><p>RUBELITA</p></td></tr><tr><td><p>74</p></td><td><p>SALINAS</p></td></tr><tr><td><p>75</p></td><td><p>SANTA CRUZ DE SALINAS</p></td></tr><tr><td><p>76</p></td><td><p>SANTO ANTÔNIO DO RETIRO</p></td></tr><tr><td><p>77</p></td><td><p>SÃO FRANCISCO</p></td></tr><tr><td><p>78</p></td><td><p>são gonçalo do rio preto</p></td></tr><tr><td><p>79</p></td><td><p>SÃO JOÃO DA LAGOA</p></td></tr><tr><td><p>80</p></td><td><p>SÃO JOÃO DA PONTE</p></td></tr><tr><td><p>81</p></td><td><p>SÃO JOÃO DAS MISSÕES</p></td></tr><tr><td><p>82</p></td><td><p>SÃO JOÃO DO PACUÍ</p></td></tr><tr><td><p>83</p></td><td><p>SÃO JOÃO DO PARAÍSO</p></td></tr><tr><td><p>84</p></td><td><p>senador modestino gonçalves</p></td></tr><tr><td><p>85</p></td><td><p>SERRANÓPOLIS DE MINAS</p></td></tr><tr><td><p>86</p></td><td><p>TAIOBEIRAS</p></td></tr><tr><td><p>87</p></td><td><p>UBAÍ</p></td></tr><tr><td><p>88</p></td><td><p>VARGEM GRANDE DO RIO PARDO</p></td></tr><tr><td><p>89</p></td><td><p>VÁRZEA DA PALMA</p></td></tr><tr><td><p>90</p></td><td><p>VARZELÂNDIA</p></td></tr><tr><td><p>91</p></td><td><p>VERDELÂNDIA</p></td></tr></table>
+| 1 | BERIZAL |
+| --- | --- |
+| 2 | BOCAIÚVA |
+| 3 | BONITO DE MINAS |
+| 4 | BOTUMIRIM |
+| 5 | BRASÍLIA DE MINAS |
+| 6 | buenópolis |
+| 7 | BURITIZEIRO |
+| 8 | CAMPO AZUL |
+| 9 | CAPITÃO ENÉAS |
+| 10 | carbonita |
+| 11 | CATUTI |
+| 12 | CLARO DOS POÇÕES |
+| 13 | CÔNEGO MARINHO |
+| 14 | CORAÇÃO DE JESUS |
+| 15 | couto de magalhães de minas |
+| 16 | CRISTÁLIA |
+| 17 | diamantina |
+| 18 | ENGENHEIRO NAVARRO |
+| 19 | ESPINOSA |
+| 20 | felicio dos santos |
+| 21 | FRANCISCO DUMONT |
+| 22 | FRANCISCO SÁ |
+| 23 | FRUTA DE LEITE |
+| 24 | GAMELEIRAS |
+| 25 | GLAUCILÂNDIA |
+| 26 | GRÃO MOGOL |
+| 27 | GUARACIAMA |
+| 28 | IBIAÍ |
+| 29 | IBIRACATU |
+| 30 | ICARAÍ DE MINAS |
+| 31 | INDAIABIRA |
+| 32 | ITACAMBIRA |
+| 33 | ITACARAMBI |
+| 34 | itamarandiba |
+| 35 | JAÍBA |
+| 36 | JANAÚBA |
+| 37 | JANUÁRIA |
+| 38 | JAPONVAR |
+| 39 | JEQUITAÍ |
+| 40 | joaquim felício |
+| 41 | JOSÉ GONÇALVES DE MINAS |
+| 42 | JOSENÓPOLIS |
+| 43 | JURAMENTO |
+| 44 | JUVENÍLIA |
+| 45 | LAGOA DOS PATOS |
+| 46 | lassance |
+| 47 | LEME DO PRADO |
+| 48 | LONTRA |
+| 49 | LUISLÂNDIA |
+| 50 | MAMONAS |
+| 51 | MANGA |
+| 52 | MATIAS CARDOSO |
+| 53 | MATO VERDE |
+| 54 | MIRABELA |
+| 55 | MIRAVÂNIA |
+| 56 | MONTALVÂNIA |
+| 57 | MONTE AZUL |
+| 58 | MONTES CLAROS |
+| 59 | MONTEZUMA |
+| 60 | NINHEIRA |
+| 61 | NOVA PORTEIRINHA |
+| 62 | NOVORIZONTE |
+| 63 | OLHOS-D'ÁGUA |
+| 64 | PADRE CARVALHO |
+| 65 | PAI PEDRO |
+| 66 | PATIS |
+| 67 | PEDRAS DE MARIA DA CRUZ |
+| 68 | PIRAPORA |
+| 69 | PONTO CHIQUE |
+| 70 | PORTEIRINHA |
+| 71 | RIACHO DOS MACHADOS |
+| 72 | RIO PARDO DE MINAS |
+| 73 | RUBELITA |
+| 74 | SALINAS |
+| 75 | SANTA CRUZ DE SALINAS |
+| 76 | SANTO ANTÔNIO DO RETIRO |
+| 77 | SÃO FRANCISCO |
+| 78 | são gonçalo do rio preto |
+| 79 | SÃO JOÃO DA LAGOA |
+| 80 | SÃO JOÃO DA PONTE |
+| 81 | SÃO JOÃO DAS MISSÕES |
+| 82 | SÃO JOÃO DO PACUÍ |
+| 83 | SÃO JOÃO DO PARAÍSO |
+| 84 | senador modestino gonçalves |
+| 85 | SERRANÓPOLIS DE MINAS |
+| 86 | TAIOBEIRAS |
+| 87 | UBAÍ |
+| 88 | VARGEM GRANDE DO RIO PARDO |
+| 89 | VÁRZEA DA PALMA |
+| 90 | VARZELÂNDIA |
+| 91 | VERDELÂNDIA |
 
 9.PARACATU
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ARINOS</p></td></tr><tr><td><p>2</p></td><td><p>BONFINÓPOLIS DE MINAS</p></td></tr><tr><td><p>3</p></td><td><p>BRASILÂNDIA DE MINAS</p></td></tr><tr><td><p>4</p></td><td><p>BURITIS</p></td></tr><tr><td><p>5</p></td><td><p>CABECEIRA GRANDE</p></td></tr><tr><td><p>6</p></td><td><p>CHAPADA GAÚCHA</p></td></tr><tr><td><p>7</p></td><td><p>DOM BOSCO</p></td></tr><tr><td><p>8</p></td><td><p>FORMOSO</p></td></tr><tr><td><p>9</p></td><td><p>GUARDA-MOR</p></td></tr><tr><td><p>10</p></td><td><p>JOÃO PINHEIRO</p></td></tr><tr><td><p>11</p></td><td><p>NATALÂNDIA</p></td></tr><tr><td><p>12</p></td><td><p>PARACATU</p></td></tr><tr><td><p>13</p></td><td><p>PINTÓPOLIS</p></td></tr><tr><td><p>14</p></td><td><p>RIACHINHO</p></td></tr><tr><td><p>15</p></td><td><p>SANTA FÉ DE MINAS</p></td></tr><tr><td><p>16</p></td><td><p>SÃO ROMÃO</p></td></tr><tr><td><p>17</p></td><td><p>UNAÍ</p></td></tr><tr><td><p>18</p></td><td><p>URUANA DE MINAS</p></td></tr><tr><td><p>19</p></td><td><p>URUCUIA</p></td></tr></table>
+| 1 | ARINOS |
+| --- | --- |
+| 2 | BONFINÓPOLIS DE MINAS |
+| 3 | BRASILÂNDIA DE MINAS |
+| 4 | BURITIS |
+| 5 | CABECEIRA GRANDE |
+| 6 | CHAPADA GAÚCHA |
+| 7 | DOM BOSCO |
+| 8 | FORMOSO |
+| 9 | GUARDA-MOR |
+| 10 | JOÃO PINHEIRO |
+| 11 | NATALÂNDIA |
+| 12 | PARACATU |
+| 13 | PINTÓPOLIS |
+| 14 | RIACHINHO |
+| 15 | SANTA FÉ DE MINAS |
+| 16 | SÃO ROMÃO |
+| 17 | UNAÍ |
+| 18 | URUANA DE MINAS |
+| 19 | URUCUIA |
 
 10.PATOS DE MINAS
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ABADIA DOS DOURADOS</p></td></tr><tr><td><p>2</p></td><td><p>ARAPUÁ</p></td></tr><tr><td><p>3</p></td><td><p>BIQUINHAS</p></td></tr><tr><td><p>4</p></td><td><p>CARMO DO PARANAÍBA</p></td></tr><tr><td><p>5</p></td><td><p>CEDRO DO ABAETÉ</p></td></tr><tr><td><p>6</p></td><td><p>COROMANDEL</p></td></tr><tr><td><p>7</p></td><td><p>CRUZEIRO DA FORTALEZA</p></td></tr><tr><td><p>8</p></td><td><p>DORES DO INDAIÁ</p></td></tr><tr><td><p>9</p></td><td><p>ESTRELA DO INDAIÁ</p></td></tr><tr><td><p>10</p></td><td><p>GUIMARÂNIA</p></td></tr><tr><td><p>11</p></td><td><p>LAGAMAR</p></td></tr><tr><td><p>12</p></td><td><p>LAGOA FORMOSA</p></td></tr><tr><td><p>13</p></td><td><p>LAGOA GRANDE</p></td></tr><tr><td><p>14</p></td><td><p>MATUTINA</p></td></tr><tr><td><p>15</p></td><td><p>MORADA NOVA DE MINAS</p></td></tr><tr><td><p>16</p></td><td><p>PATOS DE MINAS</p></td></tr><tr><td><p>17</p></td><td><p>PATROCÍNIO</p></td></tr><tr><td><p>18</p></td><td><p>PRESIDENTE OLEGÁRIO</p></td></tr><tr><td><p>19</p></td><td><p>RIO PARANAÍBA</p></td></tr><tr><td><p>20</p></td><td><p>SANTA ROSA DA SERRA</p></td></tr><tr><td><p>21</p></td><td><p>SÃO GONÇALO DO ABAETÉ</p></td></tr><tr><td><p>22</p></td><td><p>SÃO GOTARDO</p></td></tr><tr><td><p>23</p></td><td><p>SERRA DA SAUDADE</p></td></tr><tr><td><p>24</p></td><td><p>SERRA DO SALITRE</p></td></tr><tr><td><p>25</p></td><td><p>TIROS</p></td></tr><tr><td><p>26</p></td><td><p>VARJÃO DE MINAS</p></td></tr><tr><td><p>27</p></td><td><p>VAZANTE</p></td></tr></table>
+| 1 | ABADIA DOS DOURADOS |
+| --- | --- |
+| 2 | ARAPUÁ |
+| 3 | BIQUINHAS |
+| 4 | CARMO DO PARANAÍBA |
+| 5 | CEDRO DO ABAETÉ |
+| 6 | COROMANDEL |
+| 7 | CRUZEIRO DA FORTALEZA |
+| 8 | DORES DO INDAIÁ |
+| 9 | ESTRELA DO INDAIÁ |
+| 10 | GUIMARÂNIA |
+| 11 | LAGAMAR |
+| 12 | LAGOA FORMOSA |
+| 13 | LAGOA GRANDE |
+| 14 | MATUTINA |
+| 15 | MORADA NOVA DE MINAS |
+| 16 | PATOS DE MINAS |
+| 17 | PATROCÍNIO |
+| 18 | PRESIDENTE OLEGÁRIO |
+| 19 | RIO PARANAÍBA |
+| 20 | SANTA ROSA DA SERRA |
+| 21 | SÃO GONÇALO DO ABAETÉ |
+| 22 | SÃO GOTARDO |
+| 23 | SERRA DA SAUDADE |
+| 24 | SERRA DO SALITRE |
+| 25 | TIROS |
+| 26 | VARJÃO DE MINAS |
+| 27 | VAZANTE |
 
 11.POÇOS DE CALDAS
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALPINÓPOLIS</p></td></tr><tr><td><p>2</p></td><td><p>ALTEROSA</p></td></tr><tr><td><p>3</p></td><td><p>ANDRADAS</p></td></tr><tr><td><p>4</p></td><td><p>ARCEBURGO</p></td></tr><tr><td><p>5</p></td><td><p>BANDEIRA DO SUL</p></td></tr><tr><td><p>6</p></td><td><p>BOM JESUS DA PENHA</p></td></tr><tr><td><p>7</p></td><td><p>BOTELHOS</p></td></tr><tr><td><p>8</p></td><td><p>CABO VERDE</p></td></tr><tr><td><p>9</p></td><td><p>CALDAS</p></td></tr><tr><td><p>10</p></td><td><p>CAMPESTRE</p></td></tr><tr><td><p>11</p></td><td><p>CAPETINGA</p></td></tr><tr><td><p>12</p></td><td><p>CARMO DO RIO CLARO</p></td></tr><tr><td><p>13</p></td><td><p>CARVALHÓPOLIS</p></td></tr><tr><td><p>14</p></td><td><p>CÁSSIA</p></td></tr><tr><td><p>15</p></td><td><p>CLARAVAL</p></td></tr><tr><td><p>16</p></td><td><p>CONCEICÇÃO DA APARECIDA</p></td></tr><tr><td><p>17</p></td><td><p>DELFINÓPOLIS</p></td></tr><tr><td><p>18</p></td><td><p>DIVISA NOVA</p></td></tr><tr><td><p>19</p></td><td><p>FORTALEZA DE MINAS</p></td></tr><tr><td><p>20</p></td><td><p>GUARANÉSIA</p></td></tr><tr><td><p>21</p></td><td><p>GUAXUPÉ</p></td></tr><tr><td><p>22</p></td><td><p>IBIRACI</p></td></tr><tr><td><p>23</p></td><td><p>IBITIÚRA DE MINAS</p></td></tr><tr><td><p>24</p></td><td><p>ITAMOGI</p></td></tr><tr><td><p>25</p></td><td><p>ITAÚ DE MINAS</p></td></tr><tr><td><p>26</p></td><td><p>JACUI</p></td></tr><tr><td><p>27</p></td><td><p>JURUAIA</p></td></tr><tr><td><p>28</p></td><td><p>MACHADO</p></td></tr><tr><td><p>29</p></td><td><p>MONTE BELO</p></td></tr><tr><td><p>30</p></td><td><p>MONTE SANTO DE MINAS</p></td></tr><tr><td><p>31</p></td><td><p>MUZAMBINHO</p></td></tr><tr><td><p>32</p></td><td><p>NOVA RESENDE</p></td></tr><tr><td><p>33</p></td><td><p>PASSOS</p></td></tr><tr><td><p>34</p></td><td><p>POÇOS DE CALDAS</p></td></tr><tr><td><p>35</p></td><td><p>PRATÁPOLIS</p></td></tr><tr><td><p>36</p></td><td><p>SANTA RITA DE CALDAS</p></td></tr><tr><td><p>37</p></td><td><p>SÃO JOÃO BATISTA DO GLORIA</p></td></tr><tr><td><p>38</p></td><td><p>SÃO JOSÉ DA BARRA</p></td></tr><tr><td><p>39</p></td><td><p>SÃO PEDRO DA UNIAO</p></td></tr><tr><td><p>40</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td></tr><tr><td><p>41</p></td><td><p>SÃO TOMÁS DE AQUINO</p></td></tr><tr><td><p>42</p></td><td><p>SERRANIA</p></td></tr></table>
+| 1 | ALPINÓPOLIS |
+| --- | --- |
+| 2 | ALTEROSA |
+| 3 | ANDRADAS |
+| 4 | ARCEBURGO |
+| 5 | BANDEIRA DO SUL |
+| 6 | BOM JESUS DA PENHA |
+| 7 | BOTELHOS |
+| 8 | CABO VERDE |
+| 9 | CALDAS |
+| 10 | CAMPESTRE |
+| 11 | CAPETINGA |
+| 12 | CARMO DO RIO CLARO |
+| 13 | CARVALHÓPOLIS |
+| 14 | CÁSSIA |
+| 15 | CLARAVAL |
+| 16 | CONCEICÇÃO DA APARECIDA |
+| 17 | DELFINÓPOLIS |
+| 18 | DIVISA NOVA |
+| 19 | FORTALEZA DE MINAS |
+| 20 | GUARANÉSIA |
+| 21 | GUAXUPÉ |
+| 22 | IBIRACI |
+| 23 | IBITIÚRA DE MINAS |
+| 24 | ITAMOGI |
+| 25 | ITAÚ DE MINAS |
+| 26 | JACUI |
+| 27 | JURUAIA |
+| 28 | MACHADO |
+| 29 | MONTE BELO |
+| 30 | MONTE SANTO DE MINAS |
+| 31 | MUZAMBINHO |
+| 32 | NOVA RESENDE |
+| 33 | PASSOS |
+| 34 | POÇOS DE CALDAS |
+| 35 | PRATÁPOLIS |
+| 36 | SANTA RITA DE CALDAS |
+| 37 | SÃO JOÃO BATISTA DO GLORIA |
+| 38 | SÃO JOSÉ DA BARRA |
+| 39 | SÃO PEDRO DA UNIAO |
+| 40 | SÃO SEBASTIÃO DO PARAÍSO |
+| 41 | SÃO TOMÁS DE AQUINO |
+| 42 | SERRANIA |
 
 12.PONTE NOVA
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ABRE CAMPO</p></td></tr><tr><td><p>2</p></td><td><p>ACAIACA</p></td></tr><tr><td><p>3</p></td><td><p>ALTO CAPARAÓ</p></td></tr><tr><td><p>4</p></td><td><p>ALTO JEQUITIBÁ</p></td></tr><tr><td><p>5</p></td><td><p>ALVINÓPOLIS</p></td></tr><tr><td><p>6</p></td><td><p>AMPARO DA SERRA</p></td></tr><tr><td><p>7</p></td><td><p>ANTÔNIO PRADO DE MINAS</p></td></tr><tr><td><p>8</p></td><td><p>ARAPONGA</p></td></tr><tr><td><p>9</p></td><td><p>BARRA LONGA</p></td></tr><tr><td><p>10</p></td><td><p>CAIANA</p></td></tr><tr><td><p>11</p></td><td><p>CAJURI</p></td></tr><tr><td><p>12</p></td><td><p>CANÃA</p></td></tr><tr><td><p>13</p></td><td><p>CAPARAÓ</p></td></tr><tr><td><p>14</p></td><td><p>CAPUTIRA</p></td></tr><tr><td><p>15</p></td><td><p>CARANGOLA</p></td></tr><tr><td><p>16</p></td><td><p>CHALÉ</p></td></tr><tr><td><p>17</p></td><td><p>COIMBRA</p></td></tr><tr><td><p>18</p></td><td><p>CONCEIÇÃO DE IPANEMA</p></td></tr><tr><td><p>19</p></td><td><p>DIOGO DE VASCONCELOS</p></td></tr><tr><td><p>20</p></td><td><p>DIVINO</p></td></tr><tr><td><p>21</p></td><td><p>DOM SILVÉRIO</p></td></tr><tr><td><p>22</p></td><td><p>DURANDE</p></td></tr><tr><td><p>23</p></td><td><p>ERVÁLIA</p></td></tr><tr><td><p>24</p></td><td><p>ESPERA FELIZ</p></td></tr><tr><td><p>25</p></td><td><p>EUGENÓPOLIS</p></td></tr><tr><td><p>26</p></td><td><p>FARIA LEMOS</p></td></tr><tr><td><p>27</p></td><td><p>FERVEDOURO</p></td></tr><tr><td><p>28</p></td><td><p>GUARACIABA</p></td></tr><tr><td><p>29</p></td><td><p>JEQUERI</p></td></tr><tr><td><p>30</p></td><td><p>LAJINHA</p></td></tr><tr><td><p>31</p></td><td><p>LUISBURGO</p></td></tr><tr><td><p>32</p></td><td><p>MANHUAÇU</p></td></tr><tr><td><p>33</p></td><td><p>MANHUMIRIM</p></td></tr><tr><td><p>34</p></td><td><p>MARTINS SOARES</p></td></tr><tr><td><p>35</p></td><td><p>MATIPÓ</p></td></tr><tr><td><p>36</p></td><td><p>MIRADOURO</p></td></tr><tr><td><p>37</p></td><td><p>MURIAÉ</p></td></tr><tr><td><p>38</p></td><td><p>ORATÓRIOS</p></td></tr><tr><td><p>39</p></td><td><p>ORIZÂNIA</p></td></tr><tr><td><p>40</p></td><td><p>PATROCÍNIO DO MURIAÉ</p></td></tr><tr><td><p>41</p></td><td><p>PAULA CÂNDIDO</p></td></tr><tr><td><p>42</p></td><td><p>PEDRA BONITA</p></td></tr><tr><td><p>43</p></td><td><p>PEDRA DO ANTA</p></td></tr><tr><td><p>44</p></td><td><p>PEDRA DOURADA</p></td></tr><tr><td><p>45</p></td><td><p>PIEDADE DE PONTE NOVA</p></td></tr><tr><td><p>46</p></td><td><p>PONTE NOVA</p></td></tr><tr><td><p>47</p></td><td><p>PORTO FIRME</p></td></tr><tr><td><p>48</p></td><td><p>PRESIDENTE BERNARDES</p></td></tr><tr><td><p>49</p></td><td><p>RAUL SOARES</p></td></tr><tr><td><p>50</p></td><td><p>REDUTO</p></td></tr><tr><td><p>51</p></td><td><p>RIO CASCA</p></td></tr><tr><td><p>52</p></td><td><p>RIO DOCE</p></td></tr><tr><td><p>53</p></td><td><p>ROSÁRIO DA LIMEIRA</p></td></tr><tr><td><p>54</p></td><td><p>SANTA CRUZ DO ESCALVADO</p></td></tr><tr><td><p>55</p></td><td><p>SANTA MARGARIDA</p></td></tr><tr><td><p>56</p></td><td><p>sANTO ANTÔNIO DO GRAMA</p></td></tr><tr><td><p>57</p></td><td><p>SÃO GERALDO</p></td></tr><tr><td><p>58</p></td><td><p>SANTANA DO MANHAÇU</p></td></tr><tr><td><p>59</p></td><td><p>SÃO FRANCISCO DO GLÓRIA</p></td></tr><tr><td><p>60</p></td><td><p>SÃO JOÃO DO MANHUAÇU</p></td></tr><tr><td><p>61</p></td><td><p>SÃO JOSÉ DO GOIABAL</p></td></tr><tr><td><p>62</p></td><td><p>SÃO JOSÉ DO MANTIMENTO</p></td></tr><tr><td><p>63</p></td><td><p>SÃO MIGUEL DO ANTA</p></td></tr><tr><td><p>64</p></td><td><p>SÃO PEDRO DOS FERROS</p></td></tr><tr><td><p>65</p></td><td><p>SEM-PEIXE</p></td></tr><tr><td><p>66</p></td><td><p>SENADOR FIRMINO</p></td></tr><tr><td><p>67</p></td><td><p>SERICITA</p></td></tr><tr><td><p>68</p></td><td><p>SIMONÉSIA</p></td></tr><tr><td><p>69</p></td><td><p>TEIXEIRAS</p></td></tr><tr><td><p>70</p></td><td><p>TOMBOS</p></td></tr><tr><td><p>71</p></td><td><p>URUCÂNIA</p></td></tr><tr><td><p>72</p></td><td><p>VERMELHO NOVO</p></td></tr><tr><td><p>73</p></td><td><p>VIÇOSA</p></td></tr><tr><td><p>74</p></td><td><p>VIEIRAS</p></td></tr></table>
+| 1 | ABRE CAMPO |
+| --- | --- |
+| 2 | ACAIACA |
+| 3 | ALTO CAPARAÓ |
+| 4 | ALTO JEQUITIBÁ |
+| 5 | ALVINÓPOLIS |
+| 6 | AMPARO DA SERRA |
+| 7 | ANTÔNIO PRADO DE MINAS |
+| 8 | ARAPONGA |
+| 9 | BARRA LONGA |
+| 10 | CAIANA |
+| 11 | CAJURI |
+| 12 | CANÃA |
+| 13 | CAPARAÓ |
+| 14 | CAPUTIRA |
+| 15 | CARANGOLA |
+| 16 | CHALÉ |
+| 17 | COIMBRA |
+| 18 | CONCEIÇÃO DE IPANEMA |
+| 19 | DIOGO DE VASCONCELOS |
+| 20 | DIVINO |
+| 21 | DOM SILVÉRIO |
+| 22 | DURANDE |
+| 23 | ERVÁLIA |
+| 24 | ESPERA FELIZ |
+| 25 | EUGENÓPOLIS |
+| 26 | FARIA LEMOS |
+| 27 | FERVEDOURO |
+| 28 | GUARACIABA |
+| 29 | JEQUERI |
+| 30 | LAJINHA |
+| 31 | LUISBURGO |
+| 32 | MANHUAÇU |
+| 33 | MANHUMIRIM |
+| 34 | MARTINS SOARES |
+| 35 | MATIPÓ |
+| 36 | MIRADOURO |
+| 37 | MURIAÉ |
+| 38 | ORATÓRIOS |
+| 39 | ORIZÂNIA |
+| 40 | PATROCÍNIO DO MURIAÉ |
+| 41 | PAULA CÂNDIDO |
+| 42 | PEDRA BONITA |
+| 43 | PEDRA DO ANTA |
+| 44 | PEDRA DOURADA |
+| 45 | PIEDADE DE PONTE NOVA |
+| 46 | PONTE NOVA |
+| 47 | PORTO FIRME |
+| 48 | PRESIDENTE BERNARDES |
+| 49 | RAUL SOARES |
+| 50 | REDUTO |
+| 51 | RIO CASCA |
+| 52 | RIO DOCE |
+| 53 | ROSÁRIO DA LIMEIRA |
+| 54 | SANTA CRUZ DO ESCALVADO |
+| 55 | SANTA MARGARIDA |
+| 56 | sANTO ANTÔNIO DO GRAMA |
+| 57 | SÃO GERALDO |
+| 58 | SANTANA DO MANHAÇU |
+| 59 | SÃO FRANCISCO DO GLÓRIA |
+| 60 | SÃO JOÃO DO MANHUAÇU |
+| 61 | SÃO JOSÉ DO GOIABAL |
+| 62 | SÃO JOSÉ DO MANTIMENTO |
+| 63 | SÃO MIGUEL DO ANTA |
+| 64 | SÃO PEDRO DOS FERROS |
+| 65 | SEM-PEIXE |
+| 66 | SENADOR FIRMINO |
+| 67 | SERICITA |
+| 68 | SIMONÉSIA |
+| 69 | TEIXEIRAS |
+| 70 | TOMBOS |
+| 71 | URUCÂNIA |
+| 72 | VERMELHO NOVO |
+| 73 | VIÇOSA |
+| 74 | VIEIRAS |
 
 13.POUSO ALEGRE
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALBERTINA</p></td></tr><tr><td><p>2</p></td><td><p>BOM REPOUSO</p></td></tr><tr><td><p>3</p></td><td><p>BORDA DA MATA</p></td></tr><tr><td><p>4</p></td><td><p>BRASÓPOLIS</p></td></tr><tr><td><p>5</p></td><td><p>BUENO BRANDÃO</p></td></tr><tr><td><p>6</p></td><td><p>CACHOEIRA DE MINAS</p></td></tr><tr><td><p>7</p></td><td><p>CAMANDUCAIA</p></td></tr><tr><td><p>8</p></td><td><p>CAMBUÍ</p></td></tr><tr><td><p>9</p></td><td><p>CAREAÇUU</p></td></tr><tr><td><p>10</p></td><td><p>CARMO DE MINAS</p></td></tr><tr><td><p>11</p></td><td><p>CONCEIÇÃO DAS PEDRAS</p></td></tr><tr><td><p>12</p></td><td><p>CONCEIÇÃO DOS OUROS</p></td></tr><tr><td><p>13</p></td><td><p>CONGONHAL</p></td></tr><tr><td><p>14</p></td><td><p>CONSOLAÇÃO</p></td></tr><tr><td><p>15</p></td><td><p>CÓRREGO DO BOM JESUS</p></td></tr><tr><td><p>16</p></td><td><p>CRISTINA</p></td></tr><tr><td><p>17</p></td><td><p>DELFIM MOREIRA</p></td></tr><tr><td><p>18</p></td><td><p>DOM VIÇOSO</p></td></tr><tr><td><p>19</p></td><td><p>ESPÍRITO SANTO DO DOURADO</p></td></tr><tr><td><p>20</p></td><td><p>ESTIVA</p></td></tr><tr><td><p>21</p></td><td><p>EXTREMA</p></td></tr><tr><td><p>22</p></td><td><p>GONÇALVES</p></td></tr><tr><td><p>23</p></td><td><p>HELIODORA</p></td></tr><tr><td><p>24</p></td><td><p>INCONFIDENTES</p></td></tr><tr><td><p>25</p></td><td><p>IPUIÚNA</p></td></tr><tr><td><p>26</p></td><td><p>ITAJUBÁ</p></td></tr><tr><td><p>27</p></td><td><p>ITAMONTE</p></td></tr><tr><td><p>28</p></td><td><p>ITANHANDU</p></td></tr><tr><td><p>29</p></td><td><p>ITAPEVA</p></td></tr><tr><td><p>30</p></td><td><p>JACUTINGA</p></td></tr><tr><td><p>31</p></td><td><p>JESUÂNIA</p></td></tr><tr><td><p>32</p></td><td><p>LAMBARI</p></td></tr><tr><td><p>33</p></td><td><p>MARIA DA FÉ</p></td></tr><tr><td><p>34</p></td><td><p>MARMELÓPOLIS</p></td></tr><tr><td><p>35</p></td><td><p>MONTE SIÃO</p></td></tr><tr><td><p>36</p></td><td><p>MUNHOZ</p></td></tr><tr><td><p>37</p></td><td><p>NATÉRCIA</p></td></tr><tr><td><p>38</p></td><td><p>OLÍMPIO NORONHA</p></td></tr><tr><td><p>39</p></td><td><p>OURO FINO</p></td></tr><tr><td><p>40</p></td><td><p>PARAISÓPOLIS</p></td></tr><tr><td><p>41</p></td><td><p>PASSA QUATRO</p></td></tr><tr><td><p>42</p></td><td><p>PEDRALVA</p></td></tr><tr><td><p>43</p></td><td><p>PIRANGUÇU</p></td></tr><tr><td><p>44</p></td><td><p>PIRANGUINHO</p></td></tr><tr><td><p>45</p></td><td><p>POÇO FUNDO</p></td></tr><tr><td><p>46</p></td><td><p>POUSO ALEGRE</p></td></tr><tr><td><p>47</p></td><td><p>POUSO ALTO</p></td></tr><tr><td><p>48</p></td><td><p>SANTA RITA DO SAPUCAÍ</p></td></tr><tr><td><p>49</p></td><td><p>SÃO JOÃO DA MATA</p></td></tr><tr><td><p>50</p></td><td><p>SÃO JOSÉ DO ALEGRE</p></td></tr><tr><td><p>51</p></td><td><p>SÃO LOURENÇO</p></td></tr><tr><td><p>52</p></td><td><p>SÃO SEBASTIÃO DA BELA VISTA</p></td></tr><tr><td><p>53</p></td><td><p>SAO SEBASTIÃO DO RIO VERDE</p></td></tr><tr><td><p>54</p></td><td><p>SAPUCAÍ-MIRIM</p></td></tr><tr><td><p>55</p></td><td><p>SENADOR AMARAL</p></td></tr><tr><td><p>56</p></td><td><p>SENADOR JOSE BENTO</p></td></tr><tr><td><p>57</p></td><td><p>SILVIANÓPOLIS</p></td></tr><tr><td><p>58</p></td><td><p>TOCOS DO MOJI</p></td></tr><tr><td><p>59</p></td><td><p>TOLEDO</p></td></tr><tr><td><p>60</p></td><td><p>TURVOLÂNDIA</p></td></tr><tr><td><p>61</p></td><td><p>VIRGÍNIA</p></td></tr><tr><td><p>62</p></td><td><p>WENCESLAU BRAZ</p></td></tr></table>
+| 1 | ALBERTINA |
+| --- | --- |
+| 2 | BOM REPOUSO |
+| 3 | BORDA DA MATA |
+| 4 | BRASÓPOLIS |
+| 5 | BUENO BRANDÃO |
+| 6 | CACHOEIRA DE MINAS |
+| 7 | CAMANDUCAIA |
+| 8 | CAMBUÍ |
+| 9 | CAREAÇUU |
+| 10 | CARMO DE MINAS |
+| 11 | CONCEIÇÃO DAS PEDRAS |
+| 12 | CONCEIÇÃO DOS OUROS |
+| 13 | CONGONHAL |
+| 14 | CONSOLAÇÃO |
+| 15 | CÓRREGO DO BOM JESUS |
+| 16 | CRISTINA |
+| 17 | DELFIM MOREIRA |
+| 18 | DOM VIÇOSO |
+| 19 | ESPÍRITO SANTO DO DOURADO |
+| 20 | ESTIVA |
+| 21 | EXTREMA |
+| 22 | GONÇALVES |
+| 23 | HELIODORA |
+| 24 | INCONFIDENTES |
+| 25 | IPUIÚNA |
+| 26 | ITAJUBÁ |
+| 27 | ITAMONTE |
+| 28 | ITANHANDU |
+| 29 | ITAPEVA |
+| 30 | JACUTINGA |
+| 31 | JESUÂNIA |
+| 32 | LAMBARI |
+| 33 | MARIA DA FÉ |
+| 34 | MARMELÓPOLIS |
+| 35 | MONTE SIÃO |
+| 36 | MUNHOZ |
+| 37 | NATÉRCIA |
+| 38 | OLÍMPIO NORONHA |
+| 39 | OURO FINO |
+| 40 | PARAISÓPOLIS |
+| 41 | PASSA QUATRO |
+| 42 | PEDRALVA |
+| 43 | PIRANGUÇU |
+| 44 | PIRANGUINHO |
+| 45 | POÇO FUNDO |
+| 46 | POUSO ALEGRE |
+| 47 | POUSO ALTO |
+| 48 | SANTA RITA DO SAPUCAÍ |
+| 49 | SÃO JOÃO DA MATA |
+| 50 | SÃO JOSÉ DO ALEGRE |
+| 51 | SÃO LOURENÇO |
+| 52 | SÃO SEBASTIÃO DA BELA VISTA |
+| 53 | SAO SEBASTIÃO DO RIO VERDE |
+| 54 | SAPUCAÍ-MIRIM |
+| 55 | SENADOR AMARAL |
+| 56 | SENADOR JOSE BENTO |
+| 57 | SILVIANÓPOLIS |
+| 58 | TOCOS DO MOJI |
+| 59 | TOLEDO |
+| 60 | TURVOLÂNDIA |
+| 61 | VIRGÍNIA |
+| 62 | WENCESLAU BRAZ |
 
 14.SETE LAGOAS
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ARAÇAÍ</p></td></tr><tr><td><p>2</p></td><td><p>AUGUSTO DE LIMA</p></td></tr><tr><td><p>3</p></td><td><p>BALDIM</p></td></tr><tr><td><p>4</p></td><td><p>CACHOEIRA DA PRATA</p></td></tr><tr><td><p>5</p></td><td><p>CAETANÓPOLIS</p></td></tr><tr><td><p>6</p></td><td><p>CAPIM BRANCO</p></td></tr><tr><td><p>7</p></td><td><p>CONGONHAS DO NORTE</p></td></tr><tr><td><p>8</p></td><td><p>CORDISBURGO</p></td></tr><tr><td><p>9</p></td><td><p>CORINTO</p></td></tr><tr><td><p>10</p></td><td><p>CURVELO</p></td></tr><tr><td><p>11</p></td><td><p>DATAS</p></td></tr><tr><td><p>12</p></td><td><p>FELIXLÂNDIA</p></td></tr><tr><td><p>13</p></td><td><p>FORTUNA DE MINAS</p></td></tr><tr><td><p>14</p></td><td><p>FUNILÂNDIA</p></td></tr><tr><td><p>15</p></td><td><p>GOUVEIA</p></td></tr><tr><td><p>16</p></td><td><p>INHAÚMA</p></td></tr><tr><td><p>17</p></td><td><p>INIMUTABA</p></td></tr><tr><td><p>18</p></td><td><p>JEQUITIBÁ</p></td></tr><tr><td><p>19</p></td><td><p>MARAVILHAS</p></td></tr><tr><td><p>20</p></td><td><p>MARTINHO CAMPOS</p></td></tr><tr><td><p>21</p></td><td><p>MATOZINHOS</p></td></tr><tr><td><p>22</p></td><td><p>MONJOLOS</p></td></tr><tr><td><p>23</p></td><td><p>MORRO DA GARÇA</p></td></tr><tr><td><p>24</p></td><td><p>PAPAGAIOS</p></td></tr><tr><td><p>25</p></td><td><p>PARAOPEBA</p></td></tr><tr><td><p>26</p></td><td><p>PEDRO LEOPOLDO</p></td></tr><tr><td><p>27</p></td><td><p>POMPÉU</p></td></tr><tr><td><p>28</p></td><td><p>PRESIDENTE JUSCELINO</p></td></tr><tr><td><p>29</p></td><td><p>PRESIDENTE KUBTSCHEK</p></td></tr><tr><td><p>30</p></td><td><p>PRUDENTE DE MORAIS</p></td></tr><tr><td><p>31</p></td><td><p>QUARTEL GERAL</p></td></tr><tr><td><p>32</p></td><td><p>SANTANA DE PIRAPAMA</p></td></tr><tr><td><p>33</p></td><td><p>SANTANA DO RIACHO</p></td></tr><tr><td><p>34</p></td><td><p>SANTO HIPÓLITO</p></td></tr><tr><td><p>35</p></td><td><p>SETE LAGOAS</p></td></tr><tr><td><p>36</p></td><td><p>TRÊS MARIAS</p></td></tr></table>
+| 1 | ARAÇAÍ |
+| --- | --- |
+| 2 | AUGUSTO DE LIMA |
+| 3 | BALDIM |
+| 4 | CACHOEIRA DA PRATA |
+| 5 | CAETANÓPOLIS |
+| 6 | CAPIM BRANCO |
+| 7 | CONGONHAS DO NORTE |
+| 8 | CORDISBURGO |
+| 9 | CORINTO |
+| 10 | CURVELO |
+| 11 | DATAS |
+| 12 | FELIXLÂNDIA |
+| 13 | FORTUNA DE MINAS |
+| 14 | FUNILÂNDIA |
+| 15 | GOUVEIA |
+| 16 | INHAÚMA |
+| 17 | INIMUTABA |
+| 18 | JEQUITIBÁ |
+| 19 | MARAVILHAS |
+| 20 | MARTINHO CAMPOS |
+| 21 | MATOZINHOS |
+| 22 | MONJOLOS |
+| 23 | MORRO DA GARÇA |
+| 24 | PAPAGAIOS |
+| 25 | PARAOPEBA |
+| 26 | PEDRO LEOPOLDO |
+| 27 | POMPÉU |
+| 28 | PRESIDENTE JUSCELINO |
+| 29 | PRESIDENTE KUBTSCHEK |
+| 30 | PRUDENTE DE MORAIS |
+| 31 | QUARTEL GERAL |
+| 32 | SANTANA DE PIRAPAMA |
+| 33 | SANTANA DO RIACHO |
+| 34 | SANTO HIPÓLITO |
+| 35 | SETE LAGOAS |
+| 36 | TRÊS MARIAS |
 
 15.TEÓFILO OTONI
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ÁGUA BOA</p></td></tr><tr><td><p>2</p></td><td><p>ÁGUAS FORMOSAS</p></td></tr><tr><td><p>3</p></td><td><p>ÁGUAS VERMELHAS</p></td></tr><tr><td><p>4</p></td><td><p>ALMENARA</p></td></tr><tr><td><p>5</p></td><td><p>ANGELÂNDIA</p></td></tr><tr><td><p>6</p></td><td><p>ARAÇUAÍ</p></td></tr><tr><td><p>7</p></td><td><p>ARICANDUVA</p></td></tr><tr><td><p>8</p></td><td><p>ATALÉIA</p></td></tr><tr><td><p>9</p></td><td><p>BANDEIRA</p></td></tr><tr><td><p>10</p></td><td><p>BERILO</p></td></tr><tr><td><p>11</p></td><td><p>BERTÓPOLIS</p></td></tr><tr><td><p>12</p></td><td><p>CACHOEIRA DE PAJEÚ</p></td></tr><tr><td><p>13</p></td><td><p>CAMPANÁRIO</p></td></tr><tr><td><p>14</p></td><td><p>CAPELINHA</p></td></tr><tr><td><p>15</p></td><td><p>CARAÍ</p></td></tr><tr><td><p>16</p></td><td><p>CARLOS CHAGAS</p></td></tr><tr><td><p>17</p></td><td><p>CATUJI</p></td></tr><tr><td><p>18</p></td><td><p>CHAPADA DO NORTE</p></td></tr><tr><td><p>19</p></td><td><p>COLUNA</p></td></tr><tr><td><p>20</p></td><td><p>COMERCINHO</p></td></tr><tr><td><p>21</p></td><td><p>CORONEL MURTA</p></td></tr><tr><td><p>22</p></td><td><p>CRISÓLITA</p></td></tr><tr><td><p>23</p></td><td><p>CURRAL DE DENTRO</p></td></tr><tr><td><p>24</p></td><td><p>DIVISA ALEGRE</p></td></tr><tr><td><p>25</p></td><td><p>DIVISÓPOLIS</p></td></tr><tr><td><p>26</p></td><td><p>FELISBURGO</p></td></tr><tr><td><p>27</p></td><td><p>FRANCISCO BADARÓ</p></td></tr><tr><td><p>28</p></td><td><p>FRANCISCÓPOLIS</p></td></tr><tr><td><p>29</p></td><td><p>FREI GASPAR</p></td></tr><tr><td><p>30</p></td><td><p>FRONTEIRA DOS VALES</p></td></tr><tr><td><p>31</p></td><td><p>ITAIPÉ</p></td></tr><tr><td><p>32</p></td><td><p>ITAMBACURI</p></td></tr><tr><td><p>33</p></td><td><p>ITAOBIM</p></td></tr><tr><td><p>34</p></td><td><p>ITINGA</p></td></tr><tr><td><p>35</p></td><td><p>JACINTO</p></td></tr><tr><td><p>36</p></td><td><p>JENIPAPO DE MINAS</p></td></tr><tr><td><p>37</p></td><td><p>JEQUITINHONHA</p></td></tr><tr><td><p>38</p></td><td><p>JOAÍMA</p></td></tr><tr><td><p>39</p></td><td><p>JORDÂNIA</p></td></tr><tr><td><p>40</p></td><td><p>LADAINHA</p></td></tr><tr><td><p>41</p></td><td><p>MACHACALIS</p></td></tr><tr><td><p>42</p></td><td><p>MALACACHETA</p></td></tr><tr><td><p>43</p></td><td><p>MATA VERDE</p></td></tr><tr><td><p>44</p></td><td><p>MEDINA</p></td></tr><tr><td><p>45</p></td><td><p>MINAS NOVAS</p></td></tr><tr><td><p>46</p></td><td><p>MONTE FORMOSO</p></td></tr><tr><td><p>47</p></td><td><p>NANUQUE</p></td></tr><tr><td><p>48</p></td><td><p>NOVO CRUZEIRO</p></td></tr><tr><td><p>49</p></td><td><p>NOVO ORIENTE DE MINAS</p></td></tr><tr><td><p>50</p></td><td><p>OURO VERDE DE MINAS</p></td></tr><tr><td><p>51</p></td><td><p>PADRE PARAÍSO</p></td></tr><tr><td><p>52</p></td><td><p>PALMÓPOLIS</p></td></tr><tr><td><p>53</p></td><td><p>PAVÃO</p></td></tr><tr><td><p>54</p></td><td><p>PEDRA AZUL</p></td></tr><tr><td><p>55</p></td><td><p>PESCADOR</p></td></tr><tr><td><p>56</p></td><td><p>PONTO DOS VOLANTES</p></td></tr><tr><td><p>57</p></td><td><p>POTÉ</p></td></tr><tr><td><p>58</p></td><td><p>RIO DO PRADO</p></td></tr><tr><td><p>59</p></td><td><p>RUBIM</p></td></tr><tr><td><p>60</p></td><td><p>SALTO DA DIVISA</p></td></tr><tr><td><p>61</p></td><td><p>SANTA HELENA DE MINAS</p></td></tr><tr><td><p>62</p></td><td><p>SANTA MARIA DO SALTO</p></td></tr><tr><td><p>63</p></td><td><p>SANTA MARIA DO SUAÇUÍ</p></td></tr><tr><td><p>64</p></td><td><p>SANTO ANTÔNIO DO JACINTO</p></td></tr><tr><td><p>65</p></td><td><p>SÂO JOSÉ DO JACURI</p></td></tr><tr><td><p>66</p></td><td><p>SÃO PEDRO DO SUAÇUÍ</p></td></tr><tr><td><p>67</p></td><td><p>SÃO SEBASTIÃO DO MARANHÃO</p></td></tr><tr><td><p>68</p></td><td><p>SERRA DOS AIMORÉS</p></td></tr><tr><td><p>69</p></td><td><p>SETUBINHA</p></td></tr><tr><td><p>70</p></td><td><p>TEÓFILO OTONI</p></td></tr><tr><td><p>71</p></td><td><p>TURMALINA</p></td></tr><tr><td><p>72</p></td><td><p>UMBURATIBA</p></td></tr><tr><td><p>73</p></td><td><p>VEREDINHA</p></td></tr><tr><td><p>74</p></td><td><p>VIRGEM DA LAPA</p></td></tr></table>
+| 1 | ÁGUA BOA |
+| --- | --- |
+| 2 | ÁGUAS FORMOSAS |
+| 3 | ÁGUAS VERMELHAS |
+| 4 | ALMENARA |
+| 5 | ANGELÂNDIA |
+| 6 | ARAÇUAÍ |
+| 7 | ARICANDUVA |
+| 8 | ATALÉIA |
+| 9 | BANDEIRA |
+| 10 | BERILO |
+| 11 | BERTÓPOLIS |
+| 12 | CACHOEIRA DE PAJEÚ |
+| 13 | CAMPANÁRIO |
+| 14 | CAPELINHA |
+| 15 | CARAÍ |
+| 16 | CARLOS CHAGAS |
+| 17 | CATUJI |
+| 18 | CHAPADA DO NORTE |
+| 19 | COLUNA |
+| 20 | COMERCINHO |
+| 21 | CORONEL MURTA |
+| 22 | CRISÓLITA |
+| 23 | CURRAL DE DENTRO |
+| 24 | DIVISA ALEGRE |
+| 25 | DIVISÓPOLIS |
+| 26 | FELISBURGO |
+| 27 | FRANCISCO BADARÓ |
+| 28 | FRANCISCÓPOLIS |
+| 29 | FREI GASPAR |
+| 30 | FRONTEIRA DOS VALES |
+| 31 | ITAIPÉ |
+| 32 | ITAMBACURI |
+| 33 | ITAOBIM |
+| 34 | ITINGA |
+| 35 | JACINTO |
+| 36 | JENIPAPO DE MINAS |
+| 37 | JEQUITINHONHA |
+| 38 | JOAÍMA |
+| 39 | JORDÂNIA |
+| 40 | LADAINHA |
+| 41 | MACHACALIS |
+| 42 | MALACACHETA |
+| 43 | MATA VERDE |
+| 44 | MEDINA |
+| 45 | MINAS NOVAS |
+| 46 | MONTE FORMOSO |
+| 47 | NANUQUE |
+| 48 | NOVO CRUZEIRO |
+| 49 | NOVO ORIENTE DE MINAS |
+| 50 | OURO VERDE DE MINAS |
+| 51 | PADRE PARAÍSO |
+| 52 | PALMÓPOLIS |
+| 53 | PAVÃO |
+| 54 | PEDRA AZUL |
+| 55 | PESCADOR |
+| 56 | PONTO DOS VOLANTES |
+| 57 | POTÉ |
+| 58 | RIO DO PRADO |
+| 59 | RUBIM |
+| 60 | SALTO DA DIVISA |
+| 61 | SANTA HELENA DE MINAS |
+| 62 | SANTA MARIA DO SALTO |
+| 63 | SANTA MARIA DO SUAÇUÍ |
+| 64 | SANTO ANTÔNIO DO JACINTO |
+| 65 | SÂO JOSÉ DO JACURI |
+| 66 | SÃO PEDRO DO SUAÇUÍ |
+| 67 | SÃO SEBASTIÃO DO MARANHÃO |
+| 68 | SERRA DOS AIMORÉS |
+| 69 | SETUBINHA |
+| 70 | TEÓFILO OTONI |
+| 71 | TURMALINA |
+| 72 | UMBURATIBA |
+| 73 | VEREDINHA |
+| 74 | VIRGEM DA LAPA |
 
 16.UBERABA
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ÁGUA COMPRIDA</p></td></tr><tr><td><p>2</p></td><td><p>ARAXÁ</p></td></tr><tr><td><p>3</p></td><td><p>CAMPO FLORIDO</p></td></tr><tr><td><p>4</p></td><td><p>CAMPOS ALTOS</p></td></tr><tr><td><p>5</p></td><td><p>CARNEIRINHO</p></td></tr><tr><td><p>6</p></td><td><p>COMENDADOR GOMES</p></td></tr><tr><td><p>7</p></td><td><p>CONCEIÇÃO DAS ALAGOAS</p></td></tr><tr><td><p>8</p></td><td><p>CONQUISTA</p></td></tr><tr><td><p>9</p></td><td><p>DELTA</p></td></tr><tr><td><p>10</p></td><td><p>FRONTEIRA</p></td></tr><tr><td><p>11</p></td><td><p>FRUTAL</p></td></tr><tr><td><p>12</p></td><td><p>IBIÁ</p></td></tr><tr><td><p>13</p></td><td><p>ITAPAGIPE</p></td></tr><tr><td><p>14</p></td><td><p>ITURAMA</p></td></tr><tr><td><p>15</p></td><td><p>LIMEIRA DO OESTE</p></td></tr><tr><td><p>16</p></td><td><p>PERDIZES</p></td></tr><tr><td><p>17</p></td><td><p>PIRAJUBA</p></td></tr><tr><td><p>18</p></td><td><p>PLANURA</p></td></tr><tr><td><p>19</p></td><td><p>PRATINHA</p></td></tr><tr><td><p>20</p></td><td><p>SACRAMENTO</p></td></tr><tr><td><p>21</p></td><td><p>SÃO FRANCISCO DE SALES</p></td></tr><tr><td><p>22</p></td><td><p>TAPIRA</p></td></tr><tr><td><p>23</p></td><td><p>UBERABA</p></td></tr><tr><td><p>24</p></td><td><p>UNIÃO DE MINAS</p></td></tr><tr><td><p>25</p></td><td><p>VERÍSSIMO</p></td></tr></table>
+| 1 | ÁGUA COMPRIDA |
+| --- | --- |
+| 2 | ARAXÁ |
+| 3 | CAMPO FLORIDO |
+| 4 | CAMPOS ALTOS |
+| 5 | CARNEIRINHO |
+| 6 | COMENDADOR GOMES |
+| 7 | CONCEIÇÃO DAS ALAGOAS |
+| 8 | CONQUISTA |
+| 9 | DELTA |
+| 10 | FRONTEIRA |
+| 11 | FRUTAL |
+| 12 | IBIÁ |
+| 13 | ITAPAGIPE |
+| 14 | ITURAMA |
+| 15 | LIMEIRA DO OESTE |
+| 16 | PERDIZES |
+| 17 | PIRAJUBA |
+| 18 | PLANURA |
+| 19 | PRATINHA |
+| 20 | SACRAMENTO |
+| 21 | SÃO FRANCISCO DE SALES |
+| 22 | TAPIRA |
+| 23 | UBERABA |
+| 24 | UNIÃO DE MINAS |
+| 25 | VERÍSSIMO |
 
 17.UBERLÂNDIA
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ARAGUARI</p></td></tr><tr><td><p>2</p></td><td><p>ARAPORÃ</p></td></tr><tr><td><p>3</p></td><td><p>CACHOEIRA DOURADA</p></td></tr><tr><td><p>4</p></td><td><p>CAMPINA VERDE</p></td></tr><tr><td><p>5</p></td><td><p>CANÁPOLIS</p></td></tr><tr><td><p>6</p></td><td><p>CAPINÓPOLIS</p></td></tr><tr><td><p>7</p></td><td><p>CASCALHO RICO</p></td></tr><tr><td><p>8</p></td><td><p>CENTRALINA</p></td></tr><tr><td><p>9</p></td><td><p>DOURADOQUARA</p></td></tr><tr><td><p>10</p></td><td><p>ESTRELA DO SUL</p></td></tr><tr><td><p>11</p></td><td><p>GRUPIARA</p></td></tr><tr><td><p>12</p></td><td><p>GURINHATÃ</p></td></tr><tr><td><p>13</p></td><td><p>INDIANÓPOLIS</p></td></tr><tr><td><p>14</p></td><td><p>IPIAÇU</p></td></tr><tr><td><p>15</p></td><td><p>IRAÍ DE MINAS</p></td></tr><tr><td><p>16</p></td><td><p>ITUIUTABA</p></td></tr><tr><td><p>17</p></td><td><p>MONTE ALEGRE DE MINAS</p></td></tr><tr><td><p>18</p></td><td><p>MONTE CARMELO</p></td></tr><tr><td><p>19</p></td><td><p>NOVA PONTE</p></td></tr><tr><td><p>20</p></td><td><p>PEDRINOPOLIS</p></td></tr><tr><td><p>21</p></td><td><p>PRATA</p></td></tr><tr><td><p>22</p></td><td><p>ROMARIA</p></td></tr><tr><td><p>23</p></td><td><p>SANTA JULIANA</p></td></tr><tr><td><p>24</p></td><td><p>SANTA VITÓRIA</p></td></tr><tr><td><p>25</p></td><td><p>TUPACIGUARA</p></td></tr><tr><td><p>26</p></td><td><p>UBERLÂNDIA</p></td></tr></table>
+| 1 | ARAGUARI |
+| --- | --- |
+| 2 | ARAPORÃ |
+| 3 | CACHOEIRA DOURADA |
+| 4 | CAMPINA VERDE |
+| 5 | CANÁPOLIS |
+| 6 | CAPINÓPOLIS |
+| 7 | CASCALHO RICO |
+| 8 | CENTRALINA |
+| 9 | DOURADOQUARA |
+| 10 | ESTRELA DO SUL |
+| 11 | GRUPIARA |
+| 12 | GURINHATÃ |
+| 13 | INDIANÓPOLIS |
+| 14 | IPIAÇU |
+| 15 | IRAÍ DE MINAS |
+| 16 | ITUIUTABA |
+| 17 | MONTE ALEGRE DE MINAS |
+| 18 | MONTE CARMELO |
+| 19 | NOVA PONTE |
+| 20 | PEDRINOPOLIS |
+| 21 | PRATA |
+| 22 | ROMARIA |
+| 23 | SANTA JULIANA |
+| 24 | SANTA VITÓRIA |
+| 25 | TUPACIGUARA |
+| 26 | UBERLÂNDIA |
 
 18.VARGINHA
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>AGUANIL</p></td></tr><tr><td><p>2</p></td><td><p>AIURUOCA</p></td></tr><tr><td><p>3</p></td><td><p>ALAGOA</p></td></tr><tr><td><p>4</p></td><td><p>ALFENAS</p></td></tr><tr><td><p>5</p></td><td><p>AREADO</p></td></tr><tr><td><p>6</p></td><td><p>BAEPENDI</p></td></tr><tr><td><p>7</p></td><td><p>BOA ESPERANCA</p></td></tr><tr><td><p>8</p></td><td><p>BOM SUCESSO</p></td></tr><tr><td><p>9</p></td><td><p>CAMBUQUIRA</p></td></tr><tr><td><p>10</p></td><td><p>CAMPANHA</p></td></tr><tr><td><p>11</p></td><td><p>CAMPO BELO</p></td></tr><tr><td><p>12</p></td><td><p>CAMPO DO MEIO</p></td></tr><tr><td><p>13</p></td><td><p>CAMPOS GERAIS</p></td></tr><tr><td><p>14</p></td><td><p>CANA VERDE</p></td></tr><tr><td><p>15</p></td><td><p>CARMO DA CACHOEIRA</p></td></tr><tr><td><p>16</p></td><td><p>CARRANCAS</p></td></tr><tr><td><p>17</p></td><td><p>CAXAMBU</p></td></tr><tr><td><p>18</p></td><td><p>CONCEIÇÃO DO RIO VERDE</p></td></tr><tr><td><p>19</p></td><td><p>COQUEIRAL</p></td></tr><tr><td><p>20</p></td><td><p>CORDISLÂNDIA</p></td></tr><tr><td><p>21</p></td><td><p>CRISTAIS</p></td></tr><tr><td><p>22</p></td><td><p>CRUZÍLIA</p></td></tr><tr><td><p>23</p></td><td><p>ELÓI MENDES</p></td></tr><tr><td><p>24</p></td><td><p>FAMA</p></td></tr><tr><td><p>25</p></td><td><p>GUAPÉ</p></td></tr><tr><td><p>26</p></td><td><p>IBITURUNA</p></td></tr><tr><td><p>27</p></td><td><p>IJACI</p></td></tr><tr><td><p>28</p></td><td><p>ILICÍNEA</p></td></tr><tr><td><p>29</p></td><td><p>INGAÍ</p></td></tr><tr><td><p>30</p></td><td><p>ITITINGA</p></td></tr><tr><td><p>31</p></td><td><p>ITUMIRIM</p></td></tr><tr><td><p>32</p></td><td><p>LAVRAS</p></td></tr><tr><td><p>33</p></td><td><p>LUMINÁRIAS</p></td></tr><tr><td><p>34</p></td><td><p>MINDURI</p></td></tr><tr><td><p>35</p></td><td><p>MONSENHOR PAULO</p></td></tr><tr><td><p>36</p></td><td><p>NAZARENO</p></td></tr><tr><td><p>37</p></td><td><p>NEPOMUCENO</p></td></tr><tr><td><p>38</p></td><td><p>PARAGUAÇU</p></td></tr><tr><td><p>39</p></td><td><p>PERDÕES</p></td></tr><tr><td><p>40</p></td><td><p>RIBEIRÃO VERMELHO</p></td></tr><tr><td><p>41</p></td><td><p>SANTANA DA VARGEM</p></td></tr><tr><td><p>42</p></td><td><p>SANTANA DO JACARÉ</p></td></tr><tr><td><p>43</p></td><td><p>SANTO ANTONIO DO AMPARO</p></td></tr><tr><td><p>44</p></td><td><p>SÃO BENTO ABADE</p></td></tr><tr><td><p>45</p></td><td><p>SÃO GONÇALO DO SAPUCAÍ</p></td></tr><tr><td><p>46</p></td><td><p>SÃO TOMÉ DAS LETRAS</p></td></tr><tr><td><p>47</p></td><td><p>SÃO VICENTE DEMINAS</p></td></tr><tr><td><p>48</p></td><td><p>SERITINGA</p></td></tr><tr><td><p>49</p></td><td><p>SOLEDADE DE MINAS</p></td></tr><tr><td><p>50</p></td><td><p>TRÊS CORAÇÕES</p></td></tr><tr><td><p>51</p></td><td><p>TRÊS PONTAS</p></td></tr><tr><td><p>52</p></td><td><p>VARGINHA</p></td></tr></table>
+| 1 | AGUANIL |
+| --- | --- |
+| 2 | AIURUOCA |
+| 3 | ALAGOA |
+| 4 | ALFENAS |
+| 5 | AREADO |
+| 6 | BAEPENDI |
+| 7 | BOA ESPERANCA |
+| 8 | BOM SUCESSO |
+| 9 | CAMBUQUIRA |
+| 10 | CAMPANHA |
+| 11 | CAMPO BELO |
+| 12 | CAMPO DO MEIO |
+| 13 | CAMPOS GERAIS |
+| 14 | CANA VERDE |
+| 15 | CARMO DA CACHOEIRA |
+| 16 | CARRANCAS |
+| 17 | CAXAMBU |
+| 18 | CONCEIÇÃO DO RIO VERDE |
+| 19 | COQUEIRAL |
+| 20 | CORDISLÂNDIA |
+| 21 | CRISTAIS |
+| 22 | CRUZÍLIA |
+| 23 | ELÓI MENDES |
+| 24 | FAMA |
+| 25 | GUAPÉ |
+| 26 | IBITURUNA |
+| 27 | IJACI |
+| 28 | ILICÍNEA |
+| 29 | INGAÍ |
+| 30 | ITITINGA |
+| 31 | ITUMIRIM |
+| 32 | LAVRAS |
+| 33 | LUMINÁRIAS |
+| 34 | MINDURI |
+| 35 | MONSENHOR PAULO |
+| 36 | NAZARENO |
+| 37 | NEPOMUCENO |
+| 38 | PARAGUAÇU |
+| 39 | PERDÕES |
+| 40 | RIBEIRÃO VERMELHO |
+| 41 | SANTANA DA VARGEM |
+| 42 | SANTANA DO JACARÉ |
+| 43 | SANTO ANTONIO DO AMPARO |
+| 44 | SÃO BENTO ABADE |
+| 45 | SÃO GONÇALO DO SAPUCAÍ |
+| 46 | SÃO TOMÉ DAS LETRAS |
+| 47 | SÃO VICENTE DEMINAS |
+| 48 | SERITINGA |
+| 49 | SOLEDADE DE MINAS |
+| 50 | TRÊS CORAÇÕES |
+| 51 | TRÊS PONTAS |
+| 52 | VARGINHA |

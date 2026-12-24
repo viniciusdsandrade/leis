@@ -33,11 +33,18 @@ CONSIDERANDO a deliberação em Reunião Plenária do CREF13/BA realizada em 06 
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$4.016.937,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 13ª REGIÃO/BAHIA</p></td>      <td rowspan="1" colspan="1"><p>R$3.550.511,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$216.425,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>R$4.016.937,05</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1.01 | RECEITA CORRENTE | R$4.016.937,05 |
+| --- | --- | --- |
+| 6.2.1.1.01.01 | RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 13ª REGIÃO/BAHIA | R$3.550.511,92 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$216.425,12 |
+| TOTAL DA RECEITA | R$4.016.937,05 |  |
 
 **Art. 3º.** As despesas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$3.991.937,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DAS DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$4.016.937,05</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$3.991.937,05 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESAS DE CAPITAL | R$25.000,00 |
+| TOTAL DAS DESPESAS | R$4.016.937,05 |  |
 
 **Art. 4º.** Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal nº4.230/64, será exigida, obrigatoriamente, a indicação de fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares até o limite de 50% (cinquenta por cento) do total deste orçamento.
 

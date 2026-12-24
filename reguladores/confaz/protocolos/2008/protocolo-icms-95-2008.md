@@ -186,4 +186,32 @@ III – na hipótese de utilização de margem de valor adicionado para determin
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Descrição</p> </td> <td> <p>Código NCM</p> </td> </tr><tr><td colspan="3"> <p>Item I revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Soros e vacinas, exceto para uso veterinário</p> </td> <td> <p>3002</p> </td> </tr><tr><td colspan="3"> <p>Item II revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Medicamentos, exceto para uso veterinário</p> </td> <td> <p>3003 e 3004</p> </td> </tr><tr><td colspan="3"> <p>Item III revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</p> </td> <td> <p>3005</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Mamadeiras de borracha vulcanizada, vidro e plástico</p> </td> <td> <p>4014.90.90</p> <p>7013.3</p> <p>39.24.10.00</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Chupetas e bicos para mamadeiras e chupetas</p> </td> <td> <p>4014.90.90</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Absorventes higiênicos, de uso interno ou externo</p> </td> <td> <p>5601.10.00</p> <p>4818.40</p> </td> </tr><tr><td colspan="3"> <p>Item VII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Preservativos</p> </td> <td> <p>4014.10.00</p> </td> </tr><tr><td colspan="3"> <p>Item VIII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Seringas</p> </td> <td> <p>9018.31</p> </td> </tr><tr><td colspan="3"> <p>Item IX revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Agulhas para seringas</p> </td> <td> <p>9018.32.1</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>Pastas dentifrícias</p> </td> <td> <p>3306.10.00</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Escovas dentifrícias</p> </td> <td> <p>9603.21.00</p> </td> </tr><tr><td colspan="3"> <p>Item XII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>Provitaminas e vitaminas</p> </td> <td> <p>2936</p> </td> </tr><tr><td colspan="3"> <p>Item XIII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Contraceptivos (dispositivos intra-uterinos – DIU)</p> </td> <td> <p>9018.90.9</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>Fio dental / fita dental</p> </td> <td> <p>3306.20.00</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>Preparação para higiene bucal e dentária</p> </td> <td> <p>3306.90.00</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>Fraldas descartáveis ou não</p> </td> <td> <p>4818.40.10</p> <p>5601.10.00</p> <p>6111</p> <p>6209</p> </td> </tr><tr><td colspan="3"> <p>Item XVII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Preparações químicas contraceptivas à base de hormônios ou de espermicidas</p> </td> <td> <p>3006.60</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>Descrição</td><td>Código NCM</td></tr>
+<tr><td colspan="3">Item I revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>I</td><td>Soros e vacinas, exceto para uso veterinário</td><td>3002</td></tr>
+<tr><td colspan="3">Item II revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>II</td><td>Medicamentos, exceto para uso veterinário</td><td>3003 e 3004</td></tr>
+<tr><td colspan="3">Item III revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>III</td><td>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td>3005</td></tr>
+<tr><td>IV</td><td>Mamadeiras de borracha vulcanizada, vidro e plástico</td><td>4014.90.90<br>7013.3<br>39.24.10.00</td></tr>
+<tr><td>V</td><td>Chupetas e bicos para mamadeiras e chupetas</td><td>4014.90.90</td></tr>
+<tr><td>VI</td><td>Absorventes higiênicos, de uso interno ou externo</td><td>5601.10.00<br>4818.40</td></tr>
+<tr><td colspan="3">Item VII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>VII</td><td>Preservativos</td><td>4014.10.00</td></tr>
+<tr><td colspan="3">Item VIII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>VIII</td><td>Seringas</td><td>9018.31</td></tr>
+<tr><td colspan="3">Item IX revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>IX</td><td>Agulhas para seringas</td><td>9018.32.1</td></tr>
+<tr><td>X</td><td>Pastas dentifrícias</td><td>3306.10.00</td></tr>
+<tr><td>XI</td><td>Escovas dentifrícias</td><td>9603.21.00</td></tr>
+<tr><td colspan="3">Item XII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>XII</td><td>Provitaminas e vitaminas</td><td>2936</td></tr>
+<tr><td colspan="3">Item XIII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>XIII</td><td>Contraceptivos (dispositivos intra-uterinos – DIU)</td><td>9018.90.9</td></tr>
+<tr><td>XIV</td><td>Fio dental / fita dental</td><td>3306.20.00</td></tr>
+<tr><td>XV</td><td>Preparação para higiene bucal e dentária</td><td>3306.90.00</td></tr>
+<tr><td>XVI</td><td>Fraldas descartáveis ou não</td><td>4818.40.10<br>5601.10.00<br>6111<br>6209</td></tr>
+<tr><td colspan="3">Item XVII revogado pelo Prot. ICMS 73/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>XVII</td><td>Preparações químicas contraceptivas à base de hormônios ou de espermicidas</td><td>3006.60</td></tr>
+</table>

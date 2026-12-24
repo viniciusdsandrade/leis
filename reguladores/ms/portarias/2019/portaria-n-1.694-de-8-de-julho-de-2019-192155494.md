@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>SIPAR</p></td><td><p>VALOR ANUAL DE RENOVAÇÃO R$</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>MA</p></td><td><p>São João dos Patos</p></td><td><p>211110</p></td><td><p>6992021</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.211552/2012-14</p></td><td><p>840.000,00</p></td><td><p>Estadual</p></td><td><p>54453</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | CUSTEIO | CÓDIGO DE INCENTIVO | SIPAR | VALOR ANUAL DE RENOVAÇÃO R$ | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | São João dos Patos | 211110 | 6992021 | Opção III | 82.01 | 25000.211552/2012-14 | 840.000,00 | Estadual | 54453 |

@@ -35,10 +35,152 @@ Ten Brig Ar JEFERSON DOMINGUES DE FREITAS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>AERÓDROMOS PÚBLICOS NACIONAIS CLASSIFICADOS</p></td></tr><tr><td><p>I - CLASSE A</p></td></tr><tr><td><p>Localidade</p></td><td><p>Sigla</p></td><td><p>Nome</p></td></tr><tr><td><p>BELÉM (PA)</p></td><td><p>SBBE</p></td><td><p>AEROPORTO INTERNACIONAL DE BELÉM / VAL-DE-CANS / JÚLIO CÉZAR RIBEIRO</p></td></tr><tr><td><p>BELO HORIZONTE (MG)</p></td><td><p>SBCF</p></td><td><p>AEROPORTO INTERNACIONAL TANCREDO NEVES / BELO HORIZONTE / CONFINS</p></td></tr><tr><td><p>BRASÍLIA (DF)</p></td><td><p>SBBR</p></td><td><p>AEROPORTO INTERNACIONAL PRESIDENTE JUSCELINO KUBITSCHEK</p></td></tr><tr><td><p>CAMPINAS (SP)</p></td><td><p>SBKP</p></td><td><p>AEROPORTO INTERNACIONAL DE VIRACOPOS</p></td></tr><tr><td><p>CURITIBA (PR)</p></td><td><p>SBCT</p></td><td><p>AEROPORTO INTERNACIONAL AFONSO PENA</p></td></tr><tr><td><p>FLORIANÓPOLIS (SC)</p></td><td><p>SBFL</p></td><td><p>AEROPORTO INTERNACIONAL HERCÍLIO LUZ</p></td></tr><tr><td><p>GUARULHOS (SP)</p></td><td><p>SBGR</p></td><td><p>AEROPORTO INTERNACIONAL GOVERNADOR ANDRÉ FRANCO MONTORO</p></td></tr><tr><td><p>MANAUS (AM)</p></td><td><p>SBEG</p></td><td><p>AEROPORTO INTERNACIONAL EDUARDO GOMES</p></td></tr><tr><td><p>NATAL (RN)</p></td><td><p>SBNT</p></td><td><p>AEROPORTO INTERNACIONAL AUGUSTO SEVERO</p></td></tr><tr><td><p>PORTO ALEGRE (RS)</p></td><td><p>SBPA</p></td><td><p>AEROPORTO INTERNACIONAL SALGADO FILHO</p></td></tr><tr><td><p>RIO DE JANEIRO (RJ)</p></td><td><p>SBGL</p></td><td><p>AEROPORTO INTERNACIONAL DO RIO DE JANEIRO / GALEÃO / ANTÔNIO CARLOS JOBIM</p></td></tr><tr><td><p>SANTA MARIA (RS)</p></td><td><p>SBSM</p></td><td><p>AEROPORTO DE SANTA MARIA</p></td></tr><tr><td><p>SÃO PAULO (SP)</p></td><td><p>SBSP</p></td><td><p>AEROPORTO DE CONGONHAS</p></td></tr><tr><td><p>II - CLASSE B</p></td></tr><tr><td><p>Localidade</p></td><td><p>Sigla</p></td><td><p>Nome</p></td></tr><tr><td><p>BELO HORIZONTE (MG)</p></td><td><p>SBBH</p></td><td><p>AEROPORTO DA PAMPULHA / CARLOS DRUMMOND DE ANDRADE</p></td></tr><tr><td><p>BOA VISTA (RR)</p></td><td><p>SBBV</p></td><td><p>AEROPORTO INTERNACIONAL DE BOA VISTA / ATLAS BRASIL CANTANHEDE</p></td></tr><tr><td><p>CAMPO GRANDE (MS)</p></td><td><p>SBCG</p></td><td><p>AEROPORTO INTERNACIONAL DE CAMPO GRANDE</p></td></tr><tr><td><p>CUIABÁ (MT)</p></td><td><p>SBCY</p></td><td><p>AEROPORTO INTERNACIONAL MARECHAL RONDON</p></td></tr><tr><td><p>CURITIBA (PR)</p></td><td><p>SBBI</p></td><td><p>AEROPORTO DE BACACHERI</p></td></tr><tr><td><p>FORTALEZA (CE)</p></td><td><p>SBFZ</p></td><td><p>AEROPORTO INTERNACIONAL PINTO MARTINS</p></td></tr></table>
+| AERÓDROMOS PÚBLICOS NACIONAIS CLASSIFICADOS |  |  |
+| --- | --- | --- |
+| I - CLASSE A |  |  |
+| Localidade | Sigla | Nome |
+| BELÉM (PA) | SBBE | AEROPORTO INTERNACIONAL DE BELÉM / VAL-DE-CANS / JÚLIO CÉZAR RIBEIRO |
+| BELO HORIZONTE (MG) | SBCF | AEROPORTO INTERNACIONAL TANCREDO NEVES / BELO HORIZONTE / CONFINS |
+| BRASÍLIA (DF) | SBBR | AEROPORTO INTERNACIONAL PRESIDENTE JUSCELINO KUBITSCHEK |
+| CAMPINAS (SP) | SBKP | AEROPORTO INTERNACIONAL DE VIRACOPOS |
+| CURITIBA (PR) | SBCT | AEROPORTO INTERNACIONAL AFONSO PENA |
+| FLORIANÓPOLIS (SC) | SBFL | AEROPORTO INTERNACIONAL HERCÍLIO LUZ |
+| GUARULHOS (SP) | SBGR | AEROPORTO INTERNACIONAL GOVERNADOR ANDRÉ FRANCO MONTORO |
+| MANAUS (AM) | SBEG | AEROPORTO INTERNACIONAL EDUARDO GOMES |
+| NATAL (RN) | SBNT | AEROPORTO INTERNACIONAL AUGUSTO SEVERO |
+| PORTO ALEGRE (RS) | SBPA | AEROPORTO INTERNACIONAL SALGADO FILHO |
+| RIO DE JANEIRO (RJ) | SBGL | AEROPORTO INTERNACIONAL DO RIO DE JANEIRO / GALEÃO / ANTÔNIO CARLOS JOBIM |
+| SANTA MARIA (RS) | SBSM | AEROPORTO DE SANTA MARIA |
+| SÃO PAULO (SP) | SBSP | AEROPORTO DE CONGONHAS |
+| II - CLASSE B |  |  |
+| Localidade | Sigla | Nome |
+| BELO HORIZONTE (MG) | SBBH | AEROPORTO DA PAMPULHA / CARLOS DRUMMOND DE ANDRADE |
+| BOA VISTA (RR) | SBBV | AEROPORTO INTERNACIONAL DE BOA VISTA / ATLAS BRASIL CANTANHEDE |
+| CAMPO GRANDE (MS) | SBCG | AEROPORTO INTERNACIONAL DE CAMPO GRANDE |
+| CUIABÁ (MT) | SBCY | AEROPORTO INTERNACIONAL MARECHAL RONDON |
+| CURITIBA (PR) | SBBI | AEROPORTO DE BACACHERI |
+| FORTALEZA (CE) | SBFZ | AEROPORTO INTERNACIONAL PINTO MARTINS |
 
-<table><tr></tr><tr><td><p>II - CLASSE B</p></td></tr><tr><td><p>FOZ DO IGUAÇU (PR)</p></td><td><p>SBFI</p></td><td><p>AEROPORTO INTERNACIONAL DE FOZ DO IGUAÇU / CATARATAS</p></td></tr><tr><td><p>GOIÂNIA (GO)</p></td><td><p>SBGO</p></td><td><p>AEROPORTO DE SANTA GENOVEVA</p></td></tr><tr><td><p>JOINVILLE (SC)</p></td><td><p>SBJV</p></td><td><p>AEROPORTO LAURO CARNEIRO DE LOYOLA</p></td></tr><tr><td><p>MACAÉ (RJ)</p></td><td><p>SBME</p></td><td><p>AEROPORTO DE MACAÉ</p></td></tr><tr><td><p>MACEIÓ (AL)</p></td><td><p>SBMO</p></td><td><p>AEROPORTO ZUMBI DOS PALMARES</p></td></tr><tr><td><p>PORTO VELHO (RO)</p></td><td><p>SBPV</p></td><td><p>AEROPORTO GOVERNADOR JORGE TEIXEIRA DE OLIVEIRA</p></td></tr><tr><td><p>RECIFE (PE)</p></td><td><p>SBRF</p></td><td><p>AEROPORTO DE GUARARAPES / GILBERTO FREYRE</p></td></tr><tr><td><p>RIBEIRÃO PRETO (SP)</p></td><td><p>SBRP</p></td><td><p>AEROPORTO LEITE LOPES</p></td></tr><tr><td><p>RIO BRANCO (AC)</p></td><td><p>SBRB</p></td><td><p>AEROPORTO PLÁCIDO DE CASTRO</p></td></tr><tr><td><p>RIO DE JANEIRO (RJ)</p></td><td><p>SBRJ</p></td><td><p>AEROPORTO SANTOS DUMONT</p></td></tr><tr><td><p>SALVADOR (BA)</p></td><td><p>SBSV</p></td><td><p>AEROPORTO DEPUTADO LUÍS EDUARDO MAGALHÃES</p></td></tr><tr><td><p>SANTARÉM (PA)</p></td><td><p>SBSN</p></td><td><p>AEROPORTO INTERNACIONAL MAESTRO WILSON FONSECA</p></td></tr><tr><td><p>SÃO JOSÉ DOS CAMPOS (SP)</p></td><td><p>SBSJ</p></td><td><p>AEROPORTO PROFESSOR URBANO ERNESTO STUMPF</p></td></tr><tr><td><p>SÃO LUÍS (MA)</p></td><td><p>SBSL</p></td><td><p>AEROPORTO INTERNACIONAL MARECHAL CUNHA MACHADO</p></td></tr><tr><td><p>UBERLÂNDIA (MG)</p></td><td><p>SBUL</p></td><td><p>AEROPORTO TEN CEL AV CÉSAR BOMBONATO</p></td></tr><tr><td><p>VITÓRIA (ES)</p></td><td><p>SBVT</p></td><td><p>AEROPORTO EURICO DE AGUIAR SALLES</p></td></tr><tr><td><p>III - CLASSE C</p></td></tr><tr><td><p>BELÉM (PA)</p></td><td><p>SBJC</p></td><td><p>AEROPORTO BRIGADEIRO PROTÁSIO DE OLIVEIRA</p></td></tr><tr><td><p>JOÃO PESSOA (PB)</p></td><td><p>SBJP</p></td><td><p>AEROPORTO PRESIDENTE CASTRO PINTO</p></td></tr><tr><td><p>JUNDIAÍ (SP)</p></td><td><p>SBJD</p></td><td><p>AEROPORTO COMANDANTE ROLIM ADOLFO AMARO</p></td></tr><tr><td><p>LONDRINA (PR)</p></td><td><p>SBLO</p></td><td><p>AEROPORTO GOVERNADOR JOSÉ RICHA</p></td></tr><tr><td><p>MACAPÁ (AP)</p></td><td><p>SBMQ</p></td><td><p>AEROPORTO INTERNACIONAL DE MACAPÁ / ALBERTO ALCOLUMBRE</p></td></tr><tr><td><p>NAVEGANTES (SC)</p></td><td><p>SBNF</p></td><td><p>AEROPORTO MINISTRO VICTOR KONDER</p></td></tr><tr><td><p>PALMAS (TO)</p></td><td><p>SBPJ</p></td><td><p>AEROPORTO BRIGADEIRO LYSIAS RODRIGUES</p></td></tr><tr><td><p>PRESIDENTE PRUDENTE (SP)</p></td><td><p>SBDN</p></td><td><p>AEROPORTO DE PRESIDENTE PRUDENTE</p></td></tr><tr><td><p>RIO DE JANEIRO (RJ)</p></td><td><p>SBJR</p></td><td><p>AEROPORTO DE JACAREPAGUÁ / ROBERTO MARINHO</p></td></tr><tr><td><p>SÃO PAULO (SP)</p></td><td><p>SBMT</p></td><td><p>AEROPORTO DE CAMPO DE MARTE</p></td></tr><tr><td><p>III - CLASSE C</p></td></tr><tr><td><p>TERESINA (PI)</p></td><td><p>SBTE</p></td><td><p>AEROPORTO SENADOR PETRÔNIO PORTELLA</p></td></tr><tr><td><p>IV - CLASSE D</p></td></tr><tr><td><p>ARACAJU (SE)</p></td><td><p>SBAR</p></td><td><p>AEROPORTO DE ARACAJU / SANTA MARIA</p></td></tr><tr><td><p>ARARAQUARA (SP)</p></td><td><p>SBAQ</p></td><td><p>AEROPORTO BARTOLOMEU DE GUSMÃO</p></td></tr><tr><td><p>ARAXÁ (MG)</p></td><td><p>SBAX</p></td><td><p>AEROPORTO ROMEU ZEMA</p></td></tr><tr><td><p>BAURU (SP)</p></td><td><p>SBBU</p></td><td><p>AEROPORTO DE BAURU</p></td></tr><tr><td><p>BAURU - AREALVA (SP)</p></td><td><p>SBAE</p></td><td><p>AEROPORTO DE BAURU / AREALVA</p></td></tr><tr><td><p>CABO FRIO (RJ)</p></td><td><p>SBCB</p></td><td><p>AEROPORTO DE CABO FRIO</p></td></tr><tr><td><p>CAMPOS DOS GOYTACAZES (RJ)</p></td><td><p>SBCP</p></td><td><p>AEROPORTO BARTOLOMEU LISANDRO</p></td></tr><tr><td><p>CAXIAS DO SUL (RS)</p></td><td><p>SBCX</p></td><td><p>AEROPORTO CAMPO DOS BUGRES</p></td></tr><tr><td><p>CORUMBÁ (MS)</p></td><td><p>SBCR</p></td><td><p>AEROPORTO INTERNACIONAL DE CORUMBÁ</p></td></tr><tr><td><p>GUARATINGUETÁ (SP)</p></td><td><p>SBGW</p></td><td><p>AEROPORTO DE GUARATINGUETÁ</p></td></tr><tr><td><p>ILHÉUS (BA)</p></td><td><p>SBIL</p></td><td><p>AEROPORTO JORGE AMADO</p></td></tr><tr><td><p>MARABÁ (PA)</p></td><td><p>SBMA</p></td><td><p>AEROPORTO JOÃO CORRÊA DA ROCHA</p></td></tr></table>
+| II - CLASSE B |  |  |
+| --- | --- | --- |
+| FOZ DO IGUAÇU (PR) | SBFI | AEROPORTO INTERNACIONAL DE FOZ DO IGUAÇU / CATARATAS |
+| GOIÂNIA (GO) | SBGO | AEROPORTO DE SANTA GENOVEVA |
+| JOINVILLE (SC) | SBJV | AEROPORTO LAURO CARNEIRO DE LOYOLA |
+| MACAÉ (RJ) | SBME | AEROPORTO DE MACAÉ |
+| MACEIÓ (AL) | SBMO | AEROPORTO ZUMBI DOS PALMARES |
+| PORTO VELHO (RO) | SBPV | AEROPORTO GOVERNADOR JORGE TEIXEIRA DE OLIVEIRA |
+| RECIFE (PE) | SBRF | AEROPORTO DE GUARARAPES / GILBERTO FREYRE |
+| RIBEIRÃO PRETO (SP) | SBRP | AEROPORTO LEITE LOPES |
+| RIO BRANCO (AC) | SBRB | AEROPORTO PLÁCIDO DE CASTRO |
+| RIO DE JANEIRO (RJ) | SBRJ | AEROPORTO SANTOS DUMONT |
+| SALVADOR (BA) | SBSV | AEROPORTO DEPUTADO LUÍS EDUARDO MAGALHÃES |
+| SANTARÉM (PA) | SBSN | AEROPORTO INTERNACIONAL MAESTRO WILSON FONSECA |
+| SÃO JOSÉ DOS CAMPOS (SP) | SBSJ | AEROPORTO PROFESSOR URBANO ERNESTO STUMPF |
+| SÃO LUÍS (MA) | SBSL | AEROPORTO INTERNACIONAL MARECHAL CUNHA MACHADO |
+| UBERLÂNDIA (MG) | SBUL | AEROPORTO TEN CEL AV CÉSAR BOMBONATO |
+| VITÓRIA (ES) | SBVT | AEROPORTO EURICO DE AGUIAR SALLES |
+| III - CLASSE C |  |  |
+| BELÉM (PA) | SBJC | AEROPORTO BRIGADEIRO PROTÁSIO DE OLIVEIRA |
+| JOÃO PESSOA (PB) | SBJP | AEROPORTO PRESIDENTE CASTRO PINTO |
+| JUNDIAÍ (SP) | SBJD | AEROPORTO COMANDANTE ROLIM ADOLFO AMARO |
+| LONDRINA (PR) | SBLO | AEROPORTO GOVERNADOR JOSÉ RICHA |
+| MACAPÁ (AP) | SBMQ | AEROPORTO INTERNACIONAL DE MACAPÁ / ALBERTO ALCOLUMBRE |
+| NAVEGANTES (SC) | SBNF | AEROPORTO MINISTRO VICTOR KONDER |
+| PALMAS (TO) | SBPJ | AEROPORTO BRIGADEIRO LYSIAS RODRIGUES |
+| PRESIDENTE PRUDENTE (SP) | SBDN | AEROPORTO DE PRESIDENTE PRUDENTE |
+| RIO DE JANEIRO (RJ) | SBJR | AEROPORTO DE JACAREPAGUÁ / ROBERTO MARINHO |
+| SÃO PAULO (SP) | SBMT | AEROPORTO DE CAMPO DE MARTE |
+| III - CLASSE C |  |  |
+| TERESINA (PI) | SBTE | AEROPORTO SENADOR PETRÔNIO PORTELLA |
+| IV - CLASSE D |  |  |
+| ARACAJU (SE) | SBAR | AEROPORTO DE ARACAJU / SANTA MARIA |
+| ARARAQUARA (SP) | SBAQ | AEROPORTO BARTOLOMEU DE GUSMÃO |
+| ARAXÁ (MG) | SBAX | AEROPORTO ROMEU ZEMA |
+| BAURU (SP) | SBBU | AEROPORTO DE BAURU |
+| BAURU - AREALVA (SP) | SBAE | AEROPORTO DE BAURU / AREALVA |
+| CABO FRIO (RJ) | SBCB | AEROPORTO DE CABO FRIO |
+| CAMPOS DOS GOYTACAZES (RJ) | SBCP | AEROPORTO BARTOLOMEU LISANDRO |
+| CAXIAS DO SUL (RS) | SBCX | AEROPORTO CAMPO DOS BUGRES |
+| CORUMBÁ (MS) | SBCR | AEROPORTO INTERNACIONAL DE CORUMBÁ |
+| GUARATINGUETÁ (SP) | SBGW | AEROPORTO DE GUARATINGUETÁ |
+| ILHÉUS (BA) | SBIL | AEROPORTO JORGE AMADO |
+| MARABÁ (PA) | SBMA | AEROPORTO JOÃO CORRÊA DA ROCHA |
 
-<table><tr></tr><tr><td><p>MARÍLIA (SP)</p></td><td><p>SBML</p></td><td><p>AEROPORTO DE MARÍLIA</p></td></tr><tr><td><p>MARINGÁ (PR)</p></td><td><p>SBMG</p></td><td><p>AEROPORTO SÍLVIO NAME JÚNIOR</p></td></tr><tr><td><p>PORTO SEGURO (BA)</p></td><td><p>SBPS</p></td><td><p>AEROPORTO DE PORTO SEGURO</p></td></tr><tr><td><p>TABATINGA (AM)</p></td><td><p>SBTT</p></td><td><p>AEROPORTO INTERNACIONAL DE TABATINGA</p></td></tr><tr><td><p>UBERABA (MG)</p></td><td><p>SBUR</p></td><td><p>AEROPORTO MÁRIO DE ALMEIDA FRANCO</p></td></tr><tr><td><p>URUGUAIANA (RS)</p></td><td><p>SBUG</p></td><td><p>AEROPORTO INTERNACIONAL RUBEM BERTA</p></td></tr><tr><td><p>V - CLASSE E</p></td></tr><tr><td><p>ALMEIRIM (PA)</p></td><td><p>SBMD</p></td><td><p>AEROPORTO DE MONTE DOURADO</p></td></tr><tr><td><p>ALTA FLORESTA (MT)</p></td><td><p>SBAT</p></td><td><p>AEROPORTO PILOTO OSVALDO MARQUES DIAS</p></td></tr><tr><td><p>ALTAMIRA (PA)</p></td><td><p>SBHT</p></td><td><p>AEROPORTO DE ALTAMIRA</p></td></tr><tr><td><p>ARAÇATUBA (SP)</p></td><td><p>SBAU</p></td><td><p>AEROPORTO DE ARAÇATUBA</p></td></tr><tr><td><p>BAGÉ (RS)</p></td><td><p>SBBG</p></td><td><p>AEROPORTO COMANDANTE GUSTAVO KRAEMER</p></td></tr><tr><td><p>BARBACENA (MG)</p></td><td><p>SBBQ</p></td><td><p>AEROPORTO MAJ BRIG DOORGAL BORGES</p></td></tr><tr><td><p>BARRA DO GARÇAS (MT)</p></td><td><p>SBBW</p></td><td><p>AEROPORTO DE BARRA DO GARÇAS</p></td></tr><tr><td><p>V - CLASSE E</p></td></tr><tr><td><p>CALDAS NOVAS (GO)</p></td><td><p>SBCN</p></td><td><p>AEROPORTO DE CALDAS NOVAS</p></td></tr><tr><td><p>CAMPINA GRANDE (PB)</p></td><td><p>SBKG</p></td><td><p>AEROPORTO PRESIDENTE JOÃO SUASSUNA</p></td></tr><tr><td><p>CAROLINA (MA)</p></td><td><p>SBCI</p></td><td><p>AEROPORTO BRIGADEIRO LYSIAS AUGUSTO RODRIGUES</p></td></tr><tr><td><p>CASCAVEL (PR)</p></td><td><p>SBCA</p></td><td><p>AEROPORTO CORONEL ALBERTO MENDES DA SILVA</p></td></tr><tr><td><p>CHAPECÓ (SC)</p></td><td><p>SBCH</p></td><td><p>AEROPORTO SERAFIN ENOSS BERTASO</p></td></tr><tr><td><p>CONCEIÇÃO DO ARAGUAIA (PA)</p></td><td><p>SBAA</p></td><td><p>AEROPORTO DE CONCEIÇÃO DO ARAGUAIA</p></td></tr><tr><td><p>CRUZEIRO DO SUL (AC)</p></td><td><p>SBCZ</p></td><td><p>AEROPORTO INTERNACIONAL DE CRUZEIRO DO SUL</p></td></tr><tr><td><p>DOURADOS (MS)</p></td><td><p>SBDO</p></td><td><p>AEROPORTO FRANCISCO DE MATOS PEREIRA</p></td></tr><tr><td><p>FERNANDO DE NORONHA (PE)</p></td><td><p>SBFN</p></td><td><p>AEROPORTO DE FERNANDO DE NORONHA</p></td></tr><tr><td><p>GOIANÁ (MG)</p></td><td><p>SBZM</p></td><td><p>AEROPORTO PRESIDENTE ITAMAR FRANCO / ZONA DA MATA</p></td></tr><tr><td><p>GOVERNADOR VALADARES (MG)</p></td><td><p>SBGV</p></td><td><p>AEROPORTO DE GOVERNADOR VALADARES</p></td></tr><tr><td><p>GUAJARÁ-MIRIM (RO)</p></td><td><p>SBGM</p></td><td><p>AEROPORTO DE GUAJARÁ-MIRIM</p></td></tr><tr><td><p>IMPERATRIZ (MA)</p></td><td><p>SBIZ</p></td><td><p>AEROPORTO PREFEITO RENATO MOREIRA</p></td></tr><tr><td><p>ITACOATIARA (AM)</p></td><td><p>SBIC</p></td><td><p>AEROPORTO DE ITACOATIARA</p></td></tr><tr><td><p>ITAITUBA (PA)</p></td><td><p>SBIH</p></td><td><p>AEROPORTO DE ITAITUBA</p></td></tr><tr><td><p>JACAREACANGA (PA)</p></td><td><p>SBEK</p></td><td><p>AEROPORTO DE JACAREACANGA</p></td></tr><tr><td><p>JAGUARUNA (SC)</p></td><td><p>SBJA</p></td><td><p>AEROPORTO REGIONAL SUL HUMBERTO GHIZZO BORTOLUZZI</p></td></tr><tr><td><p>JUAZEIRO DO NORTE (CE)</p></td><td><p>SBJU</p></td><td><p>AEROPORTO ORLANDO BEZERRA DE MENEZES</p></td></tr><tr><td><p>LAGES (SC)</p></td><td><p>SBLJ</p></td><td><p>AEROPORTO DE LAGES</p></td></tr><tr><td><p>MONTES CLAROS (MG)</p></td><td><p>SBMK</p></td><td><p>AEROPORTO MÁRIO RIBEIRO</p></td></tr><tr><td><p>MOSSORÓ (RN)</p></td><td><p>SBMS</p></td><td><p>AEROPORTO DIX-SEPT ROSADO</p></td></tr><tr><td><p>OIAPOQUE (AP)</p></td><td><p>SBOI</p></td><td><p>AEROPORTO DE OIAPOQUE</p></td></tr><tr><td><p>ORIXIMINÁ (PA)</p></td><td><p>SBTB</p></td><td><p>AEROPORTO DE PORTO TROMBETAS</p></td></tr><tr><td><p>PARAUAPEBAS (PA)</p></td><td><p>SBCJ</p></td><td><p>AEROPORTO DE CARAJÁS</p></td></tr><tr><td><p>PASSO FUNDO (RS)</p></td><td><p>SBPF</p></td><td><p>AEROPORTO LAURO KURTZ</p></td></tr><tr><td><p>PATO BRANCO (PR)</p></td><td><p>SBPO</p></td><td><p>AEROPORTO MUNICIPAL DE PATO BRANCO / JUVENAL CARDOSO</p></td></tr><tr><td><p>PELOTAS (RS)</p></td><td><p>SBPK</p></td><td><p>AEROPORTO INTERNACIONAL JOÃO SIMÕES LOPES NETO</p></td></tr><tr><td><p>PETROLINA (PE)</p></td><td><p>SBPL</p></td><td><p>AEROPORTO SENADOR NILO COELHO</p></td></tr><tr><td><p>V - CLASSE E</p></td></tr><tr><td><p>POÇOS DE CALDAS (MG)</p></td><td><p>SBPC</p></td><td><p>AEROPORTO EMBAIXADOR WALTER MOREIRA SALLES</p></td></tr><tr><td><p>PONTA PORÃ (MS)</p></td><td><p>SBPP</p></td><td><p>AEROPORTO INTERNACIONAL DE PONTA PORÃ</p></td></tr><tr><td><p>SANTANA DO PARAÍSO (MG)</p></td><td><p>SBIP</p></td><td><p>AEROPORTO DE IPATINGA / USIMINAS</p></td></tr><tr><td><p>SANTO ÂNGELO (RS)</p></td><td><p>SBNM</p></td><td><p>AEROPORTO DE SANTO ÂNGELO</p></td></tr><tr><td><p>SÃO GABRIEL DA CACHOEIRA (AM)</p></td><td><p>SBUA</p></td><td><p>AEROPORTO DE SÃO GABRIEL DA CACHOEIRA</p></td></tr><tr><td><p>SÃO JOSÉ DO RIO PRETO (SP)</p></td><td><p>SBSR</p></td><td><p>AEROPORTO PROFESSOR ERIBERTO MANOEL REINO</p></td></tr><tr><td><p>SORRISO (MT)</p></td><td><p>SBSO</p></td><td><p>AEROPORTO REGIONAL ADOLINO BEDIN</p></td></tr><tr><td><p>TEFÉ (AM)</p></td><td><p>SBTF</p></td><td><p>AEROPORTO DE TEFÉ</p></td></tr><tr><td><p>TOLEDO (PR)</p></td><td><p>SBTD</p></td><td><p>AEROPORTO LUIZ DALCANALE FILHO</p></td></tr><tr><td><p>TUCURUÍ (PA)</p></td><td><p>SBTU</p></td><td><p>AEROPORTO DE TUCURUÍ</p></td></tr><tr><td><p>VARGINHA (MG)</p></td><td><p>SBVG</p></td><td><p>AEROPORTO MAJOR BRIGADEIRO TROMPOWSKY</p></td></tr><tr><td><p>VILHENA (RO)</p></td><td><p>SBVH</p></td><td><p>AEROPORTO DE VILHENA</p></td></tr><tr><td><p>VITÓRIA DA CONQUISTA (BA)</p></td><td><p>SBVC</p></td><td><p>AEROPORTO GLAUBER DE ANDRADE ROCHA</p></td></tr><tr><td><p>VI - CLASSE F</p></td></tr><tr><td><p>ARACATI (CE)</p></td><td><p>SBAC</p></td><td><p>AEROPORTO REGIONAL DE ARACATI / DRAGÃO DO MAR</p></td></tr><tr><td><p>BELO HORIZONTE (MG)</p></td><td><p>SBPR</p></td><td><p>AEROPORTO CARLOS PRATES</p></td></tr><tr><td><p>BONITO (MS)</p></td><td><p>SBDB</p></td><td><p>AEROPORTO DE BONITO</p></td></tr><tr><td><p>BRAGANÇA PAULISTA (SP)</p></td><td><p>SBBP</p></td><td><p>AEROPORTO ARTHUR SIQUEIRA</p></td></tr><tr><td><p>CRUZ (CE)</p></td><td><p>SBJE</p></td><td><p>AEROPORTO COMANDANTE ARISTON PESSOA / JERICOACOARA</p></td></tr><tr><td><p>GOIÂNIA (GO)</p></td><td><p>SBNV</p></td><td><p>AERÓDROMO NACIONAL DE AVIAÇÃO</p></td></tr><tr><td><p>JI-PARANÁ (RO)</p></td><td><p>SBJI</p></td><td><p>AEROPORTO DE JI-PARANÁ</p></td></tr><tr><td><p>LENÇÓIS (BA)</p></td><td><p>SBLE</p></td><td><p>AEROPORTO DA CHAPADA DIAMANTINA</p></td></tr><tr><td><p>MANICORÉ (AM)</p></td><td><p>SBMY</p></td><td><p>AEROPORTO DE MANICORÉ</p></td></tr><tr><td><p>MARICÁ (RJ)</p></td><td><p>SBMI</p></td><td><p>AEROPORTO DE MARICÁ</p></td></tr><tr><td><p>PARNAÍBA (PI)</p></td><td><p>SBPB</p></td><td><p>AEROPORTO PREFEITO DOUTOR JOÃO SILVA FILHO</p></td></tr><tr><td><p>PAULO AFONSO (BA)</p></td><td><p>SBUF</p></td><td><p>AEROPORTO DE PAULO AFONSO</p></td></tr><tr><td><p>PONTA GROSSA (PR)</p></td><td><p>SBPG</p></td><td><p>AEROPORTO COMANDANTE ANTÔNIO AMILTON BERALDO</p></td></tr><tr><td><p>VI - CLASSE F</p></td></tr><tr><td><p>RONDONÓPOLIS (MT)</p></td><td><p>SBRD</p></td><td><p>AEROPORTO MAESTRO MARINHO FRANCO</p></td></tr><tr><td><p>SINOP (MT)</p></td><td><p>SBSI</p></td><td><p>AEROPORTO PRESIDENTE JOÃO BATISTA FIGUEIREDO</p></td></tr><tr><td><p>TRÊS LAGOAS (MS)</p></td><td><p>SBTG</p></td><td><p>AEROPORTO DE TRÊS LAGOAS</p></td></tr></table>
+| MARÍLIA (SP) | SBML | AEROPORTO DE MARÍLIA |
+| --- | --- | --- |
+| MARINGÁ (PR) | SBMG | AEROPORTO SÍLVIO NAME JÚNIOR |
+| PORTO SEGURO (BA) | SBPS | AEROPORTO DE PORTO SEGURO |
+| TABATINGA (AM) | SBTT | AEROPORTO INTERNACIONAL DE TABATINGA |
+| UBERABA (MG) | SBUR | AEROPORTO MÁRIO DE ALMEIDA FRANCO |
+| URUGUAIANA (RS) | SBUG | AEROPORTO INTERNACIONAL RUBEM BERTA |
+| V - CLASSE E |  |  |
+| ALMEIRIM (PA) | SBMD | AEROPORTO DE MONTE DOURADO |
+| ALTA FLORESTA (MT) | SBAT | AEROPORTO PILOTO OSVALDO MARQUES DIAS |
+| ALTAMIRA (PA) | SBHT | AEROPORTO DE ALTAMIRA |
+| ARAÇATUBA (SP) | SBAU | AEROPORTO DE ARAÇATUBA |
+| BAGÉ (RS) | SBBG | AEROPORTO COMANDANTE GUSTAVO KRAEMER |
+| BARBACENA (MG) | SBBQ | AEROPORTO MAJ BRIG DOORGAL BORGES |
+| BARRA DO GARÇAS (MT) | SBBW | AEROPORTO DE BARRA DO GARÇAS |
+| V - CLASSE E |  |  |
+| CALDAS NOVAS (GO) | SBCN | AEROPORTO DE CALDAS NOVAS |
+| CAMPINA GRANDE (PB) | SBKG | AEROPORTO PRESIDENTE JOÃO SUASSUNA |
+| CAROLINA (MA) | SBCI | AEROPORTO BRIGADEIRO LYSIAS AUGUSTO RODRIGUES |
+| CASCAVEL (PR) | SBCA | AEROPORTO CORONEL ALBERTO MENDES DA SILVA |
+| CHAPECÓ (SC) | SBCH | AEROPORTO SERAFIN ENOSS BERTASO |
+| CONCEIÇÃO DO ARAGUAIA (PA) | SBAA | AEROPORTO DE CONCEIÇÃO DO ARAGUAIA |
+| CRUZEIRO DO SUL (AC) | SBCZ | AEROPORTO INTERNACIONAL DE CRUZEIRO DO SUL |
+| DOURADOS (MS) | SBDO | AEROPORTO FRANCISCO DE MATOS PEREIRA |
+| FERNANDO DE NORONHA (PE) | SBFN | AEROPORTO DE FERNANDO DE NORONHA |
+| GOIANÁ (MG) | SBZM | AEROPORTO PRESIDENTE ITAMAR FRANCO / ZONA DA MATA |
+| GOVERNADOR VALADARES (MG) | SBGV | AEROPORTO DE GOVERNADOR VALADARES |
+| GUAJARÁ-MIRIM (RO) | SBGM | AEROPORTO DE GUAJARÁ-MIRIM |
+| IMPERATRIZ (MA) | SBIZ | AEROPORTO PREFEITO RENATO MOREIRA |
+| ITACOATIARA (AM) | SBIC | AEROPORTO DE ITACOATIARA |
+| ITAITUBA (PA) | SBIH | AEROPORTO DE ITAITUBA |
+| JACAREACANGA (PA) | SBEK | AEROPORTO DE JACAREACANGA |
+| JAGUARUNA (SC) | SBJA | AEROPORTO REGIONAL SUL HUMBERTO GHIZZO BORTOLUZZI |
+| JUAZEIRO DO NORTE (CE) | SBJU | AEROPORTO ORLANDO BEZERRA DE MENEZES |
+| LAGES (SC) | SBLJ | AEROPORTO DE LAGES |
+| MONTES CLAROS (MG) | SBMK | AEROPORTO MÁRIO RIBEIRO |
+| MOSSORÓ (RN) | SBMS | AEROPORTO DIX-SEPT ROSADO |
+| OIAPOQUE (AP) | SBOI | AEROPORTO DE OIAPOQUE |
+| ORIXIMINÁ (PA) | SBTB | AEROPORTO DE PORTO TROMBETAS |
+| PARAUAPEBAS (PA) | SBCJ | AEROPORTO DE CARAJÁS |
+| PASSO FUNDO (RS) | SBPF | AEROPORTO LAURO KURTZ |
+| PATO BRANCO (PR) | SBPO | AEROPORTO MUNICIPAL DE PATO BRANCO / JUVENAL CARDOSO |
+| PELOTAS (RS) | SBPK | AEROPORTO INTERNACIONAL JOÃO SIMÕES LOPES NETO |
+| PETROLINA (PE) | SBPL | AEROPORTO SENADOR NILO COELHO |
+| V - CLASSE E |  |  |
+| POÇOS DE CALDAS (MG) | SBPC | AEROPORTO EMBAIXADOR WALTER MOREIRA SALLES |
+| PONTA PORÃ (MS) | SBPP | AEROPORTO INTERNACIONAL DE PONTA PORÃ |
+| SANTANA DO PARAÍSO (MG) | SBIP | AEROPORTO DE IPATINGA / USIMINAS |
+| SANTO ÂNGELO (RS) | SBNM | AEROPORTO DE SANTO ÂNGELO |
+| SÃO GABRIEL DA CACHOEIRA (AM) | SBUA | AEROPORTO DE SÃO GABRIEL DA CACHOEIRA |
+| SÃO JOSÉ DO RIO PRETO (SP) | SBSR | AEROPORTO PROFESSOR ERIBERTO MANOEL REINO |
+| SORRISO (MT) | SBSO | AEROPORTO REGIONAL ADOLINO BEDIN |
+| TEFÉ (AM) | SBTF | AEROPORTO DE TEFÉ |
+| TOLEDO (PR) | SBTD | AEROPORTO LUIZ DALCANALE FILHO |
+| TUCURUÍ (PA) | SBTU | AEROPORTO DE TUCURUÍ |
+| VARGINHA (MG) | SBVG | AEROPORTO MAJOR BRIGADEIRO TROMPOWSKY |
+| VILHENA (RO) | SBVH | AEROPORTO DE VILHENA |
+| VITÓRIA DA CONQUISTA (BA) | SBVC | AEROPORTO GLAUBER DE ANDRADE ROCHA |
+| VI - CLASSE F |  |  |
+| ARACATI (CE) | SBAC | AEROPORTO REGIONAL DE ARACATI / DRAGÃO DO MAR |
+| BELO HORIZONTE (MG) | SBPR | AEROPORTO CARLOS PRATES |
+| BONITO (MS) | SBDB | AEROPORTO DE BONITO |
+| BRAGANÇA PAULISTA (SP) | SBBP | AEROPORTO ARTHUR SIQUEIRA |
+| CRUZ (CE) | SBJE | AEROPORTO COMANDANTE ARISTON PESSOA / JERICOACOARA |
+| GOIÂNIA (GO) | SBNV | AERÓDROMO NACIONAL DE AVIAÇÃO |
+| JI-PARANÁ (RO) | SBJI | AEROPORTO DE JI-PARANÁ |
+| LENÇÓIS (BA) | SBLE | AEROPORTO DA CHAPADA DIAMANTINA |
+| MANICORÉ (AM) | SBMY | AEROPORTO DE MANICORÉ |
+| MARICÁ (RJ) | SBMI | AEROPORTO DE MARICÁ |
+| PARNAÍBA (PI) | SBPB | AEROPORTO PREFEITO DOUTOR JOÃO SILVA FILHO |
+| PAULO AFONSO (BA) | SBUF | AEROPORTO DE PAULO AFONSO |
+| PONTA GROSSA (PR) | SBPG | AEROPORTO COMANDANTE ANTÔNIO AMILTON BERALDO |
+| VI - CLASSE F |  |  |
+| RONDONÓPOLIS (MT) | SBRD | AEROPORTO MAESTRO MARINHO FRANCO |
+| SINOP (MT) | SBSI | AEROPORTO PRESIDENTE JOÃO BATISTA FIGUEIREDO |
+| TRÊS LAGOAS (MS) | SBTG | AEROPORTO DE TRÊS LAGOAS |
 
 Obs.: Total de 128 aeródromos classificados.

@@ -103,7 +103,15 @@ II - juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro ra
 
 **Art. 12** A anuidade de pessoa jurídica para o exercício de 2022, seja matriz, seja filial, dentro ou fora do estado, com vencimento até o dia 31 de janeiro de 2022, será cobrada de acordo com as seguintes classes de capital social:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Faixas</strong></p></td>      <td rowspan="1" colspan="1"><p>Capital social</p></td>      <td rowspan="1" colspan="1"><p>Valor da anuidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 772,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.544,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 e até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.316,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 e até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.088,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 e até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.860,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 e até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.632,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.176,00</p></td>     </tr>    </tbody>   </table>
+| **Faixas** | Capital social | Valor da anuidade |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 772,00 |
+| 2ª | Acima de R$ 50.000,00 e até R$ 200.000,00 | R$ 1.544,00 |
+| 3ª | Acima de R$ 200.000,00 e até R$ 500.000,00 | R$ 2.316,00 |
+| 4ª | Acima de R$ 500.000,00 e até R$ 1.000.000,00 | R$ 3.088,00 |
+| 5ª | Acima de R$ 1.000.000,00 e até R$ 2.000.000,00 | R$ 3.860,00 |
+| 6ª | Acima de R$ 2.000.000,00 e até R$ 10.000.000,00 | R$ 4.632,00 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 6.176,00 |
 
 **Art. 13** Fica autorizado o pedido de parcelamento da anuidade do exercício vigente em até cinco vezes, sem desconto, em apenas uma oportunidade no exercício.
 
@@ -141,7 +149,12 @@ II - juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro ra
 
 **Art. 20** Os valores das taxas de serviços a serem cobrados de pessoas físicas para o exercício de 2022, que deverão ser quitados integralmente, ficam fixados da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Incisos</p></td>      <td rowspan="1" colspan="1"><p><strong>Taxa de pessoa física</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Taxa de inscrição ou reinscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Expedição de carteira</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Expedição de cédula de identidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Análise do requerimento de inscrição no quadro de especialista ou área de atuação</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>    </tbody>   </table>
+| Incisos | **Taxa de pessoa física** | **Valor** |
+| --- | --- | --- |
+| I | Taxa de inscrição ou reinscrição | R$ 109,00 |
+| II | Expedição de carteira | R$ 109,00 |
+| III | Expedição de cédula de identidade | R$ 109,00 |
+| IV | Análise do requerimento de inscrição no quadro de especialista ou área de atuação | R$ 109,00 |
 
 **Parágrafo único.** O registro das especialidades do médico oriundo de outro Conselho Regional de Medicina ocorrerá após a conclusão de sua inscrição, em procedimento simplificado e sem cobrança de taxa.
 
@@ -149,7 +162,11 @@ II - juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro ra
 
 **Art. 21** Os valores das taxas de serviços a serem cobrados de pessoas jurídicas para o exercício de 2022, que deverão ser quitados integralmente, ficam fixados da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Incisos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Taxa de pessoa jurídica</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Taxa de inscrição ou reinscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.001,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Certificado ou renovação de certificado</p></td>      <td rowspan="1" colspan="1"><p>R$ 139,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Alteração contratual</p></td>      <td rowspan="1" colspan="1"><p>R$ 139,00</p></td>     </tr>    </tbody>   </table>
+| **Incisos** | **Taxa de pessoa jurídica** | **Valor** |
+| --- | --- | --- |
+| I | Taxa de inscrição ou reinscrição | R$ 1.001,00 |
+| II | Certificado ou renovação de certificado | R$ 139,00 |
+| III | Alteração contratual | R$ 139,00 |
 
 **§ 1º** O valor referente à taxa de Renovação de Certificado, conforme inciso II do caput deste artigo, será lançado juntamente com a anuidade devida pela pessoa jurídica, estabelecida no art. 12 desta Resolução.
 
@@ -181,7 +198,11 @@ II - a título de racionalização e economicidade na ação administrativa, com
 
 **§ 6º** Os débitos existentes em nome do optante serão consolidados na data da concessão do parcelamento, aplicando-se a tabela de redução progressiva dos encargos moratórios de acordo com o número de parcelas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Alínea</strong></p></td>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas</p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto da multa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto dos juros</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>A</strong></p></td>      <td rowspan="1" colspan="1"><p>Única</p></td>      <td rowspan="1" colspan="1"><p>100,00%</p></td>      <td rowspan="1" colspan="1"><p>50,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>2 a 6</p></td>      <td rowspan="1" colspan="1"><p>80,00%</p></td>      <td rowspan="1" colspan="1"><p>40,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>7 a 12</p></td>      <td rowspan="1" colspan="1"><p>60,00%</p></td>      <td rowspan="1" colspan="1"><p>30,00%</p></td>     </tr>    </tbody>   </table>
+| **Alínea** | Quantidade de parcelas | **Desconto da multa** | **Desconto dos juros** |
+| --- | --- | --- | --- |
+| **A** | Única | 100,00% | 50,00% |
+| B | 2 a 6 | 80,00% | 40,00% |
+| C | 7 a 12 | 60,00% | 30,00% |
 
 ##### Seção III — Protesto extrajudicial
 
@@ -265,7 +286,14 @@ Cláusula terceira: Para pagamento à vista e com vencimento imediato, será cob
 
 Cláusula quarta: Para pagamento parcelado, fica estabelecido que o valor da cláusula segunda será dividido em \_\_\_\_\_\_ parcelas, com redução progressiva dos encargos moratórios, na seguinte proporção:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Tabela de descontos, conforme número de parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Alínea</strong></p></td>      <td rowspan="1" colspan="1"><p>Nº DE PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO NA MULTA</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO NOS JUROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>ÚNICA</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>2 A 6</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>7 A 12</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Tabela de descontos, conforme número de parcelas</td></tr>
+<tr><td><strong>Alínea</strong></td><td>Nº DE PARCELAS</td><td>DESCONTO NA MULTA</td><td>DESCONTO NOS JUROS</td></tr>
+<tr><td>I</td><td>ÚNICA</td><td>100%</td><td>50%</td></tr>
+<tr><td>II</td><td>2 A 6</td><td>80%</td><td>40%</td></tr>
+<tr><td>III</td><td>7 A 12</td><td>60%</td><td>30%</td></tr>
+</table>
 
 Cláusula quinta: Fica convencionado entre as partes que o não pagamento pelo DEVEDOR de qualquer das parcelas nos vencimentos estipulados implicará a imediata rescisão deste Termo, com vencimento total do saldo remanescente com os acréscimos legais. (Seguir texto da resolução aprovada).
 

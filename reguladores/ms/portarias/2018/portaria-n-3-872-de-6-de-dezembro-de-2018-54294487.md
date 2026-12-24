@@ -61,4 +61,13 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11718406000118007</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11718406000118008</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11718406000118009</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11718406000118010</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11718406000118011</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td><p>SE</p></td><td><p>ARACAJU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11718406000118012</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td><p>SE</p></td><td><p>CAMPO DO BRITO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11266975000118003</p></td><td><p>125.000,00</p></td><td><p>0000</p></td><td><p>10301201520YL0001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>7 PROPOSTA(S)</p></td><td><p>875.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| SE | ARACAJU | FUNDO MUNICIPAL DE SAUDE | 11718406000118007 | 125.000,00 | 0000 | 10301201520YL0001 |
+| SE | ARACAJU | FUNDO MUNICIPAL DE SAUDE | 11718406000118008 | 125.000,00 | 0000 | 10301201520YL0001 |
+| SE | ARACAJU | FUNDO MUNICIPAL DE SAUDE | 11718406000118009 | 125.000,00 | 0000 | 10301201520YL0001 |
+| SE | ARACAJU | FUNDO MUNICIPAL DE SAUDE | 11718406000118010 | 125.000,00 | 0000 | 10301201520YL0001 |
+| SE | ARACAJU | FUNDO MUNICIPAL DE SAUDE | 11718406000118011 | 125.000,00 | 0000 | 10301201520YL0001 |
+| SE | ARACAJU | FUNDO MUNICIPAL DE SAUDE | 11718406000118012 | 125.000,00 | 0000 | 10301201520YL0001 |
+| SE | CAMPO DO BRITO | FUNDO MUNICIPAL DE SAUDE | 11266975000118003 | 125.000,00 | 0000 | 10301201520YL0001 |
+|  |  | TOTAL | 7 PROPOSTA(S) | 875.000,00 |  |  |

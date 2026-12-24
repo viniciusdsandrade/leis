@@ -31,4 +31,97 @@ EDUARDO SAMPAIO MARQUES
 
 (Safra 2018/2019)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Municípios</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Batalha</p> 			</td> 			<td> 			<p>2700706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Carneiros</p> 			</td> 			<td> 			<p>2701803</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Jacaré dos Homens</p> 			</td> 			<td> 			<p>2703403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Major Isidoro</p> 			</td> 			<td> 			<p>2704401</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Olho d'Água do Casado</p> 			</td> 			<td> 			<p>2705804</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Olivença</p> 			</td> 			<td> 			<p>2706000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Palestina</p> 			</td> 			<td> 			<p>2706208</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Pariconha</p> 			</td> 			<td> 			<p>2706422</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Adustina</p> 			</td> 			<td> 			<p>2900355</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Antônio Cardoso</p> 			</td> 			<td> 			<p>2901700</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Antônio Gonçalves</p> 			</td> 			<td> 			<p>2901809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Baixa Grande</p> 			</td> 			<td> 			<p>2902609</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Biritinga</p> 			</td> 			<td> 			<p>2903607</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Brejões</p> 			</td> 			<td> 			<p>2904308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Cabaceiras do Paraguaçu</p> 			</td> 			<td> 			<p>2904852</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Caém</p> 			</td> 			<td> 			<p>2905107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Caetanos</p> 			</td> 			<td> 			<p>2905156</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Caldeirão Grande</p> 			</td> 			<td> 			<p>2905503</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Candeal</p> 			</td> 			<td> 			<p>2906402</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Capela do Alto Alegre</p> 			</td> 			<td> 			<p>2906857</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Capim Grosso</p> 			</td> 			<td> 			<p>2906873</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Cipó</p> 			</td> 			<td> 			<p>2907905</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Coronel João Sá</p> 			</td> 			<td> 			<p>2909208</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Fátima</p> 			</td> 			<td> 			<p>2910750</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Feira de Santana</p> 			</td> 			<td> 			<p>2910800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Filadélfia</p> 			</td> 			<td> 			<p>2910859</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Gavião</p> 			</td> 			<td> 			<p>2911253</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Glória</p> 			</td> 			<td> 			<p>2911402</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Governador Mangabeira</p> 			</td> 			<td> 			<p>2911600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Heliópolis</p> 			</td> 			<td> 			<p>2911857</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Ichu</p> 			</td> 			<td> 			<p>2913309</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Ipirá</p> 			</td> 			<td> 			<p>2914000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Itaquara</p> 			</td> 			<td> 			<p>2916708</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Itiúba</p> 			</td> 			<td> 			<p>2917003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Jacobina</p> 			</td> 			<td> 			<p>2917508</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Jaguarari</p> 			</td> 			<td> 			<p>2917706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Jequié</p> 			</td> 			<td> 			<p>2918001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Mansidão</p> 			</td> 			<td> 			<p>2920452</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Miguel Calmon</p> 			</td> 			<td> 			<p>2921203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Milagres</p> 			</td> 			<td> 			<p>2921302</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Monte Santo</p> 			</td> 			<td> 			<p>2921500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Morro do Chapéu</p> 			</td> 			<td> 			<p>2921708</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Nordestina</p> 			</td> 			<td> 			<p>2922656</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Nova Fátima</p> 			</td> 			<td> 			<p>2922730</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Nova Itarana</p> 			</td> 			<td> 			<p>2922805</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Nova Soure</p> 			</td> 			<td> 			<p>2922904</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Paulo Afonso</p> 			</td> 			<td> 			<p>2924009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Pé de Serra</p> 			</td> 			<td> 			<p>2924058</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Pedro Alexandre</p> 			</td> 			<td> 			<p>2924207</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Pintadas</p> 			</td> 			<td> 			<p>2924652</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Piritiba</p> 			</td> 			<td> 			<p>2924801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Ponto Novo</p> 			</td> 			<td> 			<p>2925253</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Queimadas</p> 			</td> 			<td> 			<p>2925808</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Quixabeira</p> 			</td> 			<td> 			<p>2925931</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Rafael Jambeiro</p> 			</td> 			<td> 			<p>2925956</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Retirolândia</p> 			</td> 			<td> 			<p>2926103</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Riachão do Jacuípe</p> 			</td> 			<td> 			<p>2926301</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Ribeira do Amparo</p> 			</td> 			<td> 			<p>2926509</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Santa Bárbara</p> 			</td> 			<td> 			<p>2927507</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Santo Estêvão</p> 			</td> 			<td> 			<p>2928802</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>São Domingos</p> 			</td> 			<td> 			<p>2928950</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Saúde</p> 			</td> 			<td> 			<p>2929800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Senhor do Bonfim</p> 			</td> 			<td> 			<p>2930105</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Serra Preta</p> 			</td> 			<td> 			<p>2930402</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Serrolândia</p> 			</td> 			<td> 			<p>2930600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Tanquinho</p> 			</td> 			<td> 			<p>2931103</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Tucano</p> 			</td> 			<td> 			<p>2931905</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Ubaíra</p> 			</td> 			<td> 			<p>2932101</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Umburanas</p> 			</td> 			<td> 			<p>2932457</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Várzea da Roça</p> 			</td> 			<td> 			<p>2933059</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Várzea do Poço</p> 			</td> 			<td> 			<p>2933109</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Icapuí</p> 			</td> 			<td> 			<p>2305357</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Jucás</p> 			</td> 			<td> 			<p>2307403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Lagoa dos Patos</p> 			</td> 			<td> 			<p>3137304</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Olhos-d'Água</p> 			</td> 			<td> 			<p>3145455</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>São João da Lagoa</p> 			</td> 			<td> 			<p>3162252</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Picuí</p> 			</td> 			<td> 			<p>2511400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>São José dos Ramos</p> 			</td> 			<td> 			<p>2514453</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Afrânio</p> 			</td> 			<td> 			<p>2600203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Altinho</p> 			</td> 			<td> 			<p>2600807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Bom Conselho</p> 			</td> 			<td> 			<p>2602100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Buíque</p> 			</td> 			<td> 			<p>2602803</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Itaíba</p> 			</td> 			<td> 			<p>2607505</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Manari</p> 			</td> 			<td> 			<p>2609154</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Mirandiba</p> 			</td> 			<td> 			<p>2609303</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Petrolândia</p> 			</td> 			<td> 			<p>2611002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Serrita</p> 			</td> 			<td> 			<p>2614006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>Japi</p> 			</td> 			<td> 			<p>2405405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>São Miguel</p> 			</td> 			<td> 			<p>2412500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>Serra do Mel</p> 			</td> 			<td> 			<p>2413359</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>Itabi</p> 			</td> 			<td> 			<p>2803104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>Tobias Barreto</p> 			</td> 			<td> 			<p>2807402</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Municípios | IBGE |
+| --- | --- | --- |
+| AL | Batalha | 2700706 |
+| AL | Carneiros | 2701803 |
+| AL | Jacaré dos Homens | 2703403 |
+| AL | Major Isidoro | 2704401 |
+| AL | Olho d'Água do Casado | 2705804 |
+| AL | Olivença | 2706000 |
+| AL | Palestina | 2706208 |
+| AL | Pariconha | 2706422 |
+| BA | Adustina | 2900355 |
+| BA | Antônio Cardoso | 2901700 |
+| BA | Antônio Gonçalves | 2901809 |
+| BA | Baixa Grande | 2902609 |
+| BA | Biritinga | 2903607 |
+| BA | Brejões | 2904308 |
+| BA | Cabaceiras do Paraguaçu | 2904852 |
+| BA | Caém | 2905107 |
+| BA | Caetanos | 2905156 |
+| BA | Caldeirão Grande | 2905503 |
+| BA | Candeal | 2906402 |
+| BA | Capela do Alto Alegre | 2906857 |
+| BA | Capim Grosso | 2906873 |
+| BA | Cipó | 2907905 |
+| BA | Coronel João Sá | 2909208 |
+| BA | Fátima | 2910750 |
+| BA | Feira de Santana | 2910800 |
+| BA | Filadélfia | 2910859 |
+| BA | Gavião | 2911253 |
+| BA | Glória | 2911402 |
+| BA | Governador Mangabeira | 2911600 |
+| BA | Heliópolis | 2911857 |
+| BA | Ichu | 2913309 |
+| BA | Ipirá | 2914000 |
+| BA | Itaquara | 2916708 |
+| BA | Itiúba | 2917003 |
+| BA | Jacobina | 2917508 |
+| BA | Jaguarari | 2917706 |
+| BA | Jequié | 2918001 |
+| BA | Mansidão | 2920452 |
+| BA | Miguel Calmon | 2921203 |
+| BA | Milagres | 2921302 |
+| BA | Monte Santo | 2921500 |
+| BA | Morro do Chapéu | 2921708 |
+| BA | Nordestina | 2922656 |
+| BA | Nova Fátima | 2922730 |
+| BA | Nova Itarana | 2922805 |
+| BA | Nova Soure | 2922904 |
+| BA | Paulo Afonso | 2924009 |
+| BA | Pé de Serra | 2924058 |
+| BA | Pedro Alexandre | 2924207 |
+| BA | Pintadas | 2924652 |
+| BA | Piritiba | 2924801 |
+| BA | Ponto Novo | 2925253 |
+| BA | Queimadas | 2925808 |
+| BA | Quixabeira | 2925931 |
+| BA | Rafael Jambeiro | 2925956 |
+| BA | Retirolândia | 2926103 |
+| BA | Riachão do Jacuípe | 2926301 |
+| BA | Ribeira do Amparo | 2926509 |
+| BA | Santa Bárbara | 2927507 |
+| BA | Santo Estêvão | 2928802 |
+| BA | São Domingos | 2928950 |
+| BA | Saúde | 2929800 |
+| BA | Senhor do Bonfim | 2930105 |
+| BA | Serra Preta | 2930402 |
+| BA | Serrolândia | 2930600 |
+| BA | Tanquinho | 2931103 |
+| BA | Tucano | 2931905 |
+| BA | Ubaíra | 2932101 |
+| BA | Umburanas | 2932457 |
+| BA | Várzea da Roça | 2933059 |
+| BA | Várzea do Poço | 2933109 |
+| CE | Icapuí | 2305357 |
+| CE | Jucás | 2307403 |
+| MG | Lagoa dos Patos | 3137304 |
+| MG | Olhos-d'Água | 3145455 |
+| MG | São João da Lagoa | 3162252 |
+| PB | Picuí | 2511400 |
+| PB | São José dos Ramos | 2514453 |
+| PE | Afrânio | 2600203 |
+| PE | Altinho | 2600807 |
+| PE | Bom Conselho | 2602100 |
+| PE | Buíque | 2602803 |
+| PE | Itaíba | 2607505 |
+| PE | Manari | 2609154 |
+| PE | Mirandiba | 2609303 |
+| PE | Petrolândia | 2611002 |
+| PE | Serrita | 2614006 |
+| RN | Japi | 2405405 |
+| RN | São Miguel | 2412500 |
+| RN | Serra do Mel | 2413359 |
+| SE | Itabi | 2803104 |
+| SE | Tobias Barreto | 2807402 |

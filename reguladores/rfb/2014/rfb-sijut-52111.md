@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52111/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52111/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52111"
-sha256_texto: "db0f670d01939d8f21051b0a53ba93b58a56528d39b4ab6ee6a079f75e4df2d0"
+sha256_texto: "13d998c4b9950509473beae498aa719722f8f1eb903b4b3ff05edc183a373d40"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 10, de 29 de abril de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.461.959/0001-97</p>    </td>    <td>    <p>78.071.271/0001-25</p>    </td>    <td>    <p>80.031.263/0001-05</p>    </td>   </tr>   <tr>    <td>    <p>02.470.725/0001-79</p>    </td>    <td>    <p>79.322.343/0001-22</p>    </td>    <td>    <p>80.591.225/0001-07</p>    </td>   </tr>   <tr>    <td>    <p>72.379.399/0001-74</p>    </td>    <td>    <p>79.571.667/0001-02</p>    </td>    <td>    <p>82.187.824/0001-87</p>    </td>   </tr>   <tr>    <td>    <p>77.143.402/0001-70</p>    </td>    <td>    <p>79.604.658/0001-62</p>    </td>    <td>    <p>85.043.198/0001-43</p>    </td>   </tr>  </table>
+| 01.461.959/0001-97 | 78.071.271/0001-25 | 80.031.263/0001-05 |
+| --- | --- | --- |
+| 02.470.725/0001-79 | 79.322.343/0001-22 | 80.591.225/0001-07 |
+| 72.379.399/0001-74 | 79.571.667/0001-02 | 82.187.824/0001-87 |
+| 77.143.402/0001-70 | 79.604.658/0001-62 | 85.043.198/0001-43 |

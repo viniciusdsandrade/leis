@@ -25,7 +25,24 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 42ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ACRUX LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.524.120/0001-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ACTIPLUS EFICIÊNCIA EM ENERGIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>13.941.765/0001-78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>ACUMULADORES MOURA S A</p></td>      <td rowspan="1" colspan="1"><p>09.811.654/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>AGFER VÁLVULAS E CONEXÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>32.236.929/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>AIR NAV ENGENHARIA CONSULTORIA E PARTICIPAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>04.246.702/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>BÉLICA MILITAR LTDA</p></td>      <td rowspan="1" colspan="1"><p>40.807.222/0001-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>BEN BUREAU DE ENGENHARIA &amp; NEGÓCIOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>19.435.137/0001-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>CRONOS INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS INDUSTRIAIS E SERVIÇOS DA USINAGEM LTDA</p></td>      <td rowspan="1" colspan="1"><p>02.573.677/0001-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>EFAI - ESCOLA DE AVIAÇÃO CIVIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>03.622.266/0001-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA BRASILEIRA DE REPAROS NAVAIS S A RENAVE</p></td>      <td rowspan="1" colspan="1"><p>42.362.160/0002-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.</p></td>      <td rowspan="1" colspan="1"><p>ENGELÉTRICA SUL ENGENHARIA ELÉTRICA LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.271.753/0001-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>ETECNET TECNOLOGIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>26.690.798/0001-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.</p></td>      <td rowspan="1" colspan="1"><p>INACE IATES LTDA</p></td>      <td rowspan="1" colspan="1"><p>01.179.593/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.</p></td>      <td rowspan="1" colspan="1"><p>LD7 INDÚSTRIA E COMÉRCIO LTDA</p></td>      <td rowspan="1" colspan="1"><p>21.401.565/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.</p></td>      <td rowspan="1" colspan="1"><p>MINASLASER LTDA</p></td>      <td rowspan="1" colspan="1"><p>13.876.112/0002-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16.</p></td>      <td rowspan="1" colspan="1"><p>UNITY COMÉRCIO E SERVIÇOS AUTOMOTIVOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>24.377.448/0001-97</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ |
+| --- | --- | --- |
+| 1. | ACRUX LTDA | 10.524.120/0001-41 |
+| 2. | ACTIPLUS EFICIÊNCIA EM ENERGIA LTDA | 13.941.765/0001-78 |
+| 3. | ACUMULADORES MOURA S A | 09.811.654/0001-70 |
+| 4. | AGFER VÁLVULAS E CONEXÕES LTDA | 32.236.929/0001-00 |
+| 5. | AIR NAV ENGENHARIA CONSULTORIA E PARTICIPAÇÕES LTDA | 04.246.702/0001-00 |
+| 6. | BÉLICA MILITAR LTDA | 40.807.222/0001-35 |
+| 7. | BEN BUREAU DE ENGENHARIA &amp; NEGÓCIOS LTDA | 19.435.137/0001-05 |
+| 8. | CRONOS INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS INDUSTRIAIS E SERVIÇOS DA USINAGEM LTDA | 02.573.677/0001-44 |
+| 9. | EFAI - ESCOLA DE AVIAÇÃO CIVIL LTDA | 03.622.266/0001-64 |
+| 10. | EMPRESA BRASILEIRA DE REPAROS NAVAIS S A RENAVE | 42.362.160/0002-01 |
+| 11. | ENGELÉTRICA SUL ENGENHARIA ELÉTRICA LTDA | 10.271.753/0001-95 |
+| 12. | ETECNET TECNOLOGIA LTDA | 26.690.798/0001-34 |
+| 13. | INACE IATES LTDA | 01.179.593/0001-68 |
+| 14. | LD7 INDÚSTRIA E COMÉRCIO LTDA | 21.401.565/0001-50 |
+| 15. | MINASLASER LTDA | 13.876.112/0002-33 |
+| 16. | UNITY COMÉRCIO E SERVIÇOS AUTOMOTIVOS LTDA | 24.377.448/0001-97 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado, o número de leitos de UTI adulto tipo I, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2262002</p></td><td><p>Hospital São Luiz - Santa Casa de Caridade de Dom Pedrito - Dom Pedrito/RS</p></td><td></td></tr><tr><td><p>26.96 Adulto I</p></td><td></td><td><p>05</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2262002 | Hospital São Luiz - Santa Casa de Caridade de Dom Pedrito - Dom Pedrito/RS |  |
+| 26.96 Adulto I |  | 05 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

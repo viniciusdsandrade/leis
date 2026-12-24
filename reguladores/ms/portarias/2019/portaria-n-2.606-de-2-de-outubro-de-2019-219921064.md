@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Belo Horizonte na P
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 4.274.701,56 (quatro milhões, duzentos e setenta e quatro mil e setecentos e um reais e cinquenta e seis centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Minas Gerais e Município de Belo Horizonte.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>310620</p></td><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>HOSPITAL RISOLETA TOLENTINO NEVES</p></td><td><p>27863</p></td><td><p>MUNICIPAL</p></td><td><p>92015</p></td><td><p>4.274.701,56</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 310620 | MG | BELO HORIZONTE | HOSPITAL RISOLETA TOLENTINO NEVES | 27863 | MUNICIPAL | 92015 | 4.274.701,56 |
 
 **Parágrafo único.** O não cumprimento das obrigações previstas pela Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, implicará na suspensão das transferências financeiras.
 

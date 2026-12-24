@@ -33,4 +33,9 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>Outubro/2018</p></td><td><p>2018.3.0</p></td></tr><tr><td><p>Encargos</p></td><td><p>Outubro/2018</p></td><td><p>2018.3.0</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>Janeiro/2019</p></td><td><p>2019.4.0</p></td></tr><tr><td><p>Encargos</p></td><td><p>Janeiro/2019</p></td><td><p>2019.4.0</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Comprometimento de Usinas | Outubro/2018 | 2018.3.0 |
+| Encargos | Outubro/2018 | 2018.3.0 |
+| Comprometimento de Usinas | Janeiro/2019 | 2019.4.0 |
+| Encargos | Janeiro/2019 | 2019.4.0 |

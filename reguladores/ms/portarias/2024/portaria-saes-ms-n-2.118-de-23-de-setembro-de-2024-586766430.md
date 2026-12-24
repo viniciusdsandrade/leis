@@ -39,7 +39,9 @@ TRANSPLANTE DE RIM: 24.08
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 14 MS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Ricardo Ossuna Tamazato, cirurgião geral e urologista, CRM 7296-MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 14 MS 01
+
+IX - membro: Ricardo Ossuna Tamazato, cirurgião geral e urologista, CRM 7296-MS.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 5º da Portaria SAES/MS nº 1.781, de 27 de maio de 2024, publicada no Diário Oficial da União nº 102, de 28 de maio de 2024, seção 1, página 172, os membros a seguir:
 
@@ -47,7 +49,15 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 24 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Ivan Fadanelli Simionato, ortopedista e traumatologista, CRM 39670-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Eduardo Pedrini Cruz, ortopedista e traumatologista, CRM 31338-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: João Augusto Demamam Bersch, ortopedista e traumatologista, CRM 45476-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Felipe Cunha Birriel, ortopedista e traumatologista, CRM 33273-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 24 RS 05
+
+IX - membro: Ivan Fadanelli Simionato, ortopedista e traumatologista, CRM 39670-RS;
+
+X - membro: Eduardo Pedrini Cruz, ortopedista e traumatologista, CRM 31338-RS;
+
+XI - membro: João Augusto Demamam Bersch, ortopedista e traumatologista, CRM 45476-RS;
+
+XII - membro: Felipe Cunha Birriel, ortopedista e traumatologista, CRM 33273-RS.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

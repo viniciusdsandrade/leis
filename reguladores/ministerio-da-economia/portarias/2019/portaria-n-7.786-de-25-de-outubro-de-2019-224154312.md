@@ -33,7 +33,27 @@ AMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20000</p></td><td><p>Presidência da República</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>16.400.149</p></td><td><p>16.400.149</p></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>266.400.000</p></td><td><p>266.400.000</p></td></tr><tr><td><p>25000</p></td><td><p>Ministério da Economia</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>300.000.000</p></td><td><p>300.000.000</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>27.542.409</p></td><td><p>27.542.409</p></td></tr><tr><td><p>30211</p></td><td><p>Conselho Administrativo de Defesa Econômica - CADE (*)</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>10.700.000</p></td><td><p>10.700.000</p></td></tr><tr><td><p>32265</p></td><td><p>Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP (**)</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>34.000.000</p></td><td><p>34.000.000</p></td></tr><tr><td><p>35000</p></td><td><p>Ministério das Relações Exteriores</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>28.424.829</p></td><td><p>28.424.829</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>70.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>70.000.000</p></td></tr><tr><td><p>37000</p></td><td><p>Controladoria-Geral da União</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8.521.000</p></td><td><p>8.521.000</p></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>70.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>70.000.000</p></td></tr><tr><td><p>39250</p></td><td><p>Agência Nacional de Transportes Terrestres - ANTT (**)</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4.150.000</p></td><td><p>4.150.000</p></td></tr><tr><td><p>44000</p></td><td><p>Ministério do Meio Ambiente</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>10.000.000</p></td><td><p>10.000.000</p></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>538.347.583</p></td><td><p>0</p></td><td><p>0</p></td><td><p>611.652.417</p></td><td><p>1.150.000.000</p></td></tr><tr><td><p>53210</p></td><td><p>Agência Nacional de Águas - ANA (**)</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.718.000</p></td><td><p>1.718.000</p></td></tr><tr><td><p>60000</p></td><td><p>Gabinete da Vice-Presidência da República</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>700.000</p></td><td><p>700.000</p></td></tr><tr><td><p>63000</p></td><td><p>Advocacia-Geral da União</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>62.500.000</p></td><td><p>62.500.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>678.347.583</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.382.708.804</p></td><td><p>2.061.056.387</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 20000 | Presidência da República | 0 | 0 | 0 | 16.400.149 | 16.400.149 |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 0 | 0 | 266.400.000 | 266.400.000 |
+| 25000 | Ministério da Economia | 0 | 0 | 0 | 300.000.000 | 300.000.000 |
+| 26000 | Ministério da Educação | 0 | 0 | 0 | 27.542.409 | 27.542.409 |
+| 30211 | Conselho Administrativo de Defesa Econômica - CADE (\*) | 0 | 0 | 0 | 10.700.000 | 10.700.000 |
+| 32265 | Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP (\*\*) | 0 | 0 | 0 | 34.000.000 | 34.000.000 |
+| 35000 | Ministério das Relações Exteriores | 0 | 0 | 0 | 28.424.829 | 28.424.829 |
+| 36000 | Ministério da Saúde | 70.000.000 | 0 | 0 | 0 | 70.000.000 |
+| 37000 | Controladoria-Geral da União | 0 | 0 | 0 | 8.521.000 | 8.521.000 |
+| 39000 | Ministério da Infraestrutura | 70.000.000 | 0 | 0 | 0 | 70.000.000 |
+| 39250 | Agência Nacional de Transportes Terrestres - ANTT (\*\*) | 0 | 0 | 0 | 4.150.000 | 4.150.000 |
+| 44000 | Ministério do Meio Ambiente | 0 | 0 | 0 | 10.000.000 | 10.000.000 |
+| 52000 | Ministério da Defesa | 538.347.583 | 0 | 0 | 611.652.417 | 1.150.000.000 |
+| 53210 | Agência Nacional de Águas - ANA (\*\*) | 0 | 0 | 0 | 1.718.000 | 1.718.000 |
+| 60000 | Gabinete da Vice-Presidência da República | 0 | 0 | 0 | 700.000 | 700.000 |
+| 63000 | Advocacia-Geral da União | 0 | 0 | 0 | 62.500.000 | 62.500.000 |
+|  | TOTAL | 678.347.583 | 0 | 0 | 1.382.708.804 | 2.061.056.387 |
 
 (\*) Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º, combinado com o art. 51, ambos da Lei nº 13.848, de 25 de junho de 2019.
 

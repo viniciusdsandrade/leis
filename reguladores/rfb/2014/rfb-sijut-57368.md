@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57368/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57368/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57368"
-sha256_texto: "4354fbc795892d29dc1489395929c59a7abccd0738600cb77a0d543fab726367"
+sha256_texto: "0ae7e860b2791eade749c08a0fb4676d9e6018f66081a38d7c6753e2cb01924d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 138, de 30 de setembro de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123 / 2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94 / 2011.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Pessoa  				Jurídica</p>  			</td>  			<td>  				<p>CNPJ  				N.º</p>  			</td>  			<td>  				<p>Data  				de início dos Efeitos da Exclusão</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>IVANETE  				GONCALVES DA ROZA OLIVEIRA 01510106928</p>  			</td>  			<td>  				<p>12.581.702/0001-95</p>  			</td>  			<td>  				<p>01/02/2012</p>  			</td>  		</tr>  	</table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| IVANETE GONCALVES DA ROZA OLIVEIRA 01510106928 | 12.581.702/0001-95 | 01/02/2012 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinamento constante no art. 75 da Resolução CGSN nº 94 / 2011.
 

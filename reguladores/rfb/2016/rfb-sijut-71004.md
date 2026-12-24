@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71004/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71004/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71004"
-sha256_texto: "c6bfa1f323ffe882751c984b1f735b3496b075a81ab44904e917852cdffbda97"
+sha256_texto: "7441ed53923096255cf12d5d7109dcd664f26bbfd6d6dde183756a093fd7ab0a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 6, de 18 de janeiro de 2016
@@ -27,7 +27,27 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no exercício das a
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>041/2015/DRF/RJ1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>UP  			ASSET COPACABANA HOTEL LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>15.486.691/0001-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.001797/0215-18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>191/2015/DRF/RJ1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>VANTEX  			INDUSTRIAL EIRELI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>04.062.323/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.006965/0515-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>062/2015/DRF/RJ1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>CHANGE  			– CONSULTORIA DE ORGANIZAÇÃO LTDA. - EPP.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>04.091.352/0001-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.011862/0215-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>314/2015/DRF/RJ1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>ORGBRISTOL  			ORGANIZAÇÕES BRISTOL LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>23.306.087/0001-25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.014153/0715-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>268/2014/DRF/RJ1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>HILTON  			DO BRASIL LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>42.414.912/0001-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.015890/0814-05</p>  		</td>  	</tr>  </table>
+| ADE: | 041/2015/DRF/RJ1 |
+| --- | --- |
+| EMPRESA: | UP ASSET COPACABANA HOTEL LTDA. |
+| CNPJ: | 15.486.691/0001-52 |
+| PROCESSO/DOSSIÊ: | 10010.001797/0215-18 |
+| ADE: | 191/2015/DRF/RJ1 |
+| EMPRESA: | VANTEX INDUSTRIAL EIRELI |
+| CNPJ: | 04.062.323/0001-60 |
+| PROCESSO/DOSSIÊ: | 10010.006965/0515-41 |
+| ADE: | 062/2015/DRF/RJ1 |
+| EMPRESA: | CHANGE – CONSULTORIA DE ORGANIZAÇÃO LTDA. - EPP. |
+| CNPJ: | 04.091.352/0001-50 |
+| PROCESSO/DOSSIÊ: | 10010.011862/0215-13 |
+| ADE: | 314/2015/DRF/RJ1 |
+| EMPRESA: | ORGBRISTOL ORGANIZAÇÕES BRISTOL LTDA. |
+| CNPJ: | 23.306.087/0001-25 |
+| PROCESSO/DOSSIÊ: | 10010.014153/0715-03 |
+| ADE: | 268/2014/DRF/RJ1 |
+| EMPRESA: | HILTON DO BRASIL LTDA. |
+| CNPJ: | 42.414.912/0001-50 |
+| PROCESSO/DOSSIÊ: | 10010.015890/0814-05 |
 
 **Art. 2º** - Este Ato Declaratório entrará em vigor a partir da data de sua publicação.
 

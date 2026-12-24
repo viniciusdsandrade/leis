@@ -72,4 +72,10 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 **ANEXO ÚNICO**
 
-<table><tr><td rowspan="2">      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>               9404.10.00        </p><p></p>                  </td>     <td>      <p>               Suportes elásticos para cama        </p><p></p>                  </td>     <td>     </td>    </tr><tr><td>      <p>               9404.2        </p><p></p>                  </td>     <td>      <p>               Colchões, inclusive box        </p><p></p>                  </td>     <td>     </td>    </tr><tr><td>      <p>               9404.90.00        </p><p></p>                  </td>     <td>      <p>               Travesseiros e        <em>         pillow        </em>        </p><p></p>                  </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>CÓDIGO NCM/SH</strong></td><td rowspan="2"><strong>DESCRIÇÃO</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>9404.10.00</td><td>Suportes elásticos para cama</td><td></td></tr>
+<tr><td>9404.2</td><td>Colchões, inclusive box</td><td></td></tr>
+<tr><td>9404.90.00</td><td>Travesseiros e <em>pillow</em></td><td></td></tr>
+</table>

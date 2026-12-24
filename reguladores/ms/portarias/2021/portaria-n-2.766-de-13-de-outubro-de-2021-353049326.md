@@ -61,4 +61,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário ao custeio dos serviços de Atenção Primária à Saúde.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>MAGE</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE MAGE</p></td>      <td rowspan="1" colspan="1"><p>36000412021202100</p></td>      <td rowspan="1" colspan="1"><p>81000794</p></td>      <td rowspan="1" colspan="1"><p>13.874.972,00</p></td>      <td rowspan="1" colspan="1"><p>13.874.972,00</p></td>      <td rowspan="1" colspan="1"><p>1030150192E890001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>13.874.972,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR EMENDA (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>RJ</td><td>MAGE</td><td>FUNDO MUNICIPAL DE SAUDE DE MAGE</td><td>36000412021202100</td><td>81000794</td><td>13.874.972,00</td><td>13.874.972,00</td><td>1030150192E890001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>13.874.972,00</td><td></td></tr>
+</table>

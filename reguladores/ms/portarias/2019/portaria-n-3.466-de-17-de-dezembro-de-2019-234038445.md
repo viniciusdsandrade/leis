@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Saúde Men
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 240.000,00 (duzentos e quarenta mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Ceará e Município de Ocara.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>VALOR CUSTEIO COMPLEMENTAÇÃO (R$ ANO)</p></td></tr><tr><td><p>230945</p></td><td><p>CE</p></td><td><p>OCARA</p></td><td><p>5661919</p></td><td><p>MUNICIPAL</p></td><td><p>CAPS I</p></td><td><p>240.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | TIPO | VALOR CUSTEIO COMPLEMENTAÇÃO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 230945 | CE | OCARA | 5661919 | MUNICIPAL | CAPS I | 240.000,00 |
 
 Parágrafo único: O recurso refere-se à incorporação de recursos descritos na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

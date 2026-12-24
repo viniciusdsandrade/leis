@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2783/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2783/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2783"
-sha256_texto: "956a90837fe0b157c4d974081e8e02915055b2c76cddf919c8c838dfdfee681e"
+sha256_texto: "d08cb5abe4a7c909c739df89477ae50ca92e03ea33c8f966e5eb6e75b35ea125"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 137, de 14 de setembro de 1993
@@ -27,6 +27,8 @@ declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 -------------------------------------------------------------- Empresa ¦Classe¦ Valor ¦ Vigência ---------------------------¦------¦------------¦-------------- ¦ A ¦CR$ 2.626,00¦ ¦ B ¦CR$ 3.151,20¦ ¦ C ¦CR$ 3.595,60¦ Souza Cruz S.A. ¦ D ¦CR$ 4.040,00¦5 de setembro ¦ E ¦CR$ 4.646,00¦ de 1993 ¦ F ¦CR$ 5.252,00¦ ¦ G ¦CR$ 6.060,00¦ ------------------------- ¦------¦------------¦------------- ¦ A ¦CR$ 2.626,00¦ ¦ B ¦CR$ 3.151,20¦ ¦ C ¦CR$ 3.595,60¦ Philip Morris Marketing S.A¦ D ¦CR$ 4.040,00¦6 de setembro ¦ E ¦CR$ 4.646,00¦ de 1993 ¦ F ¦CR$ 5.211,60¦ ¦ G ¦CR$ 5.979,20¦ -------------------------¦------¦------------¦-------------
 
-<table>        <tbody>          <tr>            <td>              <div>                --------------------------------------------------------------              </div>                        Empresa          ¦Classe¦ Valor      ¦ Vigência              ---------------------------¦------¦------------¦--------------                                         ¦  A   ¦CR$ 2.626,00¦                                         ¦  B   ¦CR$ 3.151,20¦                                         ¦  C   ¦CR$ 3.595,60¦              Souza Cruz S.A.            ¦  D   ¦CR$ 4.040,00¦5 de setembro                                         ¦  E   ¦CR$ 4.646,00¦ de 1993                                         ¦  F   ¦CR$ 5.252,00¦                                         ¦  G   ¦CR$ 6.060,00¦              -------------------------  ¦------¦------------¦-------------                                         ¦  A   ¦CR$ 2.626,00¦                                         ¦  B   ¦CR$ 3.151,20¦                                         ¦  C   ¦CR$ 3.595,60¦              Philip Morris Marketing S.A¦  D   ¦CR$ 4.040,00¦6 de setembro                                         ¦  E   ¦CR$ 4.646,00¦ de 1993                                         ¦  F   ¦CR$ 5.211,60¦                                         ¦  G   ¦CR$ 5.979,20¦              ---------------------------¦------¦------------¦-------------            </td>          </tr>        </tbody>      </table>
+--------------------------------------------------------------
+
+Empresa ¦Classe¦ Valor ¦ Vigência ---------------------------¦------¦------------¦-------------- ¦ A ¦CR$ 2.626,00¦ ¦ B ¦CR$ 3.151,20¦ ¦ C ¦CR$ 3.595,60¦ Souza Cruz S.A. ¦ D ¦CR$ 4.040,00¦5 de setembro ¦ E ¦CR$ 4.646,00¦ de 1993 ¦ F ¦CR$ 5.252,00¦ ¦ G ¦CR$ 6.060,00¦ ------------------------- ¦------¦------------¦------------- ¦ A ¦CR$ 2.626,00¦ ¦ B ¦CR$ 3.151,20¦ ¦ C ¦CR$ 3.595,60¦ Philip Morris Marketing S.A¦ D ¦CR$ 4.040,00¦6 de setembro ¦ E ¦CR$ 4.646,00¦ de 1993 ¦ F ¦CR$ 5.211,60¦ ¦ G ¦CR$ 5.979,20¦ ---------------------------¦------¦------------¦-------------
 
 OSIRIS DE AZEVEDO LOPES FILHO

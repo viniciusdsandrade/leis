@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66371/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66371"
-sha256_texto: "28157ec10afeb2f6007f2e27047a51535ded659434c15413d70f0f84520096da"
+sha256_texto: "4ef279aeeb11432458635cef0044dca585e52042848fbd4411791181a439517c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 117, de 15 de julho de 2015
@@ -25,7 +25,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 **Art. 1º** - Fica autorizado o fornecimento de 5.160 (cinco mil cento e sessenta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Cacique Maravilla SPA, localizado em Fundo El Almendro km 2, Camino a Rere, Yumbel – Chile:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			do recipiente</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Fino Branco Seco Moscatel de Alejandria</p>  		</td>  		<td>  			<p>Cacique  			Maravilla</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Fino Tinto Seco Cot</p>  		</td>  		<td>  			<p>Pipeño  			Cacique Maravilla</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>2.400</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Seco País</p>  		</td>  		<td>  			<p>Pipeño  			Cacique Maravilla</p>  		</td>  		<td>  			<p>1.000  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>12,9%</p>  		</td>  		<td>  			<p>2.400</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade do recipiente | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Fino Branco Seco Moscatel de Alejandria | Cacique Maravilla | 750 ml | 2015 | 14% | 360 |
+| Vinho Fino Tinto Seco Cot | Pipeño Cacique Maravilla | 750 ml | 2013 | 13% | 2.400 |
+| Vinho Tinto Fino Seco País | Pipeño Cacique Maravilla | 1.000 ml | 2015 | 12,9% | 2.400 |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

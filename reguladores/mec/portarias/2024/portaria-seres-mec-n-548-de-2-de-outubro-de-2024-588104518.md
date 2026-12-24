@@ -21,7 +21,9 @@ A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR DO MINISTÉRIO
 
 **Art. 1º** Fica homologado o resultado final da inscrição nº 6899228/2024 de solicitação de habilitação de instituição de educação superior mantida por mantenedora de unidade hospitalar para autorização de funcionamento de curso de graduação em Medicina, constante no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI</p></td>      <td rowspan="1" colspan="1"><p>MANTENEDORA</p></td>      <td rowspan="1" colspan="1"><p>MANTIDA</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6899228/2024</p></td>      <td rowspan="1" colspan="1"><p>23000.029629/2024-12</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE BENEFICENTE DE SENHORAS - HOSPITAL SIRIO LIBANES (16600)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS DA SAÚDE SÍRIO-LIBANÊS (26543)</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | PROCESSO SEI | MANTENEDORA | MANTIDA | RESULTADO |
+| --- | --- | --- | --- | --- |
+| 6899228/2024 | 23000.029629/2024-12 | SOCIEDADE BENEFICENTE DE SENHORAS - HOSPITAL SIRIO LIBANES (16600) | FACULDADE DE CIÊNCIAS DA SAÚDE SÍRIO-LIBANÊS (26543) | HABILITADA |
 
 **Art. 2º** A presente habilitação conferirá à instituição de educação superior já credenciada a possibilidade de solicitar o protocolo do pedido de autorização do curso de Medicina, que seguirá o fluxo regular dos processos regulatórios dentro desta SERES, passando por todas as etapas, nos termos do item 1.3, em conjunto com o item 8.2, do Edital nº 5/2024.
 

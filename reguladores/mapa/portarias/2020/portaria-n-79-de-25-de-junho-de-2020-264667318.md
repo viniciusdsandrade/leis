@@ -25,7 +25,9 @@ O SECRETÁRIO ADJUNTO DE INOVAÇÃO, DESENVOLVIMENTO RURAL E IRRIGAÇÃO, no uso
 
 **Art. 3°** As sugestões de que trata o Art. 2° desta Portaria, tecnicamente fundamentadas, deverão ser apresentadas no formato de planilha editável, conforme exemplo abaixo, e deverão ser enviados para o e-mail: artesanal.cpip@agricultura.gov.br
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Identificação do artigo, inciso, parágrafo e alínea</p> 			</td> 			<td> 			<p>Texto atual da minuta</p> 			</td> 			<td> 			<p>Redação proposta</p> 			</td> 			<td> 			<p>Justificativa técnica e legal</p> 			</td> 			<td> 			<p>Dados do contribuinte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>xxxxx</p> 			</td> 			<td> 			<p>xxxxx</p> 			</td> 			<td> 			<p>xxxxx</p> 			</td> 			<td> 			<p>xxxxx</p> 			</td> 			<td> 			<p>xxxxx</p> 			</td> 		</tr> 	</tbody> </table>
+| Identificação do artigo, inciso, parágrafo e alínea | Texto atual da minuta | Redação proposta | Justificativa técnica e legal | Dados do contribuinte |
+| --- | --- | --- | --- | --- |
+| xxxxx | xxxxx | xxxxx | xxxxx | xxxxx |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a obediência aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

@@ -31,7 +31,11 @@ Paulo, no dia 15 de dezembro de 2021, registrada no processo SEI nº 12004.10094
 
 **Art. 1º** O item 607 fica incluído no Anexo Único do Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>607.</p></td>      <td rowspan="1" colspan="1"><p>MTU MAINTENANCE DO BRASIL LTDA</p><p>CNPJ: 16.750.609/0001-18</p><p>IE: 278.125.620.112</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>607.</td><td>MTU MAINTENANCE DO BRASIL LTDA<br>CNPJ: 16.750.609/0001-18<br>IE: 278.125.620.112</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

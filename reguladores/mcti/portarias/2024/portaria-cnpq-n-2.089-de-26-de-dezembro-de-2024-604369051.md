@@ -23,7 +23,11 @@ O Presidente Substituto do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TE
 
 **Art. 2º** As atividades de coleta e remessa de material biológico estão autorizadas para a seguinte equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frank Thomas Burbrink</p></td>      <td rowspan="1" colspan="1"><p>Americano</p></td>      <td rowspan="1" colspan="1"><p>American Museum of Natural History</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lauren Elizabeth Vonnahme</p></td>      <td rowspan="1" colspan="1"><p>Americano</p></td>      <td rowspan="1" colspan="1"><p>American Museum of Natural History</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela Garcia Cobos</p></td>      <td rowspan="1" colspan="1"><p>Colombiana</p></td>      <td rowspan="1" colspan="1"><p>American Museum of Natural History</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Frank Thomas Burbrink | Americano | American Museum of Natural History |
+| Lauren Elizabeth Vonnahme | Americano | American Museum of Natural History |
+| Daniela Garcia Cobos | Colombiana | American Museum of Natural History |
 
 **Art. 3º** As atividades de coleta e remessa de material biológico têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 19828-10, Autorização do Comitê de Ética de Uso de Animais - CEUA nº 424.062/2024, Autorização das Unidades de Conservação Estadual de Minas Gerais nº 108/2018, para as seguintes localidades: Área do Parque Estadual Caminho dos Gerais, Minas Gerais, dentro dos municípios de Espinosa, Gameleiras, Mamonas e Monte Azul (- 14.980695836855572, - 43.03736766281857) e Parque Estadual de Montezuma, Minas Gerais, município de Montezuma, Minas Gerais: (-15.184584509608108, -42.463469843215044).
 

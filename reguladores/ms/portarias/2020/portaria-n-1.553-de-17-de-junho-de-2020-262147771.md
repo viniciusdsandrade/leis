@@ -101,7 +101,14 @@ EDUARDO PAZUELLO
 
 TERMO DE DECLARAÇÃO DE RESPONSABILIDADE
 
-<table><tr></tr><tr><td><p>Unidade de Saúde:</p></td><td><p>CNES:</p></td></tr><tr><td><p>Endereço:</p></td></tr><tr><td><p>Complemento:</p></td></tr><tr><td><p>Município:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr><tr><td><p>Responsável pela Unidade:</p></td></tr><tr><td><p>Telefone:</p></td><td><p>E-mail:</p></td></tr></table>
+| Unidade de Saúde: | CNES: |  |
+| --- | --- | --- |
+| Endereço: |  |  |
+| Complemento: |  |  |
+| Município: | Estado: | CEP: |
+| Telefone: | E-mail: |  |
+| Responsável pela Unidade: |  |  |
+| Telefone: | E-mail: |  |
 
 A Unidade de Saúde \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, por seu responsável, Sr(a). \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, como unidade habilitada para Vigilância Vigilância Sentinela da Síndrome do Corrimento Uretral Masculino, se compromete a:
 

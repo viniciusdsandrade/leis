@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65189/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65189/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65189"
-sha256_texto: "594fdad486719c3306607618588cd9e6aa939eab392ecb76ff7d475389e2dc4a"
+sha256_texto: "dd39a554daf3516ca78bd7d35f264aab396dec06193b1ad04ba4e527fe83aa4e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 103, de 15 de junho de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 Autorizar o fornecimento de 12.000 (doze mil) selos de controle, tipo Bebida Alcoólica, cor vermelha, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BEEFEATER</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 750 ml, 45 GL</p>  		</td>  		<td>  			<p>12.000</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BEEFEATER | Caixas de 12 garrafas de 750 ml, 45 GL | 12.000 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

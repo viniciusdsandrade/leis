@@ -31,7 +31,15 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>RJ</p></td></tr><tr><td><p>Município</p></td><td><p>ARARUAMA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>SES RJ HOSPITAL ESTADUAL ROBERTO CHABO</p></td></tr><tr><td><p>Gestão</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2696932</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS UTI II NEONATAL - Cód. 26.02</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS UTI II NEONATAL - Cód. 26.02</p></td></tr><tr><td><p>TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>00 LEITOS UTI II NEONATAL - Cód. 26.02</p></td></tr></table>
+| UF | RJ |
+| --- | --- |
+| Município | ARARUAMA |
+| Estabelecimento | SES RJ HOSPITAL ESTADUAL ROBERTO CHABO |
+| Gestão | ESTADUAL |
+| CNES | 2696932 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 04 LEITOS UTI II NEONATAL - Cód. 26.02 |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 04 LEITOS UTI II NEONATAL - Cód. 26.02 |
+| TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 00 LEITOS UTI II NEONATAL - Cód. 26.02 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

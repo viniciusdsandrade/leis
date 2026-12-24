@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>LEITOS DE SUPORTE VENTILATÓRIO PULMONAR</p></td>      <td rowspan="1" colspan="1"><p>COMPETÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352690</p></td>      <td rowspan="1" colspan="1"><p>LIMEIRA</p></td>      <td rowspan="1" colspan="1"><p>2087103</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE OPERARIA HUMANITARIA LIMEIRA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS N° 640, DE 7 DE ABRIL DE 2021</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>JULHO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | PORTARIA DE AUTORIZAÇÃO | LEITOS DE SUPORTE VENTILATÓRIO PULMONAR | COMPETÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 352690 | LIMEIRA | 2087103 | SOCIEDADE OPERARIA HUMANITARIA LIMEIRA | MUNICIPAL | PORTARIA GM/MS N° 640, DE 7 DE ABRIL DE 2021 | 09 | JULHO |

@@ -23,7 +23,9 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EGRESSO DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>258 - SP</p></td>      <td rowspan="1" colspan="1"><p>Viviane Mazzeto Guimarães</p></td>      <td rowspan="1" colspan="1"><p>07.646</p></td>      <td rowspan="1" colspan="1"><p>SAA-EXP-2022/04552 - Presidente Prudente.</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 258 - SP | Viviane Mazzeto Guimarães | 07.646 | SAA-EXP-2022/04552 - Presidente Prudente. |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

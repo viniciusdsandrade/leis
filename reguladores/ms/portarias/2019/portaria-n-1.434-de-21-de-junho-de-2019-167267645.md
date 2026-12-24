@@ -45,4 +45,7 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Unidade</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>RS</p></td><td><p>Canoas</p></td><td><p>430460</p><p></p></td><td><p>7054254</p></td><td><p>73714</p></td><td><p>UPA 24h Rio Branco</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.209941/2015-22</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td></tr><tr><td><p>RS</p></td><td><p>Canoas</p></td><td><p>430460</p><p></p></td><td><p>7376421</p></td><td><p>72855</p></td><td><p>UPA 24h Guajuviras</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.209941/2015-22</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Unidade | Custeio | Código de Incentivo | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Canoas | 430460 | 7054254 | 73714 | UPA 24h Rio Branco | Opção V | 82.02 | 25000.209941/2015-22 | R$ 1.500.000,00 | Municipal |
+| RS | Canoas | 430460 | 7376421 | 72855 | UPA 24h Guajuviras | Opção III | 82.01 | 25000.209941/2015-22 | R$ 840.000,00 | Municipal |

@@ -25,31 +25,65 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>             1.1. Razão Social       </p><p></p>               </td>    <td>     <p>             1.2. CNPJ       </p><p></p>               </td>   </tr><tr><td>     <p>             EPSON DO BRASIL IND. E    COM. LTDA.       </p><p></p>               </td>    <td>     <p>             52.106.911/0001-00       </p><p></p>               </td>   </tr></table>
+| 1.1. Razão Social | 1.2. CNPJ |
+| --- | --- |
+| EPSON DO BRASIL IND. E COM. LTDA. | 52.106.911/0001-00 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>             EQUIPAMENTO       </p><p></p>               </td>    <td colspan="3">     <p>             SOFTWARE BÁSICO       </p><p></p>               </td>   </tr><tr><td>     <p>             MARCA       </p><p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             MODELO       </p><p></p>               </td>    <td>     <p>             VERSÃO       </p><p></p>               </td>    <td>     <p>             CHECKSUM       </p><p></p>               </td>    <td>     <p>             MEMÓRIA       </p><p></p>               </td>   </tr><tr><td>     <p>             EPSON       </p><p></p>               </td>    <td>     <p>             ECF-IF       </p><p></p>               </td>    <td>     <p>             TM-H6000 FB       </p><p></p>               </td>    <td>     <p>             01.01.01       </p><p></p>               </td>    <td>     <p>             _A1A0 hex       </p><p></p>               </td>    <td>     <p>             M27C4002       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>EPSON</td><td>ECF-IF</td><td>TM-H6000 FB</td><td>01.01.01</td><td>_A1A0 hex</td><td>M27C4002</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE BÁSICO:
 
-<table><tr><td>     <p>             ITEM       </p><p></p>               </td>    <td>     <p>             CARACTERISTICAS       </p><p></p>               </td>    <td>     <p>             SITUAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             3.1.       </p><p></p>               </td>    <td>     <p>             Impressão de cheque       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr><tr><td>     <p>             3.2.       </p><p></p>               </td>    <td>     <p>             Autenticação       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Impressão de cheque | Sim |
+| 3.2. | Autenticação | Sim |
 
 3.3. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO
 
-<table><tr><td colspan="6">     <p>             CANCELAMENTO       </p><p></p>               </td>    <td colspan="4">     <p>             ACRÉSCIMO       </p><p></p>               </td>    <td colspan="4">     <p>             DESCONTO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Cupom Emitido       </p><p></p>               </td>    <td colspan="2">     <p>             Cupom em Emissão       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>   </tr><tr><td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Observação:       </p><p></p>               </td>    <td colspan="12">     <p>             Desconto em ISSQN mediante    parâmetro de programação.       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Desconto em ISSQN mediante parâmetro de programação.</td></tr>
+</table>
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="7">     <p>             LACRAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             Quantidade de Lacres: 01       </p><p></p>               </td>    <td colspan="6">     <p>             Externo: Na parte lateral    traseira do ECF, junto ao módulo fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             Quantidade de Lacres: 01       </p><p></p>               </td>    <td colspan="6">     <p>             Interno: Para lacração    conjunta do Software Básico e do dispositivo da Memória de Fita-detalhe       </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>             PLAQUETA DE IDENTIFICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             Material: Alumínio       </p><p></p>               </td>    <td colspan="2">     <p>             Fixação: Rebitada       </p><p></p>               </td>    <td colspan="2">     <p>             Local: Lateral do Módulo    Fiscal       </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>             MECANISMO IMPRESSOR       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Marca: EPSON       </p><p></p>               </td>    <td colspan="2">     <p>             Modelo: TM-H6000II       </p><p></p>               </td>    <td colspan="2">     <p>             Impressão: térmico e    matricial       </p><p></p>               </td>    <td>     <p>             Colunas: 56       </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>             SENSOR DE PAPEL: ótico       </p><p></p>               </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="7">LACRAÇÃO</td></tr>
+<tr><td>Quantidade de Lacres: 01</td><td colspan="6">Externo: Na parte lateral traseira do ECF, junto ao módulo fiscal</td></tr>
+<tr><td>Quantidade de Lacres: 01</td><td colspan="6">Interno: Para lacração conjunta do Software Básico e do dispositivo da Memória de Fita-detalhe</td></tr>
+<tr><td colspan="7">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="3">Material: Alumínio</td><td colspan="2">Fixação: Rebitada</td><td colspan="2">Local: Lateral do Módulo Fiscal</td></tr>
+<tr><td colspan="7">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: EPSON</td><td colspan="2">Modelo: TM-H6000II</td><td colspan="2">Impressão: térmico e matricial</td><td>Colunas: 56</td></tr>
+<tr><td colspan="7">SENSOR DE PAPEL: ótico</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             LOCAL       </p><p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             FUNÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             conector CN2       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             soquete 2x11 pinos       </p><p></p>               </td>    <td>     <p>             conexão com o módulo da Memória de Fita-Detalhe       </p><p></p>               </td>   </tr><tr><td>     <p>             conector CN3       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             barra de pinos 2x15       </p><p></p>               </td>    <td>     <p>             comunicação serial com o mecanismo impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             conector CN4       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             “flat-cable” 36 vias       </p><p></p>               </td>    <td>     <p>             conexão com a Memória Fiscal (mf)       </p><p></p>               </td>   </tr><tr><td>     <p>             conector CN5       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             soquete 1x10 pinos       </p><p></p>               </td>    <td>     <p>             conexão com a interface de comunicação serial (pc),    via db9-ma externo       </p><p></p>               </td>   </tr><tr><td>     <p>             conector CN6       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             soquete 1x10 pinos       </p><p></p>               </td>    <td>     <p>             conexão com a interface de comunicação serial    (fisco), via db9-ma externo       </p><p></p>               </td>   </tr><tr><td>     <p>             JP1       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             barra de pinos 1x2       </p><p></p>               </td>    <td>     <p>             ativação do modo de intervenção técnica (pinos 1 e    2 desconctados)       </p><p></p>               </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| conector CN2 | interno | soquete 2x11 pinos | conexão com o módulo da Memória de Fita-Detalhe |
+| conector CN3 | interno | barra de pinos 2x15 | comunicação serial com o mecanismo impressor |
+| conector CN4 | interno | “flat-cable” 36 vias | conexão com a Memória Fiscal (mf) |
+| conector CN5 | interno | soquete 1x10 pinos | conexão com a interface de comunicação serial (pc), via db9-ma externo |
+| conector CN6 | interno | soquete 1x10 pinos | conexão com a interface de comunicação serial (fisco), via db9-ma externo |
+| JP1 | interno | barra de pinos 1x2 | ativação do modo de intervenção técnica (pinos 1 e 2 desconctados) |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             CAPACIDADE       </p><p></p>               </td>    <td>     <p>             RECEPTÁCULO ADICIONAL       </p><p></p>               </td>   </tr><tr><td>     <p>             OTP PROM       </p><p></p>               </td>    <td>     <p>             AT27C040       </p><p></p>               </td>    <td>     <p>             512 Kbytes       </p><p></p>               </td>    <td>     <p>             Nenhum       </p><p></p>               </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP PROM | AT27C040 | 512 Kbytes | Nenhum |
 
 4.3. MEMÓRIA DE FITA-DETALHE: possui cartucho removível com capacidade de armazenamento de 128 MB.
 

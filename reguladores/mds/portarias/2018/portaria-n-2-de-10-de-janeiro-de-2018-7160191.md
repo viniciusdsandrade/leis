@@ -37,10 +37,56 @@ HALIM ANTONIO GIRADE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Data De Adesão</p></td><td><p>Quantidade Mensal de Vagas Aceitas</p></td></tr><tr><td><p>AL</p></td><td><p>Cajueiro</p></td><td><p>20/12/2017</p></td><td><p>300</p></td></tr><tr><td><p>AL</p></td><td><p>Major Isidoro</p></td><td><p>19/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Barro Alto</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Mutuípe</p></td><td><p>20/12/2017</p></td><td><p>300</p></td></tr><tr><td><p>BA</p></td><td><p>Xique-Xique</p></td><td><p>21/12/2017</p></td><td><p>300</p></td></tr><tr><td><p>CE</p></td><td><p>Icó</p></td><td><p>21/12/2017</p></td><td><p>600</p></td></tr><tr><td><p>MA</p></td><td><p>Bela Vista do Maranhão</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Tutóia</p></td><td><p>30/12/2017</p></td><td><p>400</p></td></tr><tr><td><p>MG</p></td><td><p>Carangola</p></td><td><p>22/12/2017</p></td><td><p>300</p></td></tr><tr><td><p>MG</p></td><td><p>Catuti</p></td><td><p>24/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Juatuba</p></td><td><p>26/12/2017</p></td><td><p>150</p></td></tr><tr><td><p>MG</p></td><td><p>Limeira do Oeste</p></td><td><p>27/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Matipó</p></td><td><p>22/12/2017</p></td><td><p>200</p></td></tr><tr><td><p>MG</p></td><td><p>Setubinha</p></td><td><p>21/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PA</p></td><td><p>Acará</p></td><td><p>22/12/2017</p></td><td><p>600</p></td></tr><tr><td><p>PA</p></td><td><p>Porto de Moz</p></td><td><p>22/12/2017</p></td><td><p>300</p></td></tr><tr><td><p>PA</p></td><td><p>São João do Araguaia</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Bayeux</p></td><td><p>21/12/2017</p></td><td><p>800</p></td></tr><tr><td><p>PB</p></td><td><p>São José de Caiana</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Altinho</p></td><td><p>27/12/2017</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Brejão</p></td><td><p>26/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Feira Nova</p></td><td><p>27/12/2017</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Gravatá</p></td><td><p>29/12/2017</p></td><td><p>800</p></td></tr><tr><td><p>PE</p></td><td><p>Ipubi</p></td><td><p>27/12/2017</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Palmares</p></td><td><p>26/12/2017</p></td><td><p>600</p></td></tr><tr><td><p>PE</p></td><td><p>Palmeirina</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Tabira</p></td><td><p>21/12/2017</p></td><td><p>300</p></td></tr><tr><td><p>PE</p></td><td><p>Timbaúba</p></td><td><p>26/12/2017</p></td><td><p>200</p></td></tr><tr><td><p>PI</p></td><td><p>Bonfim do Piauí</p></td><td><p>21/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Curimatá</p></td><td><p>19/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Ribeira do Piauí</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>São José do Peixe</p></td><td><p>21/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>RJ</p></td><td><p>Queimados</p></td><td><p>21/12/2017</p></td><td><p>1600</p></td></tr><tr><td><p>RN</p></td><td><p>São Bento do Norte</p></td><td><p>19/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Triunfo Potiguar</p></td><td><p>27/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>RO</p></td><td><p>Cacoal</p></td><td><p>26/12/2017</p></td><td><p>200</p></td></tr><tr><td><p>RR</p></td><td><p>São Luiz</p></td><td><p>20/12/2017</p></td><td><p>100</p></td></tr><tr><td><p>SP</p></td><td><p>Jaboticabal</p></td><td><p>29/12/2017</p></td><td><p>600</p></td></tr><tr><td><p>SP</p></td><td><p>Urupês</p></td><td><p>21/12/2017</p></td><td><p>100</p></td></tr></table>
+| UF | Município | Data De Adesão | Quantidade Mensal de Vagas Aceitas |
+| --- | --- | --- | --- |
+| AL | Cajueiro | 20/12/2017 | 300 |
+| AL | Major Isidoro | 19/12/2017 | 100 |
+| BA | Barro Alto | 20/12/2017 | 100 |
+| BA | Mutuípe | 20/12/2017 | 300 |
+| BA | Xique-Xique | 21/12/2017 | 300 |
+| CE | Icó | 21/12/2017 | 600 |
+| MA | Bela Vista do Maranhão | 20/12/2017 | 100 |
+| MA | Tutóia | 30/12/2017 | 400 |
+| MG | Carangola | 22/12/2017 | 300 |
+| MG | Catuti | 24/12/2017 | 100 |
+| MG | Juatuba | 26/12/2017 | 150 |
+| MG | Limeira do Oeste | 27/12/2017 | 100 |
+| MG | Matipó | 22/12/2017 | 200 |
+| MG | Setubinha | 21/12/2017 | 100 |
+| PA | Acará | 22/12/2017 | 600 |
+| PA | Porto de Moz | 22/12/2017 | 300 |
+| PA | São João do Araguaia | 20/12/2017 | 100 |
+| PB | Bayeux | 21/12/2017 | 800 |
+| PB | São José de Caiana | 20/12/2017 | 100 |
+| PE | Altinho | 27/12/2017 | 150 |
+| PE | Brejão | 26/12/2017 | 100 |
+| PE | Feira Nova | 27/12/2017 | 150 |
+| PE | Gravatá | 29/12/2017 | 800 |
+| PE | Ipubi | 27/12/2017 | 150 |
+| PE | Palmares | 26/12/2017 | 600 |
+| PE | Palmeirina | 20/12/2017 | 100 |
+| PE | Tabira | 21/12/2017 | 300 |
+| PE | Timbaúba | 26/12/2017 | 200 |
+| PI | Bonfim do Piauí | 21/12/2017 | 100 |
+| PI | Curimatá | 19/12/2017 | 100 |
+| PI | Ribeira do Piauí | 20/12/2017 | 100 |
+| PI | São José do Peixe | 21/12/2017 | 100 |
+| RJ | Queimados | 21/12/2017 | 1600 |
+| RN | São Bento do Norte | 19/12/2017 | 100 |
+| RN | Triunfo Potiguar | 27/12/2017 | 100 |
+| RO | Cacoal | 26/12/2017 | 200 |
+| RR | São Luiz | 20/12/2017 | 100 |
+| SP | Jaboticabal | 29/12/2017 | 600 |
+| SP | Urupês | 21/12/2017 | 100 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Data de adesão</p></td><td><p>Quantidade mensal de vagas aceitas</p></td></tr><tr><td><p>BA</p></td><td><p>Chorrochó</p></td><td><p>05/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Santa Quitéria</p></td><td><p>02/01/2018</p></td><td><p>450</p></td></tr><tr><td><p>MG</p></td><td><p>Mato Verde</p></td><td><p>03/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>PB</p></td><td><p>Caaporã</p></td><td><p>04/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>RN</p></td><td><p>Janduís</p></td><td><p>04/01/2018</p></td><td><p>200</p></td></tr></table>
+| UF | Município | Data de adesão | Quantidade mensal de vagas aceitas |
+| --- | --- | --- | --- |
+| BA | Chorrochó | 05/01/2018 | 100 |
+| CE | Santa Quitéria | 02/01/2018 | 450 |
+| MG | Mato Verde | 03/01/2018 | 200 |
+| PB | Caaporã | 04/01/2018 | 300 |
+| RN | Janduís | 04/01/2018 | 200 |
 
 Republicada por ter saído no DOU Nº 8, de 11-01-2018, Seção I, pág. 56, com incorreção no original.

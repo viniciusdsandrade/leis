@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67416/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67416/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67416"
-sha256_texto: "2b63bc6eb54a5e1f15b0741a0463420f18b20313c8d7cf942b79518176c3f1ea"
+sha256_texto: "b431e6148c66b736d9c0c934ad3412f16296ac8611921f46bb499109525eefa7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 45, de 19 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001692015-88888623, expedida em 26 de junho de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>51.230.87623/68</p>  		</td>  		<td>  			<p>JOSE  			ROBERTO BUZELI</p>  		</td>  		<td>  			<p>10010.021666/0815-25</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 51.230.87623/68 | JOSE ROBERTO BUZELI | 10010.021666/0815-25 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

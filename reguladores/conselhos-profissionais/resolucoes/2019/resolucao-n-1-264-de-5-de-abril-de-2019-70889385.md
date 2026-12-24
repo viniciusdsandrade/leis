@@ -23,7 +23,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 **Art. 1º** Homologar a 1ª Reformulação Orçamentária, exercício 2019, do CRMV-TO, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.310.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>1.310.000,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>190.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>190.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.500.000,00</p></td><td><p>TOTAL</p></td><td><p>1.500.000,00</p></td></tr></table>
+| Receita Corrente | 1.310.000,00 | Despesa Corrente | 1.310.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 190.000,00 | Despesa de Capital | 190.000,00 |
+| TOTAL | 1.500.000,00 | TOTAL | 1.500.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

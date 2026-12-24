@@ -27,7 +27,9 @@ Considerando a avaliação da Coordenação Geral do Componente Especializado da
 
 **Art.1º** Fica alterado o atributo referente a valor do medicamento que compõe o CEAF da tabela de Procedimentos do SUS conforme se segue:
 
-<table><tr></tr><tr><td><p>Procedimento Código/Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.61.001-7 SOMATROPINA 4UI INJETÁVEL (POR FRASCO AMPOLA)</p></td><td><p>Valor Serviço Ambulatorial R$ 0,00</p><p>Valor Total Ambulatorial: R$0,00</p></td></tr></table>
+| Procedimento Código/Nome | Alterações |
+| --- | --- |
+| 06.04.61.001-7 SOMATROPINA 4UI INJETÁVEL (POR FRASCO AMPOLA) | Valor Serviço Ambulatorial R$ 0,00<br>Valor Total Ambulatorial: R$0,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência janeiro 2020.
 

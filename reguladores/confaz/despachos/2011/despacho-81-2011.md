@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Educacional Serra dos Órgãos - FSO
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Consime  Consultoria de Sistemas e Métodos Ltda       </p><p></p>               </td>    <td>     <p>             31.262.132/0001-15       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FSO0212011, nome: CONSIME_PAF, versão:  1.2, código MD-5: e6553c4f45bc5f3fae6cca468d1b44b6       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Consime Consultoria de Sistemas e Métodos Ltda | 31.262.132/0001-15 | Laudo de Análise Funcional de PAF-ECF número FSO0212011, nome: CONSIME\_PAF, versão: 1.2, código MD-5: e6553c4f45bc5f3fae6cca468d1b44b6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

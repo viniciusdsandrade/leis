@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Iretama</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>106</p></td>      <td rowspan="1" colspan="1"><p>11/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037479/2024-62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Nova Tebas</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>163</p></td>      <td rowspan="1" colspan="1"><p>11/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037477/2024-73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Xambrê</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>144</p></td>      <td rowspan="1" colspan="1"><p>13/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037472/2024-41</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Iretama | Estiagem - 1.4.1.1.0 | 106 | 11/09/2024 | 59051.037479/2024-62 |
+| PR | Nova Tebas | Estiagem - 1.4.1.1.0 | 163 | 11/09/2024 | 59051.037477/2024-73 |
+| PR | Xambrê | Estiagem - 1.4.1.1.0 | 144 | 13/09/2024 | 59051.037472/2024-41 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

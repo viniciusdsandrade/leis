@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47033/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47033/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47033"
-sha256_texto: "ebbd1506f9cafd4ad98cea975ba06307e70e352d4ba290ccdb6c316adf0bcae0"
+sha256_texto: "ffb925815999c72c28fd6f91649b6be72d0c4e460a32653f60be20a6ab5de44d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 28, de 22 de julho de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA (MG), tendo em vista a comp
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>20.698.791/0001-82 </p>    </td>    <td>    <p>VICOL DO BRASIL    EMPREENDIMENTOS IMOBILIARIOS S/A </p>    </td>    <td>    <p>10660.722094/2013-84 </p>    </td>    <td>    <p>01/08/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 20.698.791/0001-82 | VICOL DO BRASIL EMPREENDIMENTOS IMOBILIARIOS S/A | 10660.722094/2013-84 | 01/08/2013 |
 
 **Art. 2º** - O detalhamento do motivo da exclusão poderá ser obtido no processo administrativo 10660.722094/2013-84, localizado nesta delegacia.
 

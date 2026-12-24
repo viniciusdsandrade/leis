@@ -53,6 +53,33 @@ FABIO ELISSANDRO CASSIMIRO RAMOS
 
 ANEXO I À PORTARIA Nº 196, DE 11 DE DEZEMBRO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>DIA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DA RESTRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARNAVAL</p></td>      <td rowspan="1" colspan="1"><p>12/02/2021</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13/02/2021</p></td>      <td rowspan="1" colspan="1"><p>Sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16/02/2021</p></td>      <td rowspan="1" colspan="1"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17/02/2021</p></td>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEMANA SANTA</p></td>      <td rowspan="1" colspan="1"><p>01/04/2021</p></td>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>02/04/2021</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>04/04/2021</p></td>      <td rowspan="1" colspan="1"><p>Domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCLAMAÇÃO DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>12/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FIM DE ANO</p></td>      <td rowspan="1" colspan="1"><p>24/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>26/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>31/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>01/01/2022</p></td>      <td rowspan="1" colspan="1"><p>Sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>02/01/2022</p></td>      <td rowspan="1" colspan="1"><p>Domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>OPERAÇÃO</td><td>DATA</td><td>DIA</td><td>HORÁRIO DA RESTRIÇÃO</td></tr>
+<tr><td>CARNAVAL</td><td>12/02/2021</td><td>Sexta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>13/02/2021</td><td>Sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>16/02/2021</td><td>Terça-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>17/02/2021</td><td>Quarta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>SEMANA SANTA</td><td>01/04/2021</td><td>Quinta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>02/04/2021</td><td>Sexta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>04/04/2021</td><td>Domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>PROCLAMAÇÃO DA REPÚBLICA</td><td>12/11/2021</td><td>Sexta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>13/11/2021</td><td>Sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>15/11/2021</td><td>Segunda-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>FIM DE ANO</td><td>24/12/2021</td><td>Sexta-feira</td><td>14:00 às 22:00</td></tr>
+<tr><td></td><td>25/12/2021</td><td>Sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>26/12/2021</td><td>Domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>31/12/2021</td><td>Sexta-feira</td><td>14:00 às 22:00</td></tr>
+<tr><td></td><td>01/01/2022</td><td>Sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>02/01/2022</td><td>Domingo</td><td>16:00 às 22:00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FESTEJOS JUNINOS</p></td>      <td rowspan="1" colspan="1"><p>23/06/2021</p></td>      <td rowspan="1" colspan="1"><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>24/06/2021</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>12:00 às 20:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</td></tr>
+<tr><td>FESTEJOS JUNINOS</td><td>23/06/2021</td><td>quarta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>24/06/2021</td><td>quinta-feira</td><td>12:00 às 20:00</td></tr>
+</table>

@@ -31,8 +31,45 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>Prazo para levantamento de Cláusula Suspensiva Parcial</p></td><td><p>30.06.2020</p></td><td><p>CAIXA e Governo Estadual/Municipal</p></td></tr></table>
+| ATIVIDADE | DATA | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de Cláusula Suspensiva Parcial | 30.06.2020 | CAIXA e Governo Estadual/Municipal |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>TERMO DE COMPROMISSO</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>039849037</p></td><td><p>MG</p></td><td><p>Além Paraíba</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039611659</p></td><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039847871</p></td><td><p>MG</p></td><td><p>Betim</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848678</p></td><td><p>MG</p></td><td><p>Cataguases</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039847985</p></td><td><p>MG</p></td><td><p>Contagem</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848344</p></td><td><p>MG</p></td><td><p>Ewbank da Câmara, Matias Barbosa e Visconde do Rio Branco</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848012</p></td><td><p>MG</p></td><td><p>Governador Valadares</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848564</p></td><td><p>MG</p></td><td><p>Ibirité</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039849141</p></td><td><p>MG</p></td><td><p>João Monlevade</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848126</p></td><td><p>MG</p></td><td><p>Juiz de Fora</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848230</p></td><td><p>MG</p></td><td><p>Manhumirim, Lajinha, Ervália, Sabinópolis e Diogo de Vasconcelos</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848782</p></td><td><p>MG</p></td><td><p>Muriaé</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848909</p></td><td><p>MG</p></td><td><p>Nova Lima</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848459</p></td><td><p>MG</p></td><td><p>Ouro Preto</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039849360</p></td><td><p>MG</p></td><td><p>Sabará</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039849256</p></td><td><p>MG</p></td><td><p>Santa Luzia</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039848896</p></td><td><p>MG</p></td><td><p>Timóteo</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040231508</p></td><td><p>PE</p></td><td><p>Abreu e Lima</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040231612</p></td><td><p>PE</p></td><td><p>Cabo de Santo Agostinho</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040231726</p></td><td><p>PE</p></td><td><p>Camaragibe</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040231830</p></td><td><p>PE</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040231944</p></td><td><p>PE</p></td><td><p>Olinda</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040232073</p></td><td><p>PE</p></td><td><p>Paulista</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040232187</p></td><td><p>PE</p></td><td><p>Recife</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039611877</p></td><td><p>RJ</p></td><td><p>Nova Friburgo</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040232418</p></td><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040232523</p></td><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040232304</p></td><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040232637</p></td><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>039612018</p></td><td><p>RJ</p></td><td><p>Teresópolis</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>042126722</p></td><td><p>SP</p></td><td><p>Diadema</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>042126836</p></td><td><p>SP</p></td><td><p>Mauá</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>42126940</p></td><td><p>SP</p></td><td><p>São Bernardo do Campo</p></td><td><p>Obras de Contenção de Encostas</p></td></tr><tr><td><p>040376463</p></td><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>Obras de Contenção de Encostas</p></td></tr></table>
+| TERMO DE COMPROMISSO | UF | MUNICÍPIO | MODALIDADE |
+| --- | --- | --- | --- |
+| 039849037 | MG | Além Paraíba | Obras de Contenção de Encostas |
+| 039611659 | MG | Belo Horizonte | Obras de Contenção de Encostas |
+| 039847871 | MG | Betim | Obras de Contenção de Encostas |
+| 039848678 | MG | Cataguases | Obras de Contenção de Encostas |
+| 039847985 | MG | Contagem | Obras de Contenção de Encostas |
+| 039848344 | MG | Ewbank da Câmara, Matias Barbosa e Visconde do Rio Branco | Obras de Contenção de Encostas |
+| 039848012 | MG | Governador Valadares | Obras de Contenção de Encostas |
+| 039848564 | MG | Ibirité | Obras de Contenção de Encostas |
+| 039849141 | MG | João Monlevade | Obras de Contenção de Encostas |
+| 039848126 | MG | Juiz de Fora | Obras de Contenção de Encostas |
+| 039848230 | MG | Manhumirim, Lajinha, Ervália, Sabinópolis e Diogo de Vasconcelos | Obras de Contenção de Encostas |
+| 039848782 | MG | Muriaé | Obras de Contenção de Encostas |
+| 039848909 | MG | Nova Lima | Obras de Contenção de Encostas |
+| 039848459 | MG | Ouro Preto | Obras de Contenção de Encostas |
+| 039849360 | MG | Sabará | Obras de Contenção de Encostas |
+| 039849256 | MG | Santa Luzia | Obras de Contenção de Encostas |
+| 039848896 | MG | Timóteo | Obras de Contenção de Encostas |
+| 040231508 | PE | Abreu e Lima | Obras de Contenção de Encostas |
+| 040231612 | PE | Cabo de Santo Agostinho | Obras de Contenção de Encostas |
+| 040231726 | PE | Camaragibe | Obras de Contenção de Encostas |
+| 040231830 | PE | Jaboatão dos Guararapes | Obras de Contenção de Encostas |
+| 040231944 | PE | Olinda | Obras de Contenção de Encostas |
+| 040232073 | PE | Paulista | Obras de Contenção de Encostas |
+| 040232187 | PE | Recife | Obras de Contenção de Encostas |
+| 039611877 | RJ | Nova Friburgo | Obras de Contenção de Encostas |
+| 040232418 | RJ | Rio de Janeiro | Obras de Contenção de Encostas |
+| 040232523 | RJ | Rio de Janeiro | Obras de Contenção de Encostas |
+| 040232304 | RJ | Rio de Janeiro | Obras de Contenção de Encostas |
+| 040232637 | RJ | Rio de Janeiro | Obras de Contenção de Encostas |
+| 039612018 | RJ | Teresópolis | Obras de Contenção de Encostas |
+| 042126722 | SP | Diadema | Obras de Contenção de Encostas |
+| 042126836 | SP | Mauá | Obras de Contenção de Encostas |
+| 42126940 | SP | São Bernardo do Campo | Obras de Contenção de Encostas |
+| 040376463 | SP | São Paulo | Obras de Contenção de Encostas |

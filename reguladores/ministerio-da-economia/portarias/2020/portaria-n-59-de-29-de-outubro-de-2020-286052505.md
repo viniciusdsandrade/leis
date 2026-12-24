@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 LI - Resoluções do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020; nº 54, de 22 de junho de 2020, publicada no D.O.U. de 24 de junho de 2020; e nº 105, de 22 de outubro de 2020, publicada no D.O.U. de 23 de outubro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7601.10.00</p></td>      <td rowspan="1" colspan="1"><p>Alumínio não ligado</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>180.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>17/01/2020 a 31/12/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7601.10.00 | Alumínio não ligado | 0% | 180.000 toneladas | 17/01/2020 a 31/12/2020 |
+|  | Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar |  |  |  |
 
 ..................................." (NR)
 

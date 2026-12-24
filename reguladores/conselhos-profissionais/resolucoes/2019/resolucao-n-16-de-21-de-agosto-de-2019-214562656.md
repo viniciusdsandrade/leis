@@ -245,7 +245,13 @@ Comprometo-me a cumprir o disposto na Resolução CFP nº 006/2019 (ou resoluç�
 
 Horário de Trabalho da(o) Responsável Técnica(o):
 
-<table><tr></tr><tr><td><p>Dias da Semana</p></td><td><p>Horário</p></td></tr><tr><td></td><td><p>às</p></td></tr><tr><td></td><td><p>às</p></td></tr><tr><td></td><td><p>às</p></td></tr><tr><td></td><td><p>às</p></td></tr><tr><td></td><td><p>às</p></td></tr></table>
+| Dias da Semana | Horário |
+| --- | --- |
+|  | às |
+|  | às |
+|  | às |
+|  | às |
+|  | às |
 
 Responsável Técnica(o)
 

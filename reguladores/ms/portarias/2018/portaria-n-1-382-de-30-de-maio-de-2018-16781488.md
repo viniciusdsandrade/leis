@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 12.981</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>IBGE</p></td></tr><tr><td><p>CNES: 2777746</p></td><td><p>Hospital Reg Chagas Rodrigues - Piripiri/PI</p></td><td><p></p></td><td><p>220840</p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>10</p></td><td><p></p></td></tr></table>
+| Proposta SAIPS 12.981 | Hospital | Nº leitos | IBGE |
+| --- | --- | --- | --- |
+| CNES: 2777746 | Hospital Reg Chagas Rodrigues - Piripiri/PI |  | 220840 |
+| Leito: 26.01 Adulto |  | 10 |  |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

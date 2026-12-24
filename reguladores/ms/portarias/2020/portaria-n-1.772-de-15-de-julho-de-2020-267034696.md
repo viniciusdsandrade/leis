@@ -53,4 +53,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>SP</p></td><td><p>350550</p></td><td><p>BARRETOS</p></td><td><p>HOSPITAL DE AMOR NOSSA SENHORA</p></td><td><p>9662561</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>16</p></td><td><p>52</p></td><td><p>768.000,00</p></td><td><p>2.304.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350550 | BARRETOS | HOSPITAL DE AMOR NOSSA SENHORA | 9662561 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 16 | 52 | 768.000,00 | 2.304.000,00 |

@@ -39,7 +39,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 41 08 PR 04</p></td></tr><tr><td><p>I - denominação: Hospital Santa Casa de Curitiba/Irmandade da Santa Casa de Misericórdia de Curitiba</p></td></tr><tr><td><p>II - CNPJ: 76.613.835/0001-89</p></td></tr><tr><td><p>III - CNES: 0015334</p></td></tr><tr><td><p>IV - endereço: Praça Rui Barbosa, nº 694, Bairro: Centro, Curitiba/PR, CEP: 80010-030.</p></td></tr></table>
+Nº do SNT: 2 41 08 PR 04
+
+I - denominação: Hospital Santa Casa de Curitiba/Irmandade da Santa Casa de Misericórdia de Curitiba
+
+II - CNPJ: 76.613.835/0001-89
+
+III - CNES: 0015334
+
+IV - endereço: Praça Rui Barbosa, nº 694, Bairro: Centro, Curitiba/PR, CEP: 80010-030.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,17 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 41 08 PR 05</p></td></tr><tr><td><p>I - responsável técnico: Francisco Diniz Affonso da Costa, cirurgião cardíaco, CRM 8448;</p></td></tr><tr><td><p>II - membro: Andrea Dunsch de Aragon Ferreira, cirurgião cardiovascular, CRM 13612;</p></td></tr><tr><td><p>III - membro: Claudinei Collatusso, cirurgião cardiovascular, CRM 19994;</p></td></tr><tr><td><p>IV - membro: Taiana Emilio Checchia de Lima, cardiologista, CRM 29631;</p></td></tr><tr><td><p>V - membro: Daniele de Fatima Fornazari Collatusso, cirurgião cardiovascular, CRM 24385.</p></td></tr></table>
+Nº do SNT: 1 41 08 PR 05
+
+I - responsável técnico: Francisco Diniz Affonso da Costa, cirurgião cardíaco, CRM 8448;
+
+II - membro: Andrea Dunsch de Aragon Ferreira, cirurgião cardiovascular, CRM 13612;
+
+III - membro: Claudinei Collatusso, cirurgião cardiovascular, CRM 19994;
+
+IV - membro: Taiana Emilio Checchia de Lima, cardiologista, CRM 29631;
+
+V - membro: Daniele de Fatima Fornazari Collatusso, cirurgião cardiovascular, CRM 24385.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

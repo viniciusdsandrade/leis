@@ -59,4 +59,9 @@ EDUARDO PAZUELLO
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>ITAPETIM</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE ITAPETIM</p></td>      <td rowspan="1" colspan="1"><p>36000352155202000</p></td>      <td rowspan="1" colspan="1"><p>41500022</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030150192E890026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>PE</td><td>ITAPETIM</td><td>FUNDO MUNICIPAL DE SAUDE DE ITAPETIM</td><td>36000352155202000</td><td>41500022</td><td>250.000,00</td><td>250.000,00</td><td>1030150192E890026</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>250.000,00</td><td></td></tr>
+</table>

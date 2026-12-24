@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Amargosa</p></td>      <td rowspan="1" colspan="1"><p>Tremor de terra - 1.1.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>095</p></td>      <td rowspan="1" colspan="1"><p>03/09/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.009895/2020-47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Planaltino</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>303</p></td>      <td rowspan="1" colspan="1"><p>01/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.009998/2020-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Quixadá</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>09/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010054/2020-82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Tenente Portela</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>426</p></td>      <td rowspan="1" colspan="1"><p>27/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010057/2020-16</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Amargosa | Tremor de terra - 1.1.1.1.0 | 095 | 03/09/2020 | 59051.009895/2020-47 |
+| BA | Planaltino | Estiagem - 1.4.1.1.0 | 303 | 01/10/2020 | 59051.009998/2020-15 |
+| CE | Quixadá | Estiagem - 1.4.1.1.0 | 60 | 09/10/2020 | 59051.010054/2020-82 |
+| RS | Tenente Portela | Estiagem - 1.4.1.1.0 | 426 | 27/10/2020 | 59051.010057/2020-16 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -59,7 +59,9 @@ II – o estabelecimento a seguir indicado ao Anexo Único:
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0850-00</p> </td> <td> <p>100/0310334</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0850-00 | 100/0310334 |
 
 ”.
 

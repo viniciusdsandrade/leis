@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58963/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58963/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58963"
-sha256_texto: "b7aad9deeca95ad3ede659feb863f345736036929598720b52c65aa196266d2d"
+sha256_texto: "396c72692bad7332c39813a04f46fe2750faaec2f0be1982ee26f84cff600de9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 440, de 28 de novembro de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 12/11/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PEDRO  			HERNAN JORDAN POBLETE</p>  		</td>  		<td>  			<p>062.992.087-75</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| PEDRO HERNAN JORDAN POBLETE | 062.992.087-75 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

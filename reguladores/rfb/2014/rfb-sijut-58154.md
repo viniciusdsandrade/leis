@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58154/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58154/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58154"
-sha256_texto: "8ea3075e7a008ed14f2f84cddffdff38a77e03574cc47ae608a5b95d06adf307"
+sha256_texto: "8aa774cc9db2e30e3da8442174b302bb1f4c532de9fb1d19cc9c9bdcd633f803"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 146, de 1º de outubro de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123 / 2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94 / 2011.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			N.º</p>  		</td>  		<td>  			<p>Data  			de início dos Efeitos da Exclusão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MERCADO  			CHAPLIN LTDA - ME</p>  		</td>  		<td>  			<p>06.047.123/0001-64</p>  		</td>  		<td>  			<p>01/11/2011</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| MERCADO CHAPLIN LTDA - ME | 06.047.123/0001-64 | 01/11/2011 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinamento constante no art. 75 da Resolução CGSN nº 94 / 2011.
 

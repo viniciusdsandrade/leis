@@ -37,4 +37,23 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.80.001-0 ENOXAPARINA SÓDICA 40 mg/0,4 mL SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA)</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>T. de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>124</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Feminino</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>9 anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>60 anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>D68.8, I82.0, I82.1, I82.2, I82.3, I82.8, O22.3, O22.5</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.80.001-0 ENOXAPARINA SÓDICA 40 mg/0,4 mL SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| T. de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 124 |
+| Sexo: | Feminino |
+| Idade Mínima | 9 anos |
+| Idade Máxima | 60 anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID: | D68.8, I82.0, I82.1, I82.2, I82.3, I82.8, O22.3, O22.5 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |

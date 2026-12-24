@@ -33,7 +33,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação:DISTRITO FEDERAL</p><p>Processo nº50000.040235/2022-26</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação:DISTRITO FEDERAL
+
+Processo nº50000.040235/2022-26
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2023
 
@@ -41,20 +43,52 @@ Relação de Empreendimentos
 
 A - Programa de Elaboração de Projetos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-011</p></td>      <td rowspan="1" colspan="1"><p>DF-085 (EPTG) e o Eixo Monumental</p></td>      <td rowspan="1" colspan="1"><p>188.384,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-451</p></td>      <td rowspan="1" colspan="1"><p>BR-080 e a BR-070</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa A</p></td>      <td rowspan="1" colspan="1"><p>688.384,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>DF-011</td><td>DF-085 (EPTG) e o Eixo Monumental</td><td>188.384,00</td></tr>
+<tr><td>DF-451</td><td>BR-080 e a BR-070</td><td>500.000,00</td></tr>
+<tr><td colspan="2">Total do Programa A</td><td>688.384,00</td></tr>
+</table>
 
 B - Programa de Recuperação de Obras de Arte Especiais - Pontes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-180</p></td>      <td rowspan="1" colspan="1"><p>DF-180 ( Rio Melchior)</p></td>      <td rowspan="1" colspan="1"><p>4.783.492,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-079</p></td>      <td rowspan="1" colspan="1"><p>DF-079 (Córrego Vereda da Cruz )</p></td>      <td rowspan="1" colspan="1"><p>1.028.337,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa B</p></td>      <td rowspan="1" colspan="1"><p>5.811.829,74</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>DF-180</td><td>DF-180 ( Rio Melchior)</td><td>4.783.492,13</td></tr>
+<tr><td>DF-079</td><td>DF-079 (Córrego Vereda da Cruz )</td><td>1.028.337,61</td></tr>
+<tr><td colspan="2">Total do Programa B</td><td>5.811.829,74</td></tr>
+</table>
 
 C - Programa de Construção de Passarela
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-003(EPIA)</p></td>      <td rowspan="1" colspan="1"><p>DF-009 e DF-010</p></td>      <td rowspan="1" colspan="1"><p>3.692.182,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-020</p></td>      <td rowspan="1" colspan="1"><p>Km 21,3 da rodovia BR-020</p></td>      <td rowspan="1" colspan="1"><p>2.629.821,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa C</p></td>      <td rowspan="1" colspan="1"><p>6.322.003,29</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>DF-003(EPIA)</td><td>DF-009 e DF-010</td><td>3.692.182,15</td></tr>
+<tr><td>BR-020</td><td>Km 21,3 da rodovia BR-020</td><td>2.629.821,14</td></tr>
+<tr><td colspan="2">Total do Programa C</td><td>6.322.003,29</td></tr>
+</table>
 
 D - Programa De Fiscalização/Gerenciamento de Obras de Infraestrutura Urbana
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-003/ DF-035/DF-001 e DF-015</p></td>      <td rowspan="1" colspan="1"><p>Viaduto de acesso ao Noroeste, Viaduto da ESAF, Viaduto do ltapoã-Paranoá.</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa D</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>DF-003/ DF-035/DF-001 e DF-015</td><td>Viaduto de acesso ao Noroeste, Viaduto da ESAF, Viaduto do ltapoã-Paranoá.</td><td>400.000,00</td></tr>
+<tr><td colspan="2">Total do Programa D</td><td>400.000,00</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Programa de Elaboração de Projetos</p></td>      <td rowspan="1" colspan="1"><p>187.794,67</p></td>      <td rowspan="1" colspan="1"><p>187.794,67</p></td>      <td rowspan="1" colspan="1"><p>187.794,67</p></td>      <td rowspan="1" colspan="1"><p>125.000,00</p></td>      <td rowspan="1" colspan="1"><p>688.384,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Programa de Recuperação de Obras de Artes Especiais - Pontes</p></td>      <td rowspan="1" colspan="1"><p>1.452.957,44</p></td>      <td rowspan="1" colspan="1"><p>1.452.957,44</p></td>      <td rowspan="1" colspan="1"><p>1.452.957,44</p></td>      <td rowspan="1" colspan="1"><p>1.452.957,44</p></td>      <td rowspan="1" colspan="1"><p>5.811.829,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Programa de Construção de Passarela</p></td>      <td rowspan="1" colspan="1"><p>1.580.500,82</p></td>      <td rowspan="1" colspan="1"><p>1.580.500,82</p></td>      <td rowspan="1" colspan="1"><p>1.580.500,82</p></td>      <td rowspan="1" colspan="1"><p>1.580.500,82</p></td>      <td rowspan="1" colspan="1"><p>6.322.003,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Programa De Fiscalização/Gerenciamento de Obras de Infraestrutura Urbana</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>400.00000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p><p></p></td>      <td rowspan="1" colspan="1"><p>3.321.252,92</p></td>      <td rowspan="1" colspan="1"><p>3.321.252,92</p></td>      <td rowspan="1" colspan="1"><p>3.321.252,92</p></td>      <td rowspan="1" colspan="1"><p>3.258.428,26</p></td>      <td rowspan="1" colspan="1"><p>13.222.217,03</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>A - Programa de Elaboração de Projetos</td><td>187.794,67</td><td>187.794,67</td><td>187.794,67</td><td>125.000,00</td><td>688.384,00</td></tr>
+<tr><td>B - Programa de Recuperação de Obras de Artes Especiais - Pontes</td><td>1.452.957,44</td><td>1.452.957,44</td><td>1.452.957,44</td><td>1.452.957,44</td><td>5.811.829,74</td></tr>
+<tr><td>C - Programa de Construção de Passarela</td><td>1.580.500,82</td><td>1.580.500,82</td><td>1.580.500,82</td><td>1.580.500,82</td><td>6.322.003,29</td></tr>
+<tr><td>D - Programa De Fiscalização/Gerenciamento de Obras de Infraestrutura Urbana</td><td>100.000,00</td><td>100.000,00</td><td>100.000,00</td><td>100.000,00</td><td>400.00000</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>3.321.252,92</td><td>3.321.252,92</td><td>3.321.252,92</td><td>3.258.428,26</td><td>13.222.217,03</td></tr>
+</table>

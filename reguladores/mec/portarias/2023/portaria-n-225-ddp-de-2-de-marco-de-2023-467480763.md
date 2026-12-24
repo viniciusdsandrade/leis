@@ -29,7 +29,11 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Raimundo Rauber</p></td>      <td rowspan="1" colspan="1"><p>8,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Diego Fernando Roters</p></td>      <td rowspan="1" colspan="1"><p>8,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Alan Carlos Batistão</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Lucas Raimundo Rauber | 8,89 |
+| 2º | Diego Fernando Roters | 8,58 |
+| 3º | Alan Carlos Batistão | 8,56 |
 
 Lista de candidatos com deficiência:
 

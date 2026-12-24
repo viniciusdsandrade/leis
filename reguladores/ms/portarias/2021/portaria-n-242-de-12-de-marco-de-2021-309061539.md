@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 09 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Vicente / Fundação de Estudos das Doenças do Fígado Koutoulas Ribeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 81.190.449/0002-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3075516</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Vicente Machado, nº 401, Centro, Curitiba/PR, CEP: 80.420-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 09 PR 03
+
+I - denominação: Hospital São Vicente / Fundação de Estudos das Doenças do Fígado Koutoulas Ribeiro
+
+II - CNPJ: 81.190.449/0002-42
+
+III - CNES: 3075516
+
+IV - endereço: Avenida Vicente Machado, nº 401, Centro, Curitiba/PR, CEP: 80.420-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,29 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 09 PR 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Nertan Luiz Tefilli, cirurgião geral e cirurgião do aparelho digestivo, CRM 20297 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Leandro Billo, cirurgião geral, CRM 22265 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fabiana Ligia Lora Campos, gastroenterologista, CRM 20104 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Igor Luna Peixoto, cirurgião do aparelho digestivo, CRM 29925 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marco Antonio Paviani, anestesiologista, CRM 11305 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Tiago Rosset, anestesiologista, CRM 22894 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Eduardo Bassoi Duarte, anestesiologista, CRM 21077 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Ricardo Wagner, anestesiologista, CRM 20112 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Marcelo Juvenal Krul, anestesiologista, CRM 28327 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Daniel Baptista Pires Bittar, anestesiologista, CRM 27022 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Claudio Wagner, anestesiologista, CRM 28107 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 09 PR 04
+
+I - responsável técnico: Nertan Luiz Tefilli, cirurgião geral e cirurgião do aparelho digestivo, CRM 20297 - PR;
+
+II - membro: Leandro Billo, cirurgião geral, CRM 22265 - PR;
+
+III - membro: Fabiana Ligia Lora Campos, gastroenterologista, CRM 20104 - PR;
+
+IV - membro: Igor Luna Peixoto, cirurgião do aparelho digestivo, CRM 29925 - PR;
+
+V - membro: Marco Antonio Paviani, anestesiologista, CRM 11305 - PR;
+
+VI - membro: Tiago Rosset, anestesiologista, CRM 22894 - PR;
+
+VII - membro: Eduardo Bassoi Duarte, anestesiologista, CRM 21077 - PR;
+
+VIII - membro: Ricardo Wagner, anestesiologista, CRM 20112 - PR;
+
+IX - membro: Marcelo Juvenal Krul, anestesiologista, CRM 28327 - PR;
+
+X - membro: Daniel Baptista Pires Bittar, anestesiologista, CRM 27022 - PR;
+
+XI - membro: Claudio Wagner, anestesiologista, CRM 28107 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

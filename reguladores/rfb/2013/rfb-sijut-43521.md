@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43521/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43521/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43521"
-sha256_texto: "2a4fee99a09076fbc34bc76d0aad9972b4359c7c016489b7cba48496447cf1a8"
+sha256_texto: "d5855a4f93d2f3ab011700b697c4425163c184d2675e6bcf429d0e351f8ecfdd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/COR nº 22, de 1º de julho de 2013
@@ -35,8 +35,17 @@ Candidatos Selecionados
 
 Área de Especialização: 1.6 - Engenheiros de Diversas Áreas
 
-<table>   <tr>    <td>    <p>Class </p>    </td>    <td>    <p>Candidato </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>1 </p>    </td>    <td>    <p>FELISBERTO GERALDO SANTIAGO </p>    </td>    <td>    <p>253.028.766-04 </p>    </td>   </tr>   <tr>    <td>    <p>2 </p>    </td>    <td>    <p>JOSE EDUARDO CARDOSO LOPES </p>    </td>    <td>    <p>529.687.077-87 </p>    </td>   </tr>   <tr>    <td>    <p>3 </p>    </td>    <td>    <p>NEY PINTO VIANNA FILHO </p>    </td>    <td>    <p>285.501.371-20 </p>    </td>   </tr>   <tr>    <td>    <p>4 </p>    </td>    <td>    <p>JOELSON PEREIRA DIB </p>    </td>    <td>    <p>130.495.528-16 </p>    </td>   </tr>   <tr>    <td>    <p>5 </p>    </td>    <td>    <p>RENATO EBOLI GONÇALVES FERREIRA </p>    </td>    <td>    <p>528.951.737-53 </p>    </td>   </tr>   <tr>    <td>    <p>6 </p>    </td>    <td>    <p>GERSON DA COSTA MELO </p>    </td>    <td>    <p>314.289.591-49 </p>    </td>   </tr>  </table>
+| Class | Candidato | CPF |
+| --- | --- | --- |
+| 1 | FELISBERTO GERALDO SANTIAGO | 253.028.766-04 |
+| 2 | JOSE EDUARDO CARDOSO LOPES | 529.687.077-87 |
+| 3 | NEY PINTO VIANNA FILHO | 285.501.371-20 |
+| 4 | JOELSON PEREIRA DIB | 130.495.528-16 |
+| 5 | RENATO EBOLI GONÇALVES FERREIRA | 528.951.737-53 |
+| 6 | GERSON DA COSTA MELO | 314.289.591-49 |
 
 Área de Especialização: 1.3 - Engenheiros Eletricistas
 
-<table>   <tr>    <td>    <p>Class. </p>    </td>    <td>    <p>Candidato </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>1 </p>    </td>    <td>    <p>ALOYSIO MOREIRA SALLES </p>    </td>    <td>    <p>458.622.307-34 </p>    </td>   </tr>  </table>
+| Class. | Candidato | CPF |
+| --- | --- | --- |
+| 1 | ALOYSIO MOREIRA SALLES | 458.622.307-34 |

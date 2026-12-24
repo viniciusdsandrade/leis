@@ -33,11 +33,97 @@ Presidente do Conselho
 
 Balanço Financeiro Período: Janeiro/2015 a Dezembro/2015
 
-<table><tr></tr><tr><td><p>INGRESSOS</p></td><td></td></tr><tr><td><p>Receita Orçamentária</p></td><td></td></tr><tr><td><p>Receita Realizada</p></td><td></td></tr><tr><td><p>Receitas Correntes</p></td><td></td></tr><tr><td><p>Receita de Contribuições</p></td><td><p>8.654.286,23</p></td></tr><tr><td><p>Contribuições das Categorias</p></td><td><p>6.699.809,56</p></td></tr><tr><td><p>Profissionais e Econômicas</p></td><td><p>6.699.809,56</p></td></tr><tr><td><p>Anuidades de Pessoas Físicas</p></td><td></td></tr><tr><td><p>Anuidades de pessoas Jurídicas</p></td><td><p>2.203.618,91</p></td></tr><tr><td></td><td><p>4.496.190,65</p></td></tr><tr><td><p>Receita Patrimoniais</p></td><td></td></tr><tr><td><p>Receitas Imobiliárias</p></td><td><p>418.159,41</p></td></tr><tr><td><p>Aplicação Financeira de Liquidação Imediata</p></td><td><p>16.337,59</p></td></tr><tr><td><p>Aplicação Financeira Poupança e Renda Fixa</p></td><td><p>401.681,00</p></td></tr><tr><td></td><td><p>140,82</p></td></tr><tr><td><p>Receitas de Serviços</p></td><td></td></tr><tr><td><p>Serviços Administrativos</p></td><td><p>1.122.221,33</p></td></tr><tr><td></td><td><p>1.122.221,33</p></td></tr><tr><td><p>Outras Receitas Correntes</p></td><td></td></tr><tr><td><p>Multas e Juros de Mora</p></td><td><p>414.096,03</p></td></tr><tr><td><p>Multas e Juros de Mora das Contribuições</p></td><td><p>306.749,76</p></td></tr><tr><td></td><td><p>306.749,76</p></td></tr><tr><td><p>Multas de Outras Origens</p></td><td></td></tr><tr><td><p>Multas pelo Exercício Ilegal da Profissão</p></td><td><p>60.243,30</p></td></tr><tr><td></td><td><p>60.243,30</p></td></tr><tr><td><p>Recuperação de Despesas de Exercícios Anteriores</p></td><td><p>28.786.83</p></td></tr><tr><td><p>Recuperação de despesas de Exercícios Anteriores</p></td><td><p>28.786.83</p></td></tr><tr><td><p>Receitas Diversas</p></td><td></td></tr><tr><td><p>Receitas c/inscritos em Concurso Público</p></td><td><p>18.316,14</p></td></tr><tr><td></td><td><p>18.316,14</p></td></tr><tr><td><p>Recebimento Extra Orçamentários</p></td><td><p>3.900.212,00</p></td></tr><tr><td><p>Inscrição de Restos a Pagar Processados</p></td><td><p>7.356,87</p></td></tr><tr><td><p>Outros Recebimentos Extra Orçamentários</p></td><td><p>3.892.855,13</p></td></tr><tr><td><p>Saldo em espécie do Exercício Anterior</p></td><td><p>1.147.418.18</p></td></tr><tr><td><p>Total</p></td><td><p>13.701.916,51</p></td></tr></table>
+| INGRESSOS |  |
+| --- | --- |
+| Receita Orçamentária |  |
+| Receita Realizada |  |
+| Receitas Correntes |  |
+| Receita de Contribuições | 8.654.286,23 |
+| Contribuições das Categorias | 6.699.809,56 |
+| Profissionais e Econômicas | 6.699.809,56 |
+| Anuidades de Pessoas Físicas |  |
+| Anuidades de pessoas Jurídicas | 2.203.618,91 |
+|  | 4.496.190,65 |
+| Receita Patrimoniais |  |
+| Receitas Imobiliárias | 418.159,41 |
+| Aplicação Financeira de Liquidação Imediata | 16.337,59 |
+| Aplicação Financeira Poupança e Renda Fixa | 401.681,00 |
+|  | 140,82 |
+| Receitas de Serviços |  |
+| Serviços Administrativos | 1.122.221,33 |
+|  | 1.122.221,33 |
+| Outras Receitas Correntes |  |
+| Multas e Juros de Mora | 414.096,03 |
+| Multas e Juros de Mora das Contribuições | 306.749,76 |
+|  | 306.749,76 |
+| Multas de Outras Origens |  |
+| Multas pelo Exercício Ilegal da Profissão | 60.243,30 |
+|  | 60.243,30 |
+| Recuperação de Despesas de Exercícios Anteriores | 28.786.83 |
+| Recuperação de despesas de Exercícios Anteriores | 28.786.83 |
+| Receitas Diversas |  |
+| Receitas c/inscritos em Concurso Público | 18.316,14 |
+|  | 18.316,14 |
+| Recebimento Extra Orçamentários | 3.900.212,00 |
+| Inscrição de Restos a Pagar Processados | 7.356,87 |
+| Outros Recebimentos Extra Orçamentários | 3.892.855,13 |
+| Saldo em espécie do Exercício Anterior | 1.147.418.18 |
+| Total | 13.701.916,51 |
 
 Balanço Financeiro - Período: Janeiro/2017 a Dezembro/2017
 
-<table><tr></tr><tr><td><p>Ingressos</p></td><td><p>R$</p></td></tr><tr><td><p>Receita Orçamentária</p></td><td><p>10.252.830,18</p></td></tr><tr><td><p>Receita Realizada</p></td><td><p>10.252.930,18</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>10.218.510,18</p></td></tr><tr><td><p>Receitas de Contribuições</p></td><td><p>8.073.724,40</p></td></tr><tr><td><p>Contribuições das Categorias</p></td><td><p>8.073.724,40</p></td></tr><tr><td><p>Profissionais e Econômicas</p></td><td></td></tr><tr><td><p>Anuidades de Pessoas Físicas</p></td><td><p>3.027.821,16</p></td></tr><tr><td><p>Anuidades de Pessoas Jurídicas</p></td><td><p>5.045.903,24</p></td></tr><tr><td><p>Receitas Patrimoniais</p></td><td><p>487.291,83</p></td></tr><tr><td><p>Receitas Imobiliárias</p></td><td><p>39.914,09</p></td></tr><tr><td><p>Aplicação Financeira de Liquidação Imediata</p></td><td><p>447.315,06</p></td></tr><tr><td><p>Aplicação Financeira Poupança e Renda Fixa</p></td><td><p>62,68</p></td></tr><tr><td><p>Receitas de Serviços</p></td><td><p>1.214.117,04</p></td></tr><tr><td><p>Serviços Administrativos</p></td><td><p>1.214.117,04</p></td></tr><tr><td><p>Outras Receitas Correntes</p></td><td><p>443.376,91</p></td></tr><tr><td><p>Multas e Juros de Mora</p></td><td><p>443.376,91</p></td></tr><tr><td><p>Multas e Juros de Mora das Contribuições</p></td><td><p>401.489,00</p></td></tr><tr><td><p>Multas de Outras Origens</p></td><td><p>41.887,91</p></td></tr><tr><td><p>Multas pelo Exercício Ilegal da Profissão</p></td><td><p>41.887,91</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>34.420,00</p></td></tr><tr><td><p>Alienação de Bens</p></td><td><p>34.420,00</p></td></tr><tr><td><p>Recebimentos Extra Orçamentários</p></td><td><p>4.686.265,71</p></td></tr><tr><td><p>Inscrição de Restos a Pagar Processados</p></td><td><p>16.280,17</p></td></tr><tr><td><p>Outros Recebimentos Extra Orçamentários</p></td><td><p>4.669.985,54</p></td></tr><tr><td><p>Saldo em espécie do Exercício Anterior</p></td><td><p>2.366.135,59</p></td></tr><tr><td><p>Total</p></td><td><p>17.305.331,48</p></td></tr><tr><td><p>Dispendios</p></td><td><p>R$</p></td></tr><tr><td><p>Despesa Orçamentária</p></td><td><p>9.542.406,73</p></td></tr><tr><td><p>Crédito Empenhado Liquidado</p></td><td><p>16.280,17</p></td></tr><tr><td><p>Crédito Empenhado Liquidado Pago</p></td><td><p>9.526.126,56</p></td></tr><tr><td><p>Credito Emp.Liquidado Pago - Desp. Correntes</p></td><td><p>9.264.924,75</p></td></tr><tr><td><p>Pessoal e Encargos Sociais</p></td><td><p>3.046,861,21</p></td></tr><tr><td><p>Pessoal e Encargos Sociais Aplicações Diretas</p></td><td><p>3.046.861,21</p></td></tr><tr><td><p>Vencimentos e Vantagens Fixas</p></td><td><p>2.120.033,50</p></td></tr><tr><td><p>Obrigações Patronais</p></td><td><p>720.336,96</p></td></tr><tr><td><p>Outras Despesas Variáveis - Pessoal Civil</p></td><td><p>206.490,75</p></td></tr><tr><td></td><td><p>6.218.063,54</p></td></tr><tr><td><p>Outras Despesas Correntas</p></td><td><p>2.432.804,60</p></td></tr><tr><td><p>Transferências Intragovernamentais</p></td><td><p>3.785.258,94</p></td></tr><tr><td><p>Outras Despesas Correntes</p></td><td></td></tr><tr><td><p>Credito Emp. Liquidado - Despesas de Capital</p></td><td><p>261.201,81</p></td></tr><tr><td><p>Investimentos</p></td><td><p>261.201,81</p></td></tr><tr><td><p>Investimentos Aplicações Diretas</p></td><td><p>261.201,81</p></td></tr><tr><td><p>Obras e Instalações</p></td><td><p>21.112,88</p></td></tr><tr><td><p>Equipamento e Material Permanente</p></td><td><p>240.088,93</p></td></tr><tr><td><p>Pagamento Extra Orçamentários</p></td><td><p>4.680.332,61</p></td></tr><tr><td><p>Pagamento de Restos a Pagar Processados</p></td><td><p>10.422,26</p></td></tr><tr><td><p>Outros Pagamentos Extra Orçamentários</p></td><td><p>4.669.910,35</p></td></tr><tr><td><p>Saldo para o Exercício Seguinte</p></td><td><p>3.082.592,14</p></td></tr><tr><td><p>Total</p></td><td><p>17.305.331,48</p></td></tr></table>
+| Ingressos | R$ |
+| --- | --- |
+| Receita Orçamentária | 10.252.830,18 |
+| Receita Realizada | 10.252.930,18 |
+| Receita Corrente | 10.218.510,18 |
+| Receitas de Contribuições | 8.073.724,40 |
+| Contribuições das Categorias | 8.073.724,40 |
+| Profissionais e Econômicas |  |
+| Anuidades de Pessoas Físicas | 3.027.821,16 |
+| Anuidades de Pessoas Jurídicas | 5.045.903,24 |
+| Receitas Patrimoniais | 487.291,83 |
+| Receitas Imobiliárias | 39.914,09 |
+| Aplicação Financeira de Liquidação Imediata | 447.315,06 |
+| Aplicação Financeira Poupança e Renda Fixa | 62,68 |
+| Receitas de Serviços | 1.214.117,04 |
+| Serviços Administrativos | 1.214.117,04 |
+| Outras Receitas Correntes | 443.376,91 |
+| Multas e Juros de Mora | 443.376,91 |
+| Multas e Juros de Mora das Contribuições | 401.489,00 |
+| Multas de Outras Origens | 41.887,91 |
+| Multas pelo Exercício Ilegal da Profissão | 41.887,91 |
+| Receitas de Capital | 34.420,00 |
+| Alienação de Bens | 34.420,00 |
+| Recebimentos Extra Orçamentários | 4.686.265,71 |
+| Inscrição de Restos a Pagar Processados | 16.280,17 |
+| Outros Recebimentos Extra Orçamentários | 4.669.985,54 |
+| Saldo em espécie do Exercício Anterior | 2.366.135,59 |
+| Total | 17.305.331,48 |
+| Dispendios | R$ |
+| Despesa Orçamentária | 9.542.406,73 |
+| Crédito Empenhado Liquidado | 16.280,17 |
+| Crédito Empenhado Liquidado Pago | 9.526.126,56 |
+| Credito Emp.Liquidado Pago - Desp. Correntes | 9.264.924,75 |
+| Pessoal e Encargos Sociais | 3.046,861,21 |
+| Pessoal e Encargos Sociais Aplicações Diretas | 3.046.861,21 |
+| Vencimentos e Vantagens Fixas | 2.120.033,50 |
+| Obrigações Patronais | 720.336,96 |
+| Outras Despesas Variáveis - Pessoal Civil | 206.490,75 |
+|  | 6.218.063,54 |
+| Outras Despesas Correntas | 2.432.804,60 |
+| Transferências Intragovernamentais | 3.785.258,94 |
+| Outras Despesas Correntes |  |
+| Credito Emp. Liquidado - Despesas de Capital | 261.201,81 |
+| Investimentos | 261.201,81 |
+| Investimentos Aplicações Diretas | 261.201,81 |
+| Obras e Instalações | 21.112,88 |
+| Equipamento e Material Permanente | 240.088,93 |
+| Pagamento Extra Orçamentários | 4.680.332,61 |
+| Pagamento de Restos a Pagar Processados | 10.422,26 |
+| Outros Pagamentos Extra Orçamentários | 4.669.910,35 |
+| Saldo para o Exercício Seguinte | 3.082.592,14 |
+| Total | 17.305.331,48 |
 
 Belo Horizonte, 31 de dezembro de 2017
 

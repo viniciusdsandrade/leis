@@ -29,7 +29,15 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º.** Fica desabilitado o número de leitos de UTI, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>RS</p></td></tr><tr><td><p>Município</p></td><td><p>PORTO ALEGRE</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>ASSOCIAÇÃO HOSPITALAR VILA NOVA</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2693801</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>02 LEITOS UTI ADULTO - Cód. 26.96</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>02 LEITOS UTI ADULTO - Cód. 26.96</p></td></tr><tr><td><p>TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>00 LEITOS ADULTO - Cód. 26.96</p></td></tr></table>
+| UF | RS |
+| --- | --- |
+| Município | PORTO ALEGRE |
+| Estabelecimento | ASSOCIAÇÃO HOSPITALAR VILA NOVA |
+| Gestão | MUNICIPAL |
+| CNES | 2693801 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 02 LEITOS UTI ADULTO - Cód. 26.96 |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 02 LEITOS UTI ADULTO - Cód. 26.96 |
+| TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 00 LEITOS ADULTO - Cód. 26.96 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

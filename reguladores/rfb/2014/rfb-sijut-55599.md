@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55599/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55599/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55599"
-sha256_texto: "d135652f90c4d41386bee5001fa7c2941da2ca8c29d1c218c6ca2f7917e1c93b"
+sha256_texto: "1461e5c35bcf9172ae9c0ed8fe1dee77e228a0116d5a6fa2efb301ac42de96a4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 106, de 26 de agosto de 2014
@@ -25,6 +25,8 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da
 
 **Artigo 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por inexistência de fato conforme disposto no artigo 27, inciso II, letra “a”, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>F.  			P. TRANSPORTES LTDA</p>  		</td>  		<td>  			<p>85.483.949/0001-42</p>  		</td>  		<td>  			<p>10980.726070/2011-10</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| F. P. TRANSPORTES LTDA | 85.483.949/0001-42 | 10980.726070/2011-10 |
 
 EDAIR RIBEIRO DA SILVA

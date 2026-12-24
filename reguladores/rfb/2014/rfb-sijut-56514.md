@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56514/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56514/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56514"
-sha256_texto: "a68c9d661461e2add224f1d12f18f179334b536632c0e1e9aa2b9c75384c7040"
+sha256_texto: "75c6ffdc55ffc0d00cf7e948d60445b6cbb4116f19c594a8b9577d4b4b2df243"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 310, de 23 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.470, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11707.720740/2014-39</p>  		</td>  		<td>  			<p>33.141.896/0001-88</p>  		</td>  		<td>  			<p>CONTAL  			PROJETOS DE ENGENHARIA E CONSTRUÇÕES S A</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720740/2014-39 | 33.141.896/0001-88 | CONTAL PROJETOS DE ENGENHARIA E CONSTRUÇÕES S A |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

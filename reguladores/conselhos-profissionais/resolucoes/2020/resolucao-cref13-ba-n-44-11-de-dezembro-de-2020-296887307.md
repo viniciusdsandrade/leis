@@ -37,11 +37,15 @@ CONSIDERANDO a deliberação tomada em Reunião Plenária do CREF13/BA realizada
 
 Receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.748.275,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO | R$ 1.748.275,00 |
+| --- | --- |
 
 Despesas de Capital:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.013 - SEDE</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.002 - Reformas</p></td>      <td rowspan="1" colspan="1"><p>R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.009 - Equipamentos de Informática</p></td>      <td rowspan="1" colspan="1"><p>R$ 208.275,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.02.013 - SEDE | R$ 1.490.000,00 |
+| --- | --- |
+| 6.2.2.1.01.02.002 - Reformas | R$ 50.000,00 |
+| 6.2.2.1.01.02.009 - Equipamentos de Informática | R$ 208.275,00 |
 
 **Art. 2º** - Os recursos utilizados para a cobertura do crédito Adicional Especial serão oriundos do Superávit Financeiro do Exercício de 2019, no valor de R$ 7.029.511,09 (sete milhões e vinte e nove mil, quinhentos e onze reais e nove centavos).
 

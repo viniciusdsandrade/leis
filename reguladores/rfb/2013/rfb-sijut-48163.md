@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48163/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48163/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48163"
-sha256_texto: "f0b32e1410e7b972c2e3f969cb52796d564fbd2b9f7a05f9578a8506b17e1234"
+sha256_texto: "32011cd8dfc3e715fd0d37684a61bfce7414dfb68f05bc71be87e7d0f970c986"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 1679, de 27 de novembro de 2013
@@ -27,7 +27,14 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 ANEXO IX - CHEFES DE EQUIPE
 
-<table>   <tr>    <td>    <p>Região Fiscal </p>    <p> </p>    </td>    <td>    <p>Unidades </p>    </td>    <td>    <p>Categoria </p>    </td>    <td>    <p>Cargo/Função </p>    </td>    <td>    <p>Quantidade </p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>9ª </p>    </td>    <td rowspan="5">    <p>DRF - Maringá (PR) </p>    </td>    <td>    <p>EAC </p>    </td>    <td>    <p>FG-2 </p>    </td>    <td>    <p>2</p>    </td>   </tr>   <tr>    <td>    <p>EAD </p>    </td>    <td>    <p>FG-3 </p>    </td>    <td>    <p>1 </p>    </td>   </tr>   <tr>    <td>    <p>E AT </p>    </td>    <td>    <p>FG-2 </p>    </td>    <td>    <p>2 </p>    </td>   </tr>   <tr>    <td>    <p>EFI </p>    </td>    <td>    <p>FG-2 </p>    </td>    <td>    <p>2 </p>    </td>   </tr>   <tr>    <td>    <p>ERA </p>    </td>    <td>    <p>FG-2 </p>    </td>    <td>    <p>1 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="5">9ª</td><td rowspan="5">DRF - Maringá (PR)</td><td>EAC</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EAD</td><td>FG-3</td><td>1</td></tr>
+<tr><td>E AT</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EFI</td><td>FG-2</td><td>2</td></tr>
+<tr><td>ERA</td><td>FG-2</td><td>1</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

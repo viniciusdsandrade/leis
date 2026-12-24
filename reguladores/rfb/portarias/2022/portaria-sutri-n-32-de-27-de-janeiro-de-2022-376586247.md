@@ -31,4 +31,6 @@ FERNANDO MOMBELLI
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise e julgamento de processos administrativos fiscais</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,37</p></td>     </tr>    </tbody>   </table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Análise e julgamento de processos administrativos fiscais | 1,00 | 1,37 |

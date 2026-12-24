@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>G2 SISTEMAS LTDA – ME</p> </td> <td> <p>13.090.521/0001-29</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0592017, nome: G2 FARMA PDV, versão: 4.0, código</p> <p>MD5: d76c8b6a88ab8a7f77ea041880688893 G2PDV</p> </td> </tr><tr><td> <p>LAP INFORMATICA LTDA</p> </td> <td> <p>08.067.852/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0022018, nome: LAPWIN10, versão: 6.0, código</p> <p>MD5: 30ae46d17305099f5a92f7d458a3cd84 LAPWIN10</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| G2 SISTEMAS LTDA – ME | 13.090.521/0001-29 | Laudo de Análise Funcional PAF-ECF número: FVC0592017, nome: G2 FARMA PDV, versão: 4.0, código<br>MD5: d76c8b6a88ab8a7f77ea041880688893 G2PDV |
+| LAP INFORMATICA LTDA | 08.067.852/0001-08 | Laudo de Análise Funcional PAF-ECF número: FVC0022018, nome: LAPWIN10, versão: 6.0, código<br>MD5: 30ae46d17305099f5a92f7d458a3cd84 LAPWIN10 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

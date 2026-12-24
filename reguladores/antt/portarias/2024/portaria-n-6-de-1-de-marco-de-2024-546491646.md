@@ -133,4 +133,27 @@ JOSE AIRES AMARAL FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE REQUERIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PRAZO TOTAL</p><p>(dias úteis)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação de Licença Complementar por transportador brasileiro</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização de trânsito (transportador brasileiro)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização de Viagem Ocasional e de Carga Própria (transportador brasileiro)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização de Viagem Ocasional (transportador estrangeiro)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atualização de dados cadastrais - transportador brasileiro</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cadastro de representante legal (OTM)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cadastro de representante legal de empresa estrangeira (inclusão ou exclusão)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação de frota - Modelo A</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais documentos</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão Certificado de Operador de Transporte Multimodal</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão Documento de Idoneidade (Licença Originária e Licença Complementar)</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Habilitação de Operador de Transporte Multimodal, renovação e cancelamento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licença Complementar: habilitação, renovação e cancelamento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licença Originária: habilitação, renovação e cancelamento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licença Complementar de Trânsito (transportador estrangeiro): habilitação, renovação e cancelamento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modificação de frota (transportador brasileiro)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modificação de frota (transportador estrangeiro)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plena Vigência de Licença Originária</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processamento da fila de habilitação de veículos para o Peru</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recadastramento de Operador de Transporte Multimodal</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda via de Certificado de Operador de Transporte Multimodal</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda via de Licença Originária ou Licença Complementar</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| TIPO DE REQUERIMENTO | PRAZO TOTAL<br>(dias úteis) |
+| --- | --- |
+| Apresentação de Licença Complementar por transportador brasileiro | 3 |
+| Autorização de trânsito (transportador brasileiro) | 3 |
+| Autorização de Viagem Ocasional e de Carga Própria (transportador brasileiro) | 4 |
+| Autorização de Viagem Ocasional (transportador estrangeiro) | 3 |
+| Atualização de dados cadastrais - transportador brasileiro | 3 |
+| Cadastro de representante legal (OTM) | 2 |
+| Cadastro de representante legal de empresa estrangeira (inclusão ou exclusão) | 2 |
+| Relação de frota - Modelo A | 3 |
+| Demais documentos | 3 |
+| Emissão Certificado de Operador de Transporte Multimodal | 5 |
+| Emissão Documento de Idoneidade (Licença Originária e Licença Complementar) | 5 |
+| Habilitação de Operador de Transporte Multimodal, renovação e cancelamento | 5 |
+| Licença Complementar: habilitação, renovação e cancelamento | 5 |
+| Licença Originária: habilitação, renovação e cancelamento | 5 |
+| Licença Complementar de Trânsito (transportador estrangeiro): habilitação, renovação e cancelamento | 5 |
+| Modificação de frota (transportador brasileiro) | 3 |
+| Modificação de frota (transportador estrangeiro) | 3 |
+| Plena Vigência de Licença Originária | 3 |
+| Processamento da fila de habilitação de veículos para o Peru | 2 |
+| Recadastramento de Operador de Transporte Multimodal | 2 |
+| Segunda via de Certificado de Operador de Transporte Multimodal | 2 |
+| Segunda via de Licença Originária ou Licença Complementar | 3 |

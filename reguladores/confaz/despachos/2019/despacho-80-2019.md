@@ -27,6 +27,8 @@ I - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RZ Sistemas Ltda</p> <p>Rua Anfillóquio Nunes Pires, 5525, Sala 401, Bela Vista</p> <p>Gaspar/SC</p> <p>CEP: 89.111-081</p> </td> <td> <p>04.549.497/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0112019</p> <p>Nome: RZ_Ecf2</p> <p>Versão: 2.3.0.0</p> <p>Código MD5: c3f6795e52d446b1312724f5688f3c48</p> <p>Data do término da análise: 03/10/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RZ Sistemas Ltda<br>Rua Anfillóquio Nunes Pires, 5525, Sala 401, Bela Vista<br>Gaspar/SC<br>CEP: 89.111-081 | 04.549.497/0001-52 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0112019<br>Nome: RZ\_Ecf2<br>Versão: 2.3.0.0<br>Código MD5: c3f6795e52d446b1312724f5688f3c48<br>Data do término da análise: 03/10/2019 |
 
 BRUNO PESSANHA NEGRIS

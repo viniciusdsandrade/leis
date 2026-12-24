@@ -25,18 +25,30 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>PDV Net Locação de Sistemas de Informática Ltda - EPP</p> </td> <td> <p> </p> <p>06.910.563/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0012018, nome: PDVNET, versão: 04.00, código MD5:</p> <p>112E830B1367D34F2AC6C6B742853658 *PDVECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PDV Net Locação de Sistemas de Informática Ltda - EPP | 06.910.563/0001-01 | Laudo de Análise Funcional PAF-ECF número: POL0012018, nome: PDVNET, versão: 04.00, código MD5:<br>112E830B1367D34F2AC6C6B742853658 \*PDVECF |
 
 2.Pontifícia Universidade Católica de SãoPaulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>NEXT TECNOLOGIA COMERCIO E SERVICOS LTDA</p> </td> <td> <p> </p> <p>74.515.958/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0152018, nome: NEXT TECNOLOGIA GIN PDV, versão: 5.6, código MD5:</p> <p>F8FD855B53EBDAE775FF8DA622A986BD</p> </td> </tr><tr><td> <p> </p> <p>Microneo sistemas de Informática Eireli</p> </td> <td> <p> </p> <p>12.370.356/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0162018, nome: Microneo PDV, versão: 1.5.1.0., código MD5:</p> <p>BBFD635C6118B7F81059F6F6F785E5BA</p> </td> </tr><tr><td> <p> </p> <p>TDS SYSTEM TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p> </p> <p>65.516.213/0001-16</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0172018, nome: SELF SYSTEM, versão: 04A04, código MD5:</p> <p>a89bf0f2c07d2cfbab4cba4debe65bfb</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NEXT TECNOLOGIA COMERCIO E SERVICOS LTDA | 74.515.958/0001-51 | Laudo de Análise Funcional PAF-ECF número: PSP0152018, nome: NEXT TECNOLOGIA GIN PDV, versão: 5.6, código MD5:<br>F8FD855B53EBDAE775FF8DA622A986BD |
+| Microneo sistemas de Informática Eireli | 12.370.356/0001-04 | Laudo de Análise Funcional PAF-ECF número: PSP0162018, nome: Microneo PDV, versão: 1.5.1.0., código MD5:<br>BBFD635C6118B7F81059F6F6F785E5BA |
+| TDS SYSTEM TECNOLOGIA DA INFORMAÇÃO LTDA | 65.516.213/0001-16 | Laudo de Análise Funcional PAF-ECF número: PSP0172018, nome: SELF SYSTEM, versão: 04A04, código MD5:<br>a89bf0f2c07d2cfbab4cba4debe65bfb |
 
 3\. Universidade do Sul de Santa Catarina - UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>DELTACON CONSULTORIA E INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>81.788.960/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0102018, nome: SISTEMA DELTACON WINDOWS, versão: 18.4, código MD5:</p> <p>bb2472dd4c1c2e287dc96e357d5864e1</p> <p>FrenteCX</p> </td> </tr><tr><td> <p> </p> <p>CLIKSYS AUTOMACAO LTDA - ME</p> </td> <td> <p> </p> <p>09.041.951/0001-83</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0112018, nome: CLIKSYS PAF-ECF, versão: 4.0, código MD5:</p> <p>9480caaee05134cd469c22a405279c64</p> <p>ClikSYS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DELTACON CONSULTORIA E INFORMÁTICA LTDA | 81.788.960/0001-60 | Laudo de Análise Funcional PAF-ECF número: UNS0102018, nome: SISTEMA DELTACON WINDOWS, versão: 18.4, código MD5:<br>bb2472dd4c1c2e287dc96e357d5864e1<br>FrenteCX |
+| CLIKSYS AUTOMACAO LTDA - ME | 09.041.951/0001-83 | Laudo de Análise Funcional PAF-ECF número: UNS0112018, nome: CLIKSYS PAF-ECF, versão: 4.0, código MD5:<br>9480caaee05134cd469c22a405279c64<br>ClikSYS |
 
 4.Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Havan Lojas de Departamentos Ltda</p> </td> <td> <p> </p> <p>79.379.491/0001-83</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2742018, nome: PDVLOJAHAVAN, versão: 1.4.0, código MD5:</p> <p>E1ED36EDF72973C360ADC448875A35D1</p> </td> </tr><tr><td> <p> </p> <p>Ciss Consultoria em Informática Serviços e Software S/A</p> </td> <td> <p> </p> <p>82.213.604/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2752018, nome: CISSPODER, versão: 18.0, código MD5:</p> <p>8C32B74C9DCC0CD6FF87D985AD2964FD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Havan Lojas de Departamentos Ltda | 79.379.491/0001-83 | Laudo de Análise Funcional PAF-ECF número: UNO2742018, nome: PDVLOJAHAVAN, versão: 1.4.0, código MD5:<br>E1ED36EDF72973C360ADC448875A35D1 |
+| Ciss Consultoria em Informática Serviços e Software S/A | 82.213.604/0001-80 | Laudo de Análise Funcional PAF-ECF número: UNO2752018, nome: CISSPODER, versão: 18.0, código MD5:<br>8C32B74C9DCC0CD6FF87D985AD2964FD |
 
 BRUNO PESSANHA NEGRIS

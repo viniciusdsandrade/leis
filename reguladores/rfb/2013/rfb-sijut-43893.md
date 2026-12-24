@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43893"
-sha256_texto: "41ae2f757ba110b16124d19836ac68046b3291692ca9d91df5a7dc9a707a1228"
+sha256_texto: "99eb2b5eb2e9dfbd7630bbac79d1ef85d3d47c285033908154e15e09acbe88ff"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 20, de 15 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>011.238.209-61 </p>    </td>    <td>    <p>MARIA NUNES BENITES </p>    </td>    <td>    <p>10945.720832/2012-81 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 011.238.209-61 | MARIA NUNES BENITES | 10945.720832/2012-81 |
 
 ELVIS CAIÇARA DA SILVA
 

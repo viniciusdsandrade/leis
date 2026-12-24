@@ -25,6 +25,12 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDA BRITOS LOPES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>18796</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMÍLIO FERREIRA MACHADO FILHO</p></td>      <td rowspan="1" colspan="1"><p>18546</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LARISSA DA CONCEIÇÃO NUNES</p></td>      <td rowspan="1" colspan="1"><p>19080</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARIA LUIZA SCHNEIDER</p></td>      <td rowspan="1" colspan="1"><p>15252</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OTHON DALLA COLLETTA</p></td>      <td rowspan="1" colspan="1"><p>17082</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| EDUARDA BRITOS LOPES PEREIRA | 18796 | RS |
+| EMÍLIO FERREIRA MACHADO FILHO | 18546 | RS |
+| LARISSA DA CONCEIÇÃO NUNES | 19080 | RS |
+| MARIA LUIZA SCHNEIDER | 15252 | RS |
+| OTHON DALLA COLLETTA | 17082 | RS |
 
 Helena Pan Rugeri

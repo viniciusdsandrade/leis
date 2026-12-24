@@ -49,4 +49,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411370</p></td>      <td rowspan="1" colspan="1"><p>LONDRINA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL NOVA VIDA</p></td>      <td rowspan="1" colspan="1"><p>2578409</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>153499</p></td>      <td rowspan="1" colspan="1"><p>398.486,40</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 411370 | LONDRINA | HOSPITAL NOVA VIDA | 2578409 | MUNICIPAL | 153499 | 398.486,40 |

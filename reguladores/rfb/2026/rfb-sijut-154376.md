@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154376
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154376"
-sha256_texto: "151b0287f8f397c5d390befd99087d0ad585330e737456f6051f31672edad447"
+sha256_texto: "af0cc13e5123bffff178aae3bfa914fe86a79fe4397d4f17928dfa33077acebf"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/REC nº 25, de 3 de novembro de 2026
@@ -27,6 +27,8 @@ Autorizar o fornecimento de 72.600 (Setenta e dois mil e seiscentos) selos de co
 
 Tabela
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>Jack    Daniel´s Tenesse Apple (Licor)</p>    </td>    <td>    <p>Caixas    com 12 garrafas de 1000 ml</p>    </td>    <td>    <p>72.600</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| Jack Daniel´s Tenesse Apple (Licor) | Caixas com 12 garrafas de 1000 ml | 72.600 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

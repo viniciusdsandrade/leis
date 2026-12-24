@@ -31,4 +31,16 @@ ALEXANDRE PORTO MENDES DE SOUZA
 
 ## Anexo
 
-<table><tr></tr><tr><td><p>Valor da Multa</p></td></tr><tr><td><p>Vm = [(Qp - Qr) * (Tm/2)]</p></td></tr><tr><td><p>Onde:</p></td></tr><tr><td><p>Vm: valor da multa em reais (R$);</p></td></tr><tr><td><p>Qp: quantidade a ser transportada pela concessionária no período de apuração;</p></td></tr><tr><td><p>Qr: quantidade transportada pela concessionária no período de apuração;</p></td></tr><tr><td><p>Tm: tarifa máxima estabelecida pela ANTT para o fluxo.</p></td></tr></table>
+Valor da Multa
+
+Vm = [(Qp - Qr) \* (Tm/2)]
+
+Onde:
+
+Vm: valor da multa em reais (R$);
+
+Qp: quantidade a ser transportada pela concessionária no período de apuração;
+
+Qr: quantidade transportada pela concessionária no período de apuração;
+
+Tm: tarifa máxima estabelecida pela ANTT para o fluxo.

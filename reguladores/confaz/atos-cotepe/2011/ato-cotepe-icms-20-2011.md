@@ -25,7 +25,9 @@ Altera o Anexo Único do Ato Cotepe ICMS 10/08, que relaciona as empresas presta
 
 **Art. 1º** Fica acrescido do item 106, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS 10, de 23 de abril de 2008 :
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      106     </p>    </td>    <td>     <p>      FIDELITY TELECOMUNICAÇÕES E MULTIMÍDIA S/A     </p>    </td>    <td>     <p>      11.332.838/0001-07     </p>    </td>    <td>     <p>      Rio de Janeiro - RJ     </p>    </td>    <td>     <p>             Região    I, II e III (STFC de LDN e LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 106 | FIDELITY TELECOMUNICAÇÕES E MULTIMÍDIA S/A | 11.332.838/0001-07 | Rio de Janeiro - RJ | Região I, II e III (STFC de LDN e LDI) |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

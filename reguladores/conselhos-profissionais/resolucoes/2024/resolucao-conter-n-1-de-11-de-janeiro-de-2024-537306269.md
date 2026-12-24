@@ -41,11 +41,26 @@ b) após 29/02/2024, poderá a pessoa física ou jurídica quitar a anuidade sem
 
 **Art. 3º** - Alterar a redação do artigo 15 da Resolução CONTER nº 15, de 03 de outubro de 2023, passará a ter a seguinte redação: ˮ OS PREÇOS DOS SERVIÇOS prestados à PESSOA FÍSICA são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Inscrição de Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principal</p></td>      <td rowspan="1" colspan="1"><p>R$ 97,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secundária</p></td>      <td rowspan="1" colspan="1"><p>R$ 48,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Expedição de Identificação Profissional em PVC</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª via de Identidade Profissional em PVC</p></td>      <td rowspan="1" colspan="1"><p>R$ 43,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Cópias de documentos (por página)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Reativação de registro profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 48,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Transferência de jurisdição</p></td>      <td rowspan="1" colspan="1"><p>R$ 48,93</p></td>     </tr>    </tbody>   </table>
+| a) Inscrição de Pessoa Física | Valor (R$) |
+| --- | --- |
+| Principal | R$ 97,85 |
+| Secundária | R$ 48,92 |
+| b) Expedição de Identificação Profissional em PVC | R$ 43,47 |
+| 2ª via de Identidade Profissional em PVC | R$ 43,47 |
+| d) Cópias de documentos (por página) | R$ 0,28 |
+| e) Reativação de registro profissional | R$ 48,93 |
+| f) Transferência de jurisdição | R$ 48,93 |
 
 **Art. 4º** Alterar a redação do artigo 16 da Resolução CONTER nº 15, de 03 de outubro de 2023, passará a ter a seguinte redação: ˮ OS PREÇOS DOS SERVIÇOS prestados às PESSOAS JURÍDICAS, ressalvado o disposto na Lei Complementar nº 147/2014, são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Inscrição de Pessoa Jurídica (REGISTRO DE EMPRESA)</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matriz</p></td>      <td rowspan="1" colspan="1"><p>R$ 164,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Filial</p></td>      <td rowspan="1" colspan="1"><p>R$ 82,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Expedição de Certificado de Registro de Empresa</p></td>      <td rowspan="1" colspan="1"><p>R$ 56,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição de Certificado de Supervisor das Aplicações das Técnicas Radiológicas - SATR</p></td>      <td rowspan="1" colspan="1"><p>R$ 56,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Cópias de documentos (por página)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Reativação de registro</p></td>      <td rowspan="1" colspan="1"><p>R$ 159,26</p></td>     </tr>    </tbody>   </table>
+| a) Inscrição de Pessoa Jurídica (REGISTRO DE EMPRESA) | Valor (R$) |
+| --- | --- |
+| Matriz | R$ 164,83 |
+| Filial | R$ 82,41 |
+| b) Expedição de Certificado de Registro de Empresa | R$ 56,92 |
+| Expedição de Certificado de Supervisor das Aplicações das Técnicas Radiológicas - SATR | R$ 56,92 |
+| d) Cópias de documentos (por página) | R$ 0,28 |
+| e) Reativação de registro | R$ 159,26 |
 
 **Art. 5º** - A presente Resolução entra em vigor na data de sua publicação, revogando a RESOLUÇÃO CONTER Nº 21, de 13 de novembro de 2023, publicada no Diário Oficial da União, Publicado em: 14/11/2023 | Edição: 216 | Seção: 1 | Página: 101.
 

@@ -29,4 +29,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código na REBLAS  </strong></p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Alteração</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>028</p><p></p></td>      <td rowspan="1" colspan="1"><p>BCQ Consultoria e Qualidade Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>1661036/21-0</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Conde Moreira Lima, 589 - Jardim Jabaquara</p><p></p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>04.194.611/0001-79</p><p></p></td>      <td rowspan="1" colspan="1"><p>Inclusão da categoria "Produtos para Saúde", nos termos da RDC nº 390/2020</p><p></p></td>     </tr>    </tbody>   </table>
+| **Código na REBLAS** | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Alteração |
+| --- | --- | --- | --- | --- | --- | --- |
+| 028 | BCQ Consultoria e Qualidade Ltda. | 1661036/21-0 | Rua Conde Moreira Lima, 589 - Jardim Jabaquara | São Paulo/SP | 04.194.611/0001-79 | Inclusão da categoria "Produtos para Saúde", nos termos da RDC nº 390/2020 |

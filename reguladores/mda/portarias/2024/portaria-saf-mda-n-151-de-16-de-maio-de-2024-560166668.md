@@ -39,4 +39,7 @@ VANDERLEY ZIGER
 
 (Safra 2022/2023)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Guajará</p></td>      <td rowspan="1" colspan="1"><p>1301654</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Fagundes</p></td>      <td rowspan="1" colspan="1"><p>2506103</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AM | Guajará | 1301654 |
+| PB | Fagundes | 2506103 |

@@ -31,13 +31,30 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.004 - Gratificação de Função</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.018,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.015 - Materiais de Distribuição Gratuita</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.019 - Material para Divulgação</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 75.218,70</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.004 - Gratificação de Função | R$ 40.018,70 |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| 6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO |  |
+| 6.2.2.1.1.01.04.03.001.015 - Materiais de Distribuição Gratuita | R$ 17.600,00 |
+| 6.2.2.1.1.01.04.03.001.019 - Material para Divulgação | R$ 17.600,00 |
+| **TOTAL** | **R$ 75.218,70** |
 
 **Art. 2º** Aprovar a anulação de dotação orçamentária do exercício de 2022, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ R$ 75.218,70 (setenta e cinco mil duzentos e dezoito reais e setenta centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.001 - Salários</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.018,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.052 - Serviços de Tradução</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 75.218,70</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.001 - Salários | R$ 40.018,70 |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.04.052 - Serviços de Tradução | R$ 35.200,00 |
+| **TOTAL** | **R$ 75.218,70** |
 
 **Art. 3º** O valor dos presentes créditos serão cobertos com recursos provenientes anulação que trata o Artigo 2º.
 

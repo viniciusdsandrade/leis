@@ -39,4 +39,6 @@ NÍSIA TRINDADE LIMA
 
 SUSPENSÃO DA TRANSFERÊNCIA DO INCENTIVO FINANCEIRO EM FUNÇÃO DE IRREGULARIDADES IDENTIFICADAS POR ÓRGÃOS DE CONTROLE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>EQUIPE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DA SUSPENSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Lindoeste</p></td>      <td rowspan="1" colspan="1"><p>Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>2572230</p></td>      <td rowspan="1" colspan="1"><p>0002268795</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento de carga horária Profissional</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | EQUIPE | CNES | INE | MOTIVO DA SUSPENSÃO |
+| --- | --- | --- | --- | --- | --- |
+| PR | Lindoeste | Saúde Bucal | 2572230 | 0002268795 | Descumprimento de carga horária Profissional |

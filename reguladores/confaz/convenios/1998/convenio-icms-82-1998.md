@@ -35,19 +35,30 @@ Os percentuais constantes nas Tabelas I, II, III e IV do Anexo I do Convênio IC
 
 ## ANEXO I — TABELA I
 
-<table><tr><td>            <p>     Unidade Federada    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td>            <p>     Álcool Hidratado    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     23,30%    </p>   </td>   <td>            <p>     33,43%    </p>   </td>  </tr></table>
+| Unidade Federada | Gasolina Automotiva e Álcool Anidro | Álcool Hidratado |
+| --- | --- | --- |
+| PE | 23,30% | 33,43% |
 
 TABELA II
 
-<table><tr><td>        </td>   <td colspan="2">            <p>     Álcool Hidratado    </p>   </td>   <td>            <p>     Gasolina Automotiva e    </p>   </td>  </tr><tr><td>            <p>     Unidade Federada    </p>   </td>   <td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>   <td>            <p>     Álcool Anidro    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     65,47%    </p>   </td>   <td>            <p>     56,55%    </p>   </td>   <td>            <p>     64,39%    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td colspan="2">Álcool Hidratado</td><td>Gasolina Automotiva e</td></tr>
+<tr><td>Unidade Federada</td><td>Alíquota 7%</td><td>Alíquota 12%</td><td>Álcool Anidro</td></tr>
+<tr><td>PE</td><td>65,47%</td><td>56,55%</td><td>64,39%</td></tr>
+</table>
 
 TABELA III
 
-<table><tr><td>        </td>   <td>            <p>     Gasolina "C"    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Unidade Federada    </p>   </td>   <td>            <p>     Operações Internas    </p>   </td>   <td>            <p>     Operações Interestaduais    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     127,03%    </p>   </td>   <td>            <p>     202,71%    </p>   </td>  </tr></table>
+|  | Gasolina "C" |  |
+| --- | --- | --- |
+| Unidade Federada | Operações Internas | Operações Interestaduais |
+| PE | 127,03% | 202,71% |
 
 TABELA IV
 
-<table><tr><td>            <p>     Unidade Federada    </p>   </td>   <td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     57,13%    </p>   </td>   <td>            <p>     60,37%    </p>   </td>  </tr></table>
+| Unidade Federada | Alíquota 7% | Alíquota 12% |
+| --- | --- | --- |
+| PE | 57,13% | 60,37% |
 
 Cláusula segunda
 

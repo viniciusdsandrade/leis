@@ -159,6 +159,27 @@ ANEXO ÚNICO
 
 DISTRUIBUIÇÃO DAS EQUIPES DE FISCALIZAÇÃO NAS DELEGACIA DA 8ª REGIÃO FISCAL
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>EQUIPES</p></td><td><p>IRPJ/CSLL</p></td><td><p>PIS/COFINS</p></td><td><p>IPI</p></td><td><p>PREVID</p></td><td><p>FRAUDE</p></td></tr><tr><td><p>ARAÇATUBA</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td></tr><tr><td><p>BAURU</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>CAMPINAS</p></td><td><p>3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td></tr><tr><td><p>DEFIS</p></td><td><p>5</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>FRANCA</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>GUARULHOS</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td></tr><tr><td><p>JUNDIAÍ</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>LIMEIRA</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>OSASCO</p></td><td><p>2</p></td><td><p>2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PIRACICABA</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PRESIDENTE PRUDENTE</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>RIBEIRÃO PRETO</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>SANTO ANDRÉ</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>SANTOS</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>SÃO JOSÉ RIO PRETO</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>SÃO JOSÉ DOS CAMPOS</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>SOROCABA</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>26</p></td><td><p>10</p></td><td><p>6</p></td><td><p>3</p></td><td><p>4</p></td><td><p>3</p></td></tr></table>
+| UNIDADE | EQUIPES | IRPJ/CSLL | PIS/COFINS | IPI | PREVID | FRAUDE |
+| --- | --- | --- | --- | --- | --- | --- |
+| ARAÇATUBA | 1 | - | - | - | 1 | - |
+| BAURU | 1 | - | 1 | - | - | - |
+| CAMPINAS | 3 | 1 | - | 1 | 1 | - |
+| DEFIS | 5 | 1 | 1 | 1 | 1 | 1 |
+| FRANCA | 1 | - | 1 | - | - | - |
+| GUARULHOS | 1 | - | - | - | 1 | - |
+| JUNDIAÍ | 1 | - | - | 1 | - | - |
+| LIMEIRA | 1 | 1 | - | - | - | - |
+| OSASCO | 2 | 2 | - | - | - | - |
+| PIRACICABA | 1 | 1 | - | - | - | - |
+| PRESIDENTE PRUDENTE | 1 | - | - | - | - | 1 |
+| RIBEIRÃO PRETO | 1 | 1 | - | - | - | - |
+| SANTO ANDRÉ | 2 | - | 2 | - | - | - |
+| SANTOS | 1 | 1 | - | - | - | - |
+| SÃO JOSÉ RIO PRETO | 1 | 1 | - | - | - | - |
+| SÃO JOSÉ DOS CAMPOS | 2 | 1 | 1 | - | - | - |
+| SOROCABA | 1 | - | - | - | - | 1 |
+|  | 26 | 10 | 6 | 3 | 4 | 3 |
 
-<table><tr><td><p>UNIDADE</p></td><td><p>EQUIPES</p></td><td><p>IRPF</p></td><td><p>PROG</p></td><td><p>MALHA</p></td></tr><tr><td><p>DERPF</p></td><td><p>8</p></td><td><p>4</p></td><td><p>1</p></td><td><p>3</p></td></tr></table>
+| UNIDADE | EQUIPES | IRPF | PROG | MALHA |
+| --- | --- | --- | --- | --- |
+| DERPF | 8 | 4 | 1 | 3 |

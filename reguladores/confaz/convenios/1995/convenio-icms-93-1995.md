@@ -33,7 +33,11 @@ CONVÊNIO
 
 Fica o Estado da Bahia autorizado a conceder, em substituição aos percentuais de que trata o Convênio ICMS 15/91 , de 25 de abril de 1991, redução da base de cálculo do ICMS de até 83% (oitenta e três inteiros por cento) na exportação dos produtos semi-elaborado a seguir indicados:
 
-<table><tr><td>            <p>     PRODUTO    </p>   </td>   <td>            <p>     CÓDIGO/POSIÇÃO DA NBM/SH    </p>   </td>  </tr><tr><td>            <p>     ferro-manganês (contendo, em peso, mais de 2% de carbono)    </p>   </td>   <td>            <p>     7202.11.0000    </p>   </td>  </tr><tr><td>            <p>     ferro-manganês (outras)    </p>   </td>   <td>            <p>     7202.19.0000    </p>   </td>  </tr><tr><td>            <p>     ferro-silício-manganês (contendo, simultaneamente, mais de 8% de silício e 15% ou mais de manganês)    </p>   </td>   <td>            <p>     7202.30.0100    </p>   </td>  </tr></table>
+| PRODUTO | CÓDIGO/POSIÇÃO DA NBM/SH |
+| --- | --- |
+| ferro-manganês (contendo, em peso, mais de 2% de carbono) | 7202.11.0000 |
+| ferro-manganês (outras) | 7202.19.0000 |
+| ferro-silício-manganês (contendo, simultaneamente, mais de 8% de silício e 15% ou mais de manganês) | 7202.30.0100 |
 
 **Cláusula segunda**
 

@@ -27,7 +27,14 @@ Onde se lê:
 
 **Art. 39.** As bolsas serão concedidas nas seguintes modalidades e valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de bolsa</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Institucional</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Adjunto</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Local</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Curso</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Professor Formador I</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Professor Formador II</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00</p></td>     </tr>    </tbody>   </table>
+| Modalidade de bolsa | Valor |
+| --- | --- |
+| Coordenador Institucional | R$ 1.500,00 |
+| Coordenador Adjunto | R$ 1.400,00 |
+| Coordenador Local | R$ 1.100,00 |
+| Coordenador de Curso | R$ 1.400,00 |
+| Professor Formador I | R$ 1.300,00 |
+| Professor Formador II | R$ 1.100,00 |
 
 Leia-se:
 

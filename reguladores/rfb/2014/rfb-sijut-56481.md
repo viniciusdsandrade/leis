@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56481/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56481/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56481"
-sha256_texto: "2264110294c266a8c8d246a6340068caf7c2ddc513d9e9234982cabdf9fe9536"
+sha256_texto: "ef7077d020a09d86518bb757e6043db6df32188237b812bb92bb2eeb80205b5d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 42, de 19 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 Art.1º: Declarar o cancelamento da inscrição do Cadastro da Pessoa Física, abaixo relacionada, de Ofício, em conformidade com os dados constantes do respectivo processo administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>090.050.858-27</p>  		</td>  		<td>  			<p>ANTONIO  			CARLOS CALIMAN FRIZZO</p>  		</td>  		<td>  			<p>15954.720095/2014-93</p>  		</td>  	</tr>  </table>
+| CPF Nº | CONTRIBUINTE | PROCESSO Nº |
+| --- | --- | --- |
+| 090.050.858-27 | ANTONIO CARLOS CALIMAN FRIZZO | 15954.720095/2014-93 |
 
 Art. 2º: Este Ato Declaratório entra em vigor na data de sua publicação.
 

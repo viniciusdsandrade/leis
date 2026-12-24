@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1753/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1753"
-sha256_texto: "30bf77ff0425bcda34fce5fe317ce51f9708722f94c6b5851854c12b9f750717"
+sha256_texto: "085aa548d318380536008e4ea2dbddde847658db2ac571c03e7ca5f7466101c8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 39, de 3 de julho de 1997
@@ -27,6 +27,6 @@ Declara que os produtos relacionados neste Ato Declaratório, para efeito de cá
 
 a) produtos nacionais: CGC MARCA CÓDIGO CAPACI- COMERCIAL TIPI/NCM DADE LETRA 12.173.555/0001-14 Leãozinho 2208.90.00 660 ml C 12.173.555/0001-14 Glória 2208.90.00 660 ml D 39.415.591/0001-01 Notável 2208.90.00 1.000 ml G 62.261.391.0008-21 Cinzano 2208.90.00 900 ml 89.962.781/0001-09 B.C.G. 2208.90.00 950 ml I 00.526.672/0001-35 Tia Odete 2208.70.00 750 ml K 96.388.129/0001-98 Gold Blend 2208.70.00 720 ml b) produto importado, classificado especificamente, tendo em vista a graduação alcoólica de 5,5% vol.: CGC MARCA CÓDIGO CAPA- COMERCIAL TIPI/NCM CIDA- LETRA DE 62.261.391/0008-21 Smirnoff Mule 2208.90.00 275 ml C
 
-<table>        <tbody>          <tr>            <td>                             a) produtos nacionais:                    CGC           MARCA       CÓDIGO     CAPACI-  LETRA                                 COMERCIAL   TIPI/NCM     DADE                     12.173.555/0001-14  Leãozinho   2208.90.00    660 ml                                                           C              12.173.555/0001-14  Glória      2208.90.00    660 ml                                                           D              39.415.591/0001-01  Notável     2208.90.00  1.000 ml                                                           G              62.261.391.0008-21  Cinzano     2208.90.00    900 ml              89.962.781/0001-09  B.C.G.      2208.90.00    950 ml  I                  00.526.672/0001-35  Tia Odete   2208.70.00    750 ml  K                  96.388.129/0001-98  Gold Blend  2208.70.00    720 ml                  b) produto importado, classificado especificamente, tendo              em vista a graduação alcoólica de 5,5% vol.:               CGC           MARCA       CÓDIGO     CAPACI-  LETRA                          COMERCIAL     TIPI/NCM     DADE                                                                    62.261.391/0008-21  Smirnoff Mule 2208.90.00  275 ml   C                </td>          </tr>        </tbody>      </table>
+a) produtos nacionais: CGC MARCA CÓDIGO CAPACI- LETRA COMERCIAL TIPI/NCM DADE 12.173.555/0001-14 Leãozinho 2208.90.00 660 ml C 12.173.555/0001-14 Glória 2208.90.00 660 ml D 39.415.591/0001-01 Notável 2208.90.00 1.000 ml G 62.261.391.0008-21 Cinzano 2208.90.00 900 ml 89.962.781/0001-09 B.C.G. 2208.90.00 950 ml I 00.526.672/0001-35 Tia Odete 2208.70.00 750 ml K 96.388.129/0001-98 Gold Blend 2208.70.00 720 ml b) produto importado, classificado especificamente, tendo em vista a graduação alcoólica de 5,5% vol.: CGC MARCA CÓDIGO CAPACI- LETRA COMERCIAL TIPI/NCM DADE 62.261.391/0008-21 Smirnoff Mule 2208.90.00 275 ml C
 
 EVERARDO MACIEL

@@ -39,4 +39,25 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>QUADRO DE COORDENADAS (MEMORIAL DESCRITIVO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="2"><p>http://tinyurl.com/yqnlv8r9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TÍTULO DA OBRA:</p></td>      <td rowspan="1" colspan="3"><p>Projeto de Interesse de Terceiro - PIT - Superintendência da Polícia Rodoviária Federal de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SISTEMA GEODÉSICO DE REFERÊNCIA:</p></td>      <td rowspan="1" colspan="1"><p>SIRGAS 2000</p></td>      <td rowspan="1" colspan="1"><p>FUSO(S): 22</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA DE COORDENADAS:</p></td>      <td rowspan="1" colspan="1"><p>UTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>VÉRTICE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="4"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>E</p></td>      <td rowspan="1" colspan="2"><p>N</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P1</p></td>      <td rowspan="1" colspan="2"><p>775821.72</p></td>      <td rowspan="1" colspan="2"><p>7908431.52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P2</p></td>      <td rowspan="1" colspan="2"><p>775825.56</p></td>      <td rowspan="1" colspan="2"><p>7908430.91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P3</p></td>      <td rowspan="1" colspan="2"><p>775825.83</p></td>      <td rowspan="1" colspan="2"><p>7908432.64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P4</p></td>      <td rowspan="1" colspan="2"><p>775829.60</p></td>      <td rowspan="1" colspan="2"><p>7908432.04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P5</p></td>      <td rowspan="1" colspan="2"><p>775829.32</p></td>      <td rowspan="1" colspan="2"><p>7908430.31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P6</p></td>      <td rowspan="1" colspan="2"><p>775832.50</p></td>      <td rowspan="1" colspan="2"><p>7908429.81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P7</p></td>      <td rowspan="1" colspan="2"><p>775831.97</p></td>      <td rowspan="1" colspan="2"><p>7908426.46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P8</p></td>      <td rowspan="1" colspan="2"><p>775856.13</p></td>      <td rowspan="1" colspan="2"><p>7908422.63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P9</p></td>      <td rowspan="1" colspan="2"><p>775854.05</p></td>      <td rowspan="1" colspan="2"><p>7908409.48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P10</p></td>      <td rowspan="1" colspan="2"><p>775822.27</p></td>      <td rowspan="1" colspan="2"><p>7908414.52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P11</p></td>      <td rowspan="1" colspan="2"><p>775826.69</p></td>      <td rowspan="1" colspan="2"><p>7908427.30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P12</p></td>      <td rowspan="1" colspan="2"><p>775821.19</p></td>      <td rowspan="1" colspan="2"><p>7908428.17</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">QUADRO DE COORDENADAS (MEMORIAL DESCRITIVO)</td></tr>
+<tr><td colspan="3"></td><td colspan="2">http://tinyurl.com/yqnlv8r9</td></tr>
+<tr><td colspan="2">TÍTULO DA OBRA:</td><td colspan="3">Projeto de Interesse de Terceiro - PIT - Superintendência da Polícia Rodoviária Federal de Minas Gerais.</td></tr>
+<tr><td>SISTEMA GEODÉSICO DE REFERÊNCIA:</td><td>SIRGAS 2000</td><td>FUSO(S): 22</td><td>SISTEMA DE COORDENADAS:</td><td>UTM</td></tr>
+<tr><td colspan="5">VÉRTICE</td></tr>
+<tr><td>PONTO</td><td colspan="4">COORDENADAS</td></tr>
+<tr><td></td><td colspan="2">E</td><td colspan="2">N</td></tr>
+<tr><td>P1</td><td colspan="2">775821.72</td><td colspan="2">7908431.52</td></tr>
+<tr><td>P2</td><td colspan="2">775825.56</td><td colspan="2">7908430.91</td></tr>
+<tr><td>P3</td><td colspan="2">775825.83</td><td colspan="2">7908432.64</td></tr>
+<tr><td>P4</td><td colspan="2">775829.60</td><td colspan="2">7908432.04</td></tr>
+<tr><td>P5</td><td colspan="2">775829.32</td><td colspan="2">7908430.31</td></tr>
+<tr><td>P6</td><td colspan="2">775832.50</td><td colspan="2">7908429.81</td></tr>
+<tr><td>P7</td><td colspan="2">775831.97</td><td colspan="2">7908426.46</td></tr>
+<tr><td>P8</td><td colspan="2">775856.13</td><td colspan="2">7908422.63</td></tr>
+<tr><td>P9</td><td colspan="2">775854.05</td><td colspan="2">7908409.48</td></tr>
+<tr><td>P10</td><td colspan="2">775822.27</td><td colspan="2">7908414.52</td></tr>
+<tr><td>P11</td><td colspan="2">775826.69</td><td colspan="2">7908427.30</td></tr>
+<tr><td>P12</td><td colspan="2">775821.19</td><td colspan="2">7908428.17</td></tr>
+</table>

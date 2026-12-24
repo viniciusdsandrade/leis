@@ -23,7 +23,14 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 042 - Atezolizumabe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9021.31.90</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Prótese endoesquelética transfemural em titânio ou fibra de carbono</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Prótese endoesquelética transfemural em alumínio para banho</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 003 - Prótese endoesquelética transfemural em alumínio ou aço</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA |
+| --- | --- | --- |
+| 3002.15.90 | Outros | 2 |
+|  | Ex 042 - Atezolizumabe | 0 |
+| 9021.31.90 | Outras | 4 |
+|  | Ex 001 - Prótese endoesquelética transfemural em titânio ou fibra de carbono | 0 |
+|  | Ex 002 - Prótese endoesquelética transfemural em alumínio para banho | 0 |
+|  | Ex 003 - Prótese endoesquelética transfemural em alumínio ou aço | 0 |
 
 **Art. 2º** Fica incluído no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, até 31 de dezembro de 2021, o código 2833.29.60 da Nomenclatura Comum do Mercosul - NCM, com alíquota de 2% para uma quota de 10.000 toneladas.
 

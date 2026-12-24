@@ -43,4 +43,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO POR MÊS</p></td></tr><tr><td><p>431440</p></td><td><p>RS</p></td><td><p>PELOTAS</p></td><td><p>7478429</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO I PARA II</p></td><td><p>R$ 2.750,00</p></td></tr><tr><td><p>354340</p></td><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>9133275</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO I PARA III</p></td><td><p>R$ 11.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO POR MÊS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 431440 | RS | PELOTAS | 7478429 | 1 | MUNICIPAL | ALTERAÇÃO DE TIPO I PARA II | R$ 2.750,00 |
+| 354340 | SP | RIBEIRÃO PRETO | 9133275 | 1 | MUNICIPAL | ALTERAÇÃO DE TIPO I PARA III | R$ 11.000,00 |

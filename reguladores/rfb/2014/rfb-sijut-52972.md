@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52972/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52972/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52972"
-sha256_texto: "4f60f483f4712bd9265fd860216106183dc6ed2b38be1075bd50353d50384598"
+sha256_texto: "e6f9840bb36d4596bc7ea9f1bb294160389b3887c38dd9740dcecec721752b34"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 163, de 21 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>ANSAX COMÉRCIO DE FERROS E METAIS LTDA. - ME</p>    </td>    <td>    <p>01.170.138/0001-00</p>    </td>    <td>    <p>19515.720289/2014-19</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ANSAX COMÉRCIO DE FERROS E METAIS LTDA. - ME | 01.170.138/0001-00 | 19515.720289/2014-19 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 16, de 20 de março de 2014, publicado no DOU nº 57, de 25 de março de 2014, pág. 133, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

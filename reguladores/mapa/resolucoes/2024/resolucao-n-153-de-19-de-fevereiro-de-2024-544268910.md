@@ -23,7 +23,13 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Não dar provimento, por unanimidade na votação, aos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.011194/2021-17</p></td>      <td rowspan="1" colspan="1"><p>Carlos Atilio Molinaro</p></td>      <td rowspan="1" colspan="1"><p>20201066404</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.011872/2021-41</p></td>      <td rowspan="1" colspan="1"><p>Delso Silvestro</p></td>      <td rowspan="1" colspan="1"><p>20201498557</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.011050/2021-61</p></td>      <td rowspan="1" colspan="1"><p>Dirceu Machinnievicz</p></td>      <td rowspan="1" colspan="1"><p>20201138747</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.012718/2021-97</p></td>      <td rowspan="1" colspan="1"><p>Dirceu Saugo</p></td>      <td rowspan="1" colspan="1"><p>20200861848</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.010982/2021-96</p></td>      <td rowspan="1" colspan="1"><p>Gleison Capeletti Lavratti</p></td>      <td rowspan="1" colspan="1"><p>20191335321</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.011194/2021-17 | Carlos Atilio Molinaro | 20201066404 | Mais |
+| 2 | 21066.011872/2021-41 | Delso Silvestro | 20201498557 | Mais |
+| 3 | 21066.011050/2021-61 | Dirceu Machinnievicz | 20201138747 | Mais |
+| 4 | 21066.012718/2021-97 | Dirceu Saugo | 20200861848 | Mais |
+| 5 | 21066.010982/2021-96 | Gleison Capeletti Lavratti | 20191335321 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

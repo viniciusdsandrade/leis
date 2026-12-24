@@ -27,7 +27,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 82: Departamento de Letras Estrangeiras Modernas - Processo nº 23071.938946/2024-98 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JÚLIA BELLEI XAVIER</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>SUMAYA MACHADO LIMA</p></td>      <td rowspan="1" colspan="1"><p>7,02</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JÚLIA BELLEI XAVIER | 7,93 |
+| 2º | SUMAYA MACHADO LIMA | 7,02 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

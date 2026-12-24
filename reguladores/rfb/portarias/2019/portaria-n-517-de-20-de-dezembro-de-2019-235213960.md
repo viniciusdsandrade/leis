@@ -165,7 +165,21 @@ LUIZ FERNANDO LORENZI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>EQUIPE REGIONAL</p></td><td><p>DELEGACIA VINCULADA</p></td></tr><tr><td><p>Equipe de Contencioso Administrativo (ECOA)</p></td><td><p>Porto Alegre - RS</p></td></tr><tr><td><p>Equipe de Contencioso Judicial (ECOJ1)</p></td><td><p>Porto Alegre - RS</p></td></tr><tr><td><p>Equipe de Contencioso Judicial (ECOJ2)</p></td><td><p>Novo Hamburgo - RS</p></td></tr><tr><td><p>Equipe de Revisão do Crédito Tributário (EQREV)</p></td><td><p>Porto Alegre - RS</p></td></tr><tr><td><p>Equipe de Parcelamento (EQPAR)</p></td><td><p>Caxias do Sul - RS</p></td></tr><tr><td><p>Equipe de Cobrança (ECOB1)</p></td><td><p>Caxias do Sul - RS</p></td></tr><tr><td><p>Equipe de Cobrança (ECOB2)</p></td><td><p>Santa Maria - RS</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório (EQREC1)</p></td><td><p>Caxias do Sul - RS</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório (EQREC2)</p></td><td><p>Novo Hamburgo - RS</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório (EQREC3)</p></td><td><p>Porto Alegre - RS</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório (EQREC4)</p></td><td><p>Pelotas - RS</p></td></tr><tr><td><p>Equipe de Execução do Direito Creditório (EQCRE)</p></td><td><p>Novo Hamburgo - RS</p></td></tr><tr><td><p>Equipe de Cadastros e Benefícios Fiscais (ECBEN)</p></td><td><p>Santo Ângelo - RS</p></td></tr></table>
+| EQUIPE REGIONAL | DELEGACIA VINCULADA |
+| --- | --- |
+| Equipe de Contencioso Administrativo (ECOA) | Porto Alegre - RS |
+| Equipe de Contencioso Judicial (ECOJ1) | Porto Alegre - RS |
+| Equipe de Contencioso Judicial (ECOJ2) | Novo Hamburgo - RS |
+| Equipe de Revisão do Crédito Tributário (EQREV) | Porto Alegre - RS |
+| Equipe de Parcelamento (EQPAR) | Caxias do Sul - RS |
+| Equipe de Cobrança (ECOB1) | Caxias do Sul - RS |
+| Equipe de Cobrança (ECOB2) | Santa Maria - RS |
+| Equipe de Auditoria do Direito Creditório (EQREC1) | Caxias do Sul - RS |
+| Equipe de Auditoria do Direito Creditório (EQREC2) | Novo Hamburgo - RS |
+| Equipe de Auditoria do Direito Creditório (EQREC3) | Porto Alegre - RS |
+| Equipe de Auditoria do Direito Creditório (EQREC4) | Pelotas - RS |
+| Equipe de Execução do Direito Creditório (EQCRE) | Novo Hamburgo - RS |
+| Equipe de Cadastros e Benefícios Fiscais (ECBEN) | Santo Ângelo - RS |
 
 PORTARIA Nº 518, DE 20 DE DEZEMBRO DE 2019
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46411"
-sha256_texto: "a0d31119e188e6f22508a7d95c9b850c99aa946a13becde32d95b12f2f59b460"
+sha256_texto: "6fb3efdbee211d002f7ebcc0b554155482c13a25e6bfc8bc8693055392c8a038"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 37, de 27 de setembro de 2013
@@ -25,7 +25,10 @@ O Delegado da Receita Federal em Goiânia - GO, exercendo a atribuição contida
 
 **Art. 1º** Inscrito no Registro Especial, sob os nº UP- 01201/257 e GP-01201/258, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, nas atividades de usuário (UP) e gráfica (GP), enquadrando-o no art. 1º, §1º, incisos II e V, da mencionada Instrução Normativa.
 
-<table>   <tr>    <td>    <p>Estabelecimento: </p>    </td>    <td>    <p>ANTÔNIO PAULINO DA COSTA ME </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>33.218.942/0001-08 </p>    </td>   </tr>   <tr>    <td>    <p>Endereço: </p>    </td>    <td>    <p>Rua Ten. Cel. João Cerqueira    Neto, 310, Mãe de Deus, Catalão/GO, CEP 75702-280 </p>    </td>   </tr>  </table>
+| Estabelecimento: | ANTÔNIO PAULINO DA COSTA ME |
+| --- | --- |
+| CNPJ nº: | 33.218.942/0001-08 |
+| Endereço: | Rua Ten. Cel. João Cerqueira Neto, 310, Mãe de Deus, Catalão/GO, CEP 75702-280 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF - Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

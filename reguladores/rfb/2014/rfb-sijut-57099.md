@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57099/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57099/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57099"
-sha256_texto: "9f50507c060c742687b5b7ea7e80798b12ae4c0e94b6d6bb6d741cceeb61f121"
+sha256_texto: "8dccf81e66ce0a08e510c3db817a5be81826711daa4df1063df8f10b160fe038"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 122, de 7 de outubro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CAVALHEIRO  			&amp; TEIXEIRA LTDA</p>  		</td>  		<td>  			<p>03.089.982/0001-28</p>  		</td>  		<td>  			<p>10980.003372/2004-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONDOMÍNIO  			EDIFÍCIO MORADA DOS CEDROS</p>  		</td>  		<td>  			<p>73.575.961/0001-06</p>  		</td>  		<td>  			<p>10980.005776/2004-15</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CAVALHEIRO &amp; TEIXEIRA LTDA | 03.089.982/0001-28 | 10980.003372/2004-97 |
+| CONDOMÍNIO EDIFÍCIO MORADA DOS CEDROS | 73.575.961/0001-06 | 10980.005776/2004-15 |
 
 ARTHUR CEZAR ROCHA CAZELLA

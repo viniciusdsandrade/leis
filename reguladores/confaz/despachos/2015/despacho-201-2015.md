@@ -29,7 +29,9 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 II - Empresas Convertedoras:
 
-<table><tbody><tr><td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> <p> </p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p> GRÁFICA VERFLEX LTDA ME</p> </td> <td> <p>Rua José Pinheiro Borba, nº 38 - Alvorada - RS</p> </td> <td> <p>06.192.960/0001-87</p> </td> <td> <p>165/0127810</p> </td> </tr></tbody></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| GRÁFICA VERFLEX LTDA ME | Rua José Pinheiro Borba, nº 38 - Alvorada - RS | 06.192.960/0001-87 | 165/0127810 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

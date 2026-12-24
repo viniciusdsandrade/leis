@@ -27,7 +27,10 @@ CONSIDERANDO a deliberação constante da Ata da Reunião da Diretoria Executiva
 
 **Art.1º** AUTORIZAR, o parcelamento das anuidades inscritas em Dívida Ativa desta Autarquia e encaminhadas para protesto por falta de pagamento, nos termos do artigo 23 da Resolução CFM nº 2298/2021, de 13 de setembro de 2021, excetuando-se o § 6º, que passa a ter a seguinte redação: "§ 6º Os débitos existentes em nome do optante serão consolidados na data da concessão do parcelamento, aplicando-se a tabela de redução progressiva dos encargos moratórios de acordo com o número de parcelas":
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Alínea</strong></p></td>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas</p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto da multa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto dos juros</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>A</strong></p></td>      <td rowspan="1" colspan="1"><p>Única</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>2 a 6</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>    </tbody>   </table>
+| **Alínea** | Quantidade de parcelas | **Desconto da multa** | **Desconto dos juros** |
+| --- | --- | --- | --- |
+| **A** | Única | 100% | 50% |
+| B | 2 a 6 | 80% | 40% |
 
 **Art.2º** O parcelamento será realizado somente através de cartões de crédito.
 

@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT 3 51 02 SP 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital das Clínicas de Ribeirão Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 57.722.118/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2082187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Campus Universitário Monte Alegre, s/nº, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT 3 51 02 SP 13
+
+I - Denominação: Hospital das Clínicas de Ribeirão Preto
+
+II - CNPJ: 57.722.118/0001-40
+
+III - CNES: 2082187
+
+IV - Endereço: Campus Universitário Monte Alegre, s/nº, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 01 SP 04</p></td></tr><tr><td><p>II - Denominação: Hospital São Paulo - Hospital de Ensino da UNIFESP</p></td></tr><tr><td><p>III - CNPJ: 61.699.567/0001-92</p></td></tr><tr><td><p>IV - CNES: 2077485</p></td></tr><tr><td><p>V - Endereço: Rua Napoleão de Barros, n°715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002</p></td></tr></table>
+I - Nº do SNT 3 51 01 SP 04
+
+II - Denominação: Hospital São Paulo - Hospital de Ensino da UNIFESP
+
+III - CNPJ: 61.699.567/0001-92
+
+IV - CNES: 2077485
+
+V - Endereço: Rua Napoleão de Barros, n°715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos a contar desta publicação.
 

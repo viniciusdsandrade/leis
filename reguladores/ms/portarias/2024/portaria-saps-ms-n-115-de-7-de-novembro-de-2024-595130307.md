@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138284/2023-31</p></td>      <td rowspan="1" colspan="1"><p>XXX.642.646-XX</p></td>      <td rowspan="1" colspan="1"><p>ELTON COSTA LEAL</p></td>      <td rowspan="1" colspan="1"><p>4205721</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.007338/2018-51</p></td>      <td rowspan="1" colspan="1"><p>XXX.604.731-XX</p></td>      <td rowspan="1" colspan="1"><p>KELLY CRISTINA DOS SANTOS CAMILO</p></td>      <td rowspan="1" colspan="1"><p>3505739</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>URU</p></td>      <td rowspan="1" colspan="1"><p>22/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138284/2023-31 | XXX.642.646-XX | ELTON COSTA LEAL | 4205721 | SC | LAGES | 04/12/2023 |
+| 25000.007338/2018-51 | XXX.604.731-XX | KELLY CRISTINA DOS SANTOS CAMILO | 3505739 | SP | URU | 22/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138284/2023-31</p></td>      <td rowspan="1" colspan="1"><p>XXX.642.646-XX</p></td>      <td rowspan="1" colspan="1"><p>ELTON COSTA LEAL</p></td>      <td rowspan="1" colspan="1"><p>3507307</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>URU</p></td>      <td rowspan="1" colspan="1"><p>09/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.007338/2018-51</p></td>      <td rowspan="1" colspan="1"><p>XXX.604.731-XX</p></td>      <td rowspan="1" colspan="1"><p>KELLY CRISTINA DOS SANTOS CAMILO</p></td>      <td rowspan="1" colspan="1"><p>4205975</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>11/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138284/2023-31 | XXX.642.646-XX | ELTON COSTA LEAL | 3507307 | SP | URU | 09/10/2024 |
+| 25000.007338/2018-51 | XXX.604.731-XX | KELLY CRISTINA DOS SANTOS CAMILO | 4205975 | SC | LAGES | 11/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

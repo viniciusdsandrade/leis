@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43312/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43312/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43312"
-sha256_texto: "82d68a24caff1e990a73a5ca91045176bd1417a323394670ebfe9f31bf9126f8"
+sha256_texto: "d8f2e2809d46149d8cbe5577b0024ac98d58e15d26e4962bc298bed844158fac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 47, de 25 de junho de 2013
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>88.365.408/0001-08 </p>    </td>    <td>    <p>MONTENGI CONSTRUÇÕES METÁLICAS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>90.101.866/0001-81 </p>    </td>    <td>    <p>DROGAMED DROGARIAS E FARMÁCIAS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>90.377.789/0001-97 </p>    </td>    <td>    <p>ARI MARIOT - ME </p>    </td>   </tr>  </table>
+| 88.365.408/0001-08 | MONTENGI CONSTRUÇÕES METÁLICAS LTDA |
+| --- | --- |
+| 90.101.866/0001-81 | DROGAMED DROGARIAS E FARMÁCIAS LTDA |
+| 90.377.789/0001-97 | ARI MARIOT - ME |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70815/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70815/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70815"
-sha256_texto: "26c16cd77bdc93ff0fb7af0cdb1c24aa9e3cfdc33e96099df1f1fef4970d25ea"
+sha256_texto: "2d11b45675d4d6a92ca8e3e42c3369423a3a10277e2bafdd1bee86fbd76230c4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 1, de 7 de janeiro de 2016
@@ -27,7 +27,11 @@ Art.1~~º~~ Declarar NULAS, por motivo de fraude, as inscrições no Cadastro de
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>079.941.579-04</p>  		</td>  		<td>  			<p>GILVACI  			APARECIDO SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>066.654.285-67</p>  		</td>  		<td>  			<p>GILVACI  			APARECIDO DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>067.162.935-23</p>  		</td>  		<td>  			<p>GILVACI  			APARECIDO DA SILVA</p>  		</td>  	</tr>  </table>
+| CPF | CONTRIBUINTE |
+| --- | --- |
+| 079.941.579-04 | GILVACI APARECIDO SILVA |
+| 066.654.285-67 | GILVACI APARECIDO DA SILVA |
+| 067.162.935-23 | GILVACI APARECIDO DA SILVA |
 
 Art.2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

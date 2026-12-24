@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69112/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69112/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69112"
-sha256_texto: "bfc0bc56b788a76f3fb53b281da1256fbc9a6f6ba2f3bbe9e5d2f681ea880e8a"
+sha256_texto: "f3c4d50338644463353e7e3b31a2e130a8c5d2323019bb244fc602483d755f4c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 278, de 5 de novembro de 2015
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.220</p>  		</td>  		<td>  			<p>935</p>  		</td>  		<td>  			<p>Jack  			Daniel´s   			</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>324</p>  		</td>  		<td>  			<p>54</p>  		</td>  		<td>  			<p> Jack  			Daniel´s Sinatra Tennessee Whiskey</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 6 garrafas de 1000 ml, 45% GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 11.220 | 935 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até 8 anos. |
+| 324 | 54 | Jack Daniel´s Sinatra Tennessee Whiskey | Uísque americano, em caixas de 6 garrafas de 1000 ml, 45% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

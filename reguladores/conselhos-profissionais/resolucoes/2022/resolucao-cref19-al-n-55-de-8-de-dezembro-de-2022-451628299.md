@@ -25,11 +25,44 @@ O PLENÁRIO DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 19ª REGIÃO - CREF19/
 
 Receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 178.815,10</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.4 | Previsão Adicional |  |
+| --- | --- | --- |
+| 6.2.1.4.01.01.001 | Superávit Financeiro | R$ 178.815,10 |
 
 Despesas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1</p></td>      <td rowspan="1" colspan="1"><p>Disponibilidade de Crédito</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.454,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Salários e Ordenados</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.853,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>Gratificação por Exercício de Cargos</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.913,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>Gratificação de Natal - 13º Salário</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.082,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>Férias e 1/3 de Férias</p></td>      <td rowspan="1" colspan="1"><p>R$ 890,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.006</p></td>      <td rowspan="1" colspan="1"><p>Abono Pecuniário de Férias</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.493,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.009</p></td>      <td rowspan="1" colspan="1"><p>Comissões</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.011</p></td>      <td rowspan="1" colspan="1"><p>INSS - Entidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.760,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.012</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.110,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.013</p></td>      <td rowspan="1" colspan="1"><p>PIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 772,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.014</p></td>      <td rowspan="1" colspan="1"><p>Vale Transporte</p></td>      <td rowspan="1" colspan="1"><p>R$ 423,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.018</p></td>      <td rowspan="1" colspan="1"><p>Vale Alimentação</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.712,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.043</p></td>      <td rowspan="1" colspan="1"><p>Combustíveis e Lubrificantes</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.633,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.046</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Contabilidade e Auditoria Contábil</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.050</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Informática</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.778,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.052</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Limpeza</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.062,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.054</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Segurança e Vigilância Predial e Preventiva</p></td>      <td rowspan="1" colspan="1"><p>R$ 497,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.058</p></td>      <td rowspan="1" colspan="1"><p>Estágios</p></td>      <td rowspan="1" colspan="1"><p>R$ 130,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.063</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Publicidade Institucional</p></td>      <td rowspan="1" colspan="1"><p>R$ 194,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.071</p></td>      <td rowspan="1" colspan="1"><p>Locação de Bens Móveis, Máq. e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.072</p></td>      <td rowspan="1" colspan="1"><p>Locação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.415,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.077</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.709,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.078</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Água e Esgoto</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.226,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.080</p></td>      <td rowspan="1" colspan="1"><p>Postagem de Correspondência</p></td>      <td rowspan="1" colspan="1"><p>R$ 246,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.081</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Telecomunicações</p></td>      <td rowspan="1" colspan="1"><p>R$ 116,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.082</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Internet</p></td>      <td rowspan="1" colspan="1"><p>R$ 590,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.093</p></td>      <td rowspan="1" colspan="1"><p>Auxílio Representação</p></td>      <td rowspan="1" colspan="1"><p>R$ 260,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.094</p></td>      <td rowspan="1" colspan="1"><p>Diárias - Funcionários</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.265,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.098</p></td>      <td rowspan="1" colspan="1"><p>Passagens - Conselheiros / Convidados</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.358,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.103</p></td>      <td rowspan="1" colspan="1"><p>Ajuda de Custo - Conselheiros / Convidados</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.420,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.123</p></td>      <td rowspan="1" colspan="1"><p>Impostos e Taxas</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.195,21</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1 | Disponibilidade de Crédito | R$ 17.454,43 |
+| --- | --- | --- |
+| 6.2.2.1.01.01.001 | Salários e Ordenados | R$ 6.853,42 |
+| 6.2.2.1.01.01.003 | Gratificação por Exercício de Cargos | R$ 7.913,60 |
+| 6.2.2.1.01.01.004 | Gratificação de Natal - 13º Salário | R$ 20.082,27 |
+| 6.2.2.1.01.01.005 | Férias e 1/3 de Férias | R$ 890,67 |
+| 6.2.2.1.01.01.006 | Abono Pecuniário de Férias | R$ 3.493,16 |
+| 6.2.2.1.01.01.009 | Comissões | R$ 1.800,00 |
+| 6.2.2.1.01.01.011 | INSS - Entidade | R$ 15.760,77 |
+| 6.2.2.1.01.01.012 | FGTS | R$ 6.110,00 |
+| 6.2.2.1.01.01.013 | PIS | R$ 772,92 |
+| 6.2.2.1.01.01.014 | Vale Transporte | R$ 423,00 |
+| 6.2.2.1.01.01.018 | Vale Alimentação | R$ 8.712,00 |
+| 6.2.2.1.01.01.043 | Combustíveis e Lubrificantes | R$ 1.633,20 |
+| 6.2.2.1.01.01.046 | Serviços de Contabilidade e Auditoria Contábil | R$ 5.200,00 |
+| 6.2.2.1.01.01.050 | Serviços de Informática | R$ 2.778,07 |
+| 6.2.2.1.01.01.052 | Serviços de Limpeza | R$ 4.062,61 |
+| 6.2.2.1.01.01.054 | Serviços de Segurança e Vigilância Predial e Preventiva | R$ 497,22 |
+| 6.2.2.1.01.01.058 | Estágios | R$ 130,00 |
+| 6.2.2.1.01.01.063 | Serviços de Publicidade Institucional | R$ 194,60 |
+| 6.2.2.1.01.01.071 | Locação de Bens Móveis, Máq. e Equipamentos | R$ 250,00 |
+| 6.2.2.1.01.01.072 | Locação de Bens Imóveis | R$ 3.415,62 |
+| 6.2.2.1.01.01.077 | Serviços de Energia Elétrica | R$ 1.709,56 |
+| 6.2.2.1.01.01.078 | Serviços de Água e Esgoto | R$ 1.226,86 |
+| 6.2.2.1.01.01.080 | Postagem de Correspondência | R$ 246,17 |
+| 6.2.2.1.01.01.081 | Serviços de Telecomunicações | R$ 116,64 |
+| 6.2.2.1.01.01.082 | Serviços de Internet | R$ 590,01 |
+| 6.2.2.1.01.01.093 | Auxílio Representação | R$ 260,00 |
+| 6.2.2.1.01.01.094 | Diárias - Funcionários | R$ 1.265,00 |
+| 6.2.2.1.01.01.098 | Passagens - Conselheiros / Convidados | R$ 54.358,09 |
+| 6.2.2.1.01.01.103 | Ajuda de Custo - Conselheiros / Convidados | R$ 3.420,00 |
+| 6.2.2.1.01.01.123 | Impostos e Taxas | R$ 7.195,21 |
 
 **Art. 3º** - Esta resolução entra em vigor nesta data.
 

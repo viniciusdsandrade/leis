@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 78: Departamento de Biologia - Processo nº 23071.933020/2024-14 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VICTÓRIA RABELO CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIZIA TREVIZANI</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VICTÓRIA RABELO CAMPOS | 7,43 |
+| 2º | MARIZIA TREVIZANI | 7,33 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

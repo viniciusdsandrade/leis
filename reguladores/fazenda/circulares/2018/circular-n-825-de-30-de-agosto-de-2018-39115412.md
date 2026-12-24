@@ -319,7 +319,48 @@ Vice-presidente Interino
 
 ## ANEXO I — TABELA DE CORRELAÇÃO NÚMERO X TIME DO CORAÇÃO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>TIME</p></td><td><p>UF</p></td><td><p></p></td><td><p>Nº</p></td><td><p>TIME</p></td><td><p>UF</p></td></tr><tr><td><p>01</p></td><td><p>ABC</p></td><td><p>RN</p></td><td><p></p></td><td><p>41</p></td><td><p>LONDRINA</p></td><td><p>PR</p></td></tr><tr><td><p>02</p></td><td><p>AMÉRICA</p></td><td><p>MG</p></td><td><p></p></td><td><p>42</p></td><td><p>MARÍLIA</p></td><td><p>SP</p></td></tr><tr><td><p>03</p></td><td><p>AMÉRICA</p></td><td><p>RJ</p></td><td><p></p></td><td><p>43</p></td><td><p>MIXTO</p></td><td><p>MT</p></td></tr><tr><td><p>04</p></td><td><p>AMÉRICA</p></td><td><p>RN</p></td><td><p></p></td><td><p>44</p></td><td><p>MOTO CLUBE</p></td><td><p>MA</p></td></tr><tr><td><p>05</p></td><td><p>AMERICANO</p></td><td><p>RJ</p></td><td><p></p></td><td><p>45</p></td><td><p>NACIONAL</p></td><td><p>AM</p></td></tr><tr><td><p>06</p></td><td><p>ATLÉTICO</p></td><td><p>GO</p></td><td><p></p></td><td><p>46</p></td><td><p>NÁUTICO</p></td><td><p>PE</p></td></tr><tr><td><p>07</p></td><td><p>ATLÉTICO</p></td><td><p>MG</p></td><td><p></p></td><td><p>47</p></td><td><p>OLARIA</p></td><td><p>RJ</p></td></tr><tr><td><p>08</p></td><td><p>ATLÉTICO</p></td><td><p>PR</p></td><td><p></p></td><td><p>48</p></td><td><p>OPERÁRIO</p></td><td><p>MS</p></td></tr><tr><td><p>09</p></td><td><p>AVAÍ</p></td><td><p>SC</p></td><td><p></p></td><td><p>49</p></td><td><p>PALMAS</p></td><td><p>TO</p></td></tr><tr><td><p>10</p></td><td><p>BAHIA</p></td><td><p>BA</p></td><td><p></p></td><td><p>50</p></td><td><p>PALMEIRAS</p></td><td><p>SP</p></td></tr><tr><td><p>11</p></td><td><p>BANGU</p></td><td><p>RJ</p></td><td><p></p></td><td><p>51</p></td><td><p>PARANÁ</p></td><td><p>PR</p></td></tr><tr><td><p>12</p></td><td><p>BARUERI</p></td><td><p>SP</p></td><td><p></p></td><td><p>52</p></td><td><p>PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p>13</p></td><td><p>BOTAFOGO</p></td><td><p>PB</p></td><td><p></p></td><td><p>53</p></td><td><p>PAYSANDÚ</p></td><td><p>PA</p></td></tr><tr><td><p>14</p></td><td><p>BOTAFOGO</p></td><td><p>RJ</p></td><td><p></p></td><td><p>54</p></td><td><p>PONTE PRETA</p></td><td><p>SP</p></td></tr><tr><td><p>15</p></td><td><p>BRAGANTINO</p></td><td><p>SP</p></td><td><p></p></td><td><p>55</p></td><td><p>PORT. DE DESPORTOS</p></td><td><p>SP</p></td></tr><tr><td><p>16</p></td><td><p>BRASILIENSE</p></td><td><p>DF</p></td><td><p></p></td><td><p>56</p></td><td><p>REMO</p></td><td><p>PA</p></td></tr><tr><td><p>17</p></td><td><p>CEARÁ</p></td><td><p>CE</p></td><td><p></p></td><td><p>57</p></td><td><p>RIO BRANCO</p></td><td><p>AC</p></td></tr><tr><td><p>18</p></td><td><p>CORINTHIANS</p></td><td><p>SP</p></td><td><p></p></td><td><p>58</p></td><td><p>RIO BRANCO</p></td><td><p>ES</p></td></tr><tr><td><p>19</p></td><td><p>CORITIBA</p></td><td><p>PR</p></td><td><p></p></td><td><p>59</p></td><td><p>RIVER</p></td><td><p>PI</p></td></tr><tr><td><p>20</p></td><td><p>CRB</p></td><td><p>AL</p></td><td><p></p></td><td><p>60</p></td><td><p>RORAIMA</p></td><td><p>RR</p></td></tr><tr><td><p>21</p></td><td><p>CRICIÚMA</p></td><td><p>SC</p></td><td><p></p></td><td><p>61</p></td><td><p>SAMPAIO CORRÊA</p></td><td><p>MA</p></td></tr><tr><td><p>22</p></td><td><p>CRUZEIRO</p></td><td><p>MG</p></td><td><p></p></td><td><p>62</p></td><td><p>SANTA CRUZ</p></td><td><p>PE</p></td></tr><tr><td><p>23</p></td><td><p>CSA</p></td><td><p>AL</p></td><td><p></p></td><td><p>63</p></td><td><p>SANTO ANDRÉ</p></td><td><p>SP</p></td></tr><tr><td><p>24</p></td><td><p>DESPORTIVA</p></td><td><p>ES</p></td><td><p></p></td><td><p>64</p></td><td><p>SANTOS</p></td><td><p>SP</p></td></tr><tr><td><p>25</p></td><td><p>FIGUEIRENSE</p></td><td><p>SC</p></td><td><p></p></td><td><p>65</p></td><td><p>SÃO CAETANO</p></td><td><p>SP</p></td></tr><tr><td><p>26</p></td><td><p>FLAMENGO</p></td><td><p>RJ</p></td><td><p></p></td><td><p>66</p></td><td><p>SÃO PAULO</p></td><td><p>SP</p></td></tr><tr><td><p>27</p></td><td><p>FLUMINENSE</p></td><td><p>RJ</p></td><td><p></p></td><td><p>67</p></td><td><p>SÃO RAIMUNDO</p></td><td><p>AM</p></td></tr><tr><td><p>28</p></td><td><p>FORTALEZA</p></td><td><p>CE</p></td><td><p></p></td><td><p>68</p></td><td><p>SERGIPE</p></td><td><p>SE</p></td></tr><tr><td><p>29</p></td><td><p>GAMA</p></td><td><p>DF</p></td><td><p></p></td><td><p>69</p></td><td><p>SPORT</p></td><td><p>PE</p></td></tr><tr><td><p>30</p></td><td><p>GOIÁS</p></td><td><p>GO</p></td><td><p></p></td><td><p>70</p></td><td><p>TREZE</p></td><td><p>PB</p></td></tr><tr><td><p>31</p></td><td><p>GRÊMIO</p></td><td><p>RS</p></td><td><p></p></td><td><p>71</p></td><td><p>TUNA LUSO</p></td><td><p>PA</p></td></tr><tr><td><p>32</p></td><td><p>GUARANI</p></td><td><p>SP</p></td><td><p></p></td><td><p>72</p></td><td><p>UBERLÂNDIA</p></td><td><p>MG</p></td></tr><tr><td><p>33</p></td><td><p>INTER DE LIMEIRA</p></td><td><p>SP</p></td><td><p></p></td><td><p>73</p></td><td><p>UNIÃO BARBARENSE</p></td><td><p>SP</p></td></tr><tr><td><p>34</p></td><td><p>INTERNACIONAL</p></td><td><p>RS</p></td><td><p></p></td><td><p>74</p></td><td><p>UNIÃO SÃO JOÃO</p></td><td><p>SP</p></td></tr><tr><td><p>35</p></td><td><p>IPATINGA</p></td><td><p>MG</p></td><td><p></p></td><td><p>75</p></td><td><p>VASCO DA GAMA</p></td><td><p>RJ</p></td></tr><tr><td><p>36</p></td><td><p>ITUANO</p></td><td><p>SP</p></td><td><p></p></td><td><p>76</p></td><td><p>VILA NOVA</p></td><td><p>GO</p></td></tr><tr><td><p>37</p></td><td><p>JI-PARANÁ</p></td><td><p>RO</p></td><td><p></p></td><td><p>77</p></td><td><p>VILLA NOVA</p></td><td><p>MG</p></td></tr><tr><td><p>38</p></td><td><p>JOINVILLE</p></td><td><p>SC</p></td><td><p></p></td><td><p>78</p></td><td><p>VITÓRIA</p></td><td><p>BA</p></td></tr><tr><td><p>39</p></td><td><p>JUVENTUDE</p></td><td><p>RS</p></td><td><p></p></td><td><p>79</p></td><td><p>XV DE PIRACICABA</p></td><td><p>SP</p></td></tr><tr><td><p>40</p></td><td><p>JUVENTUS</p></td><td><p>SP</p></td><td><p></p></td><td><p>80</p></td><td><p>YPIRANGA</p></td><td><p>AP</p></td></tr></table>
+| Nº | TIME | UF | Nº | TIME | UF |
+| --- | --- | --- | --- | --- | --- |
+| 01 | ABC | RN | 41 | LONDRINA | PR |
+| 02 | AMÉRICA | MG | 42 | MARÍLIA | SP |
+| 03 | AMÉRICA | RJ | 43 | MIXTO | MT |
+| 04 | AMÉRICA | RN | 44 | MOTO CLUBE | MA |
+| 05 | AMERICANO | RJ | 45 | NACIONAL | AM |
+| 06 | ATLÉTICO | GO | 46 | NÁUTICO | PE |
+| 07 | ATLÉTICO | MG | 47 | OLARIA | RJ |
+| 08 | ATLÉTICO | PR | 48 | OPERÁRIO | MS |
+| 09 | AVAÍ | SC | 49 | PALMAS | TO |
+| 10 | BAHIA | BA | 50 | PALMEIRAS | SP |
+| 11 | BANGU | RJ | 51 | PARANÁ | PR |
+| 12 | BARUERI | SP | 52 | PAULISTA | SP |
+| 13 | BOTAFOGO | PB | 53 | PAYSANDÚ | PA |
+| 14 | BOTAFOGO | RJ | 54 | PONTE PRETA | SP |
+| 15 | BRAGANTINO | SP | 55 | PORT. DE DESPORTOS | SP |
+| 16 | BRASILIENSE | DF | 56 | REMO | PA |
+| 17 | CEARÁ | CE | 57 | RIO BRANCO | AC |
+| 18 | CORINTHIANS | SP | 58 | RIO BRANCO | ES |
+| 19 | CORITIBA | PR | 59 | RIVER | PI |
+| 20 | CRB | AL | 60 | RORAIMA | RR |
+| 21 | CRICIÚMA | SC | 61 | SAMPAIO CORRÊA | MA |
+| 22 | CRUZEIRO | MG | 62 | SANTA CRUZ | PE |
+| 23 | CSA | AL | 63 | SANTO ANDRÉ | SP |
+| 24 | DESPORTIVA | ES | 64 | SANTOS | SP |
+| 25 | FIGUEIRENSE | SC | 65 | SÃO CAETANO | SP |
+| 26 | FLAMENGO | RJ | 66 | SÃO PAULO | SP |
+| 27 | FLUMINENSE | RJ | 67 | SÃO RAIMUNDO | AM |
+| 28 | FORTALEZA | CE | 68 | SERGIPE | SE |
+| 29 | GAMA | DF | 69 | SPORT | PE |
+| 30 | GOIÁS | GO | 70 | TREZE | PB |
+| 31 | GRÊMIO | RS | 71 | TUNA LUSO | PA |
+| 32 | GUARANI | SP | 72 | UBERLÂNDIA | MG |
+| 33 | INTER DE LIMEIRA | SP | 73 | UNIÃO BARBARENSE | SP |
+| 34 | INTERNACIONAL | RS | 74 | UNIÃO SÃO JOÃO | SP |
+| 35 | IPATINGA | MG | 75 | VASCO DA GAMA | RJ |
+| 36 | ITUANO | SP | 76 | VILA NOVA | GO |
+| 37 | JI-PARANÁ | RO | 77 | VILLA NOVA | MG |
+| 38 | JOINVILLE | SC | 78 | VITÓRIA | BA |
+| 39 | JUVENTUDE | RS | 79 | XV DE PIRACICABA | SP |
+| 40 | JUVENTUS | SP | 80 | YPIRANGA | AP |
 
 Fica revogada a circular CAIXA nº 707, de 04 de JANEIRO de 2016.
 

@@ -229,4 +229,80 @@ MAURO VIEIRA
 
 ANEXOTabela de valores de auxílio-retorno
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País de destino</p></td>      <td rowspan="1" colspan="1"><p>Valor (em USD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>África do Sul</p></td>      <td rowspan="1" colspan="1"><p>869,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angola</p></td>      <td rowspan="1" colspan="1"><p>652,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antígua e Barbuda</p></td>      <td rowspan="1" colspan="1"><p>1.157,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argélia</p></td>      <td rowspan="1" colspan="1"><p>1.108,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina</p></td>      <td rowspan="1" colspan="1"><p>213,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Armênia</p></td>      <td rowspan="1" colspan="1"><p>1.232,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bangladesh</p></td>      <td rowspan="1" colspan="1"><p>1.286,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barbados</p></td>      <td rowspan="1" colspan="1"><p>1.276,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belize</p></td>      <td rowspan="1" colspan="1"><p>1.338,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benin</p></td>      <td rowspan="1" colspan="1"><p>1.368,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bolívia</p></td>      <td rowspan="1" colspan="1"><p>386,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Botsuana</p></td>      <td rowspan="1" colspan="1"><p>1.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bulgária</p></td>      <td rowspan="1" colspan="1"><p>1.022,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Burkina Faso</p></td>      <td rowspan="1" colspan="1"><p>1.687,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cabo Verde</p></td>      <td rowspan="1" colspan="1"><p>1.406,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camarões</p></td>      <td rowspan="1" colspan="1"><p>1.600,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chile</p></td>      <td rowspan="1" colspan="1"><p>185,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>1.338,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colômbia</p></td>      <td rowspan="1" colspan="1"><p>407,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Costa do Marfim</p></td>      <td rowspan="1" colspan="1"><p>1.125,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Costa Rica</p></td>      <td rowspan="1" colspan="1"><p>376,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coréia do Sul</p></td>      <td rowspan="1" colspan="1"><p>1.263,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cuba</p></td>      <td rowspan="1" colspan="1"><p>394,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dominica</p></td>      <td rowspan="1" colspan="1"><p>662,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Egito</p></td>      <td rowspan="1" colspan="1"><p>866,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>El Salvador</p></td>      <td rowspan="1" colspan="1"><p>297,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equador</p></td>      <td rowspan="1" colspan="1"><p>318,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Etiópia</p></td>      <td rowspan="1" colspan="1"><p>1.411,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>1.017,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabão</p></td>      <td rowspan="1" colspan="1"><p>1.286,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gana</p></td>      <td rowspan="1" colspan="1"><p>1.361,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guatemala</p></td>      <td rowspan="1" colspan="1"><p>326</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiana</p></td>      <td rowspan="1" colspan="1"><p>902,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiné-Bissau</p></td>      <td rowspan="1" colspan="1"><p>1.758,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiné Equatorial</p></td>      <td rowspan="1" colspan="1"><p>1.368,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Haiti</p></td>      <td rowspan="1" colspan="1"><p>639,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Honduras</p></td>      <td rowspan="1" colspan="1"><p>454,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hungria</p></td>      <td rowspan="1" colspan="1"><p>1.030,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>1.009,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irã</p></td>      <td rowspan="1" colspan="1"><p>1.130,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jamaica</p></td>      <td rowspan="1" colspan="1"><p>1.168,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líbano</p></td>      <td rowspan="1" colspan="1"><p>1.135,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Macedônia do Norte</p></td>      <td rowspan="1" colspan="1"><p>1.124,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mali</p></td>      <td rowspan="1" colspan="1"><p>1.392,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marrocos</p></td>      <td rowspan="1" colspan="1"><p>1.155,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>México</p></td>      <td rowspan="1" colspan="1"><p>816,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Moçambique</p></td>      <td rowspan="1" colspan="1"><p>905,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Namíbia</p></td>      <td rowspan="1" colspan="1"><p>828,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nicarágua</p></td>      <td rowspan="1" colspan="1"><p>1.937,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nigéria</p></td>      <td rowspan="1" colspan="1"><p>1.278,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panamá</p></td>      <td rowspan="1" colspan="1"><p>388,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paquistão</p></td>      <td rowspan="1" colspan="1"><p>1.097,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraguai</p></td>      <td rowspan="1" colspan="1"><p>175,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Peru</p></td>      <td rowspan="1" colspan="1"><p>344,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polônia</p></td>      <td rowspan="1" colspan="1"><p>986,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quênia</p></td>      <td rowspan="1" colspan="1"><p>1.347,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República Democrática do Congo</p></td>      <td rowspan="1" colspan="1"><p>1.258,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República do Congo</p></td>      <td rowspan="1" colspan="1"><p>2.125,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República Dominicana</p></td>      <td rowspan="1" colspan="1"><p>419,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Lúcia</p></td>      <td rowspan="1" colspan="1"><p>1.536,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Tomé e Príncipe</p></td>      <td rowspan="1" colspan="1"><p>1.880,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Vicente e Granadinas</p></td>      <td rowspan="1" colspan="1"><p>987,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Senegal</p></td>      <td rowspan="1" colspan="1"><p>1.318,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Síria</p></td>      <td rowspan="1" colspan="1"><p>1.135,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suriname</p></td>      <td rowspan="1" colspan="1"><p>473,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>1.719,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tanzânia</p></td>      <td rowspan="1" colspan="1"><p>1.534,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timor-Leste</p></td>      <td rowspan="1" colspan="1"><p>1.999,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trinidad e Tobago</p></td>      <td rowspan="1" colspan="1"><p>2.017,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Togo</p></td>      <td rowspan="1" colspan="1"><p>1.743,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tunísia</p></td>      <td rowspan="1" colspan="1"><p>889,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turquia</p></td>      <td rowspan="1" colspan="1"><p>1.099,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai</p></td>      <td rowspan="1" colspan="1"><p>197,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Venezuela</p></td>      <td rowspan="1" colspan="1"><p>774</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zâmbia</p></td>      <td rowspan="1" colspan="1"><p>1.828,71</p></td>     </tr>    </tbody>   </table>
+| País de destino | Valor (em USD) |
+| --- | --- |
+| África do Sul | 869,07 |
+| Angola | 652,97 |
+| Antígua e Barbuda | 1.157,78 |
+| Argélia | 1.108,98 |
+| Argentina | 213,95 |
+| Armênia | 1.232,74 |
+| Bangladesh | 1.286,03 |
+| Barbados | 1.276,86 |
+| Belize | 1.338,94 |
+| Benin | 1.368,02 |
+| Bolívia | 386,32 |
+| Botsuana | 1.100,00 |
+| Bulgária | 1.022,50 |
+| Burkina Faso | 1.687,38 |
+| Cabo Verde | 1.406,28 |
+| Camarões | 1.600,12 |
+| Chile | 185,45 |
+| China | 1.338,15 |
+| Colômbia | 407,2 |
+| Costa do Marfim | 1.125,57 |
+| Costa Rica | 376,56 |
+| Coréia do Sul | 1.263,39 |
+| Cuba | 394,92 |
+| Dominica | 662,95 |
+| Egito | 866,53 |
+| El Salvador | 297,89 |
+| Equador | 318,19 |
+| Etiópia | 1.411,36 |
+| França | 1.017,43 |
+| Gabão | 1.286,42 |
+| Gana | 1.361,77 |
+| Guatemala | 326 |
+| Guiana | 902,45 |
+| Guiné-Bissau | 1.758,44 |
+| Guiné Equatorial | 1.368,80 |
+| Haiti | 639,11 |
+| Honduras | 454,64 |
+| Hungria | 1.030,51 |
+| Índia | 1.009,42 |
+| Irã | 1.130,84 |
+| Jamaica | 1.168,71 |
+| Líbano | 1.135,53 |
+| Macedônia do Norte | 1.124,40 |
+| Mali | 1.392,81 |
+| Marrocos | 1.155,63 |
+| México | 816,75 |
+| Moçambique | 905,38 |
+| Namíbia | 828,86 |
+| Nicarágua | 1.937,44 |
+| Nigéria | 1.278,23 |
+| Panamá | 388,66 |
+| Paquistão | 1.097,46 |
+| Paraguai | 175,69 |
+| Peru | 344,35 |
+| Polônia | 986,97 |
+| Quênia | 1.347,91 |
+| República Democrática do Congo | 1.258,51 |
+| República do Congo | 2.125,82 |
+| República Dominicana | 419,11 |
+| Santa Lúcia | 1.536,10 |
+| São Tomé e Príncipe | 1.880,05 |
+| São Vicente e Granadinas | 987,76 |
+| Senegal | 1.318,05 |
+| Síria | 1.135,53 |
+| Suriname | 473,38 |
+| Tailândia | 1.719,20 |
+| Tanzânia | 1.534,92 |
+| Timor-Leste | 1.999,13 |
+| Trinidad e Tobago | 2.017,48 |
+| Togo | 1.743,41 |
+| Tunísia | 889,57 |
+| Turquia | 1.099,61 |
+| Uruguai | 197,94 |
+| Venezuela | 774 |
+| Zâmbia | 1.828,71 |

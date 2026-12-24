@@ -37,4 +37,16 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1200450</p></td>      <td rowspan="1" colspan="1"><p>Senador Guiomard</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5211404</p></td>      <td rowspan="1" colspan="1"><p>Itauçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3106200</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3106705</p></td>      <td rowspan="1" colspan="1"><p>Betim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3119401</p></td>      <td rowspan="1" colspan="1"><p>Coronel Fabriciano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>2514503</p></td>      <td rowspan="1" colspan="1"><p>São José de Piranhas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4104402</p></td>      <td rowspan="1" colspan="1"><p>Cândido de Abreu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4114500</p></td>      <td rowspan="1" colspan="1"><p>Manoel Ribas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4117107</p></td>      <td rowspan="1" colspan="1"><p>Nova Londrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4121406</p></td>      <td rowspan="1" colspan="1"><p>Realeza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4123006</p></td>      <td rowspan="1" colspan="1"><p>Salto do Lontra</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AC | 1200450 | Senador Guiomard |
+| GO | 5211404 | Itauçu |
+| MG | 3106200 | Belo Horizonte |
+| MG | 3106705 | Betim |
+| MG | 3119401 | Coronel Fabriciano |
+| PB | 2514503 | São José de Piranhas |
+| PR | 4104402 | Cândido de Abreu |
+| PR | 4114500 | Manoel Ribas |
+| PR | 4117107 | Nova Londrina |
+| PR | 4121406 | Realeza |
+| PR | 4123006 | Salto do Lontra |

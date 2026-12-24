@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 11 DF 09</p></td></tr><tr><td><p>IX - membro: Ana Virgínia Ferreira Figueira, cirurgiã geral, CRM 21691.</p></td></tr></table>
+Nº do SNT 1 02 11 DF 09
+
+IX - membro: Ana Virgínia Ferreira Figueira, cirurgiã geral, CRM 21691.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 9° da Portaria nº 1.913/SAS/MS, de 14 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, página 945, o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 00 MS 03</p></td></tr><tr><td><p>III - membro: José Augusto de Oliveira Botelho, oftalmologista, CRM 7328.</p></td></tr></table>
+Nº do SNT 1 11 00 MS 03
+
+III - membro: José Augusto de Oliveira Botelho, oftalmologista, CRM 7328.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 20 da Portaria nº 2.046/SAS/MS, de 28 de dezembro de 2018, publicada no Diário Oficial da União nº 250, de 31 de dezembro de 2018, Seção 1, páginas 122 a 124, o membro a seguir:
 
@@ -51,7 +55,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 11 MG 02</p></td></tr><tr><td><p>IV - membro: Alberto Henrique de Oliveira, oftalmologista, CRM 58474.</p></td></tr></table>
+Nº do SNT 1 11 11 MG 02
+
+IV - membro: Alberto Henrique de Oliveira, oftalmologista, CRM 58474.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

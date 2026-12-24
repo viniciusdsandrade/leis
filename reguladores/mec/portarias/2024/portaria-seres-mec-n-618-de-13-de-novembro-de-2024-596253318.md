@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202328213</p></td>      <td rowspan="1" colspan="1"><p>ANÁLISE E DESENVOLVIMENTO DE SISTEMAS (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE SENAC BLUMENAU</p></td>      <td rowspan="1" colspan="1"><p>SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - SENAC</p></td>      <td rowspan="1" colspan="1"><p>RODOVIA ANTÔNIO HEIL, 191, - DO KM 28,000 AO FIM, CENTRO, BRUSQUE/SC</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202328213 | ANÁLISE E DESENVOLVIMENTO DE SISTEMAS (Tecnológico) | 40 (quarenta) | FACULDADE SENAC BLUMENAU | SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - SENAC | RODOVIA ANTÔNIO HEIL, 191, - DO KM 28,000 AO FIM, CENTRO, BRUSQUE/SC |

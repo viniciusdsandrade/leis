@@ -37,4 +37,6 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Canela/RS</p></td><td><p>1067.2.1411/2017</p></td><td><p>Obras de Qualificação Viária no Município de Canela/RS</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 14.079.460,17</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Canela/RS | 1067.2.1411/2017 | Obras de Qualificação Viária no Município de Canela/RS | Caixa Econômica Federal - CAIXA | R$ 14.079.460,17 |

@@ -33,7 +33,12 @@ REDUÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p><p></p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td><p></p></td></tr><tr><td><p>42000</p></td><td><p>Ministério da Cultura</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>481.086</p></td><td><p>481.086</p><p></p></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>481.086</p></td><td><p>481.086</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 42000 | Ministério da Cultura | 0 | 0 | 0 | 481.086 | 481.086 |
+|  | **TOTAL** | 0 | 0 | 0 | 481.086 | 481.086 |
 
 ## ANEXO II
 
@@ -43,4 +48,9 @@ ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p><p></p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td><p></p></td></tr><tr><td><p>35000</p></td><td><p>Ministério das Relações Exteriores</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>481.086</p></td><td><p>481.086</p><p></p></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>481.086</p></td><td><p>481.086</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 35000 | Ministério das Relações Exteriores | 0 | 0 | 0 | 481.086 | 481.086 |
+|  | **TOTAL** | 0 | 0 | 0 | 481.086 | 481.086 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3508/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3508"
-sha256_texto: "9a7cb96c678c5067de44b3e36582d9cfff9109954442467feb329afb611fab01"
+sha256_texto: "7e2a40a3d885289ab79553471299935e3eb349444f47006a620ecd6eecd60d1d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 8, de 16 de agosto de 2006
@@ -27,10 +27,10 @@ Onde se lê:
 
 7607.10.10 Presença ou não de suporte; presença ou não de gravação; espessura; conteúdo de alumínio, em peso.
 
-<table>    <tbody>      <tr>        <td>          <p>7607.10.10           Presença ou não de suporte; presença ou não de gravação;           espessura; conteúdo de alumínio, em peso.</p>        </td>      </tr>    </tbody>  </table>
+7607.10.10 Presença ou não de suporte; presença ou não de gravação; espessura; conteúdo de alumínio, em peso.
 
 Leia-se:
 
 7607.19.10 Presença ou não de suporte; presença ou não de gravação; espessura; conteúdo de alumínio, em peso.
 
-<table>    <tbody>      <tr>        <td>          <p>7607.19.10           Presença ou não de suporte; presença ou não de gravação;           espessura; conteúdo de alumínio, em peso.</p>        </td>      </tr>    </tbody>  </table>
+7607.19.10 Presença ou não de suporte; presença ou não de gravação; espessura; conteúdo de alumínio, em peso.

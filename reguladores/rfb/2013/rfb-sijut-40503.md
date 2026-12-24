@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40503/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40503/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40503"
-sha256_texto: "1cd811f4100a84106d42bdcd3b5e0ee3d7bc8b20862c5627209c9c09e204effb"
+sha256_texto: "fb0b16ebd995cf15970107f45682eb6d7cd6fcd2ab825c7081dc6eda8cbf9230"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 71, de 25 de março de 2013
@@ -39,4 +39,5 @@ ANEXO ÚNICO
 
 Relação dos CNPJ das pessoas jurídicas excluídas do Parcelamento Especial (Paes):
 
-<table>   <tr>    <td>    <p>88.630.587/0001-63</p>    </td>    <td>    <p>94.597.820/0001-56</p>    </td>   </tr>  </table>
+| 88.630.587/0001-63 | 94.597.820/0001-56 |
+| --- | --- |

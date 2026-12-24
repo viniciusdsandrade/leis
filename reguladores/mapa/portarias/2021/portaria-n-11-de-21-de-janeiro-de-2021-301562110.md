@@ -27,4 +27,31 @@ JOSÉ RICARDO DE MATOS CUNHA
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiza Medeiros</p></td>      <td rowspan="1" colspan="1"><p>18634</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simone Stefanello</p></td>      <td rowspan="1" colspan="1"><p>14683</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andreza Trombetta</p></td>      <td rowspan="1" colspan="1"><p>17112</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manoela Pacheco</p></td>      <td rowspan="1" colspan="1"><p>17893</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matheus Alexandre Pasinato</p></td>      <td rowspan="1" colspan="1"><p>17076</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renata Dornelles Pereira</p></td>      <td rowspan="1" colspan="1"><p>13256</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jéssyca Soares Lumertz</p></td>      <td rowspan="1" colspan="1"><p>17903</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitória Simioni</p></td>      <td rowspan="1" colspan="1"><p>18298</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabriela Xavier Costi</p></td>      <td rowspan="1" colspan="1"><p>17500</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janaína Barbosa</p></td>      <td rowspan="1" colspan="1"><p>18561</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Claudia Farias de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>17698</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aparício Mendes de Quadros</p></td>      <td rowspan="1" colspan="1"><p>12288</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anderson Bitencourt Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>10370</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janaina Ferreira Beck--</p></td>      <td rowspan="1" colspan="1"><p>17415</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristian Mendes</p></td>      <td rowspan="1" colspan="1"><p>14759</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Karen Vergani</p></td>      <td rowspan="1" colspan="1"><p>17838</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francielle Wisciniemski da Silva</p></td>      <td rowspan="1" colspan="1"><p>17959</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denise Maltoni Bino</p></td>      <td rowspan="1" colspan="1"><p>18245</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Victoria Silva Sarmento</p></td>      <td rowspan="1" colspan="1"><p>18048</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renata Soraya Noggi da Rocha</p></td>      <td rowspan="1" colspan="1"><p>17875</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabriela da Silva Morgão</p></td>      <td rowspan="1" colspan="1"><p>15347</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jéssica Dellavechio Prevedello</p></td>      <td rowspan="1" colspan="1"><p>17346</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Suarez Lima</p></td>      <td rowspan="1" colspan="1"><p>3915</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Padilha de Fraga</p></td>      <td rowspan="1" colspan="1"><p>11863</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Larissa Severo</p></td>      <td rowspan="1" colspan="1"><p>18760</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Neumann</p></td>      <td rowspan="1" colspan="1"><p>18601</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| Luiza Medeiros | 18634 | RS |
+| Simone Stefanello | 14683 | RS |
+| Andreza Trombetta | 17112 | RS |
+| Manoela Pacheco | 17893 | RS |
+| Matheus Alexandre Pasinato | 17076 | RS |
+| Renata Dornelles Pereira | 13256 | RS |
+| Jéssyca Soares Lumertz | 17903 | RS |
+| Vitória Simioni | 18298 | RS |
+| Gabriela Xavier Costi | 17500 | RS |
+| Janaína Barbosa | 18561 | RS |
+| Claudia Farias de Oliveira | 17698 | RS |
+| Aparício Mendes de Quadros | 12288 | RS |
+| Anderson Bitencourt Ribeiro | 10370 | RS |
+| Janaina Ferreira Beck-- | 17415 | RS |
+| Cristian Mendes | 14759 | RS |
+| Karen Vergani | 17838 | RS |
+| Francielle Wisciniemski da Silva | 17959 | RS |
+| Denise Maltoni Bino | 18245 | RS |
+| Victoria Silva Sarmento | 18048 | RS |
+| Renata Soraya Noggi da Rocha | 17875 | RS |
+| Gabriela da Silva Morgão | 15347 | RS |
+| Jéssica Dellavechio Prevedello | 17346 | RS |
+| Carlos Eduardo Suarez Lima | 3915 | RS |
+| Aline Padilha de Fraga | 11863 | RS |
+| Larissa Severo | 18760 | RS |
+| Daniel Neumann | 18601 | RS |

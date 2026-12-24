@@ -29,13 +29,31 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CONTA</strong></p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.012</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INTERMEDIAÇÃO DE ESTAGIOS/APRENDIZES</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL, ENCARGOS E BENEFÍCIOS</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>PUBLICAÇÕES TÉCNICAS</p></td>      <td rowspan="1" colspan="1"><p>5001</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADMINISTRATIVOS</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>3014</p></td>      <td rowspan="1" colspan="1"><p>PROMOVER A EDUCAÇÃO CONTINUADA - CURSOS E PALESTRAS</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>2007</p></td>      <td rowspan="1" colspan="1"><p>REUNIÕES REGIMENTAIS</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>5008</p></td>      <td rowspan="1" colspan="1"><p>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>5.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS MIÚDAS DE PRONTO PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>5001</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADMINISTRATIVOS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>INDENIZAÇÕES, RESTITUIÇÕES E REPOSIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>1005</p></td>      <td rowspan="1" colspan="1"><p>COBRANÇA ADMINISTRATIVA E JUDICIAL - PROFISSIONAIS E ORGANIZ</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>5014</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÃO REGIMENTAL</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>Despesas com Cobrança</p></td>      <td rowspan="1" colspan="1"><p>1005</p></td>      <td rowspan="1" colspan="1"><p>COBRANÇA ADMINISTRATIVA E JUDICIAL - PROFISSIONAIS E ORGANIZ</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>140.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>CONTA</strong></td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.3.1.3.02.01.012</td><td>SERVIÇOS DE INTERMEDIAÇÃO DE ESTAGIOS/APRENDIZES</td><td>2013</td><td>PESSOAL, ENCARGOS E BENEFÍCIOS</td><td>3.500,00</td></tr>
+<tr><td>6.3.1.3.02.01.040</td><td>PUBLICAÇÕES TÉCNICAS</td><td>5001</td><td>SERVIÇOS ADMINISTRATIVOS</td><td>6.000,00</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>DIÁRIAS - CONSELHEIROS</td><td>3014</td><td>PROMOVER A EDUCAÇÃO CONTINUADA - CURSOS E PALESTRAS</td><td>2.000,00</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>DIÁRIAS - CONSELHEIROS</td><td>2007</td><td>REUNIÕES REGIMENTAIS</td><td>6.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.026</td><td>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</td><td>5008</td><td>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</td><td>5.500,00</td></tr>
+<tr><td>6.3.1.9.01.01.004</td><td>DESPESAS MIÚDAS DE PRONTO PAGAMENTO</td><td>5001</td><td>SERVIÇOS ADMINISTRATIVOS</td><td>5.000,00</td></tr>
+<tr><td>6.3.1.9.01.01.002</td><td>INDENIZAÇÕES, RESTITUIÇÕES E REPOSIÇÕES</td><td>1005</td><td>COBRANÇA ADMINISTRATIVA E JUDICIAL - PROFISSIONAIS E ORGANIZ</td><td>2.000,00</td></tr>
+<tr><td>6.3.1.6.01.02.001</td><td>COTA PARTE</td><td>5014</td><td>CONTRIBUIÇÃO REGIMENTAL</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.4.01.02.002</td><td>Despesas com Cobrança</td><td>1005</td><td>COBRANÇA ADMINISTRATIVA E JUDICIAL - PROFISSIONAIS E ORGANIZ</td><td>10.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>140.000,00</td></tr>
+</table>
 
 Parágrafo Único - Os Recursos utilizados para a cobertura deste Crédito Adicional Suplementar será oriunda de excesso de arrecadação na seguinte dotação:
 
 ANULA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULA<strong>ÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>140.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>140.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>ANULA<strong>ÇÃO</strong></td></tr>
+<tr><td>6.2.1.1.01.001</td><td>PROFISSIONAIS</td><td></td><td></td><td>140.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>140.000,00</td></tr>
+</table>
 
 JOSENY GUSMÃO DA SILVA
 

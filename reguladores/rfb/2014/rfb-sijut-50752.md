@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50752/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50752/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50752"
-sha256_texto: "92136db8ff5dd7cc9a68164902857ed65fb869e0a1b1465f7f395da021513878"
+sha256_texto: "2933eb91c5cb3e29f6b4114cb2f2429176bfa1373ce42785d805b3d71ce44afd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 4, de 14 de março de 2014
@@ -43,8 +43,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>098.932.889-91 </p>    </td>    <td>    <p>154.107.909-44 </p>    </td>    <td>    <p>295.510.569-49 </p>    </td>   </tr>   <tr>    <td>    <p>655.932.359-53 </p>    </td>    <td>    <p>707.727.039-49 </p>    </td>    <td>    <p>850.461.169-87 </p>    </td>   </tr>  </table>
+| 098.932.889-91 | 154.107.909-44 | 295.510.569-49 |
+| --- | --- | --- |
+| 655.932.359-53 | 707.727.039-49 | 850.461.169-87 |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>82.154.345/0001-64 </p>    </td>    <td>    <p>83.061.358/0001-51 </p>    </td>    <td>    <p>85.264.679/0001-89 </p>    </td>   </tr>   <tr>    <td>    <p>86.997.541/0001-51 </p>    </td>    <td>    <p>95.869.921/0001-00 </p>    </td>    <td>    <p>97.464.846/0001-14 </p>    </td>   </tr>   <tr>    <td>    <p>00.200.193/0001-24 </p>    </td>    <td>    <p>00.236.743/0001-65 </p>    </td>    <td>    <p>00.435.753/0001-20 </p>    </td>   </tr>   <tr>    <td>    <p>00.509.376/0001-26 </p>    </td>    <td>    <p>02.845.776/0001-38 </p>    </td>    <td>    <p>02.962.036/0001-81 </p>    </td>   </tr>   <tr>    <td>    <p>03.449.074/0001-06 </p>    </td>    <td>    <p>04.053.274/0001-08 </p>    </td>    <td>    <p>77.883.999/0001-99 </p>    </td>   </tr>   <tr>    <td>    <p>79.645.156/0001-80 </p>    </td>    <td>    <p>81.355.182/0001-15 </p>    </td>    <td>    <p>81.848.095/0001-88 </p>    </td>   </tr>  </table>
+| 82.154.345/0001-64 | 83.061.358/0001-51 | 85.264.679/0001-89 |
+| --- | --- | --- |
+| 86.997.541/0001-51 | 95.869.921/0001-00 | 97.464.846/0001-14 |
+| 00.200.193/0001-24 | 00.236.743/0001-65 | 00.435.753/0001-20 |
+| 00.509.376/0001-26 | 02.845.776/0001-38 | 02.962.036/0001-81 |
+| 03.449.074/0001-06 | 04.053.274/0001-08 | 77.883.999/0001-99 |
+| 79.645.156/0001-80 | 81.355.182/0001-15 | 81.848.095/0001-88 |

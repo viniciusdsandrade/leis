@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51770/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51770/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51770"
-sha256_texto: "95de8dff67e71fef0d34b845dfb78be044b05e48f90f157910e60c6f1a93c836"
+sha256_texto: "a4a56e8982d64893567aa1ab9bc44f0ee581c8c08f4f10092d5c5659e7cbf23c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 8, de 15 de abril de 2014
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.720493/2014-54</p>    </td>    <td>    <p>CRISTIANO CASTELHANO ESPINDOLA</p>    </td>    <td>    <p>990.567.470-53</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720493/2014-54 | CRISTIANO CASTELHANO ESPINDOLA | 990.567.470-53 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.000788/2008-62</p>    </td>    <td>    <p>CRISTIANO CASTELHANO ESPINDOLA</p>    </td>    <td>    <p>990.567.470-53</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.000788/2008-62 | CRISTIANO CASTELHANO ESPINDOLA | 990.567.470-53 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

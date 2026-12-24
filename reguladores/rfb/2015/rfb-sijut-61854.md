@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61854/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61854/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61854"
-sha256_texto: "ab8b5f4e67e0af78801671d1894a97f124c8bede0d72527c9d5cd6cb757f8a3f"
+sha256_texto: "f8e3c4143490f9600b9fb95beb503926a0cb328cfaf6b30959bbf9783eb9c6b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 22, de 9 de março de 2015
@@ -33,4 +33,9 @@ CARLOS ALBERTO DA SILVA ESTEVES
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td colspan="5">  				<p>Dossiê  				Digital de Atendimento nº 10010.032565/1114-11</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Nº  				DO    				</p>  			</td>  			<td>  				<p>OUTORGANTE  				  				</p>  			</td>  			<td>  				<p>ÁREA  				DE CONCESSÃO</p>  			</td>  			<td>  				<p>Nº  				DO</p>  			</td>  			<td>  				<p>TERMO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p>(ANP)</p>  			</td>  			<td>  				<p>CONTRATO</p>  			</td>  			<td>  				<p>FINAL</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>33.054.875/0001-25</p>  			</td>  			<td>  				<p>Agência  				Nacional de Petróleo, Gás Natural e Biocombustíveis</p>  			</td>  			<td>  				<p>Bacia  				sedimentar do Parnaíba na área delimitada pelos  				vértices relacionados.</p>  			</td>  			<td>  				<p>Autorização  				780 de 15/10/2013</p>  				<p>(D.O.U.  				16/10/2013)</p>  			</td>  			<td>  				<p>15/10/2016</p>  			</td>  		</tr>  	</tbody>  </table>
+<table>
+<tr><td colspan="5">Dossiê Digital de Atendimento nº 10010.032565/1114-11</td></tr>
+<tr><td>Nº DO</td><td>OUTORGANTE</td><td>ÁREA DE CONCESSÃO</td><td>Nº DO</td><td>TERMO</td></tr>
+<tr><td>CNPJ</td><td></td><td>(ANP)</td><td>CONTRATO</td><td>FINAL</td></tr>
+<tr><td>33.054.875/0001-25</td><td>Agência Nacional de Petróleo, Gás Natural e Biocombustíveis</td><td>Bacia sedimentar do Parnaíba na área delimitada pelos vértices relacionados.</td><td>Autorização 780 de 15/10/2013<br>(D.O.U. 16/10/2013)</td><td>15/10/2016</td></tr>
+</table>

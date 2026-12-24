@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/21040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/21040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "21040"
-sha256_texto: "8da3abd3f6ea9841a0c8129d3ce04982dbbd480d7551980a1c2e3f705e0f23fc"
+sha256_texto: "906da8ad19348da94136be8674dc0c80229eb67281b99b7398ab7cfa50019d29"
 baixado_em: "2026-10-21"
 ---
 # Portaria Coana nº 14, de 1º de julho de 2005
@@ -85,4 +85,30 @@ TRANSAÇÕES DOS SISTEMAS SISCARGA, SISCARGA-TR e SISCARGA-HO
 
 AMBIENTES DE PRODUÇÃO, TREINAMENTO E HOMOLOGAÇÃO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>  			TRANSAÇÃO</p>  		</td>  		<td>  			<p>  			DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			MAN-PEQ</p>  		</td>  		<td>  			<p>  			Pesquisa  			Manifesto: Consulta aos Manifestos na base Mercante</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-OP-INCL</p>  		</td>  		<td>  			<p>  			Cadastrar  			Operador Portuário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-OP-EXCL</p>  		</td>  		<td>  			<p>  			Excluir  			Operador Portuário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-OP-CONS</p>  		</td>  		<td>  			<p>  			Consultar  			Operador Portuário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-OP-ALTE</p>  		</td>  		<td>  			<p>  			Alterar  			Operador Portuário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-FO-INCL</p>  		</td>  		<td>  			<p>  			Cadastrar  			Funcionário de Operador Portuário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-FO-EXCL</p>  		</td>  		<td>  			<p>  			Excluir  			Funcionário de Operador Portuário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			AD-HA-OPRA</p>  		</td>  		<td>  			<p>  			Habilitar  			Operador Portuario no RA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			AD-DE-OPRA</p>  		</td>  		<td>  			<p>  			Desabilitar  			Operador Portuario no RA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			AD-RE-TPRA</p>  		</td>  		<td>  			<p>  			Relacionar  			Terminal Portuário com RA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-RO-INCL</p>  		</td>  		<td>  			<p>  			Cadastrar  			Rota de Exceção</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-RO-EXCL</p>  		</td>  		<td>  			<p>  			Excluir Rota  			de Exceção</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-RO-CONS</p>  		</td>  		<td>  			<p>  			Consultar  			Rota de Exceção</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CA-RO-ALTE</p>  		</td>  		<td>  			<p>  			Alterar Rota  			de Exceção</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-MF-MANI</p>  		</td>  		<td>  			<p>  			Consultar  			Manifestos Portuários</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-CE-BASI</p>  		</td>  		<td>  			<p>  			Consultar  			Dados Básicos do CE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-CE-PARA</p>  		</td>  		<td>  			<p>  			Consultar CE  			Parâmetros</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-CA-CONS</p>  		</td>  		<td>  			<p>  			Consultar  			Carga Consignatário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CH-MA-ATRA</p>  		</td>  		<td>  			<p>  			Registrar  			Atracação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-HI-EMBA</p>  		</td>  		<td>  			<p>  			Consultar  			Histórico da Embarcação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-EM-ESCA</p>  		</td>  		<td>  			<p>  			Consultar  			Escalas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-DT-ESCA</p>  		</td>  		<td>  			<p>  			Apresentar  			dados da Escala</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-TA-AJUD</p>  		</td>  		<td>  			<p>  			Consultar  			Tabelas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CO-DB-CE</p>  		</td>  		<td>  			<p>  			Consultar  			Dados Básico CE Mercante</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CO-MF-NUME</p>  		</td>  		<td>  			<p>Consulta  			Manifesto Marítimo por Número</p>  		</td>  	</tr>  </table>
+| TRANSAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| MAN-PEQ | Pesquisa Manifesto: Consulta aos Manifestos na base Mercante |
+| CA-OP-INCL | Cadastrar Operador Portuário |
+| CA-OP-EXCL | Excluir Operador Portuário |
+| CA-OP-CONS | Consultar Operador Portuário |
+| CA-OP-ALTE | Alterar Operador Portuário |
+| CA-FO-INCL | Cadastrar Funcionário de Operador Portuário |
+| CA-FO-EXCL | Excluir Funcionário de Operador Portuário |
+| AD-HA-OPRA | Habilitar Operador Portuario no RA |
+| AD-DE-OPRA | Desabilitar Operador Portuario no RA |
+| AD-RE-TPRA | Relacionar Terminal Portuário com RA |
+| CA-RO-INCL | Cadastrar Rota de Exceção |
+| CA-RO-EXCL | Excluir Rota de Exceção |
+| CA-RO-CONS | Consultar Rota de Exceção |
+| CA-RO-ALTE | Alterar Rota de Exceção |
+| CO-MF-MANI | Consultar Manifestos Portuários |
+| CO-CE-BASI | Consultar Dados Básicos do CE |
+| CO-CE-PARA | Consultar CE Parâmetros |
+| CO-CA-CONS | Consultar Carga Consignatário |
+| CH-MA-ATRA | Registrar Atracação |
+| CO-HI-EMBA | Consultar Histórico da Embarcação |
+| CO-EM-ESCA | Consultar Escalas |
+| CO-DT-ESCA | Apresentar dados da Escala |
+| CO-TA-AJUD | Consultar Tabelas |
+| CO-DB-CE | Consultar Dados Básico CE Mercante |
+| CO-MF-NUME | Consulta Manifesto Marítimo por Número |

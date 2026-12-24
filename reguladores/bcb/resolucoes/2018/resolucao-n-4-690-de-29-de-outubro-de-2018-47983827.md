@@ -43,4 +43,6 @@ Presidente do Banco Central do Brasil
 
 Limite anual para contratação de operações de crédito com órgãos e entidades do setor público a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>Operações com garantia da União</p></td><td><p>Operações sem garantia da União</p></td><td><p>Total</p></td></tr><tr><td><p>2018</p></td><td><p>Até R$13.000.000.000,00</p></td><td><p>Até R$11.000.000.000,00</p></td><td><p>Até R$24.000.000.000,00</p></td></tr></table>
+| Ano | Operações com garantia da União | Operações sem garantia da União | Total |
+| --- | --- | --- | --- |
+| 2018 | Até R$13.000.000.000,00 | Até R$11.000.000.000,00 | Até R$24.000.000.000,00 |

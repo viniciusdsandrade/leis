@@ -31,7 +31,13 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado do Espírito Sa
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>53.</p> </td> <td> <p>BRAMED COMERCIO HOSPITALAR DO BRASIL LTDA</p> <p>CNPJ: 28.345.933/0002-10</p> <p>IE: 083.718.51-6</p> </td> </tr><tr><td> <p>54.</p> </td> <td> <p>CLAC IMPORTACAO E EXPORTACAO LTDA</p> <p>CNPJ: 31.274.384/0001-64</p> <p>IE: 081.131.20-8</p> </td> </tr><tr><td> <p>55.</p> </td> <td> <p>PREXX COMERCIO E IMPORTAÇÃO LTDA</p> <p>CNPJ: 18.398.145/0005-81</p> <p>IE: 083.820.70-1</p> </td> </tr><tr><td> <p>56.</p> </td> <td> <p>VIXIMPORT IMPORTAÇÃO E EXPORTAÇÃO LTDA</p> <p>CNPJ: 44.184.577/0001-76</p> <p>IE: 083.834.09-5</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td>53.</td><td>BRAMED COMERCIO HOSPITALAR DO BRASIL LTDA<br>CNPJ: 28.345.933/0002-10<br>IE: 083.718.51-6</td></tr>
+<tr><td>54.</td><td>CLAC IMPORTACAO E EXPORTACAO LTDA<br>CNPJ: 31.274.384/0001-64<br>IE: 081.131.20-8</td></tr>
+<tr><td>55.</td><td>PREXX COMERCIO E IMPORTAÇÃO LTDA<br>CNPJ: 18.398.145/0005-81<br>IE: 083.820.70-1</td></tr>
+<tr><td>56.</td><td>VIXIMPORT IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 44.184.577/0001-76<br>IE: 083.834.09-5</td></tr>
+</table>
 
 ”.
 

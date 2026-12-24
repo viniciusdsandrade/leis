@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61791/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61791/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61791"
-sha256_texto: "eb0e0e5f675f94506319f11ececcd17b7bf19c701fae60e2b5ce1bb8af0a8718"
+sha256_texto: "c8cac20539c7e47f36f934126ba624496ea18f71637e3412e96cd84676a0bc71"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 10, de 3 de março de 2015
@@ -39,4 +39,4 @@ ANEXO ÚNICO
 
 Relação de NI de contribuintes excluídos do Parcelamento Especial do art. 1º da Lei nº 10.684/2003 (Paes):
 
-<table>  	<col>  	<tr>  		<td>  			<p>45.259.413/0001-23</p>  		</td>  	</tr>  </table>
+45.259.413/0001-23

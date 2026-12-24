@@ -23,6 +23,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 114 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     ROGERIO RODRIGUES BAILONA    </p>   </td>   <td>    <p>     06.030.731/0001-66    </p>   </td>   <td>    <p>     Avenida Tocantins nº 108 sala B -    </p>    <p>     Centro    </p>    <p>     Uruaçu - GO    </p>    <p>     CEP: 76.400-000    </p>   </td>  </tr><tr><td>    <p>     TERRA EQUIPAMENTOS DE INFORMATICA    </p>    <p>                      LTDA    </p>   </td>   <td>    <p>     07.750.692/0001-34    </p>   </td>   <td>    <p>     Avenida Maranhão, nº 297                      Quadra 03    </p>    <p>                      Lote 09 - Setor Central    </p>    <p>                      Campinorte - GO    </p>    <p>     CEP: 76.410-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ROGERIO RODRIGUES BAILONA | 06.030.731/0001-66 | Avenida Tocantins nº 108 sala B -<br>Centro<br>Uruaçu - GO<br>CEP: 76.400-000 |
+| TERRA EQUIPAMENTOS DE INFORMATICA<br>LTDA | 07.750.692/0001-34 | Avenida Maranhão, nº 297 Quadra 03<br>Lote 09 - Setor Central<br>Campinorte - GO<br>CEP: 76.410-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

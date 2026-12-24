@@ -55,4 +55,9 @@ GILBERTO OCCHI
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>BA</p></td><td><p>Salvador</p></td><td><p>CASE Salvador Masculino</p></td><td><p>Municipal</p></td><td><p>300</p></td><td><p>R$ 10.695,00</p><p></p></td><td><p>R$ 10.695,00</p><p></p></td></tr><tr><td></td><td></td><td><p>CASE Salvador Feminina</p></td><td></td><td><p>35</p></td><td><p>R$ 7.486,50</p></td><td><p>R$ 7.486,50</p></td></tr><tr><td></td><td></td><td><p>CASE CIA</p></td><td></td><td><p>97</p></td><td><p>R$ 10.695,00</p></td><td><p>R$ 10.695,00</p></td></tr><tr><td></td><td></td><td><p>CASE BROTAS</p></td><td></td><td><p>20</p></td><td><p>R$ 3.208,50</p></td><td><p>R$ 3.208,50</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | Salvador | CASE Salvador Masculino | Municipal | 300 | R$ 10.695,00 | R$ 10.695,00 |
+|  |  | CASE Salvador Feminina |  | 35 | R$ 7.486,50 | R$ 7.486,50 |
+|  |  | CASE CIA |  | 97 | R$ 10.695,00 | R$ 10.695,00 |
+|  |  | CASE BROTAS |  | 20 | R$ 3.208,50 | R$ 3.208,50 |

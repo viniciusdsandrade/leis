@@ -43,4 +43,7 @@ MARIA DO CARMO BRANT DE CARVALHO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO/ESTADO</p></td><td><p>ENTE</p></td><td><p>CNPJ</p></td><td><p>NÚMERO PROGRAMAÇÃO</p></td><td><p>EMENDA PARLAMENTAR</p></td><td><p>ACAO ORÇAMENTARIA</p></td><td><p>VALOR DE CUSTEIO</p></td><td><p>VALOR DE INVESTIMENTO</p></td><td><p>VALOR TOTAL DA PROGRAMAÇÃO</p></td></tr><tr><td><p>SC</p></td><td><p>SANTA CATARINA</p></td><td><p>FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL</p></td><td><p>01056698200120</p></td><td><p>420000020180001</p></td><td><p>-----------</p></td><td><p>2A69</p></td><td><p>R$ 144.000,00</p></td><td><p>R$ -</p></td><td><p>R$ 144.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>SANTO ANTONIO DA PATRULHA</p></td><td><p>FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL</p></td><td><p>13477830000156</p></td><td><p>431760820180001</p></td><td><p>-----------</p></td><td><p>2A69</p></td><td><p>R$ 120.000,00</p></td><td><p>R$ -</p></td><td><p>R$ 120.000,00</p></td></tr></table>
+| UF | MUNICÍPIO/ESTADO | ENTE | CNPJ | NÚMERO PROGRAMAÇÃO | EMENDA PARLAMENTAR | ACAO ORÇAMENTARIA | VALOR DE CUSTEIO | VALOR DE INVESTIMENTO | VALOR TOTAL DA PROGRAMAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | SANTA CATARINA | FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL | 01056698200120 | 420000020180001 | ----------- | 2A69 | R$ 144.000,00 | R$ - | R$ 144.000,00 |
+| RS | SANTO ANTONIO DA PATRULHA | FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL | 13477830000156 | 431760820180001 | ----------- | 2A69 | R$ 120.000,00 | R$ - | R$ 120.000,00 |

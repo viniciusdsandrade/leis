@@ -21,11 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o estado de calamidade pública nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Itaara</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2898</p></td>      <td rowspan="1" colspan="1"><p>02/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033268/2024-51</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Itaara | Chuvas Intensas - 1.3.2.1.4 | 2898 | 02/05/2024 | 59051.033268/2024-51 |
 
 **Art. 2º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>8.369</p></td>      <td rowspan="1" colspan="1"><p>06/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033187/2024-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Vermelha</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>9.258</p></td>      <td rowspan="1" colspan="1"><p>15/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033227/2024-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Praia Grande</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>016</p></td>      <td rowspan="1" colspan="1"><p>02/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033673/2024-79</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Bom Jesus | Chuvas Intensas - 1.3.2.1.4 | 8.369 | 06/05/2024 | 59051.033187/2024-51 |
+| RS | Lagoa Vermelha | Chuvas Intensas - 1.3.2.1.4 | 9.258 | 15/05/2024 | 59051.033227/2024-64 |
+| SC | Praia Grande | Chuvas Intensas - 1.3.2.1.4 | 016 | 02/05/2024 | 59051.033673/2024-79 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

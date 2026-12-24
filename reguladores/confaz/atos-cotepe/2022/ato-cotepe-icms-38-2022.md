@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 309ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>9.3</p> </td> <td> <p>SubGT Revisão de benefícios para óleo diesel</p> </td> <td> <p>Debater, promover estudos detalhados com vistas a revisar os convênios autorizadores de benefícios fiscais em operações com óleo diesel, em razão da disciplina da incidência única do ICMS sobre óleo diesel.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 9.3 | SubGT Revisão de benefícios para óleo diesel | Debater, promover estudos detalhados com vistas a revisar os convênios autorizadores de benefícios fiscais em operações com óleo diesel, em razão da disciplina da incidência única do ICMS sobre óleo diesel. |
 
 “”.
 

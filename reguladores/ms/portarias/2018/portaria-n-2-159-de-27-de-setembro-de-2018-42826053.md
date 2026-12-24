@@ -43,4 +43,10 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>SP</p></td><td><p>3507605</p></td><td><p>Bragança Paulista</p></td><td><p>2704900</p></td><td><p>Hospital Universitário São Francisco na Providência de Deus</p></td><td><p>Estadual</p></td><td><p>4.866.485,76</p></td></tr><tr><td></td><td></td><td></td><td><p>2688433</p></td><td><p>Santa Casa de Misericórdia de Bragança Paulista</p></td><td><p>Municipal</p></td><td><p>316.621,44</p></td></tr><tr><td></td><td><p>3525904</p></td><td><p>Jundiaí</p></td><td><p>2786435</p></td><td><p>HCSVP Hospital São Vicente</p></td><td><p>Municipal</p></td><td><p>4.444.323,84</p></td></tr><tr><td></td><td></td><td></td><td><p>3012212</p></td><td><p>HU Hospital Universitário</p></td><td><p>Municipal</p></td><td><p>2.822.161,92</p></td></tr><tr><td><p>Total</p></td><td><p>12.449.592,96</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 3507605 | Bragança Paulista | 2704900 | Hospital Universitário São Francisco na Providência de Deus | Estadual | 4.866.485,76 |
+|  |  |  | 2688433 | Santa Casa de Misericórdia de Bragança Paulista | Municipal | 316.621,44 |
+|  | 3525904 | Jundiaí | 2786435 | HCSVP Hospital São Vicente | Municipal | 4.444.323,84 |
+|  |  |  | 3012212 | HU Hospital Universitário | Municipal | 2.822.161,92 |
+| Total | 12.449.592,96 |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68801/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68801/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68801"
-sha256_texto: "331b7391a0fe9d0e86ac58e819eaa3c73b1fb81f165cdab02d3e4fd7f1c81973"
+sha256_texto: "ee9c7f7202a47e53e3dabd3da737cf8316c65c404cba3e98bbb3aed00873286d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 36, de 23 de outubro de 2015
@@ -27,6 +27,8 @@ Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			IRENE CRUZ LIMA 45897263353</p>  		</td>  		<td>  			<p>12.379.789/0001-12</p>  		</td>  		<td>  			<p>13887.720176/2015-90</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| MARIA IRENE CRUZ LIMA 45897263353 | 12.379.789/0001-12 | 13887.720176/2015-90 |
 
 MARIA ELISA AMARAL DOS REIS

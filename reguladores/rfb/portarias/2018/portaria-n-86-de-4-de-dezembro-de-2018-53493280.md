@@ -23,7 +23,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM JUIZ DE FORA/MG, tendo em 
 
 Art. 1oExcluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5.º da Lei n.º 9.964, de 10 de abril de 2000 - suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme representações fundamentadas exaradas, respectivamente, nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>25.483.124/0001-04</p></td><td><p>Informaq Equipamentos de Informática Ltda</p></td><td><p>10640.724153/2018-00</p></td><td><p>01/10/2014</p></td></tr><tr><td><p>64.386.899/0001-05</p></td><td><p>EP-Enit' Palas Confecções Ltda</p></td><td><p>10640.724165/2018-26</p></td><td><p>01/10/2014</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 25.483.124/0001-04 | Informaq Equipamentos de Informática Ltda | 10640.724153/2018-00 | 01/10/2014 |
+| 64.386.899/0001-05 | EP-Enit' Palas Confecções Ltda | 10640.724165/2018-26 | 01/10/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,13 +33,31 @@ I - os itens 1.0 a 4.0 e 24.0 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 1.0, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>1.0</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>17.001.00</p> </td> <td> <p>1704.90.10</p> <p>1704.90.90</p> </td> <td> <p>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 2.0, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>2.0</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>17.002.00</p> </td> <td> <p>1806.31.10</p> <p>1806.31.20</p> </td> <td> <p>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 3.0, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>3.0</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>17.003.00</p> </td> <td> <p>1806.32.10</p> <p>1806.32.20</p> </td> <td> <p>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>17.004.00</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</p> </td> </tr><tr><td> <p>24.0</p> </td> <td> <p>17.024.00</p> </td> <td> <p>0406</p> </td> <td> <p>Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03, 17.024.04 e 17.024.05</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>CEST</td><td>NCM/SH</td><td>DESCRIÇÃO</td></tr>
+<tr><td colspan="4">Revogado o item 1.0, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>1.0</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>1.0</td><td>17.001.00</td><td>1704.90.10<br>1704.90.90</td><td>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</td></tr>
+<tr><td colspan="4">Revogado o item 2.0, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>2.0</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>2.0</td><td>17.002.00</td><td>1806.31.10<br>1806.31.20</td><td>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</td></tr>
+<tr><td colspan="4">Revogado o item 3.0, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>3.0</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>3.0</td><td>17.003.00</td><td>1806.32.10<br>1806.32.20</td><td>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</td></tr>
+<tr><td>4.0</td><td>17.004.00</td><td>1806.90.00</td><td>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</td></tr>
+<tr><td>24.0</td><td>17.024.00</td><td>0406</td><td>Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03, 17.024.04 e 17.024.05</td></tr>
+</table>
 
 II - o item 19 em “PRODUTOS LÁCTEOS CONSTANTES DO ANEXO XVII” do Anexo XXVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>17.024.00</p> </td> <td> <p>0406</p> </td> <td> <p>Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03, 17.024.04 e 17.024.05</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 19 | 17.024.00 | 0406 | Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03, 17.024.04 e 17.024.05 |
 
 ”;
 
@@ -47,7 +65,22 @@ III - os itens 1 a 4 em “CHOCOLATES CONSTANTES DO ANEXO XVII” do Anexo XXVII
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>17.001.00</p> </td> <td> <p>1704.90.10</p> <p>1704.90.90</p> </td> <td> <p>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 2, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>2</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>17.002.00</p> </td> <td> <p>1806.31.10</p> <p>1806.31.20</p> </td> <td> <p>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 3, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>3</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>17.003.00</p> </td> <td> <p>1806.32.10</p> <p>1806.32.20</p> </td> <td> <p>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>17.004.00</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>CEST</td><td>NCM/SH</td><td>DESCRIÇÃO</td></tr>
+<tr><td colspan="4">Revogado o item 1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>1</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>1</td><td>17.001.00</td><td>1704.90.10<br>1704.90.90</td><td>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</td></tr>
+<tr><td colspan="4">Revogado o item 2, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>2</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>2</td><td>17.002.00</td><td>1806.31.10<br>1806.31.20</td><td>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</td></tr>
+<tr><td colspan="4">Revogado o item 3, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>3</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>3</td><td>17.003.00</td><td>1806.32.10<br>1806.32.20</td><td>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</td></tr>
+<tr><td>4</td><td>17.004.00</td><td>1806.90.00</td><td>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</td></tr>
+</table>
 
 ”.
 
@@ -57,7 +90,20 @@ I - os itens 1.1, 2.1, 4.1, 24.5 e 117.0 ao Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 1.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>1.1</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>17.001.01</p> </td> <td> <p>1704.90.10</p> <p>1704.90.90</p> </td> <td> <p>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 2.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>2.1</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>2.1</p> </td> <td> <p>17.002.01</p> </td> <td> <p>1806.31.10</p> <p>1806.31.20</p> </td> <td> <p>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo superior a 1 kg e inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>4.1</p> </td> <td> <p>17.004.01</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</p> </td> </tr><tr><td> <p>24.5</p> </td> <td> <p>17.024.05</p> </td> <td> <p>0406.90</p> </td> <td> <p>Queijo cremoso (“cream cheese”)</p> </td> </tr><tr><td> <p>117.0</p> </td> <td> <p>17.117.00</p> </td> <td> <p>1806.20.00</p> </td> <td> <p>Outras preparações em blocos ou em barras, com peso superior a 2kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2kg</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>CEST</td><td>NCM/SH</td><td>DESCRIÇÃO</td></tr>
+<tr><td colspan="4">Revogado o item 1.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>1.1</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>1.1</td><td>17.001.01</td><td>1704.90.10<br>1704.90.90</td><td>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</td></tr>
+<tr><td colspan="4">Revogado o item 2.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>2.1</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>2.1</td><td>17.002.01</td><td>1806.31.10<br>1806.31.20</td><td>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo superior a 1 kg e inferior ou igual a 2 kg</td></tr>
+<tr><td>4.1</td><td>17.004.01</td><td>1806.90.00</td><td>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</td></tr>
+<tr><td>24.5</td><td>17.024.05</td><td>0406.90</td><td>Queijo cremoso (“cream cheese”)</td></tr>
+<tr><td>117.0</td><td>17.117.00</td><td>1806.20.00</td><td>Outras preparações em blocos ou em barras, com peso superior a 2kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2kg</td></tr>
+</table>
 
 ”;
 
@@ -65,7 +111,9 @@ II - o item 65.0 ao Anexo XIX:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>65.0</p> </td> <td> <p>20.065.00</p> </td> <td> <p>5601.21.10</p> </td> <td> <p>Algodão hidrófilo, não estéril, destinado à higiene pessoal.</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 65.0 | 20.065.00 | 5601.21.10 | Algodão hidrófilo, não estéril, destinado à higiene pessoal. |
 
 ”;
 
@@ -73,7 +121,9 @@ III - o item 23.1 aos “PRODUTOS LÁCTEOS CONSTANTES DO ANEXO XVII” do Anexo 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>23.1</p> </td> <td> <p>17.024.05</p> </td> <td> <p>0406.90</p> </td> <td> <p>Queijo cremoso (“cream cheese”)</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 23.1 | 17.024.05 | 0406.90 | Queijo cremoso (“cream cheese”) |
 
 ”;
 
@@ -81,7 +131,19 @@ IV - os itens 1.1. 2.1, 4.1 e 13 aos “CHOCOLATES CONSTANTES DO ANEXO XVII” d
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 1.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>1.1</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>17.001.01</p> </td> <td> <p>1704.90.10</p> <p>1704.90.90</p> </td> <td> <p>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</p> </td> </tr><tr><td colspan="4"> <p>Revogado o item 2.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</p> </td> </tr><tr><td> <p>2.1</p> </td> <td colspan="3"> <p>REVOGADO</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 17.04.23</p> </td> </tr><tr><td> <p>2.1</p> </td> <td> <p>17.002.01</p> </td> <td> <p>1806.31.10</p> <p>1806.31.20</p> </td> <td> <p>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo superior a 1 kg e inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>4.1</p> </td> <td> <p>17.004.01</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>17.117.00</p> </td> <td> <p>1806.20.00</p> </td> <td> <p>Outras preparações em blocos ou em barras, com peso superior a 2kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2kg</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>CEST</td><td>NCM/SH</td><td>DESCRIÇÃO</td></tr>
+<tr><td colspan="4">Revogado o item 1.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>1.1</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>1.1</td><td>17.001.01</td><td>1704.90.10<br>1704.90.90</td><td>Chocolate branco, coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.00 e 17.008.00</td></tr>
+<tr><td colspan="4">Revogado o item 2.1, pelo Conv. ICMS 54/23, efeitos a partir de 18.04.23</td></tr>
+<tr><td>2.1</td><td colspan="3">REVOGADO</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 17.04.23</td></tr>
+<tr><td>2.1</td><td>17.002.01</td><td>1806.31.10<br>1806.31.20</td><td>Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo superior a 1 kg e inferior ou igual a 2 kg</td></tr>
+<tr><td>4.1</td><td>17.004.01</td><td>1806.90.00</td><td>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00</td></tr>
+<tr><td>13</td><td>17.117.00</td><td>1806.20.00</td><td>Outras preparações em blocos ou em barras, com peso superior a 2kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2kg</td></tr>
+</table>
 
 ”.
 

@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Guilherme de Almeida Garcia Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>9,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Thaise Gerber</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Guilherme de Almeida Garcia Rodrigues | 9,39 |
+| 2º | Thaise Gerber | 8,00 |
 
 Lista de pessoas candidatas com deficiência:
 

@@ -37,7 +37,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 19 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Geraldo Luiz Schuck de Freitas, ortopedista e traumatologista, CRM 20229 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 19 RS 03
+
+XIII - membro: Geraldo Luiz Schuck de Freitas, ortopedista e traumatologista, CRM 20229 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

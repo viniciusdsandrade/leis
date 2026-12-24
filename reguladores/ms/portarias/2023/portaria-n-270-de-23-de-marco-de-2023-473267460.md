@@ -37,4 +37,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Descrição do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Gestão do Recurso</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>DISTRITAL</p></td>      <td rowspan="1" colspan="1"><p>8.703.429,35</p></td>     </tr>    </tbody>   </table>
+| Código do Gestor | Descrição do Gestor | Gestão do Recurso | Valor |
+| --- | --- | --- | --- |
+| 530000 | DISTRITO FEDERAL | DISTRITAL | 8.703.429,35 |

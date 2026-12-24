@@ -25,35 +25,67 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA 19ª REGIÃO- CREF19/AL,
 
 **Art. 2º** - O pagamento das anuidades das Pessoas Físicas e Jurídicas será feito em uma das seguintes formas: I) PESSOAFÍSICA: a) de 01/01/2022 até 10/02/2022, para pagamento em parcela única, no valor de R$ 392,00 (trezentos e noventa e dois reais); b) de 01/01/2022 até 10/02/2022, o valor será de R$ 452,30 (quatrocentos e cinquenta e dois reais e trinta centavos) para pagamento parcelado, em 04 (quatro) parcelas iguais e consecutivas; c) de 01/01/2022 até 10/02/2022, o valor será de R$ 603,07 (seiscentos e três reais e sete centavos), para pagamento parcelado em 06 (seis) parcelas iguais e consecutivas. d) de 11/02/2022 a 10/03/2022, para pagamento em parcela única, no valor de R$ 452,30 (quatrocentos e cinquenta e dois reais e trinta centavos); e) de 11/02/2022 a 10/03/2022, o valor será de R$ 482,46 (quatrocentos e oitenta e dois reais e quarenta e seis centavos) para pagamento parcelado em 04 (quatro) parcelas iguais e consecutivos; f) de 11/02/2022 a 10/03/2022, o valor será de R$ 603,07 (seiscentos e três reais e sete centavos), para pagamento parcelado em 06 (seis) parcelas iguais e consecutivas; g) de 11/03/2022 até 10/04/2022, para pagamento em parcela única, no valor de R$ 512,60 (quinhentos e doze reais e sessenta centavos); h) de 11/03/2022 até 10/04/2022, o valor será de R$ 542,76 (quinhentos e quarenta e dois reais e setenta e seis centavos) para pagamento parcelado, em 04 (quatro) parcelas iguais e consecutivas; i) de 11/03/2022 até 10/04/2022, o valor será de R$ 603,07 (seiscentos e três reais e sete centavos), para pagamento parcelado em 06 (seis) parcelas iguais e consecutivas; j) de 11/04/2022 até 10/05/2022 para pagamento em parcela única, no valor de R$ 572,92 (quinhentos e setenta e dois reais e noventa e dois centavos); k) de 11/04/2022 até 10/05/2022, o valor será de R$ 584,98 (quinhentos e oitenta e quatro reais e noventa e oito centavos) para pagamento parcelado em até 04 (quatro)parcelas iguais e consecutivas; i) de 11/04/2022 até 10/05/2022, o valor será de R$ 603,07 (seiscentos e três reais e sete centavos) para pagamento parcelado em até 06 (seis) parcelas iguais e consecutivas; II) PESSOA JURÍDICA a) para pagamento em parcela única no período de 01/01/2022 até 10/02/2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.117,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.266,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.117,80 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.266,84 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.341,36 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.386,07 |
 
 b) para pagamento parcelado no período de 01/01/2022 até 10/02/2022, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.117,80 ou</p><p>4 x R$ 279,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.266,84 ou</p><p>4 x R$ 316,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36 ou</p><p>4 x R$ 335,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07 ou</p><p>4 x R$ 346,52</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.117,80 ou<br>4 x R$ 279,45 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.266,84 ou<br>4 x R$ 316,71 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.341,36 ou<br>4 x R$ 335,34 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.386,07 ou<br>4 x R$ 346,52 |
 
 c) para pagamento em parcela única no período de 11/02/2022 até 10/03/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.192,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.192,32 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.296,65 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.371,16 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.400,98 |
 
 d) para pagamento parcelado no período de 11/02/2022 até 10/03/2022, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.192,32 ou</p><p>4 x R$ 298,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296,65 ou</p><p>4 x R$ 324,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.371,16 ou</p><p>4 x R$ 342,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,98 ou</p><p>4 x R$ 350,25</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.192,32 ou<br>4 x R$ 298,08 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.296,65 ou<br>4 x R$ 324,16 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.371,16 ou<br>4 x R$ 342,79 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.400,98 ou<br>4 x R$ 350,25 |
 
 e) para pagamento em parcela única no período de 11/03/2022 até 10/04/2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.266,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.266,84 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.341,36 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.415,88 |
 
 f) para pagamento parcelado no período de 11/03/2022 até 10/04/2022, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.266,84 ou</p><p>4 x R$ 316,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36 ou</p><p>4 x R$ 335,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07 ou</p><p>4 x R$ 346,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88 ou</p><p>4 x R$ 353,97</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.266,84 ou<br>4 x R$ 316,71 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.341,36 ou<br>4 x R$ 335,34 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.386,07 ou<br>4 x R$ 346,52 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.415,88 ou<br>4 x R$ 353,97 |
 
 g) para pagamento em parcela única no período de 11/04/2022 até 10/05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.341,36 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.386,07 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.415,88 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.430,78 |
 
 h) para pagamento parcelado no período de 11/04/2022 até 10/05/2022, podendo ser dividido em até 04 (quatro) vezes iguais e consecutivas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.341,36 ou</p><p>4 x R$ 335,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.386,07 ou</p><p>4 x R$ 346,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.415,88 ou</p><p>4 x R$ 353,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa Jurídica com capital social acima de R$ 100.000,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.430,78 ou</p><p>4 x R$ 357,69</p></td>     </tr>    </tbody>   </table>
+| Microempresa, Empresário Individual e demais Pessoas Jurídicas enquadradas no regime tributário do SIMPLES Nacional com capital social de até R$ 100.000,00 | R$ 1.341,36 ou<br>4 x R$ 335,34 |
+| --- | --- |
+| Pessoa Jurídica com capital social de até R$ 50.000,00 | R$ 1.386,07 ou<br>4 x R$ 346,52 |
+| Pessoa Jurídica com capital social de R$ 50.000,01 a R$ 100.000,00 | R$ 1.415,88 ou<br>4 x R$ 353,97 |
+| Pessoa Jurídica com capital social acima de R$ 100.000,01 | R$ 1.430,78 ou<br>4 x R$ 357,69 |
 
 i) A partir de 11/05/2022, para pagamento em parcela única ou parcelado, em até 04 (quatro) vezes, o valor de R$ 1.490,40 (um mil quatrocentos e noventa reais e quarenta centavos), será sem desconto e com acréscimos legais de multa de 2% sobre o valor do débito, acrescido de juros moratórios de 1% ao mês, incluindo o mês do pagamento e correção monetária;
 

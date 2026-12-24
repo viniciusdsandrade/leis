@@ -57,4 +57,12 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316720</p></td>      <td rowspan="1" colspan="1"><p>SETE LAGOAS</p></td>      <td rowspan="1" colspan="1"><p>7520867</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>112174</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>82.28 - UA ADULTO</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>MG TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260890</p></td>      <td rowspan="1" colspan="1"><p>LIMOEIRO</p></td>      <td rowspan="1" colspan="1"><p>6967299</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>10935</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>82.28 - UA ADULTO</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>PE TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DO INCENTIVO</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>MG</td><td>316720</td><td>SETE LAGOAS</td><td>7520867</td><td>MUNICIPAL</td><td>112174</td><td>UAA</td><td>82.28 - UA ADULTO</td><td>300.000,00</td></tr>
+<tr><td colspan="8">MG TOTAL (R$)</td><td>300.000,00</td></tr>
+<tr><td>PE</td><td>260890</td><td>LIMOEIRO</td><td>6967299</td><td>MUNICIPAL</td><td>10935</td><td>UAA</td><td>82.28 - UA ADULTO</td><td>300.000,00</td></tr>
+<tr><td colspan="8">PE TOTAL (R$)</td><td>300.000,00</td></tr>
+<tr><td colspan="8">TOTAL GERAL</td><td>600.000,00</td></tr>
+</table>

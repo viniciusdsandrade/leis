@@ -35,7 +35,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 71 14 GO 03</p></td></tr><tr><td><p>II - membro: José Dimas Silveira Júnior, cirurgião geral, CRM 12280.</p></td></tr></table>
+I - Nº do SNT 1 71 14 GO 03
+
+II - membro: José Dimas Silveira Júnior, cirurgião geral, CRM 12280.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.532/SAS/MS, de 25 de setembro de 2018, publicada no Diário Oficial da União nº 189, de 1º de outubro de 2018, Seção 1, página 71 o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA: 24.07
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 14 GO 01</p></td></tr><tr><td><p>II - membro: Guilherme Miranda dos Reis, oftalmologista, CRM 13038.</p></td></tr></table>
+I - Nº do SNT 1 11 14 GO 01
+
+II - membro: Guilherme Miranda dos Reis, oftalmologista, CRM 13038.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 445/SAS/MS, de 24 de abril de 2018, publicada no Diário Oficial da União nº 83, de 2 de maio de 2018, Seção 1, página 136 e 137 o membro a seguir:
 
@@ -51,7 +55,9 @@ CÓRNEA: 24.07
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 GO 02</p></td></tr><tr><td><p>II - membro: Leticia Claudino Araújo, oftalmologista, CRM 17132.</p></td></tr></table>
+I - Nº do SNT 1 11 16 GO 02
+
+II - membro: Leticia Claudino Araújo, oftalmologista, CRM 17132.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.254 SAS/MS, de 21 de julho de 2017, publicada no Diário Oficial da União nº 145, de 31 de julho de 2017, Seção 1, página 288 o membro a seguir:
 
@@ -59,7 +65,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 03 GO 04</p></td></tr><tr><td><p>II - membro: Marcos Rassi Fernandes, ortopedista e traumatologista, CRM 6637.</p></td></tr></table>
+I - Nº do SNT 1 12 03 GO 04
+
+II - membro: Marcos Rassi Fernandes, ortopedista e traumatologista, CRM 6637.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.691 SAS/MS, de 24 de outubro de 2018, publicada no Diário Oficial da União nº 212, de 5 de novembro de 2018, Seção 1, página 68, 69 os membro a seguir:
 
@@ -71,7 +79,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 16 SP 29</p></td></tr><tr><td><p>II - membro: Ana Costa Cordeiro, hematologista e hemoterapeuta , CRM 146769;</p></td></tr><tr><td><p>III - membro: Maria Cecília Borges Bittencourt, hematologista e hemoterapeuta , CRM 155775;</p></td></tr><tr><td><p>IV - membro: Mariana Fontana Pivaro, hematologista e hemoterapeuta , CRM 151927;</p></td></tr><tr><td><p>V - membro: Mariana Massarenti, hematologista e hemoterapeuta , CRM 144732.</p></td></tr></table>
+I - Nº do SNT 1 21 16 SP 29
+
+II - membro: Ana Costa Cordeiro, hematologista e hemoterapeuta , CRM 146769;
+
+III - membro: Maria Cecília Borges Bittencourt, hematologista e hemoterapeuta , CRM 155775;
+
+IV - membro: Mariana Fontana Pivaro, hematologista e hemoterapeuta , CRM 151927;
+
+V - membro: Mariana Massarenti, hematologista e hemoterapeuta , CRM 144732.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pela Portaria nº 394/SAS/MS, de 9 de abril de 2018, publicada no Diário Oficial da União nº 83, de 2 de maio de 2018, Seção 1, página 132 o membro a seguir:
 
@@ -79,7 +95,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 99 GO 01</p></td></tr><tr><td><p>II - membro: Rodrigo Alexandre Trivelato, urologista, CRM 22949.</p></td></tr></table>
+I - Nº do SNT 1 01 99 GO 01
+
+II - membro: Rodrigo Alexandre Trivelato, urologista, CRM 22949.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pela Portaria nº 509/SAS/MS, de 17 de abril de 2019, publicada no Diário Oficial da União nº 79, de 25 de abril de 2019, Seção 1, página 51 o membro a seguir:
 
@@ -87,7 +105,9 @@ CÓRNEA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 SP 22</p></td></tr><tr><td><p>II - membro: Cristina Cagliari, oftalmologista, CRM 178533.</p></td></tr></table>
+I - Nº do SNT 1 11 02 SP 22
+
+II - membro: Cristina Cagliari, oftalmologista, CRM 178533.
 
 **Art. 8º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.364 SAS/MS, de 31 de agosto de 2018, publicada no Diário Oficial da União nº 171, de 04 de setembro de 2018, Seção 1, página 32 e 33 o membro a seguir:
 
@@ -95,7 +115,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 02 MG 52</p></td></tr><tr><td><p>II - membro: Daniel Coimbra Pianetti, urologista, CRM 55848.</p></td></tr></table>
+I - Nº do SNT 1 01 02 MG 52
+
+II - membro: Daniel Coimbra Pianetti, urologista, CRM 55848.
 
 **Art. 9º** Esta Portaria entra em vigor na data de sua publicação.
 

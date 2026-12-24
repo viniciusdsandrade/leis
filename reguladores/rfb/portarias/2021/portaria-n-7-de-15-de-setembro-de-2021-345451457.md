@@ -31,4 +31,8 @@ DENISE ESTEVES FERNANDEZ
 
 TABELA I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.956/2020-68</p></td>      <td rowspan="1" colspan="1"><p>IVIL INDUSTRIA VALE DO ITAPEMIRIM LTDA</p></td>      <td rowspan="1" colspan="1"><p>27.191.899/0001-23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.970/2020-61</p></td>      <td rowspan="1" colspan="1"><p>JARDIM ESCOLA ESPLANADA LTDA</p></td>      <td rowspan="1" colspan="1"><p>29.239.902/0001-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.976/2020-39</p></td>      <td rowspan="1" colspan="1"><p>SAMY'S JEANS COMERCIO DE ROUPAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>30.357.081/0001-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.997/2020-54</p></td>      <td rowspan="1" colspan="1"><p>INSIDE CONSULTORIA E REPRESENTACOES LTDA</p></td>      <td rowspan="1" colspan="1"><p>68.683.366/0001-46</p></td>     </tr>    </tbody>   </table>
+| 10348-723.956/2020-68 | IVIL INDUSTRIA VALE DO ITAPEMIRIM LTDA | 27.191.899/0001-23 |
+| --- | --- | --- |
+| 10348-723.970/2020-61 | JARDIM ESCOLA ESPLANADA LTDA | 29.239.902/0001-67 |
+| 10348-723.976/2020-39 | SAMY'S JEANS COMERCIO DE ROUPAS LTDA | 30.357.081/0001-42 |
+| 10348-723.997/2020-54 | INSIDE CONSULTORIA E REPRESENTACOES LTDA | 68.683.366/0001-46 |

@@ -33,4 +33,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PEDIDO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PARCELA ÚNICA</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>280710</p><p></p></td>      <td rowspan="1" colspan="1"><p>SE</p><p></p></td>      <td rowspan="1" colspan="1"><p>SIMÕES DIAS</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p> R$                                   75.000,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>261370</p><p></p></td>      <td rowspan="1" colspan="1"><p>PE</p><p></p></td>      <td rowspan="1" colspan="1"><p>SÃO LOURENÇO DA MATA</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p> R$                                   75.000,00</p><p></p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | TIPO CEO | GESTÃO | PEDIDO | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 280710 | SE | SIMÕES DIAS | 2 | ESTADUAL | IMPLANTAÇÃO | R$ 75.000,00 |
+| 261370 | PE | SÃO LOURENÇO DA MATA | 2 | MUNICIPAL | IMPLANTAÇÃO | R$ 75.000,00 |

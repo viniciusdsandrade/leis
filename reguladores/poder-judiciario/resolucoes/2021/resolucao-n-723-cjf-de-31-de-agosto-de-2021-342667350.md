@@ -39,7 +39,12 @@ alteração no Plano Orçamentário e encaminhamento dos planos anuais de aquisi
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="13"><p>g. Plano de Aquisição de Veículos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>JAN</p></td>      <td rowspan="1" colspan="1"><p>FEV</p></td>      <td rowspan="1" colspan="1"><p>MAR</p></td>      <td rowspan="1" colspan="1"><p>ABR</p></td>      <td rowspan="1" colspan="1"><p>MAI</p></td>      <td rowspan="1" colspan="1"><p>JUN</p></td>      <td rowspan="1" colspan="1"><p>JUL</p></td>      <td rowspan="1" colspan="1"><p>AGO</p></td>      <td rowspan="1" colspan="1"><p>SET</p></td>      <td rowspan="1" colspan="1"><p>OUT</p></td>      <td rowspan="1" colspan="1"><p>NOV</p></td>      <td rowspan="1" colspan="1"><p>DEZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="13">g. Plano de Aquisição de Veículos</td></tr>
+<tr><td>MÊS</td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td></tr>
+<tr><td>DATA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>1</td><td></td><td></td></tr>
+</table>
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/13853/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/13853/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "13853"
-sha256_texto: "3b2bc5dfac8b747c38bfc26af4f1730aa0455e64b8d2585a8890eabb18c59f5c"
+sha256_texto: "676d97e27ed614c84768a11d708009692aad67637803299f8b83388ce8587248"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 49, de 4 de maio de 2000
@@ -25,7 +25,15 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, e tendo em vista
 
 **Art. 1º** A restituição do imposto de renda da pessoa física do exercício 2000, ano-calendário de 1999, será efetuada em sete lotes e o recurso será colocado nas agências bancárias, à disposição do contribuinte, nas seguintes datas:
 
-<table>   <tr>    <td>    <p>Lote</p>    </td>    <td>    <p>Data</p>    </td>   </tr>   <tr>    <td>    <p>1º lote</p>    </td>    <td>    <p>15/06/2000</p>    </td>   </tr>   <tr>    <td>    <p>2º lote</p>    </td>    <td>    <p>17/07/2000</p>    </td>   </tr>   <tr>    <td>    <p>3º lote</p>    </td>    <td>    <p>15/08/2000</p>    </td>   </tr>   <tr>    <td>    <p>4º lote</p>    </td>    <td>    <p>15/09/2000</p>    </td>   </tr>   <tr>    <td>    <p>5º lote</p>    </td>    <td>    <p>16/10/2000</p>    </td>   </tr>   <tr>    <td>    <p>6º lote</p>    </td>    <td>    <p>16/11/2000</p>    </td>   </tr>   <tr>    <td>    <p>7º lote</p>    </td>    <td>    <p>15/12/2000</p>    </td>   </tr>  </table>
+| Lote | Data |
+| --- | --- |
+| 1º lote | 15/06/2000 |
+| 2º lote | 17/07/2000 |
+| 3º lote | 15/08/2000 |
+| 4º lote | 15/09/2000 |
+| 5º lote | 16/10/2000 |
+| 6º lote | 16/11/2000 |
+| 7º lote | 15/12/2000 |
 
 **Art. 2º** Para a formação dos lotes, será levado em conta, primeiramente, o meio de entrega, obedecendo à seguinte ordem de prioridade: transmissão eletrônica de dados da Internet, disquete, telefone e formulário. Por último, observar-se-á a data de entrega da declaração.
 

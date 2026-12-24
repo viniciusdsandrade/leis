@@ -37,4 +37,7 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>LIMITE FINANCEIRO</p><p>R$</p></td></tr><tr><td><p>420000</p></td><td><p>Secretaria de Estado da Saúde de Santa Catarina</p></td><td><p>8.525.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>8.525.000,00</p></td></tr></table>
+| IBGE | MUNICÍPIO | LIMITE FINANCEIRO<br>R$ |
+| --- | --- | --- |
+| 420000 | Secretaria de Estado da Saúde de Santa Catarina | 8.525.000,00 |
+| TOTAL | 8.525.000,00 |  |

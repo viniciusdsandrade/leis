@@ -25,20 +25,35 @@ ANDERSON ROZENO BOZETTI BATISTA
 
 ## ANEXO I — CURSO/DISCIPLINA: ENGENHARIA CIVIL - 40 HORAS
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>JOÃO FERNANDO MARTINS PAIXÃO</p></td>      <td rowspan="1" colspan="1"><p>76,60</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>ISADORA ANDRADE BASTOS</p></td>      <td rowspan="1" colspan="1"><p>63,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>VALDEIR GOMES DE AGUIAR</p></td>      <td rowspan="1" colspan="1"><p>54,19</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>TAMARA BARBOSA PASSOS</p></td>      <td rowspan="1" colspan="1"><p>50,86</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 31 | JOÃO FERNANDO MARTINS PAIXÃO | 76,60 | 1° |
+| 73 | ISADORA ANDRADE BASTOS | 63,20 | 2° |
+| 47 | VALDEIR GOMES DE AGUIAR | 54,19 | 3° |
+| 50 | TAMARA BARBOSA PASSOS | 50,86 | 4° |
 
 ## ANEXO II — CURSO/DISCIPLINA: GEOPROCESSAMENTO - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA CRISTINA MOURA DORNAS</p></td>      <td rowspan="1" colspan="1"><p>53,19</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 87 | PATRÍCIA CRISTINA MOURA DORNAS | 53,19 | 1° |
 
 ## ANEXO III — CURSO/DISCIPLINA: INFORMÁTICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>TIAGO TEIXEIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>63,99</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>LEANDRO ALMEIDA PORTELA</p></td>      <td rowspan="1" colspan="1"><p>42,59</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>PATRICK TREVIZANI BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>37,09</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 25 | TIAGO TEIXEIRA DA SILVA | 63,99 | 1° |
+| 82 | LEANDRO ALMEIDA PORTELA | 42,59 | 2° |
+| 63 | PATRICK TREVIZANI BARBOSA | 37,09 | 3° |
 
 ## ANEXO IV — CURSO/DISCIPLINA: QUÍMICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>JULIO PANSIERE ZAVARISE</p></td>      <td rowspan="1" colspan="1"><p>59,80</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 44 | JULIO PANSIERE ZAVARISE | 59,80 | 1° |
 
 ## ANEXO V — CURSO/DISCIPLINA: SOCIOLOGIA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>MIGUEL VINICIUS TEIXEIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>68,85</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 66 | MIGUEL VINICIUS TEIXEIRA DA SILVA | 68,85 | 1° |

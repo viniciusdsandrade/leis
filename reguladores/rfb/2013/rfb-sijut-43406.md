@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43406/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43406/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43406"
-sha256_texto: "ab9b528315626d65898ecc7bc3f0395931914dae836d40dbe8d00a031b604e33"
+sha256_texto: "3912feaaacaecfee818db1233d952dda7e5a91e7055fb28f18242d5b9c37062b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/TSA nº 7, de 28 de junho de 2013
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>003.068.863-91</p>    </td>   </tr>  </table>
+003.068.863-91
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>07.217.615/0001-13</p>    </td>    <td>    <p>41.507.161/0001-53</p>    </td>   </tr>  </table>
+| 07.217.615/0001-13 | 41.507.161/0001-53 |
+| --- | --- |

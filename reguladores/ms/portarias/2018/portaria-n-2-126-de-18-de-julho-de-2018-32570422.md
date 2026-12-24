@@ -53,4 +53,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>CE</p></td><td><p>São Gonçalo do Amarante</p></td><td><p>231240</p></td><td><p>7396805</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.02</p></td><td><p>25000.130624/2014-95</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>17440</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | São Gonçalo do Amarante | 231240 | 7396805 | Opção V | 6 (seis) | 82.02 | 25000.130624/2014-95 | R$ 1.500.000,00 | Municipal | 17440 |

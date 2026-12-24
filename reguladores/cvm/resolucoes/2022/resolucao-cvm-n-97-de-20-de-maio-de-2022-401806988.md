@@ -39,7 +39,34 @@ PAGAMENTO BASEADO EM AÇÕES
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 2 (IASB - BV 2010)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>7 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA COM INSTRUMENTOS PATRIMONIAIS</p></td>      <td rowspan="1" colspan="1"><p>10 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Visão geral</p></td>      <td rowspan="1" colspan="1"><p>10 - 13A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transação por meio da qual serviços são recebidos</p></td>      <td rowspan="1" colspan="1"><p>14 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transação mensurada com base no valor justo do instrumento patrimonial outorgado</p></td>      <td rowspan="1" colspan="1"><p>16 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Determinação do valor justo do instrumento patrimonial outorgado</p></td>      <td rowspan="1" colspan="1"><p>16 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento da condição de aquisição de direito</p></td>      <td rowspan="1" colspan="1"><p>19 - 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento da condição de não aquisição de direito</p></td>      <td rowspan="1" colspan="1"><p>21A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento da característica de concessão automática</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Após a data de aquisição de direito</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo do instrumento patrimonial não pode ser mensurado com confiabilidade</p></td>      <td rowspan="1" colspan="1"><p>24 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modificação nos termos e condições sob os quais o instrumento patrimonial foi outorgado, incluindo cancelamento e liquidação</p></td>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA EM CAIXA</p></td>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES COM ALTERNATIVA DE LIQUIDAÇÃO EM CAIXA</p></td>      <td rowspan="1" colspan="1"><p>34 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transação com pagamento baseado em ações cujos termos do acordo permitem à contraparte a escolha da forma de liquidação</p></td>      <td rowspan="1" colspan="1"><p>35 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transação com pagamento baseado em ações cujos termos do acordo permitem à entidade a escolha da forma de liquidação</p></td>      <td rowspan="1" colspan="1"><p>41 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES ENTRE ENTIDADES DO MESMO GRUPO</p></td>      <td rowspan="1" colspan="1"><p>43A - 43D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>44 - 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>53 - 59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>60 - 63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REVOGAÇÃO DE INTERPRETAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A Termos utilizados neste Pronunciamento Técnico</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B Guia de aplicação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 6 |
+| RECONHECIMENTO | 7 - 9 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA COM INSTRUMENTOS PATRIMONIAIS | 10 - 29 |
+| Visão geral | 10 - 13A |
+| Transação por meio da qual serviços são recebidos | 14 - 15 |
+| Transação mensurada com base no valor justo do instrumento patrimonial outorgado | 16 - 25 |
+| Determinação do valor justo do instrumento patrimonial outorgado | 16 - 18 |
+| Tratamento da condição de aquisição de direito | 19 - 21 |
+| Tratamento da condição de não aquisição de direito | 21A |
+| Tratamento da característica de concessão automática | 22 |
+| Após a data de aquisição de direito | 23 |
+| Valor justo do instrumento patrimonial não pode ser mensurado com confiabilidade | 24 - 25 |
+| Modificação nos termos e condições sob os quais o instrumento patrimonial foi outorgado, incluindo cancelamento e liquidação | 26 - 29 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA EM CAIXA | 30 - 33 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES COM ALTERNATIVA DE LIQUIDAÇÃO EM CAIXA | 34 - 43 |
+| Transação com pagamento baseado em ações cujos termos do acordo permitem à contraparte a escolha da forma de liquidação | 35 - 40 |
+| Transação com pagamento baseado em ações cujos termos do acordo permitem à entidade a escolha da forma de liquidação | 41 - 43 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES ENTRE ENTIDADES DO MESMO GRUPO | 43A - 43D |
+| DIVULGAÇÃO | 44 - 52 |
+| DISPOSIÇÕES TRANSITÓRIAS | 53 - 59 |
+| VIGÊNCIA | 60 - 63 |
+| REVOGAÇÃO DE INTERPRETAÇÕES | 64 |
+| APÊNDICES |  |
+| A Termos utilizados neste Pronunciamento Técnico |  |
+| B Guia de aplicação |  |
 
 Objetivo
 

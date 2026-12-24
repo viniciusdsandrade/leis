@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55133/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55133"
-sha256_texto: "30a5e88ec6d4a8b67fc3c7a430442283785c67ed64b5dc887b5306dc487eb69f"
+sha256_texto: "c948b06d00a9453c8fd10d1112209bb7b17ceb80a50cd2ecae83727da3b17f8e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 9, de 14 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da at
 
 **Art. 1º.** O reenquadramento do produto abaixo relacionado para a Classe 'L', devendo esta classe ser utilizada para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI), de que trata o art. 209 do Decreto nº7.212/2010.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INTEROFF</p>  		</td>  		<td>  			<p>de  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| INTEROFF | de 671ml até 1000ml | 2208.60.00 | L |
 
 **Art. 2º.** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

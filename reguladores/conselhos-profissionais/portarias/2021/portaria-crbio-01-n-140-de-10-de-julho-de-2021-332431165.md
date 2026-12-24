@@ -25,7 +25,9 @@ A Presidente do Conselho Regional de Biologia - 1ª Região (SP, MT, MS) - CRBio
 
 **Art. 2º** Alterar o Anexo II, "Quadro de Pessoal do CRBio-01", da Portaria CRBio-01 Nº 09/2017, que institui o Plano de Cargos e Salários do CRBio-01, especificamente no que se refere ao total de vagas efetivas para o cargo de Analista - Tecnologia da Informação, que passa a vigorar da seguinte forma: ANEXO II - QUADRO DE PESSOAL DO CRBio-01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Cidade de Lotação</p></td>      <td rowspan="1" colspan="1"><p>Jornada de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Vagas Efetivas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista</p><p>Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>São Paulo SP</p></td>      <td rowspan="1" colspan="1"><p>40h se-</p><p>manais</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>    </tbody>   </table>
+| Cargo | Cidade de Lotação | Jornada de Trabalho | Vagas Efetivas |
+| --- | --- | --- | --- |
+| Analista<br>Tecnologia da Informação | São Paulo SP | 40h se-<br>manais | 02 |
 
 **Art. 3º** A presente portaria entrará em vigor na data da sua assinatura, revogando-se as disposições em contrário. São Paulo, 10 de julho de 2021.
 

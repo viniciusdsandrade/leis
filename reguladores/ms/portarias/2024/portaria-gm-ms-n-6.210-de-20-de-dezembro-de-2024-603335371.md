@@ -49,8 +49,14 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 ANEXO IRECURSO INCENTIVO À IMPLEMENTAÇÃO DOS NÚCLEOS DE GESTÃO E REGULAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240200</p></td>      <td rowspan="1" colspan="1"><p>CAICÓ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 180.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| RN | 240200 | CAICÓ | MUNICIPAL | R$ 180.000,00 |
 
 ANEXO IIRECURSO DE FOMENTO DE 30%
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.531,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240200</p></td>      <td rowspan="1" colspan="1"><p>CAICÓ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 501.454,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240310</p></td>      <td rowspan="1" colspan="1"><p>CURRAIS NOVOS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 479.707,03</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| RN | 240000 | RIO GRANDE DO NORTE | ESTADUAL | R$ 74.531,95 |
+| RN | 240200 | CAICÓ | MUNICIPAL | R$ 501.454,31 |
+| RN | 240310 | CURRAIS NOVOS | MUNICIPAL | R$ 479.707,03 |

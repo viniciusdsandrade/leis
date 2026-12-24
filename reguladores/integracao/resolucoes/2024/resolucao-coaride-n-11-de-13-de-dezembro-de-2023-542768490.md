@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO ADMINISTRATIVO DA REGIÃO INTEGRADA DE DESENVOLVIMENTO 
 
 **Art. 1º** Aprovar a proposta formulada pela Secretaria-Executiva do Colegiado, conforme PARECER COARIDE nº 11/2023/COARIDE - SUDECO, a fim de estabelecer o calendário de reuniões ordinárias do Conselho para o exercício de 2024, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>14.03.2024</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília-DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>13.06.2024</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília-DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>12.09.2024</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília-DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>06.12.2024</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília-DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 26ª Reunião Ordinária | 14.03.2024 | quinta-feira | Brasília-DF |
+| 27ª Reunião Ordinária | 13.06.2024 | quinta-feira | Brasília-DF |
+| 28ª Reunião Ordinária | 12.09.2024 | quinta-feira | Brasília-DF |
+| 29ª Reunião Ordinária | 06.12.2024 | sexta-feira | Brasília-DF |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

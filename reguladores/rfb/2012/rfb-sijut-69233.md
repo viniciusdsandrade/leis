@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69233/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69233/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69233"
-sha256_texto: "e3cbf2f5ccb08d8a42c10bcd07bdf5b76b79ab139d9bda8434820bce94589ee8"
+sha256_texto: "d0de352b23a66b475fb2bfc32e6031ae802fe69687d28e9789b52c5574f34723"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SCS nº 38, de 11 de setembro de 2012
@@ -27,7 +27,11 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>74.913.427/0001-17  				  				</p>  			</td>  			<td>  				<p>Milano  				Artigos Esportivos Ltda.   				</p>  			</td>  			<td>  				<p>13005.722336/2012-71  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>87.648.796/0001-71  				  				</p>  			</td>  			<td>  				<p>Geologia  				e Mineração Estrela S.A.   				</p>  			</td>  			<td>  				<p>11677.000578/2011-91  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>91.077.925/0001-96  				  				</p>  			</td>  			<td>  				<p>Luiz  				F. Thiesen   				</p>  			</td>  			<td>  				<p>13005.722295/2012-12  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 74.913.427/0001-17 | Milano Artigos Esportivos Ltda. | 13005.722336/2012-71 |
+| 87.648.796/0001-71 | Geologia e Mineração Estrela S.A. | 11677.000578/2011-91 |
+| 91.077.925/0001-96 | Luiz F. Thiesen | 13005.722295/2012-12 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

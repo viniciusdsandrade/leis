@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46682/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46682/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46682"
-sha256_texto: "8fc223deb3b20d9498bc6b028f8593559823addaa9337309b48044c8eba5e533"
+sha256_texto: "60bce3615ca9845d20190087a2ff7459dd2eb8c5e2e7887bf2d53513b1700d24"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 378, de 11 de setembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DT. EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>59.159.483/0001-14</p>    </td>    <td>    <p>FARAT CAFÉ EXPRESSO E SERVIÇOS LTDA EPP</p>    </td>    <td>    <p>16191-720.070/2013-41</p>    </td>    <td>    <p>01/10/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 59.159.483/0001-14 | FARAT CAFÉ EXPRESSO E SERVIÇOS LTDA EPP | 16191-720.070/2013-41 | 01/10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

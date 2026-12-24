@@ -35,7 +35,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria STN nº 831, de 7 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1.9.51.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferência Especial da União.</p></td>     </tr>    </tbody>   </table>
+| **Código** | Especificação |
+| --- | --- |
+| 2.4.1.9.51.0.0 | Transferência Especial da União. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir do exercício financeiro de 2022, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária.
 

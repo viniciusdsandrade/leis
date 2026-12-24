@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41424/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41424/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41424"
-sha256_texto: "620658f75ed5f27f2b0749ae52713ae02174feddd8e8302fabf5f24465042ec0"
+sha256_texto: "90ae01c9b8f63d4143e69130bb8af75cc2d0398eace603ca9ef8751fd84c6542"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 119, de 22 de abril de 2013
@@ -25,7 +25,12 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>THIAGO DOS SANTOS LISTA</p>    </td>    <td>    <p>054.567.217-16</p>    </td>    <td>    <p>10074.722170/2012-81</p>    </td>   </tr>   <tr>    <td>    <p>MARCOS PAULO DE OLIVEIRA</p>    </td>    <td>    <p>020.414.537-61</p>    </td>    <td>    <p>10074.720682/2013-93</p>    </td>   </tr>   <tr>    <td>    <p>GENILSON ARGEMIRO ROSA</p>    </td>    <td>    <p>078.960.917-71</p>    </td>    <td>    <p>10074.720800/2013-63</p>    </td>   </tr>   <tr>    <td>    <p>JORGE LUIZ DO ROSARIO QUEIROZ</p>    </td>    <td>    <p>806.631.257-15</p>    </td>    <td>    <p>10074.720967/2013-24</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| THIAGO DOS SANTOS LISTA | 054.567.217-16 | 10074.722170/2012-81 |
+| MARCOS PAULO DE OLIVEIRA | 020.414.537-61 | 10074.720682/2013-93 |
+| GENILSON ARGEMIRO ROSA | 078.960.917-71 | 10074.720800/2013-63 |
+| JORGE LUIZ DO ROSARIO QUEIROZ | 806.631.257-15 | 10074.720967/2013-24 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

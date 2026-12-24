@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57765/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57765"
-sha256_texto: "25a30a8b5e9a7ccb9df0de5646f5ef2c4ab06cc4a8e3f87adcbcb12e74525c72"
+sha256_texto: "6e835c6b563e68fe34ac8ba7c497b9311eafc9913258bbd8a81abd25cee81482"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 10, de 29 de outubro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Fica inscrita no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, a seguinte pessoa física:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEXANDRA  			MAIA BATISTA</p>  		</td>  		<td>  			<p>064.157.299-93</p>  		</td>  		<td>  			<p>10921.720609/2014-74</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ALEXANDRA MAIA BATISTA | 064.157.299-93 | 10921.720609/2014-74 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro acima mencionada, deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

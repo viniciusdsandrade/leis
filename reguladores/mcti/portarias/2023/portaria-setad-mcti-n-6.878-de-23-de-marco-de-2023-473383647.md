@@ -23,13 +23,21 @@ O SECRETÁRIO DE CIÊNCIA E TECNOLOGIA PARA TRANSFORMAÇÃO DIGITAL DO MINISTÉR
 
 Considerando que a empresa CONCORDIA SISTEMAS LTDA - EPP, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF sob o nº 05.055.328/0001-29, é titular dos direitos e obrigações decorrentes das seguintes Portarias Interministeriais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTI/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.141</p></td>      <td rowspan="1" colspan="1"><p>22/10/2014</p></td>      <td rowspan="1" colspan="1"><p>23/10/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.628</p></td>      <td rowspan="1" colspan="1"><p>15/02/2022</p></td>      <td rowspan="1" colspan="1"><p>23/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.471</p></td>      <td rowspan="1" colspan="1"><p>19/10/2022</p></td>      <td rowspan="1" colspan="1"><p>27/10/2022</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTI/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.141 | 22/10/2014 | 23/10/2014 |
+| 5.628 | 15/02/2022 | 23/02/2022 |
+| 6.471 | 19/10/2022 | 27/10/2022 |
 
 Considerando que a empresa CONCORDIA SISTEMAS LTDA - EPP alterou sua denominação social para CONCORDIA SISTEMAS LTDA, mantido o CNPJ/MF sob o nº 05.055.328/0001-29, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes das Portarias Interministeriais MCTI/MDIC acima indicadas, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de CONCORDIA SISTEMAS LTDA - EPP para CONCORDIA SISTEMAS LTDA, CNPJ/MF nº 05.055.328/0001-29, a partir da data em que se efetivou a alteração da denominação social da empresa, nas seguintes Portarias Interministeriais MCTI/MDIC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTI/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.141</p></td>      <td rowspan="1" colspan="1"><p>22/10/2014</p></td>      <td rowspan="1" colspan="1"><p>23/10/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.628</p></td>      <td rowspan="1" colspan="1"><p>15/02/2022</p></td>      <td rowspan="1" colspan="1"><p>23/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.471</p></td>      <td rowspan="1" colspan="1"><p>19/10/2022</p></td>      <td rowspan="1" colspan="1"><p>27/10/2022</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTI/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.141 | 22/10/2014 | 23/10/2014 |
+| 5.628 | 15/02/2022 | 23/02/2022 |
+| 6.471 | 19/10/2022 | 27/10/2022 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa CONCORDIA SISTEMAS LTDA, CNPJ/MF nº 05.055.328/0001-29, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

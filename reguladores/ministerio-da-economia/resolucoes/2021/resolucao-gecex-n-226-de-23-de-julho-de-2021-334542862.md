@@ -25,7 +25,21 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 "Art. 1º Prorrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de Filme PET, com espessuras entre 5 a 50 microns, comumente classificadas nos subitens 3920.62.19, 3920.62.91 e 3920.62.99 da Nomenclatura Comum do MERCOSUL - NCM, originárias do Egito, Índia e China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Direito Antidumping Definitivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping (US$/Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Egito*</p></td>      <td rowspan="1" colspan="1"><p>Flex P. Films (Egypt) S.A.E</p></td>      <td rowspan="1" colspan="1"><p>0,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Egito*</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>0,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Ester Industries Ltd.</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Jindal Poly Films Limited</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Polypacks Industries</p></td>      <td rowspan="1" colspan="1"><p>0,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Garware Polyester</p></td>      <td rowspan="1" colspan="1"><p>0,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Vacmet India</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Polyplex Corporation Ltd.</p></td>      <td rowspan="1" colspan="1"><p>0,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>0,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China*</p></td>      <td rowspan="1" colspan="1"><p>Todas</p></td>      <td rowspan="1" colspan="1"><p>0,65</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Direito Antidumping Definitivo</td></tr>
+<tr><td>País</td><td>Produtor/Exportador</td><td>Direito Antidumping (US$/Kg)</td></tr>
+<tr><td>Egito*</td><td>Flex P. Films (Egypt) S.A.E</td><td>0,26</td></tr>
+<tr><td>Egito*</td><td>Demais</td><td>0,48</td></tr>
+<tr><td>Índia</td><td>Ester Industries Ltd.</td><td>0,00</td></tr>
+<tr><td>Índia</td><td>Jindal Poly Films Limited</td><td>0,00</td></tr>
+<tr><td>Índia</td><td>Polypacks Industries</td><td>0,23</td></tr>
+<tr><td>Índia</td><td>Garware Polyester</td><td>0,23</td></tr>
+<tr><td>Índia</td><td>Vacmet India</td><td>0,25</td></tr>
+<tr><td>Índia</td><td>Polyplex Corporation Ltd.</td><td>0,26</td></tr>
+<tr><td>Índia</td><td>Demais</td><td>0,85</td></tr>
+<tr><td>China*</td><td>Todas</td><td>0,65</td></tr>
+</table>
 
 \*Prorrogação com imediata suspensão, nos termos do art. 109 do Decreto no8.058, de 2013.
 

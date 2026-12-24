@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54189/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54189/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54189"
-sha256_texto: "e9166d1f8a833fdbeb84f9e8a0c51c14d344e22e6f21eb5541167ea37d7a92c8"
+sha256_texto: "ed513cc0ef670e73460f6d95e8d81590f7afa3139312e3daeb6e92ebd9550918"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CON nº 25, de 16 de julho de 2014
@@ -43,4 +43,28 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>00.062.861/0001-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.338.547/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.613.870/0001-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.655.840/0001-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.123.525/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.341.120/0001-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.305.128/0001-29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.737.378/0001-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20.086.914/0001-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22.355.119/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>25.149.428/0001-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>42.870.071/0001-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>71.173.355/0001-20</p>  		</td>  	</tr>  </table>
+00.062.861/0001-02
+
+00.338.547/0001-00
+
+00.613.870/0001-36
+
+00.655.840/0001-92
+
+02.123.525/0001-40
+
+02.341.120/0001-88
+
+18.305.128/0001-29
+
+19.737.378/0001-09
+
+20.086.914/0001-24
+
+22.355.119/0001-10
+
+25.149.428/0001-21
+
+42.870.071/0001-95
+
+71.173.355/0001-20

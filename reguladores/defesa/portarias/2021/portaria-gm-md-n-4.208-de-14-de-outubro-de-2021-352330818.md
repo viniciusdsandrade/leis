@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art.1º** Desclassificar, como Produto de Defesa - PRODE, os itens abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PRODE</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA BART - BASELINES, ANÁLISES DE RISCOS E TESTES DE SEGURANÇA</p></td>      <td rowspan="1" colspan="1"><p>CLAVIS BBR CONSULTORIA EM INFORMÁTICA S.A 07.161.663/0001-37</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 87/GM-MD, DE 11 DE JANEIRO DE 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>OCTOPUS - SOFTWARE DE SEGURANÇA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLAVIS BBR CONSULTORIA EM INFORMÁTICA S.A 07.161.663/0001-37</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 87/GM-MD, DE 11 DE JANEIRO DE 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE ASSISTÊNCIA TÉCNICA, MONTAGEM E INSTALAÇÃO DO MOTOR DIESEL V28/33D</p></td>      <td rowspan="1" colspan="1"><p>MAN ENERGY SOLUTIONS BRASIL EQUIPAMENTOS E SERVICOS LTDA.</p><p>33.060.278/0001-03</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 542/GM-MD, DE 1º DE JUNHO DE 2016</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PRODE | NOME EMPRESARIAL/CNPJ | PORTARIA DE CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 1. | SISTEMA BART - BASELINES, ANÁLISES DE RISCOS E TESTES DE SEGURANÇA | CLAVIS BBR CONSULTORIA EM INFORMÁTICA S.A 07.161.663/0001-37 | PORTARIA Nº 87/GM-MD, DE 11 DE JANEIRO DE 2018 |
+| 2. | OCTOPUS - SOFTWARE DE SEGURANÇA DA INFORMAÇÃO | CLAVIS BBR CONSULTORIA EM INFORMÁTICA S.A 07.161.663/0001-37 | PORTARIA Nº 87/GM-MD, DE 11 DE JANEIRO DE 2018 |
+| 3. | SERVIÇO DE ASSISTÊNCIA TÉCNICA, MONTAGEM E INSTALAÇÃO DO MOTOR DIESEL V28/33D | MAN ENERGY SOLUTIONS BRASIL EQUIPAMENTOS E SERVICOS LTDA.<br>33.060.278/0001-03 | PORTARIA Nº 542/GM-MD, DE 1º DE JUNHO DE 2016 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,26 +27,42 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MARCO AURÉLIO DE SOUZA EPP</p> </td> <td> <p> </p> <p>06.033.600/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1372016, nome: SGIPAF, versão: 2.0, código MD5:</p> <p>953FD869C0252FEE37F2DA95BDB8643C</p> <p>* SGIPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MARCO AURÉLIO DE SOUZA EPP | 06.033.600/0001-32 | Laudo de Análise Funcional PAF-ECF número: POL1372016, nome: SGIPAF, versão: 2.0, código MD5:<br>953FD869C0252FEE37F2DA95BDB8643C<br>\* SGIPAF |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> VMS SOLUCOES LTDA</p> </td> <td> <p> </p> <p> 13.284.396/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0122016, nome:</p> <p>PAF-ECF Viasoft, versão:  4.0.16.70, código MD5:</p> <p>3AF1B653A50E3AF73B480DF17384A70B</p> </td> </tr><tr><td> <p> </p> <p>VSM INFORMÁTICA DE ASSIS LTDA</p> </td> <td> <p> </p> <p>04.662.579/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0132016, nome:</p> <p>FrontFarma, versão:  2.15.3, código MD5:</p> <p>689BB65C19041451D769E42CBD5C55C0</p> </td> </tr><tr><td> <p> </p> <p>CS COMÉRCIO DE INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p> </p> <p>07.841.532/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0292015Rn01, nome: CES_PDV, versão:  4.0, código MD5:</p> <p>F31602B57C2A5269A5460D7AA7D2B2A5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VMS SOLUCOES LTDA | 13.284.396/0001-98 | Laudo de Análise Funcional PAF-ECF número: IFL0122016, nome:<br>PAF-ECF Viasoft, versão: 4.0.16.70, código MD5:<br>3AF1B653A50E3AF73B480DF17384A70B |
+| VSM INFORMÁTICA DE ASSIS LTDA | 04.662.579/0001-09 | Laudo de Análise Funcional PAF-ECF número: IFL0132016, nome:<br>FrontFarma, versão: 2.15.3, código MD5:<br>689BB65C19041451D769E42CBD5C55C0 |
+| CS COMÉRCIO DE INFORMÁTICA LTDA | 07.841.532/0001-09 | Laudo de Análise Funcional PAF-ECF número: IFL0292015Rn01, nome: CES\_PDV, versão: 4.0, código MD5:<br>F31602B57C2A5269A5460D7AA7D2B2A5 |
 
 2\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> TRIER COMERCIO DE SOFTWARE LTDA EPP</p> </td> <td> <p> </p> <p> 03.009.299/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0232016, nome:</p> <p>SGF - DATAFLEX, versão: 1.06, código MD5:</p> <p>b21983f3730f1a3cd4c034339a643882</p> <p>Vendacom.VD7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TRIER COMERCIO DE SOFTWARE LTDA EPP | 03.009.299/0001-33 | Laudo de Análise Funcional PAF-ECF número: UNS0232016, nome:<br>SGF - DATAFLEX, versão: 1.06, código MD5:<br>b21983f3730f1a3cd4c034339a643882<br>Vendacom.VD7 |
 
 3\. Universidade Federal do Piauí – UPI
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>NORTELINK TECNOLOGIA EM SISTEMAS LTDA</p> </td> <td> <p> </p> <p> 12.743.428/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UPI0032016, nome ICASH , versão:5.0, código MD5:</p> <p>C9025BC800DB33236530DC6640781A1F</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NORTELINK TECNOLOGIA EM SISTEMAS LTDA | 12.743.428/0001-03 | Laudo de Análise Funcional PAF-ECF número: UPI0032016, nome ICASH , versão:5.0, código MD5:<br>C9025BC800DB33236530DC6640781A1F |
 
 4\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>VKF INFORMÁTICA LTOA ME</p> </td> <td> <p> </p> <p>03.450.680/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2272016, nome: REGENT Sistemas de Gerenciamento Comercial, versão: 10.0, código MD5:</p> <p>734E7BB0FF3C116E188F0C7AEF0A702D</p> </td> </tr><tr><td> <p> </p> <p>PLASOFT PLANEJAMENTO E DESENVOLVIMENTO DE SOFTWARE LTDA ME</p> </td> <td> <p> </p> <p>01.179.129/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2282016, nome: SOLUTION PAF-ECF, versão: 5.0.0,0, código MD5:</p> <p>1A32CD1108894726A466A0D61F016A3F</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VKF INFORMÁTICA LTOA ME | 03.450.680/0001-33 | Laudo de Análise Funcional PAF-ECF número: UNO2272016, nome: REGENT Sistemas de Gerenciamento Comercial, versão: 10.0, código MD5:<br>734E7BB0FF3C116E188F0C7AEF0A702D |
+| PLASOFT PLANEJAMENTO E DESENVOLVIMENTO DE SOFTWARE LTDA ME | 01.179.129/0001-71 | Laudo de Análise Funcional PAF-ECF número: UNO2282016, nome: SOLUTION PAF-ECF, versão: 5.0.0,0, código MD5:<br>1A32CD1108894726A466A0D61F016A3F |
 
 5\. FUNDAÇÃO VISCONDE DE CAIRU –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TOTAL INFORMÁTICA LTDA ME.</p> </td> <td> <p> </p> <p>96.737.374/0001-63</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0552016, nome: Dincash, versão: 3.0 5380, código MD5:</p> <p>e11a9985c6bcc9e1bd3e18c195307ad5 dincash</p> </td> </tr><tr><td> <p> </p> <p>ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA</p> </td> <td> <p> </p> <p>07.217.037/0001-61</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0412016R1, nome: Dincash, versão: 116, código MD5:</p> <p>FA0C52EF3E7FEF84DCD87F18335D6F39 ESGE-ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TOTAL INFORMÁTICA LTDA ME. | 96.737.374/0001-63 | Laudo de Análise Funcional PAF-ECF número: FVC0552016, nome: Dincash, versão: 3.0 5380, código MD5:<br>e11a9985c6bcc9e1bd3e18c195307ad5 dincash |
+| ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA | 07.217.037/0001-61 | Laudo de Análise Funcional PAF-ECF número: FVC0412016R1, nome: Dincash, versão: 116, código MD5:<br>FA0C52EF3E7FEF84DCD87F18335D6F39 ESGE-ECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

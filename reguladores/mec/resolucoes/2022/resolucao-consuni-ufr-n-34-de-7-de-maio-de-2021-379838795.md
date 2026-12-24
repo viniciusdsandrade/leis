@@ -35,4 +35,27 @@ Presidente do Conselho
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-01</p></td>      <td rowspan="1" colspan="1"><p>Reitor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-02</p></td>      <td rowspan="1" colspan="1"><p>Pró-Reitor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vice-Reitor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-03</p></td>      <td rowspan="1" colspan="1"><p>Assessor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gestor(a) da Integridade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ordenador(a) de Despesas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Procurador(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Secretários(as) de Órgãos Suplementares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-04</p></td>      <td rowspan="1" colspan="1"><p>Auditor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenadores de Unidades Administrativas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretores de Unidades Acadêmicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCC</p></td>      <td rowspan="1" colspan="1"><p>Coordenadores de Unidades Acadêmicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Assistentes de Gabinetes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretores Adjuntos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gerentes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ouvidor(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>Secretarios(as) das Pró-Reitorias, Reitoria e Vice-Reitoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Supervisores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-03</p></td>      <td rowspan="1" colspan="1"><p>Chefes de Seções</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Secretarios(as) das Unidades Acadêmicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Secretarios(as) das Secretarias dos Órgãos Suplementares</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | FUNÇÃO |
+| --- | --- |
+| CD-01 | Reitor(a) |
+| CD-02 | Pró-Reitor(a) |
+|  | Vice-Reitor(a) |
+| CD-03 | Assessor(a) |
+|  | Gestor(a) da Integridade |
+|  | Ordenador(a) de Despesas |
+|  | Procurador(a) |
+|  | Secretários(as) de Órgãos Suplementares |
+| CD-04 | Auditor(a) |
+|  | Chefe de Gabinete |
+|  | Coordenadores de Unidades Administrativas |
+|  | Diretores de Unidades Acadêmicas |
+| FCC | Coordenadores de Unidades Acadêmicas |
+| FG-01 | Assistentes de Gabinetes |
+|  | Diretores Adjuntos |
+|  | Gerentes |
+|  | Ouvidor(a) |
+| FG-02 | Secretarios(as) das Pró-Reitorias, Reitoria e Vice-Reitoria |
+|  | Supervisores |
+| FG-03 | Chefes de Seções |
+|  | Secretarios(as) das Unidades Acadêmicas |
+|  | Secretarios(as) das Secretarias dos Órgãos Suplementares |

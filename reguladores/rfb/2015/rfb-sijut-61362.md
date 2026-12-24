@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61362/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61362/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61362"
-sha256_texto: "cb48fd766184b06b7382aaa6a154adc97c29cbbd6accbe3fb313c267b4827a39"
+sha256_texto: "00b43cd01df1fbd85d682242ecd12e7a4769a86208f3113ad6eadfd9f25da547"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SOR nº 33, de 23 de fevereiro de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA/SP, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas no art. 5º, inciso I (inobservância de qualquer das exigências estabelecidas nos incisos I a V do caput do art. 3º e art. 5º) e inciso II (inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000), da Lei nº 9.964/2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.852.122/0001-17</p>  		</td>  		<td>  			<p>SILVA  			&amp; NEVES LTDA-ME</p>  		</td>  		<td>  			<p>10855.720.219/2015-16</p>  		</td>  		<td>  			<p>01/03/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>74.416.421/0001-34</p>  		</td>  		<td>  			<p>MACSO  			INDÚSTRIA E COMÉRCIO LTDA - EPP</p>  		</td>  		<td>  			<p>10855.720.286/2015-31</p>  		</td>  		<td>  			<p>01/03/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.165.780/0001-84</p>  		</td>  		<td>  			<p>SERVITEC  			USINAGEM LTDA - ME</p>  		</td>  		<td>  			<p>10855.720.306/2015-73</p>  		</td>  		<td>  			<p>01/03/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>67.851.758/0001-04</p>  		</td>  		<td>  			<p>A  			NOVA ERA LIVROS ESOTÉRICO ESPÍRITA LTDA - ME</p>  		</td>  		<td>  			<p>10855.720.339/2015-13</p>  		</td>  		<td>  			<p>01/03/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 72.852.122/0001-17 | SILVA &amp; NEVES LTDA-ME | 10855.720.219/2015-16 | 01/03/2015 |
+| 74.416.421/0001-34 | MACSO INDÚSTRIA E COMÉRCIO LTDA - EPP | 10855.720.286/2015-31 | 01/03/2015 |
+| 56.165.780/0001-84 | SERVITEC USINAGEM LTDA - ME | 10855.720.306/2015-73 | 01/03/2015 |
+| 67.851.758/0001-04 | A NOVA ERA LIVROS ESOTÉRICO ESPÍRITA LTDA - ME | 10855.720.339/2015-13 | 01/03/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

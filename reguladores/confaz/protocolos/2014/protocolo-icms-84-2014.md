@@ -29,7 +29,9 @@ Altera o Protocolo ICMS 94/09, que dispõe sobre a substituição tributária na
 
 **ANEXO ÚNICO**
 
-<table><thead><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr></thead><tbody><tr><td> <p>"17</p> </td> <td> <p>3916</p> </td> <td> <p>Espiral - perfil para encadernação de plástico e outros materiais das posições 3901 a 3914"</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "17 | 3916 | Espiral - perfil para encadernação de plástico e outros materiais das posições 3901 a 3914" |
 
 **Cláusula segunda** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

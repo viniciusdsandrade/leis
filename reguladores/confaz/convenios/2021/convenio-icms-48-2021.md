@@ -33,7 +33,13 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3006.10.90</p> </td> <td> <p>Hemostático absorvível</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>3006.40.20</p> </td> <td> <p>Cimento ortopédico com medicamento ou não</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clipe para aneurisma</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Stent para artérias coronárias, farmacológico ou não</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Espiral para embolização neurovascular</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 5 | 3006.10.90 | Hemostático absorvível |
+| 9 | 3006.40.20 | Cimento ortopédico com medicamento ou não |
+| 51 | 9018.90.95 | Clipe para aneurisma |
+| 191 | 9021.90.81 | Stent para artérias coronárias, farmacológico ou não |
+| 197 | 9021.90.81 | Espiral para embolização neurovascular |
 
 ”.
 
@@ -47,7 +53,9 @@ II - o item 198 ao Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>198</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Sonda vesical para incontinência e continência</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 198 | 9018.39.29 | Sonda vesical para incontinência e continência |
 
 ”.
 

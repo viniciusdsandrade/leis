@@ -29,7 +29,9 @@ Considerando o processo constante de qualificação da Tabela de Procedimentos, 
 
 **Art. 1º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o atributo do procedimento relacionado, conforme a seguinte especificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.01.01.027-5</p></td>      <td rowspan="1" colspan="1"><p>BIOPSIA DE MEDULA ÓSSEA</p></td>      <td rowspan="1" colspan="1"><p>Incluir o CID C90.0 - Mieloma Múltiplo</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 02.01.01.027-5 | BIOPSIA DE MEDULA ÓSSEA | Incluir o CID C90.0 - Mieloma Múltiplo |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informação em Saúde do Departamento de Regulação Assistencial e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), com vistas a implantar as alterações definidas por esta Portaria.
 

@@ -37,7 +37,22 @@ RAFAELA TEIXEIRA VIEIRA NOMAN
 
 3\. Consoante a análise realizada pelo SDCOM ficou determinada a existência de dumping nas exportações de pneus de carga da China para o Brasil, e de dano à indústria doméstica decorrente de tal prática. Neste sentido, foi aplicado, por meio da Resolução CAMEX nº 33, de 9 de junho de 2009, publicada no D.O.U. de 18 de junho de 2009, direito antidumping definitivo sobre as importações brasileiras de pneus de construção radial, de aros 20", 22" e 22,5", para uso em ônibus e caminhões, comumente classificados no item 4011.20.90 da Nomenclatura Comum do MERCOSUL (NCM), originárias da República Popular da China. O direito foi aplicado sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, nos montantes especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor</p></td>      <td rowspan="1" colspan="1"><p>Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping</p><p>(US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hangzhou Zhongce Rubber Co Ltd.</p></td>      <td rowspan="1" colspan="1"><p>Zafco Trading LLC</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,12/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shanghai Tyre &amp; Rubber Co Ltd. (atual Double Coin Holding Ltd)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aeolus Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,42/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Chaoyang Long March Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cooper Chengshan (Shandong) Tire Co.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Guangming Tyre Group Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Jiangsu Hankook Tire Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sailun Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Shandong Jinyu Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Shandong Wanda Boto Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Triangle Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>US$ 2,59/kg</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Produtor</td><td>Exportador</td><td>Direito Antidumping<br>(US$/kg)</td></tr>
+<tr><td>Hangzhou Zhongce Rubber Co Ltd.</td><td>Zafco Trading LLC</td><td>US$ 1,12/kg</td></tr>
+<tr><td>Shanghai Tyre &amp; Rubber Co Ltd. (atual Double Coin Holding Ltd)</td><td></td><td></td></tr>
+<tr><td colspan="2">Aeolus Tyre Co. Ltd.</td><td>US$ 1,42/kg</td></tr>
+<tr><td colspan="2">Chaoyang Long March Tyre Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Cooper Chengshan (Shandong) Tire Co.</td><td></td></tr>
+<tr><td colspan="2">Guangming Tyre Group Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Jiangsu Hankook Tire Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Sailun Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Shandong Jinyu Tyre Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Shandong Wanda Boto Tyre Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Triangle Tyre Co. Ltd.</td><td></td></tr>
+<tr><td colspan="2">Demais empresas</td><td>US$ 2,59/kg</td></tr>
+</table>
 
 1.2. Da Primeira Revisão (2014/2020)
 
@@ -47,7 +62,14 @@ RAFAELA TEIXEIRA VIEIRA NOMAN
 
 6\. Tendo sido verificada a existência de dumping nas exportações de pneus de carga, originárias da China, e de continuação de dano à indústria doméstica decorrente de tal prática, conforme o disposto no art. 106 do Decreto nº 8.058, de 26 de julho de 2013, a investigação foi encerrada, por meio da Resolução CAMEX nº 32, de 29 de abril de 2015, com a aplicação do direito antidumping definitivo, na forma de alíquota específica, conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor/ Exportador</p><p>Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping</p><p>(US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zhongce Rubber Group Co., Ltd.</p><p>Double Coin Holdings Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,12/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Giti Tire (Anhui) Co., Ltd.</p><p>Giti Tire (Chongqing) Company Ltd.</p><p>Giti Tire (Fujian) Company Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,31/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeolus Tyre Co. Ltd.</p><p>Chaoyang Long March Tyre Co. Ltd.</p><p>Cooper Chengshan (Shandong) Tire Co.</p><p>Guangming Tyre Group Co. Ltd.</p><p>Jiangsu Hankook Tire Co. Ltd..</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,42/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sailun Co. Ltd.</p><p>Shandong Jinyu Tyre Co. Ltd.</p><p>Shandong Wanda Boto Tyre Co. Ltd.</p><p>Triangle Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shandong Bayi Tyre Manufacture Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,55/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>US$ 2,59/kg</p></td>     </tr>    </tbody>   </table>
+| Produtor/ Exportador<br>Exportador | Direito Antidumping<br>(US$/kg) |
+| --- | --- |
+| Zhongce Rubber Group Co., Ltd.<br>Double Coin Holdings Ltd. | US$ 1,12/kg |
+| Giti Tire (Anhui) Co., Ltd.<br>Giti Tire (Chongqing) Company Ltd.<br>Giti Tire (Fujian) Company Ltd. | US$ 1,31/kg |
+| Aeolus Tyre Co. Ltd.<br>Chaoyang Long March Tyre Co. Ltd.<br>Cooper Chengshan (Shandong) Tire Co.<br>Guangming Tyre Group Co. Ltd.<br>Jiangsu Hankook Tire Co. Ltd.. | US$ 1,42/kg |
+| Sailun Co. Ltd.<br>Shandong Jinyu Tyre Co. Ltd.<br>Shandong Wanda Boto Tyre Co. Ltd.<br>Triangle Tyre Co. Ltd. |  |
+| Shandong Bayi Tyre Manufacture Co., Ltd. | US$ 1,55/kg |
+| Demais empresas | US$ 2,59/kg |
 
 1.3. Da Segunda Revisão (2021/atual)
 
@@ -57,7 +79,18 @@ RAFAELA TEIXEIRA VIEIRA NOMAN
 
 9\. Tendo sido verificada a existência de dumping nas importações de pneus de carga, originários da China, e de continuação de dano à indústria doméstica, conforme o disposto no art. 106 do Decreto nº 8.058, de 26 de julho de 2013, a investigação foi encerrada, por meio da Resolução GECEX nº 198, de 3 de maio de 2021, com a prorrogação do direito antidumping, na forma de alíquota específica, conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor/ Exportador</p><p>Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping</p><p>(US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shandong Linglong Tyre Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,05/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triangle Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,07/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zhongce Rubber Group Co., Ltd.</p><p>Double Coin Holdings Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,12/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Giti Tire (Anhui) Co., Ltd.</p><p>Giti Tire (Chongqing) Company Ltd.</p><p>Giti Tire (Fujian) Company Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,31/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeolus Tyre Co. Ltd.</p><p>Chaoyang Long March Tyre Co. Ltd.</p><p>Cooper Chengshan (Shandong) Tire Co.</p><p>Guangming Tyre Group Co. Ltd.</p><p>Jiangsu Hankook Tire Co. Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,42/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Michelin Shenyang Tire Co., Ltd.</p><p>Pirelli Tyre Co., Ltd.</p><p>Sailun Co. Ltd.</p><p>Sailun Jinyu Group Co., Ltd.</p><p>Shandong Jinyu Tyre Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shandong Changfeng Tyres Co., Ltd.</p><p>Shandong Hengyu Rubber Co., Ltd.</p><p>Shandong Longyue Rubber Co., Ltd.</p><p>Shandong Wanda Boto Tyre Co. Ltd.</p><p>Shenyang Peace Radial Tyre Manufacturing Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shouguang Firemax Tyre Co., Ltd.</p><p>Sinotyre International Group Co., Ltd.</p><p>Triangle (Weihai) Huamao Rubber Co., Ltd.</p><p>Zhaoqing Junhong Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shandong Bayi Tyre Manufacture Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>US$ 1,55/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>US$ 2,59/kg</p></td>     </tr>    </tbody>   </table>
+| Produtor/ Exportador<br>Exportador | Direito Antidumping<br>(US$/kg) |
+| --- | --- |
+| Shandong Linglong Tyre Co., Ltd. | US$ 1,05/kg |
+| Triangle Tyre Co. Ltd. | US$ 1,07/kg |
+| Zhongce Rubber Group Co., Ltd.<br>Double Coin Holdings Ltd. | US$ 1,12/kg |
+| Giti Tire (Anhui) Co., Ltd.<br>Giti Tire (Chongqing) Company Ltd.<br>Giti Tire (Fujian) Company Ltd. | US$ 1,31/kg |
+| Aeolus Tyre Co. Ltd.<br>Chaoyang Long March Tyre Co. Ltd.<br>Cooper Chengshan (Shandong) Tire Co.<br>Guangming Tyre Group Co. Ltd.<br>Jiangsu Hankook Tire Co. Ltd. | US$ 1,42/kg |
+| Michelin Shenyang Tire Co., Ltd.<br>Pirelli Tyre Co., Ltd.<br>Sailun Co. Ltd.<br>Sailun Jinyu Group Co., Ltd.<br>Shandong Jinyu Tyre Co. Ltd. |  |
+| Shandong Changfeng Tyres Co., Ltd.<br>Shandong Hengyu Rubber Co., Ltd.<br>Shandong Longyue Rubber Co., Ltd.<br>Shandong Wanda Boto Tyre Co. Ltd.<br>Shenyang Peace Radial Tyre Manufacturing Co., Ltd. |  |
+| Shouguang Firemax Tyre Co., Ltd.<br>Sinotyre International Group Co., Ltd.<br>Triangle (Weihai) Huamao Rubber Co., Ltd.<br>Zhaoqing Junhong Co., Ltd. |  |
+| Shandong Bayi Tyre Manufacture Co., Ltd. | US$ 1,55/kg |
+| Demais empresas | US$ 2,59/kg |
 
 2\. DA INSTAURAÇÃO DO PROCEDIMENTO ESPECIAL DE VERIFICAÇÃO DE ORIGEM NÃO PREFERENCIAL
 

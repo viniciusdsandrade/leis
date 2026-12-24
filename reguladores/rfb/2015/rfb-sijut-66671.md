@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66671/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66671/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66671"
-sha256_texto: "29acca86c3d58290f3c3e21a414627b3972a1d8dc285712e23eca619805288ea"
+sha256_texto: "dd6ab682ac3f62604988f56229c219d36b05ef3df99cfb1eb27e3f56dc2015b3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 11, de 27 de julho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 **Art. 1º** - Autorizado o fornecimento de 7.200 (sete mil e duzentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEWAR'S  			WHITE LABEL SCOTCH WHISKY</p>  		</td>  		<td>  			<p>Caixa  			com 12 garrafas de 1 litro, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>600</p>  		</td>  		<td>  			<p>7.200</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| DEWAR'S WHITE LABEL SCOTCH WHISKY | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 600 | 7.200 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

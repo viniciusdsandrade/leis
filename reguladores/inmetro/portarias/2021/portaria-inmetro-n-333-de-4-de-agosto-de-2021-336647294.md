@@ -41,7 +41,29 @@ IV - a linha destinada à comercialização institucional ou com conteúdo nomin
 
 Tabela I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Título - g/103m (tex)</p><p></p></td>      <td rowspan="1" colspan="1"><p>Pré-tensão (cN)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 1,2</p><p></p></td>      <td rowspan="1" colspan="1"><p>0,50</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 1,2 até 1,6</p><p></p></td>      <td rowspan="1" colspan="1"><p>0,70</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 1,6 até 2,4</p><p></p></td>      <td rowspan="1" colspan="1"><p>1,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 2,4 até 3,6</p><p></p></td>      <td rowspan="1" colspan="1"><p>1,50</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 3,6 até 5,4</p><p></p></td>      <td rowspan="1" colspan="1"><p>2,25</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 5,4 até 8,0</p><p></p></td>      <td rowspan="1" colspan="1"><p>3,35</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 8,0 até 12</p><p></p></td>      <td rowspan="1" colspan="1"><p>5,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 12 até 16</p><p></p></td>      <td rowspan="1" colspan="1"><p>7,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 16 até 24</p><p></p></td>      <td rowspan="1" colspan="1"><p>10,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 24 até 36</p><p></p></td>      <td rowspan="1" colspan="1"><p>15,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 36 até 54</p><p></p></td>      <td rowspan="1" colspan="1"><p>22,50</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 54 até 80</p><p></p></td>      <td rowspan="1" colspan="1"><p>33,50</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 80 até 120</p><p></p></td>      <td rowspan="1" colspan="1"><p>50,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 120 até 160</p><p></p></td>      <td rowspan="1" colspan="1"><p>70,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 160 até 240</p><p></p></td>      <td rowspan="1" colspan="1"><p>100,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 240 até 360</p><p></p></td>      <td rowspan="1" colspan="1"><p>150,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 360 até 540</p><p></p></td>      <td rowspan="1" colspan="1"><p>225,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 540 até 800</p><p></p></td>      <td rowspan="1" colspan="1"><p>335,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 800 até 1200</p><p></p></td>      <td rowspan="1" colspan="1"><p>500,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 1200 até 1600</p><p></p></td>      <td rowspan="1" colspan="1"><p>700,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 1600 até 2400</p><p></p></td>      <td rowspan="1" colspan="1"><p>1000,00</p><p></p></td>     </tr>    </tbody>   </table>
+| Título - g/103m (tex) | Pré-tensão (cN) |
+| --- | --- |
+| Até 1,2 | 0,50 |
+| Acima de 1,2 até 1,6 | 0,70 |
+| Acima de 1,6 até 2,4 | 1,00 |
+| Acima de 2,4 até 3,6 | 1,50 |
+| Acima de 3,6 até 5,4 | 2,25 |
+| Acima de 5,4 até 8,0 | 3,35 |
+| Acima de 8,0 até 12 | 5,00 |
+| Acima de 12 até 16 | 7,00 |
+| Acima de 16 até 24 | 10,00 |
+| Acima de 24 até 36 | 15,00 |
+| Acima de 36 até 54 | 22,50 |
+| Acima de 54 até 80 | 33,50 |
+| Acima de 80 até 120 | 50,00 |
+| Acima de 120 até 160 | 70,00 |
+| Acima de 160 até 240 | 100,00 |
+| Acima de 240 até 360 | 150,00 |
+| Acima de 360 até 540 | 225,00 |
+| Acima de 540 até 800 | 335,00 |
+| Acima de 800 até 1200 | 500,00 |
+| Acima de 1200 até 1600 | 700,00 |
+| Acima de 1600 até 2400 | 1000,00 |
 
 **Art. 3º** O produto que optar por utilizar uma indicação adicional na embalagem, deverá fazê-lo de acordo com a legislação metrológica em vigor e estará sujeito ao controle metrológico legal referente a essa indicação.
 

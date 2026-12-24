@@ -65,4 +65,48 @@ GLAUCO ANDRÉ FONSECA WAMBURG
 
 ESPÉCIES NÃO PERMITIDAS
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Descrição da Espécie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>009</p></td>      <td rowspan="1" colspan="1"><p>COMPL. ACIDENTE TRABALHO P/TRAB. (RURAL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>010</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-DOENÇA ACIDENTÁRIO - TRAB. RURAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>013</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-DOENÇA - TRABALHADOR RURAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>015</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-RECLUSÃO - TRABALHADOR RURAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>025</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-RECLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>031</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO POR INCAPACIDADE TEMPORÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>035</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-DOENÇA DO EX-COMBATENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>036</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-ACIDENTE PREVIDENCIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>039</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO INVALIDEZ ESTUDANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>047</p></td>      <td rowspan="1" colspan="1"><p>ABONO PERMANÊNCIA EM SERVICO - 35 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>048</p></td>      <td rowspan="1" colspan="1"><p>ABONO PERMANÊNCIA EM SERVICO - 30 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>050</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-DOENÇA EXTINTO PLANO BÁSICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>053</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-RECLUSÃO EXTINTO PLANO BÁSICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>061</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-NATALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>062</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-FUNERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>063</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-FUNERAL TRABALHADOR RURAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>064</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO-FUNERAL EMPREGADOR RURAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>065</p></td>      <td rowspan="1" colspan="1"><p>PECÚLIO ESPECIAL SERVIDOR AUTARQUICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>066</p></td>      <td rowspan="1" colspan="2"><p>PEC. ESP. SERVIDOR AUTARQUICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>067</p></td>      <td rowspan="1" colspan="2"><p>PECÚLIO OBRIGATÓRIO EX-IPASE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>068</p></td>      <td rowspan="1" colspan="2"><p>PECÚLIO ESPECIAL DE APOSENTADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>069</p></td>      <td rowspan="1" colspan="2"><p>PECÚLIO DE ESTUDANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>070</p></td>      <td rowspan="1" colspan="2"><p>RESTITUIÇÃO CONTRIB. P/SEG. S/CARÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>071</p></td>      <td rowspan="1" colspan="2"><p>SALÁRIO-FAMÍLIA PREVIDENCIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>073</p></td>      <td rowspan="1" colspan="2"><p>SALÁRIO-FAMÍLIA ESTATUTÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>074</p></td>      <td rowspan="1" colspan="2"><p>COMPLEMENTO DE PENSÃO À CONTA DA UNIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>075</p></td>      <td rowspan="1" colspan="2"><p>COMPLEMENTO DE APOSENT. Á CONTA DA UNIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>076</p></td>      <td rowspan="1" colspan="2"><p>SALÁRIO FAMÍLIA ESTATUTÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>077</p></td>      <td rowspan="1" colspan="2"><p>SALARIO FAM. ESTATUTÁRIO SERVIDOR SINPAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>079</p></td>      <td rowspan="1" colspan="2"><p>VANTAGENS DE SERVIDOR APOSENTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>080</p></td>      <td rowspan="1" colspan="2"><p>SALÁRIO MATERNIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>085</p></td>      <td rowspan="1" colspan="2"><p>PENSÃO VITALÍCIA SERINGUEIROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>086</p></td>      <td rowspan="1" colspan="2"><p>PENSÃO VITALÍCIA DEPENDENTES SERINGUEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>087</p></td>      <td rowspan="1" colspan="2"><p>BPC/LOAS À PESSOA COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>088</p></td>      <td rowspan="1" colspan="2"><p>BPC/LOAS À PESSOA IDOSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>090</p></td>      <td rowspan="1" colspan="2"><p>SIMPLES ASSIST. MÉDICA P/ ACIDENTE TRAB.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>091</p></td>      <td rowspan="1" colspan="2"><p>AUXÍLIO DOENÇA POR ACIDENTE DO TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>094</p></td>      <td rowspan="1" colspan="2"><p>AUXÍLIO-ACIDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>095</p></td>      <td rowspan="1" colspan="2"><p>AUXÍLIO SUPLEMENTAR ACIDENTE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>097</p></td>      <td rowspan="1" colspan="2"><p>PECÚLIO POR MORTE ACIDENTE DO TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>098</p></td>      <td rowspan="1" colspan="2"><p>ABONO ANUAL DE ACIDENTE DE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>099</p></td>      <td rowspan="1" colspan="2"><p>AFASTAMENTO ATÉ 15 DIAS ACIDENTE TRAB.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">Espécie</td><td>Descrição da Espécie</td></tr>
+<tr><td colspan="2">009</td><td>COMPL. ACIDENTE TRABALHO P/TRAB. (RURAL)</td></tr>
+<tr><td colspan="2">010</td><td>AUXÍLIO-DOENÇA ACIDENTÁRIO - TRAB. RURAL</td></tr>
+<tr><td colspan="2">013</td><td>AUXÍLIO-DOENÇA - TRABALHADOR RURAL</td></tr>
+<tr><td colspan="2">015</td><td>AUXÍLIO-RECLUSÃO - TRABALHADOR RURAL</td></tr>
+<tr><td colspan="2">025</td><td>AUXÍLIO-RECLUSÃO</td></tr>
+<tr><td colspan="2">031</td><td>AUXÍLIO POR INCAPACIDADE TEMPORÁRIA</td></tr>
+<tr><td colspan="2">035</td><td>AUXÍLIO-DOENÇA DO EX-COMBATENTE</td></tr>
+<tr><td colspan="2">036</td><td>AUXÍLIO-ACIDENTE PREVIDENCIÁRIO</td></tr>
+<tr><td colspan="2">039</td><td>AUXÍLIO INVALIDEZ ESTUDANTE</td></tr>
+<tr><td colspan="2">047</td><td>ABONO PERMANÊNCIA EM SERVICO - 35 ANOS</td></tr>
+<tr><td colspan="2">048</td><td>ABONO PERMANÊNCIA EM SERVICO - 30 ANOS</td></tr>
+<tr><td colspan="2">050</td><td>AUXÍLIO-DOENÇA EXTINTO PLANO BÁSICO</td></tr>
+<tr><td colspan="2">053</td><td>AUXÍLIO-RECLUSÃO EXTINTO PLANO BÁSICO</td></tr>
+<tr><td colspan="2">061</td><td>AUXÍLIO-NATALIDADE</td></tr>
+<tr><td colspan="2">062</td><td>AUXÍLIO-FUNERAL</td></tr>
+<tr><td colspan="2">063</td><td>AUXÍLIO-FUNERAL TRABALHADOR RURAL</td></tr>
+<tr><td colspan="2">064</td><td>AUXÍLIO-FUNERAL EMPREGADOR RURAL</td></tr>
+<tr><td colspan="2">065</td><td>PECÚLIO ESPECIAL SERVIDOR AUTARQUICO</td></tr>
+<tr><td>066</td><td colspan="2">PEC. ESP. SERVIDOR AUTARQUICO</td></tr>
+<tr><td>067</td><td colspan="2">PECÚLIO OBRIGATÓRIO EX-IPASE</td></tr>
+<tr><td>068</td><td colspan="2">PECÚLIO ESPECIAL DE APOSENTADOS</td></tr>
+<tr><td>069</td><td colspan="2">PECÚLIO DE ESTUDANTE</td></tr>
+<tr><td>070</td><td colspan="2">RESTITUIÇÃO CONTRIB. P/SEG. S/CARÊNCIA</td></tr>
+<tr><td>071</td><td colspan="2">SALÁRIO-FAMÍLIA PREVIDENCIÁRIO</td></tr>
+<tr><td>073</td><td colspan="2">SALÁRIO-FAMÍLIA ESTATUTÁRIO</td></tr>
+<tr><td>074</td><td colspan="2">COMPLEMENTO DE PENSÃO À CONTA DA UNIÃO</td></tr>
+<tr><td>075</td><td colspan="2">COMPLEMENTO DE APOSENT. Á CONTA DA UNIÃO</td></tr>
+<tr><td>076</td><td colspan="2">SALÁRIO FAMÍLIA ESTATUTÁRIO</td></tr>
+<tr><td>077</td><td colspan="2">SALARIO FAM. ESTATUTÁRIO SERVIDOR SINPAS</td></tr>
+<tr><td>079</td><td colspan="2">VANTAGENS DE SERVIDOR APOSENTADO</td></tr>
+<tr><td>080</td><td colspan="2">SALÁRIO MATERNIDADE</td></tr>
+<tr><td>085</td><td colspan="2">PENSÃO VITALÍCIA SERINGUEIROS</td></tr>
+<tr><td>086</td><td colspan="2">PENSÃO VITALÍCIA DEPENDENTES SERINGUEIRO</td></tr>
+<tr><td>087</td><td colspan="2">BPC/LOAS À PESSOA COM DEFICIÊNCIA</td></tr>
+<tr><td>088</td><td colspan="2">BPC/LOAS À PESSOA IDOSA</td></tr>
+<tr><td>090</td><td colspan="2">SIMPLES ASSIST. MÉDICA P/ ACIDENTE TRAB.</td></tr>
+<tr><td>091</td><td colspan="2">AUXÍLIO DOENÇA POR ACIDENTE DO TRABALHO</td></tr>
+<tr><td>094</td><td colspan="2">AUXÍLIO-ACIDENTE</td></tr>
+<tr><td>095</td><td colspan="2">AUXÍLIO SUPLEMENTAR ACIDENTE TRABALHO</td></tr>
+<tr><td>097</td><td colspan="2">PECÚLIO POR MORTE ACIDENTE DO TRABALHO</td></tr>
+<tr><td>098</td><td colspan="2">ABONO ANUAL DE ACIDENTE DE TRABALHO</td></tr>
+<tr><td>099</td><td colspan="2">AFASTAMENTO ATÉ 15 DIAS ACIDENTE TRAB.</td></tr>
+</table>

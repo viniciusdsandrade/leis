@@ -29,7 +29,12 @@ FERNANDO HADDAD
 
 ANEXO IAcréscimo ao Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 -VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>811.094</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>811.094</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -41,7 +46,12 @@ ANEXO IAcréscimo ao Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 
 
 ANEXO IIRedução no Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>811.094</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>811.094</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791/2023.
 
@@ -51,7 +61,12 @@ ANEXO IIRedução no Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 202
 
 ANEXO IIIAcréscimo ao Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>722</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>722</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -63,7 +78,12 @@ ANEXO IIIAcréscimo ao Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 20
 
 ANEXO IVRedução no Anexo III-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>722</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>722</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam o § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791/2023.
 

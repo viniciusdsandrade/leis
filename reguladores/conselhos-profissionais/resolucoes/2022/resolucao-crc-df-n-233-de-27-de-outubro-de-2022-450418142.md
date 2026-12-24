@@ -27,13 +27,32 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO DISTRITO FEDERAL, usando das atribuiçõ
 
 RECEITA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes R$ 8.533.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições R$ 6.901.944,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Bens e Serviços R$ 427.264,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Financeiras R$ 920.404,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências R$ 42.097,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes R$ 241.291,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Capital R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2</p></td>      <td rowspan="1" colspan="1"><p>Alienações de Bens R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2.01</p></td>      <td rowspan="1" colspan="1"><p>Alienações de Bens Móveis R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL R$ 8.583.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1 | Receitas Correntes R$ 8.533.000,00 |
+| --- | --- |
+| 6.2.1.1 | Receitas de Contribuições R$ 6.901.944,00 |
+| 6.2.1.2 | Exploração de Bens e Serviços R$ 427.264,00 |
+| 6.2.1.3 | Financeiras R$ 920.404,00 |
+| 6.2.1.4 | Transferências R$ 42.097,00 |
+| 6.2.1.9 | Outras Receitas Correntes R$ 241.291,00 |
+| 6.2.2 | Receitas de Capital R$ 50.000,00 |
+| 6.2.2.2 | Alienações de Bens R$ 50.000,00 |
+| 6.2.2.2.01 | Alienações de Bens Móveis R$ 50.000,00 |
+|  | TOTAL R$ 8.583.000,00 |
 
 Artigo 3º- A Despesa será executada em Despesas Correntes e de Capital, observando o seguinte desdobramento sintético:
 
 DESPESA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes R$ 8.252.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos R$ 4.453.863,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços R$ 1.893.741,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras R$ 191.296,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributária e Contributivas R$ 1.661.499,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes R$ 52.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital R$ 330.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos R$ 330.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL R$ 8.583.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1 | Despesas Correntes R$ 8.252.400,00 |
+| --- | --- |
+| 6.3.1.1 | Pessoal e Encargos R$ 4.453.863,19 |
+| 6.3.1.3 | Uso de Bens e Serviços R$ 1.893.741,27 |
+| 6.3.1.4 | Financeiras R$ 191.296,54 |
+| 6.3.1.6 | Tributária e Contributivas R$ 1.661.499,00 |
+| 6.3.1.9 | Outras Despesas Correntes R$ 52.000,00 |
+| 6.3.2 | Despesas de Capital R$ 330.600,00 |
+| 6.3.2.1 | Investimentos R$ 330.600,00 |
+|  | TOTAL R$ 8.583.000,00 |
 
 Artigo 4°- Fica o Presidente do CRCDF autorizado a abrir créditos adicionais suplementares as dotações orçamentárias até o limite de 30% (trinta por cento) da despesa total, conforme artigo 7º da Lei Federal nº 4.320/64, indicando os recursos para coberturas permitidos pela legislação específica, devendo ser observado que a utilização deste percentual seja apenas para atender dotações exclusivamente de anulação parcial ou total das contas.
 

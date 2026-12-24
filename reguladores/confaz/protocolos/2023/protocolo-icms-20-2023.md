@@ -47,7 +47,11 @@ IV – o “caput” da cláusula segunda:
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0001 26</p> </td> <td> <p>77.271.856</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0008-00</p> </td> <td> <p>11.155.057</p> </td> </tr><tr><td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> <td> <p>04.028.583/0001-10</p> </td> <td> <p>77.178.384</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| EQUINOR ENERGY DO BRASIL LTDA | 04.580.657/0001 26 | 77.271.856 |
+| EQUINOR ENERGY DO BRASIL LTDA | 04.580.657/0008-00 | 11.155.057 |
+| EQUINOR BRASIL ENERGIA LTDA | 04.028.583/0001-10 | 77.178.384 |
 
 ”.
 

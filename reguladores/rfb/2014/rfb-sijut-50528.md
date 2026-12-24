@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50528/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50528/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50528"
-sha256_texto: "02dd565b8dfeac2ad01fadf9f574af3a88b2d90a7cd68fe5e76a0798ab6f201f"
+sha256_texto: "30b9a0355ea54813d643c73614fab98e578a3c2c13d8e96bb5f8e1f620687ec8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 32, de 11 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA/SP, no uso de sua competênc
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>HENRIQUE DE SOUZA SANTOS </p>    </td>    <td>    <p>353.461.038-56 </p>    </td>    <td>    <p>10855.722601/2013-01 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| HENRIQUE DE SOUZA SANTOS | 353.461.038-56 | 10855.722601/2013-01 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -173,11 +173,40 @@ TARCÍSIO GOMES DE FREITAS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>QUADRO ANUAL DE USOS E FONTES DO INVESTIMENTO</p></td>     </tr>    </tbody>   </table>
+QUADRO ANUAL DE USOS E FONTES DO INVESTIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instruções de Preenchimento:</p><p>1. Preencha os espaços do formulário com as informações apropriadas.</p><p>2. Revise todas as informações que você escreveu.</p><p>3. Incluir informações adicionais, que entender necessárias.</p></td>     </tr>    </tbody>   </table>
+Instruções de Preenchimento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>USOS</p></td>      <td rowspan="1" colspan="1"><p>REALIZADO ATÉ _____/_____/______</p><p>(Em R$)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL A REALIZAR (Em R$)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DO PROJETO (Em R$)</p></td>      <td rowspan="1" colspan="1"><p>% REALIZADO (realizado/ total)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>1- Investimentos Financiáveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1. Fixo e Giro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Obras Civis</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Montagens e Instalações</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Estudos e Projetos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Despesas Pré-Operacionais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Despesas de Internação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Capital de Giro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2. Máquinas/Equipamentos Nacionais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3. Investimentos Sociais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4. Investimentos Ambientais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5. Outorga</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FONTES</p></td>      <td rowspan="1" colspan="1"><p>REALIZADO ATÉ_____/_____/______</p><p>(Em R$)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL A REALIZAR (Em R$)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DO PROJETO(Em R$)</p></td>      <td rowspan="1" colspan="1"><p>% REALIZADO(realizado/ total)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recursos Próprios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema BNDES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Debêntures</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras fontes</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+1. Preencha os espaços do formulário com as informações apropriadas.
+
+2. Revise todas as informações que você escreveu.
+
+3. Incluir informações adicionais, que entender necessárias.
+
+<table>
+<tr></tr>
+<tr><td>USOS</td><td>REALIZADO ATÉ _____/_____/______<br>(Em R$)</td><td>TOTAL A REALIZAR (Em R$)</td><td>TOTAL DO PROJETO (Em R$)</td><td>% REALIZADO (realizado/ total)</td></tr>
+<tr><td colspan="5">1- Investimentos Financiáveis</td></tr>
+<tr><td>1.1. Fixo e Giro</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>- Obras Civis</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>- Montagens e Instalações</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>- Estudos e Projetos</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>- Despesas Pré-Operacionais</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>- Despesas de Internação</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>- Capital de Giro</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1.2. Máquinas/Equipamentos Nacionais</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1.3. Investimentos Sociais</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1.4. Investimentos Ambientais</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1.5. Outorga</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>TOTAL</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td>FONTES</td><td>REALIZADO ATÉ_____/_____/______<br>(Em R$)</td><td>TOTAL A REALIZAR (Em R$)</td><td>TOTAL DO PROJETO(Em R$)</td><td>% REALIZADO(realizado/ total)</td></tr>
+<tr><td>Recursos Próprios</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Sistema BNDES</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Debêntures</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Outras fontes</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>TOTAL</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Observação:
 

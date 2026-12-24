@@ -29,8 +29,115 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34101 - Ministério Público Federal</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4264</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.000.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4264 0001</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>15.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>15.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34102 - Ministério Público Militar</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>1.600.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4263</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.600.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4263 0001</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.600.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.600.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.600.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.600.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34103 - Ministério Público do Distrito Federal e dos Territórios</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>5.110.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 131</p></td><td><p>0031 2549</p></td><td><p>Comunicação e Divulgação Institucional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>110.000</p></td></tr><tr><td><p>03 131</p></td><td><p>0031 2549 0053</p></td><td><p>Comunicação e Divulgação Institucional - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>110.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>110.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4261</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.000.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4261 0053</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>5.110.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.110.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34104 - Ministério Público do Trabalho</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4262</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4262 0001</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>10.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.000.000</p></td></tr></table>
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 34101 - Ministério Público Federal |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 15.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4264 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal |  |  |  |  |  |  | 15.000.000 |
+| 03 062 | 0031 4264 0001 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal - Nacional |  |  |  |  |  |  | 15.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 15.000.000 |
+| TOTAL - FISCAL | 15.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 15.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 34102 - Ministério Público Militar |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 1.600.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4263 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar |  |  |  |  |  |  | 1.600.000 |
+| 03 062 | 0031 4263 0001 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar - Nacional |  |  |  |  |  |  | 1.600.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.600.000 |
+| TOTAL - FISCAL | 1.600.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.600.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 34103 - Ministério Público do Distrito Federal e dos Territórios |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 5.110.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 131 | 0031 2549 | Comunicação e Divulgação Institucional |  |  |  |  |  |  | 110.000 |
+| 03 131 | 0031 2549 0053 | Comunicação e Divulgação Institucional - No Distrito Federal |  |  |  |  |  |  | 110.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 110.000 |
+| 03 062 | 0031 4261 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios |  |  |  |  |  |  | 5.000.000 |
+| 03 062 | 0031 4261 0053 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios - No Distrito Federal |  |  |  |  |  |  | 5.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 5.000.000 |
+| TOTAL - FISCAL | 5.110.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.110.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 34104 - Ministério Público do Trabalho |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 10.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4262 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho |  |  |  |  |  |  | 10.000.000 |
+| 03 062 | 0031 4262 0001 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho - Nacional |  |  |  |  |  |  | 10.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 10.000.000 |
+| TOTAL - FISCAL | 10.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34101 - Ministério Público Federal</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4264</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.000.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4264 0001</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>15.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>15.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34102 - Ministério Público Militar</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>1.600.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4263</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.600.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4263 0001</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.600.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.600.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.600.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.600.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34103 - Ministério Público do Distrito Federal e dos Territórios</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>5.110.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4261</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.110.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4261 0053</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.110.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>5.110.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>5.110.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.110.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 34000 - Ministério Público da União</p></td></tr><tr><td><p>UNIDADE: 34104 - Ministério Público do Trabalho</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0031</p></td><td><p>Programa de Gestão e Manutenção do Ministério Público</p></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 062</p></td><td><p>0031 4262</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td><p>03 062</p></td><td><p>0031 4262 0001</p></td><td><p>Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>10.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.000.000</p></td></tr></table>
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 34101 - Ministério Público Federal |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 15.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4264 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal |  |  |  |  |  |  | 15.000.000 |
+| 03 062 | 0031 4264 0001 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Federal - Nacional |  |  |  |  |  |  | 15.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 15.000.000 |
+| TOTAL - FISCAL | 15.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 15.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 34102 - Ministério Público Militar |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 1.600.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4263 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar |  |  |  |  |  |  | 1.600.000 |
+| 03 062 | 0031 4263 0001 | Defesa do Interesse Público no Processo Judiciário - Ministério Público Militar - Nacional |  |  |  |  |  |  | 1.600.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.600.000 |
+| TOTAL - FISCAL | 1.600.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.600.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 34103 - Ministério Público do Distrito Federal e dos Territórios |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 5.110.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4261 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios |  |  |  |  |  |  | 5.110.000 |
+| 03 062 | 0031 4261 0053 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Distrito Federal e Territórios - No Distrito Federal |  |  |  |  |  |  | 5.110.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 5.110.000 |
+| TOTAL - FISCAL | 5.110.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.110.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 34000 - Ministério Público da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 34104 - Ministério Público do Trabalho |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0031 | Programa de Gestão e Manutenção do Ministério Público | 10.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 062 | 0031 4262 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho |  |  |  |  |  |  | 10.000.000 |
+| 03 062 | 0031 4262 0001 | Defesa do Interesse Público no Processo Judiciário - Ministério Público do Trabalho - Nacional |  |  |  |  |  |  | 10.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 10.000.000 |
+| TOTAL - FISCAL | 10.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.000.000 |  |  |  |  |  |  |  |  |

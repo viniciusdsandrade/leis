@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MA</p></td><td><p>ZE DOCA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ZE DOCA</p></td><td><p>36000217435201800</p></td><td><p>36980005</p></td><td><p>84.400,00</p></td><td><p>84.400,00</p></td><td><p>10122201545250021</p></td></tr><tr><td><p>MG</p></td><td><p>IBIRACI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000217294201800</p></td><td><p>37510001</p></td><td><p>190.000,00</p></td><td><p>190.000,00</p></td><td><p>10122201545250031</p></td></tr><tr><td><p>TO</p></td><td><p>FIGUEIROPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE FIGUEIROPOLIS</p></td><td><p>36000217334201800</p></td><td><p>36950001</p></td><td><p>35.120,00</p></td><td><p>35.120,00</p></td><td><p>10122201545250017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>309.520,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | ZE DOCA | FUNDO MUNICIPAL DE SAUDE DE ZE DOCA | 36000217435201800 | 36980005 | 84.400,00 | 84.400,00 | 10122201545250021 |
+| MG | IBIRACI | FUNDO MUNICIPAL DE SAUDE | 36000217294201800 | 37510001 | 190.000,00 | 190.000,00 | 10122201545250031 |
+| TO | FIGUEIROPOLIS | FUNDO MUNICIPAL DE SAUDE DE FIGUEIROPOLIS | 36000217334201800 | 36950001 | 35.120,00 | 35.120,00 | 10122201545250017 |
+| TOTAL | 3 PROPOSTAS |  | 309.520,00 |  |  |  |  |

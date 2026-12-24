@@ -319,31 +319,55 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Tipo de Fornecimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Original</p></td>      <td rowspan="1" colspan="1"><p>( ) Substituto - nº Substituído: __________/_______/________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Para Exportação</p></td>      <td rowspan="1" colspan="1"><p>( ) Para Mercado Interno</p></td>     </tr>    </tbody>   </table>
+| ( ) Original | ( ) Substituto - nº Substituído: \_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_ |
+| --- | --- |
+| ( ) Para Exportação | ( ) Para Mercado Interno |
 
 Fornecedor
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante Legal</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome/Razão Social</td><td>CNPJ</td></tr>
+<tr><td>Representante Legal</td><td>CPF</td><td>Telefone Celular</td></tr>
+</table>
 
 Dados sobre o Embarque
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Navio</p></td>      <td rowspan="1" colspan="1"><p>Escala</p></td>      <td rowspan="1" colspan="1"><p>Local de Embarque no Cais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lancha do Transporte</p></td>      <td rowspan="1" colspan="1"><p>Data/horário do transporte (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Localização do Navio/Embarcação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Trajeto da Lancha do Cais até o Navio / Trajeto da Lancha do Navio até o Cais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Navio</td><td>Escala</td><td>Local de Embarque no Cais</td></tr>
+<tr><td>Lancha do Transporte</td><td>Data/horário do transporte (h/m)</td><td>Localização do Navio/Embarcação</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Trajeto da Lancha do Cais até o Navio / Trajeto da Lancha do Navio até o Cais</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
 Dados sobre as Mercadorias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº(s) do(s) R.E.(s)</p></td>      <td rowspan="1" colspan="5"><p>Notas Fiscais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição das Mercadorias</p></td>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Unid.</p></td>      <td rowspan="1" colspan="1"><p>Quant</p></td>      <td rowspan="1" colspan="1"><p>Valor Unit R$</p></td>      <td rowspan="1" colspan="1"><p>Valor Total R$</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº(s) do(s) R.E.(s)</td><td colspan="5">Notas Fiscais</td></tr>
+<tr><td>Descrição das Mercadorias</td><td>NCM</td><td>Unid.</td><td>Quant</td><td>Valor Unit R$</td><td>Valor Total R$</td></tr>
+</table>
 
 Dados sobre o Transporte
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Veículo</p></td>      <td rowspan="1" colspan="1"><p>Placa</p></td>      <td rowspan="1" colspan="1"><p>Funcionário</p></td>      <td rowspan="1" colspan="1"><p>RG</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Veículo | Placa | Funcionário | RG | CPF |
+| --- | --- | --- | --- | --- |
 
 Termo de Responsabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaro estar ciente da responsabilidade de proceder ao registro da DE ou DUE correspondente à mercadoria embarcada, e instruí-la com o recibo de bordo assinado pelo Comandante do Navio e a indicação do número deste formulário, até o último dia útil do próximo mês, de acordo com a IN SRF nº 28/1994 e IN RFB nº 1676/2016, e notícias Siscomex nº 41, 42, 43/99; 114/94, sob pena de sanções administrativas e pecuniárias.</p><p>Itaguaí/RJ, _______/________/__________</p><p>(assinatura - certificado digital)</p></td>     </tr>    </tbody>   </table>
+Declaro estar ciente da responsabilidade de proceder ao registro da DE ou DUE correspondente à mercadoria embarcada, e instruí-la com o recibo de bordo assinado pelo Comandante do Navio e a indicação do número deste formulário, até o último dia útil do próximo mês, de acordo com a IN SRF nº 28/1994 e IN RFB nº 1676/2016, e notícias Siscomex nº 41, 42, 43/99; 114/94, sob pena de sanções administrativas e pecuniárias.
+
+Itaguaí/RJ, \_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_
+
+(assinatura - certificado digital)
 
 Autorização da ANVISA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Autorizado ( ) Não autorizado</p><p>Em: _____/______/________ Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+( ) Autorizado ( ) Não autorizado
+
+Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_ Carimbo e Assinatura
 
 ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAGUAÍ
 
@@ -355,35 +379,63 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Requerente/Agência Marítima
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Prestador de Serviço
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Dados da Operação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Navio/Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Agente do Navio</p></td>      <td rowspan="1" colspan="1"><p>Escala</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedência do Navio</p></td>      <td rowspan="1" colspan="1"><p>Destino do Navio</p></td>      <td rowspan="1" colspan="1"><p>Local Atracação/Fundeio do Navio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lancha de Apoio Marítimo / IMO</p></td>      <td rowspan="1" colspan="1"><p>Data/Horário transp. ao navio (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Data/Horário prev. retorno (h/m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Resíduo</p></td>      <td rowspan="1" colspan="1"><p>Qtde Estimada (Kg - sólido / Litro - líquido)</p></td>      <td rowspan="1" colspan="1"><p>Local de Descarte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Trajeto da Lancha: do Cais até o Navio / do Navio até o Cais / Duração do serviço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Navio/Embarcação</td><td>Agente do Navio</td><td>Escala</td></tr>
+<tr><td>Procedência do Navio</td><td>Destino do Navio</td><td>Local Atracação/Fundeio do Navio</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lancha de Apoio Marítimo / IMO</td><td>Data/Horário transp. ao navio (h/m)</td><td>Data/Horário prev. retorno (h/m)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Tipo de Resíduo</td><td>Qtde Estimada (Kg - sólido / Litro - líquido)</td><td>Local de Descarte</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Trajeto da Lancha: do Cais até o Navio / do Navio até o Cais / Duração do serviço</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
 Dados sobre o Transporte
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Veículo</p></td>      <td rowspan="1" colspan="1"><p>Placa</p></td>      <td rowspan="1" colspan="1"><p>Funcionário</p></td>      <td rowspan="1" colspan="1"><p>RG</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Veículo | Placa | Funcionário | RG | CPF |
+| --- | --- | --- | --- | --- |
 
 Termo de Responsabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaro estar ciente da responsabilidade de apresentar aos órgãos responsáveis o ticket de descarte da referida operação, após o descarte do resíduo, sob pena de sanções administrativas e pecuniárias.</p><p>Itaguaí/RJ, _______/________/__________</p><p>(assinatura - certificado digital)</p></td>     </tr>    </tbody>   </table>
+Declaro estar ciente da responsabilidade de apresentar aos órgãos responsáveis o ticket de descarte da referida operação, após o descarte do resíduo, sob pena de sanções administrativas e pecuniárias.
+
+Itaguaí/RJ, \_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_
+
+(assinatura - certificado digital)
 
 Autorização da ANVISA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Deferido ( ) Indeferido Em: _____/______/________</p><p>Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+( ) Deferido ( ) Indeferido Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_
+
+Carimbo e Assinatura
 
 Autorização do Controle Ambiental CDRJ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Autorizado ( ) Não Autorizado Em: _____/______/________</p><p>Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+( ) Autorizado ( ) Não Autorizado Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_
+
+Carimbo e Assinatura
 
 Autorização da Autoridade Portuária/Arrendatário/Responsável (se aplicável)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Autorizado ( ) Não Autorizado Em: _____/______/________</p><p>Carimbo e Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de Saída do Porto</p><p>Em: ____/____/______ horário: ___: ___ (h/m) Carimbo e Assinatura:</p></td>     </tr>    </tbody>   </table>
+( ) Autorizado ( ) Não Autorizado Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_
+
+Carimbo e Assinatura
+
+Registro de Saída do Porto
+
+Em: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ horário: \_\_\_: \_\_\_ (h/m) Carimbo e Assinatura:
 
 ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAGUAÍ
 
@@ -395,11 +447,48 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Requerente/Agência Marítima
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Dados do Navio/Embarcação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Navio/Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Agente do Navio/Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Escala</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedência</p></td>      <td rowspan="1" colspan="1"><p>Destino</p></td>      <td rowspan="1" colspan="1"><p>Local Atracação/Fundeio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lancha de Apoio Marítimo / IMO</p></td>      <td rowspan="1" colspan="1"><p>Data/Horário Desembarque (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Tripulação é Brasileira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lancha de Apoio Marítimo / IMO</p></td>      <td rowspan="1" colspan="1"><p>Data/Horário Embarque (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Houve mudança de tripulação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Trajeto da Lancha: do cais até o Navio (sem tripulantes) / do Navio até o Cais (com tripulantes)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Desembarque:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Trajeto da Lancha: do Cais até o Navio (com tripulantes) / do Navio até o Cais (sem tripulantes)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Embarque:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Desembarque de Tripulantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>RG/CPF//Passaporte</p></td>      <td rowspan="1" colspan="1"><p>Nacionalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Embarque de Tripulantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>RG/CPF//Passaporte</p></td>      <td rowspan="1" colspan="1"><p>Nacionalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Autorização e Conferência de Bagagem:</p><p>( ) Autorizado ( ) Não Autorizado</p><p>( ) Conferida ( ) Dispensada Em: ____/____/_______ às ____/____ (h/m)</p><p>Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Navio/Embarcação</td><td>Agente do Navio/Embarcação</td><td>Escala</td></tr>
+<tr><td>Procedência</td><td>Destino</td><td>Local Atracação/Fundeio</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lancha de Apoio Marítimo / IMO</td><td>Data/Horário Desembarque (h/m)</td><td>Tripulação é Brasileira</td></tr>
+<tr><td></td><td></td><td>( ) Sim ( ) Não</td></tr>
+<tr><td>Lancha de Apoio Marítimo / IMO</td><td>Data/Horário Embarque (h/m)</td><td>Houve mudança de tripulação</td></tr>
+<tr><td></td><td></td><td>( ) Sim ( ) Não</td></tr>
+<tr><td colspan="3">Trajeto da Lancha: do cais até o Navio (sem tripulantes) / do Navio até o Cais (com tripulantes)</td></tr>
+<tr><td colspan="3">Desembarque:</td></tr>
+<tr><td colspan="3">Trajeto da Lancha: do Cais até o Navio (com tripulantes) / do Navio até o Cais (sem tripulantes)</td></tr>
+<tr><td colspan="3">Embarque:</td></tr>
+<tr><td colspan="3">Desembarque de Tripulantes</td></tr>
+<tr><td>Nomes</td><td>RG/CPF//Passaporte</td><td>Nacionalidade</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Embarque de Tripulantes</td></tr>
+<tr><td>Nomes</td><td>RG/CPF//Passaporte</td><td>Nacionalidade</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Autorização e Conferência de Bagagem:<br>( ) Autorizado ( ) Não Autorizado<br>( ) Conferida ( ) Dispensada Em: ____/____/_______ às ____/____ (h/m)<br>Carimbo e Assinatura</td></tr>
+</table>
 
 ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAGUAÍ
 
@@ -411,19 +500,47 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Solicitante
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Empresa/Pessoa Responsável pela Manutenção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ/CPF</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Endereço</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome/Razão Social</td><td>CNPJ/CPF</td><td>Telefone Celular</td></tr>
+<tr><td colspan="3">Endereço</td></tr>
+</table>
 
 Dados sobre as Peças
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>01 - Descrição da peça (tipo, marca, modelo e série)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de Manutenção</p></td>      <td rowspan="1" colspan="2"><p>Obs.:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>02 - Descrição da peça (tipo, marca, modelo e série)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de Manutenção</p></td>      <td rowspan="1" colspan="2"><p>Obs.:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>03 - Descrição da peça (tipo, marca, modelo e série)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de Manutenção</p></td>      <td rowspan="1" colspan="2"><p>Obs.:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">01 - Descrição da peça (tipo, marca, modelo e série)</td></tr>
+<tr><td>NCM</td><td>QTD</td><td>PESO</td><td>VALOR EM R$</td></tr>
+<tr><td colspan="2">Período de Manutenção</td><td colspan="2">Obs.:</td></tr>
+<tr><td colspan="4">02 - Descrição da peça (tipo, marca, modelo e série)</td></tr>
+<tr><td>NCM</td><td>QTD</td><td>PESO</td><td>VALOR EM R$</td></tr>
+<tr><td colspan="2">Período de Manutenção</td><td colspan="2">Obs.:</td></tr>
+<tr><td colspan="4">03 - Descrição da peça (tipo, marca, modelo e série)</td></tr>
+<tr><td>NCM</td><td>QTD</td><td>PESO</td><td>VALOR EM R$</td></tr>
+<tr><td colspan="2">Período de Manutenção</td><td colspan="2">Obs.:</td></tr>
+</table>
 
 Dados do Navio/Embarcação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Navio/Embarcação</p></td>      <td rowspan="1" colspan="2"><p>Agente do Navio/Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Escala</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Lancha de Apoio Marítimo</p></td>      <td rowspan="1" colspan="2"><p>Data/Horário Retirada (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Local Atracação/Fundeio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Trajeto da Lancha: do cais até o Navio / do Navio até o Cais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Retirada:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Dados de veículos e funcionários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Veículo</p></td>      <td rowspan="1" colspan="1"><p>Placa</p></td>      <td rowspan="1" colspan="1"><p>Funcionário</p></td>      <td rowspan="1" colspan="2"><p>RG/CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Empresa/Solicitante</p><p>Itaguaí/RJ, em: ____/____/_______. Assinatura certificado digital</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Navio/Embarcação</td><td colspan="2">Agente do Navio/Embarcação</td><td>Escala</td></tr>
+<tr><td colspan="2">Lancha de Apoio Marítimo</td><td colspan="2">Data/Horário Retirada (h/m)</td><td>Local Atracação/Fundeio</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="5">Trajeto da Lancha: do cais até o Navio / do Navio até o Cais</td></tr>
+<tr><td colspan="5">Retirada:</td></tr>
+<tr><td colspan="5">Dados de veículos e funcionários</td></tr>
+<tr><td>Veículo</td><td>Placa</td><td>Funcionário</td><td colspan="2">RG/CPF</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="5">Empresa/Solicitante<br>Itaguaí/RJ, em: ____/____/_______. Assinatura certificado digital</td></tr>
+</table>
 
 ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAGUAÍ
 
@@ -435,19 +552,47 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Solicitante
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Empresa/Pessoa Responsável pela Manutenção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ/CPF</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Endereço</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome/Razão Social</td><td>CNPJ/CPF</td><td>Telefone Celular</td></tr>
+<tr><td colspan="3">Endereço</td></tr>
+</table>
 
 Dados sobre as Peças
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>01 - Descrição da peça (tipo, marca, modelo e série)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de Manutenção</p></td>      <td rowspan="1" colspan="2"><p>Obs.:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>02 - Descrição da peça (tipo, marca, modelo e série)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de Manutenção</p></td>      <td rowspan="1" colspan="2"><p>Obs.:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>03 - Descrição da peça (tipo, marca, modelo e série)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de Manutenção</p></td>      <td rowspan="1" colspan="2"><p>Obs.:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">01 - Descrição da peça (tipo, marca, modelo e série)</td></tr>
+<tr><td>NCM</td><td>QTD</td><td>PESO</td><td>VALOR EM R$</td></tr>
+<tr><td colspan="2">Período de Manutenção</td><td colspan="2">Obs.:</td></tr>
+<tr><td colspan="4">02 - Descrição da peça (tipo, marca, modelo e série)</td></tr>
+<tr><td>NCM</td><td>QTD</td><td>PESO</td><td>VALOR EM R$</td></tr>
+<tr><td colspan="2">Período de Manutenção</td><td colspan="2">Obs.:</td></tr>
+<tr><td colspan="4">03 - Descrição da peça (tipo, marca, modelo e série)</td></tr>
+<tr><td>NCM</td><td>QTD</td><td>PESO</td><td>VALOR EM R$</td></tr>
+<tr><td colspan="2">Período de Manutenção</td><td colspan="2">Obs.:</td></tr>
+</table>
 
 Dados do Navio/Embarcação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Navio/Embarcação</p></td>      <td rowspan="1" colspan="2"><p>Agente do Navio/Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Escala</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Lancha de Apoio Marítimo</p></td>      <td rowspan="1" colspan="2"><p>Data/Horário Devolução (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Local Atracação/Fundeio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Trajeto da Lancha: do Cais até o Navio / do Navio até o Cais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Devolução:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Dados dos veículos e funcionários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Veículo</p></td>      <td rowspan="1" colspan="1"><p>Placa</p></td>      <td rowspan="1" colspan="1"><p>Funcionário</p></td>      <td rowspan="1" colspan="2"><p>RG/CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Empresa/Solicitante</p><p>Itaguaí/RJ, em: ____/____/_______. Assinatura certificado digital</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Navio/Embarcação</td><td colspan="2">Agente do Navio/Embarcação</td><td>Escala</td></tr>
+<tr><td colspan="2">Lancha de Apoio Marítimo</td><td colspan="2">Data/Horário Devolução (h/m)</td><td>Local Atracação/Fundeio</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="5">Trajeto da Lancha: do Cais até o Navio / do Navio até o Cais</td></tr>
+<tr><td colspan="5">Devolução:</td></tr>
+<tr><td colspan="5">Dados dos veículos e funcionários</td></tr>
+<tr><td>Veículo</td><td>Placa</td><td>Funcionário</td><td colspan="2">RG/CPF</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="5">Empresa/Solicitante<br>Itaguaí/RJ, em: ____/____/_______. Assinatura certificado digital</td></tr>
+</table>
 
 ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAGUAÍ
 
@@ -459,27 +604,65 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Requerente/Agência Marítima
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Prestador de Serviço
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ | Telefone Celular |
+| --- | --- | --- |
 
 Dados da Operação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Navio/Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Agente do Navio</p></td>      <td rowspan="1" colspan="1"><p>Escala</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedência do Navio</p></td>      <td rowspan="1" colspan="1"><p>Destino do Navio</p></td>      <td rowspan="1" colspan="1"><p>Local Atracação/Fundeio do Navio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lancha de Apoio Marítimo / IMO</p></td>      <td rowspan="1" colspan="1"><p>Data/Horário transp. à embarcação (h/m)</p></td>      <td rowspan="1" colspan="1"><p>Data/Horário prev. retorno (h/m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Trajeto da Lancha: do Cais até o Navio / do Navio até o Cais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Descrição dos serviços e outras informações</p></td>      <td rowspan="1" colspan="1"><p>Duração dos serviços (h/m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Navio/Embarcação</td><td>Agente do Navio</td><td>Escala</td></tr>
+<tr><td>Procedência do Navio</td><td>Destino do Navio</td><td>Local Atracação/Fundeio do Navio</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lancha de Apoio Marítimo / IMO</td><td>Data/Horário transp. à embarcação (h/m)</td><td>Data/Horário prev. retorno (h/m)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Trajeto da Lancha: do Cais até o Navio / do Navio até o Cais</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="2">Descrição dos serviços e outras informações</td><td>Duração dos serviços (h/m)</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+</table>
 
 Dados sobre o Transporte
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Veículo</p></td>      <td rowspan="1" colspan="1"><p>Placa</p></td>      <td rowspan="1" colspan="1"><p>Funcionário</p></td>      <td rowspan="1" colspan="1"><p>RG</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Veículo | Placa | Funcionário | RG | CPF |
+| --- | --- | --- | --- | --- |
 
 Termo de Responsabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaro estar ciente da responsabilidade de apresentar aos órgãos responsáveis a documentação necessária para a referida operação, sob pena de sanções administrativas e pecuniárias.</p><p>Itaguaí/RJ, _______/________/__________ (assinatura - certificado digital)</p></td>     </tr>    </tbody>   </table>
+Declaro estar ciente da responsabilidade de apresentar aos órgãos responsáveis a documentação necessária para a referida operação, sob pena de sanções administrativas e pecuniárias.
+
+Itaguaí/RJ, \_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_ (assinatura - certificado digital)
 
 Autorização de Órgão Anuente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não se Aplica</p><p>Órgão: _______________________________________ Em: _____/______/________</p><p>( ) Autorizado</p><p>( ) Não autorizado Carimbo e Assinatura</p><p>( ) Exigências: _____________________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão: _______________________________________ Em: _____/______/________</p><p>( ) Autorizado</p><p>( ) Não autorizado Carimbo e Assinatura</p><p>( ) Exigências: _____________________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de Saída do Porto</p><p>Em: _____/______/________ horário: ______: ______ (h/m)</p><p>Carimbo e Assinatura:</p></td>     </tr>    </tbody>   </table>
+( ) Não se Aplica
+
+Órgão: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_
+
+( ) Autorizado
+
+( ) Não autorizado Carimbo e Assinatura
+
+( ) Exigências: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Órgão: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_
+
+( ) Autorizado
+
+( ) Não autorizado Carimbo e Assinatura
+
+( ) Exigências: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Registro de Saída do Porto
+
+Em: \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_ horário: \_\_\_\_\_\_: \_\_\_\_\_\_ (h/m)
+
+Carimbo e Assinatura:
 
 ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAGUAÍ
 
@@ -489,20 +672,34 @@ Dossiê Digital nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_
 
 Embarcação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação</p></td>      <td rowspan="1" colspan="1"><p>Registro</p></td>      <td rowspan="1" colspan="1"><p>País/Ano de Fabricação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Local de ancoragem/guarda da embarcação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Identificação</td><td>Registro</td><td>País/Ano de Fabricação</td></tr>
+<tr><td colspan="3">Local de ancoragem/guarda da embarcação</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
 Proprietário
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome/Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ/CPF</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>    </tbody>   </table>
+| Nome/Razão Social | CNPJ/CPF | Telefone Celular |
+| --- | --- | --- |
 
 Condutor
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Emissão/Validade</p></td>      <td rowspan="1" colspan="1"><p>Categoria</p></td>     </tr>    </tbody>   </table>
+| Nome | CPF | Telefone Celular |
+| --- | --- | --- |
+| Nº Habilitação | Emissão/Validade | Categoria |
 
 Condutor
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Telefone Celular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Emissão/Validade</p></td>      <td rowspan="1" colspan="1"><p>Categoria</p></td>     </tr>    </tbody>   </table>
+| Nome | CPF | Telefone Celular |
+| --- | --- | --- |
+| Nº Habilitação | Emissão/Validade | Categoria |
 
 Termo de Responsabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaro estar ciente da responsabilidade de apresentar aos órgãos responsáveis a documentação necessária para a realização do transporte, sob pena de sanções administrativas e pecuniárias.</p><p>Itaguaí/RJ, _____/______/________ ____________________________________________</p><p>(assinatura do proprietário)</p></td>     </tr>    </tbody>   </table>
+Declaro estar ciente da responsabilidade de apresentar aos órgãos responsáveis a documentação necessária para a realização do transporte, sob pena de sanções administrativas e pecuniárias.
+
+Itaguaí/RJ, \_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(assinatura do proprietário)

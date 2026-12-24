@@ -29,4 +29,7 @@ JEFFERSON CORITEAC
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>INDICADORES</strong></p></td><td><p><strong>QUANTITATIVO</strong></p><p><strong>DE REFERÊNCIA</strong></p></td><td><p><strong>RESULTADO</strong></p></td><td><p><strong>UNIDADE DE MEDIDA</strong></p></td><td><p><strong>PERÍODO DE AVALIAÇÃO</strong></p></td><td><p><strong>RESULTADO %</strong></p></td></tr><tr><td><p>Garantia-Safra</p></td><td><p>1.016.564</p></td><td><p>1.086.587</p></td><td><p>Agricultor Segurado (unidade)</p></td><td><p>19/11/2017 a 18/11/2018</p></td><td><p>107%</p></td></tr><tr><td><p>Crédito Pronaf</p></td><td><p>1.226.219</p></td><td><p>1.596.121</p></td><td><p>Operações (unidade)</p></td><td><p>19/11/2017 a 18/11/2018</p></td><td><p>130%</p></td></tr></table>
+| **INDICADORES** | **QUANTITATIVO**<br>**DE REFERÊNCIA** | **RESULTADO** | **UNIDADE DE MEDIDA** | **PERÍODO DE AVALIAÇÃO** | **RESULTADO %** |
+| --- | --- | --- | --- | --- | --- |
+| Garantia-Safra | 1.016.564 | 1.086.587 | Agricultor Segurado (unidade) | 19/11/2017 a 18/11/2018 | 107% |
+| Crédito Pronaf | 1.226.219 | 1.596.121 | Operações (unidade) | 19/11/2017 a 18/11/2018 | 130% |

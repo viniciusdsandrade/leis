@@ -31,4 +31,10 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>ASATUR TURISMO LTDA - EPP</p></td><td><p>04.693.576/0001-32</p></td><td><p>04</p></td></tr><tr><td><p>BRASIL SUL LINHAS RODOVIARIAS LTDA</p></td><td><p>05.233.521/0001-02</p></td><td><p>70</p></td></tr><tr><td><p>TOCANTINS TRANSPORTE E TURISMO LTDA - EPP</p></td><td><p>00.018.127/0001-38</p></td><td><p>94</p></td></tr><tr><td><p>VIAÇÃO OURO E PRATA S/A</p></td><td><p>92.954.106/0001-42</p></td><td><p>02</p></td></tr><tr><td><p>VIACAO REAL ITA LIMITADA</p></td><td><p>27.177.468/0001-02</p></td><td><p>123</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| ASATUR TURISMO LTDA - EPP | 04.693.576/0001-32 | 04 |
+| BRASIL SUL LINHAS RODOVIARIAS LTDA | 05.233.521/0001-02 | 70 |
+| TOCANTINS TRANSPORTE E TURISMO LTDA - EPP | 00.018.127/0001-38 | 94 |
+| VIAÇÃO OURO E PRATA S/A | 92.954.106/0001-42 | 02 |
+| VIACAO REAL ITA LIMITADA | 27.177.468/0001-02 | 123 |

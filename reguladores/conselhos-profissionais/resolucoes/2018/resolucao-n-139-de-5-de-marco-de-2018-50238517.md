@@ -25,11 +25,22 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no exercício de su
 
 SUPLEMENTA
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>MANUTENÇÃO E CONSERVAÇÃO DOS BENS IMÓVEIS</p></td><td><p>R$ 16.785,93</p></td></tr></table>
+| CONTA | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3.1 | DESPESAS CORRENTES | R$ 16.785,93 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | R$ 16.785,93 |
+| 6.3.1.3.02 | SERVIÇOS | R$ 16.785,93 |
+| 6.3.1.3.02.01 | SERVIÇOS | R$ 16.785,93 |
+| 6.3.1.3.02.01.030 | MANUTENÇÃO E CONSERVAÇÃO DOS BENS IMÓVEIS | R$ 16.785,93 |
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional suplementar será oriundo do excesso de arrecadação, no valor de R$ 16.785,93 (Dezesseis Mil Setecentos e Oitenta e Cinco Reais e Noventa e Três Centavos). Decorrente da indenização amparada na apólice de Seguro da SOMPO Seguros
 
-<table><tr></tr><tr><td><p>6.2.2</p></td><td><p>RECEITAS DE CAPITAL</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.2.2.9</p></td><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.2.2.9.01</p></td><td><p>INDENIZAÇÕES E RESTITUIÇÕES</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.2.2.9.01.01</p></td><td><p>INDENIZAÇÕES E RESTITUIÇÕES</p></td><td><p>R$ 16.785,93</p></td></tr><tr><td><p>6.2.2.9.01.01.001</p></td><td><p>INDENIZAÇÕES</p></td><td><p>R$ 16.785,93</p></td></tr></table>
+| 6.2.2 | RECEITAS DE CAPITAL | R$ 16.785,93 |
+| --- | --- | --- |
+| 6.2.2.9 | OUTRAS RECEITAS DE CAPITAL | R$ 16.785,93 |
+| 6.2.2.9.01 | INDENIZAÇÕES E RESTITUIÇÕES | R$ 16.785,93 |
+| 6.2.2.9.01.01 | INDENIZAÇÕES E RESTITUIÇÕES | R$ 16.785,93 |
+| 6.2.2.9.01.01.001 | INDENIZAÇÕES | R$ 16.785,93 |
 
 **Art.3º** Esta Resolução entra em vigor nesta data, revogando-se as disposições em contrario.
 

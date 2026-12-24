@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito como Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero (SRC), Código de Habilitação 17.19.
 
-<table><tr></tr><tr><td><p>ESTADO</p></td><td><p>MUNICIPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PORTE POPULACIONAL</p></td></tr><tr><td><p>SP</p></td><td><p>Pariquera-Açu</p></td><td><p>HOSPITAL REGIONAL DR LEOPOLDO BEVILACQUA</p></td><td><p>2077434</p></td><td><p>até 499.999 habitantes</p></td></tr></table>
+| ESTADO | MUNICIPIO | ESTABELECIMENTO | CNES | PORTE POPULACIONAL |
+| --- | --- | --- | --- | --- |
+| SP | Pariquera-Açu | HOSPITAL REGIONAL DR LEOPOLDO BEVILACQUA | 2077434 | até 499.999 habitantes |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.277,72 (cinco mil, duzentos e setenta e sete reais e setenta e dois centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo.
 

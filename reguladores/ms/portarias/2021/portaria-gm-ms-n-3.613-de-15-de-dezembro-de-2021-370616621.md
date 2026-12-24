@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>290320</p></td>      <td rowspan="1" colspan="1"><p>BARREIRAS</p></td>      <td rowspan="1" colspan="1"><p>NEFROESTE</p></td>      <td rowspan="1" colspan="1"><p>2517728</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 - ATENÇÃO ESPECIALIZADA EM DOENÇA RENAL CRÔNICA (DRC) NOS ESTÁGIOS 4 E 5 (PRÉ-DIALÍTICO)</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 290320 | BARREIRAS | NEFROESTE | 2517728 | MUNICIPAL | 15.06 - ATENÇÃO ESPECIALIZADA EM DOENÇA RENAL CRÔNICA (DRC) NOS ESTÁGIOS 4 E 5 (PRÉ-DIALÍTICO) |

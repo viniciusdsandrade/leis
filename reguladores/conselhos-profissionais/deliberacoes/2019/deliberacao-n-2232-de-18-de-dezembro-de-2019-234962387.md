@@ -59,7 +59,11 @@ II - Nível médio: R$ 271,53
 
 **§ 2º** - Quando da primeira inscrição do farmacêutico ou do nível médio em Conselho Regional de Farmácia, o pagamento da anuidade será efetuado com base no valor estabelecido nos respectivos parágrafos desta deliberação, obedecendo à proporcionalidade dos meses do ano e com o desconto de 50% (cinquenta por cento).
 
-<table><tr></tr><tr><td><p>NATUREZA</p></td><td><p>VALOR DA ANUIDADE</p><p>(R$)</p></td></tr><tr><td><p>PESSOA FÍSICA NÍVEL SUPERIOR</p></td><td><p>543,08</p></td></tr><tr><td><p>PESSOA FÍSICA NÍVEL MÉDIO</p></td><td><p>271,53</p></td></tr><tr><td><p>PESSOA FÍSICA</p><p>RECÉM-INSCRITA</p><p>(1ª INSCRIÇÃO)</p></td><td><p>50% dos respectivos valores para nível superior e para nível médio</p></td></tr></table>
+| NATUREZA | VALOR DA ANUIDADE<br>(R$) |
+| --- | --- |
+| PESSOA FÍSICA NÍVEL SUPERIOR | 543,08 |
+| PESSOA FÍSICA NÍVEL MÉDIO | 271,53 |
+| PESSOA FÍSICA<br>RECÉM-INSCRITA<br>(1ª INSCRIÇÃO) | 50% dos respectivos valores para nível superior e para nível médio |
 
 DO PARCELAMENTO
 
@@ -91,7 +95,10 @@ III - farmacêuticos que estiverem exercendo a profissão na condição de farma
 
 **§ 1º** - A anuidade de pessoa jurídica para o exercício de 2020, seja matriz ou filial, com vencimento até o dia 31 de março de 2020, será cobrada de acordo com as seguintes classes de capital social, com desconto de 15% (quinze por cento) se efetivado até o 5º (quinto) dia útil de fevereiro, de 10% (dez por cento) se efetivado até o 5º (quinto) dia útil de março de, e sem desconto se pago até 31 de março de 2020.
 
-<table><tr></tr><tr><td><p>FAIXA</p></td><td><p>CAPITAL SOCIAL (R$)</p></td><td><p>VALOR DA ANUIDADE (R$)</p></td></tr><tr><td><p>PESSOAS</p><p>JURÍDICA</p></td><td><p>Até</p><p>Acima de</p><p>Acima de</p><p>Acima de</p><p>Acima de</p><p>Acima de</p></td><td><p>50.000,00</p><p>50.000,00</p><p>200.000,00</p><p>500.000,00</p><p>1.000.000,00</p><p>2.000.000,00</p></td><td><p>até</p><p>até</p><p>até</p><p>até</p><p>até</p></td><td><p>200.000,00</p><p>500.000,00</p><p>1.000.000,00</p><p>2.000.000,00</p><p>10.000.000,00</p></td><td><p>754,29</p><p>1.508,61</p><p>2.262,90</p><p>3.017,20</p><p>3.771,53</p><p>4.525,82</p></td></tr><tr><td></td><td><p>Acima de</p></td><td><p>10.000.000,00</p></td><td></td><td></td><td><p>6.034,41</p></td></tr></table>
+| FAIXA | CAPITAL SOCIAL (R$) | VALOR DA ANUIDADE (R$) |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| PESSOAS<br>JURÍDICA | Até<br>Acima de<br>Acima de<br>Acima de<br>Acima de<br>Acima de | 50.000,00<br>50.000,00<br>200.000,00<br>500.000,00<br>1.000.000,00<br>2.000.000,00 | até<br>até<br>até<br>até<br>até | 200.000,00<br>500.000,00<br>1.000.000,00<br>2.000.000,00<br>10.000.000,00 | 754,29<br>1.508,61<br>2.262,90<br>3.017,20<br>3.771,53<br>4.525,82 |
+|  | Acima de | 10.000.000,00 |  |  | 6.034,41 |
 
 6.034,41
 

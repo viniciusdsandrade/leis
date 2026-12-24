@@ -37,8 +37,147 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26238 - Universidade Federal de Minas Gerais</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>2.700.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.700.000</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0031</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>650</p></td><td><p>2.223.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>680</p></td><td><p>441.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>681</p></td><td><p>36.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.700.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.700.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26243 - Universidade Federal do Rio Grande do Norte</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>4.930.607</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.930.607</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0024</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.930.607</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>680</p></td><td><p>771.311</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>680</p></td><td><p>4.159.296</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.930.607</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.930.607</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>932.132</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>932.132</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0043</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>932.132</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>532.132</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>932.132</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>932.132</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26411 - Instituto Federal do Sudeste de Minas Gerais</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>81.800</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>81.800</p></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL 0031</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>81.800</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>263</p></td><td><p>81.800</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>81.800</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>81.800</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26441 - Universidade Federal do Oeste do Pará</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>69.602</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>69.602</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0015</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Pará</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>69.602</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>650</p></td><td><p>1.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>650</p></td><td><p>68.102</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>69.602</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>69.602</p></td></tr></table>
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 26238 - Universidade Federal de Minas Gerais |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 2.700.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 2.700.000 |
+| 12 364 | 2080 20RK 0031 | Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais |  |  |  |  |  |  | 2.700.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 650 | 2.223.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 680 | 441.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 681 | 36.000 |
+| TOTAL - FISCAL | 2.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.700.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26243 - Universidade Federal do Rio Grande do Norte |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 4.930.607 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 4.930.607 |
+| 12 364 | 2080 20RK 0024 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Norte |  |  |  |  |  |  | 4.930.607 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 680 | 771.311 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 680 | 4.159.296 |
+| TOTAL - FISCAL | 4.930.607 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.930.607 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 932.132 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 932.132 |
+| 12 364 | 2080 20RK 0043 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul |  |  |  |  |  |  | 932.132 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 532.132 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 250 | 400.000 |
+| TOTAL - FISCAL | 932.132 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 932.132 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26411 - Instituto Federal do Sudeste de Minas Gerais |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 81.800 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 363 | 2080 20RL | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica |  |  |  |  |  |  | 81.800 |
+| 12 363 | 2080 20RL 0031 | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado de Minas Gerais |  |  |  |  |  |  | 81.800 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 263 | 81.800 |
+| TOTAL - FISCAL | 81.800 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 81.800 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26441 - Universidade Federal do Oeste do Pará |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 69.602 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 69.602 |
+| 12 364 | 2080 20RK 0015 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Pará |  |  |  |  |  |  | 69.602 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 650 | 1.500 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 650 | 68.102 |
+| TOTAL - FISCAL | 69.602 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 69.602 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26238 - Universidade Federal de Minas Gerais</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>2.700.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.700.000</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0031</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>2.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>280</p></td><td><p>300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.700.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.700.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26243 - Universidade Federal do Rio Grande do Norte</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>4.930.607</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.930.607</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0024</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.930.607</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>280</p></td><td><p>771.311</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>280</p></td><td><p>4.159.296</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.930.607</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.930.607</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>932.132</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>932.132</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0043</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>932.132</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>281</p></td><td><p>532.132</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>280</p></td><td><p>400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>932.132</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>932.132</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26411 - Instituto Federal do Sudeste de Minas Gerais</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>81.800</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>81.800</p></td></tr><tr><td><p>12 363</p></td><td><p>2080 20RL 0031</p></td><td><p>Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>81.800</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>81.800</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>81.800</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>81.800</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26441 - Universidade Federal do Oeste do Pará</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2080</p></td><td><p>Educação de qualidade para todos</p></td><td><p>69.602</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>69.602</p></td></tr><tr><td><p>12 364</p></td><td><p>2080 20RK 0015</p></td><td><p>Funcionamento de Instituições Federais de Ensino Superior - No Estado do Pará</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>69.602</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>1.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>250</p></td><td><p>68.102</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>69.602</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>69.602</p></td></tr></table>
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 26238 - Universidade Federal de Minas Gerais |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 2.700.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 2.700.000 |
+| 12 364 | 2080 20RK 0031 | Funcionamento de Instituições Federais de Ensino Superior - No Estado de Minas Gerais |  |  |  |  |  |  | 2.700.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 2.400.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 280 | 300.000 |
+| TOTAL - FISCAL | 2.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.700.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26243 - Universidade Federal do Rio Grande do Norte |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 4.930.607 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 4.930.607 |
+| 12 364 | 2080 20RK 0024 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Norte |  |  |  |  |  |  | 4.930.607 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 280 | 771.311 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 280 | 4.159.296 |
+| TOTAL - FISCAL | 4.930.607 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.930.607 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26273 - Fundação Universidade Federal do Rio Grande |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 932.132 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 932.132 |
+| 12 364 | 2080 20RK 0043 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Rio Grande do Sul |  |  |  |  |  |  | 932.132 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 281 | 532.132 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 280 | 400.000 |
+| TOTAL - FISCAL | 932.132 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 932.132 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26411 - Instituto Federal do Sudeste de Minas Gerais |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 81.800 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 363 | 2080 20RL | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica |  |  |  |  |  |  | 81.800 |
+| 12 363 | 2080 20RL 0031 | Funcionamento de Instituições Federais de Educação Profissional e Tecnológica - No Estado de Minas Gerais |  |  |  |  |  |  | 81.800 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 250 | 81.800 |
+| TOTAL - FISCAL | 81.800 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 81.800 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26441 - Universidade Federal do Oeste do Pará |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2080 | Educação de qualidade para todos | 69.602 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 364 | 2080 20RK | Funcionamento de Instituições Federais de Ensino Superior |  |  |  |  |  |  | 69.602 |
+| 12 364 | 2080 20RK 0015 | Funcionamento de Instituições Federais de Ensino Superior - No Estado do Pará |  |  |  |  |  |  | 69.602 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 250 | 1.500 |
+|  |  |  | F | 4 | 2 | 90 | 8 | 250 | 68.102 |
+| TOTAL - FISCAL | 69.602 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 69.602 |  |  |  |  |  |  |  |  |

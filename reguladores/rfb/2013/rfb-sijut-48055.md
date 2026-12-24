@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48055/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48055/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48055"
-sha256_texto: "65da96113be173d6b76856d76a36aadae8a842c2d09918d1564c2b3356171880"
+sha256_texto: "f0d9af8a6b0ce451fc98cb468ecbfb4d862a209206ef78e80251d6e5b542e489"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 49, de 21 de novembro de 2013
@@ -25,13 +25,17 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº    PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11065.724577/2013-03</p>    </td>    <td>    <p>RODRIGO    SOARES MEDEIROS</p>    </td>    <td>    <p>001.591.170-54</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11065.724577/2013-03 | RODRIGO SOARES MEDEIROS | 001.591.170-54 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 
-<table>   <tr>    <td>    <p>Nº    PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11011.001566/2004-88</p>    </td>    <td>    <p>RODRIGO    SOARES MEDEIROS</p>    </td>    <td>    <p>001.591.170-54</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11011.001566/2004-88 | RODRIGO SOARES MEDEIROS | 001.591.170-54 |
 
 JOSÉ ALEX NÓBREGA DE OLIVEIRA
 

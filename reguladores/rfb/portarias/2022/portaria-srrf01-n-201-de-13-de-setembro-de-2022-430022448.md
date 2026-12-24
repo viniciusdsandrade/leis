@@ -29,4 +29,23 @@ ANTONIO HENRIQUE LINDEMBERG BALTAZAR
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DE ATENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Converter processo eletrônico em digital</p></td>      <td rowspan="1" colspan="1"><p>8h às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discordar de compensação de ofício</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emitir GPS de débito confessado em GFIP (DCG/LDCG)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obter cópia de declaração</p></td>      <td rowspan="1" colspan="1"><p>8h às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar processo</p></td>      <td rowspan="1" colspan="1"><p>7h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar cadastro de pessoa jurídica (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>8h às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar cadastro previdenciário</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de imposto de renda (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de imposto sobre a propriedade territorial rural (ITR)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de obra (Sero)</p></td>      <td rowspan="1" colspan="1"><p>8h às 15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em DCTFWeb</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em GFIP</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do Empregador Doméstico (eSocial)</p></td>      <td rowspan="1" colspan="1"><p>8h às 15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do Simples Nacional e MEI</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos objeto de Declaração de Compensação</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar demais débitos tributários (DCTF e Autos de Infração)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar parcelamento de débitos declarados em GFIP</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar parcelamento de demais débitos</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO | HORÁRIO DE ATENDIMENTO |
+| --- | --- |
+| Converter processo eletrônico em digital | 8h às 18h |
+| Discordar de compensação de ofício | 7h30 às 18h |
+| Emitir GPS de débito confessado em GFIP (DCG/LDCG) | 7h30 às 18h |
+| Obter cópia de declaração | 8h às 18h |
+| Protocolar processo | 7h às 19h |
+| Regularizar cadastro de pessoa jurídica (CNPJ) | 8h às 18h |
+| Regularizar cadastro previdenciário | 7h30 às 18h |
+| Regularizar débitos de imposto de renda (IRPF) | 7h30 às 18h |
+| Regularizar débitos de imposto sobre a propriedade territorial rural (ITR) | 7h30 às 18h |
+| Regularizar débitos de obra (Sero) | 8h às 15h |
+| Regularizar débitos declarados em DCTFWeb | 7h30 às 15h |
+| Regularizar débitos declarados em GFIP | 7h30 às 18h |
+| Regularizar débitos do Empregador Doméstico (eSocial) | 8h às 15h |
+| Regularizar débitos do Simples Nacional e MEI | 7h30 às 15h |
+| Regularizar débitos objeto de Declaração de Compensação | 7h30 às 18h |
+| Regularizar demais débitos tributários (DCTF e Autos de Infração) | 7h30 às 18h |
+| Regularizar parcelamento de débitos declarados em GFIP | 7h30 às 18h |
+| Regularizar parcelamento de demais débitos | 7h30 às 18h |

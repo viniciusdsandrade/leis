@@ -27,11 +27,23 @@ O Diretor-Geral da Agência Nacional de Transportes Terrestres - ANTT, em exerc�
 
 I - Alteração da Tarifa Básica de Pedágio - TBP conforme quadro abaixo a partir de zero hora do dia 1º de janeiro de 2020;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/18</p></td>      <td rowspan="1" colspan="1"><p>3,61493</p></td>      <td rowspan="1" colspan="1"><p>7,22985</p></td>      <td rowspan="1" colspan="1"><p>10,84478</p></td>      <td rowspan="1" colspan="1"><p>14,45970</p></td>      <td rowspan="1" colspan="1"><p>18,07463</p></td>      <td rowspan="1" colspan="1"><p>21,68955</p></td>      <td rowspan="1" colspan="1"><p>5,42239</p></td>      <td rowspan="1" colspan="1"><p>7,22985</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>3,46271</p></td>      <td rowspan="1" colspan="1"><p>6,92543</p></td>      <td rowspan="1" colspan="1"><p>10,38814</p></td>      <td rowspan="1" colspan="1"><p>13,85086</p></td>      <td rowspan="1" colspan="1"><p>17,31357</p></td>      <td rowspan="1" colspan="1"><p>20,77628</p></td>      <td rowspan="1" colspan="1"><p>5,19407</p></td>      <td rowspan="1" colspan="1"><p>6,92543</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/18</td><td>3,61493</td><td>7,22985</td><td>10,84478</td><td>14,45970</td><td>18,07463</td><td>21,68955</td><td>5,42239</td><td>7,22985</td></tr>
+<tr><td>dez/19</td><td>3,46271</td><td>6,92543</td><td>10,38814</td><td>13,85086</td><td>17,31357</td><td>20,77628</td><td>5,19407</td><td>6,92543</td></tr>
+</table>
 
 II - Alteração da Tarifa Básica de Pedágio - TBP conforme quadro abaixo a partir de zero hora do dia 1º de janeiro de 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>3,46271</p></td>      <td rowspan="1" colspan="1"><p>6,92543</p></td>      <td rowspan="1" colspan="1"><p>10,38814</p></td>      <td rowspan="1" colspan="1"><p>13,85086</p></td>      <td rowspan="1" colspan="1"><p>17,31357</p></td>      <td rowspan="1" colspan="1"><p>20,77628</p></td>      <td rowspan="1" colspan="1"><p>5,19407</p></td>      <td rowspan="1" colspan="1"><p>6,92543</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/20</p></td>      <td rowspan="1" colspan="1"><p>3,51891</p></td>      <td rowspan="1" colspan="1"><p>7,03782</p></td>      <td rowspan="1" colspan="1"><p>10,55673</p></td>      <td rowspan="1" colspan="1"><p>14,07564</p></td>      <td rowspan="1" colspan="1"><p>17,59456</p></td>      <td rowspan="1" colspan="1"><p>21,11347</p></td>      <td rowspan="1" colspan="1"><p>5,27837</p></td>      <td rowspan="1" colspan="1"><p>7,03782</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/19</td><td>3,46271</td><td>6,92543</td><td>10,38814</td><td>13,85086</td><td>17,31357</td><td>20,77628</td><td>5,19407</td><td>6,92543</td></tr>
+<tr><td>dez/20</td><td>3,51891</td><td>7,03782</td><td>10,55673</td><td>14,07564</td><td>17,59456</td><td>21,11347</td><td>5,27837</td><td>7,03782</td></tr>
+</table>
 
 **Parágrafo único.** As disposições do Quadro Tarifário do item II estão sujeitas às alterações decorrentes da revisão tarifária com vigência a partir de 1º de janeiro de 2021.
 
@@ -39,11 +51,21 @@ II - Alteração da Tarifa Básica de Pedágio - TBP conforme quadro abaixo a pa
 
 **Art. 5º** Alterar, em consequência, com efeito econômico-financeiro a partir da data-base de reequilíbrio contratual de 1º de janeiro de 2020, as Tarifas Básicas de Pedágio reajustadas, antes do arredondamento, segundo o quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>12,33158</p></td>      <td rowspan="1" colspan="1"><p>24,66316</p></td>      <td rowspan="1" colspan="1"><p>36,99474</p></td>      <td rowspan="1" colspan="1"><p>49,32632</p></td>      <td rowspan="1" colspan="1"><p>61,65790</p></td>      <td rowspan="1" colspan="1"><p>73,98947</p></td>      <td rowspan="1" colspan="1"><p>18,49737</p></td>      <td rowspan="1" colspan="1"><p>24,66316</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/19</td><td>12,33158</td><td>24,66316</td><td>36,99474</td><td>49,32632</td><td>61,65790</td><td>73,98947</td><td>18,49737</td><td>24,66316</td></tr>
+</table>
 
 **Art. 6º** Manter, em consequência, as Tarifas Básicas de Pedágio reajustadas, após o arredondamento, segundo o Quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>12,30</p></td>      <td rowspan="1" colspan="1"><p>24,70</p></td>      <td rowspan="1" colspan="1"><p>37,00</p></td>      <td rowspan="1" colspan="1"><p>49,30</p></td>      <td rowspan="1" colspan="1"><p>61,70</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>18,50</p></td>      <td rowspan="1" colspan="1"><p>24,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/19</td><td>12,30</td><td>24,70</td><td>37,00</td><td>49,30</td><td>61,70</td><td>74,00</td><td>18,50</td><td>24,70</td></tr>
+</table>
 
 **Art. 7º** Manter, na forma da tabela anexa, a Tarifa Básica de Pedágio reajustada, para a categoria 1, após arredondamento, de R$ 12,30 (doze reais e trinta centavos).
 
@@ -59,4 +81,13 @@ TABELA DE TARIFAS
 
 Praças Retiro (P1), Capão Seco (P2), Glória (P3), Pavão (P4) e Cristal (P5)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria de Veículo</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Veículo</p></td>      <td rowspan="1" colspan="1"><p>Número de Eixos</p></td>      <td rowspan="1" colspan="1"><p>Rodagem</p></td>      <td rowspan="1" colspan="1"><p>Valores a serem Praticados (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Automóvel, caminhonete e furgão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Simples</p></td>      <td rowspan="1" colspan="1"><p>12,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Caminhão leve, ônibus, caminhão-trator e furgão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>24,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>37,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>49,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>61,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Automóvel e caminhonete com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Simples</p></td>      <td rowspan="1" colspan="1"><p>18,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Automóvel e caminhonete com reboque</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Simples</p></td>      <td rowspan="1" colspan="1"><p>24,70</p></td>     </tr>    </tbody>   </table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Valores a serem Praticados (R$) |
+| --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 12,30 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão | 2 | Dupla | 24,70 |
+| 3 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus | 3 | Dupla | 37,00 |
+| 4 | Caminhão com reboque e caminhão-trator com semi-reboque | 4 | Dupla | 49,30 |
+| 5 | Caminhão com reboque e caminhão-trator com semi-reboque | 5 | Dupla | 61,70 |
+| 6 | Caminhão com reboque e caminhão-trator com semi-reboque | 6 | Dupla | 74,00 |
+| 7 | Automóvel e caminhonete com semi-reboque | 3 | Simples | 18,50 |
+| 8 | Automóvel e caminhonete com reboque | 4 | Simples | 24,70 |

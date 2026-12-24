@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51450/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51450/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51450"
-sha256_texto: "643d0412771dcc8bf09de757bafee8e6dd3cd44998f43dffc9e23f497d47463e"
+sha256_texto: "8ffc601c40a3bd4d71be8ea6712ca347ae94779305038eea3d048e0c99782d57"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 35, de 7 de abril de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>17.472.267/0001-84</p>    </td>    <td>    <p>LOGISTICA E ESCOLTA MORAIS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>42.805.812/0001-54</p>    </td>    <td>    <p>CORUJINHAS MODA INFANTIL LTDA - ME</p>    </td>   </tr>  </table>
+| 17.472.267/0001-84 | LOGISTICA E ESCOLTA MORAIS LTDA - ME |
+| --- | --- |
+| 42.805.812/0001-54 | CORUJINHAS MODA INFANTIL LTDA - ME |

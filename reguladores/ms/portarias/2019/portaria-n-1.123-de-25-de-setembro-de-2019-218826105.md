@@ -35,7 +35,9 @@ CÓRNEA : 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 SP 21</p></td></tr><tr><td><p>II - membro: Luciene Nunes de Sousa, oftalmologista, CRM 179797.</p></td></tr></table>
+I - Nº do SNT 1 11 16 SP 21
+
+II - membro: Luciene Nunes de Sousa, oftalmologista, CRM 179797.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

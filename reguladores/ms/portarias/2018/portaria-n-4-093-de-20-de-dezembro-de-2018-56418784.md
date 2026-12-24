@@ -31,11 +31,17 @@ Considerando a alteração promovida pelos gestores municipais no cadastro dos e
 
 **Art. 1º** Fica desabilitado o Centro de Especialidades Odontológicas (CEO) a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>SUMARÉ</p></td><td><p>AMBULATORIO DE</p><p>ESPECIALIDADES</p></td><td><p>2057980</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| SP | 355240 | SUMARÉ | AMBULATORIO DE<br>ESPECIALIDADES | 2057980 | Municipal | II |
 
 **Art. 2º** Fica habilitado o Centro de Especialidades Odontológicas (CEO) a seguir descrito:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFI-CAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>SUMARÉ</p></td><td><p>CEO</p></td><td><p>7400349</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFI-CAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| SP | 355240 | SUMARÉ | CEO | 7400349 | Municipal | II |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

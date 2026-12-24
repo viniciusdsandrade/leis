@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1945/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1945"
-sha256_texto: "483092fc2a04c5e167ed17424f89cfaf2b8f59c6873f4664244ddec283f5631c"
+sha256_texto: "38a2daedbd742726ced638e3ec8288b41752c7be8d9073eaebf01485b973c1db"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 48, de 3 de maio de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 04 e 05 de maio de 
 
 DIAS Cr$ 04/05/93 19.737,18 05/05/93 19.970,56
 
-<table>      <tbody>        <tr>          <td>                           DIAS                Cr$                        04/05/93            19.737,18                        05/05/93            19.970,56          </td>        </tr>      </tbody>    </table>
+DIAS Cr$ 04/05/93 19.737,18 05/05/93 19.970,56
 
 ANTÔNIO CARLOS MONTEIRO

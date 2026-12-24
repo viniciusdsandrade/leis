@@ -51,7 +51,13 @@ Diretor de Gestão de Fundos, de Incentivos e de Atração de Investimentos
 
 ## ANEXO I — METAS GLOBAIS - AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL - EXERCÍCIO 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS GLOBAIS DE DESEMPENHO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolver ações que elevem os resultados institucionais da Sudam para a sociedade;</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprimorar os processos internos;</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampliar o aprendizado e crescimento do capital humano;</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modernizar a infraestrutura física e tecnológica;</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SOMATÓRIO PESO</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| METAS GLOBAIS DE DESEMPENHO INSTITUCIONAL | PESO |
+| --- | --- |
+| Desenvolver ações que elevem os resultados institucionais da Sudam para a sociedade; | 60 |
+| Aprimorar os processos internos; | 20 |
+| Ampliar o aprendizado e crescimento do capital humano; | 10 |
+| Modernizar a infraestrutura física e tecnológica; | 10 |
+| SOMATÓRIO PESO | 100 |
 
 ## ANEXO II — UNIDADES DE AVALIAÇÃO
 

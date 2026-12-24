@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Cód</p></td><td><p>NUP-SEI</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>CE</p></td><td><p>Horizonte</p></td><td><p>230523</p></td><td><p>7381158</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.238913/2013-51</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>10766</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Cód | NUP-SEI | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Horizonte | 230523 | 7381158 | Opção V | 82.02 | 25000.238913/2013-51 | R$ 1.500.000,00 | Municipal | 10766 |

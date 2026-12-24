@@ -45,4 +45,10 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>Nº DE EMAD 1</p></td><td><p>Nº DE EMAD 2</p></td><td><p>Nº DE EMAP</p></td><td><p>VALOR ANUAL A SER DEDUZIDO EMAD 1 R$</p></td><td><p>VALOR ANUAL A SER DEDUZIDO EMAD 2 R$</p></td><td><p>VALOR ANUAL A SER DEDUZIDO EMAP R$</p></td><td><p>VALOR DEDUZIDO (R$ ANO) TOTAL</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>GOIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>600.000,00</p></td><td><p></p></td><td><p></p></td><td><p>600.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521740</p></td><td><p>PIRES DO RIO</p></td><td></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p></p></td><td><p>408.000,00</p></td><td><p>72.000,00</p></td><td><p>480.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td></td><td><p>4</p></td><td><p>0</p></td><td><p>1</p></td><td><p>2.400.000,00</p></td><td><p></p></td><td><p>72.000,00</p></td><td><p>2.472.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>SANTA BARBARA D'OESTE</p></td><td></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>600.000,00</p></td><td><p></p></td><td><p>72.000,00</p></td><td><p>672.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>6</p></td><td><p>1</p></td><td><p>3</p></td><td><p>3.600.000,00</p></td><td><p>408.000,00</p></td><td><p>216.000,00</p></td><td><p>4.224.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | Nº DE EMAD 1 | Nº DE EMAD 2 | Nº DE EMAP | VALOR ANUAL A SER DEDUZIDO EMAD 1 R$ | VALOR ANUAL A SER DEDUZIDO EMAD 2 R$ | VALOR ANUAL A SER DEDUZIDO EMAP R$ | VALOR DEDUZIDO (R$ ANO) TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520870 | GOIÂNIA | MUNICIPAL | 1 | 0 | 0 | 600.000,00 |  |  | 600.000,00 |
+| GO | 521740 | PIRES DO RIO |  | 0 | 1 | 1 |  | 408.000,00 | 72.000,00 | 480.000,00 |
+| SE | 280030 | ARACAJU |  | 4 | 0 | 1 | 2.400.000,00 |  | 72.000,00 | 2.472.000,00 |
+| SP | 354580 | SANTA BARBARA D'OESTE |  | 1 | 0 | 1 | 600.000,00 |  | 72.000,00 | 672.000,00 |
+| TOTAL | 6 | 1 | 3 | 3.600.000,00 | 408.000,00 | 216.000,00 | 4.224.000,00 |  |  |  |

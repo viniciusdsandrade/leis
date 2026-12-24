@@ -35,4 +35,9 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Minas Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Projeto Candidato</p></td>      <td rowspan="1" colspan="1"><p>Fornecedor</p></td>      <td rowspan="1" colspan="1"><p>Cidade/ Estado</p></td>      <td rowspan="1" colspan="1"><p>Preço da empresa brasileira</p></td>      <td rowspan="1" colspan="1"><p>Preço da empresa brasileira (1EUR = 2,98543 BRL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SN-PMS-1</p></td>      <td rowspan="1" colspan="1"><p>Desenvolvimento do IPMS</p></td>      <td rowspan="1" colspan="1"><p>IHM ENGENHARIA E SISTEMAS DE AUTOMAÇÃO LTDA</p><p>CNPJ: 00.388.601/0001-13</p><p>IE: 062.946.444.00-22</p><p>Endereço: Av. Deputado Cristovam Chiaradia, 670, Buritis</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte / MG</p></td>      <td rowspan="1" colspan="1"><p>17.140.726,08 €</p></td>      <td rowspan="1" colspan="1"><p>R$ 51.172.437,86</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Minas Gerais</td></tr>
+<tr><td colspan="2">Projeto Candidato</td><td>Fornecedor</td><td>Cidade/ Estado</td><td>Preço da empresa brasileira</td><td>Preço da empresa brasileira (1EUR = 2,98543 BRL)</td></tr>
+<tr><td>SN-PMS-1</td><td>Desenvolvimento do IPMS</td><td>IHM ENGENHARIA E SISTEMAS DE AUTOMAÇÃO LTDA<br>CNPJ: 00.388.601/0001-13<br>IE: 062.946.444.00-22<br>Endereço: Av. Deputado Cristovam Chiaradia, 670, Buritis</td><td>Belo Horizonte / MG</td><td>17.140.726,08 €</td><td>R$ 51.172.437,86</td></tr>
+</table>

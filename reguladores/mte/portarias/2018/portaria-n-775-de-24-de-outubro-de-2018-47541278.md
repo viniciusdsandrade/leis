@@ -27,4 +27,7 @@ CLAUDIO SECCHIN
 
 ## ANEXO I — Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>00401</p></td><td><p>IPOINTLINE BIOPROX-C</p></td></tr><tr><td><p>00403</p></td><td><p>IPOINTLINE BIOPROX-BC</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 00401 | IPOINTLINE BIOPROX-C |
+| 00403 | IPOINTLINE BIOPROX-BC |

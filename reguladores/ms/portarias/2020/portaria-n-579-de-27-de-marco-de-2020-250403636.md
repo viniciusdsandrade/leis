@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO HABILITAÇÃO/QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO/QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>412405</p></td><td><p>PR</p></td><td><p>Santa Terezinha de Itaipu</p></td><td><p>2588129</p></td><td><p>Municipal</p></td><td><p>117714</p></td><td><p>Opção III</p></td><td><p>82.04 - HABILITAÇÃO/QUALIFICAÇÃO UPA 24h AMPLIADA - OPÇÃO III</p></td><td><p>NÃO</p></td><td><p>1.200.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO HABILITAÇÃO/QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE HABILITAÇÃO/QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 412405 | PR | Santa Terezinha de Itaipu | 2588129 | Municipal | 117714 | Opção III | 82.04 - HABILITAÇÃO/QUALIFICAÇÃO UPA 24h AMPLIADA - OPÇÃO III | NÃO | 1.200.000,00 |

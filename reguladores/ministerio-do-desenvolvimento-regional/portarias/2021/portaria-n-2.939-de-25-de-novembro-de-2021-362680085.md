@@ -43,4 +43,6 @@ ROGÉRIO MARINHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - IN MCIDADES Nº 22/2018
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>2514.5.1609/2020</p></td>      <td rowspan="1" colspan="1"><p>Prefeitura Municipal de Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>      <td rowspan="1" colspan="1"><p>Execução de obras de macro e microdrenagem na região do Túnel Verde</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | 2514.5.1609/2020 | Prefeitura Municipal de Porto Alegre | Manejo de Águas Pluviais | Execução de obras de macro e microdrenagem na região do Túnel Verde |

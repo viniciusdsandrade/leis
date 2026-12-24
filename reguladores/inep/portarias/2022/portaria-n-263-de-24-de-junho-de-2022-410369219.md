@@ -27,4 +27,6 @@ JÔFRAN LIMA ROSENO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTE APROVADOSUB JUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CO_INSCRICAO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201120210213578</p></td>      <td rowspan="1" colspan="1"><p>SUEDYLA NARA SALVADOR FERRARI MUNIZ</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CO\_INSCRICAO** | **Nome** |
+| --- | --- | --- |
+| 1 | 201120210213578 | SUEDYLA NARA SALVADOR FERRARI MUNIZ |

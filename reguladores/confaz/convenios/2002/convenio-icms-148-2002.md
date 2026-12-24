@@ -79,7 +79,19 @@ O Quadro 4 - Relação de Remessas Realizadas no Período (Saídas) - do Anexo I
 
 "QUADRO 4 - RELAÇÃO DAS REMESSAS REALIZADAS NO PERÍODO (SAÍDAS)
 
-<table><tr><td colspan="3">            <p>     QUADRO 4 - RELAÇÃO DAS REMESSAS REALIZADAS NO PERÍODO (SAÍDAS)    </p>   </td>  </tr><tr><td rowspan="2">            <p>     OPERAÇÕES DESTINADAS    </p>   </td>   <td>            <p>     QUANTIDADE    </p>   </td>   <td>            <p>     QUANTIDADE    </p>   </td>  </tr><tr><td>            <p>     DE COMBUSTÍVEL    </p>   </td>   <td>            <p>     DE GASOLINA "A"    </p>   </td>  </tr><tr><td>            <p>     AO PRÓPRIO ESTADO    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td>            <p>     TRANSFERÊNCIAS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     SAÍDAS PARA CONGÊNERES    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     OUTRAS SAÍDAS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     AO EXTERIOR    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td>            <p>     A UNIDADE FEDERADA 1    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td>            <p>     A UNIDADE FEDERADA 2    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td>            <p>     TOTAL DO PERÍODO    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">QUADRO 4 - RELAÇÃO DAS REMESSAS REALIZADAS NO PERÍODO (SAÍDAS)</td></tr>
+<tr><td rowspan="2">OPERAÇÕES DESTINADAS</td><td>QUANTIDADE</td><td>QUANTIDADE</td></tr>
+<tr><td>DE COMBUSTÍVEL</td><td>DE GASOLINA "A"</td></tr>
+<tr><td>AO PRÓPRIO ESTADO</td><td></td><td></td></tr>
+<tr><td>TRANSFERÊNCIAS</td><td></td><td></td></tr>
+<tr><td>SAÍDAS PARA CONGÊNERES</td><td></td><td></td></tr>
+<tr><td>OUTRAS SAÍDAS</td><td></td><td></td></tr>
+<tr><td>AO EXTERIOR</td><td></td><td></td></tr>
+<tr><td>A UNIDADE FEDERADA 1</td><td></td><td></td></tr>
+<tr><td>A UNIDADE FEDERADA 2</td><td></td><td></td></tr>
+<tr><td>TOTAL DO PERÍODO</td><td></td><td></td></tr>
+</table>
 
 **Cláusula quarta**
 
@@ -89,7 +101,17 @@ I - no Anexo III, no Quadro 4.2 - Operações Realizadas por Clientes do Emitent
 
 4.2 - OPERAÇÕES REALIZADAS POR CLIENTES DO EMITENTE
 
-<table><tr><td colspan="11">            <p>     4.2 - OPERAÇÕES REALIZADAS POR CLIENTES DO EMITENTE    </p>   </td>  </tr><tr><td>            <p>     CNPJ    </p>   </td>   <td>            <p>     COMBUSTÍVEL     </p>   </td>   <td>            <p>     PRO    </p>   </td>   <td colspan="3">            <p>     QUANTIDADES    </p>   </td>   <td colspan="4">            <p>     ICMS COBRADO EM FAVOR DA UF DE ORIGEM    </p>   </td>   <td>            <p>     ICMS DEVIDO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>            <p>     POR    </p>   </td>   <td rowspan="2">            <p>     TOTAL    </p>   </td>   <td rowspan="2">            <p>     PROPORCIONAL    </p>   </td>   <td>            <p>     GASOLINA    </p>   </td>   <td>            <p>     VL. UNIT.    </p>   </td>   <td>            <p>     BASE DE .    </p>   </td>   <td>            <p>     ALÍQUOTA    </p>   </td>   <td>        </td>   <td>            <p>     A UF. DE    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>            <p>     ÇÃO    </p>   </td>   <td>            <p>     "A"    </p>   </td>   <td>            <p>     MÉDIO    </p>   </td>   <td>            <p>     CÁLCULO-ST    </p>   </td>   <td>        </td>   <td>            <p>     COBRADO    </p>   </td>   <td>            <p>     DESTINO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td>            <p>          </p>   </td>   <td>        </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td colspan="9">            <p>     SOMA................................................................................................................................................    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr><tr><td colspan="9">            <p>     TOTAL DO PERÍODO......................................................................................................................    </p>   </td>   <td>            <p>          </p>   </td>   <td>            <p>          </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="11">4.2 - OPERAÇÕES REALIZADAS POR CLIENTES DO EMITENTE</td></tr>
+<tr><td>CNPJ</td><td>COMBUSTÍVEL</td><td>PRO</td><td colspan="3">QUANTIDADES</td><td colspan="4">ICMS COBRADO EM FAVOR DA UF DE ORIGEM</td><td>ICMS DEVIDO</td></tr>
+<tr><td></td><td></td><td>POR</td><td rowspan="2">TOTAL</td><td rowspan="2">PROPORCIONAL</td><td>GASOLINA</td><td>VL. UNIT.</td><td>BASE DE .</td><td>ALÍQUOTA</td><td></td><td>A UF. DE</td></tr>
+<tr><td></td><td></td><td>ÇÃO</td><td>"A"</td><td>MÉDIO</td><td>CÁLCULO-ST</td><td></td><td>COBRADO</td><td>DESTINO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="9">SOMA................................................................................................................................................</td><td></td><td></td></tr>
+<tr><td colspan="9">TOTAL DO PERÍODO......................................................................................................................</td><td></td><td></td></tr>
+</table>
 
 "
 
@@ -97,7 +119,8 @@ II - no Anexo V, no cabeçalho, campo identificador da UF de destino do AEAC, co
 
 "
 
-<table><tr><td>               <p>      PERÍODO:     </p>    </td>    <td>               <p>            </p>    </td>    <td>               <p>            </p>    </td>    <td>               <p>      UF DE ORIGEM DO AEAC:     </p>    </td>    <td>               <p>            </p>    </td>    <td>          </td>    <td>               <p>      UF DE DESTINO DO AEAC:     </p>    </td>    <td>          </td>    <td>               <p>            </p>    </td>    <td>               <p>      FLS.     </p>    </td>    <td>               <p>      /     </p>    </td>   </tr></table>
+| PERÍODO: | UF DE ORIGEM DO AEAC: | UF DE DESTINO DO AEAC: | FLS. | / |
+| --- | --- | --- | --- | --- |
 
 "
 

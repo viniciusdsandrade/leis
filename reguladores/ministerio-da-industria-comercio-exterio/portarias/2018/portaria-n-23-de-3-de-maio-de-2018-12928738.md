@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "CXIX - Resolução CAMEX nº 32, de 2 de maio de 2018, publicada no D.O.U. de 3 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3003.90.89</p></td><td><p>Outros</p></td><td><p>0%</p></td><td><p>24 toneladas</p></td><td><p>03/05/2018 a 02/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Cloridrato de Duloxetina</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3003.90.89 | Outros | 0% | 24 toneladas | 03/05/2018 a 02/05/2019 |
+|  | Ex 001 - Cloridrato de Duloxetina |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -39,7 +42,10 @@ e) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 CXX - Resolução CAMEX nº 32, de 2 de maio de 2018, publicada no D.O.U. de 3 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3003.90.89</p></td><td><p>Outros</p></td><td><p>0%</p></td><td><p>24 toneladas</p></td><td><p>03/05/2018 a 02/05/2019</p></td></tr><tr><td></td><td><p>Ex 002 - Clavulanato de Potássio</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3003.90.89 | Outros | 0% | 24 toneladas | 03/05/2018 a 02/05/2019 |
+|  | Ex 002 - Clavulanato de Potássio |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

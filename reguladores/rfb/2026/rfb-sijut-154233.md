@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154233
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154233/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154233"
-sha256_texto: "093fe2d8ba2430cb46a8e6f8c4bcba9c61bf4911735f4a8b9edfc6b3d89c3ec1"
+sha256_texto: "975ee9af2b8fc30149afb77dab1c4a0d5c3e7e3d77530181dda3a4da9d0bda44"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/MCR nº 111, de 20 de outubro de 2026
@@ -29,7 +29,15 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM MONTES CLAROS, no uso da
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>NCM</p>    </td>    <td>    <p>PRODUTO</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>REGISTRO    NO MAPA</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Estrela    do Norte</p>    </td>    <td>    <p>MG    005842.4.000001</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique armazenada</p>    </td>    <td>    <p>Estrela    do Norte Bálsamo</p>    </td>    <td>    <p>MG    005842.4.000002</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique armazenada</p>    </td>    <td>    <p>Estrela    do Norte Carvalho</p>    </td>    <td>    <p>MG    005842.4.000003</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique armazenada</p>    </td>    <td>    <p>Estrela    do Norte Jequitibá</p>    </td>    <td>    <p>MG    005842.4.000004</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique armazenada</p>    </td>    <td>    <p>Estrela    do Norte Umburana</p>    </td>    <td>    <p>MG    005842.4.000005</p>    </td>   </tr>   <tr>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>Bebida    alcoólica mista de banana a 10% v/v</p>    </td>    <td>    <p>Trem di Banana</p>    </td>    <td>    <p>MG    005842.4.000006</p>    </td>   </tr>   <tr>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>Bebida    alcoólica mista de chocolate a10% v/v</p>    </td>    <td>    <p>Trem di Chocolate</p>    </td>    <td>    <p>MG    005842.4.000007</p>    </td>   </tr>  </table>
+| NCM | PRODUTO | MARCA COMERCIAL | REGISTRO NO MAPA |
+| --- | --- | --- | --- |
+| 2208.40.00 | Cachaça de alambique | Estrela do Norte | MG 005842.4.000001 |
+| 2208.40.00 | Cachaça de alambique armazenada | Estrela do Norte Bálsamo | MG 005842.4.000002 |
+| 2208.40.00 | Cachaça de alambique armazenada | Estrela do Norte Carvalho | MG 005842.4.000003 |
+| 2208.40.00 | Cachaça de alambique armazenada | Estrela do Norte Jequitibá | MG 005842.4.000004 |
+| 2208.40.00 | Cachaça de alambique armazenada | Estrela do Norte Umburana | MG 005842.4.000005 |
+| 2208.90.00 | Bebida alcoólica mista de banana a 10% v/v | Trem di Banana | MG 005842.4.000006 |
+| 2208.90.00 | Bebida alcoólica mista de chocolate a10% v/v | Trem di Chocolate | MG 005842.4.000007 |
 
 **Art. 3º** O estabelecimento acima deverá cumprir as obrigações citadas na IN/RFB nº 1.432/2013, sob pena de suspensão ou cancelamento da inscrição.
 

@@ -153,7 +153,22 @@ SIDRACK DE OLIVEIRA CORREIA NETO
 
 Fluxo do processo administrativo de Permuta, em caso de aplicação da dispensa ou da inexigibilidade de licitação após o Chamamento Público.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Passo</p> 			</td> 			<td> 			<p>Responsável</p> 			</td> 			<td> 			<p>Atividade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Órgão ou entidade pública federal interessada</p> 			</td> 			<td> 			<p>Requer à SPU imóvel da União apto a atender suas necessidades de instalação, através do Sistema de Requerimento Eletrônico de Imóveis da União - SISREI ou aquele que o venha a substituir.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Órgão ou entidade pública federal interessada</p> 			</td> 			<td> 			<p>Caso obtenha a declaração de indisponibilidade de imóvel da União, poderá requerer à Superintendência do Patrimônio da União do respectivo Estado- SPU/UF a realização de permuta com bens de terceiros, acompanhado do devido projeto básico.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>SPU/UF</p> 			</td> 			<td> 			<p>Submete à Unidade Central da SPU lista de imóveis da União passíveis de permuta, devidamente avaliados.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>SPU/UC</p> 			</td> 			<td> 			<p>Se aprovada pelo Secretário do Patrimônio da União a lista de bens indicados pela SPU/UF, publica portaria autorizativa de alienação por permuta com a relação dos imóveis da União, nos termos do §1º do art. 5º desta IN.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>SPU/UF</p> 			</td> 			<td> 			<p>Inicia processo de Chamamento Público e submete minuta do edital a sua Consultoria Jurídica (CJU/UF).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>CJU/UF</p> 			</td> 			<td> 			<p>Analisa minuta de edital de Chamamento Público, para fins de aprovação.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>SPU/UF</p> 			</td> 			<td> 			<p>Se aprovada a minuta de Chamamento Público pela CJU/UF, publica o Aviso do Edital.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>SPU/UF/UC</p> 			</td> 			<td> 			<p>Recebe a(s) proposta(s) e caso seja configurada uma das situações de inexigibilidade ou de dispensa de licitação, convoca o órgão ou entidade pública federal interessada para apresentar a justificativa que comprove o preenchimento do devido enquadramento legal, bem como aspectos relacionados à economicidade.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>SPU/UF</p> 			</td> 			<td> 			<p>Submete à sua CJU/UF as minutas do ato de dispensa ou de inexigibilidade de licitação, juntamente com a do Contrato de Permuta, para fins de aprovação.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>CJU/UF</p> 			</td> 			<td> 			<p>Manifesta-se com relação às minutas de ato de dispensa ou de inexigibilidade e a do Contrato de Permuta.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>SPU/UF</p> 			</td> 			<td> 			<p>Caso obtenha aprovação da CJU/UF, o Superintendente do Patrimônio da União assina o ato declaratório de dispensa ou de inexigibilidade de licitação e solicita a sua ratificação ao Secretário do Patrimônio da União, nos termos do art. 26 da Lei nº 8.666, de 1993.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>SPU/UC</p> 			</td> 			<td> 			<p>O Secretário do Patrimônio da União assina o ato de ratificação da dispensa ou da inexigibilidade e publica extrato no Diário Oficial da União.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>SPU/UF/UC</p> 			</td> 			<td> 			<p>Celebra Contrato de Permuta, observada a competência estabelecida no inciso IX do art. 2º da Portaria SPU nº 200, de 29 de junho de 2010.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>SPU/UF</p> 			</td> 			<td> 			<p>Promove os procedimentos inerentes à incorporação e destinação do imóvel de terceiro permutado, uma vez preenchidos os requisitos legais.</p> 			</td> 		</tr> 	</tbody> </table>
+| Passo | Responsável | Atividade |
+| --- | --- | --- |
+| 1 | Órgão ou entidade pública federal interessada | Requer à SPU imóvel da União apto a atender suas necessidades de instalação, através do Sistema de Requerimento Eletrônico de Imóveis da União - SISREI ou aquele que o venha a substituir. |
+| 2 | Órgão ou entidade pública federal interessada | Caso obtenha a declaração de indisponibilidade de imóvel da União, poderá requerer à Superintendência do Patrimônio da União do respectivo Estado- SPU/UF a realização de permuta com bens de terceiros, acompanhado do devido projeto básico. |
+| 3 | SPU/UF | Submete à Unidade Central da SPU lista de imóveis da União passíveis de permuta, devidamente avaliados. |
+| 4 | SPU/UC | Se aprovada pelo Secretário do Patrimônio da União a lista de bens indicados pela SPU/UF, publica portaria autorizativa de alienação por permuta com a relação dos imóveis da União, nos termos do §1º do art. 5º desta IN. |
+| 5 | SPU/UF | Inicia processo de Chamamento Público e submete minuta do edital a sua Consultoria Jurídica (CJU/UF). |
+| 6 | CJU/UF | Analisa minuta de edital de Chamamento Público, para fins de aprovação. |
+| 7 | SPU/UF | Se aprovada a minuta de Chamamento Público pela CJU/UF, publica o Aviso do Edital. |
+| 8 | SPU/UF/UC | Recebe a(s) proposta(s) e caso seja configurada uma das situações de inexigibilidade ou de dispensa de licitação, convoca o órgão ou entidade pública federal interessada para apresentar a justificativa que comprove o preenchimento do devido enquadramento legal, bem como aspectos relacionados à economicidade. |
+| 9 | SPU/UF | Submete à sua CJU/UF as minutas do ato de dispensa ou de inexigibilidade de licitação, juntamente com a do Contrato de Permuta, para fins de aprovação. |
+| 10 | CJU/UF | Manifesta-se com relação às minutas de ato de dispensa ou de inexigibilidade e a do Contrato de Permuta. |
+| 11 | SPU/UF | Caso obtenha aprovação da CJU/UF, o Superintendente do Patrimônio da União assina o ato declaratório de dispensa ou de inexigibilidade de licitação e solicita a sua ratificação ao Secretário do Patrimônio da União, nos termos do art. 26 da Lei nº 8.666, de 1993. |
+| 12 | SPU/UC | O Secretário do Patrimônio da União assina o ato de ratificação da dispensa ou da inexigibilidade e publica extrato no Diário Oficial da União. |
+| 13 | SPU/UF/UC | Celebra Contrato de Permuta, observada a competência estabelecida no inciso IX do art. 2º da Portaria SPU nº 200, de 29 de junho de 2010. |
+| 14 | SPU/UF | Promove os procedimentos inerentes à incorporação e destinação do imóvel de terceiro permutado, uma vez preenchidos os requisitos legais. |
 
 ## ANEXO II — EDITAL DE CHAMAMENTO PÚBLICO PARA MANIFESTAÇÃO DE INTERESSE
 
@@ -237,13 +252,21 @@ EDITAL DE CHAMAMENTO SPU/MP noXX/20XX
 
 ## Anexo I — IMÓVEIS DE PROPRIEDADE DA UNIÃO DISPONÍVEIS PARA PERMUTA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Item</p> 			</td> 			<td> 			<p>Localidade</p> 			</td> 			<td> 			<p>Endereço</p> 			</td> 			<td> 			<p>Área do Terreno</p>  			<p>(m²)</p> 			</td> 			<td> 			<p>Área Construída (m²)</p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 			<td> 			<p>Valor de Avaliação</p>  			<p>(R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>...</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Item | Localidade | Endereço | Área do Terreno<br>(m²) | Área Construída (m²) | Descrição | Valor de Avaliação<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 3 |  |  |  |  |  |  |
+| ... |  |  |  |  |  |  |
 
 EDITAL DE CHAMAMENTO SPU/MP noXX/20XX
 
 ## Anexo II — ESPECIFICAÇÕES EXIGIDAS PARA IMÓVEIS DE TERCEIROS OFERTADOS À PERMUTA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ITENS</p> 			</td> 			<td> 			<p>DESCRIÇÃO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Especificações Mínimas Exigidas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Especificações Adicionais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+|  | ITENS | DESCRIÇÃO | QUANTIDADE |
+| --- | --- | --- | --- |
+| Especificações Mínimas Exigidas |  |  |  |
+| Especificações Adicionais |  |  |  |
 
 EDITAL DE CHAMAMENTO SPU/MP noXX/20XX
 
@@ -251,7 +274,21 @@ EDITAL DE CHAMAMENTO SPU/MP noXX/20XX
 
 DE IMÓVEL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Nome(s) do(s) Proprietário(s) Interessado(s)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Documento(s) de Identidade do(s) Proprietário(s)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>CPF / CNPJ do(s) Proprietário(s)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Nome(s) do(s) Representante(s) (se for o caso)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Documento(s) de Identidade do(s) Representante(s) (se for o caso)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>CPF / CNPJ do(s) Representante(s)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Telefone(s) para Contato(s)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Imóvel da União constante do Anexo I cuja permuta repousa o interesse (permitido indicar mais de um imóvel para composição de valor)</p> 			</td> 			<td> 			<p>ITEM Nº: X</p>  			<p>ITEM Nº: Y</p>  			<p>ITEM Nº: Z</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Especificações Físicas do(s) Imóvel(is) Ofertado(s):Descrição e Quantidade</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Projeto Básico</p> 			</td> 			<td> 			<p>Oferecido</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Especificações Mínimas Exigidas</p>  			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Especificações Adicionais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Número da Matrícula e Indicação do Respectivo Cartório de Registro do Imóvel</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Valor do Imóvel Particular para Permuta</p> 			</td> 			<td> 			<p>R$ ___________</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Nome(s) do(s) Proprietário(s) Interessado(s) |  |
+| --- | --- | --- |
+| 2 | Documento(s) de Identidade do(s) Proprietário(s) |  |
+| 3 | CPF / CNPJ do(s) Proprietário(s) |  |
+| 4 | Nome(s) do(s) Representante(s) (se for o caso) |  |
+| 5 | Documento(s) de Identidade do(s) Representante(s) (se for o caso) |  |
+| 6 | CPF / CNPJ do(s) Representante(s) |  |
+| 7 | Telefone(s) para Contato(s) |  |
+| 8 | Imóvel da União constante do Anexo I cuja permuta repousa o interesse (permitido indicar mais de um imóvel para composição de valor) | ITEM Nº: X<br>ITEM Nº: Y<br>ITEM Nº: Z |
+| 9 | Especificações Físicas do(s) Imóvel(is) Ofertado(s):Descrição e Quantidade |  |
+|  | Projeto Básico | Oferecido |
+| Especificações Mínimas Exigidas |  |  |
+| Especificações Adicionais |  |  |
+| 10 | Número da Matrícula e Indicação do Respectivo Cartório de Registro do Imóvel |  |
+| 11 | Valor do Imóvel Particular para Permuta | R$ \_\_\_\_\_\_\_\_\_\_\_ |
 
 (Local) , (dia) de (mês) de (ano) .
 

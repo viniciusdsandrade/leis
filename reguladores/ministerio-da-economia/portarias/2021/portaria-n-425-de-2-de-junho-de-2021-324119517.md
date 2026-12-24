@@ -27,25 +27,16 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >Art. 1º Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos de informática, abaixo listados, da empresa IITA INDÚSTRIA DE IMPRESSORAS TECNOLÓGICA LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&amp;D conforme dispõe o art. 5º do Decreto n° 6.008, de 2006.</p>
   <p class="dou-paragraph" ></p>
   <p class="dou-paragraph" ></p>
-  <table class="dou-table" >
-   <tbody>
-    <tr></tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >DESCRIÇÃO DO PRODUTO / CÓDIGO SUFRAMA / NCM</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >DOCUMENTO APROBATÓRIO</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >IMPRESSORA DE TRANSFERÊNCIA TÉRMICA / 0312 / 84716022</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >Resolução nº 40, de 17 de março de 2009</p></td>
-    </tr>
-   </tbody>
-  </table>
+
+| DESCRIÇÃO DO PRODUTO / CÓDIGO SUFRAMA / NCM | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| IMPRESSORA DE TRANSFERÊNCIA TÉRMICA / 0312 / 84716022 | Resolução nº 40, de 17 de março de 2009 |
+
   <p class="dou-paragraph" >Art. 2º A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.</p>
   <p class="dou-paragraph" >Art. 3º Esta Portaria entra em vigor na data de sua publicação.</p>
   <p class="assina">ALGACIR ANTONIO POLSIN</p>
  </body>
 </html></div>
 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
 
 &#32;&#32;&#32;&#32;&#32;&#32;

@@ -25,7 +25,24 @@ A DIRETORIA DE DESENVOLVIMENTO SETORIAL, no uso da competência que lhe confere 
 
 Anexo - Relatório de Divulgação de Resultados
 
-<table><tr></tr><tr><td><p>DIRETORIA: Diretoria de Desenvolvimento Setorial</p></td></tr><tr><td><p>PERÍODO DO TELETRABALHO:</p></td><td><p>02/01/2020 a 31/03/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMINISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>02/2019</p></td><td><p>COIME/GEEIQ</p></td><td><p>3</p></td><td><p>110%</p></td></tr><tr><td><p>01/2019</p></td><td><p>COAEP/GEEIQ</p></td><td><p>1*</p></td><td><p>101%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COAIM/GEIRS</p></td><td><p>7</p></td><td><p>149%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COARE/GEIRS</p></td><td><p>2</p></td><td><p>144%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COGED/GEIRS</p></td><td><p>2</p></td><td><p>165%</p></td></tr><tr><td><p>01/2018</p></td><td><p>NÚCLEOS</p></td><td><p>19</p></td><td><p>174%</p></td></tr><tr><td><p>01/2019</p></td><td><p>COAED/GEIRS</p></td><td><p>2</p></td><td><p>125%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COREP/GASNT</p></td><td><p>2</p></td><td><p>140%</p></td></tr><tr><td><p>02/2018</p></td><td><p>COCTT/GASNT</p></td><td><p>1</p></td><td><p>119%</p></td></tr><tr><td><p>01/2019</p></td><td><p>ASSNT/DIRAD-DIDES</p></td><td><p>1</p></td><td><p>102%</p></td></tr><tr><td><p>03/2019</p></td><td><p>CODAD/GEPIN</p></td><td><p>2</p></td><td><p>144%</p></td></tr><tr><td><p>05/2019</p></td><td><p>GEPIN</p></td><td><p>1</p></td><td><p>227%</p></td></tr><tr><td><p>03/2019</p></td><td><p>COEST/GEPIN</p></td><td><p>2</p></td><td><p>103%</p></td></tr><tr><td><p>04/2019</p></td><td><p>COINE/GEPIN</p></td><td><p>3</p></td><td><p>104%</p></td></tr></table>
+| DIRETORIA: Diretoria de Desenvolvimento Setorial |  |  |  |
+| --- | --- | --- | --- |
+| PERÍODO DO TELETRABALHO: | 02/01/2020 a 31/03/2020 |  |  |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMINISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 02/2019 | COIME/GEEIQ | 3 | 110% |
+| 01/2019 | COAEP/GEEIQ | 1\* | 101% |
+| 01/2018 | COAIM/GEIRS | 7 | 149% |
+| 01/2018 | COARE/GEIRS | 2 | 144% |
+| 01/2018 | COGED/GEIRS | 2 | 165% |
+| 01/2018 | NÚCLEOS | 19 | 174% |
+| 01/2019 | COAED/GEIRS | 2 | 125% |
+| 01/2018 | COREP/GASNT | 2 | 140% |
+| 02/2018 | COCTT/GASNT | 1 | 119% |
+| 01/2019 | ASSNT/DIRAD-DIDES | 1 | 102% |
+| 03/2019 | CODAD/GEPIN | 2 | 144% |
+| 05/2019 | GEPIN | 1 | 227% |
+| 03/2019 | COEST/GEPIN | 2 | 103% |
+| 04/2019 | COINE/GEPIN | 3 | 104% |
 
 (\*) Servidor em teletrabalho a partir de março/2020.
 

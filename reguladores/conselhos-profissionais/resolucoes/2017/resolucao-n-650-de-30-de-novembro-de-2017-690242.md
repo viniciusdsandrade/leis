@@ -23,7 +23,18 @@ CONSIDERANDO os termos do artigo 6º, § 1º, da Lei Federal nº 12.514, de 28 d
 
 **Art. 1º** - Divulgar os valores de suas anuidades conforme a tabela abaixo, para aplicabilidade e cobrança das pessoas físicas e jurídicas consoante ao disposto no artigo 22 da Lei Federal nº 3.820/60:
 
-<table><tr></tr><tr><td><p>Pessoa</p></td><td><p>Capital Social (R$)</p></td><td><p>Valor da Anuidade (R$)</p></td></tr><tr><td><p>Física Nível Superior</p></td><td><p>-</p></td><td><p>522,19 </p></td></tr><tr><td><p>Física Nível Médio</p></td><td><p>-</p></td><td><p>261,09 </p></td></tr><tr><td><p>Recém Inscrito (1ª Inscrição)</p></td><td><p>-</p></td><td><p> 50% dos respectivos valores para nível superior e para nível médio </p></td></tr><tr><td><p>Jurídica</p></td><td><p>Até 50.000,00</p></td><td><p>725,28 </p></td></tr><tr><td></td><td><p>Acima de 50.000,00 até 200.000,00</p></td><td><p>1.450,59 </p></td></tr><tr><td></td><td><p>Acima de 200.000,00 até 500.000,00</p></td><td><p>2.175,87 </p></td></tr><tr><td></td><td><p>Acima de 500.000,00 até 1.000.000,00</p></td><td><p>2.901,15 </p></td></tr><tr><td></td><td><p>Acima de 1.000.000,00 até 2.000.000,00</p></td><td><p>3.626,47 </p></td></tr><tr><td></td><td><p>Acima de 2.000.000,00 até 10.000.000,00</p></td><td><p>4.351,75 </p></td></tr><tr><td></td><td><p>Acima de 10.000.000,00</p></td><td><p>5.802,32 </p></td></tr></table>
+| Pessoa | Capital Social (R$) | Valor da Anuidade (R$) |
+| --- | --- | --- |
+| Física Nível Superior | - | 522,19 |
+| Física Nível Médio | - | 261,09 |
+| Recém Inscrito (1ª Inscrição) | - | 50% dos respectivos valores para nível superior e para nível médio |
+| Jurídica | Até 50.000,00 | 725,28 |
+|  | Acima de 50.000,00 até 200.000,00 | 1.450,59 |
+|  | Acima de 200.000,00 até 500.000,00 | 2.175,87 |
+|  | Acima de 500.000,00 até 1.000.000,00 | 2.901,15 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | 3.626,47 |
+|  | Acima de 2.000.000,00 até 10.000.000,00 | 4.351,75 |
+|  | Acima de 10.000.000,00 | 5.802,32 |
 
 **Art. 2º** - O pagamento da anuidade será efetuado ao Conselho Regional de Farmácia da respectiva jurisdição, até o dia 31 de março de cada exercício, com desconto de 15% (quinze por cento) se efetivado até 31 de janeiro, de 10% (dez por cento) se efetivado até 28 de fevereiro, ressalvado o ano bissexto (29 de fevereiro), ou em 6 (seis) parcelas sem desconto, vencendo-se a primeira em 31 de janeiro.
 

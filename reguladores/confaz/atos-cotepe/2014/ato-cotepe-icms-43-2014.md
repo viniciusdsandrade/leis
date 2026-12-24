@@ -25,7 +25,8 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária – CONF
 
 **Art. 1º** O Anexo Único do Ato COTEPE/ICMS 44/13, de 30 de setembro de 2013, no item relativo ao Estado de Roraima, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>RR</p> </td> <td> <p>Gasolina de Aviação</p> </td> <td> <p>A responsável por substituição tributária é a Distribuidora</p> </td> </tr></tbody></table>
+| RR | Gasolina de Aviação | A responsável por substituição tributária é a Distribuidora |
+| --- | --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

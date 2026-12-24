@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Paulistana</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>306</p></td>      <td rowspan="1" colspan="1"><p>24/06/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036707/2024-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Caicó</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>1103</p></td>      <td rowspan="1" colspan="1"><p>13/06/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036347/2024-13</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PI | Paulistana | Estiagem - 1.4.1.1.0 | 306 | 24/06/2024 | 59051.036707/2024-87 |
+| RN | Caicó | Estiagem - 1.4.1.1.0 | 1103 | 13/06/2024 | 59051.036347/2024-13 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

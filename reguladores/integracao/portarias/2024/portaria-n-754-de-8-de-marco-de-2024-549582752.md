@@ -105,7 +105,9 @@ ATESTADO DE CAPACIDADE TÉCNICA Nº \_\_/20\_\_
 
 Declaramos, para os devidos fins, e a quem possa interessar, que a empresa (ou pessoa física) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, inscrita no CNPJ/MF sob o nº \_\_.\_\_\_.\_\_\_/\_\_\_\_-\_\_, (ou CPF) sediada na \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Cep: \_\_.\_\_\_-\_\_\_, Cidade/Estado, prestou os serviços \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ao Ministério da Integração e do Desenvolvimento Regional - MIDR, no período de \_\_/\_\_/\_\_ à \_\_/\_\_/\_\_, conforme quantidades e valores especificados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | Quantidade | Valor |
+| --- | --- | --- |
+| Total |  |  |
 
 Declaramos ainda que a referida Empresa exerceu satisfatoriamente os serviços contratados no período de execução contratual, cabendo fazer as seguintes ressalvas apontadas pela área técnica:
 
@@ -129,7 +131,9 @@ TESTADO DE CAPACIDADE TÉCNICA nº \_\_/20\_\_
 
 Declaramos, para os devidos fins, e a quem possa interessar, que a empresa (ou pessoa física) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, inscrita no CNPJ/MF sob o nº \_\_.\_\_\_.\_\_\_/\_\_\_\_-\_\_, (ou CPF) sediada na \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Cep: \_\_.\_\_\_-\_\_\_, Cidade/Estado, prestou os serviços \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ao Ministério da Integração e do Desenvolvimento Regional - MIDR, no período de \_\_/\_\_/\_\_ à \_\_/\_\_/\_\_, conforme quantidades e valores especificados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Qt. De postos</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | Qt. De postos | Valor |
+| --- | --- | --- |
+| Total |  |  |
 
 Declaramos, ainda, que a referida empresa prestou os serviços contratados de forma satisfatória, atendendo as necessidades da Administração, nada havendo em nossos arquivos que possa desabonar a sua conduta e de seus profissionais, nos termos da Lei nº 14.133.
 
@@ -171,7 +175,7 @@ b) .............................................................................
 
 c) ..............................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Explicativa: Utilizar o subitem acima em caso de ressalvas. Devendo ser excluído o parágrafo anterior.</p></td>     </tr>    </tbody>   </table>
+Nota Explicativa: Utilizar o subitem acima em caso de ressalvas. Devendo ser excluído o parágrafo anterior.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

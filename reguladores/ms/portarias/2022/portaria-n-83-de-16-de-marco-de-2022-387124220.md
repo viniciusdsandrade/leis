@@ -43,4 +43,6 @@ MAIRA BATISTA BOTELHO
 
 Rondônia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/RO</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 071/2022</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho/RO</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>NATIVIDA - Núcleo de Atendimento em Triagem Neonatal LTDA, CNES: 2807203</p></td>      <td rowspan="1" colspan="1"><p>3.042</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/RO | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 071/2022 | Porto Velho/RO | Estadual | NATIVIDA - Núcleo de Atendimento em Triagem Neonatal LTDA, CNES: 2807203 | 3.042 |

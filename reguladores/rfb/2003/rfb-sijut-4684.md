@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4684/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4684/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4684"
-sha256_texto: "4b13a968848270f6929d5e15ef9ceff535030580d5ed976f1ecfc04842d80520"
+sha256_texto: "10ad295b5a2886d0608e6cd78f9fa15da40e5d85fd1f296a85b64cc2dfba70bf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 42, de 15 de agosto de 2003
@@ -35,4 +35,7 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA I INDÚSTRIA E COMÉRCIO REI LTDA TÊ VERMELHO 06/08/2003 I INDÚSTRIA E COMÉRCIO REI LTDA TÊ AZUL 06/08/2003
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>     </td>    <td>    <p>EMPRESA FABRICANTE</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>     <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p> I</p>    </td>     <td>    <p>INDÚSTRIA E COMÉRCIO    REI LTDA</p>    </td>    <td>    <p>TÊ VERMELHO</p>    </td>    <td>    <p>06/08/2003</p>     </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>INDÚSTRIA E COMÉRCIO    REI LTDA</p>     </td>    <td>    <p>TÊ AZUL</p>    </td>    <td>    <p>06/08/2003</p>    </td>    </tr>   </tbody></table>
+| CLASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | INDÚSTRIA E COMÉRCIO REI LTDA | TÊ VERMELHO | 06/08/2003 |
+| I | INDÚSTRIA E COMÉRCIO REI LTDA | TÊ AZUL | 06/08/2003 |

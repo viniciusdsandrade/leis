@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45356/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45356/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45356"
-sha256_texto: "c265428c3cfbdf0305f3702d6a094a3473a02e3fe7e9818137b58e7c37fc459e"
+sha256_texto: "5a4c427b6adfa48b0aa8715c8f2a8bb2fbd091232526904b6e98a83715e34957"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 39, de 29 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Nulidade da empresa abaixo relacionada, em razão de vício no ato cadastral.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>07.749.924/0001-34</p>    </td>    <td>    <p>S&amp;S CONSULTORIA E ADMINISTRADORA DE IMÓVEIS LTDA</p>    </td>    <td>    <p>10580.731.551/2012- 31</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.749.924/0001-34 | S&amp;S CONSULTORIA E ADMINISTRADORA DE IMÓVEIS LTDA | 10580.731.551/2012- 31 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

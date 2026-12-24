@@ -39,4 +39,26 @@ Rodrigo Sergio Dias
 
 Municípios selecionados conforme Portarias Funasa nº 55/2017 e 61/2017, publicadas pela Superintendência Estadual do Rio Grande do Sul.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Nota Geral</p></td></tr><tr><td><p>1</p></td><td><p>Amaral ferrador</p></td><td><p>2,5590</p></td></tr><tr><td><p>2</p></td><td><p>Barra do Rio Azul</p></td><td><p>2,5956</p></td></tr><tr><td><p>3</p></td><td><p>Caiçara</p></td><td><p>2,7020</p></td></tr><tr><td><p>4</p></td><td><p>Candioa Godoi</p></td><td><p>2,0082</p></td></tr><tr><td><p>5</p></td><td><p>Capão do Cipó</p></td><td><p>2,4819</p></td></tr><tr><td><p>6</p></td><td><p>Engenho Velho</p></td><td><p>2,0880</p></td></tr><tr><td><p>7</p></td><td><p>Erval Seco</p></td><td><p>2,8299</p></td></tr><tr><td><p>8</p></td><td><p>Gramado dos Loureiros</p></td><td><p>2,7631</p></td></tr><tr><td><p>9</p></td><td><p>Itaqui</p></td><td><p>2,0282</p></td></tr><tr><td><p>10</p></td><td><p>Ivoti</p></td><td><p>2,4683</p></td></tr><tr><td><p>11</p></td><td><p>Lindolfo Collor</p></td><td><p>1,7076</p></td></tr><tr><td><p>12</p></td><td><p>Pedro Osório</p></td><td><p>2,6519</p></td></tr><tr><td><p>13</p></td><td><p>Quinze de Novembro</p></td><td><p>1,2957</p></td></tr><tr><td><p>14</p></td><td><p>Salto do Jacui</p></td><td><p>2,9187</p></td></tr><tr><td><p>15</p></td><td><p>Tavares</p></td><td><p>2,1456</p></td></tr><tr><td><p>16</p></td><td><p>Três Palmeiras</p></td><td><p>3,0860</p></td></tr><tr><td><p>17</p></td><td><p>Trindade do Sul</p></td><td><p>2,7137</p></td></tr><tr><td><p>18</p></td><td><p>Tuparendi</p></td><td><p>2,4780</p></td></tr><tr><td><p>19</p></td><td><p>Turuçu</p></td><td><p>2,1223</p></td></tr><tr><td><p>20</p></td><td><p>Ubiretama</p></td><td><p>2,3067</p></td></tr><tr><td><p>21</p></td><td><p>Vanini</p></td><td><p>3,0056</p></td></tr></table>
+| UF | Município | Nota Geral |
+| --- | --- | --- |
+| 1 | Amaral ferrador | 2,5590 |
+| 2 | Barra do Rio Azul | 2,5956 |
+| 3 | Caiçara | 2,7020 |
+| 4 | Candioa Godoi | 2,0082 |
+| 5 | Capão do Cipó | 2,4819 |
+| 6 | Engenho Velho | 2,0880 |
+| 7 | Erval Seco | 2,8299 |
+| 8 | Gramado dos Loureiros | 2,7631 |
+| 9 | Itaqui | 2,0282 |
+| 10 | Ivoti | 2,4683 |
+| 11 | Lindolfo Collor | 1,7076 |
+| 12 | Pedro Osório | 2,6519 |
+| 13 | Quinze de Novembro | 1,2957 |
+| 14 | Salto do Jacui | 2,9187 |
+| 15 | Tavares | 2,1456 |
+| 16 | Três Palmeiras | 3,0860 |
+| 17 | Trindade do Sul | 2,7137 |
+| 18 | Tuparendi | 2,4780 |
+| 19 | Turuçu | 2,1223 |
+| 20 | Ubiretama | 2,3067 |
+| 21 | Vanini | 3,0056 |

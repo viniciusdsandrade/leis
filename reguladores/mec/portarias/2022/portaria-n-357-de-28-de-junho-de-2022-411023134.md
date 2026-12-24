@@ -25,7 +25,9 @@ O PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO (FNDE), no uso d
 
 **Art. 2º** Em cumprimento ao item 7.12 do Edital de Convocação nº 01/2021 - CGPLI, o FNDE torna público que está INVALIDADA a inscrição da obra listada abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DA OBRA INVALIDADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1416P230401000000</p></td>     </tr>    </tbody>   </table>
+CÓDIGO DA OBRA INVALIDADA
+
+1416P230401000000
 
 **Art.3º** Os responsáveis pela obra poderão recorrer da decisão, via Plataforma PNLD Digital, no prazo de 5 dias úteis.
 

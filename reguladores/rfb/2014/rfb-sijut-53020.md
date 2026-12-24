@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53020/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53020/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53020"
-sha256_texto: "a67c972ff4e8ca8674298a7c3bda3ad5bfa47002d4aeb661ec1ece54b086f830"
+sha256_texto: "bc5b884cecca31a3c0a7db5abb4eec20f49baafaaeb9ef15526c062cb9cbd5b1"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CTA nº 71, de 4 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, usando da competência que 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas nos incisos I e II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados em relação aos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, e falta de fornecimento de dados obrigatórios, indiciários do faturamento, as pessoas jurídicas abaixo listadas, com efeitos a partir de 1º de julho de 2014, conforme os fatos relatados e propostas exaradas nos respectivos processos administrativos.
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>NOME</p>  							</td>  							<td>  								<p>Nº  								DO PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>77.152.205/0001-17  								  								</p>  							</td>  							<td>  								<p>INDÚSTRIA  								METALURGICA DANI LTDA - EP</p>  							</td>  							<td>  								<p>18042-721457/2013-53</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>82.359.381/0001-64</p>  							</td>  							<td>  								<p>INDUSTRIA  								DE MOVEIS DITTMANN LTDA - ME</p>  							</td>  							<td>  								<p>18042-721429/2013-36</p>  							</td>  						</tr>  					</table>
+| CNPJ | NOME | Nº DO PROCESSO |
+| --- | --- | --- |
+| 77.152.205/0001-17 | INDÚSTRIA METALURGICA DANI LTDA - EP | 18042-721457/2013-53 |
+| 82.359.381/0001-64 | INDUSTRIA DE MOVEIS DITTMANN LTDA - ME | 18042-721429/2013-36 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

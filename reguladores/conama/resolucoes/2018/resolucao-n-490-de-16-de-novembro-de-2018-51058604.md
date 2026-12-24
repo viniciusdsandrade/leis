@@ -257,7 +257,13 @@ Tabela 1 - Limites máximos de emissão de poluentes para veículos pesados de u
 
 P8
 
-<table><tr></tr><tr><td><p>Ciclo</p></td><td><p>CO</p><p>(mg/kWh)</p></td><td><p>THC(¹)</p><p>(mg/kWh)</p></td><td><p>NMHC(²) (mg/kWh)</p></td><td><p>CH4(²)</p><p>(mg/kWh)</p></td><td><p>NOx</p><p>(mg/kWh)</p></td><td><p>NH3(³)</p><p>ppm</p></td><td><p>MP</p><p>Massa</p><p>(mg/kWh)</p></td><td><p>NP</p><p>Número #/kWh</p></td></tr><tr><td><p>WHSC (¹)</p></td><td><p>1.500</p></td><td><p>130</p></td><td><p>-</p></td><td><p>-</p></td><td><p>400</p></td><td><p>10</p></td><td><p>10</p></td><td><p>8,0 x 10¹¹</p></td></tr><tr><td><p>WHTC(¹)</p></td><td><p>4.000</p></td><td><p>160</p></td><td><p>-</p></td><td><p>-</p></td><td><p>460</p></td><td><p>10</p></td><td><p>10</p></td><td><p>6,0 x 10¹¹</p></td></tr><tr><td><p>WHTC(¹)</p></td><td><p>4.000</p></td><td><p>-</p></td><td><p>160</p></td><td><p>500</p></td><td><p>460</p></td><td><p>10</p></td><td><p>10</p></td><td><p>-</p></td></tr><tr><td><p>OCE</p><p>(WNTE)(¹)</p></td><td><p>2.000</p></td><td><p>220</p></td><td><p>-</p></td><td><p>-</p></td><td><p>600</p></td><td><p>-</p></td><td><p>16</p></td><td><p>-</p></td></tr><tr><td><p>CR/ISC</p></td><td><p>6.000</p></td><td><p>240</p></td><td><p>240</p></td><td><p>750</p></td><td><p>690</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Ciclo | CO<br>(mg/kWh) | THC(¹)<br>(mg/kWh) | NMHC(²) (mg/kWh) | CH4(²)<br>(mg/kWh) | NOx<br>(mg/kWh) | NH3(³)<br>ppm | MP<br>Massa<br>(mg/kWh) | NP<br>Número #/kWh |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| WHSC (¹) | 1.500 | 130 | - | - | 400 | 10 | 10 | 8,0 x 10¹¹ |
+| WHTC(¹) | 4.000 | 160 | - | - | 460 | 10 | 10 | 6,0 x 10¹¹ |
+| WHTC(¹) | 4.000 | - | 160 | 500 | 460 | 10 | 10 | - |
+| OCE<br>(WNTE)(¹) | 2.000 | 220 | - | - | 600 | - | 16 | - |
+| CR/ISC | 6.000 | 240 | 240 | 750 | 690 | - | - | - |
 
 (1) Aplicável a motores de ignição por compressão
 
@@ -267,7 +273,9 @@ P8
 
 Tabela 2 - Fatores multiplicativos de Deterioração Tabelados para veículos pesados de uso rodoviário, da Fase PROCONVE P8
 
-<table><tr></tr><tr><td><p>Ciclo</p></td><td><p>CO</p></td><td><p>THC(¹)</p></td><td><p>NMHC(²)</p></td><td><p>CH4(²)</p></td><td><p>NOx</p></td><td><p>NH?</p></td><td><p>MP</p><p>(massa)</p></td><td><p>NP</p><p>(número)</p></td></tr><tr><td><p>WHSC / WHTC</p></td><td><p>1,3</p></td><td><p>1,3</p></td><td><p>1,4</p></td><td><p>1,4</p></td><td><p>1,15</p></td><td><p>1,0</p></td><td><p>1,05</p></td><td><p>1,0</p></td></tr></table>
+| Ciclo | CO | THC(¹) | NMHC(²) | CH4(²) | NOx | NH? | MP<br>(massa) | NP<br>(número) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| WHSC / WHTC | 1,3 | 1,3 | 1,4 | 1,4 | 1,15 | 1,0 | 1,05 | 1,0 |
 
 (1) Aplicável a motores de ignição por compressão
 
@@ -275,7 +283,11 @@ Tabela 2 - Fatores multiplicativos de Deterioração Tabelados para veículos pe
 
 Tabela 3 - Limites OBD para veículos pesados de uso rodoviário, da Fase PROCONVE P8
 
-<table><tr></tr><tr><td></td><td><p>IUPRs(¹)</p></td><td><p>MP</p></td><td><p>NOx</p></td><td><p>CDmin do reagente para (²)</p><p>(NOx)</p></td><td><p>Diferença de consumo de reagente(³)</p></td><td><p>Mau funcionamento dos injetores de combustível</p></td></tr><tr><td><p>Unidade</p></td><td></td><td><p>mg/kWh</p></td><td><p>mg/kWh</p></td><td><p>mg/kWh</p></td><td><p>%</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Aprovação do agente homologador</p></td></tr><tr><td><p>A partir do início da Fase PROCONVE P8 para todos os veículos pesados</p></td><td><p>³ 0,1</p></td><td><p>25</p></td><td><p>1.200</p></td><td><p>460</p></td><td><p>50</p></td><td><p>Controlar</p></td></tr></table>
+|  | IUPRs(¹) | MP | NOx | CDmin do reagente para (²)<br>(NOx) | Diferença de consumo de reagente(³) | Mau funcionamento dos injetores de combustível |
+| --- | --- | --- | --- | --- | --- | --- |
+| Unidade |  | mg/kWh | mg/kWh | mg/kWh | % |  |
+|  |  |  |  |  |  | Aprovação do agente homologador |
+| A partir do início da Fase PROCONVE P8 para todos os veículos pesados | ³ 0,1 | 25 | 1.200 | 460 | 50 | Controlar |
 
 (1) IUPRs - Índices de desempenho em uso
 
@@ -285,7 +297,18 @@ Tabela 3 - Limites OBD para veículos pesados de uso rodoviário, da Fase PROCON
 
 Tabela 4 - Limites de emissão de ruído, em dB(A), para veículos pesados de uso rodoviário, da Fase PROCONVE P8
 
-<table><tr></tr><tr><td></td><td></td><td><p>Categoria</p></td><td><p>Etapa 1</p></td><td><p>Etapa 2</p></td><td><p>Etapa 3</p></td></tr><tr><td><p>Veículos de pelo menos 4 rodas destinados ao transporte de passageiros</p></td><td><p>M2</p></td><td><p>3,856t &lt; PBT £ 5t</p><p>Pn£135kW</p></td><td><p>75</p></td><td><p>73</p></td><td><p>72</p></td></tr><tr><td></td><td></td><td><p>3,856t &lt;PBT £ 5t</p><p>Pn&gt;135kW</p></td><td><p>75</p></td><td><p>74</p></td><td><p>72</p></td></tr><tr><td></td><td><p>M3</p></td><td><p>PBT &gt; 5t Pn £ 150kW</p></td><td><p>76</p></td><td><p>74</p></td><td><p>73</p></td></tr><tr><td></td><td></td><td><p>PBT &gt; 5t 150kW &lt; Pn £ 250kW</p></td><td><p>78</p></td><td><p>77</p></td><td><p>76</p></td></tr><tr><td></td><td></td><td><p>PBT &gt; 5t Pn &gt; 250kW</p></td><td><p>80</p></td><td><p>78</p></td><td><p>77</p></td></tr><tr><td><p>Veículos de pelo menos 4 rodas destinados ao transporte de mercadorias</p></td><td><p>N2</p></td><td><p>3,856T &lt; PBT £ 12t</p><p>Pn£135kW</p></td><td><p>77</p></td><td><p>75</p></td><td><p>74</p></td></tr><tr><td></td><td></td><td><p>3,856t &lt; PBT £ 12t</p><p>Pn£135kW</p></td><td><p>78</p></td><td><p>76</p></td><td><p>75</p></td></tr><tr><td></td><td><p>N3</p></td><td><p>PBT &gt; 12t</p><p>Pn£150kW</p></td><td><p>79</p></td><td><p>77</p></td><td><p>76</p></td></tr><tr><td></td><td></td><td><p>PBT &gt; 12t 150kW &lt; Pn £ 250kW</p></td><td><p>81</p></td><td><p>79</p></td><td><p>77</p></td></tr><tr><td></td><td></td><td><p>PBT &gt; 12t</p><p>Pn&gt;250kW</p></td><td><p>82</p></td><td><p>81</p></td><td><p>79</p></td></tr></table>
+|  |  | Categoria | Etapa 1 | Etapa 2 | Etapa 3 |
+| --- | --- | --- | --- | --- | --- |
+| Veículos de pelo menos 4 rodas destinados ao transporte de passageiros | M2 | 3,856t &lt; PBT £ 5t<br>Pn£135kW | 75 | 73 | 72 |
+|  |  | 3,856t &lt;PBT £ 5t<br>Pn&gt;135kW | 75 | 74 | 72 |
+|  | M3 | PBT &gt; 5t Pn £ 150kW | 76 | 74 | 73 |
+|  |  | PBT &gt; 5t 150kW &lt; Pn £ 250kW | 78 | 77 | 76 |
+|  |  | PBT &gt; 5t Pn &gt; 250kW | 80 | 78 | 77 |
+| Veículos de pelo menos 4 rodas destinados ao transporte de mercadorias | N2 | 3,856T &lt; PBT £ 12t<br>Pn£135kW | 77 | 75 | 74 |
+|  |  | 3,856t &lt; PBT £ 12t<br>Pn£135kW | 78 | 76 | 75 |
+|  | N3 | PBT &gt; 12t<br>Pn£150kW | 79 | 77 | 76 |
+|  |  | PBT &gt; 12t 150kW &lt; Pn £ 250kW | 81 | 79 | 77 |
+|  |  | PBT &gt; 12t<br>Pn&gt;250kW | 82 | 81 | 79 |
 
 (a) Veículos fora de estrada terão os limites acrescidos de 2 dB(A) para categorias M3 e N3 e 1 dB(A) para demais categorias
 

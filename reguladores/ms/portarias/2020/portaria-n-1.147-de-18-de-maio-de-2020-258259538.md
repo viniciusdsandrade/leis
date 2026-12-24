@@ -43,4 +43,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Nº de Leitos</p></td><td><p>CNES</p></td><td><p>Nome do Estabelecimento</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (Parcela única)</p></td></tr><tr><td><p>MA</p></td><td><p>Açailândia</p></td><td><p>210005</p></td><td><p>Municipal</p></td><td><p>10</p></td><td><p>2463016</p></td><td><p>Hospital Municipal de Açailândia</p></td><td><p>108204</p></td><td><p>R$ 33.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Paraíba do Sul</p></td><td><p>330370</p></td><td><p>Municipal</p></td><td><p>9</p></td><td><p>2276186</p></td><td><p>Hospital Nossa Senhora da Piedade</p></td><td><p>102765</p></td><td><p>R$ 33.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Nº de Leitos | CNES | Nome do Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Açailândia | 210005 | Municipal | 10 | 2463016 | Hospital Municipal de Açailândia | 108204 | R$ 33.000,00 |
+| RJ | Paraíba do Sul | 330370 | Municipal | 9 | 2276186 | Hospital Nossa Senhora da Piedade | 102765 | R$ 33.000,00 |

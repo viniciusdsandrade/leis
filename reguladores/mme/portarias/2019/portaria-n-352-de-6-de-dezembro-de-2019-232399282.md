@@ -37,10 +37,29 @@ REIVE BARROS DOS SANTOS
 
 ## ANEXO I — GARANTIAS FÍSICAS DE ENERGIA DAS UHEs Corumbá IV, Jupiá e São Manoel
 
-<table><tr></tr><tr><td><p>UHE</p></td><td><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td><td><p>Nº de Unidades</p></td><td><p>Potência instalada (MW)</p></td><td><p>Garantia física de energia Vigente (MWmed)</p></td><td><p>Variação de Garantia física de energia (MWmed)</p></td><td><p>Novo montante de Garantia Física de Energia (MWmed)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Corumbá IV</p></td><td><p>UHE.PH.GO.027795-9.01</p></td><td><p>2</p></td><td><p>127,2</p></td><td><p>75,2 (1)</p></td><td><p>0,1</p></td><td><p>75,3</p></td></tr><tr><td><p>Jupiá</p></td><td><p>UHE.PH.SP.001282-3.01</p></td><td><p>14</p></td><td><p>1.551,2</p></td><td><p>886,0</p></td><td><p>18,3</p></td><td><p>904,3</p></td></tr><tr><td><p>São Manoel</p></td><td><p>UHE.PH.PA.031444-7.01</p></td><td><p>4</p></td><td><p>735,84</p></td><td><p>424,5</p></td><td><p>5,9</p></td><td><p>430,4</p></td></tr></table>
+| UHE | Código Único de Empreendimentos de Geração (CEG) - ANEEL | Nº de Unidades | Potência instalada (MW) | Garantia física de energia Vigente (MWmed) | Variação de Garantia física de energia (MWmed) | Novo montante de Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Corumbá IV | UHE.PH.GO.027795-9.01 | 2 | 127,2 | 75,2 (1) | 0,1 | 75,3 |
+| Jupiá | UHE.PH.SP.001282-3.01 | 14 | 1.551,2 | 886,0 | 18,3 | 904,3 |
+| São Manoel | UHE.PH.PA.031444-7.01 | 4 | 735,84 | 424,5 | 5,9 | 430,4 |
 
 (1) - Garantia física vigente considerando a garantia física local e benefício indireto, de acordo com a Revisão Extraordinária (NT EPEDEE-RE-095/2017-r1) e publicado na Portaria MME nº 387/2017.
 
 ## ANEXO II — GARANTIA FÍSICA DE ENERGIA NO PERÍODO DE MOTORIZAÇÃO DA UHE JUPIÁ
 
-<table><tr></tr><tr><td><p>UHE</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Unidade Geradora</p></td><td><p>Garantia Física (MWmed)</p></td><td><p>Garantia Física Total (MWmed)</p></td></tr><tr><td><p>Jupiá</p></td><td><p>1.551,20</p></td><td><p>1</p></td><td><p>888,0</p></td><td><p>904,3</p></td></tr><tr><td></td><td></td><td><p>2</p></td><td><p>889,2</p></td><td></td></tr><tr><td></td><td></td><td><p>3</p></td><td><p>890,5</p></td><td></td></tr><tr><td></td><td></td><td><p>4</p></td><td><p>891,7</p></td><td></td></tr><tr><td></td><td></td><td><p>5</p></td><td><p>893,0</p></td><td></td></tr><tr><td></td><td></td><td><p>6</p></td><td><p>894,2</p></td><td></td></tr><tr><td></td><td></td><td><p>7</p></td><td><p>895,5</p></td><td></td></tr><tr><td></td><td></td><td><p>8</p></td><td><p>896,8</p></td><td></td></tr><tr><td></td><td></td><td><p>9</p></td><td><p>898,0</p></td><td></td></tr><tr><td></td><td></td><td><p>10</p></td><td><p>899,3</p></td><td></td></tr><tr><td></td><td></td><td><p>11</p></td><td><p>900,5</p></td><td></td></tr><tr><td></td><td></td><td><p>12</p></td><td><p>901,8</p></td><td></td></tr><tr><td></td><td></td><td><p>13</p></td><td><p>903,0</p></td><td></td></tr><tr><td></td><td></td><td><p>14</p></td><td><p>904,3</p></td><td></td></tr></table>
+| UHE | Potência Instalada (MW) | Unidade Geradora | Garantia Física (MWmed) | Garantia Física Total (MWmed) |
+| --- | --- | --- | --- | --- |
+| Jupiá | 1.551,20 | 1 | 888,0 | 904,3 |
+|  |  | 2 | 889,2 |  |
+|  |  | 3 | 890,5 |  |
+|  |  | 4 | 891,7 |  |
+|  |  | 5 | 893,0 |  |
+|  |  | 6 | 894,2 |  |
+|  |  | 7 | 895,5 |  |
+|  |  | 8 | 896,8 |  |
+|  |  | 9 | 898,0 |  |
+|  |  | 10 | 899,3 |  |
+|  |  | 11 | 900,5 |  |
+|  |  | 12 | 901,8 |  |
+|  |  | 13 | 903,0 |  |
+|  |  | 14 | 904,3 |  |

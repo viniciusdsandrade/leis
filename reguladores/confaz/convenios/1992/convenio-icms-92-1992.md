@@ -37,13 +37,17 @@ CONVÊNIO
 
 Ficam os Estados e o Distrito Federal autorizados a conceder isenção do ICMS na entrada das mercadorias abaixo relacionadas, importadas diretamente do exterior do país, sem similar nacional, para integrar o ativo imobilizado do importador adquirente, desde que isentas dos impostos de importação e sobre Produtos Industrializados ou com alíquota zero:
 
-<table><tr><td>            <p>     MERCADORIA    </p>   </td>   <td>            <p>     CÓDIGO NBM/SH    </p>   </td>  </tr></table>
+| MERCADORIA | CÓDIGO NBM/SH |
+| --- | --- |
 
 O Conv. ICMS 138/92, com efeito a partir de 05.01.93, exclui da relação constante da cláusula primeira, o produto:
 
 Máquina para aplainar com mais de 4 eixos, micro ajustamento de cabeçote e indicação eletrônica de largura e espessura de trabalho, classificado no código 8465.92.9900 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH.
 
-<table><tr><td>            <p>     Lixadeira para madeira com unidade de fitas para bordas fresadas e perfis e unidades de lixamento de ângulos    </p>   </td>   <td>            <p>     8465.93.0100    </p>   </td>  </tr><tr><td>            <p>     Máquina troncadeira eletrônica, automática, com serra circular e mesa com alimentador giratório    </p>   </td>   <td>            <p>     8465.96.9900    </p>   </td>  </tr><tr><td>            <p>     Linha especial para laminação de toras, composta entre outras de máquina para laminação de toras de madeira, com dispositivo de centralização, laminadora rotativa, guilhotina e inversora de lâminas em 180 graus    </p>   </td>   <td>            <p>     8465.99.9900    </p>   </td>  </tr></table>
+| Lixadeira para madeira com unidade de fitas para bordas fresadas e perfis e unidades de lixamento de ângulos | 8465.93.0100 |
+| --- | --- |
+| Máquina troncadeira eletrônica, automática, com serra circular e mesa com alimentador giratório | 8465.96.9900 |
+| Linha especial para laminação de toras, composta entre outras de máquina para laminação de toras de madeira, com dispositivo de centralização, laminadora rotativa, guilhotina e inversora de lâminas em 180 graus | 8465.99.9900 |
 
 **Cláusula segunda**
 

@@ -143,14 +143,65 @@ ABRÃO MIGUEL ÁRABE NETO
 
 ## ANEXO
 
-<table><tr><td><p>APÊNDICE I</p></td></tr><tr><td><p>REPRESENTATIVIDADE</p></td></tr><tr><td></td><td><p>Período</p></td><td><p>? das empresas que manifestaram apoio à petição (A)</p></td><td><p>? das demais empresas produtoras no Brasil (B)</p></td><td><p>Produção Nacional (A+B)</p></td></tr><tr><td><p>Volume da Produção</p><p>(t)</p></td><td><p>PVn</p></td><td></td><td></td><td></td></tr><tr><td><p>Valor da Produção</p><p>(R$)</p></td><td><p>PVn</p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>? - Somatório</p></td></tr></table>
+| APÊNDICE I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| REPRESENTATIVIDADE |  |  |  |  |
+|  | Período | ? das empresas que manifestaram apoio à petição (A) | ? das demais empresas produtoras no Brasil (B) | Produção Nacional (A+B) |
+| Volume da Produção<br>(t) | PVn |  |  |  |
+| Valor da Produção<br>(R$) | PVn |  |  |  |
+| ? - Somatório |  |  |  |  |
 
-<table><tr><td><p>APÊNDICE II</p></td></tr><tr><td><p>EVOLUÇÃO DAS IMPORTAÇÕES</p></td></tr><tr><td></td><td><p>PV1</p></td><td><p>[...]</p></td><td><p>PVn</p></td></tr><tr><td><p>Origem</p></td><td><p>Quantidade (informar unidade)</p></td><td><p>Valor CIF (R$)</p></td><td><p>Quantidade (informar unidade)</p></td><td><p>Valor CIF (R$)</p></td><td><p>Quantidade (informar unidade)</p></td><td><p>Valor CIF (R$)</p></td></tr><tr><td><p>Origem 1</p></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Origem 2</p></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Origem 3</p></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| APÊNDICE II |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| EVOLUÇÃO DAS IMPORTAÇÕES |  |  |  |  |  |  |
+|  | PV1 | [...] | PVn |  |  |  |
+| Origem | Quantidade (informar unidade) | Valor CIF (R$) | Quantidade (informar unidade) | Valor CIF (R$) | Quantidade (informar unidade) | Valor CIF (R$) |
+| Origem 1 |  |  |  |  |  |  |
+| Origem 2 |  |  |  |  |  |  |
+| Origem 3 |  |  |  |  |  |  |
 
-<table><tr><td><p>APÊNDICE III</p><p>PREÇO DE EXPORTAÇÃO</p></td></tr><tr><td><p>[Origem sujeita à medida]</p></td></tr><tr><td><p>Rubricas</p></td><td><p>Mês (De PV1 a PVn)</p></td><td><p>Valor Unitário</p></td></tr><tr><td></td><td></td><td><p>Informar moeda / unidade</p></td></tr><tr><td><p>(A) Preço FOB mensal para o Brasil</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+| APÊNDICE III<br>PREÇO DE EXPORTAÇÃO |  |  |
+| --- | --- | --- |
+| [Origem sujeita à medida] |  |  |
+| Rubricas | Mês (De PV1 a PVn) | Valor Unitário |
+|  |  | Informar moeda / unidade |
+| (A) Preço FOB mensal para o Brasil |  |  |
 
 (A)
 
-<table><tr><td><p>APÊNDICE IV</p></td></tr><tr><td><p>PREÇO CIF INTERNADO</p></td></tr><tr><td></td><td><p>Preço CIF internado</p></td></tr><tr><td><p>[Origem sujeita à medida]</p></td><td><p>PV1</p></td><td><p>[...]</p></td><td><p>PVn</p></td></tr><tr><td><p>CIF R$/(t)</p></td><td></td><td></td><td></td></tr><tr><td><p>Imposto de Importação R$/(t)</p></td><td></td><td></td><td></td></tr><tr><td><p>AFRMM R$/(t)</p></td><td></td><td></td><td></td></tr><tr><td><p>Despesas de Internação R$/(t)</p></td><td></td><td></td><td></td></tr><tr><td><p>Antidumping R$/(t)</p></td><td></td><td></td><td></td></tr><tr><td><p>CIF Internado R$/(t)</p></td><td></td><td></td><td></td></tr></table>
+| APÊNDICE IV |  |  |  |
+| --- | --- | --- | --- |
+| PREÇO CIF INTERNADO |  |  |  |
+|  | Preço CIF internado |  |  |
+| [Origem sujeita à medida] | PV1 | [...] | PVn |
+| CIF R$/(t) |  |  |  |
+| Imposto de Importação R$/(t) |  |  |  |
+| AFRMM R$/(t) |  |  |  |
+| Despesas de Internação R$/(t) |  |  |  |
+| Antidumping R$/(t) |  |  |  |
+| CIF Internado R$/(t) |  |  |  |
 
-<table><tr><td><p>APÊNDICE V</p></td></tr><tr><td><p>PREÇO DE EXPORTAÇÃO CONSTRUÍDO</p></td></tr><tr><td><p>[Origem sujeita à medida]</p></td></tr><tr><td><p>Rubricas</p></td><td><p>PV1</p></td><td><p>[...]</p></td><td><p>PVn</p></td></tr><tr><td></td><td><p>Preço Unitário</p></td><td><p>Preço Unitário</p></td><td><p>Preço Unitário</p></td></tr><tr><td></td><td><p>Informar moeda / unidade</p></td><td><p>Informar moeda / unidade</p></td><td><p>Informar moeda / unidade</p></td></tr><tr><td><p>(A) Preço de revenda do produto objeto da investigação ao primeiro comprador interno independente</p></td><td></td><td></td><td></td></tr><tr><td><p>(B) Tributos sobre venda 1</p></td><td><p>especificar</p></td><td></td><td></td><td></td></tr><tr><td><p>(B) Tributos sobre venda 2</p></td><td><p>especificar</p></td><td></td><td></td><td></td></tr><tr><td><p>(C) Lucro com a revenda</p></td><td></td><td></td><td></td></tr><tr><td><p>(D) Despesas do importador com a revenda 1</p></td><td><p>especificar</p></td><td></td><td></td><td></td></tr><tr><td><p>(D) Despesas do importador com a revenda 2</p></td><td><p>especificar</p></td><td></td><td></td><td></td></tr><tr><td><p>(E) Preço do produto objeto da investigação no revendedor (A-B-C-D)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>(F) Frete, no Brasil, do porto ao revendedor</p></td><td></td><td></td><td></td></tr><tr><td><p>(G) Custos de internação 1</p></td><td><p>especificar</p></td><td></td><td></td><td></td></tr><tr><td><p>(G) Custos de internação 2</p></td><td><p>especificar</p></td><td></td><td></td><td></td></tr><tr><td><p>(H) AFRMM (25% s/ frete)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>(I) Direito Antidumping aplicado</p></td><td></td><td></td><td></td></tr><tr><td><p>(J) Imposto de Importação</p></td><td></td><td></td><td></td></tr><tr><td><p>(K) Preço CIF para o Brasil (E-F-G-H-I)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>(L) Frete para o Brasil</p></td><td></td><td></td><td></td></tr><tr><td><p>(M) Seguro</p></td><td></td><td></td><td></td></tr><tr><td><p>(N) Preço FOB para o Brasil (J-K-L)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| APÊNDICE V |  |  |  |
+| --- | --- | --- | --- |
+| PREÇO DE EXPORTAÇÃO CONSTRUÍDO |  |  |  |
+| [Origem sujeita à medida] |  |  |  |
+| Rubricas | PV1 | [...] | PVn |
+|  | Preço Unitário | Preço Unitário | Preço Unitário |
+|  | Informar moeda / unidade | Informar moeda / unidade | Informar moeda / unidade |
+| (A) Preço de revenda do produto objeto da investigação ao primeiro comprador interno independente |  |  |  |
+| (B) Tributos sobre venda 1 | especificar |  |  |
+| (B) Tributos sobre venda 2 | especificar |  |  |
+| (C) Lucro com a revenda |  |  |  |
+| (D) Despesas do importador com a revenda 1 | especificar |  |  |
+| (D) Despesas do importador com a revenda 2 | especificar |  |  |
+| (E) Preço do produto objeto da investigação no revendedor (A-B-C-D) | - | - | - |
+| (F) Frete, no Brasil, do porto ao revendedor |  |  |  |
+| (G) Custos de internação 1 | especificar |  |  |
+| (G) Custos de internação 2 | especificar |  |  |
+| (H) AFRMM (25% s/ frete) | - | - | - |
+| (I) Direito Antidumping aplicado |  |  |  |
+| (J) Imposto de Importação |  |  |  |
+| (K) Preço CIF para o Brasil (E-F-G-H-I) | - | - | - |
+| (L) Frete para o Brasil |  |  |  |
+| (M) Seguro |  |  |  |
+| (N) Preço FOB para o Brasil (J-K-L) | - | - | - |

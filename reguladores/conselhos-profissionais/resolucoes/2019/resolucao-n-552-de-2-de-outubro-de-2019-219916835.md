@@ -31,7 +31,15 @@ Considerando o disposto na Lei n. 12.514, de 28 de outubro de 2011; Considerando
 
 **Art. 4º** A anuidade devida pela pessoa jurídica inscrita nos Conselhos Regionais de Fonoaudiologia, a partir de 1º de janeiro de 2020, será cobrada de acordo com as seguintes classes de capital social:
 
-<table><tr></tr><tr><td><p>Faixas</p></td><td><p>Capital Social</p></td><td><p>Valor da anuidade</p></td></tr><tr><td><p>1ª</p></td><td><p>Até 50.000,00</p></td><td><p>R$ 271,03</p></td></tr><tr><td><p>2ª</p></td><td><p>Acima de R$ 50.000,00 e até R$ 200.000,00</p></td><td><p>R$ 343,59</p></td></tr><tr><td><p>3ª</p></td><td><p>Acima de R$ 200.000,00 e até R$ 500.000,00</p></td><td><p>R$ 416,12</p></td></tr><tr><td><p>4ª</p></td><td><p>Acima de R$ 500.000,00 e até R$ 1.000.000,00</p></td><td><p>R$ 491,33</p></td></tr><tr><td><p>5ª</p></td><td><p>Acima de R$ 1.000.000,00 e até R$ 2.000.000,00</p></td><td><p>R$ 565,37</p></td></tr><tr><td><p>6ª</p></td><td><p>Acima de R$ 2.000.000,00 e até R$ 10.000.000,00</p></td><td><p>R$ 639,38</p></td></tr><tr><td><p>7ª</p></td><td><p>Acima de R$ 10.000.000,00</p></td><td><p>R$ 713,73</p></td></tr></table>
+| Faixas | Capital Social | Valor da anuidade |
+| --- | --- | --- |
+| 1ª | Até 50.000,00 | R$ 271,03 |
+| 2ª | Acima de R$ 50.000,00 e até R$ 200.000,00 | R$ 343,59 |
+| 3ª | Acima de R$ 200.000,00 e até R$ 500.000,00 | R$ 416,12 |
+| 4ª | Acima de R$ 500.000,00 e até R$ 1.000.000,00 | R$ 491,33 |
+| 5ª | Acima de R$ 1.000.000,00 e até R$ 2.000.000,00 | R$ 565,37 |
+| 6ª | Acima de R$ 2.000.000,00 e até R$ 10.000.000,00 | R$ 639,38 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 713,73 |
 
 **Art. 5º** Nos pagamentos das anuidades das pessoas jurídicas observar-se-ão as seguintes condições: I - com desconto de 10% (dez por cento), para pagamento efetuado, em cota única, até o dia 31 de janeiro de 2020; II - com desconto de 5% (cinco por cento), para pagamento efetuado, em cota única, até o dia 28 de fevereiro de 2020; III - sem desconto e sem acréscimo em cota única, até o dia 31 de março de 2020; IV - sem desconto e sem acréscimos, para pagamento em 5 (cinco) parcelas, mensais e consecutivas, vencendo-se cada uma no último dia dos meses de janeiro, fevereiro, março, abril e maio. Parágrafo único. A primeira anuidade será proporcional ao mês da inscrição.
 

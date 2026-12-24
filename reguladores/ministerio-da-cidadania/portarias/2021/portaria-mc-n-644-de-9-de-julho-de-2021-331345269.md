@@ -53,4 +53,8 @@ JOÃO INÁCIO RIBEIRO ROMA NETO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de micro-ônibus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Luís</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Dutra</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paço do Lumiar</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Quantidade de micro-ônibus |
+| --- | --- | --- |
+| São Luís | MA | 1 |
+| Presidente Dutra | MA | 1 |
+| Paço do Lumiar | MA | 1 |

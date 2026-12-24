@@ -31,7 +31,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir, como Unidade de Assistência de Alta Complexidade ao Indivíduo com Obesidade (código 02.03):
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município/UF</p></td></tr><tr><td><p>61.599.908/0001-58</p></td><td><p>2080575</p></td><td><p>HOSPITAL SAO JOAQUIM BENEFICENCIA PORTUGUESA/ REAL E BENEMERITA ASSOCIACAO PORTUGUESA DE BENEFICENCIA/SAO PAULO/SP</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município/UF |
+| --- | --- | --- |
+| 61.599.908/0001-58 | 2080575 | HOSPITAL SAO JOAQUIM BENEFICENCIA PORTUGUESA/ REAL E BENEMERITA ASSOCIACAO PORTUGUESA DE BENEFICENCIA/SAO PAULO/SP |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41623/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41623/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41623"
-sha256_texto: "e8deab2d80da1d9863a6e1af23035846bc24e74d4c25896747e08809628b39a0"
+sha256_texto: "281fe65c745f4d83e998bf4150836a3953c14002aae8a081942cb6eba5dc021b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 37, de 2 de maio de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - PROMOVER A BAIXA DE OFÍCIO das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31, da Instrução Normativa RFB nº 1.183:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.731455/2012-42 </p>    </td>    <td>    <p>05.673.005/0001-07 </p>    </td>    <td>    <p>CONSÓRCIO SIGZOMBA </p>    </td>   </tr>   <tr>    <td>    <p>10730.723736/2011-20 </p>    </td>    <td>    <p>36.546.711/0001-03 </p>    </td>    <td>    <p>IVANFRIOS REPRESENTAÇÃO E COMÉRCIO LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.731455/2012-42 | 05.673.005/0001-07 | CONSÓRCIO SIGZOMBA |
+| 10730.723736/2011-20 | 36.546.711/0001-03 | IVANFRIOS REPRESENTAÇÃO E COMÉRCIO LTDA. |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente - Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam dos processos administrativos relacionados.
 

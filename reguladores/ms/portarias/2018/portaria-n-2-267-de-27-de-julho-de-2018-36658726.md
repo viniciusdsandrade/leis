@@ -55,4 +55,7 @@ GILBERTO OCCH, ANEXO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>UNIDADE GESTORA</p></td><td><p>GESTÃO FAVORECIDA</p></td><td><p>DESTINATÁRIO</p></td><td><p>VALOR MENSAL (RS)</p></td></tr><tr><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>15.126.437/0001-43</p></td><td><p>EBSERH - BRASÍLIA</p></td><td><p>155007</p></td><td><p>26443</p></td><td><p>VEH - HOSPITAL UNIVERSITÁRIO MARIA APARECIDA PEDROSSIAN - HU</p></td><td><p>5.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | CNPJ | ENTIDADE | UNIDADE GESTORA | GESTÃO FAVORECIDA | DESTINATÁRIO | VALOR MENSAL (RS) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | BRASÍLIA | 15.126.437/0001-43 | EBSERH - BRASÍLIA | 155007 | 26443 | VEH - HOSPITAL UNIVERSITÁRIO MARIA APARECIDA PEDROSSIAN - HU | 5.000,00 |
+| TOTAL | 5.000,00 |  |  |  |  |  |  |

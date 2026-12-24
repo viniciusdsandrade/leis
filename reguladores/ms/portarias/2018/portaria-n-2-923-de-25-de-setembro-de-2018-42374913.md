@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo (UTI), Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>PROPOSTA SAIPS 46.774</p></td><td><p>HOSPITAL</p></td><td><p>Nº LEITOS</p></td></tr><tr><td><p>CNES 7866801</p></td><td><p>HOSPITAL METROPOLITANO DOUTOR CÉLIO DE CASTRO HMDCC-BELO HORIZONTE/MG</p></td><td><p></p></td></tr><tr><td><p>LEITO: 26.01 ADULTO</p></td><td><p></p></td><td><p>80</p></td></tr></table>
+| PROPOSTA SAIPS 46.774 | HOSPITAL | Nº LEITOS |
+| --- | --- | --- |
+| CNES 7866801 | HOSPITAL METROPOLITANO DOUTOR CÉLIO DE CASTRO HMDCC-BELO HORIZONTE/MG |  |
+| LEITO: 26.01 ADULTO |  | 80 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/SAS/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -47,4 +50,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PROPOSTA SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>MG</p></td><td><p>BELO HORTIZONTE</p></td><td><p>HOSPITAL CELIO DE CASTRO</p></td><td><p>7866801</p></td><td><p>46.774</p></td><td><p>MUNICIPAL</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td></td><td></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | PROPOSTA SAIPS | GESTÃO | LEITOS UTI | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | BELO HORTIZONTE | HOSPITAL CELIO DE CASTRO | 7866801 | 46.774 | MUNICIPAL | 10 | 1.397.862,40 |
+| TOTAL IMPACTO FINANCEIRO |  |  | 10 | 1.397.862,40 |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47662/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47662/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47662"
-sha256_texto: "6875616ee1d3d1424442e8c95a0b0d855e9d2d9a813cba7b933665e813535ba2"
+sha256_texto: "165a5e9cbbf37af5724b02655b0731848412fc936c8290e476ef04723f850d01"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 8, de 8 de novembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11077.720585/2013-33</p>    </td>    <td>    <p>Bruna Rodrigues Austria</p>    </td>    <td>    <p>032.900.090-09</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720585/2013-33 | Bruna Rodrigues Austria | 032.900.090-09 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -21,6 +21,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR SUBSTITUTO, DO MINISTÉRIO DESENVOLVIMENTO, 
 
 1\. Tornar públicos os novos prazos que servirão de parâmetro para o restante da referida redeterminação, iniciada por intermédio da Circular SECEX nº 16, de 29 de abril de 2024, publicada no Diário Oficial da União - D.O.U. de 30 de abril de 2024:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encerramento da fase probatória da redeterminação</p></td>      <td rowspan="1" colspan="1"><p>17 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição, pele DECOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>30 de outubro de 2024</p></td>     </tr>    </tbody>   </table>
+| Prazos | Datas previstas |
+| --- | --- |
+| Encerramento da fase probatória da redeterminação | 17 de setembro de 2024 |
+| Expedição, pele DECOM, do parecer de determinação final | 30 de outubro de 2024 |
 
 RENATO AGOSTINHO DA SILVA

@@ -23,6 +23,12 @@ Considerando as dificuldades técnicas operacionais enfrentadas para acesso ao c
 
 1\. Tornar públicos os novos prazos que servirão de parâmetro para o restante da revisão em comento, iniciada por intermédio da Circular SECEX no 13, de 4 de março de 2020, publicada no Diário Oficial da União - D.O.U. de 5 de março de 2020.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto no 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.59</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase probatória da investigação</p></td>      <td rowspan="1" colspan="1"><p>15/01/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 60</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td>      <td rowspan="1" colspan="1"><p>04/02/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 61</p></td>      <td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>24/02/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>16/03/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>05/04/21</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto no 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 15/01/21 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 04/02/21 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 24/02/21 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 16/03/21 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 05/04/21 |
 
 LEONARDO DINIZ LAHUD

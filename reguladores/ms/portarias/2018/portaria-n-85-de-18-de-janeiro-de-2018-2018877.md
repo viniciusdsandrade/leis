@@ -37,7 +37,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 BAHIA
 
-<table><tr></tr><tr><td><p> Nº Proposta SEI</p></td><td><p>25000.406339/2017-01</p></td></tr><tr><td><p>Município</p></td><td><p>Itabuna/BA</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Manoel Novaes</p></td></tr><tr><td><p>CNES</p></td><td><p>2525569</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos GAR</p></td><td><p>12</p></td></tr></table>
+| Nº Proposta SEI | 25000.406339/2017-01 |
+| --- | --- |
+| Município | Itabuna/BA |
+| Estabelecimento de Saúde | Hospital Manoel Novaes |
+| CNES | 2525569 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos GAR | 12 |
 
 Parágrafo Único. A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas portarias, terão suspensos os efeitos de sua habilitação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48791/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48791/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48791"
-sha256_texto: "a1b3e64229a9237c915a7a6baf2ad6f2f36c8b49a8fd3f90def78e893dc8d270"
+sha256_texto: "93d1335a5d8b473adea3881dbae63a26b6258d3b9ed74239190618c78e6717a9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 94, de 20 de dezembro de 2013
@@ -27,11 +27,19 @@ O Delegado Adjunto da Receita Federal do Brasil em Piracicaba, no uso da atribui
 
 **Artigo 2º** – A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Filme    Polipropileno</p>    </td>    <td>    <p>3920.20.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Filme de    Poliéster</p>    </td>    <td>    <p>3920.62.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Filme Polipropileno | 3920.20.19 | 15% |
+| Filme de Poliéster | 3920.62.19 | 15% |
 
 **Artigo 3º** – Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir relacionados:
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Finalidade</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Embalagens    laminadas flexíveis</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3920.20.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Embalagens    laminadas flexíveis</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3920.20.90</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Embalagens    laminadas flexíveis</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3921.90.90</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Embalagens    laminadas flexíveis</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7607.20.00</p>    </td>    <td>    <p>5%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Embalagens laminadas flexíveis | Industrialização | 3920.20.19 | 15% |
+| Embalagens laminadas flexíveis | Industrialização | 3920.20.90 | 15% |
+| Embalagens laminadas flexíveis | Industrialização | 3921.90.90 | 15% |
+| Embalagens laminadas flexíveis | Industrialização | 7607.20.00 | 5% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

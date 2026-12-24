@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56190/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56190/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56190"
-sha256_texto: "a17878db9912a5065073f6ebecd773a58d64d1f7df767a57c4664bb8d7bcf991"
+sha256_texto: "b34f83225e099ea8d21d56b045283eef1e367b571c064ae46e280b51d51b2fd1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 230, de 5 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Empresa:</p>  			</td>  			<td>  				<p>CNPJ  				nº:</p>  			</td>  			<td>  				<p>Processo:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>COMERCIAL  				CELINA DE GRÃOS E ÓLEOS LTDA.</p>  			</td>  			<td>  				<p>10.843.698/0001-60</p>  			</td>  			<td>  				<p>19515.720643/2014-13</p>  			</td>  		</tr>  	</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| COMERCIAL CELINA DE GRÃOS E ÓLEOS LTDA. | 10.843.698/0001-60 | 19515.720643/2014-13 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 29, de 27 de junho de 2014, publicado no DOU nº 128, de 08 de julho de 2014, pág. 90, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

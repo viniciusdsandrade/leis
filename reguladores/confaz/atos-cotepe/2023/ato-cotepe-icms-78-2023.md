@@ -35,7 +35,8 @@ II – o Anexo I:
 
 Modelo a ser observado para relacionar os contribuintes no Anexo II previsto no art. 1º deste
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO</p> <p>(IMPORTAÇÃO/</p> <p>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM | UF | TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC) | TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/ OPERAÇÃO INTERNA) | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ”.
 

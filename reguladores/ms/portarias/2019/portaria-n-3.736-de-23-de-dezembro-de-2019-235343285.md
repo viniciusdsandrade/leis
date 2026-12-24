@@ -29,4 +29,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>NOVA CAMPINA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000277320201900</p></td><td><p>176.969,00</p></td><td><p>37730006</p></td><td><p>176.969,00</p></td><td><p>1030120152E890035</p></td></tr><tr><td><p>SP</p></td><td><p>PEDRA BELA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE PEDRA BELA</p></td><td><p>36000281176201900</p></td><td><p>25.623,00</p></td><td><p>28150004</p></td><td><p>25.623,00</p></td><td><p>1030120152E890035</p></td></tr><tr><td><p>SP</p></td><td><p>PILAR DO SUL</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000278523201900</p></td><td><p>100.000,00</p></td><td><p>28090013</p></td><td><p>100.000,00</p></td><td><p>1030120152E890035</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | NOVA CAMPINA | FUNDO MUNICIPAL DE SAÚDE | 36000277320201900 | 176.969,00 | 37730006 | 176.969,00 | 1030120152E890035 |
+| SP | PEDRA BELA | FUNDO MUNICIPAL DE SAÚDE DE PEDRA BELA | 36000281176201900 | 25.623,00 | 28150004 | 25.623,00 | 1030120152E890035 |
+| SP | PILAR DO SUL | FUNDO MUNICIPAL DE SAÚDE | 36000278523201900 | 100.000,00 | 28090013 | 100.000,00 | 1030120152E890035 |

@@ -31,36 +31,227 @@ RICARDO LEITE
 
 ANEXO - I
 
-<table><tr><td><p></p></td></tr><tr><td><p>RECEITA</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho e Emprego</p></td></tr><tr><td><p>Unidade: Serviço Nacional de Aprendizagem Comercial - SENAC</p></td></tr><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Código</p></td><td><p>Especificação</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1000.00.00</p></td><td><p>Receitas Correntes</p></td><td><p>4.131.486.600,00</p></td></tr><tr><td><p>1200.00.00</p></td><td><p>Receitas de Contribuições</p></td><td><p>2.887.200.000,00</p></td></tr><tr><td><p>1210.00.00</p></td><td><p>Contribuições Sociais</p></td><td><p>2.887.200.000,00</p></td></tr><tr><td><p>1210.33.00</p></td><td><p>Contribuição para o Serviço Nacional de Aprendizagem Comercial</p></td><td><p>2.887.200.000,00</p></td></tr><tr><td><p>1300.00.00</p></td><td><p>Receita Patrimonial</p></td><td><p>265.003.200,00</p></td></tr><tr><td><p>1310.00.00</p></td><td><p>Receitas Imobiliárias</p></td><td><p>9.885.600,00</p></td></tr><tr><td><p>1311.00.00</p></td><td><p>Aluguéis</p></td><td><p>5.013.000,00</p></td></tr><tr><td><p>1312.00.00</p></td><td><p>Arrendamentos</p></td><td><p>233.400,00</p></td></tr><tr><td><p>1315.00.00</p></td><td><p>Taxa de Ocupação de Imóveis</p></td><td><p>4.639.200,00</p></td></tr><tr><td><p>1315.30.00</p></td><td><p>Taxa de Ocupação de Outros Imóveis</p></td><td><p>4.639.200,00</p></td></tr><tr><td><p>1320.00.00</p></td><td><p>Receitas de Valores Mobiliários</p></td><td><p>255.030.600,00</p></td></tr><tr><td><p>1322.00.00</p></td><td><p>Dividendos</p></td><td><p>3.000,00</p></td></tr><tr><td><p>1325.00.00</p></td><td><p>Remuneração de Depósitos Bancários</p></td><td><p>255.027.600,00</p></td></tr><tr><td><p>1390.00.00</p></td><td><p>Outras Receitas Patrimoniais</p></td><td><p>87.000,00</p></td></tr><tr><td><p>1600.00.00</p></td><td><p>Receita de Serviços</p></td><td><p>946.471.800,00</p></td></tr><tr><td><p>1600.16.00</p></td><td><p>Serviços Educacionais</p></td><td><p>946.471.800,00</p></td></tr><tr><td><p>1900.00.00</p></td><td><p>Outras Receitas Correntes</p></td><td><p>32.811.600,00</p></td></tr><tr><td><p>1910.00.00</p></td><td><p>Multas e Juros de Mora</p></td><td><p>8.982.000,00</p></td></tr><tr><td><p>1918.00.00</p></td><td><p>Multas e Juros de Mora de Outras Receitas</p></td><td><p>8.982.000,00</p></td></tr><tr><td><p>1918.99.00</p></td><td><p>Outras Multas e Juros de Mora</p></td><td><p>8.982.000,00</p></td></tr><tr><td><p>1920.00.00</p></td><td><p>Indenizações e Restituições</p></td><td><p>13.633.500,00</p></td></tr><tr><td><p>1921.00.00</p></td><td><p>Indenizações</p></td><td><p>970.500,00</p></td></tr><tr><td><p>1921.99.00</p></td><td><p>Outras Indenizações</p></td><td><p>970.500,00</p></td></tr><tr><td><p>1922.00.00</p></td><td><p>Restituições</p></td><td><p>12.663.000,00</p></td></tr><tr><td><p>1922.99.00</p></td><td><p>Outras Restituições</p></td><td><p>12.663.000,00</p></td></tr><tr><td><p>1990.00.00</p></td><td><p>Receitas Diversas</p></td><td><p>10.196.100,00</p></td></tr><tr><td><p>1990.99.00</p></td><td><p>Outras Receitas</p></td><td><p>10.196.100,00</p></td></tr><tr><td><p>2000.00.00</p></td><td><p>Receitas de Capital</p></td><td><p>8.392.500,00</p></td></tr><tr><td><p>2200.00.00</p></td><td><p>Alienação de Bens</p></td><td><p>8.392.500,00</p></td></tr><tr><td><p>2210.00.00</p></td><td><p>Alienação de Bens Móveis</p></td><td><p>2.632.500,00</p></td></tr><tr><td><p>2215.00.00</p></td><td><p>Alienação de Veículos</p></td><td><p>1.507.500,00</p></td></tr><tr><td><p>2216.00.00</p></td><td><p>Alienação de Móveis e Utensílios</p></td><td><p>279.000,00</p></td></tr><tr><td><p>2217.00.00</p></td><td><p>Alienação de Equipamentos</p></td><td><p>504.000,00</p></td></tr><tr><td><p>2219.00.00</p></td><td><p>Alienação de Outros Bens Móveis</p></td><td><p>342.000,00</p></td></tr><tr><td><p>2220.00.00</p></td><td><p>Alienação de Bens Imóveis</p></td><td><p>5.760.000,00</p></td></tr><tr><td><p>2229.00.00</p></td><td><p>Alienação de Outros Bens Imóveis</p></td><td><p>5.760.000,00</p></td></tr><tr><td><p>9990.00.00</p></td><td><p>Recursos Arrecadados em Exercícios Anteriores</p></td><td><p>470.634.300,00</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>4.610.513.400,00</p></td></tr></table>
+| RECEITA |  |  |
+| --- | --- | --- |
+| Órgão: Ministério do Trabalho e Emprego |  |  |
+| Unidade: Serviço Nacional de Aprendizagem Comercial - SENAC |  |  |
+| R$ 1,00 |  |  |
+| Código | Especificação | Valor |
+| 1000.00.00 | Receitas Correntes | 4.131.486.600,00 |
+| 1200.00.00 | Receitas de Contribuições | 2.887.200.000,00 |
+| 1210.00.00 | Contribuições Sociais | 2.887.200.000,00 |
+| 1210.33.00 | Contribuição para o Serviço Nacional de Aprendizagem Comercial | 2.887.200.000,00 |
+| 1300.00.00 | Receita Patrimonial | 265.003.200,00 |
+| 1310.00.00 | Receitas Imobiliárias | 9.885.600,00 |
+| 1311.00.00 | Aluguéis | 5.013.000,00 |
+| 1312.00.00 | Arrendamentos | 233.400,00 |
+| 1315.00.00 | Taxa de Ocupação de Imóveis | 4.639.200,00 |
+| 1315.30.00 | Taxa de Ocupação de Outros Imóveis | 4.639.200,00 |
+| 1320.00.00 | Receitas de Valores Mobiliários | 255.030.600,00 |
+| 1322.00.00 | Dividendos | 3.000,00 |
+| 1325.00.00 | Remuneração de Depósitos Bancários | 255.027.600,00 |
+| 1390.00.00 | Outras Receitas Patrimoniais | 87.000,00 |
+| 1600.00.00 | Receita de Serviços | 946.471.800,00 |
+| 1600.16.00 | Serviços Educacionais | 946.471.800,00 |
+| 1900.00.00 | Outras Receitas Correntes | 32.811.600,00 |
+| 1910.00.00 | Multas e Juros de Mora | 8.982.000,00 |
+| 1918.00.00 | Multas e Juros de Mora de Outras Receitas | 8.982.000,00 |
+| 1918.99.00 | Outras Multas e Juros de Mora | 8.982.000,00 |
+| 1920.00.00 | Indenizações e Restituições | 13.633.500,00 |
+| 1921.00.00 | Indenizações | 970.500,00 |
+| 1921.99.00 | Outras Indenizações | 970.500,00 |
+| 1922.00.00 | Restituições | 12.663.000,00 |
+| 1922.99.00 | Outras Restituições | 12.663.000,00 |
+| 1990.00.00 | Receitas Diversas | 10.196.100,00 |
+| 1990.99.00 | Outras Receitas | 10.196.100,00 |
+| 2000.00.00 | Receitas de Capital | 8.392.500,00 |
+| 2200.00.00 | Alienação de Bens | 8.392.500,00 |
+| 2210.00.00 | Alienação de Bens Móveis | 2.632.500,00 |
+| 2215.00.00 | Alienação de Veículos | 1.507.500,00 |
+| 2216.00.00 | Alienação de Móveis e Utensílios | 279.000,00 |
+| 2217.00.00 | Alienação de Equipamentos | 504.000,00 |
+| 2219.00.00 | Alienação de Outros Bens Móveis | 342.000,00 |
+| 2220.00.00 | Alienação de Bens Imóveis | 5.760.000,00 |
+| 2229.00.00 | Alienação de Outros Bens Imóveis | 5.760.000,00 |
+| 9990.00.00 | Recursos Arrecadados em Exercícios Anteriores | 470.634.300,00 |
+| TOTAL | 4.610.513.400,00 |  |
 
 ANEXO - II
 
-<table><tr><td><p></p></td></tr><tr><td><p>PROGRAMAS</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho e Emprego</p></td></tr><tr><td><p>Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC</p></td></tr></table>
+PROGRAMAS
 
-<table><tr><td><p>Programa: 0750 - Apoio Administrativo</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Assegurar as condições necessárias para a manutenção e funcionamento dos serviços do órgão</p></td><td><p>100% de sistemas de apoio às ações finalísticas</p></td><td><p>1.297.121.340,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8301</p></td><td><p>Manutenção de Serviços Administrativos</p></td><td><p>Unidade mantida</p></td><td><p>28</p></td><td><p>190.718.740,00</p></td></tr><tr><td><p>8308</p></td><td><p>Manutenção dos Serviços de Transporte</p></td><td><p>Veículo mantido</p></td><td><p>147</p></td><td><p>22.835.800,00</p></td></tr><tr><td><p>8309</p></td><td><p>Manutenção e Conservação de Bens Imóveis</p></td><td><p>Unidade mantida</p></td><td><p>28</p></td><td><p>175.536.000,00</p></td></tr><tr><td><p>8310</p></td><td><p>Ações de Informática</p></td><td><p>Rede mantida</p></td><td><p>28</p></td><td><p>256.797.100,00</p></td></tr><tr><td><p>8311</p></td><td><p>Gestão Administrativa</p></td><td><p>Cons. Deliberativo/Diretoria mantidos</p></td><td><p>56</p></td><td><p>87.984.900,00</p></td></tr><tr><td><p>8313</p></td><td><p>Manutenção dos Serviços de Documentação e Comunicação</p></td><td><p>Serviço mantido</p></td><td><p>28</p></td><td><p>11.037.700,00</p></td></tr><tr><td><p>8356</p></td><td><p>Coordenação de Planejamento e Orçamentação</p></td><td><p>Planejamento e Orçamento elaborados</p></td><td><p>28</p></td><td><p>18.084.800,00</p></td></tr><tr><td><p>8357</p></td><td><p>Modernização e Melhoria da Rede Física</p></td><td><p>Unidades Modernizadas/Reformadas</p></td><td><p>259</p></td><td><p>534.126.300,00</p></td></tr></table>
+Órgão: Ministério do Trabalho e Emprego
 
-<table><tr><td><p>Programa: 0773 - Gestão das Políticas de Execução Financeira, Contábil e de Controle Interno</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Assegurar a manutenção e funcionamento das gerências financeiras, contabilidades, serviços de auditoria interna e externa e assistência financeira à órgãos da entidade</p></td><td><p>100% de controles financeiros, serviços contábeis e auditorias mantidos</p></td><td><p>346.207.770,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8314</p></td><td><p>Serviços de Administração e Controle Financeiro</p></td><td><p>Gerência e Controle financeiro mantido</p></td><td><p>56</p></td><td><p>184.915.470,00</p></td></tr><tr><td><p>8315</p></td><td><p>Assistência Financeira à Entidades</p></td><td><p>Entidade assistida</p></td><td><p>55</p></td><td><p>161.292.300,00</p></td></tr></table>
+Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC
 
-<table><tr><td><p>Programa: 0801 - Desenvolvimento de Gerentes e Servidores</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Promover o aprimoramento técnico e funcional dos servidores</p></td><td><p>85 % de servidores da entidade treinados/capacitados</p></td><td><p>65.481.500,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8318</p></td><td><p>Capacitação de Recursos Humanos</p></td><td><p>Servidores</p></td><td><p>37.034</p></td><td><p>65.481.500,00</p></td></tr></table>
+| Programa: 0750 - Apoio Administrativo | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Assegurar as condições necessárias para a manutenção e funcionamento dos serviços do órgão | 100% de sistemas de apoio às ações finalísticas | 1.297.121.340,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8301 | Manutenção de Serviços Administrativos | Unidade mantida | 28 | 190.718.740,00 |
+| 8308 | Manutenção dos Serviços de Transporte | Veículo mantido | 147 | 22.835.800,00 |
+| 8309 | Manutenção e Conservação de Bens Imóveis | Unidade mantida | 28 | 175.536.000,00 |
+| 8310 | Ações de Informática | Rede mantida | 28 | 256.797.100,00 |
+| 8311 | Gestão Administrativa | Cons. Deliberativo/Diretoria mantidos | 56 | 87.984.900,00 |
+| 8313 | Manutenção dos Serviços de Documentação e Comunicação | Serviço mantido | 28 | 11.037.700,00 |
+| 8356 | Coordenação de Planejamento e Orçamentação | Planejamento e Orçamento elaborados | 28 | 18.084.800,00 |
+| 8357 | Modernização e Melhoria da Rede Física | Unidades Modernizadas/Reformadas | 259 | 534.126.300,00 |
 
-<table><tr><td><p>Programa: 0253 - Serviços de Comunicação de Massa</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Promover e divulgar a entidade e suas ações institucionais, através de campanhas na mídia.</p></td><td><p>100% de divulgações da formação profissional e educacional oferecidas.</p></td><td><p>152.340.200,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8319</p></td><td><p>Divulgação de Ações Institucionais</p></td><td><p>Público alvo abrangido (Pessoas)</p></td><td><p>159.181.420</p></td><td><p>152.340.200,00</p></td></tr></table>
+| Programa: 0773 - Gestão das Políticas de Execução Financeira, Contábil e de Controle Interno | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Assegurar a manutenção e funcionamento das gerências financeiras, contabilidades, serviços de auditoria interna e externa e assistência financeira à órgãos da entidade | 100% de controles financeiros, serviços contábeis e auditorias mantidos | 346.207.770,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8314 | Serviços de Administração e Controle Financeiro | Gerência e Controle financeiro mantido | 56 | 184.915.470,00 |
+| 8315 | Assistência Financeira à Entidades | Entidade assistida | 55 | 161.292.300,00 |
 
-<table><tr><td><p>Programa: 0100 - Assistência ao Trabalhador</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Proporcionar renda suplementar mediante concessão de benefícios previstos em lei.</p></td><td><p>100% de trabalhadores formais e seus dependentes, beneficiados</p></td><td><p>153.696.600,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8303</p></td><td><p>Assist Médica e Odontológica aos Servidores, Empregados e seus Dependentes</p></td><td><p>Pessoa beneficiada</p></td><td><p>39.750</p></td><td><p>153.696.600,00</p></td></tr></table>
+| Programa: 0801 - Desenvolvimento de Gerentes e Servidores | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Promover o aprimoramento técnico e funcional dos servidores | 85 % de servidores da entidade treinados/capacitados | 65.481.500,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8318 | Capacitação de Recursos Humanos | Servidores | 37.034 | 65.481.500,00 |
 
-<table><tr><td><p>Programa: 0100 - Assistência ao Trabalhador</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Proporcionar renda suplementar mediante concessão de benefícios previstos em lei.</p></td><td><p>80% de trabalhadores formais beneficiados</p></td><td><p>156.519.500,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8306</p></td><td><p>Auxílio-Transporte a Servidores e Empregados</p></td><td><p>Servidor beneficiado</p></td><td><p>7.954</p></td><td><p>13.341.500,00</p></td></tr><tr><td><p>8307</p></td><td><p>Assistência Social a Servidores</p></td><td><p>Servidor beneficiado</p></td><td><p>26.550</p></td><td><p>143.178.000,00</p></td></tr></table>
+| Programa: 0253 - Serviços de Comunicação de Massa | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Promover e divulgar a entidade e suas ações institucionais, através de campanhas na mídia. | 100% de divulgações da formação profissional e educacional oferecidas. | 152.340.200,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8319 | Divulgação de Ações Institucionais | Público alvo abrangido (Pessoas) | 159.181.420 | 152.340.200,00 |
 
-<table><tr><td><p>Programa: 0101 - Qualificação Profissional do Trabalhador</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p><strong><em>Indicador</em></strong></p></td><td><p>Total</p></td></tr><tr><td><p>Aumentar a empregabilidade do trabalhador, reduzindo os riscos de desemprego e subemprego e elevar sua produtividade e renda</p></td><td><p>100% de profissional qualificado ou requalificado</p></td><td><p>2.439.146.490,00</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p>Valor</p></td></tr><tr><td><p>8327</p></td><td><p>Qualificação Profissional na Área do Comércio e Serviços</p></td><td><p>Pessoa Qualificada/Requalificada</p></td><td><p>1.806.960</p></td><td><p>1.098.301.260,00</p></td></tr><tr><td><p>8340</p></td><td><p>Apoio à Formação Profissional</p></td><td><p>Unidades Mantidas</p></td><td><p>540</p></td><td><p>1.323.058.130,00</p></td></tr><tr><td><p>8341</p></td><td><p>Assistência a Educandos</p></td><td><p>Aluno Beneficiado</p></td><td><p>196.297</p></td><td><p>17.787.100,00</p></td></tr></table>
+| Programa: 0100 - Assistência ao Trabalhador | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Proporcionar renda suplementar mediante concessão de benefícios previstos em lei. | 100% de trabalhadores formais e seus dependentes, beneficiados | 153.696.600,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8303 | Assist Médica e Odontológica aos Servidores, Empregados e seus Dependentes | Pessoa beneficiada | 39.750 | 153.696.600,00 |
+
+| Programa: 0100 - Assistência ao Trabalhador | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Proporcionar renda suplementar mediante concessão de benefícios previstos em lei. | 80% de trabalhadores formais beneficiados | 156.519.500,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8306 | Auxílio-Transporte a Servidores e Empregados | Servidor beneficiado | 7.954 | 13.341.500,00 |
+| 8307 | Assistência Social a Servidores | Servidor beneficiado | 26.550 | 143.178.000,00 |
+
+| Programa: 0101 - Qualificação Profissional do Trabalhador | R$ 1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | ***Indicador*** | Total |  |  |
+| Aumentar a empregabilidade do trabalhador, reduzindo os riscos de desemprego e subemprego e elevar sua produtividade e renda | 100% de profissional qualificado ou requalificado | 2.439.146.490,00 |  |  |
+| Ação | Título | Produto (Unidade) | Meta | Valor |
+| 8327 | Qualificação Profissional na Área do Comércio e Serviços | Pessoa Qualificada/Requalificada | 1.806.960 | 1.098.301.260,00 |
+| 8340 | Apoio à Formação Profissional | Unidades Mantidas | 540 | 1.323.058.130,00 |
+| 8341 | Assistência a Educandos | Aluno Beneficiado | 196.297 | 17.787.100,00 |
 
 ANEXO - III
 
-<table><tr><td><p></p></td></tr><tr><td><p>QUADRO SÍNTESE: FUNÇÃO, SUBFUNÇÃO E PROGRAMA</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho e Emprego</p></td></tr><tr><td><p>Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC</p></td></tr><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Total Órgão</p></td><td><p>Total Unidade</p></td><td><p>Função</p></td><td><p>Total</p></td><td><p>Subfunção</p></td><td><p>Total</p></td><td><p>Programa</p></td><td><p>Total</p></td></tr><tr><td></td><td><p>4.610.513.400,00</p></td><td><p>11-</p></td><td><p>Trabalho</p></td><td><p>4.610.513.400,00</p></td><td><p>122-</p></td><td><p>Administração Geral</p></td><td><p>1.297.121.340,00</p></td><td><p>0750-</p></td><td><p>Apoio Administrativo</p></td><td><p>1.297.121.340,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>123-</p></td><td><p>Administração Financeira</p></td><td><p>346.207.770,00</p></td><td><p>0773-</p></td><td><p>Gestão das Políticas de Execução Financeira, Contábil e de Controle Interno</p></td><td><p>346.207.770,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>128-</p></td><td><p>Formação de R.H.</p></td><td><p>65.481.500,00</p></td><td><p>0801-</p></td><td><p>Desenvolvimento de Gerentes e Servidores</p></td><td><p>65.481.500,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>131-</p></td><td><p>Comunicação Social</p></td><td><p>152.340.200,00</p></td><td><p>0253-</p></td><td><p>Serviço de Comunicação de Massa</p></td><td><p>152.340.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>301-</p></td><td><p>Atenção Básica</p></td><td><p>153.696.600,00</p></td><td><p>0100-</p></td><td><p>Assistência ao Trabalhador</p></td><td><p>153.696.600,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>331-</p></td><td><p>Proteção e Benefícios ao Trabalhador</p></td><td><p>156.519.500,00</p></td><td><p>0100-</p></td><td><p>Assistência ao Trabalhador</p></td><td><p>156.519.500,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>333-</p></td><td><p>Empregabilidade</p></td><td><p>2.439.146.490,00</p></td><td><p>0101-</p></td><td><p>Qualificação Profissional do Trabalhador</p></td><td><p>2.439.146.490,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| QUADRO SÍNTESE: FUNÇÃO, SUBFUNÇÃO E PROGRAMA |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Órgão: Ministério do Trabalho e Emprego |  |  |  |  |  |  |  |  |  |  |
+| Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC |  |  |  |  |  |  |  |  |  |  |
+| R$ 1,00 |  |  |  |  |  |  |  |  |  |  |
+| Total Órgão | Total Unidade | Função | Total | Subfunção | Total | Programa | Total |  |  |  |
+|  | 4.610.513.400,00 | 11- | Trabalho | 4.610.513.400,00 | 122- | Administração Geral | 1.297.121.340,00 | 0750- | Apoio Administrativo | 1.297.121.340,00 |
+|  |  |  |  |  | 123- | Administração Financeira | 346.207.770,00 | 0773- | Gestão das Políticas de Execução Financeira, Contábil e de Controle Interno | 346.207.770,00 |
+|  |  |  |  |  | 128- | Formação de R.H. | 65.481.500,00 | 0801- | Desenvolvimento de Gerentes e Servidores | 65.481.500,00 |
+|  |  |  |  |  | 131- | Comunicação Social | 152.340.200,00 | 0253- | Serviço de Comunicação de Massa | 152.340.200,00 |
+|  |  |  |  |  | 301- | Atenção Básica | 153.696.600,00 | 0100- | Assistência ao Trabalhador | 153.696.600,00 |
+|  |  |  |  |  | 331- | Proteção e Benefícios ao Trabalhador | 156.519.500,00 | 0100- | Assistência ao Trabalhador | 156.519.500,00 |
+|  |  |  |  |  | 333- | Empregabilidade | 2.439.146.490,00 | 0101- | Qualificação Profissional do Trabalhador | 2.439.146.490,00 |
 
-<table><tr><td><p>ANEXO - III</p></td></tr><tr><td><p>DETALHAMENTO DAS AÇÕES</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho e Emprego</p></td></tr><tr><td><p>Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC</p></td></tr><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Funcional</p></td><td><p>Programática</p></td><td><p>Programa/Ação/Produto</p></td><td><p>Valor</p></td><td><p>Grupo de Despesa</p></td><td><p>Detalhamento do Valor</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8301</p></td><td><p>1</p></td><td><p>Manutenção dos Serviços Administrativos</p></td><td><p>190.718.740,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>128.574.940,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>49.275.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>12.868.800,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8308</p></td><td><p>1</p></td><td><p>Manutenção dos Serviços de Transportes</p></td><td><p>22.835.800,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>4.424.100,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>14.232.700,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>4.179.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8309</p></td><td><p>1</p></td><td><p>Manutenção e Conservação de Bens Imóveis</p></td><td><p>175.536.000,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>29.570.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>144.090.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>1.874.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8310</p></td><td><p>1</p></td><td><p>Ações de Informática</p></td><td><p>256.797.100,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>62.542.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>154.521.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>39.733.300,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8311</p></td><td><p>1</p></td><td><p>Gestão Administrativa</p></td><td><p>87.984.900,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>62.022.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>25.372.300,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>590.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8313</p></td><td><p>1</p></td><td><p>Manutenção Serv. de Documentação e Comunicação</p></td><td><p>11.037.700,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>8.360.100,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>2.654.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>23.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8356</p></td><td><p>1</p></td><td><p>Coordenação de Planejamento e Orçamentação</p></td><td><p>18.084.800,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>13.726.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>4.240.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>118.600,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8357</p></td><td><p>1</p></td><td><p>Modernização e Melhoria da Rede Física</p></td><td><p>534.126.300,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>18.284.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>31.111.500,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>411.625.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>73.104.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>123</p></td><td><p>773</p></td><td><p>8314</p></td><td><p>1</p></td><td><p>Serviços de Administração e Controle Financeiro</p></td><td><p>184.915.470,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>64.134.100,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>120.356.470,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>424.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>123</p></td><td><p>773</p></td><td><p>8315</p></td><td><p>1</p></td><td><p>Assistência Financeira a Entidades</p></td><td><p>161.292.300,00</p></td><td><p>Outras Despesas Correntes</p></td><td><p>161.292.300,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>128</p></td><td><p>801</p></td><td><p>8318</p></td><td><p>1</p></td><td><p>Capacitação de Recursos Humanos</p></td><td><p>65.481.500,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>23.917.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>41.119.600,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>444.500,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>131</p></td><td><p>253</p></td><td><p>8319</p></td><td><p>1</p></td><td><p>Divulgação de Ações Institucionais</p></td><td><p>152.340.200,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>41.144.300,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>110.856.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>339.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>301</p></td><td><p>100</p></td><td><p>8303</p></td><td><p>1</p></td><td><p>Assistência Médica e Odontológica aos Servidores</p></td><td><p>153.696.600,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>1.026.900,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>152.669.700,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>100</p></td><td><p>8306</p></td><td><p>1</p></td><td><p>Auxílio - Transporte aos Servidores</p></td><td><p>13.341.500,00</p></td><td><p>Outras Despesas Correntes</p></td><td><p>13.341.500,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>100</p></td><td><p>8307</p></td><td><p>1</p></td><td><p>Assistência Social a Servidores</p></td><td><p>143.178.000,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>7.344.800,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>135.833.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>333</p></td><td><p>101</p></td><td><p>8327</p></td><td><p>1</p></td><td><p>Qualificação Profissional na Área de Com. e Serviços</p></td><td><p>1.098.301,260,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>790.650.160,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>257.007.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>50.644.100,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>333</p></td><td><p>101</p></td><td><p>8340</p></td><td><p>1</p></td><td><p>Apoio à Formação Profissional</p></td><td><p>1.323.058.130,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>765.541.100,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>498.896.730,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>58.620.300,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>333</p></td><td><p>101</p></td><td><p>8341</p></td><td><p>1</p></td><td><p>Assistência a Educandos</p></td><td><p>17.787.100,00</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>9.026.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>8.737.200,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>23.500,00</p></td></tr><tr><td><p>Total</p></td><td><p>4.610.513.400,00</p></td><td></td><td><p>4.610.513.400,00</p></td></tr></table>
+| ANEXO - III |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DETALHAMENTO DAS AÇÕES |  |  |  |  |  |  |  |  |
+| Órgão: Ministério do Trabalho e Emprego |  |  |  |  |  |  |  |  |
+| Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC |  |  |  |  |  |  |  |  |
+| R$ 1,00 |  |  |  |  |  |  |  |  |
+| Funcional | Programática | Programa/Ação/Produto | Valor | Grupo de Despesa | Detalhamento do Valor |  |  |  |
+| 11 | 122 | 750 | 8301 | 1 | Manutenção dos Serviços Administrativos | 190.718.740,00 | Pessoal e Encargos Sociais | 128.574.940,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 49.275.000,00 |
+|  |  |  |  |  |  |  | Investimentos | 12.868.800,00 |
+| 11 | 122 | 750 | 8308 | 1 | Manutenção dos Serviços de Transportes | 22.835.800,00 | Pessoal e Encargos Sociais | 4.424.100,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 14.232.700,00 |
+|  |  |  |  |  |  |  | Investimentos | 4.179.000,00 |
+| 11 | 122 | 750 | 8309 | 1 | Manutenção e Conservação de Bens Imóveis | 175.536.000,00 | Pessoal e Encargos Sociais | 29.570.900,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 144.090.900,00 |
+|  |  |  |  |  |  |  | Investimentos | 1.874.200,00 |
+| 11 | 122 | 750 | 8310 | 1 | Ações de Informática | 256.797.100,00 | Pessoal e Encargos Sociais | 62.542.400,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 154.521.400,00 |
+|  |  |  |  |  |  |  | Investimentos | 39.733.300,00 |
+| 11 | 122 | 750 | 8311 | 1 | Gestão Administrativa | 87.984.900,00 | Pessoal e Encargos Sociais | 62.022.400,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 25.372.300,00 |
+|  |  |  |  |  |  |  | Investimentos | 590.200,00 |
+| 11 | 122 | 750 | 8313 | 1 | Manutenção Serv. de Documentação e Comunicação | 11.037.700,00 | Pessoal e Encargos Sociais | 8.360.100,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 2.654.400,00 |
+|  |  |  |  |  |  |  | Investimentos | 23.200,00 |
+| 11 | 122 | 750 | 8356 | 1 | Coordenação de Planejamento e Orçamentação | 18.084.800,00 | Pessoal e Encargos Sociais | 13.726.200,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 4.240.000,00 |
+|  |  |  |  |  |  |  | Investimentos | 118.600,00 |
+| 11 | 122 | 750 | 8357 | 1 | Modernização e Melhoria da Rede Física | 534.126.300,00 | Pessoal e Encargos Sociais | 18.284.900,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 31.111.500,00 |
+|  |  |  |  |  |  |  | Investimentos | 411.625.000,00 |
+|  |  |  |  |  |  |  | Inversões Financeiras | 73.104.900,00 |
+| 11 | 123 | 773 | 8314 | 1 | Serviços de Administração e Controle Financeiro | 184.915.470,00 | Pessoal e Encargos Sociais | 64.134.100,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 120.356.470,00 |
+|  |  |  |  |  |  |  | Investimentos | 424.900,00 |
+| 11 | 123 | 773 | 8315 | 1 | Assistência Financeira a Entidades | 161.292.300,00 | Outras Despesas Correntes | 161.292.300,00 |
+| 11 | 128 | 801 | 8318 | 1 | Capacitação de Recursos Humanos | 65.481.500,00 | Pessoal e Encargos Sociais | 23.917.400,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 41.119.600,00 |
+|  |  |  |  |  |  |  | Investimentos | 444.500,00 |
+| 11 | 131 | 253 | 8319 | 1 | Divulgação de Ações Institucionais | 152.340.200,00 | Pessoal e Encargos Sociais | 41.144.300,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 110.856.900,00 |
+|  |  |  |  |  |  |  | Investimentos | 339.000,00 |
+| 11 | 301 | 100 | 8303 | 1 | Assistência Médica e Odontológica aos Servidores | 153.696.600,00 | Pessoal e Encargos Sociais | 1.026.900,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 152.669.700,00 |
+| 11 | 331 | 100 | 8306 | 1 | Auxílio - Transporte aos Servidores | 13.341.500,00 | Outras Despesas Correntes | 13.341.500,00 |
+| 11 | 331 | 100 | 8307 | 1 | Assistência Social a Servidores | 143.178.000,00 | Pessoal e Encargos Sociais | 7.344.800,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 135.833.200,00 |
+| 11 | 333 | 101 | 8327 | 1 | Qualificação Profissional na Área de Com. e Serviços | 1.098.301,260,00 | Pessoal e Encargos Sociais | 790.650.160,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 257.007.000,00 |
+|  |  |  |  |  |  |  | Investimentos | 50.644.100,00 |
+| 11 | 333 | 101 | 8340 | 1 | Apoio à Formação Profissional | 1.323.058.130,00 | Pessoal e Encargos Sociais | 765.541.100,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 498.896.730,00 |
+|  |  |  |  |  |  |  | Investimentos | 58.620.300,00 |
+| 11 | 333 | 101 | 8341 | 1 | Assistência a Educandos | 17.787.100,00 | Pessoal e Encargos Sociais | 9.026.400,00 |
+|  |  |  |  |  |  |  | Outras Despesas Correntes | 8.737.200,00 |
+|  |  |  |  |  |  |  | Investimentos | 23.500,00 |
+| Total | 4.610.513.400,00 |  | 4.610.513.400,00 |  |  |  |  |  |
 
-<table><tr><td><p>ANEXO - III</p></td></tr><tr><td><p>TOTAL POR GRUPO DE DESPESA</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho e Emprego</p></td></tr><tr><td><p>Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC</p></td></tr><tr><td><p>R$ 1,00</p></td></tr><tr><td><p><em>Total</em></p></td><td><p><em>Pessoal e Encargos sociais</em></p></td><td><p><em>Juros e Encargos da Dívida</em></p></td><td><p><em>Outras Despesas Correntes</em></p></td><td><p><em>Investimentos</em></p></td><td><p><em>Inversões Financeiras</em></p></td><td><p><em>Amortização da Dívida</em></p></td></tr><tr><td><p>4.610.513.400,00</p></td><td><p>2.030.291.100,00</p></td><td><p>-</p></td><td><p>1.925.608.800,00</p></td><td><p>581.508.600,00</p></td><td><p>73.104.900,00</p></td><td><p>-</p></td></tr></table>
+| ANEXO - III |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL POR GRUPO DE DESPESA |  |  |  |  |  |  |
+| Órgão: Ministério do Trabalho e Emprego |  |  |  |  |  |  |
+| Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC |  |  |  |  |  |  |
+| R$ 1,00 |  |  |  |  |  |  |
+| *Total* | *Pessoal e Encargos sociais* | *Juros e Encargos da Dívida* | *Outras Despesas Correntes* | *Investimentos* | *Inversões Financeiras* | *Amortização da Dívida* |
+| 4.610.513.400,00 | 2.030.291.100,00 | - | 1.925.608.800,00 | 581.508.600,00 | 73.104.900,00 | - |
 
 ANEXO - IV
 
-<table><tr><td><p></p></td></tr><tr><td><p>Demonstrativo da Receita e da Despesa segundo as Categorias Econômicas</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho e Emprego</p></td></tr><tr><td><p>Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC</p></td></tr><tr><td><p>R$1,00</p></td></tr><tr><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td></td><td><p>4.131.486.600,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p></p></td><td><p>3.955.899.900,00</p></td></tr><tr><td></td><td></td><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Receita de Contribuições</p></td><td><p>2.887.200.000,00</p></td><td><p></p></td><td><p>Pessoal e Encargos sociais</p></td><td><p>2.030.291.100,00</p></td><td><p></p></td></tr><tr><td><p>Receita Patrimonial</p></td><td><p>265.003.200,00</p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>1.925.608.800,00</p></td><td><p></p></td></tr><tr><td><p>Receita de Serviços</p></td><td><p>946.471.800,00</p></td><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Outras Receitas Correntes</p></td><td><p>32.811.600,00</p></td><td><p></p></td><td><p>Superávit do Orçamento Corrente</p></td><td><p></p></td><td><p>175.586.700,00</p></td></tr><tr><td></td><td></td><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>T O T A L</p></td><td></td><td><p>4.131.486.600,00</p></td><td><p>T O T A L</p></td><td><p></p></td><td><p>4.131.486.600,00</p></td></tr><tr><td></td><td></td><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superávit do Orçamento Corrente</p></td><td></td><td><p>175.586.700,00</p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td></td><td><p>8.392.500,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p></p></td><td><p>654.613.500,00</p></td></tr><tr><td></td><td></td><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Alienação de Bens</p></td><td><p>8.392.500,00</p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>581.508.600,00</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p></p></td><td><p>Inversões Financeiras</p></td><td><p>73.104.900,00</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>REC. ARREC. EM EXERC. ANTERIORES</p></td><td></td><td><p>470.634.300,00</p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>T O T A L</p></td><td></td><td><p>4.610.513.400,00</p></td><td><p>T O T A L</p></td><td><p></p></td><td><p>4.610.513.400,00</p><p></p></td></tr></table>
+| Demonstrativo da Receita e da Despesa segundo as Categorias Econômicas |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Órgão: Ministério do Trabalho e Emprego |  |  |  |  |  |
+| Unidade: Serviço Nacional de Aprendizagem Comercial / SENAC |  |  |  |  |  |
+| R$1,00 |  |  |  |  |  |
+| Receita | Despesa |  |  |  |  |
+| Especificação | Parcial | Total | Especificação | Parcial | Total |
+| RECEITAS CORRENTES |  | 4.131.486.600,00 | DESPESAS CORRENTES |  | 3.955.899.900,00 |
+| Receita de Contribuições | 2.887.200.000,00 |  | Pessoal e Encargos sociais | 2.030.291.100,00 |  |
+| Receita Patrimonial | 265.003.200,00 |  | Outras Despesas Correntes | 1.925.608.800,00 |  |
+| Receita de Serviços | 946.471.800,00 |  |  |  |  |
+| Outras Receitas Correntes | 32.811.600,00 |  | Superávit do Orçamento Corrente |  | 175.586.700,00 |
+| T O T A L |  | 4.131.486.600,00 | T O T A L |  | 4.131.486.600,00 |
+| Superávit do Orçamento Corrente |  | 175.586.700,00 |  |  |  |
+| RECEITAS DE CAPITAL |  | 8.392.500,00 | DESPESAS DE CAPITAL |  | 654.613.500,00 |
+| Alienação de Bens | 8.392.500,00 |  | Investimentos | 581.508.600,00 |  |
+|  |  |  | Inversões Financeiras | 73.104.900,00 |  |
+| REC. ARREC. EM EXERC. ANTERIORES |  | 470.634.300,00 |  |  |  |
+| T O T A L |  | 4.610.513.400,00 | T O T A L |  | 4.610.513.400,00 |
 
-<table><tr><td><p>Resumo</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>4.131.486.600,00</p></td><td><p>Despesas Correntes</p></td><td><p>3.955.899.900,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>8.392.500,00</p></td><td><p>Despesas de Capital</p></td><td><p>654.613.500,00</p></td></tr><tr><td><p>Recursos Arrec. em Exerc. Anteriores</p></td><td><p>470.634.300,00</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>4.610.513.400,00</p></td><td><p>Total</p></td><td><p>4.610.513.400,00</p></td></tr></table>
+| Resumo |  |  |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 4.131.486.600,00 | Despesas Correntes | 3.955.899.900,00 |
+| Receitas de Capital | 8.392.500,00 | Despesas de Capital | 654.613.500,00 |
+| Recursos Arrec. em Exerc. Anteriores | 470.634.300,00 |  |  |
+| Total | 4.610.513.400,00 | Total | 4.610.513.400,00 |

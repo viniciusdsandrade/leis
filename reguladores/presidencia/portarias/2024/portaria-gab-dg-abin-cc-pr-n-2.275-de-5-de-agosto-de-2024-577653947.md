@@ -45,4 +45,17 @@ LUIZ FERNANDO CORRÊA
 
 ALTERAÇÕES NA DISTRIBUIÇÃO DE GRATIFICAÇÕES DE REPRESENTAÇÃO DA PRESIDÊNCIA DA REPÚBLICA CONSTANTES DO ANEXO II, ALÍNEA "D", DO DECRETO Nº 11.816, DE 07 DE DEZEMBRO DE 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Gratificação</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Atual</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Nova</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278482</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74820</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278488</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278830</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278464</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278467</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74820</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível IV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278482</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível IV</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46694</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível IV</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>366250</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível IV</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74797</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível V</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>218651</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível V</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Unidade | Gratificação | Quantidade Atual | Quantidade Nova |
+| --- | --- | --- | --- |
+| 278482 | RGA Nível II | 1 | 0 |
+| 74820 | RGA Nível II | 0 | 1 |
+| 278488 | RGA Nível II | 1 | 0 |
+| 278830 | RGA Nível II | 0 | 1 |
+| 278464 | RGA Nível II | 2 | 1 |
+| 278467 | RGA Nível II | 0 | 1 |
+| 74820 | RGA Nível IV | 2 | 1 |
+| 278482 | RGA Nível IV | 0 | 1 |
+| 46694 | RGA Nível IV | 1 | 0 |
+| 366250 | RGA Nível IV | 0 | 1 |
+| 74797 | RGA Nível V | 3 | 2 |
+| 218651 | RGA Nível V | 0 | 1 |

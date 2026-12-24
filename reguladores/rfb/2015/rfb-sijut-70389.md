@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70389/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70389/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70389"
-sha256_texto: "8e6497b71ba5176b57fd1d24ecf814f4f5bd4d9e479f38baea8afc15b19ed0b5"
+sha256_texto: "277a5891dac991a2f398ffb7d520258894d597e2c2689fccf2d58aa23af96ce4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 86, de 14 de dezembro de 2015
@@ -41,4 +41,14 @@ Classificação de produtos para efeito de cálculo e pagamento de IPI
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>COQUETEL  				COROTE MORANGO</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>C</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>COQUETEL  				COROTE PESSEGO</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>C</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>COQUETEL  				COROTE LIMAO</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>C</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>SKARLOFF  				ICE LIMAO COQUETEL ALCOOLICO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>SKARLOFF  				ICE KIWI COQUETEL ALCOOLICO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>SKARLOFF  				ICE FRUTAS VERMELHAS COQUETEL ALCOOLICO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>SKARLOFF  				ICE AÇAI E GUARANA COQUETEL ALCOOLICO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>SKARLOFF  				ICE GREEN APPLE COQUETEL ALCOOLICO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>56.925.019/0001-01</p>  			</td>  			<td>  				<p>SKARLOFF  				ICE LIMAO COQUETEL ALCOOLICO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>B</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 56.925.019/0001-01 | COQUETEL COROTE MORANGO | De 376ml até 670ml | 2206.00.90 | C |
+| 56.925.019/0001-01 | COQUETEL COROTE PESSEGO | De 376ml até 670ml | 2206.00.90 | C |
+| 56.925.019/0001-01 | COQUETEL COROTE LIMAO | De 376ml até 670ml | 2206.00.90 | C |
+| 56.925.019/0001-01 | SKARLOFF ICE LIMAO COQUETEL ALCOOLICO | De 181ml até 375ml | 2206.00.90 | B |
+| 56.925.019/0001-01 | SKARLOFF ICE KIWI COQUETEL ALCOOLICO | De 181ml até 375ml | 2206.00.90 | B |
+| 56.925.019/0001-01 | SKARLOFF ICE FRUTAS VERMELHAS COQUETEL ALCOOLICO | De 181ml até 375ml | 2206.00.90 | B |
+| 56.925.019/0001-01 | SKARLOFF ICE AÇAI E GUARANA COQUETEL ALCOOLICO | De 181ml até 375ml | 2206.00.90 | B |
+| 56.925.019/0001-01 | SKARLOFF ICE GREEN APPLE COQUETEL ALCOOLICO | De 181ml até 375ml | 2206.00.90 | B |
+| 56.925.019/0001-01 | SKARLOFF ICE LIMAO COQUETEL ALCOOLICO | De 181ml até 375ml | 2206.00.90 | B |

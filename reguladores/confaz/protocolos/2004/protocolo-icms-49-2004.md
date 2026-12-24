@@ -41,7 +41,8 @@ I – a cláusula primeira:
 
 II – o item 39 do Anexo Único:
 
-<table><tr><td>            <p>     "39    </p>   </td>   <td>            <p>     Rolamentos de esferas, de roletes ou de agulhas 8482".    </p>   </td>   <td>    <p>    </p>   </td>  </tr></table>
+| "39 | Rolamentos de esferas, de roletes ou de agulhas 8482". |
+| --- | --- |
 
 Cláusula segunda Ficam estendidas as disposições contidas no Protocolo ICMS 36/04, de 24 de setembro de 2004:
 

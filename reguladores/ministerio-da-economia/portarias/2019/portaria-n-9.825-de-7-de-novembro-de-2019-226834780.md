@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Logradouro</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>DF</p></td><td><p>Brasília</p></td><td><p>8.751</p></td><td><p>1º Ofício do Registro de Imóveis</p></td><td><p>AOS 03 - ST de Habitações Coletivas - Octogonal Sul</p></td><td><p>Terreno</p></td><td><p>64.949,00m²</p></td></tr></table>
+| UF | Município | Matrícula | Cartório | Logradouro | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| DF | Brasília | 8.751 | 1º Ofício do Registro de Imóveis | AOS 03 - ST de Habitações Coletivas - Octogonal Sul | Terreno | 64.949,00m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

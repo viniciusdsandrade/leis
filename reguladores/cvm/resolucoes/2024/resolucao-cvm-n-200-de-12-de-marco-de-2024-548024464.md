@@ -71,7 +71,18 @@ V - constituir ônus reais sobre os imóveis integrantes do patrimônio da class
 
 Conteúdo do Informe Mensal, conforme previsto no art. 36, I, do Anexo Normativo III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do Fundo</p></td>      <td rowspan="1" colspan="1"><p>CNPJ do Fundo</p></td>      <td rowspan="1" colspan="2"><p>Data de Funcionamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>.....................................................................................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Informações do Passivo</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>.....................................................................................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="3"><p>Provisões por garantias prestadas (fiança, aval, aceite ou outra coobrigação)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Informações adicionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="3"><p>Valor total dos imóveis objeto de ônus reais</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="3"><p>Valor total das garantias prestadas em operações da classe</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="3"><p>Valor total das garantias prestadas em operações de cotistas (art. 32, § 3º, Anexo Normativo III)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome do Fundo</td><td>CNPJ do Fundo</td><td colspan="2">Data de Funcionamento</td></tr>
+<tr><td colspan="5">.....................................................................................................................................................</td></tr>
+<tr><td colspan="4">Informações do Passivo</td><td>Valor (R$)</td></tr>
+<tr><td colspan="5">.....................................................................................................................................................</td></tr>
+<tr><td>22</td><td colspan="3">Provisões por garantias prestadas (fiança, aval, aceite ou outra coobrigação)</td><td></td></tr>
+<tr><td colspan="5">Informações adicionais</td></tr>
+<tr><td>23</td><td colspan="3">Valor total dos imóveis objeto de ônus reais</td><td></td></tr>
+<tr><td>24</td><td colspan="3">Valor total das garantias prestadas em operações da classe</td><td></td></tr>
+<tr><td>25</td><td colspan="3">Valor total das garantias prestadas em operações de cotistas (art. 32, § 3º, Anexo Normativo III)</td><td></td></tr>
+</table>
 
 .........................................................................................................................."(NR)
 

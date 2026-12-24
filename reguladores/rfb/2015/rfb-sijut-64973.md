@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64973/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64973/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64973"
-sha256_texto: "debf18f62edacfe69c10cc4248f9b98b9078d94378fcf87fdfc0f36073c24efb"
+sha256_texto: "3b677e3b4f09f5e6678cce3e4a076836fd92c449390b6526c7cfb42641e4aaff"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 30, de 8 de junho de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM VITÓRIA DA CONQUISTA/BA, no uso da i
 
 **Art. 1º** Nulas, com efeitos retroativos às respectivas datas de abertura, as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) dos seguintes empresários (individuais), em virtude de vício no ato cadastral:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>Número  			de Inscrição no CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fernando  			Rangel Ezacaria 30464548802</p>  		</td>  		<td>  			<p>17.707.620/0001-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Romário  			Almeida Muniz 04550248556</p>  		</td>  		<td>  			<p>21.499.054/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Eli  			Mendes dos Santos Correia 16538366520</p>  		</td>  		<td>  			<p>14.753.192/0001-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Janine  			Miranda Lima 03948345503</p>  		</td>  		<td>  			<p>11.917.722/0001-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Maria  			das Virgens Silva 73403830500</p>  		</td>  		<td>  			<p>15.418.112/0001-34</p>  		</td>  	</tr>  </table>
+| Nome Empresarial | Número de Inscrição no CNPJ |
+| --- | --- |
+| Fernando Rangel Ezacaria 30464548802 | 17.707.620/0001-68 |
+| Romário Almeida Muniz 04550248556 | 21.499.054/0001-13 |
+| Eli Mendes dos Santos Correia 16538366520 | 14.753.192/0001-11 |
+| Janine Miranda Lima 03948345503 | 11.917.722/0001-21 |
+| Maria das Virgens Silva 73403830500 | 15.418.112/0001-34 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

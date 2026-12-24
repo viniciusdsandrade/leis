@@ -29,8 +29,41 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25915 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>4.360.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4</p></td><td><p>Seguro Desemprego</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.360.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4 0001</p></td><td><p>Seguro Desemprego - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.360.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>200.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>380</p></td><td><p>1.160.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581</p></td><td><p>Abono Salarial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581 0001</p></td><td><p>Abono Salarial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>380</p></td><td><p>3.000.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>4.360.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.360.000.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25915 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 4.360.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 11 331 | 2071 00H4 | Seguro Desemprego |  |  |  |  |  |  | 1.360.000.000 |
+| 11 331 | 2071 00H4 0001 | Seguro Desemprego - Nacional |  |  |  |  |  |  | 1.360.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 150 | 200.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 380 | 1.160.000.000 |
+| 11 331 | 2071 0581 | Abono Salarial |  |  |  |  |  |  | 3.000.000.000 |
+| 11 331 | 2071 0581 0001 | Abono Salarial - Nacional |  |  |  |  |  |  | 3.000.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 380 | 3.000.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 4.360.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.360.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25915 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>4.360.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4</p></td><td><p>Seguro Desemprego</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.360.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4 0001</p></td><td><p>Seguro Desemprego - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.360.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>1.360.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581</p></td><td><p>Abono Salarial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 0581 0001</p></td><td><p>Abono Salarial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.000.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>3.000.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>4.360.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.360.000.000</p></td></tr><tr><td><p></p></td><td></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25915 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 4.360.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 11 331 | 2071 00H4 | Seguro Desemprego |  |  |  |  |  |  | 1.360.000.000 |
+| 11 331 | 2071 00H4 0001 | Seguro Desemprego - Nacional |  |  |  |  |  |  | 1.360.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 1.360.000.000 |
+| 11 331 | 2071 0581 | Abono Salarial |  |  |  |  |  |  | 3.000.000.000 |
+| 11 331 | 2071 0581 0001 | Abono Salarial - Nacional |  |  |  |  |  |  | 3.000.000.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 3.000.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 4.360.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.360.000.000 |  |  |  |  |  |  |  |  |

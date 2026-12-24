@@ -67,10 +67,23 @@ MARCOS DE CASTRO SIMANOVIC
 
 O Grupo de Assessoramento Técnico do Plano de Ação Nacional para a Conservação do Peixe-boi marinho será composto pelos seguintes agentes públicos da administração pública federal:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador(a)</p></td>      <td rowspan="1" colspan="1"><p>Fábio Adônis Gouveia Carneiro da Cunha</p></td>      <td rowspan="1" colspan="1"><p>Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos (ICMBio/CMA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Edivaldo Herculano Correa de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Pará (UFPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Iran Campello Normande</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Marinha da Lagoa do Jequiá (ICMBio/RESEX Marinha Lagoa do Jequiá)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Laura Moreira de Andrade Reis</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Monitoramento da Biodiversidade (ICMBio/COMOB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Salvatore Siciliano</p></td>      <td rowspan="1" colspan="1"><p>Fundação Oswaldo Cruz (Fiocruz)</p></td>     </tr>    </tbody>   </table>
+| Função | Nome | Instituição |
+| --- | --- | --- |
+| Coordenador(a) | Fábio Adônis Gouveia Carneiro da Cunha | Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos (ICMBio/CMA) |
+|  | Edivaldo Herculano Correa de Oliveira | Universidade Federal do Pará (UFPA) |
+|  | Iran Campello Normande | Reserva Extrativista Marinha da Lagoa do Jequiá (ICMBio/RESEX Marinha Lagoa do Jequiá) |
+|  | Laura Moreira de Andrade Reis | Coordenação de Monitoramento da Biodiversidade (ICMBio/COMOB) |
+|  | Salvatore Siciliano | Fundação Oswaldo Cruz (Fiocruz) |
 
 ## ANEXO II
 
 O Grupo de Assessoramento Técnico do Plano de Ação Nacional para a Conservação do Peixe-boi marinho será composto pelos seguintes convidados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandra Fernandes Costa</p></td>      <td rowspan="1" colspan="1"><p>Instituto Bicho D'água</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Augusto Carlos da Bôaviagem Freire</p></td>      <td rowspan="1" colspan="1"><p>Universidade do Estado do Rio Grande do Norte (UERN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Löffler Niemeyer Attademo</p></td>      <td rowspan="1" colspan="1"><p>Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos (ICMBio/CMA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flávio José de Lima Silva</p></td>      <td rowspan="1" colspan="1"><p>Universidade do Estado do Rio Grande do Norte (UERN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Roberta Gomes de Carvalho</p></td>      <td rowspan="1" colspan="1"><p>Área de Proteção Ambiental da Costa dos Corais (ICMBio/APACC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Neusa Renata Emin de Lima</p></td>      <td rowspan="1" colspan="1"><p>Museu Paraense Emílio Goeldi (MPEG)</p></td>     </tr>    </tbody>   </table>
+| Nome | Instituição |
+| --- | --- |
+| Alexandra Fernandes Costa | Instituto Bicho D'água |
+| Augusto Carlos da Bôaviagem Freire | Universidade do Estado do Rio Grande do Norte (UERN) |
+| Fernanda Löffler Niemeyer Attademo | Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos (ICMBio/CMA) |
+| Flávio José de Lima Silva | Universidade do Estado do Rio Grande do Norte (UERN) |
+| Maria Roberta Gomes de Carvalho | Área de Proteção Ambiental da Costa dos Corais (ICMBio/APACC) |
+| Neusa Renata Emin de Lima | Museu Paraense Emílio Goeldi (MPEG) |

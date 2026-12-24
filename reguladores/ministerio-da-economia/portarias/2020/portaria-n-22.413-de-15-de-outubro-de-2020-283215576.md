@@ -25,7 +25,9 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 **Art. 1º** Restringir o seguinte código de fonte de recursos apenas para utilização em registros que envolvam superávit financeiro, por meio de sua exclusão da tabela "b" do Anexo I da Portaria SECAD/SOF nº 15.073, de 26 de dezembro de 2019, concomitantemente à sua inclusão na tabela "c" do mesmo ato normativo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Contribuição para os Programas Especiais (Pin e Proterra)</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 15 | Contribuição para os Programas Especiais (Pin e Proterra) |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

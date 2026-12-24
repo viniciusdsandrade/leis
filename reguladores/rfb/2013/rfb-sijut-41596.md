@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41596"
-sha256_texto: "0fedb99491c7b379d316991d10b471d7940c58cae2602d1bd62411aad465735f"
+sha256_texto: "16695585ae68f3d0f2bb6744a1f4292293cdc02018bfaf300a576d94dfe14ed7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 118, de 24 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Restabelecer, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, suspensa que foi na forma do § 1º do artigo 29 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>EDISON GIORDANO - BAZAR - IMPORTAÇÃO E EXPORTAÇÃO    LTDA. - ME</p>    </td>    <td>    <p>05.544.954/0001-89</p>    </td>    <td>    <p>19515.721094/2012-24</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| EDISON GIORDANO - BAZAR - IMPORTAÇÃO E EXPORTAÇÃO LTDA. - ME | 05.544.954/0001-89 | 19515.721094/2012-24 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

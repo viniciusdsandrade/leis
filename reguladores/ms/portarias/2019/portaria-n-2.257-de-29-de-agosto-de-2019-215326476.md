@@ -37,7 +37,9 @@ Considerando a proposta aprovada no SAIPS nº 98572, constante do NUP-SEI nº 25
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGURG/DAHU/SAES/MS, conforme § 1º do Inciso V do art. 83, do Capitulo V, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>RS</p></td><td><p>Vacaria</p></td><td><p>432250</p></td><td><p>7021909</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.036015/2013-60</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td><td><p>98572</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Vacaria | 432250 | 7021909 | Opção III | 82.01 | 25000.036015/2013-60 | R$ 840.000,00 | Municipal | 98572 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

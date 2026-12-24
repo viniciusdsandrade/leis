@@ -45,7 +45,16 @@ ll - Pessoa Jurídica - R$ 1.490,40 (um mil, quatrocentos e noventa e quarenta c
 
 **§ 2º** - Para os requerentes de primeiro registro que colarem grau de dezembro de 2024 até dezembro em 2025 terão um desconto de 50% nos valores da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TABELA DESCONTOS 1º REGISTRO</p><p>ANUIDADE PESSOA FÍSICA 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/12 = R$ 301,53</p></td>      <td rowspan="1" colspan="1"><p>JANEIRO A JULHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05/12 = R$ 251,28</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04/12 = R$ 201,02</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03/12 = R$ 150,77</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02/12 = R$ 100,51</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/12 = ISENTO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TABELA DESCONTOS 1º REGISTRO<br>ANUIDADE PESSOA FÍSICA 2025</td></tr>
+<tr><td>06/12 = R$ 301,53</td><td>JANEIRO A JULHO</td></tr>
+<tr><td>05/12 = R$ 251,28</td><td>AGOSTO</td></tr>
+<tr><td>04/12 = R$ 201,02</td><td>SETEMBRO</td></tr>
+<tr><td>03/12 = R$ 150,77</td><td>OUTUBRO</td></tr>
+<tr><td>02/12 = R$ 100,51</td><td>NOVEMBRO</td></tr>
+<tr><td>01/12 = ISENTO</td><td>DEZEMBRO</td></tr>
+</table>
 
 **Art. 2º** - Será concedido desconto sobre a anuidade de Pessoa Física, nos seguintes termos:
 

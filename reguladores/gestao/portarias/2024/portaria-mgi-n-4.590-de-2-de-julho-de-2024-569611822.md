@@ -51,6 +51,12 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista em Ciência e Tecnologia</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisador</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnologista</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Analista em Ciência e Tecnologia | Nível Superior | 11 |
+| Pesquisador | Nível Superior | 5 |
+| Tecnologista | Nível Superior | 4 |
+| Total | - | 20 |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Referência: Processo nº 14021.147054/2023-07.</p></td>      <td rowspan="1" colspan="1"><p>SEI nº 43252832</p></td>     </tr>    </tbody>   </table>
+| Referência: Processo nº 14021.147054/2023-07. | SEI nº 43252832 |
+| --- | --- |

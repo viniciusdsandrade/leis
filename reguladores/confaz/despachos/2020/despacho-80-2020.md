@@ -27,16 +27,23 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bluway Sistemas Ltda ME</p> <p>Rua 2 de Setembro, 3753, Itoupava Norte</p> <p>Blumenau/SC</p> <p>CEP: 89.053-195</p> </td> <td> <p>03.522.601/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0362020</p> <p>Nome: Utilishop-PDV</p> <p>Versão: 4.1.2.0</p> <p>Código MD5: 1E39DEE322845F8943E4257413C4772D PDV</p> <p>Data do término da análise: 19/10/2020</p> </td> </tr><tr><td> <p>Useall Software Ltda</p> <p>Rua Visconde de Cairú, 630, Santa Bárbara</p> <p>Criciúma/SC</p> <p>CEP: 88.804-320</p> </td> <td> <p>03.907.818/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0372020</p> <p>Nome: Useall Loja</p> <p>Versão: 1.9.4.0</p> <p>Código MD5: BFC1B4405F6FE33AAB3528C8C13652BE USEALL_LOJA</p> <p>Data do término da análise: 21/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bluway Sistemas Ltda ME<br>Rua 2 de Setembro, 3753, Itoupava Norte<br>Blumenau/SC<br>CEP: 89.053-195 | 03.522.601/0001-52 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0362020<br>Nome: Utilishop-PDV<br>Versão: 4.1.2.0<br>Código MD5: 1E39DEE322845F8943E4257413C4772D PDV<br>Data do término da análise: 19/10/2020 |
+| Useall Software Ltda<br>Rua Visconde de Cairú, 630, Santa Bárbara<br>Criciúma/SC<br>CEP: 88.804-320 | 03.907.818/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0372020<br>Nome: Useall Loja<br>Versão: 1.9.4.0<br>Código MD5: BFC1B4405F6FE33AAB3528C8C13652BE USEALL\_LOJA<br>Data do término da análise: 21/10/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Centrium Informática Ltda</p> <p>Rua João Picolli, 104, Apto. 204, Centro</p> <p>Jaraguá do Sul/SC</p> <p>CEP: 89.251-590</p> </td> <td> <p>72.227.986/0001-48</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3642020</p> <p>Nome: Sistema Administr. Integrado Centrium</p> <p>Versão: 13.00</p> <p>Código MD5: 90782BEA91CA0DECE725D5DA2A7650BE</p> <p>Data do término da análise: 20/10/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Centrium Informática Ltda<br>Rua João Picolli, 104, Apto. 204, Centro<br>Jaraguá do Sul/SC<br>CEP: 89.251-590 | 72.227.986/0001-48 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3642020<br>Nome: Sistema Administr. Integrado Centrium<br>Versão: 13.00<br>Código MD5: 90782BEA91CA0DECE725D5DA2A7650BE<br>Data do término da análise: 20/10/2020 |
 
 II - Constatado “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TOTVS Hospitality Ltda</p> <p>Rua Visconde de Inhaúma, 83, 11° Andar, Centro</p> <p>Rio de Janeiro/RJ</p> <p>CEP: 20.091-007</p> </td> <td> <p>09.131.273/0001-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0112020</p> <p>Nome: VISUAL HOTAL FULL – VHF CAIXA</p> <p>Versão: 6.11.15.20</p> <p>Código MD5: 4EFA58F4A35269C7B4EC35100B6B7C81</p> <p> Data do término da análise: 21/10/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TOTVS Hospitality Ltda<br>Rua Visconde de Inhaúma, 83, 11° Andar, Centro<br>Rio de Janeiro/RJ<br>CEP: 20.091-007 | 09.131.273/0001-40 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0112020<br>Nome: VISUAL HOTAL FULL – VHF CAIXA<br>Versão: 6.11.15.20<br>Código MD5: 4EFA58F4A35269C7B4EC35100B6B7C81<br>Data do término da análise: 21/10/2020 |
 
 RENATA LARISSA SILVESTRE

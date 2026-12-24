@@ -37,10 +37,17 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Identificação e Delimitação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>    </tbody>   </table>
+| Coordenação-Geral de Identificação e Delimitação | 1 | Coordenador-Geral | DAS 101.4 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Serviço | 3 | Chefe | FCPE 101.1 |
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÕES DAS FRENTES DE PROTEÇÃO ETNOAMBIENTAL</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>    </tbody>   </table>
+| COORDENAÇÕES DAS FRENTES DE PROTEÇÃO ETNOAMBIENTAL | 11 | Coordenador | DAS 101.3 |
+| --- | --- | --- | --- |
+| Serviço | 14 | Chefe | DAS 101.1 |
 
 ........................................................................................................................" (NR)

@@ -41,4 +41,8 @@ São Paulo, SP, 15 de março de 2002.
 
 ANEXO ÚNICO
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      DESCRIÇÃO     </p>    </td>    <td>               <p>      Quantidade     </p>    </td>    <td>               <p>      Unidade     </p>    </td>    <td>               <p>      NBM/SH     </p>    </td>   </tr><tr><td>               <p>      1     </p>    </td>    <td>               <p>      CAPTOPRIL 25mg     </p>    </td>    <td>               <p>      12.000     </p>    </td>    <td>               <p>      CAIXA     </p>    </td>    <td>               <p>      3003.9049     </p>    </td>   </tr><tr><td>               <p>      2     </p>    </td>    <td>               <p>      CEFALEXIN 500mg     </p>    </td>    <td>               <p>      12.000     </p>    </td>    <td>               <p>      CAIXA     </p>    </td>    <td>               <p>      3003.2052     </p>    </td>   </tr><tr><td>               <p>      3     </p>    </td>    <td>               <p>      METHYLDOPA 500mg     </p>    </td>    <td>               <p>      12.000     </p>    </td>    <td>               <p>      CAIXA     </p>    </td>    <td>               <p>      3003.9045     </p>    </td>   </tr></table>
+| Item | DESCRIÇÃO | Quantidade | Unidade | NBM/SH |
+| --- | --- | --- | --- | --- |
+| 1 | CAPTOPRIL 25mg | 12.000 | CAIXA | 3003.9049 |
+| 2 | CEFALEXIN 500mg | 12.000 | CAIXA | 3003.2052 |
+| 3 | METHYLDOPA 500mg | 12.000 | CAIXA | 3003.9045 |

@@ -23,7 +23,9 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de material biológico estão autorizadas para o pesquisador estrangeiro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>William Justin Cooper</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Universidade George Mason EUA</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| William Justin Cooper | Americana | Universidade George Mason EUA |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para as localidades do estado do Amazonas: Município Rio Preto da Eva; Presidente Figueiredo; áreas da ARIE PDBFF (Projeto Dinâmica Biológica de Fragmentos Florestais) - coordenadas principais: Latitude: -2,929058. Longitude: -59,976408, com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 24948-6.
 

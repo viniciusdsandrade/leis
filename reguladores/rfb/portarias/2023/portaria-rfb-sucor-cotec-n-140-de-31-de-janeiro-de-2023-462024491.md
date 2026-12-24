@@ -31,4 +31,6 @@ FELIPE MENDES MORAES
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento de sistemas corporativos na área de tecnologia da informação</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>1,78</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| Desenvolvimento de sistemas corporativos na área de tecnologia da informação | 1,0 | 1,78 |

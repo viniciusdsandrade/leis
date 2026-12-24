@@ -21,7 +21,17 @@ O REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, no uso de suas atribuições legais
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Artes Visuais e Design/Cidade Universitária Prof. José Aloísio de Campos, objeto do Edital nº 001/2022, publicado no D.O.U. em 21/01/2022, e no Correio de Sergipe em 22/01/2022, retificado através dos Editais de Retificação nº 1, 2 e 3, publicados no DOU em 10/02/2022, 07/03/2022 e 26/04/2022, respectivamente, e Edital Complementar, publicado no D.O.U em 18/03/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Matérias de Ensino</strong></p></td>      <td rowspan="1" colspan="1"><p>Design e Ciência; Design e Estética</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Disciplinas</strong></p></td>      <td rowspan="1" colspan="1"><p>Projeto de Identidade Visual, Ergonomia, Projeto em Embalagem, Projeto em Tipografia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cargo/Nível</strong></p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Regime de Trabalho</strong></p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Resultado Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ampla Concorrência</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: ISADORA BURMEISTER DICKIE - 79,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Lei nº 12.990/2014)</strong></p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Decreto nº 3.298/1999)</strong></p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Matérias de Ensino</strong></td><td>Design e Ciência; Design e Estética</td></tr>
+<tr><td><strong>Disciplinas</strong></td><td>Projeto de Identidade Visual, Ergonomia, Projeto em Embalagem, Projeto em Tipografia</td></tr>
+<tr><td><strong>Cargo/Nível</strong></td><td>Adjunto-A - Nível I</td></tr>
+<tr><td><strong>Regime de Trabalho</strong></td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2"><strong>Resultado Final</strong></td></tr>
+<tr><td><strong>Ampla Concorrência</strong></td><td>1º LUGAR: ISADORA BURMEISTER DICKIE - 79,21</td></tr>
+<tr><td><strong>Cotas (Lei nº 12.990/2014)</strong></td><td>Nenhum candidato aprovado</td></tr>
+<tr><td><strong>Cotas (Decreto nº 3.298/1999)</strong></td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

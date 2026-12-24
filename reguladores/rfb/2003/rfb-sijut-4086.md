@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4086/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4086/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4086"
-sha256_texto: "aad34d6f9ae27dab647daa3f08d8a816eb687546a05a2f7af45470267c196cf5"
+sha256_texto: "4ba6922206402df65a3c06311007f921556a10211b2fa80265c4458550c5cc2b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 23, de 23 de abril de 2003
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: PEUGEOT BOXER 15 LUG Versão: Minibus Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>     <p>Nome do veículo: PEUGEOT    BOXER 15 LUG </p>    <p>Versão: Minibus</p>    <p>Capacidade de transporte:    15 (quinze) pessoas sentadas, incluindo o motorista</p>    <p>Tipo de Ignição: por    compressão </p>    <p>Cilindradas: 2.800cm³</p>     <p>Marca: Peugeot</p>    <p>Fabricante: Iveco Fiat    Brasil Ltda - Brasil</p>    <p>Ano/modelo: 2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: PEUGEOT BOXER 15 LUG
+
+Versão: Minibus
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2003

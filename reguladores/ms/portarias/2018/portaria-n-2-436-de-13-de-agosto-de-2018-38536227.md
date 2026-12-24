@@ -29,7 +29,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art.1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional- UCINCo e leitos da Unidade de Cuidado Intermediário Neonatal Canguru- UCINCa do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Leito: 28.02 UCINCo</p></td></tr><tr><td><p>Proposta SAIPS: 14.304</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>CNES: 2209195</p></td><td><p>Santa Casa de Misericórdia Nossa Senhora do Patrocínio - Irmandade Nossa Senhora do Patrocínio - Patrocínio/MG</p></td><td><p>3</p></td><td><p>157.680,00</p></td></tr><tr><td><p>Leito: 28.03 UCINCa</p></td></tr><tr><td></td></tr><tr><td><p>Proposta SAIPS: 14.303</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>CNES: 2209195</p></td><td><p>Santa Casa de Misericórdia Nossa Senhora do Patrocínio - Irmandade Nossa Senhora do Patrocínio - Patrocínio/MG</p></td><td><p>2</p></td><td><p>98.550,00</p></td></tr><tr><td><p>TOTAL ANUAL R$ 256.230,00</p></td></tr><tr><td></td></tr></table>
+| Leito: 28.02 UCINCo |  |  |  |
+| --- | --- | --- | --- |
+| Proposta SAIPS: 14.304 | Hospital | Nº leitos | Valor Anual |
+| CNES: 2209195 | Santa Casa de Misericórdia Nossa Senhora do Patrocínio - Irmandade Nossa Senhora do Patrocínio - Patrocínio/MG | 3 | 157.680,00 |
+| Leito: 28.03 UCINCa |  |  |  |
+| Proposta SAIPS: 14.303 | Hospital | Nº leitos | Valor Anual |
+| CNES: 2209195 | Santa Casa de Misericórdia Nossa Senhora do Patrocínio - Irmandade Nossa Senhora do Patrocínio - Patrocínio/MG | 2 | 98.550,00 |
+| TOTAL ANUAL R$ 256.230,00 |  |  |  |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título IV, terão suspensos os efeitos de seu cadastramento.
 

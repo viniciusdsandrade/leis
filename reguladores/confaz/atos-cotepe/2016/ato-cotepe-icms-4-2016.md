@@ -27,7 +27,33 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>UF</p> </td> <td> <p>Temperatura - º C</p> </td> <td> <p>Gasolina A - FCV</p> </td> <td> <p>Óleo Diesel - FCV</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>AC</p> </td> <td> <p>27,0</p> </td> <td> <p>0,9923</p> </td> <td> <p>0,9943</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>AL</p> </td> <td> <p>27,5</p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>AM</p> </td> <td> <p>29,0</p> </td> <td> <p>0,9901</p> </td> <td> <p>0,9927</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>AP</p> </td> <td> <p>28,0</p> </td> <td> <p>0,9912</p> </td> <td> <p>0,9935</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>BA</p> </td> <td> <p>27,0</p> </td> <td> <p>0,9923</p> </td> <td> <p>0,9943</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>CE</p> </td> <td> <p>29,0</p> </td> <td> <p>0,9901</p> </td> <td> <p>0,9927</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>DF</p> </td> <td> <p>23,5</p> </td> <td> <p>0,9962</p> </td> <td> <p>0,9971</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>ES</p> </td> <td> <p>25,5</p> </td> <td> <p>0,9945</p> </td> <td> <p>0,9955</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>GO</p> </td> <td> <p>25,5</p> </td> <td> <p>0,9940</p> </td> <td> <p>0,9955</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>MA</p> </td> <td> <p>29,5</p> </td> <td> <p>0,9895</p> </td> <td> <p>0,9923</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>MG</p> </td> <td> <p>24,0</p> </td> <td> <p>0,9956</p> </td> <td> <p>0,9967</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>PA</p> </td> <td> <p>29,0</p> </td> <td> <p>0,9901</p> </td> <td> <p>0,9927</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>PB</p> </td> <td> <p>27,5</p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>PE</p> </td> <td> <p>27,5</p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>PI</p> </td> <td> <p>30,0</p> </td> <td> <p>0,9890</p> </td> <td> <p>0,9918</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>PR</p> </td> <td> <p>22,0</p> </td> <td> <p>0,9978</p> </td> <td> <p>0,9984</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>RJ</p> </td> <td> <p>24,0</p> </td> <td> <p>0,9956</p> </td> <td> <p>0,9967</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>RN</p> </td> <td> <p>29,5</p> </td> <td> <p>0,9895</p> </td> <td> <p>0,9923</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>RO</p> </td> <td> <p>27,5</p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>RR</p> </td> <td> <p>29,5</p> </td> <td> <p>0,9895</p> </td> <td> <p>0,9923</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>RS</p> </td> <td> <p>20,0</p> </td> <td> <p>1,0000</p> </td> <td> <p>1,0000</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>SC</p> </td> <td> <p>20,0</p> </td> <td> <p>1,0000</p> </td> <td> <p>1,0000</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>SE</p> </td> <td> <p>27,5</p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>SP</p> </td> <td> <p>23,0</p> </td> <td> <p>0,9967</p> </td> <td> <p>0,9976</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>TO</p> </td> <td> <p>28,5</p> </td> <td> <p>0,9906</p> </td> <td> <p>0,9931</p> </td> </tr></tbody></table>
+| Item | UF | Temperatura - º C | Gasolina A - FCV | Óleo Diesel - FCV |
+| --- | --- | --- | --- | --- |
+| 1 | AC | 27,0 | 0,9923 | 0,9943 |
+| 2 | AL | 27,5 | 0,9917 | 0,9939 |
+| 3 | AM | 29,0 | 0,9901 | 0,9927 |
+| 4 | AP | 28,0 | 0,9912 | 0,9935 |
+| 5 | BA | 27,0 | 0,9923 | 0,9943 |
+| 6 | CE | 29,0 | 0,9901 | 0,9927 |
+| 7 | DF | 23,5 | 0,9962 | 0,9971 |
+| 8 | ES | 25,5 | 0,9945 | 0,9955 |
+| 9 | GO | 25,5 | 0,9940 | 0,9955 |
+| 10 | MA | 29,5 | 0,9895 | 0,9923 |
+| 11 | MG | 24,0 | 0,9956 | 0,9967 |
+| 12 | PA | 29,0 | 0,9901 | 0,9927 |
+| 13 | PB | 27,5 | 0,9917 | 0,9939 |
+| 14 | PE | 27,5 | 0,9917 | 0,9939 |
+| 15 | PI | 30,0 | 0,9890 | 0,9918 |
+| 16 | PR | 22,0 | 0,9978 | 0,9984 |
+| 17 | RJ | 24,0 | 0,9956 | 0,9967 |
+| 18 | RN | 29,5 | 0,9895 | 0,9923 |
+| 19 | RO | 27,5 | 0,9917 | 0,9939 |
+| 20 | RR | 29,5 | 0,9895 | 0,9923 |
+| 21 | RS | 20,0 | 1,0000 | 1,0000 |
+| 22 | SC | 20,0 | 1,0000 | 1,0000 |
+| 23 | SE | 27,5 | 0,9917 | 0,9939 |
+| 24 | SP | 23,0 | 0,9967 | 0,9976 |
+| 25 | TO | 28,5 | 0,9906 | 0,9931 |
 
 ”.
 

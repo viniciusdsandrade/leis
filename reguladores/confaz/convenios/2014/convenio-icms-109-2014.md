@@ -77,4 +77,26 @@ IV - não autoriza restituição ou compensação de importância já paga.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>FIO-MÁQ.DENT./NERV./SUL./REL.OBTIDO - LAMINAGEM</p> </td> <td> <p>72131000</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>BARRAS FERRO/AÇO,LAM.QUEN.DENT.P/LAMINAG.</p> </td> <td> <p>72142000</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>OUTS.BARRAS,FERRO/AÇO OBTIDAS,ACAB.A FRIO</p> </td> <td> <p>72155000</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p> TUBOS RÍGIDOS DE POLÍMEROS DE ETILENO</p> </td> <td> <p>39172100</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>OUTRAS OBRAS DE FERRO OU AÇO</p> </td> <td> <p>73269090</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>OUTRAS OBRAS DE COBRE</p> </td> <td> <p>74199990</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>TORRES E PÓRTICOS,FER.FUND./AÇO EXC.9406 </p> </td> <td> <p>73082000</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>OUTS.TRANÇAS,LINGAS,SEMELH.FER./AÇO Ñ ISOL.</p> </td> <td> <p>73129000</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>OUTRAS OBRAS MOLDADAS, DE AÇO</p> </td> <td> <p>73259910</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>OUTS.TUBOS NÃO REFORÇADOS D/POLIPROPILENO</p> </td> <td> <p>39173229</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>ISOLADORES DE VIDRO,P/USO ELÉTRICOS </p> </td> <td> <p>85461000</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914</p> </td> <td> <p>39173229</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>ISOLADORES DE VIDRO,P/USO ELÉTRICOS</p> </td> <td> <p>85461000</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914</p> </td> <td> <p>39269090</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>OUTRAS OBRAS DE ALUMÍNIO</p> </td> <td> <p>76169900</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>EQUIP.TERM./REP.FIB.ÓTICAS.VELOC.&gt;2,5GBITS/S.</p> </td> <td> <p>85176252</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>TRANSFORMADOR.DIELÉTR.LÍQ.POT.&gt;650&lt;10.000KVA</p> </td> <td> <p>85042200</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>DISJUNTORES P/TENSÕES SUP.1000V,INF.A 72,5KV</p> </td> <td> <p>85352100</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item XIX ao Anexo Único pelo Conv. ICMS 203/19, efeitos a partir de 02.01.20.</p> </td> </tr><tr><td> <p>XIX</p> </td> <td> <p>GRUPO ELETROGÊNIO DE BIOGÁS 1065KW PARA GERAÇÃO DE ENERGIA</p> </td> <td> <p>8502.20.19</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>DESCRIÇÃO</td><td>NCM</td></tr>
+<tr><td>I</td><td>FIO-MÁQ.DENT./NERV./SUL./REL.OBTIDO - LAMINAGEM</td><td>72131000</td></tr>
+<tr><td>II</td><td>BARRAS FERRO/AÇO,LAM.QUEN.DENT.P/LAMINAG.</td><td>72142000</td></tr>
+<tr><td>III</td><td>OUTS.BARRAS,FERRO/AÇO OBTIDAS,ACAB.A FRIO</td><td>72155000</td></tr>
+<tr><td>IV</td><td>TUBOS RÍGIDOS DE POLÍMEROS DE ETILENO</td><td>39172100</td></tr>
+<tr><td>V</td><td>OUTRAS OBRAS DE FERRO OU AÇO</td><td>73269090</td></tr>
+<tr><td>VI</td><td>OUTRAS OBRAS DE COBRE</td><td>74199990</td></tr>
+<tr><td>VII</td><td>TORRES E PÓRTICOS,FER.FUND./AÇO EXC.9406</td><td>73082000</td></tr>
+<tr><td>VIII</td><td>OUTS.TRANÇAS,LINGAS,SEMELH.FER./AÇO Ñ ISOL.</td><td>73129000</td></tr>
+<tr><td>IX</td><td>OUTRAS OBRAS MOLDADAS, DE AÇO</td><td>73259910</td></tr>
+<tr><td>X</td><td>OUTS.TUBOS NÃO REFORÇADOS D/POLIPROPILENO</td><td>39173229</td></tr>
+<tr><td>XI</td><td>ISOLADORES DE VIDRO,P/USO ELÉTRICOS</td><td>85461000</td></tr>
+<tr><td>XII</td><td>OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914</td><td>39173229</td></tr>
+<tr><td>XIII</td><td>ISOLADORES DE VIDRO,P/USO ELÉTRICOS</td><td>85461000</td></tr>
+<tr><td>XIV</td><td>OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914</td><td>39269090</td></tr>
+<tr><td>XV</td><td>OUTRAS OBRAS DE ALUMÍNIO</td><td>76169900</td></tr>
+<tr><td>XVI</td><td>EQUIP.TERM./REP.FIB.ÓTICAS.VELOC.&gt;2,5GBITS/S.</td><td>85176252</td></tr>
+<tr><td>XVII</td><td>TRANSFORMADOR.DIELÉTR.LÍQ.POT.&gt;650&lt;10.000KVA</td><td>85042200</td></tr>
+<tr><td>XVIII</td><td>DISJUNTORES P/TENSÕES SUP.1000V,INF.A 72,5KV</td><td>85352100</td></tr>
+<tr><td colspan="3">Acrescido o item XIX ao Anexo Único pelo Conv. ICMS 203/19, efeitos a partir de 02.01.20.</td></tr>
+<tr><td>XIX</td><td>GRUPO ELETROGÊNIO DE BIOGÁS 1065KW PARA GERAÇÃO DE ENERGIA</td><td>8502.20.19</td></tr>
+</table>

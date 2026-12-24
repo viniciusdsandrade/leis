@@ -23,7 +23,9 @@ O PRESIDENTE SUBSTITUTO DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVE
 
 **Art. 1º** Alterar a denominação da seguinte área de avaliação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação Anterior</p></td>      <td rowspan="1" colspan="1"><p>Denominação Atual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciência da Computação</p></td>      <td rowspan="1" colspan="1"><p>Computação</p></td>     </tr>    </tbody>   </table>
+| Denominação Anterior | Denominação Atual |
+| --- | --- |
+| Ciência da Computação | Computação |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

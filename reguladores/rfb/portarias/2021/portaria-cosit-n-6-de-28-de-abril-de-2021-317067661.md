@@ -33,6 +33,17 @@ FERNANDO MOMBELLI
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1ATIVIDADES</p></td>      <td rowspan="1" colspan="2"><p>2CHT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3META</p></td>      <td rowspan="1" colspan="1"><p>4RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMULAÇÃO DE ATOS NORMATIVOS; FORMULAÇÃO DE ATOS INTERPRETATIVOS; JULGAR RECURSOS HIERÁRQUICOS EM MATÉRIA TRIBUTÁRIA E ADUANEIRA; ELABORAÇÃO DE PARECER EM PEDIDO DE RELEVAÇÃO DE PENA DE PERDIMENTO; e ELABORAÇÃO DE PROPOSTA DE SÚMULA NO CONTENCIOSO ADMINISTRATIVO</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,24</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>1ATIVIDADES</td><td colspan="2">2CHT</td></tr>
+<tr><td></td><td>3META</td><td>4RESULTADO</td></tr>
+<tr><td>FORMULAÇÃO DE ATOS NORMATIVOS; FORMULAÇÃO DE ATOS INTERPRETATIVOS; JULGAR RECURSOS HIERÁRQUICOS EM MATÉRIA TRIBUTÁRIA E ADUANEIRA; ELABORAÇÃO DE PARECER EM PEDIDO DE RELEVAÇÃO DE PENA DE PERDIMENTO; e ELABORAÇÃO DE PROPOSTA DE SÚMULA NO CONTENCIOSO ADMINISTRATIVO</td><td>1,00</td><td>1,24</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>1 Atividades autorizadas para execução na modalidade de teletrabalho, conforme anexo único da Portaria RFB nº 390, de 21 de fevereiro de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 De uma forma simplificada, CHT é razão entre (i) o total de horas estimadas dos processos concluídos e (ii) o total de horas da jornada de trabalho do servidor disponíveis e que efetivamente foram despendidas na elaboração daqueles processos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 A Portaria RFB nº 696, de 2020, alterado pela Portaria RFB nº 4586, de 21 de outubro de 2020, suspendeu a aplicação do adicional de produtividade previsto no § 1º do art. 2º e no parágrafo único do art. 13, ambos da Portaria RFB nº 2.383, de 13 de julho de 2017, aplicando-se, assim, como parâmetro de referência, a meta unitária (CHT=&gt; 1,00).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 Consideram-se "resultados da tributação os alcançados pelos teletrabalhistas da Cosit e das Disits.</p></td>     </tr>    </tbody>   </table>
+1 Atividades autorizadas para execução na modalidade de teletrabalho, conforme anexo único da Portaria RFB nº 390, de 21 de fevereiro de 2019.
+
+2 De uma forma simplificada, CHT é razão entre (i) o total de horas estimadas dos processos concluídos e (ii) o total de horas da jornada de trabalho do servidor disponíveis e que efetivamente foram despendidas na elaboração daqueles processos.
+
+3 A Portaria RFB nº 696, de 2020, alterado pela Portaria RFB nº 4586, de 21 de outubro de 2020, suspendeu a aplicação do adicional de produtividade previsto no § 1º do art. 2º e no parágrafo único do art. 13, ambos da Portaria RFB nº 2.383, de 13 de julho de 2017, aplicando-se, assim, como parâmetro de referência, a meta unitária (CHT=&gt; 1,00).
+
+4 Consideram-se "resultados da tributação os alcançados pelos teletrabalhistas da Cosit e das Disits.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66837/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66837/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66837"
-sha256_texto: "c01d6c95d1bbf5054a9cc08d8021f398a029c790893ab461f20c6f2268a64846"
+sha256_texto: "2c4df15dfcde0507e5a3c1ace0a6d5d4015a8d9f230324b78e689ec5e77957e1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 54, de 4 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** Baixada, por Inexistência de Fato, a pessoa jurídica abaixo identificada:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.850.984/0001-49</p>  		</td>  		<td>  			<p>TWB  			BAHIA S/A – TRANSPORTES MARITIMOS</p>  		</td>  		<td>  			<p>10580.722595/2015-12</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.850.984/0001-49 | TWB BAHIA S/A – TRANSPORTES MARITIMOS | 10580.722595/2015-12 |
 
 **Art. 2º** Este Ato Declaratório Executivo produzirá efeitos a partir da data de sua publicação.
 

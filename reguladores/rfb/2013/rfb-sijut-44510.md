@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44510/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44510/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44510"
-sha256_texto: "9227fa801e778138313711cdff02f832be7b8f0723143076f7e9fae64dbc46d5"
+sha256_texto: "562c6f1e4c28b5649b8cef8e9b5e88a1e89ce2c01d23a4039de6728b32a79b6e"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/SPE nº 49, de 6 de agosto de 2013
@@ -27,7 +27,11 @@ CONSIDERANDO a grande demanda por engenheiros mecânicos, em virtude do grande n
 
 **Art. 1º** - Credenciar, a título precário e sem vínculo empregatício com a Receita Federal do Brasil, para prestação de assistência técnica na identificação e quantificação de mercadoria importada ou a exportar, na forma prevista na Instrução Normativa RFB nº 1.020/2010, para o período de 07 de agosto de 2013 a 31 de dezembro de 2014, o seguintes técnicos, na modalidade de Engenharia Mecânica, na forma prevista no item 3, do Capítulo VIII do Edital Conjunto 01/2012 e que constavam da relação de habilitados do art. 2º da Portaria ALFSPE nº 2/2013:
 
-<table>   <tr>    <td>    <p>ENGENHEIRO </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>MÁRCIO TILLY MOUTINHO DA SILVA </p>    </td>    <td>    <p>11808.720236/2012-39 </p>    </td>   </tr>   <tr>    <td>    <p>AGNALDO ARAÚJO SANTANA </p>    </td>    <td>    <p>11968.720549/2012-54 </p>    </td>   </tr>   <tr>    <td>    <p>KLEBER FIGUEIREDO DA CUNHA </p>    </td>    <td>    <p>11808.720223/2012-60 </p>    </td>   </tr>  </table>
+| ENGENHEIRO | PROCESSO |
+| --- | --- |
+| MÁRCIO TILLY MOUTINHO DA SILVA | 11808.720236/2012-39 |
+| AGNALDO ARAÚJO SANTANA | 11968.720549/2012-54 |
+| KLEBER FIGUEIREDO DA CUNHA | 11808.720223/2012-60 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

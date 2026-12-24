@@ -29,7 +29,9 @@ CONSIDERANDO a solicitação da Secretaria de Estado de Fazenda do Rio de Janeir
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DIESEL S10</p><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL</p><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GLP(P13)</p><p>(R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>GLP</p><p>(R$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>*6,6119</p></td>      <td rowspan="1" colspan="1"><p>*6,5126</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>*7,5014</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | DIESEL S10<br>(R$/ litro) | ÓLEO DIESEL<br>(R$/ litro) | GLP(P13)<br>(R$/kg) | GLP<br>(R$/kg) |
+| --- | --- | --- | --- | --- | --- |
+| 19 | RJ | \*6,6119 | \*6,5126 | - | \*7,5014 |
 
 ".
 

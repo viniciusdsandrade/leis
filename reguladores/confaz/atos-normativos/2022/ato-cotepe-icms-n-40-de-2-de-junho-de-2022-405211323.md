@@ -29,11 +29,21 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - o campo referente ao Estado do Piauí, com o item 1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada:PIAUÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>33.931.174/0001-27</p></td>      <td rowspan="1" colspan="1"><p>UNIBRAS INDÚSTRIA E COMÉRCIO DE BIOCOMBUSTÍVEL LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada:PIAUÍ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>PI</td><td>33.931.174/0001-27</td><td>UNIBRAS INDÚSTRIA E COMÉRCIO DE BIOCOMBUSTÍVEL LTDA</td><td>1º.01.2022</td></tr>
+</table>
 
 II - o item 2 no campo referente ao Estado de Mato Grosso do Sul:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>11.513.699/0001-00</p></td>      <td rowspan="1" colspan="1"><p>DELTA BIOCOMBUSTÍVEIS INDÚSTRIA E COMÉRCIO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>2</td><td>MS</td><td>11.513.699/0001-00</td><td>DELTA BIOCOMBUSTÍVEIS INDÚSTRIA E COMÉRCIO LTDA.</td><td>1º.01.2022</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

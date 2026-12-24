@@ -237,4 +237,18 @@ E, na presença de testemunhas ao final assinadas, pede deferimento.
 
 LOCAL E DATA
 
-<table><tr><td><p>_________________________________</p><p>Devedor (reconhecer firma)</p></td><td><p>_________________________________</p><p>ANP</p></td></tr><tr><td></td><td><p>Data do deferimento:</p></td></tr><tr><td><p>_________________________________</p></td><td><p>_________________________________</p></td></tr><tr><td><p>SÓCIO - DEVEDOR SOLIDÁRIO</p><p>Nome:</p></td><td><p>SÓCIO - DEVEDOR SOLIDÁRIO</p><p>Nome:</p></td></tr><tr><td><p>CPF:</p></td><td><p>CPF:</p></td></tr><tr><td><p>_________________________________</p></td><td><p>_________________________________</p></td></tr><tr><td><p>SÓCIO - DEVEDOR SOLIDÁRIO</p><p>Nome:</p></td><td><p>SÓCIO - DEVEDOR SOLIDÁRIO</p><p>Nome:</p></td></tr><tr><td><p>CPF:</p></td><td><p>CPF:</p></td></tr><tr><td><p>_________________________________</p></td><td><p>_________________________________</p></td></tr><tr><td><p>Testemunha</p></td><td><p>Testemunha</p></td></tr><tr><td><p>Nome:</p></td><td><p>Nome:</p></td></tr><tr><td><p>CPF:</p></td><td><p>CPF:</p></td></tr><tr><td><p>E-mail para contato:</p></td><td></td></tr><tr><td><p>Telefone de contato:</p></td><td></td></tr></table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Devedor (reconhecer firma) | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>ANP |
+| --- | --- |
+|  | Data do deferimento: |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| SÓCIO - DEVEDOR SOLIDÁRIO<br>Nome: | SÓCIO - DEVEDOR SOLIDÁRIO<br>Nome: |
+| CPF: | CPF: |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| SÓCIO - DEVEDOR SOLIDÁRIO<br>Nome: | SÓCIO - DEVEDOR SOLIDÁRIO<br>Nome: |
+| CPF: | CPF: |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Testemunha | Testemunha |
+| Nome: | Nome: |
+| CPF: | CPF: |
+| E-mail para contato: |  |
+| Telefone de contato: |  |

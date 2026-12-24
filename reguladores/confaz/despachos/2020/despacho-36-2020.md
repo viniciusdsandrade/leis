@@ -27,6 +27,9 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Cirine Centro de Informatica Rio Negro Ltda</p> <p>Avenida Saturnino Olinto, 1175, Centro</p> <p>Rio Negro/PR</p> <p>CEP: 83.880-000</p> </td> <td> <p>00.550.316/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0122020</p> <p>Nome: SISAUTO</p> <p>Versão: 12</p> <p>Código MD5: c4ba469d9ab1a1288c752d17c811a1b3 pjCheckout</p> <p> Data do término da análise: 11/05/2020 </p> </td> </tr><tr><td> <p>Trier Comercio de Softwares Ltda</p> <p>Av José Acácio Moreira, 1631, Centro</p> <p>Tubarão/SC</p> <p>CEP: 88.704-557</p> </td> <td> <p>03.009.299/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0132020</p> <p>Nome: SGF - DATAFLEX</p> <p>Versão: 4.00</p> <p>Código MD5: a0e3dce5089381772a02912e1ee76411 vendacom.VD7</p> <p>Data do término da análise: 15/05/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cirine Centro de Informatica Rio Negro Ltda<br>Avenida Saturnino Olinto, 1175, Centro<br>Rio Negro/PR<br>CEP: 83.880-000 | 00.550.316/0001-57 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0122020<br>Nome: SISAUTO<br>Versão: 12<br>Código MD5: c4ba469d9ab1a1288c752d17c811a1b3 pjCheckout<br>Data do término da análise: 11/05/2020 |
+| Trier Comercio de Softwares Ltda<br>Av José Acácio Moreira, 1631, Centro<br>Tubarão/SC<br>CEP: 88.704-557 | 03.009.299/0001-33 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0132020<br>Nome: SGF - DATAFLEX<br>Versão: 4.00<br>Código MD5: a0e3dce5089381772a02912e1ee76411 vendacom.VD7<br>Data do término da análise: 15/05/2020 |
 
 BRUNO PESSANHA NEGRIS

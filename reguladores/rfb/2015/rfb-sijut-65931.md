@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65931/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65931"
-sha256_texto: "3e54ed1352b5544b8ec915955cf2d2b9ae0c30a34106072e2f28e9da5ba6c3b5"
+sha256_texto: "22fdae5054ef4e9527e054ba915a3e51557c092d52519740431d6be7c8199b80"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 11, de 7 de julho de 2015
@@ -25,7 +25,10 @@ A CHEFE DA EQUIPE ADUANEIRA 3 DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM CURI
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDREA  			XAVIER DE MIRANDA</p>  		</td>  		<td>  			<p>872.212.419-53</p>  		</td>  		<td>  			<p>15165.721734/2015-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELAINE  			SEELING</p>  		</td>  		<td>  			<p>003.513.909-95</p>  		</td>  		<td>  			<p>15165.721735/2015-50</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| ANDREA XAVIER DE MIRANDA | 872.212.419-53 | 15165.721734/2015-13 |
+| ELAINE SEELING | 003.513.909-95 | 15165.721735/2015-50 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

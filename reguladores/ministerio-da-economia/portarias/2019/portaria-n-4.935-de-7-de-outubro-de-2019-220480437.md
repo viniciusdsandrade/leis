@@ -33,8 +33,71 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0901</p></td><td><p>Operações Especiais: Cumprimento de Sentenças Judiciais</p></td><td><p>1.992.579.549</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0901 0625</p></td><td><p>Sentenças Judiciais Transitadas em Julgado de Pequeno Valor</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.992.579.549</p></td></tr><tr><td><p>28 846</p></td><td><p>0901 0625 0001</p></td><td><p>Sentenças Judiciais Transitadas em Julgado de Pequeno Valor - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.992.579.549</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.992.579.549</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82</p></td><td><p>Benefícios Previdenciários Rurais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82 0001</p></td><td><p>Benefícios Previdenciários Rurais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>511.135.360</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>2.503.714.909</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.503.714.909</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>2.999.995.549</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.999.995.549</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.999.995.549</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>197</p></td><td><p>2.999.995.549</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.999.995.549</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.999.995.549</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0901 | Operações Especiais: Cumprimento de Sentenças Judiciais | 1.992.579.549 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0901 0625 | Sentenças Judiciais Transitadas em Julgado de Pequeno Valor |  |  |  |  |  |  | 1.992.579.549 |
+| 28 846 | 0901 0625 0001 | Sentenças Judiciais Transitadas em Julgado de Pequeno Valor - Nacional |  |  |  |  |  |  | 1.992.579.549 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 300 | 1.992.579.549 |
+| 2061 | Previdência Social | 511.135.360 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E82 | Benefícios Previdenciários Rurais |  |  |  |  |  |  | 511.135.360 |
+| 09 271 | 2061 0E82 0001 | Benefícios Previdenciários Rurais - Nacional |  |  |  |  |  |  | 511.135.360 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 144 | 511.135.360 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 2.503.714.909 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.503.714.909 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 2.999.995.549 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 2.999.995.549 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 2.999.995.549 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 197 | 2.999.995.549 |
+| TOTAL - FISCAL | 2.999.995.549 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.999.995.549 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0901</p></td><td><p>Operações Especiais: Cumprimento de Sentenças Judiciais</p></td><td><p>1.992.579.549</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0901 0625</p></td><td><p>Sentenças Judiciais Transitadas em Julgado de Pequeno Valor</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.992.579.549</p></td></tr><tr><td><p>28 846</p></td><td><p>0901 0625 0001</p></td><td><p>Sentenças Judiciais Transitadas em Julgado de Pequeno Valor - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.992.579.549</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>992.579.549</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>186</p></td><td><p>1.000.000.000</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82</p></td><td><p>Benefícios Previdenciários Rurais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82 0001</p></td><td><p>Benefícios Previdenciários Rurais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>511.135.360</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>154</p></td><td><p>511.135.360</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>2.503.714.909</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.503.714.909</p></td></tr><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>2.999.995.549</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.999.995.549</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.999.995.549</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>2.999.995.549</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.999.995.549</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.999.995.549</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0901 | Operações Especiais: Cumprimento de Sentenças Judiciais | 1.992.579.549 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0901 0625 | Sentenças Judiciais Transitadas em Julgado de Pequeno Valor |  |  |  |  |  |  | 1.992.579.549 |
+| 28 846 | 0901 0625 0001 | Sentenças Judiciais Transitadas em Julgado de Pequeno Valor - Nacional |  |  |  |  |  |  | 1.992.579.549 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 992.579.549 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 186 | 1.000.000.000 |
+| 2061 | Previdência Social | 511.135.360 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E82 | Benefícios Previdenciários Rurais |  |  |  |  |  |  | 511.135.360 |
+| 09 271 | 2061 0E82 0001 | Benefícios Previdenciários Rurais - Nacional |  |  |  |  |  |  | 511.135.360 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 154 | 511.135.360 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 2.503.714.909 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.503.714.909 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 2.999.995.549 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 2.999.995.549 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 2.999.995.549 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 144 | 2.999.995.549 |
+| TOTAL - FISCAL | 2.999.995.549 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.999.995.549 |  |  |  |  |  |  |  |  |

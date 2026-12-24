@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1598/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1598/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1598"
-sha256_texto: "8bc37ff9d4c55c402c653ee9aff9b741bb356a4fa2795dd4aa096e69a1af71a9"
+sha256_texto: "bedb7b1d642cebe2b42bd6a329e65c621895f76948fa7cdd77efd0cf3de70434"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 33, de 14 de abril de 1999
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 ----------------------------------------------------------- EMPRESA Classes Valor-R$ VIGÊNCIA ----------------------------------------------------------- Sudan Ind. e Comércio de Cigarros Ltda A 40,40 1º de abril e 1999 ----------------------------------------------------------- American Virginia Ind. A 34,34 5 de abril Com. Imp. Exp. de de 1999 Tabacos Ltda. -----------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>                -----------------------------------------------------------              EMPRESA                     Classes   Valor-R$   VIGÊNCIA              -----------------------------------------------------------              Sudan Ind. e Comércio              de Cigarros Ltda                 A      40,40   1º de abril                                                              e 1999              -----------------------------------------------------------              American Virginia Ind.           A      34,34    5 de abril              Com. Imp. Exp. de                                de 1999              Tabacos Ltda.              -----------------------------------------------------------            </td>          </tr>        </tbody>      </table>
+----------------------------------------------------------- EMPRESA Classes Valor-R$ VIGÊNCIA ----------------------------------------------------------- Sudan Ind. e Comércio de Cigarros Ltda A 40,40 1º de abril e 1999 ----------------------------------------------------------- American Virginia Ind. A 34,34 5 de abril Com. Imp. Exp. de de 1999 Tabacos Ltda. -----------------------------------------------------------
 
 EVERARDO MACIEL

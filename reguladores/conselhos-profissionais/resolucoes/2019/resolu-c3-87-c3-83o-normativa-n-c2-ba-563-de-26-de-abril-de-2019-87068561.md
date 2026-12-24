@@ -91,7 +91,11 @@ Cláusula Segunda - Para efeitos da presente CONCILIAÇÃO fica concedido o desc
 
 Cláusula Terceira - Fica estabelecido que o valor constante na Cláusula Segunda será solvido em \_\_\_(\_\_\_) parcela(s), conforme abaixo discriminado:
 
-<table><tr></tr><tr><td><p>PARCELA(S)</p></td><td><p>VENCIMENTO</p></td><td><p>VALOR</p></td></tr><tr><td><p>01</p></td><td></td><td></td></tr><tr><td><p>02</p></td><td></td><td></td></tr><tr><td><p>03</p></td><td></td><td></td></tr></table>
+| PARCELA(S) | VENCIMENTO | VALOR |
+| --- | --- | --- |
+| 01 |  |  |
+| 02 |  |  |
+| 03 |  |  |
 
 Cláusula Quarta - O CREDOR não está obrigado a providenciar qualquer Notificação ou Interpelação para constituir o(a) DEVEDOR(A) em mora, ficando convencionado entre as partes que o não pagamento de quaisquer das parcelas nos vencimentos estipulados, implicará a imediata rescisão deste Termo, o vencimento antecipado do débito com o acréscimo dos descontos incidentes sobre as parcelas remanescentes e adoção das medidas administrativas e judiciais cabíveis, com os acréscimos legais.
 
@@ -101,4 +105,5 @@ Por estarem as partes ajustadas e compromissadas, firmam o presente termo em dua
 
 \_\_\_, \_\_\_de \_\_\_\_\_de \_\_\_\_\_
 
-<table><tr></tr><tr><td><p>Credor: ____________________________</p><p>Adm. _____________________________</p><p>CRA/_________ N° ________</p><p></p></td><td><p>Devedor(a): _________________________</p><p>Adm. _________________________</p><p>CRA/_________ N° ________</p><p></p></td></tr></table>
+| Credor: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Adm. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>CRA/\_\_\_\_\_\_\_\_\_ N° \_\_\_\_\_\_\_\_ | Devedor(a): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Adm. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>CRA/\_\_\_\_\_\_\_\_\_ N° \_\_\_\_\_\_\_\_ |
+| --- | --- |

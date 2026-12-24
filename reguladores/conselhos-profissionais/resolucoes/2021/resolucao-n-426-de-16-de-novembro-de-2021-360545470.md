@@ -27,11 +27,20 @@ CONSIDERANDO a deliberação em reunião do Plenário realizada em 05 de novembr
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.2.1.1.01</strong></p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 31.657.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE RECEITA ESTATUTÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.662.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.193.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>R$ 31.657.400,00</p></td>     </tr>    </tbody>   </table>
+| **6.2.1.1.01** | RECEITAS CORRENTES | R$ 31.657.400,00 |
+| --- | --- | --- |
+| 6.2.1.1.01.02 | PERCENTUAL DE RECEITA ESTATUTÁRIA | R$ 26.662.000,00 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 3.193.400,00 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 1.800.000,00 |
+| 6.2.1.1.01.07 | OUTRAS RECEITAS CORRENTES | R$ 2.000,00 |
+|  | TOTAL DA RECEITA | R$ 31.657.400,00 |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.902.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.755.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 31.657.400,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 29.902.400,00 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESA DE CAPITAL | R$ 1.755.000,00 |
+|  | TOTAL DA DESPESA | R$ 31.657.400,00 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/64, será exigida, obrigatoriamente, a indicação das fontes de recursos.
 

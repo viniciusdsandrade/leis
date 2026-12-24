@@ -53,4 +53,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº DE LEITOS</p></td><td><p>VALOR CUSTEIO COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>RN</p></td><td><p>240325</p></td><td><p>PARNAMIRIM</p></td><td><p>UNIDADE HOSPITALAR DEP MARCIO MARINHO</p></td><td><p>2473372</p></td><td><p>MUNICIPAL</p></td><td><p>31</p></td><td><p>186.000,00</p></td><td><p>R$ 558.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS | VALOR CUSTEIO COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240325 | PARNAMIRIM | UNIDADE HOSPITALAR DEP MARCIO MARINHO | 2473372 | MUNICIPAL | 31 | 186.000,00 | R$ 558.000,00 |

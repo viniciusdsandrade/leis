@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53941/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53941/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53941"
-sha256_texto: "dad553a9c1368797428f5a67c80dd2ebd5397a9bfe88a97e1edb9105b459f8cf"
+sha256_texto: "42f2420a41961f33b592caf47936e134fe2312ee4976f1706444139e75848758"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 176, de 2 de julho de 2014
@@ -31,7 +31,10 @@ DATA INÍCIO VIGÊNCIA: 14/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MATTHEW  			TODD JANKOWSKI</p>  		</td>  		<td>  			<p>062.768.117-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EFSTRATIOS  			TELLOGLOU</p>  		</td>  		<td>  			<p>062.766.067-31</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| MATTHEW TODD JANKOWSKI | 062.768.117-42 |
+| EFSTRATIOS TELLOGLOU | 062.766.067-31 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

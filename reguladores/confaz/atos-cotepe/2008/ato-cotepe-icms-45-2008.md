@@ -75,7 +75,32 @@ XVI. O número de decimais do campo QTD\_ITEM do registro C173 - Operações com
 
 XVII. o tamanho máximo dos campos nos registros:
 
-<table><tr><td>     <p>      Nome do campo     </p>    </td>    <td>     <p>      Registros alterados     </p>    </td>    <td>     <p>      Tam. Max.     </p>    </td>   </tr><tr><td>     <p>      ALIQ_COFINS     </p>    </td>    <td>     <p>      C170     </p>    </td>    <td>     <p>      006     </p>    </td>   </tr><tr><td>     <p>      ALIQ_IPI     </p>    </td>    <td>     <p>      C170     </p>    </td>    <td>     <p>      006     </p>    </td>   </tr><tr><td>     <p>      ALIQ_ISSQN     </p>    </td>    <td>     <p>             C172,    D390       </p><p></p>               </td>    <td>     <p>      006             </p><p></p>               </td>   </tr><tr><td>     <p>             ALIQ_ST       </p><p></p>               </td>    <td>     <p>             C510       </p><p></p>               </td>    <td>     <p>      006     </p>    </td>   </tr><tr><td>     <p>      CHASSI_VEIC     </p>    </td>    <td>     <p>      C175     </p>    </td>    <td>     <p>      017     </p>    </td>   </tr><tr><td>     <p>             COD_TOT_PAR       </p><p></p>               </td>    <td>     <p>      C420, D365     </p>    </td>    <td>     <p>      007     </p>    </td>   </tr><tr><td>     <p>             ECF_MOD       </p><p></p>               </td>    <td>     <p>             C400,    D350       </p><p></p>               </td>    <td>     <p>             020       </p><p></p>               </td>   </tr><tr><td>     <p>             FABRICANTE       </p><p></p>               </td>    <td>     <p>      1350     </p>    </td>    <td>     <p>      060     </p>    </td>   </tr><tr><td>     <p>      NUM_BICO     </p>    </td>    <td>     <p>             1370       </p><p></p>               </td>    <td>     <p>             003       </p><p></p>               </td>   </tr><tr><td>     <p>             NUM_DOC       </p><p></p>               </td>    <td>     <p>             C114,    C460, D400       </p><p></p>               </td>    <td>     <p>             006       </p><p></p>               </td>   </tr><tr><td>     <p>             NUM_DOC           </p>    </td>    <td>     <p>             1500           </p>    </td>    <td>     <p>      009     </p>    </td>   </tr><tr><td>     <p>      NUM_DOC_IMP     </p>    </td>    <td>     <p>      C120     </p>    </td>    <td>     <p>      010     </p>    </td>   </tr><tr><td>     <p>      NUM_DOC_INI     </p>    </td>    <td>     <p>      C300, D300, D410     </p>    </td>    <td>     <p>      006     </p>    </td>   </tr><tr><td>     <p>      NUM_DOC_ULT_E     </p>    </td>    <td>     <p>      C176     </p>    </td>    <td>     <p>      009     </p>    </td>   </tr><tr><td>     <p>      NUM_ITEM     </p>    </td>    <td>     <p>      C170, C370, C510, D110, D510, 1510     </p>    </td>    <td>     <p>      003     </p>    </td>   </tr><tr><td>     <p>      NUM_LACRE     </p>    </td>    <td>     <p>      1360     </p>    </td>    <td>     <p>      020     </p>    </td>   </tr><tr><td>     <p>      NUM_PARC     </p>    </td>    <td>     <p>      C141     </p>    </td>    <td>     <p>      002     </p>    </td>   </tr><tr><td>     <p>      NUM_TANQUE     </p>    </td>    <td>     <p>      C171     </p>    </td>    <td>     <p>             003       </p><p></p>               </td>   </tr><tr><td>     <p>             QTD_PARC       </p><p></p>               </td>    <td>     <p>             C140       </p><p></p>               </td>    <td>     <p>             002       </p><p></p>               </td>   </tr><tr><td>     <p>             SER       </p><p></p>               </td>    <td>     <p>             C113,    C300, C500, C600, C700, D100, D162, D180, D300, D400, D410, D500, D600, D695,    E113, E240, 1110, 1500       </p><p></p>               </td>    <td>     <p>      004     </p>    </td>   </tr><tr><td>     <p>      SER_ULT_E     </p>    </td>    <td>     <p>             C176       </p><p></p>               </td>    <td>     <p>             003       </p><p></p>               </td>   </tr><tr><td>     <p>             SUB       </p><p></p>               </td>    <td>     <p>             C113,    C300, C500, C600, D100, D180, D300, D400, D410, D500, D600, E113, E240, 1500       </p><p></p>               </td>    <td>     <p>             003       </p><p></p>               </td>   </tr><tr><td>     <p>             SUB_SER       </p><p></p>               </td>    <td>     <p>             C350       </p><p></p>               </td>    <td>     <p>             003       </p><p></p>               </td>   </tr><tr><td>     <p>             VEIC_ID       </p><p></p>               </td>    <td>     <p>             C160,    C165, D120, D130, D170       </p><p></p>               </td>    <td>     <p>             007       </p><p></p>               </td>   </tr></table>
+| Nome do campo | Registros alterados | Tam. Max. |
+| --- | --- | --- |
+| ALIQ\_COFINS | C170 | 006 |
+| ALIQ\_IPI | C170 | 006 |
+| ALIQ\_ISSQN | C172, D390 | 006 |
+| ALIQ\_ST | C510 | 006 |
+| CHASSI\_VEIC | C175 | 017 |
+| COD\_TOT\_PAR | C420, D365 | 007 |
+| ECF\_MOD | C400, D350 | 020 |
+| FABRICANTE | 1350 | 060 |
+| NUM\_BICO | 1370 | 003 |
+| NUM\_DOC | C114, C460, D400 | 006 |
+| NUM\_DOC | 1500 | 009 |
+| NUM\_DOC\_IMP | C120 | 010 |
+| NUM\_DOC\_INI | C300, D300, D410 | 006 |
+| NUM\_DOC\_ULT\_E | C176 | 009 |
+| NUM\_ITEM | C170, C370, C510, D110, D510, 1510 | 003 |
+| NUM\_LACRE | 1360 | 020 |
+| NUM\_PARC | C141 | 002 |
+| NUM\_TANQUE | C171 | 003 |
+| QTD\_PARC | C140 | 002 |
+| SER | C113, C300, C500, C600, C700, D100, D162, D180, D300, D400, D410, D500, D600, D695, E113, E240, 1110, 1500 | 004 |
+| SER\_ULT\_E | C176 | 003 |
+| SUB | C113, C300, C500, C600, D100, D180, D300, D400, D410, D500, D600, E113, E240, 1500 | 003 |
+| SUB\_SER | C350 | 003 |
+| VEIC\_ID | C160, C165, D120, D130, D170 | 007 |
 
 **Art. 2º** Fica acrescentado ao Ato COTEPE/ICMS 09/08, o item 1.2.2.1:
 

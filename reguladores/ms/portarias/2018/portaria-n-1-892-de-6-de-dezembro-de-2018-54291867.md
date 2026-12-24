@@ -35,7 +35,13 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 05 PR 05</p><p>II - membro: Célia de Conti, ortopedista e traumatologista CRM 11057;</p><p>III - membro: Álvaro Chamecki, ortopedista e traumatologista, CRM 16041;</p><p>IV - membro: Alexandre Pimpão Costa do Monte, ortopedista e traumatologista, CRM 14721.</p></td></tr></table>
+I - Nº do SNT 1 12 05 PR 05
+
+II - membro: Célia de Conti, ortopedista e traumatologista CRM 11057;
+
+III - membro: Álvaro Chamecki, ortopedista e traumatologista, CRM 16041;
+
+IV - membro: Alexandre Pimpão Costa do Monte, ortopedista e traumatologista, CRM 14721.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 762/SAS/MS, de 13 de abril de 2017, publicada no Diário Oficial da União nº 74, de 18 de abril de 2017, Seção 1, páginas 80 e 81 o membro a seguir:
 
@@ -43,7 +49,9 @@ PÂNCREAS: 24.04
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 32 01 MG 03</p></td></tr><tr><td><p>II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138.</p></td></tr></table>
+I - Nº do SNT 1 32 01 MG 03
+
+II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 73/SAS/MS, de 18 de janeiro de 2018, publicada no Diário Oficial da União nº 15, de 22 de janeiro de 2018, Seção 1, páginas 62 e 63 o membro a seguir:
 
@@ -51,7 +59,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 99 MG 02</p></td></tr><tr><td><p>II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138.</p></td></tr></table>
+I - Nº do SNT 1 01 99 MG 02
+
+II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

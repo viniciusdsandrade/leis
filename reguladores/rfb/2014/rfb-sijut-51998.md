@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51998"
-sha256_texto: "7cd97e5719422eacb241eb2119eb0388d6ab5b8720e09270666da19d498fe6fb"
+sha256_texto: "06bbdb7c142d98687ca197314a7526a47b7a95d43ac8107b2b2ba95aeacb5e8d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOZ nº 84, de 16 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU/PR tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – Inadimplência de parcelas REFIS (pagamento de parcelas irrisórias – Parecer PGFN/CDA 1026/2013), com efeitos a partir de 01 de maio de 2014, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>77.984.714/0001-06</p>    </td>    <td>    <p>IRMAOS    SACOMORI LTDA</p>    </td>    <td>    <p>10945.720483/2014-60</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 77.984.714/0001-06 | IRMAOS SACOMORI LTDA | 10945.720483/2014-60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

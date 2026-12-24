@@ -33,4 +33,6 @@ RESOLVE:
 
 **Art. 2º** Esta Carta Circular entra em vigor na data de sua publicação.
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Gilneu Francisco Astolfi Vivan</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Chefe do Desig</p> 			</td> 		</tr> 	</tbody> </table>
+Gilneu Francisco Astolfi Vivan
+
+Chefe do Desig

@@ -23,25 +23,41 @@ O CONSELHO FEDERAL DE FONOAUDIOLOGIA, no uso das atribuições conferidas pela L
 
 CRFa 2ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>10.682.865,20</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>10.748.865,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>234.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>10.982.865,20</p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>10.982.865,20</p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 10.682.865,20 | Despesas Correntes | 10.748.865,20 |
+| Receitas de Capital | 300.000,00 | Despesas de Capital | 234.000,00 |
+| Total Geral | 10.982.865,20 | Total Geral | 10.982.865,20 |
 
 **Art. 2º** Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 6ª Região, exercício 2024, conforme abaixo:
 
 CRFa 6ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>3.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>3.490.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>90.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>3.590.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>3.590.000,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 3.500.000,00 | Despesas Correntes | 3.490.000,00 |
+| Receitas de Capital | 90.000,00 | Despesas de Capital | 100.000,00 |
+| Total Geral | 3.590.000,00 | Total Geral | 3.590.000,00 |
 
 **Art. 3º** Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 9ª Região, exercício 2024, conforme abaixo:
 
 CRFa 9ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.395.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>530.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>535.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>1.930.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>1.930.000,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 1.400.000,00 | Despesas Correntes | 1.395.000,00 |
+| Receitas de Capital | 530.000,00 | Despesas de Capital | 535.000,00 |
+| Total Geral | 1.930.000,00 | Total Geral | 1.930.000,00 |
 
 **Art. 4º** Aprovar a 2ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 9ª Região, exercício 2024, conforme abaixo:
 
 CRFa 9ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.394.798,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>730.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>735.201,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>2.130.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>2.130.000,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 1.400.000,00 | Despesas Correntes | 1.394.798,88 |
+| Receitas de Capital | 730.000,00 | Despesas de Capital | 735.201,12 |
+| Total Geral | 2.130.000,00 | Total Geral | 2.130.000,00 |
 
 **Art. 5º** Esta Resolução entrará em vigor na data de sua publicação.
 

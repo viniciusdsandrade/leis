@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RODRIGO CARDOSO SCALARI</p></td><td><p>81407939068</p></td><td><p>Artes Cênicas</p></td><td><p>Teatro - Dança - Circo - Mímica</p></td><td><p>Nível III</p></td></tr></table>
+| RODRIGO CARDOSO SCALARI | 81407939068 | Artes Cênicas | Teatro - Dança - Circo - Mímica | Nível III |
+| --- | --- | --- | --- | --- |

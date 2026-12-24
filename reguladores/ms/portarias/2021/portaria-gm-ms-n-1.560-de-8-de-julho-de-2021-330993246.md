@@ -37,4 +37,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5211800</p></td>      <td rowspan="1" colspan="1"><p>Jaraguá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5217104</p></td>      <td rowspan="1" colspan="1"><p>Piracanjuba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5217708</p></td>      <td rowspan="1" colspan="1"><p>Pontalina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5218508</p></td>      <td rowspan="1" colspan="1"><p>Quirinópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>5006903</p></td>      <td rowspan="1" colspan="1"><p>Porto Murtinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3122306</p></td>      <td rowspan="1" colspan="1"><p>Divinópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4107207</p></td>      <td rowspan="1" colspan="1"><p>Dois Vizinhos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>2409407</p></td>      <td rowspan="1" colspan="1"><p>Pau dos Ferros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>2807402</p></td>      <td rowspan="1" colspan="1"><p>Tobias Barreto</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5211800 | Jaraguá |
+| GO | 5217104 | Piracanjuba |
+| GO | 5217708 | Pontalina |
+| GO | 5218508 | Quirinópolis |
+| MS | 5006903 | Porto Murtinho |
+| MG | 3122306 | Divinópolis |
+| PR | 4107207 | Dois Vizinhos |
+| RN | 2409407 | Pau dos Ferros |
+| SE | 2807402 | Tobias Barreto |

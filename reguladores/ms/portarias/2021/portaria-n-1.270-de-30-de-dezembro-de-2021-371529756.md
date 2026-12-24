@@ -37,7 +37,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 SC 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Alvaro Kraemer Souto, nefrologista e urologista, CRM 8120 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 SC 03
+
+I - responsável técnico: Alvaro Kraemer Souto, nefrologista e urologista, CRM 8120 - SC.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 7º da Portaria SAS/MS nº 1.532, de 25 de setembro de 2018, publicada no Diário Oficial da União nº 189, de 1º de outubro de 2018, seção 1, página 71, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Edimar Tiago França, oftalmologista, CRM 26976.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 MG 05
+
+IV - membro: Edimar Tiago França, oftalmologista, CRM 26976.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27681/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27681/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27681"
-sha256_texto: "649f34b0819b9d9f1c8420054d0c594d7c06272e6aebcd12b8477c551ca79941"
+sha256_texto: "deb059c0170915fd9217555825e6754acc702c2b164cd9be5f984395d139ad4a"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 423, de 15 de abril de 2004
@@ -27,7 +27,11 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições e tendo em vista 
 
 Valores em R$ milhões PERÍODO META GDAT ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META 1º TRIMESTRE 2004 67.632 70.479 104,21
 
-<table>    <tbody><tr>    <td colspan="4">    <p>Valores em R$ milhões</p>      </td>    </tr>   <tr>    <td>    <p>PERÍODO</p>       </td>    <td>    <p>META    GDAT</p>      </td>    <td>    <p>ARRECADAÇÃO</p>      <p>EFETIVA</p>       </td>    <td>    <p>ÍNDICE REALIZAÇÃO DA META</p>      </td>    </tr>   <tr>    <td>    <p>1º TRIMESTRE</p>       <p>2004</p>      </td>    <td>    <p>67.632</p>      </td>    <td>    <p>70.479</p>       </td>    <td>    <p>104,21</p>      </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="4">Valores em R$ milhões</td></tr>
+<tr><td>PERÍODO</td><td>META GDAT</td><td>ARRECADAÇÃO<br>EFETIVA</td><td>ÍNDICE REALIZAÇÃO DA META</td></tr>
+<tr><td>1º TRIMESTRE<br>2004</td><td>67.632</td><td>70.479</td><td>104,21</td></tr>
+</table>
 
 **Art. 2º** Para fins de atribuição da GDAT institucional, referente ao período de avaliação correspondente ao primeiro trimestre civil de 2004, o percentual a ser atribuído aos integrantes da carreira Auditoria da Receita Federal é de 25% (vinte e cinco por cento) conforme art. 22, inciso II da Lei nº 10.593 de 06 de dezembro de 2002.
 

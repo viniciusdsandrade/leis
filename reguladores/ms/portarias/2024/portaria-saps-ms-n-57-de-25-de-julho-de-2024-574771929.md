@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138526/2023-97</p></td>      <td rowspan="1" colspan="1"><p>XXX.335.952-XX</p></td>      <td rowspan="1" colspan="1"><p>NAGYLA LUZIA DURAN DE MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>2205626</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>SAO FRANCISCO DE ASSIS DO PIAUI</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138526/2023-97 | XXX.335.952-XX | NAGYLA LUZIA DURAN DE MEDEIROS | 2205626 | PI | SAO FRANCISCO DE ASSIS DO PIAUI | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138526/2023-97</p></td>      <td rowspan="1" colspan="1"><p>XXX.335.952-XX</p></td>      <td rowspan="1" colspan="1"><p>NAGYLA LUZIA DURAN DE MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>2606015</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>OURICURI</p></td>      <td rowspan="1" colspan="1"><p>10/06/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138526/2023-97 | XXX.335.952-XX | NAGYLA LUZIA DURAN DE MEDEIROS | 2606015 | PE | OURICURI | 10/06/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

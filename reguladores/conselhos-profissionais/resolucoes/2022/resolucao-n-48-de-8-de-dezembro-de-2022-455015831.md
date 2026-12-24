@@ -25,7 +25,12 @@ CONSIDERANDO a decisão do Plenário do CFTA na 1ª Reunião Plenária realizada
 
 CFTA - PROPOSTA ORÇAMENTÁRIA - 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 22.320.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.001.258,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESERVA DE CONTINGÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 3.318.741,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.720.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.720.000,00</p></td>     </tr>    </tbody>   </table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | R$ 22.320.000,00 | R$ 19.001.258,33 |
+| CAPITAL | R$ 4.400.000,00 | R$ 4.400.000,00 |
+| RESERVA DE CONTINGÊNCIA |  | R$ 3.318.741,67 |
+| TOTAL | R$ 26.720.000,00 | R$ 26.720.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

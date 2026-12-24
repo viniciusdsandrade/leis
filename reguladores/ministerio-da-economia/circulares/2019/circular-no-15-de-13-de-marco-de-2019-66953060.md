@@ -35,81 +35,159 @@ No Item 2.2 (Da Petição), onde se lê: "Em 27 de setembro de 2018, a Associaç
 
 No Item 5.1.1.2. (Do preço de exportação), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>"Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44.765.278,48</p> 			</td> 			<td> 			<p>12.977,64</p> 			</td> 			<td> 			<p>3.449,41</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">"Preço de Exportação</td></tr>
+<tr><td>Valor FOB (Mil US$)</td><td>Volume (t)</td><td>Preço de Exportação FOB (US$/t)</td></tr>
+<tr><td>44.765.278,48</td><td>12.977,64</td><td>3.449,41</td></tr>
+</table>
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da China de US$ 3.449,41/t (três mil quatrocentos e quarenta e nove dólares estadunidenses e quarenta e um centavos por tonelada)."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>"Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48.404.101,23</p> 			</td> 			<td> 			<p>14.024,23</p> 			</td> 			<td> 			<p>3.451,46</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">"Preço de Exportação</td></tr>
+<tr><td>Valor FOB (Mil US$)</td><td>Volume (t)</td><td>Preço de Exportação FOB (US$/t)</td></tr>
+<tr><td>48.404.101,23</td><td>14.024,23</td><td>3.451,46</td></tr>
+</table>
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da China de US3.451,46/t (três mil quatrocentos e cinquenta e um dólares estadunidenses e quarenta e seis centavos por tonelada)."
 
 No Item 5.1.1.3 (Da margem de dumping), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.562,19</p> 			</td> 			<td> 			<p>3.449,41</p> 			</td> 			<td> 			<p>1.112,78</p> 			</td> 			<td> 			<p>32,3%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>4.562,19</td><td>3.449,41</td><td>1.112,78</td><td>32,3%</td></tr>
+</table>
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da China alcançou US$ 1.112,78/t (mil cento e doze dólares estadunidenses e setenta e oito centavos por tonelada)."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.562,19</p> 			</td> 			<td> 			<p>3.451,46</p> 			</td> 			<td> 			<p>1.110,73</p> 			</td> 			<td> 			<p>32,2%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>4.562,19</td><td>3.451,46</td><td>1.110,73</td><td>32,2%</td></tr>
+</table>
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da China alcançou US$ 1.110,73/t (mil cento e dez dólares estadunidenses e setenta e três centavos por tonelada)."
 
 No Item 5.1.2.2 (Do preço de exportação), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>"Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.780.694,81</p> 			</td> 			<td> 			<p>2.385,34</p> 			</td> 			<td> 			<p>2.842,66</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">"Preço de Exportação</td></tr>
+<tr><td>Valor FOB (Mil US$)</td><td>Volume (t)</td><td>Preço de Exportação FOB (US$/t)</td></tr>
+<tr><td>6.780.694,81</td><td>2.385,34</td><td>2.842,66</td></tr>
+</table>
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da Coreia do Sul de US$ 2.842,66/t (dois mil oitocentos e quarenta e dois dólares estadunidenses e sessenta e seis centavos por tonelada)."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>"Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9.305.297,32</p> 			</td> 			<td> 			<p>3.563,57</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">"Preço de Exportação</td></tr>
+<tr><td>Valor FOB (Mil US$)</td><td>Volume (t)</td><td>Preço de Exportação FOB (US$/t)</td></tr>
+<tr><td>9.305.297,32</td><td>3.563,57</td><td>2.611,23</td></tr>
+</table>
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da Coreia do Sul de US$ 2.611,23/t (dois mil seiscentos e onze dólares estadunidenses e vinte e três centavos por tonelada)."
 
 No Item 5.1.2.3 (Da margem de dumping), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.442,34</p> 			</td> 			<td> 			<p>2.842,66</p> 			</td> 			<td> 			<p>2.599,68</p> 			</td> 			<td> 			<p>91,5</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>5.442,34</td><td>2.842,66</td><td>2.599,68</td><td>91,5</td></tr>
+</table>
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da Coreia do Sul alcançou US$ 2.599,68/t (dois mil quinhentos e noventa e nove dólares estadunidenses e sessenta e oito centavos por tonelada)."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.442,34</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 			<td> 			<p>2.831,11</p> 			</td> 			<td> 			<p>108,4</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>5.442,34</td><td>2.611,23</td><td>2.831,11</td><td>108,4</td></tr>
+</table>
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da Coreia do Sul alcançou US$ 2.831,11/t (dois mil oitocentos e trinta e um dólares estadunidenses e onze centavos por tonelada)."
 
 No Item 5.1.3.2 (Do preço de exportação), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>"Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33.567.886,77</p> 			</td> 			<td> 			<p>9.901,30</p> 			</td> 			<td> 			<p>3.390,25</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">"Preço de Exportação</td></tr>
+<tr><td>Valor FOB (Mil US$)</td><td>Volume (t)</td><td>Preço de Exportação FOB (US$/t)</td></tr>
+<tr><td>33.567.886,77</td><td>9.901,30</td><td>3.390,25</td></tr>
+</table>
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação de Taipé Chinês de US$ 3.390,25/t (três mil trezentos e noventa dólares estadunidenses e vinte e cinco centavos por tonelada)."; leia-se
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>"Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36.045.019,58</p> 			</td> 			<td> 			<p>10.405,77</p> 			</td> 			<td> 			<p>3.463,95</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">"Preço de Exportação</td></tr>
+<tr><td>Valor FOB (Mil US$)</td><td>Volume (t)</td><td>Preço de Exportação FOB (US$/t)</td></tr>
+<tr><td>36.045.019,58</td><td>10.405,77</td><td>3.463,95</td></tr>
+</table>
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação de Taipé Chinês de US$ 3.463,95 /t (três mil quatrocentos e sessenta e três dólares estadunidenses e noventa e cinco centavos por tonelada)."
 
 No Item 5.1.3.3 (Da margem de dumping), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.110,43</p> 			</td> 			<td> 			<p>3.390,25</p> 			</td> 			<td> 			<p>1.720,36</p> 			</td> 			<td> 			<p>50,7</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>5.110,43</td><td>3.390,25</td><td>1.720,36</td><td>50,7</td></tr>
+</table>
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping de Taipé Chinês alcançou US$ 1.720,36/t (mil setecentos e vinte dólares estadunidenses e trinta e seis centavos por tonelada)."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.110,43</p> 			</td> 			<td> 			<p>3.463,95</p> 			</td> 			<td> 			<p>1.646,66</p> 			</td> 			<td> 			<p>47,5</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>5.110,43</td><td>3.463,95</td><td>1.646,66</td><td>47,5</td></tr>
+</table>
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping de Taipé Chinês alcançou US$ 1.646,66/t (mil seiscentos e quarenta e seis dólares estadunidenses e sessenta e seis centavos por tonelada)."
 
 No Item 5.2.1.2 (Do valor normal internado), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>"Valor Normal CIF internado da Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal FOB (US$/t) (a)</p> 			</td> 			<td> 			<p>4.344,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Frete internacional (US$/t) (b)</p> 			</td> 			<td> 			<p>282,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF (US$/t) (c) = (a) + (b)</p> 			</td> 			<td> 			<p>4.626,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de importação (US$/t) (d) = (c) x 18%</p> 			</td> 			<td> 			<p>832,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (US$/t) (e) = (b) x 25%</p> 			</td> 			<td> 			<p>70,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (US$/t) (f) = (c) x 4%</p> 			</td> 			<td> 			<p>185,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF internado (US$/t) (g) = (c) + (d) + (e) + (f)</p> 			</td> 			<td> 			<p>5.714,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paridade média (h)</p> 			</td> 			<td> 			<p>3,3154</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal CIF internado (R$/t) (j) = (h) x (i)</p> 			</td> 			<td> 			<p>18.947,07</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">"Valor Normal CIF internado da Tailândia</td></tr>
+<tr><td>Valor Normal FOB (US$/t) (a)</td><td>4.344,10</td></tr>
+<tr><td>Frete internacional (US$/t) (b)</td><td>282,37</td></tr>
+<tr><td>Valor Normal CIF (US$/t) (c) = (a) + (b)</td><td>4.626,47</td></tr>
+<tr><td>Imposto de importação (US$/t) (d) = (c) x 18%</td><td>832,76</td></tr>
+<tr><td>AFRMM (US$/t) (e) = (b) x 25%</td><td>70,59</td></tr>
+<tr><td>Despesas de internação (US$/t) (f) = (c) x 4%</td><td>185,76</td></tr>
+<tr><td>Valor Normal CIF internado (US$/t) (g) = (c) + (d) + (e) + (f)</td><td>5.714,88</td></tr>
+<tr><td>Paridade média (h)</td><td>3,3154</td></tr>
+<tr><td>Valor normal CIF internado (R$/t) (j) = (h) x (i)</td><td>18.947,07</td></tr>
+</table>
 
 Desse modo, para fins de início da revisão, apurou-se o valor normal para fios de náilon originários da Tailândia, internalizado no mercado brasileiro, de R$ 18.947,07/t (dezoito mil, novecentos e quarenta e sete dólares estadunidenses e sete centavos por tonelada)."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>"Valor Normal CIF internado da Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal FOB (US$/t) (a)</p> 			</td> 			<td> 			<p>3.980,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Frete internacional (US$/t) (b)</p> 			</td> 			<td> 			<p>258,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF (US$/t) (c) = (a) + (b)</p> 			</td> 			<td> 			<p>4.238,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de importação (US$/t) (d) = (c) x 18%</p> 			</td> 			<td> 			<p>762,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (US$/t) (e) = (b) x 25%</p> 			</td> 			<td> 			<p>64,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (US$/t) (f) = (c) x 4%</p> 			</td> 			<td> 			<p>169,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF internado (US$/t) (g) = (c) + (d) + (e) + (f)</p> 			</td> 			<td> 			<p>5.236,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paridade média (h)</p> 			</td> 			<td> 			<p>3,3154</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal CIF internado (R$/t) (j) = (h) x (i)</p> 			</td> 			<td> 			<p>17.359,51</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">"Valor Normal CIF internado da Tailândia</td></tr>
+<tr><td>Valor Normal FOB (US$/t) (a)</td><td>3.980,11</td></tr>
+<tr><td>Frete internacional (US$/t) (b)</td><td>258,71</td></tr>
+<tr><td>Valor Normal CIF (US$/t) (c) = (a) + (b)</td><td>4.238,82</td></tr>
+<tr><td>Imposto de importação (US$/t) (d) = (c) x 18%</td><td>762,99</td></tr>
+<tr><td>AFRMM (US$/t) (e) = (b) x 25%</td><td>64,68</td></tr>
+<tr><td>Despesas de internação (US$/t) (f) = (c) x 4%</td><td>169,55</td></tr>
+<tr><td>Valor Normal CIF internado (US$/t) (g) = (c) + (d) + (e) + (f)</td><td>5.236,04</td></tr>
+<tr><td>Paridade média (h)</td><td>3,3154</td></tr>
+<tr><td>Valor normal CIF internado (R$/t) (j) = (h) x (i)</td><td>17.359,51</td></tr>
+</table>
 
 Desse modo, apurou-se o valor normal para fios de náilon originários da Tailândia, internalizado no mercado brasileiro, de R$ 17.359,51/t (dezessete mil, trezentos e cinquenta e nove dólares estadunidenses e cinquenta e um centavos por tonelada)."
 
 No Item 5.2.1.4 (Da diferença entre o valor normal internado no mercado brasileiro e o preço de venda do produto similar doméstico), onde se lê:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Comparação entre valor normal internado e preço da indústria doméstica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF Internado</p>  			<p>(R$/t)</p>  			<p>(a)</p> 			</td> 			<td> 			<p>Preço médio da Indústria Doméstica</p>  			<p>(R$/t)</p>  			<p>(b)</p> 			</td> 			<td> 			<p>Diferença Absoluta</p>  			<p>(R$/t)</p>  			<p>(c) = (a) - (b)</p> 			</td> 			<td> 			<p>Diferença Relativa</p>  			<p>(%)</p>  			<p>(d) = (c) / (b)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18.947,07</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Comparação entre valor normal internado e preço da indústria doméstica</td></tr>
+<tr><td>Valor Normal CIF Internado<br>(R$/t)<br>(a)</td><td>Preço médio da Indústria Doméstica<br>(R$/t)<br>(b)</td><td>Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b)</td><td>Diferença Relativa<br>(%)<br>(d) = (c) / (b)</td></tr>
+<tr><td>18.947,07</td><td>[CONFIDENCIAL]</td><td>[CONFIDENCIAL]</td><td>[CONFIDENCIAL]</td></tr>
+</table>
 
 Assim, uma vez que o valor normal na condição CIF internado do produto originário da Tailândia superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores tailandeses, a fim de conseguir competir no mercado brasileiro, deveriam praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping."; leia-se:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>"Comparação entre valor normal internado e preço da indústria doméstica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF Internado</p>  			<p>(R$/t)</p>  			<p>(a)</p> 			</td> 			<td> 			<p>Preço médio da Indústria Doméstica</p>  			<p>(R$/t)</p>  			<p>(b)</p> 			</td> 			<td> 			<p>Diferença Absoluta</p>  			<p>(R$/t)</p>  			<p>(c) = (a) - (b)</p> 			</td> 			<td> 			<p>Diferença Relativa</p>  			<p>(%)</p>  			<p>(d) = (c) / (b)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17.359,51</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">"Comparação entre valor normal internado e preço da indústria doméstica</td></tr>
+<tr><td>Valor Normal CIF Internado<br>(R$/t)<br>(a)</td><td>Preço médio da Indústria Doméstica<br>(R$/t)<br>(b)</td><td>Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b)</td><td>Diferença Relativa<br>(%)<br>(d) = (c) / (b)</td></tr>
+<tr><td>17.359,51</td><td>[CONFIDENCIAL]</td><td>[CONFIDENCIAL]</td><td>[CONFIDENCIAL]</td></tr>
+</table>
 
 Assim, uma vez que o valor normal na condição CIF internado do produto originário da Tailândia mostrou-se inferior ao preço de venda da indústria doméstica, conclui-se que os produtores/exportadores tailandeses, a fim de conseguir competir no mercado brasileiro, não precisariam praticar preço de exportação inferior ao seu valor normal e, por conseguinte, não há indícios de retomada da prática de dumping."
 
@@ -135,7 +213,19 @@ Os preços de exportação corretos são: US$ 3.451,46/t (três mil quatrocentos
 
 Os quadros a seguir refletem as margens de dumping apuradas a partir dos preços de exportação corrigidos.
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>Margem de Dumping - China</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.562,19</p> 			</td> 			<td> 			<p>3.451,46</p> 			</td> 			<td> 			<p>1.110,73</p> 			</td> 			<td> 			<p>32,2%</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>Margem de Dumping - Coreia do Sul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.442,34</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 			<td> 			<p>2.831,11</p> 			</td> 			<td> 			<p>108,4</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Margem de Dumping - Taipé Chinês</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.110,43</p> 			</td> 			<td> 			<p>3.463,95</p> 			</td> 			<td> 			<p>1.646,66</p> 			</td> 			<td> 			<p>47,5</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">Margem de Dumping - China</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>4.562,19</td><td>3.451,46</td><td>1.110,73</td><td>32,2%</td></tr>
+<tr><td></td></tr>
+<tr><td colspan="4">Margem de Dumping - Coreia do Sul</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>5.442,34</td><td>2.611,23</td><td>2.831,11</td><td>108,4</td></tr>
+<tr><td></td></tr>
+<tr><td>Margem de Dumping - Taipé Chinês</td></tr>
+<tr><td>Valor Normal<br>US$/t</td><td>Preço de Exportação<br>US$/t</td><td>Margem de Dumping Absoluta<br>US$/t</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>5.110,43</td><td>3.463,95</td><td>1.646,66</td><td>47,5</td></tr>
+</table>
 
 Cumpre ressaltar que em nenhum dos casos houve impacto sobre as análises desenvolvidas. Com efeito, a utilização dos dados corretos indica haver indícios de continuação da prática de dumping nas exportações originárias das origens em questão (China, Coreia do Sul e Taipé Chinês).
 
@@ -143,11 +233,26 @@ Ressalte-se, a esse respeito, tratar-se de início de processo de revisão, para
 
 Com relação à existência de indícios de retomada da prática de dumping nas exportações originárias da Tailândia, constatou-se erro material nos cálculos relativos à internação do valor normal apurado. A esse respeito, cumpre mencionar que constam dos autos do processo, mais especificamente, das informações complementares à petição, anexo referente aos parâmetros considerados para fins da construção do valor normal para cada uma das origens. No caso da Tailândia, há ainda o Apêndice V, relativo ao cálculo da internação do valor normal da referida origem. Ocorre que os dados do Apêndice não refletem a última versão do valor normal construído, calculado pela própria peticionária por ocasião da apresentação das informações complementares à petição. O equívoco constante dos documentos fornecidos pela peticionária fora replicado na análise constante do Parecer DECOM no33, de 20 de dezembro de 2018. O quadro a seguir reflete os dados corretos, relativos à internalização do valor normal da Tailândia:
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>Valor Normal CIF internado da Tailândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal FOB (US$/t) (a)</p> 			</td> 			<td> 			<p>3.980,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Frete internacional (US$/t) (b)</p> 			</td> 			<td> 			<p>258,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF (US$/t) (c) = (a) + (b)</p> 			</td> 			<td> 			<p>4.238,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de importação (US$/t) (d) = (c) x 18%</p> 			</td> 			<td> 			<p>762,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (US$/t) (e) = (b) x 25%</p> 			</td> 			<td> 			<p>64,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (US$/t) (f) = (c) x 4%</p> 			</td> 			<td> 			<p>169,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF internado (US$/t) (g) = (c) + (d) + (e) + (f)</p> 			</td> 			<td> 			<p>5.236,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paridade média (h)</p> 			</td> 			<td> 			<p>3,3154</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal CIF internado (R$/t) (j) = (h) x (i)</p> 			</td> 			<td> 			<p>17.359,51</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">Valor Normal CIF internado da Tailândia</td></tr>
+<tr><td>Valor Normal FOB (US$/t) (a)</td><td>3.980,11</td></tr>
+<tr><td>Frete internacional (US$/t) (b)</td><td>258,71</td></tr>
+<tr><td>Valor Normal CIF (US$/t) (c) = (a) + (b)</td><td>4.238,82</td></tr>
+<tr><td>Imposto de importação (US$/t) (d) = (c) x 18%</td><td>762,99</td></tr>
+<tr><td>AFRMM (US$/t) (e) = (b) x 25%</td><td>64,68</td></tr>
+<tr><td>Despesas de internação (US$/t) (f) = (c) x 4%</td><td>169,55</td></tr>
+<tr><td>Valor Normal CIF internado (US$/t) (g) = (c) + (d) + (e) + (f)</td><td>5.236,04</td></tr>
+<tr><td>Paridade média (h)</td><td>3,3154</td></tr>
+<tr><td>Valor normal CIF internado (R$/t) (j) = (h) x (i)</td><td>17.359,51</td></tr>
+</table>
 
 Após internalizar o valor normal corrigido, passou-se à comparação deste com o preço médio da indústria doméstica. Feito isso, constatou-se que, ao contrário do que consta do parecer de início da revisão, o valor normal na condição CIF internado do produto originário da Tailândia mostrou-se inferior ao preço de venda da indústria doméstica, conforme tabela abaixo:
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>Comparação entre valor normal internado e preço da indústria doméstica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal CIF Internado</p>  			<p>(R$/t)</p>  			<p>(a)</p> 			</td> 			<td> 			<p>Preço médio da Indústria Doméstica</p>  			<p>(R$/t)</p>  			<p>(b)</p> 			</td> 			<td> 			<p>Diferença Absoluta</p>  			<p>(R$/t)</p>  			<p>(c) = (a) - (b)</p> 			</td> 			<td> 			<p>Diferença Relativa</p>  			<p>(%)</p>  			<p>(d) = (c) / (b)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17.359,51</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">Comparação entre valor normal internado e preço da indústria doméstica</td></tr>
+<tr><td>Valor Normal CIF Internado<br>(R$/t)<br>(a)</td><td>Preço médio da Indústria Doméstica<br>(R$/t)<br>(b)</td><td>Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b)</td><td>Diferença Relativa<br>(%)<br>(d) = (c) / (b)</td></tr>
+<tr><td>17.359,51</td><td>[CONFIDENCIAL]</td><td>[CONFIDENCIAL]</td><td>[CONFIDENCIAL]</td></tr>
+</table>
 
 Dessa forma, a conclusão alcançada a partir dos dados corretos indica que, a fim de conseguir competir no mercado brasileiro, os produtores/exportadores da Tailândia não precisariam praticar preço de exportação inferior ao seu valor normal e, por conseguinte, não haveria indícios de que a retomada da prática de dumping para fins de início da revisão seria provável. Essa constatação tem como base os próprios elementos apresentados pela peticionária do pleito de revisão de final de período.
 
@@ -161,13 +266,32 @@ Conforme item 5.4 do Parecer DECOM no33, de 2018, para fins de avaliação do de
 
 Replica-se a seguir quadro referente à evolução das referidas exportações, de julho de 2013 a junho de 2018:
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Volume exportado (t) (Subposições 5402.31 e 5402.45 do SH)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Exportadores</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China (A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>116,7</p> 			</td> 			<td> 			<p>135,4</p> 			</td> 			<td> 			<p>167,1</p> 			</td> 			<td> 			<p>153,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul (B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,1</p> 			</td> 			<td> 			<p>94,6</p> 			</td> 			<td> 			<p>89,4</p> 			</td> 			<td> 			<p>87,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia (C)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>121,7</p> 			</td> 			<td> 			<p>134,4</p> 			</td> 			<td> 			<p>143,9</p> 			</td> 			<td> 			<p>116,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês (D)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>98,4</p> 			</td> 			<td> 			<p>74,6</p> 			</td> 			<td> 			<p>77,4</p> 			</td> 			<td> 			<p>75,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (E) (E=A+B+C+ D)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>104,5</p> 			</td> 			<td> 			<p>94,4</p> 			</td> 			<td> 			<p>102,7</p> 			</td> 			<td> 			<p>96,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mundo (F)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,5</p> 			</td> 			<td> 			<p>95,8</p> 			</td> 			<td> 			<p>96,6</p> 			</td> 			<td> 			<p>90,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E/F</p> 			</td> 			<td> 			<p>52,2%</p> 			</td> 			<td> 			<p>54,3%</p> 			</td> 			<td> 			<p>51,5%</p> 			</td> 			<td> 			<p>55,5%</p> 			</td> 			<td> 			<p>55,8%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Volume exportado (t) (Subposições 5402.31 e 5402.45 do SH)</td></tr>
+<tr><td>Exportadores</td><td>P1</td><td>P2</td><td>P3</td><td>P4</td><td>P5</td></tr>
+<tr><td>China (A)</td><td>100,0</td><td>116,7</td><td>135,4</td><td>167,1</td><td>153,6</td></tr>
+<tr><td>Coreia do Sul (B)</td><td>100,0</td><td>103,1</td><td>94,6</td><td>89,4</td><td>87,1</td></tr>
+<tr><td>Tailândia (C)</td><td>100,0</td><td>121,7</td><td>134,4</td><td>143,9</td><td>116,2</td></tr>
+<tr><td>Taipé Chinês (D)</td><td>100,0</td><td>98,4</td><td>74,6</td><td>77,4</td><td>75,0</td></tr>
+<tr><td>Total (E) (E=A+B+C+ D)</td><td>100,0</td><td>104,5</td><td>94,4</td><td>102,7</td><td>96,2</td></tr>
+<tr><td>Mundo (F)</td><td>100,0</td><td>100,5</td><td>95,8</td><td>96,6</td><td>90,0</td></tr>
+<tr><td>E/F</td><td>52,2%</td><td>54,3%</td><td>51,5%</td><td>55,5%</td><td>55,8%</td></tr>
+</table>
 
 A partir dos dados apresentados, concluiu-se, para fins de início da revisão, que o volume total exportado pelas origens investigadas é bastante expressivo, de modo que excedeu em mais que duas vezes o volume referente ao mercado brasileiro de fios de náilon em todos os períodos.
 
 Buscou-se então analisar cenário em que a Tailândia não figure dentre as origens sob análise, conforme quadro a seguir:
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Volume exportado (t) (Subposições 5402.31 e 5402.45 do SH)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Exportadores</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China (A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>116,7</p> 			</td> 			<td> 			<p>135,4</p> 			</td> 			<td> 			<p>167,1</p> 			</td> 			<td> 			<p>153,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul (B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,1</p> 			</td> 			<td> 			<p>94,6</p> 			</td> 			<td> 			<p>89,4</p> 			</td> 			<td> 			<p>87,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês (D)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>98,4</p> 			</td> 			<td> 			<p>74,6</p> 			</td> 			<td> 			<p>77,4</p> 			</td> 			<td> 			<p>75,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (E) (E=A+B+C+ D)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,3</p> 			</td> 			<td> 			<p>91,5</p> 			</td> 			<td> 			<p>99,6</p> 			</td> 			<td> 			<p>94,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mundo (F)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,5</p> 			</td> 			<td> 			<p>95,8</p> 			</td> 			<td> 			<p>96,6</p> 			</td> 			<td> 			<p>90,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E/F</p> 			</td> 			<td> 			<p>48,66%</p> 			</td> 			<td> 			<p>50,01%</p> 			</td> 			<td> 			<p>46,47%</p> 			</td> 			<td> 			<p>50,21%</p> 			</td> 			<td> 			<p>51,21%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Volume exportado (t) (Subposições 5402.31 e 5402.45 do SH)</td></tr>
+<tr><td>Exportadores</td><td>P1</td><td>P2</td><td>P3</td><td>P4</td><td>P5</td></tr>
+<tr><td>China (A)</td><td>100,0</td><td>116,7</td><td>135,4</td><td>167,1</td><td>153,6</td></tr>
+<tr><td>Coreia do Sul (B)</td><td>100,0</td><td>103,1</td><td>94,6</td><td>89,4</td><td>87,1</td></tr>
+<tr><td>Taipé Chinês (D)</td><td>100,0</td><td>98,4</td><td>74,6</td><td>77,4</td><td>75,0</td></tr>
+<tr><td>Total (E) (E=A+B+C+ D)</td><td>100,0</td><td>103,3</td><td>91,5</td><td>99,6</td><td>94,7</td></tr>
+<tr><td>Mundo (F)</td><td>100,0</td><td>100,5</td><td>95,8</td><td>96,6</td><td>90,0</td></tr>
+<tr><td>E/F</td><td>48,66%</td><td>50,01%</td><td>46,47%</td><td>50,21%</td><td>51,21%</td></tr>
+</table>
 
 A exclusão dos montantes exportados pela Tailândia não invalida a conclusão alcançada por ocasião do início da revisão. Ao contrário, mantém-se a constatação de que o volume total exportado por China, Taipei Chinês e Coreia do Sul é bastante expressivo, tendo excedido em mais que duas vezes o volume referente ao mercado brasileiro de fios de náilon em todos os períodos.
 

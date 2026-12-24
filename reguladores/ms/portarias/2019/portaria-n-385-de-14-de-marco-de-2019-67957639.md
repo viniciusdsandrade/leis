@@ -45,8 +45,28 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO/CNPJ</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>ES</p></td><td><p></p></td><td><p>15.126.437/0001-43</p><p>EBSERH-BRASÍLIA</p></td><td><p>VEH - Hospital Universitário Cassiano Antônio Moraes - HUCAM</p></td><td><p>Federal</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>SMS/Contagem</p></td><td><p>VEH - Hospital Municipal José Lucas Filho</p></td><td><p>Municipal</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO/CNPJ | AÇÕES E SERVIÇOS | GESTÃO |
+| --- | --- | --- | --- | --- |
+| ES |  | 15.126.437/0001-43<br>EBSERH-BRASÍLIA | VEH - Hospital Universitário Cassiano Antônio Moraes - HUCAM | Federal |
+| MG | 311860 | SMS/Contagem | VEH - Hospital Municipal José Lucas Filho | Municipal |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES MINAS GERAIS</p></td><td><p>596.000,00</p></td><td><p>7.152.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310160</p></td><td><p>ALFENAS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310400</p></td><td><p>ARAXÁ</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td><p>41.000,00</p></td><td><p>492.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>BETIM</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310740</p></td><td><p>BOM DESPACHO</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311330</p></td><td><p>CARANGOLA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>GOVERNADOR VALADARES</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>MONTES CLAROS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314790</p></td><td><p>PASSOS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315210</p></td><td><p>PONTE NOVA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315250</p></td><td><p>POUSO ALEGRE</p></td><td><p>8.000,00</p></td><td><p>96.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316860</p></td><td><p>TEÓFILO OTONI</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>VARGINHA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>701.000,00</p></td><td><p>8.412.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- |
+| MG | 310000 | SES MINAS GERAIS | 596.000,00 | 7.152.000,00 |
+| MG | 310160 | ALFENAS | 5.000,00 | 60.000,00 |
+| MG | 310400 | ARAXÁ | 5.000,00 | 60.000,00 |
+| MG | 310620 | BELO HORIZONTE | 41.000,00 | 492.000,00 |
+| MG | 310670 | BETIM | 3.000,00 | 36.000,00 |
+| MG | 310740 | BOM DESPACHO | 5.000,00 | 60.000,00 |
+| MG | 311330 | CARANGOLA | 5.000,00 | 60.000,00 |
+| MG | 311860 | CONTAGEM | 3.000,00 | 36.000,00 |
+| MG | 312770 | GOVERNADOR VALADARES | 5.000,00 | 60.000,00 |
+| MG | 314330 | MONTES CLAROS | 5.000,00 | 60.000,00 |
+| MG | 314790 | PASSOS | 5.000,00 | 60.000,00 |
+| MG | 315210 | PONTE NOVA | 5.000,00 | 60.000,00 |
+| MG | 315250 | POUSO ALEGRE | 8.000,00 | 96.000,00 |
+| MG | 316860 | TEÓFILO OTONI | 5.000,00 | 60.000,00 |
+| MG | 317070 | VARGINHA | 5.000,00 | 60.000,00 |
+| TOTAL |  |  | 701.000,00 | 8.412.000,00 |

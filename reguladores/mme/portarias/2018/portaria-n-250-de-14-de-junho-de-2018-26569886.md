@@ -111,8 +111,28 @@ Ministro de Estado
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Alexandre Aoki.</p></td><td><p>CPF: 079.970.138-65.</p></td></tr><tr><td><p>Representante legal: Augusto Novetti de Sousa Faustino.</p></td><td><p>CPF: 220.485.408-56.</p></td></tr><tr><td><p>Responsável técnico: Augusto Novetti de Sousa Faustino.</p></td><td><p>CPF: 220.485.408-56.</p></td></tr><tr><td><p>Contador: Yassuo Yuda.</p></td><td><p>CPF: 765.565.498-00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>735.600.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>431.750.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>58.650.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>1.226.000.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>667.557.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>391.813.125,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>53.224.875,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>1.112.595.000,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 30 de junho de 2018 a 30 de dezembro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Alexandre Aoki. | CPF: 079.970.138-65. |
+| Representante legal: Augusto Novetti de Sousa Faustino. | CPF: 220.485.408-56. |
+| Responsável técnico: Augusto Novetti de Sousa Faustino. | CPF: 220.485.408-56. |
+| Contador: Yassuo Yuda. | CPF: 765.565.498-00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 735.600.000,00. |
+| Serviços | 431.750.000,00. |
+| Outros | 58.650.000,00. |
+| Total (1) | 1.226.000.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 667.557.000,00. |
+| Serviços | 391.813.125,00. |
+| Outros | 53.224.875,00. |
+| Total (2) | 1.112.595.000,00. |
+| Período de execução do projeto: De 30 de junho de 2018 a 30 de dezembro de 2021. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Vale Azul Energia Ltda.</p><p>MH Power Systems América Latina Representações Ltda.</p><p>Mitsubishi Hitachi Power Systems Americas, Inc.</p></td><td><p>CNPJ</p><p>17.339.788/0001-68</p><p>23.955.189/0001-71</p><p>29.192.827/0001-26.</p></td><td><p>Participação</p><p>0,01 %</p><p>0,01 %</p><p>99,98 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Vale Azul Energia Ltda.<br>MH Power Systems América Latina Representações Ltda.<br>Mitsubishi Hitachi Power Systems Americas, Inc. | CNPJ<br>17.339.788/0001-68<br>23.955.189/0001-71<br>29.192.827/0001-26. | Participação<br>0,01 %<br>0,01 %<br>99,98 % |

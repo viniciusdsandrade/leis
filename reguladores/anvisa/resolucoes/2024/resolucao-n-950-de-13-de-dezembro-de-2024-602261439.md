@@ -59,7 +59,31 @@ Diretor-Presidente
 
 ## ANEXO I — DECLARAÇÃO DE CONSTITUIÇÃO E DA INFORMAÇÃO DE PERIGO DO AGROTÓXICO (DCIPA)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marca comercial:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão social:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assunto:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expediente:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de entrada:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monografias:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ingrediente(s) Ativo(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Concentrações:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos Técnicos (nº reg. Mapa):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Formulação:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Toxicológica do Produto:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Marca comercial:
+
+Razão social:
+
+CNPJ:
+
+Assunto:
+
+Processo:
+
+Expediente:
+
+Data de entrada:
+
+Monografias:
+
+Ingrediente(s) Ativo(s):
+
+Concentrações:
+
+Produtos Técnicos (nº reg. Mapa):
+
+Tipo de Formulação:
+
+Classificação Toxicológica do Produto:
 
 I. COMPOSIÇÃO QUALI-QUANTITATIVA
 
@@ -141,7 +165,13 @@ Assinatura (Responsável Legal): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 Empresa \_\_\_\_\_\_ inscrita no CNPJ \_\_\_\_\_\_\_\_, informo que o processo abaixo identificado está apto para análise conforme previsto na Resolução da Diretoria Colegiada - RDC 950, de 13 de dezembro de 2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marca comercial:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expediente:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de entrada:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Marca comercial:
+
+Processo:
+
+Expediente:
+
+Data de entrada:
 
 Informo, ainda, que o Formulário da Ferramenta de Leitura Otimizada no Registro de Agrotóxico (FLORA) e a Declaração de Constituição e da Informação de Perigo do Agrotóxico (DCIPA), foram protocolados no sistema SOLICITA em \_\_\_\_\_\_\_\_ cadastrado sob expediente nº \_\_\_\_\_\_\_\_\_\_\_.
 

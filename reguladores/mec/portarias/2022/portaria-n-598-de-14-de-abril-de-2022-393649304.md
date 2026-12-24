@@ -31,4 +31,6 @@ DIANA GUIMARÃES AZIN
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>200801741</p></td>      <td rowspan="1" colspan="1"><p>DESIGN DE INTERIORES (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>50 (cinquenta)</p></td>      <td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO DO CERRADO-PATROCÍNIO</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO COMUNITARIA EDUCACIONAL E CULTURAL PATROCINIO</p></td>      <td rowspan="1" colspan="1"><p>AVENIDA LIRIA TEREZINHA LASSI CAPUANO, 466, , UNIVERSITÁRIO, PATROCÍNIO/MG</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 200801741 | DESIGN DE INTERIORES (Tecnológico) | 50 (cinquenta) | CENTRO UNIVERSITÁRIO DO CERRADO-PATROCÍNIO | FUNDACAO COMUNITARIA EDUCACIONAL E CULTURAL PATROCINIO | AVENIDA LIRIA TEREZINHA LASSI CAPUANO, 466, , UNIVERSITÁRIO, PATROCÍNIO/MG |

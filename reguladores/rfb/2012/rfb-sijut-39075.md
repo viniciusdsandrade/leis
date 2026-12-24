@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39075/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39075/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39075"
-sha256_texto: "bd11cfe678c9a738bcb27f524c75de78c32e65bb78c37aea860b9e573d236ef8"
+sha256_texto: "87723d99134de9b41132339f8a8cf860f7c3b9061252d2702f17de3e5b94e0c6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 35, de 6 de dezembro de 2012
@@ -29,6 +29,12 @@ O COORDENADOR DE TRIBUTOS SOBRE A RENDA, PATRIMÔNIO E OPERAÇÕES FINANCEIRAS -
 
 Novembro/2012
 
-<table>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>Cotação  			Compra R$</p>  		</td>  		<td>  			<p>Cotação  			Venda R$</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,1068</p>  		</td>  		<td>  			<p>2,1074</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>2,7384</p>  		</td>  		<td>  			<p>2,7394</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,2720</p>  		</td>  		<td>  			<p>2,2729</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02553</p>  		</td>  		<td>  			<p>0,02554</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,3705</p>  		</td>  		<td>  			<p>3,3716</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,1068 | 2,1074 |
+| 978 | Euro | 2,7384 | 2,7394 |
+| 425 | Franco Suíço | 2,2720 | 2,2729 |
+| 470 | Iene Japonês | 0,02553 | 0,02554 |
+| 540 | Libra Esterlina | 3,3705 | 3,3716 |
 
 RICARDO SILVA DA CRUZ

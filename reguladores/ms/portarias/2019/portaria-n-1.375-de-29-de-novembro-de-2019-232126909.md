@@ -31,13 +31,20 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado o estabelecimento, a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular:
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td></tr><tr><td><p>HOSPITAL SANTA MARIA / HOSPITAL SANTA MARIA LTDA / TERESINA/PI</p></td><td><p>2323257</p></td><td><p>06.873.111/0001-99</p></td><td><p>Unidade de Assistência em Alta Complexidade Cardiovascular.</p></td><td><p>08.01 - Cirurgia Cardiovascular;</p><p>08.03. - Serviço de Assistência em Alta</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Complexidade em procedimentos da Cardiologia Intervencionista.</p></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| HOSPITAL SANTA MARIA / HOSPITAL SANTA MARIA LTDA / TERESINA/PI | 2323257 | 06.873.111/0001-99 | Unidade de Assistência em Alta Complexidade Cardiovascular. | 08.01 - Cirurgia Cardiovascular;<br>08.03. - Serviço de Assistência em Alta |
+|  |  |  |  | Complexidade em procedimentos da Cardiologia Intervencionista. |
 
 **Art. 2º** Fica excluído o código de habilitação 08.01 - Unidade de Assistência em Alta Complexidade Cardiovascular e 08.03 - Serviço de Assistência de Alta Complexidade em procedimentos da Cardiologia intervencionista do Hospital Santa Maria.
 
 **Art. 3º** Fica Habilitado o estabelecimento, a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular:
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td></tr><tr><td><p>MATERNIDADE DR. MARQUES BASTO E HOSP INF DR MIROCLES VERAS/ SOCIEDADE</p></td><td><p>4009444</p></td><td><p>06.705.990/0001-40</p></td><td><p>Unidade de Assistência em Alta Complexidade Cardiovascular.</p></td><td><p>08.01 - cirurgia Cardiovascular;</p><p>08.03. - Serviço de Assistência de alta complexidade em</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>procedimentos da Cardiologia Intervencionista.</p></td></tr><tr><td><p>DE PROTECAO A MATERNIDADE E A INFANCIA DE PARNAIBA/ PARNAIBA/PI</p></td><td></td><td></td><td></td><td></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| MATERNIDADE DR. MARQUES BASTO E HOSP INF DR MIROCLES VERAS/ SOCIEDADE | 4009444 | 06.705.990/0001-40 | Unidade de Assistência em Alta Complexidade Cardiovascular. | 08.01 - cirurgia Cardiovascular;<br>08.03. - Serviço de Assistência de alta complexidade em |
+|  |  |  |  | procedimentos da Cardiologia Intervencionista. |
+| DE PROTECAO A MATERNIDADE E A INFANCIA DE PARNAIBA/ PARNAIBA/PI |  |  |  |  |
 
 **Art. 4°** Fica estabelecido que o custeio dessa habilitação dar-se-á por meio de remanejamento de recursos do Teto de Média e Alta Complexidade, do Município de Teresina/PI, em virtude da desabilitação do Hospital Santa Maria como Unidade de Assistência em Alta Complexidade Cardiovascular - (código 08.01) - cirurgia cardiovascular e (código 08.03) - Serviço de Assistência de Alta complexidade em procedimentos da Cardiologia intervencionista.
 

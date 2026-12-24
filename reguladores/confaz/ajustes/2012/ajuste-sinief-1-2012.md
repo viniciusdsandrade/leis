@@ -87,4 +87,15 @@ Cláusula sétima Este ajuste entra em vigor na data de sua publicação no Diá
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>1811-3/01</p> </td> <td> <p>Impressão de jornais</p> </td> </tr><tr><td> <p>1811-3/02</p> </td> <td> <p>Impressão de livros, revistas e outras publicações periódicas</p> </td> </tr><tr><td> <p>4618-4/03</p> </td> <td> <p>Representantes comerciais e agentes do comércio de jornais, revistas e outras publicações</p> </td> </tr><tr><td> <p>4618-4/99</p> </td> <td> <p>Outros representantes comerciais e agentes do comércio de jornais, revistas e outras publicações</p> </td> </tr><tr><td> <p>4647-8/02</p> </td> <td> <p>Comércio atacadista de livros jornais e outras publicações</p> </td> </tr><tr><td> <p>4761-0/02</p> </td> <td> <p>Comércio varejista de jornais e revistas</p> </td> </tr><tr><td> <p>5310-5/01</p> </td> <td> <p>Atividades do Correio Nacional</p> </td> </tr><tr><td> <p>5310-5/02</p> </td> <td> <p>Atividades de franqueadas e permissionárias de Correio Nacional</p> </td> </tr><tr><td> <p>5320-2/02</p> </td> <td> <p>Serviços de entrega rápida</p> </td> </tr><tr><td> <p>5812-3/00</p> </td> <td> <p>Edição de jornais</p> </td> </tr><tr><td> <p>5822-1/00</p> </td> <td> <p>Edição integrada à impressão de jornais</p> </td> </tr></tbody></table>
+| 1811-3/01 | Impressão de jornais |
+| --- | --- |
+| 1811-3/02 | Impressão de livros, revistas e outras publicações periódicas |
+| 4618-4/03 | Representantes comerciais e agentes do comércio de jornais, revistas e outras publicações |
+| 4618-4/99 | Outros representantes comerciais e agentes do comércio de jornais, revistas e outras publicações |
+| 4647-8/02 | Comércio atacadista de livros jornais e outras publicações |
+| 4761-0/02 | Comércio varejista de jornais e revistas |
+| 5310-5/01 | Atividades do Correio Nacional |
+| 5310-5/02 | Atividades de franqueadas e permissionárias de Correio Nacional |
+| 5320-2/02 | Serviços de entrega rápida |
+| 5812-3/00 | Edição de jornais |
+| 5822-1/00 | Edição integrada à impressão de jornais |

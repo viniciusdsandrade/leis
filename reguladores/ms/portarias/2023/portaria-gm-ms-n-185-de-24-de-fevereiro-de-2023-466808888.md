@@ -59,10 +59,15 @@ NÍSIA TRINDADE LIMA
 
 CADASTROS NACIONAIS DE ESTABELECIMENTOS DE SAÚDE (CNES) DOS POLOS DO PROGRAMA ACADEMIA DA SAÚDE, POR MUNICÍPIO, PARA FINS DA TRANSFERÊNCIA DO INCENTIVO DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO, ATIVOS NA COMPETÊNCIA CNES SETEMBRO/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>521230</p></td>      <td rowspan="1" colspan="1"><p>LEOPOLDO DE BULHÕES</p></td>      <td rowspan="1" colspan="1"><p>9826963</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>171430</p></td>      <td rowspan="1" colspan="1"><p>NAZARÉ</p></td>      <td rowspan="1" colspan="1"><p>9710353</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES |
+| --- | --- | --- | --- |
+| GO | 521230 | LEOPOLDO DE BULHÕES | 9826963 |
+| TO | 171430 | NAZARÉ | 9710353 |
 
 ## ANEXO II
 
 CADASTRO NACIONAL DE ESTABELECIMENTO DE SAÚDE (CNES) DO POLO DO PROGRAMA ACADEMIA DA SAÚDE, POR MUNICÍPIO, PARA FINS DA TRANSFERÊNCIA DO INCENTIVO DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO, ATIVO NA COMPETÊNCIA CNES OUTUBRO/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314345</p></td>      <td rowspan="1" colspan="1"><p>MONTEZUMA</p></td>      <td rowspan="1" colspan="1"><p>7357729</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES |
+| --- | --- | --- | --- |
+| MG | 314345 | MONTEZUMA | 7357729 |

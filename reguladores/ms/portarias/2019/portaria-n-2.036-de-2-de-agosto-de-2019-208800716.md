@@ -51,4 +51,7 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR A SER DEDUZIDO R$ ANO</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>7296606</p></td><td><p>ESTADUAL</p></td><td><p>CRU</p></td><td><p>82.45 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192</p></td><td><p>504.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>504.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR A SER DEDUZIDO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 500270 | MS | CAMPO GRANDE | 7296606 | ESTADUAL | CRU | 82.45 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 | 504.000,00 |
+| TOTAL | 504.000,00 |  |  |  |  |  |  |

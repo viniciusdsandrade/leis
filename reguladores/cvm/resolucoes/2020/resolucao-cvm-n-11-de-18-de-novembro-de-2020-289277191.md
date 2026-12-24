@@ -557,7 +557,17 @@ D) Porcentagem sobre o patrimônio líquido do Clube.
 
 8\. Gastos totais incorridos pelo Clube no período com despesas operacionais, especificados nos termos da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Despesas do Clube</p></td>      <td rowspan="1" colspan="1"><p>Percentual em relação ao patrimônio líquido diário médio em [●]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de administração</p><p>(inclui as taxas de administração e de performance, se houver, de fundos em que este Clube tenha investido)</p></td>      <td rowspan="1" colspan="1"><p>Parte fixa</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Parte variável (taxa de performance)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Custódia, liquidação e tarifas</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Auditoria independente (se houver)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Corretagem</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Outras despesas</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Despesa operacional total</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Despesas do Clube</td><td>Percentual em relação ao patrimônio líquido diário médio em [●]</td></tr>
+<tr><td>Taxa de administração<br>(inclui as taxas de administração e de performance, se houver, de fundos em que este Clube tenha investido)</td><td>Parte fixa</td><td></td></tr>
+<tr><td></td><td>Parte variável (taxa de performance)</td><td></td></tr>
+<tr><td colspan="2">Custódia, liquidação e tarifas</td><td></td></tr>
+<tr><td colspan="2">Auditoria independente (se houver)</td><td></td></tr>
+<tr><td colspan="2">Corretagem</td><td></td></tr>
+<tr><td colspan="2">Outras despesas</td><td></td></tr>
+<tr><td colspan="2">Despesa operacional total</td><td></td></tr>
+</table>
 
 9\. Data de emissão do presente extrato; e
 

@@ -23,65 +23,96 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, observado o disposto no Decreto nº 5.3
 
 Onde lê-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Arneiroz</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>TVSBT CANAL 4 DE SÃO PAULO S/A</p></td>      <td rowspan="1" colspan="1"><p>45.039.237/0001-14</p></td>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G13771</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Arneiroz | 36 | Primário | TVSBT CANAL 4 DE SÃO PAULO S/A | 45.039.237/0001-14 | 1.1 | SEQ-G13771 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Arneiroz</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>TV JANGADEIRO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>11.743.564/0001-30</p></td>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>1804</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Arneiroz | 36 | Primário | TV JANGADEIRO LTDA. | 11.743.564/0001-30 | 1.1 | 1804 |
 
 **Art. 2º** Retificar o Anexo I da Portaria nº 6.058, de 27 de junho de 2022, publicada no DOU em 30/06/2022, Edição 122, Seção 1, Página 23:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Santa Teresa</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>VIDEO EXPRESS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>32.435.315/0001-58</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4748</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | Santa Teresa | 24 | Primário | VIDEO EXPRESS LTDA. | 32.435.315/0001-58 | 2 | 4748 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>São Roque do Canaã</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>VIDEO EXPRESS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>32.435.315/0001-58</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4748</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | São Roque do Canaã | 24 | Primário | VIDEO EXPRESS LTDA. | 32.435.315/0001-58 | 2 | 4748 |
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Vila Flores</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>TVSBT CANAL 5 DE PORTO ALEGRE S/A</p></td>      <td rowspan="1" colspan="1"><p>54.313.556/0001-67</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>14173</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Vila Flores | 34 | Primário | TVSBT CANAL 5 DE PORTO ALEGRE S/A | 54.313.556/0001-67 | 2 | 14173 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Vila Flores</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>RBS PARTICIPAÇÕES S/A</p></td>      <td rowspan="1" colspan="1"><p>68.737.857/0001-22</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>65113</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Vila Flores | 34 | Primário | RBS PARTICIPAÇÕES S/A | 68.737.857/0001-22 | 2 | 65113 |
 
 **Art. 3º** Retificar o Anexo I da Portaria nº 7.678, de 1º de dezembro de 2022, publicada no DOU em 06/12/2022, Edição 228, Seção 1, Página 6:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Itapemirim</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>TELEVISÃO CAPIXABA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>31.296.882/0001-08</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ECP</p></td>      <td rowspan="1" colspan="1"><p>16166</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Tipo de entidade | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | Itapemirim | 24 | Primário | TELEVISÃO CAPIXABA LTDA. | 31.296.882/0001-08 | 2 | ECP | 16166 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Itapemirim</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>TELEVISÃO CACHOEIRO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>31.494.693/0001-40</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>CPB</p></td>      <td rowspan="1" colspan="1"><p>76766</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Tipo de entidade | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | Itapemirim | 24 | Primário | TELEVISÃO CACHOEIRO LTDA. | 31.494.693/0001-40 | 2 | CPB | 76766 |
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Faro</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>TELEVISÃO LIBERAL S/A</p></td>      <td rowspan="1" colspan="1"><p>04.832.721/0001-19</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>ECP</p></td>      <td rowspan="1" colspan="1"><p>16670</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Tipo de entidade | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Faro | 42 | Primário | TELEVISÃO LIBERAL S/A | 04.832.721/0001-19 | 3 | ECP | 16670 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Faro</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV TAPAJÓS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>04.844.676/0001-12</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>CPB</p></td>      <td rowspan="1" colspan="1"><p>72030</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Tipo de entidade | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Faro | 42 | Primário | RÁDIO E TV TAPAJÓS LTDA. | 04.844.676/0001-12 | 3 | CPB | 72030 |
 
 **Art. 4º** Retificar o Anexo I da Portaria nº 8.697, de 10 de janeiro de 2023, publicada no DOU em 15/03/2023, Edição 51, Seção 1, Página 4:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Ronda Alta</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV UMBU LTDA.</p></td>      <td rowspan="1" colspan="1"><p>89.294.565/0001-32</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>CPB</p></td>      <td rowspan="1" colspan="1"><p>65127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Município</td><td>Canal Digital</td><td>Caráter</td><td>Autorizada</td><td>CNPJ Autorizada</td><td>Fase</td><td>Tipo de entidade</td><td>Protocolo*</td></tr>
+<tr><td>RS</td><td>Ronda Alta</td><td>36</td><td>Primário</td><td>RÁDIO E TV UMBU LTDA.</td><td>89.294.565/0001-32</td><td>2</td><td>CPB</td><td>65127</td></tr>
+<tr><td colspan="9"></td></tr>
+</table>
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Ronda Alta</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV UMBU LTDA.</p></td>      <td rowspan="1" colspan="1"><p>89.294.565/0001-32</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>CPB</p></td>      <td rowspan="1" colspan="1"><p>65127</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Fase | Tipo de entidade | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Ronda Alta | 24 | Primário | RÁDIO E TV UMBU LTDA. | 89.294.565/0001-32 | 2 | CPB | 65127 |
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>São Gabriel da Palha</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>VIDEO EXPRESS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>32.435.315/0001-58</p></td>      <td rowspan="1" colspan="1"><p>ECP</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4734</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Tipo de entidade | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | São Gabriel da Palha | 23 | Primário | VIDEO EXPRESS LTDA. | 32.435.315/0001-58 | ECP | 2 | 4734 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Autorizada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Tipo de entidade</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Protocolo*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Vila Valério</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>A GAZETA DO ESPÍRITO SANTO RÁDIO E TV LTDA.</p></td>      <td rowspan="1" colspan="1"><p>27.063.726/0001-20</p></td>      <td rowspan="1" colspan="1"><p>CPB</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>60890</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Autorizada | CNPJ Autorizada | Tipo de entidade | Fase | Protocolo\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | Vila Valério | 23 | Primário | A GAZETA DO ESPÍRITO SANTO RÁDIO E TV LTDA. | 27.063.726/0001-20 | CPB | 2 | 60890 |
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

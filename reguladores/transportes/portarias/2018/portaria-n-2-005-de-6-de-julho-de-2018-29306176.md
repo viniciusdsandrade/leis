@@ -33,7 +33,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: RORAIMA</p><p>Processo nº 50000.040008/2017-33</p></td></tr></table>
+Unidade da Federação: RORAIMA
+
+Processo nº 50000.040008/2017-33
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª alteração
 
@@ -41,16 +43,88 @@ Relação de Empreendimentos
 
 A - Programa de pavimentação, recuperação e manutenção de rodovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>01. RR-325</p></td><td><p>Entroncamento BR-174 Km 0,00 - Alto Alegre km 136,84</p></td><td><p>5.242.676,52</p></td></tr><tr><td><p>02. RR-205</p></td><td><p>Entroncamento (Cidade Satelite) Km (0.00) - Alto</p><p>Alegre km 72</p></td><td><p>1.323.758,10</p></td></tr><tr><td><p>03. RR-203</p></td><td><p>Entroncamento BR-174 Km 0,00 - Tepequem Km 105,44</p></td><td><p>283.862,93</p></td></tr><tr><td><p>04. MUC 328 e MUC- 326</p></td><td><p>Vicinal 09 - Samaúma - MUC 328</p><p>Vicinal do Gonçalão - MUC-326</p></td><td><p>2.789.551,98</p></td></tr><tr><td><p>05. CTA-351</p><p>CTA-460</p></td><td><p>Vicinal 01 - (INCRA) S.G. II -- CTA-351</p><p>Vicinal Fonte Nova -- CTA-460</p></td><td><p>926.986,04</p></td></tr><tr><td><p>06. BR-174</p></td><td><p>Igarape Seabra km182,58 - Igarape Callife km281,65</p></td><td><p>200.000,00</p></td></tr><tr><td><p>07. BR- 174</p></td><td><p>Entroncamento RR-321 (Rio Cauamé km 512,10) - Entroncamento RR-400 (Acesso a Pedra Pintada km 631,50)</p></td><td><p>350.000,00</p></td></tr><tr><td><p>08. RR-319</p></td><td><p>Entroncamento BR-174 - Rio Uraricoera</p></td><td><p>471.327,28</p></td></tr><tr><td><p>09. Vicinal 21 - MUC-331</p></td><td><p>Entroncamento RR-325 - km 21,00</p></td><td><p>2.222.532,68</p></td></tr><tr><td><p>10. RR-452</p></td><td><p>Entroncamento RR-205 km 0,00 - Entroncamento Vicinal ALG - 495 km 27,80</p></td><td><p>2.094.866,00</p></td></tr><tr><td><p>11. RR-343</p></td><td><p>Entroncamento RR-205 km 0,00 - Entroncamento RR 342 km 36,20</p></td><td></td></tr><tr><td><p>12. Vicinal Guarani</p></td><td><p>Entroncamento Vicinal ALG-332 km 0,00 - Entroncamento RR 205 km 27,30</p></td><td></td></tr><tr><td><p>13. Vicinal 04</p></td><td><p>Entroncamento RR-205 km 0,00 - Entroncamento RR 325 km 13,50</p></td><td></td></tr><tr><td><p>14. Vicinal São Sebastião</p></td><td><p>Entroncamento Vicinal ALG-060 km 0,00 - km 11,80</p></td><td></td></tr><tr><td><p>15. Vicinal SN-29</p></td><td><p>Entroncamento Vicinal ALG-273 km 0,00 - km 5,5</p></td><td></td></tr><tr><td><p>16. Vicinal Santa Rita</p></td><td><p>Entroncamento RR-325 km 0,00 - Entroncamento Vicinal ALG-273 km 10,40</p></td><td></td></tr><tr><td><p>17. AMJ- 229</p></td><td><p>Entroncamento BR-174 km 0,00 - km 7,00</p></td><td><p>2.094.866,00</p></td></tr><tr><td><p>18. AMJ- 080</p></td><td><p>Entroncamento RR-203 km 0,00 - km 18,50</p></td><td></td></tr><tr><td><p>19. AMJ- 344</p></td><td><p>Entroncamento AMJ-080 km 0,00 - km 1,50</p></td><td></td></tr><tr><td><p>20. AMJ- 470</p></td><td><p>Entroncamento AMJ-080 km 0,00 - Entroncamento AMJ-010 km 3,40</p></td><td></td></tr><tr><td><p>21. AMJ- 342</p></td><td><p>Entroncamento AMJ-080 km 0,00 - km 1,30</p></td><td></td></tr><tr><td><p>22. AMJ- 349</p></td><td><p>Entroncamento RR-203 km 0,00 - km 10,60</p></td><td></td></tr><tr><td><p>23. AMJ- 347</p></td><td><p>Entroncamento RR-203 km 0,00 - km 36,10</p></td><td></td></tr><tr><td><p>24. AMJ- 362</p></td><td><p>Entroncamento AMJ-347 km 0,00 - km 3,50</p></td><td></td></tr><tr><td><p>25. AMJ- 364</p></td><td><p>Entroncamento AMJ-347 km 0,00 - km 5,70</p></td><td></td></tr><tr><td><p>26. AMJ- 358</p></td><td><p>Entroncamento AMJ-347 km 0,00 - km 8,00</p></td><td></td></tr><tr><td><p>27. AMJ- 360</p></td><td><p>Entroncamento AMJ-347 km 0,00 - km 3,60</p></td><td></td></tr><tr><td><p>28. AMJ- 356</p></td><td><p>Entroncamento AMJ-347 km 0,00 - km 11,60</p></td><td></td></tr><tr><td><p>29. AMJ- 249</p></td><td><p>Entroncamento AMJ-356 km 0,00 - Entroncamento RR-203 km 17,30</p></td><td></td></tr><tr><td><p>30. AMJ- 354</p></td><td><p>Entroncamento AMJ-249 km 0,00 - km 3,80</p></td><td></td></tr><tr><td><p>31. CAB - 355</p></td><td><p>Entroncamento BR-210 km 0,00 - km 34,10</p></td><td><p>2.094.866,00</p></td></tr><tr><td><p>32. CAB - 138</p></td><td><p>Entroncamento BR-210 km 0,00 - km 13,70</p></td><td></td></tr><tr><td><p>33. CAB - 363</p></td><td><p>Entroncamento BR-210 km 0,00 - km 19,40</p></td><td></td></tr><tr><td><p>34. CAB - 135</p></td><td><p>Entroncamento BR-210 km 0,00 - km 25,70</p></td><td></td></tr><tr><td><p>35. CAB - 347</p></td><td><p>Entroncamento BR-210 km 0,00 - km 4,70</p></td><td></td></tr><tr><td><p>36. CAB - 160</p></td><td><p>Entroncamento BR-210 km 0,00 - km 12,30</p></td><td></td></tr><tr><td><p>37. CAB - 240</p></td><td><p>Entroncamento Vicinal CAB-440 km 0,00 - km 6,50</p></td><td></td></tr><tr><td><p>38. CAB - 444</p></td><td><p>Entroncamento Vicinal CAB-138 km 0,00 - Entroncamento Vicinal CAB-135 km 1,60</p></td><td></td></tr><tr><td><p>39. CAB - 442</p></td><td><p>Entroncamento Vicinal CAB-142 km 0,00 - Entroncamento Vicinal CAB-140 km 4,90</p></td><td></td></tr><tr><td><p>40. CAB - 440</p></td><td><p>Divisa Caroebe/São João da Baliza km 0,00 - km 4,70</p></td><td></td></tr><tr><td><p>41. CTA- 363</p></td><td><p>Entroncamento BR-432 km 0,00 - Entroncamento BR-432 km 23,50</p></td><td><p>2.094.866,00</p></td></tr><tr><td><p>42. CTA - 357</p></td><td><p>Entroncamento Vicinal CTA-355 km 0,00 - km 11,50</p></td><td></td></tr><tr><td><p>43. CTA - 314</p></td><td><p>Entroncamento Vicinal CTA-319 km 0,00 - km 31,60</p></td><td></td></tr><tr><td><p>44. CTA - 372</p></td><td><p>Entroncamento BR-432 km 0,00 - km 5,30</p></td><td></td></tr><tr><td><p>45. CTA - 390</p></td><td><p>Entroncamento BR-432 km 0,00 - km 7,00</p></td><td></td></tr><tr><td><p>46. CTA - 396</p></td><td><p>Entroncamento BR-432 km 0,00 - km 11,40</p></td><td></td></tr><tr><td><p>47. CTA - 397</p></td><td><p>Entroncamento BR-432 km 0,00 - km 17,80</p></td><td></td></tr><tr><td><p>48. CTA - 318</p></td><td><p>Entroncamento RR-207 km 0,00 - km 29,50</p></td><td></td></tr><tr><td><p>49. MUC - 155</p></td><td><p>Entroncamento RR-325 km 0,00 - Entroncamento Vicinal MUC-430 km 14,30</p></td><td><p>2.094.866,00</p></td></tr><tr><td><p>50. MUC - 360</p></td><td><p>Entroncamento RR-325 km 0,00 - km 10,30</p></td><td></td></tr><tr><td><p>51. MUC - 361</p></td><td><p>Entroncamento Vicinal MUC-358 - km 9,20</p></td><td></td></tr><tr><td><p>52. MUC - 329</p></td><td><p>Entroncamento Vicinal MUC-331 - km 17,50</p></td><td></td></tr><tr><td><p>53. MUC - 433</p></td><td><p>Entroncamento Vicinal MUC-165 - Entroncamento Vicinal MUC-161 km 10,10</p></td><td></td></tr><tr><td><p>54. MUC - 354</p></td><td><p>Entroncamento RR-325 km 0,00 - km 17,80</p></td><td></td></tr><tr><td><p>55. MUC - 359</p></td><td><p>Entroncamento Vicinal MUC-426 - km 6,70</p></td><td></td></tr><tr><td><p>56. MUC - 358</p></td><td><p>Entroncamento RR-325 km 0,00 - km 9,10</p></td><td></td></tr><tr><td><p>57. MUC - 325</p></td><td><p>Entroncamento RR-325 km 0,00 - km 14,50</p></td><td></td></tr><tr><td><p>58. MUC - 321</p></td><td><p>Entroncamento MUC-325 km 0,00 - km 2,40</p></td><td></td></tr><tr><td><p>59. MUC - 215</p></td><td><p>Entroncamento RR-325 km 0,00 - km 16,00</p></td><td></td></tr><tr><td><p>60. MUC - 222</p></td><td><p>Entroncamento RR-325 km 0,00 - Entroncamento Vicinal MUC-358 km 9,10</p></td><td></td></tr><tr><td><p>Total do Programa</p></td><td><p>24.285.025,53</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$1,00) |
+| --- | --- | --- |
+| 01. RR-325 | Entroncamento BR-174 Km 0,00 - Alto Alegre km 136,84 | 5.242.676,52 |
+| 02. RR-205 | Entroncamento (Cidade Satelite) Km (0.00) - Alto<br>Alegre km 72 | 1.323.758,10 |
+| 03. RR-203 | Entroncamento BR-174 Km 0,00 - Tepequem Km 105,44 | 283.862,93 |
+| 04. MUC 328 e MUC- 326 | Vicinal 09 - Samaúma - MUC 328<br>Vicinal do Gonçalão - MUC-326 | 2.789.551,98 |
+| 05. CTA-351<br>CTA-460 | Vicinal 01 - (INCRA) S.G. II -- CTA-351<br>Vicinal Fonte Nova -- CTA-460 | 926.986,04 |
+| 06. BR-174 | Igarape Seabra km182,58 - Igarape Callife km281,65 | 200.000,00 |
+| 07. BR- 174 | Entroncamento RR-321 (Rio Cauamé km 512,10) - Entroncamento RR-400 (Acesso a Pedra Pintada km 631,50) | 350.000,00 |
+| 08. RR-319 | Entroncamento BR-174 - Rio Uraricoera | 471.327,28 |
+| 09. Vicinal 21 - MUC-331 | Entroncamento RR-325 - km 21,00 | 2.222.532,68 |
+| 10. RR-452 | Entroncamento RR-205 km 0,00 - Entroncamento Vicinal ALG - 495 km 27,80 | 2.094.866,00 |
+| 11. RR-343 | Entroncamento RR-205 km 0,00 - Entroncamento RR 342 km 36,20 |  |
+| 12. Vicinal Guarani | Entroncamento Vicinal ALG-332 km 0,00 - Entroncamento RR 205 km 27,30 |  |
+| 13. Vicinal 04 | Entroncamento RR-205 km 0,00 - Entroncamento RR 325 km 13,50 |  |
+| 14. Vicinal São Sebastião | Entroncamento Vicinal ALG-060 km 0,00 - km 11,80 |  |
+| 15. Vicinal SN-29 | Entroncamento Vicinal ALG-273 km 0,00 - km 5,5 |  |
+| 16. Vicinal Santa Rita | Entroncamento RR-325 km 0,00 - Entroncamento Vicinal ALG-273 km 10,40 |  |
+| 17. AMJ- 229 | Entroncamento BR-174 km 0,00 - km 7,00 | 2.094.866,00 |
+| 18. AMJ- 080 | Entroncamento RR-203 km 0,00 - km 18,50 |  |
+| 19. AMJ- 344 | Entroncamento AMJ-080 km 0,00 - km 1,50 |  |
+| 20. AMJ- 470 | Entroncamento AMJ-080 km 0,00 - Entroncamento AMJ-010 km 3,40 |  |
+| 21. AMJ- 342 | Entroncamento AMJ-080 km 0,00 - km 1,30 |  |
+| 22. AMJ- 349 | Entroncamento RR-203 km 0,00 - km 10,60 |  |
+| 23. AMJ- 347 | Entroncamento RR-203 km 0,00 - km 36,10 |  |
+| 24. AMJ- 362 | Entroncamento AMJ-347 km 0,00 - km 3,50 |  |
+| 25. AMJ- 364 | Entroncamento AMJ-347 km 0,00 - km 5,70 |  |
+| 26. AMJ- 358 | Entroncamento AMJ-347 km 0,00 - km 8,00 |  |
+| 27. AMJ- 360 | Entroncamento AMJ-347 km 0,00 - km 3,60 |  |
+| 28. AMJ- 356 | Entroncamento AMJ-347 km 0,00 - km 11,60 |  |
+| 29. AMJ- 249 | Entroncamento AMJ-356 km 0,00 - Entroncamento RR-203 km 17,30 |  |
+| 30. AMJ- 354 | Entroncamento AMJ-249 km 0,00 - km 3,80 |  |
+| 31. CAB - 355 | Entroncamento BR-210 km 0,00 - km 34,10 | 2.094.866,00 |
+| 32. CAB - 138 | Entroncamento BR-210 km 0,00 - km 13,70 |  |
+| 33. CAB - 363 | Entroncamento BR-210 km 0,00 - km 19,40 |  |
+| 34. CAB - 135 | Entroncamento BR-210 km 0,00 - km 25,70 |  |
+| 35. CAB - 347 | Entroncamento BR-210 km 0,00 - km 4,70 |  |
+| 36. CAB - 160 | Entroncamento BR-210 km 0,00 - km 12,30 |  |
+| 37. CAB - 240 | Entroncamento Vicinal CAB-440 km 0,00 - km 6,50 |  |
+| 38. CAB - 444 | Entroncamento Vicinal CAB-138 km 0,00 - Entroncamento Vicinal CAB-135 km 1,60 |  |
+| 39. CAB - 442 | Entroncamento Vicinal CAB-142 km 0,00 - Entroncamento Vicinal CAB-140 km 4,90 |  |
+| 40. CAB - 440 | Divisa Caroebe/São João da Baliza km 0,00 - km 4,70 |  |
+| 41. CTA- 363 | Entroncamento BR-432 km 0,00 - Entroncamento BR-432 km 23,50 | 2.094.866,00 |
+| 42. CTA - 357 | Entroncamento Vicinal CTA-355 km 0,00 - km 11,50 |  |
+| 43. CTA - 314 | Entroncamento Vicinal CTA-319 km 0,00 - km 31,60 |  |
+| 44. CTA - 372 | Entroncamento BR-432 km 0,00 - km 5,30 |  |
+| 45. CTA - 390 | Entroncamento BR-432 km 0,00 - km 7,00 |  |
+| 46. CTA - 396 | Entroncamento BR-432 km 0,00 - km 11,40 |  |
+| 47. CTA - 397 | Entroncamento BR-432 km 0,00 - km 17,80 |  |
+| 48. CTA - 318 | Entroncamento RR-207 km 0,00 - km 29,50 |  |
+| 49. MUC - 155 | Entroncamento RR-325 km 0,00 - Entroncamento Vicinal MUC-430 km 14,30 | 2.094.866,00 |
+| 50. MUC - 360 | Entroncamento RR-325 km 0,00 - km 10,30 |  |
+| 51. MUC - 361 | Entroncamento Vicinal MUC-358 - km 9,20 |  |
+| 52. MUC - 329 | Entroncamento Vicinal MUC-331 - km 17,50 |  |
+| 53. MUC - 433 | Entroncamento Vicinal MUC-165 - Entroncamento Vicinal MUC-161 km 10,10 |  |
+| 54. MUC - 354 | Entroncamento RR-325 km 0,00 - km 17,80 |  |
+| 55. MUC - 359 | Entroncamento Vicinal MUC-426 - km 6,70 |  |
+| 56. MUC - 358 | Entroncamento RR-325 km 0,00 - km 9,10 |  |
+| 57. MUC - 325 | Entroncamento RR-325 km 0,00 - km 14,50 |  |
+| 58. MUC - 321 | Entroncamento MUC-325 km 0,00 - km 2,40 |  |
+| 59. MUC - 215 | Entroncamento RR-325 km 0,00 - km 16,00 |  |
+| 60. MUC - 222 | Entroncamento RR-325 km 0,00 - Entroncamento Vicinal MUC-358 km 9,10 |  |
+| Total do Programa | 24.285.025,53 |  |
 
 B - Programa de elaboração de projetos de rodovias e pontes
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>61. RR - 203</p></td><td><p>Entroncamento BR-174 - km 0,00 - Tepequem km 105,40</p></td><td><p>664.037,86</p></td></tr><tr><td><p>62. RR- 207/CTA - 318</p></td><td><p>BR-401 km 0,00 - km 6,00 (RR-207) - km 0,00 - km 19,00 (CTA-318)</p></td><td><p>415.885,49</p></td></tr><tr><td><p>63. RR-325</p></td><td><p>Entroncamento BR-174 km 0,00 - Alto Alegre km 130,00</p><p>Pontes: km 54,50 (25,00m), km 65,20 (35,00m), km 69,00 (25,00m), km 105,00 (60,00m), km 119,70 (35,00m) e km 128,50 (20,00), com extensão total de 200,00m</p></td><td><p>422.017,92</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>1.501.941,27</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$1,00) |
+| --- | --- | --- |
+| 61. RR - 203 | Entroncamento BR-174 - km 0,00 - Tepequem km 105,40 | 664.037,86 |
+| 62. RR- 207/CTA - 318 | BR-401 km 0,00 - km 6,00 (RR-207) - km 0,00 - km 19,00 (CTA-318) | 415.885,49 |
+| 63. RR-325 | Entroncamento BR-174 km 0,00 - Alto Alegre km 130,00<br>Pontes: km 54,50 (25,00m), km 65,20 (35,00m), km 69,00 (25,00m), km 105,00 (60,00m), km 119,70 (35,00m) e km 128,50 (20,00), com extensão total de 200,00m | 422.017,92 |
+| Total do Programa | 1.501.941,27 |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>1º</p></td><td><p>1º</p></td><td><p>1º</p></td><td></td></tr><tr><td><p>A - Programa de pavimentação, recuperação e manutenção de rodovias</p></td><td><p>0,00</p></td><td><p>2.226.184,95</p></td><td><p>8.097.974,10</p></td><td><p>13.960.866,48</p></td><td><p>24.285.025,53</p></td></tr><tr><td><p>B - Programa de elaboração de projetos de rodovias e pontes</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>1.501.941,27</p></td><td><p>1.501.941,27</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>0,0</p></td><td><p>2.226.184,95</p></td><td><p>8.097.974,10</p></td><td><p>15.462.807,75</p></td><td><p>25.786.966,80</p></td></tr></table>
+| Discriminação | Trimestre | Total Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 1º | 1º | 1º |  |
+| A - Programa de pavimentação, recuperação e manutenção de rodovias | 0,00 | 2.226.184,95 | 8.097.974,10 | 13.960.866,48 | 24.285.025,53 |
+| B - Programa de elaboração de projetos de rodovias e pontes | 0,00 | 0,00 | 0,00 | 1.501.941,27 | 1.501.941,27 |
+| Total da Unidade da Federação | 0,0 | 2.226.184,95 | 8.097.974,10 | 15.462.807,75 | 25.786.966,80 |
 
 Observação: De acordo com o Parecer nº 00338/2018/CONJUR-MTPA/CGU/AGU, e da Portaria GM nº 684, de 21/07/2017, a SNTTA deverá promover a publicação dos conteúdos apresentados, nos prazos fixados nos inciso I e II do §8º do art. 1º-A da Lei nº 10336/2001. Logo, cabe ressalvar que a liberação de novos recursos estará condicionada à resolução das inconformidades verificadas no exercício anterior, a teor do art. 6-A da Portaria MT nº 228/2007, e o prazo estipulado serão de 30 dias do recebimento da alteração.

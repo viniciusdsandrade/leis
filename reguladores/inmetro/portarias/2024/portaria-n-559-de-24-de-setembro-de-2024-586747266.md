@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 2º** A bolsa terá vigência de até 12 (doze) meses, a contar de 01 de outubro de 2024, não ultrapassando o limite de 24 (vinte e quatro) meses, conforme previsto em norma vigente e, condicionada à disponibilidade orçamentária e financeira do Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igor Malinovski</p></td>      <td rowspan="1" colspan="1"><p>DCT-1 100%</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000,00</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA | VALOR DA BOLSA |
+| --- | --- | --- |
+| Igor Malinovski | DCT-1 100% | R$ 15.000,00 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

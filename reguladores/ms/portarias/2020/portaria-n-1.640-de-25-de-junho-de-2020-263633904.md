@@ -59,4 +59,10 @@ EDUARDO PAZUELLO
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AP</p></td><td><p>SANTANA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SANTANA</p></td><td><p>36000327643202000</p></td><td><p>71050011</p></td><td><p>307.793,00</p></td><td><p>307.793,00</p></td><td><p>1030150192E890016</p></td></tr><tr><td><p>MG</p></td><td><p>CAMPO DO MEIO</p></td><td><p>FUNDO MJNICIPAL DE SAUDE</p></td><td><p>36000326602202000</p></td><td><p>71140003</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>1030150192E890031</p></td></tr><tr><td><p>MG</p></td><td><p>JOAO PINHEIRO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE JOAO PINHEIRO</p></td><td><p>36000327422202000</p></td><td><p>71140003</p></td><td><p>93.214,00</p></td><td><p>93.214,00</p></td><td><p>1030150192E890031</p></td></tr><tr><td><p>TO</p></td><td><p>CAMPOS LINDOS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CAMPOS LINDOS</p></td><td><p>36000326568202000</p></td><td><p>71280006</p></td><td><p>150.000,00</p></td><td><p>150.000,00</p></td><td><p>1030150192E890017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 PROPOSTAS</p></td><td></td><td><p>651.007,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | SANTANA | FUNDO MUNICIPAL DE SAUDE DE SANTANA | 36000327643202000 | 71050011 | 307.793,00 | 307.793,00 | 1030150192E890016 |
+| MG | CAMPO DO MEIO | FUNDO MJNICIPAL DE SAUDE | 36000326602202000 | 71140003 | 100.000,00 | 100.000,00 | 1030150192E890031 |
+| MG | JOAO PINHEIRO | FUNDO MUNICIPAL DE SAUDE DE JOAO PINHEIRO | 36000327422202000 | 71140003 | 93.214,00 | 93.214,00 | 1030150192E890031 |
+| TO | CAMPOS LINDOS | FUNDO MUNICIPAL DE SAUDE DE CAMPOS LINDOS | 36000326568202000 | 71280006 | 150.000,00 | 150.000,00 | 1030150192E890017 |
+| TOTAL | 4 PROPOSTAS |  | 651.007,00 |  |  |  |  |

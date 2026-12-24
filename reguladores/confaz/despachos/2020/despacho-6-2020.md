@@ -29,10 +29,14 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>IBS Informática Ltda</p> <p>Alameda Aristiliano Ramos, 333, Centro</p> <p>Rio do Sul/SC</p> <p>CEP: 89.160-240</p> </td> <td> <p>72.378.391/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0012020</p> <p>Nome: SisFatura</p> <p>Versão: 2.8</p> <p>Código MD5: 869bc81f04354731cddfd37a07acf845 IbsFiscalPAF</p> <p>Data do término da análise: 06/02/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| IBS Informática Ltda<br>Alameda Aristiliano Ramos, 333, Centro<br>Rio do Sul/SC<br>CEP: 89.160-240 | 72.378.391/0001-93 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0012020<br>Nome: SisFatura<br>Versão: 2.8<br>Código MD5: 869bc81f04354731cddfd37a07acf845 IbsFiscalPAF<br>Data do término da análise: 06/02/2020 |
 
 b) Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Origami Brasil Tecnologia e Serviços Em Automação Ltda</p> <p>Rua Bela Cintra, 24, 10º Andar, Consolação</p> <p>São Paulo/SP</p> <p>CEP: 01.415-000</p> </td> <td> <p>32.766.379/0001-31</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0152019</p> <p>Nome: SAC C&amp;A</p> <p>Versão: 12.3 R05</p> <p>Código MD5: FE0F64178C271EDA522F22AFA0E2270F</p> <p>Data do término da análise: 30/11/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Origami Brasil Tecnologia e Serviços Em Automação Ltda<br>Rua Bela Cintra, 24, 10º Andar, Consolação<br>São Paulo/SP<br>CEP: 01.415-000 | 32.766.379/0001-31 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0152019<br>Nome: SAC C&amp;A<br>Versão: 12.3 R05<br>Código MD5: FE0F64178C271EDA522F22AFA0E2270F<br>Data do término da análise: 30/11/2019 |
 
 BRUNO PESSANHA NEGRIS

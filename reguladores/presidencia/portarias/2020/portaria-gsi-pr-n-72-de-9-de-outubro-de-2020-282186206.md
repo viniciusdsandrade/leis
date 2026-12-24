@@ -183,7 +183,15 @@ AUGUSTO HELENO RIBEIRO PEREIRA
 
 MODELO DE RELATÓRIO DA FASE DE EXAME
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Revisão e consolidação de atos normativos inferiores a decreto</p><p>(Decreto nº 10.139, de 28 de novembro de 2019)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Fase de exame</p><p>(Os atos normativos listados na fase de triagem serão separados por pertinência temática, verificados em seu aspecto formal e, por fim, analisados quanto à necessidade de manutenção, revogação ou consolidação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade do GSI:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do ato (1)</p></td>      <td rowspan="1" colspan="1"><p>Manutenção (2)</p></td>      <td rowspan="1" colspan="1"><p>Revogação (2)</p></td>      <td rowspan="1" colspan="1"><p>Consolidação (2)</p></td>      <td rowspan="1" colspan="1"><p>Tema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Revisão e consolidação de atos normativos inferiores a decreto<br>(Decreto nº 10.139, de 28 de novembro de 2019)</td></tr>
+<tr><td colspan="5">Fase de exame<br>(Os atos normativos listados na fase de triagem serão separados por pertinência temática, verificados em seu aspecto formal e, por fim, analisados quanto à necessidade de manutenção, revogação ou consolidação)</td></tr>
+<tr><td colspan="5">Unidade do GSI:</td></tr>
+<tr><td>Identificação do ato (1)</td><td>Manutenção (2)</td><td>Revogação (2)</td><td>Consolidação (2)</td><td>Tema</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 (1) Ato normativo identificado na fase de triagem.
 

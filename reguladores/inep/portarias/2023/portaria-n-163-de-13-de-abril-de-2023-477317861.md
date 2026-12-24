@@ -75,4 +75,33 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 ## ANEXO I — VALORES MÁXIMOS A SEREM REPASSADOS AO PROPONENTE POR UF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>2023-2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>R$ 791.668,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.924.341,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.293.134,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.126.595,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>R$ 911.322,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.298.400,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.798.476,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.033.413,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.010.281,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.739.980,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.677.386,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.107.046,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>R$ 733.687,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>R$ 722.392,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.075.391,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>R$ 406.606,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.964.434,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>R$ 904.800,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>R$ 281.939,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.074.631,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>R$ 996.530,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.432.544,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.714.817,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.521.377,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.090.716,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.051.819,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.111.083,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.794.821,78</p></td>     </tr>    </tbody>   </table>
+| Região | UF | 2023-2025 |
+| --- | --- | --- |
+| Centro-Oeste | DF | R$ 791.668,62 |
+|  | GO | R$ 1.924.341,57 |
+|  | MS | R$ 1.293.134,49 |
+|  | MT | R$ 2.126.595,87 |
+| Nordeste | AL | R$ 911.322,36 |
+|  | BA | R$ 5.298.400,62 |
+|  | CE | R$ 3.798.476,37 |
+|  | MA | R$ 3.033.413,28 |
+|  | PB | R$ 2.010.281,22 |
+|  | PE | R$ 2.739.980,79 |
+|  | PI | R$ 1.677.386,07 |
+|  | RN | R$ 1.107.046,98 |
+|  | SE | R$ 733.687,20 |
+| Norte | AC | R$ 722.392,29 |
+|  | AM | R$ 1.075.391,91 |
+|  | AP | R$ 406.606,50 |
+|  | PA | R$ 3.964.434,30 |
+|  | RO | R$ 904.800,24 |
+|  | RR | R$ 281.939,94 |
+|  | TO | R$ 1.074.631,86 |
+| Sudeste | ES | R$ 996.530,31 |
+|  | MG | R$ 7.432.544,34 |
+|  | RJ | R$ 3.714.817,95 |
+|  | SP | R$ 7.521.377,04 |
+| Sul | PR | R$ 2.090.716,11 |
+|  | RS | R$ 3.051.819,99 |
+|  | SC | R$ 2.111.083,56 |
+| Brasil | Total | R$ 62.794.821,78 |

@@ -33,4 +33,13 @@ DIOGO PILONI E SILVA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TABELA DE COORDENADAS 5 A - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>LONGITUDE</p></td>      <td rowspan="1" colspan="1"><p>LATITUDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A 2</p></td>      <td rowspan="1" colspan="1"><p>48°29'34.75"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'23.54"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B 2</p></td>      <td rowspan="1" colspan="1"><p>48°29'37.85"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'21.85"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C 2</p></td>      <td rowspan="1" colspan="1"><p>48°29'37.23"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'19.21"S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D 2</p></td>      <td rowspan="1" colspan="1"><p>48°29'33.53"O</p></td>      <td rowspan="1" colspan="1"><p>1°26'21.05"S</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TABELA DE COORDENADAS 5 A - 2</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>ITEM</td><td>LONGITUDE</td><td>LATITUDE</td></tr>
+<tr><td>A 2</td><td>48°29'34.75"O</td><td>1°26'23.54"S</td></tr>
+<tr><td>B 2</td><td>48°29'37.85"O</td><td>1°26'21.85"S</td></tr>
+<tr><td>C 2</td><td>48°29'37.23"O</td><td>1°26'19.21"S</td></tr>
+<tr><td>D 2</td><td>48°29'33.53"O</td><td>1°26'21.05"S</td></tr>
+</table>

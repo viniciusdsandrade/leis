@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º. Acatar parcialmente, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.009022/2021-83</p></td>      <td rowspan="1" colspan="1"><p>Edione Acorsi</p></td>      <td rowspan="1" colspan="1"><p>20201003907</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.008130/2021-39</p></td>      <td rowspan="1" colspan="1"><p>Paulo Marques</p></td>      <td rowspan="1" colspan="1"><p>20200082426</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.009022/2021-83 | Edione Acorsi | 20201003907 | Mais |
+| 2 | 21066.008130/2021-39 | Paulo Marques | 20200082426 | Tradicional |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

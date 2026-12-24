@@ -23,11 +23,17 @@ I - Homologar o Resultado do Processo Seletivo Simplificado destinado à Contrat
 
 Curso/Disciplina: Mecânica - 40 h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Jaqueline Polezi Mazini</p></td>      <td rowspan="1" colspan="1"><p>55,8</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 11 | Jaqueline Polezi Mazini | 55,8 | 1º |
 
 Curso/Disciplina: Letras - Português/Inglês - 40 h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve classificados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>NOTA FINAL</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td colspan="4">Não houve classificados</td></tr>
+</table>
 
 II - Publique-se.
 

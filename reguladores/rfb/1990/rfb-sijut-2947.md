@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2947/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2947/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2947"
-sha256_texto: "a01e56b2c4783ed0238072cb1e29785922cf9932b42e9a91d20373a7203e2a32"
+sha256_texto: "fa8e7299371873967e6cc431d7b18028d9e4333ab6bc6dd6653ec1e4753cc86a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 170, de 6 de setembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 04 a 10 de setembro de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>04/09/90</p>    </td>    <td>    <p>59,3711</p>    </td>   </tr>   <tr>    <td>    <p>05/09/90</p>    </td>    <td>    <p>59,6861</p>    </td>   </tr>   <tr>    <td>    <p>06/09/90</p>    </td>    <td>    <p>60,0029</p>    </td>   </tr>   <tr>    <td>    <p>07/09/90</p>    </td>    <td>    <p>60,3213</p>    </td>   </tr>   <tr>    <td>    <p>08/09/90</p>    </td>    <td>    <p>60,3213</p>    </td>   </tr>   <tr>    <td>    <p>09/09/90</p>    </td>    <td>    <p>60,3213</p>    </td>   </tr>   <tr>    <td>    <p>10/09/90</p>    </td>    <td>    <p>60,3213</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 04/09/90 | 59,3711 |
+| 05/09/90 | 59,6861 |
+| 06/09/90 | 60,0029 |
+| 07/09/90 | 60,3213 |
+| 08/09/90 | 60,3213 |
+| 09/09/90 | 60,3213 |
+| 10/09/90 | 60,3213 |
 
 JAKSON GUEDES FERREIRA  
 Respondendo pelo expediente

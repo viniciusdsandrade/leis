@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60627/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60627/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60627"
-sha256_texto: "e2f0eb1846f750059051a1c8c3743202af8b91338ba9a1d960895b84c360da93"
+sha256_texto: "95bad844e2ec5bb379f97b526f686ceecb330759b76923c306903eefdfa8617c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 9, de 29 de janeiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Empresa  				- Nome Empresarial</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>60.469.392/0001-64</p>  			</td>  			<td>  				<p>DUBUIT  				DO BRASIL SERIGRAFIA INDUSTRIA E COMERCIO LTDA</p>  			</td>  		</tr>  	</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 60.469.392/0001-64 | DUBUIT DO BRASIL SERIGRAFIA INDUSTRIA E COMERCIO LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

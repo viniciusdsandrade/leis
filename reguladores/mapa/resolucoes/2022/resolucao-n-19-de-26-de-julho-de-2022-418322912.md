@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º. Não dar provimento ao pedido de revisão, por unanimidade na votação, dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.003848/2020-58</p></td>      <td rowspan="1" colspan="1"><p>Eder Junior Bosi</p></td>      <td rowspan="1" colspan="1"><p>20180374224</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.001797/2019-96</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Ferreira Biliatto</p></td>      <td rowspan="1" colspan="1"><p>20180013141</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.003848/2020-58 | Eder Junior Bosi | 20180374224 | Tradicional |
+| 2 | 21066.001797/2019-96 | Gustavo Ferreira Biliatto | 20180013141 | Mais |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

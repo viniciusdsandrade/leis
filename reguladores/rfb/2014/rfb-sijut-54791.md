@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54791/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54791/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54791"
-sha256_texto: "8f9aabf949bb418880d7f0c7b7766c6e1bbab65aa9f697887d7b05a370e7ebcf"
+sha256_texto: "13dc2bea451f4ba62ce22a514139cf51de795afbdb5bdd0455e772af4f175fe4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CPS nº 16, de 4 de agosto de 2014
@@ -25,7 +25,9 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1°** Excluir do Programa de Recuperação Fiscal – REFIS , por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5o da Lei no 9.964, de 10 de abril de 2000 – falta de auferimento de receita bruta por nove meses consecutivos, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01/01/2013, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>68.008.960/0001-31  			  			</p>  		</td>  		<td>  			<p>SEBASTIAO  			AUGUSTO PEROSSI   			</p>  		</td>  		<td>  			<p>10830.724026/2014-31  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 68.008.960/0001-31 | SEBASTIAO AUGUSTO PEROSSI | 10830.724026/2014-31 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

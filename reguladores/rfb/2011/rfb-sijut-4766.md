@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4766/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4766/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4766"
-sha256_texto: "a66e316aefe97c95f45af1dbf76f63c5d3f94b26c22d6acf9d72011f960aae08"
+sha256_texto: "92d665c4b6eaddf7ee25314018fce8198d0a0fa01f5b249289d4a15c21f319f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 45, de 22 de julho de 2011
@@ -27,7 +27,9 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de Vencimento Tributos Código Darf Período de Apuração do Fato Gerador (FG) 29 Simples Nacional -Regime Especial Unificado de Arrecadação de Tributos Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte. DAS (Documento de Arrecadação do Simples Nacional) jun/11
 
-<table>   <tbody><tr>     <td>    <p>Data de    Vencimento</p>      </td>    <td>    <p>Tributos</p>      </td>    <td>    <p>Código    Darf</p>       </td>    <td>    <p>Período de    Apuração do Fato Gerador (FG)</p>      </td>    </tr>   <tr>    <td>    <p> </p>       </td>    <td>    <p> </p>      </td>    <td>    <p> </p>      </td>    <td>    <p> </p>       </td>    </tr>   <tr>    <td>    <p>29</p>      </td>    <td>    <p>Simples    Nacional -Regime Especial Unificado de Arrecadação de Tributos Contribuições    devidos pelas Microempresas e Empresas de Pequeno Porte. </p>       </td>    <td>    <p>DAS (Documento    de Arrecadação do Simples Nacional) </p>      </td>    <td>    <p>jun/11</p>      </td>    </tr>    <tr>    <td>    <p> </p>      </td>    <td>    <p> </p>      </td>    <td>    <p> </p>       </td>    <td>    <p> </p>           </td>    </tr>  </tbody></table>
+| Data de Vencimento | Tributos | Código Darf | Período de Apuração do Fato Gerador (FG) |
+| --- | --- | --- | --- |
+| 29 | Simples Nacional -Regime Especial Unificado de Arrecadação de Tributos Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte. | DAS (Documento de Arrecadação do Simples Nacional) | jun/11 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

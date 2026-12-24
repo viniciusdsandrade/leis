@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47217/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47217/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47217"
-sha256_texto: "05718b999504fe61e3ef6a21359811aaac66752daa9ab4a3721fcdda43a21ea7"
+sha256_texto: "5bff951cb5d06330e7fcf2a210d05028e495c83c1ba49cee4a63e2732252879a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 19, de 23 de outubro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO 
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>996.149.600-00 </p>    </td>    <td>    <p>PATRÍCIA BOCCA STEIN </p>    </td>    <td>    <p>10521.721090/2013-73 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 996.149.600-00 | PATRÍCIA BOCCA STEIN | 10521.721090/2013-73 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

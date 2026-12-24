@@ -45,8 +45,23 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO POR MÊS</p></td><td><p>OBSERVAÇÃO/HABILITAÇÃO</p></td></tr><tr><td><p> 352050 </p></td><td><p>SP</p></td><td><p>INDAIATUBA</p></td><td><p>9783466</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 11.000,00</p></td><td><p>404</p></td></tr><tr><td><p>290130</p></td><td><p>BA</p></td><td><p>ANDARAÍ</p></td><td><p>9866728</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>130170</p></td><td><p>AM</p></td><td><p>HUMAITÁ</p></td><td><p>7029802</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>231150</p></td><td><p>CE</p></td><td><p>QUIXERÉ</p></td><td><p>9703632</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>314710</p></td><td><p>MG</p></td><td><p>PARÁ DE MINAS</p></td><td><p>9419543</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>240740</p></td><td><p>RN</p></td><td><p>MARTINS</p></td><td><p>9703241</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>130170</p></td><td><p>AM</p></td><td><p>HUMAITÁ</p></td><td><p>7029802</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>290130</p></td><td><p>BA</p></td><td><p>ANDARAÍ</p></td><td><p>9866728</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>240930</p></td><td><p>RN</p></td><td><p>PATU</p></td><td><p>9927352</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO POR MÊS | OBSERVAÇÃO/HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 352050 | SP | INDAIATUBA | 9783466 | 2 | MUNICIPAL | CREDENCIAMENTO | R$ 11.000,00 | 404 |
+| 290130 | BA | ANDARAÍ | 9866728 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 130170 | AM | HUMAITÁ | 7029802 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 231150 | CE | QUIXERÉ | 9703632 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 314710 | MG | PARÁ DE MINAS | 9419543 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 240740 | RN | MARTINS | 9703241 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 130170 | AM | HUMAITÁ | 7029802 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 290130 | BA | ANDARAÍ | 9866728 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 240930 | RN | PATU | 9927352 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| TOTAL | 9 |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO POR MÊS</p></td></tr><tr><td><p>432100</p></td><td><p>RS</p></td><td><p>TAPERA</p></td><td><p>7984359</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO A RCPD</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>320530</p></td><td><p>ES</p></td><td><p>VITÓRIA</p></td><td><p>7160305</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO A RCPD</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO POR MÊS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 432100 | RS | TAPERA | 7984359 | 1 | MUNICIPAL | ADESÃO A RCPD | R$ 1.650,00 |
+| 320530 | ES | VITÓRIA | 7160305 | 1 | MUNICIPAL | ADESÃO A RCPD | R$ 1.650,00 |
+| TOTAL | 2 | - | - | - |  |  |  |

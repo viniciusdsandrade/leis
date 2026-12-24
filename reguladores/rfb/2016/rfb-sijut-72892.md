@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72892/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72892/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72892"
-sha256_texto: "4872e74c37368d08ccc778f753a4cb9f0a323aec7d8952f86601b9d8db7856f7"
+sha256_texto: "66441a4702f3b4867011cd60f0702a03ed7ec0b768ee118ae35196990a336b86"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 7, de 7 de abril de 2016
@@ -27,7 +27,9 @@ Art 1~~º~~ - Incluir no Regime de Ajudante de Despachante Aduaneiro a seguinte 
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Marcus  			Vinicius de Castro Cavalcanti</p>  		</td>  		<td>  			<p>012.779.641-06</p>  		</td>  		<td>  			<p>10650.720116/2016-33</p>  		</td>  	</tr>  </table>
+| Nome | CPF | PROCESSO |
+| --- | --- | --- |
+| Marcus Vinicius de Castro Cavalcanti | 012.779.641-06 | 10650.720116/2016-33 |
 
 Art. 2~~º~~ O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoa Física (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9~~º~~ da Instrução Normativa RFB n~~º~~ 1.273, de 06 de junho de 2012.
 

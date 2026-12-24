@@ -21,11 +21,15 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 3.000,00 (três mil reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE TECNOL. DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.005 | SERV. DE TECNOL. DA INFORMAÇÃO | 3.000,00 |
+| --- | --- | --- |
+|  | **TOTAL SUPLEMENTAÇÃO** | 3.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 3.000,00 |
+| --- | --- | --- |
+|  | **TOTAL ANULAÇÃO** | 3.000,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

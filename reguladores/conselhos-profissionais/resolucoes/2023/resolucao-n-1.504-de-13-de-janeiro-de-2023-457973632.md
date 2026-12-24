@@ -25,7 +25,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV -, no uso da atribuição que
 
 I - CRMV-AC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>832.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>832.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>268.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>268.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.101.600,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.101.600,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 832.800,00 | Despesa Corrente | 832.800,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 268.800,00 | Despesa de Capital | 268.800,00 |
+| TOTAL | 1.101.600,00 | TOTAL | 1.101.600,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

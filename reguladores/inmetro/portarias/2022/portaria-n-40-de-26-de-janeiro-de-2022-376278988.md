@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a concessão de 01 (uma) bolsa, na modalidade Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 244, de 01 de junho de 2021, publicada no DOU de 14/06/2021, seção nº 01, página nº 17, por um período de 12 (doze) meses, a contar de fevereiro/2022, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Afonso Alberto da Silva Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>      <td rowspan="1" colspan="1"><p>DPLAN</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Afonso Alberto da Silva Ribeiro | DCT-3B 100% | DPLAN |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

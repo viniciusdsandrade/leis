@@ -31,15 +31,24 @@ Considerando o constante dos autos do processo nº 25000.200118/2018-02, resolve
 
 Unimed Fortaleza Sociedade Cooperativa Médica Ltda. - ANS 31.714-4
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Francisco Rogerio Rodrigues de Menezes</p></td><td><p>228.435.743-15</p></td><td><p>CRM-CE 5013</p></td></tr><tr><td><p>Nadja Maria Costa Rodrigues</p></td><td><p>257.925.202-91</p></td><td><p>CRM- CE 5077</p></td></tr><tr><td><p>Erika Beuttenmuller Cavalcanti de Medeiros Diogenes</p></td><td><p>379.774.403-00</p></td><td><p>CRM-CE 6252</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Francisco Rogerio Rodrigues de Menezes | 228.435.743-15 | CRM-CE 5013 |
+| Nadja Maria Costa Rodrigues | 257.925.202-91 | CRM- CE 5077 |
+| Erika Beuttenmuller Cavalcanti de Medeiros Diogenes | 379.774.403-00 | CRM-CE 6252 |
 
 Unimed Joinville Cooperativa de Trabalho Médico - ANS 321273
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Marcia Castello Branco Faria Santos</p></td><td><p>027.551.447-18</p></td><td><p>CRM-SC 13284</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Marcia Castello Branco Faria Santos | 027.551.447-18 | CRM-SC 13284 |
 
 Unimed de Ubá Cooperativa de Trabalho Médico - ANS 362573
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Juliana Gonçalves Ribeiro Mendes Soares</p></td><td><p>062.151.316-44</p></td><td><p>COREN-MG 000.208.420</p></td></tr><tr><td><p>Alise Peixoto de Oliveira</p></td><td><p>051.988.296-25</p></td><td><p>COREN-MG 000.262.147</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Juliana Gonçalves Ribeiro Mendes Soares | 062.151.316-44 | COREN-MG 000.208.420 |
+| Alise Peixoto de Oliveira | 051.988.296-25 | COREN-MG 000.262.147 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

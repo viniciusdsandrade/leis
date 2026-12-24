@@ -31,4 +31,23 @@ JULIO CESAR VIEIRA GOMES
 
 (Anexo I da Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013.)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código NCM</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2205</p></td>      <td rowspan="1" colspan="1"><p>Vermutes e outros vinhos de uvas frescas aromatizados por plantas ou substâncias aromatizadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2206.00</p></td>      <td rowspan="1" colspan="1"><p>Outras bebidas fermentadas (sidra, perada, hidromel, por exemplo); misturas de bebidas fermentadas e misturas de bebidas fermentadas com bebidas não alcoólicas, não especificadas nem compreendidas em outras posições, exceto bebidas refrescantes denominadas cooler, de origem vínica, classificadas no código 2206.00.90 da TIPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.20.00</p></td>      <td rowspan="1" colspan="1"><p>Conhaque, bagaceira ou graspa e outras aguardentes de vinho ou de bagaço de uvas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.30</p></td>      <td rowspan="1" colspan="1"><p>Uísques</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.40.00</p></td>      <td rowspan="1" colspan="1"><p>Cachaça e caninha (rum e tafiá)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.50.00</p></td>      <td rowspan="1" colspan="1"><p>Gim e genebra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.60.00</p></td>      <td rowspan="1" colspan="1"><p>Vodca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.70.00</p></td>      <td rowspan="1" colspan="1"><p>Licores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Aguardente composta de alcatrão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Aguardente composta e bebida alcoólica, de gengibre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Bebida alcoólica de jurubeba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Bebida alcoólica de óleos essenciais de frutas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Aguardentes simples de plantas ou de frutas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Aguardentes compostas, exceto de alcatrão ou de gengibre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Aperitivos e amargos, de alcachofra ou de maçã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Batidas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Aperitivos e amargos, exceto de alcachofra ou maçã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208.90.00</p></td>      <td rowspan="1" colspan="1"><p>Outros, exceto álcool etílico e bebida refrescante com teor alcóolico inferior a 8%</p></td>     </tr>    </tbody>   </table>
+| Código NCM | Produto |
+| --- | --- |
+| 2205 | Vermutes e outros vinhos de uvas frescas aromatizados por plantas ou substâncias aromatizadas |
+| 2206.00 | Outras bebidas fermentadas (sidra, perada, hidromel, por exemplo); misturas de bebidas fermentadas e misturas de bebidas fermentadas com bebidas não alcoólicas, não especificadas nem compreendidas em outras posições, exceto bebidas refrescantes denominadas cooler, de origem vínica, classificadas no código 2206.00.90 da TIPI |
+| 2208.20.00 | Conhaque, bagaceira ou graspa e outras aguardentes de vinho ou de bagaço de uvas |
+| 2208.30 | Uísques |
+| 2208.40.00 | Cachaça e caninha (rum e tafiá) |
+| 2208.50.00 | Gim e genebra |
+| 2208.60.00 | Vodca |
+| 2208.70.00 | Licores |
+| 2208.90.00 | Aguardente composta de alcatrão |
+| 2208.90.00 | Aguardente composta e bebida alcoólica, de gengibre |
+| 2208.90.00 | Bebida alcoólica de jurubeba |
+| 2208.90.00 | Bebida alcoólica de óleos essenciais de frutas |
+| 2208.90.00 | Aguardentes simples de plantas ou de frutas |
+| 2208.90.00 | Aguardentes compostas, exceto de alcatrão ou de gengibre |
+| 2208.90.00 | Aperitivos e amargos, de alcachofra ou de maçã |
+| 2208.90.00 | Batidas |
+| 2208.90.00 | Aperitivos e amargos, exceto de alcachofra ou maçã |
+| 2208.90.00 | Outros, exceto álcool etílico e bebida refrescante com teor alcóolico inferior a 8% |

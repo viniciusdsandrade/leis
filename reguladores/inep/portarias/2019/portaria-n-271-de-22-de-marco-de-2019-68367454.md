@@ -165,15 +165,24 @@ MARCUS VINICIUS CARVALHO RODRIGUES
 
 ## ANEXO I — Indicação de nomes das escolas indígenas que não participarão do SAEB 2019
 
-<table><tr></tr><tr><td><p>Qualificação do Requerente</p></td></tr><tr><td><p>Nome do município/UF</p></td><td><p></p></td></tr><tr><td><p>Nome completo do Secretário de Educação</p></td><td><p></p></td></tr><tr><td><p>CPF</p></td><td><p></p></td></tr><tr><td><p>Endereço completo</p></td><td><p></p></td></tr><tr><td><p>Telefone</p></td><td><p></p></td></tr></table>
+Qualificação do Requerente
+
+Nome do município/UF
+
+Nome completo do Secretário de Educação
+
+CPF
+
+Endereço completo
+
+Telefone
 
 O Secretário acima qualificado vem requerer ao INEP a não participação das escolas indígenas abaixo indicadas, devido à característica de seus projetos político-pedagógicos:
 
-<table><tr></tr><tr><td><p>Nome da escola</p></td><td><p>Código da Escola (Educacenso)</p></td><td><p>Endereço</p></td><td><p>Telefone da Escola</p></td><td><p>Total de alunos matriculados no ano/série</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome da escola | Código da Escola (Educacenso) | Endereço | Telefone da Escola | Total de alunos matriculados no ano/série |
+| --- | --- | --- | --- | --- |
 
 (Poderá ser apresentada listagem em documento complementar, caso necessário.) Justificativa para o requerimento:
-
-<table><tr></tr><tr><td><p></p></td></tr></table>
 
 (Poderá ser apresentado documento complementar, caso necessário.)
 

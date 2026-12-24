@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44302/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44302/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44302"
-sha256_texto: "90ad420103f86a0063b1eaaac639ce1e636aa46a68b93ed24010d067b9156a7c"
+sha256_texto: "a5cd50b061d749ca161c30c2528cea1ff784269a17d652ea4582f2a357e232fe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 31, de 29 de julho de 2013
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>   <tr>    <td>    <p>Nome empresarial</p>    </td>    <td>    <p>EMPRESA DE TRENS URBANOS DE PORTO ALEGRE S.A. – TRENSURB</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>90.976.853/0001-56</p>    </td>   </tr>   <tr>    <td>    <p>Número da Matrícula CEI  </p>    </td>    <td>    <p>Não se aplica </p>    </td>   </tr>   <tr>    <td>    <p>Nome do projeto </p>    </td>    <td>    <p>Projeto relativo à aquisição de 15 Trens Unidades Elétricos – TUE’s.</p>    </td>   </tr>   <tr>    <td>    <p>Número da portaria de aprovação do projeto </p>    </td>    <td>    <p>Portaria do Ministério das Cidades nº 172, de 19/04/2013</p>    </td>   </tr>   <tr>    <td>    <p>Setor de infraestrutura favorecido </p>    </td>    <td>    <p>Transporte</p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução do projeto</p>    </td>    <td>    <p>26/11/2012 a 26/01/2015</p>    </td>   </tr>  </table>
+| Nome empresarial | EMPRESA DE TRENS URBANOS DE PORTO ALEGRE S.A. – TRENSURB |
+| --- | --- |
+| CNPJ | 90.976.853/0001-56 |
+| Número da Matrícula CEI | Não se aplica |
+| Nome do projeto | Projeto relativo à aquisição de 15 Trens Unidades Elétricos – TUE’s. |
+| Número da portaria de aprovação do projeto | Portaria do Ministério das Cidades nº 172, de 19/04/2013 |
+| Setor de infraestrutura favorecido | Transporte |
+| Prazo estimado para execução do projeto | 26/11/2012 a 26/01/2015 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

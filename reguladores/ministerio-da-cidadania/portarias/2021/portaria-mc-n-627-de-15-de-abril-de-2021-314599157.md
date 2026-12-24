@@ -69,48 +69,96 @@ JOÃO INÁCIO RIBEIRO ROMA NETO
 
 ## ANEXO I — CICLO 1 - CRÉDITO EM POUPANÇA SOCIAL DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>06/ABR (TER)</p></td>      <td rowspan="1" colspan="1"><p>09/ABR (SEX)</p></td>      <td rowspan="1" colspan="1"><p>11/ABR (DOM)</p></td>      <td rowspan="1" colspan="1"><p>13/ABR (TER)</p></td>      <td rowspan="1" colspan="1"><p>15/ABR (QUI)</p></td>      <td rowspan="1" colspan="1"><p>18/ABR (DOM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 06/ABR (TER) | 09/ABR (SEX) | 11/ABR (DOM) | 13/ABR (TER) | 15/ABR (QUI) | 18/ABR (DOM) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>20/ABR (TER)</p></td>      <td rowspan="1" colspan="1"><p>22/ABR (QUI)</p></td>      <td rowspan="1" colspan="1"><p>25/ABR (DOM)</p></td>      <td rowspan="1" colspan="1"><p>27/ABR (TER)</p></td>      <td rowspan="1" colspan="1"><p>28/ABR (QUA)</p></td>      <td rowspan="1" colspan="1"><p>29/ABR(QUI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 20/ABR (TER) | 22/ABR (QUI) | 25/ABR (DOM) | 27/ABR (TER) | 28/ABR (QUA) | 29/ABR(QUI) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO II — CICLO 1 - SAQUE EM DINHEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>30/ABR (SEX)</p></td>      <td rowspan="1" colspan="1"><p>03/MAI (SEG)</p></td>      <td rowspan="1" colspan="1"><p>04/MAI (TER)</p></td>      <td rowspan="1" colspan="1"><p>05/MAI (QUA)</p></td>      <td rowspan="1" colspan="1"><p>06/MAI (QUI)</p></td>      <td rowspan="1" colspan="1"><p>07/MAI(SEX)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 30/ABR (SEX) | 03/MAI (SEG) | 04/MAI (TER) | 05/MAI (QUA) | 06/MAI (QUI) | 07/MAI(SEX) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>10/MAI</p></td>      <td rowspan="1" colspan="1"><p>11/MAI (TER)</p></td>      <td rowspan="1" colspan="1"><p>12/MAI (QUA)</p></td>      <td rowspan="1" colspan="1"><p>13/MAI (QUI)</p></td>      <td rowspan="1" colspan="1"><p>14/MAI (SEX)</p></td>      <td rowspan="1" colspan="1"><p>17/MAI (SEG)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 10/MAI | 11/MAI (TER) | 12/MAI (QUA) | 13/MAI (QUI) | 14/MAI (SEX) | 17/MAI (SEG) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO III — CICLO 2 - CRÉDITO EM POUPANÇA SOCIAL DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>16/MAI (DOM)</p></td>      <td rowspan="1" colspan="1"><p>19/MAI (QUA)</p></td>      <td rowspan="1" colspan="1"><p>23/MAI (DOM)</p></td>      <td rowspan="1" colspan="1"><p>26/MAI (QUA)</p></td>      <td rowspan="1" colspan="1"><p>28/MAI (SEX)</p></td>      <td rowspan="1" colspan="1"><p>30/MAI (DOM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 16/MAI (DOM) | 19/MAI (QUA) | 23/MAI (DOM) | 26/MAI (QUA) | 28/MAI (SEX) | 30/MAI (DOM) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>02/JUN (QUA)</p></td>      <td rowspan="1" colspan="1"><p>06/JUN (DOM)</p></td>      <td rowspan="1" colspan="1"><p>09/JUN (QUA)</p></td>      <td rowspan="1" colspan="1"><p>11/JUN (SEX)</p></td>      <td rowspan="1" colspan="1"><p>13/JUN (DOM)</p></td>      <td rowspan="1" colspan="1"><p>16/JUN (QUA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 02/JUN (QUA) | 06/JUN (DOM) | 09/JUN (QUA) | 11/JUN (SEX) | 13/JUN (DOM) | 16/JUN (QUA) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO IV — CICLO 2 - SAQUE EM DINHEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>08/JUN (TER)</p></td>      <td rowspan="1" colspan="1"><p>10/JUN (QUI)</p></td>      <td rowspan="1" colspan="1"><p>15/JUN (TER)</p></td>      <td rowspan="1" colspan="1"><p>17/JUN (QUI)</p></td>      <td rowspan="1" colspan="1"><p>18/JUN (SEX)</p></td>      <td rowspan="1" colspan="1"><p>22/JUN (TER)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 08/JUN (TER) | 10/JUN (QUI) | 15/JUN (TER) | 17/JUN (QUI) | 18/JUN (SEX) | 22/JUN (TER) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>24/JUN (QUI)</p></td>      <td rowspan="1" colspan="1"><p>29/JUN (TER)</p></td>      <td rowspan="1" colspan="1"><p>01/JUL (QUI)</p></td>      <td rowspan="1" colspan="1"><p>02/JUL (SEX)</p></td>      <td rowspan="1" colspan="1"><p>05/JUL (SEG)</p></td>      <td rowspan="1" colspan="1"><p>08/JUL (QUI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 24/JUN (QUI) | 29/JUN (TER) | 01/JUL (QUI) | 02/JUL (SEX) | 05/JUL (SEG) | 08/JUL (QUI) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO V — CICLO 3 - CRÉDITO EM POUPANÇA SOCIAL DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>20/JUN (DOM)</p></td>      <td rowspan="1" colspan="1"><p>23/JUN (QUA)</p></td>      <td rowspan="1" colspan="1"><p>25/JUN (SEX)</p></td>      <td rowspan="1" colspan="1"><p>27/JUN (DOM)</p></td>      <td rowspan="1" colspan="1"><p>30/JUN (QUA)</p></td>      <td rowspan="1" colspan="1"><p>04/JUL (DOM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 20/JUN (DOM) | 23/JUN (QUA) | 25/JUN (SEX) | 27/JUN (DOM) | 30/JUN (QUA) | 04/JUL (DOM) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>06/JUL (TER)</p></td>      <td rowspan="1" colspan="1"><p>09/JUL (SEX)</p></td>      <td rowspan="1" colspan="1"><p>11/JUL (DOM)</p></td>      <td rowspan="1" colspan="1"><p>14/JUL (QUA)</p></td>      <td rowspan="1" colspan="1"><p>18/JUL (DOM)</p></td>      <td rowspan="1" colspan="1"><p>21/JUL (QUA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 06/JUL (TER) | 09/JUL (SEX) | 11/JUL (DOM) | 14/JUL (QUA) | 18/JUL (DOM) | 21/JUL (QUA) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO VI — CICLO 3 - SAQUE EM DINHEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>13/JUL (TER)</p></td>      <td rowspan="1" colspan="1"><p>15/JUL (QUI)</p></td>      <td rowspan="1" colspan="1"><p>16/JUL (SEX)</p></td>      <td rowspan="1" colspan="1"><p>20/JUL (TER)</p></td>      <td rowspan="1" colspan="1"><p>22/JUL (QUI)</p></td>      <td rowspan="1" colspan="1"><p>27/JUL (TER)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 13/JUL (TER) | 15/JUL (QUI) | 16/JUL (SEX) | 20/JUL (TER) | 22/JUL (QUI) | 27/JUL (TER) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>29/JUL (QUI)</p></td>      <td rowspan="1" colspan="1"><p>30/JUL (SEX)</p></td>      <td rowspan="1" colspan="1"><p>04/AGO (QUA)</p></td>      <td rowspan="1" colspan="1"><p>06/AGO (SEX)</p></td>      <td rowspan="1" colspan="1"><p>10/AGO (TER)</p></td>      <td rowspan="1" colspan="1"><p>12/AGO (QUI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 29/JUL (QUI) | 30/JUL (SEX) | 04/AGO (QUA) | 06/AGO (SEX) | 10/AGO (TER) | 12/AGO (QUI) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO VII — CICLO 4 - CRÉDITO EM POUPANÇA SOCIAL DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>23/JUL (SEX)</p></td>      <td rowspan="1" colspan="1"><p>25/JUL (DOM)</p></td>      <td rowspan="1" colspan="1"><p>28/JUL (QUA)</p></td>      <td rowspan="1" colspan="1"><p>01/AGO (DOM)</p></td>      <td rowspan="1" colspan="1"><p>03/AGO (TER)</p></td>      <td rowspan="1" colspan="1"><p>05/AGO</p><p>(QUI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 23/JUL (SEX) | 25/JUL (DOM) | 28/JUL (QUA) | 01/AGO (DOM) | 03/AGO (TER) | 05/AGO<br>(QUI) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>08/AGO (DOM)</p></td>      <td rowspan="1" colspan="1"><p>11/AGO (QUA)</p></td>      <td rowspan="1" colspan="1"><p>15/AGO (DOM)</p></td>      <td rowspan="1" colspan="1"><p>18/AGO (QUA)</p></td>      <td rowspan="1" colspan="1"><p>20/AGO (SEX)</p></td>      <td rowspan="1" colspan="1"><p>22/AGO (DOM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 08/AGO (DOM) | 11/AGO (QUA) | 15/AGO (DOM) | 18/AGO (QUA) | 20/AGO (SEX) | 22/AGO (DOM) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |
 
 ## ANEXO VIII — CICLO 4 - SAQUE EM DINHEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>13/AGO (SEX)</p></td>      <td rowspan="1" colspan="1"><p>17/AGO (TER)</p></td>      <td rowspan="1" colspan="1"><p>19/AGO (QUI)</p></td>      <td rowspan="1" colspan="1"><p>23/AGO (SEG)</p></td>      <td rowspan="1" colspan="1"><p>25/AGO (QUA)</p></td>      <td rowspan="1" colspan="1"><p>27/AGO (SEX)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>     </tr>    </tbody>   </table>
+| 13/AGO (SEX) | 17/AGO (TER) | 19/AGO (QUI) | 23/AGO (SEG) | 25/AGO (QUA) | 27/AGO (SEX) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | MAIO | JUNHO |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>30/AGO (SEG)</p></td>      <td rowspan="1" colspan="1"><p>01/SET (QUA)</p></td>      <td rowspan="1" colspan="1"><p>03/SET (SEX)</p></td>      <td rowspan="1" colspan="1"><p>06/SET (SEG)</p></td>      <td rowspan="1" colspan="1"><p>08/SET (QUA)</p></td>      <td rowspan="1" colspan="1"><p>10/SET (SEX)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>      <td rowspan="1" colspan="1"><p>NASC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| 30/AGO (SEG) | 01/SET (QUA) | 03/SET (SEX) | 06/SET (SEG) | 08/SET (QUA) | 10/SET (SEX) |
+| --- | --- | --- | --- | --- | --- |
+| NASC. | NASC. | NASC. | NASC. | NASC. | NASC. |
+| JULHO | AGOSTO | SETEMBRO | OUTUBRO | NOVEMBRO | DEZEMBRO |

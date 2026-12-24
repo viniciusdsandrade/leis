@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso das atribuições
 
 suas solicitações pelos seguintes endereços eletrônicos:
 
-<table><tr></tr><tr><td><p>Unidade RFB</p></td><td><p>Endereço de e-mail</p></td></tr><tr><td><p>DRF Blumenau</p></td><td><p>cac.drfblu.sc@rfb.gov.br</p></td></tr><tr><td><p>Agência Brusque</p></td><td><p>arfbru.sc@rfb.gov.br</p></td></tr><tr><td><p>Agência Rio do Sul</p></td><td><p>arfrsl.sc@rfb.gov.br</p></td></tr><tr><td><p>Agência Timbó</p></td><td><p>arftbo.sc@rfb.gov.br</p></td></tr><tr><td><p>Superintendência</p></td><td><p>atendimentorfb.09@rfb.gov.br</p></td></tr></table>
+| Unidade RFB | Endereço de e-mail |
+| --- | --- |
+| DRF Blumenau | cac.drfblu.sc@rfb.gov.br |
+| Agência Brusque | arfbru.sc@rfb.gov.br |
+| Agência Rio do Sul | arfrsl.sc@rfb.gov.br |
+| Agência Timbó | arftbo.sc@rfb.gov.br |
+| Superintendência | atendimentorfb.09@rfb.gov.br |
 
 **§1º** As mensagens encaminhadas ao endereço eletrônico, quando for o caso de solicitação de serviços, devem estar acompanhadas da documentação, digitalizada, que fundamente o solicitado, de acordo com as instruções e formulários específicos disponíveis na Lista de Serviços RFB no endereço http://receita.economia.gov.br/interface/lista-de-servicos e somente serão verificados, nos dias úteis, das 8h00 às 17h30.
 
@@ -49,7 +55,12 @@ sucinta da solicitação.
 
 **§2º** O horário de atendimento presencial da DRF-Blumenau e Agências subordinadas é fixado conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Unidade RFB</p></td><td><p>Atendimento presencial</p></td></tr><tr><td><p>DRF Blumenau</p></td><td><p>13h00 às 17h00</p></td></tr><tr><td><p>Agência Brusque</p></td><td><p>13h30 às 17h30</p></td></tr><tr><td><p>Agência Rio do Sul</p></td><td><p>13h00 às 17h00</p></td></tr><tr><td><p>Agência Timbó</p></td><td><p>13h00 às 17h00</p></td></tr></table>
+| Unidade RFB | Atendimento presencial |
+| --- | --- |
+| DRF Blumenau | 13h00 às 17h00 |
+| Agência Brusque | 13h30 às 17h30 |
+| Agência Rio do Sul | 13h00 às 17h00 |
+| Agência Timbó | 13h00 às 17h00 |
 
 **§3º** Os Chefes do CAC da DRF-Blumenau e das Agências subordinadas adotarão rodízio entre servidores para compor a equipe mínima presencial de atendimento, excetuados aqueles que se enquadrem nos arts. 4º, 4º-A e 4º-B da Instrução Normativa SGDP/ME nº 19, de 12 de março de 2020.
 

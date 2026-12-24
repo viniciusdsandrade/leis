@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73284/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73284/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73284"
-sha256_texto: "dde1b57e0c69c4278e583dce84d9213ebe342636d240e9f96224f0968730b9de"
+sha256_texto: "e7bec9823f2a1804652d66ca10c94f204bb8527ee0202101de124f2990b99c94"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 2, de 27 de abril de 2016
@@ -27,7 +27,11 @@ O INSPETOR-CHEFE ADJUNTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>043.625.815-37</p>  		</td>  		<td>  			<p>GIRLENE  			DIAS GAMA</p>  		</td>  		<td>  			<p>12689.720170/2016-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>062.264.305-32</p>  		</td>  		<td>  			<p>MOISES  			DALTRO DE ATHAYDE</p>  		</td>  		<td>  			<p>12689.720301/2016-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>645.189.655-15</p>  		</td>  		<td>  			<p>CRISTINA  			MARIA JESUS PASSOS</p>  		</td>  		<td>  			<p>12689.720372/2016-19</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO Nº |
+| --- | --- | --- |
+| 043.625.815-37 | GIRLENE DIAS GAMA | 12689.720170/2016-77 |
+| 062.264.305-32 | MOISES DALTRO DE ATHAYDE | 12689.720301/2016-16 |
+| 645.189.655-15 | CRISTINA MARIA JESUS PASSOS | 12689.720372/2016-19 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º, 2º e 4º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

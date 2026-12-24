@@ -55,7 +55,22 @@ Parágrafo Único: O pagamento do valor mencionado no art. 1º desta Resolução
 
 Parágrafo único: O valor referido no caput deste artigo poderá ser pago conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PESSOA JURÍDICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.366,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.242,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.117,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 993,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>      <td rowspan="1" colspan="1"><p>R$ 869,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>R$ 621,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores:</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 496,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 372,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 248,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,20</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PESSOA JURÍDICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS</td></tr>
+<tr><td>Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores:</td><td>JANEIRO</td><td>R$ 1.490,40</td></tr>
+<tr><td></td><td>FEVEREIRO</td><td>R$ 1.366,20</td></tr>
+<tr><td></td><td>MARÇO</td><td>R$ 1.242,00</td></tr>
+<tr><td></td><td>ABRIL</td><td>R$ 1.117,80</td></tr>
+<tr><td>Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores:</td><td>MAIO</td><td>R$ 993,60</td></tr>
+<tr><td></td><td>JUNHO</td><td>R$ 869,40</td></tr>
+<tr><td></td><td>JULHO</td><td>R$ 745,20</td></tr>
+<tr><td></td><td>AGOSTO</td><td>R$ 621,00</td></tr>
+<tr><td>À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores:</td><td>SETEMBRO</td><td>R$ 496,80</td></tr>
+<tr><td></td><td>OUTUBRO</td><td>R$ 372,60</td></tr>
+<tr><td></td><td>NOVEMBRO</td><td>R$ 248,40</td></tr>
+<tr><td></td><td>DEZEMBRO</td><td>R$ 124,20</td></tr>
+</table>
 
 **Art. 5º** - A Pessoa Jurídica que se registrar em até 60 (sessenta) dias após a sua constituição como empresa na Receita Federal, na primeira anuidade, terá desconto de 70% (setenta por cento) sobre o valor integral previsto no Art. 1º desta Resolução, pago em parcela única, com vencimento para 05 (cinco) dias úteis da data da inscrição.
 

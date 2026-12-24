@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64514/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64514/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64514"
-sha256_texto: "7a55fc5236d81fb273fb99a41d05c53399262c9a492dfe1849ee4cc66fef58d6"
+sha256_texto: "24f66d5af1b437f47313a81937801989381ce53873b161d3c16fabeb9545c8b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 30, de 21 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001222015-88888277, expedida em 04 de maio de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.003.25277/61</p>  		</td>  		<td>  			<p>MOACIR  			TONANI</p>  		</td>  		<td>  			<p>10010.028748/0515-11</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 60.003.25277/61 | MOACIR TONANI | 10010.028748/0515-11 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

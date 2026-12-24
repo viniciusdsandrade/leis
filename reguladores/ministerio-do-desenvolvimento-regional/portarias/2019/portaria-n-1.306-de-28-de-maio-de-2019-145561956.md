@@ -37,4 +37,6 @@ JEAN CARLOS PEJO
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Ótima Transportes de Salvador SPE/SA</p></td><td><p>Aquisição de 92 ônibus básicos</p></td><td><p>Banco Mercedes Benz do Brasil /SA</p></td><td><p>R$ 34.086.000,00</p></td><td><p>Salvador/ BA</p></td><td><p>59000.007567/2019-78</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Ótima Transportes de Salvador SPE/SA | Aquisição de 92 ônibus básicos | Banco Mercedes Benz do Brasil /SA | R$ 34.086.000,00 | Salvador/ BA | 59000.007567/2019-78 |

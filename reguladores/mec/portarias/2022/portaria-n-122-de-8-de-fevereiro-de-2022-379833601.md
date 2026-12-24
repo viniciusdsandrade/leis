@@ -21,7 +21,17 @@ O VICE-REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, NO EXERCÍCIO DA REITORIA, no 
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Odontologia/Campus Universitário Prof. Antônio Garcia Filho, objeto do Edital nº 008/2021, publicado no D.O.U. em 02/08/2021, e no Correio de Sergipe em 03/08/2021, retificado através do Edital de Retificação nº 01, publicado no D.O.U. em 03/09/2021, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Matérias de Ensino</strong></p></td>      <td rowspan="1" colspan="1"><p>Habilidades préclínicas III e IV, Clínica Odontológica III e IV, Ortodontia, Estágio em Pronto Atendimento Odontológico.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas</p></td>      <td rowspan="1" colspan="1"><p>Habilidades pré-clínicas III e IV, Clínica Odontológica III e IV, Ortodontia, Estágio em Pronto Atendimento Odontológico.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: LUIZ ALEXANDRE CHISINI - 82,50</p><p>2º LUGAR: CAROLINA MENEZES MACIEL - 81,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Lei nº 12.990/2014)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Decreto nº 3.298/1999)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Matérias de Ensino</strong></td><td>Habilidades préclínicas III e IV, Clínica Odontológica III e IV, Ortodontia, Estágio em Pronto Atendimento Odontológico.</td></tr>
+<tr><td>Disciplinas</td><td>Habilidades pré-clínicas III e IV, Clínica Odontológica III e IV, Ortodontia, Estágio em Pronto Atendimento Odontológico.</td></tr>
+<tr><td>Cargo/Nível</td><td>Adjunto-A - Nível I</td></tr>
+<tr><td>Regime de Trabalho</td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Resultado Final</td></tr>
+<tr><td>Ampla Concorrência</td><td>1º LUGAR: LUIZ ALEXANDRE CHISINI - 82,50<br>2º LUGAR: CAROLINA MENEZES MACIEL - 81,19</td></tr>
+<tr><td>Cotas (Lei nº 12.990/2014)</td><td>Nenhum candidato aprovado</td></tr>
+<tr><td>Cotas (Decreto nº 3.298/1999)</td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -21,6 +21,13 @@ PORTARIA N° 1.054, DE 20 DE ABRIL DE 2018
 
 ANEXO (\*)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>BARCELOS</p></td><td><p>PREFEITURA MUNICIPAL DE BARCELOS/SEMSA/FMS</p></td><td><p>13706157000118002</p></td><td><p>29090003</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10301201585810013</p></td></tr><tr><td><p>AM</p></td><td><p>ITAMARATI</p></td><td><p>FUNDO MUNCIPAL DE SAUDE DO MUNICIPIO DE ITAMARATI</p></td><td><p>13968738000118002</p></td><td><p>33980010</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>10301201585810013</p></td></tr><tr><td><p>AM</p></td><td><p>NHAMUNDA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11700992000118002</p></td><td><p>11470001</p></td><td><p>400.000,00</p></td><td><p>400.000,00</p></td><td><p>10301201585810215</p></td></tr><tr><td><p>AM</p></td><td><p>CAREIRO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DO CAREIRO</p></td><td><p>12698436000118004</p></td><td><p>29090003</p></td><td><p>200.000,00</p></td><td><p>410.000,00</p></td><td><p>10301201585810013</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>29100007</p></td><td><p>210.000,00</p></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>5 PROPOSTAS</p></td><td></td><td></td><td><p>1.260.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | BARCELOS | PREFEITURA MUNICIPAL DE BARCELOS/SEMSA/FMS | 13706157000118002 | 29090003 | 200.000,00 | 200.000,00 | 10301201585810013 |
+| AM | ITAMARATI | FUNDO MUNCIPAL DE SAUDE DO MUNICIPIO DE ITAMARATI | 13968738000118002 | 33980010 | 250.000,00 | 250.000,00 | 10301201585810013 |
+| AM | NHAMUNDA | FUNDO MUNICIPAL DE SAUDE | 11700992000118002 | 11470001 | 400.000,00 | 400.000,00 | 10301201585810215 |
+| AM | CAREIRO | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DO CAREIRO | 12698436000118004 | 29090003 | 200.000,00 | 410.000,00 | 10301201585810013 |
+|  |  |  |  | 29100007 | 210.000,00 |  |  |
+| TOTAL | 5 PROPOSTAS |  |  | 1.260.000,00 |  |  |  |
 
 Republicada por ter saído, no Diário Oficial da União nº 77, de 23 de abril de 2018, Seção 1, página 138, com incorreções no original.

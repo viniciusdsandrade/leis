@@ -43,7 +43,28 @@ II - o *caput* da cláusula segunda:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>2939.79.90<br>3003.49.90<br>3004.49.90</p> </td> <td> <p>Atropina</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>2933.49.90<br>3003.90.79<br>3004.90.69</p> </td> <td> <p>Atracúrio</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>2933.49.90<br>3003.90.79<br>3004.90.69</p> </td> <td> <p>Cisatracúrio</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>2933.29.99</p> <p>3003.90.79</p> <p>3004.90.69</p> <p> </p> </td> <td> <p>Dexmedetomidina</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>2922.39.90</p> <p>3003.90.49</p> <p>3004.90.39</p> </td> <td> <p>Dextrocetamina</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>2933.91.22<br>3003.90.74<br>3004.90.64</p> </td> <td> <p>Diazepam</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>2937.90.90<br>3003.39.99<br>3004.39.99</p> </td> <td> <p>Epinefrina</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>2933.29.99</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Etomidato</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>2933.33.63<br>3003.90.79<br>3004.90.69</p> </td> <td> <p>Fentanila</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>2933.39.15<br>3003.90.79<br>3004.90.69</p> </td> <td> <p>Haloperidol</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>2924.29.14<br>3003.90.53<br>3004.90.43</p> </td> <td> <p>Lidocaína</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>2933.91.53<br>3003.90.79<br>3004.90.69</p> </td> <td> <p>Midazolam</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>2939.11.61<br>3003.49.90<br>3004.49.90</p> </td> <td> <p>Morfina</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>2937.90.90<br>3003.39.99<br>3004.39.99</p> </td> <td> <p>Norepinefrina</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>2934.99.19</p> <p>3003.90.89<br>3004.90.79</p> </td> <td> <p>Rocurônio</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>2923.90.20</p> <p>3003.90.99</p> <p>3004.90.99</p> </td> <td> <p>cloreto de suxametônio (Succinilcolina)</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>2933.39.49</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Remifentanila</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>2933.33.11</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Alfentanila</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>2934.91.70</p> <p>3003.90.89</p> <p>3004.90.79</p> </td> <td> <p>Sufentanila</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>2933.39.49<br>3003.90.79<br>3004.90.69</p> </td> <td> <p>Pancurônio</p> </td> </tr></tbody></table>
+| ITEM | NCM | DESCRIÇÃO |
+| --- | --- | --- |
+| 112 | 2939.79.90<br>3003.49.90<br>3004.49.90 | Atropina |
+| 113 | 2933.49.90<br>3003.90.79<br>3004.90.69 | Atracúrio |
+| 114 | 2933.49.90<br>3003.90.79<br>3004.90.69 | Cisatracúrio |
+| 115 | 2933.29.99<br>3003.90.79<br>3004.90.69 | Dexmedetomidina |
+| 116 | 2922.39.90<br>3003.90.49<br>3004.90.39 | Dextrocetamina |
+| 117 | 2933.91.22<br>3003.90.74<br>3004.90.64 | Diazepam |
+| 118 | 2937.90.90<br>3003.39.99<br>3004.39.99 | Epinefrina |
+| 119 | 2933.29.99<br>3003.90.79<br>3004.90.69 | Etomidato |
+| 120 | 2933.33.63<br>3003.90.79<br>3004.90.69 | Fentanila |
+| 121 | 2933.39.15<br>3003.90.79<br>3004.90.69 | Haloperidol |
+| 122 | 2924.29.14<br>3003.90.53<br>3004.90.43 | Lidocaína |
+| 123 | 2933.91.53<br>3003.90.79<br>3004.90.69 | Midazolam |
+| 124 | 2939.11.61<br>3003.49.90<br>3004.49.90 | Morfina |
+| 125 | 2937.90.90<br>3003.39.99<br>3004.39.99 | Norepinefrina |
+| 126 | 2934.99.19<br>3003.90.89<br>3004.90.79 | Rocurônio |
+| 127 | 2923.90.20<br>3003.90.99<br>3004.90.99 | cloreto de suxametônio (Succinilcolina) |
+| 128 | 2933.39.49<br>3003.90.79<br>3004.90.69 | Remifentanila |
+| 129 | 2933.33.11<br>3003.90.79<br>3004.90.69 | Alfentanila |
+| 130 | 2934.91.70<br>3003.90.89<br>3004.90.79 | Sufentanila |
+| 131 | 2933.39.49<br>3003.90.79<br>3004.90.69 | Pancurônio |
 
 ”.
 

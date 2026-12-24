@@ -23,7 +23,20 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe con
 
 **Art. 1º** Divulgar o resultado do 3º trimestre de 2018, a partir dos indicadores definidos na Portaria RFB nº 412, de 19 de março de 2018.
 
-<table><tr><td><p>Indicador</p></td><td><p>Resultado</p></td></tr><tr><td></td><td></td></tr><tr><td><p>1</p></td><td><p>22,70%</p></td></tr><tr><td><p>2</p></td><td><p>13,18%</p></td></tr><tr><td><p>3</p></td><td><p>38,87%</p></td></tr><tr><td><p>4</p></td><td><p>90,77%</p></td></tr><tr><td><p>5</p></td><td><p>105,66</p></td></tr><tr><td><p>6</p></td><td><p>54,68%</p></td></tr><tr><td><p>7</p></td><td><p>293,40</p></td></tr><tr><td><p>8</p></td><td><p>118,82%</p></td></tr><tr><td><p>9</p></td><td><p>92,96%</p></td></tr><tr><td><p>10</p></td><td><p>48,64%</p></td></tr><tr><td><p>11</p></td><td><p>33,21%</p></td></tr><tr><td><p>12</p></td><td><p>R$ 1.023.388 milhões</p></td></tr></table>
+| Indicador | Resultado |
+| --- | --- |
+| 1 | 22,70% |
+| 2 | 13,18% |
+| 3 | 38,87% |
+| 4 | 90,77% |
+| 5 | 105,66 |
+| 6 | 54,68% |
+| 7 | 293,40 |
+| 8 | 118,82% |
+| 9 | 92,96% |
+| 10 | 48,64% |
+| 11 | 33,21% |
+| 12 | R$ 1.023.388 milhões |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

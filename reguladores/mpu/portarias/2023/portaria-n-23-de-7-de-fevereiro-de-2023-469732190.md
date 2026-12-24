@@ -31,4 +31,6 @@ ALCIDES MARTINS
 
 ## ANEXO I — CARGOS EFETIVOS (PROVIMENTO EM MARÇO DE 2023)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico do MPU/Administração</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>     </tr>    </tbody>   </table>
+| Cargo | Quantidade |
+| --- | --- |
+| Técnico do MPU/Administração | 05 |

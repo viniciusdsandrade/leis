@@ -49,4 +49,25 @@ III – decorrente da diferença entre a alíquota interna e interestadual, se c
 
 (Convênio ICMS 90/21)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>2939.79.90<br> 3003.49.90<br> 3004.49.90</p> </td> <td> <p>Atropina</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>2933.49.90<br> 3003.90.79<br> 3004.90.69</p> </td> <td> <p>Atracúrio</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>2933.49.90<br> 3003.90.79<br> 3004.90.69</p> </td> <td> <p>Cisatracúrio</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>2933.29.99</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Dexmedetomidina</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>2922.39.90</p> <p>3003.90.49</p> <p>3004.90.39</p> </td> <td> <p>Dextrocetamina</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>2933.91.22<br> 3003.90.74<br> 3004.90.64</p> </td> <td> <p>Diazepam</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>2937.90.90<br> 3003.39.99<br> 3004.39.99</p> </td> <td> <p>Epinefrina</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>2933.29.99</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Etomidato</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>2933.33.63<br> 3003.90.79<br> 3004.90.69</p> </td> <td> <p>Fentanila</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>2933.39.15<br> 3003.90.79<br> 3004.90.69</p> </td> <td> <p>Haloperidol</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>2924.29.14<br> 3003.90.53<br> 3004.90.43</p> </td> <td> <p>Lidocaína</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>2933.91.53<br> 3003.90.79<br> 3004.90.69</p> </td> <td> <p>Midazolam</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>2939.11.61<br> 3003.49.90<br> 3004.49.90</p> </td> <td> <p>Morfina</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>2937.90.90<br> 3003.39.99<br> 3004.39.99</p> </td> <td> <p>Norepinefrina</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>2934.99.19</p> <p>3003.90.89<br> 3004.90.79</p> </td> <td> <p>Rocurônio</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>2923.90.20</p> <p>3003.90.99</p> <p>3004.90.99</p> </td> <td> <p>Cloreto de Suxametônio (Succinilcolina)</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>2933.39.49</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Remifentanila</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>2933.33.11</p> <p>3003.90.79</p> <p>3004.90.69</p> </td> <td> <p>Alfentanila</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>2934.91.70</p> <p>3003.90.89</p> <p>3004.90.79</p> </td> <td> <p>Sufentanila</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>2933.39.49<br> 3003.90.79<br> 3004.90.69</p> </td> <td> <p>Pancurônio</p> </td> </tr></tbody></table>
+| ITEM | NCM | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 2939.79.90<br>3003.49.90<br>3004.49.90 | Atropina |
+| 2 | 2933.49.90<br>3003.90.79<br>3004.90.69 | Atracúrio |
+| 3 | 2933.49.90<br>3003.90.79<br>3004.90.69 | Cisatracúrio |
+| 4 | 2933.29.99<br>3003.90.79<br>3004.90.69 | Dexmedetomidina |
+| 5 | 2922.39.90<br>3003.90.49<br>3004.90.39 | Dextrocetamina |
+| 6 | 2933.91.22<br>3003.90.74<br>3004.90.64 | Diazepam |
+| 7 | 2937.90.90<br>3003.39.99<br>3004.39.99 | Epinefrina |
+| 8 | 2933.29.99<br>3003.90.79<br>3004.90.69 | Etomidato |
+| 9 | 2933.33.63<br>3003.90.79<br>3004.90.69 | Fentanila |
+| 10 | 2933.39.15<br>3003.90.79<br>3004.90.69 | Haloperidol |
+| 11 | 2924.29.14<br>3003.90.53<br>3004.90.43 | Lidocaína |
+| 12 | 2933.91.53<br>3003.90.79<br>3004.90.69 | Midazolam |
+| 13 | 2939.11.61<br>3003.49.90<br>3004.49.90 | Morfina |
+| 14 | 2937.90.90<br>3003.39.99<br>3004.39.99 | Norepinefrina |
+| 15 | 2934.99.19<br>3003.90.89<br>3004.90.79 | Rocurônio |
+| 16 | 2923.90.20<br>3003.90.99<br>3004.90.99 | Cloreto de Suxametônio (Succinilcolina) |
+| 17 | 2933.39.49<br>3003.90.79<br>3004.90.69 | Remifentanila |
+| 18 | 2933.33.11<br>3003.90.79<br>3004.90.69 | Alfentanila |
+| 19 | 2934.91.70<br>3003.90.89<br>3004.90.79 | Sufentanila |
+| 20 | 2933.39.49<br>3003.90.79<br>3004.90.69 | Pancurônio |

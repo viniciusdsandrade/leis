@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 O Diretor do Conselho Nacional de Política Fazendária - CONFAZ, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, com base no § 2º da cláusula quinquagésima quinta do Convênio ICMS 09/09, de 3 de abril de 2009, bem como no § 1º do artigo 1º e no art. 11, ambos do Ato COTEPE ICMS 04/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante – convertedora, abaixo identificada, para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF, conforme ANÁLISE E APROVAÇÃO PELO ESTADO DE SANTA CATARINA registrada no Processo SEF/SC 10834/2019 e no Processo SEI/ME 12004.100969/2019-47:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>JOSIVAN MARTINS MACHADO</p> <p> </p> </td> <td> <p>RUA JÚLIO DE SOUZA, 122 – ARARANGUÁ/SC</p> </td> <td> <p> </p> <p>22.927.048/0001-82</p> <p> </p> </td> <td> <p> </p> <p>257.752.919</p> <p> </p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| JOSIVAN MARTINS MACHADO | RUA JÚLIO DE SOUZA, 122 – ARARANGUÁ/SC | 22.927.048/0001-82 | 257.752.919 |
 
 BRUNO PESSANHA NEGRIS

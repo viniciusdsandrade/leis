@@ -29,7 +29,14 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Ficam habilitados os Centros de Referência em Saúde do Trabalhador (CEREST), conforme quadro a seguir, para realizar os procedimentos previstos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Localidade</p></td><td><p>Gestão</p></td><td><p>Parcelas</p></td><td><p>Valor</p></td><td><p>Total</p></td></tr><tr><td><p>AM</p></td><td><p>Itacoatiara</p></td><td><p>Municipal</p></td><td><p>01</p></td><td><p>50.000,00</p></td><td><p>50.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>Caetité</p></td><td><p>Municipal</p></td><td><p>01</p></td><td><p>50.000,00</p></td><td><p>50.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>Tucuruí</p></td><td><p>Municipal</p></td><td><p>01</p></td><td><p>50.000,00</p></td><td><p>50.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Santa Rosa</p></td><td><p>Municipal</p></td><td><p>01</p></td><td><p>50.000,00</p></td><td><p>50.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>Aracaju</p></td><td><p>Estadual</p></td><td><p>01</p></td><td><p>50.000,00</p></td><td><p>50.000,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>250.000,00</p></td></tr></table>
+| UF | Localidade | Gestão | Parcelas | Valor | Total |
+| --- | --- | --- | --- | --- | --- |
+| AM | Itacoatiara | Municipal | 01 | 50.000,00 | 50.000,00 |
+| BA | Caetité | Municipal | 01 | 50.000,00 | 50.000,00 |
+| PA | Tucuruí | Municipal | 01 | 50.000,00 | 50.000,00 |
+| RS | Santa Rosa | Municipal | 01 | 50.000,00 | 50.000,00 |
+| SE | Aracaju | Estadual | 01 | 50.000,00 | 50.000,00 |
+|  | TOTAL |  | 250.000,00 |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante de R$ 250.000,00 (duzentos e cinquenta mil reais), a ser disponibilizado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC dos Estados e Municípios.
 

@@ -117,14 +117,39 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Clécio Antônio Campodônio Eloy</p></td><td><p>CPF: 294.276.495-34</p></td></tr><tr><td><p>Representante legal: Manuela Mauler</p></td><td><p>CPF: 006.832.340-99</p></td></tr><tr><td><p>Responsável técnico: Tauries Sakai Nakazawa</p></td><td><p>CPF: 326.793.508-39</p></td></tr><tr><td><p>Contador: Eugênio Pacelli Mendonça Dupin</p></td><td><p>CPF: 486.116.706-04</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>31.525.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>5.481.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>794.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>37.800.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>29.098.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>5.459.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>794.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>35.351.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Clécio Antônio Campodônio Eloy | CPF: 294.276.495-34 |
+| Representante legal: Manuela Mauler | CPF: 006.832.340-99 |
+| Responsável técnico: Tauries Sakai Nakazawa | CPF: 326.793.508-39 |
+| Contador: Eugênio Pacelli Mendonça Dupin | CPF: 486.116.706-04 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 31.525.000,00 |
+| Serviços | 5.481.000,00 |
+| Outros | 794.000,00 |
+| Total (1) | 37.800.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 29.098.000,00 |
+| Serviços | 5.459.000,00 |
+| Outros | 794.000,00 |
+| Total (2) | 35.351.000,00 |
+| Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social - Ventos de Santa Martina Energias Renováveis S.A.</p></td><td><p>CNPJ 17.875.073/0001-20</p></td><td><p>Participação 100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social - Ventos de Santa Martina Energias Renováveis S.A. | CNPJ 17.875.073/0001-20 | Participação 100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Martina 12</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>179.022</p></td><td><p>9.367.494</p></td></tr><tr><td><p>2</p></td><td><p>179.118</p></td><td><p>9.367.711</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Martina 12 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 179.022 | 9.367.494 |
+| 2 | 179.118 | 9.367.711 |
 
 Fuso/Datum: 25S/SIRGAS2000.

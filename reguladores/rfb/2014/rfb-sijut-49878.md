@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49878/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49878/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49878"
-sha256_texto: "2c9a962482edb52d031bda5b72ad7dc045b7777cb20f5ffc9620d631ac001e4e"
+sha256_texto: "ce9aada7449587f126ef5b84d80ebd66f5ea71dcf43b883dbd5d3d6a3a2b0394"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 9, de 11 de janeiro de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.682.557/0001-50 </p>    </td>    <td>    <p>LOG AUTOMACAO E SISTEMAS    LTDA </p>    </td>   </tr>  </table>
+| 00.682.557/0001-50 | LOG AUTOMACAO E SISTEMAS LTDA |
+| --- | --- |

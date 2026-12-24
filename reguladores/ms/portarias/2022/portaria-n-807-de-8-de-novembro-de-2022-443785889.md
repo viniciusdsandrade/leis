@@ -39,9 +39,21 @@ QUALIDOT NÍVEL A: 24.31
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Hospitalar Angelina Caron - Hospital Angelina Caron</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.088.017/0001-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0013633</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Hospitalar Angelina Caron - Hospital Angelina Caron
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Paranaense de Cultura APC - Hospital Universitário Cajuru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.659.820/0002-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida São José, nº 300, Bairro: Cristo Rei, Curitiba/PR, CEP: 80.050-350.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 07.088.017/0001-91
+
+III - CNES: 0013633
+
+IV - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.
+
+I - denominação: Associação Paranaense de Cultura APC - Hospital Universitário Cajuru
+
+II - CNPJ: 76.659.820/0002-32
+
+III - CNES: 0015407
+
+IV - endereço: Avenida São José, nº 300, Bairro: Cristo Rei, Curitiba/PR, CEP: 80.050-350.
 
 **Art. 2º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +61,13 @@ QUALIDOT NÍVEL D: 24.34
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Policlínica PB - Policlínica Pato Branco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.651.010/0001-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0017868</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto Policlínica PB - Policlínica Pato Branco
+
+II - CNPJ: 12.651.010/0001-76
+
+III - CNES: 0017868
+
+IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 3º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

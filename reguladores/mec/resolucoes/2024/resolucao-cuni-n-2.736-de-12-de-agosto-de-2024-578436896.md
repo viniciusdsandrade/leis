@@ -21,9 +21,29 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 104 - Técnico de Laboratório/ Análises Clínicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100575</p></td>      <td rowspan="1" colspan="1"><p>LILIANE MARIA VIDAL SIQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101057</p></td>      <td rowspan="1" colspan="1"><p>RENATA RODRIGUES PIMENTA</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102943</p></td>      <td rowspan="1" colspan="1"><p>LUANA MARTINS MATOS RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100055</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA DE MACEDO SILVA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103053</p></td>      <td rowspan="1" colspan="1"><p>ANGELA MARIA DE SOUZA BRAGA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101079</p></td>      <td rowspan="1" colspan="1"><p>RUZIVIA PIMENTEL OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103418</p></td>      <td rowspan="1" colspan="1"><p>OTAVIO MOREIRA PERES</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100791</p></td>      <td rowspan="1" colspan="1"><p>FELIPE FERREIRA LIMA</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103068</p></td>      <td rowspan="1" colspan="1"><p>HELLEN DE LA SILVA GOMES</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101921</p></td>      <td rowspan="1" colspan="1"><p>ALINE CRUZ ZACARIAS</p></td>      <td rowspan="1" colspan="1"><p>68,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 104 - Técnico de Laboratório/ Análises Clínicas</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>100575</td><td>LILIANE MARIA VIDAL SIQUEIRA</td><td>88,00</td><td>1º</td></tr>
+<tr><td>101057</td><td>RENATA RODRIGUES PIMENTA</td><td>86,00</td><td>2º</td></tr>
+<tr><td>102943</td><td>LUANA MARTINS MATOS RIBEIRO</td><td>82,00</td><td>3º</td></tr>
+<tr><td>100055</td><td>FERNANDA DE MACEDO SILVA</td><td>82,00</td><td>4º</td></tr>
+<tr><td>103053</td><td>ANGELA MARIA DE SOUZA BRAGA</td><td>80,00</td><td>5º</td></tr>
+<tr><td>101079</td><td>RUZIVIA PIMENTEL OLIVEIRA</td><td>80,00</td><td>6º</td></tr>
+<tr><td>103418</td><td>OTAVIO MOREIRA PERES</td><td>80,00</td><td>7º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td>100791</td><td>FELIPE FERREIRA LIMA</td><td>72,00</td><td>1º</td></tr>
+<tr><td>103068</td><td>HELLEN DE LA SILVA GOMES</td><td>70,00</td><td>2º</td></tr>
+<tr><td>101921</td><td>ALINE CRUZ ZACARIAS</td><td>68,00</td><td>3º</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+MODALIDADE: PcD (Pessoa com Deficiência)
+
+Não houve candidatos aprovados.
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

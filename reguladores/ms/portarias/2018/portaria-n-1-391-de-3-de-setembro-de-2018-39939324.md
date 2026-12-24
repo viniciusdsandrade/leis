@@ -37,7 +37,15 @@ RIM: 24.08
 
 MATO GROSSO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 2 01 18 MT 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - denominação: Hospital Santa Rosa S.A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNPJ: 07.434.456/0001-09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - CNES: 9331050</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V - endereço: Ria Adel Maluf, nº 119, Bairro: Jardim Mariana, Cuiabá/MT, CEP: 78.040-783.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 2 01 18 MT 01
+
+II - denominação: Hospital Santa Rosa S.A
+
+III - CNPJ: 07.434.456/0001-09
+
+IV - CNES: 9331050
+
+V - endereço: Ria Adel Maluf, nº 119, Bairro: Jardim Mariana, Cuiabá/MT, CEP: 78.040-783.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +55,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 2 11 18 RJ 09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - denominação: Clínica de Olhos Octavio Moura Brasil Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNPJ: 72.227.473/0001-37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - CNES: 5409373</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V - endereço: Rua México, nº 98, 11º andar, Bairro: Centro, Rio de Janeiro/RJ, CEP: 20031-141.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 2 11 18 RJ 09
+
+II - denominação: Clínica de Olhos Octavio Moura Brasil Centro
+
+III - CNPJ: 72.227.473/0001-37
+
+IV - CNES: 5409373
+
+V - endereço: Rua México, nº 98, 11º andar, Bairro: Centro, Rio de Janeiro/RJ, CEP: 20031-141.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +71,15 @@ CÓRNEA/ESCLERA: 24.07
 
 ESPÍRITO SANTO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 2 11 14 ES 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - denominação: IOES - Instituto de Olhos Vieira Mendes Limitada ME</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNPJ: 07.071.866/0002-13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - CNES: 6078044</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V - endereço: Rua Doutor Jairo de Mattos Pereira, nº 621, Bairro: Praia da Costa, Vila Velha/ES, CEP: 29101-310.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 2 11 14 ES 01
+
+II - denominação: IOES - Instituto de Olhos Vieira Mendes Limitada ME
+
+III - CNPJ: 07.071.866/0002-13
+
+IV - CNES: 6078044
+
+V - endereço: Rua Doutor Jairo de Mattos Pereira, nº 621, Bairro: Praia da Costa, Vila Velha/ES, CEP: 29101-310.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -67,7 +91,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 2 21 13 RJ 12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - denominação: Unimed Rio Barra da Tijuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNPJ: 09.219.138/0005-84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - CNES: 7251491</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V - endereço: Avenida Ayrton Senna, nº 2.550, Bairro: Barra da Tijuca, Rio de Janeiro/RJ, CEP: 22.775-003.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 2 21 13 RJ 12
+
+II - denominação: Unimed Rio Barra da Tijuca
+
+III - CNPJ: 09.219.138/0005-84
+
+IV - CNES: 7251491
+
+V - endereço: Avenida Ayrton Senna, nº 2.550, Bairro: Barra da Tijuca, Rio de Janeiro/RJ, CEP: 22.775-003.
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -75,7 +107,17 @@ RIM: 24.08
 
 MATO GROSSO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT 1 01 17 MT 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - responsável técnico: Carlos Eduardo de Almeida Bouret, urologista, CRM 2426;</p>  			<p>III - membro: Pedro Ernesto Pulcherio, urologista, CRM 1122;</p>  			<p>IV - membro: Vitor Carlos de Souza Vieira, nefrologista, CRM 2687;</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V - membro: Walid Khaled Omais, nefrologista, CRM 3299;</p>  			<p>VI - membro: Valter Torezan Gouvea Junior, urologista, CRM 4456.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT 1 01 17 MT 01
+
+II - responsável técnico: Carlos Eduardo de Almeida Bouret, urologista, CRM 2426;
+
+III - membro: Pedro Ernesto Pulcherio, urologista, CRM 1122;
+
+IV - membro: Vitor Carlos de Souza Vieira, nefrologista, CRM 2687;
+
+V - membro: Walid Khaled Omais, nefrologista, CRM 3299;
+
+VI - membro: Valter Torezan Gouvea Junior, urologista, CRM 4456.
 
 **Art. 6°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -83,7 +125,11 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 1 11 18 RJ 29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - responsável técnico: Octavio Moura Brasil do Amaral Filho, oftalmologista, CRM 52295447;</p>  			<p>III - membro: Natália Porto Carvalheira, oftalmologista, CRM 52851280.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 1 11 18 RJ 29
+
+II - responsável técnico: Octavio Moura Brasil do Amaral Filho, oftalmologista, CRM 52295447;
+
+III - membro: Natália Porto Carvalheira, oftalmologista, CRM 52851280.
 
 **Art. 7°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -91,7 +137,11 @@ CÓRNEA/ESCLERA: 24.07
 
 ESPÍRITO SANTO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 1 11 14 ES 02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - responsável técnico: Kahlil Ruas Ribeiro Mendes, oftalmologista, CRM 9043;</p>  			<p>III - membro: Tatiana Nemer Vieira Mendes, oftalmologista, CRM 8335.</p> 			</td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 1 11 14 ES 02
+
+II - responsável técnico: Kahlil Ruas Ribeiro Mendes, oftalmologista, CRM 9043;
+
+III - membro: Tatiana Nemer Vieira Mendes, oftalmologista, CRM 8335.
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -103,7 +153,13 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Nº do SNT: 1 21 13 RJ 36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - responsável técnico: Juliane Garcez Musacchio, hematologista, CRM 52675261;</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - membro: Elias Hallack Atta, hematologista, CRM 52675067;</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - membro: Leonardo Gomes Teixeira Leite, hematologista, CRM 52699993.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 	</tbody> </table>
+I - Nº do SNT: 1 21 13 RJ 36
+
+II - responsável técnico: Juliane Garcez Musacchio, hematologista, CRM 52675261;
+
+III - membro: Elias Hallack Atta, hematologista, CRM 52675067;
+
+IV - membro: Leonardo Gomes Teixeira Leite, hematologista, CRM 52699993.
 
 **Art. 9°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7°e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

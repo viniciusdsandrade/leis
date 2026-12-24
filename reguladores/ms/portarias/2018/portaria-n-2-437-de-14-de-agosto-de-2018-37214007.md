@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Opção</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>PI</p></td><td><p>Teresina</p></td><td><p>221100</p></td><td><p>2679663</p></td><td><p>15551</p></td><td><p>VIII</p></td><td><p>9 (nove)</p></td><td><p>82.06</p></td><td><p>25000.056178/2018-73</p></td><td><p>R$ 3.600.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Opção | Nº de Profissionais Médicos 24h | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | Teresina | 221100 | 2679663 | 15551 | VIII | 9 (nove) | 82.06 | 25000.056178/2018-73 | R$ 3.600.000,00 | Municipal |

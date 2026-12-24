@@ -33,17 +33,70 @@ CHRISTIANNE DIAS FERREIRA
 
 ## ANEXO I — Valores de referência de custo unitário
 
-<table><tr></tr><tr><td><p>Função</p></td><td><p>Custo unitário (R$/h)</p></td></tr><tr><td><p>Coordenador de Projeto</p></td><td><p>114,43</p></td></tr><tr><td><p>Especialista Sênior - Nível Superior</p></td><td><p>80,09</p></td></tr><tr><td><p>Especialista Pleno - Nível Superior</p></td><td><p>66,95</p></td></tr><tr><td><p>Profissional - Nível Superior Júnior</p></td><td><p>39,11</p></td></tr><tr><td><p>Nível Técnico</p></td><td><p>30,38</p></td></tr><tr><td><p>Auxiliar Administrativo</p></td><td><p>23,87</p></td></tr></table>
+| Função | Custo unitário (R$/h) |
+| --- | --- |
+| Coordenador de Projeto | 114,43 |
+| Especialista Sênior - Nível Superior | 80,09 |
+| Especialista Pleno - Nível Superior | 66,95 |
+| Profissional - Nível Superior Júnior | 39,11 |
+| Nível Técnico | 30,38 |
+| Auxiliar Administrativo | 23,87 |
 
 Parâmetro
 
-<table><tr></tr><tr><td><p>Parâmetro</p></td><td><p>Valor</p></td></tr><tr><td><p>Fator K</p></td><td><p>2,52</p></td></tr></table>
+| Parâmetro | Valor |
+| --- | --- |
+| Fator K | 2,52 |
 
 Metodologia descrita no Acórdão TCU 1.787/2011
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Estimativa de Custos</p></td></tr><tr><td><p>ORÇAMENTO</p></td><td><p>DURAÇÃO DO CONTRATO (em dias):</p></td><td><p></p></td><td><p>BASE (horas/mês):</p></td><td><p>176</p></td></tr><tr><td></td><td></td><td></td><td><p>Elaborado em:</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Equipe técnica</p></td></tr><tr><td><p>Especificação</p></td><td><p>Quantidade (horas)</p></td><td><p>Custo unitário (R$/h)</p></td><td><p>Valor (R$)</p></td></tr><tr><td></td><td></td><td></td><td><p>Total</p></td></tr><tr><td><p>1.1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.4</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.5</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.6</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.7</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.8</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.9</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.10</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>Custo Direto Mão-de-Obra</p></td><td><p>A=</p></td><td></td></tr><tr><td><p>2</p></td><td><p>Despesas Diversas</p></td></tr><tr><td><p>Especificação</p></td><td><p>Unidade</p></td><td><p>Quantidade</p></td><td><p>Valor (R$)</p></td></tr><tr><td></td><td></td><td></td><td><p>Unitário</p></td><td><p>Total</p></td></tr><tr><td><p>2.1</p></td><td><p>Serviços de Campo</p></td></tr><tr><td><p>2.1.1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.1.2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.1.3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>B=</p></td><td></td></tr><tr><td><p>2.2</p></td><td><p>Outras Despesas</p></td></tr><tr><td><p>2.2.1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.2.2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.2.3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>C=</p></td><td></td></tr><tr><td><p>Custo Despesas Diversas (B + C)</p></td><td></td><td><p>D=</p></td><td></td></tr><tr><td><p>3</p></td><td><p>Custos Indiretos - Fator K (1), (2) e (3)</p></td><td><p></p></td><td><p>Alíquota</p></td></tr><tr><td><p>3.1</p></td><td><p>Encargos Sociais (K1)</p></td><td><p></p></td><td><p>81,79%</p></td></tr><tr><td><p>3.2</p></td><td><p>Administração, risco, despesas financeiras (K2)</p></td><td><p></p></td><td><p>17,29%</p></td></tr><tr><td><p>3.3</p></td><td><p>Lucro (K3)</p></td><td><p></p></td><td><p>8,76%</p></td></tr><tr><td><p>3.4</p></td><td><p>Despesas Fiscais e Legais (K4)(4)</p></td><td><p></p></td><td><p>16,62%</p></td></tr><tr><td><p></p></td><td><p>PIS:</p></td><td><p>1,65%</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>COFINS:</p></td><td><p>7,60%</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>ISS:</p></td><td><p>5,00%</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Fator K (Mão-de-Obra)(5)</p></td><td><p></p></td><td><p>E=</p></td><td><p>2,52</p></td></tr><tr><td><p>Fator K (Despesas Diversas)(6)</p></td><td><p></p></td><td><p>F=</p></td><td><p>1,27</p></td></tr><tr><td><p>Preço de venda - Mão-de-Obra (A x E)</p></td><td><p></p></td><td><p>G=</p></td><td></td></tr><tr><td><p>Preço de venda - Despesas Diversas (D x F)</p></td><td><p></p></td><td><p>H=</p></td><td></td></tr><tr><td><p>Valor Total Estimado para o Contrato (G + H)</p></td><td><p></p></td><td><p>R$ 0,00</p></td></tr></table>
+| Estimativa de Custos |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTO | DURAÇÃO DO CONTRATO (em dias): |  | BASE (horas/mês): | 176 |
+|  |  |  | Elaborado em: |  |
+| 1 | Equipe técnica |  |  |  |
+| Especificação | Quantidade (horas) | Custo unitário (R$/h) | Valor (R$) |  |
+|  |  |  | Total |  |
+| 1.1 |  |  |  |  |
+| 1.2 |  |  |  |  |
+| 1.3 |  |  |  |  |
+| 1.4 |  |  |  |  |
+| 1.5 |  |  |  |  |
+| 1.6 |  |  |  |  |
+| 1.7 |  |  |  |  |
+| 1.8 |  |  |  |  |
+| 1.9 |  |  |  |  |
+| 1.10 |  |  |  |  |
+| Custo Direto Mão-de-Obra | A= |  |  |  |
+| 2 | Despesas Diversas |  |  |  |
+| Especificação | Unidade | Quantidade | Valor (R$) |  |
+|  |  |  | Unitário | Total |
+| 2.1 | Serviços de Campo |  |  |  |
+| 2.1.1 |  |  |  |  |
+| 2.1.2 |  |  |  |  |
+| 2.1.3 |  |  |  |  |
+| B= |  |  |  |  |
+| 2.2 | Outras Despesas |  |  |  |
+| 2.2.1 |  |  |  |  |
+| 2.2.2 |  |  |  |  |
+| 2.2.3 |  |  |  |  |
+| C= |  |  |  |  |
+| Custo Despesas Diversas (B + C) |  | D= |  |  |
+| 3 | Custos Indiretos - Fator K (1), (2) e (3) |  | Alíquota |  |
+| 3.1 | Encargos Sociais (K1) |  | 81,79% |  |
+| 3.2 | Administração, risco, despesas financeiras (K2) |  | 17,29% |  |
+| 3.3 | Lucro (K3) |  | 8,76% |  |
+| 3.4 | Despesas Fiscais e Legais (K4)(4) |  | 16,62% |  |
+|  | PIS: | 1,65% |  |  |
+|  | COFINS: | 7,60% |  |  |
+|  | ISS: | 5,00% |  |  |
+| Fator K (Mão-de-Obra)(5) |  | E= | 2,52 |  |
+| Fator K (Despesas Diversas)(6) |  | F= | 1,27 |  |
+| Preço de venda - Mão-de-Obra (A x E) |  | G= |  |  |
+| Preço de venda - Despesas Diversas (D x F) |  | H= |  |  |
+| Valor Total Estimado para o Contrato (G + H) |  | R$ 0,00 |  |  |
 
 (1) Para efeitos de orçamento-base, foram utilizadas alíquotas estimativas para os impostos e encargos sociais. As empresas licitantes deverão adotar, em seus orçamentos, as alíquotas de PIS, COFINS e ISS efetivamente praticadas, de acordo com o seu regime de tributação. A comprovação do regime de tributação da empresa poderá ser exigida pela ANA a qualquer tempo e a seu critério. Os percentuais cotados para o PIS e para a COFINS, por empresas eventualmente tributadas pelo regime da incidência não-cumulativa, apresentados na licitação, terão as alíquotas admitidas pela média dos recolhimentos efetivos, observadas as alíquotas de lei, deduzidos os percentuais de aproveitamento de crédito dos últimos doze meses. De acordo com a recomendação do TCU, exarada por meio dos Acórdãos nº 950/2007 - Plenário e nº 1904/2007 - Plenário e Súmula TCU nº 254/2010, não poderão ser lançados previsões de custos relativos aos tributos IRPJ e CSLL na Planilha de Composição de Preços.
 
@@ -59,7 +112,51 @@ Metodologia descrita no Acórdão TCU 1.787/2011
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Planilha de Orçamento para Licitante</p></td></tr><tr><td><p>ORÇAMENTO</p></td><td><p>DURAÇÃO DO CONTRATO (em dias):</p></td><td><p></p></td><td><p>BASE (horas/mês):</p></td><td><p>176</p></td></tr><tr><td></td><td></td><td></td><td><p>Elaborado em:</p></td><td></td></tr><tr><td><p>1</p></td><td><p>Equipe técnica</p></td></tr><tr><td><p>Especificação</p></td><td><p>Quantidade (horas)</p></td><td><p>Custo unitário (R$/h)</p></td><td><p>Valor (R$)</p></td></tr><tr><td></td><td></td><td></td><td><p>Total</p></td></tr><tr><td><p>1.1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.4</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.5</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.6</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.7</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.8</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.9</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>1.10</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>Custo Direto Mão-de-Obra</p></td><td><p>A=</p></td><td></td></tr><tr><td><p>2</p></td><td><p>Despesas Diversas</p></td></tr><tr><td><p>Especificação</p></td><td><p>Unidade</p></td><td><p>Quantidade</p></td><td><p>Valor (R$)</p></td></tr><tr><td></td><td></td><td></td><td><p>Unitário</p></td><td><p>Total</p></td></tr><tr><td><p>2.1</p></td><td><p>Serviços de Campo</p></td></tr><tr><td><p>2.1.1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.1.2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.1.3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>B=</p></td><td></td></tr><tr><td><p>2.2</p></td><td><p>Outras Despesas</p></td></tr><tr><td><p>2.2.1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.2.2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>2.2.3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>C=</p></td><td></td></tr><tr><td><p>Custo Despesas Diversas (B + C)</p></td><td></td><td><p>D=</p></td><td></td></tr><tr><td><p>3</p></td><td><p>Custos Indiretos - Fator K (1) e (2)</p></td><td><p></p></td><td><p>Alíquota</p></td></tr><tr><td><p>3.1</p></td><td><p>Encargos Sociais (K1)</p></td><td><p></p></td><td></td></tr><tr><td><p>3.2</p></td><td><p>Administração, risco, despesas financeiras (K2)</p></td><td><p></p></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>3.3</p></td><td><p>Lucro (K3)</p></td><td><p></p></td><td></td></tr><tr><td><p>3.4</p></td><td><p>Despesas Fiscais e Legais (K4)(3)</p></td><td><p></p></td><td></td></tr><tr><td></td><td><p>PIS:</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>COFINS:</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>ISS:</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Fator K (Mão-de-Obra)(4)</p></td><td><p></p></td><td><p>E=</p></td><td></td></tr><tr><td><p>Fator K (Despesas Diversas)(5)</p></td><td><p></p></td><td><p>F=</p></td><td></td></tr><tr><td><p>Preço de venda - Mão-de-Obra (A x E)</p></td><td><p></p></td><td><p>G=</p></td><td></td></tr><tr><td><p>Preço de venda - Despesas Diversas (D x F)</p></td><td><p></p></td><td><p>H=</p></td><td></td></tr><tr><td><p>Valor Total Estimado para o Contrato (G + H)</p></td><td><p></p></td><td><p>R$ 0,00</p></td></tr></table>
+| Planilha de Orçamento para Licitante |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTO | DURAÇÃO DO CONTRATO (em dias): |  | BASE (horas/mês): | 176 |
+|  |  |  | Elaborado em: |  |
+| 1 | Equipe técnica |  |  |  |
+| Especificação | Quantidade (horas) | Custo unitário (R$/h) | Valor (R$) |  |
+|  |  |  | Total |  |
+| 1.1 |  |  |  |  |
+| 1.2 |  |  |  |  |
+| 1.3 |  |  |  |  |
+| 1.4 |  |  |  |  |
+| 1.5 |  |  |  |  |
+| 1.6 |  |  |  |  |
+| 1.7 |  |  |  |  |
+| 1.8 |  |  |  |  |
+| 1.9 |  |  |  |  |
+| 1.10 |  |  |  |  |
+| Custo Direto Mão-de-Obra | A= |  |  |  |
+| 2 | Despesas Diversas |  |  |  |
+| Especificação | Unidade | Quantidade | Valor (R$) |  |
+|  |  |  | Unitário | Total |
+| 2.1 | Serviços de Campo |  |  |  |
+| 2.1.1 |  |  |  |  |
+| 2.1.2 |  |  |  |  |
+| 2.1.3 |  |  |  |  |
+| B= |  |  |  |  |
+| 2.2 | Outras Despesas |  |  |  |
+| 2.2.1 |  |  |  |  |
+| 2.2.2 |  |  |  |  |
+| 2.2.3 |  |  |  |  |
+| C= |  |  |  |  |
+| Custo Despesas Diversas (B + C) |  | D= |  |  |
+| 3 | Custos Indiretos - Fator K (1) e (2) |  | Alíquota |  |
+| 3.1 | Encargos Sociais (K1) |  |  |  |
+| 3.2 | Administração, risco, despesas financeiras (K2) |  |  |  |
+| 3.3 | Lucro (K3) |  |  |  |
+| 3.4 | Despesas Fiscais e Legais (K4)(3) |  |  |  |
+|  | PIS: |  |  |  |
+|  | COFINS: |  |  |  |
+|  | ISS: |  |  |  |
+| Fator K (Mão-de-Obra)(4) |  | E= |  |  |
+| Fator K (Despesas Diversas)(5) |  | F= |  |  |
+| Preço de venda - Mão-de-Obra (A x E) |  | G= |  |  |
+| Preço de venda - Despesas Diversas (D x F) |  | H= |  |  |
+| Valor Total Estimado para o Contrato (G + H) |  | R$ 0,00 |  |  |
 
 (1) As empresas licitantes deverão adotar, em seus orçamentos, as alíquotas de PIS, COFINS e ISS efetivamente praticadas, de acordo com o seu regime de tributação. A comprovação do regime de tributação da empresa poderá ser exigida pela ANA a qualquer tempo e a seu critério. Os percentuais cotados para o PIS e para a COFINS, por empresas eventualmente tributadas pelo regime da incidência não-comutativa, apresentados na licitação, terão as alíquotas admitidas pela média dos recolhimentos efetivos, observadas as alíquotas de lei, deduzidos os percentuais de aproveitamento de crédito dos últimos doze meses. De acordo com a recomendação do TCU, exarada por meio do Acórdão nº 950/2007 - Plenária 1904/2007 - Planária e Súmula TCU nº 254/2010, não poderão ser lançadas previsões de custos relativas aos tributos IRPJ e CSLL na Planilha de Composição de Preços.
 

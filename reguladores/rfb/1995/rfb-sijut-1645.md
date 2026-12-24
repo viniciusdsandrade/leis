@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1645/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1645/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1645"
-sha256_texto: "3a05c509251d058eb007cfc35d3d11b96d4bdfc737d28a75aca1df89e10e21c7"
+sha256_texto: "1dc48758a5415bfc35af8a5af1136e75d81cb07538241ebc71be08806406acfa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 35, de 14 de novembro de 1995
@@ -27,6 +27,6 @@ DECLARA, que fica acrescido à Tabela anexa ao Ato Declaratório nº 30, de 20 d
 
 Código da TIPI Descrição IPI-R$ Unidade 2203.00 Cervejas de malte III - Lata 42a. Até 260 ml 1,26 24
 
-<table>      <tbody>        <tr>          <td>              Código da TIPI         Descrição              IPI-R$   Unidade  2203.00               Cervejas de malte                        III - Lata                        42 a. Até 260 ml        1,26       24          </td>        </tr>      </tbody>    </table>
+Código da TIPI Descrição IPI-R$ Unidade 2203.00 Cervejas de malte III - Lata 42 a. Até 260 ml 1,26 24
 
 EVERARDO MACIEL

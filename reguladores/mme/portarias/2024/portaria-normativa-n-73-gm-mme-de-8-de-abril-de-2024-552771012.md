@@ -35,4 +35,10 @@ ALEXANDRE SILVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Leilão de Transmissão</p></td>      <td rowspan="1" colspan="1"><p>Sessão Pública</p></td>      <td rowspan="1" colspan="1"><p>Data Limite para Celebração do CUST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2024</p></td>      <td rowspan="1" colspan="1"><p>Setembro/2024</p></td>      <td rowspan="1" colspan="1"><p>15 de março de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2025</p></td>      <td rowspan="1" colspan="1"><p>Março/2025</p></td>      <td rowspan="1" colspan="1"><p>13 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2025</p></td>      <td rowspan="1" colspan="1"><p>Setembro/2025</p></td>      <td rowspan="1" colspan="1"><p>14 de março de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2026</p></td>      <td rowspan="1" colspan="1"><p>Março/2026</p></td>      <td rowspan="1" colspan="1"><p>15 de setembro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2026</p></td>      <td rowspan="1" colspan="1"><p>Setembro/2026</p></td>      <td rowspan="1" colspan="1"><p>13 de março de 2026</p></td>     </tr>    </tbody>   </table>
+| Leilão de Transmissão | Sessão Pública | Data Limite para Celebração do CUST |
+| --- | --- | --- |
+| 2º/2024 | Setembro/2024 | 15 de março de 2024 |
+| 1º/2025 | Março/2025 | 13 de setembro de 2024 |
+| 2º/2025 | Setembro/2025 | 14 de março de 2025 |
+| 1º/2026 | Março/2026 | 15 de setembro de 2025 |
+| 2º/2026 | Setembro/2026 | 13 de março de 2026 |

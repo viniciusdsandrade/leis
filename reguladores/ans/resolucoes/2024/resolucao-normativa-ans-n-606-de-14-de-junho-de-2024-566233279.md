@@ -37,7 +37,9 @@ Diretor-Presidente
 
 ANEXO I À MINUTA DE NORMAANEXO I DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCEDIMENTO</strong></p></td>      <td rowspan="1" colspan="1"><p>SUBGRUPO</p></td>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>CAPÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OD</p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>DUT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FECHAMENTO DO APÊNDICE ATRIAL ESQUERDO (PERCUTÂNEO) - COM DIRETRIZ DE UTILZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>HEMODINÂMICA - CARDIOLOGIA</p><p>INTERVENCIONISTA (PROCEDIMENTOS</p><p>DIAGNÓSTICOS/TERAPÊUTICOS)</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA CÁRDIO-CIRCULATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS CIRÚRGICOS E INVASIVOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>166</p></td>     </tr>    </tbody>   </table>
+| **PROCEDIMENTO** | SUBGRUPO | GRUPO | CAPÍTULO | OD | AMB | HCO | HSO | REF | PAC | DUT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FECHAMENTO DO APÊNDICE ATRIAL ESQUERDO (PERCUTÂNEO) - COM DIRETRIZ DE UTILZAÇÃO | HEMODINÂMICA - CARDIOLOGIA<br>INTERVENCIONISTA (PROCEDIMENTOS<br>DIAGNÓSTICOS/TERAPÊUTICOS) | SISTEMA CÁRDIO-CIRCULATÓRIO | PROCEDIMENTOS CIRÚRGICOS E INVASIVOS |  |  | HCO | HSO | REF | PAC | 166 |
 
 ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 

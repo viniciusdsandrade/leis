@@ -35,7 +35,13 @@ NÍVEL C: 24.28
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - denominação: Associação Lar São Francisco de Assis na Providência de Deus/ Hospital São Francisco na Providência de Deus</p></td></tr><tr><td><p>II - CNPJ: 53.221.255/0049-95</p></td></tr><tr><td><p>III - CNES: 7065515</p></td></tr><tr><td><p>IV - endereço: Rua Conde de Bonfim, nº 1033, Bairro: Tijuca, Rio de Janeiro/RJ, CEP: 20530-001.</p></td></tr></table>
+I - denominação: Associação Lar São Francisco de Assis na Providência de Deus/ Hospital São Francisco na Providência de Deus
+
+II - CNPJ: 53.221.255/0049-95
+
+III - CNES: 7065515
+
+IV - endereço: Rua Conde de Bonfim, nº 1033, Bairro: Tijuca, Rio de Janeiro/RJ, CEP: 20530-001.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

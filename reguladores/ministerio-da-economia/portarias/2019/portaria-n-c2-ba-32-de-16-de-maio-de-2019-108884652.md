@@ -29,8 +29,34 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32266 - Agência Nacional de Energia Elétrica - ANEEL</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2033</p></td><td><p>Energia Elétrica</p></td><td><p>29.038.789</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 752</p></td><td><p>2033 00NY</p></td><td><p>Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>29.038.789</p></td></tr><tr><td><p>25 752</p></td><td><p>2033 00NY 0001</p></td><td><p>Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>29.038.789</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>374</p></td><td><p>29.038.789</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>29.038.789</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>29.038.789</p></td></tr></table>
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 32266 - Agência Nacional de Energia Elétrica - ANEEL |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2033 | Energia Elétrica | 29.038.789 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 25 752 | 2033 00NY | Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002) |  |  |  |  |  |  | 29.038.789 |
+| 25 752 | 2033 00NY 0001 | Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002) - Nacional |  |  |  |  |  |  | 29.038.789 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 374 | 29.038.789 |
+| TOTAL - FISCAL | 29.038.789 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 29.038.789 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32266 - Agência Nacional de Energia Elétrica - ANEEL</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2033</p></td><td><p>Energia Elétrica</p></td><td><p>29.038.789</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 752</p></td><td><p>2033 00NY</p></td><td><p>Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>29.038.789</p></td></tr><tr><td><p>25 752</p></td><td><p>2033 00NY 0001</p></td><td><p>Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>29.038.789</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>29.038.789</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>29.038.789</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>29.038.789</p></td></tr><tr><td><p></p></td><td></td></tr></table>
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 32266 - Agência Nacional de Energia Elétrica - ANEEL |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2033 | Energia Elétrica | 29.038.789 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 25 752 | 2033 00NY | Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002) |  |  |  |  |  |  | 29.038.789 |
+| 25 752 | 2033 00NY 0001 | Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002) - Nacional |  |  |  |  |  |  | 29.038.789 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 174 | 29.038.789 |
+| TOTAL - FISCAL | 29.038.789 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 29.038.789 |  |  |  |  |  |  |  |  |

@@ -25,15 +25,24 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV - GO:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>5.321.279,65</p></td><td><p>Despesa Corrente</p></td><td><p>5.933.680,89</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>3.768.001,24</p></td><td><p>Despesa de Capital</p></td><td><p>3.155.600,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9.089.280,89</p></td><td><p>TOTAL</p></td><td><p>9.089.280,89</p></td></tr></table>
+| Receita Corrente | 5.321.279,65 | Despesa Corrente | 5.933.680,89 |
+| --- | --- | --- | --- |
+| Receita de Capital | 3.768.001,24 | Despesa de Capital | 3.155.600,00 |
+| TOTAL | 9.089.280,89 | TOTAL | 9.089.280,89 |
 
 II - 1ª Reformulação do CRMV- TO:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.140.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>1.115.000,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>585.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>610.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.725.000,00</p></td><td><p>TOTAL</p></td><td><p>1.725.000,00</p></td></tr></table>
+| Receita Corrente | 1.140.000,00 | Despesa Corrente | 1.115.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 585.000,00 | Despesa de Capital | 610.000,00 |
+| TOTAL | 1.725.000,00 | TOTAL | 1.725.000,00 |
 
 III - 1ª Reformulação do CRMV- PB:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.557.148,23</p></td><td><p>Despesa Corrente</p></td><td><p>1.557.148,23</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>230.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>230.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.787.148,23</p></td><td><p>TOTAL</p></td><td><p>1.787.148,23</p></td></tr></table>
+| Receita Corrente | 1.557.148,23 | Despesa Corrente | 1.557.148,23 |
+| --- | --- | --- | --- |
+| Receita de Capital | 230.000,00 | Despesa de Capital | 230.000,00 |
+| TOTAL | 1.787.148,23 | TOTAL | 1.787.148,23 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

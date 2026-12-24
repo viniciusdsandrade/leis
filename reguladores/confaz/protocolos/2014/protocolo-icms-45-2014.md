@@ -29,7 +29,11 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      % MVA INTERNA     </p>    </td>    <td>     <p>      ALIQ. INTERNA     </p>    </td>    <td>     <p>      % MVA AJUSTADA ORIGEM 7%     </p>    </td>    <td>     <p>      % MVA AJUSTADA ORIGEM 12%     </p>    </td>    <td>     <p>      % MVA AJUSTADA ORIGEM 4%     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      Suportes para camas (somiês), inclusive “Box”     </p>    </td>    <td>     <p>      9404.10.00     </p>    </td>    <td>     <p>      143,06     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      172,34%     </p>    </td>    <td>     <p>      157,70%     </p>    </td>    <td>     <p>      181,13%     </p>    </td>   </tr><tr><td>     <p>      2     </p>    </td>    <td>     <p>      Colchões     </p>    </td>    <td>     <p>      9404.2     </p>    </td>    <td>     <p>      76,87     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      98,18%     </p>    </td>    <td>     <p>      87,52%     </p>    </td>    <td>     <p>      104,57%     </p>    </td>   </tr><tr><td>     <p>      3     </p>    </td>    <td>     <p>      Travesseiros, pillow e protetores de colchões     </p>    </td>    <td>     <p>      9404.90.00     </p>    </td>    <td>     <p>      83,54     </p>    </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      105,65%     </p>    </td>    <td>     <p>      94,60%     </p>    </td>    <td>     <p>      112,29%     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH | % MVA INTERNA | ALIQ. INTERNA | % MVA AJUSTADA ORIGEM 7% | % MVA AJUSTADA ORIGEM 12% | % MVA AJUSTADA ORIGEM 4% |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Suportes para camas (somiês), inclusive “Box” | 9404.10.00 | 143,06 | 17% | 172,34% | 157,70% | 181,13% |
+| 2 | Colchões | 9404.2 | 76,87 | 17% | 98,18% | 87,52% | 104,57% |
+| 3 | Travesseiros, pillow e protetores de colchões | 9404.90.00 | 83,54 | 17% | 105,65% | 94,60% | 112,29% |
 
 .”
 

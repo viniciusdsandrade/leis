@@ -37,4 +37,6 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td></tr><tr><td><p>Prefeitura Municipal de Harmonia/RS</p></td><td><p>246.2.2408/2017</p></td><td><p>Obras de qualificação viária no Município de Harmonia/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro |
+| --- | --- | --- | --- |
+| Prefeitura Municipal de Harmonia/RS | 246.2.2408/2017 | Obras de qualificação viária no Município de Harmonia/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE |

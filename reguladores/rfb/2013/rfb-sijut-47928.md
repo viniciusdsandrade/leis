@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47928/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47928/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47928"
-sha256_texto: "a3aa7aa83cf9e1e04bd7a9c23aabdc7ff38b84eed3c4fc00b7b6e6f0febc8855"
+sha256_texto: "5435be5537174533d34f6c87e092df3814bd6410eeffd4a89259d0dc4eebd761"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 10, de 19 de novembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11077.720590/2013-46 </p>    </td>    <td>    <p>Josiane Pedroso de Bastos </p>    </td>    <td>    <p>004.803.410-01 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720590/2013-46 | Josiane Pedroso de Bastos | 004.803.410-01 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

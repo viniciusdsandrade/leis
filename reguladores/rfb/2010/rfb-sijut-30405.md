@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30405/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30405/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30405"
-sha256_texto: "6171634355614e05abcb366e5e47877b238ff25e24067afad9a242b8c9fa0eda"
+sha256_texto: "52959401795a925236559144d982025dddbe48877705c99dccb1b7f76fce9fa6"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 1562, de 19 de agosto de 2010
@@ -37,4 +37,8 @@ Processos a serem transferidos da DRJ - Recife (PE) para a DRJ - Brasília (DF)
 
 19647.021626/2008-48 19647.021625/2008-01 10480.722536/2009-24 10480.722537/2009-79 19647.021938/2008-51 19647.021939/2008-04 19647.022075/2008-30
 
-<table>    <tbody><tr>     <td>     <p>19647.021626/2008-48     </p>     </td>          <td>       <p>19647.021625/2008-01     </p>     </td>         </tr>    <tr>     <td>     <p>10480.722536/2009-24     </p>     </td>          <td>       <p>10480.722537/2009-79     </p>     </td>         </tr>    <tr>     <td>     <p>19647.021938/2008-51     </p>     </td>          <td>       <p>19647.021939/2008-04     </p>     </td>         </tr>    <tr>     <td>     <p>19647.022075/2008-30     </p>     </td>          <td>       <p> </p>     </td>         </tr>   </tbody></table>
+| 19647.021626/2008-48 | 19647.021625/2008-01 |
+| --- | --- |
+| 10480.722536/2009-24 | 10480.722537/2009-79 |
+| 19647.021938/2008-51 | 19647.021939/2008-04 |
+| 19647.022075/2008-30 |  |

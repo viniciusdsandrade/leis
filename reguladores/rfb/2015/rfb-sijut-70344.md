@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70344/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70344"
-sha256_texto: "5614d6e1c7094f7b35c025ab6a52c5c8cda88fc264e6b5ed296defe4517e46d7"
+sha256_texto: "a4b537cc3c40083273bedb9607f47bb32be2492fece1590a05a9554e4077936a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 110, de 10 de dezembro de 2015
@@ -27,7 +27,19 @@ Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>EMPRESA: STK  				SISTEMAS DO BRASIL LTDA   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ :  				10.842.207/0001-67</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CEI:   				51.215.84560/73</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ENQUADRAMENTO AO  				REIDI: Portaria SPDE/MME nº 342, de 05 de junho de 2012,  				publicada no DOU de 06 de junho de 2012, autorizada pelo Despacho  				SCG/ANEEL Nº 429, de 07 de fevereiro de 2012 (Requerimento  				de Outorga), de titularidade da empresa SÃO DOMINGOS  				ENERGIAS RENOVAVEIS S/A, CNPJ 12.053.825/0001-53 habilitada ao  				REIDI pelo ADE da Delegacia da Receita Federal do Brasil de  				Administração Tributária em São Paulo  				nº 58 de 25 de março de 2013, publicado no DOU de 28  				de março de 2013.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DESCRIÇÃO  				DO PROJETO: EOL  SÃO DOMINGOS   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PRAZO ESTIMADO DE  				EXECUÇÃO: 27/12/2016   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SETOR DE  				INFRAESTRUTURA: Energia</p>  			</td>  		</tr>  	</table>
+EMPRESA: STK SISTEMAS DO BRASIL LTDA
+
+CNPJ : 10.842.207/0001-67
+
+CEI: 51.215.84560/73
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 342, de 05 de junho de 2012, publicada no DOU de 06 de junho de 2012, autorizada pelo Despacho SCG/ANEEL Nº 429, de 07 de fevereiro de 2012 (Requerimento de Outorga), de titularidade da empresa SÃO DOMINGOS ENERGIAS RENOVAVEIS S/A, CNPJ 12.053.825/0001-53 habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil de Administração Tributária em São Paulo nº 58 de 25 de março de 2013, publicado no DOU de 28 de março de 2013.
+
+DESCRIÇÃO DO PROJETO: EOL SÃO DOMINGOS
+
+PRAZO ESTIMADO DE EXECUÇÃO: 27/12/2016
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

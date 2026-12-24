@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59560/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59560/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59560"
-sha256_texto: "1fe1eb96a6c251e598f195eb656a000db5be2325fa487b7a4a686d538e9968e7"
+sha256_texto: "ce793d93462ad9894f61c24da70a0bdd7334d02c3f26c37260843336cc051a49"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 33, de 18 de dezembro de 2014
@@ -27,6 +27,11 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.098.576/0001-57</p>  		</td>  		<td>  			<p>CACHAÇA  			FAZENDA JEREMIAS</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.030.318/0001-27</p>  		</td>  		<td>  			<p>FLOR  			DA MANTIQUEIRA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.086.905/0001-29</p>  		</td>  		<td>  			<p>CANDEEIRO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.086.905/0001-29</p>  		</td>  		<td>  			<p>CANDEEIRO  			OURO (ARMAZENADA EM TONEL DE CARVALHO)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.098.576/0001-57 | CACHAÇA FAZENDA JEREMIAS | De 376ml até 670ml | 2208.40.00-03 | N |
+| 08.030.318/0001-27 | FLOR DA MANTIQUEIRA | Até 180ml | 2208.40.00-03 | G |
+| 17.086.905/0001-29 | CANDEEIRO | De 376ml até 670ml | 2208.40.00-03 | N |
+| 17.086.905/0001-29 | CANDEEIRO OURO (ARMAZENADA EM TONEL DE CARVALHO) | De 376ml até 670ml | 2208.40.00-03 | N |
 
 TARCISIO RABELO DE LIMA

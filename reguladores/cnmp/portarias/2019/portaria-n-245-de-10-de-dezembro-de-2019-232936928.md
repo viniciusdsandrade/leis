@@ -31,4 +31,15 @@ CALENDÁRIO DE SESSÕES
 
 2º SEMESTRE - 2019
 
-<table><tr></tr><tr><td><p>DATA</p></td><td><p>EVENTO</p></td><td><p>INÍCIO</p></td></tr><tr><td><p>11/02/2020</p></td><td><p>1ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>12/02/2020</p></td><td><p>2ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>10/03/2020</p></td><td><p>3ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>24/03/2020</p></td><td><p>4ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>14/04/2020</p></td><td><p>5ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>28/04/2020</p></td><td><p>6ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>12/05/2020</p></td><td><p>7ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>26/05/2020</p></td><td><p>8ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>16/06/2020</p></td><td><p>9ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>30/06/2020</p></td><td><p>10ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr></table>
+| DATA | EVENTO | INÍCIO |
+| --- | --- | --- |
+| 11/02/2020 | 1ª Sessão Ordinária | 9 horas |
+| 12/02/2020 | 2ª Sessão Ordinária | 9 horas |
+| 10/03/2020 | 3ª Sessão Ordinária | 9 horas |
+| 24/03/2020 | 4ª Sessão Ordinária | 9 horas |
+| 14/04/2020 | 5ª Sessão Ordinária | 9 horas |
+| 28/04/2020 | 6ª Sessão Ordinária | 9 horas |
+| 12/05/2020 | 7ª Sessão Ordinária | 9 horas |
+| 26/05/2020 | 8ª Sessão Ordinária | 9 horas |
+| 16/06/2020 | 9ª Sessão Ordinária | 9 horas |
+| 30/06/2020 | 10ª Sessão Ordinária | 9 horas |

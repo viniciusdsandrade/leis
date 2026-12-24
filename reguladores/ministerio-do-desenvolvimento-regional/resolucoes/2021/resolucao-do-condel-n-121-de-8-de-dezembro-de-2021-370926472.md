@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 **Art. 1°** Aprovar a proposta formulada pela Secretaria-Executiva do Colegiado, conforme Parecer CONDEL n. 11, de 25/11/2021 , no que se refere ao calendário anual para a realização das reuniões ordinárias do Comitê para o exercício de 2022, nas datas previstas na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>19/04/2022</p></td>      <td rowspan="1" colspan="1"><p>Terça-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>18/10/2022</p></td>      <td rowspan="1" colspan="1"><p>Terça-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 7º Reunião Ordinária | 19/04/2022 | Terça-Feira | Brasília/DF |
+| 8º Reunião Ordinária | 18/10/2022 | Terça-Feira | Brasília/DF |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

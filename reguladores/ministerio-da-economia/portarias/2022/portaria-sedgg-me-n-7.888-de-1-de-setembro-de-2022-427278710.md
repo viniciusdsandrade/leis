@@ -153,7 +153,11 @@ TERMO DE COMPROMISSO Nº XX/20XX
 
 2\. IDENTIFICAÇÃO DO ÓRGÃO/ENTIDADE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Central do Sipec</p></td>      <td rowspan="1" colspan="1"><p>Secretaria de Gestão e Desempenho de Pessoal - SGP</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão ou entidade aderente ao modelo referencial</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do órgão/entidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretário Executivo ou autoridade equivalente do órgão ou entidade</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Cargo:</p><p>Telefone:</p><p>E-mail:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dirigente de Gestão de Pessoas do órgão ou entidade</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Cargo:</p><p>Telefone:</p><p>E-mail:</p></td>     </tr>    </tbody>   </table>
+| Órgão Central do Sipec | Secretaria de Gestão e Desempenho de Pessoal - SGP |
+| --- | --- |
+| Órgão ou entidade aderente ao modelo referencial | Nome do órgão/entidade |
+| Secretário Executivo ou autoridade equivalente do órgão ou entidade | Nome:<br>Cargo:<br>Telefone:<br>E-mail: |
+| Dirigente de Gestão de Pessoas do órgão ou entidade | Nome:<br>Cargo:<br>Telefone:<br>E-mail: |
 
 3\. ESCOPO:
 
@@ -175,7 +179,12 @@ b) Período a ser dimensionado: mínimo de três e máximo de doze meses.
 
 4.4 Para a transferência do modelo referencial de que trata este Termo de Compromisso, serão:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Área responsável pelo DFT no órgão/entidade:</p></td>      <td rowspan="1" colspan="1"><p>Nome/Sigla:</p><p>Superior hierárquico:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dirigente que vai possuir o perfil gestor de órgão ou entidade no Sisdip:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Cargo:</p><p>Unidade:</p><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multiplicadores:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Cargo:</p><p>Unidade:</p><p>E-mail:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Cargo:</p><p>Unidade:</p><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Cargo:</p><p>Unidade:</p><p>E-mail:</p></td>     </tr>    </tbody>   </table>
+| Área responsável pelo DFT no órgão/entidade: | Nome/Sigla:<br>Superior hierárquico: |
+| --- | --- |
+| Dirigente que vai possuir o perfil gestor de órgão ou entidade no Sisdip: | Nome:<br>Cargo:<br>Unidade:<br>E-mail: |
+| Multiplicadores: | Nome:<br>Cargo:<br>Unidade:<br>E-mail: |
+|  | Nome:<br>Cargo:<br>Unidade:<br>E-mail: |
+|  | Nome:<br>Cargo:<br>Unidade:<br>E-mail: |
 
 5\. O (nome do órgão ou entidade) se compromete a:
 
@@ -199,7 +208,13 @@ VIII - observar os preceitos legais quanto à responsabilidade no tratamento, ar
 
 6.1 Cronograma executivo da institucionalização do modelo referencial do DFT no órgão ou entidade.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>CRONOGRAMA EXECUTIVO - DFT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meses</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades/Etapas</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obs.:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">CRONOGRAMA EXECUTIVO - DFT</td></tr>
+<tr><td>Meses</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Unidades/Etapas</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Obs.:</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Assinaturas
 

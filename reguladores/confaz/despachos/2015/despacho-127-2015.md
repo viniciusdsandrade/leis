@@ -27,26 +27,38 @@ Em 02 de julho de 2015
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Jetro Serviços de Informática Ltda</p> </td> <td> <p>23.455.355/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1272015, nome: TAYLOR CAIXA, versão: 6.0.0, código MD-5: D1087566CC09D8D6D4164FF379BB26F3 *TaylorCaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Jetro Serviços de Informática Ltda | 23.455.355/0001-70 | Laudo de Análise Funcional de PAF-ECF número: POL1272015, nome: TAYLOR CAIXA, versão: 6.0.0, código MD-5: D1087566CC09D8D6D4164FF379BB26F3 \*TaylorCaixa |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>CLEDERSON MAIA FERREIRA 05388174450</p> </td> <td> <p> </p> <p> </p> <p>12.038.409/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0882015, nome: GESPDV, versão: 1.0.0.0, código MD-5:  1DF2020927F19CA614DE5C1178EBF3FA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CLEDERSON MAIA FERREIRA 05388174450 | 12.038.409/0001-86 | Laudo de Análise Funcional PAF-ECF número: FVC0882015, nome: GESPDV, versão: 1.0.0.0, código MD-5: 1DF2020927F19CA614DE5C1178EBF3FA |
 
 3\. Centro Universitário Filadelfia – IFL.
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Virtual Age Soluções em Tecnologia Ltda</p> </td> <td> <p> </p> <p>14.934.661/0001-07</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0162015, nome: STORE AGE, versão: 3.5, código MD-5:</p> <p>17ED8826C31E3E24F14A735A1CA5C5B4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Virtual Age Soluções em Tecnologia Ltda | 14.934.661/0001-07 | Laudo de Análise Funcional de PAF-ECF número: IFL0162015, nome: STORE AGE, versão: 3.5, código MD-5:<br>17ED8826C31E3E24F14A735A1CA5C5B4 |
 
 4\. Pontificia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>JN Moura Informática Ltda</p> </td> <td> <p> </p> <p>64.152.986/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0052015, nome: PDV MOURA , versão: 1.5 , código MD-5: 9f05111fd7726d93c59a92b1ec748074</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JN Moura Informática Ltda | 64.152.986/0001-06 | Laudo de Análise Funcional PAF-ECF número: PSP0052015, nome: PDV MOURA , versão: 1.5 , código MD-5: 9f05111fd7726d93c59a92b1ec748074 |
 
 5\. Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SYNDATA INFORMATICA E AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>08.957.132/0001-18</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFG0052015, nome: SYNDATA PAF, versão: 1.0, código: MD-5: 6bb72b08cea860a24e5dcf5067269b71 *SYNDATAPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SYNDATA INFORMATICA E AUTOMAÇÃO COMERCIAL LTDA | 08.957.132/0001-18 | Laudo de Análise Funcional de PAF-ECF número: UFG0052015, nome: SYNDATA PAF, versão: 1.0, código: MD-5: 6bb72b08cea860a24e5dcf5067269b71 \*SYNDATAPAF |
 
 6\. Universidade Do Oeste Paulista - UNOESTE
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LEANDRO ALVES MIOLLA - ME</p> </td> <td> <p>07.258.579/0001-36</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UTE0012015, nome: WEBWORKSFRENTECAIXA, versão: 3.0, código: MD-5: c540e446ab6d1ec6486aabd5328de49f</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LEANDRO ALVES MIOLLA - ME | 07.258.579/0001-36 | Laudo de Análise Funcional de PAF-ECF número: UTE0012015, nome: WEBWORKSFRENTECAIXA, versão: 3.0, código: MD-5: c540e446ab6d1ec6486aabd5328de49f |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

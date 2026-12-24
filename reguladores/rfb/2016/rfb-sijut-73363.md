@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73363/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73363/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73363"
-sha256_texto: "bbb67f552e9e25796a77296f7f6cb48d553e6889e87b7aa120774985c7450940"
+sha256_texto: "2f5008142c0b7cec14be4904092e66e348a055507f37a09eb984f96a4f3e6462"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 21, de 28 de abril de 2016
@@ -33,4 +33,11 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Parque  			Eólico BOA VISTA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>20.088.432/0001-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.235.56873/74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL BOA VISTA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 298, de 14 de Setembro de 2015, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 15 de Setembro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>12  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | Parque Eólico BOA VISTA LTDA |
+| --- | --- |
+| CNPJ | 20.088.432/0001-03 |
+| CEI (Cadastro Específico do INSS) | 51.235.56873/74 |
+| Projeto | Projeto da Central Geradora Eólica – EOL BOA VISTA. |
+| Nº da Portaria de Aprovação | Portaria Nº 298, de 14 de Setembro de 2015, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 15 de Setembro de 2015. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 12 meses |

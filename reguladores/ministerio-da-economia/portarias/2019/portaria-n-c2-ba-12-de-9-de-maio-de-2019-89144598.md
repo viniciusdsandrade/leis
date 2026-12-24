@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉ
 
 "LVI - Portaria SECINT nº 390, de 6 de maio de 2019, publicada no D.O.U. de 8 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3904.30.00</p></td><td><p>Copolímeros de cloreto de vinila e acetato de vinila</p></td><td><p>2%</p></td><td><p>6.000 toneladas</p></td><td><p>10/05/2019 a 09/05/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3904.30.00 | Copolímeros de cloreto de vinila e acetato de vinila | 2% | 6.000 toneladas | 10/05/2019 a 09/05/2020 |
 
 .......................................................................................
 

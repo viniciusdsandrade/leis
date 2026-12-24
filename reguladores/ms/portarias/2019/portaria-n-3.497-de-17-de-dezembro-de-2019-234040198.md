@@ -59,4 +59,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>TERRA DE AREIA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE - FMS DE TERRA DE AREIA</p></td><td><p>12195568000119007</p></td><td><p>28580010</p></td><td><p>114.976,00</p></td><td><p>114.976,00</p></td><td><p>10301201585810043</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>114.976,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | TERRA DE AREIA | FUNDO MUNICIPAL DE SAUDE - FMS DE TERRA DE AREIA | 12195568000119007 | 28580010 | 114.976,00 | 114.976,00 | 10301201585810043 |
+| TOTAL | 1 PROPOSTAS |  | 114.976,00 |  |  |  |  |

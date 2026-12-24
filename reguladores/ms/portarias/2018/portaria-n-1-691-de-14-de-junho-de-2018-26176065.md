@@ -41,4 +41,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Proponente</p></td><td><p>EMAD 1</p></td><td><p>EMAD 2</p></td><td><p>EMAP</p></td><td><p>VALOR ANUAL EMAD 1</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>Osasco</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td></tr></table>
+| UF | IBGE | Município | Proponente | EMAD 1 | EMAD 2 | EMAP | VALOR ANUAL EMAD 1 | VALOR ANUAL EMAP | VALOR ANUAL TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 353440 | Osasco | Municipal | 1 | 0 | 1 | R$ 600.000,00 | R$ 72.000,00 | R$ 672.000,00 |

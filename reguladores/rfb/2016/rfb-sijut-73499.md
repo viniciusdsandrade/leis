@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73499/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73499/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73499"
-sha256_texto: "feea6c31dbb5ee76067f48ecc2326cc9f8cc0f8ac2eabc69d61fc345d6cbc8fa"
+sha256_texto: "b7832a3583caa73e2e145a86d5a97f26735ee2ef47d608286aca852cc00562b5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 20, de 3 de maio de 2016
@@ -27,7 +27,13 @@ Art. 1~~º~~ Autorizar a inclusão no Registro de Ajudantes de Despachante Aduan
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GILIADE  			FUCHS</p>  		</td>  		<td>  			<p>073.350.319-58</p>  		</td>  		<td>  			<p>10926.720108/2016-18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDUARDO  			FERNANDO PIRAN</p>  		</td>  		<td>  			<p>074.736.029-42</p>  		</td>  		<td>  			<p>10926.720107/2016-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHRISTIAN  			RENAN SEVERICO</p>  		</td>  		<td>  			<p>077.873.529-06</p>  		</td>  		<td>  			<p>10926.720285/2016-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JESSICA  			MARA DOS SANTOS</p>  		</td>  		<td>  			<p>078.225.779-80</p>  		</td>  		<td>  			<p>10926.720289/2016-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TIAGO  			DOS SANTOS KLEIN YBING</p>  		</td>  		<td>  			<p>089.313.579-82</p>  		</td>  		<td>  			<p>10926.720290/2016-07</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| GILIADE FUCHS | 073.350.319-58 | 10926.720108/2016-18 |
+| EDUARDO FERNANDO PIRAN | 074.736.029-42 | 10926.720107/2016-65 |
+| CHRISTIAN RENAN SEVERICO | 077.873.529-06 | 10926.720285/2016-96 |
+| JESSICA MARA DOS SANTOS | 078.225.779-80 | 10926.720289/2016-74 |
+| TIAGO DOS SANTOS KLEIN YBING | 089.313.579-82 | 10926.720290/2016-07 |
 
 Art. 2~~º~~ O Ajudante de Despachante Aduaneiro retromencionado também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior CADADUANA, para fins da sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o art. 9~~º~~, § 1~~º~~ da IN RFB 1.273, de 8 de junho de 2012.
 

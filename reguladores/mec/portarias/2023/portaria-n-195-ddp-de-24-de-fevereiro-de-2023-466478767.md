@@ -29,7 +29,13 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TIAGO CARGNIN GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>9,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>EDSON DE MORAIS MACHADO</p></td>      <td rowspan="1" colspan="1"><p>8,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA BAUZYS</p></td>      <td rowspan="1" colspan="1"><p>8,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LUDMILA LOSADA DA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>8,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>GEISA SILVEIRA DA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | TIAGO CARGNIN GONÇALVES | 9,10 |
+| 2º | EDSON DE MORAIS MACHADO | 8,74 |
+| 3º | FERNANDA BAUZYS | 8,35 |
+| 4º | LUDMILA LOSADA DA FONSECA | 8,28 |
+| 5º | GEISA SILVEIRA DA ROCHA | 8,22 |
 
 Lista de Pessoas com Deficiência:
 

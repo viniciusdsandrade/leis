@@ -239,7 +239,27 @@ Rio de Janeiro, \_\_\_\_, de \_\_\_\_\_\_\_\_\_\_\_\_\_\_ de 20\_\_\_.
 
 RELATÓRIO DE ATIVIDADES DO SERVIDOR EM PROGRAMA DE GESTÃO - MODALIDADE TELETRABALHO
 
-<table><tr></tr><tr><td><p></p><p>Nome do servidor:</p><p></p></td></tr><tr><td><p></p><p>Semana de Trabalho: _____/_____/_____ a _____/_____/_____</p><p></p></td></tr><tr><td><p></p><p>Número de dias úteis no período:</p><p></p></td></tr><tr><td><p></p><p>Número de licenças de importação analisadas no período:</p><p></p></td></tr><tr><td><p></p><p>Número de licenças de importação deferidas:</p><p></p></td></tr><tr><td><p></p><p>Número de licenças de importação devolvidas por necessidade de adequação no período:</p><p></p></td></tr><tr><td><p></p><p>Principais motivos para devolução dos processos para adequação:</p><p></p><p></p></td></tr><tr><td><p></p><p>Número de licenças de importação indeferidas:</p><p></p></td></tr><tr><td><p></p><p>Principais causas que motivaram os indeferimentos:</p><p></p><p></p></td></tr><tr><td><p></p><p>Houve necessidade de contatar o Inmetro para resolver dúvidas que lhe foram encaminhadas por e-mail? Caso positivo, favor elencar as principais causas:</p><p></p><p></p></td></tr><tr><td><p></p><p>Observações adicionais (quando necessário):</p><p></p><p></p></td></tr></table>
+Nome do servidor:
+
+Semana de Trabalho: \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_ a \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_
+
+Número de dias úteis no período:
+
+Número de licenças de importação analisadas no período:
+
+Número de licenças de importação deferidas:
+
+Número de licenças de importação devolvidas por necessidade de adequação no período:
+
+Principais motivos para devolução dos processos para adequação:
+
+Número de licenças de importação indeferidas:
+
+Principais causas que motivaram os indeferimentos:
+
+Houve necessidade de contatar o Inmetro para resolver dúvidas que lhe foram encaminhadas por e-mail? Caso positivo, favor elencar as principais causas:
+
+Observações adicionais (quando necessário):
 
 ## ANEXO IV — RELATÓRIO DE ACOMPANHAMENTO
 
@@ -249,15 +269,17 @@ UNIDADE: DCONF
 
 AVALIAÇÃO DOS SERVIDORES
 
-<table><tr></tr><tr><td><p>Nome do Servidor</p></td><td><p>Metas</p></td><td><p>Resultados</p></td><td><p>Variação de</p><p>Produtividade (%)</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome do Servidor | Metas | Resultados | Variação de<br>Produtividade (%) |
+| --- | --- | --- | --- |
 
 AVALIAÇÃO DA UNIDADE
 
-<table><tr></tr><tr><td><p>Meta</p></td><td><p>Resultado</p></td><td><p>Variação de</p><p>Produtividade (%)</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Meta | Resultado | Variação de<br>Produtividade (%) |
+| --- | --- | --- |
 
 BENEFÍCIOS E GANHOS VERIFICADOS
 
-<table><tr></tr><tr><td><p>Descrição</p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr></table>
+Descrição
 
 Rio de Janeiro, \_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_.
 

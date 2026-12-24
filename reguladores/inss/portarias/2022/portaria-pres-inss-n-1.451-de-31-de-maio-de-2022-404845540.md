@@ -113,7 +113,21 @@ GULHERME GASTALDELLO PINHEIRO SERRANO
 
 PORTARIA PRES/INSS Nº 1.451, DE 31 DE MAIO DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>FORMULÁRIO DE PACTUAÇÃO DE TRABALHO POR META DE PRODUTIVIDADE</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF nº:</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula nº:</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de exercício:</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DETALHAMENTO DO PACTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Período de trabalho presencial (6h):</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de trabalho remoto (1,22 pontos), quando o servidor não for participante da Central de Análise de Benefício - Ceab*:</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela de aferição de produtividade utilizada como referência**:</p><p></p><p>Área vinculada</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade (s) pactuadas (s)***:</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Assinaturas</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>________________________________________</p><p>Profissional</p></td>      <td rowspan="1" colspan="1"><p></p><p>__________________________</p><p>Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">FORMULÁRIO DE PACTUAÇÃO DE TRABALHO POR META DE PRODUTIVIDADE</td></tr>
+<tr><td>Nome completo:</td><td></td></tr>
+<tr><td>CPF nº:</td><td></td></tr>
+<tr><td>Matrícula nº:</td><td></td></tr>
+<tr><td>Unidade de exercício:</td><td></td></tr>
+<tr><td colspan="2">DETALHAMENTO DO PACTO</td></tr>
+<tr><td>Período de trabalho presencial (6h):</td><td></td></tr>
+<tr><td>Período de trabalho remoto (1,22 pontos), quando o servidor não for participante da Central de Análise de Benefício - Ceab*:</td><td></td></tr>
+<tr><td>Tabela de aferição de produtividade utilizada como referência**:<br>Área vinculada</td><td></td></tr>
+<tr><td>Atividade (s) pactuadas (s)***:</td><td></td></tr>
+<tr><td colspan="2">Assinaturas</td></tr>
+<tr><td>________________________________________<br>Profissional</td><td>__________________________<br>Chefia Imediata</td></tr>
+</table>
 
 \*Servidor da Ceab não precisa fazer o trabalho remoto.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51736/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51736/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51736"
-sha256_texto: "918add4ee3aa709aefc4d7fff65956e698b374545cd082ce537ca7edf9ea80bc"
+sha256_texto: "a5cb0e22a8307a1011f4e7997497fab61985e3d63e7d8b038151bcdb7f0f28c9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 9, de 14 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>   <tr>    <td>    <p>Nº REGISTRO (CPF):</p>    </td>    <td>    <p>NOME:</p>    </td>    <td>    <p>Nº PROCESSO:</p>    </td>   </tr>   <tr>    <td>    <p>112.714.496-09</p>    </td>    <td>    <p>RAFAEL JONAS APARECIDO RIBEIRO</p>    </td>    <td>    <p>10660.720121/2014-65</p>    </td>   </tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 112.714.496-09 | RAFAEL JONAS APARECIDO RIBEIRO | 10660.720121/2014-65 |
 
 NEWTON KLEBER DE ABREU JUNIOR
 

@@ -39,4 +39,6 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Petrópolis</p></td>      <td rowspan="1" colspan="1"><p>330390</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.166.437,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| RJ | Petrópolis | 330390 | R$ 1.166.437,00 |

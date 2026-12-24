@@ -41,7 +41,15 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 99 PR 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba / Hospital Santa Casa de Curitiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.613.835/0001-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praça Rui Barbosa, nº 245, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 99 PR 24
+
+I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba / Hospital Santa Casa de Curitiba
+
+II - CNPJ: 76.613.835/0001-89
+
+III - CNES: 0015334
+
+IV - endereço: Praça Rui Barbosa, nº 245, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,23 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 99 PR 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcely Gimenes Bonatto, cardiologista, CRM 29594 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Francisco Diniz Affonso da Costa, cirurgião cardiovascular, CRM 8448 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcelo Martins Baviera, anestesiologista, CRM 28346 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Belize Keiko Arai, anestesiologista, CRM 28065 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marisa Pizzichini, anestesiologista, CRM 10052 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Claudinei Collatusso, cirurgião cardiovascular, CRM 19994 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Daniele de Fatima Fornazari Collatusso, cirurgiã cardiovascular, CRM 24385 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Ruy Fernando Kuenzer Caetano da Silva, cirurgião torácico, CRM 22680 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 99 PR 26
+
+I - responsável técnico: Marcely Gimenes Bonatto, cardiologista, CRM 29594 - PR;
+
+II - membro: Francisco Diniz Affonso da Costa, cirurgião cardiovascular, CRM 8448 - PR;
+
+III - membro: Marcelo Martins Baviera, anestesiologista, CRM 28346 - PR;
+
+IV - membro: Belize Keiko Arai, anestesiologista, CRM 28065 - PR;
+
+V - membro: Marisa Pizzichini, anestesiologista, CRM 10052 - PR;
+
+VI - membro: Claudinei Collatusso, cirurgião cardiovascular, CRM 19994 - PR;
+
+VII - membro: Daniele de Fatima Fornazari Collatusso, cirurgiã cardiovascular, CRM 24385 - PR;
+
+VIII - membro: Ruy Fernando Kuenzer Caetano da Silva, cirurgião torácico, CRM 22680 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

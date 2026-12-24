@@ -39,7 +39,27 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 99 SP 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXVIII - membro: Adriano Marques de Almeida, ortopedista e traumatologista, CRM 100635-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXIX - membro: Marcos de Camargo Leonhardt, ortopedista e traumatologista, CRM 108305-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XL - membro: Mauro Emilio Conforto Gracitelli, ortopedista e traumatologista, CRM 113008-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLI - membro: Nei Botter Montenegro, ortopedista e traumatologista, CRM 57483-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLII - membro: Olavo Pires de Camargo, ortopedista e traumatologista, CRM 27956-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLIII - membro: Pedro Nogueira Giglio, ortopedista e traumatologista, CRM 150881-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLIV - membro: Rafael Barban Sposeto, ortopedista e traumatologista, CRM 116109-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLV - membro: Rafael Trevisan Ortiz, ortopedista e traumatologista, CRM 93934-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLVI - membro: Raphael Martus Marcon, ortopedista e traumatologista, CRM 93936-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XLVII - membro: Riccardo Gomes Gobbi, ortopedista e traumatologista, CRM 108346-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 99 SP 35
+
+XXXVIII - membro: Adriano Marques de Almeida, ortopedista e traumatologista, CRM 100635-SP;
+
+XXXIX - membro: Marcos de Camargo Leonhardt, ortopedista e traumatologista, CRM 108305-SP;
+
+XL - membro: Mauro Emilio Conforto Gracitelli, ortopedista e traumatologista, CRM 113008-SP;
+
+XLI - membro: Nei Botter Montenegro, ortopedista e traumatologista, CRM 57483-SP;
+
+XLII - membro: Olavo Pires de Camargo, ortopedista e traumatologista, CRM 27956-SP;
+
+XLIII - membro: Pedro Nogueira Giglio, ortopedista e traumatologista, CRM 150881-SP;
+
+XLIV - membro: Rafael Barban Sposeto, ortopedista e traumatologista, CRM 116109-SP;
+
+XLV - membro: Rafael Trevisan Ortiz, ortopedista e traumatologista, CRM 93934-SP;
+
+XLVI - membro: Raphael Martus Marcon, ortopedista e traumatologista, CRM 93936-SP;
+
+XLVII - membro: Riccardo Gomes Gobbi, ortopedista e traumatologista, CRM 108346-SP.
 
 **Art. 2º** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 216, de 2 de março de 2023, art. 2°, publicada no Diário Oficial da União nº 44, de 6 de março de 2023, Seção 1, páginas 224 e 225, o membro a seguir:
 
@@ -47,7 +67,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Luciana Frizon, oftalmologista, CRM 31239-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 RS 03
+
+II - membro: Luciana Frizon, oftalmologista, CRM 31239-RS.
 
 **Art. 3º** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 1.554, de 22 de março de 2024, art. 3°, publicada no Diário Oficial da União nº 59, de 26 de março de 2024, Seção 1, páginas 86 a 87, o membro a seguir:
 
@@ -55,7 +77,9 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 24 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Ricardo Gehrke Becker, ortopedista e traumatologista, CRM 28565-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 24 RS 01
+
+V - membro: Ricardo Gehrke Becker, ortopedista e traumatologista, CRM 28565-RS.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

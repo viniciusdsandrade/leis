@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante Anexo da Portaria GM/MS nº 3.768, de 8 de maio de 2024, publicada no Diário Oficial da União nº 89, de 9 de maio de 2024, Seção 1, página 185.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SARANDI</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SARANDI</p></td>      <td rowspan="1" colspan="1"><p>36000610723202400</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>30670002</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900043</p></td>      <td rowspan="1" colspan="1"><p>6773192</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>    </tbody>   </table>
+| **UF** | MUNICÍPIO | ENTIDADE | Nº PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | SARANDI | FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SARANDI | 36000610723202400 | 100.000,00 | 30670002 | 100.000,00 | 1030251182E900043 | 6773192 | 100.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

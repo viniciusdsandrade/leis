@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57073/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57073"
-sha256_texto: "8f03a9b63ce84a23d2d3f1b399127ecee05890672424e7423baff57fafd3a525"
+sha256_texto: "fc7f5ae179f62baaa434ecd3d722d7191822b4df93275948f9ec27dadba95f0b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 169, de 8 de outubro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 2.520 (dois mil quinhentos e vinte) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Tierras Del Ande S/A, localizado em Araoz 2750, Ruta 60, Lujan, Mendoza - Argentina.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto </p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Bonarda</p>  		</td>  		<td>  			<p>Cafetin</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>840</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Cafetin</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Malbec</p>  		</td>  		<td>  			<p>Cafetin</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>1.380</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Bonarda | Cafetin | 750 ml | 2013 | 13,5% | 840 |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Cafetin | 750 ml | 2011 | 13,5% | 300 |
+| Vinho Tinto Seco Fino Malbec | Cafetin | 750 ml | 2012 | 13,5% | 1.380 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

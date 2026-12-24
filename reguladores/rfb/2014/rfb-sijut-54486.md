@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54486/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54486"
-sha256_texto: "810bbce3408bb0f55b0f8cde7f519ca978185772f7cfde38ff1a858b4242cbed"
+sha256_texto: "e20b8e56e93df4ecee2d2a6c0688bf77285a4d5ff98147b2b72813748fb3e5c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 154, de 25 de julho de 2014
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 4.074 (quatro mil e setenta e quatro) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROYAL  			SALUTE21 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 700 ml, 40 GL, idade 21 anos .</p>  		</td>  		<td>  			<p>4.074</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| ROYAL SALUTE21 YEARS | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos . | 4.074 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

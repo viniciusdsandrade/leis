@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Poções</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>273</p></td>      <td rowspan="1" colspan="1"><p>18/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010996/2021-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Divino</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>145</p></td>      <td rowspan="1" colspan="1"><p>24/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011322/2021-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Nova Maringá</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>11/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011316/2021-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Simões</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>009</p></td>      <td rowspan="1" colspan="1"><p>29/01/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010854/2021-84</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Poções | Estiagem - 1.4.1.1.0 | 273 | 18/02/2021 | 59051.010996/2021-41 |
+| MG | Divino | Chuvas Intensas - 1.3.2.1.4 | 145 | 24/02/2021 | 59051.011322/2021-64 |
+| MT | Nova Maringá | Chuvas Intensas - 1.3.2.1.4 | 010 | 11/03/2021 | 59051.011316/2021-15 |
+| PI | Simões | Estiagem - 1.4.1.1.0 | 009 | 29/01/2021 | 59051.010854/2021-84 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -31,8 +31,23 @@ JUSCELINO FILHO
 
 ANEXO IHomologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p><p></p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO SOUSANDRADE DE APOIO AO DESENVOLVIMENTO DA UFMA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 08008001500</p><p>Canal: 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 50416256708</p><p>Canal: 226</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>H. M. M. CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CLUBE DE AÇAILÂNDIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º Lugar | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2º Lugar | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 3º Lugar | FUNDAÇÃO SOUSANDRADE DE APOIO AO DESENVOLVIMENTO DA UFMA | HABILITADA |
+| 4º Lugar<br>(Empate) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 4º Lugar<br>(Empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 08008001500<br>Canal: 232 | HABILITADA |
+| 4º Lugar<br>(Empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 50416256708<br>Canal: 226 | HABILITADA |
+| 7º Lugar<br>(Empate) | H. M. M. CASTRO &amp; CIA LTDA. | HABILITADA |
+| 7º Lugar<br>(Empate) | AURORA FM LTDA. | HABILITADA |
+| 7º Lugar<br>(Empate) | RÁDIO CURIMÃ LTDA. | DESISTENTE |
+|  | RÁDIO CLUBE DE AÇAILÂNDIA LTDA. | INABILITADA |
 
 ANEXO II Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 117/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.010583/2020-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e AURORA FM LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de retransmissão de rádio na Amazônia Legal</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 117/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.010583/2020-16 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e AURORA FM LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de retransmissão de rádio na Amazônia Legal |

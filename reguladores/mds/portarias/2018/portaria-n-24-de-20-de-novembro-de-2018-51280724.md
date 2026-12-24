@@ -39,4 +39,84 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Quantidade mensal de vagas aceitas</p></td><td><p>Data preenchimento gestão</p></td></tr><tr><td><p>1</p></td><td><p>AM</p></td><td><p>Careiro</p></td><td><p>150</p></td><td><p>10/10/2018</p></td></tr><tr><td><p>2</p></td><td><p>AM</p></td><td><p>Careiro da Várzea</p></td><td><p>50</p></td><td><p>26/10/2018</p></td></tr><tr><td><p>3</p></td><td><p>RR</p></td><td><p>Caracaraí</p></td><td><p>100</p></td><td><p>18/10/2018</p></td></tr><tr><td><p>4</p></td><td><p>PA</p></td><td><p>Conceição do Araguaia</p></td><td><p>50</p></td><td><p>29/10/2018</p></td></tr><tr><td><p>5</p></td><td><p>PA</p></td><td><p>Rondon do Pará</p></td><td><p>150</p></td><td><p>08/10/2018</p></td></tr><tr><td><p>6</p></td><td><p>MA</p></td><td><p>Anapurus</p></td><td><p>100</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>7</p></td><td><p>MA</p></td><td><p>Balsas</p></td><td><p>200</p></td><td><p>10/10/2018</p></td></tr><tr><td><p>8</p></td><td><p>MA</p></td><td><p>Caxias</p></td><td><p>600</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>9</p></td><td><p>MA</p></td><td><p>Centro Novo do Maranhão</p></td><td><p>100</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>10</p></td><td><p>MA</p></td><td><p>Codó</p></td><td><p>500</p></td><td><p>10/10/2018</p></td></tr><tr><td><p>11</p></td><td><p>MA</p></td><td><p>Colinas</p></td><td><p>300</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>12</p></td><td><p>MA</p></td><td><p>Coroatá</p></td><td><p>200</p></td><td><p>24/10/2018</p></td></tr><tr><td><p>13</p></td><td><p>MA</p></td><td><p>Grajaú</p></td><td><p>200</p></td><td><p>25/10/2018</p></td></tr><tr><td><p>14</p></td><td><p>MA</p></td><td><p>Imperatriz</p></td><td><p>500</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>15</p></td><td><p>MA</p></td><td><p>Maranhãozinho</p></td><td><p>100</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>16</p></td><td><p>MA</p></td><td><p>São Francisco do Brejão</p></td><td><p>100</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>17</p></td><td><p>MA</p></td><td><p>Timon</p></td><td><p>500</p></td><td><p>16/10/2018</p></td></tr><tr><td><p>18</p></td><td><p>PI</p></td><td><p>Corrente</p></td><td><p>150</p></td><td><p>16/10/2018</p></td></tr><tr><td><p>19</p></td><td><p>PI</p></td><td><p>Demerval Lobão</p></td><td><p>100</p></td><td><p>31/10/2018</p></td></tr><tr><td><p>20</p></td><td><p>PI</p></td><td><p>Isaías Coelho</p></td><td><p>100</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>21</p></td><td><p>PI</p></td><td><p>Oeiras</p></td><td><p>150</p></td><td><p>05/10/2018</p></td></tr><tr><td><p>22</p></td><td><p>PI</p></td><td><p>Parnaíba</p></td><td><p>700</p></td><td><p>09/10/2018</p></td></tr><tr><td><p>23</p></td><td><p>PI</p></td><td><p>Pedro II</p></td><td><p>150</p></td><td><p>18/10/2018</p></td></tr><tr><td><p>24</p></td><td><p>PI</p></td><td><p>Piracuruca</p></td><td><p>150</p></td><td><p>25/10/2018</p></td></tr><tr><td><p>25</p></td><td><p>PI</p></td><td><p>São Raimundo Nonato</p></td><td><p>150</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>26</p></td><td><p>PI</p></td><td><p>Valença do Piauí</p></td><td><p>150</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>27</p></td><td><p>CE</p></td><td><p>Acaraú</p></td><td><p>200</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>28</p></td><td><p>CE</p></td><td><p>Barbalha</p></td><td><p>200</p></td><td><p>25/10/2018</p></td></tr><tr><td><p>29</p></td><td><p>CE</p></td><td><p>Baturité</p></td><td><p>150</p></td><td><p>09/10/2018</p></td></tr><tr><td><p>30</p></td><td><p>CE</p></td><td><p>Cariré</p></td><td><p>100</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>31</p></td><td><p>CE</p></td><td><p>Caririaçu</p></td><td><p>150</p></td><td><p>09/10/2018</p></td></tr><tr><td><p>32</p></td><td><p>CE</p></td><td><p>Coreaú</p></td><td><p>150</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>33</p></td><td><p>CE</p></td><td><p>Graça</p></td><td><p>100</p></td><td><p>15/10/2018</p></td></tr><tr><td><p>34</p></td><td><p>CE</p></td><td><p>Granja</p></td><td><p>200</p></td><td><p>10/10/2018</p></td></tr><tr><td><p>35</p></td><td><p>CE</p></td><td><p>Hidrolândia</p></td><td><p>100</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>36</p></td><td><p>CE</p></td><td><p>Ipueiras</p></td><td><p>150</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>37</p></td><td><p>CE</p></td><td><p>Irauçuba</p></td><td><p>150</p></td><td><p>30/10/2018</p></td></tr><tr><td><p>38</p></td><td><p>CE</p></td><td><p>Itarema</p></td><td><p>150</p></td><td><p>04/10/2018</p></td></tr><tr><td><p>39</p></td><td><p>CE</p></td><td><p>Jaguaribe</p></td><td><p>150</p></td><td><p>11/10/2018</p></td></tr><tr><td><p>40</p></td><td><p>CE</p></td><td><p>Lavras da Mangabeira</p></td><td><p>100</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>41</p></td><td><p>CE</p></td><td><p>Marco</p></td><td><p>150</p></td><td><p>08/10/2018</p></td></tr><tr><td><p>42</p></td><td><p>CE</p></td><td><p>Mauriti</p></td><td><p>150</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>43</p></td><td><p>CE</p></td><td><p>Meruoca</p></td><td><p>100</p></td><td><p>19/10/2018</p></td></tr><tr><td><p>44</p></td><td><p>CE</p></td><td><p>Morrinhos</p></td><td><p>150</p></td><td><p>04/10/2018</p></td></tr><tr><td><p>45</p></td><td><p>CE</p></td><td><p>Orós</p></td><td><p>150</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>46</p></td><td><p>CE</p></td><td><p>Pedra Branca</p></td><td><p>150</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>47</p></td><td><p>CE</p></td><td><p>Redenção</p></td><td><p>150</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>48</p></td><td><p>CE</p></td><td><p>São Benedito</p></td><td><p>150</p></td><td><p>09/10/2018</p></td></tr><tr><td><p>49</p></td><td><p>CE</p></td><td><p>São Gonçalo do Amarante</p></td><td><p>150</p></td><td><p>10/10/2018</p></td></tr><tr><td><p>50</p></td><td><p>CE</p></td><td><p>Umirim</p></td><td><p>100</p></td><td><p>31/10/2018</p></td></tr><tr><td><p>51</p></td><td><p>CE</p></td><td><p>Uruoca</p></td><td><p>100</p></td><td><p>04/10/2018</p></td></tr><tr><td><p>52</p></td><td><p>RN</p></td><td><p>Currais Novos</p></td><td><p>150</p></td><td><p>30/10/2018</p></td></tr><tr><td><p>53</p></td><td><p>RN</p></td><td><p>Touros</p></td><td><p>150</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>54</p></td><td><p>PB</p></td><td><p>Patos</p></td><td><p>400</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>55</p></td><td><p>PB</p></td><td><p>Pombal</p></td><td><p>150</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>56</p></td><td><p>PE</p></td><td><p>Cabrobó</p></td><td><p>150</p></td><td><p>25/10/2018</p></td></tr><tr><td><p>57</p></td><td><p>PE</p></td><td><p>Carpina</p></td><td><p>200</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>58</p></td><td><p>PE</p></td><td><p>Casinhas</p></td><td><p>100</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>59</p></td><td><p>PE</p></td><td><p>Correntes</p></td><td><p>100</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>60</p></td><td><p>PE</p></td><td><p>Cupira</p></td><td><p>150</p></td><td><p>11/10/2018</p></td></tr><tr><td><p>61</p></td><td><p>PE</p></td><td><p>Paulista</p></td><td><p>400</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>62</p></td><td><p>PE</p></td><td><p>Pesqueira</p></td><td><p>200</p></td><td><p>30/10/2018</p></td></tr><tr><td><p>63</p></td><td><p>AL</p></td><td><p>Campo Alegre</p></td><td><p>200</p></td><td><p>02/10/2018</p></td></tr><tr><td><p>64</p></td><td><p>AL</p></td><td><p>Porto Real do Colégio</p></td><td><p>100</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>65</p></td><td><p>AL</p></td><td><p>São Miguel Dos Campos</p></td><td><p>100</p></td><td><p>30/10/2018</p></td></tr><tr><td><p>66</p></td><td><p>AL</p></td><td><p>Teotônio Vilela</p></td><td><p>150</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>67</p></td><td><p>SE</p></td><td><p>Itabaiana</p></td><td><p>200</p></td><td><p>05/10/2018</p></td></tr><tr><td><p>68</p></td><td><p>SE</p></td><td><p>Tobias Barreto</p></td><td><p>150</p></td><td><p>11/10/2018</p></td></tr><tr><td><p>69</p></td><td><p>BA</p></td><td><p>Baixa Grande</p></td><td><p>50</p></td><td><p>04/10/2018</p></td></tr><tr><td><p>70</p></td><td><p>BA</p></td><td><p>Iguaí</p></td><td><p>150</p></td><td><p>11/10/2018</p></td></tr><tr><td><p>71</p></td><td><p>BA</p></td><td><p>Ipiaú</p></td><td><p>50</p></td><td><p>29/10/2018</p></td></tr><tr><td><p>72</p></td><td><p>BA</p></td><td><p>Jaguaquara</p></td><td><p>200</p></td><td><p>01/10/2018</p></td></tr><tr><td><p>73</p></td><td><p>BA</p></td><td><p>Medeiros Neto</p></td><td><p>50</p></td><td><p>04/10/2018</p></td></tr><tr><td><p>74</p></td><td><p>BA</p></td><td><p>Riacho de Santana</p></td><td><p>150</p></td><td><p>24/10/2018</p></td></tr><tr><td><p>75</p></td><td><p>BA</p></td><td><p>Wenceslau Guimarães</p></td><td><p>50</p></td><td><p>03/10/2018</p></td></tr><tr><td><p>76</p></td><td><p>MG</p></td><td><p>Teófilo Otoni</p></td><td><p>200</p></td><td><p>16/10/2018</p></td></tr><tr><td><p>77</p></td><td><p>RJ</p></td><td><p>São Fidélis</p></td><td><p>100</p></td><td><p>16/10/2018</p></td></tr><tr><td><p>78</p></td><td><p>SP</p></td><td><p>Taquarituba</p></td><td><p>100</p></td><td><p>23/10/2018</p></td></tr><tr><td><p>79</p></td><td><p>MT</p></td><td><p>Cuiabá</p></td><td><p>1400</p></td><td><p>25/10/2018</p></td></tr></table>
+| Nº | UF | Município | Quantidade mensal de vagas aceitas | Data preenchimento gestão |
+| --- | --- | --- | --- | --- |
+| 1 | AM | Careiro | 150 | 10/10/2018 |
+| 2 | AM | Careiro da Várzea | 50 | 26/10/2018 |
+| 3 | RR | Caracaraí | 100 | 18/10/2018 |
+| 4 | PA | Conceição do Araguaia | 50 | 29/10/2018 |
+| 5 | PA | Rondon do Pará | 150 | 08/10/2018 |
+| 6 | MA | Anapurus | 100 | 01/10/2018 |
+| 7 | MA | Balsas | 200 | 10/10/2018 |
+| 8 | MA | Caxias | 600 | 23/10/2018 |
+| 9 | MA | Centro Novo do Maranhão | 100 | 01/10/2018 |
+| 10 | MA | Codó | 500 | 10/10/2018 |
+| 11 | MA | Colinas | 300 | 03/10/2018 |
+| 12 | MA | Coroatá | 200 | 24/10/2018 |
+| 13 | MA | Grajaú | 200 | 25/10/2018 |
+| 14 | MA | Imperatriz | 500 | 23/10/2018 |
+| 15 | MA | Maranhãozinho | 100 | 02/10/2018 |
+| 16 | MA | São Francisco do Brejão | 100 | 01/10/2018 |
+| 17 | MA | Timon | 500 | 16/10/2018 |
+| 18 | PI | Corrente | 150 | 16/10/2018 |
+| 19 | PI | Demerval Lobão | 100 | 31/10/2018 |
+| 20 | PI | Isaías Coelho | 100 | 01/10/2018 |
+| 21 | PI | Oeiras | 150 | 05/10/2018 |
+| 22 | PI | Parnaíba | 700 | 09/10/2018 |
+| 23 | PI | Pedro II | 150 | 18/10/2018 |
+| 24 | PI | Piracuruca | 150 | 25/10/2018 |
+| 25 | PI | São Raimundo Nonato | 150 | 02/10/2018 |
+| 26 | PI | Valença do Piauí | 150 | 01/10/2018 |
+| 27 | CE | Acaraú | 200 | 01/10/2018 |
+| 28 | CE | Barbalha | 200 | 25/10/2018 |
+| 29 | CE | Baturité | 150 | 09/10/2018 |
+| 30 | CE | Cariré | 100 | 02/10/2018 |
+| 31 | CE | Caririaçu | 150 | 09/10/2018 |
+| 32 | CE | Coreaú | 150 | 01/10/2018 |
+| 33 | CE | Graça | 100 | 15/10/2018 |
+| 34 | CE | Granja | 200 | 10/10/2018 |
+| 35 | CE | Hidrolândia | 100 | 03/10/2018 |
+| 36 | CE | Ipueiras | 150 | 03/10/2018 |
+| 37 | CE | Irauçuba | 150 | 30/10/2018 |
+| 38 | CE | Itarema | 150 | 04/10/2018 |
+| 39 | CE | Jaguaribe | 150 | 11/10/2018 |
+| 40 | CE | Lavras da Mangabeira | 100 | 02/10/2018 |
+| 41 | CE | Marco | 150 | 08/10/2018 |
+| 42 | CE | Mauriti | 150 | 03/10/2018 |
+| 43 | CE | Meruoca | 100 | 19/10/2018 |
+| 44 | CE | Morrinhos | 150 | 04/10/2018 |
+| 45 | CE | Orós | 150 | 03/10/2018 |
+| 46 | CE | Pedra Branca | 150 | 23/10/2018 |
+| 47 | CE | Redenção | 150 | 02/10/2018 |
+| 48 | CE | São Benedito | 150 | 09/10/2018 |
+| 49 | CE | São Gonçalo do Amarante | 150 | 10/10/2018 |
+| 50 | CE | Umirim | 100 | 31/10/2018 |
+| 51 | CE | Uruoca | 100 | 04/10/2018 |
+| 52 | RN | Currais Novos | 150 | 30/10/2018 |
+| 53 | RN | Touros | 150 | 23/10/2018 |
+| 54 | PB | Patos | 400 | 02/10/2018 |
+| 55 | PB | Pombal | 150 | 02/10/2018 |
+| 56 | PE | Cabrobó | 150 | 25/10/2018 |
+| 57 | PE | Carpina | 200 | 01/10/2018 |
+| 58 | PE | Casinhas | 100 | 01/10/2018 |
+| 59 | PE | Correntes | 100 | 23/10/2018 |
+| 60 | PE | Cupira | 150 | 11/10/2018 |
+| 61 | PE | Paulista | 400 | 23/10/2018 |
+| 62 | PE | Pesqueira | 200 | 30/10/2018 |
+| 63 | AL | Campo Alegre | 200 | 02/10/2018 |
+| 64 | AL | Porto Real do Colégio | 100 | 03/10/2018 |
+| 65 | AL | São Miguel Dos Campos | 100 | 30/10/2018 |
+| 66 | AL | Teotônio Vilela | 150 | 01/10/2018 |
+| 67 | SE | Itabaiana | 200 | 05/10/2018 |
+| 68 | SE | Tobias Barreto | 150 | 11/10/2018 |
+| 69 | BA | Baixa Grande | 50 | 04/10/2018 |
+| 70 | BA | Iguaí | 150 | 11/10/2018 |
+| 71 | BA | Ipiaú | 50 | 29/10/2018 |
+| 72 | BA | Jaguaquara | 200 | 01/10/2018 |
+| 73 | BA | Medeiros Neto | 50 | 04/10/2018 |
+| 74 | BA | Riacho de Santana | 150 | 24/10/2018 |
+| 75 | BA | Wenceslau Guimarães | 50 | 03/10/2018 |
+| 76 | MG | Teófilo Otoni | 200 | 16/10/2018 |
+| 77 | RJ | São Fidélis | 100 | 16/10/2018 |
+| 78 | SP | Taquarituba | 100 | 23/10/2018 |
+| 79 | MT | Cuiabá | 1400 | 25/10/2018 |

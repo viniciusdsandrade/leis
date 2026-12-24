@@ -47,4 +47,6 @@ BENS PRINCIPAIS QUE PODERÃO SER SUBMETIDOS AO REPETRO
 
 (Anexo I da Instrução Normativa RFB nº 1.415, de 4 de dezembro de 2013.)
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Bem principal</p></td></tr><tr><td><p>1</p></td><td><p>Máquinas, aparelhos, instrumentos e equipamentos, cujo valor aduaneiro unitário seja superior a US$ 25.000,00 (vinte e cinco mil dólares dos Estados Unidos da América), destinados a atividades de exploração, avaliação, desenvolvimento e produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos.</p></td></tr></table>
+| Item | Bem principal |
+| --- | --- |
+| 1 | Máquinas, aparelhos, instrumentos e equipamentos, cujo valor aduaneiro unitário seja superior a US$ 25.000,00 (vinte e cinco mil dólares dos Estados Unidos da América), destinados a atividades de exploração, avaliação, desenvolvimento e produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos. |

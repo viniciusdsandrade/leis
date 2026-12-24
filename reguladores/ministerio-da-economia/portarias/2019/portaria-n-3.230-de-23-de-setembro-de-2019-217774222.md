@@ -31,8 +31,44 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>500.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>500.000.000</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>500.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>143</p></td><td><p>500.000.000</p></td></tr><tr><td><p>0906</p></td><td><p>Operações Especiais: Serviço da Dívida Externa (Juros e Amortizações)</p></td><td><p>250.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 844</p></td><td><p>0906 0425</p></td><td><p>Serviços da Dívida Pública Federal Externa</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>250.000.000</p></td></tr><tr><td><p>28 844</p></td><td><p>0906 0425 0001</p></td><td><p>Serviços da Dívida Pública Federal Externa - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>250.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>143</p></td><td><p>250.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>750.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>750.000.000</p></td></tr></table>
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 500.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 500.000.000 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 500.000.000 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 143 | 500.000.000 |
+| 0906 | Operações Especiais: Serviço da Dívida Externa (Juros e Amortizações) | 250.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 844 | 0906 0425 | Serviços da Dívida Pública Federal Externa |  |  |  |  |  |  | 250.000.000 |
+| 28 844 | 0906 0425 0001 | Serviços da Dívida Pública Federal Externa - Nacional |  |  |  |  |  |  | 250.000.000 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 143 | 250.000.000 |
+| TOTAL - FISCAL | 750.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 750.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0907</p></td><td><p>Operações Especiais: Refinanciamento da Dívida Interna</p></td><td><p>500.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 841</p></td><td><p>0907 0365</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>500.000.000</p></td></tr><tr><td><p>28 841</p></td><td><p>0907 0365 0001</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>500.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>143</p></td><td><p>500.000.000</p></td></tr><tr><td><p>0908</p></td><td><p>Operações Especiais: Refinanciamento da Dívida Externa</p></td><td><p>250.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 842</p></td><td><p>0908 0243</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Externa</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>250.000.000</p></td></tr><tr><td><p>28 842</p></td><td><p>0908 0243 0001</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Externa - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>250.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>143</p></td><td><p>250.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>750.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>750.000.000</p></td></tr></table>
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0907 | Operações Especiais: Refinanciamento da Dívida Interna | 500.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 841 | 0907 0365 | Refinanciamento da Dívida Pública Mobiliária Federal Interna |  |  |  |  |  |  | 500.000.000 |
+| 28 841 | 0907 0365 0001 | Refinanciamento da Dívida Pública Mobiliária Federal Interna - Nacional |  |  |  |  |  |  | 500.000.000 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 143 | 500.000.000 |
+| 0908 | Operações Especiais: Refinanciamento da Dívida Externa | 250.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 842 | 0908 0243 | Refinanciamento da Dívida Pública Mobiliária Federal Externa |  |  |  |  |  |  | 250.000.000 |
+| 28 842 | 0908 0243 0001 | Refinanciamento da Dívida Pública Mobiliária Federal Externa - Nacional |  |  |  |  |  |  | 250.000.000 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 143 | 250.000.000 |
+| TOTAL - FISCAL | 750.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 750.000.000 |  |  |  |  |  |  |  |  |

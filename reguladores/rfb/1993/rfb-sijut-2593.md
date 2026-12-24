@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2593/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2593/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2593"
-sha256_texto: "a6054fcce48bc58eabfa82dfb6532cb82221530449833be0dcac322c1b8c5063"
+sha256_texto: "65f38bf8db51a5f1138cdc036fa8f5f5ef98d3cb6cdf3654981097c626b152fa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 104, de 27 de julho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 28 de julho de 1993:
 
 DIA Cr$ 28/07/93 41.236,42
 
-<table>        <tbody>          <tr>            <td>                        DIA              Cr$                              28/07/93         41.236,42            </td>          </tr>        </tbody>      </table>
+DIA Cr$ 28/07/93 41.236,42
 
 SÁLVIO MEDEIROS COSTA

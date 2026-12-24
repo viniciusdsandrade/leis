@@ -39,9 +39,13 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Albert Wilson Santos Machado Silva, oftalmologista, CRM 52.883328 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 RJ 04
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 RJ 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Albert Wilson Santos Machado Silva, oftalmologista, CRM 52.883328 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Albert Wilson Santos Machado Silva, oftalmologista, CRM 52.883328 - RJ.
+
+Nº do SNT: 1 11 24 RJ 05
+
+I - responsável técnico: Albert Wilson Santos Machado Silva, oftalmologista, CRM 52.883328 - RJ.
 
 **Art. 2º** As autorizações concedidas por meio desta Portaria - para equipes especializadas de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos § 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

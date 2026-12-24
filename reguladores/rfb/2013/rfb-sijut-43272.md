@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43272/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43272/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43272"
-sha256_texto: "d30e9f9eba1c56c6143b3ab33c6056bdafb495e8d33643b70ed20ad84c19671c"
+sha256_texto: "89251155be86c268dae2401800536b75b6b107126ba6a5f34aa7ea43eeaa0ba8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 94, de 24 de junho de 2013
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 37, de 25 de março de 2013, publicado no Diário Oficial da União Nº 58, do dia 26 de março de 2013, Seção 1, página 19, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE DE CAIXAS </p>    <p> </p>    </td>    <td>    <p>QUANTIDADE DE  UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>Gentleman    Jac G6 </p>    </td>    <td>    <p>932 </p>    </td>    <td>    <p>5.592 </p>    </td>    <td>    <p>Uísque ,    origem USA, em caixas de 6 garrafas de 1000 ml, graduação alcoólica de 40 GL.</p>    </td>   </tr>   <tr>    <td>    <p>JD    Single Barrel </p>    </td>    <td>    <p>50 </p>    </td>    <td>    <p>300 </p>    </td>    <td>    <p>Uísque    origem USA, em caixas de 6 garrafas de 750 ml, graduação alcoólica de 47 GL. </p>    </td>   </tr>   <tr>    <td>    <p>Jack    Daniel's Single Barrel </p>    </td>    <td>    <p>720 </p>    </td>    <td>    <p>4.320 </p>    </td>    <td>    <p>Uísque    origem USA, em caixas de 6 garrafas de 750 ml, graduação alcoólica de 47 GL. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE DE CAIXAS | QUANTIDADE DE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Gentleman Jac G6 | 932 | 5.592 | Uísque , origem USA, em caixas de 6 garrafas de 1000 ml, graduação alcoólica de 40 GL. |
+| JD Single Barrel | 50 | 300 | Uísque origem USA, em caixas de 6 garrafas de 750 ml, graduação alcoólica de 47 GL. |
+| Jack Daniel's Single Barrel | 720 | 4.320 | Uísque origem USA, em caixas de 6 garrafas de 750 ml, graduação alcoólica de 47 GL. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

@@ -39,7 +39,11 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Professor Edgard Santos - Universidade Federal da Bahia</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 15.180.714/0002-87</p><p>CNES: 0003816</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Professor Edgard Santos - Universidade Federal da Bahia</td><td>CNPJ: 15.180.714/0002-87<br>CNES: 0003816</td></tr>
+</table>
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -47,7 +51,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Professor Edgard Santos - Universidade Federal da Bahia</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 15.180.714/0002-87</p><p>CNES: 0003816</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunogenética e Transplante de Órgãos do Hospital Universitário Professor Edgard Santos - Universidade Federal da Bahia</td><td>CNPJ: 15.180.714/0002-87<br>CNES: 0003816</td></tr>
+</table>
 
 **Art. 3º** A renovação de autorização e o recadastramento concedido por meio desta Portaria terão validade de um ano, renováveis por períodos iguais e sucessivos.
 

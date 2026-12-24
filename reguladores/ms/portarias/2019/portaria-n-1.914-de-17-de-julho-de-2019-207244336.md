@@ -47,8 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td></tr><tr><td><p>317020</p></td><td><p>MG</p></td><td><p>Uberlândia</p></td><td><p>HOSPITAL E MATERNIDADE MUNICIPAL DR. ODELMO LEÃO CARNEIRO</p></td><td><p>6601804</p></td><td><p>MUNICIPAL</p></td><td><p>28.01 - CUIDADOS INTERMEDIÁRIOS (UCI)</p></td><td><p>10</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 317020 | MG | Uberlândia | HOSPITAL E MATERNIDADE MUNICIPAL DR. ODELMO LEÃO CARNEIRO | 6601804 | MUNICIPAL | 28.01 - CUIDADOS INTERMEDIÁRIOS (UCI) | 10 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>317020</p></td><td><p>MG</p></td><td><p>Uberlândia</p></td><td><p>HOSPITAL E MATERNIDADE MUNICIPAL DR. ODELMO LEÃO CARNEIRO</p></td><td><p>6601804</p></td><td><p>MUNICIPAL</p></td><td><p>14.197</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCA)</p></td><td><p>5</p></td><td><p>246.375, 00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 317020 | MG | Uberlândia | HOSPITAL E MATERNIDADE MUNICIPAL DR. ODELMO LEÃO CARNEIRO | 6601804 | MUNICIPAL | 14.197 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCA) | 5 | 246.375, 00 |

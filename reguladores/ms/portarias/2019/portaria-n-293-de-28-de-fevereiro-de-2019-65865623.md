@@ -31,7 +31,12 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Ficam desabilitados, como Laboratórios de Exames Citopatológicos do Colo do Útero, Tipo I, com a exclusão do código de habilitação 32.02, os estabelecimentos a seguir descritos:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>LABORATÓRIO</p></td></tr><tr><td><p>AL</p></td><td><p>Atalaia</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>6680046</p></td><td><p>BIOMED</p></td></tr><tr><td><p>AL</p></td><td><p>Coruripe</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>3551423</p></td><td><p>CEDLIM</p></td></tr><tr><td><p>AL</p></td><td><p>União dos Palmares</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>2006030</p></td><td><p>MARIA DAS GRAÇAS LOPES FERREIRA</p></td></tr><tr><td><p>AL</p></td><td><p>Viçosa</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>3955052</p></td><td><p>LAB MUNICIPAL DE VIÇOSA</p></td></tr></table>
+| UF | MUNICÍPIO | GESTÃO | TIPO DE HABILITAÇÃO | CNES | LABORATÓRIO |
+| --- | --- | --- | --- | --- | --- |
+| AL | Atalaia | Municipal | I | 6680046 | BIOMED |
+| AL | Coruripe | Municipal | I | 3551423 | CEDLIM |
+| AL | União dos Palmares | Municipal | I | 2006030 | MARIA DAS GRAÇAS LOPES FERREIRA |
+| AL | Viçosa | Municipal | I | 3955052 | LAB MUNICIPAL DE VIÇOSA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

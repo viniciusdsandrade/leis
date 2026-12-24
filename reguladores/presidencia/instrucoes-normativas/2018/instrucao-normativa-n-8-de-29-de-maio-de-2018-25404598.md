@@ -57,7 +57,23 @@ Nota 11: Nas assinaturas PAdES-ICP-Brasil o único atributo não-assinado permit
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do</strong></p><p><strong>atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Carimbo do tempo de assinatura</p><p><em>(signature time stamp)</em></p></td><td><p><strong>id-aa-signatureTimeStampToken</strong></p></td><td><p></p><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>SignatureTimeStamp</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Referências completas aos certificados</p><p><em>(complete certificate references)</em></p></td><td><p><strong>id-aa-ets-certificateRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>Complete CertificateRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Referências completas à revogação</p><p><em>(complete revogation references</em></p></td><td><p><strong>id-aa-ets-revocationRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p></p><p>O</p></td></tr><tr><td></td><td><p>CompleteRevocationRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Carimbo do tempo das referências</p><p>(ti<em>me-stamped certificate crls references)</em></p></td><td><p><strong>id-aa-ets-escTimeStamp</strong></p></td><td><p></p><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>SigAndRefsTimesStamp</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores dos Certificados</p><p><em>(certificate values)</em></p></td><td><p><strong>id-aa-ets-certValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CertificateValues</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores de revogação</p><p><em>(revocation values)</em></p></td><td><p><strong>id-aa-ets-revocationValues</strong></p></td><td><p></p><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>RevocationValues</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Carimbo do tempo de arquivamento</p><p><em>(archive time-stamp)</em></p></td><td><p><strong>id-aa-ets-archiveTimestampV2</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td></tr><tr><td></td><td><p>ArchiveTimeStamp</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do**<br>**atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Carimbo do tempo de assinatura<br>*(signature time stamp)* | **id-aa-signatureTimeStampToken** | P | O | O | O | P |
+|  | SignatureTimeStamp |  |  |  |  |  |
+| Referências completas aos certificados<br>*(complete certificate references)* | **id-aa-ets-certificateRefs** | P | P | O | O | O |
+|  | Complete CertificateRefs |  |  |  |  |  |
+| Referências completas à revogação<br>*(complete revogation references* | **id-aa-ets-revocationRefs** | P | P | O | O | O |
+|  | CompleteRevocationRefs |  |  |  |  |  |
+| Carimbo do tempo das referências<br>(ti*me-stamped certificate crls references)* | **id-aa-ets-escTimeStamp** | P | P | O | O | P |
+|  | SigAndRefsTimesStamp |  |  |  |  |  |
+| Valores dos Certificados<br>*(certificate values)* | **id-aa-ets-certValues** | P | P | P | O | O |
+|  | CertificateValues |  |  |  |  |  |
+| Valores de revogação<br>*(revocation values)* | **id-aa-ets-revocationValues** | P | P | P | O | O |
+|  | RevocationValues |  |  |  |  |  |
+| Carimbo do tempo de arquivamento<br>*(archive time-stamp)* | **id-aa-ets-archiveTimestampV2** | P | P | P | P | O |
+|  | ArchiveTimeStamp |  |  |  |  |  |
 
 *Tabela A.3: Presença de atributos não-assinados no SignerInfo do signatário*
 
@@ -67,7 +83,14 @@ Nota 11: Nas assinaturas PAdES-ICP-Brasil o único atributo não-assinado permit
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do</strong></p><p><strong>atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Resumo criptográfico da mensagem</p><p><em>(message digest)</em></p></td><td><p><strong>id-messageDigest</strong></p></td><td><p></p><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p></p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Certificado do signatário vl</p><p><em>(ESS signing certificate)</em></p></td><td><p><strong>id-aa-signingCertificate</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>SigningCertificate</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Identificador da política de assinatura</p><p><em>(signature policy identifier)</em></p></td><td><p><strong>id-aa-ets-sigPolicyId</strong></p></td><td><p>ND</p></td><td><p>ND</p></td><td><p>ND</p></td><td><p>ND</p></td><td><p>ND</p></td></tr><tr><td></td><td><p>SignaturePolicyIdentifier</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do**<br>**atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Resumo criptográfico da mensagem<br>*(message digest)* | **id-messageDigest** | O | O | O | O | O |
+| Certificado do signatário vl<br>*(ESS signing certificate)* | **id-aa-signingCertificate** | O | O | O | O | O |
+|  | SigningCertificate |  |  |  |  |  |
+| Identificador da política de assinatura<br>*(signature policy identifier)* | **id-aa-ets-sigPolicyId** | ND | ND | ND | ND | ND |
+|  | SignaturePolicyIdentifier |  |  |  |  |  |
 
 *Tabela A.4: Presença de atributos assinados no SignerInfo de "contra assinatura"*
 
@@ -77,7 +100,20 @@ Nota: Contra-assinaturas não devem receber o atributo de identificação da pol
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo/ Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>CT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Carimbo do tempo de assinatura</p><p>(<em>signature time stamp</em>)</p></td><td><p><strong>id-aa-signatureTimeStampToken</strong></p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>SignatureTimeStamp</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Referências completas aos certificados</p><p>(<em>complete certificate references</em>)</p></td><td><p><strong>id-aa-ets-certificateRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CompleteCertificateRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p><em>Referências completas à revogação</em></p><p><em>(complete revogation references)</em></p></td><td><p><strong>id-aa-ets-revocationRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CompleteRevocationRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Carimbo do tempo das referências</p><p>(<em>time-stamped certificate crls references</em>)</p></td><td><p><strong>id-aa-ets-escTimeStamp</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>SigAndRefsTimesStamp</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores dos certificados</p><p>(<em>certificate values</em>)</p></td><td><p><strong>id-aa-ets-certValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CertificateValues</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores de revogação</p><p>(<em>revocation values</em>)</p></td><td><p><strong>id-aa-ets-revocationValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O</p></td><td><p>O</p></td></tr></table>
+| **Nome do atributo/ Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **CT** | **RV** | **RC** | **RA** |
+| Carimbo do tempo de assinatura<br>(*signature time stamp*) | **id-aa-signatureTimeStampToken** | P | O | O | O | P |
+|  | SignatureTimeStamp |  |  |  |  |  |
+| Referências completas aos certificados<br>(*complete certificate references*) | **id-aa-ets-certificateRefs** | P | P | O | O | O |
+|  | CompleteCertificateRefs |  |  |  |  |  |
+| *Referências completas à revogação*<br>*(complete revogation references)* | **id-aa-ets-revocationRefs** | P | P | O | O | O |
+|  | CompleteRevocationRefs |  |  |  |  |  |
+| Carimbo do tempo das referências<br>(*time-stamped certificate crls references*) | **id-aa-ets-escTimeStamp** | P | P | O | O | P |
+|  | SigAndRefsTimesStamp |  |  |  |  |  |
+| Valores dos certificados<br>(*certificate values*) | **id-aa-ets-certValues** | P | P | P | O | O |
+|  | CertificateValues |  |  |  |  |  |
+| Valores de revogação<br>(*revocation values*) | **id-aa-ets-revocationValues** | P | P | P | O | O |
 
 *Tabela A.5: Presença de atributos não-assinados do SignerInfo de "contra assinatura" (NR)*
 
@@ -85,7 +121,13 @@ Nota: Contra-assinaturas não devem receber o atributo de identificação da pol
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Tipo de conteúdo</p><p>(<em>content type</em>)</p></td><td><p><strong>id-contentType</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Resumo criptográfico da mensagem (<em>message digest</em>)</p></td><td><p><strong>id-messageDigest</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Certificado do signatário</p><p>(<em>ESS signing certificate</em>)</p></td><td><p><strong>Id-aa-signingCertificate 1, 3</strong></p><p><strong>id-aa-signingCertificateV2 2, 3</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>SigningCertificate</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Tipo de conteúdo<br>(*content type*) | **id-contentType** | O | O | O | O | O |
+| Resumo criptográfico da mensagem (*message digest*) | **id-messageDigest** | O | O | O | O | O |
+| Certificado do signatário<br>(*ESS signing certificate*) | **Id-aa-signingCertificate 1, 3**<br>**id-aa-signingCertificateV2 2, 3** | O | O | O | O | O |
+|  | SigningCertificate |  |  |  |  |  |
 
 *Tabela A.6:Presença de atributos assinados no TimeStampToken de "carimbo do tempo de conteúdo"*
 
@@ -99,7 +141,17 @@ Nota: Contra-assinaturas não devem receber o atributo de identificação da pol
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Referências completas aos certificados</p><p>(<em>complete certificate references</em>)</p></td><td><p><strong>id-aa-ets-certificateRefs</strong></p></td><td><p>R</p></td><td><p>R</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CompleteCertificateRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Referências completas à revogação</p><p><em>(complete revogation references)</em></p></td><td><p><strong>id-aa-ets-revocationRefs</strong></p></td><td><p>R</p></td><td><p>R</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CompleteRevocationRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores dos certificados</p><p>(<em>certificate values</em>)</p></td><td><p><strong>id-aa-ets-certValues</strong></p></td><td><p>R</p></td><td><p>R</p></td><td><p>R</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>CertificateValues</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores de revogação</p><p>(<em>revocation values</em>)</p></td><td><p><strong>id-aa-ets-revocationValues</strong></p></td><td><p>R</p></td><td><p>R</p></td><td><p>R</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>RevocationValues</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Referências completas aos certificados<br>(*complete certificate references*) | **id-aa-ets-certificateRefs** | R | R | O | O | O |
+|  | CompleteCertificateRefs |  |  |  |  |  |
+| Referências completas à revogação<br>*(complete revogation references)* | **id-aa-ets-revocationRefs** | R | R | O | O | O |
+|  | CompleteRevocationRefs |  |  |  |  |  |
+| Valores dos certificados<br>(*certificate values*) | **id-aa-ets-certValues** | R | R | R | O | O |
+|  | CertificateValues |  |  |  |  |  |
+| Valores de revogação<br>(*revocation values*) | **id-aa-ets-revocationValues** | R | R | R | O | O |
+|  | RevocationValues |  |  |  |  |  |
 
 *Tabela A.7: Presença de atributos não-assinados no TimeStampToken de "carimbo do tempo de conteúdo"*
 
@@ -109,7 +161,13 @@ Nota: Como o atributo "carimbo do tempo de conteúdo" é assinado, antes da assi
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Tipo de conteúdo</p><p>(<em>content type</em>)</p></td><td><p><strong>id-contentType</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Resumo criptográfico da mensagem (<em>message digest</em>)</p></td><td><p><strong>id-messageDigest</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Certificado do signatário</p><p>(<em>ESS signing certificate</em>)</p></td><td><p><strong>Id-aa-signingCertificate 1,3</strong></p><p><strong>id-aa-signingCertificateV2 2,3</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>SigningCertificate</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Tipo de conteúdo<br>(*content type*) | **id-contentType** | O | O | O | O | O |
+| Resumo criptográfico da mensagem (*message digest*) | **id-messageDigest** | O | O | O | O | O |
+| Certificado do signatário<br>(*ESS signing certificate*) | **Id-aa-signingCertificate 1,3**<br>**id-aa-signingCertificateV2 2,3** | O | O | O | O | O |
+|  | SigningCertificate |  |  |  |  |  |
 
 Tabela*A.8: resença de atributos assinados no SignerInfo do TimeStampToken de "carimbo do tempo de assinatura"*
 
@@ -123,7 +181,17 @@ Tabela*A.8: resença de atributos assinados no SignerInfo do TimeStampToken de "
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Referências completas aos certificados</p><p>(<em>complete certificate references</em>)</p></td><td><p><strong>id-aa-ets-certificateRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>CompleteCertificateRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Referências completas à revogação</p><p><em>(complete revogation references)</em></p></td><td><p><strong>id-aa-ets-revocationRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>CompleteRevocationRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores dos certificados</p><p>(<em>certificate values</em>)</p></td><td><p><strong>id-aa-ets-certValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>CertificateValues</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores de revogação</p><p>(<em>revocation values</em>)</p></td><td><p><strong>id-aa-ets-revocationValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>RevocationValues</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Referências completas aos certificados<br>(*complete certificate references*) | **id-aa-ets-certificateRefs** | P | P | O¹ | O¹ | O¹ |
+|  | CompleteCertificateRefs |  |  |  |  |  |
+| Referências completas à revogação<br>*(complete revogation references)* | **id-aa-ets-revocationRefs** | P | P | O¹ | O¹ | O¹ |
+|  | CompleteRevocationRefs |  |  |  |  |  |
+| Valores dos certificados<br>(*certificate values*) | **id-aa-ets-certValues** | P | P | P | O¹ | O¹ |
+|  | CertificateValues |  |  |  |  |  |
+| Valores de revogação<br>(*revocation values*) | **id-aa-ets-revocationValues** | P | P | P | O¹ | O¹ |
+|  | RevocationValues |  |  |  |  |  |
 
 *Tabela A.9: Presença de atributos não-assinados no SignerInfo do TimeStampToken de "carimbo do tempo de assinatura."*
 
@@ -133,7 +201,13 @@ Nota 1: A inclusão ou atualização destas propriedades é obrigatória no mome
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td><p>Tipo de conteúdo</p><p>(<em>content type</em>)</p></td><td><p><strong>id-contentType</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Resumo criptográfico da mensagem</p><p>(<em>message digest</em>)</p></td><td><p><strong>id-messageDigest</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Certificado do signatário</p><p>(<em>ESS signing certificate</em>)</p></td><td><p><strong>Id-aa-signingCertificate 1,3</strong></p><p><strong>id-aa-signingCertificateV2 2,3</strong></p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>SigningCertificate</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** | **RB** | **RT** | **RV** | **RC** | **RA** |
+| Tipo de conteúdo<br>(*content type*) | **id-contentType** | O | O | O | O | O |
+| Resumo criptográfico da mensagem<br>(*message digest*) | **id-messageDigest** | O | O | O | O | O |
+| Certificado do signatário<br>(*ESS signing certificate*) | **Id-aa-signingCertificate 1,3**<br>**id-aa-signingCertificateV2 2,3** | O | O | O | O | O |
+|  | SigningCertificate |  |  |  |  |  |
 
 Tab*ela A.10: Presença de atributos assinados no SignerInfo do TimeStampToken de "carimbo do tempo das referências"*
 
@@ -147,7 +221,17 @@ Tab*ela A.10: Presença de atributos assinados no SignerInfo do TimeStampToken d
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Perfil AD</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td></td></tr><tr><td><p>Referências completas aos certificados</p><p>(<em>complete certificate references</em>)</p></td><td><p><strong>id-aa-ets-certificateRefs</strong></p></td><td><p><strong>RB</strong></p></td><td><p><strong>RT</strong></p></td><td><p><strong>RV</strong></p></td><td><p><strong>RC</strong></p></td><td><p><strong>RA</strong></p></td></tr><tr><td></td><td><p>CompleteCertificateRefs</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td><p>Referências completas à revogação</p><p><em>(complete revogation references)</em></p></td><td><p><strong>id-aa-ets-revocationRefs</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>CompleteRevocationRefs</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores dos certificados</p><p>(<em>certificate values</em>)</p></td><td><p><strong>id-aa-ets-certValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>CertificateValues</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Valores de revogação</p><p>(<em>revocation values</em>)</p></td><td><p><strong>id-aa-ets-revocationValues</strong></p></td><td><p>P</p></td><td><p>P</p></td><td><p>P</p></td><td><p>O¹</p></td><td><p>O¹</p></td></tr><tr><td></td><td><p>RevocationValues</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Perfil AD** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Propriedade** |  |  |  |  |  |
+| Referências completas aos certificados<br>(*complete certificate references*) | **id-aa-ets-certificateRefs** | **RB** | **RT** | **RV** | **RC** | **RA** |
+|  | CompleteCertificateRefs | P | P | O¹ | O¹ | O¹ |
+| Referências completas à revogação<br>*(complete revogation references)* | **id-aa-ets-revocationRefs** | P | P | O¹ | O¹ | O¹ |
+|  | CompleteRevocationRefs |  |  |  |  |  |
+| Valores dos certificados<br>(*certificate values*) | **id-aa-ets-certValues** | P | P | P | O¹ | O¹ |
+|  | CertificateValues |  |  |  |  |  |
+| Valores de revogação<br>(*revocation values*) | **id-aa-ets-revocationValues** | P | P | P | O¹ | O¹ |
+|  | RevocationValues |  |  |  |  |  |
 
 Tabel*a A.11: Presença de atributos não-assinados no SignerInfo do TimeStampToken de "carimbo do tempo das referências"*
 
@@ -157,7 +241,13 @@ Nota 1: A inclusão ou atualização destas propriedades é obrigatória no mome
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Carimbo</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>Anterior</strong></p></td><td><p><strong>Corrente</strong></p></td></tr><tr><td><p>Tipo de conteúdo</p><p>(<em>content type</em>)</p></td><td><p><strong>id-contentType</strong></p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Resumo criptográfico da mensagem</p><p>(<em>message digest</em>)</p></td><td><p><strong>id-messageDigest</strong></p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Certificado do signatário</p><p>(<em>ESS signing certificate</em>)</p></td><td><p><strong>Id-aa-signingCertificate 1,3</strong></p><p><strong>id-aa-signingCertificateV2 2,3</strong></p></td><td><p>O</p></td><td><p>O</p></td></tr><tr><td></td><td><p>SigningCertificate</p></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Carimbo** |  |
+| --- | --- | --- | --- |
+|  | **Propriedade** | **Anterior** | **Corrente** |
+| Tipo de conteúdo<br>(*content type*) | **id-contentType** | O | O |
+| Resumo criptográfico da mensagem<br>(*message digest*) | **id-messageDigest** | O | O |
+| Certificado do signatário<br>(*ESS signing certificate*) | **Id-aa-signingCertificate 1,3**<br>**id-aa-signingCertificateV2 2,3** | O | O |
+|  | SigningCertificate |  |  |
 
 Tabela A.*12: resença de atributos assinados no SignerInfo do TimeStampToken de "carimbo do tempo de arquivamento"*
 
@@ -171,7 +261,17 @@ Tabela A.*12: resença de atributos assinados no SignerInfo do TimeStampToken de
 
 "
 
-<table><tr></tr><tr><td><p><strong>Nome do atributo / Propriedade</strong></p></td><td><p><strong>Identificação do atributo</strong></p></td><td><p><strong>Carimbo</strong></p></td></tr><tr><td></td><td><p><strong>Propriedade</strong></p></td><td><p><strong>Anterior</strong></p></td><td><p><strong>Corrente</strong></p></td></tr><tr><td><p>Referências completas aos certificados</p><p>(<em>complete certificate references</em>)</p></td><td><p><strong>id-aa-ets-certificateRefs</strong></p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>CompleteCertificateRefs</p></td><td></td><td></td></tr><tr><td><p>Referências completas à revogação</p><p><em>(complete revogation references)</em></p></td><td><p><strong>id-aa-ets-revocationRefs</strong></p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>CompleteRevocationRefs</p></td><td></td><td></td></tr><tr><td><p>Valores dos certificados</p><p>(<em>certificate values</em>)</p></td><td><p><strong>id-aa-ets-certValues</strong></p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>CertificateValues</p></td><td></td><td></td></tr><tr><td><p>Valores de revogação</p><p>(<em>revocation values</em>)</p></td><td><p><strong>id-aa-ets-revocationValues</strong></p></td><td><p>O</p></td><td><p>P</p></td></tr><tr><td></td><td><p>RevocationValues</p></td><td></td><td></td></tr></table>
+| **Nome do atributo / Propriedade** | **Identificação do atributo** | **Carimbo** |  |
+| --- | --- | --- | --- |
+|  | **Propriedade** | **Anterior** | **Corrente** |
+| Referências completas aos certificados<br>(*complete certificate references*) | **id-aa-ets-certificateRefs** | O | P |
+|  | CompleteCertificateRefs |  |  |
+| Referências completas à revogação<br>*(complete revogation references)* | **id-aa-ets-revocationRefs** | O | P |
+|  | CompleteRevocationRefs |  |  |
+| Valores dos certificados<br>(*certificate values*) | **id-aa-ets-certValues** | O | P |
+|  | CertificateValues |  |  |
+| Valores de revogação<br>(*revocation values*) | **id-aa-ets-revocationValues** | O | P |
+|  | RevocationValues |  |  |
 
 Tabela A*.13: Presença de atributos não-assinados no SignerInfo do TimeStampToken de "carimbo do tempo de arquivamento"" (NR)*
 

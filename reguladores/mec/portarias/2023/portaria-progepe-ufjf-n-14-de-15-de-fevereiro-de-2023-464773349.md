@@ -27,7 +27,7 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 62: Departamento Materno Infantil - Processo nº 23071.940056/2022-84 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 2 - Edital nº 02/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +35,9 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 2.1.1 - Seleção nº 02: Departamento de Odontologia - Processo nº 23071.945636/2022-68 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ZAYNA ALZIRA FONSECA GODINHO</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ZAYNA ALZIRA FONSECA GODINHO | 6,00 |
 
 3 - Edital nº 03/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +45,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 3.1.1 - Seleção nº 03: Departamento de Fundamentos, Teorias e Contextos - Processo nº 23071.942491/2022-43 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANDREZA PATRICIA ALMEIDA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>TALITA SOUZA MAGNOLO</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ANDREZA PATRICIA ALMEIDA DOS SANTOS | 7,94 |
+| 2º | TALITA SOUZA MAGNOLO | 7,60 |
 
 4 - Edital nº 07/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +56,9 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 4.1.1 - Seleção nº 06: Departamento de Ciência da Computação - Processo nº 23071.947216/2022-16 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE GASPARETTO LUGÃO</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PEDRO HENRIQUE GASPARETTO LUGÃO | 8,47 |
 
 5 - Edital nº 11/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +66,9 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 5.1.1 - Seleção nº 10: Departamento de Medicina - Processo nº 23071.946256/2022-41 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SARAH SILVA FERRAZ</p></td>      <td rowspan="1" colspan="1"><p>8,24</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | SARAH SILVA FERRAZ | 8,24 |
 
 6 - Edital nº 12/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -67,7 +76,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 6.1.1 - Seleção nº 11: Departamento de Enfermagem Aplicada - Processo nº 23071.900378/2023-71 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA RODRIGUES BRAZ</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>THAIS VIDAL DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PATRICIA RODRIGUES BRAZ | 8,88 |
+| 2º | THAIS VIDAL DE OLIVEIRA | 8,87 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

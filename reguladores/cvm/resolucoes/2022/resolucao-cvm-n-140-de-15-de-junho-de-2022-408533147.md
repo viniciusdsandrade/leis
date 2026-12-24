@@ -39,7 +39,12 @@ Adoção Inicial dos Pronunciamentos Técnicos CPC 15 a 41
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTRODUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>7 - 12</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO | IN1 - IN15 |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 6 |
+| PROCEDIMENTOS | 7 - 12 |
 
 Introdução
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56135"
-sha256_texto: "92e9722c2f7bdd6f596b855d71aff4b31d712f883123fe026a7c7b921fc79d56"
+sha256_texto: "c203ecbeadb171a8060810896c69e6a93413e66146050a4d4a8a52576ad894e0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BSB nº 96, de 11 de setembro de 2014
@@ -43,4 +43,30 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação de CNPJ e CPF das pessoas jurídicas e físicas excluídas:
 
-<table>  		<col>  		<tr>  			<td>  				<p>00.483.974/0001-73</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.846.584/0001-10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.689.995/0001-02</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.109.175/0001-67</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.703.858/0001-48</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.845.035/0001-57</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.189.780/0001-58</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.624.962/0001-00</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>37.130.697/0001-25</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>37.173.598/0001-20</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>41.760.703/0001-03</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>72.632.458/0001-74</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>022.776.117-00</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>035.262.196-64</p>  			</td>  		</tr>  	</table>
+00.483.974/0001-73
+
+00.846.584/0001-10
+
+01.689.995/0001-02
+
+02.109.175/0001-67
+
+02.703.858/0001-48
+
+02.845.035/0001-57
+
+03.189.780/0001-58
+
+03.624.962/0001-00
+
+37.130.697/0001-25
+
+37.173.598/0001-20
+
+41.760.703/0001-03
+
+72.632.458/0001-74
+
+022.776.117-00
+
+035.262.196-64

@@ -33,7 +33,19 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.024.620,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.024.620,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>1.014.620,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>1.014.620,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>412.320,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>580.800,00</p></td></tr><tr><td><p>6.3.1.3.02.06</p></td><td><p>DESPESA COM LOCOMOÇAO</p></td><td><p>21.500,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>DEMAIS DESPESAS CORRENTES</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>1.024.620,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.024.620,00 |
+| 6.3.1 | DESPESAS CORRENTES | 1.024.620,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.014.620,00 |
+| 6.3.1.3.02 | SERVIÇOS | 1.014.620,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 412.320,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 580.800,00 |
+| 6.3.1.3.02.06 | DESPESA COM LOCOMOÇAO | 21.500,00 |
+| 6.3.1.9 | OUTRAS DESPESAS CORRENTES | 10.000,00 |
+| 6.3.1.9.01 | OUTRAS DESPESAS CORRENTES | 10.000,00 |
+| 6.3.1.9.01.01 | DEMAIS DESPESAS CORRENTES | 10.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 1.024.620,00 |  |
 
 Folha 2 Portaria CFC N.º 265, de 18 de junho de 2018
 
@@ -41,7 +53,22 @@ Folha 2 Portaria CFC N.º 265, de 18 de junho de 2018
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.024.620,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.024.620,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>991.120,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>4.700,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>4.700,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>986.420,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>986.420,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>33.240,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>33.240,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>33.240,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>260,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>260,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>TRIBUTOS</p></td><td><p>260,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>1.024.620,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.024.620,00 |
+| 6.3.1 | DESPESAS CORRENTES | 1.024.620,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 991.120,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 4.700,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 4.700,00 |
+| 6.3.1.3.02 | SERVIÇOS | 986.420,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 986.420,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 33.240,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 33.240,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 33.240,00 |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUTIVAS | 260,00 |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS | 260,00 |
+| 6.3.1.6.01.01 | TRIBUTOS | 260,00 |
+| TOTAL DAS ANULAÇÕES | 1.024.620,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

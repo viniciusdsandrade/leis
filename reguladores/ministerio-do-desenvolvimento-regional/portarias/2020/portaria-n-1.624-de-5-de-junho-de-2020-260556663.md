@@ -21,7 +21,18 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Casa Nova</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>683</p></td><td><p>27/04/2020</p></td><td><p>59051.008933/2020-44</p></td></tr><tr><td><p>BA</p></td><td><p>Simões Filho</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>322</p></td><td><p>04/05/2020</p></td><td><p>59051.008979/2020-63</p></td></tr><tr><td><p>MA</p></td><td><p>Brejo</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>12</p></td><td><p>21/04/2020</p></td><td><p>59051.008763/2020-06</p></td></tr><tr><td><p>MG</p></td><td><p>Jequitinhonha</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>042</p></td><td><p>20/05/2020</p></td><td><p>59051.008926/2020-42</p></td></tr><tr><td><p>PE</p></td><td><p>Caruaru</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>043</p></td><td><p>26/04/2020</p></td><td><p>59051.008971/2020-05</p></td></tr><tr><td><p>RS</p></td><td><p>Estação</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1854</p></td><td><p>21/05/2020</p></td><td><p>59051.009034/2020-69</p></td></tr><tr><td><p>RS</p></td><td><p>Mostardas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>8358</p></td><td><p>27/04/2020</p></td><td><p>59051.008871/2020-71</p></td></tr><tr><td><p>RS</p></td><td><p>Nova Araçá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.192</p></td><td><p>19/05/2020</p></td><td><p>59051.008983/2020-21</p></td></tr><tr><td><p>RS</p></td><td><p>Paverama</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.005</p></td><td><p>01/04/2020</p></td><td><p>59051.009037/2020-01</p></td></tr><tr><td><p>SC</p></td><td><p>Bandeirante</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>026</p></td><td><p>03/04/2020</p></td><td><p>59051.009033/2020-14</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Casa Nova | Estiagem - 1.4.1.1.0 | 683 | 27/04/2020 | 59051.008933/2020-44 |
+| BA | Simões Filho | Chuvas Intensas - 1.3.2.1.4 | 322 | 04/05/2020 | 59051.008979/2020-63 |
+| MA | Brejo | Enxurradas - 1.2.2.0.0 | 12 | 21/04/2020 | 59051.008763/2020-06 |
+| MG | Jequitinhonha | Seca - 1.4.1.2.0 | 042 | 20/05/2020 | 59051.008926/2020-42 |
+| PE | Caruaru | Chuvas Intensas - 1.3.2.1.4 | 043 | 26/04/2020 | 59051.008971/2020-05 |
+| RS | Estação | Estiagem - 1.4.1.1.0 | 1854 | 21/05/2020 | 59051.009034/2020-69 |
+| RS | Mostardas | Estiagem - 1.4.1.1.0 | 8358 | 27/04/2020 | 59051.008871/2020-71 |
+| RS | Nova Araçá | Estiagem - 1.4.1.1.0 | 3.192 | 19/05/2020 | 59051.008983/2020-21 |
+| RS | Paverama | Estiagem - 1.4.1.1.0 | 1.005 | 01/04/2020 | 59051.009037/2020-01 |
+| SC | Bandeirante | Estiagem - 1.4.1.1.0 | 026 | 03/04/2020 | 59051.009033/2020-14 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

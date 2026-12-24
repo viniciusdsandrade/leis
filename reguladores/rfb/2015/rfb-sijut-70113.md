@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70113/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70113/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70113"
-sha256_texto: "b406964b14c361f70f4bef43a240fca3f8fb1da284d4d892a1fbff3a076fdd51"
+sha256_texto: "bec0b6893285abef57c08dcc5a2c8257afaa8ff3a1c38dfd4352b5e8434f3172"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 166, de 2 de dezembro de 2015
@@ -27,6 +27,8 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CHIVAS  				REGAL 12 YEARS</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>  			</td>  			<td>  				<p>34.560</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 34.560 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

@@ -21,6 +21,8 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 PRORROGAR por 01 (um) ano, a validade do Processo Seletivo Simplificado para contratação de professor substituto, objeto do Edital nº 003, de 06/01/2023, publicado no D.O.U. em 06/01/2023, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Homologação nº</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IEAA</p></td>      <td rowspan="1" colspan="1"><p>Letras (Língua Portuguesa)</p></td>      <td rowspan="1" colspan="1"><p>Portaria GR Nº 515, DE 10/03/2023; Publicada no DOU em 14/03/2023.</p></td>      <td rowspan="1" colspan="1"><p>15/03/2024</p></td>      <td rowspan="1" colspan="1"><p>15/03/2025</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área de Conhecimento | Portaria de Homologação nº | Prazo de validade (inicial) | Prazo de validade (final) |
+| --- | --- | --- | --- | --- |
+| IEAA | Letras (Língua Portuguesa) | Portaria GR Nº 515, DE 10/03/2023; Publicada no DOU em 14/03/2023. | 15/03/2024 | 15/03/2025 |
 
 SYLVIO MÁRIO PUGA FERREIRA

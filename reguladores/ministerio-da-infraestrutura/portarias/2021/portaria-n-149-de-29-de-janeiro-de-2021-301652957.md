@@ -33,6 +33,58 @@ DIOGO PILONI E SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Tabela Coordenadas*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vértice</p></td>      <td rowspan="1" colspan="1"><p>Latitude</p></td>      <td rowspan="1" colspan="1"><p>Longitude</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>-22,90195</p></td>      <td rowspan="1" colspan="1"><p>-43,82328</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>-22,90201</p></td>      <td rowspan="1" colspan="1"><p>-43,8233</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>-22,90209</p></td>      <td rowspan="1" colspan="1"><p>-43,82298</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>-22,90215</p></td>      <td rowspan="1" colspan="1"><p>-43,82285</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>-22,90217</p></td>      <td rowspan="1" colspan="1"><p>-43,82283</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>-22,90223</p></td>      <td rowspan="1" colspan="1"><p>-43,8228</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>-22,90250</p></td>      <td rowspan="1" colspan="1"><p>-43,82282</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>-22,90270</p></td>      <td rowspan="1" colspan="1"><p>-43,82278</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>-22,90286</p></td>      <td rowspan="1" colspan="1"><p>-43,82272</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>-22,90289</p></td>      <td rowspan="1" colspan="1"><p>-43,82269</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>-22,90302</p></td>      <td rowspan="1" colspan="1"><p>-43,8226</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>-22,90313</p></td>      <td rowspan="1" colspan="1"><p>-43,8224</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>-22,90320</p></td>      <td rowspan="1" colspan="1"><p>-43,8222</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>-22,90328</p></td>      <td rowspan="1" colspan="1"><p>-43,82207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>-22,90340</p></td>      <td rowspan="1" colspan="1"><p>-43,82199</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>-22,90932</p></td>      <td rowspan="1" colspan="1"><p>-43,82106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>-22,90939</p></td>      <td rowspan="1" colspan="1"><p>-43,82111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>-22,90944</p></td>      <td rowspan="1" colspan="1"><p>-43,82116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>-22,90946</p></td>      <td rowspan="1" colspan="1"><p>-43,82122</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>-22,90946</p></td>      <td rowspan="1" colspan="1"><p>-43,82126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>-22,90925</p></td>      <td rowspan="1" colspan="1"><p>-43,8214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>-22,90906</p></td>      <td rowspan="1" colspan="1"><p>-43,82145</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>-22,90878</p></td>      <td rowspan="1" colspan="1"><p>-43,82145</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>-22,90853</p></td>      <td rowspan="1" colspan="1"><p>-43,82147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>-22,90847</p></td>      <td rowspan="1" colspan="1"><p>-43,8215</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>-22,90836</p></td>      <td rowspan="1" colspan="1"><p>-43,82155</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>-22,90822</p></td>      <td rowspan="1" colspan="1"><p>-43,82164</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>-22,90804</p></td>      <td rowspan="1" colspan="1"><p>-43,82174</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>-22,90783</p></td>      <td rowspan="1" colspan="1"><p>-43,82192</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>-22,90764</p></td>      <td rowspan="1" colspan="1"><p>-43,82225</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>-22,90752</p></td>      <td rowspan="1" colspan="1"><p>-43,82242</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>-22,90739</p></td>      <td rowspan="1" colspan="1"><p>-43,82256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>-22,90720</p></td>      <td rowspan="1" colspan="1"><p>-43,82269</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>-22,90703</p></td>      <td rowspan="1" colspan="1"><p>-43,8228</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>-22,90647</p></td>      <td rowspan="1" colspan="1"><p>-43,82311</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>-22,90437</p></td>      <td rowspan="1" colspan="1"><p>-43,8243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>-22,90416</p></td>      <td rowspan="1" colspan="1"><p>-43,8244</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>-22,90327</p></td>      <td rowspan="1" colspan="1"><p>-43,82346</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>-22,90264</p></td>      <td rowspan="1" colspan="1"><p>-43,82412</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>-22,90325</p></td>      <td rowspan="1" colspan="1"><p>-43,82472</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>-22,90301</p></td>      <td rowspan="1" colspan="1"><p>-43,82471</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>-22,90289</p></td>      <td rowspan="1" colspan="1"><p>-43,82468</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>-22,90283</p></td>      <td rowspan="1" colspan="1"><p>-43,82467</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>-22,90260</p></td>      <td rowspan="1" colspan="1"><p>-43,82457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>-22,90235</p></td>      <td rowspan="1" colspan="1"><p>-43,82443</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>-22,90218</p></td>      <td rowspan="1" colspan="1"><p>-43,8243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>-22,90171</p></td>      <td rowspan="1" colspan="1"><p>-43,82383</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>-22,90195</p></td>      <td rowspan="1" colspan="1"><p>-43,82328</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Tabela Coordenadas*</td></tr>
+<tr><td>Vértice</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>1</td><td>-22,90195</td><td>-43,82328</td></tr>
+<tr><td>2</td><td>-22,90201</td><td>-43,8233</td></tr>
+<tr><td>3</td><td>-22,90209</td><td>-43,82298</td></tr>
+<tr><td>4</td><td>-22,90215</td><td>-43,82285</td></tr>
+<tr><td>5</td><td>-22,90217</td><td>-43,82283</td></tr>
+<tr><td>6</td><td>-22,90223</td><td>-43,8228</td></tr>
+<tr><td>7</td><td>-22,90250</td><td>-43,82282</td></tr>
+<tr><td>8</td><td>-22,90270</td><td>-43,82278</td></tr>
+<tr><td>9</td><td>-22,90286</td><td>-43,82272</td></tr>
+<tr><td>10</td><td>-22,90289</td><td>-43,82269</td></tr>
+<tr><td>11</td><td>-22,90302</td><td>-43,8226</td></tr>
+<tr><td>12</td><td>-22,90313</td><td>-43,8224</td></tr>
+<tr><td>13</td><td>-22,90320</td><td>-43,8222</td></tr>
+<tr><td>14</td><td>-22,90328</td><td>-43,82207</td></tr>
+<tr><td>15</td><td>-22,90340</td><td>-43,82199</td></tr>
+<tr><td>16</td><td>-22,90932</td><td>-43,82106</td></tr>
+<tr><td>17</td><td>-22,90939</td><td>-43,82111</td></tr>
+<tr><td>18</td><td>-22,90944</td><td>-43,82116</td></tr>
+<tr><td>19</td><td>-22,90946</td><td>-43,82122</td></tr>
+<tr><td>20</td><td>-22,90946</td><td>-43,82126</td></tr>
+<tr><td>21</td><td>-22,90925</td><td>-43,8214</td></tr>
+<tr><td>22</td><td>-22,90906</td><td>-43,82145</td></tr>
+<tr><td>23</td><td>-22,90878</td><td>-43,82145</td></tr>
+<tr><td>24</td><td>-22,90853</td><td>-43,82147</td></tr>
+<tr><td>25</td><td>-22,90847</td><td>-43,8215</td></tr>
+<tr><td>26</td><td>-22,90836</td><td>-43,82155</td></tr>
+<tr><td>27</td><td>-22,90822</td><td>-43,82164</td></tr>
+<tr><td>28</td><td>-22,90804</td><td>-43,82174</td></tr>
+<tr><td>29</td><td>-22,90783</td><td>-43,82192</td></tr>
+<tr><td>30</td><td>-22,90764</td><td>-43,82225</td></tr>
+<tr><td>31</td><td>-22,90752</td><td>-43,82242</td></tr>
+<tr><td>32</td><td>-22,90739</td><td>-43,82256</td></tr>
+<tr><td>33</td><td>-22,90720</td><td>-43,82269</td></tr>
+<tr><td>34</td><td>-22,90703</td><td>-43,8228</td></tr>
+<tr><td>35</td><td>-22,90647</td><td>-43,82311</td></tr>
+<tr><td>36</td><td>-22,90437</td><td>-43,8243</td></tr>
+<tr><td>37</td><td>-22,90416</td><td>-43,8244</td></tr>
+<tr><td>38</td><td>-22,90327</td><td>-43,82346</td></tr>
+<tr><td>39</td><td>-22,90264</td><td>-43,82412</td></tr>
+<tr><td>40</td><td>-22,90325</td><td>-43,82472</td></tr>
+<tr><td>41</td><td>-22,90301</td><td>-43,82471</td></tr>
+<tr><td>42</td><td>-22,90289</td><td>-43,82468</td></tr>
+<tr><td>43</td><td>-22,90283</td><td>-43,82467</td></tr>
+<tr><td>44</td><td>-22,90260</td><td>-43,82457</td></tr>
+<tr><td>45</td><td>-22,90235</td><td>-43,82443</td></tr>
+<tr><td>46</td><td>-22,90218</td><td>-43,8243</td></tr>
+<tr><td>47</td><td>-22,90171</td><td>-43,82383</td></tr>
+<tr><td>48</td><td>-22,90195</td><td>-43,82328</td></tr>
+</table>
 
 \* Sistema de Referência: SIRGAS 2000.

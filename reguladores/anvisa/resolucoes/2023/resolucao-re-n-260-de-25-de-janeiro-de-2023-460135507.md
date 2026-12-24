@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Cancelamento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.951.450/0001-13</p></td>      <td rowspan="1" colspan="1"><p>25351.441342/2014-18</p></td>      <td rowspan="1" colspan="1"><p>0613668/14-1</p></td>      <td rowspan="1" colspan="1"><p><strong>416059/16-2</strong></p></td>      <td rowspan="1" colspan="1"><p>10479 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica - Produtos Biológicos</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Cancelamento** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 10.951.450/0001-13 | 25351.441342/2014-18 | 0613668/14-1 | **416059/16-2** | 10479 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica - Produtos Biológicos |

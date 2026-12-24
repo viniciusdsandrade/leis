@@ -33,7 +33,14 @@ b) hierarquização de projetos, que consiste em eleger as propostas até o limi
 
 "Art. 11 A contratação das propostas selecionadas será realizada de acordo com a disponibilidade orçamentária e distribuída entre as regiões geográficas do País, de acordo com a estimativa do déficit habitacional rural, apurado pela Fundação João Pinheiro do Governo do Estado de Minas Gerais, considerando os dados do IBGE mais recentes, divulgados no sítio eletrônico do Ministério das Cidades, conforme percentuais a seguir:"
 
-<table><tr></tr><tr><td><p>Região Geográfica</p></td><td><p>Percentual</p></td></tr><tr><td><p>Norte</p></td><td><p>17,7%</p></td></tr><tr><td><p>Nordeste</p></td><td><p>67,9%</p></td></tr><tr><td><p>Sul</p></td><td><p>4,8%</p></td></tr><tr><td><p>Sudeste</p></td><td><p>6,6%</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>3,0%</p></td></tr><tr><td><p>Total</p></td><td><p>100,0%</p></td></tr></table>
+| Região Geográfica | Percentual |
+| --- | --- |
+| Norte | 17,7% |
+| Nordeste | 67,9% |
+| Sul | 4,8% |
+| Sudeste | 6,6% |
+| Centro-Oeste | 3,0% |
+| Total | 100,0% |
 
 **Art. 3º** As propostas apresentadas ou ratificadas aos Agentes Financeiros a partir do dia 8 de junho de 2018 poderão participar do processo seletivo.
 

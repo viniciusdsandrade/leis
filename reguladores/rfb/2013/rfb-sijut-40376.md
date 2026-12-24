@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40376/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40376"
-sha256_texto: "577d2b46071f30157cfb4927cd1a046507fb3c69eeb9928f559ba8464740919c"
+sha256_texto: "e0d97e6d6eef39d6f8fac3f4a8568d3a11294e7f769b188294a84637c9b6593b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 86, de 19 de março de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.564.370/0001-51 </p>    </td>    <td>    <p>00.940.444/0001-07 </p>    </td>    <td>    <p>02.884.121/0001-79 </p>    </td>   </tr>   <tr>    <td>    <p>03.764.802/0001-66 </p>    </td>    <td>    <p>16.322.133/0001-14 </p>    </td>    <td>    <p>36.908.689/0001-02 </p>    </td>   </tr>  </table>
+| 00.564.370/0001-51 | 00.940.444/0001-07 | 02.884.121/0001-79 |
+| --- | --- | --- |
+| 03.764.802/0001-66 | 16.322.133/0001-14 | 36.908.689/0001-02 |

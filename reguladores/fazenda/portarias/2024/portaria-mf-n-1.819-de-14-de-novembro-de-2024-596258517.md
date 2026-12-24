@@ -29,7 +29,12 @@ FERNANDO HADDAD
 
 ## Anexo I — Acréscimo ao Anexo II do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>120.662</p></td>      <td rowspan="1" colspan="1"><p>120.662</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>25000 Ministério da Fazenda</td><td>120.662</td><td>120.662</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -43,7 +48,12 @@ FERNANDO HADDAD
 
 Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84000 Ministério dos Povos Indígenas</p></td>      <td rowspan="1" colspan="1"><p>27.888</p></td>      <td rowspan="1" colspan="1"><p>27.888</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>84000 Ministério dos Povos Indígenas</td><td>27.888</td><td>27.888</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791, de 29 de dezembro 2023.
 
@@ -53,7 +63,12 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 ## Anexo III — Redução no Anexo II-C do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>148.549</p></td>      <td rowspan="1" colspan="1"><p>148.549</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>148.549</td><td>148.549</td></tr>
+</table>
 
 1\. Pagamentos do PAC (IRP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Neonatal -UTIN Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 18.538</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2275562</p></td><td><p>Hospital Alcides Carneiro - Município de Petrópolis - Petrópolis/RJ</p></td><td></td></tr><tr><td><p>Leito: 26.10 UTIN</p></td><td></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 18.538 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2275562 | Hospital Alcides Carneiro - Município de Petrópolis - Petrópolis/RJ |  |
+| Leito: 26.10 UTIN |  | 10 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

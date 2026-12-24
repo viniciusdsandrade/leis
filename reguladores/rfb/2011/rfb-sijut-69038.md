@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69038/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69038/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69038"
-sha256_texto: "e8972859de7891865f8f30190850df703feb63866c84509dadb2cad24dd73e72"
+sha256_texto: "ce50bc79243f719f18cc541e2da953dd2f765eb82040c2c5fae4c15c6702e87d"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/REC nº 273, de 24 de outubro de 2011
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL EM RECIFE/PE, tendo em vista 
 
 **Art. 1º** Tornar insubsistente a exclusão da pessoa jurídica relacionada no quadro abaixo, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>PORTARIA  			DE EXCLUSÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.519.502/0001-87</p>  		</td>  		<td>  			<p>USINA  			FREI CANECA S/A</p>  		</td>  		<td>  			<p>14766.000278/2009-86</p>  		</td>  		<td>  			<p>2287</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 10.519.502/0001-87 | USINA FREI CANECA S/A | 14766.000278/2009-86 | 2287 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

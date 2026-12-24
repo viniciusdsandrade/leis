@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41170/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41170/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41170"
-sha256_texto: "8163379631bfad5a92dd5ccadb1503659dac2e475be318eebbbb953aa3af8c97"
+sha256_texto: "93502da16c37d7629860f493c922dc1cfcd4ed729eb70d3a9a2774f372856de0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 52, de 17 de abril de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 1.058.616 (um milhão, cinqüenta e oito mil, seiscentos e dezesseis) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do produto</p>    </td>   </tr>   <tr>    <td>    <p>594.312</p>    </td>    <td>    <p>49.526</p>    </td>    <td>    <p>Uísque Johnnie Walker Red Label</p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até    8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>464.304</p>    </td>    <td>    <p>38.692</p>    </td>    <td>    <p>Uísque Johnnie Walker Black Label</p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade    entre 8 e 12 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 594.312 | 49.526 | Uísque Johnnie Walker Red Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 464.304 | 38.692 | Uísque Johnnie Walker Black Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade entre 8 e 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

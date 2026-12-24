@@ -31,7 +31,14 @@ Considerando que a diária é uma despesa típica e necessária à prestação d
 
 **Art. 2º** Alterar os valores da diária previsto no art. 8º da Resolução CRCSC nº 364/2014, que passam aos seguintes:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p><strong>NO ESTADO</strong></p></td>      <td rowspan="1" colspan="2"><p>FORA DO ESTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G R U P O</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Integral</p></td>      <td rowspan="1" colspan="1"><p>Fracionada</p></td>      <td rowspan="1" colspan="1"><p>Integral</p></td>      <td rowspan="1" colspan="1"><p>Fracionada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Conselheiro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>640,00</p></td>      <td rowspan="1" colspan="1"><p>320,00</p></td>      <td rowspan="1" colspan="1"><p>700,00</p></td>      <td rowspan="1" colspan="1"><p>350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - Delegados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>436,00</p></td>      <td rowspan="1" colspan="1"><p>218,00</p></td>      <td rowspan="1" colspan="1"><p>480,00</p></td>      <td rowspan="1" colspan="1"><p>240,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - Palestrantes, Membros de Comissões e Grupos de Trabalhos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>486,00</p></td>      <td rowspan="1" colspan="1"><p>244,00</p></td>      <td rowspan="1" colspan="1"><p>545,00</p></td>      <td rowspan="1" colspan="1"><p>273 ,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 - Terceiros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>351,00</p></td>      <td rowspan="1" colspan="1"><p>176,00</p></td>      <td rowspan="1" colspan="1"><p>410,00</p></td>      <td rowspan="1" colspan="1"><p>205,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td colspan="2"><strong>NO ESTADO</strong></td><td colspan="2">FORA DO ESTADO</td></tr>
+<tr><td>G R U P O</td><td></td><td>Integral</td><td>Fracionada</td><td>Integral</td><td>Fracionada</td></tr>
+<tr><td>1 - Conselheiro</td><td></td><td>640,00</td><td>320,00</td><td>700,00</td><td>350,00</td></tr>
+<tr><td>2 - Delegados</td><td></td><td>436,00</td><td>218,00</td><td>480,00</td><td>240,00</td></tr>
+<tr><td>3 - Palestrantes, Membros de Comissões e Grupos de Trabalhos.</td><td></td><td>486,00</td><td>244,00</td><td>545,00</td><td>273 ,00</td></tr>
+<tr><td>4 - Terceiros</td><td></td><td>351,00</td><td>176,00</td><td>410,00</td><td>205,00</td></tr>
+</table>
 
 **Art. 3º** Alterar a caput do art.13 da Resolução CRCSC nº 364/2014, publicada no DOU, Seção 1, n.º 25, página 121, em 05 de fevereiro de 2014, passa a vigorar com a seguinte redação:
 
@@ -41,7 +48,15 @@ Considerando que a diária é uma despesa típica e necessária à prestação d
 
 **Art. 5º** Alterar os valores da diária previsto no art. 6º da Resolução CRCSC nº 365/2014, que passam aos seguintes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><em>DIÁRIAS DE FUNCIONÁRIOS</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p><strong><em>DIÁRIA INTEGRAL</em></strong></p></td>      <td rowspan="1" colspan="1"><p>METADE DA DIÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO</p></td>      <td rowspan="1" colspan="1"><p>Alimentação</p></td>      <td rowspan="1" colspan="1"><p>R$ 136,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hospedagem</p></td>      <td rowspan="1" colspan="1"><p>R$ 247,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FORA DO ESTADO</p></td>      <td rowspan="1" colspan="1"><p>Alimentação</p></td>      <td rowspan="1" colspan="1"><p>R$ 190,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 95,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hospedagem</p></td>      <td rowspan="1" colspan="1"><p>R$ 323,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><em>DIÁRIAS DE FUNCIONÁRIOS</em></td></tr>
+<tr><td colspan="2"></td><td><strong><em>DIÁRIA INTEGRAL</em></strong></td><td>METADE DA DIÁRIA</td></tr>
+<tr><td>ESTADO</td><td>Alimentação</td><td>R$ 136,00</td><td>R$ 68,00</td></tr>
+<tr><td></td><td>Hospedagem</td><td>R$ 247,00</td><td>-</td></tr>
+<tr><td>FORA DO ESTADO</td><td>Alimentação</td><td>R$ 190,00</td><td>R$ 95,00</td></tr>
+<tr><td></td><td>Hospedagem</td><td>R$ 323,00</td><td>-</td></tr>
+</table>
 
 **Art. 6º** Alterar o caput do art. 8º da Resolução CRCSC nº 365/2014, publicada no DOU, Seção 1, n.º 25, página 122, em 05 de fevereiro de 2014, que passa a vigorar com a seguinte redação:
 

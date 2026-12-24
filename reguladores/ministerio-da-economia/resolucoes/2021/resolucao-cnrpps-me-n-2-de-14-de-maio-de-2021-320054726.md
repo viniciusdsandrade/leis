@@ -31,7 +31,20 @@ CONSIDERANDO as deliberações dos conselheiros na 4ª e na 5ª Reunião Extraor
 
 **§ 1º** As taxas mensais a que se refere o caput serão as seguintes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="2"><p>FAIXA DE SEGURADOS e BENEFICIÁRIOS DO ISP</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL DE UTILIZAÇÃO DO COMPREV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>301</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>R$ 150,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>601</p></td>      <td rowspan="1" colspan="1"><p>1.200</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>1.201</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>3.001</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>6.001</p></td>      <td rowspan="1" colspan="1"><p>9.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>9.001</p></td>      <td rowspan="1" colspan="1"><p>18.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII</p></td>      <td rowspan="1" colspan="1"><p>18.001</p></td>      <td rowspan="1" colspan="1"><p>36.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX</p></td>      <td rowspan="1" colspan="1"><p>36.001</p></td>      <td rowspan="1" colspan="1"><p>108.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X</p></td>      <td rowspan="1" colspan="2"><p>maior que 108.000</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>GRUPO</td><td colspan="2">FAIXA DE SEGURADOS e BENEFICIÁRIOS DO ISP</td><td>VALOR MENSAL DE UTILIZAÇÃO DO COMPREV</td></tr>
+<tr><td>I</td><td>1</td><td>300</td><td>R$ 100,00</td></tr>
+<tr><td>II</td><td>301</td><td>600</td><td>R$ 150,00</td></tr>
+<tr><td>III</td><td>601</td><td>1.200</td><td>R$ 300,00</td></tr>
+<tr><td>IV</td><td>1.201</td><td>3.000</td><td>R$ 600,00</td></tr>
+<tr><td>V</td><td>3.001</td><td>6.000</td><td>R$ 1.200,00</td></tr>
+<tr><td>VI</td><td>6.001</td><td>9.000</td><td>R$ 1.800,00</td></tr>
+<tr><td>VII</td><td>9.001</td><td>18.000</td><td>R$ 2.800,00</td></tr>
+<tr><td>VIII</td><td>18.001</td><td>36.000</td><td>R$ 5.000,00</td></tr>
+<tr><td>IX</td><td>36.001</td><td>108.000</td><td>R$ 8.000,00</td></tr>
+<tr><td>X</td><td colspan="2">maior que 108.000</td><td>R$ 12.000,00</td></tr>
+</table>
 
 **§ 2º** Os RPPS que não possuírem informação de quantidade de segurados e beneficiários no ISP serão enquadrados em grupo de "Não Classificados" e o valor da taxa mensal será equivalente ao valor do grupo IV.
 
@@ -47,7 +60,18 @@ CONSIDERANDO as deliberações dos conselheiros na 4ª e na 5ª Reunião Extraor
 
 **§ 1º** O valor mensal previsto no art. 2º, permitirá aos regimes instituidores acesso ao BG-COMPREV de acordo com o seu grupo e a quantidade de autorizações abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>ACESSO BÁSICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| GRUPO | ACESSO BÁSICO |
+| --- | --- |
+| I | 1 |
+| II | 1 |
+| III | 2 |
+| IV | 2 |
+| V | 2 |
+| VI | 3 |
+| VII | 3 |
+| VIII | 4 |
+| IX | 4 |
+| X | 4 |
 
 **§ 2º** Ao regime que se enquadrar como Não Classificado, na forma do § 2º do art. 2º, será disponibilizado 1 (um) acesso.
 

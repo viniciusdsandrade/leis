@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material científico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacopo Dal Corso</p></td>      <td rowspan="1" colspan="1"><p>Italiana</p></td>      <td rowspan="1" colspan="1"><p>China University of Geosciences</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daoliang Chu</p></td>      <td rowspan="1" colspan="1"><p>Chinesa</p></td>      <td rowspan="1" colspan="1"><p>China University of Geosciences</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guido Roghi</p></td>      <td rowspan="1" colspan="1"><p>Italiana</p></td>      <td rowspan="1" colspan="1"><p>Geoscience and Earth Resourse Institute</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Yiran Cao</p></td>      <td rowspan="1" colspan="1"><p>Chinesa</p></td>      <td rowspan="1" colspan="1"><p>China University of Geosciences</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacopo Dal Corso</p></td>      <td rowspan="1" colspan="1"><p>Italiana</p></td>      <td rowspan="1" colspan="1"><p>China University of Geosciences</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Jacopo Dal Corso | Italiana | China University of Geosciences |
+| Daoliang Chu | Chinesa | China University of Geosciences |
+| Guido Roghi | Italiana | Geoscience and Earth Resourse Institute |
+| Yiran Cao | Chinesa | China University of Geosciences |
+| Jacopo Dal Corso | Italiana | China University of Geosciences |
 
 **Art. 3º** As atividades de coleta e remessa com finalidade científica são autorizadas para a localidade do Rio Grande do Sul, Agudo, Bom Retiro do Sul, Candelária, Dona Francisca, General Câmara, Faxinal do Soturno, Mata, Nova Palma, Novo Cabrais, Paraíso do Sul, Santa Cruz do Sul, Santa Maria, São João do Polêsine, São Martinho da Serra, São Pedro do Sul, Vale do Sol, Venâncio Aires e Vera Cruz.
 

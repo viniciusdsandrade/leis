@@ -31,7 +31,11 @@ Considerando a avaliação técnica do Departamento de Atenção Especializada e
 
 **Art. 1º** Fica alterado, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o atributo valor dos procedimentos a seguir especificados:
 
-<table><tr></tr><tr><td><p>Código/Nome</p></td><td><p>Alteração</p></td></tr><tr><td><p>07.02.12.001-4- LÍQUIDO DE PRESERVAÇÃO DE CORAÇÃO P/TRANSPLANTE (LITRO)</p></td><td><p>Valor hospitalar SH: R$ 350,00</p><p>Total hospitalar: R$ 350,00</p></td></tr><tr><td><p>07.02.12.004-9- LÍQUIDO DE PRESERVAÇÃO DE PULMÃO P/TRANSPLANTE (LITRO)</p></td><td><p>Valor hospitalar SH: R$ 350,00</p><p>Total hospitalar: R$ 350,00</p></td></tr><tr><td><p>07.02.12.005-7- LÍQUIDO DE PRESERVAÇÃO DE RIM P/TRANSPLANTE (LITRO)</p></td><td><p>Valor hospitalar SH: R$ 350,00</p><p>Total hospitalar: R$ 350,00</p></td></tr></table>
+| Código/Nome | Alteração |
+| --- | --- |
+| 07.02.12.001-4- LÍQUIDO DE PRESERVAÇÃO DE CORAÇÃO P/TRANSPLANTE (LITRO) | Valor hospitalar SH: R$ 350,00<br>Total hospitalar: R$ 350,00 |
+| 07.02.12.004-9- LÍQUIDO DE PRESERVAÇÃO DE PULMÃO P/TRANSPLANTE (LITRO) | Valor hospitalar SH: R$ 350,00<br>Total hospitalar: R$ 350,00 |
+| 07.02.12.005-7- LÍQUIDO DE PRESERVAÇÃO DE RIM P/TRANSPLANTE (LITRO) | Valor hospitalar SH: R$ 350,00<br>Total hospitalar: R$ 350,00 |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão Sistemas de Informações em Saúde - CGSI/DRAC/SAES - a adoção das providências necessárias junto ao Departamento de Informática do Sistema Único de Saúde - DATASUS/SE - para adequação dos sistemas de informações com vistas a implantar as alterações definidas por esta Portaria.
 

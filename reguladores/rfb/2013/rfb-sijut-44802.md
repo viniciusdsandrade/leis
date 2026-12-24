@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44802/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44802/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44802"
-sha256_texto: "7a587fc659e93769ea781c0952af29733b08c79b4f4ede84a0398a85bf9addb3"
+sha256_texto: "2a16ddc685aecc37a28a9b25af26d02bcd034af1c63ed376379f1a69d6aa0845"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 28, de 13 de agosto de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO os CPF’s abaixo relacionados por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>024.531.481-41 </p>    </td>    <td>    <p>CANDIDO SANCHEZ </p>    </td>    <td>    <p>13161.720195/2013-30 </p>    </td>   </tr>   <tr>    <td>    <p>045.112.921-08 </p>    </td>    <td>    <p>MARIA ROSA DOS SANTOS AZEVEDO </p>    </td>    <td>    <p>13161.720991/2011-19 </p>    </td>   </tr>   <tr>    <td>    <p>032.765.001-08 </p>    </td>    <td>    <p>JOAO MANOEL VALHEJOS </p>    </td>    <td>    <p>18358.720009/2013-89 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 024.531.481-41 | CANDIDO SANCHEZ | 13161.720195/2013-30 |
+| 045.112.921-08 | MARIA ROSA DOS SANTOS AZEVEDO | 13161.720991/2011-19 |
+| 032.765.001-08 | JOAO MANOEL VALHEJOS | 18358.720009/2013-89 |
 
 ELVIS CAIÇARA DA SILVA
 

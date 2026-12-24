@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>NITERÓI</p></td><td><p>INSTITUTO ESTADUAL DE DOENÇAS DO TÓRAX ARY PARREIRAS</p></td><td><p>0012769</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 729.999,99</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330000 | NITERÓI | INSTITUTO ESTADUAL DE DOENÇAS DO TÓRAX ARY PARREIRAS | 0012769 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 10 | R$ 729.999,99 |

@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 157 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11º do Ato COTEPE ICMS 04/10, de 11 de março de 2010, publica o credenciamento da empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>VPFLEX INDÚSTRIA GRÁFICA LTDA - ME</p> </td> <td> <p>Rua Belmiro de Almeida, nº 298, Bairro São Cristovão</p> <p>Belo Horizonte/MG</p> <p>CEP: 31.230-230</p> </td> <td> <p>17.613.727/0001-47</p> </td> <td> <p>002 .102257.00-13</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| VPFLEX INDÚSTRIA GRÁFICA LTDA - ME | Rua Belmiro de Almeida, nº 298, Bairro São Cristovão<br>Belo Horizonte/MG<br>CEP: 31.230-230 | 17.613.727/0001-47 | 002 .102257.00-13 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

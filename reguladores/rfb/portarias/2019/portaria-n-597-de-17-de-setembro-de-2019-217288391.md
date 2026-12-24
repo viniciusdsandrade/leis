@@ -31,16 +31,210 @@ GIOVANNI CHRISTIAN NUNES CAMPOS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Serviços</p></td><td><p>Correspondência - Lista do Saga</p></td></tr><tr><td><p>Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa</p></td><td><p>Certidões e Situação Fiscal - Certidão de Regularidade Fiscal RFB/PGFN - Requerimento</p></td></tr><tr><td><p>Certidão para Averbação de Obra de Construção Civil</p></td><td><p>Certidões e Situação Fiscal - Certidão de Averbação de Obra (DISO)</p></td></tr><tr><td><p>Retificação de Documento de Arrecadação - Darf</p></td><td><p>Pagamentos e Parcelamentos - Retificação de Pagamento - REDARF</p></td></tr><tr><td><p>Retificação de Documento de Arrecadação - GPS</p></td><td><p>Pagamentos e Parcelamentos - Retificação de Pagamento - GPS</p></td></tr><tr><td><p>Solicitação de inscrição, alteração ou baixa no CNPJ</p></td><td><p>Cadastro - CNPJ - Protocolo</p></td></tr></table>
+| Serviços | Correspondência - Lista do Saga |
+| --- | --- |
+| Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa | Certidões e Situação Fiscal - Certidão de Regularidade Fiscal RFB/PGFN - Requerimento |
+| Certidão para Averbação de Obra de Construção Civil | Certidões e Situação Fiscal - Certidão de Averbação de Obra (DISO) |
+| Retificação de Documento de Arrecadação - Darf | Pagamentos e Parcelamentos - Retificação de Pagamento - REDARF |
+| Retificação de Documento de Arrecadação - GPS | Pagamentos e Parcelamentos - Retificação de Pagamento - GPS |
+| Solicitação de inscrição, alteração ou baixa no CNPJ | Cadastro - CNPJ - Protocolo |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>EATRE - CND (Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União)</p></td></tr><tr><td><p>Supervisor</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td></tr><tr><td><p>Milton de Lima Junior</p></td><td><p>01878729</p></td><td><p>DERAT / CAC 4 - Lapa</p></td></tr><tr><td><p>Nara Juttel Sacchi</p></td><td><p>01920642</p></td><td><p>DERAT / CAC 4 - Lapa</p></td></tr><tr><td><p>Membro da equipe</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td><td><p>Regime de dedicação</p></td></tr><tr><td><p>Adauto Moreira Mendonça Filho</p></td><td><p>1491833</p></td><td><p>DRF São José do Rio Preto/ARF Fernandópolis</p></td><td><p>50%</p></td></tr><tr><td><p>Adriana Dabrowa Kotescki Nunes Pasqualini</p></td><td><p>1133973</p></td><td><p>DRF Santos</p></td><td><p>100%</p></td></tr><tr><td><p>Alice Satie Ishioka Kusaka</p></td><td><p>0864999</p></td><td><p>DRF Araçatuba / ARF Pereira Barreto</p></td><td><p>50%</p></td></tr><tr><td><p>Ambrósio Bispo de Almeida Neto</p></td><td><p>00088796</p></td><td><p>ARF/PGE - ARF - Praia Grande</p></td><td><p>25%</p></td></tr><tr><td><p>Ana Paula de Oliveira Vieira</p></td><td><p>1303744</p></td><td><p>DERAT / CAC 4 - Lapa</p></td><td><p>100%</p></td></tr><tr><td><p>André Luis Flaibam</p></td><td><p>0094658</p></td><td><p>DRF Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Andrea Kazue Nakakura Miyazaki</p></td><td><p>1170815</p></td><td><p>DERAT / CAC 2 - Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Barbara Crepaldi Oliveira Rodrigues</p></td><td><p>1213661</p></td><td><p>DERAT / CAC 4 - Lapa</p></td><td><p>100%</p></td></tr><tr><td><p>Carlos Jose Spim Ijano</p></td><td><p>0057580</p></td><td><p>DRF Sorocaba</p></td><td><p>100%</p></td></tr><tr><td><p>Carmeli Miwa Iosawa</p></td><td><p>1294446</p></td><td><p>DERAT / CAC 1 - Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Cláudia Niehues da Silva</p></td><td><p>1878284</p></td><td><p>DRF Barueri</p></td><td><p>100%</p></td></tr><tr><td><p>Elaine Politano Stanisce</p></td><td><p>0062480</p></td><td><p>DRF Taubaté / ARF Campos do Jordão</p></td><td><p>50%</p></td></tr><tr><td><p>Elcio Hissao Sasai</p></td><td><p>0087642</p></td><td><p>DRF Santos / ARF Registro</p></td><td><p>25%</p></td></tr><tr><td><p>Fabiana Figueiredo Stellet</p></td><td><p>1296328</p></td><td><p>DRF São Bernardo do Campo</p></td><td><p>100%</p></td></tr><tr><td><p>Fábio José Correa Carmello</p></td><td><p>1170927</p></td><td><p>DRF Bauru / ARF Botucatu</p></td><td><p>100%</p></td></tr><tr><td><p>Fabíola Rachid Arnosti Semana</p></td><td><p>1293858</p></td><td><p>DERAT / CAC 3 - Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Flávia Garufi Vaz Nogueira</p></td><td><p>1213608</p></td><td><p>DERAT / CAC 1 - Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Flávio de Castro Lages</p></td><td><p>1812056</p></td><td><p>DRF São José do Rio Preto/ARF Fernandópolis</p></td><td><p>50%</p></td></tr><tr><td><p>José Pedro Moura</p></td><td><p>1302941</p></td><td><p>DRF Sorocaba / ARF Itú</p></td><td><p>100%</p></td></tr><tr><td><p>Juliana Ayako Sato Maeda</p></td><td><p>1295937</p></td><td><p>DRF Campinas / ARF Indaiatuba</p></td><td><p>100%</p></td></tr><tr><td><p>Lucia Maria Seixas de Menezes</p></td><td><p>0025230</p></td><td><p>DRF Santos / ARF Registro</p></td><td><p>25%</p></td></tr><tr><td><p>Lucy Anne Kimi Miyamoto Yokoyama</p></td><td><p>1130639</p></td><td><p>DERAT / CAC 6 - Luz</p></td><td><p>100%</p></td></tr><tr><td><p>Luiz Fernando Antunes Machado</p></td><td><p>0018769</p></td><td><p>DRF Santos</p></td><td><p>100%</p></td></tr><tr><td><p>Marcelo Moraes Zima</p></td><td><p>0056888</p></td><td><p>DRF Santo André</p></td><td><p>50%</p></td></tr><tr><td><p>Maria Aparecida Lenquist</p></td><td><p>0001923</p></td><td><p>DRF Araçatuba / ARF Pereira Barreto</p></td><td><p>50%</p></td></tr><tr><td><p>Marilene Barone Navarro</p></td><td><p>1292217</p></td><td><p>DRF Marília</p></td><td><p>25%</p></td></tr><tr><td><p>Renata Alegri</p></td><td><p>0062632</p></td><td><p>DRF São José dos Campos</p></td><td><p>100%</p></td></tr><tr><td><p>Renato Vagner Correa</p></td><td><p>0003578</p></td><td><p>DRF Ribeirão Preto</p></td><td><p>100%</p></td></tr><tr><td><p>Risaldo Armando Freitas do Amaral</p></td><td><p>0026599</p></td><td><p>DERAT / CAC 3 - Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Sidnei Miyashiro</p></td><td><p>1294421</p></td><td><p>DRF Osasco / ARF Taboão da Serra</p></td><td><p>100%</p></td></tr><tr><td><p>Tibério Cesar Magalhães Barreira</p></td><td><p>1811745</p></td><td><p>DRF Piracicaba / ARF Americana</p></td><td><p>100%</p></td></tr><tr><td><p>Vitorio Mitio Harakawa</p></td><td><p>0087697</p></td><td><p>DERAT / CAC 6 - Luz</p></td><td><p>100%</p></td></tr><tr><td><p>Walter Massahiro Sugahara</p></td><td><p>0879022</p></td><td><p>DERAT / CAC 2 - Santo Amaro</p></td><td><p>100%</p></td></tr></table>
+| EATRE - CND (Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União) |  |  |  |
+| --- | --- | --- | --- |
+| Supervisor | Matrícula SIAPECAD | Unidade de Lotação |  |
+| Milton de Lima Junior | 01878729 | DERAT / CAC 4 - Lapa |  |
+| Nara Juttel Sacchi | 01920642 | DERAT / CAC 4 - Lapa |  |
+| Membro da equipe | Matrícula SIAPECAD | Unidade de Lotação | Regime de dedicação |
+| Adauto Moreira Mendonça Filho | 1491833 | DRF São José do Rio Preto/ARF Fernandópolis | 50% |
+| Adriana Dabrowa Kotescki Nunes Pasqualini | 1133973 | DRF Santos | 100% |
+| Alice Satie Ishioka Kusaka | 0864999 | DRF Araçatuba / ARF Pereira Barreto | 50% |
+| Ambrósio Bispo de Almeida Neto | 00088796 | ARF/PGE - ARF - Praia Grande | 25% |
+| Ana Paula de Oliveira Vieira | 1303744 | DERAT / CAC 4 - Lapa | 100% |
+| André Luis Flaibam | 0094658 | DRF Campinas | 100% |
+| Andrea Kazue Nakakura Miyazaki | 1170815 | DERAT / CAC 2 - Santo Amaro | 100% |
+| Barbara Crepaldi Oliveira Rodrigues | 1213661 | DERAT / CAC 4 - Lapa | 100% |
+| Carlos Jose Spim Ijano | 0057580 | DRF Sorocaba | 100% |
+| Carmeli Miwa Iosawa | 1294446 | DERAT / CAC 1 - Paulista | 100% |
+| Cláudia Niehues da Silva | 1878284 | DRF Barueri | 100% |
+| Elaine Politano Stanisce | 0062480 | DRF Taubaté / ARF Campos do Jordão | 50% |
+| Elcio Hissao Sasai | 0087642 | DRF Santos / ARF Registro | 25% |
+| Fabiana Figueiredo Stellet | 1296328 | DRF São Bernardo do Campo | 100% |
+| Fábio José Correa Carmello | 1170927 | DRF Bauru / ARF Botucatu | 100% |
+| Fabíola Rachid Arnosti Semana | 1293858 | DERAT / CAC 3 - Tatuapé | 100% |
+| Flávia Garufi Vaz Nogueira | 1213608 | DERAT / CAC 1 - Paulista | 100% |
+| Flávio de Castro Lages | 1812056 | DRF São José do Rio Preto/ARF Fernandópolis | 50% |
+| José Pedro Moura | 1302941 | DRF Sorocaba / ARF Itú | 100% |
+| Juliana Ayako Sato Maeda | 1295937 | DRF Campinas / ARF Indaiatuba | 100% |
+| Lucia Maria Seixas de Menezes | 0025230 | DRF Santos / ARF Registro | 25% |
+| Lucy Anne Kimi Miyamoto Yokoyama | 1130639 | DERAT / CAC 6 - Luz | 100% |
+| Luiz Fernando Antunes Machado | 0018769 | DRF Santos | 100% |
+| Marcelo Moraes Zima | 0056888 | DRF Santo André | 50% |
+| Maria Aparecida Lenquist | 0001923 | DRF Araçatuba / ARF Pereira Barreto | 50% |
+| Marilene Barone Navarro | 1292217 | DRF Marília | 25% |
+| Renata Alegri | 0062632 | DRF São José dos Campos | 100% |
+| Renato Vagner Correa | 0003578 | DRF Ribeirão Preto | 100% |
+| Risaldo Armando Freitas do Amaral | 0026599 | DERAT / CAC 3 - Tatuapé | 100% |
+| Sidnei Miyashiro | 1294421 | DRF Osasco / ARF Taboão da Serra | 100% |
+| Tibério Cesar Magalhães Barreira | 1811745 | DRF Piracicaba / ARF Americana | 100% |
+| Vitorio Mitio Harakawa | 0087697 | DERAT / CAC 6 - Luz | 100% |
+| Walter Massahiro Sugahara | 0879022 | DERAT / CAC 2 - Santo Amaro | 100% |
 
-<table><tr></tr><tr><td><p>EATRE -Redarf (Retificação de Documento de Arrecadação - Darf)</p></td></tr><tr><td><p>Supervisor</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td></tr><tr><td><p>Milton de Lima Junior</p></td><td><p>01878729</p></td><td><p>DERAT / CAC 4 - Lapa</p></td></tr><tr><td><p>Nara Juttel Sacchi</p></td><td><p>01920642</p></td><td><p>DERAT / CAC 4 - Lapa</p></td></tr><tr><td></td></tr><tr><td><p>Membro da equipe</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td><td><p>Regime de dedicação</p></td></tr><tr><td><p>Adauto Moreira Mendonça Filho</p></td><td><p>1491833</p></td><td><p>DRF São José do Rio Preto/ARF Fernandópolis</p></td><td><p>50%</p></td></tr><tr><td><p>Adriana Dabrowa Koteschi Nunes Pasqualini</p></td><td><p>1133973</p></td><td><p>DRF Santos</p></td><td><p>100%</p></td></tr><tr><td><p>Ana Paula de Oliveira Vieira</p></td><td><p>1303744</p></td><td><p>DERAT / CAC 4 - Lapa</p></td><td><p>100%</p></td></tr><tr><td><p>André Luis Flaibam</p></td><td><p>0094658</p></td><td><p>DRF Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Andrea Kazue Nakakura Miyazaki</p></td><td><p>1170815</p></td><td><p>DERAT / CAC 2 - Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Barbara Crepaldi Oliveira Rodrigues</p></td><td><p>1213661</p></td><td><p>DERAT / CAC 4 - Lapa</p></td><td><p>100%</p></td></tr><tr><td><p>Carlos Jose Spim Ijano</p></td><td><p>0057580</p></td><td><p>DRF Sorocaba</p></td><td><p>100%</p></td></tr><tr><td><p>Carmeli Miwa Iosawa</p></td><td><p>1294446</p></td><td><p>DERAT / CAC 1 - Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Cláudia Niehues da Silva</p></td><td><p>1878284</p></td><td><p>DRF Barueri</p></td><td><p>100%</p></td></tr><tr><td><p>Elaine Politano Stanisce</p></td><td><p>0062480</p></td><td><p>DRF Taubaté / ARF Campos do Jordão</p></td><td><p>50%</p></td></tr><tr><td><p>Elcio Hissao Sasai</p></td><td><p>0087642</p></td><td><p>DRF Santos / ARF Registro</p></td><td><p>25%</p></td></tr><tr><td><p>Fabiana Figueiredo Stellet</p></td><td><p>1296328</p></td><td><p>DRF São Bernardo do Campo</p></td><td><p>100%</p></td></tr><tr><td><p>Fábio José Correa Carmello</p></td><td><p>1170927</p></td><td><p>DRF Bauru / ARF Botucatu</p></td><td><p>100%</p></td></tr><tr><td><p>Fabíola Rachid Arnosti Semana</p></td><td><p>1293858</p></td><td><p>DERAT / CAC 3 - Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Flávia Garufi Vaz Nogueira</p></td><td><p>1213608</p></td><td><p>DERAT / CAC 1 - Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Flávio de Castro Lages</p></td><td><p>1812056</p></td><td><p>DRF São José do Rio Preto/ARF Fernandópolis</p></td><td><p>50%</p></td></tr><tr><td><p>José Pedro Moura</p></td><td><p>1302941</p></td><td><p>DRF Sorocaba / ARF Itú</p></td><td><p>100%</p></td></tr><tr><td><p>Juliana Ayako Sato Maeda</p></td><td><p>1295937</p></td><td><p>DRF Campinas / ARF Indaiatuba</p></td><td><p>100%</p></td></tr><tr><td><p>Lucia Maria Seixas de Menezes</p></td><td><p>0025230</p></td><td><p>DRF Santos / ARF Registro</p></td><td><p>25%</p></td></tr><tr><td><p>Lucy Anne Kimi Miyamoto Yokoyama</p></td><td><p>1130639</p></td><td><p>DERAT / CAC 6 - Luz</p></td><td><p>100%</p></td></tr><tr><td><p>Luiz Fernando Antunes Machado</p></td><td><p>0018769</p></td><td><p>DRF Santos</p></td><td><p>100%</p></td></tr><tr><td><p>Marcelo Moraes Zima</p></td><td><p>0056888</p></td><td><p>DRF Santo André</p></td><td><p>50%</p></td></tr><tr><td><p>Maria Aparecida Lenquist</p></td><td><p>0001923</p></td><td><p>DRF Araçatuba / ARF Pereira Barreto</p></td><td><p>50%</p></td></tr><tr><td><p>Marilene Barone Navarro</p></td><td><p>1292217</p></td><td><p>DRF Marília</p></td><td><p>25%</p></td></tr><tr><td><p>Renata Alegri</p></td><td><p>0062632</p></td><td><p>DRF São José dos Campos</p></td><td><p>100%</p></td></tr><tr><td><p>Renato Vagner Correa</p></td><td><p>0003578</p></td><td><p>DRF Ribeirão Preto</p></td><td><p>100%</p></td></tr><tr><td><p>Risaldo Armando Freitas do Amaral</p></td><td><p>0026599</p></td><td><p>DERAT / CAC 3 - Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Sidnei Miyashiro</p></td><td><p>1294421</p></td><td><p>DRF Osasco / ARF Taboão da Serra</p></td><td><p>100%</p></td></tr><tr><td><p>Silvio Nobumassa Hirai</p></td><td><p>0087898</p></td><td><p>DERAT / CAC 1 - Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Tibério Cesar Magalhães Barreira</p></td><td><p>1811745</p></td><td><p>DRF Piracicaba / ARF Americana</p></td><td><p>100%</p></td></tr><tr><td><p>Vitorio Mitio Harakawa</p></td><td><p>0087697</p></td><td><p>DERAT / CAC 6 - Luz</p></td><td><p>100%</p></td></tr></table>
+| EATRE -Redarf (Retificação de Documento de Arrecadação - Darf) |  |  |  |
+| --- | --- | --- | --- |
+| Supervisor | Matrícula SIAPECAD | Unidade de Lotação |  |
+| Milton de Lima Junior | 01878729 | DERAT / CAC 4 - Lapa |  |
+| Nara Juttel Sacchi | 01920642 | DERAT / CAC 4 - Lapa |  |
+| Membro da equipe | Matrícula SIAPECAD | Unidade de Lotação | Regime de dedicação |
+| Adauto Moreira Mendonça Filho | 1491833 | DRF São José do Rio Preto/ARF Fernandópolis | 50% |
+| Adriana Dabrowa Koteschi Nunes Pasqualini | 1133973 | DRF Santos | 100% |
+| Ana Paula de Oliveira Vieira | 1303744 | DERAT / CAC 4 - Lapa | 100% |
+| André Luis Flaibam | 0094658 | DRF Campinas | 100% |
+| Andrea Kazue Nakakura Miyazaki | 1170815 | DERAT / CAC 2 - Santo Amaro | 100% |
+| Barbara Crepaldi Oliveira Rodrigues | 1213661 | DERAT / CAC 4 - Lapa | 100% |
+| Carlos Jose Spim Ijano | 0057580 | DRF Sorocaba | 100% |
+| Carmeli Miwa Iosawa | 1294446 | DERAT / CAC 1 - Paulista | 100% |
+| Cláudia Niehues da Silva | 1878284 | DRF Barueri | 100% |
+| Elaine Politano Stanisce | 0062480 | DRF Taubaté / ARF Campos do Jordão | 50% |
+| Elcio Hissao Sasai | 0087642 | DRF Santos / ARF Registro | 25% |
+| Fabiana Figueiredo Stellet | 1296328 | DRF São Bernardo do Campo | 100% |
+| Fábio José Correa Carmello | 1170927 | DRF Bauru / ARF Botucatu | 100% |
+| Fabíola Rachid Arnosti Semana | 1293858 | DERAT / CAC 3 - Tatuapé | 100% |
+| Flávia Garufi Vaz Nogueira | 1213608 | DERAT / CAC 1 - Paulista | 100% |
+| Flávio de Castro Lages | 1812056 | DRF São José do Rio Preto/ARF Fernandópolis | 50% |
+| José Pedro Moura | 1302941 | DRF Sorocaba / ARF Itú | 100% |
+| Juliana Ayako Sato Maeda | 1295937 | DRF Campinas / ARF Indaiatuba | 100% |
+| Lucia Maria Seixas de Menezes | 0025230 | DRF Santos / ARF Registro | 25% |
+| Lucy Anne Kimi Miyamoto Yokoyama | 1130639 | DERAT / CAC 6 - Luz | 100% |
+| Luiz Fernando Antunes Machado | 0018769 | DRF Santos | 100% |
+| Marcelo Moraes Zima | 0056888 | DRF Santo André | 50% |
+| Maria Aparecida Lenquist | 0001923 | DRF Araçatuba / ARF Pereira Barreto | 50% |
+| Marilene Barone Navarro | 1292217 | DRF Marília | 25% |
+| Renata Alegri | 0062632 | DRF São José dos Campos | 100% |
+| Renato Vagner Correa | 0003578 | DRF Ribeirão Preto | 100% |
+| Risaldo Armando Freitas do Amaral | 0026599 | DERAT / CAC 3 - Tatuapé | 100% |
+| Sidnei Miyashiro | 1294421 | DRF Osasco / ARF Taboão da Serra | 100% |
+| Silvio Nobumassa Hirai | 0087898 | DERAT / CAC 1 - Paulista | 100% |
+| Tibério Cesar Magalhães Barreira | 1811745 | DRF Piracicaba / ARF Americana | 100% |
+| Vitorio Mitio Harakawa | 0087697 | DERAT / CAC 6 - Luz | 100% |
 
-<table><tr></tr><tr><td><p>EATRE - Obras (Certidão de Regularização de Obra de Construção Civil)</p></td></tr><tr><td><p>Supervisor</p></td><td><p>Matrícula SIAPE</p></td><td><p>Unidade de Lotação</p></td></tr><tr><td><p>Anderson Moreira Blanco</p></td><td><p>1378793</p></td><td><p>DERAT / CAC Santo Amaro</p></td></tr><tr><td><p>César Carlos Ribeiro</p></td><td><p>1375992</p></td><td><p>DERAT / CAC Tatuapé</p></td></tr><tr><td></td></tr><tr><td><p>Membro da equipe</p></td><td><p>Matrícula SIAPE</p></td><td><p>Unidade de Lotação</p></td><td><p>Regime de dedicação</p></td></tr><tr><td><p>Abner Soares Guimarães Netto</p></td><td><p>0935222</p></td><td><p>DERAT / CAC Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Ademar Ramos de Souza Filho</p></td><td><p>0942648</p></td><td><p>DERAT / CAC Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Ademir Miguel</p></td><td><p>1376007</p></td><td><p>DRF Osasco / CAC Osasco</p></td><td><p>100%</p></td></tr><tr><td><p>Alessandra Marujo Peixeiro</p></td><td><p>1452558</p></td><td><p>DRF Jundiaí / CAC Jundiaí</p></td><td><p>100%</p></td></tr><tr><td><p>Andréa de Moraes Cunha</p></td><td><p>1540145</p></td><td><p>CAC Franca</p></td><td><p>50%</p></td></tr><tr><td><p>Angela Rosa dos Santos Verza</p></td><td><p>1452055</p></td><td><p>CAC Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Antonio Eugenio Frare</p></td><td><p>0098507</p></td><td><p>CAC Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Carolina Sciamarelli Rela</p></td><td><p>1216391</p></td><td><p>DERAT / CAC Lapa</p></td><td><p>50%</p></td></tr><tr><td><p>Célia Assaida Doi</p></td><td><p>1540062</p></td><td><p>DERAT / CAC Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Cláudio Pereira Braz</p></td><td><p>0934014</p></td><td><p>CAC Santo André</p></td><td><p>100%</p></td></tr><tr><td><p>Dorgivaldo Jesus Santos</p></td><td><p>1452390</p></td><td><p>CAC Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Elizandra Alves Conceição</p></td><td><p>1451362</p></td><td><p>DERAT / CAC Luz</p></td><td><p>100%</p></td></tr><tr><td><p>Fabiana de Toni Marques de Oliveira</p></td><td><p>1420697</p></td><td><p>DERAT / CAC Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Fátima Kakadzo</p></td><td><p>1452473</p></td><td><p>CAC Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Flávio de Oliveira Nubiato</p></td><td><p>1111985</p></td><td><p>CAC Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Luiz Henrique Villar Guimarães</p></td><td><p>1380193</p></td><td><p>DERAT / CAC Lapa</p></td><td><p>100%</p></td></tr><tr><td><p>Maria Cristina de Carvalho</p></td><td><p>1418895</p></td><td><p>CAC Campinas</p></td><td><p>100%</p></td></tr><tr><td><p>Marina Pereira Pinto</p></td><td><p>0936153</p></td><td><p>DRF Araçatuba / ARF Pereira Barreto</p></td><td><p>100%</p></td></tr><tr><td><p>Raquel Neves da Silva</p></td><td><p>1375070</p></td><td><p>CAC Osasco</p></td><td><p>100%</p></td></tr><tr><td><p>Raul Ferrari Junior</p></td><td><p>1379351</p></td><td><p>DRF Sorocaba</p></td><td><p>100%</p></td></tr><tr><td><p>Rubens Torrano Mathias</p></td><td><p>0935157</p></td><td><p>DERAT / CAC Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Saburo Moriya</p></td><td><p>1420986</p></td><td><p>DERAT / CAC Santo Amaro</p></td><td><p>50%</p></td></tr><tr><td><p>Sergio Tetsuo Nakamiti</p></td><td><p>0936313</p></td><td><p>DRF Araçatuba / ARF Andradina</p></td><td><p>50%</p></td></tr><tr><td><p>Thais Scattolini</p></td><td><p>1761967</p></td><td><p>DRF Araçatuba / ARF Penápolis</p></td><td><p>25%</p></td></tr><tr><td><p>Ulisses Rogério Felicio</p></td><td><p>1098581</p></td><td><p>CAC / Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Wellington Chaves da Silva</p></td><td><p>1374472</p></td><td><p>CAC Barueri</p></td><td><p>100%</p></td></tr></table>
+| EATRE - Obras (Certidão de Regularização de Obra de Construção Civil) |  |  |  |
+| --- | --- | --- | --- |
+| Supervisor | Matrícula SIAPE | Unidade de Lotação |  |
+| Anderson Moreira Blanco | 1378793 | DERAT / CAC Santo Amaro |  |
+| César Carlos Ribeiro | 1375992 | DERAT / CAC Tatuapé |  |
+| Membro da equipe | Matrícula SIAPE | Unidade de Lotação | Regime de dedicação |
+| Abner Soares Guimarães Netto | 0935222 | DERAT / CAC Santo Amaro | 100% |
+| Ademar Ramos de Souza Filho | 0942648 | DERAT / CAC Santo Amaro | 100% |
+| Ademir Miguel | 1376007 | DRF Osasco / CAC Osasco | 100% |
+| Alessandra Marujo Peixeiro | 1452558 | DRF Jundiaí / CAC Jundiaí | 100% |
+| Andréa de Moraes Cunha | 1540145 | CAC Franca | 50% |
+| Angela Rosa dos Santos Verza | 1452055 | CAC Campinas | 100% |
+| Antonio Eugenio Frare | 0098507 | CAC Campinas | 100% |
+| Carolina Sciamarelli Rela | 1216391 | DERAT / CAC Lapa | 50% |
+| Célia Assaida Doi | 1540062 | DERAT / CAC Tatuapé | 100% |
+| Cláudio Pereira Braz | 0934014 | CAC Santo André | 100% |
+| Dorgivaldo Jesus Santos | 1452390 | CAC Campinas | 100% |
+| Elizandra Alves Conceição | 1451362 | DERAT / CAC Luz | 100% |
+| Fabiana de Toni Marques de Oliveira | 1420697 | DERAT / CAC Santo Amaro | 100% |
+| Fátima Kakadzo | 1452473 | CAC Campinas | 100% |
+| Flávio de Oliveira Nubiato | 1111985 | CAC Campinas | 100% |
+| Luiz Henrique Villar Guimarães | 1380193 | DERAT / CAC Lapa | 100% |
+| Maria Cristina de Carvalho | 1418895 | CAC Campinas | 100% |
+| Marina Pereira Pinto | 0936153 | DRF Araçatuba / ARF Pereira Barreto | 100% |
+| Raquel Neves da Silva | 1375070 | CAC Osasco | 100% |
+| Raul Ferrari Junior | 1379351 | DRF Sorocaba | 100% |
+| Rubens Torrano Mathias | 0935157 | DERAT / CAC Paulista | 100% |
+| Saburo Moriya | 1420986 | DERAT / CAC Santo Amaro | 50% |
+| Sergio Tetsuo Nakamiti | 0936313 | DRF Araçatuba / ARF Andradina | 50% |
+| Thais Scattolini | 1761967 | DRF Araçatuba / ARF Penápolis | 25% |
+| Ulisses Rogério Felicio | 1098581 | CAC / Paulista | 100% |
+| Wellington Chaves da Silva | 1374472 | CAC Barueri | 100% |
 
-<table><tr></tr><tr><td><p>EATRE - RetGPS (Retificação de Documento de Arrecadação - GPS)</p></td></tr><tr><td><p>Supervisor</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td></tr><tr><td><p>Anderson Moreira Blanco</p></td><td><p>01186022</p></td><td><p>DERAT / CAC 2 - Santo Amaro</p></td></tr><tr><td><p>Cesar carlos Ribeiro (substituto)</p></td><td><p>01179983</p></td><td><p>DERAT / CAC 3 - Tatuapé</p></td></tr><tr><td></td></tr><tr><td><p>Membro da equipe</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td><td><p>Regime de dedicação</p></td></tr><tr><td><p>Adriana Satie Oshiro</p></td><td><p>01180008</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Alexandre Gallonetti</p></td><td><p>01293049</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Edvaldo Alves da Silva</p></td><td><p>01217045</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>50%</p></td></tr><tr><td><p>Fabiana Cristina de Mello</p></td><td><p>01184486</p></td><td><p>DRF - Campinas/CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Fernando Akira Yamada</p></td><td><p>01171043</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>50%</p></td></tr><tr><td><p>Graziele Pimentel</p></td><td><p>01187882</p></td><td><p>Derat/CAC 1 Paulista</p></td><td><p>100%</p></td></tr><tr><td><p>Jorge Bezerra dos Santos</p></td><td><p>01185992</p></td><td><p>Derat/CAC 2 Santo Amaro</p></td><td><p>50%</p></td></tr><tr><td><p>Lucia Maria Rodrigues dos Santos</p></td><td><p>00866180</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Luciene Gomes de Santana</p></td><td><p>00878890</p></td><td><p>Derat/CAC 2 Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Lucineia Yoshie Hangai Okubo</p></td><td><p>00864738</p></td><td><p>DRF - Campinas/CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Maria Alice de Lima Souza</p></td><td><p>01187689</p></td><td><p>Derat/CAC 2 Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Paulo Shinfuku Kamiyama</p></td><td><p>00068462</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>50%</p></td></tr><tr><td><p>Pedro Augusto Reino Martins</p></td><td><p>01180705</p></td><td><p>DRF Campinas/CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Regina da Conceição da Costa</p></td><td><p>00864921</p></td><td><p>Derat/CAC 2 Santo Amaro</p></td><td><p>50%</p></td></tr><tr><td><p>Renata Caroline Martineli da Silva</p></td><td><p>01179144</p></td><td><p>Derat/CAC 3 Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Renata Moura Rodrigues</p></td><td><p>01217790</p></td><td><p>Derat/CAC 1 Paulista</p></td><td><p>50%</p></td></tr></table>
+| EATRE - RetGPS (Retificação de Documento de Arrecadação - GPS) |  |  |  |
+| --- | --- | --- | --- |
+| Supervisor | Matrícula SIAPECAD | Unidade de Lotação |  |
+| Anderson Moreira Blanco | 01186022 | DERAT / CAC 2 - Santo Amaro |  |
+| Cesar carlos Ribeiro (substituto) | 01179983 | DERAT / CAC 3 - Tatuapé |  |
+| Membro da equipe | Matrícula SIAPECAD | Unidade de Lotação | Regime de dedicação |
+| Adriana Satie Oshiro | 01180008 | Derat/CAC 3 Tatuapé | 100% |
+| Alexandre Gallonetti | 01293049 | Derat/CAC 3 Tatuapé | 100% |
+| Edvaldo Alves da Silva | 01217045 | Derat/CAC 3 Tatuapé | 50% |
+| Fabiana Cristina de Mello | 01184486 | DRF - Campinas/CAC | 50% |
+| Fernando Akira Yamada | 01171043 | Derat/CAC 3 Tatuapé | 50% |
+| Graziele Pimentel | 01187882 | Derat/CAC 1 Paulista | 100% |
+| Jorge Bezerra dos Santos | 01185992 | Derat/CAC 2 Santo Amaro | 50% |
+| Lucia Maria Rodrigues dos Santos | 00866180 | Derat/CAC 3 Tatuapé | 100% |
+| Luciene Gomes de Santana | 00878890 | Derat/CAC 2 Santo Amaro | 100% |
+| Lucineia Yoshie Hangai Okubo | 00864738 | DRF - Campinas/CAC | 50% |
+| Maria Alice de Lima Souza | 01187689 | Derat/CAC 2 Santo Amaro | 100% |
+| Paulo Shinfuku Kamiyama | 00068462 | Derat/CAC 3 Tatuapé | 50% |
+| Pedro Augusto Reino Martins | 01180705 | DRF Campinas/CAC | 50% |
+| Regina da Conceição da Costa | 00864921 | Derat/CAC 2 Santo Amaro | 50% |
+| Renata Caroline Martineli da Silva | 01179144 | Derat/CAC 3 Tatuapé | 100% |
+| Renata Moura Rodrigues | 01217790 | Derat/CAC 1 Paulista | 50% |
 
-<table><tr></tr><tr><td><p>EATRE - CNPJ (Inscrição, Alteração ou Baixa no CNPJ)</p></td></tr><tr><td><p>Supervisor</p></td><td><p>Matrícula SIAPECAD</p></td><td><p>Unidade de Lotação</p></td></tr><tr><td><p>João Carlos Gama Capistrano Neto</p></td><td></td><td><p>SRRF08/RF08/DIVIC/ECD</p></td></tr><tr><td></td></tr><tr><td><p>Membro da equipe</p></td><td><p>Matrícula SIAPE</p></td><td><p>Unidade de Lotação</p></td><td><p>Regime de dedicação</p></td></tr><tr><td><p>Ademilson Pereira Barbosa</p></td><td><p>2027523</p></td><td><p>DRF Osasco / ARF Taboão da Serra</p></td><td><p>100%</p></td></tr><tr><td><p>Adriano Caliani Moscateli</p></td><td><p>1536762</p></td><td><p>DRF Presidente Prudente / ARF Adamantina</p></td><td><p>50%</p></td></tr><tr><td><p>Alexandre Fernandes de Freitas</p></td><td><p>1725286</p></td><td><p>DRF Araraquara / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>André Luiz Barbosa da Silva</p></td><td><p>1473959</p></td><td><p>DRF São José do Rio Preto / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Aparecida de Lourdes Monteiro</p></td><td><p>932252</p></td><td><p>DRF Franca / ARF São Joaquim da Barra</p></td><td><p>50%</p></td></tr><tr><td><p>Denise Tajiri Tanaka</p></td><td><p>1336490</p></td><td><p>DERAT / CAC Tatuapé</p></td><td><p>50%</p></td></tr><tr><td><p>Dino Coelho Ocar</p></td><td><p>1451916</p></td><td><p>DRF Campinas / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Elaine Cristina Ligeiro silva</p></td><td><p>1873742</p></td><td><p>DRF Araraquara / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Eloiza Elena da Penha</p></td><td><p>1379188</p></td><td><p>DRF Guarulhos / ARF Suzano</p></td><td><p>50%</p></td></tr><tr><td><p>Fábio Ferreira Rubim</p></td><td><p>1799061</p></td><td><p>DRF Limeira / ARF Mogiu Guaçu</p></td><td><p>30%</p></td></tr><tr><td><p>Fábio Gomes Pires</p></td><td><p>13705695</p></td><td><p>DRF Araraquara / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Fabrício Mangelardo Vidotto</p></td><td><p>1448640</p></td><td><p>DRF Presidente Prudente / ARF Adamantina</p></td><td><p>50%</p></td></tr><tr><td><p>Francisco Fernandes Pereira</p></td><td><p>01293256</p></td><td><p>DRF Campinas / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Francisco Jun Okamura</p></td><td><p>0133381</p></td><td><p>DRF São Bernardo do Campo / CAC</p></td><td><p>100%</p></td></tr><tr><td><p>Geraldo Haruo Teshima</p></td><td><p>1378849</p></td><td><p>DRF Guarulhos / ARF Suzano</p></td><td><p>100%</p></td></tr><tr><td><p>Guilherme Lourenço Baleroni</p></td><td><p>1515930</p></td><td><p>DERAT / CAC Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Gustavo Jambersi de Souza</p></td><td><p>1740678</p></td><td><p>DRF Araraquara / ARF São Carlos</p></td><td><p>25%</p></td></tr><tr><td><p>Heitor Sanchez</p></td><td><p>1540125</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Henrique Toneto Júnior</p></td><td><p>57867</p></td><td><p>DRF Araraquara / ARF São Carlos</p></td><td><p>25%</p></td></tr><tr><td><p>José Damião Rodrigues</p></td><td><p>1179250</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>José Vlademir Barbosa</p></td><td><p>2028674</p></td><td><p>DRF Limeira / ARF Mogi Guaçu</p></td><td><p>30%</p></td></tr><tr><td><p>Lea Maria de Alvarenga Toledo Moreira</p></td><td><p>0133205</p></td><td><p>DRF Taubaté / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Leonardo Vianna</p></td><td><p>1540955</p></td><td><p>DRF Barueri / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Lilian Miyuki Fukuhara</p></td><td><p>1370577</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Luis Antonio Guimarães Simões</p></td><td><p>1447554</p></td><td><p>DRF Santos / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Marcelo Cagliari</p></td><td><p>1284978</p></td><td><p>DRF Presidente Prudente / ARF Adamantina</p></td><td><p>50%</p></td></tr><tr><td><p>Marcelo de Holanda Menezes</p></td><td><p>1179417</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Marcelo Vital Hernandez</p></td><td><p>1541118</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Márcia Aparecida da Silva</p></td><td><p>1497715</p></td><td><p>DRF São José do Rio Preto / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Márcia Junko Assami</p></td><td><p>1336223</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Márcio Rover Lopes Nogueira</p></td><td><p>0099017</p></td><td><p>DRF Limeira / ARF São João da Boa vista</p></td><td><p>50%</p></td></tr><tr><td><p>Márcio Untem Akamine</p></td><td><p>1545364</p></td><td><p>DRF Santos / ARF Registro</p></td><td><p>25%</p></td></tr><tr><td><p>Marcos Paulo de Lima Souza</p></td><td><p>1542564</p></td><td><p>DRF São José do Rio Preto / CAC</p></td><td><p>12,5%</p></td></tr><tr><td><p>Marcos Pedro Pessoa</p></td><td><p>1537726</p></td><td><p>DRF Santo André / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Maria Cristina Correa Mancini</p></td><td><p>2031562</p></td><td><p>DRF Campinas / ARF Indaiatuba</p></td><td><p>50%</p></td></tr><tr><td><p>Maria das Graças Dallocchio</p></td><td><p>0099016</p></td><td><p>DRF Campinas / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Maria Lúcia de Araújo</p></td><td><p>0098899</p></td><td><p>DRF São José do Rio Preto / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Marisa Martins Borges</p></td><td><p>87717</p></td><td><p>DRF Araraquara / ARF São Carlos</p></td><td><p>25%</p></td></tr><tr><td><p>Mateus Moneda Manoel</p></td><td><p>1799064</p></td><td><p>DRF Araraquara / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Neiseane Figliuolo Uchoa Barcellos</p></td><td><p>1265870</p></td><td><p>DRF Campinas / ARF Indaiatuba</p></td><td><p>50%</p></td></tr><tr><td><p>Nivaldo Maluta</p></td><td><p>1334815</p></td><td><p>DRF Sorocaba /ARF Tatuí</p></td><td><p>40%</p></td></tr><tr><td><p>Omar dos Santos Freitas Júnior</p></td><td><p>1180826</p></td><td><p>DRF São José dos Campos / CAC</p></td><td><p>100%</p></td></tr><tr><td><p>Oswaldo Amato Júnior</p></td><td><p>1334761</p></td><td><p>DRF Taubaté / ARF Ubatuba</p></td><td><p>50%</p></td></tr><tr><td><p>Paulo Eduardo Dantas</p></td><td><p>1539727</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Paulo Teixeira Cavalcanti</p></td><td><p>0099317</p></td><td><p>DERAT / CAC Santo Amaro</p></td><td><p>100%</p></td></tr><tr><td><p>Regina Célia Martinho Araújo</p></td><td><p>1541182</p></td><td><p>DRF Sorocaba / ARF São Roque</p></td><td><p>25%</p></td></tr><tr><td><p>Renata Rezende Zago</p></td><td><p>1537268</p></td><td><p>DRF Santos / CAC</p></td><td><p>100%</p></td></tr><tr><td><p>Renato Chimelli de Jesus</p></td><td><p>1541185</p></td><td><p>DRF São José do Rio Preto / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Renato Dantas de Lucas</p></td><td><p>1449663</p></td><td><p>DRF Araraquara / CAC</p></td><td><p>25%</p></td></tr><tr><td><p>Ricardo Salmeron Navarro</p></td><td><p>1539727</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Rogério Alexandre Marinho Martin</p></td><td><p>1376494</p></td><td><p>DERAT / DIVIC / ECD</p></td><td><p>100%</p></td></tr><tr><td><p>Rogério Rodrigues</p></td><td><p>0149877</p></td><td><p>DRF Campinas / CAC</p></td><td><p>50%</p></td></tr><tr><td><p>Sérgio Péssica da Silveira</p></td><td><p>1418746</p></td><td><p>DRF Franca / ARF São Joaquim da Barra</p></td><td><p>50%</p></td></tr><tr><td><p>Simone Aparecida de Oliveira Bueno</p></td><td><p>1376777</p></td><td><p>DRF Jundiaí / CAC</p></td><td><p>30%</p></td></tr><tr><td><p>Sônia Maria Peinado Dantas</p></td><td><p>0133251</p></td><td><p>DERAT / CAC CNPJ</p></td><td><p>100%</p></td></tr><tr><td><p>Sônia Regina Neves Santos</p></td><td><p>1352485</p></td><td><p>DERAT / CAC Tatuapé</p></td><td><p>100%</p></td></tr><tr><td><p>Stephane Malheiros Launay</p></td><td><p>1722150</p></td><td><p>DRF Franca / ARF São Joaquim da Barra</p></td><td><p>50%</p></td></tr><tr><td><p>Valter Roberto Soares</p></td><td><p>1778610</p></td><td><p>DRF Marília / ARF Tupã</p></td><td><p>20%</p></td></tr></table>
+| EATRE - CNPJ (Inscrição, Alteração ou Baixa no CNPJ) |  |  |  |
+| --- | --- | --- | --- |
+| Supervisor | Matrícula SIAPECAD | Unidade de Lotação |  |
+| João Carlos Gama Capistrano Neto |  | SRRF08/RF08/DIVIC/ECD |  |
+| Membro da equipe | Matrícula SIAPE | Unidade de Lotação | Regime de dedicação |
+| Ademilson Pereira Barbosa | 2027523 | DRF Osasco / ARF Taboão da Serra | 100% |
+| Adriano Caliani Moscateli | 1536762 | DRF Presidente Prudente / ARF Adamantina | 50% |
+| Alexandre Fernandes de Freitas | 1725286 | DRF Araraquara / CAC | 25% |
+| André Luiz Barbosa da Silva | 1473959 | DRF São José do Rio Preto / CAC | 25% |
+| Aparecida de Lourdes Monteiro | 932252 | DRF Franca / ARF São Joaquim da Barra | 50% |
+| Denise Tajiri Tanaka | 1336490 | DERAT / CAC Tatuapé | 50% |
+| Dino Coelho Ocar | 1451916 | DRF Campinas / CAC | 50% |
+| Elaine Cristina Ligeiro silva | 1873742 | DRF Araraquara / CAC | 50% |
+| Eloiza Elena da Penha | 1379188 | DRF Guarulhos / ARF Suzano | 50% |
+| Fábio Ferreira Rubim | 1799061 | DRF Limeira / ARF Mogiu Guaçu | 30% |
+| Fábio Gomes Pires | 13705695 | DRF Araraquara / CAC | 50% |
+| Fabrício Mangelardo Vidotto | 1448640 | DRF Presidente Prudente / ARF Adamantina | 50% |
+| Francisco Fernandes Pereira | 01293256 | DRF Campinas / CAC | 50% |
+| Francisco Jun Okamura | 0133381 | DRF São Bernardo do Campo / CAC | 100% |
+| Geraldo Haruo Teshima | 1378849 | DRF Guarulhos / ARF Suzano | 100% |
+| Guilherme Lourenço Baleroni | 1515930 | DERAT / CAC Santo Amaro | 100% |
+| Gustavo Jambersi de Souza | 1740678 | DRF Araraquara / ARF São Carlos | 25% |
+| Heitor Sanchez | 1540125 | DERAT / CAC CNPJ | 100% |
+| Henrique Toneto Júnior | 57867 | DRF Araraquara / ARF São Carlos | 25% |
+| José Damião Rodrigues | 1179250 | DERAT / CAC CNPJ | 100% |
+| José Vlademir Barbosa | 2028674 | DRF Limeira / ARF Mogi Guaçu | 30% |
+| Lea Maria de Alvarenga Toledo Moreira | 0133205 | DRF Taubaté / CAC | 25% |
+| Leonardo Vianna | 1540955 | DRF Barueri / CAC | 50% |
+| Lilian Miyuki Fukuhara | 1370577 | DERAT / CAC CNPJ | 100% |
+| Luis Antonio Guimarães Simões | 1447554 | DRF Santos / CAC | 25% |
+| Marcelo Cagliari | 1284978 | DRF Presidente Prudente / ARF Adamantina | 50% |
+| Marcelo de Holanda Menezes | 1179417 | DERAT / CAC CNPJ | 100% |
+| Marcelo Vital Hernandez | 1541118 | DERAT / CAC CNPJ | 100% |
+| Márcia Aparecida da Silva | 1497715 | DRF São José do Rio Preto / CAC | 25% |
+| Márcia Junko Assami | 1336223 | DERAT / CAC CNPJ | 100% |
+| Márcio Rover Lopes Nogueira | 0099017 | DRF Limeira / ARF São João da Boa vista | 50% |
+| Márcio Untem Akamine | 1545364 | DRF Santos / ARF Registro | 25% |
+| Marcos Paulo de Lima Souza | 1542564 | DRF São José do Rio Preto / CAC | 12,5% |
+| Marcos Pedro Pessoa | 1537726 | DRF Santo André / CAC | 50% |
+| Maria Cristina Correa Mancini | 2031562 | DRF Campinas / ARF Indaiatuba | 50% |
+| Maria das Graças Dallocchio | 0099016 | DRF Campinas / CAC | 25% |
+| Maria Lúcia de Araújo | 0098899 | DRF São José do Rio Preto / CAC | 25% |
+| Marisa Martins Borges | 87717 | DRF Araraquara / ARF São Carlos | 25% |
+| Mateus Moneda Manoel | 1799064 | DRF Araraquara / CAC | 50% |
+| Neiseane Figliuolo Uchoa Barcellos | 1265870 | DRF Campinas / ARF Indaiatuba | 50% |
+| Nivaldo Maluta | 1334815 | DRF Sorocaba /ARF Tatuí | 40% |
+| Omar dos Santos Freitas Júnior | 1180826 | DRF São José dos Campos / CAC | 100% |
+| Oswaldo Amato Júnior | 1334761 | DRF Taubaté / ARF Ubatuba | 50% |
+| Paulo Eduardo Dantas | 1539727 | DERAT / CAC CNPJ | 100% |
+| Paulo Teixeira Cavalcanti | 0099317 | DERAT / CAC Santo Amaro | 100% |
+| Regina Célia Martinho Araújo | 1541182 | DRF Sorocaba / ARF São Roque | 25% |
+| Renata Rezende Zago | 1537268 | DRF Santos / CAC | 100% |
+| Renato Chimelli de Jesus | 1541185 | DRF São José do Rio Preto / CAC | 25% |
+| Renato Dantas de Lucas | 1449663 | DRF Araraquara / CAC | 25% |
+| Ricardo Salmeron Navarro | 1539727 | DERAT / CAC CNPJ | 100% |
+| Rogério Alexandre Marinho Martin | 1376494 | DERAT / DIVIC / ECD | 100% |
+| Rogério Rodrigues | 0149877 | DRF Campinas / CAC | 50% |
+| Sérgio Péssica da Silveira | 1418746 | DRF Franca / ARF São Joaquim da Barra | 50% |
+| Simone Aparecida de Oliveira Bueno | 1376777 | DRF Jundiaí / CAC | 30% |
+| Sônia Maria Peinado Dantas | 0133251 | DERAT / CAC CNPJ | 100% |
+| Sônia Regina Neves Santos | 1352485 | DERAT / CAC Tatuapé | 100% |
+| Stephane Malheiros Launay | 1722150 | DRF Franca / ARF São Joaquim da Barra | 50% |
+| Valter Roberto Soares | 1778610 | DRF Marília / ARF Tupã | 20% |

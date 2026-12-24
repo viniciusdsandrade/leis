@@ -59,10 +59,20 @@ NÍSIA TRINDADE LIMA
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE - INE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE SAÚDE BUCAL - ESB CARGA HORÁRIA DIFERENCIADA PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>231180</p></td>      <td rowspan="1" colspan="1"><p>RUSSAS</p></td>      <td rowspan="1" colspan="1"><p>0002264048</p></td>      <td rowspan="1" colspan="1"><p>ESB 40h - Equipe de Saúde Bucal de 40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>1 eSB 40h</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td></tr>
+<tr><td>CE</td><td>231180</td><td>RUSSAS</td><td>0002264048</td><td>ESB 40h - Equipe de Saúde Bucal de 40 horas</td></tr>
+<tr><td colspan="3">1 MUNICÍPIO</td><td colspan="2">1 eSB 40h</td></tr>
+</table>
 
 ## ANEXO II
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE - INE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE SAÚDE BUCAL - ESB - COM CARGA HORÁRIA DIFERENCIADA PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411990</p></td>      <td rowspan="1" colspan="1"><p>PONTA GROSSA</p></td>      <td rowspan="1" colspan="1"><p>0002365715</p></td>      <td rowspan="1" colspan="1"><p>Equipe de Saúde Bucal Carga Horária Diferenciada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>1 eSB CH Dif</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td></tr>
+<tr><td>PR</td><td>411990</td><td>PONTA GROSSA</td><td>0002365715</td><td>Equipe de Saúde Bucal Carga Horária Diferenciada</td></tr>
+<tr><td colspan="3">1 MUNICÍPIO</td><td colspan="2">1 eSB CH Dif</td></tr>
+</table>

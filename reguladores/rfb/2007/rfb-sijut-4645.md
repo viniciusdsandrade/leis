@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4645/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4645/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4645"
-sha256_texto: "d498c4a1d2922c8bd79195719d6a0c14dc77d9bc4802943f0338555d7dd6804e"
+sha256_texto: "16b35e218a79183d8c1486f0d560690ec3e07b7dc9e0fe854c3d0f7f6703e5cd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 40, de 10 de setembro de 2007
@@ -29,7 +29,9 @@ Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço Axis Mentol 20
 
 :
 
-<table>      <tbody>        <tr>          <td>            <p>                        Classe             Fiscal                        </p>            <div>            </div>          </td>          <td>            <p>Embalagem                        </p>            <div>            </div>          </td>          <td>            <p>Marca             Comercial                        </p>            <div>            </div>          </td>          <td>            <p>Versão                        </p>            <div>            </div>          </td>          <td>            <p>Vigência                        </p>            <div>            </div>          </td>        </tr>        <tr>          <td>            <p>I                        </p>            <div>            </div>          </td>          <td>            <p>Maço                        </p>            <div>            </div>          </td>          <td>            <p>Axis                        </p>            <div>            </div>          </td>          <td>            <p>Mentol                        </p>            <div>            </div>          </td>          <td>            <p>20/8/2007                        </p></td>        </tr>      </tbody>    </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Axis | Mentol | 20/8/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

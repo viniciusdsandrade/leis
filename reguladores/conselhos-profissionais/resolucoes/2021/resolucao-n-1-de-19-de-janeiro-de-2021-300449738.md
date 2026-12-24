@@ -37,7 +37,13 @@ CONSIDERANDO o decidido pelo plenário em sessão realizada em 19 de janeiro de 
 
 **Art. 1º** - Atualizar os valores de Diárias para conselheiros efetivos e suplentes por deslocamento interestadual; diárias para convocados; diárias para funcionários; Verba Indenizatória (jeton) e Verba Indenizatória de representação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Diárias para conselheiros efetivos e suplentes por deslocamento interestadual</p></td>      <td rowspan="1" colspan="1"><p>R$ 900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Diárias para convocados</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Diárias para funcionários</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Verba Indenizatória (jeton)</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Verba Indenizatória de Representação</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>     </tr>    </tbody>   </table>
+| ITENS | DIÁRIA | VALOR |
+| --- | --- | --- |
+| I | Diárias para conselheiros efetivos e suplentes por deslocamento interestadual | R$ 900,00 |
+| II | Diárias para convocados | R$ 800,00 |
+| III | Diárias para funcionários | R$ 600,00 |
+| IV | Verba Indenizatória (jeton) | R$ 600,00 |
+| V | Verba Indenizatória de Representação | R$ 450,00 |
 
 **Art. 2º** - O artigo 3º da Resolução CRMMA nº 001/2020 passa a vigorar com a seguinte redação:
 

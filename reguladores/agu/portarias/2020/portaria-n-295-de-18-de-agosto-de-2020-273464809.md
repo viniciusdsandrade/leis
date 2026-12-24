@@ -21,7 +21,9 @@ O ADVOGADO-GERAL DA UNIÃO, no uso das atribuições que lhe confere o art. 4º,
 
 **Art. 1º** Proceder à alocação da Função Comissionada do Poder Executivo de Coordenador, código FCPE 101.3, integrante da Estrutura Regimental da Advocacia-Geral da União, da seguinte forma:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>FUNÇÃO</p></td><td rowspan="1" colspan="1"><p>DE</p></td><td rowspan="1" colspan="1"><p>PARA</p></td></tr><tr><td rowspan="1" colspan="1"><p>FCPE 101.3</p><p>(código 2101321)</p></td><td rowspan="1" colspan="1"><p>Departamento de Assuntos Extrajudiciais da Consultoria-Geral da União (CGU)</p></td><td rowspan="1" colspan="1"><p>Coordenação-Geral de Defesa da Probidade, do Departamento de Patrimônio Público e Probidade, da Procuradoria-Geral da União (PGU)</p></td></tr></table>
+| FUNÇÃO | DE | PARA |
+| --- | --- | --- |
+| FCPE 101.3<br>(código 2101321) | Departamento de Assuntos Extrajudiciais da Consultoria-Geral da União (CGU) | Coordenação-Geral de Defesa da Probidade, do Departamento de Patrimônio Público e Probidade, da Procuradoria-Geral da União (PGU) |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

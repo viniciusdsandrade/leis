@@ -21,11 +21,22 @@ Dispoe sobre a Abertura de Crédito Adicional Suplementar ao Orçamento do Exerc
 
 O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no uso de suas atribuições legais e regimentais, CONSIDERANDO o que preceitua a Resolução CFC nº 1161 de 13 de fevereiro de 2009 e a Lei nº 4.320/64, CONSIDERANDO a análise da execução orçamentária, onde foi verificada a necessidade de se proceder aos ajustes entre dotações orçamentárias, CONSIDERANDO o parecer favorável da Câmara de Controle Interno do CRCCE, resolve ad referendum: Art.1º. Abrir crédito adicional suplementar ao Orçamento do Conselho Regional de Contabilidade do Ceará para o exercício financeiro de 2019 no valor de R$ 37.380,00 (trinta e sete mil trezentos e oitenta reais) decorrente do excesso de arrecadação proveniente da alienação de bens móveis conforme demonstrado:
 
-<table><tr></tr><tr><td><p>RUBRICA</p></td><td><p>DESCRIÇÃO</p></td><td><p>SUPLEMENTAÇÃO</p></td></tr><tr><td><p>6.2.2.2.01.01.001</p></td><td><p>MÓVEIS E UTENSÍLIOS DE ESCRITÓRIO</p></td><td><p>1.830,00</p></td></tr><tr><td><p>6.2.2.2.01.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>350,00</p></td></tr><tr><td><p>6.2.2.2.01.01.005</p></td><td><p>VEÍCULOS</p></td><td><p>34.800,00</p></td></tr><tr><td><p>6.2.2.2.01.01.006</p></td><td><p>EQUIP. DE PROCESSAMENTO</p></td><td><p>400,00</p></td></tr><tr><td></td><td><p>TOTAL SUPLEMENTAÇÃO</p></td><td><p>37.380,00</p></td></tr></table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.2.2.01.01.001 | MÓVEIS E UTENSÍLIOS DE ESCRITÓRIO | 1.830,00 |
+| 6.2.2.2.01.01.002 | MÁQUINAS E EQUIPAMENTOS | 350,00 |
+| 6.2.2.2.01.01.005 | VEÍCULOS | 34.800,00 |
+| 6.2.2.2.01.01.006 | EQUIP. DE PROCESSAMENTO | 400,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 37.380,00 |
 
 **Art. 2º.** O recurso da abertura do crédito adicional será utilizado para suplementar a seguinte dotação:
 
-<table><tr></tr><tr><td><p>RUBRICA</p></td><td><p>DESCRIÇÃO</p></td><td><p>SUPLEMENTAÇÃO</p></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>9.611,01</p></td></tr><tr><td><p>6.3.2.1.03.01.003</p></td><td><p>INSTALAÇÕES</p></td><td><p>21.740,62</p></td></tr><tr><td><p>6.3.2.1.03.01.006</p></td><td><p>EQUIP. DE PROCESSAMENTO DE DADOS</p></td><td><p>6.028,37</p></td></tr><tr><td></td><td><p>TOTAL SUPLEMENTAÇÃO</p></td><td><p>37.380,00</p></td></tr></table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 9.611,01 |
+| 6.3.2.1.03.01.003 | INSTALAÇÕES | 21.740,62 |
+| 6.3.2.1.03.01.006 | EQUIP. DE PROCESSAMENTO DE DADOS | 6.028,37 |
+|  | TOTAL SUPLEMENTAÇÃO | 37.380,00 |
 
 **Art. 3º.** Esta resolução entra em vigor na data de sua assinatura.
 

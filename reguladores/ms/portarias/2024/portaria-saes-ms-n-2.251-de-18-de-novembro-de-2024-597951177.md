@@ -39,7 +39,9 @@ TRANSPLANTE DE PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 22 RJ 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Tiago Noguchi Machuca, cirurgião torácico, CRM 1300229 - RJ</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 22 RJ 08
+
+VIII - membro: Tiago Noguchi Machuca, cirurgião torácico, CRM 1300229 - RJ
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 2.095, de 16 de setembro de 2024, publicada no Diário Oficial da União nº 184, de 23 de setembro de 2024, Seção 1, página 203, o membro a seguir:
 
@@ -47,7 +49,9 @@ TRANSPLANTE DE PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 23 RJ 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Tiago Noguchi Machuca, cirurgião torácico, CRM 1300229 - RJ</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 23 RJ 34
+
+VIII - membro: Tiago Noguchi Machuca, cirurgião torácico, CRM 1300229 - RJ
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 6º, da Portaria SAES/MS nº 101, de 02 de fevereiro de 2021, publicada no Diário Oficial da União nº 25, de 05 de fevereiro de 2021, Seção 1, página 191, o membro a seguir:
 
@@ -55,7 +59,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 SP 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Renato Garcia, oftalmologista, CRM 109092 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 SP 02
+
+IV - membro: Renato Garcia, oftalmologista, CRM 109092 - SP.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 10, da Portaria SAES/MS nº 2.117, de 23 de setembro de 2024, publicada no Diário Oficial da União nº 186, de 25 de setembro de 2024, Seção 1, página 154, o membro a seguir:
 
@@ -63,7 +69,11 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 16 SP 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Guilherme Henrique Vieira Lima, ortopedista e traumatologista, CRM 132043 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Luís Gustavo Prata Nascimento, ortopedista e traumatologista, CRM 97934 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 16 SP 30
+
+XIV - membro: Guilherme Henrique Vieira Lima, ortopedista e traumatologista, CRM 132043 - SP;
+
+XV - membro: Luís Gustavo Prata Nascimento, ortopedista e traumatologista, CRM 97934 - SP.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 96, de 31 de janeiro de 2023, publicada no Diário Oficial da União nº 30, de 10 de fevereiro de 2023, Seção 1, página 131, o membro a seguir:
 
@@ -71,7 +81,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 RS 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Helena Martins Balbé, clínica médica e nefrologista, CRM 44126 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 RS 06
+
+XV - membro: Helena Martins Balbé, clínica médica e nefrologista, CRM 44126 - RS.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 1.488, de 22 de fevereiro de 2024, art. 9°, publicada no Diário Oficial da União nº 38, de 26 de fevereiro de 2024, Seção 1, página 87, o membro a seguir:
 
@@ -79,7 +91,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 20 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Guilherme Krahl, cirurgião geral e cardiovascular, CRM 24091 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 20 RS 03
+
+IX - membro: Guilherme Krahl, cirurgião geral e cardiovascular, CRM 24091 - RS.
 
 **Art. 7º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43430/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43430/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43430"
-sha256_texto: "911e216660210dafea692f1b35b71a594eeedb16a474e474395c14192f544ca2"
+sha256_texto: "d20c318b03bad22b5d0bf3ae4deef7dc1a03f242d47d6b1f51d8c95961142f21"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 173, de 28 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>RAVI S/A SERVIÇOS E    ADMINISTRAÇÕES</p>    </td>    <td>    <p>01.123.131/0001-29</p>    </td>    <td>    <p>19515.722930/2012-98</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| RAVI S/A SERVIÇOS E ADMINISTRAÇÕES | 01.123.131/0001-29 | 19515.722930/2012-98 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

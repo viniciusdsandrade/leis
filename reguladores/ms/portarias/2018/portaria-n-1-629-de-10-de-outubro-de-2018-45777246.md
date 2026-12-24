@@ -35,7 +35,13 @@ FÍGADO 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 99 MG 15</p></td></tr><tr><td><p>II - membro: Guilherme Augusto Cruz Machado, cirurgião do aparelho digestivo, CRM 46540;</p></td></tr><tr><td><p>III - membro: Frederico Dallis Fonseca de Toledo, cancerologia cirúrgica, CRM 35636;</p><p>IV - membro: Leonardo Belga Ottoni Porto, cirurgia geral, CRM 30646.</p></td></tr></table>
+I - Nº do SNT: 1 02 99 MG 15
+
+II - membro: Guilherme Augusto Cruz Machado, cirurgião do aparelho digestivo, CRM 46540;
+
+III - membro: Frederico Dallis Fonseca de Toledo, cancerologia cirúrgica, CRM 35636;
+
+IV - membro: Leonardo Belga Ottoni Porto, cirurgia geral, CRM 30646.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.261 SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, página 119, os membros a seguir:
 
@@ -43,7 +49,41 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 18 DF 01</p></td></tr><tr><td><p>II - membro: Ana Paula Pereira Santana Lemes Canuto, nefrologista, CRM 17825;</p><p>III - membro: Felipe Nonato Dutra da Silva, nefrologista, CRM 20432;</p></td></tr><tr><td><p>IV - membro: Joanna Cecília Silva Ribeiro, nefrologista, CRM 15492;</p><p>V - membro: Flávia Lara Barcelos, nefrologista, CRM 14457;</p><p>VI - membro: Ruth Bittar Souto, nefrologista, CRM 8028;</p></td></tr><tr><td><p>VII - membro: Marcelo Pereira Lodônio, nefrologista, CRM 10184;</p><p>VIII - membro: Aderivaldo Cabral Dias Filho, urologista, CRM 11238;</p><p>IX - membro: Eduardo Saraiva Pimentel, urologista, CRM 8868;</p></td></tr><tr><td><p>X - membro: Fernando Victor do Carmo, urologista, CRM 14465;</p><p>XI - membro: Germano Adelino Gallo, urologista, CRM 17287;</p><p>XII - membro: Guilherme Antônio Veloso Coaracy, urologista, CRM 12124;</p></td></tr><tr><td><p>XIII - membro: João Paulo Majella de Godoy Morais, urologista, CRM 13712;</p><p>XIV - membro: Jorge Alexandre Ferreira Cavendish, urologista, CRM 5559;</p></td></tr><tr><td><p>XV - membro: João Emerson Alencar Santos, urologista, CRM 10932;</p><p>XVI - membro: João Ricardo Alves, urologista, CRM 12109;</p><p>XVII - membro: Lívia Maria da Paz Portela Judice, urologista, CRM 14451;</p></td></tr><tr><td><p>XVIII - membro: Wallace Guedes Borges, urologista, CRM 11530.</p></td></tr></table>
+I - Nº do SNT: 1 01 18 DF 01
+
+II - membro: Ana Paula Pereira Santana Lemes Canuto, nefrologista, CRM 17825;
+
+III - membro: Felipe Nonato Dutra da Silva, nefrologista, CRM 20432;
+
+IV - membro: Joanna Cecília Silva Ribeiro, nefrologista, CRM 15492;
+
+V - membro: Flávia Lara Barcelos, nefrologista, CRM 14457;
+
+VI - membro: Ruth Bittar Souto, nefrologista, CRM 8028;
+
+VII - membro: Marcelo Pereira Lodônio, nefrologista, CRM 10184;
+
+VIII - membro: Aderivaldo Cabral Dias Filho, urologista, CRM 11238;
+
+IX - membro: Eduardo Saraiva Pimentel, urologista, CRM 8868;
+
+X - membro: Fernando Victor do Carmo, urologista, CRM 14465;
+
+XI - membro: Germano Adelino Gallo, urologista, CRM 17287;
+
+XII - membro: Guilherme Antônio Veloso Coaracy, urologista, CRM 12124;
+
+XIII - membro: João Paulo Majella de Godoy Morais, urologista, CRM 13712;
+
+XIV - membro: Jorge Alexandre Ferreira Cavendish, urologista, CRM 5559;
+
+XV - membro: João Emerson Alencar Santos, urologista, CRM 10932;
+
+XVI - membro: João Ricardo Alves, urologista, CRM 12109;
+
+XVII - membro: Lívia Maria da Paz Portela Judice, urologista, CRM 14451;
+
+XVIII - membro: Wallace Guedes Borges, urologista, CRM 11530.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.182 SAS/MS, de 31 de julho de 2018, publicada no Diário Oficial da União nº 147, de 1 de agosto de 2018, Seção 1, página 65, o membro a seguir:
 
@@ -51,7 +91,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 12 PR 03</p></td></tr><tr><td><p>II - membro: Hélio Martinez Cebrian, ortopedista e traumatologista, CRM 2796.</p></td></tr></table>
+I - Nº do SNT: 1 12 12 PR 03
+
+II - membro: Hélio Martinez Cebrian, ortopedista e traumatologista, CRM 2796.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

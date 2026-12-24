@@ -31,4 +31,6 @@ Presidente do Comitê Executivo de Gestão
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Alíquota</p></td><td><p>Quota</p></td><td><p>Prazo</p></td><td><p>Início</p></td><td><p>Resolução</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Ex 002 - Contra a Hepatite A</p></td><td><p>0%</p></td><td><p>4.500.000 doses</p></td><td><p>12 meses</p></td><td><p>24/10/2018</p></td><td><p>78/2018</p></td></tr></table>
+| NCM | Descrição | Alíquota | Quota | Prazo | Início | Resolução |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3002.20.29 | Ex 002 - Contra a Hepatite A | 0% | 4.500.000 doses | 12 meses | 24/10/2018 | 78/2018 |

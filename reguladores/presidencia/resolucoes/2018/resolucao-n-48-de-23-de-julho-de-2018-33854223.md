@@ -23,7 +23,10 @@ Concede redução temporária da alíquota do Imposto de Importação ao amparo 
 
 **Art. 1º** Fica alterada para dois por cento, por um período de seis meses, conforme quota discriminada, a alíquota**ad valorem**do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>- Fios de alta tenacidade de poliésteres, mesmo texturizados</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex.</p></td><td><p>4.200 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 5402.20.00 | - Fios de alta tenacidade de poliésteres, mesmo texturizados |  |
+|  | Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex. | 4.200 toneladas |
 
 **Art. 2º** A alíquota correspondente ao código 5402.20.00 da Nomenclatura Comum do Mercosul, constante do Anexo I da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, fica assinalada com o sinal gráfico \*\* enquanto vigorar a redução tarifária de que trata o art. 1º desta Resolução.
 

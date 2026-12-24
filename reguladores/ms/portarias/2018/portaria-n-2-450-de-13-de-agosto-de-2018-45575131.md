@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>PROPONENTE</p> 			</td> 			<td> 			<p>Nº EMAD II</p> 			</td> 			<td> 			<p>Nº EMAP</p> 			</td> 			<td> 			<p>VALOR ANUAL EMAD II</p> 			</td> 			<td> 			<p>VALOR ANUAL EMAP</p> 			</td> 			<td> 			<p>VALOR ANUAL TOTAL</p> 			</td> 			<td> 			<p>Nº SAIPS EMAD II</p> 			</td> 			<td> 			<p>Nº SAIPS EMAP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Satuba (sede)/ Santa Luzia do Norte</p> 			</td> 			<td> 			<p>270890</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>R$ 408.000,00</p> 			</td> 			<td> 			<p>R$72.000,00</p> 			</td> 			<td> 			<p>R$ 480.000,00</p> 			</td> 			<td> 			<p>32419</p> 			</td> 			<td> 			<p>41538</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD II | Nº EMAP | VALOR ANUAL EMAD II | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | Nº SAIPS EMAD II | Nº SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Satuba (sede)/ Santa Luzia do Norte | 270890 | Municipal | 1 | 1 | R$ 408.000,00 | R$72.000,00 | R$ 480.000,00 | 32419 | 41538 |

@@ -103,4 +103,11 @@ ANEXO I - TABELA DAS DIÁRIAS
 
 (Resolução CRCDF nº 229/2021)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DESTINO</strong></p></td>      <td rowspan="1" colspan="1"><p>VALOR UNITÁRIO DA DIÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Viagens Nacionais</p></td>      <td rowspan="1" colspan="1"><p>R$ 497,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2 - Viagens Internacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1 - Nova Zelândia, Austrália, Suécia, Noruega, Dinamarca, Finlândia, Holanda, Países Asiáticos, Estados Unidos, Suíça, Canadá, França, Alemanha, Itália, Inglaterra.</p></td>      <td rowspan="1" colspan="1"><p>U$ 350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2 - Demais países</p></td>      <td rowspan="1" colspan="1"><p>U$ 300,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>DESTINO</strong></td><td>VALOR UNITÁRIO DA DIÁRIA</td></tr>
+<tr><td>1 - Viagens Nacionais</td><td>R$ 497,00</td></tr>
+<tr><td colspan="2">2 - Viagens Internacionais</td></tr>
+<tr><td>2.1 - Nova Zelândia, Austrália, Suécia, Noruega, Dinamarca, Finlândia, Holanda, Países Asiáticos, Estados Unidos, Suíça, Canadá, França, Alemanha, Itália, Inglaterra.</td><td>U$ 350,00</td></tr>
+<tr><td>2.2 - Demais países</td><td>U$ 300,00</td></tr>
+</table>

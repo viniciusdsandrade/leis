@@ -37,7 +37,41 @@ EDUARDO AZEVEDO RODRIGUES
 
 ## ANEXO I — GARANTIAS FÍSICAS DE ENERGIA DAS PEQUENAS CENTRAIS HIDRELÉTRICAS - LEILÃO "A-6" DE 2018
 
-<table><tr></tr><tr><td><p>Pequena Central Hidrelétrica</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Açungui 2E</p></td><td><p>Açungui</p></td><td><p>PR</p></td><td><p>5,900</p></td><td><p>3,12</p></td></tr><tr><td><p>Alto Guaporé 2</p></td><td><p>Guaporé</p></td><td><p>MT</p></td><td><p>7,000</p></td><td><p>5,01</p></td></tr><tr><td><p>Baixo Verde I</p></td><td><p>Verde</p></td><td><p>MS</p></td><td><p>27,000</p></td><td><p>21,26</p></td></tr><tr><td><p>Baixo Verde III</p></td><td><p>Verde</p></td><td><p>MS</p></td><td><p>25,000</p></td><td><p>18,87</p></td></tr><tr><td><p>Boa Vista II</p></td><td><p>Marrecas</p></td><td><p>PR</p></td><td><p>24,000</p></td><td><p>13,56[1]</p></td></tr><tr><td><p>Brejaúba</p></td><td><p>Peixe</p></td><td><p>MG</p></td><td><p>15,926</p></td><td><p>6,56</p></td></tr><tr><td><p>Cachoeira Alegre</p></td><td><p>Sirinhaém</p></td><td><p>PE</p></td><td><p>1,600</p></td><td><p>0,67</p></td></tr><tr><td><p>Cachoeira Cinco Veados</p></td><td><p>Toropi</p></td><td><p>RS</p></td><td><p>16,227</p></td><td><p>8,31[2]</p></td></tr><tr><td><p>Cachoeira da Onça</p></td><td><p>Sirinhaém</p></td><td><p>PE</p></td><td><p>3,470</p></td><td><p>1,53</p></td></tr><tr><td><p>Campo Belo</p></td><td><p>Vacas Gordas</p></td><td><p>SC</p></td><td><p>9,948</p></td><td><p>4,25</p></td></tr><tr><td><p>Caramujo</p></td><td><p>Caramujo</p></td><td><p>MT</p></td><td><p>3,520</p></td><td><p>2,05</p></td></tr><tr><td><p>COR 092</p></td><td><p>Corumbá</p></td><td><p>GO</p></td><td><p>30,000</p></td><td><p>18,25</p></td></tr><tr><td><p>COR 113</p></td><td><p>Corumbá</p></td><td><p>GO</p></td><td><p>30,000</p></td><td><p>18,43</p></td></tr><tr><td><p>COR 140</p></td><td><p>Corumbá</p></td><td><p>GO</p></td><td><p>30,000</p></td><td><p>18,04</p></td></tr><tr><td><p>COR 181</p></td><td><p>Corumbá</p></td><td><p>GO</p></td><td><p>25,000</p></td><td><p>15,32</p></td></tr><tr><td><p>Cortês III</p></td><td><p>Sirinhaém</p></td><td><p>PE</p></td><td><p>1,900</p></td><td><p>0,81</p></td></tr><tr><td><p>Dois Saltos</p></td><td><p>Rio dos Patos</p></td><td><p>PR</p></td><td><p>30,000</p></td><td><p>15,47</p></td></tr><tr><td><p>Fazenda do Salto</p></td><td><p>Sapucaia</p></td><td><p>PR</p></td><td><p>9,850</p></td><td><p>5,41</p></td></tr><tr><td><p>Fazenda Santana</p></td><td><p>do Braço</p></td><td><p>RJ</p></td><td><p>9,594</p></td><td><p>5,74</p></td></tr><tr><td><p>Ilha das Flores</p></td><td><p>Sirinhaém</p></td><td><p>PE</p></td><td><p>8,000</p></td><td><p>3,30</p></td></tr><tr><td><p>Lacerdópolis</p></td><td><p>Rio do Peixe</p></td><td><p>SC</p></td><td><p>9,600</p></td><td><p>5,47</p></td></tr><tr><td><p>Leão</p></td><td><p>Irani</p></td><td><p>SC</p></td><td><p>6,500</p></td><td><p>3,19</p></td></tr><tr><td><p>Macacos</p></td><td><p>Jaguariaíva</p></td><td><p>PR</p></td><td><p>9,900</p></td><td><p>6,00</p></td></tr><tr><td><p>Monjolo</p></td><td><p>do Peixe</p></td><td><p>MG</p></td><td><p>13,580</p></td><td><p>5,35</p></td></tr><tr><td><p>Muçungo</p></td><td><p>Arraial Velho</p></td><td><p>GO</p></td><td><p>7,000</p></td><td><p>3,00</p></td></tr><tr><td><p>Pira</p></td><td><p>do Peixe</p></td><td><p>SC</p></td><td><p>20,453</p></td><td><p>9,79[2]</p></td></tr><tr><td><p>Poço Fundo</p></td><td><p>Machado</p></td><td><p>MG</p></td><td><p>30,000</p></td><td><p>17,08[3]</p></td></tr><tr><td><p>Rincão São Miguel</p></td><td><p>Toropi</p></td><td><p>RS</p></td><td><p>9,750</p></td><td><p>4,19</p></td></tr><tr><td><p>Salgado</p></td><td><p>São Bartolomeu</p></td><td><p>GO</p></td><td><p>16,000</p></td><td><p>8,78</p></td></tr><tr><td><p>Sede II</p></td><td><p>Potiribu</p></td><td><p>RS</p></td><td><p>7,000</p></td><td><p>2,89</p></td></tr><tr><td><p>Sertãozinho</p></td><td><p>Claro</p></td><td><p>GO</p></td><td><p>16,000</p></td><td><p>8,56</p></td></tr><tr><td><p>Sumidouro</p></td><td><p>Santo Antônio</p></td><td><p>MG</p></td><td><p>14,880</p></td><td><p>5,19</p></td></tr><tr><td><p>Tio Hugo</p></td><td><p>Jacui</p></td><td><p>RS</p></td><td><p>9,800</p></td><td><p>4,43</p></td></tr></table>
+| Pequena Central Hidrelétrica | Rio | UF | Potência Instalada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Açungui 2E | Açungui | PR | 5,900 | 3,12 |
+| Alto Guaporé 2 | Guaporé | MT | 7,000 | 5,01 |
+| Baixo Verde I | Verde | MS | 27,000 | 21,26 |
+| Baixo Verde III | Verde | MS | 25,000 | 18,87 |
+| Boa Vista II | Marrecas | PR | 24,000 | 13,56[1] |
+| Brejaúba | Peixe | MG | 15,926 | 6,56 |
+| Cachoeira Alegre | Sirinhaém | PE | 1,600 | 0,67 |
+| Cachoeira Cinco Veados | Toropi | RS | 16,227 | 8,31[2] |
+| Cachoeira da Onça | Sirinhaém | PE | 3,470 | 1,53 |
+| Campo Belo | Vacas Gordas | SC | 9,948 | 4,25 |
+| Caramujo | Caramujo | MT | 3,520 | 2,05 |
+| COR 092 | Corumbá | GO | 30,000 | 18,25 |
+| COR 113 | Corumbá | GO | 30,000 | 18,43 |
+| COR 140 | Corumbá | GO | 30,000 | 18,04 |
+| COR 181 | Corumbá | GO | 25,000 | 15,32 |
+| Cortês III | Sirinhaém | PE | 1,900 | 0,81 |
+| Dois Saltos | Rio dos Patos | PR | 30,000 | 15,47 |
+| Fazenda do Salto | Sapucaia | PR | 9,850 | 5,41 |
+| Fazenda Santana | do Braço | RJ | 9,594 | 5,74 |
+| Ilha das Flores | Sirinhaém | PE | 8,000 | 3,30 |
+| Lacerdópolis | Rio do Peixe | SC | 9,600 | 5,47 |
+| Leão | Irani | SC | 6,500 | 3,19 |
+| Macacos | Jaguariaíva | PR | 9,900 | 6,00 |
+| Monjolo | do Peixe | MG | 13,580 | 5,35 |
+| Muçungo | Arraial Velho | GO | 7,000 | 3,00 |
+| Pira | do Peixe | SC | 20,453 | 9,79[2] |
+| Poço Fundo | Machado | MG | 30,000 | 17,08[3] |
+| Rincão São Miguel | Toropi | RS | 9,750 | 4,19 |
+| Salgado | São Bartolomeu | GO | 16,000 | 8,78 |
+| Sede II | Potiribu | RS | 7,000 | 2,89 |
+| Sertãozinho | Claro | GO | 16,000 | 8,56 |
+| Sumidouro | Santo Antônio | MG | 14,880 | 5,19 |
+| Tio Hugo | Jacui | RS | 9,800 | 4,43 |
 
 [1]O montante de 13,56 MWmed é referente a garantia física total do empreendimento após a ampliação.
 
@@ -47,8 +81,35 @@ EDUARDO AZEVEDO RODRIGUES
 
 ## ANEXO II — GARANTIAS FÍSICAS DE ENERGIA DAS PEQUENAS CENTRAIS HIDRELÉTRICAS - LEILÃO "A-6" DE 2018
 
-<table><tr></tr><tr><td><p>Pequena Central Hidrelétrica</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada(MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Cortês I</p></td><td><p>Sirinhaém</p></td><td><p>PE</p></td><td><p>1,400</p></td><td><p>0,56</p></td></tr><tr><td><p>Cortês II</p></td><td><p>Sirinhaém</p></td><td><p>PE</p></td><td><p>4,700</p></td><td><p>2,04</p></td></tr><tr><td><p>Jesuíta</p></td><td><p>Juruena</p></td><td><p>MT</p></td><td><p>22,300</p></td><td><p>18,83</p></td></tr></table>
+| Pequena Central Hidrelétrica | Rio | UF | Potência Instalada(MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Cortês I | Sirinhaém | PE | 1,400 | 0,56 |
+| Cortês II | Sirinhaém | PE | 4,700 | 2,04 |
+| Jesuíta | Juruena | MT | 22,300 | 18,83 |
 
 ## ANEXO III — GARANTIAS FÍSICAS DE ENERGIA DAS CENTRAIS GERADORAS HIDRELÉTRICAS - LEILÃO "A-6" DE 2018
 
-<table><tr></tr><tr><td><p>Central Geradora Hidrelétrica</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada(MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Acqua</p></td><td><p>Correntes</p></td><td><p>MT</p></td><td><p>5,000</p></td><td><p>4,39</p></td></tr><tr><td><p>Ano Bom</p></td><td><p>Ano Bom</p></td><td><p>SC</p></td><td><p>3,45</p></td><td><p>1,47</p></td></tr><tr><td><p>Antônio Prado</p></td><td><p>Gavião</p></td><td><p>MG</p></td><td><p>1,000</p></td><td><p>0,80</p></td></tr><tr><td><p>Aristides Maia de Souza</p></td><td><p>Lajeado Gavião</p></td><td><p>SC</p></td><td><p>1,050</p></td><td><p>0,51</p></td></tr><tr><td><p>Bonfim</p></td><td><p>Ribeirão Bonfim</p></td><td><p>GO</p></td><td><p>2,600</p></td><td><p>1,89</p></td></tr><tr><td><p>Botelho</p></td><td><p>Rio do Alho</p></td><td><p>SC</p></td><td><p>1,000</p></td><td><p>0,59</p></td></tr><tr><td><p>Canastra</p></td><td><p>Suaçuí Grande</p></td><td><p>MG</p></td><td><p>4,000</p></td><td><p>2,03</p></td></tr><tr><td><p>Diamantino</p></td><td><p>Diamantino</p></td><td><p>GO</p></td><td><p>3,000</p></td><td><p>2,22</p></td></tr><tr><td><p>Garcia de Angelina</p></td><td><p>Garcia</p></td><td><p>SC</p></td><td><p>2,000</p></td><td><p>1,32</p></td></tr><tr><td><p>Igrejinha</p></td><td><p>Ijuizinho</p></td><td><p>RS</p></td><td><p>4,850</p></td><td><p>2,27</p></td></tr><tr><td><p>Maria da Fé</p></td><td><p>Córrego do Cambuí</p></td><td><p>MG</p></td><td><p>3,000</p></td><td><p>1,85</p></td></tr><tr><td><p>Marombas I</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>3,300</p></td><td><p>1,59</p></td></tr><tr><td><p>Marombas II</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>1,800</p></td><td><p>0,86</p></td></tr><tr><td><p>Nova Ponte Queimada II</p></td><td><p>Rio Casca</p></td><td><p>MG</p></td><td><p>3,000</p></td><td><p>1,94</p></td></tr><tr><td><p>Ouro Branco</p></td><td><p>Mourão</p></td><td><p>PR</p></td><td><p>4,000</p></td><td><p>2,85</p></td></tr><tr><td><p>Paraju</p></td><td><p>Jucu Braço Norte</p></td><td><p>ES</p></td><td><p>2,500</p></td><td><p>1,56</p></td></tr><tr><td><p>Quilombo</p></td><td><p>Ribeirão do Quilombo</p></td><td><p>RJ</p></td><td><p>3,000</p></td><td><p>2,04</p></td></tr><tr><td><p>Ramada</p></td><td><p>Antoninha</p></td><td><p>SC</p></td><td><p>3,500</p></td><td><p>1,89</p></td></tr><tr><td><p>Ribeirão do Salto</p></td><td><p>Ribeirão do Salto</p></td><td><p>GO</p></td><td><p>3,000</p></td><td><p>2,20</p></td></tr><tr><td><p>São Félix</p></td><td><p>São Félix</p></td><td><p>MG</p></td><td><p>2,000</p></td><td><p>1,29</p></td></tr><tr><td><p>Serra Negra</p></td><td><p>Ribeirão da Conceição</p></td><td><p>MG</p></td><td><p>3,000</p></td><td><p>1,82</p></td></tr><tr><td><p>Serra Vermelha</p></td><td><p>Taquari</p></td><td><p>MT</p></td><td><p>3,000</p></td><td><p>2,08</p></td></tr></table>
+| Central Geradora Hidrelétrica | Rio | UF | Potência Instalada(MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Acqua | Correntes | MT | 5,000 | 4,39 |
+| Ano Bom | Ano Bom | SC | 3,45 | 1,47 |
+| Antônio Prado | Gavião | MG | 1,000 | 0,80 |
+| Aristides Maia de Souza | Lajeado Gavião | SC | 1,050 | 0,51 |
+| Bonfim | Ribeirão Bonfim | GO | 2,600 | 1,89 |
+| Botelho | Rio do Alho | SC | 1,000 | 0,59 |
+| Canastra | Suaçuí Grande | MG | 4,000 | 2,03 |
+| Diamantino | Diamantino | GO | 3,000 | 2,22 |
+| Garcia de Angelina | Garcia | SC | 2,000 | 1,32 |
+| Igrejinha | Ijuizinho | RS | 4,850 | 2,27 |
+| Maria da Fé | Córrego do Cambuí | MG | 3,000 | 1,85 |
+| Marombas I | Marombas | SC | 3,300 | 1,59 |
+| Marombas II | Marombas | SC | 1,800 | 0,86 |
+| Nova Ponte Queimada II | Rio Casca | MG | 3,000 | 1,94 |
+| Ouro Branco | Mourão | PR | 4,000 | 2,85 |
+| Paraju | Jucu Braço Norte | ES | 2,500 | 1,56 |
+| Quilombo | Ribeirão do Quilombo | RJ | 3,000 | 2,04 |
+| Ramada | Antoninha | SC | 3,500 | 1,89 |
+| Ribeirão do Salto | Ribeirão do Salto | GO | 3,000 | 2,20 |
+| São Félix | São Félix | MG | 2,000 | 1,29 |
+| Serra Negra | Ribeirão da Conceição | MG | 3,000 | 1,82 |
+| Serra Vermelha | Taquari | MT | 3,000 | 2,08 |

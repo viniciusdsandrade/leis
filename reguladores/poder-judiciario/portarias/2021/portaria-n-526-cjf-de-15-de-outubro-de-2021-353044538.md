@@ -23,7 +23,14 @@ O PRESIDENTE DO CONSELHO DA JUSTIÇA FEDERAL, no uso de suas atribuições legai
 
 **Art. 1º** Estabelecer as datas das sessões ordinárias e virtuais do Plenário do Conselho da Justiça Federal, do período de fevereiro a agosto de 2022, da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Sessões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária: dia 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária: dia 28</p><p>Sessão virtual: iniciando no dia 14, às 9h, e encerrando no dia 16, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária: dia 25</p><p>Sessão virtual: iniciando no dia 6, às 9h, e encerrando no dia 8, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária: dia 30</p><p>Sessão virtual: iniciando no dia 18, às 9h, e encerrando no dia 20, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária: dia 27</p><p>Sessão virtual: iniciando no dia 13, às 9h, e encerrando no dia 15, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária: dia 22</p><p>Sessão virtual: iniciando no dia 3, às 9h, e encerrando no dia 5, às 18h</p></td>     </tr>    </tbody>   </table>
+| Mês | Sessões |
+| --- | --- |
+| Fevereiro | Sessão ordinária: dia 21 |
+| Março | Sessão ordinária: dia 28<br>Sessão virtual: iniciando no dia 14, às 9h, e encerrando no dia 16, às 18h |
+| Abril | Sessão ordinária: dia 25<br>Sessão virtual: iniciando no dia 6, às 9h, e encerrando no dia 8, às 18h |
+| Maio | Sessão ordinária: dia 30<br>Sessão virtual: iniciando no dia 18, às 9h, e encerrando no dia 20, às 18h |
+| Junho | Sessão ordinária: dia 27<br>Sessão virtual: iniciando no dia 13, às 9h, e encerrando no dia 15, às 18h |
+| Agosto | Sessão ordinária: dia 22<br>Sessão virtual: iniciando no dia 3, às 9h, e encerrando no dia 5, às 18h |
 
 **Art. 2º** Os dias e horários das sessões poderão ser alterados, caso haja necessidade.
 

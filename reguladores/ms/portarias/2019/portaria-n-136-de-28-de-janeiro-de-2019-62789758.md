@@ -33,7 +33,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento (UPA Araçagy, nova), localizada no Município de São José de Ribamar (MA), a seguir discriminado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>PROPOSTA</p></td><td><p>CUSTEIO</p></td><td><p>Nº DE PROFISSIONAIS MÉDICOS 24H</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>NUP - SEI</p></td><td><p>VALOR ANUAL DE QUALIFICAÇÃO R$</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>MA</p></td><td><p>São José de Ribamar</p></td><td><p>211120</p></td><td><p>6847587</p></td><td><p>53773</p></td><td><p>Opção VIII</p></td><td><p>9 (nove)</p></td><td><p>82.03</p></td><td><p>25000.217690/2012-15</p></td><td><p>3.900.000,00</p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | PROPOSTA | CUSTEIO | Nº DE PROFISSIONAIS MÉDICOS 24H | CÓDIGO DE INCENTIVO | NUP - SEI | VALOR ANUAL DE QUALIFICAÇÃO R$ | GESTÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | São José de Ribamar | 211120 | 6847587 | 53773 | Opção VIII | 9 (nove) | 82.03 | 25000.217690/2012-15 | 3.900.000,00 | Estadual |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGUE/DAHU/SAS/MS, conforme § 1º do art. 83 da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48474/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48474/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48474"
-sha256_texto: "a76c5eaca3b1ae8702b6d30ae5946daf0055d2e81e5746876a3b301df7947b46"
+sha256_texto: "5057727318d22642819e0cdf0b20090fb58cd6feb57598c4bd64ca90b6a75c0e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 78, de 2 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 \- Baixa, de ofício, da empresa abaixo relacionada, por inexistência de fato:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>16.166.852/0001-93</p>    </td>    <td>    <p>RAVELE LOCAÇÃO DE SERVIÇOS    LTDA</p>    </td>    <td>    <p>10580.008.642/2007-10</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 16.166.852/0001-93 | RAVELE LOCAÇÃO DE SERVIÇOS LTDA | 10580.008.642/2007-10 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

@@ -148,4 +148,8 @@ Cláusula décima Este protocolo entra em vigor na data de sua publicação no D
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td rowspan="2"> <p>Código NCM/SH</p> </td> <td rowspan="2"> <p>Descrição</p> </td> <td rowspan="2"> <p>MVA (%) Original</p> </td> <td></td> </tr><tr><td></td> </tr><tr><td> <p>9503.00</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</p> </td> <td> <p>44,00</p> </td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td rowspan="2">MVA (%) Original</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>9503.00</td><td>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</td><td>44,00</td><td></td></tr>
+</table>

@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 99 SP 39</p></td></tr><tr><td><p>I - denominação: HORP Hospital do Olho Rio Preto/ Hospital do Olho Rio Preto LTDA</p></td></tr><tr><td><p>II - CNPJ: 51.846.871/0001-61</p></td></tr><tr><td><p>III - CNES: 2097656</p></td></tr><tr><td><p>IV - endereço: Avenida José Munia, nº 4500, Bairro: Nova Redentora, São Jose do Rio Preto/SP, CEP: 15.090-500.</p></td></tr></table>
+Nº do SNT: 2 11 99 SP 39
+
+I - denominação: HORP Hospital do Olho Rio Preto/ Hospital do Olho Rio Preto LTDA
+
+II - CNPJ: 51.846.871/0001-61
+
+III - CNES: 2097656
+
+IV - endereço: Avenida José Munia, nº 4500, Bairro: Nova Redentora, São Jose do Rio Preto/SP, CEP: 15.090-500.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +57,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 12 20 SP 01</p></td></tr><tr><td><p>I - denominação: Hospital Moriah/ Rede Moriah Saúde LTDA</p></td></tr><tr><td><p>II - CNPJ: 19.056.055/0001-41</p></td></tr><tr><td><p>III - CNES: 7644167</p></td></tr><tr><td><p>IV - endereço: Alameda dos Guaramomis, nº 1.177, Bairro: Planalto Paulista, São Paulo/SP, CEP: 04.076-012.</p></td></tr></table>
+Nº do SNT: 2 12 20 SP 01
+
+I - denominação: Hospital Moriah/ Rede Moriah Saúde LTDA
+
+II - CNPJ: 19.056.055/0001-41
+
+III - CNES: 7644167
+
+IV - endereço: Alameda dos Guaramomis, nº 1.177, Bairro: Planalto Paulista, São Paulo/SP, CEP: 04.076-012.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico ao estabelecimento de saúde a seguir identificado:
 
@@ -59,7 +75,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 19 MG 13</p></td></tr><tr><td><p>I - denominação: Hospital de Clinicas de Uberlândia/ Universidade Federal de Uberlândia</p></td></tr><tr><td><p>II - CNPJ: 25.648.387/0001-18</p></td></tr><tr><td><p>III - CNES: 2146355</p></td></tr><tr><td><p>IV - endereço: Avenida Pará, nº 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.</p></td></tr></table>
+Nº do SNT: 2 21 19 MG 13
+
+I - denominação: Hospital de Clinicas de Uberlândia/ Universidade Federal de Uberlândia
+
+II - CNPJ: 25.648.387/0001-18
+
+III - CNES: 2146355
+
+IV - endereço: Avenida Pará, nº 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -67,7 +91,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 SP 02</p></td></tr><tr><td><p>I - responsável técnico: Mauricio Povoa Barbosa, ortopedista e traumatologista, CRM 87166;</p></td></tr><tr><td><p>II - membro: Alexandre Povoa Barbosa, ortopedista e traumatologista, CRM 90739;</p></td></tr><tr><td><p>III - membro: Marco Aurelio Silverio Neves, ortopedista e traumatologista, CRM 90831;</p></td></tr><tr><td><p>IV - membro: Marco Kawamura Demange, ortopedista e traumatologista, CRM 100483.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 02
+
+I - responsável técnico: Mauricio Povoa Barbosa, ortopedista e traumatologista, CRM 87166;
+
+II - membro: Alexandre Povoa Barbosa, ortopedista e traumatologista, CRM 90739;
+
+III - membro: Marco Aurelio Silverio Neves, ortopedista e traumatologista, CRM 90831;
+
+IV - membro: Marco Kawamura Demange, ortopedista e traumatologista, CRM 100483.
 
 **Art. 5º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -75,7 +107,11 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 19 MG 31</p></td></tr><tr><td><p>I - membro: Luiz Cláudio de Carvalho Duarte, hematologista e hemoterapeuta, CRM 38815;</p></td></tr><tr><td><p>II - membro: Virgílio da Costa Farnese, hematologista e hemoterapeuta, CRM 51372.</p></td></tr></table>
+Nº do SNT 1 21 19 MG 31
+
+I - membro: Luiz Cláudio de Carvalho Duarte, hematologista e hemoterapeuta, CRM 38815;
+
+II - membro: Virgílio da Costa Farnese, hematologista e hemoterapeuta, CRM 51372.
 
 **Art. 6°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -83,7 +119,13 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 02 SP 90</p></td></tr><tr><td><p>I - responsável técnico: Jorge Luiz Dias, oftalmologista, CRM 74218;</p></td></tr><tr><td><p>II - membro: Flávia Pettersen Soares, oftalmologista, CRM 123211;</p></td></tr><tr><td><p>III - membro: Thais Shiota Tanaka, oftalmologista, CRM 135673.</p></td></tr></table>
+Nº do SNT 1 11 02 SP 90
+
+I - responsável técnico: Jorge Luiz Dias, oftalmologista, CRM 74218;
+
+II - membro: Flávia Pettersen Soares, oftalmologista, CRM 123211;
+
+III - membro: Thais Shiota Tanaka, oftalmologista, CRM 135673.
 
 **Art. 7º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

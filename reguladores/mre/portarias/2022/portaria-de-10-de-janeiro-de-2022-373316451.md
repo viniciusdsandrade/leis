@@ -21,6 +21,10 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do Passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcio Abreu Caldas</p></td>      <td rowspan="1" colspan="1"><p>Capitão de Mar e Guerra</p></td>      <td rowspan="1" colspan="1"><p>Joint Training Center (JTC) - Amã, Reino Haxemita da Jordânia</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>26/03/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Horta Piancó</p></td>      <td rowspan="1" colspan="1"><p>Coronel</p></td>      <td rowspan="1" colspan="1"><p>Joint Training Center (JTC) - Amã, Reino Haxemita da Jordânia</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>26/03/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre de Mello Ferreira</p></td>      <td rowspan="1" colspan="1"><p>Tenente-Coronel</p></td>      <td rowspan="1" colspan="1"><p>Joint Training Center (JTC) - Amã, Reino Haxemita da Jordânia</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>26/03/2023</p></td>     </tr>    </tbody>   </table>
+| Nome | Função | Missão | Órgão | Validade do Passaporte |
+| --- | --- | --- | --- | --- |
+| Marcio Abreu Caldas | Capitão de Mar e Guerra | Joint Training Center (JTC) - Amã, Reino Haxemita da Jordânia | Ministério da Defesa | 26/03/2023 |
+| André Horta Piancó | Coronel | Joint Training Center (JTC) - Amã, Reino Haxemita da Jordânia | Ministério da Defesa | 26/03/2023 |
+| Alexandre de Mello Ferreira | Tenente-Coronel | Joint Training Center (JTC) - Amã, Reino Haxemita da Jordânia | Ministério da Defesa | 26/03/2023 |
 
 CARLOS ALBERTO FRANCO FRANÇA

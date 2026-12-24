@@ -49,4 +49,6 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>N º DA PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310730</p></td>      <td rowspan="1" colspan="1"><p>BOCAIUVA</p></td>      <td rowspan="1" colspan="1"><p>IOFM INSTITUTO DE OLHOS FREDERICO MURTA</p></td>      <td rowspan="1" colspan="1"><p>9621369</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>151736</p></td>      <td rowspan="1" colspan="1"><p>05.06 - - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | N º DA PROPOSTA SAIPS | CÓDIGO DE DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310730 | BOCAIUVA | IOFM INSTITUTO DE OLHOS FREDERICO MURTA | 9621369 | MUNICIPAL | 151736 | 05.06 - - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |

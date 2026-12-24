@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62712/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62712"
-sha256_texto: "3a1db90e9f2d25f71e2be4f3f72d8ccb2f7d1840ba71e8406c92cab6097c4a4f"
+sha256_texto: "343ad405b0e5105a74406b9a991000d066ce09ca123a8b34b254a9a77c7c79b6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 48, de 31 de março de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 39(trinta e nove) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROYAL  			SALUTE 38 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 3 garrafas de 700 ml, 40 GL, idade 38 anos</p>  		</td>  		<td>  			<p>39</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| ROYAL SALUTE 38 YEARS | Caixas de 3 garrafas de 700 ml, 40 GL, idade 38 anos | 39 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

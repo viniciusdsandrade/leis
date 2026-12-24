@@ -27,7 +27,16 @@ CONSIDERANDO as solicitações da Secretaria de Tributação do Estado do Rio Gr
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada</strong>:<strong>RIO GRANDE DO NORTE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>INSCRIÇÃO ESTADUAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RAZÃO SOCIAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>46.379.809/0002-58</p></td>      <td rowspan="1" colspan="1"><p>20.607.665-7</p></td>      <td rowspan="1" colspan="1"><p>3R OPERAÇÕES MARÍTIMAS LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>33.443.860/0002-30</p></td>      <td rowspan="1" colspan="1"><p>20.531.135-0</p></td>      <td rowspan="1" colspan="1"><p>3R MACAU S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>44.186.763/0002-25</p></td>      <td rowspan="1" colspan="1"><p>20.605.739-3</p></td>      <td rowspan="1" colspan="1"><p>3R POTIGUAR S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>03.605.739/0003-87</p></td>      <td rowspan="1" colspan="1"><p>20.085.079-2</p></td>      <td rowspan="1" colspan="1"><p>3R PESCADA S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>52.127.214/0003-99</p></td>      <td rowspan="1" colspan="1"><p>20.022.367-4</p></td>      <td rowspan="1" colspan="1"><p>3R AREIA BRANCA S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada</strong>:<strong>RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>UF</strong></td><td><strong>CNPJ</strong></td><td><strong>INSCRIÇÃO ESTADUAL</strong></td><td><strong>RAZÃO SOCIAL</strong></td></tr>
+<tr><td>6</td><td>RN</td><td>46.379.809/0002-58</td><td>20.607.665-7</td><td>3R OPERAÇÕES MARÍTIMAS LTDA.</td></tr>
+<tr><td>7</td><td>RN</td><td>33.443.860/0002-30</td><td>20.531.135-0</td><td>3R MACAU S.A.</td></tr>
+<tr><td>8</td><td>RN</td><td>44.186.763/0002-25</td><td>20.605.739-3</td><td>3R POTIGUAR S.A.</td></tr>
+<tr><td>9</td><td>RN</td><td>03.605.739/0003-87</td><td>20.085.079-2</td><td>3R PESCADA S.A.</td></tr>
+<tr><td>10</td><td>RN</td><td>52.127.214/0003-99</td><td>20.022.367-4</td><td>3R AREIA BRANCA S.A.</td></tr>
+</table>
 
 ".
 

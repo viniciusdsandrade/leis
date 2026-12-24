@@ -43,4 +43,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>Proposta</p></td><td><p>SIPAR</p></td><td><p>Portaria de Revogação</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Repassado</p></td></tr><tr><td><p>AL</p></td><td><p>Arapiraca</p></td><td><p>270030</p></td><td><p>UPA 24h, Porte II, nova</p></td><td><p>12198.693000/</p><p>3120-01</p></td><td><p>25000.105410/</p><p>2012-19</p></td><td><p>PT 1.169 de 16/05/2017</p></td><td><p>R$ 2.000.000,00</p></td><td><p>R$ 260.000,00</p></td></tr></table>
+| UF | Município | IBGE | Descrição | Proposta | SIPAR | Portaria de Revogação | Valor da Proposta | Valor Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Arapiraca | 270030 | UPA 24h, Porte II, nova | 12198.693000/<br>3120-01 | 25000.105410/<br>2012-19 | PT 1.169 de 16/05/2017 | R$ 2.000.000,00 | R$ 260.000,00 |

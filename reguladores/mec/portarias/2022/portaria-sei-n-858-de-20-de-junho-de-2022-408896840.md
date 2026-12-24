@@ -27,7 +27,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 32: Departamento de Ciências Administrativas - Processo nº 23071.911658/2022-71 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CRISTINA CAMILA TELES SALDANHA</p></td>      <td rowspan="1" colspan="1"><p>8,38</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CRISTINA CAMILA TELES SALDANHA | 8,38 |
 
 2 - Edital nº 46/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 34: Departamento de Farmácia - Processo nº 23071.913873/2022-18 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>BOLIVAR RALISSON AMARO</p></td>      <td rowspan="1" colspan="1"><p>9,22</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | BOLIVAR RALISSON AMARO | 9,22 |
 
 3 - Edital nº 47/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +47,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 35: Departamento de Farmácia - Processo nº 23071.913877/2022-07 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TAMIRES GUEDES CALDEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>VANESSA CRISTINA ESTEVAM BITTENCOURT</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>PALOMA ESTEVES DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>7,07</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TAMIRES GUEDES CALDEIRA | 8,16 |
+| 2º | VANESSA CRISTINA ESTEVAM BITTENCOURT | 7,98 |
+| 3º | PALOMA ESTEVES DE CARVALHO | 7,07 |
 
 4 - Edital nº 48/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +59,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 36: Departamento de Farmácia - Processo nº 23071.913869/2022-29 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANA CAROLINA MENEZES MENDONÇA VALENTE</p></td>      <td rowspan="1" colspan="1"><p>7,28</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ANA CAROLINA MENEZES MENDONÇA VALENTE | 7,28 |
 
 5 - Edital nº 51/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +69,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 37: Departamento de Nutrição - Processo nº 23071.913153/2022-58 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ROBERTA DE OLIVEIRA BERNARDES</p></td>      <td rowspan="1" colspan="1"><p>8,26</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ROBERTA DE OLIVEIRA BERNARDES | 8,26 |
 
 6 - Edital nº 52/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -67,7 +79,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 6.1.1 - Seleção nº 38: Departamento de Finanças e Controladoria - Processo nº 23071.914413/2022-85 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NAIELLY LOPES MARQUES</p></td>      <td rowspan="1" colspan="1"><p>6,75</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | NAIELLY LOPES MARQUES | 6,75 |
 
 7 - Edital nº 53/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -75,7 +89,12 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 7.1.1 - Seleção nº 39: Departamento de Letras - Processo nº 23071.914844/2022-88 - Nº Vagas: 02 (duas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LILIAN SILVA SCHER</p></td>      <td rowspan="1" colspan="1"><p>7,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO LUCAS DE CASTRO SOUZA</p></td>      <td rowspan="1" colspan="1"><p>7,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>VÂNIA GOMES DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>7,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LEOMAR FRANCISCO</p></td>      <td rowspan="1" colspan="1"><p>6,88</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LILIAN SILVA SCHER | 7,72 |
+| 2º | PEDRO LUCAS DE CASTRO SOUZA | 7,56 |
+| 3º | VÂNIA GOMES DE ALMEIDA | 7,50 |
+| 4º | LEOMAR FRANCISCO | 6,88 |
 
 8 - Edital nº 54/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -83,7 +102,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 8.1.1 - Seleção nº 40: Departamento de Cirurgia - Processo nº 23071.914104/2022-86 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SERGIO FRANCA DE SOUZA FILHO</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | SERGIO FRANCA DE SOUZA FILHO | 6,69 |
 
 9 - Edital nº 56/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -91,7 +112,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 9.1.1 - Seleção nº 42: Departamento de Clínica Odontológica - Processo nº 23071.915213/2022-19 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PAULA RIBEIRO GARCIA</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>KARIME DE CASTRO PAIVA</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PAULA RIBEIRO GARCIA | 8,60 |
+| 2º | KARIME DE CASTRO PAIVA | 7,60 |
 
 10 - Edital nº 61/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -99,7 +123,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 10.1.1 - Seleção nº 45: Departamento de Física - Processo nº 23071.915293/2022-90 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SIMPLICIANO CASTARDELLI DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | SIMPLICIANO CASTARDELLI DOS REIS | 8,20 |
 
 11 - Edital nº 62/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -107,7 +133,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 11.1.1 - Seleção nº 46: Departamento de Fundamentos da Educação Física - Processo nº 23071.916838/2022-85 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARCIO LUIS DE LACIO</p></td>      <td rowspan="1" colspan="1"><p>8,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>HIAGO LEANDRO RODRIGUES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,67</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARCIO LUIS DE LACIO | 8,12 |
+| 2º | HIAGO LEANDRO RODRIGUES DE SOUZA | 6,67 |
 
 12 - Edital nº 63/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -115,7 +144,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 12.1.1 - Seleção nº 47: Departamento de Engenharia Sanitária e Ambiental - Processo nº 23071.916619/2022-81 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JULIANA DE OLIVEIRA CARNEIRO BRUM</p></td>      <td rowspan="1" colspan="1"><p>6,62</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JULIANA DE OLIVEIRA CARNEIRO BRUM | 6,62 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

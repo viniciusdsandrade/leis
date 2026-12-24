@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69305/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69305/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69305"
-sha256_texto: "2f1a3efb3876a73c666a52d69e800f82a891fb4d4509f7c9f070df4f012b21c9"
+sha256_texto: "fbf232204a1ae6c22207a53a63ed7d0e75122d47c5db91d7bc18270dba629c75"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BHE nº 214, de 25 de outubro de 2012
@@ -25,7 +25,11 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE/MG, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas no art. 5º, inciso II, combinado com o art. 3º, inciso VI, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, e no art. 5°, inciso III, da mesma Lei – constatação de lançamento de ofício de débito(s) previdenciário(s) , as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de novembro de 2012, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>NOME  													EMPRESARIAL   													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>17.281.676/0001-01  													  													</p>  												</td>  												<td>  													<p>Gráfica  													Planalto Ltda   													</p>  												</td>  												<td>  													<p>10680.725904/2012-35  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>22.442.370/0001-11  													  													</p>  												</td>  												<td>  													<p>R&amp;M  													Artes Gráficas Ltda   													</p>  												</td>  												<td>  													<p>10680.725907/2012-79  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>26.384.784/0001-92  													  													</p>  												</td>  												<td>  													<p>CPMT  													Engenharia e Montagem Ltda   													</p>  												</td>  												<td>  													<p>10680.725880/2012-14  													  													</p>  												</td>  											</tr>  										</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 17.281.676/0001-01 | Gráfica Planalto Ltda | 10680.725904/2012-35 |
+| 22.442.370/0001-11 | R&amp;M Artes Gráficas Ltda | 10680.725907/2012-79 |
+| 26.384.784/0001-92 | CPMT Engenharia e Montagem Ltda | 10680.725880/2012-14 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

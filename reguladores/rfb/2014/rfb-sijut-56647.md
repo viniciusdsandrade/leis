@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56647/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56647/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56647"
-sha256_texto: "bcf59ec16cedbe101627dacf9f6b7b88e086c1cf855093b5e9ce958b6600ad9e"
+sha256_texto: "a0b68b010cd322ec24aa2e41cb6132b12a85a78c4064bb0d5bfb95d8c147bfe3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 46, de 2 de setembro de 2014
@@ -25,11 +25,16 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 1º** Incluído(s) no Registro Especial de Bebidas nº-06107/131, na atividade de Engarrafador, do estabelecimento da empresa LIGUORI LIGUORI & CIA LTDA – ME, CNPJ: 21.462.353/0001-83, sito à Fazenda Gurita, S/N, Distrito de Ibitira, município de Martinho Campos/MG , CEP: 35.607-000, o(s) produto(s)/marca(s) comercial(s)/capacidade(s), conforme relacionado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Ligurita  			Prata</p>  		</td>  		<td>  			<p>600  			ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- |
+| Aguardente de Cana | Ligurita Prata | 600 ml |
 
 **Art. 2º** Consolidada a lista de produtos da referida empresa, em relação ao registro especial já referido, conforme relacionado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Ligurita</p>  		</td>  		<td>  			<p>300  			e 600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Ligurita  			Prata</p>  		</td>  		<td>  			<p>600  			ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- |
+| Aguardente de Cana | Ligurita | 300 e 600 ml |
+| Aguardente de Cana | Ligurita Prata | 600 ml |
 
 **Art. 3º** Este ato declaratório somente terá validade, após a sua publicação no Diário Oficial da União.
 

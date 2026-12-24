@@ -27,4 +27,42 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Unidade Produtora</p></td><td><p>COTA Toneladas</p></td></tr><tr><td><p>AL</p></td><td><p>Central Açucareira Santo Antônio - Filial Camaragibe</p></td><td><p>1.611,92</p></td></tr><tr><td><p>AL</p></td><td><p>S/ A Leão Irmãos Açúcar e Álcool</p></td><td><p>1.142,54</p></td></tr><tr><td><p>AL</p></td><td><p>Cooperativa de Colonização Agropecuária Indústria Pindorama LTDA</p></td><td><p>1.028,09</p></td></tr><tr><td><p>AL</p></td><td><p>Cooperativa Agrícola do Vale do Satuba - Copervales</p></td><td><p>2.052,07</p></td></tr><tr><td><p>AL</p></td><td><p>Industrial Porto Rico S/ A</p></td><td><p>1.453,42</p></td></tr><tr><td><p>AL</p></td><td><p>Usina Santa Clotilde S/ A</p></td><td><p>971,67</p></td></tr><tr><td><p>AL</p></td><td><p>Cia. Açucareira Usina Santa Maria S/ A</p></td><td><p>365,03</p></td></tr><tr><td><p>AL</p></td><td><p>Central Açucareira Santo Antônio S/ A</p></td><td><p>3.996,25</p></td></tr><tr><td><p>AL</p></td><td><p>Usinas Reunidas Seresta S/ A</p></td><td><p>792,43</p></td></tr><tr><td><p>AL</p></td><td><p>Cia. Açucareira Central Sumaúma</p></td><td><p>1.411,58</p></td></tr><tr><td><p>AL</p></td><td><p>Usina Taquara LTDA</p></td><td><p>313,02</p></td></tr><tr><td><p>AL</p></td><td><p>Usina Serra Grande S/ A</p></td><td><p>2.938,49</p></td></tr><tr><td><p>AL</p></td><td><p>Usina Caeté S/ A - Filial Marituba</p></td><td><p>1.317,09</p></td></tr><tr><td><p>AL</p></td><td><p>Usina Caeté S/ A</p></td><td><p>3.293,47</p></td></tr><tr><td><p>AL</p></td><td><p>S/ A Usina Coruripe Açúcar e Álcool</p></td><td><p>6.366,84</p></td></tr><tr><td><p>AM</p></td><td><p>Agropecuária Jayoro LTDA</p></td><td><p>301,64</p></td></tr><tr><td><p>BA</p></td><td><p>Agro-Industrial Vale do São Francisco</p></td><td><p>2.599,25</p></td></tr><tr><td><p>MA</p></td><td><p>Maity Bioenergia S/ A</p></td><td><p>523,44</p></td></tr><tr><td><p>PA</p></td><td><p>Pagrisa - Pará Pastoril e Agrícola S/ A</p></td><td><p>1.131,62</p></td></tr><tr><td><p>PB</p></td><td><p>Agro-Industrial Vale do Paraíba LTDA</p></td><td><p>1.303,28</p></td></tr><tr><td><p>PB</p></td><td><p>Usina Monte Alegre S/ A</p></td><td><p>1.381,31</p></td></tr><tr><td><p>PB</p></td><td><p>Companhia Usina São João</p></td><td><p>143,32</p></td></tr><tr><td><p>PE</p></td><td><p>Companhia Alcoolquímica Nacional</p></td><td><p>307,00</p></td></tr><tr><td><p>PE</p></td><td><p>Usina Central Olho D'Água S/ A</p></td><td><p>3.864,57</p></td></tr><tr><td><p>PE</p></td><td><p>Zihuatanejo do Brasil Açúcar e Álcool S/ A</p></td><td><p>969,17</p></td></tr><tr><td><p>PE</p></td><td><p>Usina Ipojugca S/ A</p></td><td><p>1.460,32</p></td></tr><tr><td><p>PE</p></td><td><p>Usivale Industria e Comércio LTDA</p></td><td><p>1.217,66</p></td></tr><tr><td><p>PE</p></td><td><p>Usina Petribú S/ A</p></td><td><p>3.159,58</p></td></tr><tr><td><p>PE</p></td><td><p>Usina Trapiche S/ A</p></td><td><p>2.976,05</p></td></tr><tr><td><p>PE</p></td><td><p>Usina União e Indústria S/ A</p></td><td><p>1.266,62</p></td></tr><tr><td><p>PE</p></td><td><p>Usina São José S/ A</p></td><td><p>2.409,66</p></td></tr><tr><td><p>PI</p></td><td><p>Comvap Açúcar e Álcool LTDA</p></td><td><p>1.886,42</p></td></tr><tr><td><p>RN</p></td><td><p>Biosev S/ A</p></td><td><p>2.411,97</p></td></tr><tr><td><p>RN</p></td><td><p>Vale Verde - Filial II - 2 Açúcar</p></td><td><p>432,11</p></td></tr><tr><td><p>SE</p></td><td><p>Agro Industrial Capela LTDA</p></td><td><p>25,94</p></td></tr><tr><td><p>SE</p></td><td><p>Usina São José do Pinheiro LTDA</p></td><td><p>2.362,94</p></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>61.187,76</p></td></tr></table>
+| UF | Unidade Produtora | COTA Toneladas |
+| --- | --- | --- |
+| AL | Central Açucareira Santo Antônio - Filial Camaragibe | 1.611,92 |
+| AL | S/ A Leão Irmãos Açúcar e Álcool | 1.142,54 |
+| AL | Cooperativa de Colonização Agropecuária Indústria Pindorama LTDA | 1.028,09 |
+| AL | Cooperativa Agrícola do Vale do Satuba - Copervales | 2.052,07 |
+| AL | Industrial Porto Rico S/ A | 1.453,42 |
+| AL | Usina Santa Clotilde S/ A | 971,67 |
+| AL | Cia. Açucareira Usina Santa Maria S/ A | 365,03 |
+| AL | Central Açucareira Santo Antônio S/ A | 3.996,25 |
+| AL | Usinas Reunidas Seresta S/ A | 792,43 |
+| AL | Cia. Açucareira Central Sumaúma | 1.411,58 |
+| AL | Usina Taquara LTDA | 313,02 |
+| AL | Usina Serra Grande S/ A | 2.938,49 |
+| AL | Usina Caeté S/ A - Filial Marituba | 1.317,09 |
+| AL | Usina Caeté S/ A | 3.293,47 |
+| AL | S/ A Usina Coruripe Açúcar e Álcool | 6.366,84 |
+| AM | Agropecuária Jayoro LTDA | 301,64 |
+| BA | Agro-Industrial Vale do São Francisco | 2.599,25 |
+| MA | Maity Bioenergia S/ A | 523,44 |
+| PA | Pagrisa - Pará Pastoril e Agrícola S/ A | 1.131,62 |
+| PB | Agro-Industrial Vale do Paraíba LTDA | 1.303,28 |
+| PB | Usina Monte Alegre S/ A | 1.381,31 |
+| PB | Companhia Usina São João | 143,32 |
+| PE | Companhia Alcoolquímica Nacional | 307,00 |
+| PE | Usina Central Olho D'Água S/ A | 3.864,57 |
+| PE | Zihuatanejo do Brasil Açúcar e Álcool S/ A | 969,17 |
+| PE | Usina Ipojugca S/ A | 1.460,32 |
+| PE | Usivale Industria e Comércio LTDA | 1.217,66 |
+| PE | Usina Petribú S/ A | 3.159,58 |
+| PE | Usina Trapiche S/ A | 2.976,05 |
+| PE | Usina União e Indústria S/ A | 1.266,62 |
+| PE | Usina São José S/ A | 2.409,66 |
+| PI | Comvap Açúcar e Álcool LTDA | 1.886,42 |
+| RN | Biosev S/ A | 2.411,97 |
+| RN | Vale Verde - Filial II - 2 Açúcar | 432,11 |
+| SE | Agro Industrial Capela LTDA | 25,94 |
+| SE | Usina São José do Pinheiro LTDA | 2.362,94 |
+|  | TOTAL | 61.187,76 |

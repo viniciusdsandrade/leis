@@ -47,7 +47,12 @@ Considerando que os valores, ora fixados, são a base para a dotação orçament
 
 **Art. 8º** Os valores dos emolumentos a serem arrecadados pelos Conselhos Regionais de Fisioterapia e Terapia Ocupacional e, no que couber, pelo Conselho Federal de Fisioterapia e Terapia Ocupacional, são fixados nesta Resolução, observados os seguintes valores, para vigência no exercício do ano de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Inscrição de pessoa física:</p></td>      <td rowspan="1" colspan="1"><p>R$145,00 (cento e quarenta e cinco reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Inscrição de pessoa jurídica:</p></td>      <td rowspan="1" colspan="1"><p>R$262,00 (duzentos e sessenta e dois reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Expedição e substituição de carteira profissional, inclusive 2ª via:</p></td>      <td rowspan="1" colspan="1"><p>R$145,00 (cento e quarenta e cinco reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Expedição e substituição de cédula de identidade, inclusive 2ª via:</p></td>      <td rowspan="1" colspan="1"><p>R$31,00 (trinta e um reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Certidão ou Certificado de Registro:</p></td>      <td rowspan="1" colspan="1"><p>R$85,00 (oitenta e cinco reais)</p></td>     </tr>    </tbody>   </table>
+| a) Inscrição de pessoa física: | R$145,00 (cento e quarenta e cinco reais) |
+| --- | --- |
+| b) Inscrição de pessoa jurídica: | R$262,00 (duzentos e sessenta e dois reais) |
+| c) Expedição e substituição de carteira profissional, inclusive 2ª via: | R$145,00 (cento e quarenta e cinco reais) |
+| d) Expedição e substituição de cédula de identidade, inclusive 2ª via: | R$31,00 (trinta e um reais) |
+| e) Certidão ou Certificado de Registro: | R$85,00 (oitenta e cinco reais) |
 
 **Art. 9º** Os requerimentos de emissão de certidões destinadas à defesa de direitos e esclarecimentos de situações de interesse pessoal dos eventuais profissionais e cidadãos interessados, com a devida comprovação, serão analisados e, em caso de deferimento, as referidas certidões serão emitidas pelo respectivo Conselho Regional de Fisioterapia e Terapia Ocupacional, sem a cobrança de qualquer valor a título de emolumentos.
 

@@ -31,4 +31,9 @@ Wilson Diniz Wellisch
 
 ANEXO RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Breves (ARANAIZINHO)</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08157</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Breves (PORTO ALEGRE)</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08158</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Araguaia (FLORESTA)</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Portel (PACAJA)</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08065</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| PA | Breves (ARANAIZINHO) | 41 (quarenta e um) | Primário | SEQ-R08157 |
+| PA | Breves (PORTO ALEGRE) | 41 (quarenta e um) | Primário | SEQ-R08158 |
+| PA | Conceição do Araguaia (FLORESTA) | 41 (quarenta e um) | Primário | SEQ-R08143 |
+| PA | Portel (PACAJA) | 41 (quarenta e um) | Primário | SEQ-R08065 |

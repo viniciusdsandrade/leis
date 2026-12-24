@@ -23,7 +23,89 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 2º** Autorizar o pedido de transferência da Viação São Bento Ltda para Rodoviário São Bento Ltda dos seguintes mercados:
 
-<table><tr></tr><tr><td><p>ARAGUARI/MG - IGARAPAVA/SP</p></td></tr><tr><td><p>ARAGUARI/MG - RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>ARAXÁ/MG - CRISTAIS PAULISTA/SP</p></td></tr><tr><td><p>ARAXÁ/MG - FRANÇA/SP</p></td></tr><tr><td><p>ARAXÁ/MG - PEDREGULHO/SP</p></td></tr><tr><td><p>ARAXÁ/MG - RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>ARAXÁ/MG - RIFAINA/SP</p></td></tr><tr><td><p>ITAÚ DE MINAS/MG - ALTINOPOLIS/SP</p></td></tr><tr><td><p>ITAÚ DE MINAS/MG -BATATAIS/SP</p></td></tr><tr><td><p>ITAÚ DE MINAS/MG - RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>ITAÚ DE MINAS/MG - SANTO ANTONIO DA ALEGRIA/SP</p></td></tr><tr><td><p>PASSOS/MG - ALTINÓPOLIS/SP</p></td></tr><tr><td><p>PASSOS/MG - BATATAIS/SP</p></td></tr><tr><td><p>PASSOS/MG - RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>PASSOS/MG - SANTO ANTONIO DA ALEGRIA/SP</p></td></tr><tr><td><p>SACRAMENTO/MG - CRISTAIS PAULISTA/SP</p></td></tr><tr><td><p>SACRAMENTO/MG - FRANCA/SP</p></td></tr><tr><td><p>SACRAMENTO/MG - PEDREGULHO/SP</p></td></tr><tr><td><p>SACRAMENTO/MG - RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>SACRAMENTO/MG - RIFAINA/SP</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAISO/MG - ALTINOPOLIS/SP</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAISO/MG - BATATAIS/SP</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAISO/MG - FRANCA/SP</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAISO/MG - PATROCÍNIO PAULISTA/SP</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAISO/MG - RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAISO/MG - SANTO ANTONIO DA ALEGRIA/SP</p></td></tr><tr><td><p>SAO TOMAS DE AQUINO/MG - FRANCA/SP</p></td></tr><tr><td><p>SAO TOMAS DE AQUINO/MG - PATROCÍNIO PAULISTA/SP</p></td></tr><tr><td><p>UBERABA/MG - ARAMINA/SP</p></td></tr><tr><td><p>UBERABA/MG - BURITIZAL/SP</p></td></tr><tr><td><p>UBERABA/MG - CRISTAIS PAULISTA/SP</p></td></tr><tr><td><p>UBERABA/MG - FRANCA/SP</p></td></tr><tr><td><p>UBERABA/MG - GUARA/SP</p></td></tr><tr><td><p>UBERABA/MG - IGARAPAVA/SP</p></td></tr><tr><td><p>UBERABA/MG - ITUVERAVA/SP</p></td></tr><tr><td><p>UBERABA/MG - MIGUELÓPOLIS/SP</p></td></tr><tr><td><p>UBERABA/MG - ORLÂNDIA/SP</p></td></tr><tr><td><p>UBERABA/MG - PEDREGULHO/SP</p></td></tr><tr><td><p>UBERABA/MG -RIBEIRÃO PRETO/SP</p></td></tr><tr><td><p>UBERABA/MG - SÃO JOAQUIM DA BARRA/SP</p></td></tr><tr><td><p>UBERLÂNDIA/MG - IGARAPAVA/SP</p></td></tr><tr><td><p>UBERLÂNDIA/MG - RIBEIRAO PRETO/SP</p></td></tr></table>
+ARAGUARI/MG - IGARAPAVA/SP
+
+ARAGUARI/MG - RIBEIRÃO PRETO/SP
+
+ARAXÁ/MG - CRISTAIS PAULISTA/SP
+
+ARAXÁ/MG - FRANÇA/SP
+
+ARAXÁ/MG - PEDREGULHO/SP
+
+ARAXÁ/MG - RIBEIRÃO PRETO/SP
+
+ARAXÁ/MG - RIFAINA/SP
+
+ITAÚ DE MINAS/MG - ALTINOPOLIS/SP
+
+ITAÚ DE MINAS/MG -BATATAIS/SP
+
+ITAÚ DE MINAS/MG - RIBEIRÃO PRETO/SP
+
+ITAÚ DE MINAS/MG - SANTO ANTONIO DA ALEGRIA/SP
+
+PASSOS/MG - ALTINÓPOLIS/SP
+
+PASSOS/MG - BATATAIS/SP
+
+PASSOS/MG - RIBEIRÃO PRETO/SP
+
+PASSOS/MG - SANTO ANTONIO DA ALEGRIA/SP
+
+SACRAMENTO/MG - CRISTAIS PAULISTA/SP
+
+SACRAMENTO/MG - FRANCA/SP
+
+SACRAMENTO/MG - PEDREGULHO/SP
+
+SACRAMENTO/MG - RIBEIRÃO PRETO/SP
+
+SACRAMENTO/MG - RIFAINA/SP
+
+SÃO SEBASTIÃO DO PARAISO/MG - ALTINOPOLIS/SP
+
+SÃO SEBASTIÃO DO PARAISO/MG - BATATAIS/SP
+
+SÃO SEBASTIÃO DO PARAISO/MG - FRANCA/SP
+
+SÃO SEBASTIÃO DO PARAISO/MG - PATROCÍNIO PAULISTA/SP
+
+SÃO SEBASTIÃO DO PARAISO/MG - RIBEIRÃO PRETO/SP
+
+SÃO SEBASTIÃO DO PARAISO/MG - SANTO ANTONIO DA ALEGRIA/SP
+
+SAO TOMAS DE AQUINO/MG - FRANCA/SP
+
+SAO TOMAS DE AQUINO/MG - PATROCÍNIO PAULISTA/SP
+
+UBERABA/MG - ARAMINA/SP
+
+UBERABA/MG - BURITIZAL/SP
+
+UBERABA/MG - CRISTAIS PAULISTA/SP
+
+UBERABA/MG - FRANCA/SP
+
+UBERABA/MG - GUARA/SP
+
+UBERABA/MG - IGARAPAVA/SP
+
+UBERABA/MG - ITUVERAVA/SP
+
+UBERABA/MG - MIGUELÓPOLIS/SP
+
+UBERABA/MG - ORLÂNDIA/SP
+
+UBERABA/MG - PEDREGULHO/SP
+
+UBERABA/MG -RIBEIRÃO PRETO/SP
+
+UBERABA/MG - SÃO JOAQUIM DA BARRA/SP
+
+UBERLÂNDIA/MG - IGARAPAVA/SP
+
+UBERLÂNDIA/MG - RIBEIRAO PRETO/SP
 
 **Art. 3º** Esta Deliberação entra em vigor na data de sua publicação.
 

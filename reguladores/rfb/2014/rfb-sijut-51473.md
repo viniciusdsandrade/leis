@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51473/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51473/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51473"
-sha256_texto: "2a341224de1fd0469425d2fc570298a8ec921ea684198313b4a3d633d81e4a2c"
+sha256_texto: "b6bb02a6e910075859a2e659eb8e21cc381b1e313651b0e657ce345ac0cce9a3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BLU nº 12, de 4 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso da competência c
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>047.406.789-00</p>    </td>    <td>    <p>PIERRE FLORIANI</p>    </td>    <td>    <p>13971.721027/2014-16</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 047.406.789-00 | PIERRE FLORIANI | 13971.721027/2014-16 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 CEARÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Walter Cantídio - HUWC - UFC</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 07.272.636/0002-12</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2561492</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Pastor Samuel Munguba, nº 1290, Bairro: Rodolfo Teófilo, Fortaleza/CE, CEP: 60.430-380.</p></td></tr></table>
+I - denominação: Hospital Universitário Walter Cantídio - HUWC - UFC
+
+II - CNPJ: 07.272.636/0002-12
+
+III - CNES: 2561492
+
+IV - endereço: Rua Pastor Samuel Munguba, nº 1290, Bairro: Rodolfo Teófilo, Fortaleza/CE, CEP: 60.430-380.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL B: 24.27
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Escola AISI Itajubá/Associação de Integração Social de Itajubá</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 21.040.696/0003-11</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2208857</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Miguel Viana, nº 420, Bairro: Morro Chic, Itajubá/MG, CEP: 37.500-080.</p></td></tr></table>
+I - denominação: Hospital Escola AISI Itajubá/Associação de Integração Social de Itajubá
+
+II - CNPJ: 21.040.696/0003-11
+
+III - CNES: 2208857
+
+IV - endereço: Rua Miguel Viana, nº 420, Bairro: Morro Chic, Itajubá/MG, CEP: 37.500-080.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

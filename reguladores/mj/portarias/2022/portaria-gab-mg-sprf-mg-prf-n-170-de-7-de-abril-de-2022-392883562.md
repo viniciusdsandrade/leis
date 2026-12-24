@@ -59,4 +59,11 @@ BRUNO SCHNEIDER RASLAN
 
 ## ANEXO I — PORTARIA GAB-MG/SPRF-MG/PRF Nº 170, DE 7 DE ABRIL DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DIA</p></td>      <td rowspan="1" colspan="2"><p>HORÁRIO DA RESTRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEMANA SANTA</p></td>      <td rowspan="1" colspan="3"><p>14/04/2022</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="2"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>15/04/2022</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="2"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>17/04/2022</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="2"><p>16:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">OPERAÇÃO</td><td>DATA</td><td colspan="2">DIA</td><td colspan="2">HORÁRIO DA RESTRIÇÃO</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td>SEMANA SANTA</td><td colspan="3">14/04/2022</td><td>quinta-feira</td><td colspan="2">16:00 às 22:00</td></tr>
+<tr><td></td><td colspan="3">15/04/2022</td><td>sexta-feira</td><td colspan="2">06:00 às 12:00</td></tr>
+<tr><td></td><td colspan="3">17/04/2022</td><td>domingo</td><td colspan="2">16:00 às 22:00</td></tr>
+</table>

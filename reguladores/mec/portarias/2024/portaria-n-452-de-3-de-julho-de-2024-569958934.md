@@ -21,10 +21,18 @@ O Reitor da Universidade Federal de Viçosa, no uso de suas atribuições, confe
 
 1\. extinguir os seguintes cargos de direção e função gratificada, da Pró-Reitoria de Assuntos Comunitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessora Especial - Assistência Estudantil e Comunitária</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessora Especial - Área de Saúde</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Serviço - Alojamento - Divisão de Assistência Estudantil</p></td>      <td rowspan="1" colspan="1"><p>FG-3</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Nível |
+| --- | --- |
+| Assessora Especial - Assistência Estudantil e Comunitária | CD-4 |
+| Assessora Especial - Área de Saúde | CD-4 |
+| Chefe de Serviço - Alojamento - Divisão de Assistência Estudantil | FG-3 |
 
 2\. criar os seguintes cargos de direção e função gratificada, da Pró-Reitoria de Assuntos Comunitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Código Siorg</p></td>      <td rowspan="1" colspan="1"><p>Código Eorg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Assistência Estudantil</p></td>      <td rowspan="1" colspan="1"><p>DAS</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>415951</p></td>      <td rowspan="1" colspan="1"><p>1183</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Saúde</p></td>      <td rowspan="1" colspan="1"><p>DIS</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>415950</p></td>      <td rowspan="1" colspan="1"><p>1182</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Técnico em Planejamento e Análises de Dados</p></td>      <td rowspan="1" colspan="1"><p>AT-PCD</p></td>      <td rowspan="1" colspan="1"><p>FG-3</p></td>      <td rowspan="1" colspan="1"><p>415952</p></td>      <td rowspan="1" colspan="1"><p>1184</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Sigla | Nível | Código Siorg | Código Eorg |
+| --- | --- | --- | --- | --- |
+| Diretoria de Assistência Estudantil | DAS | CD-4 | 415951 | 1183 |
+| Diretoria de Saúde | DIS | CD-4 | 415950 | 1182 |
+| Assistente Técnico em Planejamento e Análises de Dados | AT-PCD | FG-3 | 415952 | 1184 |
 
 DEMETRIUS DAVID DA SILVA

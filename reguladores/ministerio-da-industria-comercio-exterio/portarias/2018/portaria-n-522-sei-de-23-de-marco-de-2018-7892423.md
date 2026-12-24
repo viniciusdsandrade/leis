@@ -29,4 +29,6 @@ DAYVSON FRANKLIN DE SOUZA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>NOME</p></td><td><p>UF</p></td><td><p>CPF</p></td><td><p>MOTIVO DO CANCELAMENTO</p></td></tr><tr><td><p>1</p></td><td><p>Marcelo Augusto Batista da Silva</p></td><td><p>SP</p></td><td><p>450.565.138-06</p></td><td><p>Art. 17 inciso III</p></td></tr></table>
+| Nº | NOME | UF | CPF | MOTIVO DO CANCELAMENTO |
+| --- | --- | --- | --- | --- |
+| 1 | Marcelo Augusto Batista da Silva | SP | 450.565.138-06 | Art. 17 inciso III |

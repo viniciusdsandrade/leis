@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO BRUNO FEDERICO</p></td>      <td rowspan="1" colspan="1"><p>8,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FLAVIO AUGUSTO ROCHA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>8,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LARA ALMIDA ZIMMERMANN</p></td>      <td rowspan="1" colspan="1"><p>8,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LUIZ ANTONIO ESCORTEGANHA POLLO</p></td>      <td rowspan="1" colspan="1"><p>7,66</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LEONARDO BRUNO FEDERICO | 8,55 |
+| 2º | FLAVIO AUGUSTO ROCHA BARBOSA | 8,35 |
+| 3º | LARA ALMIDA ZIMMERMANN | 8,25 |
+| 4º | LUIZ ANTONIO ESCORTEGANHA POLLO | 7,66 |
 
 Lista de Pessoas com Deficiência:
 

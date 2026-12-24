@@ -31,4 +31,13 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>AGC RIO FRETAMENTO E TURISMO LTDA</p></td><td><p>33.5045</p></td><td><p>07.661.783/0001-01</p></td></tr><tr><td><p>AMT TRANSPORTES EIRELI</p></td><td><p>43.2578</p></td><td><p>25.342.789/0001-90</p></td></tr><tr><td><p>AUTO VIAÇÃO 1001 LTDA</p></td><td><p>33.0910</p></td><td><p>30.069.314/0001-01</p></td></tr><tr><td><p>AUTO VIAÇÃO CATARINENSE LTDA.</p></td><td><p>42.0323</p></td><td><p>82.647.884/0001-35</p></td></tr><tr><td><p>OURO VIP TURISMO LTDA</p></td><td><p>31.1764</p></td><td><p>08.638.522/0001-25</p></td></tr><tr><td><p>S. B. ROLINSKI &amp; CIA LTDA</p></td><td><p>41.3752</p></td><td><p>04.929.635/0001-29</p></td></tr><tr><td><p>TOP MINAS LOCAÇÃO E TURISMO LTDA</p></td><td><p>31.7703</p></td><td><p>08.868.348/0001-07</p></td></tr><tr><td><p>VIAGENS E TURISMO IBIACA LTDA</p></td><td><p>43.1522</p></td><td><p>23.790.190/0001-93</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| AGC RIO FRETAMENTO E TURISMO LTDA | 33.5045 | 07.661.783/0001-01 |
+| AMT TRANSPORTES EIRELI | 43.2578 | 25.342.789/0001-90 |
+| AUTO VIAÇÃO 1001 LTDA | 33.0910 | 30.069.314/0001-01 |
+| AUTO VIAÇÃO CATARINENSE LTDA. | 42.0323 | 82.647.884/0001-35 |
+| OURO VIP TURISMO LTDA | 31.1764 | 08.638.522/0001-25 |
+| S. B. ROLINSKI &amp; CIA LTDA | 41.3752 | 04.929.635/0001-29 |
+| TOP MINAS LOCAÇÃO E TURISMO LTDA | 31.7703 | 08.868.348/0001-07 |
+| VIAGENS E TURISMO IBIACA LTDA | 43.1522 | 23.790.190/0001-93 |

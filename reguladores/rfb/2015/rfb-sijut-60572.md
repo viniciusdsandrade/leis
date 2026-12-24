@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60572/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60572/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60572"
-sha256_texto: "36bc71ccf4c62788ced58800bd7d6d595d7b9a7839a4661ab21ff25d8a387b0f"
+sha256_texto: "e65eaea642f32207f2dfb52c02215a2c9ba0b32e195c493474b1f07de3e0ab1f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 3, de 28 de janeiro de 2015
@@ -41,4 +41,9 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>46.842.894/0001-68</p>  			</td>  			<td>  				<p>PORTO  				SANTO - COCO</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.90.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>46.842.894/0001-68</p>  			</td>  			<td>  				<p>PORTO  				SANTO - MOJITOS</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.90.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>46.842.894/0001-68</p>  			</td>  			<td>  				<p>PORTO  				SANTO - FRUTAS VERMELHAS</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.90.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>46.842.894/0001-68</p>  			</td>  			<td>  				<p>PORTO  				SANTO - MAÇÃ VERDE</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.90.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 46.842.894/0001-68 | PORTO SANTO - COCO | De 671ml até 1000ml | 2208.90.00 | N |
+| 46.842.894/0001-68 | PORTO SANTO - MOJITOS | De 671ml até 1000ml | 2208.90.00 | N |
+| 46.842.894/0001-68 | PORTO SANTO - FRUTAS VERMELHAS | De 671ml até 1000ml | 2208.90.00 | N |
+| 46.842.894/0001-68 | PORTO SANTO - MAÇÃ VERDE | De 671ml até 1000ml | 2208.90.00 | N |

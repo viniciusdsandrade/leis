@@ -23,24 +23,44 @@ A Vice-Presidente do Conselho Federal de Nutricionistas (CFN), no uso das atribu
 
 CFN - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 12.147.343,31</p></td><td><p>Despesa Corrente: 12.147.343,31</p></td></tr><tr><td><p>Receita Capital: 1.880.000,00</p></td><td><p>Despesa Capital: 1.880.000,00</p></td></tr><tr><td><p>TOTAL: 14.027.343,31</p></td><td><p>TOTAL: 14.027.343,31</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 12.147.343,31 | Despesa Corrente: 12.147.343,31 |
+| Receita Capital: 1.880.000,00 | Despesa Capital: 1.880.000,00 |
+| TOTAL: 14.027.343,31 | TOTAL: 14.027.343,31 |
 
 **Art. 2º.** Homologar as Propostas Orçamentárias dos Conselhos Regionais de Nutricionistas da 2ª Região (CRN-2), da 4ª Região (CRN-4), da 5ª Região (CRN-5) e da 7ª Região (CRN-7) para o exercício de 2019, na forma dos resumos abaixo:
 
 CRN-2 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.591.567,75</p></td><td><p>Despesa Corrente: 3.591.567,75</p></td></tr><tr><td><p>Receita Capital: 186.750,00</p></td><td><p>Despesa Capital: 186.750,00</p></td></tr><tr><td><p>TOTAL: 3.778.317,75</p></td><td><p>TOTAL: 3.778.317,75</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.591.567,75 | Despesa Corrente: 3.591.567,75 |
+| Receita Capital: 186.750,00 | Despesa Capital: 186.750,00 |
+| TOTAL: 3.778.317,75 | TOTAL: 3.778.317,75 |
 
 CRN-4 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 6.772.000,00</p></td><td><p>Despesa Corrente: 6.772.000,00</p></td></tr><tr><td><p>Receita Capital: 901.000,00</p></td><td><p>Despesa Capital: 901.000,00</p></td></tr><tr><td><p>TOTAL: 7.673.000,00</p></td><td><p>TOTAL: 7.673.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.772.000,00 | Despesa Corrente: 6.772.000,00 |
+| Receita Capital: 901.000,00 | Despesa Capital: 901.000,00 |
+| TOTAL: 7.673.000,00 | TOTAL: 7.673.000,00 |
 
 CRN-5 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.250.000,00</p></td><td><p>Despesa Corrente: 3.250.000,00</p></td></tr><tr><td><p>Receita Capital: 125.000,00</p></td><td><p>Despesa Capital: 125.000,00</p></td></tr><tr><td><p>TOTAL: 3.375.000,00</p></td><td><p>TOTAL: 3.375.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.250.000,00 | Despesa Corrente: 3.250.000,00 |
+| Receita Capital: 125.000,00 | Despesa Capital: 125.000,00 |
+| TOTAL: 3.375.000,00 | TOTAL: 3.375.000,00 |
 
 CRN-7 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 2.680.220,00</p></td><td><p>Despesa Corrente: 2.680.220,00</p></td></tr><tr><td><p>Receita Capital: 483.660,00</p></td><td><p>Despesa Capital: 483.660,00</p></td></tr><tr><td><p>TOTAL: 3.163.880,00</p></td><td><p>TOTAL: 3.163.880,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.680.220,00 | Despesa Corrente: 2.680.220,00 |
+| Receita Capital: 483.660,00 | Despesa Capital: 483.660,00 |
+| TOTAL: 3.163.880,00 | TOTAL: 3.163.880,00 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO

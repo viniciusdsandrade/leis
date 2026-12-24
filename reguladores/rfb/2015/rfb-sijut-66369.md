@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66369/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66369/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66369"
-sha256_texto: "54c7b120d941b76dcc835f8aa2596d78fa199e60fe531cbe94ac7b92095327ea"
+sha256_texto: "69b13642d6f3daa2b50d21abf655122bf66bc04453599c70d23585474e3ad163"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 9, de 16 de julho de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Conceder Registro de Despachante Aduaneiro, em razão da solicitação da interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>e-Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>032.354.489-42</p>  		</td>  		<td>  			<p>HEVANDRO  			CARPES</p>  		</td>  		<td>  			<p>10916.720012/2015-80</p>  		</td>  	</tr>  </table>
+| CPF | Nome | e-Processo |
+| --- | --- | --- |
+| 032.354.489-42 | HEVANDRO CARPES | 10916.720012/2015-80 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

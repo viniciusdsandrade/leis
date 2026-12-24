@@ -115,7 +115,12 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table><tr></tr><tr><td><p>Marco do cronograma</p></td><td><p>Período de atraso</p></td><td><p>Multa editalícia/contratual</p></td></tr><tr><td></td><td></td><td><p>% do investimento</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Início das Obras Civis das Estruturas*</p></td><td><p>&gt; 60 dias</p></td><td><p>1,25%</p></td><td><p>1.164.375,00</p></td></tr><tr><td><p>Início da Operação Comercial da Última Unidade Geradora</p></td><td></td><td><p>2,5% a 5,0%</p></td><td><p>2.328.750,00 a 4.657.500,00</p></td></tr><tr><td><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td><td><p>-</p></td><td><p>5,0%</p></td><td><p>4.657.500,00</p></td></tr></table>
+| Marco do cronograma | Período de atraso | Multa editalícia/contratual |  |
+| --- | --- | --- | --- |
+|  |  | % do investimento | Valor (R$) |
+| Início das Obras Civis das Estruturas\* | &gt; 60 dias | 1,25% | 1.164.375,00 |
+| Início da Operação Comercial da Última Unidade Geradora |  | 2,5% a 5,0% | 2.328.750,00 a 4.657.500,00 |
+| Limite de Cumulação de Multas Editalícias/Contratuais | - | 5,0% | 4.657.500,00 |
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -179,4 +184,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Aires Watzko</p></td><td><p>CPF: 249.039.739-72</p></td></tr><tr><td><p>Representante legal: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Responsável técnico: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Contador: Magnus Wolfram</p></td><td><p>CPF: 399.846.649-53</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>42.733.850,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>39.340.710,00</p></td></tr><tr><td><p>Outros</p></td><td><p>11.075.440,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>93.150.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>40.810.830,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>37.904.780,00</p></td></tr><tr><td><p>Outros</p></td><td><p>10.671.180,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>89.386.790,00</p></td></tr><tr><td><p>Período de execução do projeto: De 20 de janeiro de 2023 a 20 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Aires Watzko | CPF: 249.039.739-72 |
+| Representante legal: Nelson Dornelas | CPF: 401.974.419-04 |
+| Responsável técnico: Nelson Dornelas | CPF: 401.974.419-04 |
+| Contador: Magnus Wolfram | CPF: 399.846.649-53 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 42.733.850,00 |
+| Serviços | 39.340.710,00 |
+| Outros | 11.075.440,00 |
+| Total (1) | 93.150.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 40.810.830,00 |
+| Serviços | 37.904.780,00 |
+| Outros | 10.671.180,00 |
+| Total (2) | 89.386.790,00 |
+| Período de execução do projeto: De 20 de janeiro de 2023 a 20 de dezembro de 2024. |  |

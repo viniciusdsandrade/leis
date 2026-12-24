@@ -39,7 +39,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 PR 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Rafael Sonoda Akamine, oftalmologista, CRM 41619-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 PR 17
+
+XX - membro: Rafael Sonoda Akamine, oftalmologista, CRM 41619-PR.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 12, da Portaria SAES/MS nº 541, de 3 de julho de 2023, publicada no Diário Oficial da União nº 125, de 4 de julho de 2023, seção 1, páginas 113 a 117, os membros a seguir:
 
@@ -47,7 +49,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Manuela Oliveira Gomes Bacelar, oftalmologista, CRM 18826-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Natália Mesquita Lucena, oftalmologista, CRM 17993-PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 PE 01
+
+V - membro: Manuela Oliveira Gomes Bacelar, oftalmologista, CRM 18826-PE;
+
+VI - membro: Natália Mesquita Lucena, oftalmologista, CRM 17993-PE.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 1.122, de 18 de dezembro de 2023, publicada no Diário Oficial da União nº 241, de 20 de dezembro de 2023, seção 1, páginas 155 a 157, o membro a seguir:
 
@@ -55,7 +61,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 04 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Daniel Fernandes Dala Riva, cirurgião do aparelho digestivo, CRM 38642-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 04 RS 02
+
+XI - membro: Daniel Fernandes Dala Riva, cirurgião do aparelho digestivo, CRM 38642-RS.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

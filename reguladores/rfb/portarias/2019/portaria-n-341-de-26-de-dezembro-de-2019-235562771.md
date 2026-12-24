@@ -23,11 +23,16 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado nos processos administrativos a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>50.087.022/0001-09</p></td><td><p>GP - GUARDA PATRIMONIAL DE SAO PAULO LTDA.</p></td><td><p>16191.005271/2019-18</p></td><td><p>02/01/2020</p></td></tr><tr><td><p>60.892.528/0001-44</p></td><td><p>CONTINENTAL ADVANCED ANTENNA AUTOMOTIVA LTDA.</p></td><td><p>16191.010259/2019-17</p></td><td><p>02/01/2020</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 50.087.022/0001-09 | GP - GUARDA PATRIMONIAL DE SAO PAULO LTDA. | 16191.005271/2019-18 | 02/01/2020 |
+| 60.892.528/0001-44 | CONTINENTAL ADVANCED ANTENNA AUTOMOTIVA LTDA. | 16191.010259/2019-17 | 02/01/2020 |
 
 **Art. 2º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada as hipóteses de exclusão previstas nos incisos I, II e VIII, do art. 5º, da lei 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>76.535.897/0001-10</p></td><td><p>ERGO S/A-CONSTRUCAO E MONTAGEM</p></td><td><p>16191.005717/2019-04</p></td><td><p>02/01/2020</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 76.535.897/0001-10 | ERGO S/A-CONSTRUCAO E MONTAGEM | 16191.005717/2019-04 | 02/01/2020 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

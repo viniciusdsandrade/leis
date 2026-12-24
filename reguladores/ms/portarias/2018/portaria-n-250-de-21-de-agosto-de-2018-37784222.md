@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.434718/2017-83</p></td><td><p>GILMARA RUBIA MACEDO LIMA</p></td><td><p>3503660</p></td><td><p>SP</p></td><td><p>PORTO FERREIRA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.434718/2017-83 | GILMARA RUBIA MACEDO LIMA | 3503660 | SP | PORTO FERREIRA |

@@ -21,7 +21,17 @@ O SUPERINTENDENTE DO PATRIMÔNIO DA UNIÃO NO ESPÍRITO SANTO, no uso das atribu
 
 Art.1oAutorizar o Município de São Mateus a executar as obras de construção de passarelas ecológicas na orla norte do Balneário de Guriri, Município de São Mateus/ES, conforme elementos constantes do Processo SEI-ME n.º 10154.147077/2021-85, a seguir identificadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Passarela</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Coord. E (UTM - WGS84)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Coord. N (UTM - WGS84)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>421.274</p></td>      <td rowspan="1" colspan="1"><p>7.928.900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>421.243</p></td>      <td rowspan="1" colspan="1"><p>7.929.066</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>421.248</p></td>      <td rowspan="1" colspan="1"><p>7.929.254</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>421.239</p></td>      <td rowspan="1" colspan="1"><p>7.929.480</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>421.226</p></td>      <td rowspan="1" colspan="1"><p>7.929.661</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>421.215</p></td>      <td rowspan="1" colspan="1"><p>7.929.841</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>421.211</p></td>      <td rowspan="1" colspan="1"><p>7.930.021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>421.207</p></td>      <td rowspan="1" colspan="1"><p>7.930.201</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>421.206</p></td>      <td rowspan="1" colspan="1"><p>7.930.381</p></td>     </tr>    </tbody>   </table>
+| **Passarela** | **Coord. E (UTM - WGS84)** | **Coord. N (UTM - WGS84)** |
+| --- | --- | --- |
+| 9 | 421.274 | 7.928.900 |
+| 10 | 421.243 | 7.929.066 |
+| 11 | 421.248 | 7.929.254 |
+| 12 | 421.239 | 7.929.480 |
+| 13 | 421.226 | 7.929.661 |
+| 14 | 421.215 | 7.929.841 |
+| 15 | 421.211 | 7.930.021 |
+| 16 | 421.207 | 7.930.201 |
+| 17 | 421.206 | 7.930.381 |
 
 **Art.2°** A Autorização a que se refere o art. 1º favorecerá o acesso de pessoas à praia atendendo aos preceitos de acessibilidade, além de permitir proteção da restinga, caracterizando-se como uma obra de interesse público visando proteger a restinga e dar maior acessibilidade às praias
 

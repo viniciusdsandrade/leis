@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>OLAM AGRÍCOLA LTDA</p></td>      <td rowspan="1" colspan="1"><p>07.028.528/0010-09</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 33 | OLAM AGRÍCOLA LTDA | 07.028.528/0010-09 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

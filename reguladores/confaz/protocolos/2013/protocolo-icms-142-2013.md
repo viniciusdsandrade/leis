@@ -31,11 +31,15 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>               ITEM/SUBITEM             </p>     </td>               <td>      <p>               DESCRIÇÃO    DAS MERCADORIAS             </p>     </td>               <td>      <p>               NCM/SH             </p>     </td>              </tr><tr><td>      <p>       "59      </p>     </td>     <td>      <p>               Material para    andaimes, para armações (cofragens) e para escoramentos, (inclusive armações    prontas, para estruturas de concreto armado ou argamassa armada),    eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para    construção, exceto treliças de aço             </p>     </td>     <td>      <p>               7308.40.00,    7308.90"             </p>     </td>    </tr></table>
+| ITEM/SUBITEM | DESCRIÇÃO DAS MERCADORIAS | NCM/SH |
+| --- | --- | --- |
+| "59 | Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço | 7308.40.00, 7308.90" |
 
 **Cláusula segunda** Fica acrescentado o item 59.1 ao Anexo Único do Protocolo ICMS 92/09 , de 23 de julho de 2009:
 
-<table><tr><td>      <p>       ITEM/SUBITEM      </p>     </td>     <td>      <p>       DESCRIÇÃO DAS MERCADORIAS      </p>     </td>     <td>      <p>       NCM/SH      </p>     </td>    </tr><tr><td>      <p>               "59.1        </p><p></p>                  </td>     <td>      <p>               Treliças de aço        </p><p></p>                  </td>     <td>      <p>               7308.40.00"        </p><p></p>                  </td>    </tr></table>
+| ITEM/SUBITEM | DESCRIÇÃO DAS MERCADORIAS | NCM/SH |
+| --- | --- | --- |
+| "59.1 | Treliças de aço | 7308.40.00" |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

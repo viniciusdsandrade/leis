@@ -35,6 +35,14 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79.</p></td>      <td rowspan="1" colspan="1"><p>EMBRATAXI EMPRESA BRASILEIRA DE TÁXI AÉREO S/A</p><p>CNPJ: 17.455.833/0001-40</p><p>IE: 62617210080</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>79.</td><td>EMBRATAXI EMPRESA BRASILEIRA DE TÁXI AÉREO S/A<br>CNPJ: 17.455.833/0001-40<br>IE: 62617210080</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58.</p></td>      <td rowspan="1" colspan="1"><p>GOHOBBY DISTRIBUIDORA DE VANT LTDA.</p><p>CNPJ: 13.373.898/0002-76</p><p>IE: 261008536</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>58.</td><td>GOHOBBY DISTRIBUIDORA DE VANT LTDA.<br>CNPJ: 13.373.898/0002-76<br>IE: 261008536</td></tr>
+</table>

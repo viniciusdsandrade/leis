@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3326/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3326/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3326"
-sha256_texto: "a0d13ab7ec4b1d5607432f9f0444ea6fa569cdb35ce1c72730d0db2adbc0f81a"
+sha256_texto: "d4c2cd18b669a5893c6cfb18b8137120c47508f49c999d0e63870545b1d616de"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Conjunto Corat / Coarp nº 4, de 9 de janeiro de 2007
@@ -27,7 +27,10 @@ A COORDENADORA-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA SUBSTITUTA e a COORDENADORA-
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 31 Declaração Paex Diversos
 
-<table>    <tbody>      <tr>        <td>          <p>Data           de Apresentação</p>          <div>          </div>        </td>        <td>          <p>Declarações,           Demonstrativos e Documentos</p>          <div>          </div>        </td>        <td>          <p>Período           de Apuração</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>                     </p>          <div>          </div>        </td>        <td>          <p>De           Interesse Principal das Pessoas Jurídicas</p>          <div>          </div>        </td>        <td>          <p>                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>31</p>          <div>          </div>        </td>        <td>          <p>Declaração           Paex</p>          <div>          </div>        </td>        <td>          <p>Diversos</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 31 | Declaração Paex | Diversos |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

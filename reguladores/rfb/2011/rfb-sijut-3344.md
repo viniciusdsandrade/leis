@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3344/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3344"
-sha256_texto: "ef8b914ff0406c03b4e15b9309f18e5cb7f769b9c485eeeed36143496e4c01c5"
+sha256_texto: "9c15d5d0201eea5aa0a4652774592d0f3ba3b2dda3263eaf75db653305c81596"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 4, de 11 de março de 2011
@@ -25,7 +25,11 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO DA SUBSECRETARIA DE FISCALIZAÇÃO DA SECR
 
 **Art. 1º** O enquadramento fiscal de marcas de cigarro da empresa PHILIP MORRIS BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 04.041.933/0001-88, é o constante da seguinte tabela:
 
-<table>    <tr>      <td>        <p>Classe         Fiscal                 </p>        <div>        </div>      </td>      <td>        <p>Embalagem                         </p>        <div>        </div>      </td>      <td>        <p>Marca         Comercial                 </p>        <div>        </div>      </td>      <td>        <p>Versão                         </p>        <div>        </div>      </td>      <td>        <p>Vigência                         </p>        <div>        </div>      </td>    </tr>    <tr>      <td>        <p>II                         </p>        <div>        </div>      </td>      <td>        <p>Maço                         </p>        <div>        </div>      </td>      <td>        <p>Muratti                                         </p>        <div>        </div>      </td>      <td>        <p>100         SLI Sof                                 </p>        <div>        </div>      </td>      <td>        <p>14/03/2011                         </p>        <div>        </div>      </td>    </tr>    <tr>      <td>        <p>III-R                         </p>        <div>        </div>      </td>      <td>        <p>Rígida                         </p>        <div>        </div>      </td>      <td>        <p>Muratti                                         </p>        <div>        </div>      </td>      <td>        <p>Silver         KS Box                                 </p>        <div>        </div>      </td>      <td>        <p>14/03/2011                         </p>        <div>        </div>      </td>    </tr>    <tr>      <td>        <p>III-R                         </p>        <div>        </div>      </td>      <td>        <p>Rígida                         </p>        <div>        </div>      </td>      <td>        <p>Muratti                                         </p>        <div>        </div>      </td>      <td>        <p>Red         KS Box                                 </p>        <div>        </div>      </td>      <td>        <p>14/03/2011                         </p>      </td>    </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| II | Maço | Muratti | 100 SLI Sof | 14/03/2011 |
+| III-R | Rígida | Muratti | Silver KS Box | 14/03/2011 |
+| III-R | Rígida | Muratti | Red KS Box | 14/03/2011 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto nº 7.212, de 2010.
 

@@ -27,7 +27,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>11.058.804/0001-68</p></td>      <td rowspan="1" colspan="1"><p>79.170.089</p></td>      <td rowspan="1" colspan="1"><p>PRIO COMERCIALIZADORA LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>11.058.804/0007-53</p></td>      <td rowspan="1" colspan="1"><p>87.387.763</p></td>      <td rowspan="1" colspan="1"><p>PRIO COMERCIALIZADORA LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.092.777/0001-59</p></td>      <td rowspan="1" colspan="1"><p>11.415.92-0</p></td>      <td rowspan="1" colspan="1"><p>TOTALENERGIES GÁS E ELETRICIDADE BRASIL LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>28</td><td>RJ</td><td>11.058.804/0001-68</td><td>79.170.089</td><td>PRIO COMERCIALIZADORA LTDA.</td></tr>
+<tr><td>29</td><td>RJ</td><td>11.058.804/0007-53</td><td>87.387.763</td><td>PRIO COMERCIALIZADORA LTDA.</td></tr>
+<tr><td>30</td><td>RJ</td><td>02.092.777/0001-59</td><td>11.415.92-0</td><td>TOTALENERGIES GÁS E ELETRICIDADE BRASIL LTDA.</td></tr>
+</table>
 
 ".
 

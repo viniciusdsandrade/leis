@@ -33,4 +33,9 @@ Vice-Presidente
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>21/03/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>27/05/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>26/08/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>25/11/2024</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data |
+| --- | --- |
+| 1ª Reunião Ordinária | 21/03/2024 |
+| 2ª Reunião Ordinária | 27/05/2024 |
+| 3ª Reunião Ordinária | 26/08/2024 |
+| 4ª Reunião Ordinária | 25/11/2024 |

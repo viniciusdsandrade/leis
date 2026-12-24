@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69161/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69161/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69161"
-sha256_texto: "fccdf7adb51c2d070e23e223740f6df5d9a98bc7065e1470001147272be55c6e"
+sha256_texto: "32d3cf50182d4504e65517efdd7887aef197f0f42cf22e9146c47f2415229601"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BLU nº 16, de 5 de março de 2012
@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU-SC com delegação de compet
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>Empresa  				  				</p>  			</td>  			<td>  				<p>Processo  				  				</p>  			</td>  			<td>  				<p>Efeitos  				a partir de   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>81.323.156/0001-05  				  				</p>  			</td>  			<td>  				<p>Madeiras  				Indaial Indústria e Comércio Ltda ME   				</p>  			</td>  			<td>  				<p>13971.000372/2012-42  				  				</p>  			</td>  			<td>  				<p>01  				de março de 2009   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>86.403.235/0001-40  				  				</p>  			</td>  			<td>  				<p>Grimm  				Cia Ltda   				</p>  			</td>  			<td>  				<p>13971.000373/2012-97  				  				</p>  			</td>  			<td>  				<p>01  				de abril de 2008   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>76.849.710/0001-52  				  				</p>  			</td>  			<td>  				<p>Indústria  				E Comércio de Cerâmica Bonatti Ltda   				</p>  			</td>  			<td>  				<p>13971.000374/2012-31  				  				</p>  			</td>  			<td>  				<p>01  				de julho de 2010   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>83.492.660/0001-64  				  				</p>  			</td>  			<td>  				<p>Administradora  				Bonsucesso Ltda - ME   				</p>  			</td>  			<td>  				<p>13971.000375/2012-86  				  				</p>  			</td>  			<td>  				<p>01  				de outubro de 2008   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>95.843.983/0001-34  				  				</p>  			</td>  			<td>  				<p>Indústria  				de Fixação Santa Catarina Ltda   				</p>  			</td>  			<td>  				<p>13971.000376/2012-21  				  				</p>  			</td>  			<td>  				<p>01  				de outubro de 2009   				</p>  			</td>  		</tr>  	</table>
+| CNPJ | Empresa | Processo | Efeitos a partir de |
+| --- | --- | --- | --- |
+| 81.323.156/0001-05 | Madeiras Indaial Indústria e Comércio Ltda ME | 13971.000372/2012-42 | 01 de março de 2009 |
+| 86.403.235/0001-40 | Grimm Cia Ltda | 13971.000373/2012-97 | 01 de abril de 2008 |
+| 76.849.710/0001-52 | Indústria E Comércio de Cerâmica Bonatti Ltda | 13971.000374/2012-31 | 01 de julho de 2010 |
+| 83.492.660/0001-64 | Administradora Bonsucesso Ltda - ME | 13971.000375/2012-86 | 01 de outubro de 2008 |
+| 95.843.983/0001-34 | Indústria de Fixação Santa Catarina Ltda | 13971.000376/2012-21 | 01 de outubro de 2009 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

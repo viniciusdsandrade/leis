@@ -23,7 +23,11 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 1º** Tornar público quais são as Organizações Afiliadas à Rede de Metrologia Química do Inmetro (Remeq-I).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Control Lab Controle de Qualidade para Laboratórios LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Instituto Mineiro Agropecuário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Qualabor Serviços da Qualidade LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>SPR Soluções Metrológicas</p></td>     </tr>    </tbody>   </table>
+| 1 | Control Lab Controle de Qualidade para Laboratórios LTDA. |
+| --- | --- |
+| 2 | Instituto Mineiro Agropecuário |
+| 3 | Qualabor Serviços da Qualidade LTDA. |
+| 4 | SPR Soluções Metrológicas |
 
 **Art. 2º** Termo de Adesão é válido por 5 (cinco) anos, renovado automaticamente desde que não haja manifestação contrária de uma das partes.
 

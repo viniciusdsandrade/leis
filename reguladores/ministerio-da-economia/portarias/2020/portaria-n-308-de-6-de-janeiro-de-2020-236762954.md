@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa VISION SOLUÇÕES TECNOLÓGICAS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 05.307.014/0001-76, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Gabinete metálico para terminal de autoatendimento não bancário, contendo unidade de saída por vídeo e circuitaria, podendo conter teclado e mouse.</p></td><td><p>Gabinete Vision I; Gabinete Vision II.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Gabinete metálico para terminal de autoatendimento não bancário, contendo unidade de saída por vídeo e circuitaria, podendo conter teclado e mouse. | Gabinete Vision I; Gabinete Vision II. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

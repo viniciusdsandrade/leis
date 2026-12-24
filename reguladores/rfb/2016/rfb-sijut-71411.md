@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71411"
-sha256_texto: "3c22b4a62bed9b8aba20753cb05c06c84200c5a12ff59f88ca4fe6a03cc4b8b4"
+sha256_texto: "e495cfa1e2a129c7e236a54454c4eacfabd3ad7c3da53067f080d98415015612"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 2, de 2 de fevereiro de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ÍTALO  			ZORZAN VELASQUES</p>  		</td>  		<td>  			<p>836.707.420-34</p>  		</td>  		<td>  			<p>10909.722484/2015-66</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ÍTALO ZORZAN VELASQUES | 836.707.420-34 | 10909.722484/2015-66 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

@@ -37,6 +37,35 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="2"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LESTE</p></td>      <td rowspan="1" colspan="1"><p>NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>752.320,0442</p></td>      <td rowspan="1" colspan="1"><p>7.638.139,7801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>752.452,5271</p></td>      <td rowspan="1" colspan="1"><p>7.638.138,5281</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>752.447,7286</p></td>      <td rowspan="1" colspan="1"><p>7.637.963,6889</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>752.443,6868</p></td>      <td rowspan="1" colspan="1"><p>7.637.947,7268</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P05</p></td>      <td rowspan="1" colspan="1"><p>752.399,0832</p></td>      <td rowspan="1" colspan="1"><p>7.637.956,6843</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P06</p></td>      <td rowspan="1" colspan="1"><p>752.397,9875</p></td>      <td rowspan="1" colspan="1"><p>7.637.951,5776</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P07</p></td>      <td rowspan="1" colspan="1"><p>752.369,4019</p></td>      <td rowspan="1" colspan="1"><p>7.637.956,0343</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P08</p></td>      <td rowspan="1" colspan="1"><p>752.322,9784</p></td>      <td rowspan="1" colspan="1"><p>7.637.960,1226</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P09</p></td>      <td rowspan="1" colspan="1"><p>752.298,6424</p></td>      <td rowspan="1" colspan="1"><p>7.637.960,7213</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>25.883,00 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LESTE</td><td>NORTE</td></tr>
+<tr><td>P01</td><td>752.320,0442</td><td>7.638.139,7801</td></tr>
+<tr><td>P02</td><td>752.452,5271</td><td>7.638.138,5281</td></tr>
+<tr><td>P03</td><td>752.447,7286</td><td>7.637.963,6889</td></tr>
+<tr><td>P04</td><td>752.443,6868</td><td>7.637.947,7268</td></tr>
+<tr><td>P05</td><td>752.399,0832</td><td>7.637.956,6843</td></tr>
+<tr><td>P06</td><td>752.397,9875</td><td>7.637.951,5776</td></tr>
+<tr><td>P07</td><td>752.369,4019</td><td>7.637.956,0343</td></tr>
+<tr><td>P08</td><td>752.322,9784</td><td>7.637.960,1226</td></tr>
+<tr><td>P09</td><td>752.298,6424</td><td>7.637.960,7213</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>25.883,00 m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="2"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LESTE</p></td>      <td rowspan="1" colspan="1"><p>NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>752.306,5395</p></td>      <td rowspan="1" colspan="1"><p>7.637.930,6732</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>752.364,9372</p></td>      <td rowspan="1" colspan="1"><p>7.637.925,5801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>752.392,8940</p></td>      <td rowspan="1" colspan="1"><p>7.637.921,5480</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>752.392,4052</p></td>      <td rowspan="1" colspan="1"><p>7.637.916,7969</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P05</p></td>      <td rowspan="1" colspan="1"><p>752.434,5011</p></td>      <td rowspan="1" colspan="1"><p>7.637.908,0905</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P06</p></td>      <td rowspan="1" colspan="1"><p>752.432,9734</p></td>      <td rowspan="1" colspan="1"><p>7.637.895,5024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P07</p></td>      <td rowspan="1" colspan="1"><p>752.428,6900</p></td>      <td rowspan="1" colspan="1"><p>7.637.711,0687</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P08</p></td>      <td rowspan="1" colspan="1"><p>752.306,5570</p></td>      <td rowspan="1" colspan="1"><p>7.637.711,0687</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>26.295,00 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LESTE</td><td>NORTE</td></tr>
+<tr><td>P01</td><td>752.306,5395</td><td>7.637.930,6732</td></tr>
+<tr><td>P02</td><td>752.364,9372</td><td>7.637.925,5801</td></tr>
+<tr><td>P03</td><td>752.392,8940</td><td>7.637.921,5480</td></tr>
+<tr><td>P04</td><td>752.392,4052</td><td>7.637.916,7969</td></tr>
+<tr><td>P05</td><td>752.434,5011</td><td>7.637.908,0905</td></tr>
+<tr><td>P06</td><td>752.432,9734</td><td>7.637.895,5024</td></tr>
+<tr><td>P07</td><td>752.428,6900</td><td>7.637.711,0687</td></tr>
+<tr><td>P08</td><td>752.306,5570</td><td>7.637.711,0687</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>26.295,00 m²</td></tr>
+</table>

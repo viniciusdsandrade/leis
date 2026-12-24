@@ -25,4 +25,9 @@ DAMARES REGINA ALVES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>REQUERENTE</p></td><td><p>PROCESSO SEI/MDH</p></td></tr><tr><td><p>A.S.M.</p></td><td><p>00135.213529/2018-01</p></td></tr><tr><td><p>A.W.P.C.</p></td><td><p>00135.204689/2018-51</p></td></tr><tr><td><p>J.A.G.</p></td><td><p>00135.216188/2018-18</p></td></tr><tr><td><p>O.M.L.</p></td><td><p>00135.213493/2018-58</p></td></tr></table>
+| REQUERENTE | PROCESSO SEI/MDH |
+| --- | --- |
+| A.S.M. | 00135.213529/2018-01 |
+| A.W.P.C. | 00135.204689/2018-51 |
+| J.A.G. | 00135.216188/2018-18 |
+| O.M.L. | 00135.213493/2018-58 |

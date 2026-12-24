@@ -29,23 +29,36 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INDATA SISTEMAS LTDA ME</p> </td> <td> <p>02.768.192/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0542016, nome: INSIG ECF, versão: 2016-2017, código MD5:</p> <p>30B445CF35792B381A4ABA1FBD7E0C86 *CAIXA</p> </td> </tr><tr><td> <p>CMNET SOLUÇÕES EM INFORMÁTICA E AGÊNCIA DE VIAGENS E TURISMO S.A</p> </td> <td> <p>08.097.717/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2352015, nome: Visual Hotel Full- Caixa, versão: 6.00.00P, código MD5:</p> <p>D2BB15BD0FC11259D129A248FE538737 *VHFCAIXA</p> </td> </tr><tr><td> <p>PREMIUM SISTEMAS E CONSULTORIA LTDA ME</p> </td> <td> <p>03.173.527/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0552016, nome: Premium, versão: 9.0, código MD5:</p> <p>BB18E3E1A7AEC70FCF8CF914D431EA25 * CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INDATA SISTEMAS LTDA ME | 02.768.192/0001-06 | Laudo de Análise Funcional PAF-ECF número: POL0542016, nome: INSIG ECF, versão: 2016-2017, código MD5:<br>30B445CF35792B381A4ABA1FBD7E0C86 \*CAIXA |
+| CMNET SOLUÇÕES EM INFORMÁTICA E AGÊNCIA DE VIAGENS E TURISMO S.A | 08.097.717/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL2352015, nome: Visual Hotel Full- Caixa, versão: 6.00.00P, código MD5:<br>D2BB15BD0FC11259D129A248FE538737 \*VHFCAIXA |
+| PREMIUM SISTEMAS E CONSULTORIA LTDA ME | 03.173.527/0001-06 | Laudo de Análise Funcional PAF-ECF número: POL0552016, nome: Premium, versão: 9.0, código MD5:<br>BB18E3E1A7AEC70FCF8CF914D431EA25 \* CAIXA |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Z&amp;M COMÉRCIO E SERVIÇOS LTDA ME</p> <p> </p> </td> <td> <p>28.520.286/0001-55</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0112016, nome: ZUMAECF, versão: 6.1.8.0, código MD5:</p> <p>7D75C2948BAC0832CA12E4B4F23AE991</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Z&amp;M COMÉRCIO E SERVIÇOS LTDA ME | 28.520.286/0001-55 | Laudo de Análise Funcional PAF-ECF número: FAE0112016, nome: ZUMAECF, versão: 6.1.8.0, código MD5:<br>7D75C2948BAC0832CA12E4B4F23AE991 |
 
 3\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>USEALL SOFTWARE LTDA</p> </td> <td> <p>03.907.818/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0052016, nome:</p> <p>USEALL V2, versão:3.2.264, código MD5:</p> <p>4748bf1bfc21bd263025305fc977e97b</p> <p>*V2_PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| USEALL SOFTWARE LTDA | 03.907.818/0001-80 | Laudo de Análise Funcional PAF-ECF número: PRS0052016, nome:<br>USEALL V2, versão:3.2.264, código MD5:<br>4748bf1bfc21bd263025305fc977e97b<br>\*V2\_PDV |
 
 4\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CISS CONSULTORIA EM INFORMÁTICA SERVIÇOS E SOFTWARE S/A</p> </td> <td> <p>82.213.604/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2152016, nome:</p> <p>CissPoder, versão: 16.0, código MD5:</p> <p>B414FD21F9A98764C0E07BF6BF1BD8DD</p> </td> </tr><tr><td> <p>CISS CONSULTORIA EM INFORMÁTICA SERVIÇOS E SOFTWARE S/A</p> </td> <td> <p>82.213.604/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2162016, nome:</p> <p>CissPoder FrontBox, versão: 6.0, código MD5:</p> <p>804C48A1DC98478B4842F89320CAAD80</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CISS CONSULTORIA EM INFORMÁTICA SERVIÇOS E SOFTWARE S/A | 82.213.604/0001-80 | Laudo de Análise Funcional PAF-ECF número: UNO2152016, nome:<br>CissPoder, versão: 16.0, código MD5:<br>B414FD21F9A98764C0E07BF6BF1BD8DD |
+| CISS CONSULTORIA EM INFORMÁTICA SERVIÇOS E SOFTWARE S/A | 82.213.604/0001-80 | Laudo de Análise Funcional PAF-ECF número: UNO2162016, nome:<br>CissPoder FrontBox, versão: 6.0, código MD5:<br>804C48A1DC98478B4842F89320CAAD80 |
 
 5\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TECMICRO INFORMÁTICA LTDA – EPP.</p> </td> <td> <p>85.189.889/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0062016, nome:</p> <p>GERENTEC PDV, versão: 6.3.16.1, código MD5:</p> <p>7f310d1cfdc9562fabf0110519d0577b</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECMICRO INFORMÁTICA LTDA – EPP. | 85.189.889/0001-27 | Laudo de Análise Funcional PAF-ECF número: TEC0062016, nome:<br>GERENTEC PDV, versão: 6.3.16.1, código MD5:<br>7f310d1cfdc9562fabf0110519d0577b |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

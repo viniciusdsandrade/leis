@@ -207,12 +207,211 @@ CARLOS ALBERTO FRANCO FRANÇA
 
 ESCALONAMENTO VERTICAL DE ÍNDICES DOS SERVIDORES DO MINISTÉRIO DAS RELAÇÕES EXTERIORES PARA FINS DE CÁLCULO DE RF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classe ou carreira</strong></p></td>      <td rowspan="1" colspan="1"><p>Índice</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministro de 1ª Classe</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministro de 2ª Classe</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeiro-Secretário, Segundo-Secretário e Terceiro-Secretário</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oficial de Chancelaria, Assistente de Chancelaria e demais servidores do Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>    </tbody>   </table>
+| **Classe ou carreira** | Índice |
+| --- | --- |
+| Ministro de 1ª Classe | 150 |
+| Ministro de 2ª Classe | 100 |
+| Conselheiro | 90 |
+| Primeiro-Secretário, Segundo-Secretário e Terceiro-Secretário | 80 |
+| Oficial de Chancelaria, Assistente de Chancelaria e demais servidores do Ministério das Relações Exteriores | 70 |
 
 ## ANEXO 37
 
 FATORES DE CONVERSÃO DA RESIDÊNCIA FUNCIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País ou Região</p></td>      <td rowspan="1" colspan="1"><p><strong>Posto</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Fator de Conversão</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>África do Sul</p></td>      <td rowspan="1" colspan="1"><p>Cidade do Cabo - FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pretória</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Albânia</p></td>      <td rowspan="1" colspan="1"><p>Tirana</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alemanha</p></td>      <td rowspan="1" colspan="1"><p>Berlim - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Frankfurt</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munique</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angola</p></td>      <td rowspan="1" colspan="1"><p>Luanda - FCG</p></td>      <td rowspan="1" colspan="1"><p>163</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arábia Saudita</p></td>      <td rowspan="1" colspan="1"><p>Riade</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argélia</p></td>      <td rowspan="1" colspan="1"><p>Argel</p></td>      <td rowspan="1" colspan="1"><p>94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina</p></td>      <td rowspan="1" colspan="1"><p>Buenos Aires</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Córdoba - FCG</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mendoza</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Paso de Los Libres</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Puerto Iguazu</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Armênia</p></td>      <td rowspan="1" colspan="1"><p>Ierevan</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Austrália</p></td>      <td rowspan="1" colspan="1"><p>Camberra - FCG</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Sidney</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Áustria</p></td>      <td rowspan="1" colspan="1"><p>Viena - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Azerbaijão</p></td>      <td rowspan="1" colspan="1"><p>Baku</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahamas</p></td>      <td rowspan="1" colspan="1"><p>Nassau - FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahrein</p></td>      <td rowspan="1" colspan="1"><p>Manama</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bangladesh</p></td>      <td rowspan="1" colspan="1"><p>Daca</p></td>      <td rowspan="1" colspan="1"><p>107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barbados</p></td>      <td rowspan="1" colspan="1"><p>Bridgetown</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belarus</p></td>      <td rowspan="1" colspan="1"><p>Minsk</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bélgica</p></td>      <td rowspan="1" colspan="1"><p>Bruxelas - FCG</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belize</p></td>      <td rowspan="1" colspan="1"><p>Belmopan</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benin</p></td>      <td rowspan="1" colspan="1"><p>Cotonou - FCG</p></td>      <td rowspan="1" colspan="1"><p>88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bolívia</p></td>      <td rowspan="1" colspan="1"><p>Cobija</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cochabamba</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Guayaramerin</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>La Paz - FCG</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Puerto Ayacucho</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Santa Cruz de la Sierra</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bósnia e Herzegovina</p></td>      <td rowspan="1" colspan="1"><p>Sarajevo</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Botsuana</p></td>      <td rowspan="1" colspan="1"><p>Gaborone</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bulgária</p></td>      <td rowspan="1" colspan="1"><p>Sófia</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Burkina Faso</p></td>      <td rowspan="1" colspan="1"><p>Uagadougou</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cabo Verde</p></td>      <td rowspan="1" colspan="1"><p>Praia</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camarões</p></td>      <td rowspan="1" colspan="1"><p>Iaundé</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>Montreal - FCG</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ottawa</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Toronto</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vancouver</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Catar</p></td>      <td rowspan="1" colspan="1"><p>Doha</p></td>      <td rowspan="1" colspan="1"><p>64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cazaquistão</p></td>      <td rowspan="1" colspan="1"><p>Astana</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chile</p></td>      <td rowspan="1" colspan="1"><p>Santiago - FCG</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Cantão - FCG</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hong-Kong</p></td>      <td rowspan="1" colspan="1"><p>143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pequim</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Xangai</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chipre</p></td>      <td rowspan="1" colspan="1"><p>Nicósia</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colômbia</p></td>      <td rowspan="1" colspan="1"><p>Bogotá - FCG</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Letícia</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República Democrática do Congo</p></td>      <td rowspan="1" colspan="1"><p>Kinshasa</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República do Congo</p></td>      <td rowspan="1" colspan="1"><p>Brazzaville</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coreia do Norte</p></td>      <td rowspan="1" colspan="1"><p>Pyongyang</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coreia do Sul</p></td>      <td rowspan="1" colspan="1"><p>Seul</p></td>      <td rowspan="1" colspan="1"><p>94</p></td>     </tr>    </tbody>   </table>
+| País ou Região | **Posto** | **Fator de Conversão** |
+| --- | --- | --- |
+| África do Sul | Cidade do Cabo - FCG | 63 |
+|  | Pretória | 63 |
+| Albânia | Tirana | 45 |
+| Alemanha | Berlim - FCG | 45 |
+|  | Frankfurt | 45 |
+|  | Munique | 45 |
+| Angola | Luanda - FCG | 163 |
+| Arábia Saudita | Riade | 65 |
+| Argélia | Argel | 94 |
+| Argentina | Buenos Aires | 31 |
+|  | Córdoba - FCG | 31 |
+|  | Mendoza | 31 |
+|  | Paso de Los Libres | 34 |
+|  | Puerto Iguazu | 15 |
+| Armênia | Ierevan | 48 |
+| Austrália | Camberra - FCG | 52 |
+|  | Sidney | 52 |
+| Áustria | Viena - FCG | 45 |
+| Azerbaijão | Baku | 63 |
+| Bahamas | Nassau - FCG | 63 |
+| Bahrein | Manama | 48 |
+| Bangladesh | Daca | 107 |
+| Barbados | Bridgetown | 50 |
+| Belarus | Minsk | 30 |
+| Bélgica | Bruxelas - FCG | 49 |
+| Belize | Belmopan | 57 |
+| Benin | Cotonou - FCG | 88 |
+| Bolívia | Cobija | 38 |
+|  | Cochabamba | 38 |
+|  | Guayaramerin | 25 |
+|  | La Paz - FCG | 38 |
+|  | Puerto Ayacucho | 29 |
+|  | Santa Cruz de la Sierra | 44 |
+| Bósnia e Herzegovina | Sarajevo | 42 |
+| Botsuana | Gaborone | 60 |
+| Bulgária | Sófia | 48 |
+| Burkina Faso | Uagadougou | 79 |
+| Cabo Verde | Praia | 40 |
+| Camarões | Iaundé | 50 |
+| Canadá | Montreal - FCG | 49 |
+|  | Ottawa | 46 |
+|  | Toronto | 53 |
+|  | Vancouver | 49 |
+| Catar | Doha | 64 |
+| Cazaquistão | Astana | 58 |
+| Chile | Santiago - FCG | 39 |
+| China | Cantão - FCG | 82 |
+|  | Hong-Kong | 143 |
+|  | Pequim | 82 |
+|  | Xangai | 82 |
+| Chipre | Nicósia | 55 |
+| Colômbia | Bogotá - FCG | 43 |
+|  | Letícia | 19 |
+| República Democrática do Congo | Kinshasa | 70 |
+| República do Congo | Brazzaville | 41 |
+| Coreia do Norte | Pyongyang | 50 |
+| Coreia do Sul | Seul | 94 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Croácia</p></td>      <td rowspan="1" colspan="1"><p>Zagreb</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Costa do Marfim</p></td>      <td rowspan="1" colspan="1"><p>Abidjan - FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Costa Rica</p></td>      <td rowspan="1" colspan="1"><p>São José</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cuba</p></td>      <td rowspan="1" colspan="1"><p>Havana</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dinamarca</p></td>      <td rowspan="1" colspan="1"><p>Copenhague - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Egito</p></td>      <td rowspan="1" colspan="1"><p>Cairo</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>El Salvador</p></td>      <td rowspan="1" colspan="1"><p>São Salvador</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emirados Árabes Unidos</p></td>      <td rowspan="1" colspan="1"><p>Abu-Dhabi</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equador</p></td>      <td rowspan="1" colspan="1"><p>Quito - FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eslováquia</p></td>      <td rowspan="1" colspan="1"><p>Bratislava</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eslovênia</p></td>      <td rowspan="1" colspan="1"><p>Liubliana</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espanha</p></td>      <td rowspan="1" colspan="1"><p>Barcelona - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Madrid</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estônia</p></td>      <td rowspan="1" colspan="1"><p>Talin</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Etiópia</p></td>      <td rowspan="1" colspan="1"><p>Adis-Abeba</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Atlanta</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Boston - FCG</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chicago</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hartford</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Houston</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Los Angeles</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Miami</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nova York</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>São Francisco</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Washington</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Filipinas</p></td>      <td rowspan="1" colspan="1"><p>Manila</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Finlândia</p></td>      <td rowspan="1" colspan="1"><p>Helsinki</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>Paris - FCG</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabão</p></td>      <td rowspan="1" colspan="1"><p>Libreville</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gana</p></td>      <td rowspan="1" colspan="1"><p>Acra</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geórgia</p></td>      <td rowspan="1" colspan="1"><p>Tbilisi</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grécia</p></td>      <td rowspan="1" colspan="1"><p>Atenas</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guatemala</p></td>      <td rowspan="1" colspan="1"><p>Guatemala</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiana</p></td>      <td rowspan="1" colspan="1"><p>Georgetown - FCG</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lethem</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiana Francesa</p></td>      <td rowspan="1" colspan="1"><p>Caiena - FCG</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Saint Georges L'oyapock</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiné</p></td>      <td rowspan="1" colspan="1"><p>Conacri</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiné Bissau</p></td>      <td rowspan="1" colspan="1"><p>Bissau</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guiné Equatorial</p></td>      <td rowspan="1" colspan="1"><p>Malabo</p></td>      <td rowspan="1" colspan="1"><p>94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Haiti</p></td>      <td rowspan="1" colspan="1"><p>Porto Príncipe- FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Honduras</p></td>      <td rowspan="1" colspan="1"><p>Tegucigalpa</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hungria</p></td>      <td rowspan="1" colspan="1"><p>Budapeste</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Mumbai</p></td>      <td rowspan="1" colspan="1"><p>108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nova Delhi - FCG</p></td>      <td rowspan="1" colspan="1"><p>108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indonésia</p></td>      <td rowspan="1" colspan="1"><p>Jacarta</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irã</p></td>      <td rowspan="1" colspan="1"><p>Teerã</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iraque</p></td>      <td rowspan="1" colspan="1"><p>Bagdá</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irlanda</p></td>      <td rowspan="1" colspan="1"><p>Dublin</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Israel</p></td>      <td rowspan="1" colspan="1"><p>Tel-Aviv - FCG</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itália</p></td>      <td rowspan="1" colspan="1"><p>Milão</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Roma - FCG</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jamaica</p></td>      <td rowspan="1" colspan="1"><p>Kingston - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Japão</p></td>      <td rowspan="1" colspan="1"><p>Hamamatsu</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nagoya - FCG</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tóquio</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jordânia</p></td>      <td rowspan="1" colspan="1"><p>Amã</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kuaite</p></td>      <td rowspan="1" colspan="1"><p>Kuaite</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líbano</p></td>      <td rowspan="1" colspan="1"><p>Beirute</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líbia</p></td>      <td rowspan="1" colspan="1"><p>Trípoli</p></td>      <td rowspan="1" colspan="1"><p>88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Malásia</p></td>      <td rowspan="1" colspan="1"><p>Kuala Lumpur</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Malauí</p></td>      <td rowspan="1" colspan="1"><p>Lilongue</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mali</p></td>      <td rowspan="1" colspan="1"><p>Bamako</p></td>      <td rowspan="1" colspan="1"><p>86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marrocos</p></td>      <td rowspan="1" colspan="1"><p>Rabat</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mauritânia</p></td>      <td rowspan="1" colspan="1"><p>Nuakchott</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>México</p></td>      <td rowspan="1" colspan="1"><p>México - FCG</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Myanmar</p></td>      <td rowspan="1" colspan="1"><p>Yangon</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Moçambique</p></td>      <td rowspan="1" colspan="1"><p>Maputo</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Namíbia</p></td>      <td rowspan="1" colspan="1"><p>Windhoek - FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nepal</p></td>      <td rowspan="1" colspan="1"><p>Katmandu</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nicarágua</p></td>      <td rowspan="1" colspan="1"><p>Manágua</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nigéria</p></td>      <td rowspan="1" colspan="1"><p>Abuja</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lagos - FCG</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noruega</p></td>      <td rowspan="1" colspan="1"><p>Oslo</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Zelândia</p></td>      <td rowspan="1" colspan="1"><p>Wellington</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Omã</p></td>      <td rowspan="1" colspan="1"><p>Mascate</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palestina</p></td>      <td rowspan="1" colspan="1"><p>Ramallah</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panamá</p></td>      <td rowspan="1" colspan="1"><p>Panamá</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paquistão</p></td>      <td rowspan="1" colspan="1"><p>Islamabad</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Países Baixos</p></td>      <td rowspan="1" colspan="1"><p>Amsterdã - FCG</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Haia</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraguai</p></td>      <td rowspan="1" colspan="1"><p>Assunção</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ciudad del Este</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Concepcion - FCG</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Encarnación</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pedro Juan Caballero</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Salto del Guairá</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Peru</p></td>      <td rowspan="1" colspan="1"><p>Iquitos - FCG</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lima</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polônia</p></td>      <td rowspan="1" colspan="1"><p>Varsóvia</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portugal</p></td>      <td rowspan="1" colspan="1"><p>Faro</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lisboa</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Porto - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quênia</p></td>      <td rowspan="1" colspan="1"><p>Nairobi</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reino Unido</p></td>      <td rowspan="1" colspan="1"><p>Londres - FCG</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República Dominicana</p></td>      <td rowspan="1" colspan="1"><p>São Domingos</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>República Tcheca</p></td>      <td rowspan="1" colspan="1"><p>Praga</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Romênia</p></td>      <td rowspan="1" colspan="1"><p>Bucareste</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rússia</p></td>      <td rowspan="1" colspan="1"><p>Moscou</p></td>      <td rowspan="1" colspan="1"><p>94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Lúcia</p></td>      <td rowspan="1" colspan="1"><p>Castries</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Sé</p></td>      <td rowspan="1" colspan="1"><p>Vaticano</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Tomé e Príncipe</p></td>      <td rowspan="1" colspan="1"><p>São Tomé</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Senegal</p></td>      <td rowspan="1" colspan="1"><p>Dacar</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sérvia</p></td>      <td rowspan="1" colspan="1"><p>Belgrado</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Singapura</p></td>      <td rowspan="1" colspan="1"><p>Singapura</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Síria</p></td>      <td rowspan="1" colspan="1"><p>Damasco</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sri Lanka</p></td>      <td rowspan="1" colspan="1"><p>Colombo</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudão</p></td>      <td rowspan="1" colspan="1"><p>Cartum - FCG</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suécia</p></td>      <td rowspan="1" colspan="1"><p>Estocolmo - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suíça</p></td>      <td rowspan="1" colspan="1"><p>Berna - FCG</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Genebra</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zurique</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suriname</p></td>      <td rowspan="1" colspan="1"><p>Paramaribo</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Bangkok</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taiwan, Província da China</p></td>      <td rowspan="1" colspan="1"><p>Taipé</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tanzânia</p></td>      <td rowspan="1" colspan="1"><p>Dar-es-Salaam</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timor Leste</p></td>      <td rowspan="1" colspan="1"><p>Díli</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Togo</p></td>      <td rowspan="1" colspan="1"><p>Lomé</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trinidad e Tobago</p></td>      <td rowspan="1" colspan="1"><p>Port-of-Spain</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tunísia</p></td>      <td rowspan="1" colspan="1"><p>Túnis</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turquia</p></td>      <td rowspan="1" colspan="1"><p>Ancara - FCG</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Istambul</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ucrânia</p></td>      <td rowspan="1" colspan="1"><p>Kiev</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguai</p></td>      <td rowspan="1" colspan="1"><p>Artigas</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chui</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Montevidéu - FCG</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rio Branco</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rivera</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Venezuela</p></td>      <td rowspan="1" colspan="1"><p>Caracas - FCG</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ciudad Guayana</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Puerto Ayacucho</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Santa Elena do Uairén</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vietnã</p></td>      <td rowspan="1" colspan="1"><p>Hanói</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zâmbia</p></td>      <td rowspan="1" colspan="1"><p>Lusaca</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zimbábue</p></td>      <td rowspan="1" colspan="1"><p>Harare</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>    </tbody>   </table>
+| Croácia | Zagreb | 45 |
+| --- | --- | --- |
+| Costa do Marfim | Abidjan - FCG | 63 |
+| Costa Rica | São José | 29 |
+| Cuba | Havana | 50 |
+| Dinamarca | Copenhague - FCG | 45 |
+| Egito | Cairo | 50 |
+| El Salvador | São Salvador | 38 |
+| Emirados Árabes Unidos | Abu-Dhabi | 85 |
+| Equador | Quito - FCG | 63 |
+| Eslováquia | Bratislava | 45 |
+| Eslovênia | Liubliana | 34 |
+| Espanha | Barcelona - FCG | 45 |
+|  | Madrid | 45 |
+| Estônia | Talin | 52 |
+| Etiópia | Adis-Abeba | 75 |
+| EUA | Atlanta | 46 |
+|  | Boston - FCG | 53 |
+|  | Chicago | 53 |
+|  | Hartford | 47 |
+|  | Houston | 49 |
+|  | Los Angeles | 53 |
+|  | Miami | 53 |
+|  | Nova York | 62 |
+|  | São Francisco | 53 |
+|  | Washington | 47 |
+| Filipinas | Manila | 58 |
+| Finlândia | Helsinki | 56 |
+| França | Paris - FCG | 62 |
+| Gabão | Libreville | 100 |
+| Gana | Acra | 50 |
+| Geórgia | Tbilisi | 45 |
+| Grécia | Atenas | 45 |
+| Guatemala | Guatemala | 38 |
+| Guiana | Georgetown - FCG | 35 |
+|  | Lethem | 22 |
+| Guiana Francesa | Caiena - FCG | 41 |
+|  | Saint Georges L'oyapock | 50 |
+| Guiné | Conacri | 57 |
+| Guiné Bissau | Bissau | 82 |
+| Guiné Equatorial | Malabo | 94 |
+| Haiti | Porto Príncipe- FCG | 63 |
+| Honduras | Tegucigalpa | 38 |
+| Hungria | Budapeste | 38 |
+| Índia | Mumbai | 108 |
+|  | Nova Delhi - FCG | 108 |
+| Indonésia | Jacarta | 63 |
+| Irã | Teerã | 50 |
+| Iraque | Bagdá | 50 |
+| Irlanda | Dublin | 45 |
+| Israel | Tel-Aviv - FCG | 70 |
+| Itália | Milão | 53 |
+|  | Roma - FCG | 53 |
+| Jamaica | Kingston - FCG | 45 |
+| Japão | Hamamatsu | 100 |
+|  | Nagoya - FCG | 100 |
+|  | Tóquio | 90 |
+| Jordânia | Amã | 50 |
+| Kuaite | Kuaite | 50 |
+| Líbano | Beirute | 63 |
+| Líbia | Trípoli | 88 |
+| Malásia | Kuala Lumpur | 50 |
+| Malauí | Lilongue | 63 |
+| Mali | Bamako | 86 |
+| Marrocos | Rabat | 50 |
+| Mauritânia | Nuakchott | 50 |
+| México | México - FCG | 43 |
+| Myanmar | Yangon | 69 |
+| Moçambique | Maputo | 63 |
+| Namíbia | Windhoek - FCG | 63 |
+| Nepal | Katmandu | 35 |
+| Nicarágua | Manágua | 38 |
+| Nigéria | Abuja | 69 |
+|  | Lagos - FCG | 44 |
+| Noruega | Oslo | 45 |
+| Nova Zelândia | Wellington | 38 |
+| Omã | Mascate | 85 |
+| Palestina | Ramallah | 57 |
+| Panamá | Panamá | 33 |
+| Paquistão | Islamabad | 70 |
+| Países Baixos | Amsterdã - FCG | 53 |
+|  | Haia | 45 |
+| Paraguai | Assunção | 33 |
+|  | Ciudad del Este | 35 |
+|  | Concepcion - FCG | 21 |
+|  | Encarnación | 21 |
+|  | Pedro Juan Caballero | 28 |
+|  | Salto del Guairá | 28 |
+| Peru | Iquitos - FCG | 26 |
+|  | Lima | 31 |
+| Polônia | Varsóvia | 45 |
+| Portugal | Faro | 45 |
+|  | Lisboa | 45 |
+|  | Porto - FCG | 45 |
+| Quênia | Nairobi | 50 |
+| Reino Unido | Londres - FCG | 68 |
+| República Dominicana | São Domingos | 57 |
+| República Tcheca | Praga | 45 |
+| Romênia | Bucareste | 50 |
+| Rússia | Moscou | 94 |
+| Santa Lúcia | Castries | 63 |
+| Santa Sé | Vaticano | 53 |
+| São Tomé e Príncipe | São Tomé | 50 |
+| Senegal | Dacar | 57 |
+| Sérvia | Belgrado | 45 |
+| Singapura | Singapura | 66 |
+| Síria | Damasco | 55 |
+| Sri Lanka | Colombo | 54 |
+| Sudão | Cartum - FCG | 63 |
+| Suécia | Estocolmo - FCG | 45 |
+| Suíça | Berna - FCG | 60 |
+|  | Genebra | 69 |
+|  | Zurique | 69 |
+| Suriname | Paramaribo | 32 |
+| Tailândia | Bangkok | 57 |
+| Taiwan, Província da China | Taipé | 82 |
+| Tanzânia | Dar-es-Salaam | 65 |
+| Timor Leste | Díli | 69 |
+| Togo | Lomé | 100 |
+| Trinidad e Tobago | Port-of-Spain | 57 |
+| Tunísia | Túnis | 44 |
+| Turquia | Ancara - FCG | 45 |
+|  | Istambul | 57 |
+| Ucrânia | Kiev | 78 |
+| Uruguai | Artigas | 13 |
+|  | Chui | 15 |
+|  | Montevidéu - FCG | 40 |
+|  | Rio Branco | 13 |
+|  | Rivera | 22 |
+| Venezuela | Caracas - FCG | 70 |
+|  | Ciudad Guayana | 38 |
+|  | Puerto Ayacucho | 29 |
+|  | Santa Elena do Uairén | 29 |
+| Vietnã | Hanói | 69 |
+| Zâmbia | Lusaca | 57 |
+| Zimbábue | Harare | 42 |

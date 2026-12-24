@@ -37,7 +37,15 @@ BANCO DE PELE: 24.19
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 53 13 PR 02</p></td></tr><tr><td><p>II - Denominação: Banco de Pele do Hospital Universitário Evangélico Mackenzie</p></td></tr><tr><td><p>III - CNPJ: 60.967.551/0021-02</p></td></tr><tr><td><p>IV - CNES: 0015245</p></td></tr><tr><td><p>V - Endereço: Rua Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td></tr></table>
+I - Nº do SNT 3 53 13 PR 02
+
+II - Denominação: Banco de Pele do Hospital Universitário Evangélico Mackenzie
+
+III - CNPJ: 60.967.551/0021-02
+
+IV - CNES: 0015245
+
+V - Endereço: Rua Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

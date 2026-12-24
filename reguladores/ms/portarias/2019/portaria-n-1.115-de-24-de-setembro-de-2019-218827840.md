@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 12/2019, constante no NUP 25000.089925/2019-31,
 
 **Art. 1º** Fica habilitada, no código 12.02- Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 1 leito, em regime de Hospital Dia, a unidade de saúde a seguir identificada:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SC</p></td><td><p>Joinville</p></td><td><p>7939434</p></td><td><p>18.296.546/0001-05</p></td><td><p>HUB Laser Serviços Médicos Oftalmológicos de Santa Catarina</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SC | Joinville | 7939434 | 18.296.546/0001-05 | HUB Laser Serviços Médicos Oftalmológicos de Santa Catarina | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do Município de Joinville/SC.
 

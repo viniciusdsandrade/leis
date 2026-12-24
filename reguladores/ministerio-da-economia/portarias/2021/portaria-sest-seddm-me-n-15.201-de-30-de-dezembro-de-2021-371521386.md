@@ -25,7 +25,13 @@ O SECRETÁRIO ADJUNTO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SE
 
 **Parágrafo único.** Do total de 9.510 vagas, 306 possuem prazo de vigência limitado e serão extintas em 30.4.2022, conforme estabelecido no quadro abaixo. Após este período, o limite para o quadro de pessoal próprio do GHC será de 9.204 vagas, sem prazo determinado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Próprio permanente</p></td>      <td rowspan="1" colspan="1"><p>9.204</p></td>      <td rowspan="1" colspan="1"><p>Indeterminado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Temporário - Demanda Covid-19</p></td>      <td rowspan="1" colspan="1"><p>306</p></td>      <td rowspan="1" colspan="1"><p>30.4.2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>9.510</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tipo</td><td>Quantidade</td><td>Prazo</td></tr>
+<tr><td>Quadro Próprio permanente</td><td>9.204</td><td>Indeterminado</td></tr>
+<tr><td>Quadro Temporário - Demanda Covid-19</td><td>306</td><td>30.4.2022</td></tr>
+<tr><td>Total</td><td colspan="2">9.510</td></tr>
+</table>
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal são considerados:
 

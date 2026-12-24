@@ -23,7 +23,9 @@ O Diretor-Presidente substituto da VALEC - ENGENHARIA, CONSTRUÇÕES e FERROVIAS
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONVENENTE</p></td>      <td rowspan="1" colspan="1"><p>Nº PLATAFORMA +BRASIL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR OBTV AO CONVENENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Normas Técnicas-ABNT</p></td>      <td rowspan="1" colspan="1"><p>912254/2021</p></td>      <td rowspan="1" colspan="1"><p>51402.102044/2020-33</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.106.450,00</p></td>     </tr>    </tbody>   </table>
+| CONVENENTE | Nº PLATAFORMA +BRASIL | PROCESSO | VALOR OBTV AO CONVENENTE |
+| --- | --- | --- | --- |
+| Associação Brasileira de Normas Técnicas-ABNT | 912254/2021 | 51402.102044/2020-33 | R$ 1.106.450,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

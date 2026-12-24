@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme declaração de Autodefinição que instrui o processo administrativo 01420.102338/2018-54:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>FAZENDA GADO BRAVO E ADJACÊNCIAS</p></td><td><p>FILADÉLFIA</p></td><td><p>BA</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| FAZENDA GADO BRAVO E ADJACÊNCIAS | FILADÉLFIA | BA |
 
 **Art. 2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.731, às fls. 153.
 

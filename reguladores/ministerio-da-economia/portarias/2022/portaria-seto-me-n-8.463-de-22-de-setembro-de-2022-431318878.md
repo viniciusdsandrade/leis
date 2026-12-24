@@ -31,7 +31,14 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 Redução no Anexo II do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>6.749</p></td>      <td rowspan="1" colspan="1"><p>6.749</p></td>      <td rowspan="1" colspan="1"><p>6.749</p></td>      <td rowspan="1" colspan="1"><p>6.749</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>90.989</p></td>      <td rowspan="1" colspan="1"><p>90.989</p></td>      <td rowspan="1" colspan="1"><p>90.989</p></td>      <td rowspan="1" colspan="1"><p>90.989</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>6.749</td><td>6.749</td><td>6.749</td><td>6.749</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>84.240</td><td>84.240</td><td>84.240</td><td>84.240</td></tr>
+<tr><td>Total</td><td>90.989</td><td>90.989</td><td>90.989</td><td>90.989</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +48,12 @@ Redução no Anexo II do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORE
 
 Acréscimo ao Anexo II do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>248</td><td>248</td><td>248</td><td>248</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +63,14 @@ Acréscimo ao Anexo II do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALOR
 
 Acréscimo ao Anexo IV do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40000 Ministério do Trabalho e Previdência</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>134.240</p></td>      <td rowspan="1" colspan="1"><p>114.240</p></td>      <td rowspan="1" colspan="1"><p>94.240</p></td>      <td rowspan="1" colspan="1"><p>84.240</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>40000 Ministério do Trabalho e Previdência</td><td>50.000</td><td>30.000</td><td>10.000</td><td>-</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>84.240</td><td>84.240</td><td>84.240</td><td>84.240</td></tr>
+<tr><td>Total</td><td>134.240</td><td>114.240</td><td>94.240</td><td>84.240</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,7 +80,12 @@ Acréscimo ao Anexo IV do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALOR
 
 Redução no Anexo V do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>1.835</td><td>1.835</td><td>1.835</td><td>1.835</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -71,7 +95,12 @@ Redução no Anexo V do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES
 
 Redução no Anexo VI do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - RECURSOS ORIUNDOS DE LEIS OU ACORDOS ANTICORRUPÇÃO (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>248</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>248</td><td>248</td><td>248</td><td>248</td></tr>
+</table>
 
 1\. Fontes: 21 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -79,7 +108,14 @@ Redução no Anexo VI do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORE
 
 Acréscimo ao Anexo VIII do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>      <td rowspan="1" colspan="1"><p>1.835</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>1.835</td><td>1.835</td><td>1.835</td><td>1.835</td></tr>
+<tr><td>Total</td><td>1.835</td><td>1.835</td><td>1.835</td><td>1.835</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -87,7 +123,12 @@ Acréscimo ao Anexo VIII do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VAL
 
 Acréscimo ao Anexo IX do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>1.749</p></td>      <td rowspan="1" colspan="1"><p>1.749</p></td>      <td rowspan="1" colspan="1"><p>1.749</p></td>      <td rowspan="1" colspan="1"><p>1.749</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>1.749</td><td>1.749</td><td>1.749</td><td>1.749</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -95,6 +136,11 @@ Acréscimo ao Anexo IX do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALOR
 
 Acréscimo ao Anexo X do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>5.000</td><td>5.000</td><td>5.000</td><td>5.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

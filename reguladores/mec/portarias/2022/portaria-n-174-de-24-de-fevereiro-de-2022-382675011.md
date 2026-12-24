@@ -25,12 +25,14 @@ Onde se lê:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>----</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Executiva da Comissão de Ética - SECE</p></td>     </tr>    </tbody>   </table>
+| ---- | Secretaria Executiva da Comissão de Ética - SECE |
+| --- | --- |
 
 Leia-se:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-06</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Executiva da Comissão de Ética - SECE</p></td>     </tr>    </tbody>   </table>
+| FG-06 | Secretaria Executiva da Comissão de Ética - SECE |
+| --- | --- |
 
 MARCELO BRITO CARNEIRO LEÃO

@@ -35,7 +35,11 @@ Considerando a necessidade de identificação no Cadastro Nacional de Estabeleci
 
 **Art. 2º** Ficam incluídos na Tabela de Adesão a Programas e Projetos do CNES os códigos a seguir:
 
-<table><tr></tr><tr><td><p>CÓD</p></td><td><p>DESCRIÇÃO</p></td><td><p>CENTRALIZADO / DESCENTRALIZADO</p></td></tr><tr><td><p>09.16</p></td><td><p>Programa Saúde na Hora - USF 60 horas</p></td><td><p>CENTRALIZADO</p></td></tr><tr><td><p>09.17</p></td><td><p>Programa Saúde na Hora - USF 60 horas com saúde bucal</p></td><td><p>CENTRALIZADO</p></td></tr><tr><td><p>09.18</p></td><td><p>Programa Saúde na Hora - USF 75 horas com saúde bucal</p></td><td><p>CENTRALIZADO</p></td></tr></table>
+| CÓD | DESCRIÇÃO | CENTRALIZADO / DESCENTRALIZADO |
+| --- | --- | --- |
+| 09.16 | Programa Saúde na Hora - USF 60 horas | CENTRALIZADO |
+| 09.17 | Programa Saúde na Hora - USF 60 horas com saúde bucal | CENTRALIZADO |
+| 09.18 | Programa Saúde na Hora - USF 75 horas com saúde bucal | CENTRALIZADO |
 
 **Parágrafo único.** A marcação dos códigos supracitados dar-se-á com base em Portaria de ratificação da adesão do Estabelecimento de Saúde ao programa publicada no Diário Oficial da União (DOU).
 
@@ -47,7 +51,11 @@ Considerando a necessidade de identificação no Cadastro Nacional de Estabeleci
 
 **§3º** A somatória da CHS mínima nas equipes participantes com carga horária flexibilizada, por categoria profissional, deve obedecer aos seguintes critérios:
 
-<table><tr></tr><tr><td><p>Programa</p></td><td><p>Número mínimo de ESF</p></td><td><p>Número mínimo de ESB</p></td><td><p>CH semanal mínima na USF de Médicos</p></td><td><p>CH semanal mínima na USF de Enfermeiros</p></td><td><p>CH semanal mínima na USF de Dentistas</p></td></tr><tr><td><p>Programa Saúde na Hora - USF 60 horas</p></td><td><p>3</p></td><td><p>-</p></td><td><p>120hs semanais</p></td><td><p>120hs semanais</p></td><td><p>-</p></td></tr><tr><td><p>Programa Saúde na Hora - USF 60 horas com saúde bucal</p></td><td><p>3</p></td><td><p>2</p></td><td><p>120hs semanais</p></td><td><p>120hs semanais</p></td><td><p>80hs semanais</p></td></tr><tr><td><p>Programa Saúde na Hora - USF 75 horas com saúde bucal</p></td><td><p>6</p></td><td><p>2</p></td><td><p>240hs semanais</p></td><td><p>240hs semanais</p></td><td><p>120hs semanais</p></td></tr></table>
+| Programa | Número mínimo de ESF | Número mínimo de ESB | CH semanal mínima na USF de Médicos | CH semanal mínima na USF de Enfermeiros | CH semanal mínima na USF de Dentistas |
+| --- | --- | --- | --- | --- | --- |
+| Programa Saúde na Hora - USF 60 horas | 3 | - | 120hs semanais | 120hs semanais | - |
+| Programa Saúde na Hora - USF 60 horas com saúde bucal | 3 | 2 | 120hs semanais | 120hs semanais | 80hs semanais |
+| Programa Saúde na Hora - USF 75 horas com saúde bucal | 6 | 2 | 240hs semanais | 240hs semanais | 120hs semanais |
 
 **§4º** Será permitida a atuação do profissional participante do Programa Mais Médicos, que deverá atuar obrigatoriamente com 40 (quarenta) horas semanais, conforme edital do Programa Mais Médicos.
 

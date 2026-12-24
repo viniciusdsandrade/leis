@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63914"
-sha256_texto: "f2c441779c3a675f18809804aac48a0da5f70e125436c6b73ca92f2636bff2d5"
+sha256_texto: "5ec7d4e114f67481a088224bc296426c21a481cb48ffc892f4e6e14334435749"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 48, de 7 de maio de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Telecom S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			71.208.516/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto Ultra Banda Larga - Patos de Minas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>N<del>º</del>  			da Portaria de Autorização do Projeto: Portaria n<del>º</del>  			1.394, de 18 de setembro de 2014, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 25 de setembro de 2014, seção 1,  			pág. 85.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 02/01/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Telecom S/A
+
+CNPJ: 71.208.516/0001-74
+
+Nome do Projeto: Projeto Ultra Banda Larga - Patos de Minas
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 1.394, de 18 de setembro de 2014, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 25 de setembro de 2014, seção 1, pág. 85.
+
+Prazo Estimado do Projeto: 02/01/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

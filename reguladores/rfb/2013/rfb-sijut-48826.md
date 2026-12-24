@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48826/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48826/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48826"
-sha256_texto: "bbe93f59254fe753460209990d1e3adcd00e96a011e14b4e17386218e09b1311"
+sha256_texto: "efaeec9b6501ba018e52cbe2b3b717460f75a5a7783d37f04c0612b6afb8a5ec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 80, de 17 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO - ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribu
 
 \- Nulidade do CNPJ abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>14.703.204/0001-01 </p>    </td>    <td>    <p>GDS ENGENHARIA LTDA - ME </p>    </td>    <td>    <p>10580.730.418/2013-48 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 14.703.204/0001-01 | GDS ENGENHARIA LTDA - ME | 10580.730.418/2013-48 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

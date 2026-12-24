@@ -35,9 +35,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 03 PR 03</p></td></tr><tr><td><p>II - denominação: Hospital Barigui de Oftalmologia</p></td></tr><tr><td><p>III - CNPJ: 74.062.019/0001-07</p></td></tr><tr><td><p>IV - CNES: 3087727</p></td></tr><tr><td><p>V - endereço: Rua Candido Hartmann, nº 1.712, Bairro: Merces, Curitiba/PR, CEP: 80.710-570.</p></td></tr></table>
+I - Nº do SNT: 2 11 03 PR 03
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 02 PR 05</p></td></tr><tr><td><p>II - denominação: Provisão - Hospital de Olhos de Maringá</p></td></tr><tr><td><p>III - CNPJ: 02.438.461/0001-76</p></td></tr><tr><td><p>IV - CNES: 2586452</p></td></tr><tr><td><p>V - endereço: Avenida XV de novembro, nº 1232, Bairro: Centro, Maringá/PR, CEP: 87.013-230.</p></td></tr></table>
+II - denominação: Hospital Barigui de Oftalmologia
+
+III - CNPJ: 74.062.019/0001-07
+
+IV - CNES: 3087727
+
+V - endereço: Rua Candido Hartmann, nº 1.712, Bairro: Merces, Curitiba/PR, CEP: 80.710-570.
+
+I - Nº do SNT: 2 11 02 PR 05
+
+II - denominação: Provisão - Hospital de Olhos de Maringá
+
+III - CNPJ: 02.438.461/0001-76
+
+IV - CNES: 2586452
+
+V - endereço: Avenida XV de novembro, nº 1232, Bairro: Centro, Maringá/PR, CEP: 87.013-230.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -45,9 +61,29 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 03 PR 04</p></td></tr><tr><td><p>II - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068;</p><p>III - membro: Artur Jose Schmitt, oftalmologista, CRM 18902;</p><p>IV - membro: Vanessa Maria Dabul, oftalmologista, CRM 16589;</p></td></tr><tr><td><p>V - membro: Andreza Hintz, oftalmologista, CRM 19354;</p><p>VI - membro: Fernanda Veronica Ribeiro Piccoli Schmitt, oftalmologista, CRM 20914;</p><p>VII - membro: Marina Carvalho Gulin, oftalmologista, CRM 27019.</p></td></tr></table>
+I - Nº do SNT 1 11 03 PR 04
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 PR 11</p></td></tr><tr><td><p>II - responsável técnico: Edna Emília Gomes da Motta Almodim , oftalmologista, CRM 7500;</p><p>III - membro: Leonardo Tamada Okimoto oftalmologista, CRM 24059;</p></td></tr><tr><td><p>IV - membro: Rodrigo Carvalho de Oliveira, oftalmologista, CRM 32575;</p><p>V - membro: Flavia Motta Almodin Camin, oftalmologista, CRM 34627.</p></td></tr></table>
+II - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068;
+
+III - membro: Artur Jose Schmitt, oftalmologista, CRM 18902;
+
+IV - membro: Vanessa Maria Dabul, oftalmologista, CRM 16589;
+
+V - membro: Andreza Hintz, oftalmologista, CRM 19354;
+
+VI - membro: Fernanda Veronica Ribeiro Piccoli Schmitt, oftalmologista, CRM 20914;
+
+VII - membro: Marina Carvalho Gulin, oftalmologista, CRM 27019.
+
+I - Nº do SNT 1 11 02 PR 11
+
+II - responsável técnico: Edna Emília Gomes da Motta Almodim , oftalmologista, CRM 7500;
+
+III - membro: Leonardo Tamada Okimoto oftalmologista, CRM 24059;
+
+IV - membro: Rodrigo Carvalho de Oliveira, oftalmologista, CRM 32575;
+
+V - membro: Flavia Motta Almodin Camin, oftalmologista, CRM 34627.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

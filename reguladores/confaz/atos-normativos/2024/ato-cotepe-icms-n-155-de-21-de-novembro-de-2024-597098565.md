@@ -25,7 +25,11 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>02.952.192/0001-61</p></td>      <td rowspan="1" colspan="1"><p>Natal - RN</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, CE, MS, MT, PB, RN, RO e RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>CIRION TECHNOLOGIES DO BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>72.843.212/0001-41</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, BA, CE, DF, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SP e TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>151</p></td>      <td rowspan="1" colspan="1"><p>VERO S/A</p></td>      <td rowspan="1" colspan="1"><p>31.748.174/0001-60</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>MG, PR, RS e SC</p></td>     </tr>    </tbody>   </table>
+| ITEM | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 13 | CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA | 02.952.192/0001-61 | Natal - RN | AM, AP, CE, MS, MT, PB, RN, RO e RR |
+| 58 | CIRION TECHNOLOGIES DO BRASIL LTDA | 72.843.212/0001-41 | São Paulo - SP | AM, AP, BA, CE, DF, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SP e TO |
+| 151 | VERO S/A | 31.748.174/0001-60 | São Paulo - SP | MG, PR, RS e SC |
 
 ".
 

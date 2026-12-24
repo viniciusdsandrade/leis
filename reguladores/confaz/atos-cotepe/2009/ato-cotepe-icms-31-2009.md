@@ -25,7 +25,12 @@ Altera o Ato COTEPE/ICMS 06/08 que dispõe sobre a Especificação de Requisitos
 
 **Art. 1º** Fica alterado o ANEXO I, do Ato COTEPE/ICMS 06/08 , de 14 de abril de 2008, no REQUISITO XXVII, que passa a vigorar com a seguinte redação:
 
-<table><tr><td rowspan="4">      <p>       XXVII      </p>      <p>               </p><p></p>           </td>     <td>      <p>       1      </p>     </td>     <td>      <p>       O PAF-ECF ou SG deve atualizar o banco de dados de    estoque:      </p>     </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       até                              o    final de cada dia em que houve movimentação, disponibilizando opção de poder    fazê-lo a qualquer momento com consulta dos dados atualizados do estoque;      </p>     </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       quando do retorno da condição normal de    comunicação, na hipótese da rede de comunicação estar inacessível quando da    atualização do estoque a que se refere o item 2 deste requisito.      </p>     </td>    </tr><tr><td>      <p>       4      </p>     </td>     <td>      <p>       utilizando, quando for o caso, tabela para a    inserção de índices técnicos de produção a serem inseridos pelo usuário do    programa para possibilitar a baixa correspondente nos estoques, que será    acessada para atualização e consulta                              por meio de menu da tela de operação do usuário      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="4">XXVII</td><td>1</td><td>O PAF-ECF ou SG deve atualizar o banco de dados de estoque:</td></tr>
+<tr><td>2</td><td>até o final de cada dia em que houve movimentação, disponibilizando opção de poder fazê-lo a qualquer momento com consulta dos dados atualizados do estoque;</td></tr>
+<tr><td>3</td><td>quando do retorno da condição normal de comunicação, na hipótese da rede de comunicação estar inacessível quando da atualização do estoque a que se refere o item 2 deste requisito.</td></tr>
+<tr><td>4</td><td>utilizando, quando for o caso, tabela para a inserção de índices técnicos de produção a serem inseridos pelo usuário do programa para possibilitar a baixa correspondente nos estoques, que será acessada para atualização e consulta por meio de menu da tela de operação do usuário</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação do Diário Oficial da União
 

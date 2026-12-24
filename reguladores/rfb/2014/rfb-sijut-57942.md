@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57942"
-sha256_texto: "2549f18b8538922fadea9714d44e4e9beb46154db3babf684b9744f999062700"
+sha256_texto: "131a7709a7fb31ff1308f02fd9c55c2820a3988d7905ca188267b95555e1c0a3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 187, de 6 de novembro de 2014
@@ -41,6 +41,13 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Relação  			dos CNPJ das pessoas jurídicas excluídas:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.813.962/0001-40  			PAMPULHA OPEN HOTEL LTDA - EPP   			</p>  		</td>  	</tr>  </table>
+Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Relação  			dos CPF das pessoas físicas excluídas:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>006.998.616-91</p>  		</td>  		<td>  			<p>JOSE  			PATROCINIO LOUREIRO MOTTA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>163.268.736-49  			  			</p>  		</td>  		<td>  			<p>ALEXANDRE  			RAVSKI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>407.752.328-15  			  			</p>  		</td>  		<td>  			<p>JOSE  			CARLOS REDONDO CASTILHO</p>  		</td>  	</tr>  </table>
+93.813.962/0001-40 PAMPULHA OPEN HOTEL LTDA - EPP
+
+<table>
+<tr><td colspan="2">Relação dos CPF das pessoas físicas excluídas:</td></tr>
+<tr><td>006.998.616-91</td><td>JOSE PATROCINIO LOUREIRO MOTTA</td></tr>
+<tr><td>163.268.736-49</td><td>ALEXANDRE RAVSKI</td></tr>
+<tr><td>407.752.328-15</td><td>JOSE CARLOS REDONDO CASTILHO</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2320/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2320/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2320"
-sha256_texto: "68d7005b652d0f5177b65dda6242f7bdf661209f8734ed584799487e0f00abbc"
+sha256_texto: "af43ab24f6febfa5592b389473ab21ba6c3cbe12816c229022ebe0b892318805"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 76, de 13 de novembro de 1997
@@ -27,6 +27,6 @@ declara que o produto relacionado neste Ato Declaratório, para efeito de cálcu
 
 ------------------------------------------------------------ CGC MARCA CÓDIGO CAPAC. LETRA COMERCIAL TIPI/NCM ------------------------------------------------------------ 00.346.493/0001-16 Catuaba São Braz 2205.10.00 970 ml E ------------------------------------------------------------
 
-<table>  <tr>  <td>                ------------------------------------------------------------          CGC             MARCA         CÓDIGO    CAPAC. LETRA                        COMERCIAL      TIPI/NCM  ------------------------------------------------------------  00.346.493/0001-16 Catuaba São Braz  2205.10.00 970 ml   E  ------------------------------------------------------------    </td>  </tr>  </table>
+------------------------------------------------------------ CGC MARCA CÓDIGO CAPAC. LETRA COMERCIAL TIPI/NCM ------------------------------------------------------------ 00.346.493/0001-16 Catuaba São Braz 2205.10.00 970 ml E ------------------------------------------------------------
 
 EVERARDO MACIEL

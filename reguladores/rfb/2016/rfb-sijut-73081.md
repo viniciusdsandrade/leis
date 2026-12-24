@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73081/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73081/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73081"
-sha256_texto: "a0639671ab36c87a547afe6d0ac32d0db3eecc8531f15bd9102b0ea039cb3d33"
+sha256_texto: "5ef2f516c024ceafefc21f0b449ae4f99a357ffc1fad7102f33e2bdd2ecae3df"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 11, de 14 de abril de 2016
@@ -27,7 +27,12 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM LIMEIRA - SP, no uso da at
 
 a
 
-<table>  		<tr>  			<td>  				<p>Nome  				Empresarial</p>  			</td>  			<td>  				<p>GRÁFICA  				MEIO DE EXPRESSÃO EDITORA EIRELI – EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Endereço</p>  			</td>  			<td>  				<p>Praça  				Adão José Duarte do Pateo, 122, Centro, Limeira  				–SP-</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>C.N.P.J</p>  			</td>  			<td>  				<p>11.248.824/0001-00</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Processo  				administrativo nº</p>  			</td>  			<td>  				<p>10865.722378/2013-74</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Registro  				Especial nº</p>  			</td>  			<td>  				<p>GP-08112/00071  				  				</p>  			</td>  		</tr>  	</table>
+| Nome Empresarial | GRÁFICA MEIO DE EXPRESSÃO EDITORA EIRELI – EPP |
+| --- | --- |
+| Endereço | Praça Adão José Duarte do Pateo, 122, Centro, Limeira –SP- |
+| C.N.P.J | 11.248.824/0001-00 |
+| Processo administrativo nº | 10865.722378/2013-74 |
+| Registro Especial nº | GP-08112/00071 |
 
 2 - O estabelecimento inscrito no Registro Especial fica obrigado a:
 

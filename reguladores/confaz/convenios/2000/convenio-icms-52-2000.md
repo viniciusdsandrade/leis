@@ -33,13 +33,19 @@ ANEXO II DO CONVÊNIO ICMS 03/99
 
 OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td>     <p>     </p>    </td>    <td>               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      UF     </p>    </td>    <td>               <p>      Internas     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      144,20%     </p>    </td>   </tr></table>
+|  | Gasolina Automotiva |
+| --- | --- |
+| UF | Internas |
+| RR | 144,20% |
 
 ANEXO II DO CONVÊNIO ICMS 37/00
 
 OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td>     <p>     </p>    </td>    <td>               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      UF     </p>    </td>    <td>               <p>      Internas     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      106,76%     </p>    </td>   </tr></table>
+|  | Gasolina Automotiva |
+| --- | --- |
+| UF | Internas |
+| RR | 106,76% |
 
 **Cláusula segunda**
 

@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>41777706000222</p></td>      <td rowspan="1" colspan="1"><p>182068438</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MATARIPE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>41777706000303</p></td>      <td rowspan="1" colspan="1"><p>182068654</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MATARIPE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>41777706000494</p></td>      <td rowspan="1" colspan="1"><p>182068546</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MATARIPE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>41777706000575</p></td>      <td rowspan="1" colspan="1"><p>182068762</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MATARIPE S.A.</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 36 | BA | 41777706000222 | 182068438 | REFINARIA DE MATARIPE S.A. |
+| 37 | BA | 41777706000303 | 182068654 | REFINARIA DE MATARIPE S.A. |
+| 38 | BA | 41777706000494 | 182068546 | REFINARIA DE MATARIPE S.A. |
+| 39 | BA | 41777706000575 | 182068762 | REFINARIA DE MATARIPE S.A. |
 
 ".
 

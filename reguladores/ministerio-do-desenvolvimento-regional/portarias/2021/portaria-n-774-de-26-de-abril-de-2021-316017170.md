@@ -43,4 +43,6 @@ ROGÉRIO MARINHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - IN MCIDADES N. 22/2018
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Castelo</p></td>      <td rowspan="1" colspan="1"><p>1722.2.3005/2018-R</p></td>      <td rowspan="1" colspan="1"><p>CESAN</p></td>      <td rowspan="1" colspan="1"><p>Esgotamento Sanitário</p></td>      <td rowspan="1" colspan="1"><p>Ampliação do SES na sede municipal</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| ES | Castelo | 1722.2.3005/2018-R | CESAN | Esgotamento Sanitário | Ampliação do SES na sede municipal |

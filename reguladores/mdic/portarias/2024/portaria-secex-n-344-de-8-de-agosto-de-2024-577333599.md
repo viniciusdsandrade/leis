@@ -43,7 +43,26 @@ RAFAELA TEIXEIRA VIEIRA NOMAN
 
 6\. A investigação foi iniciada por meio da Circular SECEX nº 10, de 24 de fevereiro de 2014, publicada no DOU de 25 de fevereiro de 2014, e foi encerrada por meio da Resolução CAMEX nº 9, de 4 de março de 2015, publicada no DOU de 5 de março de 2015, com aplicação, por 5 anos, de direito antidumping definitivo, na forma de alíquota específica, às importações do produto em questão, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo (USD/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Lucky Huaguang Graphics Co., Ltd;</p></td>      <td rowspan="1" colspan="1"><p>2,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agfa Wuxi Printing Plate Co.,Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chengdu Xingraphics Co., Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chongqing Huafeng Printing Material Co Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ipagsa Printing Equipment (Jiaxing)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Shanghai Strong State Printing Equipment Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Shanghai Upg International Trading Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Smart Equipments Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zhejiang Konita New Materials Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>2,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hong Kong</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas</p></td>      <td rowspan="1" colspan="1"><p>5,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taipé Chinês</p></td>      <td rowspan="1" colspan="1"><p>Top High Image Corporate</p></td>      <td rowspan="1" colspan="1"><p>0,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Graphic International Printing Material Co.,Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Angel Star (T.P.) Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Maxma Printing Co., Ltd</p></td>      <td rowspan="1" colspan="1"><p>10,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas</p></td>      <td rowspan="1" colspan="1"><p>1,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>União Europeia</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas</p></td>      <td rowspan="1" colspan="1"><p>4,80</p></td>     </tr>    </tbody>   </table>
+| País | Produtor/Exportador | Direito Antidumping Definitivo (USD/kg) |
+| --- | --- | --- |
+| China | Lucky Huaguang Graphics Co., Ltd; | 2,09 |
+|  | Agfa Wuxi Printing Plate Co.,Ltd |  |
+|  | Chengdu Xingraphics Co., Ltd |  |
+|  | Chongqing Huafeng Printing Material Co Ltd |  |
+|  | Ipagsa Printing Equipment (Jiaxing) |  |
+|  | Shanghai Strong State Printing Equipment Ltd |  |
+|  | Shanghai Upg International Trading Co., Ltd. |  |
+|  | Smart Equipments Limited |  |
+|  | Zhejiang Konita New Materials Co., Ltd. |  |
+|  | Demais | 2,35 |
+| Hong Kong | Todas as empresas | 5,86 |
+| Taipé Chinês | Top High Image Corporate | 0,19 |
+|  | Graphic International Printing Material Co.,Ltd. |  |
+|  | Angel Star (T.P.) Co., Ltd. |  |
+|  | Maxma Printing Co., Ltd | 10,97 |
+|  | Demais |  |
+| EUA | Todas as empresas | 1,58 |
+| União Europeia | Todas as empresas | 4,80 |
 
 1.3. DA REVISÃO (2014/2015)
 
@@ -53,7 +72,29 @@ RAFAELA TEIXEIRA VIEIRA NOMAN
 
 9\. Em 4 de maio de 2021 foi encerrada a supracitada revisão e publicada a Resolução GECEX no 199, (republicada em 07/05/2021), que prorrogou a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de chapas pré-sensibilizadas de alumínio para impressão off-set, comumente classificadas nos subitens 3701.30.21 e 3701.30.31 da NCM, originárias da República Popular da China, de Taipé Chinês, dos Estados Unidos da América, da União Europeia e do Reino Unido, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo (em US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Lucky Huaguang Graphics Co., Ltd</p></td>      <td rowspan="1" colspan="1"><p>2,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agfa Wuxi Printing Plate Co.,Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chengdu Xingraphics Co., Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chongqing Huafeng Printing Material Co Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ipagsa Printing Equipment (Jiaxing)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Shanghai Strong State Printing Equipment Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Shanghai Upg International Trading Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Smart Equipments Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zhejiang Konita New Materials Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>2,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taipé Chinês</p></td>      <td rowspan="1" colspan="1"><p>Top High Image Corporate</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Angel Star (T.P.) Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>0,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Graphic International Printing Material Co.,Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Maxma Printing Co., Ltd</p></td>      <td rowspan="1" colspan="1"><p>2,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas</p></td>      <td rowspan="1" colspan="1"><p>1,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>União Europeia</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas</p></td>      <td rowspan="1" colspan="1"><p>2,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reino Unido*</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas</p></td>      <td rowspan="1" colspan="1"><p>2,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>* Direito prorrogado para a origem após a conclusão do processo de separação da União Europeia em 31 de dezembro de 2020.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Origem</td><td>Produtor/Exportador</td><td>Direito Antidumping Definitivo (em US$/kg)</td></tr>
+<tr><td>China</td><td>Lucky Huaguang Graphics Co., Ltd</td><td>2,09</td></tr>
+<tr><td></td><td>Agfa Wuxi Printing Plate Co.,Ltd</td><td></td></tr>
+<tr><td></td><td>Chengdu Xingraphics Co., Ltd</td><td></td></tr>
+<tr><td></td><td>Chongqing Huafeng Printing Material Co Ltd</td><td></td></tr>
+<tr><td></td><td>Ipagsa Printing Equipment (Jiaxing)</td><td></td></tr>
+<tr><td></td><td>Shanghai Strong State Printing Equipment Ltd</td><td></td></tr>
+<tr><td></td><td>Shanghai Upg International Trading Co., Ltd.</td><td></td></tr>
+<tr><td></td><td>Smart Equipments Limited</td><td></td></tr>
+<tr><td></td><td>Zhejiang Konita New Materials Co., Ltd.</td><td></td></tr>
+<tr><td></td><td>Demais</td><td>2,35</td></tr>
+<tr><td>Taipé Chinês</td><td>Top High Image Corporate</td><td>zero</td></tr>
+<tr><td></td><td>Angel Star (T.P.) Co., Ltd.</td><td>0,19</td></tr>
+<tr><td></td><td>Graphic International Printing Material Co.,Ltd.</td><td></td></tr>
+<tr><td></td><td>Maxma Printing Co., Ltd</td><td>2,36</td></tr>
+<tr><td></td><td>Demais</td><td></td></tr>
+<tr><td>EUA</td><td>Todas as empresas</td><td>1,58</td></tr>
+<tr><td>União Europeia</td><td>Todas as empresas</td><td>2,38</td></tr>
+<tr><td>Reino Unido*</td><td>Todas as empresas</td><td>2,38</td></tr>
+<tr><td colspan="3">* Direito prorrogado para a origem após a conclusão do processo de separação da União Europeia em 31 de dezembro de 2020.</td></tr>
+</table>
 
 2\. DA INSTAURAÇÃO DO PROCEDIMENTO ESPECIAL DE VERIFICAÇÃO DE ORIGEM NÃO PREFERENCIAL
 

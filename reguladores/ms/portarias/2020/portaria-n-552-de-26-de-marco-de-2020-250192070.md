@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td><td><p>SAIPS</p></td><td><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>250600</p></td><td><p>PB</p></td><td><p>ESPERANÇA</p></td><td><p>6982662</p></td><td><p>USA</p></td><td><p>MUNICIPAL</p></td><td><p>115074</p></td><td><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>462.000,00</p></td><td><p>116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6982670</p></td><td><p>USB</p></td><td></td><td><p>115099</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | DESCRIÇÃO | GESTÃO | SAIPS | CÓDIGO DE INCENTIVO HABILITAÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 250600 | PB | ESPERANÇA | 6982662 | USA | MUNICIPAL | 115074 | 82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 462.000,00 | 116.652,00 |
+|  |  |  | 6982670 | USB |  | 115099 | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 |  | 157.500,00 | 105.528,00 |

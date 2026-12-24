@@ -23,7 +23,16 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Encerrar a investigação com aplicação de direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de ácido cítrico e determinados sais e ésteres do ácido cítrico ("ACSM"), comumente classificadas nos subitens 2918.14.00 e 2918.15.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Colômbia e da Tailândia, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo</p><p>(em US$/t)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colômbia</p></td>      <td rowspan="1" colspan="1"><p>Sucroal S.A.</p></td>      <td rowspan="1" colspan="1"><p>257,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colômbia</p></td>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>446,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Cofco Biochemical (Thailand) CO., LTD.</p></td>      <td rowspan="1" colspan="1"><p>96,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Sunshine Biotech International CO., LTD</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Biesterfeld International (Thailand) Ltd</p></td>      <td rowspan="1" colspan="1"><p>244,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Niran (Thailand) Co Ltd</p></td>      <td rowspan="1" colspan="1"><p>244,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Sigma-Aldrich (Thailand) Co Ltd</p></td>      <td rowspan="1" colspan="1"><p>244,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>510,18</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo<br>(em US$/t) |
+| --- | --- | --- |
+| Colômbia | Sucroal S.A. | 257,13 |
+| Colômbia | Demais empresas | 446,83 |
+| Tailândia | Cofco Biochemical (Thailand) CO., LTD. | 96,72 |
+| Tailândia | Sunshine Biotech International CO., LTD | 0,00 |
+| Tailândia | Biesterfeld International (Thailand) Ltd | 244,54 |
+| Tailândia | Niran (Thailand) Co Ltd | 244,54 |
+| Tailândia | Sigma-Aldrich (Thailand) Co Ltd | 244,54 |
+| Tailândia | Demais empresas | 510,18 |
 
 **Art. 2º** O disposto no art. 1º não se aplica ao produto citrato de cálcio.
 

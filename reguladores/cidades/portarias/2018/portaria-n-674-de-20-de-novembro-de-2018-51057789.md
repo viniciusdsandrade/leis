@@ -29,7 +29,13 @@ ALEXANDRE BALDY
 
 ## ANEXO I — METAS GLOBAIS MCIDADES - 1º DE DEZEMBRO 2018 A 30 DE NOVEMBRO 2019
 
-<table><tr></tr><tr><td><p>Descrição da Meta</p></td><td><p>Produto da Meta</p></td><td><p>Unidade de medida</p></td><td><p>Valor Máximo da Meta</p></td></tr><tr><td><p>Monitoramento das políticas públicas do Ministério das Cidades expressas nos programas do Plano Plurianual - PPA por meio do Sistema Integrado de Planejamento e Orçamento - SIOP</p></td><td><p>Monitoramento realizado</p></td><td><p>Unidade</p></td><td><p>1</p></td></tr><tr><td><p>Elaboração do PPA 2020-2023</p></td><td><p>PPA elaborado</p></td><td><p>Unidade</p></td><td><p>1</p></td></tr><tr><td><p>Atendimento aos requerimentos de informações provenientes do SIC, relacionados à Lei de Acesso à Informação</p><p></p></td><td><p>Solicitações atendidas</p></td><td><p>%</p></td><td><p>100</p></td></tr><tr><td><p>Elaboração do Orçamento Anual do FGTS</p><p></p></td><td><p>Orçamento elaborado</p></td><td><p>Unidade</p></td><td><p>1</p></td></tr><tr><td><p>Elaboração da Tomada de Contas Anual (Relatório de Gestão)</p></td><td><p>Relatório elaborado</p></td><td><p>Unidade</p></td><td><p>2</p></td></tr></table>
+| Descrição da Meta | Produto da Meta | Unidade de medida | Valor Máximo da Meta |
+| --- | --- | --- | --- |
+| Monitoramento das políticas públicas do Ministério das Cidades expressas nos programas do Plano Plurianual - PPA por meio do Sistema Integrado de Planejamento e Orçamento - SIOP | Monitoramento realizado | Unidade | 1 |
+| Elaboração do PPA 2020-2023 | PPA elaborado | Unidade | 1 |
+| Atendimento aos requerimentos de informações provenientes do SIC, relacionados à Lei de Acesso à Informação | Solicitações atendidas | % | 100 |
+| Elaboração do Orçamento Anual do FGTS | Orçamento elaborado | Unidade | 1 |
+| Elaboração da Tomada de Contas Anual (Relatório de Gestão) | Relatório elaborado | Unidade | 2 |
 
 ## ANEXO II
 

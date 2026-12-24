@@ -29,7 +29,14 @@ CAMPUS DE RIO BRANCO
 
 Assistente em Administração - Negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Davi Matos Freire</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>José Carlos de Oliveira Júnior</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Savanna Victoria da Silva Lima</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Suzane Costa da Silva</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Yane da Rocha Magalhães</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Leandro do Vale da Silva</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Pontuação Final |
+| --- | --- | --- |
+| 1º | Davi Matos Freire | 70 |
+| 2º | José Carlos de Oliveira Júnior | 62 |
+| 3º | Savanna Victoria da Silva Lima | 61 |
+| 4º | Suzane Costa da Silva | 60 |
+| 5º | Yane da Rocha Magalhães | 58 |
+| 6º | Leandro do Vale da Silva | 58 |
 
 [...]
 
@@ -41,7 +48,15 @@ CAMPUS DE RIO BRANCO
 
 Assistente em Administração - Negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Davi Matos Freire</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Jose de Camargo Bispo</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>José Carlos de Oliveira Júnior</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Savanna Victoria da Silva Lima</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Suzane Costa da Silva</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Yane da Rocha Magalhães</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Leandro do Vale da Silva</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Pontuação Final |
+| --- | --- | --- |
+| 1º | Davi Matos Freire | 70 |
+| 2º | Ricardo Jose de Camargo Bispo | 66 |
+| 3º | José Carlos de Oliveira Júnior | 62 |
+| 4º | Savanna Victoria da Silva Lima | 61 |
+| 5º | Suzane Costa da Silva | 60 |
+| 6º | Yane da Rocha Magalhães | 58 |
+| 7º | Leandro do Vale da Silva | 58 |
 
 [...]
 

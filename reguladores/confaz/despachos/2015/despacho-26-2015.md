@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 26 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>LORENA FERREIRA MOURA MORAIS ME</p> </td> <td> <p>13.759.437/0001-55</p> </td> <td> <p>RUA MANOEL INÁCIO DE LUCENA, 0451 - CENTRO, MUNIPIO: BREJO SANTO CE - UF:CE</p> <p>CEP: 63.260-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| LORENA FERREIRA MOURA MORAIS ME | 13.759.437/0001-55 | RUA MANOEL INÁCIO DE LUCENA, 0451 - CENTRO, MUNIPIO: BREJO SANTO CE - UF:CE<br>CEP: 63.260-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

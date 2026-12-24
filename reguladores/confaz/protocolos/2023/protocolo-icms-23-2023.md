@@ -29,7 +29,10 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Rumo Malha Central S.A.</p> </td> <td> <p>33.572.408/0006-00</p> </td> <td> <p>10.776.769-4</p> </td> <td> <p>Rio Verde - GO</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Rumo Malha Central S.A.</p> </td> <td> <p>33.572.408/0005-10</p> </td> <td> <p>10.776.769-4</p> </td> <td> <p>Rio Verde - GO</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | Inscrição Estadual | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 14 | Rumo Malha Central S.A. | 33.572.408/0006-00 | 10.776.769-4 | Rio Verde - GO |
+| 15 | Rumo Malha Central S.A. | 33.572.408/0005-10 | 10.776.769-4 | Rio Verde - GO |
 
 .”.
 

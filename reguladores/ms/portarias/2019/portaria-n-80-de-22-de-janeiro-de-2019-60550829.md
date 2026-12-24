@@ -35,9 +35,25 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 07 RS 02</p></td></tr><tr><td><p>II - Denominação: Hospital Geral - Fundação Universidade de Caxias do Sul</p></td></tr><tr><td><p>III - CNPJ: 88.648.761/0018-43</p></td></tr><tr><td><p>IV - CNES: 2223538</p></td></tr><tr><td><p>V - Endereço: Rua Professor Antonio Vignolli, n° 255, Bairro: Petropolis, Caxias do Sul/RS, CEP: 95.070-561.</p></td></tr></table>
+I - Nº do SNT 3 51 07 RS 02
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 06 RS 03</p></td></tr><tr><td><p>II - Denominação: Hospital Pompéia/ Pio Sodalício das Damas de Caridade de Caxias do Sul</p></td></tr><tr><td><p>III - CNPJ: 88.633.227/0001-15</p></td></tr><tr><td><p>IV - CNES: 2223546</p></td></tr><tr><td><p>V - Endereço: Avenida Julio de Castilhos, n° 2163, Bairro: Centro, Caxias do Sul/RS, CEP: 95.010-005.</p></td></tr></table>
+II - Denominação: Hospital Geral - Fundação Universidade de Caxias do Sul
+
+III - CNPJ: 88.648.761/0018-43
+
+IV - CNES: 2223538
+
+V - Endereço: Rua Professor Antonio Vignolli, n° 255, Bairro: Petropolis, Caxias do Sul/RS, CEP: 95.070-561.
+
+I - Nº do SNT 3 51 06 RS 03
+
+II - Denominação: Hospital Pompéia/ Pio Sodalício das Damas de Caridade de Caxias do Sul
+
+III - CNPJ: 88.633.227/0001-15
+
+IV - CNES: 2223546
+
+V - Endereço: Avenida Julio de Castilhos, n° 2163, Bairro: Centro, Caxias do Sul/RS, CEP: 95.010-005.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Pele do estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +61,15 @@ BANCO DE PELE: 24.19
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 53 11 RS 02</p></td></tr><tr><td><p>II - Denominação: Irmandade da Santa Casa de Misericórdia de Porto Alegre</p></td></tr><tr><td><p>III - CNPJ: 92.815.000/0001-68</p></td></tr><tr><td><p>IV - CNES: 2223546</p></td></tr><tr><td><p>V - Endereço: Rua Professor Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.</p></td></tr></table>
+I - Nº do SNT 3 53 11 RS 02
+
+II - Denominação: Irmandade da Santa Casa de Misericórdia de Porto Alegre
+
+III - CNPJ: 92.815.000/0001-68
+
+IV - CNES: 2223546
+
+V - Endereço: Rua Professor Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.
 
 **Art. 3º** As renovações de autorização concedidas por meio desta Portaria terão validade de quatro anos a contar desta publicação.
 

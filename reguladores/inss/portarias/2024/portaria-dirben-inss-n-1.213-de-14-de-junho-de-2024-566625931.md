@@ -205,7 +205,13 @@ Alterado pela Portaria Dirben/INSS nº 1.213, de 14 de junho de 2024.
 
 TABELA DE TEMPORALIDADE E FORMULÁRIOS CORRESPONDENTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTOS</p></td>      <td rowspan="1" colspan="1"><p>NORMA</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SB-40</p></td>      <td rowspan="1" colspan="1"><p>OS SB 52.5/1979</p></td>      <td rowspan="1" colspan="1"><p>de 13/8/1979 até 11/10/1995</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISES BE 5235</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO INSS/PR 58/1991</p></td>      <td rowspan="1" colspan="1"><p>de 16/9/1991 até 12/10/1995</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DSS 8030</p></td>      <td rowspan="1" colspan="1"><p>OS INSS/DSS 518/1995</p></td>      <td rowspan="1" colspan="1"><p>de 13/10/1995 até 25/10/2000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRBEN 8030</p></td>      <td rowspan="1" colspan="1"><p>IN INSS/DC 39/2000</p></td>      <td rowspan="1" colspan="1"><p>de 26/10/2000 até 31/12/2003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PPP</p></td>      <td rowspan="1" colspan="1"><p>IN INSS/DC 78/2002</p></td>      <td rowspan="1" colspan="1"><p>de 18/7/2002 até data atual</p></td>     </tr>    </tbody>   </table>
+| DOCUMENTOS | NORMA | VIGÊNCIA |
+| --- | --- | --- |
+| SB-40 | OS SB 52.5/1979 | de 13/8/1979 até 11/10/1995 |
+| DISES BE 5235 | RESOLUÇÃO INSS/PR 58/1991 | de 16/9/1991 até 12/10/1995 |
+| DSS 8030 | OS INSS/DSS 518/1995 | de 13/10/1995 até 25/10/2000 |
+| DIRBEN 8030 | IN INSS/DC 39/2000 | de 26/10/2000 até 31/12/2003 |
+| PPP | IN INSS/DC 78/2002 | de 18/7/2002 até data atual |
 
 ## ANEXO XII — PORTARIA DIRBEN/INSS Nº 991, DE 24 DE MARÇO DE 2022
 
@@ -213,4 +219,21 @@ Incluído pela Portaria Dirben/INSS nº 1.213, de 14 de junho de 2024.
 
 DECLARAÇÃO PARA REVISÃO DE CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO EXPEDIDOR:</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DADOS PESSOAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão expedidor:</p></td>      <td rowspan="1" colspan="1"><p>Data de expedição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Título de eleitor:</p></td>      <td rowspan="1" colspan="1"><p>PIS/PASEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de nascimento:</p><p></p></td>      <td rowspan="1" colspan="2"><p>Nome da mãe:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Endereço:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nº DA CTC:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Data de expedição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DISCRIMINAÇÃO DOS PERÍODOS CERTIFICADOS NA CTC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p><p>___/___/____ a ___/___/____</p><p>___/___/____ a ___/___/____</p><p>___/___/____ a ___/___/____</p></td>      <td rowspan="1" colspan="1"><p>Utilização (S/N)</p></td>      <td rowspan="1" colspan="1"><p>Efeitos da utilização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>___/___/____ a ___/___/____</p><p>___/___/____ a ___/___/____</p><p>___/___/____ a ___/___/____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RESPONSÁVEL PELAS INFORMAÇÕES</p><p>NOME/MATRÍCULA/CARGO</p><p></p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>VISTO DO DIRIGENTE DO ÓRGÃO DE PESSOAL</p><p>NOME/MATRÍCULA/CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ASSINATURA E CARIMBO DO SERVIDOR</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p><p>ASSINATURA E CARIMBO DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Local e Data:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observações/ocorrências:</p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ÓRGÃO EXPEDIDOR:</td><td>CNPJ:</td></tr>
+<tr><td colspan="3">DADOS PESSOAIS</td></tr>
+<tr><td colspan="3">Nome:</td></tr>
+<tr><td>RG:</td><td>Órgão expedidor:</td><td>Data de expedição:</td></tr>
+<tr><td>CPF:</td><td>Título de eleitor:</td><td>PIS/PASEP:</td></tr>
+<tr><td>Data de nascimento:</td><td colspan="2">Nome da mãe:</td></tr>
+<tr><td colspan="3">Endereço:</td></tr>
+<tr><td colspan="2">Nº DA CTC:</td><td>Data de expedição:</td></tr>
+<tr><td colspan="3">DISCRIMINAÇÃO DOS PERÍODOS CERTIFICADOS NA CTC</td></tr>
+<tr><td>Períodos<br>___/___/____ a ___/___/____<br>___/___/____ a ___/___/____<br>___/___/____ a ___/___/____</td><td>Utilização (S/N)</td><td>Efeitos da utilização</td></tr>
+<tr><td>___/___/____ a ___/___/____<br>___/___/____ a ___/___/____<br>___/___/____ a ___/___/____</td><td></td><td></td></tr>
+<tr><td colspan="2">RESPONSÁVEL PELAS INFORMAÇÕES<br>NOME/MATRÍCULA/CARGO</td><td>VISTO DO DIRIGENTE DO ÓRGÃO DE PESSOAL<br>NOME/MATRÍCULA/CARGO</td></tr>
+<tr><td colspan="2">ASSINATURA E CARIMBO DO SERVIDOR</td><td>ASSINATURA E CARIMBO DO SERVIDOR</td></tr>
+<tr><td colspan="3">Local e Data:</td></tr>
+<tr><td colspan="3">Observações/ocorrências:</td></tr>
+</table>

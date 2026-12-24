@@ -43,8 +43,32 @@ Francisco Borges de Araújo
 
 RECEITA
 
-<table><tr></tr><tr><td><p>1. RECEITA</p></td></tr><tr><td><p>1.1. ANUIDADES PF/PJ</p></td><td><p>R$ 1.500.978,24</p></td></tr><tr><td><p>1.2. INSCRIÇÕES</p></td><td><p>R$ 8.000,00</p></td></tr><tr><td><p>1.3. APLICAÇÕES FINANCEIRAS</p></td><td><p>R$ 160.000,00</p></td></tr><tr><td><p>1.4. TRANSFERÊNCIAS CORRENTES</p></td><td><p>R$ 446.732,87</p></td></tr><tr><td><p>1.5. MULTAS / JUROS</p></td><td><p>R$ 40.000,00</p></td></tr><tr><td><p>1.6. RECEITA DE CAPITAL</p></td><td><p>R$ 680.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 2.835.711,11</p></td></tr><tr><td></td></tr><tr><td><p>DESPESAS</p></td></tr><tr><td><p>2. DESPESAS</p></td></tr><tr><td><p>2.1. PESSOAL</p></td><td><p>R$ 917.471,18</p></td></tr><tr><td><p>2.2. MATERIAL CONSUMO</p></td><td><p>R$ 184.700,00</p></td></tr><tr><td><p>2.3. SERVIÇOS DE TERCEIROS E ENCARGOS</p></td><td><p>R$ 397.650,00</p></td></tr><tr><td><p>2.4. OUTROS SERVIÇOS E ENCARGOS</p></td><td><p>R$ 191.400,00</p></td></tr><tr><td><p>2.5 TRANSFERÊNCIAS CORRENTES</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>* SUBTOTAL 1</p></td><td><p>R$ 1.691.221,18</p></td></tr></table>
+| 1. RECEITA |  |
+| --- | --- |
+| 1.1. ANUIDADES PF/PJ | R$ 1.500.978,24 |
+| 1.2. INSCRIÇÕES | R$ 8.000,00 |
+| 1.3. APLICAÇÕES FINANCEIRAS | R$ 160.000,00 |
+| 1.4. TRANSFERÊNCIAS CORRENTES | R$ 446.732,87 |
+| 1.5. MULTAS / JUROS | R$ 40.000,00 |
+| 1.6. RECEITA DE CAPITAL | R$ 680.000,00 |
+| TOTAL | R$ 2.835.711,11 |
+| DESPESAS |  |
+| 2. DESPESAS |  |
+| 2.1. PESSOAL | R$ 917.471,18 |
+| 2.2. MATERIAL CONSUMO | R$ 184.700,00 |
+| 2.3. SERVIÇOS DE TERCEIROS E ENCARGOS | R$ 397.650,00 |
+| 2.4. OUTROS SERVIÇOS E ENCARGOS | R$ 191.400,00 |
+| 2.5 TRANSFERÊNCIAS CORRENTES | R$ 0,00 |
+| \* SUBTOTAL 1 | R$ 1.691.221,18 |
 
-<table><tr></tr><tr><td><p>3. DESPESAS DE CAPITAL</p></td></tr><tr><td><p>3.1. Investimentos</p></td><td></td></tr><tr><td><p>3.1.1. Equipamentos e Material Permanente</p></td><td><p>R$ 315.000,00</p></td></tr><tr><td><p>3.1.2. Reformas</p></td><td><p>R$ 800.000,00</p></td></tr><tr><td><p>3.2 INVERSÕES FINANCEIRAS</p></td><td></td></tr><tr><td><p>3.2.1 Obras, Instalações</p></td><td><p>R$ 29.489,93</p></td></tr><tr><td><p>* SUBTOTAL 2</p></td><td><p>R$ 1.144.489,93</p></td></tr></table>
+| 3. DESPESAS DE CAPITAL |  |
+| --- | --- |
+| 3.1. Investimentos |  |
+| 3.1.1. Equipamentos e Material Permanente | R$ 315.000,00 |
+| 3.1.2. Reformas | R$ 800.000,00 |
+| 3.2 INVERSÕES FINANCEIRAS |  |
+| 3.2.1 Obras, Instalações | R$ 29.489,93 |
+| \* SUBTOTAL 2 | R$ 1.144.489,93 |
 
-<table><tr></tr><tr><td><p>DESPESA TOTAL (SUBTOTAL 1 + SUBTOTAL 2)</p></td><td><p>R$ 2.835.711,11</p></td></tr></table>
+| DESPESA TOTAL (SUBTOTAL 1 + SUBTOTAL 2) | R$ 2.835.711,11 |
+| --- | --- |

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 97, de 03 de novembro de 2017, o respectivo modelo de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Circuito impresso com componentes elétricos ou eletrônicos, montados, do tipo placa-mãe ("motherboard")</p></td><td><p>H310.</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Circuito impresso com componentes elétricos ou eletrônicos, montados, do tipo placa-mãe ("motherboard") | H310. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -53,4 +53,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500270</p></td>      <td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA</p></td>      <td rowspan="1" colspan="1"><p>0009717</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>155544</p></td>      <td rowspan="1" colspan="1"><p>16.17 - CENTRO DE ATENDIMENTO DE URGENCIA TIPO III AOS PACIENTES COM AVC</p></td>      <td rowspan="1" colspan="1"><p>1.103.263,88</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500270 | CAMPO GRANDE | SANTA CASA | 0009717 | MUNICIPAL | 155544 | 16.17 - CENTRO DE ATENDIMENTO DE URGENCIA TIPO III AOS PACIENTES COM AVC | 1.103.263,88 |

@@ -23,7 +23,11 @@ A SECRETÁRIA DE INTEGRIDADE PÚBLICA, no exercício das atribuições previstas
 
 **Art. 1º** Prorrogar, em decorrência de problemas técnicos no sistema, o período de inscrição e participação na 2ª edição do Game da Cidadania, promovido pela Controladoria-Geral da União - CGU, alterando o item 3.1 do seu Regulamento, o qual passará a viger com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição e participação nas 1ª e 2ª etapas</p></td>      <td rowspan="1" colspan="1"><p>18/03/2022 a 05/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processamento pelo sistema dos links enviados e Julgamento dos vídeos pela comissão Julgadora da CGU</p></td>      <td rowspan="1" colspan="1"><p>06/06/2023 a 30/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação do resultado final</p></td>      <td rowspan="1" colspan="1"><p>03/07/2023</p></td>     </tr>    </tbody>   </table>
+| Atividade | Período |
+| --- | --- |
+| Inscrição e participação nas 1ª e 2ª etapas | 18/03/2022 a 05/06/2023 |
+| Processamento pelo sistema dos links enviados e Julgamento dos vídeos pela comissão Julgadora da CGU | 06/06/2023 a 30/06/2023 |
+| Publicação do resultado final | 03/07/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da publicação.
 

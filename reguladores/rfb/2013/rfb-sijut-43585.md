@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43585/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43585"
-sha256_texto: "8d5ada30f2d9981bac6e9b4f25327f595e9fe1c6244ab96899272eb4aabb598a"
+sha256_texto: "4add96028d7fe469b4f28b2bd545a866258dbaeed26bbbf4f65082f4b12d0933"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 114, de 4 de julho de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 52, de 17 de abril de 2013, publicado no Diário Oficial da União Nº 74, do dia 18 de abril de 2013, Seção 1, página 29, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>594.312 </p>    </td>    <td>    <p>49.526 </p>    </td>    <td>    <p>Uísque Johnnie Walker Red Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até    8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>464.304 </p>    </td>    <td>    <p>38.692 </p>    </td>    <td>    <p>Uísque Johnnie Walker Black Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade    entre 8 e 12 anos.  </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| 594.312 | 49.526 | Uísque Johnnie Walker Red Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 464.304 | 38.692 | Uísque Johnnie Walker Black Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade entre 8 e 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

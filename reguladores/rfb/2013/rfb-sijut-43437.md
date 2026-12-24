@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43437/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43437/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43437"
-sha256_texto: "4e0c062ef45531119f087279f392384d459124839498be39e08fad8824a639a6"
+sha256_texto: "c31c1b00df0609ba2f4933b3a66bada6b9a3ff77711c8c80a70f595ad20889d4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 103, de 28 de junho de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 840 (oitocentos e quarenta) selos de controle, para produto estrangeiro a ser selado no exterior, 9822-13, Tipo VINHO, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do produto</p>    </td>   </tr>   <tr>    <td>    <p>330</p>    </td>    <td>    <p>55</p>    </td>    <td>    <p>TIERRAS ALTAS</p>    </td>    <td>    <p>Vinho argentino, Malbec    Rose, em caixas com 6 garrafas de 750 ml, Safra 2012 - Alc. 13%.</p>    </td>   </tr>   <tr>    <td>    <p>330</p>    </td>    <td>    <p>55</p>    </td>    <td>    <p>TIERRAS ALTAS</p>    </td>    <td>    <p>Vinho argentino, Malbec    Reserva, em caixas com 6 garrafas de 750 ml, Safra 2007 - Alc. 14.10%.</p>    </td>   </tr>   <tr>    <td>    <p>120</p>    </td>    <td>    <p>20</p>    </td>    <td>    <p>TIERRAS ALTAS</p>    </td>    <td>    <p>Vinho argentino, Malbec    Gran Reserva, em caixas com 6 garrafas de 750 ml, Safra 2008 - Alc. 14%.</p>    </td>   </tr>   <tr>    <td>    <p>60</p>    </td>    <td>    <p>10</p>    </td>    <td>    <p>TIERRAS ALTAS</p>    </td>    <td>    <p>Vinho argentino, Malbec    Gran Reserva "Juana Maria Arizu", em caixas com 6 garrafas de 750    ml, Safra 2007 - Alc. 14.5%.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 330 | 55 | TIERRAS ALTAS | Vinho argentino, Malbec Rose, em caixas com 6 garrafas de 750 ml, Safra 2012 - Alc. 13%. |
+| 330 | 55 | TIERRAS ALTAS | Vinho argentino, Malbec Reserva, em caixas com 6 garrafas de 750 ml, Safra 2007 - Alc. 14.10%. |
+| 120 | 20 | TIERRAS ALTAS | Vinho argentino, Malbec Gran Reserva, em caixas com 6 garrafas de 750 ml, Safra 2008 - Alc. 14%. |
+| 60 | 10 | TIERRAS ALTAS | Vinho argentino, Malbec Gran Reserva "Juana Maria Arizu", em caixas com 6 garrafas de 750 ml, Safra 2007 - Alc. 14.5%. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

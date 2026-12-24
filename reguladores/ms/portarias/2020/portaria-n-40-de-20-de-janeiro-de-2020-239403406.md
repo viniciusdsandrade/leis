@@ -35,11 +35,23 @@ NÍVEL A: 24.28
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Geral de Goiânia Dr. Alberto Rassi - HGG</p></td></tr><tr><td><p>II - CNPJ: 02.529.964/0001-57</p></td></tr><tr><td><p>III - CNES: 2338734</p></td></tr><tr><td><p>IV - endereço: Avenida Anhanguera, n° 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.</p></td></tr></table>
+I - denominação: Hospital Geral de Goiânia Dr. Alberto Rassi - HGG
+
+II - CNPJ: 02.529.964/0001-57
+
+III - CNES: 2338734
+
+IV - endereço: Avenida Anhanguera, n° 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital UNIMED de Sorocaba Dr. Miguel Villa Nova</p></td></tr><tr><td><p>II - CNPJ: 45.399.961/0002-30</p></td></tr><tr><td><p>III - CNES: 2708566</p></td></tr><tr><td><p>IV - endereço: Rua Antônia Dias Petri, n° 135, Bairro: Parque Santa Isabel, Sorocaba/SP, CEP: 18.052-210.</p></td></tr></table>
+I - denominação: Hospital UNIMED de Sorocaba Dr. Miguel Villa Nova
+
+II - CNPJ: 45.399.961/0002-30
+
+III - CNES: 2708566
+
+IV - endereço: Rua Antônia Dias Petri, n° 135, Bairro: Parque Santa Isabel, Sorocaba/SP, CEP: 18.052-210.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

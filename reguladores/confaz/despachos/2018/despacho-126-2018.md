@@ -27,14 +27,20 @@ I - Não constatado “não conformidade”:
 
 a) FUNDAÇÃO VISCONDE DE CAIRU - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Metasis Informatica e Sistemas Ltda</p> <p>Rua Fiorindo Pires15, Alvorada</p> <p>Videira/SC</p> <p>CEP: 89.560-000</p> </td> <td> <p>11.553.296/0001-94</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0082018</p> <p>Nome: METASIS</p> <p>Versão: 6.0</p> <p>Código MD5: 9e7d8708f6c74d58ce79db2f97da8c89 Caixa</p> <p>Data do término da análise: 21/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Metasis Informatica e Sistemas Ltda<br>Rua Fiorindo Pires15, Alvorada<br>Videira/SC<br>CEP: 89.560-000 | 11.553.296/0001-94 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0082018<br>Nome: METASIS<br>Versão: 6.0<br>Código MD5: 9e7d8708f6c74d58ce79db2f97da8c89 Caixa<br>Data do término da análise: 21/08/2018 |
 
 b) Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Cheina Informática Ltda</p> <p>Avenida Bahia, 559, Zona Um</p> <p>Cianorte/PR</p> <p>CEP: 87.200-089</p> </td> <td> <p>00.543.160/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0192018</p> <p>Nome: Cheina PDV</p> <p>Versão: 17.8</p> <p>Código MD5: 464A539E4F1E381CBCC66B30745DAF37</p> <p>Data do término da análise: 05/09/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cheina Informática Ltda<br>Avenida Bahia, 559, Zona Um<br>Cianorte/PR<br>CEP: 87.200-089 | 00.543.160/0001-87 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0192018<br>Nome: Cheina PDV<br>Versão: 17.8<br>Código MD5: 464A539E4F1E381CBCC66B30745DAF37<br>Data do término da análise: 05/09/2018 |
 
 c) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Apoio Informática Ltda EPP</p> <p>Rua Marechal Rondon, 158, Salto do Norte</p> <p>Blumenau/SC</p> <p>CEP: 89.065-200</p> <p> </p> </td> <td> <p>80.495.914/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0422018</p> <p>Nome: Frente de Caixa Apoio<br> Versão: 7.0<br> Código MD5: 83aad3b2a7d717f4922a4570492b8917  Caixa</p> <p>Data do término da análise: 03/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Apoio Informática Ltda EPP<br>Rua Marechal Rondon, 158, Salto do Norte<br>Blumenau/SC<br>CEP: 89.065-200 | 80.495.914/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0422018<br>Nome: Frente de Caixa Apoio<br>Versão: 7.0<br>Código MD5: 83aad3b2a7d717f4922a4570492b8917 Caixa<br>Data do término da análise: 03/10/2018 |
 
 RENATA LARISSA SILVESTRE

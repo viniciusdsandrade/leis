@@ -471,36 +471,71 @@ CRONOGRAMA DE ATIVIDADES DOS CURSOS DA ESD PARA O ANO DE 2023
 
 CURSO DE ALTOS ESTUDOS EM DEFESA - CAED: 27FEV a 01DEZ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>09DEZ2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>16DEZ2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações das Forças Armadas | 09DEZ2022 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 16DEZ2022 |
 
 CURSO DE LOGÍSTICA ESTRATÉGICA E DEFESA - CLED: 26JUN a 17NOV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>04ABR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>04ABR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>26MAI2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 04ABR2023 |
+| Recebimento das indicações das Forças Armadas | 04ABR2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 26MAI2023 |
 
 CURSO SUPERIOR DE INTELIGÊNCIA ESTRATÉGICA - CSIE: 13MAR a 30JUN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>11NOV2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>13JAN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>13FEV2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 11NOV2022 |
+| Recebimento das indicações das Forças Armadas | 13JAN2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 13FEV2023 |
 
 CURSO DE DIREITO INTERNACIONAL DOS CONFITOS ARMADOS - CDICA: 06MAR a 20ABR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>09NOV2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>13JAN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>06FEV2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 09NOV2022 |
+| Recebimento das indicações das Forças Armadas | 13JAN2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 06FEV2023 |
 
 CURSO DE DIPLOMACIA E DEFESA - CDIPLOD: 21AGO a 22SET
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>26MAI2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>23JUN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>21JUL2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 26MAI2023 |
+| Recebimento das indicações das Forças Armadas | 23JUN2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 21JUL2023 |
 
 CURSO DE ANÁLISE DE CRISES INTERNACIONAIS - CACI: 12JUN a 14JUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>10MAR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>10ABR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>12MAI2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 10MAR2023 |
+| Recebimento das indicações das Forças Armadas | 10ABR2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 12MAI2023 |
 
 CURSO DE EXTENSÃO "A DEFESA NACIONAL E O PODER LEGISLATIVO" - CDNPL: 03ABR a 14JUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>13JAN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>03FEV2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>03MAR2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 13JAN2023 |
+| Recebimento das indicações das Forças Armadas | 03FEV2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 03MAR2023 |
 
 CURSO DE COORDENAÇÃO E PLANEJAMENTO INTERAGÊNCIAS - CCOPI: 08MAI a 02JUN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>10FEV2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>10MAR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>05ABR2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 10FEV2023 |
+| Recebimento das indicações das Forças Armadas | 10MAR2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 05ABR2023 |
 
 CURSO DE ECONOMIA E PLANEJAMENTO DE DEFESA - CEPD: 14AGO a 08SET
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos à seleção</p></td>      <td rowspan="1" colspan="1"><p>16MAI2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações das Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>16JUN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da relação final dos candidatos aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>14JUL2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos à seleção | 16MAI2023 |
+| Recebimento das indicações das Forças Armadas | 16JUN2023 |
+| Divulgação da relação final dos candidatos aptos à matrícula | 14JUL2023 |

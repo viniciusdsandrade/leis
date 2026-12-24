@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62332/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62332/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62332"
-sha256_texto: "66d1409ab16085bc71772852588d4eb2571069e766967528219ed7a3c0cfaebb"
+sha256_texto: "f6ec1c0102b6a743f870daa8cd9bdad78982fbefa50cdf895f8fbab9ccc77eaa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 4, de 18 de março de 2015
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Elieser  			Matheus Lopes de Oliveira</p>  		</td>  		<td>  			<p>037.370.870-08</p>  		</td>  		<td>  			<p>11050.722298/2014-47</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Suelen  			da Silva Louzada</p>  		</td>  		<td>  			<p>013.309.990-37</p>  		</td>  		<td>  			<p>11050.720329/2015-14</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Elieser Matheus Lopes de Oliveira | 037.370.870-08 | 11050.722298/2014-47 |
+| Suelen da Silva Louzada | 013.309.990-37 | 11050.720329/2015-14 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

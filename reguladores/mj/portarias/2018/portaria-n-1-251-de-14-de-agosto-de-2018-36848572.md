@@ -195,4 +195,5 @@ TORQUATO JARDIM
 
 ANEXO PLANILHA DE PROGRAMAÇÃO SEMESTRAL DE AFASTAMENTOS DO PAÍS
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Data</p></td><td><p>Evento</p></td><td><p>Organizador (es)</p></td><td><p>Local</p></td><td><p>Tipo de ônus</p></td><td><p>Custo total estimado (diárias + passagens)</p></td><td><p>Histórico de participação</p></td><td><p>Prioridade</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Mês | Data | Evento | Organizador (es) | Local | Tipo de ônus | Custo total estimado (diárias + passagens) | Histórico de participação | Prioridade |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |

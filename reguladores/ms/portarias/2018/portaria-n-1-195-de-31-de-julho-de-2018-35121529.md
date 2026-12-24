@@ -33,7 +33,9 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 17 RJ 96</p></td></tr><tr><td><p>II - membro: Gustavo Henrique Santos Pereira, gastroenterologista/hepatologista, CRM 52693740.</p></td></tr></table>
+I - Nº do SNT: 1 02 17 RJ 96
+
+II - membro: Gustavo Henrique Santos Pereira, gastroenterologista/hepatologista, CRM 52693740.
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

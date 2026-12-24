@@ -37,4 +37,8 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td><p>HOSPITAL FEMINA S/A</p></td><td><p>2265052</p></td><td><p>MUNICIPAL</p></td><td><p>14.16 - HOSPITAL AMIGO DA CRIANÇA</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td><p>HOSPITAL NOSSA SENHORA DA CONCEIÇÃO S/A</p></td><td><p>2237571</p></td><td><p>MUNICIPAL</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td><p>HOSPITAL CENTRAL DO EXÉRCITO</p></td><td><p>6753469</p></td><td><p>MUNICIPAL</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 431490 | PORTO ALEGRE | HOSPITAL FEMINA S/A | 2265052 | MUNICIPAL | 14.16 - HOSPITAL AMIGO DA CRIANÇA |
+| RS | 431490 | PORTO ALEGRE | HOSPITAL NOSSA SENHORA DA CONCEIÇÃO S/A | 2237571 | MUNICIPAL |  |
+| RJ | 330455 | RIO DE JANEIRO | HOSPITAL CENTRAL DO EXÉRCITO | 6753469 | MUNICIPAL |  |

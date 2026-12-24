@@ -31,7 +31,10 @@ O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vig
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      92     </p>    </td>    <td>               <p>      Ampla Telecomunicações Ltda.     </p>    </td>    <td>               <p>      São Caetano do Sul - SP     </p>    </td>    <td>               <p>      SP (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      93     </p>    </td>    <td>               <p>      Primeira Escolha Empreendimento Ltda.     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      SP (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 92 | Ampla Telecomunicações Ltda. | São Caetano do Sul - SP | SP (STFC Local, LDN e LDI) |
+| 93 | Primeira Escolha Empreendimento Ltda. | São Paulo - SP | SP (STFC Local, LDN e LDI) |
 
 ".
 
@@ -41,7 +44,10 @@ Os itens 30 e 63 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      30     </p>    </td>    <td>               <p>      CTBC Telecom     </p>    </td>    <td>               <p>      Uberlândia - MG     </p>    </td>    <td>               <p>      Todo Território Nacional (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      63     </p>    </td>    <td>               <p>      Triângulo Celular S/A     </p>    </td>    <td>               <p>      Uberlândia - MG     </p>    </td>    <td>               <p>      MG, MS, GO e SP     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 30 | CTBC Telecom | Uberlândia - MG | Todo Território Nacional (STFC Local, LDN e LDI) |
+| 63 | Triângulo Celular S/A | Uberlândia - MG | MG, MS, GO e SP |
 
 ".
 

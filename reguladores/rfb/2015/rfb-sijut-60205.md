@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60205/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60205/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60205"
-sha256_texto: "ea5a24e107bce4d819feee1f0b73ba3e25e779b61eaadd01b75b3e9bf164e4e1"
+sha256_texto: "e83b643a5f6e0a13137e13c54b1b3c31acfbb2a5693bdf496f8e2ea3c6d5803c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 5, de 13 de janeiro de 2015
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>VENTOS  			DO CABO VERDE III ENERGIA  S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>17.560.873/0001-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da Matrícula CEI    			</p>  		</td>  		<td>  			<p>51.227.90109/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto   			</p>  		</td>  		<td>  			<p>EOL  			Cabo Verde 4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto   			</p>  		</td>  		<td>  			<p>Portaria  			MME nº 303, de 03/11/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido   			</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução do projeto</p>  		</td>  		<td>  			<p>01/10/2014  			a 01/09/2015</p>  		</td>  	</tr>  </table>
+| Nome empresarial | VENTOS DO CABO VERDE III ENERGIA S.A. |
+| --- | --- |
+| CNPJ | 17.560.873/0001-51 |
+| Número da Matrícula CEI | 51.227.90109/73 |
+| Nome do projeto | EOL Cabo Verde 4 |
+| Número da portaria de aprovação do projeto | Portaria MME nº 303, de 03/11/2014 |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução do projeto | 01/10/2014 a 01/09/2015 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

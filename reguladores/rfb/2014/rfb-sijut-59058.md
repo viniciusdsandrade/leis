@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59058/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59058/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59058"
-sha256_texto: "b331404b9639d93ccfcc1ef2dae6e880e400e22748f808a6e50fbf1d635ecf8f"
+sha256_texto: "f5d7414acd62dd00b58d774f22afc68796522687b1c2a2be7689e015c8dab30a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 156, de 3 de dezembro de 2014
@@ -25,6 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por inexistência de fato conforme disposto no artigo 27, inciso II, letra “a”, da IN RFB nº 1.470/2014 e de acordo com o apurado nos respectivos processos administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PIOTTO  			LOGÍSTICA LTDA - ME</p>  		</td>  		<td>  			<p>07.451.593/0001-51</p>  		</td>  		<td>  			<p>10980.721545/2014-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRLOG  			SERVIÇOS GERAIS E TRANSPORTES LTDA - ME</p>  		</td>  		<td>  			<p>10.882.068/0001-03</p>  		</td>  		<td>  			<p>10980.721546/2014-79</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| PIOTTO LOGÍSTICA LTDA - ME | 07.451.593/0001-51 | 10980.721545/2014-24 |
+| PRLOG SERVIÇOS GERAIS E TRANSPORTES LTDA - ME | 10.882.068/0001-03 | 10980.721546/2014-79 |
 
 EDAIR RIBEIRO DA SILVA

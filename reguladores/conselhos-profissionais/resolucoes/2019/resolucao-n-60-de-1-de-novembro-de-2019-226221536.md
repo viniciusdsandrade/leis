@@ -27,11 +27,18 @@ O PLENÁRIO DO CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 8ª RE
 
 **Artigo 3º** - Os valores praticados pelo CREFITO-8 serão aqueles a seguir informados:
 
-<table><tr></tr><tr><td><p>A) DIÁRIA</p></td><td><p>CONSELHEIROS E COLABORADORES</p></td><td><p>FUNCIONÁRIOS</p></td></tr><tr><td><p>COM PERNOITE</p></td><td><p>R$ 588,74</p></td><td><p>R$ 488,66</p></td></tr><tr><td><p>SEM PERNOITE</p></td><td><p>R$ 294,37</p></td><td><p>R$ 244,33</p></td></tr></table>
+| A) DIÁRIA | CONSELHEIROS E COLABORADORES | FUNCIONÁRIOS |
+| --- | --- | --- |
+| COM PERNOITE | R$ 588,74 | R$ 488,66 |
+| SEM PERNOITE | R$ 294,37 | R$ 244,33 |
 
-<table><tr></tr><tr><td></td><td><p>CONSELHEIROS E COLABORADORES</p></td></tr><tr><td><p>B) AUXÍLIO DE REPRESENTAÇÃO</p></td><td><p>R$ 408,50</p></td></tr></table>
+|  | CONSELHEIROS E COLABORADORES |
+| --- | --- |
+| B) AUXÍLIO DE REPRESENTAÇÃO | R$ 408,50 |
 
-<table><tr></tr><tr><td></td><td><p>CONSELHEIROS</p></td><td><p>PRESIDENTE</p></td></tr><tr><td><p>JETOM</p></td><td><p>R$ 408,50</p></td><td><p>R$ 612,75</p></td></tr></table>
+|  | CONSELHEIROS | PRESIDENTE |
+| --- | --- | --- |
+| JETOM | R$ 408,50 | R$ 612,75 |
 
 **Artigo 4º** - Ficam revogados os valores à título de auxílio representação de R$ 350,00 (trezentos e cinquenta reais) e o correspondente ao valor quando o auxílio for fracionado de R$ 175,00 (cento e setenta e cinco reais) previstos na Portaria nº 19/2010 do Crefito-8, bem como a sua equivalência relativa a gratificação pela participação nos órgãos de deliberação coletiva (jetom), também estabelecida na aludida Portaria;
 

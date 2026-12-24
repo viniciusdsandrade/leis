@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO III (ARMAZÉM GERAL NÃO ALFANDEGADO DO ESPÍRITO SANTO)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>FORTELESTE OPERACOES PORTUARIAS S.A.</p> </td> <td> <p>43.653.095/0001-55</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 11 | FORTELESTE OPERACOES PORTUARIAS S.A. | 43.653.095/0001-55 |
 
 ”.
 

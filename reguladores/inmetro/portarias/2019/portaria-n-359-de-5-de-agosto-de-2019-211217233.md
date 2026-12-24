@@ -21,7 +21,11 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Aprovar a renovação de 03 (três) bolsas concedidas a alunos matriculados no curso de Doutorado da Pós-Graduação em Biotecnologia do Inmetro - PPGBiotec, conforme listado abaixo:
 
-<table><tr></tr><tr><td><p>Bolsistas</p></td><td><p>Modalidade de Bolsa</p></td><td><p>Nível</p></td></tr><tr><td><p>Caio Bulgarelli</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado</p></td></tr><tr><td><p>Marianna Cavalheiro da Costa</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado</p></td></tr><tr><td><p>Renata Akemi Morais Matisui</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado</p></td></tr></table>
+| Bolsistas | Modalidade de Bolsa | Nível |
+| --- | --- | --- |
+| Caio Bulgarelli | DCT-5B 100% | Doutorado |
+| Marianna Cavalheiro da Costa | DCT-5B 100% | Doutorado |
+| Renata Akemi Morais Matisui | DCT-5B 100% | Doutorado |
 
 **Art. 2º** As bolsas terão duração de até 12 (doze) meses, a contar de 01/08/2019, para cumprimento do cronograma de atividades do curso.
 

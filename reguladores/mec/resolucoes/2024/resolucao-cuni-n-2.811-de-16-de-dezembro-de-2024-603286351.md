@@ -21,7 +21,19 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua 378ª Re
 
 **Art. 1º** Homologar o resultado final do Concurso Público de Provas e Títulos para o cargo de Professor do Magistério Superior, Classe A, denominação Adjunto A, Nível 1, área de Tratamento de Minérios, do Departamento de Engenharia de Minas (DEMIN), da Escola de Minas (EM), Item 32 do Edital PROGEP nº 79/2023, de 17 de novembro de 2023, publicado no Diário Oficial da União (DOU) em 20 de novembro de 2023, com as respectivas retificações, no qual foram aprovados os seguintes candidatos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Francielle Câmara Nogueira</p></td>      <td rowspan="1" colspan="1"><p>36,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Fina Ferreira</p></td>      <td rowspan="1" colspan="1"><p>35,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Tiany Guedes Cota</p></td>      <td rowspan="1" colspan="1"><p>31,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Caroline Andrade Silva</p></td>      <td rowspan="1" colspan="1"><p>28,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CANDIDATOS QUE SE DECLARARAM NEGROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CANDIDATOS COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>ORDEM</td><td>CANDIDATO</td><td>NOTA</td></tr>
+<tr><td>1º</td><td>Francielle Câmara Nogueira</td><td>36,83</td></tr>
+<tr><td>2º</td><td>Rodrigo Fina Ferreira</td><td>35,20</td></tr>
+<tr><td>3º</td><td>Tiany Guedes Cota</td><td>31,04</td></tr>
+<tr><td>4º</td><td>Mariana Caroline Andrade Silva</td><td>28,19</td></tr>
+<tr><td colspan="3">CANDIDATOS QUE SE DECLARARAM NEGROS</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados.</td></tr>
+<tr><td colspan="3">CANDIDATOS COM DEFICIÊNCIA</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados.</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos de que trata esta Resolução é de 01 (um) ano, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União (DOU), conforme o disposto no item 11.4 do Edital PROGEP nº 79/2023.
 

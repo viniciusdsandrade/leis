@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154362
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154362/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154362"
-sha256_texto: "da1624314df35869be63e81e2ca496b9bf0ca10a1fd44dd2768f8a3166ac32d4"
+sha256_texto: "3851862208ff1d84e334ce60d2b2bde9856cc0c0fa7767fe421f97ec37fc9d80"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/STS nº 53, de 29 de outubro de 2026
@@ -27,19 +27,28 @@ O CHEFE SUBSTITUTO DA SEÇÃO DE CONTROLE DE INTERVENIENTES, CARGA E TRÂNSITO A
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ARTHUR    GIANGIULIO PEREZ DOS SANTOS</p>    </td>    <td>    <p>XXX.700.298-XX</p>    </td>    <td>    <p>13032.597903/2026-12</p>    </td>   </tr>   <tr>    <td>    <p>PAMELA DE    FREITAS DE OLIVEIRA</p>    </td>    <td>    <p>XXX.098.308-XX</p>    </td>    <td>    <p>13032.616824/2026-18</p>    </td>   </tr>   <tr>    <td>    <p>DIEGO    MARQUES RETT</p>    </td>    <td>    <p>XXX.762.518-XX</p>    </td>    <td>    <p>13032.650969/2026-48</p>    </td>   </tr>   <tr>    <td>    <p>ADRIENE    DE LIMA OLIVEIRA</p>    </td>    <td>    <p>XXX.729.618-XX</p>    </td>    <td>    <p>13032.654067/2026-81</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ARTHUR GIANGIULIO PEREZ DOS SANTOS | XXX.700.298-XX | 13032.597903/2026-12 |
+| PAMELA DE FREITAS DE OLIVEIRA | XXX.098.308-XX | 13032.616824/2026-18 |
+| DIEGO MARQUES RETT | XXX.762.518-XX | 13032.650969/2026-48 |
+| ADRIENE DE LIMA OLIVEIRA | XXX.729.618-XX | 13032.654067/2026-81 |
 
 **Art. 2º** Inscrito no Registro de Despachantes Aduaneiros, nos termos da Instrução Normativa RFB nº 1.209/2011, e em cumprimento de decisão judicial:
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>RAMON    JESUS DOS SANTOS</p>    </td>    <td>    <p>XXX.476.588-XX</p>    </td>    <td>    <p>13032.682942/2026-14</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RAMON JESUS DOS SANTOS | XXX.476.588-XX | 13032.682942/2026-14 |
 
 **Art. 3º** Cancelado no Registro de Despachantes Aduaneiros, em razão de aposentadoria:
 
 Art. 3º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>EDUARDO    CARDOSO FERNANDES JUNIOR</p>    </td>    <td>    <p>XXX.339.818-XX</p>    </td>    <td>    <p>13032.681316/2026-19</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDUARDO CARDOSO FERNANDES JUNIOR | XXX.339.818-XX | 13032.681316/2026-19 |
 
 **Art. 4º** Os Despachantes Aduaneiros e Ajudantes de Despachantes Aduaneiros inscritos por este Ato Declaratório Executivo deverão inserir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - Sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros e Ajudantes de Despachantes Aduaneiros, respectivamente, de acordo com o ADE-COANA n° 16, de 08/06/2012, e alterações.
 

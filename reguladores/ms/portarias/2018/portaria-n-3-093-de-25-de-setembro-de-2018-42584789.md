@@ -41,4 +41,17 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Cred_Atual_ACS</p></td><td><p>ACS-Descredenciar</p></td><td><p>ACS_CRED_Final</p></td></tr><tr><td><p>GO</p></td><td><p>520030</p></td><td><p>Alexânia</p></td><td><p>61</p></td><td><p>16</p></td><td><p>45</p></td></tr><tr><td><p>GO</p></td><td><p>520880</p></td><td><p>Goianira</p></td><td><p>89</p></td><td><p>25</p></td><td><p>64</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>Maurilândia</p></td><td><p>30</p></td><td><p>13</p></td><td><p>17</p></td></tr><tr><td><p>GO</p></td><td><p>522119</p></td><td><p>Terezópolis de Goiás</p></td><td><p>17</p></td><td><p>4</p></td><td><p>13</p></td></tr><tr><td><p>PA</p></td><td><p>150635</p></td><td><p>Santa Bárbara do Pará</p></td><td><p>58</p></td><td><p>5</p></td><td><p>53</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>Angra dos Reis</p></td><td><p>410</p></td><td><p>112</p></td><td><p>298</p></td></tr><tr><td><p>RJ</p></td><td><p>330225</p></td><td><p>Itatiaia</p></td><td><p>72</p></td><td><p>10</p></td><td><p>62</p></td></tr><tr><td><p>SC</p></td><td><p>421720</p></td><td><p>São Miguel do Oeste</p></td><td><p>73</p></td><td><p>1</p></td><td><p>72</p></td></tr><tr><td><p>SP</p></td><td><p>353700</p></td><td><p>Pedregulho</p></td><td><p>27</p></td><td><p>7</p></td><td><p>20</p></td></tr><tr><td><p>SP</p></td><td><p>354130</p></td><td><p>Presidente Epitácio</p></td><td><p>73</p></td><td><p>6</p></td><td><p>67</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>Taguaí</p></td><td><p>23</p></td><td><p>6</p></td><td><p>17</p></td></tr><tr><td><p>TOTAL</p></td><td><p>933</p></td><td><p>205</p></td><td><p>728</p><p></p></td></tr></table>
+| UF | IBGE | Município | Cred\_Atual\_ACS | ACS-Descredenciar | ACS\_CRED\_Final |
+| --- | --- | --- | --- | --- | --- |
+| GO | 520030 | Alexânia | 61 | 16 | 45 |
+| GO | 520880 | Goianira | 89 | 25 | 64 |
+| GO | 521300 | Maurilândia | 30 | 13 | 17 |
+| GO | 522119 | Terezópolis de Goiás | 17 | 4 | 13 |
+| PA | 150635 | Santa Bárbara do Pará | 58 | 5 | 53 |
+| RJ | 330010 | Angra dos Reis | 410 | 112 | 298 |
+| RJ | 330225 | Itatiaia | 72 | 10 | 62 |
+| SC | 421720 | São Miguel do Oeste | 73 | 1 | 72 |
+| SP | 353700 | Pedregulho | 27 | 7 | 20 |
+| SP | 354130 | Presidente Epitácio | 73 | 6 | 67 |
+| SP | 355300 | Taguaí | 23 | 6 | 17 |
+| TOTAL | 933 | 205 | 728 |  |  |

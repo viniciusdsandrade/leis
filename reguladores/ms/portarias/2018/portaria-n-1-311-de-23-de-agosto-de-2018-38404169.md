@@ -35,7 +35,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 02 MG 51</p></td></tr><tr><td><p>II - membro: Vinicius Figueiredo Carneiro, urologista, CRM 49119.</p></td></tr></table>
+I - Nº do SNT: 1 01 02 MG 51
+
+II - membro: Vinicius Figueiredo Carneiro, urologista, CRM 49119.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.038/SAS/MS, de 5 de junho de 2017, publicada no Diário Oficial da União - DOU nº 107, de 6 de junho de 2017, seção 1, página 50, o membro a seguir:
 
@@ -43,7 +45,9 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 11 MG 17</p></td></tr><tr><td><p>II - membro: Júlia Faria Campos, gastroenterologista, CRM 50858.</p></td></tr></table>
+I - Nº do SNT: 1 02 11 MG 17
+
+II - membro: Júlia Faria Campos, gastroenterologista, CRM 50858.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 1.265/SAS/MS, de 24 de julho de 2017, publicada no Diário Oficial da União nº 145, de 31 de julho de 2017, Seção 1, página 293/294, os membros a seguir:
 
@@ -51,7 +55,11 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 09 MG 02</p></td></tr><tr><td><p>II - membro: Leonardo Rodrigues Pereira, oftalmologista, CRM 28876;</p></td></tr><tr><td><p>III - membro: Pedro Henrique Ladeia Cruz, oftalmologista, CRM 48344.</p></td></tr></table>
+I - Nº do SNT: 1 11 09 MG 02
+
+II - membro: Leonardo Rodrigues Pereira, oftalmologista, CRM 28876;
+
+III - membro: Pedro Henrique Ladeia Cruz, oftalmologista, CRM 48344.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.192/SAS/MS, de 31 de julho de 2018, publicada no Diário Oficial da União - DOU nº 147, de 01 de agosto de 2018, Seção 1, página 66, o membro a seguir:
 
@@ -59,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 PR 08</p><p>II - membro: Kerla Santos, oftalmologista, CRM 30327.</p></td></tr></table>
+I - Nº do SNT: 1 11 02 PR 08
+
+II - membro: Kerla Santos, oftalmologista, CRM 30327.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 253/SAS/MS, de 27 de fevereiro de 2018, publicada no Diário Oficial da União -DOU nº 43, de 05 de março de 2018, Seção 1, página 55, os membros a seguir:
 
@@ -67,7 +77,25 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 14 PR 02</p></td></tr><tr><td><p>II - membro: Luis Eduardo Munhoz da Rocha, ortopedista e traumatologista, CRM 8824;</p></td></tr><tr><td><p>III - membro: Luiz Muller Ávila, ortopedista e traumatologista, CRM 29757;</p></td></tr><tr><td><p>IV - membro: Celso Junio Aguiar Mendonça, ortopedista e traumatologista, CRM 26471;</p></td></tr><tr><td><p>V - membro: Carlos Abreu de Aguiar, ortopedista e traumatologista, CRM 17843;</p></td></tr><tr><td><p>VI - membro: Fabiano Kupczik, ortopedista e traumatologista, CRM 16893;</p></td></tr><tr><td><p>VII - membro: Ricardo Munhoz da Rocha Guimarães, neurocirurgião e cirurgião da coluna, CRM 16688;</p></td></tr><tr><td><p>VIII - membro: Eduardo Osternack Rezende, ortopedista e traumatologista, CRM 23287;</p></td></tr><tr><td><p>IX - membro: Juan Rodolfo Vilela Capriotti, ortopedista e traumatologista, CRM 14992;</p></td></tr><tr><td><p>X - membro: Francisco José Zaniolo, ortopedista e traumatologista, CRM 23337.</p></td></tr></table>
+I - Nº do SNT: 1 12 14 PR 02
+
+II - membro: Luis Eduardo Munhoz da Rocha, ortopedista e traumatologista, CRM 8824;
+
+III - membro: Luiz Muller Ávila, ortopedista e traumatologista, CRM 29757;
+
+IV - membro: Celso Junio Aguiar Mendonça, ortopedista e traumatologista, CRM 26471;
+
+V - membro: Carlos Abreu de Aguiar, ortopedista e traumatologista, CRM 17843;
+
+VI - membro: Fabiano Kupczik, ortopedista e traumatologista, CRM 16893;
+
+VII - membro: Ricardo Munhoz da Rocha Guimarães, neurocirurgião e cirurgião da coluna, CRM 16688;
+
+VIII - membro: Eduardo Osternack Rezende, ortopedista e traumatologista, CRM 23287;
+
+IX - membro: Juan Rodolfo Vilela Capriotti, ortopedista e traumatologista, CRM 14992;
+
+X - membro: Francisco José Zaniolo, ortopedista e traumatologista, CRM 23337.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

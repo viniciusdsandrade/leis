@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 AM 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Rodrigo Jardim Porto, oftalmologista, CRM 9242 - AM.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 AM 01
+
+V - membro: Rodrigo Jardim Porto, oftalmologista, CRM 9242 - AM.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 2º da Portaria SAES/MS nº 325, de 26 de março de 2021, publicada no Diário Oficial da União nº 66, de 9 de abril de 2021, seção 1, páginas 182 e 183, o membro a seguir:
 
@@ -45,7 +47,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 09 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 09 PR 05
+
+XII - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126 - PR.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 5º da Portaria SAES/MS nº 6, de 4 de janeiro de 2022, publicada no Diário Oficial da União nº 4, de 6 de janeiro de 2022, seção 1, página 53, o membro a seguir:
 
@@ -53,7 +57,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 SP 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Matheus Porto Sticca, oftalmologista, CRM 151319 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 SP 40
+
+I - responsável técnico: Matheus Porto Sticca, oftalmologista, CRM 151319 - SP.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

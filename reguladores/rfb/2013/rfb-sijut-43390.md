@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43390/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43390/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43390"
-sha256_texto: "ca7cc7f10572eb49b71b31cd0e3b1b94cab8a10b07cf6ac8bca2a3a4aaf170da"
+sha256_texto: "de2001168ea75c2f78bee2c98adf04dde18eca3859f911088f5289e789a2c0f5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 168, de 28 de junho de 2013
@@ -25,7 +25,10 @@ O CHEFE DA DIVISÃO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** – Autorizar o fornecimento de 1.200 (um mil e duzentos) selos de controle código TIPI 2208.30, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa TRADBRAS IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ 60.836.798/0001-38, para os produtos e quantidades abaixo informados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Qtde de Caixas</p>    </td>    <td>    <p>Total de Un.</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY HIBIKI</p>    </td>    <td>    <p>Caixas com 12 garrafas de 700 ml</p>    </td>    <td>    <p>50 caixas</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY YAMAZAKI</p>    </td>    <td>    <p>Caixas com 12 garrafas de 700 ml</p>    </td>    <td>    <p>50 caixas</p>    </td>    <td>    <p>600</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY HIBIKI | Caixas com 12 garrafas de 700 ml | 50 caixas | 600 |
+| WHISKY YAMAZAKI | Caixas com 12 garrafas de 700 ml | 50 caixas | 600 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

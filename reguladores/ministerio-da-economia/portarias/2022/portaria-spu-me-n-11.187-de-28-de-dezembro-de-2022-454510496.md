@@ -23,7 +23,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Estado de Minas Gerais - SPU-MG a realizar procedimentos para alienação onerosa de imóvel de propriedade da União, localizado no Município de Tarumirim/MG, a seguir discriminado, registrado no Cartório de Registro de Imóveis daquele município, mediante venda direta ao ocupante regularmente inscrito, para fins de regularização fundiária urbana de interesse específico - Reurb-E, nos termos do artigo 84 da Lei nº 13.465, de 11 de julho de 2017, do artigo 94 do decreto nº 9.310, de 15 de março de 2018, da Portaria n° 2.826, de 31 de janeiro de 2020 e, observando-se, no que couber, a Lei nº 13.240, de 30 de dezembro de 2015.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área Total (m²)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Tarumirim</p></td>      <td rowspan="1" colspan="1"><p>Rua E, n° 40, Distrito de Taruaçu de Minas</p></td>      <td rowspan="1" colspan="1"><p>11.358</p></td>      <td rowspan="1" colspan="1"><p>Cartório de Registro de Imóveis de Tarumirim/MG</p></td>      <td rowspan="1" colspan="1"><p>Imóvel residencial</p></td>      <td rowspan="1" colspan="1"><p>161,15</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Logradouro | Matrícula | Matrícula | Descrição | Área Total (m²) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | MG | Tarumirim | Rua E, n° 40, Distrito de Taruaçu de Minas | 11.358 | Cartório de Registro de Imóveis de Tarumirim/MG | Imóvel residencial | 161,15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

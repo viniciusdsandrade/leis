@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51645/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51645/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51645"
-sha256_texto: "a31d78d111980c65086d643683c4704f98a412cb4328d544925af102b07b13b3"
+sha256_texto: "28654efda277878fcf336be85b5bc4a1720610e21c63f6cefc8ec04175a7994f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 13, de 3 de abril de 2014
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>26.370.353/0001-77</p>    </td>    <td>    <p>CACHAÇA RODRIGUINHA (RECIPIENTE RETORNAVEL)</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 26.370.353/0001-77 | CACHAÇA RODRIGUINHA (RECIPIENTE RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | G |

@@ -33,13 +33,19 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Oncologia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Casa Hospital Dr Aristoteles Oliveira Martins de Presidente Prudente/ Santa Casa de Misericórdia de Presidente Prudente/ Presidente Prudente/SP</p></td>      <td rowspan="1" colspan="1"><p>2080532</p></td>      <td rowspan="1" colspan="1"><p>55.344.337/0001-08</p></td>      <td rowspan="1" colspan="1"><p>17.07</p><p>17.08</p><p>17.09</p></td>      <td rowspan="1" colspan="1"><p>UNACON com serviço de radioterapia</p><p>UNACON com Serviço de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hematologia</p><p>UNACON com Serviço de Oncologia Pediátrica</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| Santa Casa Hospital Dr Aristoteles Oliveira Martins de Presidente Prudente/ Santa Casa de Misericórdia de Presidente Prudente/ Presidente Prudente/SP | 2080532 | 55.344.337/0001-08 | 17.07<br>17.08<br>17.09 | UNACON com serviço de radioterapia<br>UNACON com Serviço de |
+|  |  |  |  | Hematologia<br>UNACON com Serviço de Oncologia Pediátrica |
 
 **Art. 2º** Ficam excluídos os códigos de habilitação: 17.07- UNACON com serviço de radioterapia; 17.08 - UNACON com serviço de hematologia e 17.09 - UNACON com serviço de oncologia pediátrica.
 
 **Art. 3º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Oncologia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Hospital Regional do Câncer/ Fundação Hospital Regional do Câncer da Santa Casa de Misericórdia de Presidente Prudente/Presidente Prudente/SP</p></td>      <td rowspan="1" colspan="1"><p>7400926</p></td>      <td rowspan="1" colspan="1"><p>11.636.872/0001-67</p></td>      <td rowspan="1" colspan="1"><p>17.07</p><p>17.08</p><p>17.09</p></td>      <td rowspan="1" colspan="1"><p>UNACON com serviço de radioterapia</p><p>UNACON com Serviço de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hematologia</p><p>UNACON com Serviço de Oncologia Pediátrica</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| Fundação Hospital Regional do Câncer/ Fundação Hospital Regional do Câncer da Santa Casa de Misericórdia de Presidente Prudente/Presidente Prudente/SP | 7400926 | 11.636.872/0001-67 | 17.07<br>17.08<br>17.09 | UNACON com serviço de radioterapia<br>UNACON com Serviço de |
+|  |  |  |  | Hematologia<br>UNACON com Serviço de Oncologia Pediátrica |
 
 **Parágrafo único.** O custeio do impacto financeiro gerado por esta Portaria dar-se-á por meio de remanejamento de recursos do Teto de Média e Alta Complexidade do gestor estadual.
 

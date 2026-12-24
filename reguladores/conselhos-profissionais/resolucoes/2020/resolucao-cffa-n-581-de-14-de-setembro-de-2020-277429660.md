@@ -45,7 +45,11 @@ O Conselho Regional de Fonoaudiologia da \_\_ Região, doravante denominado CRED
 
 ( ) parcelado, conforme abaixo descrito. Cláusula Terceira - Para pagamento parcelado, fica estabelecido que o valor constante na Cláusula Segunda será dividido em .............. (................) parcelas, sendo concedido desconto de: a) 50% se pago em até seis parcelas, com vencimento para 30, 60, 90, 120, 180 e 210 dias; b) 25% se pago em até 12 parcelas, com vencimento para 30, 60, 90, 120, 180, 210, 240, 270, 300, 330, 360 e 390 dias, comprometendo-se o DEVEDOR a pagar o débito estipulado na Cláusula Segunda, conforme discriminado abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>PARCELAS</p></td><td rowspan="1" colspan="1"><p>VALOR</p></td><td rowspan="1" colspan="1"><p>DESCONTO</p></td><td rowspan="1" colspan="1"><p>VENCIMENTO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1ª</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2ª</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>3ª</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| PARCELAS | VALOR | DESCONTO | VENCIMENTO |
+| --- | --- | --- | --- |
+| 1ª |  |  |  |
+| 2ª |  |  |  |
+| 3ª |  |  |  |
 
 Cláusula Quarta - Fica convencionado entre as partes que o não pagamento pelo DEVEDOR de qualquer das parcelas nos vencimentos estipulados implicará a imediata rescisão deste Termo, com o vencimento total do saldo remanescente, passando o débito a ser inscrito na Dívida Ativa do CREDOR, com os acréscimos legais. Cláusula Quinta - O não cumprimento do acordo acarretará: I. A continuidade dos trâmites no processo de execução fiscal já ajuizado, se for o caso, ou a aplicabilidade da Resolução CFFa nº 421/2012. Cláusula Sexta - O CREDOR não está obrigado a providenciar qualquer notificação ou interpelação para constituir o DEVEDOR em mora pelo não pagamento de qualquer das parcelas do presente Termo, sendo que o simples e puro inadimplemento já obrigará o DEVEDOR a pagar a totalidade remanescente com os acréscimos legais. Cláusula Sétima - A assinatura do presente Termo pelo DEVEDOR importa em confissão definitiva e irretratável do débito. Dito isto, por estarem as partes ajustadas e compromissadas, firmam a presente conciliação em duas vias, na presença de 2 (duas) testemunhas.
 

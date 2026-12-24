@@ -33,7 +33,8 @@ Passa a vigorar com a seguinte redação o inciso XIII do Anexo Único do Convê
 
 "
 
-<table><tr><td>               <p>      XIII     </p>    </td>    <td>               <p>      Contraceptivos (dispositivos intra-uterinos - DIU)     </p>    </td>    <td>               <p>      3926.90.90     </p>    </td>   </tr></table>
+| XIII | Contraceptivos (dispositivos intra-uterinos - DIU) | 3926.90.90 |
+| --- | --- | --- |
 
 ".
 

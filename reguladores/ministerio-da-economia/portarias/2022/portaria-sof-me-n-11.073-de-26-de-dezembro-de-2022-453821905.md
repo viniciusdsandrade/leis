@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>065</p></td>      <td rowspan="1" colspan="1"><p>Recursos Próprios Destinados ao Fomento de Pesquisas Realizadas por Pessoas Físicas</p><p></p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 065 | Recursos Próprios Destinados ao Fomento de Pesquisas Realizadas por Pessoas Físicas |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir de 1º de janeiro de 2023.
 

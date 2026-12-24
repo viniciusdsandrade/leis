@@ -37,7 +37,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>XVIII</p> </td> <td> <p>Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente</p> </td> <td> <p>3006.30</p> </td> </tr></tbody></table>
+| XVIII | Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente | 3006.30 |
+| --- | --- | --- |
 
 .”.
 

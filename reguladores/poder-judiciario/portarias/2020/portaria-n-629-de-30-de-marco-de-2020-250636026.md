@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Transformar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>sequencial FC</p></td><td><p>descrição e origem FC</p></td><td><p>descrição e destino FC</p></td></tr><tr><td><p>1</p></td><td><p>5348</p></td><td><p>FC-01 Centro Judiciário de Justiça Restaurativa do Gama - CEJURES-GA</p></td><td><p>FC-01 Centro Judiciário de Justiça Restaurativa do Núcleo Bandeirante - CEJURES-NUB</p></td></tr></table>
+| item | sequencial FC | descrição e origem FC | descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 5348 | FC-01 Centro Judiciário de Justiça Restaurativa do Gama - CEJURES-GA | FC-01 Centro Judiciário de Justiça Restaurativa do Núcleo Bandeirante - CEJURES-NUB |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

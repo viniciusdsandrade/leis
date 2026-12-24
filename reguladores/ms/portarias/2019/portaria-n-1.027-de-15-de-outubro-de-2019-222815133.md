@@ -65,7 +65,15 @@ II - realizar análise de prestação de contas, ações de acompanhamento, moni
 
 **Art. 5º** A Força Tarefa de Ressarcimento - FTR será composta por colaboradores de cada um dos seguintes órgãos, observado o quantitativo mínimo e seguintes perfis:
 
-<table><tr></tr><tr><td><p>Área</p></td><td><p>Quantidade</p></td><td><p>Perfil</p></td></tr><tr><td><p>Fundo Nacional de Saúde FNS/SE/MS</p></td><td><p>1</p></td><td><p>Coordenador</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Administrativo</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Analista</p></td></tr><tr><td><p>Secretaria de Atenção Especializada à Saúde SAES/MS</p></td><td><p>5</p></td><td><p>Analista</p></td></tr><tr><td><p>Secretaria de Atenção Primária à Saúde SAPS/MS</p></td><td><p>10</p></td><td><p>Analista</p></td></tr><tr><td><p>Secretaria de Vigilância em Saúde SVS/MS</p></td><td><p>4</p></td><td><p>Analista</p></td></tr><tr><td><p>Departamento Nacional de Auditoria do SUS DENASUS/MS</p></td><td><p>1</p></td><td><p>Analista</p></td></tr></table>
+| Área | Quantidade | Perfil |
+| --- | --- | --- |
+| Fundo Nacional de Saúde FNS/SE/MS | 1 | Coordenador |
+|  | 2 | Administrativo |
+|  | 2 | Analista |
+| Secretaria de Atenção Especializada à Saúde SAES/MS | 5 | Analista |
+| Secretaria de Atenção Primária à Saúde SAPS/MS | 10 | Analista |
+| Secretaria de Vigilância em Saúde SVS/MS | 4 | Analista |
+| Departamento Nacional de Auditoria do SUS DENASUS/MS | 1 | Analista |
 
 **§ 1º** Os colaboradores de que trata este artigo serão indicados pelos titulares dos órgãos referidos, no prazo de 10 (dez) dias, contados da data de publicação desta Portaria.
 

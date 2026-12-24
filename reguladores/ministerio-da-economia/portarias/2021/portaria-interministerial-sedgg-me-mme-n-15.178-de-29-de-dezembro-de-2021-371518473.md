@@ -45,4 +45,6 @@ Ministra de Estado de Minas e Energia Substituta
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades Técnicas de Complexidade Intelectual</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>    </tbody>   </table>
+| Função | Quantidade |
+| --- | --- |
+| Atividades Técnicas de Complexidade Intelectual | 48 |

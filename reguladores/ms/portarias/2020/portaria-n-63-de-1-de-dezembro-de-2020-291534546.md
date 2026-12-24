@@ -43,7 +43,33 @@ Considerando a Portaria 3.193, de 27 de novembro 2020 que Institui incentivo fin
 
 **§4º** Os tipos de equipes elegíveis para adesão ao recurso de implantação, de acordo com a Portaria nº 99/SAES/MS, de 7 de fevereiro de 2020, estão dispostos no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da equipe</p></td>      <td rowspan="1" colspan="1"><p>Descrição do tipo de equipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ESF - Equipe de Saúde da Família</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ESFSB M1 - ESF com Saúde Bucal - Modalidade I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>ESFSB M2 - ESF com Saúde Bucal - Modalidade II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>ESFR - Equipe de Saúde da Família Ribeirinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>ESFRSB_MI - ESF Ribeirinha com Saúde Bucal MI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>ESFF - Equipe de Saúde da Família Fluvial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>ESFFSB - ESF Fluvial com Saúde Bucal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>ESF1 - Estratégia de Saúde da Família tipo I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>ESF1SB_M1 - ESF tipo I com Saúde Bucal modalidade I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>ESF1SB_M2 - ESF tipo I com Saúde Bucal modalidade II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>ESF2 - Estratégia de Saúde da Família tipo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>ESF2SB_M1 - ESF tipo II com Saude Bucal Modalidade I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>ESF2SB_M2 - ESF tipo II com Saude Bucal Modalidade II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>ESF3 - Estratégia de Saúde da Família tipo III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>ESF3SB_M1 - ESF tipo III com Saúde Bucal modalidade I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>ESF3SB_M2 - ESF tipo III com Saúde Bucal modalidade II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>ESF4 - Estratégia de Saúde da Família tipo IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>ESF4SB_M1 - ESF tipo IV com Saúde Bucal modalidade I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>ESF4SB_M2 - ESF tipo IV com Saúde Bucal modalidade II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>ESFTRANS - ESF Transitória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>ESFTRANSSB_M1 - ESF Transitória com Saúde Bucal MI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>ESFTRANSSB_M2 - ESF Transitória com Saúde Bucal MII</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>ESFRSB_MII - ESF Ribeirinha com Saúde Bucal MII</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>eSF - Equipe de Saúde da Família</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>eAP - Equipe de Atenção Primária</p></td>     </tr>    </tbody>   </table>
+| Código da equipe | Descrição do tipo de equipe |
+| --- | --- |
+| 1 | ESF - Equipe de Saúde da Família |
+| 2 | ESFSB M1 - ESF com Saúde Bucal - Modalidade I |
+| 3 | ESFSB M2 - ESF com Saúde Bucal - Modalidade II |
+| 12 | ESFR - Equipe de Saúde da Família Ribeirinha |
+| 13 | ESFRSB\_MI - ESF Ribeirinha com Saúde Bucal MI |
+| 14 | ESFF - Equipe de Saúde da Família Fluvial |
+| 15 | ESFFSB - ESF Fluvial com Saúde Bucal |
+| 24 | ESF1 - Estratégia de Saúde da Família tipo I |
+| 25 | ESF1SB\_M1 - ESF tipo I com Saúde Bucal modalidade I |
+| 26 | ESF1SB\_M2 - ESF tipo I com Saúde Bucal modalidade II |
+| 27 | ESF2 - Estratégia de Saúde da Família tipo II |
+| 28 | ESF2SB\_M1 - ESF tipo II com Saude Bucal Modalidade I |
+| 29 | ESF2SB\_M2 - ESF tipo II com Saude Bucal Modalidade II |
+| 30 | ESF3 - Estratégia de Saúde da Família tipo III |
+| 31 | ESF3SB\_M1 - ESF tipo III com Saúde Bucal modalidade I |
+| 32 | ESF3SB\_M2 - ESF tipo III com Saúde Bucal modalidade II |
+| 33 | ESF4 - Estratégia de Saúde da Família tipo IV |
+| 34 | ESF4SB\_M1 - ESF tipo IV com Saúde Bucal modalidade I |
+| 35 | ESF4SB\_M2 - ESF tipo IV com Saúde Bucal modalidade II |
+| 36 | ESFTRANS - ESF Transitória |
+| 37 | ESFTRANSSB\_M1 - ESF Transitória com Saúde Bucal MI |
+| 38 | ESFTRANSSB\_M2 - ESF Transitória com Saúde Bucal MII |
+| 39 | ESFRSB\_MII - ESF Ribeirinha com Saúde Bucal MII |
+| 70 | eSF - Equipe de Saúde da Família |
+| 76 | eAP - Equipe de Atenção Primária |
 
 **Art. 3º** A adesão ao incentivo financeiro federal para a informatização das equipes de Saúde da Família e de Atenção Primária, por meio da implementação de Prontuário Eletrônico será formalizada pelo e-Gestor Atenção Básica - no sistema de "Adesão a Incentivo Financeiro para a Estruturação da APS" e seguirá as seguintes etapas:
 

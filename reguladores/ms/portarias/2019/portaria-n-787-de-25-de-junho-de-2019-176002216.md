@@ -35,7 +35,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 21 15 CE 03</p></td></tr><tr><td><p>II - denominação: Sociedade Beneficente São Camilo - Hospital Cura D'ars</p></td></tr><tr><td><p>III - CNPJ: 60.975.737/0035-09</p></td></tr><tr><td><p>IV - CNES: 2611686</p></td></tr><tr><td><p>V - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.</p></td></tr></table>
+I - Nº do SNT 2 21 15 CE 03
+
+II - denominação: Sociedade Beneficente São Camilo - Hospital Cura D'ars
+
+III - CNPJ: 60.975.737/0035-09
+
+IV - CNES: 2611686
+
+V - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,13 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 15 CE 04</p></td></tr><tr><td><p>II - responsável técnico: Edilson Diógenes Pinheiro, hematologista, CRM 11329;</p></td></tr><tr><td><p>III - membro: Ronald Feitosa Pinheiro, hematologista, CRM 7558;</p></td></tr><tr><td><p>IV - membro: Sabrina Pinheiro Santiago, hematologista, CRM 10333.</p></td></tr></table>
+I - Nº do SNT: 1 21 15 CE 04
+
+II - responsável técnico: Edilson Diógenes Pinheiro, hematologista, CRM 11329;
+
+III - membro: Ronald Feitosa Pinheiro, hematologista, CRM 7558;
+
+IV - membro: Sabrina Pinheiro Santiago, hematologista, CRM 10333.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

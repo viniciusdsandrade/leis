@@ -45,4 +45,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação/Amazônia Legal</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>PA</p></td><td><p>Tucuruí</p></td><td><p></p><p>150810</p><p></p></td><td><p>7084307</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.219023/2012-69</p></td><td><p>R$ 1.950.000,00</p></td><td><p>Municipal</p></td><td><p>84895</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação/Amazônia Legal | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Tucuruí | 150810 | 7084307 | Opção V | 82.02 | 25000.219023/2012-69 | R$ 1.950.000,00 | Municipal | 84895 |

@@ -41,4 +41,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor Mensal repassado ser suspenso</p></td><td><p>Programa de trabalho</p></td></tr><tr><td><p>SP</p></td><td><p>Santo André</p></td><td><p>354780</p></td><td><p>7047517</p></td><td><p>UPA 24h Porte III</p></td><td><p>Municipal</p></td><td><p>Nº 2.397/GM/MS de 19/10/2012</p><p></p></td><td><p>R$ 250.000,00</p></td><td><p>10.302.2015.8585.0035</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Gestão | Portaria de Habilitação | Valor Mensal repassado ser suspenso | Programa de trabalho |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Santo André | 354780 | 7047517 | UPA 24h Porte III | Municipal | Nº 2.397/GM/MS de 19/10/2012 | R$ 250.000,00 | 10.302.2015.8585.0035 |

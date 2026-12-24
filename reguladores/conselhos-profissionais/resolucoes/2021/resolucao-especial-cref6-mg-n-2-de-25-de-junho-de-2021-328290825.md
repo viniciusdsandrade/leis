@@ -23,7 +23,18 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA SEXTA REGIÃO DO ESTA
 
 ANEXO II - TABELA DE VALORES AUXÍLIO-DESLOCAMENTO NO ESTADO DE MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DISTÂNCIA</strong></p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 51 km a 100 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 196,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 101 km a 150 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 275,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 151 km a 200 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 341,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 201 km a 300 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 472,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 301 km a 400 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 524,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 401 km a 500 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 501 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,96 + R$ 39,59 a cada 50 km de distância entre as cidades.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Quando o embarque/desembarque for realizado no Aeroporto Internacional Presidente Tancredo Neves, em Confins, o valor do auxílio-deslocamento será de R$158,34, por embarque ou desembarque.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>DISTÂNCIA</strong></td><td>VALOR (R$)</td></tr>
+<tr><td>De 51 km a 100 km da cidade de domicílio</td><td>R$ 196,80</td></tr>
+<tr><td>De 101 km a 150 km da cidade de domicílio</td><td>R$ 275,97</td></tr>
+<tr><td>De 151 km a 200 km da cidade de domicílio</td><td>R$ 341,57</td></tr>
+<tr><td>De 201 km a 300 km da cidade de domicílio</td><td>R$ 472,76</td></tr>
+<tr><td>De 301 km a 400 km da cidade de domicílio</td><td>R$ 524,79</td></tr>
+<tr><td>De 401 km a 500 km da cidade de domicílio</td><td>R$ 603,96</td></tr>
+<tr><td>Acima de 501 km da cidade de domicílio</td><td>R$ 603,96 + R$ 39,59 a cada 50 km de distância entre as cidades.</td></tr>
+<tr><td colspan="2">Quando o embarque/desembarque for realizado no Aeroporto Internacional Presidente Tancredo Neves, em Confins, o valor do auxílio-deslocamento será de R$158,34, por embarque ou desembarque.</td></tr>
+</table>
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação
 

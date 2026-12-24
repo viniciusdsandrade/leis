@@ -31,11 +31,34 @@ QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MI
 
 ...............................................................................
 
-<table><tr></tr><tr><td><p>CONSULTORIA JURÍDICA</p></td><td><p>1</p></td><td><p>Consultor Jurídico</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Consultor Jurídico Adjunto</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação</p></td><td><p>2</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral Jurídica de Atos Normativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral Jurídica de Assuntos Orçamentários, Econômicos e Internacionais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| CONSULTORIA JURÍDICA | 1 | Consultor Jurídico | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Consultor Jurídico Adjunto | FCPE 101.4 |
+|  | 2 | Assessor | FCPE 102.4 |
+|  | 2 | Assistente | DAS 102.2 |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 4 | Assistente Técnico | DAS 102.1 |
+| Gabinete | 1 | Chefe | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral Jurídica de Atos Normativos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral Jurídica de Assuntos Orçamentários, Econômicos e Internacionais | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 1 | Chefe | DAS 101.2 |
 
 ...................................................................................................(NR).
 
-<table><tr></tr><tr><td><p>SUPERINTENDÊNCIAS DO PATRIMÔNIO DA UNIÃO</p></td><td><p>27</p></td><td><p>Superintendente</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>18</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Coordenação</p></td><td><p>21</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>37</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>64</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>8</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço</p></td><td><p>5</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Escritório de Unidade Descentralizada (PI e SP)</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.3</p></td></tr></table>
+| SUPERINTENDÊNCIAS DO PATRIMÔNIO DA UNIÃO | 27 | Superintendente | DAS 101.4 |
+| --- | --- | --- | --- |
+| Coordenação | 18 | Coordenador | DAS 101.3 |
+| Coordenação | 21 | Coordenador | FCPE 101.3 |
+| Divisão | 37 | Chefe | DAS 101.2 |
+| Divisão | 64 | Chefe | FCPE 101.2 |
+| Serviço | 8 | Chefe | DAS 101.1 |
+| Serviço | 5 | Chefe | FCPE 101.1 |
+| Escritório de Unidade Descentralizada (PI e SP) | 2 | Chefe | DAS 101.3 |
 
 ......................................................................(NR)."
 

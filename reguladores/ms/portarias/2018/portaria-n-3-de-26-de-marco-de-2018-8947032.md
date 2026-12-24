@@ -31,11 +31,15 @@ Considerando o constante dos autos do processo nº 25000.051454/2018-15, resolve
 
 Unimed do Estado de Santa Catarina Fed. Est. Das Coop. Méd - ANS 355691
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Haroldo Luiz Jordelino da Luz</p></td><td><p>458.811.899-49</p></td><td><p>CRM-SC 4649</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Haroldo Luiz Jordelino da Luz | 458.811.899-49 | CRM-SC 4649 |
 
 Unimed de Lins Cooperativa de Trabalho Médico - ANS 354279
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Edyr Cunha Sanches</p></td><td><p>109.430.288-09</p></td><td><p>CRM- SP 68262.4</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Edyr Cunha Sanches | 109.430.288-09 | CRM- SP 68262.4 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

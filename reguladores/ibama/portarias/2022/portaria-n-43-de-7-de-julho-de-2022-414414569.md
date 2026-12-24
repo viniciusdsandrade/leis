@@ -23,7 +23,9 @@ O PRESIDENTE SUBSTITUTO DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS 
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ibama, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº do Convênio - Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor acréscimo OBTV ao convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO DE APOIO A PESQUISA, ENSINO E EXTENSÃO - FUNEP</p></td>      <td rowspan="1" colspan="1"><p>919475/2021</p></td>      <td rowspan="1" colspan="1"><p>02001.026989/2021-30</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.092,48</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº do Convênio - Plataforma +Brasil | Processo | Valor acréscimo OBTV ao convenente |
+| --- | --- | --- | --- |
+| FUNDAÇÃO DE APOIO A PESQUISA, ENSINO E EXTENSÃO - FUNEP | 919475/2021 | 02001.026989/2021-30 | R$ 4.092,48 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

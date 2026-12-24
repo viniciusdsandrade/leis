@@ -37,9 +37,23 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 09 BA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Rafael S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 27.372.066/0001-69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0003808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida São Rafael, nº 2.152, Bairro: São Marcos, Salvador/BA, CEP: 41.253-190.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 09 BA 04
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 08 BA 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Antonio Marcos Ferracini, ortopedista e traumatologista, CRM 9402 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Henrique Ribeiro Gonçalves, ortopedista e traumatologista, CRM 12783 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Humberto de Lima Costa Júnior, ortopedista e traumatologista, CRM 14663 - BA.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital São Rafael S A
+
+II - CNPJ: 27.372.066/0001-69
+
+III - CNES: 0003808
+
+IV - endereço: Avenida São Rafael, nº 2.152, Bairro: São Marcos, Salvador/BA, CEP: 41.253-190.
+
+Nº do SNT: 1 12 08 BA 08
+
+I - responsável técnico: Antonio Marcos Ferracini, ortopedista e traumatologista, CRM 9402 - BA;
+
+II - membro: Henrique Ribeiro Gonçalves, ortopedista e traumatologista, CRM 12783 - BA;
+
+III - membro: Humberto de Lima Costa Júnior, ortopedista e traumatologista, CRM 14663 - BA.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

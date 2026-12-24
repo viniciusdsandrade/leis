@@ -27,14 +27,23 @@ Em 30 de julho de 2015
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Angra Software Ltda ME</p> <p> </p> <p> </p> </td> <td> <p>08.588.959/0001-00</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1442015, nome: ANGRAPAF, versão:3.8, código MD-5:</p> <p>02F00A7EEDFC0A34D40B8F7A7689FC0C *ANGRAPAF</p> </td> </tr><tr><td> <p>EC5 Informática Ltda.</p> <p> </p> </td> <td> <p>09.178.730/0001-51</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1722014R1, nome: EC5, versão: 11.020101W, código MD-5:</p> <p>509FEDF90149B611D5561073C2960688 *EC5APP</p> </td> </tr><tr><td> <p>NL Informática Ltda</p> <p> </p> </td> <td> <p>90.774.654/0001-65</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1462015, nome:NL-GV, versão: 12.10, código MD-5:</p> <p>B83C277377FF13E50F28712E88D8F51C *START-NLPDV</p> </td> </tr><tr><td> <p>NL Informática Ltda</p> <p> </p> </td> <td> <p>90.774.654/0001-65</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1472015, nome:NL-GV, versão: 12.11, código MD-5:</p> <p>6BEEF84D4BBB0A0BB39363DF7E444498 * START-NLPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Angra Software Ltda ME | 08.588.959/0001-00 | Laudo de Análise Funcional de PAF-ECF número: POL1442015, nome: ANGRAPAF, versão:3.8, código MD-5:<br>02F00A7EEDFC0A34D40B8F7A7689FC0C \*ANGRAPAF |
+| EC5 Informática Ltda. | 09.178.730/0001-51 | Laudo de Análise Funcional de PAF-ECF número: POL1722014R1, nome: EC5, versão: 11.020101W, código MD-5:<br>509FEDF90149B611D5561073C2960688 \*EC5APP |
+| NL Informática Ltda | 90.774.654/0001-65 | Laudo de Análise Funcional de PAF-ECF número: POL1462015, nome:NL-GV, versão: 12.10, código MD-5:<br>B83C277377FF13E50F28712E88D8F51C \*START-NLPDV |
+| NL Informática Ltda | 90.774.654/0001-65 | Laudo de Análise Funcional de PAF-ECF número: POL1472015, nome:NL-GV, versão: 12.11, código MD-5:<br>6BEEF84D4BBB0A0BB39363DF7E444498 \* START-NLPDV |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Flextotal Sistemas Ltda Me</p> <p> </p> </td> <td> <p> </p> <p>08.930.074/0001-39</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO1912015, nome: PDVFlex, versão: 1.0.0.0, código MD-5:</p> <p>4A22B42584F04C1DCDF22D336198E210</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Flextotal Sistemas Ltda Me | 08.930.074/0001-39 | Laudo de Análise Funcional PAF-ECF número: UNO1912015, nome: PDVFlex, versão: 1.0.0.0, código MD-5:<br>4A22B42584F04C1DCDF22D336198E210 |
 
 3\. Pontíficia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Wal-Mart Brasil Ltda</p> </td> <td> <p> </p> <p>00.063.960/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0112015, nome: GSA, versão: 1503, código MD-5:</p> <p>DE9044E1FA298F7FBF2BA31483F7CEC0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Wal-Mart Brasil Ltda | 00.063.960/0001-09 | Laudo de Análise Funcional PAF-ECF número: PSP0112015, nome: GSA, versão: 1503, código MD-5:<br>DE9044E1FA298F7FBF2BA31483F7CEC0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51474/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51474/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51474"
-sha256_texto: "a932c800d35e6154c52312d2439d24ef307fb8f3773b3da4341cc0c273d4f79d"
+sha256_texto: "12975d09cee0459d0414ba5cc66ad0992276a3d7f41c4b19c6eac785ac1a0212"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 5, de 4 de abril de 2014
@@ -39,4 +39,12 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20</p>    </td>    <td>    <p>NOBRESE MOSCATO (VINHO FINO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20</p>    </td>    <td>    <p>NOBRESE FRISANTE (VINHO FINO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20</p>    </td>    <td>    <p>NOBRESE ESPUMANTE NATURAL BRUT</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.10.10</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>04.678.441/0001-06</p>    </td>    <td>    <p>VF (VINHO FINO)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>04.979.577/0001-48</p>    </td>    <td>    <p>D' ALTURE (VINHO FINO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>08.635.614/0001-51</p>    </td>    <td>    <p>LEOPOLDO VINHO TINTO FINO SECO (VINHO FINO)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>08.860.219/0001-72</p>    </td>    <td>    <p>CAVE PERICO MOSCATEL</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>M</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.587.541/0001-20 | NOBRESE MOSCATO (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 01.587.541/0001-20 | NOBRESE FRISANTE (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 01.587.541/0001-20 | NOBRESE ESPUMANTE NATURAL BRUT | De 671ml até 1000ml | 2204.10.10 | N |
+| 04.678.441/0001-06 | VF (VINHO FINO) | Acima de 2000ml | 2204.29.00 | J |
+| 04.979.577/0001-48 | D' ALTURE (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 08.635.614/0001-51 | LEOPOLDO VINHO TINTO FINO SECO (VINHO FINO) | De 181ml até 375ml | 2204.21.00 | F |
+| 08.860.219/0001-72 | CAVE PERICO MOSCATEL | De 671ml até 1000ml | 2204.10.90 | M |

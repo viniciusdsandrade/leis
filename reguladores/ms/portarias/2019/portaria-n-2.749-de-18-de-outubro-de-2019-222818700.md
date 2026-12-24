@@ -61,4 +61,9 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE OFICINA ORTOPÉDICA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PA</p></td><td><p>BREVES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>17298800000119003</p></td><td><p>724.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>PA</p></td><td><p>MARITUBA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MARITUBA</p></td><td><p>10299375000119002</p></td><td><p>724.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>RJ</p></td><td><p>DUQUE DE CAXIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE DUQUE DE CAXIAS</p></td><td><p>11128809000119004</p></td><td><p>748.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>3 PROPOSTA(S)</p></td><td><p>2.196.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | BREVES | FUNDO MUNICIPAL DE SAUDE | 17298800000119003 | 724.000,00 | 0004 | 10302201585350001 |
+| PA | MARITUBA | FUNDO MUNICIPAL DE SAUDE DE MARITUBA | 10299375000119002 | 724.000,00 | 0004 | 10302201585350001 |
+| RJ | DUQUE DE CAXIAS | FUNDO MUNICIPAL DE SAUDE DE DUQUE DE CAXIAS | 11128809000119004 | 748.000,00 | 0004 | 10302201585350001 |
+|  |  | TOTAL | 3 PROPOSTA(S) | 2.196.000,00 |  |  |

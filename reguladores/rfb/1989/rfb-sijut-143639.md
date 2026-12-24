@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143639
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143639/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143639"
-sha256_texto: "b49565f48593196ae9083081470485ddf058525fc220b3e997d64d7e3ca8cb72"
+sha256_texto: "368d70b656f8b96f1b4501ead50f279a85e232cdce9b1236cf77f43ccdba8987"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 199, de 3 de novembro de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 31 de outubro a 06 de novembro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>31.10.89</p>    </td>    <td>    <p>4,9619</p>    </td>   </tr>   <tr>    <td>    <p>01.11.89</p>    </td>    <td>    <p>5,0434</p>    </td>   </tr>   <tr>    <td>    <p>02.11.89</p>    </td>    <td>    <p>5,1246</p>    </td>   </tr>   <tr>    <td>    <p>03.11.89</p>    </td>    <td>    <p>5,1246</p>    </td>   </tr>   <tr>    <td>    <p>04.11.89</p>    </td>    <td>    <p>5,2071</p>    </td>   </tr>   <tr>    <td>    <p>05.11.89</p>    </td>    <td>    <p>5,2071</p>    </td>   </tr>   <tr>    <td>    <p>06.11.89</p>    </td>    <td>    <p>5,2071</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 31.10.89 | 4,9619 |
+| 01.11.89 | 5,0434 |
+| 02.11.89 | 5,1246 |
+| 03.11.89 | 5,1246 |
+| 04.11.89 | 5,2071 |
+| 05.11.89 | 5,2071 |
+| 06.11.89 | 5,2071 |
 
 SANDRO MARTINS SILVA
 

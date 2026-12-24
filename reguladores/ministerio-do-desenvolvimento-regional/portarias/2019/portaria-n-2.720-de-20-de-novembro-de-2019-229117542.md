@@ -21,7 +21,27 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Manacapuru</p></td><td><p>Tempestade Local Convectiva/Vendaval - 1.3.2.1.5</p></td><td><p>3384</p></td><td><p>26/09/2019</p></td><td><p>59051.007523/2019-42</p></td></tr><tr><td><p>BA</p></td><td><p>Anagé</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>23</p></td><td><p>19/09/2019</p></td><td><p>59051.007522/2019-06</p></td></tr><tr><td><p>BA</p></td><td><p>Casa Nova</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>586</p></td><td><p>28/10/2019</p></td><td><p>59051.007534/2019-22</p></td></tr><tr><td><p>BA</p></td><td><p>João Dourado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2417</p></td><td><p>10/10/2019</p></td><td><p>59051.007543/2019-13</p></td></tr><tr><td><p>BA</p></td><td><p>Matina</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>069</p></td><td><p>03/09/2019</p></td><td><p>59051.007359/2019-73</p></td></tr><tr><td><p>BA</p></td><td><p>Riacho de Santana</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>254</p></td><td><p>23/10/2019</p></td><td><p>59051.007525/2019-31</p></td></tr><tr><td><p>CE</p></td><td><p>Arneiroz</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>20</p></td><td><p>17/10/2019</p></td><td><p>59051.007495/2019-63</p></td></tr><tr><td><p>CE</p></td><td><p>Pereiro</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>108</p></td><td><p>07/10/2019</p></td><td><p>59051.007529/2019-10</p></td></tr><tr><td><p>CE</p></td><td><p>Piquet Carneiro</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>028</p></td><td><p>15/10/2019</p></td><td><p>59051.007496/2019-16</p></td></tr><tr><td><p>ES</p></td><td><p>Colatina</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>23.385</p></td><td><p>02/10/2019</p></td><td><p>59051.007521/2019-53</p></td></tr><tr><td><p>MG</p></td><td><p>Montalvânia</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>36</p></td><td><p>15/10/2019</p></td><td><p>59051.007516/2019-41</p></td></tr><tr><td><p>MG</p></td><td><p>Resplendor</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>111</p></td><td><p>30/09/2019</p></td><td><p>59051.007517/2019-95</p></td></tr><tr><td><p>PE</p></td><td><p>Moreilândia</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>26</p></td><td><p>03/10/2019</p></td><td><p>59051.007499/2019-41</p></td></tr><tr><td><p>PI</p></td><td><p>Campinas do Piauí</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>16</p></td><td><p>23/10/2019</p></td><td><p>59051.007531/2019-99</p></td></tr><tr><td><p>PI</p></td><td><p>Coronel José Dias</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>22</p></td><td><p>22/10/2019</p></td><td><p>59051.007511/2019-18</p></td></tr><tr><td><p>PR</p></td><td><p>Quitandinha</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>1262</p></td><td><p>04/11/2019</p></td><td><p>59051.007520/2019-17</p></td></tr><tr><td><p>RJ</p></td><td><p>Miracema</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>065</p></td><td><p>01/10/2019</p></td><td><p>59051.007506/2019-13</p></td></tr><tr><td><p>RJ</p></td><td><p>Nova Iguaçu</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>11.778</p></td><td><p>29/10/2019</p></td><td><p>59051.007536/2019-11</p></td></tr><tr><td><p>SE</p></td><td><p>Porto da Folha</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>040</p></td><td><p>10/10/2019</p></td><td><p>59051.007514/2019-51</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Manacapuru | Tempestade Local Convectiva/Vendaval - 1.3.2.1.5 | 3384 | 26/09/2019 | 59051.007523/2019-42 |
+| BA | Anagé | Estiagem - 1.4.1.1.0 | 23 | 19/09/2019 | 59051.007522/2019-06 |
+| BA | Casa Nova | Estiagem - 1.4.1.1.0 | 586 | 28/10/2019 | 59051.007534/2019-22 |
+| BA | João Dourado | Estiagem - 1.4.1.1.0 | 2417 | 10/10/2019 | 59051.007543/2019-13 |
+| BA | Matina | Estiagem - 1.4.1.1.0 | 069 | 03/09/2019 | 59051.007359/2019-73 |
+| BA | Riacho de Santana | Estiagem - 1.4.1.1.0 | 254 | 23/10/2019 | 59051.007525/2019-31 |
+| CE | Arneiroz | Seca - 1.4.1.2.0 | 20 | 17/10/2019 | 59051.007495/2019-63 |
+| CE | Pereiro | Seca - 1.4.1.2.0 | 108 | 07/10/2019 | 59051.007529/2019-10 |
+| CE | Piquet Carneiro | Seca - 1.4.1.2.0 | 028 | 15/10/2019 | 59051.007496/2019-16 |
+| ES | Colatina | Estiagem - 1.4.1.1.0 | 23.385 | 02/10/2019 | 59051.007521/2019-53 |
+| MG | Montalvânia | Seca - 1.4.1.2.0 | 36 | 15/10/2019 | 59051.007516/2019-41 |
+| MG | Resplendor | Estiagem - 1.4.1.1.0 | 111 | 30/09/2019 | 59051.007517/2019-95 |
+| PE | Moreilândia | Estiagem - 1.4.1.1.0 | 26 | 03/10/2019 | 59051.007499/2019-41 |
+| PI | Campinas do Piauí | Seca - 1.4.1.2.0 | 16 | 23/10/2019 | 59051.007531/2019-99 |
+| PI | Coronel José Dias | Seca - 1.4.1.2.0 | 22 | 22/10/2019 | 59051.007511/2019-18 |
+| PR | Quitandinha | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 1262 | 04/11/2019 | 59051.007520/2019-17 |
+| RJ | Miracema | Estiagem - 1.4.1.1.0 | 065 | 01/10/2019 | 59051.007506/2019-13 |
+| RJ | Nova Iguaçu | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 11.778 | 29/10/2019 | 59051.007536/2019-11 |
+| SE | Porto da Folha | Estiagem - 1.4.1.1.0 | 040 | 10/10/2019 | 59051.007514/2019-51 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

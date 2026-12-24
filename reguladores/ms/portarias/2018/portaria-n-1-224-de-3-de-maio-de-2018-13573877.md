@@ -43,4 +43,8 @@ GILBERTO OCCHI
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Valor mensal do repasse do custeio a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>GO</p></td><td><p>Planaltina de Goiás</p></td><td><p>521760</p></td><td><p>USB</p></td><td><p>6578586</p></td><td><p>Portaria nº 1.976, de 25/8/2006</p></td><td><p>R$ 13.125,00</p></td><td><p>Municipal</p></td></tr><tr><td><p>GO</p></td><td><p>Campos Belos</p></td><td><p>520490</p></td><td><p>USB</p></td><td><p>6915175</p></td><td><p>Portaria nº 1.976, de 25/8/2006</p></td><td><p>R$ 13.125,00</p></td><td><p>Municipal</p></td></tr><tr><td></td><td><p>VALOR/ MÊS</p></td><td></td><td></td><td></td><td></td><td><p>R$ 26.250,00</p></td><td></td></tr></table>
+| UF | Município | IBGE | Descrição | CNES | Portaria de habilitação em custeio | Valor mensal do repasse do custeio a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Planaltina de Goiás | 521760 | USB | 6578586 | Portaria nº 1.976, de 25/8/2006 | R$ 13.125,00 | Municipal |
+| GO | Campos Belos | 520490 | USB | 6915175 | Portaria nº 1.976, de 25/8/2006 | R$ 13.125,00 | Municipal |
+|  | VALOR/ MÊS |  |  |  |  | R$ 26.250,00 |  |

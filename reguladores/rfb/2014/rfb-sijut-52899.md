@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52899"
-sha256_texto: "7356f7408c38eee06b1a86f3f1b718a92cddd642400fec6105f170cc93193392"
+sha256_texto: "7d60d9b88074fdf0fa5e8e34fa269b5e2eb90c3196642e5151f0c3b1fb02bf6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 8, de 29 de maio de 2014
@@ -39,4 +39,6 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>  					<col>  					<col>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>MARCA  							COMERCIAL</p>  						</td>  						<td>  							<p>CAPACIDADE  							(mililitros)</p>  						</td>  						<td>  							<p>CÓDIGO  							TIPI</p>  						</td>  						<td>  							<p>ENQUADRAMENTO  							(letra)</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>01.587.541/0001-20</p>  						</td>  						<td>  							<p>NÚBIO  							- MALBEC</p>  						</td>  						<td>  							<p>De  							671ml até 1000ml</p>  						</td>  						<td>  							<p>2204.21.00</p>  						</td>  						<td>  							<p>J</p>  						</td>  					</tr>  				</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.587.541/0001-20 | NÚBIO - MALBEC | De 671ml até 1000ml | 2204.21.00 | J |

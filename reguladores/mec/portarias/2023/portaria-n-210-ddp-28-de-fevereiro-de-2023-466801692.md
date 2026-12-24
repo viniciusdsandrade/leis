@@ -31,7 +31,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ODINEI HESS GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>8,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>VIVIEN ROSSBACH</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA VITÓRIA LEIMANN</p></td>      <td rowspan="1" colspan="1"><p>8,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>MARIA ALICE PRADO CECHINEL</p></td>      <td rowspan="1" colspan="1"><p>8,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>TANIA MARIA COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | ODINEI HESS GONÇALVES | 8,90 |
+| 2º | VIVIEN ROSSBACH | 8,63 |
+| 3º | FERNANDA VITÓRIA LEIMANN | 8,39 |
+| 4º | MARIA ALICE PRADO CECHINEL | 8,18 |
+| 5º | TANIA MARIA COSTA | 8,03 |
 
 Lista de Pessoas com Deficiência:
 

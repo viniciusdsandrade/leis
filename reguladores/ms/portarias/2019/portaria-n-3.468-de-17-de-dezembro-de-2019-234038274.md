@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Estado da Bahia na Proposta SAIPS
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir, como Serviço de Referência para o Diagnóstico de Câncer de Mama - SDM, Porte III.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTE POPULACIONAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>293330</p></td><td><p>BA</p></td><td><p>VITORIA DA CONQUISTA</p></td><td><p>ONCOMED RADIO</p></td><td><p>2772566</p></td><td><p>MUNICIPAL</p></td><td><p>66394</p></td><td><p>ACIMA DE 500.000 HABITANTES</p></td><td><p>17.20 - SERVIÇO DE REFERENCIA PARA DIAGNOSTICO DE CANCER DE MAMA SDM</p></td><td><p>16.588,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTE POPULACIONAL | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 293330 | BA | VITORIA DA CONQUISTA | ONCOMED RADIO | 2772566 | MUNICIPAL | 66394 | ACIMA DE 500.000 HABITANTES | 17.20 - SERVIÇO DE REFERENCIA PARA DIAGNOSTICO DE CANCER DE MAMA SDM | 16.588,80 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 16.588,80 (dezesseis mil, quinhentos e oitenta e oito reais e oitenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado da Bahia e Município de Vitória da Conquista.
 

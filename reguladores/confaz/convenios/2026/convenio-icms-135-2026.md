@@ -31,7 +31,12 @@ I – o item 31:
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="2"> <p>31</p> </td> <td rowspan="2"> <p>Deferiprona</p> </td> <td rowspan="2"> <p>2942.00.00</p> </td> <td> <p>Deferiprona 500 mg - por comprimido</p> </td> <td rowspan="2"> <p>3003.90.58/3004.90.49</p> </td> </tr><tr><td> <p>Deferiprona 1000 mg - comprimido revestido de liberação modificada</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="2">31</td><td rowspan="2">Deferiprona</td><td rowspan="2">2942.00.00</td><td>Deferiprona 500 mg - por comprimido</td><td rowspan="2">3003.90.58/3004.90.49</td></tr>
+<tr><td>Deferiprona 1000 mg - comprimido revestido de liberação modificada</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +44,12 @@ II – o item 273:
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="2"> <p>273</p> </td> <td rowspan="2"> <p>Omalizumabe</p> </td> <td rowspan="2"> <p>3002.13.00</p> </td> <td> <p>Omalizumabe -75 mg seringa preenchida</p> </td> <td rowspan="2"> <p>3002.15.90</p> </td> </tr><tr><td> <p>Omalizumabe -150 mg seringa preenchida</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="2">273</td><td rowspan="2">Omalizumabe</td><td rowspan="2">3002.13.00</td><td>Omalizumabe -75 mg seringa preenchida</td><td rowspan="2">3002.15.90</td></tr>
+<tr><td>Omalizumabe -150 mg seringa preenchida</td></tr>
+</table>
 
 ”.
 

@@ -31,7 +31,15 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica *</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44205 Agência Nacional de Águas e Saneamento Básico**</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47000 Ministério do Planejamento e Orçamento</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>310.709</p></td>      <td rowspan="1" colspan="1"><p>121.417</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>508.600</p></td>      <td rowspan="1" colspan="1"><p>508.600</p></td>      <td rowspan="1" colspan="1"><p>508.600</p></td>      <td rowspan="1" colspan="1"><p>508.600</p></td>      <td rowspan="1" colspan="1"><p>508.600</p></td>      <td rowspan="1" colspan="1"><p>508.600</p></td>      <td rowspan="1" colspan="1"><p>315.309</p></td>      <td rowspan="1" colspan="1"><p>122.017</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30211 Conselho Administrativo de Defesa Econômica *</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td></tr>
+<tr><td>44205 Agência Nacional de Águas e Saneamento Básico**</td><td>8.000</td><td>8.000</td><td>8.000</td><td>8.000</td><td>8.000</td><td>8.000</td><td>4.000</td><td>-</td><td>-</td></tr>
+<tr><td>47000 Ministério do Planejamento e Orçamento</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>310.709</td><td>121.417</td><td>-</td></tr>
+<tr><td>Total</td><td>508.600</td><td>508.600</td><td>508.600</td><td>508.600</td><td>508.600</td><td>508.600</td><td>315.309</td><td>122.017</td><td>600</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2023 e aos restos a pagar.
 
@@ -45,7 +53,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 ## ANEXO II — REDUÇÃO NO ANEXO III DO DECRETO Nº 11.415, DE 16 DE FEVEREIRO DE 2023 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2) (3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica *</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30211 Conselho Administrativo de Defesa Econômica *</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>600</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2023 e aos restos a pagar.
 
@@ -59,7 +72,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 ACRÉSCIMO AO ANEXO VII DO DECRETO Nº 11.415, DE 16 DE FEVEREIRO DE 2023 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XI, NAS FONTES TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>250.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>26000 Ministério da Educação</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>500.000</td><td>250.000</td><td>-</td></tr>
+</table>
 
 1\. Relativos às dotações constantes da Lei Orçamentária de 2023 e aos restos a pagar.
 

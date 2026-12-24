@@ -143,7 +143,11 @@ II - aplica-se ao MEI.
 
 **Art. 2º** O Anexo XI da Resolução CGSN nº 140, de 2018, passa a vigorar com as seguintes alterações:
 
-<table><tr></tr><tr><td><p>OCUPAÇÃO</p></td><td><p>CNAE</p></td><td><p>DESCRIÇÃO SUBCLASSE CNAE</p></td><td><p>ISS</p></td><td><p>ICMS</p></td></tr><tr><td><p>CUIDADOR(A) DE ANIMAIS (PET SITTER) INDEPENDENTE</p></td><td><p>9609-2/08</p></td><td><p>HIGIENE E EMBELEZAMENTO DE ANIMAIS DOMÉSTICOS</p></td><td><p>S</p></td><td><p>N</p></td></tr><tr><td><p>ESTETICISTA DE ANIMAIS DOMÉSTICOS INDEPENDENTE</p></td><td><p>9609-2/08</p></td><td><p>HIGIENE E EMBELEZAMENTO DE ANIMAIS DOMÉSTICOS</p></td><td><p>S</p></td><td><p>N</p></td></tr><tr><td><p>TOSADOR(A) DE ANIMAIS DOMÉSTICOS INDEPENDENTE</p></td><td><p>99609-2/08</p></td><td><p>HIGIENE E EMBELEZAMENTO DE ANIMAIS DOMÉSTICOS</p></td><td><p>S</p></td><td><p>N</p></td></tr></table>
+| OCUPAÇÃO | CNAE | DESCRIÇÃO SUBCLASSE CNAE | ISS | ICMS |
+| --- | --- | --- | --- | --- |
+| CUIDADOR(A) DE ANIMAIS (PET SITTER) INDEPENDENTE | 9609-2/08 | HIGIENE E EMBELEZAMENTO DE ANIMAIS DOMÉSTICOS | S | N |
+| ESTETICISTA DE ANIMAIS DOMÉSTICOS INDEPENDENTE | 9609-2/08 | HIGIENE E EMBELEZAMENTO DE ANIMAIS DOMÉSTICOS | S | N |
+| TOSADOR(A) DE ANIMAIS DOMÉSTICOS INDEPENDENTE | 99609-2/08 | HIGIENE E EMBELEZAMENTO DE ANIMAIS DOMÉSTICOS | S | N |
 
 **Art. 3º** Ficam revogados os seguintes dispositivos da Resolução CGSN nº 140, de 22 de maio de 2018:
 

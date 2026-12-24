@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade e Genética - HISTOGENE</p></td><td><p>CNPJ: 85.447.555/0001-39</p><p>CNES: 2586460</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade e Genética - HISTOGENE | CNPJ: 85.447.555/0001-39<br>CNES: 2586460 |
 
 **Art. 2º** Fica renovada a autorização do estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade e Genética</p></td><td><p>CNPJ: 85.447.555/0001-39</p><p>CNES: 2586460</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade e Genética | CNPJ: 85.447.555/0001-39<br>CNES: 2586460 |
 
 **Art. 3º** As renovações e autorizações concedidas por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

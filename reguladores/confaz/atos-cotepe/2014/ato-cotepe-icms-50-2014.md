@@ -28,9 +28,21 @@ Divulga os prazos de transmissão eletrônica de informações a que se refere o
 
 “
 
-<table><tbody><tr><td colspan="6"> <p>CALENDÁRIO 2015</p> </td> </tr><tr><td rowspan="2"> <p>CLÁUSULAS</p> </td> <td colspan="5"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> </tr><tr><td> <p>SEXTA</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> </tr><tr><td> <p>SÉTIMA</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="6">CALENDÁRIO 2015</td></tr>
+<tr><td rowspan="2">CLÁUSULAS</td><td colspan="5">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td></tr>
+<tr><td>SEXTA</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td></tr>
+<tr><td>SÉTIMA</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="7"> <p>CALENDÁRIO 2015</p> </td> </tr><tr><td rowspan="2"> <p>CLÁUSULAS</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p>JUL</p> </td> <td> <p>AGO</p> </td> <td> <p>SET</p> </td> <td> <p>OUT</p> </td> <td> <p>NOV</p> </td> <td> <p>DEZ</p> </td> </tr><tr><td> <p>SEXTA</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>4</p> </td> </tr><tr><td> <p>SÉTIMA</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7">CALENDÁRIO 2015</td></tr>
+<tr><td rowspan="2">CLÁUSULAS</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td></tr>
+<tr><td>SEXTA</td><td>6</td><td>6</td><td>4</td><td>6</td><td>6</td><td>4</td></tr>
+<tr><td>SÉTIMA</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
 ”.
 

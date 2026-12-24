@@ -31,6 +31,24 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2019</p></td></tr><tr><td><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td></tr><tr><td></td><td><p>2</p></td><td><p>1</p></td><td><p>1 e 2</p></td><td><p>1 e 2</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>II</p></td><td><p>3</p></td><td><p>4</p></td><td><p>3 e 4</p></td><td><p>3 e 4</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>III</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>5</p></td><td><p>6</p></td><td><p>5</p></td></tr><tr><td><p>IV</p></td><td><p>2,3,4</p></td><td><p>1,4,5</p></td><td><p>1,2,3,4, 6</p></td><td><p>1,2,3,4,5</p></td><td><p>2,3,6</p></td><td><p>3,4,5</p></td></tr><tr><td><p>V - a</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr><tr><td><p>V - b</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td></tr></table>
+| CALENDÁRIO 2019 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JAN | FEV | MAR | ABR | MAI | JUN |
+|  | 2 | 1 | 1 e 2 | 1 e 2 | 2 | 3 |
+| II | 3 | 4 | 3 e 4 | 3 e 4 | 3 | 4 |
+| III | 4 | 5 | 6 | 5 | 6 | 5 |
+| IV | 2,3,4 | 1,4,5 | 1,2,3,4, 6 | 1,2,3,4,5 | 2,3,6 | 3,4,5 |
+| V - a | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
+| V - b | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 |
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2019</p></td></tr><tr><td><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>I</p></td><td><p>1 e 2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>II</p></td><td><p>3 e 4</p></td><td><p>2 e 5</p></td><td><p>3 e 4</p></td><td><p>2 e 3</p></td><td><p>4</p></td><td><p>3 e 4</p></td></tr><tr><td><p>III</p></td><td><p>5</p></td><td><p>6</p></td><td><p>5</p></td><td><p>4</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>IV</p></td><td><p>1,2,3,4,5</p></td><td><p>1,2,5,6</p></td><td><p>2,3,4,5</p></td><td><p>1,2,3,4</p></td><td><p>1,4,5</p></td><td><p>2,3,4,5</p></td></tr><tr><td><p>V - a</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr><tr><td><p>V - b</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td><td><p>Até dia 23</p></td></tr></table>
+| CALENDÁRIO 2019 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JUL | AGO | SET | OUT | NOV | DEZ |
+| I | 1 e 2 | 1 | 2 | 1 | 1 | 2 |
+| II | 3 e 4 | 2 e 5 | 3 e 4 | 2 e 3 | 4 | 3 e 4 |
+| III | 5 | 6 | 5 | 4 | 5 | 5 |
+| IV | 1,2,3,4,5 | 1,2,5,6 | 2,3,4,5 | 1,2,3,4 | 1,4,5 | 2,3,4,5 |
+| V - a | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
+| V - b | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 | Até dia 23 |

@@ -33,11 +33,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Neonatal - UTIN Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>4044916</p></td><td><p>Hospital das Clínicas - Hospital Universitário Cassiano Antônio de Moraes UFES - Vitória/ES</p></td><td><p></p></td></tr><tr><td><p>26.10 Neonatal</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 4044916 | Hospital das Clínicas - Hospital Universitário Cassiano Antônio de Moraes UFES - Vitória/ES |  |
+| 26.10 Neonatal |  | 10 |
 
 **Art. 2º** Fica estabelecida a dedução de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 73.290,24 (setenta e três mil duzentos e noventa reais e vinte e quatro centavos), incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado do Espírito Santo, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI TIPO II</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE CUSTEIO</p></td><td><p>VALOR A SER DEDUZIDO DO TETO MAC R$ ANO</p></td></tr><tr><td><p>ES</p></td><td><p>VITÓRIA</p></td><td><p>Hospital das Clínicas - HU Cassiano Antonio de Moraes</p></td><td><p>4044916</p></td><td><p>Estadual</p></td><td><p>2 LEITOS UTI NEONATAL</p></td><td><p>PT/GM 714 DE 16/04/2004</p></td><td><p>PT/GM 715 DE 16/04/2004</p></td><td><p>R$ 73.290,24</p></td></tr><tr><td><p>TOTAL A SER DEDUZIDO DO TETO MAC</p></td><td><p>02 LEITOS</p></td><td><p></p></td><td><p></p></td><td><p>R$ 73.290,24</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | LEITOS UTI TIPO II | PORTARIA DE HABILITAÇÃO | PORTARIA DE CUSTEIO | VALOR A SER DEDUZIDO DO TETO MAC R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | VITÓRIA | Hospital das Clínicas - HU Cassiano Antonio de Moraes | 4044916 | Estadual | 2 LEITOS UTI NEONATAL | PT/GM 714 DE 16/04/2004 | PT/GM 715 DE 16/04/2004 | R$ 73.290,24 |
+| TOTAL A SER DEDUZIDO DO TETO MAC | 02 LEITOS |  |  | R$ 73.290,24 |  |  |  |  |
 
 **Art. 3º** Os recursos orçamentários, objeto desta Portaria, deixam de onerar o Programa de Trabalho 10.302.2015-8585 - Atenção à Saúde da População para Procedimentos de Média e Alta Complexidade - Plano Orçamentário 0000.
 

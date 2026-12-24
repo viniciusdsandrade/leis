@@ -35,7 +35,11 @@ Considerando a correspondente avaliação pela Coordenação Geral de Urgência 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 2.885.325,00 (dois milhões, oitocentos e oitenta e cinco mil trezentos e vinte e cinco reais) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Alagoas, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS</p></td><td><p>QUALIFICADOS</p></td><td><p>2.885.325,00</p></td></tr><tr><td><p>AL</p></td><td><p>270000</p></td><td><p>MACEIÓ</p></td><td><p>HOSPITAL GERAL DO ESTADO DR. OSVALDO BRANDÃO VILELA</p></td><td><p>2006510</p></td><td><p>ESTADUAL</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>23</p></td><td><p>12</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>2.140.725,00</p></td><td><p>744.600,00</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR ANUAL |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS | QUALIFICADOS | 2.885.325,00 |
+| AL | 270000 | MACEIÓ | HOSPITAL GERAL DO ESTADO DR. OSVALDO BRANDÃO VILELA | 2006510 | ESTADUAL | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 23 | 12 |  |
+| TOTAL | 2.140.725,00 | 744.600,00 |  |  |  |  |  |  |  |
 
 **Parágrafo único.** Os recursos financeiros estabelecidos no art. 1° desta Portaria referem-se à qualificação de 35 (trinta e cinco) leitos de enfermaria clínica de retaguarda, sendo 23 (vinte e três) leitos novos e 12 (doze) leitos existentes, disponíveis ao SUS, do Hospital Geral do Estado Dr. Osvaldo Brandão Vilela, CNES 2006510, localizado no Município de Maceió/AL, previstos no Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do Estado de Alagoas e Municípios, conforme a Portaria nº 2.919/GM/MS, de 21 de agosto de 2012.
 

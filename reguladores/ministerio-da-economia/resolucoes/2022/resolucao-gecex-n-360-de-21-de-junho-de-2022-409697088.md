@@ -31,4 +31,7 @@ Presidente do Comitê-Executivo de Gestão Substituto
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8409.99.69</p></td>      <td rowspan="1" colspan="1"><p>009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8409.99.99</p></td>      <td rowspan="1" colspan="1"><p>005</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8409.99.69 | 009 |
+| 8409.99.99 | 005 |

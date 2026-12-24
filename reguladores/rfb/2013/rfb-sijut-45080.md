@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45080/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45080/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45080"
-sha256_texto: "ead9de04ca558501dea846884ff87fbf296ddb36ebfbdb377029d5c92694fc70"
+sha256_texto: "cd5a00ca19c7a2cbd3ffc43b4b5041330d23192d760b710a8653af36dc3571b8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 19, de 21 de agosto de 2013
@@ -25,6 +25,8 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT - DE PONTA G
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) da inscrição abaixo identificada, por constatar multiplicidade de inscrição apurada no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>DILVANIE DIAS XAVIER </p>    </td>    <td>    <p>883.220.769-91 </p>    </td>    <td>    <p>10940.720238/2013-11 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| DILVANIE DIAS XAVIER | 883.220.769-91 | 10940.720238/2013-11 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

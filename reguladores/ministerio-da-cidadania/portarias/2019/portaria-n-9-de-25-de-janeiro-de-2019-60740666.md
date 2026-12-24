@@ -21,11 +21,15 @@ O SECRETÁRIO DO AUDIOVISUAL DA SECRETARIA ESPECIAL DA CULTURA - Substituto, no 
 
 **Art. 1º** Tornar pública a desistência do proponente selecionado e habilitado em caráter final, conforme o Anexo II da Portaria nº 209, de 20 de dezembro de 2018, abaixo relacionado:
 
-<table><tr></tr><tr><td><p>Inscrição</p></td><td><p>Nota</p></td><td><p>Proponente</p></td><td><p>UF</p></td><td><p>Proposta</p></td><td><p>Gênero do Diretor</p></td><td><p>Etnia/Raça/Cor do Diretor</p></td><td><p>Novo Diretor</p></td></tr><tr><td><p>On-557525859</p></td><td><p>12,50</p></td><td><p>Bubbles Produções Artísticas Ltda</p></td><td><p>RJ</p></td><td><p>Ibeji, Ibeji</p></td><td><p>HOMEM</p></td><td><p>PRETA</p></td><td><p>SIM</p></td></tr></table>
+| Inscrição | Nota | Proponente | UF | Proposta | Gênero do Diretor | Etnia/Raça/Cor do Diretor | Novo Diretor |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| On-557525859 | 12,50 | Bubbles Produções Artísticas Ltda | RJ | Ibeji, Ibeji | HOMEM | PRETA | SIM |
 
 **Art. 2º** Selecionar, com base no item 26.2 do Edital, o seguinte projeto constante na lista de reserva:
 
-<table><tr></tr><tr><td><p>Inscrição</p></td><td><p>Nota</p></td><td><p>Proponente</p></td><td><p>UF</p></td><td><p>Proposta</p></td><td><p>Gênero do Diretor</p></td><td><p>Etnia/Raça/Cor do Diretor</p></td><td><p>Novo Diretor</p></td></tr><tr><td><p>On-743911916</p></td><td><p>11,67</p></td><td><p>NOVELO FILMES PRODUÇÕES AUDIOVISUAIS LTDA</p></td><td><p>SC</p></td><td><p>OLIVIA FOI PRA LUA</p></td><td><p>HOMEM</p></td><td><p>BRANCA</p></td><td><p>NÃO</p></td></tr></table>
+| Inscrição | Nota | Proponente | UF | Proposta | Gênero do Diretor | Etnia/Raça/Cor do Diretor | Novo Diretor |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| On-743911916 | 11,67 | NOVELO FILMES PRODUÇÕES AUDIOVISUAIS LTDA | SC | OLIVIA FOI PRA LUA | HOMEM | BRANCA | NÃO |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

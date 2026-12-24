@@ -29,7 +29,11 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Ximenes Ponte Filho</p></td>      <td rowspan="1" colspan="1"><p>9,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Aurélio de Oliveira Rocha</p></td>      <td rowspan="1" colspan="1"><p>8,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bárbara Suelen Moccelini</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Marcos Ximenes Ponte Filho | 9,12 |
+| 2º | Aurélio de Oliveira Rocha | 8,54 |
+| 3º | Bárbara Suelen Moccelini | 7,33 |
 
 Lista de pessoas candidatas com deficiência:
 

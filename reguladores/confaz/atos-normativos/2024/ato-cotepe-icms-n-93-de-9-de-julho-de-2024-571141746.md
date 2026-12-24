@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda da Para
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: PARAÍBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>00.371.600/0001-66</p></td>      <td rowspan="1" colspan="1"><p>16.107.410-3</p></td>      <td rowspan="1" colspan="1"><p>COMPANHIA PARAIBANA DE GÁS - PBGÁS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: PARAÍBA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>2</td><td>PB</td><td>00.371.600/0001-66</td><td>16.107.410-3</td><td>COMPANHIA PARAIBANA DE GÁS - PBGÁS</td></tr>
+</table>
 
 ".
 

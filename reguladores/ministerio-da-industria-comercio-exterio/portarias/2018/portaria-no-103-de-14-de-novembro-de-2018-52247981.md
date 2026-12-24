@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa FOXCONN BRASIL INDÚSTRIA E COMÉRCIO LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no08.285.374/0001-02, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Unidade de Processamento Digital, de grande capacidade, baseada em microprocessador</p></td><td><p>FUSIONCUBE 2000; RH2288H V5; RH2288H V3; Servidor Rack; Fusion Server; 1288H V5; 2288H V5; Server BR01; Server BR02</p></td></tr><tr><td><p>Unidade de Processamento Digital, de muito grande capacidade, baseada em microprocessador</p></td><td><p>FUSIONCUBE 2000; RH2288H V5; RH2288H V3; Servidor Rack; Fusion Server; 1288H V5; 2288H V5; Server BR01; Server BR02</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Unidade de Processamento Digital, de grande capacidade, baseada em microprocessador | FUSIONCUBE 2000; RH2288H V5; RH2288H V3; Servidor Rack; Fusion Server; 1288H V5; 2288H V5; Server BR01; Server BR02 |
+| Unidade de Processamento Digital, de muito grande capacidade, baseada em microprocessador | FUSIONCUBE 2000; RH2288H V5; RH2288H V3; Servidor Rack; Fusion Server; 1288H V5; 2288H V5; Server BR01; Server BR02 |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

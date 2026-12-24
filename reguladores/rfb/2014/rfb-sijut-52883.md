@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52883/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52883"
-sha256_texto: "ad91e0b004ac3173130f97640cf6fd8f54d3d895e6bced61545ec0580d2bd102"
+sha256_texto: "5188d46742e2400605f305a7c957593214bc8a0695cc49a3b32278d59f0d3774"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGZ nº 5, de 29 de maio de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>03.191.209/0001-78</p>    </td>    <td>    <p>28.934.537/0001-48</p>    </td>   </tr>  </table>
+| 03.191.209/0001-78 | 28.934.537/0001-48 |
+| --- | --- |

@@ -25,7 +25,10 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, na alínea "a" do Anexo II da Portaria SOF/SETO/ME nº 14.956, de 21 de dezembro de 2021, as seguintes fontes/destinações de recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>062</p></td>      <td rowspan="1" colspan="1"><p>Cobertura de Déficits nas Operações da PGPM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>Projetos do Comando da Marinha para Construção e Reparos de Embarcações em Estaleiros Brasileiros</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 062 | Cobertura de Déficits nas Operações da PGPM |
+| 115 | Projetos do Comando da Marinha para Construção e Reparos de Embarcações em Estaleiros Brasileiros |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir de 1º de janeiro de 2023, inclusive no que se refere à elaboração do respectivo projeto de lei orçamentária.
 

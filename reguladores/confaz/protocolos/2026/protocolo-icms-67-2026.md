@@ -29,7 +29,9 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>MVA Original</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto o descrito no CEST 08.019.01</p> </td> <td> <p>8467</p> </td> <td> <p>48,14%</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH | MVA Original |
+| --- | --- | --- | --- |
+| 19 | Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto o descrito no CEST 08.019.01 | 8467 | 48,14% |
 
 “.
 

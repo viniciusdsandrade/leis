@@ -23,11 +23,19 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-2 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.079.611,44</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.079.611,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 41.388,56</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 41.388,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.121.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.121.000,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 3.079.611,44 | Despesa Corrente: 3.079.611,44 |
+| Receita Capital: 41.388,56 | Despesa Capital: 41.388,56 |
+| TOTAL: 3.121.000,00 | TOTAL: 3.121.000,00 |
 
 CRN-7 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.071.458,83</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 2.762.465,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 95.640,44</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 404.633,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.167.099,27</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.167.099,27</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 3.071.458,83 | Despesa Corrente: 2.762.465,43 |
+| Receita Capital: 95.640,44 | Despesa Capital: 404.633,84 |
+| TOTAL: 3.167.099,27 | TOTAL: 3.167.099,27 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO
 

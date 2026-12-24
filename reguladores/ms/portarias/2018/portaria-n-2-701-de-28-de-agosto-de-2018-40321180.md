@@ -33,7 +33,9 @@ Considerando as documentações apresentadas pelo Município de Carmo de Minas (
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial, a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>Carmo de Minas</p></td><td><p>311410</p></td><td><p>CAPS infantil</p></td><td><p>9448985</p></td><td><p>RSM-RSME</p></td><td><p>13.081.107/0001-53</p></td><td><p>Municipal</p></td><td><p>43653</p></td><td><p>385.560,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Carmo de Minas | 311410 | CAPS infantil | 9448985 | RSM-RSME | 13.081.107/0001-53 | Municipal | 43653 | 385.560,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 385.560,00 (trezentos e oitenta cinco mil quinhentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Minas Gerais e Município de Carmo de Minas.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63330/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63330"
-sha256_texto: "6b96100a8e672302e015b2b6fdb8c5635f172b13cdfb26b9cc8ec0de08b2b73d"
+sha256_texto: "57123c68cd09310dd7388dae8cef288fc647e73906bc0168747be877de4738de"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 115, de 9 de abril de 2015
@@ -31,7 +31,17 @@ DATA INÍCIO VIGÊNCIA: 30/03/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANNA  			VOLGINA</p>  		</td>  		<td>  			<p>063.182.037-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JON  			PETER O DONNELL</p>  		</td>  		<td>  			<p>063.185.397-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KAREN  			ANNE MACASKILL</p>  		</td>  		<td>  			<p>063.189.547-75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LIANA  			VATAEVA</p>  		</td>  		<td>  			<p>063.182.207-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NADIIA  			LITUCHA</p>  		</td>  		<td>  			<p>063.189.827-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROBERT  			JON ATCHISON</p>  		</td>  		<td>  			<p>063.189.867-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANDRA  			PATRICIA VIEIRA DE FREITAS</p>  		</td>  		<td>  			<p>063.182.087-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VOLODYMYR  			DEMCHUK</p>  		</td>  		<td>  			<p>063.181.987-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ZEINELABEDIN  			SAID MOHAMED HANAFI</p>  		</td>  		<td>  			<p>231.973.948-36</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| ANNA VOLGINA | 063.182.037-02 |
+| JON PETER O DONNELL | 063.185.397-94 |
+| KAREN ANNE MACASKILL | 063.189.547-75 |
+| LIANA VATAEVA | 063.182.207-04 |
+| NADIIA LITUCHA | 063.189.827-10 |
+| ROBERT JON ATCHISON | 063.189.867-07 |
+| SANDRA PATRICIA VIEIRA DE FREITAS | 063.182.087-63 |
+| VOLODYMYR DEMCHUK | 063.181.987-84 |
+| ZEINELABEDIN SAID MOHAMED HANAFI | 231.973.948-36 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

@@ -25,11 +25,16 @@ Altera o Anexo Único do Ato COTEPE/ICMS 13/13, que relaciona as empresas presta
 
 **Art. 1º.** Fica acrescido o item 126 ao Anexo Único do Ato COTEPE/ICMS 13/13, de 13 de março de 2013, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>mundo telecomunicações e informática ltda</p> </td> <td> <p>07.403.266/0001-24</p> </td> <td> <p>Minas Gerais - MG</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 126 | mundo telecomunicações e informática ltda | 07.403.266/0001-24 | Minas Gerais - MG | MG |
 
 **Art. 2º**. Ficam alterados os itens 25 e 55 do Anexo Único do Ato COTEPE/ICMS 13/13, que passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>db3 sERVIÇOS DE TELECOMUNICAÇÕES EIRELI</p> </td> <td> <p>41.644.220/0001-35</p> </td> <td> <p>Fortaleza - CE</p> </td> <td> <p>AM, AP, CE, MA, MS, MT, PB, PE, PI, RN, RO e RR</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>IPE INFORMÁTICA LTDA</p> </td> <td> <p>04.263.321/0001-30</p> </td> <td> <p>Curitiba – PR</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR e SC</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 25 | db3 sERVIÇOS DE TELECOMUNICAÇÕES EIRELI | 41.644.220/0001-35 | Fortaleza - CE | AM, AP, CE, MA, MS, MT, PB, PE, PI, RN, RO e RR |
+| 55 | IPE INFORMÁTICA LTDA | 04.263.321/0001-30 | Curitiba – PR | AM, AP, MS, MT, PB, RO, RR e SC |
 
 **Art. 3º** Ficam revogados os itens 63 e 125 do Anexo Único do Ato COTEPE/ICMS 13/13.
 

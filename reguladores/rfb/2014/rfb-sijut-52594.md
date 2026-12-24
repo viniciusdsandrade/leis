@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52594/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52594/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52594"
-sha256_texto: "e9a90c057a31c707941642c2c4b79f22eb5de2bf70c49093550d5791f0e765ce"
+sha256_texto: "f85cafbc36eda04d19dd515cd8b2dba6dcc22fbba82ee88a12af032bf7564146"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 1, de 16 de maio de 2014
@@ -27,7 +27,9 @@ A Auditora-Fiscal da RFB que exerce a função de Inspetora-Chefe da INSPETORIA 
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>   <tr>    <td>    <p>INTERESSADO</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DA INAPTIDÃO</p>    </td>   </tr>   <tr>    <td>    <p>CONCEITO IMPORTAÇÃO E EXPORTAÇÃO DE EQUIPAMENTOS E    MÁQUINAS LTDA.</p>    </td>    <td>    <p>10.861.684/0001-70</p>    </td>    <td>    <p>15165.000601/2011-78</p>    </td>    <td>    <p>01/11/2009</p>    </td>   </tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| CONCEITO IMPORTAÇÃO E EXPORTAÇÃO DE EQUIPAMENTOS E MÁQUINAS LTDA. | 10.861.684/0001-70 | 15165.000601/2011-78 | 01/11/2009 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

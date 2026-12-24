@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55273/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55273/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55273"
-sha256_texto: "445c22f321520a8af629ee1c3878d4956692225971b1c9ef503e839f95082335"
+sha256_texto: "19e32c4007a3928a0d2b24d86f1870d8377704b34bc31fcacb81a06a2dccdf42"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 48, de 14 de agosto de 2014
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  				<col>  				<col>  				<tbody>  					<tr>  						<td>  							<p>Nome  							empresarial</p>  						</td>  						<td>  							<p>COMPANHIA  							ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE  							ENERGIA ELÉTRICA – CEEE-GT</p>  						</td>  					</tr>  				</tbody>  				<tbody>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>92.715.812/0001-31</p>  						</td>  					</tr>  				</tbody>  				<tbody>  					<tr>  						<td rowspan="2">  							<p>Nome  							do projeto   							</p>  						</td>  						<td>  							<p>Reforços  							em Instalações de Transmissão de Energia  							Elétrica, relativo à Subestação  							Quinta, compreendendo:</p>  							<p>I  							– instalação do Terceiro Transformador  							Trifásico 230/138 kV, de 50MVA;</p>  							<p>II  							– instalação de um Módulo de  							Conexão 230kV, Arranjo Barra Principal e Transferência,  							para o Terceiro Transformador Trifásico 230/138kV, de  							50MVA;</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>III  							– Instalação de um Módulo de  							Conexão 138kV, Arranjo Barra Principal e Transferência,  							para o Terceiro Transformador Trifásico 230/138 kV, de  							50 MVA;</p>  							<p>IV  							– complementação da Infraestrutura do  							Módulo Geral da Subestação Quinta com um  							Módulo de Infraestrutura de Manobra 230kV, Arranjo  							Barra Principal e Transferência, e um Módulo de  							Infraestrutura de Manobra 138kV, Arranjo Barra Principal e  							Transferência.</p>  						</td>  					</tr>  				</tbody>  				<tbody>  					<tr>  						<td>  							<p>Número  							da portaria de aprovação do projeto   							</p>  						</td>  						<td>  							<p>Portaria  							do Ministério das Minas e Energia nº 69, de 25 de  							fevereiro de 2014</p>  						</td>  					</tr>  				</tbody>  				<tbody>  					<tr>  						<td>  							<p>Setor  							de infraestrutura favorecido   							</p>  						</td>  						<td>  							<p>Energia</p>  						</td>  					</tr>  				</tbody>  			</table>
+<table>
+<tr><td>Nome empresarial</td><td>COMPANHIA ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA ELÉTRICA – CEEE-GT</td></tr>
+<tr><td>CNPJ</td><td>92.715.812/0001-31</td></tr>
+<tr><td rowspan="2">Nome do projeto</td><td>Reforços em Instalações de Transmissão de Energia Elétrica, relativo à Subestação Quinta, compreendendo:<br>I – instalação do Terceiro Transformador Trifásico 230/138 kV, de 50MVA;<br>II – instalação de um Módulo de Conexão 230kV, Arranjo Barra Principal e Transferência, para o Terceiro Transformador Trifásico 230/138kV, de 50MVA;</td></tr>
+<tr><td>III – Instalação de um Módulo de Conexão 138kV, Arranjo Barra Principal e Transferência, para o Terceiro Transformador Trifásico 230/138 kV, de 50 MVA;<br>IV – complementação da Infraestrutura do Módulo Geral da Subestação Quinta com um Módulo de Infraestrutura de Manobra 230kV, Arranjo Barra Principal e Transferência, e um Módulo de Infraestrutura de Manobra 138kV, Arranjo Barra Principal e Transferência.</td></tr>
+<tr><td>Número da portaria de aprovação do projeto</td><td>Portaria do Ministério das Minas e Energia nº 69, de 25 de fevereiro de 2014</td></tr>
+<tr><td>Setor de infraestrutura favorecido</td><td>Energia</td></tr>
+</table>
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

@@ -33,4 +33,42 @@ Presidente do Comitê-Executivo de Gestão Substituto
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>2932.20.00</p></td><td><p>Ex 001 - Ivermectina</p></td></tr><tr><td><p>2932.99.99</p></td><td><p>Ex 001 - Fondaparinux</p></td></tr><tr><td></td><td><p>Ex 002 - Varfarina</p></td></tr><tr><td><p>2933.39.49</p></td><td><p>Ex 001 - Dabigatrana</p></td></tr><tr><td></td><td><p>Ex 002 - Pancurônio</p></td></tr><tr><td></td><td><p>Ex 003 - Vecurônio</p></td></tr><tr><td><p>2933.49.90</p></td><td><p>Ex 006 - Atracúrio e seus sais</p></td></tr><tr><td><p>2933.79.90</p></td><td><p>Ex 001 - Apixabana</p></td></tr><tr><td></td><td><p>Ex 002 - Etossuximida</p></td></tr><tr><td><p>2934.10.90</p></td><td><p>Ex 002 - Nitazoxanida</p></td></tr><tr><td><p>2934.99.69</p></td><td><p>Ex 001 - Edoxabana</p></td></tr><tr><td><p>2934.99.99</p></td><td><p>Ex 002 - Rivaroxabana</p></td></tr><tr><td><p>3003.90.69</p></td><td><p>Ex 004 - Contendo fondaparinux</p></td></tr><tr><td></td><td><p>Ex 005 - Contendo ivermectina</p></td></tr><tr><td></td><td><p>Ex 006 - Contendo varfarina</p></td></tr><tr><td><p>3003.90.79</p></td><td><p>Ex 013 - Contendo apixabana</p></td></tr><tr><td></td><td><p>Ex 014 - Contendo dabigatrana</p></td></tr><tr><td></td><td><p>Ex 015 - Contendo etossuximida</p></td></tr><tr><td></td><td><p>Ex 016 - Contendo pancurônio</p></td></tr><tr><td></td><td><p>Ex 017 - Contendo vecurônio</p></td></tr><tr><td><p>3003.90.89</p></td><td><p>Ex 003 - Contendo edoxabana</p></td></tr><tr><td></td><td><p>Ex 004 - Contendo nitazoxanida</p></td></tr><tr><td></td><td><p>Ex 005 - Contendo rivaroxabana</p></td></tr><tr><td><p>3004.90.59</p></td><td><p>Ex 003 - Contendo fondaparinux</p></td></tr><tr><td></td><td><p>Ex 004 - Contendo ivermectina</p></td></tr><tr><td></td><td><p>Ex 005 - Contendo varfarina</p></td></tr><tr><td><p>3004.90.69</p></td><td><p>Ex 069 - Contendo apixabana</p></td></tr><tr><td></td><td><p>Ex 070 - Contendo dabigatrana</p></td></tr><tr><td></td><td><p>Ex 071 - Contendo etossuximida</p></td></tr><tr><td></td><td><p>Ex 072 - Contendo pancurônio</p></td></tr><tr><td></td><td><p>Ex 073 - Contendo vecurônio</p></td></tr><tr><td><p>3004.90.79</p></td><td><p>Ex 037 - Contendo edoxabana</p></td></tr><tr><td></td><td><p>Ex 038 - Contendo nitazoxanida</p></td></tr><tr><td></td><td><p>Ex 039 - Contendo rivaroxabana</p></td></tr><tr><td><p>3401.11.90</p></td><td><p>Ex 002 - Sortido acondicionado para venda a retalho, em embalagem única, contendo quatro esponjas de fibras de poliéster, impregnadas com gel dermatológico de limpeza hipoalergênico com Ph de 5,5, e uma toalha de poliéster e viscose.</p></td></tr><tr><td><p>8479.89.99</p></td><td><p>Ex 462 - Combinação de máquinas para fabricação automática e embalagem de máscaras descartáveis de proteção respiratória triplas com orelhas elásticas com estrutura compacta, composta por unidade de produção de orelha elástica, unidade de produção do corpo da máscara, unidade de finalização de produto acabado com selagem de materiais através do sistema de ultrassom, unidade de empilhamento de produto acabado,</p></td></tr><tr><td></td><td><p>contador vertical para 10 unidades, desenrolador de filme duplo com emenda automática, sistema de acionamento, sistema de transporte, controladas por PLC (controlador lógico programável) acionado por tela de operação (IHM - interface homem-máquina) "touch-screen" e com capacidade de produção igual ou superior a 400 peças por minuto.</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 2932.20.00 | Ex 001 - Ivermectina |
+| 2932.99.99 | Ex 001 - Fondaparinux |
+|  | Ex 002 - Varfarina |
+| 2933.39.49 | Ex 001 - Dabigatrana |
+|  | Ex 002 - Pancurônio |
+|  | Ex 003 - Vecurônio |
+| 2933.49.90 | Ex 006 - Atracúrio e seus sais |
+| 2933.79.90 | Ex 001 - Apixabana |
+|  | Ex 002 - Etossuximida |
+| 2934.10.90 | Ex 002 - Nitazoxanida |
+| 2934.99.69 | Ex 001 - Edoxabana |
+| 2934.99.99 | Ex 002 - Rivaroxabana |
+| 3003.90.69 | Ex 004 - Contendo fondaparinux |
+|  | Ex 005 - Contendo ivermectina |
+|  | Ex 006 - Contendo varfarina |
+| 3003.90.79 | Ex 013 - Contendo apixabana |
+|  | Ex 014 - Contendo dabigatrana |
+|  | Ex 015 - Contendo etossuximida |
+|  | Ex 016 - Contendo pancurônio |
+|  | Ex 017 - Contendo vecurônio |
+| 3003.90.89 | Ex 003 - Contendo edoxabana |
+|  | Ex 004 - Contendo nitazoxanida |
+|  | Ex 005 - Contendo rivaroxabana |
+| 3004.90.59 | Ex 003 - Contendo fondaparinux |
+|  | Ex 004 - Contendo ivermectina |
+|  | Ex 005 - Contendo varfarina |
+| 3004.90.69 | Ex 069 - Contendo apixabana |
+|  | Ex 070 - Contendo dabigatrana |
+|  | Ex 071 - Contendo etossuximida |
+|  | Ex 072 - Contendo pancurônio |
+|  | Ex 073 - Contendo vecurônio |
+| 3004.90.79 | Ex 037 - Contendo edoxabana |
+|  | Ex 038 - Contendo nitazoxanida |
+|  | Ex 039 - Contendo rivaroxabana |
+| 3401.11.90 | Ex 002 - Sortido acondicionado para venda a retalho, em embalagem única, contendo quatro esponjas de fibras de poliéster, impregnadas com gel dermatológico de limpeza hipoalergênico com Ph de 5,5, e uma toalha de poliéster e viscose. |
+| 8479.89.99 | Ex 462 - Combinação de máquinas para fabricação automática e embalagem de máscaras descartáveis de proteção respiratória triplas com orelhas elásticas com estrutura compacta, composta por unidade de produção de orelha elástica, unidade de produção do corpo da máscara, unidade de finalização de produto acabado com selagem de materiais através do sistema de ultrassom, unidade de empilhamento de produto acabado, |
+|  | contador vertical para 10 unidades, desenrolador de filme duplo com emenda automática, sistema de acionamento, sistema de transporte, controladas por PLC (controlador lógico programável) acionado por tela de operação (IHM - interface homem-máquina) "touch-screen" e com capacidade de produção igual ou superior a 400 peças por minuto. |

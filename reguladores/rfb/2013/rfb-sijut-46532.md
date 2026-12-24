@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46532/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46532/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46532"
-sha256_texto: "a7753b6bf67585c4b022d5e89ba48f47bfd4b408df9681b6c71d50d7f0bcb55f"
+sha256_texto: "aac42a3dfc6fcedaaa393dd6d988a728e90abb0ec4e5259a408b63edf7923c08"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 243, de 26 de setembro de 2013
@@ -27,7 +27,9 @@ posteriores e nas disposições contidas na Instrução Normativa RFB nº 1.183,
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>MARCONDES CONSULTORIA EMPRESARIAL S/S LTDA. EPP </p>    </td>    <td>    <p>00.207.988/0001-64    </p>    </td>    <td>    <p>19515.720827/2013-94    </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| MARCONDES CONSULTORIA EMPRESARIAL S/S LTDA. EPP | 00.207.988/0001-64 | 19515.720827/2013-94 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 45, de 24 de julho de 2013, publicado no DOU nº 150, de 6 de agosto de 2013, pág. 106, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

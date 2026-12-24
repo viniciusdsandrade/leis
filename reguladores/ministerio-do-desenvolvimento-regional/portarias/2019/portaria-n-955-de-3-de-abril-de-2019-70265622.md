@@ -21,7 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Novo Aripuanã</p></td><td><p>Inundações -1.2.1.0.0</p></td><td><p>014</p></td><td><p>15/03/2019</p></td><td><p>59051.006710/2019-17</p></td></tr><tr><td><p>BA</p></td><td><p>Santa Cruz da Vitória</p></td><td><p>Tempestade</p><p>Local Convectiva/Vendaval - 1.3.2.1.5</p></td><td><p>014</p></td><td><p>18/02/2019</p></td><td><p>59051.006682/2019-20</p></td></tr><tr><td><p>MG</p></td><td><p>Riachinho</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>05</p></td><td><p>28/01/2019</p></td><td><p>59051.006722/2019-33</p></td></tr><tr><td><p>PA</p></td><td><p>Novo Progresso</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>011</p></td><td><p>06/03/2019</p></td><td><p>59051.006703/2019-15</p></td></tr><tr><td><p>PR</p></td><td><p>Ivaiporã</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>12.603</p></td><td><p>21/03/2019</p></td><td><p>59051.006699/2019-87</p></td></tr><tr><td><p>RJ</p></td><td><p>Mangaratiba</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>4024</p></td><td><p>05/02/2019</p></td><td><p>59051.006543/2019-04</p></td></tr><tr><td><p>SC</p></td><td><p>Guaramirim</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>1046</p></td><td><p>27/02/2019</p></td><td><p>59051.006680/2019-31</p></td></tr><tr><td><p>SC</p></td><td><p>Penha</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>3373</p></td><td><p>17/02/2019</p></td><td><p>59051.006698/2019-32</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Novo Aripuanã | Inundações -1.2.1.0.0 | 014 | 15/03/2019 | 59051.006710/2019-17 |
+| BA | Santa Cruz da Vitória | Tempestade<br>Local Convectiva/Vendaval - 1.3.2.1.5 | 014 | 18/02/2019 | 59051.006682/2019-20 |
+| MG | Riachinho | Estiagem - 1.4.1.1.0 | 05 | 28/01/2019 | 59051.006722/2019-33 |
+| PA | Novo Progresso | Enxurradas - 1.2.2.0.0 | 011 | 06/03/2019 | 59051.006703/2019-15 |
+| PR | Ivaiporã | Enxurradas - 1.2.2.0.0 | 12.603 | 21/03/2019 | 59051.006699/2019-87 |
+| RJ | Mangaratiba | Tempestade<br>Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 4024 | 05/02/2019 | 59051.006543/2019-04 |
+| SC | Guaramirim | Tempestade<br>Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 1046 | 27/02/2019 | 59051.006680/2019-31 |
+| SC | Penha | Tempestade<br>Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 3373 | 17/02/2019 | 59051.006698/2019-32 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

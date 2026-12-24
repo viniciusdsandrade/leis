@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 21 RJ 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Comando da Marinha / Hospital Naval Marcilio Dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.394.502/0148-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5158044</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Cesar Zama, nº 185, Bairro: Lins de Vasconcelos, Rio de Janeiro/RJ, CEP: 20.725-090.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 21 RJ 07
+
+I - denominação: Comando da Marinha / Hospital Naval Marcilio Dias
+
+II - CNPJ: 00.394.502/0148-70
+
+III - CNES: 5158044
+
+IV - endereço: Rua Cesar Zama, nº 185, Bairro: Lins de Vasconcelos, Rio de Janeiro/RJ, CEP: 20.725-090.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 15 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos Dr. Wittmann / Hospital de Olhos e Serviços Médicos Dr. Wittmann</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.682.145/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2501171</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro Ramires de Melo, nº 240, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 15 PR 02
+
+I - denominação: Hospital de Olhos Dr. Wittmann / Hospital de Olhos e Serviços Médicos Dr. Wittmann
+
+II - CNPJ: 00.682.145/0001-10
+
+III - CNES: 2501171
+
+IV - endereço: Rua Pedro Ramires de Melo, nº 240, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 RJ 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcos Oliveira da Cunha, hematologista e hemoterapeuta, CRM 498290 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marianne Borges Landau, hematologista e hemoterapeuta, CRM 613230 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Renata Bulak, hematologista e hemoterapeuta, CRM 656046 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ivan da Costa Furtado, hematologista e hemoterapeuta, CRM 991856 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 21 RJ 08
+
+I - responsável técnico: Marcos Oliveira da Cunha, hematologista e hemoterapeuta, CRM 498290 - RJ;
+
+II - membro: Marianne Borges Landau, hematologista e hemoterapeuta, CRM 613230 - RJ;
+
+III - membro: Renata Bulak, hematologista e hemoterapeuta, CRM 656046 - RJ;
+
+IV - membro: Ivan da Costa Furtado, hematologista e hemoterapeuta, CRM 991856 - RJ.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -67,7 +91,11 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jose Alfredo Wittmann, oftalmologista, CRM 6450 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fabio Alberto Roloff, oftalmologista, CRM 27480 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 PR 01
+
+I - responsável técnico: Jose Alfredo Wittmann, oftalmologista, CRM 6450 - PR;
+
+II - membro: Fabio Alberto Roloff, oftalmologista, CRM 27480 - PR.
 
 **Art. 5º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - aos estabelecimentos e equipes de saúde especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

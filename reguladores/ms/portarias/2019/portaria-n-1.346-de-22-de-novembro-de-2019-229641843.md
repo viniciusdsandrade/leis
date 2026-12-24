@@ -35,7 +35,15 @@ RIM: 24.08
 
 BAHIA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 00 BA 03</p></td></tr><tr><td><p>III - membro: José Genival dos Santos Cruz, nefrologista, CRM 12301;</p></td></tr><tr><td><p>IV - membro: Márcia Tereza Silva Martins, nefrologista, CRM 10006;</p></td></tr><tr><td><p>V - membro: Maria Olinda Nogueira Ávila, nefrologista, CRM 11403;</p></td></tr><tr><td><p>XVIII - membro: Elise Schaer Carvalho dos Santos, nefrologista, CRM 8376.</p></td></tr></table>
+Nº do SNT 1 01 00 BA 03
+
+III - membro: José Genival dos Santos Cruz, nefrologista, CRM 12301;
+
+IV - membro: Márcia Tereza Silva Martins, nefrologista, CRM 10006;
+
+V - membro: Maria Olinda Nogueira Ávila, nefrologista, CRM 11403;
+
+XVIII - membro: Elise Schaer Carvalho dos Santos, nefrologista, CRM 8376.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

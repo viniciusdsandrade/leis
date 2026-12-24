@@ -31,11 +31,20 @@ QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA SE
 
 ......................................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GESTÃO DE PESSOAS E DESENVOLVIM INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Estratégica de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>    </tbody>   </table>
+| DIRETORIA DE GESTÃO DE PESSOAS E DESENVOLVIM INSTITUCIONAL | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação de Gestão Estratégica de Pessoas | 1 | Coordenador | DAS 101.3 |
 
 ...................................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Administração no Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Superintendente-Regional</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Logística e Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Orçamentário e Financeiro</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Licitações e Contratos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Licitações e Contratos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>    </tbody>   </table>
+| Superintendência de Administração no Distrito Federal | 1 | Superintendente-Regional | FCPE 101.4 |
+| --- | --- | --- | --- |
+| Coordenação de Administração | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Logística e Infraestrutura | 1 | Chefe | FCPE 101.1 |
+| Serviço Orçamentário e Financeiro | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Licitações e Contratos | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Licitações e Contratos | 1 | Chefe | FCPE 101.1 |
 
 (NR)."
 

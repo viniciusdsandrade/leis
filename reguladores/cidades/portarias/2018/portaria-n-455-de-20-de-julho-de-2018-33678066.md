@@ -37,4 +37,6 @@ SILVANI ALVES PEREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Prefeitura Municipal de Ronda Alta/RS</p></td><td><p>1082.24.1611/2017</p></td><td><p>Obras de Qualificação Viária no Município de Ronda Alta/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 2.847.063,88</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Prefeitura Municipal de Ronda Alta/RS | 1082.24.1611/2017 | Obras de Qualificação Viária no Município de Ronda Alta/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 2.847.063,88 |

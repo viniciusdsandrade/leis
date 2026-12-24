@@ -181,12 +181,95 @@ LUIS FELIPE SALIN MONTEIRO
 
 ## ANEXO I — FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - FORMADI
 
-<table><tr></tr><tr><td><p>FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</p><p>Avaliação de desempenho individual para a manutenção da Gratificação Temporária do Sistema de Administração dos Recursos de Tecnologia da Informação - GSISP, conforme dispõe o art. 290 da Lei nº 11.907, de 2 de fevereiro de 2009, e os arts. 5º e 6º da Portaria GM/ME nº 670, de 18 de dezembro de 2019.</p></td></tr><tr><td><p>PERÍODO DE AVALIAÇÃO:</p></td></tr><tr><td><p>DATA DE CONCESSÃO DA GSISP:</p></td></tr><tr><td><p>NOME DO SERVIDOR:</p></td><td><p>MATRÍCULA SIAPE:</p></td></tr><tr><td><p>CARGO:</p></td><td><p>NÍVEL DO CARGO:</p></td></tr><tr><td><p>E-MAIL:</p></td></tr><tr><td><p>UNIDADE DE EXERCÍCIO:</p></td></tr><tr><td><p>NOME DO AVALIADOR:</p></td><td><p>MATRÍCULA SIAPE:</p></td></tr><tr><td><p>CARGO DO AVALIADOR:</p></td></tr><tr><td><p>TIPO DE AVALIADOR:</p><p>( ) Designado pela Secretaria de Governo Digital ( ) Chefia Imediata</p></td></tr><tr><td><p>GRAU DE FREQUÊNCIA DO ATENDIMENTO DOS ITENS DESCRITOS (PONTOS E CONCEITOS)</p></td></tr><tr><td><p>4</p></td><td><p>SEMPRE ATENDE</p></td><td><p>O servidor sempre apresenta os resultados esperados.</p></td></tr><tr><td><p>3</p></td><td><p>FREQUENTEMENTE ATENDE</p></td><td><p>O servidor frequentemente apresenta os resultados esperados</p></td></tr><tr><td><p>2</p></td><td><p>OCASIONALMENTE ATENDE</p></td><td><p>O servidor ocasionalmente apresenta os resultados esperados.</p></td></tr><tr><td><p>0</p></td><td><p>NUNCA ATENDE</p></td><td><p>O servidor nunca apresenta os resultados esperados.</p></td></tr><tr><td><p>ITEM</p></td><td><p>DESCRIÇÃO</p></td><td><p>FAIXA DE PONTUAÇÃO</p></td><td><p>PONTUAÇÃO</p></td></tr><tr><td><p>1</p></td><td><p>DEDICAÇÃO AO TRABALHO E COMPROMISSO COM A INSTITUIÇÃO</p></td><td><p>20 (MÁXIMO)</p></td><td><p></p></td></tr><tr><td><p>1.1</p></td><td><p>Demonstrar entusiasmo pelo trabalho, satisfação pessoal e estímulo para a realização de suas tarefas.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>1.2</p></td><td><p>Demonstrar compromisso com a missão, os planos e as metas da unidade de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>1.3</p></td><td><p>Propor planos de ação para a área de atuação, a fim de viabilizar os planos e as metas da unidade de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>1.4</p></td><td><p>Sugerir mudanças nos processos de trabalho que concorram para o contínuo aperfeiçoamento da área de atuação.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>1.5</p></td><td><p>Comparecer com regularidade e prontidão ao local de trabalho, cumprindo o horário preestabelecido para sua jornada diária de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p>CONHECIMENTO DO TRABALHO E AUTODESENVOLVIMENTO</p></td><td><p>16 (MÁXIMO)</p></td><td><p></p></td></tr><tr><td><p>2.1</p></td><td><p>Conhecer os processos de trabalho da área de atuação e contribuir para os resultados da unidade de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>2.2</p></td><td><p>Manter-se atualizado com tecnologias, conhecimentos e habilidades exigidos pelas atividades da área de atuação.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>2.3</p></td><td><p>Buscar os recursos internos e externos que concorram para o autodesenvolvimento.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>2.4</p></td><td><p>Disseminar os conhecimentos adquiridos.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p>QUALIDADE TÉCNICA DO TRABALHO E PRODUTIVIDADE</p></td><td><p>16 (MÁXIMO)</p></td><td><p></p></td></tr><tr><td><p>3.1</p></td><td><p>Realizar o trabalho com habilidade e com economia de tempo, sem perda da qualidade.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>3.2</p></td><td><p>Alcançar, em tempo hábil, os resultados negociados com a chefia imediata.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>3.3</p></td><td><p>Executar os trabalhos com grau de exatidão, correção e clareza.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>3.4</p></td><td><p>Agilizar os processos da área de atuação, visando a excelência do atendimento e dos serviços.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p>CAPACIDADE DE INICIATIVA</p></td><td><p>16 (MÁXIMO)</p></td><td><p></p></td></tr><tr><td><p>4.1</p></td><td><p>Identificar os aspectos positivos e negativos do seu trabalho e propor aperfeiçoamentos.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>4.2</p></td><td><p>Identificar e resolver situações da sua rotina de trabalho, simples ou complexas.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>4.3</p></td><td><p>Acrescentar novos conhecimentos e inovações nos trabalhos sob sua responsabilidade.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>4.4</p></td><td><p>Antecipar-se aos problemas, pesquisando e aplicando as melhores práticas em prol dos resultados da área de atuação.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>5</p></td><td><p>DISCIPLINA E RELACIONAMENTO INTERPESSOAL</p></td><td><p>16 (MÁXIMO)</p></td><td><p></p></td></tr><tr><td><p>5.1</p></td><td><p>Cumprir as determinações para o funcionamento da unidade de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>5.2</p></td><td><p>Possuir adequada capacidade de relacionamento com as pessoas, demonstrando habilidade no trato interpessoal.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>5.3</p></td><td><p>Atuar para minimizar as situações de conflito surgidas na unidade de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>5.4</p></td><td><p>Promover ações no sentido de integrar o seu grupo de trabalho com os demais grupos da unidade de exercício.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>6</p></td><td><p>TRABALHO EM EQUIPE</p></td><td><p>16 (MÁXIMO)</p></td><td><p></p></td></tr><tr><td><p>6.1</p></td><td><p>Adotar mudanças individuais a partir das críticas recebidas.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>6.2</p></td><td><p>Assumir, de forma espontânea, atividades de apoio aos colegas em questões de trabalho.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>6.3</p></td><td><p>Compartilhar recursos, informações, experiências e idéias de maneira espontânea, visando atingir as metas da área de atuação.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>6.4</p></td><td><p>Estimular os colegas de trabalho e superiores, reconhecendo e valorizando os resultados obtidos.</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p></p></td></tr><tr><td><p>TOTAL DE PONTOS DA AVALIAÇÃO:</p></td><td><p></p></td></tr><tr><td><p>RESULTADO DA AVALIAÇÃO:</p></td><td><p>%</p></td><td><p></p></td></tr><tr><td><p>LOCAL E DATA:</p></td></tr><tr><td><p>AVALIADOR</p><p>ASSINATURA/CARIMBO</p></td></tr><tr><td><p>LOCAL E DATA:</p></td></tr><tr><td><p>CIÊNCIA DO SERVIDOR AVALIADO</p><p>( ) Concordo ( ) Não concordo</p><p>ASSINATURA/CARIMBO</p></td></tr></table>
+| FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL<br>Avaliação de desempenho individual para a manutenção da Gratificação Temporária do Sistema de Administração dos Recursos de Tecnologia da Informação - GSISP, conforme dispõe o art. 290 da Lei nº 11.907, de 2 de fevereiro de 2009, e os arts. 5º e 6º da Portaria GM/ME nº 670, de 18 de dezembro de 2019. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| PERÍODO DE AVALIAÇÃO: |  |  |  |  |  |
+| DATA DE CONCESSÃO DA GSISP: |  |  |  |  |  |
+| NOME DO SERVIDOR: | MATRÍCULA SIAPE: |  |  |  |  |
+| CARGO: | NÍVEL DO CARGO: |  |  |  |  |
+| E-MAIL: |  |  |  |  |  |
+| UNIDADE DE EXERCÍCIO: |  |  |  |  |  |
+| NOME DO AVALIADOR: | MATRÍCULA SIAPE: |  |  |  |  |
+| CARGO DO AVALIADOR: |  |  |  |  |  |
+| TIPO DE AVALIADOR:<br>( ) Designado pela Secretaria de Governo Digital ( ) Chefia Imediata |  |  |  |  |  |
+| GRAU DE FREQUÊNCIA DO ATENDIMENTO DOS ITENS DESCRITOS (PONTOS E CONCEITOS) |  |  |  |  |  |
+| 4 | SEMPRE ATENDE | O servidor sempre apresenta os resultados esperados. |  |  |  |
+| 3 | FREQUENTEMENTE ATENDE | O servidor frequentemente apresenta os resultados esperados |  |  |  |
+| 2 | OCASIONALMENTE ATENDE | O servidor ocasionalmente apresenta os resultados esperados. |  |  |  |
+| 0 | NUNCA ATENDE | O servidor nunca apresenta os resultados esperados. |  |  |  |
+| ITEM | DESCRIÇÃO | FAIXA DE PONTUAÇÃO | PONTUAÇÃO |  |  |
+| 1 | DEDICAÇÃO AO TRABALHO E COMPROMISSO COM A INSTITUIÇÃO | 20 (MÁXIMO) |  |  |  |
+| 1.1 | Demonstrar entusiasmo pelo trabalho, satisfação pessoal e estímulo para a realização de suas tarefas. | 0 | 2 | 3 | 4 |
+| 1.2 | Demonstrar compromisso com a missão, os planos e as metas da unidade de trabalho. | 0 | 2 | 3 | 4 |
+| 1.3 | Propor planos de ação para a área de atuação, a fim de viabilizar os planos e as metas da unidade de trabalho. | 0 | 2 | 3 | 4 |
+| 1.4 | Sugerir mudanças nos processos de trabalho que concorram para o contínuo aperfeiçoamento da área de atuação. | 0 | 2 | 3 | 4 |
+| 1.5 | Comparecer com regularidade e prontidão ao local de trabalho, cumprindo o horário preestabelecido para sua jornada diária de trabalho. | 0 | 2 | 3 | 4 |
+| 2 | CONHECIMENTO DO TRABALHO E AUTODESENVOLVIMENTO | 16 (MÁXIMO) |  |  |  |
+| 2.1 | Conhecer os processos de trabalho da área de atuação e contribuir para os resultados da unidade de trabalho. | 0 | 2 | 3 | 4 |
+| 2.2 | Manter-se atualizado com tecnologias, conhecimentos e habilidades exigidos pelas atividades da área de atuação. | 0 | 2 | 3 | 4 |
+| 2.3 | Buscar os recursos internos e externos que concorram para o autodesenvolvimento. | 0 | 2 | 3 | 4 |
+| 2.4 | Disseminar os conhecimentos adquiridos. | 0 | 2 | 3 | 4 |
+| 3 | QUALIDADE TÉCNICA DO TRABALHO E PRODUTIVIDADE | 16 (MÁXIMO) |  |  |  |
+| 3.1 | Realizar o trabalho com habilidade e com economia de tempo, sem perda da qualidade. | 0 | 2 | 3 | 4 |
+| 3.2 | Alcançar, em tempo hábil, os resultados negociados com a chefia imediata. | 0 | 2 | 3 | 4 |
+| 3.3 | Executar os trabalhos com grau de exatidão, correção e clareza. | 0 | 2 | 3 | 4 |
+| 3.4 | Agilizar os processos da área de atuação, visando a excelência do atendimento e dos serviços. | 0 | 2 | 3 | 4 |
+| 4 | CAPACIDADE DE INICIATIVA | 16 (MÁXIMO) |  |  |  |
+| 4.1 | Identificar os aspectos positivos e negativos do seu trabalho e propor aperfeiçoamentos. | 0 | 2 | 3 | 4 |
+| 4.2 | Identificar e resolver situações da sua rotina de trabalho, simples ou complexas. | 0 | 2 | 3 | 4 |
+| 4.3 | Acrescentar novos conhecimentos e inovações nos trabalhos sob sua responsabilidade. | 0 | 2 | 3 | 4 |
+| 4.4 | Antecipar-se aos problemas, pesquisando e aplicando as melhores práticas em prol dos resultados da área de atuação. | 0 | 2 | 3 | 4 |
+| 5 | DISCIPLINA E RELACIONAMENTO INTERPESSOAL | 16 (MÁXIMO) |  |  |  |
+| 5.1 | Cumprir as determinações para o funcionamento da unidade de trabalho. | 0 | 2 | 3 | 4 |
+| 5.2 | Possuir adequada capacidade de relacionamento com as pessoas, demonstrando habilidade no trato interpessoal. | 0 | 2 | 3 | 4 |
+| 5.3 | Atuar para minimizar as situações de conflito surgidas na unidade de trabalho. | 0 | 2 | 3 | 4 |
+| 5.4 | Promover ações no sentido de integrar o seu grupo de trabalho com os demais grupos da unidade de exercício. | 0 | 2 | 3 | 4 |
+| 6 | TRABALHO EM EQUIPE | 16 (MÁXIMO) |  |  |  |
+| 6.1 | Adotar mudanças individuais a partir das críticas recebidas. | 0 | 2 | 3 | 4 |
+| 6.2 | Assumir, de forma espontânea, atividades de apoio aos colegas em questões de trabalho. | 0 | 2 | 3 | 4 |
+| 6.3 | Compartilhar recursos, informações, experiências e idéias de maneira espontânea, visando atingir as metas da área de atuação. | 0 | 2 | 3 | 4 |
+| 6.4 | Estimular os colegas de trabalho e superiores, reconhecendo e valorizando os resultados obtidos. | 0 | 2 | 3 | 4 |
+| TOTAL DE PONTOS DA AVALIAÇÃO: |  |  |  |  |  |
+| RESULTADO DA AVALIAÇÃO: | % |  |  |  |  |
+| LOCAL E DATA: |  |  |  |  |  |
+| AVALIADOR<br>ASSINATURA/CARIMBO |  |  |  |  |  |
+| LOCAL E DATA: |  |  |  |  |  |
+| CIÊNCIA DO SERVIDOR AVALIADO<br>( ) Concordo ( ) Não concordo<br>ASSINATURA/CARIMBO |  |  |  |  |  |
 
 ## ANEXO II — RECURSO À CHEFIA IMEDIATA - AVALIAÇÃO DE DESEMPENHO INDIVIDUAL
 
-<table><tr></tr><tr><td><p>RECURSO À CHEFIA IMEDIATA - AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</p></td></tr><tr><td><p>IDENTIFICAÇÃO DO SERVIDOR AVALIADO</p></td></tr><tr><td><p>Nome:</p></td><td><p></p></td><td><p>Matrícula SIAPE:</p></td><td><p></p></td></tr><tr><td><p>Cargo:</p></td><td><p></p></td><td><p>Unidade de Exercício:</p></td><td><p></p></td></tr><tr><td><p>E-mail:</p></td><td><p></p></td><td><p>Data do FORMADI:</p></td><td><p></p></td></tr><tr><td><p>1. FUNDAMENTAÇÃO (Anexar cópia do Formulário de Avaliação de Desempenho Individual - FORMADI)</p></td></tr><tr><td><p>Utilizar o verso, se necessário.</p><p></p></td></tr><tr><td><p>Local/Data:</p></td><td><p></p></td><td><p>Assinatura/Carimbo:</p></td><td><p></p></td></tr><tr><td><p>2. CONSIDERAÇÕES E DECISÃO DA CHEFIA IMEDIATA</p></td></tr><tr><td><p>Utilizar o verso, se necessário.</p><p>Ao servidor para ciência:</p><p>( ) Recurso deferido ( ) Recurso parcialmente deferido ( ) Recurso indeferido</p><p>Encaminhar à Comissão Acompanhamento da Avaliação de Desempenho Individual - CAADI, cópias do FORMADI (Anexo I) e do formulário de Recurso - Avaliação de Desempenho Individual (Anexo II), devidamente preenchidos e assinados.</p></td></tr><tr><td><p>2.1 CIÊNCIA DO SERVIDOR</p></td></tr><tr><td><p>Local/Data:</p></td><td><p></p></td><td><p>Assinatura/Carimbo:</p></td><td><p></p></td></tr><tr><td><p>2.2 CIÊNCIA DA CHEFIA IMEDIATA</p></td></tr><tr><td><p>Local/Data:</p></td><td><p></p></td><td><p>Assinatura/Carimbo:</p></td><td><p></p></td></tr></table>
+| RECURSO À CHEFIA IMEDIATA - AVALIAÇÃO DE DESEMPENHO INDIVIDUAL |  |
+| --- | --- |
+| IDENTIFICAÇÃO DO SERVIDOR AVALIADO |  |
+| Nome: | Matrícula SIAPE: |
+| Cargo: | Unidade de Exercício: |
+| E-mail: | Data do FORMADI: |
+| 1. FUNDAMENTAÇÃO (Anexar cópia do Formulário de Avaliação de Desempenho Individual - FORMADI) |  |
+| Utilizar o verso, se necessário. |  |
+| Local/Data: | Assinatura/Carimbo: |
+| 2. CONSIDERAÇÕES E DECISÃO DA CHEFIA IMEDIATA |  |
+| Utilizar o verso, se necessário.<br>Ao servidor para ciência:<br>( ) Recurso deferido ( ) Recurso parcialmente deferido ( ) Recurso indeferido<br>Encaminhar à Comissão Acompanhamento da Avaliação de Desempenho Individual - CAADI, cópias do FORMADI (Anexo I) e do formulário de Recurso - Avaliação de Desempenho Individual (Anexo II), devidamente preenchidos e assinados. |  |
+| 2.1 CIÊNCIA DO SERVIDOR |  |
+| Local/Data: | Assinatura/Carimbo: |
+| 2.2 CIÊNCIA DA CHEFIA IMEDIATA |  |
+| Local/Data: | Assinatura/Carimbo: |
 
 ## ANEXO III — RECURSO À COMISSÃO DE ACOMPANHAMENTO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - CAADI
 
-<table><tr></tr><tr><td><p>RECURSO À COMISSÃO DE ACOMPANHAMENTO DA AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - CAADI</p></td></tr><tr><td><p>IDENTIFICAÇÃO DO SERVIDOR AVALIADO</p></td></tr><tr><td><p>Nome:</p></td><td><p></p></td><td><p>Matrícula SIAPE:</p></td><td><p></p></td></tr><tr><td><p>Cargo:</p></td><td><p></p></td><td><p>Unidade de Exercício:</p></td><td><p></p></td></tr><tr><td><p>E-mail:</p></td><td><p></p></td><td><p>Data da FORMADI:</p></td><td><p></p></td></tr><tr><td><p>1. FUNDAMENTAÇÃO (Anexar cópia do Formulário de Avaliação de Desempenho Individual - FORMADI e do Anexo III)</p></td></tr><tr><td><p>Utilizar o verso, se necessário.</p><p></p></td></tr><tr><td><p>Local/Data:</p></td><td><p></p></td><td><p>Assinatura/Carimbo:</p></td><td><p></p></td></tr><tr><td><p>2. CONSIDERAÇÕES E DECISÃO DA COMISSÃO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</p></td></tr><tr><td><p>Utilizar o verso, se necessário.</p><p>A chefia imediata e ao servidor para ciência:</p><p>( ) Recurso deferido ( ) Recurso parcialmente deferido ( ) Recurso indeferido</p><p>Anexar cópia da decisão.</p></td></tr><tr><td><p>Local/Data:</p></td></tr><tr><td><p>Assinaturas/Carimbos (Presidente e Membros)</p></td><td><p></p></td></tr><tr><td><p>2.2 CIÊNCIA DA CHEFIA IMEDIATA</p></td></tr><tr><td><p>Local/Data:</p></td><td><p></p></td><td><p>Assinatura/Carimbo:</p></td><td><p></p></td></tr><tr><td><p>2.3 CIÊNCIA DO SERVIDOR</p></td></tr><tr><td><p>Local/Data:</p></td><td><p></p><p></p></td><td><p>Assinatura/Carimbo:</p></td><td><p></p></td></tr></table>
+| RECURSO À COMISSÃO DE ACOMPANHAMENTO DA AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - CAADI |  |
+| --- | --- |
+| IDENTIFICAÇÃO DO SERVIDOR AVALIADO |  |
+| Nome: | Matrícula SIAPE: |
+| Cargo: | Unidade de Exercício: |
+| E-mail: | Data da FORMADI: |
+| 1. FUNDAMENTAÇÃO (Anexar cópia do Formulário de Avaliação de Desempenho Individual - FORMADI e do Anexo III) |  |
+| Utilizar o verso, se necessário. |  |
+| Local/Data: | Assinatura/Carimbo: |
+| 2. CONSIDERAÇÕES E DECISÃO DA COMISSÃO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL |  |
+| Utilizar o verso, se necessário.<br>A chefia imediata e ao servidor para ciência:<br>( ) Recurso deferido ( ) Recurso parcialmente deferido ( ) Recurso indeferido<br>Anexar cópia da decisão. |  |
+| Local/Data: |  |
+| Assinaturas/Carimbos (Presidente e Membros) |  |
+| 2.2 CIÊNCIA DA CHEFIA IMEDIATA |  |
+| Local/Data: | Assinatura/Carimbo: |
+| 2.3 CIÊNCIA DO SERVIDOR |  |
+| Local/Data: | Assinatura/Carimbo: |

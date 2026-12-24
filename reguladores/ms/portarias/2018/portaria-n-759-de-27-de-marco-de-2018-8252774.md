@@ -53,4 +53,8 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>RJ</p></td><td><p>Campos dos Goytacazes</p></td><td><p>CRIAAD Campos dos Goytacazes</p><p>(Semiliberdade)</p></td><td><p>Municipal</p></td><td><p>26</p></td><td><p>R$ 3.208,50</p></td><td><p>R$ 21.390,00</p></td></tr><tr><td></td><td></td><td><p>CENSE PMHA/ Campos</p><p>(Internação Provisória)</p></td><td></td><td><p>36</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>CENSE PMHA/ Campos</p><p>(Internação)</p></td><td></td><td><p>247</p></td><td><p>R$ 10.695,00</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | Campos dos Goytacazes | CRIAAD Campos dos Goytacazes<br>(Semiliberdade) | Municipal | 26 | R$ 3.208,50 | R$ 21.390,00 |
+|  |  | CENSE PMHA/ Campos<br>(Internação Provisória) |  | 36 | R$ 7.486,50 |  |
+|  |  | CENSE PMHA/ Campos<br>(Internação) |  | 247 | R$ 10.695,00 |  |

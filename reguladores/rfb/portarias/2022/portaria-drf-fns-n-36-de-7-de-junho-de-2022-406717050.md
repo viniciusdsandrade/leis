@@ -23,7 +23,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS - SC, usando d
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, combinado com o art. 15, inciso II do Decreto nº 3.431, de 24 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, o que ocorrer primeiro, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, bem como no recolhimento de parcelas do Programa de Recuperação Fiscal - REFIS, com efeitos a partir de 01 de julho de 2022, as pessoas jurídicas abaixo relacionadas, conforme fundamentos constantes nos Despachos Decisórios/DRF/Florianópolis anexados aos respectivos processos administrativos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTRIBUINTE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>DESPACHO DECISÓRIO</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO ADMINISTRATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVON DO BRASIL IND. DE COSMETICOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>81.097.602/0001-00</p></td>      <td rowspan="1" colspan="1"><p>024/2022</p></td>      <td rowspan="1" colspan="1"><p>17830.724208/2021-81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLUBE PLATINENSE</p></td>      <td rowspan="1" colspan="1"><p>76.968.692/0001-28</p></td>      <td rowspan="1" colspan="1"><p>025/2022</p></td>      <td rowspan="1" colspan="1"><p>17830.731436/2021-15</p></td>     </tr>    </tbody>   </table>
+| CONTRIBUINTE | CNPJ | DESPACHO DECISÓRIO | PROCESSO ADMINISTRATIVO |
+| --- | --- | --- | --- |
+| DIVON DO BRASIL IND. DE COSMETICOS LTDA | 81.097.602/0001-00 | 024/2022 | 17830.724208/2021-81 |
+| CLUBE PLATINENSE | 76.968.692/0001-28 | 025/2022 | 17830.731436/2021-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

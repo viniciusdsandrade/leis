@@ -33,7 +33,17 @@ C O N V Ê N I O
 
 “11.4. Tipo de Cliente
 
-<table><tbody><tr><td> <p>Tipo de Cliente</p> </td> <td> <p>Código</p> </td> </tr><tr><td> <p>Comercial</p> </td> <td> <p>01</p> </td> </tr><tr><td> <p>Industrial</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>Residencial/Pessoa Física</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>Produtor Rural</p> </td> <td> <p>04</p> </td> </tr><tr><td> <p>Órgão da administração pública estadual direta e suas fundações e autarquias, quando mantidas pelo poder público estadual e regidas por normas de direito público, nos termos do Convênio ICMS 107/95</p> </td> <td> <p>05</p> </td> </tr><tr><td> <p>Prestador de serviço de telecomunicação responsável pelo recolhimento do imposto incidente sobre a cessão dos meios de rede do prestador do serviço ao usuário final, nos termos do Convênio ICMS 17/13</p> </td> <td> <p>06</p> </td> </tr><tr><td> <p>Missões Diplomáticas, Repartições Consulares e Organismos Internacionais, nos termos do Convênio ICMS 158/94</p> </td> <td> <p>07</p> </td> </tr><tr><td> <p>Igrejas e Templos de qualquer natureza</p> </td> <td> <p>08</p> </td> </tr><tr><td> <p>Outros não especificados anteriormente</p> </td> <td> <p>99</p> </td> </tr></tbody></table>
+| Tipo de Cliente | Código |
+| --- | --- |
+| Comercial | 01 |
+| Industrial | 02 |
+| Residencial/Pessoa Física | 03 |
+| Produtor Rural | 04 |
+| Órgão da administração pública estadual direta e suas fundações e autarquias, quando mantidas pelo poder público estadual e regidas por normas de direito público, nos termos do Convênio ICMS 107/95 | 05 |
+| Prestador de serviço de telecomunicação responsável pelo recolhimento do imposto incidente sobre a cessão dos meios de rede do prestador do serviço ao usuário final, nos termos do Convênio ICMS 17/13 | 06 |
+| Missões Diplomáticas, Repartições Consulares e Organismos Internacionais, nos termos do Convênio ICMS 158/94 | 07 |
+| Igrejas e Templos de qualquer natureza | 08 |
+| Outros não especificados anteriormente | 99 |
 
 ”.
 

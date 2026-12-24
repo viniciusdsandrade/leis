@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/869/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/869/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "869"
-sha256_texto: "9be931d9663fdabbcd5ce4cd071e3fb775390dbcb9dc407f6b049635f1ffd3ba"
+sha256_texto: "ca3b0d636dc46cb970b92e9d09c5e98c906277f5c68eb02ea00704b72ed764a7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 12, de 5 de fevereiro de 1991
@@ -27,7 +27,11 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 29 a 31 de janeiro de 1991 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>29/01/91</p>    </td>    <td>    <p>120,8504</p>    </td>   </tr>   <tr>    <td>    <p>30/01/91</p>    </td>    <td>    <p>121,8919</p>    </td>   </tr>   <tr>    <td>    <p>31/01/91</p>    </td>    <td>    <p>123,9844</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 29/01/91 | 120,8504 |
+| 30/01/91 | 121,8919 |
+| 31/01/91 | 123,9844 |
 
 SANDRO MARTINS SILVA
 

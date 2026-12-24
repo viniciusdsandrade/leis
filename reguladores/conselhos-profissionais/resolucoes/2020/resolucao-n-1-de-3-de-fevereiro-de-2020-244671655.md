@@ -53,7 +53,13 @@ III - AUXÍLIO DE REPRESENTAÇÃO: é a indenização para cobertura de despesas
 
 § Único - O pagamento do auxílio de representação ficará vinculado a apresentação de ata ou de relatório de participação, detalhando todas as atividades desenvolvidas e não poderá ser destinado a pessoas que possuem vínculo empregatício com os conselhos de medicina.
 
-<table><tr></tr><tr><td><p>ITENS</p></td><td><p>DIÁRIA</p></td><td><p>VALOR</p></td></tr><tr><td><p>I</p></td><td><p>Diárias para conselheiros efetivos e suplentes por deslocamento interestadual</p></td><td><p>R$ 800,00</p></td></tr><tr><td><p>II</p></td><td><p>Diárias para convocados</p></td><td><p>R$ 700,00</p></td></tr><tr><td><p>III</p></td><td><p>Diárias para funcionários</p></td><td><p>R$ 500,00</p></td></tr><tr><td><p>IV</p></td><td><p>Verba Indenizatória (jeton)</p></td><td><p>R$ 500,00</p></td></tr><tr><td><p>V</p></td><td><p>Verba Indenizatória de Representação</p></td><td><p>R$ 300,00</p></td></tr></table>
+| ITENS | DIÁRIA | VALOR |
+| --- | --- | --- |
+| I | Diárias para conselheiros efetivos e suplentes por deslocamento interestadual | R$ 800,00 |
+| II | Diárias para convocados | R$ 700,00 |
+| III | Diárias para funcionários | R$ 500,00 |
+| IV | Verba Indenizatória (jeton) | R$ 500,00 |
+| V | Verba Indenizatória de Representação | R$ 300,00 |
 
 **Art. 2º** Os conselheiros regionais, funcionários e demais convidados, quando em viagem estadual ou interestadual, farão jus à percepção de diária nos valores demonstrados abaixo:
 
@@ -137,23 +143,55 @@ Tesoureiro
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ATO DE CONCESSÃO INDIVIDUALIZADO</p></td></tr><tr><td><p>N° _________/2020</p></td></tr><tr><td><p>PROJETO:</p></td><td></td></tr><tr><td><p>SOLICITANTE:</p></td><td></td></tr><tr><td><p>AUTORIZADOR:</p></td><td></td></tr><tr><td><p>PARTICIPANTE:</p></td><td></td></tr><tr><td></td></tr><tr><td><p>OBJETIVO DA VIAGEM:</p></td><td></td></tr><tr><td><p>TRECHO:</p><p>__________________________ _____ ____________</p></td></tr><tr><td><p>LOCAL:</p><p>_____________________________ _____ _________</p></td></tr><tr><td><p>PROVIDENCIAR:</p><p>( ) Diária Nacional (período: ____/____/_______ a ____/____/_______ )</p><p>( ) Jeton</p><p>( ) Passagem Aérea</p></td></tr><tr><td><p>OBSERVAÇÃO DA SOLICITAÇÃO</p></td></tr><tr><td><p>São Luís-MA, ____/____/_______</p><p>_____________________________ _____ _________</p><p>FUNCIONÁRIO</p></td></tr><tr><td><p>_____________________________ _____</p><p>FRANCISCO AMAZONAS DE ASSIS MELLO</p><p>Diretor Tesoureiro</p></td><td><p>_____________________________ _____</p><p>ABDON JOSE MURAD NETO</p><p>Diretor Presidente</p></td></tr></table>
+| ATO DE CONCESSÃO INDIVIDUALIZADO |  |
+| --- | --- |
+| N° \_\_\_\_\_\_\_\_\_/2020 |  |
+| PROJETO: |  |
+| SOLICITANTE: |  |
+| AUTORIZADOR: |  |
+| PARTICIPANTE: |  |
+| OBJETIVO DA VIAGEM: |  |
+| TRECHO:<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_ |  |
+| LOCAL:<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_ \_\_\_\_\_\_\_\_\_ |  |
+| PROVIDENCIAR:<br>( ) Diária Nacional (período: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_ a \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_ )<br>( ) Jeton<br>( ) Passagem Aérea |  |
+| OBSERVAÇÃO DA SOLICITAÇÃO |  |
+| São Luís-MA, \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_ \_\_\_\_\_\_\_\_\_<br>FUNCIONÁRIO |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_<br>FRANCISCO AMAZONAS DE ASSIS MELLO<br>Diretor Tesoureiro | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_<br>ABDON JOSE MURAD NETO<br>Diretor Presidente |
 
-<table><tr></tr><tr><td><p>RECIBO DE DIÁRIA/JETON/AUXÍLIO DE REPRESENTAÇÃO</p></td></tr><tr><td><p>Nome:</p></td><td><p>Processo nº:</p></td></tr><tr><td><p>Cargo/Função:</p></td><td><p>CPF:</p></td></tr><tr><td></td></tr><tr><td><p>Evento(s):</p></td></tr><tr><td></td></tr><tr><td><p>Observação:</p></td></tr><tr><td></td></tr><tr><td><p>Roteiro Viagem:</p></td><td><p>Período:</p></td></tr><tr><td></td><td><p>___/___/_____ a ___/___/_____ - Nº de dias:</p></td></tr><tr><td></td></tr><tr><td><p>DESCRIÇÃO DA DESPESA:</p></td></tr><tr><td><p>Valor Unitário:</p></td><td><p>Quantidade:</p></td><td><p>Total em R$:</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td></tr><tr><td></td></tr><tr><td><p>Descrição Despesa:</p></td><td><p>Valor Unitário:</p></td><td><p>Quantidade:</p></td><td><p>Total em R$:</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td></tr><tr><td><p>Pagamento:</p></td><td><p>________________________________</p><p>ABDON JOSE MURAD NETO</p><p>Diretor Presidente</p></td></tr><tr><td></td><td><p>________________________________</p><p>FRANCISCO AMAZONAS DE ASSIS MELLO</p><p>Diretor Tesoureiro</p></td></tr><tr><td></td></tr><tr><td><p>Recebi a importância acima, e declaro que a utilizei para os fins descritos</p></td><td><p>_________________________________</p><p>Conselheiro/convidado</p></td></tr><tr><td></td></tr></table>
+| RECIBO DE DIÁRIA/JETON/AUXÍLIO DE REPRESENTAÇÃO |  |  |  |
+| --- | --- | --- | --- |
+| Nome: | Processo nº: |  |  |
+| Cargo/Função: | CPF: |  |  |
+| Evento(s): |  |  |  |
+| Observação: |  |  |  |
+| Roteiro Viagem: | Período: |  |  |
+|  | \_\_\_/\_\_\_/\_\_\_\_\_ a \_\_\_/\_\_\_/\_\_\_\_\_ - Nº de dias: |  |  |
+| DESCRIÇÃO DA DESPESA: |  |  |  |
+| Valor Unitário: | Quantidade: | Total em R$: |  |
+| TOTAL |  |  |  |
+| Descrição Despesa: | Valor Unitário: | Quantidade: | Total em R$: |
+| Pagamento: | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>ABDON JOSE MURAD NETO<br>Diretor Presidente |  |  |
+|  | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>FRANCISCO AMAZONAS DE ASSIS MELLO<br>Diretor Tesoureiro |  |  |
+| Recebi a importância acima, e declaro que a utilizei para os fins descritos | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Conselheiro/convidado |  |  |
 
 1\. Identificação do Passageiro
 
-<table><tr></tr><tr><td><p>Nome:</p></td></tr></table>
+Nome:
 
 2\. Objetivo da viagem
 
-<table><tr></tr><tr><td><p>Descrição :</p></td></tr><tr><td></td></tr><tr><td><p>Trecho:</p></td></tr><tr><td><p>Data de saída: ___/___/_____</p></td><td><p>Data de retorno : ___/___/_____</p></td></tr></table>
+| Descrição : |  |
+| --- | --- |
+| Trecho: |  |
+| Data de saída: \_\_\_/\_\_\_/\_\_\_\_\_ | Data de retorno : \_\_\_/\_\_\_/\_\_\_\_\_ |
 
 3\. Descrição das atividades envolvidas
 
-<table><tr></tr><tr><td><p>Atividades:</p></td></tr><tr><td></td></tr><tr><td></td></tr></table>
+Atividades:
 
-<table><tr></tr><tr><td><p>_________________________</p><p>Cidade/Estado</p></td><td><p>_________________________</p><p>Data</p></td></tr><tr><td><p>______________________________________________</p><p>Assinatura do passageiro</p></td></tr></table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Cidade/Estado | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Data |
+| --- | --- |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do passageiro |  |
 
 Observações:
 

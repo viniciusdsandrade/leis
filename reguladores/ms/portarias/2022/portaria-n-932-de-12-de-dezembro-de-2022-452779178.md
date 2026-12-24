@@ -39,7 +39,13 @@ CORAÇÃO: 24.11
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 15 ES 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcus Gustavo Tito, cirurgião cardiovascular, CRM 18971 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Tiago Bernardo Nery, cirurgião geral e cardiovascular, CRM 19154 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Vinicius Eduardo Araújo Costa, cirurgião cardiovascular, CRM 19108 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 15 ES 03
+
+VII - membro: Marcus Gustavo Tito, cirurgião cardiovascular, CRM 18971 - ES;
+
+VIII - membro: Tiago Bernardo Nery, cirurgião geral e cardiovascular, CRM 19154 - ES;
+
+IX - membro: Vinicius Eduardo Araújo Costa, cirurgião cardiovascular, CRM 19108 - ES.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -39,6 +39,26 @@ QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MI
 
 ...........................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE GOVERNANÇA INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão de Riscos e Avaliação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento e Indicadores</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">(...)</td></tr>
+<tr><td>DEPARTAMENTO DE GOVERNANÇA INSTITUCIONAL</td><td>1</td><td>Diretor</td><td>DAS 101.5</td></tr>
+<tr><td colspan="4">(...)</td></tr>
+<tr><td>Coordenação-Geral de Gestão de Riscos e Avaliação</td><td>1</td><td>Coordenador-Geral</td><td>FCPE 101.4</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>DAS 102.1</td></tr>
+<tr><td>Coordenação</td><td>2</td><td>Coordenador</td><td>FCPE 101.3</td></tr>
+<tr><td></td><td>1</td><td>Assistente</td><td>DAS 102.2</td></tr>
+<tr><td></td><td>1</td><td>Assistente</td><td>FCPE 102.2</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>DAS 102.1</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>FCPE 102.1</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>Coordenação-Geral de Planejamento e Indicadores</td><td>1</td><td>Coordenador-Geral</td><td>FCPE 101.4</td></tr>
+<tr><td></td><td>1</td><td>Assistente</td><td>FCPE 102.2</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>DAS 101.3</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>FCPE 101.3</td></tr>
+<tr><td></td><td>2</td><td>Assistente</td><td>DAS 102.2</td></tr>
+<tr><td></td><td>2</td><td>Assistente Técnico</td><td>FCPE 102.1</td></tr>
+<tr><td colspan="4">(...)</td></tr>
+</table>
 
 ...................................................................................................(NR)".

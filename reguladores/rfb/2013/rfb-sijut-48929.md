@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48929/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48929/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48929"
-sha256_texto: "c811b268fa2bfd31f5f279c084155370ed152571c574b3f129333aef9be3e4bd"
+sha256_texto: "8426bc9c3e6809444514d6747c563992232ec51bf68306132589ddb43da5574d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 424, de 27 de dezembro de 2013
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>LEONARDO BIASO DE    BRITO MELLO</p>    </td>    <td>    <p>115.393.827-88</p>    </td>    <td>    <p>10074.723684/2013-34</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEONARDO BIASO DE BRITO MELLO | 115.393.827-88 | 10074.723684/2013-34 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

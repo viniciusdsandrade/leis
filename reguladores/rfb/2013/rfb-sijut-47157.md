@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47157/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47157/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47157"
-sha256_texto: "926fc687e4ddbc6126ca2a0b729051e16ff7da23c3c666b099cf60ddf59121c7"
+sha256_texto: "aa6d7f687afbb414772b5626021145c2ef58ca5d1548338880189530764d03ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 15, de 18 de outubro de 2013
@@ -25,7 +25,9 @@ O Inspetor Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortalez
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>WALDEMBERG DE SOUZA </p>    </td>    <td>    <p>633.496.553-00 </p>    </td>    <td>    <p>11131.721269/2013-87 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| WALDEMBERG DE SOUZA | 633.496.553-00 | 11131.721269/2013-87 |
 
 **Art. 4º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

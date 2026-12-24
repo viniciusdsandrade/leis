@@ -23,14 +23,26 @@ Homologar o Resultado do Processo Seletivo Simplificado destinado à Contrataç�
 
 ÁREA DE ESTUDO/DISCIPLINA: Estradas - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0011</p></td>      <td rowspan="1" colspan="1"><p>Karina Zanetti Bragança</p></td>      <td rowspan="1" colspan="1"><p>71,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008</p></td>      <td rowspan="1" colspan="1"><p>Hugo Delboni Fardin</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Jair de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>58,50</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0011 | Karina Zanetti Bragança | 71,60 | 1º |
+| 0008 | Hugo Delboni Fardin | 70,00 | 2º |
+| 0002 | Ricardo Jair de Oliveira | 58,50 | 3º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Fotogrametria/Sensoriamento Remoto/Geodésia - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001</p></td>      <td rowspan="1" colspan="1"><p>Manuel Eduardo Miller</p></td>      <td rowspan="1" colspan="1"><p>79,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0004</p></td>      <td rowspan="1" colspan="1"><p>Cirla Busato</p></td>      <td rowspan="1" colspan="1"><p>72,50</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0015</p></td>      <td rowspan="1" colspan="1"><p>Jeses da Cruz Pereira</p></td>      <td rowspan="1" colspan="1"><p>42,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0001 | Manuel Eduardo Miller | 79,20 | 1º |
+| 0004 | Cirla Busato | 72,50 | 2º |
+| 0015 | Jeses da Cruz Pereira | 42,40 | 3º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Letras-Inglês - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0014</p></td>      <td rowspan="1" colspan="1"><p>Thais Dóroti Figueiró</p></td>      <td rowspan="1" colspan="1"><p>85,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0012</p></td>      <td rowspan="1" colspan="1"><p>Débora Bylaardt Meira</p></td>      <td rowspan="1" colspan="1"><p>58,50</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007</p></td>      <td rowspan="1" colspan="1"><p>Patrícia Fraga de Freitas Coutinho</p></td>      <td rowspan="1" colspan="1"><p>43,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0014 | Thais Dóroti Figueiró | 85,60 | 1º |
+| 0012 | Débora Bylaardt Meira | 58,50 | 2º |
+| 0007 | Patrícia Fraga de Freitas Coutinho | 43,20 | 3º |
 
 HUDSON LUIZ COGO

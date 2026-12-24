@@ -43,4 +43,6 @@ MAÍRA BATISTA BOTELHO
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/TO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 024/2022</p></td>      <td rowspan="1" colspan="1"><p>APARECIDA DE GOIÂNIA/GO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE IMUNOLOGIA DE TRANSPLANTES DE GOIÁS - HLAGYN, CNES 3781453</p></td>      <td rowspan="1" colspan="1"><p>2.520</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/TO | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 024/2022 | APARECIDA DE GOIÂNIA/GO | MUNICIPAL | LABORATÓRIO DE IMUNOLOGIA DE TRANSPLANTES DE GOIÁS - HLAGYN, CNES 3781453 | 2.520 |

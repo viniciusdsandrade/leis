@@ -287,4 +287,35 @@ c) Fundamento legal quanto à Residência citando: Dependente titular - ITEM V d
 
 MARCOS ORLANDO MENEZES FERREIRA
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ANEXO I</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Classificação</p> 			</td> 			<td> 			<p>Descrição do amparo</p> 			</td> 			<td> 			<p>Validade com CRNM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Asilado</p> 			</td> 			<td> 			<p>Art. 27 da Lei nº 13.445, de 2017</p> 			</td> 			<td> 			<p>Até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Apátrida</p> 			</td> 			<td> 			<p>Art. 26 da Lei nº 13.445, de 2017</p> 			</td> 			<td> 			<p>Até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Refugiado (Lei nº 9474, de 1997)</p> 			</td> 			<td> 			<p>Lei 9.474/97 ou Art. 30, II letra E Lei 13.445/17</p> 			</td> 			<td> 			<p>Até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Solicitante de Asilo</p> 			</td> 			<td> 			<p>Art. 116 do Decreto 9.199/17</p> 			</td> 			<td> 			<p>Até 01 ano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Solicitante de reconhecimento da Condição de Apátrida</p> 			</td> 			<td> 			<p>Art. 96, § 4º Decreto 9199/17</p> 			</td> 			<td> 			<p>Até 01 ano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Solicitante de Refugio</p> 			</td> 			<td> 			<p>Art. 21, §1º Lei 9474/97</p> 			</td> 			<td> 			<p>Até 01 ano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acolhida Humanitária</p> 			</td> 			<td> 			<p>Portaria Interministerial nº 10 /18 ou Art. 30, I letra c Lei 13.445/17</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Reunião Familiar</p> 			</td> 			<td> 			<p>Art. 30 e 37 Lei 13.445/18 e art. 153 Decreto 9199/17</p> 			</td> 			<td> 			<p>Até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Visto Trabalho (Residência Previa - RN 02/17 CNIG)</p> 			</td> 			<td> 			<p>RN 02/17 CNIG</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Visto Trabalho (RN 02/17 CNIG)</p> 			</td> 			<td> 			<p>RN 02/17 CNIG</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Atleta Profissional (Residência Previa - RN 21/17 CNIG)</p> 			</td> 			<td> 			<p>RN 21/17 CNIG</p> 			</td> 			<td> 			<p>Até 05 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Atleta Profissional (RN 21/17 CNIG)</p> 			</td> 			<td> 			<p>RN 21/17 CNIG</p> 			</td> 			<td> 			<p>Até 05 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pesquisa ou Ensino (Residência Prévia - RN 24/18 CNIg)</p> 			</td> 			<td> 			<p>RN 24/18 CNIG</p> 			</td> 			<td> 			<p>Até 02 ou até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pesquisa ou Ensino (RN 24/18 CNIg)</p> 			</td> 			<td> 			<p>RN 24/18 CNIG</p> 			</td> 			<td> 			<p>Até 02 ou até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estudante</p> 			</td> 			<td> 			<p>Portaria Interministerial nº 07/18</p> 			</td> 			<td> 			<p>Até 01 ano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fronteiriço</p> 			</td> 			<td> 			<p>Art. 23 da Lei 13.445/17 C/C Art. 90 do Decreto 9.199/17</p> 			</td> 			<td> 			<p>Até 05 anos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Fronteiriço - UruguaiDec. 5105/04</p> 			</td> 			<td> 			<p>Até 05 anos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Fronteiriço - Bolívia Dec. 6737/09</p> 			</td> 			<td> 			<p>Até 05 anos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Fronteiriço - Argentina Dec. 8636/16</p> 			</td> 			<td> 			<p>Até 05 anos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Portaria MJ 1512/14</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acordos</p> 			</td> 			<td> 			<p>MERCOSUL</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Argentina - Dec. 6736/09</p> 			</td> 			<td> 			<p>Até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Uruguai - Dec. 9089/17</p> 			</td> 			<td> 			<p>Até 09 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Férias Trabalho</p> 			</td> 			<td> 			<p>Nova Zelândia - Dec. 7252/10 - Férias Trabalho</p> 			</td> 			<td> 			<p>Até 01 ano</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>França - Dec. 9.342/18- Férias Trabalho</p> 			</td> 			<td> 			<p>Até 01 ano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Política Migratória Nacional</p> 			</td> 			<td> 			<p>Portaria Interministerial nº 09/18</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tratado de Amizade Portugal</p> 			</td> 			<td> 			<p>Decreto nº 3927/01</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Dependentes de Diplomáticos ou Oficias</p> 			</td> 			<td> 			<p>Art. 17 da Lei nº 13.445, de 2017</p> 			</td> 			<td> 			<p>Até 02 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Dependentes de Mais Médicos</p> 			</td> 			<td> 			<p>VITEM Lei 12871/13</p> 			</td> 			<td> 			<p>Até 03 anos</p> 			</td> 		</tr> 	</tbody> </table>
+| ANEXO I |  |  |
+| --- | --- | --- |
+| Classificação | Descrição do amparo | Validade com CRNM |
+| Asilado | Art. 27 da Lei nº 13.445, de 2017 | Até 09 anos |
+| Apátrida | Art. 26 da Lei nº 13.445, de 2017 | Até 09 anos |
+| Refugiado (Lei nº 9474, de 1997) | Lei 9.474/97 ou Art. 30, II letra E Lei 13.445/17 | Até 09 anos |
+| Solicitante de Asilo | Art. 116 do Decreto 9.199/17 | Até 01 ano |
+| Solicitante de reconhecimento da Condição de Apátrida | Art. 96, § 4º Decreto 9199/17 | Até 01 ano |
+| Solicitante de Refugio | Art. 21, §1º Lei 9474/97 | Até 01 ano |
+| Acolhida Humanitária | Portaria Interministerial nº 10 /18 ou Art. 30, I letra c Lei 13.445/17 | Até 02 anos |
+| Reunião Familiar | Art. 30 e 37 Lei 13.445/18 e art. 153 Decreto 9199/17 | Até 09 anos |
+| Visto Trabalho (Residência Previa - RN 02/17 CNIG) | RN 02/17 CNIG | Até 02 anos |
+| Visto Trabalho (RN 02/17 CNIG) | RN 02/17 CNIG | Até 02 anos |
+| Atleta Profissional (Residência Previa - RN 21/17 CNIG) | RN 21/17 CNIG | Até 05 anos |
+| Atleta Profissional (RN 21/17 CNIG) | RN 21/17 CNIG | Até 05 anos |
+| Pesquisa ou Ensino (Residência Prévia - RN 24/18 CNIg) | RN 24/18 CNIG | Até 02 ou até 09 anos |
+| Pesquisa ou Ensino (RN 24/18 CNIg) | RN 24/18 CNIG | Até 02 ou até 09 anos |
+| Estudante | Portaria Interministerial nº 07/18 | Até 01 ano |
+| Fronteiriço | Art. 23 da Lei 13.445/17 C/C Art. 90 do Decreto 9.199/17 | Até 05 anos |
+|  | Fronteiriço - UruguaiDec. 5105/04 | Até 05 anos |
+|  | Fronteiriço - Bolívia Dec. 6737/09 | Até 05 anos |
+|  | Fronteiriço - Argentina Dec. 8636/16 | Até 05 anos |
+|  | Portaria MJ 1512/14 | Até 02 anos |
+| Acordos | MERCOSUL | Até 02 anos |
+|  | Argentina - Dec. 6736/09 | Até 09 anos |
+|  | Uruguai - Dec. 9089/17 | Até 09 anos |
+| Férias Trabalho | Nova Zelândia - Dec. 7252/10 - Férias Trabalho | Até 01 ano |
+|  | França - Dec. 9.342/18- Férias Trabalho | Até 01 ano |
+| Política Migratória Nacional | Portaria Interministerial nº 09/18 | Até 02 anos |
+| Tratado de Amizade Portugal | Decreto nº 3927/01 | - |
+| Dependentes de Diplomáticos ou Oficias | Art. 17 da Lei nº 13.445, de 2017 | Até 02 anos |
+| Dependentes de Mais Médicos | VITEM Lei 12871/13 | Até 03 anos |

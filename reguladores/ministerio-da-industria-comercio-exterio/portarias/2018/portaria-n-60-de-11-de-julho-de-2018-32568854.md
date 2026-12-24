@@ -23,7 +23,10 @@ A SECRETÁRIA DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, substituta, no us
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa D`AGOSTINI TECNOLOGIA LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 23.312.235/0001-14, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho para medição e registro de velocidade de veículos automotores em vias públicas, por meio de sensores baseado em técnicas digitais</p></td><td><p>DGT-INT-01FX; DGT-INT-02FX; DGT-INT-03FX ;DGT-INT-04FX; DGT-INT-05FX; DGT-INT-06FX</p></td></tr><tr><td><p>PAINEL A DIODO EMISSOR DE LUZ (LED) INDICADOR DE VELOCIDADE DE VEÍCULOS AUTOMOTORES</p></td><td><p>PI-1;PI-2</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho para medição e registro de velocidade de veículos automotores em vias públicas, por meio de sensores baseado em técnicas digitais | DGT-INT-01FX; DGT-INT-02FX; DGT-INT-03FX ;DGT-INT-04FX; DGT-INT-05FX; DGT-INT-06FX |
+| PAINEL A DIODO EMISSOR DE LUZ (LED) INDICADOR DE VELOCIDADE DE VEÍCULOS AUTOMOTORES | PI-1;PI-2 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

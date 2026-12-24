@@ -37,4 +37,6 @@ SILVANI ALVES PEREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Proponente</p> 			</td> 			<td> 			<p>Protocolo</p> 			</td> 			<td> 			<p>Objeto</p> 			</td> 			<td> 			<p>Agente Financeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Prefeitura Municipal de Aparecida do Taboado/MS</p> 			</td> 			<td> 			<p>187.2.2208/2017</p> 			</td> 			<td> 			<p>Obras de Qualificação Viária no Município de Aparecida do Taboado/MS</p> 			</td> 			<td> 			<p>Caixa Econômica Federal - Caixa</p> 			</td> 		</tr> 	</tbody> </table>
+| Proponente | Protocolo | Objeto | Agente Financeiro |
+| --- | --- | --- | --- |
+| Prefeitura Municipal de Aparecida do Taboado/MS | 187.2.2208/2017 | Obras de Qualificação Viária no Município de Aparecida do Taboado/MS | Caixa Econômica Federal - Caixa |

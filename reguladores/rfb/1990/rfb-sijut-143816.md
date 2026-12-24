@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143816
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143816/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143816"
-sha256_texto: "bd6ed997d1a88ae2cd065f90cf5ad7ae6d9a4e8c7025391ca29621c802b1137e"
+sha256_texto: "70ec72c8054c4ee6e548a5c537c92401e344902b073539ec3efa9acd23391861"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 55, de 9 de março de 1990
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 06 a 12 de março de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>06.03.90</p>    </td>    <td>    <p>31,8269</p>    </td>   </tr>   <tr>    <td>    <p>07.03.90</p>    </td>    <td>    <p>32,6279</p>    </td>   </tr>   <tr>    <td>    <p>08.03.90</p>    </td>    <td>    <p>33,4491</p>    </td>   </tr>   <tr>    <td>    <p>09.03.90</p>    </td>    <td>    <p>34,3109</p>    </td>   </tr>   <tr>    <td>    <p>10.03.90</p>    </td>    <td>    <p>35,1950</p>    </td>   </tr>   <tr>    <td>    <p>11.03.90</p>    </td>    <td>    <p>35,1950</p>    </td>   </tr>   <tr>    <td>    <p>12.03.90</p>    </td>    <td>    <p>35,1950</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 06.03.90 | 31,8269 |
+| 07.03.90 | 32,6279 |
+| 08.03.90 | 33,4491 |
+| 09.03.90 | 34,3109 |
+| 10.03.90 | 35,1950 |
+| 11.03.90 | 35,1950 |
+| 12.03.90 | 35,1950 |
 
 SILVIO SÉRGIO NOGUERES LIMA
 

@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** Fica incluído no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, o item 59, no campo referente ao Estado de Goiás, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59.</p></td>      <td rowspan="1" colspan="1"><p>AEROTEX AVIAÇÃO AGRÍCOLA LTDA</p><p>CNPJ: 02.916.813/0001-51</p><p>I.E: 10.379.743-2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>59.</td><td>AEROTEX AVIAÇÃO AGRÍCOLA LTDA<br>CNPJ: 02.916.813/0001-51<br>I.E: 10.379.743-2</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

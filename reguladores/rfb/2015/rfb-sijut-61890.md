@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61890/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61890/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61890"
-sha256_texto: "2f6ab45af397bd50ff989bcf1761f9e129f5617e15184e64e84adff7b01a9310"
+sha256_texto: "24525756e424cf9576da292e9d7a4d851aa0a9b44b9facb3941e3b89f8d0f30d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 4, de 10 de março de 2015
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			do CNPJ   			</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.308.812/0001-40</p>  		</td>  		<td>  			<p>Antonio  			Rubens de Araújo Almeida &amp; Cia Ltda - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.337.208/0001-05</p>  		</td>  		<td>  			<p>Canavieira  			Comércio Derivado de Cana Ltda - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.616.099/0001-00</p>  		</td>  		<td>  			<p>Renovadora  			de Pneus Socorro Ltda - ME</p>  		</td>  	</tr>  </table>
+| Número do CNPJ | Nome |
+| --- | --- |
+| 13.308.812/0001-40 | Antonio Rubens de Araújo Almeida &amp; Cia Ltda - ME |
+| 14.337.208/0001-05 | Canavieira Comércio Derivado de Cana Ltda - ME |
+| 13.616.099/0001-00 | Renovadora de Pneus Socorro Ltda - ME |

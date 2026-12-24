@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60628/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60628/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60628"
-sha256_texto: "d46c5075cd88a753e941a9ce31d24485a9d984310050a1df65e9eb189960bdbc"
+sha256_texto: "40926f7112c77653993b5c5f79f62fdfeed581a34df816b09f80107c884aafd0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 10, de 29 de janeiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Empresa  				- Nome Empresarial</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>07.903.994/0001-03</p>  			</td>  			<td>  				<p>ECOLINER  				LOGISTICA - INDUSTRIA DE EMBALAGENS LTDA</p>  			</td>  		</tr>  	</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 07.903.994/0001-03 | ECOLINER LOGISTICA - INDUSTRIA DE EMBALAGENS LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

@@ -49,8 +49,24 @@ Presidente do Conselho
 
 ESTRUTURA DOS CARGOS EM COMISSÃO (LIVRE PROVIMENTO)
 
-<table><tr></tr><tr><td><p>Órgão Superior</p></td><td><p>Cargo</p></td><td><p>Quantidade</p></td><td><p>Remuneração</p></td></tr><tr><td><p>Presidência</p></td><td><p>Procurador-Chefe</p></td><td><p>1</p></td><td><p>R$ 21.556,86</p></td></tr><tr><td><p>Vice-Presidência / Plenário</p></td><td><p>Gerente de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>R$ 13.948,56</p></td></tr><tr><td></td><td><p>Gerente de Comunicação</p></td><td><p>1</p></td><td></td></tr><tr><td></td><td><p>Assessor Jurídico-Financeiro</p></td><td><p>1</p></td><td></td></tr><tr><td><p>Diretoria (Secretaria, Tesouraria e Fiscalização)</p></td><td><p>Coordenador de Sistemas</p></td><td><p>1</p></td><td><p>R$ 9.412,16</p></td></tr><tr><td><p>Vice-Presidência</p></td><td><p>Assessor de Diretoria</p></td><td><p>1</p></td><td><p>R$ 5.239,88</p></td></tr><tr><td><p>TOTAL</p></td><td><p>6</p></td><td><p>-</p></td></tr></table>
+| Órgão Superior | Cargo | Quantidade | Remuneração |
+| --- | --- | --- | --- |
+| Presidência | Procurador-Chefe | 1 | R$ 21.556,86 |
+| Vice-Presidência / Plenário | Gerente de Tecnologia da Informação | 1 | R$ 13.948,56 |
+|  | Gerente de Comunicação | 1 |  |
+|  | Assessor Jurídico-Financeiro | 1 |  |
+| Diretoria (Secretaria, Tesouraria e Fiscalização) | Coordenador de Sistemas | 1 | R$ 9.412,16 |
+| Vice-Presidência | Assessor de Diretoria | 1 | R$ 5.239,88 |
+| TOTAL | 6 | - |  |
 
 ESTRUTURA DOS CARGOS EM COMISSÃO (PROVIMENTO EFETIVO)
 
-<table><tr></tr><tr><td><p>Órgão Superior</p></td><td><p>Cargo</p></td><td><p>Quantidade</p></td><td><p>Remuneração</p></td></tr><tr><td><p>Presidência</p></td><td><p>Controlador</p></td><td><p>1</p></td><td><p>R$ 9.412,16</p></td></tr><tr><td><p>Diretoria (Secretaria, Tesouraria e Fiscalização)</p></td><td><p>Contador</p></td><td><p>1</p></td><td><p>R$ 9.412,16</p></td></tr><tr><td></td><td><p>Coordenador de Atendimento</p></td><td><p>1</p></td><td></td></tr><tr><td></td><td><p>Coordenador de Crédito/Cobrança</p></td><td><p>1</p></td><td></td></tr><tr><td></td><td><p>Coordenador de Fiscalização</p></td><td><p>2</p></td><td></td></tr><tr><td></td><td><p>Coordenador de Gestão de Pessoas</p></td><td><p>1</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>7</p></td><td><p>-</p></td></tr></table>
+| Órgão Superior | Cargo | Quantidade | Remuneração |
+| --- | --- | --- | --- |
+| Presidência | Controlador | 1 | R$ 9.412,16 |
+| Diretoria (Secretaria, Tesouraria e Fiscalização) | Contador | 1 | R$ 9.412,16 |
+|  | Coordenador de Atendimento | 1 |  |
+|  | Coordenador de Crédito/Cobrança | 1 |  |
+|  | Coordenador de Fiscalização | 2 |  |
+|  | Coordenador de Gestão de Pessoas | 1 |  |
+| TOTAL | 7 | - |  |

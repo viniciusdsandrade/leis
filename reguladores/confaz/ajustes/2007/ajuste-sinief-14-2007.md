@@ -31,13 +31,39 @@ Altera o Ajuste SINIEF 02/03 que dispõe sobre as condições, os mecanismos de 
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO</p> <p> DA MERCADORIA DESTINADA AO FOME ZERO</p> <p>DATA ______/___________/_____</p> </td> </tr></tbody></table>
+DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO
 
-<table><tbody><tr><td> <p>CERTIFICADO Nº</p> </td> <td> <p>NOTA FISCAL Nº</p> </td> </tr></tbody></table>
+DA MERCADORIA DESTINADA AO FOME ZERO
 
-<table><tbody><tr><td colspan="5"> <p>DOADOR</p> </td> </tr><tr><td colspan="5"> <p>NOME RAZÃO SOCIAL</p> </td> </tr><tr><td colspan="2"> <p>CNPJ/CPF</p> </td> <td colspan="3"> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td colspan="5"> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>BAIRRO</p> </td> <td colspan="3"> <p>MUNICÍPIO – UF</p> </td> <td> <p>CEP</p> </td> </tr><tr><td colspan="5"> <p>NOME DO RESPONSÁVEL</p> </td> </tr><tr><td colspan="3"> <p>CARGO</p> </td> <td colspan="2"> <p>FONE</p> </td> </tr><tr><td colspan="5"> <p>ASSINATURA</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+DATA \_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_
 
-<table><tbody><tr><td colspan="6"> <p>RECEBEDOR</p> </td> </tr><tr><td colspan="6"> <p>NOME RAZÃO SOCIAL</p> </td> </tr><tr><td colspan="3"> <p>CNPJ/CPF</p> </td> <td colspan="3"> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td colspan="6"> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>BAIRRO</p> </td> <td colspan="4"> <p>MUNICÍPIO – UF</p> </td> <td> <p>CEP</p> </td> </tr><tr><td colspan="6"> <p>NOME DO RESPONSÁVEL</p> </td> </tr><tr><td colspan="4"> <p>CARGO</p> </td> <td colspan="2"> <p>FONE</p> </td> </tr><tr><td colspan="6"> <p>ASSINATURA</p> </td> </tr><tr><td colspan="2"> <p>TRANSPORTADORA</p> </td> <td colspan="4"> <p>PLACA</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+| CERTIFICADO Nº | NOTA FISCAL Nº |
+| --- | --- |
+
+<table>
+<tr><td colspan="5">DOADOR</td></tr>
+<tr><td colspan="5">NOME RAZÃO SOCIAL</td></tr>
+<tr><td colspan="2">CNPJ/CPF</td><td colspan="3">INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td colspan="5">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td colspan="3">MUNICÍPIO – UF</td><td>CEP</td></tr>
+<tr><td colspan="5">NOME DO RESPONSÁVEL</td></tr>
+<tr><td colspan="3">CARGO</td><td colspan="2">FONE</td></tr>
+<tr><td colspan="5">ASSINATURA</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<table>
+<tr><td colspan="6">RECEBEDOR</td></tr>
+<tr><td colspan="6">NOME RAZÃO SOCIAL</td></tr>
+<tr><td colspan="3">CNPJ/CPF</td><td colspan="3">INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td colspan="6">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td colspan="4">MUNICÍPIO – UF</td><td>CEP</td></tr>
+<tr><td colspan="6">NOME DO RESPONSÁVEL</td></tr>
+<tr><td colspan="4">CARGO</td><td colspan="2">FONE</td></tr>
+<tr><td colspan="6">ASSINATURA</td></tr>
+<tr><td colspan="2">TRANSPORTADORA</td><td colspan="4">PLACA</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ”
 

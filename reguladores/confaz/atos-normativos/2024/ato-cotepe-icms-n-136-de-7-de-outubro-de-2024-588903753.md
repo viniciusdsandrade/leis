@@ -29,7 +29,13 @@ Art. Os itens 30 e 31 ficam acrescidos ao campo referente ao Estado do Rio de Ja
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.255.266/0001-73</p></td>      <td rowspan="1" colspan="1"><p>86.093.17-0</p></td>      <td rowspan="1" colspan="1"><p>PRIO BRAVO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.255.266/0002-54</p></td>      <td rowspan="1" colspan="1"><p>78.788.00-3</p></td>      <td rowspan="1" colspan="1"><p>PRIO BRAVO LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>30</td><td>RJ</td><td>03.255.266/0001-73</td><td>86.093.17-0</td><td>PRIO BRAVO LTDA.</td></tr>
+<tr><td>31</td><td>RJ</td><td>03.255.266/0002-54</td><td>78.788.00-3</td><td>PRIO BRAVO LTDA.</td></tr>
+</table>
 
 ".
 

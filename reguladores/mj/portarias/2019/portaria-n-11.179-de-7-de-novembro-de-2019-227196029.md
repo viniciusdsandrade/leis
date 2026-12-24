@@ -23,10 +23,74 @@ Homologar o resultado final de aprovados no XXXIV CURSO DE FORMAÇÃO PROFISSION
 
 Aprovados em situação REGULAR
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>ALAN WERVIN ARMOA MARTOS</p></td></tr><tr><td><p>2</p></td><td><p>ALESSANDER CARLOS BEDIN</p></td></tr><tr><td><p>3</p></td><td><p>ALEXANDRE FERREIRA DA SILVA</p></td></tr><tr><td><p>4</p></td><td><p>ANACLETO JOSE DE LUCENA FERREIRA</p></td></tr><tr><td><p>5</p></td><td><p>ANDERSON RENNO GOMES SEVERIANO</p></td></tr><tr><td><p>6</p></td><td><p>ANDRE RIBEIRO DE ALMEIDA</p></td></tr><tr><td><p>7</p></td><td><p>ANTONIO ANCELMO DOS SANTOS JUNIOR</p></td></tr><tr><td><p>8</p></td><td><p>BERNARDO MASTRANGELLI TABACZENSKI</p></td></tr><tr><td><p>9</p></td><td><p>BIANCA PROENCA</p></td></tr><tr><td><p>10</p></td><td><p>BRUNO SOARES CARVALHO</p></td></tr><tr><td><p>11</p></td><td><p>CONRADO BERNARDI PETERSEN</p></td></tr><tr><td><p>12</p></td><td><p>CRISTIANO COUSSIAN DA COSTA</p></td></tr><tr><td><p>13</p></td><td><p>ERIKA ARAUJO FIGUEIREDO PEDROSA</p></td></tr><tr><td><p>14</p></td><td><p>EVANDRO HERMINIO DA SILVA</p></td></tr><tr><td><p>15</p></td><td><p>FABIO IAMAGUTI TAKAHASHI</p></td></tr><tr><td><p>16</p></td><td><p>FELIPE CAMPANINI ROCHA VAZ</p></td></tr><tr><td><p>17</p></td><td><p>FELIPE RODRIGUES SEMCOVICI RAMOS</p></td></tr><tr><td><p>18</p></td><td><p>FLADMY ALVES DE SOUZA</p></td></tr><tr><td><p>19</p></td><td><p>FRANCISCO HELMER ALMEIDA SANTOS</p></td></tr><tr><td><p>20</p></td><td><p>GABRIEL VINICIUS QUEIROZ GUELFI</p></td></tr><tr><td><p>21</p></td><td><p>HUGO HENRIQUE DE MELO KLING</p></td></tr><tr><td><p>22</p></td><td><p>IGOR OLIVEIRA GAMELEIRO</p></td></tr><tr><td><p>23</p></td><td><p>IGOR SOUZA DANTAS</p></td></tr><tr><td><p>24</p></td><td><p>ISABELA DA SILVA RODRIGUES COTA</p></td></tr><tr><td><p>25</p></td><td><p>ISAQUE SECOMANDI</p></td></tr><tr><td><p>26</p></td><td><p>JAIR VIEIRA DE SOUZA</p></td></tr><tr><td><p>27</p></td><td><p>JOAO ESPINOLA DA SILVA</p></td></tr><tr><td><p>28</p></td><td><p>JOAO LUCAS STEPHANO MARTINS</p></td></tr><tr><td><p>29</p></td><td><p>JOAO VITOR DE SA HAUCK</p></td></tr><tr><td><p>30</p></td><td><p>KIM PONTES BRAGA</p></td></tr><tr><td><p>31</p></td><td><p>KLAUS NERY TEIXEIRA</p></td></tr><tr><td><p>32</p></td><td><p>LAIS CESAR SACRAMENTO</p></td></tr><tr><td><p>33</p></td><td><p>LEONARDO AUGUSTO MIRANDA DOS SANTOS</p></td></tr><tr><td><p>34</p></td><td><p>LEONARDO FRIEDRICH MAGRO</p></td></tr><tr><td><p>35</p></td><td><p>LEONARDO HENRIQUE DE JESUS SANTOS</p></td></tr><tr><td><p>36</p></td><td><p>LIVIA MARQUES BORGES</p></td></tr><tr><td><p>37</p></td><td><p>MARCELO DA SILVA MOREIRA</p></td></tr><tr><td><p>38</p></td><td><p>MARCUS MENDES PERUGINI</p></td></tr><tr><td><p>39</p></td><td><p>MARIA ISABEL VASCONCELOS LIMA</p></td></tr><tr><td><p>40</p></td><td><p>MAXSUEL RIBEIRO SILVA</p></td></tr><tr><td><p>41</p></td><td><p>MAYNAH DO NASCIMENTO BEZERRA</p></td></tr><tr><td><p>42</p></td><td><p>MURILO SANTOS BUENO</p></td></tr><tr><td><p>43</p></td><td><p>NELSON NOGUEIRA BUZETO</p></td></tr><tr><td><p>44</p></td><td><p>PERCIO ALMEIDA FISTAROL FILHO</p></td></tr><tr><td><p>45</p></td><td><p>RAFAEL CHIEZA FORTES GARCIA</p></td></tr><tr><td><p>46</p></td><td><p>RAFAEL DE LIZ</p></td></tr><tr><td><p>47</p></td><td><p>RAFAEL MAIA LIMA</p></td></tr><tr><td><p>48</p></td><td><p>RAFAEL NOGUEIRA SANTOS</p></td></tr><tr><td><p>49</p></td><td><p>RAFAEL ROCHA HEYMANN</p></td></tr><tr><td><p>50</p></td><td><p>RAFAELA COSTA DA FONTE</p></td></tr><tr><td><p>51</p></td><td><p>THIAGO INACIO BARROS LOPES</p></td></tr><tr><td><p>52</p></td><td><p>THIAGO LIZARDO DE MORAES</p></td></tr><tr><td><p>53</p></td><td><p>VICTOR HUGO VIEIRA</p></td></tr><tr><td><p>54</p></td><td><p>VICTOR MARCEL PEREIRA PIRES</p></td></tr><tr><td><p>55</p></td><td><p>VICTOR MATHEUS TAVARES FERNANDES</p></td></tr><tr><td><p>56</p></td><td><p>VINICIUS BUENO JUBE MACHADO</p></td></tr><tr><td><p>57</p></td><td><p>VITOR GOMES FIGUEIREDO</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | ALAN WERVIN ARMOA MARTOS |
+| 2 | ALESSANDER CARLOS BEDIN |
+| 3 | ALEXANDRE FERREIRA DA SILVA |
+| 4 | ANACLETO JOSE DE LUCENA FERREIRA |
+| 5 | ANDERSON RENNO GOMES SEVERIANO |
+| 6 | ANDRE RIBEIRO DE ALMEIDA |
+| 7 | ANTONIO ANCELMO DOS SANTOS JUNIOR |
+| 8 | BERNARDO MASTRANGELLI TABACZENSKI |
+| 9 | BIANCA PROENCA |
+| 10 | BRUNO SOARES CARVALHO |
+| 11 | CONRADO BERNARDI PETERSEN |
+| 12 | CRISTIANO COUSSIAN DA COSTA |
+| 13 | ERIKA ARAUJO FIGUEIREDO PEDROSA |
+| 14 | EVANDRO HERMINIO DA SILVA |
+| 15 | FABIO IAMAGUTI TAKAHASHI |
+| 16 | FELIPE CAMPANINI ROCHA VAZ |
+| 17 | FELIPE RODRIGUES SEMCOVICI RAMOS |
+| 18 | FLADMY ALVES DE SOUZA |
+| 19 | FRANCISCO HELMER ALMEIDA SANTOS |
+| 20 | GABRIEL VINICIUS QUEIROZ GUELFI |
+| 21 | HUGO HENRIQUE DE MELO KLING |
+| 22 | IGOR OLIVEIRA GAMELEIRO |
+| 23 | IGOR SOUZA DANTAS |
+| 24 | ISABELA DA SILVA RODRIGUES COTA |
+| 25 | ISAQUE SECOMANDI |
+| 26 | JAIR VIEIRA DE SOUZA |
+| 27 | JOAO ESPINOLA DA SILVA |
+| 28 | JOAO LUCAS STEPHANO MARTINS |
+| 29 | JOAO VITOR DE SA HAUCK |
+| 30 | KIM PONTES BRAGA |
+| 31 | KLAUS NERY TEIXEIRA |
+| 32 | LAIS CESAR SACRAMENTO |
+| 33 | LEONARDO AUGUSTO MIRANDA DOS SANTOS |
+| 34 | LEONARDO FRIEDRICH MAGRO |
+| 35 | LEONARDO HENRIQUE DE JESUS SANTOS |
+| 36 | LIVIA MARQUES BORGES |
+| 37 | MARCELO DA SILVA MOREIRA |
+| 38 | MARCUS MENDES PERUGINI |
+| 39 | MARIA ISABEL VASCONCELOS LIMA |
+| 40 | MAXSUEL RIBEIRO SILVA |
+| 41 | MAYNAH DO NASCIMENTO BEZERRA |
+| 42 | MURILO SANTOS BUENO |
+| 43 | NELSON NOGUEIRA BUZETO |
+| 44 | PERCIO ALMEIDA FISTAROL FILHO |
+| 45 | RAFAEL CHIEZA FORTES GARCIA |
+| 46 | RAFAEL DE LIZ |
+| 47 | RAFAEL MAIA LIMA |
+| 48 | RAFAEL NOGUEIRA SANTOS |
+| 49 | RAFAEL ROCHA HEYMANN |
+| 50 | RAFAELA COSTA DA FONTE |
+| 51 | THIAGO INACIO BARROS LOPES |
+| 52 | THIAGO LIZARDO DE MORAES |
+| 53 | VICTOR HUGO VIEIRA |
+| 54 | VICTOR MARCEL PEREIRA PIRES |
+| 55 | VICTOR MATHEUS TAVARES FERNANDES |
+| 56 | VINICIUS BUENO JUBE MACHADO |
+| 57 | VITOR GOMES FIGUEIREDO |
 
 Aprovados em situação SUB JUDICE
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>ALEXANDRE ASSIS CARVALHO</p></td></tr><tr><td><p>2</p></td><td><p>DENIS DERKIAN MARTINS PEREIRA</p></td></tr><tr><td><p>3</p></td><td><p>DHIEGO CARVALHO SANTOS ROCHA</p></td></tr><tr><td><p>4</p></td><td><p>PEDRO RAFAEL DA SILVA</p></td></tr><tr><td><p>5</p></td><td><p>SABRINA MACIEL GADELHA</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | ALEXANDRE ASSIS CARVALHO |
+| 2 | DENIS DERKIAN MARTINS PEREIRA |
+| 3 | DHIEGO CARVALHO SANTOS ROCHA |
+| 4 | PEDRO RAFAEL DA SILVA |
+| 5 | SABRINA MACIEL GADELHA |
 
 VANESSA GONÇALVES LEITE DE SOUZA

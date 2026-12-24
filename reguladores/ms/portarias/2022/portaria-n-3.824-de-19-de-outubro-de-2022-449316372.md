@@ -55,4 +55,9 @@ MARCELO ANTONIO CARTAXO QUEIROGA LOPES
 
 Entes habilitados a receberem recursos federais destinados à execução de obras Fundo a Fundo de ampliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>CRISTALINA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE CRISTALINA</p></td>      <td rowspan="1" colspan="1"><p>11290797000122001</p></td>      <td rowspan="1" colspan="1"><p>71100010</p></td>      <td rowspan="1" colspan="1"><p>341.852,00</p></td>      <td rowspan="1" colspan="1"><p>341.852,00</p></td>      <td rowspan="1" colspan="1"><p>10301501985817035</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>341.852,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>GO</td><td>CRISTALINA</td><td>FUNDO MUNICIPAL DE SAUDE DE CRISTALINA</td><td>11290797000122001</td><td>71100010</td><td>341.852,00</td><td>341.852,00</td><td>10301501985817035</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>341.852,00</td><td></td></tr>
+</table>

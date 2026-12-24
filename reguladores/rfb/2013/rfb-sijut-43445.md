@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43445/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43445/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43445"
-sha256_texto: "f6d40799d1bbdb25d2436e2d7e787ced3b55bd833d233ee36f43e216f21f11ff"
+sha256_texto: "f221e5c9c0a9ed09fe98776d2ba58769011ac2ebb80d017e7fe757c30067cf17"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 112, de 1º de julho de 2013
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 173.640 (cento e setenta e três mil, seiscentos e quarenta) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>10.620</p>    </td>    <td>    <p>1.770</p>    </td>    <td>    <p>Uísque    Buchanan’s aged </p>    </td>    <td>    <p>Uísque escocês, em caixa de 6 garrafas de 1000 ml,    40 GL, idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>12.000</p>    </td>    <td>    <p>1.000</p>    </td>    <td>    <p>Uísque    Johnnie Walker Double Black</p>    </td>    <td>    <p>Uísque    escocês, em caixa de 12 garrafas de 1000 ml, 40 GL, idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>11.148</p>    </td>    <td>    <p>1.858</p>    </td>    <td>    <p>Uísque    Johnnie Walker Gold Label Reserve </p>    </td>    <td>    <p>Uísque    escocês, em caixa de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>63.600</p>    </td>    <td>    <p>5.300</p>    </td>    <td>    <p>Uísque    Grand Old Parr</p>    </td>    <td>    <p>Uísque    escocês, em caixa de 12 garrafas de 1000 ml, 40 GL, idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>76.272</p>    </td>    <td>    <p>6.356</p>    </td>    <td>    <p>Uísque    White Horse Fine Old Scoth Whisky</p>    </td>    <td>    <p>Uísque    escocês, em caixa de 12 garrafas de 1000 ml, 40 GL, idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 10.620 | 1.770 | Uísque Buchanan’s aged | Uísque escocês, em caixa de 6 garrafas de 1000 ml, 40 GL, idade até 12 anos. |
+| 12.000 | 1.000 | Uísque Johnnie Walker Double Black | Uísque escocês, em caixa de 12 garrafas de 1000 ml, 40 GL, idade até 12 anos. |
+| 11.148 | 1.858 | Uísque Johnnie Walker Gold Label Reserve | Uísque escocês, em caixa de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos. |
+| 63.600 | 5.300 | Uísque Grand Old Parr | Uísque escocês, em caixa de 12 garrafas de 1000 ml, 40 GL, idade até 12 anos. |
+| 76.272 | 6.356 | Uísque White Horse Fine Old Scoth Whisky | Uísque escocês, em caixa de 12 garrafas de 1000 ml, 40 GL, idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -33,7 +33,9 @@ Considerando as informações do Sistema de Informação da Iniciativa Hospital 
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir relacionado, no Sistema de Informações Hospitalares do Sistema Único de Saúde - SIH/SUS, como Hospitais Amigos da Criança:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>CNPJ/CGC</p></td><td><p>Razão Social</p></td><td><p>Fantasia</p></td><td><p>Município</p></td><td><p>UF</p></td></tr><tr><td><p>0010561</p></td><td><p>03.568.867/0001-36</p></td><td><p>Hospital das Forças Armadas</p></td><td><p>HFA</p></td><td><p>Brasília</p></td><td><p>DF</p></td></tr></table>
+| CNES | CNPJ/CGC | Razão Social | Fantasia | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 0010561 | 03.568.867/0001-36 | Hospital das Forças Armadas | HFA | Brasília | DF |
 
 **Art. 2º** Fica autorizada a Coordenação-Geral dos Sistemas de Informação - CGSI/DRAC/SAES/MS, a excluir, do Sistema de Cadastro Nacional de Estabelecimento de Saúde - SCNES, a habilitação das unidades descriminadas no art. 1º desta Portaria, na competência posterior à sua publicação.
 

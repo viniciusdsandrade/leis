@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 Nº 203 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p><strong>DENOMINAÇÃO</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> <td> <p><strong>ENDEREÇO</strong></p> </td> </tr><tr><td> <p> </p> <p>ECF Tech AUTOMAÇÃO COMERCIAL</p> </td> <td> <p>13.523.525/0001-53</p> </td> <td> <p>R. Prof. Oséas Santos,133 – Amaralina, Salvador,Bahia (duas casas antes da Faculdade Bahiana de Direito).</p> <p>CEP: 41900-370</p> </td> </tr></tbody></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| ECF Tech AUTOMAÇÃO COMERCIAL | 13.523.525/0001-53 | R. Prof. Oséas Santos,133 – Amaralina, Salvador,Bahia (duas casas antes da Faculdade Bahiana de Direito).<br>CEP: 41900-370 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

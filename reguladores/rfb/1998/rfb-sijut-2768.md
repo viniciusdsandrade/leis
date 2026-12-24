@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2768/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2768/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2768"
-sha256_texto: "1efae02abe29b7cad17e54f71e9e99b53017003e450b16aa184d469fe534549d"
+sha256_texto: "9198b91797dc3b3e1b90db6cfe44d5be4fc43beaeefcd37d42be6e4b23ec00d0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 134, de 10 de novembro de 1998
@@ -27,6 +27,6 @@ Declara que os produtos relacionados neste Ato Declaratório, para efeito de cá
 
 ----------------------------------------------------------- CGC MARCA CÓDIGO CAPACIDADE LETRA COMERCIAL TIPI/NCM DO RECIPIENTE ----------------------------------------------------------- 00.127.444/ PANTERA 22.05.10.00 de 376 a 670 ml E 0001-92 NEGRA ----------------------------------------------------------- 00.127.444/ CATUABA 22.05.10.00 de 376 a 670 ml E 0001-92 LEÃO ----------------------------------------------------------- 20.618.708/ CHAMPEON 22.05.10.00 de 671 a 1.000 ml H 0001-18 CATUABA -----------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>              -----------------------------------------------------------                  CGC        MARCA        CÓDIGO       CAPACIDADE   LETRA                           COMERCIAL     TIPI/NCM    DO RECIPIENTE              -----------------------------------------------------------              00.127.444/   PANTERA   22.05.10.00   de 376 a 670 ml    E              0001-92        NEGRA              -----------------------------------------------------------              00.127.444/   CATUABA   22.05.10.00   de 376 a 670 ml    E              0001-92        LEÃO              -----------------------------------------------------------              20.618.708/   CHAMPEON  22.05.10.00   de 671 a 1.000 ml H              0001-18       CATUABA              -----------------------------------------------------------            </td>          </tr>        </tbody>      </table>
+----------------------------------------------------------- CGC MARCA CÓDIGO CAPACIDADE LETRA COMERCIAL TIPI/NCM DO RECIPIENTE ----------------------------------------------------------- 00.127.444/ PANTERA 22.05.10.00 de 376 a 670 ml E 0001-92 NEGRA ----------------------------------------------------------- 00.127.444/ CATUABA 22.05.10.00 de 376 a 670 ml E 0001-92 LEÃO ----------------------------------------------------------- 20.618.708/ CHAMPEON 22.05.10.00 de 671 a 1.000 ml H 0001-18 CATUABA -----------------------------------------------------------
 
 EVERARDO MACIEL

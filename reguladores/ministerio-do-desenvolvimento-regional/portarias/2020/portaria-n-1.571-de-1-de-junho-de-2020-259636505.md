@@ -23,7 +23,62 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ESTIAGEM, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Afogados da Ingazeira</p></td></tr><tr><td><p>02</p></td><td><p>Afrânio</p></td></tr><tr><td><p>03</p></td><td><p>Araripina</p></td></tr><tr><td><p>04</p></td><td><p>Arcoverde</p></td></tr><tr><td><p>05</p></td><td><p>Belém do São Francisco</p></td></tr><tr><td><p>06</p></td><td><p>Betânia</p></td></tr><tr><td><p>07</p></td><td><p>Bodocó</p></td></tr><tr><td><p>08</p></td><td><p>Brejinho</p></td></tr><tr><td><p>09</p></td><td><p>Cabrobó</p></td></tr><tr><td><p>10</p></td><td><p>Calumbi</p></td></tr><tr><td><p>11</p></td><td><p>Carnaíba</p></td></tr><tr><td><p>12</p></td><td><p>Carnaubeira da Penha</p></td></tr><tr><td><p>13</p></td><td><p>Cedro</p></td></tr><tr><td><p>14</p></td><td><p>Custódia</p></td></tr><tr><td><p>15</p></td><td><p>Dormentes</p></td></tr><tr><td><p>16</p></td><td><p>Exu</p></td></tr><tr><td><p>17</p></td><td><p>Flores</p></td></tr><tr><td><p>18</p></td><td><p>Floresta</p></td></tr><tr><td><p>19</p></td><td><p>Granito</p></td></tr><tr><td><p>20</p></td><td><p>Ibimirim</p></td></tr><tr><td><p>21</p></td><td><p>Iguaracy</p></td></tr><tr><td><p>22</p></td><td><p>Inajá</p></td></tr><tr><td><p>23</p></td><td><p>Ingazeira</p></td></tr><tr><td><p>24</p></td><td><p>Ipubi</p></td></tr><tr><td><p>25</p></td><td><p>Itacuruba</p></td></tr><tr><td><p>26</p></td><td><p>Itapetim</p></td></tr><tr><td><p>27</p></td><td><p>Jatobá</p></td></tr><tr><td><p>28</p></td><td><p>Lagoa Grande</p></td></tr><tr><td><p>29</p></td><td><p>Manari</p></td></tr><tr><td><p>30</p></td><td><p>Mirandiba</p></td></tr><tr><td><p>31</p></td><td><p>Orocó</p></td></tr><tr><td><p>32</p></td><td><p>Ouricuri</p></td></tr><tr><td><p>33</p></td><td><p>Parnamirim</p></td></tr><tr><td><p>34</p></td><td><p>Petrolândia</p></td></tr><tr><td><p>35</p></td><td><p>Petrolina</p></td></tr><tr><td><p>36</p></td><td><p>Quixaba</p></td></tr><tr><td><p>37</p></td><td><p>Salgueiro</p></td></tr><tr><td><p>38</p></td><td><p>Santa Cruz</p></td></tr><tr><td><p>39</p></td><td><p>Santa Cruz da Baixa Verde</p></td></tr><tr><td><p>40</p></td><td><p>Santa Filomena</p></td></tr><tr><td><p>41</p></td><td><p>Santa Maria da Boa Vista</p></td></tr><tr><td><p>42</p></td><td><p>Santa Terezinha</p></td></tr><tr><td><p>43</p></td><td><p>São José do Belmonte</p></td></tr><tr><td><p>44</p></td><td><p>Serra Talhada</p></td></tr><tr><td><p>45</p></td><td><p>Serrita</p></td></tr><tr><td><p>46</p></td><td><p>Sertânia</p></td></tr><tr><td><p>47</p></td><td><p>Solidão</p></td></tr><tr><td><p>48</p></td><td><p>Tabira</p></td></tr><tr><td><p>49</p></td><td><p>Tacaratu</p></td></tr><tr><td><p>50</p></td><td><p>Terra Nova</p></td></tr><tr><td><p>51</p></td><td><p>Trindade</p></td></tr><tr><td><p>52</p></td><td><p>Triunfo</p></td></tr><tr><td><p>53</p></td><td><p>Tuparetama</p></td></tr><tr><td><p>54</p></td><td><p>Verdejante</p></td></tr></table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+| 01 | Afogados da Ingazeira |
+| 02 | Afrânio |
+| 03 | Araripina |
+| 04 | Arcoverde |
+| 05 | Belém do São Francisco |
+| 06 | Betânia |
+| 07 | Bodocó |
+| 08 | Brejinho |
+| 09 | Cabrobó |
+| 10 | Calumbi |
+| 11 | Carnaíba |
+| 12 | Carnaubeira da Penha |
+| 13 | Cedro |
+| 14 | Custódia |
+| 15 | Dormentes |
+| 16 | Exu |
+| 17 | Flores |
+| 18 | Floresta |
+| 19 | Granito |
+| 20 | Ibimirim |
+| 21 | Iguaracy |
+| 22 | Inajá |
+| 23 | Ingazeira |
+| 24 | Ipubi |
+| 25 | Itacuruba |
+| 26 | Itapetim |
+| 27 | Jatobá |
+| 28 | Lagoa Grande |
+| 29 | Manari |
+| 30 | Mirandiba |
+| 31 | Orocó |
+| 32 | Ouricuri |
+| 33 | Parnamirim |
+| 34 | Petrolândia |
+| 35 | Petrolina |
+| 36 | Quixaba |
+| 37 | Salgueiro |
+| 38 | Santa Cruz |
+| 39 | Santa Cruz da Baixa Verde |
+| 40 | Santa Filomena |
+| 41 | Santa Maria da Boa Vista |
+| 42 | Santa Terezinha |
+| 43 | São José do Belmonte |
+| 44 | Serra Talhada |
+| 45 | Serrita |
+| 46 | Sertânia |
+| 47 | Solidão |
+| 48 | Tabira |
+| 49 | Tacaratu |
+| 50 | Terra Nova |
+| 51 | Trindade |
+| 52 | Triunfo |
+| 53 | Tuparetama |
+| 54 | Verdejante |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

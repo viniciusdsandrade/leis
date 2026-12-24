@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154514
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154514/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154514"
-sha256_texto: "18271b12f3bbe6af043ee873c6134de8d275d7e222ef3d333e8c86f77b0e38e9"
+sha256_texto: "83af1a4b9272fa2d85b89f0197f19c8ea495465f00560de9bf3cf2397d0a08b5"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Coana nº 150, de 9 de novembro de 2026
@@ -34,8 +34,30 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td colspan="5">    <p>CONTRATOS</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>EMPRESA    DE COMÉRCIO ELETRÔNICO</p>    </td>    <td colspan="3">    <p>MUIFABRICA    BUSINESS MANAGEMENT LIMITED</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>CNPJ/TIN</p>    </td>    <td colspan="3">    <p>HK7515066800003257</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>TRANSPORTADOR    (ES)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td>    <p>RF    EXPRESS COMISSARIA DE DESPACHOS E TRANSPORTES LTDA</p>    </td>    <td>    <p>PHOENEX    CARGO AGENCIAMENTO DE CARGA AÉREA LTDA.</p>    </td>    <td>    <p>J&amp;T    EXPRESS BRAZIL LTDA</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td>    <p>23.108.714/0001-13</p>    </td>    <td>    <p>10.257.602/0001-82</p>    </td>    <td>    <p>42.584.754/0001-86</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">MUIFABRICA BUSINESS MANAGEMENT LIMITED</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">HK7515066800003257</td></tr>
+<tr><td rowspan="2">TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>RF EXPRESS COMISSARIA DE DESPACHOS E TRANSPORTES LTDA</td><td>PHOENEX CARGO AGENCIAMENTO DE CARGA AÉREA LTDA.</td><td>J&amp;T EXPRESS BRAZIL LTDA</td></tr>
+<tr><td>CNPJ/TIN</td><td>23.108.714/0001-13</td><td>10.257.602/0001-82</td><td>42.584.754/0001-86</td></tr>
+</table>
 
-<table>   <tr>    <td></td>    <td colspan="3"><p> </p></td>   </tr>   <tr>    <td colspan="4">    <p>CONTRATOS</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>EMPRESA    DE COMÉRCIO ELETRÔNICO</p>    </td>    <td colspan="2">    <p>MUIFABRICA    BUSINESS MANAGEMENT LIMITED</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>CNPJ/TIN</p>    </td>    <td colspan="2">    <p>HK7515066800003257</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>INTERMEDIÁRIO(S)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td colspan="2">    <p>SHIPSMART    TRANSPORTE E TECNOLOGIA LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td colspan="2">    <p>28.575.809/0001-60</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>TRANSPORTADOR    (ES)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td>    <p>ANJUN    COURIER LTDA</p>    </td>    <td>    <p>EMPRESA    BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td>    <p>48.190.561/0001-27</p>    </td>    <td>    <p>34.028.316/0001-03</p>    </td>   </tr>  </table>
+<table>
+<tr><td></td><td colspan="3"></td></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">MUIFABRICA BUSINESS MANAGEMENT LIMITED</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">HK7515066800003257</td></tr>
+<tr><td rowspan="2">INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">SHIPSMART TRANSPORTE E TECNOLOGIA LTDA.</td></tr>
+<tr><td>CNPJ/TIN</td><td colspan="2">28.575.809/0001-60</td></tr>
+<tr><td rowspan="2">TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>ANJUN COURIER LTDA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td></tr>
+<tr><td>CNPJ/TIN</td><td>48.190.561/0001-27</td><td>34.028.316/0001-03</td></tr>
+</table>
 
-<table>   <tr>    <td></td>    <td colspan="2"><p> </p></td>   </tr>   <tr>    <td colspan="3">    <p>CONTRATOS</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>EMPRESA    DE COMÉRCIO ELETRÔNICO</p>    </td>    <td>    <p>MUIFABRICA    BUSINESS MANAGEMENT LIMITED</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>CNPJ/TIN</p>    </td>    <td>    <p>HK7515066800003257</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>TRANSPORTADOR    (ES)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td>    <p>TEX    COURIER S.A.</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td>    <p>73.939.449/0001-93</p>    </td>   </tr>  </table>
+<table>
+<tr><td></td><td colspan="2"></td></tr>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td>MUIFABRICA BUSINESS MANAGEMENT LIMITED</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td>HK7515066800003257</td></tr>
+<tr><td rowspan="2">TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>TEX COURIER S.A.</td></tr>
+<tr><td>CNPJ/TIN</td><td>73.939.449/0001-93</td></tr>
+</table>

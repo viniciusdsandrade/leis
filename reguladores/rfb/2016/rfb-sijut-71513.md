@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71513/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71513/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71513"
-sha256_texto: "2b4f6f6652349ea1a407c6bde4ffb7cb5e8c5cb32ff85753a0f07fb46e31b55e"
+sha256_texto: "281fc228e470553f38d0828e6a17ef107506ae8f069bc2377077416e3c22413d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 3, de 5 de fevereiro de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>E-Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>006.452.139-77</p>  		</td>  		<td>  			<p>Tatiane  			Eliane Lopes</p>  		</td>  		<td>  			<p>12719.720230/2016-57</p>  		</td>  	</tr>  </table>
+| CPF | Nome | E-Processo |
+| --- | --- | --- |
+| 006.452.139-77 | Tatiane Eliane Lopes | 12719.720230/2016-57 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

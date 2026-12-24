@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CPN</p></td><td><p>Nº DE QUARTOS PPP</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MT</p></td><td><p>510760</p></td><td><p>RONDONÓPOLIS</p></td><td><p>SANTA CASA DE RONDONOPOLIS</p></td><td><p>2396866</p></td><td><p>MUNICIPAL</p></td><td><p>18256</p></td><td><p>INTRA-HOSPITALAR</p></td><td><p>5</p></td><td><p>14.19 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA-HOSPITALAR TIPO II 5PPP</p></td><td><p>840.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CPN | Nº DE QUARTOS PPP | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510760 | RONDONÓPOLIS | SANTA CASA DE RONDONOPOLIS | 2396866 | MUNICIPAL | 18256 | INTRA-HOSPITALAR | 5 | 14.19 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA-HOSPITALAR TIPO II 5PPP | 840.000,00 |

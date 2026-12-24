@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Alô Kids Comercio de Artigos Infantis Ltda</p> </td> <td> <p> </p> <p>11.928.659/0006-33</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1192017,nome: ALOBBPAFECF, versão: 5.08, código MD-5:</p> <p>5E80BD5B7EFF6C240E5D2EBF09D394C6 *ALOBBPAFECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alô Kids Comercio de Artigos Infantis Ltda | 11.928.659/0006-33 | Laudo de Análise Funcional de PAF-ECF número:POL1192017,nome: ALOBBPAFECF, versão: 5.08, código MD-5:<br>5E80BD5B7EFF6C240E5D2EBF09D394C6 \*ALOBBPAFECF |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Método Sistemas de Informação LTDA ME</p> <p> </p> </td> <td> <p>07.494.171/0001-63</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0172017,nome:PAF . ECF, versão:3.0 , código MD-5:</p> <p>d4864872cdf20d814eaf5c3b5c5268ef</p> <p>*PAF–ECF</p> </td> </tr><tr><td> <p>Pratica Sistemas LTDA ME</p> </td> <td> <p> </p> <p>00.675.556/0001-88</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0182017,nome: PAF - ECF, versão:3.0 , código MD-5:</p> <p>d4864872cdf20d814eaf5c3b5c5268ef</p> <p>*PAF–ECF</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>Infoeste Tecnologia em Informática Eirelli ME</p> <p> </p> </td> <td> <p> </p> <p>00.115.723/0001-36</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0192017,nome: PAF - ECF, versão:3.0 , código MD-5:</p> <p>d4864872cdf20d814eaf5c3b5c5268ef</p> <p>*PAF–ECF</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>Gugolsoft Assessoria e Soluções Empresariais LTDA</p> <p> </p> </td> <td> <p> </p> <p>11.196.104/0001-30</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0202017,nome: PAF - ECF, versão:3.0 , código MD-5:</p> <p>d4864872cdf20d814eaf5c3b5c5268ef</p> <p>*PAF–ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Método Sistemas de Informação LTDA ME | 07.494.171/0001-63 | Laudo de Análise Funcional de PAF-ECF número:PRS0172017,nome:PAF . ECF, versão:3.0 , código MD-5:<br>d4864872cdf20d814eaf5c3b5c5268ef<br>\*PAF–ECF |
+| Pratica Sistemas LTDA ME | 00.675.556/0001-88 | Laudo de Análise Funcional de PAF-ECF número:PRS0182017,nome: PAF - ECF, versão:3.0 , código MD-5:<br>d4864872cdf20d814eaf5c3b5c5268ef<br>\*PAF–ECF |
+| Infoeste Tecnologia em Informática Eirelli ME | 00.115.723/0001-36 | Laudo de Análise Funcional de PAF-ECF número:PRS0192017,nome: PAF - ECF, versão:3.0 , código MD-5:<br>d4864872cdf20d814eaf5c3b5c5268ef<br>\*PAF–ECF |
+| Gugolsoft Assessoria e Soluções Empresariais LTDA | 11.196.104/0001-30 | Laudo de Análise Funcional de PAF-ECF número:PRS0202017,nome: PAF - ECF, versão:3.0 , código MD-5:<br>d4864872cdf20d814eaf5c3b5c5268ef<br>\*PAF–ECF |
 
 3\. Instituto de tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VPI Tecnologia Ltda - ME</p> </td> <td> <p> </p> <p>24.878.600/0001-15</p> <p>                    </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:TEC0172017,nome:VPDV, versão:2.5.0.1 , código MD-5:</p> <p>529520cb69935b15b90b19a3b055a1cb</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VPI Tecnologia Ltda - ME | 24.878.600/0001-15 | Laudo de Análise Funcional de PAF-ECF número:TEC0172017,nome:VPDV, versão:2.5.0.1 , código MD-5:<br>529520cb69935b15b90b19a3b055a1cb |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

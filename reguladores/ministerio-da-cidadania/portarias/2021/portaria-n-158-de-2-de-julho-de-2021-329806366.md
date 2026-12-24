@@ -115,7 +115,17 @@ LUIZ ANTONIO GALVAO DA SILVA GORDO FILHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PARÂMETROS PARA DEFINIÇÃO DAS FAIXAS:</p><p>- Complexidade da análise e conhecimentos técnicos requeridos</p><p>- Volume de dados ou de tarefas associadas</p><p>- Criticidade da atividade ou risco para os processos da organização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Faixa de complexidade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Descrição</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Horas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>altíssima complexidade</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>alta complexidade</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>média-alta complexidade</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>média-baixa complexidade</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>baixa complexidade</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F</p></td>      <td rowspan="1" colspan="1"><p>baixíssima complexidade</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PARÂMETROS PARA DEFINIÇÃO DAS FAIXAS:<br>- Complexidade da análise e conhecimentos técnicos requeridos<br>- Volume de dados ou de tarefas associadas<br>- Criticidade da atividade ou risco para os processos da organização</td></tr>
+<tr><td><strong>Faixa de complexidade</strong></td><td><strong>Descrição</strong></td><td><strong>Horas</strong></td></tr>
+<tr><td>A</td><td>altíssima complexidade</td><td>40</td></tr>
+<tr><td>B</td><td>alta complexidade</td><td>24</td></tr>
+<tr><td>C</td><td>média-alta complexidade</td><td>16</td></tr>
+<tr><td>D</td><td>média-baixa complexidade</td><td>8</td></tr>
+<tr><td>E</td><td>baixa complexidade</td><td>4</td></tr>
+<tr><td>F</td><td>baixíssima complexidade</td><td>2</td></tr>
+</table>
 
 ## ANEXO II — RELATÓRIO DE AVALIAÇÃO DA AMBIENTAÇÃO
 
@@ -123,23 +133,13 @@ Tendo em vista o que dispõe o art. 15 da Instrução Normativa nº 65, de 30 de
 
 I - GRAU DE COMPROMETIMENTO DOS PARTICIPANTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 II - EFETIVIDADE NO ALCANCE DE METAS E RESULTADO
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 III - BENEFÍCIOS E PREJUÍZOS PARA A UNIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 IV - FACILIDADES E DIFICULDADES NA IMPLANTAÇÃO E UTILIZAÇÃO DO SISTEMA DE REGISTRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 V - CONVENIÊNCIA E A OPORTUNIDADE NA MANUTENÇÃO DO PROGRAMA DE GESTÃO
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 Assim, submeto o presente relatório à manifestação técnica da Coordenação-Geral de Gestão de Pessoas e da Subsecretaria de Planejamento, Orçamento e Gestão.
 
@@ -155,45 +155,43 @@ I - ASPECTOS QUANTITATIVOS
 
 a) Total de participantes e percentual em relação ao quadro de pessoal:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro de pessoal</p></td>      <td rowspan="1" colspan="1"><p>Total de participantes do programa de gestão</p></td>      <td rowspan="1" colspan="1"><p>Percentual em relação ao programa de gestão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Quadro de pessoal | Total de participantes do programa de gestão | Percentual em relação ao programa de gestão |
+| --- | --- | --- |
 
 b) Variação de gastos, quando houver, em valores absolutos e percentuais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificação dos gastos</p></td>      <td rowspan="1" colspan="1"><p>Gastos em período equivalente anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Gastos no período de programa de gestão (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação absoluta</p></td>      <td rowspan="1" colspan="1"><p>Variação percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Especificação dos gastos | Gastos em período equivalente anterior (R$) | Gastos no período de programa de gestão (R$) | Variação absoluta | Variação percentual |
+| --- | --- | --- | --- | --- |
 
 c) Variação de produtividade, quando houver, em valores absolutos e percentuais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtividade em período equivalente anterior</p></td>      <td rowspan="1" colspan="1"><p>Produtividade no período de programa de gestão</p></td>      <td rowspan="1" colspan="1"><p>Variação absoluta</p></td>      <td rowspan="1" colspan="1"><p>Variação percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Produtividade em período equivalente anterior | Produtividade no período de programa de gestão | Variação absoluta | Variação percentual |
+| --- | --- | --- | --- |
 
 d) Variação de agentes públicos por unidade após adesão ao programa de gestão:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Agentes públicos em período equivalente anterior</p></td>      <td rowspan="1" colspan="1"><p>Agentes públicos no período de programa de gestão</p></td>      <td rowspan="1" colspan="1"><p>Variação absoluta</p></td>      <td rowspan="1" colspan="1"><p>Variação percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Agentes públicos em período equivalente anterior | Agentes públicos no período de programa de gestão | Variação absoluta | Variação percentual |
+| --- | --- | --- | --- |
 
 e) Variação no absenteísmo, em valores absolutos e percentuais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Absenteísmo em período equivalente anterior</p></td>      <td rowspan="1" colspan="1"><p>Absenteísmo no período de programa de gestão</p></td>      <td rowspan="1" colspan="1"><p>Variação absoluta</p></td>      <td rowspan="1" colspan="1"><p>Variação percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Absenteísmo em período equivalente anterior | Absenteísmo no período de programa de gestão | Variação absoluta | Variação percentual |
+| --- | --- | --- | --- |
 
 f) Variação na rotatividade da força de trabalho, em valores absolutos e percentuais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rotatividade da força de trabalho em período equivalente anterior</p></td>      <td rowspan="1" colspan="1"><p>Rotatividade da força de trabalho em período de programa de gestão</p></td>      <td rowspan="1" colspan="1"><p>Variação absoluta</p></td>      <td rowspan="1" colspan="1"><p>Variação percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Rotatividade da força de trabalho em período equivalente anterior | Rotatividade da força de trabalho em período de programa de gestão | Variação absoluta | Variação percentual |
+| --- | --- | --- | --- |
 
 II - ASPECTOS QUALITATIVOS
 
 a) Melhoria na qualidade dos produtos entregues:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 b) Dificuldades enfrentadas:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 c) Boas práticas implementadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 d) Sugestões de aperfeiçoamento desta Portaria, quando houver:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 Assim, encaminho o presente relatório gerencial ao órgão central do Sistema de Pessoal Civil da Administração Federal - SIPEC, em atendimento ao parágrafo único do art. 17 da Instrução Normativa nº 65, de 30 de julho de 2020.
 

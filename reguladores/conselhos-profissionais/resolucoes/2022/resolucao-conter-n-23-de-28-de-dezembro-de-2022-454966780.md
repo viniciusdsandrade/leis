@@ -59,7 +59,11 @@ CONSIDERANDO os termos da decisão da 167 Reunião de Diretoria Executiva do Con
 
 **Art. 1º** - Os Conselhos Regionais de Técnicos em Radiologia ficam autorizados a promover conciliações administrativas e judiciais relativas a débitos de exercícios anteriores, podendo, para tanto, conceder descontos nos juros e multas, além de parcelamentos, na seguinte proporção:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Quantidade de parcelas</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto Multa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto juros</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÚNICA</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 a 6</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 a 12</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>    </tbody>   </table>
+| **Quantidade de parcelas** | **Desconto Multa** | **Desconto juros** |
+| --- | --- | --- |
+| ÚNICA | 80% | 80% |
+| 2 a 6 | 60% | 60% |
+| 7 a 12 | 40% | 40% |
 
 **§1º** Para dívidas de até 20.000,00 (vinte mil reais), poderá ser realizado o parcelamento em até 24 (vinte e quatro) vezes e, para dívidas acima de 20.000,00 (vinte mil reais), o parcelamento poderá ser realizado em até 60 (sessenta) vezes.
 

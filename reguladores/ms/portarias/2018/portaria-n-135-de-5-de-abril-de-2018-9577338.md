@@ -29,4 +29,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.193416/2013-16</p></td><td><p>JOSE ANTONIO BLANCO DEL TORO</p></td><td><p>1300840</p></td><td><p>AM</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA ALTO SOLIMOES</p></td></tr><tr><td><p>25000.193523/2013-44</p></td><td><p>HUGO MICHEL TORRES TEJEDA</p></td><td><p>2902202</p></td><td><p>BA</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA BAHIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.193416/2013-16 | JOSE ANTONIO BLANCO DEL TORO | 1300840 | AM | DISTRITO SANITARIO ESPECIAL INDIGENA ALTO SOLIMOES |
+| 25000.193523/2013-44 | HUGO MICHEL TORRES TEJEDA | 2902202 | BA | DISTRITO SANITARIO ESPECIAL INDIGENA BAHIA |

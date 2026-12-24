@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.434665/2017-09</p></td>      <td rowspan="1" colspan="1"><p>GEORGE KLISMAN TAUMATURGO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3101808</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>ÁGUA BOA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.434665/2017-09 | GEORGE KLISMAN TAUMATURGO DA SILVA | 3101808 | MG | ÁGUA BOA |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.434665/2017-09</p></td>      <td rowspan="1" colspan="1"><p>GEORGE KLISMAN TAUMATURGO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1205623</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>CRUZEIRO DO SUL</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.434665/2017-09 | GEORGE KLISMAN TAUMATURGO DA SILVA | 1205623 | AC | CRUZEIRO DO SUL |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

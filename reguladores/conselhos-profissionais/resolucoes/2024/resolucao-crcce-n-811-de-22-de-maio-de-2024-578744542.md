@@ -23,11 +23,22 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial no valor de R$ 487.000,00 (quatrocentos e oitenta e sete mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>420.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.003</p></td>      <td rowspan="1" colspan="1"><p>INSTALAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC.BENS MÓVEIS, MÁQ. E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>14.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. CONSERV. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>19.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>MÁQUINAS E EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>487.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.6.01.02.001 | COTA PARTE | 420.000,00 |
+| 6.3.2.1.03.01.003 | INSTALAÇÕES | 3.000,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 25.000,00 |
+| 6.3.1.3.02.01.026 | LOC.BENS MÓVEIS, MÁQ. E EQUIP. | 14.000,00 |
+| 6.3.1.3.02.01.030 | MANUT. CONSERV. DOS BENS IMÓVEIS | 19.000,00 |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 6.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 487.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial é com fonte de recursos proveniente da anulação/suplementação do superávit financeiro de exercícios anteriores
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>487.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>487.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 487.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 487.000,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

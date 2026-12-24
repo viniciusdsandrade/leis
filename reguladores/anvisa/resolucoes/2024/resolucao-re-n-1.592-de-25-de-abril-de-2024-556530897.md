@@ -27,4 +27,6 @@ SANDRO MARTINS DOLGHI
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong><em>CNPJ</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>Razão Social</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>Processo</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>Expediente</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>Produto</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>Registro</em></strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33348731000181</p></td>      <td rowspan="1" colspan="1"><p>BIOTEST FARMACÊUTICA LTDA</p></td>      <td rowspan="1" colspan="1"><p>250000194339512</p></td>      <td rowspan="1" colspan="1"><p>0527910244</p></td>      <td rowspan="1" colspan="1"><p>LYMPHOTYPE ABC - 72</p></td>      <td rowspan="1" colspan="1"><p>10091470043</p></td>     </tr>    </tbody>   </table>
+| ***CNPJ*** | ***Razão Social*** | ***Processo*** | ***Expediente*** | ***Produto*** | ***Registro*** |
+| --- | --- | --- | --- | --- | --- |
+| 33348731000181 | BIOTEST FARMACÊUTICA LTDA | 250000194339512 | 0527910244 | LYMPHOTYPE ABC - 72 | 10091470043 |

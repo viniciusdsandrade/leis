@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2110/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2110/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2110"
-sha256_texto: "d07366e3827febeaa0b537115abcd37a20d9e3f0f421986fdefcf5b6e3d517be"
+sha256_texto: "eedfeee9c676c4b05b642bbbadde5106203b93fcfc4b205cd8c0f7ff8afa0499"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 59, de 23 de setembro de 1997
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 ------------------------------------------------------------ Empresa Classes Valor Vigência ------------------------------------------------------------ Souza Cruz S/A A 44,44 22 de B 50,50 setembro C 56,56 de 1997 D 64,64 E 72,72 F 88,88 G 101,00 ------------------------------------------------------------ Philip Morris Brasil S/A A 44,44 26 de B 50,50 setembro C 56,56 de 1997 D 64,64 E 72,72 F 86,86 ------------------------------------------------------------
 
-<table>    <tbody>      <tr>        <td>          <div>            ------------------------------------------------------------  Empresa                     Classes     Valor     Vigência  ------------------------------------------------------------  Souza Cruz S/A                 A        44,44      22 de                                 B        50,50      setembro                                 C        56,56      de 1997                                 D        64,64                                 E        72,72                                 F        88,88                                 G       101,00  ------------------------------------------------------------  Philip Morris Brasil S/A       A        44,44      26 de                                 B        50,50      setembro                                 C        56,56      de 1997                                 D        64,64                                 E        72,72                                 F        86,86  ------------------------------------------------------------          </div>        </td>      </tr>    </tbody>  </table>
+------------------------------------------------------------ Empresa Classes Valor Vigência ------------------------------------------------------------ Souza Cruz S/A A 44,44 22 de B 50,50 setembro C 56,56 de 1997 D 64,64 E 72,72 F 88,88 G 101,00 ------------------------------------------------------------ Philip Morris Brasil S/A A 44,44 26 de B 50,50 setembro C 56,56 de 1997 D 64,64 E 72,72 F 86,86 ------------------------------------------------------------
 
 EVERARDO MACIEL

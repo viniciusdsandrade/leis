@@ -27,4 +27,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>COD. EMENDA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMATICA</p></td></tr><tr><td><p>MS</p></td><td><p>NAVIRAI</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE NAVIRAI</p></td><td><p>11221619000117003</p></td><td><p></p><p>38430001</p></td><td><p>R$ 72.865,00</p></td><td><p>10301201585810054</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | COD. EMENDA | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| MS | NAVIRAI | FUNDO MUNICIPAL DE SAÚDE DE NAVIRAI | 11221619000117003 | 38430001 | R$ 72.865,00 | 10301201585810054 |

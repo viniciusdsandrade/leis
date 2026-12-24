@@ -37,7 +37,9 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 PB 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>XII - membro: Victor Emmanuel Andrade Carneiro, nefrologista, CRM 5903.</p></td></tr></table>
+Nº do SNT: 1 01 17 PB 01
+
+XII - membro: Victor Emmanuel Andrade Carneiro, nefrologista, CRM 5903.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria nº 854/SAS/MS, de 14 de junho de 2018, publicada no Diário Oficial da União nº 117, de 20 de junho de 2018, Seção 1, páginas 33 e 34, o membro a seguir:
 
@@ -45,7 +47,9 @@ PÂNCREAS: 24.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 32 00 SP 33</p></td></tr><tr><td rowspan="1" colspan="1"><p>XXIX - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696.</p></td></tr></table>
+Nº do SNT 1 32 00 SP 33
+
+XXIX - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 9° da Portaria nº 854/SAS/MS, de 14 de junho de 2018, publicada no Diário Oficial da União nº 117, de 20 de junho de 2018, Seção 1, páginas 33 e 34, o membro a seguir:
 
@@ -53,7 +57,9 @@ RIM/PÂNCREAS: 24.05
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 31 02 SP 09</p></td></tr><tr><td rowspan="1" colspan="1"><p>XXVIII - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696.</p></td></tr></table>
+Nº do SNT 1 31 02 SP 09
+
+XXVIII - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 16 da Portaria nº 1.869/SAS/MS, de 6 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, páginas 905 e 907 o membro a seguir:
 
@@ -61,7 +67,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 02 13 SP 29</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696.</p></td></tr></table>
+Nº do SNT 1 02 13 SP 29
+
+VIII - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada no art. 4° da Portaria nº 1.710/SAS/MS, de 6 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, página 62, os membros a seguir:
 
@@ -69,7 +77,11 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 02 17 RJ 80</p></td></tr><tr><td rowspan="1" colspan="1"><p>XV - membro: Munique Ana Pimentel Siqueira, cirurgiã geral, CRM 1081705;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVI - membro: Ricardo do Carmo Zanella, cirurgião geral, CRM 1164074.</p></td></tr></table>
+Nº do SNT 1 02 17 RJ 80
+
+XV - membro: Munique Ana Pimentel Siqueira, cirurgiã geral, CRM 1081705;
+
+XVI - membro: Ricardo do Carmo Zanella, cirurgião geral, CRM 1164074.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

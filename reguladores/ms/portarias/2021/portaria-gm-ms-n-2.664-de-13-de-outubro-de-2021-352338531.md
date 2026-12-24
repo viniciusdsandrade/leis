@@ -53,8 +53,28 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Resolução CIB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Resolução Nº 362/2021/SESAU-CIB, de 16 de setembro de 2021</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>UF</td><td>Resolução CIB</td></tr>
+<tr><td>RO</td><td>Resolução Nº 362/2021/SESAU-CIB, de 16 de setembro de 2021</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓD. IBGE</p></td>      <td rowspan="1" colspan="1"><p>ENTE FEDERATIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110002</p></td>      <td rowspan="1" colspan="1"><p>Ariquemes</p></td>      <td rowspan="1" colspan="1"><p>50.400,00</p></td>      <td rowspan="1" colspan="1"><p>4.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110004</p></td>      <td rowspan="1" colspan="1"><p>Cacoal</p></td>      <td rowspan="1" colspan="1"><p>50.400,00</p></td>      <td rowspan="1" colspan="1"><p>4.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110008</p></td>      <td rowspan="1" colspan="1"><p>Costa Marques</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110010</p></td>      <td rowspan="1" colspan="1"><p>Guajará-Mirim</p></td>      <td rowspan="1" colspan="1"><p>50.400,00</p></td>      <td rowspan="1" colspan="1"><p>4.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110012</p></td>      <td rowspan="1" colspan="1"><p>Ji-Paraná</p></td>      <td rowspan="1" colspan="1"><p>50.400,00</p></td>      <td rowspan="1" colspan="1"><p>4.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110018</p></td>      <td rowspan="1" colspan="1"><p>Pimenta Bueno</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110020</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho</p></td>      <td rowspan="1" colspan="1"><p>280.000,00</p></td>      <td rowspan="1" colspan="1"><p>23.333,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110028</p></td>      <td rowspan="1" colspan="1"><p>Rolim de Moura</p></td>      <td rowspan="1" colspan="1"><p>50.400,00</p></td>      <td rowspan="1" colspan="1"><p>4.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110030</p></td>      <td rowspan="1" colspan="1"><p>Vilhena</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>SES - Rondônia</p></td>      <td rowspan="1" colspan="1"><p>641.589,00</p></td>      <td rowspan="1" colspan="1"><p>53.465,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.308.589,00</p></td>      <td rowspan="1" colspan="1"><p>109.049,08</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td>UF</td><td>CÓD. IBGE</td><td>ENTE FEDERATIVO</td><td>VALOR ANUAL (R$)</td><td>VALOR MENSAL (R$)</td></tr>
+<tr><td>RO</td><td>110002</td><td>Ariquemes</td><td>50.400,00</td><td>4.200,00</td></tr>
+<tr><td>RO</td><td>110004</td><td>Cacoal</td><td>50.400,00</td><td>4.200,00</td></tr>
+<tr><td>RO</td><td>110008</td><td>Costa Marques</td><td>30.000,00</td><td>2.500,00</td></tr>
+<tr><td>RO</td><td>110010</td><td>Guajará-Mirim</td><td>50.400,00</td><td>4.200,00</td></tr>
+<tr><td>RO</td><td>110012</td><td>Ji-Paraná</td><td>50.400,00</td><td>4.200,00</td></tr>
+<tr><td>RO</td><td>110018</td><td>Pimenta Bueno</td><td>30.000,00</td><td>2.500,00</td></tr>
+<tr><td>RO</td><td>110020</td><td>Porto Velho</td><td>280.000,00</td><td>23.333,33</td></tr>
+<tr><td>RO</td><td>110028</td><td>Rolim de Moura</td><td>50.400,00</td><td>4.200,00</td></tr>
+<tr><td>RO</td><td>110030</td><td>Vilhena</td><td>75.000,00</td><td>6.250,00</td></tr>
+<tr><td>RO</td><td>110000</td><td>SES - Rondônia</td><td>641.589,00</td><td>53.465,75</td></tr>
+<tr><td colspan="3">Total</td><td>1.308.589,00</td><td>109.049,08</td></tr>
+</table>

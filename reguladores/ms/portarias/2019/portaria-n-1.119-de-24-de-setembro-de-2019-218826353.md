@@ -39,7 +39,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 19 PR 04</p></td></tr><tr><td><p>II - denominação: Hospital Infantil Pequeno Príncipe/ Associação Hospitalar de Proteção a Infância Dr. Raul Carneiro</p></td></tr><tr><td><p>III - CNPJ: 76.591.569/0001-30</p></td></tr><tr><td><p>IV - CNES: 0015563</p></td></tr><tr><td><p>V - endereço: Rua Desembargador Motta, nº 1.070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.</p></td></tr></table>
+I - Nº do SNT: 2 02 19 PR 04
+
+II - denominação: Hospital Infantil Pequeno Príncipe/ Associação Hospitalar de Proteção a Infância Dr. Raul Carneiro
+
+III - CNPJ: 76.591.569/0001-30
+
+IV - CNES: 0015563
+
+V - endereço: Rua Desembargador Motta, nº 1.070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,29 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 19 PR 04</p></td></tr><tr><td><p>II - responsável técnico: Giovana Camargo de Almeida, cirurgiã pediátrica, CRM 22975;</p></td></tr><tr><td><p>III - membro: José Sampaio Neto, cirurgião pediátrico e cirurgião do aparelho digestivo, CRM 24905;</p></td></tr><tr><td><p>IV - membro: Angel Oliveira Serra Zanetti, anestesiologista, CRM 10346;</p></td></tr><tr><td><p>V - membro: Elisangela de Mattos e Silva, cirurgiã pediátrica, CRM 18639;</p></td></tr><tr><td><p>VI - membro: Daniela Donha Ouno, hepatologista pediátrica, CRM 18539;</p></td></tr><tr><td><p>VII - membro: Débora Lizandra Carneiro Kirchner, gastroenterologista pediátrica, CRM 28309;</p></td></tr><tr><td><p>VIII - membro: Anna Carolina Marini Rolim, pediatra e medicina intensiva pediátrica, CRM 23357;</p></td></tr><tr><td><p>IX - membro: Carolina Rizzoni Silveira, anestesiologista, CRM 25432;</p></td></tr><tr><td><p>X - membro: Aline Cristina Zanchettin, pediatra e medicina intensiva pediátrica, CRM 21424;</p></td></tr><tr><td><p>XI - membro: Luiza Garcia Rafagnin, pediatra e medicina intensiva pediátrica, CRM 25917;</p></td></tr><tr><td><p>XII - membro: Jocemara Gurmini, gastroenterologista e nutróloga, CRM 14153.</p></td></tr></table>
+I - Nº do SNT: 1 02 19 PR 04
+
+II - responsável técnico: Giovana Camargo de Almeida, cirurgiã pediátrica, CRM 22975;
+
+III - membro: José Sampaio Neto, cirurgião pediátrico e cirurgião do aparelho digestivo, CRM 24905;
+
+IV - membro: Angel Oliveira Serra Zanetti, anestesiologista, CRM 10346;
+
+V - membro: Elisangela de Mattos e Silva, cirurgiã pediátrica, CRM 18639;
+
+VI - membro: Daniela Donha Ouno, hepatologista pediátrica, CRM 18539;
+
+VII - membro: Débora Lizandra Carneiro Kirchner, gastroenterologista pediátrica, CRM 28309;
+
+VIII - membro: Anna Carolina Marini Rolim, pediatra e medicina intensiva pediátrica, CRM 23357;
+
+IX - membro: Carolina Rizzoni Silveira, anestesiologista, CRM 25432;
+
+X - membro: Aline Cristina Zanchettin, pediatra e medicina intensiva pediátrica, CRM 21424;
+
+XI - membro: Luiza Garcia Rafagnin, pediatra e medicina intensiva pediátrica, CRM 25917;
+
+XII - membro: Jocemara Gurmini, gastroenterologista e nutróloga, CRM 14153.
 
 **Art. 3°** A autorização concedida por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terá validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

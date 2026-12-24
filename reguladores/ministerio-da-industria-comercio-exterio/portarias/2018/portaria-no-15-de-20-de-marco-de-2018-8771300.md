@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Indusat Indústria e Comércio Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no65.339.590/0001-27, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELOS</strong></p></td></tr><tr><td><p>Antena para transmissão e recepção de sinal em banda UHF, VHF, FM e HDTV</p></td><td><p>Antena Externa Log; Antena Externa; Antena Interna</p></td></tr><tr><td><p>Antena celular linear para transmissão e recepção de sinal terrestre de telefonia celular</p></td><td><p>Antena Celular Linear</p></td></tr></table>
+| **PRODUTO** | **MODELOS** |
+| --- | --- |
+| Antena para transmissão e recepção de sinal em banda UHF, VHF, FM e HDTV | Antena Externa Log; Antena Externa; Antena Interna |
+| Antena celular linear para transmissão e recepção de sinal terrestre de telefonia celular | Antena Celular Linear |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

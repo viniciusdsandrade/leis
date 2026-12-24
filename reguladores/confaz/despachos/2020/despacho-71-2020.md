@@ -27,24 +27,35 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p> </p> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Liberali Suprimentos de Informática Ltda</p> <p>Avenida Santa Cruz, 654, Centro</p> <p>Santa Rosa/RS</p> <p>CEP: 98.900-000</p> </td> <td> <p>90.863.564/0001-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0032020</p> <p>Nome: FLEXPDV</p> <p>Versão: 3.0.0</p> <p>Código MD5: 9895657f7e36294053e6333189c6f54d FlexPDV</p> <p>Data do término da análise: 25/09/2020</p> </td> </tr><tr><td> <p>Lazarim &amp; Travaglia Ltda</p> <p>Av. Paulista, 1281, Jardim Nossa Senhora de Fátima</p> <p>Americana/SP</p> <p>CEP: 13.478-580</p> </td> <td> <p>00.608.804/0001-78</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0042020</p> <p>Nome: MicroWork ECF</p> <p>Versão: 4.00.000</p> <p>Código MD5: abbfbdf0c362a683cb2844ab5c148afb ecf</p> <p>Data do término da análise: 29/09/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Liberali Suprimentos de Informática Ltda<br>Avenida Santa Cruz, 654, Centro<br>Santa Rosa/RS<br>CEP: 98.900-000 | 90.863.564/0001-40 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0032020<br>Nome: FLEXPDV<br>Versão: 3.0.0<br>Código MD5: 9895657f7e36294053e6333189c6f54d FlexPDV<br>Data do término da análise: 25/09/2020 |
+| Lazarim &amp; Travaglia Ltda<br>Av. Paulista, 1281, Jardim Nossa Senhora de Fátima<br>Americana/SP<br>CEP: 13.478-580 | 00.608.804/0001-78 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0042020<br>Nome: MicroWork ECF<br>Versão: 4.00.000<br>Código MD5: abbfbdf0c362a683cb2844ab5c148afb ecf<br>Data do término da análise: 29/09/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Polígono Desenvolvimento e Comércio de Sistemas de Informática Ltda EPP</p> <p>Rua Bruno Uhlmann, 566, Centro II Alto de Mafra</p> <p>Mafra/SC</p> <p>CEP: 89300-028</p> </td> <td> <p>83.798.447/0001-85</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3612020</p> <p>Nome: Polígono PDV</p> <p>Versão: 1.2009.1</p> <p>Código MD5: B912CF70BF15CDFB3EA7BD10E4E431A6</p> <p>Data do término da análise: 21/09/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Polígono Desenvolvimento e Comércio de Sistemas de Informática Ltda EPP<br>Rua Bruno Uhlmann, 566, Centro II Alto de Mafra<br>Mafra/SC<br>CEP: 89300-028 | 83.798.447/0001-85 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3612020<br>Nome: Polígono PDV<br>Versão: 1.2009.1<br>Código MD5: B912CF70BF15CDFB3EA7BD10E4E431A6<br>Data do término da análise: 21/09/2020 |
 
 c) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Marcelo Michels Alexandre</p> <p>AV. Santos Dumont, 1665, Santa Barbara</p> <p>Criciúma/SC</p> <p>CEP: 88.804-342</p> </td> <td> <p>37.058.841/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0332020</p> <p>Nome: FOLK PAF-ECF</p> <p>Versão: 5.0</p> <p>Código MD5: f67f63d007d4ddcac54f0eaa574525ec ClikSYS</p> <p>Data do término da análise: 29/09/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Marcelo Michels Alexandre<br>AV. Santos Dumont, 1665, Santa Barbara<br>Criciúma/SC<br>CEP: 88.804-342 | 37.058.841/0001-60 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0332020<br>Nome: FOLK PAF-ECF<br>Versão: 5.0<br>Código MD5: f67f63d007d4ddcac54f0eaa574525ec ClikSYS<br>Data do término da análise: 29/09/2020 |
 
 d) Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alterdata Tecnologia em Informática Ltda.</p> <p>Rua Prefeito Sebastião Teixeira, 227, Centro</p> <p>Teresópolis/RJ</p> <p>CEP: 25.953-200</p> </td> <td> <p>36.462.778/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0092020</p> <p>Nome: PDV ALTERDATA BIMER</p> <p>Versão: 6.1353.89.2</p> <p>Código MD5: 022F0EB7C0B676F209C49004567ED181</p> <p>Data do término da análise: 23/09/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alterdata Tecnologia em Informática Ltda.<br>Rua Prefeito Sebastião Teixeira, 227, Centro<br>Teresópolis/RJ<br>CEP: 25.953-200 | 36.462.778/0001-60 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0092020<br>Nome: PDV ALTERDATA BIMER<br>Versão: 6.1353.89.2<br>Código MD5: 022F0EB7C0B676F209C49004567ED181<br>Data do término da análise: 23/09/2020 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Villatore Informática Ltda - EPP</p> <p>Avenida Winston Churchill, 2370, Sala 1301, Pinheirinho</p> <p>Curitiba/PR</p> <p>CEP: 81.150-050</p> </td> <td> <p>00.103.425/0001-26</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0102020</p> <p>Nome: Caixa-Pro 2.0</p> <p>Versão: 2.0.4.141</p> <p>Código MD5: c9de0e9001d9de500348895c9a6ea935</p> <p> Data do término da análise: 24/09/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Villatore Informática Ltda - EPP<br>Avenida Winston Churchill, 2370, Sala 1301, Pinheirinho<br>Curitiba/PR<br>CEP: 81.150-050 | 00.103.425/0001-26 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0102020<br>Nome: Caixa-Pro 2.0<br>Versão: 2.0.4.141<br>Código MD5: c9de0e9001d9de500348895c9a6ea935<br>Data do término da análise: 24/09/2020 |
 
 RENATA LARISSA SILVESTRE

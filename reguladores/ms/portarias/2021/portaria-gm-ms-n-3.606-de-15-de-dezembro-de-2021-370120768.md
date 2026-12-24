@@ -69,4 +69,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312230</p></td>      <td rowspan="1" colspan="1"><p>DIVINÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SÃO JOÃO DE DEUS</p></td>      <td rowspan="1" colspan="1"><p>2159252</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>37.01 COLETA DE VESTÍGIOS DE VIOLÊNCIA SEXUAL</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 312230 | DIVINÓPOLIS | HOSPITAL SÃO JOÃO DE DEUS | 2159252 | MUNICIPAL | 37.01 COLETA DE VESTÍGIOS DE VIOLÊNCIA SEXUAL | 5.000,00 |

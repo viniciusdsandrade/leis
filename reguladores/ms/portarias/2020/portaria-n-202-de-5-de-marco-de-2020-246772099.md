@@ -37,4 +37,15 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>LIMITE FINANCEIRO</p></td></tr><tr><td><p>PI</p></td><td><p>220120</p></td><td><p>BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>150.000,00</p></td></tr><tr><td></td><td><p>220220</p></td><td><p>CAMPO MAIOR</p></td><td><p>MUNICIPAL</p></td><td><p>200.000,00</p></td></tr><tr><td></td><td><p>220290</p></td><td><p>CORRENTE</p></td><td><p>MUNICIPAL</p></td><td><p>100.000,00</p></td></tr><tr><td></td><td><p>220390</p></td><td><p>FLORIANO</p></td><td><p>MUNICIPAL</p></td><td><p>300.000,00</p></td></tr><tr><td></td><td><p>220770</p></td><td><p>PARNAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>250.000,00</p></td></tr><tr><td></td><td><p>220800</p></td><td><p>PICOS</p></td><td><p>MUNICIPAL</p></td><td><p>400.000,00</p></td></tr><tr><td></td><td><p>220840</p></td><td><p>PIRIPIRI</p></td><td><p>MUNICIPAL</p></td><td><p>200.000,00</p></td></tr><tr><td></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>MUNICIPAL</p></td><td><p>300.000,00</p></td></tr><tr><td></td><td><p>220000</p></td><td><p>SECRETARIA DE ESTADO DA SAÚDE DO PIAUÍ</p></td><td><p>ESTADUAL</p></td><td><p>2.000.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 3.900.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | LIMITE FINANCEIRO |
+| --- | --- | --- | --- | --- |
+| PI | 220120 | BARRAS | MUNICIPAL | 150.000,00 |
+|  | 220220 | CAMPO MAIOR | MUNICIPAL | 200.000,00 |
+|  | 220290 | CORRENTE | MUNICIPAL | 100.000,00 |
+|  | 220390 | FLORIANO | MUNICIPAL | 300.000,00 |
+|  | 220770 | PARNAÍBA | MUNICIPAL | 250.000,00 |
+|  | 220800 | PICOS | MUNICIPAL | 400.000,00 |
+|  | 220840 | PIRIPIRI | MUNICIPAL | 200.000,00 |
+|  | 221100 | TERESINA | MUNICIPAL | 300.000,00 |
+|  | 220000 | SECRETARIA DE ESTADO DA SAÚDE DO PIAUÍ | ESTADUAL | 2.000.000,00 |
+| TOTAL | R$ 3.900.000,00 |  |  |  |

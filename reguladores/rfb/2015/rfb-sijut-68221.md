@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68221/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68221/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68221"
-sha256_texto: "c03ab5b151b9eefa80fd316db04da37226d51aed0c656e37c7496c7ed46af258"
+sha256_texto: "6a6b788bed6fd24649b676e831dadd2cd8c9472adf725d0906580ff86514cb95"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 88, de 29 de setembro de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Celular S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			05.835.916/0001-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto Ger4ção LTE - Ituiutaba</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			3.563, de 4 de agosto de 2015, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 11 de agosto de 2015, seção 1,  			pág. 57.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 04/05/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Celular S/A
+
+CNPJ: 05.835.916/0001-85
+
+Nome do Projeto: Projeto Ger4ção LTE - Ituiutaba
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 3.563, de 4 de agosto de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 11 de agosto de 2015, seção 1, pág. 57.
+
+Prazo Estimado do Projeto: 04/05/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

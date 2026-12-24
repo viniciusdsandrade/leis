@@ -25,6 +25,8 @@ Denúncia parcial, pelo Estado do Rio Grande do Norte, do Protocolo ICMS 14/06.
 
 CONSIDERANDO o comunicado recebido da Secretaria de Estado da Tributação do Rio Grande do Norte, no dia 8 de setembro de 2020, registrado no processo SEI nº 12004.100739/2020-11, torna público, que a referida unidade federada **denunciou, parcialmente**, por meio do Decreto nº 29.966, de 4 de setembro de 2020, a partir de 1º de outubro de 2020, **o Protocolo ICMS 14/06**, de 14 de setembro de 2006, **exclusivamente, em relação ao seguinte produto**:
 
-<table><tbody><tr><td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>02.024.00</p> </td> <td> <p>2204</p> </td> <td> <p>Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas.</p> </td> </tr></tbody></table>
+| CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 02.024.00 | 2204 | Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas. |
 
 BRUNO PESSANHA NEGRIS

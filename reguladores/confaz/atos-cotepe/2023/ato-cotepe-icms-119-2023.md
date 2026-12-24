@@ -29,7 +29,12 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do R
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>RJ</p> </td> <td> <p>68.915.891/0001-40</p> </td> <td> <p>84.940.356</p> </td> <td> <p>TECHNIP BRASIL – ENGENHARIA, INSTALAÇÕES E APOIO MARÍTIMO LTDA</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>RJ</p> </td> <td> <p>40.269.114/0001-56</p> </td> <td> <p>12.136.676</p> </td> <td> <p>METROL TECHNOLOGY (BRAZIL OPERATIONS) LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>24</td><td>RJ</td><td>68.915.891/0001-40</td><td>84.940.356</td><td>TECHNIP BRASIL – ENGENHARIA, INSTALAÇÕES E APOIO MARÍTIMO LTDA</td></tr>
+<tr><td>25</td><td>RJ</td><td>40.269.114/0001-56</td><td>12.136.676</td><td>METROL TECHNOLOGY (BRAZIL OPERATIONS) LTDA</td></tr>
+</table>
 
 ”.
 

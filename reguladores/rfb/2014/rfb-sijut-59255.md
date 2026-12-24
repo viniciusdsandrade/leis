@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59255/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59255/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59255"
-sha256_texto: "60472a8ac1fe7a7e66ff88f4479fc2337a7253a43c408d1bb084de65f54e43f8"
+sha256_texto: "9683725c7f257857759bbcfa6c25367ff3826960e6c194d2ee7d48487799cf8c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 315, de 9 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LOMMEL  			EMPREENDIMENTOS COMERCIAS S/A EM RECUPERAÇÃO  			JUDICIAL</p>  		</td>  		<td>  			<p>07.205.428/0001-10</p>  		</td>  		<td>  			<p>19515.721040/2014-21</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| LOMMEL EMPREENDIMENTOS COMERCIAS S/A EM RECUPERAÇÃO JUDICIAL | 07.205.428/0001-10 | 19515.721040/2014-21 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 42, de 29 de setembro de 2014, publicado no DOU nº 191, de 3 de outubro de 2014, pág. 102, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

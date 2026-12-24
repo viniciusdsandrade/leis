@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67933"
-sha256_texto: "4f839984356a30f237645671705dd801b8a5c97893c48fdbbd47c7885b9ac040"
+sha256_texto: "8edc819609bd47315f49224f3e1eef758783d0485575e756933bb02dda8677f4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 68, de 14 de setembro de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso da comp
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENATA  			SILVA VIANA CORREIA</p>  		</td>  		<td>  			<p>054.170.977-13</p>  		</td>  		<td>  			<p>10074.720236/2015-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JORGE  			SILVINO FERREIRA</p>  		</td>  		<td>  			<p>125.512.967-06</p>  		</td>  		<td>  			<p>10074.720205/2015-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THIAGO  			OLIVEIRA GOMES MATTOS</p>  		</td>  		<td>  			<p>154.693.497-99</p>  		</td>  		<td>  			<p>17284.720306/2015-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			LUIZ FERNANDES DO COUTO</p>  		</td>  		<td>  			<p>005.642.527-94</p>  		</td>  		<td>  			<p>17284.720366/2015-57</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RENATA SILVA VIANA CORREIA | 054.170.977-13 | 10074.720236/2015-41 |
+| JORGE SILVINO FERREIRA | 125.512.967-06 | 10074.720205/2015-90 |
+| THIAGO OLIVEIRA GOMES MATTOS | 154.693.497-99 | 17284.720306/2015-34 |
+| JOSE LUIZ FERNANDES DO COUTO | 005.642.527-94 | 17284.720366/2015-57 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

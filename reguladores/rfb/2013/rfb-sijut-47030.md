@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47030/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47030/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47030"
-sha256_texto: "769bf691de1b1f68e07b3a62fdd506896f04fec9ed0b912ba4afedce89e32685"
+sha256_texto: "6b5c14668985cc1646ea8a83cc8062fa63feea7d970fb402f2872867a0de560d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 1, de 15 de outubro de 2013
@@ -43,8 +43,14 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>044.290.605-68 </p>    </td>   </tr>   <tr>    <td>    <p>408.142.974-04 </p>    </td>   </tr>  </table>
+044.290.605-68
+
+408.142.974-04
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.776.125/0001-08 </p>    </td>    <td>    <p>01.043.217/0001-41 </p>    </td>    <td>    <p>01.066.033/0001-05 </p>    </td>   </tr>   <tr>    <td>    <p>01.124.948/0001-11 </p>    </td>    <td>    <p>01.401.582/0001-80 </p>    </td>    <td>    <p>02.953.448/0001-55 </p>    </td>   </tr>   <tr>    <td>    <p>13.408.042/0001-08 </p>    </td>    <td>    <p>13.533.532/0001-06 </p>    </td>    <td>    <p>33.997.529/0001-80 </p>    </td>   </tr>   <tr>    <td>    <p>40.468.670/0001-51 </p>    </td>    <td>    <p>96.786.850/0001-36 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.776.125/0001-08 | 01.043.217/0001-41 | 01.066.033/0001-05 |
+| --- | --- | --- |
+| 01.124.948/0001-11 | 01.401.582/0001-80 | 02.953.448/0001-55 |
+| 13.408.042/0001-08 | 13.533.532/0001-06 | 33.997.529/0001-80 |
+| 40.468.670/0001-51 | 96.786.850/0001-36 |  |

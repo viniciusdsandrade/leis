@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.9.9.20.0.0</p></td>      <td rowspan="1" colspan="1"><p>Retribuição pela Tributação, Fiscalização, Arrecadação, Cobrança e Recolhimento das Contribuições Sociais de Terceiros.</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.9.9.20.0.0 | Retribuição pela Tributação, Fiscalização, Arrecadação, Cobrança e Recolhimento das Contribuições Sociais de Terceiros. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos retroativamente a 1º de janeiro de 2022.
 

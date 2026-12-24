@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43446/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43446/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43446"
-sha256_texto: "6abe53f2ff0b09849450c59d60c1bc70480d822dc6969c25fc28d6261ef690b8"
+sha256_texto: "ca2ebf93413b01911cedaddab569f6a89dbaa42ed0c7612836aaa52290e1c6e5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 113, de 1º de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 3.024 (três mil e vinte quatro) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados:
 
-<table>   <tr>    <td>    <p> Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>3.024</p>    </td>    <td>    <p>252</p>    </td>    <td>    <p>Uísque    Cardhu</p>    </td>    <td>    <p>Uísque Escocês, em caixas de 12 garrafas de 1000 ml    40 GL Single Malt idade de 8 a 12 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.024 | 252 | Uísque Cardhu | Uísque Escocês, em caixas de 12 garrafas de 1000 ml 40 GL Single Malt idade de 8 a 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -21,6 +21,8 @@ A SECRETÁRIA-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renato Alves de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>Executar atividades de transporte aéreo nas viagens presidenciais</p></td>      <td rowspan="1" colspan="1"><p>Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>30/06/2027</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Orgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Renato Alves de Oliveira | Coordenação-Geral de Transporte Aéreo | Executar atividades de transporte aéreo nas viagens presidenciais | Presidência da República | 30/06/2027 |
 
 MARIA LAURA DA ROCHA

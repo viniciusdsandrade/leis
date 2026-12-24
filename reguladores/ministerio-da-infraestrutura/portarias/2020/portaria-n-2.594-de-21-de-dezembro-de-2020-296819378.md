@@ -25,7 +25,12 @@ O MINISTRO DE ESTADO DA INFRAESTRUTURA, SUBSTITUTO, no uso das atribuições que
 
 **Art. 2º** O quantitativo de vagas por cargo e classe de cada carreira, destinadas à promoção de que trata o art. 1º desta portaria, são os constantes do quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Vagas Disponíveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista em Infraestrutura de Transportes</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p><p>B</p></td>      <td rowspan="1" colspan="1"><p>132</p><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p><p>B</p></td>      <td rowspan="1" colspan="1"><p>33</p><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico de Suporte em Infraestrutura de Transportes</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p><p>B</p></td>      <td rowspan="1" colspan="1"><p>373</p><p>695</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Administrativo</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p><p>B</p></td>      <td rowspan="1" colspan="1"><p>16</p><p>4</p></td>     </tr>    </tbody>   </table>
+| Cargo | Classe | Vagas Disponíveis |
+| --- | --- | --- |
+| Analista em Infraestrutura de Transportes | ESPECIAL<br>B | 132<br>61 |
+| Analista Administrativo | ESPECIAL<br>B | 33<br>30 |
+| Técnico de Suporte em Infraestrutura de Transportes | ESPECIAL<br>B | 373<br>695 |
+| Técnico Administrativo | ESPECIAL<br>B | 16<br>4 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

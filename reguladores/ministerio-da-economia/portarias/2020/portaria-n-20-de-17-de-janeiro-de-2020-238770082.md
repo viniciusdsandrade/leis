@@ -29,4 +29,68 @@ MARINA BRITO BATTILANI
 
 ## ANEXO II — Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança da Fundação Jorge Duprat Figueiredo de Segurança e Medicina do Trabalho - FUNDACENTRO
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td><p>DAS/FCPE/FG</p></td></tr><tr><td><p>Presidência</p></td><td><p>1</p></td><td><p>Presidente</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p>Assessoria</p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Gerenciamento de Projetos Estratégicos</p></td><td><p>1</p></td><td><p>Gerente de Projeto</p></td><td><p>FCPE 103.4</p></td></tr><tr><td><p>Coordenação de Planejamento Estratégico</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Auditoria Interna</p></td><td><p>1</p></td><td><p>Auditor-Chefe</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Assistente</p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Procuradoria Federal</p></td><td><p>1</p></td><td><p>Procurador-Chefe</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Assistente</p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Corregedoria</p></td><td><p>1</p></td><td><p>Corregedor</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Diretoria de Administração e Finanças</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Serviço de Apoio à Diretoria</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE-101.1</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Coordenação de Administração</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Compras</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Logística</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Material e Patrimônio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Gestão de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Desenvolvimento de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Administração de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Contabilidade</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Diretoria de Pesquisa Aplicada</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Serviço de Apoio à Diretoria</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação-Geral de Projetos Estratégicos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Gestão de Projetos Estratégicos</p></td><td><p>3</p></td><td><p>Coordenador de Projeto</p></td><td><p>FCPE 103.3</p></td></tr><tr><td><p>Coordenação de Projetos</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Gestão de Projetos</p></td><td><p>3</p></td><td><p>Chefe de Projeto II</p></td><td><p>FCPE 103.2</p></td></tr><tr><td><p>Serviço de Laboratórios de Apoio à Pesquisa</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Laboratório de EPI</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Epidemiologia e Estatística</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Diretoria Conhecimento e Tecnologia</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Assessoria</p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-2</p></td></tr><tr><td><p>Coordenação-Geral de Difusão de Conhecimento e Educação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Serviço de Cursos e Eventos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Publicação e RBSO</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Biblioteca e Documentação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Tecnologia - Infraestrutura e Comunicações</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Tecnologia - Desenvolvimento e Negócios</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Centro Regional Sul - Santa Catarina</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Centro Regional Sudeste I - Rio de Janeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Centro Regional Sudeste II - Minas Gerais</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Centro Regional Centro-Oeste - Distrito Federal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Centro Regional Nordeste -Pernambuco</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Escritório Avançado Norte - Pará</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção da Bahia</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção do Espírito Santo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção do Mato Grosso do Sul</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção de Campinas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção da Baixada Santista</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção do Paraná</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr><tr><td><p>Unidade Descentralizada em Extinção do Rio Grande do Sul</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FG-1</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO CARGO/FUNÇÃO | DAS/FCPE/FG |
+| --- | --- | --- | --- |
+| Presidência | 1 | Presidente | DAS 101.6 |
+| Assessoria | 1 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | FCPE 102.4 |
+|  | 2 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Chefe | FCPE 101.1 |
+|  | 2 | Chefe | FG-1 |
+| Gerenciamento de Projetos Estratégicos | 1 | Gerente de Projeto | FCPE 103.4 |
+| Coordenação de Planejamento Estratégico | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Comunicação Social | 1 | Chefe | FCPE 101.1 |
+| Auditoria Interna | 1 | Auditor-Chefe | FCPE 101.4 |
+| Assistente | 1 | Assistente | FCPE 102.2 |
+| Procuradoria Federal | 1 | Procurador-Chefe | FCPE 101.4 |
+| Assistente | 1 | Assistente | FCPE 102.2 |
+| Corregedoria | 1 | Corregedor | FCPE 101.3 |
+| Diretoria de Administração e Finanças | 1 | Diretor | DAS 101.5 |
+| Serviço de Apoio à Diretoria | 1 | Chefe | FCPE-101.1 |
+|  | 3 | Chefe | FG-1 |
+|  | 3 | Chefe | FG-2 |
+| Coordenação de Administração | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Compras | 1 | Chefe | FCPE 101.1 |
+| Serviço de Logística | 1 | Chefe | FCPE 101.1 |
+| Serviço de Material e Patrimônio | 1 | Chefe | FCPE 101.1 |
+| Serviço de Gestão de Contratos | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Gestão de Pessoas | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Desenvolvimento de Pessoas | 1 | Chefe | FCPE 101.1 |
+| Serviço de Administração de Pessoas | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Orçamento e Finanças | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Execução Orçamentária e Financeira | 1 | Chefe | FCPE 101.1 |
+| Serviço de Contabilidade | 1 | Chefe | FCPE 101.1 |
+| Diretoria de Pesquisa Aplicada | 1 | Diretor | DAS 101.5 |
+|  | 1 | Chefe | FG-1 |
+|  | 1 | Chefe | FG-2 |
+| Serviço de Apoio à Diretoria | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Projetos Estratégicos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Gestão de Projetos Estratégicos | 3 | Coordenador de Projeto | FCPE 103.3 |
+| Coordenação de Projetos | 1 | Coordenador | FCPE 101.3 |
+| Gestão de Projetos | 3 | Chefe de Projeto II | FCPE 103.2 |
+| Serviço de Laboratórios de Apoio à Pesquisa | 1 | Chefe | FCPE 101.1 |
+| Serviço de Laboratório de EPI | 1 | Chefe | FCPE 101.1 |
+| Serviço de Epidemiologia e Estatística | 1 | Chefe | FCPE 101.1 |
+| Diretoria Conhecimento e Tecnologia | 1 | Diretor | DAS 101.5 |
+| Assessoria | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Chefe | FG-1 |
+|  | 1 | Chefe | FG-2 |
+| Coordenação-Geral de Difusão de Conhecimento e Educação | 1 | Coordenador-Geral | FCPE 101.4 |
+| Serviço de Cursos e Eventos | 1 | Chefe | FCPE 101.1 |
+| Serviço de Publicação e RBSO | 1 | Chefe | FCPE 101.1 |
+| Serviço de Biblioteca e Documentação | 1 | Chefe | FCPE 101.1 |
+| Serviço de Tecnologia - Infraestrutura e Comunicações | 1 | Chefe | FCPE 101.1 |
+| Serviço de Tecnologia - Desenvolvimento e Negócios | 1 | Chefe | FCPE 101.1 |
+| Centro Regional Sul - Santa Catarina | 1 | Chefe | DAS 101.4 |
+| Centro Regional Sudeste I - Rio de Janeiro | 1 | Chefe | DAS 101.4 |
+| Centro Regional Sudeste II - Minas Gerais | 1 | Chefe | DAS 101.4 |
+| Centro Regional Centro-Oeste - Distrito Federal | 1 | Chefe | DAS 101.4 |
+| Centro Regional Nordeste -Pernambuco | 1 | Chefe | DAS 101.4 |
+| Escritório Avançado Norte - Pará | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção da Bahia | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção do Espírito Santo | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção do Mato Grosso do Sul | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção de Campinas | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção da Baixada Santista | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção do Paraná | 1 | Chefe | FG-1 |
+| Unidade Descentralizada em Extinção do Rio Grande do Sul | 1 | Chefe | FG-1 |

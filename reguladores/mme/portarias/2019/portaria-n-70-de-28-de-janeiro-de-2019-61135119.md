@@ -135,8 +135,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Fernando Mano da Silva</p></td><td><p>CPF: 690.436.121-20</p></td></tr><tr><td><p>Representante legal: Alessandro Gregori Filho</p></td><td><p>CPF: 286.054.178/03</p></td></tr><tr><td><p>Responsável técnico: Júlio Cezar Lemes Pinto</p></td><td><p>CPF: 725.211.126-15</p></td></tr><tr><td><p>Contador: Daniela Ribeiro Mendes</p></td><td><p>CPF: 189.024.198-94</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>100.933.260,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>144.594.780,00</p></td></tr><tr><td><p>Outros</p></td><td><p>26.455.610,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>271.983.650,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>93.445.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>132.133.380,00</p></td></tr><tr><td><p>Outros</p></td><td><p>25.489.980,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>251.068.360,00</p></td></tr><tr><td><p>Período de execução do projeto: De 4 de novembro de 2021 a 4 de dezembro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Fernando Mano da Silva | CPF: 690.436.121-20 |
+| Representante legal: Alessandro Gregori Filho | CPF: 286.054.178/03 |
+| Responsável técnico: Júlio Cezar Lemes Pinto | CPF: 725.211.126-15 |
+| Contador: Daniela Ribeiro Mendes | CPF: 189.024.198-94 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 100.933.260,00 |
+| Serviços | 144.594.780,00 |
+| Outros | 26.455.610,00 |
+| Total (1) | 271.983.650,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 93.445.000,00 |
+| Serviços | 132.133.380,00 |
+| Outros | 25.489.980,00 |
+| Total (2) | 251.068.360,00 |
+| Período de execução do projeto: De 4 de novembro de 2021 a 4 de dezembro de 2023. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Pessoa Jurídica Controladora da Empresa Titular do Projeto (Cia. Aberta)</p></td></tr><tr><td><p>Razão Social</p><p>CPFL Geração de Energia S.A.</p></td><td><p>CNPJ</p><p>03.953.509/0001-47</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |
+| --- | --- |
+| Pessoa Jurídica Controladora da Empresa Titular do Projeto (Cia. Aberta) |  |
+| Razão Social<br>CPFL Geração de Energia S.A. | CNPJ<br>03.953.509/0001-47 |

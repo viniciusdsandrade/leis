@@ -23,7 +23,15 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 **Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Pixel TI Indústria e Comércio e Produtos Eletrônicos Ltda, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 05.554.082/0001-30, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Gateway IoT</p></td><td><p>CMA10WZ</p></td></tr><tr><td><p>Sirene com flash IoT</p></td><td><p>CMA0030Z</p></td></tr><tr><td><p>Extensor de sinal IoT</p></td><td><p>CMA200Z</p></td></tr><tr><td><p>Interruptor microprocessado IoT</p></td><td><p>CMA090Z</p></td></tr><tr><td><p>Scanner microprocessado IoT</p></td><td><p>C001SLE</p></td></tr><tr><td><p>Beacon microprocessado IoT</p></td><td><p>C001BLE</p></td></tr><tr><td><p>Tomada inteligente microcontrolada IoT</p></td><td><p>CMA070Z</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Gateway IoT | CMA10WZ |
+| Sirene com flash IoT | CMA0030Z |
+| Extensor de sinal IoT | CMA200Z |
+| Interruptor microprocessado IoT | CMA090Z |
+| Scanner microprocessado IoT | C001SLE |
+| Beacon microprocessado IoT | C001BLE |
+| Tomada inteligente microcontrolada IoT | CMA070Z |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência em Alta Complexidade no Tratamento Reparador da Lipodistrofia do Portador de HIV/AIDS, o estabelecimento descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Estado da Saúde de São Paulo/ Hospital Estadual de Diadema Hospital Serraria/ Diadema/SP</p></td>      <td rowspan="1" colspan="1"><p>2084163</p></td>      <td rowspan="1" colspan="1"><p>46.374.500/0136-87</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência em Alta Complexidade no Tratamento Reparador da Lipodistrofia do Portador de HIV/AIDS.</p></td>      <td rowspan="1" colspan="1"><p>11.04</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| Secretaria de Estado da Saúde de São Paulo/ Hospital Estadual de Diadema Hospital Serraria/ Diadema/SP | 2084163 | 46.374.500/0136-87 | Unidade de Assistência em Alta Complexidade no Tratamento Reparador da Lipodistrofia do Portador de HIV/AIDS. | 11.04 |
 
 **Art. 2º** O custeio do impacto financeiro gerado por esta habilitação no valor de R$ 92.682,72 (noventa e dois mil seiscentos e oitenta e dois reais e setenta e dois centavos) ao ano, já está alocado no teto do Gestor Estadual conforme Portaria GM/MS nº 116, de 22 de janeiro de 2009, não acarretando assim impacto financeiro adicional para o Ministério da Saúde.
 

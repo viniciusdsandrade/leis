@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52022/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52022/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52022"
-sha256_texto: "842fa3e96a12c7cb26c10c19c8164e165b3efc3e5c2ffabbe14ae7dd470b8838"
+sha256_texto: "a65f5dd864fab987f3bae5c7e6b247e125a5b4c5abf159c0d0d4f53aee20eb48"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 4, de 28 de abril de 2014
@@ -43,4 +43,6 @@ Saldo devedor equivalente a, pelo menos, três parcelas consecutivas do Paes ou 
 
 Relação das jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.234.964/0001-02</p>    </td>    <td>    <p>00.434.047/0001-63</p>    </td>    <td>    <p>02.621.955/0001-91</p>    </td>    <td>    <p>77.215.036/0001-17</p>    </td>   </tr>   <tr>    <td>    <p>78.578.101/0001-31</p>    </td>    <td>    <p>78.624.863/0001-27</p>    </td>    <td>    <p>xxxxxxxxxxxxxxxxx</p>    </td>    <td>    <p>xxxxxxxxxxxxxxxxx</p>    </td>   </tr>  </table>
+| 00.234.964/0001-02 | 00.434.047/0001-63 | 02.621.955/0001-91 | 77.215.036/0001-17 |
+| --- | --- | --- | --- |
+| 78.578.101/0001-31 | 78.624.863/0001-27 | xxxxxxxxxxxxxxxxx | xxxxxxxxxxxxxxxxx |

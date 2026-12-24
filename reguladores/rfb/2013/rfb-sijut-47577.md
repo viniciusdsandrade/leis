@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47577/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47577/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47577"
-sha256_texto: "43eaa8b50aa34e9e1b1f1adc1a353ae458ba573884cc9dbed45db65ca407df2c"
+sha256_texto: "f4c8b448fdea45ec1760d9c43b727784e8d807963d79908e3ce5173784ffaad5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 46, de 6 de novembro de 2013
@@ -27,7 +27,11 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 2º** - O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>RECIPIENTES( em ml) </p>    </td>   </tr>   <tr>    <td>    <p>SANTANA DA SERRA (CARVALHO) </p>    </td>    <td>    <p>50,125,375,500,600,700,750 e    1000 </p>    </td>   </tr>   <tr>    <td>    <p>SANTANA DA SERRA OURO    (CASTANHEIRA) </p>    </td>    <td>    <p>50,125,375,500,600,700,750 e    1000 </p>    </td>   </tr>   <tr>    <td>    <p>SANTANA DA SERRA PRATA </p>    </td>    <td>    <p>50,125,375,500,600,700,750 e 1000 </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | RECIPIENTES( em ml) |
+| --- | --- |
+| SANTANA DA SERRA (CARVALHO) | 50,125,375,500,600,700,750 e 1000 |
+| SANTANA DA SERRA OURO (CASTANHEIRA) | 50,125,375,500,600,700,750 e 1000 |
+| SANTANA DA SERRA PRATA | 50,125,375,500,600,700,750 e 1000 |
 
 **Art. 3º** - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>NO_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CODIGO_EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL_PROGRAMATICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>BREJO SANTO</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE BREJO SANTO</p></td>      <td rowspan="1" colspan="1"><p>11352025000120003</p></td>      <td rowspan="1" colspan="1"><p>249.838,00</p></td>      <td rowspan="1" colspan="1"><p>41380011</p></td>      <td rowspan="1" colspan="1"><p>249.838,00</p></td>      <td rowspan="1" colspan="1"><p>10301501985810023</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CODIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | BREJO SANTO | FUNDO MUNICIPAL DE SAUDE DE BREJO SANTO | 11352025000120003 | 249.838,00 | 41380011 | 249.838,00 | 10301501985810023 |

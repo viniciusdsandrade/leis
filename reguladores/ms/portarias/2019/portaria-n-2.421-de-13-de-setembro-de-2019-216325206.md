@@ -41,4 +41,54 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>TIPO DE GESTÃO</p></td><td><p>RECURSO MENSAL SUSPENSO</p></td></tr><tr><td><p>120040</p></td><td><p>AC</p></td><td><p>RIO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 14.850,00</p></td></tr><tr><td><p>270070</p></td><td><p>AL</p></td><td><p>BATALHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>270510</p></td><td><p>AL</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>270670</p></td><td><p>AL</p></td><td><p>PENEDO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>130240</p></td><td><p>AM</p></td><td><p>LÁBREA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>290380</p></td><td><p>BA</p></td><td><p>BOA VISTA DO TUPIM</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>290500</p></td><td><p>BA</p></td><td><p>CACULÉ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>292170</p></td><td><p>BA</p></td><td><p>MORRO DO CHAPÉU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>292950</p></td><td><p>BA</p></td><td><p>SÃO SEBASTIÃO DO PASSÉ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 16.500,00</p></td></tr><tr><td><p>230840</p></td><td><p>CE</p></td><td><p>MISSÃO VELHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>231130</p></td><td><p>CE</p></td><td><p>QUIXADÁ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>231160</p></td><td><p>CE</p></td><td><p>REDENÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>521890</p></td><td><p>GO</p></td><td><p>RUBIATABA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>210120</p></td><td><p>MA</p></td><td><p>BACABAL</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>210160</p></td><td><p>MA</p></td><td><p>BARRA DO CORDA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>211300</p></td><td><p>MA</p></td><td><p>VITORINO FREIRE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>313580</p></td><td><p>MG</p></td><td><p>JEQUITINHONHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>313760</p></td><td><p>MG</p></td><td><p>LAGOA SANTA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>314820</p></td><td><p>MG</p></td><td><p>PATROCÍNIO DO MURIAÉ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>500100</p></td><td><p>MS</p></td><td><p>APARECIDA DO TABOADO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>150220</p></td><td><p>PA</p></td><td><p>CAPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>150810</p></td><td><p>PA</p></td><td><p>TUCURUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>150835</p></td><td><p>PA</p></td><td><p>VITÓRIA DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>250430</p></td><td><p>PB</p></td><td><p>CATOLÉ DO ROCHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>250440</p></td><td><p>PB</p></td><td><p>CONCEIÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>250560</p></td><td><p>PB</p></td><td><p>DIAMANTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>250915</p></td><td><p>PB</p></td><td><p>MARIZÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>250940</p></td><td><p>PB</p></td><td><p>MOGEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>250960</p></td><td><p>PB</p></td><td><p>MONTE HOREBE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>260100</p></td><td><p>PE</p></td><td><p>ANGELIM</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>260790</p></td><td><p>PE</p></td><td><p>JABOATÃO DOS GUARARAPES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>261090</p></td><td><p>PE</p></td><td><p>PESQUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>261390</p></td><td><p>PE</p></td><td><p>SERRA TALHADA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>410442</p></td><td><p>PR</p></td><td><p>CANDÓI</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>410660</p></td><td><p>PR</p></td><td><p>CRUZEIRO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 11.000,00</p></td></tr><tr><td><p>330025</p></td><td><p>RJ</p></td><td><p>ARRAIAL DO CABO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>330225</p></td><td><p>RJ</p></td><td><p>ITATIAIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 17.600,00</p></td></tr><tr><td><p>330300</p></td><td><p>RJ</p></td><td><p>MIRACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>330455</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>330520</p></td><td><p>RJ</p></td><td><p>SÃO PEDRO DA ALDEIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 17.600,00</p></td></tr><tr><td><p>240020</p></td><td><p>RN</p></td><td><p>AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>240320</p></td><td><p>RN</p></td><td><p>DOUTOR SEVERIANO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>240450</p></td><td><p>RN</p></td><td><p>GUAMARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 11.000,00</p></td></tr><tr><td><p>110002</p></td><td><p>RO</p></td><td><p>ARIQUEMES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>432240</p></td><td><p>RS</p></td><td><p>URUGUAIANA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>350250</p></td><td><p>SP</p></td><td><p>APARECIDA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 9.900,00</p></td></tr><tr><td><p>353470</p></td><td><p>SP</p></td><td><p>OURINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>355070</p></td><td><p>SP</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.200,00</p></td></tr><tr><td><p>355640</p></td><td><p>SP</p></td><td><p>VARGEM GRANDE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 14.850,00</p></td></tr></table>
+| IBGE | UF | Município | TIPO DE GESTÃO | RECURSO MENSAL SUSPENSO |
+| --- | --- | --- | --- | --- |
+| 120040 | AC | RIO BRANCO | MUNICIPAL | R$ 14.850,00 |
+| 270070 | AL | BATALHA | MUNICIPAL | R$ 9.900,00 |
+| 270510 | AL | MATRIZ DE CAMARAGIBE | MUNICIPAL | R$ 9.900,00 |
+| 270670 | AL | PENEDO | MUNICIPAL | R$ 13.200,00 |
+| 130240 | AM | LÁBREA | MUNICIPAL | R$ 9.900,00 |
+| 290380 | BA | BOA VISTA DO TUPIM | MUNICIPAL | R$ 9.900,00 |
+| 290500 | BA | CACULÉ | MUNICIPAL | R$ 9.900,00 |
+| 292170 | BA | MORRO DO CHAPÉU | MUNICIPAL | R$ 13.200,00 |
+| 292950 | BA | SÃO SEBASTIÃO DO PASSÉ | MUNICIPAL | R$ 16.500,00 |
+| 230840 | CE | MISSÃO VELHA | MUNICIPAL | R$ 9.900,00 |
+| 231130 | CE | QUIXADÁ | MUNICIPAL | R$ 13.200,00 |
+| 231160 | CE | REDENÇÃO | MUNICIPAL | R$ 13.200,00 |
+| 521890 | GO | RUBIATABA | MUNICIPAL | R$ 9.900,00 |
+| 210120 | MA | BACABAL | MUNICIPAL | R$ 13.200,00 |
+| 210160 | MA | BARRA DO CORDA | MUNICIPAL | R$ 13.200,00 |
+| 211300 | MA | VITORINO FREIRE | MUNICIPAL | R$ 13.200,00 |
+| 313580 | MG | JEQUITINHONHA | MUNICIPAL | R$ 13.200,00 |
+| 313760 | MG | LAGOA SANTA | MUNICIPAL | R$ 9.900,00 |
+| 314820 | MG | PATROCÍNIO DO MURIAÉ | MUNICIPAL | R$ 9.900,00 |
+| 500100 | MS | APARECIDA DO TABOADO | MUNICIPAL | R$ 8.250,00 |
+| 150220 | PA | CAPANEMA | MUNICIPAL | R$ 9.900,00 |
+| 150810 | PA | TUCURUÍ | MUNICIPAL | R$ 9.900,00 |
+| 150835 | PA | VITÓRIA DO XINGU | MUNICIPAL | R$ 8.250,00 |
+| 250430 | PB | CATOLÉ DO ROCHA | MUNICIPAL | R$ 13.200,00 |
+| 250440 | PB | CONCEIÇÃO | MUNICIPAL | R$ 9.900,00 |
+| 250560 | PB | DIAMANTE | MUNICIPAL | R$ 8.250,00 |
+| 250915 | PB | MARIZÓPOLIS | MUNICIPAL | R$ 9.900,00 |
+| 250940 | PB | MOGEIRO | MUNICIPAL | R$ 8.250,00 |
+| 250960 | PB | MONTE HOREBE | MUNICIPAL | R$ 8.250,00 |
+| 260100 | PE | ANGELIM | MUNICIPAL | R$ 8.250,00 |
+| 260790 | PE | JABOATÃO DOS GUARARAPES | MUNICIPAL | R$ 13.200,00 |
+| 261090 | PE | PESQUEIRA | MUNICIPAL | R$ 13.200,00 |
+| 261390 | PE | SERRA TALHADA | MUNICIPAL | R$ 13.200,00 |
+| 410442 | PR | CANDÓI | MUNICIPAL | R$ 9.900,00 |
+| 410660 | PR | CRUZEIRO DO OESTE | MUNICIPAL | R$ 11.000,00 |
+| 330025 | RJ | ARRAIAL DO CABO | MUNICIPAL | R$ 13.200,00 |
+| 330225 | RJ | ITATIAIA | MUNICIPAL | R$ 17.600,00 |
+| 330300 | RJ | MIRACEMA | MUNICIPAL | R$ 8.250,00 |
+| 330455 | RJ | RIO DE JANEIRO | MUNICIPAL | R$ 13.200,00 |
+| 330520 | RJ | SÃO PEDRO DA ALDEIA | MUNICIPAL | R$ 17.600,00 |
+| 240020 | RN | AÇU | MUNICIPAL | R$ 13.200,00 |
+| 240320 | RN | DOUTOR SEVERIANO | MUNICIPAL | R$ 8.250,00 |
+| 240450 | RN | GUAMARÉ | MUNICIPAL | R$ 11.000,00 |
+| 110002 | RO | ARIQUEMES | MUNICIPAL | R$ 13.200,00 |
+| 432240 | RS | URUGUAIANA | MUNICIPAL | R$ 9.900,00 |
+| 350250 | SP | APARECIDA | MUNICIPAL | R$ 9.900,00 |
+| 353470 | SP | OURINHOS | MUNICIPAL | R$ 13.200,00 |
+| 355070 | SP | SÃO SEBASTIÃO | MUNICIPAL | R$ 13.200,00 |
+| 355640 | SP | VARGEM GRANDE DO SUL | MUNICIPAL | R$ 14.850,00 |

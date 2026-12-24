@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TATIANA HERRERIAS</p></td>      <td rowspan="1" colspan="1"><p>9,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FABIANA DALLA VECCHIA GENVIGIR</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>HELOISA PAMPLONA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>MICHELLE LIMA GARCEZ</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>DAIANE FÁTIMA ENGEL</p></td>      <td rowspan="1" colspan="1"><p>8,41</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | TATIANA HERRERIAS | 9,23 |
+| 2º | FABIANA DALLA VECCHIA GENVIGIR | 8,76 |
+| 3º | HELOISA PAMPLONA CUNHA | 8,68 |
+| 4º | MICHELLE LIMA GARCEZ | 8,68 |
+| 5º | DAIANE FÁTIMA ENGEL | 8,41 |
 
 Lista de Pessoas com Deficiência:
 

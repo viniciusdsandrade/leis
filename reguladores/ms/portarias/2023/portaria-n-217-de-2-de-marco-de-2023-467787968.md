@@ -35,7 +35,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 4º da Portaria SAES/MS nº 410, de 4 de maio de 2020, publicada no Diário Oficial da União nº 85, de 6 de maio de 2020, seção 1, página 77, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 DF 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Elber Rocha Barbosa Júnior, nefrologia, CRM 13257 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 20 DF 04
+
+I - responsável técnico: Elber Rocha Barbosa Júnior, nefrologia, CRM 13257 - DF.
 
 **Parágrafo único.** Luiz Roberto de Sousa Ulisses, nefrologista, CRM 21701 - DF, responsável técnico da referida equipe de transplante por meio do art. 1º da Portaria SAES/MS nº 1.092, de 23 de novembro de 2020, publicada no Diário Oficial da União nº 227, de 27 de novembro de 2020, página 193, será excluído.
 

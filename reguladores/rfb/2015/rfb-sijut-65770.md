@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65770/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65770/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65770"
-sha256_texto: "b5dfa5c956794ef7cad20c2d297c325f4c5de8ecbb1e84be45ae5c872a5f3969"
+sha256_texto: "5e817428d6ad32ba54b3e68fb2d9488bec3470f9aff9f015d380bbb9eadd03b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 18, de 1º de julho de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 Art. Único. Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir identificada, considerada inexistente de fato nos termos da alínea “b” do inciso II do artigo 27, da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, pelo fato de não ser localizada no endereço constante do CNPJ, além de não ser localizado o seu representante no CNPJ, conforme apurado no processo administrativo nº 10845.722659/2015-27:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHARLES  			ANDRESS MATTEI 23012309888</p>  		</td>  		<td>  			<p>12.973.417/0001-10</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| CHARLES ANDRESS MATTEI 23012309888 | 12.973.417/0001-10 |
 
 HAILTON DE PAULA

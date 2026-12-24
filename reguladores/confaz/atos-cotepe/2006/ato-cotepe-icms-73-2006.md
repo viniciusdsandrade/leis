@@ -25,39 +25,121 @@ Registro ECF n° 087. Alteração de registro do ECF de marca Itautec, tipo ECF-
 
 1\. IDENTIFICAÇÃO DO FABRICANTE
 
-<table><tr><td>     <p>           Razão Social     </p>    </td>    <td>     <p>      1.2.     CNPJ     </p>    </td>   </tr><tr><td>     <p>      ITAUTEC S/A – GRUPO ITAUTEC     </p>    </td>    <td>     <p>      54.526.082.0004-84     </p>    </td>   </tr></table>
+| Razão Social | 1.2. CNPJ |
+| --- | --- |
+| ITAUTEC S/A – GRUPO ITAUTEC | 54.526.082.0004-84 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>      EQUIPAMENTO     </p>    </td>    <td colspan="3">     <p>      SOFTWARE BÁSICO     </p>    </td>   </tr><tr><td>     <p>      MARCA     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      MODELO     </p>    </td>    <td>     <p>      VERSÃO     </p>    </td>    <td>     <p>      CHECKSUM     </p>    </td>    <td>     <p>      MEMÓRIA     </p>    </td>   </tr><tr><td>     <p>      ITAUTEC     </p>    </td>    <td>     <p>             ECF-IF       </p><p></p>               </td>    <td>     <p>      INFOWAY 1E T1     </p>    </td>    <td>     <p>      01.01.04     </p>    </td>    <td>     <p>      0200 hex     </p>    </td>    <td>     <p>      TMS27C4001, 27C040 ou equivalente     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>ITAUTEC</td><td>ECF-IF</td><td>INFOWAY 1E T1</td><td>01.01.04</td><td>0200 hex</td><td>TMS27C4001, 27C040 ou equivalente</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE BÁSICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CARACTERISTICAS     </p>    </td>    <td>     <p>      SITUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      3.1.     </p>    </td>    <td>     <p>      Cupom Fiscal para registro de prestação de serviço    de transporte de passageiro     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td>     <p>      3.2.       </p>    </td>    <td>     <p>      Símbolo de acumulação no Totalizador Geral     </p>    </td>    <td>     <p>       »     </p>    </td>   </tr><tr><td>     <p>      3.3.       </p>    </td>    <td>     <p>      Cancelamento, acréscimo e desconto no Comprovante    Não-Fiscal     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.4.       </p>    </td>    <td>     <p>      Identifica no documento fiscal o consumidor, pelo    CNPJ ou CPF, em campo próprio     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.5.       </p>    </td>    <td>     <p>      Autenticação     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td>     <p>      3.6.       </p>    </td>    <td>     <p>      Estorno de meio de pagamento     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.7.       </p>    </td>    <td>     <p>      Impressão de cheque     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 3.2. | Símbolo de acumulação no Totalizador Geral | » |
+| 3.3. | Cancelamento, acréscimo e desconto no Comprovante Não-Fiscal | Sim |
+| 3.4. | Identifica no documento fiscal o consumidor, pelo CNPJ ou CPF, em campo próprio | Sim |
+| 3.5. | Autenticação | Não |
+| 3.6. | Estorno de meio de pagamento | Sim |
+| 3.7. | Impressão de cheque | Não |
 
 3.8. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO
 
-<table><tr><td colspan="6">     <p>      CANCELAMENTO     </p>    </td>    <td colspan="4">     <p>      ACRÉSCIMO     </p>    </td>    <td colspan="4">     <p>      DESCONTO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom Emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em Emissão     </p>    </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td colspan="2">     <p>      Observação:     </p>    </td>    <td colspan="12">     <p>      Admite desconto e acréscimo em valor ou em    percentual.     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Admite desconto e acréscimo em valor ou em percentual.</td></tr>
+</table>
 
 3.9 TOTALIZADOR
 
-<table><tr><td>     <p>      QTD     </p>    </td>    <td>     <p>      TOTALIZADOR     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TOTALIZADOR GERAL     </p>    </td>    <td>     <p>      “TOTALIZADOR GERAL” na Leitura X e “GT” na Leitura    da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      VENDA BRUTA DIÁRIA     </p>    </td>    <td>     <p>      VENDA BRUTA DIÁRIA     </p>    </td>   </tr><tr><td>     <p>      16     </p>    </td>    <td>     <p>      PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO    ICMS E PELO ISSQN     </p>    </td>    <td>     <p>      para o ICMS: Tnn,nn%, onde nn,nn é o valor da    carga tributária correspondente;     </p>     <p>      para o ISSQN: Snn,nn%, onde nn,nn é o valor da    carga tributária correspondente;     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ISENTO ICMS     </p>    </td>    <td>     <p>      I1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      SUBSTITUIÇÃO TRIBUTÁRIA ICMS     </p>    </td>    <td>     <p>      F1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      NÃO INCIDÊNCIA ICMS     </p>    </td>    <td>     <p>      N1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ISENTO ISSQN     </p>    </td>    <td>     <p>      IS1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      SUBSTITUIÇÃO TRIBUTÁRIA ISSQN     </p>    </td>    <td>     <p>      FS1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      NÃO INCIDÊNCIA ISSQN     </p>    </td>    <td>     <p>      NS1     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TROCO     </p>    </td>    <td>     <p>      TROCO     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      DESCONTO ICMS     </p>    </td>    <td>     <p>      “DESCONTO ICMS” na Leitura X e “DT” na Leitura da    Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      DESCONTOS NÃO-FISCAIS     </p>    </td>    <td>     <p>      DESC NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ACRÉSCIMO ICMS     </p>    </td>    <td>     <p>      “ACRÉSCIMO ICMS” na Leitura X e “AT” na Leitura da    Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      ACRÉSCIMOS NÃO-FISCAIS     </p>    </td>    <td>     <p>      ACRE NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      CANCELAMENTO ICMS     </p>    </td>    <td>     <p>      “CANCELAMENTO ICMS” na Leitura X e “CT” na Leitura    da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      CANCELAMENTO ISSQN     </p>    </td>    <td>     <p>      “CANCELAMENTO ISSQN” na Leitura X e “CS” na    Leitura da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      CANCELAMENTOS NÃO-FISCAIS     </p>    </td>    <td>     <p>      CANC NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TOTAL DE ISSQN     </p>    </td>    <td>     <p>      TOTAL DE ISSQN     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      TOTAL OPERAÇÕES NÃO-FISCAIS     </p>    </td>    <td>     <p>      “Total Oper Não-Fiscais” na Leitura X e “ON” na    Leitura da Memória Fiscal     </p>    </td>   </tr></table>
+| QTD | TOTALIZADOR | IDENTIFICAÇÃO |
+| --- | --- | --- |
+| 1 | TOTALIZADOR GERAL | “TOTALIZADOR GERAL” na Leitura X e “GT” na Leitura da Memória Fiscal |
+| 1 | VENDA BRUTA DIÁRIA | VENDA BRUTA DIÁRIA |
+| 16 | PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO ICMS E PELO ISSQN | para o ICMS: Tnn,nn%, onde nn,nn é o valor da carga tributária correspondente;<br>para o ISSQN: Snn,nn%, onde nn,nn é o valor da carga tributária correspondente; |
+| 1 | ISENTO ICMS | I1 |
+| 1 | SUBSTITUIÇÃO TRIBUTÁRIA ICMS | F1 |
+| 1 | NÃO INCIDÊNCIA ICMS | N1 |
+| 1 | ISENTO ISSQN | IS1 |
+| 1 | SUBSTITUIÇÃO TRIBUTÁRIA ISSQN | FS1 |
+| 1 | NÃO INCIDÊNCIA ISSQN | NS1 |
+| 1 | TROCO | TROCO |
+| 1 | DESCONTO ICMS | “DESCONTO ICMS” na Leitura X e “DT” na Leitura da Memória Fiscal |
+| 1 | DESCONTOS NÃO-FISCAIS | DESC NÃO-FISC |
+| 1 | ACRÉSCIMO ICMS | “ACRÉSCIMO ICMS” na Leitura X e “AT” na Leitura da Memória Fiscal |
+| 1 | ACRÉSCIMOS NÃO-FISCAIS | ACRE NÃO-FISC |
+| 1 | CANCELAMENTO ICMS | “CANCELAMENTO ICMS” na Leitura X e “CT” na Leitura da Memória Fiscal |
+| 1 | CANCELAMENTO ISSQN | “CANCELAMENTO ISSQN” na Leitura X e “CS” na Leitura da Memória Fiscal |
+| 1 | CANCELAMENTOS NÃO-FISCAIS | CANC NÃO-FISC |
+| 1 | TOTAL DE ISSQN | TOTAL DE ISSQN |
+| 1 | TOTAL OPERAÇÕES NÃO-FISCAIS | “Total Oper Não-Fiscais” na Leitura X e “ON” na Leitura da Memória Fiscal |
 
 3.10 CONTADOR
 
-<table><tr><td>     <p>      CONTADOR     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE REINÍCIO DE OPERAÇÃO     </p>    </td>    <td>     <p>      “Contador de Reinício de Operação” e também “CRO”    na Leitura da memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE REDUÇÕES Z     </p>    </td>    <td>     <p>      “Contador de Reduções Z” e também “CRZ” na Leitura    da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE ORDEM DE OPERAÇÃO     </p>    </td>    <td>     <p>      COO     </p>    </td>   </tr><tr><td>     <p>      GERAL DE OPERAÇÃO NÃO-FISCAL     </p>    </td>    <td>     <p>      “Geral de Operação Não-Fiscal” e “GNF”     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE CUPOM FISCAL     </p>    </td>    <td>     <p>      Contador de Cupom Fiscal     </p>    </td>   </tr><tr><td>     <p>      GERAL DE RELATÓRIO GERENCIAL     </p>    </td>    <td>     <p>      Geral de Relatório Gerencial     </p>    </td>   </tr><tr><td>     <p>      GERAL DE OPERAÇÃO NÃO-FISCAL CANCELADA     </p>    </td>    <td>     <p>      Geral Oper. Não-Fiscal Canc.     </p>    </td>   </tr><tr><td>     <p>      CUPOM FISCAL CANCELADO     </p>    </td>    <td>     <p>      Cupom Fiscal Cancelado     </p>    </td>   </tr><tr><td>     <p>      ESPECÍFICOS DE OPERAÇÕES NÃO-FISCAIS (15    CONTADORES)     </p>    </td>    <td>     <p>      CON     </p>    </td>   </tr><tr><td>     <p>      ESPECÍFICOS DE RELATÓRIOS GERENCIAIS (20    CONTADORES)     </p>    </td>    <td>     <p>      CER     </p>    </td>   </tr><tr><td>     <p>      COMPROVANTE DE CRÉDITO OU DÉBITO     </p>    </td>    <td>     <p>      “Comprovante de Crédito ou Débito” e CDC     </p>    </td>   </tr><tr><td>     <p>      CONTADOR DE FITA-DETALHE     </p>    </td>    <td>     <p>      Contador de Fita-Detalhe     </p>    </td>   </tr></table>
+| CONTADOR | IDENTIFICAÇÃO |
+| --- | --- |
+| CONTADOR DE REINÍCIO DE OPERAÇÃO | “Contador de Reinício de Operação” e também “CRO” na Leitura da memória Fiscal |
+| CONTADOR DE REDUÇÕES Z | “Contador de Reduções Z” e também “CRZ” na Leitura da Memória Fiscal |
+| CONTADOR DE ORDEM DE OPERAÇÃO | COO |
+| GERAL DE OPERAÇÃO NÃO-FISCAL | “Geral de Operação Não-Fiscal” e “GNF” |
+| CONTADOR DE CUPOM FISCAL | Contador de Cupom Fiscal |
+| GERAL DE RELATÓRIO GERENCIAL | Geral de Relatório Gerencial |
+| GERAL DE OPERAÇÃO NÃO-FISCAL CANCELADA | Geral Oper. Não-Fiscal Canc. |
+| CUPOM FISCAL CANCELADO | Cupom Fiscal Cancelado |
+| ESPECÍFICOS DE OPERAÇÕES NÃO-FISCAIS (15 CONTADORES) | CON |
+| ESPECÍFICOS DE RELATÓRIOS GERENCIAIS (20 CONTADORES) | CER |
+| COMPROVANTE DE CRÉDITO OU DÉBITO | “Comprovante de Crédito ou Débito” e CDC |
+| CONTADOR DE FITA-DETALHE | Contador de Fita-Detalhe |
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="5">     <p>      SISTEMA DE LACRAÇÃO     </p>    </td>   </tr><tr><td>     <p>      Quantidade: 01     </p>    </td>    <td colspan="4">     <p>      Interno: para lacração do dispositivo do software    básico.     </p>    </td>   </tr><tr><td>     <p>      Quantidade: 01     </p>    </td>    <td colspan="4">     <p>      Externo: um lacre colocado no lado esquerdo do ECF     </p>    </td>   </tr><tr><td colspan="5">     <p>      PLAQUETA DE IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Material: alumínio     </p>    </td>    <td>     <p>      Fixação: rebitada     </p>    </td>    <td colspan="2">     <p>      Local: lateral esquerda     </p>    </td>   </tr><tr><td colspan="5">     <p>      MECANISMO IMPRESSOR     </p>    </td>   </tr><tr><td colspan="2">     <p>      Marca: FUJITSU     </p>    </td>    <td>     <p>      Modelo:     </p>     <p>      FTP-639MCL383-#02     </p>    </td>    <td>     <p>      Impressão: térmico     </p>    </td>    <td>     <p>      Colunas: 48     </p>    </td>   </tr><tr><td colspan="5">     <p>      SENSOR DE PAPEL: Tipo óptico-eletrônico     </p>    </td>   </tr><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>   </tr></table>
+<table>
+<tr><td colspan="5">SISTEMA DE LACRAÇÃO</td></tr>
+<tr><td>Quantidade: 01</td><td colspan="4">Interno: para lacração do dispositivo do software básico.</td></tr>
+<tr><td>Quantidade: 01</td><td colspan="4">Externo: um lacre colocado no lado esquerdo do ECF</td></tr>
+<tr><td colspan="5">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Material: alumínio</td><td>Fixação: rebitada</td><td colspan="2">Local: lateral esquerda</td></tr>
+<tr><td colspan="5">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: FUJITSU</td><td>Modelo:<br>FTP-639MCL383-#02</td><td>Impressão: térmico</td><td>Colunas: 48</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: Tipo óptico-eletrônico</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>      LOCAL     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      FUNÇÃO     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF1     </p>    </td>    <td>     <p>      Barra de pinos 2x5     </p>    </td>    <td>     <p>      Conexão com a placa do mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF2     </p>    </td>    <td>     <p>            </p>    </td>    <td>     <p>      Não utilizado. Conexão com a fonte de alimentação.     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF3     </p>    </td>    <td>     <p>      6 pinos     </p>    </td>    <td>     <p>      Conexão com a gaveta     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF4     </p>    </td>    <td>     <p>      9 pinos     </p>    </td>    <td>     <p>      Comunicação serial RS-232 para uso exclusivo do    fisco     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF5     </p>    </td>    <td>     <p>      9 pinos     </p>    </td>    <td>     <p>      Comunicação serial RS-232 com o PC     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM1     </p>    </td>    <td>     <p>      Cabo com conector     </p>    </td>    <td>     <p>      Alimentação da placa controladora fiscal (PCF): 0V    e +24V.     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM2     </p>    </td>    <td>     <p>            </p>    </td>    <td>     <p>      Não utilizado. Entrada de fonte interna     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM3     </p>    </td>    <td>     <p>            </p>    </td>    <td>     <p>      Não utilizado. Conexão para sensor de fim de papel    para outro modelo de equipamento     </p>    </td>   </tr><tr><td>     <p>      interna     </p>    </td>    <td>     <p>      CM4     </p>    </td>    <td>     <p>      Barra de pinos 2x5     </p>    </td>    <td>     <p>      Conexão com o teclado     </p>    </td>   </tr><tr><td>     <p>      interna     </p>    </td>    <td>     <p>      CM5     </p>    </td>    <td>     <p>      Barra de pinos 2x13     </p>    </td>    <td>     <p>      Conexão com a Memória Fiscal e Memória de    Fita-detalhe     </p>    </td>   </tr><tr><td>     <p>      interna     </p>    </td>    <td>     <p>      J1     </p>    </td>    <td>     <p>      Barra de pinos 2x1     </p>    </td>    <td>     <p>      Intervenção técnica     </p>    </td>   </tr><tr><td>     <p>      interna     </p>    </td>    <td>     <p>      J2     </p>    </td>    <td>     <p>      Barra de pinos 2x1     </p>    </td>    <td>     <p>      Corte de alimentação da Memória de Trabalho     </p>    </td>   </tr><tr><td>     <p>      externa     </p>    </td>    <td>     <p>      COM2 - Fisco     </p>    </td>    <td>     <p>      DB9 fêmea     </p>    </td>    <td>     <p>      Porta serial de comunicação de uso fisco     </p>    </td>   </tr><tr><td>     <p>      externa     </p>    </td>    <td>     <p>      COM1 - Usuário     </p>    </td>    <td>     <p>      DB9 fêmea     </p>    </td>    <td>     <p>      Porta serial de comunicação com microcomputador     </p>    </td>   </tr><tr><td>     <p>             externa       </p><p></p>               </td>    <td>     <p>             ENTRADA                              DC       </p><p></p>               </td>    <td>     <p>             DIN    5 pinos       </p><p></p>               </td>    <td>     <p>      Conexão com a fonte de alimentação     </p>    </td>   </tr><tr><td>     <p>      externa     </p>    </td>    <td>     <p>      GAVETA     </p>    </td>    <td>     <p>      RJ11     </p>    </td>    <td>     <p>      Conexão com a gaveta     </p>    </td>   </tr></table>
+| LOCAL | IDENTIFICAÇÃO | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| Interna | CF1 | Barra de pinos 2x5 | Conexão com a placa do mecanismo impressor |
+| Interna | CF2 |  | Não utilizado. Conexão com a fonte de alimentação. |
+| Interna | CF3 | 6 pinos | Conexão com a gaveta |
+| Interna | CF4 | 9 pinos | Comunicação serial RS-232 para uso exclusivo do fisco |
+| Interna | CF5 | 9 pinos | Comunicação serial RS-232 com o PC |
+| Interna | CM1 | Cabo com conector | Alimentação da placa controladora fiscal (PCF): 0V e +24V. |
+| Interna | CM2 |  | Não utilizado. Entrada de fonte interna |
+| Interna | CM3 |  | Não utilizado. Conexão para sensor de fim de papel para outro modelo de equipamento |
+| interna | CM4 | Barra de pinos 2x5 | Conexão com o teclado |
+| interna | CM5 | Barra de pinos 2x13 | Conexão com a Memória Fiscal e Memória de Fita-detalhe |
+| interna | J1 | Barra de pinos 2x1 | Intervenção técnica |
+| interna | J2 | Barra de pinos 2x1 | Corte de alimentação da Memória de Trabalho |
+| externa | COM2 - Fisco | DB9 fêmea | Porta serial de comunicação de uso fisco |
+| externa | COM1 - Usuário | DB9 fêmea | Porta serial de comunicação com microcomputador |
+| externa | ENTRADA DC | DIN 5 pinos | Conexão com a fonte de alimentação |
+| externa | GAVETA | RJ11 | Conexão com a gaveta |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>      TIPO     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      CAPACIDADE     </p>    </td>    <td>     <p>      RECEPTÁCULO ADICIONAL     </p>    </td>   </tr><tr><td>     <p>      PROM     </p>    </td>    <td>     <p>      27C801 ou equivalente     </p>    </td>    <td>     <p>      1 MB     </p>    </td>    <td>     <p>      Um     </p>    </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| PROM | 27C801 ou equivalente | 1 MB | Um |
 
 4.3. MEMÓRIA DE FITA-DETALHE: possui MFD resinada na estrutura interna do equipamento com capacidade de armazenamento variável 16 ou 64Mb, possui um receptáculo adicional para resinar mais uma MFD;
 

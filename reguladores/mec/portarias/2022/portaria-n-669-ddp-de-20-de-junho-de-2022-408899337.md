@@ -29,7 +29,13 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CLARISSA GRAHL DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RENAN REIS FONSECA</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO GOMES SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIUS DE OLIVEIRA MASSERONI</p></td>      <td rowspan="1" colspan="1"><p>8,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>LUISA RITA CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>7,95</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CLARISSA GRAHL DOS SANTOS | 8,57 |
+| 2º | RENAN REIS FONSECA | 8,29 |
+| 3º | EDUARDO GOMES SILVA | 8,27 |
+| 4º | VINÍCIUS DE OLIVEIRA MASSERONI | 8,09 |
+| 5º | LUISA RITA CARDOSO | 7,95 |
 
 Lista de Pessoas com Deficiência:
 

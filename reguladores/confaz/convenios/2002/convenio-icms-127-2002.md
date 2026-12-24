@@ -40,7 +40,10 @@ Nas operações interestaduais realizadas com os produtos classificados nas posi
 
 **Parágrafo único.** A dedução corresponderá ao valor obtido pela aplicação de um dos percentuais abaixo indicados, sobre a base de cálculo de origem, em função da alíquota interestadual referente à operação:
 
-<table><tr><td>               <p>      Alíquota de origem     </p>    </td>    <td>               <p>      Redução da base de cálculo     </p>    </td>   </tr><tr><td>               <p>      7%     </p>    </td>    <td>               <p>      4,90%     </p>    </td>   </tr><tr><td>               <p>      12%     </p>    </td>    <td>               <p>      5,19%     </p>    </td>   </tr></table>
+| Alíquota de origem | Redução da base de cálculo |
+| --- | --- |
+| 7% | 4,90% |
+| 12% | 5,19% |
 
 **Cláusula segunda**
 

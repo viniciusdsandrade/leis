@@ -25,7 +25,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 **Art. 1º** Ficam acrescidos os itens 2 e 3, no campo referente ao Estado de Minas Gerais, do Anexo Único do Ato COTEPE/ICMS 02/20, de 3 de janeiro de 2020, com as seguintes redações:
 
-<table><tr></tr><tr><td><p>Unidade Federada: MINAS GERAIS</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>2</p></td><td><p>MG</p></td><td><p>33.000.167/0023-17</p></td><td><p>298.055618.10-32</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>MG</p></td><td><p>33.000.167/0181-59</p></td><td><p>067.055618.14-40</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: MINAS GERAIS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 2 | MG | 33.000.167/0023-17 | 298.055618.10-32 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 3 | MG | 33.000.167/0181-59 | 067.055618.14-40 | PETROLEO BRASILEIRO S/A - PETROBRAS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial.
 

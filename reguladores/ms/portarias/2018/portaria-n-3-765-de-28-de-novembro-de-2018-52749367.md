@@ -29,4 +29,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>BOTELHOS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE BOTELHOS</p></td><td><p>36000206749201800</p></td><td><p>31550007</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250031</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | BOTELHOS | FUNDO MUNICIPAL DE SAÚDE DE BOTELHOS | 36000206749201800 | 31550007 | 200.000,00 | 200.000,00 | 10122201545250031 |

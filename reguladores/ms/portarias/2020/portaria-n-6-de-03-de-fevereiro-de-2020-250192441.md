@@ -177,7 +177,15 @@ IEC/SVS/MS
 
 ## ANEXO I — FORMULÁRIO PARA SOLICITAÇÃO DE PARTICIPAÇÃO NO PROGRAMA DE COLABORADOR VOLUNTÁRIO DO INSTITUTO EVANDRO CHAGAS
 
-<table><tr></tr><tr><td><p>IDENTIFICAÇÃO</p></td></tr><tr><td><p>NOME</p></td></tr><tr><td><p>CPF</p></td><td><p>RG/UF</p></td><td><p>SEXO</p><p>F ( ) M ( )</p></td></tr><tr><td><p>DATA DE NASCIMENTO</p></td><td><p>PROFISSÃO</p></td></tr><tr><td><p>ENDEREÇO</p></td></tr><tr><td><p>CEP</p></td><td><p>BAIRRO</p></td><td><p>CIDADE/ESTADO</p></td></tr><tr><td><p>TELEFONE</p></td><td><p>E-MAIL</p></td></tr><tr><td><p>ATIVIDADES DE INTERESSE</p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr></table>
+| IDENTIFICAÇÃO |  |  |
+| --- | --- | --- |
+| NOME |  |  |
+| CPF | RG/UF | SEXO<br>F ( ) M ( ) |
+| DATA DE NASCIMENTO | PROFISSÃO |  |
+| ENDEREÇO |  |  |
+| CEP | BAIRRO | CIDADE/ESTADO |
+| TELEFONE | E-MAIL |  |
+| ATIVIDADES DE INTERESSE |  |  |
 
 Declaro conhecer e estar de acordo com as normas estabelecidas pelo Regulamento do Programa de Colaborador Voluntário do Instituto Evandro Chagas.
 

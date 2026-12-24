@@ -25,7 +25,16 @@ I - Onde se lê:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>ÁREA 39 - LÍNGUA PORTUGUESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="2"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GERAL</p></td>      <td rowspan="1" colspan="1"><p>NEGRO</p><p>(cadastro de reserva)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA MARIA DE OLIVEIRA CODINHOTO</p></td>      <td rowspan="1" colspan="1"><p>11,09</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>853</p></td>      <td rowspan="1" colspan="1"><p>MÁRIO LUIS VILLARRUEL DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9,66</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>604</p></td>      <td rowspan="1" colspan="1"><p>NATHASSIA MARIA DE FARIAS GUEDES</p></td>      <td rowspan="1" colspan="1"><p>9,29</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>568</p></td>      <td rowspan="1" colspan="1"><p>DELBIANY LIMA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,57</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">ÁREA 39 - LÍNGUA PORTUGUESA</td></tr>
+<tr><td>Nº DE INSCRIÇÃO</td><td>NOME DO CANDIDATO</td><td>NOTA FINAL</td><td colspan="2">CLASSIFICAÇÃO</td></tr>
+<tr><td></td><td></td><td></td><td>GERAL</td><td>NEGRO<br>(cadastro de reserva)</td></tr>
+<tr><td>358</td><td>GABRIELA MARIA DE OLIVEIRA CODINHOTO</td><td>11,09</td><td>1°</td><td>-</td></tr>
+<tr><td>853</td><td>MÁRIO LUIS VILLARRUEL DA SILVA</td><td>9,66</td><td>2°</td><td>-</td></tr>
+<tr><td>604</td><td>NATHASSIA MARIA DE FARIAS GUEDES</td><td>9,29</td><td>3°</td><td>-</td></tr>
+<tr><td>568</td><td>DELBIANY LIMA DE OLIVEIRA</td><td>7,57</td><td>4°</td><td>-</td></tr>
+</table>
 
 [...]
 
@@ -33,7 +42,16 @@ II - Leia-se:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>ÁREA 39 - LÍNGUA PORTUGUESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="2"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GERAL</p></td>      <td rowspan="1" colspan="1"><p>NEGRO</p><p>(cadastro de reserva)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA MARIA DE OLIVEIRA CODINHOTO</p></td>      <td rowspan="1" colspan="1"><p>11,09</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>604*</p></td>      <td rowspan="1" colspan="1"><p>NATHASSIA MARIA DE FARIAS GUEDES*</p></td>      <td rowspan="1" colspan="1"><p>9,90*</p></td>      <td rowspan="1" colspan="1"><p>2°*</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>853</p></td>      <td rowspan="1" colspan="1"><p>MÁRIO LUIS VILLARRUEL DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9,66</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>568</p></td>      <td rowspan="1" colspan="1"><p>DELBIANY LIMA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,57</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">ÁREA 39 - LÍNGUA PORTUGUESA</td></tr>
+<tr><td>Nº DE INSCRIÇÃO</td><td>NOME DO CANDIDATO</td><td>NOTA FINAL</td><td colspan="2">CLASSIFICAÇÃO</td></tr>
+<tr><td></td><td></td><td></td><td>GERAL</td><td>NEGRO<br>(cadastro de reserva)</td></tr>
+<tr><td>358</td><td>GABRIELA MARIA DE OLIVEIRA CODINHOTO</td><td>11,09</td><td>1°</td><td>-</td></tr>
+<tr><td>604*</td><td>NATHASSIA MARIA DE FARIAS GUEDES*</td><td>9,90*</td><td>2°*</td><td>-</td></tr>
+<tr><td>853</td><td>MÁRIO LUIS VILLARRUEL DA SILVA</td><td>9,66</td><td>3°</td><td>-</td></tr>
+<tr><td>568</td><td>DELBIANY LIMA DE OLIVEIRA</td><td>7,57</td><td>4°</td><td>-</td></tr>
+</table>
 
 \*Reclassificação em cumprimento à decisão da Apelação Cível nº 1000123-75.2016.4.01.3000.
 

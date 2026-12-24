@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66176"
-sha256_texto: "a81d36716331478e49eb1ecce04c3f64029833bbfb17adbd09578922a6927e58"
+sha256_texto: "37209d00e051c606268f6213834fed7ec5c38c673182a2e257931fdab9ab3793"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 25, de 9 de julho de 2015
@@ -27,7 +27,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 2º** A referida empresa exerce a atividade de engarrafadora de aguardente de cana, do código 22.08.40.00 da TIPI, do(s) produto(s)/marca(s) comercial(s)/capacidade(s), conforme relacionado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Campo  			Belo - Ouro</p>  		</td>  		<td>  			<p>1000  			ml, 750 ml, 670 ml, 500 ml, 370 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Campo  			Belo - Prata</p>  		</td>  		<td>  			<p>1000  			ml, 750 ml, 670 ml, 500 ml, 370 ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- |
+| Cachaça | Campo Belo - Ouro | 1000 ml, 750 ml, 670 ml, 500 ml, 370 ml |
+| Cachaça | Campo Belo - Prata | 1000 ml, 750 ml, 670 ml, 500 ml, 370 ml |
 
 **Art. 3º** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB Nº 1.432, de 26 de dezembro de 2013, com as respectivas alterações supervenientes, sob pena de suspensão ou cancelamento desta inscrição.
 

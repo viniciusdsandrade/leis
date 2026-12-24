@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 Nº 056 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do **Convênio ICMS 09/09**, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>ENIO WASKOW NUNES</p> </td> <td> <p>02.683.641/0001-13</p> </td> <td> <p>Rua Maj. Crescêncio de Souza, 93 – Centro.  </p> <p>Camaquã - RS</p> <p>CEP: 96.180-000</p> </td> </tr><tr><td> <p>MDF SOLUÇÕES TECNOLÓGICAS LTDA EPP.</p> </td> <td> <p>11.087.374/0001-02</p> </td> <td> <p>Calçada das Anêmonas, 71 – 1º andar – Sala 2 – Centro</p> <p> Barueri - SP</p> <p>CEP: 06.453-005</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ENIO WASKOW NUNES | 02.683.641/0001-13 | Rua Maj. Crescêncio de Souza, 93 – Centro.<br>Camaquã - RS<br>CEP: 96.180-000 |
+| MDF SOLUÇÕES TECNOLÓGICAS LTDA EPP. | 11.087.374/0001-02 | Calçada das Anêmonas, 71 – 1º andar – Sala 2 – Centro<br>Barueri - SP<br>CEP: 06.453-005 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

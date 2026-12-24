@@ -21,7 +21,10 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Honório Serpa</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>02/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011736/2021-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Renascença</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>2133</p></td>      <td rowspan="1" colspan="1"><p>09/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011734/2021-02</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Honório Serpa | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 56 | 02/02/2021 | 59051.011736/2021-93 |
+| PR | Renascença | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 2133 | 09/02/2021 | 59051.011734/2021-02 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

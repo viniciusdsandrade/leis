@@ -27,7 +27,15 @@ A Secretária de Atenção Especializada à Saúde, no uso de suas atribuições
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 18 PA 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Centro Oftalmológico de Belém - COB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 03.677.112/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5605164</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Travessa Padre Eutíquio, nº 2.151, Bairro: Batista Campos, Belém/PA, CEP: 66.033-726.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 18 PA 03
+
+I - denominação: Centro Oftalmológico de Belém - COB
+
+II - CNPJ: 03.677.112/0001-70
+
+III - CNES: 5605164
+
+IV - endereço: Travessa Padre Eutíquio, nº 2.151, Bairro: Batista Campos, Belém/PA, CEP: 66.033-726.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -91,4 +91,20 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Francisco Giobbi</p></td><td><p>CPF: 667.249.708-06</p></td></tr><tr><td><p>Responsável técnico: Ricardo Augusto da Silva</p></td><td><p>CPF: 992.091.871-72</p></td></tr><tr><td><p>Contador: Marcelo Contini</p></td><td><p>CPF: 489.918.561-87</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>37.500.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.500.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>50.000.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>34.324.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>11.441.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>45.765.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 3 de junho de 2021 a 3 de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Francisco Giobbi | CPF: 667.249.708-06 |
+| Responsável técnico: Ricardo Augusto da Silva | CPF: 992.091.871-72 |
+| Contador: Marcelo Contini | CPF: 489.918.561-87 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 37.500.000,00 |
+| Serviços | 12.500.000,00 |
+| Outros | 0,00 |
+| Total (1) | 50.000.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 34.324.000,00 |
+| Serviços | 11.441.000,00 |
+| Outros | 0,00 |
+| Total (2) | 45.765.000,00 |
+| Período de execução do projeto: De 3 de junho de 2021 a 3 de dezembro de 2022. |  |

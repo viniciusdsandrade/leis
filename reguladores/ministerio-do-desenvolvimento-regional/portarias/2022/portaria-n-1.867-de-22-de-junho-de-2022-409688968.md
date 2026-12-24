@@ -37,4 +37,6 @@ DANIEL DE OLIVEIRA DUARTE FERREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poços de Caldas</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>779.245.0610/2017</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária, Elaboração de Estudos e Projetos e Elaboração de Plano de Mobilidade Urbana.</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.371.286,87</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Poços de Caldas | MG | 779.245.0610/2017 | Obras de Qualificação Viária, Elaboração de Estudos e Projetos e Elaboração de Plano de Mobilidade Urbana. | Caixa Econômica Federal (CAIXA) | R$ 26.371.286,87 |

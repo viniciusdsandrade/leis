@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63802/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63802/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63802"
-sha256_texto: "5aba4e284e8a65899db3651a2c15f82c187b7eebe1d0a67fa2b60172d474bb03"
+sha256_texto: "cf5ca530fb4fa0c77dc07bdadbaa2711a6dd2cf4fb4cb9c0fe6472614b03b449"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 37, de 30 de abril de 2015
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIR
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDVALDO  			LOURENÇO COELHO</p>  		</td>  		<td>  			<p>508.371.417-53</p>  		</td>  		<td>  			<p>10074.720091/2015-88</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| EDVALDO LOURENÇO COELHO | 508.371.417-53 | 10074.720091/2015-88 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDVALDO  			LOURENÇO COELHO</p>  		</td>  		<td>  			<p>508.371.417-53</p>  		</td>  		<td>  			<p>10074.720091/2015-88</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| EDVALDO LOURENÇO COELHO | 508.371.417-53 | 10074.720091/2015-88 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

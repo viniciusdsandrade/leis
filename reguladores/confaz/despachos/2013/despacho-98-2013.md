@@ -27,10 +27,16 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>WAGNER BATISTA MENDONÇA &amp; CIA LTDA</p> </td> <td> <p>06.176.709/0001-29</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1672013, nome: ICThUS ECF, versão: 3.5, código: MD-5: b19065b487acb35b6b22f06c6969b11a *ECF</p> </td> </tr><tr><td> <p>GPROTECH GESTÃO DE PROCESSOS E TECNOLOGIA</p> </td> <td> <p>05.371.599/0001-93</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1552013, nome: G4 Fiscal, versão: 6.1.01, código: MD-5: F12F0E5DBE3F53CDAFA291986C1F19FE *G4FISCAL</p> </td> </tr><tr><td> <p>ATUAL &amp; ORIGINAL SOFTWARE LTDA ME</p> </td> <td> <p>11.754.229/0001-38</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1362013, nome: ORIGINAL_ECF, versão: 3.1, código: MD-5: ca74fa1bb0a1fdd754b03a8cb5e3d586 *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WAGNER BATISTA MENDONÇA &amp; CIA LTDA | 06.176.709/0001-29 | Laudo de Análise Funcional de PAF-ECF número: POL1672013, nome: ICThUS ECF, versão: 3.5, código: MD-5: b19065b487acb35b6b22f06c6969b11a \*ECF |
+| GPROTECH GESTÃO DE PROCESSOS E TECNOLOGIA | 05.371.599/0001-93 | Laudo de Análise Funcional de PAF-ECF número: POL1552013, nome: G4 Fiscal, versão: 6.1.01, código: MD-5: F12F0E5DBE3F53CDAFA291986C1F19FE \*G4FISCAL |
+| ATUAL &amp; ORIGINAL SOFTWARE LTDA ME | 11.754.229/0001-38 | Laudo de Análise Funcional de PAF-ECF número: POL1362013, nome: ORIGINAL\_ECF, versão: 3.1, código: MD-5: ca74fa1bb0a1fdd754b03a8cb5e3d586 \*CAIXA |
 
 2\. Instituto Filadélfia de Londrina Filadélfia - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ACCIOLY S/A IMPORTACÃO E COMERCIO</p> </td> <td> <p>60.892.858/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0192013, nome: ACCIOLY PDV, versão: 2.20, código: MD-5:</p> <p>192B54BBED0A0D327D2CB38692224D6B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ACCIOLY S/A IMPORTACÃO E COMERCIO | 60.892.858/0001-30 | Laudo de Análise Funcional de PAF-ECF número: IFL0192013, nome: ACCIOLY PDV, versão: 2.20, código: MD-5:<br>192B54BBED0A0D327D2CB38692224D6B |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

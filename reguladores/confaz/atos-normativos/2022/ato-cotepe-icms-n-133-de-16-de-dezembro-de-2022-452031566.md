@@ -27,7 +27,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>41.553.257/0002-39</p></td>      <td rowspan="1" colspan="1"><p>083.934.55-3</p></td>      <td rowspan="1" colspan="1"><p>IKM SUBSEA BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>02.857.854/0008-90</p></td>      <td rowspan="1" colspan="1"><p>082.537.47-0</p></td>      <td rowspan="1" colspan="1"><p>3R PETROLEUM OFFSHORE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>02.857.854/0009-71</p></td>      <td rowspan="1" colspan="1"><p>083.827.63-3</p></td>      <td rowspan="1" colspan="1"><p>3R PETROLEUM OFFSHORE S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>11</td><td>ES</td><td>41.553.257/0002-39</td><td>083.934.55-3</td><td>IKM SUBSEA BRASIL LTDA</td></tr>
+<tr><td>12</td><td>ES</td><td>02.857.854/0008-90</td><td>082.537.47-0</td><td>3R PETROLEUM OFFSHORE S.A.</td></tr>
+<tr><td>13</td><td>ES</td><td>02.857.854/0009-71</td><td>083.827.63-3</td><td>3R PETROLEUM OFFSHORE S.A.</td></tr>
+</table>
 
 ".
 

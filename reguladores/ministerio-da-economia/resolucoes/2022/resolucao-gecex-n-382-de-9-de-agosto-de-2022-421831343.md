@@ -25,7 +25,12 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 "Art. 1º Ficam excluídos no Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, os códigos da Nomenclatura Comum do Mercosul (NCM) e respectivos destaques tarifários (Nº Ex) discriminados no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.12.35</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3824.99.86</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4002.20.90</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.39.29</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 3002.12.35 | 001 |
+| 3824.99.86 | 001 |
+| 4002.20.90 | 001 |
+| 9018.39.29 | 001 |
 
 " (NR)
 

@@ -41,4 +41,13 @@ ANTÔNIO JOSÉ BARRETO DE ARAÚJO JUNIOR
 
 ## Anexo
 
-<table><tr></tr><tr><td><p>Aplicabilidade para Auditoria WebTrust</p><p>Baseado nos requisitos vigentes do CA/Browser Forum</p></td></tr><tr><td><p>Tipos de AC</p></td><td><p>Baseline Requirements para AC + Normas ICP-Brasil</p></td><td><p>SSL<em>Baseline</em>+<em>Network Security</em></p></td><td><p>EV SSL</p></td><td><p><em>Code Signing</em></p></td><td><p>EV<em>Code Signing</em></p></td></tr><tr><td><p>AC Raiz</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td></tr><tr><td><p>AC SSL</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td></tr><tr><td><p>AC EV SSL</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td></tr><tr><td><p>AC CODE SIGNING</p></td><td><p>Obrigatório</p></td><td><p>Opcional</p></td><td><p>Não Aplicável</p></td><td><p>Obrigatório</p></td><td><p>Não Aplicável</p></td></tr><tr><td><p>AC EV CODE SIGNING</p></td><td><p>Obrigatório</p></td><td><p>Opcional</p></td><td><p>Não Aplicável</p></td><td><p>Obrigatório</p></td><td><p>Obrigatório</p></td></tr><tr><td><p>AC S/MIME</p></td><td><p>Obrigatório</p></td><td><p>Opcional</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td></tr><tr><td><p>AC TIMESTAMPING</p></td><td><p>Obrigatório</p></td><td><p>Opcional</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td><td><p>Não Aplicável</p></td></tr></table>
+| Aplicabilidade para Auditoria WebTrust<br>Baseado nos requisitos vigentes do CA/Browser Forum |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Tipos de AC | Baseline Requirements para AC + Normas ICP-Brasil | SSL*Baseline*+*Network Security* | EV SSL | *Code Signing* | EV*Code Signing* |
+| AC Raiz | Obrigatório | Obrigatório | Obrigatório | Obrigatório | Obrigatório |
+| AC SSL | Obrigatório | Obrigatório | Não Aplicável | Não Aplicável | Não Aplicável |
+| AC EV SSL | Obrigatório | Obrigatório | Obrigatório | Não Aplicável | Não Aplicável |
+| AC CODE SIGNING | Obrigatório | Opcional | Não Aplicável | Obrigatório | Não Aplicável |
+| AC EV CODE SIGNING | Obrigatório | Opcional | Não Aplicável | Obrigatório | Obrigatório |
+| AC S/MIME | Obrigatório | Opcional | Não Aplicável | Não Aplicável | Não Aplicável |
+| AC TIMESTAMPING | Obrigatório | Opcional | Não Aplicável | Não Aplicável | Não Aplicável |

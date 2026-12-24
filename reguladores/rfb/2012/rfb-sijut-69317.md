@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69317/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69317"
-sha256_texto: "b7169b340558d15d1abc58922e28c28fe3802588dc916ec83a688948ea0e3fec"
+sha256_texto: "db8f6a5d1cc16b8856e9f13fc750bf01bb228aba9dd5225c17ba3d29f1285b67"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SAO nº 9, de 20 de janeiro de 2012
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS , tendo em vista a c
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  			<td>  				<p>DATA  				DE EFEITO   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>72.107.691/0001-38  				  				</p>  			</td>  			<td>  				<p>BATISTI  				COMÉRCIO E REPRESENTAÇÕES LTDA   				</p>  			</td>  			<td>  				<p>13063.720010/2011-33  				  				</p>  			</td>  			<td>  				<p>09/08/2011  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 72.107.691/0001-38 | BATISTI COMÉRCIO E REPRESENTAÇÕES LTDA | 13063.720010/2011-33 | 09/08/2011 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

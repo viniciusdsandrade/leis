@@ -33,7 +33,9 @@ Considerando o Parecer Técnico nº 95/2020 da Coordenação-Geral de Urgência 
 
 **Art. 1º** Fica suspenso o repasse de recurso financeiro destinado ao incentivo de custeio mensal de qualificação da Unidade de Pronto Atendimento - UPA 24h, localizada no Município de Juazeiro (BA), por descumprimento de requisitos exigidos na Portarias de Consolidação nº 3/GM/MS e nº 6/GM/MS, de 28 de setembro de 2017, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>OPÇÃO DE CUSTEIO</p></td><td><p>GESTÃO</p></td><td><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>291840</p></td><td><p>BA</p></td><td><p>JUAZEIRO</p></td><td><p>7094647</p></td><td><p>OPÇÃO V</p></td><td><p>MUNICIPAL</p></td><td><p>PORTARIA Nº 2.102/GM/MS, DE 24 DE SETEMBRO DE 2013</p></td><td><p>1.500.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | OPÇÃO DE CUSTEIO | GESTÃO | PORTARIA QUALIFICAÇÃO EM CUSTEIO | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 291840 | BA | JUAZEIRO | 7094647 | OPÇÃO V | MUNICIPAL | PORTARIA Nº 2.102/GM/MS, DE 24 DE SETEMBRO DE 2013 | 1.500.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

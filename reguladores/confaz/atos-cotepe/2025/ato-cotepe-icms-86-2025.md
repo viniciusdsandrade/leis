@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>SP</p> </td> <td> <p>09.537.159/0001-14</p> </td> <td> <p>708.211.284.119</p> </td> <td> <p>NCO INDUSTRIA E COMERCIO DE METALICOS LTDA</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>SP</p> </td> <td> <p>01.409.315/0002-30</p> </td> <td> <p>635.832.727.115</p> </td> <td> <p>ETAGE INDÚSTRIA E COMÉRCIO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>32</td><td>SP</td><td>09.537.159/0001-14</td><td>708.211.284.119</td><td>NCO INDUSTRIA E COMERCIO DE METALICOS LTDA</td></tr>
+<tr><td>33</td><td>SP</td><td>01.409.315/0002-30</td><td>635.832.727.115</td><td>ETAGE INDÚSTRIA E COMÉRCIO LTDA</td></tr>
+</table>
 
 ”.
 

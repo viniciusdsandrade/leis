@@ -23,7 +23,16 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST consid
 
 **Art. 1º** Fixar o limite máximo do quadro de pessoal próprio das empresas: Amazonas Geração e Transmissão de Energia S.A - Amazonas GT; Companhia de Geração Térmica de Energia Elétrica - CGTEE; Companhia Hidro Elétrica do São Francisco - Chesf; Centrais Elétricas Brasileiras S.A. - Eletrobras; Centrais Elétricas do Norte do Brasil - Eletronorte; Eletrobras Termonuclear S.A. - Eletronuclear; Eletrosul - Centrais Elétricas S.A; e Furnas - Centrais Elétricas S.A, conforme o números de vagas descritos a seguir:
 
-<table><tr></tr><tr><td><p>Empresa Estatal Federal</p></td><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Quadro Geral</p></td></tr><tr><td><p>Amazonas GT</p></td><td><p>419</p></td><td><p>0</p></td><td><p>419</p></td></tr><tr><td><p>CGTEE</p></td><td><p>399</p></td><td><p>0</p></td><td><p>399</p></td></tr><tr><td><p>Chesf</p></td><td><p>3.848</p></td><td><p>64</p></td><td><p>3.912</p></td></tr><tr><td><p>Eletrobras</p></td><td><p>944</p></td><td><p>123</p></td><td><p>1.067</p></td></tr><tr><td><p>Eletronorte</p></td><td><p>2.761</p></td><td><p>170</p></td><td><p>2.931</p></td></tr><tr><td><p>Eletronuclear</p></td><td><p>2.039</p></td><td><p>38</p></td><td><p>2.077</p></td></tr><tr><td><p>Eletrosul</p></td><td><p>1.132</p></td><td><p>242</p></td><td><p>1.374</p></td></tr><tr><td><p>Furnas</p></td><td><p>2.723</p></td><td><p>28</p></td><td><p>2.751</p></td></tr></table>
+| Empresa Estatal Federal | Quadro Permanente | Anistiados | Quadro Geral |
+| --- | --- | --- | --- |
+| Amazonas GT | 419 | 0 | 419 |
+| CGTEE | 399 | 0 | 399 |
+| Chesf | 3.848 | 64 | 3.912 |
+| Eletrobras | 944 | 123 | 1.067 |
+| Eletronorte | 2.761 | 170 | 2.931 |
+| Eletronuclear | 2.039 | 38 | 2.077 |
+| Eletrosul | 1.132 | 242 | 1.374 |
+| Furnas | 2.723 | 28 | 2.751 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais federais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, ingressantes por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados contratados por prazo determinado e os empregados que estão afastados por doença, por acidente de trabalho ou por qualquer outra razão.
 

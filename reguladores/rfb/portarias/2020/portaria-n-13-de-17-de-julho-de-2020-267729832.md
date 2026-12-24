@@ -31,4 +31,6 @@ EDNIRA DE MOURA FIGUEIREDO
 
 ANEXO único
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Monitorar Grandes Contribuintes</p></td><td><p>1,15</p></td><td><p>1,78</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Monitorar Grandes Contribuintes | 1,15 | 1,78 |

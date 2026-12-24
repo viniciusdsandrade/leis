@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48945/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48945"
-sha256_texto: "4635f79c919f6db817751137f50eb036a4520e6a30bd394d6895f87dfa3f4f02"
+sha256_texto: "4b9018466265f7c2472969df287fa0c92c32948e735b4799b647cdc02103f3c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 21, de 30 de dezembro de 2013
@@ -25,11 +25,19 @@ O INSPETOR-CHEFE SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO 
 
 1\. INCLUIR no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Jester da Silva Oliveira</p>    </td>    <td>    <p>020.082.880-05</p>    </td>    <td>    <p>11050.722120/2013-15</p>    </td>   </tr>   <tr>    <td>    <p>Rodrigo Quaresma Nader Fares</p>    </td>    <td>    <p>003.962.660-10</p>    </td>    <td>    <p>11050.722119/2013-91</p>    </td>   </tr>   <tr>    <td>    <p>Sérgio Luiz Silva</p>    </td>    <td>    <p>824.128.800-00</p>    </td>    <td>    <p>11050.722185/2013-61</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Jester da Silva Oliveira | 020.082.880-05 | 11050.722120/2013-15 |
+| Rodrigo Quaresma Nader Fares | 003.962.660-10 | 11050.722119/2013-91 |
+| Sérgio Luiz Silva | 824.128.800-00 | 11050.722185/2013-61 |
 
 2\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.754</p>    </td>    <td>    <p>Jester da Silva Oliveira</p>    </td>    <td>    <p>020.082.880-05</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.498</p>    </td>    <td>    <p>Rodrigo Quaresma Nader Fares</p>    </td>    <td>    <p>003.962.660-10</p>    </td>   </tr>   <tr>    <td>    <p>10A.02.142</p>    </td>    <td>    <p>Sérgio Luiz Silva</p>    </td>    <td>    <p>824.128.800-00</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.03.754 | Jester da Silva Oliveira | 020.082.880-05 |
+| 10A.03.498 | Rodrigo Quaresma Nader Fares | 003.962.660-10 |
+| 10A.02.142 | Sérgio Luiz Silva | 824.128.800-00 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39575/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39575/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39575"
-sha256_texto: "11c8c4078b6d258006812a5d66abf0704045cd23a2138007ed827812331fd08e"
+sha256_texto: "9cace8831fe27d4d9558c0ebf02a7212e1f592ee9bf537b681ed87f098aa048e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 76, de 19 de fevereiro de 2013
@@ -43,4 +43,6 @@ Dois meses consecutivos ou alternados sem recolhimento das parcelas do Paex ou c
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>73.845.174/0001-29 </p>    </td>    <td>    <p>81.331.068/0001-55 </p>    </td>    <td>    <p>81.697.955/0001-41 </p>    </td>   </tr>   <tr>    <td>    <p>95.433.058/0001-35 </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 73.845.174/0001-29 | 81.331.068/0001-55 | 81.697.955/0001-41 |
+| --- | --- | --- |
+| 95.433.058/0001-35 | - | - |

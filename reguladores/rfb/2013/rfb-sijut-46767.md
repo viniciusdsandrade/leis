@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46767/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46767/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46767"
-sha256_texto: "5963cd9aa19fe07a117fbbfc4544b13c6d803b81f8af54d4825fe9461d58df16"
+sha256_texto: "f969dd2a0c3ed644d1aa91d3c9cec3a215364ab15f5ea30eb3edc1fab301d737"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 190, de 8 de outubro de 2013
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituo da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 38.160 (trinta e oito mil, cento e sessenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0001-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidades</p>    </td>   </tr>   <tr>    <td>    UÍSQUE OLD PARR SILVER    </td>    <td>    Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 8    anos.    </td>    <td>    <p>38130</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| UÍSQUE OLD PARR SILVER | Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 8 anos. | 38130 |
 
 DANIEL DE SOUZA TRIGUEIRO

@@ -25,7 +25,11 @@ CONSIDERANDO o disposto na cláusula décima do Convênio ICMS 110/07, de 28 de 
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado da Paraíba, por meio de mensagem eletrônica do dia 28.04.2020, registrada no processo SEI nº 12004.100303/2020-22, fica alterado o Ato COTEPE/PMPF 12/20, de 24 de abril de 2020, no item 15, referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>15</p></td><td><p>PB</p></td><td><p>**4,2515</p></td><td><p>*8,0026</p></td><td><p>**3,5940</p></td><td><p>**3,5312</p></td><td><p>-</p></td><td><p>**5,7001</p></td><td><p>*4,1807</p></td><td><p>*3,2822</p></td><td><p>**3,6493</p></td><td><p>-</p></td><td><p>**1,8600</p></td><td><p>**1,8600</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  |  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| 15 | PB | \*\*4,2515 | \*8,0026 | \*\*3,5940 | \*\*3,5312 | - | \*\*5,7001 | \*4,1807 | \*3,2822 | \*\*3,6493 | - | \*\*1,8600 | \*\*1,8600 |
 
 Notas Explicativas:
 

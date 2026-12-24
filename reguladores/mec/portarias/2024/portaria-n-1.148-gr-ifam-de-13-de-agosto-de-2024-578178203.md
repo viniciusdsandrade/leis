@@ -21,7 +21,10 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** ALTERAR, na estrutura organizacional da Pró-Reitoria de Administração do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - PROAD/IFAM, as Funções Gratificadas das Coordenações, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral dos<em>Campi</em>Avançados e Polo de Inovação</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Compras</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | DE | PARA |
+| --- | --- | --- |
+| Coordenação Geral dos*Campi*Avançados e Polo de Inovação | FG-01 | FG-02 |
+| Coordenação de Compras | FG-02 | FG-01 |
 
 **Art. 2º** Esta Portaria entra em vigor, retroativamente, a partir de 1º/06/2024.
 

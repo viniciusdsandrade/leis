@@ -79,4 +79,10 @@ SÚMULA DA DIRETORIA COLEGIADA DA ANP Nº XX, DE [DIA] DE [MÊS POR EXTENSO] DE 
 
 A DIRETORIA DA AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP, no exercício das atribuições conferidas pelo art. 65 do Regimento Interno, aprovado pela Portaria ANP nº 265, de 10 de setembro de 2020, e pelo art. 7º do Decreto nº 2.455, de 14 de janeiro de 1998, tendo em vista o disposto na Lei nº 9.478, de 6 de agosto de 1997, considerando o que consta no Processo nº 48610.225285/2022-51 e com base na resolução de Diretoria nº XX, de XX de XXXXX de XXXX, torna pública a seguinte súmula:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Súmula nº:</p></td>      <td rowspan="1" colspan="1"><p>nº/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enunciado:</p></td>      <td rowspan="1" colspan="1"><p>texto claro e sucinto, que, sem estabelecer novas regras, uniformiza entendimentos administrativos ou regulatórios acerca de matéria de competência da Agência;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Base legal:</p></td>      <td rowspan="1" colspan="1"><p>relação dos dispositivos legais e das decisões anteriores que fundamentam o enunciado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo administrativo:</p></td>      <td rowspan="1" colspan="1"><p>número do processo administrativo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprovação:</p></td>      <td rowspan="1" colspan="1"><p>data de aprovação pela Diretoria Colegiada;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação:</p></td>      <td rowspan="1" colspan="1"><p>data de publicação no DOU.</p></td>     </tr>    </tbody>   </table>
+| Súmula nº: | nº/ANO |
+| --- | --- |
+| Enunciado: | texto claro e sucinto, que, sem estabelecer novas regras, uniformiza entendimentos administrativos ou regulatórios acerca de matéria de competência da Agência; |
+| Base legal: | relação dos dispositivos legais e das decisões anteriores que fundamentam o enunciado; |
+| Processo administrativo: | número do processo administrativo; |
+| Aprovação: | data de aprovação pela Diretoria Colegiada; |
+| Publicação: | data de publicação no DOU. |

@@ -21,7 +21,10 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT, no 
 
 **Art. 1º** Vedar, pelo prazo de 2 (dois) anos, a expedição de autorizações de transporte internacional de cargas, ao transportador relacionado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Transportador</p></td>      <td rowspan="1" colspan="1"><p>TRANSRAY TRANSPORTES EM GERAL LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>08.904.023/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País de origem</p></td>      <td rowspan="1" colspan="1"><p>Brasil</p></td>     </tr>    </tbody>   </table>
+| Transportador | TRANSRAY TRANSPORTES EM GERAL LTDA. |
+| --- | --- |
+| CNPJ | 08.904.023/0001-32 |
+| País de origem | Brasil |
 
 **Art. 2º** Determinar à Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas (Suroc), que notifique o interessado acerca dos termos da deliberação adotada.
 

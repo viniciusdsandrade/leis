@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>PA</p></td><td><p>150240</p></td><td><p>CASTANHAL</p></td><td><p>7042906</p></td><td><p>MUNICIPAL</p></td><td><p>103990</p></td><td><p>USB</p></td><td><p>SIM</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>204.750,00</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>204.750,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150240 | CASTANHAL | 7042906 | MUNICIPAL | 103990 | USB | SIM | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 204.750,00 |
+| TOTAL R$ | 204.750,00 |  |  |  |  |  |  |  |  |

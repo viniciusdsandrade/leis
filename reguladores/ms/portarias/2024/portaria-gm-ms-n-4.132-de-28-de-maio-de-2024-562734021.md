@@ -39,4 +39,14 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz de Goiás</p></td>      <td rowspan="1" colspan="1"><p>521920</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.711,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria do Suaçui</p></td>      <td rowspan="1" colspan="1"><p>315820</p></td>      <td rowspan="1" colspan="1"><p>R$ 41.821,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Unaí</p></td>      <td rowspan="1" colspan="1"><p>317040</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.575,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Chapecó</p></td>      <td rowspan="1" colspan="1"><p>420420</p></td>      <td rowspan="1" colspan="1"><p>R$ 522.347,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Marema</p></td>      <td rowspan="1" colspan="1"><p>421055</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.948,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Rafard</p></td>      <td rowspan="1" colspan="1"><p>354210</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.251,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Ribeira</p></td>      <td rowspan="1" colspan="1"><p>354280</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.803,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Taiúva</p></td>      <td rowspan="1" colspan="1"><p>355320</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.368,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Tapiratiba</p></td>      <td rowspan="1" colspan="1"><p>355360</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.969,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| GO | Santa Cruz de Goiás | 521920 | R$ 7.711,00 |
+| MG | Santa Maria do Suaçui | 315820 | R$ 41.821,00 |
+| MG | Unaí | 317040 | R$ 108.575,00 |
+| SC | Chapecó | 420420 | R$ 522.347,00 |
+| SC | Marema | 421055 | R$ 6.948,00 |
+| SP | Rafard | 354210 | R$ 9.251,00 |
+| SP | Ribeira | 354280 | R$ 9.803,00 |
+| SP | Taiúva | 355320 | R$ 10.368,00 |
+| SP | Tapiratiba | 355360 | R$ 18.969,00 |

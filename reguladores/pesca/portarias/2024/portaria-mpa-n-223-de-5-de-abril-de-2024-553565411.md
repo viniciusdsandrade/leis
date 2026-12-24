@@ -31,4 +31,6 @@ CARLOS MELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>RGP</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DO CANCELAMENTO</p></td>      <td rowspan="1" colspan="1"><p>ESTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>NATALIA DA CRUZ RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>368.******21</p></td>      <td rowspan="1" colspan="1"><p>SP-P0970650-0</p></td>      <td rowspan="1" colspan="1"><p>A pedido do interessado, com base no inciso IV do artigo 26 da Portaria MPA nº 127, de 29 de agosto de 2023.</p></td>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>     </tr>    </tbody>   </table>
+| Nº | NOME | CPF | RGP | MOTIVO DO CANCELAMENTO | ESTADO |
+| --- | --- | --- | --- | --- | --- |
+| 1 | NATALIA DA CRUZ RODRIGUES | 368.\*\*\*\*\*\*21 | SP-P0970650-0 | A pedido do interessado, com base no inciso IV do artigo 26 da Portaria MPA nº 127, de 29 de agosto de 2023. | São Paulo |

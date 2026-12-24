@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69870/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69870/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69870"
-sha256_texto: "923fdde6dee1e0b55d4a9b4757f4a12fd25704bb5529f2809b898e8f44946e1b"
+sha256_texto: "c6546efe55d27ef6931568c1fa0a815eecea98705f1dee4f22427689e47c9776"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 67, de 26 de novembro de 2015
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CPF da pessoa física excluída.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>240.862.075-91</p>  			</td>  			<td>  				<p>115.364.625-00</p>  			</td>  		</tr>  	</table>
+| 240.862.075-91 | 115.364.625-00 |
+| --- | --- |

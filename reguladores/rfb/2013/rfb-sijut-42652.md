@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42652/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42652/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42652"
-sha256_texto: "f219390209b852f8ae03a04533967f9934c08d867e2e130a7e7fad8be626ea3a"
+sha256_texto: "d6a9bed05dcf163820689600ee0896967637fbb8a3b9fd6031122f3742badf6b"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/GOI nº 4, de 6 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GOIÂNIA/GO, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE    EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>37.001.005/0001-49</p>    </td>    <td>    <p>TERBRACE    TERRAPLENAGEM BRASIL CENTRAL LTDA</p>    </td>    <td>    <p>10120-724956/2013-11</p>    </td>    <td>    <p>01/07/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 37.001.005/0001-49 | TERBRACE TERRAPLENAGEM BRASIL CENTRAL LTDA | 10120-724956/2013-11 | 01/07/2013 |
 
 **Art. 2º** A exclusão deve-se ao fato de que foi caracterizada a incidência na hipótese prevista no art. 5º, II, da Lei nº 9.964, de 2000 (art. 5º, II: inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000). Tal ocorrência consta detalhada na “Representação para Exclusão do Refis” no processo acima discriminado.
 

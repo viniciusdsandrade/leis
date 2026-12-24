@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65706/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65706/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65706"
-sha256_texto: "7c21b327e1bd324625bbfb4bf5b60134c0a96c1cd6418eaae69352b2d3602475"
+sha256_texto: "38abcb0e9e4c3e1dd5ca3c592575a0d9858bce64d7368367912047143c667c93"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 47, de 29 de junho de 2015
@@ -35,4 +35,9 @@ ANEXO ÚNICO
 
 enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>CAPITAO  			SPARROW CARTA BIANCA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>CAPITAO  			SPARROW BIG APPLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>CAPITAO  			SPARROW LEMON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>CAPITAO  			SPARROW RUM</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.408.722/0001-78 | CAPITAO SPARROW CARTA BIANCA | De 671ml até 1000ml | 2208.90.00 | L |
+| 03.408.722/0001-78 | CAPITAO SPARROW BIG APPLE | De 671ml até 1000ml | 2208.90.00 | L |
+| 03.408.722/0001-78 | CAPITAO SPARROW LEMON | De 671ml até 1000ml | 2208.90.00 | L |
+| 03.408.722/0001-78 | CAPITAO SPARROW RUM | De 671ml até 1000ml | 2208.40.00 | L |

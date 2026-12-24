@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3041/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3041/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3041"
-sha256_texto: "6f609e6023fd64edb58b365e6034a49be139fbc24902dde82802bc03bbdd0495"
+sha256_texto: "efe97d59ef88a5414ba5f7e56fba173aa26ace65793a915bc9ae3481666e4675"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 197, de 9 de novembro de 1990
@@ -27,7 +27,15 @@ O CORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç�
 
 DECLARA que o valor do BTN Fiscal, no período de 06 a 12 de novembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>06/11/90</p>    </td>    <td>    <p>76,7156</p>    </td>   </tr>   <tr>    <td>    <p>07/11/90</p>    </td>    <td>    <p>77,1858</p>    </td>   </tr>   <tr>    <td>    <p>08/11/90</p>    </td>    <td>    <p>77,6589</p>    </td>   </tr>   <tr>    <td>    <p>09/11/90</p>    </td>    <td>    <p>78,1780</p>    </td>   </tr>   <tr>    <td>    <p>10/11/90</p>    </td>    <td>    <p>78,7005</p>    </td>   </tr>   <tr>    <td>    <p>11/11/90</p>    </td>    <td>    <p>78,7005</p>    </td>   </tr>   <tr>    <td>    <p>12/11/90</p>    </td>    <td>    <p>78,7005</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 06/11/90 | 76,7156 |
+| 07/11/90 | 77,1858 |
+| 08/11/90 | 77,6589 |
+| 09/11/90 | 78,1780 |
+| 10/11/90 | 78,7005 |
+| 11/11/90 | 78,7005 |
+| 12/11/90 | 78,7005 |
 
 PAULO BALTAZAR CARNEIRO
 

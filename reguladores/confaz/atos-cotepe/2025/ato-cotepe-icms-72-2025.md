@@ -31,7 +31,11 @@ I - o item 131 ao campo referente ao Estado do Rio de Janeiro:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>RJ</p> </td> <td> <p>34.584.341/0001-73</p> </td> <td> <p>11.522.718</p> </td> <td> <p>MERO 2 OPERAÇÕES MARÍTIMAS LTDA.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>131</td><td>RJ</td><td>34.584.341/0001-73</td><td>11.522.718</td><td>MERO 2 OPERAÇÕES MARÍTIMAS LTDA.</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ II - o item 31 ao campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>SP</p> </td> <td> <p>44.630.044/0001-70</p> </td> <td> <p>748.136.549.110</p> </td> <td> <p>LANMAR-IND METALURGICA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>31</td><td>SP</td><td>44.630.044/0001-70</td><td>748.136.549.110</td><td>LANMAR-IND METALURGICA LTDA</td></tr>
+</table>
 
 ”.
 

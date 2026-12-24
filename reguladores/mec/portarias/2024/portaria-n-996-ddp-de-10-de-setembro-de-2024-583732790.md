@@ -29,6 +29,9 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo Grandini da Silveira Adami</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ernestina Rita Meira Engel</p></td>      <td rowspan="1" colspan="1"><p>8,26</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Leonardo Grandini da Silveira Adami | 8,47 |
+| 2º | Ernestina Rita Meira Engel | 8,26 |
 
 NILTON JORGE DE QUADRA

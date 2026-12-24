@@ -53,8 +53,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>OPÇÃO ATUAL DA HABILITAÇÃO</p></td><td><p>NOVA OPÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL</p></td><td><p>NOVO CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>410150</p></td><td><p>PR</p></td><td><p>ARAPONGAS</p></td><td><p>7317719</p></td><td><p>MUNICIPAL</p></td><td><p>86.114</p></td><td><p>PORTARIA Nº 2.182/GM/MS, DE 17 DE OUTUBRO DE 2016</p></td><td><p>UPA 24h - OPÇÃO V</p></td><td><p>UPA 24h - OPÇÃO VIII</p></td><td><p>82.42 - UPA 24H NOVA OPÇÃO V</p></td><td><p>82.43 - UPA 24H NOVA OPÇÃO VIII</p></td><td><p>900.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE HABILITAÇÃO | OPÇÃO ATUAL DA HABILITAÇÃO | NOVA OPÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL | NOVO CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410150 | PR | ARAPONGAS | 7317719 | MUNICIPAL | 86.114 | PORTARIA Nº 2.182/GM/MS, DE 17 DE OUTUBRO DE 2016 | UPA 24h - OPÇÃO V | UPA 24h - OPÇÃO VIII | 82.42 - UPA 24H NOVA OPÇÃO V | 82.43 - UPA 24H NOVA OPÇÃO VIII | 900.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE QUALIFICA ÇÃO</p></td><td><p>OPÇÃO ATUAL DA QUALIFICA ÇÃO</p></td><td><p>NOVA OPÇÃO DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL</p></td><td><p>NOVO CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>41015</p></td><td><p>PR</p></td><td><p>ARAPONGAS</p></td><td><p>7317719</p></td><td><p>MUNICIPAL</p></td><td><p>101.042</p></td><td><p>PORTARIA S Nº 2.269/GM/M, DE 16 DE SETEMBRO DE 2017</p></td><td><p>UPA 24H OPÇÃO V</p></td><td><p>UPA 24H OPÇÃO VIII</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VIII</p></td><td><p>1.500.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE QUALIFICA ÇÃO | OPÇÃO ATUAL DA QUALIFICA ÇÃO | NOVA OPÇÃO DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL | NOVO CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 41015 | PR | ARAPONGAS | 7317719 | MUNICIPAL | 101.042 | PORTARIA S Nº 2.269/GM/M, DE 16 DE SETEMBRO DE 2017 | UPA 24H OPÇÃO V | UPA 24H OPÇÃO VIII | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V | 82.03 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VIII | 1.500.000,00 |

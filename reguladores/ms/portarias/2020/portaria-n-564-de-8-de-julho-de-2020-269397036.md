@@ -41,4 +41,18 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Procedimento:</p></td><td rowspan="1" colspan="1"><p>01.01.01.009-5 PREVENÇÃO AO COVID-19 NAS ESCOLAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>Descrição:</p></td><td rowspan="1" colspan="1"><p>AÇÕES COLETIVAS DE PROMOÇÃO DA SAÚDE E PREVENÇÃO DE DOENÇAS VOLTADAS À PREVENÇÃO DO NOVO CORONAVÍRUS (COVID-19) REALIZADAS NO ÂMBITO NAS ESCOLAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td><td rowspan="1" colspan="1"><p>e-SUS APS</p></td></tr><tr><td rowspan="1" colspan="1"><p>Modalidade:</p></td><td rowspan="1" colspan="1"><p>Ambulatorial</p></td></tr><tr><td rowspan="1" colspan="1"><p>Complexidade:</p></td><td rowspan="1" colspan="1"><p>Atenção Básica</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td><td rowspan="1" colspan="1"><p>Atenção Básica</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sexo:</p></td><td rowspan="1" colspan="1"><p>Ambos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade Mínima:</p></td><td rowspan="1" colspan="1"><p>0 meses</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade Máxima:</p></td><td rowspan="1" colspan="1"><p>130 anos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial SA:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td><td rowspan="1" colspan="1"><p>R$0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Família CBO</p></td><td rowspan="1" colspan="1"><p>2235 Enfermeiros</p><p>2231 Médicos</p><p>2251 Médicos Clínicos</p><p>2253 Médicos em medicina Diagnóstica e Terapêutica</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2232 Cirurgiões-Dentistas</p><p>2234 Farmacêuticos</p><p>2236 Fisioterapeutas</p><p>2237 Nutricionistas</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2238 Fonoaudiólogos</p><p>2239 Terapeutas Ocupacionais</p><p>2515 Psicólogos e Psicanalistas</p><p>2516 Assistentes Sociais e Economistas Domésticos</p></td></tr></table>
+| Procedimento: | 01.01.01.009-5 PREVENÇÃO AO COVID-19 NAS ESCOLAS |
+| --- | --- |
+| Descrição: | AÇÕES COLETIVAS DE PROMOÇÃO DA SAÚDE E PREVENÇÃO DE DOENÇAS VOLTADAS À PREVENÇÃO DO NOVO CORONAVÍRUS (COVID-19) REALIZADAS NO ÂMBITO NAS ESCOLAS |
+| Instrumento de Registro: | e-SUS APS |
+| Modalidade: | Ambulatorial |
+| Complexidade: | Atenção Básica |
+| Tipo de Financiamento | Atenção Básica |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$0,00 |
+| Família CBO | 2235 Enfermeiros<br>2231 Médicos<br>2251 Médicos Clínicos<br>2253 Médicos em medicina Diagnóstica e Terapêutica |
+|  | 2232 Cirurgiões-Dentistas<br>2234 Farmacêuticos<br>2236 Fisioterapeutas<br>2237 Nutricionistas |
+|  | 2238 Fonoaudiólogos<br>2239 Terapeutas Ocupacionais<br>2515 Psicólogos e Psicanalistas<br>2516 Assistentes Sociais e Economistas Domésticos |

@@ -23,11 +23,20 @@ O CONSELHO FEDERAL DOS TÉCNICOS AGRÍCOLAS (CFTA), no uso das atribuições que
 
 CFTA - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.102.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 280.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESERVA DE CONTINGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.917.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.300.000,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | R$ 12.300.000,00 | R$ 6.102.500,00 |
+| CAPITAL | - | R$ 280.000,00 |
+| RESERVA DE CONTINGÊNCIA | - | R$ 5.917.500,00 |
+| TOTAL | R$ 12.300.000,00 | R$ 12.300.000,00 |
 
 CFTA - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.700.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.700.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 800.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.500.000,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | R$ 12.700.000,00 | R$ 12.700.000,00 |
+| CAPITAL | R$ 800.000,00 | R$ 800.000,00 |
+| TOTAL | R$ 13.500.000,00 | R$ 13.500.000,00 |
 
 Mário Limberger
 

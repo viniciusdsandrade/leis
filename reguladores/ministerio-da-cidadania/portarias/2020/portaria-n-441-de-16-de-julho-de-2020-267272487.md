@@ -65,4 +65,15 @@ ONYX DORNELLES LORENZONI
 
 ## ANEXO I — DESPESAS POSSÍVEIS DE SEREM CUSTEADAS COM BOLSA-AUXÍLIO
 
-<table><tr></tr><tr><td><p>DESPESAS</p></td></tr><tr><td><p>1</p></td><td><p>Alimentação</p></td></tr><tr><td><p>2</p></td><td><p>Suplementação alimentar</p></td></tr><tr><td><p>3</p></td><td><p>Hospedagem/aluguel</p></td></tr><tr><td><p>4</p></td><td><p>Transporte urbano</p></td></tr><tr><td><p>5</p></td><td><p>Transporte para competições / treinamentos</p></td></tr><tr><td><p>6</p></td><td><p>Consultas Médicas / Fisioterápicas / Nutricionais / Psicológicas</p></td></tr><tr><td><p>7</p></td><td><p>Exames Médicos / Fisioterápicos / Nutricionais / Psicológicos</p></td></tr><tr><td><p>8</p></td><td><p>Uniforme</p></td></tr><tr><td><p>9</p></td><td><p>Material / Equipamento para treinamentos e competições</p></td></tr><tr><td><p>10</p></td><td><p>Taxas Inscrições em competições / treinamentos</p></td></tr></table>
+| DESPESAS |  |
+| --- | --- |
+| 1 | Alimentação |
+| 2 | Suplementação alimentar |
+| 3 | Hospedagem/aluguel |
+| 4 | Transporte urbano |
+| 5 | Transporte para competições / treinamentos |
+| 6 | Consultas Médicas / Fisioterápicas / Nutricionais / Psicológicas |
+| 7 | Exames Médicos / Fisioterápicos / Nutricionais / Psicológicos |
+| 8 | Uniforme |
+| 9 | Material / Equipamento para treinamentos e competições |
+| 10 | Taxas Inscrições em competições / treinamentos |

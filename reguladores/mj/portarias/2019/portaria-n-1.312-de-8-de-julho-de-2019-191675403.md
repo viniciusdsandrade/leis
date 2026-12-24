@@ -27,4 +27,63 @@ WASHINGTON LEONARDO GUANAES BONINI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UO</p></td><td><p>Processo SEI</p></td><td><p>Teletrabalhadores</p></td><td><p>Período de aferido</p></td></tr><tr><td><p>Assessoria Especial de Assuntos Federativos e Parlamentares</p></td><td><p>08027.000556/2018-47</p></td><td><p>Thulio de Andrade Novais Dantas</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td><p>Consultoria Jurídica</p></td><td><p>08003.000653/2016-46</p><p>08003.000052/2019-86</p></td><td><p>Liliam Regina Martins Marçal</p></td><td><p>01/02 a 28/02/2019</p></td></tr><tr><td></td><td><p>08003.000051/2019-31</p></td><td><p>Stéphani Patrícia Nogueira</p></td><td></td></tr><tr><td></td><td><p>08003.000447/2016-36</p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Danielle Cristina Fonseca Lovatto</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td></td><td></td><td><p>Marcela Bianchi Storti Gonçalves</p></td><td></td></tr><tr><td></td><td></td><td><p>Carolina Nunes Barbosa de Sousa</p></td><td></td></tr><tr><td></td><td><p>08003.000444/2016-01</p></td><td><p>Erika de Souza Freitas</p></td><td></td></tr><tr><td></td><td></td><td><p>Giovanna Thieme Barros Vieira</p></td><td></td></tr><tr><td></td><td></td><td><p>Rafaela Maia Valença</p></td><td></td></tr><tr><td></td><td></td><td><p>Rosilda de Oliveira Lira</p></td><td><p>01/12/2018 a 06/02/2019</p></td></tr><tr><td><p>Gabinete do Ministro</p></td><td><p>08001.000511/2017-80 (Corregedoria-Geral)</p></td><td><p>Alvacira Lopes de Souza Ribeiro</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td></td><td></td><td><p>Eduardo Benedito Curtolo</p></td><td></td></tr><tr><td></td><td></td><td><p>Genibaldo Gonzaga de Medeiros Filho</p></td><td><p>01/12/2018 a 13/02/2019</p></td></tr><tr><td></td><td><p>08001.004928/2018-01 (Ouvidoria)</p></td><td><p>Raquel Conceição Avelar Sinfrônio</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td></td><td><p>08001.004947/2018-29 (Ouvidoria)</p></td><td><p>Maria Luiza Bueno Benevides</p></td><td></td></tr><tr><td><p>Subsecretaria de Administração</p></td><td><p>08000.020552/2016-11 (CGDS)</p></td><td><p>Patrícia de Jesus Ferreira Costa</p></td><td></td></tr><tr><td></td><td><p>08007.002259/2016-11 (CGGP)</p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Fernanda Orlandini Faneco</p></td><td></td></tr><tr><td></td><td></td><td><p>Mylene Ozório Corrêa Fernandes</p></td><td></td></tr><tr><td></td><td><p>08007.006834/2017-27 (CGGP)</p></td><td><p>Hellen Primo Teixeira</p></td><td><p>01/01 a 28/02/2019</p></td></tr><tr><td></td><td></td><td><p>Priscila Alves de Oliveira Andriazzi</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td></td><td><p>08008.000225/2018-35 (CGL)</p></td><td><p>Ilaine Coelho dos Santos Amorim</p></td><td></td></tr><tr><td></td><td><p>08008.000086/2017-69 (CGL) 08008.000010/2019-03</p></td><td><p>Renata Maria Cavalcanti de Moura Canjerana</p></td><td></td></tr><tr><td><p>Secretaria Nacional de Justiça</p></td><td><p>08004.000275/2016-91 (Coordenação-Geral do Planejamento)</p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Bruna Pereira Farias</p></td><td></td></tr><tr><td></td><td></td><td><p>José Eustáquio Magalhães Fideles</p></td><td></td></tr><tr><td></td><td></td><td><p>Marcelo Lopes Cançado</p></td><td></td></tr><tr><td></td><td></td><td><p>Marcelo Moreira Pacheco Savino - 01/12 a 09/01/2019</p></td><td></td></tr><tr><td></td><td><p>08071.000143/2017-46</p></td><td><p>Elisa Rachadel Andrijic Petro</p></td><td></td></tr><tr><td></td><td><p>08018.004061/2016-34</p></td><td><p>Tatiana Erhardt dos Santos</p></td><td></td></tr><tr><td></td><td><p>08018.005625/2016-56</p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Déborah Cristina Coêlho de Oliveira Machado</p></td><td></td></tr><tr><td></td><td></td><td><p>Ismael Silva Macedo</p></td><td></td></tr><tr><td></td><td></td><td><p>Bianca Botelho Puntel Eloy</p></td><td></td></tr><tr><td></td><td></td><td><p>Roberta Coelho dos Santos - 01/12 a 12/12/2018</p></td><td></td></tr><tr><td></td><td><p>08026.000012/2019-76</p></td><td><p>David Leandro Silva Cabral</p></td><td></td></tr><tr><td></td><td><p>08099.010696/2018-80</p></td><td><p>Gustavo Piccinini Dullius</p></td><td></td></tr><tr><td><p>Secretaria Nacional de Políticas sobre Drogas</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>08129.006382/2017-05</p></td><td><p>Sueli Souza Silva</p></td><td></td></tr><tr><td></td><td><p>08129.015560/2017-81</p></td><td><p>André Luciano Araujo Gama</p></td><td></td></tr><tr><td></td><td><p>08129.000834/2018-18</p></td><td><p>Danilo Moreira Lins</p></td><td></td></tr><tr><td></td><td><p>08129.000679/2018-30</p></td><td><p>Alexandre Luis Ferreira Rodrigues</p></td><td></td></tr><tr><td></td><td></td><td><p>Mariana Helena Mansur Cunha</p></td><td></td></tr><tr><td></td><td><p>08129.006500/2018-58</p></td><td><p>Gianni Santos Sales</p></td><td></td></tr><tr><td></td><td><p>08129.009033/2018-18</p></td><td><p>Yana de Faria</p></td><td></td></tr><tr><td><p>Secretaria Nacional de Segurança Pública</p></td><td><p>08020.005779/2016-07</p></td><td><p>Joab Santos Pereira</p></td><td></td></tr><tr><td></td><td><p>08020.002327/2017-46</p></td><td><p>Lenise de Almeida Santana</p></td><td></td></tr><tr><td></td><td><p>08020.002063/2017-21</p></td><td><p>Lucimeire Ferreira Machado</p></td><td></td></tr><tr><td></td><td><p>08020.005735/2016-79</p></td><td><p>Maiza Garrido de Sousa</p></td><td></td></tr><tr><td></td><td><p>08020.005531/2017-19</p></td><td><p>Cleiton Marcelino Pereira</p></td><td></td></tr><tr><td></td><td><p>08020.000098/2018-14</p></td><td><p>Maria Fernanda Castro Velloso</p></td><td></td></tr><tr><td></td><td><p>08020.002943/2018-88</p></td><td><p>Katherine Formiga Queiroga Dalla Corte</p></td><td><p>01/01 a 31/01/2019</p></td></tr><tr><td></td><td><p>08020.001250/2018-78</p></td><td><p>João Paulo Montenegro Coelho</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td></td><td><p>08020.003938/2018-92</p></td><td><p>Thely Ribeiro Chaves</p></td><td><p>01/12/2018 a 31/12/2019 e 01/02 a 28/02/2019</p></td></tr><tr><td><p>Secretaria Nacional do Consumidor</p></td><td><p>08012.000226/2017-30</p></td><td><p>Gustavo Gonçalinho da Mota Gomes</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr><tr><td></td><td><p>08012.001592/2017-14</p></td><td><p>Josely da Silva Gomes</p></td><td><p>01/12/2018 a 31/01/2019</p></td></tr><tr><td></td><td><p>08012.001900/2017-01</p></td><td><p>Kelen Rodrigues de Oliveira</p></td><td><p>01/12/2018 a 28/02/2019</p></td></tr></table>
+| UO | Processo SEI | Teletrabalhadores | Período de aferido |
+| --- | --- | --- | --- |
+| Assessoria Especial de Assuntos Federativos e Parlamentares | 08027.000556/2018-47 | Thulio de Andrade Novais Dantas | 01/12/2018 a 28/02/2019 |
+| Consultoria Jurídica | 08003.000653/2016-46<br>08003.000052/2019-86 | Liliam Regina Martins Marçal | 01/02 a 28/02/2019 |
+|  | 08003.000051/2019-31 | Stéphani Patrícia Nogueira |  |
+|  | 08003.000447/2016-36 |  |  |
+|  |  | Danielle Cristina Fonseca Lovatto | 01/12/2018 a 28/02/2019 |
+|  |  | Marcela Bianchi Storti Gonçalves |  |
+|  |  | Carolina Nunes Barbosa de Sousa |  |
+|  | 08003.000444/2016-01 | Erika de Souza Freitas |  |
+|  |  | Giovanna Thieme Barros Vieira |  |
+|  |  | Rafaela Maia Valença |  |
+|  |  | Rosilda de Oliveira Lira | 01/12/2018 a 06/02/2019 |
+| Gabinete do Ministro | 08001.000511/2017-80 (Corregedoria-Geral) | Alvacira Lopes de Souza Ribeiro | 01/12/2018 a 28/02/2019 |
+|  |  | Eduardo Benedito Curtolo |  |
+|  |  | Genibaldo Gonzaga de Medeiros Filho | 01/12/2018 a 13/02/2019 |
+|  | 08001.004928/2018-01 (Ouvidoria) | Raquel Conceição Avelar Sinfrônio | 01/12/2018 a 28/02/2019 |
+|  | 08001.004947/2018-29 (Ouvidoria) | Maria Luiza Bueno Benevides |  |
+| Subsecretaria de Administração | 08000.020552/2016-11 (CGDS) | Patrícia de Jesus Ferreira Costa |  |
+|  | 08007.002259/2016-11 (CGGP) |  |  |
+|  |  | Fernanda Orlandini Faneco |  |
+|  |  | Mylene Ozório Corrêa Fernandes |  |
+|  | 08007.006834/2017-27 (CGGP) | Hellen Primo Teixeira | 01/01 a 28/02/2019 |
+|  |  | Priscila Alves de Oliveira Andriazzi | 01/12/2018 a 28/02/2019 |
+|  | 08008.000225/2018-35 (CGL) | Ilaine Coelho dos Santos Amorim |  |
+|  | 08008.000086/2017-69 (CGL) 08008.000010/2019-03 | Renata Maria Cavalcanti de Moura Canjerana |  |
+| Secretaria Nacional de Justiça | 08004.000275/2016-91 (Coordenação-Geral do Planejamento) |  |  |
+|  |  | Bruna Pereira Farias |  |
+|  |  | José Eustáquio Magalhães Fideles |  |
+|  |  | Marcelo Lopes Cançado |  |
+|  |  | Marcelo Moreira Pacheco Savino - 01/12 a 09/01/2019 |  |
+|  | 08071.000143/2017-46 | Elisa Rachadel Andrijic Petro |  |
+|  | 08018.004061/2016-34 | Tatiana Erhardt dos Santos |  |
+|  | 08018.005625/2016-56 |  |  |
+|  |  | Déborah Cristina Coêlho de Oliveira Machado |  |
+|  |  | Ismael Silva Macedo |  |
+|  |  | Bianca Botelho Puntel Eloy |  |
+|  |  | Roberta Coelho dos Santos - 01/12 a 12/12/2018 |  |
+|  | 08026.000012/2019-76 | David Leandro Silva Cabral |  |
+|  | 08099.010696/2018-80 | Gustavo Piccinini Dullius |  |
+| Secretaria Nacional de Políticas sobre Drogas |  |  |  |
+|  | 08129.006382/2017-05 | Sueli Souza Silva |  |
+|  | 08129.015560/2017-81 | André Luciano Araujo Gama |  |
+|  | 08129.000834/2018-18 | Danilo Moreira Lins |  |
+|  | 08129.000679/2018-30 | Alexandre Luis Ferreira Rodrigues |  |
+|  |  | Mariana Helena Mansur Cunha |  |
+|  | 08129.006500/2018-58 | Gianni Santos Sales |  |
+|  | 08129.009033/2018-18 | Yana de Faria |  |
+| Secretaria Nacional de Segurança Pública | 08020.005779/2016-07 | Joab Santos Pereira |  |
+|  | 08020.002327/2017-46 | Lenise de Almeida Santana |  |
+|  | 08020.002063/2017-21 | Lucimeire Ferreira Machado |  |
+|  | 08020.005735/2016-79 | Maiza Garrido de Sousa |  |
+|  | 08020.005531/2017-19 | Cleiton Marcelino Pereira |  |
+|  | 08020.000098/2018-14 | Maria Fernanda Castro Velloso |  |
+|  | 08020.002943/2018-88 | Katherine Formiga Queiroga Dalla Corte | 01/01 a 31/01/2019 |
+|  | 08020.001250/2018-78 | João Paulo Montenegro Coelho | 01/12/2018 a 28/02/2019 |
+|  | 08020.003938/2018-92 | Thely Ribeiro Chaves | 01/12/2018 a 31/12/2019 e 01/02 a 28/02/2019 |
+| Secretaria Nacional do Consumidor | 08012.000226/2017-30 | Gustavo Gonçalinho da Mota Gomes | 01/12/2018 a 28/02/2019 |
+|  | 08012.001592/2017-14 | Josely da Silva Gomes | 01/12/2018 a 31/01/2019 |
+|  | 08012.001900/2017-01 | Kelen Rodrigues de Oliveira | 01/12/2018 a 28/02/2019 |

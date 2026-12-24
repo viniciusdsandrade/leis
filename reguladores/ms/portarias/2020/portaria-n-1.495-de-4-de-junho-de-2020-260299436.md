@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>PI</p></td><td><p>220000</p></td><td><p>OEIRAS</p></td><td><p>HOSPITAL REGIONAL DEOLINDO COUTO</p></td><td><p>2777762</p></td><td><p>ESTADUAL</p></td><td><p>120958</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 1.397.862,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 220000 | OEIRAS | HOSPITAL REGIONAL DEOLINDO COUTO | 2777762 | ESTADUAL | 120958 | TIPO II | 26.01 - UTI II ADULTO | 10 | 10 | R$ 1.397.862,40 |

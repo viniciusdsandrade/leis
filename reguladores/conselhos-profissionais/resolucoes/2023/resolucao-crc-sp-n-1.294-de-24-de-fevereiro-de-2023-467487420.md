@@ -27,7 +27,11 @@ CONSIDERANDO que a Resolução CFC nº 1557/2018, em seu artigo 16, estabelece o
 
 **Artigo 1º** - Alterar na Resolução CRCSP nº 1278/2020, de 14.12.2020, a tabela pertinente ao reajuste do Auxílio representação dos Delegados(as) Representantes do CRCSP, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Critério</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>R$ 202,00</p></td>      <td rowspan="1" colspan="1"><p>1 Representação / mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>R$ 404,00</p></td>      <td rowspan="1" colspan="1"><p>2 Representações / mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>R$ 606,00</p></td>      <td rowspan="1" colspan="1"><p>3 ou mais Representações / mês</p></td>     </tr>    </tbody>   </table>
+| Faixas | Valor | Critério |
+| --- | --- | --- |
+| I | R$ 202,00 | 1 Representação / mês |
+| II | R$ 404,00 | 2 Representações / mês |
+| III | R$ 606,00 | 3 ou mais Representações / mês |
 
 **Artigo 2º** - A presente Resolução entra em vigor a partir desta data.
 

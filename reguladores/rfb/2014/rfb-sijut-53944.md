@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53944/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53944/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53944"
-sha256_texto: "bd48b48a099b88b2f807ecb9c026a7166829596496ba3da6d7dae1c2e051401d"
+sha256_texto: "f4144090112df05b5f96da2a56555e760a1ee39c41da2dfcfb5fdf8bac051780"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 179, de 3 de julho de 2014
@@ -31,7 +31,11 @@ DATA INÍCIO VIGÊNCIA: 14/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JUKKA  			ANTERO KAUTONEN</p>  		</td>  		<td>  			<p>062.765.927-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARY  			MARGARET KELLY   			</p>  		</td>  		<td>  			<p>062.768.107-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROBERT  			JULIEN DEWINGAERDE</p>  		</td>  		<td>  			<p>062.766.007-09</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| JUKKA ANTERO KAUTONEN | 062.765.927-65 |
+| MARY MARGARET KELLY | 062.768.107-70 |
+| ROBERT JULIEN DEWINGAERDE | 062.766.007-09 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

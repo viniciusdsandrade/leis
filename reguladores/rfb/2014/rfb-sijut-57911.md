@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57911/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57911/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57911"
-sha256_texto: "949c09c6398c172d786e2a02bf0c0dcede59ba46625cd0c7e1fa9518284c4756"
+sha256_texto: "7cd45bdb5d1129be72a2f987c9476f783d0d4310b8452fea848cacc01eebaf08"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 182, de 4 de novembro de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** - Considerando que a pessoa jurídica abaixo identificada não comprovou a origem, a disponibilidade e a efetiva transferência de recursos empregados em operações de comércio exterior, nos termos do artigo 37, inciso III da IN RFB nº 1.470/2014, DECLARA INAPTA a sua inscrição no Cadastro Nacional de Pessoa Jurídica do Ministério da Fazenda – CNPJ/MF, não produzindo efeitos tributários em favor de terceiros interessados os documentos por ela emitidos a partir de 03/12/2009.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			BRASALES COMÉRCIO EXTERIOR LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			10.627.051/0001-00   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO:  			11762.720055/2014-48</p>  		</td>  	</tr>  </table>
+EMPRESA: BRASALES COMÉRCIO EXTERIOR LTDA.
+
+CNPJ: 10.627.051/0001-00
+
+PROCESSO: 11762.720055/2014-48
 
 **Art. 2º** - Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

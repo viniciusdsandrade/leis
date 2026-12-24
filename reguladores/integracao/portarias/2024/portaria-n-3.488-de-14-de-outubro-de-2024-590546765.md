@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>São João do Soter</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>052</p></td>      <td rowspan="1" colspan="1"><p>16/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037913/2024-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Aroeiras</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>018</p></td>      <td rowspan="1" colspan="1"><p>23/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037826/2024-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Olho-D`Água do Borges</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>054</p></td>      <td rowspan="1" colspan="1"><p>02/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037955/2024-45</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MA | São João do Soter | Estiagem - 1.4.1.1.0 | 052 | 16/09/2024 | 59051.037913/2024-12 |
+| PB | Aroeiras | Estiagem - 1.4.1.1.0 | 018 | 23/09/2024 | 59051.037826/2024-57 |
+| RN | Olho-D\`Água do Borges | Seca - 1.4.1.2.0 | 054 | 02/10/2024 | 59051.037955/2024-45 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

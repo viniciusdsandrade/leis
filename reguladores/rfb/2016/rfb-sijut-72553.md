@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72553/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72553/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72553"
-sha256_texto: "9d4b4594027105df350b18918dcd86025bae2061c24360009e615f80e3e5533f"
+sha256_texto: "fa286aed7e59832c9e10e86809aefe1d7c82ca4decc057730d7a447807898126"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 3, de 24 de março de 2016
@@ -61,4 +61,8 @@ Data de Publicação no DOU: 0
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.750.985/0001-52</p>  		</td>  		<td>  			<p>SCUTTI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.750.985/0001-52</p>  		</td>  		<td>  			<p>SAUDADES  			DE MATÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.750.985/0001-52</p>  		</td>  		<td>  			<p>LUDWIG</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 58.750.985/0001-52 | SCUTTI | De 671ml até 1000ml | 2208.60.00 | P |
+| 58.750.985/0001-52 | SAUDADES DE MATÃO | De 671ml até 1000ml | 2208.40.00 | L |
+| 58.750.985/0001-52 | LUDWIG | De 671ml até 1000ml | 2208.90.00 | L |

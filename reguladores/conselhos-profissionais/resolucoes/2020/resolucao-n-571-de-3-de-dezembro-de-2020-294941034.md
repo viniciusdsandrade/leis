@@ -25,7 +25,11 @@ Considerando a decisão do Plenário na 371ª Sessão Plenária Ordinária, real
 
 CONSELHO REGIONAL DE BIOLOGIA - 6ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.792.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"><p>130.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>87.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.880.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.880.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 1.750.000,00 | Despesas Correntes | 1.792.400,00 |
+| Previsão Adicional | 130.000,00 | Despesas de Capital | 87.600,00 |
+| TOTAL | 1.880.000,00 |  | 1.880.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

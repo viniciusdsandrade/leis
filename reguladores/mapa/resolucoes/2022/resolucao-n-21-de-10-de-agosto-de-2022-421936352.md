@@ -23,7 +23,9 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Acatar parcialmente, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.009258/2021-10</p></td>      <td rowspan="1" colspan="1"><p>Enio Cidmar Grassi</p></td>      <td rowspan="1" colspan="1"><p>20201079151</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.009258/2021-10 | Enio Cidmar Grassi | 20201079151 | Mais |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

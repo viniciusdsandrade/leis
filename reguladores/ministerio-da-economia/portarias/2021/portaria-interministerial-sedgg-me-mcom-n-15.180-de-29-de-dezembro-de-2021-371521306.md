@@ -47,4 +47,9 @@ Ministra de Estado das Comunicações Substituta
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Qtd</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades Técnicas de Suporte</p></td>      <td rowspan="1" colspan="1"><p>110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades Técnicas de Complexidade Intelectual</p></td>      <td rowspan="1" colspan="1"><p>97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Senior</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>217</p></td>     </tr>    </tbody>   </table>
+| Atividades | Qtd |
+| --- | --- |
+| Atividades Técnicas de Suporte | 110 |
+| Atividades Técnicas de Complexidade Intelectual | 97 |
+| Atividades Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Senior | 10 |
+| TOTAL | 217 |

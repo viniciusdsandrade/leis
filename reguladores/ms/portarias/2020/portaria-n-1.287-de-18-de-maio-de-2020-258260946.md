@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>SANTA RITA DE IBITIPOCA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000307910202000</p></td><td><p>39600013</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>1030150192E890031</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | SANTA RITA DE IBITIPOCA | FUNDO MUNICIPAL DE SAÚDE | 36000307910202000 | 39600013 | 100.000,00 | 100.000,00 | 1030150192E890031 |

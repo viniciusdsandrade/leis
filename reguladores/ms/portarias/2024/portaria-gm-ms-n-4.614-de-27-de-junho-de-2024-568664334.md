@@ -55,4 +55,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE DO MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354660</p></td>      <td rowspan="1" colspan="1"><p>SANTA FÉ DO SUL</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE SANTA FÉ DO SUL</p></td>      <td rowspan="1" colspan="1"><p>2093332</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>199057</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE DO MUNICÍPIO | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354660 | SANTA FÉ DO SUL | SANTA CASA DE SANTA FÉ DO SUL | 2093332 | MUNICIPAL | 199057 | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3340/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3340/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3340"
-sha256_texto: "e0c54b6eede18610a17e38eadfdf2525b6241f28a9d1fc3139571cef6d589fdd"
+sha256_texto: "b2d725c32e1c79bcde104dd9e956f758d8dffa104afdc3390f885e3c06f119fe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 4, de 5 de março de 2010
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: I/Ford Transit 350 L Versão: BUS Capacidade de transporte: 14 (quatorze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel) Cilindradas: 2.402 cm³ Marca: Ford Fabricante: Ford Motor Company Brasil Ltda Ano/modelo: 2010/2010
 
-<table>        <tbody>          <tr>            <td>              <p>Nome               do veículo: I/Ford Transit 350 L</p>            </td>          </tr>          <tr>            <td>              <p>Versão:               BUS</p>            </td>          </tr>          <tr>            <td>              <p>Capacidade               de transporte: 14 (quatorze) pessoas sentadas, incluindo o condutor</p>            </td>          </tr>          <tr>            <td>              <p>Tipo               de Ignição: por compressão (diesel)</p>            </td>          </tr>          <tr>            <td>              <p>Cilindradas:               2.402 cm³</p>            </td>          </tr>          <tr>            <td>              <p>Marca:               Ford</p>            </td>          </tr>          <tr>            <td>              <p>Fabricante:               Ford Motor Company Brasil Ltda</p>            </td>          </tr>          <tr>            <td>              <p>Ano/modelo:               2010/2010</p>            </td>          </tr>        </tbody>      </table>
+Nome do veículo: I/Ford Transit 350 L
+
+Versão: BUS
+
+Capacidade de transporte: 14 (quatorze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel)
+
+Cilindradas: 2.402 cm³
+
+Marca: Ford
+
+Fabricante: Ford Motor Company Brasil Ltda
+
+Ano/modelo: 2010/2010

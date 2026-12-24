@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>250430</p></td><td><p>PB</p></td><td><p>CATOLÉ DO ROCHA</p></td><td><p>6798470</p></td><td><p>USA</p></td><td><p>MUNICIPAL</p></td><td><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>462.000,00</p></td><td><p>116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7297351</p></td><td><p>USB</p></td><td></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td></tr><tr><td><p>251390</p></td><td></td><td><p>SÃO BENTO</p></td><td><p>6830676</p></td><td><p>USB</p></td><td></td><td></td><td></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | DESCRIÇÃO | GESTÃO | CÓDIGO DE INCENTIVO HABILITAÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 250430 | PB | CATOLÉ DO ROCHA | 6798470 | USA | MUNICIPAL | 82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 462.000,00 | 116.652,00 |
+|  |  |  | 7297351 | USB |  | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 |  | 157.500,00 | 105.528,00 |
+| 251390 |  | SÃO BENTO | 6830676 | USB |  |  |  | 157.500,00 | 105.528,00 |

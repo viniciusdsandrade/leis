@@ -43,4 +43,14 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO (PARCELA ÚNICA)</p></td></tr><tr><td><p>210050</p></td><td><p>MA</p></td><td><p>ALTO PARNAÍBA</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>312670</p></td><td><p>MG</p></td><td><p>FRANCISCO SÁ</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>250640</p></td><td><p>PB</p></td><td><p>GURINHÉM</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>240590</p></td><td><p>RN</p></td><td><p>JOÃO DIAS</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>421430</p></td><td><p>SC</p></td><td><p>RANCHO QUEIMADO</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>352610</p></td><td><p>SP</p></td><td><p>JUQUIÁ</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>290320</p></td><td><p>BA</p></td><td><p>BARREIRAS</p></td><td><p>3</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 120.000,00</p></td></tr><tr><td><p>150170</p></td><td><p>PA</p></td><td><p>BRAGANÇA</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>521310</p></td><td><p>GO</p></td><td><p>MINEIROS</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO (PARCELA ÚNICA) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 210050 | MA | ALTO PARNAÍBA | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 312670 | MG | FRANCISCO SÁ | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 250640 | PB | GURINHÉM | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 240590 | RN | JOÃO DIAS | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 421430 | SC | RANCHO QUEIMADO | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 352610 | SP | JUQUIÁ | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 290320 | BA | BARREIRAS | 3 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 120.000,00 |
+| 150170 | PA | BRAGANÇA | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 521310 | GO | MINEIROS | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |

@@ -23,7 +23,10 @@ O SUPERINTENDENTE SUBSTITUTO DO PATRIMÔNIO DA UNIÃO NO ESPÍRITO SANTO, no uso
 
 Tabela 1: Passarelas 16S e 17S.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Passarela</p></td>      <td rowspan="1" colspan="1"><p>Coord. E (UTM - WGS84)</p></td>      <td rowspan="1" colspan="1"><p>Coord. N (UTM - WGS84)</p></td>      <td rowspan="1" colspan="1"><p>Parecer IDAF</p></td>      <td rowspan="1" colspan="1"><p>Dispensa de Licenciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16S</p></td>      <td rowspan="1" colspan="1"><p>421.144,00</p></td>      <td rowspan="1" colspan="1"><p>7.925.822,09</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17S</p></td>      <td rowspan="1" colspan="1"><p>421.134,41</p></td>      <td rowspan="1" colspan="1"><p>7.925.606,11</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>    </tbody>   </table>
+| Passarela | Coord. E (UTM - WGS84) | Coord. N (UTM - WGS84) | Parecer IDAF | Dispensa de Licenciamento |
+| --- | --- | --- | --- | --- |
+| 16S | 421.144,00 | 7.925.822,09 | Sim | Sim |
+| 17S | 421.134,41 | 7.925.606,11 | Sim | Sim |
 
 **Art.2°** A Autorização a que se refere o art. 1º favorecerá o acesso de pessoas à praia atendendo aos preceitos de acessibilidade, além de permitir proteção da restinga, caracterizando-se como uma obra de interesse público visando proteger a restinga e dar maior acessibilidade às praias
 

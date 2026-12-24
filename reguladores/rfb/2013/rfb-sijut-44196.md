@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44196/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44196/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44196"
-sha256_texto: "f973ae4e7c5b46e8b7e204fcb074fc44865a63d86aa7fbb63571f20fec8c9185"
+sha256_texto: "7e0e8c5ba8a687d096e79dbb3f618eba8fe055af492939079f53fafc948e3ead"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 10, de 26 de julho de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 CANCELAR, a pedido do interessado, o Registro de Despachante Aduaneiro da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>699.153.340-87 </p>    </td>    <td>    <p>RAFAEL DA SILVA DE HOLANDA ( REGISTRO 10D.02.080) </p>    </td>    <td>    <p>10521.720016/2011-78 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 699.153.340-87 | RAFAEL DA SILVA DE HOLANDA ( REGISTRO 10D.02.080) | 10521.720016/2011-78 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

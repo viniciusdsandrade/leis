@@ -49,4 +49,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430850</p></td>      <td rowspan="1" colspan="1"><p>FREDERICO WESTPHALEN</p></td>      <td rowspan="1" colspan="1"><p>9526498</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>149881</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>82.01 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO III</p></td>      <td rowspan="1" colspan="1"><p>840.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430850 | FREDERICO WESTPHALEN | 9526498 | MUNICIPAL | 149881 | III | 82.01 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO III | 840.000,00 |

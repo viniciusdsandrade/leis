@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58725/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58725/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58725"
-sha256_texto: "600cf6ba3dbbe0d58219cd43cc11f2eb95f48027bdf5db28ab6e906ddcadc78a"
+sha256_texto: "c3f6caac28afdd5f9bb6f6afd52b7b6518858f40987f562af5bf0b23af0d618c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 68, de 25 de novembro de 2014
@@ -27,7 +27,12 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Projeto</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Linha  			de Transmissão Campina Grande III – Ceará  			Mirim II, em 500 kV, C2.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de aprovação</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>131,  			de 23 de dezembro de 2013</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Resolução Autorizativa ANEEL   			</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>4.786,  			de 5 de agosto de 2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Energia  			elétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução da obra</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>28  			meses</p>  		</td>  	</tr>  </table>
+| Projeto | : | Linha de Transmissão Campina Grande III – Ceará Mirim II, em 500 kV, C2. |
+| --- | --- | --- |
+| Nº da Portaria de aprovação | : | 131, de 23 de dezembro de 2013 |
+| Nº da Resolução Autorizativa ANEEL | : | 4.786, de 5 de agosto de 2014 |
+| Setor de infraestrutura favorecido | : | Energia elétrica |
+| Prazo estimado para execução da obra | : | 28 meses |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

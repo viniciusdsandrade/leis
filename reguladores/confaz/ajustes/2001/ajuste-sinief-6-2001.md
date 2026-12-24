@@ -27,11 +27,13 @@ AJUSTE
 
 **Cláusula primeira** A alínea “d” do inciso II do § 1º do art. 88 do Convênio SINIEF 06/89, de 21 de fevereiro de 1989, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>“d)</p> </td> <td> <p>ICMS Substituição Tributária por Apuração</p> </td> <td> <p>- Código 10004-8”</p> </td> </tr></tbody></table>
+| “d) | ICMS Substituição Tributária por Apuração | - Código 10004-8” |
+| --- | --- | --- |
 
 **Cláusula segunda** No inciso II do § 1º do art. 88 do Convênio SINIEF 06/89 de 21 de fevereiro de 1989, fica acrescentada a alínea “m” com a seguinte redação:
 
-<table><tbody><tr><td> <p>“m)</p> </td> <td> <p>ICMS Substituição Tributária por Operação</p> </td> <td> <p>- Código 10009-9”</p> </td> </tr></tbody></table>
+| “m) | ICMS Substituição Tributária por Operação | - Código 10009-9” |
+| --- | --- | --- |
 
 **Cláusula terceira** A Guia Nacional de Recolhimento de Tributos Estaduais - GNRE, modelo 23, prevista no art. 88 do Convênio SINIEF 06/89, de 21 de fevereiro de 1989, passa a vigorar conforme modelo anexo a este Ajuste.
 

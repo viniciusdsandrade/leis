@@ -27,18 +27,27 @@ baixado_em: 2026-11-28
 
 **1. EscolaPolitécnica de Minas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Full Screen Comércio e Serviços de Informática Ltda      </p><p></p>            </td>   <td>    <p>           04.537.545/0001-92      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL3732012, nome:                ADMPAF                , versão: 4.0,  código MD-5:                7947C5EFC6070FF25BCDBEBC507894EF  *ADMPAF      </p><p></p>            </td>  </tr><tr><td>    <p>           JRS  Computação Ltda      </p><p></p>            </td>   <td>    <p>           02.286.968/0001-51      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL3932012, nome: PAFECFJRS, versão:  .Net 2012, código MD-5: 790C11C9D0CF9DBECD5691DA9EA6635B*JRS.PDV      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Full Screen Comércio e Serviços de Informática Ltda | 04.537.545/0001-92 | Laudo de Análise Funcional de PAF-ECF número POL3732012, nome: ADMPAF , versão: 4.0, código MD-5: 7947C5EFC6070FF25BCDBEBC507894EF \*ADMPAF |
+| JRS Computação Ltda | 02.286.968/0001-51 | Laudo de Análise Funcional de PAF-ECF número POL3932012, nome: PAFECFJRS, versão: .Net 2012, código MD-5: 790C11C9D0CF9DBECD5691DA9EA6635B\*JRS.PDV |
 
 **2.** Fundação Universidade Regional de Blumenau – FURB
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Sisplan Sistemas e  Planejamento Ltda      </p><p></p>            </td>   <td>    <p>           04.071.299/0001-26      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0732012, nome: Sisplan LojaPAF,  versão: 2.11.25, código MD-5: 3f5b514b909db2c5385075ec55e6afd1      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sisplan Sistemas e Planejamento Ltda | 04.071.299/0001-26 | Laudo de Análise Funcional de PAF-ECF número URB0732012, nome: Sisplan LojaPAF, versão: 2.11.25, código MD-5: 3f5b514b909db2c5385075ec55e6afd1 |
 
 **3. Pontifícia UniversidadeCatólica do Rio Grande do Sul – PUCRS**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Inovar Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>           04.617.343/0001-50      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: PRS0452012, nome: Inovar Vendas,  versão: 4.0.0,                          código: MD-5:                c2f40ef344c9ad1ac72dbf2606781094      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Inovar Informática Ltda** | 04.617.343/0001-50 | Laudo de Análise Funcional de PAF-ECF número: PRS0452012, nome: Inovar Vendas, versão: 4.0.0, código: MD-5: c2f40ef344c9ad1ac72dbf2606781094 |
 
 4\. CentroUniversitário Filadélfia – UNIFIL
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      G.P. Magri  Informática-EPP      </strong></p><p></p>            </td>   <td>    <p>     <strong>      05.625.872/0001-69      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de  PAF-ECF número IFL0472012, nome: PDV – SISTEMA ADMINISTRATIVO, versão: 3.0,  código MD-5: 7691574FE6B1A84A7F8E776D3373A0C1      </strong></p><p></p>             <p>                 </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **G.P. Magri Informática-EPP** | **05.625.872/0001-69** | **Laudo de Análise Funcional de PAF-ECF número IFL0472012, nome: PDV – SISTEMA ADMINISTRATIVO, versão: 3.0, código MD-5: 7691574FE6B1A84A7F8E776D3373A0C1** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

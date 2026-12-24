@@ -21,7 +21,9 @@ O SECRETÁRIO DE RADIODIFUSÃO, no uso das atribuições que lhe confere o art. 
 
 **Art. 1º** Classificar como Leve a seguinte infração prevista em diploma normativo, relativo aos serviços de radiodifusão sonora, e não constante do Anexo IV do Regulamento de Sanções Administrativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INFRAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>DIPLOMA NORMATIVO</p></td>      <td rowspan="1" colspan="1"><p>GRADAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deixar de veicular, diariamente, às dezenove horas, exceto aos sábados, domingos e feriados, inserção informativa sobre horário de retransmissão do programa "A Voz do Brasil"</p></td>      <td rowspan="1" colspan="1"><p>FM, OC, OM, OT, RADCOM</p></td>      <td rowspan="1" colspan="1"><p>Art. 38, § 6º da Lei nº 4.117/1962</p></td>      <td rowspan="1" colspan="1"><p>Leve</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| **INFRAÇÃO** | SERVIÇO | DIPLOMA NORMATIVO | GRADAÇÃO | PONTOS |
+| --- | --- | --- | --- | --- |
+| Deixar de veicular, diariamente, às dezenove horas, exceto aos sábados, domingos e feriados, inserção informativa sobre horário de retransmissão do programa "A Voz do Brasil" | FM, OC, OM, OT, RADCOM | Art. 38, § 6º da Lei nº 4.117/1962 | Leve | 2 |
 
 **Art. 2º** Esta classificação se aplica aos processos futuros bem como aos pendentes de decisão definitiva.
 

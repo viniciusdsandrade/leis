@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73933"
-sha256_texto: "d768f39a6c4973a518a56019a3ca5e4d33b18f61730c55b75e2582538ac6b7d0"
+sha256_texto: "b382d355611271fb84a15deebad186495b8fac6e6e5bfd1620d4846a70d162d8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 8, de 9 de maio de 2016
@@ -25,19 +25,45 @@ A ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>395.312.628-88</p>  		</td>  		<td>  			<p>AGATHA  			RAFAELA ROGERIO DE ARAUJO RIBEIRO</p>  		</td>  		<td>  			<p>10314.720517/2016-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>227.617.698-99</p>  		</td>  		<td>  			<p>ANDRE  			RODRIGUES</p>  		</td>  		<td>  			<p>10314.720499/2016-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>366.826.358-26</p>  		</td>  		<td>  			<p>DIHONE  			DE SOUZA SILVA</p>  		</td>  		<td>  			<p>10314.720730/2016-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>403.708.088-51</p>  		</td>  		<td>  			<p>JOAO  			GEBIN GOMES DE MORAES</p>  		</td>  		<td>  			<p>10314.720246/2016-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>360.854.818-10</p>  		</td>  		<td>  			<p>PAULO  			ALEXANDRE JOSE</p>  		</td>  		<td>  			<p>10314.720547/2016-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>362.270.598-11</p>  		</td>  		<td>  			<p>ROBSON  			MUNIZ SILVA</p>  		</td>  		<td>  			<p>10314.720645/2016-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>338.552.588-80</p>  		</td>  		<td>  			<p>VICENTE  			EUGENIO DOS SANTOS JUNIOR</p>  		</td>  		<td>  			<p>10314.720646/2016-01</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 395.312.628-88 | AGATHA RAFAELA ROGERIO DE ARAUJO RIBEIRO | 10314.720517/2016-12 |
+| 227.617.698-99 | ANDRE RODRIGUES | 10314.720499/2016-61 |
+| 366.826.358-26 | DIHONE DE SOUZA SILVA | 10314.720730/2016-16 |
+| 403.708.088-51 | JOAO GEBIN GOMES DE MORAES | 10314.720246/2016-97 |
+| 360.854.818-10 | PAULO ALEXANDRE JOSE | 10314.720547/2016-11 |
+| 362.270.598-11 | ROBSON MUNIZ SILVA | 10314.720645/2016-58 |
+| 338.552.588-80 | VICENTE EUGENIO DOS SANTOS JUNIOR | 10314.720646/2016-01 |
 
 2\. Restabelecer, no Registro de Ajudantes de Despachantes Aduaneiros, a inscrição 8A.02.627 do interessado abaixo, em virtude de sentença transitada em julgado do processo n~~º~~ 96.002150-3/6aVF:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>126.227.908-99</p>  		</td>  		<td>  			<p>WAGNER  			FELICIO DE MEDEIROS</p>  		</td>  		<td>  			<p>10314.728421/2015-11</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 126.227.908-99 | WAGNER FELICIO DE MEDEIROS | 10314.728421/2015-11 |
 
 3\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>212.979.628-18</p>  		</td>  		<td>  			<p>FABIANO  			MONTEIRO DE MELO</p>  		</td>  		<td>  			<p>10314.720310/2016-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>013.951.668-97</p>  		</td>  		<td>  			<p>GERSON  			GIL RIBEIRO CAMPOS</p>  		</td>  		<td>  			<p>10314.720474/2016-67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>287.112.508-28</p>  		</td>  		<td>  			<p>GISELE  			ERNESTO DE MESQUITA</p>  		</td>  		<td>  			<p>10314.720514/2016-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118.088.938-08</p>  		</td>  		<td>  			<p>JAIRO  			MARTINS DA SILVA</p>  		</td>  		<td>  			<p>10314.720473/2016-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>310.561.848-17</p>  		</td>  		<td>  			<p>JORGE  			WALLACE PASSOS DA SILVA</p>  		</td>  		<td>  			<p>10314.720100/2016-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>146.519.938-18</p>  		</td>  		<td>  			<p>MARCIO  			RICARDO DIAS DA SILVA</p>  		</td>  		<td>  			<p>10314.720697/2016-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118.989.918-39</p>  		</td>  		<td>  			<p>TAIS  			ELAINE DE ALMEIDA</p>  		</td>  		<td>  			<p>10314.720249/2016-21</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 212.979.628-18 | FABIANO MONTEIRO DE MELO | 10314.720310/2016-30 |
+| 013.951.668-97 | GERSON GIL RIBEIRO CAMPOS | 10314.720474/2016-67 |
+| 287.112.508-28 | GISELE ERNESTO DE MESQUITA | 10314.720514/2016-71 |
+| 118.088.938-08 | JAIRO MARTINS DA SILVA | 10314.720473/2016-12 |
+| 310.561.848-17 | JORGE WALLACE PASSOS DA SILVA | 10314.720100/2016-41 |
+| 146.519.938-18 | MARCIO RICARDO DIAS DA SILVA | 10314.720697/2016-24 |
+| 118.989.918-39 | TAIS ELAINE DE ALMEIDA | 10314.720249/2016-21 |
 
 4\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>212.979.628-18</p>  		</td>  		<td>  			<p>FABIANO  			MONTEIRO DE MELO</p>  		</td>  		<td>  			<p>10314.720310/2016-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>013.951.668-97</p>  		</td>  		<td>  			<p>GERSON  			GIL RIBEIRO CAMPOS</p>  		</td>  		<td>  			<p>10314.720474/2016-67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>287.112.508-28</p>  		</td>  		<td>  			<p>GISELE  			ERNESTO DE MESQUITA</p>  		</td>  		<td>  			<p>10314.720514/2016-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118.088.938-08</p>  		</td>  		<td>  			<p>JAIRO  			MARTINS DA SILVA</p>  		</td>  		<td>  			<p>10314.720473/2016-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>310.561.848-17</p>  		</td>  		<td>  			<p>JORGE  			WALLACE PASSOS DA SILVA</p>  		</td>  		<td>  			<p>10314.720100/2016-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>146.519.938-18</p>  		</td>  		<td>  			<p>MARCIO  			RICARDO DIAS DA SILVA</p>  		</td>  		<td>  			<p>10314.720697/2016-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118.989.918-39</p>  		</td>  		<td>  			<p>TAIS  			ELAINE DE ALMEIDA</p>  		</td>  		<td>  			<p>10314.720249/2016-21</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 212.979.628-18 | FABIANO MONTEIRO DE MELO | 10314.720310/2016-30 |
+| 013.951.668-97 | GERSON GIL RIBEIRO CAMPOS | 10314.720474/2016-67 |
+| 287.112.508-28 | GISELE ERNESTO DE MESQUITA | 10314.720514/2016-71 |
+| 118.088.938-08 | JAIRO MARTINS DA SILVA | 10314.720473/2016-12 |
+| 310.561.848-17 | JORGE WALLACE PASSOS DA SILVA | 10314.720100/2016-41 |
+| 146.519.938-18 | MARCIO RICARDO DIAS DA SILVA | 10314.720697/2016-24 |
+| 118.989.918-39 | TAIS ELAINE DE ALMEIDA | 10314.720249/2016-21 |
 
 LUCIANA COUTO MARTINS
 

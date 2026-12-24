@@ -33,7 +33,25 @@ Considerando a necessidade constante de atualização da Tabela de Procedimentos
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais (OPM) do Sistema Único de Saúde - SUS o procedimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>02.02.09.036-1 - TESTE MOLECULAR PARA A DETECÇÃO DO COMPLEXO MYCOBACTERIUM TUBERCULOSIS</p></td></tr><tr><td><p>Descrição:</p></td><td><p>Método molecular com base na reação em cadeia da polimerase para identificação do complexo<em>Mycobacterium tuberculosis</em>e detecção de</p></td></tr><tr><td></td><td><p>resistência à rifampicina em amostras de escarro, escarro induzido, lavado broncoalveolar, lavado gástrico, líquor, gânglios linfáticos e macerados de tecidos.</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>02 - BPA (Individualizado), 05 - AIH (Proc. Secundário)</p></td></tr><tr><td><p>Modalidade de Atendimento:</p></td><td><p>1 - Ambulatorial / 2 - Hospitalar / 3 - Hospital Dia</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>Média Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>07 - Vigilância em Saúde</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0 meses</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130 anos</p></td></tr><tr><td><p>Valor Serviço Ambulatorial:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Total Ambulatorial:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Serviço Hospitalar:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Serviço Profissional:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Total Hospitalar:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CBO:</p></td><td><p>221105 - Biólogo</p><p>221205 - Biomédico</p><p>225335 - Médico patologista clínico / medicina laboratorial</p><p>223415 - Farmacêutico analista clínico</p></td></tr><tr><td><p>Serviço/Classificação:</p></td><td><p>145 - Serviço de Diagnóstico por Laboratório Clínico / 010 - Exames em outros líquidos biológicos</p></td></tr><tr><td><p>Renases:</p></td><td><p>093 - Exames Complementares</p></td></tr></table>
+| Procedimento: | 02.02.09.036-1 - TESTE MOLECULAR PARA A DETECÇÃO DO COMPLEXO MYCOBACTERIUM TUBERCULOSIS |
+| --- | --- |
+| Descrição: | Método molecular com base na reação em cadeia da polimerase para identificação do complexo*Mycobacterium tuberculosis*e detecção de |
+|  | resistência à rifampicina em amostras de escarro, escarro induzido, lavado broncoalveolar, lavado gástrico, líquor, gânglios linfáticos e macerados de tecidos. |
+| Instrumento de Registro: | 02 - BPA (Individualizado), 05 - AIH (Proc. Secundário) |
+| Modalidade de Atendimento: | 1 - Ambulatorial / 2 - Hospitalar / 3 - Hospital Dia |
+| Complexidade: | Média Complexidade |
+| Tipo de Financiamento: | 07 - Vigilância em Saúde |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial: | R$ 0,00 |
+| Valor Total Ambulatorial: | R$ 0,00 |
+| Valor Serviço Hospitalar: | R$ 0,00 |
+| Valor Serviço Profissional: | R$ 0,00 |
+| Valor Total Hospitalar: | R$ 0,00 |
+| CBO: | 221105 - Biólogo<br>221205 - Biomédico<br>225335 - Médico patologista clínico / medicina laboratorial<br>223415 - Farmacêutico analista clínico |
+| Serviço/Classificação: | 145 - Serviço de Diagnóstico por Laboratório Clínico / 010 - Exames em outros líquidos biológicos |
+| Renases: | 093 - Exames Complementares |
 
 **Art. 2º** Fica definido que caberá à Secretaria de Atenção Especializada à Saúde do Ministério da Saúde, por meio da Coordenação-Geral de Sistemas e Informação do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC/SAES), a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS implantando as alterações definidas por esta Portaria.
 

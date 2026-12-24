@@ -35,11 +35,19 @@ Ficam acrescidos dos seguintes produtos o anexo do Convênio ICMS 95/98 , de 18 
 
 **INSETICIDAS**
 
-<table><tr><td>                           <p>      Descrição     </p>    </td>    <td>                           <p>      Classificação     </p>    </td>   </tr><tr><td>               <p>      DDT 4.0% apresentado em forma de papel impregnado     </p>    </td>    <td>               <p>      3808.10.29     </p>    </td>   </tr><tr><td>               <p>      MALATHION 0,8% apresentado em forma de papel impregnado     </p>    </td>    <td>               <p>      3808.10.29     </p>    </td>   </tr><tr><td>               <p>      CIPERMETRINA 0.1% apresentado em forma de papel impregnado     </p>    </td>    <td>               <p>      3808.10.22     </p>    </td>   </tr></table>
+| Descrição | Classificação |
+| --- | --- |
+| DDT 4.0% apresentado em forma de papel impregnado | 3808.10.29 |
+| MALATHION 0,8% apresentado em forma de papel impregnado | 3808.10.29 |
+| CIPERMETRINA 0.1% apresentado em forma de papel impregnado | 3808.10.22 |
 
 **OUTROS**
 
-<table><tr><td>                           <p>      Descrição     </p>    </td>    <td>                           <p>      Classificação     </p>    </td>   </tr><tr><td>               <p>      Papel para controle de piretróide (silicone)     </p>    </td>    <td>               <p>      4811.90.90     </p>    </td>   </tr><tr><td>               <p>      Papel para controle de organofosforado (óleo)     </p>    </td>    <td>               <p>      4811.90.90     </p>    </td>   </tr><tr><td>               <p>      Cones plásticos para prova de parede (mosquitos)     </p>    </td>    <td>               <p>      3917.29.00     </p>    </td>   </tr></table>
+| Descrição | Classificação |
+| --- | --- |
+| Papel para controle de piretróide (silicone) | 4811.90.90 |
+| Papel para controle de organofosforado (óleo) | 4811.90.90 |
+| Cones plásticos para prova de parede (mosquitos) | 3917.29.00 |
 
 **Cláusula segunda**
 

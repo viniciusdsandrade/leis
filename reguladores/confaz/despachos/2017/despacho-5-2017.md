@@ -27,18 +27,31 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DR SOFT SERVIÇOS LTDA</p> </td> <td> <p>00.189.561/0001-80</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2332016, nome: V2, versão: V02.04, código MD-5: 10634DF6E13A21BCFCD13C853FED23B7</p> <p>*V2P</p> </td> </tr><tr><td> <p>SOLUSOFT INFORMÁTICA LTDA</p> </td> <td> <p>03.362.995/0001-29</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2352016, nome: SGACUP, versão: 6.08, código MD-5:</p> <p>25C4E68D1F98F1467053FB15E1CF172E</p> <p>* CUPOM</p> </td> </tr><tr><td> <p>NARDÉLIO FERREIRA DOS SANTOS - ME</p> </td> <td> <p>08.353.648/0001-53</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2282016, nome: Easycash – Caixa Fácil, versão: 8.6.0.0, código MD-5:</p> <p>5DE0140E92E1F80790988A122BF623F2 *EASYCASH</p> </td> </tr><tr><td> <p>AVANÇO INFORMÁTICA LTDA</p> </td> <td> <p>42.790.097/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2292016, nome: Frente Avanço Windows, versão: 7.3.30, código MD-5:</p> <p>CD865787254BE4B006DAAC4D57182432</p> <p>* FRENTEAVANCO</p> </td> </tr><tr><td> <p>AVANÇO INFORMÁTICA LTDA</p> </td> <td> <p>42.790.097/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2302016, nome: Frente Avanço Linux, versão: 1.3.48, código MD-5:</p> <p>EFB7CDE3EB16247D5A0976AD340C6D0C</p> <p>* PDV</p> </td> </tr><tr><td> <p>LOJAS RIACHUELO S/A</p> </td> <td> <p>33.200.056/0001-49</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0032017, nome: PDVR, versão: 5.0.0, código MD-5: B8D2DA8350A84DCB77E1FC077D093F5C *PDVR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DR SOFT SERVIÇOS LTDA | 00.189.561/0001-80 | Laudo de Análise Funcional de PAF-ECF número: POL2332016, nome: V2, versão: V02.04, código MD-5: 10634DF6E13A21BCFCD13C853FED23B7<br>\*V2P |
+| SOLUSOFT INFORMÁTICA LTDA | 03.362.995/0001-29 | Laudo de Análise Funcional de PAF-ECF número: POL2352016, nome: SGACUP, versão: 6.08, código MD-5:<br>25C4E68D1F98F1467053FB15E1CF172E<br>\* CUPOM |
+| NARDÉLIO FERREIRA DOS SANTOS - ME | 08.353.648/0001-53 | Laudo de Análise Funcional de PAF-ECF número: POL2282016, nome: Easycash – Caixa Fácil, versão: 8.6.0.0, código MD-5:<br>5DE0140E92E1F80790988A122BF623F2 \*EASYCASH |
+| AVANÇO INFORMÁTICA LTDA | 42.790.097/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL2292016, nome: Frente Avanço Windows, versão: 7.3.30, código MD-5:<br>CD865787254BE4B006DAAC4D57182432<br>\* FRENTEAVANCO |
+| AVANÇO INFORMÁTICA LTDA | 42.790.097/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL2302016, nome: Frente Avanço Linux, versão: 1.3.48, código MD-5:<br>EFB7CDE3EB16247D5A0976AD340C6D0C<br>\* PDV |
+| LOJAS RIACHUELO S/A | 33.200.056/0001-49 | Laudo de Análise Funcional de PAF-ECF número: POL0032017, nome: PDVR, versão: 5.0.0, código MD-5: B8D2DA8350A84DCB77E1FC077D093F5C \*PDVR |
 
 2\. Fundação Instituto Nacional de Telecomunicações – INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NEW UPDATE SISTEMAS DE INFORMATICA LTDA</p> <p> </p> </td> <td> <p>09.203.932/0001-06</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número INA0182016R1, nome:</p> <p>NewPos, versão: 3.6.2B22, código MD-5:</p> <p>698BE92F879DA5E50B8E298FBCB3F32A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NEW UPDATE SISTEMAS DE INFORMATICA LTDA | 09.203.932/0001-06 | Laudo de Análise Funcional de PAF-ECF número INA0182016R1, nome:<br>NewPos, versão: 3.6.2B22, código MD-5:<br>698BE92F879DA5E50B8E298FBCB3F32A |
 
 3\. Instituto de Tecnologia d Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TIME INFORMÁTICA LTDA - ME</p> </td> <td> <p>00.562.734/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0232016, nome: SlimPAF, versão: 2016, código MD-5: 931d752a49b9f8746f5a0774b59645e6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TIME INFORMÁTICA LTDA - ME | 00.562.734/0001-64 | Laudo de Análise Funcional de PAF-ECF número TEC0232016, nome: SlimPAF, versão: 2016, código MD-5: 931d752a49b9f8746f5a0774b59645e6 |
 
 4\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>A R GONCALVES EPP</p> <p> </p> </td> <td> <p>07.411.612/0001-16</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FAE0272016, nome:</p> <p>CONTROLL-PDV, versão:2.0, código MD-5:</p> <p>CB0590F040ADD13385CA7993E46DA596</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| A R GONCALVES EPP | 07.411.612/0001-16 | Laudo de Análise Funcional de PAF-ECF número FAE0272016, nome:<br>CONTROLL-PDV, versão:2.0, código MD-5:<br>CB0590F040ADD13385CA7993E46DA596 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

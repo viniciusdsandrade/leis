@@ -41,4 +41,63 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA MARÇO 2022
 
 (Safra 2020/2021)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Batalha</p></td>      <td rowspan="1" colspan="1"><p>2700706</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Belo Monte</p></td>      <td rowspan="1" colspan="1"><p>2700904</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Carneiros</p></td>      <td rowspan="1" colspan="1"><p>2701803</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Jacaré dos Homens</p></td>      <td rowspan="1" colspan="1"><p>2703403</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Palestina</p></td>      <td rowspan="1" colspan="1"><p>2706208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Iati</p></td>      <td rowspan="1" colspan="1"><p>2606507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Terezinha</p></td>      <td rowspan="1" colspan="1"><p>2615102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Lagoa do Sítio</p></td>      <td rowspan="1" colspan="1"><p>2205599</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Afonso Bezerra</p></td>      <td rowspan="1" colspan="1"><p>2400307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Angicos</p></td>      <td rowspan="1" colspan="1"><p>2400802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Barcelona</p></td>      <td rowspan="1" colspan="1"><p>2401503</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Bento Fernandes</p></td>      <td rowspan="1" colspan="1"><p>2401602</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus</p></td>      <td rowspan="1" colspan="1"><p>2401701</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Caiçara do Rio do Vento</p></td>      <td rowspan="1" colspan="1"><p>2401909</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Campo Redondo</p></td>      <td rowspan="1" colspan="1"><p>2402105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Coronel Ezequiel</p></td>      <td rowspan="1" colspan="1"><p>2402808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>2403509</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Fernando Pedroza</p></td>      <td rowspan="1" colspan="1"><p>2403756</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Guamaré</p></td>      <td rowspan="1" colspan="1"><p>2404507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Ielmo Marinho</p></td>      <td rowspan="1" colspan="1"><p>2404606</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Jaçanã</p></td>      <td rowspan="1" colspan="1"><p>2405009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Jandaíra</p></td>      <td rowspan="1" colspan="1"><p>2405108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Japi</p></td>      <td rowspan="1" colspan="1"><p>2405405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Jardim de Angicos</p></td>      <td rowspan="1" colspan="1"><p>2405504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>João Câmara</p></td>      <td rowspan="1" colspan="1"><p>2405801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Lagoa de Velhos</p></td>      <td rowspan="1" colspan="1"><p>2406403</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Lajes</p></td>      <td rowspan="1" colspan="1"><p>2406700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Lajes Pintadas</p></td>      <td rowspan="1" colspan="1"><p>2406809</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Macaíba</p></td>      <td rowspan="1" colspan="1"><p>2407104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Monte Alegre</p></td>      <td rowspan="1" colspan="1"><p>2407807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Monte das Gameleiras</p></td>      <td rowspan="1" colspan="1"><p>2407906</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Parazinho</p></td>      <td rowspan="1" colspan="1"><p>2408805</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Passa e Fica</p></td>      <td rowspan="1" colspan="1"><p>2409100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Pedra Grande</p></td>      <td rowspan="1" colspan="1"><p>2409506</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Pedra Preta</p></td>      <td rowspan="1" colspan="1"><p>2409605</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Pedro Avelino</p></td>      <td rowspan="1" colspan="1"><p>2409704</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Pureza</p></td>      <td rowspan="1" colspan="1"><p>2410405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Riachuelo</p></td>      <td rowspan="1" colspan="1"><p>2410900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Ruy Barbosa</p></td>      <td rowspan="1" colspan="1"><p>2411106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz</p></td>      <td rowspan="1" colspan="1"><p>2411205</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria</p></td>      <td rowspan="1" colspan="1"><p>2409332</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio</p></td>      <td rowspan="1" colspan="1"><p>2411502</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Bento do Norte</p></td>      <td rowspan="1" colspan="1"><p>2411601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Bento do Trairí</p></td>      <td rowspan="1" colspan="1"><p>2411700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São José do Campestre</p></td>      <td rowspan="1" colspan="1"><p>2412302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Gostoso</p></td>      <td rowspan="1" colspan="1"><p>2412559</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Paulo do Potengi</p></td>      <td rowspan="1" colspan="1"><p>2412609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Pedro</p></td>      <td rowspan="1" colspan="1"><p>2412708</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Tomé</p></td>      <td rowspan="1" colspan="1"><p>2412906</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Senador Elói de Souza</p></td>      <td rowspan="1" colspan="1"><p>2413102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Serra Caiada</p></td>      <td rowspan="1" colspan="1"><p>2410306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Serra de São Bento</p></td>      <td rowspan="1" colspan="1"><p>2413300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Serrinha</p></td>      <td rowspan="1" colspan="1"><p>2413508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Sítio Novo</p></td>      <td rowspan="1" colspan="1"><p>2413706</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Taipu</p></td>      <td rowspan="1" colspan="1"><p>2413904</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Tangará</p></td>      <td rowspan="1" colspan="1"><p>2414001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Touros</p></td>      <td rowspan="1" colspan="1"><p>2414407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Várzea</p></td>      <td rowspan="1" colspan="1"><p>2414704</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AL | Batalha | 2700706 |
+| AL | Belo Monte | 2700904 |
+| AL | Carneiros | 2701803 |
+| AL | Jacaré dos Homens | 2703403 |
+| AL | Palestina | 2706208 |
+| PE | Iati | 2606507 |
+| PE | Terezinha | 2615102 |
+| PI | Lagoa do Sítio | 2205599 |
+| RN | Afonso Bezerra | 2400307 |
+| RN | Angicos | 2400802 |
+| RN | Barcelona | 2401503 |
+| RN | Bento Fernandes | 2401602 |
+| RN | Bom Jesus | 2401701 |
+| RN | Caiçara do Rio do Vento | 2401909 |
+| RN | Campo Redondo | 2402105 |
+| RN | Coronel Ezequiel | 2402808 |
+| RN | Espírito Santo | 2403509 |
+| RN | Fernando Pedroza | 2403756 |
+| RN | Guamaré | 2404507 |
+| RN | Ielmo Marinho | 2404606 |
+| RN | Jaçanã | 2405009 |
+| RN | Jandaíra | 2405108 |
+| RN | Japi | 2405405 |
+| RN | Jardim de Angicos | 2405504 |
+| RN | João Câmara | 2405801 |
+| RN | Lagoa de Velhos | 2406403 |
+| RN | Lajes | 2406700 |
+| RN | Lajes Pintadas | 2406809 |
+| RN | Macaíba | 2407104 |
+| RN | Monte Alegre | 2407807 |
+| RN | Monte das Gameleiras | 2407906 |
+| RN | Parazinho | 2408805 |
+| RN | Passa e Fica | 2409100 |
+| RN | Pedra Grande | 2409506 |
+| RN | Pedra Preta | 2409605 |
+| RN | Pedro Avelino | 2409704 |
+| RN | Pureza | 2410405 |
+| RN | Riachuelo | 2410900 |
+| RN | Ruy Barbosa | 2411106 |
+| RN | Santa Cruz | 2411205 |
+| RN | Santa Maria | 2409332 |
+| RN | Santo Antônio | 2411502 |
+| RN | São Bento do Norte | 2411601 |
+| RN | São Bento do Trairí | 2411700 |
+| RN | São José do Campestre | 2412302 |
+| RN | São Miguel do Gostoso | 2412559 |
+| RN | São Paulo do Potengi | 2412609 |
+| RN | São Pedro | 2412708 |
+| RN | São Tomé | 2412906 |
+| RN | Senador Elói de Souza | 2413102 |
+| RN | Serra Caiada | 2410306 |
+| RN | Serra de São Bento | 2413300 |
+| RN | Serrinha | 2413508 |
+| RN | Sítio Novo | 2413706 |
+| RN | Taipu | 2413904 |
+| RN | Tangará | 2414001 |
+| RN | Touros | 2414407 |
+| RN | Várzea | 2414704 |

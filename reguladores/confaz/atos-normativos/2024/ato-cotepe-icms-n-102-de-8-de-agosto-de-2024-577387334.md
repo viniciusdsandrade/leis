@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>13.747.117/0001-85</p></td>      <td rowspan="1" colspan="1"><p>79.611.395</p></td>      <td rowspan="1" colspan="1"><p>CLADTEK DO BRASIL INDÚSTRIA E COMÉRCIO DE TUBOS E REVESTIMENTOS LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>102</td><td>RJ</td><td>13.747.117/0001-85</td><td>79.611.395</td><td>CLADTEK DO BRASIL INDÚSTRIA E COMÉRCIO DE TUBOS E REVESTIMENTOS LTDA.</td></tr>
+</table>
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73814/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73814/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73814"
-sha256_texto: "4773520e8416e35f856c77d5ace2e919270209cef0d663bcc2c9637b3767e189"
+sha256_texto: "a45581de912a874ed42602781e536b3d7b0e3fa917f3972cd7ed6913d675af78"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 55, de 11 de maio de 2016
@@ -27,7 +27,11 @@ Art. 1~~º~~ Fica autorizado o fornecimento de 1.584 (hum mil e quinhentos e oit
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie  			uísque malte puro Néctar D’Or Malt Scotch  			Whisky</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>46%</p>  		</td>  		<td>  			<p>264</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie   			The Original 10YO   			</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>43%</p>  		</td>  		<td>  			<p>660</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie  			Quinta Ruban</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>46%</p>  		</td>  		<td>  			<p>660</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Glenmorangie uísque malte puro Néctar D’Or Malt Scotch Whisky | Glenmorangie | 750 ml | 46% | 264 |
+| Glenmorangie The Original 10YO | Glenmorangie | 750 ml | 43% | 660 |
+| Glenmorangie Quinta Ruban | Glenmorangie | 750 ml | 46% | 660 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

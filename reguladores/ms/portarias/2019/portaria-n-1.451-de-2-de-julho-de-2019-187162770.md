@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>261160</p></td><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>US 444 Hospital da Mulher do Recife Dra. Merces Pontes Cunha</p></td><td><p>7958838</p></td><td><p>MUNICIPAL</p></td><td><p>67.294</p></td><td><p>UTI II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>R$ 1.397.862,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 261160 | PE | RECIFE | US 444 Hospital da Mulher do Recife Dra. Merces Pontes Cunha | 7958838 | MUNICIPAL | 67.294 | UTI II | 26.01 - UTI II ADULTO | 10 | R$ 1.397.862,40 |

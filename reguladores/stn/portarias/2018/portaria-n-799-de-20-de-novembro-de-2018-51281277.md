@@ -33,4 +33,17 @@ CRONOGRAMA DE CRÉDITOS AOS FUNDOS FPE, FPM E IPI-EXP.
 
 EXERCÍCIO DE 2019
 
-<table><tr></tr><tr><td><p>PERÍODO DE ARRECADAÇÃO</p></td><td><p>DATA DO CRÉDITO</p></td><td><p>PERÍODO DE ARRECADAÇÃO</p></td><td><p>DATA DO CRÉDITO</p></td><td><p>PERÍODO DE ARRECADAÇÃO</p></td><td><p>DATA DO CRÉDITO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>21 A 31 DEZ</p></td><td><p>10/jan</p></td><td><p>21 A 30ABR</p></td><td><p>10/mai</p></td><td><p>21 A 31 AGO</p></td><td><p>10/set</p></td></tr><tr><td><p>01 A 10 JAN</p></td><td><p>18/jan</p></td><td><p>01 A 10 MAI</p></td><td><p>20/mai</p></td><td><p>01 A 10 SET</p></td><td><p>20/set</p></td></tr><tr><td><p>11 A 20 JAN</p></td><td><p>30/jan</p></td><td><p>11 A 20 MAI</p></td><td><p>30/mai</p></td><td><p>11 A 20 SET</p></td><td><p>30/set</p></td></tr><tr><td><p>21 A 31 JAN</p></td><td><p>08/fev</p></td><td><p>21 A 31 MAI</p></td><td><p>10/jun</p></td><td><p>21 A 30 SET</p></td><td><p>10/out</p></td></tr><tr><td><p>01 A 10 FEV</p></td><td><p>20/fev</p></td><td><p>01 A 10 JUN</p></td><td><p>19/jun</p></td><td><p>01 A 10 OUT</p></td><td><p>18/out</p></td></tr><tr><td><p>11 A 20 FEV</p></td><td><p>28/fev</p></td><td><p>11 A 20 JUN</p></td><td><p>28/jun</p></td><td><p>11 A 20 OUT</p></td><td><p>30/out</p></td></tr><tr><td><p>21 A 28 FEV</p></td><td><p>08/mar</p></td><td><p>21 A 30 JUN</p></td><td><p>10/jul</p></td><td><p>21 A 31 OUT</p></td><td><p>08/nov</p></td></tr><tr><td><p>01 A 10 MAR</p></td><td><p>20/mar</p></td><td><p>01 A 10 JUL</p></td><td><p>19/jul</p></td><td><p>01 A 10 NOV</p></td><td><p>20/nov</p></td></tr><tr><td><p>11 A 20 MAR</p></td><td><p>29/mar</p></td><td><p>11 A 20 JUL</p></td><td><p>30/jul</p></td><td><p>11 A 20 NOV</p></td><td><p>29/nov</p></td></tr><tr><td><p>21 A 31 MAR</p></td><td><p>10/abr</p></td><td><p>21 A 31 JUL</p></td><td><p>09/ago</p></td><td><p>21 A 30 NOV</p></td><td><p>10/dez</p></td></tr><tr><td><p>01 A 10 ABR</p></td><td><p>18/abr</p></td><td><p>01 A 10 AGO</p></td><td><p>20/ago</p></td><td><p>01 A 10 DEZ</p></td><td><p>20/dez</p></td></tr><tr><td><p>11 A 20 ABR</p></td><td><p>30/abr</p></td><td><p>11 A 20 AGO</p></td><td><p>30/ago</p></td><td><p>11 A 20 DEZ</p></td><td><p>30/dez</p></td></tr></table>
+| PERÍODO DE ARRECADAÇÃO | DATA DO CRÉDITO | PERÍODO DE ARRECADAÇÃO | DATA DO CRÉDITO | PERÍODO DE ARRECADAÇÃO | DATA DO CRÉDITO |
+| --- | --- | --- | --- | --- | --- |
+| 21 A 31 DEZ | 10/jan | 21 A 30ABR | 10/mai | 21 A 31 AGO | 10/set |
+| 01 A 10 JAN | 18/jan | 01 A 10 MAI | 20/mai | 01 A 10 SET | 20/set |
+| 11 A 20 JAN | 30/jan | 11 A 20 MAI | 30/mai | 11 A 20 SET | 30/set |
+| 21 A 31 JAN | 08/fev | 21 A 31 MAI | 10/jun | 21 A 30 SET | 10/out |
+| 01 A 10 FEV | 20/fev | 01 A 10 JUN | 19/jun | 01 A 10 OUT | 18/out |
+| 11 A 20 FEV | 28/fev | 11 A 20 JUN | 28/jun | 11 A 20 OUT | 30/out |
+| 21 A 28 FEV | 08/mar | 21 A 30 JUN | 10/jul | 21 A 31 OUT | 08/nov |
+| 01 A 10 MAR | 20/mar | 01 A 10 JUL | 19/jul | 01 A 10 NOV | 20/nov |
+| 11 A 20 MAR | 29/mar | 11 A 20 JUL | 30/jul | 11 A 20 NOV | 29/nov |
+| 21 A 31 MAR | 10/abr | 21 A 31 JUL | 09/ago | 21 A 30 NOV | 10/dez |
+| 01 A 10 ABR | 18/abr | 01 A 10 AGO | 20/ago | 01 A 10 DEZ | 20/dez |
+| 11 A 20 ABR | 30/abr | 11 A 20 AGO | 30/ago | 11 A 20 DEZ | 30/dez |

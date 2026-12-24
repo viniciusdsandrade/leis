@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 RJ 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica São Carlos S A - São Carlos Saúde Oncológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 33.804.212/0001-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3009947</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Humaita, nº 296, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.261-001.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 RJ 07
+
+I - denominação: Clínica São Carlos S A - São Carlos Saúde Oncológica
+
+II - CNPJ: 33.804.212/0001-80
+
+III - CNES: 3009947
+
+IV - endereço: Rua Humaita, nº 296, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.261-001.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autólogo à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 RJ 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rony Schaffel, hematologista e hemoterapeuta, CRM 52583141 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Anna Karolina Cândido Dias Batalha, hematologista e hemoterapeuta, CRM 52988871 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Francylia Cellis Matias da Paz Santana, hematologista e hemoterapeuta, CRM 521084020 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 RJ 16
+
+I - responsável técnico: Rony Schaffel, hematologista e hemoterapeuta, CRM 52583141 - RJ;
+
+II - membro: Anna Karolina Cândido Dias Batalha, hematologista e hemoterapeuta, CRM 52988871 - RJ;
+
+III - membro: Francylia Cellis Matias da Paz Santana, hematologista e hemoterapeuta, CRM 521084020 - RJ.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

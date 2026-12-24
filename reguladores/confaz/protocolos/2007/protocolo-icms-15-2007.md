@@ -126,13 +126,65 @@ Nova redação dada ao ANEXO ÚNICO, pelo Prot. 23/07, efeitos a partir de 01.09
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO/DESCRIÇÃO</p> </td> <td> <p>NBM</p> </td> <td> <p>MVA</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</p> </td> <td> <p>8414.51</p> </td> <td> <p>70%</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Coifas (exaustores*) com dimensão horizontal máxima não superior a 120cm</p> </td> <td> <p>8414.60.00</p> </td> <td> <p>65%</p> </td> </tr><tr><td colspan="4"> <p>Nova redação dada ao item III pelo Prot. ICMS 65/13, efeitos a partir de 01.09.13.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado   e depuradores:</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>III.1</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente e suas partes</p> </td> <td> <p>8415.10 e 8415.8</p> </td> <td> <p> </p> <p>60%</p> </td> </tr><tr><td> <p>III.2</p> </td> <td> <p>Aparelhos de ar-condicionado tipo Split System (elementos separados) com unidade externa e interna</p> </td> <td> <p>8415.10.11</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>III.3</p> </td> <td> <p>Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora</p> </td> <td> <p>8415.10.19</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>III.4</p> </td> <td> <p>Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora</p> </td> <td> <p>8415.10.90</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>III.5</p> </td> <td> <p>Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora</p> </td> <td> <p>8415.90.10</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>III.6</p> </td> <td> <p>Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora</p> </td> <td> <p>8415.90.20</p> </td> <td> <p>60%</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 31.07.13.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado e depuradores</p> </td> <td> <p>8415.10</p> </td> <td> <p>55%</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Refrigeradores de tipo doméstico e Freezers</p> </td> <td> <p>8418.10</p> <p>8418.2</p> <p>8418.30</p> <p>8418.40</p> </td> <td> <p> </p> <p>70%</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Secadores de roupa , aparelhos para filtrar ou depurar água</p> </td> <td> <p>8421.12</p> <p>8421.21.00</p> <p>8421.22.00</p> </td> <td> <p> </p> <p>60%</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Máquinas de lavar louça</p> </td> <td> <p>8422.11.00</p> </td> <td> <p>40%</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Balanças para pessoas</p> </td> <td> <p>8423.10.00</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Máquinas de lavar roupa</p> </td> <td> <p>84.50.11.00</p> <p>8450.12.00</p> <p>84.50.19.00</p> </td> <td> <p> </p> <p>65%</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Máquinas de secar</p> </td> <td> <p>8451.21.00</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>Máquinas de costura</p> </td> <td> <p>8452.10.00</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Aparelhos eletromecânicos de motor elétrico incorporado</p> </td> <td> <p>8509</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>Aparelhos de barbear, cortar cabelo ou tosquiar, depilar</p> </td> <td> <p>8510.10.00</p> <p>8510.20.00</p> <p>8510.30.00</p> </td> <td> <p> </p> <p>60%</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Aparelhos eletrotérmicos</p> </td> <td> <p>8516.3</p> <p>8516.40.00</p> <p>8516.50.00</p> <p>8516.60.00</p> <p>8516.7</p> </td> <td> <p> </p> <p>65%</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>Aparelho de reprodução de som</p> </td> <td> <p>8519.81.10</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>Aparelhos videofônicos de gravação ou reprodução</p> </td> <td> <p>8521.90.10</p> <p>8521.90.90</p> <p>8527</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>Aparelhos receptores de televisão, monitores e projetores de vídeo</p> </td> <td> <p>8528</p> </td> <td> <p>55%</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Máquinas automáticas para processamento de dados</p> </td> <td> <p>8471</p> </td> <td> <p>30%</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Impressoras</p> </td> <td> <p>8443.3</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>XIX</p> </td> <td> <p>Câmeras fotográficas digitais e câmeras de vídeo</p> </td> <td> <p>8525.80.2</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>XX</p> </td> <td> <p>Aparelhos para cozinhar e aquecedores de pratos, a gás</p> </td> <td> <p>7321.11.00</p> </td> <td> <p>60%”</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>PRODUTO/DESCRIÇÃO</td><td>NBM</td><td>MVA</td></tr>
+<tr><td>I</td><td>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</td><td>8414.51</td><td>70%</td></tr>
+<tr><td>II</td><td>Coifas (exaustores*) com dimensão horizontal máxima não superior a 120cm</td><td>8414.60.00</td><td>65%</td></tr>
+<tr><td colspan="4">Nova redação dada ao item III pelo Prot. ICMS 65/13, efeitos a partir de 01.09.13.</td></tr>
+<tr><td>III</td><td>Máquinas e aparelhos de ar-condicionado e depuradores:</td><td></td><td></td></tr>
+<tr><td>III.1</td><td>Máquinas e aparelhos de ar-condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente e suas partes</td><td>8415.10 e 8415.8</td><td>60%</td></tr>
+<tr><td>III.2</td><td>Aparelhos de ar-condicionado tipo Split System (elementos separados) com unidade externa e interna</td><td>8415.10.11</td><td>60%</td></tr>
+<tr><td>III.3</td><td>Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora</td><td>8415.10.19</td><td>60%</td></tr>
+<tr><td>III.4</td><td>Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora</td><td>8415.10.90</td><td>60%</td></tr>
+<tr><td>III.5</td><td>Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora</td><td>8415.90.10</td><td>60%</td></tr>
+<tr><td>III.6</td><td>Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora</td><td>8415.90.20</td><td>60%</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 31.07.13.</td></tr>
+<tr><td>III</td><td>Máquinas e aparelhos de ar-condicionado e depuradores</td><td>8415.10</td><td>55%</td></tr>
+<tr><td>IV</td><td>Refrigeradores de tipo doméstico e Freezers</td><td>8418.10<br>8418.2<br>8418.30<br>8418.40</td><td>70%</td></tr>
+<tr><td>V</td><td>Secadores de roupa , aparelhos para filtrar ou depurar água</td><td>8421.12<br>8421.21.00<br>8421.22.00</td><td>60%</td></tr>
+<tr><td>VI</td><td>Máquinas de lavar louça</td><td>8422.11.00</td><td>40%</td></tr>
+<tr><td>VII</td><td>Balanças para pessoas</td><td>8423.10.00</td><td>60%</td></tr>
+<tr><td>VIII</td><td>Máquinas de lavar roupa</td><td>84.50.11.00<br>8450.12.00<br>84.50.19.00</td><td>65%</td></tr>
+<tr><td>IX</td><td>Máquinas de secar</td><td>8451.21.00</td><td>65%</td></tr>
+<tr><td>X</td><td>Máquinas de costura</td><td>8452.10.00</td><td>60%</td></tr>
+<tr><td>XI</td><td>Aparelhos eletromecânicos de motor elétrico incorporado</td><td>8509</td><td>65%</td></tr>
+<tr><td>XII</td><td>Aparelhos de barbear, cortar cabelo ou tosquiar, depilar</td><td>8510.10.00<br>8510.20.00<br>8510.30.00</td><td>60%</td></tr>
+<tr><td>XIII</td><td>Aparelhos eletrotérmicos</td><td>8516.3<br>8516.40.00<br>8516.50.00<br>8516.60.00<br>8516.7</td><td>65%</td></tr>
+<tr><td>XIV</td><td>Aparelho de reprodução de som</td><td>8519.81.10</td><td>60%</td></tr>
+<tr><td>XV</td><td>Aparelhos videofônicos de gravação ou reprodução</td><td>8521.90.10<br>8521.90.90<br>8527</td><td>65%</td></tr>
+<tr><td>XVI</td><td>Aparelhos receptores de televisão, monitores e projetores de vídeo</td><td>8528</td><td>55%</td></tr>
+<tr><td>XVII</td><td>Máquinas automáticas para processamento de dados</td><td>8471</td><td>30%</td></tr>
+<tr><td>XVIII</td><td>Impressoras</td><td>8443.3</td><td>60%</td></tr>
+<tr><td>XIX</td><td>Câmeras fotográficas digitais e câmeras de vídeo</td><td>8525.80.2</td><td>65%</td></tr>
+<tr><td>XX</td><td>Aparelhos para cozinhar e aquecedores de pratos, a gás</td><td>7321.11.00</td><td>60%”</td></tr>
+</table>
 
 Redação original, efeitos até 31.08.07.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO/DESCRIÇÃO</p> </td> <td> <p>NBM</p> </td> <td> <p>MVA</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 16.07.07</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</p> </td> <td> <p>8414.51</p> </td> <td> <p>70%</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Coifas (exaustores*) com dimensão horizontal máxima não superior a 120cm</p> </td> <td> <p>8414.60.00</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado</p> </td> <td> <p>8415.10</p> </td> <td> <p>55%</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Refrigeradores de tipo doméstico e Freesers</p> </td> <td> <p>8418.2</p> <p>8418.30</p> <p>8418.40</p> </td> <td> <p> </p> <p>70%</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Secadores de roupa , aparelhos para filtrar ou depurar água</p> </td> <td> <p>8421.12</p> <p>8421.21.00</p> <p>8421.22.00</p> </td> <td> <p> </p> <p>60%</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Máquinas de lavar louça</p> </td> <td> <p>8422.11.00</p> </td> <td> <p>40%</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Balanças para pessoas</p> </td> <td> <p>8423.10.00</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Máquinas de lavar roupa</p> </td> <td> <p>84.50.11.00</p> <p>8450.12.00</p> <p>84.50.19.00</p> </td> <td> <p> </p> <p>65%</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Máquinas de secar</p> </td> <td> <p>8451.21.00</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>Máquinas de costura</p> </td> <td> <p>8452.10.00</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Aparelhos eletromecânicos de motor elétrico incorporado</p> </td> <td> <p>8509</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>Aparelhos de barbear, cortar cabelo ou tosquiar, depilar</p> </td> <td> <p>8510.10.00</p> <p>8510.20.00</p> <p>8510.30.00</p> </td> <td> <p> </p> <p>60%</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Aparelhos eletrotérmicos</p> </td> <td> <p>8516.3</p> <p>8516.40.00</p> <p>8516.50.00</p> <p>8516.60.00</p> <p>8516.7</p> </td> <td> <p> </p> <p>65%</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>Aparelho de reprodução de som</p> </td> <td> <p>8519.88.10</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>Aparelhos videofônicos de gravação ou reprodução</p> </td> <td> <p>8521.90.10</p> <p>8521.90.90</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>Aparelhos receptores de televisão, monitores e projetores de vídeo</p> </td> <td> <p>8528</p> </td> <td> <p>55%</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Máquinas automáticas para processamento de dados</p> </td> <td> <p>8471.10.00</p> <p>8471.30</p> <p>8471.41.10</p> </td> <td> <p> </p> <p>30%</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Impressoras</p> </td> <td> <p>8443.32.2</p> <p>8443.32.3</p> <p>8443.32.40</p> </td> <td> <p> </p> <p>60%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>PRODUTO/DESCRIÇÃO</td><td>NBM</td><td>MVA</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 16.07.07</td></tr>
+<tr><td>I</td><td>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</td><td>8414.51</td><td>70%</td></tr>
+<tr><td>II</td><td>Coifas (exaustores*) com dimensão horizontal máxima não superior a 120cm</td><td>8414.60.00</td><td>65%</td></tr>
+<tr><td>III</td><td>Máquinas e aparelhos de ar-condicionado</td><td>8415.10</td><td>55%</td></tr>
+<tr><td>IV</td><td>Refrigeradores de tipo doméstico e Freesers</td><td>8418.2<br>8418.30<br>8418.40</td><td>70%</td></tr>
+<tr><td>V</td><td>Secadores de roupa , aparelhos para filtrar ou depurar água</td><td>8421.12<br>8421.21.00<br>8421.22.00</td><td>60%</td></tr>
+<tr><td>VI</td><td>Máquinas de lavar louça</td><td>8422.11.00</td><td>40%</td></tr>
+<tr><td>VII</td><td>Balanças para pessoas</td><td>8423.10.00</td><td>60%</td></tr>
+<tr><td>VIII</td><td>Máquinas de lavar roupa</td><td>84.50.11.00<br>8450.12.00<br>84.50.19.00</td><td>65%</td></tr>
+<tr><td>IX</td><td>Máquinas de secar</td><td>8451.21.00</td><td>65%</td></tr>
+<tr><td>X</td><td>Máquinas de costura</td><td>8452.10.00</td><td>60%</td></tr>
+<tr><td>XI</td><td>Aparelhos eletromecânicos de motor elétrico incorporado</td><td>8509</td><td>65%</td></tr>
+<tr><td>XII</td><td>Aparelhos de barbear, cortar cabelo ou tosquiar, depilar</td><td>8510.10.00<br>8510.20.00<br>8510.30.00</td><td>60%</td></tr>
+<tr><td>XIII</td><td>Aparelhos eletrotérmicos</td><td>8516.3<br>8516.40.00<br>8516.50.00<br>8516.60.00<br>8516.7</td><td>65%</td></tr>
+<tr><td>XIV</td><td>Aparelho de reprodução de som</td><td>8519.88.10</td><td>60%</td></tr>
+<tr><td>XV</td><td>Aparelhos videofônicos de gravação ou reprodução</td><td>8521.90.10<br>8521.90.90</td><td>65%</td></tr>
+<tr><td>XVI</td><td>Aparelhos receptores de televisão, monitores e projetores de vídeo</td><td>8528</td><td>55%</td></tr>
+<tr><td>XVII</td><td>Máquinas automáticas para processamento de dados</td><td>8471.10.00<br>8471.30<br>8471.41.10</td><td>30%</td></tr>
+<tr><td>XVIII</td><td>Impressoras</td><td>8443.32.2<br>8443.32.3<br>8443.32.40</td><td>60%</td></tr>
+</table>
 
 RETIFICAÇÃO
 
@@ -142,7 +194,10 @@ No Anexo Único do Protocolo ICMS 15, de 23 de abril de 2007, publicado no DOU d
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO/DESCRIÇÃO</p> </td> <td> <p>NBM</p> </td> <td> <p>MVA</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Máquinas automáticas para processamento de dados</p> </td> <td> <p>8443.32.2</p> <p>8443.32.3</p> <p>8443.32.40</p> </td> <td> <p> </p> <p>60%</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Impressoras</p> </td> <td> <p>8443.32.2</p> </td> <td> <p>60%</p> </td> </tr></tbody></table>
+| ITEM | PRODUTO/DESCRIÇÃO | NBM | MVA |
+| --- | --- | --- | --- |
+| XVII | Máquinas automáticas para processamento de dados | 8443.32.2<br>8443.32.3<br>8443.32.40 | 60% |
+| XVIII | Impressoras | 8443.32.2 | 60% |
 
 ”,
 
@@ -150,6 +205,9 @@ leia-se:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO/DESCRIÇÃO</p> </td> <td> <p>NBM</p> </td> <td> <p>MVA</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Máquinas automáticas para processamento de dados</p> </td> <td> <p>8471</p> </td> <td> <p>30%</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Impressoras</p> </td> <td> <p>8443.3</p> </td> <td> <p>60%</p> </td> </tr></tbody></table>
+| ITEM | PRODUTO/DESCRIÇÃO | NBM | MVA |
+| --- | --- | --- | --- |
+| XVII | Máquinas automáticas para processamento de dados | 8471 | 30% |
+| XVIII | Impressoras | 8443.3 | 60% |
 
 ”;

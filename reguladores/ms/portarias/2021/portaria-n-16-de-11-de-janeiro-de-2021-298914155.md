@@ -27,7 +27,10 @@ Considerando a avaliação técnica do Departamento de Atenção Hospitalar, Dom
 
 **Art. 1º** Fica incluído o atributo descrição, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, no procedimento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.05.007-4 INTERNAÇÃO DOMICILIAR</p></td>      <td rowspan="1" colspan="1"><p>Incluir descrição:</p><p>Conjunto de atividades assistenciais à saúde, prestadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>em domicílio, caracterizadas por oferta de cuidado continuado com maior necessidade de frequência de visitas e de abordagem multiprofissional ao paciente com quadro clínico mais complexo e com necessidade de tecnologia especializada.</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 03.01.05.007-4 INTERNAÇÃO DOMICILIAR | Incluir descrição:<br>Conjunto de atividades assistenciais à saúde, prestadas |
+|  | em domicílio, caracterizadas por oferta de cuidado continuado com maior necessidade de frequência de visitas e de abordagem multiprofissional ao paciente com quadro clínico mais complexo e com necessidade de tecnologia especializada. |
 
 **Art. 2º** Caberá a Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde - SIGTAP e o Repositório de Terminologias em Saúde - RTS, com vistas a implantar a alteração definida por esta Portaria.
 

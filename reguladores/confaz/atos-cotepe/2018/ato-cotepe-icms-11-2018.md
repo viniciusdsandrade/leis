@@ -27,7 +27,11 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 ## ANEXO IV — BAHIA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>LOUIS DREYFUS COMMODITIES BRASIL S.A.</p> </td> <td> <p>47.067.525/0166-16</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>olam agricola ltda.</p> </td> <td> <p>07.028.528/0013-51</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>OLAM AGRÍCOLA LTDA.</p> </td> <td> <p>07.028.528/0025-95</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 1 | LOUIS DREYFUS COMMODITIES BRASIL S.A. | 47.067.525/0166-16 |
+| 2 | olam agricola ltda. | 07.028.528/0013-51 |
+| 3 | OLAM AGRÍCOLA LTDA. | 07.028.528/0025-95 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

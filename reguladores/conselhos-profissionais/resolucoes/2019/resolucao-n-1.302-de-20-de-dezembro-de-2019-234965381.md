@@ -25,7 +25,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 2ª Reformulação do CRMV-PR
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>9.013.800,00</p></td><td><p>Despesas Corrente</p></td><td><p>9.013.800,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>5.872.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>5.872.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>14.885.800,00</p></td><td><p>TOTAL</p></td><td><p>14.885.800,00</p></td></tr></table>
+| Receita Corrente | 9.013.800,00 | Despesas Corrente | 9.013.800,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 5.872.000,00 | Despesas de Capital | 5.872.000,00 |
+| TOTAL | 14.885.800,00 | TOTAL | 14.885.800,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

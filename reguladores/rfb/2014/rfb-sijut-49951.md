@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49951/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49951"
-sha256_texto: "31efa17d5c4331d8d26145668b7174f761b2877ff9444fa25e76a9ddc71d3768"
+sha256_texto: "4e58e967ea168a56a70845ab02c245df070896fa8ff413e58b087c67dd0682fe"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/STS nº 11, de 12 de fevereiro de 2014
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS/SP, tendo em vista a competên
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, combinado com o art. 3º, inciso VI da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, e em relação às parcelas do REFIS, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE    EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>58.138.900/0001-80</p>    </td>    <td>    <p>Galante    CIA LTDA</p>    </td>    <td>    <p>10845.720745/2014-14</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>   <tr>    <td>    <p>00.881.660/0001-29</p>    </td>    <td>    <p>Evamar    Sociedade Educacional LTDA - ME</p>    </td>    <td>    <p>10845.720750/2014-27</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>   <tr>    <td>    <p>58.170.051/0001-41</p>    </td>    <td>    <p>Litoral    Revestimentos LTDA - ME</p>    </td>    <td>    <p>10845.720752/2014-16</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>   <tr>    <td>    <p>58.657.578/0001-03</p>    </td>    <td>    <p>Mara Spina    Comercio e Confecções de Artigos de Couro - EIRELI - EPP</p>    </td>    <td>    <p>10845.720765/2014-95</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>   <tr>    <td>    <p>51.679.819/0001-68</p>    </td>    <td>    <p>Marimar    Corretora de Seguros LTDA - ME</p>    </td>    <td>    <p>10845.720742/2014-81</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>   <tr>    <td>    <p>51.004.729/0001-77</p>    </td>    <td>    <p>Claudio    Abdala Arquitetos LTDA</p>    </td>    <td>    <p>10845.720741/2014-36</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>   <tr>    <td>    <p>60.762.754/0001-00</p>    </td>    <td>    <p>Comercial Granville LTDA - ME</p>    </td>    <td>    <p>10845.720748/2014-58</p>    </td>    <td>    <p>01/03/2014</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 58.138.900/0001-80 | Galante CIA LTDA | 10845.720745/2014-14 | 01/03/2014 |
+| 00.881.660/0001-29 | Evamar Sociedade Educacional LTDA - ME | 10845.720750/2014-27 | 01/03/2014 |
+| 58.170.051/0001-41 | Litoral Revestimentos LTDA - ME | 10845.720752/2014-16 | 01/03/2014 |
+| 58.657.578/0001-03 | Mara Spina Comercio e Confecções de Artigos de Couro - EIRELI - EPP | 10845.720765/2014-95 | 01/03/2014 |
+| 51.679.819/0001-68 | Marimar Corretora de Seguros LTDA - ME | 10845.720742/2014-81 | 01/03/2014 |
+| 51.004.729/0001-77 | Claudio Abdala Arquitetos LTDA | 10845.720741/2014-36 | 01/03/2014 |
+| 60.762.754/0001-00 | Comercial Granville LTDA - ME | 10845.720748/2014-58 | 01/03/2014 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

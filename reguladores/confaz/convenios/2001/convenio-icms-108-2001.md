@@ -29,7 +29,9 @@ CONVÊNIO
 
 Ficam acrescentados os itens 78 e 79 ao Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, com a seguinte redação:
 
-<table><tr><td>               <p>      "78     </p>    </td>    <td>               <p>      TIM RIO NORTE S/A     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      RJ, ES, AM, RR, AP, PA, MA     </p>    </td>   </tr><tr><td>               <p>      79     </p>    </td>    <td>               <p>      TIM CELULAR CENTRO SUL S/A     </p>    </td>    <td>               <p>      Brasília - DF     </p>    </td>    <td>               <p>      RO, TO, MS, GO, DF, RS"     </p>    </td>   </tr></table>
+| "78 | TIM RIO NORTE S/A | Rio de Janeiro - RJ | RJ, ES, AM, RR, AP, PA, MA |
+| --- | --- | --- | --- |
+| 79 | TIM CELULAR CENTRO SUL S/A | Brasília - DF | RO, TO, MS, GO, DF, RS" |
 
 **Cláusula segunda**
 

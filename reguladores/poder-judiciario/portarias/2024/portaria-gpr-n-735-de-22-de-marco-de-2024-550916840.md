@@ -21,11 +21,23 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores das funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7795</p></td>      <td rowspan="1" colspan="1"><p>FC-03 do Gabinete da Primeira Vice-Presidência-GPVP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7796</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Gabinete da Primeira Vice-Presidência-GPVP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.694,66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>7795</td><td>FC-03 do Gabinete da Primeira Vice-Presidência-GPVP</td><td>R$ 1.549,52</td></tr>
+<tr><td>2</td><td>7796</td><td>FC-01 do Gabinete da Primeira Vice-Presidência-GPVP</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="3">total</td><td>R$ 2.694,66</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação da função comissionada abaixo relacionada, destinando-a conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-05 do Gabinete da Primeira Vice-Presidência-GPVP</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 186,36</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-05 do Gabinete da Primeira Vice-Presidência-GPVP</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">total</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 186,36</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

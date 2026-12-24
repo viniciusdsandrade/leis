@@ -43,4 +43,8 @@ resolve:
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Número da Emenda Parlamentar</p></td><td><p>Código do IBGE</p></td><td><p>METAS DE EXECUÇÃO</p></td><td><p>Valor total da Emenda Parlamentar</p></td><td><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Número Mínimo de Beneficiários Fornecedores</p></td><td></td><td></td></tr><tr><td><p>AM</p></td><td><p>SANTO ANTÔNIO DO IÇA</p></td><td><p>39260023 - 2020</p></td><td><p></p><p>1303700</p><p></p></td><td><p>77</p></td><td><p>R$ 500.000,00</p></td><td><p>R$ 500.000,00</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Estado | Município | Número da Emenda Parlamentar | Código do IBGE | METAS DE EXECUÇÃO | Valor total da Emenda Parlamentar | Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Número Mínimo de Beneficiários Fornecedores |  |  |
+| AM | SANTO ANTÔNIO DO IÇA | 39260023 - 2020 | 1303700 | 77 | R$ 500.000,00 | R$ 500.000,00 |
+|  | 1 |  |  |  |  |  |

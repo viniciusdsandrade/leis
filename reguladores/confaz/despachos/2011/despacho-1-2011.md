@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 001 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      Digital Informática e Tecnologia Ltda     </p>    </td>    <td>     <p>      05.448.910/0001-55     </p>    </td>    <td>     <p>      Rua Capitão Vicente, 136,     </p>     <p>      Centro     </p>     <p>      Itaúna – MG     </p>     <p>      CEP 35.680-056     </p>    </td>   </tr><tr><td>     <p>      Treicon Soluções em Tecnologia Ltda     </p>    </td>    <td>     <p>      12.006.088/0001-38     </p>    </td>    <td>     <p>      Rua São Pio X, 405,     </p>     <p>      Bairro Nossa Senhora de Fátima     </p>     <p>      São Gotardo – MG     </p>     <p>      CEP 38.800-000     </p>    </td>   </tr><tr><td>     <p>      Irmão Machado Ltda – ME     </p>    </td>    <td>     <p>      08.933.375/0001-16     </p>    </td>    <td>     <p>      Avenida Carlos de Medeiros, nº 353     </p>     <p>      Centro     </p>     <p>      Baxio Guandu - ES     </p>     <p>      CEP 29.730-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Digital Informática e Tecnologia Ltda | 05.448.910/0001-55 | Rua Capitão Vicente, 136,<br>Centro<br>Itaúna – MG<br>CEP 35.680-056 |
+| Treicon Soluções em Tecnologia Ltda | 12.006.088/0001-38 | Rua São Pio X, 405,<br>Bairro Nossa Senhora de Fátima<br>São Gotardo – MG<br>CEP 38.800-000 |
+| Irmão Machado Ltda – ME | 08.933.375/0001-16 | Avenida Carlos de Medeiros, nº 353<br>Centro<br>Baxio Guandu - ES<br>CEP 29.730-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

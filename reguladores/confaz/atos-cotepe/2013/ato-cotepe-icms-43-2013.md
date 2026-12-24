@@ -73,7 +73,13 @@ XVIII - na coluna "Tipos de Apuração" da tabela 5.3 - TABELA DE AJUSTES E INFO
 
 "
 
-<table><tbody><tr><td colspan="2"> <p>Tipo de Apuração</p> </td> </tr><tr><td> <p>CCód.</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Apuração 4 - Bloco 1900</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Apuração 5 - Bloco 1900</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Apuração 6 - Bloco 1900</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Tipo de Apuração</td></tr>
+<tr><td>CCód.</td><td>Descrição</td></tr>
+<tr><td>6</td><td>Apuração 4 - Bloco 1900</td></tr>
+<tr><td>7</td><td>Apuração 5 - Bloco 1900</td></tr>
+<tr><td>8</td><td>Apuração 6 - Bloco 1900</td></tr>
+</table>
 
 ".
 

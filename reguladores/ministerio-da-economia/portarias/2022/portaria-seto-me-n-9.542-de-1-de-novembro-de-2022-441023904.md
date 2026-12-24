@@ -33,7 +33,16 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="4"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Individuais</p></td>      <td rowspan="1" colspan="1"><p>Bancada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>733.000</p></td>      <td rowspan="1" colspan="1"><p>733.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2.500.000</p></td>      <td rowspan="1" colspan="1"><p>2.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63000</p></td>      <td rowspan="1" colspan="1"><p>Advocacia-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>479.481</p></td>      <td rowspan="1" colspan="1"><p>479.481</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>3.712.481</p></td>      <td rowspan="1" colspan="1"><p>3.712.481</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Órgãos/Unidades Orçamentárias</td><td colspan="4">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>TOTAL</td></tr>
+<tr><td></td><td></td><td>Individuais</td><td>Bancada</td><td></td><td></td></tr>
+<tr><td>22000</td><td>Ministério da Agricultura, Pecuária e Abastecimento</td><td>0</td><td>0</td><td>733.000</td><td>733.000</td></tr>
+<tr><td>39000</td><td>Ministério da Infraestrutura</td><td>0</td><td>0</td><td>2.500.000</td><td>2.500.000</td></tr>
+<tr><td>63000</td><td>Advocacia-Geral da União</td><td>0</td><td>0</td><td>479.481</td><td>479.481</td></tr>
+<tr><td></td><td>TOTAL</td><td>0</td><td>0</td><td>3.712.481</td><td>3.712.481</td></tr>
+</table>
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -41,4 +50,11 @@ R$ 1,00
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="4"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Individuais</p></td>      <td rowspan="1" colspan="1"><p>Bancada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>3.712.481</p></td>      <td rowspan="1" colspan="1"><p>3.712.481</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>3.712.481</p></td>      <td rowspan="1" colspan="1"><p>3.712.481</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Órgãos/Unidades Orçamentárias</td><td colspan="4">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>TOTAL</td></tr>
+<tr><td></td><td></td><td>Individuais</td><td>Bancada</td><td></td><td></td></tr>
+<tr><td>25000</td><td>Ministério da Economia</td><td>0</td><td>0</td><td>3.712.481</td><td>3.712.481</td></tr>
+<tr><td></td><td>TOTAL</td><td>0</td><td>0</td><td>3.712.481</td><td>3.712.481</td></tr>
+</table>

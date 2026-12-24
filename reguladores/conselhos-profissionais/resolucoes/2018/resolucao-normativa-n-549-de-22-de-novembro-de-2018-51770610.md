@@ -35,11 +35,39 @@ CONSIDERANDO a decisão do Plenário do CFA em sua 22ª reunião realizada no di
 
 **Art. 3º** Os valores das anuidades, taxas e multas devidas por Pessoas Físicas são:
 
-<table><tr></tr><tr><td><p>I - Anuidades de Pessoas Físicas</p></td><td><p>Registro Principal</p></td><td><p>Registro Secundário</p></td></tr><tr><td><p>Administrador</p></td><td><p>R$ 423,68</p></td><td><p>R$ 211,84</p></td></tr><tr><td><p>Gestor Público</p></td><td></td><td></td></tr><tr><td><p>Bacharel em campo conexo à Administração</p></td><td></td><td></td></tr><tr><td><p>Mestres e Doutores</p></td><td></td><td></td></tr><tr><td><p>Tecnólogo</p></td><td><p>R$ 288,43</p></td><td><p>R$144,22</p></td></tr><tr><td><p>Sequencial</p></td><td></td><td></td></tr><tr><td><p>Técnico em Administração (nível médio)</p></td><td><p>R$ 211,31</p></td><td><p>R$ 105,66</p></td></tr></table>
+| I - Anuidades de Pessoas Físicas | Registro Principal | Registro Secundário |
+| --- | --- | --- |
+| Administrador | R$ 423,68 | R$ 211,84 |
+| Gestor Público |  |  |
+| Bacharel em campo conexo à Administração |  |  |
+| Mestres e Doutores |  |  |
+| Tecnólogo | R$ 288,43 | R$144,22 |
+| Sequencial |  |  |
+| Técnico em Administração (nível médio) | R$ 211,31 | R$ 105,66 |
 
-<table><tr></tr><tr><td><p>II - Taxas</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>a) Registro Profissional</p></td><td><p>36,97</p></td></tr><tr><td><p>b) Carteira de Identidade Profissional</p></td><td><p>36,97</p></td></tr><tr><td><p>c) Substituição de Carteira ou Expedição de 2ª via</p></td><td><p>36,97</p></td></tr><tr><td><p>d) Cancelamento de Registro Profissional</p></td><td><p>36,97</p></td></tr><tr><td><p>e) Licença de Registro Profissional</p></td><td><p>36,97</p></td></tr><tr><td><p>f) Transferência de Registro Profissional</p></td><td><p>36,97</p></td></tr><tr><td><p>g) RRT (Registro de Responsabilidade Técnica)</p></td><td><p>36,97</p></td></tr><tr><td><p>h) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica)</p></td><td><p>36,97</p></td></tr><tr><td><p>i) Certidões (de Regularidade, RCA, Acervo Técnico e outras)</p></td><td><p>36,97</p></td></tr><tr><td><p>j) Visto em documentos expedidos por outros CRAs</p></td><td><p>36,97</p></td></tr><tr><td><p>k) Remessa e Retorno (Processo em grau de recurso)</p></td><td><p>173,27</p></td></tr><tr><td><p>l) Cancelamento do Registro de Responsabilidade. Técnica - RRT</p></td><td><p>36,97</p></td></tr><tr><td><p>m) Transferência de Acervo Técnico</p></td><td><p>36,97</p></td></tr></table>
+| II - Taxas | Valor (R$) |
+| --- | --- |
+| a) Registro Profissional | 36,97 |
+| b) Carteira de Identidade Profissional | 36,97 |
+| c) Substituição de Carteira ou Expedição de 2ª via | 36,97 |
+| d) Cancelamento de Registro Profissional | 36,97 |
+| e) Licença de Registro Profissional | 36,97 |
+| f) Transferência de Registro Profissional | 36,97 |
+| g) RRT (Registro de Responsabilidade Técnica) | 36,97 |
+| h) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica) | 36,97 |
+| i) Certidões (de Regularidade, RCA, Acervo Técnico e outras) | 36,97 |
+| j) Visto em documentos expedidos por outros CRAs | 36,97 |
+| k) Remessa e Retorno (Processo em grau de recurso) | 173,27 |
+| l) Cancelamento do Registro de Responsabilidade. Técnica - RRT | 36,97 |
+| m) Transferência de Acervo Técnico | 36,97 |
 
-<table><tr></tr><tr><td><p>III - Multas</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>a) Exercício ilegal da Profissão</p></td></tr><tr><td><p>a.1) Falta de Registro Profissional no CRA</p></td><td><p>1.020,62</p></td></tr><tr><td><p>a.2) Não Graduado em Administração</p></td><td><p>3.399,95</p></td></tr><tr><td><p>a.3) Falta de pagamento da anuidade devida ao CRA</p></td><td><p>681,52</p></td></tr><tr><td><p>b) Sonegação de informações/documentos - Embaraço à Fiscalização</p></td><td><p>3.399,95</p></td></tr></table>
+| III - Multas | Valor (R$) |
+| --- | --- |
+| a) Exercício ilegal da Profissão |  |
+| a.1) Falta de Registro Profissional no CRA | 1.020,62 |
+| a.2) Não Graduado em Administração | 3.399,95 |
+| a.3) Falta de pagamento da anuidade devida ao CRA | 681,52 |
+| b) Sonegação de informações/documentos - Embaraço à Fiscalização | 3.399,95 |
 
 **§ 1º** O valor da taxa prevista na alínea "j" do inciso II deste artigo refere-se a um único documento, independente do número de folhas, devendo-se multiplicar o valor fixado pelo número de documentos anexados ao requerimento.
 
@@ -57,11 +85,43 @@ CONSIDERANDO a decisão do Plenário do CFA em sua 22ª reunião realizada no di
 
 **Art. 4º** Os valores das anuidades, taxas e multas devidas por Pessoas Jurídicas são:
 
-<table><tr></tr><tr><td><p>I - Anuidades de Pessoas Jurídicas</p></td><td><p>Registro Principal</p></td><td><p>Registro Secundário</p></td></tr><tr><td><p>Capital Social</p></td><td><p>R$</p></td><td><p>R$</p></td></tr><tr><td><p>a) Até R$ 50.000,00</p></td><td><p>582,15</p></td><td><p>291,08</p></td></tr><tr><td><p>b) De R$ 50.000,01 a R$ 200.000,00</p></td><td><p>804,02</p></td><td><p>402,01</p></td></tr><tr><td><p>c) De R$ 200.000,01 a R$ 500.000,00</p></td><td><p>1.112,54</p></td><td><p>556,27</p></td></tr><tr><td><p>d) De R$ 500.000,01 a R$ 1.000.000,00</p></td><td><p>1.540,44</p></td><td><p>770,22</p></td></tr><tr><td><p>e) De R$ 1.000.000,01 a R$ 2.000;000,00</p></td><td><p>2.128,93</p></td><td><p>1.064,47</p></td></tr><tr><td><p>f) De R$ 2.000.000,01 a R$ 10.000.000,00</p></td><td><p>2.944,58</p></td><td><p>1.472,29</p></td></tr><tr><td><p>g) Acima de R$ 10.000.000,01</p></td><td><p>4.072,97</p></td><td><p>2.036,49</p></td></tr><tr><td><p>h) Empresa Júnior, SEBRAE-UF</p></td><td><p>592,71</p></td><td><p>296,36</p></td></tr></table>
+| I - Anuidades de Pessoas Jurídicas | Registro Principal | Registro Secundário |
+| --- | --- | --- |
+| Capital Social | R$ | R$ |
+| a) Até R$ 50.000,00 | 582,15 | 291,08 |
+| b) De R$ 50.000,01 a R$ 200.000,00 | 804,02 | 402,01 |
+| c) De R$ 200.000,01 a R$ 500.000,00 | 1.112,54 | 556,27 |
+| d) De R$ 500.000,01 a R$ 1.000.000,00 | 1.540,44 | 770,22 |
+| e) De R$ 1.000.000,01 a R$ 2.000;000,00 | 2.128,93 | 1.064,47 |
+| f) De R$ 2.000.000,01 a R$ 10.000.000,00 | 2.944,58 | 1.472,29 |
+| g) Acima de R$ 10.000.000,01 | 4.072,97 | 2.036,49 |
+| h) Empresa Júnior, SEBRAE-UF | 592,71 | 296,36 |
 
-<table><tr></tr><tr><td><p>II - Taxas</p></td><td><p>R$</p></td></tr><tr><td><p>a) Registro de Pessoa Jurídica</p></td><td><p>113,05</p></td></tr><tr><td><p>b) Cancelamento de Registro de Pessoa Jurídica</p></td><td><p>150,03</p></td></tr><tr><td><p>c) Certidões</p></td><td><p>113,05</p></td></tr><tr><td><p>d) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica</p></td><td><p>113,05</p></td></tr><tr><td><p>e) Visto em documentos fornecidos por outros CRAs (valor por doc)</p></td><td><p>36,97</p></td></tr><tr><td><p>f) Remessa de Retorno (processo em grau de recurso)</p></td><td><p>173,27</p></td></tr><tr><td><p>g) Licença de Registro de Pessoa Jurídica</p></td><td><p>150,03</p></td></tr><tr><td><p>h) Transferência de Acervo Técnico</p></td><td><p>113,05</p></td></tr></table>
+| II - Taxas | R$ |
+| --- | --- |
+| a) Registro de Pessoa Jurídica | 113,05 |
+| b) Cancelamento de Registro de Pessoa Jurídica | 150,03 |
+| c) Certidões | 113,05 |
+| d) RCA (Registro de Comprovação de Aptidão ou Registro de Atestado de Capacidade Técnica | 113,05 |
+| e) Visto em documentos fornecidos por outros CRAs (valor por doc) | 36,97 |
+| f) Remessa de Retorno (processo em grau de recurso) | 173,27 |
+| g) Licença de Registro de Pessoa Jurídica | 150,03 |
+| h) Transferência de Acervo Técnico | 113,05 |
 
-<table><tr></tr><tr><td><p>III - Multas</p></td><td><p>R$</p></td></tr><tr><td><p>a) Falta de registro de Pessoa Jurídica no CRA</p></td><td><p>4.072,97</p></td></tr><tr><td><p>b) Conivência com o exercício ilegal da Profissão de Administrador</p></td><td><p>3.399,95</p></td></tr><tr><td><p>c) Falta do Administrador Responsável Técnico</p></td><td><p>2.034,90</p></td></tr><tr><td><p>d) Pela falta de pagamento da anuidade do CRA, de acordo com as seguintes classes de Capital Social</p></td></tr><tr><td><p>d.1) Até R$ 50.000,00</p></td><td><p>582,15</p></td></tr><tr><td><p>d.2) De R$ 50.000,01 a R$ 200.000,00</p></td><td><p>804,02</p></td></tr><tr><td><p>d.3) De R$ 200.000,01 a R$ 500.000,00</p></td><td><p>1.111,48</p></td></tr><tr><td><p>d.4) De 500.000,01 a R$ 1.000.000,00</p></td><td><p>1.540,44</p></td></tr><tr><td><p>d.5) De R$ 1.000.000,01 a R$ 2.000.000,00</p></td><td><p>2.128,93</p></td></tr><tr><td><p>d.6) De R$ 2.000.000,01 a R$ 10.000.000,00</p></td><td><p>2.944,58</p></td></tr><tr><td><p>d.7) Acima de R$ 10.000.000,01</p></td><td><p>4.072,97</p></td></tr><tr><td><p>e) Sonegação de informações/documentos-Embaraço à Fiscalização</p></td><td><p>3.399,95</p></td></tr></table>
+| III - Multas | R$ |
+| --- | --- |
+| a) Falta de registro de Pessoa Jurídica no CRA | 4.072,97 |
+| b) Conivência com o exercício ilegal da Profissão de Administrador | 3.399,95 |
+| c) Falta do Administrador Responsável Técnico | 2.034,90 |
+| d) Pela falta de pagamento da anuidade do CRA, de acordo com as seguintes classes de Capital Social |  |
+| d.1) Até R$ 50.000,00 | 582,15 |
+| d.2) De R$ 50.000,01 a R$ 200.000,00 | 804,02 |
+| d.3) De R$ 200.000,01 a R$ 500.000,00 | 1.111,48 |
+| d.4) De 500.000,01 a R$ 1.000.000,00 | 1.540,44 |
+| d.5) De R$ 1.000.000,01 a R$ 2.000.000,00 | 2.128,93 |
+| d.6) De R$ 2.000.000,01 a R$ 10.000.000,00 | 2.944,58 |
+| d.7) Acima de R$ 10.000.000,01 | 4.072,97 |
+| e) Sonegação de informações/documentos-Embaraço à Fiscalização | 3.399,95 |
 
 **§ 1º** O valor da taxa prevista na alínea "e" do inciso II deste artigo refere-se a um único documento, independente do número de folhas, devendo-se multiplicar o valor fixado pelo número de documentos anexados ao requerimento.
 

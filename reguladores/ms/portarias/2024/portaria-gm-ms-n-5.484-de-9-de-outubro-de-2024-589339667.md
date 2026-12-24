@@ -41,4 +41,7 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 Entes federados autorizados a receberem recursos financeiros federais destinados à execução de obras Fundo a Fundo de CER.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>FORTALEZA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO ESTADUAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>74031865000124008</p></td>      <td rowspan="1" colspan="1"><p>5.952.250,00</p></td>      <td rowspan="1" colspan="1"><p>0004</p></td>      <td rowspan="1" colspan="1"><p>10302511885356506</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>5.952.250,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | FORTALEZA | FUNDO ESTADUAL DE SAUDE | 74031865000124008 | 5.952.250,00 | 0004 | 10302511885356506 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 5.952.250,00 |  |  |

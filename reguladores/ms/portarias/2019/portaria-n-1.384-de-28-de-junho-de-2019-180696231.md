@@ -45,4 +45,62 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Quantidade de eSF descredenciadas</p></td><td><p>Total de eSF credenciadas atualizado</p></td></tr><tr><td><p>AC</p></td><td><p>120040</p></td><td><p>RIO BRANCO</p></td><td><p>5</p></td><td><p>64</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>3</p></td><td><p>18</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>MANICORÉ</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>BA</p></td><td><p>290800</p></td><td><p>COARACI</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>BA</p></td><td><p>291005</p></td><td><p>DIAS D'ÁVILA</p></td><td><p>8</p></td><td><p>19</p></td></tr><tr><td><p>BA</p></td><td><p>291072</p></td><td><p>EUNÁPOLIS</p></td><td><p>2</p></td><td><p>33</p></td></tr><tr><td><p>BA</p></td><td><p>292285</p></td><td><p>NOVA REDENÇÃO</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>CRATO</p></td><td><p>3</p></td><td><p>40</p></td></tr><tr><td><p>CE</p></td><td><p>230445</p></td><td><p>FORTIM</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>CE</p></td><td><p>230590</p></td><td><p>IPUEIRAS</p></td><td><p>1</p></td><td><p>12</p></td></tr><tr><td><p>DF</p></td><td><p>530010</p></td><td><p>BRASÍLIA</p></td><td><p>207</p></td><td><p>484</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td><p>4</p></td><td><p>21</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>MAURILÂNDIA</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>MA</p></td><td><p>211020</p></td><td><p>SANTA RITA</p></td><td><p>2</p></td><td><p>15</p></td></tr><tr><td><p>MA</p></td><td><p>211200</p></td><td><p>TASSO FRAGOSO</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>MG</p></td><td><p>315120</p></td><td><p>PIRAPORA</p></td><td><p>1</p></td><td><p>17</p></td></tr><tr><td><p>MT</p></td><td><p>510454</p></td><td><p>ITANHANGÁ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>MT</p></td><td><p>510630</p></td><td><p>PARANATINGA</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>PA</p></td><td><p>150230</p></td><td><p>CAPITÃO POÇO</p></td><td><p>3</p></td><td><p>16</p></td></tr><tr><td><p>PA</p></td><td><p>150450</p></td><td><p>MELGAÇO</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>PA</p></td><td><p>150497</p></td><td><p>NOVA IPIXUNA</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>PE</p></td><td><p>260845</p></td><td><p>LAGOA DO CARRO</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>PE</p></td><td><p>260890</p></td><td><p>LIMOEIRO</p></td><td><p>1</p></td><td><p>18</p></td></tr><tr><td><p>PE</p></td><td><p>261320</p></td><td><p>SÃO JOÃO</p></td><td><p>2</p></td><td><p>9</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>CASCAVEL</p></td><td><p>17</p></td><td><p>49</p></td></tr><tr><td><p>PR</p></td><td><p>410530</p></td><td><p>CÉU AZUL</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>PR</p></td><td><p>410630</p></td><td><p>CORBÉLIA</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>PR</p></td><td><p>411140</p></td><td><p>IVAÍ</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>PR</p></td><td><p>411460</p></td><td><p>MARECHAL CÂNDIDO RONDON</p></td><td><p>5</p></td><td><p>12</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>PINHAIS</p></td><td><p>9</p></td><td><p>22</p></td></tr><tr><td><p>PR</p></td><td><p>412250</p></td><td><p>RONCADOR</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>MARICÁ</p></td><td><p>18</p></td><td><p>27</p></td></tr><tr><td><p>RJ</p></td><td><p>330340</p></td><td><p>NOVA FRIBURGO</p></td><td><p>1</p></td><td><p>25</p></td></tr><tr><td><p>RJ</p></td><td><p>330452</p></td><td><p>RIO DAS OSTRAS</p></td><td><p>14</p></td><td><p>12</p></td></tr><tr><td><p>RN</p></td><td><p>240500</p></td><td><p>JAÇANÃ</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>RR</p></td><td><p>140045</p></td><td><p>PACARAIMA</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>RS</p></td><td><p>430210</p></td><td><p>BENTO GONÇALVES</p></td><td><p>2</p></td><td><p>12</p></td></tr><tr><td><p>RS</p></td><td><p>432067</p></td><td><p>SINIMBU</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>RS</p></td><td><p>432260</p></td><td><p>VENÂNCIO AIRES</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>SC</p></td><td><p>420200</p></td><td><p>BALNEÁRIO CAMBORIÚ</p></td><td><p>1</p></td><td><p>20</p></td></tr><tr><td><p>SC</p></td><td><p>420750</p></td><td><p>INDAIAL</p></td><td><p>10</p></td><td><p>19</p></td></tr><tr><td><p>SC</p></td><td><p>421460</p></td><td><p>RIO DO OESTE</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>350460</p></td><td><p>BADY BASSITT</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>BAURU</p></td><td><p>6</p></td><td><p>13</p></td></tr><tr><td><p>SP</p></td><td><p>351120</p></td><td><p>CATIGUÁ</p></td><td><p>3</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>351620</p></td><td><p>FRANCA</p></td><td><p>2</p></td><td><p>14</p></td></tr><tr><td><p>SP</p></td><td><p>352570</p></td><td><p>JOSÉ BONIFÁCIO</p></td><td><p>11</p></td><td><p>5</p></td></tr><tr><td><p>SP</p></td><td><p>352920</p></td><td><p>MARTINÓPOLIS</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>SP</p></td><td><p>352950</p></td><td><p>MENDONÇA</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>SP</p></td><td><p>353475</p></td><td><p>OUROESTE</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>353670</p></td><td><p>PEDERNEIRAS</p></td><td><p>5</p></td><td><p>6</p></td></tr><tr><td><p>SP</p></td><td><p>353790</p></td><td><p>PILAR DO SUL</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>SP</p></td><td><p>354530</p></td><td><p>SALTO DE PIRAPORA</p></td><td><p>9</p></td><td><p>11</p></td></tr><tr><td><p>SP</p></td><td><p>355610</p></td><td><p>VALENTIM GENTIL</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>VOTUPORANGA</p></td><td><p>27</p></td><td><p>19</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>PALMAS</p></td><td><p>2</p></td><td><p>86</p></td></tr><tr><td><p>TOTAL</p></td><td><p>420</p></td><td><p>1.239</p></td></tr></table>
+| UF | IBGE | Município | Quantidade de eSF descredenciadas | Total de eSF credenciadas atualizado |
+| --- | --- | --- | --- | --- |
+| AC | 120040 | RIO BRANCO | 5 | 64 |
+| AL | 270915 | TEOTÔNIO VILELA | 3 | 18 |
+| AM | 130270 | MANICORÉ | 2 | 10 |
+| BA | 290800 | COARACI | 1 | 6 |
+| BA | 291005 | DIAS D'ÁVILA | 8 | 19 |
+| BA | 291072 | EUNÁPOLIS | 2 | 33 |
+| BA | 292285 | NOVA REDENÇÃO | 1 | 4 |
+| CE | 230420 | CRATO | 3 | 40 |
+| CE | 230445 | FORTIM | 1 | 6 |
+| CE | 230590 | IPUEIRAS | 1 | 12 |
+| DF | 530010 | BRASÍLIA | 207 | 484 |
+| GO | 520800 | FORMOSA | 4 | 21 |
+| GO | 521300 | MAURILÂNDIA | 2 | 4 |
+| MA | 211020 | SANTA RITA | 2 | 15 |
+| MA | 211200 | TASSO FRAGOSO | 1 | 3 |
+| MG | 315120 | PIRAPORA | 1 | 17 |
+| MT | 510454 | ITANHANGÁ | 1 | 1 |
+| MT | 510630 | PARANATINGA | 1 | 5 |
+| PA | 150230 | CAPITÃO POÇO | 3 | 16 |
+| PA | 150450 | MELGAÇO | 1 | 7 |
+| PA | 150497 | NOVA IPIXUNA | 1 | 5 |
+| PE | 260845 | LAGOA DO CARRO | 2 | 7 |
+| PE | 260890 | LIMOEIRO | 1 | 18 |
+| PE | 261320 | SÃO JOÃO | 2 | 9 |
+| PR | 410480 | CASCAVEL | 17 | 49 |
+| PR | 410530 | CÉU AZUL | 1 | 4 |
+| PR | 410630 | CORBÉLIA | 1 | 5 |
+| PR | 411140 | IVAÍ | 2 | 2 |
+| PR | 411460 | MARECHAL CÂNDIDO RONDON | 5 | 12 |
+| PR | 411915 | PINHAIS | 9 | 22 |
+| PR | 412250 | RONCADOR | 1 | 4 |
+| RJ | 330270 | MARICÁ | 18 | 27 |
+| RJ | 330340 | NOVA FRIBURGO | 1 | 25 |
+| RJ | 330452 | RIO DAS OSTRAS | 14 | 12 |
+| RN | 240500 | JAÇANÃ | 1 | 3 |
+| RR | 140045 | PACARAIMA | 1 | 5 |
+| RS | 430210 | BENTO GONÇALVES | 2 | 12 |
+| RS | 432067 | SINIMBU | 2 | 3 |
+| RS | 432260 | VENÂNCIO AIRES | 1 | 7 |
+| SC | 420200 | BALNEÁRIO CAMBORIÚ | 1 | 20 |
+| SC | 420750 | INDAIAL | 10 | 19 |
+| SC | 421460 | RIO DO OESTE | 1 | 3 |
+| SP | 350460 | BADY BASSITT | 3 | 5 |
+| SP | 350600 | BAURU | 6 | 13 |
+| SP | 351120 | CATIGUÁ | 3 | 1 |
+| SP | 351620 | FRANCA | 2 | 14 |
+| SP | 352570 | JOSÉ BONIFÁCIO | 11 | 5 |
+| SP | 352920 | MARTINÓPOLIS | 1 | 7 |
+| SP | 352950 | MENDONÇA | 1 | 2 |
+| SP | 353475 | OUROESTE | 2 | 3 |
+| SP | 353670 | PEDERNEIRAS | 5 | 6 |
+| SP | 353790 | PILAR DO SUL | 1 | 6 |
+| SP | 354530 | SALTO DE PIRAPORA | 9 | 11 |
+| SP | 355610 | VALENTIM GENTIL | 3 | 3 |
+| SP | 355710 | VOTUPORANGA | 27 | 19 |
+| TO | 172100 | PALMAS | 2 | 86 |
+| TOTAL | 420 | 1.239 |  |  |

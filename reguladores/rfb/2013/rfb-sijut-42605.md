@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42605/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42605/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42605"
-sha256_texto: "7e7c567f7452b19452cccf89d0fa9957de1bf7a973bc963c18c7417d7c265baf"
+sha256_texto: "4c53aac3a28f25ee44b2a9b5e1ca46b3dbfbd72f6abb65a0de635df99bdc43b0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 65, de 3 de junho de 2013
@@ -35,4 +35,7 @@ ARI SILVIO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA    COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO    (letra/ nº recibo)</p>    </td>   </tr>   <tr>    <td>    <p>09.457.944/0001-67    </p>    </td>    <td>    <p>CANÓRIA    BIDESTILADA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>Q 05707455740173    </p>    </td>   </tr>   <tr>    <td>    <p>09.457.944/0001-67    </p>    </td>    <td>    <p>CANÓRIA    BIDESTILADA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>Q 05708776740186    </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra/ nº recibo) |
+| --- | --- | --- | --- | --- |
+| 09.457.944/0001-67 | CANÓRIA BIDESTILADA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q 05707455740173 |
+| 09.457.944/0001-67 | CANÓRIA BIDESTILADA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q 05708776740186 |

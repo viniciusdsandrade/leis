@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>MT</p></td><td rowspan="1" colspan="1"><p>Poconé</p></td><td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.2</p></td><td rowspan="1" colspan="1"><p>74</p></td><td rowspan="1" colspan="1"><p>24/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009418/2020-81</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Bom Retiro do Sul</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>063</p></td><td rowspan="1" colspan="1"><p>09/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009399/2020-93</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Cruzeiro do Sul</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>1381-04</p></td><td rowspan="1" colspan="1"><p>13/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009400/2020-80</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Águas Mornas</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>044</p></td><td rowspan="1" colspan="1"><p>26/05/2020</p></td><td rowspan="1" colspan="1"><p>59051.009401/2020-24</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MT | Poconé | Incêndio Florestal - 1.4.1.3.2 | 74 | 24/07/2020 | 59051.009418/2020-81 |
+| RS | Bom Retiro do Sul | Inundações - 1.2.1.0.0 | 063 | 09/07/2020 | 59051.009399/2020-93 |
+| RS | Cruzeiro do Sul | Inundações - 1.2.1.0.0 | 1381-04 | 13/07/2020 | 59051.009400/2020-80 |
+| SC | Águas Mornas | Estiagem - 1.4.1.1.0 | 044 | 26/05/2020 | 59051.009401/2020-24 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

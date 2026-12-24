@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RONDÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 16 RO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Hospital de Base Porto Velho - Hospital de Base Dr. Ary Pinheiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 04.287.520/0002-69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 4001303</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Avenida Jorge Teixeira n° 3.766, Bairro Industrial - Porto Velho - RO. CEP: 76.810-620</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 16 RO 01
+
+II - Denominação: Hospital de Base Porto Velho - Hospital de Base Dr. Ary Pinheiro
+
+III - CNPJ: 04.287.520/0002-69
+
+IV - CNES: 4001303
+
+V - Endereço: Avenida Jorge Teixeira n° 3.766, Bairro Industrial - Porto Velho - RO. CEP: 76.810-620
 
 **Art. 3º** A renovação de autorização concedida por meio desta portaria terá validade de quatro anos.
 

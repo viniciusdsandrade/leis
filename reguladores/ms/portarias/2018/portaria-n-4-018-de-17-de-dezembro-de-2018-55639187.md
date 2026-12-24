@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral e Parenteral:
 
-<table><tr></tr><tr><td><p>Nome fantasia/ Razão Social/Município</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Monsenhor Walfredo Gurgel</p></td><td><p>2653923</p></td><td><p>08.241.754.0102-99</p></td></tr></table>
+| Nome fantasia/ Razão Social/Município | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital Monsenhor Walfredo Gurgel | 2653923 | 08.241.754.0102-99 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 926.420,22 (novecentos e vinte e seis mil quatrocentos e vinte reais e vinte e dois centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Norte e Município de Natal.
 

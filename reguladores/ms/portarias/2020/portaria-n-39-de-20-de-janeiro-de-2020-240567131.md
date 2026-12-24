@@ -29,7 +29,15 @@ Considerando a necessidade de adequar os serviços de atenção à DRC nos proce
 
 **Art.1º** Fica incluído o serviço/classificação de código 130/005 - Atenção à Doença Renal Crônica/Tratamento dialítico peritoneal e excluído o serviço/classificação de código 130/001- Atenção à Doença Renal Crônica/Tratamento dialítico-hemodiálise, na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, para os procedimentos conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td></tr><tr><td><p>03.05.01.001-8</p></td><td><p>DIÁLISE PERITONEAL INTERMITENTE -DPI (1 SESSÃO POR SEMANA) - EXCEPCIONALIDADE</p></td></tr><tr><td><p>03.05.01.002-6</p></td><td><p>DIÁLISE PERITONEAL INTERMITENTE -DPI (MÁXIMO 2 SESSÕES POR SEMANA) -</p></td></tr><tr><td><p>03.05.01.016-6</p></td><td><p>MANUTENÇÃO E ACOMPANHAMENTO DOMICILIAR DE PACIENTE SUBMETIDO A DPA/DPAC</p></td></tr><tr><td><p>07.02.10.005-6</p></td><td><p>CONJUNTO DE TROCA P/PACIENTE SUBMETIDO A DPA (PACIENTE-15 DIAS C/INSTALAÇÃO DOMICILIAR E MANUTENÇÃO DE MANUTENÇÃO DE MÁQUINA CICLADORA)</p></td></tr><tr><td><p>07.02.10.006-4</p></td><td><p>CONJUNTO DE TROCA P/PACIENTE SUBMETIDO A DPAC (PACIENTE-MÊS) CORRESPONDENTE A 120 UNIDADES.</p></td></tr><tr><td><p>07.02.10.007-2</p></td><td><p>CONJUNTO DE TROCA P/TREINAMENTO DE PACIENTE SUBMETIDO A DPA/ DPAC (9 DIAS) CORRESPONDENTE A 36 UNIDADES</p></td></tr><tr><td><p>07.02.10.008-0</p></td><td><p>CONJUNTO DE TROCA PARA PACIENTE SUBMETIDO À DPAC (PACIENTE 15 DIAS)</p></td></tr></table>
+| Código | Nome |
+| --- | --- |
+| 03.05.01.001-8 | DIÁLISE PERITONEAL INTERMITENTE -DPI (1 SESSÃO POR SEMANA) - EXCEPCIONALIDADE |
+| 03.05.01.002-6 | DIÁLISE PERITONEAL INTERMITENTE -DPI (MÁXIMO 2 SESSÕES POR SEMANA) - |
+| 03.05.01.016-6 | MANUTENÇÃO E ACOMPANHAMENTO DOMICILIAR DE PACIENTE SUBMETIDO A DPA/DPAC |
+| 07.02.10.005-6 | CONJUNTO DE TROCA P/PACIENTE SUBMETIDO A DPA (PACIENTE-15 DIAS C/INSTALAÇÃO DOMICILIAR E MANUTENÇÃO DE MANUTENÇÃO DE MÁQUINA CICLADORA) |
+| 07.02.10.006-4 | CONJUNTO DE TROCA P/PACIENTE SUBMETIDO A DPAC (PACIENTE-MÊS) CORRESPONDENTE A 120 UNIDADES. |
+| 07.02.10.007-2 | CONJUNTO DE TROCA P/TREINAMENTO DE PACIENTE SUBMETIDO A DPA/ DPAC (9 DIAS) CORRESPONDENTE A 36 UNIDADES |
+| 07.02.10.008-0 | CONJUNTO DE TROCA PARA PACIENTE SUBMETIDO À DPAC (PACIENTE 15 DIAS) |
 
 **Parágrafo único.** A exclusão definitiva do serviço/classificação 130/001 para os procedimentos, relacionados no caput desse artigo, a partir da competência abril de 2020, na Tabela de Procedimentos do SUS, prazo estabelecido para a adequação necessária nos cadastros dos estabelecimentos de saúde quanto as classificações do serviço de Atenção à Doença Renal Crônica dispostas nesta Portaria.
 

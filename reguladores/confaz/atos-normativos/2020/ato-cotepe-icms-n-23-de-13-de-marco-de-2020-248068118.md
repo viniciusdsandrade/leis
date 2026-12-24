@@ -33,4 +33,6 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>509.</p></td><td><p>ROTORWEST SERVIÇOS AÉREOS ESPECIALIZADOS EIRELI</p><p>CNPJ: 08.353.544/0001-49</p><p>I.E: 244.824.543.116</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 509. | ROTORWEST SERVIÇOS AÉREOS ESPECIALIZADOS EIRELI<br>CNPJ: 08.353.544/0001-49<br>I.E: 244.824.543.116 |

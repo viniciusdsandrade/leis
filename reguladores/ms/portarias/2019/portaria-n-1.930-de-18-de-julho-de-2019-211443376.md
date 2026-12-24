@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>330000</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>SES RJ HOSPITAL ESTADUAL ADÃO PEREIRA NUNES</p></td><td><p>2290227</p></td><td><p>ESTADUAL</p></td><td><p>92.934</p></td><td><p>26.02 - UTI II NEONATAL</p></td><td><p>12</p></td><td><p>1.677.434,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330000 | RJ | RIO DE JANEIRO | SES RJ HOSPITAL ESTADUAL ADÃO PEREIRA NUNES | 2290227 | ESTADUAL | 92.934 | 26.02 - UTI II NEONATAL | 12 | 1.677.434,80 |

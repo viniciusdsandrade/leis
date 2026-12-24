@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Ficam alterados na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, atributos de medicamento pertencente ao Componente Especializado da Assistência Farmacêutica (CEAF), a seguir especificado:
 
-<table><tr></tr><tr><td><p>CÓDIGO/NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>06.04.16.005-4 - RISEDRONATO 35mg</p></td><td><p>Inclusão CID-10: M88.0 e M88.8</p></td></tr><tr><td></td><td><p>Quantidade máxima: de 5 para 31</p></td></tr></table>
+| CÓDIGO/NOME | ALTERAÇÕES |
+| --- | --- |
+| 06.04.16.005-4 - RISEDRONATO 35mg | Inclusão CID-10: M88.0 e M88.8 |
+|  | Quantidade máxima: de 5 para 31 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP, a partir da competência Abril de 2020.
 

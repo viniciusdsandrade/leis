@@ -37,9 +37,25 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 00 PR 15</p></td></tr><tr><td><p>I - denominação: Irmandade Santa Casa de Misericórdia de Maringá/Hospital e Maternidade Maria Auxiliadora</p></td></tr><tr><td><p>II - CNPJ: 79.115.762/0001-93</p></td></tr><tr><td><p>III - CNES: 2594714</p></td></tr><tr><td><p>IV - endereço: Rua Santos Dumont, nº 555, Bairro: Zona 3, Maringá/PR, CEP:87050-100.</p></td></tr></table>
+Nº do SNT: 2 01 00 PR 15
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 00 PR 04</p></td></tr><tr><td><p>I - denominação: Irmandade da Santa Casa de Londrina/ISCAL</p></td></tr><tr><td><p>II - CNPJ: 78.614.971/0001-19</p></td></tr><tr><td><p>III - CNES: 2580055</p></td></tr><tr><td><p>IV - endereço: Rua Espirito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td></tr></table>
+I - denominação: Irmandade Santa Casa de Misericórdia de Maringá/Hospital e Maternidade Maria Auxiliadora
+
+II - CNPJ: 79.115.762/0001-93
+
+III - CNES: 2594714
+
+IV - endereço: Rua Santos Dumont, nº 555, Bairro: Zona 3, Maringá/PR, CEP:87050-100.
+
+Nº do SNT: 2 01 00 PR 04
+
+I - denominação: Irmandade da Santa Casa de Londrina/ISCAL
+
+II - CNPJ: 78.614.971/0001-19
+
+III - CNES: 2580055
+
+IV - endereço: Rua Espirito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de coração ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +63,15 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 03 99 PR 23</p></td></tr><tr><td><p>I - denominação: Irmandade da Santa Casa de Londrina/ISCAL</p></td></tr><tr><td><p>II - CNPJ: 78.614.971/0001-19</p></td></tr><tr><td><p>III - CNES: 2580055</p></td></tr><tr><td><p>IV - endereço: Rua Espirito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td></tr></table>
+Nº do SNT: 2 03 99 PR 23
+
+I - denominação: Irmandade da Santa Casa de Londrina/ISCAL
+
+II - CNPJ: 78.614.971/0001-19
+
+III - CNES: 2580055
+
+IV - endereço: Rua Espirito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar transplante de válvula cardíaca humana ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +79,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 41 10 PR 02</p></td></tr><tr><td><p>I - denominação: Irmandade da Santa Casa de Londrina/ISCAL</p></td></tr><tr><td><p>II - CNPJ: 78.614.971/0001-19</p></td></tr><tr><td><p>III - CNES: 2580055</p></td></tr><tr><td><p>IV - endereço: Rua Espirito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td></tr></table>
+Nº do SNT: 2 41 10 PR 02
+
+I - denominação: Irmandade da Santa Casa de Londrina/ISCAL
+
+II - CNPJ: 78.614.971/0001-19
+
+III - CNES: 2580055
+
+IV - endereço: Rua Espirito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de rim às equipes de saúde, a seguir identificadas:
 
@@ -63,9 +95,41 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 00 PR 04</p></td></tr><tr><td><p>I - responsável técnico: Hugo Cezar de Moraes Canever, nefrologista, CRM 25618;</p></td></tr><tr><td><p>II - membro: José Francisco da Silveira, urologista, CRM 8651;</p></td></tr><tr><td><p>III - membro: Ricardo Oyama, nefrologista, CRM 11407;</p></td></tr><tr><td><p>IV - membro: Sergio Seiji Yamada, nefrologista, CRM 9457</p></td></tr><tr><td><p>V - membro: Daniel Bolognese, nefrologista, CRM 23821;</p></td></tr><tr><td><p>VI - membro: Rafael Ribeiro Mori, urologista, CRM 25349;</p></td></tr><tr><td><p>VII - membro: Paulo Roberto Aranha Torres, nefrologista, CRM 13817;</p></td></tr><tr><td><p>VIII - membro: Ricardo Fichel, urologista, CRM 27985.</p></td></tr></table>
+Nº do SNT: 1 01 00 PR 04
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 99 PR 10</p></td></tr><tr><td><p>I - responsável técnico: Getúlio José Mattos do Amaral, nefrologista, CRM 5954;</p></td></tr><tr><td><p>II - membro: Horácio Alvarenga Moreira, urologista, CRM 12085;</p></td></tr><tr><td><p>III - membro: Marco Aurélio de Freitas Rodrigues, urologista, CRM 7702;</p></td></tr><tr><td><p>IV - membro: João Soitiro Yokoyama, nefrologista, CRM 7114;</p></td></tr><tr><td><p>V - membro: Getúlio José Mattos do Amaral Filho, nefrologista, CRM 21876;</p></td></tr><tr><td><p>VI - membro: Assako Utisumi, nefrologista, CRM 8774;</p></td></tr><tr><td><p>VII - membro: Danilo Ramos Cunha, nefrologista, CRM 21875;</p></td></tr><tr><td><p>VIII - membro: Tatiane Cavalcante Trindade, nefrologista, CRM 24092;</p></td></tr></table>
+I - responsável técnico: Hugo Cezar de Moraes Canever, nefrologista, CRM 25618;
+
+II - membro: José Francisco da Silveira, urologista, CRM 8651;
+
+III - membro: Ricardo Oyama, nefrologista, CRM 11407;
+
+IV - membro: Sergio Seiji Yamada, nefrologista, CRM 9457
+
+V - membro: Daniel Bolognese, nefrologista, CRM 23821;
+
+VI - membro: Rafael Ribeiro Mori, urologista, CRM 25349;
+
+VII - membro: Paulo Roberto Aranha Torres, nefrologista, CRM 13817;
+
+VIII - membro: Ricardo Fichel, urologista, CRM 27985.
+
+Nº do SNT: 1 01 99 PR 10
+
+I - responsável técnico: Getúlio José Mattos do Amaral, nefrologista, CRM 5954;
+
+II - membro: Horácio Alvarenga Moreira, urologista, CRM 12085;
+
+III - membro: Marco Aurélio de Freitas Rodrigues, urologista, CRM 7702;
+
+IV - membro: João Soitiro Yokoyama, nefrologista, CRM 7114;
+
+V - membro: Getúlio José Mattos do Amaral Filho, nefrologista, CRM 21876;
+
+VI - membro: Assako Utisumi, nefrologista, CRM 8774;
+
+VII - membro: Danilo Ramos Cunha, nefrologista, CRM 21875;
+
+VIII - membro: Tatiane Cavalcante Trindade, nefrologista, CRM 24092;
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -73,7 +137,27 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 03 99 PR 25</p></td></tr><tr><td><p>I - responsável técnico: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159;</p></td></tr><tr><td><p>II - membro: Gualter Sebastião Pinheiro Junior, cirurgião cardíaco, CRM 13332;</p></td></tr><tr><td><p>III - membro: : Luiz Takeshi Nagahashi, cirurgião cardíaco, CRM 25776;</p></td></tr><tr><td><p>IV - membro: Rafael Catoni Santoro, cirurgião cardíaco, CRM 22449;</p></td></tr><tr><td><p>V - membro: Luiz Fernando Tirolli Sanches, cirurgião cardíaco, CRM 25813;</p></td></tr><tr><td><p>VI - membro:Ricardo José Rodrigues, cardiologista, CRM 11852</p></td></tr><tr><td><p>VII - membro: : Laércio Uemura, cardiologista, CRM 9807;</p></td></tr><tr><td><p>VIII - membro: Marcos Abel Lopes de Menezes, anestesiologista, CRM 11276;</p></td></tr><tr><td><p>IX - membro: Cristhiane Ikeda Bavoso, cardiologista pediátrica, CRM 13351;</p></td></tr><tr><td><p>X - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635.</p></td></tr></table>
+Nº do SNT: 1 03 99 PR 25
+
+I - responsável técnico: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159;
+
+II - membro: Gualter Sebastião Pinheiro Junior, cirurgião cardíaco, CRM 13332;
+
+III - membro: : Luiz Takeshi Nagahashi, cirurgião cardíaco, CRM 25776;
+
+IV - membro: Rafael Catoni Santoro, cirurgião cardíaco, CRM 22449;
+
+V - membro: Luiz Fernando Tirolli Sanches, cirurgião cardíaco, CRM 25813;
+
+VI - membro:Ricardo José Rodrigues, cardiologista, CRM 11852
+
+VII - membro: : Laércio Uemura, cardiologista, CRM 9807;
+
+VIII - membro: Marcos Abel Lopes de Menezes, anestesiologista, CRM 11276;
+
+IX - membro: Cristhiane Ikeda Bavoso, cardiologista pediátrica, CRM 13351;
+
+X - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -81,7 +165,23 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 41 10 PR 08</p></td></tr><tr><td><p>I - responsável técnico: Gualter Sebastião Pinheiro Junior, cirurgião cardíaco, CRM 13332;</p></td></tr><tr><td><p>II - membro: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159;</p></td></tr><tr><td><p>III - membro: Luiz Takeshi Nagahashi, cirurgião cardíaco, CRM 25776;</p></td></tr><tr><td><p>IV - membro: Ricardo José Rodrigues, cardiologista, CRM 11852</p></td></tr><tr><td><p>V - membro: Laércio Uemura, cardiologista, CRM 9807;</p></td></tr><tr><td><p>VI - membro: Marcos Abel Lopes de Menezes, anestesiologista, CRM 11276;</p></td></tr><tr><td><p>VII - membro: Cristhiane Ikeda Bavoso, cardiologista pediátrica, CRM 13351;</p></td></tr><tr><td><p>VIII - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635.</p></td></tr></table>
+Nº do SNT: 1 41 10 PR 08
+
+I - responsável técnico: Gualter Sebastião Pinheiro Junior, cirurgião cardíaco, CRM 13332;
+
+II - membro: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159;
+
+III - membro: Luiz Takeshi Nagahashi, cirurgião cardíaco, CRM 25776;
+
+IV - membro: Ricardo José Rodrigues, cardiologista, CRM 11852
+
+V - membro: Laércio Uemura, cardiologista, CRM 9807;
+
+VI - membro: Marcos Abel Lopes de Menezes, anestesiologista, CRM 11276;
+
+VII - membro: Cristhiane Ikeda Bavoso, cardiologista pediátrica, CRM 13351;
+
+VIII - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635.
 
 **Art. 7º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

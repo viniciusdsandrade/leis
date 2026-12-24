@@ -27,11 +27,17 @@ Considerando a deliberação do Plenário do CFMV na 320ª Sessão Plenária Ord
 
 I - 1ª Reformulação do CFMV:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>35.439.099,00</p></td><td><p>Despesa Corrente</p></td><td><p>33.632.099,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>17.112.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>18.919.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>52.551.099,00</p></td><td><p>TOTAL</p></td><td><p>52.551.099,00</p></td></tr></table>
+| Receita Corrente | 35.439.099,00 | Despesa Corrente | 33.632.099,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 17.112.000,00 | Despesa de Capital | 18.919.000,00 |
+| TOTAL | 52.551.099,00 | TOTAL | 52.551.099,00 |
 
 II - 1ª Reformulação do CRMV-GO:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>5.075.692,69</p></td><td><p>Despesa Corrente</p></td><td><p>4.973.238,65</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>680.545,96</p></td><td><p>Despesa de Capital</p></td><td><p>783.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5.756.238,65</p></td><td><p>TOTAL</p></td><td><p>5.756.238,65</p></td></tr></table>
+| Receita Corrente | 5.075.692,69 | Despesa Corrente | 4.973.238,65 |
+| --- | --- | --- | --- |
+| Receita de Capital | 680.545,96 | Despesa de Capital | 783.000,00 |
+| TOTAL | 5.756.238,65 | TOTAL | 5.756.238,65 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

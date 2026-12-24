@@ -29,7 +29,13 @@ O MINISTRO DE ESTADO DO EMPREENDEDORISMO, DA MICROEMPRESA E DA EMPRESA DE PEQUEN
 
 ## ANEXO IV — MONTANTE DE RECURSOS NOVOS DISPONÍVEIS PARA RESSARCIMENTO DO DESCONTO DE ACORDO COM A MEDIDA PROVISÓRIA Nº 1.245 DE 18 DE JUNHO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE RECURSOS PARA RESSARCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco do Brasil</p></td>      <td rowspan="1" colspan="1"><p>R$ 300.000.000,00 (trezentos milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000.000,00 (duzentos milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sicredi</p></td>      <td rowspan="1" colspan="1"><p>R$250.000.000,00 (duzentos e cinquenta milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banrisul</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000.000,00 (duzentos milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sicoob</p></td>      <td rowspan="1" colspan="1"><p>R$ 50.000.000,00 (cinquenta milhões de reais)</p></td>     </tr>    </tbody>   </table>
+| INSTITUIÇÃO FINANCEIRA | LIMITE DE RECURSOS PARA RESSARCIMENTO |
+| --- | --- |
+| Banco do Brasil | R$ 300.000.000,00 (trezentos milhões de reais) |
+| Caixa Econômica Federal | R$ 200.000.000,00 (duzentos milhões de reais) |
+| Sicredi | R$250.000.000,00 (duzentos e cinquenta milhões de reais) |
+| Banrisul | R$ 200.000.000,00 (duzentos milhões de reais) |
+| Sicoob | R$ 50.000.000,00 (cinquenta milhões de reais) |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

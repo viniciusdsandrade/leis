@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>RJ</p> </td> <td> <p>29.764.518/0001-83</p> </td> <td> <p>11.105.025</p> </td> <td> <p>ZEMAX SERVICOS MARITIMOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>27</td><td>RJ</td><td>29.764.518/0001-83</td><td>11.105.025</td><td>ZEMAX SERVICOS MARITIMOS LTDA</td></tr>
+</table>
 
 ”.
 

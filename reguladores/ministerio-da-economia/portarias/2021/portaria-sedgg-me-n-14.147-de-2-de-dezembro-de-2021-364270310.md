@@ -39,4 +39,9 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Qtd</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário Municipal (ACM)</p></td>      <td rowspan="1" colspan="1"><p>5.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário Supervisor (ACS)</p></td>      <td rowspan="1" colspan="1"><p>18.420</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recenseador</p></td>      <td rowspan="1" colspan="1"><p>183.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>207.020</p></td>     </tr>    </tbody>   </table>
+| Função | Qtd |
+| --- | --- |
+| Agente Censitário Municipal (ACM) | 5.500 |
+| Agente Censitário Supervisor (ACS) | 18.420 |
+| Recenseador | 183.100 |
+| TOTAL | 207.020 |

@@ -21,6 +21,8 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DO
 
 Habilitar o Médico Veterinário, listado abaixo, para realizar a identificação de animais, colheita e remessa de material para diagnóstico de mormo no âmbito do Estado do Pará, conforme prevê o Programa Nacional de Sanidade dos Equídeos, aprovados pela Instrução Normativa nº 06, de 16 de janeiro de 2018 e demais dispositivos complementares.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>Nº CRMV-Primário</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIANO ARAUJO AGUIAR</p></td>      <td rowspan="1" colspan="1"><p>02626 VP</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>    </tbody>   </table>
+| NOME | Nº CRMV-Primário | UF-VP |
+| --- | --- | --- |
+| LUCIANO ARAUJO AGUIAR | 02626 VP | PA |
 
 LUIZ PINTO DE OLIVEIRA

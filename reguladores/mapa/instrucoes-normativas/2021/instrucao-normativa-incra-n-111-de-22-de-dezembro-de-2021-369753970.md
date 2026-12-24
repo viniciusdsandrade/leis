@@ -289,7 +289,18 @@ GERALDO JOSÉ DA CAMARA FERREIRA DE MELO FILHO
 
 ANEXO I DA PORTARIA INTERMINISTERIAL Nº 60, DE 2015.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipologia</p></td>      <td rowspan="1" colspan="2"><p>Distância em quilômetros das comunidades quilombolas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Amazônia Legal</p></td>      <td rowspan="1" colspan="1"><p>Demais Regiões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimentos lineares (exceto rodovias)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovias</p></td>      <td rowspan="1" colspan="1"><p>10 km</p></td>      <td rowspan="1" colspan="1"><p>5 km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dutos</p></td>      <td rowspan="1" colspan="1"><p>5 km</p></td>      <td rowspan="1" colspan="1"><p>3 km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linhas de transmissão</p></td>      <td rowspan="1" colspan="1"><p>8 km</p></td>      <td rowspan="1" colspan="1"><p>5 km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>40 km</p></td>      <td rowspan="1" colspan="1"><p>10 km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimentos pontuais (portos, mineração e termoelétricas):</p></td>      <td rowspan="1" colspan="1"><p>10 km</p></td>      <td rowspan="1" colspan="1"><p>8 km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aproveitamentos hidrelétricos (UHEs e PCHs)</p></td>      <td rowspan="1" colspan="1"><p>40 km* ou reservatório acrescido de 20 km à jusante</p></td>      <td rowspan="1" colspan="1"><p>15 km* ou reservatório acrescido de 20 km à jusante</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tipologia</td><td colspan="2">Distância em quilômetros das comunidades quilombolas</td></tr>
+<tr><td></td><td>Amazônia Legal</td><td>Demais Regiões</td></tr>
+<tr><td>Empreendimentos lineares (exceto rodovias)</td><td></td><td></td></tr>
+<tr><td>Ferrovias</td><td>10 km</td><td>5 km</td></tr>
+<tr><td>Dutos</td><td>5 km</td><td>3 km</td></tr>
+<tr><td>Linhas de transmissão</td><td>8 km</td><td>5 km</td></tr>
+<tr><td>Rodovias</td><td>40 km</td><td>10 km</td></tr>
+<tr><td>Empreendimentos pontuais (portos, mineração e termoelétricas):</td><td>10 km</td><td>8 km</td></tr>
+<tr><td>Aproveitamentos hidrelétricos (UHEs e PCHs)</td><td>40 km* ou reservatório acrescido de 20 km à jusante</td><td>15 km* ou reservatório acrescido de 20 km à jusante</td></tr>
+</table>
 
 \* medidos a partir do eixo(s) do(s) barramento(s) e respectivo corpo central do(s) reservatório(s)
 

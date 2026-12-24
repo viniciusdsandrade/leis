@@ -23,7 +23,22 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam incluídos no Anexo Único da Resolução nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, os itens relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2925.29.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Metformina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2934.99.39</p></td>      <td rowspan="1" colspan="1"><p>Ex 007- Rendesivir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.13.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Casirivimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.13.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Imdevimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.13.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003 - Banlanivimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.13.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 004 - Etesevimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 035 - Contendo casirivimabe e imdevimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 036 - Contendo casirivimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 037 - Contendo imdevimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 038 - Contendo banlanivimabe e etesevimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 039 - Contendo banlanivimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 040 - Contendo etesevimabe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3003.90.89</p></td>      <td rowspan="1" colspan="1"><p>Ex 008 - Contendo rendesivir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>Ex 043 - Contendo rendesivir</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 2925.29.90 | Ex 001 - Metformina |
+| 2934.99.39 | Ex 007- Rendesivir |
+| 3002.13.00 | Ex 001 - Casirivimabe |
+| 3002.13.00 | Ex 002 - Imdevimabe |
+| 3002.13.00 | Ex 003 - Banlanivimabe |
+| 3002.13.00 | Ex 004 - Etesevimabe |
+| 3002.15.90 | Ex 035 - Contendo casirivimabe e imdevimabe |
+| 3002.15.90 | Ex 036 - Contendo casirivimabe |
+| 3002.15.90 | Ex 037 - Contendo imdevimabe |
+| 3002.15.90 | Ex 038 - Contendo banlanivimabe e etesevimabe |
+| 3002.15.90 | Ex 039 - Contendo banlanivimabe |
+| 3002.15.90 | Ex 040 - Contendo etesevimabe |
+| 3003.90.89 | Ex 008 - Contendo rendesivir |
+| 3004.90.79 | Ex 043 - Contendo rendesivir |
 
 **Art. 2º** Esta Resolução entrará em vigor dois dias após a data de sua publicação.
 

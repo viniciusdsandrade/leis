@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55683/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55683/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55683"
-sha256_texto: "cf3a9e24f8e789b0a5bbc72d6ed861275ce6173abe41a68faf088ff54692321d"
+sha256_texto: "f4982fb1ddd1c8f5812591775b48d1c0caa07452f57a7f889baaaf340192f516"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 32, de 29 de agosto de 2014
@@ -25,7 +25,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 27, II, “a”, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  								<col>  								<col>  								<col>  								<tr>  									<td>  										<p>Empresa:</p>  									</td>  									<td>  										<p>CNPJ  										nº:</p>  									</td>  									<td>  										<p>Processo</p>  									</td>  								</tr>  								<tr>  									<td>  										<p>JSM  										ENGENHARIA E TERRAPLENAGEM LTDA. - ME    										</p>  									</td>  									<td>  										<p>10.361.606/0001-06</p>  									</td>  									<td>  										<p>13896.721.784/2012-60  										  										</p>  									</td>  								</tr>  							</table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| JSM ENGENHARIA E TERRAPLENAGEM LTDA. - ME | 10.361.606/0001-06 | 13896.721.784/2012-60 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 11/09/2008.
 

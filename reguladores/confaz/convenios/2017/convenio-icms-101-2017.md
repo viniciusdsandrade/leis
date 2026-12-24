@@ -33,7 +33,8 @@ I - o item 6.0 da tabela de que trata o Anexo XV:
 
 “
 
-<table><tbody><tr><td> <p>6.0</p> </td> <td> <p>14.006.00</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis</p> </td> </tr></tbody></table>
+| 6.0 | 14.006.00 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -41,7 +42,12 @@ II - os itens 62.0, 69.0, 77.0, 79.0 e 110.0 da tabela de que trata o Anexo XVII
 
 “
 
-<table><tbody><tr><td> <p>62.0</p> </td> <td> <p>17.062.00</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros pães, exceto pão francês de até 200 g</p> </td> </tr><tr><td> <p>69.0</p> </td> <td> <p>17.069.00</p> </td> <td> <p>1512.19.11</p> </td> <td> <p>Óleo de girassol em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.0</p> </td> <td> <p>17.077.00</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha e linguiça, exceto as descritas nos CEST 17.077.01</p> </td> </tr><tr><td> <p>79.0</p> </td> <td> <p>17.079.00</p> </td> <td> <p>16.02</p> </td> <td> <p>Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.07</p> </td> </tr><tr><td> <p>110.0</p> </td> <td> <p>17.110.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Refrescos e outras bebidas prontas para beber, à base de chá e mate</p> </td> </tr></tbody></table>
+| 62.0 | 17.062.00 | 1905.90.90 | Outros pães, exceto pão francês de até 200 g |
+| --- | --- | --- | --- |
+| 69.0 | 17.069.00 | 1512.19.11 | Óleo de girassol em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.0 | 17.077.00 | 1601.00.00 | Salsicha e linguiça, exceto as descritas nos CEST 17.077.01 |
+| 79.0 | 17.079.00 | 16.02 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.07 |
+| 110.0 | 17.110.00 | 2202.10.00 | Refrescos e outras bebidas prontas para beber, à base de chá e mate |
 
 ”;
 
@@ -49,7 +55,8 @@ III - o item 48.0 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>48.0</p> </td> <td> <p>20.048.00</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Fraldas, exceto os descritos no CEST 20.048.01</p> </td> </tr></tbody></table>
+| 48.0 | 20.048.00 | 9619.00.00 | Fraldas, exceto os descritos no CEST 20.048.01 |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -57,7 +64,8 @@ IV - o item 79.5 do Anexo XVIII:
 
 “
 
-<table><tbody><tr><td> <p>79.5</p> </td> <td> <p>17.079.05</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07</p> </td> </tr></tbody></table>
+| 79.5 | 17.079.05 | 1602.49.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -67,7 +75,8 @@ I - o item 6.1 ao Anexo XV:
 
 “
 
-<table><tbody><tr><td> <p>6.1</p> </td> <td> <p>14.006.01</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis</p> </td> </tr></tbody></table>
+| 6.1 | 14.006.01 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -75,7 +84,8 @@ II - o item 48.1 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>48.1</p> </td> <td> <p>20.048.01</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Fraldas de fibras têxteis</p> </td> </tr></tbody></table>
+| 48.1 | 20.048.01 | 9619.00.00 | Fraldas de fibras têxteis |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -83,7 +93,11 @@ III - os itens 62.1, 69.1, 77.1 e 79.7 ao Anexo XVIII:
 
 “
 
-<table><tbody><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães</p> </td> </tr><tr><td> <p>69.1</p> </td> <td> <p>17.069.01</p> </td> <td> <p>1512.29.10</p> </td> <td> <p>Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.1</p> </td> <td> <p>17.077.01</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha em lata</p> </td> </tr><tr><td> <p>79.7</p> </td> <td> <p>17.079.07</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Apresuntado</p> </td> </tr></tbody></table>
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães |
+| --- | --- | --- | --- |
+| 69.1 | 17.069.01 | 1512.29.10 | Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.1 | 17.077.01 | 1601.00.00 | Salsicha em lata |
+| 79.7 | 17.079.07 | 1602.49.00 | Apresuntado |
 
 ”.
 
@@ -93,7 +107,8 @@ I - o item 6.0 da tabela de que trata o Anexo XV:
 
 “
 
-<table><tbody><tr><td> <p>6.0</p> </td> <td> <p>14.006.00</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis</p> </td> </tr></tbody></table>
+| 6.0 | 14.006.00 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -101,7 +116,12 @@ II - os itens 62.0, 69.0, 77.0, 79.0 e 110.0 da tabela de que trata o Anexo XVII
 
 “
 
-<table><tbody><tr><td> <p>62.0</p> </td> <td> <p>17.062.00</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros pães, exceto pão francês de até 200 g</p> </td> </tr><tr><td> <p>69.0</p> </td> <td> <p>17.069.00</p> </td> <td> <p>1512.19.11</p> </td> <td> <p>Óleo de girassol em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.0</p> </td> <td> <p>17.077.00</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha e linguiça, exceto as descritas nos CEST 17.077.01</p> </td> </tr><tr><td> <p>79.0</p> </td> <td> <p>17.079.00</p> </td> <td> <p>16.02</p> </td> <td> <p>Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.07</p> </td> </tr><tr><td> <p>110.0</p> </td> <td> <p>17.110.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Refrescos e outras bebidas prontas para beber, à base de chá e mate</p> </td> </tr></tbody></table>
+| 62.0 | 17.062.00 | 1905.90.90 | Outros pães, exceto pão francês de até 200 g |
+| --- | --- | --- | --- |
+| 69.0 | 17.069.00 | 1512.19.11 | Óleo de girassol em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.0 | 17.077.00 | 1601.00.00 | Salsicha e linguiça, exceto as descritas nos CEST 17.077.01 |
+| 79.0 | 17.079.00 | 16.02 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.07 |
+| 110.0 | 17.110.00 | 2202.10.00 | Refrescos e outras bebidas prontas para beber, à base de chá e mate |
 
 ”;
 
@@ -109,7 +129,8 @@ III - o item 48.0 do Anexo XIX:
 
 “
 
-<table><tbody><tr><td> <p>48.0</p> </td> <td> <p>20.048.00</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Fraldas, exceto os descritos no CEST 20.048.01</p> </td> </tr></tbody></table>
+| 48.0 | 20.048.00 | 9619.00.00 | Fraldas, exceto os descritos no CEST 20.048.01 |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -117,7 +138,8 @@ IV - o item 79.5 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>79.5</p> </td> <td> <p>17.079.05</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07</p> </td> </tr></tbody></table>
+| 79.5 | 17.079.05 | 1602.49.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -127,7 +149,8 @@ I - o item 6.1 ao Anexo XV:
 
 “
 
-<table><tbody><tr><td> <p>6.1</p> </td> <td> <p>14.006.01</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis</p> </td> </tr></tbody></table>
+| 6.1 | 14.006.01 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -135,7 +158,8 @@ II - o item 48.1 ao Anexo XIX:
 
 “
 
-<table><tbody><tr><td> <p>48.1</p> </td> <td> <p>20.048.01</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Fraldas de fibras têxteis</p> </td> </tr></tbody></table>
+| 48.1 | 20.048.01 | 9619.00.00 | Fraldas de fibras têxteis |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -143,7 +167,11 @@ III - os itens 62.1, 69.1, 77.1 e 79.7 ao Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães</p> </td> </tr><tr><td> <p>69.1</p> </td> <td> <p>17.069.01</p> </td> <td> <p>1512.29.10</p> </td> <td> <p>Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.1</p> </td> <td> <p>17.077.01</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha em lata</p> </td> </tr><tr><td> <p>79.7</p> </td> <td> <p>17.079.07</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Apresuntado</p> </td> </tr></tbody></table>
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães |
+| --- | --- | --- | --- |
+| 69.1 | 17.069.01 | 1512.29.10 | Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.1 | 17.077.01 | 1601.00.00 | Salsicha em lata |
+| 79.7 | 17.079.07 | 1602.49.00 | Apresuntado |
 
 ”.
 
@@ -205,7 +233,8 @@ Na cláusula primeira do Convênio ICMS 101, de 29 de setembro de 2017, publicad
 
 "
 
-<table><tbody><tr><td> <p>79.6</p> </td> <td> <p>17.079.06</p> </td> <td> <p>1602.50.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina, exceto os descritos no CEST 17.079.07</p> </td> </tr></tbody></table>
+| 79.6 | 17.079.06 | 1602.50.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina, exceto os descritos no CEST 17.079.07 |
+| --- | --- | --- | --- |
 
 ”
 
@@ -213,7 +242,8 @@ Na cláusula primeira do Convênio ICMS 101, de 29 de setembro de 2017, publicad
 
 "
 
-<table><tbody><tr><td> <p>79.5</p> </td> <td> <p>17.079.05</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07</p> </td> </tr></tbody></table>
+| 79.5 | 17.079.05 | 1602.49.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07 |
+| --- | --- | --- | --- |
 
 ”
 
@@ -223,7 +253,11 @@ Na cláusula segunda do Convênio ICMS 101, de 29 de setembro de 2017, publicado
 
 “
 
-<table><tbody><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães</p> </td> </tr><tr><td> <p>69.1</p> </td> <td> <p>17.069.01</p> </td> <td> <p>1512.29.10</p> </td> <td> <p>Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.1</p> </td> <td> <p>17.077.01</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha em lata</p> </td> </tr><tr><td> <p>79.7</p> </td> <td> <p>17.079.07</p> </td> <td> <p>1602.50.00</p> </td> <td> <p>Apresuntado</p> </td> </tr></tbody></table>
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães |
+| --- | --- | --- | --- |
+| 69.1 | 17.069.01 | 1512.29.10 | Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.1 | 17.077.01 | 1601.00.00 | Salsicha em lata |
+| 79.7 | 17.079.07 | 1602.50.00 | Apresuntado |
 
 ”
 
@@ -231,7 +265,11 @@ Na cláusula segunda do Convênio ICMS 101, de 29 de setembro de 2017, publicado
 
 “
 
-<table><tbody><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães</p> </td> </tr><tr><td> <p>69.1</p> </td> <td> <p>17.069.01</p> </td> <td> <p>1512.29.10</p> </td> <td> <p>Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.1</p> </td> <td> <p>17.077.01</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha em lata</p> </td> </tr><tr><td> <p>79.7</p> </td> <td> <p>17.079.07</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Apresuntado</p> </td> </tr></tbody></table>
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães |
+| --- | --- | --- | --- |
+| 69.1 | 17.069.01 | 1512.29.10 | Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.1 | 17.077.01 | 1601.00.00 | Salsicha em lata |
+| 79.7 | 17.079.07 | 1602.49.00 | Apresuntado |
 
 ”
 
@@ -241,7 +279,8 @@ Na cláusula terceira do Convênio ICMS 101, de 29 de setembro de 2017, publicad
 
 “
 
-<table><tbody><tr><td> <p>79.6</p> </td> <td> <p>17.079.06</p> </td> <td> <p>1602.50.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina, exceto os descritos no CEST 17.079.07</p> </td> </tr></tbody></table>
+| 79.6 | 17.079.06 | 1602.50.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina, exceto os descritos no CEST 17.079.07 |
+| --- | --- | --- | --- |
 
 ”
 
@@ -249,7 +288,8 @@ Na cláusula terceira do Convênio ICMS 101, de 29 de setembro de 2017, publicad
 
 “
 
-<table><tbody><tr><td> <p>79.5</p> </td> <td> <p>17.079.05</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07</p> </td> </tr></tbody></table>
+| 79.5 | 17.079.05 | 1602.49.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07 |
+| --- | --- | --- | --- |
 
 ”
 
@@ -259,7 +299,11 @@ Na cláusula quarta do Convênio ICMS 101, de 29 de setembro de 2017, publicado 
 
 “
 
-<table><tbody><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães</p> </td> </tr><tr><td> <p>69.1</p> </td> <td> <p>17.069.01</p> </td> <td> <p>1512.29.10</p> </td> <td> <p>Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.1</p> </td> <td> <p>17.077.01</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha em lata</p> </td> </tr><tr><td> <p>79.7</p> </td> <td> <p>17.079.07</p> </td> <td> <p>1602.50.00</p> </td> <td> <p>Apresuntado</p> </td> </tr></tbody></table>
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães |
+| --- | --- | --- | --- |
+| 69.1 | 17.069.01 | 1512.29.10 | Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.1 | 17.077.01 | 1601.00.00 | Salsicha em lata |
+| 79.7 | 17.079.07 | 1602.50.00 | Apresuntado |
 
 ”
 
@@ -267,7 +311,11 @@ Na cláusula quarta do Convênio ICMS 101, de 29 de setembro de 2017, publicado 
 
 “
 
-<table><tbody><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães</p> </td> </tr><tr><td> <p>69.1</p> </td> <td> <p>17.069.01</p> </td> <td> <p>1512.29.10</p> </td> <td> <p>Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros</p> </td> </tr><tr><td> <p>77.1</p> </td> <td> <p>17.077.01</p> </td> <td> <p>1601.00.00</p> </td> <td> <p>Salsicha em lata</p> </td> </tr><tr><td> <p>79.7</p> </td> <td> <p>17.079.07</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Apresuntado</p> </td> </tr></tbody></table>
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente; exceto casquinhas para sorvete e pães |
+| --- | --- | --- | --- |
+| 69.1 | 17.069.01 | 1512.29.10 | Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros |
+| 77.1 | 17.077.01 | 1601.00.00 | Salsicha em lata |
+| 79.7 | 17.079.07 | 1602.49.00 | Apresuntado |
 
 “
 

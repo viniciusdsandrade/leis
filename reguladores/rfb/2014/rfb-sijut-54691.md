@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54691/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54691/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54691"
-sha256_texto: "276187d308979687ede6bda3d1f9bca0dc4607c551cd0492f40686968b140911"
+sha256_texto: "15b7c48db2726784d6cd5df69d9582e5bab3c12bf4f1a52d3c4f5a0d1161bf5b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 33, de 31 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionada, por não ter sido localizada no endereço constante do CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.381.521/0001-20</p>  		</td>  		<td>  			<p>INDUSTRIAS  			KAPPAZ S A</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 61.381.521/0001-20 | INDUSTRIAS KAPPAZ S A |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

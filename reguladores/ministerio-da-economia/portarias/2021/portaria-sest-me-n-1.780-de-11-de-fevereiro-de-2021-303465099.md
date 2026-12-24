@@ -23,7 +23,14 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS SUBSTITUTO DA
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio do Grupo Hospitalar Conceição - GHC em 10.704 (dez mil, setecentos e quatro) vagas, conforme discriminado no Quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO DE PESSOAL PRÓPRIO DO GHC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>PRAZO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Próprio permanente</p></td>      <td rowspan="1" colspan="1"><p>9.204</p></td>      <td rowspan="1" colspan="1"><p>Indeterminado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Temporário - Demanda Emergencial Covid-19</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>31.12.2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>10.704</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">QUADRO DE PESSOAL PRÓPRIO DO GHC</td></tr>
+<tr><td>TIPO</td><td>QUANTIDADE</td><td>PRAZO</td></tr>
+<tr><td>Quadro Próprio permanente</td><td>9.204</td><td>Indeterminado</td></tr>
+<tr><td>Quadro Temporário - Demanda Emergencial Covid-19</td><td>1.500</td><td>31.12.2021</td></tr>
+<tr><td>TOTAL</td><td colspan="2">10.704</td></tr>
+</table>
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal são considerados:
 

@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Rio de Janeir
 
 **Art. 1º** O item 16 fica acrescido no campo referente ao Estado do Rio de Janeiro do Anexo Único do Ato COTEPE/ICMS nº 2, de 03 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>UnidadeFederada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>07.358.761/0001-69</p></td>      <td rowspan="1" colspan="1"><p>82.310.797</p></td>      <td rowspan="1" colspan="1"><p>GERDAU ACOS LONGOS S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">UnidadeFederada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>16</td><td>RJ</td><td>07.358.761/0001-69</td><td>82.310.797</td><td>GERDAU ACOS LONGOS S/A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

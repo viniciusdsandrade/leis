@@ -51,7 +51,9 @@ Para delimitação das áreas aptas ao cultivo de arroz em condições de baixo 
 
 \- Índice de satisfação das necessidades de água na fase fenológica de risco:
 
-<table><tr></tr><tr><td><p>Fase Crítica</p></td><td><p>Fase 1</p></td><td><p>Fase 3</p></td></tr><tr><td><p>ISNA</p></td><td><p>³ 0,60</p></td><td><p>³0,65</p></td></tr></table>
+| Fase Crítica | Fase 1 | Fase 3 |
+| --- | --- | --- |
+| ISNA | ³ 0,60 | ³0,65 |
 
 Para classificação do risco em cada decêndio de plantio foi observado a frequência de atendimento do parâmetro ISNA e dos limites térmicos, nos anos avaliados, permitindo definir os níveis de risco em 20% (80% dos anos atendidos), 30% (70% dos anos atendidos) e 40% (60% dos anos atendidos).
 
@@ -67,11 +69,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -97,8 +108,62 @@ Notas:
 
 As áreas de cultivo de cada município deverão se restringir às áreas de Usos Consolidados, delimitadas pelo Zoneamento Ecológico-Econômico-ZEE do Estado de Roraima, instituído pela Lei Complementar nº 143 de 15 de janeiro de 2009.
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLO 1</p></td><td><p>SOLO 2</p></td><td><p>SOLO 3</p></td></tr><tr><td></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td></tr><tr><td><p>Amajari</p></td><td><p>11 a 16</p></td><td><p>17</p></td><td><p>10</p></td><td><p>11 a 17</p></td><td><p>10</p></td><td><p>18</p></td><td><p>11 a 17</p></td><td><p>10 + 18</p></td><td><p></p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>11 a 17</p></td><td><p></p></td><td><p>10</p></td><td><p>11 a 17</p></td><td><p>10 + 18</p></td><td><p></p></td><td><p>11 a 18</p></td><td><p>10</p></td><td><p>19</p></td></tr><tr><td><p>Boa Vista</p></td><td><p>11 a 16</p></td><td><p>17</p></td><td><p>10</p></td><td><p>11 a 17</p></td><td><p>10 + 18</p></td><td><p></p></td><td><p>11 a 18</p></td><td><p>10</p></td><td><p></p></td></tr><tr><td><p>Bonfim</p></td><td><p>11 a 16</p></td><td><p>17</p></td><td><p>10</p></td><td><p>11 a 17</p></td><td><p>10</p></td><td><p>18</p></td><td><p>11 a 18</p></td><td><p>10</p></td><td><p></p></td></tr><tr><td><p>Cantá</p></td><td><p>11 a 17</p></td><td><p>10</p></td><td><p></p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p></p></td><td><p>19</p></td></tr><tr><td><p>Caracaraí</p></td><td><p>10 a 17</p></td><td><p></p></td><td><p>18</p></td><td><p>10 a 18</p></td><td><p></p></td><td><p>19</p></td><td><p>10 a 18</p></td><td><p>19</p></td><td><p></p></td></tr><tr><td><p>Caroebe</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p></p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p></p></td><td><p>19</p></td></tr><tr><td><p>Iracema</p></td><td><p>10 a 17</p></td><td><p></p></td><td><p>18</p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p></p></td><td><p>19</p></td></tr><tr><td><p>Mucajaí</p></td><td><p>11 a 17</p></td><td><p>10</p></td><td><p>18</p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p></p></td><td><p>19</p></td></tr><tr><td><p>Normandia</p></td><td><p>12 a 16</p></td><td><p>11</p></td><td><p>10 + 17</p></td><td><p>11 a 17</p></td><td><p>10</p></td><td><p>18</p></td><td><p>11 a 17</p></td><td><p>10 + 18</p></td><td><p></p></td></tr><tr><td><p>Pacaraima</p></td><td><p>11 a 16</p></td><td><p>17</p></td><td><p>10</p></td><td><p>11 a 17</p></td><td><p>10</p></td><td><p>18</p></td><td><p>11 a 17</p></td><td><p>10 + 18</p></td><td><p></p></td></tr><tr><td><p>Rorainópolis</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p>19</p></td><td><p></p></td></tr><tr><td><p>São João Da Baliza</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p></p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p>19</p></td><td><p></p></td></tr><tr><td><p>São Luiz</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>10 a 17</p></td><td><p>18</p></td><td><p></p></td><td><p>10 a 18</p></td><td><p>19</p></td><td><p></p></td></tr><tr><td><p>Uiramutã</p></td><td><p>11 a 16</p></td><td><p></p></td><td><p>10 + 17</p></td><td><p>11 a 16</p></td><td><p>10 + 17</p></td><td><p></p></td><td><p>11 a 17</p></td><td><p>10 + 18</p></td><td><p></p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO I |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | SOLO 1 | SOLO 2 | SOLO 3 |  |  |  |  |  |  |
+|  | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% |
+| Amajari | 11 a 16 | 17 | 10 | 11 a 17 | 10 | 18 | 11 a 17 | 10 + 18 |  |
+| Alto Alegre | 11 a 17 |  | 10 | 11 a 17 | 10 + 18 |  | 11 a 18 | 10 | 19 |
+| Boa Vista | 11 a 16 | 17 | 10 | 11 a 17 | 10 + 18 |  | 11 a 18 | 10 |  |
+| Bonfim | 11 a 16 | 17 | 10 | 11 a 17 | 10 | 18 | 11 a 18 | 10 |  |
+| Cantá | 11 a 17 | 10 |  | 10 a 17 | 18 |  | 10 a 18 |  | 19 |
+| Caracaraí | 10 a 17 |  | 18 | 10 a 18 |  | 19 | 10 a 18 | 19 |  |
+| Caroebe | 10 a 16 | 17 |  | 10 a 17 | 18 |  | 10 a 18 |  | 19 |
+| Iracema | 10 a 17 |  | 18 | 10 a 17 | 18 |  | 10 a 18 |  | 19 |
+| Mucajaí | 11 a 17 | 10 | 18 | 10 a 17 | 18 |  | 10 a 18 |  | 19 |
+| Normandia | 12 a 16 | 11 | 10 + 17 | 11 a 17 | 10 | 18 | 11 a 17 | 10 + 18 |  |
+| Pacaraima | 11 a 16 | 17 | 10 | 11 a 17 | 10 | 18 | 11 a 17 | 10 + 18 |  |
+| Rorainópolis | 10 a 16 | 17 | 18 | 10 a 17 | 18 |  | 10 a 18 | 19 |  |
+| São João Da Baliza | 10 a 16 | 17 |  | 10 a 17 | 18 |  | 10 a 18 | 19 |  |
+| São Luiz | 10 a 16 | 17 | 18 | 10 a 17 | 18 |  | 10 a 18 | 19 |  |
+| Uiramutã | 11 a 16 |  | 10 + 17 | 11 a 16 | 10 + 17 |  | 11 a 17 | 10 + 18 |  |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLO 1</p></td><td><p>SOLO 2</p></td><td><p>SOLO 3</p></td></tr><tr><td></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>11 a 15</p></td><td><p>10</p></td><td><p>16</p></td><td><p>11 a 16</p></td><td><p>10</p></td><td></td><td><p>11 a 16</p></td><td><p>10</p></td><td><p>17</p></td></tr><tr><td><p>Amajari</p></td><td><p>11 a 15</p></td><td></td><td><p>10</p></td><td><p>11 a 15</p></td><td><p>10 + 16</p></td><td></td><td><p>11 a 16</p></td><td><p>10</p></td><td><p>17</p></td></tr><tr><td><p>Boa Vista</p></td><td><p>11 a 15</p></td><td></td><td><p>10 + 16</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td><td><p>11 a 16</p></td><td><p>10</p></td><td><p>17</p></td></tr><tr><td><p>Bonfim</p></td><td><p>11 a 15</p></td><td><p>10</p></td><td><p>16</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td><td><p>11 a 16</p></td><td><p>10</p></td><td><p>17</p></td></tr><tr><td><p>Cantá</p></td><td><p>10 a 15</p></td><td></td><td><p>16</p></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td></td></tr><tr><td><p>Caracaraí</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td></tr><tr><td><p>Caroebe</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td><td><p>10 a 15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td></tr><tr><td><p>Iracema</p></td><td><p>10 a 15</p></td><td></td><td><p>16</p></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td></td></tr><tr><td><p>Mucajaí</p></td><td><p>11 a 15</p></td><td><p>10</p></td><td><p>16</p></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td></td></tr><tr><td><p>Normandia</p></td><td><p>12 a 14</p></td><td><p>11 + 15</p></td><td><p>10</p></td><td><p>11 a 15</p></td><td><p>10</p></td><td><p>16</p></td><td><p>11 a 15</p></td><td><p>10 + 16</p></td><td></td></tr><tr><td><p>Pacaraima</p></td><td><p>11 a 14</p></td><td><p>15</p></td><td><p>10</p></td><td><p>11 a 15</p></td><td><p>10 + 16</p></td><td></td><td><p>11 a 16</p></td><td><p>10</p></td><td></td></tr><tr><td><p>Rorainópolis</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td></tr><tr><td><p>São João Da Baliza</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td></tr><tr><td><p>São Luiz</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>10 a 16</p></td><td></td><td><p>17</p></td><td><p>10 a 16</p></td><td><p>17</p></td><td><p>18</p></td></tr><tr><td><p>Uiramutã</p></td><td><p>12 a 14</p></td><td><p>11 + 15</p></td><td><p>10</p></td><td><p>11 a 15</p></td><td><p>10</p></td><td><p>16</p></td><td><p>11 a 15</p></td><td><p>10 + 16</p></td><td></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO II |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | SOLO 1 | SOLO 2 | SOLO 3 |  |  |  |  |  |  |
+|  | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% |
+| Alto Alegre | 11 a 15 | 10 | 16 | 11 a 16 | 10 |  | 11 a 16 | 10 | 17 |
+| Amajari | 11 a 15 |  | 10 | 11 a 15 | 10 + 16 |  | 11 a 16 | 10 | 17 |
+| Boa Vista | 11 a 15 |  | 10 + 16 | 10 a 15 | 16 |  | 11 a 16 | 10 | 17 |
+| Bonfim | 11 a 15 | 10 | 16 | 10 a 15 | 16 |  | 11 a 16 | 10 | 17 |
+| Cantá | 10 a 15 |  | 16 | 10 a 16 |  | 17 | 10 a 16 | 17 |  |
+| Caracaraí | 10 a 15 | 16 | 17 | 10 a 16 |  | 17 | 10 a 16 | 17 | 18 |
+| Caroebe | 10 a 15 | 16 |  | 10 a 15 | 16 | 17 | 10 a 16 | 17 | 18 |
+| Iracema | 10 a 15 |  | 16 | 10 a 16 |  | 17 | 10 a 16 | 17 |  |
+| Mucajaí | 11 a 15 | 10 | 16 | 10 a 16 |  | 17 | 10 a 16 | 17 |  |
+| Normandia | 12 a 14 | 11 + 15 | 10 | 11 a 15 | 10 | 16 | 11 a 15 | 10 + 16 |  |
+| Pacaraima | 11 a 14 | 15 | 10 | 11 a 15 | 10 + 16 |  | 11 a 16 | 10 |  |
+| Rorainópolis | 10 a 15 | 16 | 17 | 10 a 16 |  | 17 | 10 a 16 | 17 | 18 |
+| São João Da Baliza | 10 a 15 | 16 |  | 10 a 16 |  | 17 | 10 a 16 | 17 | 18 |
+| São Luiz | 10 a 15 | 16 | 17 | 10 a 16 |  | 17 | 10 a 16 | 17 | 18 |
+| Uiramutã | 12 a 14 | 11 + 15 | 10 | 11 a 15 | 10 | 16 | 11 a 15 | 10 + 16 |  |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLO 1</p></td><td><p>SOLO 2</p></td><td><p>SOLO 3</p></td></tr><tr><td></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td><td><p>RISCO DE 20%</p></td><td><p>RISCO DE 30%</p></td><td><p>RISCO DE 40%</p></td></tr><tr><td><p>Amajari</p></td><td><p>11 a 13</p></td><td><p>14</p></td><td><p>10</p></td><td><p>11 a 14</p></td><td><p>10</p></td><td><p>15</p></td><td><p>11 a 14</p></td><td><p>10 + 15</p></td><td></td></tr><tr><td><p>Alto Alegre</p></td><td><p>11 a 13</p></td><td><p>10 + 14</p></td><td></td><td><p>11 a 14</p></td><td><p>10 + 15</p></td><td></td><td><p>11 a 14</p></td><td><p>10 + 15</p></td><td></td></tr><tr><td><p>Boa Vista</p></td><td><p>11 a 13</p></td><td><p>14</p></td><td><p>10</p></td><td><p>11 a 14</p></td><td><p>10</p></td><td><p>15</p></td><td><p>11 a 14</p></td><td><p>10 + 15</p></td><td></td></tr><tr><td><p>Bonfim</p></td><td><p>11 a 13</p></td><td><p>10 + 14</p></td><td></td><td><p>11 a 14</p></td><td><p>10</p></td><td><p>15</p></td><td><p>11 a 14</p></td><td><p>10 + 15</p></td><td></td></tr><tr><td><p>Cantá</p></td><td><p>11 a 13</p></td><td><p>10 + 14</p></td><td></td><td><p>10 a 14</p></td><td><p>15</p></td><td></td><td><p>10 a 15</p></td><td></td><td><p>16</p></td></tr><tr><td><p>Caracaraí</p></td><td><p>10 a 14</p></td><td></td><td><p>15</p></td><td><p>10 a 14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td></tr><tr><td><p>Caroebe</p></td><td><p>10 a 13</p></td><td><p>14</p></td><td></td><td><p>10 a 14</p></td><td><p>15</p></td><td></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td></tr><tr><td><p>Iracema</p></td><td><p>10 a 14</p></td><td></td><td></td><td><p>10 a 14</p></td><td><p>15</p></td><td></td><td><p>10 a 15</p></td><td></td><td><p>16</p></td></tr><tr><td><p>Mucajaí</p></td><td><p>11 a 14</p></td><td><p>10</p></td><td></td><td><p>10 a 14</p></td><td><p>15</p></td><td></td><td><p>10 a 15</p></td><td></td><td><p>16</p></td></tr><tr><td><p>Normandia</p></td><td><p>12 a 13</p></td><td><p>11</p></td><td><p>10 + 14</p></td><td><p>11 a 13</p></td><td><p>10 + 14</p></td><td></td><td><p>11 a 14</p></td><td><p>10</p></td><td><p>15</p></td></tr><tr><td><p>Pacaraima</p></td><td><p>11 a 13</p></td><td></td><td><p>10 + 14</p></td><td><p>11 a 13</p></td><td><p>10 + 14</p></td><td><p>15</p></td><td><p>11 a 14</p></td><td><p>10 + 15</p></td><td></td></tr><tr><td><p>Rorainópolis</p></td><td><p>10 a 13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>10 a 14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td></tr><tr><td><p>São João Da Baliza</p></td><td><p>10 a 13</p></td><td><p>14</p></td><td></td><td><p>10 a 14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td></tr><tr><td><p>São Luiz</p></td><td><p>10 a 13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>10 a 14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>10 a 15</p></td><td><p>16</p></td><td></td></tr><tr><td><p>Uiramutã</p></td><td><p>12 a 13</p></td><td><p>11</p></td><td><p>10</p></td><td><p>11 a 13</p></td><td><p>10 + 14</p></td><td></td><td><p>11 a 14</p></td><td><p>10</p></td><td><p>15</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO III |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | SOLO 1 | SOLO 2 | SOLO 3 |  |  |  |  |  |  |
+|  | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% | RISCO DE 20% | RISCO DE 30% | RISCO DE 40% |
+| Amajari | 11 a 13 | 14 | 10 | 11 a 14 | 10 | 15 | 11 a 14 | 10 + 15 |  |
+| Alto Alegre | 11 a 13 | 10 + 14 |  | 11 a 14 | 10 + 15 |  | 11 a 14 | 10 + 15 |  |
+| Boa Vista | 11 a 13 | 14 | 10 | 11 a 14 | 10 | 15 | 11 a 14 | 10 + 15 |  |
+| Bonfim | 11 a 13 | 10 + 14 |  | 11 a 14 | 10 | 15 | 11 a 14 | 10 + 15 |  |
+| Cantá | 11 a 13 | 10 + 14 |  | 10 a 14 | 15 |  | 10 a 15 |  | 16 |
+| Caracaraí | 10 a 14 |  | 15 | 10 a 14 | 15 | 16 | 10 a 15 | 16 |  |
+| Caroebe | 10 a 13 | 14 |  | 10 a 14 | 15 |  | 10 a 15 | 16 |  |
+| Iracema | 10 a 14 |  |  | 10 a 14 | 15 |  | 10 a 15 |  | 16 |
+| Mucajaí | 11 a 14 | 10 |  | 10 a 14 | 15 |  | 10 a 15 |  | 16 |
+| Normandia | 12 a 13 | 11 | 10 + 14 | 11 a 13 | 10 + 14 |  | 11 a 14 | 10 | 15 |
+| Pacaraima | 11 a 13 |  | 10 + 14 | 11 a 13 | 10 + 14 | 15 | 11 a 14 | 10 + 15 |  |
+| Rorainópolis | 10 a 13 | 14 | 15 | 10 a 14 | 15 | 16 | 10 a 15 | 16 |  |
+| São João Da Baliza | 10 a 13 | 14 |  | 10 a 14 | 15 | 16 | 10 a 15 | 16 |  |
+| São Luiz | 10 a 13 | 14 | 15 | 10 a 14 | 15 | 16 | 10 a 15 | 16 |  |
+| Uiramutã | 12 a 13 | 11 | 10 | 11 a 13 | 10 + 14 |  | 11 a 14 | 10 | 15 |

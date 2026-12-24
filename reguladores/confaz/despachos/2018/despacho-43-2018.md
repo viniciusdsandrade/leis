@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe confere o art. 12, XIII, do Regimento da Comissão Técnica Permanente do ICMS - COTEPE/ICMS, de 12 de dezembro de 1997, por este ato, torna público que a Comissão, na sua 171ª Reunião ordinária realizada nos dias 13 a 15 de março de 2018, em Brasília, DF, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 04/10, de 11 de março de 2010, publica o credenciamento do fabricante - convertedor a seguir identificado para fabricação ou conversão de bobinas de papel térmico para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> <p> </p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>CEARÁ BOBINAS EIRELLI  </p> </td> <td> <p>Rodovia CE 040 nº 51, Jardim Flórida, Aquiraz/CE</p> </td> <td> <p>29.044.644/0001-63</p> </td> <td> <p>06.737.466-2</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| CEARÁ BOBINAS EIRELLI | Rodovia CE 040 nº 51, Jardim Flórida, Aquiraz/CE | 29.044.644/0001-63 | 06.737.466-2 |
 
 BRUNO PESSANHA NEGRIS

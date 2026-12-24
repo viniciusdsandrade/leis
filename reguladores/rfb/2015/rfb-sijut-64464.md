@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64464/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64464/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64464"
-sha256_texto: "c71f1119c92f693649ec7f2c9af2b4f7b6619dafa7df6430d7e7bfa3dd834bfe"
+sha256_texto: "15d38c8fa98b2bacea7991d3bef5161f6588ccade86c0619dd8de333b0cce55f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 29, de 22 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso da atribuição que 
 
 1\. Incluir no Registro de Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDO  			MELO SIMÕES</p>  		</td>  		<td>  			<p>289.951.118-10</p>  		</td>  		<td>  			<p>13839.721069/2015-54</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| FERNANDO MELO SIMÕES | 289.951.118-10 | 13839.721069/2015-54 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

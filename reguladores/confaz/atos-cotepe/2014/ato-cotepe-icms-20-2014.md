@@ -27,7 +27,14 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º** Acrescentar ao Anexo Único do Ato COTEPE/ICMS 50/13, de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>INFRONT HOSPITALITY MANAGEMENT AG</p> </td> <td> <p>15.711.299/0001-60</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>AGGREKO INTERNATIONAL PROJECTS LIMITED</p> </td> <td> <p>19.969.281/0001-13</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>ESPN PRODUCTIONS INC.</p> </td> <td> <p>19.997.802/0001-84</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>DUFRY SOUTH AMERICA INVESTMENTS S.A.</p> </td> <td> <p>19.978.027/0001-81</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>FEDERACIÓN COSTARRICENSE DE FÚTBOL</p> </td> <td> <p>19.968.147/0001-06</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>THE FOOTBAL ASSOCIATION LIMITED</p> </td> <td> <p>20.010.983/0001-54</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 27 | INFRONT HOSPITALITY MANAGEMENT AG | 15.711.299/0001-60 |
+| 28 | AGGREKO INTERNATIONAL PROJECTS LIMITED | 19.969.281/0001-13 |
+| 29 | ESPN PRODUCTIONS INC. | 19.997.802/0001-84 |
+| 30 | DUFRY SOUTH AMERICA INVESTMENTS S.A. | 19.978.027/0001-81 |
+| 31 | FEDERACIÓN COSTARRICENSE DE FÚTBOL | 19.968.147/0001-06 |
+| 32 | THE FOOTBAL ASSOCIATION LIMITED | 20.010.983/0001-54 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

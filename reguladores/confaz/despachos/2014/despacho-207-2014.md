@@ -27,14 +27,23 @@ baixado_em: 2026-11-28
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SoftData Sistemas de Itaocara Ltda</p> <p> </p> </td> <td> <p>09.573.666/0001-03</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2392014, nome: Soft-Commerce, versão: 6.0.0, código MD-5:</p> <p>C2786FC5CABD9764DEF6B68D7E6620FC *SOFTPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SoftData Sistemas de Itaocara Ltda | 09.573.666/0001-03 | Laudo de Análise Funcional de PAF-ECF número: POL2392014, nome: Soft-Commerce, versão: 6.0.0, código MD-5:<br>C2786FC5CABD9764DEF6B68D7E6620FC \*SOFTPDV |
 
 2\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Elizamar Casagrande - ME</p> </td> <td> <p> </p> <p>01.272.811/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0302014, nome: Cash PDV, versão: 6.2.1, código MD-5:</p> <p>5CCD61407AA626037E98D432C10FDF9D</p> </td> </tr><tr><td> <p>Bluway Sistemas LTDA - ME</p> </td> <td> <p> </p> <p>03.522.601/0001-52</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0312014, nome: UtiliShop - PDV, versão: 4.0.1.150, código MD-5:</p> <p>C049227BEB9EFCFF05A1DD0B00C2871F</p> </td> </tr><tr><td> <p>Gigasoft Informática LTDA</p> </td> <td> <p> </p> <p>97.336.317/0001-35</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0322014, nome: Venda Certa - ECF, versão: 2.0, código MD-5:</p> <p>DF27943ED3499F2004708F22BFDE8F33</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Elizamar Casagrande - ME | 01.272.811/0001-04 | Laudo de Análise Funcional de PAF-ECF número: TEC0302014, nome: Cash PDV, versão: 6.2.1, código MD-5:<br>5CCD61407AA626037E98D432C10FDF9D |
+| Bluway Sistemas LTDA - ME | 03.522.601/0001-52 | Laudo de Análise Funcional de PAF-ECF número: TEC0312014, nome: UtiliShop - PDV, versão: 4.0.1.150, código MD-5:<br>C049227BEB9EFCFF05A1DD0B00C2871F |
+| Gigasoft Informática LTDA | 97.336.317/0001-35 | Laudo de Análise Funcional de PAF-ECF número: TEC0322014, nome: Venda Certa - ECF, versão: 2.0, código MD-5:<br>DF27943ED3499F2004708F22BFDE8F33 |
 
 3\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>              CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>C S S CORPORATIVO SISTEMAS E SOLUÇÕES LTDA</p> </td> <td> <p> </p> <p> </p> <p>06.029.750/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF</p> <p>número: UNS0522014, nome: LOGOSYSTEM LOJA,  versão: 2.07, código MD-5: 866e57e0d072fcf98aa871d0d38140a0</p> <p>LOJA</p> </td> </tr><tr><td> <p> </p> <p>Eugênio Raulino Koerich SA Com. Ind.</p> </td> <td> <p> </p> <p>86.184.074/0018-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF</p> <p>número: UNS0532014, nome: Kaixa,  versão: 2.01, código MD-5: 4fec6fb7a246bdac7694371cf870da1a</p> <p>KPAFAPP</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C S S CORPORATIVO SISTEMAS E SOLUÇÕES LTDA | 06.029.750/0001-72 | Laudo de Análise Funcional de PAF-ECF<br>número: UNS0522014, nome: LOGOSYSTEM LOJA, versão: 2.07, código MD-5: 866e57e0d072fcf98aa871d0d38140a0<br>LOJA |
+| Eugênio Raulino Koerich SA Com. Ind. | 86.184.074/0018-99 | Laudo de Análise Funcional de PAF-ECF<br>número: UNS0532014, nome: Kaixa, versão: 2.01, código MD-5: 4fec6fb7a246bdac7694371cf870da1a<br>KPAFAPP |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

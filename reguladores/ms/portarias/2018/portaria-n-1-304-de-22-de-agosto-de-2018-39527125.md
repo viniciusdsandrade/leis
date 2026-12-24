@@ -27,11 +27,15 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º** Fica excluído o número de leitos da Unidade de Terapia Intensiva Neonatal (UTIN), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2023709</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CÓD. 26.02</p></td><td><p>Santa Casa de Misericórdia de Itatiba -Itatiba/SP</p></td><td><p>03</p></td></tr></table>
+| CNES: 2023709 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CÓD. 26.02 | Santa Casa de Misericórdia de Itatiba -Itatiba/SP | 03 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Neonatal (UTIN), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2023709</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CÓD. 26.10</p></td><td><p>Santa Casa de Misericórdia de Itatiba -Itatiba/SP</p></td><td><p>03</p></td></tr></table>
+| CNES: 2023709 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CÓD. 26.10 | Santa Casa de Misericórdia de Itatiba -Itatiba/SP | 03 |
 
 **Art. 3º** Fica determinada que a referida unidade poderá ser submetida à avaliação, por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 03/GM/MS de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

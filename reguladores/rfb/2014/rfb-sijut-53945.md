@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53945/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53945"
-sha256_texto: "0a2eb91625bb4f8ba4b0aa6327e980500be97c745f93010ea1e80f6c60049c9c"
+sha256_texto: "cd44a6c9b6db7f371ff7c5305c6329aa437bfd14df2458065b08bfc0ce83baf8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 180, de 7 de julho de 2014
@@ -31,7 +31,10 @@ DATA INÍCIO VIGÊNCIA: 06/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FRANCESS  			MARIE LUSACK</p>  		</td>  		<td>  			<p>062.765.917-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOAN  			LOUISE JUNKER   			</p>  		</td>  		<td>  			<p>062.767.467-46</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| FRANCESS MARIE LUSACK | 062.765.917-93 |
+| JOAN LOUISE JUNKER | 062.767.467-46 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

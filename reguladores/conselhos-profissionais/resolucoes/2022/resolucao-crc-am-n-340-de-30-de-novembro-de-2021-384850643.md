@@ -33,13 +33,32 @@ Considerando a manifestação favorável da Câmara de Controle Interno, mediant
 
 RECEITAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.2</strong></p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA RECEITA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4<strong>.480.414,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3.<strong>780.414,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>3.052.328,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>154.285,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>419.349,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>56.275,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>98.177,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.2.1</strong></p></td>      <td rowspan="1" colspan="1"><p>RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>700.000<strong>,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2</p></td>      <td rowspan="1" colspan="1"><p>ALIENAÇÕES DE BENS</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| **6.2** | EXECUÇÃO DA RECEITA |  | 4**.480.414,00** |
+| --- | --- | --- | --- |
+| 6.2.1 | RECEITAS CORRENTES |  | 3.**780.414,00** |
+| 6.2.1.1 | CONTRIBUIÇÕES | 3.052.328,00 |  |
+| 6.2.1.2 | EXPLORAÇÃO DE BENS E SERVIÇOS | 154.285,00 |  |
+| 6.2.1.3 | FINANCEIRAS | 419.349,00 |  |
+| 6.2.1.4 | TRANSFERÊNCIAS | 56.275,00 |  |
+| 6.2.1.9 | OUTRAS RECEITAS CORRENTES | 98.177,00 |  |
+| **6.2.1** | RECEITAS DE CAPITAL |  | 700.000**,00** |
+| 6.2.2.2 | ALIENAÇÕES DE BENS | 700.000,00 |  |
 
 **Art. 3º** - As despesas correntes e as despesas de capital serão realizadas com observância ao seguinte desdobramento sintético:
 
 DESPESAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3</strong></p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4.4<strong>80.414,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1</strong></p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>3.780.414,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS</p></td>      <td rowspan="1" colspan="1"><p>1.919.600,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>1.055.545,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>45.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>16.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>TRIBUTÁRIAS E CONTRIBUITIVAS</p></td>      <td rowspan="1" colspan="1"><p>722.569,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>21.700,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.2</strong></p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>700.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| **6.3** | EXECUÇÃO DA DESPESA |  | 4.4**80.414,00** |
+| --- | --- | --- | --- |
+| **6.3.1** | DESPESAS CORRENTES |  | **3.780.414,00** |
+| 6.3.1.1 | PESSOAL E ENCARGOS | 1.919.600,00 |  |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.055.545,00 |  |
+| 6.3.1.4 | FINANCEIRAS | 45.000,00 |  |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 16.000,00 |  |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUITIVAS | 722.569,00 |  |
+| 6.3.1.9 | OUTRAS DESPESAS CORRENTES | 21.700,00 |  |
+| **6.3.2** | DESPESAS DE CAPITAL |  | **700.000,00** |
+| 6.3.2.1 | INVESTIMENTOS | 700.000,00 |  |
 
 **Art. 4º** - Para abertura de Créditos Adicionais será indispensável à indicação da fonte de recursos, ficando a Presidente autorizada a abrir crédito suplementar até o limite de 30% (trinta por cento) da despesa fixada.
 

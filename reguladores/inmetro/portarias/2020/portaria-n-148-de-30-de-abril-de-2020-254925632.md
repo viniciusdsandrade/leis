@@ -23,11 +23,17 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Quadro 1- Pós-Gradução em Metrologia e Qualidade
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Nível da Bolsa</p></td><td><p>Curso</p></td></tr><tr><td><p>Bruno da Silva Nogueira</p></td><td><p>DCT-7A 100 %</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Carla Costa Gomes</p></td><td><p>DCT-7A 100 %</p></td><td><p>Mestrado Profissional</p></td></tr></table>
+| Nome | Nível da Bolsa | Curso |
+| --- | --- | --- |
+| Bruno da Silva Nogueira | DCT-7A 100 % | Mestrado Profissional |
+| Carla Costa Gomes | DCT-7A 100 % | Mestrado Profissional |
 
 Quadro 2 - Pós-Graduação em Biotecnologia
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Nível da Bolsa</p></td><td><p>Curso</p></td></tr><tr><td><p>Luths Raquel de Oliveira Geaquinto</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr><tr><td><p>Tamara Silva</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr></table>
+| Nome | Nível da Bolsa | Curso |
+| --- | --- | --- |
+| Luths Raquel de Oliveira Geaquinto | DCT-5B 100% | Doutorado Acadêmico |
+| Tamara Silva | DCT-5B 100% | Doutorado Acadêmico |
 
 **Art. 2º** As bolsas terão duração de até 12 (doze) meses, a contar de 04/05/2020, para cumprimento do cronograma de atividades dos cursos.
 

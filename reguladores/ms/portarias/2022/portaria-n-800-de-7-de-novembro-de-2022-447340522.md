@@ -41,12 +41,63 @@ MAÍRA BATISTA BOTELHO
 
 ANEXO I - PROCEDIMENTOS INCLUÍDOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>02.14.01.018-0 - TESTE RÁPIDO PARA MALÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NA TÉCNICA DE DETECÇÃO DE COMPONENTES ANTIGÊNICOS DE PLASMÓDIO. È REALIZADO EM FITAS DE NITROCELULOSE CONTENDO ANTICORPO MONOCLONAL CONTRA ANTÍGENOS ESPECÍFICOS DO PARASITO CUJA REALIZAÇÃO NÃO NECESSITA DE ESTRUTURA LABORATORIAL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial; 02-Hospitalar; 03-Hospital Dia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>01-Atenção Básica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>07-Vigilância em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>02-BPA (Individualizado); 05-AIH (Proc. Secundário) 10-e-SUS-APS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENASES:</p></td>      <td rowspan="1" colspan="1"><p>006 Exames diagnósticos na Atenção Primária</p><p>081 Diagnósticos por Testes Rápidos</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 02.14.01.018-0 - TESTE RÁPIDO PARA MALÁRIA |
+| --- | --- |
+| Descrição: | CONSISTE NA TÉCNICA DE DETECÇÃO DE COMPONENTES ANTIGÊNICOS DE PLASMÓDIO. È REALIZADO EM FITAS DE NITROCELULOSE CONTENDO ANTICORPO MONOCLONAL CONTRA ANTÍGENOS ESPECÍFICOS DO PARASITO CUJA REALIZAÇÃO NÃO NECESSITA DE ESTRUTURA LABORATORIAL. |
+| Modalidade de Atendimento: | 01-Ambulatorial; 02-Hospitalar; 03-Hospital Dia |
+| Complexidade: | 01-Atenção Básica |
+| Financiamento: | 07-Vigilância em Saúde |
+| Instrumento de Registro: | 02-BPA (Individualizado); 05-AIH (Proc. Secundário) 10-e-SUS-APS |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial: | 0,00 |
+| Valor Total Ambulatorial: | 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| RENASES: | 006 Exames diagnósticos na Atenção Primária<br>081 Diagnósticos por Testes Rápidos |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.13.007-8 - ACOMPANHAMENTO DO TRATAMENTO PARA MALÁRIA NÃO COMPLICADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p><p>030301</p></td>      <td rowspan="1" colspan="1"><p>REFERE-SE AO ACOMPANHAMENTO DO TRATAMENTO DA MALÁRIA NÃO COMPLICADA PELOS VÁRIOS AGENTES ETIOLÓGICOS E SUAS POSSÍVEIS COMPLICAÇÕES (TODOS OS CÓDIGOS CID ENTRE B50 E B54), CONFORME ORIENTAÇÕES PELO MINISTÉRIO DA SAÚDE NO GUIA DE TRATAMENTO PARA MALÁRIA NÃO COMPLICADA NO BRASIL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Atenção Básica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Vigilância em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>02-BPA (Individualizado); 10-e-SUS-APS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Profissional:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO:</p></td>      <td rowspan="1" colspan="1"><p>225142 - Médico da estratégia de saúde da família</p><p>223415 - Farmacêutico analista clínico</p><p>223565 - Enfermeiro da estratégia de saúde da família</p><p>223505 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>221205 - Biomédico</p><p>324205 - Técnico em patologia clínica</p><p>5152A1 - Microscopista</p><p>515140 - Agente de combate às endemias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>515105 - Agente comunitário de saúde</p><p>223293 - Cirurgião dentista da estratégia de saúde da família</p><p>322205 - Técnico de enfermagem</p><p>225125 - Médico Clínico</p><p>225124 - Médico Pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID - Principal</p></td>      <td rowspan="1" colspan="1"><p>B50-B54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENASES</p></td>      <td rowspan="1" colspan="1"><p>182 - Informação, Educação e Comunicação em Vigilância em Saúde</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.13.007-8 - ACOMPANHAMENTO DO TRATAMENTO PARA MALÁRIA NÃO COMPLICADA |
+| --- | --- |
+| Descrição:<br>030301 | REFERE-SE AO ACOMPANHAMENTO DO TRATAMENTO DA MALÁRIA NÃO COMPLICADA PELOS VÁRIOS AGENTES ETIOLÓGICOS E SUAS POSSÍVEIS COMPLICAÇÕES (TODOS OS CÓDIGOS CID ENTRE B50 E B54), CONFORME ORIENTAÇÕES PELO MINISTÉRIO DA SAÚDE NO GUIA DE TRATAMENTO PARA MALÁRIA NÃO COMPLICADA NO BRASIL. |
+| Modalidade de Atendimento: | 01 - Ambulatorial; |
+| Complexidade: | Atenção Básica |
+| Financiamento: | Vigilância em Saúde |
+| Instrumento de Registro: | 02-BPA (Individualizado); 10-e-SUS-APS; |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial: | 0,00 |
+| Valor Total Ambulatorial: | 0,00 |
+| Valor Serviço Hospitalar: | 0,00 |
+| Valor Serviço Profissional: | 0,00 |
+| Valor Total Hospitalar: | 0,00 |
+| CBO: | 225142 - Médico da estratégia de saúde da família<br>223415 - Farmacêutico analista clínico<br>223565 - Enfermeiro da estratégia de saúde da família<br>223505 - Enfermeiro |
+|  | 221205 - Biomédico<br>324205 - Técnico em patologia clínica<br>5152A1 - Microscopista<br>515140 - Agente de combate às endemias |
+|  | 515105 - Agente comunitário de saúde<br>223293 - Cirurgião dentista da estratégia de saúde da família<br>322205 - Técnico de enfermagem<br>225125 - Médico Clínico<br>225124 - Médico Pediatra |
+| CID - Principal | B50-B54 |
+| RENASES | 182 - Informação, Educação e Comunicação em Vigilância em Saúde |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>01.01.01.010-9 - ATIVIDADES EDUCATIVAS DA POPULAÇÃO SOBRE A TEMÁTICA DA MALÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>PROMOVER OU REALIZAR EVENTOS, PALESTRAS, REUNIÕES, AULAS, OFICINAS, PEÇAS TEATRAIS E DEMAIS ATIVIDADES DE DIVULGAÇÃO DE TEMAS RELACIONADOS À PREVENÇÃO E CONTROLE DA MALÁRIA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Atenção Básica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Vigilância em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>10-e-SUS-APS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Profissional:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases:</p></td>      <td rowspan="1" colspan="1"><p>182 - Informação, Educação e Comunicação em Vigilância em Saúde</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 01.01.01.010-9 - ATIVIDADES EDUCATIVAS DA POPULAÇÃO SOBRE A TEMÁTICA DA MALÁRIA |
+| --- | --- |
+| Descrição: | PROMOVER OU REALIZAR EVENTOS, PALESTRAS, REUNIÕES, AULAS, OFICINAS, PEÇAS TEATRAIS E DEMAIS ATIVIDADES DE DIVULGAÇÃO DE TEMAS RELACIONADOS À PREVENÇÃO E CONTROLE DA MALÁRIA. |
+| Modalidade de Atendimento: | 01 - Ambulatorial; |
+| Complexidade: | Atenção Básica |
+| Financiamento: | Vigilância em Saúde |
+| Instrumento de Registro: | 10-e-SUS-APS; |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial: | 0,00 |
+| Valor Total Ambulatorial: | 0,00 |
+| Valor Serviço Hospitalar: | 0,00 |
+| Valor Serviço Profissional: | 0,00 |
+| Valor Total Hospitalar: | 0,00 |
+| Renases: | 182 - Informação, Educação e Comunicação em Vigilância em Saúde |
 
 ANEXO II - PROCEDIMENTOS ALTERADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código Procedimento</p></td>      <td rowspan="1" colspan="1"><p>Nome Procedimento</p></td>      <td rowspan="1" colspan="1"><p>Altera Atributos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.02.02.045-2</p></td>      <td rowspan="1" colspan="1"><p>PESQUISA DE PLASMODIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>Alterar o nome para: PESQUISA DE PLASMODIOS POR GOTA ESPESSA E ESFREGAÇO</p><p>Descrição: TÉCNICA BASEADA NA VISUALIZAÇÃO DO PARASITO, ATRAVÉS DE MICROSCOPIA ÓTICA E QUE PERMITE A DIFERENCIAÇÃO ESPECÍFICA DOS PARASITOS A PARTIR DA ANÁLISE DE SUA COLORAÇÃO. POSSIBILITA O ACOMPANHAMENTO NA LÂMINA DE VERIFICAÇÃO DE CURA E DA REDUÇÃO PROGRESSIVA DA PARASITEMIA, DA EFICÁCIA DO TRATAMENTO E A IDENTIFICAÇÃO OPORTUNA DE RECAÍDAS DA MALÁRIA.</p></td>     </tr>    </tbody>   </table>
+| Código Procedimento | Nome Procedimento | Altera Atributos |
+| --- | --- | --- |
+| 02.02.02.045-2 | PESQUISA DE PLASMODIO | Alterar o nome para: PESQUISA DE PLASMODIOS POR GOTA ESPESSA E ESFREGAÇO<br>Descrição: TÉCNICA BASEADA NA VISUALIZAÇÃO DO PARASITO, ATRAVÉS DE MICROSCOPIA ÓTICA E QUE PERMITE A DIFERENCIAÇÃO ESPECÍFICA DOS PARASITOS A PARTIR DA ANÁLISE DE SUA COLORAÇÃO. POSSIBILITA O ACOMPANHAMENTO NA LÂMINA DE VERIFICAÇÃO DE CURA E DA REDUÇÃO PROGRESSIVA DA PARASITEMIA, DA EFICÁCIA DO TRATAMENTO E A IDENTIFICAÇÃO OPORTUNA DE RECAÍDAS DA MALÁRIA. |

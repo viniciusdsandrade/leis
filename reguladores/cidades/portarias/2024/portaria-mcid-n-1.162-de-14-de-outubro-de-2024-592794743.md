@@ -23,7 +23,10 @@ O MINISTRO DE ESTADO DAS CIDADES, no uso das atribuições que lhe confere o art
 
 **Art. 1º** O anexo da Portaria MCID nº 418, de 30 de abril de 2024, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>PRAZO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação de documentos técnicos, institucionais e jurídicos ao Agente Financeiro credenciado</p></td>      <td rowspan="1" colspan="1"><p>Agentes Promotores</p></td>      <td rowspan="1" colspan="1"><p>Contínuo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratação com as famílias atendidas com regularização fundiária e melhoria habitacional</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro e Agentes Promotores</p></td>      <td rowspan="1" colspan="1"><p>Contínuo</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | RESPONSÁVEL | PRAZO |
+| --- | --- | --- |
+| Apresentação de documentos técnicos, institucionais e jurídicos ao Agente Financeiro credenciado | Agentes Promotores | Contínuo |
+| Contratação com as famílias atendidas com regularização fundiária e melhoria habitacional | Agente Financeiro e Agentes Promotores | Contínuo |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

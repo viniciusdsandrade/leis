@@ -39,9 +39,39 @@ CORAÇÃO: 24.11
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 19 RJ 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Lar São Francisco de Assis na Providência de Deus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 53.221.255/0049-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7065515</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Conde de Bonfim, nº 1.033, Bairro: Tijuca, Rio de Janeiro/RJ, CEP: 20.530-001.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 19 RJ 15
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 19 RJ 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Valdo Jose Carreira, cirurgião vascular, CRM 52599515 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Jefferson Duarte Flavio Magalhaes, cirurgião cardiovascular, CRM 52582220 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fabiano de Oliveira Cega, cardiologista, CRM 52776700 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Eduardo da Costa Pinto, intensivista, CRM 52636207 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Carlos Michiles Barreto, cirurgião vascular, CRM 52583388 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Mohamed Wafae Filho, cardiologista, CRM 52728616 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Helena Albuquerque de Magella, anestesiologista, CRM 52474029 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Lucia Regina Cunha de Aragao Mendes Chaves, anestesiologista, CRM 52745057 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Eduardo Haruo Saito, cirurgião geral, CRM 52505750 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Laura Herranz Prinz, medicina intensiva, CRM 52908762 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Joyce Morgana Braga de Paiva, cardiologista, CRM 52582213 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Lar São Francisco de Assis na Providência de Deus
+
+II - CNPJ: 53.221.255/0049-95
+
+III - CNES: 7065515
+
+IV - endereço: Rua Conde de Bonfim, nº 1.033, Bairro: Tijuca, Rio de Janeiro/RJ, CEP: 20.530-001.
+
+Nº do SNT: 1 03 19 RJ 32
+
+I - responsável técnico: Valdo Jose Carreira, cirurgião vascular, CRM 52599515 - RJ;
+
+II - membro: Jefferson Duarte Flavio Magalhaes, cirurgião cardiovascular, CRM 52582220 - RJ;
+
+III - membro: Fabiano de Oliveira Cega, cardiologista, CRM 52776700 - RJ;
+
+IV - membro: Eduardo da Costa Pinto, intensivista, CRM 52636207 - RJ;
+
+V - membro: Carlos Michiles Barreto, cirurgião vascular, CRM 52583388 - RJ;
+
+VI - membro: Mohamed Wafae Filho, cardiologista, CRM 52728616 - RJ;
+
+VII - membro: Helena Albuquerque de Magella, anestesiologista, CRM 52474029 - RJ;
+
+VIII - membro: Lucia Regina Cunha de Aragao Mendes Chaves, anestesiologista, CRM 52745057 - RJ;
+
+IX - membro: Eduardo Haruo Saito, cirurgião geral, CRM 52505750 - RJ;
+
+X - membro: Laura Herranz Prinz, medicina intensiva, CRM 52908762 - RJ;
+
+XI - membro: Joyce Morgana Braga de Paiva, cardiologista, CRM 52582213 - RJ.
 
 **Art. 2º** Fica excluído o estabelecimento de saúde autorizado por meio do art. 7º e sua respectiva equipe de transplante de pâncreas constante no art. 12, da Portaria SAS/MS nº 303, de 7 de março de 2019, publicada no Diário Oficial da União nº 50, de 14 de março de 2019, seção 1, páginas 93 e 94 e no art. 2º, da Portaria SAES/MS nº 789, de 23 de julho de 2021, publicada no Diário Oficial da União nº 141, de 28 de julho de 2021, seção 1, página 61:
 
@@ -49,9 +79,39 @@ PÂNCREAS: 24.04
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 32 13 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Walter Cantídio - Universidade Federal do Ceará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.272.636/0002-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2561492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pastor Samuel Munguba, nº 1.290, Bairro: Rodolfo Teófilo, CEP: 60.430-380.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 32 13 CE 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 13 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Amaury de Castro e Silva Filho, cirurgião geral, CRM 8969 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: João Batista Gadelha de Cerqueira, urologista, CRM 4924 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: José Huygens Parente Garcia, cirurgião geral, CRM 3791 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Leyla Castelo Branco Fernandes Marques, nefrologista, CRM 5442 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Renan Magalhães Montenegro Júnior, endrocrinologista, CRM 5402 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Virginia Oliveira Fernandes, endocrinologista, CRM 8064 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcelo Lima Mont'Alverne, anestesiologista, CRM 6872 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Paula Frassinette Castelo Branco Camurça Fernandes, nefrologista, CRM 4566 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Thiago Luís da Paz Santos, urologista, CRM 11106 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172 - CE.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Walter Cantídio - Universidade Federal do Ceará
+
+II - CNPJ: 07.272.636/0002-12
+
+III - CNES: 2561492
+
+IV - endereço: Rua Pastor Samuel Munguba, nº 1.290, Bairro: Rodolfo Teófilo, CEP: 60.430-380.
+
+Nº do SNT: 1 32 13 CE 01
+
+I - responsável técnico: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;
+
+II - membro: Amaury de Castro e Silva Filho, cirurgião geral, CRM 8969 - CE;
+
+III - membro: João Batista Gadelha de Cerqueira, urologista, CRM 4924 - CE;
+
+IV - membro: José Huygens Parente Garcia, cirurgião geral, CRM 3791 - CE;
+
+V - membro: Leyla Castelo Branco Fernandes Marques, nefrologista, CRM 5442 - CE;
+
+VI - membro: Renan Magalhães Montenegro Júnior, endrocrinologista, CRM 5402 - CE;
+
+VII - membro: Virginia Oliveira Fernandes, endocrinologista, CRM 8064 - CE;
+
+VIII - membro: Marcelo Lima Mont'Alverne, anestesiologista, CRM 6872 - CE;
+
+IX - membro: Paula Frassinette Castelo Branco Camurça Fernandes, nefrologista, CRM 4566 - CE;
+
+X - membro: Thiago Luís da Paz Santos, urologista, CRM 11106 - CE;
+
+XI - membro: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172 - CE.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

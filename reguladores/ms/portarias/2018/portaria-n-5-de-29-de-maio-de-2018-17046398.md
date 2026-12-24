@@ -31,21 +31,38 @@ Considerando o constante dos autos do processo nº 25000.079986/2018-17, resolve
 
 PREVENT SENIOR PRIVATE OPERADORA DE SAÚDE Ltda. - ANS nº 30214-7
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Sérgio Antônio dias da Silveira Júnior</p></td><td><p>274.229.358-20</p></td><td><p>CRM-SP 113170</p></td></tr><tr><td><p>Sérgio Wilhelm Lotze</p></td><td><p>952.397.589-72</p></td><td><p>CRM-SP 115390</p></td></tr><tr><td><p>Roseane Maria Lobato Prado</p></td><td><p>264.905.602-91</p></td><td><p>CRM-SP 90364</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Sérgio Antônio dias da Silveira Júnior | 274.229.358-20 | CRM-SP 113170 |
+| Sérgio Wilhelm Lotze | 952.397.589-72 | CRM-SP 115390 |
+| Roseane Maria Lobato Prado | 264.905.602-91 | CRM-SP 90364 |
 
 Unimed Ji-Paraná Cooperativa de Trabalho Médico - ANS nº 347507
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Mikaely Batista Alves</p></td><td><p>005.305.562-43</p></td><td><p>COREN-RO 358.056</p></td></tr><tr><td><p>Miriam Terezinha Tavares</p></td><td><p>282.039.398-56</p></td><td><p>COREN-RO 156.877</p></td></tr><tr><td><p>Pâmela Fernanda de Sousa Morgado</p></td><td><p>006.322.112-88</p></td><td><p>COREM-RO 362.179</p></td></tr><tr><td><p>Priscila Vieira Frezza Bernardes Costa</p></td><td><p>934.520.982-49</p></td><td><p>COREN-RO 438.570</p></td></tr><tr><td><p>Rosângela David dos Reis</p></td><td><p>995.237.282-53</p></td><td><p>COREN-RO 424.024</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Mikaely Batista Alves | 005.305.562-43 | COREN-RO 358.056 |
+| Miriam Terezinha Tavares | 282.039.398-56 | COREN-RO 156.877 |
+| Pâmela Fernanda de Sousa Morgado | 006.322.112-88 | COREM-RO 362.179 |
+| Priscila Vieira Frezza Bernardes Costa | 934.520.982-49 | COREN-RO 438.570 |
+| Rosângela David dos Reis | 995.237.282-53 | COREN-RO 424.024 |
 
 GRUPO HOSPITALAR DO RIO DE JANEIRO LTDA - ASSIM SAÚDE - ANS nº 309222
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Elisangela da Silva Oliveira T. Bezerra</p></td><td><p>036.367.567-10</p></td><td><p>COREN - RJ 81.617</p></td></tr><tr><td><p>Symone Lacerda Sampaio</p></td><td><p>681.476.357-53</p></td><td><p>COREN - RJ 225.223</p></td></tr><tr><td><p>Raquel Torres de Oliveira</p></td><td><p>079.880.277-43</p></td><td><p>COREN - RJ 133.077</p></td></tr><tr><td><p>Rinele Nunes Coelho da Silva</p></td><td><p>145.374.837-76</p></td><td><p>COREN - RJ 422.193</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Elisangela da Silva Oliveira T. Bezerra | 036.367.567-10 | COREN - RJ 81.617 |
+| Symone Lacerda Sampaio | 681.476.357-53 | COREN - RJ 225.223 |
+| Raquel Torres de Oliveira | 079.880.277-43 | COREN - RJ 133.077 |
+| Rinele Nunes Coelho da Silva | 145.374.837-76 | COREN - RJ 422.193 |
 
 **Art. 2º** - Descadastrar a profissional de saúde, da atribuição de auditora da Operadora de Planos e Seguros de Saúde:
 
 PREVENT SENIOR PRIVATE OPERADORA DE SAÚDE LTDA. ANS nº 30214-7
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Priscila Buteri Valentin Silva</p></td><td><p>082.366.577-10</p></td><td><p>CRM - SP 110908</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Priscila Buteri Valentin Silva | 082.366.577-10 | CRM - SP 110908 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

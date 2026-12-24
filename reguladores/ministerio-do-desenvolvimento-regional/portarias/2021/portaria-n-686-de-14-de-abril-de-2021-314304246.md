@@ -21,11 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Paraíso do Norte</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>1123</p></td>      <td rowspan="1" colspan="1"><p>23/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011429/2021-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Salto do Itararé</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>05/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011450/2021-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Francisco Morato</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>40G</p></td>      <td rowspan="1" colspan="1"><p>18/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011468/2021-18</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Paraíso do Norte | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 1123 | 23/03/2021 | 59051.011429/2021-11 |
+| PR | Salto do Itararé | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 31 | 05/04/2021 | 59051.011450/2021-16 |
+| SP | Francisco Morato | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 40G | 18/03/2021 | 59051.011468/2021-18 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Castanhal</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>057</p></td>      <td rowspan="1" colspan="1"><p>24/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011466/2021-11</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Castanhal | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 057 | 24/03/2021 | 59051.011466/2021-11 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

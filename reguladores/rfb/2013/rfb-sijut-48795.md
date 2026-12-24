@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48795/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48795/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48795"
-sha256_texto: "1b705f9f35460ba658a0e15143e5c6a8804e440a846f3f27828b1b890e2dcb61"
+sha256_texto: "6675d3e4be3a416068f4dc34ac69f834fe020b1a42d97196e3a43234a5ceb5b3"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOZ nº 320, de 18 de dezembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU/PR tendo em
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – falta de auferimento de receita bruta por nove meses consecutivos , as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de janeiro de 2014, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>77.759.843/0001-09</p>    </td>    <td>    <p>HILDEBRANDO    ANTÔNIO IRMÃO LTDA-ME</p>    </td>    <td>    <p>10945.722111/2013-97</p>    </td>   </tr>   <tr>    <td>    <p>82.206.335/0001-25</p>    </td>    <td>    <p>L D    CARNIEL-ME</p>    </td>    <td>    <p>10945.722110/2013-42</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 77.759.843/0001-09 | HILDEBRANDO ANTÔNIO IRMÃO LTDA-ME | 10945.722111/2013-97 |
+| 82.206.335/0001-25 | L D CARNIEL-ME | 10945.722110/2013-42 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

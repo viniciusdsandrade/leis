@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41793/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41793/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41793"
-sha256_texto: "f772f3896cc705cee514d5d84fa66524e160cdf8303d9c1cee5a1d3237580f53"
+sha256_texto: "7b10974f38d1047be641c95c62e9b1677560cbd82b2bba5923fe0d9bd3d74a53"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 2, de 8 de maio de 2013
@@ -37,4 +37,5 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes). Três parcelas
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>060.041.118-48 </p>    </td>    <td>    <p>789.594.898-91 </p>    </td>   </tr>  </table>
+| 060.041.118-48 | 789.594.898-91 |
+| --- | --- |

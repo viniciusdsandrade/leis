@@ -39,7 +39,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 BAHIA
 
-<table><tr></tr><tr><td><p>NUP</p></td><td><p>25000.094836/2014-00</p></td></tr><tr><td><p>Município</p></td><td><p>Salvador</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Maternidade Climério de Oliveira</p></td></tr><tr><td><p>CNES</p></td><td><p>0004731</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos</p></td><td><p>3</p></td></tr></table>
+| NUP | 25000.094836/2014-00 |
+| --- | --- |
+| Município | Salvador |
+| Estabelecimento de Saúde | Maternidade Climério de Oliveira |
+| CNES | 0004731 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos | 3 |
 
 **Parágrafo único.** O estabelecimento de saúde poderá ser submetido à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

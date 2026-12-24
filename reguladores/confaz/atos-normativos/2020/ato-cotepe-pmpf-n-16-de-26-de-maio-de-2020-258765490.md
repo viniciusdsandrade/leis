@@ -25,7 +25,11 @@ CONSIDERANDO o disposto na cláusula décima do Convênio ICMS 110/07, de 28 de 
 
 CONSIDERANDO a solicitação da Secretaria de Estado da Economia de Goiás, por meio de mensagem eletrônica do dia 25.05.2020, registrada no processo SEI nº 12004.100353/2020-18, fica alterado o Ato COTEPE/PMPF 15/20, de 25 de maio de 2020, no item 9, referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>9</p></td><td><p>GO</p></td><td><p>*3,8430</p></td><td><p>*5,4348</p></td><td><p>**3,0151</p></td><td><p>**2,9356</p></td><td><p>**5,4185</p></td><td><p>**5,4185</p></td><td><p>-</p></td><td><p>*2,5172</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  |  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| 9 | GO | \*3,8430 | \*5,4348 | \*\*3,0151 | \*\*2,9356 | \*\*5,4185 | \*\*5,4185 | - | \*2,5172 | - | - | - | - |
 
 Notas Explicativas:
 

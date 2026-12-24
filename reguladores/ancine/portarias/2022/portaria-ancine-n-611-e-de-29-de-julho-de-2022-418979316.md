@@ -73,11 +73,24 @@ A informação sobre o deferimento do pedido de priorização será encaminhada 
 
 1\. Identificação do projeto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Título do Projeto:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SALIC (ou SANFOM, se aprovação para captação):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chamada Pública FSA (caso selecionado):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Processo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Título do Projeto:
+
+Proponente:
+
+SALIC (ou SANFOM, se aprovação para captação):
+
+Chamada Pública FSA (caso selecionado):
+
+Número do Processo:
 
 2\. Atendimento aos critérios de priorização de análise:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcar X</p></td>      <td rowspan="1" colspan="1"><p>Parâmetros:</p></td>      <td rowspan="1" colspan="1"><p>Documentos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Projeto com contrato ou declaração de patrocínio ou investimento</p></td>      <td rowspan="1" colspan="1"><p>Contrato ou declaração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Projeto selecionado em Chamada Pública do Fundo Setorial do Audiovisual</p></td>      <td rowspan="1" colspan="1"><p>Seleção na Chamada Pública</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Projeto de produção com a etapa de filmagem concluída, iniciada ou programada para até 120 (cento e vinte) dias do requerimento de análise prioritária, de acordo com o cronograma apresentado</p></td>      <td rowspan="1" colspan="1"><p>Cronograma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Projeto de comercialização com a contratação do lançamento comercial da obra em, no mínimo, 10 (dez) salas de exibição, ou da sua veiculação em televisão em até 120 (cento e vinte) dias do requerimento de análise prioritária</p></td>      <td rowspan="1" colspan="1"><p>Contrato</p></td>     </tr>    </tbody>   </table>
+| Marcar X | Parâmetros: | Documentos: |
+| --- | --- | --- |
+|  | Projeto com contrato ou declaração de patrocínio ou investimento | Contrato ou declaração |
+|  | Projeto selecionado em Chamada Pública do Fundo Setorial do Audiovisual | Seleção na Chamada Pública |
+|  | Projeto de produção com a etapa de filmagem concluída, iniciada ou programada para até 120 (cento e vinte) dias do requerimento de análise prioritária, de acordo com o cronograma apresentado | Cronograma |
+|  | Projeto de comercialização com a contratação do lançamento comercial da obra em, no mínimo, 10 (dez) salas de exibição, ou da sua veiculação em televisão em até 120 (cento e vinte) dias do requerimento de análise prioritária | Contrato |
 
 Local, Data
 

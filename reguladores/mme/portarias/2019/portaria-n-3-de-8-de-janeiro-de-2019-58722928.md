@@ -151,14 +151,53 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Fernando Mano da Silva</p> 			</td> 			<td> 			<p>CPF: 690.436.121-20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Alessandro Gregori Filho</p> 			</td> 			<td> 			<p>CPF: 286.054.178-03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Júlio Cezar Lemes Pinto</p> 			</td> 			<td> 			<p>CPF: 725.211.126-15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Daniela Ribeiro Mendes</p> 			</td> 			<td> 			<p>CPF: 189.024.198-94</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>123.539.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>25.553.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>10.024.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>159.116.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>112.112.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>23.189.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>9.097.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>144.398.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 29 de julho de 2022 a 29 de dezembro de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Fernando Mano da Silva</td><td>CPF: 690.436.121-20</td></tr>
+<tr><td>Representante legal: Alessandro Gregori Filho</td><td>CPF: 286.054.178-03</td></tr>
+<tr><td>Responsável técnico: Júlio Cezar Lemes Pinto</td><td>CPF: 725.211.126-15</td></tr>
+<tr><td>Contador: Daniela Ribeiro Mendes</td><td>CPF: 189.024.198-94</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>123.539.000,00</td></tr>
+<tr><td>Serviços</td><td>25.553.000,00</td></tr>
+<tr><td>Outros</td><td>10.024.000,00</td></tr>
+<tr><td>Total (1)</td><td>159.116.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>112.112.000,00</td></tr>
+<tr><td>Serviços</td><td>23.189.000,00</td></tr>
+<tr><td>Outros</td><td>9.097.000,00</td></tr>
+<tr><td>Total (2)</td><td>144.398.000,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 29 de julho de 2022 a 29 de dezembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social ou Nome de Pessoa Física</p>  			<p>CPFL Energias Renováveis S.A.</p>  			<p>Nilton Leite da Fonseca Filho</p> 			</td> 			<td> 			<p>CNPJ ou CPF</p>  			<p>08.439.659/0001-50</p>  			<p>406.494.314-72</p> 			</td> 			<td> 			<p>Participação</p>  			<p>90%</p>  			<p>10%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social ou Nome de Pessoa Física<br>CPFL Energias Renováveis S.A.<br>Nilton Leite da Fonseca Filho</td><td>CNPJ ou CPF<br>08.439.659/0001-50<br>406.494.314-72</td><td>Participação<br>90%<br>10%</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Farol de Touros</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Aerogerador</p> 			</td> 			<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>222.686</p> 			</td> 			<td> 			<p>9.418.598</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>222.791</p> 			</td> 			<td> 			<p>9.418.892</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>222.893</p> 			</td> 			<td> 			<p>9.419.190</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>222.977</p> 			</td> 			<td> 			<p>9.419.491</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>223.079</p> 			</td> 			<td> 			<p>9.419.789</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>223.194</p> 			</td> 			<td> 			<p>9.420.080</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>223.559</p> 			</td> 			<td> 			<p>9.420.458</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>223.752</p> 			</td> 			<td> 			<p>9.420.714</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>223.867</p> 			</td> 			<td> 			<p>9.417.595</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>223.993</p> 			</td> 			<td> 			<p>9.417.879</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Farol de Touros</td></tr>
+<tr><td rowspan="2">Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>222.686</td><td>9.418.598</td></tr>
+<tr><td>2</td><td>222.791</td><td>9.418.892</td></tr>
+<tr><td>3</td><td>222.893</td><td>9.419.190</td></tr>
+<tr><td>4</td><td>222.977</td><td>9.419.491</td></tr>
+<tr><td>5</td><td>223.079</td><td>9.419.789</td></tr>
+<tr><td>6</td><td>223.194</td><td>9.420.080</td></tr>
+<tr><td>7</td><td>223.559</td><td>9.420.458</td></tr>
+<tr><td>8</td><td>223.752</td><td>9.420.714</td></tr>
+<tr><td>9</td><td>223.867</td><td>9.417.595</td></tr>
+<tr><td>10</td><td>223.993</td><td>9.417.879</td></tr>
+</table>
 
 Fuso/Datum: 25S/SIRGAS2000.

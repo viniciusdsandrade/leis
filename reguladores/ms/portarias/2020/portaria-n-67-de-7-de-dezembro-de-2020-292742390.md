@@ -45,4 +45,9 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 Cadastros Nacionais de Estabelecimentos de Saúde - CNES referente às Unidade Básica de Saúde Fluvial - UBSF por município para fins da transferência dos incentivos de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150680</p></td>      <td rowspan="1" colspan="1"><p>Santarém</p></td>      <td rowspan="1" colspan="1"><p>9926461</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>1 CNES</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>PA</td><td>150680</td><td>Santarém</td><td>9926461</td></tr>
+<tr><td colspan="2">TOTAL</td><td>1 MUNICÍPIO</td><td>1 CNES</td></tr>
+</table>

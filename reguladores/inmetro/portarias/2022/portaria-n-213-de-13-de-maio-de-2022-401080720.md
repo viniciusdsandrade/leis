@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a prorrogação de vigência de bolsa Pronametro concedida a aluna do curso de Doutorado do Programa de Pós-Graduação em Biotecnologia, mantido pelo Inmetro, conforme quadro abaixo, com base no disposto na Lei nº 13.536, de 15 de dezembro de 2017, publicada no DOU de 18/12/2017, seção nº 01, páginas nº 1 e 2, tendo em vista o afastamento da aluna para cumprir licença maternidade.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>      <td rowspan="1" colspan="1"><p>Período da Prorrogação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luths Raquel de Oliveira Geaquinto</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>CICMA</p></td>      <td rowspan="1" colspan="1"><p>Maio a Julho/2022</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável | Período da Prorrogação |
+| --- | --- | --- | --- |
+| Luths Raquel de Oliveira Geaquinto | DCT-5B 100% | CICMA | Maio a Julho/2022 |
 
 **Art. 2º** O prazo de vigência da prorrogação da bolsa se dará até 31 de julho de 2022, em concordância com o prazo regulamentar previsto para defesa, em virtude da licença maternidade.
 

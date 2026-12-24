@@ -31,7 +31,19 @@ Considerando a necessidade desta presidência de alterar o quadro de funções d
 
 Anexo VI - Quadro de funções de Confiança e valores de gratificações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Funções de confiança</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo máximo</p></td>      <td rowspan="1" colspan="1"><p>Gratificações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Fiscalização (P)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Contábil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Desenvolvimento</p><p>Profissional e Educação Continuidade (P)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Registro (P)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de T.I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Comunicação Social</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Financeiro</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Licitações e compras</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador Jurídico</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$4.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor de Patrimônio e Estoque</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor de Gestão de Contratos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$1.000,00</p></td>     </tr>    </tbody>   </table>
+| Funções de confiança | Quantitativo máximo | Gratificações |
+| --- | --- | --- |
+| Coordenador de Fiscalização (P) | 1 | R$2.500,00 |
+| Coordenador Contábil | 1 | R$2.500,00 |
+| Coordenador de Desenvolvimento<br>Profissional e Educação Continuidade (P) | 1 | R$2.500,00 |
+| Coordenador de Registro (P) | 1 | R$2.500,00 |
+| Coordenador de T.I | 1 | R$2.500,00 |
+| Coordenador de Comunicação Social | 1 | R$2.500,00 |
+| Coordenador Financeiro | 1 | R$2.500,00 |
+| Coordenador de Licitações e compras | 1 | R$2.500,00 |
+| Procurador Jurídico | 1 | R$4.300,00 |
+| Supervisor de Patrimônio e Estoque | 1 | R$1.000,00 |
+| Supervisor de Gestão de Contratos | 1 | R$1.000,00 |
 
 Obs: (P) = Prerrogativas
 

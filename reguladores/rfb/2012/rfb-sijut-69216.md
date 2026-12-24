@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69216/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69216/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69216"
-sha256_texto: "ffa28e070e2b05c1fbd95f974909ca3e6283b4c8329cc1453ff9b67ca19b9886"
+sha256_texto: "c89d13eb50913626fad9680ef0c185ca00b6f68cb110f4685e01884f165d7780"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BSB nº 18, de 29 de fevereiro de 2012
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM BRASÍLIA/DF , tendo em vista a comp
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta de exclusão da PRFN – 1ª Região/DF exarado no processo administrativo a seguir indicado.
 
-<table>  											<col>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>NOME  													  													</p>  												</td>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  												<td>  													<p>EFEITOS  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>EDITORA  													GRÁFICA IPIRANGA LTDA   													</p>  												</td>  												<td>  													<p>00.360.388/0001-31  													  													</p>  												</td>  												<td>  													<p>12221.001764/2011-68  													  													</p>  												</td>  												<td>  													<p>01/04/2012  													  													</p>  												</td>  											</tr>  										</table>
+| NOME | CNPJ | PROCESSO | EFEITOS |
+| --- | --- | --- | --- |
+| EDITORA GRÁFICA IPIRANGA LTDA | 00.360.388/0001-31 | 12221.001764/2011-68 | 01/04/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

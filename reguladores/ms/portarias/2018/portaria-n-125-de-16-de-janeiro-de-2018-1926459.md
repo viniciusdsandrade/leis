@@ -29,7 +29,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o Centro Especializado em Reabilitação (CER) descrito nesta Portaria, como serviço de reabilitação previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, Anexo VI.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Nome do Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Tipo</p></td><td><p>Modalidades</p></td><td><p>Códigos de Habilitação</p></td><td><p>Custeio mensal</p></td><td><p>Custeio anual</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>RS</p></td><td><p>Cachoeirinha</p></td><td><p>18080</p></td><td><p>Associação dos Pais e Amigos dos Excepcionais (APAE)</p></td><td><p>6476171</p></td><td><p>Estadual</p></td><td><p>CER</p></td><td><p>Física e Intelectual</p></td><td><p>22.08</p><p>22.09</p></td><td><p>R$ 140.000,00</p></td><td><p>R$ 1.680.000,00</p></td><td><p>87.182.846/0001-78</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Nome do Estabelecimento | CNES | Gestão | Tipo | Modalidades | Códigos de Habilitação | Custeio mensal | Custeio anual | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Cachoeirinha | 18080 | Associação dos Pais e Amigos dos Excepcionais (APAE) | 6476171 | Estadual | CER | Física e Intelectual | 22.08<br>22.09 | R$ 140.000,00 | R$ 1.680.000,00 | 87.182.846/0001-78 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.680.000,00 (um milhão e seiscentos e oitenta mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul.
 

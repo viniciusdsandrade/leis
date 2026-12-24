@@ -23,7 +23,12 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1 - Edital 06/2024 - GRST/CAMP/PROGEPE - Processo: 23071.903784/2024-77 - Nº Vagas: 01 (uma) - Campus Juiz de Fora
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PRIMAINE RITCHELLE SILVA MALAQUIAS</p></td>      <td rowspan="1" colspan="1"><p>98,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDRESSA LAURIENE DE ARAÚJO BAHIA</p></td>      <td rowspan="1" colspan="1"><p>93,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>JANAINA DE SOUZA CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>92,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>VAGNER SANTANA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>91,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota |
+| --- | --- | --- |
+| 1º | PRIMAINE RITCHELLE SILVA MALAQUIAS | 98,60 |
+| 2º | ANDRESSA LAURIENE DE ARAÚJO BAHIA | 93,60 |
+| 3º | JANAINA DE SOUZA CARDOSO | 92,50 |
+| 4º | VAGNER SANTANA RODRIGUES | 91,60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

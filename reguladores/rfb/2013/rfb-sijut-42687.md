@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42687/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42687/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42687"
-sha256_texto: "6ee79103647836a3e62292d80a6fac1b57c7ef5086f17ed82ad8bd038e02da11"
+sha256_texto: "528fd69bc3afcd8cfa4cf816ee7fcfd7fefe7fbbdf6fe122a39d0cd125d0872b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 22, de 7 de junho de 2013
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, o Delegado da Receita Federal do Bras
 
 **Art. 1º** - Baixada de ofício as inscrições no CNPJ - Cadastro Nacional da Pessoa Jurídica, por motivo de inexistente de fato, o contribuinte abaixo.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>57.664.898/0001-10 </p>    </td>    <td>    <p>TRANSOXFORD TRANSPORTADORA OXFORD LTDA - ME </p>    </td>    <td>    <p>10140.720504/2012-41 </p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 57.664.898/0001-10 | TRANSOXFORD TRANSPORTADORA OXFORD LTDA - ME | 10140.720504/2012-41 |
 
 **Art. 2º** - O presente Ato Declaratório entra em vigor na data de sua publicação.
 

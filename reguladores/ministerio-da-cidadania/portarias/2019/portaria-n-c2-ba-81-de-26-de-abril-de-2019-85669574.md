@@ -21,6 +21,14 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso de suas atribuições confe
 
 **Art. 1º** Alterar o Art. 1º da Portaria 52, publicada no DOU de 15 de março de 2019, conforme definido a seguir:
 
-<table><tr></tr><tr><td><p>Atividade(s)</p></td><td><p>Data(s)</p></td></tr><tr><td><p>Inclusão dos itens para contratação, nos termos do Art. 5º da IN/SEGES/ME nº 01/2019.</p></td><td><p> até o dia 29 de abril de 2019 </p></td></tr><tr><td><p>Análise das demandas encaminhadas pelos setores requisitantes e, enviá-las para aprovação do Presidente da Fundação Cultural Palmares.</p></td><td><p> até 06 de maio de 2019 </p></td></tr><tr><td><p>O Plano Anual de Contratações deverá ser aprovado pelo Presidente da FCP, e enviado ao Ministério da Economia por meio do Sistema PGC.</p></td><td><p> até 15 de maio de 2019 </p></td></tr><tr><td><p>Inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária.</p></td><td><p> de 1º a 15 de setembro de 2019 </p></td></tr><tr><td><p>Aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC.</p></td><td><p> de 16 a 30 de setembro de 2019 </p></td></tr><tr><td><p>Segundo momento para inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária.</p></td><td><p> de 16 a 20 de novembro de 2019 </p></td></tr><tr><td><p>Segundo momento para aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC.</p></td><td><p> de 21 a 30 de novembro de 2019 </p></td></tr></table>
+| Atividade(s) | Data(s) |
+| --- | --- |
+| Inclusão dos itens para contratação, nos termos do Art. 5º da IN/SEGES/ME nº 01/2019. | até o dia 29 de abril de 2019 |
+| Análise das demandas encaminhadas pelos setores requisitantes e, enviá-las para aprovação do Presidente da Fundação Cultural Palmares. | até 06 de maio de 2019 |
+| O Plano Anual de Contratações deverá ser aprovado pelo Presidente da FCP, e enviado ao Ministério da Economia por meio do Sistema PGC. | até 15 de maio de 2019 |
+| Inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária. | de 1º a 15 de setembro de 2019 |
+| Aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC. | de 16 a 30 de setembro de 2019 |
+| Segundo momento para inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária. | de 16 a 20 de novembro de 2019 |
+| Segundo momento para aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC. | de 21 a 30 de novembro de 2019 |
 
 Vanderlei Lourenço Francisco

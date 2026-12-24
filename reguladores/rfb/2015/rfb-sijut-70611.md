@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70611/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70611/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70611"
-sha256_texto: "a090ced603dd0e2c2d7cd5dc02f21888f58f863e1724e309514519ffb6efd731"
+sha256_texto: "5a05bec32aac58a75e361f991e7d41bf73a0e546bd495f24fc6f909a0a7be903"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 77, de 22 de dezembro de 2015
@@ -27,7 +27,10 @@ A DELEGADA-SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das at
 
 Novo segmento
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Marca  					Comercial</p>  				</td>  				<td>  					<p>Características  					do produto</p>  				</td>  				<td>  					<p>Unidades</p>  				</td>  				<td>  					<p>Caixas</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Whiskey  					Jameson</p>  				</td>  				<td>  					<p>Caixas  					com 12 garrafas de 1 litro de uísque, de graduação  					alcoólica de 40%</p>  				</td>  				<td>  					<p>26.400</p>  				</td>  				<td>  					<p>2.200</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Chivas  					Regal 12YO</p>  				</td>  				<td>  					<p>Caixas  					com 12 garrafas de 1 litro de uísque, de graduação  					alcoólica de 40%</p>  				</td>  				<td>  					<p>34.560</p>  				</td>  				<td>  					<p>2.880</p>  				</td>  			</tr>  		</table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Whiskey Jameson | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 26.400 | 2.200 |
+| Chivas Regal 12YO | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 34.560 | 2.880 |
 
 **Artigo 2º** – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

@@ -25,7 +25,12 @@ CONSIDERANDO o disposto na cláusula décima do Convênio ICMS 110/07, de 28 de 
 
 CONSIDERANDO as solicitações das Secretarias de Fazenda dos Estados do Mato Grosso e do Rio de Janeiro recebidas por meio de mensagens eletrônicas do dia 15.06.2020, registradas no processo SEI nº 12004.100411/2020-03, fica alterado o Ato COTEPE/PMPF 17/20, de 10 de junho de 2020, nos itens 13 e 19, referentes às unidades federadas supracitadas:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>13</p></td><td><p>MT</p></td><td><p>3,7978</p></td><td><p>6,5168</p></td><td><p>3,7245</p></td><td><p>3,2256</p></td><td><p>7,3463</p></td><td><p>7,3463</p></td><td><p>4,5863</p></td><td><p>2,3985</p></td><td><p>2,8990</p></td><td><p>2,4700</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>19</p></td><td><p>RJ</p></td><td><p>**4,3120</p></td><td><p>*5,1378</p></td><td><p>**3,2480</p></td><td><p>**3,1860</p></td><td><p>-</p></td><td><p>5,0069</p></td><td><p>2,4456</p></td><td><p>**3,4650</p></td><td><p>**2,9730</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  |  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| 13 | MT | 3,7978 | 6,5168 | 3,7245 | 3,2256 | 7,3463 | 7,3463 | 4,5863 | 2,3985 | 2,8990 | 2,4700 | - | - |
+| 19 | RJ | \*\*4,3120 | \*5,1378 | \*\*3,2480 | \*\*3,1860 | - | 5,0069 | 2,4456 | \*\*3,4650 | \*\*2,9730 | - | - | - |
 
 Notas Explicativas:
 

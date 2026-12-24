@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>NO_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CODIGO_EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL_PROGRAMATICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PEJUCARA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE PEJUCARA</p></td>      <td rowspan="1" colspan="1"><p>36000411522202100</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>20230002</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030150192E890043</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CODIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | PEJUCARA | FUNDO MUNICIPAL DE SAUDE DE PEJUCARA | 36000411522202100 | 100.000,00 | 20230002 | 100.000,00 | 1030150192E890043 |

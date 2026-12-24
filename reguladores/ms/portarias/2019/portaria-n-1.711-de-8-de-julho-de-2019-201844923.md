@@ -33,7 +33,9 @@ Considerando a manifestação da Secretaria de Saúde do Estado de Minas Gerais 
 
 **Art. 1º** Fica habilitado como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/ Parenteral, o estabelecimento conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>313170</p></td><td><p>MG</p></td><td><p>ITABIRA</p></td><td><p>Hospital Nossa Senhora das Dores</p></td><td><p>2215586</p></td><td><p>MUNICIPAL</p></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td><p>205.815,50</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 313170 | MG | ITABIRA | Hospital Nossa Senhora das Dores | 2215586 | MUNICIPAL | 23.04 - ENTERAL E PARENTERAL | 205.815,50 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual no montante anual de R$ 205.815,50 (duzentos e cinco mil, oitocentos e quinze reais e cinquenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Minas Gerais e Município de Itabira.
 

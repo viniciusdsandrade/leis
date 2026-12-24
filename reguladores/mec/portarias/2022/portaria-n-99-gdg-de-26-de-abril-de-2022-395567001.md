@@ -23,19 +23,34 @@ I - Homologar o Resultado Final do Processo Seletivo Simplificado destinado à C
 
 Curso/Disciplina: Atendimento Educacional Especializado - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220213</p></td>      <td rowspan="1" colspan="1"><p>Glaucio Roberto Bernardo de Cara</p></td>      <td rowspan="1" colspan="1"><p>73,72</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220201</p></td>      <td rowspan="1" colspan="1"><p>Renata Santos Venturini</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 220213 | Glaucio Roberto Bernardo de Cara | 73,72 | 1º |
+| 220201 | Renata Santos Venturini | 73,00 | 2º |
 
 Curso/Disciplina: Elétrica - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220223</p></td>      <td rowspan="1" colspan="1"><p>Luan Georgy Oliveira Queiroz</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220226</p></td>      <td rowspan="1" colspan="1"><p>Filiphe Oliveira Louback</p></td>      <td rowspan="1" colspan="1"><p>70,68</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220225</p></td>      <td rowspan="1" colspan="1"><p>Elisama Rocha de Carvalho Durães</p></td>      <td rowspan="1" colspan="1"><p>68,44</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220232</p></td>      <td rowspan="1" colspan="1"><p>Ailson Oliveira Martins</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220218</p></td>      <td rowspan="1" colspan="1"><p>Paula Stael Silva Barbosa</p></td>      <td rowspan="1" colspan="1"><p>65,28</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 220223 | Luan Georgy Oliveira Queiroz | 72,00 | 1º |
+| 220226 | Filiphe Oliveira Louback | 70,68 | 2º |
+| 220225 | Elisama Rocha de Carvalho Durães | 68,44 | 3º |
+| 220232 | Ailson Oliveira Martins | 67,00 | 4º |
+| 220218 | Paula Stael Silva Barbosa | 65,28 | 5º |
 
 Curso/Disciplina: Mecânica - 40 horas (CR)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220204</p></td>      <td rowspan="1" colspan="1"><p>Lucas Mirandola Coelho</p></td>      <td rowspan="1" colspan="1"><p>51,78</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220227</p></td>      <td rowspan="1" colspan="1"><p>William Souza Garcia</p></td>      <td rowspan="1" colspan="1"><p>46,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220206</p></td>      <td rowspan="1" colspan="1"><p>Caio Vinícius de Carvalho Bezerra</p></td>      <td rowspan="1" colspan="1"><p>40,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 220204 | Lucas Mirandola Coelho | 51,78 | 1º |
+| 220227 | William Souza Garcia | 46,20 | 2º |
+| 220206 | Caio Vinícius de Carvalho Bezerra | 40,40 | 3º |
 
 Curso/Disciplina: Letras - Português/Espanhol - 40 horas (CR)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220215</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Barboza de Vargas Schuster</p></td>      <td rowspan="1" colspan="1"><p>58,28</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 220215 | Ana Paula Barboza de Vargas Schuster | 58,28 | 1º |
 
 II - Publique-se.
 

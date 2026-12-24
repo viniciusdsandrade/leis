@@ -21,7 +21,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Rio de Janeiro a realizar os procedimentos para alienação onerosa do bem a seguir discriminado, mediante venda direta ao Município de Saquarema/RJ, nos termos do artigo 17, inciso I, alínea "e", da Lei nº 8.666, de 21 de junho de 1993, observando-se, no que couber, o disposto na Lei nº 9.636, de 15 de maio de 1998, na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Saquarema</p></td>      <td rowspan="1" colspan="1"><p>Rua Roberto Silveira, s/nº - Centro</p></td>      <td rowspan="1" colspan="1"><p>54.871</p></td>      <td rowspan="1" colspan="1"><p>Ofício Único de Saquarema</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>394.286,701 m²</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | RJ | Saquarema | Rua Roberto Silveira, s/nº - Centro | 54.871 | Ofício Único de Saquarema | Terreno | 394.286,701 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

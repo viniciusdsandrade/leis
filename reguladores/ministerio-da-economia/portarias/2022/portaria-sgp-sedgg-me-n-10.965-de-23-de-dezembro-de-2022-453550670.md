@@ -31,4 +31,12 @@ EDUARDO BERGAMASCHI FEIZOLA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 317/2013/CGNOR/DENOP/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Téncica nº 46/2010/COGES/DENOP/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orientação Consultiva n° 018/1997/DENOR/SRH/MARE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orientação Normativa nº 76/1991/DRH/SAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orientação Normativa nº 85/1991/DRH/SAF</p></td>     </tr>    </tbody>   </table>
+Nota Técnica nº 317/2013/CGNOR/DENOP/SEGEP/MP
+
+Nota Téncica nº 46/2010/COGES/DENOP/SRH/MP
+
+Orientação Consultiva n° 018/1997/DENOR/SRH/MARE
+
+Orientação Normativa nº 76/1991/DRH/SAF
+
+Orientação Normativa nº 85/1991/DRH/SAF

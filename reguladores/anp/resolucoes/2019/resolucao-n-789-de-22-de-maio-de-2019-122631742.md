@@ -27,7 +27,12 @@ A DIRETORIA DA AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS -
 
 Tabela IV - Especificações de óleos combustíveis marítimos
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>TIPO</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td><p>OCM120</p></td><td><p>OCM180</p></td><td><p>OCM380</p></td><td><p>ABNT NBR</p></td><td><p>ASTM/IP/ISO</p></td></tr><tr><td><p>..............................</p></td><td><p>...............</p></td><td><p>............</p></td><td><p>............</p></td><td><p>............</p></td><td><p>................</p></td><td><p>......................</p></td></tr><tr><td><p>Enxofre Total, máx. (2)</p></td><td><p>% massa</p></td><td><p>0,50 (9)</p></td><td><p>14533</p></td><td><p>ASTM D2622</p><p>ASTM D4294</p><p>ISO 8754</p><p>ISO 14596</p></td></tr><tr><td><p>..............................</p></td><td><p>...............</p></td><td><p>............</p></td><td><p>............</p></td><td><p>............</p></td><td><p>................</p></td><td><p>......................</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | TIPO | MÉTODO |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | OCM120 | OCM180 | OCM380 | ABNT NBR | ASTM/IP/ISO |
+| .............................. | ............... | ............ | ............ | ............ | ................ | ...................... |
+| Enxofre Total, máx. (2) | % massa | 0,50 (9) | 14533 | ASTM D2622<br>ASTM D4294<br>ISO 8754<br>ISO 14596 |  |  |
+| .............................. | ............... | ............ | ............ | ............ | ................ | ...................... |
 
 ......................
 

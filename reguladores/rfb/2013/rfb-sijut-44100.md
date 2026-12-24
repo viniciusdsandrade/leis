@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44100/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44100/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44100"
-sha256_texto: "5fad5bf05c85ea53aecdc15f42323012e9b28f0c9445306dfbd8b65e1a3b59b9"
+sha256_texto: "e7346abb4148a4fde655d34693263436e53740267f8ff5b84fee9f1c150a3ccb"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/SPO nº 410, de 22 de julho de 2013
@@ -27,7 +27,8 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃO PAULO, no us
 
 **Art. 2º** Adicionar à listagem constante do anexo, os bens correspondentes às seguintes classificações fiscais:
 
-<table>   <tr>    <td>    <p>5207.25.10 </p>    </td>    <td>    <p>6505.0012 </p>    </td>    <td>    <p>6505.0031 </p>    </td>    <td>    <p>6505.0032 </p>    </td>   </tr>  </table>
+| 5207.25.10 | 6505.0012 | 6505.0031 | 6505.0032 |
+| --- | --- | --- | --- |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

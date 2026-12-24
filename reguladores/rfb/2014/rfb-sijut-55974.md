@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55974/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55974/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55974"
-sha256_texto: "03949088be40681231fbf1d9485fc94f9a5e6309b36f3fb19ded4a7c9a4496a0"
+sha256_texto: "91b4a1878f6eba506a23870921416f9840ab8320ace14b503efbbda44ae43fc6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 171, de 8 de setembro de 2014
@@ -25,7 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU, no uso das atribuiç�
 
 **Art. 1º** Autorizar o fornecimento de 31.366 selos de controle tipo Vinho, cor amarela, para selagem pelo fornecedor estrangeiro (Viana Hermanos, S.R.L., República Argentina) no exterior, à empresa TRÊS MARCOS COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO DE ALIMENTOS LTDA, CNPJ nº 04.047.969/0001-79, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09106/0003, na categoria de Importador, conforme discriminado abaixo:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Produto  				(em garrafas de vidro) Características físicas</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Quant</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750ml, Vol 14,7%, Vinho Tinto</p>  			</td>  			<td>  				<p>Blend  				Lauri Viana 2011</p>  			</td>  			<td>  				<p>2520</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750ml, Vol 14,7%, Vinho Tinto</p>  			</td>  			<td>  				<p>Blend  				Lauri Viana 2011</p>  			</td>  			<td>  				<p>2100</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750ml, Vol 15,1%, Vinho Tinto</p>  			</td>  			<td>  				<p>Gran  				Reserva Varietal Malbec 2011</p>  			</td>  			<td>  				<p>4860</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml, Vol 14,7%, Vinho Tinto</p>  			</td>  			<td>  				<p>Hedoné  				Gran Reserva Varietal Syrah 2011</p>  			</td>  			<td>  				<p>4860</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750ml, Vol 13,8%, Vinho Branco</p>  			</td>  			<td>  				<p>Hedoné  				Gran Reserva Chardonnay 2013</p>  			</td>  			<td>  				<p>1746</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml, Vol 14,9%, Vinho Tinto</p>  			</td>  			<td>  				<p>Hedoné  				Reserva Cabernet Sauvignon 2011</p>  			</td>  			<td>  				<p>7080</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750ml, Vol 14,6%, Vinho Tinto</p>  			</td>  			<td>  				<p>Hedoné  				Gran Reserva Malbec 2011</p>  			</td>  			<td>  				<p>7080</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml, Vol 12,3%, Vinho Espumante</p>  			</td>  			<td>  				<p>Lauri  				Viana Extra Brut 2012</p>  			</td>  			<td>  				<p>1120</p>  			</td>  		</tr>  	</table>
+| Produto (em garrafas de vidro) Características físicas | Marca Comercial | Quant |
+| --- | --- | --- |
+| Garrafas de 750ml, Vol 14,7%, Vinho Tinto | Blend Lauri Viana 2011 | 2520 |
+| Garrafas de 750ml, Vol 14,7%, Vinho Tinto | Blend Lauri Viana 2011 | 2100 |
+| Garrafas de 750ml, Vol 15,1%, Vinho Tinto | Gran Reserva Varietal Malbec 2011 | 4860 |
+| Garrafas de 750 ml, Vol 14,7%, Vinho Tinto | Hedoné Gran Reserva Varietal Syrah 2011 | 4860 |
+| Garrafas de 750ml, Vol 13,8%, Vinho Branco | Hedoné Gran Reserva Chardonnay 2013 | 1746 |
+| Garrafas de 750 ml, Vol 14,9%, Vinho Tinto | Hedoné Reserva Cabernet Sauvignon 2011 | 7080 |
+| Garrafas de 750ml, Vol 14,6%, Vinho Tinto | Hedoné Gran Reserva Malbec 2011 | 7080 |
+| Garrafas de 750 ml, Vol 12,3%, Vinho Espumante | Lauri Viana Extra Brut 2012 | 1120 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

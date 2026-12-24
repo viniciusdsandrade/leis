@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68103/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68103/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68103"
-sha256_texto: "7cc3436251515fe2a333279ac23373beb97c78f723696d50ed812b4d373f14e9"
+sha256_texto: "b14ce5b3884a5372c080f91a3c506d255406b369f576dc705aa088186402604c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 51, de 23 de setembro de 2015
@@ -27,7 +27,14 @@ I - INSCRITA NO REGISTRO ESPECIAL, sob nº 10111/89, como ENGARRAFADOR, o estabe
 
 II - Este Ato Declaratório Executivo autoriza o estabelecimento acima descrito a engarrafar os seguintes produtos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Classificação  			Fiscal – NCM</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			PRATA</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>3  			FORTUNA</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			PRATA</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>3  			FORTUNA</p>  		</td>  		<td>  			<p>160  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			PRATA</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>3  			FORTUNA</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>3  			FORTUNA</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>3  			FORTUNA</p>  		</td>  		<td>  			<p>160  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>3  			FORTUNA</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Classificação Fiscal – NCM | Marca Comercial | Capacidade |
+| --- | --- | --- | --- |
+| CACHAÇA PRATA | 2208.40.00 | 3 FORTUNA | 700 ml |
+| CACHAÇA PRATA | 2208.40.00 | 3 FORTUNA | 160 ml |
+| CACHAÇA PRATA | 2208.40.00 | 3 FORTUNA | 50 ml |
+| CACHAÇA | 2208.40.00 | 3 FORTUNA | 700 ml |
+| CACHAÇA | 2208.40.00 | 3 FORTUNA | 160 ml |
+| CACHAÇA | 2208.40.00 | 3 FORTUNA | 50 ml |
 
 III - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do registro.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48490/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48490/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48490"
-sha256_texto: "0dde23e5737eea585bce4796839f602836b6760d0ef9c50bc5aa3c22836ea3e2"
+sha256_texto: "9d361ed269caf7f42954b38ea56f474db0700fdb0539252b2a742654e0fd6ab9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 18, de 9 de dezembro de 2013
@@ -25,11 +25,29 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. INCLUIR no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>Alex Caldeirão Carvalho </p>    </td>    <td>    <p>918.639.370-72 </p>    </td>    <td>    <p>11050.721834/2013-14 </p>    </td>   </tr>   <tr>    <td>    <p>Camila Lucchesi da Cunha    Guimarães </p>    </td>    <td>    <p>008.488.000-79 </p>    </td>    <td>    <p>11050.721945/2013-12 </p>    </td>   </tr>   <tr>    <td>    <p>Eduardo Pereira Barbosa </p>    </td>    <td>    <p>633.780.780-49 </p>    </td>    <td>    <p>11050.721891/2013-95 </p>    </td>   </tr>   <tr>    <td>    <p>Josinar da Silva Gomes </p>    </td>    <td>    <p>004.279.150-23 </p>    </td>    <td>    <p>11050.721938/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>Mário Augusto Borges Lima </p>    </td>    <td>    <p>361.408.050-15 </p>    </td>    <td>    <p>11050.721896/2013-18 </p>    </td>   </tr>   <tr>    <td>    <p>Tiago de Souza Corpes </p>    </td>    <td>    <p>007.128.210-66 </p>    </td>    <td>    <p>11050.721935/2013-87 </p>    </td>   </tr>   <tr>    <td>    <p>Thiago Malta Assumpção </p>    </td>    <td>    <p>013.760.920-50 </p>    </td>    <td>    <p>11050.721854/2013-87 </p>    </td>   </tr>   <tr>    <td>    <p>Vinícius da Silva Wieth </p>    </td>    <td>    <p>005.077.300-38    </p>    </td>    <td>    <p>11050.721981/2013-86 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Alex Caldeirão Carvalho | 918.639.370-72 | 11050.721834/2013-14 |
+| Camila Lucchesi da Cunha Guimarães | 008.488.000-79 | 11050.721945/2013-12 |
+| Eduardo Pereira Barbosa | 633.780.780-49 | 11050.721891/2013-95 |
+| Josinar da Silva Gomes | 004.279.150-23 | 11050.721938/2013-11 |
+| Mário Augusto Borges Lima | 361.408.050-15 | 11050.721896/2013-18 |
+| Tiago de Souza Corpes | 007.128.210-66 | 11050.721935/2013-87 |
+| Thiago Malta Assumpção | 013.760.920-50 | 11050.721854/2013-87 |
+| Vinícius da Silva Wieth | 005.077.300-38 | 11050.721981/2013-86 |
 
 2\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>10A.01.285 </p>    </td>    <td>    <p>Alex Caldeirão Carvalho </p>    </td>    <td>    <p>918.639.370-72 </p>    </td>   </tr>   <tr>    <td>    <p>10A.03.390 </p>    </td>    <td>    <p>Camila Lucchesi da Cunha    Guimarães</p>    </td>    <td>    <p>008.488.000-79 </p>    </td>   </tr>   <tr>    <td>    <p>10A.01.771 </p>    </td>    <td>    <p>Eduardo Pereira Barbosa </p>    </td>    <td>    <p>633.780.780-49 </p>    </td>   </tr>   <tr>    <td>    <p>10A.03.450 </p>    </td>    <td>    <p>Josinar da Silva Gomes </p>    </td>    <td>    <p>004.279.150-23 </p>    </td>   </tr>   <tr>    <td>    <p>10A.01.284 </p>    </td>    <td>    <p>Mário Augusto Borges Lima </p>    </td>    <td>    <p>361.408.050-15 </p>    </td>   </tr>   <tr>    <td>    <p>10A.03.110 </p>    </td>    <td>    <p>Tiago de Souza Corpes </p>    </td>    <td>    <p>007.128.210-66 </p>    </td>   </tr>   <tr>    <td>    <p>10A.03.841 </p>    </td>    <td>    <p>Thiago Malta Assumpção </p>    </td>    <td>    <p>013.760.920-50 </p>    </td>   </tr>   <tr>    <td>    <p>10A.03.831 </p>    </td>    <td>    <p>Vinícius da Silva Wieth </p>    </td>    <td>    <p>005.077.300-38 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.01.285 | Alex Caldeirão Carvalho | 918.639.370-72 |
+| 10A.03.390 | Camila Lucchesi da Cunha Guimarães | 008.488.000-79 |
+| 10A.01.771 | Eduardo Pereira Barbosa | 633.780.780-49 |
+| 10A.03.450 | Josinar da Silva Gomes | 004.279.150-23 |
+| 10A.01.284 | Mário Augusto Borges Lima | 361.408.050-15 |
+| 10A.03.110 | Tiago de Souza Corpes | 007.128.210-66 |
+| 10A.03.841 | Thiago Malta Assumpção | 013.760.920-50 |
+| 10A.03.831 | Vinícius da Silva Wieth | 005.077.300-38 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

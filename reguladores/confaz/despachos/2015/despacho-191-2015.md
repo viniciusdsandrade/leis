@@ -29,19 +29,28 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SCE SISTEMAS COMPUTACIONAIS E ENGENHARIA LTDA EPP</p> </td> <td> <p>29.262.102/0001-67</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1912015, nome: AUTOMAGAZINE PDV PAF, versão: 4.4, código MD-5:</p> <p>4395D07A0B4C3052650507F4C3C28889 *SCEPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SCE SISTEMAS COMPUTACIONAIS E ENGENHARIA LTDA EPP | 29.262.102/0001-67 | Laudo de Análise Funcional PAF-ECF número: POL1912015, nome: AUTOMAGAZINE PDV PAF, versão: 4.4, código MD-5:<br>4395D07A0B4C3052650507F4C3C28889 \*SCEPDV |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ADM INFORMÁTICA LTDA</p> </td> <td> <p>72.195.316/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO1942015, nome: ADMECF, versão: 4.0, código MD-5: A02A20606E7F5E7 ABDD17BFFD0876267</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ADM INFORMÁTICA LTDA | 72.195.316/0001-97 | Laudo de Análise Funcional PAF-ECF número: UNO1942015, nome: ADMECF, versão: 4.0, código MD-5: A02A20606E7F5E7 ABDD17BFFD0876267 |
 
 3\. Universidade Potiguar - UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MOURITZ ADRIADNO LIMA ME</p> </td> <td> <p>40.790.883/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1542015, nome: Orion PAF, versão: 2015.1, código MD-5: PrjOrionPAF.exe</p> <p>*f9f255d211c89127b095e26c15373fde</p> </td> </tr><tr><td> <p>MTI SOLUÇÕES LTDA</p> </td> <td> <p>10.503.706/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1532015, nome: MTI_PDV, versão: 4.2.5, código MD-5: 5cbb2346abbc21b9f8894bae4d66f9ec</p> <p>*MTI_PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MOURITZ ADRIADNO LIMA ME | 40.790.883/0001-03 | Laudo de Análise Funcional PAF-ECF número: UNP1542015, nome: Orion PAF, versão: 2015.1, código MD-5: PrjOrionPAF.exe<br>\*f9f255d211c89127b095e26c15373fde |
+| MTI SOLUÇÕES LTDA | 10.503.706/0001-20 | Laudo de Análise Funcional PAF-ECF número: UNP1532015, nome: MTI\_PDV, versão: 4.2.5, código MD-5: 5cbb2346abbc21b9f8894bae4d66f9ec<br>\*MTI\_PDV |
 
 4\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DACMOBILE SISTEMAS LTDA - ME</p> </td> <td> <p>17.235.845/00001-69</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0132015, nome: MOBECF, versão: 2.0.0, código MD-5: 5B895A5E2ACCE6F08C489D5B0111E2B0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DACMOBILE SISTEMAS LTDA - ME | 17.235.845/00001-69 | Laudo de Análise Funcional PAF-ECF número: INA0132015, nome: MOBECF, versão: 2.0.0, código MD-5: 5B895A5E2ACCE6F08C489D5B0111E2B0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

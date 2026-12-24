@@ -27,14 +27,20 @@ baixado_em: 2026-11-28
 
 **1. Instituto Filadélfiade Londrina – IFL**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Jose Marcos Nabhan      </strong></p><p></p>            </td>   <td>    <p>     <strong>      00.157.585/0001-58      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de PAF-ECF número IFL0032012, nome: STORE  AGE , versão: 3.2, código MD-5:      </strong>              <strong>      fd91066aea49de7d56332b5df837d9ad      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Jose Marcos Nabhan** | **00.157.585/0001-58** | **Laudo de Análise Funcional de PAF-ECF número IFL0032012, nome: STORE AGE , versão: 3.2, código MD-5: fd91066aea49de7d56332b5df837d9ad** |
 
 **2. PontíficiaUniversidade Católica do Rio Grande do Sul - PUCRS**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Agro-Comercial Afubra Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      74.072.513/0001-44      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional  de PAF-ECF número: PRS0032012, nome: WEBMAIS, versão: 20, código MD-5:  e7c09bef86c6a28a30be6591b713f92d      </strong></p><p></p>             <p>                 </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Agro-Comercial Afubra Ltda** | **74.072.513/0001-44** | **Laudo de Análise Funcional de PAF-ECF número: PRS0032012, nome: WEBMAIS, versão: 20, código MD-5: e7c09bef86c6a28a30be6591b713f92d** |
 
 3\. **Escola Politécnica de Minas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           MDC 13 Desenvolvimento de Software  e Processamento de Dados LTDA      </p><p></p>            </td>   <td>    <p>           06.353.488/0001-17      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0172012, nome:                MDC POS                , versão: 5.10, código MD-5:      </p><p></p>             <p>           7CB8550573D8187D9AB7F2095E9ADE9A  * MDCPOS5      </p><p></p>            </td>  </tr><tr><td>    <p>           Optidados Softwares Ópticos  LTDA-ME      </p><p></p>            </td>   <td>    <p>           09.492.015/0001-99      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0282012, nome: Focus 10, versão: 10.0.19,  código MD-5:      </p><p></p>             <p>           C1FD195660308EF1BBB90F793E955BF2*foe32      </p><p></p>            </td>  </tr></table>
+| MDC 13 Desenvolvimento de Software e Processamento de Dados LTDA | 06.353.488/0001-17 | Laudo de Análise Funcional de PAF-ECF número POL0172012, nome: MDC POS , versão: 5.10, código MD-5:<br>7CB8550573D8187D9AB7F2095E9ADE9A \* MDCPOS5 |
+| --- | --- | --- |
+| Optidados Softwares Ópticos LTDA-ME | 09.492.015/0001-99 | Laudo de Análise Funcional de PAF-ECF número POL0282012, nome: Focus 10, versão: 10.0.19, código MD-5:<br>C1FD195660308EF1BBB90F793E955BF2\*foe32 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

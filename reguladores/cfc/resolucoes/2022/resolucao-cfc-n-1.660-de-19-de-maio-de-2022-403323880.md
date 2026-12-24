@@ -49,15 +49,55 @@ São aquelas concedidas aos profissionais com vínculo empregatício com o CFC, 
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>FUNÇÕES GRATIFICADAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>GRATIFICAÇÃO PELO EXERCÍCIO DA FUNÇÃO</p><p>(em Reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor Executivo (empregado)</p></td>      <td rowspan="1" colspan="1"><p>11.918,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador-Chefe</p></td>      <td rowspan="1" colspan="1"><p>8.918,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>7.272,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador - Nível 1</p></td>      <td rowspan="1" colspan="1"><p>6.759,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador - Nível 2</p></td>      <td rowspan="1" colspan="1"><p>5.959,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador - Nível 3</p></td>      <td rowspan="1" colspan="1"><p>5.159,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente - Nível 1</p></td>      <td rowspan="1" colspan="1"><p>4.260,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente - Nível 2</p></td>      <td rowspan="1" colspan="1"><p>3.760,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente - Nível 3</p></td>      <td rowspan="1" colspan="1"><p>3.260,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador-Chefe Adjunto</p></td>      <td rowspan="1" colspan="1"><p>7.272,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor - Nível 1</p></td>      <td rowspan="1" colspan="1"><p>2.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor - Nível 2</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor - Nível 3</p></td>      <td rowspan="1" colspan="1"><p>2.200,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>FUNÇÕES GRATIFICADAS</strong></td></tr>
+<tr><td>NOME DO CARGO</td><td>GRATIFICAÇÃO PELO EXERCÍCIO DA FUNÇÃO<br>(em Reais)</td></tr>
+<tr><td>Diretor Executivo (empregado)</td><td>11.918,00</td></tr>
+<tr><td>Procurador-Chefe</td><td>8.918,00</td></tr>
+<tr><td>Chefe de Gabinete</td><td>7.272,40</td></tr>
+<tr><td>Coordenador - Nível 1</td><td>6.759,00</td></tr>
+<tr><td>Coordenador - Nível 2</td><td>5.959,00</td></tr>
+<tr><td>Coordenador - Nível 3</td><td>5.159,00</td></tr>
+<tr><td>Gerente - Nível 1</td><td>4.260,00</td></tr>
+<tr><td>Gerente - Nível 2</td><td>3.760,00</td></tr>
+<tr><td>Gerente - Nível 3</td><td>3.260,00</td></tr>
+<tr><td>Procurador-Chefe Adjunto</td><td>7.272,40</td></tr>
+<tr><td>Supervisor - Nível 1</td><td>2.800,00</td></tr>
+<tr><td>Supervisor - Nível 2</td><td>2.500,00</td></tr>
+<tr><td>Supervisor - Nível 3</td><td>2.200,00</td></tr>
+</table>
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CARGO COMISSIONADO - Assessoramento à Presidência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>REMUNERAÇÃO</p><p>(em Reais)</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor Executivo</p></td>      <td rowspan="1" colspan="1"><p>19.862,00</p></td>      <td rowspan="1" colspan="1"><p>Não se aplica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor da Presidência - Nível 1</p></td>      <td rowspan="1" colspan="1"><p>11.918,00</p></td>      <td rowspan="1" colspan="1"><p>Salário do emprego efetivo acrescido de 60% do valor da remuneração do cargo comissionado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor da Presidência - Nível 2</p></td>      <td rowspan="1" colspan="1"><p>6.759,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor da Presidência - Nível 3</p></td>      <td rowspan="1" colspan="1"><p>4.260,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CARGO COMISSIONADO - Assessoramento à Procuradoria Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Jurídico</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>Não se aplica</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CARGO COMISSIONADO - Assessoramento à Presidência</td></tr>
+<tr><td>NOME DO CARGO</td><td>REMUNERAÇÃO<br>(em Reais)</td><td>OPÇÃO</td></tr>
+<tr><td>Diretor Executivo</td><td>19.862,00</td><td>Não se aplica</td></tr>
+<tr><td>Assessor da Presidência - Nível 1</td><td>11.918,00</td><td>Salário do emprego efetivo acrescido de 60% do valor da remuneração do cargo comissionado</td></tr>
+<tr><td>Assessor da Presidência - Nível 2</td><td>6.759,00</td><td></td></tr>
+<tr><td>Assessor da Presidência - Nível 3</td><td>4.260,00</td><td></td></tr>
+<tr><td colspan="3">CARGO COMISSIONADO - Assessoramento à Procuradoria Jurídica</td></tr>
+<tr><td>Assessor Jurídico</td><td>R$ 10.000,00</td><td>Não se aplica</td></tr>
+</table>
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GRATIFICAÇÕES TÉCNICAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DESENVOLVIDA</p></td>      <td rowspan="1" colspan="1"><p>GRATIFICAÇÃO PELO EXERCÍCIO DA ATIVIDADE (em Reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pregoeiro</p></td>      <td rowspan="1" colspan="1"><p>1.510,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor de Contrato - serviço continuado</p></td>      <td rowspan="1" colspan="1"><p>455,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor de Contrato - serviço continuado com cessão de mão-de-obra exclusiva</p></td>      <td rowspan="1" colspan="1"><p>680,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor de Contrato - Obra e reforma de grande vulto (contrato com valor acima de R$ 650.000,00).</p></td>      <td rowspan="1" colspan="1"><p>910,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio especial à Diretoria Executiva - Nível 1</p></td>      <td rowspan="1" colspan="1"><p>3.760,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio especial à Diretoria Executiva - Nível 2</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio especial à Diretoria Executiva - Nível 3</p></td>      <td rowspan="1" colspan="1"><p>1.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditor de Controle Interno</p></td>      <td rowspan="1" colspan="1"><p>1.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação de Representação Judicial (GRJ)</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GRATIFICAÇÕES TÉCNICAS</td></tr>
+<tr><td>ATIVIDADE DESENVOLVIDA</td><td>GRATIFICAÇÃO PELO EXERCÍCIO DA ATIVIDADE (em Reais)</td></tr>
+<tr><td>Pregoeiro</td><td>1.510,00</td></tr>
+<tr><td>Gestor de Contrato - serviço continuado</td><td>455,00</td></tr>
+<tr><td>Gestor de Contrato - serviço continuado com cessão de mão-de-obra exclusiva</td><td>680,00</td></tr>
+<tr><td>Gestor de Contrato - Obra e reforma de grande vulto (contrato com valor acima de R$ 650.000,00).</td><td>910,00</td></tr>
+<tr><td>Apoio especial à Diretoria Executiva - Nível 1</td><td>3.760,00</td></tr>
+<tr><td>Apoio especial à Diretoria Executiva - Nível 2</td><td>2.500,00</td></tr>
+<tr><td>Apoio especial à Diretoria Executiva - Nível 3</td><td>1.250,00</td></tr>
+<tr><td>Auditor de Controle Interno</td><td>1.250,00</td></tr>
+<tr><td>Gratificação de Representação Judicial (GRJ)</td><td>1.000,00</td></tr>
+</table>
 
 A gratificação técnica denominada Gratificação de Representação Judicial (GRJ) será exclusivamente concedida aos integrantes da carreira de Procurador Jurídico que exerçam atividade de representação judicial do CFC, sendo vedada a sua cumulação com outras gratificações.
 

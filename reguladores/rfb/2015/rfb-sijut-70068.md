@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70068/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70068/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70068"
-sha256_texto: "8f816fd0bb5b04897a6b442bcc2cf0dd650fdf69214158f0568c0dd79fed6240"
+sha256_texto: "f2c075a718e3751ed59105ac4bcb13a061dcf16e32350512a488526cca9ab446"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 23, de 2 de dezembro de 2015
@@ -41,4 +41,5 @@ Anexo Único do Ato Declaratório Executivo DRF/CPS nº 14, de 12 de agosto de 2
 
 Relação das pessoas excluídas do Parcelamento Especial (Paex 130).
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>03.722.625/0001-55</p>  			</td>  			<td>  				<p>64.778.244/0001-82</p>  			</td>  		</tr>  	</table>
+| 03.722.625/0001-55 | 64.778.244/0001-82 |
+| --- | --- |

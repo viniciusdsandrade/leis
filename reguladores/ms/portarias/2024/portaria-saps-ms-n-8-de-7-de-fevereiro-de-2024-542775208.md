@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.069310/2014-83</p></td>      <td rowspan="1" colspan="1"><p>XXX.500.771-XX</p></td>      <td rowspan="1" colspan="1"><p>LEANDRO LOPEZ BENITEZ</p></td>      <td rowspan="1" colspan="1"><p>3506859</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>COTIA</p></td>      <td rowspan="1" colspan="1"><p>03/01/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.069310/2014-83 | XXX.500.771-XX | LEANDRO LOPEZ BENITEZ | 3506859 | SP | COTIA | 03/01/2024 |

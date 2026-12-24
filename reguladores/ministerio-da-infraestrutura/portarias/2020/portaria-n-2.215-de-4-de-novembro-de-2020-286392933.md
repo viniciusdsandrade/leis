@@ -35,7 +35,9 @@ MARCELLO DA COSTA VIEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: DISTRITO FEDERAL</p><p>Processo nº 50000.050680/2019-17</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: DISTRITO FEDERAL
+
+Processo nº 50000.050680/2019-17
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2020
 
@@ -43,40 +45,101 @@ Relação de Empreendimentos
 
 A - Programa de Restauração de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VC-361</p></td>      <td rowspan="1" colspan="1"><p>Acesso na VC-361 e marginal DF-480</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>DETALHAMENTO DO TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>VC-361</td><td>Acesso na VC-361 e marginal DF-480</td><td>-</td></tr>
+<tr><td colspan="3">TOTAL A</td></tr>
+</table>
 
 B - Programa de Pavimentação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td>      <td rowspan="1" colspan="2"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-285</p></td>      <td rowspan="1" colspan="1"><p>DF-285 até a interseção com a DF-100</p></td>      <td rowspan="1" colspan="2"><p>379,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-001</p></td>      <td rowspan="1" colspan="1"><p>Entr. DF-430 ao Entr. DF-170</p></td>      <td rowspan="1" colspan="2"><p>929.035,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL B</p></td>      <td rowspan="1" colspan="1"><p>929.415,66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>DETALHAMENTO DO TRECHO</td><td colspan="2">CUSTO (R$)</td></tr>
+<tr><td>DF-285</td><td>DF-285 até a interseção com a DF-100</td><td colspan="2">379,67</td></tr>
+<tr><td>DF-001</td><td>Entr. DF-430 ao Entr. DF-170</td><td colspan="2">929.035,99</td></tr>
+<tr><td colspan="3">TOTAL B</td><td>929.415,66</td></tr>
+</table>
 
 C - Programa de Recuperação de Obras de Arte Especiais - Passarelas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td>      <td rowspan="1" colspan="2"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-001</p></td>      <td rowspan="1" colspan="1"><p>Passarelas de responsabilidade do DER-DF</p></td>      <td rowspan="1" colspan="2"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL C</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>DETALHAMENTO DO TRECHO</td><td colspan="2">CUSTO (R$)</td></tr>
+<tr><td>DF-001</td><td>Passarelas de responsabilidade do DER-DF</td><td colspan="2">250.000,00</td></tr>
+<tr><td colspan="3">TOTAL C</td><td>250.000,00</td></tr>
+</table>
 
 D - Programa de Aquisição de Equipamentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÂO</p></td>      <td rowspan="1" colspan="2"><p>DETALHAMENTO DOS EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="2"><p>Quantidade</p></td>      <td rowspan="1" colspan="2"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="2"><p>Rolo Compactador Tipo CG11</p></td>      <td rowspan="1" colspan="2"><p>1</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="2"><p>Prancha Carrega - Tudo</p></td>      <td rowspan="1" colspan="2"><p>1</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>TOTAL D</p></td>      <td rowspan="1" colspan="2"><p>2</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DESCRIÇÂO</td><td colspan="2">DETALHAMENTO DOS EQUIPAMENTOS</td><td colspan="2">Quantidade</td><td colspan="2">CUSTO (R$)</td></tr>
+<tr><td>Equipamento</td><td colspan="2">Rolo Compactador Tipo CG11</td><td colspan="2">1</td><td colspan="2">-</td></tr>
+<tr><td>Equipamento</td><td colspan="2">Prancha Carrega - Tudo</td><td colspan="2">1</td><td colspan="2">-</td></tr>
+<tr><td colspan="2"></td><td colspan="2">TOTAL D</td><td colspan="2">2</td><td>-</td></tr>
+</table>
 
 E - Programa de Construção de Pontes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="2"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-079 (EPVP)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>182.953,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL E</p></td>      <td rowspan="1" colspan="1"><p>182.953,46</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>TRECHO</td><td colspan="2">CUSTO (R$)</td></tr>
+<tr><td>DF-079 (EPVP)</td><td></td><td colspan="2">182.953,46</td></tr>
+<tr><td colspan="3">TOTAL E</td><td>182.953,46</td></tr>
+</table>
 
 F - Programa de Manutenção de Equipamentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÂO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manutenção de Equipamentos das Obras do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL F</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÂO | CUSTO (R$) |
+| --- | --- |
+| Manutenção de Equipamentos das Obras do Programa | - |
+| TOTAL F | - |
 
 G - Programa de Elaboração de Projetos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-001 (EPCT) - Pistão Sul</p></td>      <td rowspan="1" colspan="1"><p>Entre a DF-075 (EPNB) e a DF-085 (EPTG)</p></td>      <td rowspan="1" colspan="1"><p>269.963,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-011 (EPIG)</p></td>      <td rowspan="1" colspan="1"><p>Entre a DF-085 (EPTG) e o Eixo Monumental</p></td>      <td rowspan="1" colspan="1"><p>200.316,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL G</p></td>      <td rowspan="1" colspan="1"><p>470.280,25</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>DF-001 (EPCT) - Pistão Sul</td><td>Entre a DF-075 (EPNB) e a DF-085 (EPTG)</td><td>269.963,46</td></tr>
+<tr><td>DF-011 (EPIG)</td><td>Entre a DF-085 (EPTG) e o Eixo Monumental</td><td>200.316,79</td></tr>
+<tr><td colspan="2">TOTAL G</td><td>470.280,25</td></tr>
+</table>
 
 H - Programa de Realização de Estudos e Pesquisas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-285</p></td>      <td rowspan="1" colspan="1"><p>BR-251/DF-285 - km 06 à Divisa com o Estado de Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>49.854,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-001 (EPCT)</p></td>      <td rowspan="1" colspan="1"><p>Entroncamento DF-430 ao Entroncamento DF-170</p></td>      <td rowspan="1" colspan="1"><p>47.588,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL H</p></td>      <td rowspan="1" colspan="1"><p>97.442,63</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>DF-285</td><td>BR-251/DF-285 - km 06 à Divisa com o Estado de Minas Gerais</td><td>49.854,13</td></tr>
+<tr><td>DF-001 (EPCT)</td><td>Entroncamento DF-430 ao Entroncamento DF-170</td><td>47.588,50</td></tr>
+<tr><td colspan="2">TOTAL H</td><td>97.442,63</td></tr>
+</table>
 
 I - Programa de Encabeçamento de Pontes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RODOVIA</p></td>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-079 (EPVP)</p></td>      <td rowspan="1" colspan="1"><p>Entre a DF-075 (EPNB) e a DF-085 (EPTG)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL I</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RODOVIA</td><td>TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>DF-079 (EPVP)</td><td>Entre a DF-075 (EPNB) e a DF-085 (EPTG)</td><td>-</td></tr>
+<tr><td colspan="2">TOTAL I</td><td>-</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA A</p></td>      <td rowspan="1" colspan="4"><p>TRIMESTRE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>929.415,66</p></td>      <td rowspan="1" colspan="1"><p>929.415,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>182.953,46</p></td>      <td rowspan="1" colspan="1"><p>182.953,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>470.280,25</p></td>      <td rowspan="1" colspan="1"><p>470.280,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>97.442,63</p></td>      <td rowspan="1" colspan="1"><p>97.442,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>1.930.092,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>PROGRAMA A</td><td colspan="4">TRIMESTRE</td><td>TOTAL (R$)</td></tr>
+<tr><td>ITEM</td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>A</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td></tr>
+<tr><td>B</td><td>0,00</td><td>0,00</td><td>0,00</td><td>929.415,66</td><td>929.415,66</td></tr>
+<tr><td>C</td><td>0,00</td><td>0,00</td><td>0,00</td><td>250.000,00</td><td>250.000,00</td></tr>
+<tr><td>D</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td></tr>
+<tr><td>E</td><td>0,00</td><td>0,00</td><td>0,00</td><td>182.953,46</td><td>182.953,46</td></tr>
+<tr><td>F</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td></tr>
+<tr><td>G</td><td>0,00</td><td>0,00</td><td>0,00</td><td>470.280,25</td><td>470.280,25</td></tr>
+<tr><td>H</td><td>0,00</td><td>0,00</td><td>0,00</td><td>97.442,63</td><td>97.442,63</td></tr>
+<tr><td>I</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td></tr>
+<tr><td>TOTAL (R$)</td><td>0,00</td><td>0,00</td><td>0,00</td><td>0,00</td><td>1.930.092,00</td></tr>
+</table>

@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "CXLIV- Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 26, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>8716.39.00</p></td><td><p>-- Outros</p></td><td><p>2%</p></td><td><p>35 unidades</p></td><td><p>16/01/2020 a 15/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Semirreboques modulares hidráulicos, com um ou mais módulos de 3 a 8 linhas de eixos, com cada linha de eixo composta por até 8 pneus, com suspensões hidráulicas ligadas por barras de direção, e sistema de ajuste de altura da plataforma em relação ao nível do solo, nos sentidos longitudinal e transversal</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8716.39.00 | -- Outros | 2% | 35 unidades | 16/01/2020 a 15/01/2021 |
+|  | Ex 001 - Semirreboques modulares hidráulicos, com um ou mais módulos de 3 a 8 linhas de eixos, com cada linha de eixo composta por até 8 pneus, com suspensões hidráulicas ligadas por barras de direção, e sistema de ajuste de altura da plataforma em relação ao nível do solo, nos sentidos longitudinal e transversal |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -35,7 +38,10 @@ c) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXLV- Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 26, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>6001.92.00</p></td><td><p>-- De fibras sintéticas ou artificiais</p></td><td><p>2%</p></td><td><p>55.000 toneladas</p></td><td><p>16/01/2020 a 15/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Veludos em tecido de malha por urdidura, que contenham, em peso, 100% de fios de multifilamentos contínuos de poliéster, de peso igual ou superior a 150 g/m², com felpa igual ou superior a 3 mm em ambos os lados</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 6001.92.00 | -- De fibras sintéticas ou artificiais | 2% | 55.000 toneladas | 16/01/2020 a 15/01/2021 |
+|  | Ex 001 - Veludos em tecido de malha por urdidura, que contenham, em peso, 100% de fios de multifilamentos contínuos de poliéster, de peso igual ou superior a 150 g/m², com felpa igual ou superior a 3 mm em ambos os lados |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -51,7 +57,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "XCVI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 26, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3215.19.00</p></td><td><p>-- Outras</p></td><td><p>2%</p></td><td><p>860 toneladas</p></td><td><p>16/01/2020 a 15/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Para estamparia digital têxtil, exceto as reativas</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3215.19.00 | -- Outras | 2% | 860 toneladas | 16/01/2020 a 15/01/2021 |
+|  | Ex 001 - Para estamparia digital têxtil, exceto as reativas |  |  |  |
 
 ................................................
 
@@ -63,7 +72,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "XCVII- Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 26, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3907.40.90</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>35.040 toneladas</p></td><td><p>16/01/2020 a 15/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Policarbonato na forma de pó ou flocos</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3907.40.90 | Outros | 2% | 35.040 toneladas | 16/01/2020 a 15/01/2021 |
+|  | Ex 001 - Policarbonato na forma de pó ou flocos |  |  |  |
 
 ................................................
 

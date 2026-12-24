@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PRODESYS SERVICOS DE INFORMATICA LTDA</p> </td> <td> <p>02.597.933/0001-33</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2072013, nome: ProdesysRMS, versão: 10.2B07, código: MD-5: 8e8c86a672de9786651132bf7271ec19 *prowin32</p> </td> </tr><tr><td> <p>VR SOFTWARE LTDA</p> </td> <td> <p>08.076.873/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2412013, nome: VR pdv, versão: 3.1.0, código: MD-5: 7C2F8A13E71F779A75206A3007DA9F02 *VRPDV.JAR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRODESYS SERVICOS DE INFORMATICA LTDA | 02.597.933/0001-33 | Laudo de Análise Funcional de PAF-ECF número: POL2072013, nome: ProdesysRMS, versão: 10.2B07, código: MD-5: 8e8c86a672de9786651132bf7271ec19 \*prowin32 |
+| VR SOFTWARE LTDA | 08.076.873/0001-90 | Laudo de Análise Funcional de PAF-ECF número: POL2412013, nome: VR pdv, versão: 3.1.0, código: MD-5: 7C2F8A13E71F779A75206A3007DA9F02 \*VRPDV.JAR |
 
 2\. Fundação Universidade Regional de Blumenal - FURB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SISTEMA GERENCIAL DO BRASIL</p> </td> <td> <p>17.089.484/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: URB0262013, nome: SG MASTER, versão: 2013, código: MD-5:</p> <p>6feb7c55d6e9143e508d7fa44b02fc8d</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SISTEMA GERENCIAL DO BRASIL | 17.089.484/0001-90 | Laudo de Análise Funcional de PAF-ECF número: URB0262013, nome: SG MASTER, versão: 2013, código: MD-5:<br>6feb7c55d6e9143e508d7fa44b02fc8d |
 
 3\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>M B MARTINS SISTEMAS ME</p> </td> <td> <p>11.402.643/0001-88</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0302013, nome: NEWPDV, versão: 2.01, código: MD-5:</p> <p>b3f4ecb5090a7fa0608963e08845e239</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| M B MARTINS SISTEMAS ME | 11.402.643/0001-88 | Laudo de Análise Funcional de PAF-ECF número: FSO0302013, nome: NEWPDV, versão: 2.01, código: MD-5:<br>b3f4ecb5090a7fa0608963e08845e239 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

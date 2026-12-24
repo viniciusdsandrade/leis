@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>Nº TAR</p></td></tr><tr><td><p>TRANS ÁGUIA TURISMO LTDA</p></td><td><p>03.932.339/0001-14</p></td><td><p>283</p></td></tr><tr><td><p>BRISA ÔNIBUS S.A</p></td><td><p>05.438.013/0001-60</p></td><td><p>284</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | Nº TAR |
+| --- | --- | --- |
+| TRANS ÁGUIA TURISMO LTDA | 03.932.339/0001-14 | 283 |
+| BRISA ÔNIBUS S.A | 05.438.013/0001-60 | 284 |

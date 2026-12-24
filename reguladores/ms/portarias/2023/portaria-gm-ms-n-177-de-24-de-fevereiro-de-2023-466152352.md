@@ -45,4 +45,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500270</p></td>      <td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>907.918,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500370</p></td>      <td rowspan="1" colspan="1"><p>DOURADOS</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>207.240,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.115.159,23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICIPIO</td><td>GESTÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>MS</td><td>500270</td><td>CAMPO GRANDE</td><td>M</td><td>907.918,73</td></tr>
+<tr><td>MS</td><td>500370</td><td>DOURADOS</td><td>M</td><td>207.240,50</td></tr>
+<tr><td colspan="4">Total</td><td>1.115.159,23</td></tr>
+</table>

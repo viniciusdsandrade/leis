@@ -49,4 +49,7 @@ Delcimar de Oliveira Silva
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Estado</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Município</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Código do IBGE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>METAS DE EXECUÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite financeiro de pagamentos a fornecedores pelo Governo Federal</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Número Mínimo de Beneficiários Fornecedores</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SANTANÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>2928307</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>R$ 400.000,00</p></td>     </tr>    </tbody>   </table>
+| **Estado** | **Município** | **Código do IBGE** | **METAS DE EXECUÇÃO** | **Limite financeiro de pagamentos a fornecedores pelo Governo Federal** |
+| --- | --- | --- | --- | --- |
+|  |  |  | **Número Mínimo de Beneficiários Fornecedores** |  |
+| BA | SANTANÓPOLIS | 2928307 | 34 | R$ 400.000,00 |

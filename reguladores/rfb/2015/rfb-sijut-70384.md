@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70384/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70384/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70384"
-sha256_texto: "0c3d8f6a6e35744fd99e91c79036d18b7866ea5893d91c5df599f99a9a0c1d2e"
+sha256_texto: "d742fbdf91a2fc10ed2a26f67925d081d8fde8d3570e054eee111a6f7295bc9f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 73, de 14 de dezembro de 2015
@@ -27,7 +27,10 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.652.550/0001-46</p>  			</td>  			<td>  				<p>IBICARAI  				COMERCIO DE SUCOS E BEBIDAS LTDA-ME</p>  			</td>  			<td>  				<p>10580.729634/2015-11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.169.392/0001-78</p>  			</td>  			<td>  				<p>SUMAJU  				ASSESSORIA E CONSULTORIA EMPRESARIAL LTDA -ME</p>  			</td>  			<td>  				<p>10469.721366/2015-67</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.652.550/0001-46 | IBICARAI COMERCIO DE SUCOS E BEBIDAS LTDA-ME | 10580.729634/2015-11 |
+| 04.169.392/0001-78 | SUMAJU ASSESSORIA E CONSULTORIA EMPRESARIAL LTDA -ME | 10469.721366/2015-67 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

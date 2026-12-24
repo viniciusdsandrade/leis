@@ -31,11 +31,27 @@ Considerando a análise da execução orçamentária, em que foi verificada a ne
 
 **Art. 1º** Aprovar a abertura de crédito adicional especial ao orçamento do Conselho Federal de Contabilidade para o exercício financeiro de 2019, adicionando em R$ 1.351.919,85 (um milhão, trezentos e cinquenta e um mil, novecentos e dezenove reais e oitenta e cinco centavos), conforme demonstrado:
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3.02.01.048</p></td><td><p>SERVIÇOS DECORRENTES DE CONTRATOS DE TERCERIZAÇÃO</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>1.351.919,85</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.351.919,85 |
+| 6.3.1 | DESPESAS CORRENTES | 1.351.919,85 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.351.919,85 |
+| 6.3.1.3.02 | SERVIÇOS | 1.351.919,85 |
+| 6.3.1.3.02.01 | SERVIÇOS | 1.351.919,85 |
+| 6.3.1.3.02.01.048 | SERVIÇOS DECORRENTES DE CONTRATOS DE TERCERIZAÇÃO | 1.351.919,85 |
+| TOTAL DAS SUPLEMENTAÇÕES | 1.351.919,85 |  |
 
 **Art. 2º** Será utilizada como fonte de recurso a anulação no valor de R$ 1.351.919,85 (um milhão, trezentos e cinquenta e um mil, novecentos e dezenove reais e oitenta e cinco centavos), conforme demonstrado:
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>1.351.919,85</p></td></tr><tr><td><p>6.3.1.3.02.01.007</p><p>6.3.1.3.02.01.021</p><p>6.3.1.3.02.01.022</p><p>6.3.1.3.02.01.038</p></td><td><p>SERVIÇOS DE COPA E COZINHA</p><p>SERVIÇOS DE APOIO ADM. E OPERACIONAL</p><p>DEMAIS SERVIÇOS PROFISSIONAIS</p><p>TELEMARKETING</p></td><td><p>96.484,68</p><p>652.051,24</p><p>236.980,33</p><p>366.403,60</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>1.351.919,85</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.351.919,85 |
+| 6.3.1 | DESPESAS CORRENTES | 1.351.919,85 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.351.919,85 |
+| 6.3.1.3.02 | SERVIÇOS | 1.351.919,85 |
+| 6.3.1.3.02.01 | SERVIÇOS | 1.351.919,85 |
+| 6.3.1.3.02.01.007<br>6.3.1.3.02.01.021<br>6.3.1.3.02.01.022<br>6.3.1.3.02.01.038 | SERVIÇOS DE COPA E COZINHA<br>SERVIÇOS DE APOIO ADM. E OPERACIONAL<br>DEMAIS SERVIÇOS PROFISSIONAIS<br>TELEMARKETING | 96.484,68<br>652.051,24<br>236.980,33<br>366.403,60 |
+| TOTAL DAS ANULAÇÕES | 1.351.919,85 |  |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua assinatura.
 

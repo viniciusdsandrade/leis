@@ -33,4 +33,56 @@ RUI MOREIRA DE OLIVEIRA
 
 ## ANEXO
 
-<table><tr><td><p><em>ÓRGÃO: 14000 - Justiça Eleitoral</em></p></td></tr><tr><td><p>UNIDADE: 14122 - Tribunal Regional Eleitoral de Rondônia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>766.138</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0033 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>766.138</p></td></tr><tr><td><p>09 272</p></td><td><p>0033 0181 0011</p></td><td><p>Aposentadorias e Pensões Civis da União - No Estado de Rondônia</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>766.138</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>766.138</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>766.138</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>766.138</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 14000 - Justiça Eleitoral</p></td></tr><tr><td><p>UNIDADE: 14127 - Tribunal Regional Eleitoral de Roraima</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>1.623.589</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0033 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.623.589</p></td></tr><tr><td><p>09 272</p></td><td><p>0033 0181 0014</p></td><td><p>Aposentadorias e Pensões Civis da União - No Estado de Roraima</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.623.589</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.623.589</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.623.589</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.623.589</p></td></tr><tr><td><p>ÓRGÃO: 14000 - Justiça Eleitoral</p></td></tr><tr><td><p>UNIDADE: 14128 - Tribunal Regional Eleitoral do Amapá</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>600.191</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0033 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>600.191</p></td></tr><tr><td><p>09 272</p></td><td><p>0033 0181 0016</p></td><td><p>Aposentadorias e Pensões Civis da União - No Estado do Amapá</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>600.191</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>600.191</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>600.191</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>600.191</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 14000 - Justiça Eleitoral</p></td></tr><tr><td><p>UNIDADE: 14101 - Tribunal Superior Eleitoral</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>2.989.918</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 122</p></td><td><p>0033 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.989.918</p></td></tr><tr><td><p>02 122</p></td><td><p>0033 20TP 0053</p></td><td><p>Ativos Civis da União - No Distrito Federal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.989.918</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.989.918</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.989.918</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.989.918</p></td></tr></table>
+| *ÓRGÃO: 14000 - Justiça Eleitoral* |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 14122 - Tribunal Regional Eleitoral de Rondônia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 766.138 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0033 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 766.138 |
+| 09 272 | 0033 0181 0011 | Aposentadorias e Pensões Civis da União - No Estado de Rondônia |  |  |  |  |  |  | 766.138 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 766.138 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 766.138 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 766.138 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 14000 - Justiça Eleitoral |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 14127 - Tribunal Regional Eleitoral de Roraima |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 1.623.589 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0033 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 1.623.589 |
+| 09 272 | 0033 0181 0014 | Aposentadorias e Pensões Civis da União - No Estado de Roraima |  |  |  |  |  |  | 1.623.589 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 1.623.589 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.623.589 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.623.589 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 14000 - Justiça Eleitoral |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 14128 - Tribunal Regional Eleitoral do Amapá |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 600.191 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0033 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 600.191 |
+| 09 272 | 0033 0181 0016 | Aposentadorias e Pensões Civis da União - No Estado do Amapá |  |  |  |  |  |  | 600.191 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 600.191 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 600.191 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 600.191 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 14000 - Justiça Eleitoral |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 14101 - Tribunal Superior Eleitoral |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 2.989.918 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 122 | 0033 20TP | Ativos Civis da União |  |  |  |  |  |  | 2.989.918 |
+| 02 122 | 0033 20TP 0053 | Ativos Civis da União - No Distrito Federal |  |  |  |  |  |  | 2.989.918 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 2.989.918 |
+| TOTAL - FISCAL | 2.989.918 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.989.918 |  |  |  |  |  |  |  |  |

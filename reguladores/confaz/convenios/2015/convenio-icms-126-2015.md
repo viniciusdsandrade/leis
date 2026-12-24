@@ -57,4 +57,10 @@ Cláusula terceira Este convênio entra em vigor na data da publicação da sua 
 
 Entidades Filantrópicas
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>NOME DA INSTITUIÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>BAIRRO</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>FUNDACAO DE ASSISTENCIA SOCIAL DE ANAPOLIS</p> </td> <td> <p>01.038.751/0001 - 60</p> </td> <td> <p>Avenida Visconde de Taunay, Nº 134</p> </td> <td> <p>Jundiaí</p> </td> <td> <p>ANÁPOLIS</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>ORGANIZAÇÃO DAS VOLUNTÁRIAS DE GOIÁS - O.V.G.</p> </td> <td> <p>02.106.664/0001 - 65</p> </td> <td> <p>Avenida T-14, Nº 149,</p> </td> <td> <p>Setor Bueno</p> </td> <td> <p>GOIÂNIA</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>SANTA CASA DE MISERICÓRDIA DE GOIÂNIA</p> </td> <td> <p>01.619.790-0001-50</p> </td> <td> <p>Rua Campinas, Nº 1.135</p> </td> <td> <p>Americano do Brasil</p> </td> <td> <p>GOIÂNIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>ASSOCIAÇÃO GOIANA DE INTEGRALIZAÇÃO E REABILITAÇÃO - AGIR</p> </td> <td> <p>05.029.600/0002-87</p> </td> <td> <p>Avenida Vereador José Monteiro, Quadra 4, Lote 1, nº 1.655</p> </td> <td> <p>Setor Negrão de Lima</p> </td> <td> <p>GOIÂNIA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>VILA SÃO JOSÉ BENTO COTTOLENGO</p> </td> <td> <p>00.420.371-0001-22</p> </td> <td> <p>Avenida Manoel Monteiro, Nº 163</p> </td> <td> <p>Santuário</p> </td> <td> <p>TRINDADE</p> </td> </tr></tbody></table>
+| Nº | NOME DA INSTITUIÇÃO | CNPJ | ENDEREÇO | BAIRRO | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 1 | FUNDACAO DE ASSISTENCIA SOCIAL DE ANAPOLIS | 01.038.751/0001 - 60 | Avenida Visconde de Taunay, Nº 134 | Jundiaí | ANÁPOLIS |
+| 2 | ORGANIZAÇÃO DAS VOLUNTÁRIAS DE GOIÁS - O.V.G. | 02.106.664/0001 - 65 | Avenida T-14, Nº 149, | Setor Bueno | GOIÂNIA |
+| 3 | SANTA CASA DE MISERICÓRDIA DE GOIÂNIA | 01.619.790-0001-50 | Rua Campinas, Nº 1.135 | Americano do Brasil | GOIÂNIA |
+| 4 | ASSOCIAÇÃO GOIANA DE INTEGRALIZAÇÃO E REABILITAÇÃO - AGIR | 05.029.600/0002-87 | Avenida Vereador José Monteiro, Quadra 4, Lote 1, nº 1.655 | Setor Negrão de Lima | GOIÂNIA |
+| 5 | VILA SÃO JOSÉ BENTO COTTOLENGO | 00.420.371-0001-22 | Avenida Manoel Monteiro, Nº 163 | Santuário | TRINDADE |

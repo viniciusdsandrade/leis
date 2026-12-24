@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/992/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/992/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "992"
-sha256_texto: "99fafec864fe297554b1b5e1f97a354e8daa715294a49e8b4d4fdf10e64d1e99"
+sha256_texto: "e7f89853fd01bcdf3d5cd0d3b41849fdd72a5baeaf1902462e745e1a8e66a22c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 15, de 28 de fevereiro de 1990
@@ -29,6 +29,6 @@ ANEXO ÚNICO
 
 Classes IPI-NCz$ Classes IPI-NCz$ A 1,76 N 23,38 B 2,17 O 28,51 C 2,63 P 34,79 D 3,18 Q 42,43 E 3,90 R 51,77 F 4,76 S 63,18 G 5,81 T 77,07 H 7,08 U 94,01 I 8,66 V 114,70 J 10,55 X 139,94 K 12,86 Y 170,74 L 15,71 Z 245,12 M 19,14
 
-<table>        <tbody>          <tr>            <td>               Classes             IPI-NCz$     Classes        IPI-NCz$                  A                   1,76         N            23,38                  B                   2,17         O             28,51                  C                   2,63         P            34,79                  D                   3,18         Q            42,43                  E                   3,90         R            51,77                  F                   4,76         S            63,18                      G                   5,81         T             77,07                      H                   7,08         U             94,01                  I                   8,66         V           114,70                  J                  10,55         X           139,94                      K                  12,86         Y            170,74                      L                  15,71         Z            245,12                  M                  19,14            </td>          </tr>        </tbody>      </table>
+Classes IPI-NCz$ Classes IPI-NCz$ A 1,76 N 23,38 B 2,17 O 28,51 C 2,63 P 34,79 D 3,18 Q 42,43 E 3,90 R 51,77 F 4,76 S 63,18 G 5,81 T 77,07 H 7,08 U 94,01 I 8,66 V 114,70 J 10,55 X 139,94 K 12,86 Y 170,74 L 15,71 Z 245,12 M 19,14
 
 REINALDO MUSTAFA

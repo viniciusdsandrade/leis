@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 OFICINA ORTOPÉDICA ITINERANTE TERRESTRE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE INCENTIVO</p></td><td><p>Código do Incentivo</p></td><td><p>Modalidades</p></td><td><p>CUSTEIO ANUAL</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>CNPJ DO FUNDO</p></td><td><p>Portaria de habilitação</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>SES RJ OFICINA ORTOPÉDICA ITINERANTE TERRESTRE</p></td><td><p>9030476</p></td><td><p>Estadual</p></td><td><p>Oficina Ortopédica Itinerante Terrestre</p></td><td><p>8235</p></td><td><p>Oficina Ortopédica Itinerante Terrestre</p></td><td><p>R$ 216.000,00</p></td><td><p>R$ 18.000,00</p></td><td><p>42.498.717/0001-55</p><p></p></td><td><p>Portaria nº 2.309/GM/MS, de 22 de dezembro de 2016</p></td></tr></table>
+| UF | Município | Estabelecimento | CNES | GESTÃO | TIPO DE INCENTIVO | Código do Incentivo | Modalidades | CUSTEIO ANUAL | CUSTEIO MENSAL | CNPJ DO FUNDO | Portaria de habilitação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Rio de Janeiro | SES RJ OFICINA ORTOPÉDICA ITINERANTE TERRESTRE | 9030476 | Estadual | Oficina Ortopédica Itinerante Terrestre | 8235 | Oficina Ortopédica Itinerante Terrestre | R$ 216.000,00 | R$ 18.000,00 | 42.498.717/0001-55 | Portaria nº 2.309/GM/MS, de 22 de dezembro de 2016 |

@@ -25,6 +25,44 @@ Exclui as empresas relacionadas do Ato COTEPE/ICMS 4/17.
 
 **Nº 019 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho e tendo em vista o disposto no inciso III da cláusula décima quinta do Convênio ICMS 81/93, de 10 de setembro de 1993, torna público que em atendimento à solicitação da Secretaria de Fazenda do Distrito Federal, ficam excluídas do ATO COTEPE/ICMS nº 4/17 as sociedades empresárias relacionadas abaixo:
 
-<table><tbody><tr><td> <p>LÍDER SIGNATURE S/A</p> <p><strong>CNPJ: </strong>04.146.040/0007-92 <strong>I.E: </strong>07.429.483/002-64</p> <p>AEROPORTO INTERNACIONAL DE BRASÍLIA, S/Nº - HANGAR 16 - LAGO SUL</p> <p><strong>CEP:</strong>71609-970 Brasília (DF)</p> </td> </tr><tr><td> <p>LÍDER TÁXI AÉREO S.A. - AIR BRASIL</p> <p><strong>CNPJ: </strong>17.162.579/0008-68 <strong>I.E: </strong>07.353.263/003-90</p> <p>AEROPORTO INTERNACIONAL PRESIDENTE JUSCELINO KUBITSCHEK, S/Nº - SETOR HANGARES, LOTE 16 - LAGO SUL</p> <p><strong>CEP:</strong>71608-900 Brasília (DF)</p> </td> </tr><tr><td> <p>PÁSSARO AZUL TÁXI AÉREO LTDA</p> <p><strong>CNPJ: </strong>02.173.634/0001-71 <strong>I.E: </strong>07.378.709/001-30</p> <p>AEROPORTO INTERNACIONAL DE BRASÍLIA, LOTE 26 – SALA 12, SETOR DE HANGARES - AEROPORTO</p> <p><strong>CEP:</strong>71608-900 Brasília (DF)</p> </td> </tr><tr><td> <p>SIDERAL LINHAS AÉREAS LTDA</p> <p><strong>CNPJ: </strong>10.919.908/0011-29 <strong>I.E: </strong>07.639.770/002-41</p> <p>SRTVN, QUADRA 701 - CONJ "C", 124,  ALA "B"- SALA 421 - PARTE "E" - ED. CENTRO EMPRESARIAL NORTE - ASA NORTE</p> <p><strong>CEP:</strong>70719-903 Brasília (DF)</p> </td> </tr><tr><td> <p>STERNA LINHAS AÉREAS LTDA</p> <p><strong>CNPJ: </strong>18.200.200/0001-53 <strong>I.E: </strong>07.715.019/001-64</p> <p>SBS QUADRA 02, LOTE 15, BLOCO E, SALA 909 - ED. PRIME BUSINESS CONVENIENCE - ASA SUL</p> <p><strong>CEP:</strong>70070-120 Brasília (DF)</p> </td> </tr></tbody></table>
+LÍDER SIGNATURE S/A
+
+**CNPJ:** 04.146.040/0007-92 **I.E:** 07.429.483/002-64
+
+AEROPORTO INTERNACIONAL DE BRASÍLIA, S/Nº - HANGAR 16 - LAGO SUL
+
+**CEP:**71609-970 Brasília (DF)
+
+LÍDER TÁXI AÉREO S.A. - AIR BRASIL
+
+**CNPJ:** 17.162.579/0008-68 **I.E:** 07.353.263/003-90
+
+AEROPORTO INTERNACIONAL PRESIDENTE JUSCELINO KUBITSCHEK, S/Nº - SETOR HANGARES, LOTE 16 - LAGO SUL
+
+**CEP:**71608-900 Brasília (DF)
+
+PÁSSARO AZUL TÁXI AÉREO LTDA
+
+**CNPJ:** 02.173.634/0001-71 **I.E:** 07.378.709/001-30
+
+AEROPORTO INTERNACIONAL DE BRASÍLIA, LOTE 26 – SALA 12, SETOR DE HANGARES - AEROPORTO
+
+**CEP:**71608-900 Brasília (DF)
+
+SIDERAL LINHAS AÉREAS LTDA
+
+**CNPJ:** 10.919.908/0011-29 **I.E:** 07.639.770/002-41
+
+SRTVN, QUADRA 701 - CONJ "C", 124, ALA "B"- SALA 421 - PARTE "E" - ED. CENTRO EMPRESARIAL NORTE - ASA NORTE
+
+**CEP:**70719-903 Brasília (DF)
+
+STERNA LINHAS AÉREAS LTDA
+
+**CNPJ:** 18.200.200/0001-53 **I.E:** 07.715.019/001-64
+
+SBS QUADRA 02, LOTE 15, BLOCO E, SALA 909 - ED. PRIME BUSINESS CONVENIENCE - ASA SUL
+
+**CEP:**70070-120 Brasília (DF)
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

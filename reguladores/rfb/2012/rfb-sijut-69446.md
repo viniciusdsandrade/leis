@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69446/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69446/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69446"
-sha256_texto: "575d21fae36544a8cf0bdd03e4c8a14daf7e5b634162e4bff746d73b31ac1058"
+sha256_texto: "aa0550c33a685cf72ff0f0a042c09a0a9ae0ced0fb0219837c06ff0d5a2dba87"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/RPO nº 53, de 3 de setembro de 2012
@@ -27,7 +27,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.015.133/0001-31  			  			</p>  		</td>  		<td>  			<p>CASA  			ORTOLAN ACABAMENTOS REVESTIMENTOS LTDA – ME   			</p>  		</td>  		<td>  			<p>19651.720101/2012-14  			  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 00.015.133/0001-31 | CASA ORTOLAN ACABAMENTOS REVESTIMENTOS LTDA – ME | 19651.720101/2012-14 |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -61,4 +61,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130370</p></td>      <td rowspan="1" colspan="1"><p>SANTO ANTÔNIO DO IÇÁ</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE HOSPITALAR DE SANTO ANTÔNIO DO IÇÁ</p></td>      <td rowspan="1" colspan="1"><p>3220966</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.853.700,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130370 | SANTO ANTÔNIO DO IÇÁ | UNIDADE HOSPITALAR DE SANTO ANTÔNIO DO IÇÁ | 3220966 | MUNICIPAL | 81.04 - IAE - PI | R$ 1.853.700,00 |

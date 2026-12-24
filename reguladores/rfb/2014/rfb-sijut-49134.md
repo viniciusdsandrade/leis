@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49134/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49134/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49134"
-sha256_texto: "fc02319e67f261f01d5d86f988d44d99eb928215c76fb473f9fa242afbda9b7d"
+sha256_texto: "4892d7a7b41ea0b572c27407517ccfb6355d101e466945f9e0e189afb4cbf9f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 2, de 10 de janeiro de 2014
@@ -37,4 +37,11 @@ FRANCISCO JOSE BRANCO PESSOA
 
 GLAURI INDUSTRIA E COMERCIO DE PRODUTOS AGRICOLAS LTDA -EPP
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)  </p>    </td>   </tr>   <tr>    <td>    <p>08.799.100/0001-31 </p>    </td>    <td>    <p>TRES CORONEIS (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>08.799.100/0001-31 </p>    </td>    <td>    <p>TRES CORONEIS (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>08.799.100/0001-31 </p>    </td>    <td>    <p>TRÊS CORONÉIS (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>08.799.100/0001-31 </p>    </td>    <td>    <p>CACHAÇA COLOMI ROSA    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>08.799.100/0001-31 </p>    </td>    <td>    <p>TRÊS CORONÉIS (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>08.799.100/0001-31 </p>    </td>    <td>    <p>TRÊS CORONÉIS (RECIPIENTE    RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>F </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.799.100/0001-31 | TRES CORONEIS (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | N |
+| 08.799.100/0001-31 | TRES CORONEIS (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | M |
+| 08.799.100/0001-31 | TRÊS CORONÉIS (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | E |
+| 08.799.100/0001-31 | CACHAÇA COLOMI ROSA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | M |
+| 08.799.100/0001-31 | TRÊS CORONÉIS (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 08.799.100/0001-31 | TRÊS CORONÉIS (RECIPIENTE RETORNAVEL) | Até 180ml | 2208.40.00 | F |

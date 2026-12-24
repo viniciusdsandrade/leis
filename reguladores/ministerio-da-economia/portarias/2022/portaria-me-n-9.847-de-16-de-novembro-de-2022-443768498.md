@@ -31,16 +31,250 @@ PAULO GUEDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>05- Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>26- Transporte</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>122- Administração Geral</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>781- Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>05- Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>122- Administração Geral</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>26- Transporte</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>781- Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>3004- Aviação Civil</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>6012- Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR ÓRGÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>39000- Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>52000- Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>495- Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="6">ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td colspan="6">PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td colspan="7">05- Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td colspan="7">26- Transporte</td><td>480.000</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td colspan="7">122- Administração Geral</td><td>527.490.816</td></tr>
+<tr><td colspan="7">781- Transporte Aéreo</td><td>480.000</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td colspan="7">05- Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td colspan="7">122- Administração Geral</td><td>527.490.816</td></tr>
+<tr><td colspan="7">26- Transporte</td><td>480.000</td></tr>
+<tr><td colspan="7">781- Transporte Aéreo</td><td>480.000</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td colspan="7">3004- Aviação Civil</td><td>480.000</td></tr>
+<tr><td colspan="7">6012- Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR ÓRGÃO</td></tr>
+<tr><td colspan="7">39000- Ministério da Infraestrutura</td><td>480.000</td></tr>
+<tr><td colspan="7">52000- Ministério da Defesa</td><td>527.490.816</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td colspan="7">495- Recursos do Orçamento de Investimento</td><td>527.970.816</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="7">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>527.970.816</td></tr>
+<tr><td colspan="7">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>527.970.816</td></tr>
+<tr><td colspan="7">6.2.1.0.00.00 - Tesouro</td><td>527.970.816</td></tr>
+<tr><td colspan="7">6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>527.970.816</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>527.970.816</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>527.970.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>26 - Transporte</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>781 - Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>26 - Transporte</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>781- Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3004 - Aviação Civil</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>495 - Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>527.970.816</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td colspan="2">26 - Transporte</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td colspan="2">781 - Transporte Aéreo</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td colspan="2">26 - Transporte</td><td>480.000</td></tr>
+<tr><td colspan="2">781- Transporte Aéreo</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td colspan="2">3004 - Aviação Civil</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</td></tr>
+<tr><td colspan="2">39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td colspan="2">495 - Recursos do Orçamento de Investimento</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>480.000</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>480.000</td></tr>
+<tr><td colspan="2">6.2.1.0.00.00 - Tesouro</td><td>480.000</td></tr>
+<tr><td colspan="2">6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>26 - Transporte</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>781 - Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>26 - Transporte</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>781- Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3004 - Aviação Civil</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>495 - Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>480.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td colspan="2">26 - Transporte</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td colspan="2">781 - Transporte Aéreo</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td colspan="2">26 - Transporte</td><td>480.000</td></tr>
+<tr><td colspan="2">781- Transporte Aéreo</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td colspan="2">3004 - Aviação Civil</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td colspan="2">495 - Recursos do Orçamento de Investimento</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>480.000</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>480.000</td></tr>
+<tr><td colspan="2">6.2.1.0.00.00 - Tesouro</td><td>480.000</td></tr>
+<tr><td colspan="2">6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>480.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>480.000</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="2"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="2"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ANEXO</p></td>      <td rowspan="1" colspan="7"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="7"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td>      <td rowspan="1" colspan="1"><p>E</p><p>S</p><p>F</p></td>      <td rowspan="1" colspan="1"><p>G</p><p>N</p><p>D</p></td>      <td rowspan="1" colspan="1"><p>R</p><p>P</p></td>      <td rowspan="1" colspan="1"><p>M</p><p>O</p><p>D</p></td>      <td rowspan="1" colspan="1"><p>I</p><p>U</p></td>      <td rowspan="1" colspan="2"><p>F</p><p>T</p><p>E</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3004</p></td>      <td rowspan="1" colspan="8"><p>Aviação Civil</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Projetos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 781</p></td>      <td rowspan="1" colspan="1"><p>3004 7H34</p></td>      <td rowspan="1" colspan="1"><p>Adequação do Aeroporto Internacional de Campinas - Viracopos (SP)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 781</p></td>      <td rowspan="1" colspan="1"><p>3004 7H34 0035</p></td>      <td rowspan="1" colspan="1"><p>Adequação do Aeroporto Internacional de Campinas - Viracopos (SP) - No Estado de São Paulo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>4-INV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="2"><p>495</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>TOTAL - INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ANEXO I</p></td>      <td rowspan="1" colspan="7"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="7"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>05 - Defesa Nacional</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>122 - Administração Geral</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>05 - Defesa Nacional</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>122- Administração Geral</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>6012 - Defesa Nacional</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>495 - Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="9">TOTAL DE RECEITAS CORRENTES</td><td colspan="2">0</td></tr>
+<tr><td colspan="9">TOTAL DE RECEITAS DE CAPITAL</td><td colspan="2">480.000</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11">ÓRGÃO: 39000 - Ministério da Infraestrutura</td></tr>
+<tr><td colspan="11">UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</td></tr>
+<tr><td colspan="4">ANEXO</td><td colspan="7">Crédito Suplementar</td></tr>
+<tr><td colspan="4">PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="7">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td>FUNCIONAL</td><td>PROGRAMÁTICA</td><td>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</td><td>E<br>S<br>F</td><td>G<br>N<br>D</td><td>R<br>P</td><td>M<br>O<br>D</td><td>I<br>U</td><td colspan="2">F<br>T<br>E</td><td>VALOR</td></tr>
+<tr><td colspan="2">3004</td><td colspan="8">Aviação Civil</td><td>480.000</td></tr>
+<tr><td></td><td></td><td>Projetos</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td>26 781</td><td>3004 7H34</td><td>Adequação do Aeroporto Internacional de Campinas - Viracopos (SP)</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td>480.000</td></tr>
+<tr><td>26 781</td><td>3004 7H34 0035</td><td>Adequação do Aeroporto Internacional de Campinas - Viracopos (SP) - No Estado de São Paulo</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td>480.000</td></tr>
+<tr><td></td><td></td><td></td><td>I</td><td>4-INV</td><td>2</td><td>90</td><td>0</td><td colspan="2">495</td><td>480.000</td></tr>
+<tr><td colspan="10">TOTAL - INVESTIMENTOS</td><td>480.000</td></tr>
+<tr><td colspan="10"></td><td></td></tr>
+<tr><td colspan="9">ÓRGÃO: 52000 - Ministério da Defesa</td><td colspan="2"></td></tr>
+<tr><td colspan="4">ANEXO I</td><td colspan="7">Crédito Suplementar</td></tr>
+<tr><td colspan="4">PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="7">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td colspan="9">05 - Defesa Nacional</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td colspan="9">122 - Administração Geral</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td colspan="9">05 - Defesa Nacional</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">122- Administração Geral</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td colspan="9">6012 - Defesa Nacional</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</td></tr>
+<tr><td colspan="9">52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td colspan="9">495 - Recursos do Orçamento de Investimento</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11"></td></tr>
+<tr><td colspan="11">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="9">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">6.2.1.0.00.00 - Tesouro</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td colspan="2">527.490.816</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="2"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>05 - Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>122 - Administração Geral</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>05 - Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>122- Administração Geral</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR PROGRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6012 - Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>495 - Recursos do Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>527.490.816</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 52000 - Ministério da Defesa</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Crédito Suplementar</td></tr>
+<tr><td>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO</td></tr>
+<tr><td colspan="2">05 - Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>527.490.816</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR SUBFUNÇÃO</td></tr>
+<tr><td colspan="2">122 - Administração Geral</td><td>527.490.816</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>527.490.816</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</td></tr>
+<tr><td colspan="2">05 - Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td colspan="2">122- Administração Geral</td><td>527.490.816</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>527.490.816</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR PROGRAMA</td></tr>
+<tr><td colspan="2">6012 - Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>527.490.816</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</td></tr>
+<tr><td colspan="2">495 - Recursos do Orçamento de Investimento</td><td>527.490.816</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>527.490.816</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>527.490.816</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>527.490.816</td></tr>
+<tr><td colspan="2">6.2.1.0.00.00 - Tesouro</td><td>527.490.816</td></tr>
+<tr><td colspan="2">6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>527.490.816</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>527.490.816</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="2"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="2"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ANEXO</p></td>      <td rowspan="1" colspan="7"><p>Crédito Suplementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td>      <td rowspan="1" colspan="7"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td>      <td rowspan="1" colspan="1"><p>E</p><p>S</p><p>F</p></td>      <td rowspan="1" colspan="1"><p>G</p><p>N</p><p>D</p></td>      <td rowspan="1" colspan="1"><p>R</p><p>P</p></td>      <td rowspan="1" colspan="1"><p>M</p><p>O</p><p>D</p></td>      <td rowspan="1" colspan="1"><p>I</p><p>U</p></td>      <td rowspan="1" colspan="2"><p>F</p><p>T</p><p>E</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6012</p></td>      <td rowspan="1" colspan="8"><p>Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Projetos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05 122</p></td>      <td rowspan="1" colspan="1"><p>6012 15OZ</p></td>      <td rowspan="1" colspan="1"><p>Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05 122</p></td>      <td rowspan="1" colspan="1"><p>6012 15OZ 0001</p></td>      <td rowspan="1" colspan="1"><p>Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT) - Nacional</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Navio construído (percentual de execução): 4</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>4-INV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="2"><p>495</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>TOTAL - INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>527.490.816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="9">TOTAL DE RECEITAS CORRENTES</td><td colspan="2">0</td></tr>
+<tr><td colspan="9">TOTAL DE RECEITAS DE CAPITAL</td><td colspan="2">527.490.816</td></tr>
+<tr><td colspan="9"></td><td colspan="2"></td></tr>
+<tr><td colspan="11">ÓRGÃO: 52000 - Ministério da Defesa</td></tr>
+<tr><td colspan="11">UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</td></tr>
+<tr><td colspan="4">ANEXO</td><td colspan="7">Crédito Suplementar</td></tr>
+<tr><td colspan="4">PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</td><td colspan="7">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td>FUNCIONAL</td><td>PROGRAMÁTICA</td><td>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</td><td>E<br>S<br>F</td><td>G<br>N<br>D</td><td>R<br>P</td><td>M<br>O<br>D</td><td>I<br>U</td><td colspan="2">F<br>T<br>E</td><td>VALOR</td></tr>
+<tr><td colspan="2">6012</td><td colspan="8">Defesa Nacional</td><td>527.490.816</td></tr>
+<tr><td></td><td></td><td>Projetos</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td>05 122</td><td>6012 15OZ</td><td>Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT)</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td>527.490.816</td></tr>
+<tr><td>05 122</td><td>6012 15OZ 0001</td><td>Recomposição do Núcleo do Poder Naval da Marinha do Brasil - Construção das Corvetas Classe Tamandaré (CCT) - Nacional</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td>527.490.816</td></tr>
+<tr><td></td><td></td><td>Navio construído (percentual de execução): 4</td><td>I</td><td>4-INV</td><td>2</td><td>90</td><td>0</td><td colspan="2">495</td><td>527.490.816</td></tr>
+<tr><td colspan="10">TOTAL - INVESTIMENTOS</td><td>527.490.816</td></tr>
+<tr><td colspan="10"></td><td></td></tr>
+</table>

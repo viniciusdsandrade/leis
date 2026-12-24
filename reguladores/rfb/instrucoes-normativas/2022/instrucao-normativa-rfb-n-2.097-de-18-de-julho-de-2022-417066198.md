@@ -393,8 +393,78 @@ JULIO CESAR VIEIRA GOMES
 
 ## ANEXO I — Notificação Administrativa (art. 9º, § 3º)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINISTÉRIO DA ECONOMIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Secretaria Especial da Receita Federal do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOTIFICAÇÃO ADMINISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(art. 8º-A da Lei nº 10.887/2004; Parecer PGFN/CDA nº 426/2001)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>I - Identificação do autor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de lotação:</p></td>      <td rowspan="1" colspan="1"><p>Telefones</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>II - Identificação do órgão ou entidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>a) Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b) Pessoa jurídica de direito público a que pertence:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b.1) CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b.2) Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>III - Descrição do fato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Dispositivo legal violado:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>IV - Intimação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>V - Documentos que acompanham a representação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VI - Recibo do destinatário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Identificação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data:</p></td>      <td rowspan="1" colspan="1"><p>Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINISTÉRIO DA ECONOMIA</td></tr>
+<tr><td colspan="2">Secretaria Especial da Receita Federal do Brasil</td></tr>
+<tr><td>NOTIFICAÇÃO ADMINISTRATIVA</td><td></td></tr>
+<tr><td colspan="2">(art. 8º-A da Lei nº 10.887/2004; Parecer PGFN/CDA nº 426/2001)</td></tr>
+<tr><td colspan="2">I - Identificação do autor</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>Cargo efetivo:</td><td>Matrícula SIAPE</td></tr>
+<tr><td>Órgão de lotação:</td><td>Telefones</td></tr>
+<tr><td colspan="2">II - Identificação do órgão ou entidade</td></tr>
+<tr><td colspan="2">a) Nome:</td></tr>
+<tr><td colspan="2">b) Pessoa jurídica de direito público a que pertence:</td></tr>
+<tr><td colspan="2">b.1) CNPJ:</td></tr>
+<tr><td colspan="2">b.2) Endereço:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">III - Descrição do fato</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Dispositivo legal violado:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">IV - Intimação:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">V - Documentos que acompanham a representação</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">VI - Recibo do destinatário</td></tr>
+<tr><td colspan="2">Identificação:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Local e data:</td><td>Carimbo e Assinatura</td></tr>
+</table>
 
 ## ANEXO II — Representação Administrativa (art. 9º, § 3º)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINISTÉRIO DA ECONOMIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Secretaria Especial da Receita Federal do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO ADMINISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(art. 8º-A da Lei nº 10.887/2004; Parecer PGFN/CDA nº 426/2001)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>I - Identificação do autor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de lotação:</p></td>      <td rowspan="1" colspan="1"><p>Telefones</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>II - Identificação do órgão ou entidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>a) Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b) Pessoa jurídica de direito público a que pertence:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b.1) CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b.2) Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>III - Descrição do fato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Dispositivo legal violado:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>V - Documentos que acompanham a representação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VI - Recibo do destinatário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Identificação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data:</p></td>      <td rowspan="1" colspan="1"><p>Carimbo e Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINISTÉRIO DA ECONOMIA</td></tr>
+<tr><td colspan="2">Secretaria Especial da Receita Federal do Brasil</td></tr>
+<tr><td>REPRESENTAÇÃO ADMINISTRATIVA</td><td></td></tr>
+<tr><td colspan="2">(art. 8º-A da Lei nº 10.887/2004; Parecer PGFN/CDA nº 426/2001)</td></tr>
+<tr><td colspan="2">I - Identificação do autor</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>Cargo efetivo:</td><td>Matrícula SIAPE</td></tr>
+<tr><td>Órgão de lotação:</td><td>Telefones</td></tr>
+<tr><td colspan="2">II - Identificação do órgão ou entidade</td></tr>
+<tr><td colspan="2">a) Nome:</td></tr>
+<tr><td colspan="2">b) Pessoa jurídica de direito público a que pertence:</td></tr>
+<tr><td colspan="2">b.1) CNPJ:</td></tr>
+<tr><td colspan="2">b.2) Endereço:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">III - Descrição do fato</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Dispositivo legal violado:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">V - Documentos que acompanham a representação</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">VI - Recibo do destinatário</td></tr>
+<tr><td colspan="2">Identificação:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Local e data:</td><td>Carimbo e Assinatura</td></tr>
+</table>

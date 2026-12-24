@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66625/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66625"
-sha256_texto: "62eca87c4853e42925d8dfc124ae977701be31dbaafbbea311987df6dba09686"
+sha256_texto: "0dbec9523a23949930823c41df4adf2f6dcf1bd1be5a17ec2165b5882e06b007"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 10, de 27 de julho de 2015
@@ -35,6 +35,9 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.104.737/0001-05</p>  		</td>  		<td>  			<p>TEACHER'S  			HIGHLAND CREAM</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>T</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.104.737/0001-05</p>  		</td>  		<td>  			<p>TEACHER'S  			HIGHLAND CREAM</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 59.104.737/0001-05 | TEACHER'S HIGHLAND CREAM | De 671ml até 1000ml | 2208.30.20 | T |
+| 59.104.737/0001-05 | TEACHER'S HIGHLAND CREAM | De 181ml até 375ml | 2208.30.20 | N |
 
 Nota Normas: Este ato foi originalmente publicado sem a ementa.

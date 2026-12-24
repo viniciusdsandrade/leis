@@ -23,7 +23,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7769</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência - PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Vara de Execuções das Penas em Regime Aberto - VEPERA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7770</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência - PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Vara de Execuções das Penas em Regime Aberto-VEPERA</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível, descrição e localização FC) | Destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7769 | FC-05 da Presidência - PR | FC-05 da Vara de Execuções das Penas em Regime Aberto - VEPERA |
+| 2 | 7770 | FC-05 da Presidência - PR | FC-05 da Vara de Execuções das Penas em Regime Aberto-VEPERA |
 
 **Art. 2º** A destinação de funções comissionadas não implica em aumento da lotação de referência da unidade.
 

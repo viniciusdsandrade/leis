@@ -35,7 +35,15 @@ b) o parágrafo único:
 
 “Parágrafo único. O FS-DA será impresso com base nas seguintes particularidades:
 
-<table><tbody><tr><td> <p>Característica</p> </td> <td> <p>FS-DA</p> </td> </tr><tr><td> <p>cor da imagem latente: pantone nº</p> </td> <td> <p>Vinho 222</p> </td> </tr><tr><td> <p>cores do fundo geométrico: pantone nº</p> </td> <td> <p>Vinho 222</p> </td> </tr><tr><td> <p>cor do fundo numismático: pantone nº</p> </td> <td> <p>Salmão 155</p> </td> </tr><tr><td> <p>Identificação</p> </td> <td> <p>Ilustração (Anexo VIII)</p> </td> </tr><tr><td> <p>cores do efeito íris</p> </td> <td> <p>Amarelo/Rosa/Amarelo</p> </td> </tr><tr><td> <p>tonalidades do efeito íris: tênues pantone nº</p> </td> <td> <p>115, 196 e 115</p> </td> </tr><tr><td> <p>Leiaute</p> </td> <td> <p>Anexo II</p> </td> </tr></tbody></table>
+| Característica | FS-DA |
+| --- | --- |
+| cor da imagem latente: pantone nº | Vinho 222 |
+| cores do fundo geométrico: pantone nº | Vinho 222 |
+| cor do fundo numismático: pantone nº | Salmão 155 |
+| Identificação | Ilustração (Anexo VIII) |
+| cores do efeito íris | Amarelo/Rosa/Amarelo |
+| tonalidades do efeito íris: tênues pantone nº | 115, 196 e 115 |
+| Leiaute | Anexo II |
 
 ”;
 

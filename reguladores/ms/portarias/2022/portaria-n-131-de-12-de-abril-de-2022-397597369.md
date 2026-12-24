@@ -41,4 +41,6 @@ MAÍRA BATISTA BOTELHO
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/AL</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 017/2022</p></td>      <td rowspan="1" colspan="1"><p>MACEIÓ/AL</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>HISTOCON SERVICOS LABORATORIAIS LTDA EPP, CNES 7884672</p></td>      <td rowspan="1" colspan="1"><p>3.221</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/AL | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 017/2022 | MACEIÓ/AL | MUNICIPAL | HISTOCON SERVICOS LABORATORIAIS LTDA EPP, CNES 7884672 | 3.221 |

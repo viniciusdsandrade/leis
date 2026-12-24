@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58267/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58267/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58267"
-sha256_texto: "94f4fee6a9b75c6f3926eea28fb72097165f5ef6ba32e2b435007e8544096df5"
+sha256_texto: "bb394c3f0a33aeaef54d1ef7248c21a837cb8510df38fb94a099c873dd286395"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 510, de 13 de novembro de 2014
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p><strong>CNPJ</strong></p>  		</td>  		<td>  			<p><strong>NOME  			EMPRESARIAL</strong></p>  		</td>  		<td>  			<p><strong>PROCESSO</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.585.298/0001-17</p>  		</td>  		<td>  			<p>EDO  			ROCHA ARQUITETURA E PLANEJAMENTO LTDA</p>  		</td>  		<td>  			<p>16152.720008/2014-04</p>  		</td>  	</tr>  </table>
+| **CNPJ** | **NOME EMPRESARIAL** | **PROCESSO** |
+| --- | --- | --- |
+| 50.585.298/0001-17 | EDO ROCHA ARQUITETURA E PLANEJAMENTO LTDA | 16152.720008/2014-04 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

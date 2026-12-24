@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Sobral/CE na Propos
 
 **Art. 1º** Fica reclassificado, para tipo II, os leitos da Unidade de Tratamento Intensivo - UTI Pediátrico, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS RECLASSIFICADOS</p></td><td><p>TOTAL DE Nº DE LEITOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>CE</p></td><td><p>231290</p></td><td><p>SOBRAL</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE SOBRAL</p></td><td><p>3021114</p></td><td><p>MUNICIPAL</p></td><td><p>103185</p></td><td><p>26.98 - UTI I PEDIATRICA</p></td><td><p>26.03 - UTI II PEDIATRICO</p></td><td><p>10</p></td><td><p>10</p></td><td><p>991.982,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | Nº DE LEITOS RECLASSIFICADOS | TOTAL DE Nº DE LEITOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 231290 | SOBRAL | SANTA CASA DE MISERICÓRDIA DE SOBRAL | 3021114 | MUNICIPAL | 103185 | 26.98 - UTI I PEDIATRICA | 26.03 - UTI II PEDIATRICO | 10 | 10 | 991.982,40 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 991.982,40 (novecentos e noventa e um mil novecentos e oitenta e dois reais e quarenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Ceará e Município de Sobral.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41565/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41565/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41565"
-sha256_texto: "de860482d161298e320019767dc6069196468b17715cecc48b7a640e6cf3e2d2"
+sha256_texto: "a14374e4f25c514e6caca3a68ccdc485408f394765a11014a218db811d689ba3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 27, de 29 de abril de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>88.796.313/0001-49</p>    </td>    <td>    <p>PAULO G L    DE OLIVEIRA - ME</p>    </td>   </tr>  </table>
+| 88.796.313/0001-49 | PAULO G L DE OLIVEIRA - ME |
+| --- | --- |

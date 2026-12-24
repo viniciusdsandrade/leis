@@ -41,7 +41,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação DR Amaral Carvalho/Hospital Amaral Carvalho Jau.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 50.753.755/0001-35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2083086</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dona Silveria, nº150, Bairro: Chac.Braz Migaglia,Jaú/São Paulo. CEP: 17210-080.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação DR Amaral Carvalho/Hospital Amaral Carvalho Jau.
+
+II - CNPJ: 50.753.755/0001-35
+
+III - CNES: 2083086
+
+IV - endereço: Rua Dona Silveria, nº150, Bairro: Chac.Braz Migaglia,Jaú/São Paulo. CEP: 17210-080.
 
 **Art. 2º** Fica concedida renovação da classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +55,13 @@ NÍVEL B: 24.27
 
 ESPIRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Meridional S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.625.711/0001-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2494450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Meridional, nº 200, Bairro: Alto Lage, Cariacica/Espirito Santo. CEP: 29151-920.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Meridional S A
+
+II - CNPJ: 00.625.711/0001-51
+
+III - CNES: 2494450
+
+IV - endereço: Avenida Meridional, nº 200, Bairro: Alto Lage, Cariacica/Espirito Santo. CEP: 29151-920.
 
 **Art. 3º** Fica concedida renovação da classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -57,7 +69,13 @@ NÍVEL D: 24.29
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericordia de Presidente Prudente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 55.344.337/0001-08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2080532</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Venceslau Braz, nº 05, Bairro: Vil Euclides, Presidente Prudente/São Paulo. CEP: 19014-030.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Santa Casa de Misericordia de Presidente Prudente
+
+II - CNPJ: 55.344.337/0001-08
+
+III - CNES: 2080532
+
+IV - endereço: Rua Venceslau Braz, nº 05, Bairro: Vil Euclides, Presidente Prudente/São Paulo. CEP: 19014-030.
 
 **Art. 4º** Fica concedida renovação da classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +83,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Professor Polydoro Ernani de São Thiago</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0034-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3157245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Professora Maria Flora Pausewang, nº S/N, Bairro: Trindade, Florianópolis/Santa Catarina. CEP: 88036-800.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Professor Polydoro Ernani de São Thiago
+
+II - CNPJ: 15.126.437/0034-01
+
+III - CNES: 3157245
+
+IV - endereço: Professora Maria Flora Pausewang, nº S/N, Bairro: Trindade, Florianópolis/Santa Catarina. CEP: 88036-800.
 
 **Art. 5º** As renovações das classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

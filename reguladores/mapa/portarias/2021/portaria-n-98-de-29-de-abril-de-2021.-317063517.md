@@ -27,6 +27,13 @@ ANEXO I À PORTARIA Nº 98, DE 29 DE ABRIL DE 2021.
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALANA MAÍRA BADALOTTI</p></td>      <td rowspan="1" colspan="1"><p>18965</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA CAROLINE ARNT</p></td>      <td rowspan="1" colspan="1"><p>19003</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DARLAN OJEDA LIMA</p></td>      <td rowspan="1" colspan="1"><p>19184</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE MORAES CALLEGARO</p></td>      <td rowspan="1" colspan="1"><p>19141</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELO FITTIPALDI KLEINÜBING</p></td>      <td rowspan="1" colspan="1"><p>16513</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALENTINA ZABALLA NUNEZ</p></td>      <td rowspan="1" colspan="1"><p>19140</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALANA MAÍRA BADALOTTI | 18965 | RS |
+| ANA CAROLINE ARNT | 19003 | RS |
+| DARLAN OJEDA LIMA | 19184 | RS |
+| FELIPE MORAES CALLEGARO | 19141 | RS |
+| MARCELO FITTIPALDI KLEINÜBING | 16513 | RS |
+| VALENTINA ZABALLA NUNEZ | 19140 | RS |
 
 Helena Pan Rugeri

@@ -41,7 +41,16 @@ II - o Anexo I de que trata o parágrafo único da cláusula terceira.
 
 ANEXO I - DÉBITO COMPOSTO DE IMPOSTO E MULTA - A Multa será reduzida:
 
-<table><tbody><tr><td> <p>De 15/06 a 31/07/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>2 a 30 vezes</p> </td> <td> <p>31 a 60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>80%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 1º/08 a 31/08/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>75%</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>De 1º/09 a 30/09/2015</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+| De 15/06 a 31/07/2015 | À vista | 2 a 30 vezes | 31 a 60 vezes | 120 |
+| --- | --- | --- | --- | --- |
+| Até R$ 50.000,00 | 100% | 95% | 80% |  |
+| Acima de R$ 50.000,00 | 95% | 90% | 70% | 50% |
+| De 1º/08 a 31/08/2015 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 50.000,00 | 95% | 90% | 75% |  |
+| Acima de R$ 50.000,00 | 90% | 85% | 65% | 45% |
+| De 1º/09 a 30/09/2015 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 50.000,00 | 90% | 85% | 70% | - |
+| Acima de R$ 50.000,00 | 85% | 80% | 60% | 40% |
 
 RETIFICAÇÃO
 

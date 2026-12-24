@@ -35,19 +35,25 @@ Considerando a manifestação favorável das respectivas Secretarias Estaduais d
 
 **Art. 1°** Fica substituído o responsável técnico da equipe de transplante, autorizada pelo art. 10 da Portaria SAES/MS nº 220, de 7 de julho de 2022, publicada no Diário Oficial da União nº 133, de 15 de julho de 2022, Seção 1, páginas 110 a 114, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 00 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Aluízio Rocha Menezes, oftamologista, CRM 16139-CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 00 CE 01
+
+I - responsável técnico: Aluízio Rocha Menezes, oftamologista, CRM 16139-CE.
 
 **Parágrafo único.** Marineuza Rocha Memória, oftalmologista, CRM 4542-CE, passa a atuar como membro da referida equipe de transplante.
 
 **Art. 2°** Fica substituído o responsável técnico da equipe de transplante, autorizada pelo art. 10 da Portaria SAES/MS nº 220, de 7 de julho de 2022, publicada no Diário Oficial da União nº 133, de 15 de julho de 2022, Seção 1, páginas 110 a 114, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PR 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Guilherme Muller Sant'Ana, oftalmologista, CRM 41220-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 PR 12
+
+I - responsável técnico: Guilherme Muller Sant'Ana, oftalmologista, CRM 41220-PR.
 
 **Parágrafo único.** Decio Brik, oftalmologista, CRM 10469-PR, será excluído da referida equipe de transplante.
 
 **Art. 3°** Fica substituído o responsável técnico da equipe de transplante, autorizada pelo art. 9º da Portaria SAES/MS nº 374, de 5 de agosto de 2022, publicada no Diário Oficial da União nº 155, de 16 de agosto de 2022, Seção 1, páginas 80 a 82, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Luiz Martins, cirurgião geral e urologista, CRM 126013-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 SP 06
+
+I - responsável técnico: Ricardo Luiz Martins, cirurgião geral e urologista, CRM 126013-PR.
 
 **Parágrafo único.** Gilberto Saber, urologista, CRM 46522-PR, será excluído da referida equipe de transplante.
 

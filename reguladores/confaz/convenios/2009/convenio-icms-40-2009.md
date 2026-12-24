@@ -35,7 +35,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p> IV </p> </td> <td> <p> Xadrez e pós assemelhados, exceto pigmentos à base de dióxido de titânio classificados no código NCM/SH 3206.11.19. </p> </td> <td> <p> 2821, 3204.17 e 3206 </p> </td> </tr></tbody></table>
+| IV | Xadrez e pós assemelhados, exceto pigmentos à base de dióxido de titânio classificados no código NCM/SH 3206.11.19. | 2821, 3204.17 e 3206 |
+| --- | --- | --- |
 
 ”.
 

@@ -209,12 +209,63 @@ ANDERSON RIBEIRO CORREIA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ANEXO I - VALORES DE MENSALIDADES</p></td></tr><tr><td><p>TABELA 1 - BOLSAS NO EXTERIOR</p></td></tr><tr><td><p></p><p>Modalidades de Bolsas</p></td><td><p>Dólar Americano</p><p></p><p></p><p>US$</p></td><td><p></p><p>Euro</p><p></p><p></p><p></p><p>€</p></td><td><p></p><p>Libra</p><p></p><p></p><p></p><p>£</p></td><td><p>Dólar Canadense</p><p></p><p></p><p>CAN</p></td><td><p>Dólar Australiano</p><p></p><p></p><p>A$</p></td><td><p></p><p></p><p>Iene</p><p></p><p></p><p>¥</p><p></p></td><td><p>Coroa Sueca</p><p></p><p></p><p>SEK</p></td><td><p>Coroa Dinamarquesa</p><p></p><p></p><p>DKK</p></td><td><p>Coroa Norueguesa</p><p></p><p></p><p>NOK</p></td><td><p>Franco Suíço</p><p></p><p></p><p>CHF</p></td></tr><tr><td><p>Cátedra</p></td><td><p>5.000,00</p></td><td><p>3.500,00</p></td><td><p>3.500,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>31.620,00</p></td><td><p>26.120,00</p></td><td><p>28.410,00</p></td><td><p>4.270,00</p></td></tr><tr><td><p>Professor Visitante Sênior</p></td><td><p>2.300,00</p></td><td><p>2.300,00</p></td><td><p>1.900,00</p></td><td><p>3.060,00</p></td><td><p>3.420,00</p></td><td><p>311.300,00</p></td><td><p>20.780,00</p></td><td><p>17.160,00</p></td><td><p>18.670,00</p></td><td><p>2.810,00</p></td></tr><tr><td><p>Professor Visitante Júnior</p><p>Pós-Doutorado</p></td><td><p>2.100,00</p></td><td><p>2.100,00</p></td><td><p>1.700,00</p></td><td><p>2.660,00</p></td><td><p>3.000,00</p></td><td><p>270.700,00</p></td><td><p>18.980,00</p></td><td><p>15.670,00</p></td><td><p>17.050,00</p></td><td><p>2.570,00</p></td></tr><tr><td><p>Doutorado Pleno</p></td><td><p>1.300,00</p></td><td><p>1.300,00</p></td><td><p>1.300,00</p></td><td><p>1.470,00</p></td><td><p>1.650,00</p></td><td><p>148.890.00</p></td><td><p>11.750,00</p></td><td><p>9.700,00</p></td><td><p>10.550,00</p></td><td><p>1.590,00</p></td></tr><tr><td><p>Doutorado Sanduíche</p></td></tr><tr><td><p>Mestrado Pleno</p></td></tr><tr><td><p>Mestrado Sanduíche</p></td></tr><tr><td><p>Capacitação</p></td></tr><tr><td><p>Aperfeiçoamento Linguístico</p></td></tr><tr><td><p>Assistente de Ensino ou Pesquisa</p></td></tr><tr><td><p>Desenvolvimento Tecnológico (II a IV)</p></td></tr><tr><td><p>Desenvolvimento Tecnológico (I)</p></td><td><p>870,00</p></td><td><p>870,00</p></td><td><p>870,00</p></td><td><p>984,00</p></td><td><p>1.300,00</p></td><td><p>99.642,00</p></td><td><p>7.860,00</p></td><td><p>6.490,00</p></td><td><p>7.060,00</p></td><td><p>1.060,00</p></td></tr></table>
+| ANEXO I - VALORES DE MENSALIDADES |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TABELA 1 - BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Modalidades de Bolsas | Dólar Americano<br>US$ | Euro<br>€ | Libra<br>£ | Dólar Canadense<br>CAN | Dólar Australiano<br>A$ | Iene<br>¥ | Coroa Sueca<br>SEK | Coroa Dinamarquesa<br>DKK | Coroa Norueguesa<br>NOK | Franco Suíço<br>CHF |
+| Cátedra | 5.000,00 | 3.500,00 | 3.500,00 | - | - | - | 31.620,00 | 26.120,00 | 28.410,00 | 4.270,00 |
+| Professor Visitante Sênior | 2.300,00 | 2.300,00 | 1.900,00 | 3.060,00 | 3.420,00 | 311.300,00 | 20.780,00 | 17.160,00 | 18.670,00 | 2.810,00 |
+| Professor Visitante Júnior<br>Pós-Doutorado | 2.100,00 | 2.100,00 | 1.700,00 | 2.660,00 | 3.000,00 | 270.700,00 | 18.980,00 | 15.670,00 | 17.050,00 | 2.570,00 |
+| Doutorado Pleno | 1.300,00 | 1.300,00 | 1.300,00 | 1.470,00 | 1.650,00 | 148.890.00 | 11.750,00 | 9.700,00 | 10.550,00 | 1.590,00 |
+| Doutorado Sanduíche |  |  |  |  |  |  |  |  |  |  |
+| Mestrado Pleno |  |  |  |  |  |  |  |  |  |  |
+| Mestrado Sanduíche |  |  |  |  |  |  |  |  |  |  |
+| Capacitação |  |  |  |  |  |  |  |  |  |  |
+| Aperfeiçoamento Linguístico |  |  |  |  |  |  |  |  |  |  |
+| Assistente de Ensino ou Pesquisa |  |  |  |  |  |  |  |  |  |  |
+| Desenvolvimento Tecnológico (II a IV) |  |  |  |  |  |  |  |  |  |  |
+| Desenvolvimento Tecnológico (I) | 870,00 | 870,00 | 870,00 | 984,00 | 1.300,00 | 99.642,00 | 7.860,00 | 6.490,00 | 7.060,00 | 1.060,00 |
 
-<table><tr></tr><tr><td><p>ANEXO I - VALORES DE MENSALIDADES</p></td></tr><tr><td><p>TABELA 2 - BOLSAS NO PAÍS</p></td></tr><tr><td><p>Modalidades de Bolsas</p></td><td><p>Real (R$)</p></td></tr><tr><td><p>Professor Convidado</p></td><td><p>24.000,00</p></td></tr><tr><td><p>Professor Visitante</p></td><td><p>14.000,00</p></td></tr><tr><td><p>Jovem Talento</p></td><td><p>8.000,00</p></td></tr><tr><td><p>Pós-Doutorado</p></td><td><p>4.100,00</p></td></tr><tr><td><p>Doutorado Pleno</p></td><td><p>2.200,00</p></td></tr><tr><td><p>Doutorado Sanduíche</p></td></tr><tr><td><p>Mestrado Pleno</p></td><td><p>1.500,00</p></td></tr><tr><td><p>Mestrado Sanduíche</p></td></tr><tr><td><p>Graduação Plena</p></td><td><p>830</p></td></tr><tr><td><p>Graduação Sanduíche</p></td></tr><tr><td><p>Assistente de Ensino ou Pesquisa</p></td><td><p>2.200,00</p></td></tr></table>
+| ANEXO I - VALORES DE MENSALIDADES |  |
+| --- | --- |
+| TABELA 2 - BOLSAS NO PAÍS |  |
+| Modalidades de Bolsas | Real (R$) |
+| Professor Convidado | 24.000,00 |
+| Professor Visitante | 14.000,00 |
+| Jovem Talento | 8.000,00 |
+| Pós-Doutorado | 4.100,00 |
+| Doutorado Pleno | 2.200,00 |
+| Doutorado Sanduíche |  |
+| Mestrado Pleno | 1.500,00 |
+| Mestrado Sanduíche |  |
+| Graduação Plena | 830 |
+| Graduação Sanduíche |  |
+| Assistente de Ensino ou Pesquisa | 2.200,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>ANEXO II - VALORES DE AUXÍLIO DESLOCAMENTO</p></td></tr><tr><td><p>TABELA 1 - DESTINO EXTERIOR</p></td></tr><tr><td><p>Região Geográfica</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>África</p></td><td><p>1.300,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>América Central</p></td><td><p>1.260,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>América do Norte</p></td><td><p>1.260,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1.680,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>América do Sul</p></td><td><p>550,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Ásia</p></td><td><p>1.730,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>184.380,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Europa</p></td><td><p>1.050,00</p></td><td><p>950,00</p></td><td><p>850,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>10.320,00</p></td><td><p>7.120,00</p></td><td><p>9.550,00</p></td><td><p>1.050,00</p></td></tr><tr><td><p>Oceania</p></td><td><p>2.240,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.320,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>* O valor do auxílio deslocamento para dependente será correspondente ao do bolsista.</p></td></tr></table>
+| ANEXO II - VALORES DE AUXÍLIO DESLOCAMENTO |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TABELA 1 - DESTINO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Região Geográfica | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| África | 1.300,00 | - | - | - | - | - | - | - | - | - |
+| América Central | 1.260,00 | - | - | - | - | - | - | - | - | - |
+| América do Norte | 1.260,00 | - | - | 1.680,00 | - | - | - | - | - | - |
+| América do Sul | 550,00 | - | - | - | - | - | - | - | - | - |
+| Ásia | 1.730,00 | - | - | - | - | 184.380,00 | - | - | - | - |
+| Europa | 1.050,00 | 950,00 | 850,00 | - | - | - | 10.320,00 | 7.120,00 | 9.550,00 | 1.050,00 |
+| Oceania | 2.240,00 | - | - | - | 3.320,00 | - | - | - | - | - |
+| \* O valor do auxílio deslocamento para dependente será correspondente ao do bolsista. |  |  |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ANEXO II- VALORES DE AUXÍLIO DESLOCAMENTO</p></td></tr><tr><td><p>TABELA 2 - DESTINO BRASIL</p></td></tr><tr><td><p>Região Geográfica</p></td><td><p>Real (R$)</p></td></tr><tr><td><p>África</p></td><td><p>5.190,00</p></td></tr><tr><td><p>América Central</p></td><td><p>5.050,00</p></td></tr><tr><td><p>América do Norte</p></td><td><p>5.050,00</p></td></tr><tr><td><p>América do Sul</p></td><td><p>2.200,00</p></td></tr><tr><td><p>Ásia</p></td><td><p>6.910,00</p></td></tr><tr><td><p>Europa</p></td><td><p>4.190,00</p></td></tr><tr><td><p>Oceania</p></td><td><p>8.970,00</p></td></tr></table>
+| ANEXO II- VALORES DE AUXÍLIO DESLOCAMENTO |  |
+| --- | --- |
+| TABELA 2 - DESTINO BRASIL |  |
+| Região Geográfica | Real (R$) |
+| África | 5.190,00 |
+| América Central | 5.050,00 |
+| América do Norte | 5.050,00 |
+| América do Sul | 2.200,00 |
+| Ásia | 6.910,00 |
+| Europa | 4.190,00 |
+| Oceania | 8.970,00 |

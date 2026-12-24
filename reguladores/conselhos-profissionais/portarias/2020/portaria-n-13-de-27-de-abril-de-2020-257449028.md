@@ -47,4 +47,16 @@ Helvécio Neves Feitosa
 
 ## ANEXO I
 
-<table><tr></tr><tr><td></td><td><p><strong>SERVIÇO</strong></p></td><td><p><strong>EMPRESA</strong></p></td><td><p><strong>VENCIMENTO</strong></p></td></tr><tr><td><p>Dispensa 10/2019</p></td><td><p>Manutenção do Ponto Eletrônico</p></td><td><p>NOVA RESPONTO COMÉRCIO E SERVIÇOS DE RELÓGIOS E ACESSO EIRELI</p></td><td><p>08/04/2020</p></td></tr><tr><td><p>Pregão nº 06/2017</p></td><td><p>Manutenção de Elevadores</p></td><td><p>ELEVADORES ATLAS SCHINDLER S/A</p></td><td><p>18/04/2020</p></td></tr><tr><td><p>Dispensa 25/2019</p></td><td><p>Banco de Dados Jurídicos</p></td><td><p>ULTIMATUM CEARÁ LTDA</p></td><td><p>22/04/2020</p></td></tr><tr><td><p>Dispensa 06/2018</p></td><td><p>Locação de Central Telefônica</p></td><td><p>FORTALEZA LOCAÇÕES TELEFÔNICAS LTDA-ME - TELEFOR</p></td><td><p>27/04/2020</p></td></tr><tr><td><p>Dispensa 33/2019</p></td><td><p>Internet Banda Larga</p></td><td><p>VIDEOMAR REDE NORDESTE S/A</p></td><td><p>29/04/2020</p></td></tr><tr><td><p>Pregão 04/2018</p></td><td><p>Terceirização de Mão de Obra</p></td><td><p>CONCEITO SERVIÇOS TÉCNICOS EIRELI</p></td><td><p>30/04/2020</p></td></tr><tr><td><p>Pregão 10/2018</p></td><td><p>Manutenção dos ar condicionados</p></td><td><p>COLDAR SERVIÇOS DE INSTALAÇÕES DE AR CONDICIONADO LTDA</p></td><td><p>04/05/2020</p></td></tr><tr><td><p>Dispensa 29/2019</p></td><td><p>Internet Banda Larga</p></td><td><p>MOB SERVIÇOS DE TELECOMUNICAÇÕES LTDA</p></td><td><p>10/05/2020</p></td></tr><tr><td><p>Dispensa 30/2019</p></td><td><p>Manutenção Grupo Gerador</p></td><td><p>GERATEC COMÉRCIO E SERVIÇOS LTDA</p></td><td><p>17/05/2020</p></td></tr><tr><td><p>Dispensa 22/2019</p></td><td><p>Vigilância Eletrônica da Sede Floriano Peixoto</p></td><td><p>PEDRO IVO DOMINGUES DE MORAES (TRACK SEGURANÇA ELETRÔNICA)</p></td><td><p>20/05/2020</p></td></tr><tr><td><p>Dispensa 09/2018</p></td><td><p>Manutenção do Sistema de Bombeamento</p></td><td><p>FÁBIO SILVA SALES (MARVA ENGENHARIA)</p></td><td><p>27/06/2020</p></td></tr></table>
+|  | **SERVIÇO** | **EMPRESA** | **VENCIMENTO** |
+| --- | --- | --- | --- |
+| Dispensa 10/2019 | Manutenção do Ponto Eletrônico | NOVA RESPONTO COMÉRCIO E SERVIÇOS DE RELÓGIOS E ACESSO EIRELI | 08/04/2020 |
+| Pregão nº 06/2017 | Manutenção de Elevadores | ELEVADORES ATLAS SCHINDLER S/A | 18/04/2020 |
+| Dispensa 25/2019 | Banco de Dados Jurídicos | ULTIMATUM CEARÁ LTDA | 22/04/2020 |
+| Dispensa 06/2018 | Locação de Central Telefônica | FORTALEZA LOCAÇÕES TELEFÔNICAS LTDA-ME - TELEFOR | 27/04/2020 |
+| Dispensa 33/2019 | Internet Banda Larga | VIDEOMAR REDE NORDESTE S/A | 29/04/2020 |
+| Pregão 04/2018 | Terceirização de Mão de Obra | CONCEITO SERVIÇOS TÉCNICOS EIRELI | 30/04/2020 |
+| Pregão 10/2018 | Manutenção dos ar condicionados | COLDAR SERVIÇOS DE INSTALAÇÕES DE AR CONDICIONADO LTDA | 04/05/2020 |
+| Dispensa 29/2019 | Internet Banda Larga | MOB SERVIÇOS DE TELECOMUNICAÇÕES LTDA | 10/05/2020 |
+| Dispensa 30/2019 | Manutenção Grupo Gerador | GERATEC COMÉRCIO E SERVIÇOS LTDA | 17/05/2020 |
+| Dispensa 22/2019 | Vigilância Eletrônica da Sede Floriano Peixoto | PEDRO IVO DOMINGUES DE MORAES (TRACK SEGURANÇA ELETRÔNICA) | 20/05/2020 |
+| Dispensa 09/2018 | Manutenção do Sistema de Bombeamento | FÁBIO SILVA SALES (MARVA ENGENHARIA) | 27/06/2020 |

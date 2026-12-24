@@ -21,7 +21,11 @@ O PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1º** - Tornar público o resultado da avaliação de desempenho institucional da FUNAG relativo ao período de 7 de maio de 2018 a 6 de maio de 2019, de acordo com as metas estabelecidas na Portaria nº 28, de 9 de maio de 2018, em consonância com art. 5°, § 8°, e art. 10°, § 1°, inciso VI, do Decreto n° 7.133/2010, conforme indicado abaixo:
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Quantidade prevista</p></td><td><p>Quantidade realizada</p></td><td><p>Percentual alcançado</p></td></tr><tr><td><p>Debates realizados</p></td><td><p>49</p></td><td><p>67</p></td><td><p>137%</p></td></tr><tr><td><p>Edição de obras</p></td><td><p>33</p></td><td><p>29</p></td><td><p>88%</p></td></tr><tr><td><p>Total</p></td><td><p>82</p></td><td><p>96</p></td><td><p>117%</p></td></tr></table>
+| Indicador | Quantidade prevista | Quantidade realizada | Percentual alcançado |
+| --- | --- | --- | --- |
+| Debates realizados | 49 | 67 | 137% |
+| Edição de obras | 33 | 29 | 88% |
+| Total | 82 | 96 | 117% |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

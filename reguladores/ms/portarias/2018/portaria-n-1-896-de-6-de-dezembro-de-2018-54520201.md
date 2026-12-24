@@ -37,7 +37,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 07 SP 22</p></td></tr><tr><td><p>II - membro: Ricardo Rabello Chiattone, hematologista e hemoterapeuta, CRM 101159.</p></td></tr></table>
+I - Nº do SNT 1 21 07 SP 22
+
+II - membro: Ricardo Rabello Chiattone, hematologista e hemoterapeuta, CRM 101159.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

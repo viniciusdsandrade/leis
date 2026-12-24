@@ -29,7 +29,9 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Ficam habilitados os Municípios a seguir, descritos no Programa "De Volta Para Casa":
 
-<table><tr></tr><tr><td><p>PA</p></td><td><p>Marabá</p></td></tr><tr><td><p>PA</p></td><td><p>Ulianópolis</p></td></tr></table>
+| PA | Marabá |
+| --- | --- |
+| PA | Ulianópolis |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao "Programa de Volta para Casa" junto à Secretaria de Atenção Primária à Saúde/Ministério da Saúde.
 

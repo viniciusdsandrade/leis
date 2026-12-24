@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58260/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58260/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58260"
-sha256_texto: "3a047f96fe915d21b6ff97389108dce6f7245627b3a63282dd7aef1b02ace011"
+sha256_texto: "fc23221558977876db431e65c023337fe7062dc268a177170b1329dea30d6253"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 262, de 13 de novembro de 2014
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1- Autorizar o fornecimento de 9.600(nove mil e seiscentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa CASA FLORA LTDA., CNPJ nº 62.808.506/0008-55, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/081, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRANT’S  			FAMILY RESERVE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>9.600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT’S FAMILY RESERVE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 9.600 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

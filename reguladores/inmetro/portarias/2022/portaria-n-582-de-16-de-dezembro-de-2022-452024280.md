@@ -23,6 +23,27 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas a pesquisadores e técnicos selecionados no âmbito do Edital 1/2021, listados no quadro abaixo, por um período de até 12 (doze) meses, a contar de 01/12/2022, conforme disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de pesquisa e desenvolvimento em Infraestrutura da Qualidade, no Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Martins da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carla Costa Gomes</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Claudia Cipriano Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deiseane de Lima Mendonça</p></td>      <td rowspan="1" colspan="1"><p>DCT-4B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edna Rita dos Santos Pacheco</p></td>      <td rowspan="1" colspan="1"><p>DCT-2B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fábio André Ludolf Cacais</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Davi Marques</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ícaro Teixeira Lima</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igor Tenório Soares</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Glauber Cristovam Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leonardo da Silva Pardellas</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Márcia da Silva Rocha</p></td>      <td rowspan="1" colspan="1"><p>DCT-2A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raquel Soares da Cunha</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sidney Pereira Sobral</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tatiane dos Santos Mazioli</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanderson Morgado Teixeira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Henriques Frazão</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Verônica da Silva Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviane Fernandes de Mello</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Walter Franklin Marques Correia</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 40%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Alexandre Martins da Silva | DCT-3A 100% |
+| Carla Costa Gomes | DCT-5B 100% |
+| Claudia Cipriano Ribeiro | DCT-3B 100% |
+| Deiseane de Lima Mendonça | DCT-4B 100% |
+| Edna Rita dos Santos Pacheco | DCT-2B 100% |
+| Fábio André Ludolf Cacais | DCT-3A 100% |
+| Fernanda Davi Marques | DCT-3B 100% |
+| Ícaro Teixeira Lima | DCT-5B 100% |
+| Igor Tenório Soares | DCT-5B 100% |
+| João Glauber Cristovam Ferreira | DCT-5B 100% |
+| Leonardo da Silva Pardellas | DCT-3B 100% |
+| Márcia da Silva Rocha | DCT-2A 100% |
+| Raquel Soares da Cunha | DCT-5B 100% |
+| Sidney Pereira Sobral | DCT-3A 100% |
+| Tatiane dos Santos Mazioli | DCT-5A 100% |
+| Vanderson Morgado Teixeira | DCT-3A 100% |
+| Vanessa Henriques Frazão | DCT-5B 100% |
+| Verônica da Silva Ferreira | DCT-3C 100% |
+| Viviane Fernandes de Mello | DCT-3A 100% |
+| Walter Franklin Marques Correia | DCT-3A 40% |
 
 MARCOS HELENO GUERSON DE OLIVEIRA JUNIOR

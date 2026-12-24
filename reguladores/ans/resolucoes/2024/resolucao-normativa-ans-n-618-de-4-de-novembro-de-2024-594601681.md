@@ -39,4 +39,6 @@ ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Asciminibe</p></td>      <td rowspan="1" colspan="1"><p>LMC - Leucemia Mielocítica (mielóide, mielógena, granulocítica) Crônica</p></td>      <td rowspan="1" colspan="1"><p>Adultos com leucemia mieloide crônica cromossomo Philadelphia positivo (LMC Ph+) em fase crônica (FC), previamente tratados com dois ou mais inibidores da tirosina quinase (ITQ).</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Asciminibe | LMC - Leucemia Mielocítica (mielóide, mielógena, granulocítica) Crônica | Adultos com leucemia mieloide crônica cromossomo Philadelphia positivo (LMC Ph+) em fase crônica (FC), previamente tratados com dois ou mais inibidores da tirosina quinase (ITQ). |

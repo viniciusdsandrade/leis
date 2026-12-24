@@ -27,4 +27,25 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Ana Clara Brovedan Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>19654</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Bruna de Britto</p></td>      <td rowspan="1" colspan="1"><p>11840</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cristiane da Silva Brum</p></td>      <td rowspan="1" colspan="1"><p>10476</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Franciele Rosado Viero Neimaier</p></td>      <td rowspan="1" colspan="1"><p>9120</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Juliana Simionato</p></td>      <td rowspan="1" colspan="1"><p>18462</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Karoline Prytula</p></td>      <td rowspan="1" colspan="1"><p>19774</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Kleiton Maciel Kissmann</p></td>      <td rowspan="1" colspan="1"><p>11013</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Letícia Felizzari Sganzerla</p></td>      <td rowspan="1" colspan="1"><p>14746</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mariana Rodrigues Silva</p></td>      <td rowspan="1" colspan="1"><p>19679</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Marta Rosangela da Silva Becker</p></td>      <td rowspan="1" colspan="1"><p>19585</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nadiel Tonin</p></td>      <td rowspan="1" colspan="1"><p>19627</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nelson Pereira Braz</p></td>      <td rowspan="1" colspan="1"><p>16825</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nícolas Alexandre Boesch Vianna</p></td>      <td rowspan="1" colspan="1"><p>13386</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Rodolfo Matias Reichert</p></td>      <td rowspan="1" colspan="1"><p>19340</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Suelen de Oliveira Mendes</p></td>      <td rowspan="1" colspan="1"><p>19659</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Tassiana Ramires</p></td>      <td rowspan="1" colspan="1"><p>19331</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Thayná Silva de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>17510</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">NOME</td><td>CRMV PRIMÁRIO</td><td>UF</td></tr>
+<tr><td colspan="3">Ana Clara Brovedan Gonçalves</td><td>19654</td><td>RS</td></tr>
+<tr><td colspan="3">Bruna de Britto</td><td>11840</td><td>RS</td></tr>
+<tr><td colspan="3">Cristiane da Silva Brum</td><td>10476</td><td>RS</td></tr>
+<tr><td colspan="3">Franciele Rosado Viero Neimaier</td><td>9120</td><td>RS</td></tr>
+<tr><td colspan="3">Juliana Simionato</td><td>18462</td><td>RS</td></tr>
+<tr><td colspan="3">Karoline Prytula</td><td>19774</td><td>RS</td></tr>
+<tr><td colspan="3">Kleiton Maciel Kissmann</td><td>11013</td><td>RS</td></tr>
+<tr><td colspan="3">Letícia Felizzari Sganzerla</td><td>14746</td><td>RS</td></tr>
+<tr><td colspan="3">Mariana Rodrigues Silva</td><td>19679</td><td>RS</td></tr>
+<tr><td colspan="3">Marta Rosangela da Silva Becker</td><td>19585</td><td>RS</td></tr>
+<tr><td colspan="3">Nadiel Tonin</td><td>19627</td><td>RS</td></tr>
+<tr><td colspan="3">Nelson Pereira Braz</td><td>16825</td><td>RS</td></tr>
+<tr><td colspan="3">Nícolas Alexandre Boesch Vianna</td><td>13386</td><td>RS</td></tr>
+<tr><td colspan="3">Rodolfo Matias Reichert</td><td>19340</td><td>RS</td></tr>
+<tr><td colspan="3">Suelen de Oliveira Mendes</td><td>19659</td><td>RS</td></tr>
+<tr><td colspan="3">Tassiana Ramires</td><td>19331</td><td>RS</td></tr>
+<tr><td colspan="3">Thayná Silva de Oliveira</td><td>17510</td><td>RS</td></tr>
+<tr><td></td><td colspan="4"></td></tr>
+</table>

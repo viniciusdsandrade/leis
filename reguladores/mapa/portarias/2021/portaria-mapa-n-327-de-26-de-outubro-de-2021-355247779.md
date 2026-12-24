@@ -75,8 +75,6 @@ Trata-se de proposta de ( ) consolidação / ( ) alteração de ato(s) normativo
 
 2\. Indique os atos normativos a serem consolidados/alterados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 3\. Atesto que os atos acima indicados estão atualmente vigentes, ou seja, não foram revogados no decorrer do processo de revisão de que trata o Decreto nº 10.139, de 28 de novembro de 2019:
 
 ( ) Sim ( ) Não
@@ -86,8 +84,6 @@ Trata-se de proposta de ( ) consolidação / ( ) alteração de ato(s) normativo
 ( ) Ministra de Estado ( ) Secretário ( ) Diretor ( ) Presidente da Autarquia
 
 4.1. Indique o fundamento legal/normativo da competência:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 5\. Qual é o motivo da consolidação/alteração? É possível assinalar mais de uma hipótese, na forma do art. 9º do Decreto nº 10.139, de 28 de novembro de 2019:
 
@@ -113,15 +109,11 @@ Observação: Se a resposta for sim, a proposta deverá ser encaminhada para man
 
 7\. Discorra brevemente sobre: o problema que o ato visa a solucionar; os objetivos que se pretende alcançar; e os atingidos pela norma, na forma do art. 32, incisos I, II e III do Decreto nº 9.191, de 1º de novembro de 2017:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 8\. A proposta acarreta impacto orçamentário/financeiro?
 
 ( ) Sim ( ) Não
 
 8.1. Justifique na forma do art. 32, inciso V, alíneas "a" e "b" do Decreto nº 9.191, de 1º de novembro de 2017.
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 9\. Assinale a forma do ato normativo:
 

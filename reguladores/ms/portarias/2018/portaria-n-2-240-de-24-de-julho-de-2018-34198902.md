@@ -55,4 +55,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual (R$)</p></td><td><p>Custeio mensal (R$)</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>PR</p></td><td><p>Curitiba</p></td><td><p>Associação Paranaense de Reabilitação</p></td><td><p>7233116</p></td><td><p>Municipal</p></td><td><p>82.34</p></td><td><p>Oficina Ortopédica Fixa</p></td><td><p>648.000,00</p></td><td><p>54.000,00</p></td><td><p>76.557.891/0001-43</p></td></tr></table>
+| UF | Município | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual (R$) | Custeio mensal (R$) | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Curitiba | Associação Paranaense de Reabilitação | 7233116 | Municipal | 82.34 | Oficina Ortopédica Fixa | 648.000,00 | 54.000,00 | 76.557.891/0001-43 |

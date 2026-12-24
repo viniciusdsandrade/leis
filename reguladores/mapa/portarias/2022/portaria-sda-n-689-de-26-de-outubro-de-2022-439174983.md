@@ -231,7 +231,8 @@ Responsável legal do interessado ou preposto
 
 **Art. 1º** Este instrumento tem por finalidade celebrar entre o interessado abaixo identificado e a Secretaria de Defesa Agropecuária, do Ministério Agricultura, Pecuária e Abastecimento - SDA/MAPA, compromisso substitutivo nos termos da Portaria nº XX, de XX de XX de 2022, visando substituir a aplicação de sanção administrativa de suspensão de atividade baseada no inciso IV do art. 2º da LEI nº 7.889, de 1989, regulamentada na forma do inciso IV do art. 508 do Decreto nº 9.013, de 2017, em decorrência de constatação específica de embaraço à ação fiscalizadora, por obrigação de fazer, no âmbito do Decreto-Lei nº 4.657, de 1942.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome ou razão social</p></td>      <td rowspan="1" colspan="1"><p>CPF ou CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Registro no SIF sob nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome ou razão social | CPF ou CNPJ | Registro no SIF sob nº |
+| --- | --- | --- |
 
 **Art. 2º** O valor total apurado no Processo Administrativo nº , nos termos do Art. 8º da Portaria nº XX, de 2022, para finalidade de cumprimento da obrigação de fazer pelo interessado é de: R$ (indicar também o valor por extenso).
 
@@ -245,7 +246,12 @@ Responsável legal do interessado ou preposto
 
 **Art. 4º** No caso da escolha de fornecimento de bens móveis de interesse do DIPOA/SDA, ficam estes discriminados na forma abaixo, observado o art. 7º da Portaria nº XX, de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do edital de ata de registro de preços</p></td>      <td rowspan="1" colspan="1"><p>Nº do item</p></td>      <td rowspan="1" colspan="1"><p>Descrição/especificação do bem móvel</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor unitário em R$</p></td>      <td rowspan="1" colspan="1"><p>Valor total em R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº do edital de ata de registro de preços</td><td>Nº do item</td><td>Descrição/especificação do bem móvel</td><td>Quantidade</td><td>Valor unitário em R$</td><td>Valor total em R$</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Total</td><td></td></tr>
+</table>
 
 **Art. 5º** A guia de recolhimento da União - GRU, conforme a opção escolhida no art. 3º (assinalar apenas uma das opções abaixo) será:
 
@@ -271,7 +277,14 @@ Secretário da SDA/MAPA
 
 ## ANEXO IV — Quadro para cálculo da dosimetria da multa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="12"><p>Classificação do interessado quanto ao faturamento anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Pessoa física</p></td>      <td rowspan="1" colspan="2"><p>Microempreendedor individual - MEI1</p></td>      <td rowspan="1" colspan="2"><p>Microempresas - ME2</p></td>      <td rowspan="1" colspan="2"><p>Empresas de pequeno porte - EPP3</p></td>      <td rowspan="1" colspan="2"><p>Média empresa4</p></td>      <td rowspan="1" colspan="2"><p>Demais estabelecimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="12"><p>Valor em reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.001,00</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.501,00</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>      <td rowspan="1" colspan="1"><p>5.001,00</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.001,00</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"><p>20.001,00</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>50.001,00</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="12">Classificação do interessado quanto ao faturamento anual</td></tr>
+<tr><td colspan="2">Pessoa física</td><td colspan="2">Microempreendedor individual - MEI1</td><td colspan="2">Microempresas - ME2</td><td colspan="2">Empresas de pequeno porte - EPP3</td><td colspan="2">Média empresa4</td><td colspan="2">Demais estabelecimentos</td></tr>
+<tr><td colspan="12">Valor em reais (R$)</td></tr>
+<tr><td>Mínimo</td><td>Máximo</td><td>Mínimo</td><td>Máximo</td><td>Mínimo</td><td>Máximo</td><td>Mínimo</td><td>Máximo</td><td>Mínimo</td><td>Máximo</td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>5.001,00</td><td>50.000,00</td><td>2.501,00</td><td>5.000,00</td><td>5.001,00</td><td>10.000,00</td><td>10.001,00</td><td>30.000,00</td><td>20.001,00</td><td>50.000,00</td><td>50.001,00</td><td>150.000,00</td></tr>
+</table>
 
 1 - § 1º do art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006.
 

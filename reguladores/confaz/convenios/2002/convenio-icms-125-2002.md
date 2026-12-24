@@ -29,17 +29,91 @@ CONVÊNIO
 
 Os percentuais relativos às unidades federadas e às operações abaixo listadas, constantes do Anexo I do Convênio ICMS 03/99 , de 16 de abril de 1999, passam a vigorar como seguem:
 
-<table><tr><td colspan="4">                      <p>     ANEXO I do Convênio ICMS 03/99    </p>   </td>  </tr><tr><td colspan="4">            <p>     OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS    </p>   </td>  </tr><tr><td rowspan="4">            <p>     UF    </p>   </td>   <td colspan="3" rowspan="2">            <p>     Álcool Hidratado    </p>   </td>  </tr><tr></tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td colspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     59,40%    </p>   </td>   <td>            <p>     97,66%    </p>   </td>   <td>            <p>     87,03%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     34,17%    </p>   </td>   <td>            <p>     66,37%    </p>   </td>   <td>            <p>     57,43%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     55,02%    </p>   </td>   <td>            <p>     92,22%    </p>   </td>   <td>            <p>     81,89%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     38,91%    </p>   </td>   <td>            <p>     72,25%    </p>   </td>   <td>            <p>     62,99%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     36,20%    </p>   </td>   <td>            <p>     71,18%    </p>   </td>   <td>            <p>     61,98%    </p>   </td>  </tr><tr><td>            <p>     MS    </p>   </td>   <td>            <p>     67,36%    </p>   </td>   <td>            <p>     108,92%    </p>   </td>   <td>            <p>     97,69%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     20,44%    </p>   </td>   <td>            <p>     60,01%    </p>   </td>   <td>            <p>     51,41%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     29,66%    </p>   </td>   <td>            <p>     60,77%    </p>   </td>   <td>            <p>     52,13%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     27,47%    </p>   </td>   <td>            <p>     58,06%    </p>   </td>   <td>            <p>     49,56%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     23,50%    </p>   </td>   <td>            <p>     53,14%    </p>   </td>   <td>            <p>     44,90%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     51,52%    </p>   </td>   <td>            <p>     87,88%    </p>   </td>   <td>            <p>     77,78%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">ANEXO I do Convênio ICMS 03/99</td></tr>
+<tr><td colspan="4">OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS</td></tr>
+<tr><td rowspan="4">UF</td><td colspan="3" rowspan="2">Álcool Hidratado</td></tr>
+<tr></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>AP</td><td>59,40%</td><td>97,66%</td><td>87,03%</td></tr>
+<tr><td>CE</td><td>34,17%</td><td>66,37%</td><td>57,43%</td></tr>
+<tr><td>DF</td><td>55,02%</td><td>92,22%</td><td>81,89%</td></tr>
+<tr><td>ES</td><td>38,91%</td><td>72,25%</td><td>62,99%</td></tr>
+<tr><td>GO</td><td>36,20%</td><td>71,18%</td><td>61,98%</td></tr>
+<tr><td>MS</td><td>67,36%</td><td>108,92%</td><td>97,69%</td></tr>
+<tr><td>PA</td><td>20,44%</td><td>60,01%</td><td>51,41%</td></tr>
+<tr><td>PB</td><td>29,66%</td><td>60,77%</td><td>52,13%</td></tr>
+<tr><td>PI</td><td>27,47%</td><td>58,06%</td><td>49,56%</td></tr>
+<tr><td>SE</td><td>23,50%</td><td>53,14%</td><td>44,90%</td></tr>
+<tr><td>TO</td><td>51,52%</td><td>87,88%</td><td>77,78%</td></tr>
+</table>
 
 Cláusula segunda Os percentuais relativos às unidades federadas e às operações abaixo listadas constantes dos Anexos I, III e V do
 
 Convênio ICMS 91/02 , de 28 de junho de 2002, passam a vigorar como seguem:
 
-<table><tr><td colspan="4">                      <p>     ANEXO I do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="4">            <p>     OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS    </p>   </td>  </tr><tr><td rowspan="4">            <p>     UF    </p>   </td>   <td colspan="3" rowspan="2">            <p>     Álcool Hidratado    </p>   </td>  </tr><tr></tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td colspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     78,70%    </p>   </td>   <td>            <p>     115,08%    </p>   </td>   <td>            <p>     103,52%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     43,32%    </p>   </td>   <td>            <p>     77,72%    </p>   </td>   <td>            <p>     68,16%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     73,79%    </p>   </td>   <td>            <p>     109,16%    </p>   </td>   <td>            <p>     97,92%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     55,73%    </p>   </td>   <td>            <p>     87,43%    </p>   </td>   <td>            <p>     77,36%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     45,48%    </p>   </td>   <td>            <p>     82,84%    </p>   </td>   <td>            <p>     73,01%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     73,30%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     97,37%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     36,20%    </p>   </td>   <td>            <p>     74,11%    </p>   </td>   <td>            <p>     64,71%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     45,35%    </p>   </td>   <td>            <p>     74,94%    </p>   </td>   <td>            <p>     65,54%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     42,90%    </p>   </td>   <td>            <p>     71,99%    </p>   </td>   <td>            <p>     62,74%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     38,45%    </p>   </td>   <td>            <p>     66,64%    </p>   </td>   <td>            <p>     57,68%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     69,86%    </p>   </td>   <td>            <p>     104,44%    </p>   </td>   <td>            <p>     93,45%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">ANEXO I do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="4">OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS</td></tr>
+<tr><td rowspan="4">UF</td><td colspan="3" rowspan="2">Álcool Hidratado</td></tr>
+<tr></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>AP</td><td>78,70%</td><td>115,08%</td><td>103,52%</td></tr>
+<tr><td>CE</td><td>43,32%</td><td>77,72%</td><td>68,16%</td></tr>
+<tr><td>DF</td><td>73,79%</td><td>109,16%</td><td>97,92%</td></tr>
+<tr><td>ES</td><td>55,73%</td><td>87,43%</td><td>77,36%</td></tr>
+<tr><td>GO</td><td>45,48%</td><td>82,84%</td><td>73,01%</td></tr>
+<tr><td>MG</td><td>73,30%</td><td>-</td><td>97,37%</td></tr>
+<tr><td>PA</td><td>36,20%</td><td>74,11%</td><td>64,71%</td></tr>
+<tr><td>PB</td><td>45,35%</td><td>74,94%</td><td>65,54%</td></tr>
+<tr><td>PI</td><td>42,90%</td><td>71,99%</td><td>62,74%</td></tr>
+<tr><td>SE</td><td>38,45%</td><td>66,64%</td><td>57,68%</td></tr>
+<tr><td>TO</td><td>69,86%</td><td>104,44%</td><td>93,45%</td></tr>
+</table>
 
-<table><tr><td colspan="4">             <p>     <strong>      ANEXO III do Convênio ICMS 91/02     </strong>    </p>   </td>  </tr><tr><td colspan="4">            <p>     OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS    </p>   </td>  </tr><tr><td rowspan="4">            <p>     UF    </p>   </td>   <td colspan="3" rowspan="2">            <p>     Álcool Hidratado    </p>   </td>  </tr><tr></tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td colspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     78,70%    </p>   </td>   <td>            <p>     115,08%    </p>   </td>   <td>            <p>     103,52%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     43,32%    </p>   </td>   <td>            <p>     77,72%    </p>   </td>   <td>            <p>     68,16%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     73,79%    </p>   </td>   <td>            <p>     109,16%    </p>   </td>   <td>            <p>     97,92%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     55,73%    </p>   </td>   <td>            <p>     87,43%    </p>   </td>   <td>            <p>     77,36%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     45,48%    </p>   </td>   <td>            <p>     82,84%    </p>   </td>   <td>            <p>     73,01%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     73,30%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     97,37%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     36,20%    </p>   </td>   <td>            <p>     74,11%    </p>   </td>   <td>            <p>     64,71%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     45,35%    </p>   </td>   <td>            <p>     74,94%    </p>   </td>   <td>            <p>     65,54%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     42,90%    </p>   </td>   <td>            <p>     71,99%    </p>   </td>   <td>            <p>     62,74%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     38,45%    </p>   </td>   <td>            <p>     66,64%    </p>   </td>   <td>            <p>     57,68%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     69,86%    </p>   </td>   <td>            <p>     104,44%    </p>   </td>   <td>            <p>     93,45%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4"><strong>ANEXO III do Convênio ICMS 91/02</strong></td></tr>
+<tr><td colspan="4">OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS</td></tr>
+<tr><td rowspan="4">UF</td><td colspan="3" rowspan="2">Álcool Hidratado</td></tr>
+<tr></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>AP</td><td>78,70%</td><td>115,08%</td><td>103,52%</td></tr>
+<tr><td>CE</td><td>43,32%</td><td>77,72%</td><td>68,16%</td></tr>
+<tr><td>DF</td><td>73,79%</td><td>109,16%</td><td>97,92%</td></tr>
+<tr><td>ES</td><td>55,73%</td><td>87,43%</td><td>77,36%</td></tr>
+<tr><td>GO</td><td>45,48%</td><td>82,84%</td><td>73,01%</td></tr>
+<tr><td>MG</td><td>73,30%</td><td>-</td><td>97,37%</td></tr>
+<tr><td>PA</td><td>36,20%</td><td>74,11%</td><td>64,71%</td></tr>
+<tr><td>PB</td><td>45,35%</td><td>74,94%</td><td>65,54%</td></tr>
+<tr><td>PI</td><td>42,90%</td><td>71,99%</td><td>62,74%</td></tr>
+<tr><td>SE</td><td>38,45%</td><td>66,64%</td><td>57,68%</td></tr>
+<tr><td>TO</td><td>69,86%</td><td>104,44%</td><td>93,45%</td></tr>
+</table>
 
-<table><tr><td colspan="4">                      <p>     ANEXO V do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="4">            <p>     OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS    </p>   </td>  </tr><tr><td rowspan="4">            <p>     UF    </p>   </td>   <td colspan="3" rowspan="2">            <p>     Álcool Hidratado    </p>   </td>  </tr><tr></tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td colspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     AC    </p>   </td>   <td>            <p>     125,00%    </p>   </td>   <td>            <p>     125,00%    </p>   </td>   <td>            <p>     125,00%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     67,01%    </p>   </td>   <td>            <p>     107,09%    </p>   </td>   <td>            <p>     95,96%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     43,32%    </p>   </td>   <td>            <p>     77,72%    </p>   </td>   <td>            <p>     68,16%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     64,19%    </p>   </td>   <td>            <p>     103,60%    </p>   </td>   <td>            <p>     92,65%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     46,98%    </p>   </td>   <td>            <p>     82,26%    </p>   </td>   <td>            <p>     72,46%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     45,48%    </p>   </td>   <td>            <p>     82,84%    </p>   </td>   <td>            <p>     73,01%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     63,37%    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     91,69%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     25,32%    </p>   </td>   <td>            <p>     66,50%    </p>   </td>   <td>            <p>     57,55%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     35,89%    </p>   </td>   <td>            <p>     68,51%    </p>   </td>   <td>            <p>     59,45%    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     36,10%    </p>   </td>   <td>            <p>     68,76%    </p>   </td>   <td>            <p>     59,69%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     33,21%    </p>   </td>   <td>            <p>     65,19%    </p>   </td>   <td>            <p>     56,31%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     29,14%    </p>   </td>   <td>            <p>     60,14%    </p>   </td>   <td>            <p>     51,53%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     59,02%    </p>   </td>   <td>            <p>     97,18%    </p>   </td>   <td>            <p>     86,58%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">ANEXO V do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="4">OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS</td></tr>
+<tr><td rowspan="4">UF</td><td colspan="3" rowspan="2">Álcool Hidratado</td></tr>
+<tr></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>AC</td><td>125,00%</td><td>125,00%</td><td>125,00%</td></tr>
+<tr><td>AP</td><td>67,01%</td><td>107,09%</td><td>95,96%</td></tr>
+<tr><td>CE</td><td>43,32%</td><td>77,72%</td><td>68,16%</td></tr>
+<tr><td>DF</td><td>64,19%</td><td>103,60%</td><td>92,65%</td></tr>
+<tr><td>ES</td><td>46,98%</td><td>82,26%</td><td>72,46%</td></tr>
+<tr><td>GO</td><td>45,48%</td><td>82,84%</td><td>73,01%</td></tr>
+<tr><td>MG</td><td>63,37%</td><td>-</td><td>91,69%</td></tr>
+<tr><td>PA</td><td>25,32%</td><td>66,50%</td><td>57,55%</td></tr>
+<tr><td>PB</td><td>35,89%</td><td>68,51%</td><td>59,45%</td></tr>
+<tr><td>PE</td><td>36,10%</td><td>68,76%</td><td>59,69%</td></tr>
+<tr><td>PI</td><td>33,21%</td><td>65,19%</td><td>56,31%</td></tr>
+<tr><td>SE</td><td>29,14%</td><td>60,14%</td><td>51,53%</td></tr>
+<tr><td>TO</td><td>59,02%</td><td>97,18%</td><td>86,58%</td></tr>
+</table>
 
 **Cláusula terceira**
 

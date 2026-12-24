@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Manoel Urbano</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>16/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010771/2021-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Ruy Barbosa</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>066</p></td>      <td rowspan="1" colspan="1"><p>03/12/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010401/2020-77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>São José das Missões</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>006</p></td>      <td rowspan="1" colspan="1"><p>26/01/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010795/2021-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Vera Cruz</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>6.641</p></td>      <td rowspan="1" colspan="1"><p>18/01/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010766/2021-82</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AC | Manoel Urbano | Inundações - 1.2.1.0.0 | 20 | 16/02/2021 | 59051.010771/2021-95 |
+| RN | Ruy Barbosa | Seca - 1.4.1.2.0 | 066 | 03/12/2020 | 59051.010401/2020-77 |
+| RS | São José das Missões | Estiagem - 1.4.1.1.0 | 006 | 26/01/2021 | 59051.010795/2021-44 |
+| RS | Vera Cruz | Estiagem - 1.4.1.1.0 | 6.641 | 18/01/2021 | 59051.010766/2021-82 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

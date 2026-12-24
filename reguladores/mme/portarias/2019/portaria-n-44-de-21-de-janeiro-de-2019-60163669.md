@@ -115,14 +115,58 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Paulo Alexandre Coelho Abranches</p> 			</td> 			<td> 			<p>CPF: 063.234.517-94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Anderson Bragagnolo</p> 			</td> 			<td> 			<p>CPF: 042.487.109-27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Uipiquer Gomes dos Santos</p> 			</td> 			<td> 			<p>CPF: 110.910.958-09</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>132.001.320,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>32.492.630,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>38.585.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>203.078.950,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>119.791.200,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>29.487.060,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>35.015.890,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>184.294.150,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 23 de outubro de 2022 a 23 de novembro de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Paulo Alexandre Coelho Abranches</td><td>CPF: 063.234.517-94</td></tr>
+<tr><td>Responsável técnico: Anderson Bragagnolo</td><td>CPF: 042.487.109-27</td></tr>
+<tr><td>Contador: Uipiquer Gomes dos Santos</td><td>CPF: 110.910.958-09</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>132.001.320,00</td></tr>
+<tr><td>Serviços</td><td>32.492.630,00</td></tr>
+<tr><td>Outros</td><td>38.585.000,00</td></tr>
+<tr><td>Total (1)</td><td>203.078.950,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>119.791.200,00</td></tr>
+<tr><td>Serviços</td><td>29.487.060,00</td></tr>
+<tr><td>Outros</td><td>35.015.890,00</td></tr>
+<tr><td>Total (2)</td><td>184.294.150,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 23 de outubro de 2022 a 23 de novembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social</p>  			<p>VDB F3 Geração de Energia S.A.</p>  			<p>Parque Eólico VDB DEV Ltda.</p> 			</td> 			<td> 			<p>CNPJ</p>  			<p>27.074.078/0001-07</p>  			<p>26.866.481/0001-06</p> 			</td> 			<td> 			<p>Participação</p>  			<p>99,99 %</p>  			<p>0,01 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>VDB F3 Geração de Energia S.A.<br>Parque Eólico VDB DEV Ltda.</td><td>CNPJ<br>27.074.078/0001-07<br>26.866.481/0001-06</td><td>Participação<br>99,99 %<br>0,01 %</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos da Bahia XIV</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Aerogerador</p> 			</td> 			<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>234.429</p> 			</td> 			<td> 			<p>8.665.794</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>234.313</p> 			</td> 			<td> 			<p>8.665.644</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>236.852</p> 			</td> 			<td> 			<p>8.663.717</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>235.646</p> 			</td> 			<td> 			<p>8.663.498</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>235.563</p> 			</td> 			<td> 			<p>8.663.334</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>235.601</p> 			</td> 			<td> 			<p>8.663.134</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>236.011</p> 			</td> 			<td> 			<p>8.662.810</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>235.922</p> 			</td> 			<td> 			<p>8.662.641</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>235.808</p> 			</td> 			<td> 			<p>8.662.361</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>235.704</p> 			</td> 			<td> 			<p>8.662.202</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>235.666</p> 			</td> 			<td> 			<p>8.662.029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>236.155</p> 			</td> 			<td> 			<p>8.661.565</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>236.161</p> 			</td> 			<td> 			<p>8.661.355</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>236.202</p> 			</td> 			<td> 			<p>8.661.137</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>236.323</p> 			</td> 			<td> 			<p>8.660.888</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>236.792</p> 			</td> 			<td> 			<p>8.660.566</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos da Bahia XIV</td></tr>
+<tr><td rowspan="2">Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>234.429</td><td>8.665.794</td></tr>
+<tr><td>2</td><td>234.313</td><td>8.665.644</td></tr>
+<tr><td>3</td><td>236.852</td><td>8.663.717</td></tr>
+<tr><td>4</td><td>235.646</td><td>8.663.498</td></tr>
+<tr><td>5</td><td>235.563</td><td>8.663.334</td></tr>
+<tr><td>6</td><td>235.601</td><td>8.663.134</td></tr>
+<tr><td>7</td><td>236.011</td><td>8.662.810</td></tr>
+<tr><td>8</td><td>235.922</td><td>8.662.641</td></tr>
+<tr><td>9</td><td>235.808</td><td>8.662.361</td></tr>
+<tr><td>10</td><td>235.704</td><td>8.662.202</td></tr>
+<tr><td>11</td><td>235.666</td><td>8.662.029</td></tr>
+<tr><td>12</td><td>236.155</td><td>8.661.565</td></tr>
+<tr><td>13</td><td>236.161</td><td>8.661.355</td></tr>
+<tr><td>14</td><td>236.202</td><td>8.661.137</td></tr>
+<tr><td>15</td><td>236.323</td><td>8.660.888</td></tr>
+<tr><td>16</td><td>236.792</td><td>8.660.566</td></tr>
+</table>
 
 Fuso/Datum: 24S/SIRGAS2000.

@@ -27,11 +27,15 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAFETY SYSTEM TECHNOLOGY CONSULTORIA EM TECNOLOGIA DA INFORMATICA EIRELI</p></td>      <td rowspan="1" colspan="1"><p>21.610.140/0001-51</p></td>     </tr>    </tbody>   </table>
+| NOME EMPRESARIAL | CNPJ |
+| --- | --- |
+| SAFETY SYSTEM TECHNOLOGY CONSULTORIA EM TECNOLOGIA DA INFORMATICA EIRELI | 21.610.140/0001-51 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAFETY SYSTEM TECHNOLOGY CONSULTORIA EM TECNOLOGIA DA INFORMATICA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>21.610.140/0001-51</p></td>     </tr>    </tbody>   </table>
+| NOME EMPRESARIAL | CNPJ |
+| --- | --- |
+| SAFETY SYSTEM TECHNOLOGY CONSULTORIA EM TECNOLOGIA DA INFORMATICA LTDA. | 21.610.140/0001-51 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,11 +23,21 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$ 373.000,00 (trezentos e setenta e três mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p><p>6.3.1</p><p>6.3.1.3</p><p>6.3.1.3.01</p><p>6.3.1.3.02</p><p>6.3.1.9</p><p>6.3.1.9.01</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p><p>Despesas correntes</p><p>Uso de bens e serviços</p><p>Material de consumo</p><p>Serviços</p><p>Outras Despesas Correntes</p><p>Demais Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>373.000,00</p><p>373.000,00</p><p>205.911,00</p><p>45.000,00</p><p>160.911,00</p><p>167.089,00</p><p>167.089,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>373.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3<br>6.3.1<br>6.3.1.3<br>6.3.1.3.01<br>6.3.1.3.02<br>6.3.1.9<br>6.3.1.9.01</td><td>Execução da despesa<br>Despesas correntes<br>Uso de bens e serviços<br>Material de consumo<br>Serviços<br>Outras Despesas Correntes<br>Demais Despesas Correntes</td><td>373.000,00<br>373.000,00<br>205.911,00<br>45.000,00<br>160.911,00<br>167.089,00<br>167.089,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>373.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p><p>6.3.1</p><p>6.3.1.3</p><p>6.3.1.3.01</p><p>6.3.1.5</p><p>6.3.1.5.01</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p><p>Despesas correntes</p><p>Uso de Bens e Serviços</p><p>Material de Consumo</p><p>Transferências Correntes</p><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>373.000,00</p><p>373.000,00</p><p>100.000,00</p><p>100.000,00</p><p>273.000,00</p><p>273.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>373.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3<br>6.3.1<br>6.3.1.3<br>6.3.1.3.01<br>6.3.1.5<br>6.3.1.5.01</td><td>Execução da despesa<br>Despesas correntes<br>Uso de Bens e Serviços<br>Material de Consumo<br>Transferências Correntes<br>Subvenções</td><td>373.000,00<br>373.000,00<br>100.000,00<br>100.000,00<br>273.000,00<br>273.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>373.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 12 de abril de 2024.
 

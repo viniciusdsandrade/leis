@@ -47,11 +47,23 @@ Versão 3.0
 
 CONTROLE DE ALTERAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato que aprovou a alteração</p></td>      <td rowspan="1" colspan="1"><p>Item alterado</p></td>      <td rowspan="1" colspan="1"><p>Descrição da alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN ITI nº 10, de 20.05.2021</p><p>Versão 3.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Revisão e consolidação conforme o Decreto nº 10.139, de 28 de novembro de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrução Normativa nº 04, de 11 de dezembro de 2007</p><p>Versão 2.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova a versão 2.0 do DOC-ICP-10.04.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrução Normativa nº 09, de 18 de maio de 2006</p><p>Versão 1.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova a versão 1.0 do DOC-ICP-10.04.</p></td>     </tr>    </tbody>   </table>
+| Ato que aprovou a alteração | Item alterado | Descrição da alteração |
+| --- | --- | --- |
+| IN ITI nº 10, de 20.05.2021<br>Versão 3.0 |  | Revisão e consolidação conforme o Decreto nº 10.139, de 28 de novembro de 2019. |
+| Instrução Normativa nº 04, de 11 de dezembro de 2007<br>Versão 2.0 |  | Aprova a versão 2.0 do DOC-ICP-10.04. |
+| Instrução Normativa nº 09, de 18 de maio de 2006<br>Versão 1.0 |  | Aprova a versão 1.0 do DOC-ICP-10.04. |
 
 LISTA DE SIGLAS E ACRÔNIMOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Autoridade Certificadora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CG ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>Comitê Gestor da ICP-Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura de Chaves Públicas Brasileira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITI</p></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Tecnologia da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEA</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Ensaios e Auditoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MCT</p></td>      <td rowspan="1" colspan="1"><p>Manual de Condutas Técnicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NSH</p></td>      <td rowspan="1" colspan="1"><p>Nível de Segurança de Homologação</p></td>     </tr>    </tbody>   </table>
+| SIGLA | DESCRIÇÃO |
+| --- | --- |
+| AC | Autoridade Certificadora |
+| CG ICP-Brasil | Comitê Gestor da ICP-Brasil |
+| ICP-Brasil | Infraestrutura de Chaves Públicas Brasileira |
+| ITI | Instituto Nacional de Tecnologia da Informação |
+| LEA | Laboratório de Ensaios e Auditoria |
+| MCT | Manual de Condutas Técnicas |
+| NSH | Nível de Segurança de Homologação |
 
 1 DISPOSIÇÕES GERAIS
 
@@ -121,12 +133,25 @@ c) MANUAL DE CONDUTAS TÉCNICAS 6 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVA
 
 6.1 Os documentos abaixo são aprovados por Resoluções do Comitê Gestor da ICP-Brasil, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as resoluções que os aprovaram.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REF.</p></td>      <td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[1]</p></td>      <td rowspan="1" colspan="1"><p>REGULAMENTO PARA HOMOLOGAÇÃO DE SISTEMAS E EQUIPAMENTOS DE CERTIFICAÇÃO DIGITAL NA ICP-BRASIL</p><p>Aprovado pela Resolução nº 36, de 21 de outubro de 2004</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-10</p></td>     </tr>    </tbody>   </table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [1] | REGULAMENTO PARA HOMOLOGAÇÃO DE SISTEMAS E EQUIPAMENTOS DE CERTIFICAÇÃO DIGITAL NA ICP-BRASIL<br>Aprovado pela Resolução nº 36, de 21 de outubro de 2004 | DOC-ICP-10 |
 
 6.2 Os documentos abaixo são aprovados por Instrução Normativa da AC Raiz, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as instruções normativas que os aprovaram.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REF.</p></td>      <td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[2]</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS ADMINISTRATIVOS PARA HOMOLOGAÇÃO NA ICP-BRASIL</p><p>Aprovado pela Instrução Normativa nº 02, de 13 de abril de 2005.</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-10.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[10]</p></td>      <td rowspan="1" colspan="1"><p>ESTRUTURA NORMATIVA TÉCNICA E NÍVEIS DE SEGURANÇA DE HOMOLOGAÇÃO NA ICP-BRASIL</p><p>Aprovado pela Instrução Normativa nº 02, de 14 de fevereiro de 2006</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-10.02</p></td>     </tr>    </tbody>   </table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [2] | PROCEDIMENTOS ADMINISTRATIVOS PARA HOMOLOGAÇÃO NA ICP-BRASIL<br>Aprovado pela Instrução Normativa nº 02, de 13 de abril de 2005. | DOC-ICP-10.01 |
+| [10] | ESTRUTURA NORMATIVA TÉCNICA E NÍVEIS DE SEGURANÇA DE HOMOLOGAÇÃO NA ICP-BRASIL<br>Aprovado pela Instrução Normativa nº 02, de 14 de fevereiro de 2006 | DOC-ICP-10.02 |
 
 6.3 Os documentos abaixo são aprovados pela AC Raiz, podendo ser alterados, quando necessário, mediante publicação de uma nova versão no sítio http://www.iti.gov.br.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REF.</p></td>      <td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[3]</p></td>      <td rowspan="1" colspan="1"><p>FORMULÁRIO DE DEPÓSITO DE SISTEMA OU EQUIPAMENTO DE CERTIFICAÇÃO DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>ADE-ICP-10.03.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[4]</p></td>      <td rowspan="1" colspan="1"><p>MANUAL DE CONDUTAS TÉCNICAS 4 - VOLUME I: REQUISITOS, MATERIAIS E DOCUMENTOS TÉCNICOS PARA HOMOLOGAÇÃO DE SOFTWARES DE ASSINATURA DIGITAL NO ÂMBITO DA ICP-BRASIL.</p></td>      <td rowspan="1" colspan="1"><p>MCT 4 - Vol. I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[5]</p></td>      <td rowspan="1" colspan="1"><p>MANUAL DE CONDUTAS TÉCNICAS 5 - VOLUME I: REQUISITOS, MATERIAIS E DOCUMENTOS TÉCNICOS PARA HOMOLOGAÇÃO DE SOFTWARES DE AUTENTICAÇÃO NO ÂMBITO DA ICP-BRASIL.</p></td>      <td rowspan="1" colspan="1"><p>MCT 5 - Vol. I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[6]</p></td>      <td rowspan="1" colspan="1"><p>MANUAL DE CONDUTAS TÉCNICAS 6 - VOLUME I: REQUISITOS, MATERIAIS E DOCUMENTOS TÉCNICOS PARA HOMOLOGAÇÃO DE SOFTWARES DE SIGILO NO ÂMBITO DA ICP-BRASIL.</p></td>      <td rowspan="1" colspan="1"><p>MCT 6 - Vol.I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[7]</p></td>      <td rowspan="1" colspan="1"><p>MANUAL DE CONDUTAS TÉCNICAS 4 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVALIAÇÃO DE CONFORMIDADE AOS REQUISITOS TÉCNICOS DE SOFTWARES DE ASSINATURA DIGITAL NO ÂMBITO DA ICP-BRASIL</p></td>      <td rowspan="1" colspan="1"><p>MCT 4 - Vol.II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[8]</p></td>      <td rowspan="1" colspan="1"><p>MANUAL DE CONDUTAS TÉCNICAS 5 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVALIAÇÃO DE CONFORMIDADE AOS REQUISITOS TÉCNICOS DE SOFTWARES DE AUTENTICAÇÃO NO ÂMBITO DA ICP-BRASIL</p></td>      <td rowspan="1" colspan="1"><p>MCT 5 - Vol.II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[9]</p></td>      <td rowspan="1" colspan="1"><p>MANUAL DE CONDUTAS TÉCNICAS 6 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVALIAÇÃO DE CONFORMIDADE AOS REQUISITOS TÉCNICOS DE SOFTWARES DE SIGILO NO ÂMBITO DA ICP-BRASIL</p></td>      <td rowspan="1" colspan="1"><p>MCT 6 - Vol.II</p></td>     </tr>    </tbody>   </table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [3] | FORMULÁRIO DE DEPÓSITO DE SISTEMA OU EQUIPAMENTO DE CERTIFICAÇÃO DIGITAL | ADE-ICP-10.03.A |
+| [4] | MANUAL DE CONDUTAS TÉCNICAS 4 - VOLUME I: REQUISITOS, MATERIAIS E DOCUMENTOS TÉCNICOS PARA HOMOLOGAÇÃO DE SOFTWARES DE ASSINATURA DIGITAL NO ÂMBITO DA ICP-BRASIL. | MCT 4 - Vol. I |
+| [5] | MANUAL DE CONDUTAS TÉCNICAS 5 - VOLUME I: REQUISITOS, MATERIAIS E DOCUMENTOS TÉCNICOS PARA HOMOLOGAÇÃO DE SOFTWARES DE AUTENTICAÇÃO NO ÂMBITO DA ICP-BRASIL. | MCT 5 - Vol. I |
+| [6] | MANUAL DE CONDUTAS TÉCNICAS 6 - VOLUME I: REQUISITOS, MATERIAIS E DOCUMENTOS TÉCNICOS PARA HOMOLOGAÇÃO DE SOFTWARES DE SIGILO NO ÂMBITO DA ICP-BRASIL. | MCT 6 - Vol.I |
+| [7] | MANUAL DE CONDUTAS TÉCNICAS 4 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVALIAÇÃO DE CONFORMIDADE AOS REQUISITOS TÉCNICOS DE SOFTWARES DE ASSINATURA DIGITAL NO ÂMBITO DA ICP-BRASIL | MCT 4 - Vol.II |
+| [8] | MANUAL DE CONDUTAS TÉCNICAS 5 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVALIAÇÃO DE CONFORMIDADE AOS REQUISITOS TÉCNICOS DE SOFTWARES DE AUTENTICAÇÃO NO ÂMBITO DA ICP-BRASIL | MCT 5 - Vol.II |
+| [9] | MANUAL DE CONDUTAS TÉCNICAS 6 - VOLUME II: PROCEDIMENTOS DE ENSAIOS PARA AVALIAÇÃO DE CONFORMIDADE AOS REQUISITOS TÉCNICOS DE SOFTWARES DE SIGILO NO ÂMBITO DA ICP-BRASIL | MCT 6 - Vol.II |

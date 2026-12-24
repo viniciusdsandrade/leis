@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>684.</p> </td> <td> <p>ALL PARTS AVIATION LTDA</p> <p>CNPJ: 48.892.613/0001-07</p> <p>IE: 653.200.542.117</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>684.</td><td>ALL PARTS AVIATION LTDA<br>CNPJ: 48.892.613/0001-07<br>IE: 653.200.542.117</td></tr>
+</table>
 
 ”.
 

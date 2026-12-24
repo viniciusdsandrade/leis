@@ -39,7 +39,16 @@ III -remanejar o valor de R$ 436.356,00 (quatrocentos e trinta e seis mil, treze
 
 **Art. 7º** Aprovar Calendário do segundo semestre para as Reuniões das Comissões, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº da Reunião</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Tipo/Comissão</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Data</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>113ª</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Reunião Ordinária</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>14/09/2022</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Reunião das Comissões</strong></p></td>      <td rowspan="1" colspan="1"><p>Políticas Públicas</p></td>      <td rowspan="1" colspan="1"><p>23/08/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Normas</p></td>      <td rowspan="1" colspan="1"><p>24/08/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Orçamento e Finanças</p></td>      <td rowspan="1" colspan="1"><p>25/08/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>114ª</p></td>      <td rowspan="1" colspan="1"><p><strong>Reunião Ordinária</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>07/12/2022</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Reunião das Comissões</strong></p></td>      <td rowspan="1" colspan="1"><p>Políticas Públicas</p></td>      <td rowspan="1" colspan="1"><p>16/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Normas</p></td>      <td rowspan="1" colspan="1"><p>17/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Orçamento e Finanças</p></td>      <td rowspan="1" colspan="1"><p>18/11/2022</p></td>     </tr>    </tbody>   </table>
+| **Nº da Reunião** | **Tipo/Comissão** | **Data** |
+| --- | --- | --- |
+| **113ª** | **Reunião Ordinária** | **14/09/2022** |
+| **Reunião das Comissões** | Políticas Públicas | 23/08/2022 |
+|  | Normas | 24/08/2022 |
+|  | Orçamento e Finanças | 25/08/2022 |
+| 114ª | **Reunião Ordinária** | **07/12/2022** |
+| **Reunião das Comissões** | Políticas Públicas | 16/11/2022 |
+|  | Normas | 17/11/2022 |
+|  | Orçamento e Finanças | 18/11/2022 |
 
 **Art. 8º** Esta Resolução entra em vigor na data de sua publicação.
 

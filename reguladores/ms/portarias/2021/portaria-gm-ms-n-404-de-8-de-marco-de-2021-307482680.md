@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE EMAESM</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260515</p></td>      <td rowspan="1" colspan="1"><p>DORMENTES</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL NOSSA SENHORA DA PAZ</p></td>      <td rowspan="1" colspan="1"><p>2350289</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>98914</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$</p><p>144.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO DE EMAESM | VALOR A SER DEDUZIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260515 | DORMENTES | HOSPITAL MUNICIPAL NOSSA SENHORA DA PAZ | 2350289 | MUNICIPAL | 98914 | 1 | R$<br>144.000,00 |

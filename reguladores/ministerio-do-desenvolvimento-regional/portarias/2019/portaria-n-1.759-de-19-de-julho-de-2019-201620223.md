@@ -23,7 +23,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ROMPIMENTO/COLAPSO DE BARRAGENS, COBRADE: 2.4.2.0.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Angicos</p></td></tr><tr><td><p>02</p></td><td><p>Fernando Pedroza</p></td></tr><tr><td><p>03</p></td><td><p>Ipanguaçu</p></td></tr><tr><td><p>04</p></td><td><p>Santana do Matos</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Angicos |
+| 02 | Fernando Pedroza |
+| 03 | Ipanguaçu |
+| 04 | Santana do Matos |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

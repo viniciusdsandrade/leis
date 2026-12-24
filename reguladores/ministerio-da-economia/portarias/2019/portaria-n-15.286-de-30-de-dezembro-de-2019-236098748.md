@@ -31,4 +31,33 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>1.610.134.458</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E81</p></td><td><p>Benefícios Previdenciários Urbanos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.610.134.458</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E81 0001</p></td><td><p>Benefícios Previdenciários Urbanos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.610.134.458</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>154</p></td><td><p>1.610.134.458</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.610.134.458</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.610.134.458</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>1.610.134.458</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 009W</p></td><td><p>Compensação Previdenciária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>467.068.276</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 009W 0001</p></td><td><p>Compensação Previdenciária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>467.068.276</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>154</p></td><td><p>467.068.276</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82</p></td><td><p>Benefícios Previdenciários Rurais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.143.066.182</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82 0001</p></td><td><p>Benefícios Previdenciários Rurais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.143.066.182</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>154</p></td><td><p>1.143.066.182</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.610.134.458</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.610.134.458</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2061 | Previdência Social | 1.610.134.458 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E81 | Benefícios Previdenciários Urbanos |  |  |  |  |  |  | 1.610.134.458 |
+| 09 271 | 2061 0E81 0001 | Benefícios Previdenciários Urbanos - Nacional |  |  |  |  |  |  | 1.610.134.458 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 154 | 1.610.134.458 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.610.134.458 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.610.134.458 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2061 | Previdência Social | 1.610.134.458 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 009W | Compensação Previdenciária |  |  |  |  |  |  | 467.068.276 |
+| 09 271 | 2061 009W 0001 | Compensação Previdenciária - Nacional |  |  |  |  |  |  | 467.068.276 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 154 | 467.068.276 |
+| 09 271 | 2061 0E82 | Benefícios Previdenciários Rurais |  |  |  |  |  |  | 1.143.066.182 |
+| 09 271 | 2061 0E82 0001 | Benefícios Previdenciários Rurais - Nacional |  |  |  |  |  |  | 1.143.066.182 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 154 | 1.143.066.182 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.610.134.458 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.610.134.458 |  |  |  |  |  |  |  |  |

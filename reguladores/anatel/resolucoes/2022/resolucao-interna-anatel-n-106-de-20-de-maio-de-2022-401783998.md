@@ -41,7 +41,11 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.040139/2022-35, resolve
 
 **Art. 6º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade após a</strong></p><p><strong>Resolução Interna nº 106/2022</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade proposta</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE-IV</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>268</p></td>      <td rowspan="1" colspan="1"><p>273</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Quantidade após a**<br>**Resolução Interna nº 106/2022** | **Quantidade proposta** |
+| --- | --- | --- |
+| CGE-IV | 4 | 3 |
+| CCT-III | 95 | 93 |
+| CCT-IV | 268 | 273 |
 
 **Art. 7º** Esta Resolução Interna entrará em vigor na data da sua publicação no Diário Oficial da União, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

@@ -61,7 +61,8 @@ Valor Global: R$
 
 Bolsas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>Duração:</p></td>      <td rowspan="1" colspan="1"><p>Quantidade:</p></td>     </tr>    </tbody>   </table>
+| Modalidade: | Duração: | Quantidade: |
+| --- | --- | --- |
 
 O Representante da Instituição de Execução, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, (nome) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_(Nº CPF ou PASSAPORTE, se estrangeiro) sabedor de que a presente CONCESSÃO constitui aporte financeiro com encargos em prol do desenvolvimento científico, tecnológico e de inovação do País e, considerando a necessidade de prestar contas do recurso público utilizado, conforme legislação vigente, declara que leu e aceitou integralmente os termos deste documento e as Condições Gerais a seguir, comprometendo-se a cumpri-los fielmente, não podendo, em nenhuma hipótese, deles alegar desconhecimento.
 

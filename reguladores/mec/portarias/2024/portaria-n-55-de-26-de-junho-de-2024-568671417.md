@@ -23,25 +23,49 @@ O Instituto Federal de Educação. Ciência e Tecnologia da Bahia, campus Jacobi
 
 Área: Educação Física - 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISMILLA DOS SANTOS SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,3</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINÍCIUS DE SANTANA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELEN SHIRLEIDE SOUZA DA SILVA PINTO</p></td>      <td rowspan="1" colspan="1"><p>6,9</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DAIARA NASCIMENTO ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>6,0</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MILENA SOUZA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| CRISMILLA DOS SANTOS SILVA | 7,3 | 1 |
+| VINÍCIUS DE SANTANA CONCEIÇÃO | 7,0 | 2 |
+| ELEN SHIRLEIDE SOUZA DA SILVA PINTO | 6,9 | 3 |
+| DAIARA NASCIMENTO ALMEIDA | 6,0 | 4 |
+| MILENA SOUZA MARTINS | 5,0 | 5 |
 
 Área: Física - 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEANE ALBINO LIMA</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELISEU DOS SANTOS LIMA</p></td>      <td rowspan="1" colspan="1"><p>7,5</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| JEANE ALBINO LIMA | 8,2 | 1 |
+| ELISEU DOS SANTOS LIMA | 7,5 | 2 |
 
 Área: Geografia - 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGDA ARILMA DOS SANTOS RIOS MATOS</p></td>      <td rowspan="1" colspan="1"><p>7,1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO MARCOS XAVIER DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,8</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REINALDO OLIVEIRA DANTAS JUNIOR*</p></td>      <td rowspan="1" colspan="1"><p>6,0</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISIS CÁSSIA SILVA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6,0</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIANA SILVA ANDRADE DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATHEUS SANTOS SILVA FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>5,6</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSIANE DE JESUS BRANDÃO</p></td>      <td rowspan="1" colspan="1"><p>5,4</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| AGDA ARILMA DOS SANTOS RIOS MATOS | 7,1 | 1 |
+| JOÃO MARCOS XAVIER DA SILVA | 6,8 | 2 |
+| REINALDO OLIVEIRA DANTAS JUNIOR\* | 6,0 | 3 |
+| ISIS CÁSSIA SILVA DOS SANTOS | 6,0 | 4 |
+| LUCIANA SILVA ANDRADE DOS SANTOS | 5,7 | 5 |
+| MATHEUS SANTOS SILVA FIGUEIREDO | 5,6 | 6 |
+| JOSIANE DE JESUS BRANDÃO | 5,4 | 7 |
 
 \*Critério de desempate: Item 7.5.1- Maior nota na Prova de Desempenho Didático Área: Geografia - 40h
 
 Área: Geografia - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIANA PEREIRA PETRONILIO DOS SANTO</p></td>      <td rowspan="1" colspan="1"><p>7,7</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANETE BELITARDO COUTINHO</p></td>      <td rowspan="1" colspan="1"><p>7,2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS DOS SANTOS DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>4,4</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| JULIANA PEREIRA PETRONILIO DOS SANTO | 7,7 | 1 |
+| JANETE BELITARDO COUTINHO | 7,2 | 2 |
+| LUCAS DOS SANTOS DE SOUZA | 4,4 | 3 |
 
 Área: Química - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificaçã o</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZ HENRIQUE SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,7</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAMON ALMEIDA MONTENEGRO</p></td>      <td rowspan="1" colspan="1"><p>6,6</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificaçã o |
+| --- | --- | --- |
+| LUIZ HENRIQUE SILVA | 7,7 | 1 |
+| RAMON ALMEIDA MONTENEGRO | 6,6 | 2 |
 
 Luzia Matos Mota
 

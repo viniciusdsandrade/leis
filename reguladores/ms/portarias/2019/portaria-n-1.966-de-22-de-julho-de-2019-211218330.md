@@ -55,8 +55,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP</p></td><td><p>2082225</p></td><td><p>ESTADUAL</p></td><td><p>15.083</p></td><td><p>UTI</p></td><td><p>26.96 - UTI I ADULTO</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>6</p></td><td><p>595.189,44</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR | CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO | Nº DE LEITOS EXISTENTES | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP | 2082225 | ESTADUAL | 15.083 | UTI | 26.96 - UTI I ADULTO | 26.01 - UTI II ADULTO | 6 | 595.189,44 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP</p></td><td><p>2082225</p></td><td><p>ESTADUAL</p></td><td><p>15.085</p></td><td><p>UTI</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>4</p></td><td><p>1.051.200,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP | 2082225 | ESTADUAL | 15.085 | UTI | 26.01 - UTI II ADULTO | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 4 | 1.051.200,00 |

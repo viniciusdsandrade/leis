@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 9\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Plansoft Informática Ltda     </p>    </td>    <td>     <p>      02.175.277/0001-80     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FSO0732010, nome: ePDV, versão: 2.5.2, código MD-5:  6e9ee99d2504011160d54987e80e978a     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Plansoft Informática Ltda | 02.175.277/0001-80 | Laudo de Análise Funcional de PAF-ECF número FSO0732010, nome: ePDV, versão: 2.5.2, código MD-5: 6e9ee99d2504011160d54987e80e978a |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

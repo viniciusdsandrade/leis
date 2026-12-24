@@ -31,4 +31,6 @@ RAUL DOS SANTOS GOMES PEREIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realizar Pesquisa e Seleção para Auditoria Fiscal</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>0,83</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| Realizar Pesquisa e Seleção para Auditoria Fiscal | 1,00 | 0,83 |

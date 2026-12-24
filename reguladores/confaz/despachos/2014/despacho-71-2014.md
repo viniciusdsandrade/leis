@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     POWER SOFT INFORMATICA LTDA ME    </p>   </td>   <td>    <p>     01.195.419/0001-09    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FAE0092014, nome: AF700, versão: 1.02, código MD-5:  14ADEB5F3E8FE728B0C5E24918D73321    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| POWER SOFT INFORMATICA LTDA ME | 01.195.419/0001-09 | Laudo de Análise Funcional de PAF-ECF número: FAE0092014, nome: AF700, versão: 1.02, código MD-5: 14ADEB5F3E8FE728B0C5E24918D73321 |
 
 2\. Fundação Visconde de Cairu - FVC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     LAP INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     08.067.852/0001-08    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FVC0092014, nome: LAPWIN10, versão: 5.0, código MD-5: LAPWIN10  AF22A81DDF24B7DEF31F8CC2A07B9CF2    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LAP INFORMÁTICA LTDA | 08.067.852/0001-08 | Laudo de Análise Funcional de PAF-ECF número FVC0092014, nome: LAPWIN10, versão: 5.0, código MD-5: LAPWIN10 AF22A81DDF24B7DEF31F8CC2A07B9CF2 |
 
 3\. Instituto Federal de Educação, Ciência e Tecnologiada Paraíba - IPB
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     INFONEXT SISTEMAS DE INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     08.661.663/0001-69    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  IPB0022014, nome: Orion PDV, versão: 2.0, código MD-5:  BB2C78A299D0D0283181E6FAF8E4CC3D    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFONEXT SISTEMAS DE INFORMÁTICA LTDA | 08.661.663/0001-69 | Laudo de Análise Funcional de PAF-ECF número IPB0022014, nome: Orion PDV, versão: 2.0, código MD-5: BB2C78A299D0D0283181E6FAF8E4CC3D |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

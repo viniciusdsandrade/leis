@@ -47,4 +47,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>PB</p></td><td><p>Pombal</p></td><td><p>251210</p></td><td><p>7041152</p></td><td><p>17621</p></td><td><p>Opção III</p></td><td><p>4 (médicos)</p></td><td><p>82.01</p></td><td><p>25000.205598/2014-66</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP-SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Pombal | 251210 | 7041152 | 17621 | Opção III | 4 (médicos) | 82.01 | 25000.205598/2014-66 | R$ 840.000,00 | Municipal |

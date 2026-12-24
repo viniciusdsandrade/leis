@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Tributação do Estado do
 
 **Art. 1º** O item 21 fica acrescido ao campo referente ao Estado do Rio Grande do Norte do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>45.832.752/0001-57</p></td>      <td rowspan="1" colspan="1"><p>20.610.917-2</p></td>      <td rowspan="1" colspan="1"><p>NION ENERGIA S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO NORTE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>21</td><td>RN</td><td>45.832.752/0001-57</td><td>20.610.917-2</td><td>NION ENERGIA S.A.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

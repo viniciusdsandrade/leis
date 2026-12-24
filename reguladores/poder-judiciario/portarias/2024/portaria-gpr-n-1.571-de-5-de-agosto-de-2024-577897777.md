@@ -21,11 +21,24 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores das Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5966</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Assessoria de Gestão de Metas do 2º Grau - ASGM</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5967</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Assessoria de Gestão de Metas do 2º Grau - ASGM</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>s/n</p></td>      <td rowspan="1" colspan="1"><p>saldo originário da Portaria GPR 1536, de 25/07/2024, publicada no DOU de 29/07/2024, Seção 1, fl. 207</p></td>      <td rowspan="1" colspan="1"><p>R$ 110,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.587,28</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>5966</td><td>FC-01 da Assessoria de Gestão de Metas do 2º Grau - ASGM</td><td>R$ 1.145,14</td></tr>
+<tr><td>2</td><td>5967</td><td>FC-02 da Assessoria de Gestão de Metas do 2º Grau - ASGM</td><td>R$ 1.331,52</td></tr>
+<tr><td>3</td><td>s/n</td><td>saldo originário da Portaria GPR 1536, de 25/07/2024, publicada no DOU de 29/07/2024, Seção 1, fl. 207</td><td>R$ 110,62</td></tr>
+<tr><td colspan="3">total</td><td>R$ 2.587,28</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação da Função Comissionada abaixo relacionada, destinando-a conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Assessoria de Gestão de Metas do 2º Grau - ASGM</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 78,98</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-05 da Assessoria de Gestão de Metas do 2º Grau - ASGM</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">total</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 78,98</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

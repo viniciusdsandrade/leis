@@ -37,4 +37,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa da UPA 24h</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta (R$)</p></td><td><p>Valor Repassado (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>Uberlândia</p></td><td><p>2010</p></td><td><p>nova</p></td><td><p>III</p></td><td><p>18431.312000/1100-05</p></td><td><p>25000.024509/2018-14</p></td><td><p>Portaria nº 2.915/GM/MS DOU 23/09/2010</p></td><td><p>2.600.000,00</p></td><td><p>1.950.000,00</p></td></tr></table>
+| UF | Município | Programa da UPA 24h | Categoria | Porte | Proposta | NUP-SEI | Portaria de Habilitação | Valor da Proposta (R$) | Valor Repassado (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Uberlândia | 2010 | nova | III | 18431.312000/1100-05 | 25000.024509/2018-14 | Portaria nº 2.915/GM/MS DOU 23/09/2010 | 2.600.000,00 | 1.950.000,00 |

@@ -25,7 +25,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Para
 
 **Art. 1º** Fica acrescido o item 2, no campo referente ao Estado do Paraná, do Anexo Único do Ato COTEPE/ICMS 02/20, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Unidade Federada: PARANÁ</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>2</p></td><td><p>PR</p></td><td><p>00.535.681/0001-92</p></td><td><p>100.05272-50</p></td><td><p>COMPANHIA PARANAENSE DE GÁS - COMPAGAS</p></td></tr></table>
+| Unidade Federada: PARANÁ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 2 | PR | 00.535.681/0001-92 | 100.05272-50 | COMPANHIA PARANAENSE DE GÁS - COMPAGAS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

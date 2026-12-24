@@ -23,7 +23,11 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa UTECH TECNOLOGIA LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 12.819.340/0001-28, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Tradutor (conversor) de protocolos para a interconexão de redes (gateway) com tecnologia celular.</p></td><td><p>MGC-22E; MGC-22E 3G.</p></td></tr><tr><td><p>Tradutor de protocolos para a interconexão de redes (gateway) com capacidade de comunicação com equipamentos analógicos.</p></td><td><p>MAT-41E; MGA-04E; MGA-08E; MGA-122E; MGA-103E; MGA-84E; MGA-80E; MGA160E; MMG-xxxA; MGA-xxHI.</p></td></tr><tr><td><p>Tradutor (conversor) de protocolos para a interconexão de redes (gateway).</p></td><td><p>MGS-1E; MGD-2E; MMG-xxE1.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Tradutor (conversor) de protocolos para a interconexão de redes (gateway) com tecnologia celular. | MGC-22E; MGC-22E 3G. |
+| Tradutor de protocolos para a interconexão de redes (gateway) com capacidade de comunicação com equipamentos analógicos. | MAT-41E; MGA-04E; MGA-08E; MGA-122E; MGA-103E; MGA-84E; MGA-80E; MGA160E; MMG-xxxA; MGA-xxHI. |
+| Tradutor (conversor) de protocolos para a interconexão de redes (gateway). | MGS-1E; MGD-2E; MMG-xxE1. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

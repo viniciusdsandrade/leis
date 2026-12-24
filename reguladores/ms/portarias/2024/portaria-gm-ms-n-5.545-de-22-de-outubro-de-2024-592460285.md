@@ -51,8 +51,18 @@ NÍSIA TRINDADE LIMA
 
 Anexo I UTIP SRAG
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS Nº</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE LEITOS UTIP AMPLIADOS ou CONVERTIDOS</p></td>      <td rowspan="1" colspan="1"><p>IMPACTO MENSAL</p></td>      <td rowspan="1" colspan="1"><p>IMPACTO TRIMESTRAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314520</p></td>      <td rowspan="1" colspan="1"><p>NOVA SERRANA</p></td>      <td rowspan="1" colspan="1"><p>202.495</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SAO JOSE DE NOVA SERRANA</p></td>      <td rowspan="1" colspan="1"><p>2143801</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 324.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 324.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>PROPOSTA SAIPS Nº</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>NÚMERO DE LEITOS UTIP AMPLIADOS ou CONVERTIDOS</td><td>IMPACTO MENSAL</td><td>IMPACTO TRIMESTRAL</td></tr>
+<tr><td>MG</td><td>314520</td><td>NOVA SERRANA</td><td>202.495</td><td>HOSPITAL SAO JOSE DE NOVA SERRANA</td><td>2143801</td><td>MUNICIPAL</td><td>2</td><td>R$ 108.000,00</td><td>R$ 324.000,00</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>2</td><td>R$ 108.000,00</td><td>R$ 324.000,00</td></tr>
+</table>
 
 ANEXO II LSVP SRAG
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS Nº</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE LEITOS SVP</p></td>      <td rowspan="1" colspan="1"><p>IMPACTO MENSAL</p></td>      <td rowspan="1" colspan="1"><p>IMPACTO TRIMESTRAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316470</p></td>      <td rowspan="1" colspan="1"><p>SAO SEBASTIAO DO PARAISO</p></td>      <td rowspan="1" colspan="1"><p>202.726</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE PARAISO</p></td>      <td rowspan="1" colspan="1"><p>2146525</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 81.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 81.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>PROPOSTA SAIPS Nº</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>NÚMERO DE LEITOS SVP</td><td>IMPACTO MENSAL</td><td>IMPACTO TRIMESTRAL</td></tr>
+<tr><td>MG</td><td>316470</td><td>SAO SEBASTIAO DO PARAISO</td><td>202.726</td><td>SANTA CASA DE PARAISO</td><td>2146525</td><td>MUNICIPAL</td><td>2</td><td>R$ 27.000,00</td><td>R$ 81.000,00</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>2</td><td>R$ 27.000,00</td><td>R$ 81.000,00</td></tr>
+</table>

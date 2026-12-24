@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69627/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69627/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69627"
-sha256_texto: "7a13ec11214c800a978d0d033971a0886ba37878ec809da1bcb9e4cacb55e0fb"
+sha256_texto: "1ec48866aabe54390f63614cd07806b811248014455609ee8a39fd53336f2073"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 21, de 13 de novembro de 2015
@@ -29,6 +29,8 @@ Art. 2~~º~~ Este Ato Declaratório entra em vigor na data de sua publicação.
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p> CEI</p>  			</td>  			<td>  				<p> PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MUNICÍPIO  				DE BITURUNA - PREFEITURA MUNICIPAL</p>  			</td>  			<td>  				<p>51.229.70841/78</p>  			</td>  			<td>  				<p> 13936.720227/2015-51</p>  			</td>  		</tr>  	</table>
+| CONTRIBUINTE | CEI | PROCESSO |
+| --- | --- | --- |
+| MUNICÍPIO DE BITURUNA - PREFEITURA MUNICIPAL | 51.229.70841/78 | 13936.720227/2015-51 |
 
 GUSTAVO LUIS HORN

@@ -27,16 +27,22 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Vitoriasoft do Brasil Ltda - ME</p> <p>Rua Carlos Martins, 380, Salas 201-203, Jardim Camburi</p> <p>Vitória/ES</p> <p>CEP: 29.090-060</p> </td> <td> <p>04.054.792/0001-38</p> <p></p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0012019</p> <p>Nome: VITORIASOFT FARMACIA</p> <p>Versão: 4.0.1.90</p> <p>Código MD5: db0f8d6b211fe3ba4a62cf179a0e2929 Checkout</p> <p>Data do término da análise: 16/01/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Vitoriasoft do Brasil Ltda - ME<br>Rua Carlos Martins, 380, Salas 201-203, Jardim Camburi<br>Vitória/ES<br>CEP: 29.090-060 | 04.054.792/0001-38 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0012019<br>Nome: VITORIASOFT FARMACIA<br>Versão: 4.0.1.90<br>Código MD5: db0f8d6b211fe3ba4a62cf179a0e2929 Checkout<br>Data do término da análise: 16/01/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alterdata Tecnologia em Informática  Ltda</p> <p>Rua Prefeito Sebastião Teixeira, 227, Centro</p> <p>Teresópolis/RJ</p> <p>CEP: 25.953-200</p> </td> <td> <p>36.462.778/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0012019</p> <p>Nome: PDV INTERFACENET</p> <p>Versão: 20.01</p> <p>Código MD5: 9D42E5A1A2889DA0FDBD6AD0EF1A8124</p> <p>Data do término da análise: 10/01/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alterdata Tecnologia em Informática Ltda<br>Rua Prefeito Sebastião Teixeira, 227, Centro<br>Teresópolis/RJ<br>CEP: 25.953-200 | 36.462.778/0001-60 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0012019<br>Nome: PDV INTERFACENET<br>Versão: 20.01<br>Código MD5: 9D42E5A1A2889DA0FDBD6AD0EF1A8124<br>Data do término da análise: 10/01/2019 |
 
 b) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CDA Informática Ltda ME</p> <p>Praça Nereu Ramos, 01, 2° Andar, Sala 29, Centro</p> <p>Rio do Sul/SC</p> <p>CEP: 89.160-043</p> </td> <td> <p>09.315.512/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0832018</p> <p>Nome: CDA-PAF Fatura</p> <p>Versão: 5.0</p> <p>Código MD5: 144B85834D3ECCD94756FA60BCCEE542* CAIXA</p> <p>Data do término da análise: 27/12/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CDA Informática Ltda ME<br>Praça Nereu Ramos, 01, 2° Andar, Sala 29, Centro<br>Rio do Sul/SC<br>CEP: 89.160-043 | 09.315.512/0001-11 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0832018<br>Nome: CDA-PAF Fatura<br>Versão: 5.0<br>Código MD5: 144B85834D3ECCD94756FA60BCCEE542\* CAIXA<br>Data do término da análise: 27/12/2018 |
 
 BRUNO PESSANHA NEGRIS

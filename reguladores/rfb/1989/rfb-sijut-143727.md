@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143727
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143727/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143727"
-sha256_texto: "467fbf0147cc6361595d3a47a2feb292ac2185d61cb62a39f4fde8fe550a0c4f"
+sha256_texto: "1038cd9aea75d72f5668f8e17acf409809217cb28e5cb69ca92e9022a3687afb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 239, de 22 de dezembro de 1989
@@ -25,7 +25,16 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 19 a 26 de dezembro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>19.12.89</p>    </td>    <td>    <p>8.9574</p>    </td>   </tr>   <tr>    <td>    <p>20.12.89</p>    </td>    <td>    <p>9,1431</p>    </td>   </tr>   <tr>    <td>    <p>21.12.89</p>    </td>    <td>    <p>9,3684</p>    </td>   </tr>   <tr>    <td>    <p>22.12.89</p>    </td>    <td>    <p>9,6201</p>    </td>   </tr>   <tr>    <td>    <p>23.12.89</p>    </td>    <td>    <p>9,8786</p>    </td>   </tr>   <tr>    <td>    <p>24.12.89</p>    </td>    <td>    <p>9,8786</p>    </td>   </tr>   <tr>    <td>    <p>25.12.89</p>    </td>    <td>    <p>9,8786</p>    </td>   </tr>   <tr>    <td>    <p>26.12.89</p>    </td>    <td>    <p>9,8786</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 19.12.89 | 8.9574 |
+| 20.12.89 | 9,1431 |
+| 21.12.89 | 9,3684 |
+| 22.12.89 | 9,6201 |
+| 23.12.89 | 9,8786 |
+| 24.12.89 | 9,8786 |
+| 25.12.89 | 9,8786 |
+| 26.12.89 | 9,8786 |
 
 SANDRO MARTINS SILVA
 

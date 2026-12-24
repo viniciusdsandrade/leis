@@ -25,14 +25,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CELL Corporação Tecnológica LTDA - ME</p> </td> <td> <p>19.867.558/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0012018, nome: TopCELL, versão: 2, código MD5:</p> <p>1AB5DDD57C11EFA9919FE33F0650A194</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CELL Corporação Tecnológica LTDA - ME | 19.867.558/0001-05 | Laudo de Análise Funcional PAF-ECF número: IFL0012018, nome: TopCELL, versão: 2, código MD5:<br>1AB5DDD57C11EFA9919FE33F0650A194 |
 
 2\. Universidade do Sul de Santa Catarina - UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALDUS INFORMÁTICA LTDA</p> </td> <td> <p>04.632.696/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0122018, nome: GENIOPAF, versão: 18, código MD5:</p> <p>a497cc96452584472f5aed82cb5c8e97</p> <p>geniopaf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALDUS INFORMÁTICA LTDA | 04.632.696/0001-20 | Laudo de Análise Funcional PAF-ECF número: UNS0122018, nome: GENIOPAF, versão: 18, código MD5:<br>a497cc96452584472f5aed82cb5c8e97<br>geniopaf |
 
 3.Fundação Universitária do Desenvolvimento do Oeste-UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Ciss Consultoria em Informática Serviços e Software S/A</p> </td> <td> <p>82.213.604/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2762018, nome: CISSPODER FRONTBOX, versão: 8.0, código MD5:</p> <p>8A543F806F2D1F30B5A5D614D38894AA</p> </td> </tr><tr><td> <p>Vision System Sistemas de Informática Ltda. Epp</p> </td> <td> <p>04.940.926/0001-18</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2772018, nome: VISION SYSTEM PAF, versão: 3.1.12, código MD5:</p> <p>6FCD795AE20A89E0514D23DE4706A44A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ciss Consultoria em Informática Serviços e Software S/A | 82.213.604/0001-80 | Laudo de Análise Funcional PAF-ECF número: UNO2762018, nome: CISSPODER FRONTBOX, versão: 8.0, código MD5:<br>8A543F806F2D1F30B5A5D614D38894AA |
+| Vision System Sistemas de Informática Ltda. Epp | 04.940.926/0001-18 | Laudo de Análise Funcional PAF-ECF número: UNO2772018, nome: VISION SYSTEM PAF, versão: 3.1.12, código MD5:<br>6FCD795AE20A89E0514D23DE4706A44A |
 
 BRUNO PESSANHA NEGRIS

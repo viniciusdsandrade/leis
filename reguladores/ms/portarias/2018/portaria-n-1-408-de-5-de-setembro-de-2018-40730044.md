@@ -35,7 +35,11 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 99 SP 60</p></td></tr><tr><td><p>II - membro: Murilo Ferreira de Andrade, urologista, CRM 116423;</p><p>III - membro: Emanuel Veras de Albuquerque, urologista, CRM 142185.</p></td></tr></table>
+I - Nº do SNT 1 01 99 SP 60
+
+II - membro: Murilo Ferreira de Andrade, urologista, CRM 116423;
+
+III - membro: Emanuel Veras de Albuquerque, urologista, CRM 142185.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

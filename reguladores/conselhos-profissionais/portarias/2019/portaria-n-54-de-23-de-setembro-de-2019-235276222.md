@@ -25,13 +25,63 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>41.095,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>41.095,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>35.095,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>8.975,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>8.975,00</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>Impressos, Formulários e Papéis</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.013</p></td><td><p>Material de Copa e Cozinha</p></td><td><p>325,00</p></td></tr><tr><td><p>6.3.1.3.01.01.017</p></td><td><p>Bens Móveis Não Ativáveis</p></td><td><p>650,00</p></td></tr><tr><td><p>6.3.1.3.01.01.018</p></td><td><p>Materiais de Distribuição Gratuita</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>26.120,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>25.720,00</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>Serviços de Instrutores</p></td><td><p>13.800,00</p></td></tr><tr><td><p>6.3.1.3.02.01.008</p></td><td><p>Serv.de Limpeza, Conserv. e Jardinagem</p></td><td><p>2.920,00</p></td></tr><tr><td><p>6.3.1.3.02.01.017</p></td><td><p>Serviços Fotográficos e Vídeos</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>400,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>Diárias - Funcionários</p></td><td><p>400,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.001</p></td><td><p>Móveis e Utensílios de Escritório</p></td><td><p>6.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 41.095,00 |
+| 6.3.1 | Despesas Correntes | 41.095,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 35.095,00 |
+| 6.3.1.3.01 | Material de Consumo | 8.975,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 8.975,00 |
+| 6.3.1.3.01.01.002 | Impressos, Formulários e Papéis | 2.000,00 |
+| 6.3.1.3.01.01.013 | Material de Copa e Cozinha | 325,00 |
+| 6.3.1.3.01.01.017 | Bens Móveis Não Ativáveis | 650,00 |
+| 6.3.1.3.01.01.018 | Materiais de Distribuição Gratuita | 6.000,00 |
+| 6.3.1.3.02 | Serviços | 26.120,00 |
+| 6.3.1.3.02.01 | Serviços | 25.720,00 |
+| 6.3.1.3.02.01.004 | Serviços de Instrutores | 13.800,00 |
+| 6.3.1.3.02.01.008 | Serv.de Limpeza, Conserv. e Jardinagem | 2.920,00 |
+| 6.3.1.3.02.01.017 | Serviços Fotográficos e Vídeos | 9.000,00 |
+| 6.3.1.3.02.03 | Diárias | 400,00 |
+| 6.3.1.3.02.03.001 | Diárias - Funcionários | 400,00 |
+| 6.3.2 | Despesas de Capital | 6.000,00 |
+| 6.3.2.1 | Investimentos | 6.000,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 6.000,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 6.000,00 |
+| 6.3.2.1.03.01.001 | Móveis e Utensílios de Escritório | 6.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>41.095,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>41.095,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>37.895,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>2.918,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>2.918,00</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>Impressos, Formulários e Papéis</p></td><td><p>443,00</p></td></tr><tr><td><p>6.3.1.3.01.01.007</p></td><td><p>Material para Divulgação</p></td><td><p>1.500,00</p></td></tr><tr><td><p>6.3.1.3.01.01.008</p></td><td><p>Materiais de Informática</p></td><td><p>325,00</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>Gêneros de Alimentação</p></td><td><p>650,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>34.977,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>34.977,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>Serviços de Informática</p></td><td><p>1.400,00</p></td></tr><tr><td><p>6.3.1.3.02.01.009</p></td><td><p>Serv. de Segurança Predial e Preventiva</p></td><td><p>920,00</p></td></tr><tr><td><p>6.3.1.3.02.01.022</p></td><td><p>Demais Serviços Profissionais</p></td><td><p>3.197,00</p></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>Loc. de Bens Móveis, Máquinas e Equip.</p></td><td><p>17.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locação de Bens Imóveis</p></td><td><p>9.960,00</p></td></tr><tr><td><p>6.3.1.3.02.01.029</p></td><td><p>Manutenção e Conservação Bens Móveis</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.037</p></td><td><p>Serviços de Internet</p></td><td><p>500,00</p></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>Inscrições</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Contributivas</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>Tributos</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>Impostos e Taxas</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.200,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.200,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>2.200,00</p></td></tr><tr><td><p>6.3.1.9.01.01.004</p></td><td><p>Despesas Miúdas de Pronto Pagamento</p></td><td><p>2.200,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 41.095,00 |
+| 6.3.1 | Despesas Correntes | 41.095,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 37.895,00 |
+| 6.3.1.3.01 | Material de Consumo | 2.918,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 2.918,00 |
+| 6.3.1.3.01.01.002 | Impressos, Formulários e Papéis | 443,00 |
+| 6.3.1.3.01.01.007 | Material para Divulgação | 1.500,00 |
+| 6.3.1.3.01.01.008 | Materiais de Informática | 325,00 |
+| 6.3.1.3.01.01.015 | Gêneros de Alimentação | 650,00 |
+| 6.3.1.3.02 | Serviços | 34.977,00 |
+| 6.3.1.3.02.01 | Serviços | 34.977,00 |
+| 6.3.1.3.02.01.005 | Serviços de Informática | 1.400,00 |
+| 6.3.1.3.02.01.009 | Serv. de Segurança Predial e Preventiva | 920,00 |
+| 6.3.1.3.02.01.022 | Demais Serviços Profissionais | 3.197,00 |
+| 6.3.1.3.02.01.026 | Loc. de Bens Móveis, Máquinas e Equip. | 17.000,00 |
+| 6.3.1.3.02.01.027 | Locação de Bens Imóveis | 9.960,00 |
+| 6.3.1.3.02.01.029 | Manutenção e Conservação Bens Móveis | 1.000,00 |
+| 6.3.1.3.02.01.037 | Serviços de Internet | 500,00 |
+| 6.3.1.3.02.01.047 | Inscrições | 1.000,00 |
+| 6.3.1.6 | Tributárias e Contributivas | 1.000,00 |
+| 6.3.1.6.01 | Tributárias e Contributivas | 1.000,00 |
+| 6.3.1.6.01.01 | Tributos | 1.000,00 |
+| 6.3.1.6.01.01.002 | Impostos e Taxas | 1.000,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 2.200,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 2.200,00 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 2.200,00 |
+| 6.3.1.9.01.01.004 | Despesas Miúdas de Pronto Pagamento | 2.200,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

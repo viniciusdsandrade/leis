@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55890/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55890/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55890"
-sha256_texto: "0785522d0bbc735f2bdd0558f358f0c24bddd850f7c7082455daf31bdd9a6ca3"
+sha256_texto: "e50dbd18e281e9f0ed99653a46030332ced1108c33ee207251371396fa19526b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 274, de 3 de setembro de 2014
@@ -25,11 +25,22 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.470, em virtude de não terem sido localizadas em seu domicílio tributário:
 
-<table>  				<col>  				<col>  				<col>  				<thead>  					<tr>  						<td>  							<p>PROCESSO  							ADMINISTRATIVO</p>  						</td>  						<td>  							<p>INSCRIÇÃO  							CNPJ</p>  						</td>  						<td>  							<p>NOME  							EMPRESARIAL</p>  						</td>  					</tr>  				</thead>  				<tbody>  					<tr>  						<td>  							<p>10650.720450/2014-25</p>  						</td>  						<td>  							<p>05.442.798/0001-45</p>  						</td>  						<td>  							<p>GOMES  							E GOMES ADVOGADOS ASSOCIADOS - ME</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.720318/2014-44</p>  						</td>  						<td>  							<p>35.949.700/0001-01</p>  						</td>  						<td>  							<p>FUNDAÇÃO  							OCTAVIO GOUVEA DE BULHÕES</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.723873/2014-28</p>  						</td>  						<td>  							<p>03.372.369/0001-13</p>  						</td>  						<td>  							<p>BEST  							CAD 2000 INFORMÁTICA E SERVIÇOS REPROGRÁFICOS  							LTDA.</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.724855/2014-63</p>  						</td>  						<td>  							<p>07.789.853/0001-01</p>  						</td>  						<td>  							<p>PIXEL  							COMÉRCIO ELETRÔNICOS E ARTIGOS ESPORTIVOS LTDA.</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.724856/2014-16</p>  						</td>  						<td>  							<p>35.776.111/0001-79</p>  						</td>  						<td>  							<p>PROJECT  							ENGENHARIA LIMITADA - ME</p>  						</td>  					</tr>  				</tbody>  			</table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10650.720450/2014-25 | 05.442.798/0001-45 | GOMES E GOMES ADVOGADOS ASSOCIADOS - ME |
+| 12448.720318/2014-44 | 35.949.700/0001-01 | FUNDAÇÃO OCTAVIO GOUVEA DE BULHÕES |
+| 12448.723873/2014-28 | 03.372.369/0001-13 | BEST CAD 2000 INFORMÁTICA E SERVIÇOS REPROGRÁFICOS LTDA. |
+| 12448.724855/2014-63 | 07.789.853/0001-01 | PIXEL COMÉRCIO ELETRÔNICOS E ARTIGOS ESPORTIVOS LTDA. |
+| 12448.724856/2014-16 | 35.776.111/0001-79 | PROJECT ENGENHARIA LIMITADA - ME |
 
 **Art. 2º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.470/2014, em virtude de encontrarem-se omissas de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>  				<col>  				<col>  				<col>  				<thead>  					<tr>  						<td>  							<p>PROCESSO  							ADMINISTRATIVO</p>  						</td>  						<td>  							<p>INSCRIÇÃO  							CNPJ</p>  						</td>  						<td>  							<p>NOME  							EMPRESARIAL</p>  						</td>  					</tr>  				</thead>  				<tbody>  					<tr>  						<td>  							<p>10735.722865/2013-12</p>  						</td>  						<td>  							<p>03.767.277/0001-32</p>  						</td>  						<td>  							<p>RAMOS  							PASSOS REFORMAS E CONSTRUÇÕES LTDA.</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.720318/2014-44</p>  						</td>  						<td>  							<p>02.462.639/0001-14</p>  						</td>  						<td>  							<p>FUNDAÇÃO  							MÉDICA DE APOIO AO HOSPITAL DA LAGOA</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.723873/2014-28</p>  						</td>  						<td>  							<p>03.372.369/0001-13</p>  						</td>  						<td>  							<p>BEST  							CAD 2000 INFORMÁTICA E SERVIÇOS REPROGRÁFICOS  							LTDA.</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>12448.730919/2013-84</p>  						</td>  						<td>  							<p>02.145.066/0001-03</p>  						</td>  						<td>  							<p>ART  							GRAN COMÉRCIO DE MÁRMORES E GRANITOS LTDA. ME</p>  						</td>  					</tr>  				</tbody>  			</table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10735.722865/2013-12 | 03.767.277/0001-32 | RAMOS PASSOS REFORMAS E CONSTRUÇÕES LTDA. |
+| 12448.720318/2014-44 | 02.462.639/0001-14 | FUNDAÇÃO MÉDICA DE APOIO AO HOSPITAL DA LAGOA |
+| 12448.723873/2014-28 | 03.372.369/0001-13 | BEST CAD 2000 INFORMÁTICA E SERVIÇOS REPROGRÁFICOS LTDA. |
+| 12448.730919/2013-84 | 02.145.066/0001-03 | ART GRAN COMÉRCIO DE MÁRMORES E GRANITOS LTDA. ME |
 
 **Art. 3º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

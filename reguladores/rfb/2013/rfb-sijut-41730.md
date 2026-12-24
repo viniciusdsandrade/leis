@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41730"
-sha256_texto: "1e8159a1aaad623f5d931634307991007aa9c36ca05da8de7a60671a3177b2a3"
+sha256_texto: "3c3790ec865dfcf9f79e4cacaaac2d0d3f8b4033312671a367a8a3b7ce0ee40e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 72, de 8 de maio de 2013
@@ -25,6 +25,9 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 1\. Autorizar o fornecimento de 3.774 (três mil, setecentos e setenta e quatro) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>JW BLUE LABEL KING GEORGE V</p>    </td>    <td>    <p>Caixas de 3 garrafas de 750 ml, 40 GL, idade    superior a 12 anos</p>    </td>    <td>    <p>150</p>    </td>   </tr>   <tr>    <td>    <p>CARDHU</p>    </td>    <td>    <p>Caixas de 12 garrafas de 1 litro, 40 GL, Single    Malt, idade de 8 a 12 anos</p>    </td>    <td>    <p>3.624</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| JW BLUE LABEL KING GEORGE V | Caixas de 3 garrafas de 750 ml, 40 GL, idade superior a 12 anos | 150 |
+| CARDHU | Caixas de 12 garrafas de 1 litro, 40 GL, Single Malt, idade de 8 a 12 anos | 3.624 |
 
 MARTA AQUINO DE OLIVEIRA REGO

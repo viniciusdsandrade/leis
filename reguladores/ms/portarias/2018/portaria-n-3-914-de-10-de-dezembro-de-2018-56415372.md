@@ -35,7 +35,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em DRC com Hemodiálise - código 15.04, o estabelecimento de saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>09.106.056/0001-08</p></td><td><p>5529522</p></td><td><p>CDR CLINICA DE DOENÇAS RENAIS/CDR CLINICA DE DOENÇAS RENAIS LTDA/HORTOLANDIA/SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 09.106.056/0001-08 | 5529522 | CDR CLINICA DE DOENÇAS RENAIS/CDR CLINICA DE DOENÇAS RENAIS LTDA/HORTOLANDIA/SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 4.028.049,79 (quatro milhões, vinte e oito mil quarenta e nove reais e setenta e nove centavos) destinado ao Estado de Estado de São Paulo e Município de Hortolândia, para custeio da Nefrologia.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42240/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42240/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42240"
-sha256_texto: "f377b0f2ab8603b055e622515aebab63622b64fef0087e186f1c617380668fba"
+sha256_texto: "44ed64bcf600bf40fac6de99160cb39d60877b046bfa3559deeaacdfc9eef1e8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 132, de 22 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>T. F.    COMERCIAL FARMACÊUTICA LTDA.</p>    </td>    <td>    <p>01.792.520/0001-47</p>    </td>    <td>    <p>19515.720041/2013-77</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| T. F. COMERCIAL FARMACÊUTICA LTDA. | 01.792.520/0001-47 | 19515.720041/2013-77 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

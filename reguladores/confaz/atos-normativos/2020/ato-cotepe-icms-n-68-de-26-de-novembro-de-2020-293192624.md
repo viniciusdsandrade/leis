@@ -31,9 +31,25 @@ Diretor do CONFAZ
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>CALENDÁRIO 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contribuintes</p></td>      <td rowspan="1" colspan="6"><p>MÊS DE TRANSMISSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JAN</p></td>      <td rowspan="1" colspan="1"><p>FEV</p></td>      <td rowspan="1" colspan="1"><p>MAR</p></td>      <td rowspan="1" colspan="1"><p>ABR</p></td>      <td rowspan="1" colspan="1"><p>MAI</p></td>      <td rowspan="1" colspan="1"><p>JUN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>2 e 3</p></td>      <td rowspan="1" colspan="1"><p>2 e 3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Refinarias</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">CALENDÁRIO 2021</td></tr>
+<tr><td>Contribuintes</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>5</td><td>2 e 3</td><td>2 e 3</td><td>5</td><td>4</td><td>2</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>6</td><td>4</td><td>4</td><td>6</td><td>5</td><td>4</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>CALENDÁRIO 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contribuintes a que se refere o §2º da Cláusula Oitava</p></td>      <td rowspan="1" colspan="6"><p>MÊS DE TRANSMISSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>JUL</p></td>      <td rowspan="1" colspan="1"><p>AGO</p></td>      <td rowspan="1" colspan="1"><p>SET</p></td>      <td rowspan="1" colspan="1"><p>OUT</p></td>      <td rowspan="1" colspan="1"><p>NOV</p></td>      <td rowspan="1" colspan="1"><p>DEZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td>      <td rowspan="1" colspan="1"><p>2 e 5</p></td>      <td rowspan="1" colspan="1"><p>3 e 4</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>2 e 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Refinarias</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">CALENDÁRIO 2021</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>2 e 5</td><td>3 e 4</td><td>2</td><td>4</td><td>3</td><td>2 e 3</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>6</td><td>5</td><td>3</td><td>5</td><td>4</td><td>6</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+</table>
 
 ".
 

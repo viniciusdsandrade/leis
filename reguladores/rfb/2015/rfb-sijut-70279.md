@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70279/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70279/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70279"
-sha256_texto: "1deb0fcee886be883b7520af4a7b37ed3b1f56af4b2b1773952d65ed130da567"
+sha256_texto: "650dfae6befff9f94664f637671f3940a3166968a33ac82511314a5922a05239"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 17, de 10 de dezembro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Nº  				REGISTRO</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>7D/02.016</p>  			</td>  			<td>  				<p>PETERSON  				COUTINHO DE OLIVEIRA</p>  			</td>  			<td>  				<p>008.050.727-13</p>  			</td>  			<td>  				<p>12466.720921/2015-99</p>  			</td>  		</tr>  	</table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7D/02.016 | PETERSON COUTINHO DE OLIVEIRA | 008.050.727-13 | 12466.720921/2015-99 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

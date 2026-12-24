@@ -33,8 +33,26 @@ DENISE ESTEVES FERNANDEZ
 
 TABELA I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CONTRIUINTE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.973/2020-03</p></td>      <td rowspan="1" colspan="1"><p>ARTECON IND E COM DE ROUPAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>29.949.427/0001-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.975/2020-94</p></td>      <td rowspan="1" colspan="1"><p>SUDEMA COMERCIO DE MAQUINAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>30.317.895/0001-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.980/2020-05</p></td>      <td rowspan="1" colspan="1"><p>CENTRO EDUCACIONAL VINICIUS DE MORAES</p></td>      <td rowspan="1" colspan="1"><p>30.978.373/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.981/2020-41</p></td>      <td rowspan="1" colspan="1"><p>J M M AUTO PECAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>31.025.703/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.984/2020-85</p></td>      <td rowspan="1" colspan="1"><p>FEELING ASSESSORIA DE RECURSOS HUMANOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>31.936.941/0001-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.985/2020-20</p></td>      <td rowspan="1" colspan="1"><p>CASA DO SILICONE COMERCIO LTDA</p></td>      <td rowspan="1" colspan="1"><p>32.334.450/0001-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.986/2020-74</p></td>      <td rowspan="1" colspan="1"><p>M M V COMERCIO E INDUSTRIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>32.378.309/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.988/2020-63</p></td>      <td rowspan="1" colspan="1"><p>BIFANO MAQUINAS EQUIPAMENTOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>33.895.228/0001-46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.991/2020-87</p></td>      <td rowspan="1" colspan="1"><p>A J O COMERCIO E INDUSTRIA GRAFICA LTDA</p></td>      <td rowspan="1" colspan="1"><p>36.107.340/0001-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.992/2020-21</p></td>      <td rowspan="1" colspan="1"><p>GRIFADO JOIAS E PRESENTES LTDA</p></td>      <td rowspan="1" colspan="1"><p>39.519.616/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.993/2020-76</p></td>      <td rowspan="1" colspan="1"><p>J.M.REPRESENTACOES INDUSTRIAIS LTDA</p></td>      <td rowspan="1" colspan="1"><p>39.553.433/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.995/2020-65</p></td>      <td rowspan="1" colspan="1"><p>CURSO APROVACAO SOCIEDADE CIVIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>40.422.768/0001-78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-724-049/2020-36</p></td>      <td rowspan="1" colspan="1"><p>SPORT MEDIA EMPREENDIMENTOS ESPORTIVOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>72.071.046/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19726.720062/2017-31</p></td>      <td rowspan="1" colspan="1"><p>ELITE JEAN SPORT COMERCIO DE ROUPAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>28.106.318/0001-70</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CONTRIUINTE | CNPJ |
+| --- | --- | --- |
+| 10348-723.973/2020-03 | ARTECON IND E COM DE ROUPAS LTDA | 29.949.427/0001-12 |
+| 10348-723.975/2020-94 | SUDEMA COMERCIO DE MAQUINAS LTDA | 30.317.895/0001-53 |
+| 10348-723.980/2020-05 | CENTRO EDUCACIONAL VINICIUS DE MORAES | 30.978.373/0001-00 |
+| 10348-723.981/2020-41 | J M M AUTO PECAS LTDA | 31.025.703/0001-06 |
+| 10348-723.984/2020-85 | FEELING ASSESSORIA DE RECURSOS HUMANOS LTDA | 31.936.941/0001-65 |
+| 10348-723.985/2020-20 | CASA DO SILICONE COMERCIO LTDA | 32.334.450/0001-07 |
+| 10348-723.986/2020-74 | M M V COMERCIO E INDUSTRIA LTDA | 32.378.309/0001-06 |
+| 10348-723.988/2020-63 | BIFANO MAQUINAS EQUIPAMENTOS LTDA | 33.895.228/0001-46 |
+| 10348-723.991/2020-87 | A J O COMERCIO E INDUSTRIA GRAFICA LTDA | 36.107.340/0001-63 |
+| 10348-723.992/2020-21 | GRIFADO JOIAS E PRESENTES LTDA | 39.519.616/0001-09 |
+| 10348-723.993/2020-76 | J.M.REPRESENTACOES INDUSTRIAIS LTDA | 39.553.433/0001-00 |
+| 10348-723.995/2020-65 | CURSO APROVACAO SOCIEDADE CIVIL LTDA | 40.422.768/0001-78 |
+| 10348-724-049/2020-36 | SPORT MEDIA EMPREENDIMENTOS ESPORTIVOS LTDA | 72.071.046/0001-02 |
+| 19726.720062/2017-31 | ELITE JEAN SPORT COMERCIO DE ROUPAS LTDA | 28.106.318/0001-70 |
 
 TABELA II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CONTRIUINTE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.977/2020-83</p></td>      <td rowspan="1" colspan="1"><p>ASTRONIC INDUSTRIA AERONAUTICA EIRELI</p></td>      <td rowspan="1" colspan="1"><p>30.483.580/0001-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-723.982/2020-96</p></td>      <td rowspan="1" colspan="1"><p>DINAPAR S/A</p></td>      <td rowspan="1" colspan="1"><p>31.550.239/0001-69</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CONTRIUINTE | CNPJ |
+| --- | --- | --- |
+| 10348-723.977/2020-83 | ASTRONIC INDUSTRIA AERONAUTICA EIRELI | 30.483.580/0001-86 |
+| 10348-723.982/2020-96 | DINAPAR S/A | 31.550.239/0001-69 |

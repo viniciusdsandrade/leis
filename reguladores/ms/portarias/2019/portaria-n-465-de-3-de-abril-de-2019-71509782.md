@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>OPÇÃO DE CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>SIPAR</p></td><td><p>VALOR ANUAL DE QUALIFICAÇÃO R$</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>PR</p></td><td><p>Londrina</p></td><td><p>411370</p></td><td><p>7037112</p></td><td><p>VIII</p></td><td><p>82.43</p></td><td><p>25000.105890/2014-80</p></td><td><p>3.000.000,00</p></td><td><p>Municipal</p></td><td><p>94794</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | OPÇÃO DE CUSTEIO | CÓDIGO DE INCENTIVO | SIPAR | VALOR ANUAL DE QUALIFICAÇÃO R$ | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Londrina | 411370 | 7037112 | VIII | 82.43 | 25000.105890/2014-80 | 3.000.000,00 | Municipal | 94794 |

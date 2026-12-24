@@ -37,4 +37,8 @@ PAULO CESAR MAGALHÃES DOMINGUES
 
 Garantia Física de Energia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código Único do Empreendimento de Geração (CEG)</p></td>      <td rowspan="1" colspan="1"><p>Usina</p></td>      <td rowspan="1" colspan="1"><p>Rio</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Potência Instalada (MW)</p></td>      <td rowspan="1" colspan="1"><p>Garantia Física de Energia (MWmed)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PCH.PH.MG.027722-3.01</p></td>      <td rowspan="1" colspan="1"><p>Nova Maurício</p></td>      <td rowspan="1" colspan="1"><p>Novo</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>29,232</p></td>      <td rowspan="1" colspan="1"><p>17,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UHE.PH.MG.001034-0.01</p></td>      <td rowspan="1" colspan="1"><p>Glória</p></td>      <td rowspan="1" colspan="1"><p>Glória</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>13,800</p></td>      <td rowspan="1" colspan="1"><p>5,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PCH.PH.TO.001149-5.01</p></td>      <td rowspan="1" colspan="1"><p>Isamu Ikeda</p></td>      <td rowspan="1" colspan="1"><p>Ponte Alta</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>29,064</p></td>      <td rowspan="1" colspan="1"><p>11,91</p></td>     </tr>    </tbody>   </table>
+| Código Único do Empreendimento de Geração (CEG) | Usina | Rio | UF | Potência Instalada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- | --- |
+| PCH.PH.MG.027722-3.01 | Nova Maurício | Novo | MG | 29,232 | 17,22 |
+| UHE.PH.MG.001034-0.01 | Glória | Glória | RS | 13,800 | 5,76 |
+| PCH.PH.TO.001149-5.01 | Isamu Ikeda | Ponte Alta | TO | 29,064 | 11,91 |

@@ -21,7 +21,14 @@ A DIRETORIA DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS - ANTAQ, no uso da 
 
 **Art. 1º** Aprovar a análise de fluxo de caixa contratual referente ao reequilíbrio econômico financeiro do Contrato de Arrendamento nº 013/99, de titularidade da empresa PASA - Paranaguá Operações Portuárias S.A., realizada pelo Parecer Técnico nº 2/2019/GPO/SOG (Sei nº 0693638); complementados pelo Parecer Técnico nº 11/2019/GPO/SOG (Sei nº 0808210) e pela Nota Técnica nº 142/2019/GPO/SOG (Sei nº 0847667), para fins de subsidiar a viabiliadade do pleito de prorrogação ordinária deduzida pela arrendatária, que resultou nos seguintes resultados ora por mim corroborados:
 
-<table><tr></tr><tr><td><p>Resultados do Projeto - Perspectiva GPO</p></td></tr><tr><td><p>Investimentos</p></td><td><p>R$ 117.771.382,05</p></td></tr><tr><td><p>Receita Operacional Bruta</p></td><td><p>R$ 1.154.282.849</p></td></tr><tr><td><p>VPL</p></td><td><p>R$ 1.614.172,21</p></td></tr><tr><td><p>Proposta de remuneração fixa para que VPL= 0</p></td><td><p>R$ 7,51/m²</p></td></tr><tr><td><p>Data-base</p></td><td><p>set/18</p></td></tr><tr><td><p>WACC</p></td><td><p>10% a.a</p></td></tr></table>
+| Resultados do Projeto - Perspectiva GPO |  |
+| --- | --- |
+| Investimentos | R$ 117.771.382,05 |
+| Receita Operacional Bruta | R$ 1.154.282.849 |
+| VPL | R$ 1.614.172,21 |
+| Proposta de remuneração fixa para que VPL= 0 | R$ 7,51/m² |
+| Data-base | set/18 |
+| WACC | 10% a.a |
 
 **Art. 2º** Recomendar ao Poder Concedente que acolha o novo valor de arrendamento fixo (R$ 7,51/m²) ora proposto, sugerindo que o mesmo só entre em vigor a partir do 23º ano, da 1ª perna contratual (março de 2021), que é quando se inicia o evento marginal da implantação dos novos investimentos.
 

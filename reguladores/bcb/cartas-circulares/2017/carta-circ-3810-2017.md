@@ -74,4 +74,7 @@ Endereço Eletrônico para Solução de Dúvidas sobre a Remessa e Preenchimento
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Documento</p> 			</td> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					4096</p> 			</td> 			<td> 				<p> 					74.1.9.026-9</p> 			</td> 			<td> 				<p> 					Empresas em liquidação extrajudicial</p> 			</td> 			<td> 				<p> 					Instituições Financeiras e Administradoras de Consórcios</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					4090</p> 			</td> 			<td> 				<p> 					74.1.9.025-2</p> 			</td> 			<td> 				<p> 					Empresas em liquidação extrajudicial</p> 			</td> 			<td> 				<p> 					Instituições Financeiras e Administradoras de Consórcios</p> 			</td> 		</tr> 	</tbody> </table>
+| Documento | Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- | --- |
+| 4096 | 74.1.9.026-9 | Empresas em liquidação extrajudicial | Instituições Financeiras e Administradoras de Consórcios |
+| 4090 | 74.1.9.025-2 | Empresas em liquidação extrajudicial | Instituições Financeiras e Administradoras de Consórcios |

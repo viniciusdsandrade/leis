@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4708/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4708"
-sha256_texto: "9279940975e25084e7bac5a88019b052ae9357005be61a15e50b3ea7c639da9a"
+sha256_texto: "34750d8badbcb0637012f192fde9c72cc16ef941c5177fcd891731890921d157"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 43, de 15 de agosto de 2003
@@ -35,4 +35,6 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA III-R SAMPOERNA TABACOS AMÉRICA LATINA LTDA. SAMPOERNA X-TRA SLIMS MENTHOL 13/06/2003
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>    <td>    <p>EMPRESA FABRICANTE</p>     </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>    <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>SAMPOERNA TABACOS<br>    AMÉRICA LATINA LTDA.</p>     </td>    <td>    <p>SAMPOERNA X-TRA SLIMS</p>    <p>MENTHOL</p>    </td>    <td>    <p>13/06/2003</p>     </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | SAMPOERNA TABACOS<br>AMÉRICA LATINA LTDA. | SAMPOERNA X-TRA SLIMS<br>MENTHOL | 13/06/2003 |

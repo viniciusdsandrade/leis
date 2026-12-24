@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40841/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40841/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40841"
-sha256_texto: "62c4b3bd928b290b5739a912d245e26316567b8d910aff2092991a09be8cb198"
+sha256_texto: "b9d86552b71635242ab700dcb6cb46575507aef110d9e8b8f768547cf74ac1d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RBO nº 2, de 3 de abril de 2013
@@ -25,7 +25,9 @@ Delegada Substituta da Receita Federal do Brasil em Rio Branco/AC, no uso da com
 
 **Art. 1º** - Nos termos do que dispõem os §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Despachante Aduaneiro, mantido pela Secretaria da Receita Federal do Brasil, o(s) interessado(s) abaixo identificado(s):
 
-<table>   <tr>    <td>    <p>Nome do Interessado </p>    </td>    <td>    <p>CPF/nº de Registro </p>    </td>    <td>    <p>Nº do Processo Administrativo </p>    </td>   </tr>   <tr>    <td>    <p>EDINES SILVA DE ARAUJO </p>    </td>    <td>    <p>702.518.432-20 </p>    </td>    <td>    <p>11522.720373/2013-51 </p>    </td>   </tr>  </table>
+| Nome do Interessado | CPF/nº de Registro | Nº do Processo Administrativo |
+| --- | --- | --- |
+| EDINES SILVA DE ARAUJO | 702.518.432-20 | 11522.720373/2013-51 |
 
 **Art. 2º** - Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

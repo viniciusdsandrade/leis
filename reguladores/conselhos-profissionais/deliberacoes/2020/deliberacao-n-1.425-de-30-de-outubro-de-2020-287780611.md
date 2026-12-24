@@ -29,7 +29,19 @@ Considerando a necessidade de dar publicidade aos valores correspondentes dos cu
 
 **Artigo 1º** - Relacionar e dar publicidade aos custos de serviços e expedição de documentos para o exercício 2021, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPÉCIO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>Preço preço Lei 6.994/82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição Carteira Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição Cédula de Identidade Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 69,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Substituição ou 2ª Via Carteira Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 93,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Substituição ou 2ª Via Cédula de Identidade Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 69,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certidão Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p>R$ 19,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição Pessoa Física - Nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 32,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição Pessoa Física - Nível superior 1ª Inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 16,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição Pessoa Física - Nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 16,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição Pessoa Física - Nível médio 1ª inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 8,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição de Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 65,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certidão Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 19,67</p></td>     </tr>    </tbody>   </table>
+| ESPÉCIO DE SERVIÇOS | Preço preço Lei 6.994/82 |
+| --- | --- |
+| Expedição Carteira Profissional | R$ 80,34 |
+| Expedição Cédula de Identidade Profissional | R$ 69,14 |
+| Substituição ou 2ª Via Carteira Profissional | R$ 93,45 |
+| Substituição ou 2ª Via Cédula de Identidade Profissional | R$ 69,14 |
+| Certidão Pessoa Física | R$ 19,67 |
+| Inscrição Pessoa Física - Nível superior | R$ 32,78 |
+| Inscrição Pessoa Física - Nível superior 1ª Inscrição | R$ 16,39 |
+| Inscrição Pessoa Física - Nível médio | R$ 16,39 |
+| Inscrição Pessoa Física - Nível médio 1ª inscrição | R$ 8,20 |
+| Inscrição de Pessoa Jurídica | R$ 65,55 |
+| Certidão Pessoa Jurídica | R$ 19,67 |
 
 **Art. 2º** - Os profissionais ficarão isentos dos custos de serviço para expedição de certidão negativa de débito, certidão de comprovação de inscrição e certidão negativa de processo ético.
 

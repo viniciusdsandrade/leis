@@ -45,4 +45,6 @@ LILIAN DOS SANTOS RAHAL
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ente Federativo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Número da Emenda Parlamentar</p></td>      <td rowspan="1" colspan="1"><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal</p></td>      <td rowspan="1" colspan="1"><p>Número Mínimo de Beneficiários Fornecedores</p></td>      <td rowspan="1" colspan="1"><p>Percentual de Mulheres</p><p>Percentual de Fornecedores no CadÚnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Oriente</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>202414030014</p></td>      <td rowspan="1" colspan="1"><p>R$ 150.000,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>50%</p><p>60%</p></td>     </tr>    </tbody>   </table>
+| Ente Federativo | UF | Número da Emenda Parlamentar | Limite financeiro de pagamentos a fornecedores pelo Governo Federal | Número Mínimo de Beneficiários Fornecedores | Percentual de Mulheres<br>Percentual de Fornecedores no CadÚnico |
+| --- | --- | --- | --- | --- | --- |
+| São João do Oriente | MG | 202414030014 | R$ 150.000,00 | 10 | 50%<br>60% |

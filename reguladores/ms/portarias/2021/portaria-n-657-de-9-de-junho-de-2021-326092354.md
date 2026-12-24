@@ -31,7 +31,17 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 03 PR 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Artur Jose Schmitt, oftalmologista, CRM 18902 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Vanessa Maria Dabul, oftalmologista, CRM 16589 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fernanda Veronica Ribeiro Piccoli Schmitt, oftalmologista, CRM 20914 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marina Carvalho Gulin, oftalmologista, CRM 27019 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 03 PR 04
+
+I - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068 - PR;
+
+II - membro: Artur Jose Schmitt, oftalmologista, CRM 18902 - PR;
+
+III - membro: Vanessa Maria Dabul, oftalmologista, CRM 16589 - PR;
+
+IV - membro: Fernanda Veronica Ribeiro Piccoli Schmitt, oftalmologista, CRM 20914 - PR;
+
+V - membro: Marina Carvalho Gulin, oftalmologista, CRM 27019 - PR.
 
 (NR)".
 

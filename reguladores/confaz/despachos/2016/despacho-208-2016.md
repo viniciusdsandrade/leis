@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 208 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>CENTERMAQ</p> </td> <td> <p>25.212.533/0001-68</p> </td> <td> <p>Rua DR Alfredo Weyne 307 Bairro Alvaro Weyne Fortaleza CE</p> <p>CEP: 60336 030 </p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| CENTERMAQ | 25.212.533/0001-68 | Rua DR Alfredo Weyne 307 Bairro Alvaro Weyne Fortaleza CE<br>CEP: 60336 030 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

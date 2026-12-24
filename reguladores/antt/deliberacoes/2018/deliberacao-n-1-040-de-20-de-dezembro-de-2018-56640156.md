@@ -31,4 +31,16 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>COMÉRCIO E TRANSPORTES BOA ESPERANÇA LTDA</p></td><td><p>04.787.941/0001-78</p></td><td><p>63</p></td></tr><tr><td><p>EMPRESA DE ÔNIBUS NOSSA SENHORA DA PENHA S/A</p></td><td><p>76.539.600/0001-94</p></td><td><p>84</p></td></tr><tr><td><p>EMPRESA DE TRANSPORTES ANDORINHA SA</p></td><td><p>55.334.262/0001-84</p></td><td><p>59</p></td></tr><tr><td><p>EMPRESA GONTIJO DE TRANSPORTES LTDA</p></td><td><p>16.624.611/0001-40</p></td><td><p>51</p></td></tr><tr><td><p>EMPRESA SANTO ANJO DA GUARDA LTDA</p></td><td><p>86.431.749/0001-09</p></td><td><p>35</p></td></tr><tr><td><p>EXPRESSO GUANABARA S/A</p></td><td><p>41.550.112/0001-01</p></td><td><p>20</p></td></tr><tr><td><p>MATRIZ TRANSPORTES LTDA</p></td><td><p>41.379.983/0001-04</p></td><td><p>112</p></td></tr><tr><td><p>REAL EXPRESSO LTDA</p></td><td><p>25.634.551/0001-38</p></td><td><p>126</p></td></tr><tr><td><p>ROTA TRANSPORTES RODOVIÁRIOS LTDA.</p></td><td><p>14.492.342/0001-80</p></td><td><p>24</p></td></tr><tr><td><p>VIAÇÃO CONTINENTAL DE TRANSPORTES LTDA</p></td><td><p>21.642.756/0001-04</p></td><td><p>47</p></td></tr><tr><td><p>VIAÇÃO NACIONAL SA</p></td><td><p>61.898.813/0001-35</p></td><td><p>45</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| COMÉRCIO E TRANSPORTES BOA ESPERANÇA LTDA | 04.787.941/0001-78 | 63 |
+| EMPRESA DE ÔNIBUS NOSSA SENHORA DA PENHA S/A | 76.539.600/0001-94 | 84 |
+| EMPRESA DE TRANSPORTES ANDORINHA SA | 55.334.262/0001-84 | 59 |
+| EMPRESA GONTIJO DE TRANSPORTES LTDA | 16.624.611/0001-40 | 51 |
+| EMPRESA SANTO ANJO DA GUARDA LTDA | 86.431.749/0001-09 | 35 |
+| EXPRESSO GUANABARA S/A | 41.550.112/0001-01 | 20 |
+| MATRIZ TRANSPORTES LTDA | 41.379.983/0001-04 | 112 |
+| REAL EXPRESSO LTDA | 25.634.551/0001-38 | 126 |
+| ROTA TRANSPORTES RODOVIÁRIOS LTDA. | 14.492.342/0001-80 | 24 |
+| VIAÇÃO CONTINENTAL DE TRANSPORTES LTDA | 21.642.756/0001-04 | 47 |
+| VIAÇÃO NACIONAL SA | 61.898.813/0001-35 | 45 |

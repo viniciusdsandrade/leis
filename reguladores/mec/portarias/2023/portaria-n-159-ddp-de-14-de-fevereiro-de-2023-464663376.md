@@ -27,6 +27,10 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Zaccaron</p></td>      <td rowspan="1" colspan="1"><p>8,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Vitor Pluceno Behnck</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Aline Cristine da Silva Belan</p></td>      <td rowspan="1" colspan="1"><p>7,19</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Rafael Zaccaron | 8,57 |
+| 2º | Vitor Pluceno Behnck | 7,43 |
+| 3º | Aline Cristine da Silva Belan | 7,19 |
 
 CARLA CERDOTE DA SILVA

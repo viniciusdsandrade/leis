@@ -23,7 +23,13 @@ O SECRETÁRIO ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINIST
 
 Art. 1oProrrogar a aplicação do direito antidumping definitivo fixados na Resolução CAMEX no77, de 2 de outubro de 2013, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de laminados planos de baixo carbono e baixa liga provenientes de lingotamento convencional ou contínuo, podendo ser processados através de laminação convencional ou controlada e tratamento térmico, de espessura igual ou superior a 4,75 milímetros(mm), podendo variar em função da resistência, e largura igual ou superior a 600 mm, independentemente do comprimento (chapas grossas), comumente classificadas nos subitens 7208.51.00 e 7208.52.00 da Nomenclatura Comum do MERCOSUL - NCM, originárias da África do Sul, China, Coreia do Sul e Ucrânia, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (em US$/t)</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Todos</p></td><td><p>166,63</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Todos</p></td><td><p>135,84</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Grupo Metinvest</p></td><td><p>52,02</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Demais empresas</p></td><td><p>52,02</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/t) |
+| --- | --- | --- |
+| África do Sul | Todos | 166,63 |
+| China | Todos | 211,56 |
+| Coreia do Sul | Todos | 135,84 |
+| Ucrânia | Grupo Metinvest | 52,02 |
+| Ucrânia | Demais empresas | 52,02 |
 
 Art. 2oProrrogar por um prazo de até 5 (cinco) anos, nos termos do art. 137 do Decreto no8.058, de 2013, a aplicação dos seguintes direitos antidumping:
 
@@ -79,7 +85,14 @@ Assim, foi publicada, em 3 de outubro de 2013, a Resolução CAMEX no77, de 2 de
 
 Direitos antidumping aplicados pela Resolução CAMEX no77, de 2013
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/t)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>África do Sul</p></td><td><p>Todos</p></td><td><p>166,63</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Posco</p></td><td><p>135,08</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Hyundai Steel Company</p></td><td><p>135,84</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Demais</p></td><td><p>135,84</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Todos</p></td><td><p>261,79</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping (US$/t) |
+| --- | --- | --- |
+| África do Sul | Todos | 166,63 |
+| China | Todos | 211,56 |
+| Coreia do Sul | Posco | 135,08 |
+| Coreia do Sul | Hyundai Steel Company | 135,84 |
+| Coreia do Sul | Demais | 135,84 |
+| Ucrânia | Todos | 261,79 |
 
 Foram excluídas do escopo da medida as chapas grossas listadas a seguir: i) chapas grossas de aço carbono, de qualquer grau da Norma API 5L, com requisitos para atender a testes de resistências à corrosão ácida, conforme Norma NACE-TM0177, soluções A ou B, ou Norma NACE-TM0284, solução A; ii) chapas grossas de aço carbono de Norma API 5L de grau superior a X60, com requisitos para atender a testes de resistências à corrosão ácida, conforme Norma NACE-TM0284, solução B; iii) chapas grossas de aço carbono, de qualquer grau da Norma DNV-OS-F101, com requisitos para atender a testes de resistências à corrosão ácida, conforme Norma ISO 15156 ou Norma NACE-TM-0284, solução A; e iv) chapas grossas de aço carbono para produção de tubos conforme norma ANSI/API 5L Nível PSL2 44a, com laminação termomecânica controlada com resfriamento acelerado, com as seguintes especificações: API X70M, com resistência mecânica mínima de 485MPa e com espessura acima de 25,4 mm; e API X80M, com resistência mecânica mínima de 555MPa e com espessura acima de 19,05 mm.
 
@@ -95,11 +108,19 @@ Pela Resolução CAMEX no119, de 18 de dezembro de 2014, publicada no D.O.U de 1
 
 I - Das chapas grossas pintadas normalmente classificadas na NCM 7210.70.10:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Estendido (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Estendido (US$/t) |
+| --- | --- | --- |
+| China | Todos | 211,56 |
 
 II - Das chapas grossas com adição de boro normalmente classificadas na NCM 7225.40.90:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Estendido (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Hunan Valin Xiangtan Iron &amp; Steel Co. Ltd.</p></td><td><p>211,56</p></td></tr><tr><td><p>China</p></td><td><p>Minimetals Yingkou Medium Plate Co. Ltd.</p></td><td><p>211,56</p></td></tr><tr><td><p>China</p></td><td><p>Xinyu Iron &amp; Steel Co,. Ltd.</p></td><td><p>211,56</p></td></tr><tr><td><p>China</p></td><td><p>Demais</p></td><td><p>211,56</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Todos</p></td><td><p>261,79</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Estendido (US$/t) |
+| --- | --- | --- |
+| China | Hunan Valin Xiangtan Iron &amp; Steel Co. Ltd. | 211,56 |
+| China | Minimetals Yingkou Medium Plate Co. Ltd. | 211,56 |
+| China | Xinyu Iron &amp; Steel Co,. Ltd. | 211,56 |
+| China | Demais | 211,56 |
+| Ucrânia | Todos | 261,79 |
 
 1.3.2Revisão anticircunvenção de chapas grossas com adição de cromo
 
@@ -109,7 +130,9 @@ Com base no Parecer DECOM no28, de 12 de junho de 2015, a revisão anticircunven
 
 Conforme Resolução CAMEX no82, de 28 de agosto de 2015, publicada no D.O.U. de 31 de agosto de 2015, foi estendida a aplicação de direito antidumping definitivo sobre as importações de chapas grossas com adição de cromo, normalmente classificadas no subitem 7225.40.90 da NCM, provenientes ou originárias da China, pelo mesmo período de duração da medida antidumping original, fixado em dólares estadunidenses por tonelada, no montante abaixo especificado:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Estendido (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Estendido (US$/t) |
+| --- | --- | --- |
+| China | Todos | 211,56 |
 
 1.3.3Revisão anticircunvenção de chapas grossas em bobinas
 
@@ -119,7 +142,9 @@ Com base no Parecer DECOM no53, de 29 de outubro de 2015, a revisão anticircunv
 
 Conforme Resolução CAMEX no2, de 26 de janeiro de 2016, publicada no D.O.U. de 27 de janeiro de 2016, a revisão foi encerrada com a extensão da aplicação do direito antidumping definitivo vigente apurado na investigação original às importações de laminados planos de baixo carbono e baixa liga provenientes de lingotamento convencional ou contínuo, podendo ser processados através de laminação convencional ou controlada e tratamento térmico, de espessura igual ou superior a 4,75 milímetros (mm), podendo variar em função da resistência, e largura igual ou superior a 600 mm, independentemente do comprimento, na forma de bobina ("chapas grossas em bobina"), contendo ou não boro em teor igual ou superior a 0,0008%, normalmente classificadas nos subitens 7208.36.10, 7208.36.90, 7208.37.00 e 7225.30.00 da NCM, provenientes ou originárias da China, pelo mesmo período de duração da medida antidumping original, fixado em dólares estadunidenses por tonelada, no montante abaixo especificado:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Estendido (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Estendido (US$/t) |
+| --- | --- | --- |
+| China | Todos | 211,56 |
 
 1.3.4Revisão anticircunvenção de chapas grossas contendo titânio
 
@@ -129,7 +154,9 @@ Considerando o conteúdo do Parecer DECOM no37, de 2 de agosto de 2016, a revis�
 
 Conforme Resolução CAMEX no8, de 16 de fevereiro de 2017, publicada no D.O.U. de 17 de fevereiro de 2017, a revisão foi encerrada com extensão da aplicação do direito antidumping definitivo apurado na investigação original às importações de laminados planos de baixo carbono e baixa liga provenientes de lingotamento convencional ou contínuo, podendo ser processados através de laminação convencional ou controlada e tratamento térmico, de espessura igual ou superior a 4,75 milímetros (mm), podendo variar em função da resistência, e largura igual ou superior a 600 mm, independentemente do comprimento ("chapas grossas"), contendo titânio em teor igual ou superior a 0,05%, normalmente classificadas no código tarifário 7225.40.90 da NCM, provenientes ou originárias da China, pelo mesmo período de duração da medida antidumping original, fixado em dólares estadunidenses por tonelada, no montante abaixo especificado:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Estendido (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Estendido (US$/t) |
+| --- | --- | --- |
+| China | Todos | 211,56 |
 
 2.DA REVISÃO
 
@@ -343,7 +370,13 @@ Ademais, registre-se que os representantes legais das empresas do Grupo Metivest
 
 No dia 21 de fevereiro de 2019, foi publicada no D.O.U. a Circular SECEX no10, de 20 de fevereiro de 2019, por meio da qual tornou-se pública a decisão de prorrogar por até dois meses, a partir de 2 de agosto de 2019, o prazo para conclusão desta revisão. Também foram divulgados os prazos que servirão de parâmetro para o restante da referida revisão, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da investigação</p></td><td><p>24 de junho de 2019</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>15 de julho de 2019</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>30 de julho de 2019</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>19 de agosto de 2019</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pelo DECOM, do parecer de determinação final</p></td><td><p>9 de setembro de 2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 24 de junho de 2019 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 15 de julho de 2019 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 30 de julho de 2019 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 19 de agosto de 2019 |
+| art. 63 | Expedição, pelo DECOM, do parecer de determinação final | 9 de setembro de 2019 |
 
 Todas as partes interessadas da presente revisão foram notificadas em 21 de fevereiro de 2019 sobre a publicação da referida Circular.
 
@@ -425,7 +458,10 @@ Cabe ressaltar que na usina de Cubatão não há linha de corte (tesoura) no LTQ
 
 O produto objeto do direito antidumping é normalmente classificado nos subitens 7208.51.00 e 7208.52.00 da NCM:
 
-<table><tr></tr><tr><td><p>Item da NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>7208.51.00</p></td><td><p>Outros laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600mm, não folheados ou chapeados, nem revestidos, não enrolados, simplesmente laminados a quente, de espessura superior a 10mm.</p></td></tr><tr><td><p>7208.52.00</p></td><td><p>Outros laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600mm, não folheados ou chapeados, nem revestidos, não enrolados, simplesmente laminados a quente, de espessura igual ou superior a 4,75mm, mas não superior a 10mm.</p></td></tr></table>
+| Item da NCM | Descrição |
+| --- | --- |
+| 7208.51.00 | Outros laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600mm, não folheados ou chapeados, nem revestidos, não enrolados, simplesmente laminados a quente, de espessura superior a 10mm. |
+| 7208.52.00 | Outros laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600mm, não folheados ou chapeados, nem revestidos, não enrolados, simplesmente laminados a quente, de espessura igual ou superior a 4,75mm, mas não superior a 10mm. |
 
 As alíquotas do Imposto de Importação desses subitens tarifários foram definidas em 12%, conforme Resoluções CAMEX nos43/2006 e 94/2011 e permaneceram nesse patamar durante todo o período de análise de indícios de continuação/retomada do dano.
 
@@ -435,7 +471,27 @@ Preferências Tarifárias
 
 Subposições 7208.51 e 7208.52 do Sistema Harmonizado
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Acordo</p></td><td><p>Data do Acordo</p></td><td><p>Nomenclatura</p></td><td><p>Preferência (%)</p></td></tr><tr><td><p>Argentina</p></td><td><p>APTR04 - Argentina - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>20</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>100</p></td></tr><tr><td><p>Bolívia</p></td><td><p>APTR04 - Brasil - Bolívia</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>48</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36-Mercosul-Bolivia</p></td><td><p>28/05/1997</p></td><td><p>NALADI/SH</p></td><td><p>100</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35-Mercosul-Chile</p></td><td><p>19/11/1996</p></td><td><p>NALADI/SH</p></td><td><p>100</p></td></tr><tr><td><p>Colômbia</p></td><td><p>APTR04 - Colômbia - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>28</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - Mercosul - Colômbia</p></td><td><p>31/01/2005</p></td><td><p>NALADI/SH</p></td><td><p>88</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>28</p></td></tr><tr><td><p>Equador</p></td><td><p>APTR04 - Equador - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>40</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59 - Mercosul - Equador</p></td><td><p>31/01/2005</p></td><td><p>NALADI/SH</p></td><td><p>90</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC-Mercosul-Israel</p></td><td><p>27/04/2010</p></td><td><p>NCM 2004</p></td><td><p>100</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>20</p></td></tr><tr><td><p>Paraguai</p></td><td><p>APTR04 - Paraguai - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>48</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>100</p></td></tr><tr><td><p>Peru</p></td><td><p>APTR04 - Peru - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>14</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58 - Mercosul-Peru</p></td><td><p>29/12/2005</p></td><td><p>NALADI/SH</p></td><td><p>100</p></td></tr><tr><td><p>Uruguai</p></td><td><p>APTR04 - Uruguai - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH 96</p></td><td><p>28</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>20/11/1991</p></td><td><p>NCM</p></td><td><p>100</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28/12/1984</p></td><td><p>NALADI/SH</p></td><td><p>28</p></td></tr></table>
+| País | Acordo | Data do Acordo | Nomenclatura | Preferência (%) |
+| --- | --- | --- | --- | --- |
+| Argentina | APTR04 - Argentina - Brasil | 28/12/1984 | NALADI/SH | 20 |
+| Argentina | ACE 18 - Mercosul | 20/11/1991 | NCM | 100 |
+| Bolívia | APTR04 - Brasil - Bolívia | 28/12/1984 | NALADI/SH 96 | 48 |
+| Bolívia | ACE36-Mercosul-Bolivia | 28/05/1997 | NALADI/SH | 100 |
+| Chile | ACE35-Mercosul-Chile | 19/11/1996 | NALADI/SH | 100 |
+| Colômbia | APTR04 - Colômbia - Brasil | 28/12/1984 | NALADI/SH 96 | 28 |
+| Colômbia | ACE59 - Mercosul - Colômbia | 31/01/2005 | NALADI/SH | 88 |
+| Cuba | APTR04 - Cuba - Brasil | 28/12/1984 | NALADI/SH | 28 |
+| Equador | APTR04 - Equador - Brasil | 28/12/1984 | NALADI/SH | 40 |
+| Equador | ACE 59 - Mercosul - Equador | 31/01/2005 | NALADI/SH | 90 |
+| Israel | ALC-Mercosul-Israel | 27/04/2010 | NCM 2004 | 100 |
+| México | APTR04 - México - Brasil | 28/12/1984 | NALADI/SH 96 | 20 |
+| Paraguai | APTR04 - Paraguai - Brasil | 28/12/1984 | NALADI/SH | 48 |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100 |
+| Peru | APTR04 - Peru - Brasil | 28/12/1984 | NALADI/SH | 14 |
+| Peru | ACE 58 - Mercosul-Peru | 29/12/2005 | NALADI/SH | 100 |
+| Uruguai | APTR04 - Uruguai - Brasil | 28/12/1984 | NALADI/SH 96 | 28 |
+| Uruguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100 |
+| Venezuela | APTR04 - Venezuela - Brasil | 28/12/1984 | NALADI/SH | 28 |
 
 3.4Da similaridade
 
@@ -489,7 +545,14 @@ IMPORTAÇÕES
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>África do Sul</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>82,9</p></td><td><p>91,1</p></td><td><p>1,9</p></td><td><p>17,1</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>1,8</p></td><td><p>23,0</p></td><td><p>1,0</p></td><td><p>1,1</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>64,3</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Origens selecionadas</p></td><td><p>100,0</p></td><td><p>6,8</p></td><td><p>36,6</p></td><td><p>0,9</p></td><td><p>1,9</p></td></tr><tr><td><p>Total importado</p></td><td><p>100,0</p></td><td><p>21,0</p></td><td><p>72,4</p></td><td><p>17,2</p></td><td><p>148,7</p></td></tr></table>
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| África do Sul | - | - | - | - | - |
+| Coreia do Sul | 100,0 | 82,9 | 91,1 | 1,9 | 17,1 |
+| China | 100,0 | 1,8 | 23,0 | 1,0 | 1,1 |
+| Ucrânia | 100,0 | - | 64,3 | - | - |
+| Origens selecionadas | 100,0 | 6,8 | 36,6 | 0,9 | 1,9 |
+| Total importado | 100,0 | 21,0 | 72,4 | 17,2 | 148,7 |
 
 Como se denota, em P5 (período de análise de continuação/retomada do dumping), as importações de todas as origens sujeitas à medida apresentaram volumes não representativos ou inexistentes, correspondendo a apenas 0,5% do total importado. Assim, verificou-se a necessidade de analisar os indícios de probabilidade de retomada do dumping nas exportações das origens objeto de revisão em consonância com o § 3odo art. 107 do Decreto no8.058, de 2013.
 
@@ -541,7 +604,13 @@ Os preços das principais matérias-primas (sinter feed e granulado, pelota, car
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>2601.11</p></td><td><p>76,68</p></td></tr><tr><td><p>Pelota</p></td><td><p>2601.12</p></td><td><p>121,32</p></td></tr><tr><td><p>Carvão</p></td><td><p>2701.12</p></td><td><p>182,46</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>247,78</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>7202.11</p></td><td><p>1.157,30</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Sinter Feed e Granulado | 2601.11 | 76,68 |
+| Pelota | 2601.12 | 121,32 |
+| Carvão | 2701.12 | 182,46 |
+| Coque | 2704.00 | 247,78 |
+| Ferro manganês | 7202.11 | 1.157,30 |
 
 Ao preço CIF (US$/t) obtido para cada matéria-prima foram acrescidos montantes relativos ao imposto de importação vigente, conforme dados do sítio eletrônico Market Access Map, e aplicado ao preço CIF unitário das matérias-primas supramencionadas. No caso da África do Sul, a alíquota verificada foi 0%.
 
@@ -549,7 +618,13 @@ Em seguida, foram adicionados montantes relativos a despesas de internação e f
 
 Despesas de internação das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF com II (US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>76,68</p></td><td><p>58,00</p></td><td><p>103,33</p></td><td><p>238,02</p></td></tr><tr><td><p>Pelota</p></td><td><p>121,32</p></td><td><p>58,00</p></td><td><p>103,33</p></td><td><p>282,65</p></td></tr><tr><td><p>Carvão</p></td><td><p>182,46</p></td><td><p>58,00</p></td><td><p>103,33</p></td><td><p>343,80</p></td></tr><tr><td><p>Coque</p></td><td><p>247,78</p></td><td><p>58,00</p></td><td><p>103,33</p></td><td><p>409,11</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.157,30</p></td><td><p>58,00</p></td><td><p>103,33</p></td><td><p>1.318,64</p></td></tr></table>
+| Produto | Preço CIF com II (US$/t) | Despesa de internação (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 76,68 | 58,00 | 103,33 | 238,02 |
+| Pelota | 121,32 | 58,00 | 103,33 | 282,65 |
+| Carvão | 182,46 | 58,00 | 103,33 | 343,80 |
+| Coque | 247,78 | 58,00 | 103,33 | 409,11 |
+| Ferro manganês | 1.157,30 | 58,00 | 103,33 | 1.318,64 |
 
 Sobre o preço delivered unitário de cada matéria-prima, aplicou-se coeficiente técnico para produção de uma tonelada de chapas grossas. Esses coeficientes foram obtidos a partir da estrutura de custos verificada da peticionária. A estimativa do custo unitário de cada matéria-prima resultou da aplicação dos coeficientes, a saber:
 
@@ -557,7 +632,13 @@ Custo das Matérias-Primas Principais
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>238,02</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Pelota</p></td><td><p>282,65</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Carvão</p></td><td><p>343,80</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coque</p></td><td><p>409,11</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.318,64</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Sinter Feed e Granulado | 238,02 | [CONF.] | [CONF.] |
+| Pelota | 282,65 | [CONF.] | [CONF.] |
+| Carvão | 343,80 | [CONF.] | [CONF.] |
+| Coque | 409,11 | [CONF.] | [CONF.] |
+| Ferro manganês | 1.318,64 | [CONF.] | [CONF.] |
 
 O custo com outros materiais foi calculado a partir da representatividade dessas rubricas em comparação ao montante total do custo com matérias-primas da estrutura de custos da peticionária, o equivalente a [CONFIDENCIAL] %. Empregando essa metodologia, o custo total com outros materiais corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -567,13 +648,19 @@ Para estimar o preço da energia elétrica na África do Sul a peticionária tam
 
 A apuração do custo com gás natural seguiu a mesma metodologia utilizada no cálculo do custo das matérias-primas: preço de importação médio constante do Trade Map em 2017, adicionado de montante referente a imposto de importação (no caso da África do Sul, zero) e a despesas de internação, multiplicado pelo coeficiente técnico da peticionária:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF</p><p>(US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Gás Natural Líquido</p></td><td><p>2711.11</p></td><td><p>97,33</p></td><td><p>58,00</p></td><td><p>155,33</p></td></tr><tr><td><p>Gás Natural Gasoso</p></td><td><p>2711.21</p></td><td><p>923,08</p></td><td><p>58,00</p></td><td><p>981,08</p></td></tr><tr><td><p>Total Gás Natural</p></td><td></td><td><p>97,34</p></td><td><p>58,00</p></td><td><p>155,34</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF<br>(US$/t) | Despesa de internação (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- |
+| Gás Natural Líquido | 2711.11 | 97,33 | 58,00 | 155,33 |
+| Gás Natural Gasoso | 2711.21 | 923,08 | 58,00 | 981,08 |
+| Total Gás Natural |  | 97,34 | 58,00 | 155,34 |
 
 Custo de Gás Natural
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Gás Natural</p></td><td><p>155,34</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Gás Natural | 155,34 | [CONF.] | [CONF.] |
 
 Para as demais utilidades, considerou-se sua participação no custo de utilidades da peticionária, a saber [CONFIDENCIAL] %, o que no caso da África do Sul corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -607,7 +694,18 @@ Cabe ressaltar que no caso da ArcelorMittal South Africa não há rubrica espec�
 
 ArcelorMittal South Africa (2017)
 
-<table><tr></tr><tr><td><p> Rubrica </p></td><td><p>Mil ZAR</p></td></tr><tr><td><p>Revenue</p></td><td><p>33.860,00</p></td></tr><tr><td><p>Raw materials and consumables used</p></td><td><p>(22.689,00)</p></td></tr><tr><td><p>Employee costs</p></td><td><p>(4.164,00)</p></td></tr><tr><td><p>Energy</p></td><td><p>(2.898,00)</p></td></tr><tr><td><p>Movement in inventories of finished goods and work-in-progress</p></td><td><p>394,00</p></td></tr><tr><td><p>Depreciation</p></td><td><p>(890,00)</p></td></tr><tr><td><p>Amortisation of intangible assets</p></td><td><p>(20,00)</p></td></tr><tr><td><p>Other operating expenses</p></td><td><p>(5.006,00)</p></td></tr><tr><td><p>Finance and investment income</p></td><td><p>65,00</p></td></tr><tr><td><p>Finance costs</p></td><td><p>(1.035,00)</p></td></tr></table>
+| Rubrica | Mil ZAR |
+| --- | --- |
+| Revenue | 33.860,00 |
+| Raw materials and consumables used | (22.689,00) |
+| Employee costs | (4.164,00) |
+| Energy | (2.898,00) |
+| Movement in inventories of finished goods and work-in-progress | 394,00 |
+| Depreciation | (890,00) |
+| Amortisation of intangible assets | (20,00) |
+| Other operating expenses | (5.006,00) |
+| Finance and investment income | 65,00 |
+| Finance costs | (1.035,00) |
 
 As despesas operacionais (other operating expenses), corresponderam a 16,5% do custo dos produtos vendidos. Como do demonstrativo não consta rubrica específica, o custo dos produtos vendidos foi calculado por meio da soma das rubricas raw materials and consumables used, employee costs, energy, movement in inventories of finished goods and work-in-progress, depreciation e amortisation of intangible assets.
 
@@ -617,7 +715,16 @@ Tendo em vista que a ArcelorMittal South Africa operou em prejuízo desde 2014, 
 
 Grupo ArcelorMittal South Africa (2016)
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Mil ZAR</p></td></tr><tr><td><p>Revenue</p></td><td><p>32.737,00</p></td></tr><tr><td><p>Raw materials and consumables used</p></td><td><p>(19.454,00)</p></td></tr><tr><td><p>Employee costs</p></td><td><p>(4.175,00)</p></td></tr><tr><td><p>Energy</p></td><td><p>(3.981,00)</p></td></tr><tr><td><p>Movement in inventories of finished goods and work-in-progress</p></td><td><p>973,00</p></td></tr><tr><td><p>Depreciation</p></td><td><p>(1.030,00)</p></td></tr><tr><td><p>Amortisation of intangible assets</p></td><td><p>(25,00)</p></td></tr><tr><td><p>Other operating expenses</p></td><td><p>(6.137,00)</p></td></tr></table>
+| Rubrica | Mil ZAR |
+| --- | --- |
+| Revenue | 32.737,00 |
+| Raw materials and consumables used | (19.454,00) |
+| Employee costs | (4.175,00) |
+| Energy | (3.981,00) |
+| Movement in inventories of finished goods and work-in-progress | 973,00 |
+| Depreciation | (1.030,00) |
+| Amortisation of intangible assets | (25,00) |
+| Other operating expenses | (6.137,00) |
 
 Esse percentual foi aplicado ao custo total de fabricação do valor normal com o seguinte ajuste sugerido pela peticionária: [CONFIDENCIAL].
 
@@ -627,7 +734,25 @@ Os percentuais calculados de despesas operacionais, resultado financeiro e lucro
 
 Nesse contexto, o valor normal construído para a África do Sul para fins de início da revisão foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - África do Sul</p><p>Chapas Grossas</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matérias-primas principais</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A.2) Demais matérias-primas</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.1) Energia Elétrica</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.2) Gás Natural</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.3) Demais utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(C) Mão de Obra</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(D) Outros custos variáveis</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(E) Outros custos fixos</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(F) Custo de Produção (A+B+C+D+E)</p></td><td><p>989,18</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>163,61</p></td></tr><tr><td><p>(H) Resultado Financeiro</p></td><td><p>31,70</p></td></tr><tr><td><p>(I) Custo Total (D+E+F+G+H+I)</p></td><td><p>1.184,49</p></td></tr><tr><td><p>(J) Lucro</p></td><td><p>5,12</p></td></tr><tr><td><p>(L) Preço (G+H)</p></td><td><p>1.189,61</p></td></tr></table>
+| Valor Normal Construído - África do Sul<br>Chapas Grossas<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matérias-primas principais | [CONF.] |
+| (A.2) Demais matérias-primas | [CONF.] |
+| (A) Matérias-primas: Total | [CONF.] |
+| (B.1) Energia Elétrica | [CONF.] |
+| (B.2) Gás Natural | [CONF.] |
+| (B.3) Demais utilidades | [CONF.] |
+| (B) Total utilidades | [CONF.] |
+| (C) Mão de Obra | [CONF.] |
+| (D) Outros custos variáveis | [CONF.] |
+| (E) Outros custos fixos | [CONF.] |
+| (F) Custo de Produção (A+B+C+D+E) | 989,18 |
+| (G) Despesas Gerais, Administrativas e Comerciais | 163,61 |
+| (H) Resultado Financeiro | 31,70 |
+| (I) Custo Total (D+E+F+G+H+I) | 1.184,49 |
+| (J) Lucro | 5,12 |
+| (L) Preço (G+H) | 1.189,61 |
 
 Assim, apurou-se o valor normal construído para a África do Sul de US$ 1.189,61/t (mil, cento e oitenta e nove dólares estadunidenses e sessenta e um centavos por tonelada), na condição delivered, dada a inclusão de despesas de venda na sua composição, o que pressupõe a existência de frete interno no mercado sul-africano.
 
@@ -643,7 +768,15 @@ A fim de segregar o frete e o seguro internacionais, foi necessário recorrer ao
 
 A partir dessas informações e do valor normal construído já apresentado, apuraram-se os valores de frete e seguro internacionais, assim como o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído (condição delivered)</p></td><td><p>1.189,61</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>28,53</p></td></tr><tr><td><p>Valor normal construído FOB</p></td><td><p>1.218,14</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>131,56</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>129,06</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>2,50</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>1.349,70</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído (condição delivered) | 1.189,61 |
+| Despesas de Exportação | 28,53 |
+| Valor normal construído FOB | 1.218,14 |
+| Frete e seguro internacionais | 131,56 |
+| Frete internacional | 129,06 |
+| Seguro internacional | 2,50 |
+| Valor normal construído CIF | 1.349,70 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações.
 
@@ -655,7 +788,15 @@ Por fim, o valor CIF internado foi convertido de US$ para R$ por meio da taxa m�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e de sua conversão de US$ para R$.
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) (a)</p></td><td><p>1.349,70</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 12%</p></td><td><p>161,96</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>32,26</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d) = (a) x 3,3%</p></td><td><p>44,54</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>1.588,47</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,203</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>5.087,87</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal CIF (US$/t) (a) | 1.349,70 |
+| Imposto de importação (US$/t) (b) = (a) x 12% | 161,96 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | 32,26 |
+| Despesas de internação (US$/t) (d) = (a) x 3,3% | 44,54 |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 1.588,47 |
+| Paridade média (f) | 3,203 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 5.087,87 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se valor normal médio na condição CIF internado de R$ 5.087,87/t (cinco mil e oitenta e sete reais e oitenta e sete centavos por tonelada).
 
@@ -669,7 +810,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>5.087,87</p></td><td><p>2.349,28</p></td><td><p>2.738,59</p></td><td><p>116,6%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 5.087,87 | 2.349,28 | 2.738,59 | 116,6% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da África do Sul superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores sul-africanos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -713,7 +856,13 @@ Os preços das principais matérias-primas (sinter feed e granulado, pelota, car
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>2601.11</p></td><td><p>72,90</p></td></tr><tr><td><p>Pelota</p></td><td><p>2601.12</p></td><td><p>115,66</p></td></tr><tr><td><p>Carvão</p></td><td><p>2701.12</p></td><td><p>102,64</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>282,65</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>7202.11</p></td><td><p>1.085,48</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Sinter Feed e Granulado | 2601.11 | 72,90 |
+| Pelota | 2601.12 | 115,66 |
+| Carvão | 2701.12 | 102,64 |
+| Coque | 2704.00 | 282,65 |
+| Ferro manganês | 7202.11 | 1.085,48 |
 
 A peticionária sugeriu adicionar ao preço CIF (US$/t) obtido para cada matéria-prima montantes relativos ao imposto de importação vigente na Coreia do Sul, conforme dados do sítio eletrônico Market Access Map.
 
@@ -721,13 +870,25 @@ Sobre a sugestão da peticionária de utilizar as alíquotas de imposto de impor
 
 Imposto de Importação
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF (US$/t)</p></td><td><p>Alíquota II</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>72,90</p></td><td><p>-</p></td><td><p>-</p></td><td><p>72,90</p></td></tr><tr><td><p>Pelota</p></td><td><p>115,66</p></td><td><p>-</p></td><td><p>-</p></td><td><p>115,66</p></td></tr><tr><td><p>Carvão</p></td><td><p>102,64</p></td><td><p>-</p></td><td><p>-</p></td><td><p>102,64</p></td></tr><tr><td><p>Coque</p></td><td><p>282,65</p></td><td><p>1,7%</p></td><td><p>4,91</p></td><td><p>287,56</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.085,48</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1.085,48</p></td></tr></table>
+| Produto | Preço CIF (US$/t) | Alíquota II | Imposto de Importação (US$/t) | Preço CIF<br>com II (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 72,90 | - | - | 72,90 |
+| Pelota | 115,66 | - | - | 115,66 |
+| Carvão | 102,64 | - | - | 102,64 |
+| Coque | 282,65 | 1,7% | 4,91 | 287,56 |
+| Ferro manganês | 1.085,48 | - | - | 1.085,48 |
 
 Em seguida, foram adicionados montantes relativos a despesas de internação e frete interno. Como fonte dessas despesas, a USIMINAS sugeriu utilização de dados do Banco Mundial. Ressalte-se que as despesas de internação e o frete interno verificados correspondem à internação e transporte de 15 t de mercadoria na Coreia do Sul.
 
 Despesas de internação
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF com II (US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>72,90</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>133,56</p></td></tr><tr><td><p>Pelota</p></td><td><p>115,66</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>176,33</p></td></tr><tr><td><p>Carvão</p></td><td><p>102,64</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>163,31</p></td></tr><tr><td><p>Coque</p></td><td><p>287,56</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>348,23</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.085,48</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>1.146,15</p></td></tr></table>
+| Produto | Preço CIF com II (US$/t) | Despesa de internação (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 72,90 | 22,80 | 37,87 | 133,56 |
+| Pelota | 115,66 | 22,80 | 37,87 | 176,33 |
+| Carvão | 102,64 | 22,80 | 37,87 | 163,31 |
+| Coque | 287,56 | 22,80 | 37,87 | 348,23 |
+| Ferro manganês | 1.085,48 | 22,80 | 37,87 | 1.146,15 |
 
 Sobre o preço delivered unitário de cada matéria-prima, aplicou-se coeficiente técnico para produção de uma tonelada de chapas grossas. Esses coeficientes foram obtidos a partir da estrutura de custos verificada da peticionária. A estimativa do custo unitário de cada matéria-prima resultou da aplicação dos coeficientes, a saber:
 
@@ -735,7 +896,13 @@ Custo das Matérias-Primas Principais
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>133,56</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Pelota</p></td><td><p>176,33</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Carvão</p></td><td><p>163,31</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coque</p></td><td><p>348,23</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.146,15</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Sinter Feed e Granulado | 133,56 | [CONF.] | [CONF.] |
+| Pelota | 176,33 | [CONF.] | [CONF.] |
+| Carvão | 163,31 | [CONF.] | [CONF.] |
+| Coque | 348,23 | [CONF.] | [CONF.] |
+| Ferro manganês | 1.146,15 | [CONF.] | [CONF.] |
 
 O custo com outros materiais foi calculado a partir da representatividade dessas rubricas em comparação ao montante total do custo com matérias-primas da estrutura de custos da peticionária, o equivalente a [CONFIDENCIAL] %. Empregando essa metodologia, o custo total com outros materiais corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -745,13 +912,19 @@ Para estimar o preço da energia elétrica na China a peticionária também suge
 
 A apuração do custo com gás natural na China seguiu a mesma metodologia utilizada no cálculo do custo das matérias-primas: preço de importação médio da Coreia do Sul constante do Trade Map em 2017, adicionado de montante referente a imposto de importação vigente, conforme dados do sítio eletrônico Market Access Map e a despesas de internação, multiplicado pelo coeficiente técnico da peticionária. Cabe mencionar que a alíquota do imposto de importação foi resultado da média ponderada do volume importado pela Coreia do Sul e as alíquotas de imposto de importação vigente para cada origem.
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF</p><p>(US$/t)</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Gás Natural Líquido</p></td><td><p>2711.11</p></td><td><p>415,97</p></td><td><p>6,92</p></td><td><p>22,80</p></td><td><p>445,69</p></td></tr><tr><td><p>Gás Natural Gasoso</p></td><td><p>2711.21</p></td><td><p>5.078,95</p></td><td><p>-</p></td><td><p>22,80</p></td><td><p>5.101,75</p></td></tr><tr><td><p>Total Gás Natural</p></td><td></td><td><p>415,97</p></td><td><p>6,92</p></td><td><p>22,80</p></td><td><p>445,69</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF<br>(US$/t) | Imposto de Importação (US$/t) | Despesa de internação (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- | --- |
+| Gás Natural Líquido | 2711.11 | 415,97 | 6,92 | 22,80 | 445,69 |
+| Gás Natural Gasoso | 2711.21 | 5.078,95 | - | 22,80 | 5.101,75 |
+| Total Gás Natural |  | 415,97 | 6,92 | 22,80 | 445,69 |
 
 Custo de Gás Natural
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Gás Natural</p></td><td><p>445,69</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Gás Natural | 445,69 | [CONF.] | [CONF.] |
 
 Para as demais utilidades, considerou-se sua participação no custo de utilidades da peticionária, a saber [CONFIDENCIAL] %, o que nesse caso corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -783,7 +956,15 @@ Para a estimar o montante referente a despesas operacionais, resultado financeir
 
 Posco (2017)
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>WON (milhões)</p></td></tr><tr><td><p>Revenue</p></td><td><p>28.553.815,00</p></td></tr><tr><td><p>Cost of sales</p></td><td><p>(23.832.804,00)</p></td></tr><tr><td><p>Gross profit</p></td><td><p>4.721.011,00</p></td></tr><tr><td><p>Administrative expenses</p></td><td><p>(896.061,00)</p></td></tr><tr><td><p>Selling expenses</p></td><td><p>(922.497,00)</p></td></tr><tr><td><p>Finance income</p></td><td><p>1.143.692,00</p></td></tr><tr><td><p>Finance costs</p></td><td><p>(667.207,00)</p></td></tr></table>
+| Rubrica | WON (milhões) |
+| --- | --- |
+| Revenue | 28.553.815,00 |
+| Cost of sales | (23.832.804,00) |
+| Gross profit | 4.721.011,00 |
+| Administrative expenses | (896.061,00) |
+| Selling expenses | (922.497,00) |
+| Finance income | 1.143.692,00 |
+| Finance costs | (667.207,00) |
 
 As despesas operacionais (selling and administrative expenses), corresponderam a 7,6% do custo dos produtos vendidos.
 
@@ -797,7 +978,25 @@ Os percentuais calculados de despesas operacionais, resultado financeiro e lucro
 
 Nesse contexto, o valor normal construído para a China para fins de início da revisão foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - China</p><p>Chapas Grossas</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matérias-primas principais</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A.2) Demais matérias-primas</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.1) Energia Elétrica</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.2) Gás Natural</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.3) Demais utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(C) Mão de Obra</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(D) Outros custos variáveis</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(E) Outros custos fixos</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(F) Custo de Produção (A+B+C+D+E)</p></td><td><p>637,25</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>48,62</p></td></tr><tr><td><p>(H) Resultado Financeiro</p></td><td><p>-12,74</p></td></tr><tr><td><p>(I) Custo Total (D+E+F+G+H+I)</p></td><td><p>673,13</p></td></tr><tr><td><p>(J) Lucro</p></td><td><p>90,35</p></td></tr><tr><td><p>(L) Preço (G+H)</p></td><td><p>763,48</p></td></tr></table>
+| Valor Normal Construído - China<br>Chapas Grossas<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matérias-primas principais | [CONF.] |
+| (A.2) Demais matérias-primas | [CONF.] |
+| (A) Matérias-primas: Total | [CONF.] |
+| (B.1) Energia Elétrica | [CONF.] |
+| (B.2) Gás Natural | [CONF.] |
+| (B.3) Demais utilidades | [CONF.] |
+| (B) Total utilidades | [CONF.] |
+| (C) Mão de Obra | [CONF.] |
+| (D) Outros custos variáveis | [CONF.] |
+| (E) Outros custos fixos | [CONF.] |
+| (F) Custo de Produção (A+B+C+D+E) | 637,25 |
+| (G) Despesas Gerais, Administrativas e Comerciais | 48,62 |
+| (H) Resultado Financeiro | -12,74 |
+| (I) Custo Total (D+E+F+G+H+I) | 673,13 |
+| (J) Lucro | 90,35 |
+| (L) Preço (G+H) | 763,48 |
 
 Assim, apurou-se o valor normal construído para a China de US$ 763,48/t (setecentos e sessenta e três dólares estadunidenses e quarenta e oito centavos por tonelada), na condição delivered, dada a inclusão de despesas de venda na sua composição, o que pressupõe a existência de frete interno no mercado chinês.
 
@@ -813,7 +1012,15 @@ A fim de segregar o frete e o seguro internacionais, foi necessário recorrer ao
 
 A partir dessas informações e do valor normal construído já apresentado, apuraram-se os valores de frete e seguro internacionais, assim como o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído (condição delivered)</p></td><td><p>763,48</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>35,53</p></td></tr><tr><td><p>Valor normal construído FOB</p></td><td><p>799,01</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>66,32</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>64,79</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>1,53</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>865,32</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído (condição delivered) | 763,48 |
+| Despesas de Exportação | 35,53 |
+| Valor normal construído FOB | 799,01 |
+| Frete e seguro internacionais | 66,32 |
+| Frete internacional | 64,79 |
+| Seguro internacional | 1,53 |
+| Valor normal construído CIF | 865,32 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações.
 
@@ -825,7 +1032,15 @@ Por fim, o valor CIF internado foi convertido de US$ para R$ por meio da taxa m�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e de sua conversão de US$ para R$.
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) (a)</p></td><td><p>865,32</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 12%</p></td><td><p>103,84</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>16,20</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d) = (a) x 3,3%</p></td><td><p>28,56</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>1.013,92</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,203</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>3.247,58</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal CIF (US$/t) (a) | 865,32 |
+| Imposto de importação (US$/t) (b) = (a) x 12% | 103,84 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | 16,20 |
+| Despesas de internação (US$/t) (d) = (a) x 3,3% | 28,56 |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 1.013,92 |
+| Paridade média (f) | 3,203 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 3.247,58 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se valor normal médio na condição CIF internado de R$ 3.247,58/t (três mil e duzentos e quarenta e sete reais e cinquenta e oito centavos por tonelada).
 
@@ -839,7 +1054,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>3.247,58</p></td><td><p>2.349,28</p></td><td><p>898,30</p></td><td><p>38,2%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 3.247,58 | 2.349,28 | 898,30 | 38,2% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da China superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores chineses necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -933,19 +1150,37 @@ Os preços das principais matérias-primas (sinter feed e granulado, pelota, car
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>2601.11</p></td><td><p>72,90</p></td></tr><tr><td><p>Pelota</p></td><td><p>2601.12</p></td><td><p>115,66</p></td></tr><tr><td><p>Carvão</p></td><td><p>2701.12</p></td><td><p>102,64</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>282,65</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>7202.11</p></td><td><p>1.085,48</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Sinter Feed e Granulado | 2601.11 | 72,90 |
+| Pelota | 2601.12 | 115,66 |
+| Carvão | 2701.12 | 102,64 |
+| Coque | 2704.00 | 282,65 |
+| Ferro manganês | 7202.11 | 1.085,48 |
 
 Ao preço CIF (US$/t) obtido para cada matéria-prima foram acrescidos montantes relativos ao imposto de importação vigente, conforme dados do sítio eletrônico Market Access Map,e aplicado ao preço CIF unitário das matérias-primas supramencionadas. Cabe mencionar que a alíquota do imposto de importação foi resultado da média ponderada do volume importado pela Coreia do Sul e as alíquotas de imposto de importação vigente para cada origem.
 
 Imposto de Importação
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF (US$/t)</p></td><td><p>Alíquota II</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>72,90</p></td><td><p>-</p></td><td><p>-</p></td><td><p>72,90</p></td></tr><tr><td><p>Pelota</p></td><td><p>115,66</p></td><td><p>-</p></td><td><p>-</p></td><td><p>115,66</p></td></tr><tr><td><p>Carvão</p></td><td><p>102,64</p></td><td><p>-</p></td><td><p>-</p></td><td><p>102,64</p></td></tr><tr><td><p>Coque</p></td><td><p>282,65</p></td><td><p>1,7%</p></td><td><p>4,91</p></td><td><p>287,56</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.085,48</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1.085,48</p></td></tr></table>
+| Produto | Preço CIF (US$/t) | Alíquota II | Imposto de Importação (US$/t) | Preço CIF<br>com II (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 72,90 | - | - | 72,90 |
+| Pelota | 115,66 | - | - | 115,66 |
+| Carvão | 102,64 | - | - | 102,64 |
+| Coque | 282,65 | 1,7% | 4,91 | 287,56 |
+| Ferro manganês | 1.085,48 | - | - | 1.085,48 |
 
 Em seguida, foram adicionados montantes relativos a despesas de internação e frete interno. Como fonte dessas despesas, a USIMINAS sugeriu utilização de dados do Banco Mundial. Ressalte-se que as despesas de internação e o frete interno verificados correspondem à internação e transporte de 15 t de mercadoria.
 
 Despesas de internação
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>72,90</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>133,56</p></td></tr><tr><td><p>Pelota</p></td><td><p>115,66</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>176,33</p></td></tr><tr><td><p>Carvão</p></td><td><p>102,64</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>163,31</p></td></tr><tr><td><p>Coque</p></td><td><p>287,56</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>348,23</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.085,48</p></td><td><p>22,80</p></td><td><p>37,87</p></td><td><p>1.146,15</p></td></tr></table>
+| Produto | Preço CIF<br>com II (US$/t) | Despesa de internação (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 72,90 | 22,80 | 37,87 | 133,56 |
+| Pelota | 115,66 | 22,80 | 37,87 | 176,33 |
+| Carvão | 102,64 | 22,80 | 37,87 | 163,31 |
+| Coque | 287,56 | 22,80 | 37,87 | 348,23 |
+| Ferro manganês | 1.085,48 | 22,80 | 37,87 | 1.146,15 |
 
 Sobre o preço delivered unitário de cada matéria-prima, aplicou-se coeficiente técnico para produção de uma tonelada de chapas grossas. Esses coeficientes foram obtidos a partir da estrutura de custos verificada da peticionária. A estimativa do custo unitário de cada matéria-prima resultou da aplicação dos coeficientes, a saber:
 
@@ -953,7 +1188,13 @@ Custo das Matérias-Primas Principais
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>133,56</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Pelota</p></td><td><p>176,33</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Carvão</p></td><td><p>163,31</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coque</p></td><td><p>348,23</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.146,15</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Sinter Feed e Granulado | 133,56 | [CONF.] | [CONF.] |
+| Pelota | 176,33 | [CONF.] | [CONF.] |
+| Carvão | 163,31 | [CONF.] | [CONF.] |
+| Coque | 348,23 | [CONF.] | [CONF.] |
+| Ferro manganês | 1.146,15 | [CONF.] | [CONF.] |
 
 O custo com outros materiais foi calculado a partir da representatividade dessas rubricas em comparação ao montante total do custo com matérias-primas da estrutura de custos da peticionária, o equivalente a [CONFIDENCIAL] %. Empregando essa metodologia, o custo total com outros materiais corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -963,13 +1204,19 @@ Para estimar o preço da energia elétrica na Coreia do Sul a peticionária tamb
 
 A apuração do custo com gás natural seguiu a mesma metodologia utilizada no cálculo do custo das matérias-primas: preço de importação médio constante do Trade Map em 2017, adicionado de montante referente a imposto de importação vigente, conforme dados do sítio eletrônico Market Access Map e a despesas de internação, multiplicado pelo coeficiente técnico da peticionária. Cabe mencionar que a alíquota do imposto de importação foi resultado da média ponderada do volume importado pela Coreia do Sul e as alíquotas de imposto de importação vigente para cada origem.
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF</p><p>(US$/t)</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Gás Natural Líquido</p></td><td><p>2711.11</p></td><td><p>415,97</p></td><td><p>6,92</p></td><td><p>22,80</p></td><td><p>445,69</p></td></tr><tr><td><p>Gás Natural Gasoso</p></td><td><p>2711.21</p></td><td><p>5.078,95</p></td><td><p>-</p></td><td><p>22,80</p></td><td><p>5.101,75</p></td></tr><tr><td><p>Total Gás Natural</p></td><td></td><td><p>415,97</p></td><td><p>6,92</p></td><td><p>22,80</p></td><td><p>445,69</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF<br>(US$/t) | Imposto de Importação (US$/t) | Despesa de internação (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- | --- |
+| Gás Natural Líquido | 2711.11 | 415,97 | 6,92 | 22,80 | 445,69 |
+| Gás Natural Gasoso | 2711.21 | 5.078,95 | - | 22,80 | 5.101,75 |
+| Total Gás Natural |  | 415,97 | 6,92 | 22,80 | 445,69 |
 
 Custo de Gás Natural
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Gás Natural</p></td><td><p>445,69</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Gás Natural | 445,69 | [CONF.] | [CONF.] |
 
 Para as demais utilidades, considerou-se sua participação no custo de utilidades da peticionária, a saber [CONFIDENCIAL] %, o que no caso da Coreia do Sul corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -1001,7 +1248,15 @@ Para a estimar o montante referente a despesas operacionais, resultado financeir
 
 Posco (2017)
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>WON (milhões)</p></td></tr><tr><td><p>Revenue</p></td><td><p>28.553.815,00</p></td></tr><tr><td><p>Cost of sales</p></td><td><p>(23.832.804,00)</p></td></tr><tr><td><p>Gross profit</p></td><td><p>4.721.011,00</p></td></tr><tr><td><p>Administrative expenses</p></td><td><p>(896.061,00)</p></td></tr><tr><td><p>Selling expenses</p></td><td><p>(922.497,00)</p></td></tr><tr><td><p>Finance income</p></td><td><p>1.143.692,00</p></td></tr><tr><td><p>Finance costs</p></td><td><p>(667.207,00)</p></td></tr></table>
+| Rubrica | WON (milhões) |
+| --- | --- |
+| Revenue | 28.553.815,00 |
+| Cost of sales | (23.832.804,00) |
+| Gross profit | 4.721.011,00 |
+| Administrative expenses | (896.061,00) |
+| Selling expenses | (922.497,00) |
+| Finance income | 1.143.692,00 |
+| Finance costs | (667.207,00) |
 
 As despesas operacionais (selling and administrative expenses), corresponderam a 7,6% do custo dos produtos vendidos.
 
@@ -1015,7 +1270,25 @@ Os percentuais calculados de despesas operacionais, resultado financeiro e lucro
 
 Nesse contexto, o valor normal construído para a Coreia do Sul para fins de início da revisão foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - Coreia do Sul</p><p>Chapas Grossas</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matérias-primas principais</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A.2) Demais matérias-primas</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.1) Energia Elétrica</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.2) Gás Natural</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.3) Demais utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(C) Mão de Obra</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(D) Outros custos variáveis</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(E) Outros custos fixos</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(F) Custo de Produção (A+B+C+D+E)</p></td><td><p>637,25</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>48,62</p></td></tr><tr><td><p>(H) Resultado Financeiro</p></td><td><p>-12,74</p></td></tr><tr><td><p>(I) Custo Total (D+E+F+G+H+I)</p></td><td><p>673,13</p></td></tr><tr><td><p>(J) Lucro</p></td><td><p>90,35</p></td></tr><tr><td><p>(L) Preço (G+H)</p></td><td><p>763,48</p></td></tr></table>
+| Valor Normal Construído - Coreia do Sul<br>Chapas Grossas<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matérias-primas principais | [CONF.] |
+| (A.2) Demais matérias-primas | [CONF.] |
+| (A) Matérias-primas: Total | [CONF.] |
+| (B.1) Energia Elétrica | [CONF.] |
+| (B.2) Gás Natural | [CONF.] |
+| (B.3) Demais utilidades | [CONF.] |
+| (B) Total utilidades | [CONF.] |
+| (C) Mão de Obra | [CONF.] |
+| (D) Outros custos variáveis | [CONF.] |
+| (E) Outros custos fixos | [CONF.] |
+| (F) Custo de Produção (A+B+C+D+E) | 637,25 |
+| (G) Despesas Gerais, Administrativas e Comerciais | 48,62 |
+| (H) Resultado Financeiro | -12,74 |
+| (I) Custo Total (D+E+F+G+H+I) | 673,13 |
+| (J) Lucro | 90,35 |
+| (L) Preço (G+H) | 763,48 |
 
 Assim, apurou-se o valor normal construído para a Coreia do Sul de US$ 763,48/t (setecentos e sessenta e três dólares estadunidenses e quarenta e oito centavos por tonelada), na condição delivered, dada a inclusão de despesas de venda na sua composição, o que pressupõe a existência de frete interno no mercado sul-coreano.
 
@@ -1031,7 +1304,15 @@ A fim de segregar o frete e o seguro internacionais, foi necessário recorrer ao
 
 A partir dessas informações e do valor normal construído já apresentado, apuraram-se os valores de frete e seguro internacionais, assim como o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído (condição delivered)</p></td><td><p>763,48</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>12,33</p></td></tr><tr><td><p>Valor normal construído FOB</p></td><td><p>775,81</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>45,77</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>45,31</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>0,46</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>821,58</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído (condição delivered) | 763,48 |
+| Despesas de Exportação | 12,33 |
+| Valor normal construído FOB | 775,81 |
+| Frete e seguro internacionais | 45,77 |
+| Frete internacional | 45,31 |
+| Seguro internacional | 0,46 |
+| Valor normal construído CIF | 821,58 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações.
 
@@ -1043,7 +1324,15 @@ Por fim, o valor CIF internado foi convertido de US$ para R$ por meio da taxa m�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e de sua conversão de US$ para R$.
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) (a)</p></td><td><p>821,58</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 12%</p></td><td><p>98,59</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>11,33</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d) = (a) x 3,3%</p></td><td><p>27,11</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>958,61</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,203</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>3.070,43</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal CIF (US$/t) (a) | 821,58 |
+| Imposto de importação (US$/t) (b) = (a) x 12% | 98,59 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | 11,33 |
+| Despesas de internação (US$/t) (d) = (a) x 3,3% | 27,11 |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 958,61 |
+| Paridade média (f) | 3,203 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 3.070,43 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se valor normal médio na condição CIF internado de R$ 3.070,43/t (três mil e setenta reais e quarenta e três centavos por tonelada).
 
@@ -1057,7 +1346,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>3.070,43</p></td><td><p>2.349,28</p></td><td><p>721,15</p></td><td><p>30,7%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 3.070,43 | 2.349,28 | 721,15 | 30,7% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da Coreia do Sul superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores sul-coreanos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1103,19 +1394,37 @@ Os preços das principais matérias-primas (sinter feed e granulado, pelota, car
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>2601.11</p></td><td><p>69,26</p></td></tr><tr><td><p>Pelota</p></td><td><p>2601.12</p></td><td><p>108,57</p></td></tr><tr><td><p>Carvão</p></td><td><p>2701.12</p></td><td><p>149,10</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>289,72</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>7202.11</p></td><td><p>1.455,56</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Sinter Feed e Granulado | 2601.11 | 69,26 |
+| Pelota | 2601.12 | 108,57 |
+| Carvão | 2701.12 | 149,10 |
+| Coque | 2704.00 | 289,72 |
+| Ferro manganês | 7202.11 | 1.455,56 |
 
 Ao preço CIF (US$/t) obtido para cada matéria-prima foram acrescidos montantes relativos ao imposto de importação vigente, conforme dados do sítio eletrônico Market Access Map, e aplicado ao preço CIF unitário das matérias-primas supramencionadas. Cabe mencionar que a alíquota do imposto de importação foi resultado da média ponderada do volume importado pela Ucrânia e as alíquotas de imposto de importação vigente para cada origem.
 
 Imposto de Importação
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF (US$/t)</p></td><td><p>Alíquota II</p></td><td><p>Imposto de Importação (US$/t)</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>69,26</p></td><td><p>2,0%</p></td><td><p>1,39</p></td><td><p>70,65</p></td></tr><tr><td><p>Pelota</p></td><td><p>108,57</p></td><td><p>2,0%</p></td><td><p>2,17</p></td><td><p>110,74</p></td></tr><tr><td><p>Carvão</p></td><td><p>149,10</p></td><td><p>-</p></td><td><p>-</p></td><td><p>149,10</p></td></tr><tr><td><p>Coque</p></td><td><p>289,72</p></td><td><p>-</p></td><td><p>-</p></td><td><p>289,72</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.455,56</p></td><td><p>3,6%</p></td><td><p>52,12</p></td><td><p>1.507,68</p></td></tr></table>
+| Produto | Preço CIF (US$/t) | Alíquota II | Imposto de Importação (US$/t) | Preço CIF<br>com II (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 69,26 | 2,0% | 1,39 | 70,65 |
+| Pelota | 108,57 | 2,0% | 2,17 | 110,74 |
+| Carvão | 149,10 | - | - | 149,10 |
+| Coque | 289,72 | - | - | 289,72 |
+| Ferro manganês | 1.455,56 | 3,6% | 52,12 | 1.507,68 |
 
 Em seguida, foram adicionados montantes relativos a despesas de internação e frete interno. Como fonte dessas despesas, a USIMINAS sugeriu utilização de dados do Banco Mundial. Ressalte-se que as despesas de internação e o frete interno verificados correspondem à internação e transporte de 15 t de mercadoria.
 
 Despesas de internação
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço CIF</p><p>com II (US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Frete interno (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>70,65</p></td><td><p>20,80</p></td><td><p>20,00</p></td><td><p>111,45</p></td></tr><tr><td><p>Pelota</p></td><td><p>110,74</p></td><td><p>20,80</p></td><td><p>20,00</p></td><td><p>151,54</p></td></tr><tr><td><p>Carvão</p></td><td><p>149,10</p></td><td><p>20,80</p></td><td><p>20,00</p></td><td><p>189,90</p></td></tr><tr><td><p>Coque</p></td><td><p>289,72</p></td><td><p>20,80</p></td><td><p>20,00</p></td><td><p>330,52</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.507,68</p></td><td><p>20,80</p></td><td><p>20,00</p></td><td><p>1.548,48</p></td></tr></table>
+| Produto | Preço CIF<br>com II (US$/t) | Despesa de internação (US$/t) | Frete interno (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- |
+| Sinter Feed e Granulado | 70,65 | 20,80 | 20,00 | 111,45 |
+| Pelota | 110,74 | 20,80 | 20,00 | 151,54 |
+| Carvão | 149,10 | 20,80 | 20,00 | 189,90 |
+| Coque | 289,72 | 20,80 | 20,00 | 330,52 |
+| Ferro manganês | 1.507,68 | 20,80 | 20,00 | 1.548,48 |
 
 Sobre o preço delivered unitário de cada matéria-prima, aplicou-se coeficiente técnico para produção de uma tonelada de chapas grossas. Esses coeficientes foram obtidos a partir da estrutura de custos verificada da peticionária. A estimativa do custo unitário de cada matéria-prima resultou da aplicação dos coeficientes, a saber:
 
@@ -1123,7 +1432,13 @@ Custo das Matérias-Primas Principais
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>111,45</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Pelota</p></td><td><p>151,54</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Carvão</p></td><td><p>189,90</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coque</p></td><td><p>330,52</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>1.548,48</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Sinter Feed e Granulado | 111,45 | [CONF.] | [CONF.] |
+| Pelota | 151,54 | [CONF.] | [CONF.] |
+| Carvão | 189,90 | [CONF.] | [CONF.] |
+| Coque | 330,52 | [CONF.] | [CONF.] |
+| Ferro manganês | 1.548,48 | [CONF.] | [CONF.] |
 
 O custo com outros materiais foi calculado a partir da representatividade dessas rubricas em comparação ao montante total do custo com matérias-primas da estrutura de custos da peticionária, o equivalente a [CONFIDENCIAL] %. Empregando essa metodologia, o custo total com outros materiais corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -1133,13 +1448,19 @@ Para estimar o preço da energia elétrica na Ucrânia a peticionária também s
 
 A apuração do custo com gás natural seguiu a mesma metodologia utilizada no cálculo do custo das matérias-primas: preço de importação médio constante do Trade Map em 2017, adicionado de montante referente a imposto de importação vigente, conforme dados do sítio eletrônico Market Access Map (no caso da Ucrânia, zero) e a despesas de internação, multiplicado pelo coeficiente técnico da peticionária.
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF</p><p>(US$/t)</p></td><td><p>Despesa de internação (US$/t)</p></td><td><p>Preço delivered (US$/t)</p></td></tr><tr><td><p>Gás Natural Líquido</p></td><td><p>2711.11</p></td><td><p>-</p></td><td><p>20,80</p></td><td><p>-</p></td></tr><tr><td><p>Gás Natural Gasoso</p></td><td><p>2711.21</p></td><td><p>341,69</p></td><td><p>20,80</p></td><td><p>362,49</p></td></tr><tr><td><p>Total Gás Natural</p></td><td></td><td><p>341,69</p></td><td><p>20,80</p></td><td><p>362,49</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF<br>(US$/t) | Despesa de internação (US$/t) | Preço delivered (US$/t) |
+| --- | --- | --- | --- | --- |
+| Gás Natural Líquido | 2711.11 | - | 20,80 | - |
+| Gás Natural Gasoso | 2711.21 | 341,69 | 20,80 | 362,49 |
+| Total Gás Natural |  | 341,69 | 20,80 | 362,49 |
 
 Custo de Gás Natural
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Preço delivered (US$/t)</p></td><td><p>Coeficiente Técnico</p></td><td><p>Custo (US$/t)</p></td></tr><tr><td><p>Gás Natural</p></td><td><p>362,49</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Produto | Preço delivered (US$/t) | Coeficiente Técnico | Custo (US$/t) |
+| --- | --- | --- | --- |
+| Gás Natural | 362,49 | [CONF.] | [CONF.] |
 
 Para as demais utilidades, considerou-se sua participação no custo de utilidades da peticionária, a saber [CONFIDENCIAL] %, o que no caso da Ucrânia corresponde a US$ [CONFIDENCIAL] /t.
 
@@ -1171,7 +1492,15 @@ Para a estimar o montante referente a despesas operacionais, resultado financeir
 
 Grupo Metinvest (2017)
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Mil USD</p></td></tr><tr><td><p>Receita (Revenue)</p></td><td><p>8.931,00</p></td></tr><tr><td><p>Custo dos produtos vendidos (Cost of sales)</p></td><td><p>(6.756,00)</p></td></tr><tr><td><p>Resultado bruto (Gross profit)</p></td><td><p>2.175,00</p></td></tr><tr><td><p>Custos de distribuição (Distribution costs)</p></td><td><p>(721,00)</p></td></tr><tr><td><p>Despesas gerais e administrativas (General and administrative expenses)</p></td><td><p>(193,00)</p></td></tr><tr><td><p>Receita financeira (Finance income)</p></td><td><p>29,00</p></td></tr><tr><td><p>Despesa financeira (Finance costs)</p></td><td><p>(350,00)</p></td></tr></table>
+| Rubrica | Mil USD |
+| --- | --- |
+| Receita (Revenue) | 8.931,00 |
+| Custo dos produtos vendidos (Cost of sales) | (6.756,00) |
+| Resultado bruto (Gross profit) | 2.175,00 |
+| Custos de distribuição (Distribution costs) | (721,00) |
+| Despesas gerais e administrativas (General and administrative expenses) | (193,00) |
+| Receita financeira (Finance income) | 29,00 |
+| Despesa financeira (Finance costs) | (350,00) |
 
 As despesas operacionais (general and administrative expenses e distribution costs), corresponderam a 13,5% do custo dos produtos vendidos.
 
@@ -1185,7 +1514,25 @@ Os percentuais calculados de despesas operacionais, resultado financeiro e lucro
 
 Nesse contexto, o valor normal construído para a Ucrânia para fins de início da revisão foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - Ucrânia</p><p>Chapas Grossas</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A.1) Matérias-primas principais</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A.2) Demais matérias-primas</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(A) Matérias-primas: Total</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.1) Energia Elétrica</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.2) Gás Natural</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B.3) Demais utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(C) Mão de Obra</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(D) Outros custos variáveis</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(E) Outros custos fixos</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(F) Custo de Produção (A+B+C+D+E)</p></td><td><p>502,36</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>67,82</p></td></tr><tr><td><p>(H) Resultado Financeiro</p></td><td><p>24,11</p></td></tr><tr><td><p>(I) Custo Total (D+E+F+G+H+I)</p></td><td><p>594,29</p></td></tr><tr><td><p>(J) Lucro</p></td><td><p>69,83</p></td></tr><tr><td><p>(L) Preço (G+H)</p></td><td><p>664,11</p></td></tr></table>
+| Valor Normal Construído - Ucrânia<br>Chapas Grossas<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A.1) Matérias-primas principais | [CONF.] |
+| (A.2) Demais matérias-primas | [CONF.] |
+| (A) Matérias-primas: Total | [CONF.] |
+| (B.1) Energia Elétrica | [CONF.] |
+| (B.2) Gás Natural | [CONF.] |
+| (B.3) Demais utilidades | [CONF.] |
+| (B) Total utilidades | [CONF.] |
+| (C) Mão de Obra | [CONF.] |
+| (D) Outros custos variáveis | [CONF.] |
+| (E) Outros custos fixos | [CONF.] |
+| (F) Custo de Produção (A+B+C+D+E) | 502,36 |
+| (G) Despesas Gerais, Administrativas e Comerciais | 67,82 |
+| (H) Resultado Financeiro | 24,11 |
+| (I) Custo Total (D+E+F+G+H+I) | 594,29 |
+| (J) Lucro | 69,83 |
+| (L) Preço (G+H) | 664,11 |
 
 Assim, apurou-se o valor normal construído para a Ucrânia de US$ 664,11/t (seiscentos e sessenta quatro dólares estadunidenses e onze centavos por tonelada), na condição delivered, dada a inclusão de despesas de venda na sua composição, o que pressupõe a existência de frete interno no mercado ucraniano.
 
@@ -1201,7 +1548,15 @@ A fim de segregar o frete e o seguro internacionais, foi necessário recorrer ao
 
 A partir dessas informações e do valor normal construído já apresentado, apuraram-se os valores de frete e seguro internacionais, assim como o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído (condição delivered)</p></td><td><p>664,11</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>5,00</p></td></tr><tr><td><p>Valor normal construído FOB</p></td><td><p>669,11</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>79,62</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>78,27</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>1,35</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>748,74</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído (condição delivered) | 664,11 |
+| Despesas de Exportação | 5,00 |
+| Valor normal construído FOB | 669,11 |
+| Frete e seguro internacionais | 79,62 |
+| Frete internacional | 78,27 |
+| Seguro internacional | 1,35 |
+| Valor normal construído CIF | 748,74 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações.
 
@@ -1213,7 +1568,15 @@ Por fim, o valor CIF internado foi convertido de US$ para R$ por meio da taxa m�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e de sua conversão de US$ para R$.
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) (a)</p></td><td><p>748,74</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 12%</p></td><td><p>89,85</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>19,57</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d) = (a) x 3,3%</p></td><td><p>24,71</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>882,86</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,203</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>2.827,81</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal CIF (US$/t) (a) | 748,74 |
+| Imposto de importação (US$/t) (b) = (a) x 12% | 89,85 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | 19,57 |
+| Despesas de internação (US$/t) (d) = (a) x 3,3% | 24,71 |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 882,86 |
+| Paridade média (f) | 3,203 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 2.827,81 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se valor normal médio na condição CIF internado de R$ 2.827,81/t (dois mil e oitocentos e vinte e sete reais e oitenta e um centavos por tonelada).
 
@@ -1227,7 +1590,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>2.827,81</p></td><td><p>2.349,28</p></td><td><p>478,53</p></td><td><p>20,4%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 2.827,81 | 2.349,28 | 478,53 | 20,4% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da Ucrânia superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores ucranianos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1299,7 +1664,13 @@ De acordo com a metodologia detalhada ao longo do item 5.2.1 deste documento, al
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>2601.11</p></td><td><p>72,15</p></td></tr><tr><td><p>Pelota</p></td><td><p>2601.12</p></td><td><p>121,02</p></td></tr><tr><td><p>Carvão</p></td><td><p>2701.12</p></td><td><p>182,81</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>247,71</p></td></tr><tr><td><p>Ferro manganês</p></td><td><p>7202.11</p></td><td><p>1.140,45</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Sinter Feed e Granulado | 2601.11 | 72,15 |
+| Pelota | 2601.12 | 121,02 |
+| Carvão | 2701.12 | 182,81 |
+| Coque | 2704.00 | 247,71 |
+| Ferro manganês | 7202.11 | 1.140,45 |
 
 5.3.1.2Do preço médio de venda do produto similar no mercado brasileiro
 
@@ -1311,7 +1682,9 @@ Considerou-se que o preço da indústria doméstica, em base ex fabrica, seria c
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>5.042,11</p></td><td><p>2.349,28</p></td><td><p>2.692,83</p></td><td><p>114,6%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 5.042,11 | 2.349,28 | 2.692,83 | 114,6% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da África do Sul superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores sul-africanos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1325,7 +1698,9 @@ De acordo com a metodologia detalhada ao longo do item 5.2.2 deste documento, al
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>282,56</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Coque | 2704.00 | 282,56 |
 
 5.3.2.2Do preço médio de venda do produto similar no mercado brasileiro
 
@@ -1337,7 +1712,9 @@ Considerou-se que o preço da indústria doméstica, em base ex fabrica, seria c
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>3.247,57</p></td><td><p>2.349,28</p></td><td><p>898,29</p></td><td><p>38,2%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 3.247,57 | 2.349,28 | 898,29 | 38,2% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da China superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores chineses necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1351,7 +1728,9 @@ De acordo com a metodologia detalhada ao longo do item 5.2.3 deste documento, al
 
 Preço das matérias-primas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Coque</p></td><td><p>2704.00</p></td><td><p>282,56</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Coque | 2704.00 | 282,56 |
 
 5.3.3.2Do preço médio de venda do produto similar no mercado brasileiro
 
@@ -1363,7 +1742,9 @@ Considerou-se que o preço da indústria doméstica, em base ex fabrica, seria c
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>3.070,42</p></td><td><p>2.349,28</p></td><td><p>721,14</p></td><td><p>30,7%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 3.070,42 | 2.349,28 | 721,14 | 30,7% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da Coreia do Sul superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores sul coreanos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1433,23 +1814,31 @@ Os preços apurados e as diferenças detectadas, que se refletiram nos ajustes a
 
 Preço de aquisição de insumos ferrosos entre partes não associadas ou relacionadas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Sinter Feed e Granulado</p></td><td><p>2601.11</p></td><td><p>69,26</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Sinter Feed e Granulado | 2601.11 | 69,26 |
 
 Diferença de preços (insumos ferrosos)
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Preços incorridos pela Zaporizhstal (US$/t)</p><p>(a)</p></td><td><p>Preço comparável (US$/t)</p><p>(b)</p></td><td><p>Diferença (US$/t) (c) = (a-b)</p></td><td><p>Diferença (%)</p><p>(d) = (c)/(a)</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>69,26</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Preços incorridos pela Zaporizhstal (US$/t)<br>(a) | Preço comparável (US$/t)<br>(b) | Diferença (US$/t) (c) = (a-b) | Diferença (%)<br>(d) = (c)/(a) |
+| --- | --- | --- | --- |
+| [CONF.] | 69,26 | [CONF.] | [CONF.] |
 
 Preço de aquisição de carvão entre partes não associadas ou relacionadas
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Classificação tarifária (SH)</p></td><td><p>Preço CIF (US$/t)</p></td></tr><tr><td><p>Carvão</p></td><td><p>2701.12</p></td><td><p>149,10</p></td></tr></table>
+| Produto | Classificação tarifária (SH) | Preço CIF (US$/t) |
+| --- | --- | --- |
+| Carvão | 2701.12 | 149,10 |
 
 Diferença de preços (carvão)
 
 [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Preços incorridos pela Zaporizhstal (US$/t) (a)</p></td><td><p>Preço comparável (US$/t)</p><p>(b)</p></td><td><p>Diferença (US$/t) (c) = (a-b)</p></td><td><p>Diferença (%)</p><p>(d) = (c)/(a)</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>149,10</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Preços incorridos pela Zaporizhstal (US$/t) (a) | Preço comparável (US$/t)<br>(b) | Diferença (US$/t) (c) = (a-b) | Diferença (%)<br>(d) = (c)/(a) |
+| --- | --- | --- | --- |
+| [CONF.] | 149,10 | [CONF.] | [CONF.] |
 
 Assim, o percentual de [CONFIDENCIAL] %, apurado para insumos ferrosos, foi aplicado sobre a parcela de [CONFIDENCIAL] % do custo de matéria-prima da Zaporizhstal, enquanto o percentual de [CONFIDENCIAL] %, apurado para carvão, foi aplicado para a parcela de [CONFIDENCIAL] % do custo de matéria-prima.
 
@@ -1463,7 +1852,15 @@ Para as despesas gerais, administrativas e comerciais, resultado financeiro e lu
 
 Dados do Demonstrativo Financeiro do Grupo Metinvest (2017)
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Mil USD</p></td></tr><tr><td><p>Receita (Revenue)</p></td><td><p>8.931,00</p></td></tr><tr><td><p>Custo dos produtos vendidos (Cost of sales)</p></td><td><p>(6.756,00)</p></td></tr><tr><td><p>Resultado bruto (Gross profit)</p></td><td><p>2.175,00</p></td></tr><tr><td><p>Custos de distribuição (Distribution costs)</p></td><td><p>(721,00)</p></td></tr><tr><td><p>Despesas gerais e administrativas (General and administrative expenses)</p></td><td><p>(193,00)</p></td></tr><tr><td><p>Receita financeira (Finance income)</p></td><td><p>29,00</p></td></tr><tr><td><p>Despesa financeira (Finance costs)</p></td><td><p>(350,00)</p></td></tr></table>
+| Rubrica | Mil USD |
+| --- | --- |
+| Receita (Revenue) | 8.931,00 |
+| Custo dos produtos vendidos (Cost of sales) | (6.756,00) |
+| Resultado bruto (Gross profit) | 2.175,00 |
+| Custos de distribuição (Distribution costs) | (721,00) |
+| Despesas gerais e administrativas (General and administrative expenses) | (193,00) |
+| Receita financeira (Finance income) | 29,00 |
+| Despesa financeira (Finance costs) | (350,00) |
 
 As despesas operacionais (general and administrative expenses e distribution costs), corresponderam a 13,5% do custo dos produtos vendidos.
 
@@ -1477,7 +1874,15 @@ De forma a aplicar tais dados no cálculo do valor normal construído, aplicaram
 
 Nesse contexto, o valor normal construído para o Grupo Metinvest para fins de determinação final foi o seguinte:
 
-<table><tr><td><p>Valor Normal Construído - Grupo Metinvest</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Custo de Produção</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(B) Despesas Gerais, Administrativas e Comerciais</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(C) Resultado Financeiro</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(D) Custo Total (A+B+C)</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(E) Lucro</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>(F) Preço (G+H)</p></td><td><p>558,92</p></td></tr></table>
+| Valor Normal Construído - Grupo Metinvest<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| (A) Custo de Produção | [CONF.] |
+| (B) Despesas Gerais, Administrativas e Comerciais | [CONF.] |
+| (C) Resultado Financeiro | [CONF.] |
+| (D) Custo Total (A+B+C) | [CONF.] |
+| (E) Lucro | [CONF.] |
+| (F) Preço (G+H) | 558,92 |
 
 Assim, apurou-se o valor normal construído para o Grupo Metinvest de US$ 558,92/t (quinhentos e cinquenta e oito dólares estadunidenses e noventa e dois centavos por tonelada), na condição delivered, dada a inclusão de despesas de venda na sua composição, o que pressupõe a existência de frete interno no mercado ucraniano.
 
@@ -1493,7 +1898,15 @@ A fim de segregar o frete e o seguro internacionais, foi necessário recorrer ao
 
 A partir dessas informações e do valor normal construído já apresentado, apuraram-se os valores de frete e seguro internacionais, assim como o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído (condição delivered)</p></td><td><p>558,92</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>5,00</p></td></tr><tr><td><p>Valor normal construído FOB</p></td><td><p>563,92</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>67,11</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>65,97</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>1,14</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>631,03</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído (condição delivered) | 558,92 |
+| Despesas de Exportação | 5,00 |
+| Valor normal construído FOB | 563,92 |
+| Frete e seguro internacionais | 67,11 |
+| Frete internacional | 65,97 |
+| Seguro internacional | 1,14 |
+| Valor normal construído CIF | 631,03 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações.
 
@@ -1505,7 +1918,15 @@ Por fim, o valor CIF internado foi convertido de US$ para R$ por meio da taxa m�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e de sua conversão de US$ para R$.
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) (a)</p></td><td><p>631,03</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 12%</p></td><td><p>75,72</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>16,49</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d) = (a) x 3,3%</p></td><td><p>20,82</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>744,07</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,203</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>2.383,25</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal CIF (US$/t) (a) | 631,03 |
+| Imposto de importação (US$/t) (b) = (a) x 12% | 75,72 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | 16,49 |
+| Despesas de internação (US$/t) (d) = (a) x 3,3% | 20,82 |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 744,07 |
+| Paridade média (f) | 3,203 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 2.383,25 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se valor normal médio na condição CIF internado de R$ 2.383,25/t (dois mil trezentos e oitenta e três reais e vinte e cinco centavos por tonelada).
 
@@ -1519,7 +1940,9 @@ Considerou-se que o preço da indústria doméstica, em base ex fabrica, seria c
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t) (a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t) (b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t) (c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%) (d) = (c) / (b)</p></td></tr><tr><td><p>2.383,25</p></td><td><p>2.349,28</p></td><td><p>33,97</p></td><td><p>1,4%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t) (a) | Preço da Indústria Doméstica<br>(R$/t) (b) | Diferença Absoluta<br>(R$/t) (c) = (a) - (b) | Diferença Relativa<br>(%) (d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 2.383,25 | 2.349,28 | 33,97 | 1,4% |
 
 Uma vez que o valor normal na condição CIF internado do produto similar produzido pelo Grupo Metinvest superou o preço de venda da indústria doméstica, conclui-se que os produtores pertencentes a esse grupo necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1543,13 +1966,24 @@ De fato, o excesso da oferta global de aço tem sido o principal desafio enfrent
 
 Ademais, considerando o ranking dos principais produtores de aço, em 2017, as origens analisadas na presente revisão foram responsáveis, em conjunto, por 55,1% da produção mundial de aço em 2017:
 
-<table><tr></tr><tr><td><p>No ranking</p></td><td><p>País</p></td><td><p>Produção</p><p>(milhões de toneladas)</p></td><td><p>% sobre o total da produção mundial</p></td></tr><tr><td><p>1 o </p></td><td><p>China</p></td><td><p>831,7</p></td><td><p>49,2%</p></td></tr><tr><td><p>6 o </p></td><td><p>Coreia do Sul</p></td><td><p>71,0</p></td><td><p>4,2%</p></td></tr><tr><td><p>12 o </p></td><td><p>Ucrânia</p></td><td><p>21,3</p></td><td><p>1,3%</p></td></tr><tr><td><p>25 o </p></td><td><p>África do Sul</p></td><td><p>6,3</p></td><td><p>0,4%</p></td></tr><tr><td></td><td><p>Mundo</p></td><td><p>1.689,4</p></td><td><p>100,0%</p></td></tr></table>
+| No ranking | País | Produção<br>(milhões de toneladas) | % sobre o total da produção mundial |
+| --- | --- | --- | --- |
+| 1 o | China | 831,7 | 49,2% |
+| 6 o | Coreia do Sul | 71,0 | 4,2% |
+| 12 o | Ucrânia | 21,3 | 1,3% |
+| 25 o | África do Sul | 6,3 | 0,4% |
+|  | Mundo | 1.689,4 | 100,0% |
 
 O Brasil figurou como 9oprodutor mundial, responsável pela produção de 34,4 milhões de toneladas. No que se refere ao ranking mundial de empresas produtoras de aço, ainda de acordo com a World Steel Association , em 2017, a ArcelorMittal, que possui unidade produtiva na África do Sul, figurou em primeiro lugar, seguida da empresa China Baowu Group, localizada na China. A empresa sul-coreana Posco obteve o quinto lugar. A empresa brasileira Gerdau S.A. obteve o 18olugar, enquanto a ucraniana Metinvest Holding LLC figurou 42olugar. As demais empresas brasileiras, CSN e USIMINAS, estão classificadas em 74oe 78olugares.
 
 A World Steel Association também elencou os 20 principais exportadores de aço em 2017, dentre os quais estão três das quatro origens analisadas que, juntas, corresponderam a 26,9% das exportações mundiais:
 
-<table><tr></tr><tr><td><p>N o ranking</p></td><td><p>País</p></td><td><p>Exportação</p><p>(milhões de toneladas)</p></td><td><p>% sobre o total da exportação mundial</p></td></tr><tr><td><p>1 o </p></td><td><p>China</p></td><td><p>74,8</p></td><td><p>16,6%</p></td></tr><tr><td><p>3 o </p></td><td><p>Coreia do Sul</p></td><td><p>31,4</p></td><td><p>7,0%</p></td></tr><tr><td><p>12 o </p></td><td><p>Ucrânia</p></td><td><p>15,2</p></td><td><p>3,4%</p></td></tr><tr><td></td><td><p>Mundo</p></td><td><p>451,7</p></td><td><p>100,0%</p></td></tr></table>
+| N o ranking | País | Exportação<br>(milhões de toneladas) | % sobre o total da exportação mundial |
+| --- | --- | --- | --- |
+| 1 o | China | 74,8 | 16,6% |
+| 3 o | Coreia do Sul | 31,4 | 7,0% |
+| 12 o | Ucrânia | 15,2 | 3,4% |
+|  | Mundo | 451,7 | 100,0% |
 
 De acordo com o Departamento de Comércio e Indústria da África do Sul, as exportações sul-africanas de aço superaram 2 milhões de toneladas em 2017, o que corresponde a 0,4% das exportações mundiais.
 
@@ -1559,7 +1993,15 @@ Volume exportado (t)
 
 (Subposições 7208.51 e 7208.52 do SH)
 
-<table><tr></tr><tr><td><p>Países</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>África do Sul</p></td><td><p>39.148</p></td><td><p>49.235</p></td><td><p>51.829</p></td><td><p>21.583</p></td><td><p>21.674</p></td></tr><tr><td><p>China</p></td><td><p>172.518</p></td><td><p>148.373</p></td><td><p>335.147</p></td><td><p>322.445</p></td><td><p>225.383</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>2.544.860</p></td><td><p>2.962.972</p></td><td><p>2.794.954</p></td><td><p>2.669.973</p></td><td><p>3.069.655</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>2.648.568</p></td><td><p>2.303.562</p></td><td><p>1.399.337</p></td><td><p>2.080.965</p></td><td><p>1.921.059</p></td></tr><tr><td><p>Total países (A)</p></td><td><p>5.405.094</p></td><td><p>5.464.142</p></td><td><p>4.581.267</p></td><td><p>5.094.966</p></td><td><p>5.237.771</p></td></tr><tr><td><p>Mundo (B)</p></td><td><p>19.790.704</p></td><td><p>20.101.095</p></td><td><p>18.802.630</p></td><td><p>19.400.275</p></td><td><p>19.038.738</p></td></tr><tr><td><p>A/B</p></td><td><p>27,3%</p></td><td><p>27,2%</p></td><td><p>24,4%</p></td><td><p>26,3%</p></td><td><p>27,5%</p></td></tr></table>
+| Países | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| África do Sul | 39.148 | 49.235 | 51.829 | 21.583 | 21.674 |
+| China | 172.518 | 148.373 | 335.147 | 322.445 | 225.383 |
+| Coreia do Sul | 2.544.860 | 2.962.972 | 2.794.954 | 2.669.973 | 3.069.655 |
+| Ucrânia | 2.648.568 | 2.303.562 | 1.399.337 | 2.080.965 | 1.921.059 |
+| Total países (A) | 5.405.094 | 5.464.142 | 4.581.267 | 5.094.966 | 5.237.771 |
+| Mundo (B) | 19.790.704 | 20.101.095 | 18.802.630 | 19.400.275 | 19.038.738 |
+| A/B | 27,3% | 27,2% | 24,4% | 26,3% | 27,5% |
 
 Da análise do quadro acima, conclui-se que o volume exportado por África do Sul, China, Coreia do Sul e Ucrânia é expressivo, de modo excede em muito o mercado brasileiro de chapas grossas, conforme item 6.2 deste documento. Ademais, é possível constatar tendência de recuperação do crescimento da participação das exportações desses países a partir de P3.
 
@@ -1623,7 +2065,34 @@ O art. 107 c/c o inciso IV do art. 103 do Decreto no8.058, de 2013, estabelece q
 
 Em pesquisa ao sítio eletrônico do Portal Integrado de Inteligência Comercial (Integrated Trade Intelligence Portal - I-TIP) da Organização Mundial do Comércio - OMC, verificou-se que em 17 de julho de 2019 as seguintes medidas de defesa comercial estariam em vigor sobre as importações originárias de África do Sul, China, Coreia do Sul e Ucrânia nas subposições 7208.51 e 7208.52, além da medida aplicada pelo Brasil objeto da presente revisão:
 
-<table><tr></tr><tr><td><p>Origem afetada</p></td><td><p>Tipo de medida</p></td><td><p>País que aplicou/manteve medida</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Antidumping</p></td><td><p>EUA</p></td></tr><tr><td></td><td></td><td><p>Tailândia</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Canadá</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>EUA</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Índia</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Indonésia</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>México</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Tailândia</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Taipé Chinês</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Turquia</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>UE</p></td></tr><tr><td><p>China</p></td><td><p>Medida compensatória</p></td><td><p>EUA</p></td></tr><tr><td><p>China</p></td><td><p>Medida compensatória</p></td><td><p>UE</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Antidumping</p></td><td><p>Canadá</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Antidumping</p></td><td><p>EUA</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Antidumping</p></td><td><p>Índia</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Antidumping</p></td><td><p>Tailândia</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Antidumping</p></td><td><p>Taipé Chinês</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Medida compensatória</p></td><td><p>EUA</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>Canadá</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>EUA</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>Indonésia</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>México</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>Tailândia</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>Taipé Chinês</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Antidumping</p></td><td><p>UE</p></td></tr></table>
+| Origem afetada | Tipo de medida | País que aplicou/manteve medida |
+| --- | --- | --- |
+| África do Sul | Antidumping | EUA |
+|  |  | Tailândia |
+| China | Antidumping | Canadá |
+| China | Antidumping | EUA |
+| China | Antidumping | Índia |
+| China | Antidumping | Indonésia |
+| China | Antidumping | México |
+| China | Antidumping | Tailândia |
+| China | Antidumping | Taipé Chinês |
+| China | Antidumping | Turquia |
+| China | Antidumping | UE |
+| China | Medida compensatória | EUA |
+| China | Medida compensatória | UE |
+| Coreia do Sul | Antidumping | Canadá |
+| Coreia do Sul | Antidumping | EUA |
+| Coreia do Sul | Antidumping | Índia |
+| Coreia do Sul | Antidumping | Tailândia |
+| Coreia do Sul | Antidumping | Taipé Chinês |
+| Coreia do Sul | Medida compensatória | EUA |
+| Ucrânia | Antidumping | Canadá |
+| Ucrânia | Antidumping | EUA |
+| Ucrânia | Antidumping | Indonésia |
+| Ucrânia | Antidumping | México |
+| Ucrânia | Antidumping | Tailândia |
+| Ucrânia | Antidumping | Taipé Chinês |
+| Ucrânia | Antidumping | UE |
 
 Destaca-se, ainda, que a União Europeia, em resposta à aplicação de medidas pelos EUA, com base Seção 232, conforme detalhado no tópico 5.5, aplicou medida de salvaguarda em 31 de janeiro de 2019 que, entre outros códigos tarifários, abrange também as subposições 7208.51 e 7208.52 do SH, referentes a chapas grossas.
 
@@ -1749,7 +2218,24 @@ Importações totais
 
 Em número-índice de toneladas
 
-<table><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>África do Sul</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>1,8</p></td><td><p>23,0</p></td><td><p>1,0</p></td><td><p>1,1</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>82,9</p></td><td><p>91,1</p></td><td><p>1,9</p></td><td><p>17,1</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>64,3</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>6,8</p></td><td><p>36,6</p></td><td><p>0,9</p></td><td><p>1,9</p></td></tr><tr><td><p>Indonésia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>27,2</p></td><td><p>344,1</p></td></tr><tr><td><p>Índia</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>4.450,3</p></td><td><p>13,9</p></td><td><p>10.777,8</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>52,4</p></td><td><p>88,7</p></td><td><p>38,7</p></td><td><p>93,9</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>120,5</p></td><td><p>97,0</p></td><td><p>170,8</p></td><td><p>44,9</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>19,6</p></td><td><p>32,9</p></td><td><p>24,1</p></td><td><p>182,6</p></td></tr><tr><td><p>Dinamarca</p></td><td><p>100,0</p></td><td><p>15,4</p></td><td><p>475,0</p></td><td><p>-</p></td><td><p>126,7</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>335,4</p></td><td><p>512,0</p></td><td><p>85,1</p></td><td><p>124,4</p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>76,9</p></td><td><p>12,4</p></td><td><p>2,9</p></td><td><p>23,0</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>22,0</p></td><td><p>9,1</p></td><td><p>2,1</p></td><td><p>0,7</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>31,5</p></td><td><p>98,6</p></td><td><p>29,2</p></td><td><p>256,0</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>21,0</p></td><td><p>72,4</p></td><td><p>17,2</p></td><td><p>148,7</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| África do Sul | - | - | - | - | - |
+| China | 100,0 | 1,8 | 23,0 | 1,0 | 1,1 |
+| Coreia do Sul | 100,0 | 82,9 | 91,1 | 1,9 | 17,1 |
+| Ucrânia | 100,0 | - | 64,3 | - | - |
+| Total sob Análise | 100,0 | 6,8 | 36,6 | 0,9 | 1,9 |
+| Indonésia | - | - | 100,0 | 27,2 | 344,1 |
+| Índia | - | 100,0 | 4.450,3 | 13,9 | 10.777,8 |
+| França | 100,0 | 52,4 | 88,7 | 38,7 | 93,9 |
+| Alemanha | 100,0 | 120,5 | 97,0 | 170,8 | 44,9 |
+| Itália | 100,0 | 19,6 | 32,9 | 24,1 | 182,6 |
+| Dinamarca | 100,0 | 15,4 | 475,0 | - | 126,7 |
+| Bélgica | 100,0 | 335,4 | 512,0 | 85,1 | 124,4 |
+| Áustria | 100,0 | 76,9 | 12,4 | 2,9 | 23,0 |
+| Demais Países\* | 100,0 | 22,0 | 9,1 | 2,1 | 0,7 |
+| Total Exceto sob Análise | 100,0 | 31,5 | 98,6 | 29,2 | 256,0 |
+| Total Geral | 100,0 | 21,0 | 72,4 | 17,2 | 148,7 |
 
 \*Demais Países: Argentina, Brasil, Eslováquia, Espanha, EUA, Finlândia, Japão, Luxemburgo, México, Noruega, Países Baixos, Polônia, Reino Unido, Romênia, Suécia, República Tcheca e Rússia.
 
@@ -1767,7 +2253,11 @@ A seguir quadro com as importações compatíveis com a descrição dos produtos
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>152,1</p></td><td><p>63,9</p></td><td><p>28,9</p></td><td><p>10,6</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>303,3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>161,5</p></td><td><p>59,9</p></td><td><p>27,1</p></td><td><p>9,9</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 152,1 | 63,9 | 28,9 | 10,6 |
+| Ucrânia | 100,0 | 303,3 | - | - | - |
+| Total | 100,0 | 161,5 | 59,9 | 27,1 | 9,9 |
 
 6.1.2Do valor e do preço das importações
 
@@ -1781,7 +2271,24 @@ Valor das importações totais
 
 Em número-índice de Mil US$ CIF
 
-<table><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>África do Sul</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>2,2</p></td><td><p>25,0</p></td><td><p>2,2</p></td><td><p>2,4</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>82,3</p></td><td><p>88,6</p></td><td><p>2,0</p></td><td><p>17,3</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>64,2</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>9,4</p></td><td><p>38,8</p></td><td><p>1,7</p></td><td><p>3,4</p></td></tr><tr><td><p>Indonésia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>23,3</p></td><td><p>323,9</p></td></tr><tr><td><p>Índia</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>1432,1</p></td><td><p>9,1</p></td><td><p>4766,3</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>46,1</p></td><td><p>71,7</p></td><td><p>36,1</p></td><td><p>65,7</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>153,9</p></td><td><p>68,7</p></td><td><p>135,3</p></td><td><p>40,9</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>38,6</p></td><td><p>61,4</p></td><td><p>34,7</p></td><td><p>160,8</p></td></tr><tr><td><p>Dinamarca</p></td><td><p>100,0</p></td><td><p>17,0</p></td><td><p>255,1</p></td><td><p>-</p></td><td><p>112,2</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>202,0</p></td><td><p>167,0</p></td><td><p>61,3</p></td><td><p>60,1</p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>62,3</p></td><td><p>6,1</p></td><td><p>2,1</p></td><td><p>14,3</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>27,1</p></td><td><p>10,9</p></td><td><p>3,2</p></td><td><p>1,5</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>45,8</p></td><td><p>84,4</p></td><td><p>30,8</p></td><td><p>203,5</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>31,2</p></td><td><p>66,1</p></td><td><p>19,2</p></td><td><p>123,4</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| África do Sul | - | - | - | - | - |
+| China | 100,0 | 2,2 | 25,0 | 2,2 | 2,4 |
+| Coreia do Sul | 100,0 | 82,3 | 88,6 | 2,0 | 17,3 |
+| Ucrânia | 100,0 | - | 64,2 | - | - |
+| Total sob Análise | 100,0 | 9,4 | 38,8 | 1,7 | 3,4 |
+| Indonésia | - | - | 100,0 | 23,3 | 323,9 |
+| Índia | - | 100,0 | 1432,1 | 9,1 | 4766,3 |
+| França | 100,0 | 46,1 | 71,7 | 36,1 | 65,7 |
+| Alemanha | 100,0 | 153,9 | 68,7 | 135,3 | 40,9 |
+| Itália | 100,0 | 38,6 | 61,4 | 34,7 | 160,8 |
+| Dinamarca | 100,0 | 17,0 | 255,1 | - | 112,2 |
+| Bélgica | 100,0 | 202,0 | 167,0 | 61,3 | 60,1 |
+| Áustria | 100,0 | 62,3 | 6,1 | 2,1 | 14,3 |
+| Demais Países\* | 100,0 | 27,1 | 10,9 | 3,2 | 1,5 |
+| Total Exceto sob Análise | 100,0 | 45,8 | 84,4 | 30,8 | 203,5 |
+| Total Geral | 100,0 | 31,2 | 66,1 | 19,2 | 123,4 |
 
 \*Demais Países: Argentina, Brasil, Eslováquia, Espanha, EUA, Finlândia, Japão, Luxemburgo, México, Noruega, Países Baixos, Polônia, Reino Unido, Romênia, Suécia, República Tcheca e Rússia.
 
@@ -1791,7 +2298,24 @@ Preço das importações totais
 
 Em número-índice de US$ CIF/t
 
-<table><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>África do Sul</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>120,8</p></td><td><p>108,7</p></td><td><p>213,9</p></td><td><p>229,2</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>99,2</p></td><td><p>97,2</p></td><td><p>103,6</p></td><td><p>100,7</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>99,9</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>138,8</p></td><td><p>106,1</p></td><td><p>202,4</p></td><td><p>178,2</p></td></tr><tr><td><p>Indonésia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>85,5</p></td><td><p>94,1</p></td></tr><tr><td><p>Índia</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>32,2</p></td><td><p>65,3</p></td><td><p>44,2</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>88,1</p></td><td><p>80,9</p></td><td><p>93,2</p></td><td><p>70,0</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>127,7</p></td><td><p>70,8</p></td><td><p>79,2</p></td><td><p>91,3</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>196,9</p></td><td><p>186,8</p></td><td><p>143,9</p></td><td><p>88,1</p></td></tr><tr><td><p>Dinamarca</p></td><td><p>100,0</p></td><td><p>110,3</p></td><td><p>53,7</p></td><td><p>-</p></td><td><p>88,5</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>60,2</p></td><td><p>32,6</p></td><td><p>72,0</p></td><td><p>48,3</p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>81,0</p></td><td><p>48,9</p></td><td><p>70,9</p></td><td><p>62,3</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>122,9</p></td><td><p>120,2</p></td><td><p>151,8</p></td><td><p>218,6</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>145,5</p></td><td><p>85,6</p></td><td><p>105,4</p></td><td><p>79,5</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>148,4</p></td><td><p>91,3</p></td><td><p>111,1</p></td><td><p>83,0</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| África do Sul | - | - | - | - | - |
+| China | 100,0 | 120,8 | 108,7 | 213,9 | 229,2 |
+| Coreia do Sul | 100,0 | 99,2 | 97,2 | 103,6 | 100,7 |
+| Ucrânia | 100,0 | - | 99,9 | - | - |
+| Total sob Análise | 100,0 | 138,8 | 106,1 | 202,4 | 178,2 |
+| Indonésia | - | - | 100,0 | 85,5 | 94,1 |
+| Índia | - | 100,0 | 32,2 | 65,3 | 44,2 |
+| França | 100,0 | 88,1 | 80,9 | 93,2 | 70,0 |
+| Alemanha | 100,0 | 127,7 | 70,8 | 79,2 | 91,3 |
+| Itália | 100,0 | 196,9 | 186,8 | 143,9 | 88,1 |
+| Dinamarca | 100,0 | 110,3 | 53,7 | - | 88,5 |
+| Bélgica | 100,0 | 60,2 | 32,6 | 72,0 | 48,3 |
+| Áustria | 100,0 | 81,0 | 48,9 | 70,9 | 62,3 |
+| Demais Países\* | 100,0 | 122,9 | 120,2 | 151,8 | 218,6 |
+| Total Exceto sob Análise | 100,0 | 145,5 | 85,6 | 105,4 | 79,5 |
+| Total Geral | 100,0 | 148,4 | 91,3 | 111,1 | 83,0 |
 
 \*Demais Países: Argentina, Brasil, Eslováquia, Espanha, EUA, Finlândia, Japão, Luxemburgo, México, Noruega, Países Baixos, Polônia, Reino Unido, Romênia, Suécia, República Tcheca e Rússia.
 
@@ -1811,7 +2335,13 @@ Mercado Brasileiro
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Vendas Outras Empresas</p></td><td><p>Importações Origens Investigadas</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>82,3</p></td><td><p>87,1</p></td><td><p>6,8</p></td><td><p>31,5</p></td><td><p>79,9</p></td></tr><tr><td><p>P3</p></td><td><p>60,0</p></td><td><p>75,7</p></td><td><p>36,6</p></td><td><p>98,6</p></td><td><p>62,1</p></td></tr><tr><td><p>P4</p></td><td><p>42,3</p></td><td><p>116,3</p></td><td><p>0,9</p></td><td><p>29,2</p></td><td><p>48,3</p></td></tr><tr><td><p>P5</p></td><td><p>34,2</p></td><td><p>181,6</p></td><td><p>1,9</p></td><td><p>256,0</p></td><td><p>53,9</p></td></tr></table>
+|  | Vendas Indústria Doméstica | Vendas Outras Empresas | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 82,3 | 87,1 | 6,8 | 31,5 | 79,9 |
+| P3 | 60,0 | 75,7 | 36,6 | 98,6 | 62,1 |
+| P4 | 42,3 | 116,3 | 0,9 | 29,2 | 48,3 |
+| P5 | 34,2 | 181,6 | 1,9 | 256,0 | 53,9 |
 
 Observou-se que o mercado brasileiro de chapas grossas apresentou o seguinte comportamento: diminuiu continuamente de P1 até P4: 20,1% de P1 para P2, 22,2% de P2 para P3 e 22,3% de P3 para P4. De P4 para P5, teve aumento de 11,7%. Durante todo o período de investigação, de P1 a P5, o mercado brasileiro apresentou redução de 46,1%.
 
@@ -1827,7 +2357,13 @@ Participação das Importações no Mercado Brasileiro
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>Mercado</p><p>Brasileiro (A)</p></td><td><p>Importações</p><p>origens investigadas (B)</p></td><td><p>Participação no Mercado Brasileiro</p><p>(%) (B/A)</p></td><td><p>Importações outras origens (C)</p></td><td><p>Participação no Mercado Brasileiro (%) (C/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>79,9</p></td><td><p>6,8</p></td><td><p>[CONF.]</p></td><td><p>31,5</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>62,1</p></td><td><p>36,6</p></td><td><p>[CONF.]</p></td><td><p>98,6</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>48,3</p></td><td><p>0,9</p></td><td><p>[CONF.]</p></td><td><p>29,2</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>53,9</p></td><td><p>1,9</p></td><td><p>[CONF.]</p></td><td><p>256,0</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Mercado<br>Brasileiro (A) | Importações<br>origens investigadas (B) | Participação no Mercado Brasileiro<br>(%) (B/A) | Importações outras origens (C) | Participação no Mercado Brasileiro (%) (C/A) |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | [CONF.] | 100,0 | [CONF.] |
+| P2 | 79,9 | 6,8 | [CONF.] | 31,5 | [CONF.] |
+| P3 | 62,1 | 36,6 | [CONF.] | 98,6 | [CONF.] |
+| P4 | 48,3 | 0,9 | [CONF.] | 29,2 | [CONF.] |
+| P5 | 53,9 | 1,9 | [CONF.] | 256,0 | [CONF.] |
 
 Em P5, relativamente a P1, a participação das importações investigadas no mercado brasileiro diminuiu [CONFIDENCIAL] p.p. Também houve redução dessa participação de [CONFIDENCIAL] p.p. de P1 para P2. De P2 para P3 houve recuperação de [CONFIDENCIAL] p.p. No intervalo subsequente, de P3 para P4, houve queda de [CONFIDENCIAL] p.p., seguida de aumento de [CONFIDENCIAL] p.p.
 
@@ -1843,7 +2379,13 @@ Relação entre as importações investigadas e a produção nacional
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>Produção Nacional</p><p>(A)</p></td><td><p>Importações origens</p><p>investigadas (B)</p></td><td><p>Relação (%)</p><p>(B/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>90,2</p></td><td><p>6,8</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>59,4</p></td><td><p>36,6</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>48,9</p></td><td><p>0,9</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>57,2</p></td><td><p>1,9</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Produção Nacional<br>(A) | Importações origens<br>investigadas (B) | Relação (%)<br>(B/A) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | [CONF.] |
+| P2 | 90,2 | 6,8 | [CONF.] |
+| P3 | 59,4 | 36,6 | [CONF.] |
+| P4 | 48,9 | 0,9 | [CONF.] |
+| P5 | 57,2 | 1,9 | [CONF.] |
 
 Observou-se que a relação entre as importações objeto do direito e a produção nacional de chapas grossas sofreu redução de [CONFIDENCIAL] p.p. de P1 para P2, aumentou [CONFIDENCIAL] p.p. de P2 para P3, decresceu [CONFIDENCIAL] p.p. de P3 para P4 e manteve-se praticamente estável de P4 para P5. Ao considerar-se todo o período de análise, essa relação, que era de [CONFIDENCIAL] % em P1, passou a [CONFIDENCIAL]% em P5, representando queda acumulada de [CONFIDENCIAL] p.p.
 
@@ -1905,7 +2447,13 @@ Vendas da Indústria Doméstica (em número-índice)
 
 [RESTRITO]
 
-<table><tr><td></td><td><p>Vendas</p><p>Totais (t)</p></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Participação</p><p>no Total (%)</p></td><td><p>Vendas no</p><p>Mercado Externo (t)</p></td><td><p>Participação no Total</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>92,9</p></td><td><p>82,3</p></td><td><p>88,6</p></td><td><p>183,7</p></td><td><p>197,8</p></td></tr><tr><td><p>P3</p></td><td><p>61,1</p></td><td><p>60,0</p></td><td><p>98,3</p></td><td><p>69,9</p></td><td><p>114,5</p></td></tr><tr><td><p>P4</p></td><td><p>40,0</p></td><td><p>42,3</p></td><td><p>105,8</p></td><td><p>20,2</p></td><td><p>50,6</p></td></tr><tr><td><p>P5</p></td><td><p>34,3</p></td><td><p>34,2</p></td><td><p>99,9</p></td><td><p>34,5</p></td><td><p>100,7</p></td></tr></table>
+|  | Vendas<br>Totais (t) | Vendas no Mercado Interno (t) | Participação<br>no Total (%) | Vendas no<br>Mercado Externo (t) | Participação no Total<br>(%) |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 92,9 | 82,3 | 88,6 | 183,7 | 197,8 |
+| P3 | 61,1 | 60,0 | 98,3 | 69,9 | 114,5 |
+| P4 | 40,0 | 42,3 | 105,8 | 20,2 | 50,6 |
+| P5 | 34,3 | 34,2 | 99,9 | 34,5 | 100,7 |
 
 Observou-se que o volume de vendas destinado ao mercado interno decresceu continuamente em todos os períodos: 17,7 % de P1 para P2, 27,1% de P2 para P3, 29,6% de P3 para P4 e 19,0% de P4 para P5. Ao se considerar todo o período de revisão, o volume de vendas da indústria doméstica para o mercado interno caiu 65,8% em P5, comparativamente a P1.
 
@@ -1921,7 +2469,13 @@ Participação das Vendas da Indústria Doméstica no Mercado Brasileiro (em nú
 
 [CONFIDENCIAL] / [RESTRITO]
 
-<table><tr><td></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>82,3</p></td><td><p>79,9</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>60,0</p></td><td><p>62,1</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>42,3</p></td><td><p>48,3</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>34,2</p></td><td><p>53,9</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Vendas no Mercado Interno (t) | Mercado Brasileiro (t) | Participação (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | [CONF.] |
+| P2 | 82,3 | 79,9 | [CONF.] |
+| P3 | 60,0 | 62,1 | [CONF.] |
+| P4 | 42,3 | 48,3 | [CONF.] |
+| P5 | 34,2 | 53,9 | [CONF.] |
 
 Quando considerados os extremos da série, de P1 a P5, a participação das vendas da indústria doméstica no mercado brasileiro diminuiu [CONFIDENCIAL] p.p. A referida participação apresentou o seguinte comportamento, quanto considerados os intervalos individualmente: aumento de [CONFIDENCIAL] p.p. de P1 para P2, seguido de consecutivas quedas: [CONFIDENCIAL] p.p. de P2 para P3, [CONFIDENCIAL] p.p. de P3 pra P4 e [CONFIDENCIAL] p.p. de P4 para P5.
 
@@ -1941,7 +2495,13 @@ Capacidade Instalada, Produção e Grau de Ocupação
 
 Em números-índices de toneladas
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção</p><p>(Produto Similar)</p></td><td><p>Produção</p><p>(Outros Produtos)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>96,9</p></td><td><p>90,8</p></td><td><p>92,2</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>96,1</p></td><td><p>58,1</p></td><td><p>88,2</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>103,2</p></td><td><p>39,3</p></td><td><p>36,9</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>104,4</p></td><td><p>33,3</p></td><td><p>35,4</p></td><td><p>[CONF.]</p></td></tr></table>
+| Período | Capacidade Instalada Efetiva | Produção<br>(Produto Similar) | Produção<br>(Outros Produtos) | Grau de ocupação (%) |
+| --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | [CONF.] |
+| P2 | 96,9 | 90,8 | 92,2 | [CONF.] |
+| P3 | 96,1 | 58,1 | 88,2 | [CONF.] |
+| P4 | 103,2 | 39,3 | 36,9 | [CONF.] |
+| P5 | 104,4 | 33,3 | 35,4 | [CONF.] |
 
 O volume de produção do produto similar da indústria doméstica decresceu continuamente: 9,2% de P1 para P2, 36,1% de P2 para P3, 32,2% de P3 para P4 e 15,4% de P4 para P5. De P1 para P5, o volume de produção diminuiu em 66,7%.
 
@@ -1961,7 +2521,13 @@ Estoques
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Produção</p><p>(+)</p></td><td><p>Vendas Mercado Interno (-)</p></td><td><p>Vendas Mercado Externo (-)</p></td><td><p>Outras Entradas/ Saídas</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>90,8</p></td><td><p>82,3</p></td><td><p>183,7</p></td><td><p>10.064,1</p></td><td><p>101,6</p></td></tr><tr><td><p>P3</p></td><td><p>58,1</p></td><td><p>60,0</p></td><td><p>69,9</p></td><td><p>(17.919,2)</p></td><td><p>50,4</p></td></tr><tr><td><p>P4</p></td><td><p>39,3</p></td><td><p>42,3</p></td><td><p>20,2</p></td><td><p>(13.639,6)</p></td><td><p>34,5</p></td></tr><tr><td><p>P5</p></td><td><p>33,3</p></td><td><p>34,2</p></td><td><p>34,5</p></td><td><p>(2.090,0)</p></td><td><p>24,9</p></td></tr></table>
+| Período | Produção<br>(+) | Vendas Mercado Interno (-) | Vendas Mercado Externo (-) | Outras Entradas/ Saídas | Estoque Final |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 90,8 | 82,3 | 183,7 | 10.064,1 | 101,6 |
+| P3 | 58,1 | 60,0 | 69,9 | (17.919,2) | 50,4 |
+| P4 | 39,3 | 42,3 | 20,2 | (13.639,6) | 34,5 |
+| P5 | 33,3 | 34,2 | 34,5 | (2.090,0) | 24,9 |
 
 Registre-se que as vendas no mercado interno e no mercado externo já estão líquidas de devoluções. As outras entradas/saídas referem-se a: [CONFIDENCIAL], entre outros.
 
@@ -1973,7 +2539,13 @@ Relação Estoque Final/Produção (em número-índice)
 
 [RESTRITO]
 
-<table><tr><td><p>Período</p></td><td><p>Estoque Final (t) (A)</p></td><td><p>Produção (t) (B)</p></td><td><p>Relação (A/B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>101,6</p></td><td><p>90,8</p></td><td><p>111,9</p></td></tr><tr><td><p>P3</p></td><td><p>50,4</p></td><td><p>58,1</p></td><td><p>86,9</p></td></tr><tr><td><p>P4</p></td><td><p>34,5</p></td><td><p>39,3</p></td><td><p>87,8</p></td></tr><tr><td><p>P5</p></td><td><p>24,9</p></td><td><p>33,3</p></td><td><p>74,7</p></td></tr></table>
+| Período | Estoque Final (t) (A) | Produção (t) (B) | Relação (A/B) (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 101,6 | 90,8 | 111,9 |
+| P3 | 50,4 | 58,1 | 86,9 |
+| P4 | 34,5 | 39,3 | 87,8 |
+| P5 | 24,9 | 33,3 | 74,7 |
 
 A relação estoque final/produção cresceu 0,8 p.p., de P1 para P2 e 0,1 p.p., de P3 para P4. No entanto, apresentou redução de 1,7 p.p. de P2 para P3 e 0,9 p.p., de P4 para P5. Comparativamente a P1, a relação estoque final/produção diminuiu 1,7 p.p. em P5.
 
@@ -1987,7 +2559,11 @@ Número de Empregados (em número-índice)
 
 [CONFIDENCIAL]
 
-<table><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>96,5</p></td><td><p>80,6</p></td><td><p>48,9</p></td><td><p>45,9</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>104,8</p></td><td><p>77,1</p></td><td><p>41,0</p></td><td><p>29,0</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>97,5</p></td><td><p>80,2</p></td><td><p>47,9</p></td><td><p>43,9</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Linha de Produção | 100,0 | 96,5 | 80,6 | 48,9 | 45,9 |
+| Administração e Vendas | 100,0 | 104,8 | 77,1 | 41,0 | 29,0 |
+| Total | 100,0 | 97,5 | 80,2 | 47,9 | 43,9 |
 
 Verificou-se que o número de empregados que atuam na linha de produção diminuiu continuamente: 3,5% de P1 para P2, 16,5% de P2 para P3, 39,4% de P3 para P4 e 6,0% de P4 para P5. Relativamente a P1, observou-se, em P5, diminuição de 54,1% nesse indicador.
 
@@ -2001,7 +2577,13 @@ Produtividade por empregado ligado à produção (em número-índice)
 
 [CONFIDENCIAL] / [RESTRITO]
 
-<table><tr><td><p>Período</p></td><td><p>Número-índice de empregados ligados à produção (n)</p></td><td><p>Produção (t)</p></td><td><p>Produtividade (t/n)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>96,5</p></td><td><p>90,8</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>80,6</p></td><td><p>58,1</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>48,9</p></td><td><p>39,3</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>45,9</p></td><td><p>33,3</p></td><td><p>[CONF.]</p></td></tr></table>
+| Período | Número-índice de empregados ligados à produção (n) | Produção (t) | Produtividade (t/n) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | [CONF.] |
+| P2 | 96,5 | 90,8 | [CONF.] |
+| P3 | 80,6 | 58,1 | [CONF.] |
+| P4 | 48,9 | 39,3 | [CONF.] |
+| P5 | 45,9 | 33,3 | [CONF.] |
 
 A produtividade por empregado ligado à produção decresceu [CONFIDENCIAL] % de P1 para P2 e [CONFIDENCIAL] % e de P2 para P3. No intervalo seguinte, o indicador em questão aumentou: [CONFIDENCIAL] % de P3 para P4, voltando a diminuir de P4 para P5 em [CONFIDENCIAL] %. Considerando-se todo o período de análise de dano, a produtividade por empregado ligado à produção apresentou queda de [CONFIDENCIAL] %.
 
@@ -2013,7 +2595,11 @@ Massa Salarial
 
 Em número-índice de mil R$ atualizados
 
-<table><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>99,9</p></td><td><p>81,3</p></td><td><p>42,8</p></td><td><p>39,3</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>102,5</p></td><td><p>80,7</p></td><td><p>37,2</p></td><td><p>25,2</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>100,5</p></td><td><p>81,2</p></td><td><p>41,4</p></td><td><p>35,9</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Linha de Produção | 100,0 | 99,9 | 81,3 | 42,8 | 39,3 |
+| Administração e Vendas | 100,0 | 102,5 | 80,7 | 37,2 | 25,2 |
+| Total | 100,0 | 100,5 | 81,2 | 41,4 | 35,9 |
 
 Sobre o comportamento da massa salarial dos empregados da linha de produção, observou-se queda em todos os intervalos da série analisada: 0,1% de P1 para P2, 18,6% de P2 para P3, 47,4% de P3 para P4 e 8,3% P4 para P5. Na análise dos extremos da série, a massa salarial da linha de produção diminuiu 60,7%.
 
@@ -2033,7 +2619,14 @@ Receita Líquida
 
 Em mil R$ atualizados
 
-<table><tr><td><p></p></td><td><p>---</p></td><td><p>Mercado Interno</p></td><td><p>Mercado Externo</p></td></tr><tr><td><p></p></td><td><p>Receita Total</p></td><td><p>Valor</p></td><td><p>% total</p></td><td><p>Valor</p></td><td><p>% total</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>84,9</p></td><td><p>[CONF.]</p></td><td><p>194,6</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>64,1</p></td><td><p>[CONF.]</p></td><td><p>73,7</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>40,3</p></td><td><p>[CONF.]</p></td><td><p>16,2</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>34,2</p></td><td><p>[CONF.]</p></td><td><p>37,3</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | --- | Mercado Interno | Mercado Externo |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita Total | Valor | % total | Valor | % total |
+| P1 | [CONF.] | 100,0 | [CONF.] | 100,0 | [CONF.] |
+| P2 | [CONF.] | 84,9 | [CONF.] | 194,6 | [CONF.] |
+| P3 | [CONF.] | 64,1 | [CONF.] | 73,7 | [CONF.] |
+| P4 | [CONF.] | 40,3 | [CONF.] | 16,2 | [CONF.] |
+| P5 | [CONF.] | 34,2 | [CONF.] | 37,3 | [CONF.] |
 
 Conforme tabela anterior, a receita líquida, em reais atualizados, referente às vendas no mercado interno decresceu continuamente: 15,1% de P1 para P2, 24,5% de P2 para P3, 37,2% de P3 para P4 e 15,2% de P4 para P5. Ao se analisar os extremos da série, verificou-se diminuição de 65,8% da receita obtida no mercado interno.
 
@@ -2051,7 +2644,13 @@ Preço Médio de Venda da Indústria Doméstica
 
 Em números-índices de R$ atualizados/t
 
-<table><tr><td><p>Período</p></td><td><p>Preço de Venda Mercado Interno</p></td><td><p>Preço de Venda Mercado Externo</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>103,1</p></td><td><p>105,9</p></td></tr><tr><td><p>P3</p></td><td><p>106,8</p></td><td><p>105,4</p></td></tr><tr><td><p>P4</p></td><td><p>95,3</p></td><td><p>79,9</p></td></tr><tr><td><p>P5</p></td><td><p>99,7</p></td><td><p>108,2</p></td></tr></table>
+| Período | Preço de Venda Mercado Interno | Preço de Venda Mercado Externo |
+| --- | --- | --- |
+| P1 | 100,0 | 100,0 |
+| P2 | 103,1 | 105,9 |
+| P3 | 106,8 | 105,4 |
+| P4 | 95,3 | 79,9 |
+| P5 | 99,7 | 108,2 |
 
 O preço médio de venda no mercado interno apresentou o seguinte comportamento: aumentos de 3,1% e de 3,6% de P1 para P2 e de P2 para P3, respectivamente, seguidos por queda de 10,8% de P3 para P4 e novo aumento de P4 para P5 na ordem de 4,7%. Considerados os extremos da série, o preço praticamente não apresentou variação, já que a queda acumulada chegou a 0,3%.
 
@@ -2067,7 +2666,19 @@ Demonstrativo de Resultados
 
 Em número-índice de mil R$ atualizados
 
-<table><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>84,9</p></td><td><p>64,1</p></td><td><p>40,3</p></td><td><p>34,2</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>83,7</p></td><td><p>60,8</p></td><td><p>36,2</p></td><td><p>31,5</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>92,0</p></td><td><p>83,8</p></td><td><p>64,4</p></td><td><p>49,9</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>60,5</p></td><td><p>172,2</p></td><td><p>30,6</p></td><td><p>31,1</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>79,5</p></td><td><p>64,3</p></td><td><p>40,5</p></td><td><p>30,9</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>88,0</p></td><td><p>90,0</p></td><td><p>75,9</p></td><td><p>42,5</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>70,4</p></td><td><p>161,1</p></td><td><p>(2,9)</p></td><td><p>19,4</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>(3.204,1)</p></td><td><p>9.862,2</p></td><td><p>3.938,2</p></td><td><p>1.690,8</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>(100,0)</p></td><td><p>3.978,5</p></td><td><p>(11.531,9)</p></td><td><p>4.311,1</p></td><td><p>2.390,9</p></td></tr><tr><td><p>Resultado Op. s/RF</p></td><td><p>100,0</p></td><td><p>117,4</p></td><td><p>28,9</p></td><td><p>47,2</p></td><td><p>47,4</p></td></tr><tr><td><p>Resultado Op. s/RF e OD</p></td><td><p>100,0</p></td><td><p>96,9</p></td><td><p>89,8</p></td><td><p>71,3</p></td><td><p>57,6</p></td></tr></table>
+| --- | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Receita Líquida | 100,0 | 84,9 | 64,1 | 40,3 | 34,2 |
+| CPV | 100,0 | 83,7 | 60,8 | 36,2 | 31,5 |
+| Resultado Bruto | 100,0 | 92,0 | 83,8 | 64,4 | 49,9 |
+| Despesas Operacionais | 100,0 | 60,5 | 172,2 | 30,6 | 31,1 |
+| Despesas administrativas | 100,0 | 79,5 | 64,3 | 40,5 | 30,9 |
+| Despesas com vendas | 100,0 | 88,0 | 90,0 | 75,9 | 42,5 |
+| Resultado financeiro (RF) | 100,0 | 70,4 | 161,1 | (2,9) | 19,4 |
+| Outras despesas (OD) | 100,0 | (3.204,1) | 9.862,2 | 3.938,2 | 1.690,8 |
+| Resultado Operacional | (100,0) | 3.978,5 | (11.531,9) | 4.311,1 | 2.390,9 |
+| Resultado Op. s/RF | 100,0 | 117,4 | 28,9 | 47,2 | 47,4 |
+| Resultado Op. s/RF e OD | 100,0 | 96,9 | 89,8 | 71,3 | 57,6 |
 
 As receitas e despesas operacionais foram calculadas com base em rateio, pela representatividade do faturamento líquido do produto similar nacional em relação ao faturamento total da empresa.
 
@@ -2089,7 +2700,12 @@ Margens de Lucro
 
 Em número-índice de %
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>100,0</p></td><td><p>108,3</p></td><td><p>130,8</p></td><td><p>159,9</p></td><td><p>146,1</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>(100,0)</p></td><td><p>4.687,3</p></td><td><p>(17.993,9)</p></td><td><p>10.703,8</p></td><td><p>6.999,9</p></td></tr><tr><td><p>Margem Operacional s/RF</p></td><td><p>100,0</p></td><td><p>138,4</p></td><td><p>45,1</p></td><td><p>117,1</p></td><td><p>138,8</p></td></tr><tr><td><p>Margem Operacional s/RF e OD</p></td><td><p>100,0</p></td><td><p>114,1</p></td><td><p>140,2</p></td><td><p>177,0</p></td><td><p>168,6</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Margem Bruta | 100,0 | 108,3 | 130,8 | 159,9 | 146,1 |
+| Margem Operacional | (100,0) | 4.687,3 | (17.993,9) | 10.703,8 | 6.999,9 |
+| Margem Operacional s/RF | 100,0 | 138,4 | 45,1 | 117,1 | 138,8 |
+| Margem Operacional s/RF e OD | 100,0 | 114,1 | 140,2 | 177,0 | 168,6 |
 
 A margem bruta aumentou [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3 e de [CONFIDENCIAL] p.p. Em P4 e P5 a margem bruta sofreu redução de [CONFIDENCIAL] p.p. Na comparação de P5 com P1, a margem bruta da indústria doméstica cresceu [CONFIDENCIAL] p.p.
 
@@ -2107,7 +2723,19 @@ Demonstrativo de Resultados
 
 Em número-índice de R$ atualizados/t
 
-<table><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>103,1</p></td><td><p>106,8</p></td><td><p>95,3</p></td><td><p>99,7</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>101,7</p></td><td><p>101,3</p></td><td><p>85,7</p></td><td><p>92,1</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>139,6</p></td><td><p>152,3</p></td><td><p>145,7</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>73,5</p></td><td><p>286,9</p></td><td><p>72,4</p></td><td><p>90,7</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>96,6</p></td><td><p>107,2</p></td><td><p>95,8</p></td><td><p>90,1</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>106,9</p></td><td><p>150,0</p></td><td><p>179,6</p></td><td><p>124,1</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>85,5</p></td><td><p>268,5</p></td><td><p>(6,9)</p></td><td><p>56,6</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>(3.892,4)</p></td><td><p>16.431,5</p></td><td><p>9.314,7</p></td><td><p>4.937,3</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>(100,0)</p></td><td><p>4.833,2</p></td><td><p>(19.213,5)</p></td><td><p>10.196,6</p></td><td><p>6.981,7</p></td></tr><tr><td><p>Resultado Operac. s/RF</p></td><td><p>100,0</p></td><td><p>142,7</p></td><td><p>48,2</p></td><td><p>111,6</p></td><td><p>138,4</p></td></tr><tr><td><p>Resultado Operac. s/RF e OD</p></td><td><p>100,0</p></td><td><p>117,7</p></td><td><p>149,7</p></td><td><p>168,6</p></td><td><p>168,2</p></td></tr></table>
+| --- | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Receita Líquida | 100,0 | 103,1 | 106,8 | 95,3 | 99,7 |
+| CPV | 100,0 | 101,7 | 101,3 | 85,7 | 92,1 |
+| Resultado Bruto | 100,0 | 111,7 | 139,6 | 152,3 | 145,7 |
+| Despesas Operacionais | 100,0 | 73,5 | 286,9 | 72,4 | 90,7 |
+| Despesas administrativas | 100,0 | 96,6 | 107,2 | 95,8 | 90,1 |
+| Despesas com vendas | 100,0 | 106,9 | 150,0 | 179,6 | 124,1 |
+| Resultado financeiro (RF) | 100,0 | 85,5 | 268,5 | (6,9) | 56,6 |
+| Outras despesas (OD) | 100,0 | (3.892,4) | 16.431,5 | 9.314,7 | 4.937,3 |
+| Resultado Operacional | (100,0) | 4.833,2 | (19.213,5) | 10.196,6 | 6.981,7 |
+| Resultado Operac. s/RF | 100,0 | 142,7 | 48,2 | 111,6 | 138,4 |
+| Resultado Operac. s/RF e OD | 100,0 | 117,7 | 149,7 | 168,6 | 168,2 |
 
 O CPV unitário apresentou aumentos de 1,7% e 7,4% de P1 para P2 e de P4 para P5, respectivamente. De P2 para P3 e de P3 para P4, houve queda de 0,4% e 15,4% respectivamente. Quando comparados os extremos da série, o CPV unitário acumulou redução de 7,9%.
 
@@ -2131,7 +2759,17 @@ Evolução dos Custos
 
 Em número-índice de R$ atualizados/t
 
-<table><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1. Custos Variáveis</p></td><td><p>100,0</p></td><td><p>100,2</p></td><td><p>92,3</p></td><td><p>85,0</p></td><td><p>88,3</p></td></tr><tr><td><p>1.1. Materiais</p></td><td><p>100,0</p></td><td><p>88,5</p></td><td><p>78,2</p></td><td><p>102,4</p></td><td><p>94,6</p></td></tr><tr><td><p>1.2 Utilidades</p></td><td><p>100,0</p></td><td><p>112,5</p></td><td><p>112,0</p></td><td><p>49,5</p></td><td><p>73,1</p></td></tr><tr><td><p>1.3 Outros custos variáveis</p></td><td><p>100,0</p></td><td><p>274,2</p></td><td><p>211,4</p></td><td><p>137,1</p></td><td><p>150,6</p></td></tr><tr><td><p>2. Custos Fixos</p></td><td><p>100,0</p></td><td><p>102,4</p></td><td><p>108,9</p></td><td><p>77,5</p></td><td><p>95,9</p></td></tr><tr><td><p>2.1. Mão de obra direta</p></td><td><p>100,0</p></td><td><p>109,8</p></td><td><p>119,5</p></td><td><p>119,4</p></td><td><p>171,2</p></td></tr><tr><td><p>2.2. Depreciação</p></td><td><p>100,0</p></td><td><p>105,0</p></td><td><p>129,8</p></td><td><p>517,9</p></td><td><p>425,1</p></td></tr><tr><td><p>2.3. Outros custos fixos</p></td><td><p>100,0</p></td><td><p>98,2</p></td><td><p>95,8</p></td><td><p>-120,5</p></td><td><p>-71,1</p></td></tr><tr><td><p>3. Custo de Produção Total</p></td><td><p>100,0</p></td><td><p>101,0</p></td><td><p>97,8</p></td><td><p>82,5</p></td><td><p>90,8</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| 1. Custos Variáveis | 100,0 | 100,2 | 92,3 | 85,0 | 88,3 |
+| 1.1. Materiais | 100,0 | 88,5 | 78,2 | 102,4 | 94,6 |
+| 1.2 Utilidades | 100,0 | 112,5 | 112,0 | 49,5 | 73,1 |
+| 1.3 Outros custos variáveis | 100,0 | 274,2 | 211,4 | 137,1 | 150,6 |
+| 2. Custos Fixos | 100,0 | 102,4 | 108,9 | 77,5 | 95,9 |
+| 2.1. Mão de obra direta | 100,0 | 109,8 | 119,5 | 119,4 | 171,2 |
+| 2.2. Depreciação | 100,0 | 105,0 | 129,8 | 517,9 | 425,1 |
+| 2.3. Outros custos fixos | 100,0 | 98,2 | 95,8 | -120,5 | -71,1 |
+| 3. Custo de Produção Total | 100,0 | 101,0 | 97,8 | 82,5 | 90,8 |
 
 Verificou-se que o custo unitário de chapas grossas apresentou a seguinte variação: aumentou 1,0% de P1 para P2, diminuiu 3,1% de P2 para P3 e 15,6% de P3 para P4. De P4 para P5, verificou-se acréscimo de 10,1%. Ao se considerarem os extremos da série, o custo de produção sofreu queda acumulada de 9,2%.
 
@@ -2145,7 +2783,13 @@ Participação do Custo no Preço de Venda (em número-índice)
 
 [CONFIDENCIAL] / [RESTRITO]
 
-<table><tr><td><p>Período</p></td><td><p>Custo (A)</p><p>(número-índice R$ atualizados/t)</p></td><td><p>Preço no Mercado Interno (B) (R$ atualizados/t)</p></td><td><p>(A) / (B)</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>101,0</p></td><td><p>103,1</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>97,8</p></td><td><p>106,8</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>82,5</p></td><td><p>95,3</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>90,8</p></td><td><p>99,7</p></td><td><p>[CONF.]</p></td></tr></table>
+| Período | Custo (A)<br>(número-índice R$ atualizados/t) | Preço no Mercado Interno (B) (R$ atualizados/t) | (A) / (B)<br>(%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | [CONF.] |
+| P2 | 101,0 | 103,1 | [CONF.] |
+| P3 | 97,8 | 106,8 | [CONF.] |
+| P4 | 82,5 | 95,3 | [CONF.] |
+| P5 | 90,8 | 99,7 | [CONF.] |
 
 A participação do custo no preço de venda diminuiu até P4: [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3 e [CONFIDENCIAL] p.p. de P3 para P4. No intervalo seguinte, de P4 para P5, verificou-se aumento de [CONFIDENCIAL] p.p. Relativamente a P1, a participação do custo no preço de venda no mercado interno diminuiu [CONFIDENCIAL] p.p.
 
@@ -2159,7 +2803,12 @@ Fluxo de Caixa
 
 Em número-índice de mil R$ atualizados
 
-<table><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa Líquido Gerado pelas Atividades Operacionais</p></td><td><p>100,0</p></td><td><p>983,8</p></td><td><p>-710,4</p></td><td><p>-1.054,7</p></td><td><p>708,0</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Investimentos</p></td><td><p>-100,0</p></td><td><p>-1.458,7</p></td><td><p>1.922,8</p></td><td><p>-169,7</p></td><td><p>2.936,0</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Financiamento</p></td><td><p>-100,0</p></td><td><p>-71,2</p></td><td><p>-38,8</p></td><td><p>12,9</p></td><td><p>-238,3</p></td></tr><tr><td><p>Aumento (Redução) Líquido (a) nas Disponibilidades</p></td><td><p>-100,0</p></td><td><p>-18,4</p></td><td><p>-49,0</p></td><td><p>6,8</p></td><td><p>-54,4</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | 983,8 | -710,4 | -1.054,7 | 708,0 |
+| Caixa Líquido das Atividades de Investimentos | -100,0 | -1.458,7 | 1.922,8 | -169,7 | 2.936,0 |
+| Caixa Líquido das Atividades de Financiamento | -100,0 | -71,2 | -38,8 | 12,9 | -238,3 |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | -100,0 | -18,4 | -49,0 | 6,8 | -54,4 |
 
 Observou-se que o caixa líquido total gerado nas atividades da indústria doméstica cresceu 883,8% de P1 para P2. No intervalo seguinte, de P2 para P3, diminuiu 172,2%, passando a ser negativo. De P3 para P4, o indicador se agravou em 48,5% (ressalte-se que ele ainda foi negativo). Somente em P5, o indicador voltou a ser positivo, após aumento de 167,1% em relação a P4. Nos extremos da série, o caixa líquido total gerado nas atividades da indústria doméstica permaneceu positivo e observou-se aumento de 608,0% em P5 relativamente a P1.
 
@@ -2171,7 +2820,11 @@ Retorno dos Investimentos
 
 Em mil R$ atualizados
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro Líquido (A)</p></td><td><p>(141.678,00)</p></td><td><p>129.552,00</p></td><td><p>(3.236.105,00)</p></td><td><p>(669.952,00)</p></td><td><p>233.015,00</p></td></tr><tr><td><p>Ativo Total (B)</p></td><td><p>29.327.299,00</p></td><td><p>28.868.053,00</p></td><td><p>27.006.189,00</p></td><td><p>24.700.533,00</p></td><td><p>23.288.730,00</p></td></tr><tr><td><p>Retorno (A/B) (%)</p></td><td><p>(0,5)</p></td><td><p>0,4</p></td><td><p>(12,0)</p></td><td><p>(2,7)</p></td><td><p>1,0</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Lucro Líquido (A) | (141.678,00) | 129.552,00 | (3.236.105,00) | (669.952,00) | 233.015,00 |
+| Ativo Total (B) | 29.327.299,00 | 28.868.053,00 | 27.006.189,00 | 24.700.533,00 | 23.288.730,00 |
+| Retorno (A/B) (%) | (0,5) | 0,4 | (12,0) | (2,7) | 1,0 |
 
 A taxa de retorno sobre investimentos da indústria doméstica, iniciou negativa e tornou-se positiva em P2, após aumento de 0,9 p.p. De P2 para P3, houve queda de 12,4 p.p., havendo recuperação de 9,3 p.p. em P4. Em P5, a taxa de retorno voltou a ser positiva após acréscimo de 3,7 p.p. Considerando os extremos do período de análise de indícios de dano, houve aumento acumulado de 1,5 p.p. do indicador em questão.
 
@@ -2187,7 +2840,14 @@ Capacidade de captar recursos ou investimentos
 
 Em número-índice de mil R$ atualizados
 
-<table><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Ativo Circulante</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ativo Realizável a Longo Prazo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Passivo Circulante</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Passivo Não Circulante</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Índice de Liquidez Geral</p></td><td><p>100,0</p></td><td><p>96,7</p></td><td><p>86,7</p></td><td><p>100,0</p></td><td><p>131,7</p></td></tr><tr><td><p>Índice de Liquidez Corrente</p></td><td><p>100,0</p></td><td><p>90,9</p></td><td><p>67,8</p></td><td><p>202,5</p></td><td><p>183,5</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Ativo Circulante | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ativo Realizável a Longo Prazo | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Passivo Circulante | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Passivo Não Circulante | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Índice de Liquidez Geral | 100,0 | 96,7 | 86,7 | 100,0 | 131,7 |
+| Índice de Liquidez Corrente | 100,0 | 90,9 | 67,8 | 202,5 | 183,5 |
 
 O índice de liquidez geral diminuiu 3,3 % de P1 para P2 e 10,3 % de P2 para P3. Nos demais intervalos, houve aumento de 15,4 % e 31,7% de P3 para P4 e de P4 para P5. Ao se considerar todo o período de análise, de P1 para P5, esse indicador cresceu 31,7%.
 
@@ -2267,7 +2927,19 @@ As tabelas a seguir demonstram os cálculos efetuados e os valores de subcotaç�
 
 Preço Médio CIF Internado e Subcotação
 
-<table><tr></tr><tr><td></td><td><p>África do Sul</p></td><td><p>China</p></td><td><p>Coreia do Sul</p></td><td><p>Ucrânia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>931,28</p></td><td><p>551,75</p></td><td><p>479,29</p></td><td><p>515,22</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>98,67</p></td><td><p>45,02</p></td><td><p>28,00</p></td><td><p>60,27</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>1,91</p></td><td><p>0,77</p></td><td><p>0,28</p></td><td><p>1,04</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.031,86</p></td><td><p>597,55</p></td><td><p>507,57</p></td><td><p>576,54</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>123,82</p></td><td><p>71,71</p></td><td><p>60,91</p></td><td><p>69,18</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>24,67</p></td><td><p>11,25</p></td><td><p>7,00</p></td><td><p>15,07</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>34,05</p></td><td><p>19,72</p></td><td><p>16,75</p></td><td><p>19,03</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.214,40</p></td><td><p>700,23</p></td><td><p>592,22</p></td><td><p>679,81</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>3.889,51</p></td><td><p>2.242,70</p></td><td><p>1.896,79</p></td><td><p>2.177,32</p></td></tr><tr><td><p>Preço da Indústria Doméstica R$/t)</p></td><td><p>2.349,28</p></td><td><p>2.349,28</p></td><td><p>2.349,28</p></td><td><p>2.349,28</p></td></tr><tr><td><p>Subcotação (R$/t) (b-a)</p></td><td><p>-1.540,23</p></td><td><p>106,58</p></td><td><p>452,49</p></td><td><p>171,96</p></td></tr></table>
+|  | África do Sul | China | Coreia do Sul | Ucrânia |
+| --- | --- | --- | --- | --- |
+| Preço FOB (US$/t) | 931,28 | 551,75 | 479,29 | 515,22 |
+| Frete Internacional (US$/t) | 98,67 | 45,02 | 28,00 | 60,27 |
+| Seguro Internacional (US$/t) | 1,91 | 0,77 | 0,28 | 1,04 |
+| Preço CIF (US$/t) | 1.031,86 | 597,55 | 507,57 | 576,54 |
+| Imposto de Importação (US$/t) | 123,82 | 71,71 | 60,91 | 69,18 |
+| AFRMM (US$/t) | 24,67 | 11,25 | 7,00 | 15,07 |
+| Despesas de internação (US$/t) | 34,05 | 19,72 | 16,75 | 19,03 |
+| CIF Internado (US$/t) | 1.214,40 | 700,23 | 592,22 | 679,81 |
+| CIF Internado (R$/t) | 3.889,51 | 2.242,70 | 1.896,79 | 2.177,32 |
+| Preço da Indústria Doméstica R$/t) | 2.349,28 | 2.349,28 | 2.349,28 | 2.349,28 |
+| Subcotação (R$/t) (b-a) | -1.540,23 | 106,58 | 452,49 | 171,96 |
 
 Para fins de início da revisão depreendeu-se que, da tabela acima, em P5, o preço médio provável das importações da China, Coreia do Sul e Ucrânia estaria subcotado em relação ao preço da indústria doméstica. Assim, na ausência do direito antidumping, os preços das importações das referidas origens chegariam ao Brasil em patamares inferiores aos praticados pela indústria doméstica, o que levaria a um cenário de retomada da pressão sobre o preço do produto similar fabricado pela indústria doméstica.
 
@@ -2293,13 +2965,29 @@ Nesse contexto, foi realizada a primeira análise adicional, para fins de determ
 
 Preço Médio FOB (US$/t)
 
-<table><tr></tr><tr><td></td><td><p>África do Sul</p></td><td><p>China</p></td><td><p>Coreia do Sul</p></td><td><p>Ucrânia</p></td></tr><tr><td><p>Preço FOB - Mundo (a)</p></td><td><p>975,92</p></td><td><p>601,49</p></td><td><p>563,55</p></td><td><p>495,73</p></td></tr><tr><td><p>Preço FOB - Principais destinos (b)</p></td><td><p>931,28</p></td><td><p>510,40</p></td><td><p>479,29</p></td><td><p>506,90</p></td></tr><tr><td><p>Diferença (c) = (a-b)</p></td><td><p>44,64</p></td><td><p>91,09</p></td><td><p>84,26</p></td><td><p>-11,17</p></td></tr><tr><td><p>Diferença (d) = (c/a)</p></td><td><p>4,6%</p></td><td><p>15,1%</p></td><td><p>15,0%</p></td><td><p>-2,3%</p></td></tr></table>
+|  | África do Sul | China | Coreia do Sul | Ucrânia |
+| --- | --- | --- | --- | --- |
+| Preço FOB - Mundo (a) | 975,92 | 601,49 | 563,55 | 495,73 |
+| Preço FOB - Principais destinos (b) | 931,28 | 510,40 | 479,29 | 506,90 |
+| Diferença (c) = (a-b) | 44,64 | 91,09 | 84,26 | -11,17 |
+| Diferença (d) = (c/a) | 4,6% | 15,1% | 15,0% | -2,3% |
 
 Foi realizado, ainda, a título referencial, o cálculo da subcotação a partir dos preços prováveis apurados a partir dos preços médios de exportação de cada origem para todos os destinos do mundo, conforme indicado no quadro a seguir. As premissas adotadas para os dados de frete e seguro internacional, imposto de importação, AFRMM e despesas de internação não foram alteradas em relação às utilizadas por ocasião do início da revisão.
 
 Preço Médio CIF Internado e Subcotação (Mundo)
 
-<table><tr></tr><tr><td></td><td><p>África do Sul</p></td><td><p>China</p></td><td><p>Coreia do Sul</p></td><td><p>Ucrânia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>975,92</p></td><td><p>601,49</p></td><td><p>563,55</p></td><td><p>495,73</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>103,40</p></td><td><p>49,08</p></td><td><p>32,92</p></td><td><p>57,99</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>2,00</p></td><td><p>0,83</p></td><td><p>0,33</p></td><td><p>1,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.081,31</p></td><td><p>651,42</p></td><td><p>596,80</p></td><td><p>554,72</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>129,76</p></td><td><p>78,17</p></td><td><p>71,62</p></td><td><p>66,57</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>25,85</p></td><td><p>12,27</p></td><td><p>8,23</p></td><td><p>14,50</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>35,68</p></td><td><p>21,50</p></td><td><p>19,69</p></td><td><p>18,31</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.272,60</p></td><td><p>763,35</p></td><td><p>696,34</p></td><td><p>654,09</p></td></tr><tr><td><p>Preço da Indústria Doméstica (USS/t)</p></td><td><p>736,10</p></td><td><p>736,10</p></td><td><p>736,10</p></td><td><p>736,10</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-536,51</p></td><td><p>-27,25</p></td><td><p>39,75</p></td><td><p>82,01</p></td></tr></table>
+|  | África do Sul | China | Coreia do Sul | Ucrânia |
+| --- | --- | --- | --- | --- |
+| Preço FOB (US$/t) | 975,92 | 601,49 | 563,55 | 495,73 |
+| Frete Internacional (US$/t) | 103,40 | 49,08 | 32,92 | 57,99 |
+| Seguro Internacional (US$/t) | 2,00 | 0,83 | 0,33 | 1,00 |
+| Preço CIF (US$/t) | 1.081,31 | 651,42 | 596,80 | 554,72 |
+| Imposto de Importação (US$/t) | 129,76 | 78,17 | 71,62 | 66,57 |
+| AFRMM (US$/t) | 25,85 | 12,27 | 8,23 | 14,50 |
+| Despesas de internação (US$/t) | 35,68 | 21,50 | 19,69 | 18,31 |
+| CIF Internado (US$/t) | 1.272,60 | 763,35 | 696,34 | 654,09 |
+| Preço da Indústria Doméstica (USS/t) | 736,10 | 736,10 | 736,10 | 736,10 |
+| Subcotação (US$/t) (b-a) | -536,51 | -27,25 | 39,75 | 82,01 |
 
 Acrescente-se, ainda, que as apurações dos preços prováveis para a retomada das importações originárias da África do Sul e da China, para fins de determinação final, mostraram-se necessárias de revisão e de maior aprofundamento, conforme indicado no próprio parecer de início da revisão e também a partir das manifestações apresentadas pelas partes, bem como, no caso da China, das devidas correções. Assim, foram desenvolvidas análises adicionais para melhor compreensão de determinadas particularidades relativas ao mercado do produto objeto da medida e às condições de cada uma dessas origens, o que foi também replicado, quando cabível, para a Coreia do Sul e para a Ucrânia. As atualizações das análises desenvolvidas para cada país estão descritas detalhadamente nos tópicos a seguir.
 
@@ -2317,7 +3005,15 @@ Volumes e Preços Médios FOB - África do Sul
 
 Em toneladas e US$/t
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td><td><p>P6</p></td></tr><tr><td><p>Volume total exportado [A]</p></td><td><p>39.148,0</p></td><td><p>49.235,0</p></td><td><p>51.829,0</p></td><td><p>21.583,0</p></td><td><p>21.674,0</p></td><td><p>31.565,0</p></td></tr><tr><td><p>Volume exportado p/ maiores produtores1 [B]</p></td><td><p>14.431,0</p></td><td><p>27.005,0</p></td><td><p>18.193,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>5.025,0</p></td></tr><tr><td><p>Representatividade maiores produtores [A/B]</p></td><td><p>36,9%</p></td><td><p>54,8%</p></td><td><p>35,1%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>15,9%</p></td></tr><tr><td><p>Preço médio (todos os destinos)</p></td><td><p>859,81</p></td><td><p>767,77</p></td><td><p>625,63</p></td><td><p>718,85</p></td><td><p>975,92</p></td><td><p>921,40</p></td></tr><tr><td><p>Preço médio (maiores produtores1) [A]</p></td><td><p>645,42</p></td><td><p>617,37</p></td><td><p>481,39</p></td><td><p>-</p></td><td><p>-</p></td><td><p>392,64</p></td></tr><tr><td><p>Preço médio (demais destinos) [B]</p></td><td><p>984,99</p></td><td><p>950,47</p></td><td><p>703,65</p></td><td><p>718,85</p></td><td><p>975,92</p></td><td><p>1.021,51</p></td></tr><tr><td><p>Preços médios maiores produtores x demais destinos [A/B]</p></td><td><p>-34,5%</p></td><td><p>-35,0%</p></td><td><p>-31,6%</p></td><td><p>N/A</p></td><td><p>N/A</p></td><td><p>-61,6%</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 | P6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Volume total exportado [A] | 39.148,0 | 49.235,0 | 51.829,0 | 21.583,0 | 21.674,0 | 31.565,0 |
+| Volume exportado p/ maiores produtores1 [B] | 14.431,0 | 27.005,0 | 18.193,0 | - | - | 5.025,0 |
+| Representatividade maiores produtores [A/B] | 36,9% | 54,8% | 35,1% | 0,0% | 0,0% | 15,9% |
+| Preço médio (todos os destinos) | 859,81 | 767,77 | 625,63 | 718,85 | 975,92 | 921,40 |
+| Preço médio (maiores produtores1) [A] | 645,42 | 617,37 | 481,39 | - | - | 392,64 |
+| Preço médio (demais destinos) [B] | 984,99 | 950,47 | 703,65 | 718,85 | 975,92 | 1.021,51 |
+| Preços médios maiores produtores x demais destinos [A/B] | -34,5% | -35,0% | -31,6% | N/A | N/A | -61,6% |
 
 Os dados apresentados permitem observar que os volumes de exportação da África do Sul cresceram continuamente de P1 a P3, registrando então queda significativa de 58,4% em P4. Em P5, o volume exportado manteve-se praticamente em linha com o de P4 e só então em P6 verificou-se retomada de 45,6% nesses volumes. Assim, conforme indicado pela indústria doméstica, não somente P5, mas também P4, aparentam ter sido anos atípicos para os produtores/exportadores sul-africanos.
 
@@ -2355,7 +3051,23 @@ Participação no Total Exportado - China
 
 Em toneladas
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Japão</p></td><td><p>0,1%</p></td><td><p>0,1%</p></td><td><p>0,2%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td></tr><tr><td><p>Índia</p></td><td><p>0,0%</p></td><td><p>0,2%</p></td><td><p>0,1%</p></td><td><p>0,6%</p></td><td><p>0,1%</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,1%</p></td><td><p>0,1%</p></td></tr><tr><td><p>Rússia</p></td><td><p>0,5%</p></td><td><p>0,6%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>2,6%</p></td><td><p>2,7%</p></td><td><p>0,2%</p></td><td><p>0,3%</p></td><td><p>0,1%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>0,0%</p></td><td><p>0,1%</p></td><td><p>0,0%</p></td><td><p>0,1%</p></td><td><p>0,0%</p></td></tr><tr><td><p>Turquia</p></td><td><p>0,5%</p></td><td><p>3,4%</p></td><td><p>1,2%</p></td><td><p>2,3%</p></td><td><p>0,0%</p></td></tr><tr><td><p>Brasil</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,1%</p></td></tr><tr><td><p>Itália</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>9,1%</p></td><td><p>6,9%</p></td><td><p>7,3%</p></td><td><p>10,2%</p></td><td><p>3,5%</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>0,1%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td></tr><tr><td><p>Irã</p></td><td><p>0,7%</p></td><td><p>0,1%</p></td><td><p>0,9%</p></td><td><p>0,8%</p></td><td><p>1,1%</p></td></tr><tr><td><p>México</p></td><td><p>0,1%</p></td><td><p>0,5%</p></td><td><p>0,1%</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td></tr><tr><td><p>França</p></td><td><p>0,0%</p></td><td><p>0,0%</p></td><td><p>1,5%</p></td><td><p>1,6%</p></td><td><p>0,1%</p></td></tr><tr><td><p>Total p/ maiores produtores</p></td><td><p>13,8%</p></td><td><p>14,6%</p></td><td><p>11,5%</p></td><td><p>16,0%</p></td><td><p>5,2%</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Japão | 0,1% | 0,1% | 0,2% | 0,0% | 0,0% |
+| Índia | 0,0% | 0,2% | 0,1% | 0,6% | 0,1% |
+| Estados Unidos | 0,0% | 0,0% | 0,0% | 0,1% | 0,1% |
+| Rússia | 0,5% | 0,6% | 0,0% | 0,0% | 0,0% |
+| Coreia do Sul | 2,6% | 2,7% | 0,2% | 0,3% | 0,1% |
+| Alemanha | 0,0% | 0,1% | 0,0% | 0,1% | 0,0% |
+| Turquia | 0,5% | 3,4% | 1,2% | 2,3% | 0,0% |
+| Brasil | 0,0% | 0,0% | 0,0% | 0,0% | 0,1% |
+| Itália | 0,0% | 0,0% | 0,0% | 0,0% | 0,0% |
+| Taipé Chinês | 9,1% | 6,9% | 7,3% | 10,2% | 3,5% |
+| Ucrânia | 0,1% | 0,0% | 0,0% | 0,0% | 0,0% |
+| Irã | 0,7% | 0,1% | 0,9% | 0,8% | 1,1% |
+| México | 0,1% | 0,5% | 0,1% | 0,0% | 0,0% |
+| França | 0,0% | 0,0% | 1,5% | 1,6% | 0,1% |
+| Total p/ maiores produtores | 13,8% | 14,6% | 11,5% | 16,0% | 5,2% |
 
 Quando analisados os períodos de P1 a P5, verificou-se que, salvo exceções pontuais da Coreia do Sul e da Turquia em períodos anteriores a P5, somente as exportações chinesas direcionadas a Taipé Chinês foram consistentemente representativas em relação ao total exportado ao longo de todo o período de análise (de 3,5% a 10,2% do total exportado). Nesse sentido, a despeito de ter havido a aplicação de medidas antidumping contra as exportações chinesas de chapas grossas para esse destino durante o período analisado, verificou-se que o país representou o único destino que ainda apresentou volumes representativos entre aqueles integrantes da lista dos 15 maiores produtores mundiais de aço.
 
@@ -2365,7 +3077,11 @@ Preços Médios de Exportações FOB - China
 
 Em US$/t
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço médio: Taipé Chinês [A]</p></td><td><p>620,58</p></td><td><p>568,75</p></td><td><p>401,86</p></td><td><p>353,85</p></td><td><p>472,47</p></td></tr><tr><td><p>Preço médio: demais destinos1 [B]</p></td><td><p>770,99</p></td><td><p>736,03</p></td><td><p>571,24</p></td><td><p>467,45</p></td><td><p>599,78</p></td></tr><tr><td><p>Taipé Chinês x Demais destinos</p></td><td><p>-19,5%</p></td><td><p>-22,7%</p></td><td><p>-29,7%</p></td><td><p>-24,3%</p></td><td><p>-21,2%</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Preço médio: Taipé Chinês [A] | 620,58 | 568,75 | 401,86 | 353,85 | 472,47 |
+| Preço médio: demais destinos1 [B] | 770,99 | 736,03 | 571,24 | 467,45 | 599,78 |
+| Taipé Chinês x Demais destinos | -19,5% | -22,7% | -29,7% | -24,3% | -21,2% |
 
 Conforme se observa na tabela apresentada, tornou-se evidente a diferenciação de preços entre exportações em volumes representativos direcionadas a país com relevante volume de produção e aqueles para os demais destinos. Os preços praticados para Taipé Chinês foram de 19,5% a 29,7% menores que aqueles direcionados aos demais destinos entre P1 e P5.
 
@@ -2449,7 +3165,18 @@ Por fim, alterou-se a forma de comparação de preços com a indústria domésti
 
 Preço Médio CIF Internado e Subcotação
 
-<table><tr></tr><tr><td></td><td><p>África do Sul</p></td><td><p>China</p></td><td><p>Coreia do Sul</p></td><td><p>Ucrânia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>481,39</p></td><td><p>472,47</p></td><td><p>479,29</p></td><td><p>506,90</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>51,00</p></td><td><p>38,55</p></td><td><p>28,00</p></td><td><p>59,30</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>0,99</p></td><td><p>0,66</p></td><td><p>0,28</p></td><td><p>1,03</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>533,38</p></td><td><p>511,69</p></td><td><p>507,57</p></td><td><p>567,23</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>64,01</p></td><td><p>61,40</p></td><td><p>60,91</p></td><td><p>68,07</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>12,75</p></td><td><p>9,64</p></td><td><p>7,00</p></td><td><p>14,82</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>17,60</p></td><td><p>16,89</p></td><td><p>16,75</p></td><td><p>18,72</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>627,74</p></td><td><p>599,62</p></td><td><p>592,22</p></td><td><p>668,83</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>736,10</p></td><td><p>736,10</p></td><td><p>736,10</p></td><td><p>736,10</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>108,35</p></td><td><p>136,48</p></td><td><p>143,87</p></td><td><p>67,26</p></td></tr></table>
+|  | África do Sul | China | Coreia do Sul | Ucrânia |
+| --- | --- | --- | --- | --- |
+| Preço FOB (US$/t) | 481,39 | 472,47 | 479,29 | 506,90 |
+| Frete Internacional (US$/t) | 51,00 | 38,55 | 28,00 | 59,30 |
+| Seguro Internacional (US$/t) | 0,99 | 0,66 | 0,28 | 1,03 |
+| Preço CIF (US$/t) | 533,38 | 511,69 | 507,57 | 567,23 |
+| Imposto de Importação (US$/t) | 64,01 | 61,40 | 60,91 | 68,07 |
+| AFRMM (US$/t) | 12,75 | 9,64 | 7,00 | 14,82 |
+| Despesas de internação (US$/t) | 17,60 | 16,89 | 16,75 | 18,72 |
+| CIF Internado (US$/t) | 627,74 | 599,62 | 592,22 | 668,83 |
+| Preço da Indústria Doméstica (US$/t) | 736,10 | 736,10 | 736,10 | 736,10 |
+| Subcotação (US$/t) (b-a) | 108,35 | 136,48 | 143,87 | 67,26 |
 
 Assim, para fins de determinação final, concluiu-se que, no caso da retomada das exportações de chapas grossas da África do Sul, da China, da Coreia do Sul e da Ucrânia direcionadas ao Brasil, muito provavelmente os seus preços entrariam no mercado brasileiro subcotados em relação aos preços da indústria doméstica, causando dano aos seus indicadores.
 
@@ -2523,7 +3250,13 @@ Participação das vendas no Mercado Brasileiro
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td><p></p></td><td><p>Vendas Indústria Doméstica (A)</p></td><td><p>Vendas Outras Empresas (B)</p></td><td><p>Importações (C)</p></td><td><p>Mercado Brasileiro (D) = A+B+C</p></td><td><p>Participação da Indústria doméstica (F) = (A)/(D)</p></td><td><p>Participação das outras empresas (G) = (B)/(D)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>82,3</p></td><td><p>87,1</p></td><td><p>21,0</p></td><td><p>79,9</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>60,0</p></td><td><p>75,7</p></td><td><p>72,4</p></td><td><p>62,1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>42,3</p></td><td><p>116,3</p></td><td><p>17,2</p></td><td><p>48,3</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>34,2</p></td><td><p>181,6</p></td><td><p>148,7</p></td><td><p>53,9</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Vendas Indústria Doméstica (A) | Vendas Outras Empresas (B) | Importações (C) | Mercado Brasileiro (D) = A+B+C | Participação da Indústria doméstica (F) = (A)/(D) | Participação das outras empresas (G) = (B)/(D) |
+| --- | --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | [CONF.] | [CONF.] |
+| P2 | 82,3 | 87,1 | 21,0 | 79,9 | [CONF.] | [CONF.] |
+| P3 | 60,0 | 75,7 | 72,4 | 62,1 | [CONF.] | [CONF.] |
+| P4 | 42,3 | 116,3 | 17,2 | 48,3 | [CONF.] | [CONF.] |
+| P5 | 34,2 | 181,6 | 148,7 | 53,9 | [CONF.] | [CONF.] |
 
 Diante da análise do quadro anterior, observou-se que mesmo com o mercado brasileiro em queda (redução de 46,1% de P1 a P5), as vendas realizadas pelos outros produtores nacionais aumentaram sua participação nesse mercado em [CONFIDENCIAL] p.p no mesmo período, passando a vender [CONFIDENCIAL] a mais em P5 do que em P1. No mesmo período, a peticionária experimentou retração em suas vendas na ordem de [RESTRITO], o que representou queda de 65,8% em relação às vendas realizadas em P1. Em P5, a participação das outras empresas no mercado brasileiro atingiu o seu maior patamar ([CONFIDENCIAL] %), enquanto que a da indústria doméstico atingiu o seu menor ([CONFIDENCIAL] %).
 
@@ -2695,7 +3428,12 @@ Diante da ausência de importações provenientes das origens analisadas durante
 
 Comparação entre a diferença do valor normal e o preço provável e o direito antidumping vigente (USS/t)
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Valor Normal - delivered (A)</p></td><td><p>Preço Provável - FOB (B)</p></td><td><p>Diferença (A - B)</p></td><td><p>Direito antidumping vigente</p></td></tr><tr><td><p>África do Sul</p></td><td><p>1.178,66</p></td><td><p>481,39</p></td><td><p>697,27</p></td><td><p>166,63</p></td></tr><tr><td><p>China</p></td><td><p>763,47</p></td><td><p>472,47</p></td><td><p>291,00</p></td><td><p>211,56</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>763,47</p></td><td><p>479,29</p></td><td><p>284,18</p></td><td><p>135,84</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>558,92</p></td><td><p>506,90</p></td><td><p>52,02</p></td><td><p>261,79</p></td></tr></table>
+| País | Valor Normal - delivered (A) | Preço Provável - FOB (B) | Diferença (A - B) | Direito antidumping vigente |
+| --- | --- | --- | --- | --- |
+| África do Sul | 1.178,66 | 481,39 | 697,27 | 166,63 |
+| China | 763,47 | 472,47 | 291,00 | 211,56 |
+| Coreia do Sul | 763,47 | 479,29 | 284,18 | 135,84 |
+| Ucrânia | 558,92 | 506,90 | 52,02 | 261,79 |
 
 Comparando-se os montantes apurados por ocasião da presente revisão com aqueles relativos aos direitos atualmente em vigor, exibidos no tópico 1.2, verificou-se que, para África do Sul, China e Coréia do Sul, a diferença absoluta apurada para as demais origens nesta revisão mostrou-se superior ao direito vigente, ao passo que, para a Ucrânia, a diferença é inferior.
 
@@ -2709,7 +3447,10 @@ Com base no §4º do art. 107, do Regulamento Brasileiro, mencionado no item ant
 
 Para o Grupo Metinvest e demais produtores ucranianos, recomenda-se a prorrogação da medida antidumping, na forma de alíquota específica, fixada em dólares estadunidenses por tonelada, no montante apurado no item 10 deste documento.
 
-<table><tr><td><p>Redução do direito antidumping (US$/t)</p></td></tr><tr><td><p>Direito antidumping vigente</p></td><td></td><td><p>Direito antidumping proposto</p></td></tr><tr><td><p>261,79</p></td><td></td><td><p>52,02</p></td></tr></table>
+| Redução do direito antidumping (US$/t) |  |
+| --- | --- |
+| Direito antidumping vigente | Direito antidumping proposto |
+| 261,79 | 52,02 |
 
 No que se refere à África do Sul, cabe destacar que um dos elementos de fundamental importância para a conclusão pela probabilidade de retomada do dano causado pelas importações originárias desse país consistiu-se na análise do cenário de preço provável, conforme descrito no item 8.3.2.1 deste documento. A partir das análises efetuadas, verificou-se que a origem pratica preços acentuadamente menores quando as exportações se destinam a países relevantes em termos de volumes de produção de aço. Essa estratégia de diferenciação de preços de exportação quando o mercado de destino é um grande produtor mundial restou ainda corroborada pelo fato de que, como país nessa condição, os EUA aplicaram medidas antidumping contra as exportações sul-africanas em P3. Assim, restou claro que, caso retome as exportações para o Brasil, tende a realizá-las a preços similares àqueles praticados para países relevantes em termos de volume de produção de aço, situação na qual se enquadra o Brasil, um dos 15 maiores produtores mundiais.
 
@@ -2723,7 +3464,13 @@ A recomendação quanto aos direitos definitivos a serem aplicados, para todas a
 
 Direito Antidumping Definitivo
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/t)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>África do Sul</p></td><td><p>Todos</p></td><td><p>166,63*</p></td></tr><tr><td><p>China</p></td><td><p>Todos</p></td><td><p>211,56</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Todos</p></td><td><p>135,84</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Grupo Metinvest</p></td><td><p>52,02</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>Demais</p></td><td><p>52,02</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping (US$/t) |
+| --- | --- | --- |
+| África do Sul | Todos | 166,63\* |
+| China | Todos | 211,56 |
+| Coreia do Sul | Todos | 135,84 |
+| Ucrânia | Grupo Metinvest | 52,02 |
+| Ucrânia | Demais | 52,02 |
 
 \*Prorrogação com imediata suspensão, nos termos do art. 109 do Decreto no8.058, de 2013.
 

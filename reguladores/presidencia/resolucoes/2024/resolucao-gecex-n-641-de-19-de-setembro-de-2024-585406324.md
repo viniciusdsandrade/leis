@@ -23,13 +23,22 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica alterada a Tarifa Externa Comum - TEC, de que trata o Anexo I da Resolução Gecex nº 272, de 19 de novembro de 2021, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>SITUAÇÃO ATUAL</p></td>      <td rowspan="1" colspan="3"><p>MODIFICAÇÃO APROVADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC %</p></td>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0712.90.10</p></td>      <td rowspan="1" colspan="1"><p>Alho em pó</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>0712.90.10</p></td>      <td rowspan="1" colspan="1"><p>SUPRIMIDO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0712.90.20</p></td>      <td rowspan="1" colspan="1"><p>Alho</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0712.90.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>0712.90.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">SITUAÇÃO ATUAL</td><td colspan="3">MODIFICAÇÃO APROVADA</td></tr>
+<tr><td>NCM</td><td>DESCRIÇÃO</td><td>TEC %</td><td>NCM</td><td>DESCRIÇÃO</td><td>TEC %</td></tr>
+<tr><td>0712.90.10</td><td>Alho em pó</td><td>9</td><td>0712.90.10</td><td>SUPRIMIDO</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>0712.90.20</td><td>Alho</td><td>9</td></tr>
+<tr><td>0712.90.90</td><td>Outros</td><td>9</td><td>0712.90.90</td><td>Outros</td><td>9</td></tr>
+</table>
 
 **Art. 2º** Fica excluído o código NCM 0712.90.10 do Anexo II da Resolução Gecex nº 272, de 19 de novembro de 2021.
 
 **Art. 3º** Fica incluído o código tarifário da NCM e respectiva alíquota do Imposto de Importação no Anexo II da Resolução Gecex nº 272, de 19 de novembro de 2021, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC (%)</p></td>      <td rowspan="1" colspan="1"><p>ANEXO IIICMC 08/22 (%)</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA APLICADA (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0712.90.20</p></td>      <td rowspan="1" colspan="1"><p>Alho</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | TEC (%) | ANEXO IIICMC 08/22 (%) | ALÍQUOTA APLICADA (%) |
+| --- | --- | --- | --- | --- |
+| 0712.90.20 | Alho | 9 |  | 9 |
 
 **Art. 4º** Esta Resolução entra em vigor em 1º de janeiro de 2025.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73364/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73364/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73364"
-sha256_texto: "0f6f190e4b916752d9866afdec6c2f14186f4e59c1ac7835eb5f1d26551ebb7e"
+sha256_texto: "2473481f86643c830417b1ede17929a5d8665fd3ef4887c277b376643fbe20c9"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 13, de 29 de abril de 2016
@@ -33,7 +33,14 @@ Endereço: FAZ. LIMOEIRO, SN, COMUNIDADE DE VÁRGEA DA CRUZ, ZONA RURAL, FEIRA D
 
 **Art. 2º** O presente Ato Declaratório autoriza o estabelecimento supracitado a adquirir selos de controle nos termos da IN RFB nº 1432, de 2013, bem como discrimina abaixo a relação dos produtos informados à Delegacia da Receita Federal em Vitória da Conquista
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			do recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Limoeiro Ouro</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Limoeiro Prata</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Limoeiro Ouro</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Limoeiro Prata</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Limoeiro Ouro</p>  		</td>  		<td>  			<p>1000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Limoeiro Prata</p>  		</td>  		<td>  			<p>1000  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Capacidade do recipiente |
+| --- | --- | --- |
+| Cachaça | Cachaça Limoeiro Ouro | 50 ml |
+| Cachaça | Cachaça Limoeiro Prata | 50 ml |
+| Cachaça | Cachaça Limoeiro Ouro | 750 ml |
+| Cachaça | Cachaça Limoeiro Prata | 750 ml |
+| Cachaça | Cachaça Limoeiro Ouro | 1000 ml |
+| Cachaça | Cachaça Limoeiro Prata | 1000 ml |
 
 Art. 3~~º~~ O estabelecimento fica obrigado a comunicar a esta Delegacia as alterações verificadas nos elementos constantes do art. 4~~º~~ da IN RFB n~~º~~ 1432, de 2013, conforme dispõe o art. 9~~º~~ da referida Instrução Normativa.
 

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDCI/MDIC nº 54, de 23 de junho de 2017, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Distribuidor de Conexões para Redes de Comunicação de Dados por Fibras Ópticas</p></td><td><p>CDOE-P 8 XXXX; CDOE-P 16 XXXX; CDOE-PS 8 XXXX; CDOE-PS 16 XXXX</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Distribuidor de Conexões para Redes de Comunicação de Dados por Fibras Ópticas | CDOE-P 8 XXXX; CDOE-P 16 XXXX; CDOE-PS 8 XXXX; CDOE-PS 16 XXXX |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

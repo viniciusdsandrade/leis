@@ -29,4 +29,6 @@ OTAVIO VIEGAS CAIXETA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Portaria de sanção</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Anulação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01250.042455/2017</p></td>      <td rowspan="1" colspan="1"><p>Fundação Cristã Educativa</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Itapuranga, Pires do Rio</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 1805 de 11/05/2020 (DOU de 13/05/2020)</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 7018 de 19/11/2022</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Portaria de sanção | Portaria de Anulação. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01250.042455/2017 | Fundação Cristã Educativa | FM | Itapuranga, Pires do Rio | GO | Portaria DEIRF n° 1805 de 11/05/2020 (DOU de 13/05/2020) | Portaria DEIRF n° 7018 de 19/11/2022 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4218/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4218/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4218"
-sha256_texto: "35c93bddff6c3fc42eb93014f4e34075517333721c0265cfac6fbeaf32b5075e"
+sha256_texto: "49f5ed9c68731668622bd078c6c9473ac2b6ec2944ad4ac5fd4393edfea144a9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 26, de 30 de março de 2011
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 31 DASN - Declaração Anual do Simples Nacional Ano-calendário de 2010
 
-<table>   <tbody><tr>    <td>    <p>Data de    Apresentação</p>      </td>    <td>    <p>Declarações,    Demonstrativos e Documentos</p>      </td>     <td>    <p>Período    de Apuração</p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>De    Interesse Principal das Pessoas Jurídicas</p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>     <td>    <p>31</p>      </td>    <td>    <p>DASN -    Declaração Anual do Simples Nacional</p>      </td>    <td>    <p>Ano-calendário    de 2010</p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 31 | DASN - Declaração Anual do Simples Nacional | Ano-calendário de 2010 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

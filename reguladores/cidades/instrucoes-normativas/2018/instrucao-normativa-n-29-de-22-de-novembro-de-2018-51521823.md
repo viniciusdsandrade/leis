@@ -49,7 +49,11 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table><tr></tr><tr><td><p>Programa/Área de Aplicação*</p></td><td><p>Metas Físicas**</p></td><td><p>Empregos Gerados</p></td><td><p>Valores (Em R$ 1.000,00)</p></td></tr><tr><td><p>Saneamento para Todos - Setor Público</p></td><td><p>3.063.106</p></td><td><p>56.916</p></td><td><p>2.587.083</p></td></tr><tr><td><p>Saneamento para Todos - Setor Privado</p></td><td><p>1.672.894</p></td><td><p>31.084</p></td><td><p>1.412.917</p></td></tr><tr><td><p>TOTAL - SANEAMENTO BÁSICO</p></td><td><p>4.736.000</p></td><td><p>88.000</p></td><td><p>4.000.000</p></td></tr></table>
+| Programa/Área de Aplicação\* | Metas Físicas\*\* | Empregos Gerados | Valores (Em R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Saneamento para Todos - Setor Público | 3.063.106 | 56.916 | 2.587.083 |
+| Saneamento para Todos - Setor Privado | 1.672.894 | 31.084 | 1.412.917 |
+| TOTAL - SANEAMENTO BÁSICO | 4.736.000 | 88.000 | 4.000.000 |
 
 \* Não estão computados as metas físicas e os empregos gerados relativos ao orçamento remanescente da carteira administrada
 
@@ -63,7 +67,42 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table><tr></tr><tr><td><p>UF/REGIÃO</p></td><td><p>SANEAMENTO PARA TODOS ( Valores em R$ 1.000,00)</p></td></tr><tr><td></td><td><p>SETOR PÚBLICO</p></td><td><p>SETOR PRIVADO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>RO</p></td><td><p>0</p></td><td><p>24.865</p></td><td><p>24.865</p></td></tr><tr><td><p>AC</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>AM</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RR</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>AP</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TO</p></td><td><p>0</p></td><td><p>745.710</p></td><td><p>745.710</p></td></tr><tr><td><p>NORTE</p></td><td><p>0</p></td><td><p>770.575</p></td><td><p>770.575</p></td></tr><tr><td><p>MA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PI</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RN</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PB</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>AL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>12.227</p></td><td><p>0</p></td><td><p>12.227</p></td></tr><tr><td><p>NORDESTE</p></td><td><p>12.227</p></td><td><p>0</p></td><td><p>12.227</p></td></tr><tr><td><p>MG</p></td><td><p>508.447</p></td><td><p>0</p></td><td><p>508.447</p></td></tr><tr><td><p>ES</p></td><td><p>18.545</p></td><td><p>0</p></td><td><p>18.545</p></td></tr><tr><td><p>RJ</p></td><td><p>0</p></td><td><p>61.815</p></td><td><p>61.815</p></td></tr><tr><td><p>SP</p></td><td><p>1.708.663</p></td><td><p>532.762</p></td><td><p>2.241.425</p></td></tr><tr><td><p>SUDESTE</p></td><td><p>2.235.655</p></td><td><p>594.577</p></td><td><p>2.830.232</p></td></tr><tr><td><p>PR</p></td><td><p>133.229</p></td><td><p>0</p></td><td><p>133.229</p></td></tr><tr><td><p>SC</p></td><td><p>33.616</p></td><td><p>0</p></td><td><p>33.616</p></td></tr><tr><td><p>RS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SUL</p></td><td><p>166.845</p></td><td><p>0</p></td><td><p>166.845</p></td></tr><tr><td><p>MS</p></td><td><p>134.221</p></td><td><p>0</p></td><td><p>134.221</p></td></tr><tr><td><p>MT</p></td><td><p>38.135</p></td><td><p>47.765</p></td><td><p>85.900</p></td></tr><tr><td><p>GO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>DF</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CENTRO-OESTE</p></td><td><p>172.356</p></td><td><p>47.765</p></td><td><p>220.121</p></td></tr><tr><td><p>BRASIL</p></td><td><p>2.587.083</p></td><td><p>1.412.917</p></td><td><p>4.000.000</p></td></tr></table>
+| UF/REGIÃO | SANEAMENTO PARA TODOS ( Valores em R$ 1.000,00) |  |  |
+| --- | --- | --- | --- |
+|  | SETOR PÚBLICO | SETOR PRIVADO | TOTAL |
+| RO | 0 | 24.865 | 24.865 |
+| AC | 0 | 0 | 0 |
+| AM | 0 | 0 | 0 |
+| RR | 0 | 0 | 0 |
+| PA | 0 | 0 | 0 |
+| AP | 0 | 0 | 0 |
+| TO | 0 | 745.710 | 745.710 |
+| NORTE | 0 | 770.575 | 770.575 |
+| MA | 0 | 0 | 0 |
+| PI | 0 | 0 | 0 |
+| CE | 0 | 0 | 0 |
+| RN | 0 | 0 | 0 |
+| PB | 0 | 0 | 0 |
+| PE | 0 | 0 | 0 |
+| AL | 0 | 0 | 0 |
+| SE | 0 | 0 | 0 |
+| BA | 12.227 | 0 | 12.227 |
+| NORDESTE | 12.227 | 0 | 12.227 |
+| MG | 508.447 | 0 | 508.447 |
+| ES | 18.545 | 0 | 18.545 |
+| RJ | 0 | 61.815 | 61.815 |
+| SP | 1.708.663 | 532.762 | 2.241.425 |
+| SUDESTE | 2.235.655 | 594.577 | 2.830.232 |
+| PR | 133.229 | 0 | 133.229 |
+| SC | 33.616 | 0 | 33.616 |
+| RS | 0 | 0 | 0 |
+| SUL | 166.845 | 0 | 166.845 |
+| MS | 134.221 | 0 | 134.221 |
+| MT | 38.135 | 47.765 | 85.900 |
+| GO | 0 | 0 | 0 |
+| DF | 0 | 0 | 0 |
+| CENTRO-OESTE | 172.356 | 47.765 | 220.121 |
+| BRASIL | 2.587.083 | 1.412.917 | 4.000.000 |
 
 "
 

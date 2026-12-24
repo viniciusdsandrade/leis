@@ -29,4 +29,7 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.082841/2017-12</p></td><td><p>LISBEY MILAGROS MONDEJAR CASTILLO</p></td><td><p>3101655</p></td><td><p>MG</p></td><td><p>GAMELEIRAS</p></td></tr><tr><td><p>25000.082893/2017-81</p></td><td><p>LUIS MANUEL GARCIA GUARDIOLA</p></td><td><p>3101656</p></td><td><p>MG</p></td><td><p>GAMELEIRAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.082841/2017-12 | LISBEY MILAGROS MONDEJAR CASTILLO | 3101655 | MG | GAMELEIRAS |
+| 25000.082893/2017-81 | LUIS MANUEL GARCIA GUARDIOLA | 3101656 | MG | GAMELEIRAS |

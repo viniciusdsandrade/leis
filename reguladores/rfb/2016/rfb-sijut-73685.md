@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73685/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73685/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73685"
-sha256_texto: "6c9a64e737adda7e78d6862c7ccc801a3f3af09b4cadfd8dcc98770393985726"
+sha256_texto: "0c9a2a2f038e15bec848f95bcf002117a3ccf4e100be75706659e3157c6a70bb"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/LFS nº 27, de 4 de maio de 2016
@@ -27,7 +27,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LAURO DE FREITAS (BA), tendo em vista
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.778.113/0001-64</p>  		</td>  		<td>  			<p>MINILAB  			COMERCIO E SERVIÇOS FOTOGRAFICOS EIRELI - EPP</p>  		</td>  		<td>  			<p>11046.001888/2012-30</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.103.047/0001-58</p>  		</td>  		<td>  			<p>SANTANA  			SA DROGARIA FARMACIAS</p>  		</td>  		<td>  			<p>11046.002509/2012-29</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>32.652.216/0001-28</p>  		</td>  		<td>  			<p>TERPLAC  			ENGENHARIA E CONSTRUÇÕES LTDA</p>  		</td>  		<td>  			<p>11046.001409/2012-85</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>97.376.248/0001-93</p>  		</td>  		<td>  			<p>PEGA  			FOGO PRODUÇÕES ARTISTICAS LTDA</p>  		</td>  		<td>  			<p>11046.001882/2012-62</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 13.778.113/0001-64 | MINILAB COMERCIO E SERVIÇOS FOTOGRAFICOS EIRELI - EPP | 11046.001888/2012-30 | 01/06/2016 |
+| 15.103.047/0001-58 | SANTANA SA DROGARIA FARMACIAS | 11046.002509/2012-29 | 01/06/2016 |
+| 32.652.216/0001-28 | TERPLAC ENGENHARIA E CONSTRUÇÕES LTDA | 11046.001409/2012-85 | 01/06/2016 |
+| 97.376.248/0001-93 | PEGA FOGO PRODUÇÕES ARTISTICAS LTDA | 11046.001882/2012-62 | 01/06/2016 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

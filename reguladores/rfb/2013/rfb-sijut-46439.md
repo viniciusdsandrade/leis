@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46439/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46439"
-sha256_texto: "3f6a07abf5a0c8f6bcb7380ada105cd7c859865bd8ca1697070163c96d38ecac"
+sha256_texto: "68735c18fa62ed1130a3cc885ec45ca9fb7d3dd656beafe0df4fb9cb213a0e7f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 13, de 27 de setembro de 2013
@@ -25,7 +25,9 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. SUSPENSA, pelo prazo de doze meses, no Registro de Despachantes Aduaneiros, para o exercício de atividades relacionadas com o despacho aduaneiro, em razão da aplicação da sanção administrativa, nos termos do art. 76, inciso II, alínea “e” da Lei nº 10.833 de 29/12/2003, por decisão exarada no Processo Administrativo 19482.720045/2011-18, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>Irineu Gasparini </p>    </td>    <td>    <p>024.856.578-82 </p>    </td>   </tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| Irineu Gasparini | 024.856.578-82 |
 
 2\. Fica vedado ao sancionado o ingresso em local sob controle aduaneiro, sem autorização do titular da unidade jurisdicionante durante o prazo da suspensão, conforme previsão do art. 76, § 7º da Lei nº 10.833/2003.
 

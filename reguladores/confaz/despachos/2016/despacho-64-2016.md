@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EXCLAIM TECNOLOGIA EM INFORMÁTICA LTDA</p> </td> <td> <p>05.537.538/0001-53</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0312016, nome Frente de Caixa, versão: 2.0.0.12, código MD5: CE92AA4E9B9CB6652EFB2137A2A20945 *FRENTE_CAIXA</p> </td> </tr><tr><td> <p>EAC ENGENHARIA, AUTOMAÇÃO E CONTROLE LTDA</p> </td> <td> <p>38.743.738/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0482016, Saci, versão: V8.3.17, código MD5: C7F50AC4EAD3DA01FD0B05FB29136C9D *PVECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EXCLAIM TECNOLOGIA EM INFORMÁTICA LTDA | 05.537.538/0001-53 | Laudo de Análise Funcional PAF-ECF número: POL0312016, nome Frente de Caixa, versão: 2.0.0.12, código MD5: CE92AA4E9B9CB6652EFB2137A2A20945 \*FRENTE\_CAIXA |
+| EAC ENGENHARIA, AUTOMAÇÃO E CONTROLE LTDA | 38.743.738/0001-11 | Laudo de Análise Funcional PAF-ECF número: POL0482016, Saci, versão: V8.3.17, código MD5: C7F50AC4EAD3DA01FD0B05FB29136C9D \*PVECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

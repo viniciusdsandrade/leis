@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51952/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51952/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51952"
-sha256_texto: "29b7b37db2d48a4a061b44a50784a5bfe8e315d239ce75d0aa0874afdf99910c"
+sha256_texto: "137b700a05fd532914cae2b28ca08f1693830a27ada1b39269a13ca42206ad21"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 77, de 22 de abril de 2014
@@ -43,4 +43,20 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.084.198/0001-39</p>    </td>   </tr>   <tr>    <td>    <p>00.200.310/0001-50</p>    </td>   </tr>   <tr>    <td>    <p>03.043.525/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>77.766.749/0001-79</p>    </td>   </tr>   <tr>    <td>    <p>77.842.185/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>78.711.140/0001-65</p>    </td>   </tr>   <tr>    <td>    <p>78.724.994/0001-86</p>    </td>   </tr>   <tr>    <td>    <p>79.563.573/0001-83</p>    </td>   </tr>   <tr>    <td>    <p>84.908.995/0001-83</p>    </td>   </tr>  </table>
+00.084.198/0001-39
+
+00.200.310/0001-50
+
+03.043.525/0001-00
+
+77.766.749/0001-79
+
+77.842.185/0001-06
+
+78.711.140/0001-65
+
+78.724.994/0001-86
+
+79.563.573/0001-83
+
+84.908.995/0001-83

@@ -47,4 +47,17 @@ para os trabalhadores participantes do Programa PIS e PASEP
 
 Exercício de 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NASCIDOS EM</p></td>      <td rowspan="1" colspan="1"><p>RECEBEM A PARTIR DE</p></td>      <td rowspan="1" colspan="1"><p>RECEBEM ATÉ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>17/02/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>17/03/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>15/04/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>15/04/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>15/05/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>      <td rowspan="1" colspan="1"><p>15/05/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>16/06/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>16/06/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>15/07/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>15/07/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>15/08/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>15/08/2025</p></td>      <td rowspan="1" colspan="1"><p>29/12/2025</p></td>     </tr>    </tbody>   </table>
+| NASCIDOS EM | RECEBEM A PARTIR DE | RECEBEM ATÉ |
+| --- | --- | --- |
+| JANEIRO | 17/02/2025 | 29/12/2025 |
+| FEVEREIRO | 17/03/2025 | 29/12/2025 |
+| MARÇO | 15/04/2025 | 29/12/2025 |
+| ABRIL | 15/04/2025 | 29/12/2025 |
+| MAIO | 15/05/2025 | 29/12/2025 |
+| JUNHO | 15/05/2025 | 29/12/2025 |
+| JULHO | 16/06/2025 | 29/12/2025 |
+| AGOSTO | 16/06/2025 | 29/12/2025 |
+| SETEMBRO | 15/07/2025 | 29/12/2025 |
+| OUTUBRO | 15/07/2025 | 29/12/2025 |
+| NOVEMBRO | 15/08/2025 | 29/12/2025 |
+| DEZEMBRO | 15/08/2025 | 29/12/2025 |

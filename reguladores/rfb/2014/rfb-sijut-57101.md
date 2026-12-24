@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57101/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57101/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57101"
-sha256_texto: "5f5f370507f5f29b4f85a8028c82d3afb15f7b81f7236cec9f1b7abca9dd13cb"
+sha256_texto: "733ed3806c51c3ba6808fea9eb4b153962836d7c5cda957bf6b9b5f4b1cac19a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 167, de 7 de outubro de 2014
@@ -39,4 +39,5 @@ ANEXO ÚNICO
 
 Relação dos CNPJs e CPFs dos sujeitos passivos excluídos do Parcelamento Especial (Paes):
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>93.342.020/0001-21</p>  		</td>  		<td>  			<p>158.023.530-15</p>  		</td>  		<td>  			<p>200.263.740-72</p>  		</td>  	</tr>  </table>
+| 93.342.020/0001-21 | 158.023.530-15 | 200.263.740-72 |
+| --- | --- | --- |

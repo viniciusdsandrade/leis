@@ -31,7 +31,11 @@ a) Substituir alínea b com o seguinte texto:
 
 b) Litoral do município de Jijoca de Jericoacoara: os limites são definidos pela linha imaginária que liga os seguintes pontos, com a distância máxima de 1,0 MN:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS DE MANOBRA</p></td>      <td rowspan="1" colspan="1"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>Ponto A: Lat. 02º 46,000’S // Long. 040° 30,000’W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ponto B: Lat. 02° 49,670’S // Long. 040° 34,110’W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ponto C: Lat. 02° 50,160’S // Long. 040° 35,539’W</p></td>     </tr>    </tbody>   </table>
+| ÁREAS DE MANOBRA | COORDENADAS |
+| --- | --- |
+| ÁREA | Ponto A: Lat. 02º 46,000’S // Long. 040° 30,000’W |
+|  | Ponto B: Lat. 02° 49,670’S // Long. 040° 34,110’W |
+|  | Ponto C: Lat. 02° 50,160’S // Long. 040° 35,539’W |
 
 Fig 03 Limites para área 2 no município de Jijoca de Jericoacoara com os pontos A, B e C.jpg
 
@@ -59,7 +63,25 @@ OUTROS ACESSÓRIOS E EQUIPAMENTOS:
 
 Consultar o item 6, do anexo 3-E, da Normas e Procedimentos da Capitania dos Portos do Ceará - NPCP/CPCE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPACIDADE: XX TRIPULANTES E XX PASSAGEIROS</p><p>CAPACITY XX CREW MEMBERS AND XX PASSENGERS</p><p>PESO MÁXIMO DE CARGA: XX KG</p><p>MAXIMUM CARGO WEIGHT XX KG</p><p>COLETES SALVA-VIDAS: USO OBRIGATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIFEJACKETS, THE USE IS REQUIRED</p><p>TELEFONE DE CONTATO DA AGÊNCIA DA CAPITANIA DOS PORTOS EM CAMOCIM:</p><p>(88) 3621-1003 ou (88) 99340-2310</p><p>CONTACT PHONE FOR THE AGENCY OF THE CAPITANIA DOS PORTOS IN CAMOCIM:</p><p>(88) 3621-1003 OR (88) 99340-2310</p></td>     </tr>    </tbody>   </table>
+CAPACIDADE: XX TRIPULANTES E XX PASSAGEIROS
+
+CAPACITY XX CREW MEMBERS AND XX PASSENGERS
+
+PESO MÁXIMO DE CARGA: XX KG
+
+MAXIMUM CARGO WEIGHT XX KG
+
+COLETES SALVA-VIDAS: USO OBRIGATÓRIO
+
+LIFEJACKETS, THE USE IS REQUIRED
+
+TELEFONE DE CONTATO DA AGÊNCIA DA CAPITANIA DOS PORTOS EM CAMOCIM:
+
+(88) 3621-1003 ou (88) 99340-2310
+
+CONTACT PHONE FOR THE AGENCY OF THE CAPITANIA DOS PORTOS IN CAMOCIM:
+
+(88) 3621-1003 OR (88) 99340-2310
 
 MARCAÇÕES:
 

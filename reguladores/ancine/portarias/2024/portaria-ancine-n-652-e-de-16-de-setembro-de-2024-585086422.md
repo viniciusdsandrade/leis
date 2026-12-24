@@ -23,7 +23,24 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 QUADRO DE DISTRIBUIÇÃO DOS QUANTITATIVOS DE CARGOS COMISSIONADOS DA ANCINE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>QTDE.</p></td>      <td rowspan="1" colspan="1"><p>CCE Unitário</p></td>      <td rowspan="1" colspan="1"><p>Valor Alocado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6,45</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.001,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD II</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.152,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE I</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>23,24</p></td>      <td rowspan="1" colspan="1"><p>R$ 68.403,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE II</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>77,40</p></td>      <td rowspan="1" colspan="1"><p>R$ 228.012,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.501,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>54,91</p></td>      <td rowspan="1" colspan="1"><p>R$ 161.508,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA I</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>41,28</p></td>      <td rowspan="1" colspan="1"><p>R$ 121.606,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA III</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>12,15</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.706,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2,04</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.002,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS II</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4,40</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.005,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL I</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>249,94</p></td>      <td rowspan="1" colspan="1"><p>R$ 735.901,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>67,65</p></td>      <td rowspan="1" colspan="1"><p>R$ 198.692,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT IV</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>39,60</p></td>      <td rowspan="1" colspan="1"><p>R$ 116.157,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT III</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>1,35</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.018,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL II</p></td>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>108,60</p></td>      <td rowspan="1" colspan="1"><p>R$ 318.868,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>168</p></td>      <td rowspan="1" colspan="1"><p>358,54</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.054.769,82</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | QTDE. | CCE Unitário | Valor Alocado |
+| --- | --- | --- | --- |
+| CD I | 1 | 6,45 | R$ 19.001,04 |
+| CD II | 3 | 18,39 | R$ 54.152,97 |
+| CGE I | 4 | 23,24 | R$ 68.403,68 |
+| CGE II | 15 | 77,40 | R$ 228.012,30 |
+| CGE III | 2 | 9,68 | R$ 28.501,54 |
+| CGE IV | 17 | 54,91 | R$ 161.508,67 |
+| CA I | 8 | 41,28 | R$ 121.606,56 |
+| CA III | 9 | 12,15 | R$ 35.706,87 |
+| CAS I | 2 | 2,04 | R$ 6.002,46 |
+| CAS II | 5 | 4,40 | R$ 13.005,30 |
+| SUBTOTAL I | 66 | 249,94 | R$ 735.901,39 |
+| CCT V | 55 | 67,65 | R$ 198.692,45 |
+| CCT IV | 44 | 39,60 | R$ 116.157,36 |
+| CCT III | 3 | 1,35 | R$ 4.018,62 |
+| SUBTOTAL II | 102 | 108,60 | R$ 318.868,43 |
+| TOTAL | 168 | 358,54 | R$ 1.054.769,82 |
 
 **Art. 2º** Esta alteração não resulta em aumento de despesa, permanecendo um saldo de 0,02 CCE Unitário, que corresponde à R$ 768,82 (setecentos e sessenta e oito reais e oitenta e dois centavos), em relação ao limite legal.
 

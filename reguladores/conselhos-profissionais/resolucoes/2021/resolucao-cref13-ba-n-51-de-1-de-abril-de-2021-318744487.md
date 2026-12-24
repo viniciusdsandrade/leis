@@ -37,11 +37,18 @@ CONSIDERANDO a deliberação tomada em Reunião Plenária do CREF13/BA realizada
 
 Receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 550.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.02.03.002 - SALAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 660.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.210.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO | R$ 550.000,00 |
+| --- | --- |
+| 6.2.1.02.03.002 - SALAS | R$ 660.000,00 |
+| TOTAL | R$ 1.210.000,00 |
 
 Despesas de Capital:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.013 - SEDE</p></td>      <td rowspan="1" colspan="1"><p>R$ 760.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.002 - REFORMAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.008 - VEÍCULOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 350.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.210.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.02.013 - SEDE | R$ 760.000,00 |
+| --- | --- |
+| 6.2.2.1.01.02.002 - REFORMAS | R$ 100.000,00 |
+| 6.2.2.1.01.02.008 - VEÍCULOS | R$ 350.000,00 |
+| TOTAL | R$ 1.210.000,00 |
 
 **Art. 2º** - Os recursos utilizados para a cobertura do crédito Adicional Especial serão oriundos da utilização parcial do Superávit Financeiro do Exercício de 2020, e da alienação das salas do CREF13 localizado na Rua Arthur de Azevedo Machado, 289 ed. Marlim Azul - térreo - Costa Azul Salvador/Ba CEP: 41760-000.
 
@@ -49,7 +56,15 @@ Despesas de Capital:
 
 QUADRO GERAL DA REFORMULAÇÃO ORÇAMENTÁRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Saldo inicial</p></td>      <td rowspan="1" colspan="1"><p>Suplementação</p></td>      <td rowspan="1" colspan="1"><p>Saldo final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.228.352,10</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.228.352,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.748.275,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.210.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.957.275,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.976.627,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.210.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.186.627,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Saldo inicial</p></td>      <td rowspan="1" colspan="1"><p>Suplementação</p></td>      <td rowspan="1" colspan="1"><p>Saldo final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.203.352,10</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.203.352,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.773.275,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.210.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.983.275,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.976.627,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.210.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.186.627,10</p></td>     </tr>    </tbody>   </table>
+| Conta | Saldo inicial | Suplementação | Saldo final |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 3.228.352,10 | 0,00 | R$ 3.228.352,10 |
+| Receita de Capital | R$ 1.748.275,00 | R$ 1.210.000,00 | R$ 2.957.275,00 |
+| Total | R$ 4.976.627,10 | R$ 1.210.000,00 | R$ 6.186.627,10 |
+| Conta | Saldo inicial | Suplementação | Saldo final |
+| Despesa Corrente | R$ 3.203.352,10 | 0,00 | R$ 3.203.352,10 |
+| Despesa de Capital | R$ 1.773.275,00 | R$ 1.210.000,00 | R$ 2.983.275,00 |
+| Total | R$ 4.976.627,10 | R$ 1.210.000,00 | R$ 6.186.627,10 |
 
 **Art. 4º** - Esta portaria entra em vigor na data de sua publicação, retroagindo seus efeitos para o dia 08 de março de 2021.
 

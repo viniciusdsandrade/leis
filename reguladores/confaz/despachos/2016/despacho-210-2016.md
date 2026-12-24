@@ -27,11 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CERTTUS LTDA</p> </td> <td> <p>00.477.660/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0312016, nome:</p> <p>Certtus Plus , versão: 201604, código MD5:</p> <p>9f959754eb87f5fc72564fea6b49c2cb</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CERTTUS LTDA | 00.477.660/0001-68 | Laudo de Análise Funcional PAF-ECF número: IFL0312016, nome:<br>Certtus Plus , versão: 201604, código MD5:<br>9f959754eb87f5fc72564fea6b49c2cb |
 
 2\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BRASYSTEM INFORMATICA LTDA - ME</p> </td> <td> <p>72.432.545/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0212016, nome:</p> <p>Paladar Sistema gerencial de bares e restaurantes, versão:7.0, código MD5:</p> <p>f1dcbada3f1f5526f3559b8fe2f30092</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BRASYSTEM INFORMATICA LTDA - ME | 72.432.545/0001-88 | Laudo de Análise Funcional PAF-ECF número: TEC0212016, nome:<br>Paladar Sistema gerencial de bares e restaurantes, versão:7.0, código MD5:<br>f1dcbada3f1f5526f3559b8fe2f30092 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

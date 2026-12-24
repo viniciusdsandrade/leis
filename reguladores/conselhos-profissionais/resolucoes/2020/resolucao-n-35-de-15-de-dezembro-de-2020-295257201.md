@@ -29,7 +29,14 @@ CONSIDERANDO a deliberação da Assembleia de Delegados Regionais, em reunião r
 
 **Art. 1º** - Aprovar a Previsão Orçamentária do Conselho Federal de Psicologia, para o ano de 2021 em REAIS (R$), como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>42.448.911,10</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>41.812.611,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>331.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>967.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>42.780.111,10</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>42.780.111,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte (Superávit Financeiro )</p></td>      <td rowspan="1" colspan="1"><p>7.018.255,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Orçamento Bruto</p></td>      <td rowspan="1" colspan="1"><p>49.798.366,39</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>42.448.911,10</td><td>Despesa Corrente</td><td>41.812.611,10</td></tr>
+<tr><td>Receita de Capital</td><td>331.200,00</td><td>Despesa de Capital</td><td>967.500,00</td></tr>
+<tr><td>Receita Total</td><td>42.780.111,10</td><td>Despesa Total</td><td>42.780.111,10</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte (Superávit Financeiro )</td><td>7.018.255,29</td></tr>
+<tr><td colspan="3">Orçamento Bruto</td><td>49.798.366,39</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução tem efeitos a partir de 1º de janeiro de 2021.
 

@@ -43,6 +43,327 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - GERÊNCIA DE ATENÇÃO BÁSICA
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GERENTE NOVO</p></td><td><p>CRED Gerente Atual</p></td></tr><tr><td><p>120038</p></td><td><p>AC</p></td><td><p>PLÁCIDO DE CASTRO</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>270170</p></td><td><p>AL</p></td><td><p>CAPELA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>270895</p></td><td><p>AL</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>130185</p></td><td><p>AM</p></td><td><p>IRANDUBA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>130190</p></td><td><p>AM</p></td><td><p>ITACOATIARA</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>130320</p></td><td><p>AM</p></td><td><p>NOVO AIRÃO</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>130390</p></td><td><p>AM</p></td><td><p>SÃO PAULO DE OLIVENÇA</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>130420</p></td><td><p>AM</p></td><td><p>TEFÉ</p></td><td><p>6</p></td><td><p>15</p></td></tr><tr><td><p>130440</p></td><td><p>AM</p></td><td><p>URUCURITUBA</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>160023</p></td><td><p>AP</p></td><td><p>FERREIRA GOMES</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>160053</p></td><td><p>AP</p></td><td><p>PORTO GRANDE</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>290010</p></td><td><p>BA</p></td><td><p>ABAÍRA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>290130</p></td><td><p>BA</p></td><td><p>ANDARAÍ</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>290150</p></td><td><p>BA</p></td><td><p>ANGUERA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>290200</p></td><td><p>BA</p></td><td><p>ARACATU</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>290270</p></td><td><p>BA</p></td><td><p>BARRA</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>290390</p></td><td><p>BA</p></td><td><p>BOM JESUS DA LAPA</p></td><td><p>17</p></td><td><p>17</p></td></tr><tr><td><p>290530</p></td><td><p>BA</p></td><td><p>CAFARNAUM</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>290770</p></td><td><p>BA</p></td><td><p>CHORROCHÓ</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>290950</p></td><td><p>BA</p></td><td><p>CRAVOLÂNDIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>291010</p></td><td><p>BA</p></td><td><p>DOM BASÍLIO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>291080</p></td><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>291120</p></td><td><p>BA</p></td><td><p>GANDU</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>291650</p></td><td><p>BA</p></td><td><p>ITAPICURU</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>291760</p></td><td><p>BA</p></td><td><p>JAGUAQUARA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>291820</p></td><td><p>BA</p></td><td><p>JIQUIRIÇÁ</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>291915</p></td><td><p>BA</p></td><td><p>LAPÃO</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>292020</p></td><td><p>BA</p></td><td><p>MALHADA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>292450</p></td><td><p>BA</p></td><td><p>PINDAÍ</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>292575</p></td><td><p>BA</p></td><td><p>PRESIDENTE TANCREDO NEVES</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>292680</p></td><td><p>BA</p></td><td><p>RIO DO ANTÔNIO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>293040</p></td><td><p>BA</p></td><td><p>SERRA PRETA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>293070</p></td><td><p>BA</p></td><td><p>SIMÕES FILHO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>293290</p></td><td><p>BA</p></td><td><p>VALENÇA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>293310</p></td><td><p>BA</p></td><td><p>VÁRZEA DO POÇO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>293360</p></td><td><p>BA</p></td><td><p>XIQUE-XIQUE</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>230040</p></td><td><p>CE</p></td><td><p>AIUABA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>230230</p></td><td><p>CE</p></td><td><p>BELA CRUZ</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>230250</p></td><td><p>CE</p></td><td><p>BREJO SANTO</p></td><td><p>10</p></td><td><p>10</p></td></tr><tr><td><p>230365</p></td><td><p>CE</p></td><td><p>CATUNDA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>230425</p></td><td><p>CE</p></td><td><p>CRUZ</p></td><td><p>5</p></td><td><p>6</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>38</p></td><td><p>113</p></td></tr><tr><td><p>230450</p></td><td><p>CE</p></td><td><p>FRECHEIRINHA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>230520</p></td><td><p>CE</p></td><td><p>HIDROLÂNDIA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>230580</p></td><td><p>CE</p></td><td><p>IPU</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>230600</p></td><td><p>CE</p></td><td><p>IRACEMA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>230670</p></td><td><p>CE</p></td><td><p>JAGUARETAMA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>230765</p></td><td><p>CE</p></td><td><p>MARACANAÚ</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>230850</p></td><td><p>CE</p></td><td><p>MOMBAÇA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>231080</p></td><td><p>CE</p></td><td><p>PEREIRO</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>231100</p></td><td><p>CE</p></td><td><p>PORANGA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>231110</p></td><td><p>CE</p></td><td><p>PORTEIRAS</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>231135</p></td><td><p>CE</p></td><td><p>QUIXELÔ</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>231170</p></td><td><p>CE</p></td><td><p>RERIUTABA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>231220</p></td><td><p>CE</p></td><td><p>SANTA QUITÉRIA</p></td><td><p>11</p></td><td><p>11</p></td></tr><tr><td><p>231290</p></td><td><p>CE</p></td><td><p>SOBRAL</p></td><td><p>35</p></td><td><p>37</p></td></tr><tr><td><p>231395</p></td><td><p>CE</p></td><td><p>VARJOTA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>320120</p></td><td><p>ES</p></td><td><p>CACHOEIRO DE ITAPEMIRIM</p></td><td><p>14</p></td><td><p>14</p></td></tr><tr><td><p>320320</p></td><td><p>ES</p></td><td><p>LINHARES</p></td><td><p>22</p></td><td><p>22</p></td></tr><tr><td><p>320500</p></td><td><p>ES</p></td><td><p>SERRA</p></td><td><p>25</p></td><td><p>25</p></td></tr><tr><td><p>520085</p></td><td><p>GO</p></td><td><p>AMERICANO DO BRASIL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>520090</p></td><td><p>GO</p></td><td><p>AMORINÓPOLIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>520235</p></td><td><p>GO</p></td><td><p>ARENÓPOLIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>520360</p></td><td><p>GO</p></td><td><p>BRAZABRANTES</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>520870</p></td><td><p>GO</p></td><td><p>GOIÂNIA</p></td><td><p>41</p></td><td><p>41</p></td></tr><tr><td><p>521170</p></td><td><p>GO</p></td><td><p>JANDAIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>521540</p></td><td><p>GO</p></td><td><p>OURO VERDE DE GOIÁS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>521900</p></td><td><p>GO</p></td><td><p>SANCLERLÂNDIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>522170</p></td><td><p>GO</p></td><td><p>URUANA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>210005</p></td><td><p>MA</p></td><td><p>AÇAILÂNDIA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>210030</p></td><td><p>MA</p></td><td><p>ALDEIAS ALTAS</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>210070</p></td><td><p>MA</p></td><td><p>ANAJATUBA</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>210210</p></td><td><p>MA</p></td><td><p>BREJO</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>210220</p></td><td><p>MA</p></td><td><p>BURITI</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>210500</p></td><td><p>MA</p></td><td><p>HUMBERTO DE CAMPOS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>210510</p></td><td><p>MA</p></td><td><p>ICATU</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>210632</p></td><td><p>MA</p></td><td><p>MARACAÇUMÉ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>210720</p></td><td><p>MA</p></td><td><p>NINA RODRIGUES</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>210770</p></td><td><p>MA</p></td><td><p>PARAIBANO</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>210780</p></td><td><p>MA</p></td><td><p>PARNARAMA</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>210830</p></td><td><p>MA</p></td><td><p>PENALVA</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>210960</p></td><td><p>MA</p></td><td><p>ROSÁRIO</p></td><td><p>7</p></td><td><p>7</p></td></tr><tr><td><p>211040</p></td><td><p>MA</p></td><td><p>SÃO BENEDITO DO RIO PRETO</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>211090</p></td><td><p>MA</p></td><td><p>SÃO FRANCISCO DO MARANHÃO</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>211153</p></td><td><p>MA</p></td><td><p>SÃO PEDRO DA ÁGUA BRANCA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>211223</p></td><td><p>MA</p></td><td><p>TRIZIDELA DO VALE</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>211230</p></td><td><p>MA</p></td><td><p>TUNTUM</p></td><td><p>9</p></td><td><p>9</p></td></tr><tr><td><p>211400</p></td><td><p>MA</p></td><td><p>ZÉ DOCA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310030</p></td><td><p>MG</p></td><td><p>ABRE CAMPO</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>310070</p></td><td><p>MG</p></td><td><p>ÁGUA COMPRIDA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310090</p></td><td><p>MG</p></td><td><p>ÁGUAS FORMOSAS</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>310375</p></td><td><p>MG</p></td><td><p>ARAPORÃ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310445</p></td><td><p>MG</p></td><td><p>ARICANDUVA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310630</p></td><td><p>MG</p></td><td><p>BELO ORIENTE</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>310665</p></td><td><p>MG</p></td><td><p>BERIZAL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310730</p></td><td><p>MG</p></td><td><p>BOCAIÚVA</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>310810</p></td><td><p>MG</p></td><td><p>BONFIM</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310880</p></td><td><p>MG</p></td><td><p>BRAÚNAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310890</p></td><td><p>MG</p></td><td><p>BRASÓPOLIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310930</p></td><td><p>MG</p></td><td><p>BURITIS</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>310940</p></td><td><p>MG</p></td><td><p>BURITIZEIRO</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>310990</p></td><td><p>MG</p></td><td><p>CAETANÓPOLIS</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>311010</p></td><td><p>MG</p></td><td><p>CAIANA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>311140</p></td><td><p>MG</p></td><td><p>CAMPO FLORIDO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>311200</p></td><td><p>MG</p></td><td><p>CANDEIAS</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>311230</p></td><td><p>MG</p></td><td><p>CAPELINHA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>311320</p></td><td><p>MG</p></td><td><p>CARANDAÍ</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>311400</p></td><td><p>MG</p></td><td><p>CARMO DA MATA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>311455</p></td><td><p>MG</p></td><td><p>CARNEIRINHO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>311740</p></td><td><p>MG</p></td><td><p>CONCEIÇÃO DE IPANEMA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>311750</p></td><td><p>MG</p></td><td><p>CONCEIÇÃO DO MATO DENTRO</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>311800</p></td><td><p>MG</p></td><td><p>CONGONHAS</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>311920</p></td><td><p>MG</p></td><td><p>COROACI</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>312087</p></td><td><p>MG</p></td><td><p>CURRAL DE DENTRO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>312190</p></td><td><p>MG</p></td><td><p>DIVINÉSIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312220</p></td><td><p>MG</p></td><td><p>DIVINOLÂNDIA DE MINAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312570</p></td><td><p>MG</p></td><td><p>FELIXLÂNDIA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>312707</p></td><td><p>MG</p></td><td><p>FRUTA DE LEITE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312733</p></td><td><p>MG</p></td><td><p>GAMELEIRAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312738</p></td><td><p>MG</p></td><td><p>GOIANÁ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312760</p></td><td><p>MG</p></td><td><p>GOUVEIA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>312800</p></td><td><p>MG</p></td><td><p>GUANHÃES</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312825</p></td><td><p>MG</p></td><td><p>GUARACIAMA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312890</p></td><td><p>MG</p></td><td><p>GUIMARÂNIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313120</p></td><td><p>MG</p></td><td><p>IPANEMA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>313330</p></td><td><p>MG</p></td><td><p>ITAOBIM</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>313460</p></td><td><p>MG</p></td><td><p>JABOTICATUBAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313470</p></td><td><p>MG</p></td><td><p>JACINTO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313545</p></td><td><p>MG</p></td><td><p>JENIPAPO DE MINAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313550</p></td><td><p>MG</p></td><td><p>JEQUERI</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>313560</p></td><td><p>MG</p></td><td><p>JEQUITAÍ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313600</p></td><td><p>MG</p></td><td><p>JOAÍMA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>313810</p></td><td><p>MG</p></td><td><p>LASSANCE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313862</p></td><td><p>MG</p></td><td><p>LIMEIRA DO OESTE</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GERENTE NOVO | CRED Gerente Atual |
+| --- | --- | --- | --- | --- |
+| 120038 | AC | PLÁCIDO DE CASTRO | 4 | 4 |
+| 270170 | AL | CAPELA | 4 | 4 |
+| 270895 | AL | SENADOR RUI PALMEIRA | 3 | 3 |
+| 130185 | AM | IRANDUBA | 1 | 1 |
+| 130190 | AM | ITACOATIARA | 6 | 6 |
+| 130320 | AM | NOVO AIRÃO | 4 | 4 |
+| 130390 | AM | SÃO PAULO DE OLIVENÇA | 1 | 2 |
+| 130420 | AM | TEFÉ | 6 | 15 |
+| 130440 | AM | URUCURITUBA | 5 | 5 |
+| 160023 | AP | FERREIRA GOMES | 2 | 2 |
+| 160053 | AP | PORTO GRANDE | 2 | 2 |
+| 290010 | BA | ABAÍRA | 2 | 2 |
+| 290130 | BA | ANDARAÍ | 3 | 3 |
+| 290150 | BA | ANGUERA | 3 | 3 |
+| 290200 | BA | ARACATU | 2 | 2 |
+| 290270 | BA | BARRA | 6 | 6 |
+| 290390 | BA | BOM JESUS DA LAPA | 17 | 17 |
+| 290530 | BA | CAFARNAUM | 4 | 4 |
+| 290770 | BA | CHORROCHÓ | 3 | 3 |
+| 290950 | BA | CRAVOLÂNDIA | 1 | 1 |
+| 291010 | BA | DOM BASÍLIO | 2 | 2 |
+| 291080 | BA | FEIRA DE SANTANA | 1 | 4 |
+| 291120 | BA | GANDU | 2 | 2 |
+| 291650 | BA | ITAPICURU | 2 | 2 |
+| 291760 | BA | JAGUAQUARA | 1 | 1 |
+| 291820 | BA | JIQUIRIÇÁ | 3 | 3 |
+| 291915 | BA | LAPÃO | 6 | 6 |
+| 292020 | BA | MALHADA | 2 | 2 |
+| 292450 | BA | PINDAÍ | 2 | 2 |
+| 292575 | BA | PRESIDENTE TANCREDO NEVES | 4 | 4 |
+| 292680 | BA | RIO DO ANTÔNIO | 2 | 2 |
+| 293040 | BA | SERRA PRETA | 4 | 4 |
+| 293070 | BA | SIMÕES FILHO | 1 | 1 |
+| 293290 | BA | VALENÇA | 1 | 1 |
+| 293310 | BA | VÁRZEA DO POÇO | 1 | 1 |
+| 293360 | BA | XIQUE-XIQUE | 5 | 5 |
+| 230040 | CE | AIUABA | 3 | 3 |
+| 230230 | CE | BELA CRUZ | 5 | 5 |
+| 230250 | CE | BREJO SANTO | 10 | 10 |
+| 230365 | CE | CATUNDA | 2 | 2 |
+| 230425 | CE | CRUZ | 5 | 6 |
+| 230440 | CE | FORTALEZA | 38 | 113 |
+| 230450 | CE | FRECHEIRINHA | 3 | 3 |
+| 230520 | CE | HIDROLÂNDIA | 3 | 3 |
+| 230580 | CE | IPU | 3 | 3 |
+| 230600 | CE | IRACEMA | 3 | 3 |
+| 230670 | CE | JAGUARETAMA | 4 | 4 |
+| 230765 | CE | MARACANAÚ | 6 | 6 |
+| 230850 | CE | MOMBAÇA | 4 | 4 |
+| 231080 | CE | PEREIRO | 3 | 3 |
+| 231100 | CE | PORANGA | 1 | 1 |
+| 231110 | CE | PORTEIRAS | 3 | 3 |
+| 231135 | CE | QUIXELÔ | 3 | 3 |
+| 231170 | CE | RERIUTABA | 4 | 4 |
+| 231220 | CE | SANTA QUITÉRIA | 11 | 11 |
+| 231290 | CE | SOBRAL | 35 | 37 |
+| 231395 | CE | VARJOTA | 4 | 4 |
+| 320120 | ES | CACHOEIRO DE ITAPEMIRIM | 14 | 14 |
+| 320320 | ES | LINHARES | 22 | 22 |
+| 320500 | ES | SERRA | 25 | 25 |
+| 520085 | GO | AMERICANO DO BRASIL | 1 | 1 |
+| 520090 | GO | AMORINÓPOLIS | 1 | 1 |
+| 520235 | GO | ARENÓPOLIS | 1 | 1 |
+| 520360 | GO | BRAZABRANTES | 1 | 1 |
+| 520870 | GO | GOIÂNIA | 41 | 41 |
+| 521170 | GO | JANDAIA | 1 | 1 |
+| 521540 | GO | OURO VERDE DE GOIÁS | 1 | 1 |
+| 521900 | GO | SANCLERLÂNDIA | 1 | 1 |
+| 522170 | GO | URUANA | 1 | 1 |
+| 210005 | MA | AÇAILÂNDIA | 3 | 3 |
+| 210030 | MA | ALDEIAS ALTAS | 3 | 3 |
+| 210070 | MA | ANAJATUBA | 6 | 6 |
+| 210210 | MA | BREJO | 5 | 5 |
+| 210220 | MA | BURITI | 5 | 5 |
+| 210500 | MA | HUMBERTO DE CAMPOS | 1 | 1 |
+| 210510 | MA | ICATU | 1 | 1 |
+| 210632 | MA | MARACAÇUMÉ | 1 | 1 |
+| 210720 | MA | NINA RODRIGUES | 3 | 3 |
+| 210770 | MA | PARAIBANO | 4 | 4 |
+| 210780 | MA | PARNARAMA | 5 | 5 |
+| 210830 | MA | PENALVA | 6 | 6 |
+| 210960 | MA | ROSÁRIO | 7 | 7 |
+| 211040 | MA | SÃO BENEDITO DO RIO PRETO | 4 | 4 |
+| 211090 | MA | SÃO FRANCISCO DO MARANHÃO | 3 | 3 |
+| 211153 | MA | SÃO PEDRO DA ÁGUA BRANCA | 1 | 1 |
+| 211223 | MA | TRIZIDELA DO VALE | 5 | 5 |
+| 211230 | MA | TUNTUM | 9 | 9 |
+| 211400 | MA | ZÉ DOCA | 1 | 1 |
+| 310030 | MG | ABRE CAMPO | 3 | 3 |
+| 310070 | MG | ÁGUA COMPRIDA | 1 | 1 |
+| 310090 | MG | ÁGUAS FORMOSAS | 4 | 4 |
+| 310375 | MG | ARAPORÃ | 1 | 1 |
+| 310445 | MG | ARICANDUVA | 1 | 1 |
+| 310630 | MG | BELO ORIENTE | 1 | 4 |
+| 310665 | MG | BERIZAL | 1 | 1 |
+| 310730 | MG | BOCAIÚVA | 11 | 12 |
+| 310810 | MG | BONFIM | 1 | 1 |
+| 310880 | MG | BRAÚNAS | 1 | 1 |
+| 310890 | MG | BRASÓPOLIS | 1 | 1 |
+| 310930 | MG | BURITIS | 4 | 4 |
+| 310940 | MG | BURITIZEIRO | 5 | 5 |
+| 310990 | MG | CAETANÓPOLIS | 2 | 2 |
+| 311010 | MG | CAIANA | 1 | 1 |
+| 311140 | MG | CAMPO FLORIDO | 2 | 2 |
+| 311200 | MG | CANDEIAS | 3 | 3 |
+| 311230 | MG | CAPELINHA | 4 | 4 |
+| 311320 | MG | CARANDAÍ | 1 | 2 |
+| 311400 | MG | CARMO DA MATA | 2 | 2 |
+| 311455 | MG | CARNEIRINHO | 1 | 1 |
+| 311740 | MG | CONCEIÇÃO DE IPANEMA | 1 | 1 |
+| 311750 | MG | CONCEIÇÃO DO MATO DENTRO | 4 | 4 |
+| 311800 | MG | CONGONHAS | 5 | 5 |
+| 311920 | MG | COROACI | 2 | 2 |
+| 312087 | MG | CURRAL DE DENTRO | 2 | 2 |
+| 312190 | MG | DIVINÉSIA | 1 | 1 |
+| 312220 | MG | DIVINOLÂNDIA DE MINAS | 1 | 1 |
+| 312570 | MG | FELIXLÂNDIA | 2 | 2 |
+| 312707 | MG | FRUTA DE LEITE | 1 | 1 |
+| 312733 | MG | GAMELEIRAS | 1 | 1 |
+| 312738 | MG | GOIANÁ | 1 | 1 |
+| 312760 | MG | GOUVEIA | 2 | 2 |
+| 312800 | MG | GUANHÃES | 1 | 1 |
+| 312825 | MG | GUARACIAMA | 1 | 1 |
+| 312890 | MG | GUIMARÂNIA | 1 | 1 |
+| 313120 | MG | IPANEMA | 2 | 2 |
+| 313330 | MG | ITAOBIM | 3 | 3 |
+| 313460 | MG | JABOTICATUBAS | 1 | 1 |
+| 313470 | MG | JACINTO | 1 | 1 |
+| 313545 | MG | JENIPAPO DE MINAS | 1 | 1 |
+| 313550 | MG | JEQUERI | 2 | 2 |
+| 313560 | MG | JEQUITAÍ | 1 | 1 |
+| 313600 | MG | JOAÍMA | 3 | 3 |
+| 313810 | MG | LASSANCE | 1 | 1 |
+| 313862 | MG | LIMEIRA DO OESTE | 1 | 1 |
 
-<table><tr></tr><tr><td><p>313890</p></td><td><p>MG</p></td><td><p>MACHACALIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313920</p></td><td><p>MG</p></td><td><p>MALACACHETA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>314100</p></td><td><p>MG</p></td><td><p>MATO VERDE</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>314400</p></td><td><p>MG</p></td><td><p>MUTUM</p></td><td><p>7</p></td><td><p>7</p></td></tr><tr><td><p>314470</p></td><td><p>MG</p></td><td><p>NOVA ERA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>314480</p></td><td><p>MG</p></td><td><p>NOVA LIMA</p></td><td><p>10</p></td><td><p>10</p></td></tr><tr><td><p>314500</p></td><td><p>MG</p></td><td><p>NOVA PONTE</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>314675</p></td><td><p>MG</p></td><td><p>PALMÓPOLIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>314770</p></td><td><p>MG</p></td><td><p>PASSA TEMPO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>314800</p></td><td><p>MG</p></td><td><p>PATOS DE MINAS</p></td><td><p>37</p></td><td><p>37</p></td></tr><tr><td><p>314875</p></td><td><p>MG</p></td><td><p>PEDRA BONITA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>314970</p></td><td><p>MG</p></td><td><p>PERDIGÃO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>315000</p></td><td><p>MG</p></td><td><p>PESCADOR</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315120</p></td><td><p>MG</p></td><td><p>PIRAPORA</p></td><td><p>9</p></td><td><p>9</p></td></tr><tr><td><p>315180</p></td><td><p>MG</p></td><td><p>POÇOS DE CALDAS</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>315190</p></td><td><p>MG</p></td><td><p>POCRANE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315200</p></td><td><p>MG</p></td><td><p>POMPÉU</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>315213</p></td><td><p>MG</p></td><td><p>PONTO CHIQUE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315240</p></td><td><p>MG</p></td><td><p>POTÉ</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>315250</p></td><td><p>MG</p></td><td><p>POUSO ALEGRE</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>315360</p></td><td><p>MG</p></td><td><p>PRUDENTE DE MORAIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315560</p></td><td><p>MG</p></td><td><p>RIO PARDO DE MINAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315737</p></td><td><p>MG</p></td><td><p>SANTA CRUZ DE SALINAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315760</p></td><td><p>MG</p></td><td><p>SANTA FÉ DE MINAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315780</p></td><td><p>MG</p></td><td><p>SANTA LUZIA</p></td><td><p>7</p></td><td><p>7</p></td></tr><tr><td><p>315810</p></td><td><p>MG</p></td><td><p>SANTA MARIA DO SALTO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315820</p></td><td><p>MG</p></td><td><p>SANTA MARIA DO SUAÇUÍ</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>315950</p></td><td><p>MG</p></td><td><p>SANTA RITA DO ITUETO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316045</p></td><td><p>MG</p></td><td><p>SANTO ANTÔNIO DO RETIRO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>316140</p></td><td><p>MG</p></td><td><p>SÃO FRANCISCO DO GLÓRIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316170</p></td><td><p>MG</p></td><td><p>SÃO GONÇALO DO ABAETÉ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316210</p></td><td><p>MG</p></td><td><p>SÃO GOTARDO</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>316225</p></td><td><p>MG</p></td><td><p>SÃO JOÃO DA LAGOA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316257</p></td><td><p>MG</p></td><td><p>SÃO JOÃO DO MANTENINHA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316420</p></td><td><p>MG</p></td><td><p>SÃO ROMÃO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>316450</p></td><td><p>MG</p></td><td><p>SÃO SEBASTIÃO DO MARANHÃO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316670</p></td><td><p>MG</p></td><td><p>SERRA DOS AIMORÉS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>316680</p></td><td><p>MG</p></td><td><p>SERRA DO SALITRE</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>316800</p></td><td><p>MG</p></td><td><p>TAIOBEIRAS</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>316850</p></td><td><p>MG</p></td><td><p>TEIXEIRAS</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>316860</p></td><td><p>MG</p></td><td><p>TEÓFILO OTONI</p></td><td><p>20</p></td><td><p>20</p></td></tr><tr><td><p>316970</p></td><td><p>MG</p></td><td><p>TURMALINA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>317052</p></td><td><p>MG</p></td><td><p>URUCUIA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>317070</p></td><td><p>MG</p></td><td><p>VARGINHA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>317080</p></td><td><p>MG</p></td><td><p>VÁRZEA DA PALMA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>317190</p></td><td><p>MG</p></td><td><p>VIRGOLÂNDIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>500315</p></td><td><p>MS</p></td><td><p>CORONEL SAPUCAIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>500330</p></td><td><p>MS</p></td><td><p>COXIM</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>500370</p></td><td><p>MS</p></td><td><p>DOURADOS</p></td><td><p>26</p></td><td><p>26</p></td></tr><tr><td><p>500430</p></td><td><p>MS</p></td><td><p>IGUATEMI</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>500830</p></td><td><p>MS</p></td><td><p>TRÊS LAGOAS</p></td><td><p>16</p></td><td><p>16</p></td></tr><tr><td><p>510340</p></td><td><p>MT</p></td><td><p>CUIABÁ</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>510510</p></td><td><p>MT</p></td><td><p>JUARA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>510523</p></td><td><p>MT</p></td><td><p>LAMBARI D'OESTE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>510757</p></td><td><p>MT</p></td><td><p>RONDOLÂNDIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>510840</p></td><td><p>MT</p></td><td><p>VÁRZEA GRANDE</p></td><td><p>7</p></td><td><p>7</p></td></tr><tr><td><p>150130</p></td><td><p>PA</p></td><td><p>BARCARENA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>150442</p></td><td><p>PA</p></td><td><p>MARITUBA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>250010</p></td><td><p>PB</p></td><td><p>ÁGUA BRANCA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>250050</p></td><td><p>PB</p></td><td><p>ALAGOINHA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>250110</p></td><td><p>PB</p></td><td><p>AREIA</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>250205</p></td><td><p>PB</p></td><td><p>BERNARDINO BATISTA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>250310</p></td><td><p>PB</p></td><td><p>CABACEIRAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>250355</p></td><td><p>PB</p></td><td><p>CACIMBAS</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>250410</p></td><td><p>PB</p></td><td><p>CARRAPATEIRA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>250500</p></td><td><p>PB</p></td><td><p>CUBATI</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>250600</p></td><td><p>PB</p></td><td><p>ESPERANÇA</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>250610</p></td><td><p>PB</p></td><td><p>FAGUNDES</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>250680</p></td><td><p>PB</p></td><td><p>INGÁ</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>250700</p></td><td><p>PB</p></td><td><p>ITAPORANGA</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>250820</p></td><td><p>PB</p></td><td><p>LAGOA DE DENTRO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>250860</p></td><td><p>PB</p></td><td><p>LUCENA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>250900</p></td><td><p>PB</p></td><td><p>MANAÍRA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>250930</p></td><td><p>PB</p></td><td><p>MATARACA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>251130</p></td><td><p>PB</p></td><td><p>PIANCÓ</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>251200</p></td><td><p>PB</p></td><td><p>POCINHOS</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>251230</p></td><td><p>PB</p></td><td><p>PRINCESA ISABEL</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>251275</p></td><td><p>PB</p></td><td><p>RIACHÃO DO BACAMARTE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>251330</p></td><td><p>PB</p></td><td><p>SANTA HELENA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>251450</p></td><td><p>PB</p></td><td><p>SÃO JOSÉ DE PIRANHAS</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>251660</p></td><td><p>PB</p></td><td><p>TAVARES</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>251680</p></td><td><p>PB</p></td><td><p>TRIUNFO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>260020</p></td><td><p>PE</p></td><td><p>AFRÂNIO</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>260070</p></td><td><p>PE</p></td><td><p>ALIANÇA</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>260150</p></td><td><p>PE</p></td><td><p>BELÉM DE MARIA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>260160</p></td><td><p>PE</p></td><td><p>BELÉM DE SÃO FRANCISCO</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>260460</p></td><td><p>PE</p></td><td><p>CONDADO</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>260740</p></td><td><p>PE</p></td><td><p>ITACURUBA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>260765</p></td><td><p>PE</p></td><td><p>ITAMBÉ</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>260780</p></td><td><p>PE</p></td><td><p>ITAQUITINGA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>260845</p></td><td><p>PE</p></td><td><p>LAGOA DO CARRO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>260915</p></td><td><p>PE</p></td><td><p>MANARI</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>261090</p></td><td><p>PE</p></td><td><p>PESQUEIRA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>261160</p></td><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>22</p></td><td><p>22</p></td></tr><tr><td><p>261430</p></td><td><p>PE</p></td><td><p>MOREILÂNDIA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>220220</p></td><td><p>PI</p></td><td><p>CAMPO MAIOR</p></td><td><p>1</p></td><td><p>11</p></td></tr><tr><td><p>220790</p></td><td><p>PI</p></td><td><p>PEDRO II</p></td><td><p>2</p></td><td><p>9</p></td></tr><tr><td><p>220840</p></td><td><p>PI</p></td><td><p>PIRIPIRI</p></td><td><p>3</p></td><td><p>15</p></td></tr><tr><td><p>221060</p></td><td><p>PI</p></td><td><p>SÃO RAIMUNDO NONATO</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>221100</p></td><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>1</p></td><td><p>128</p></td></tr><tr><td><p>410305</p></td><td><p>PR</p></td><td><p>BOA VISTA DA APARECIDA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>410480</p></td><td><p>PR</p></td><td><p>CASCAVEL</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>410630</p></td><td><p>PR</p></td><td><p>CORBÉLIA</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>410845</p></td><td><p>PR</p></td><td><p>FOZ DO JORDÃO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>410855</p></td><td><p>PR</p></td><td><p>GODOY MOREIRA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411040</p></td><td><p>PR</p></td><td><p>INDIANÓPOLIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411070</p></td><td><p>PR</p></td><td><p>IRATI</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411110</p></td><td><p>PR</p></td><td><p>ITAMBÉ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411295</p></td><td><p>PR</p></td><td><p>JURANDA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411345</p></td><td><p>PR</p></td><td><p>LINDOESTE</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411440</p></td><td><p>PR</p></td><td><p>MANGUEIRINHA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411573</p></td><td><p>PR</p></td><td><p>MATO RICO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411720</p></td><td><p>PR</p></td><td><p>NOVA OLÍMPIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>411950</p></td><td><p>PR</p></td><td><p>PIRAQUARA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>412030</p></td><td><p>PR</p></td><td><p>PORTO VITÓRIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>412070</p></td><td><p>PR</p></td><td><p>QUATIGUÁ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>412150</p></td><td><p>PR</p></td><td><p>REBOUÇAS</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>412217</p></td><td><p>PR</p></td><td><p>RIO BRANCO DO IVAÍ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>412700</p></td><td><p>PR</p></td><td><p>TEIXEIRA SOARES</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>412770</p></td><td><p>PR</p></td><td><p>TOLEDO</p></td><td><p>9</p></td><td><p>10</p></td></tr><tr><td><p>412800</p></td><td><p>PR</p></td><td><p>UBIRATÃ</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>241230</p></td><td><p>RN</p></td><td><p>SÃO JOSÉ DO CAMPESTRE</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>241330</p></td><td><p>RN</p></td><td><p>SERRA DE SÃO BENTO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430165</p></td><td><p>RS</p></td><td><p>BARÃO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430330</p></td><td><p>RS</p></td><td><p>CAIBATÉ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430460</p></td><td><p>RS</p></td><td><p>CANOAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430462</p></td><td><p>RS</p></td><td><p>CAPÃO BONITO DO SUL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430512</p></td><td><p>RS</p></td><td><p>CERRITO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430605</p></td><td><p>RS</p></td><td><p>CRISTAL</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>430676</p></td><td><p>RS</p></td><td><p>ELDORADO DO SUL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430800</p></td><td><p>RS</p></td><td><p>FAXINAL DO SOTURNO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>430940</p></td><td><p>RS</p></td><td><p>GUAPORÉ</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>431033</p></td><td><p>RS</p></td><td><p>IMBÉ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431130</p></td><td><p>RS</p></td><td><p>LAGOA VERMELHA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431240</p></td><td><p>RS</p></td><td><p>MONTENEGRO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431445</p></td><td><p>RS</p></td><td><p>PINHAL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431531</p></td><td><p>RS</p></td><td><p>QUATRO IRMÃOS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431575</p></td><td><p>RS</p></td><td><p>RIOZINHO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431590</p></td><td><p>RS</p></td><td><p>RODEIO BONITO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431695</p></td><td><p>RS</p></td><td><p>SANTA MARIA DO HERVAL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>431725</p></td><td><p>RS</p></td><td><p>SANTA TEREZA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>420020</p></td><td><p>SC</p></td><td><p>AGROLÂNDIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>420055</p></td><td><p>SC</p></td><td><p>ÁGUAS FRIAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>420290</p></td><td><p>SC</p></td><td><p>BRUSQUE</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>420660</p></td><td><p>SC</p></td><td><p>GUARUJÁ DO SUL</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>420750</p></td><td><p>SC</p></td><td><p>INDAIAL</p></td><td><p>15</p></td><td><p>15</p></td></tr><tr><td><p>420820</p></td><td><p>SC</p></td><td><p>ITAJAÍ</p></td><td><p>7</p></td><td><p>14</p></td></tr><tr><td><p>421010</p></td><td><p>SC</p></td><td><p>MAFRA</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>421110</p></td><td><p>SC</p></td><td><p>MONTE CASTELO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>421150</p></td><td><p>SC</p></td><td><p>NOVA TRENTO</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>421223</p></td><td><p>SC</p></td><td><p>PARAÍSO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>421250</p></td><td><p>SC</p></td><td><p>PENHA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>421400</p></td><td><p>SC</p></td><td><p>PRESIDENTE GETÚLIO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>421950</p></td><td><p>SC</p></td><td><p>XANXERÊ</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td><p>421970</p></td><td><p>SC</p></td><td><p>XAXIM</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>280530</p></td><td><p>SE</p></td><td><p>PIRAMBU</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>280710</p></td><td><p>SE</p></td><td><p>SIMÃO DIAS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>280720</p></td><td><p>SE</p></td><td><p>SIRIRI</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>350750</p></td><td><p>SP</p></td><td><p>BOTUCATU</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>351070</p></td><td><p>SP</p></td><td><p>CARDOSO</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>351560</p></td><td><p>SP</p></td><td><p>FERNANDO PRESTES</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>351565</p></td><td><p>SP</p></td><td><p>FERNÃO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352150</p></td><td><p>SP</p></td><td><p>IRAPUÃ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352270</p></td><td><p>SP</p></td><td><p>ITÁPOLIS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352380</p></td><td><p>SP</p></td><td><p>ITOBI</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352450</p></td><td><p>SP</p></td><td><p>JACI</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352590</p></td><td><p>SP</p></td><td><p>JUNDIAÍ</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>352820</p></td><td><p>SP</p></td><td><p>MACEDÔNIA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352870</p></td><td><p>SP</p></td><td><p>MARABÁ PAULISTA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352885</p></td><td><p>SP</p></td><td><p>MARAPOAMA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>352980</p></td><td><p>SP</p></td><td><p>MINEIROS DO TIETÊ</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>353900</p></td><td><p>SP</p></td><td><p>PIRANGI</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>353960</p></td><td><p>SP</p></td><td><p>PLANALTO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>354000</p></td><td><p>SP</p></td><td><p>POMPÉIA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>354060</p></td><td><p>SP</p></td><td><p>PORTO FELIZ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>354140</p></td><td><p>SP</p></td><td><p>PRESIDENTE PRUDENTE</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>354150</p></td><td><p>SP</p></td><td><p>PRESIDENTE VENCESLAU</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>354840</p></td><td><p>SP</p></td><td><p>SANTÓPOLIS DO AGUAPEÍ</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>355560</p></td><td><p>SP</p></td><td><p>UCHOA</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>170220</p></td><td><p>TO</p></td><td><p>ARAGUATINS</p></td><td><p>8</p></td><td><p>8</p></td></tr><tr><td><p>170255</p></td><td><p>TO</p></td><td><p>AUGUSTINÓPOLIS</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>171665</p></td><td><p>TO</p></td><td><p>PEQUIZEIRO</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>171790</p></td><td><p>TO</p></td><td><p>PONTE ALTA DO TOCANTINS</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>172085</p></td><td><p>TO</p></td><td><p>SUCUPIRA</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1084</p></td><td><p>1360</p></td></tr></table>
+| 313890 | MG | MACHACALIS | 1 | 1 |
+| --- | --- | --- | --- | --- |
+| 313920 | MG | MALACACHETA | 3 | 3 |
+| 314100 | MG | MATO VERDE | 3 | 3 |
+| 314400 | MG | MUTUM | 7 | 7 |
+| 314470 | MG | NOVA ERA | 4 | 4 |
+| 314480 | MG | NOVA LIMA | 10 | 10 |
+| 314500 | MG | NOVA PONTE | 3 | 3 |
+| 314675 | MG | PALMÓPOLIS | 1 | 1 |
+| 314770 | MG | PASSA TEMPO | 2 | 2 |
+| 314800 | MG | PATOS DE MINAS | 37 | 37 |
+| 314875 | MG | PEDRA BONITA | 1 | 1 |
+| 314970 | MG | PERDIGÃO | 2 | 2 |
+| 315000 | MG | PESCADOR | 1 | 1 |
+| 315120 | MG | PIRAPORA | 9 | 9 |
+| 315180 | MG | POÇOS DE CALDAS | 2 | 4 |
+| 315190 | MG | POCRANE | 1 | 1 |
+| 315200 | MG | POMPÉU | 2 | 2 |
+| 315213 | MG | PONTO CHIQUE | 1 | 1 |
+| 315240 | MG | POTÉ | 3 | 3 |
+| 315250 | MG | POUSO ALEGRE | 3 | 3 |
+| 315360 | MG | PRUDENTE DE MORAIS | 1 | 1 |
+| 315560 | MG | RIO PARDO DE MINAS | 1 | 1 |
+| 315737 | MG | SANTA CRUZ DE SALINAS | 1 | 1 |
+| 315760 | MG | SANTA FÉ DE MINAS | 1 | 1 |
+| 315780 | MG | SANTA LUZIA | 7 | 7 |
+| 315810 | MG | SANTA MARIA DO SALTO | 1 | 1 |
+| 315820 | MG | SANTA MARIA DO SUAÇUÍ | 3 | 3 |
+| 315950 | MG | SANTA RITA DO ITUETO | 1 | 1 |
+| 316045 | MG | SANTO ANTÔNIO DO RETIRO | 2 | 2 |
+| 316140 | MG | SÃO FRANCISCO DO GLÓRIA | 1 | 1 |
+| 316170 | MG | SÃO GONÇALO DO ABAETÉ | 1 | 1 |
+| 316210 | MG | SÃO GOTARDO | 5 | 5 |
+| 316225 | MG | SÃO JOÃO DA LAGOA | 1 | 1 |
+| 316257 | MG | SÃO JOÃO DO MANTENINHA | 1 | 1 |
+| 316420 | MG | SÃO ROMÃO | 2 | 2 |
+| 316450 | MG | SÃO SEBASTIÃO DO MARANHÃO | 1 | 1 |
+| 316670 | MG | SERRA DOS AIMORÉS | 1 | 1 |
+| 316680 | MG | SERRA DO SALITRE | 3 | 3 |
+| 316800 | MG | TAIOBEIRAS | 3 | 3 |
+| 316850 | MG | TEIXEIRAS | 2 | 2 |
+| 316860 | MG | TEÓFILO OTONI | 20 | 20 |
+| 316970 | MG | TURMALINA | 1 | 1 |
+| 317052 | MG | URUCUIA | 2 | 2 |
+| 317070 | MG | VARGINHA | 4 | 4 |
+| 317080 | MG | VÁRZEA DA PALMA | 3 | 3 |
+| 317190 | MG | VIRGOLÂNDIA | 1 | 1 |
+| 500270 | MS | CAMPO GRANDE | 1 | 1 |
+| 500315 | MS | CORONEL SAPUCAIA | 1 | 1 |
+| 500330 | MS | COXIM | 4 | 4 |
+| 500370 | MS | DOURADOS | 26 | 26 |
+| 500430 | MS | IGUATEMI | 2 | 2 |
+| 500830 | MS | TRÊS LAGOAS | 16 | 16 |
+| 510340 | MT | CUIABÁ | 6 | 6 |
+| 510510 | MT | JUARA | 1 | 1 |
+| 510523 | MT | LAMBARI D'OESTE | 1 | 1 |
+| 510757 | MT | RONDOLÂNDIA | 1 | 1 |
+| 510840 | MT | VÁRZEA GRANDE | 7 | 7 |
+| 150130 | PA | BARCARENA | 2 | 2 |
+| 150442 | PA | MARITUBA | 3 | 3 |
+| 250010 | PB | ÁGUA BRANCA | 2 | 2 |
+| 250050 | PB | ALAGOINHA | 2 | 2 |
+| 250110 | PB | AREIA | 5 | 5 |
+| 250205 | PB | BERNARDINO BATISTA | 1 | 1 |
+| 250310 | PB | CABACEIRAS | 1 | 1 |
+| 250355 | PB | CACIMBAS | 2 | 2 |
+| 250410 | PB | CARRAPATEIRA | 1 | 1 |
+| 250500 | PB | CUBATI | 2 | 2 |
+| 250600 | PB | ESPERANÇA | 6 | 6 |
+| 250610 | PB | FAGUNDES | 1 | 3 |
+| 250680 | PB | INGÁ | 4 | 4 |
+| 250700 | PB | ITAPORANGA | 5 | 5 |
+| 250820 | PB | LAGOA DE DENTRO | 1 | 1 |
+| 250860 | PB | LUCENA | 3 | 3 |
+| 250900 | PB | MANAÍRA | 3 | 3 |
+| 250930 | PB | MATARACA | 2 | 2 |
+| 251130 | PB | PIANCÓ | 4 | 4 |
+| 251200 | PB | POCINHOS | 4 | 4 |
+| 251230 | PB | PRINCESA ISABEL | 6 | 6 |
+| 251275 | PB | RIACHÃO DO BACAMARTE | 1 | 1 |
+| 251330 | PB | SANTA HELENA | 1 | 1 |
+| 251450 | PB | SÃO JOSÉ DE PIRANHAS | 5 | 5 |
+| 251660 | PB | TAVARES | 3 | 3 |
+| 251680 | PB | TRIUNFO | 2 | 2 |
+| 260020 | PE | AFRÂNIO | 3 | 3 |
+| 260070 | PE | ALIANÇA | 6 | 6 |
+| 260150 | PE | BELÉM DE MARIA | 2 | 2 |
+| 260160 | PE | BELÉM DE SÃO FRANCISCO | 5 | 5 |
+| 260460 | PE | CONDADO | 4 | 4 |
+| 260740 | PE | ITACURUBA | 1 | 1 |
+| 260765 | PE | ITAMBÉ | 6 | 6 |
+| 260780 | PE | ITAQUITINGA | 3 | 3 |
+| 260845 | PE | LAGOA DO CARRO | 2 | 2 |
+| 260915 | PE | MANARI | 3 | 3 |
+| 261090 | PE | PESQUEIRA | 2 | 2 |
+| 261160 | PE | RECIFE | 22 | 22 |
+| 261430 | PE | MOREILÂNDIA | 3 | 3 |
+| 220220 | PI | CAMPO MAIOR | 1 | 11 |
+| 220790 | PI | PEDRO II | 2 | 9 |
+| 220840 | PI | PIRIPIRI | 3 | 15 |
+| 221060 | PI | SÃO RAIMUNDO NONATO | 2 | 8 |
+| 221100 | PI | TERESINA | 1 | 128 |
+| 410305 | PR | BOA VISTA DA APARECIDA | 1 | 1 |
+| 410480 | PR | CASCAVEL | 3 | 6 |
+| 410630 | PR | CORBÉLIA | 4 | 4 |
+| 410845 | PR | FOZ DO JORDÃO | 1 | 1 |
+| 410855 | PR | GODOY MOREIRA | 1 | 1 |
+| 411040 | PR | INDIANÓPOLIS | 1 | 1 |
+| 411070 | PR | IRATI | 1 | 1 |
+| 411110 | PR | ITAMBÉ | 1 | 1 |
+| 411295 | PR | JURANDA | 1 | 1 |
+| 411345 | PR | LINDOESTE | 1 | 1 |
+| 411440 | PR | MANGUEIRINHA | 1 | 1 |
+| 411573 | PR | MATO RICO | 1 | 1 |
+| 411720 | PR | NOVA OLÍMPIA | 1 | 1 |
+| 411950 | PR | PIRAQUARA | 2 | 2 |
+| 412030 | PR | PORTO VITÓRIA | 1 | 1 |
+| 412070 | PR | QUATIGUÁ | 1 | 1 |
+| 412150 | PR | REBOUÇAS | 2 | 2 |
+| 412217 | PR | RIO BRANCO DO IVAÍ | 1 | 1 |
+| 412700 | PR | TEIXEIRA SOARES | 1 | 1 |
+| 412770 | PR | TOLEDO | 9 | 10 |
+| 412800 | PR | UBIRATÃ | 4 | 4 |
+| 241230 | RN | SÃO JOSÉ DO CAMPESTRE | 3 | 3 |
+| 241330 | RN | SERRA DE SÃO BENTO | 1 | 1 |
+| 430165 | RS | BARÃO | 1 | 1 |
+| 430330 | RS | CAIBATÉ | 1 | 1 |
+| 430460 | RS | CANOAS | 1 | 1 |
+| 430462 | RS | CAPÃO BONITO DO SUL | 1 | 1 |
+| 430512 | RS | CERRITO | 1 | 1 |
+| 430605 | RS | CRISTAL | 2 | 2 |
+| 430676 | RS | ELDORADO DO SUL | 1 | 1 |
+| 430800 | RS | FAXINAL DO SOTURNO | 1 | 1 |
+| 430940 | RS | GUAPORÉ | 2 | 2 |
+| 431033 | RS | IMBÉ | 1 | 1 |
+| 431130 | RS | LAGOA VERMELHA | 1 | 1 |
+| 431240 | RS | MONTENEGRO | 1 | 1 |
+| 431445 | RS | PINHAL | 1 | 1 |
+| 431531 | RS | QUATRO IRMÃOS | 1 | 1 |
+| 431575 | RS | RIOZINHO | 1 | 1 |
+| 431590 | RS | RODEIO BONITO | 1 | 1 |
+| 431695 | RS | SANTA MARIA DO HERVAL | 1 | 1 |
+| 431725 | RS | SANTA TEREZA | 1 | 1 |
+| 420020 | SC | AGROLÂNDIA | 1 | 1 |
+| 420055 | SC | ÁGUAS FRIAS | 1 | 1 |
+| 420290 | SC | BRUSQUE | 3 | 6 |
+| 420660 | SC | GUARUJÁ DO SUL | 1 | 1 |
+| 420750 | SC | INDAIAL | 15 | 15 |
+| 420820 | SC | ITAJAÍ | 7 | 14 |
+| 421010 | SC | MAFRA | 3 | 3 |
+| 421110 | SC | MONTE CASTELO | 1 | 1 |
+| 421150 | SC | NOVA TRENTO | 3 | 3 |
+| 421223 | SC | PARAÍSO | 1 | 1 |
+| 421250 | SC | PENHA | 1 | 1 |
+| 421400 | SC | PRESIDENTE GETÚLIO | 1 | 1 |
+| 421950 | SC | XANXERÊ | 6 | 6 |
+| 421970 | SC | XAXIM | 4 | 4 |
+| 280530 | SE | PIRAMBU | 1 | 1 |
+| 280710 | SE | SIMÃO DIAS | 1 | 1 |
+| 280720 | SE | SIRIRI | 2 | 2 |
+| 350750 | SP | BOTUCATU | 1 | 1 |
+| 351070 | SP | CARDOSO | 2 | 2 |
+| 351560 | SP | FERNANDO PRESTES | 1 | 1 |
+| 351565 | SP | FERNÃO | 1 | 1 |
+| 352150 | SP | IRAPUÃ | 1 | 1 |
+| 352270 | SP | ITÁPOLIS | 1 | 1 |
+| 352380 | SP | ITOBI | 1 | 1 |
+| 352450 | SP | JACI | 1 | 1 |
+| 352590 | SP | JUNDIAÍ | 4 | 4 |
+| 352820 | SP | MACEDÔNIA | 1 | 1 |
+| 352870 | SP | MARABÁ PAULISTA | 1 | 1 |
+| 352885 | SP | MARAPOAMA | 1 | 1 |
+| 352980 | SP | MINEIROS DO TIETÊ | 2 | 2 |
+| 353900 | SP | PIRANGI | 2 | 2 |
+| 353960 | SP | PLANALTO | 1 | 1 |
+| 354000 | SP | POMPÉIA | 2 | 2 |
+| 354060 | SP | PORTO FELIZ | 1 | 1 |
+| 354140 | SP | PRESIDENTE PRUDENTE | 4 | 4 |
+| 354150 | SP | PRESIDENTE VENCESLAU | 2 | 2 |
+| 354840 | SP | SANTÓPOLIS DO AGUAPEÍ | 1 | 1 |
+| 355560 | SP | UCHOA | 2 | 2 |
+| 170220 | TO | ARAGUATINS | 8 | 8 |
+| 170255 | TO | AUGUSTINÓPOLIS | 3 | 3 |
+| 171665 | TO | PEQUIZEIRO | 1 | 1 |
+| 171790 | TO | PONTE ALTA DO TOCANTINS | 1 | 1 |
+| 172085 | TO | SUCUPIRA | 1 | 1 |
+| TOTAL | 1084 | 1360 |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46272/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46272/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46272"
-sha256_texto: "37a99efe3faaac7d102f69c8c7daf9f5843a5048dcc36157ed11612f86b6cbee"
+sha256_texto: "55244614124ecce1c009e4ff059b26c5b5b5220772dd00580865df7142b00140"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 205, de 23 de setembro de 2013
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE CAXIAS DO SUL (RS), no uso da atribui
 
 Artigo único. Fica autorizado o fornecimento de 1.620 selos de controle Uísque Amarelo e 960 selos de controle de Uísque Amarelo Miniatura ao estabelecimento importador Möet Hennessy do Brasil – Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Graduação    Alcoólica</p>    </td>    <td>    <p>Unidades    Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Uísque -    Glenmorangie  Quinta Rubean </p>    </td>    <td>    <p>Glenmorangie</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>46%</p>    </td>    <td>    <p>660</p>    </td>   </tr>   <tr>    <td>    <p>Uísque -    Glenmorangie The Original 10 YO</p>    </td>    <td>    <p>Glenmorangie</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>43%</p>    </td>    <td>    <p>960</p>    </td>   </tr>   <tr>    <td>    <p>Uísque -    Glenmorangie Néctar D’Or Malt Scotch Whisky</p>    </td>    <td>    <p>Glenmorangie</p>    </td>    <td>    <p>50 ml</p>    </td>    <td>    <p>46%</p>    </td>    <td>    <p>960</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Uísque - Glenmorangie Quinta Rubean | Glenmorangie | 750 ml | 46% | 660 |
+| Uísque - Glenmorangie The Original 10 YO | Glenmorangie | 750 ml | 43% | 960 |
+| Uísque - Glenmorangie Néctar D’Or Malt Scotch Whisky | Glenmorangie | 50 ml | 46% | 960 |
 
 LUIZ WESCHENFELDER

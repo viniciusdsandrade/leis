@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Paudalho/PE na Prop
 
 **Art. 1º** Fica qualificada Unidade de Pronto Atendimento (UPA 24 h Laura Bandeira de Melo, nova, Opção IV) no Município de Paudalho - PE, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>261060</p></td><td><p>PE</p></td><td><p>PAUDALHO</p></td><td><p>9551476</p></td><td><p>MUNICIPAL</p></td><td><p>91658</p></td><td><p>IV</p></td><td><p>82.58 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO IV</p></td><td><p>1.176.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 261060 | PE | PAUDALHO | 9551476 | MUNICIPAL | 91658 | IV | 82.58 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO IV | 1.176.000,00 |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGURG/DAHU/SAES/MS, conforme descrito no Capítulo V da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

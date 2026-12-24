@@ -21,7 +21,12 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** ALTERAR, na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Manaus Zona Leste, a nomenclatura da Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Acompanhamento e Planejamento</p></td>      <td rowspan="1" colspan="1"><p>SEM FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Acompanhamento e Planejamento das Contratações</p></td>      <td rowspan="1" colspan="1"><p>SEM FUNÇÃO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NOMENCLATURA</td><td>FUNÇÃO</td></tr>
+<tr><td>DE</td><td>Coordenação de Acompanhamento e Planejamento</td><td>SEM FUNÇÃO</td></tr>
+<tr><td>PARA</td><td>Núcleo de Acompanhamento e Planejamento das Contratações</td><td>SEM FUNÇÃO</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>U</strong>F</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>SALINAS DA MARGARIDA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE - FUNSAÚDE</p></td><td><p>36000306630202000</p></td><td><p>38950004</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>1030150192E890029</p></td></tr></table>
+| **U**F | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | SALINAS DA MARGARIDA | FUNDO MUNICIPAL DE SAÚDE - FUNSAÚDE | 36000306630202000 | 38950004 | 300.000,00 | 300.000,00 | 1030150192E890029 |

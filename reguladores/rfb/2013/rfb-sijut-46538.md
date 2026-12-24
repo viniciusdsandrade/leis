@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46538/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46538/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46538"
-sha256_texto: "c1c7cf3492c7d8259f4547d0ca7381bbdb8687c86bebdd346efc5376e8dca867"
+sha256_texto: "7c2b88577ee9cf63401e63f68e46e05e850a6e67a13fcc57a42e35eb842b8354"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 214, de 1º de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 795 (setecentos e noventa e cinco) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>795 </p>    </td>    <td>    <p>265 </p>    </td>    <td>    <p>Johnnie Walker Blue Dunhill </p>    </td>    <td>    <p>Uísque escocês acondicionado em caixas com 3 garrafas de 750 ml 40 GL    idade acima de 15 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 795 | 265 | Johnnie Walker Blue Dunhill | Uísque escocês acondicionado em caixas com 3 garrafas de 750 ml 40 GL idade acima de 15 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

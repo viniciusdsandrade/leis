@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48799/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48799/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48799"
-sha256_texto: "beb9a2191fdfd6d96be8930633cbbf58fc1c5758553f38a2a92b2288d04c8556"
+sha256_texto: "82e989a73d977eb9312242446f922fbdc9d0ed1a41af4740cdc36d2007fb1a24"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PEL nº 21, de 18 de dezembro de 2013
@@ -33,4 +33,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>    <td>    <p>MPF</p>    </td>   </tr>   <tr>    <td>    <p>00.710.605/0001-76</p>    </td>    <td>    <p>BONNA    (SANGRIA)</p>    </td>    <td>    <p>Acima de    1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>    <td>    <p>10.1.02.00-2013-00354-6</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 00.710.605/0001-76 | BONNA (SANGRIA) | Acima de 1000ml | 2206.00.90 | D | 10.1.02.00-2013-00354-6 |

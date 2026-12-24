@@ -25,11 +25,22 @@ O MINISTRO DE ESTADO DA JUSTIÇA, SUBSTITUTO, no uso das atribuições que lhe c
 
 ".................................................................................................
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/</p><p>FCPE/FG</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>NE</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/<br>FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | NE |
 
 ................................................................................................
 
-<table><tr></tr><tr><td><p>Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Serviços e Projetos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Governança, Arquitetura Corporativa e Segurança da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Coordenação de Infraestrutura e Serviços de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Infraestrutura de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Operações de Serviços de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Desenvolvimento de Sistemas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Serviço de Desenvolvimento de Sistemas, Dados e Soluções de Apoio à Decisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr></table>
+| Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação | 1 | Coordenador-Geral | FCPE 101.4 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Serviços e Projetos | 1 | Chefe | FCPE 101.2 |
+| Serviço de Governança, Arquitetura Corporativa e Segurança da Informação | 1 | Chefe | FCPE 101.1 |
+| Coordenação de Infraestrutura e Serviços de Tecnologia da Informação | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Infraestrutura de Tecnologia da Informação | 1 | Chefe | FCPE 101.2 |
+| Divisão de Operações de Serviços de Tecnologia da Informação | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Desenvolvimento de Sistemas | 1 | Coordenador-Geral | DAS 101.4 |
+| Serviço de Desenvolvimento de Sistemas, Dados e Soluções de Apoio à Decisão | 1 | Chefe | FCPE 101.1 |
 
 ........................................................................................"(NR)
 
@@ -37,7 +48,9 @@ O MINISTRO DE ESTADO DA JUSTIÇA, SUBSTITUTO, no uso das atribuições que lhe c
 
 "................................................................................................
 
-<table><tr></tr><tr><td><p>NÚMERO DO ANEXO</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ORIGEM DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ORIGEM DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p></td></tr><tr><td><p>ANEXO V</p></td><td><p>Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação da Subsecretaria de Administração da Secretaria Executiva</p></td><td><p>DAS 101.4</p></td><td><p>FCPE 101.4</p></td><td><p>Coordenação-Geral de Desenvolvimento de Sistemas da Subsecretaria de Administração da Secretaria Executiva</p></td><td><p>FCPE 101.4</p></td><td><p>DAS 101.4</p></td></tr></table>
+| NÚMERO DO ANEXO | NOME DO CARGO | CARGO DE ORIGEM DAS/FCPE | SITUAÇÃO ATUAL | NOME DO CARGO | CARGO DE ORIGEM DAS/FCPE | SITUAÇÃO ATUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| ANEXO V | Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação da Subsecretaria de Administração da Secretaria Executiva | DAS 101.4 | FCPE 101.4 | Coordenação-Geral de Desenvolvimento de Sistemas da Subsecretaria de Administração da Secretaria Executiva | FCPE 101.4 | DAS 101.4 |
 
 ........................................................................................."(NR)
 

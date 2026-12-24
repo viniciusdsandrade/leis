@@ -29,23 +29,37 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sankhya Tecnologia em Sistema Ltda</p> </td> <td> <p>26.314.062/0001-61</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0802017, nome: Fast service, versão: 4.17.0.0, código MD-5:</p> <p>6EF073F1012D771FB1F0E38DF099704A</p> <p>* FASTSERVICE</p> </td> </tr><tr><td> <p>C F Serviços &amp; Informática Ltda</p> </td> <td> <p>12.010.128/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0442017, nome: SIAECF, versão: 1.7, código MD-5:</p> <p>2C8801D6E06F5F6DBDAEE4BCE7D33686 * SIAECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sankhya Tecnologia em Sistema Ltda | 26.314.062/0001-61 | Laudo de Análise Funcional de PAF-ECF número: POL0802017, nome: Fast service, versão: 4.17.0.0, código MD-5:<br>6EF073F1012D771FB1F0E38DF099704A<br>\* FASTSERVICE |
+| C F Serviços &amp; Informática Ltda | 12.010.128/0001-15 | Laudo de Análise Funcional de PAF-ECF número: POL0442017, nome: SIAECF, versão: 1.7, código MD-5:<br>2C8801D6E06F5F6DBDAEE4BCE7D33686 \* SIAECF |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Datamicro Sistemas LTDA</p> </td> <td> <p>00.586.312/0001-29</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0142017, nome: Caixa Express, versão:7.3, código MD-5:</p> <p>055191BD08B1F5843B69E323D4856AC4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Datamicro Sistemas LTDA | 00.586.312/0001-29 | Laudo de Análise Funcional de PAF-ECF número: IFL0142017, nome: Caixa Express, versão:7.3, código MD-5:<br>055191BD08B1F5843B69E323D4856AC4 |
 
 3\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LM INFORMÁTICA LTDA</p> </td> <td> <p> 01.043.658/0001-43</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0082017, nome:</p> <p> LMFiscal, versão: 3.2.100.10, código MD-5:</p> <p> 41bb6fe54085d82134a99d80756f5907</p> <p>LMFiscal</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LM INFORMÁTICA LTDA | 01.043.658/0001-43 | Laudo de Análise Funcional de PAF-ECF número: UNS0082017, nome:<br>LMFiscal, versão: 3.2.100.10, código MD-5:<br>41bb6fe54085d82134a99d80756f5907<br>LMFiscal |
 
 4\. Pontifícia Universidade Católica de são Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CIGAM SOFTWARE CORPORATIVO S.A.</p> </td> <td> <p> 93.578.813/0001-44</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0092017R1, nome:</p> <p>CIGAM, versão:e10.2017, código MD-5:</p> <p>3EC02FAAC3C0E1695BE8D46B4EC09389</p> <p> </p> </td> </tr><tr><td> <p>CIGAM SOFTWARE CORPORATIVO S.A.</p> </td> <td> <p>93.578.813/0001-44</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0102017R1, nome:</p> <p>CIGAM, versão:11.2017, código MD-5:</p> <p>3EC02FAAC3C0E1695BE8D46B4EC09389</p> <p> </p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PSP0112017,nome:SOFTPHARMA, versão:3.1, código MD-5:</p> <p>ADF468ABO7B43D8D7FB2CD11A05E72EA</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0122017, nome:</p> <p>LINX FARMA, versão:1.0, código MD-5:</p> <p>EDEB80E4F64991E6BD9308E563B906C6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CIGAM SOFTWARE CORPORATIVO S.A. | 93.578.813/0001-44 | Laudo de Análise Funcional de PAF-ECF número: PSP0092017R1, nome:<br>CIGAM, versão:e10.2017, código MD-5:<br>3EC02FAAC3C0E1695BE8D46B4EC09389 |
+| CIGAM SOFTWARE CORPORATIVO S.A. | 93.578.813/0001-44 | Laudo de Análise Funcional de PAF-ECF número: PSP0102017R1, nome:<br>CIGAM, versão:11.2017, código MD-5:<br>3EC02FAAC3C0E1695BE8D46B4EC09389 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número:PSP0112017,nome:SOFTPHARMA, versão:3.1, código MD-5:<br>ADF468ABO7B43D8D7FB2CD11A05E72EA |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0122017, nome:<br>LINX FARMA, versão:1.0, código MD-5:<br>EDEB80E4F64991E6BD9308E563B906C6 |
 
 7\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tecchapecó Sistemas ltda</p> </td> <td> <p> 13.969.629/0001-96</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2612017, nome:</p> <p>COMMERCE PDV 4.0.0.0, versão: 4.0.0.0, código MD-5:</p> <p>7CC69398B6A0DCCD736988B2A9357408</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tecchapecó Sistemas ltda | 13.969.629/0001-96 | Laudo de Análise Funcional de PAF-ECF número: UNO2612017, nome:<br>COMMERCE PDV 4.0.0.0, versão: 4.0.0.0, código MD-5:<br>7CC69398B6A0DCCD736988B2A9357408 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

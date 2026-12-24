@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47112/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47112/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47112"
-sha256_texto: "97977fa63527257ab0fd0a46b8b8befa4ab575df48668cffab6a1c3ba97f5723"
+sha256_texto: "314291c4cf95885fc74c3ac349e361e270cc17f3ebb6bde61ef2de201a63349a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 121, de 17 de outubro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A BAIXA DE OFÍCIO das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31, da Instrução Normativa RFB nº 1.183:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.720086/2013-43 </p>    </td>    <td>    <p>72.149.933/0001-56 </p>    </td>    <td>    <p>ESTÚDIO ONZE SALÃO DE BELEZA LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>11707.720866/2013-22 </p>    </td>    <td>    <p>27.286.665/0001-60 </p>    </td>    <td>    <p>INTELECT-INFORMÁTICA E TELECOMUNICAÇÕES CONS TEC LTDA. - ME </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.720086/2013-43 | 72.149.933/0001-56 | ESTÚDIO ONZE SALÃO DE BELEZA LTDA. - ME |
+| 11707.720866/2013-22 | 27.286.665/0001-60 | INTELECT-INFORMÁTICA E TELECOMUNICAÇÕES CONS TEC LTDA. - ME |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente, Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam dos processos administrativos relacionados.
 

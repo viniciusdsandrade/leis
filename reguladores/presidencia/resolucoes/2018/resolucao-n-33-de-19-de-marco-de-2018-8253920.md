@@ -57,4 +57,12 @@ Secretário Especial do Programa de Parcerias de Investimentos da Secretaria-Ger
 
 CRONOGRAMA DOS PROJETOS
 
-<table><tr></tr><tr><td><p>PROJETOS</p></td><td><p>ESTIMATIVA DE EDITAL PUBLICADO</p></td><td><p>ESTIMATIVA DE LEILÃO</p></td></tr><tr><td><p>Terminal de Combustível AI-01, Porto de Cabedelo, Estado da Paraíba</p></td><td><p>3º trimestre/2018</p></td><td><p>4º trimestre/2018</p></td></tr><tr><td><p>Terminal de Combustível AE10, Porto de Cabedelo, Estado da Paraíba</p></td><td><p>3º trimestre/2018</p></td><td><p>4º trimestre/2018</p></td></tr><tr><td><p>Terminal de Combustível AE11, Porto de Cabedelo, Estado da Paraíba</p></td><td><p>3º trimestre/2018</p></td><td><p>4º trimestre/2018</p></td></tr><tr><td><p>Terminal de Granéis Líquidos STS13, Porto de Santos, Estado de São Paulo</p></td><td><p>2º trimestre/2018</p></td><td><p>3º trimestre/2018</p></td></tr><tr><td><p>Terminal de Granéis Líquidos STS13-A, Porto de Santos, Estado de São Paulo</p></td><td><p>3º trimestre/2018</p></td><td><p>4º trimestre/2018</p></td></tr><tr><td><p>Terminal de Contêineres SUA05, Porto de Suape, Estado de Pernambuco</p></td><td><p>3º trimestre/2018</p></td><td><p>4º trimestre/2018</p></td></tr><tr><td><p>Terminal de Veículos SUAXX, Porto de Suape, Estado de Pernambuco</p></td><td><p>3º trimestre/2018</p></td><td><p>4º trimestre/2018</p></td></tr></table>
+| PROJETOS | ESTIMATIVA DE EDITAL PUBLICADO | ESTIMATIVA DE LEILÃO |
+| --- | --- | --- |
+| Terminal de Combustível AI-01, Porto de Cabedelo, Estado da Paraíba | 3º trimestre/2018 | 4º trimestre/2018 |
+| Terminal de Combustível AE10, Porto de Cabedelo, Estado da Paraíba | 3º trimestre/2018 | 4º trimestre/2018 |
+| Terminal de Combustível AE11, Porto de Cabedelo, Estado da Paraíba | 3º trimestre/2018 | 4º trimestre/2018 |
+| Terminal de Granéis Líquidos STS13, Porto de Santos, Estado de São Paulo | 2º trimestre/2018 | 3º trimestre/2018 |
+| Terminal de Granéis Líquidos STS13-A, Porto de Santos, Estado de São Paulo | 3º trimestre/2018 | 4º trimestre/2018 |
+| Terminal de Contêineres SUA05, Porto de Suape, Estado de Pernambuco | 3º trimestre/2018 | 4º trimestre/2018 |
+| Terminal de Veículos SUAXX, Porto de Suape, Estado de Pernambuco | 3º trimestre/2018 | 4º trimestre/2018 |

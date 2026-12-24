@@ -35,4 +35,8 @@ EDSON FIEL FILHO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOMe EMPESARIAL</p></td>      <td rowspan="1" colspan="1"><p>HIPÓTESE DE EXCLUSÃO</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>00.565.172/0001-02</p></td>      <td rowspan="1" colspan="1"><p>HP MATERIAIS ELÉTRICOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>Incisos II e V da Lei nº 9.964, de 10/04/2000</p></td>      <td rowspan="1" colspan="1"><p>10580-727.054/2022-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63.242.580/0001-43</p></td>      <td rowspan="1" colspan="1"><p>JANSEN TRANSPORTES E REPRESENTAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>Incisos II e V da Lei nº 9.964, de 10/04/2000</p></td>      <td rowspan="1" colspan="1"><p>10580-727.055/2022-54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.252.365/0001-18</p></td>      <td rowspan="1" colspan="1"><p>EDUCANDÁRIO JUVÊNCIO TERRA LTDA</p></td>      <td rowspan="1" colspan="1"><p>Inciso II da Lei nº 9.964, de 10/04/2000</p></td>      <td rowspan="1" colspan="1"><p>10540-000.110/2002-98</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOMe EMPESARIAL | HIPÓTESE DE EXCLUSÃO | PROCESSO |
+| --- | --- | --- | --- |
+| 00.565.172/0001-02 | HP MATERIAIS ELÉTRICOS LTDA | Incisos II e V da Lei nº 9.964, de 10/04/2000 | 10580-727.054/2022-18 |
+| 63.242.580/0001-43 | JANSEN TRANSPORTES E REPRESENTAÇÕES LTDA | Incisos II e V da Lei nº 9.964, de 10/04/2000 | 10580-727.055/2022-54 |
+| 14.252.365/0001-18 | EDUCANDÁRIO JUVÊNCIO TERRA LTDA | Inciso II da Lei nº 9.964, de 10/04/2000 | 10540-000.110/2002-98 |

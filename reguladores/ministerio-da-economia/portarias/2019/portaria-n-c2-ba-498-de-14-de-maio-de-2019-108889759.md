@@ -147,33 +147,88 @@ DANIELLE SANTOS DE SOUZA CALAZANS
 
 a) Instrutoria em curso de formação, de desenvolvimento ou de treinamento para servidores, regularmente instituído no âmbito da administração pública federal.
 
-<table><tr></tr><tr><td><p>Valor referencial da hora (R$)</p></td><td><p>Tipo de atividade (inc. do art. 3º)</p></td><td><p>Tipo do Serviço a ser Remunerado</p></td></tr><tr><td><p>60</p></td><td><p>IV</p></td><td><p>Monitoria presencial</p></td></tr><tr><td><p>100</p></td><td><p>I</p></td><td><p>Instrutoria em cursos de curta e média duração presenciais ou através de ambiente virtual</p></td></tr><tr><td></td><td><p>III</p></td><td><p>Tutoria em curso a distância</p></td></tr><tr><td></td><td><p>II</p></td><td><p>Elaboração de material didático</p></td></tr><tr><td><p>170</p></td><td><p>II</p></td><td><p>Atividades de desenho instrucional</p></td></tr><tr><td></td><td><p>II</p></td><td><p>Elaboração de material multimídia para curso a distância</p></td></tr><tr><td></td><td><p>I</p></td><td><p>Instrutoria em curso de formação de carreiras</p></td></tr><tr><td></td><td><p>I</p></td><td><p>Instrutoria em curso de aperfeiçoamento</p></td></tr><tr><td></td><td><p>V</p></td><td><p>Atividades de coaching em eventos de capacitação</p></td></tr><tr><td></td><td><p>VI</p></td><td><p>Atividades de mentoria em eventos de capacitação</p></td></tr><tr><td></td><td><p>I</p></td><td><p>Realização de conferências e palestras em eventos de capacitação</p></td></tr></table>
+| Valor referencial da hora (R$) | Tipo de atividade (inc. do art. 3º) | Tipo do Serviço a ser Remunerado |
+| --- | --- | --- |
+| 60 | IV | Monitoria presencial |
+| 100 | I | Instrutoria em cursos de curta e média duração presenciais ou através de ambiente virtual |
+|  | III | Tutoria em curso a distância |
+|  | II | Elaboração de material didático |
+| 170 | II | Atividades de desenho instrucional |
+|  | II | Elaboração de material multimídia para curso a distância |
+|  | I | Instrutoria em curso de formação de carreiras |
+|  | I | Instrutoria em curso de aperfeiçoamento |
+|  | V | Atividades de coaching em eventos de capacitação |
+|  | VI | Atividades de mentoria em eventos de capacitação |
+|  | I | Realização de conferências e palestras em eventos de capacitação |
 
 b) Participação em banca examinadora ou em comissão para exame oral, para análise curricular, para correção de prova discursiva, para elaboração de questão de prova ou para julgamento de recurso intentado por candidato
 
-<table><tr></tr><tr><td><p>Valor referencial da hora (R$)</p></td><td><p>Tipo de atividade (inc. do art. 3º)</p></td><td><p>Tipo do Serviço a ser Remunerado</p></td></tr><tr><td><p>90</p></td><td><p>VII</p></td><td><p>Análise curricular</p></td></tr><tr><td><p>170</p></td><td><p>VII</p></td><td><p>Jurado ou examinador em banca examinadora ou de comissão, para realização de exames orais, correção de provas discursivas, elaboração de questões de provas e julgamento de recursos intentados por candidatos;</p></td></tr><tr><td></td><td><p>IX</p></td><td><p>Avaliação de provas e de exame vestibular, bem como análise e seleção de propostas de concurso.</p></td></tr></table>
+| Valor referencial da hora (R$) | Tipo de atividade (inc. do art. 3º) | Tipo do Serviço a ser Remunerado |
+| --- | --- | --- |
+| 90 | VII | Análise curricular |
+| 170 | VII | Jurado ou examinador em banca examinadora ou de comissão, para realização de exames orais, correção de provas discursivas, elaboração de questões de provas e julgamento de recursos intentados por candidatos; |
+|  | IX | Avaliação de provas e de exame vestibular, bem como análise e seleção de propostas de concurso. |
 
 c) Logística de preparação e de realização de curso, de concurso público ou de exame vestibular - planejamento, coordenação, supervisão ou execução
 
-<table><tr></tr><tr><td><p>Valor referencial da hora (R$)</p></td><td><p>Tipo de atividade (inc. do art. 3º)</p></td><td><p>Tipo do Serviço a ser Remunerado</p></td></tr><tr><td><p>60</p></td><td><p>VIII</p></td><td><p>Apoio às atividades de logística de preparação de curso, concurso público ou exame vestibular (execução).</p></td></tr><tr><td><p>70</p></td><td><p>IX</p></td><td><p>Fiscalização de provas de concurso público ou exame vestibular (fiscal).</p></td></tr><tr><td><p>90</p></td><td><p>IX</p></td><td><p>Supervisão das atividades de aplicação e fiscalização das provas de concurso público ou exame vestibular.</p></td></tr><tr><td></td><td><p>VIII</p></td><td><p>Logística de preparação de concurso público ou exame vestibular, envolvendo atividades de planejamento e coordenação.</p></td></tr></table>
+| Valor referencial da hora (R$) | Tipo de atividade (inc. do art. 3º) | Tipo do Serviço a ser Remunerado |
+| --- | --- | --- |
+| 60 | VIII | Apoio às atividades de logística de preparação de curso, concurso público ou exame vestibular (execução). |
+| 70 | IX | Fiscalização de provas de concurso público ou exame vestibular (fiscal). |
+| 90 | IX | Supervisão das atividades de aplicação e fiscalização das provas de concurso público ou exame vestibular. |
+|  | VIII | Logística de preparação de concurso público ou exame vestibular, envolvendo atividades de planejamento e coordenação. |
 
 ## ANEXO II — DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>1. IDENTIFICAÇÃO DO (A) SERVIDOR (A)</p></td></tr><tr><td><p>Nome/Nome Social (Decreto nº 8.727/2016):</p></td><td><p></p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td><td><p>Matrícula SIAPE:</p></td></tr><tr><td><p>E-mail:</p></td><td><p></p></td><td><p>Telefone:</p></td></tr><tr><td><p>Unidade de exercício:</p></td><td><p></p></td></tr></table>
+| 1. IDENTIFICAÇÃO DO (A) SERVIDOR (A) |  |
+| --- | --- |
+| Nome/Nome Social (Decreto nº 8.727/2016): |  |
+| CPF: | Matrícula SIAPE: |
+| E-mail: | Telefone: |
+| Unidade de exercício: |  |
 
-<table><tr></tr><tr><td><p>2. IDENTIFICAÇÃO DO CURSO</p></td></tr><tr><td><p>Ação Educacional:</p></td><td><p></p></td></tr><tr><td><p>Período:</p></td><td><p></p></td></tr><tr><td><p>Local de realização:</p></td><td><p></p></td></tr></table>
+2. IDENTIFICAÇÃO DO CURSO
 
-<table><tr></tr><tr><td><p>3. DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES</p></td></tr><tr><td><p>Declaro, sob minha inteira responsabilidade, ter participado, no exercício corrente, das seguintes atividades relacionadas a curso, concurso ou exame de vestibular, previstas no art. 76-A da Lei 8.112, de 11 de dezembro de 1990, no Decreto nº 6.114, de 15 de maio de 2007, e que são exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.</p></td></tr><tr><td><p>Atividades</p></td><td><p>Instituição</p></td><td><p>Horas trabalhadas</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO:</p></td><td><p>__________________</p></td></tr></table>
+Ação Educacional:
+
+Período:
+
+Local de realização:
+
+| 3. DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES |  |  |
+| --- | --- | --- |
+| Declaro, sob minha inteira responsabilidade, ter participado, no exercício corrente, das seguintes atividades relacionadas a curso, concurso ou exame de vestibular, previstas no art. 76-A da Lei 8.112, de 11 de dezembro de 1990, no Decreto nº 6.114, de 15 de maio de 2007, e que são exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal. |  |  |
+| Atividades | Instituição | Horas trabalhadas |
+| TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO: | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |  |
 
 ## ANEXO III — DECLARAÇÃO DE DISSEMINAÇÃO DE CONTEÚDOS
 
-<table><tr></tr><tr><td><p>Em atendimento ao disposto no art. §2º do 2º do Decreto 6.114 de 15 de maio de 2007, declaramos que as atividades desempenhadas pelo(a) servidor(a)________________________________________________________________ matrícula SIAPE nº ____________________, na ação __________________________________________________________, realizada no período de ___________________________, em ______________________________ não se configuram em disseminação de conteúdos de competência da _______________________________________________.</p></td></tr><tr><td><p>Brasília-DF, _______de_______________de ________</p><p>_________________________ ____________________________</p><p>Servidor(a) Chefia Imediata</p></td></tr></table>
+Em atendimento ao disposto no art. §2º do 2º do Decreto 6.114 de 15 de maio de 2007, declaramos que as atividades desempenhadas pelo(a) servidor(a)\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ matrícula SIAPE nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, na ação \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, realizada no período de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, em \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ não se configuram em disseminação de conteúdos de competência da \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
+
+Brasília-DF, \_\_\_\_\_\_\_de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_de \_\_\_\_\_\_\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Servidor(a) Chefia Imediata
 
 ## ANEXO IV — PLANEJAMENTO DE COMPENSAÇÃO DE HORAS
 
-<table><tr></tr><tr><td><p>1. IDENTIFICAÇÃO DO (A) SERVIDOR (A)</p></td></tr><tr><td><p>Nome/Nome Social (Decreto nº 8.727/2016):</p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td><td><p>Matrícula SIAPE:</p></td><td><p></p></td></tr><tr><td><p>E-mail:</p></td><td><p></p></td><td><p>Telefone:</p></td><td><p></p></td></tr><tr><td><p>Unidade de exercício:</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2. IDENTIFICAÇÃO DO CURSO</p></td></tr><tr><td><p>Ação Educacional:</p></td><td><p></p></td></tr><tr><td><p>Período:</p></td><td><p></p></td></tr><tr><td><p>Local de realização:</p></td><td><p></p></td></tr></table>
+| 1. IDENTIFICAÇÃO DO (A) SERVIDOR (A) |  |
+| --- | --- |
+| Nome/Nome Social (Decreto nº 8.727/2016): |  |
+| CPF: | Matrícula SIAPE: |
+| E-mail: | Telefone: |
+| Unidade de exercício: |  |
+| 2. IDENTIFICAÇÃO DO CURSO |  |
+| Ação Educacional: |  |
+| Período: |  |
+| Local de realização: |  |
 
-<table><tr></tr><tr><td><p>3. CRONOGRAMA DE COMPENSAÇÃO</p></td></tr><tr><td><p>PERÍODO / DATA</p></td><td><p>HORÁRIO</p></td><td><p>Nº DE HORAS</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL DE HORAS:</p></td><td><p></p></td></tr><tr><td><p>Em atendimento ao § 2º do Art. 76-A da Lei 8.112, de 11 de dezembro de 1990, e em face do que consta no Art. 8º do Decreto nº 6.114, de 15 de maio de 2007, para fins de pagamento da Gratificação por Encargo de Curso ou Concurso, apresentamos acima o cronograma de compensação de horas-aulas que foram desempenhadas em ação educacional pelo(a) servidor(a) durante sua jornada de trabalho.</p></td></tr></table>
+| 3. CRONOGRAMA DE COMPENSAÇÃO |  |  |
+| --- | --- | --- |
+| PERÍODO / DATA | HORÁRIO | Nº DE HORAS |
+| TOTAL DE HORAS: |  |  |
+| Em atendimento ao § 2º do Art. 76-A da Lei 8.112, de 11 de dezembro de 1990, e em face do que consta no Art. 8º do Decreto nº 6.114, de 15 de maio de 2007, para fins de pagamento da Gratificação por Encargo de Curso ou Concurso, apresentamos acima o cronograma de compensação de horas-aulas que foram desempenhadas em ação educacional pelo(a) servidor(a) durante sua jornada de trabalho. |  |  |
 
 Documento assinado eletronicamente
 
@@ -203,22 +258,66 @@ Decreto nº 6.114, de 15 de maio de 2007.
 
 ## ANEXO V — AVALIAÇÃO DE REAÇÃO
 
-<table><tr></tr><tr><td><p>Evento:</p><p>Local:</p><p>Data:</p><p>Instrutor:</p><p>Caro Treinando,</p></td></tr><tr><td><p>Este questionário tem o objetivo de colher informações sobre diferentes aspectos do curso que acaba de ser ministrado visando ao contínuo aperfeiçoamento dos treinamentos oferecidos pelo Ministério da Economia. Procure responder da forma mais precisa possível às questões que se seguem.</p><p>Ao lado de cada indicador há uma escala com cinco conceitos de julgamento (Excelente, Bom, Regular, Ruim e Péssimo). Leia cada indicador cuidadosamente, e marque um "X" (apenas um) conceito que melhor descreve a sua opinião.</p><p>No segundo momento da avaliação, está disponibilizado um espaço para sua opinião quanto aos pontos fortes, fracos, a serem melhorados e comentários, dúvidas e sugestões</p></td></tr></table>
+Evento:
 
-<table><tr></tr><tr><td><p>INDICADORES</p></td><td><p>CONCEITOS</p></td></tr><tr><td><p>Programação</p></td><td><p>Excelente</p></td><td><p>Bom</p></td><td><p>Regular</p></td><td><p>Ruim</p></td><td><p>Péssimo</p></td></tr><tr><td><p>1. Clareza na definição dos objetivos do curso</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2. Compatibilidade dos objetivos do curso com as suas necessidades de treinamento</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3. Ordenação do conteúdo programático</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4. Carga horária programada para o treinamento</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5. Adequação do conteúdo programático aos objetivos do curso</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+Local:
 
-<table><tr></tr><tr><td><p>Apoio ao Desenvolvimento do Curso</p></td><td><p>Excelente</p></td><td><p>Bom</p></td><td><p>Regular</p></td><td><p>Ruim</p></td><td><p>Péssimo</p></td></tr><tr><td><p>6. Qualidade das instalações</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7. Qualidade e organização do material didático distribuído</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>8. Quantidade de material didático distribuído</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>9. Atendimento prestado aos participantes</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+Data:
 
-<table><tr></tr><tr><td><p>Efetividade do Treinamento</p></td><td><p>Excelente</p></td><td><p>Bom</p></td><td><p>Regular</p></td><td><p>Ruim</p></td><td><p>Péssimo</p></td></tr><tr><td><p>10. Transmissão dos objetivos do curso</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>11. Nível de profundidade com que os temas e assuntos foram abordados</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>12. Uso de estratégias para motivar os treinandos</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>13. Qualidade da apresentação dos conteúdos</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>14. Uso de estratégias instrucionais (estudos de caso, exposições orais, discussão em grupo e similares)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>15. Uso dos recursos instrucionais (quadro branco, projetor multimídia,...)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+Instrutor:
 
-<table><tr></tr><tr><td><p>Resultados do Treinamento</p></td><td><p>Excelente</p></td><td><p>Bom</p></td><td><p>Regular</p></td><td><p>Ruim</p></td><td><p>Péssimo</p></td></tr><tr><td><p>16. Assimilação do conhecimento transmitido</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>17. Capacidade de reconhecer as situações onde será correto aplicar os novos conhecimentos</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>18. Contribuição do treinamento para sua integração com outros servidores do Ministério</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>19. Estímulo para aplicar os conhecimentos e habilidades aprendidas</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+Caro Treinando,
 
-<table><tr></tr><tr><td><p>Domínio do Conteúdo do Palestrante</p></td><td><p>Excelente</p></td><td><p>Bom</p></td><td><p>Regular</p></td><td><p>Ruim</p></td><td><p>Péssimo</p></td></tr><tr><td><p>20. Conhecimento dos temas abordados no treinamento.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>21. Segurança na transmissão dos conteúdos do curso.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>22. Disposição para esclarecer dúvidas.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>23. Respeito às ideias manifestadas pelos alunos.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>24. Estímulo dado aos treinandos para manifestarem suas ideias.</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+Este questionário tem o objetivo de colher informações sobre diferentes aspectos do curso que acaba de ser ministrado visando ao contínuo aperfeiçoamento dos treinamentos oferecidos pelo Ministério da Economia. Procure responder da forma mais precisa possível às questões que se seguem.
 
-<table><tr></tr><tr><td><p>Pontos Fortes</p></td></tr><tr><td><p></p></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>
+Ao lado de cada indicador há uma escala com cinco conceitos de julgamento (Excelente, Bom, Regular, Ruim e Péssimo). Leia cada indicador cuidadosamente, e marque um "X" (apenas um) conceito que melhor descreve a sua opinião.
 
-<table><tr></tr><tr><td><p>Pontos Fracos</p></td></tr><tr><td><p></p></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>
+No segundo momento da avaliação, está disponibilizado um espaço para sua opinião quanto aos pontos fortes, fracos, a serem melhorados e comentários, dúvidas e sugestões
 
-<table><tr></tr><tr><td><p>Pontos a serem melhorados</p></td></tr><tr><td><p></p></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>
+| INDICADORES | CONCEITOS |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Programação | Excelente | Bom | Regular | Ruim | Péssimo |
+| 1. Clareza na definição dos objetivos do curso |  |  |  |  |  |
+| 2. Compatibilidade dos objetivos do curso com as suas necessidades de treinamento |  |  |  |  |  |
+| 3. Ordenação do conteúdo programático |  |  |  |  |  |
+| 4. Carga horária programada para o treinamento |  |  |  |  |  |
+| 5. Adequação do conteúdo programático aos objetivos do curso |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Comentários, Dúvidas e/ou Sugestões</p></td></tr><tr><td><p></p></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>
+| Apoio ao Desenvolvimento do Curso | Excelente | Bom | Regular | Ruim | Péssimo |
+| --- | --- | --- | --- | --- | --- |
+| 6. Qualidade das instalações |  |  |  |  |  |
+| 7. Qualidade e organização do material didático distribuído |  |  |  |  |  |
+| 8. Quantidade de material didático distribuído |  |  |  |  |  |
+| 9. Atendimento prestado aos participantes |  |  |  |  |  |
+
+| Efetividade do Treinamento | Excelente | Bom | Regular | Ruim | Péssimo |
+| --- | --- | --- | --- | --- | --- |
+| 10. Transmissão dos objetivos do curso |  |  |  |  |  |
+| 11. Nível de profundidade com que os temas e assuntos foram abordados |  |  |  |  |  |
+| 12. Uso de estratégias para motivar os treinandos |  |  |  |  |  |
+| 13. Qualidade da apresentação dos conteúdos |  |  |  |  |  |
+| 14. Uso de estratégias instrucionais (estudos de caso, exposições orais, discussão em grupo e similares) |  |  |  |  |  |
+| 15. Uso dos recursos instrucionais (quadro branco, projetor multimídia,...) |  |  |  |  |  |
+
+| Resultados do Treinamento | Excelente | Bom | Regular | Ruim | Péssimo |
+| --- | --- | --- | --- | --- | --- |
+| 16. Assimilação do conhecimento transmitido |  |  |  |  |  |
+| 17. Capacidade de reconhecer as situações onde será correto aplicar os novos conhecimentos |  |  |  |  |  |
+| 18. Contribuição do treinamento para sua integração com outros servidores do Ministério |  |  |  |  |  |
+| 19. Estímulo para aplicar os conhecimentos e habilidades aprendidas |  |  |  |  |  |
+
+| Domínio do Conteúdo do Palestrante | Excelente | Bom | Regular | Ruim | Péssimo |
+| --- | --- | --- | --- | --- | --- |
+| 20. Conhecimento dos temas abordados no treinamento. |  |  |  |  |  |
+| 21. Segurança na transmissão dos conteúdos do curso. |  |  |  |  |  |
+| 22. Disposição para esclarecer dúvidas. |  |  |  |  |  |
+| 23. Respeito às ideias manifestadas pelos alunos. |  |  |  |  |  |
+| 24. Estímulo dado aos treinandos para manifestarem suas ideias. |  |  |  |  |  |
+
+Pontos Fortes
+
+Pontos Fracos
+
+Pontos a serem melhorados
+
+Comentários, Dúvidas e/ou Sugestões

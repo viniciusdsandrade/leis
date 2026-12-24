@@ -37,4 +37,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROGRAMA UPA 24h</p></td><td><p>CATEGORIA</p></td><td><p>PROPOSTA</p></td><td><p>NUP-SEI</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA PROPOSTA R$</p></td><td><p>VALOR REPASSADO R$</p></td></tr><tr><td><p>PE</p></td><td><p>Camaragibe</p></td><td><p>260345</p></td><td><p>2013 PAC2</p></td><td><p>Nova Porte I</p></td><td><p>41230.038000/1130-06</p></td><td><p>25000.104981/2013-17</p></td><td><p>Portaria nº 1.580/GM/MS, de 1º de agosto de 2013</p></td><td><p>2.200.000,00</p></td><td><p>220.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROGRAMA UPA 24h | CATEGORIA | PROPOSTA | NUP-SEI | PORTARIA DE HABILITAÇÃO | VALOR DA PROPOSTA R$ | VALOR REPASSADO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | Camaragibe | 260345 | 2013 PAC2 | Nova Porte I | 41230.038000/1130-06 | 25000.104981/2013-17 | Portaria nº 1.580/GM/MS, de 1º de agosto de 2013 | 2.200.000,00 | 220.000,00 |

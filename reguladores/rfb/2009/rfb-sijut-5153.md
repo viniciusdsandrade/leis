@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5153/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5153/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5153"
-sha256_texto: "021c15efd178efc1518d71244fddb6912b5cd29ac258447ae61d10b31a99c854"
+sha256_texto: "57052a2cd5a81614fb0ed9de62c675b90e21f3797eb80b83129bb377c3b9cf4e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 67, de 5 de fevereiro de 2009
@@ -27,7 +27,9 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Harmony KS BOX 02/02/2009
 
-<table>      <tbody>        <tr>          <td>            <p>Classe             Fiscal                        </p>            <div>            </div>          </td>          <td>            <p>Embalagem                        </p>            <div>            </div>          </td>          <td>            <p>Marca             Comercial                        </p>            <div>            </div>          </td>          <td>            <p>Versão                        </p>            <div>            </div>          </td>          <td>            <p>Vigência                        </p>            <div>            </div>          </td>        </tr>        <tr>          <td>            <p>III-R                        </p>            <div>            </div>          </td>          <td>            <p>Rígida                        </p>            <div>            </div>          </td>          <td>            <p>Harmony                        </p>            <div>            </div>          </td>          <td>            <p>KS             BOX                        </p>            <div>            </div>          </td>          <td>            <p>02/02/2009                        </p>            <div>            </div>          </td>        </tr>      </tbody>    </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Harmony | KS BOX | 02/02/2009 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

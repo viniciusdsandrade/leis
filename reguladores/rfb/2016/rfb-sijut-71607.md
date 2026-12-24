@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71607/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71607/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71607"
-sha256_texto: "9aeece857b2bfbdacdbaa13e67776d6bd05886594863aca9bd2ea8c50a00b0cf"
+sha256_texto: "4ff172e3ef727c26118e3766fd5fcebb2ae4b23c0fa04b86713b9e9af68ea4f8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SLS nº 1, de 17 de fevereiro de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE SÃO LU�
 
 Art. 1~~º~~ Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/Nº  			REGISTRO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HAJEEV  			DIAS DA SILVA</p>  		</td>  		<td>  			<p>016.388.143-09</p>  		</td>  		<td>  			<p>18336.720028/2016-14</p>  		</td>  	</tr>  </table>
+| NOME | CPF/Nº REGISTRO | PROCESSO |
+| --- | --- | --- |
+| HAJEEV DIAS DA SILVA | 016.388.143-09 | 18336.720028/2016-14 |
 
 Art. 2~~º~~ O interessado relacionado no art. 1~~º~~ deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9~~º~~ da Instrução Normativa RFB n~~º~~ 1.273, de 6 de junho de 2012, e dos arts. 1~~º~~ e 2~~º~~ do Ato Declaratório Executivo Coana n~~º~~ 16, de 8 de junho de 2012.
 

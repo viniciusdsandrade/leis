@@ -31,4 +31,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>ALFA LUZ TRANSPORTES LTDA - EPP</p></td><td><p>04.192.453/0001-18</p></td><td><p>145</p></td></tr><tr><td><p>UTB UNIÃO TRANSPORTE BRASÍLIA LTDA</p></td><td><p>37.098.480/0001-85</p></td><td><p>158</p></td></tr><tr><td><p>VIAÇÃO MONTES BELOS LTDA</p></td><td><p>01.813.824/0001-43</p></td><td><p>154</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| ALFA LUZ TRANSPORTES LTDA - EPP | 04.192.453/0001-18 | 145 |
+| UTB UNIÃO TRANSPORTE BRASÍLIA LTDA | 37.098.480/0001-85 | 158 |
+| VIAÇÃO MONTES BELOS LTDA | 01.813.824/0001-43 | 154 |

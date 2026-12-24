@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 Instituto Federal de Educação, Ciência e Tecnologia daParaíba – IFPB
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      D E C Solucoes em Tecnologia da Informatica     </p>    </td>    <td>     <p>      10.528.216/0001-88     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  IPB0022011, nome: Radar PDV Fiscal, versão: 1.5.0.2, código MD-5:  4367b3975a7e19993833a713748a1a3d     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| D E C Solucoes em Tecnologia da Informatica | 10.528.216/0001-88 | Laudo de Análise Funcional de PAF-ECF número IPB0022011, nome: Radar PDV Fiscal, versão: 1.5.0.2, código MD-5: 4367b3975a7e19993833a713748a1a3d |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

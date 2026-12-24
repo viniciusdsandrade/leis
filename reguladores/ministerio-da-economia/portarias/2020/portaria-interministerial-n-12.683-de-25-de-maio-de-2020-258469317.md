@@ -47,7 +47,23 @@ Ministro de Estado da Saúde Substituto
 
 Contratações autorizadas com fundamento no inciso II do art. 2º da Lei nº 8.745, de 1993.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Escolaridade</p> 			</td> 			<td> 			<p>Função</p> 			</td> 			<td> 			<p>Vagas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Médico Intensivista</p> 			</td> 			<td> 			<p>192</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Enfermeiro Intensivista</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Fisioterapeuta Intensivista</p> 			</td> 			<td> 			<p>60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Médico (Unidade aberta)</p> 			</td> 			<td> 			<p>606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Médico (UBS)</p> 			</td> 			<td> 			<p>18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Enfermeiro (Unidade aberta)</p> 			</td> 			<td> 			<p>698</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Fisioterapeuta (Unidade aberta)</p> 			</td> 			<td> 			<p>684</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NI</p> 			</td> 			<td> 			<p>Técnico de Enfermagem (Unidade aberta)</p> 			</td> 			<td> 			<p>2.259</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NI</p> 			</td> 			<td> 			<p>Técnico em Laboratório (Unidade aberta)</p> 			</td> 			<td> 			<p>101</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Farmacêutico (Unidade aberta)</p> 			</td> 			<td> 			<p>102</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Nutricionista (Unidade aberta)</p> 			</td> 			<td> 			<p>57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Biomédico (Unidade aberta)</p> 			</td> 			<td> 			<p>61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Fonoaudiólogo (Unidade aberta)</p> 			</td> 			<td> 			<p>120</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>Psicólogo (Unidade aberta)</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>5.158</p> 			</td> 		</tr> 	</tbody> </table>
+| Escolaridade | Função | Vagas |
+| --- | --- | --- |
+| NS | Médico Intensivista | 192 |
+| NS | Enfermeiro Intensivista | 100 |
+| NS | Fisioterapeuta Intensivista | 60 |
+| NS | Médico (Unidade aberta) | 606 |
+| NS | Médico (UBS) | 18 |
+| NS | Enfermeiro (Unidade aberta) | 698 |
+| NS | Fisioterapeuta (Unidade aberta) | 684 |
+| NI | Técnico de Enfermagem (Unidade aberta) | 2.259 |
+| NI | Técnico em Laboratório (Unidade aberta) | 101 |
+| NS | Farmacêutico (Unidade aberta) | 102 |
+| NS | Nutricionista (Unidade aberta) | 57 |
+| NS | Biomédico (Unidade aberta) | 61 |
+| NS | Fonoaudiólogo (Unidade aberta) | 120 |
+| NS | Psicólogo (Unidade aberta) | 100 |
+| TOTAL | 5.158 |  |
 
 (NS) Nível Superior
 

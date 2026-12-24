@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40854/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40854/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40854"
-sha256_texto: "924cb34b87ad7872f6241e9da0e5a18c7f8b6abb94b00966ceba8b5134418c53"
+sha256_texto: "974ca70c235c6f2982cc3e41b3a097c76c8de5a30b590d2ad498ebb21f9da6f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRRF01 nº 4, de 4 de abril de 2013
@@ -27,11 +27,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no exercí
 
 **Art. 2º** O regime especial aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Acrílicos em geral </p>    </td>    <td>    <p>3920.51.00 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Policarbonatos em geral </p>    </td>    <td>    <p>3920.61.00 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| Acrílicos em geral | 3920.51.00 | 15% |
+| Policarbonatos em geral | 3920.61.00 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/Tipí </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Visor de porta(simples e duplo) </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3920.51.00 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Visor em geral(PVV, CM, EC, salas limpas, etc) </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.30.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/Tipí | Alíquota |
+| --- | --- | --- | --- |
+| Visor de porta(simples e duplo) | Industrialização | 3920.51.00 | 15% |
+| Visor em geral(PVV, CM, EC, salas limpas, etc) | Industrialização | 7308.30.00 | 5% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

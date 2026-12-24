@@ -27,8 +27,14 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTE APROVADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>221120210521679</p></td>      <td rowspan="1" colspan="1"><p>MICHEL GUERRERO RODRIGUEZ</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CÓDIGO DE INSCRIÇÃO** | **NOME** |
+| --- | --- | --- |
+| 1 | 221120210521679 | MICHEL GUERRERO RODRIGUEZ |
 
 ## ANEXO II — RESULTADOS FINAIS - PARTICIPANTES APROVADOS NA CONDIÇÃO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>221120210545876</p></td>      <td rowspan="1" colspan="1"><p>MANUEL MIGUEL TUR ALVAREZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>221120210544929</p></td>      <td rowspan="1" colspan="1"><p>ANTÔNIO GONÇALVES VIEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>221120210529128</p></td>      <td rowspan="1" colspan="1"><p>LARISSA BUDEUS FRANCO</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CÓDIGO DE INSCRIÇÃO** | **NOME** |
+| --- | --- | --- |
+| 1 | 221120210545876 | MANUEL MIGUEL TUR ALVAREZ |
+| 2 | 221120210544929 | ANTÔNIO GONÇALVES VIEIRA |
+| 3 | 221120210529128 | LARISSA BUDEUS FRANCO |

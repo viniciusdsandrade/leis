@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47354/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47354/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47354"
-sha256_texto: "c186c0d9e40b1f3d461bdb1a5e2ed9fb2cc2d7d81b959a19bbcaafb4f91e0638"
+sha256_texto: "320e43a7995953fc817579847d18c0d827da50886567858bb9044d7bdfc7707d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 34, de 25 de outubro de 2013
@@ -43,8 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>847.538.388-20</p>    </td>   </tr>  </table>
+847.538.388-20
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>44.944.353/0001-15 </p>    </td>    <td>    <p>01.455.256/0001-56 </p>    </td>   </tr>   <tr>    <td>    <p>02.010.470/0001-61 </p>    </td>    <td>    <p>65.391.690/0001-00 </p>    </td>   </tr>   <tr>    <td>    <p>50.727.346/0001-64 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 44.944.353/0001-15 | 01.455.256/0001-56 |
+| --- | --- |
+| 02.010.470/0001-61 | 65.391.690/0001-00 |
+| 50.727.346/0001-64 |  |

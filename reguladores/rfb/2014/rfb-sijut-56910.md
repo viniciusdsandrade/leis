@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56910/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56910/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56910"
-sha256_texto: "39570633d405e4c0bccb447244a3ff98b07d5bfd19e9d50c1ed54ca092c89bc1"
+sha256_texto: "b8ebe241f42e364fce3d3d36a5b7d3e995ec991f35db999aa48bb6ef97c9c115"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAP nº 3, de 6 de outubro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAPANEMA-PR, no uso das at
 
 **Art. 1°** - Incluir no Registro de Ajudante de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GIVANILDO  			DALLAZEM</p>  		</td>  		<td>  			<p>867.269.199-72</p>  		</td>  		<td>  			<p>10935.723753/2014-11</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| GIVANILDO DALLAZEM | 867.269.199-72 | 10935.723753/2014-11 |
 
 **Art. 2º** - O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoas Físicas (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

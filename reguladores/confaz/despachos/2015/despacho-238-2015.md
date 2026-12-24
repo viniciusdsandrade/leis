@@ -27,18 +27,27 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SYSCOM INFORMÁTICA LTDA</p> </td> <td> <p>86.648.789/0001-07</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2302015, nome: Syscom Ecf, versão: 4.6.0, código MD-5: 36F778E455343F6639F4C0F81B8CF52A *ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SYSCOM INFORMÁTICA LTDA | 86.648.789/0001-07 | Laudo de Análise Funcional de PAF-ECF número: POL2302015, nome: Syscom Ecf, versão: 4.6.0, código MD-5: 36F778E455343F6639F4C0F81B8CF52A \*ECF |
 
 2\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>REDSIS AUTOMAÇÃO E SISTEMAS LTDA.</p> </td> <td> <p>08.978.752/0001-33</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0082015, nome: REDPDV, versão: 3.0.0.0, código MD-5: f4cd9e4532c5b5eca8fd071e1d300cf0</p> </td> </tr><tr><td> <p>ALTERDATA TECNOLOGIA EM INFORMÁTICA LTDA.</p> </td> <td> <p>36.462.778/0001-60</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0072015, nome: PDV Alterdata, versão: 6.1353.63, código MD-5: 9D277FC630EC1EBB829A9AEF7F4E5519</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| REDSIS AUTOMAÇÃO E SISTEMAS LTDA. | 08.978.752/0001-33 | Laudo de Análise Funcional de PAF-ECF número: FSO0082015, nome: REDPDV, versão: 3.0.0.0, código MD-5: f4cd9e4532c5b5eca8fd071e1d300cf0 |
+| ALTERDATA TECNOLOGIA EM INFORMÁTICA LTDA. | 36.462.778/0001-60 | Laudo de Análise Funcional de PAF-ECF número: FSO0072015, nome: PDV Alterdata, versão: 6.1353.63, código MD-5: 9D277FC630EC1EBB829A9AEF7F4E5519 |
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAZIERO &amp; RIVERA LTDA - ME</p> </td> <td> <p>22.683.849/0001-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0362015, nome: SIGA - Sistema Integrado de Gerenciamento Administrativo, versão: 6.0, código MD-5: 68F22666152A771219C34B86E2DD6622</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAZIERO &amp; RIVERA LTDA - ME | 22.683.849/0001-40 | Laudo de Análise Funcional de PAF-ECF número: IFL0362015, nome: SIGA - Sistema Integrado de Gerenciamento Administrativo, versão: 6.0, código MD-5: 68F22666152A771219C34B86E2DD6622 |
 
 4\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EBASE SISTEMAS EIRELI ME</p> </td> <td> <p>05.730.744/0001-85</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FAE01620152015, nome: ATIVO SIMPLES, versão: 1.04, código MD-5: 6F364C12F09C94C9E1E4B676322E8D99</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EBASE SISTEMAS EIRELI ME | 05.730.744/0001-85 | Laudo de Análise Funcional de PAF-ECF número: FAE01620152015, nome: ATIVO SIMPLES, versão: 1.04, código MD-5: 6F364C12F09C94C9E1E4B676322E8D99 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

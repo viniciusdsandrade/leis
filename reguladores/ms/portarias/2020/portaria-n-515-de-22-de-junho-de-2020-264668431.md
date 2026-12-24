@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 02 20 PR 01</p></td></tr><tr><td><p>I - denominação: Hospital Universitário Evangélico Mackenzie</p></td></tr><tr><td><p>II - CNPJ: 60.967.551/0021-02</p></td></tr><tr><td><p>III - CNES: 0015245</p></td></tr><tr><td><p>IV - endereço: Augusto Stellfeld, nº 1908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150</p></td></tr></table>
+Nº do SNT: 2 02 20 PR 01
+
+I - denominação: Hospital Universitário Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Augusto Stellfeld, nº 1908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,21 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 02 20 PR 01</p></td></tr><tr><td><p>I - responsável técnico: Igor Luna Peixoto, cirurgião do aparelho digestivo, CRM 29925;</p></td></tr><tr><td><p>II - membro: Nertan Luiz Tefilli, cirurgião do aparelho digestivo, CRM 20297;</p></td></tr><tr><td><p>III - membro: Fabiana Ligia Lora Campos, gastroenterologista, CRM 20104;</p></td></tr><tr><td><p>IV - membro: Claudio Wagner, anestesiologista, CRM 28107;</p></td></tr><tr><td><p>V - membro: Marcelo Juvenal Krul, anestesiologista, CRM 28327;</p></td></tr><tr><td><p>VI - membro: Jose Sampaio Neto, cirurgião do aparelho digestivo, CRM 24905;</p></td></tr><tr><td><p>VII - membro: Giovana Camargo de Almeida, cirurgiã geral e pediátrica, CRM 22975.</p></td></tr></table>
+Nº do SNT: 1 02 20 PR 01
+
+I - responsável técnico: Igor Luna Peixoto, cirurgião do aparelho digestivo, CRM 29925;
+
+II - membro: Nertan Luiz Tefilli, cirurgião do aparelho digestivo, CRM 20297;
+
+III - membro: Fabiana Ligia Lora Campos, gastroenterologista, CRM 20104;
+
+IV - membro: Claudio Wagner, anestesiologista, CRM 28107;
+
+V - membro: Marcelo Juvenal Krul, anestesiologista, CRM 28327;
+
+VI - membro: Jose Sampaio Neto, cirurgião do aparelho digestivo, CRM 24905;
+
+VII - membro: Giovana Camargo de Almeida, cirurgiã geral e pediátrica, CRM 22975.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

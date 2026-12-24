@@ -31,4 +31,7 @@ Wilson Diniz Wellisch
 
 ANEXO I RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BARREIRAS</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SANTA RITA DE CÁSSIA</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter |
+| --- | --- | --- | --- |
+| BA | BARREIRAS | 38 (trinta e oito) | Primário |
+| BA | SANTA RITA DE CÁSSIA | 38 (trinta e oito) | Primário |

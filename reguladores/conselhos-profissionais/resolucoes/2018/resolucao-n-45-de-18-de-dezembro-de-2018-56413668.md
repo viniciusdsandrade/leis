@@ -29,7 +29,10 @@ CONSIDERANDO a deliberação da Assembleia de Delegados Regionais, em reunião r
 
 **Art. 1º** - Aprovar a Previsão Orçamentária do Conselho Federal de Psicologia, para o ano de 2019 em REAIS (R$), como segue:
 
-<table><tr></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>37.943.954,15</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>43.001.830,20</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>7.383.426,05</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>2.325.550,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>45.327.380,20</p></td><td><p>TOTAL</p></td><td><p>45.327.380,20</p></td></tr></table>
+| RECEITAS CORRENTES | 37.943.954,15 | DESPESAS CORRENTES | 43.001.830,20 |
+| --- | --- | --- | --- |
+| RECEITAS DE CAPITAL | 7.383.426,05 | DESPESAS DE CAPITAL | 2.325.550,00 |
+| TOTAL | 45.327.380,20 | TOTAL | 45.327.380,20 |
 
 **Art. 2º** Esta Resolução tem efeitos a partir de 1º de janeiro de 2019.
 

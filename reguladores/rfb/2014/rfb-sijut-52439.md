@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52439/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52439"
-sha256_texto: "5b343a905bf5546f8b3000283580ca3a20963f8a8ea64bb44c733c3726a0c072"
+sha256_texto: "868b73ea70d4ad49a91cd6a02b21cee3731f11300b0ac2cc4343d576bacfd758"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 120, de 13 de maio de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 11.640 (onze mil, seiscentos e quarenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do produto</p>    </td>   </tr>   <tr>    <td>    <p>8.580</p>    </td>    <td>    <p>715</p>    </td>    <td>    <p> Jack Daniel´s </p>    </td>    <td>    <p>Uísque americano, em caixas de 12 garrafas de 1000    ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>3.060</p>    </td>    <td>    <p>510</p>    </td>    <td>    <p> Gentleman Jack </p>    </td>    <td>    <p>Uísque americano, em caixas de 6 garrafas de 1000 ml    40 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 8.580 | 715 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 3.060 | 510 | Gentleman Jack | Uísque americano, em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

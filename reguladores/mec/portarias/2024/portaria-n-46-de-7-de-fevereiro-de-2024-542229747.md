@@ -25,10 +25,18 @@ O DIRETOR GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO ESP
 
 Área de Estudo/Disciplina: FILOSOFIA - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-28</p></td>      <td rowspan="1" colspan="1"><p>Weslley Mageski da Silva</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-11</p></td>      <td rowspan="1" colspan="1"><p>Marco Aurelio Caetano Oliveira</p></td>      <td rowspan="1" colspan="1"><p>76,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-19</p></td>      <td rowspan="1" colspan="1"><p>Danjone Regina Meira</p></td>      <td rowspan="1" colspan="1"><p>66,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-13</p></td>      <td rowspan="1" colspan="1"><p>Diego Luiz Warmling</p></td>      <td rowspan="1" colspan="1"><p>63,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| F-28 | Weslley Mageski da Silva | 86,00 | 1º |
+| F-11 | Marco Aurelio Caetano Oliveira | 76,80 | 2º |
+| F-19 | Danjone Regina Meira | 66,40 | 3º |
+| F-13 | Diego Luiz Warmling | 63,60 | 4º |
 
 Área de Estudo/Disciplina: PORTUGUÊS/INGLÊS - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I-08</p></td>      <td rowspan="1" colspan="1"><p>Silvana de Oliveira Mendonça Dominicini</p></td>      <td rowspan="1" colspan="1"><p>83,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I-07</p></td>      <td rowspan="1" colspan="1"><p>Diana Marques Pereira</p></td>      <td rowspan="1" colspan="1"><p>63,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| I-08 | Silvana de Oliveira Mendonça Dominicini | 83,20 | 1º |
+| I-07 | Diana Marques Pereira | 63,20 | 2º |
 
 FABIO LYRIO SANTOS

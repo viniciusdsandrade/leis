@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>140010</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>2319659</p></td>      <td rowspan="1" colspan="1"><p>estadual</p></td>      <td rowspan="1" colspan="1"><p>Hospital Geral de Roraima</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 412 de 28/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 180.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÃO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RR | 140010 | Boa Vista | 2319659 | estadual | Hospital Geral de Roraima | Portaria GM/MS nº 412 de 28/03/2023 | R$ 180.000,00 |

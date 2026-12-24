@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado do Rio Grande d
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>62.</p> </td> <td> <p>SAPA SERVIÇOS AÉREOS DE PROTEÇÃO AGRÍCOLA LTDA</p> <p>CNPJ: 78.044.807/0001-13</p> <p>IE: 0360047327</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>62.</td><td>SAPA SERVIÇOS AÉREOS DE PROTEÇÃO AGRÍCOLA LTDA<br>CNPJ: 78.044.807/0001-13<br>IE: 0360047327</td></tr>
+</table>
 
 ”.
 

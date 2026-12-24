@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65491/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65491/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65491"
-sha256_texto: "3476caccc2edfbe7ccacdea5802134db58d624c86d4356658a9791287abeb312"
+sha256_texto: "3c18887bb932c57aa3644560911820b2b239e72b27173e8cf6f0e790f2264a21"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 857, de 24 de junho de 2015
@@ -31,11 +31,23 @@ SIGLAS DAS UNIDADES DESCENTRALIZADAS
 
 Onde se lê:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Superintendência  			Regional da Receita Federal do Brasil da 4ª RF</p>  		</td>  		<td>  			<p>SRRF04</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>DRF  			– Natal (RN)</p>  		</td>  		<td>  			<p>DRF/NAT</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Caicó (RN)</p>  		</td>  		<td>  			<p>ARF/CCO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			- Currais Novos (RN)</p>  		</td>  		<td>  			<p>ARF/CNS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IRF  			– Parnamirim (RN)</p>  		</td>  		<td>  			<p>IRF/PAN</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Superintendência Regional da Receita Federal do Brasil da 4ª RF</td><td>SRRF04</td></tr>
+<tr><td colspan="2">DRF – Natal (RN)</td><td>DRF/NAT</td></tr>
+<tr><td rowspan="3"></td><td>ARF – Caicó (RN)</td><td>ARF/CCO</td></tr>
+<tr><td>ARF - Currais Novos (RN)</td><td>ARF/CNS</td></tr>
+<tr><td>IRF – Parnamirim (RN)</td><td>IRF/PAN</td></tr>
+</table>
 
 Leia-se:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Superintendência  			Regional da Receita Federal do Brasil da 4ª RF</p>  		</td>  		<td>  			<p>SRRF04</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>DRF  			– Natal (RN)</p>  		</td>  		<td>  			<p>DRF/NAT</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Caicó (RN)</p>  		</td>  		<td>  			<p>ARF/CCO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			- Currais Novos (RN)</p>  		</td>  		<td>  			<p>ARF/CNS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IRF  			– Natal (RN)</p>  		</td>  		<td>  			<p>IRF/NAT</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Superintendência Regional da Receita Federal do Brasil da 4ª RF</td><td>SRRF04</td></tr>
+<tr><td colspan="2">DRF – Natal (RN)</td><td>DRF/NAT</td></tr>
+<tr><td rowspan="3"></td><td>ARF – Caicó (RN)</td><td>ARF/CCO</td></tr>
+<tr><td>ARF - Currais Novos (RN)</td><td>ARF/CNS</td></tr>
+<tr><td>IRF – Natal (RN)</td><td>IRF/NAT</td></tr>
+</table>
 
 **Art. 2º.** Esta Portaria entra em vigor 45 dias após a data de sua publicação.
 

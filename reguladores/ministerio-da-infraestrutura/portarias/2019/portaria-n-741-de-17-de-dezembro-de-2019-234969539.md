@@ -295,7 +295,14 @@ DA EQUIVALÊNCIA DOS CARGOS EM COMISSÃO
 
 TABELA DE EQUIVALÊNCIA (CORRELAÇÃO) DE CARGOS COMISSIONADOS DA VALEC
 
-<table><tr></tr><tr><td><p>CARGOS</p></td><td><p>NÍVEL HIERÁRQUICO</p></td><td><p>DAS</p></td></tr><tr><td><p>Diretor-Presidente</p></td><td><p>1 Nível</p></td><td><p>Natureza Especial - NE</p></td></tr><tr><td><p>Diretores</p></td><td><p>2 Nível</p></td><td><p>DAS 6</p></td></tr><tr><td><p>Chefes de Assessorias, Superintendentes, Gerente Geral, Ouvidor, Corregedor, Chefe de Gabinete e Assessor Parlamentar</p></td><td><p>3 Nível</p></td><td><p>DAS 5</p></td></tr><tr><td><p>Gerentes e Assessores</p></td><td><p>4 Nível</p></td><td><p>DAS 4</p></td></tr><tr><td><p>*</p></td><td><p>5 Nível</p></td><td><p>DAS 3</p></td></tr><tr><td><p>Secretária</p></td><td><p>6 Nível</p></td><td><p>DAS 2</p></td></tr></table>
+| CARGOS | NÍVEL HIERÁRQUICO | DAS |
+| --- | --- | --- |
+| Diretor-Presidente | 1 Nível | Natureza Especial - NE |
+| Diretores | 2 Nível | DAS 6 |
+| Chefes de Assessorias, Superintendentes, Gerente Geral, Ouvidor, Corregedor, Chefe de Gabinete e Assessor Parlamentar | 3 Nível | DAS 5 |
+| Gerentes e Assessores | 4 Nível | DAS 4 |
+| \* | 5 Nível | DAS 3 |
+| Secretária | 6 Nível | DAS 2 |
 
 \*para fins de equivalência da Lei nº 12.813/13, não há ocupantes de cargos ou empregos equivalentes ao 5º Nível na VALEC.
 

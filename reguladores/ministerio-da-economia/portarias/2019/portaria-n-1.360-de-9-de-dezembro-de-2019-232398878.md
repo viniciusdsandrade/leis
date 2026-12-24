@@ -25,13 +25,111 @@ O SECRETÁRIO ESPECIAL DE PREVIDÊNCIA E TRABALHO, no uso das atribuições que 
 
 **Art. 2º** De acordo com a Portaria da Secretaria de Inspeção do Trabalho - SIT nº 787, de 27 de novembro de 2018, a NR-20 e seus anexos serão interpretados conforme o disposto na tabela abaixo:
 
-<table><tr></tr><tr><td><p>Regulamento</p></td><td><p>Tipificação</p></td></tr><tr><td><p>NR-20</p></td><td><p>NR Especial</p></td></tr><tr><td><p>Anexo I</p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p>Tipo 2</p></td></tr></table>
+| Regulamento | Tipificação |
+| --- | --- |
+| NR-20 | NR Especial |
+| Anexo I | Tipo 1 |
+| Anexo II | Tipo 1 |
+| Anexo III | Tipo 2 |
 
 **Art. 3º** O Anexo II da Norma Regulamentadora nº 28 - Fiscalização e Penalidades, aprovada pela Portaria da Secretaria Especial de Previdência e Trabalho - SEPRT nº 1.067, de 23 de setembro de 2019, passa a vigorar com as seguintes alterações:
 
 ...............
 
-<table><tr></tr><tr><td><p>NR 20 (120.000-0)</p></td></tr><tr><td><p>Item/Subitem</p></td><td><p>Código</p></td><td><p>Infração</p></td><td><p>Tipo</p></td></tr><tr><td><p>20.5.1</p></td><td><p>220218-2</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.5.2, alínea "a", "b", "c", "d", "e" e "f"</p></td><td><p>220219-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.5.2.1</p></td><td><p>220220-4</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.5.2.2</p></td><td><p>220221-2</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.5.3</p></td><td><p>220222-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.5.4</p></td><td><p>220223-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.5.5</p></td><td><p>220224-7</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.5.6, alíneas "a" e "b"</p></td><td><p>220225-5</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.6.1, alíneas "a", "b", "c", "d" e "e"</p></td><td><p>220226-3</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.6.2 e 20.6.2.1</p></td><td><p>220227-1</p></td><td><p>1</p></td><td><p>S</p></td></tr><tr><td><p>20.6.3 e 20.6.3.1</p></td><td><p>220228-0</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.7.1 e 20.7.2</p></td><td><p>220229-8</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.7.2.1 e 20.7.2.2</p></td><td><p>220230-1</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.7.3, 20.7.4 e 20.7.4.1</p></td><td><p>220231-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.7.5, alíneas "a", "b", "c", "d" e "e"</p></td><td><p>220232-8</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.7.6 e 20.7.6.1</p></td><td><p>220301-4</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.8.1</p></td><td><p>220233-6</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.8.2</p></td><td><p>220234-4</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.8.3</p></td><td><p>220235-2</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.9.1 e 20.9.2, alíneas "a", "b", "c", "d" e "e"</p></td><td><p>220236-0</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.9.1.1</p></td><td><p>220237-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.9.3 e 20.9.3.1</p></td><td><p>220238-7</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.10.1</p></td><td><p>220239-5</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.10.2, alíneas "a", "b", "c", "d", "e" e "f"</p></td><td><p>220240-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.3</p></td><td><p>220241-7</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.4, alíneas "a", "b", "c", "d" e "e"</p></td><td><p>220242-5</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.5</p></td><td><p>220243-3</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.6 e 20.10.6.1</p></td><td><p>220244-1</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.7 e 20.10.7.1</p></td><td><p>220245-0</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.10.8</p></td><td><p>220246-8</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.9</p></td><td><p>220247-6</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.10.10</p></td><td><p>220248-4</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.11.1</p></td><td><p>220249-2</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.11.2</p></td><td><p>220250-6</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.11.3 e 20.11.3.1</p></td><td><p>220251-4</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.11.4</p></td><td><p>220252-2</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.12.1</p></td><td><p>220253-0</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.12.2 e 20.12.3</p></td><td><p>220254-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.3.1</p></td><td><p>220255-7</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.12.4</p></td><td><p>220256-5</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.12.5</p></td><td><p>220257-3</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.6</p></td><td><p>220258-1</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.7</p></td><td><p>220259-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.8</p></td><td><p>220260-3</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.9 e 20.12.9.1, alíneas "a", "b", "c" e "d"</p></td><td><p>220261-1</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.12.10, 20.12.11 e 20.12.12</p></td><td><p>220262-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.13</p></td><td><p>220263-8</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.12.14</p></td><td><p>220264-6</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.12.15</p></td><td><p>220265-4</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.13.1</p></td><td><p>220266-2</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.13.2</p></td><td><p>220267-0</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.13.3</p></td><td><p>220268-9</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.13.4</p></td><td><p>220269-7</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.13.5</p></td><td><p>220270-0</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.14.1 e 20.14.2, alíneas "a", "b" e "c"</p></td><td><p>220271-9</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.14.3</p></td><td><p>220272-7</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.14.4 e 20.14.4.1</p></td><td><p>220273-5</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.14.5</p></td><td><p>220274-3</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.15.1</p></td><td><p>220275-1</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.15.2</p></td><td><p>220276-0</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.15.3</p></td><td><p>220277-8</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.15.4</p></td><td><p>220278-6</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.15.5, 20.15.5.1, 20.15.5.2 e 20.15.5.2.1</p></td><td><p>220279-4</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.15.6</p></td><td><p>220280-8</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.15.7</p></td><td><p>220302-2</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>20.16.1, alíneas "a", "b" e "c", e 20.16.1.1, alíneas "a", "b", "c", "d", "e" e "f"</p></td><td><p>220303-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.16.2</p></td><td><p>220281-6</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.17.2.1</p></td><td><p>220282-4</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.17.2.2</p></td><td><p>220283-2</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>20.17.2.3</p></td><td><p>220284-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.17.3.1</p></td><td><p>220285-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>20.17.3.2</p></td><td><p>220286-7</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>NR 20 - Anexo II</p></td></tr><tr><td><p>Item/Subitem</p></td><td><p>Código</p></td><td><p>Infração</p></td><td><p>Tipo</p></td></tr><tr><td><p>1, alíneas "a", "b", "c" e "d"</p></td><td><p>220304-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>1.1</p></td><td><p>220287-5</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>2, alíneas "a", "b", "c" e "d"</p></td><td><p>220288-3</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>2.1</p></td><td><p>220289-1</p></td><td><p>2</p></td><td><p>S</p></td></tr><tr><td><p>3.1</p></td><td><p>220290-5</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>NR 20 - Anexo III</p></td></tr><tr><td><p>Item/Subitem</p></td><td><p>Código</p></td><td><p>Infração</p></td><td><p>Tipo</p></td></tr><tr><td><p>1</p></td><td><p>220291-3</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>2.1</p></td><td><p>220292-1</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>2.1, alínea "a"</p></td><td><p>220293-0</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>2.1, alínea "b"</p></td><td><p>220294-8</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>2.1, alínea "c"</p></td><td><p>220295-6</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>2.1, alínea "d"</p></td><td><p>220296-4</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>2.1, alíneas "e", "f", "g", "h", "i", "j", "k" e "l"</p></td><td><p>220297-2</p></td><td><p>4</p></td><td><p>S</p></td></tr><tr><td><p>2.2</p></td><td><p>220298-0</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>2.3</p></td><td><p>220299-9</p></td><td><p>3</p></td><td><p>S</p></td></tr><tr><td><p>3</p></td><td><p>220300-6</p></td><td><p>3</p></td><td><p>S</p></td></tr></table>
+| NR 20 (120.000-0) |  |  |  |
+| --- | --- | --- | --- |
+| Item/Subitem | Código | Infração | Tipo |
+| 20.5.1 | 220218-2 | 4 | S |
+| 20.5.2, alínea "a", "b", "c", "d", "e" e "f" | 220219-0 | 3 | S |
+| 20.5.2.1 | 220220-4 | 3 | S |
+| 20.5.2.2 | 220221-2 | 3 | S |
+| 20.5.3 | 220222-0 | 3 | S |
+| 20.5.4 | 220223-9 | 3 | S |
+| 20.5.5 | 220224-7 | 4 | S |
+| 20.5.6, alíneas "a" e "b" | 220225-5 | 3 | S |
+| 20.6.1, alíneas "a", "b", "c", "d" e "e" | 220226-3 | 3 | S |
+| 20.6.2 e 20.6.2.1 | 220227-1 | 1 | S |
+| 20.6.3 e 20.6.3.1 | 220228-0 | 2 | S |
+| 20.7.1 e 20.7.2 | 220229-8 | 4 | S |
+| 20.7.2.1 e 20.7.2.2 | 220230-1 | 3 | S |
+| 20.7.3, 20.7.4 e 20.7.4.1 | 220231-0 | 3 | S |
+| 20.7.5, alíneas "a", "b", "c", "d" e "e" | 220232-8 | 3 | S |
+| 20.7.6 e 20.7.6.1 | 220301-4 | 3 | S |
+| 20.8.1 | 220233-6 | 3 | S |
+| 20.8.2 | 220234-4 | 3 | S |
+| 20.8.3 | 220235-2 | 3 | S |
+| 20.9.1 e 20.9.2, alíneas "a", "b", "c", "d" e "e" | 220236-0 | 4 | S |
+| 20.9.1.1 | 220237-9 | 3 | S |
+| 20.9.3 e 20.9.3.1 | 220238-7 | 4 | S |
+| 20.10.1 | 220239-5 | 4 | S |
+| 20.10.2, alíneas "a", "b", "c", "d", "e" e "f" | 220240-9 | 3 | S |
+| 20.10.3 | 220241-7 | 3 | S |
+| 20.10.4, alíneas "a", "b", "c", "d" e "e" | 220242-5 | 3 | S |
+| 20.10.5 | 220243-3 | 3 | S |
+| 20.10.6 e 20.10.6.1 | 220244-1 | 3 | S |
+| 20.10.7 e 20.10.7.1 | 220245-0 | 2 | S |
+| 20.10.8 | 220246-8 | 3 | S |
+| 20.10.9 | 220247-6 | 3 | S |
+| 20.10.10 | 220248-4 | 3 | S |
+| 20.11.1 | 220249-2 | 4 | S |
+| 20.11.2 | 220250-6 | 3 | S |
+| 20.11.3 e 20.11.3.1 | 220251-4 | 3 | S |
+| 20.11.4 | 220252-2 | 2 | S |
+| 20.12.1 | 220253-0 | 2 | S |
+| 20.12.2 e 20.12.3 | 220254-9 | 3 | S |
+| 20.12.3.1 | 220255-7 | 2 | S |
+| 20.12.4 | 220256-5 | 2 | S |
+| 20.12.5 | 220257-3 | 3 | S |
+| 20.12.6 | 220258-1 | 3 | S |
+| 20.12.7 | 220259-0 | 3 | S |
+| 20.12.8 | 220260-3 | 3 | S |
+| 20.12.9 e 20.12.9.1, alíneas "a", "b", "c" e "d" | 220261-1 | 2 | S |
+| 20.12.10, 20.12.11 e 20.12.12 | 220262-0 | 3 | S |
+| 20.12.13 | 220263-8 | 3 | S |
+| 20.12.14 | 220264-6 | 2 | S |
+| 20.12.15 | 220265-4 | 2 | S |
+| 20.13.1 | 220266-2 | 4 | S |
+| 20.13.2 | 220267-0 | 4 | S |
+| 20.13.3 | 220268-9 | 4 | S |
+| 20.13.4 | 220269-7 | 4 | S |
+| 20.13.5 | 220270-0 | 4 | S |
+| 20.14.1 e 20.14.2, alíneas "a", "b" e "c" | 220271-9 | 4 | S |
+| 20.14.3 | 220272-7 | 4 | S |
+| 20.14.4 e 20.14.4.1 | 220273-5 | 4 | S |
+| 20.14.5 | 220274-3 | 4 | S |
+| 20.15.1 | 220275-1 | 4 | S |
+| 20.15.2 | 220276-0 | 4 | S |
+| 20.15.3 | 220277-8 | 4 | S |
+| 20.15.4 | 220278-6 | 2 | S |
+| 20.15.5, 20.15.5.1, 20.15.5.2 e 20.15.5.2.1 | 220279-4 | 3 | S |
+| 20.15.6 | 220280-8 | 3 | S |
+| 20.15.7 | 220302-2 | 4 | S |
+| 20.16.1, alíneas "a", "b" e "c", e 20.16.1.1, alíneas "a", "b", "c", "d", "e" e "f" | 220303-0 | 3 | S |
+| 20.16.2 | 220281-6 | 3 | S |
+| 20.17.2.1 | 220282-4 | 2 | S |
+| 20.17.2.2 | 220283-2 | 2 | S |
+| 20.17.2.3 | 220284-0 | 3 | S |
+| 20.17.3.1 | 220285-9 | 3 | S |
+| 20.17.3.2 | 220286-7 | 2 | S |
+| NR 20 - Anexo II |  |  |  |
+| Item/Subitem | Código | Infração | Tipo |
+| 1, alíneas "a", "b", "c" e "d" | 220304-9 | 3 | S |
+| 1.1 | 220287-5 | 2 | S |
+| 2, alíneas "a", "b", "c" e "d" | 220288-3 | 3 | S |
+| 2.1 | 220289-1 | 2 | S |
+| 3.1 | 220290-5 | 3 | S |
+| NR 20 - Anexo III |  |  |  |
+| Item/Subitem | Código | Infração | Tipo |
+| 1 | 220291-3 | 3 | S |
+| 2.1 | 220292-1 | 4 | S |
+| 2.1, alínea "a" | 220293-0 | 4 | S |
+| 2.1, alínea "b" | 220294-8 | 4 | S |
+| 2.1, alínea "c" | 220295-6 | 4 | S |
+| 2.1, alínea "d" | 220296-4 | 4 | S |
+| 2.1, alíneas "e", "f", "g", "h", "i", "j", "k" e "l" | 220297-2 | 4 | S |
+| 2.2 | 220298-0 | 3 | S |
+| 2.3 | 220299-9 | 3 | S |
+| 3 | 220300-6 | 3 | S |
 
 ...............
 
@@ -131,7 +229,53 @@ b) às edificações residenciais unifamiliares.
 
 Tabela 1
 
-<table><tr></tr><tr><td><p>Classe I</p></td></tr><tr><td><p>a) Quanto à atividade:</p><p>a.1 - postos de serviço com inflamáveis e/ou líquidos combustíveis.</p><p>a.2 - atividades de distribuição canalizada de gases inflamáveis em instalações com Pressão Máxima de Trabalho Admissível - PMTA limitada a 18,0 kgf/cm2.</p></td></tr><tr><td><p>b) Quanto à capacidade de armazenamento, de forma permanente e/ou transitória:</p><p>b.1 - gases inflamáveis: acima de 2 ton até 60 ton;</p><p>b.2 - líquidos inflamáveis e/ou combustíveis: acima de 10 m³até 5.000 m³.</p></td></tr><tr><td></td></tr><tr><td><p>Classe II</p></td></tr><tr><td><p>a) Quanto à atividade:</p><p>a.1 - engarrafadoras de gases inflamáveis;</p><p>a.2 - atividades de transporte dutoviário de gases e líquidos inflamáveis e/ou combustíveis.</p><p>a.3 - atividades de distribuição canalizada de gases inflamáveis em instalações com Pressão Máxima de Trabalho Admissível - PMTA acima de 18,0 kgf/cm2.</p></td></tr><tr><td><p>b) Quanto à capacidade de armazenamento, de forma permanente e/ou transitória:</p><p>b.1 - gases inflamáveis: acima de 60 ton até 600 ton;</p><p>b.2 - líquidos inflamáveis e/ou combustíveis: acima de 5.000 m³até 50.000 m³.</p></td></tr><tr><td></td></tr><tr><td><p>Classe III</p></td></tr><tr><td><p>a) Quanto à atividade:</p><p>a.1 - refinarias;</p><p>a.2 - unidades de processamento de gás natural;</p><p>a.3 - instalações petroquímicas;</p><p>a.4 - usinas de fabricação de etanol.</p></td></tr><tr><td><p>b) Quanto à capacidade de armazenamento, de forma permanente e/ou transitória:</p><p>b.1 - gases inflamáveis: acima de 600 ton;</p><p>b.2 - líquidos inflamáveis e/ou combustíveis: acima de 50.000 m³.</p></td></tr></table>
+Classe I
+
+a) Quanto à atividade:
+
+a.1 - postos de serviço com inflamáveis e/ou líquidos combustíveis.
+
+a.2 - atividades de distribuição canalizada de gases inflamáveis em instalações com Pressão Máxima de Trabalho Admissível - PMTA limitada a 18,0 kgf/cm2.
+
+b) Quanto à capacidade de armazenamento, de forma permanente e/ou transitória:
+
+b.1 - gases inflamáveis: acima de 2 ton até 60 ton;
+
+b.2 - líquidos inflamáveis e/ou combustíveis: acima de 10 m³até 5.000 m³.
+
+Classe II
+
+a) Quanto à atividade:
+
+a.1 - engarrafadoras de gases inflamáveis;
+
+a.2 - atividades de transporte dutoviário de gases e líquidos inflamáveis e/ou combustíveis.
+
+a.3 - atividades de distribuição canalizada de gases inflamáveis em instalações com Pressão Máxima de Trabalho Admissível - PMTA acima de 18,0 kgf/cm2.
+
+b) Quanto à capacidade de armazenamento, de forma permanente e/ou transitória:
+
+b.1 - gases inflamáveis: acima de 60 ton até 600 ton;
+
+b.2 - líquidos inflamáveis e/ou combustíveis: acima de 5.000 m³até 50.000 m³.
+
+Classe III
+
+a) Quanto à atividade:
+
+a.1 - refinarias;
+
+a.2 - unidades de processamento de gás natural;
+
+a.3 - instalações petroquímicas;
+
+a.4 - usinas de fabricação de etanol.
+
+b) Quanto à capacidade de armazenamento, de forma permanente e/ou transitória:
+
+b.1 - gases inflamáveis: acima de 600 ton;
+
+b.2 - líquidos inflamáveis e/ou combustíveis: acima de 50.000 m³.
 
 20.4.1.1 Para critérios de classificação, o tipo de atividade enunciada possui prioridade sobre a capacidade de armazenamento.
 
@@ -519,11 +663,22 @@ Critérios para Capacitação dos Trabalhadores e Conteúdo Programático
 
 Tabela 1 - Critérios para Capacitação
 
-<table><tr></tr><tr><td><p>Atividade Classe</p></td><td><p>Instalação Classe I</p></td><td><p>Instalação Classe II</p></td><td><p>Instalação Classe III</p></td></tr><tr><td><p>Específica, pontual e de curta duração</p></td><td><p>Curso Básico (4 horas)</p></td><td><p>Curso Básico (6 horas)</p></td><td><p>Curso Básico (8 horas)</p></td></tr><tr><td><p>Manutenção e inspeção</p></td><td><p>Curso Intermediário (12 horas)</p></td><td><p>Curso Intermediário (14 horas)</p></td><td><p>Curso Intermediário (16 horas)</p></td></tr><tr><td><p>Operação e atendimento a emergências</p></td><td><p>Curso Intermediário (12 horas)</p></td><td><p>Curso Avançado I (20 horas)</p></td><td><p>Curso Avançado II (32 horas)</p></td></tr><tr><td><p>Segurança e saúde no trabalho</p></td><td><p>-</p></td><td><p>Curso Específico (14 horas)</p></td><td><p>Curso Específico (16 horas)</p></td></tr></table>
+| Atividade Classe | Instalação Classe I | Instalação Classe II | Instalação Classe III |
+| --- | --- | --- | --- |
+| Específica, pontual e de curta duração | Curso Básico (4 horas) | Curso Básico (6 horas) | Curso Básico (8 horas) |
+| Manutenção e inspeção | Curso Intermediário (12 horas) | Curso Intermediário (14 horas) | Curso Intermediário (16 horas) |
+| Operação e atendimento a emergências | Curso Intermediário (12 horas) | Curso Avançado I (20 horas) | Curso Avançado II (32 horas) |
+| Segurança e saúde no trabalho | - | Curso Específico (14 horas) | Curso Específico (16 horas) |
 
 Tabela 2 - Critérios para Atualização
 
-<table><tr></tr><tr><td><p>Curso</p></td><td><p>Periodicidade</p></td><td><p>Carga Horária</p></td></tr><tr><td><p>Básico</p></td><td><p>Trienal</p></td><td><p>4 horas</p></td></tr><tr><td><p>Intermediário</p></td><td><p>Classe I</p></td><td><p>Classe II</p></td><td><p>Classe III</p></td><td><p>4 horas</p></td></tr><tr><td></td><td><p>Trienal</p></td><td><p>Bienal</p></td><td><p>Bienal</p></td><td></td></tr><tr><td><p>Avançado I</p></td><td><p>Bienal</p></td><td><p>4 horas</p></td></tr><tr><td><p>Avançado II</p></td><td><p>Anual</p></td><td><p>4 horas</p></td></tr></table>
+| Curso | Periodicidade | Carga Horária |  |  |
+| --- | --- | --- | --- | --- |
+| Básico | Trienal | 4 horas |  |  |
+| Intermediário | Classe I | Classe II | Classe III | 4 horas |
+|  | Trienal | Bienal | Bienal |  |
+| Avançado I | Bienal | 4 horas |  |  |
+| Avançado II | Anual | 4 horas |  |  |
 
 Conteúdo programático
 
@@ -685,7 +840,12 @@ d) as medidas para atuação em situação de emergência.
 
 Tabela 3 - Critérios para o Curso Básico em instalações varejistas e atacadistas
 
-<table><tr></tr><tr><td><p>Capacidade armazenada (gases inflamáveis e/ou líquidos inflamáveis e/ou combustíveis)</p></td><td><p>Nº de trabalhadores treinados</p></td></tr><tr><td><p>Acima de 1 ton até 5 ton e/ou acima de 1 m³ até 9 m³</p></td><td><p>mínimo: 2</p></td></tr><tr><td><p>Acima de 5 ton até 10 ton e/ou acima de 9 m³ até 42 m³</p></td><td><p>mínimo: 3</p></td></tr><tr><td><p>Acima de 10 ton até 20 ton e/ou acima de 42 m³ até 84 m³</p></td><td><p>mínimo: 4</p></td></tr><tr><td><p>Para cada 20 ton e/ou 84 m³</p></td><td><p>mais de 2 trabalhadores</p></td></tr></table>
+| Capacidade armazenada (gases inflamáveis e/ou líquidos inflamáveis e/ou combustíveis) | Nº de trabalhadores treinados |
+| --- | --- |
+| Acima de 1 ton até 5 ton e/ou acima de 1 m³ até 9 m³ | mínimo: 2 |
+| Acima de 5 ton até 10 ton e/ou acima de 9 m³ até 42 m³ | mínimo: 3 |
+| Acima de 10 ton até 20 ton e/ou acima de 42 m³ até 84 m³ | mínimo: 4 |
+| Para cada 20 ton e/ou 84 m³ | mais de 2 trabalhadores |
 
 3\. Aplica-se o disposto nos itens 2 e 2.1 deste Anexo para a instalação de armazenamento de recipientes de até 20 (vinte) litros, fechados ou lacrados de fabricação, contendo líquidos inflamáveis e/ou combustíveis até o limite máximo de 10.000 m³ (dez mil metros cúbicos) e de gases inflamáveis até o limite máximo de 1.200 (mil e duzentas) toneladas, desde que a instalação de armazenamento esteja separada por parede da instalação onde ocorre a fabricação, envase e embalagem do produto a ser armazenado.
 

@@ -27,4 +27,9 @@ DAMARES REGINA ALVES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERENTE</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI/MMFDH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E.R.B.</p></td>      <td rowspan="1" colspan="1"><p> 00135.200751/2019-17 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G.L.S.</p></td>      <td rowspan="1" colspan="1"><p> 00135.209033/2019-14 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R.B.L.</p></td>      <td rowspan="1" colspan="1"><p> 00135.218250/2018-14 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M.F.C.</p></td>      <td rowspan="1" colspan="1"><p> 00135.209381/2019-83 </p></td>     </tr>    </tbody>   </table>
+| REQUERENTE | PROCESSO SEI/MMFDH |
+| --- | --- |
+| E.R.B. | 00135.200751/2019-17 |
+| G.L.S. | 00135.209033/2019-14 |
+| R.B.L. | 00135.218250/2018-14 |
+| M.F.C. | 00135.209381/2019-83 |

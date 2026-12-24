@@ -25,6 +25,10 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 008 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitada a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>EDUARDO RAMON TEOBALDO VILLAR 05649205680</p> </td> <td> <p>16.704.281/0001-01</p> </td> <td> <p>Rua Fatima Lucia Ribeiro Bonnacorsi, 84</p> <p>Maristela</p> <p>Santa Rita do Sapucaí - MG</p> <p>CEP: 37.540-000</p> </td> </tr><tr><td> <p>l. m. gomes me</p> </td> <td> <p>11.637.583/0001-82</p> </td> <td> <p>Rua Dr. Teofilo Ribeiro de Andrade, 534</p> <p>Centro</p> <p>São João da Boa Vista – SP</p> <p>CEP: 13.870-210</p> </td> </tr><tr><td> <p>pos integrated solutions do brasil comércio e serviços de informática s.a</p> </td> <td> <p>00.531.968/0001-44</p> </td> <td> <p>Rua Clodomiro Amazonas, 249</p> <p>10º andar – Conjunto 104, 105, 106</p> <p>Itaim Bibi</p> <p>São Paulo – SP</p> <p>CEP: 04.537-010</p> <p> </p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| EDUARDO RAMON TEOBALDO VILLAR 05649205680 | 16.704.281/0001-01 | Rua Fatima Lucia Ribeiro Bonnacorsi, 84<br>Maristela<br>Santa Rita do Sapucaí - MG<br>CEP: 37.540-000 |
+| l. m. gomes me | 11.637.583/0001-82 | Rua Dr. Teofilo Ribeiro de Andrade, 534<br>Centro<br>São João da Boa Vista – SP<br>CEP: 13.870-210 |
+| pos integrated solutions do brasil comércio e serviços de informática s.a | 00.531.968/0001-44 | Rua Clodomiro Amazonas, 249<br>10º andar – Conjunto 104, 105, 106<br>Itaim Bibi<br>São Paulo – SP<br>CEP: 04.537-010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

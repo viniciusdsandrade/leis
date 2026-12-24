@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.124946/2023-96</p></td>      <td rowspan="1" colspan="1"><p>XXX.474.033-XX</p></td>      <td rowspan="1" colspan="1"><p>PAULO GUTEMBERG MENDES ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>3305736</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>07/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.124946/2023-96 | XXX.474.033-XX | PAULO GUTEMBERG MENDES ALMEIDA | 3305736 | RJ | RIO DE JANEIRO | 07/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.124946/2023-96</p></td>      <td rowspan="1" colspan="1"><p>XXX.474.033-XX</p></td>      <td rowspan="1" colspan="1"><p>PAULO GUTEMBERG MENDES ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>5105770</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>JAURU</p></td>      <td rowspan="1" colspan="1"><p>01/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.124946/2023-96 | XXX.474.033-XX | PAULO GUTEMBERG MENDES ALMEIDA | 5105770 | MT | JAURU | 01/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

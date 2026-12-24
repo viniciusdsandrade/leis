@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69680/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69680/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69680"
-sha256_texto: "b69ae219f13584ab91e8caaaad28ed95c60c81d3307cb4caf4cc3dc9c4d8ceba"
+sha256_texto: "81686331260dc1a97c2cb9bbb7dd5edf4e5d93d297ec7d5ec1ec47bb197ca404"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ARF/MCS nº 14, de 18 de novembro de 2015
@@ -27,7 +27,11 @@ Art.1~~º~~ Declarar o CANCELAMENTO de ofício das inscrições abaixo relaciona
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>TITULAR</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>075.215.158-46</p>  			</td>  			<td>  				<p>ROSA  				MARIA DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>164.687.998-80</p>  			</td>  			<td>  				<p>ROSA  				MARIA DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>164.765.358-46</p>  			</td>  			<td>  				<p>ROSA  				MARIA DE LIMA</p>  			</td>  		</tr>  	</table>
+| CPF | TITULAR |
+| --- | --- |
+| 075.215.158-46 | ROSA MARIA DE LIMA |
+| 164.687.998-80 | ROSA MARIA DE LIMA |
+| 164.765.358-46 | ROSA MARIA DE LIMA |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data da sua publicação.
 

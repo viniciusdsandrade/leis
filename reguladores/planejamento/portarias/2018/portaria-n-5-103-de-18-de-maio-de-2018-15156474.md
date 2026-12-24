@@ -21,7 +21,14 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DO MINISTÉRIO DO PLANEJAMENTO, DESENVOL
 
 **Art. 1º** Listar e autorizar a alienação onerosa dos bens abaixo relacionados, nos termos das Leis nos8.666, de 21 de junho de 1993, e 13.240, de 30 de dezembro de 2015, observando-se, no que couber, o disposto na Lei nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis, entre elas, a Instrução Normativa SPU nº 03, de 11 de agosto de 2010.
 
-<table><tr></tr><tr><td><p><strong>ITEM</strong></p></td><td><p><strong>ENDEREÇO</strong></p></td><td><p><strong>ÁREA(M²)</strong></p></td><td><p><strong>RIP</strong></p></td></tr><tr><td><p>01</p></td><td><p>SQN 113 Projeção 10 - Asa Norte - Brasília/DF</p></td><td><p>1.062,50</p></td><td><p>9701 32846.500-5</p></td></tr><tr><td><p>02</p></td><td><p>SQN 113 Projeção 11 - Asa Norte - Brasília/DF</p></td><td><p>1.062,50</p></td><td><p>9701 32844.500-4</p></td></tr><tr><td><p>03</p></td><td><p>SQN 114 Projeção 10 - Asa Norte - Brasília/DF</p></td><td><p>1.062,50</p></td><td><p>9701 28593.500-5</p></td></tr><tr><td><p>04</p></td><td><p>SHIS QL 12 Conjunto 13 Lote 7 - Lago Sul - Brasília/DF</p></td><td><p>1.600,00</p></td><td><p>9701 17255.500-2</p></td></tr><tr><td><p>05</p></td><td><p>Setor de Grandes Áreas Sul - SGAS 903, Lote 77 - Asa Sul - Brasília/DF</p></td><td><p>9.977,00</p></td><td><p>9701 17451.500-8</p></td></tr><tr><td><p>06</p></td><td><p>SGO Quadra 04 Lote 12 - Asa Norte - Brasília/DF</p></td><td><p>3.600,00</p></td><td><p>9701 17571.500-0</p></td></tr></table>
+| **ITEM** | **ENDEREÇO** | **ÁREA(M²)** | **RIP** |
+| --- | --- | --- | --- |
+| 01 | SQN 113 Projeção 10 - Asa Norte - Brasília/DF | 1.062,50 | 9701 32846.500-5 |
+| 02 | SQN 113 Projeção 11 - Asa Norte - Brasília/DF | 1.062,50 | 9701 32844.500-4 |
+| 03 | SQN 114 Projeção 10 - Asa Norte - Brasília/DF | 1.062,50 | 9701 28593.500-5 |
+| 04 | SHIS QL 12 Conjunto 13 Lote 7 - Lago Sul - Brasília/DF | 1.600,00 | 9701 17255.500-2 |
+| 05 | Setor de Grandes Áreas Sul - SGAS 903, Lote 77 - Asa Sul - Brasília/DF | 9.977,00 | 9701 17451.500-8 |
+| 06 | SGO Quadra 04 Lote 12 - Asa Norte - Brasília/DF | 3.600,00 | 9701 17571.500-0 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

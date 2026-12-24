@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50754/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50754"
-sha256_texto: "850b1cfd42fc289b83b4bb19bd095b865bd1654d0043b5f4a46c2baffd57b7d5"
+sha256_texto: "66f791bc856ff1f4153cc42898f2dc531d81d76de075893b5ea426075544fe56"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 12, de 17 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Cancelada a inscrição no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>LUIZ ANTONIO BASTOS DE MENEZES </p>    </td>    <td>    <p>485.671.590-91 </p>    </td>    <td>    <p>11065.001743/2009-13 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LUIZ ANTONIO BASTOS DE MENEZES | 485.671.590-91 | 11065.001743/2009-13 |
 
 **Art. 2º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

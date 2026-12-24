@@ -33,19 +33,36 @@ I - relativamente à gasolina automotiva e álcool anidro:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva e Álcool Anidro     </p>    </td>   </tr><tr><td rowspan="2">               <p>      Internas     </p>    </td>    <td rowspan="2">               <p>      Interestaduais     </p>    </td>   </tr><tr></tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      39,39%     </p>    </td>    <td>               <p>      85,86%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      22,30%     </p>    </td>    <td>               <p>      74,71%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>PE</td><td>39,39%</td><td>85,86%</td></tr>
+<tr><td>RJ</td><td>22,30%</td><td>74,71%</td></tr>
+</table>
 
 II - relativamente ao álcool hidratado:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">               <p>     </p>     <p>      UF     </p>    </td>    <td colspan="2">               <p>      Álcool Hidratado     </p>    </td>   </tr><tr><td colspan="2">               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      Alíquota 7%     </p>    </td>    <td>               <p>      Alíquota 12%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      80,40%     </p>    </td>    <td>               <p>      70,70%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      59,57%     </p>    </td>    <td>               <p>      51,00%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Álcool Hidratado</td></tr>
+<tr><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>GO</td><td>80,40%</td><td>70,70%</td></tr>
+<tr><td>RJ</td><td>59,57%</td><td>51,00%</td></tr>
+</table>
 
 III - relativamente ao óleo combustível:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Óleo Combustível     </p>    </td>   </tr><tr><td rowspan="2">               <p>      Internas     </p>    </td>    <td rowspan="2">               <p>      Interestaduais     </p>    </td>   </tr><tr></tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      10,54%     </p>    </td>    <td>               <p>      34,80%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>RJ</td><td>10,54%</td><td>34,80%</td></tr>
+</table>
 
 Cláusula segunda
 
@@ -53,7 +70,16 @@ Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      105,85%     </p>    </td>    <td>               <p>      174,20%     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      108,05%     </p>    </td>    <td>               <p>      177,39%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      107,77%     </p>    </td>    <td>               <p>      177,03%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      119,51%     </p>    </td>    <td>               <p>      192,68%     </p>    </td>   </tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      105,09%     </p>    </td>    <td>               <p>      173,46%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      115,52%     </p>    </td>    <td>               <p>      187,35%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>AL</td><td>105,85%</td><td>174,20%</td></tr>
+<tr><td>AM</td><td>108,05%</td><td>177,39%</td></tr>
+<tr><td>BA</td><td>107,77%</td><td>177,03%</td></tr>
+<tr><td>MS</td><td>119,51%</td><td>192,68%</td></tr>
+<tr><td>PE</td><td>105,09%</td><td>173,46%</td></tr>
+<tr><td>SC</td><td>115,52%</td><td>187,35%</td></tr>
+</table>
 
 Cláusula terceira
 

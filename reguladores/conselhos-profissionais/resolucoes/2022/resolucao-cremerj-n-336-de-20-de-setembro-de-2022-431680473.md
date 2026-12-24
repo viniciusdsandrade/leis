@@ -121,7 +121,33 @@ Assinatura
 
 ## ANEXO II — Modelo proposto de sumário de óbito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>Data da IH:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de nascimento:</p></td>      <td rowspan="1" colspan="1"><p>Idade:</p></td>      <td rowspan="1" colspan="1"><p>Data do óbito:</p></td>      <td rowspan="1" colspan="1"><p>Hora do óbito:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo: ( ) F ( ) M</p></td>      <td rowspan="1" colspan="1"><p>Setor:</p></td>      <td rowspan="1" colspan="1"><p>Prontuário:</p></td>      <td rowspan="1" colspan="1"><p>Número da D.O:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Óbito de Mulher em Idade Fértil:</p><p>A morte ocorreu: ( ) Na Gravidez ( )No Parto ( ) No Aborto ( )Até 42 dias após o parto ( )De 43 dias a 1 anos após o parto ( )Não ocorreu nesse período ( )Ignorado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>I. Teve causa externa como causa básica? ( ) Não ( ) Sim (encaminhar para IML com história da admissão na unidade) Quando se tratar de pessoa não identificada, preencher o campo abaixo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Pessoa não Identificada:</p><p>Estatura ou medida: _______________________ Cor e Idade Presumida: ___________________________________</p><p>Sinais Aparentes: __________________________________________________________________________________</p><p>Vestuário ou qualquer outra indicação que possa, no futuro, auxiliar no reconhecimento do falecido: _______________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>II. Causa básica da morte (evento inicial da cadeia de eventos que levou ao óbito):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>B.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>C.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>D.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>III. Condições contribuintes para a causa básica da morte, que não estão na cadeia acima:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>III. Óbito de agravo de notificação compulsória? ( ) Não ( ) Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>IV. Descrever sumário da admissão, evolução e desfecho:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Revisor: Data:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nome:</td><td>Data da IH:</td></tr>
+<tr><td>Data de nascimento:</td><td>Idade:</td><td>Data do óbito:</td><td>Hora do óbito:</td></tr>
+<tr><td>Sexo: ( ) F ( ) M</td><td>Setor:</td><td>Prontuário:</td><td>Número da D.O:</td></tr>
+<tr><td colspan="4">Óbito de Mulher em Idade Fértil:<br>A morte ocorreu: ( ) Na Gravidez ( )No Parto ( ) No Aborto ( )Até 42 dias após o parto ( )De 43 dias a 1 anos após o parto ( )Não ocorreu nesse período ( )Ignorado</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">I. Teve causa externa como causa básica? ( ) Não ( ) Sim (encaminhar para IML com história da admissão na unidade) Quando se tratar de pessoa não identificada, preencher o campo abaixo.</td></tr>
+<tr><td colspan="4">Pessoa não Identificada:<br>Estatura ou medida: _______________________ Cor e Idade Presumida: ___________________________________<br>Sinais Aparentes: __________________________________________________________________________________<br>Vestuário ou qualquer outra indicação que possa, no futuro, auxiliar no reconhecimento do falecido: _______________</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">II. Causa básica da morte (evento inicial da cadeia de eventos que levou ao óbito):</td></tr>
+<tr><td colspan="4">A.</td></tr>
+<tr><td colspan="4">B.</td></tr>
+<tr><td colspan="4">C.</td></tr>
+<tr><td colspan="4">D.</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">III. Condições contribuintes para a causa básica da morte, que não estão na cadeia acima:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">III. Óbito de agravo de notificação compulsória? ( ) Não ( ) Sim</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">IV. Descrever sumário da admissão, evolução e desfecho:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">Revisor: Data:</td></tr>
+</table>
 
 RIO DE JANEIRO [Estado]. Resolução SES nº 1.864, de 25 de junho de 2019. Dispõe Sobre a Relação de Doenças e Agravos de Notificação Compulsória e Vigilância Sentinela e Revoga a Resolução SES Nº 674, de 12 de julho de 2013. Diário Oficial Do Estado do Rio de Janeiro, 16 jul. 2013.
 
@@ -129,11 +155,84 @@ ANEXO III - Ficha de revisão de óbito
 
 Comissão de Revisão de Óbito / Núcleo de Segurança do Paciente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p></td>      <td rowspan="1" colspan="3"><p>Data da IH: ___/___/____</p></td>      <td rowspan="1" colspan="1"><p>Dias de internação (setor):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Data de nascimento:</p></td>      <td rowspan="1" colspan="1"><p>Idade:</p></td>      <td rowspan="1" colspan="3"><p>Data do óbito: ___/___/____</p></td>      <td rowspan="1" colspan="1"><p>Número da D.O:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sexo: ( ) F ( ) M</p></td>      <td rowspan="1" colspan="1"><p>Setor:</p></td>      <td rowspan="1" colspan="3"><p>Prontuário:</p></td>      <td rowspan="1" colspan="1"><p>Sumário de óbito: ( )sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>INVESTIGAÇÃO DO ÓBITO (coordenador da área onde ocorreu o óbito)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Causa básica da morte (como no atestado):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Instruções da Análise: Faça a revisão do prontuário do paciente e responda cada uma das perguntas na coluna sim ou não.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="3"><p>PERGUNTA</p></td>      <td rowspan="1" colspan="1"><p>sim</p></td>      <td rowspan="1" colspan="1"><p>não</p></td>      <td rowspan="1" colspan="1"><p>Observações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="3"><p>A causa do óbito foi reconhecida?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="3"><p>As medidas foram adequadas e oportunas?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="3"><p>Há registro no prontuário de manifestação da causa?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="3"><p>Foram observados eventos adversos durante a internação?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="3"><p>Foi observado possível never event?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="3"><p>Trata-se de internação para conforto terminal, irreversível?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="3"><p>O óbito era não esperado?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="3"><p>Declaração de óbito foi feita corretamente?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Possível Never Event observado (ANVISA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente associados a choque elétrico durante a assistência dentro do serviço de saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito intra-operatório ou imediatamente pós-operatório / pós-procedimento em paciente ASA Classe 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente resultante de perda irrecuperável de amostra biológica insubstituível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente associado à fuga do paciente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Suicídio de paciente, durante a assistência dentro do serviço de saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente associados ao uso de contenção física ou grades da cama durante a assistência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito materno associado ao trabalho de parto ou parto em gestação de baixo risco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente resultante de falha no seguimento ou na comunicação de resultados de exame de radiologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente associado à introdução de objeto metálico em área de Ressonância Magnética</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Óbito de paciente associados à queimadura decorrente de qualquer fonte durante a assistência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>( ) Não se aplica Justifique:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Revisor: Data:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nome:</td><td colspan="3">Data da IH: ___/___/____</td><td>Dias de internação (setor):</td></tr>
+<tr><td colspan="2">Data de nascimento:</td><td>Idade:</td><td colspan="3">Data do óbito: ___/___/____</td><td>Número da D.O:</td></tr>
+<tr><td colspan="2">Sexo: ( ) F ( ) M</td><td>Setor:</td><td colspan="3">Prontuário:</td><td>Sumário de óbito: ( )sim ( ) não</td></tr>
+<tr><td colspan="7">INVESTIGAÇÃO DO ÓBITO (coordenador da área onde ocorreu o óbito)</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Causa básica da morte (como no atestado):</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Instruções da Análise: Faça a revisão do prontuário do paciente e responda cada uma das perguntas na coluna sim ou não.</td></tr>
+<tr><td>Nº</td><td colspan="3">PERGUNTA</td><td>sim</td><td>não</td><td>Observações</td></tr>
+<tr><td></td><td colspan="3"></td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td colspan="3">A causa do óbito foi reconhecida?</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td colspan="3">As medidas foram adequadas e oportunas?</td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td colspan="3">Há registro no prontuário de manifestação da causa?</td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td colspan="3">Foram observados eventos adversos durante a internação?</td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td colspan="3">Foi observado possível never event?</td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="3"></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td colspan="3">Trata-se de internação para conforto terminal, irreversível?</td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td colspan="3">O óbito era não esperado?</td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td colspan="3">Declaração de óbito foi feita corretamente?</td><td></td><td></td><td></td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Possível Never Event observado (ANVISA)</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">( ) Óbito de paciente associados a choque elétrico durante a assistência dentro do serviço de saúde</td></tr>
+<tr><td colspan="7">( ) Óbito intra-operatório ou imediatamente pós-operatório / pós-procedimento em paciente ASA Classe 1</td></tr>
+<tr><td colspan="7">( ) Óbito de paciente resultante de perda irrecuperável de amostra biológica insubstituível</td></tr>
+<tr><td colspan="7">( ) Óbito de paciente associado à fuga do paciente</td></tr>
+<tr><td colspan="7">( ) Suicídio de paciente, durante a assistência dentro do serviço de saúde</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">( ) Óbito de paciente associados ao uso de contenção física ou grades da cama durante a assistência</td></tr>
+<tr><td colspan="7">( ) Óbito materno associado ao trabalho de parto ou parto em gestação de baixo risco</td></tr>
+<tr><td colspan="7">( ) Óbito de paciente resultante de falha no seguimento ou na comunicação de resultados de exame de radiologia</td></tr>
+<tr><td colspan="7">( ) Óbito de paciente associado à introdução de objeto metálico em área de Ressonância Magnética</td></tr>
+<tr><td colspan="7">( ) Óbito de paciente associados à queimadura decorrente de qualquer fonte durante a assistência</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">( ) Não se aplica Justifique:</td></tr>
+<tr><td colspan="7">Revisor: Data:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>II - CONCLUSÃO DA COMISSÃO DE REVISÃO DE ÓBITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro consistente: ( ) sim ( ) não</p></td>      <td rowspan="1" colspan="1"><p>Necessário análise complementar pelo NSP?</p><p>( ) sim (Encaminhar prontuário ao NSP)</p><p>( ) não</p><p>Necessário encaminhamento ao Comitê de Ética?</p><p>( ) sim (Encaminhar ao Comitê de Ética)</p><p>( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informações claras: ( ) sim ( ) não</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise adequada: ( ) sim ( ) não</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Comissão de Revisão de Óbito (CRO) - Data da Reunião (anexar lista de presença): ___/___/____</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NÚCLEO DE SEGURANÇA DO PACIENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Necessário avaliação complementar pelo NSP? ( ) Sim ( ) Não (anexar relatório de investigação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>FECHAMENTO PELO NSP (anexar lista de presença das reuniões com participantes da tratativa)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Data do fechamento: ___/___/____</p><p>Médico membro NSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Notificação no Sistema de informações da Anvisa NOTIVISA ( ) Não ( ) Sim Nº_____________ Data: ___/___/____</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">II - CONCLUSÃO DA COMISSÃO DE REVISÃO DE ÓBITO</td></tr>
+<tr><td>Registro consistente: ( ) sim ( ) não</td><td>Necessário análise complementar pelo NSP?<br>( ) sim (Encaminhar prontuário ao NSP)<br>( ) não<br>Necessário encaminhamento ao Comitê de Ética?<br>( ) sim (Encaminhar ao Comitê de Ética)<br>( ) não</td></tr>
+<tr><td>Informações claras: ( ) sim ( ) não</td><td></td></tr>
+<tr><td>Análise adequada: ( ) sim ( ) não</td><td></td></tr>
+<tr><td colspan="2">Comissão de Revisão de Óbito (CRO) - Data da Reunião (anexar lista de presença): ___/___/____</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">NÚCLEO DE SEGURANÇA DO PACIENTE</td></tr>
+<tr><td colspan="2">Necessário avaliação complementar pelo NSP? ( ) Sim ( ) Não (anexar relatório de investigação)</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">FECHAMENTO PELO NSP (anexar lista de presença das reuniões com participantes da tratativa)</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Data do fechamento: ___/___/____<br>Médico membro NSP</td></tr>
+<tr><td colspan="2">Notificação no Sistema de informações da Anvisa NOTIVISA ( ) Não ( ) Sim Nº_____________ Data: ___/___/____</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Instrução da Análise: Faça a revisão do prontuário do paciente e responda cada uma das perguntas na coluna sim ou não. Caso a resposta seja negativa, apresente a justificativa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"><p>PERGUNTA</p></td>      <td rowspan="1" colspan="3"><p>RESPOSTA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>JUSTIFICATIVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>A causa do óbito foi reconhecida?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>O diagnóstico era tratável?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>As condutas foram tomadas em tempo oportuno?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>O tratamento foi feito de forma e no tempo corretos?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Abaixo justifique as respostas em caso afirmativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Foram observados Eventos adversos durante a internação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>O óbito era evitável?</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Validação pelo gestor médico do local da origem do óbito (se necessário, colocar observações) __________________________________________________</p><p>Data: __/__/____ ________________________________________________</p><p>Carimbo e assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CONCLUSÃO DA COMISSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Registro consistente: ( ) sim ( ) não</p><p>Informações claras: ( ) sim ( ) não</p><p>Análise adequada: ( ) sim ( ) não</p></td>      <td rowspan="1" colspan="3"><p>Necessário estudo de causa-raiz?</p><p>( ) sim (abrir registro de ação corretiva/preventiva - NSP)</p><p>( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Data: __/__/____ ________________________________________________</p><p>Carimbo e assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Instrução da Análise: Faça a revisão do prontuário do paciente e responda cada uma das perguntas na coluna sim ou não. Caso a resposta seja negativa, apresente a justificativa:</td></tr>
+<tr><td>N</td><td>PERGUNTA</td><td colspan="3">RESPOSTA:</td></tr>
+<tr><td></td><td></td><td>SIM</td><td>NÃO</td><td>JUSTIFICATIVA</td></tr>
+<tr><td>1</td><td>A causa do óbito foi reconhecida?</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td>O diagnóstico era tratável?</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td>As condutas foram tomadas em tempo oportuno?</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td>O tratamento foi feito de forma e no tempo corretos?</td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Abaixo justifique as respostas em caso afirmativo</td></tr>
+<tr><td>5</td><td>Foram observados Eventos adversos durante a internação</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>O óbito era evitável?</td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Validação pelo gestor médico do local da origem do óbito (se necessário, colocar observações) __________________________________________________<br>Data: __/__/____ ________________________________________________<br>Carimbo e assinatura</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="5">CONCLUSÃO DA COMISSÃO</td></tr>
+<tr><td colspan="2">Registro consistente: ( ) sim ( ) não<br>Informações claras: ( ) sim ( ) não<br>Análise adequada: ( ) sim ( ) não</td><td colspan="3">Necessário estudo de causa-raiz?<br>( ) sim (abrir registro de ação corretiva/preventiva - NSP)<br>( ) não</td></tr>
+<tr><td colspan="5">Data: __/__/____ ________________________________________________<br>Carimbo e assinatura</td></tr>
+</table>
 
 ## ANEXO IV — Boletim mensal
 

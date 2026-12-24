@@ -39,8 +39,64 @@ CLÁUDIO SECCHIN
 
 ## ANEXO I — META DE PROCESSOS ANALISADOS / QUANTIDADE MÍNIMA DE ANALISTAS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>META AI</p></td><td><p>META FGTS</p></td><td><p>QTD MÍNIMA ANALISTAS</p></td></tr><tr><td><p>AC</p></td><td><p>1078</p></td><td><p>183</p></td><td><p>1</p></td></tr><tr><td><p>AL</p></td><td><p>3090</p></td><td><p>480</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>2786</p></td><td><p>134</p></td><td><p>2</p></td></tr><tr><td><p>AP</p></td><td><p>1059</p></td><td><p>220</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>18938</p></td><td><p>1451</p></td><td><p>11</p></td></tr><tr><td><p>CE</p></td><td><p>8707</p></td><td><p>578</p></td><td><p>5</p></td></tr><tr><td><p>DF</p></td><td><p>6712</p></td><td><p>1115</p></td><td><p>4</p></td></tr><tr><td><p>ES</p></td><td><p>9575</p></td><td><p>980</p></td><td><p>5</p></td></tr><tr><td><p>GO</p></td><td><p>12187</p></td><td><p>490</p></td><td><p>7</p></td></tr><tr><td><p>MA</p></td><td><p>3657</p></td><td><p>622</p></td><td><p>2</p></td></tr><tr><td><p>MG</p></td><td><p>33250</p></td><td><p>3312</p></td><td><p>19</p></td></tr><tr><td><p>MS</p></td><td><p>7267</p></td><td><p>555</p></td><td><p>4</p></td></tr><tr><td><p>MT</p></td><td><p>8971</p></td><td><p>392</p></td><td><p>5</p></td></tr><tr><td><p>PA</p></td><td><p>6781</p></td><td><p>577</p></td><td><p>4</p></td></tr><tr><td><p>PB</p></td><td><p>3117</p></td><td><p>544</p></td><td><p>2</p></td></tr><tr><td><p>PE</p></td><td><p>11730</p></td><td><p>703</p></td><td><p>7</p></td></tr><tr><td><p>PI</p></td><td><p>5193</p></td><td><p>209</p></td><td><p>3</p></td></tr><tr><td><p>PR</p></td><td><p>17079</p></td><td><p>2044</p></td><td><p>10</p></td></tr><tr><td><p>RJ</p></td><td><p>32649</p></td><td><p>3053</p></td><td><p>18</p></td></tr><tr><td><p>RN</p></td><td><p>4727</p></td><td><p>504</p></td><td><p>3</p></td></tr><tr><td><p>RO</p></td><td><p>3601</p></td><td><p>81</p></td><td><p>2</p></td></tr><tr><td><p>RR</p></td><td><p>1072</p></td><td><p>50</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>23334</p></td><td><p>2991</p></td><td><p>13</p></td></tr><tr><td><p>SC</p></td><td><p>13486</p></td><td><p>852</p></td><td><p>8</p></td></tr><tr><td><p>SE</p></td><td><p>5597</p></td><td><p>641</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>51017</p></td><td><p>5803</p></td><td><p>29</p></td></tr><tr><td><p>TO</p></td><td><p>3075</p></td><td><p>444</p></td><td><p>2</p></td></tr></table>
+| UF | META AI | META FGTS | QTD MÍNIMA ANALISTAS |
+| --- | --- | --- | --- |
+| AC | 1078 | 183 | 1 |
+| AL | 3090 | 480 | 2 |
+| AM | 2786 | 134 | 2 |
+| AP | 1059 | 220 | 1 |
+| BA | 18938 | 1451 | 11 |
+| CE | 8707 | 578 | 5 |
+| DF | 6712 | 1115 | 4 |
+| ES | 9575 | 980 | 5 |
+| GO | 12187 | 490 | 7 |
+| MA | 3657 | 622 | 2 |
+| MG | 33250 | 3312 | 19 |
+| MS | 7267 | 555 | 4 |
+| MT | 8971 | 392 | 5 |
+| PA | 6781 | 577 | 4 |
+| PB | 3117 | 544 | 2 |
+| PE | 11730 | 703 | 7 |
+| PI | 5193 | 209 | 3 |
+| PR | 17079 | 2044 | 10 |
+| RJ | 32649 | 3053 | 18 |
+| RN | 4727 | 504 | 3 |
+| RO | 3601 | 81 | 2 |
+| RR | 1072 | 50 | 1 |
+| RS | 23334 | 2991 | 13 |
+| SC | 13486 | 852 | 8 |
+| SE | 5597 | 641 | 3 |
+| SP | 51017 | 5803 | 29 |
+| TO | 3075 | 444 | 2 |
 
 ## ANEXO II — META PROCESSOS ENCERRADOS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>META AI</p></td><td><p>META FGTS</p></td></tr><tr><td><p>AC</p></td><td><p>1205</p></td><td><p>163</p></td></tr><tr><td><p>AL</p></td><td><p>2901</p></td><td><p>455</p></td></tr><tr><td><p>AM</p></td><td><p>2912</p></td><td><p>124</p></td></tr><tr><td><p>AP</p></td><td><p>1819</p></td><td><p>218</p></td></tr><tr><td><p>BA</p></td><td><p>23624</p></td><td><p>1374</p></td></tr><tr><td><p>CE</p></td><td><p>7891</p></td><td><p>501</p></td></tr><tr><td><p>DF</p></td><td><p>6364</p></td><td><p>847</p></td></tr><tr><td><p>ES</p></td><td><p>10346</p></td><td><p>838</p></td></tr><tr><td><p>GO</p></td><td><p>13963</p></td><td><p>413</p></td></tr><tr><td><p>MA</p></td><td><p>3888</p></td><td><p>483</p></td></tr><tr><td><p>MG</p></td><td><p>35264</p></td><td><p>2767</p></td></tr><tr><td><p>MS</p></td><td><p>5976</p></td><td><p>269</p></td></tr><tr><td><p>MT</p></td><td><p>10074</p></td><td><p>301</p></td></tr><tr><td><p>PA</p></td><td><p>8422</p></td><td><p>478</p></td></tr><tr><td><p>PB</p></td><td><p>4150</p></td><td><p>359</p></td></tr><tr><td><p>PE</p></td><td><p>18559</p></td><td><p>634</p></td></tr><tr><td><p>PI</p></td><td><p>4633</p></td><td><p>123</p></td></tr><tr><td><p>PR</p></td><td><p>14575</p></td><td><p>1557</p></td></tr><tr><td><p>RJ</p></td><td><p>48093</p></td><td><p>1976</p></td></tr><tr><td><p>RN</p></td><td><p>5445</p></td><td><p>441</p></td></tr><tr><td><p>RO</p></td><td><p>3117</p></td><td><p>80</p></td></tr><tr><td><p>RR</p></td><td><p>1169</p></td><td><p>43</p></td></tr><tr><td><p>RS</p></td><td><p>18040</p></td><td><p>1552</p></td></tr><tr><td><p>SC</p></td><td><p>15480</p></td><td><p>691</p></td></tr><tr><td><p>SE</p></td><td><p>6033</p></td><td><p>588</p></td></tr><tr><td><p>SP</p></td><td><p>62261</p></td><td><p>5755</p></td></tr><tr><td><p>TO</p></td><td><p>3720</p></td><td><p>405</p></td></tr></table>
+| UF | META AI | META FGTS |
+| --- | --- | --- |
+| AC | 1205 | 163 |
+| AL | 2901 | 455 |
+| AM | 2912 | 124 |
+| AP | 1819 | 218 |
+| BA | 23624 | 1374 |
+| CE | 7891 | 501 |
+| DF | 6364 | 847 |
+| ES | 10346 | 838 |
+| GO | 13963 | 413 |
+| MA | 3888 | 483 |
+| MG | 35264 | 2767 |
+| MS | 5976 | 269 |
+| MT | 10074 | 301 |
+| PA | 8422 | 478 |
+| PB | 4150 | 359 |
+| PE | 18559 | 634 |
+| PI | 4633 | 123 |
+| PR | 14575 | 1557 |
+| RJ | 48093 | 1976 |
+| RN | 5445 | 441 |
+| RO | 3117 | 80 |
+| RR | 1169 | 43 |
+| RS | 18040 | 1552 |
+| SC | 15480 | 691 |
+| SE | 6033 | 588 |
+| SP | 62261 | 5755 |
+| TO | 3720 | 405 |

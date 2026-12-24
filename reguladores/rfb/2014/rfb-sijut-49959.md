@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49959/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49959/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49959"
-sha256_texto: "3e49470668ddcf6dc8614e4f959183b8adae6dee086fd032e623b5e493b28177"
+sha256_texto: "cb72bb4754a2fcd5a93929cfba56c775dc2dc101426c39ce4a40f5706980e672"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 30, de 12 de fevereiro de 2014
@@ -33,4 +33,6 @@ CARLOS ALBERTO DE OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>11.708.974/0001-40</p>    </td>    <td>    <p>DA FAMÍLIA    FARDO (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.708.974/0001-40 | DA FAMÍLIA FARDO (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | J |

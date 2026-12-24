@@ -37,7 +37,14 @@ Considerando a flexibilização do isolamento anteriormente imposto, com a conse
 
 **Art. 2.º** Visando estabelecer o retorno gradual e progressivo à normalidade das atividades de segurança privada, incluindo o seu controle e fiscalização, ficam prorrogados, conforme tabela a seguir, os vencimentos (i) da data da última reciclagem dos vigilantes, (ii) da data de validade da autorização e revisão de autorização de funcionamento de empresas em situação de "ativa" ou "ativa em razão de efeito suspensivo" e (iii) da data da validade do certificado de vistoria dos veículos especiais de transporte de valores na situação de "ativo":
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Se o mês de vencimento original for (qualquer dia do mês indicado abaixo)</p></td><td rowspan="1" colspan="1"><p>Nova data de vencimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>Março/2020</p></td><td rowspan="1" colspan="1"><p>30/Setembro/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Abril/2020</p></td><td rowspan="1" colspan="1"><p>31/Outubro/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Maio/2020</p></td><td rowspan="1" colspan="1"><p>30/Novembro/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Junho/2020</p></td><td rowspan="1" colspan="1"><p>31/Dezembro/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Julho/2020</p></td><td rowspan="1" colspan="1"><p>31/Janeiro/2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agosto/2020</p></td><td rowspan="1" colspan="1"><p>28/Fevereiro/2021</p></td></tr></table>
+| Se o mês de vencimento original for (qualquer dia do mês indicado abaixo) | Nova data de vencimento |
+| --- | --- |
+| Março/2020 | 30/Setembro/2020 |
+| Abril/2020 | 31/Outubro/2020 |
+| Maio/2020 | 30/Novembro/2020 |
+| Junho/2020 | 31/Dezembro/2020 |
+| Julho/2020 | 31/Janeiro/2021 |
+| Agosto/2020 | 28/Fevereiro/2021 |
 
 **Art. 3.º** Ficam prorrogados, até 31/10/2020, os vencimentos:
 

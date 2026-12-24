@@ -23,15 +23,45 @@ O COMANDANTE DA AERONÁUTICA, no uso da atribuição que lhe confere o art. 23, 
 
 **Art. 1º** Fixar, para fins de ingresso em Quadro de Acesso, nas diversas Graduações, para os integrantes dos Quadros do Corpo do Pessoal Graduado da Aeronáutica, os seguintes interstícios, a partir do dia 1º de janeiro de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>POSTOS</p></td>      <td rowspan="1" colspan="3"><p>QUADROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>QSS</p></td>      <td rowspan="1" colspan="1"><p>QTA</p></td>      <td rowspan="1" colspan="1"><p>QESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeiro-Sargento</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segundo-Sargento</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terceiro-Sargento</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>4 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-Mor</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>1 ano</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-de-Primeira-Classe</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-de-Segunda-Classe</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>POSTOS</td><td colspan="3">QUADROS</td></tr>
+<tr><td></td><td>QSS</td><td>QTA</td><td>QESA</td></tr>
+<tr><td>Primeiro-Sargento</td><td>7 anos</td><td>7 anos</td><td>--</td></tr>
+<tr><td>Segundo-Sargento</td><td>8 anos</td><td>8 anos</td><td>--</td></tr>
+<tr><td>Terceiro-Sargento</td><td>7 anos</td><td>7 anos</td><td>4 anos</td></tr>
+<tr><td>Taifeiro-Mor</td><td>--</td><td>1 ano</td><td>--</td></tr>
+<tr><td>Taifeiro-de-Primeira-Classe</td><td>--</td><td>3 anos</td><td>--</td></tr>
+<tr><td>Taifeiro-de-Segunda-Classe</td><td>--</td><td>2 anos</td><td>--</td></tr>
+</table>
 
 **Art. 2º** Fixar, para fins de ingresso em Quadro de Acesso, nas diversas Graduações, para os integrantes dos Quadros do Corpo do Pessoal Graduado da Aeronáutica, os seguintes interstícios, a partir do dia 1º de janeiro de 2026:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>POSTOS</p></td>      <td rowspan="1" colspan="3"><p>QUADROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>QSS</p></td>      <td rowspan="1" colspan="1"><p>QTA</p></td>      <td rowspan="1" colspan="1"><p>QESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeiro-Sargento</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segundo-Sargento</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terceiro-Sargento</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>4 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-Mor</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>1 ano</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-de-Primeira-Classe</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-de-Segunda-Classe</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>POSTOS</td><td colspan="3">QUADROS</td></tr>
+<tr><td></td><td>QSS</td><td>QTA</td><td>QESA</td></tr>
+<tr><td>Primeiro-Sargento</td><td>8 anos</td><td>8 anos</td><td>--</td></tr>
+<tr><td>Segundo-Sargento</td><td>8 anos</td><td>8 anos</td><td>--</td></tr>
+<tr><td>Terceiro-Sargento</td><td>7 anos</td><td>7 anos</td><td>4 anos</td></tr>
+<tr><td>Taifeiro-Mor</td><td>--</td><td>1 ano</td><td>--</td></tr>
+<tr><td>Taifeiro-de-Primeira-Classe</td><td>--</td><td>3 anos</td><td>--</td></tr>
+<tr><td>Taifeiro-de-Segunda-Classe</td><td>--</td><td>2 anos</td><td>--</td></tr>
+</table>
 
 **Art. 3º** Fixar, para fins de ingresso em Quadro de Acesso, nas diversas Graduações, para os integrantes dos Quadros do Corpo do Pessoal Graduado da Aeronáutica, os seguintes interstícios, a partir do dia 1º de janeiro de 2035:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>POSTOS</p></td>      <td rowspan="1" colspan="3"><p>QUADROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>QSS</p></td>      <td rowspan="1" colspan="1"><p>QTA</p></td>      <td rowspan="1" colspan="1"><p>QESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeiro-Sargento</p></td>      <td rowspan="1" colspan="1"><p>9 anos</p></td>      <td rowspan="1" colspan="1"><p>9 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segundo-Sargento</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terceiro-Sargento</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>4 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-Mor</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>1 ano</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-de-Primeira-Classe</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taifeiro-de-Segunda-Classe</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>POSTOS</td><td colspan="3">QUADROS</td></tr>
+<tr><td></td><td>QSS</td><td>QTA</td><td>QESA</td></tr>
+<tr><td>Primeiro-Sargento</td><td>9 anos</td><td>9 anos</td><td>--</td></tr>
+<tr><td>Segundo-Sargento</td><td>8 anos</td><td>8 anos</td><td>--</td></tr>
+<tr><td>Terceiro-Sargento</td><td>7 anos</td><td>7 anos</td><td>4 anos</td></tr>
+<tr><td>Taifeiro-Mor</td><td>--</td><td>1 ano</td><td>--</td></tr>
+<tr><td>Taifeiro-de-Primeira-Classe</td><td>--</td><td>3 anos</td><td>--</td></tr>
+<tr><td>Taifeiro-de-Segunda-Classe</td><td>--</td><td>2 anos</td><td>--</td></tr>
+</table>
 
 **Art. 4º** Esta Portaria entrará em vigor na data de sua publicação.
 

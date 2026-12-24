@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4856/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4856/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4856"
-sha256_texto: "a616791a08dec5ef65d104d36f2db42ef259e46f03405ad535f06ea3561253c8"
+sha256_texto: "0160b18ced172fc663029bea774c805e57613f3a5ddd3c4ee85fbff8f9db0f93"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 50, de 16 de novembro de 2004
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo:413 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 4025 mm Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.150cm³ Marca: Mercedes-Benz Fabricante: DaimlerChrysler Argentina SAFICIM Ano/modelo: 2004/2005 Nome do veículo: 413 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 4025 mm Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.150cm³ Marca: Mercedes-Benz Fabricante: DaimlerChrysler Argentina SAFICIM Ano/modelo: 2005/2005
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo:413 CDI    Sprinter </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    Microônibus (transporte de passageiros), com entre eixos de 4025 mm </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.150cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Mercedes-Benz </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    DaimlerChrysler Argentina SAFICIM </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2004/2005 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: 413 CDI    Sprinter </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    Microônibus (transporte de passageiros), com entre eixos de 4025 mm </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.150cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Mercedes-Benz </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    DaimlerChrysler Argentina SAFICIM </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>  </tbody></table>
+Nome do veículo:413 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 4025 mm
+
+Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.150cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DaimlerChrysler Argentina SAFICIM
+
+Ano/modelo: 2004/2005
+
+Nome do veículo: 413 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 4025 mm
+
+Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.150cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DaimlerChrysler Argentina SAFICIM
+
+Ano/modelo: 2005/2005

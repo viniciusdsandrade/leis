@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4334/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4334/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4334"
-sha256_texto: "bb193aba574cbf787d82fa0d5e4c24998a77c7caf88c01d09734a5efd4a0830d"
+sha256_texto: "43f80b6cdb26ba345f357c4d8cb1a62af634acc3e56b70b7229031760c2049bb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 30, de 8 de maio de 2003
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: CITROËN / JUMPER MBS 33M10 Versão: Minibus Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: CITROËN Fabricante: Iveco Fiat do Brasil Ltda Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: CITROËN    / JUMPER MBS 33M10</p>    <p>Versão: Minibus</p>     <p>Capacidade de transporte:    10 (dez) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por    compressão a diesel</p>    <p>Cilindradas: 2.800cm³</p>    <p>Marca: CITROËN</p>    <p>Fabricante: Iveco Fiat do    Brasil Ltda</p>    <p>Ano/modelo: 2003</p>     </td>    </tr>  </tbody></table>
+Nome do veículo: CITROËN / JUMPER MBS 33M10
+
+Versão: Minibus
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: CITROËN
+
+Fabricante: Iveco Fiat do Brasil Ltda
+
+Ano/modelo: 2003

@@ -23,7 +23,9 @@ Altera os Anexos V e VI da Resolução Gecex nº 272, de 19 de novembro de 2021,
 
 **Art. 1º** Fica alterada, no Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, a descrição do produto conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.99</p></td>      <td rowspan="1" colspan="1"><p>026</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>Solução de cloreto de sódio (concentração de 0,9%), em sistema fechado e apresentada em bolsas de PVC</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>01/06/2024</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3004.90.99 | 026 | 0 | Solução de cloreto de sódio (concentração de 0,9%), em sistema fechado e apresentada em bolsas de PVC | - | 01/06/2024 | - |
 
 **Art. 2º** Fica incluído, no Anexo V da Resolução Gecex nº 272, de 2021, o produto conforme consta do Anexo I desta Resolução.
 
@@ -39,8 +41,12 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0303.53.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>Sardinhas (Sardina pilchardus, Sardinops spp., Sardinella spp.) (Sardinha (Sardina pilchardus) e sardinelas (Sardinops spp., Sardinella spp.)*), anchoveta (espadilha*) (Sprattus sprattus)</p></td>      <td rowspan="1" colspan="1"><p>120.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/07/2024</p></td>      <td rowspan="1" colspan="1"><p>30/06/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0303.53.00 | - | 0 | Sardinhas (Sardina pilchardus, Sardinops spp., Sardinella spp.) (Sardinha (Sardina pilchardus) e sardinelas (Sardinops spp., Sardinella spp.)\*), anchoveta (espadilha\*) (Sprattus sprattus) | 120.000 toneladas | 01/07/2024 | 30/06/2025 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8901.20.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Navios-tanque</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>01/06/2024</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 8901.20.00 | - | 35 | Navios-tanque | - | 01/06/2024 | - |

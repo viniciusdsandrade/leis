@@ -25,14 +25,22 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1.EscolaPolitécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Sidiinfo  Sistemas Digitais Informática Ltda. ME       </p><p></p>               </td>    <td>     <p>             04.260.756/0001-20       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL5042011, nome: SDPDV, versão:  5.6.0.404, código MD-5: 29D99137CF2D3063803A9676A488220E *sdpdv       </p><p></p>               </td>   </tr><tr><td>     <p>             Puzzle  Sistemas e Comercio Ltda       </p><p></p>               </td>    <td>     <p>             36.061.398/0001-13       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4882011, nome: PZ-VAREJO, versão:  7.0, código MD-5: 2599a92a8cb405f394f7361ff1705c85*PZPDV       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sidiinfo Sistemas Digitais Informática Ltda. ME | 04.260.756/0001-20 | Laudo de Análise Funcional de PAF-ECF número POL5042011, nome: SDPDV, versão: 5.6.0.404, código MD-5: 29D99137CF2D3063803A9676A488220E \*sdpdv |
+| Puzzle Sistemas e Comercio Ltda | 36.061.398/0001-13 | Laudo de Análise Funcional de PAF-ECF número POL4882011, nome: PZ-VAREJO, versão: 7.0, código MD-5: 2599a92a8cb405f394f7361ff1705c85\*PZPDV |
 
 2.Universidade Católica Dom Bosco – UDB
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Proceda  Comercio e Serviços de Computadores Ltda ME       </p><p></p>               </td>    <td>     <p>             02.442.046/0001-96       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UDB0012012, nome: HQZManager, versão:  2.0, código MD-5: 7151EC7354318495566100F14EEA4F88       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Proceda Comercio e Serviços de Computadores Ltda ME | 02.442.046/0001-96 | Laudo de Análise Funcional de PAF-ECF número UDB0012012, nome: HQZManager, versão: 2.0, código MD-5: 7151EC7354318495566100F14EEA4F88 |
 
 3\. PontíficiaUniversidade Católica do Rio Grande do Sul - PUCRS
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Parametro  Sistemas de Informática Ltda       </p><p></p>               </td>    <td>     <p>             08.239.441/0001-52       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  PRS0772011, nome: QUESTOR EMPRESARIAL, versão: 1.1.46, código MD-5:             4d328adeb0cd06748d01fecdf311f24d       </p><p></p>               </td>   </tr><tr><td>     <p>             Compusis  Informatica Ltda       </p><p></p>               </td>    <td>     <p>             03.740.476/0001-57       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  PRS0022012, nome: COMPUSIS PDV, versão: 3.00, código MD-5:  47f05b94d76c6f7df3eee60721a88d52     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Parametro Sistemas de Informática Ltda | 08.239.441/0001-52 | Laudo de Análise Funcional de PAF-ECF número: PRS0772011, nome: QUESTOR EMPRESARIAL, versão: 1.1.46, código MD-5: 4d328adeb0cd06748d01fecdf311f24d |
+| Compusis Informatica Ltda | 03.740.476/0001-57 | Laudo de Análise Funcional de PAF-ECF número: PRS0022012, nome: COMPUSIS PDV, versão: 3.00, código MD-5: 47f05b94d76c6f7df3eee60721a88d52 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -29,7 +29,10 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PARÂMETRO SISTEMAS DE INFORMÁTICA LTDA</p> </td> <td> <p>08.239.441/0001-52</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0022015R1, nome: Questor Empresaial PDV, versão: 1.1.46.1, código MD-5: 5391c03e66126c6787a97bfdfe38b32e *nQuestorEmpresarial_PDV</p> </td> </tr><tr><td> <p>QUESTOR SISTEMAS LTDA.</p> </td> <td> <p>79.011.862/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0032015R1, nome: QUESTOR COMERCIAL EMPRESARIAL PDV, versão: 1.1.46.1, código MD-5: 90bc843e1fc3767231bdf205dca28cbd  *nQuestorEmpresarial_PDV            </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PARÂMETRO SISTEMAS DE INFORMÁTICA LTDA | 08.239.441/0001-52 | Laudo de Análise Funcional de PAF-ECF número: PRS0022015R1, nome: Questor Empresaial PDV, versão: 1.1.46.1, código MD-5: 5391c03e66126c6787a97bfdfe38b32e \*nQuestorEmpresarial\_PDV |
+| QUESTOR SISTEMAS LTDA. | 79.011.862/0001-70 | Laudo de Análise Funcional de PAF-ECF número: PRS0032015R1, nome: QUESTOR COMERCIAL EMPRESARIAL PDV, versão: 1.1.46.1, código MD-5: 90bc843e1fc3767231bdf205dca28cbd \*nQuestorEmpresarial\_PDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

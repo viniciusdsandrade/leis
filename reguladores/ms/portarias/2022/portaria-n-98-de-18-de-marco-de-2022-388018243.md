@@ -39,11 +39,19 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenética e Biologia Molecular - Associação de Proteção a Maternidade e a Infância de Cuiabá</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 03.468.485/0001-30</p><p>CNES: 2659107</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunogenética e Biologia Molecular - Associação de Proteção a Maternidade e a Infância de Cuiabá</td><td>CNPJ: 03.468.485/0001-30<br>CNES: 2659107</td></tr>
+</table>
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Histocon Serviços Laboratoriais LTDA EPP</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 21.603.551/0001-10</p><p>CNES: 7884672</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Histocon Serviços Laboratoriais LTDA EPP</td><td>CNPJ: 21.603.551/0001-10<br>CNES: 7884672</td></tr>
+</table>
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -51,11 +59,19 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenética e Biologia Molecular - Associação de Proteção a Maternidade e a Infância de Cuiabá</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 03.468.485/0001-30</p><p>CNES: 2659107</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunogenética e Biologia Molecular - Associação de Proteção a Maternidade e a Infância de Cuiabá</td><td>CNPJ: 03.468.485/0001-30<br>CNES: 2659107</td></tr>
+</table>
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Histocon Serviços Laboratoriais LTDA EPP</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 21.603.551/0001-10</p><p>CNES: 7884672</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Histocon Serviços Laboratoriais LTDA EPP</td><td>CNPJ: 21.603.551/0001-10<br>CNES: 7884672</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

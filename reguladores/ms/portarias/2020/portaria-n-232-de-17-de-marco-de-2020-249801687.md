@@ -37,7 +37,13 @@ HOSPITAL DIA: 12.04
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Santa Casa de Montes Claros/Irmandade Nossa Senhora das Mercês de Montes Claros</p></td></tr><tr><td><p>II - CNPJ: 22.669.931/0001-10</p></td></tr><tr><td><p>III - CNES: 2149990</p></td></tr><tr><td><p>IV - endereço: Praça Honorato Alves, n° 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.</p></td></tr></table>
+I - denominação: Hospital Santa Casa de Montes Claros/Irmandade Nossa Senhora das Mercês de Montes Claros
+
+II - CNPJ: 22.669.931/0001-10
+
+III - CNES: 2149990
+
+IV - endereço: Praça Honorato Alves, n° 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

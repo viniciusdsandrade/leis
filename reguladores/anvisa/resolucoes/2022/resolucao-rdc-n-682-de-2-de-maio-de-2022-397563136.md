@@ -705,7 +705,11 @@ Diretor-Presidente
 
 fIGURA 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo químico: ______________________ Nome comum: ______________________</p><p>Antídoto/Tratamento sintomático: __________________________________________</p><p>Telefone de emergência (dos países onde se comercializa o produto): ______________</p></td>     </tr>    </tbody>   </table>
+Grupo químico: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Nome comum: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Antídoto/Tratamento sintomático: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Telefone de emergência (dos países onde se comercializa o produto): \_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## ANEXO I — DADOS TOXICOLÓGICOS ENVOLVENDO ASPECTOS BIOQUÍMICOS E PROVAS TOXICOLÓGICAS PARA AVALIAÇÃO DE INGREDIENTE ATIVO NOVO OU NÃO AUTORIZADO PELA AUTORIDADE SANITÁRIA COMPETENTE
 
@@ -751,7 +755,26 @@ As provas e ensaios devem ser efetuados de acordo com as especificações public
 
 ## ANEXO II — CONTEÚDO MÁXIMO PERMITIDO EM EMBALAGEM INDIVIDUAL DE PRODUTOS SANEANTES DESINFESTANTES DE VENDA LIVRE AO CONSUMIDOR, DE ACORDO COM O TIPO DE APRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CONTEÚDO MÁXIMO PERMITIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>INSETICIDA E REPELETE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líquido para pronto uso</p></td>      <td rowspan="1" colspan="1"><p>1000mL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líquido premido</p></td>      <td rowspan="1" colspan="1"><p>750mL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líquido (embalagem com gatilho)</p></td>      <td rowspan="1" colspan="1"><p>500mL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Líquido volátil</p></td>      <td rowspan="1" colspan="1"><p>50mL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pó seco</p></td>      <td rowspan="1" colspan="1"><p>250g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tablete fumigante</p></td>      <td rowspan="1" colspan="1"><p>50g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Granulado</p></td>      <td rowspan="1" colspan="1"><p>50g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Peletizado</p></td>      <td rowspan="1" colspan="1"><p>50g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pasta</p></td>      <td rowspan="1" colspan="1"><p>50g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gel (armadilha e estação de isca)</p></td>      <td rowspan="1" colspan="1"><p>30g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gel (seringa e pistola)</p></td>      <td rowspan="1" colspan="1"><p>10g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RODENTICIDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isca granulada</p></td>      <td rowspan="1" colspan="1"><p>200g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isca peletizada</p></td>      <td rowspan="1" colspan="1"><p>200g</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isca sólida</p></td>      <td rowspan="1" colspan="1"><p>200g</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>APRESENTAÇÃO</td><td>CONTEÚDO MÁXIMO PERMITIDO</td></tr>
+<tr><td colspan="2">INSETICIDA E REPELETE</td></tr>
+<tr><td>Líquido para pronto uso</td><td>1000mL</td></tr>
+<tr><td>Líquido premido</td><td>750mL</td></tr>
+<tr><td>Líquido (embalagem com gatilho)</td><td>500mL</td></tr>
+<tr><td>Líquido volátil</td><td>50mL</td></tr>
+<tr><td>Pó seco</td><td>250g</td></tr>
+<tr><td>Tablete fumigante</td><td>50g</td></tr>
+<tr><td>Granulado</td><td>50g</td></tr>
+<tr><td>Peletizado</td><td>50g</td></tr>
+<tr><td>Pasta</td><td>50g</td></tr>
+<tr><td>Gel (armadilha e estação de isca)</td><td>30g</td></tr>
+<tr><td>Gel (seringa e pistola)</td><td>10g</td></tr>
+<tr><td colspan="2">RODENTICIDA</td></tr>
+<tr><td>Isca granulada</td><td>200g</td></tr>
+<tr><td>Isca peletizada</td><td>200g</td></tr>
+<tr><td>Isca sólida</td><td>200g</td></tr>
+</table>
 
 ## ANEXO III — PROCESSO DE AVALIAÇÃO DE RISCO
 

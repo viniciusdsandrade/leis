@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63334/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63334/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63334"
-sha256_texto: "75490e136250f32a741273b10e39eb66e95afcca1121afba13869a3908830895"
+sha256_texto: "dda310c1a49138589c962e78465a2fada1790530e80c85b3749604c02b6ae48d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 128, de 15 de abril de 2015
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A BAIXA DE OFÍCIO das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigos 27, II, a (inexistente de fato, por não dispor de patrimônio e capacidade operacional necessários à realização de seu objeto) e 31 da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>14041.720083/2014-99</p>  			</td>  			<td>  				<p>10.464.809/0001-28</p>  			</td>  			<td>  				<p>JB  				GESTORA DE ATIVOS E PARTICIPACOES S/A</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14041.720077/2014-31</p>  			</td>  			<td>  				<p>04.108.997/0001-59</p>  			</td>  			<td>  				<p>ABC  				CONSTRUCOES E PARTICIPACOES S/A</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 14041.720083/2014-99 | 10.464.809/0001-28 | JB GESTORA DE ATIVOS E PARTICIPACOES S/A |
+| 14041.720077/2014-31 | 04.108.997/0001-59 | ABC CONSTRUCOES E PARTICIPACOES S/A |
 
 **Art. 2º** -Este Ato Declaratório Executivo produzirá efeitos a partir da data de sua publicação no D.O.U.
 

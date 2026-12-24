@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43371/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43371"
-sha256_texto: "c1bf392fdb69ff22bb4594b1e7ac669c3aecca3d1e99bba241a2ff9d0d8df2ba"
+sha256_texto: "31d05c87b15075a0e2686bd2c18465a9006afbca27bad0f3179bb8a7125aa548"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 21, de 21 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Nulidade da empresa abaixo relacionada, em razão de vício no ato cadastral.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>08.661.418/0001-51</p>    </td>    <td>    <p>ROBERTO ANDRADE DE SANTANA-ME</p>    </td>    <td>    <p>10580.724.368/2013-60</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.661.418/0001-51 | ROBERTO ANDRADE DE SANTANA-ME | 10580.724.368/2013-60 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

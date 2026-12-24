@@ -47,8 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td></tr><tr><td><p>314800</p><p></p></td><td><p>MG</p></td><td><p>PATOS DE MINAS</p></td><td><p>Hospital Regional Antônio Dias</p></td><td><p>2726726</p></td><td><p>MUNICIPAL</p></td><td><p>28.01 - CUIDADOS INTERMEDIÁRIOS</p></td><td><p>3</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 314800 | MG | PATOS DE MINAS | Hospital Regional Antônio Dias | 2726726 | MUNICIPAL | 28.01 - CUIDADOS INTERMEDIÁRIOS | 3 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>314800</p></td><td><p>MG</p></td><td><p>PATOS DE MINAS</p></td><td><p>Hospital Regional Antônio Dias</p></td><td><p>2726726</p></td><td><p>MUNICIPAL</p></td><td><p>46.973</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCo)</p></td><td><p>3</p></td><td><p>R$ 157.680,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 314800 | MG | PATOS DE MINAS | Hospital Regional Antônio Dias | 2726726 | MUNICIPAL | 46.973 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCo) | 3 | R$ 157.680,00 |

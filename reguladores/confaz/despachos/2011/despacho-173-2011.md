@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Institutode Tecnologia do Paraná - TEC
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Dalcatech  Automação e Desenvolvimento de Software Ltda       </p><p></p>               </td>    <td>     <p>             00.906.885/0001-92       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número TEC0172011, nome: All Food, versão:  2.0, código MD-5: EF0AAE03D5A4C9ABEC406586DC130279       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dalcatech Automação e Desenvolvimento de Software Ltda | 00.906.885/0001-92 | Laudo de Análise Funcional de PAF-ECF número TEC0172011, nome: All Food, versão: 2.0, código MD-5: EF0AAE03D5A4C9ABEC406586DC130279 |
 
 2 . EscolaPolitécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Linx  Sistemas e Consultoria Ltda       </p><p></p>               </td>    <td>     <p>             54.517.628/0001-98       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3392011, nome: PRISMA PADRÃO,  versão: 7.21, código MD-5: 28a78f8698c108c91ef59f0a5f143036 *KRROTVDA       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número POL3392011, nome: PRISMA PADRÃO, versão: 7.21, código MD-5: 28a78f8698c108c91ef59f0a5f143036 \*KRROTVDA |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

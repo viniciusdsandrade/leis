@@ -53,4 +53,7 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 Cronograma
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de conclusão dos estudos</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de publicação do edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de realização da licitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vale do Jequitaí (MG)</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vale do Iuiú (BA)</p><p>Chapada do Apodi (RN)</p><p>Platôs de Guadalupe (PI)</p><p>Tabuleiros Litorâneos (PI)</p><p>Tabuleiros de São Bernardo (MA)</p><p>Baixo Acaraú (CE)</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2023</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de conclusão dos estudos | Estimativa de publicação do edital | Estimativa de realização da licitação |
+| --- | --- | --- | --- |
+| Vale do Jequitaí (MG) | 1º trimestre de 2022 | 3º trimestre de 2022 | 4º trimestre de 2022 |
+| Vale do Iuiú (BA)<br>Chapada do Apodi (RN)<br>Platôs de Guadalupe (PI)<br>Tabuleiros Litorâneos (PI)<br>Tabuleiros de São Bernardo (MA)<br>Baixo Acaraú (CE) | 2º trimestre de 2022 | 4º trimestre de 2022 | 1º trimestre de 2023 |

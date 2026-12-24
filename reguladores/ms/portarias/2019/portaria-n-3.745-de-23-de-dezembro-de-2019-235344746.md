@@ -43,4 +43,10 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Nº de Leitos</p></td><td><p>CNES</p></td><td><p>Nome do Estabelecimento</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (Parcela única)</p></td></tr><tr><td><p>CE</p></td><td><p>Brejo Santo</p></td><td><p>230250</p></td><td><p>Municipal</p></td><td><p>8</p></td><td><p>2480654</p></td><td><p>Casa de Saúde Nossa Senhora de Fátima</p></td><td><p>101171</p></td><td><p>R$ 33.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>Amarante do Maranhão</p></td><td><p>210060</p></td><td><p>Municipal</p></td><td><p>8</p></td><td><p>3667804</p></td><td><p>Hospital Municipal São José de Ribamar</p></td><td><p>101516</p></td><td><p>R$ 33.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>Palmas</p></td><td><p>411760</p></td><td><p>Municipal</p></td><td><p>8</p></td><td><p>2738287</p></td><td><p>Instituto Santa Pelizzari</p></td><td><p>62313</p></td><td><p>R$ 33.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Ivoti</p></td><td><p>431080</p></td><td><p>Estadual</p></td><td><p>8</p></td><td><p>2232189</p></td><td><p>Hospital São José Ivoti</p></td><td><p>73614</p></td><td><p>R$ 33.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Lucena</p></td><td><p>431500</p></td><td><p>Estadual</p></td><td><p>8</p></td><td><p>2250810</p></td><td><p>Hospital São José Porto Lucena RS</p></td><td><p>83214</p></td><td><p>R$ 33.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Nº de Leitos | CNES | Nome do Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Brejo Santo | 230250 | Municipal | 8 | 2480654 | Casa de Saúde Nossa Senhora de Fátima | 101171 | R$ 33.000,00 |
+| MA | Amarante do Maranhão | 210060 | Municipal | 8 | 3667804 | Hospital Municipal São José de Ribamar | 101516 | R$ 33.000,00 |
+| PR | Palmas | 411760 | Municipal | 8 | 2738287 | Instituto Santa Pelizzari | 62313 | R$ 33.000,00 |
+| RS | Ivoti | 431080 | Estadual | 8 | 2232189 | Hospital São José Ivoti | 73614 | R$ 33.000,00 |
+| RS | Porto Lucena | 431500 | Estadual | 8 | 2250810 | Hospital São José Porto Lucena RS | 83214 | R$ 33.000,00 |

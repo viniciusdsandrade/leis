@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Qualificação da Unidade Ampliada</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor Anual de Habilitação/ Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>BA</p></td><td><p>Salvador</p></td><td><p>292740</p></td><td><p>0004774</p></td><td><p>52194</p></td><td><p>Opção VIII, Prof. Adroaldo Albergaria</p></td><td><p>82.06</p></td><td><p>25000.127258/2018-11</p></td><td><p>R$ 3.600.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Qualificação da Unidade Ampliada | CÓD | NUP-SEI | Valor Anual de Habilitação/ Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Salvador | 292740 | 0004774 | 52194 | Opção VIII, Prof. Adroaldo Albergaria | 82.06 | 25000.127258/2018-11 | R$ 3.600.000,00 | Municipal |

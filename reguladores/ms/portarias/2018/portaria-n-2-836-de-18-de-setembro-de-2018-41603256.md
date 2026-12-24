@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>MG</p></td><td><p>Betim</p></td><td><p>310670</p></td><td><p>2126052</p></td><td><p>60833</p></td><td><p>Opção V</p></td><td><p>82.05</p></td><td><p>25000. 042701/2018-84</p></td><td><p>R$ 2.100.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | NUP-SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Betim | 310670 | 2126052 | 60833 | Opção V | 82.05 | 25000. 042701/2018-84 | R$ 2.100.000,00 | Municipal |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71619/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71619/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71619"
-sha256_texto: "fece15b740176b606fb76762c8a4c74db45f8e0a4d41d26890ddea911a699fa0"
+sha256_texto: "4797a15a8ad582a0738d2f3bfa4c26ec5929c339832fea842e836c03f1bd8de7"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 4, de 17 de fevereiro de 2016
@@ -27,6 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, no uso de sua
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Nome  			ou Razão Social</p>  		</td>  		<td>  			<p>Data  			Evento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13819.720267/2016-10</p>  		</td>  		<td>  			<p>11.380.457/0001-95</p>  		</td>  		<td>  			<p>ABC  			Assunção Comercial Ltda – Me</p>  		</td>  		<td>  			<p>01/10/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13819.720268/2016-64</p>  		</td>  		<td>  			<p>11.341.812/0001-17</p>  		</td>  		<td>  			<p>ABC  			São Bernardo Comercial Ltda</p>  		</td>  		<td>  			<p>12/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13819.720269/2016-17</p>  		</td>  		<td>  			<p>11.608.158/0001-65</p>  		</td>  		<td>  			<p>ABC  			Petrópolis Comercial Ltda</p>  		</td>  		<td>  			<p>07/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13819.720270/2016-33</p>  		</td>  		<td>  			<p>12.506.202/0001-99</p>  		</td>  		<td>  			<p>Mundo  			Comercial Santa Efigênia Ltda</p>  		</td>  		<td>  			<p>01/10/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13819.720271/2016-88</p>  		</td>  		<td>  			<p>12.544.196/0001-64</p>  		</td>  		<td>  			<p>Mundo  			Comercial Bom Retiro Ltda</p>  		</td>  		<td>  			<p>07/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13819.720272/2016-22</p>  		</td>  		<td>  			<p>08.644.068/0001-15</p>  		</td>  		<td>  			<p>ARABIA  			– 1 Comercial Imp Exp Ltda – ME</p>  		</td>  		<td>  			<p>07/07/2015</p>  		</td>  	</tr>  </table>
+| Processo | CNPJ | Nome ou Razão Social | Data Evento |
+| --- | --- | --- | --- |
+| 13819.720267/2016-10 | 11.380.457/0001-95 | ABC Assunção Comercial Ltda – Me | 01/10/2015 |
+| 13819.720268/2016-64 | 11.341.812/0001-17 | ABC São Bernardo Comercial Ltda | 12/01/2016 |
+| 13819.720269/2016-17 | 11.608.158/0001-65 | ABC Petrópolis Comercial Ltda | 07/07/2015 |
+| 13819.720270/2016-33 | 12.506.202/0001-99 | Mundo Comercial Santa Efigênia Ltda | 01/10/2015 |
+| 13819.720271/2016-88 | 12.544.196/0001-64 | Mundo Comercial Bom Retiro Ltda | 07/07/2015 |
+| 13819.720272/2016-22 | 08.644.068/0001-15 | ARABIA – 1 Comercial Imp Exp Ltda – ME | 07/07/2015 |
 
 MARIO BENJAMIN BARTOS

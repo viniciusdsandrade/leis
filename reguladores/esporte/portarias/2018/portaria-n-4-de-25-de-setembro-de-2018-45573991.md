@@ -55,4 +55,19 @@ FIRMA RECONHECIDA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CATEGORIAS DE PROFISSIONAIS</p></td><td><p>Nº de profissionais</p></td><td><p>VALORES</p><p>CLT</p></td><td><p>VALORES DIREITO DE IMAGEM P. FÍSICA OU P. JURÍDICA</p></td><td><p>TOTAL</p></td></tr><tr><td><p>1 - Administrativo da entidade (ex: CEO, Diretoria, Gerência)</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2 - Futebol:</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1 - Profissional</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1.1 - Atletas</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1.2 - Comissão Técnica (ex: treinadores, preparador físico, preparador de goleiro, auxiliares técnicos, "scouting")</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1.3 - Diretores (ex: de futebol, do dept. médico, supervisor)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1.4 - Outros (ex: fisiologistas, psicólogos, fisioterapeutas, massagista, enfermeiro, nutricionista, roupeiro, assessor de imprensa)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.2 - Base</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.2.1 - Atletas</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.2.2 - Comissão Técnica (ex: treinadores, preparador físico, preparador de goleiro, auxiliares técnicos, "scouting")</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.2.3 - Diretores (ex: de futebol, do dept. médico, supervisor)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.2.4 - Outros (ex: fisiologistas, psicólogos, fisioterapeutas, massagista, enfermeiro, nutricionista, roupeiro, assessor de imprensa)</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>3 - Terceirizados e profissionais autônomos</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>4 - Outros (listar as funções)</p></td><td></td><td></td><td></td><td></td></tr></table>
+| CATEGORIAS DE PROFISSIONAIS | Nº de profissionais | VALORES<br>CLT | VALORES DIREITO DE IMAGEM P. FÍSICA OU P. JURÍDICA | TOTAL |
+| --- | --- | --- | --- | --- |
+| 1 - Administrativo da entidade (ex: CEO, Diretoria, Gerência) |  |  |  |  |
+| 2 - Futebol: |  |  |  |  |
+| 2.1 - Profissional |  |  |  |  |
+| 2.1.1 - Atletas |  |  |  |  |
+| 2.1.2 - Comissão Técnica (ex: treinadores, preparador físico, preparador de goleiro, auxiliares técnicos, "scouting") |  |  |  |  |
+| 2.1.3 - Diretores (ex: de futebol, do dept. médico, supervisor) |  |  |  |  |
+| 2.1.4 - Outros (ex: fisiologistas, psicólogos, fisioterapeutas, massagista, enfermeiro, nutricionista, roupeiro, assessor de imprensa) |  |  |  |  |
+| 2.2 - Base |  |  |  |  |
+| 2.2.1 - Atletas |  |  |  |  |
+| 2.2.2 - Comissão Técnica (ex: treinadores, preparador físico, preparador de goleiro, auxiliares técnicos, "scouting") |  |  |  |  |
+| 2.2.3 - Diretores (ex: de futebol, do dept. médico, supervisor) |  |  |  |  |
+| 2.2.4 - Outros (ex: fisiologistas, psicólogos, fisioterapeutas, massagista, enfermeiro, nutricionista, roupeiro, assessor de imprensa) |  |  |  |  |
+| 3 - Terceirizados e profissionais autônomos |  |  |  |  |
+| 4 - Outros (listar as funções) |  |  |  |  |

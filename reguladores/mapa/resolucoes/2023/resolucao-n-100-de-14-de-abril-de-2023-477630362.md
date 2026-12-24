@@ -23,7 +23,13 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Não dar provimento, por unanimidade na votação, aos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.005730/2020-64</p></td>      <td rowspan="1" colspan="1"><p>Angela Lucila Gallas De Freitas</p></td>      <td rowspan="1" colspan="1"><p>120325074</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.003061/2019-52</p></td>      <td rowspan="1" colspan="1"><p>Julio Cesar Maschio</p></td>      <td rowspan="1" colspan="1"><p>20180951746</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.006902/2020-17</p></td>      <td rowspan="1" colspan="1"><p>Laercio Adilson Stopp</p></td>      <td rowspan="1" colspan="1"><p>20191125627</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.010896/2021-83</p></td>      <td rowspan="1" colspan="1"><p>Lucas Junior Palandi</p></td>      <td rowspan="1" colspan="1"><p>20201017177</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.004688/2020-64</p></td>      <td rowspan="1" colspan="1"><p>Luizmara Cazoti Mandato</p></td>      <td rowspan="1" colspan="1"><p>20170505253</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.005730/2020-64 | Angela Lucila Gallas De Freitas | 120325074 | Mais |
+| 2 | 21066.003061/2019-52 | Julio Cesar Maschio | 20180951746 | Mais |
+| 3 | 21066.006902/2020-17 | Laercio Adilson Stopp | 20191125627 | Mais |
+| 4 | 21066.010896/2021-83 | Lucas Junior Palandi | 20201017177 | Mais |
+| 5 | 21066.004688/2020-64 | Luizmara Cazoti Mandato | 20170505253 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

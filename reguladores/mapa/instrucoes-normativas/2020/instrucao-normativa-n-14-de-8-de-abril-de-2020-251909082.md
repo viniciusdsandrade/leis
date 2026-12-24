@@ -59,4 +59,21 @@ JOSÉ GUILHERME TOLLSTADIUS LEAL
 
 1.Tratamentos autorizados para esfagno ou turfa (*Sphagnum*spp.) ou materiais ligno-celulósicos:
 
-<table><tr></tr><tr><td><p>Substrato/material de suporte</p></td><td><p>Tratamento</p></td></tr><tr><td><p></p><p></p><p></p><p>Esfagnum ou turfa</p><p>(Sphagnum spp)</p><p></p><p></p><p></p></td><td><p>1. Tratamento térmico</p></td></tr><tr><td></td><td><p>Pressão kPa (psi)</p></td><td><p>Tempo (minutos)</p></td><td><p>Temperatura (º C)</p></td></tr><tr><td></td><td><p>105 (15)</p></td><td><p>30</p></td><td><p>117</p></td></tr><tr><td></td><td><p>Ou, alternativamente:</p></td></tr><tr><td></td><td><p>2. Fumigação com Brometo de Metila</p></td></tr><tr><td></td><td><p>Dose(g/m³)</p></td><td><p>Tempo (horas)</p></td><td><p>Temperatura (°C)</p></td></tr><tr><td></td><td><p>40</p></td><td><p>3,0</p></td><td><p>26,6 a 31,6</p></td></tr><tr><td></td><td><p>48</p></td><td><p>3,0</p></td><td><p>21,1 a 26,5</p></td></tr><tr><td></td><td><p>48</p></td><td><p>3,5</p></td><td><p>15,5 a 20,5</p></td></tr><tr><td></td><td><p>48</p></td><td><p>4,0</p></td><td><p>10,0 a 15,0</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p></p><p></p><p>Materiais ligno-celulósicos</p><p></p><p></p><p></p></td><td><p>1. Fumigação com Brometo de Metila</p></td></tr><tr><td></td><td><p>Dose (g/m³)</p></td><td><p>Tempo (horas)</p></td><td><p>Temperatura (°C)</p></td></tr><tr><td></td><td><p>40</p></td><td><p>3,0</p></td><td><p>26,6 a 31,6</p></td></tr><tr><td></td><td><p>48</p></td><td><p>3,0</p></td><td><p>21,1 a 26,5</p></td></tr><tr><td></td><td><p>48</p></td><td><p>3,5</p></td><td><p>15,5 a 20,5</p></td></tr><tr><td></td><td><p>48</p></td><td><p>4,0</p></td><td><p>10,0 a 15,0</p></td></tr></table>
+| Substrato/material de suporte | Tratamento |  |  |
+| --- | --- | --- | --- |
+| Esfagnum ou turfa<br>(Sphagnum spp) | 1. Tratamento térmico |  |  |
+|  | Pressão kPa (psi) | Tempo (minutos) | Temperatura (º C) |
+|  | 105 (15) | 30 | 117 |
+|  | Ou, alternativamente: |  |  |
+|  | 2. Fumigação com Brometo de Metila |  |  |
+|  | Dose(g/m³) | Tempo (horas) | Temperatura (°C) |
+|  | 40 | 3,0 | 26,6 a 31,6 |
+|  | 48 | 3,0 | 21,1 a 26,5 |
+|  | 48 | 3,5 | 15,5 a 20,5 |
+|  | 48 | 4,0 | 10,0 a 15,0 |
+| Materiais ligno-celulósicos | 1. Fumigação com Brometo de Metila |  |  |
+|  | Dose (g/m³) | Tempo (horas) | Temperatura (°C) |
+|  | 40 | 3,0 | 26,6 a 31,6 |
+|  | 48 | 3,0 | 21,1 a 26,5 |
+|  | 48 | 3,5 | 15,5 a 20,5 |
+|  | 48 | 4,0 | 10,0 a 15,0 |

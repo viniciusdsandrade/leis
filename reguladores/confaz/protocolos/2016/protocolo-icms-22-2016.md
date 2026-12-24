@@ -43,7 +43,31 @@ III - o Anexo Único
 
 **BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE**
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>CEST</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>02.001.00</p> </td> <td> <p>2205<br> 2208.90.00</p> </td> <td> <p>Aperitivos, amargos, bitter e similares</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>02.002.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Batida e similares</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>02.003.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Bebida ice</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>02.004.00</p> </td> <td> <p>2207.20</p> <p>2208.40.00</p> </td> <td> <p>Cachaça e aguardentes</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>02.005.00</p> </td> <td> <p>2205<br> 2206.00.90<br> 2208.90.00</p> </td> <td> <p>Catuaba e similares</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>02.006.00</p> </td> <td> <p>2208.20.00</p> </td> <td> <p>Conhaque, brandy e similares</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>02.007.00</p> </td> <td> <p>2206.00.90<br> 2208.90.00</p> </td> <td> <p>Cooler</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>02.008.00</p> </td> <td> <p>2208.50.00</p> </td> <td> <p>Gim (<em>gin</em>) e genebra</p> </td> </tr><tr><td> <p>9.0</p> </td> <td> <p>02.009.00</p> </td> <td> <p>2205<br> 2206.00.90<br> 2208.90.00</p> </td> <td> <p>Jurubeba e similares</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>02.010.00</p> </td> <td> <p>2208.70.00</p> </td> <td> <p>Licores e similares</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>02.011.00</p> </td> <td> <p>2208.20.00</p> </td> <td> <p>Pisco</p> </td> </tr><tr><td> <p>12.0</p> </td> <td> <p>02.012.00</p> </td> <td> <p>2208.40.00</p> </td> <td> <p>Rum</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>02.013.00</p> </td> <td> <p>2206.00.90</p> </td> <td> <p>Saque</p> </td> </tr><tr><td> <p>14.0</p> </td> <td> <p>02.014.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Steinhaeger</p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>02.015.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Tequila</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>02.016.00</p> </td> <td> <p>2208.30</p> </td> <td> <p>Uísque</p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>02.017.00</p> </td> <td> <p>2205</p> </td> <td> <p>Vermute e similares</p> </td> </tr><tr><td> <p>18.0</p> </td> <td> <p>02.018.00</p> </td> <td> <p>2208.60.00</p> </td> <td> <p>Vodka</p> </td> </tr><tr><td> <p>19.0</p> </td> <td> <p>02.019.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Derivados de vodka</p> </td> </tr><tr><td> <p>21.0</p> </td> <td> <p>02.021.00</p> </td> <td> <p>2208.20.00</p> </td> <td> <p>Aguardente vínica / grappa</p> </td> </tr><tr><td> <p>22.0</p> </td> <td> <p>02.022.00</p> </td> <td> <p>2206.00.10</p> </td> <td> <p>Sidra e similares</p> </td> </tr><tr><td> <p>23.0</p> </td> <td> <p>02.023.00</p> </td> <td> <p>2205<br> 2206.00.90<br> 2208.90.00</p> </td> <td> <p>Sangrias e coquetéis</p> </td> </tr><tr><td> <p>24.0</p> </td> <td> <p>02.024.00</p> </td> <td> <p>2204</p> </td> <td> <p>Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas.</p> </td> </tr></tbody></table>
+| **ITEM** | **CEST** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- | --- |
+| 1.0 | 02.001.00 | 2205<br>2208.90.00 | Aperitivos, amargos, bitter e similares |
+| 2.0 | 02.002.00 | 2208.90.00 | Batida e similares |
+| 3.0 | 02.003.00 | 2208.90.00 | Bebida ice |
+| 4.0 | 02.004.00 | 2207.20<br>2208.40.00 | Cachaça e aguardentes |
+| 5.0 | 02.005.00 | 2205<br>2206.00.90<br>2208.90.00 | Catuaba e similares |
+| 6.0 | 02.006.00 | 2208.20.00 | Conhaque, brandy e similares |
+| 7.0 | 02.007.00 | 2206.00.90<br>2208.90.00 | Cooler |
+| 8.0 | 02.008.00 | 2208.50.00 | Gim (*gin*) e genebra |
+| 9.0 | 02.009.00 | 2205<br>2206.00.90<br>2208.90.00 | Jurubeba e similares |
+| 10.0 | 02.010.00 | 2208.70.00 | Licores e similares |
+| 11.0 | 02.011.00 | 2208.20.00 | Pisco |
+| 12.0 | 02.012.00 | 2208.40.00 | Rum |
+| 13.0 | 02.013.00 | 2206.00.90 | Saque |
+| 14.0 | 02.014.00 | 2208.90.00 | Steinhaeger |
+| 15.0 | 02.015.00 | 2208.90.00 | Tequila |
+| 16.0 | 02.016.00 | 2208.30 | Uísque |
+| 17.0 | 02.017.00 | 2205 | Vermute e similares |
+| 18.0 | 02.018.00 | 2208.60.00 | Vodka |
+| 19.0 | 02.019.00 | 2208.90.00 | Derivados de vodka |
+| 21.0 | 02.021.00 | 2208.20.00 | Aguardente vínica / grappa |
+| 22.0 | 02.022.00 | 2206.00.10 | Sidra e similares |
+| 23.0 | 02.023.00 | 2205<br>2206.00.90<br>2208.90.00 | Sangrias e coquetéis |
+| 24.0 | 02.024.00 | 2204 | Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas. |
 
 “
 

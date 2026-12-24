@@ -59,4 +59,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>NUP-SEI</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>260050</p></td><td><p>PE</p></td><td><p>ÁGUAS BELAS</p></td><td><p>7258852</p></td><td><p>MUNICIPAL</p></td><td><p>16040</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>25000.199160/2016-01</p></td><td><p>105.528,00</p></td></tr><tr><td><p>261250</p></td><td></td><td><p>SANTA CRUZ DO CAPIBARIBE</p></td><td><p>3503445</p></td><td></td><td><p>12870</p></td><td><p>USB</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>261250</p></td><td></td><td></td><td><p>5595568</p></td><td></td><td></td><td><p>USA</p></td><td></td><td></td><td><p>116.652,00</p></td></tr><tr><td><p>261510</p></td><td></td><td><p>TEREZINHA</p></td><td><p>7242840</p></td><td></td><td><p>14861</p></td><td><p>USB</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>260370</p></td><td></td><td><p>CANHOTINHO</p></td><td><p>7257473</p></td><td></td><td><p>18558</p></td><td><p>USB</p></td><td></td><td><p>25000.011438/2019-62</p></td><td><p>105.528,00</p></td></tr><tr><td><p>261120</p></td><td></td><td><p>POÇÃO</p></td><td><p>7395442</p></td><td></td><td><p>7757</p></td><td><p>USB</p></td><td></td><td><p>25000.197015/2018-40</p></td><td><p>105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>644.292,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | NUP-SEI | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 260050 | PE | ÁGUAS BELAS | 7258852 | MUNICIPAL | 16040 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | 25000.199160/2016-01 | 105.528,00 |
+| 261250 |  | SANTA CRUZ DO CAPIBARIBE | 3503445 |  | 12870 | USB |  |  | 105.528,00 |
+| 261250 |  |  | 5595568 |  |  | USA |  |  | 116.652,00 |
+| 261510 |  | TEREZINHA | 7242840 |  | 14861 | USB |  |  | 105.528,00 |
+| 260370 |  | CANHOTINHO | 7257473 |  | 18558 | USB |  | 25000.011438/2019-62 | 105.528,00 |
+| 261120 |  | POÇÃO | 7395442 |  | 7757 | USB |  | 25000.197015/2018-40 | 105.528,00 |
+| TOTAL |  | 644.292,00 |  |  |  |  |  |  |  |

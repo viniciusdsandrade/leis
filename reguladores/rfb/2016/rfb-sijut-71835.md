@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71835/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71835/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71835"
-sha256_texto: "02bbd1b36ba98bfb951a188fde338b78762b6203d28f8a9ad1a60bbf530c1fc0"
+sha256_texto: "d3d89467bb912f77cc70477a8bbd972eff31a96980e3bd1176ce2db70fb239b3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 3, de 24 de fevereiro de 2016
@@ -25,19 +25,37 @@ O ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>156.988.538-94</p>  		</td>  		<td>  			<p>FLAVIO  			FERREIRA</p>  		</td>  		<td>  			<p>10831.724428/2015-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>441.836.248-78</p>  		</td>  		<td>  			<p>JESSICA  			QUINTALE NOVAES</p>  		</td>  		<td>  			<p>10314.720062/2016-27  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>429.257.678-50</p>  		</td>  		<td>  			<p>MARCOS  			VINICIUS ROMERA DA SILVA</p>  		</td>  		<td>  			<p> 10314.720017/2016-72  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>416.861.638-00</p>  		</td>  		<td>  			<p>PAULO  			AUGUSTO BEZERRA NICOLAU</p>  		</td>  		<td>  			<p>10314.720067/2016-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>130.238.078-84</p>  		</td>  		<td>  			<p>PEDRO  			DO NASCIMENTO BEZERRA</p>  		</td>  		<td>  			<p>10314.720105/2016-74  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 156.988.538-94 | FLAVIO FERREIRA | 10831.724428/2015-15 |
+| 441.836.248-78 | JESSICA QUINTALE NOVAES | 10314.720062/2016-27 |
+| 429.257.678-50 | MARCOS VINICIUS ROMERA DA SILVA | 10314.720017/2016-72 |
+| 416.861.638-00 | PAULO AUGUSTO BEZERRA NICOLAU | 10314.720067/2016-50 |
+| 130.238.078-84 | PEDRO DO NASCIMENTO BEZERRA | 10314.720105/2016-74 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>052.542.158-01</p>  		</td>  		<td>  			<p>ANTONIO  			COELHO PEREIRA</p>  		</td>  		<td>  			<p>10314.729252/2014-48  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>372.385.298-07</p>  		</td>  		<td>  			<p>CARLOS  			HENRIQUE OLIVEIRA SILVA</p>  		</td>  		<td>  			<p>10314.720099/2016-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>954.134.568-91</p>  		</td>  		<td>  			<p>DVAYR  			PEREIRA DE SOUZA</p>  		</td>  		<td>  			<p>10314.728402/2015-87  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>346.308.038-90</p>  		</td>  		<td>  			<p>SILVANA  			LOPES DA TRINDADE</p>  		</td>  		<td>  			<p>10314.720042/2016-56   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 052.542.158-01 | ANTONIO COELHO PEREIRA | 10314.729252/2014-48 |
+| 372.385.298-07 | CARLOS HENRIQUE OLIVEIRA SILVA | 10314.720099/2016-55 |
+| 954.134.568-91 | DVAYR PEREIRA DE SOUZA | 10314.728402/2015-87 |
+| 346.308.038-90 | SILVANA LOPES DA TRINDADE | 10314.720042/2016-56 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>052.542.158-01</p>  		</td>  		<td>  			<p>ANTONIO  			COELHO PEREIRA</p>  		</td>  		<td>  			<p>10314.729252/2014-48  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>372.385.298-07</p>  		</td>  		<td>  			<p>CARLOS  			HENRIQUE OLIVEIRA SILVA</p>  		</td>  		<td>  			<p>10314.720099/2016-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>954.134.568-91</p>  		</td>  		<td>  			<p>DVAYR  			PEREIRA DE SOUZA</p>  		</td>  		<td>  			<p>10314.728402/2015-87  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>346.308.038-90</p>  		</td>  		<td>  			<p>SILVANA  			LOPES DA TRINDADE</p>  		</td>  		<td>  			<p>10314.720042/2016-56   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 052.542.158-01 | ANTONIO COELHO PEREIRA | 10314.729252/2014-48 |
+| 372.385.298-07 | CARLOS HENRIQUE OLIVEIRA SILVA | 10314.720099/2016-55 |
+| 954.134.568-91 | DVAYR PEREIRA DE SOUZA | 10314.728402/2015-87 |
+| 346.308.038-90 | SILVANA LOPES DA TRINDADE | 10314.720042/2016-56 |
 
 4\. Cancelar, no Registro de Despachantes Aduaneiros, as seguintes inscrições, em virtude de renúncia expressa do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>013.642.598-42</p>  		</td>  		<td>  			<p>WALTER  			AMAURI CARDOSO</p>  		</td>  		<td>  			<p>10314.720163/2016-06  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 013.642.598-42 | WALTER AMAURI CARDOSO | 10314.720163/2016-06 |
 
 MARCELO BORTOLOTI WETLER
 

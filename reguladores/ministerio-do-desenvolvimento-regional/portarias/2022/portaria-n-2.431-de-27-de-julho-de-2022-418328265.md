@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Beruri</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>047</p></td>      <td rowspan="1" colspan="1"><p>25/05/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016639/2022-78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Silves</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>449</p></td>      <td rowspan="1" colspan="1"><p>18/05/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016376/2022-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Água Preta</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>027</p></td>      <td rowspan="1" colspan="1"><p>04/07/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016738/2022-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Tracunhaém</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>017</p></td>      <td rowspan="1" colspan="1"><p>15/06/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016078/2022-15</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Beruri | Inundações - 1.2.1.0.0 | 047 | 25/05/2022 | 59051.016639/2022-78 |
+| AM | Silves | Inundações - 1.2.1.0.0 | 449 | 18/05/2022 | 59051.016376/2022-05 |
+| PE | Água Preta | Chuvas Intensas - 1.3.2.1.4 | 027 | 04/07/2022 | 59051.016738/2022-50 |
+| PE | Tracunhaém | Inundações - 1.2.1.0.0 | 017 | 15/06/2022 | 59051.016078/2022-15 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ Considerando o monitoramento realizado pela Coordenação-Geral de Saúde da Pes
 
 **Art. 1º** Fica restabelecida a transferência de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado do Mato Grosso, destinado ao custeio da Oficina Ortopédica descrita a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DOS INCENTIVOS</p></td><td><p>CUSTEIO ANUALR$</p></td><td><p>CUSTEIO MENSAL R$</p></td><td><p>CNPJ DO FUNDO DE SAÚDE</p></td></tr><tr><td><p>MT</p></td><td><p>Cuiabá</p></td><td><p>Centro de Reabilitação Dom Aquino Corrêa - CRIDAC</p></td><td><p>2393417</p></td><td><p>Estadual</p></td><td><p>82.34 - Oficina Ortopédica Fixa</p></td><td><p>648.000,00</p></td><td><p>54.000,00</p></td><td><p>04.441.389/0001-61</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DOS INCENTIVOS | CUSTEIO ANUALR$ | CUSTEIO MENSAL R$ | CNPJ DO FUNDO DE SAÚDE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | Cuiabá | Centro de Reabilitação Dom Aquino Corrêa - CRIDAC | 2393417 | Estadual | 82.34 - Oficina Ortopédica Fixa | 648.000,00 | 54.000,00 | 04.441.389/0001-61 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

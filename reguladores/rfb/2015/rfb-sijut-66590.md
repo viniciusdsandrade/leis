@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66590/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66590/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66590"
-sha256_texto: "04684e7d0c49600104f2073041ec11c952103c25343cb8972349c080ddf3fe27"
+sha256_texto: "ab2ada8dae5271f3705354b5505dfe466f05956b2ceb934f1f5fbb0dab23f474"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 117, de 27 de julho de 2015
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 10.200 (dez mil e duzentos) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa AURORA BEBIDAS E ALIMENTOS FINOS LTDA, CNPJ 61.296.646/0001-52, detentor do registro especial nº 08190/003, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			FAMOUS GROUSE</p>  		</td>  		<td>  			<p>800  			cx com 12 garrafas de 1.000 ml</p>  		</td>  		<td>  			<p>9.600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			MACALLAN AMBER</p>  		</td>  		<td>  			<p>100  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| THE FAMOUS GROUSE | 800 cx com 12 garrafas de 1.000 ml | 9.600 |
+| THE MACALLAN AMBER | 100 cx com 6 garrafas de 700 ml | 600 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

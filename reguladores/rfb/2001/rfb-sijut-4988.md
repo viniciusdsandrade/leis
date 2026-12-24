@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4988/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4988/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4988"
-sha256_texto: "beede7544897719ea10aa40e5203360be9ea024f488a080e78dda1c89e8d5daa"
+sha256_texto: "693a0861a6a942dbfe3eb53b8c93d1d909cd6cbfe6409761e8759b8592a72a4f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 57, de 25 de outubro de 2001
@@ -33,4 +33,6 @@ ANEXO TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS CLASSE EMPRESA FABRICANTE M
 
 VIGÊNCIA FISCAL I SUDAN INDÚSTRIA E DUNAS 02/10/2001 COMÉRCIO DE CIGAR- ROS LTDA.
 
-<table>   <tr>    <td>    <p><strong>CLASSE    FISCAL</strong></p>    </td>    <td>    <p><strong>EMPRESA    FABRICANTE</strong></p>    </td>    <td>    <p><strong>MARCA    COMERCIAL</strong></p>    </td>    <td>    <p><strong>VIGÊNCIA</strong></p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>SUDAN    INDÚSTRIA E COMÉRCIO DE CIGARROS LTDA.</p>    </td>    <td>    <p>DUNAS</p>    </td>    <td>    <p>02/10/2001</p>    </td>   </tr>  </table>
+| **CLASSE FISCAL** | **EMPRESA FABRICANTE** | **MARCA COMERCIAL** | **VIGÊNCIA** |
+| --- | --- | --- | --- |
+| I | SUDAN INDÚSTRIA E COMÉRCIO DE CIGARROS LTDA. | DUNAS | 02/10/2001 |

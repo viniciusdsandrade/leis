@@ -183,7 +183,47 @@ Tabela
 
 Denominação das faixas de radiofrequência e classes do COER autorizadas do Serviço de Radioamador
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Denominação baseada no comprimento de onda</p> 			</td> 			<td> 			<p>Faixas de Radiofrequência</p> 			</td> 			<td> 			<p>Caráter de Utilização</p> 			</td> 			<td> 			<p>Classes do COER autorizadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 2200 metros</p> 			</td> 			<td> 			<p>135,7 - 137,8 kHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 630 metros</p> 			</td> 			<td> 			<p>472 - 479 kHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 160 metros</p> 			</td> 			<td> 			<p>1800 - 1850 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>1850 - 2000 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 80 metros</p> 			</td> 			<td> 			<p>3500 - 3800 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>3800 - 4000 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 60 metros</p> 			</td> 			<td> 			<p>5351,5 - 5366,5 kHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 40 metros</p> 			</td> 			<td> 			<p>7000 - 7047 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>7047 - 7300 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A e B</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 30 metros</p> 			</td> 			<td> 			<p>10100 - 10150 kHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 20 metros</p> 			</td> 			<td> 			<p>14000 - 14350 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 17 metros</p> 			</td> 			<td> 			<p>18068 - 18168 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 15 metros</p> 			</td> 			<td> 			<p>21000 - 21150 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>21150 - 21300 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A e B</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>21300 - 21450 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 12 metros</p> 			</td> 			<td> 			<p>24890 - 24990 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 10 metros</p> 			</td> 			<td> 			<p>28000 - 29700 kHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 6 metros</p> 			</td> 			<td> 			<p>50 - 54 MHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 2 metros</p> 			</td> 			<td> 			<p>144 - 148 MHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 1,3 metro</p> 			</td> 			<td> 			<p>220 - 225 MHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 70 centímetros</p> 			</td> 			<td> 			<p>430 - 440 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 33 centímetros</p> 			</td> 			<td> 			<p>902 - 907,5 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>915 - 928 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 23 centímetros</p> 			</td> 			<td> 			<p>1240 - 1300 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 13 centímetros</p> 			</td> 			<td> 			<p>2300 - 2450 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 9 centímetros</p> 			</td> 			<td> 			<p>3300 - 3500 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 5 centímetros</p> 			</td> 			<td> 			<p>5650 - 5925 MHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 3 centímetros</p> 			</td> 			<td> 			<p>10 - 10,50 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>Todas as classes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 1,2 centímetro</p> 			</td> 			<td> 			<p>24 - 24,05 GHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>24,05 - 24,25 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 6 milímetros</p> 			</td> 			<td> 			<p>47 - 47,2 GHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 4 milímetros</p> 			</td> 			<td> 			<p>76 - 77,5 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>77,5 - 78 GHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>78 - 81 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 2,5 milímetros</p> 			</td> 			<td> 			<p>122,25 - 123 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 2 milímetros</p> 			</td> 			<td> 			<p>134 - 136 GHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>136 - 141 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Faixa de 1 milímetro</p> 			</td> 			<td> 			<p>241 - 248 GHz</p> 			</td> 			<td> 			<p>Secundário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>248 - 250 GHz</p> 			</td> 			<td> 			<p>Primário</p> 			</td> 			<td> 			<p>A</p> 			</td> 		</tr> 	</tbody> </table>
+| Denominação baseada no comprimento de onda | Faixas de Radiofrequência | Caráter de Utilização | Classes do COER autorizadas |
+| --- | --- | --- | --- |
+| Faixa de 2200 metros | 135,7 - 137,8 kHz | Secundário | A |
+| Faixa de 630 metros | 472 - 479 kHz | Secundário | A |
+| Faixa de 160 metros | 1800 - 1850 kHz | Primário | Todas as classes |
+|  | 1850 - 2000 kHz | Primário | A |
+| Faixa de 80 metros | 3500 - 3800 kHz | Primário | Todas as classes |
+|  | 3800 - 4000 kHz | Primário | A |
+| Faixa de 60 metros | 5351,5 - 5366,5 kHz | Secundário | A |
+| Faixa de 40 metros | 7000 - 7047 kHz | Primário | Todas as classes |
+|  | 7047 - 7300 kHz | Primário | A e B |
+| Faixa de 30 metros | 10100 - 10150 kHz | Secundário | A |
+| Faixa de 20 metros | 14000 - 14350 kHz | Primário | A |
+| Faixa de 17 metros | 18068 - 18168 kHz | Primário | A |
+| Faixa de 15 metros | 21000 - 21150 kHz | Primário | Todas as classes |
+|  | 21150 - 21300 kHz | Primário | A e B |
+|  | 21300 - 21450 kHz | Primário | A |
+| Faixa de 12 metros | 24890 - 24990 kHz | Primário | Todas as classes |
+| Faixa de 10 metros | 28000 - 29700 kHz | Primário | Todas as classes |
+| Faixa de 6 metros | 50 - 54 MHz | Primário | Todas as classes |
+| Faixa de 2 metros | 144 - 148 MHz | Primário | Todas as classes |
+| Faixa de 1,3 metro | 220 - 225 MHz | Primário | Todas as classes |
+| Faixa de 70 centímetros | 430 - 440 MHz | Secundário | Todas as classes |
+| Faixa de 33 centímetros | 902 - 907,5 MHz | Secundário | Todas as classes |
+|  | 915 - 928 MHz | Secundário |  |
+| Faixa de 23 centímetros | 1240 - 1300 MHz | Secundário | Todas as classes |
+| Faixa de 13 centímetros | 2300 - 2450 MHz | Secundário | Todas as classes |
+| Faixa de 9 centímetros | 3300 - 3500 MHz | Secundário | Todas as classes |
+| Faixa de 5 centímetros | 5650 - 5925 MHz | Secundário | Todas as classes |
+| Faixa de 3 centímetros | 10 - 10,50 GHz | Secundário | Todas as classes |
+| Faixa de 1,2 centímetro | 24 - 24,05 GHz | Primário | A |
+|  | 24,05 - 24,25 GHz | Secundário | A |
+| Faixa de 6 milímetros | 47 - 47,2 GHz | Primário | A |
+| Faixa de 4 milímetros | 76 - 77,5 GHz | Secundário | A |
+|  | 77,5 - 78 GHz | Primário | A |
+|  | 78 - 81 GHz | Secundário | A |
+| Faixa de 2,5 milímetros | 122,25 - 123 GHz | Secundário | A |
+| Faixa de 2 milímetros | 134 - 136 GHz | Primário | A |
+|  | 136 - 141 GHz | Secundário | A |
+| Faixa de 1 milímetro | 241 - 248 GHz | Secundário | A |
+|  | 248 - 250 GHz | Primário | A |
 
 **Art. 4º** Ressalvadas as condições específicas previstas neste Regulamento, os limites gerais de potência por Classe do COER são os seguintes:
 

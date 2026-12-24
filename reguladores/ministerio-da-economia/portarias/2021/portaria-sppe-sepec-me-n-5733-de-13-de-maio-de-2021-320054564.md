@@ -45,7 +45,8 @@ i)Execução Física:
 
 4\. Apresentação dos resultados alcançados relativos às ações efetivas de qualificação profissional (Resolução CODEFAT nº 866/2020, art. 8º), conforme modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso/Ação</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Total de Horas</p></td>      <td rowspan="1" colspan="1"><p>Correspondência na plataforma SuperTec</p></td>      <td rowspan="1" colspan="1"><p>Previsão em instrumento com incentivo de desempenho</p></td>     </tr>    </tbody>   </table>
+| Curso/Ação | Meta | Carga Horária | Total de Horas | Correspondência na plataforma SuperTec | Previsão em instrumento com incentivo de desempenho |
+| --- | --- | --- | --- | --- | --- |
 
 5\. Outros (a critério do ente parceiro).
 
@@ -57,7 +58,8 @@ ii)Execução Orçamentária e Financeira:
 
 3\. Identificação das despesas executadas com recursos do FAT, conforme modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubrica</p></td>      <td rowspan="1" colspan="1"><p>Pessoa física ou jurídica contratada</p></td>      <td rowspan="1" colspan="1"><p>Valor contratado</p></td>      <td rowspan="1" colspan="1"><p>Valor pago</p></td>     </tr>    </tbody>   </table>
+| Rubrica | Pessoa física ou jurídica contratada | Valor contratado | Valor pago |
+| --- | --- | --- | --- |
 
 A Resolução de Aprovação do Relatório de Gestão deve manifestar-se a respeito dos seguintes itens:
 

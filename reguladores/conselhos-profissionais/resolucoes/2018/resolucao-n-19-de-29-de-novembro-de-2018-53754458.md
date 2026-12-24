@@ -27,9 +27,15 @@ CONSIDERANDO o decidido na 24ª Reunião Plenária, do XVII Plenário do Conselh
 
 CONSELHO REGIONAL DE PSICOLOGIA - 8ª REGIÃO
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 10.534.013,74</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 00,00</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 10.534.013,74</p></td></tr></table>
+| Receitas Correntes | R$ 10.534.013,74 |
+| --- | --- |
+| Receitas de Capital | R$ 00,00 |
+| TOTAL DA RECEITA | R$ 10.534.013,74 |
 
-<table><tr></tr><tr><td><p>Despesas Correntes</p></td><td><p>R$ 9.363.168,04</p></td></tr><tr><td><p>Despesas de Capitais</p></td><td><p>R$ 1.170.845,70</p></td></tr><tr><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 10.534.013,74</p></td></tr></table>
+| Despesas Correntes | R$ 9.363.168,04 |
+| --- | --- |
+| Despesas de Capitais | R$ 1.170.845,70 |
+| TOTAL DA DESPESA | R$ 10.534.013,74 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

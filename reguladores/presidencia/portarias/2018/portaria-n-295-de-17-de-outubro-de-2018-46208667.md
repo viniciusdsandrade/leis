@@ -21,7 +21,14 @@ Cancelamento de Registro de Pescador Artesanal, feito mediante declaração assi
 
 **O SECRETÁRIO DA SECRETARIA ESPECIAL DA AQUICULTURA E DA PESCA, DA SECRETARIA GERAL DA PRESIDÊNCIA DA REPÚBLICA**, no uso das atribuições que lhe confere pela Lei nº 13.502, de 1º de novembro de 2017 e o Decreto nº 9.330, de 05 de abril de 2018, bem com o art. 7º do Decreto 5.231 de 6 de outubro, resolve: Art. 1º Determinar, com fundamento no inciso I e IV do art.17 da Instrução Normativa MPA nº 6 de 29 de junho de 2012, o cancelamento dos registros de pescadores profissionais, efetivados no Estado do ACRE-AC conforme relação nominal a seguir.
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>NOME</p></td><td><p>UF</p></td><td><p>CPF</p></td><td><p>MOTIVO DO CANCELAMENTO</p></td></tr><tr><td><p>01</p></td><td><p>GILSON RIBEIRO DAMASCENO</p></td><td><p>AC</p></td><td><p>573.695.262-91</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>02</p></td><td><p>JAIRO MARINHO DA SILVA</p></td><td><p>AC</p></td><td><p>607.903.422-00</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>03</p></td><td><p>JEACIR LIMA DE OLIVEIRA</p></td><td><p>AC</p></td><td><p>759.135.342-04</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>04</p></td><td><p>IVANILSON VIEIRA COSTA</p></td><td><p>AC</p></td><td><p>391.272.812-72</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>05</p></td><td><p>JOSÉ CAMURÇA DA SILVA</p></td><td><p>AC</p></td><td><p>483.733.112-20</p></td><td><p>Art. 17 inciso I</p></td></tr><tr><td><p>06</p></td><td><p>FRANCISCA FERREIRA DA SILVA</p></td><td><p>AC</p></td><td><p>749.325.512-15</p></td><td><p>Art. 17 inciso I</p></td></tr></table>
+| Nº | NOME | UF | CPF | MOTIVO DO CANCELAMENTO |
+| --- | --- | --- | --- | --- |
+| 01 | GILSON RIBEIRO DAMASCENO | AC | 573.695.262-91 | Art. 17 inciso I |
+| 02 | JAIRO MARINHO DA SILVA | AC | 607.903.422-00 | Art. 17 inciso I |
+| 03 | JEACIR LIMA DE OLIVEIRA | AC | 759.135.342-04 | Art. 17 inciso I |
+| 04 | IVANILSON VIEIRA COSTA | AC | 391.272.812-72 | Art. 17 inciso I |
+| 05 | JOSÉ CAMURÇA DA SILVA | AC | 483.733.112-20 | Art. 17 inciso I |
+| 06 | FRANCISCA FERREIRA DA SILVA | AC | 749.325.512-15 | Art. 17 inciso I |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -55,8 +55,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL A SER DEDUZIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>293135</p></td>      <td rowspan="1" colspan="1"><p>TEIXEIRA DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE TEIXEIRA DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>2301318</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>17.06 - UNACON</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.428.495,60</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL A SER DEDUZIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 293135 | TEIXEIRA DE FREITAS | HOSPITAL MUNICIPAL DE TEIXEIRA DE FREITAS | 2301318 | MUNICIPAL | 17.06 - UNACON | R$ 4.428.495,60 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>293135</p></td>      <td rowspan="1" colspan="1"><p>TEIXEIRA DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL COSTA DAS BALEIAS</p></td>      <td rowspan="1" colspan="1"><p>4578732</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>202869</p></td>      <td rowspan="1" colspan="1"><p>17.06 - UNACON</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.428.495,60</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 293135 | TEIXEIRA DE FREITAS | HOSPITAL REGIONAL COSTA DAS BALEIAS | 4578732 | ESTADUAL | 202869 | 17.06 - UNACON | R$ 4.428.495,60 |

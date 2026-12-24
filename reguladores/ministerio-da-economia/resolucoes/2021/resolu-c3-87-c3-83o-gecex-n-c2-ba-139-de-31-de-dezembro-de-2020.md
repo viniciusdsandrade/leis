@@ -23,11 +23,21 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídas do Anexo I da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>N° Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.30.91</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.29.99</p></td>      <td rowspan="1" colspan="1"><p>030</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.29</p></td>      <td rowspan="1" colspan="1"><p>029</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.90</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9401.90.90</p></td>      <td rowspan="1" colspan="1"><p>015</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>    </tbody>   </table>
+| NCM | N° Ex | Ato Legal |
+| --- | --- | --- |
+| 8414.30.91 | 002 | Resolução CAMEX Nº 102/2018 |
+| 8708.29.99 | 030 | Resolução CAMEX Nº 102/2018 |
+| 9032.89.29 | 029 | Resolução CAMEX Nº 102/2018 |
+| 9032.89.90 | 002 | Resolução CAMEX Nº 102/2018 |
+| 9401.90.90 | 015 | Resolução CAMEX Nº 102/2018 |
 
 **Art. 2º** Ficam excluídas do Anexo II da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>N° Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.21.90</p></td>      <td rowspan="1" colspan="1"><p>038</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.21.90</p></td>      <td rowspan="1" colspan="1"><p>046</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.21.90</p></td>      <td rowspan="1" colspan="1"><p>068</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX Nº 102/2018</p></td>     </tr>    </tbody>   </table>
+| NCM | N° Ex | Ato Legal |
+| --- | --- | --- |
+| 8412.21.90 | 038 | Resolução CAMEX Nº 102/2018 |
+| 8412.21.90 | 046 | Resolução CAMEX Nº 102/2018 |
+| 8412.21.90 | 068 | Resolução CAMEX Nº 102/2018 |
 
 **Art. 3º** Esta Resolução entrará em vigor a partir de 11 de janeiro de 2021.
 

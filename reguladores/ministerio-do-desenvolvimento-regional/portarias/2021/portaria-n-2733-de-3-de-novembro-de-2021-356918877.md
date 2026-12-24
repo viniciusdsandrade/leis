@@ -31,4 +31,6 @@ PROPOSTA SELECIONADA
 
 MODALIDADE URBANIZAÇÃO E REGULARIZAÇÃO DE ASSENTAMENTOS PRECÁRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Tipologia</p></td>      <td rowspan="1" colspan="1"><p>Intervenção</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor Financiamento R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município de Varginha</p></td>      <td rowspan="1" colspan="1"><p>Varginha-MG</p></td>      <td rowspan="1" colspan="1"><p>000175.1.62/2021-27</p></td>      <td rowspan="1" colspan="1"><p>Urbanização Parcial</p></td>      <td rowspan="1" colspan="1"><p>Vila Vicentina - Jardim Sion</p></td>      <td rowspan="1" colspan="1"><p>CAIXA</p></td>      <td rowspan="1" colspan="1"><p>1.171.400,00</p></td>     </tr>    </tbody>   </table>
+| Proponente | Município Beneficiado | Protocolo | Tipologia | Intervenção | Agente Financeiro | Valor Financiamento R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| Município de Varginha | Varginha-MG | 000175.1.62/2021-27 | Urbanização Parcial | Vila Vicentina - Jardim Sion | CAIXA | 1.171.400,00 |

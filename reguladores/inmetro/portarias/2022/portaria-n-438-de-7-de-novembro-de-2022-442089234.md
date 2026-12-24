@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Mestrado Profissional em Metrologia e Qualidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle da Silva Cavalcante</p></td>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Outubro/2022 a Dezembro/2022</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Isabelle da Silva Cavalcante | 2020 | Outubro/2022 a Dezembro/2022 |
 
 **Art. 2º** A vigência da bolsa terá duração de acordo com o prazo regulamentar do curso, bem como estará condicionada à disponibilidade orçamentária e financeira do Inmetro.
 

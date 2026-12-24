@@ -33,4 +33,7 @@ HELENA SAMPAIO
 
 (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202023842</p></td>      <td rowspan="1" colspan="1"><p>EDUCAÇÃO FÍSICA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>500 (quinhentas)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE ALFAUNIPAC DE ALMENARA</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO EDUCACIONAL ALFAUNIPAC LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>202112926</p></td>      <td rowspan="1" colspan="1"><p>FARMÁCIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>2000 (duas mil)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE SUPREMO REDENTOR</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE SUPREMO REDENTOR LTDA - EPP</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202023842 | EDUCAÇÃO FÍSICA (Licenciatura) | 500 (quinhentas) | FACULDADE ALFAUNIPAC DE ALMENARA | INSTITUTO EDUCACIONAL ALFAUNIPAC LTDA |
+| 2 | 202112926 | FARMÁCIA (Bacharelado) | 2000 (duas mil) | FACULDADE SUPREMO REDENTOR | FACULDADE SUPREMO REDENTOR LTDA - EPP |

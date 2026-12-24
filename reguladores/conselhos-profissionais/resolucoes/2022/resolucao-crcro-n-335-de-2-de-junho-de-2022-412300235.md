@@ -31,11 +31,30 @@ CONSIDERANDO a necessidade da incrementação no grupo de despesa "Uso de bens e
 
 **Art.1º.** Aprovar a abertura de crédito adicional suplementar e especial ao orçamento do CRCRO para o exercício financeiro de 2022, no valor de R$ 1.361.880,37 (um milhão, trezentos e sessenta e um mil, oitocentos e oitenta reais e trinta e sete centavos). O crédito adicional suplementar será no valor de R$ 928.380,37, para as seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Grupo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.1</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pessoal e Encargos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 28.533,45</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. 3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.533,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.3</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Uso de bens e serviços</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 755.440,28</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.065,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>R$ 743.375,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.4</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Financeiras</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 6.250,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.2.1</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Investimentos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 131.323,80</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01</p></td>      <td rowspan="1" colspan="1"><p>Obras, instalações e Reformas</p></td>      <td rowspan="1" colspan="1"><p>R$ 65.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.323,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>R$ 928.380,37</strong></p></td>     </tr>    </tbody>   </table>
+| **Conta** | **Grupo** | **Valor R$** |
+| --- | --- | --- |
+| **6.3.1.1** | **Pessoal e Encargos** | **R$ 28.533,45** |
+| 6. 3.1.1.01 | Pessoal e Encargos | R$ 28.533,45 |
+| **6.3.1.3** | **Uso de bens e serviços** | **R$ 755.440,28** |
+| 6.3.1.3.01 | Material de Consumo | R$ 12.065,00 |
+| 6.3.1.3.02 | Serviços | R$ 743.375,28 |
+| **6.3.1.4** | **Financeiras** | **R$ 6.250,00** |
+| 6.3.1.4.01 | Financeiras | R$ 6.250,00 |
+| **6.3.2.1** | **Investimentos** | **R$ 131.323,80** |
+| 6.3.2.1.01 | Obras, instalações e Reformas | R$ 65.000,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | R$ 66.323,80 |
+| **Total** |  | **R$ 928.380,37** |
 
 **Art.2º.** O crédito adicional especial será no valor de R$ 433.500,00, para as seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Grupo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.3</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Uso de bens e serviços</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 113.500,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>R$ 78.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.2.1</strong></p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>R$<strong>320.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>R$ 320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>R$ 433.500,00</strong></p></td>     </tr>    </tbody>   </table>
+| **Conta** | **Grupo** | **Valor R$** |
+| --- | --- | --- |
+| **6.3.1.3** | **Uso de bens e serviços** | **R$ 113.500,00** |
+| 6.3.1.3.01 | Material de Consumo | R$ 35.500,00 |
+| 6.3.1.3.02 | Serviços | R$ 78.000,00 |
+| **6.3.2.1** | Investimentos | R$**320.000,00** |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | R$ 320.000,00 |
+| **Total** |  | **R$ 433.500,00** |
 
 Parágrafo Único - Os valores dos créditos adicional suplementar e especial serão cobertos com recursos provenientes de superávit financeiro do exercício anterior.
 

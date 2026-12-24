@@ -43,7 +43,17 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 SP 72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Erick Menezes Xavier, hematologista e hemoterapeuta, CRM 142596 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Mariana Gomes Serpa, hematologista e hemoterapeuta, CRM 113956 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Ana Rita Brito Medeiros da Fonseca, hematologista e hemoterapeuta, CRM 153049 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Aliana Meneses Ferreira, hematologista e hemoterapeuta, CRM 158591 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Anita Cassoli Cortez, hematologista e hemoterapeuta, CRM 169489 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 SP 72
+
+I - responsável técnico: Erick Menezes Xavier, hematologista e hemoterapeuta, CRM 142596 - SP;
+
+II - membro: Mariana Gomes Serpa, hematologista e hemoterapeuta, CRM 113956 - SP;
+
+III - membro: Ana Rita Brito Medeiros da Fonseca, hematologista e hemoterapeuta, CRM 153049 - SP;
+
+IV - membro: Aliana Meneses Ferreira, hematologista e hemoterapeuta, CRM 158591 - SP;
+
+V - membro: Anita Cassoli Cortez, hematologista e hemoterapeuta, CRM 169489 - SP.
 
 **Art. 2º** A autorização concedida por meio desta Portaria - para equipe especializada - terá validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

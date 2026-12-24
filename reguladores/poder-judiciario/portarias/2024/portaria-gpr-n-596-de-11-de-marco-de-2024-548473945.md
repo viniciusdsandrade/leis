@@ -21,7 +21,12 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar/transformar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível FC/descrição FC/localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível FC/descrição FC/localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6034</p></td>      <td rowspan="1" colspan="1"><p>FC-05, de Supervisor do Núcleo de Gestão de Riscos e Integridade - NUGRI</p></td>      <td rowspan="1" colspan="1"><p>FC-05, de Supervisor do Núcleo de Gestão da Ética e da Integridade - NUGEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7895</p></td>      <td rowspan="1" colspan="1"><p>FC-02, da Secretaria de Planejamento, Governança e Gestão Estratégica - SEPG</p></td>      <td rowspan="1" colspan="1"><p>FC-02, do Núcleo de Gestão da Ética e da Integridade - NUGEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7722</p></td>      <td rowspan="1" colspan="1"><p>FC-05, da Secretaria de Planejamento, Governança e Gestão Estratégica - SEPG</p></td>      <td rowspan="1" colspan="1"><p>FC-05, de Supervisor do Núcleo de Gestão de Riscos - NUGRI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>6033</p></td>      <td rowspan="1" colspan="1"><p>FC-02, do Núcleo de Gestão de Riscos e Integridade - NUGRI</p></td>      <td rowspan="1" colspan="1"><p>FC-02, do Núcleo de Gestão de Riscos - NUGRI</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível FC/descrição FC/localização FC) | Destino (nível FC/descrição FC/localização FC) |
+| --- | --- | --- | --- |
+| 1 | 6034 | FC-05, de Supervisor do Núcleo de Gestão de Riscos e Integridade - NUGRI | FC-05, de Supervisor do Núcleo de Gestão da Ética e da Integridade - NUGEI |
+| 2 | 7895 | FC-02, da Secretaria de Planejamento, Governança e Gestão Estratégica - SEPG | FC-02, do Núcleo de Gestão da Ética e da Integridade - NUGEI |
+| 3 | 7722 | FC-05, da Secretaria de Planejamento, Governança e Gestão Estratégica - SEPG | FC-05, de Supervisor do Núcleo de Gestão de Riscos - NUGRI |
+| 4 | 6033 | FC-02, do Núcleo de Gestão de Riscos e Integridade - NUGRI | FC-02, do Núcleo de Gestão de Riscos - NUGRI |
 
 **Art. 2º** A destinação de funções comissionadas não implica aumento da lotação das unidades.
 

@@ -29,4 +29,7 @@ Diretor-Geral
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>OCUPANTE</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.06</p></td>      <td rowspan="1" colspan="1"><p>Vago</p></td>      <td rowspan="1" colspan="1"><p>PFE</p></td>      <td rowspan="1" colspan="1"><p>CGOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.01</p></td>      <td rowspan="1" colspan="1"><p>Marinete Almeida da Silva</p></td>      <td rowspan="1" colspan="1"><p>CGOF</p></td>      <td rowspan="1" colspan="1"><p>PFE</p></td>     </tr>    </tbody>   </table>
+| CARGO | CÓDIGO | OCUPANTE | DE | PARA |
+| --- | --- | --- | --- | --- |
+| Assistente Técnico | FCE 2.06 | Vago | PFE | CGOF |
+| Assistente Técnico | FCE 2.01 | Marinete Almeida da Silva | CGOF | PFE |

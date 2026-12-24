@@ -39,4 +39,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO DE CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>317010</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>UBERABA</p></td>      <td rowspan="1" colspan="1"><p>2164817</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO VIII</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 2.673/GM/MS, DE 16 DE NOVEMBRO DE 2011</p></td>      <td rowspan="1" colspan="1"><p>3.600.000,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | OPÇÃO DE CUSTEIO | GESTÃO | PORTARIA DE HABILITAÇÃO | VALOR DO REPASSE A SER SUSPENSO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 317010 | MG | UBERABA | 2164817 | OPÇÃO VIII | MUNICIPAL | PORTARIA Nº 2.673/GM/MS, DE 16 DE NOVEMBRO DE 2011 | 3.600.000,00 |

@@ -21,7 +21,9 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso da competência de Mini
 
 **Art. 1º** Fica alterado o Anexo da Portaria nº 1.670/GM/MS, de 2 de outubro de 2015, publicada no Diário Oficial da União nº 197, de 6 de outubro de 2015, seção I, página 51, passando a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>TIPO</p></td><td><p>Plano interno</p></td><td><p>CNES</p></td><td><p>CGC/CNPJ</p></td><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>Gestão</p></td><td><p>Nº de Leitos</p></td><td><p>Hospital (Razão Social)</p></td><td><p>Valor anual</p></td></tr><tr><td><p>MG</p></td><td><p>SHR</p></td><td><p>RSM-CRACK</p></td><td><p>2135132</p></td><td><p>11.291.295/0001-19</p><p></p></td><td><p>Diamantina</p></td><td><p>312160</p></td><td><p>Municipal</p></td><td><p>05</p></td><td><p>Santa Casa de Caridade</p></td><td><p>336.606,60</p></td></tr></table>
+| UF | TIPO | Plano interno | CNES | CGC/CNPJ | Município | Código IBGE | Gestão | Nº de Leitos | Hospital (Razão Social) | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | SHR | RSM-CRACK | 2135132 | 11.291.295/0001-19 | Diamantina | 312160 | Municipal | 05 | Santa Casa de Caridade | 336.606,60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

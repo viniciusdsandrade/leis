@@ -31,4 +31,6 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Copa do Mundo FIFA 2014 – Comitê Organizador Brasileiro Ltda</p> </td> <td> <p>10.014.746/0001-08</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 01 | Copa do Mundo FIFA 2014 – Comitê Organizador Brasileiro Ltda | 10.014.746/0001-08 |

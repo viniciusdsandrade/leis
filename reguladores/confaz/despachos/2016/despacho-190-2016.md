@@ -27,14 +27,24 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>NAUTILUS INFORMATICA LTDA</p> </td> <td> <p> </p> <p>00.368.887/0001-75</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0422016, nome:</p> <p> FCIA, versão: 4.15, código MD5:   7d19e2bcbd993aa10002e57311bf94dd</p> <p>NAUTILUS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NAUTILUS INFORMATICA LTDA | 00.368.887/0001-75 | Laudo de Análise Funcional PAF-ECF número: UNS0422016, nome:<br>FCIA, versão: 4.15, código MD5: 7d19e2bcbd993aa10002e57311bf94dd<br>NAUTILUS |
 
 2\. Fundação Visconde De Cairu -FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>J. W. DA SILVA - INFORMATICA LTDA - ME</p> </td> <td> <p> </p> <p>09.626.023/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0602016R1, nome:</p> <p>Gerency, versão: 3.0.4.0, código MD5:  </p> <p>0810AB7566B78B2FDB4ED5FEF5CE1E0B  </p> <p>Gerency</p> </td> </tr><tr><td> <p> </p> <p>S &amp; J AUTOMACAO COMERCIAL LTDA ME</p> </td> <td> <p> </p> <p>14.965.939/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0892016, nome:</p> <p>SISTEMA GERENCIAL FRENTE DE CAIXA, versão: 4.1, código MD5:  </p> <p>9CBE5210A7303F9D60C1B655DB010A2A </p> <p>SGE_PDV</p> </td> </tr><tr><td> <p> </p> <p>JOSEANE LOPES DA SILVA 04631151471</p> </td> <td> <p> </p> <p>23.069.932/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0902016, nome:</p> <p>SIPAF, versão:1.5, código MD5:  </p> <p>ab95b462a8ac336f1ee180b7cb6c8b58 </p> <p>Caixa</p> </td> </tr><tr><td> <p> </p> <p>PICOS INFORMATICA LTDA</p> </td> <td> <p> </p> <p>69.623.684/0001-84</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0922016, nome:</p> <p>SISGASOLPLUS, versão: 3.0, código MD5:  </p> <p>1DF19F791385488ACB9DB7625DEE70D0 </p> <p>SISGASOLPDV</p> </td> </tr><tr><td> <p> </p> <p>CS SISTEMAS EIRELI – ME</p> </td> <td> <p> </p> <p>19.648.269/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0822016R2, nome:</p> <p>PLENUS, versão: 10016, código MD5:  </p> <p>ADE8EAB47A5EFDE8702557BD791ABB8C </p> <p>PLENUSPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| J. W. DA SILVA - INFORMATICA LTDA - ME | 09.626.023/0001-80 | Laudo de Análise Funcional PAF-ECF número: FVC0602016R1, nome:<br>Gerency, versão: 3.0.4.0, código MD5:<br>0810AB7566B78B2FDB4ED5FEF5CE1E0B<br>Gerency |
+| S &amp; J AUTOMACAO COMERCIAL LTDA ME | 14.965.939/0001-03 | Laudo de Análise Funcional PAF-ECF número: FVC0892016, nome:<br>SISTEMA GERENCIAL FRENTE DE CAIXA, versão: 4.1, código MD5:<br>9CBE5210A7303F9D60C1B655DB010A2A<br>SGE\_PDV |
+| JOSEANE LOPES DA SILVA 04631151471 | 23.069.932/0001-96 | Laudo de Análise Funcional PAF-ECF número: FVC0902016, nome:<br>SIPAF, versão:1.5, código MD5:<br>ab95b462a8ac336f1ee180b7cb6c8b58<br>Caixa |
+| PICOS INFORMATICA LTDA | 69.623.684/0001-84 | Laudo de Análise Funcional PAF-ECF número: FVC0922016, nome:<br>SISGASOLPLUS, versão: 3.0, código MD5:<br>1DF19F791385488ACB9DB7625DEE70D0<br>SISGASOLPDV |
+| CS SISTEMAS EIRELI – ME | 19.648.269/0001-07 | Laudo de Análise Funcional PAF-ECF número: FVC0822016R2, nome:<br>PLENUS, versão: 10016, código MD5:<br>ADE8EAB47A5EFDE8702557BD791ABB8C<br>PLENUSPDV |
 
 3\. Fundação Universidade Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>NEDEL SISTEMAS LTDA EPP</p> </td> <td> <p> </p> <p>00.351.329/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2382016, nome: DIGIPDV, versão:2.8, código MD5: 1461464898404A581 DFF98D88F588213</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NEDEL SISTEMAS LTDA EPP | 00.351.329/0001-05 | Laudo de Análise Funcional PAF-ECF número: UNO2382016, nome: DIGIPDV, versão:2.8, código MD5: 1461464898404A581 DFF98D88F588213 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

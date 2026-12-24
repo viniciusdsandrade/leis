@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45790/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45790/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45790"
-sha256_texto: "899e3edb5ab394b6d7777494d0e7a2fc69ce5f9ec561ff45a401b58e38a41deb"
+sha256_texto: "43f0040b7670667f4b324c1205ed9cd1af519befef2391c884416aeddc1ba663"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 239, de 9 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atribuições qu
 
 **Art. 1º** Autorizar o fornecimento de 672 selos de controle tipo Uísque, cor amarela, para selagem pelo fabricante no exterior, à empresa CASA FLORA LTDA, CNPJ nº 62.808.506/0004-21, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/065, na categoria de Importador, conforme discriminado abaixo:
 
-<table>   <tr>    <td>    <p>Produto (em garrafas de    vidro) Características físicas </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QTDE. </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,750 ml Vol.    40% (Bourbon 1783 Whisky) Caixa c/12 </p>    </td>    <td>    <p>EVAN WILLIANS </p>    </td>    <td>    <p>672 </p>    </td>   </tr>  </table>
+| Produto (em garrafas de vidro) Características físicas | MARCA COMERCIAL | QTDE. |
+| --- | --- | --- |
+| Garrafas de 0,750 ml Vol. 40% (Bourbon 1783 Whisky) Caixa c/12 | EVAN WILLIANS | 672 |
 
 **Art. 2º** O presente Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União
 

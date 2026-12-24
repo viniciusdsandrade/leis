@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60224/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60224/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60224"
-sha256_texto: "b42812c28bae93e7f6c19ce7c7fd9cd67e376d6e78ea7dfcf1ded49dca880e1e"
+sha256_texto: "43af497a5c11ad45d945299d78c4f957e163a6f4044901088dad416c63809566"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 3, de 12 de janeiro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos ex tunc, a partir da data de inscrição mencionada, tendo em vista a constatação de fraude na inscrição ou mesmo hipótese de inexistência da pessoa física, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>DATA  			DE INSCRIÇÃO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAMEL  			GEORGES SARKIS</p>  		</td>  		<td>  			<p>061.308.439-09</p>  		</td>  		<td>  			<p>17/05/2004</p>  		</td>  		<td>  			<p>11089.720002/2015-05</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| JAMEL GEORGES SARKIS | 061.308.439-09 | 17/05/2004 | 11089.720002/2015-05 |
 
 ARTHUR CEZAR ROCHA CAZELLA

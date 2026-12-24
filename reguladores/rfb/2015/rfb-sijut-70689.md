@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70689/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70689/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70689"
-sha256_texto: "fd7171217afff375fdbcc20d80fcaee573e77bb5d778bdfb733f0b9db8656ccb"
+sha256_texto: "308728705aa100bc4db8bbe4657d1b061af56cd1c8c6630bd576aa8bc7a26593"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 545, de 18 de dezembro de 2015
@@ -27,7 +27,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16905.720355/2014-79</p>  		</td>  		<td>  			<p>05.210.124/0001-15</p>  		</td>  		<td>  			<p>MAX  			VIDEO COMERCIO DE ELETRO-ELETRONICOS LTDA - ME</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 16905.720355/2014-79 | 05.210.124/0001-15 | MAX VIDEO COMERCIO DE ELETRO-ELETRONICOS LTDA - ME |
 
 **Art. 2º** - Este Ato Declaratório Executivo entrará em vigor na data de sua publicação.
 

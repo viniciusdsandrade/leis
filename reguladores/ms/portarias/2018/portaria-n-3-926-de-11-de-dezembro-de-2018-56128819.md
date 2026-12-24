@@ -37,7 +37,10 @@ Considerando o Parecer Técnico nº 918/2018-CGUE/DAHU/SAS/MS, constante do NUP 
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Adulto, Tipo II, do Hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 15.069</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2098938</p></td><td><p>Hospital Ibiapaba CEBAMS - Barbacena/MG</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>15</p></td></tr></table>
+| Proposta SAIPS: 15.069 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2098938 | Hospital Ibiapaba CEBAMS - Barbacena/MG |  |
+| Leito: 26.01 Adulto |  | 15 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

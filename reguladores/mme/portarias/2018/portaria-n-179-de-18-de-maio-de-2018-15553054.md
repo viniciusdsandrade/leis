@@ -119,14 +119,47 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Carlos Ewandro Naegele Moreira.</p></td><td><p>CPF: 391.142.017-04.</p></td></tr><tr><td><p>Representante legal: Aurelio Ricardo Bustilho de Oliveira.</p></td><td><p>CPF: 002.533.027-65.</p></td></tr><tr><td><p>Responsável técnico: Tiago Amaro Heerdt.</p></td><td><p>CPF: 001.362.080-02.</p></td></tr><tr><td><p>Contador: Elço Góes de Assis.</p></td><td><p>CPF: 028.058.327-36.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>137.610.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>23.925.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>3.465.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>165.000.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>127.014.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>23.829.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>3.465.000,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>154.308.000,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de março de 2022 a 1º de novembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Carlos Ewandro Naegele Moreira. | CPF: 391.142.017-04. |
+| Representante legal: Aurelio Ricardo Bustilho de Oliveira. | CPF: 002.533.027-65. |
+| Responsável técnico: Tiago Amaro Heerdt. | CPF: 001.362.080-02. |
+| Contador: Elço Góes de Assis. | CPF: 028.058.327-36. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 137.610.000,00. |
+| Serviços | 23.925.000,00. |
+| Outros | 3.465.000,00. |
+| Total (1) | 165.000.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 127.014.000,00. |
+| Serviços | 23.829.000,00. |
+| Outros | 3.465.000,00. |
+| Total (2) | 154.308.000,00. |
+| Período de execução do projeto: De 1º de março de 2022 a 1º de novembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Enel Green Power Brasil Participações Ltda.</p><p>Ventos de Santa Ângela Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>08.084.537/0001-99</p><p>15.673.986/0001-38.</p></td><td><p>Participação</p><p>99,9 %</p><p>0,1 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Enel Green Power Brasil Participações Ltda.<br>Ventos de Santa Ângela Energias Renováveis S.A. | CNPJ<br>08.084.537/0001-99<br>15.673.986/0001-38. | Participação<br>99,9 %<br>0,1 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Ângela 09</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>228973</p></td><td><p>9058166</p></td></tr><tr><td><p>2</p></td><td><p>228888</p></td><td><p>9057997</p></td></tr><tr><td><p>3</p></td><td><p>228757</p></td><td><p>9057848</p></td></tr><tr><td><p>4</p></td><td><p>228832</p></td><td><p>9057121</p></td></tr><tr><td><p>5</p></td><td><p>228783</p></td><td><p>9056937</p></td></tr><tr><td><p>6</p></td><td><p>228691</p></td><td><p>9056714</p></td></tr><tr><td><p>7</p></td><td><p>228603</p></td><td><p>9056548</p></td></tr><tr><td><p>8</p></td><td><p>228502</p></td><td><p>9056384</p></td></tr><tr><td><p>9</p></td><td><p>228394</p></td><td><p>9056226</p></td></tr><tr><td><p>10</p></td><td><p>228295</p></td><td><p>9056059</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Ângela 09 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 228973 | 9058166 |
+| 2 | 228888 | 9057997 |
+| 3 | 228757 | 9057848 |
+| 4 | 228832 | 9057121 |
+| 5 | 228783 | 9056937 |
+| 6 | 228691 | 9056714 |
+| 7 | 228603 | 9056548 |
+| 8 | 228502 | 9056384 |
+| 9 | 228394 | 9056226 |
+| 10 | 228295 | 9056059 |
 
 Fuso/Datum: 24S/SIRGAS2000.

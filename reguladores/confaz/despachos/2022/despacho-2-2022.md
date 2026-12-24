@@ -27,6 +27,15 @@ CONSIDERANDO a solicitação da Secretaria de Economia do Distrito Federal, rece
 
 CONSIDERANDO a publicação da Lei distrital nº 6.962, de 13 de outubro de 2021, no Diário Oficial do Distrito Federal de 14.10.2021, torna público as alterações das seguintes alíquotas do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - sobre combustíveis a partir de 1º de janeiro de 2022:
 
-<table><tbody><tr><td> <p>PRODUTO</p> </td> <td> <p>ALÍQUOTA VIGENTE ATÉ 31/12/2021</p> </td> <td> <p>ALÍQUOTA VIGENTE A PARTIR DE 01/01/2022</p> </td> </tr><tr><td> <p>Gasolina (GSL, GSP, GSV)</p> </td> <td> <p>28%</p> </td> <td> <p>27%</p> </td> </tr><tr><td> <p>Etanol (AEA, AEHC)</p> </td> <td> <p> 28%</p> </td> <td> <p>27%</p> </td> </tr><tr><td> <p>Biodiesel (B100)</p> </td> <td> <p>28%</p> </td> <td> <p> 27%</p> </td> </tr><tr><td> <p>Diesel (DSL, S10, DSM)</p> </td> <td> <p>15%</p> </td> <td> <p>14%</p> </td> </tr><tr><td> <p>Óleo combustível (OCB)</p> </td> <td> <p>28%</p> </td> <td> <p>27%</p> </td> </tr><tr><td> <p>Querosene (QRS, QAV) *</p> </td> <td> <p>28%</p> </td> <td> <p>27%</p> </td> </tr><tr><td colspan="3"> <p>* Nas operações internas com querosene de aviação (QAV) destinado ao abastecimento de aeronaves comerciais utilizadas para transporte de passageiros e cargas, a alíquota do ICMS é de 12%, nos termos do artigo 18, II, "d", '2' da Lei 1.254/1996.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>PRODUTO</td><td>ALÍQUOTA VIGENTE ATÉ 31/12/2021</td><td>ALÍQUOTA VIGENTE A PARTIR DE 01/01/2022</td></tr>
+<tr><td>Gasolina (GSL, GSP, GSV)</td><td>28%</td><td>27%</td></tr>
+<tr><td>Etanol (AEA, AEHC)</td><td>28%</td><td>27%</td></tr>
+<tr><td>Biodiesel (B100)</td><td>28%</td><td>27%</td></tr>
+<tr><td>Diesel (DSL, S10, DSM)</td><td>15%</td><td>14%</td></tr>
+<tr><td>Óleo combustível (OCB)</td><td>28%</td><td>27%</td></tr>
+<tr><td>Querosene (QRS, QAV) *</td><td>28%</td><td>27%</td></tr>
+<tr><td colspan="3">* Nas operações internas com querosene de aviação (QAV) destinado ao abastecimento de aeronaves comerciais utilizadas para transporte de passageiros e cargas, a alíquota do ICMS é de 12%, nos termos do artigo 18, II, "d", '2' da Lei 1.254/1996.</td></tr>
+</table>
 
 RENATA LARISSA SILVESTRE

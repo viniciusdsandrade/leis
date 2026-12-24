@@ -39,4 +39,6 @@ INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO CO
 
 INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>UNIDADE</p></td><td><p>GESTÃO</p></td><td><p>TOTAL DE ADOLESCENTES</p></td><td><p>VALOR MENSAL POR UNIDADE (R$)</p></td><td><p>VALOR TOTAL A SER REPASSADO MENSALMENTE (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>Fernandópolis</p></td><td><p>Casa de Semiliberdade Fernandópolis</p></td><td><p>Municipal</p></td><td><p>26</p></td><td><p>3.208,50</p></td><td><p>3.208,50</p></td></tr></table>
+| UF | MUNICÍPIO | UNIDADE | GESTÃO | TOTAL DE ADOLESCENTES | VALOR MENSAL POR UNIDADE (R$) | VALOR TOTAL A SER REPASSADO MENSALMENTE (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Fernandópolis | Casa de Semiliberdade Fernandópolis | Municipal | 26 | 3.208,50 | 3.208,50 |

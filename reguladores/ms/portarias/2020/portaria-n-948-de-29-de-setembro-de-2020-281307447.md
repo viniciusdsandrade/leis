@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Real Hospital Português de Beneficiência em Pernambuco</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 10.892.164/0001-24</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 0001120</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Governador Agamenon Magalhães, nº 4.760, Bairro: Paissandu, Recife/PE - CEP: 52.010-902.</p></td></tr></table>
+I - denominação: Real Hospital Português de Beneficiência em Pernambuco
+
+II - CNPJ: 10.892.164/0001-24
+
+III - CNES: 0001120
+
+IV - endereço: Avenida Governador Agamenon Magalhães, nº 4.760, Bairro: Paissandu, Recife/PE - CEP: 52.010-902.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital das Clinicas Samuel Libanio Pouso Alegre/ Fundação Ensino Superior do Vale do Sapucai</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 23.951.916/0004-75</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2127989</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Comendador José Garcia, nº 777, Bairro: Centro, Pouso Alegre/MG, CEP: 37.553-079.</p></td></tr></table>
+I - denominação: Hospital das Clinicas Samuel Libanio Pouso Alegre/ Fundação Ensino Superior do Vale do Sapucai
+
+II - CNPJ: 23.951.916/0004-75
+
+III - CNES: 2127989
+
+IV - endereço: Rua Comendador José Garcia, nº 777, Bairro: Centro, Pouso Alegre/MG, CEP: 37.553-079.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

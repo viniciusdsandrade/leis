@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48213/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48213/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48213"
-sha256_texto: "a530f959d0396ca3948f3202723bbd98490650a5ffdab4d9cb8d9237f383bb89"
+sha256_texto: "87fa722e16c948b80ef49867d3c954015791f8722a04af9a253d121f0552953b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 22, de 24 de novembro de 2013
@@ -25,7 +25,11 @@ O Inspetor Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortalez
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>SIMONE KOPITAR </p>    </td>    <td>    <p>118.666.878-40 </p>    </td>    <td>    <p>11131.721511/2013-12 </p>    </td>   </tr>   <tr>    <td>    <p>CRISTIANE FABRÍCIO DOS SANTOS    ALVES MARQUES</p>    </td>    <td>    <p>626.945.453-00 </p>    </td>    <td>    <p>11131.721513/2013-10 </p>    </td>   </tr>   <tr>    <td>    <p>GREYZIELLA BEVILÁQUA    NO-CRATO MARANHÃO </p>    </td>    <td>    <p>717.988.203-82 </p>    </td>    <td>    <p>11131.721512/2013-67 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| SIMONE KOPITAR | 118.666.878-40 | 11131.721511/2013-12 |
+| CRISTIANE FABRÍCIO DOS SANTOS ALVES MARQUES | 626.945.453-00 | 11131.721513/2013-10 |
+| GREYZIELLA BEVILÁQUA NO-CRATO MARANHÃO | 717.988.203-82 | 11131.721512/2013-67 |
 
 **Art. 4º** As Ajudantes de Despachante Aduaneiro retromencionadas deverão, também, incluírem seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para suas efetivações junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

@@ -25,7 +25,13 @@ O DIRETOR-GERAL DO DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS, no uso das at
 
 **Art. 2º** Os valores a serem cobrados pelo uso das infraestruturas de uso comum e de apoio à produção será de 10% do valo dos Planos Operativos Anuais - POAS apresentados e aprovados por este Departamento e corresponderá aos seguintes valores por projeto.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Valor do POA (R$)</p></td>      <td rowspan="1" colspan="1"><p>10% do POA (R$)</p></td>      <td rowspan="1" colspan="1"><p>Área Irrigável Atual (Hectares)</p></td>      <td rowspan="1" colspan="1"><p>Tarifa K1 (R$/hectare/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1) Araras Norte</p></td>      <td rowspan="1" colspan="1"><p>1.727.887,84</p></td>      <td rowspan="1" colspan="1"><p>172.788,78</p></td>      <td rowspan="1" colspan="1"><p>1.060,00</p></td>      <td rowspan="1" colspan="1"><p>163,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) Baixo Acaraú</p></td>      <td rowspan="1" colspan="1"><p>4.568.933,06</p></td>      <td rowspan="1" colspan="1"><p>456.893,30</p></td>      <td rowspan="1" colspan="1"><p>6.534,07</p></td>      <td rowspan="1" colspan="1"><p>69,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(3) Jaguaribe Apodi</p></td>      <td rowspan="1" colspan="1"><p>2.252.967,13</p></td>      <td rowspan="1" colspan="1"><p>255.296,71</p></td>      <td rowspan="1" colspan="1"><p>3.616,00</p></td>      <td rowspan="1" colspan="1"><p>62,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(4) Morada Nova</p></td>      <td rowspan="1" colspan="1"><p>2.8777.045,80</p></td>      <td rowspan="1" colspan="1"><p>287.704,58</p></td>      <td rowspan="1" colspan="1"><p>4.474,19</p></td>      <td rowspan="1" colspan="1"><p>64,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(5) Tabuleiros de Russas</p></td>      <td rowspan="1" colspan="1"><p>4.031.688,27</p></td>      <td rowspan="1" colspan="1"><p>403.168,83</p></td>      <td rowspan="1" colspan="1"><p>9.699,00</p></td>      <td rowspan="1" colspan="1"><p>41,57</p></td>     </tr>    </tbody>   </table>
+| Projeto | Valor do POA (R$) | 10% do POA (R$) | Área Irrigável Atual (Hectares) | Tarifa K1 (R$/hectare/ano |
+| --- | --- | --- | --- | --- |
+| (1) Araras Norte | 1.727.887,84 | 172.788,78 | 1.060,00 | 163,01 |
+| (2) Baixo Acaraú | 4.568.933,06 | 456.893,30 | 6.534,07 | 69,92 |
+| (3) Jaguaribe Apodi | 2.252.967,13 | 255.296,71 | 3.616,00 | 62,30 |
+| (4) Morada Nova | 2.8777.045,80 | 287.704,58 | 4.474,19 | 64,30 |
+| (5) Tabuleiros de Russas | 4.031.688,27 | 403.168,83 | 9.699,00 | 41,57 |
 
 **Art. 3º** O pagamento de K1 fica suspenso, pelo não enquadramento nos requisitos da Portaria nº 2005/2020, para os Projetos Públicos de Irrigação-PPis abaixo relacionados:
 

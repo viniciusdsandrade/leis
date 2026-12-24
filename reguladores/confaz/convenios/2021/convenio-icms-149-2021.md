@@ -77,4 +77,9 @@ Acrescido o §3º à cláusula primeira pelo Conv. ICMS 43/26, efeitos a partir 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>Saldo Devedor médio de ICMS próprio nos 12 meses anteriores à apropriação (R$)</p> </td> <td> <p>Percentual</p> </td> <td> <p>Valor a acrescer (R$)</p> </td> </tr><tr><td> <p>-</p> </td> <td> <p>Até 70.000,00</p> </td> <td> <p>30%</p> </td> <td> <p>0</p> </td> </tr><tr><td> <p>Acima de 70.000,00</p> </td> <td> <p>Até 200.000,00</p> </td> <td> <p>20%</p> </td> <td> <p>7.000,00</p> </td> </tr><tr><td colspan="2"> <p>Acima de 200.000,00</p> </td> <td> <p>10%</p> </td> <td> <p>27.000,00</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Saldo Devedor médio de ICMS próprio nos 12 meses anteriores à apropriação (R$)</td><td>Percentual</td><td>Valor a acrescer (R$)</td></tr>
+<tr><td>-</td><td>Até 70.000,00</td><td>30%</td><td>0</td></tr>
+<tr><td>Acima de 70.000,00</td><td>Até 200.000,00</td><td>20%</td><td>7.000,00</td></tr>
+<tr><td colspan="2">Acima de 200.000,00</td><td>10%</td><td>27.000,00</td></tr>
+</table>

@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 20ª REGIÃO - CREF20
 
 **Art. 1º** - Reformular o orçamento do CREF20/SE do ano de 2024, no que diz respeito ao Fundo de Desenvolvimento, na seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CENTRO DE CUSTO 7 - FUNDO DE DESENVOLVIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor inicial do orçamento de 2024</p></td>      <td rowspan="1" colspan="1"><p>Ajuste realizado pelo CONFEF</p></td>      <td rowspan="1" colspan="1"><p>Orçamento atualizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 157.036,37</p></td>      <td rowspan="1" colspan="1"><p>R$ 306.038,57</p></td>      <td rowspan="1" colspan="1"><p>R$ 463.074,94</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CENTRO DE CUSTO 7 - FUNDO DE DESENVOLVIMENTO</td></tr>
+<tr><td>Valor inicial do orçamento de 2024</td><td>Ajuste realizado pelo CONFEF</td><td>Orçamento atualizado</td></tr>
+<tr><td>R$ 157.036,37</td><td>R$ 306.038,57</td><td>R$ 463.074,94</td></tr>
+</table>
 
 **Art. 2º** - Esta Resolução entra em vigor nesta data.
 

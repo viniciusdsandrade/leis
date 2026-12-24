@@ -31,6 +31,46 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ESTADO</p> <p>Decreto Estadual</p> <p>Final da vigência</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr><tr><td rowspan="38"> <p>Piauí</p> <p>- Decreto nº 14.841, de 04 de junho de 2012.</p> <p>- Vigente até 01 de setembro de 2012; e prorrogável até 30 de novembro 2012.</p> <p>  </p><p></p> </td> <td> <p>1. Acauã</p> </td> </tr><tr><td> <p>2. Alto Longá</p> </td> </tr><tr><td> <p>3. Anísio de Abreu</p> </td> </tr><tr><td> <p>4. Aroazes</p> </td> </tr><tr><td> <p>5. Aroeira do Itaim</p> </td> </tr><tr><td> <p>6. Assunção do Piauí</p> </td> </tr><tr><td> <p>7. Avelino Lopes</p> </td> </tr><tr><td> <p>8. Buriti dos Lopes</p> </td> </tr><tr><td> <p>9. Cabeceiras do Piauí</p> </td> </tr><tr><td> <p>10. Cajueiro da Praia</p> </td> </tr><tr><td> <p>11. Campo Grande do Piauí</p> </td> </tr><tr><td> <p>12. Canavieira</p> </td> </tr><tr><td> <p>13. Canto do Buriti</p> </td> </tr><tr><td> <p>14. Castelo do Piauí</p> </td> </tr><tr><td> <p>15. Cocal</p> </td> </tr><tr><td> <p>16. Cocal dos Alves</p> </td> </tr><tr><td> <p>17. Demerval Lobão</p> </td> </tr><tr><td> <p>18. Elesbão Veloso</p> </td> </tr><tr><td> <p>19. Elizeu Martins</p> </td> </tr><tr><td> <p>20. Fartura do Piauí</p> </td> </tr><tr><td> <p>21. Francisco Ayres</p> </td> </tr><tr><td> <p>22. Guaribas</p> </td> </tr><tr><td> <p>23. Itainópolis</p> </td> </tr><tr><td> <p>24. Jacobina do Piauí</p> </td> </tr><tr><td> <p>25. João Costa</p> </td> </tr><tr><td> <p>26. Marcolândia</p> </td> </tr><tr><td> <p>27. Massapê do Piauí</p> </td> </tr><tr><td> <p>28. Monsenhor Hipólito</p> </td> </tr><tr><td> <p>29. Nazaré do Piauí</p> </td> </tr><tr><td> <p>30. Pedro II</p> </td> </tr><tr><td> <p>31. Pedro Laurentino</p> </td> </tr><tr><td> <p>32. Riacho Frio</p> </td> </tr><tr><td> <p>33. Santa Luz</p> </td> </tr><tr><td> <p>34. São João da Fronteira</p> </td> </tr><tr><td> <p>35. São Miguel do Tapuio</p> </td> </tr><tr><td> <p>36. Sussuapara</p> </td> </tr><tr><td> <p>37. Tanque     do Piauí</p> </td> </tr><tr><td> <p>38. Vera Mendes</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ESTADO<br>Decreto Estadual<br>Final da vigência</td><td>MUNICÍPIO</td></tr>
+<tr><td rowspan="38">Piauí<br>- Decreto nº 14.841, de 04 de junho de 2012.<br>- Vigente até 01 de setembro de 2012; e prorrogável até 30 de novembro 2012.</td><td>1. Acauã</td></tr>
+<tr><td>2. Alto Longá</td></tr>
+<tr><td>3. Anísio de Abreu</td></tr>
+<tr><td>4. Aroazes</td></tr>
+<tr><td>5. Aroeira do Itaim</td></tr>
+<tr><td>6. Assunção do Piauí</td></tr>
+<tr><td>7. Avelino Lopes</td></tr>
+<tr><td>8. Buriti dos Lopes</td></tr>
+<tr><td>9. Cabeceiras do Piauí</td></tr>
+<tr><td>10. Cajueiro da Praia</td></tr>
+<tr><td>11. Campo Grande do Piauí</td></tr>
+<tr><td>12. Canavieira</td></tr>
+<tr><td>13. Canto do Buriti</td></tr>
+<tr><td>14. Castelo do Piauí</td></tr>
+<tr><td>15. Cocal</td></tr>
+<tr><td>16. Cocal dos Alves</td></tr>
+<tr><td>17. Demerval Lobão</td></tr>
+<tr><td>18. Elesbão Veloso</td></tr>
+<tr><td>19. Elizeu Martins</td></tr>
+<tr><td>20. Fartura do Piauí</td></tr>
+<tr><td>21. Francisco Ayres</td></tr>
+<tr><td>22. Guaribas</td></tr>
+<tr><td>23. Itainópolis</td></tr>
+<tr><td>24. Jacobina do Piauí</td></tr>
+<tr><td>25. João Costa</td></tr>
+<tr><td>26. Marcolândia</td></tr>
+<tr><td>27. Massapê do Piauí</td></tr>
+<tr><td>28. Monsenhor Hipólito</td></tr>
+<tr><td>29. Nazaré do Piauí</td></tr>
+<tr><td>30. Pedro II</td></tr>
+<tr><td>31. Pedro Laurentino</td></tr>
+<tr><td>32. Riacho Frio</td></tr>
+<tr><td>33. Santa Luz</td></tr>
+<tr><td>34. São João da Fronteira</td></tr>
+<tr><td>35. São Miguel do Tapuio</td></tr>
+<tr><td>36. Sussuapara</td></tr>
+<tr><td>37. Tanque do Piauí</td></tr>
+<tr><td>38. Vera Mendes</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua ratificação nacional, produzindo efeitos a partir da data de sua publicação.

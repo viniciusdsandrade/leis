@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3718/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3718/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3718"
-sha256_texto: "9d9b954d85d008071b0af0a2f7b77ee7d57a613df786d84c185cbce3c431d1aa"
+sha256_texto: "1ac289a5046c21b017f8197068912df216dffa0b79a35503b56df353cdf74819"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 13, de 28 de fevereiro de 2005
@@ -29,7 +29,10 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III - R NEXT KS FT 27/12/2004 III - R NEXT LI KS SP 27/12/2004
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>       </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>    <td>    <p>VERSÃO</p>      </td>    <td>     <p>VIGÊNCIA</p>      </td>    </tr>   <tr>    <td>    <p>III    - R</p>      </td>    <td>     <p>NEXT</p>      </td>    <td>    <p>KS FT</p>      </td>    <td>    <p>27/12/2004</p>       </td>    </tr>   <tr>    <td>    <p>III - R</p>      </td>    <td>    <p>NEXT</p>       </td>    <td>    <p>LI KS SP</p>      </td>    <td>    <p>27/12/2004</p>            </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III - R | NEXT | KS FT | 27/12/2004 |
+| III - R | NEXT | LI KS SP | 27/12/2004 |
 
 **Art. 2º** Os enquadramentos a que se refere o artigo anterior foram comunicados à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

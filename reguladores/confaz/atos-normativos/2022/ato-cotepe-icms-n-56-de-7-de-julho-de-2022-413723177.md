@@ -31,7 +31,11 @@ I - o item 24 do campo referente ao Estado do Amazonas:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>AMAZONAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.</p></td>      <td rowspan="1" colspan="1"><p>NOVELO COMÉRCIO DE PEÇAS AUTOMOTORES EIRELI</p><p>CNPJ: 37.738.056/0001-58</p><p>IE: 05.423.450-6</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>AMAZONAS</strong></td></tr>
+<tr><td>24.</td><td>NOVELO COMÉRCIO DE PEÇAS AUTOMOTORES EIRELI<br>CNPJ: 37.738.056/0001-58<br>IE: 05.423.450-6</td></tr>
+</table>
 
 ";
 
@@ -39,7 +43,11 @@ II - o item 34 do campo referente ao Estado de Goiás:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>GOIÁS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34.</p></td>      <td rowspan="1" colspan="1"><p>JC AIRPARTS TRADING LTDA</p><p>CNPJ: 28.649.147/0001-26</p><p>IE: 10705619-4</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>GOIÁS</strong></td></tr>
+<tr><td>34.</td><td>JC AIRPARTS TRADING LTDA<br>CNPJ: 28.649.147/0001-26<br>IE: 10705619-4</td></tr>
+</table>
 
 ";
 
@@ -47,7 +55,11 @@ III - o item 21 do campo referente ao Estado do Mato Grosso:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>MATO GROSSO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21.</p></td>      <td rowspan="1" colspan="1"><p>TIMBRO TRADING S.A.</p><p>CNPJ: 12.116.971/0009-38</p><p>IE: 13.683.527-9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>MATO GROSSO</strong></td></tr>
+<tr><td>21.</td><td>TIMBRO TRADING S.A.<br>CNPJ: 12.116.971/0009-38<br>IE: 13.683.527-9</td></tr>
+</table>
 
 ";
 
@@ -55,7 +67,11 @@ IV - o item 52 do campo referente ao Estado de Minas Gerais:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52.</p></td>      <td rowspan="1" colspan="1"><p>TIMBRO TRADING S.A.</p><p>CNPJ: 12.116.971/0007-76</p><p>IE: 002271322.00-84</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>52.</td><td>TIMBRO TRADING S.A.<br>CNPJ: 12.116.971/0007-76<br>IE: 002271322.00-84</td></tr>
+</table>
 
 ";
 
@@ -63,7 +79,11 @@ V - o item 105 do campo referente ao Estado do Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>RIO DE JANEIRO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105.</p></td>      <td rowspan="1" colspan="1"><p>VEE ONE MANUTENÇÃO E SERVIÇOS TECNICOS LTDA</p><p>CNPJ: 06.990.107/0001-00</p><p>IE: 78.046.937</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>105.</td><td>VEE ONE MANUTENÇÃO E SERVIÇOS TECNICOS LTDA<br>CNPJ: 06.990.107/0001-00<br>IE: 78.046.937</td></tr>
+</table>
 
 ";
 
@@ -71,7 +91,11 @@ VI - o item 1 do campo referente ao Estado do Rio Grande do Sul:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R<strong>IO GRANDE DO SUL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>A C FRISON HELICOPTEROS</p><p>CNPJ: 03.413.430/0001-23</p><p>IE: 267/0037440</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R<strong>IO GRANDE DO SUL</strong></td></tr>
+<tr><td>1.</td><td>A C FRISON HELICOPTEROS<br>CNPJ: 03.413.430/0001-23<br>IE: 267/0037440</td></tr>
+</table>
 
 ";
 
@@ -79,7 +103,11 @@ VII - o item 7 do campo referente ao Estado de Rondônia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>RONDÔNIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>RIMA - RIO MADEIRA AVIACAO LTDA</p><p>CNPJ: 04.778.630/0001-42</p><p>IE: 1.065.599</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>RONDÔNIA</strong></td></tr>
+<tr><td>7.</td><td>RIMA - RIO MADEIRA AVIACAO LTDA<br>CNPJ: 04.778.630/0001-42<br>IE: 1.065.599</td></tr>
+</table>
 
 ";
 
@@ -87,7 +115,11 @@ VIII - o item 36 do campo referente ao Estado de Santa Catarina:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36.</p></td>      <td rowspan="1" colspan="1"><p>TIMBRO TRADING S.A.</p><p>CNPJ: 12.116.971/0005-04</p><p>IE: 256613320</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>36.</td><td>TIMBRO TRADING S.A.<br>CNPJ: 12.116.971/0005-04<br>IE: 256613320</td></tr>
+</table>
 
 ";
 
@@ -95,7 +127,15 @@ IX - os itens 44, 197, 515, 516 e 526 do campo referente ao Estado de São Paulo
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44.</p></td>      <td rowspan="1" colspan="1"><p>AISYS INDUSTRIAL LTDA</p><p>CNPJ: 02.789.201/0001-45</p><p>IE: 645.271.737.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>197.</p></td>      <td rowspan="1" colspan="1"><p>GOHOBBY DISTRIBUIDORA DE VANT LTDA</p><p>CNPJ: 13.373.898/0001-95</p><p>IE: 147.890.271.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>515.</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DO BRASIL LTDA</p><p>CNPJ: 03.216.069/0003-07</p><p>IE: 373.330.280.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>516.</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DO BRASIL LTDA</p><p>CNPJ: 03.216.069/0001-45</p><p>IE: 373.330.290.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>526.</p></td>      <td rowspan="1" colspan="1"><p>COP - COMUNICACAO E SERVICOS LTDA</p><p>CNPJ: 03.753.049/0001-03</p><p>IE: 148.309.590.118</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>44.</td><td>AISYS INDUSTRIAL LTDA<br>CNPJ: 02.789.201/0001-45<br>IE: 645.271.737.115</td></tr>
+<tr><td>197.</td><td>GOHOBBY DISTRIBUIDORA DE VANT LTDA<br>CNPJ: 13.373.898/0001-95<br>IE: 147.890.271.116</td></tr>
+<tr><td>515.</td><td>LEONARDO DO BRASIL LTDA<br>CNPJ: 03.216.069/0003-07<br>IE: 373.330.280.117</td></tr>
+<tr><td>516.</td><td>LEONARDO DO BRASIL LTDA<br>CNPJ: 03.216.069/0001-45<br>IE: 373.330.290.111</td></tr>
+<tr><td>526.</td><td>COP - COMUNICACAO E SERVICOS LTDA<br>CNPJ: 03.753.049/0001-03<br>IE: 148.309.590.118</td></tr>
+</table>
 
 ".
 
@@ -109,28 +149,98 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ALAGOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>T.GLOBO IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 15.135.338/0010-19</p><p>IE: 24745071-5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ALAGOAS</td></tr>
+<tr><td>7.</td><td>T.GLOBO IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 15.135.338/0010-19<br>IE: 24745071-5</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>AMAZONAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25.</p></td>      <td rowspan="1" colspan="1"><p>OMNI TÁXI AÉREO S/A</p><p>CNPJ: 03.670.763/0011-00</p><p>IE: 05.413.815-9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>AMAZONAS</strong></td></tr>
+<tr><td>25.</td><td>OMNI TÁXI AÉREO S/A<br>CNPJ: 03.670.763/0011-00<br>IE: 05.413.815-9</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>BAHIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22.</p></td>      <td rowspan="1" colspan="1"><p>MARAVILHA FLY SERVIÇO AÉREO ESPECIALIZADO LTDA</p><p>CNPJ: 10.014.076/0001-20</p><p>IE: 77617637</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.</p></td>      <td rowspan="1" colspan="1"><p>ZAP AVIACAO LTDA</p><p>CNPF: 36.130.998/0001-96</p><p>IE: 164.902.598</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>BAHIA</strong></td></tr>
+<tr><td>22.</td><td>MARAVILHA FLY SERVIÇO AÉREO ESPECIALIZADO LTDA<br>CNPJ: 10.014.076/0001-20<br>IE: 77617637</td></tr>
+<tr><td>23.</td><td>ZAP AVIACAO LTDA<br>CNPF: 36.130.998/0001-96<br>IE: 164.902.598</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>ESPÍRITO SANTO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48.</p></td>      <td rowspan="1" colspan="1"><p>CONNECTA IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 04.581.264/0003-07</p><p>IE: 083.522.57-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49.</p></td>      <td rowspan="1" colspan="1"><p>TERRA NOVA TRADING LTDA</p><p>CNPJ: 39.828.926/0001-05</p><p>IE: 081.648.35-9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td>48.</td><td>CONNECTA IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 04.581.264/0003-07<br>IE: 083.522.57-3</td></tr>
+<tr><td>49.</td><td>TERRA NOVA TRADING LTDA<br>CNPJ: 39.828.926/0001-05<br>IE: 081.648.35-9</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>GOIÁS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72.</p></td>      <td rowspan="1" colspan="1"><p>HELICENTRO MANUTENCAO E RECUPERACAO DE AERONAVES LTDA</p><p>CNPJ: 27.326.216/0001-06</p><p>IE: 10.767.114-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73.</p></td>      <td rowspan="1" colspan="1"><p>LL COMERCIAL SOLUÇÕES E TECNOLOGIA LTDA</p><p>CNPJ: 41.774.980/0001-67</p><p>IE: 10.839.136-1</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>GOIÁS</strong></td></tr>
+<tr><td>72.</td><td>HELICENTRO MANUTENCAO E RECUPERACAO DE AERONAVES LTDA<br>CNPJ: 27.326.216/0001-06<br>IE: 10.767.114-0</td></tr>
+<tr><td>73.</td><td>LL COMERCIAL SOLUÇÕES E TECNOLOGIA LTDA<br>CNPJ: 41.774.980/0001-67<br>IE: 10.839.136-1</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>MATO GROSSO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27.</p></td>      <td rowspan="1" colspan="1"><p>PRIME MANUTENCAO DE AERONAVES LTDA</p><p>CNPJ: 19.391.621/0001-71</p><p>IE: 13.616.268-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28.</p></td>      <td rowspan="1" colspan="1"><p>SM IMPORTADORA LTDA</p><p>CNPJ: 45.445.488/0001-07</p><p>IE: 13.924.406-9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>MATO GROSSO</strong></td></tr>
+<tr><td>27.</td><td>PRIME MANUTENCAO DE AERONAVES LTDA<br>CNPJ: 19.391.621/0001-71<br>IE: 13.616.268-1</td></tr>
+<tr><td>28.</td><td>SM IMPORTADORA LTDA<br>CNPJ: 45.445.488/0001-07<br>IE: 13.924.406-9</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83.</p></td>      <td rowspan="1" colspan="1"><p>COLUMBIA TRADING S/A</p><p>CNPJ: 46.548.574/0018-48</p><p>IE: 003110273.00-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84.</p></td>      <td rowspan="1" colspan="1"><p>PAMPULHA ABASTECIMENTO DE AERONAVES LTDA</p><p>CNPF: 21.064.506/0001-34</p><p>IE: 0624747490042</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>83.</td><td>COLUMBIA TRADING S/A<br>CNPJ: 46.548.574/0018-48<br>IE: 003110273.00-76</td></tr>
+<tr><td>84.</td><td>PAMPULHA ABASTECIMENTO DE AERONAVES LTDA<br>CNPF: 21.064.506/0001-34<br>IE: 0624747490042</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>PARÁ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17.</p></td>      <td rowspan="1" colspan="1"><p>AERO MONTE AVIACAO AGRICOLA LTDA</p><p>CNPJ: 17.129.995/0001-98</p><p>IE: 15.826.756-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.</p></td>      <td rowspan="1" colspan="1"><p>SRR AVIACAO AGRICOLA E TRANSPORTES LTDA</p><p>CNPJ: 29.294.323/0001-17</p><p>IE: 15.802.479-6</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>PARÁ</strong></td></tr>
+<tr><td>17.</td><td>AERO MONTE AVIACAO AGRICOLA LTDA<br>CNPJ: 17.129.995/0001-98<br>IE: 15.826.756-7</td></tr>
+<tr><td>18.</td><td>SRR AVIACAO AGRICOLA E TRANSPORTES LTDA<br>CNPJ: 29.294.323/0001-17<br>IE: 15.802.479-6</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>PARANÁ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61.</p></td>      <td rowspan="1" colspan="1"><p>BARATA AVIATION AVIAÇÃO LTDA</p><p>CNPJ: 27.797.303/0001-33</p><p>IE: 90750786-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62.</p></td>      <td rowspan="1" colspan="1"><p>CONNECTA IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 04.581.264/0002-18</p><p>IE: 90797662-99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63.</p></td>      <td rowspan="1" colspan="1"><p>MECFLUX FLUIDOS INDUSTRIAIS LTDA</p><p>CNPJ: 11.165.697/0001-77</p><p>IE: 90495552-34</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>PARANÁ</strong></td></tr>
+<tr><td>61.</td><td>BARATA AVIATION AVIAÇÃO LTDA<br>CNPJ: 27.797.303/0001-33<br>IE: 90750786-65</td></tr>
+<tr><td>62.</td><td>CONNECTA IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 04.581.264/0002-18<br>IE: 90797662-99</td></tr>
+<tr><td>63.</td><td>MECFLUX FLUIDOS INDUSTRIAIS LTDA<br>CNPJ: 11.165.697/0001-77<br>IE: 90495552-34</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PERNAMBUCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24.</p></td>      <td rowspan="1" colspan="1"><p>AEROCLUBE DE PERNAMBUCO - ESCOLA DE AVIAÇÃO</p><p>CNPJ: 10.580.629/0001-01</p><p>IE: 0099486865</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PERNAMBUCO</td></tr>
+<tr><td>24.</td><td>AEROCLUBE DE PERNAMBUCO - ESCOLA DE AVIAÇÃO<br>CNPJ: 10.580.629/0001-01<br>IE: 0099486865</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RONDÔNIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.</p></td>      <td rowspan="1" colspan="1"><p>CONNECTA IMPORTACAO E EXPORTACAO LTDA</p><p>CNPJ: 04.581.264/0005-60</p><p>IE: 5355524</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RONDÔNIA</td></tr>
+<tr><td>11.</td><td>CONNECTA IMPORTACAO E EXPORTACAO LTDA<br>CNPJ: 04.581.264/0005-60<br>IE: 5355524</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67.</p></td>      <td rowspan="1" colspan="1"><p>BRASIL COMEX IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 39.812.932/0001-74</p><p>IE: 260792624</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68.</p></td>      <td rowspan="1" colspan="1"><p>CONNECTA IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 04.581.264/0001-37</p><p>IE: 254936032</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69.</p></td>      <td rowspan="1" colspan="1"><p>OMNI TÁXI AÉREO S/A</p><p>CNPJ: 03.670.763/0013-71</p><p>IE: 260502910</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70.</p></td>      <td rowspan="1" colspan="1"><p>T.GLOBO IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 15.135.338/0011-08</p><p>IE: 258925795</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>67.</td><td>BRASIL COMEX IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 39.812.932/0001-74<br>IE: 260792624</td></tr>
+<tr><td>68.</td><td>CONNECTA IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 04.581.264/0001-37<br>IE: 254936032</td></tr>
+<tr><td>69.</td><td>OMNI TÁXI AÉREO S/A<br>CNPJ: 03.670.763/0013-71<br>IE: 260502910</td></tr>
+<tr><td>70.</td><td>T.GLOBO IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 15.135.338/0011-08<br>IE: 258925795</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>618.</p></td>      <td rowspan="1" colspan="1"><p>ALLJET TAXI AEREO LTDA</p><p>CNPJ: 29.163.958/0001-85</p><p>IE: 407.642.864.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>619.</p></td>      <td rowspan="1" colspan="1"><p>AV AERONÁUTICA DE MANUTENÇÃO EM ACESSÓRIOS EIRELI</p><p>CNPJ: 97.399.059/0002-17</p><p>IE: 116.630.134.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>620.</p></td>      <td rowspan="1" colspan="1"><p>DRM SOLUCOES AERONAUTICAS LTDA</p><p>CNPJ: 29.935.774/0001-96</p><p>IE: 206.557.072.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>621.</p></td>      <td rowspan="1" colspan="1"><p>KHIM LOCACAO DE AERONAVES EIRELI</p><p>CNPJ: 34.215.878/0001-66</p><p>IE: 278.505.185.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>622.</p></td>      <td rowspan="1" colspan="1"><p>PRIME AVIATION TÁXI AÉREO E SERVIÇOS LTDA</p><p>CNPJ: 23.568.370/0001-25</p><p>IE: 206.538.556.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>623.</p></td>      <td rowspan="1" colspan="1"><p>SEGVOO MANUTENCAO DE AERONAVES LTDA</p><p>CNPJ: 44.410.910/0001-18</p><p>IE: 701.216.670.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>624.</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE MICHELIN DE PARTICIPACOES INDUST E COMERCIO LTDA</p><p>CNPJ: 50.567.288/0026-07</p><p>IE: 127.163.356.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>625.</p></td>      <td rowspan="1" colspan="1"><p>T.GLOBO IMPORTAÇÃO E EXPORTAÇÃO LTDA</p><p>CNPJ: 15.135.338/0001-28</p><p>IE: 118.718.215.111</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>618.</td><td>ALLJET TAXI AEREO LTDA<br>CNPJ: 29.163.958/0001-85<br>IE: 407.642.864.116</td></tr>
+<tr><td>619.</td><td>AV AERONÁUTICA DE MANUTENÇÃO EM ACESSÓRIOS EIRELI<br>CNPJ: 97.399.059/0002-17<br>IE: 116.630.134.119</td></tr>
+<tr><td>620.</td><td>DRM SOLUCOES AERONAUTICAS LTDA<br>CNPJ: 29.935.774/0001-96<br>IE: 206.557.072.116</td></tr>
+<tr><td>621.</td><td>KHIM LOCACAO DE AERONAVES EIRELI<br>CNPJ: 34.215.878/0001-66<br>IE: 278.505.185.119</td></tr>
+<tr><td>622.</td><td>PRIME AVIATION TÁXI AÉREO E SERVIÇOS LTDA<br>CNPJ: 23.568.370/0001-25<br>IE: 206.538.556.110</td></tr>
+<tr><td>623.</td><td>SEGVOO MANUTENCAO DE AERONAVES LTDA<br>CNPJ: 44.410.910/0001-18<br>IE: 701.216.670.110</td></tr>
+<tr><td>624.</td><td>SOCIEDADE MICHELIN DE PARTICIPACOES INDUST E COMERCIO LTDA<br>CNPJ: 50.567.288/0026-07<br>IE: 127.163.356.117</td></tr>
+<tr><td>625.</td><td>T.GLOBO IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 15.135.338/0001-28<br>IE: 118.718.215.111</td></tr>
+</table>

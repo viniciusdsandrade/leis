@@ -55,7 +55,14 @@ II - teletrabalho: até 50% (cinquenta por cento), em regime de execução parci
 
 **§ 2º** A participação na modalidade teletrabalho observada o percentual previsto no inciso II do caput, no âmbito de cada unidade de execução, poderá ser adotado até os seguintes limites:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Situação do agente público</p></td>      <td rowspan="1" colspan="2"><p>Limite de execução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>% servidores na unidade</p></td>      <td rowspan="1" colspan="1"><p>Horas semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Que não ocupe cargo ou função;</p><p>Ocupante de cargo ou função CCE/FCE código 01 a 06</p></td>      <td rowspan="1" colspan="1"><p>até 60%</p></td>      <td rowspan="1" colspan="1"><p>até 40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupante de cargo ou função CCE/FCE código 07 a 11</p></td>      <td rowspan="1" colspan="1"><p>até 50%</p></td>      <td rowspan="1" colspan="1"><p>até 24 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupante de cargo ou função CCE/FCE código 12 ou superior</p></td>      <td rowspan="1" colspan="1"><p>até 40%</p></td>      <td rowspan="1" colspan="1"><p>até 16 horas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Situação do agente público</td><td colspan="2">Limite de execução</td></tr>
+<tr><td></td><td>% servidores na unidade</td><td>Horas semanais</td></tr>
+<tr><td>Que não ocupe cargo ou função;<br>Ocupante de cargo ou função CCE/FCE código 01 a 06</td><td>até 60%</td><td>até 40 horas</td></tr>
+<tr><td>Ocupante de cargo ou função CCE/FCE código 07 a 11</td><td>até 50%</td><td>até 24 horas</td></tr>
+<tr><td>Ocupante de cargo ou função CCE/FCE código 12 ou superior</td><td>até 40%</td><td>até 16 horas</td></tr>
+</table>
 
 **Art. 6º** Caso o número de interessados ultrapasse o quantitativo de vagas, a chefia da unidade de execução deverá priorizar os seguintes candidatos, nesta ordem:
 

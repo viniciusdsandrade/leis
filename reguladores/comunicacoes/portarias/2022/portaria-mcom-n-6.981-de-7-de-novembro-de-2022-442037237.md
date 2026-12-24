@@ -29,6 +29,12 @@ O SECRETÁRIO DE RADIODIFUSÃO, no uso de suas atribuições, e observado o disp
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Itabira</p></td>      <td rowspan="1" colspan="1"><p>14 (quatorze)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07370</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Montes Claros</p></td>      <td rowspan="1" colspan="1"><p>35 (trinta e cinco)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07372</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Penedo</p></td>      <td rowspan="1" colspan="1"><p>32 (trinta e dois)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07364</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Santana do Ipanema</p></td>      <td rowspan="1" colspan="1"><p>14 (quatorze)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07366</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Guarabira</p></td>      <td rowspan="1" colspan="1"><p>46 (quarenta e seis)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>Petição (6118864)</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MG | Itabira | 14 (quatorze) | Primário | SEQ-R07370 |
+| MG | Montes Claros | 35 (trinta e cinco) | Primário | SEQ-R07372 |
+| AL | Penedo | 32 (trinta e dois) | Primário | SEQ-R07364 |
+| AL | Santana do Ipanema | 14 (quatorze) | Primário | SEQ-R07366 |
+| PB | Guarabira | 46 (quarenta e seis) | Primário | Petição (6118864) |
 
 Maximiliano Salvadori Martinhão

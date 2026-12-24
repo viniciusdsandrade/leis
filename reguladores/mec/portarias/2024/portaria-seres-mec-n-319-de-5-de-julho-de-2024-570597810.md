@@ -27,4 +27,7 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202121713</p></td>      <td rowspan="1" colspan="1"><p>EDUCAÇÃO FÍSICA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>600 (seiscentas)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADES FAMEP</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE EDUCACIONAL FAMEP LTDA - ME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>202121697</p></td>      <td rowspan="1" colspan="1"><p>PEDAGOGIA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>2000 (duas mil)</p></td>      <td rowspan="1" colspan="1"><p>FASUL EDUCACIONAL EAD</p></td>      <td rowspan="1" colspan="1"><p>CENTRO EDUCACIONAL SUL MINEIRO LTDA - ME</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202121713 | EDUCAÇÃO FÍSICA (Licenciatura) | 600 (seiscentas) | FACULDADES FAMEP | SOCIEDADE EDUCACIONAL FAMEP LTDA - ME |
+| 2 | 202121697 | PEDAGOGIA (Licenciatura) | 2000 (duas mil) | FASUL EDUCACIONAL EAD | CENTRO EDUCACIONAL SUL MINEIRO LTDA - ME |

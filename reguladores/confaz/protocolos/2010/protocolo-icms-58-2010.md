@@ -27,6 +27,8 @@ P R O T O C O L O
 
 **Cláusula primeira** Fica acrescentado o item a seguir indicado no Anexo Único do Protocolo ICMS 94/09 , de 23 de julho de 2009:
 
-<table><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>      ITEM     </p>    </td>    <td>     <p>      CÓDIGO NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      MVA (%) ORIGINAL     </p>    </td>    <td>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      “     </p>    </td>    <td>     <p>      42     </p>    </td>    <td>     <p>      4802.56     </p>    </td>    <td>     <p>      Papel cortado tipos A4,  ofício I e II, carta    e “cut size”                     </p><p></p>                      </td>    <td>     <p>      24,84     </p>    </td>    <td>     <p>      ”     </p>    </td>   </tr></table>
+|  | ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |  |
+| --- | --- | --- | --- | --- | --- |
+| “ | 42 | 4802.56 | Papel cortado tipos A4, ofício I e II, carta e “cut size” | 24,84 | ” |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de abril de 2010.

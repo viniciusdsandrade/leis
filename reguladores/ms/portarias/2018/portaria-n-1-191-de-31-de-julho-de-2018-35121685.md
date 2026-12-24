@@ -35,7 +35,15 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 03 04 PR 01</p></td></tr><tr><td><p>II - denominação: Policlínica Pato Branco - Instituto Policlínica PB</p></td></tr><tr><td><p>III - CNPJ: 12.651.010/0001-76</p></td></tr><tr><td><p>IV - CNES: 0017868</p></td></tr><tr><td><p>V - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85501-250.</p></td></tr></table>
+I - Nº do SNT: 2 03 04 PR 01
+
+II - denominação: Policlínica Pato Branco - Instituto Policlínica PB
+
+III - CNPJ: 12.651.010/0001-76
+
+IV - CNES: 0017868
+
+V - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85501-250.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,27 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 04 PR 01</p></td></tr><tr><td><p>II - responsável técnico: Paulo Roberto Giublin, cirurgião cardiovascular, CRM 9449;</p><p>III - membro: Rinaldo Luiz Wolker, cirurgião vascular, CRM 14714;</p></td></tr><tr><td><p>IV - membro: Almir Antônio Molossi, anestesiologista, CRM 10630;</p><p>V - membro: Ivaí Saião Aranha Falcão Azevedo, anestesiologista,</p></td></tr><tr><td><p>CRM 18429;</p><p>VI - membro: Paulo de Tarso Fernandes Furtado, cardiologista clínico, CRM 7241;</p></td></tr><tr><td><p>VII - membro: Luiz Fernando Ribeiro Marrone, hemodinamicista, CRM 15442;</p><p>VIII - membro: Caetano Sartori, hemodinamicista, CRM 15666;</p></td></tr><tr><td><p>IX - membro: João Pimentel da Silva, anestesiologista, CRM 5183;</p><p>X - membro: Fernando Florentino Ferreira, anestesiologista, CRM 28093.</p></td></tr></table>
+I - Nº do SNT: 1 03 04 PR 01
+
+II - responsável técnico: Paulo Roberto Giublin, cirurgião cardiovascular, CRM 9449;
+
+III - membro: Rinaldo Luiz Wolker, cirurgião vascular, CRM 14714;
+
+IV - membro: Almir Antônio Molossi, anestesiologista, CRM 10630;
+
+V - membro: Ivaí Saião Aranha Falcão Azevedo, anestesiologista,
+
+CRM 18429;
+
+VI - membro: Paulo de Tarso Fernandes Furtado, cardiologista clínico, CRM 7241;
+
+VII - membro: Luiz Fernando Ribeiro Marrone, hemodinamicista, CRM 15442;
+
+VIII - membro: Caetano Sartori, hemodinamicista, CRM 15666;
+
+IX - membro: João Pimentel da Silva, anestesiologista, CRM 5183;
+
+X - membro: Fernando Florentino Ferreira, anestesiologista, CRM 28093.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71976/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71976/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71976"
-sha256_texto: "6fc9ea088cec68ebb7d961a9c09d7fab0aa7bf366e908d455f7f014de7f18d53"
+sha256_texto: "250e9acba1666a5d7ba20fb67a608b605ce0e648fa5b507c2716f8968d679a5a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 97, de 25 de fevereiro de 2016
@@ -27,7 +27,43 @@ Anular as inscrições no Cadastro Nacional de Pessoa Jurídica (CNPJ) dos contr
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>Processo:  			10010.012718/0216-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			BERÇARIO E HOTELZINHO KERO KOLO LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			10.520.342/0001-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo:  			10010.009719/0216-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			MARCONDES CONSTRUÇÕES E SERVIÇOS LTDA –  			EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			08.571.512/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de Cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo:  			10010.009714/0216-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			GESSOLAR SERVIÇOS E CONSTRUÇÕES LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			10.933.916/0001-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de Cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo:  			10010.016184/0116-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			CAS COMERCIO DE MIUDEZAS EM GERAL LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			05.143.418/0001-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de Cancelamento: efeitos a partir da data de abertura da inscrição</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo:  			10010.016280/0116-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			COMERCIAL DE REFRIGERAÇÃO BRASIL LESTE LTDA –  			ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			03.749.483/0001-10</p>  		</td>  	</tr>  </table>
+Processo: 10010.012718/0216-77
+
+Contribuinte: BERÇARIO E HOTELZINHO KERO KOLO LTDA - ME
+
+CNPJ: 10.520.342/0001-96
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
+
+Processo: 10010.009719/0216-34
+
+Contribuinte: MARCONDES CONSTRUÇÕES E SERVIÇOS LTDA – EPP
+
+CNPJ: 08.571.512/0001-10
+
+Data de Cancelamento: efeitos a partir da data de abertura da inscrição
+
+Processo: 10010.009714/0216-10
+
+Contribuinte: GESSOLAR SERVIÇOS E CONSTRUÇÕES LTDA.
+
+CNPJ: 10.933.916/0001-58
+
+Data de Cancelamento: efeitos a partir da data de abertura da inscrição
+
+Processo: 10010.016184/0116-95
+
+Contribuinte: CAS COMERCIO DE MIUDEZAS EM GERAL LTDA
+
+CNPJ: 05.143.418/0001-71
+
+Data de Cancelamento: efeitos a partir da data de abertura da inscrição
+
+Processo: 10010.016280/0116-33
+
+Contribuinte: COMERCIAL DE REFRIGERAÇÃO BRASIL LESTE LTDA – ME
+
+CNPJ: 03.749.483/0001-10
 
 Data de Cancelamento: efeitos a partir da data de abertura da inscrição
 

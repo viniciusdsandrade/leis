@@ -21,6 +21,8 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DO
 
 Habilitar o Médico Veterinário abaixo discriminado para realizar a emissão de Guia de Trânsito Animal/GTA para EQUÍDEOS E RUMINANTES EXCLUSIVAMENTE EM EVENTOS PECUÁRIOS com aglomeração de animais no âmbito do estado do PARÁ, no(s) município(s) de DOM ELISEU, RONDON DO PARÁ, ABEL FIGUEIREDO E BOM JESUS DO TOCANTINS, conforme prevê a Instrução Normativa nº 22, de 20 de junho de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VP</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VS</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALAN SANTOS PORTELA</p></td>      <td rowspan="1" colspan="1"><p>04265</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>xxxx</p></td>      <td rowspan="1" colspan="1"><p>xxxx</p></td>     </tr>    </tbody>   </table>
+| NOME | N° CRMV-VP | UF-VP | N° CRMV-VS | UF-VS |
+| --- | --- | --- | --- | --- |
+| ALAN SANTOS PORTELA | 04265 | PA | xxxx | xxxx |
 
 MILTON LEITE ALVES DA CUNHA

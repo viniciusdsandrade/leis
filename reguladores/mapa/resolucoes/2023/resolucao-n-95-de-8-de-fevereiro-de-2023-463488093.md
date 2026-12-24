@@ -31,7 +31,16 @@ DIEGO MELO DE ALMEIDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Cultura</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>Grãos de Inverno¹</p></td>      <td rowspan="1" colspan="1"><p>R$ 549.333.336</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Grãos de Verão²</p></td>      <td rowspan="1" colspan="1"><p>R$ 360.536.677</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Grãos de Verão² (Norte/Nordeste)</p></td>      <td rowspan="1" colspan="1"><p>R$ 41.734.348</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Frutas</p></td>      <td rowspan="1" colspan="1"><p>R$ 76.952.425</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pecuário</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.761.186</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Florestas</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.718.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Outros³</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.030.898</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.109.067.216</p></td>     </tr>    </tbody>   </table>
+| Mês | Cultura | Valor |
+| --- | --- | --- |
+| Junho | Grãos de Inverno¹ | R$ 549.333.336 |
+|  | Grãos de Verão² | R$ 360.536.677 |
+|  | Grãos de Verão² (Norte/Nordeste) | R$ 41.734.348 |
+|  | Frutas | R$ 76.952.425 |
+|  | Pecuário | R$ 7.761.186 |
+|  | Florestas | R$ 2.718.345 |
+|  | Outros³ | R$ 70.030.898 |
+| Total | - | R$ 1.109.067.216 |
 
 1 Grãos de Inverno: aveia, canola, cevada, centeio, milho 2ª safra, feijão 2ª safra, sorgo, trigo e triticale.
 

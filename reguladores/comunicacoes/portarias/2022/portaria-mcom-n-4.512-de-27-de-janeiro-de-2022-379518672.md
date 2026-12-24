@@ -23,34 +23,42 @@ Retificar o Anexo da Portaria MCom nº 3.925, de 11 de novembro de 2021, publica
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Lagoa de Itaenga</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>    </tbody>   </table>
+| PE | Lagoa de Itaenga | 48 |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Japoatã</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>    </tbody>   </table>
+| SE | Japoatã | 13 |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Ribeirópolis</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>    </tbody>   </table>
+| SE | Ribeirópolis | 8 |
+| --- | --- | --- |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Lagoa de Itaenga</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>    </tbody>   </table>
+| PE | Lagoa de Itaenga | 9 |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Japoatã</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>    </tbody>   </table>
+| SE | Japoatã | 48 |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Ribeirópolis</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>    </tbody>   </table>
+| SE | Ribeirópolis | 12 |
+| --- | --- | --- |
 
 FÁBIO FARIA

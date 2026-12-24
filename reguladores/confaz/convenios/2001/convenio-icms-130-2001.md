@@ -45,4 +45,10 @@ Brasília, DF, 7 de dezembro de 2001.
 
 ## ANEXO
 
-<table><tr><td>                  <p>       BSE S/A      </p>     </td>    </tr><tr><td>                  <p>       EMBRATEL - EMPRESA BRASILEIRA DE TELECOMUNICAÇÕES S/A      </p>     </td>    </tr><tr><td>                  <p>       TELERN CELULAR S/A      </p>     </td>    </tr><tr><td>                  <p>       TELEMAR NORTE LESTE S/A      </p>     </td>    </tr></table>
+BSE S/A
+
+EMBRATEL - EMPRESA BRASILEIRA DE TELECOMUNICAÇÕES S/A
+
+TELERN CELULAR S/A
+
+TELEMAR NORTE LESTE S/A

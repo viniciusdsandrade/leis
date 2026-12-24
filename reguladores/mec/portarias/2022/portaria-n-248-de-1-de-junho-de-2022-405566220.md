@@ -25,13 +25,20 @@ CONSIDERANDO o estado de calamidade pública decorrente da pandemia da Covid-19,
 
 ## ANEXO I — Novo prazo de validade do Concurso Público para Docente EBTT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Edital Abertura</p></td>      <td rowspan="1" colspan="1"><p>Data De validade inicial</p></td>      <td rowspan="1" colspan="1"><p>Data de validade após suspensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19/2016</p></td>      <td rowspan="1" colspan="1"><p>23/02/2021</p></td>      <td rowspan="1" colspan="1"><p>29/09/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19/2016</p></td>      <td rowspan="1" colspan="1"><p>27/03/2021</p></td>      <td rowspan="1" colspan="1"><p>31/10/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19/2016</p></td>      <td rowspan="1" colspan="1"><p>06/01/2022</p></td>      <td rowspan="1" colspan="1"><p>12/08/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38/2018</p></td>      <td rowspan="1" colspan="1"><p>08/04/2023*</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>     </tr>    </tbody>   </table>
+| Nº Edital Abertura | Data De validade inicial | Data de validade após suspensão |
+| --- | --- | --- |
+| 19/2016 | 23/02/2021 | 29/09/2022 |
+| 19/2016 | 27/03/2021 | 31/10/2022 |
+| 19/2016 | 06/01/2022 | 12/08/2023 |
+| 38/2018 | 08/04/2023\* | 11/11/2024 |
 
 \*Prorrogado em 07 de abril de 2021, através da Portaria nº 109, publicada no DOU em 08/04/2021
 
 ## ANEXO II — Novos prazos de validade dos concursos públicos para cargos Técnico Administrativo em Educação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Edital Abertura</p></td>      <td rowspan="1" colspan="1"><p>Data De validade inicial</p></td>      <td rowspan="1" colspan="1"><p>Data de validade após suspensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21/2018</p></td>      <td rowspan="1" colspan="1"><p>08/04/2023*</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>     </tr>    </tbody>   </table>
+| Nº Edital Abertura | Data De validade inicial | Data de validade após suspensão |
+| --- | --- | --- |
+| 21/2018 | 08/04/2023\* | 11/11/2024 |
 
 \*Prorrogado em 07 de abril de 2021, através da Portaria nº 109, publicada no DOU em 08/04/2021
 

@@ -31,4 +31,21 @@ CLÁUDIA REGINA LEÃO DO NASCIMENTO THOMAZ
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DE ATENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROTOCOLAR PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>07:00 as 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISCORDAR DE COMPENSAÇÃO DE OFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>07:00 as 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONVERTER PROCESSO ELETRÔNICO EM DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>07:00 as 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DEMAIS DÉBITOS TRIBUTÁRIOS (DCTF E AUTOS DE INFRAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBTER CÓPIA DE DECLARAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE IMPOSTO DE RENDA (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR PARCELAMENTO DE DÉBITOS DECLARADOS EM GFIP</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE OBRA (SERO)</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR CADASTRO DE PESSOA JURÍDICA(CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A PROPRIEDADE TERRITORIAL RURAL (ITR)</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR PARCELAMENTO DE DEMAIS DÉBITOS</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DO SIMPLES NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DECLARADOS EM GFIP</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DECLARADOS EM DCTFWEB</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 14:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITO OBJETO DE DECLARAÇÃO DE COMPENSAÇÃO (PERDCOMP)</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 13:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR E-SOCIAL - DÉBITOS DO EMPREGADOR DOMÉSTICO</p></td>      <td rowspan="1" colspan="1"><p>07:30 as 13:00</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO | HORÁRIO DE ATENDIMENTO |
+| --- | --- |
+| PROTOCOLAR PROCESSO | 07:00 as 19:00 |
+| DISCORDAR DE COMPENSAÇÃO DE OFÍCIO | 07:00 as 19:00 |
+| CONVERTER PROCESSO ELETRÔNICO EM DIGITAL | 07:00 as 19:00 |
+| REGULARIZAR DEMAIS DÉBITOS TRIBUTÁRIOS (DCTF E AUTOS DE INFRAÇÃO) | 07:30 as 18:30 |
+| OBTER CÓPIA DE DECLARAÇÃO | 07:30 as 18:30 |
+| REGULARIZAR DÉBITOS DE IMPOSTO DE RENDA (IRPF) | 07:30 as 18:30 |
+| REGULARIZAR PARCELAMENTO DE DÉBITOS DECLARADOS EM GFIP | 07:30 as 18:30 |
+| REGULARIZAR DÉBITOS DE OBRA (SERO) | 07:30 as 18:30 |
+| REGULARIZAR CADASTRO DE PESSOA JURÍDICA(CNPJ) | 07:30 as 18:30 |
+| REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A PROPRIEDADE TERRITORIAL RURAL (ITR) | 07:30 as 18:30 |
+| REGULARIZAR PARCELAMENTO DE DEMAIS DÉBITOS | 07:30 as 18:30 |
+| REGULARIZAR DÉBITOS DO SIMPLES NACIONAL | 07:30 as 18:30 |
+| REGULARIZAR DÉBITOS DECLARADOS EM GFIP | 07:30 as 18:30 |
+| REGULARIZAR DÉBITOS DECLARADOS EM DCTFWEB | 07:30 as 14:00 |
+| REGULARIZAR DÉBITO OBJETO DE DECLARAÇÃO DE COMPENSAÇÃO (PERDCOMP) | 07:30 as 13:00 |
+| REGULARIZAR E-SOCIAL - DÉBITOS DO EMPREGADOR DOMÉSTICO | 07:30 as 13:00 |

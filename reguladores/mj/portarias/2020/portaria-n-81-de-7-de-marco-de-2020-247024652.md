@@ -75,4 +75,10 @@ SERGIO MORO
 
 PLANILHA REFERENTE AO EFETIVO QUE ATUA FORA DAS CORPORAÇÕES DE SEGURANÇA PÚBLICA
 
-<table><tr></tr><tr><td><p>ESTADO DE (UF):</p></td></tr><tr><td><p>Órgão</p></td><td><p>Efetivo existente</p></td><td><p>Quantidade total de profissionais que atuam fora de suas corporações de segurança pública, nos termos da Portaria do Ministério da Justiça e Segurança Pública.</p></td><td><p>Percentual dos profissionais que atuam fora de suas corporações de segurança pública, nos termos da Portaria do Ministério da Justiça e Segurança Pública.</p></td></tr><tr><td><p>Polícia Militar</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Corpo de Bombeiro Militar</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Polícia Civil</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Polícia Técnico-Científica</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| ESTADO DE (UF): |  |  |  |
+| --- | --- | --- | --- |
+| Órgão | Efetivo existente | Quantidade total de profissionais que atuam fora de suas corporações de segurança pública, nos termos da Portaria do Ministério da Justiça e Segurança Pública. | Percentual dos profissionais que atuam fora de suas corporações de segurança pública, nos termos da Portaria do Ministério da Justiça e Segurança Pública. |
+| Polícia Militar |  |  |  |
+| Corpo de Bombeiro Militar |  |  |  |
+| Polícia Civil |  |  |  |
+| Polícia Técnico-Científica |  |  |  |

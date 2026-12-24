@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66552/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66552"
-sha256_texto: "7564b1f0a16e5ca6aec3f52dff08d9f98c4c4ce1a868ca095dbee2c2856644fc"
+sha256_texto: "f0070d8c27fa8bf40a2b9d494b67940a58c6df6c23aeedf2ad23b0ad670c6042"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 165, de 22 de julho de 2015
@@ -29,6 +29,17 @@ A INSPETORA-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM CÁCERES-MT, no 
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720145/2015-43</p>  		</td>  		<td>  			<p>0130100/SIANA000097/2015</p>  		</td>  		<td>  			<p>Gilberto  			Villca Flores</p>  		</td>  		<td>  			<p>072.279.031-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720135/2015-16</p>  		</td>  		<td>  			<p>0130100/SIANA000096/2015</p>  		</td>  		<td>  			<p>Maria  			Leoneide Lins</p>  		</td>  		<td>  			<p>632.845.881-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720118/2015-71</p>  		</td>  		<td>  			<p>0130100/SIANA000094/2015</p>  		</td>  		<td>  			<p>José  			Miguel C. Colque</p>  		</td>  		<td>  			<p>232.795.208-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.000006/2014-19</p>  		</td>  		<td>  			<p>0130100/SIANA000098/2014</p>  		</td>  		<td>  			<p>Guadalupe  			L.Velarde</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720152/2015-45</p>  		</td>  		<td>  			<p>0130100/EDTSIANA00007/2015</p>  		</td>  		<td>  			<p>Ministério  			da Fazenda</p>  		</td>  		<td>  			<p>00.394.460/0065-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.70123/2015-83</p>  		</td>  		<td>  			<p>0130100/SIANA000090/2015</p>  		</td>  		<td>  			<p>Banco  			Itaulesing SA</p>  		</td>  		<td>  			<p>49.925.225/0001-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.720123/2015-83</p>  		</td>  		<td>  			<p>0130100/SIANA000090/2015</p>  		</td>  		<td>  			<p>Celsa  			Trindade da Silva</p>  		</td>  		<td>  			<p>474.639.021-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08</p>  		</td>  		<td>  			<p>13150.720123/2015-83</p>  		</td>  		<td>  			<p>0130100/SIANA000090/2015</p>  		</td>  		<td>  			<p>Walter  			Neves A Junior</p>  		</td>  		<td>  			<p>045.058.291-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09</p>  		</td>  		<td>  			<p>13150.720125/2015-72</p>  		</td>  		<td>  			<p>0130100/SIANA000092/2015</p>  		</td>  		<td>  			<p>Banco  			Itaulesing SA</p>  		</td>  		<td>  			<p>49.925.225/0001-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>13150.720125/2015-72</p>  		</td>  		<td>  			<p>0130100/SIANA000092/2015</p>  		</td>  		<td>  			<p>Laercio   			R  Vieira</p>  		</td>  		<td>  			<p>482.616.291-04</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720145/2015-43 | 0130100/SIANA000097/2015 | Gilberto Villca Flores | 072.279.031-76 |
+| 02 | 13150.720135/2015-16 | 0130100/SIANA000096/2015 | Maria Leoneide Lins | 632.845.881-91 |
+| 03 | 13150.720118/2015-71 | 0130100/SIANA000094/2015 | José Miguel C. Colque | 232.795.208-51 |
+| 04 | 13150.000006/2014-19 | 0130100/SIANA000098/2014 | Guadalupe L.Velarde |  |
+| 05 | 13150.720152/2015-45 | 0130100/EDTSIANA00007/2015 | Ministério da Fazenda | 00.394.460/0065-06 |
+| 06 | 13150.70123/2015-83 | 0130100/SIANA000090/2015 | Banco Itaulesing SA | 49.925.225/0001-48 |
+| 07 | 13150.720123/2015-83 | 0130100/SIANA000090/2015 | Celsa Trindade da Silva | 474.639.021-53 |
+| 08 | 13150.720123/2015-83 | 0130100/SIANA000090/2015 | Walter Neves A Junior | 045.058.291-46 |
+| 09 | 13150.720125/2015-72 | 0130100/SIANA000092/2015 | Banco Itaulesing SA | 49.925.225/0001-48 |
+| 10 | 13150.720125/2015-72 | 0130100/SIANA000092/2015 | Laercio R Vieira | 482.616.291-04 |
 
 SÍLVIA MARIA PÁDOVA

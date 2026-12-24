@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48998"
-sha256_texto: "d2649044fdec3a9de1e5b48daabebfc4266612d5269d3ee15ac87312d0c49e8d"
+sha256_texto: "92889401774cd8b138e3075815f10ddbb1ee3e442c70c457aa6733d3b16ad737"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 155, de 26 de dezembro de 2013
@@ -25,7 +25,14 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - Tornar inaptas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>11707.720815/2013-09 </p>    </td>    <td>    <p>35.848.449/0001-99 </p>    </td>    <td>    <p>KUNDALINI EXPORTACAO E    IMPORTACAO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>11707.720236/2013-58 </p>    </td>    <td>    <p>13.943.792/0001-80 </p>    </td>    <td>    <p>DEENMA DO BRASIL    PARTICIPACOES LTDA </p>    </td>   </tr>   <tr>    <td>    <p>10735.721996/2013-82 </p>    </td>    <td>    <p>42.108.647/0001-81 </p>    </td>    <td>    <p>CAFE E BAR FIGA DE PRATA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.735139/2012-40 </p>    </td>    <td>    <p>10.757.465/0001-45 </p>    </td>    <td>    <p>DD'E LOCACOES E SERVICOS EM    INFORMATICA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.730549/2013-85 </p>    </td>    <td>    <p>02.278.170/0001-68 </p>    </td>    <td>    <p>GATO CESAR SERVICOS DE    ENTREGAS RAPIDAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.732161/2012-38 </p>    </td>    <td>    <p>30.052.328/0001-12 </p>    </td>    <td>    <p>BARRES SERVICOS E    PARTICIPACOES LTDA </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720815/2013-09 | 35.848.449/0001-99 | KUNDALINI EXPORTACAO E IMPORTACAO LTDA - ME |
+| 11707.720236/2013-58 | 13.943.792/0001-80 | DEENMA DO BRASIL PARTICIPACOES LTDA |
+| 10735.721996/2013-82 | 42.108.647/0001-81 | CAFE E BAR FIGA DE PRATA LTDA - ME |
+| 12448.735139/2012-40 | 10.757.465/0001-45 | DD'E LOCACOES E SERVICOS EM INFORMATICA LTDA - ME |
+| 12448.730549/2013-85 | 02.278.170/0001-68 | GATO CESAR SERVICOS DE ENTREGAS RAPIDAS LTDA - ME |
+| 12448.732161/2012-38 | 30.052.328/0001-12 | BARRES SERVICOS E PARTICIPACOES LTDA |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

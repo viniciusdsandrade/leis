@@ -217,7 +217,11 @@ III - parecer atestando a garantia de sigilo quanto ao conhecimento dos títulos
 
 **§ 1º** Na hipótese de resgate antecipado, a sociedade de capitalização deverá restituir, no mínimo, os seguintes percentuais aplicados ao valor da provisão matemática para capitalização:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resgate Antecipado</p></td>      <td rowspan="1" colspan="1"><p>Percentual Mínimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até ½ (metade) do prazo de vigência</p></td>      <td rowspan="1" colspan="1"><p>noventa por cento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de ½ (metade) até ¾ (três quartos) do prazo de vigência</p></td>      <td rowspan="1" colspan="1"><p>noventa e cinco por cento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de ¾ (três quartos) do prazo de vigência</p></td>      <td rowspan="1" colspan="1"><p>cem por cento</p></td>     </tr>    </tbody>   </table>
+| Resgate Antecipado | Percentual Mínimo |
+| --- | --- |
+| Até ½ (metade) do prazo de vigência | noventa por cento |
+| A partir de ½ (metade) até ¾ (três quartos) do prazo de vigência | noventa e cinco por cento |
+| A partir de ¾ (três quartos) do prazo de vigência | cem por cento |
 
 **§ 2º** Para efeito de aplicação do percentual ao qual se refere o §1º deste artigo, deverá ser considerada a data em que o pagamento será efetivamente disponibilizado ao titular, qualquer que tenha sido a data de solicitação do resgate antecipado.
 
@@ -859,7 +863,25 @@ Nome do Arquivo: NOME DA EMPRESA PROMOTORA
 
 ARQUIVO DE EMPRESA PROMOTORA SUBSCRITORA DE TÍTULOS DE CAPITALIZAÇÃO DA MODALIDADE DE INCENTIVO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO DE SEDE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO PRODUTO A SER COMERCIALIZADO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PROCESSO SUSEP REFERENTE AO PRODUTO A SER COMERCIALIZADO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA PROMOÇÃO COMERCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÂMBITO TERRITORIAL DE ATUAÇÃO DA PROMOÇÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE INÍCIO DA PROMOÇÃO COMERCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE FIM DA PROMOÇÃO COMERCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+RAZÃO SOCIAL
+
+NOME FANTASIA
+
+CNPJ
+
+ENDEREÇO DE SEDE
+
+NOME DO PRODUTO A SER COMERCIALIZADO
+
+Nº DO PROCESSO SUSEP REFERENTE AO PRODUTO A SER COMERCIALIZADO
+
+NOME DA PROMOÇÃO COMERCIAL
+
+ÂMBITO TERRITORIAL DE ATUAÇÃO DA PROMOÇÃO
+
+DATA DE INÍCIO DA PROMOÇÃO COMERCIAL
+
+DATA DE FIM DA PROMOÇÃO COMERCIAL
 
 INSTRUÇÕES DE PREENCHIMENTO
 

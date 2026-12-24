@@ -19,7 +19,40 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "European Film Market", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p> AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p> EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p><p> INTERNACIONAIS-2018</p><p> EUROPEAN FILM MARKET</p><p> </p></td></tr><tr><td><p> </p><p> RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p> CONCESSÃO DO APOIO FINANCEIRO</p><p> </p></td></tr><tr><td><p>1</p></td><td><p> Gullane Entretenimento SA</p></td></tr><tr><td><p>2</p></td><td><p> Buriti Filmes Ltda. - M.E.</p></td></tr><tr><td><p>3</p></td><td><p> Tv Zero Cinema Ltda</p></td></tr><tr><td><p>4</p></td><td><p> Filmes Mais Ltda.</p></td></tr><tr><td><p>5</p></td><td><p> Bananeira Filmes Ltda.</p></td></tr><tr><td><p>6</p></td><td><p> Mira Filmes Ltda. - ME</p></td></tr><tr><td><p>7</p></td><td><p> Daniela Gouveia Menegotto M.E</p></td></tr><tr><td><p>8</p></td><td><p> Besouro Filmes Ltda.</p></td></tr><tr><td><p>9</p></td><td><p> 3 Tabela Filmes e Produções Artísticas Ltda.</p></td></tr><tr><td><p>10</p></td><td><p> Desvia Produções Artísticas e Audiovisuais Ltda.</p></td></tr><tr><td><p>11</p></td><td><p> Tardo Filmes Ltda. ME</p></td></tr><tr><td><p>12</p></td><td><p> Esquina Produções Artísticas Ltda.</p></td></tr><tr><td><p>13</p></td><td><p> Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda.</p></td></tr><tr><td><p>14</p></td><td><p> Biônica Cinema e TV Ltda- ME</p></td></tr><tr><td><p>15</p></td><td><p> Bubbles Produções Artísticas Ltda.</p></td></tr><tr><td><p> </p><p> RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p> CONCESSÃO DO APOIO FINANCEIRO</p><p> </p></td></tr><tr><td><p>1</p></td><td><p> Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda.</p></td></tr><tr><td><p>2</p></td><td><p> Preta Portê Filmes e Produções Culturais Ltda.</p></td></tr><tr><td><p>3</p></td><td><p> Primo Filmes Ltda.</p></td></tr><tr><td><p>4</p></td><td><p> Realizart Produção Audiovisual Ltda.</p></td></tr><tr><td><p>5</p></td><td><p> Entre Filmes Produções Ltda- ME</p></td></tr><tr><td><p>6</p></td><td><p> Mendina de Morais Santos Produções Ltda.</p></td></tr><tr><td><p>7</p></td><td><p> FM Produções Ltda. EPP</p></td></tr><tr><td><p>8</p></td><td><p> Your Mama Produção de Filmes Ltda.</p></td></tr><tr><td><p>9</p></td><td><p> Refinaria Produções Ltda.</p></td></tr><tr><td><p>10</p></td><td><p> Trotoar - Produção de Serviços Audiovisuais Ltda. - ME</p></td></tr><tr><td><p>11</p></td><td><p> Querosene Produções Artísticas e Cinematográficas Ltda.</p></td></tr><tr><td><p>12</p></td><td><p> Dilúvio Filmes Produções Artísticas Ltda. - ME</p></td></tr><tr><td><p>13</p></td><td><p> Planetario Filmes Ltda.</p></td></tr><tr><td><p>14</p></td><td><p> Dezenove Som e Imagens Produções Ltda.</p></td></tr><tr><td><p>15</p></td><td><p> Sergio J. de Andrade</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>EUROPEAN FILM MARKET |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Gullane Entretenimento SA |
+| 2 | Buriti Filmes Ltda. - M.E. |
+| 3 | Tv Zero Cinema Ltda |
+| 4 | Filmes Mais Ltda. |
+| 5 | Bananeira Filmes Ltda. |
+| 6 | Mira Filmes Ltda. - ME |
+| 7 | Daniela Gouveia Menegotto M.E |
+| 8 | Besouro Filmes Ltda. |
+| 9 | 3 Tabela Filmes e Produções Artísticas Ltda. |
+| 10 | Desvia Produções Artísticas e Audiovisuais Ltda. |
+| 11 | Tardo Filmes Ltda. ME |
+| 12 | Esquina Produções Artísticas Ltda. |
+| 13 | Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda. |
+| 14 | Biônica Cinema e TV Ltda- ME |
+| 15 | Bubbles Produções Artísticas Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda. |
+| 2 | Preta Portê Filmes e Produções Culturais Ltda. |
+| 3 | Primo Filmes Ltda. |
+| 4 | Realizart Produção Audiovisual Ltda. |
+| 5 | Entre Filmes Produções Ltda- ME |
+| 6 | Mendina de Morais Santos Produções Ltda. |
+| 7 | FM Produções Ltda. EPP |
+| 8 | Your Mama Produção de Filmes Ltda. |
+| 9 | Refinaria Produções Ltda. |
+| 10 | Trotoar - Produção de Serviços Audiovisuais Ltda. - ME |
+| 11 | Querosene Produções Artísticas e Cinematográficas Ltda. |
+| 12 | Dilúvio Filmes Produções Artísticas Ltda. - ME |
+| 13 | Planetario Filmes Ltda. |
+| 14 | Dezenove Som e Imagens Produções Ltda. |
+| 15 | Sergio J. de Andrade |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Etanercepte</p> </td> <td> <p>2942.00.00</p> </td> <td> <p>Etanercepte 25 mg - injetável por frasco-ampola</p> <p> </p> <p>Etanercepte 50 mg - injetável por frasco-ampola</p> </td> <td> <p>3002.15.20</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>36</td><td>Etanercepte</td><td>2942.00.00</td><td>Etanercepte 25 mg - injetável por frasco-ampola<br>Etanercepte 50 mg - injetável por frasco-ampola</td><td>3002.15.20</td></tr>
+</table>
 
 ”.
 

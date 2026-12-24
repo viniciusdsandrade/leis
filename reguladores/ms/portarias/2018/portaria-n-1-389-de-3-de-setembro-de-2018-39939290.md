@@ -37,7 +37,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 18 PR 01</p></td></tr><tr><td><p>II - denominação: Hospital e Maternidade Santa Rita</p></td></tr><tr><td><p>III - CNPJ: 04.792.670/0001-49</p></td></tr><tr><td><p>IV - CNES: 2743469</p></td></tr><tr><td><p>V - endereço: Avenida Rio Branco, n° 101, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.</p></td></tr></table>
+I - Nº do SNT: 2 02 18 PR 01
+
+II - denominação: Hospital e Maternidade Santa Rita
+
+III - CNPJ: 04.792.670/0001-49
+
+IV - CNES: 2743469
+
+V - endereço: Avenida Rio Branco, n° 101, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,19 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 18 PR 01</p></td></tr><tr><td><p>II - responsável técnico: André Cosme de Oliveira , cirurgião geral e hepatologista, CRM 34993;</p><p>III - membro: José Eduardo Brasileiro Pfiffer Tomas Baldez, cirurgião geral, CRM 28929;</p></td></tr><tr><td><p>IV - membro: Tiago Mezzaroba Pelisson, cirurgião do aparelho digestivo, CRM 29441;</p><p>V - membro: Carolina Cortezzi Ribeiro do Nascimento, gastroenterologista, CRM 14945;</p></td></tr><tr><td><p>VI - membro: Guilherme de Holanda Cota, anestesiologista, CRM 35720;</p><p>VII - membro: Sanderland Tavares Gurgel, anestesiologista, CRM 17641.</p></td></tr></table>
+I - Nº do SNT 1 02 18 PR 01
+
+II - responsável técnico: André Cosme de Oliveira , cirurgião geral e hepatologista, CRM 34993;
+
+III - membro: José Eduardo Brasileiro Pfiffer Tomas Baldez, cirurgião geral, CRM 28929;
+
+IV - membro: Tiago Mezzaroba Pelisson, cirurgião do aparelho digestivo, CRM 29441;
+
+V - membro: Carolina Cortezzi Ribeiro do Nascimento, gastroenterologista, CRM 14945;
+
+VI - membro: Guilherme de Holanda Cota, anestesiologista, CRM 35720;
+
+VII - membro: Sanderland Tavares Gurgel, anestesiologista, CRM 17641.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

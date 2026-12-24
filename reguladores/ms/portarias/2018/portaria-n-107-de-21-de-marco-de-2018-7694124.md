@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.107168/2016-41</p></td><td><p>CELINO DE SOUZA SILVA</p></td><td><p>1400225</p></td><td><p>RR</p></td><td><p>BOA VISTA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.107168/2016-41 | CELINO DE SOUZA SILVA | 1400225 | RR | BOA VISTA |

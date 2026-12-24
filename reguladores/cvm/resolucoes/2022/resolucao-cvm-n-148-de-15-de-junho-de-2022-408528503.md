@@ -39,7 +39,19 @@ Incerteza sobre Tratamento de Tributos sobre o Lucro
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 23
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>6 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se a entidade considera tratamentos fiscais incertos separadamente</p></td>      <td rowspan="1" colspan="1"><p>6 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exame por autoridades fiscais</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Determinação de lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais</p></td>      <td rowspan="1" colspan="1"><p>9 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudanças em fatos e circunstâncias</p></td>      <td rowspan="1" colspan="1"><p>13 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - ORIENTAÇÃO DE APLICAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE B - DATA DE VIGÊNCIA E TRANSIÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 - 3 |
+| ALCANCE | 4 |
+| QUESTÕES | 5 |
+| CONSENSO | 6 - 14 |
+| Se a entidade considera tratamentos fiscais incertos separadamente | 6 - 7 |
+| Exame por autoridades fiscais | 8 |
+| Determinação de lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais | 9 - 12 |
+| Mudanças em fatos e circunstâncias | 13 - 14 |
+| APÊNDICE A - ORIENTAÇÃO DE APLICAÇÃO |  |
+| APÊNDICE B - DATA DE VIGÊNCIA E TRANSIÇÃO |  |
 
 Referências
 

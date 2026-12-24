@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46395/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46395/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46395"
-sha256_texto: "03723ffe5cd5601eff50a86bffe88a5e1c16a176d2ac8b94d010ae416ca1972b"
+sha256_texto: "b7de54fe3d49ccdf780d69ead620b1c8b18b2d346d8f39b75c0653a7cba0c7ef"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 52, de 26 de setembro de 2013
@@ -27,7 +27,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a
 
 Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>56.017.338/0001-00</p>    </td>    <td>    <p>SOCIEDADE HIPICA DE RIBEIRÃO    PRETO</p>    </td>    <td>    <p>12915-001120/2012-42</p>    </td>    <td>    <p>Parágrafo Único </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 56.017.338/0001-00 | SOCIEDADE HIPICA DE RIBEIRÃO PRETO | 12915-001120/2012-42 | Parágrafo Único |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

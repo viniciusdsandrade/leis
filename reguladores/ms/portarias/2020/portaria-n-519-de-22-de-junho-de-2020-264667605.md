@@ -39,9 +39,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 99 PR 21</p></td></tr><tr><td><p>I - denominação: Instituto da Visão Dr. Luiz Antonio Kuss LTDA</p></td></tr><tr><td><p>II - CNPJ: 02.551.236/0001-41</p></td></tr><tr><td><p>III - CNES: 2738384</p></td></tr><tr><td><p>IV - endereço: Rua Castro Alves, nº 1556, Bairro: Centro, Cascavel/PR, CEP: 85.801-150.</p></td></tr></table>
+Nº do SNT: 2 11 99 PR 21
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 02 PR 05</p></td></tr><tr><td><p>I - denominação: Provisão Hospital de Olhos de Maringá e Materbaby Reprod. Humana</p></td></tr><tr><td><p>II - CNPJ: 02.438.461/0001-76</p></td></tr><tr><td><p>III - CNES: 2586452</p></td></tr><tr><td><p>IV - endereço: Avenida XV de novembro, nº 1232, Bairro: Centro, Maringá/PR, CEP: 87.013-230.</p></td></tr></table>
+I - denominação: Instituto da Visão Dr. Luiz Antonio Kuss LTDA
+
+II - CNPJ: 02.551.236/0001-41
+
+III - CNES: 2738384
+
+IV - endereço: Rua Castro Alves, nº 1556, Bairro: Centro, Cascavel/PR, CEP: 85.801-150.
+
+Nº do SNT: 2 11 02 PR 05
+
+I - denominação: Provisão Hospital de Olhos de Maringá e Materbaby Reprod. Humana
+
+II - CNPJ: 02.438.461/0001-76
+
+III - CNES: 2586452
+
+IV - endereço: Avenida XV de novembro, nº 1232, Bairro: Centro, Maringá/PR, CEP: 87.013-230.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -49,9 +65,21 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 99 PR 21</p></td></tr><tr><td><p>I - responsável técnico: Norisvaldo Cesar Bressanim, oftalmologista, CRM 12295;</p></td></tr><tr><td><p>II - membro: Davi Lazarini Marques, oftalmologista, CRM 44194.</p></td></tr></table>
+Nº do SNT: 1 11 99 PR 21
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 02 PR 11</p></td></tr><tr><td><p>I - responsável técnico: Edna Emilia Gomes da Motta Almodin, oftalmologista, CRM 7500;</p></td></tr><tr><td><p>II - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059;</p></td></tr><tr><td><p>III - membro: Rodrigo Carvalho de Oliveira, oftalmologista, CRM 32575;</p></td></tr><tr><td><p>IV - membro: Flavia Motta Almodin Camin, oftalmologista, CRM 34627.</p></td></tr></table>
+I - responsável técnico: Norisvaldo Cesar Bressanim, oftalmologista, CRM 12295;
+
+II - membro: Davi Lazarini Marques, oftalmologista, CRM 44194.
+
+Nº do SNT: 1 11 02 PR 11
+
+I - responsável técnico: Edna Emilia Gomes da Motta Almodin, oftalmologista, CRM 7500;
+
+II - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059;
+
+III - membro: Rodrigo Carvalho de Oliveira, oftalmologista, CRM 32575;
+
+IV - membro: Flavia Motta Almodin Camin, oftalmologista, CRM 34627.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

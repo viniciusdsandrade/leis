@@ -47,14 +47,160 @@ DANIELA DE CARVALHO RIBEIRO
 
 Identificações Nacionais de Equipe - INE por município referente às equipes de Saúde da Família (eSF) para fins da transferência dos incentivos de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001693352</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001694189</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>290320</p></td><td><p>BARREIRAS</p></td><td><p>0001707094</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>291750</p></td><td><p>JACOBINA</p></td><td><p>0001706403</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292290</p></td><td><p>NOVA SOURE</p></td><td><p>0001708139</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292290</p></td><td><p>NOVA SOURE</p></td><td><p>0001708147</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292575</p></td><td><p>PRESIDENTE TANCREDO NEVES</p></td><td><p>0001706551</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001708260</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001708252</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001706950</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001706934</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001692771</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001706977</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001706942</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001677357</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0000212601</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001568264</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>BA</p></td><td><p>293290</p></td><td><p>VALENÇA</p></td><td><p>0001705962</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087017</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001615173</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001564250</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088021</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230523</p></td><td><p>HORIZONTE</p></td><td><p>0001707140</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230580</p></td><td><p>IPU</p></td><td><p>0001681702</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>230900</p></td><td><p>MUCAMBO</p></td><td><p>0001707329</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>231270</p></td><td><p>SENADOR POMPEU</p></td><td><p>0001708287</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>CE</p></td><td><p>231270</p></td><td><p>SENADOR POMPEU</p></td><td><p>0001708066</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>ES</p></td><td><p>320350</p></td><td><p>MONTANHA</p></td><td><p>0001701304</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>ES</p></td><td><p>320350</p></td><td><p>MONTANHA</p></td><td><p>0001701363</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>SERRA</p></td><td><p>0000285285</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>ES</p></td><td><p>320517</p></td><td><p>VILA VALÉRIO</p></td><td><p>0001703250</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>GO</p></td><td><p>520235</p></td><td><p>ARENÓPOLIS</p></td><td><p>0001708279</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>GO</p></td><td><p>520995</p></td><td><p>INDIARA</p></td><td><p>0001706098</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>GO</p></td><td><p>521450</p></td><td><p>NERÓPOLIS</p></td><td><p>0001704958</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>GO</p></td><td><p>521450</p></td><td><p>NERÓPOLIS</p></td><td><p>0001704974</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>GO</p></td><td><p>521450</p></td><td><p>NERÓPOLIS</p></td><td><p>0001704931</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>GO</p></td><td><p>522170</p></td><td><p>URUANA</p></td><td><p>0001700995</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>210030</p></td><td><p>ALDEIAS ALTAS</p></td><td><p>0001706810</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>210200</p></td><td><p>BOM JARDIM</p></td><td><p>0001708848</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>210510</p></td><td><p>ICATU</p></td><td><p>0001704559</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>210510</p></td><td><p>ICATU</p></td><td><p>0001704532</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>210690</p></td><td><p>MONÇÃO</p></td><td><p>0001661779</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>210830</p></td><td><p>PENALVA</p></td><td><p>0001699210</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>211102</p></td><td><p>SÃO JOÃO DO CARÚ</p></td><td><p>0001700162</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>0001706519</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>0001705970</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>0001705989</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>0001705997</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>0001706004</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>BOCAIÚVA</p></td><td><p>0001709399</p></td><td><p>Equipe de Saúde da Família</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| AM | 130260 | MANAUS | 0001693352 | Equipe de Saúde da Família |
+| AM | 130260 | MANAUS | 0001694189 | Equipe de Saúde da Família |
+| BA | 290320 | BARREIRAS | 0001707094 | Equipe de Saúde da Família |
+| BA | 291750 | JACOBINA | 0001706403 | Equipe de Saúde da Família |
+| BA | 292290 | NOVA SOURE | 0001708139 | Equipe de Saúde da Família |
+| BA | 292290 | NOVA SOURE | 0001708147 | Equipe de Saúde da Família |
+| BA | 292575 | PRESIDENTE TANCREDO NEVES | 0001706551 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001708260 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001708252 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001706950 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001706934 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001692771 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001706977 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001706942 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001677357 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0000212601 | Equipe de Saúde da Família |
+| BA | 292740 | SALVADOR | 0001568264 | Equipe de Saúde da Família |
+| BA | 293290 | VALENÇA | 0001705962 | Equipe de Saúde da Família |
+| CE | 230440 | FORTALEZA | 0000087017 | Equipe de Saúde da Família |
+| CE | 230440 | FORTALEZA | 0001615173 | Equipe de Saúde da Família |
+| CE | 230440 | FORTALEZA | 0001564250 | Equipe de Saúde da Família |
+| CE | 230440 | FORTALEZA | 0000088021 | Equipe de Saúde da Família |
+| CE | 230523 | HORIZONTE | 0001707140 | Equipe de Saúde da Família |
+| CE | 230580 | IPU | 0001681702 | Equipe de Saúde da Família |
+| CE | 230900 | MUCAMBO | 0001707329 | Equipe de Saúde da Família |
+| CE | 231270 | SENADOR POMPEU | 0001708287 | Equipe de Saúde da Família |
+| CE | 231270 | SENADOR POMPEU | 0001708066 | Equipe de Saúde da Família |
+| ES | 320350 | MONTANHA | 0001701304 | Equipe de Saúde da Família |
+| ES | 320350 | MONTANHA | 0001701363 | Equipe de Saúde da Família |
+| ES | 320500 | SERRA | 0000285285 | Equipe de Saúde da Família |
+| ES | 320517 | VILA VALÉRIO | 0001703250 | Equipe de Saúde da Família |
+| GO | 520235 | ARENÓPOLIS | 0001708279 | Equipe de Saúde da Família |
+| GO | 520995 | INDIARA | 0001706098 | Equipe de Saúde da Família |
+| GO | 521450 | NERÓPOLIS | 0001704958 | Equipe de Saúde da Família |
+| GO | 521450 | NERÓPOLIS | 0001704974 | Equipe de Saúde da Família |
+| GO | 521450 | NERÓPOLIS | 0001704931 | Equipe de Saúde da Família |
+| GO | 522170 | URUANA | 0001700995 | Equipe de Saúde da Família |
+| MA | 210030 | ALDEIAS ALTAS | 0001706810 | Equipe de Saúde da Família |
+| MA | 210200 | BOM JARDIM | 0001708848 | Equipe de Saúde da Família |
+| MA | 210510 | ICATU | 0001704559 | Equipe de Saúde da Família |
+| MA | 210510 | ICATU | 0001704532 | Equipe de Saúde da Família |
+| MA | 210690 | MONÇÃO | 0001661779 | Equipe de Saúde da Família |
+| MA | 210830 | PENALVA | 0001699210 | Equipe de Saúde da Família |
+| MA | 211102 | SÃO JOÃO DO CARÚ | 0001700162 | Equipe de Saúde da Família |
+| MA | 211130 | SÃO LUÍS | 0001706519 | Equipe de Saúde da Família |
+| MA | 211130 | SÃO LUÍS | 0001705970 | Equipe de Saúde da Família |
+| MA | 211130 | SÃO LUÍS | 0001705989 | Equipe de Saúde da Família |
+| MA | 211130 | SÃO LUÍS | 0001705997 | Equipe de Saúde da Família |
+| MA | 211130 | SÃO LUÍS | 0001706004 | Equipe de Saúde da Família |
+| MG | 310730 | BOCAIÚVA | 0001709399 | Equipe de Saúde da Família |
 
-<table><tr></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>BOCAIÚVA</p></td><td><p>0001709372</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>BOCAIÚVA</p></td><td><p>0001709364</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>BOCAIÚVA</p></td><td><p>0001709321</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>311230</p></td><td><p>CAPELINHA</p></td><td><p>0001705326</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>311510</p></td><td><p>CÁSSIA</p></td><td><p>0001705318</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>0001706268</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>0001706411</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>313005</p></td><td><p>ICARAÍ DE MINAS</p></td><td><p>0001706101</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>0001643800</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>0001643797</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>0001643754</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>0001643770</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>0001643789</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>SANTA LUZIA</p></td><td><p>0001706179</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>SANTA LUZIA</p></td><td><p>0001706160</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>SANTA LUZIA</p></td><td><p>0001706152</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>SANTA LUZIA</p></td><td><p>0001706136</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>SANTA LUZIA</p></td><td><p>0001706128</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001707892</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001705792</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0000440019</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001706543</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001706535</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001705814</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>0001709003</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>0001709011</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PA</p></td><td><p>150170</p></td><td><p>BRAGANÇA</p></td><td><p>0001634941</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PE</p></td><td><p>260020</p></td><td><p>AFRÂNIO</p></td><td><p>0001701231</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PE</p></td><td><p>260020</p></td><td><p>AFRÂNIO</p></td><td><p>0001701223</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PE</p></td><td><p>260020</p></td><td><p>AFRÂNIO</p></td><td><p>0001706144</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001505998</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001574396</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0000381152</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001486543</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001505971</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0000382388</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>411295</p></td><td><p>JURANDA</p></td><td><p>0001699296</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>LONDRINA</p></td><td><p>0000389137</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>LONDRINA</p></td><td><p>0000389455</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>412100</p></td><td><p>QUERÊNCIA DO NORTE</p></td><td><p>0000395145</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>412150</p></td><td><p>REBOUÇAS</p></td><td><p>0001699229</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>PR</p></td><td><p>412770</p></td><td><p>TOLEDO</p></td><td><p>0001619632</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>BELFORD ROXO</p></td><td><p>0000289035</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>MESQUITA</p></td><td><p>0001707191</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>MESQUITA</p></td><td><p>0001708090</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>MESQUITA</p></td><td><p>0001707876</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td><p>0001596985</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>0001530305</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>0001467131</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RO</p></td><td><p>110147</p></td><td><p>PRIMAVERA DE RONDÔNIA</p></td><td><p>0000003921</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RR</p></td><td><p>140020</p></td><td><p>CARACARAÍ</p></td><td><p>0001698893</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RS</p></td><td><p>430410</p></td><td><p>CAMPOS BORGES</p></td><td><p>0001578286</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>RS</p></td><td><p>432162</p></td><td><p>TRAVESSEIRO</p></td><td><p>0000436348</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420290</p></td><td><p>BRUSQUE</p></td><td><p>0001708058</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405906</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405884</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405523</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405515</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405442</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405566</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>421150</p></td><td><p>NOVA TRENTO</p></td><td><p>0001695428</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>421180</p></td><td><p>OURO</p></td><td><p>0001706020</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>PALHOÇA</p></td><td><p>0001549723</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>421400</p></td><td><p>PRESIDENTE GETÚLIO</p></td><td><p>0001701622</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SC</p></td><td><p>421400</p></td><td><p>PRESIDENTE GETÚLIO</p></td><td><p>0001701630</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SE</p></td><td><p>280490</p></td><td><p>PACATUBA</p></td><td><p>0001701495</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>0000331694</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>0000331341</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>351910</p></td><td><p>IACANGA</p></td><td><p>0001709259</p></td><td><p>Equipe de Saúde da Família</p></td></tr></table>
+| MG | 310730 | BOCAIÚVA | 0001709372 | Equipe de Saúde da Família |
+| --- | --- | --- | --- | --- |
+| MG | 310730 | BOCAIÚVA | 0001709364 | Equipe de Saúde da Família |
+| MG | 310730 | BOCAIÚVA | 0001709321 | Equipe de Saúde da Família |
+| MG | 311230 | CAPELINHA | 0001705326 | Equipe de Saúde da Família |
+| MG | 311510 | CÁSSIA | 0001705318 | Equipe de Saúde da Família |
+| MG | 311860 | CONTAGEM | 0001706268 | Equipe de Saúde da Família |
+| MG | 311860 | CONTAGEM | 0001706411 | Equipe de Saúde da Família |
+| MG | 313005 | ICARAÍ DE MINAS | 0001706101 | Equipe de Saúde da Família |
+| MG | 313130 | IPATINGA | 0001643800 | Equipe de Saúde da Família |
+| MG | 313130 | IPATINGA | 0001643797 | Equipe de Saúde da Família |
+| MG | 313130 | IPATINGA | 0001643754 | Equipe de Saúde da Família |
+| MG | 313130 | IPATINGA | 0001643770 | Equipe de Saúde da Família |
+| MG | 313130 | IPATINGA | 0001643789 | Equipe de Saúde da Família |
+| MG | 315780 | SANTA LUZIA | 0001706179 | Equipe de Saúde da Família |
+| MG | 315780 | SANTA LUZIA | 0001706160 | Equipe de Saúde da Família |
+| MG | 315780 | SANTA LUZIA | 0001706152 | Equipe de Saúde da Família |
+| MG | 315780 | SANTA LUZIA | 0001706136 | Equipe de Saúde da Família |
+| MG | 315780 | SANTA LUZIA | 0001706128 | Equipe de Saúde da Família |
+| MS | 500270 | CAMPO GRANDE | 0001707892 | Equipe de Saúde da Família |
+| MS | 500270 | CAMPO GRANDE | 0001705792 | Equipe de Saúde da Família |
+| MS | 500270 | CAMPO GRANDE | 0000440019 | Equipe de Saúde da Família |
+| MS | 500270 | CAMPO GRANDE | 0001706543 | Equipe de Saúde da Família |
+| MS | 500270 | CAMPO GRANDE | 0001706535 | Equipe de Saúde da Família |
+| MS | 500270 | CAMPO GRANDE | 0001705814 | Equipe de Saúde da Família |
+| MT | 510340 | CUIABÁ | 0001709003 | Equipe de Saúde da Família |
+| MT | 510340 | CUIABÁ | 0001709011 | Equipe de Saúde da Família |
+| PA | 150170 | BRAGANÇA | 0001634941 | Equipe de Saúde da Família |
+| PE | 260020 | AFRÂNIO | 0001701231 | Equipe de Saúde da Família |
+| PE | 260020 | AFRÂNIO | 0001701223 | Equipe de Saúde da Família |
+| PE | 260020 | AFRÂNIO | 0001706144 | Equipe de Saúde da Família |
+| PR | 410690 | CURITIBA | 0001505998 | Equipe de Saúde da Família |
+| PR | 410690 | CURITIBA | 0001574396 | Equipe de Saúde da Família |
+| PR | 410690 | CURITIBA | 0000381152 | Equipe de Saúde da Família |
+| PR | 410690 | CURITIBA | 0001486543 | Equipe de Saúde da Família |
+| PR | 410690 | CURITIBA | 0001505971 | Equipe de Saúde da Família |
+| PR | 410690 | CURITIBA | 0000382388 | Equipe de Saúde da Família |
+| PR | 411295 | JURANDA | 0001699296 | Equipe de Saúde da Família |
+| PR | 411370 | LONDRINA | 0000389137 | Equipe de Saúde da Família |
+| PR | 411370 | LONDRINA | 0000389455 | Equipe de Saúde da Família |
+| PR | 412100 | QUERÊNCIA DO NORTE | 0000395145 | Equipe de Saúde da Família |
+| PR | 412150 | REBOUÇAS | 0001699229 | Equipe de Saúde da Família |
+| PR | 412770 | TOLEDO | 0001619632 | Equipe de Saúde da Família |
+| RJ | 330045 | BELFORD ROXO | 0000289035 | Equipe de Saúde da Família |
+| RJ | 330285 | MESQUITA | 0001707191 | Equipe de Saúde da Família |
+| RJ | 330285 | MESQUITA | 0001708090 | Equipe de Saúde da Família |
+| RJ | 330285 | MESQUITA | 0001707876 | Equipe de Saúde da Família |
+| RJ | 330455 | RIO DE JANEIRO | 0001596985 | Equipe de Saúde da Família |
+| RN | 240810 | NATAL | 0001530305 | Equipe de Saúde da Família |
+| RN | 240810 | NATAL | 0001467131 | Equipe de Saúde da Família |
+| RO | 110147 | PRIMAVERA DE RONDÔNIA | 0000003921 | Equipe de Saúde da Família |
+| RR | 140020 | CARACARAÍ | 0001698893 | Equipe de Saúde da Família |
+| RS | 430410 | CAMPOS BORGES | 0001578286 | Equipe de Saúde da Família |
+| RS | 432162 | TRAVESSEIRO | 0000436348 | Equipe de Saúde da Família |
+| SC | 420290 | BRUSQUE | 0001708058 | Equipe de Saúde da Família |
+| SC | 420540 | FLORIANÓPOLIS | 0000405906 | Equipe de Saúde da Família |
+| SC | 420540 | FLORIANÓPOLIS | 0000405884 | Equipe de Saúde da Família |
+| SC | 420540 | FLORIANÓPOLIS | 0000405523 | Equipe de Saúde da Família |
+| SC | 420540 | FLORIANÓPOLIS | 0000405515 | Equipe de Saúde da Família |
+| SC | 420540 | FLORIANÓPOLIS | 0000405442 | Equipe de Saúde da Família |
+| SC | 420540 | FLORIANÓPOLIS | 0000405566 | Equipe de Saúde da Família |
+| SC | 421150 | NOVA TRENTO | 0001695428 | Equipe de Saúde da Família |
+| SC | 421180 | OURO | 0001706020 | Equipe de Saúde da Família |
+| SC | 421190 | PALHOÇA | 0001549723 | Equipe de Saúde da Família |
+| SC | 421400 | PRESIDENTE GETÚLIO | 0001701622 | Equipe de Saúde da Família |
+| SC | 421400 | PRESIDENTE GETÚLIO | 0001701630 | Equipe de Saúde da Família |
+| SE | 280490 | PACATUBA | 0001701495 | Equipe de Saúde da Família |
+| SP | 351880 | GUARULHOS | 0000331694 | Equipe de Saúde da Família |
+| SP | 351880 | GUARULHOS | 0000331341 | Equipe de Saúde da Família |
+| SP | 351910 | IACANGA | 0001709259 | Equipe de Saúde da Família |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>351940</p></td><td><p>IBIRÁ</p></td><td><p>0001708767</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>352510</p></td><td><p>JARDINÓPOLIS</p></td><td><p>0000336157</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>352680</p></td><td><p>LENÇÓIS PAULISTA</p></td><td><p>0001696408</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>352850</p></td><td><p>MAIRIPORÃ</p></td><td><p>0001582119</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>0001540645</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>0001506676</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>353282</p></td><td><p>NOVA CAMPINA</p></td><td><p>0001706829</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>353300</p></td><td><p>NOVA GRANADA</p></td><td><p>0001705881</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td><p>0001607944</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>353990</p></td><td><p>POLONI</p></td><td><p>0001706675</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>0000348473</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>0001559028</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>0001559036</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>0001559052</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>0001698346</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>0000348465</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>0000348945</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>0001699407</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>355400</p></td><td><p>TATUÍ</p></td><td><p>0001707027</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>SP</p></td><td><p>355400</p></td><td><p>TATUÍ</p></td><td><p>0001707035</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>ARAGUATINS</p></td><td><p>0001705199</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>ARAGUATINS</p></td><td><p>0001705180</p></td><td><p>Equipe de Saúde da Família</p></td></tr><tr><td><p>TOTAL</p></td><td><p>74 MUNICÍPIOS</p></td><td><p>141 EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr></table>
+| SP | 351940 | IBIRÁ | 0001708767 | Equipe de Saúde da Família |
+| --- | --- | --- | --- | --- |
+| SP | 352510 | JARDINÓPOLIS | 0000336157 | Equipe de Saúde da Família |
+| SP | 352680 | LENÇÓIS PAULISTA | 0001696408 | Equipe de Saúde da Família |
+| SP | 352850 | MAIRIPORÃ | 0001582119 | Equipe de Saúde da Família |
+| SP | 352940 | MAUÁ | 0001540645 | Equipe de Saúde da Família |
+| SP | 352940 | MAUÁ | 0001506676 | Equipe de Saúde da Família |
+| SP | 353282 | NOVA CAMPINA | 0001706829 | Equipe de Saúde da Família |
+| SP | 353300 | NOVA GRANADA | 0001705881 | Equipe de Saúde da Família |
+| SP | 353440 | OSASCO | 0001607944 | Equipe de Saúde da Família |
+| SP | 353990 | POLONI | 0001706675 | Equipe de Saúde da Família |
+| SP | 354410 | RIO GRANDE DA SERRA | 0000348473 | Equipe de Saúde da Família |
+| SP | 354410 | RIO GRANDE DA SERRA | 0001559028 | Equipe de Saúde da Família |
+| SP | 354410 | RIO GRANDE DA SERRA | 0001559036 | Equipe de Saúde da Família |
+| SP | 354410 | RIO GRANDE DA SERRA | 0001559052 | Equipe de Saúde da Família |
+| SP | 354410 | RIO GRANDE DA SERRA | 0001698346 | Equipe de Saúde da Família |
+| SP | 354410 | RIO GRANDE DA SERRA | 0000348465 | Equipe de Saúde da Família |
+| SP | 354580 | SANTA BÁRBARA D'OESTE | 0000348945 | Equipe de Saúde da Família |
+| SP | 354870 | SÃO BERNARDO DO CAMPO | 0001699407 | Equipe de Saúde da Família |
+| SP | 355400 | TATUÍ | 0001707027 | Equipe de Saúde da Família |
+| SP | 355400 | TATUÍ | 0001707035 | Equipe de Saúde da Família |
+| TO | 170220 | ARAGUATINS | 0001705199 | Equipe de Saúde da Família |
+| TO | 170220 | ARAGUATINS | 0001705180 | Equipe de Saúde da Família |
+| TOTAL | 74 MUNICÍPIOS | 141 EQUIPES DE SAÚDE DA FAMÍLIA |  |  |
 
 ## ANEXO II
 
 Identificações Nacionais de Equipe - INE por município referente às equipes de Consultório na Rua (eCR) para fins da transferência dos incentivos de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>SERRA</p></td><td><p>0001708872</p></td><td><p>Equipe de Consultório na Rua</p></td></tr><tr><td><p>TOTAL</p></td><td><p>01 MUNICÍPIO</p></td><td><p>01 EQUIPE DE CONSULTÓRIO NA RUA</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| ES | 320500 | SERRA | 0001708872 | Equipe de Consultório na Rua |
+| TOTAL | 01 MUNICÍPIO | 01 EQUIPE DE CONSULTÓRIO NA RUA |  |  |

@@ -27,14 +27,21 @@ Publicado no DOU de 20.02.15.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ASA - ASSESSORIA SUPORTE AUTOMAÇÃO LTDA</p> </td> <td> <p>03.565.982/0001-57</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0302015, nome: ASAsys Informatica  , versão: 9.0.0 , código MD-5:</p> <p>A9B360B7E6A01A97E8A48372AA0C3C89 *PLJECF</p> </td> </tr><tr><td> <p>FOTOLAB INFORMÁTICA LTDA.</p> </td> <td> <p>02.290.397/0001-29</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1812014, nome: KEEPSHOP  , versão: 2014-2015 , código MD-5:</p> <p>79BBDACCCA38073D2538C4E55CBE59E5 *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ASA - ASSESSORIA SUPORTE AUTOMAÇÃO LTDA | 03.565.982/0001-57 | Laudo de Análise Funcional de PAF-ECF número: POL0302015, nome: ASAsys Informatica , versão: 9.0.0 , código MD-5:<br>A9B360B7E6A01A97E8A48372AA0C3C89 \*PLJECF |
+| FOTOLAB INFORMÁTICA LTDA. | 02.290.397/0001-29 | Laudo de Análise Funcional de PAF-ECF número: POL1812014, nome: KEEPSHOP , versão: 2014-2015 , código MD-5:<br>79BBDACCCA38073D2538C4E55CBE59E5 \*CAIXA |
 
 2\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SHIMADA ESTÁBILE &amp; CIA LTDA - ME</p> </td> <td> <p> </p> <p>37.225.562/0001-43</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0012015, nome: SAFI Caixa  , versão: 1.2.0.0 , código MD-5:</p> <p>703909CD17F1630B858562340D39DE2A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SHIMADA ESTÁBILE &amp; CIA LTDA - ME | 37.225.562/0001-43 | Laudo de Análise Funcional de PAF-ECF número: UDB0012015, nome: SAFI Caixa , versão: 1.2.0.0 , código MD-5:<br>703909CD17F1630B858562340D39DE2A |
 
 3\. Instituto de Tecnologia do Paraná - Tecpar
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SISPLAN SISTEMAS E PLANEJAMENTO LTDA - ME</p> </td> <td> <p> </p> <p>04.071.299/0001-26</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0052015, nome: Sisplan LojaPAF, versão: 2.11.50, código MD-5:</p> <p>57CBAFD2D78F5E402E2B3E90A0D6D3A4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SISPLAN SISTEMAS E PLANEJAMENTO LTDA - ME | 04.071.299/0001-26 | Laudo de Análise Funcional de PAF-ECF número TEC0052015, nome: Sisplan LojaPAF, versão: 2.11.50, código MD-5:<br>57CBAFD2D78F5E402E2B3E90A0D6D3A4 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

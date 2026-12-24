@@ -133,4 +133,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Florêncio Queiroz Neto</p></td><td><p>CPF: 035.553.126-77</p></td></tr><tr><td><p>Representante legal: José Pedro Andrade</p></td><td><p>CPF: 026.624.108-50</p></td></tr><tr><td><p>Responsável técnico: Eduardo Henrique Silva Souza</p></td><td><p>CPF: 050.791.996-36</p></td></tr><tr><td><p>Contador: Renato Alberto Paula do Carmo</p></td><td><p>CPF: 014.659.826-12</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>77.070.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>11.700.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>230.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>89.000.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>69.941.030,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>10.617.750,00</p></td></tr><tr><td><p>Outros</p></td><td><p>208.730,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>80.767.510,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2023 a 1º de novembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Florêncio Queiroz Neto | CPF: 035.553.126-77 |
+| Representante legal: José Pedro Andrade | CPF: 026.624.108-50 |
+| Responsável técnico: Eduardo Henrique Silva Souza | CPF: 050.791.996-36 |
+| Contador: Renato Alberto Paula do Carmo | CPF: 014.659.826-12 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 77.070.000,00 |
+| Serviços | 11.700.000,00 |
+| Outros | 230.000,00 |
+| Total (1) | 89.000.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 69.941.030,00 |
+| Serviços | 10.617.750,00 |
+| Outros | 208.730,00 |
+| Total (2) | 80.767.510,00 |
+| Período de execução do projeto: De 1º de maio de 2023 a 1º de novembro de 2024. |  |

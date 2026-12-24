@@ -29,8 +29,14 @@ Jadir Jose Pela
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Atendimento Educacional Especializado (AEE)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0009350</p></td>      <td rowspan="1" colspan="1"><p>LAÍS PERPETUO COLOMBO</p></td>      <td rowspan="1" colspan="1"><p>75,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Atendimento Educacional Especializado (AEE) |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0009350 | LAÍS PERPETUO COLOMBO | 75,60 | 4º |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Atendimento Educacional Especializado (AEE)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003330</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA TEIXEIRA MOSCHEN LIEVORE</p></td>      <td rowspan="1" colspan="1"><p>74,94</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Atendimento Educacional Especializado (AEE) |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0003330 | PATRÍCIA TEIXEIRA MOSCHEN LIEVORE | 74,94 | 4º |

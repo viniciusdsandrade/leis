@@ -27,14 +27,24 @@ baixado_em: 2026-11-28
 
 1\. CentroUniversitário Filadélfia – UNIFIL
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Certtus  Sistemas Automotivos Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      00.477.660/0001-68      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de  PAF-ECF número IFL0492012, nome: Certtus Plus, versão: 201202, código MD-5: 22a203f6dbbda0b9960869f505501d3f      </strong></p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Consisanet Sistemas  de Informação Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      07.784.629/0001-19      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de  PAF-ECF número IFL0532012, nome: PAFNET, versão: 2.0, código MD-5: 090FE716FB7A61D0F1B4F58165F15FE1      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Certtus Sistemas Automotivos Ltda** | **00.477.660/0001-68** | **Laudo de Análise Funcional de PAF-ECF número IFL0492012, nome: Certtus Plus, versão: 201202, código MD-5: 22a203f6dbbda0b9960869f505501d3f** |
+| **Consisanet Sistemas de Informação Ltda** | **07.784.629/0001-19** | **Laudo de Análise Funcional de PAF-ECF número IFL0532012, nome: PAFNET, versão: 2.0, código MD-5: 090FE716FB7A61D0F1B4F58165F15FE1** |
 
 **2.** Fundação Universidade Regional de Blumenau – FURB
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Intelidata Informática  Ltda      </p><p></p>            </td>   <td>    <p>           01.212.344/0001-27      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0752012, nome: UNIPAF, versão:  4.12.1, código MD-5: df719559820eefad7ae086fca037cb2c      </p><p></p>            </td>  </tr><tr><td>    <p>           Soft N Comercio de Informatica  Ltda      </p><p></p>            </td>   <td>    <p>           10.225.005/0001-76      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0762012, nome: N PAF ECF, versão:  13.1.0, código MD-5: 952573e53fbe223678c6d92e10cda301      </p><p></p>            </td>  </tr><tr><td>    <p>           CIA Latino Americana  de Medicamentos      </p><p></p>            </td>   <td>    <p>           84.683.481/0001-77      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0742012, nome: Sistema Caixa,  versão: 11.00, código MD-5: d9d841b67b9b8ac8748d6a40ad1e4874      </p><p></p>            </td>  </tr><tr><td>    <p>           JJW Informática Ltda      </p><p></p>            </td>   <td>    <p>           82.161.035/0001-77      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0772012, nome: JJW XP, versão: 3.2,  código MD-0189e1d8fc9ddb9bb972650ca2d34c9f      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Intelidata Informática Ltda | 01.212.344/0001-27 | Laudo de Análise Funcional de PAF-ECF número URB0752012, nome: UNIPAF, versão: 4.12.1, código MD-5: df719559820eefad7ae086fca037cb2c |
+| Soft N Comercio de Informatica Ltda | 10.225.005/0001-76 | Laudo de Análise Funcional de PAF-ECF número URB0762012, nome: N PAF ECF, versão: 13.1.0, código MD-5: 952573e53fbe223678c6d92e10cda301 |
+| CIA Latino Americana de Medicamentos | 84.683.481/0001-77 | Laudo de Análise Funcional de PAF-ECF número URB0742012, nome: Sistema Caixa, versão: 11.00, código MD-5: d9d841b67b9b8ac8748d6a40ad1e4874 |
+| JJW Informática Ltda | 82.161.035/0001-77 | Laudo de Análise Funcional de PAF-ECF número URB0772012, nome: JJW XP, versão: 3.2, código MD-0189e1d8fc9ddb9bb972650ca2d34c9f |
 
 3.Universidade Católica Dom Bosco – UDB
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Gelson  Cappellesso - Eireli      </strong></p><p></p>            </td>   <td>    <p>     <strong>      02.598.276/0001-49      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de PAF-ECF número UDB0142012, nome:  ATENDPAF, versão: 2.5, código MD-5:      </strong></p><p></p>             <p>     <strong>      EC7CC68C8D9EA53F99A46D39A862C5FE      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Gelson Cappellesso - Eireli** | **02.598.276/0001-49** | **Laudo de Análise Funcional de PAF-ECF número UDB0142012, nome: ATENDPAF, versão: 2.5, código MD-5:**<br>**EC7CC68C8D9EA53F99A46D39A862C5FE** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

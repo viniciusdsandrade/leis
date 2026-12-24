@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Databit Tecnologia E Sistemas Ltda.</p> </td> <td> <p>00.650.512/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0262013, nome: Datashop, versão: 3.03, código MD-5: 0365E54B4773D690CF182716D58B07E1 *DATASHOP</p> </td> </tr><tr><td> <p>Paulo Ricardo Rabello Cardoso - ME</p> </td> <td> <p>41.747.429/0001-24</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL5562012, nome: WIN-PDV, versão: 3.0, código MD-5: 56B0BD8EE434F45CD4CFA3FBE95E0BFE *CAIXA</p> </td> </tr><tr><td> <p>PDV Automação Comercial Ltda.</p> </td> <td> <p>04.282.740/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0222013, nome: Flash PDV, versão: 6.05, código MD-5: 139807F252FAB7F11D196B7010F6DFBD * FPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Databit Tecnologia E Sistemas Ltda. | 00.650.512/0001-01 | Laudo de Análise Funcional de PAF-ECF número POL0262013, nome: Datashop, versão: 3.03, código MD-5: 0365E54B4773D690CF182716D58B07E1 \*DATASHOP |
+| Paulo Ricardo Rabello Cardoso - ME | 41.747.429/0001-24 | Laudo de Análise Funcional de PAF-ECF número POL5562012, nome: WIN-PDV, versão: 3.0, código MD-5: 56B0BD8EE434F45CD4CFA3FBE95E0BFE \*CAIXA |
+| PDV Automação Comercial Ltda. | 04.282.740/0001-19 | Laudo de Análise Funcional de PAF-ECF número POL0222013, nome: Flash PDV, versão: 6.05, código MD-5: 139807F252FAB7F11D196B7010F6DFBD \* FPDV |
 
 2\. Fundação Universidade Regional de Blumenau – FURB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Knopf Informática Ltda</p> </td> <td> <p>07.618.005/0001-21</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número URB0082013, nome: Visual Manager – Frente de Caixa, versão: 3.1.20, código MD-5: ac7b7b89fb306cf77daa6d3f9f80b39b</p> </td> </tr><tr><td> <p>Datamais Sistemas Ltda</p> </td> <td> <p>01.470.919/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número URB0092013, nome: SGCA, versão: 2.3.0.0, código MD-5: ab4af0b271677aee3a1a6afee1ca057f</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Knopf Informática Ltda | 07.618.005/0001-21 | Laudo de Análise Funcional de PAF-ECF número URB0082013, nome: Visual Manager – Frente de Caixa, versão: 3.1.20, código MD-5: ac7b7b89fb306cf77daa6d3f9f80b39b |
+| Datamais Sistemas Ltda | 01.470.919/0001-01 | Laudo de Análise Funcional de PAF-ECF número URB0092013, nome: SGCA, versão: 2.3.0.0, código MD-5: ab4af0b271677aee3a1a6afee1ca057f |
 
 3\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Terasoft Sistemas em Informática LTDA</p> </td> <td> <p>09.020.312/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0052013, nome: SysPAF, versão: 2.1.1, código: MD-5: 0ed78eb45092ff14652b7512eea176ae</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Terasoft Sistemas em Informática LTDA | 09.020.312/0001-31 | Laudo de Análise Funcional de PAF-ECF número: IFL0052013, nome: SysPAF, versão: 2.1.1, código: MD-5: 0ed78eb45092ff14652b7512eea176ae |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

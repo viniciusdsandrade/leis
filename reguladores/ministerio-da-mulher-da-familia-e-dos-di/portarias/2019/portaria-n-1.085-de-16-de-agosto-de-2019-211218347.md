@@ -29,4 +29,111 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>classificação</p></td><td><p>CPF</p></td><td><p>Município</p></td><td><p>Unidade de Lotação</p></td></tr><tr><td><p>267</p></td><td><p>418.623.158-33</p></td><td><p>BRASÍLIA-DF</p></td><td><p>SEDE</p></td></tr><tr><td><p>268</p></td><td><p>052.010.813-20</p></td><td><p>FORTALEZA-CE</p></td><td><p>CR-NE-II</p></td></tr><tr><td><p>269</p></td><td><p>380.200.818-95</p></td><td><p>BRASÍLIA-DF</p></td><td><p>SEDE</p></td></tr><tr><td><p>270</p></td><td><p>032.365.415-04</p></td><td><p>CUIABÁ-MT</p></td><td><p>CENTRO IKUIAPÁ/MI</p></td></tr><tr><td><p>271</p></td><td><p>107.759.637-55</p></td><td><p>PONTA PORÃ-MS</p></td><td><p>CR-PPA</p></td></tr><tr><td><p>272</p></td><td><p>229.335.848-83</p></td><td><p>BRASNORTE-MT</p></td><td><p>CTL EM BRASNORTE</p></td></tr><tr><td><p>273</p></td><td><p>090.997.814-07</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>274</p></td><td><p>112.075.228-05</p></td><td><p>ARIPUANÃ-MT</p></td><td><p>CTL EM ARIPUANÃ I</p></td></tr><tr><td><p>275</p></td><td><p>756.324.622-34</p></td><td><p>PONTA PORÃ-MS</p></td><td><p>CR-PPA</p></td></tr><tr><td><p>276</p></td><td><p>036.917.859-99</p></td><td><p>GUAÍRA-PR</p></td><td><p>CTL EM GUAÍRA</p></td></tr><tr><td><p>277</p></td><td><p>980.761.402-34</p></td><td><p>GUAÍRA-PR</p></td><td><p>CTL EM GUAÍRA</p></td></tr><tr><td><p>278</p></td><td><p>037.157.166-90</p></td><td><p>PARINTINS-AM</p></td><td><p>CTL EM PARINTINS</p></td></tr><tr><td><p>279</p></td><td><p>290.276.458-84</p></td><td><p>BOA VISTA-RR</p></td><td><p>CFPE-YANOMAMI</p></td></tr><tr><td><p>280</p></td><td><p>008.241.393-21</p></td><td><p>CACOAL-RO</p></td><td><p>CR-CAC</p></td></tr><tr><td><p>281</p></td><td><p>018.846.143-45</p></td><td><p>PONTA PORÃ-MS</p></td><td><p>CR-PPA</p></td></tr><tr><td><p>282</p></td><td><p>014.440.676-48</p></td><td><p>OIAPOQUE-AP</p></td><td><p>CTL EM OIAPOQUE IV</p></td></tr><tr><td><p>283</p></td><td><p>287.949.138-03</p></td><td><p>PRIMAVERA DO LESTE-MT</p></td><td><p>CTL EM PRIMAVERA DO LESTE II</p></td></tr><tr><td><p>284</p></td><td><p>378.972.498-08</p></td><td><p>EIRUNEPÉ-AM</p></td><td><p>CTL EM EIRUNEPÉ</p></td></tr><tr><td><p>285</p></td><td><p>042.933.561-00</p></td><td><p>DOURADOS-MS</p></td><td><p>CR-DOU</p></td></tr><tr><td><p>286</p></td><td><p>049.804.076-33</p></td><td><p>PONTA PORÃ-MS</p></td><td><p>CR-PPA</p></td></tr><tr><td><p>287</p></td><td><p>268.533.198-00</p></td><td><p>PONTA PORÃ-MS</p></td><td><p>CR-PPA</p></td></tr><tr><td><p>288</p></td><td><p>732.608.862-49</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>289</p></td><td><p>135.875.897-20</p></td><td><p>NOVA XAVANTINA-MT</p></td><td><p>CTL EM NOVA XAVANTINA II</p></td></tr><tr><td><p>290</p></td><td><p>032.267.631-21</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>291</p></td><td><p>016.013.861-25</p></td><td><p>ANTÔNIO JOÃO-MS</p></td><td><p>CTL EM ANTÔNIO JOÃO</p></td></tr><tr><td><p>292</p></td><td><p>016.856.696-62</p></td><td><p>SÃO GABRIEL DA CACHOEIRA-AM</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>293</p></td><td><p>079.944.897-45</p></td><td><p>HUMAITÁ-AM</p></td><td><p>CR-MAD</p></td></tr><tr><td><p>294</p></td><td><p>135.145.037-96</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>295</p></td><td><p>071.054.266-67</p></td><td><p>HUMAITÁ-AM</p></td><td><p>CR-MAD</p></td></tr><tr><td><p>296</p></td><td><p>014.346.143-52</p></td><td><p>RIO BRANCO-AC</p></td><td><p>CR-APUR</p></td></tr><tr><td><p>297</p></td><td><p>068.711.324-57</p></td><td><p>CACOAL-RO</p></td><td><p>CR-CAC</p></td></tr><tr><td><p>298</p></td><td><p>090.047.746-61</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>299</p></td><td><p>886.264.401-97</p></td><td><p>JI-PARANÁ-RO</p></td><td><p>CR-JPR</p></td></tr><tr><td><p>300</p></td><td><p>070.166.874-14</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>301</p></td><td><p>913.510.142-34</p></td><td><p>LÁBREA-AM</p></td><td><p>CFPE-MAD-PUR</p></td></tr><tr><td><p>302</p></td><td><p>091.703.826-62</p></td><td><p>SÃO FÉLIX DO XINGU-PA</p></td><td><p>CTL EM SÃO FÉLIX DO XINGU I</p></td></tr><tr><td><p>303</p></td><td><p>723.969.701-00</p></td><td><p>CANARANA-MT</p></td><td><p>CR-XIN</p></td></tr><tr><td><p>304</p></td><td><p>132.338.437-55</p></td><td><p>CACOAL-RO</p></td><td><p>CR-CAC</p></td></tr><tr><td><p>305</p></td><td><p>095.175.146-89</p></td><td><p>TEFÉ-AM</p></td><td><p>CTL EM TEFÉ</p></td></tr><tr><td><p>306</p></td><td><p>555.062.163-00</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>307</p></td><td><p>084.180.666-79</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>308</p></td><td><p>050.453.389-43</p></td><td><p>JI-PARANÁ-RO</p></td><td><p>CFPE-URU-EU-WAU-WAU</p></td></tr><tr><td><p>309</p></td><td><p>037.472.231-50</p></td><td><p>CAMPO NOVO DO PARECIS-MT</p></td><td><p>CTL EM CAMPO NOVO DO PARECIS</p></td></tr><tr><td><p>310</p></td><td><p>259.340.708-51</p></td><td><p>ATALAIA DO NORTE-AM</p></td><td><p>CFPE-VJ</p></td></tr><tr><td><p>311</p></td><td><p>014.404.051-40</p></td><td><p>COLÍDER-MT</p></td><td><p>CR NMT</p></td></tr><tr><td><p>312</p></td><td><p>047.015.329-67</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>313</p></td><td><p>012.801.826-79</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>314</p></td><td><p>129.355.017-56</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>315</p></td><td><p>433.743.523-91</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>316</p></td><td><p>043.638.429-97</p></td><td><p>COLÍDER-MT</p></td><td><p>CR NMT</p></td></tr><tr><td><p>317</p></td><td><p>018.234.675-71</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>318</p></td><td><p>325.071.938-24</p></td><td><p>LÁBREA-AM</p></td><td><p>CR-MPUR</p></td></tr><tr><td><p>319</p></td><td><p>043.931.769-01</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>320</p></td><td><p>061.921.316-78</p></td><td><p>BRASÍLIA-DF</p></td><td><p>SEDE</p></td></tr><tr><td><p>321</p></td><td><p>019.539.255-88</p></td><td><p>ITAITUBA-PA</p></td><td><p>CR-TPJ</p></td></tr><tr><td><p>322</p></td><td><p>054.065.727-17</p></td><td><p>ITAITUBA-PA</p></td><td><p>CR-TPJ</p></td></tr><tr><td><p>323</p></td><td><p>039.652.194-05</p></td><td><p>COLÍDER-MT</p></td><td><p>CR NMT</p></td></tr><tr><td><p>324</p></td><td><p>004.999.281-30</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>325</p></td><td><p>101.755.247-93</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>326</p></td><td><p>883.912.300-82</p></td><td><p>JUÍNA-MT</p></td><td><p>CR-NOMT</p></td></tr><tr><td><p>327</p></td><td><p>015.621.745-76</p></td><td><p>SENA MADUREIRA-AC</p></td><td><p>CTL EM SENA MADUREIRA</p></td></tr><tr><td><p>328</p></td><td><p>068.846.149-27</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>329</p></td><td><p>048.136.439-06</p></td><td><p>TUCUMÃ-PA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>330</p></td><td><p>103.817.566-61</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>331</p></td><td><p>322.536.608-09</p></td><td><p>TABATINGA-AM</p></td><td><p>CR-AS</p></td></tr><tr><td><p>332</p></td><td><p>767.519.294-04</p></td><td><p>JI-PARANÁ-RO</p></td><td><p>CFPE-URU-EU</p></td></tr><tr><td><p>333</p></td><td><p>956.009.733-49</p></td><td><p>JUÍNA-MT</p></td><td><p>CR-NOMT</p></td></tr><tr><td><p>334</p></td><td><p>003.955.940-81</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>335</p></td><td><p>010.501.310-29</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>336</p></td><td><p>388.946.738-55</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>337</p></td><td><p>783.358.922-53</p></td><td><p>SÃO GABRIEL DA CACHOEIRA-AM</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>338</p></td><td><p>013.459.395-23</p></td><td><p>GUAJARÁ-MIRIM-RO</p></td><td><p>CR-GJM</p></td></tr><tr><td><p>339</p></td><td><p>004.076.143-62</p></td><td><p>JUÍNA-MT</p></td><td><p>CR-NOMT</p></td></tr><tr><td><p>340</p></td><td><p>034.558.501-11</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>341</p></td><td><p>377.357.408-83</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>342</p></td><td><p>024.892.063-46</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>343</p></td><td><p>031.200.851-11</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>344</p></td><td><p>022.535.701-17</p></td><td><p>GUAJARÁ-MIRIM-RO</p></td><td><p>CR-GJM</p></td></tr><tr><td><p>345</p></td><td><p>027.653.849-83</p></td><td><p>TUCUMÃ-PA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>346</p></td><td><p>039.625.064-54</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>347</p></td><td><p>028.584.700-73</p></td><td><p>RIBEIRÃO CASCALHEIRA-MT</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>348</p></td><td><p>122.341.027-74</p></td><td><p>SÃO GABRIEL DA CACHOEIRA-AM</p></td><td><p>CR-RNG</p></td></tr><tr><td><p>349</p></td><td><p>037.105.791-47</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>350</p></td><td><p>983.260.581-49</p></td><td><p>JUÍNA-MT</p></td><td><p>CR-NOMT</p></td></tr><tr><td><p>351</p></td><td><p>368.346.288-43</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>352</p></td><td><p>009.005.761-97</p></td><td><p>ITAITUBA-PA</p></td><td><p>CR-TPJ</p></td></tr><tr><td><p>353</p></td><td><p>024.314.291-99</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>354</p></td><td><p>017.265.741-56</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>355</p></td><td><p>368.369.208-19</p></td><td><p>DESISTÊNCIA</p></td><td><p>DESISTÊNCIA</p></td></tr><tr><td><p>356</p></td><td><p>105.269.616-35</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>357</p></td><td><p>055.936.286-29</p></td><td><p>CANARANA-MT</p></td><td><p>CR-XIN</p></td></tr><tr><td><p>358</p></td><td><p>005.384.060-70</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>359</p></td><td><p>002.772.278-36</p></td><td><p>SÃO GABRIEL DA CACHOEIRA-AM</p></td><td><p>CR-RNG</p></td></tr><tr><td><p>360</p></td><td><p>088.110.877-40</p></td><td><p>SÃO GABRIEL DA CACHOEIRA-AM</p></td><td><p>CR-RNG</p></td></tr><tr><td><p>361</p></td><td><p>091.432.246-01</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>362</p></td><td><p>402.966.398-26</p></td><td><p>SÃO GABRIEL DA CACHOEIRA-AM</p></td><td><p>CR-RNG</p></td></tr><tr><td><p>363</p></td><td><p>284.454.418-50</p></td><td><p>RIBEIRÃO CASCALHEIRA-MT</p></td><td><p>CR-RIBCAS</p></td></tr><tr><td><p>364</p></td><td><p>018.574.701-92</p></td><td><p>COMODORO-MT</p></td><td><p>CTL EM COMODORO II</p></td></tr><tr><td><p>365</p></td><td><p>015.857.311-02</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>366</p></td><td><p>006.118.007-64</p></td><td><p>HUMAITÁ-AM</p></td><td><p>CR-MAD</p></td></tr><tr><td><p>367</p></td><td><p>642.719.782-72</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>368</p></td><td><p>017.457.051-12</p></td><td><p>CRUZEIRO DO SUL-AC</p></td><td><p>CR-JUR</p></td></tr><tr><td><p>369</p></td><td><p>036.182.016-05</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CR-CLPA</p></td></tr><tr><td><p>370</p></td><td><p>076.685.699-28</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CFPE MED XIN</p></td></tr><tr><td><p>371</p></td><td><p>196.986.071-53</p></td><td><p>CANARANA-MT</p></td><td><p>CR-XIN</p></td></tr><tr><td><p>372</p></td><td><p>127.715.357-42</p></td><td><p>ALTAMIRA-PA</p></td><td><p>CFPE MED XIN</p></td></tr></table>
+| classificação | CPF | Município | Unidade de Lotação |
+| --- | --- | --- | --- |
+| 267 | 418.623.158-33 | BRASÍLIA-DF | SEDE |
+| 268 | 052.010.813-20 | FORTALEZA-CE | CR-NE-II |
+| 269 | 380.200.818-95 | BRASÍLIA-DF | SEDE |
+| 270 | 032.365.415-04 | CUIABÁ-MT | CENTRO IKUIAPÁ/MI |
+| 271 | 107.759.637-55 | PONTA PORÃ-MS | CR-PPA |
+| 272 | 229.335.848-83 | BRASNORTE-MT | CTL EM BRASNORTE |
+| 273 | 090.997.814-07 | DESISTÊNCIA | DESISTÊNCIA |
+| 274 | 112.075.228-05 | ARIPUANÃ-MT | CTL EM ARIPUANÃ I |
+| 275 | 756.324.622-34 | PONTA PORÃ-MS | CR-PPA |
+| 276 | 036.917.859-99 | GUAÍRA-PR | CTL EM GUAÍRA |
+| 277 | 980.761.402-34 | GUAÍRA-PR | CTL EM GUAÍRA |
+| 278 | 037.157.166-90 | PARINTINS-AM | CTL EM PARINTINS |
+| 279 | 290.276.458-84 | BOA VISTA-RR | CFPE-YANOMAMI |
+| 280 | 008.241.393-21 | CACOAL-RO | CR-CAC |
+| 281 | 018.846.143-45 | PONTA PORÃ-MS | CR-PPA |
+| 282 | 014.440.676-48 | OIAPOQUE-AP | CTL EM OIAPOQUE IV |
+| 283 | 287.949.138-03 | PRIMAVERA DO LESTE-MT | CTL EM PRIMAVERA DO LESTE II |
+| 284 | 378.972.498-08 | EIRUNEPÉ-AM | CTL EM EIRUNEPÉ |
+| 285 | 042.933.561-00 | DOURADOS-MS | CR-DOU |
+| 286 | 049.804.076-33 | PONTA PORÃ-MS | CR-PPA |
+| 287 | 268.533.198-00 | PONTA PORÃ-MS | CR-PPA |
+| 288 | 732.608.862-49 | DESISTÊNCIA | DESISTÊNCIA |
+| 289 | 135.875.897-20 | NOVA XAVANTINA-MT | CTL EM NOVA XAVANTINA II |
+| 290 | 032.267.631-21 | DESISTÊNCIA | DESISTÊNCIA |
+| 291 | 016.013.861-25 | ANTÔNIO JOÃO-MS | CTL EM ANTÔNIO JOÃO |
+| 292 | 016.856.696-62 | SÃO GABRIEL DA CACHOEIRA-AM | DESISTÊNCIA |
+| 293 | 079.944.897-45 | HUMAITÁ-AM | CR-MAD |
+| 294 | 135.145.037-96 | DESISTÊNCIA | DESISTÊNCIA |
+| 295 | 071.054.266-67 | HUMAITÁ-AM | CR-MAD |
+| 296 | 014.346.143-52 | RIO BRANCO-AC | CR-APUR |
+| 297 | 068.711.324-57 | CACOAL-RO | CR-CAC |
+| 298 | 090.047.746-61 | DESISTÊNCIA | DESISTÊNCIA |
+| 299 | 886.264.401-97 | JI-PARANÁ-RO | CR-JPR |
+| 300 | 070.166.874-14 | DESISTÊNCIA | DESISTÊNCIA |
+| 301 | 913.510.142-34 | LÁBREA-AM | CFPE-MAD-PUR |
+| 302 | 091.703.826-62 | SÃO FÉLIX DO XINGU-PA | CTL EM SÃO FÉLIX DO XINGU I |
+| 303 | 723.969.701-00 | CANARANA-MT | CR-XIN |
+| 304 | 132.338.437-55 | CACOAL-RO | CR-CAC |
+| 305 | 095.175.146-89 | TEFÉ-AM | CTL EM TEFÉ |
+| 306 | 555.062.163-00 | LÁBREA-AM | CR-MPUR |
+| 307 | 084.180.666-79 | LÁBREA-AM | CR-MPUR |
+| 308 | 050.453.389-43 | JI-PARANÁ-RO | CFPE-URU-EU-WAU-WAU |
+| 309 | 037.472.231-50 | CAMPO NOVO DO PARECIS-MT | CTL EM CAMPO NOVO DO PARECIS |
+| 310 | 259.340.708-51 | ATALAIA DO NORTE-AM | CFPE-VJ |
+| 311 | 014.404.051-40 | COLÍDER-MT | CR NMT |
+| 312 | 047.015.329-67 | LÁBREA-AM | CR-MPUR |
+| 313 | 012.801.826-79 | LÁBREA-AM | CR-MPUR |
+| 314 | 129.355.017-56 | ALTAMIRA-PA | CR-CLPA |
+| 315 | 433.743.523-91 | LÁBREA-AM | CR-MPUR |
+| 316 | 043.638.429-97 | COLÍDER-MT | CR NMT |
+| 317 | 018.234.675-71 | LÁBREA-AM | CR-MPUR |
+| 318 | 325.071.938-24 | LÁBREA-AM | CR-MPUR |
+| 319 | 043.931.769-01 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 320 | 061.921.316-78 | BRASÍLIA-DF | SEDE |
+| 321 | 019.539.255-88 | ITAITUBA-PA | CR-TPJ |
+| 322 | 054.065.727-17 | ITAITUBA-PA | CR-TPJ |
+| 323 | 039.652.194-05 | COLÍDER-MT | CR NMT |
+| 324 | 004.999.281-30 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 325 | 101.755.247-93 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 326 | 883.912.300-82 | JUÍNA-MT | CR-NOMT |
+| 327 | 015.621.745-76 | SENA MADUREIRA-AC | CTL EM SENA MADUREIRA |
+| 328 | 068.846.149-27 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 329 | 048.136.439-06 | TUCUMÃ-PA | DESISTÊNCIA |
+| 330 | 103.817.566-61 | ALTAMIRA-PA | CR-CLPA |
+| 331 | 322.536.608-09 | TABATINGA-AM | CR-AS |
+| 332 | 767.519.294-04 | JI-PARANÁ-RO | CFPE-URU-EU |
+| 333 | 956.009.733-49 | JUÍNA-MT | CR-NOMT |
+| 334 | 003.955.940-81 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 335 | 010.501.310-29 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 336 | 388.946.738-55 | ALTAMIRA-PA | CR-CLPA |
+| 337 | 783.358.922-53 | SÃO GABRIEL DA CACHOEIRA-AM | DESISTÊNCIA |
+| 338 | 013.459.395-23 | GUAJARÁ-MIRIM-RO | CR-GJM |
+| 339 | 004.076.143-62 | JUÍNA-MT | CR-NOMT |
+| 340 | 034.558.501-11 | ALTAMIRA-PA | CR-CLPA |
+| 341 | 377.357.408-83 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 342 | 024.892.063-46 | ALTAMIRA-PA | CR-CLPA |
+| 343 | 031.200.851-11 | ALTAMIRA-PA | CR-CLPA |
+| 344 | 022.535.701-17 | GUAJARÁ-MIRIM-RO | CR-GJM |
+| 345 | 027.653.849-83 | TUCUMÃ-PA | DESISTÊNCIA |
+| 346 | 039.625.064-54 | DESISTÊNCIA | DESISTÊNCIA |
+| 347 | 028.584.700-73 | RIBEIRÃO CASCALHEIRA-MT | DESISTÊNCIA |
+| 348 | 122.341.027-74 | SÃO GABRIEL DA CACHOEIRA-AM | CR-RNG |
+| 349 | 037.105.791-47 | ALTAMIRA-PA | CR-CLPA |
+| 350 | 983.260.581-49 | JUÍNA-MT | CR-NOMT |
+| 351 | 368.346.288-43 | ALTAMIRA-PA | CR-CLPA |
+| 352 | 009.005.761-97 | ITAITUBA-PA | CR-TPJ |
+| 353 | 024.314.291-99 | ALTAMIRA-PA | CR-CLPA |
+| 354 | 017.265.741-56 | ALTAMIRA-PA | CR-CLPA |
+| 355 | 368.369.208-19 | DESISTÊNCIA | DESISTÊNCIA |
+| 356 | 105.269.616-35 | ALTAMIRA-PA | CR-CLPA |
+| 357 | 055.936.286-29 | CANARANA-MT | CR-XIN |
+| 358 | 005.384.060-70 | ALTAMIRA-PA | CR-CLPA |
+| 359 | 002.772.278-36 | SÃO GABRIEL DA CACHOEIRA-AM | CR-RNG |
+| 360 | 088.110.877-40 | SÃO GABRIEL DA CACHOEIRA-AM | CR-RNG |
+| 361 | 091.432.246-01 | ALTAMIRA-PA | CR-CLPA |
+| 362 | 402.966.398-26 | SÃO GABRIEL DA CACHOEIRA-AM | CR-RNG |
+| 363 | 284.454.418-50 | RIBEIRÃO CASCALHEIRA-MT | CR-RIBCAS |
+| 364 | 018.574.701-92 | COMODORO-MT | CTL EM COMODORO II |
+| 365 | 015.857.311-02 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 366 | 006.118.007-64 | HUMAITÁ-AM | CR-MAD |
+| 367 | 642.719.782-72 | ALTAMIRA-PA | CR-CLPA |
+| 368 | 017.457.051-12 | CRUZEIRO DO SUL-AC | CR-JUR |
+| 369 | 036.182.016-05 | ALTAMIRA-PA | CR-CLPA |
+| 370 | 076.685.699-28 | ALTAMIRA-PA | CFPE MED XIN |
+| 371 | 196.986.071-53 | CANARANA-MT | CR-XIN |
+| 372 | 127.715.357-42 | ALTAMIRA-PA | CFPE MED XIN |

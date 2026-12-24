@@ -179,8 +179,27 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Bruno Figueiredo Menezes</p></td><td><p>CPF: 044.199.266-86</p></td></tr><tr><td><p>Responsável técnico: Bruno Figueiredo Menezes</p></td><td><p>CPF: 044.199.266-86</p></td></tr><tr><td><p>Contador: Célio de Oliveira Junior</p></td><td><p>CPF: 736.345.066-87</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>9.116.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>6.508.420,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>17.124.420,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>8.272.770,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>6.270.450,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>16.043.220,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de abril de 2023 a 1º de setembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Bruno Figueiredo Menezes | CPF: 044.199.266-86 |
+| Responsável técnico: Bruno Figueiredo Menezes | CPF: 044.199.266-86 |
+| Contador: Célio de Oliveira Junior | CPF: 736.345.066-87 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 9.116.000,00 |
+| Serviços | 6.508.420,00 |
+| Outros | 1.500.000,00 |
+| Total (1) | 17.124.420,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 8.272.770,00 |
+| Serviços | 6.270.450,00 |
+| Outros | 1.500.000,00 |
+| Total (2) | 16.043.220,00 |
+| Período de execução do projeto: De 1º de abril de 2023 a 1º de setembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Mantiqueira Energia Ltda.</p></td><td><p>CNPJ</p><p>20.854.070/0001-14</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Mantiqueira Energia Ltda. | CNPJ<br>20.854.070/0001-14 | Participação<br>100% |

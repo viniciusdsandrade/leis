@@ -29,7 +29,9 @@ Considerando o constante dos autos do processo nº 25000.093956/2019-96, resolve
 
 UNIMED Vitória Cooperativa de Trabalho Médico - ANS n° 357391
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Ana Carolina Milanez Tom</p></td><td><p>053.145.577-70</p></td><td><p>COREN/ES 391.704</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Ana Carolina Milanez Tom | 053.145.577-70 | COREN/ES 391.704 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

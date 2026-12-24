@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52383/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52383/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52383"
-sha256_texto: "ed36671e20cdf18617023f687b567f7177ecc20dc3e76052d586f9584bbbb649"
+sha256_texto: "cfccf6724824df92fbb381194fb68503d4ac92c4734b184c3ebbe835e32cc664"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 23, de 7 de maio de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>67.718.023/0001-07</p>    </td>    <td>    <p>56.531.031/0001-23</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 67.718.023/0001-07 | 56.531.031/0001-23 | - |
+| --- | --- | --- |

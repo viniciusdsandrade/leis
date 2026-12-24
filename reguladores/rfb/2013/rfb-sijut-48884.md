@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48884/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48884"
-sha256_texto: "122b3ca8e365bd7116209da82dc334626d13aa1ac78ab6bd069439c2eb5e43f2"
+sha256_texto: "51a48ef8ce26d896b9c6c7e43bc923465b9508a3eff1e12363029bf2c55b13e5"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/POA nº 154, de 26 de dezembro de 2013
@@ -27,7 +27,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE com delegação de compe
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>   <tr>    <td>    <p>NOME    EMPRESA</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>CONSINTEX    CONSULTORIA E REPRESENTAÇÕES INTERNACIONAIS LTDA-EPP</p>    </td>    <td>    <p>94.763.174/0001-50</p>    </td>    <td>    <p>11080.729042/2013-22</p>    </td>   </tr>   <tr>    <td>    <p>MACOR    ENGENHARIA E SERVIÇOS CONSULTIVOS LTDA-EPP </p>    </td>    <td>    <p>97.340.608/0001-05</p>    </td>    <td>    <p>11080.729422/2013-67</p>    </td>   </tr>   <tr>    <td>    <p>VISÃO E    MERCADO- ANÁLISE E CONSULTORIA EMPRESARIAL LTDA</p>    </td>    <td>    <p>90.059.288/0001-62</p>    </td>    <td>    <p>11080.729427/2013-90</p>    </td>   </tr>   <tr>    <td>    <p>DALTRE    COMBUSTÍVEIS E LUBRIFICANTES LTDA-ME</p>    </td>    <td>    <p>88.052.873/0001-99</p>    </td>    <td>    <p>11080.729431/2013-58</p>    </td>   </tr>  </table>
+| NOME EMPRESA | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CONSINTEX CONSULTORIA E REPRESENTAÇÕES INTERNACIONAIS LTDA-EPP | 94.763.174/0001-50 | 11080.729042/2013-22 |
+| MACOR ENGENHARIA E SERVIÇOS CONSULTIVOS LTDA-EPP | 97.340.608/0001-05 | 11080.729422/2013-67 |
+| VISÃO E MERCADO- ANÁLISE E CONSULTORIA EMPRESARIAL LTDA | 90.059.288/0001-62 | 11080.729427/2013-90 |
+| DALTRE COMBUSTÍVEIS E LUBRIFICANTES LTDA-ME | 88.052.873/0001-99 | 11080.729431/2013-58 |
 
 ALEXANDRE RAMPELOTTO
 

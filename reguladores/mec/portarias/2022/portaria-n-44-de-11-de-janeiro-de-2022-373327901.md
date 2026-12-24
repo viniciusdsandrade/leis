@@ -21,7 +21,14 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 03/2019, publicado no DOU de 29/11/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Camaçari</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Ciência, Tecnologia e Inovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Mecânica dos Sólidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.055723/2021-10</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Henrique de Almeida Neiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kaique Moreira Matos Magalhães</p></td>     </tr>    </tbody>   </table>
+| Campus: Camaçari | Unidade: Instituto de Ciência, Tecnologia e Inovação |
+| --- | --- |
+| Departamento: Ciência, Tecnologia e Inovação | Área de Conhecimento: Mecânica dos Sólidos |
+| Classe: Assistente A | Regime de Trabalho: DE |
+| Processo: 23066.055723/2021-10 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Luiz Henrique de Almeida Neiva |
+| 2º | Kaique Moreira Matos Magalhães |
 
 CATIA CRISTINA PEREIRA SANTANA DE CARDOSO MELO
 

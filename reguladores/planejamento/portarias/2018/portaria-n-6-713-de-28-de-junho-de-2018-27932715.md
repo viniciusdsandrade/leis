@@ -23,7 +23,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST consid
 
 **Art. 1º** Fixar o limite máximo para o quadro de pessoal próprio da Empresa Brasileira de Infraestrutura Aeroportuária - Infraero conforme o número de vagas descrito a seguir:
 
-<table><tr></tr><tr><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Quadro Geral</p></td></tr><tr><td><p>9.786</p></td><td><p>130</p></td><td><p>9.916</p></td></tr></table>
+| Quadro Permanente | Anistiados | Quadro Geral |
+| --- | --- | --- |
+| 9.786 | 130 | 9.916 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, admitidos por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos e requisitados, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados contratados por prazo determinado e os que estão licenciados por doença, acidente de trabalho ou quaisquer outros motivos de licenças e afastamentos.
 

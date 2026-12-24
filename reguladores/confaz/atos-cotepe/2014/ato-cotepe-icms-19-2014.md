@@ -25,7 +25,17 @@ Altera o prazo de transmissão do mês de maio de 2014, referente ao Ato Cotepe/
 
 **Art. 1º** Os prazos para transmissão eletrônica de informações relativas às operações interestaduais com combustíveis derivados de petróleo em que o imposto tenha sido retido anteriormente e nas operações com álcool anidro combustível ou biodiesel B100 referidas respectivamente nos Capítulos III e IV do Convênio ICMS 110/07, de 28 de setembro de 2007, ficam alterados em relação ao mês de maio de 2014, mantidos os prazos dos meses restantes, conforme quadros abaixo:
 
-<table><tbody><tr><td colspan="2"> <p><strong>CALENDÁRIO 2014</strong></p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p> </td> <td> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>MAIO</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>4 e 5</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>6</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>7</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>4,5,6 e 7</p> </td> </tr><tr><td> <p>V - a</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V - b</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>CALENDÁRIO 2014</strong></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>MAIO</td></tr>
+<tr><td>I</td><td>4 e 5</td></tr>
+<tr><td>II</td><td>6</td></tr>
+<tr><td>III</td><td>7</td></tr>
+<tr><td>IV</td><td>4,5,6 e 7</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de maio de 2014.
 

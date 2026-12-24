@@ -29,11 +29,15 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON) Exclusiva de Oncologia Pediátrica, Código de Habilitação 17.11, o estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>HABILITAÇÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Jundiaí</p></td><td><p>Grupo em Defesa da Criança com Câncer (GRENDACC)</p></td><td><p>2716801</p></td><td><p>00.797.397/0001-94</p></td><td><p>UNACON Exclusiva de Oncologia Pediátrica</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | CNPJ | HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Jundiaí | Grupo em Defesa da Criança com Câncer (GRENDACC) | 2716801 | 00.797.397/0001-94 | UNACON Exclusiva de Oncologia Pediátrica |
 
 **Art. 2º** Fica desabilitado o Hospital São Vicente/Hospital de Caridade São Vicente de Paulo, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), com Serviço de Oncologia Pediátrica, Código de Habilitação 17.09, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>DESABILITAÇÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Jundiaí</p></td><td><p>Hospital São Vicente/Hospital de Caridade São Vicente de Paulo</p></td><td><p>2786435</p></td><td><p>50.944.198/0001-30</p></td><td><p>UNACON com Serviço de Oncologia Pediátrica</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | CNPJ | DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Jundiaí | Hospital São Vicente/Hospital de Caridade São Vicente de Paulo | 2786435 | 50.944.198/0001-30 | UNACON com Serviço de Oncologia Pediátrica |
 
 **Parágrafo único.** O Hospital referido no caput permanece habilitado como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), com Serviços de Radioterapia (Código 17.07) e de Hematologia (Código 17.08).
 

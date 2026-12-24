@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36370/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36370/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36370"
-sha256_texto: "cd584f22547ddc44594cdee13487e20fec97c7549ea7a8ea4cfa61602be1be6c"
+sha256_texto: "03863899d84ee6aa32373f4b6fa9c02d67001f0ab883565e56538b6cfd6c8af7"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 452, de 13 de setembro de 2011
@@ -43,7 +43,21 @@ Limite para o ano de 2011, conforme Decreto n~~º~~ 7.446, de 1 de março de 201
 
 R$ 1.000
 
-<table>   <tr>    <td colspan="2">    <p><strong>UG Responsável </strong></p>    </td>    <td>    <p><strong>Total 2011 </strong></p>    </td>    <td>    <p><strong>Limite até junho </strong></p>    </td>   </tr>   <tr>    <td>    <p>170010 </p>    </td>    <td>    <p>SECRETARIA DA RECEITA FEDERAL DO BRASIL - RFB </p>    </td>    <td>    <p>1.973 </p>    </td>    <td>    <p>987 </p>    </td>   </tr>   <tr>    <td>    <p>170018 </p>    </td>    <td>    <p>SUPERITENDENCIA REGIONAL DA RFB NA 1A RF </p>    </td>    <td>    <p>1.550 </p>    </td>    <td>    <p>775 </p>    </td>   </tr>   <tr>    <td>    <p>170217 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 2A RF </p>    </td>    <td>    <p>1.550 </p>    </td>    <td>    <p>775 </p>    </td>   </tr>   <tr>    <td>    <p>170040 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 3A RF </p>    </td>    <td>    <p>1.230 </p>    </td>    <td>    <p>615 </p>    </td>   </tr>   <tr>    <td>    <p>170058 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 4A RF </p>    </td>    <td>    <p>1.280 </p>    </td>    <td>    <p>640 </p>    </td>   </tr>   <tr>    <td>    <p>170078 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 5A RF </p>    </td>    <td>    <p>640 </p>    </td>    <td>    <p>320 </p>    </td>   </tr>   <tr>    <td>    <p>170088 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 6A RF </p>    </td>    <td>    <p>570 </p>    </td>    <td>    <p>285 </p>    </td>   </tr>   <tr>    <td>    <p>170116 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 7A RF </p>    </td>    <td>    <p>802 </p>    </td>    <td>    <p>401 </p>    </td>   </tr>   <tr>    <td>    <p>170133 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 8A RF </p>    </td>    <td>    <p>3.120 </p>    </td>    <td>    <p>1.560 </p>    </td>   </tr>   <tr>    <td>    <p>170156 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 9A RF </p>    </td>    <td>    <p>2.980 </p>    </td>    <td>    <p>1.490 </p>    </td>   </tr>   <tr>    <td>    <p>170177 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 10A RF </p>    </td>    <td>    <p>1.126 </p>    </td>    <td>    <p>563 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p><strong>Total: </strong></p>    </td>    <td>    <p><strong>16.821 </strong></p>    </td>    <td>    <p><strong>8.411 </strong></p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2"><strong>UG Responsável</strong></td><td><strong>Total 2011</strong></td><td><strong>Limite até junho</strong></td></tr>
+<tr><td>170010</td><td>SECRETARIA DA RECEITA FEDERAL DO BRASIL - RFB</td><td>1.973</td><td>987</td></tr>
+<tr><td>170018</td><td>SUPERITENDENCIA REGIONAL DA RFB NA 1A RF</td><td>1.550</td><td>775</td></tr>
+<tr><td>170217</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 2A RF</td><td>1.550</td><td>775</td></tr>
+<tr><td>170040</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 3A RF</td><td>1.230</td><td>615</td></tr>
+<tr><td>170058</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 4A RF</td><td>1.280</td><td>640</td></tr>
+<tr><td>170078</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 5A RF</td><td>640</td><td>320</td></tr>
+<tr><td>170088</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 6A RF</td><td>570</td><td>285</td></tr>
+<tr><td>170116</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 7A RF</td><td>802</td><td>401</td></tr>
+<tr><td>170133</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 8A RF</td><td>3.120</td><td>1.560</td></tr>
+<tr><td>170156</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 9A RF</td><td>2.980</td><td>1.490</td></tr>
+<tr><td>170177</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 10A RF</td><td>1.126</td><td>563</td></tr>
+<tr><td></td><td><strong>Total:</strong></td><td><strong>16.821</strong></td><td><strong>8.411</strong></td></tr>
+</table>
 
 Quadro VI - Demais Despesas - UO 25103
 
@@ -51,4 +65,19 @@ Limite para o ano de 2011, conforme Decreto n~~º~~ 7.446, de 1 de março de 201
 
 R$ 1.000
 
-<table>   <tr>    <td colspan="2">    <p><strong>UG Responsável </strong></p>    </td>    <td>    <p><strong>Total 2011 </strong></p>    </td>    <td>    <p><strong>Limite até junho </strong></p>    </td>   </tr>   <tr>    <td>    <p>170479 </p>    </td>    <td>    <p>CONSELHO ADMINISTRATIVO DE RECURSOS FISCAIS </p>    </td>    <td>    <p>2.593 </p>    </td>    <td>    <p>1.297 </p>    </td>   </tr>   <tr>    <td>    <p>170010 </p>    </td>    <td>    <p>SECRETARIA DA RECEITA FEDERAL DO BRASIL - RFB </p>    </td>    <td>    <p>10.941 </p>    </td>    <td>    <p>5.471 </p>    </td>   </tr>   <tr>    <td>    <p>170018 </p>    </td>    <td>    <p>SUPERITENDENCIA REGIONAL DA RFB NA 1A RF </p>    </td>    <td>    <p>1.198 </p>    </td>    <td>    <p>599 </p>    </td>   </tr>   <tr>    <td>    <p>170217 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 2A RF </p>    </td>    <td>    <p>1.251 </p>    </td>    <td>    <p>626 </p>    </td>   </tr>   <tr>    <td>    <p>170040 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 3A RF </p>    </td>    <td>    <p>1.171 </p>    </td>    <td>    <p>586 </p>    </td>   </tr>   <tr>    <td>    <p>170058 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 4A RF </p>    </td>    <td>    <p>1.159 </p>    </td>    <td>    <p>580 </p>    </td>   </tr>   <tr>    <td>    <p>170078 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 5A RF </p>    </td>    <td>    <p>1.159 </p>    </td>    <td>    <p>580 </p>    </td>   </tr>   <tr>    <td>    <p>170088 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 6A RF </p>    </td>    <td>    <p>1.218 </p>    </td>    <td>    <p>609 </p>    </td>   </tr>   <tr>    <td>    <p>170116 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 7A RF </p>    </td>    <td>    <p>1.362 </p>    </td>    <td>    <p>681 </p>    </td>   </tr>   <tr>    <td>    <p>170133 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 8A RF </p>    </td>    <td>    <p>2.190 </p>    </td>    <td>    <p>1.094 </p>    </td>   </tr>   <tr>    <td>    <p>170156 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 9A RF </p>    </td>    <td>    <p>1.817 </p>    </td>    <td>    <p>908 </p>    </td>   </tr>   <tr>    <td>    <p>170177 </p>    </td>    <td>    <p>SUPERINTENDENCIA REGIONAL DA RFB NA 10A RF </p>    </td>    <td>    <p>1.368 </p>    </td>    <td>    <p>684 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p><strong>Total: </strong></p>    </td>    <td>    <p><strong>27.427 </strong></p>    </td>    <td>    <p><strong>13.715 </strong></p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2"><strong>UG Responsável</strong></td><td><strong>Total 2011</strong></td><td><strong>Limite até junho</strong></td></tr>
+<tr><td>170479</td><td>CONSELHO ADMINISTRATIVO DE RECURSOS FISCAIS</td><td>2.593</td><td>1.297</td></tr>
+<tr><td>170010</td><td>SECRETARIA DA RECEITA FEDERAL DO BRASIL - RFB</td><td>10.941</td><td>5.471</td></tr>
+<tr><td>170018</td><td>SUPERITENDENCIA REGIONAL DA RFB NA 1A RF</td><td>1.198</td><td>599</td></tr>
+<tr><td>170217</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 2A RF</td><td>1.251</td><td>626</td></tr>
+<tr><td>170040</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 3A RF</td><td>1.171</td><td>586</td></tr>
+<tr><td>170058</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 4A RF</td><td>1.159</td><td>580</td></tr>
+<tr><td>170078</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 5A RF</td><td>1.159</td><td>580</td></tr>
+<tr><td>170088</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 6A RF</td><td>1.218</td><td>609</td></tr>
+<tr><td>170116</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 7A RF</td><td>1.362</td><td>681</td></tr>
+<tr><td>170133</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 8A RF</td><td>2.190</td><td>1.094</td></tr>
+<tr><td>170156</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 9A RF</td><td>1.817</td><td>908</td></tr>
+<tr><td>170177</td><td>SUPERINTENDENCIA REGIONAL DA RFB NA 10A RF</td><td>1.368</td><td>684</td></tr>
+<tr><td></td><td><strong>Total:</strong></td><td><strong>27.427</strong></td><td><strong>13.715</strong></td></tr>
+</table>

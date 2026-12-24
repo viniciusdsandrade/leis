@@ -33,7 +33,12 @@ FERNANDO MOMBELLI
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1ATIVIDADES</p></td>      <td rowspan="1" colspan="2"><p>2CHT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3META</p></td>      <td rowspan="1" colspan="1"><p>4RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(i) FORMULAÇÃO DE ATOS NORMATIVOS; (ii) FORMULAÇÃO DE ATOS INTERPRETATIVOS; (iii) JULGAR RECURSOS HIERÁRQUICOS EM MATÉRIA TRIBUTÁRIA E ADUANEIRA; (iv) ELABORAÇÃO DE PARECER EM PEDIDO DE RELEVAÇÃO DE PENA DE PERDIMENTO; e (v) ELABORAÇÃO DE PROPOSTA DE SÚMULA NO CONTENCIOSO ADMINISTRATIVO</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,15</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>1ATIVIDADES</td><td colspan="2">2CHT</td></tr>
+<tr><td></td><td>3META</td><td>4RESULTADO</td></tr>
+<tr><td>(i) FORMULAÇÃO DE ATOS NORMATIVOS; (ii) FORMULAÇÃO DE ATOS INTERPRETATIVOS; (iii) JULGAR RECURSOS HIERÁRQUICOS EM MATÉRIA TRIBUTÁRIA E ADUANEIRA; (iv) ELABORAÇÃO DE PARECER EM PEDIDO DE RELEVAÇÃO DE PENA DE PERDIMENTO; e (v) ELABORAÇÃO DE PROPOSTA DE SÚMULA NO CONTENCIOSO ADMINISTRATIVO</td><td>1,00</td><td>1,15</td></tr>
+</table>
 
 1 Atividades autorizadas para execução na modalidade de teletrabalho, conforme anexo único da Portaria RFB nº 390, de 21 de fevereiro de 2019.
 

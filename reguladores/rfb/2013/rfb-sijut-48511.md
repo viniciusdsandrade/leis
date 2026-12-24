@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48511/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48511/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48511"
-sha256_texto: "30ab936b7a16e69793af74cc3e56cc76cd6c127e125155e5adb76ad6b08d062e"
+sha256_texto: "ff2461bd988180fc23b61a3cfa9fa0fec3b4d549336912f1826c39fd185393e0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAN nº 3, de 10 de dezembro de 2013
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>15.267.768/0001-01</p>    </td>   </tr>  </table>
+15.267.768/0001-01

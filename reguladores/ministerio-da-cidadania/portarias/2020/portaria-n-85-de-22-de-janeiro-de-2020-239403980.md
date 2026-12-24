@@ -119,7 +119,15 @@ OSMAR GASPARINI TERRA
 
 6\. DO CRONOGRAMA DA EDIÇÃO 2019-2020
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>DATA</p> 			</td> 			<td> 			<p>ATIVIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18/10/2019 a 15/03/2020</p> 			</td> 			<td> 			<p>Adesão ao Programa Município mais Cidadão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03/02/2020 a 15/03/2020</p> 			</td> 			<td> 			<p>Inscrição para premiação do Programa Município mais Cidadão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20/03/2020</p> 			</td> 			<td> 			<p>Chamada aos municípios selecionados para apresentar comprovante de realização das ações ou cumprimento das metas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21/03/2020 a 10/05/2020</p> 			</td> 			<td> 			<p>Envio pelos municípios de documentação comprobatória de realização das ações ou cumprimento das metas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11/05/2020 a 29/05/2020</p> 			</td> 			<td> 			<p>Análise pelo Ministério da Cidadania dos documentos comprobatórios submetidos pelos municípios selecionados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01/06/2020</p> 			</td> 			<td> 			<p>Divulgação dos municípios premiados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Junho de 2020</p> 			</td> 			<td> 			<p>Cerimônia de premiação do Programa Município mais Cidadão</p> 			</td> 		</tr> 	</tbody> </table>
+| DATA | ATIVIDADE |
+| --- | --- |
+| 18/10/2019 a 15/03/2020 | Adesão ao Programa Município mais Cidadão |
+| 03/02/2020 a 15/03/2020 | Inscrição para premiação do Programa Município mais Cidadão |
+| 20/03/2020 | Chamada aos municípios selecionados para apresentar comprovante de realização das ações ou cumprimento das metas |
+| 21/03/2020 a 10/05/2020 | Envio pelos municípios de documentação comprobatória de realização das ações ou cumprimento das metas |
+| 11/05/2020 a 29/05/2020 | Análise pelo Ministério da Cidadania dos documentos comprobatórios submetidos pelos municípios selecionados |
+| 01/06/2020 | Divulgação dos municípios premiados |
+| Junho de 2020 | Cerimônia de premiação do Programa Município mais Cidadão |
 
 ## ANEXO II — Grupo 1 (pontuação máxima: quinze pontos)
 

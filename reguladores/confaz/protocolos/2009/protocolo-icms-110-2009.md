@@ -189,22 +189,52 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 98/12, efeitos a partir de 0
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>8712.00</p> </td> <td> <p>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>4011.50.00</p> </td> <td> <p>Pneus novos de borracha dos tipos utilizados em bicicletas</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>4013.20.00</p> </td> <td> <p>Câmaras de ar de borracha novas dos tipos utilizados em bicicletas</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>8512.10.00</p> </td> <td> <p>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes e acessórios das bicicletas</p> </td> </tr></tbody></table>
+| Item | Código NCM/SH | Descrição |
+| --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas |
+| 5 | 8714.9 | Partes e acessórios das bicicletas |
 
 Redação anterior, conforme Prot. ICMS 175/10, efeitos em relação às operações destinadas a BA, a partir da data prevista em decreto do Poder Executivo, e a SP, a partir de 01.07.2010, e até 30.09.2012.
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> Item </p><p></p>  </td> <td> <p> Código NCM/SH </p><p></p>  </td> <td> <p> Descrição </p><p></p>  </td> <td> <p> MVA (%) ORIGINAL </p><p></p>  </td> </tr><tr><td> <p> 1 </p><p></p>  </td> <td> <p> 8712.00 </p><p></p>  </td> <td> <p> Bicicletas e outros ciclos (incluídos os triciclos) sem motor. </p><p></p>  </td> <td> <p> 47,00 </p><p></p>  </td> </tr><tr><td> <p> 2 </p><p></p>  </td> <td> <p> 4011.50.00 </p><p></p>  </td> <td> <p> Pneus novos de borracha dos tipos utilizados em bicicletas </p><p></p>  </td> <td> <p> 64,67 </p><p></p>  </td> </tr><tr><td> <p> 3 </p><p></p>  </td> <td> <p> 4013.20.00 </p><p></p>  </td> <td> <p> Câmaras de ar de borracha novas dos tipos utilizados em bicicletas </p><p></p>  </td> <td> <p> 64,67 </p><p></p>  </td> </tr><tr><td> <p> 4 </p><p></p>  </td> <td> <p> 8512.10.00 </p><p></p>  </td> <td> <p> Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas </p><p></p>  </td> <td> <p> 64,67 </p><p></p>  </td> </tr><tr><td> <p> 5 </p><p></p>  </td> <td> <p> 8714.9 </p><p></p>  </td> <td> <p> Partes e acessórios das bicicletas </p><p></p>  </td> <td> <p> 64,67 </p><p></p>  </td> </tr></tbody></table>
+| Item | Código NCM/SH | Descrição | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. | 47,00 |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas | 64,67 |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas | 64,67 |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas | 64,67 |
+| 5 | 8714.9 | Partes e acessórios das bicicletas | 64,67 |
 
 Redação anterior dada ao Anexo Único pelo Prot. ICMS 66/10, efeitos, em relação às operações destinadas à BA, de 01.05.10 a data prevista em Decreto do Poder Executivo, e de 01.05.10 a 30.06.10, em relação a SP.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td rowspan="2"> <p> Código NCM/SH </p><p></p>  </td> <td rowspan="2"> <p>  Descrição </p><p></p>  </td> <td rowspan="2"> <p> MVA (%) Original </p><p></p>  </td> <td rowspan="2"> <p> Alíquota Interestadual </p><p></p>  </td> <td colspan="2"> <p> MVA Ajustada Conforme Alíquota Interna do Estado de Destino </p><p></p>  </td> </tr><tr><td> <p> 17% </p><p></p>  </td> <td> <p> 18% </p><p></p>  </td> </tr><tr><td rowspan="2"> <p> 8712.00 </p><p></p>  </td> <td rowspan="2"> <p> Bicicletas e outros ciclos (incluídos os triciclos) sem motor. </p><p></p>  </td> <td rowspan="2"> <p> 47,00 </p><p></p>  </td> <td> <p> 7% </p><p></p>  </td> <td> <p> 64,71% </p><p></p>  </td> <td> <p> 66,72% </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 55,86% </p><p></p>  </td> <td> <p> 57,76% </p><p></p>  </td> </tr><tr><td rowspan="2"> <p>     4011.50.00 </p><p></p>  <p>   </p><p></p>  </td> <td rowspan="2"> <p> Pneus novos de borracha dos tipos utilizados em bicicletas. </p><p></p>  </td> <td rowspan="2"> <p>  64,67 </p><p></p>  <p>   </p><p></p>  </td> <td> <p> 7% </p><p></p>  </td> <td> <p> 84,51% </p><p></p>  </td> <td> <p> 86,76% </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 74,59% </p><p></p>  </td> <td> <p> 76,72% </p><p></p>  </td> </tr><tr><td rowspan="2"> <p>   </p><p></p>  <p> 4013.20.00 </p><p></p>  </td> <td rowspan="2"> <p> Câmaras de ar de borracha novas dos tipos utilizados em bicicletas. </p><p></p>  </td> <td rowspan="2"> <p>  64,67 </p><p></p>  <p>   </p><p></p>  </td> <td> <p> 7% </p><p></p>  </td> <td> <p> 84,51% </p><p></p>  </td> <td> <p> 86,76% </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 74,59% </p><p></p>  </td> <td> <p> 76,72% </p><p></p>  </td> </tr><tr><td rowspan="2"> <p>   </p><p></p>  <p> 8512.10.00 </p><p></p>  </td> <td rowspan="2"> <p> Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas </p><p></p>  </td> <td rowspan="2"> <p>  64,67 </p><p></p>  <p>   </p><p></p>  </td> <td> <p>  7% </p><p></p>  </td> <td> <p> 84,51% </p><p></p>  </td> <td> <p> 86,76% </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 74,59% </p><p></p>  </td> <td> <p> 76,72% </p><p></p>  </td> </tr><tr><td rowspan="2"> <p> 8714.9 </p><p></p>  </td> <td rowspan="2"> <p> Partes e acessórios das bicicletas. </p><p></p>  </td> <td rowspan="2"> <p>  64,67 </p><p></p>  <p>   </p><p></p>  </td> <td> <p> 7% </p><p></p>  </td> <td> <p> 84,51% </p><p></p>  </td> <td> <p> 86,76% </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 74,59% </p><p></p>  </td> <td> <p> 76,72% </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td rowspan="2">MVA (%) Original</td><td rowspan="2">Alíquota Interestadual</td><td colspan="2">MVA Ajustada Conforme Alíquota Interna do Estado de Destino</td></tr>
+<tr><td>17%</td><td>18%</td></tr>
+<tr><td rowspan="2">8712.00</td><td rowspan="2">Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</td><td rowspan="2">47,00</td><td>7%</td><td>64,71%</td><td>66,72%</td></tr>
+<tr><td>12%</td><td>55,86%</td><td>57,76%</td></tr>
+<tr><td rowspan="2">4011.50.00</td><td rowspan="2">Pneus novos de borracha dos tipos utilizados em bicicletas.</td><td rowspan="2">64,67</td><td>7%</td><td>84,51%</td><td>86,76%</td></tr>
+<tr><td>12%</td><td>74,59%</td><td>76,72%</td></tr>
+<tr><td rowspan="2">4013.20.00</td><td rowspan="2">Câmaras de ar de borracha novas dos tipos utilizados em bicicletas.</td><td rowspan="2">64,67</td><td>7%</td><td>84,51%</td><td>86,76%</td></tr>
+<tr><td>12%</td><td>74,59%</td><td>76,72%</td></tr>
+<tr><td rowspan="2">8512.10.00</td><td rowspan="2">Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas</td><td rowspan="2">64,67</td><td>7%</td><td>84,51%</td><td>86,76%</td></tr>
+<tr><td>12%</td><td>74,59%</td><td>76,72%</td></tr>
+<tr><td rowspan="2">8714.9</td><td rowspan="2">Partes e acessórios das bicicletas.</td><td rowspan="2">64,67</td><td>7%</td><td>84,51%</td><td>86,76%</td></tr>
+<tr><td>12%</td><td>74,59%</td><td>76,72%</td></tr>
+</table>
 
 Redação original, efeitos de 01.12.09 a 30.04.10.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td rowspan="2"> <p> Código NCM/SH </p><p></p>  </td> <td rowspan="2"> <p>   </p><p></p>  <p> Descrição </p><p></p>  </td> <td rowspan="2"> <p> MVA </p><p></p>  <p> (%) Original </p><p></p>  </td> <td rowspan="2"> <p> Alíquota Interestadual </p><p></p>  </td> <td colspan="2"> <p> MVA Ajustada Conforme Alíquota Interna do Estado de Destino  </p><p></p>   </td> </tr><tr><td> <p> 17% </p><p></p>  </td> <td> <p> 18% </p><p></p>  </td> </tr><tr><td> <p> 8712.00 </p><p></p>  <p> 8714.9 4011.50.00 </p><p></p>  <p> 4013.20.00 </p><p></p>  </td> <td> <p> Bicicletas e outros ciclos (incluídos os triciclos) sem motor; partes e acessórios; pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta. </p><p></p>  </td> <td> <p>   </p><p></p>  <p>   </p><p></p>  <p>   </p><p></p>  <p> 45,00 </p><p></p>  </td> <td> <p>   </p><p></p>  <p>   </p><p></p>  <p>   </p><p></p>  <p> 7% </p><p></p>  </td> <td> <p> 62,47% </p><p></p>  </td> <td> <p> 64,45% </p><p></p>  </td> </tr><tr><td> <p> 8512.10.00 </p><p></p>  </td> <td> <p> Aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta </p><p></p>  </td> <td> <p>   </p><p></p>  <p> 45,00 </p><p></p>  </td> <td> <p>   </p><p></p>  <p> 12% </p><p></p>  </td> <td> <p> 53,73% </p><p></p>  </td> <td> <p> 55,61% </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td rowspan="2">MVA<br>(%) Original</td><td rowspan="2">Alíquota Interestadual</td><td colspan="2">MVA Ajustada Conforme Alíquota Interna do Estado de Destino</td></tr>
+<tr><td>17%</td><td>18%</td></tr>
+<tr><td>8712.00<br>8714.9 4011.50.00<br>4013.20.00</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor; partes e acessórios; pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta.</td><td>45,00</td><td>7%</td><td>62,47%</td><td>64,45%</td></tr>
+<tr><td>8512.10.00</td><td>Aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta</td><td>45,00</td><td>12%</td><td>53,73%</td><td>55,61%</td></tr>
+</table>

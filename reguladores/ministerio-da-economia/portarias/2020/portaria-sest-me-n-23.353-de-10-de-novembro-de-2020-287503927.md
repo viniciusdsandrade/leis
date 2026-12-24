@@ -23,7 +23,9 @@ O SECRETÁRIO, SUBSTITUTO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRE
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Companhia Brasileira de Trens Urbanos - CBTU, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Anistiados</p></td>      <td rowspan="1" colspan="1"><p>Reintegrados</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.714</p></td>      <td rowspan="1" colspan="1"><p>491</p></td>      <td rowspan="1" colspan="1"><p>257</p></td>      <td rowspan="1" colspan="1"><p>4.462</p></td>     </tr>    </tbody>   </table>
+| Quadro Permanente | Anistiados | Reintegrados | Quadro Total |
+| --- | --- | --- | --- |
+| 3.714 | 491 | 257 | 4.462 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

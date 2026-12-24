@@ -33,9 +33,21 @@ NÍVEL A: 24.26
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital das Clínicas da Universidade Federal de Minas Gerais - EBSERH</p></td></tr><tr><td><p>II - CNPJ: 15.126.437/0015-49</p></td></tr><tr><td><p>III - CNES: 0027049</p></td></tr><tr><td><p>IV - endereço: Avenida Alfredo Balena, n° 110, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.</p></td></tr></table>
+I - denominação: Hospital das Clínicas da Universidade Federal de Minas Gerais - EBSERH
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Felício Rocho</p></td></tr><tr><td><p>II - CNPJ: 17.214.149/0001-76</p></td></tr><tr><td><p>III - CNES: 0026859</p></td></tr><tr><td><p>IV - endereço: Avenida do Contorno, n° 9.530, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-934.</p></td></tr></table>
+II - CNPJ: 15.126.437/0015-49
+
+III - CNES: 0027049
+
+IV - endereço: Avenida Alfredo Balena, n° 110, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.
+
+I - denominação: Hospital Felício Rocho
+
+II - CNPJ: 17.214.149/0001-76
+
+III - CNES: 0026859
+
+IV - endereço: Avenida do Contorno, n° 9.530, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-934.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

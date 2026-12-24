@@ -35,14 +35,27 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Ceará</p><p>Processo nº 50000.031529/2023-48</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Ceará
+
+Processo nº 50000.031529/2023-48
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Conserva e Expansão Rodoviária Estadual</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 2ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes</p></td>      <td rowspan="1" colspan="1"><p>17.760.003,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>17.760.003,00</p></td>     </tr>    </tbody>   </table>
+| Programa de Conserva e Expansão Rodoviária Estadual | Proposta Aprovada da 2ª Alteração 2024 |
+| --- | --- |
+| Investimento | Valor R$ |
+| Obras e Serviços de Infraestrutura no Sistema de Transportes | 17.760.003,00 |
+| Total do Programa | 17.760.003,00 |
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Conserva e Expansão Rodoviária Estadual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>17.760.003,00</p></td>      <td rowspan="1" colspan="1"><p>17.760.003,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>17.760.003,00</p></td>      <td rowspan="1" colspan="1"><p>17.760.003,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Conserva e Expansão Rodoviária Estadual</td></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Obras e Serviços de Infraestrutura no Sistema de Transportes</td><td>-</td><td>-</td><td>-</td><td>17.760.003,00</td><td>17.760.003,00</td></tr>
+<tr><td>Total do Programa</td><td>-</td><td>-</td><td>-</td><td>17.760.003,00</td><td>17.760.003,00</td></tr>
+</table>

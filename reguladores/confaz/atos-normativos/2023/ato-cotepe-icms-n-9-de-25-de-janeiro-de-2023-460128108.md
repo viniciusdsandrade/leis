@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>CICLO INDÚSTRIA E COMÉRCIO SUPPLY CHAIN LTDA</p></td>      <td rowspan="1" colspan="1"><p>42.587.384/0003-00</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 39 | CICLO INDÚSTRIA E COMÉRCIO SUPPLY CHAIN LTDA | 42.587.384/0003-00 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, retroagindo seus efeitos a 21 de setembro de 2022.
 

@@ -21,7 +21,12 @@ A PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1º** Fixar as metas globais para o ciclo de avaliação institucional de desempenho da FUNAG para o período de 7 de maio de 2024 a 6 de maio de 2025, em consonância com o disposto no art. 5°, § 1°, inciso I, do Decreto nº 7.133, de 2010, e as metas constantes do Plano Plurianual 2024-2027, conforme estabelecido abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Percentual de Execução Previsto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de debates</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edição de obras</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Promoção da diversidade</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+| Indicador | Unidade | Percentual de Execução Previsto |
+| --- | --- | --- |
+| Realização de debates | 20 | 100% |
+| Edição de obras | 23 | 100% |
+| Promoção da diversidade | 2 | 100% |
+| Total | 45 | 100% |
 
 **Art. 2º** Esta portaria entrará em vigor na data de sua publicação.
 

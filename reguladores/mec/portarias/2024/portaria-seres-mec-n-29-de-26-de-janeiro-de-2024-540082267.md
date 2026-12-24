@@ -27,4 +27,6 @@ VITOR MONTEIRO
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202211460</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DE RECURSOS HUMANOS (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>500 (quinhentas)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE FOCUS</p></td>      <td rowspan="1" colspan="1"><p>GRUPO FOCUS DE EDUCACAO LTDA</p></td>     </tr>     <tr></tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202211460 | GESTÃO DE RECURSOS HUMANOS (Tecnológico) | 500 (quinhentas) | FACULDADE FOCUS | GRUPO FOCUS DE EDUCACAO LTDA |

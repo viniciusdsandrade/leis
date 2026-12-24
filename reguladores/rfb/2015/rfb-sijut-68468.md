@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68468/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68468/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68468"
-sha256_texto: "be5a61c8879034d410c18fabe88e356f75efe1d2d065691bece820d77184d20b"
+sha256_texto: "214b7de88ec67cb713c2ad9e1a36ed40813670fc7bf1449c95767eaf96cb566d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 89, de 9 de outubro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 07/05/2001, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HINCA  			ELETROTCNICA LTDA</p>  		</td>  		<td>  			<p>04.438.470/0001-92</p>  		</td>  		<td>  			<p>19985.722251/2015-25</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| HINCA ELETROTCNICA LTDA | 04.438.470/0001-92 | 19985.722251/2015-25 |
 
 ARTHUR CEZAR ROCHA CAZELLA

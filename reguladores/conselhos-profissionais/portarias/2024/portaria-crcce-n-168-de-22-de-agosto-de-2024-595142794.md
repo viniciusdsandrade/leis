@@ -23,11 +23,21 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 33.100,00 (trinta e três mil e cem reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COMBUSTÍVEIS E LUBRIFICANTES</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.031</p></td>      <td rowspan="1" colspan="1"><p>MANUT. E CONSERV. DE VEÍCULOS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>2.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS COM COBRANÇA</p></td>      <td rowspan="1" colspan="1"><p>23.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>33.100,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.01.02.001 | COMBUSTÍVEIS E LUBRIFICANTES | 3.500,00 |
+| 6.3.1.3.02.01.031 | MANUT. E CONSERV. DE VEÍCULOS | 4.000,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 2.600,00 |
+| 6.3.1.4.01.02.002 | DESPESAS COM COBRANÇA | 23.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 33.100,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. CONSERV. DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>30.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>2.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>33.100,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.030 | MANUT. CONSERV. DE BENS IMÓVEIS | 30.500,00 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 2.600,00 |
+|  | TOTAL ANULAÇÃO | 33.100,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

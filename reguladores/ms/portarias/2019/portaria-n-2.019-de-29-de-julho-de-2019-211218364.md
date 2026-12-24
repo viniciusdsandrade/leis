@@ -39,7 +39,9 @@ Considerando a documentação apresentada pelo Município de Palmas/TO na Propos
 
 **Art. 1º** Fica qualificada a Unidade de Pronto Atendimento (UPA 24h Nova, Unidade Pronto Atendimento Sul) no Município de Palmas, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>172100</p></td><td><p>TO</p></td><td><p>PALMAS</p></td><td><p>2492555</p></td><td><p>MUNICIPAL</p></td><td><p>99.372</p></td><td><p>OPÇÃO VIII</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO VIII</p></td><td><p>3.900.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 172100 | TO | PALMAS | 2492555 | MUNICIPAL | 99.372 | OPÇÃO VIII | 82.03 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO VIII | 3.900.000,00 |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGURG/DAHU/SAES/MS, conforme § 1º do Inciso V do art. 83 do Capítulo V da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

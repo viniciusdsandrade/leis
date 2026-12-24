@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.436276/2017-18</p></td><td><p>ISAMAR PINTO DA SILVA</p></td><td><p>3503932</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.436276/2017-18 | ISAMAR PINTO DA SILVA | 3503932 | SP | SÃO PAULO |

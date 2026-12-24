@@ -41,7 +41,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 22 RJ 03
+
+VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.
 
 **Art. 2°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 101, de 2 de fevereiro de 2021, art. 4º, publicada no Diário Oficial da União nº 25, de 5 de fevereiro de 2021, Seção 1, página 191, o membro a seguir:
 
@@ -49,7 +51,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 02
+
+VIII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.
 
 **Art. 3°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 1.327, de 19 de janeiro de 2024, art. 5º, publicada no Diário Oficial da União nº 16, de 23 de janeiro de 2024, Seção 1, páginas 58 e 59, o membro a seguir:
 
@@ -57,7 +61,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 22 RJ 02
+
+VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.
 
 **Art. 4°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 1.443, de 31 de janeiro de 2024, art. 5º, publicada no Diário Oficial da União nº 25, de 5 de fevereiro de 2024, Seção 1, página 58, o membro a seguir:
 
@@ -65,7 +71,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 22 RJ 04
+
+VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.
 
 **Art. 5°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 1.552, de 22 de março de 2024, art. 5º, publicada no Diário Oficial da União nº 59, de 26 de março de 2024, Seção 1, páginas 81 e 82, o membro a seguir:
 
@@ -73,7 +81,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 12
+
+VII - membro: Danilo Souza Lima da Costa Cruz, urologista, CRM 52769657-RJ.
 
 **Art. 6°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 654, de 18 de agosto de 2023, art. 19º, publicada no Diário Oficial da União nº 160, de 22 de agosto de 2023, Seção 1, páginas 87 a 89, o membro a seguir:
 
@@ -81,7 +91,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 07 RJ 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Jaqueline Leal Santos Gouveia, neurologista, CRM 52977969-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 07 RJ 10
+
+VII - membro: Jaqueline Leal Santos Gouveia, neurologista, CRM 52977969-RJ.
 
 **Art. 7°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 703, de 31 de julho de 2020, art. 5º, publicada no Diário Oficial da União nº 152, de 10 de agosto de 2020, Seção 1, página 66, o membro a seguir:
 
@@ -89,7 +101,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 RS 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Álvaro Garcia Rossi, oftalmologista, CRM 19068-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 20 RS 04
+
+III - membro: Álvaro Garcia Rossi, oftalmologista, CRM 19068-RS.
 
 **Art. 8°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 586, de 27 de julho de 2023, art. 11, publicada no Diário Oficial da União nº 146, de 2 de agosto de 2023, Seção 1, páginas 87 a 89, o membro a seguir:
 
@@ -97,7 +111,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 RS 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Affonso Bernardo Huning, oftalmologista, CRM 40101-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 RS 09
+
+X - membro: Affonso Bernardo Huning, oftalmologista, CRM 40101-RS.
 
 **Art. 9°** Fica incluído, na equipe de transplante habilitada pela Portaria SAES/MS nº 74, de 8 de março de 2022, art. 11, publicada no Diário Oficial da União nº 49, de 14 de março de 2022, Seção 1, páginas 91 a 93, o membro a seguir:
 
@@ -105,7 +121,9 @@ TRANSPLANTE DE RIM: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 SC 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXX - membro: Guilherme Korting Schramm, nefrologista, CRM 20538-SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 SC 05
+
+XXX - membro: Guilherme Korting Schramm, nefrologista, CRM 20538-SC.
 
 **Art. 10** Esta Portaria entra em vigor na data de sua publicação.
 

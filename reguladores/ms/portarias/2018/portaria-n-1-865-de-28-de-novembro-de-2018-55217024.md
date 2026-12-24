@@ -33,7 +33,9 @@ Considerando a análise técnica da Coordenação Nacional de DST e AIDS - Unida
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito para realizar a quantificação de carga viral do HIV-1 e contagem de linfócitos CD4+/CD8+:
 
-<table><tr></tr><tr><td><p>INSTITUIÇÃO</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td></tr><tr><td><p>Laboratório Municipal de São Leopoldo</p></td><td><p>88.814.693/0001-60</p></td><td><p>2231999</p></td></tr></table>
+| INSTITUIÇÃO | CNPJ | CNES |
+| --- | --- | --- |
+| Laboratório Municipal de São Leopoldo | 88.814.693/0001-60 | 2231999 |
 
 **Art. 2º** O custeio do impacto financeiro gerado por esta habilitação deverá onerar o teto do Estado ou do Município de acordo com o vínculo da unidade e modalidade da gestão.
 

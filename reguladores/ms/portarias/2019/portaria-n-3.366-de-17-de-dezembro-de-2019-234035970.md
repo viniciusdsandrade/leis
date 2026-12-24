@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>HOSPITAL DAS CLÍNICAS FAEPA</p></td><td><p>2082187</p></td><td><p>ESTADUAL</p></td><td><p>98521</p></td><td><p>UTI ADULTO TIPO III</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>2</p></td><td><p>42</p></td><td><p>297.039.92</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | RIBEIRÃO PRETO | HOSPITAL DAS CLÍNICAS FAEPA | 2082187 | ESTADUAL | 98521 | UTI ADULTO TIPO III | 26.04 - UTI III ADULTO | 2 | 42 | 297.039.92 |

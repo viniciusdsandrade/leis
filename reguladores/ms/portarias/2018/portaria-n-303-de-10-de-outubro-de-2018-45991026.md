@@ -29,4 +29,7 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.408281/2017-22</p></td><td><p>VLADIMIR DE ARMAS MATIENZO</p></td><td><p>3503360</p></td><td><p>SP</p></td><td><p>Praia Grande</p></td></tr><tr><td><p>25000.408177/2017-38</p></td><td><p>GISELLE CASANOVA HERNANDEZ</p></td><td><p>3503943</p></td><td><p>SP</p></td><td><p>Guarujá</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.408281/2017-22 | VLADIMIR DE ARMAS MATIENZO | 3503360 | SP | Praia Grande |
+| 25000.408177/2017-38 | GISELLE CASANOVA HERNANDEZ | 3503943 | SP | Guarujá |

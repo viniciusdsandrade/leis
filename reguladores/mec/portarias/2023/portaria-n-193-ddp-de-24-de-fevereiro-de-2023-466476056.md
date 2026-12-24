@@ -29,7 +29,13 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Bauzys</p></td>      <td rowspan="1" colspan="1"><p>9,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fabricio Basilio de Almeida</p></td>      <td rowspan="1" colspan="1"><p>8,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Thales Vargas Furtado</p></td>      <td rowspan="1" colspan="1"><p>7,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Talita Laura Góes</p></td>      <td rowspan="1" colspan="1"><p>7,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Nilzo Ivo Ladwig</p></td>      <td rowspan="1" colspan="1"><p>7,05</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Fernanda Bauzys | 9,08 |
+| 2º | Fabricio Basilio de Almeida | 8,27 |
+| 3º | Thales Vargas Furtado | 7,91 |
+| 4º | Talita Laura Góes | 7,89 |
+| 5º | Nilzo Ivo Ladwig | 7,05 |
 
 Lista de candidatos negros:
 

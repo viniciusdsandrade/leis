@@ -29,11 +29,17 @@ baixado_em: 2026-11-23
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>"4</p> </td> <td> <p>3401.20.90<br> 3402.20.00</p> </td> <td> <p>Sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes; sabão líquido</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes líquidos, exceto para lavar roupa"</p> </td> </tr><tr><td> <p>"14</p> </td> <td> <p>22.07</p> </td> <td> <p>Álcool etílico para limpeza"</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| "4 | 3401.20.90<br>3402.20.00 | Sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes; sabão líquido |
+| 5 | 3402.20.00 | Detergentes líquidos, exceto para lavar roupa" |
+| "14 | 22.07 | Álcool etílico para limpeza" |
 
 **Cláusula segunda** Fica acrescentado o item 5.1 ao Anexo Único do Protocolo ICMS 93, de 23 de julho de 2009, com a seguinte redação:
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>"5.1</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergente líquido para lavar roupa"</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| "5.1 | 3402.20.00 | Detergente líquido para lavar roupa" |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

@@ -33,7 +33,19 @@ Considerando o processo constante de qualificação da Tabela de Procedimentos, 
 
 **Art. 1º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde (SUS), o atributo complementar "20 - Monitoramento do CEO" nos procedimentos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO SIGTAP</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010066</p></td>      <td rowspan="1" colspan="1"><p>TRATAMENTO INICIAL DO DENTE TRAUMATIZADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010074</p></td>      <td rowspan="1" colspan="1"><p>TRATAMENTO RESTAURADOR ATRAUMÁTICO (TRA/ART)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010147</p></td>      <td rowspan="1" colspan="1"><p>ADEQUAÇÃO DO COMPORTAMENTO DA PESSOA COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010082</p></td>      <td rowspan="1" colspan="1"><p>RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM RESINA COMPOSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010090</p></td>      <td rowspan="1" colspan="1"><p>RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM AMÁLGAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010104</p></td>      <td rowspan="1" colspan="1"><p>RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM IONÔMERO DE VIDRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010112</p></td>      <td rowspan="1" colspan="1"><p>RESTAURAÇÃO DE DENTE DECÍDUO ANTERIOR COM RESINA COMPOSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010120</p></td>      <td rowspan="1" colspan="1"><p>RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM RESINA COMPOSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307010139</p></td>      <td rowspan="1" colspan="1"><p>RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM AMÁLGAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307030040</p></td>      <td rowspan="1" colspan="1"><p>PROFILAXIA / REMOÇÃO DA PLACA BACTERIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0307030059</p></td>      <td rowspan="1" colspan="1"><p>RASPAGEM ALISAMENTO E POLIMENTO SUPRAGENGIVAIS (POR SEXTANTE)</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO SIGTAP | PROCEDIMENTO |
+| --- | --- |
+| 0307010066 | TRATAMENTO INICIAL DO DENTE TRAUMATIZADO |
+| 0307010074 | TRATAMENTO RESTAURADOR ATRAUMÁTICO (TRA/ART) |
+| 0307010147 | ADEQUAÇÃO DO COMPORTAMENTO DA PESSOA COM DEFICIÊNCIA |
+| 0307010082 | RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM RESINA COMPOSTA |
+| 0307010090 | RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM AMÁLGAMA |
+| 0307010104 | RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM IONÔMERO DE VIDRO |
+| 0307010112 | RESTAURAÇÃO DE DENTE DECÍDUO ANTERIOR COM RESINA COMPOSTA |
+| 0307010120 | RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM RESINA COMPOSTA |
+| 0307010139 | RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM AMÁLGAMA |
+| 0307030040 | PROFILAXIA / REMOÇÃO DA PLACA BACTERIANA |
+| 0307030059 | RASPAGEM ALISAMENTO E POLIMENTO SUPRAGENGIVAIS (POR SEXTANTE) |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), e os Sistemas de Informação Ambulatorial e Hospitalar (SIA/SUS e SIH/SUS), com vistas a implantar as alterações definidas nesta Portaria.
 

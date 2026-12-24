@@ -31,4 +31,10 @@ Presidente do Comitê-Executivo de Gestão Substituto
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.31.11</p></td>      <td rowspan="1" colspan="1"><p>De capacidade inferior ou igual a 2 cm3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.31.19</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.31.90</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.32.19</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.39.10</p></td>      <td rowspan="1" colspan="1"><p>Agulhas</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição |
+| --- | --- |
+| 9018.31.11 | De capacidade inferior ou igual a 2 cm3 |
+| 9018.31.19 | Outras |
+| 9018.31.90 | Outras |
+| 9018.32.19 | Outras |
+| 9018.39.10 | Agulhas |

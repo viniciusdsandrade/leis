@@ -27,7 +27,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 45: Departamento de Biologia - Processo nº 23071.912741/2023-00 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>KÁSSIA KAROLINE MALTA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIZIA TREVIZANI</p></td>      <td rowspan="1" colspan="1"><p>6,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | KÁSSIA KAROLINE MALTA OLIVEIRA | 7,45 |
+| 2º | MARIZIA TREVIZANI | 6,56 |
 
 2 - Edital nº 58/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 2.1.1 - Seleção nº 46: Departamento de Música - Processo nº 23071.913951/2023-15 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VICTOR CASSEMIRO LEITE</p></td>      <td rowspan="1" colspan="1"><p>7,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANA LETÍCIA DE PAIVA MACEDO</p></td>      <td rowspan="1" colspan="1"><p>6,54</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VICTOR CASSEMIRO LEITE | 7,82 |
+| 2º | ANA LETÍCIA DE PAIVA MACEDO | 6,54 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

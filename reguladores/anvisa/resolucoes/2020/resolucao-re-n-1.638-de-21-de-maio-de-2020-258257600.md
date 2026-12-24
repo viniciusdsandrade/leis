@@ -27,4 +27,8 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>Razão Social - CNPJ</strong></p></td><td><p><strong>Nº do Processo</strong></p></td><td><p><strong>Expediente do Pedido de Desistência</strong></p></td><td><p><strong>Expediente da Petição</strong></p></td><td><p><strong>Assunto</strong></p></td></tr><tr><td><p>S MARTIN DO BRASIL EQUIPAMENTOS MEDICOS LTDA - 19.524.713/0001-82</p></td><td><p>25351.566853/2018-98</p></td><td><p>1299165/20-1</p></td><td><p>0206920/20-2</p></td><td><p>8088 - EQUIPAMENTO - Alteração de informações de cadastro</p></td></tr><tr><td><p>MINDRAY DO BRASIL COMÉRCIO E DISTRIBUIÇÃO DE EQUIPAMENTOS MÉDICOS LTDA. - 09.058.456/0001-87</p></td><td><p>25351.405594/2020-44</p></td><td><p>1512455/20-0</p></td><td><p>1466083/20-1</p></td><td><p>8433 - IVD - Registro de produto</p></td></tr><tr><td><p>MINDRAY DO BRASIL COMÉRCIO E DISTRIBUIÇÃO DE EQUIPAMENTOS MÉDICOS LTDA. - 09.058.456/0001-87</p></td><td><p>25351.405956/2020-05</p></td><td><p>1512710/20-9</p></td><td><p>1466516/20-6</p></td><td><p>8433 - IVD - Registro de produto</p></td></tr></table>
+| **Razão Social - CNPJ** | **Nº do Processo** | **Expediente do Pedido de Desistência** | **Expediente da Petição** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| S MARTIN DO BRASIL EQUIPAMENTOS MEDICOS LTDA - 19.524.713/0001-82 | 25351.566853/2018-98 | 1299165/20-1 | 0206920/20-2 | 8088 - EQUIPAMENTO - Alteração de informações de cadastro |
+| MINDRAY DO BRASIL COMÉRCIO E DISTRIBUIÇÃO DE EQUIPAMENTOS MÉDICOS LTDA. - 09.058.456/0001-87 | 25351.405594/2020-44 | 1512455/20-0 | 1466083/20-1 | 8433 - IVD - Registro de produto |
+| MINDRAY DO BRASIL COMÉRCIO E DISTRIBUIÇÃO DE EQUIPAMENTOS MÉDICOS LTDA. - 09.058.456/0001-87 | 25351.405956/2020-05 | 1512710/20-9 | 1466516/20-6 | 8433 - IVD - Registro de produto |

@@ -25,7 +25,22 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.1.3.01.01.017</p></td><td><p>BENS MÓVEIS NÃO ATIVAVEIS</p></td><td><p>13.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>SERVIÇOS DE INSTRUTORES</p></td><td><p>160.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.010</p></td><td><p>SERVIÇOS DE MEDICINA DO TRABALHO</p></td><td><p>6.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.05.001</p></td><td><p>HOSPEDAGENS E ALIMENT. - FUNCIONÁRIOS</p></td><td><p>1.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.04.001</p></td><td><p>PASSAGENS - FUNCIONÁRIOS</p></td><td><p>1.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>DIÁRIAS - FUNCIONÁRIOS</p></td><td><p>2.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.012</p></td><td><p>SERVIÇOS DE INTERMEDIAÇÃO DE ESTAGIOS/APRENDIZES</p></td><td><p>1.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>INSCRIÇÕES</p></td><td><p>8.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.01.01.018</p></td><td><p>MATERIAIS DE DISTRIBUIÇÃO GRATUITA</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>70.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.03.003</p></td><td><p>DIÁRIAS - COLABORADORES</p></td><td></td><td><p>184.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.018</p></td><td><p>SERVIÇO DE DIVULGAÇÃO INSTITUCIONAL</p></td><td></td><td><p>8.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td><td></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.2.1.01.01.002</p></td><td><p>REFORMAS</p></td><td></td><td><p>70.000,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.1.3.01.01.017 | BENS MÓVEIS NÃO ATIVAVEIS | 13.000,00 |  |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES | 160.000,00 |  |
+| 6.3.1.3.02.01.010 | SERVIÇOS DE MEDICINA DO TRABALHO | 6.000,00 |  |
+| 6.3.1.3.02.05.001 | HOSPEDAGENS E ALIMENT. - FUNCIONÁRIOS | 1.000,00 |  |
+| 6.3.1.3.02.04.001 | PASSAGENS - FUNCIONÁRIOS | 1.000,00 |  |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 2.000,00 |  |
+| 6.3.1.3.02.01.012 | SERVIÇOS DE INTERMEDIAÇÃO DE ESTAGIOS/APRENDIZES | 1.000,00 |  |
+| 6.3.1.3.02.01.047 | INSCRIÇÕES | 8.000,00 |  |
+| 6.3.1.3.01.01.018 | MATERIAIS DE DISTRIBUIÇÃO GRATUITA | 5.000,00 |  |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 70.000,00 |  |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES |  | 184.000,00 |
+| 6.3.1.3.02.01.018 | SERVIÇO DE DIVULGAÇÃO INSTITUCIONAL |  | 8.000,00 |
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS |  | 5.000,00 |
+| 6.3.2.1.01.01.002 | REFORMAS |  | 70.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -29,4 +29,6 @@ JOSÉ WELLINGTON BARROSO DE ARAÚJO DIAS
 
 R$ bilhões
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Autorizado (Lei + Créditos) Liberado para Empenho</p></td>      <td rowspan="1" colspan="1"><p>Empenhado</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista</p></td>      <td rowspan="1" colspan="1"><p>Meta Atingida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/2023 a nov/2024</p></td>      <td rowspan="1" colspan="1"><p>277,2</p></td>      <td rowspan="1" colspan="1"><p>276,3</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>      <td rowspan="1" colspan="1"><p>99,66%</p></td>     </tr>    </tbody>   </table>
+| Período | Autorizado (Lei + Créditos) Liberado para Empenho | Empenhado | Meta Prevista | Meta Atingida |
+| --- | --- | --- | --- | --- |
+| dez/2023 a nov/2024 | 277,2 | 276,3 | 90% | 99,66% |

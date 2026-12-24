@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69531/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69531/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69531"
-sha256_texto: "ddd63586c2d1d367f3b8d1d9585f996de624c2a1e7b8f354659b17e79fa9e23b"
+sha256_texto: "9ce77903b75974a611206ee80b7e5bcfee4f22625bcc9753ff9001ad1137617a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 71, de 13 de novembro de 2015
@@ -29,6 +29,19 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA-PR, no uso das atribuições
 
 a
 
-<table>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>EMPRESA</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>01.943.553/0001-40</p>  							</td>  							<td>  								<p>BETO  								– PINTURAS LTDA. - ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>85.089.647/0001-94</p>  							</td>  							<td>  								<p>A  								J CASTRO – ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>01.524.183/0001-07</p>  							</td>  							<td>  								<p>A  								D TEC-TECNOLOGIA EM DETECÇÃO DE VAZAMENTOS  								LTDA. ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>03.848.364/0001-14</p>  							</td>  							<td>  								<p>PAULO  								ROGERIO BIELESKI – ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>04.709.251/0001-09</p>  							</td>  							<td>  								<p>L.  								GONÇALVES EMPRETEIRA LTDA. ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>02.764.829/0001-96</p>  							</td>  							<td>  								<p>APPOIO  								COMUNICAÇÃO LTDA. - ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>01.373.123/0001-30</p>  							</td>  							<td>  								<p>CYBER  								GENESE SERVIÇOS DE INFORMÁTICA LTDA. ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>03.056.921/0001-64</p>  							</td>  							<td>  								<p>C  								P PEREIRA – TRANSPORTES – ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>82.352.071/0001-18</p>  							</td>  							<td>  								<p>MILTON  								JOSE DA SILVA TURISMO – ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>03.108.922/0001-05</p>  							</td>  							<td>  								<p>ASC  								PRESTAÇÃO DE SERVIÇOS URBANOS LTDA. - ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>03.463.661/0001-41</p>  							</td>  							<td>  								<p>M.  								S. REPRESENTAÇÕES LTDA. - ME</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>72.526.072/0001-88</p>  							</td>  							<td>  								<p>M  								J DOS SANTOS SILVA - ME</p>  							</td>  						</tr>  					</table>
+| CNPJ | EMPRESA |
+| --- | --- |
+| 01.943.553/0001-40 | BETO – PINTURAS LTDA. - ME |
+| 85.089.647/0001-94 | A J CASTRO – ME |
+| 01.524.183/0001-07 | A D TEC-TECNOLOGIA EM DETECÇÃO DE VAZAMENTOS LTDA. ME |
+| 03.848.364/0001-14 | PAULO ROGERIO BIELESKI – ME |
+| 04.709.251/0001-09 | L. GONÇALVES EMPRETEIRA LTDA. ME |
+| 02.764.829/0001-96 | APPOIO COMUNICAÇÃO LTDA. - ME |
+| 01.373.123/0001-30 | CYBER GENESE SERVIÇOS DE INFORMÁTICA LTDA. ME |
+| 03.056.921/0001-64 | C P PEREIRA – TRANSPORTES – ME |
+| 82.352.071/0001-18 | MILTON JOSE DA SILVA TURISMO – ME |
+| 03.108.922/0001-05 | ASC PRESTAÇÃO DE SERVIÇOS URBANOS LTDA. - ME |
+| 03.463.661/0001-41 | M. S. REPRESENTAÇÕES LTDA. - ME |
+| 72.526.072/0001-88 | M J DOS SANTOS SILVA - ME |
 
 LUIZ FERNANDO DA SILVA COSTA

@@ -29,13 +29,23 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CONTA</strong></p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>OBRAS E INSTALAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5007</p></td>      <td rowspan="1" colspan="1"><p>AQUISIÇÃO, CONSTRUÇÃO, INSTALAÇÃO E REFORMA DE SEDE E SUBSEDE</p></td>      <td rowspan="1" colspan="1"><p>220.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>220<strong>.000,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>CONTA</strong></td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.3.2.1.01.01.001</td><td>OBRAS E INSTALAÇÕES</td><td>5007</td><td>AQUISIÇÃO, CONSTRUÇÃO, INSTALAÇÃO E REFORMA DE SEDE E SUBSEDE</td><td>220.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>220<strong>.000,00</strong></td></tr>
+</table>
 
 Parágrafo Único - Os Recursos utilizados para a cobertura deste Crédito Adicional Especial será oriunda da anulação parcial da seguinte dotação:
 
 ANULA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULA<strong>ÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.003</p></td>      <td rowspan="1" colspan="1"><p>INSTALAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5007</p></td>      <td rowspan="1" colspan="1"><p>AQUISIÇÃO, CONSTRUÇÃO, INSTALAÇÃO E REFORMA DE SEDE E SUBSEDE</p></td>      <td rowspan="1" colspan="1"><p>220.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>220.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>ANULA<strong>ÇÃO</strong></td></tr>
+<tr><td>6.3.2.1.03.01.003</td><td>INSTALAÇÕES</td><td>5007</td><td>AQUISIÇÃO, CONSTRUÇÃO, INSTALAÇÃO E REFORMA DE SEDE E SUBSEDE</td><td>220.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>220.000,00</td></tr>
+</table>
 
 JOSENY GUSMÃO DA SILVA
 

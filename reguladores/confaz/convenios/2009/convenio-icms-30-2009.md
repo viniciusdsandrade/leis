@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>191</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Implantes expansíveis, de aço inoxidável e de cromo cobalto, para dilatar artérias "Stents"</p> </td> </tr></tbody></table>
+| 191 | 9021.90.81 | Implantes expansíveis, de aço inoxidável e de cromo cobalto, para dilatar artérias "Stents" |
+| --- | --- | --- |
 
 ”.
 

@@ -63,10 +63,69 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Repasse de recursos financeiros no 1º Trimestre de 2019
 
-<table><tr></tr><tr><td><p>Unidade da Federação</p></td><td><p>Valor médio mensal aprovado em setembro, outubro e novembro de 2018.</p></td><td><p>Ajuste Mensal a Maior</p></td><td><p>Ressarcimento de estoque (valor mensal)</p></td><td><p>Valor de pagamento de janeiro, fevereiro e março</p></td></tr><tr><td><p>Acre</p></td><td><p>R$ 41.101,27</p></td><td><p>R$ 0,00</p></td><td><p>R$ 3.450,85</p></td><td><p>R$ 44.552,12</p></td></tr><tr><td><p>Alagoas</p></td><td><p>R$ 495.111,78</p></td><td><p>R$ 0,00</p></td><td><p>R$ 17.907,82</p></td><td><p>R$ 513.019,60</p></td></tr><tr><td><p>Amapá</p></td><td><p>R$ 21.275,44</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 21.275,44</p></td></tr><tr><td><p>Amazonas</p></td><td><p>R$ 434.505,42</p></td><td><p>R$ 0,00</p></td><td><p>R$ 21.764,92</p></td><td><p>R$ 456.270,34</p></td></tr><tr><td><p>Bahia</p></td><td><p>R$ 1.082.623,28</p></td><td><p>R$ 0,00</p></td><td><p>R$ 58.915,88</p></td><td><p>R$ 1.141.539,16</p></td></tr><tr><td><p>Ceará</p></td><td><p>R$ 1.471.505,27</p></td><td><p>R$ 0,00</p></td><td><p>R$ 269.618,62</p></td><td><p>R$ 1.741.123,89</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>R$ 851.439,30</p></td><td><p>R$ 0,00</p></td><td><p>R$ 158.240,62</p></td><td><p>R$ 1.009.679,92</p></td></tr><tr><td><p>Espirito Santo</p></td><td><p>R$ 1.617.886,47</p></td><td><p>R$ 0,00</p></td><td><p>R$ 149.939,89</p></td><td><p>R$ 1.767.826,36</p></td></tr><tr><td><p>Goiás</p></td><td><p>R$ 1.895.499,06</p></td><td><p>R$ 0,00</p></td><td><p>R$ 156.504,72</p></td><td><p>R$ 2.052.003,78</p></td></tr><tr><td><p>Maranhão</p></td><td><p>R$ 395.238,70</p></td><td><p>R$ 0,00</p></td><td><p>R$ 34.467,66</p></td><td><p>R$ 429.706,36</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>R$ 895.327,75</p></td><td><p>R$ 287.436,12</p></td><td><p>R$ 49.887,26</p></td><td><p>R$ 1.232.651,13</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>R$ 1.157.765,99</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.569,86</p></td><td><p>R$ 1.208.335,85</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>R$ 4.267.757,29</p></td><td><p>R$ 0,00</p></td><td><p>R$ 690.922,56</p></td><td><p>R$ 4.958.679,85</p></td></tr><tr><td><p>Pará</p></td><td><p>R$ 541.379,90</p></td><td><p>R$ 0,00</p></td><td><p>R$ 7.086,25</p></td><td><p>R$ 548.466,15</p></td></tr><tr><td><p>Paraíba</p></td><td><p>R$ 1.195.773,42</p></td><td><p>R$ 0,00</p></td><td><p>R$ 91.877,42</p></td><td><p>R$ 1.287.650,84</p></td></tr><tr><td><p>Paraná</p></td><td><p>R$ 5.020.197,45</p></td><td><p>R$ 0,00</p></td><td><p>R$ 362.867,34</p></td><td><p>R$ 5.383.064,79</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>R$ 853.456,05</p></td><td><p>R$ 0,00</p></td><td><p>R$ 115.739,90</p></td><td><p>R$ 969.195,95</p></td></tr><tr><td><p>Piauí</p></td><td><p>R$ 392.039,41</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.761,15</p></td><td><p>R$ 442.800,56</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>R$ 1.771.508,24</p></td><td><p>R$ 0,00</p></td><td><p>R$ 417.413,27</p></td><td><p>R$ 2.188.921,51</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>R$ 244.141,30</p></td><td><p>R$ 0,00</p></td><td><p>R$ 12.590,64</p></td><td><p>R$ 256.731,94</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>R$ 1.909.080,19</p></td><td><p>R$ 0,00</p></td><td><p>R$ 257.464,31</p></td><td><p>R$ 2.166.544,50</p></td></tr><tr><td><p>Rondônia</p></td><td><p>R$ 148.102,65</p></td><td><p>R$ 0,00</p></td><td><p>R$ 3.682,97</p></td><td><p>R$ 151.785,62</p></td></tr><tr><td><p>Roraima</p></td><td><p>R$ 8.467,61</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 8.467,61</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>R$ 2.849.111,78</p></td><td><p>R$ 0,00</p></td><td><p>R$ 218.977,91</p></td><td><p>R$ 3.068.089,69</p></td></tr><tr><td><p>São Paulo</p></td><td><p>R$ 23.743.733,12</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.826.091,55</p></td><td><p>R$ 25.569.824,67</p></td></tr><tr><td><p>Sergipe</p></td><td><p>R$ 456.583,42</p></td><td><p>R$ 177.533,78</p></td><td><p>R$ 48.665,43</p></td><td><p>R$ 682.782,63</p></td></tr><tr><td><p>Tocantins</p></td><td><p>R$ 185.813,90</p></td><td><p>R$ 0,00</p></td><td><p>R$ 245,20</p></td><td><p>R$ 186.059,10</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 53.946.425,46</p></td><td><p>R$ 464.969,90</p></td><td><p>R$ 5.075.654,00</p></td><td><p>R$ 59.487.049,36</p></td></tr><tr><td><p>TOTAL PORTARIA</p></td><td><p>R$ 178.461.148,08</p></td></tr></table>
+| Unidade da Federação | Valor médio mensal aprovado em setembro, outubro e novembro de 2018. | Ajuste Mensal a Maior | Ressarcimento de estoque (valor mensal) | Valor de pagamento de janeiro, fevereiro e março |
+| --- | --- | --- | --- | --- |
+| Acre | R$ 41.101,27 | R$ 0,00 | R$ 3.450,85 | R$ 44.552,12 |
+| Alagoas | R$ 495.111,78 | R$ 0,00 | R$ 17.907,82 | R$ 513.019,60 |
+| Amapá | R$ 21.275,44 | R$ 0,00 | R$ 0,00 | R$ 21.275,44 |
+| Amazonas | R$ 434.505,42 | R$ 0,00 | R$ 21.764,92 | R$ 456.270,34 |
+| Bahia | R$ 1.082.623,28 | R$ 0,00 | R$ 58.915,88 | R$ 1.141.539,16 |
+| Ceará | R$ 1.471.505,27 | R$ 0,00 | R$ 269.618,62 | R$ 1.741.123,89 |
+| Distrito Federal | R$ 851.439,30 | R$ 0,00 | R$ 158.240,62 | R$ 1.009.679,92 |
+| Espirito Santo | R$ 1.617.886,47 | R$ 0,00 | R$ 149.939,89 | R$ 1.767.826,36 |
+| Goiás | R$ 1.895.499,06 | R$ 0,00 | R$ 156.504,72 | R$ 2.052.003,78 |
+| Maranhão | R$ 395.238,70 | R$ 0,00 | R$ 34.467,66 | R$ 429.706,36 |
+| Mato Grosso | R$ 895.327,75 | R$ 287.436,12 | R$ 49.887,26 | R$ 1.232.651,13 |
+| Mato Grosso do Sul | R$ 1.157.765,99 | R$ 0,00 | R$ 50.569,86 | R$ 1.208.335,85 |
+| Minas Gerais | R$ 4.267.757,29 | R$ 0,00 | R$ 690.922,56 | R$ 4.958.679,85 |
+| Pará | R$ 541.379,90 | R$ 0,00 | R$ 7.086,25 | R$ 548.466,15 |
+| Paraíba | R$ 1.195.773,42 | R$ 0,00 | R$ 91.877,42 | R$ 1.287.650,84 |
+| Paraná | R$ 5.020.197,45 | R$ 0,00 | R$ 362.867,34 | R$ 5.383.064,79 |
+| Pernambuco | R$ 853.456,05 | R$ 0,00 | R$ 115.739,90 | R$ 969.195,95 |
+| Piauí | R$ 392.039,41 | R$ 0,00 | R$ 50.761,15 | R$ 442.800,56 |
+| Rio de Janeiro | R$ 1.771.508,24 | R$ 0,00 | R$ 417.413,27 | R$ 2.188.921,51 |
+| Rio Grande do Norte | R$ 244.141,30 | R$ 0,00 | R$ 12.590,64 | R$ 256.731,94 |
+| Rio Grande do Sul | R$ 1.909.080,19 | R$ 0,00 | R$ 257.464,31 | R$ 2.166.544,50 |
+| Rondônia | R$ 148.102,65 | R$ 0,00 | R$ 3.682,97 | R$ 151.785,62 |
+| Roraima | R$ 8.467,61 | R$ 0,00 | R$ 0,00 | R$ 8.467,61 |
+| Santa Catarina | R$ 2.849.111,78 | R$ 0,00 | R$ 218.977,91 | R$ 3.068.089,69 |
+| São Paulo | R$ 23.743.733,12 | R$ 0,00 | R$ 1.826.091,55 | R$ 25.569.824,67 |
+| Sergipe | R$ 456.583,42 | R$ 177.533,78 | R$ 48.665,43 | R$ 682.782,63 |
+| Tocantins | R$ 185.813,90 | R$ 0,00 | R$ 245,20 | R$ 186.059,10 |
+| TOTAL | R$ 53.946.425,46 | R$ 464.969,90 | R$ 5.075.654,00 | R$ 59.487.049,36 |
+| TOTAL PORTARIA | R$ 178.461.148,08 |  |  |  |
 
 ## ANEXO II — Repasse de recursos financeiros dos medicamentos Sildenafila 20mg, 25mg e 50mg, Octreotid20mg e
 
 30mg, Galantamina 8mg, 16mg e 24mg no 1º Trimestre de 2019
 
-<table><tr></tr><tr><td><p>UNIDADE DA FEDERAÇÃO</p></td><td><p>TOTAL SILDENAFILA</p></td><td><p>TOTAL OCTREOTIDA</p></td><td><p>TOTAL GALANTAMINA</p></td></tr><tr><td><p>Acre</p></td><td><p>R$ 0,00</p></td><td><p>R$ 10.340,30</p></td><td><p>R$ 12,26</p></td></tr><tr><td><p>Alagoas</p></td><td><p>R$ 13.053,60</p></td><td><p>R$ 36.310,56</p></td><td><p>R$ 4.359,30</p></td></tr><tr><td><p>Amapá</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Amazonas</p></td><td><p>R$ 3.351,60</p></td><td><p>R$ 55.862,40</p></td><td><p>R$ 6.080,78</p></td></tr><tr><td><p>Bahia</p></td><td><p>R$ 156.874,20</p></td><td><p>R$ 0,00</p></td><td><p>R$ 19.873,44</p></td></tr><tr><td><p>Ceará</p></td><td><p>R$ 174.036,24</p></td><td><p>R$ 606.988,00</p></td><td><p>R$ 27.831,62</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>R$ 145.643,96</p></td><td><p>R$ 324.001,92</p></td><td><p>R$ 5.076,00</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>R$ 56.316,00</p></td><td><p>R$ 289.619,13</p></td><td><p>R$ 103.884,56</p></td></tr><tr><td><p>Goiás</p></td><td><p>R$ 50.583,96</p></td><td><p>R$ 333.328,58</p></td><td><p>R$ 85.601,64</p></td></tr><tr><td><p>Maranhão</p></td><td><p>R$ 0,00</p></td><td><p>R$ 103.403,00</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>R$ 27.871,20</p></td><td><p>R$ 117.072,02</p></td><td><p>R$ 4.718,58</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>R$ 24.611,10</p></td><td><p>R$ 104.383,47</p></td><td><p>R$ 22.715,03</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>R$ 88.455,04</p></td><td><p>R$ 1.748.887,26</p></td><td><p>R$ 235.425,38</p></td></tr><tr><td><p>Pará</p></td><td><p>R$ 15.699,60</p></td><td><p>R$ 0,00</p></td><td><p>R$ 5.559,16</p></td></tr><tr><td><p>Paraíba</p></td><td><p>R$ 48.997,20</p></td><td><p>R$ 133.146,85</p></td><td><p>R$ 93.488,22</p></td></tr><tr><td><p>Paraná</p></td><td><p>R$ 147.573,38</p></td><td><p>R$ 681.034,46</p></td><td><p>R$ 259.994,19</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>R$ 105.652,40</p></td><td><p>R$ 222.230,11</p></td><td><p>R$ 19.337,19</p></td></tr><tr><td><p>Piauí</p></td><td><p>R$ 20.021,40</p></td><td><p>R$ 94.966,08</p></td><td><p>R$ 37.295,98</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>R$ 4.233,60</p></td><td><p>R$ 1.206.017,12</p></td><td><p>R$ 41.989,11</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>R$ 0,00</p></td><td><p>R$ 5.586,24</p></td><td><p>R$ 32.185,70</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>R$ 157.285,76</p></td><td><p>R$ 585.450,83</p></td><td><p>R$ 29.656,36</p></td></tr><tr><td><p>Rondônia</p></td><td><p>R$ 2.646,00</p></td><td><p>R$ 7.547,18</p></td><td><p>R$ 855,73</p></td></tr><tr><td><p>Roraima</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>R$ 55.144,12</p></td><td><p>R$ 540.521,89</p></td><td><p>R$ 61.267,74</p></td></tr><tr><td><p>São Paulo</p></td><td><p>R$ 934.760,48</p></td><td><p>R$ 2.714.975,08</p></td><td><p>R$ 1.828.539,11</p></td></tr><tr><td><p>Sergipe</p></td><td><p>R$ 6.598,20</p></td><td><p>R$ 131.482,49</p></td><td><p>R$ 7.915,60</p></td></tr><tr><td><p>Tocantins</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 735,60</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 2.239.409,04</p></td><td><p>R$ 10.053.154,97</p></td><td><p>R$ 2.934.398,28</p></td></tr></table>
+| UNIDADE DA FEDERAÇÃO | TOTAL SILDENAFILA | TOTAL OCTREOTIDA | TOTAL GALANTAMINA |
+| --- | --- | --- | --- |
+| Acre | R$ 0,00 | R$ 10.340,30 | R$ 12,26 |
+| Alagoas | R$ 13.053,60 | R$ 36.310,56 | R$ 4.359,30 |
+| Amapá | R$ 0,00 | R$ 0,00 | R$ 0,00 |
+| Amazonas | R$ 3.351,60 | R$ 55.862,40 | R$ 6.080,78 |
+| Bahia | R$ 156.874,20 | R$ 0,00 | R$ 19.873,44 |
+| Ceará | R$ 174.036,24 | R$ 606.988,00 | R$ 27.831,62 |
+| Distrito Federal | R$ 145.643,96 | R$ 324.001,92 | R$ 5.076,00 |
+| Espírito Santo | R$ 56.316,00 | R$ 289.619,13 | R$ 103.884,56 |
+| Goiás | R$ 50.583,96 | R$ 333.328,58 | R$ 85.601,64 |
+| Maranhão | R$ 0,00 | R$ 103.403,00 | R$ 0,00 |
+| Mato Grosso | R$ 27.871,20 | R$ 117.072,02 | R$ 4.718,58 |
+| Mato Grosso do Sul | R$ 24.611,10 | R$ 104.383,47 | R$ 22.715,03 |
+| Minas Gerais | R$ 88.455,04 | R$ 1.748.887,26 | R$ 235.425,38 |
+| Pará | R$ 15.699,60 | R$ 0,00 | R$ 5.559,16 |
+| Paraíba | R$ 48.997,20 | R$ 133.146,85 | R$ 93.488,22 |
+| Paraná | R$ 147.573,38 | R$ 681.034,46 | R$ 259.994,19 |
+| Pernambuco | R$ 105.652,40 | R$ 222.230,11 | R$ 19.337,19 |
+| Piauí | R$ 20.021,40 | R$ 94.966,08 | R$ 37.295,98 |
+| Rio de Janeiro | R$ 4.233,60 | R$ 1.206.017,12 | R$ 41.989,11 |
+| Rio Grande do Norte | R$ 0,00 | R$ 5.586,24 | R$ 32.185,70 |
+| Rio Grande do Sul | R$ 157.285,76 | R$ 585.450,83 | R$ 29.656,36 |
+| Rondônia | R$ 2.646,00 | R$ 7.547,18 | R$ 855,73 |
+| Roraima | R$ 0,00 | R$ 0,00 | R$ 0,00 |
+| Santa Catarina | R$ 55.144,12 | R$ 540.521,89 | R$ 61.267,74 |
+| São Paulo | R$ 934.760,48 | R$ 2.714.975,08 | R$ 1.828.539,11 |
+| Sergipe | R$ 6.598,20 | R$ 131.482,49 | R$ 7.915,60 |
+| Tocantins | R$ 0,00 | R$ 0,00 | R$ 735,60 |
+| Total | R$ 2.239.409,04 | R$ 10.053.154,97 | R$ 2.934.398,28 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42964/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42964/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42964"
-sha256_texto: "78091187e7f1352c429f6935a346b64891ce738392e4d932bc641f41cfa28f06"
+sha256_texto: "41cadc9013231c59fdd85f9f31b3dcb1e987945f823f8d363836615e115b2abc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 17, de 11 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Cancelamento, de ofício, do CPF abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>566.124.355-34</p>    </td>    <td>    <p>SILVANO ROBERTO SIMÕES AMÉRICO</p>    </td>    <td>    <p>10580.725.166/2013-35</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 566.124.355-34 | SILVANO ROBERTO SIMÕES AMÉRICO | 10580.725.166/2013-35 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

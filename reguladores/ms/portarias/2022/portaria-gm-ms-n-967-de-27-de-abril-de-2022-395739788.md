@@ -31,4 +31,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 EQUIPES DE ATENÇÃO PRIMÁRIA PRISIONAL DESCREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Itapaci</p></td>      <td rowspan="1" colspan="1"><p>5210901</p></td>      <td rowspan="1" colspan="1"><p>2769433</p></td>      <td rowspan="1" colspan="1"><p>1621726</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Flores de Goiás</p></td>      <td rowspan="1" colspan="1"><p>5207907</p></td>      <td rowspan="1" colspan="1"><p>7307993</p></td>      <td rowspan="1" colspan="1"><p>1560476</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Goianira</p></td>      <td rowspan="1" colspan="1"><p>5208806</p></td>      <td rowspan="1" colspan="1"><p>2361647</p></td>      <td rowspan="1" colspan="1"><p>1633317</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Itapirapuã</p></td>      <td rowspan="1" colspan="1"><p>5211008</p></td>      <td rowspan="1" colspan="1"><p>5729246</p></td>      <td rowspan="1" colspan="1"><p>1666304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>4 Municípios</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4 eAPP</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>CNES</td><td>INE</td></tr>
+<tr><td>GO</td><td>Itapaci</td><td>5210901</td><td>2769433</td><td>1621726</td></tr>
+<tr><td>GO</td><td>Flores de Goiás</td><td>5207907</td><td>7307993</td><td>1560476</td></tr>
+<tr><td>GO</td><td>Goianira</td><td>5208806</td><td>2361647</td><td>1633317</td></tr>
+<tr><td>GO</td><td>Itapirapuã</td><td>5211008</td><td>5729246</td><td>1666304</td></tr>
+<tr><td>Total</td><td colspan="2">4 Municípios</td><td>-</td><td>4 eAPP</td></tr>
+</table>

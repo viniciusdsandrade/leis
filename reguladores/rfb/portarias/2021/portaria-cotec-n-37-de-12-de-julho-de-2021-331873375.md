@@ -31,4 +31,12 @@ ANEXO ÚNICO
 
 Relação de transações disponíveis para as SEFAZ em API do PUCOMEX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da transação</p></td>      <td rowspan="1" colspan="1"><p>Descrição da transação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXANEXAR</p></td>      <td rowspan="1" colspan="1"><p>Consultar e anexar documentos no módulo Anexação Eletrônica de Documentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIMPCONSEF</p></td>      <td rowspan="1" colspan="1"><p>Consultar Declaração Única de Importação (DUIMP) SEFAZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIMPCOSFAZ</p></td>      <td rowspan="1" colspan="1"><p>Consultar DUIMP Completa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DUEXCONRES</p></td>      <td rowspan="1" colspan="1"><p>Realiza consultas de Declaração Única de Exportação (DU-E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PCCECOSOL</p></td>      <td rowspan="1" colspan="1"><p>Realiza a consulta das solicitações de cálculos de ICMS pendentes no Pagamento Centralizado do Comércio Exterior (PCCE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PCCENOTCAL</p></td>      <td rowspan="1" colspan="1"><p>Recebe dados de declaração de ICMS das SEFAZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PCCENOTCUM</p></td>      <td rowspan="1" colspan="1"><p>Confirma crédito de pagamento de ICMS</p></td>     </tr>    </tbody>   </table>
+| Nome da transação | Descrição da transação |
+| --- | --- |
+| ANEXANEXAR | Consultar e anexar documentos no módulo Anexação Eletrônica de Documentos |
+| DIMPCONSEF | Consultar Declaração Única de Importação (DUIMP) SEFAZ |
+| DIMPCOSFAZ | Consultar DUIMP Completa |
+| DUEXCONRES | Realiza consultas de Declaração Única de Exportação (DU-E) |
+| PCCECOSOL | Realiza a consulta das solicitações de cálculos de ICMS pendentes no Pagamento Centralizado do Comércio Exterior (PCCE) |
+| PCCENOTCAL | Recebe dados de declaração de ICMS das SEFAZ |
+| PCCENOTCUM | Confirma crédito de pagamento de ICMS |

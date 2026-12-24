@@ -33,7 +33,9 @@ Considerando a Resolução nº 112/CIB/SP, de 14 de dezembro de 2018, resolve:
 
 **Art. 1º** Fica desabilitado do código 05.06 - Tratamento do Glaucoma com Medicamentos no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento a seguir descrito:
 
-<table><tr></tr><tr><td><p>MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ESTABELECIMENTO/GESTÃO</p></td><td><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td><p>SAO JOSÉ DO RIO PRETO/SP</p></td><td><p>2097656</p></td><td><p>51.846.871/0001-61</p></td><td><p>HOSPITAL DO OLHO RIO PRETO LTDA</p></td><td><p>05.06</p></td></tr></table>
+| MUNICÍPIO/UF | CNES | CNPJ | ESTABELECIMENTO/GESTÃO | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| SAO JOSÉ DO RIO PRETO/SP | 2097656 | 51.846.871/0001-61 | HOSPITAL DO OLHO RIO PRETO LTDA | 05.06 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

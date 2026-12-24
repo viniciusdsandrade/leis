@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47675/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47675"
-sha256_texto: "e8d2d3eb8a5ae00d4ad71c9133144de0e43c53820ead4d82a07bdd49208710cc"
+sha256_texto: "9abd9769522bdcf04ec8a6c1acd95e52f47cc938a551f634dd923ee455dc459f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 53, de 11 de novembro de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.878.951/0001-20 </p>    </td>    <td>    <p>02.104.896/0001-84 </p>    </td>   </tr>   <tr>    <td>    <p>08.807.422/0001-85 </p>    </td>    <td>    <p>02.501.508/0001-07 </p>    </td>   </tr>  </table>
+| 01.878.951/0001-20 | 02.104.896/0001-84 |
+| --- | --- |
+| 08.807.422/0001-85 | 02.501.508/0001-07 |

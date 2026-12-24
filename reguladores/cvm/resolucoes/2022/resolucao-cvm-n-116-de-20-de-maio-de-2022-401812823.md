@@ -39,7 +39,33 @@ RECEITA DE CONTRATO COM CLIENTE
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 15
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>5 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>9 - 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do contrato</p></td>      <td rowspan="1" colspan="1"><p>9 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Combinação de contrato</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modificação de contrato</p></td>      <td rowspan="1" colspan="1"><p>18 - 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação de obrigação de<em>performance</em></p></td>      <td rowspan="1" colspan="1"><p>22 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Satisfação de obrigação de<em>performance</em></p></td>      <td rowspan="1" colspan="1"><p>31 - 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>46 - 90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Determinação do preço da transação</p></td>      <td rowspan="1" colspan="1"><p>47 - 72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alocação do preço da transação a obrigação de<em>performance</em></p></td>      <td rowspan="1" colspan="1"><p>73 - 86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alterações no preço da transação</p></td>      <td rowspan="1" colspan="1"><p>87 - 90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CUSTOS DO CONTRATO</p></td>      <td rowspan="1" colspan="1"><p>91 - 104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo incremental para obtenção de contrato</p></td>      <td rowspan="1" colspan="1"><p>91 - 94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo para cumprir o contrato</p></td>      <td rowspan="1" colspan="1"><p>95 - 98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amortização e redução ao valor recuperável</p></td>      <td rowspan="1" colspan="1"><p>99 - 104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>105 - 109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>110 - 129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contrato com cliente</p></td>      <td rowspan="1" colspan="1"><p>113 - 122</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamentos significativos na aplicação deste pronunciamento</p></td>      <td rowspan="1" colspan="1"><p>123 - 126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos reconhecidos a partir dos custos para obter ou cumprir contrato com cliente</p></td>      <td rowspan="1" colspan="1"><p>127 - 128</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedientes práticos</p></td>      <td rowspan="1" colspan="1"><p>129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice A - Definição de termos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice B - Orientação de aplicação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice C - Data de vigência e transição</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 4 |
+| ALCANCE | 5 - 8 |
+| RECONHECIMENTO | 9 - 45 |
+| Identificação do contrato | 9 - 16 |
+| Combinação de contrato | 17 |
+| Modificação de contrato | 18 - 21 |
+| Identificação de obrigação de*performance* | 22 - 30 |
+| Satisfação de obrigação de*performance* | 31 - 45 |
+| MENSURAÇÃO | 46 - 90 |
+| Determinação do preço da transação | 47 - 72 |
+| Alocação do preço da transação a obrigação de*performance* | 73 - 86 |
+| Alterações no preço da transação | 87 - 90 |
+| CUSTOS DO CONTRATO | 91 - 104 |
+| Custo incremental para obtenção de contrato | 91 - 94 |
+| Custo para cumprir o contrato | 95 - 98 |
+| Amortização e redução ao valor recuperável | 99 - 104 |
+| APRESENTAÇÃO | 105 - 109 |
+| DIVULGAÇÃO | 110 - 129 |
+| Contrato com cliente | 113 - 122 |
+| Julgamentos significativos na aplicação deste pronunciamento | 123 - 126 |
+| Ativos reconhecidos a partir dos custos para obter ou cumprir contrato com cliente | 127 - 128 |
+| Expedientes práticos | 129 |
+| Apêndice A - Definição de termos |  |
+| Apêndice B - Orientação de aplicação |  |
+| Apêndice C - Data de vigência e transição |  |
 
 Objetivo
 

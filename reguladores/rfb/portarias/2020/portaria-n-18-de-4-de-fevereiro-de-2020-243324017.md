@@ -115,7 +115,11 @@ Observações:
 
 2) CONVENÇÕES DE FORMATO
 
-<table><tr></tr><tr><td><p>X</p></td><td><p>Campo alfanumérico com tamanho especificado na descrição, alinhado à esquerda com brancos à direita, sem caracteres especiais. Se vazio, preencher com brancos.</p></td></tr><tr><td><p>DATA</p></td><td><p>Campo data no formato DD/MM/AAAA</p><p>onde: DD - Dia, MM - Mês e AAAA - Ano.</p><p>Se vazio, preencher com zeros.</p></td></tr><tr><td><p>DATA GERAL</p></td><td><p>Campo data no formato DD/MM/AAAA HH:NN:SS</p><p>onde: DD - Dia, MM - Mês, AAAA - Ano, HH - Hora, NN - Minuto e SS - Segundo.Se vazio, preencher com zeros.</p></td></tr><tr><td><p>CCTTEEE</p></td><td><p>Campo alfanumérico com tamanho especificado na descrição</p><p>Onde: CC = cor TT = tipo EEE = elementos.Se vazio, preencher com brancos.</p></td></tr></table>
+| X | Campo alfanumérico com tamanho especificado na descrição, alinhado à esquerda com brancos à direita, sem caracteres especiais. Se vazio, preencher com brancos. |
+| --- | --- |
+| DATA | Campo data no formato DD/MM/AAAA<br>onde: DD - Dia, MM - Mês e AAAA - Ano.<br>Se vazio, preencher com zeros. |
+| DATA GERAL | Campo data no formato DD/MM/AAAA HH:NN:SS<br>onde: DD - Dia, MM - Mês, AAAA - Ano, HH - Hora, NN - Minuto e SS - Segundo.Se vazio, preencher com zeros. |
+| CCTTEEE | Campo alfanumérico com tamanho especificado na descrição<br>Onde: CC = cor TT = tipo EEE = elementos.Se vazio, preencher com brancos. |
 
 3) ARQUIVO DAS SOBRAS DE BAGAGENS
 
@@ -151,13 +155,50 @@ f) Havendo mais de um volume para a mesma reserva e passageiro, deve-se incluir 
 
 3.2) Leiaute do arquivo
 
-<table><tr></tr><tr><td><p>Ordem</p></td><td><p>Campo</p></td><td><p>Tamanho</p><p>Mínimo</p></td><td><p>Tamanho</p><p>Máximo</p></td><td><p>Formato</p></td></tr><tr><td><p>01</p></td><td><p>DATA_LEITURA</p></td><td><p>19</p></td><td><p>19</p></td><td><p>DATA GERAL</p></td></tr><tr><td><p>02</p></td><td><p>COD_SITUACAO</p></td><td><p>2</p></td><td><p>2</p></td><td><p>X</p></td></tr><tr><td><p>03</p></td><td><p>ETIQUETA</p></td><td><p>8</p></td><td><p>8</p></td><td><p>X</p></td></tr><tr><td><p>04</p></td><td><p>RESERVA</p></td><td><p>6</p></td><td><p>6</p></td><td><p>X</p></td></tr><tr><td><p>05</p></td><td><p>VOO_BAG</p></td><td><p>1</p></td><td><p>6</p></td><td><p>X</p></td></tr><tr><td><p>06</p></td><td><p>DATA_VOO_BAG</p></td><td><p>10</p></td><td><p>10</p></td><td><p>DATA</p></td></tr><tr><td><p>07</p></td><td><p>COR_TIPO</p></td><td><p>7</p></td><td><p>7</p></td><td><p>CCTTEEE</p></td></tr><tr><td><p>08</p></td><td><p>OBSERVACAO</p></td><td><p>1</p></td><td><p>100</p></td><td><p>X</p></td></tr><tr><td><p>09</p></td><td><p>DATA_VOO_PAX</p></td><td><p>10</p></td><td><p>10</p></td><td><p>DATA</p></td></tr><tr><td><p>10</p></td><td><p>VOO_PAX</p></td><td><p>1</p></td><td><p>6</p></td><td><p>X</p></td></tr><tr><td><p>11</p></td><td><p>NOME_PAX</p></td><td><p>4</p></td><td><p>150</p></td><td><p>X</p></td></tr><tr><td><p>12</p></td><td><p>DOC_PAX</p></td><td><p>4</p></td><td><p>30</p></td><td><p>X</p></td></tr></table>
+| Ordem | Campo | Tamanho<br>Mínimo | Tamanho<br>Máximo | Formato |
+| --- | --- | --- | --- | --- |
+| 01 | DATA\_LEITURA | 19 | 19 | DATA GERAL |
+| 02 | COD\_SITUACAO | 2 | 2 | X |
+| 03 | ETIQUETA | 8 | 8 | X |
+| 04 | RESERVA | 6 | 6 | X |
+| 05 | VOO\_BAG | 1 | 6 | X |
+| 06 | DATA\_VOO\_BAG | 10 | 10 | DATA |
+| 07 | COR\_TIPO | 7 | 7 | CCTTEEE |
+| 08 | OBSERVACAO | 1 | 100 | X |
+| 09 | DATA\_VOO\_PAX | 10 | 10 | DATA |
+| 10 | VOO\_PAX | 1 | 6 | X |
+| 11 | NOME\_PAX | 4 | 150 | X |
+| 12 | DOC\_PAX | 4 | 30 | X |
 
-<table><tr></tr><tr><td><p>Ordem</p></td><td><p>Observação</p></td></tr><tr><td><p>01</p></td><td><p>Momento exato em que o funcionário realiza a leitura ou inserção dos dados da bagagem.</p><p>Tamanho fixo com 19 posições.</p><p>Se vazio, preencher com zeros.</p></td></tr><tr><td><p>02</p></td><td><p>Tamanho fixo com 2 posições.</p><p>Informa qual o estado da bagagem durante a passagem pela alfândega. Observar as situações no QUADRO 01.</p><p>Preenchimento obrigatório com um código válido.</p></td></tr><tr><td><p>03</p></td><td><p>Tamanho fixo com 8 posições.</p><p>Informa o código da etiqueta da bagagem.</p><p>Se vazio, preencher com brancos.</p></td></tr><tr><td><p>04</p></td><td><p>Tamanho fixo com 6 posições.</p><p>Informa o código da reserva do passageiro.</p><p>Sem reserva, preencher com brancos.</p></td></tr><tr><td><p>05</p></td><td><p>Tamanho Variável com até 6 posições.</p><p>Informa em qual voo a bagagem desembarcou.</p><p>Se vazio, preencher com brancos.</p></td></tr><tr><td><p>06</p></td><td><p>Tamanho fixo com 10 posições.</p><p>Data do desembarque do voo da bagagem.</p><p>Se vazio, preencher com zeros.</p></td></tr><tr><td><p>07</p></td><td><p>Tamanho fixo com 7 posições.</p><p>Descrição da cor e tipo da bagagem (IATA Baggage Identification Chart).</p><p>CC = cor TT = tipo EEE = elementos</p><p>Se vazio, preencher com brancos.</p></td></tr><tr><td><p>08</p></td><td><p>Tamanho variável até 100 posições.</p><p>Campo para informações adicionais. Caso seja Situação PR informar nesse campo o número do processo PIR.</p><p>Caso não haja observação, preencher com brancos.</p></td></tr><tr><td><p>09</p></td><td><p>Tamanho fixo com 10 posições.</p><p>Informar data do voo de origem do passageiro.</p><p>Se vazio, preencher com zeros.</p></td></tr><tr><td><p>10</p></td><td><p>Tamanho Variável com até 6 posições.</p><p>Informa em qual voo o passageiro desembarcou.</p><p>Se vazio, preencher com brancos.</p></td></tr><tr><td><p>11</p></td><td><p>Tamanho variável até 150 posições.</p><p>Informa nome do passageiro.</p><p>Sem nome, preencher com brancos.</p></td></tr><tr><td><p>12</p></td><td><p>Tamanho variável até 30 posições.</p><p>Informa o número do documento do passageiro.</p><p>Sem documento, preencher com brancos.</p></td></tr></table>
+| Ordem | Observação |
+| --- | --- |
+| 01 | Momento exato em que o funcionário realiza a leitura ou inserção dos dados da bagagem.<br>Tamanho fixo com 19 posições.<br>Se vazio, preencher com zeros. |
+| 02 | Tamanho fixo com 2 posições.<br>Informa qual o estado da bagagem durante a passagem pela alfândega. Observar as situações no QUADRO 01.<br>Preenchimento obrigatório com um código válido. |
+| 03 | Tamanho fixo com 8 posições.<br>Informa o código da etiqueta da bagagem.<br>Se vazio, preencher com brancos. |
+| 04 | Tamanho fixo com 6 posições.<br>Informa o código da reserva do passageiro.<br>Sem reserva, preencher com brancos. |
+| 05 | Tamanho Variável com até 6 posições.<br>Informa em qual voo a bagagem desembarcou.<br>Se vazio, preencher com brancos. |
+| 06 | Tamanho fixo com 10 posições.<br>Data do desembarque do voo da bagagem.<br>Se vazio, preencher com zeros. |
+| 07 | Tamanho fixo com 7 posições.<br>Descrição da cor e tipo da bagagem (IATA Baggage Identification Chart).<br>CC = cor TT = tipo EEE = elementos<br>Se vazio, preencher com brancos. |
+| 08 | Tamanho variável até 100 posições.<br>Campo para informações adicionais. Caso seja Situação PR informar nesse campo o número do processo PIR.<br>Caso não haja observação, preencher com brancos. |
+| 09 | Tamanho fixo com 10 posições.<br>Informar data do voo de origem do passageiro.<br>Se vazio, preencher com zeros. |
+| 10 | Tamanho Variável com até 6 posições.<br>Informa em qual voo o passageiro desembarcou.<br>Se vazio, preencher com brancos. |
+| 11 | Tamanho variável até 150 posições.<br>Informa nome do passageiro.<br>Sem nome, preencher com brancos. |
+| 12 | Tamanho variável até 30 posições.<br>Informa o número do documento do passageiro.<br>Sem documento, preencher com brancos. |
 
 3.3) QUADRO 01
 
-<table><tr></tr><tr><td><p>COD_SITUACAO</p></td><td><p>SITUAÇÃO</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>PR</p></td><td><p>Processo PIR (*)</p></td><td><p>Possui um processo PIR já aberto.</p></td></tr><tr><td><p>LI</p></td><td><p>Processo posterior</p></td><td><p>Processo ainda não aberto.</p></td></tr><tr><td><p>CI</p></td><td><p>Conexão internacional</p></td><td><p>Bagagem descarregada erroneamente.</p></td></tr><tr><td><p>73</p></td><td><p>Abandonada</p></td><td><p>Foi abandonada pelo passageiro sem reclamação.</p></td></tr><tr><td><p>RT</p></td><td><p>Retirada</p></td><td><p>Retirada de um voo embarque.</p></td></tr><tr><td><p>RP</p></td><td><p>Achados e perdidos</p></td><td><p>Objetos esquecidos na aeronave/saguão...</p></td></tr><tr><td><p>SE</p></td><td><p>Sem etiqueta (**)</p></td><td><p>Não possui etiqueta de identificação.</p></td></tr><tr><td><p>NE</p></td><td><p>Não embarcado</p></td><td><p>Bagagem de passageiro não embarcado.</p></td></tr><tr><td><p>FC</p></td><td><p>Funcionário (***)</p></td><td><p>Nome completo e matrícula GIG do funcionário</p></td></tr><tr><td><p>OT</p></td><td><p>Outras</p></td><td><p>Outra situação não prevista, informar no campo OBSERVAÇÃO o motivo.</p></td></tr></table>
+| COD\_SITUACAO | SITUAÇÃO | DESCRIÇÃO |
+| --- | --- | --- |
+| PR | Processo PIR (\*) | Possui um processo PIR já aberto. |
+| LI | Processo posterior | Processo ainda não aberto. |
+| CI | Conexão internacional | Bagagem descarregada erroneamente. |
+| 73 | Abandonada | Foi abandonada pelo passageiro sem reclamação. |
+| RT | Retirada | Retirada de um voo embarque. |
+| RP | Achados e perdidos | Objetos esquecidos na aeronave/saguão... |
+| SE | Sem etiqueta (\*\*) | Não possui etiqueta de identificação. |
+| NE | Não embarcado | Bagagem de passageiro não embarcado. |
+| FC | Funcionário (\*\*\*) | Nome completo e matrícula GIG do funcionário |
+| OT | Outras | Outra situação não prevista, informar no campo OBSERVAÇÃO o motivo. |
 
 (\*) Situação PR (Processo PIR) informar no campo OBSERVACAO o número do processo PIR (Base + Cia Aérea + Número). Exemplo: GIGXX99999.
 
@@ -193,6 +234,22 @@ e) Enviar os arquivos para ebg.rj.alfgig@rfb.gov.br com o Assunto do e-mail LIST
 
 4.2) Leiaute do arquivo
 
-<table><tr></tr><tr><td><p>Ordem</p></td><td><p>Campo</p></td><td><p>Tamanho</p><p>Mínimo</p></td><td><p>Tamanho</p><p>Máximo</p></td><td><p>Formato</p></td></tr><tr><td><p>01</p></td><td><p>DATA_VOO_PAX</p></td><td><p>10</p></td><td><p>10</p></td><td><p>DATA</p></td></tr><tr><td><p>02</p></td><td><p>VOO_PAX</p></td><td><p>1</p></td><td><p>6</p></td><td><p>X</p></td></tr><tr><td><p>03</p></td><td><p>PROCESSO_PIR</p></td><td><p>1</p></td><td><p>50</p></td><td><p>X</p></td></tr><tr><td><p>04</p></td><td><p>DATA_ABERTURA</p></td><td><p>10</p></td><td><p>10</p></td><td><p>DATA</p></td></tr><tr><td><p>05</p></td><td><p>ETIQUETA</p></td><td><p>8</p></td><td><p>8</p></td><td><p>X</p></td></tr><tr><td><p>06</p></td><td><p>NOME_PAX</p></td><td><p>4</p></td><td><p>150</p></td><td><p>X</p></td></tr><tr><td><p>07</p></td><td><p>DOC_PAX</p></td><td><p>4</p></td><td><p>30</p></td><td><p>X</p></td></tr></table>
+| Ordem | Campo | Tamanho<br>Mínimo | Tamanho<br>Máximo | Formato |
+| --- | --- | --- | --- | --- |
+| 01 | DATA\_VOO\_PAX | 10 | 10 | DATA |
+| 02 | VOO\_PAX | 1 | 6 | X |
+| 03 | PROCESSO\_PIR | 1 | 50 | X |
+| 04 | DATA\_ABERTURA | 10 | 10 | DATA |
+| 05 | ETIQUETA | 8 | 8 | X |
+| 06 | NOME\_PAX | 4 | 150 | X |
+| 07 | DOC\_PAX | 4 | 30 | X |
 
-<table><tr></tr><tr><td><p>Ordem</p></td><td><p>Observação</p></td></tr><tr><td><p>01</p></td><td><p>Tamanho fixo com 10 posições.</p><p>Informar data do voo de origem do passageiro.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr><tr><td><p>02</p></td><td><p>Tamanho Variável com até 6 posições.</p><p>Informa em qual voo o passageiro desembarcou.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr><tr><td><p>03</p></td><td><p>Tamanho Variável com até 50 posições.</p><p>Informa Código do processo PIR.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr><tr><td><p>04</p></td><td><p>Tamanho fixo com 10 posições.</p><p>Data da abertura do processo PIR.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr><tr><td><p>05</p></td><td><p>Tamanho fixo com 8 posições.</p><p>Informa código da etiqueta da bagagem.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr><tr><td><p>06</p></td><td><p>Tamanho variável até 150 posições.</p><p>Informa nome do passageiro.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr><tr><td><p>07</p></td><td><p>Tamanho variável até 30 posições.</p><p>Informa o número do documento do passageiro.</p><p>Campo obrigatório. Preencher com informação válida.</p></td></tr></table>
+| Ordem | Observação |
+| --- | --- |
+| 01 | Tamanho fixo com 10 posições.<br>Informar data do voo de origem do passageiro.<br>Campo obrigatório. Preencher com informação válida. |
+| 02 | Tamanho Variável com até 6 posições.<br>Informa em qual voo o passageiro desembarcou.<br>Campo obrigatório. Preencher com informação válida. |
+| 03 | Tamanho Variável com até 50 posições.<br>Informa Código do processo PIR.<br>Campo obrigatório. Preencher com informação válida. |
+| 04 | Tamanho fixo com 10 posições.<br>Data da abertura do processo PIR.<br>Campo obrigatório. Preencher com informação válida. |
+| 05 | Tamanho fixo com 8 posições.<br>Informa código da etiqueta da bagagem.<br>Campo obrigatório. Preencher com informação válida. |
+| 06 | Tamanho variável até 150 posições.<br>Informa nome do passageiro.<br>Campo obrigatório. Preencher com informação válida. |
+| 07 | Tamanho variável até 30 posições.<br>Informa o número do documento do passageiro.<br>Campo obrigatório. Preencher com informação válida. |

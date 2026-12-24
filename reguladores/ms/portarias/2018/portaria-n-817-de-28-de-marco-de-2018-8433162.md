@@ -29,4 +29,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Tipo de Obra</p></td><td><p>Nº da Proposta</p></td><td><p>Portaria de Habilitação</p></td><td><p>Tipo de Recurso</p></td><td><p>Motivo da Desabilitação</p></td><td><p>Valor da Proposta (R$)</p></td><td><p>Valor Pago (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SC</p></td><td><p>Guarujá do Sul</p></td><td><p>Ampliação</p></td><td><p>11252074000113001</p></td><td><p>1.381/2013</p></td><td><p>PROGRAMA</p></td><td><p>Devolução de Recurso Solicitada pelo Gestor</p></td><td><p>66.900,00</p></td><td><p>66.900,00</p></td></tr></table>
+| UF | Município | Tipo de Obra | Nº da Proposta | Portaria de Habilitação | Tipo de Recurso | Motivo da Desabilitação | Valor da Proposta (R$) | Valor Pago (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Guarujá do Sul | Ampliação | 11252074000113001 | 1.381/2013 | PROGRAMA | Devolução de Recurso Solicitada pelo Gestor | 66.900,00 | 66.900,00 |

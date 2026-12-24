@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Darlyn Walter Huamán Vargas</p></td>      <td rowspan="1" colspan="1"><p>9,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Javier Esneider Méndez Alfonso</p></td>      <td rowspan="1" colspan="1"><p>7,49</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Darlyn Walter Huamán Vargas | 9,06 |
+| 2º | Javier Esneider Méndez Alfonso | 7,49 |
 
 Lista de pessoas candidatas com deficiência:
 

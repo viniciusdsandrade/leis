@@ -27,11 +27,23 @@ Considerando a deliberação do Plenário do CFMV durante a sua CCCLXXXI Sessão
 
 I - 2ª Reformulação Orçamentária do CRMV - DF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>3.985.000,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>4.925.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.900.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>960.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.885.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.885.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>3.985.000,00</td><td>CORRENTES</td><td>4.925.000,00</td></tr>
+<tr><td>DE CAPITAL</td><td>1.900.000,00</td><td>DE CAPITAL</td><td>960.000,00</td></tr>
+<tr><td>TOTAL</td><td>5.885.000,00</td><td>TOTAL</td><td>5.885.000,00</td></tr>
+</table>
 
 II - 1ª Reformulação Orçamentária do CRMV - SC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>11.318.407,84</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>12.969.441,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>8.284.525,86</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>6.633.491,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>19.602.933,70</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>19.602.933,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>11.318.407,84</td><td>CORRENTES</td><td>12.969.441,96</td></tr>
+<tr><td>DE CAPITAL</td><td>8.284.525,86</td><td>DE CAPITAL</td><td>6.633.491,74</td></tr>
+<tr><td>TOTAL</td><td>19.602.933,70</td><td>TOTAL</td><td>19.602.933,70</td></tr>
+</table>
 
 Ana Elisa Fernandes de Souza Almeida
 

@@ -31,4 +31,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 MUNICÍPIO EXCLUÍDO DO ANEXO II DA PORTARIA Nº 1.497/GM/MS, DE 5 DE JULHO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>QTD. EQUIPES</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EQUIPE</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139945</p></td>      <td rowspan="1" colspan="1"><p>170210</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>ARAGUAINA</p></td>      <td rowspan="1" colspan="1"><p>2467658</p></td>      <td rowspan="1" colspan="1"><p>EABP2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 23.221,90</p></td>      <td rowspan="1" colspan="1"><p>R$ 23.221,90</p></td>     </tr>    </tbody>   </table>
+| PROPOSTA | IBGE | UF | MUNICÍPIO | CNES | COMPONENTE | QTD. EQUIPES | VALOR POR EQUIPE | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 139945 | 170210 | TO | ARAGUAINA | 2467658 | EABP2 | 1 | R$ 23.221,90 | R$ 23.221,90 |

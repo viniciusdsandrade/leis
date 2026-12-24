@@ -33,7 +33,13 @@ NÍVEL D: 24.29
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Santa Casa de Misericórdia de Presidente Prudente</p></td></tr><tr><td><p>II - CNPJ: 55.344.337/0001-08</p></td></tr><tr><td><p>III - CNES: 2080532</p></td></tr><tr><td><p>IV - endereço: Rua Venceslau Braz, n° 5, Bairro: Vila Euclides, Presidente Prudente/SP, CEP: 19.014-240.</p></td></tr></table>
+I - denominação: Santa Casa de Misericórdia de Presidente Prudente
+
+II - CNPJ: 55.344.337/0001-08
+
+III - CNES: 2080532
+
+IV - endereço: Rua Venceslau Braz, n° 5, Bairro: Vila Euclides, Presidente Prudente/SP, CEP: 19.014-240.
 
 **Art. 2º** Fica concedida reclassificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -41,7 +47,13 @@ NÍVEL B: 24.27
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Escola AISI Itajubá</p></td></tr><tr><td><p>II - CNPJ: 21.040.696/0003-11</p></td></tr><tr><td><p>III - CNES: 2208857</p></td></tr><tr><td><p>IV - endereço: Rua Miguel Viana, n° 420, Bairro: morro Chic, Itajubá/MG, CEP: 37.500-086.</p></td></tr></table>
+I - denominação: Hospital Escola AISI Itajubá
+
+II - CNPJ: 21.040.696/0003-11
+
+III - CNES: 2208857
+
+IV - endereço: Rua Miguel Viana, n° 420, Bairro: morro Chic, Itajubá/MG, CEP: 37.500-086.
 
 **Art. 3º** A classificação e reclassificação concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no §3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

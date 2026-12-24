@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 172 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 04/10, de 11 de março de 2010, publica, por esta via, o credenciamento do fabricante - convertedor a seguir identificado para fabricação ou conversão de bobinas de papel térmico para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>SÃO JORGE FORMULÁRIOS CONTÍNUOS LTDA - ME</p> </td> <td> <p> Rua José Reinaldo Angonezze, nº 483 – Erechim – RS</p> </td> <td> <p>25.045.124/0001-14</p> </td> <td> <p>039/0174181</p> </td> </tr></tbody></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| SÃO JORGE FORMULÁRIOS CONTÍNUOS LTDA - ME | Rua José Reinaldo Angonezze, nº 483 – Erechim – RS | 25.045.124/0001-14 | 039/0174181 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -21,6 +21,8 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ellen Gracie Northfleet</p></td>      <td rowspan="1" colspan="1"><p>Ministra Aposentada do STF</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>    </tbody>   </table>
+| Nomes | Função | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Ellen Gracie Northfleet | Ministra Aposentada do STF | Supremo Tribunal Federal | 2 (dois) anos |
 
 MAURO VIEIRA

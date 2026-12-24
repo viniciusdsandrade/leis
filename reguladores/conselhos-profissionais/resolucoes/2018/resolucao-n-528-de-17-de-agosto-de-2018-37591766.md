@@ -21,11 +21,19 @@ RESOLUÇÃO Nº 528, de 17 de agosto de 2018
 
 O Conselho Federal de Fonoaudiologia, no uso das atribuições conferidas pela Lei nº 6.965, de 9 de dezembro de 1981, regulamentada pelo Decreto nº 87.218, de 31 de maio de 1982; Considerando a decisão do Plenário do CFFa durante a 3ª reunião da 160ª SPO, realizada no dia 30 de junho de 2018, resolve: Art. 1º Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 3ª Região, exercício 2018, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.621.800,00</p></td><td><p>Despesas Correntes</p></td><td><p>1.809.800</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>850.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>662.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>2.471.800,00</p></td><td><p>Total Geral</p></td><td><p>2.471.800,00</p></td></tr></table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 1.621.800,00 | Despesas Correntes | 1.809.800 |
+| Receitas de Capital | 850.000,00 | Despesas de Capital | 662.000,00 |
+| Total Geral | 2.471.800,00 | Total Geral | 2.471.800,00 |
 
 **Art. 2º** Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 6ª Região, exercício 2018, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>2.370.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>2.350.000,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>30.000</p></td><td><p>Despesas de Capital</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>2.400.000,00</p></td><td><p>Total Geral</p></td><td><p>2.400.000,00</p></td></tr></table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.370.000,00 | Despesas Correntes | 2.350.000,00 |
+| Receitas de Capital | 30.000 | Despesas de Capital | 50.000,00 |
+| Total Geral | 2.400.000,00 | Total Geral | 2.400.000,00 |
 
 **Art. 3º** Esta Resolução entrará em vigor na data de sua publicação.
 

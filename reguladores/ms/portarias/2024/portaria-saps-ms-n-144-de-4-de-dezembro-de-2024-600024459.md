@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.046989/2024-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.611.652-XX</p></td>      <td rowspan="1" colspan="1"><p>AMANDA CAROLINE ARAUJO PAES</p></td>      <td rowspan="1" colspan="1"><p>3205742</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>      <td rowspan="1" colspan="1"><p>04/07/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.047146/2024-25</p></td>      <td rowspan="1" colspan="1"><p>XXX.463.572-XX</p></td>      <td rowspan="1" colspan="1"><p>ANYSSA YHENTL TORRES DE FARIAS GUERRA</p></td>      <td rowspan="1" colspan="1"><p>1605671</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>LINHARES</p></td>      <td rowspan="1" colspan="1"><p>02/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.046989/2024-12 | XXX.611.652-XX | AMANDA CAROLINE ARAUJO PAES | 3205742 | AP | MACAPÁ | 04/07/2024 |
+| 25000.047146/2024-25 | XXX.463.572-XX | ANYSSA YHENTL TORRES DE FARIAS GUERRA | 1605671 | ES | LINHARES | 02/07/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.046989/2024-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.611.652-XX</p></td>      <td rowspan="1" colspan="1"><p>AMANDA CAROLINE ARAUJO PAES</p></td>      <td rowspan="1" colspan="1"><p>1605685</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>LINHARES</p></td>      <td rowspan="1" colspan="1"><p>04/07/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.047146/2024-25</p></td>      <td rowspan="1" colspan="1"><p>XXX.463.572-XX</p></td>      <td rowspan="1" colspan="1"><p>ANYSSA YHENTL TORRES DE FARIAS GUERRA</p></td>      <td rowspan="1" colspan="1"><p>3205759</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>      <td rowspan="1" colspan="1"><p>02/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICIPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.046989/2024-12 | XXX.611.652-XX | AMANDA CAROLINE ARAUJO PAES | 1605685 | ES | LINHARES | 04/07/2024 |
+| 25000.047146/2024-25 | XXX.463.572-XX | ANYSSA YHENTL TORRES DE FARIAS GUERRA | 3205759 | AP | MACAPÁ | 02/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

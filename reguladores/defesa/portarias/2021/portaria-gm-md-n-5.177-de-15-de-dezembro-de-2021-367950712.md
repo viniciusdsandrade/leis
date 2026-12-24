@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art.1º** O anexo da Portaria nº 2.641/MD, de 8 de outubro de 2014, passa a vigorar acrescido dos Produtos de Defesa - PRODE, constantes no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PRODE</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>CAMISETA MEIA MANGA CAMUFLADA</p></td>      <td rowspan="1" colspan="1"><p>EBN COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO EIRELI</p><p>21.111.808/0001-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE CATALOGAÇÃO - EMGEPRON</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA GERENCIAL DE PROJETOS NAVAIS - EMGEPRON</p><p>27.816.487/0001-31</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PRODE | NOME EMPRESARIAL/CNPJ |
+| --- | --- | --- |
+| 1. | CAMISETA MEIA MANGA CAMUFLADA | EBN COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO EIRELI<br>21.111.808/0001-16 |
+| 2. | SERVIÇO DE CATALOGAÇÃO - EMGEPRON | EMPRESA GERENCIAL DE PROJETOS NAVAIS - EMGEPRON<br>27.816.487/0001-31 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

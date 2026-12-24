@@ -33,37 +33,71 @@ Os percentuais constantes no Anexo II do Convênio ICMS 03/99, de 16 de abril de
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gás Liqüefeito de Petróleo - GLP     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      189,85%     </p>    </td>    <td>               <p>      249,04%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      139,34%     </p>    </td>    <td>               <p>      188,36%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      185,23%     </p>    </td>    <td>               <p>      243,63%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      166,67%     </p>    </td>    <td>               <p>      221,25%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      225,37%     </p>    </td>    <td>               <p>      269,75%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gás Liqüefeito de Petróleo - GLP</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AL</td><td>189,85%</td><td>249,04%</td></tr>
+<tr><td>CE</td><td>139,34%</td><td>188,36%</td></tr>
+<tr><td>PB</td><td>185,23%</td><td>243,63%</td></tr>
+<tr><td>SE</td><td>166,67%</td><td>221,25%</td></tr>
+<tr><td>TO</td><td>225,37%</td><td>269,75%</td></tr>
+</table>
 
 Cláusula segunda Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho de 2000, aplicáveis aos Estados de Alagoas, Ceará, Paraíba, Sergipe e Tocantins, ficam alterados como segue, relativamente a gás liqüefeito de petróleo - GLP:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gás Liqüefeito de Petróleo - GLP     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      145,30%     </p>    </td>    <td>               <p>      195,45%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      108,85%     </p>    </td>    <td>               <p>      151,63%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      135,71%     </p>    </td>    <td>               <p>      184,00%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      126,24%     </p>    </td>    <td>               <p>      172,55%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      178,53%     </p>    </td>    <td>               <p>      216,47%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gás Liqüefeito de Petróleo - GLP</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AL</td><td>145,30%</td><td>195,45%</td></tr>
+<tr><td>CE</td><td>108,85%</td><td>151,63%</td></tr>
+<tr><td>PB</td><td>135,71%</td><td>184,00%</td></tr>
+<tr><td>SE</td><td>126,24%</td><td>172,55%</td></tr>
+<tr><td>TO</td><td>178,53%</td><td>216,47%</td></tr>
+</table>
 
 Cláusula terceira Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril de 1999, aplicáveis aos Estados de Alagoas e Minas Gerais, ficam alterados como segue, relativamente a gasolina automotiva:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      95,00%     </p>    </td>    <td>               <p>      160,00%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      91,15%     </p>    </td>    <td>               <p>      154,87%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AL</td><td>95,00%</td><td>160,00%</td></tr>
+<tr><td>MG</td><td>91,15%</td><td>154,87%</td></tr>
+</table>
 
 Cláusula quarta Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho de 2000, aplicáveis ao Estado de Minas Gerais, ficam alterados como segue, relativamente a gasolina automotiva:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      60,35%     </p>    </td>    <td>               <p>      113,80%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>MG</td><td>60,35%</td><td>113,80%</td></tr>
+</table>
 
 Cláusula quinta Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril de 1999, aplicáveis aos Estados de Alagoas e Minas Gerais, ficam alterados como segue, relativamente ao óleo diesel:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Óleo Diesel     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      49,00%     </p>    </td>    <td>               <p>      79,52%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      47,85%     </p>    </td>    <td>               <p>      79,81%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AL</td><td>49,00%</td><td>79,52%</td></tr>
+<tr><td>MG</td><td>47,85%</td><td>79,81%</td></tr>
+</table>
 
 Cláusula sexta Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho de 2000, aplicáveis ao Estado de Minas Gerais, ficam alterados como segue, relativamente ao óleo diesel:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Óleo Diesel     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      17,93%     </p>    </td>    <td>               <p>      43,83%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>MG</td><td>17,93%</td><td>43,83%</td></tr>
+</table>
 
 Cláusula sétima Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos:
 

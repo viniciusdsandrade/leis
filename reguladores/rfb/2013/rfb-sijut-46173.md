@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46173/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46173/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46173"
-sha256_texto: "a32c556b00d93ee2036826629fe7f872386da2edca2e3e147b91eade35e9a3f0"
+sha256_texto: "05251d762ea1e739e758be6ced215d5b100898f6eda4070e152f124c87df63b9"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 48, de 18 de setembro de 2013
@@ -27,7 +27,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a
 
 Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>54.929.021/0001-15 </p>    </td>    <td>    <p>ANDRADE AÇUCAR E ALCOOL S/A </p>    </td>    <td>    <p>12915.000579/2008-42 </p>    </td>    <td>    <p>10/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 54.929.021/0001-15 | ANDRADE AÇUCAR E ALCOOL S/A | 12915.000579/2008-42 | 10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

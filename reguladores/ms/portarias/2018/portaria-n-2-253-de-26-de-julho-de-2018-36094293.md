@@ -39,7 +39,9 @@ Considerando o NUP-SEI nº 25000.056914/2018-93 da Coordenação-Geral de Urgên
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.500.000,00 (um milhão e quinhentos mil reais) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC ao Estado do Paraná e Município de Cianorte, para o custeio da qualificação da Unidade prevista no art. 1º, conforme a quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>PR</p></td><td><p>Cianorte</p></td><td><p>410550</p></td><td><p>9000739</p></td><td><p>19138</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.02</p></td><td><p>25000.056914/2018-93</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Cianorte | 410550 | 9000739 | 19138 | Opção V | 6 (seis) | 82.02 | 25000.056914/2018-93 | R$ 1.500.000,00 | Municipal |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 2º desta Portaria, em parcelas mensais, para o Fundo Municipal de Saúde de Cianorte - IBGE 410550.
 

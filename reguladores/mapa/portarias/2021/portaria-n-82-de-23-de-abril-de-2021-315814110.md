@@ -65,11 +65,26 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 28</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meses</p></td>      <td rowspan="1" colspan="3"><p>Janeiro</p></td>      <td rowspan="1" colspan="3"><p>Fevereiro</p></td>      <td rowspan="1" colspan="3"><p>Março</p></td>      <td rowspan="1" colspan="3"><p>Abril</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><td>Datas</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 28</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td></tr>
+<tr><td>Meses</td><td colspan="3">Janeiro</td><td colspan="3">Fevereiro</td><td colspan="3">Março</td><td colspan="3">Abril</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 30</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meses</p></td>      <td rowspan="1" colspan="3"><p>Maio</p></td>      <td rowspan="1" colspan="3"><p>Junho</p></td>      <td rowspan="1" colspan="3"><p>Julho</p></td>      <td rowspan="1" colspan="3"><p>Agosto</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+<tr><td>Datas</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td></tr>
+<tr><td>Meses</td><td colspan="3">Maio</td><td colspan="3">Junho</td><td colspan="3">Julho</td><td colspan="3">Agosto</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 30</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 30</p></td>      <td rowspan="1" colspan="1"><p>1º a 10</p></td>      <td rowspan="1" colspan="1"><p>11 a 20</p></td>      <td rowspan="1" colspan="1"><p>21 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meses</p></td>      <td rowspan="1" colspan="3"><p>Setembro</p></td>      <td rowspan="1" colspan="3"><p>Outubro</p></td>      <td rowspan="1" colspan="3"><p>Novembro</p></td>      <td rowspan="1" colspan="3"><p>Dezembro</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td><td>36</td></tr>
+<tr><td>Datas</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td></tr>
+<tr><td>Meses</td><td colspan="3">Setembro</td><td colspan="3">Outubro</td><td colspan="3">Novembro</td><td colspan="3">Dezembro</td></tr>
+</table>
 
 4\. CULTIVARES INDICADAS
 
@@ -109,10 +124,358 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agrolândia</p></td>      <td rowspan="1" colspan="1"><p>29 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agronômica</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Águas Mornas</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alfredo Wagner</p></td>      <td rowspan="1" colspan="1"><p>29 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Carlos</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apiúna</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araquari</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araranguá</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ascurra</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atalanta</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aurora</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Arroio do Silva</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Barra do Sul</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Camboriú</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Gaivota</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barra Velha</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benedito Novo</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biguaçu</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Blumenau</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bombinhas</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Botuverá</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Braço do Trombudo</p></td>      <td rowspan="1" colspan="1"><p>29 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brusque</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camboriú</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canelinha</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capivari de Baixo</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chapadão do Lageado</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cocal do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corupá</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Criciúma</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dona Emma</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutor Pedrinho</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ermo</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forquilhinha</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garopaba</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garuva</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gaspar</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Governador Celso Ramos</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gravatal</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guabiruba</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guaramirim</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ibirama</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Içara</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ilhota</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imaruí</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imbituba</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indaial</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaiópolis</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itajaí</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itapema</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itapoá</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ituporanga</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacinto Machado</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaguaruna</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaraguá do Sul</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joinville</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Boiteux</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laguna</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laurentino</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lontras</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Alves</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maracajá</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Massaranduba</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meleiro</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mirim Doce</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morro da Fumaça</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morro Grande</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Navegantes</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Trento</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Veneza</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palhoça</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passo de Torres</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Lopes</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedras Grandes</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penha</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pescaria Brava</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Petrolândia</p></td>      <td rowspan="1" colspan="1"><p>29 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piçarras</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pomerode</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Belo</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pouso Redondo</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Praia Grande</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Getúlio</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Nereu</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Campo</p></td>      <td rowspan="1" colspan="1"><p>29 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Oeste</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio dos Cedros</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodeio</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salete</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sangão</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Rosa do Sul</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Terezinha</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santo Amaro da Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Francisco do Sul</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João Batista</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Itaperiú</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Sul</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São José</p></td>      <td rowspan="1" colspan="1"><p>24 a 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Pedro de Alcântara</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Schroeder</p></td>      <td rowspan="1" colspan="1"><p>23 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Siderópolis</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sombrio</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taió</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tijucas</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timbé do Sul</p></td>      <td rowspan="1" colspan="1"><p>27 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timbó</p></td>      <td rowspan="1" colspan="1"><p>24 a 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Treze de Maio</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trombudo Central</p></td>      <td rowspan="1" colspan="1"><p>28 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tubarão</p></td>      <td rowspan="1" colspan="1"><p>26 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turvo</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urussanga</p></td>      <td rowspan="1" colspan="1"><p>27 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitor Meireles</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Witmarsum</p></td>      <td rowspan="1" colspan="1"><p>26 a 36</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |
+| --- | --- |
+| Agrolândia | 29 a 35 |
+| Agronômica | 28 a 36 |
+| Águas Mornas | 27 a 36 |
+| Alfredo Wagner | 29 a 35 |
+| Antônio Carlos | 28 a 36 |
+| Apiúna | 26 a 1 |
+| Araquari | 23 a 3 |
+| Araranguá | 26 a 1 |
+| Ascurra | 24 a 3 |
+| Atalanta | 28 a 36 |
+| Aurora | 28 a 36 |
+| Balneário Arroio do Silva | 26 a 1 |
+| Balneário Barra do Sul | 23 a 3 |
+| Balneário Camboriú | 23 a 3 |
+| Balneário Gaivota | 27 a 1 |
+| Barra Velha | 23 a 3 |
+| Benedito Novo | 24 a 2 |
+| Biguaçu | 24 a 2 |
+| Blumenau | 24 a 3 |
+| Bombinhas | 23 a 3 |
+| Botuverá | 24 a 2 |
+| Braço do Trombudo | 29 a 35 |
+| Brusque | 24 a 2 |
+| Camboriú | 24 a 2 |
+| Canelinha | 24 a 2 |
+| Capivari de Baixo | 26 a 1 |
+| Chapadão do Lageado | 28 a 36 |
+| Cocal do Sul | 26 a 1 |
+| Corupá | 24 a 2 |
+| Criciúma | 26 a 1 |
+| Dona Emma | 26 a 1 |
+| Doutor Pedrinho | 26 a 1 |
+| Ermo | 27 a 1 |
+| Florianópolis | 24 a 2 |
+| Forquilhinha | 26 a 1 |
+| Garopaba | 24 a 2 |
+| Garuva | 23 a 3 |
+| Gaspar | 24 a 3 |
+| Governador Celso Ramos | 24 a 2 |
+| Gravatal | 26 a 1 |
+| Guabiruba | 24 a 2 |
+| Guaramirim | 23 a 3 |
+| Ibirama | 24 a 2 |
+| Içara | 26 a 1 |
+| Ilhota | 24 a 3 |
+| Imaruí | 26 a 1 |
+| Imbituba | 24 a 2 |
+| Indaial | 24 a 2 |
+| Itaiópolis | 28 a 36 |
+| Itajaí | 24 a 3 |
+| Itapema | 23 a 3 |
+| Itapoá | 23 a 3 |
+| Ituporanga | 28 a 36 |
+| Jacinto Machado | 27 a 36 |
+| Jaguaruna | 26 a 1 |
+| Jaraguá do Sul | 23 a 3 |
+| Joinville | 23 a 3 |
+| José Boiteux | 26 a 36 |
+| Laguna | 26 a 1 |
+| Laurentino | 26 a 36 |
+| Lontras | 26 a 1 |
+| Luiz Alves | 24 a 3 |
+| Maracajá | 26 a 1 |
+| Massaranduba | 24 a 3 |
+| Meleiro | 27 a 1 |
+| Mirim Doce | 28 a 36 |
+| Morro da Fumaça | 26 a 1 |
+| Morro Grande | 27 a 36 |
+| Navegantes | 23 a 3 |
+| Nova Trento | 24 a 2 |
+| Nova Veneza | 26 a 1 |
+| Palhoça | 24 a 2 |
+| Passo de Torres | 27 a 1 |
+| Paulo Lopes | 26 a 1 |
+| Pedras Grandes | 27 a 1 |
+| Penha | 23 a 3 |
+| Pescaria Brava | 26 a 1 |
+| Petrolândia | 29 a 35 |
+| Piçarras | 23 a 3 |
+| Pomerode | 24 a 3 |
+| Porto Belo | 24 a 2 |
+| Pouso Redondo | 28 a 36 |
+| Praia Grande | 27 a 36 |
+| Presidente Getúlio | 26 a 1 |
+| Presidente Nereu | 26 a 36 |
+| Rio do Campo | 29 a 35 |
+| Rio do Oeste | 26 a 36 |
+| Rio do Sul | 26 a 36 |
+| Rio dos Cedros | 26 a 1 |
+| Rodeio | 24 a 3 |
+| Salete | 26 a 36 |
+| Sangão | 26 a 1 |
+| Santa Rosa do Sul | 27 a 36 |
+| Santa Terezinha | 28 a 36 |
+| Santo Amaro da Imperatriz | 26 a 1 |
+| São Francisco do Sul | 23 a 3 |
+| São João Batista | 24 a 2 |
+| São João do Itaperiú | 23 a 3 |
+| São João do Sul | 27 a 1 |
+| São José | 24 a 2 |
+| São Pedro de Alcântara | 27 a 36 |
+| Schroeder | 23 a 3 |
+| Siderópolis | 27 a 36 |
+| Sombrio | 27 a 1 |
+| Taió | 28 a 36 |
+| Tijucas | 24 a 3 |
+| Timbé do Sul | 27 a 36 |
+| Timbó | 24 a 3 |
+| Treze de Maio | 26 a 1 |
+| Trombudo Central | 28 a 36 |
+| Tubarão | 26 a 1 |
+| Turvo | 27 a 1 |
+| Urussanga | 27 a 1 |
+| Vitor Meireles | 26 a 36 |
+| Witmarsum | 26 a 36 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agrolândia</p></td>      <td rowspan="1" colspan="1"><p>27 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agronômica</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Águas Mornas</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alfredo Wagner</p></td>      <td rowspan="1" colspan="1"><p>27 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Carlos</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apiúna</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araquari</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araranguá</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ascurra</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atalanta</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aurora</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Arroio do Silva</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Barra do Sul</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Camboriú</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Gaivota</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barra Velha</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benedito Novo</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biguaçu</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Blumenau</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bombinhas</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Botuverá</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Braço do Trombudo</p></td>      <td rowspan="1" colspan="1"><p>27 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brusque</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camboriú</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canelinha</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capivari de Baixo</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chapadão do Lageado</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II |
+| --- | --- |
+| Agrolândia | 27 a 33 |
+| Agronômica | 26 a 34 |
+| Águas Mornas | 26 a 34 |
+| Alfredo Wagner | 27 a 33 |
+| Antônio Carlos | 26 a 34 |
+| Apiúna | 26 a 35 |
+| Araquari | 21 a 1 |
+| Araranguá | 24 a 35 |
+| Ascurra | 22 a 1 |
+| Atalanta | 26 a 34 |
+| Aurora | 26 a 34 |
+| Balneário Arroio do Silva | 24 a 35 |
+| Balneário Barra do Sul | 21 a 1 |
+| Balneário Camboriú | 21 a 1 |
+| Balneário Gaivota | 26 a 35 |
+| Barra Velha | 21 a 1 |
+| Benedito Novo | 22 a 36 |
+| Biguaçu | 22 a 36 |
+| Blumenau | 22 a 1 |
+| Bombinhas | 21 a 1 |
+| Botuverá | 24 a 36 |
+| Braço do Trombudo | 27 a 33 |
+| Brusque | 22 a 36 |
+| Camboriú | 24 a 36 |
+| Canelinha | 22 a 36 |
+| Capivari de Baixo | 24 a 35 |
+| Chapadão do Lageado | 26 a 34 |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Cocal do Sul</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corupá</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Criciúma</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dona Emma</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutor Pedrinho</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ermo</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forquilhinha</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garopaba</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garuva</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gaspar</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Governador Celso Ramos</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gravatal</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guabiruba</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guaramirim</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ibirama</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Içara</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ilhota</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imaruí</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imbituba</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indaial</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaiópolis</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itajaí</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itapema</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itapoá</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ituporanga</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacinto Machado</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaguaruna</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaraguá do Sul</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joinville</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Boiteux</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laguna</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laurentino</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lontras</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Alves</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maracajá</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Massaranduba</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meleiro</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mirim Doce</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morro da Fumaça</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morro Grande</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Navegantes</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Trento</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Veneza</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palhoça</p></td>      <td rowspan="1" colspan="1"><p>24 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passo de Torres</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Lopes</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedras Grandes</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penha</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pescaria Brava</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Petrolândia</p></td>      <td rowspan="1" colspan="1"><p>27 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piçarras</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pomerode</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Belo</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pouso Redondo</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Praia Grande</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Getúlio</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Nereu</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Campo</p></td>      <td rowspan="1" colspan="1"><p>27 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Oeste</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio dos Cedros</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodeio</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salete</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sangão</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Rosa do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Terezinha</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santo Amaro da Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Francisco do Sul</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João Batista</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Itaperiú</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São José</p></td>      <td rowspan="1" colspan="1"><p>22 a 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Pedro de Alcântara</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Schroeder</p></td>      <td rowspan="1" colspan="1"><p>21 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Siderópolis</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sombrio</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taió</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tijucas</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timbé do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timbó</p></td>      <td rowspan="1" colspan="1"><p>22 a 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Treze de Maio</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trombudo Central</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tubarão</p></td>      <td rowspan="1" colspan="1"><p>24 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turvo</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urussanga</p></td>      <td rowspan="1" colspan="1"><p>26 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitor Meireles</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Witmarsum</p></td>      <td rowspan="1" colspan="1"><p>26 a 34</p></td>     </tr>    </tbody>   </table>
+| Cocal do Sul | 24 a 35 |
+| --- | --- |
+| Corupá | 24 a 36 |
+| Criciúma | 24 a 35 |
+| Dona Emma | 24 a 35 |
+| Doutor Pedrinho | 26 a 35 |
+| Ermo | 26 a 35 |
+| Florianópolis | 24 a 36 |
+| Forquilhinha | 24 a 35 |
+| Garopaba | 24 a 36 |
+| Garuva | 21 a 1 |
+| Gaspar | 22 a 1 |
+| Governador Celso Ramos | 22 a 36 |
+| Gravatal | 24 a 35 |
+| Guabiruba | 22 a 36 |
+| Guaramirim | 21 a 1 |
+| Ibirama | 24 a 36 |
+| Içara | 24 a 35 |
+| Ilhota | 22 a 1 |
+| Imaruí | 24 a 35 |
+| Imbituba | 24 a 36 |
+| Indaial | 22 a 36 |
+| Itaiópolis | 26 a 34 |
+| Itajaí | 22 a 1 |
+| Itapema | 21 a 1 |
+| Itapoá | 21 a 1 |
+| Ituporanga | 26 a 34 |
+| Jacinto Machado | 26 a 34 |
+| Jaguaruna | 24 a 35 |
+| Jaraguá do Sul | 21 a 1 |
+| Joinville | 21 a 1 |
+| José Boiteux | 26 a 34 |
+| Laguna | 24 a 35 |
+| Laurentino | 26 a 34 |
+| Lontras | 26 a 35 |
+| Luiz Alves | 22 a 1 |
+| Maracajá | 24 a 35 |
+| Massaranduba | 22 a 1 |
+| Meleiro | 26 a 35 |
+| Mirim Doce | 26 a 34 |
+| Morro da Fumaça | 24 a 35 |
+| Morro Grande | 26 a 34 |
+| Navegantes | 21 a 1 |
+| Nova Trento | 24 a 36 |
+| Nova Veneza | 24 a 35 |
+| Palhoça | 24 a 36 |
+| Passo de Torres | 26 a 35 |
+| Paulo Lopes | 24 a 35 |
+| Pedras Grandes | 26 a 35 |
+| Penha | 21 a 1 |
+| Pescaria Brava | 24 a 35 |
+| Petrolândia | 27 a 33 |
+| Piçarras | 21 a 1 |
+| Pomerode | 22 a 1 |
+| Porto Belo | 22 a 36 |
+| Pouso Redondo | 26 a 34 |
+| Praia Grande | 26 a 34 |
+| Presidente Getúlio | 24 a 35 |
+| Presidente Nereu | 26 a 34 |
+| Rio do Campo | 27 a 33 |
+| Rio do Oeste | 26 a 34 |
+| Rio do Sul | 26 a 34 |
+| Rio dos Cedros | 24 a 35 |
+| Rodeio | 22 a 1 |
+| Salete | 26 a 34 |
+| Sangão | 24 a 35 |
+| Santa Rosa do Sul | 26 a 34 |
+| Santa Terezinha | 26 a 34 |
+| Santo Amaro da Imperatriz | 26 a 35 |
+| São Francisco do Sul | 21 a 1 |
+| São João Batista | 22 a 36 |
+| São João do Itaperiú | 21 a 1 |
+| São João do Sul | 26 a 35 |
+| São José | 22 a 36 |
+| São Pedro de Alcântara | 26 a 34 |
+| Schroeder | 21 a 1 |
+| Siderópolis | 26 a 34 |
+| Sombrio | 26 a 35 |
+| Taió | 26 a 34 |
+| Tijucas | 22 a 1 |
+| Timbé do Sul | 26 a 34 |
+| Timbó | 22 a 1 |
+| Treze de Maio | 24 a 35 |
+| Trombudo Central | 26 a 34 |
+| Tubarão | 24 a 35 |
+| Turvo | 26 a 35 |
+| Urussanga | 26 a 35 |
+| Vitor Meireles | 26 a 34 |
+| Witmarsum | 26 a 34 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agrolândia</p></td>      <td rowspan="1" colspan="1"><p>27 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agronômica</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Águas Mornas</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alfredo Wagner</p></td>      <td rowspan="1" colspan="1"><p>26 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Carlos</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apiúna</p></td>      <td rowspan="1" colspan="1"><p>26 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araquari</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araranguá</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ascurra</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atalanta</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aurora</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Arroio do Silva</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Barra do Sul</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Camboriú</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balneário Gaivota</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barra Velha</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benedito Novo</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biguaçu</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Blumenau</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bombinhas</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Botuverá</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Braço do Trombudo</p></td>      <td rowspan="1" colspan="1"><p>27 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brusque</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camboriú</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canelinha</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capivari de Baixo</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chapadão do Lageado</p></td>      <td rowspan="1" colspan="1"><p>26 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cocal do Sul</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corupá</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Criciúma</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dona Emma</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutor Pedrinho</p></td>      <td rowspan="1" colspan="1"><p>26 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ermo</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forquilhinha</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garopaba</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garuva</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gaspar</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Governador Celso Ramos</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gravatal</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guabiruba</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guaramirim</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ibirama</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Içara</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ilhota</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imaruí</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imbituba</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indaial</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaiópolis</p></td>      <td rowspan="1" colspan="1"><p>26 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itajaí</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itapema</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itapoá</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ituporanga</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacinto Machado</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaguaruna</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaraguá do Sul</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joinville</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Boiteux</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laguna</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laurentino</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lontras</p></td>      <td rowspan="1" colspan="1"><p>26 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Alves</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maracajá</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Massaranduba</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meleiro</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mirim Doce</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morro da Fumaça</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morro Grande</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Navegantes</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Trento</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Veneza</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palhoça</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passo de Torres</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Lopes</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedras Grandes</p></td>      <td rowspan="1" colspan="1"><p>26 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penha</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pescaria Brava</p></td>      <td rowspan="1" colspan="1"><p>24 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Petrolândia</p></td>      <td rowspan="1" colspan="1"><p>27 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piçarras</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pomerode</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Belo</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pouso Redondo</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Praia Grande</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Getúlio</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente Nereu</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Campo</p></td>      <td rowspan="1" colspan="1"><p>27 a 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Oeste</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio dos Cedros</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodeio</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salete</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sangão</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Rosa do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Terezinha</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santo Amaro da Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>26 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Francisco do Sul</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João Batista</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Itaperiú</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Sul</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São José</p></td>      <td rowspan="1" colspan="1"><p>22 a 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Pedro de Alcântara</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Schroeder</p></td>      <td rowspan="1" colspan="1"><p>21 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Siderópolis</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sombrio</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taió</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tijucas</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timbé do Sul</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timbó</p></td>      <td rowspan="1" colspan="1"><p>22 a 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Treze de Maio</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trombudo Central</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tubarão</p></td>      <td rowspan="1" colspan="1"><p>24 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turvo</p></td>      <td rowspan="1" colspan="1"><p>25 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urussanga</p></td>      <td rowspan="1" colspan="1"><p>26 a 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitor Meireles</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Witmarsum</p></td>      <td rowspan="1" colspan="1"><p>26 a 32</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |
+| --- | --- |
+| Agrolândia | 27 a 31 |
+| Agronômica | 26 a 32 |
+| Águas Mornas | 26 a 32 |
+| Alfredo Wagner | 26 a 31 |
+| Antônio Carlos | 26 a 32 |
+| Apiúna | 26 a 33 |
+| Araquari | 21 a 35 |
+| Araranguá | 24 a 33 |
+| Ascurra | 22 a 35 |
+| Atalanta | 26 a 32 |
+| Aurora | 26 a 32 |
+| Balneário Arroio do Silva | 24 a 33 |
+| Balneário Barra do Sul | 21 a 35 |
+| Balneário Camboriú | 21 a 35 |
+| Balneário Gaivota | 25 a 33 |
+| Barra Velha | 21 a 35 |
+| Benedito Novo | 22 a 34 |
+| Biguaçu | 22 a 34 |
+| Blumenau | 22 a 35 |
+| Bombinhas | 21 a 35 |
+| Botuverá | 24 a 34 |
+| Braço do Trombudo | 27 a 31 |
+| Brusque | 22 a 34 |
+| Camboriú | 24 a 34 |
+| Canelinha | 22 a 34 |
+| Capivari de Baixo | 24 a 33 |
+| Chapadão do Lageado | 26 a 31 |
+| Cocal do Sul | 24 a 33 |
+| Corupá | 24 a 33 |
+| Criciúma | 24 a 33 |
+| Dona Emma | 24 a 33 |
+| Doutor Pedrinho | 26 a 33 |
+| Ermo | 25 a 33 |
+| Florianópolis | 24 a 34 |
+| Forquilhinha | 24 a 33 |
+| Garopaba | 24 a 34 |
+| Garuva | 21 a 35 |
+| Gaspar | 22 a 35 |
+| Governador Celso Ramos | 22 a 34 |
+| Gravatal | 24 a 33 |
+| Guabiruba | 22 a 34 |
+| Guaramirim | 21 a 35 |
+| Ibirama | 24 a 33 |
+| Içara | 24 a 33 |
+| Ilhota | 22 a 35 |
+| Imaruí | 24 a 33 |
+| Imbituba | 24 a 34 |
+| Indaial | 22 a 34 |
+| Itaiópolis | 26 a 31 |
+| Itajaí | 22 a 35 |
+| Itapema | 21 a 35 |
+| Itapoá | 21 a 35 |
+| Ituporanga | 26 a 32 |
+| Jacinto Machado | 26 a 32 |
+| Jaguaruna | 24 a 33 |
+| Jaraguá do Sul | 21 a 35 |
+| Joinville | 21 a 35 |
+| José Boiteux | 26 a 32 |
+| Laguna | 24 a 34 |
+| Laurentino | 26 a 32 |
+| Lontras | 26 a 33 |
+| Luiz Alves | 22 a 35 |
+| Maracajá | 24 a 33 |
+| Massaranduba | 22 a 35 |
+| Meleiro | 25 a 33 |
+| Mirim Doce | 26 a 32 |
+| Morro da Fumaça | 24 a 33 |
+| Morro Grande | 26 a 32 |
+| Navegantes | 21 a 35 |
+| Nova Trento | 24 a 34 |
+| Nova Veneza | 24 a 33 |
+| Palhoça | 24 a 34 |
+| Passo de Torres | 25 a 33 |
+| Paulo Lopes | 24 a 33 |
+| Pedras Grandes | 26 a 33 |
+| Penha | 21 a 35 |
+| Pescaria Brava | 24 a 34 |
+| Petrolândia | 27 a 31 |
+| Piçarras | 21 a 35 |
+| Pomerode | 22 a 35 |
+| Porto Belo | 22 a 34 |
+| Pouso Redondo | 26 a 32 |
+| Praia Grande | 26 a 32 |
+| Presidente Getúlio | 24 a 33 |
+| Presidente Nereu | 26 a 32 |
+| Rio do Campo | 27 a 31 |
+| Rio do Oeste | 26 a 32 |
+| Rio do Sul | 26 a 32 |
+| Rio dos Cedros | 24 a 33 |
+| Rodeio | 22 a 35 |
+| Salete | 26 a 32 |
+| Sangão | 24 a 33 |
+| Santa Rosa do Sul | 26 a 32 |
+| Santa Terezinha | 26 a 32 |
+| Santo Amaro da Imperatriz | 26 a 33 |
+| São Francisco do Sul | 21 a 35 |
+| São João Batista | 22 a 34 |
+| São João do Itaperiú | 21 a 35 |
+| São João do Sul | 25 a 33 |
+| São José | 22 a 34 |
+| São Pedro de Alcântara | 26 a 32 |
+| Schroeder | 21 a 35 |
+| Siderópolis | 26 a 32 |
+| Sombrio | 25 a 33 |
+| Taió | 26 a 32 |
+| Tijucas | 22 a 35 |
+| Timbé do Sul | 26 a 32 |
+| Timbó | 22 a 35 |
+| Treze de Maio | 24 a 33 |
+| Trombudo Central | 26 a 32 |
+| Tubarão | 24 a 33 |
+| Turvo | 25 a 33 |
+| Urussanga | 26 a 33 |
+| Vitor Meireles | 26 a 32 |
+| Witmarsum | 26 a 32 |

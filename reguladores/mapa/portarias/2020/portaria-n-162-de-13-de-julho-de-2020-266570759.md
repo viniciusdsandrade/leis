@@ -69,11 +69,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -125,10 +134,667 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Açailândia</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Afonso Cunha</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Água Doce do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Alcântara</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Aldeias Altas</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Altamira do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Alto Alegre do Maranhão</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Alto Alegre do Pindaré</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Alto Parnaíba</p></td><td><p>28 a 03</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Amapá do Maranhão</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Amarante do Maranhão</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Anajatuba</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Anapurus</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Apicum-Açu</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Araguanã</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Araioses</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Arame</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Arari</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Axixá</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Bacabal</p></td><td><p>35 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Bacabeira</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Bacuri</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Bacurituba</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Balsas</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Barão de Grajaú</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Barra do Corda</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Barreirinhas</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Bela Vista do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Belágua</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Benedito Leite</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Bequimão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Bernardo do Mearim</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Boa Vista do Gurupi</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Bom Jardim</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Bom Jesus das Selvas</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Bom Lugar</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Brejo</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Brejo de Areia</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Buriti</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Buriti Bravo</p></td><td><p>31 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Buriticupu</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Buritirana</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Cachoeira Grande</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Cajapió</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Cajari</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Campestre do Maranhão</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Cândido Mendes</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Cantanhede</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Capinzal do Norte</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Carolina</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Carutapera</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Caxias</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Cedral</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Central do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Centro do Guilherme</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Centro Novo do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Chapadinha</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Cidelândia</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Codó</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Coelho Neto</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Colinas</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Conceição do Lago-Açu</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Coroatá</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Cururupu</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Davinópolis</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Dom Pedro</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Duque Bacelar</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Esperantinópolis</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Estreito</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Feira Nova do Maranhão</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Fernando Falcão</p></td><td><p>30 a 05</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Formosa da Serra Negra</p></td><td><p>30 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Fortaleza dos Nogueiras</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Fortuna</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Godofredo Viana</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Gonçalves Dias</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Governador Archer</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Governador Edison Lobão</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Governador Eugênio Barros</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Governador Luiz Rocha</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Governador Newton Bello</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Governador Nunes Freire</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Graça Aranha</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Grajaú</p></td><td><p>30 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Guimarães</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Humberto de Campos</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Icatu</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Igarapé do Meio</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Igarapé Grande</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Imperatriz</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Itaipava do Grajaú</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Itapecuru Mirim</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Itinga do Maranhão</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Jatobá</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Jenipapo dos Vieiras</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>João Lisboa</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Joselândia</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Junco do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Lago da Pedra</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Lago do Junco</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Lago dos Rodrigues</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Lago Verde</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Lagoa do Mato</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Lagoa Grande do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Lajeado Novo</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Lima Campos</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Loreto</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Luís Domingues</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Magalhães de Almeida</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Maracaçumé</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Marajá do Sena</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Maranhãozinho</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Mata Roma</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Matinha</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Matões</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Matões do Norte</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Milagres do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Mirador</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Miranda do Norte</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Mirinzal</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Monção</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Montes Altos</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Morros</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Nina Rodrigues</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Nova Colinas</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Nova Iorque</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Nova Olinda do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Olho d'Água das Cunhãs</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Olinda Nova do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Paço do Lumiar</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Palmeirândia</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Paraibano</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Parnarama</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Passagem Franca</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Pastos Bons</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Paulino Neves</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Paulo Ramos</p></td><td><p>35 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Pedreiras</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Pedro do Rosário</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Penalva</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Peri Mirim</p></td><td><p>35 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Peritoró</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Pindaré-Mirim</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Pinheiro</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Pio XII</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Pirapemas</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Poção de Pedras</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Porto Franco</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Porto Rico do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Presidente Dutra</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Presidente Juscelino</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Presidente Médici</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Presidente Sarney</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Presidente Vargas</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Primeira Cruz</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Raposa</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Riachão</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Ribamar Fiquene</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Rosário</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Sambaíba</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Santa Filomena do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Santa Helena</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Santa Inês</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Santa Luzia</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Santa Luzia do Paruá</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Santa Quitéria do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Santa Rita</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Santana do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Santo Amaro do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Santo Antônio dos Lopes</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Benedito do Rio Preto</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>São Bento</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>São Bernardo</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>São Domingos do Azeitão</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Domingos do Maranhão</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São Félix de Balsas</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Francisco do Brejão</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Açailândia | 30 a 06 | 29 a 06 | 29 a 06 |
+| Afonso Cunha | 32 a 06 | 31 a 06 | 31 a 06 |
+| Água Doce do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Alcântara | 34 a 06 | 34 a 06 | 34 a 06 |
+| Aldeias Altas | 32 a 06 | 31 a 06 | 31 a 06 |
+| Altamira do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Alto Alegre do Maranhão | 32 a 06 | 31 a 06 | 31 a 06 |
+| Alto Alegre do Pindaré | 35 a 06 | 35 a 06 | 35 a 06 |
+| Alto Parnaíba | 28 a 03 | 28 a 05 | 28 a 06 |
+| Amapá do Maranhão | 34 a 06 | 33 a 06 | 33 a 06 |
+| Amarante do Maranhão | 30 a 06 | 28 a 06 | 28 a 06 |
+| Anajatuba | 35 a 06 | 35 a 06 | 35 a 06 |
+| Anapurus | 32 a 06 | 32 a 06 | 32 a 06 |
+| Apicum-Açu | 35 a 06 | 34 a 06 | 34 a 06 |
+| Araguanã | 35 a 06 | 35 a 06 | 35 a 06 |
+| Araioses | 33 a 06 | 33 a 06 | 33 a 06 |
+| Arame | 31 a 06 | 30 a 06 | 30 a 06 |
+| Arari | 35 a 06 | 35 a 06 | 35 a 06 |
+| Axixá | 33 a 06 | 33 a 06 | 33 a 06 |
+| Bacabal | 35 a 06 | 31 a 06 | 31 a 06 |
+| Bacabeira | 33 a 06 | 33 a 06 | 33 a 06 |
+| Bacuri | 34 a 06 | 34 a 06 | 34 a 06 |
+| Bacurituba | 33 a 06 | 33 a 06 | 33 a 06 |
+| Balsas | 28 a 05 | 28 a 05 | 28 a 06 |
+| Barão de Grajaú | 28 a 06 | 28 a 06 | 28 a 06 |
+| Barra do Corda | 31 a 06 | 31 a 06 | 30 a 06 |
+| Barreirinhas | 33 a 06 | 33 a 06 | 33 a 06 |
+| Bela Vista do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Belágua | 32 a 06 | 32 a 06 | 32 a 06 |
+| Benedito Leite | 28 a 05 | 28 a 05 | 28 a 06 |
+| Bequimão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Bernardo do Mearim | 31 a 06 | 31 a 06 | 31 a 06 |
+| Boa Vista do Gurupi | 33 a 06 | 33 a 06 | 33 a 06 |
+| Bom Jardim | 35 a 06 | 35 a 06 | 35 a 06 |
+| Bom Jesus das Selvas | 31 a 06 | 30 a 06 | 30 a 06 |
+| Bom Lugar | 35 a 06 | 35 a 06 | 35 a 06 |
+| Brejo | 32 a 06 | 32 a 06 | 32 a 06 |
+| Brejo de Areia | 35 a 06 | 35 a 06 | 35 a 06 |
+| Buriti | 32 a 06 | 32 a 06 | 32 a 06 |
+| Buriti Bravo | 31 a 06 | 29 a 06 | 29 a 06 |
+| Buriticupu | 31 a 06 | 31 a 06 | 31 a 06 |
+| Buritirana | 30 a 06 | 28 a 06 | 28 a 06 |
+| Cachoeira Grande | 32 a 06 | 32 a 06 | 32 a 06 |
+| Cajapió | 34 a 06 | 33 a 06 | 33 a 06 |
+| Cajari | 35 a 06 | 35 a 06 | 35 a 06 |
+| Campestre do Maranhão | 30 a 06 | 28 a 06 | 28 a 06 |
+| Cândido Mendes | 34 a 06 | 33 a 06 | 33 a 06 |
+| Cantanhede | 32 a 06 | 32 a 06 | 32 a 06 |
+| Capinzal do Norte | 31 a 06 | 31 a 06 | 31 a 06 |
+| Carolina | 28 a 06 | 28 a 06 | 28 a 06 |
+| Carutapera | 34 a 06 | 33 a 06 | 33 a 06 |
+| Caxias | 32 a 06 | 31 a 06 | 31 a 06 |
+| Cedral | 35 a 06 | 35 a 06 | 35 a 06 |
+| Central do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Centro do Guilherme | 34 a 06 | 34 a 06 | 33 a 06 |
+| Centro Novo do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Chapadinha | 32 a 06 | 32 a 06 | 32 a 06 |
+| Cidelândia | 30 a 06 | 29 a 06 | 28 a 06 |
+| Codó | 32 a 06 | 31 a 06 | 31 a 06 |
+| Coelho Neto | 32 a 06 | 32 a 06 | 32 a 06 |
+| Colinas | 30 a 06 | 29 a 06 | 29 a 06 |
+| Conceição do Lago-Açu | 35 a 06 | 35 a 06 | 35 a 06 |
+| Coroatá | 32 a 06 | 32 a 06 | 32 a 06 |
+| Cururupu | 35 a 06 | 35 a 06 | 34 a 06 |
+| Davinópolis | 30 a 06 | 29 a 06 | 28 a 06 |
+| Dom Pedro | 31 a 06 | 31 a 06 | 31 a 06 |
+| Duque Bacelar | 32 a 06 | 32 a 06 | 32 a 06 |
+| Esperantinópolis | 31 a 06 | 30 a 06 | 30 a 06 |
+| Estreito | 28 a 06 | 28 a 06 | 28 a 06 |
+| Feira Nova do Maranhão | 28 a 06 | 28 a 06 | 28 a 06 |
+| Fernando Falcão | 30 a 05 | 29 a 05 | 28 a 06 |
+| Formosa da Serra Negra | 30 a 05 | 28 a 05 | 28 a 06 |
+| Fortaleza dos Nogueiras | 30 a 06 | 28 a 06 | 28 a 06 |
+| Fortuna | 31 a 06 | 31 a 06 | 31 a 06 |
+| Godofredo Viana | 34 a 06 | 33 a 06 | 33 a 06 |
+| Gonçalves Dias | 31 a 06 | 31 a 06 | 31 a 06 |
+| Governador Archer | 31 a 06 | 31 a 06 | 31 a 06 |
+| Governador Edison Lobão | 30 a 06 | 29 a 06 | 28 a 06 |
+| Governador Eugênio Barros | 31 a 06 | 31 a 06 | 31 a 06 |
+| Governador Luiz Rocha | 31 a 06 | 31 a 06 | 31 a 06 |
+| Governador Newton Bello | 35 a 06 | 35 a 06 | 35 a 06 |
+| Governador Nunes Freire | 33 a 06 | 33 a 06 | 33 a 06 |
+| Graça Aranha | 31 a 06 | 31 a 06 | 31 a 06 |
+| Grajaú | 30 a 05 | 28 a 05 | 28 a 06 |
+| Guimarães | 35 a 06 | 35 a 06 | 35 a 06 |
+| Humberto de Campos | 33 a 06 | 33 a 06 | 33 a 06 |
+| Icatu | 33 a 06 | 33 a 06 | 33 a 06 |
+| Igarapé do Meio | 35 a 06 | 35 a 06 | 35 a 06 |
+| Igarapé Grande | 31 a 06 | 31 a 06 | 31 a 06 |
+| Imperatriz | 30 a 06 | 29 a 06 | 28 a 06 |
+| Itaipava do Grajaú | 31 a 06 | 30 a 06 | 30 a 06 |
+| Itapecuru Mirim | 32 a 06 | 32 a 06 | 32 a 06 |
+| Itinga do Maranhão | 31 a 06 | 30 a 06 | 30 a 06 |
+| Jatobá | 30 a 06 | 29 a 06 | 29 a 06 |
+| Jenipapo dos Vieiras | 31 a 06 | 30 a 06 | 30 a 06 |
+| João Lisboa | 30 a 06 | 28 a 06 | 28 a 06 |
+| Joselândia | 31 a 06 | 31 a 06 | 31 a 06 |
+| Junco do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Lago da Pedra | 31 a 06 | 31 a 06 | 31 a 06 |
+| Lago do Junco | 31 a 06 | 31 a 06 | 31 a 06 |
+| Lago dos Rodrigues | 31 a 06 | 31 a 06 | 31 a 06 |
+| Lago Verde | 35 a 06 | 35 a 06 | 35 a 06 |
+| Lagoa do Mato | 30 a 06 | 29 a 06 | 29 a 06 |
+| Lagoa Grande do Maranhão | 31 a 06 | 31 a 06 | 31 a 06 |
+| Lajeado Novo | 30 a 06 | 29 a 06 | 28 a 06 |
+| Lima Campos | 31 a 06 | 31 a 06 | 31 a 06 |
+| Loreto | 28 a 05 | 28 a 05 | 28 a 06 |
+| Luís Domingues | 34 a 06 | 33 a 06 | 33 a 06 |
+| Magalhães de Almeida | 33 a 06 | 33 a 06 | 33 a 06 |
+| Maracaçumé | 33 a 06 | 33 a 06 | 33 a 06 |
+| Marajá do Sena | 31 a 06 | 31 a 06 | 31 a 06 |
+| Maranhãozinho | 35 a 06 | 34 a 06 | 33 a 06 |
+| Mata Roma | 32 a 06 | 32 a 06 | 32 a 06 |
+| Matinha | 35 a 06 | 35 a 06 | 35 a 06 |
+| Matões | 31 a 06 | 31 a 06 | 31 a 06 |
+| Matões do Norte | 32 a 06 | 31 a 06 | 31 a 06 |
+| Milagres do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Mirador | 30 a 06 | 28 a 06 | 28 a 06 |
+| Miranda do Norte | 35 a 06 | 35 a 06 | 35 a 06 |
+| Mirinzal | 35 a 06 | 35 a 06 | 35 a 06 |
+| Monção | 35 a 06 | 35 a 06 | 35 a 06 |
+| Montes Altos | 30 a 06 | 29 a 06 | 28 a 06 |
+| Morros | 32 a 06 | 32 a 06 | 32 a 06 |
+| Nina Rodrigues | 32 a 06 | 32 a 06 | 32 a 06 |
+| Nova Colinas | 28 a 06 | 28 a 06 | 28 a 06 |
+| Nova Iorque | 30 a 06 | 28 a 06 | 28 a 06 |
+| Nova Olinda do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Olho d'Água das Cunhãs | 35 a 06 | 35 a 06 | 35 a 06 |
+| Olinda Nova do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Paço do Lumiar | 34 a 06 | 34 a 06 | 34 a 06 |
+| Palmeirândia | 35 a 06 | 34 a 06 | 34 a 06 |
+| Paraibano | 30 a 06 | 29 a 06 | 28 a 06 |
+| Parnarama | 31 a 06 | 30 a 06 | 30 a 06 |
+| Passagem Franca | 30 a 06 | 29 a 06 | 29 a 06 |
+| Pastos Bons | 30 a 06 | 28 a 06 | 28 a 06 |
+| Paulino Neves | 33 a 06 | 33 a 06 | 33 a 06 |
+| Paulo Ramos | 35 a 06 | 31 a 06 | 31 a 06 |
+| Pedreiras | 31 a 06 | 31 a 06 | 31 a 06 |
+| Pedro do Rosário | 35 a 06 | 35 a 06 | 35 a 06 |
+| Penalva | 35 a 06 | 35 a 06 | 35 a 06 |
+| Peri Mirim | 35 a 06 | 33 a 06 | 33 a 06 |
+| Peritoró | 32 a 06 | 31 a 06 | 31 a 06 |
+| Pindaré-Mirim | 35 a 06 | 35 a 06 | 35 a 06 |
+| Pinheiro | 35 a 06 | 35 a 06 | 34 a 06 |
+| Pio XII | 35 a 06 | 35 a 06 | 35 a 06 |
+| Pirapemas | 32 a 06 | 32 a 06 | 32 a 06 |
+| Poção de Pedras | 31 a 06 | 30 a 06 | 30 a 06 |
+| Porto Franco | 28 a 06 | 28 a 06 | 28 a 06 |
+| Porto Rico do Maranhão | 35 a 06 | 35 a 06 | 35 a 06 |
+| Presidente Dutra | 31 a 06 | 31 a 06 | 31 a 06 |
+| Presidente Juscelino | 32 a 06 | 32 a 06 | 32 a 06 |
+| Presidente Médici | 35 a 06 | 35 a 06 | 34 a 06 |
+| Presidente Sarney | 33 a 06 | 33 a 06 | 33 a 06 |
+| Presidente Vargas | 32 a 06 | 32 a 06 | 32 a 06 |
+| Primeira Cruz | 33 a 06 | 32 a 06 | 32 a 06 |
+| Raposa | 34 a 06 | 34 a 06 | 34 a 06 |
+| Riachão | 28 a 05 | 28 a 05 | 28 a 06 |
+| Ribamar Fiquene | 30 a 06 | 28 a 06 | 28 a 06 |
+| Rosário | 33 a 06 | 33 a 06 | 33 a 06 |
+| Sambaíba | 28 a 05 | 28 a 05 | 28 a 06 |
+| Santa Filomena do Maranhão | 31 a 06 | 31 a 06 | 30 a 06 |
+| Santa Helena | 35 a 06 | 35 a 06 | 35 a 06 |
+| Santa Inês | 35 a 06 | 35 a 06 | 35 a 06 |
+| Santa Luzia | 31 a 06 | 31 a 06 | 31 a 06 |
+| Santa Luzia do Paruá | 35 a 06 | 35 a 06 | 35 a 06 |
+| Santa Quitéria do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Santa Rita | 33 a 06 | 32 a 06 | 32 a 06 |
+| Santana do Maranhão | 33 a 06 | 33 a 06 | 32 a 06 |
+| Santo Amaro do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Santo Antônio dos Lopes | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Benedito do Rio Preto | 32 a 06 | 32 a 06 | 32 a 06 |
+| São Bento | 33 a 06 | 33 a 06 | 33 a 06 |
+| São Bernardo | 33 a 06 | 33 a 06 | 32 a 06 |
+| São Domingos do Azeitão | 30 a 06 | 28 a 06 | 28 a 06 |
+| São Domingos do Maranhão | 31 a 06 | 30 a 06 | 29 a 06 |
+| São Félix de Balsas | 28 a 05 | 28 a 05 | 28 a 06 |
+| São Francisco do Brejão | 30 a 06 | 29 a 06 | 28 a 06 |
 
-<table><tr></tr><tr><td><p>São Francisco do Maranhão</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São João Batista</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>São João do Carú</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>São João do Paraíso</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São João do Soter</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São João dos Patos</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São José de Ribamar</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>São José dos Basílios</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Luís</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>São Luís Gonzaga do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Mateus do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Pedro da Água Branca</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Pedro dos Crentes</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Raimundo das Mangabeiras</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Raimundo do Doca Bezerra</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Roberto</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Vicente Ferrer</p></td><td><p>35 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Satubinha</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Senador Alexandre Costa</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Senador La Rocque</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Serrano do Maranhão</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Sítio Novo</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Sucupira do Norte</p></td><td><p>30 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Sucupira do Riachão</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Tasso Fragoso</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Timbiras</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Timon</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Trizidela do Vale</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Tufilândia</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Tuntum</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Turiaçu</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td><td><p>34 a 06</p></td></tr><tr><td><p>Turilândia</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Tutóia</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Urbano Santos</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Vargem Grande</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Viana</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Vila Nova dos Martírios</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Vitória do Mearim</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Vitorino Freire</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr><tr><td><p>Zé Doca</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td><td><p>35 a 06</p></td></tr></table>
+| São Francisco do Maranhão | 30 a 06 | 29 a 06 | 28 a 06 |
+| --- | --- | --- | --- |
+| São João Batista | 35 a 06 | 35 a 06 | 34 a 06 |
+| São João do Carú | 35 a 06 | 35 a 06 | 35 a 06 |
+| São João do Paraíso | 28 a 06 | 28 a 06 | 28 a 06 |
+| São João do Soter | 32 a 06 | 31 a 06 | 31 a 06 |
+| São João dos Patos | 28 a 06 | 28 a 06 | 28 a 06 |
+| São José de Ribamar | 33 a 06 | 33 a 06 | 33 a 06 |
+| São José dos Basílios | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Luís | 33 a 06 | 33 a 06 | 33 a 06 |
+| São Luís Gonzaga do Maranhão | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Mateus do Maranhão | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Pedro da Água Branca | 30 a 06 | 28 a 06 | 28 a 06 |
+| São Pedro dos Crentes | 28 a 06 | 28 a 06 | 28 a 06 |
+| São Raimundo das Mangabeiras | 28 a 05 | 28 a 05 | 28 a 06 |
+| São Raimundo do Doca Bezerra | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Roberto | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Vicente Ferrer | 35 a 06 | 33 a 06 | 33 a 06 |
+| Satubinha | 35 a 06 | 35 a 06 | 35 a 06 |
+| Senador Alexandre Costa | 31 a 06 | 31 a 06 | 31 a 06 |
+| Senador La Rocque | 30 a 06 | 28 a 06 | 28 a 06 |
+| Serrano do Maranhão | 35 a 06 | 35 a 06 | 34 a 06 |
+| Sítio Novo | 28 a 06 | 28 a 06 | 28 a 06 |
+| Sucupira do Norte | 30 a 06 | 28 a 06 | 28 a 06 |
+| Sucupira do Riachão | 28 a 06 | 28 a 06 | 28 a 06 |
+| Tasso Fragoso | 28 a 05 | 28 a 05 | 28 a 06 |
+| Timbiras | 32 a 06 | 32 a 06 | 32 a 06 |
+| Timon | 31 a 06 | 31 a 06 | 31 a 06 |
+| Trizidela do Vale | 31 a 06 | 31 a 06 | 31 a 06 |
+| Tufilândia | 35 a 06 | 35 a 06 | 35 a 06 |
+| Tuntum | 31 a 06 | 30 a 06 | 29 a 06 |
+| Turiaçu | 34 a 06 | 34 a 06 | 34 a 06 |
+| Turilândia | 35 a 06 | 35 a 06 | 35 a 06 |
+| Tutóia | 33 a 06 | 33 a 06 | 33 a 06 |
+| Urbano Santos | 32 a 06 | 32 a 06 | 32 a 06 |
+| Vargem Grande | 32 a 06 | 32 a 06 | 32 a 06 |
+| Viana | 35 a 06 | 35 a 06 | 35 a 06 |
+| Vila Nova dos Martírios | 30 a 06 | 29 a 06 | 28 a 06 |
+| Vitória do Mearim | 35 a 06 | 35 a 06 | 35 a 06 |
+| Vitorino Freire | 35 a 06 | 35 a 06 | 35 a 06 |
+| Zé Doca | 35 a 06 | 35 a 06 | 35 a 06 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Açailândia</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Afonso Cunha</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Água Doce do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Alcântara</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Aldeias Altas</p></td><td><p>30 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Altamira do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Alto Alegre do Maranhão</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Alto Alegre do Pindaré</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Alto Parnaíba</p></td><td><p>28 a 01</p></td><td><p>28 a 03</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Amapá do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Amarante do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Anajatuba</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Anapurus</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Apicum-Açu</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Araguanã</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Araioses</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Arame</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Arari</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Axixá</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Bacabal</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Bacabeira</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Bacuri</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Bacurituba</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Balsas</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Barão de Grajaú</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Barra do Corda</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Barreirinhas</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Bela Vista do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Belágua</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Benedito Leite</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Bequimão</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Bernardo do Mearim</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Boa Vista do Gurupi</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Bom Jardim</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Bom Jesus das Selvas</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Bom Lugar</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Brejo</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Brejo de Areia</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Buriti</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Buriti Bravo</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Buriticupu</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Buritirana</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Cachoeira Grande</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Cajapió</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Cajari</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Campestre do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Cândido Mendes</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Cantanhede</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Capinzal do Norte</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Carolina</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Carutapera</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Caxias</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Cedral</p></td><td><p>34 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Central do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Centro do Guilherme</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Centro Novo do Maranhão</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Chapadinha</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Cidelândia</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Codó</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Coelho Neto</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Colinas</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Conceição do Lago-Açu</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Coroatá</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Cururupu</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Davinópolis</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Dom Pedro</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Duque Bacelar</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Esperantinópolis</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Estreito</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Feira Nova do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Fernando Falcão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Formosa da Serra Negra</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Fortaleza dos Nogueiras</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Fortuna</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Godofredo Viana</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Gonçalves Dias</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Governador Archer</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Governador Edison Lobão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Governador Eugênio Barros</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Governador Luiz Rocha</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Governador Newton Bello</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Governador Nunes Freire</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Graça Aranha</p></td><td><p>29 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Grajaú</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Guimarães</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Humberto de Campos</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Icatu</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Igarapé do Meio</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Igarapé Grande</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Imperatriz</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Itaipava do Grajaú</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Itapecuru Mirim</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Itinga do Maranhão</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Jatobá</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Jenipapo dos Vieiras</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>João Lisboa</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Joselândia</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Junco do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Lago da Pedra</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Lago do Junco</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Lago dos Rodrigues</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Lago Verde</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Lagoa do Mato</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Lagoa Grande do Maranhão</p></td><td><p>29 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Lajeado Novo</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Lima Campos</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Loreto</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Luís Domingues</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Magalhães de Almeida</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Maracaçumé</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Marajá do Sena</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Maranhãozinho</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Mata Roma</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Matinha</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Matões</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Matões do Norte</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Milagres do Maranhão</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Mirador</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Miranda do Norte</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Mirinzal</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Monção</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Montes Altos</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Morros</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Nina Rodrigues</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Nova Colinas</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Nova Iorque</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Nova Olinda do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Olho d'Água das Cunhãs</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Olinda Nova do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Paço do Lumiar</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Palmeirândia</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Paraibano</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Parnarama</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Passagem Franca</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Pastos Bons</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Paulino Neves</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Paulo Ramos</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Pedreiras</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Pedro do Rosário</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Penalva</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Peri Mirim</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Peritoró</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Pindaré-Mirim</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Pinheiro</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Pio XII</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Pirapemas</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Poção de Pedras</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Porto Franco</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Porto Rico do Maranhão</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Presidente Dutra</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Presidente Juscelino</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Presidente Médici</p></td><td><p>33 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Presidente Sarney</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Presidente Vargas</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Primeira Cruz</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Raposa</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Riachão</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Ribamar Fiquene</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Rosário</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Sambaíba</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Santa Filomena do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Santa Helena</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Santa Inês</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Santa Luzia</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Santa Luzia do Paruá</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Santa Quitéria do Maranhão</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Santa Rita</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Santana do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Santo Amaro do Maranhão</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Santo Antônio dos Lopes</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São Benedito do Rio Preto</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>São Bento</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Bernardo</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>São Domingos do Azeitão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Domingos do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Félix de Balsas</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Francisco do Brejão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Francisco do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São João Batista</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>São João do Carú</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>São João do Paraíso</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São João do Soter</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São João dos Patos</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São José de Ribamar</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São José dos Basílios</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São Luís</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>São Luís Gonzaga do Maranhão</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São Mateus do Maranhão</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>São Pedro da Água Branca</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Pedro dos Crentes</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Raimundo das Mangabeiras</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Raimundo do Doca Bezerra</p></td><td><p>29 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Roberto</p></td><td><p>29 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Vicente Ferrer</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Satubinha</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Senador Alexandre Costa</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Senador La Rocque</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Serrano do Maranhão</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Sítio Novo</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Sucupira do Norte</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Sucupira do Riachão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Tasso Fragoso</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Timbiras</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Timon</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Trizidela do Vale</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Tufilândia</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Tuntum</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Turiaçu</p></td><td><p>32 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Turilândia</p></td><td><p>33 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Tutóia</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Urbano Santos</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Vargem Grande</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Viana</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Vila Nova dos Martírios</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Vitória do Mearim</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Vitorino Freire</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr><tr><td><p>Zé Doca</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td><td><p>33 a 06</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Açailândia | 28 a 04 | 28 a 05 | 28 a 05 |
+| Afonso Cunha | 30 a 06 | 30 a 06 | 30 a 06 |
+| Água Doce do Maranhão | 31 a 06 | 31 a 06 | 31 a 06 |
+| Alcântara | 32 a 06 | 32 a 06 | 32 a 06 |
+| Aldeias Altas | 30 a 05 | 29 a 06 | 29 a 06 |
+| Altamira do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Alto Alegre do Maranhão | 30 a 06 | 29 a 06 | 29 a 06 |
+| Alto Alegre do Pindaré | 33 a 06 | 33 a 06 | 33 a 06 |
+| Alto Parnaíba | 28 a 01 | 28 a 03 | 28 a 05 |
+| Amapá do Maranhão | 31 a 06 | 31 a 06 | 31 a 06 |
+| Amarante do Maranhão | 28 a 04 | 28 a 04 | 28 a 05 |
+| Anajatuba | 33 a 06 | 33 a 06 | 33 a 06 |
+| Anapurus | 30 a 06 | 30 a 06 | 30 a 06 |
+| Apicum-Açu | 32 a 06 | 32 a 06 | 32 a 06 |
+| Araguanã | 33 a 06 | 33 a 06 | 33 a 06 |
+| Araioses | 31 a 06 | 31 a 06 | 31 a 06 |
+| Arame | 28 a 04 | 28 a 05 | 28 a 06 |
+| Arari | 33 a 06 | 33 a 06 | 33 a 06 |
+| Axixá | 31 a 06 | 31 a 06 | 31 a 06 |
+| Bacabal | 32 a 06 | 31 a 06 | 30 a 06 |
+| Bacabeira | 31 a 06 | 31 a 06 | 31 a 06 |
+| Bacuri | 32 a 06 | 32 a 06 | 32 a 06 |
+| Bacurituba | 32 a 06 | 31 a 06 | 31 a 06 |
+| Balsas | 28 a 03 | 28 a 04 | 28 a 05 |
+| Barão de Grajaú | 28 a 04 | 28 a 05 | 28 a 06 |
+| Barra do Corda | 28 a 04 | 28 a 05 | 28 a 06 |
+| Barreirinhas | 31 a 06 | 31 a 06 | 30 a 06 |
+| Bela Vista do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Belágua | 30 a 06 | 30 a 06 | 30 a 06 |
+| Benedito Leite | 28 a 04 | 28 a 05 | 28 a 05 |
+| Bequimão | 33 a 06 | 32 a 06 | 32 a 06 |
+| Bernardo do Mearim | 29 a 06 | 28 a 06 | 28 a 06 |
+| Boa Vista do Gurupi | 31 a 06 | 31 a 06 | 31 a 06 |
+| Bom Jardim | 33 a 06 | 33 a 06 | 33 a 06 |
+| Bom Jesus das Selvas | 28 a 05 | 28 a 06 | 28 a 06 |
+| Bom Lugar | 33 a 06 | 33 a 06 | 32 a 06 |
+| Brejo | 30 a 06 | 30 a 06 | 30 a 06 |
+| Brejo de Areia | 33 a 06 | 33 a 06 | 31 a 06 |
+| Buriti | 30 a 06 | 30 a 06 | 30 a 06 |
+| Buriti Bravo | 28 a 04 | 28 a 05 | 28 a 06 |
+| Buriticupu | 29 a 06 | 29 a 06 | 28 a 06 |
+| Buritirana | 28 a 04 | 28 a 04 | 28 a 05 |
+| Cachoeira Grande | 30 a 06 | 30 a 06 | 30 a 06 |
+| Cajapió | 31 a 06 | 31 a 06 | 31 a 06 |
+| Cajari | 33 a 06 | 33 a 06 | 33 a 06 |
+| Campestre do Maranhão | 28 a 04 | 28 a 05 | 28 a 05 |
+| Cândido Mendes | 31 a 06 | 31 a 06 | 31 a 06 |
+| Cantanhede | 30 a 06 | 30 a 06 | 30 a 06 |
+| Capinzal do Norte | 29 a 06 | 29 a 06 | 29 a 06 |
+| Carolina | 28 a 04 | 28 a 04 | 28 a 05 |
+| Carutapera | 31 a 06 | 31 a 06 | 31 a 06 |
+| Caxias | 29 a 05 | 29 a 06 | 29 a 06 |
+| Cedral | 34 a 06 | 33 a 06 | 33 a 06 |
+| Central do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Centro do Guilherme | 32 a 06 | 31 a 06 | 31 a 06 |
+| Centro Novo do Maranhão | 33 a 06 | 32 a 06 | 32 a 06 |
+| Chapadinha | 30 a 06 | 30 a 06 | 30 a 06 |
+| Cidelândia | 28 a 04 | 28 a 05 | 28 a 05 |
+| Codó | 29 a 06 | 29 a 06 | 29 a 06 |
+| Coelho Neto | 30 a 06 | 30 a 06 | 30 a 06 |
+| Colinas | 28 a 05 | 28 a 05 | 28 a 06 |
+| Conceição do Lago-Açu | 33 a 06 | 33 a 06 | 33 a 06 |
+| Coroatá | 30 a 06 | 29 a 06 | 29 a 06 |
+| Cururupu | 33 a 06 | 32 a 06 | 32 a 06 |
+| Davinópolis | 28 a 04 | 28 a 05 | 28 a 05 |
+| Dom Pedro | 29 a 05 | 29 a 06 | 29 a 06 |
+| Duque Bacelar | 30 a 06 | 30 a 06 | 30 a 06 |
+| Esperantinópolis | 28 a 05 | 28 a 05 | 28 a 06 |
+| Estreito | 28 a 04 | 28 a 05 | 28 a 05 |
+| Feira Nova do Maranhão | 28 a 04 | 28 a 04 | 28 a 05 |
+| Fernando Falcão | 28 a 04 | 28 a 05 | 28 a 05 |
+| Formosa da Serra Negra | 28 a 04 | 28 a 04 | 28 a 05 |
+| Fortaleza dos Nogueiras | 28 a 04 | 28 a 05 | 28 a 05 |
+| Fortuna | 29 a 04 | 29 a 05 | 28 a 06 |
+| Godofredo Viana | 31 a 06 | 31 a 06 | 31 a 06 |
+| Gonçalves Dias | 29 a 05 | 29 a 06 | 29 a 06 |
+| Governador Archer | 29 a 05 | 29 a 06 | 29 a 06 |
+| Governador Edison Lobão | 28 a 04 | 28 a 05 | 28 a 05 |
+| Governador Eugênio Barros | 29 a 04 | 29 a 05 | 28 a 06 |
+| Governador Luiz Rocha | 29 a 04 | 29 a 05 | 28 a 06 |
+| Governador Newton Bello | 33 a 06 | 33 a 06 | 33 a 06 |
+| Governador Nunes Freire | 31 a 06 | 31 a 06 | 31 a 06 |
+| Graça Aranha | 29 a 04 | 28 a 05 | 28 a 06 |
+| Grajaú | 28 a 04 | 28 a 04 | 28 a 05 |
+| Guimarães | 33 a 06 | 33 a 06 | 33 a 06 |
+| Humberto de Campos | 31 a 06 | 31 a 06 | 30 a 06 |
+| Icatu | 31 a 06 | 31 a 06 | 31 a 06 |
+| Igarapé do Meio | 33 a 06 | 33 a 06 | 33 a 06 |
+| Igarapé Grande | 29 a 06 | 28 a 06 | 28 a 06 |
+| Imperatriz | 28 a 04 | 28 a 05 | 28 a 05 |
+| Itaipava do Grajaú | 28 a 04 | 28 a 05 | 28 a 06 |
+| Itapecuru Mirim | 30 a 06 | 30 a 06 | 30 a 06 |
+| Itinga do Maranhão | 28 a 05 | 28 a 06 | 28 a 06 |
+| Jatobá | 28 a 04 | 28 a 05 | 28 a 06 |
+| Jenipapo dos Vieiras | 28 a 04 | 28 a 05 | 28 a 06 |
+| João Lisboa | 28 a 04 | 28 a 05 | 28 a 05 |
+| Joselândia | 29 a 05 | 29 a 05 | 29 a 06 |
+| Junco do Maranhão | 31 a 06 | 31 a 06 | 31 a 06 |
+| Lago da Pedra | 29 a 05 | 28 a 06 | 28 a 06 |
+| Lago do Junco | 29 a 06 | 29 a 06 | 29 a 06 |
+| Lago dos Rodrigues | 29 a 05 | 28 a 06 | 28 a 06 |
+| Lago Verde | 33 a 06 | 33 a 06 | 33 a 06 |
+| Lagoa do Mato | 28 a 05 | 28 a 05 | 28 a 06 |
+| Lagoa Grande do Maranhão | 29 a 05 | 28 a 05 | 28 a 06 |
+| Lajeado Novo | 28 a 04 | 28 a 05 | 28 a 05 |
+| Lima Campos | 29 a 06 | 29 a 06 | 29 a 06 |
+| Loreto | 28 a 03 | 28 a 04 | 28 a 05 |
+| Luís Domingues | 31 a 06 | 31 a 06 | 31 a 06 |
+| Magalhães de Almeida | 31 a 06 | 31 a 06 | 30 a 06 |
+| Maracaçumé | 31 a 06 | 31 a 06 | 31 a 06 |
+| Marajá do Sena | 29 a 05 | 29 a 06 | 29 a 06 |
+| Maranhãozinho | 32 a 06 | 31 a 06 | 31 a 06 |
+| Mata Roma | 30 a 06 | 30 a 06 | 30 a 06 |
+| Matinha | 33 a 06 | 33 a 06 | 33 a 06 |
+| Matões | 29 a 05 | 29 a 06 | 28 a 06 |
+| Matões do Norte | 30 a 06 | 30 a 06 | 30 a 06 |
+| Milagres do Maranhão | 30 a 06 | 30 a 06 | 30 a 06 |
+| Mirador | 28 a 04 | 28 a 05 | 28 a 06 |
+| Miranda do Norte | 33 a 06 | 33 a 06 | 33 a 06 |
+| Mirinzal | 33 a 06 | 33 a 06 | 33 a 06 |
+| Monção | 33 a 06 | 33 a 06 | 33 a 06 |
+| Montes Altos | 28 a 04 | 28 a 05 | 28 a 05 |
+| Morros | 30 a 06 | 30 a 06 | 30 a 06 |
+| Nina Rodrigues | 30 a 06 | 30 a 06 | 30 a 06 |
+| Nova Colinas | 28 a 04 | 28 a 04 | 28 a 05 |
+| Nova Iorque | 28 a 04 | 28 a 05 | 28 a 05 |
+| Nova Olinda do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Olho d'Água das Cunhãs | 33 a 06 | 33 a 06 | 33 a 06 |
+| Olinda Nova do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Paço do Lumiar | 32 a 06 | 31 a 06 | 31 a 06 |
+| Palmeirândia | 33 a 06 | 32 a 06 | 32 a 06 |
+| Paraibano | 28 a 04 | 28 a 05 | 28 a 05 |
+| Parnarama | 28 a 05 | 28 a 06 | 28 a 06 |
+| Passagem Franca | 28 a 05 | 28 a 05 | 28 a 06 |
+| Pastos Bons | 28 a 04 | 28 a 05 | 28 a 06 |
+| Paulino Neves | 31 a 06 | 31 a 06 | 31 a 06 |
+| Paulo Ramos | 30 a 06 | 30 a 06 | 29 a 06 |
+| Pedreiras | 29 a 06 | 28 a 06 | 28 a 06 |
+| Pedro do Rosário | 33 a 06 | 33 a 06 | 33 a 06 |
+| Penalva | 33 a 06 | 33 a 06 | 33 a 06 |
+| Peri Mirim | 32 a 06 | 31 a 06 | 31 a 06 |
+| Peritoró | 29 a 06 | 29 a 06 | 29 a 06 |
+| Pindaré-Mirim | 33 a 06 | 33 a 06 | 33 a 06 |
+| Pinheiro | 33 a 06 | 32 a 06 | 32 a 06 |
+| Pio XII | 33 a 06 | 33 a 06 | 33 a 06 |
+| Pirapemas | 30 a 06 | 30 a 06 | 30 a 06 |
+| Poção de Pedras | 28 a 05 | 28 a 06 | 28 a 06 |
+| Porto Franco | 28 a 04 | 28 a 05 | 28 a 05 |
+| Porto Rico do Maranhão | 33 a 06 | 33 a 06 | 33 a 06 |
+| Presidente Dutra | 29 a 04 | 29 a 05 | 28 a 06 |
+| Presidente Juscelino | 30 a 06 | 30 a 06 | 30 a 06 |
+| Presidente Médici | 33 a 06 | 31 a 06 | 31 a 06 |
+| Presidente Sarney | 31 a 06 | 31 a 06 | 31 a 06 |
+| Presidente Vargas | 30 a 06 | 30 a 06 | 30 a 06 |
+| Primeira Cruz | 30 a 06 | 30 a 06 | 30 a 06 |
+| Raposa | 32 a 06 | 31 a 06 | 31 a 06 |
+| Riachão | 28 a 03 | 28 a 04 | 28 a 05 |
+| Ribamar Fiquene | 28 a 04 | 28 a 05 | 28 a 05 |
+| Rosário | 30 a 06 | 30 a 06 | 30 a 06 |
+| Sambaíba | 28 a 03 | 28 a 04 | 28 a 05 |
+| Santa Filomena do Maranhão | 28 a 04 | 28 a 05 | 28 a 06 |
+| Santa Helena | 33 a 06 | 33 a 06 | 33 a 06 |
+| Santa Inês | 33 a 06 | 33 a 06 | 33 a 06 |
+| Santa Luzia | 29 a 06 | 29 a 06 | 29 a 06 |
+| Santa Luzia do Paruá | 33 a 06 | 33 a 06 | 33 a 06 |
+| Santa Quitéria do Maranhão | 30 a 06 | 30 a 06 | 30 a 06 |
+| Santa Rita | 31 a 06 | 31 a 06 | 30 a 06 |
+| Santana do Maranhão | 31 a 06 | 31 a 06 | 30 a 06 |
+| Santo Amaro do Maranhão | 31 a 06 | 31 a 06 | 30 a 06 |
+| Santo Antônio dos Lopes | 29 a 05 | 29 a 06 | 29 a 06 |
+| São Benedito do Rio Preto | 30 a 06 | 30 a 06 | 30 a 06 |
+| São Bento | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Bernardo | 31 a 06 | 31 a 06 | 30 a 06 |
+| São Domingos do Azeitão | 28 a 04 | 28 a 05 | 28 a 05 |
+| São Domingos do Maranhão | 28 a 04 | 28 a 05 | 28 a 06 |
+| São Félix de Balsas | 28 a 03 | 28 a 04 | 28 a 05 |
+| São Francisco do Brejão | 28 a 04 | 28 a 05 | 28 a 05 |
+| São Francisco do Maranhão | 28 a 04 | 28 a 05 | 28 a 06 |
+| São João Batista | 33 a 06 | 32 a 06 | 32 a 06 |
+| São João do Carú | 33 a 06 | 33 a 06 | 33 a 06 |
+| São João do Paraíso | 28 a 04 | 28 a 05 | 28 a 05 |
+| São João do Soter | 29 a 05 | 29 a 05 | 29 a 06 |
+| São João dos Patos | 28 a 04 | 28 a 05 | 28 a 05 |
+| São José de Ribamar | 31 a 06 | 31 a 06 | 31 a 06 |
+| São José dos Basílios | 29 a 05 | 29 a 05 | 29 a 06 |
+| São Luís | 31 a 06 | 31 a 06 | 31 a 06 |
+| São Luís Gonzaga do Maranhão | 30 a 06 | 29 a 06 | 29 a 06 |
+| São Mateus do Maranhão | 30 a 06 | 30 a 06 | 30 a 06 |
+| São Pedro da Água Branca | 28 a 04 | 28 a 05 | 28 a 05 |
+| São Pedro dos Crentes | 28 a 04 | 28 a 05 | 28 a 05 |
+| São Raimundo das Mangabeiras | 28 a 03 | 28 a 04 | 28 a 05 |
+| São Raimundo do Doca Bezerra | 29 a 05 | 28 a 05 | 28 a 06 |
+| São Roberto | 29 a 05 | 28 a 05 | 28 a 06 |
+| São Vicente Ferrer | 32 a 06 | 31 a 06 | 31 a 06 |
+| Satubinha | 33 a 06 | 33 a 06 | 33 a 06 |
+| Senador Alexandre Costa | 29 a 04 | 29 a 05 | 29 a 06 |
+| Senador La Rocque | 28 a 04 | 28 a 05 | 28 a 05 |
+| Serrano do Maranhão | 33 a 06 | 32 a 06 | 32 a 06 |
+| Sítio Novo | 28 a 04 | 28 a 05 | 28 a 05 |
+| Sucupira do Norte | 28 a 04 | 28 a 05 | 28 a 06 |
+| Sucupira do Riachão | 28 a 04 | 28 a 05 | 28 a 06 |
+| Tasso Fragoso | 28 a 03 | 28 a 04 | 28 a 05 |
+| Timbiras | 30 a 06 | 30 a 06 | 29 a 06 |
+| Timon | 29 a 05 | 29 a 06 | 29 a 06 |
+| Trizidela do Vale | 29 a 06 | 28 a 06 | 28 a 06 |
+| Tufilândia | 33 a 06 | 33 a 06 | 33 a 06 |
+| Tuntum | 28 a 04 | 28 a 05 | 28 a 06 |
+| Turiaçu | 32 a 06 | 31 a 06 | 31 a 06 |
+| Turilândia | 33 a 06 | 32 a 06 | 32 a 06 |
+| Tutóia | 31 a 06 | 31 a 06 | 31 a 06 |
+| Urbano Santos | 30 a 06 | 30 a 06 | 30 a 06 |
+| Vargem Grande | 30 a 06 | 30 a 06 | 29 a 06 |
+| Viana | 33 a 06 | 33 a 06 | 33 a 06 |
+| Vila Nova dos Martírios | 28 a 04 | 28 a 05 | 28 a 05 |
+| Vitória do Mearim | 33 a 06 | 33 a 06 | 33 a 06 |
+| Vitorino Freire | 33 a 06 | 33 a 06 | 33 a 06 |
+| Zé Doca | 33 a 06 | 33 a 06 | 33 a 06 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Açailândia</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Afonso Cunha</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Água Doce do Maranhão</p></td><td><p>30 a 05</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Alcântara</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Aldeias Altas</p></td><td><p>29 a 04</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td></tr><tr><td><p>Altamira do Maranhão</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Alto Alegre do Maranhão</p></td><td><p>31 a 04</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Alto Alegre do Pindaré</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Alto Parnaíba</p></td><td><p>28 a 01</p></td><td><p>28 a 01</p></td><td><p>28 a 02</p></td></tr><tr><td><p>Amapá do Maranhão</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Amarante do Maranhão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Anajatuba</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Anapurus</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Apicum-Açu</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Araguanã</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Araioses</p></td><td><p>30 a 05</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Arame</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Arari</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Axixá</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Bacabal</p></td><td><p>31 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Bacabeira</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Bacuri</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Bacurituba</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Balsas</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Barão de Grajaú</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Barra do Corda</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Barreirinhas</p></td><td><p>30 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Bela Vista do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Belágua</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Benedito Leite</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Bequimão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Bernardo do Mearim</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Boa Vista do Gurupi</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Bom Jardim</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Bom Jesus das Selvas</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Bom Lugar</p></td><td><p>32 a 04</p></td><td><p>32 a 05</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Brejo</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Brejo de Areia</p></td><td><p>32 a 04</p></td><td><p>32 a 05</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Buriti</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Buriti Bravo</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Buriticupu</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Buritirana</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Cachoeira Grande</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Cajapió</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Cajari</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Campestre do Maranhão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Cândido Mendes</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Cantanhede</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Capinzal do Norte</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Carolina</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Carutapera</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Caxias</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Cedral</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Central do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Centro do Guilherme</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Centro Novo do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Chapadinha</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Cidelândia</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Codó</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Coelho Neto</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Colinas</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Conceição do Lago-Açu</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Coroatá</p></td><td><p>31 a 04</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Cururupu</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Davinópolis</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Dom Pedro</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Duque Bacelar</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Esperantinópolis</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Estreito</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Feira Nova do Maranhão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Fernando Falcão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Formosa da Serra Negra</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Fortaleza dos Nogueiras</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Fortuna</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Godofredo Viana</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Gonçalves Dias</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Governador Archer</p></td><td><p>28 a 03</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Governador Edison Lobão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Governador Eugênio Barros</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Governador Luiz Rocha</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Governador Newton Bello</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Governador Nunes Freire</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Graça Aranha</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Grajaú</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Guimarães</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Humberto de Campos</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Icatu</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Igarapé do Meio</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Igarapé Grande</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Imperatriz</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Itaipava do Grajaú</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Itapecuru Mirim</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Itinga do Maranhão</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Jatobá</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Jenipapo dos Vieiras</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>João Lisboa</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Joselândia</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Junco do Maranhão</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Lago da Pedra</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Lago do Junco</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Lago dos Rodrigues</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Lago Verde</p></td><td><p>32 a 05</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Lagoa do Mato</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Lagoa Grande do Maranhão</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Lajeado Novo</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Lima Campos</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Loreto</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Luís Domingues</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Magalhães de Almeida</p></td><td><p>30 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Maracaçumé</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Marajá do Sena</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Maranhãozinho</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Mata Roma</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Matinha</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Matões</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Matões do Norte</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Milagres do Maranhão</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Mirador</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Miranda do Norte</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Mirinzal</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Monção</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Montes Altos</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Morros</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Nina Rodrigues</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Nova Colinas</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Nova Iorque</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Nova Olinda do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Olho d'Água das Cunhãs</p></td><td><p>32 a 04</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Olinda Nova do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Paço do Lumiar</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Palmeirândia</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Paraibano</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Parnarama</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Passagem Franca</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Pastos Bons</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Paulino Neves</p></td><td><p>30 a 05</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Paulo Ramos</p></td><td><p>29 a 04</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Pedreiras</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Pedro do Rosário</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Penalva</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Peri Mirim</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Peritoró</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Pindaré-Mirim</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Pinheiro</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td></tr><tr><td><p>Pio XII</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Pirapemas</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Poção de Pedras</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Porto Franco</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Porto Rico do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Presidente Dutra</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Presidente Juscelino</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Presidente Médici</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Presidente Sarney</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Presidente Vargas</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Primeira Cruz</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Raposa</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Riachão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Ribamar Fiquene</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Rosário</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Sambaíba</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Santa Filomena do Maranhão</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Santa Helena</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Santa Inês</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Santa Luzia</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Santa Luzia do Paruá</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Santa Quitéria do Maranhão</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Santa Rita</p></td><td><p>30 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Santana do Maranhão</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Santo Amaro do Maranhão</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Santo Antônio dos Lopes</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Benedito do Rio Preto</p></td><td><p>29 a 05</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São Bento</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>São Bernardo</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>São Domingos do Azeitão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Domingos do Maranhão</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Félix de Balsas</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>São Francisco do Brejão</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Francisco do Maranhão</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São João Batista</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>São João do Carú</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>São João do Paraíso</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São João do Soter</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São João dos Patos</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São José de Ribamar</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>São José dos Basílios</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>São Luís</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>São Luís Gonzaga do Maranhão</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Mateus do Maranhão</p></td><td><p>29 a 05</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>São Pedro da Água Branca</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Pedro dos Crentes</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Raimundo das Mangabeiras</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>São Raimundo do Doca Bezerra</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Roberto</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>São Vicente Ferrer</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Satubinha</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Senador Alexandre Costa</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Senador La Rocque</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Serrano do Maranhão</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Sítio Novo</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Sucupira do Norte</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Sucupira do Riachão</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Tasso Fragoso</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 03</p></td></tr><tr><td><p>Timbiras</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Timon</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Trizidela do Vale</p></td><td><p>28 a 04</p></td><td><p>28 a 05</p></td><td><p>28 a 05</p></td></tr><tr><td><p>Tufilândia</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Tuntum</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Turiaçu</p></td><td><p>31 a 06</p></td><td><p>31 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Turilândia</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Tutóia</p></td><td><p>30 a 05</p></td><td><p>30 a 06</p></td><td><p>30 a 06</p></td></tr><tr><td><p>Urbano Santos</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td><td><p>29 a 06</p></td></tr><tr><td><p>Vargem Grande</p></td><td><p>29 a 05</p></td><td><p>28 a 06</p></td><td><p>28 a 06</p></td></tr><tr><td><p>Viana</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Vila Nova dos Martírios</p></td><td><p>28 a 02</p></td><td><p>28 a 03</p></td><td><p>28 a 04</p></td></tr><tr><td><p>Vitória do Mearim</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Vitorino Freire</p></td><td><p>32 a 05</p></td><td><p>32 a 05</p></td><td><p>32 a 06</p></td></tr><tr><td><p>Zé Doca</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td><td><p>32 a 06</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Açailândia | 28 a 02 | 28 a 03 | 28 a 04 |
+| Afonso Cunha | 29 a 05 | 29 a 05 | 28 a 06 |
+| Água Doce do Maranhão | 30 a 05 | 30 a 06 | 30 a 06 |
+| Alcântara | 32 a 06 | 32 a 06 | 32 a 06 |
+| Aldeias Altas | 29 a 04 | 29 a 04 | 29 a 05 |
+| Altamira do Maranhão | 32 a 05 | 32 a 06 | 32 a 06 |
+| Alto Alegre do Maranhão | 31 a 04 | 29 a 05 | 28 a 06 |
+| Alto Alegre do Pindaré | 32 a 05 | 32 a 06 | 32 a 06 |
+| Alto Parnaíba | 28 a 01 | 28 a 01 | 28 a 02 |
+| Amapá do Maranhão | 30 a 06 | 30 a 06 | 30 a 06 |
+| Amarante do Maranhão | 28 a 02 | 28 a 03 | 28 a 04 |
+| Anajatuba | 32 a 05 | 32 a 06 | 32 a 06 |
+| Anapurus | 29 a 05 | 29 a 06 | 29 a 06 |
+| Apicum-Açu | 32 a 06 | 32 a 06 | 32 a 06 |
+| Araguanã | 32 a 06 | 32 a 06 | 32 a 06 |
+| Araioses | 30 a 05 | 30 a 06 | 30 a 06 |
+| Arame | 28 a 03 | 28 a 04 | 28 a 05 |
+| Arari | 32 a 06 | 32 a 06 | 32 a 06 |
+| Axixá | 29 a 06 | 29 a 06 | 29 a 06 |
+| Bacabal | 31 a 06 | 29 a 06 | 29 a 06 |
+| Bacabeira | 30 a 06 | 30 a 06 | 30 a 06 |
+| Bacuri | 32 a 06 | 32 a 06 | 32 a 06 |
+| Bacurituba | 31 a 06 | 30 a 06 | 30 a 06 |
+| Balsas | 28 a 02 | 28 a 03 | 28 a 03 |
+| Barão de Grajaú | 28 a 03 | 28 a 03 | 28 a 04 |
+| Barra do Corda | 28 a 03 | 28 a 03 | 28 a 04 |
+| Barreirinhas | 30 a 05 | 29 a 06 | 29 a 06 |
+| Bela Vista do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Belágua | 29 a 06 | 29 a 06 | 29 a 06 |
+| Benedito Leite | 28 a 02 | 28 a 03 | 28 a 04 |
+| Bequimão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Bernardo do Mearim | 28 a 04 | 28 a 04 | 28 a 05 |
+| Boa Vista do Gurupi | 30 a 06 | 29 a 06 | 29 a 06 |
+| Bom Jardim | 32 a 05 | 32 a 06 | 32 a 06 |
+| Bom Jesus das Selvas | 28 a 03 | 28 a 04 | 28 a 05 |
+| Bom Lugar | 32 a 04 | 32 a 05 | 30 a 06 |
+| Brejo | 29 a 05 | 29 a 06 | 29 a 06 |
+| Brejo de Areia | 32 a 04 | 32 a 05 | 30 a 06 |
+| Buriti | 29 a 05 | 29 a 06 | 29 a 06 |
+| Buriti Bravo | 28 a 03 | 28 a 04 | 28 a 04 |
+| Buriticupu | 28 a 04 | 28 a 05 | 28 a 05 |
+| Buritirana | 28 a 02 | 28 a 03 | 28 a 04 |
+| Cachoeira Grande | 29 a 06 | 29 a 06 | 29 a 06 |
+| Cajapió | 31 a 06 | 30 a 06 | 30 a 06 |
+| Cajari | 32 a 06 | 32 a 06 | 32 a 06 |
+| Campestre do Maranhão | 28 a 02 | 28 a 03 | 28 a 04 |
+| Cândido Mendes | 30 a 06 | 30 a 06 | 30 a 06 |
+| Cantanhede | 29 a 05 | 29 a 06 | 29 a 06 |
+| Capinzal do Norte | 28 a 04 | 28 a 05 | 28 a 05 |
+| Carolina | 28 a 02 | 28 a 03 | 28 a 03 |
+| Carutapera | 31 a 06 | 30 a 06 | 30 a 06 |
+| Caxias | 28 a 04 | 28 a 04 | 28 a 05 |
+| Cedral | 32 a 06 | 32 a 06 | 32 a 06 |
+| Central do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Centro do Guilherme | 31 a 06 | 30 a 06 | 30 a 06 |
+| Centro Novo do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Chapadinha | 29 a 05 | 29 a 05 | 28 a 06 |
+| Cidelândia | 28 a 02 | 28 a 03 | 28 a 04 |
+| Codó | 28 a 04 | 28 a 05 | 28 a 05 |
+| Coelho Neto | 29 a 05 | 29 a 05 | 29 a 06 |
+| Colinas | 28 a 03 | 28 a 04 | 28 a 05 |
+| Conceição do Lago-Açu | 32 a 05 | 32 a 06 | 32 a 06 |
+| Coroatá | 31 a 04 | 29 a 05 | 28 a 06 |
+| Cururupu | 32 a 06 | 32 a 06 | 32 a 06 |
+| Davinópolis | 28 a 02 | 28 a 03 | 28 a 04 |
+| Dom Pedro | 28 a 03 | 28 a 04 | 28 a 05 |
+| Duque Bacelar | 29 a 05 | 29 a 06 | 29 a 06 |
+| Esperantinópolis | 28 a 03 | 28 a 04 | 28 a 04 |
+| Estreito | 28 a 03 | 28 a 03 | 28 a 04 |
+| Feira Nova do Maranhão | 28 a 02 | 28 a 03 | 28 a 04 |
+| Fernando Falcão | 28 a 02 | 28 a 03 | 28 a 04 |
+| Formosa da Serra Negra | 28 a 02 | 28 a 03 | 28 a 03 |
+| Fortaleza dos Nogueiras | 28 a 03 | 28 a 03 | 28 a 03 |
+| Fortuna | 28 a 03 | 28 a 03 | 28 a 04 |
+| Godofredo Viana | 31 a 06 | 30 a 06 | 30 a 06 |
+| Gonçalves Dias | 28 a 03 | 28 a 04 | 28 a 05 |
+| Governador Archer | 28 a 03 | 28 a 05 | 28 a 05 |
+| Governador Edison Lobão | 28 a 02 | 28 a 03 | 28 a 04 |
+| Governador Eugênio Barros | 28 a 03 | 28 a 04 | 28 a 04 |
+| Governador Luiz Rocha | 28 a 03 | 28 a 03 | 28 a 04 |
+| Governador Newton Bello | 32 a 06 | 32 a 06 | 32 a 06 |
+| Governador Nunes Freire | 30 a 06 | 29 a 06 | 29 a 06 |
+| Graça Aranha | 28 a 03 | 28 a 04 | 28 a 04 |
+| Grajaú | 28 a 02 | 28 a 03 | 28 a 03 |
+| Guimarães | 32 a 06 | 32 a 06 | 32 a 06 |
+| Humberto de Campos | 30 a 06 | 29 a 06 | 29 a 06 |
+| Icatu | 30 a 06 | 30 a 06 | 30 a 06 |
+| Igarapé do Meio | 32 a 06 | 32 a 06 | 32 a 06 |
+| Igarapé Grande | 28 a 04 | 28 a 05 | 28 a 05 |
+| Imperatriz | 28 a 02 | 28 a 03 | 28 a 04 |
+| Itaipava do Grajaú | 28 a 03 | 28 a 03 | 28 a 04 |
+| Itapecuru Mirim | 29 a 05 | 29 a 06 | 29 a 06 |
+| Itinga do Maranhão | 28 a 03 | 28 a 04 | 28 a 05 |
+| Jatobá | 28 a 03 | 28 a 04 | 28 a 04 |
+| Jenipapo dos Vieiras | 28 a 03 | 28 a 04 | 28 a 04 |
+| João Lisboa | 28 a 02 | 28 a 03 | 28 a 04 |
+| Joselândia | 28 a 03 | 28 a 04 | 28 a 05 |
+| Junco do Maranhão | 30 a 06 | 29 a 06 | 29 a 06 |
+| Lago da Pedra | 28 a 04 | 28 a 05 | 28 a 05 |
+| Lago do Junco | 28 a 04 | 28 a 05 | 28 a 05 |
+| Lago dos Rodrigues | 28 a 04 | 28 a 05 | 28 a 05 |
+| Lago Verde | 32 a 05 | 32 a 05 | 32 a 06 |
+| Lagoa do Mato | 28 a 03 | 28 a 04 | 28 a 05 |
+| Lagoa Grande do Maranhão | 28 a 03 | 28 a 04 | 28 a 05 |
+| Lajeado Novo | 28 a 02 | 28 a 03 | 28 a 04 |
+| Lima Campos | 28 a 04 | 28 a 05 | 28 a 05 |
+| Loreto | 28 a 02 | 28 a 03 | 28 a 03 |
+| Luís Domingues | 31 a 06 | 30 a 06 | 30 a 06 |
+| Magalhães de Almeida | 30 a 05 | 29 a 06 | 29 a 06 |
+| Maracaçumé | 30 a 06 | 30 a 06 | 30 a 06 |
+| Marajá do Sena | 28 a 03 | 28 a 04 | 28 a 05 |
+| Maranhãozinho | 31 a 06 | 30 a 06 | 30 a 06 |
+| Mata Roma | 29 a 05 | 29 a 06 | 29 a 06 |
+| Matinha | 32 a 06 | 32 a 06 | 32 a 06 |
+| Matões | 28 a 03 | 28 a 04 | 28 a 05 |
+| Matões do Norte | 29 a 05 | 29 a 06 | 29 a 06 |
+| Milagres do Maranhão | 29 a 05 | 29 a 06 | 29 a 06 |
+| Mirador | 28 a 03 | 28 a 04 | 28 a 04 |
+| Miranda do Norte | 32 a 05 | 32 a 06 | 32 a 06 |
+| Mirinzal | 32 a 06 | 32 a 06 | 32 a 06 |
+| Monção | 32 a 06 | 32 a 06 | 32 a 06 |
+| Montes Altos | 28 a 03 | 28 a 04 | 28 a 04 |
+| Morros | 29 a 06 | 29 a 06 | 29 a 06 |
+| Nina Rodrigues | 29 a 05 | 29 a 06 | 28 a 06 |
+| Nova Colinas | 28 a 02 | 28 a 03 | 28 a 03 |
+| Nova Iorque | 28 a 02 | 28 a 03 | 28 a 04 |
+| Nova Olinda do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Olho d'Água das Cunhãs | 32 a 04 | 32 a 05 | 32 a 06 |
+| Olinda Nova do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Paço do Lumiar | 30 a 06 | 30 a 06 | 30 a 06 |
+| Palmeirândia | 31 a 06 | 31 a 06 | 30 a 06 |
+| Paraibano | 28 a 02 | 28 a 03 | 28 a 04 |
+| Parnarama | 28 a 03 | 28 a 04 | 28 a 05 |
+| Passagem Franca | 28 a 03 | 28 a 04 | 28 a 05 |
+| Pastos Bons | 28 a 02 | 28 a 03 | 28 a 04 |
+| Paulino Neves | 30 a 05 | 30 a 06 | 30 a 06 |
+| Paulo Ramos | 29 a 04 | 29 a 05 | 29 a 06 |
+| Pedreiras | 28 a 04 | 28 a 05 | 28 a 05 |
+| Pedro do Rosário | 32 a 06 | 32 a 06 | 32 a 06 |
+| Penalva | 32 a 06 | 32 a 06 | 32 a 06 |
+| Peri Mirim | 31 a 06 | 30 a 06 | 30 a 06 |
+| Peritoró | 28 a 05 | 28 a 05 | 28 a 06 |
+| Pindaré-Mirim | 32 a 06 | 32 a 06 | 32 a 06 |
+| Pinheiro | 31 a 06 | 31 a 06 | 31 a 06 |
+| Pio XII | 32 a 05 | 32 a 06 | 32 a 06 |
+| Pirapemas | 29 a 05 | 29 a 06 | 29 a 06 |
+| Poção de Pedras | 28 a 03 | 28 a 04 | 28 a 05 |
+| Porto Franco | 28 a 02 | 28 a 03 | 28 a 04 |
+| Porto Rico do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Presidente Dutra | 28 a 03 | 28 a 04 | 28 a 04 |
+| Presidente Juscelino | 29 a 06 | 29 a 06 | 29 a 06 |
+| Presidente Médici | 32 a 06 | 32 a 06 | 30 a 06 |
+| Presidente Sarney | 30 a 06 | 30 a 06 | 30 a 06 |
+| Presidente Vargas | 29 a 06 | 29 a 06 | 29 a 06 |
+| Primeira Cruz | 29 a 06 | 29 a 06 | 29 a 06 |
+| Raposa | 31 a 06 | 30 a 06 | 30 a 06 |
+| Riachão | 28 a 02 | 28 a 03 | 28 a 03 |
+| Ribamar Fiquene | 28 a 02 | 28 a 03 | 28 a 04 |
+| Rosário | 29 a 06 | 29 a 06 | 29 a 06 |
+| Sambaíba | 28 a 02 | 28 a 03 | 28 a 03 |
+| Santa Filomena do Maranhão | 28 a 03 | 28 a 03 | 28 a 04 |
+| Santa Helena | 32 a 06 | 32 a 06 | 32 a 06 |
+| Santa Inês | 32 a 06 | 32 a 06 | 32 a 06 |
+| Santa Luzia | 28 a 04 | 28 a 05 | 28 a 06 |
+| Santa Luzia do Paruá | 32 a 06 | 32 a 06 | 32 a 06 |
+| Santa Quitéria do Maranhão | 29 a 06 | 29 a 06 | 29 a 06 |
+| Santa Rita | 30 a 06 | 29 a 06 | 29 a 06 |
+| Santana do Maranhão | 29 a 06 | 29 a 06 | 29 a 06 |
+| Santo Amaro do Maranhão | 29 a 06 | 29 a 06 | 29 a 06 |
+| Santo Antônio dos Lopes | 28 a 03 | 28 a 04 | 28 a 05 |
+| São Benedito do Rio Preto | 29 a 05 | 29 a 06 | 29 a 06 |
+| São Bento | 30 a 06 | 30 a 06 | 30 a 06 |
+| São Bernardo | 29 a 06 | 29 a 06 | 29 a 06 |
+| São Domingos do Azeitão | 28 a 02 | 28 a 03 | 28 a 04 |
+| São Domingos do Maranhão | 28 a 03 | 28 a 03 | 28 a 04 |
+| São Félix de Balsas | 28 a 02 | 28 a 03 | 28 a 03 |
+| São Francisco do Brejão | 28 a 02 | 28 a 03 | 28 a 04 |
+| São Francisco do Maranhão | 28 a 03 | 28 a 04 | 28 a 04 |
+| São João Batista | 32 a 06 | 32 a 06 | 32 a 06 |
+| São João do Carú | 32 a 06 | 32 a 06 | 32 a 06 |
+| São João do Paraíso | 28 a 03 | 28 a 04 | 28 a 04 |
+| São João do Soter | 28 a 03 | 28 a 04 | 28 a 04 |
+| São João dos Patos | 28 a 03 | 28 a 03 | 28 a 04 |
+| São José de Ribamar | 30 a 06 | 30 a 06 | 30 a 06 |
+| São José dos Basílios | 28 a 03 | 28 a 04 | 28 a 05 |
+| São Luís | 30 a 06 | 30 a 06 | 30 a 06 |
+| São Luís Gonzaga do Maranhão | 28 a 04 | 28 a 05 | 28 a 06 |
+| São Mateus do Maranhão | 29 a 05 | 29 a 05 | 28 a 06 |
+| São Pedro da Água Branca | 28 a 02 | 28 a 03 | 28 a 04 |
+| São Pedro dos Crentes | 28 a 03 | 28 a 03 | 28 a 04 |
+| São Raimundo das Mangabeiras | 28 a 03 | 28 a 03 | 28 a 03 |
+| São Raimundo do Doca Bezerra | 28 a 03 | 28 a 04 | 28 a 04 |
+| São Roberto | 28 a 03 | 28 a 04 | 28 a 04 |
+| São Vicente Ferrer | 31 a 06 | 30 a 06 | 30 a 06 |
+| Satubinha | 32 a 05 | 32 a 06 | 32 a 06 |
+| Senador Alexandre Costa | 28 a 03 | 28 a 04 | 28 a 04 |
+| Senador La Rocque | 28 a 02 | 28 a 03 | 28 a 04 |
+| Serrano do Maranhão | 32 a 06 | 32 a 06 | 32 a 06 |
+| Sítio Novo | 28 a 02 | 28 a 03 | 28 a 04 |
+| Sucupira do Norte | 28 a 03 | 28 a 03 | 28 a 04 |
+| Sucupira do Riachão | 28 a 03 | 28 a 03 | 28 a 04 |
+| Tasso Fragoso | 28 a 02 | 28 a 03 | 28 a 03 |
+| Timbiras | 28 a 04 | 28 a 05 | 28 a 06 |
+| Timon | 28 a 03 | 28 a 04 | 28 a 05 |
+| Trizidela do Vale | 28 a 04 | 28 a 05 | 28 a 05 |
+| Tufilândia | 32 a 06 | 32 a 06 | 32 a 06 |
+| Tuntum | 28 a 03 | 28 a 04 | 28 a 04 |
+| Turiaçu | 31 a 06 | 31 a 06 | 30 a 06 |
+| Turilândia | 32 a 06 | 32 a 06 | 32 a 06 |
+| Tutóia | 30 a 05 | 30 a 06 | 30 a 06 |
+| Urbano Santos | 29 a 06 | 29 a 06 | 29 a 06 |
+| Vargem Grande | 29 a 05 | 28 a 06 | 28 a 06 |
+| Viana | 32 a 06 | 32 a 06 | 32 a 06 |
+| Vila Nova dos Martírios | 28 a 02 | 28 a 03 | 28 a 04 |
+| Vitória do Mearim | 32 a 06 | 32 a 06 | 32 a 06 |
+| Vitorino Freire | 32 a 05 | 32 a 05 | 32 a 06 |
+| Zé Doca | 32 a 06 | 32 a 06 | 32 a 06 |

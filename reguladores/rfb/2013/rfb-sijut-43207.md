@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43207/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43207/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43207"
-sha256_texto: "f8930a7d25973c39d028ba308e2d95cb4d8553c98d01843c2e5f49ddc8f26b1a"
+sha256_texto: "64f103085fa37b23f5e3ae397c788bdfb279a8bf3ea49f22112cb97b60c9ed8b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/URA nº 25, de 21 de junho de 2013
@@ -25,7 +25,25 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM URUGUAIANA-RS, no uso das atribuiçõ
 
 **Art. 1º** - HOMOLOGAR o resultado final do processo seletivo de que trata o Edital nº 04/2013, de 08 de maio de 2013, publicado no D.O.U. Seção 3, Edição 88 de 09 de maio de 2013, de acordo com as conclusões da Comissão especialmente designada para essa finalidade pela Portaria DRF/URA nº 68, de 10 de junho de 2013, considerando CREDENCIADOS, conforme o processo administrativo 11075.720.764/2013-91, na jurisdição da Delegacia da Receita Federal do Brasil em Uruguaiana, pelo prazo de dois anos a contar da publicação deste Ato Declaratório, os profissionais abaixo relacionados:
 
-<table>   <tr>    <td colspan="2">    <p>ENGENHARIA    ELETRO/ELETRÔNICA: </p>    </td>   </tr>   <tr>    <td>    <p>Edson    Antônio de Oliveira </p>    </td>    <td>    <p>CREA-SP    0601616522 </p>    </td>   </tr>   <tr>    <td>    <p>Celso    Antônio Zugno Filippini </p>    </td>    <td>    <p>CREA-RS    35489 </p>    </td>   </tr>   <tr>    <td>    <p>Renato    Borenstein </p>    </td>    <td>    <p>CREA-RS    35490 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>ENGENHARIA    MECÂNICA: </p>    </td>   </tr>   <tr>    <td>    <p>Antônio    Sérgio Tomazetti </p>    </td>    <td>    <p>CREA-RS    63485 </p>    </td>   </tr>   <tr>    <td>    <p>Antônio    Carlos Azevedo Formiga </p>    </td>    <td>    <p>CREA-RS    09650 </p>    </td>   </tr>   <tr>    <td>    <p>Thyago de    Lellys Faria Monção </p>    </td>    <td>    <p>CREA-MG    82824 </p>    </td>   </tr>   <tr>    <td>    <p>Carlos    Alberto Pugliese </p>    </td>    <td>    <p>CREA-RS    38553 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>ENGENHARIA    QUÍMICA: </p>    </td>   </tr>   <tr>    <td>    <p>Elizabeth    Duarte Delgado Brandolt </p>    </td>    <td>    <p>CREA-RS    44674 </p>    </td>   </tr>   <tr>    <td>    <p>Nadia    Elisabeth Leal de Mello </p>    </td>    <td>    <p>CREA-RS    82760 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>ENGENHARIA    TÊXTIL: </p>    </td>   </tr>   <tr>    <td>    <p>Alexandre    Eduardo Santos Ratton </p>    </td>    <td>    <p>CREA-SP    5060857105 </p>    </td>   </tr>   <tr>    <td>    <p>Eduardo    Ferreira Navas </p>    </td>    <td>    <p>CREA-SP    5062550086 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>MEDICINA    VETERINÁRIA: </p>    </td>   </tr>   <tr>    <td>    <p>Leonardo    Midon Claus </p>    </td>    <td>    <p>CRMV-RS    12268 </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">ENGENHARIA ELETRO/ELETRÔNICA:</td></tr>
+<tr><td>Edson Antônio de Oliveira</td><td>CREA-SP 0601616522</td></tr>
+<tr><td>Celso Antônio Zugno Filippini</td><td>CREA-RS 35489</td></tr>
+<tr><td>Renato Borenstein</td><td>CREA-RS 35490</td></tr>
+<tr><td colspan="2">ENGENHARIA MECÂNICA:</td></tr>
+<tr><td>Antônio Sérgio Tomazetti</td><td>CREA-RS 63485</td></tr>
+<tr><td>Antônio Carlos Azevedo Formiga</td><td>CREA-RS 09650</td></tr>
+<tr><td>Thyago de Lellys Faria Monção</td><td>CREA-MG 82824</td></tr>
+<tr><td>Carlos Alberto Pugliese</td><td>CREA-RS 38553</td></tr>
+<tr><td colspan="2">ENGENHARIA QUÍMICA:</td></tr>
+<tr><td>Elizabeth Duarte Delgado Brandolt</td><td>CREA-RS 44674</td></tr>
+<tr><td>Nadia Elisabeth Leal de Mello</td><td>CREA-RS 82760</td></tr>
+<tr><td colspan="2">ENGENHARIA TÊXTIL:</td></tr>
+<tr><td>Alexandre Eduardo Santos Ratton</td><td>CREA-SP 5060857105</td></tr>
+<tr><td>Eduardo Ferreira Navas</td><td>CREA-SP 5062550086</td></tr>
+<tr><td colspan="2">MEDICINA VETERINÁRIA:</td></tr>
+<tr><td>Leonardo Midon Claus</td><td>CRMV-RS 12268</td></tr>
+</table>
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

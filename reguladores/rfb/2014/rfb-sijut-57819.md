@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57819"
-sha256_texto: "5e5b25d8deef8baa6f6c991baeed27bd72d8e7f7414fc0093bb0f9521fa0ca3e"
+sha256_texto: "5a2ffd69e4124d9dafcf48ff32b8c43395e20834d53a21fa76cbe0a93d23b2c2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 52, de 31 de outubro de 2014
@@ -37,4 +37,16 @@ ARAQUEM FERREIRA BRUM
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO  ISABEL – VINHO TINTO DE MESA SECO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO  ISABEL – VINHO TINTO DE MESA SUAVE</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO  NIÁGARA – VINHO BRANCO DE MESA  			SECO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO  NIÁGARA – VINHO BRANCO DE MESA  			SUAVE ECO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO CABERNET SAUVIGNON - VINHO TINTO FINO SECO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO CABERNET SAUVIGNON - VINHO TINTO FINO SECO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.483.482/0001-29</p>  		</td>  		<td>  			<p>VELHO  			AMÂNCIO CABERNET SAUVIGNON - VINHO TINTO FINO SECO</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.232.163/0001-80</p>  		</td>  		<td>  			<p>BOLFE   			- VINHO COMUM – 2 LITROS RECIPIENTE RETORNÁVEL</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.232.163/0001-80</p>  		</td>  		<td>  			<p>BOLFE   			- VINHO COMUM  - 4,6 RECIPIENTE RETORNÁVEL</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.232.163/0001-80</p>  		</td>  		<td>  			<p>BOLFE   			- VINHO COMUM – 2 LITROS  RECIPIENTE  NÃO  			RETORNÁVEL</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.232.163/0001-80</p>  		</td>  		<td>  			<p>BOLFE   			- VINHO COMUM – 1,5 LITROS  RECIPIENTE NÃO  			RETORNÁVEL</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 88.483.482/0001-29 | VELHO AMÂNCIO ISABEL – VINHO TINTO DE MESA SECO | Acima de 2000ml | 2204.29.11 | H |
+| 88.483.482/0001-29 | VELHO AMÂNCIO ISABEL – VINHO TINTO DE MESA SUAVE | Acima de 2000ml | 2204.29.11 | H |
+| 88.483.482/0001-29 | VELHO AMÂNCIO NIÁGARA – VINHO BRANCO DE MESA SECO | Acima de 2000ml | 2204.29.11 | I |
+| 88.483.482/0001-29 | VELHO AMÂNCIO NIÁGARA – VINHO BRANCO DE MESA SUAVE ECO | Acima de 2000ml | 2204.29.11 | I |
+| 88.483.482/0001-29 | VELHO AMÂNCIO CABERNET SAUVIGNON - VINHO TINTO FINO SECO | Acima de 2000ml | 2204.29.11 | J |
+| 88.483.482/0001-29 | VELHO AMÂNCIO CABERNET SAUVIGNON - VINHO TINTO FINO SECO | Acima de 2000ml | 2204.29.11 | J |
+| 88.483.482/0001-29 | VELHO AMÂNCIO CABERNET SAUVIGNON - VINHO TINTO FINO SECO | Acima de 1000ml | 2204.21.00 | J |
+| 93.232.163/0001-80 | BOLFE - VINHO COMUM – 2 LITROS RECIPIENTE RETORNÁVEL | Acima de 1000ml | 2204.21.00 | E |
+| 93.232.163/0001-80 | BOLFE - VINHO COMUM - 4,6 RECIPIENTE RETORNÁVEL | Acima de 2000ml | 2204.29.11 | D |
+| 93.232.163/0001-80 | BOLFE - VINHO COMUM – 2 LITROS RECIPIENTE NÃO RETORNÁVEL | Acima de 1000ml | 2204.21.00 | E |
+| 93.232.163/0001-80 | BOLFE - VINHO COMUM – 1,5 LITROS RECIPIENTE NÃO RETORNÁVEL | Acima de 1000ml | 2204.21.00 | D |

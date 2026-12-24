@@ -25,13 +25,65 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>101.373,91</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>101.373,91</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>14.173,51</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>14.173,51</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>14.173,51</p></td></tr><tr><td><p>6.3.1.1.01.01.003</p></td><td><p>Gratificação por Exercício de Cargos</p></td><td><p>8.816,67</p></td></tr><tr><td><p>6.3.1.1.01.01.006</p></td><td><p>Abono Pecuniário de Férias</p></td><td><p>5.356,84</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>87.200,40</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>3.600,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>3.600,00</p></td></tr><tr><td><p>6.3.1.3.01.01.019</p></td><td><p>Prêmios, Diplomas e Medalhas</p></td><td><p>3.600,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>83.600,40</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>83.600,40</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>Serviços de Instrutores</p></td><td><p>76.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.035</p></td><td><p>Post. De Correspondência Institucional</p></td><td><p>7.600,40</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 101.373,91 |
+| 6.3.1 | Despesas Correntes | 101.373,91 |
+| 6.3.1.1 | Pessoal e Encargos | 14.173,51 |
+| 6.3.1.1.01 | Pessoal e Encargos | 14.173,51 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 14.173,51 |
+| 6.3.1.1.01.01.003 | Gratificação por Exercício de Cargos | 8.816,67 |
+| 6.3.1.1.01.01.006 | Abono Pecuniário de Férias | 5.356,84 |
+| 6.3.1.3 | Uso de Bens e Serviços | 87.200,40 |
+| 6.3.1.3.01 | Material de Consumo | 3.600,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 3.600,00 |
+| 6.3.1.3.01.01.019 | Prêmios, Diplomas e Medalhas | 3.600,00 |
+| 6.3.1.3.02 | Serviços | 83.600,40 |
+| 6.3.1.3.02.01 | Serviços | 83.600,40 |
+| 6.3.1.3.02.01.004 | Serviços de Instrutores | 76.000,00 |
+| 6.3.1.3.02.01.035 | Post. De Correspondência Institucional | 7.600,40 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>101.373,91</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>92.373,91</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>5.713,78</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>5.713,78</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>5.713,78</p></td></tr><tr><td><p>6.3.1.1.01.03.003</p></td><td><p>Plano de Saúde</p></td><td><p>5.001,20</p></td></tr><tr><td><p>6.3.1.1.01.03.004</p></td><td><p>Plano Odontológico</p></td><td><p>712,58</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>82.553,82</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>137,44</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>137,44</p></td></tr><tr><td><p>6.3.1.3.01.01.005</p></td><td><p>Bandeiras, Flâmulas e Placas</p></td><td><p>137,44</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>82.416,38</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>70.116,38</p></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>Serviço de Assessoria e Consultoria</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>Serviços de Informática</p></td><td><p>1.200,00</p></td></tr><tr><td><p>6.3.1.3.02.01.012</p></td><td><p>Estágios</p></td><td><p>6.843,48</p></td></tr><tr><td><p>6.3.1.3.02.01.013</p></td><td><p>Serviços de Intermediação de Estágios/Aprendizes</p></td><td><p>1.520,00</p></td></tr><tr><td><p>6.3.1.3.02.01.021</p></td><td><p>Serviços de Apoio Administrativo e operacionais</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.022</p></td><td><p>Demais Serviços Profissionais</p></td><td><p>1.517,00</p></td></tr><tr><td><p>6.3.1.3.02.01.034</p></td><td><p>Postagem de Correspondência de cobrança</p></td><td><p>4.575,90</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locações de Bens Imóveis</p></td><td><p>45.460,00</p></td></tr><tr><td><p>6.3.1.3.02.01.037</p></td><td><p>Serviços de Internet</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>12.300,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>Funcionários</p></td><td><p>3.300,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>Conselheiros</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>4.106,31</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>4.106,31</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>4.106,31</p></td></tr><tr><td><p>6.3.1.9.01.01.002</p></td><td><p>Indenizações, Restituições e Reposições</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.004</p></td><td><p>Despesas Miúdas de Pronto Pagamento</p></td><td><p>3.106,31</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>Máquinas e Equipamentos</p></td><td><p>9.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 101.373,91 |
+| 6.3.1 | Despesas Correntes | 92.373,91 |
+| 6.3.1.1 | Pessoal e Encargos | 5.713,78 |
+| 6.3.1.1.01 | Pessoal e Encargos | 5.713,78 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 5.713,78 |
+| 6.3.1.1.01.03.003 | Plano de Saúde | 5.001,20 |
+| 6.3.1.1.01.03.004 | Plano Odontológico | 712,58 |
+| 6.3.1.3 | Uso de Bens e Serviços | 82.553,82 |
+| 6.3.1.3.01 | Material de Consumo | 137,44 |
+| 6.3.1.3.01.01 | Material de Consumo | 137,44 |
+| 6.3.1.3.01.01.005 | Bandeiras, Flâmulas e Placas | 137,44 |
+| 6.3.1.3.02 | Serviços | 82.416,38 |
+| 6.3.1.3.02.01 | Serviços | 70.116,38 |
+| 6.3.1.3.02.01.002 | Serviço de Assessoria e Consultoria | 3.000,00 |
+| 6.3.1.3.02.01.005 | Serviços de Informática | 1.200,00 |
+| 6.3.1.3.02.01.012 | Estágios | 6.843,48 |
+| 6.3.1.3.02.01.013 | Serviços de Intermediação de Estágios/Aprendizes | 1.520,00 |
+| 6.3.1.3.02.01.021 | Serviços de Apoio Administrativo e operacionais | 2.000,00 |
+| 6.3.1.3.02.01.022 | Demais Serviços Profissionais | 1.517,00 |
+| 6.3.1.3.02.01.034 | Postagem de Correspondência de cobrança | 4.575,90 |
+| 6.3.1.3.02.01.027 | Locações de Bens Imóveis | 45.460,00 |
+| 6.3.1.3.02.01.037 | Serviços de Internet | 4.000,00 |
+| 6.3.1.3.02.03 | Diárias | 12.300,00 |
+| 6.3.1.3.02.03.001 | Funcionários | 3.300,00 |
+| 6.3.1.3.02.03.002 | Conselheiros | 9.000,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 4.106,31 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 4.106,31 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 4.106,31 |
+| 6.3.1.9.01.01.002 | Indenizações, Restituições e Reposições | 1.000,00 |
+| 6.3.1.9.01.01.004 | Despesas Miúdas de Pronto Pagamento | 3.106,31 |
+| 6.3.2 | Despesas de Capital | 9.000,00 |
+| 6.3.2.1 | Investimentos | 9.000,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 9.000,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 9.000,00 |
+| 6.3.2.1.03.01.002 | Máquinas e Equipamentos | 9.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

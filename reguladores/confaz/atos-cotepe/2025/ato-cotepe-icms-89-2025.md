@@ -31,7 +31,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 “
 
-<table><tbody><tr><td colspan="7"> <p><strong>Unidade Federada: MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2"> <p>TIPO DE ETANOL</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> <td rowspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td rowspan="2"> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>EAC</p> </td> <td> <p>EHC</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>MS</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>47062997011455</p> </td> <td> <p>284669180</p> </td> <td> <p>NEOMILLE S.A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>Unidade Federada: MATO GROSSO DO SUL</strong></td></tr>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">UF</td><td colspan="2">TIPO DE ETANOL</td><td rowspan="2">CNPJ</td><td rowspan="2">INSCRIÇÃO ESTADUAL</td><td rowspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>EAC</td><td>EHC</td></tr>
+<tr><td>14</td><td>MS</td><td>SIM</td><td>SIM</td><td>47062997011455</td><td>284669180</td><td>NEOMILLE S.A.</td></tr>
+</table>
 
 ”.
 

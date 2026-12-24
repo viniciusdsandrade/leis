@@ -29,7 +29,11 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Ficam habilitados os Municípios a seguir, descritos no Programa "De Volta Para Casa".
 
-<table><tr></tr><tr><td><p>PE</p></td><td><p>Itapissuma</p></td></tr><tr><td><p>MG</p></td><td><p>Monte Belo</p></td></tr><tr><td><p>PA</p></td><td><p>Rondon do Pará</p></td></tr><tr><td><p>RS</p></td><td><p>Santa Maria</p></td></tr></table>
+| PE | Itapissuma |
+| --- | --- |
+| MG | Monte Belo |
+| PA | Rondon do Pará |
+| RS | Santa Maria |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao "Programa de Volta Pra Casa" junto à Secretaria de Atenção à Saúde/Ministério da Saúde.
 

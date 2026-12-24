@@ -115,14 +115,47 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Renato Volponi Lício</p></td><td><p>CPF: 245.721.287-15</p></td></tr><tr><td><p>Representante legal: Antonio Garcia Rodenburg de Medeiros Netto Junior</p></td><td><p>CPF: 223.125.088-85</p></td></tr><tr><td><p>Responsável técnico: Gustavo Mallet Gaspar</p></td><td><p>CPF: 360.029.548-99</p></td></tr><tr><td><p>Contador: Alfredo Antonio Tessari Neto</p></td><td><p>CPF: 162.979.298-58</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>107.995.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>13.323.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>122.818.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>98.005.460,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.090.620,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.361.250,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>111.457.330,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2023 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Renato Volponi Lício | CPF: 245.721.287-15 |
+| Representante legal: Antonio Garcia Rodenburg de Medeiros Netto Junior | CPF: 223.125.088-85 |
+| Responsável técnico: Gustavo Mallet Gaspar | CPF: 360.029.548-99 |
+| Contador: Alfredo Antonio Tessari Neto | CPF: 162.979.298-58 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 107.995.000,00 |
+| Serviços | 13.323.000,00 |
+| Outros | 1.500.000,00 |
+| Total (1) | 122.818.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 98.005.460,00 |
+| Serviços | 12.090.620,00 |
+| Outros | 1.361.250,00 |
+| Total (2) | 111.457.330,00 |
+| Período de execução do projeto: De 1º de maio de 2023 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>EDP Renováveis Brasil S.A.</p><p>Elawan Eólica Brasil S.A.</p></td><td><p>CNPJ</p><p>09.334.083/0001-20</p><p>08.093.648/0001-61</p></td><td><p>Participação</p><p>99,9999 %</p><p>0,0001 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>EDP Renováveis Brasil S.A.<br>Elawan Eólica Brasil S.A. | CNPJ<br>09.334.083/0001-20<br>08.093.648/0001-61 | Participação<br>99,9999 %<br>0,0001 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Monte Verde IV</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>810.355</p></td><td><p>9.399.107</p></td></tr><tr><td><p>2</p></td><td><p>810.363</p></td><td><p>9.398.739</p></td></tr><tr><td><p>3</p></td><td><p>810.362</p></td><td><p>9.398.377</p></td></tr><tr><td><p>4</p></td><td><p>810.394</p></td><td><p>9.397.859</p></td></tr><tr><td><p>5</p></td><td><p>810.446</p></td><td><p>9.397.452</p></td></tr><tr><td><p>6</p></td><td><p>810.482</p></td><td><p>9.397.053</p></td></tr><tr><td><p>7</p></td><td><p>810.485</p></td><td><p>9.396.662</p></td></tr><tr><td><p>8</p></td><td><p>810.570</p></td><td><p>9.396.220</p></td></tr><tr><td><p>9</p></td><td><p>810.664</p></td><td><p>9.395.774</p></td></tr><tr><td><p>10</p></td><td><p>810.751</p></td><td><p>9.395.330</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Monte Verde IV |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 810.355 | 9.399.107 |
+| 2 | 810.363 | 9.398.739 |
+| 3 | 810.362 | 9.398.377 |
+| 4 | 810.394 | 9.397.859 |
+| 5 | 810.446 | 9.397.452 |
+| 6 | 810.482 | 9.397.053 |
+| 7 | 810.485 | 9.396.662 |
+| 8 | 810.570 | 9.396.220 |
+| 9 | 810.664 | 9.395.774 |
+| 10 | 810.751 | 9.395.330 |
 
 Fuso/Datum: 24S/SIRGAS2000.

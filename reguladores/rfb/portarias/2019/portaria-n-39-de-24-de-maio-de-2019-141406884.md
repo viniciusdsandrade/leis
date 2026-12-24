@@ -23,7 +23,10 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO, t
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - Refis, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>47.070.438/0001-00</p></td><td><p>RAMON NOBALBOS - GRAFICA E EDITORA LTDA</p></td><td><p>10850.720879/2019-71</p></td><td><p>01/06/2019</p></td></tr><tr><td><p>49.107.808/0001-61</p></td><td><p>MARCOS A. QUAREZEMIN &amp; CIA LTDA</p></td><td><p>10850.720880/2019-03</p></td><td><p>01/06/2019</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 47.070.438/0001-00 | RAMON NOBALBOS - GRAFICA E EDITORA LTDA | 10850.720879/2019-71 | 01/06/2019 |
+| 49.107.808/0001-61 | MARCOS A. QUAREZEMIN &amp; CIA LTDA | 10850.720880/2019-03 | 01/06/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

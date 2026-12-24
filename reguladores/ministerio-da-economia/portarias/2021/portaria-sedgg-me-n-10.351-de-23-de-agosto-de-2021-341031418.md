@@ -45,4 +45,11 @@ CAIO MÁRIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Qtd</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Negócio</p></td>      <td rowspan="1" colspan="1"><p>Atividades técnicas de complexidade intelectual (Decreto 4.748, inciso IV, art. 8o) - nível superior</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista técnico de demandas previdenciárias, judiciais e de controle</p></td>      <td rowspan="1" colspan="1"><p>Atividades técnicas de suporte - nível superior (Decreto 4.748, inciso III, art. 8o)</p></td>      <td rowspan="1" colspan="1"><p>145</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em atividades previdenciárias e de apoio</p></td>      <td rowspan="1" colspan="1"><p>Atividades Técnicas - nível médio (Decreto 4.748, inciso I, art. 8o)</p></td>      <td rowspan="1" colspan="1"><p>115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Função</td><td>Atividade</td><td>Qtd</td></tr>
+<tr><td>Analista de Negócio</td><td>Atividades técnicas de complexidade intelectual (Decreto 4.748, inciso IV, art. 8o) - nível superior</td><td>40</td></tr>
+<tr><td>Analista técnico de demandas previdenciárias, judiciais e de controle</td><td>Atividades técnicas de suporte - nível superior (Decreto 4.748, inciso III, art. 8o)</td><td>145</td></tr>
+<tr><td>Técnico em atividades previdenciárias e de apoio</td><td>Atividades Técnicas - nível médio (Decreto 4.748, inciso I, art. 8o)</td><td>115</td></tr>
+<tr><td colspan="2">Total</td><td>300</td></tr>
+</table>

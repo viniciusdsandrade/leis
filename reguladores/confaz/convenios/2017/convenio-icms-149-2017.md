@@ -29,7 +29,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>8.0</p> </td> <td> <p>06.008.00</p> </td> <td> <p>2710.19.9</p> </td> <td> <p>Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes</p> </td> </tr></tbody></table>
+| 8.0 | 06.008.00 | 2710.19.9 | Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -37,7 +38,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>8.1</p> </td> <td> <p>06.008.01</p> </td> <td> <p>2710.19.9</p> </td> <td> <p>Graxa lubrificante</p> </td> </tr></tbody></table>
+| 8.1 | 06.008.01 | 2710.19.9 | Graxa lubrificante |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -45,7 +47,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>8.0</p> </td> <td> <p>06.008.00</p> </td> <td> <p>2710.19.9</p> </td> <td> <p>Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes</p> </td> </tr></tbody></table>
+| 8.0 | 06.008.00 | 2710.19.9 | Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -53,7 +56,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>8.1</p> </td> <td> <p>06.008.01</p> </td> <td> <p>2710.19.9</p> </td> <td> <p>Graxa lubrificante</p> </td> </tr></tbody></table>
+| 8.1 | 06.008.01 | 2710.19.9 | Graxa lubrificante |
+| --- | --- | --- | --- |
 
 ”.
 

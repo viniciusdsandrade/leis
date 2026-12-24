@@ -25,11 +25,29 @@ O GERENTE DE REGULAÇÃO ECONÔMICA, no uso da atribuição que lhe confere o ar
 
 Receitas Teto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>RT (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBCT</p></td>      <td rowspan="1" colspan="1"><p>Curitiba / Afonso Pena</p></td>      <td rowspan="1" colspan="1"><p>54,1404</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBFI</p></td>      <td rowspan="1" colspan="1"><p>Foz do Iguaçu / Cataratas</p></td>      <td rowspan="1" colspan="1"><p>54,6700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBLO</p></td>      <td rowspan="1" colspan="1"><p>Londrina / Governador José Richa</p></td>      <td rowspan="1" colspan="1"><p>56,9292</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBNF</p></td>      <td rowspan="1" colspan="1"><p>Navegantes / Ministro Victor Konder</p></td>      <td rowspan="1" colspan="1"><p>54,4865</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</td></tr>
+<tr><td>Indicador</td><td>Aeroporto</td><td>RT (R$)</td></tr>
+<tr><td>SBCT</td><td>Curitiba / Afonso Pena</td><td>54,1404</td></tr>
+<tr><td>SBFI</td><td>Foz do Iguaçu / Cataratas</td><td>54,6700</td></tr>
+<tr><td>SBLO</td><td>Londrina / Governador José Richa</td><td>56,9292</td></tr>
+<tr><td>SBNF</td><td>Navegantes / Ministro Victor Konder</td><td>54,4865</td></tr>
+</table>
 
 Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,4104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$ 94,10 (noventa e quatro reais e dez centavos);</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.</p></td>     </tr>    </tbody>   </table>
+Valor sobre o peso bruto verificado
+
+R$ 1,4104
+
+Observações:
+
+1. Cobrança mínima: R$ 94,10 (noventa e quatro reais e dez centavos);
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.
 
 **Art. 2º** Os novos Teto Tarifário e Receitas Teto passam a vigorar em 1º de janeiro de 2025.
 
@@ -91,7 +109,7 @@ Para o Reajuste Tarifário de dezembro de 2024, com vigência para 2025, o Fator
 
 Com relação ao fator Q, que incidirá apenas sobre a Receita Teto do Aeroporto de Curitiba, por se tratar de aeroporto com movimentação anual igual ou superior a 5 milhões de passageiros, foi definido, conforme informado pelo Memorando nº 13/2024/GIOS/SRA (SEI 10908355), que o valor para fins de aplicação na fórmula do Reajuste Tarifário de 2024 é de -1,9900% (bonificação). Já o fator Q de 2023, teve o valor de -1,9783% (bonificação). Assim, a relação entre os fatores Q de 2023 e 2024 resultou no incremento de 0,0115% do reajuste, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>Fator Q 2024</p></td>      <td rowspan="1" colspan="1"><p>Fator Q 2023</p></td>      <td rowspan="1" colspan="1"><p>(1-Q <sub>2024</sub> )/(1-Q <sub>2023</sub> )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curitiba - SBCT</p></td>      <td rowspan="1" colspan="1"><p>-1,9900%</p></td>      <td rowspan="1" colspan="1"><p>-1,9783%</p></td>      <td rowspan="1" colspan="1"><p>+0,0115%</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Aeroporto</p></td> <td rowspan="1" colspan="1"><p>Fator Q 2024</p></td> <td rowspan="1" colspan="1"><p>Fator Q 2023</p></td> <td rowspan="1" colspan="1"><p>(1-Q <sub>2024</sub> )/(1-Q <sub>2023</sub> )</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Curitiba - SBCT</p></td> <td rowspan="1" colspan="1"><p>-1,9900%</p></td> <td rowspan="1" colspan="1"><p>-1,9783%</p></td> <td rowspan="1" colspan="1"><p>+0,0115%</p></td> </tr> </tbody> </table>
 
 A partir das informações acima, resulta-se em um reajuste de 4,8730% sobre o Teto Tarifário da Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito e sobre as Receitas Teto constantes das Tabelas da Portaria nº 13.344, de 12 de dezembro de 2023, com exceção da Receitas Teto do Aeroporto de Curitiba, que terá um reajuste de 4,8850%, em razão da aplicação do Fator Q, já citado.
 
@@ -103,4 +121,14 @@ Neste sentido, todos os dados são armazenados com 4 casas decimais (até o cent
 
 A tabela adiante indica a quantidade de casas decimais da publicação e os percentuais de reajustes aplicados de acordo com as cláusulas 6.4 e 6.5 do Contrato.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifas</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto - Aeroporto de Curitiba</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8850%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto - Aeroporto de Foz do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto - Aeroporto de Londrina</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto - Aeroporto de Navegantes</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobrança mínima - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</td></tr>
+<tr><td>Tarifas</td><td>Decimais</td><td>Reajuste</td></tr>
+<tr><td>Receita Teto - Aeroporto de Curitiba</td><td>4</td><td>4,8850%</td></tr>
+<tr><td>Receita Teto - Aeroporto de Foz do Iguaçu</td><td>4</td><td>4,8730%</td></tr>
+<tr><td>Receita Teto - Aeroporto de Londrina</td><td>4</td><td>4,8730%</td></tr>
+<tr><td>Receita Teto - Aeroporto de Navegantes</td><td>4</td><td>4,8730%</td></tr>
+<tr><td>Teto Tarifário - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</td><td>4</td><td>4,8730%</td></tr>
+<tr><td>Cobrança mínima - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</td><td>2</td><td>4,8730%</td></tr>
+</table>

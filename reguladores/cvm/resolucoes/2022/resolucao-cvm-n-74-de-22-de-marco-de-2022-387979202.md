@@ -39,7 +39,22 @@ ATIVO BIOLÓGICO E PRODUTO AGRÍCOLA
 
 Correlação às Normas Internacionais de Contabilidade - IAS 41
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>1 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Definições relacionadas com a área agrícola</p></td>      <td rowspan="1" colspan="1"><p>5 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Definições gerais</p></td>      <td rowspan="1" colspan="1"><p>8 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO E MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>10 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ganhos e perdas</p></td>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incapacidade para mensurar de forma confiável o valor justo</p></td>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBVENÇÃO GOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>34 - 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>39 - 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>40 - 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação adicional para ativo biológico cujo valor justo não pode ser mensurado de forma confiável</p></td>      <td rowspan="1" colspan="1"><p>54 - 56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subvenção governamental</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE - Exemplos ilustrativos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO |  |
+| ALCANCE | 1 - 4 |
+| DEFINIÇÕES | 5 - 9 |
+| Definições relacionadas com a área agrícola | 5 - 7 |
+| Definições gerais | 8 - 9 |
+| RECONHECIMENTO E MENSURAÇÃO | 10 - 33 |
+| Ganhos e perdas | 26 - 29 |
+| Incapacidade para mensurar de forma confiável o valor justo | 30 - 33 |
+| SUBVENÇÃO GOVERNAMENTAL | 34 - 38 |
+| DIVULGAÇÃO | 39 - 57 |
+| Geral | 40 - 53 |
+| Divulgação adicional para ativo biológico cujo valor justo não pode ser mensurado de forma confiável | 54 - 56 |
+| Subvenção governamental | 57 |
+| APÊNDICE - Exemplos ilustrativos |  |
 
 Objetivo
 
@@ -71,7 +86,23 @@ Alcance
 
 4\. A tabela a seguir fornece exemplos de ativos biológicos, produto agrícola e produtos resultantes do processamento depois da colheita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos biológicos</p></td>      <td rowspan="1" colspan="1"><p>Produto agrícola</p></td>      <td rowspan="1" colspan="1"><p>Produtos resultantes do processamento após a colheita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carneiros</p></td>      <td rowspan="1" colspan="1"><p>Lã</p></td>      <td rowspan="1" colspan="1"><p>Fio, tapete</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantação de árvores para madeira</p></td>      <td rowspan="1" colspan="1"><p>Árvore cortada</p></td>      <td rowspan="1" colspan="1"><p>Tora, madeira serrada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gado de leite</p></td>      <td rowspan="1" colspan="1"><p>Leite</p></td>      <td rowspan="1" colspan="1"><p>Queijo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porcos</p></td>      <td rowspan="1" colspan="1"><p>Carcaça</p></td>      <td rowspan="1" colspan="1"><p>Salsicha, presunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantação de Algodão</p></td>      <td rowspan="1" colspan="1"><p>Algodão colhido</p></td>      <td rowspan="1" colspan="1"><p>Fio de algodão, roupa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cana-de-açúcar</p></td>      <td rowspan="1" colspan="1"><p>Cana colhida</p></td>      <td rowspan="1" colspan="1"><p>Açúcar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantação de fumo</p></td>      <td rowspan="1" colspan="1"><p>Folha colhida</p></td>      <td rowspan="1" colspan="1"><p>Fumo curado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arbusto de chá</p></td>      <td rowspan="1" colspan="1"><p>Folha colhida</p></td>      <td rowspan="1" colspan="1"><p>Chá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Videira</p></td>      <td rowspan="1" colspan="1"><p>Uva colhida</p></td>      <td rowspan="1" colspan="1"><p>Vinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Árvore frutífera</p></td>      <td rowspan="1" colspan="1"><p>Fruta colhida</p></td>      <td rowspan="1" colspan="1"><p>Fruta processada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palmeira de dendê</p></td>      <td rowspan="1" colspan="1"><p>Fruta colhida</p></td>      <td rowspan="1" colspan="1"><p>Óleo de palma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seringueira</p></td>      <td rowspan="1" colspan="1"><p>Látex colhido</p></td>      <td rowspan="1" colspan="1"><p>Produto da borracha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Algumas plantas, por exemplo, arbustos de chá, videiras, palmeira de dendê e seringueira, geralmente, atendem à definição de planta portadora e estão dentro do alcance do CPC 27. No entanto, o produto de planta portadora, por exemplo, folhas de chá, uvas, óleo de palma e látex, está dentro do alcance do CPC 29.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ativos biológicos</td><td>Produto agrícola</td><td>Produtos resultantes do processamento após a colheita</td></tr>
+<tr><td>Carneiros</td><td>Lã</td><td>Fio, tapete</td></tr>
+<tr><td>Plantação de árvores para madeira</td><td>Árvore cortada</td><td>Tora, madeira serrada</td></tr>
+<tr><td>Gado de leite</td><td>Leite</td><td>Queijo</td></tr>
+<tr><td>Porcos</td><td>Carcaça</td><td>Salsicha, presunto</td></tr>
+<tr><td>Plantação de Algodão</td><td>Algodão colhido</td><td>Fio de algodão, roupa</td></tr>
+<tr><td>Cana-de-açúcar</td><td>Cana colhida</td><td>Açúcar</td></tr>
+<tr><td>Plantação de fumo</td><td>Folha colhida</td><td>Fumo curado</td></tr>
+<tr><td>Arbusto de chá</td><td>Folha colhida</td><td>Chá</td></tr>
+<tr><td>Videira</td><td>Uva colhida</td><td>Vinho</td></tr>
+<tr><td>Árvore frutífera</td><td>Fruta colhida</td><td>Fruta processada</td></tr>
+<tr><td>Palmeira de dendê</td><td>Fruta colhida</td><td>Óleo de palma</td></tr>
+<tr><td>Seringueira</td><td>Látex colhido</td><td>Produto da borracha</td></tr>
+<tr><td colspan="3">Algumas plantas, por exemplo, arbustos de chá, videiras, palmeira de dendê e seringueira, geralmente, atendem à definição de planta portadora e estão dentro do alcance do CPC 27. No entanto, o produto de planta portadora, por exemplo, folhas de chá, uvas, óleo de palma e látex, está dentro do alcance do CPC 29.</td></tr>
+</table>
 
 Definições
 
@@ -325,23 +356,67 @@ A demonstração contábil no Exemplo 1 não está de acordo com todos os requis
 
 Exemplo 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>XYZ Ltda.</p><p>Balanço Patrimonial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Notas</p></td>      <td rowspan="1" colspan="1"><p>31 dezembro/X1</p></td>      <td rowspan="1" colspan="1"><p>31 dezembro/X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVO</p><p>Ativo circulante</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa</p><p>Contas a receber e outros recebíveis</p><p>Estoques</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10.000</p><p>88.000</p><p>82.950</p></td>      <td rowspan="1" colspan="1"><p>10.000</p><p>65.000</p><p>70.650</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do ativo circulante</p><p>Ativo não circulante</p><p>Ativo imobilizado</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>180.950</p></td>      <td rowspan="1" colspan="1"><p>145.650</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rebanho para leite - imaturosa</p><p>Rebanho para leite - madurosa</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>52.060</p><p>372.990</p></td>      <td rowspan="1" colspan="1"><p>47.730</p><p>411.840</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtotal - ativos biológicos</p><p>Equipamentos (líquido)</p><p>Total do ativo não circulante</p><p>Total do ativo</p></td>      <td rowspan="1" colspan="1"><p>(3)</p></td>      <td rowspan="1" colspan="1"><p>425.050</p><p>1.462.650</p><p>1.887.700</p><p>2.068.650</p></td>      <td rowspan="1" colspan="1"><p>459.570</p><p>1.409.800</p><p>1.869.370</p><p>2.015.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PATRIMÔNIO LÍQUIDO E PASSIVO</p><p>Passivo circulante</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fornecedores e outras contas a pagar</p><p>Total do passivo circulante</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>165.822</p><p>165.822</p></td>      <td rowspan="1" colspan="1"><p>150.020</p><p>150.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital realizado</p><p>Reservas</p><p>Total do patrimônio líquido</p><p>Total do patrimônio líquido e passivo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.000.000</p><p>902.828</p><p>1.902.828</p><p>2.068.650</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p><p>865.000</p><p>1.865.000</p><p>2.015.020</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">XYZ Ltda.<br>Balanço Patrimonial</td></tr>
+<tr><td></td><td>Notas</td><td>31 dezembro/X1</td><td>31 dezembro/X0</td></tr>
+<tr><td>ATIVO<br>Ativo circulante</td><td></td><td></td><td></td></tr>
+<tr><td>Caixa<br>Contas a receber e outros recebíveis<br>Estoques</td><td></td><td>10.000<br>88.000<br>82.950</td><td>10.000<br>65.000<br>70.650</td></tr>
+<tr><td>Total do ativo circulante<br>Ativo não circulante<br>Ativo imobilizado</td><td></td><td>180.950</td><td>145.650</td></tr>
+<tr><td>Rebanho para leite - imaturosa<br>Rebanho para leite - madurosa</td><td></td><td>52.060<br>372.990</td><td>47.730<br>411.840</td></tr>
+<tr><td>Subtotal - ativos biológicos<br>Equipamentos (líquido)<br>Total do ativo não circulante<br>Total do ativo</td><td>(3)</td><td>425.050<br>1.462.650<br>1.887.700<br>2.068.650</td><td>459.570<br>1.409.800<br>1.869.370<br>2.015.020</td></tr>
+<tr><td>PATRIMÔNIO LÍQUIDO E PASSIVO<br>Passivo circulante</td><td></td><td></td><td></td></tr>
+<tr><td>Fornecedores e outras contas a pagar<br>Total do passivo circulante</td><td></td><td>165.822<br>165.822</td><td>150.020<br>150.020</td></tr>
+<tr><td>Patrimônio Líquido</td><td></td><td></td><td></td></tr>
+<tr><td>Capital realizado<br>Reservas<br>Total do patrimônio líquido<br>Total do patrimônio líquido e passivo</td><td></td><td>1.000.000<br>902.828<br>1.902.828<br>2.068.650</td><td>1.000.000<br>865.000<br>1.865.000<br>2.015.020</td></tr>
+</table>
 
 (a) A entidade é encorajada, mas não obrigada, a fornecer uma descrição quantitativa de cada grupo de ativos biológicos, distinguindo entre ativos para consumo e para produção ou entre ativos maduros e imaturos, conforme apropriado. A entidade deve divulgar a base para a definição de tais distinções.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>XYZ Ltda.</p><p>Demonstração do Resultado do Período*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Notas</p></td>      <td rowspan="1" colspan="1"><p>Exercício encerrado em 31/12/20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor da venda do leite produzido</p><p>Ganho decorrente da mudança de valor justo menos a despesa estimada de venda do rebanho para produção de leite</p></td>      <td rowspan="1" colspan="1"><p>(3)</p></td>      <td rowspan="1" colspan="1"><p>518.240</p><p> 39.930 </p><p>558.170</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Materiais consumidos</p><p>Mão-de-obra</p><p>Depreciação</p><p>Outros custos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(137.523)</p><p>(127.283)</p><p>(15.250)</p><p>(197.092)</p><p>(477.148)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro da operação</p><p>Imposto sobre o resultado</p><p>Lucro do período</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>81.022</p><p>(43.194)</p><p> 37.828 </p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">XYZ Ltda.<br>Demonstração do Resultado do Período*</td></tr>
+<tr><td></td><td>Notas</td><td>Exercício encerrado em 31/12/20X1</td></tr>
+<tr><td>Valor da venda do leite produzido<br>Ganho decorrente da mudança de valor justo menos a despesa estimada de venda do rebanho para produção de leite</td><td>(3)</td><td>518.240<br>39.930<br>558.170</td></tr>
+<tr><td>Materiais consumidos<br>Mão-de-obra<br>Depreciação<br>Outros custos</td><td></td><td>(137.523)<br>(127.283)<br>(15.250)<br>(197.092)<br>(477.148)</td></tr>
+<tr><td>Lucro da operação<br>Imposto sobre o resultado<br>Lucro do período</td><td></td><td>81.022<br>(43.194)<br>37.828</td></tr>
+</table>
 
 (\*) Esta Demonstração do Resultado classifica os gastos conforme sua natureza, de acordo com o permitido pelo Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, o qual determina que, se a demonstração não tiver esse formato, deve ter seus gastos assim dispostos em notas explicativas. O Pronunciamento Técnico CPC 26 encoraja a apresentação de análise das despesas da Demonstração do Resultado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Demonstração da Mutação do Patrimônio Líquido</p><p>XYZ Ltda.</p><p>Encerrada em 31 de dezembro de 20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p>Lucros Retidos</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo inicial em 1º janeiro 20X1</p><p>Lucro do período</p><p>Saldo final em 31 dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>865.000</p><p>37.828</p><p>902.828</p></td>      <td rowspan="1" colspan="1"><p>1.865.000</p><p>37.828</p><p>1.902.828</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Demonstração da Mutação do Patrimônio Líquido<br>XYZ Ltda.<br>Encerrada em 31 de dezembro de 20X1</td></tr>
+<tr><td></td><td>Capital</td><td>Lucros Retidos</td><td>Total</td></tr>
+<tr><td>Saldo inicial em 1º janeiro 20X1<br>Lucro do período<br>Saldo final em 31 dezembro 20X1</td><td>1.000.000<br>1.000.000</td><td>865.000<br>37.828<br>902.828</td><td>1.865.000<br>37.828<br>1.902.828</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Demonstração dos Fluxos de Caixa*</p><p>XYZ Ltda.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exercício encerrado em 31/12/20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fluxo de caixa proveniente das atividades operacionais</p><p>Recebimento das vendas de leite</p><p>Recebimento das vendas de rebanho</p></td>      <td rowspan="1" colspan="1"><p>498.027</p><p>97.913</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento de fornecedores e empregados</p><p>Pagamento pela compra de rebanho</p><p>Pagamento de tributos sobre resultados</p><p>Caixa líquido das operações</p></td>      <td rowspan="1" colspan="1"><p>(460.831)</p><p> (23.815) </p><p>111.294</p><p>(43.194)</p><p>68.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fluxo de caixa proveniente das atividades de investimento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aquisição de imobilizado</p><p>Caixa líquido das atividades de investimento</p></td>      <td rowspan="1" colspan="1"><p>(68.100)</p><p>(68.100)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aumento líquido de caixa</p><p>Caixa no início do período</p><p>Caixa no final do período</p></td>      <td rowspan="1" colspan="1"><p>0</p><p> 10.000 </p><p>10.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Demonstração dos Fluxos de Caixa*<br>XYZ Ltda.</td></tr>
+<tr><td></td><td>Exercício encerrado em 31/12/20X1</td></tr>
+<tr><td>Fluxo de caixa proveniente das atividades operacionais<br>Recebimento das vendas de leite<br>Recebimento das vendas de rebanho</td><td>498.027<br>97.913</td></tr>
+<tr><td>Pagamento de fornecedores e empregados<br>Pagamento pela compra de rebanho<br>Pagamento de tributos sobre resultados<br>Caixa líquido das operações</td><td>(460.831)<br>(23.815)<br>111.294<br>(43.194)<br>68.100</td></tr>
+<tr><td>Fluxo de caixa proveniente das atividades de investimento</td><td></td></tr>
+<tr><td>Aquisição de imobilizado<br>Caixa líquido das atividades de investimento</td><td>(68.100)<br>(68.100)</td></tr>
+<tr><td>Aumento líquido de caixa<br>Caixa no início do período<br>Caixa no final do período</td><td>0<br>10.000<br>10.000</td></tr>
+</table>
 
 (\*) Esta Demonstração dos Fluxos de Caixa informa o caixa decorrente das operações usando o método direto.
 
 Notas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1 Atividades principais e operações</p><p>A companhia XYZ Ltda. desenvolve a atividade de produção de leite para fornecimento a vários clientes. Em 31 de dezembro de 20X1, a companhia mantinha 419 cabeças de vacas para a produção de leite (ativos maduros) e 137 bezerros para produção futura de leite (ativos imaturos). A companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>produziu 157.584 kg de leite pelo valor justo, menos a despesa de venda, de $ 518.240 (que foi determinado no momento da extração do leite) no exercício social encerrado no dia 31 de dezembro de 20X1.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2 Políticas contábeis</p><p>Rebanho de leite</p><p>Os rebanhos são mensurados pelo valor justo menos a despesa de venda. O valor justo é determinado com base no preço de mercado de ativos com idade, raça e qualidades genéticas similares. O leite é inicialmente mensurado pelo valor justo menos a despesa de venda no momento da extração e com base no preço de mercado local.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 Ativos biológicos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conciliação do total contabilizado do rebanho leiteiro</p><p>Total contabilizado em 1º de janeiro 20X1</p><p>Aumento em função de compras</p><p>Ganhos decorrentes de mudanças no valor justo menos a despesa de venda</p></td>      <td rowspan="1" colspan="1"><p>20X1</p><p>459.570</p><p>26.250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>atribuído a mudanças físicas*</p><p>Ganho decorrente de mudança no valor justo, menos a despesa de venda atribuível a mudanças de preço*</p><p>Redução devido a vendas</p><p>Total contabilizado em 31 de dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>15.350</p><p>24.580</p><p>(100.700)</p><p>425.050</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4 Administração estratégica de riscos financeiros</p><p>A companhia está exposta aos riscos financeiros inerentes à mudança de preço do leite. A administração não prevê declínio significativo do preço do leite em futuro próximo e, portanto, não contratou nenhum derivativo ou outras formas de proteção para os riscos de declínio para os referidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>preços. A companhia revê suas expectativas com relação ao preço futuro do leite regularmente avaliando a necessidade de gerenciar os riscos financeiros.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1 Atividades principais e operações<br>A companhia XYZ Ltda. desenvolve a atividade de produção de leite para fornecimento a vários clientes. Em 31 de dezembro de 20X1, a companhia mantinha 419 cabeças de vacas para a produção de leite (ativos maduros) e 137 bezerros para produção futura de leite (ativos imaturos). A companhia</td></tr>
+<tr><td colspan="2">produziu 157.584 kg de leite pelo valor justo, menos a despesa de venda, de $ 518.240 (que foi determinado no momento da extração do leite) no exercício social encerrado no dia 31 de dezembro de 20X1.</td></tr>
+<tr><td colspan="2">2 Políticas contábeis<br>Rebanho de leite<br>Os rebanhos são mensurados pelo valor justo menos a despesa de venda. O valor justo é determinado com base no preço de mercado de ativos com idade, raça e qualidades genéticas similares. O leite é inicialmente mensurado pelo valor justo menos a despesa de venda no momento da extração e com base no preço de mercado local.</td></tr>
+<tr><td>3 Ativos biológicos</td><td></td></tr>
+<tr><td>Conciliação do total contabilizado do rebanho leiteiro<br>Total contabilizado em 1º de janeiro 20X1<br>Aumento em função de compras<br>Ganhos decorrentes de mudanças no valor justo menos a despesa de venda</td><td>20X1<br>459.570<br>26.250</td></tr>
+<tr><td>atribuído a mudanças físicas*<br>Ganho decorrente de mudança no valor justo, menos a despesa de venda atribuível a mudanças de preço*<br>Redução devido a vendas<br>Total contabilizado em 31 de dezembro 20X1</td><td>15.350<br>24.580<br>(100.700)<br>425.050</td></tr>
+<tr><td colspan="2">4 Administração estratégica de riscos financeiros<br>A companhia está exposta aos riscos financeiros inerentes à mudança de preço do leite. A administração não prevê declínio significativo do preço do leite em futuro próximo e, portanto, não contratou nenhum derivativo ou outras formas de proteção para os riscos de declínio para os referidos</td></tr>
+<tr><td colspan="2">preços. A companhia revê suas expectativas com relação ao preço futuro do leite regularmente avaliando a necessidade de gerenciar os riscos financeiros.</td></tr>
+</table>
 
 (\*) A separação do aumento do valor justo, menos a estimativa da despesa de venda no momento de venda, entre a parte atribuível a mudanças físicas e a parte atribuível a mudanças de preços, não é obrigatória, porém, é estimulada.
 
@@ -351,4 +426,26 @@ O exemplo seguinte ilustra como separar a mudança física e de preço, que é e
 
 Havia um rebanho de 10 unidades com 2 anos de idade em 1º de janeiro de 20X1. Um animal de 2,5 anos foi comprado em 1º de julho de 20X1 por $ 108 e nessa mesma data nasceu outro. Nenhum animal foi vendido ou colocado à disposição para venda durante o período. Os valores justos unitários, menos a despesa de venda são os seguintes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Animais de 2 anos de idade em 1º de janeiro de 20X1</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animal nascido em 1º de julho de 20X1</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animal de 2,5 anos de idade em 1º de julho de 20X1</p></td>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animal nascido no ano, em 31 de dezembro de 20X1</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animal de 0,5 ano de idade, em 31 de dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animal de 2 anos de idade em 31 de dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animal de 2,5 anos em 31 dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>111</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Animais antigos com 3 anos de idade em 31 de dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo menos a despesa de venda do rebanho em 1º de janeiro de 20X1 (10 x 100)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Compra em 1º de julho 20X1 (1 x 108)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aumento no valor justo menos a despesa de venda devido à mudança de preço:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 × (105 - 100)</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 × (111 - 108)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 × (72 - 70)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p> 55 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aumento no valor justo menos a despesa de venda devido à mudança física:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 × (120 - 105)</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 × (120 - 111)</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 × (80 - 72)</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 × 70</p></td>      <td rowspan="1" colspan="1"><p> 70 </p></td>      <td rowspan="1" colspan="1"><p> 237 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo menos a despesa de venda do rebanho em 31 de dezembro de 20X1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11 × 120</p></td>      <td rowspan="1" colspan="1"><p>1.320</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 × 80</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p> 1.400 </p></td>     </tr>    </tbody>   </table>
+| Animais de 2 anos de idade em 1º de janeiro de 20X1 | 100 |  |
+| --- | --- | --- |
+| Animal nascido em 1º de julho de 20X1 | 70 |  |
+| Animal de 2,5 anos de idade em 1º de julho de 20X1 | 108 |  |
+| Animal nascido no ano, em 31 de dezembro de 20X1 | 72 |  |
+| Animal de 0,5 ano de idade, em 31 de dezembro 20X1 | 80 |  |
+| Animal de 2 anos de idade em 31 de dezembro 20X1 | 105 |  |
+| Animal de 2,5 anos em 31 dezembro 20X1 | 111 |  |
+| Animais antigos com 3 anos de idade em 31 de dezembro 20X1 | 120 |  |
+| Valor justo menos a despesa de venda do rebanho em 1º de janeiro de 20X1 (10 x 100) |  | 1.000 |
+| Compra em 1º de julho 20X1 (1 x 108) |  | 108 |
+| Aumento no valor justo menos a despesa de venda devido à mudança de preço: |  |  |
+| 10 × (105 - 100) | 50 |  |
+| 1 × (111 - 108) | 3 |  |
+| 1 × (72 - 70) | 2 | 55 |
+| Aumento no valor justo menos a despesa de venda devido à mudança física: |  |  |
+| 10 × (120 - 105) | 150 |  |
+| 1 × (120 - 111) | 9 |  |
+| 1 × (80 - 72) | 8 |  |
+| 1 × 70 | 70 | 237 |
+| Valor justo menos a despesa de venda do rebanho em 31 de dezembro de 20X1 |  |  |
+| 11 × 120 | 1.320 |  |
+| 1 × 80 | 80 | 1.400 |

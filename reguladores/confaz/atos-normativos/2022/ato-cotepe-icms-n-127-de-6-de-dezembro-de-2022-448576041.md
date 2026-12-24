@@ -25,7 +25,14 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado de Fazenda do R
 
 **Art. 1º** Os itens 25 ao 30 ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS nº 36, de 30 de junho de 2021, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03571723000309</p></td>      <td rowspan="1" colspan="1"><p>78776587</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03571723001020</p></td>      <td rowspan="1" colspan="1"><p>86831783</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03571723001704</p></td>      <td rowspan="1" colspan="1"><p>11699324</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03571723001615</p></td>      <td rowspan="1" colspan="1"><p>11480896</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03571723001887</p></td>      <td rowspan="1" colspan="1"><p>12061641</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>16974249000138</p></td>      <td rowspan="1" colspan="1"><p>11052819</p></td>      <td rowspan="1" colspan="1"><p>GALP ENERGIA BRASIL S.A</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 25 | RJ | 03571723000309 | 78776587 | PETROGAL BRASIL S/A |
+| 26 | RJ | 03571723001020 | 86831783 | PETROGAL BRASIL S/A |
+| 27 | RJ | 03571723001704 | 11699324 | PETROGAL BRASIL S/A |
+| 28 | RJ | 03571723001615 | 11480896 | PETROGAL BRASIL S/A |
+| 29 | RJ | 03571723001887 | 12061641 | PETROGAL BRASIL S/A |
+| 30 | RJ | 16974249000138 | 11052819 | GALP ENERGIA BRASIL S.A |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -23,13 +23,17 @@ O SECRETÁRIO DE EMPREENDEDORISMO E INOVAÇÃO DO MINISTÉRIO DA CIÊNCIA, TECNO
 
 Considerando que a empresa Bematech Hardware Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Economia - CNPJ/ME sob o nº 27.101.611/0001-82, é titular dos direitos e obrigações decorrente da seguinte Portaria Interministerial:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTIC/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.524</p></td>      <td rowspan="1" colspan="1"><p>16/03/2018</p></td>      <td rowspan="1" colspan="1"><p>12/04/2018</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTIC/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.524 | 16/03/2018 | 12/04/2018 |
 
 Considerando que a empresa Bematech Hardware Ltda. alterou sua denominação social para Elgin Empreendimentos Imobiliários e Participações Ltda., mantido o CNPJ/ME sob o nº 27.101.611/0001-82, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes da Portaria Interministerial MCTIC/MDIC acima indicada, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de Bematech Hardware Ltda. para Elgin Empreendimentos Imobiliários e Participações Ltda., CNPJ/ME nº 27.101.611/0001-82, a partir da data em que se efetivou a alteração da denominação social da empresa, na seguinte Portaria Interministerial MCTIC/MDIC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTIC/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.524</p></td>      <td rowspan="1" colspan="1"><p>16/03/2018</p></td>      <td rowspan="1" colspan="1"><p>12/04/2018</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTIC/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.524 | 16/03/2018 | 12/04/2018 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa Elgin Empreendimentos Imobiliários e Participações Ltda., CNPJ/ME nº 27.101.611/0001-82, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

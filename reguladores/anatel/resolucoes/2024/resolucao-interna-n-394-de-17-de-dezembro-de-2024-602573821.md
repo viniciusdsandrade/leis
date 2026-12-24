@@ -33,7 +33,11 @@ CONSIDERANDO o constante dos autos do processo nº 53500.101141/2024-50, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a</p><p>Resolução Interna nº 378/2024</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>269</p></td>      <td rowspan="1" colspan="1"><p>271</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>89</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a<br>Resolução Interna nº 378/2024 | Quantidade proposta |
+| --- | --- | --- |
+| CCT-V | 69 | 68 |
+| CCT-IV | 269 | 271 |
+| CCT-III | 90 | 89 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor na data da sua publicação, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

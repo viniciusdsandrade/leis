@@ -23,7 +23,10 @@ CONSIDERANDO a necessidade de ajustes para o melhor desempenho das unidades subo
 
 **Art. 1º** Permutar os seguintes cargos no âmbito da estrutura da Diretoria de Administração (Dirad):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função/Cargo Comissionada Executiva</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Origem</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Segurança e Conservação (DISEC/COSEL/CGLOD/DIRAD)</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Arquivo Central (DIARC/COGID/CGLOD/DIRAD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCE 1.07</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Arquivo Central (DIARC/COGID/CGLOD/DIRAD)</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Segurança e Conservação (DISEC/COSEL/CGLOD/DIRAD)</p></td>     </tr>    </tbody>   </table>
+| Função/Cargo Comissionada Executiva | Unidade de Origem | Unidade de Destino |
+| --- | --- | --- |
+| FCE 1.07 | Divisão de Segurança e Conservação (DISEC/COSEL/CGLOD/DIRAD) | Divisão de Arquivo Central (DIARC/COGID/CGLOD/DIRAD) |
+| CCE 1.07 | Divisão de Arquivo Central (DIARC/COGID/CGLOD/DIRAD) | Divisão de Segurança e Conservação (DISEC/COSEL/CGLOD/DIRAD) |
 
 **Art. 2º** Esta Portaria entre em vigor a partir de 1º de fevereiro de 2023.
 

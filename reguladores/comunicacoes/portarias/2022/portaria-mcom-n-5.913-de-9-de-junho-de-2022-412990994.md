@@ -23,9 +23,15 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES SUBSTITUTO EVENTUAL, designado por Decre
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Pontes de Oliveira Netto</p></td>      <td rowspan="1" colspan="1"><p>517.000</p></td>      <td rowspan="1" colspan="1"><p>517.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Pontes de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>520.000</p></td>      <td rowspan="1" colspan="1"><p>520.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Luiz Pontes de Oliveira Netto | 517.000 | 517.000,00 |
+| Lucas Pontes de Oliveira | 3.000 | 3.000,00 |
+| TOTAL | 520.000 | 520.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Pontes de Oliveira Netto</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Luiz Pontes de Oliveira Netto | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

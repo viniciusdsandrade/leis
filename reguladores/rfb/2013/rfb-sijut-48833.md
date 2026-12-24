@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48833/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48833/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48833"
-sha256_texto: "9336645cf2acc91572b8c285bbd5e3d050c6be0fe167cb133c6d675464b994a2"
+sha256_texto: "02bab00cd31a186cda6989732361a41be145464bedb8ce4c6cb5f3009acd74ff"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 420, de 23 de dezembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>PEDRO HENRIQUE MOURA DE    OLIVEIRA </p>    </td>    <td>    <p>141.207.317-07 </p>    </td>    <td>    <p>10074.723620/2013-33 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| PEDRO HENRIQUE MOURA DE OLIVEIRA | 141.207.317-07 | 10074.723620/2013-33 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

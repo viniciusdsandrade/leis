@@ -23,13 +23,17 @@ O SECRETÁRIO DE CIÊNCIA E TECNOLOGIA PARA TRANSFORMAÇÃO DIGITAL, DO MINISTÉ
 
 Considerando que a empresa AHGORA SISTEMAS LTDA, CNPJ/ME nº 08.202.415/0001-50, é titular da seguinte Portaria MCTI que reconhece que bens ou produtos são decorrentes de tecnologias desenvolvidas no País, nos termos e para os fins da Portaria MCT nº 950, de 12 de dezembro de 2006:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>nº</p></td>      <td rowspan="1" colspan="1"><p>Portaria MCT</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no DOU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>159</p></td>      <td rowspan="1" colspan="1"><p>30/03/2011</p></td>      <td rowspan="1" colspan="1"><p>01/04/2011</p></td>     </tr>    </tbody>   </table>
+| nº | Portaria MCT | Data | Publicação no DOU |
+| --- | --- | --- | --- |
+| 1 | 159 | 30/03/2011 | 01/04/2011 |
 
 Considerando que a empresa AHGORA SISTEMAS LTDA alterou sua denominação social para AHGORA SISTEMAS S/A, mantido o CNPJ/MF sob o nº 08.202.415/0001-50, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes da Portaria MCT acima indicada, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de AHGORA SISTEMAS LTDA para AHGORA SISTEMAS S/A, CNPJ/MF nº 08.202.415/0001-50, a partir da data em que se efetivou a alteração da denominação social da empresa, na seguinte Portaria MCT:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>nº</p></td>      <td rowspan="1" colspan="1"><p>Portaria MCT</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no DOU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>159</p></td>      <td rowspan="1" colspan="1"><p>30/03/2011</p></td>      <td rowspan="1" colspan="1"><p>01/04/2011</p></td>     </tr>    </tbody>   </table>
+| nº | Portaria MCT | Data | Publicação no DOU |
+| --- | --- | --- | --- |
+| 1 | 159 | 30/03/2011 | 01/04/2011 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa AHGORA SISTEMAS S/A, CNPJ/MF nº 08.202.415/0001-50, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

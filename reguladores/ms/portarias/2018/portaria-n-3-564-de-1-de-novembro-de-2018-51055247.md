@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Cód</p></td><td><p>NUP-SEI</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>PB</p></td><td><p>Piancó</p></td><td><p>251130</p></td><td><p>7626916</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.124608/2015-44</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>50353</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Cód | NUP-SEI | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Piancó | 251130 | 7626916 | Opção V | 82.02 | 25000.124608/2015-44 | R$ 1.500.000,00 | Municipal | 50353 |

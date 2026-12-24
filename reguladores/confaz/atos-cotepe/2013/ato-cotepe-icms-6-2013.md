@@ -25,11 +25,20 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10/08, que relaciona as empresas pr
 
 **Art. 1º.** Fica acrescido dos itens 120 a 124, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS nº 10, de 23 de abril de 2008:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Empresa</p> </td> <td> <p>CNPJ DA MATRIZ</p> </td> <td> <p>Sede</p> </td> <td> <p>Área de Atuação</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>CARVALHAES INFORMATICA LTDA ME</p> </td> <td> <p>07.236.167/0001-03</p> </td> <td> <p>Gravataí – RS</p> </td> <td> <p>Áreas de Pretação equivalentes às Regiões I, II e III do PGO (STFC Local, LDN, LDI)</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>terapar participações ltda</p> </td> <td> <p>14.840.419/0001-66</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>Todo o território nacional (STFC Local, LDN, LDI)</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>G30 SERVIÇOS DE TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>12.538.334/0001-00</p> </td> <td> <p>Vinhedo - SP</p> </td> <td> <p>Todo o território nacional (STFC Local, LDN, LDI)</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>otogroup serviços de telecomunicações ltda</p> </td> <td> <p>12.990.463/0001-27</p> </td> <td> <p>Mogi Guaçu - SP</p> </td> <td> <p>Todo o território nacional (STFC Local, LDN, LDI)</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>s.o. do brasil telecomunicações ltda</p> </td> <td> <p>05.132.549/0001-53</p> </td> <td> <p>Rio de Janeiro - RJ</p> </td> <td> <p>Áreas de numeração 12, 24 e 32 (STFC Local)</p> </td> </tr></tbody></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 120 | CARVALHAES INFORMATICA LTDA ME | 07.236.167/0001-03 | Gravataí – RS | Áreas de Pretação equivalentes às Regiões I, II e III do PGO (STFC Local, LDN, LDI) |
+| 121 | terapar participações ltda | 14.840.419/0001-66 | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 122 | G30 SERVIÇOS DE TELECOMUNICAÇÕES LTDA | 12.538.334/0001-00 | Vinhedo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 123 | otogroup serviços de telecomunicações ltda | 12.990.463/0001-27 | Mogi Guaçu - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 124 | s.o. do brasil telecomunicações ltda | 05.132.549/0001-53 | Rio de Janeiro - RJ | Áreas de numeração 12, 24 e 32 (STFC Local) |
 
 **Art. 2º.** Ficam alterados os itens 33 e 82 do Anexo Único do Ato COTEPE ICMS nº 10/2008., para a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Empresa</p> </td> <td> <p>CNPJ DA MATRIZ</p> </td> <td> <p>Sede</p> </td> <td> <p>Área de Atuação</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>level 3 comunicações do brasil ltda.</p> </td> <td> <p>72.843.212/0001-41</p> </td> <td> <p>São Paulo – SP</p> </td> <td> <p>Todo o território nacional (STFC Local, LDN, LDI)</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>TIM CELULAR S/A</p> </td> <td> <p>04.206.050/0001-80</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>Todo Território Nacional (STFC Local, LDN e LDI; SMP).</p> </td> </tr></tbody></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 33 | level 3 comunicações do brasil ltda. | 72.843.212/0001-41 | São Paulo – SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 82 | TIM CELULAR S/A | 04.206.050/0001-80 | São Paulo - SP | Todo Território Nacional (STFC Local, LDN e LDI; SMP). |
 
 **Art. 3º.** Fica revogado o item 83 do Anexo Único do Ato COTEPE ICMS nº 10/2008.
 

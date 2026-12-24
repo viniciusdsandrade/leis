@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59497/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59497/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59497"
-sha256_texto: "86b7500f00353e0963ccea56a488009a4e711ece4c2989322e6104dddbe76024"
+sha256_texto: "9af449170f0ff1156476038694bded622980921b03aa2f51d30198b84498251e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 31, de 11 de dezembro de 2014
@@ -27,7 +27,10 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 NATALGEST IMPORTAÇÕES DE ALIMENTOS E BEBIDAS LTDA, CNPJ nº 17.558.439/0001-37
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MIL  			CAMINHOS (recipiente não retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.02</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MINA  			VELHA (recipiente não retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.02</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| MIL CAMINHOS (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
+| MINA VELHA (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
 
 **Art. 2º** As classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo retornável.
 

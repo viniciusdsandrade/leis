@@ -27,7 +27,10 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 183ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>SubGT de Gás Natural</p> </td> <td> <p>Debater, promover estudos e propor matérias relacionadas a operações de circulação e prestações de serviço de transporte de gás natural e seus derivados.</p> </td> </tr><tr><td> <p>1.7</p> </td> <td> <p>SubGT Estudos Tributários em Petróleo, Gás Natural e Biocombustíveis</p> </td> <td> <p>Debater, promover estudos mais detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne aos procedimentos e controles das operações de circulação e prestações de serviço de transporte com petróleo, gás natural e biocombustíveis.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 1.1 | SubGT de Gás Natural | Debater, promover estudos e propor matérias relacionadas a operações de circulação e prestações de serviço de transporte de gás natural e seus derivados. |
+| 1.7 | SubGT Estudos Tributários em Petróleo, Gás Natural e Biocombustíveis | Debater, promover estudos mais detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne aos procedimentos e controles das operações de circulação e prestações de serviço de transporte com petróleo, gás natural e biocombustíveis. |
 
 ”.
 
@@ -35,7 +38,8 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 183ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>32.</p> </td> <td> <p>GT 69 - Padronização de Normativos</p> </td> <td> <p>Debater, promover estudos e propor normas relacionadas à padronização dos normativos elaborados no âmbito da Comissão Técnica Permanente do ICMS – COTEPE/ICMS – e do Conselho Nacional de Política Fazendária – CONFAZ.</p> </td> </tr></tbody></table>
+| 32. | GT 69 - Padronização de Normativos | Debater, promover estudos e propor normas relacionadas à padronização dos normativos elaborados no âmbito da Comissão Técnica Permanente do ICMS – COTEPE/ICMS – e do Conselho Nacional de Política Fazendária – CONFAZ. |
+| --- | --- | --- |
 
 ”.
 

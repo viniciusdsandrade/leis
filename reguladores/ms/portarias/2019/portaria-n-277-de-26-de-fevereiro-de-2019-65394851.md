@@ -27,7 +27,13 @@ Considerando a Portaria nº 3.485/GM/MS de 18 de dezembro de 2017, que estabelec
 
 **Art. 1°** Alterar os atributos "Serviço ambulatorial" e "Total ambulatorial" dos medicamentos conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Procedimento</p><p>Código/Nome</p></td><td><p>Alteração</p></td></tr><tr><td><p>06.04.13.004-0 - GALANTAMINA 8 MG (POR CAPSULA DE LIBERAÇÃO PROLONGADA)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.13.005-8 - GALANTAMINA 16 MG (POR CAPSULA DE LIBERAÇÃO PROLONGADA)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.13.003-1 - GALANTAMINA 24 MG (POR CAPSULA DE LIBERAÇÃO PROLONGADA)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>0604230060 - QUETIAPINA 300 MG (POR COMPRIMIDO)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.03.006-1 - PRAMIPEXOL 1 MG (POR COMPRIMIDO)</p></td><td><p>Quantidade Máxima 140</p></td></tr></table>
+| Procedimento<br>Código/Nome | Alteração |
+| --- | --- |
+| 06.04.13.004-0 - GALANTAMINA 8 MG (POR CAPSULA DE LIBERAÇÃO PROLONGADA) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 06.04.13.005-8 - GALANTAMINA 16 MG (POR CAPSULA DE LIBERAÇÃO PROLONGADA) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 06.04.13.003-1 - GALANTAMINA 24 MG (POR CAPSULA DE LIBERAÇÃO PROLONGADA) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 0604230060 - QUETIAPINA 300 MG (POR COMPRIMIDO) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 06.04.03.006-1 - PRAMIPEXOL 1 MG (POR COMPRIMIDO) | Quantidade Máxima 140 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência março de 2019.
 

@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MA</p></td><td><p>GUIMARAES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE GUIMARAES</p></td><td><p>36000216470201800</p></td><td><p>36980005</p></td><td><p>379.271,00</p></td><td><p>379.271,00</p></td><td><p>10122201545250021</p></td></tr><tr><td><p>RS</p></td><td><p>MARAU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000216461201800</p></td><td><p>38400001</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250043</p></td></tr><tr><td><p>TO</p></td><td><p>LIZARDA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000216452201800</p></td><td><p>29310004</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>10122201545250017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>679.271,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | GUIMARAES | FUNDO MUNICIPAL DE SAUDE DE GUIMARAES | 36000216470201800 | 36980005 | 379.271,00 | 379.271,00 | 10122201545250021 |
+| RS | MARAU | FUNDO MUNICIPAL DE SAUDE | 36000216461201800 | 38400001 | 200.000,00 | 200.000,00 | 10122201545250043 |
+| TO | LIZARDA | FUNDO MUNICIPAL DE SAUDE | 36000216452201800 | 29310004 | 100.000,00 | 100.000,00 | 10122201545250017 |
+| TOTAL | 3 PROPOSTAS |  | 679.271,00 |  |  |  |  |

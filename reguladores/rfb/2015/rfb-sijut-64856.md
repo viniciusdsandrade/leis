@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64856/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64856/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64856"
-sha256_texto: "ce0e6c4e368d07184c2efe726e03a9f4d741f49d6d4ebaf3f2e09c71e40dc55d"
+sha256_texto: "7d8f91e65d651c2e98f3c56d24154a5715422a1b98abb07fd5bd9d5d70a48d27"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 57, de 1º de junho de 2015
@@ -25,7 +25,23 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria SPDE/MME nº 131 de 09 de abril de 2015, publicada no D.O.U de 10 de abril de 2015.
 
-<table>  		<col>  		<tbody>  			<tr>  				<td>  					<p>EMPRESA:  					SANTA VITORIA DO PALMAR XI ENERGIAS RENOVAVEIS S/A</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>CNPJ:  					20.593.647/0001-81</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>CEI:  					51.229.95128/77</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>ENQUADRAMENTO  					AO REIDI: Portaria SPDE/MME Nº 131, de 09 de abril de 2015,  					publicada no DOU, de 10 de abril de 2015.</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>NOME  					DO PROJETO: EOL AURA MANGUEIRA VIICentral Geradora Eólica  					denominada EOL Aura Mangueira VII compreendendo:I – onze  					Unidades Geradoras de 2000 KW, totalizando 11.000 KW de  					capacidade instalada;eII – Sistema de Transmissão  					de Interesse Restrito constituído de uma Subestação  					Elevadora de 34,5/138 KV, junto à Usina,e uma linha de  					Transmissão em 138 kv, com cerca de vinte quilômetros  					de extensão em   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Circuito  					Simples e um Pátio de 138 kv junto à Subestação  					Marmeleiro, constituído de três autotransformadores  					monofásicos de 138/525 kv ( 3 x135 MVA) com Arranjo Barra  					Principal e Transferência, inerligando a Subestação  					Elevadora ao Barramento de 525 kv da Subestação  					Marmeleiro, de propriedade da Transmissora Sul Litorânea  					de Energia S.A. - TSLE</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>ATO  					AUTORIZATIVO: Portaria MME nº 18,de 5 de fevereiro de 2015–  					Leilão Aneel 03/2014</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>PRAZO  					ESTIMADO DE EXECUÇÃO: 08/05/2015 a 28/12/2016</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>SETOR  					DE INFRAESTRUTURA: Energia Elétrica.</p>  				</td>  			</tr>  		</tbody>  	</table>
+EMPRESA: SANTA VITORIA DO PALMAR XI ENERGIAS RENOVAVEIS S/A
+
+CNPJ: 20.593.647/0001-81
+
+CEI: 51.229.95128/77
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 131, de 09 de abril de 2015, publicada no DOU, de 10 de abril de 2015.
+
+NOME DO PROJETO: EOL AURA MANGUEIRA VIICentral Geradora Eólica denominada EOL Aura Mangueira VII compreendendo:I – onze Unidades Geradoras de 2000 KW, totalizando 11.000 KW de capacidade instalada;eII – Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Elevadora de 34,5/138 KV, junto à Usina,e uma linha de Transmissão em 138 kv, com cerca de vinte quilômetros de extensão em
+
+Circuito Simples e um Pátio de 138 kv junto à Subestação Marmeleiro, constituído de três autotransformadores monofásicos de 138/525 kv ( 3 x135 MVA) com Arranjo Barra Principal e Transferência, inerligando a Subestação Elevadora ao Barramento de 525 kv da Subestação Marmeleiro, de propriedade da Transmissora Sul Litorânea de Energia S.A. - TSLE
+
+ATO AUTORIZATIVO: Portaria MME nº 18,de 5 de fevereiro de 2015– Leilão Aneel 03/2014
+
+PRAZO ESTIMADO DE EXECUÇÃO: 08/05/2015 a 28/12/2016
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

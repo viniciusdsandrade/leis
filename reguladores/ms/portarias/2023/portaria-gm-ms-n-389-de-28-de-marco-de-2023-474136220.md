@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431490</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIAÇÃO HOSPITALAR VILA NOVA</p></td>      <td rowspan="1" colspan="1"><p>2693801</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>154657</p></td>      <td rowspan="1" colspan="1"><p>05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.338.143,24</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431490 | PORTO ALEGRE | ASSOCIAÇÃO HOSPITALAR VILA NOVA | 2693801 | MUNICIPAL | 154657 | 05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA | R$ 10.338.143,24 |

@@ -27,6 +27,9 @@ ANEXO I À PORTARIA Nº 84, DE 15 DE ABRIL DE 2021.
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CRMV SECUNDÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME FERREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>15821</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>75942</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÚLIA BARBIERI ZORRER</p></td>      <td rowspan="1" colspan="1"><p>17555</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>    </tbody>   </table>
+| Nome: | CRMV PRIMÁRIO | UF | CRMV SECUNDÁRIO | UF |
+| --- | --- | --- | --- | --- |
+| GUILHERME FERREIRA DA SILVA | 15821 | RS | 75942 | PR |
+| JÚLIA BARBIERI ZORRER | 17555 | RS |  | N/A |
 
 Helena Pan Rugeri

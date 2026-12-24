@@ -41,7 +41,15 @@ TRANSPLANTE DE RIM: 24.08
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 15 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital EMEC - Empreendimentos Médico Cirurgicos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 14.074.546/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3037495</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Getúlio Vargas, nº 1.186, Bairro: Centro, Feira de Santana/BA, CEP: 44.020-260</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 15 BA 01
+
+I - denominação: Hospital EMEC - Empreendimentos Médico Cirurgicos LTDA
+
+II - CNPJ: 14.074.546/0001-00
+
+III - CNES: 3037495
+
+IV - endereço: Avenida Getúlio Vargas, nº 1.186, Bairro: Centro, Feira de Santana/BA, CEP: 44.020-260
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 02 MG 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hosp. das Clínicas da Univ. Fed. de Minas Gerais - EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0015-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0027049</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Sta Efigenia, Belo Horizonte/MG, CEP: 30.130-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 02 MG 10
+
+I - denominação: Hosp. das Clínicas da Univ. Fed. de Minas Gerais - EBSERH
+
+II - CNPJ: 15.126.437/0015-49
+
+III - CNES: 0027049
+
+IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Sta Efigenia, Belo Horizonte/MG, CEP: 30.130-100.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -63,7 +79,11 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 SP 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Marcela Rojas Fonseca Hial, hematologista e hemoterapeuta, CRM 129124 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Eloisa Moreira Martin, hematologista e hemoterapeuta, CRM 90788 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 21 SP 32
+
+I - responsável técnico: Ana Marcela Rojas Fonseca Hial, hematologista e hemoterapeuta, CRM 129124 - SP;
+
+II - membro: Eloisa Moreira Martin, hematologista e hemoterapeuta, CRM 90788 - SP.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar transplante de rim à equipe de saúde a seguir identificada:
 
@@ -71,7 +91,21 @@ TRANSPLANTE DE RIM: 24.08
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 15 BA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Victor Pereira Paschoalin, urologista e cirurgião geral, CRM 23349 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Túlio Coelho Carvalho, nefrologista, CRM 26031 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Nathalia Pereira Paschoalin Carvalho, nefrologista, CRM 26765 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ricardo Brianezi Tiraboschi, urologista, CRM 17387 - BA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Rodrigo Serapião Mendes, urologista e cirurgião, CRM 15447 -BA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Carlos Alberto Amorim de Oliveira Filho, urologista e cirurgião, CRM 16449 -BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: José de Bessa Junior, urologista, CRM 11222 -BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 15 BA 04
+
+I - responsável técnico: Victor Pereira Paschoalin, urologista e cirurgião geral, CRM 23349 - BA;
+
+II - membro: Túlio Coelho Carvalho, nefrologista, CRM 26031 - BA;
+
+III - membro: Nathalia Pereira Paschoalin Carvalho, nefrologista, CRM 26765 - BA;
+
+IV - membro: Ricardo Brianezi Tiraboschi, urologista, CRM 17387 - BA.
+
+V - membro: Rodrigo Serapião Mendes, urologista e cirurgião, CRM 15447 -BA
+
+VI - membro: Carlos Alberto Amorim de Oliveira Filho, urologista e cirurgião, CRM 16449 -BA;
+
+VII - membro: José de Bessa Junior, urologista, CRM 11222 -BA.
 
 **Art. 5º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -79,7 +113,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 MG 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Anna Christina Higino Rocha, oftalmologista, CRM 30953 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Frederico Bicalho Dias da Silva, oftalmologista, CRM 29278 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Nancy Chang, oftalmologista, CRM 51558 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Sabrina Cavaglieri Silva, oftalmologista, CRM 45931 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 MG 17
+
+I - responsável técnico: Anna Christina Higino Rocha, oftalmologista, CRM 30953 - MG;
+
+II - membro: Frederico Bicalho Dias da Silva, oftalmologista, CRM 29278 - MG;
+
+III - membro: Nancy Chang, oftalmologista, CRM 51558 - MG;
+
+IV - membro: Sabrina Cavaglieri Silva, oftalmologista, CRM 45931 - MG.
 
 **Art. 6º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

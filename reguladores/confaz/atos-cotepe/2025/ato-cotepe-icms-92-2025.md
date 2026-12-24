@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Amap
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: AMAPÁ</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>AP</p> </td> <td> <p>33.000.167/0001-01</p> </td> <td> <p>03.019.268-4</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A – PETROBRAS</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: AMAPÁ</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>AP</td><td>33.000.167/0001-01</td><td>03.019.268-4</td><td>PETRÓLEO BRASILEIRO S.A – PETROBRAS</td></tr>
+</table>
 
 ”.
 

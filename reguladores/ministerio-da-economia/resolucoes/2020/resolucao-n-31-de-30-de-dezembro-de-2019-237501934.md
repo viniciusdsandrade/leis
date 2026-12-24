@@ -71,7 +71,13 @@ Já a medida antidumping aplicada ao magnésio metálico de origem russa foi apl
 
 O quadro a seguir resume o horizonte temporal das medidas antidumping:
 
-<table><tr></tr><tr><td><p>Tipo de Investigação</p></td><td><p>Ato normativo</p></td><td><p>Direito aplicado</p></td><td><p>Estimativa<strong><em>Ad valorem</em></strong></p></td><td><p>Origem</p></td></tr><tr><td><p>Original</p></td><td><p>Resolução Camex n o 27, de 5 de outubro de 2004</p></td><td><p>US$ 1,18/kg</p></td><td><p>57,2 %</p></td><td><p>China</p></td></tr><tr><td><p>Revisão</p></td><td><p>Resolução Camex n o 79, de 15 de dezembro de 2009</p></td><td><p>US$ 1,18/kg</p></td><td><p>57,2 %</p></td><td></td></tr><tr><td><p>Revisão</p></td><td><p>Resolução Camex n o 91, de 24 de setembro de 2015</p></td><td><p>US$ 1,18/kg</p></td><td><p>57,2 %</p></td><td></td></tr><tr><td><p>Original</p></td><td><p>Resolução Camex n o 24, de 19 de abril de 2012</p></td><td><p>US$ 890,73/t</p></td><td><p>26,5%</p></td><td><p>Rússia</p></td></tr><tr><td><p>Revisão</p></td><td><p>Resolução Camex n o 18, de 27 de março de 2018</p></td><td><p>US$ 890,73/t</p></td><td><p>26,5%</p></td><td></td></tr></table>
+| Tipo de Investigação | Ato normativo | Direito aplicado | Estimativa***Ad valorem*** | Origem |
+| --- | --- | --- | --- | --- |
+| Original | Resolução Camex n o 27, de 5 de outubro de 2004 | US$ 1,18/kg | 57,2 % | China |
+| Revisão | Resolução Camex n o 79, de 15 de dezembro de 2009 | US$ 1,18/kg | 57,2 % |  |
+| Revisão | Resolução Camex n o 91, de 24 de setembro de 2015 | US$ 1,18/kg | 57,2 % |  |
+| Original | Resolução Camex n o 24, de 19 de abril de 2012 | US$ 890,73/t | 26,5% | Rússia |
+| Revisão | Resolução Camex n o 18, de 27 de março de 2018 | US$ 890,73/t | 26,5% |  |
 
 Para fins deste documento, como referência da última revisão de antidumping, nos termos da Resolução CAMEX nº 18/2018, os períodos utilizados para análise foram os seguintes:
 
@@ -261,7 +267,20 @@ Segundo as partes interessadas, o principal indicador para avaliar disponibilida
 
 Dessa forma, para avaliar a existência de fontes alternativas de importação de magnésio metálico, primeiramente, verificou-se, com base nos dados do relatório United States Geological Survey de 2018 (Disponível em: &lt;https://prd-wret.s3-us-west 2.amazonaws.com/assets/palladium/production/atoms/files/mcs-2019-mgmet.pdf), que a produção mundial em 2017 de magnésio metálico totalizou cerca de 1.113 toneladas, com o seguinte panorama:
 
-<table><tr></tr><tr><td></td></tr><tr><td><p></p></td><td><p>Produtores Mundiais</p></td><td><p>Produção (mil ton)</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>1</p></td><td><p>China</p></td><td><p>930</p></td><td><p>83,6%</p></td><td><p>83,6%</p></td></tr><tr><td><p>2</p></td><td><p>EUA</p></td><td><p>60</p></td><td><p>5,4%</p></td><td><p>16,4%</p></td></tr><tr><td><p>3</p></td><td><p>Rússia</p></td><td><p>40</p></td><td><p>3,6%</p></td><td></td></tr><tr><td><p>4</p></td><td><p>Israel</p></td><td><p>23</p></td><td><p>2,1%</p></td><td></td></tr><tr><td><p>5</p></td><td><p>Brasil</p></td><td><p>15</p></td><td><p>1,3%</p></td><td></td></tr><tr><td><p>6</p></td><td><p>Turquia</p></td><td><p>14</p></td><td><p>1,3%</p></td><td></td></tr><tr><td><p>7</p></td><td><p>Cazaquistão</p></td><td><p>9</p></td><td><p>0,8%</p></td><td></td></tr><tr><td><p>8</p></td><td><p>Coreia do Sul</p></td><td><p>10</p></td><td><p>0,9%</p></td><td></td></tr><tr><td><p>9</p></td><td><p>Ucrânia</p></td><td><p>8</p></td><td><p>0,7%</p></td><td></td></tr><tr><td><p>10</p></td><td><p>Irã</p></td><td><p>3</p></td><td><p>0,3%</p></td><td></td></tr><tr><td><p>11</p></td><td><p>Outros</p></td><td><p>1</p></td><td><p>0,1%</p></td><td></td></tr><tr><td><p>12</p></td><td><p>Total</p></td><td><p>1.113</p></td><td><p>100%</p></td><td><p>100%</p></td></tr></table>
+|  | Produtores Mundiais | Produção (mil ton) | Participação (%) |  |
+| --- | --- | --- | --- | --- |
+| 1 | China | 930 | 83,6% | 83,6% |
+| 2 | EUA | 60 | 5,4% | 16,4% |
+| 3 | Rússia | 40 | 3,6% |  |
+| 4 | Israel | 23 | 2,1% |  |
+| 5 | Brasil | 15 | 1,3% |  |
+| 6 | Turquia | 14 | 1,3% |  |
+| 7 | Cazaquistão | 9 | 0,8% |  |
+| 8 | Coreia do Sul | 10 | 0,9% |  |
+| 9 | Ucrânia | 8 | 0,7% |  |
+| 10 | Irã | 3 | 0,3% |  |
+| 11 | Outros | 1 | 0,1% |  |
+| 12 | Total | 1.113 | 100% | 100% |
 
 Ressalte-se que há informações no sentido de que novas plantas de magnésio metálico estão entrando em operação na Austrália, Noruega, Canadá e Índia, o que poderia elevar a capacidade produtiva mundial, muito embora ainda de forma incipiente em termos de participação na produção mundial (0,1%).
 
@@ -287,29 +306,107 @@ Nesse cenário, ficou registrado que a atividade principal da empresa estaria de
 
 Para além da análise dos dados de produção global, faz-se necessário caracterizar a capacidade exportadora dos principais países, a fim de avaliar se a produção é capaz de ser direcionada para exportação. Assim, tem-se, no quadro a seguir, os principais exportadores de magnésio metálico ao longo do período de aplicação das medidas antidumping:
 
-<table><tr></tr><tr><td></td><td><p>Origem</p></td><td><p>2011</p></td><td><p>2012</p></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>(2011-2017)</p></td></tr><tr><td><p>1</p></td><td><p>China</p></td><td><p>185,9</p></td><td><p>174,6</p></td><td><p>212,1</p></td><td><p>227,3</p></td><td><p>204,3</p></td><td><p>181,0</p></td><td><p>246,8</p></td><td><p>1.431,9</p></td></tr><tr><td><p>2</p></td><td><p>Israel</p></td><td><p>16,4</p></td><td><p>19,2</p></td><td><p>11,5</p></td><td><p>16,3</p></td><td><p>14,8</p></td><td><p>13,2</p></td><td><p>20,3</p></td><td><p>111,8</p></td></tr><tr><td><p>3</p></td><td><p>Alemanha</p></td><td><p>6,1</p></td><td><p>6,6</p></td><td><p>5,9</p></td><td><p>5,1</p></td><td><p>7,5</p></td><td><p>6,9</p></td><td><p>7,0</p></td><td><p>45,0</p></td></tr><tr><td><p>4</p></td><td><p>EUA</p></td><td><p>5,9</p></td><td><p>7,3</p></td><td><p>5,9</p></td><td><p>6,1</p></td><td><p>5,6</p></td><td><p>5,6</p></td><td><p>2,1</p></td><td><p>38,5</p></td></tr><tr><td><p>5</p></td><td><p>Holanda</p></td><td><p>4,5</p></td><td><p>4,6</p></td><td><p>8,1</p></td><td><p>5,5</p></td><td><p>3,3</p></td><td><p>4,8</p></td><td><p>3,3</p></td><td><p>34,1</p></td></tr><tr><td><p>6</p></td><td><p>Rússia</p></td><td><p>3,3</p></td><td><p>3,5</p></td><td><p>2,5</p></td><td><p>3,5</p></td><td><p>3,5</p></td><td><p>3,2</p></td><td><p>5,7</p></td><td><p>25,3</p></td></tr><tr><td><p>7</p></td><td><p>Eslovênia</p></td><td><p>0,1</p></td><td><p>0,4</p></td><td><p>0,5</p></td><td><p>4,8</p></td><td><p>5,5</p></td><td><p>5,4</p></td><td><p>5,6</p></td><td><p>22,4</p></td></tr><tr><td><p>8</p></td><td><p>Bélgica</p></td><td><p>5,9</p></td><td><p>3,4</p></td><td><p>1,7</p></td><td><p>1,2</p></td><td><p>1,7</p></td><td><p>2,1</p></td><td><p>2,0</p></td><td><p>18,1</p></td></tr><tr><td><p>9</p></td><td><p>Turquia</p></td><td><p>0,1</p></td><td><p>0,1</p></td><td><p>0,2</p></td><td><p>0,2</p></td><td><p>0,2</p></td><td><p>0,8</p></td><td><p>3,2</p></td><td><p>4,8</p></td></tr><tr><td><p>10</p></td><td><p>Demais</p></td><td><p>6,3</p></td><td><p>6,5</p></td><td><p>5,7</p></td><td><p>7,1</p></td><td><p>4,7</p></td><td><p>6,2</p></td><td><p>4,9</p></td><td><p>41,4</p></td></tr><tr><td></td><td><p>Total</p></td><td><p>234,5</p></td><td><p>226,2</p></td><td><p>254,2</p></td><td><p>277,1</p></td><td><p>251,1</p></td><td><p>229,3</p></td><td><p>300,8</p></td><td><p>1.773,1</p></td></tr><tr><td></td></tr><tr><td><p>Exportadores</p></td><td><p>2017</p></td><td><p>(2011-2017)</p></td></tr><tr><td><p>China (1º)</p></td><td><p>82,0%</p></td><td><p>80,8%</p></td></tr><tr><td><p>Rússia (6º)</p></td><td><p>1,9%</p></td><td><p>1,4%</p></td></tr><tr><td><p>Origens gravadas</p></td><td><p>83,9%</p></td><td><p>82,2%</p></td></tr><tr><td><p>Israel (2º)</p></td><td><p>2,3%</p></td><td><p>2,5%</p></td></tr><tr><td><p>Estados Unidos da América (4º)</p></td><td><p>0,7%</p></td><td><p>2,2%</p></td></tr><tr><td><p>Turquia (9º)</p></td><td><p>1,1%</p></td><td><p>0,3%</p></td></tr><tr><td><p>Demais origens</p></td><td><p>12,0%</p></td><td><p>12,8%</p></td></tr><tr><td><p>Origens não gravadas</p></td><td><p>16,1%</p></td><td><p>17,8%</p></td></tr><tr><td><p>Total</p></td><td><p>100%</p></td><td><p>100%</p></td></tr></table>
+|  | Origem | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | (2011-2017) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | China | 185,9 | 174,6 | 212,1 | 227,3 | 204,3 | 181,0 | 246,8 | 1.431,9 |
+| 2 | Israel | 16,4 | 19,2 | 11,5 | 16,3 | 14,8 | 13,2 | 20,3 | 111,8 |
+| 3 | Alemanha | 6,1 | 6,6 | 5,9 | 5,1 | 7,5 | 6,9 | 7,0 | 45,0 |
+| 4 | EUA | 5,9 | 7,3 | 5,9 | 6,1 | 5,6 | 5,6 | 2,1 | 38,5 |
+| 5 | Holanda | 4,5 | 4,6 | 8,1 | 5,5 | 3,3 | 4,8 | 3,3 | 34,1 |
+| 6 | Rússia | 3,3 | 3,5 | 2,5 | 3,5 | 3,5 | 3,2 | 5,7 | 25,3 |
+| 7 | Eslovênia | 0,1 | 0,4 | 0,5 | 4,8 | 5,5 | 5,4 | 5,6 | 22,4 |
+| 8 | Bélgica | 5,9 | 3,4 | 1,7 | 1,2 | 1,7 | 2,1 | 2,0 | 18,1 |
+| 9 | Turquia | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | 0,8 | 3,2 | 4,8 |
+| 10 | Demais | 6,3 | 6,5 | 5,7 | 7,1 | 4,7 | 6,2 | 4,9 | 41,4 |
+|  | Total | 234,5 | 226,2 | 254,2 | 277,1 | 251,1 | 229,3 | 300,8 | 1.773,1 |
+| Exportadores | 2017 | (2011-2017) |  |  |  |  |  |  |  |
+| China (1º) | 82,0% | 80,8% |  |  |  |  |  |  |  |
+| Rússia (6º) | 1,9% | 1,4% |  |  |  |  |  |  |  |
+| Origens gravadas | 83,9% | 82,2% |  |  |  |  |  |  |  |
+| Israel (2º) | 2,3% | 2,5% |  |  |  |  |  |  |  |
+| Estados Unidos da América (4º) | 0,7% | 2,2% |  |  |  |  |  |  |  |
+| Turquia (9º) | 1,1% | 0,3% |  |  |  |  |  |  |  |
+| Demais origens | 12,0% | 12,8% |  |  |  |  |  |  |  |
+| Origens não gravadas | 16,1% | 17,8% |  |  |  |  |  |  |  |
+| Total | 100% | 100% |  |  |  |  |  |  |  |
 
 Apesar das limitações do nível de desagregação de magnésio, é possível notar que a China sozinha representa mais de 80% e, em conjunto com a Rússia, 83,9% da exportação mundial. Há outros produtores mundiais com perfil exportador, mas em quantidades inferiores à da China: de 2011 a 2017, Israel (2,5%), Estados Unidos (2,2%), Turquia (0,3%) e outros players mundiais (12,8%).
 
 Vale observar que que o Brasil não figura entre os principais destinos das importações chinesas, representando cerca de 0,08% do total das exportações da China em 2017, como mostra o quadro abaixo.
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>Percentual</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>27%</p></td></tr><tr><td><p>Japão</p></td><td><p>10,48%</p></td></tr><tr><td><p>Canada</p></td><td><p>8,79%</p></td></tr><tr><td><p>Índia</p></td><td><p>6,57%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>5,56%</p></td></tr><tr><td><p>Emirados Árabes</p></td><td><p>4,78%</p></td></tr><tr><td><p>Eslovênia</p></td><td><p>3,59%</p></td></tr><tr><td><p>Rússia</p></td><td><p>2,97%</p></td></tr><tr><td><p>Grécia</p></td><td><p>2,45%</p></td></tr><tr><td><p>Itália</p></td><td><p>2,23%</p></td></tr><tr><td><p>África do Sul</p></td><td><p>2,22%</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>2,15%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>2,13%</p></td></tr><tr><td><p>Bareine</p></td><td><p>1,87%</p></td></tr><tr><td><p>Tailândia</p></td><td><p>1,43%</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>1,18%</p></td></tr><tr><td><p>Brasil</p></td><td><p>0,08%</p></td></tr></table>
+| Origens | Percentual |
+| --- | --- |
+| Países Baixos | 27% |
+| Japão | 10,48% |
+| Canada | 8,79% |
+| Índia | 6,57% |
+| Coreia do Sul | 5,56% |
+| Emirados Árabes | 4,78% |
+| Eslovênia | 3,59% |
+| Rússia | 2,97% |
+| Grécia | 2,45% |
+| Itália | 2,23% |
+| África do Sul | 2,22% |
+| Taipé Chinês | 2,15% |
+| Alemanha | 2,13% |
+| Bareine | 1,87% |
+| Tailândia | 1,43% |
+| Reino Unido | 1,18% |
+| Brasil | 0,08% |
 
 Da mesma forma como observado em relação à China, o Brasil não consta entre os principais destinos da Rússia. Aqui também vale destacar que, das 40 mil toneladas de magnésio metálico produzidas pela Rússia em 2017, somente 5,7 mil toneladas (o equivalente a 14%) foram exportadas. Esse dado tende a corroborar a informação de que a Rússia não pode ser considerada uma opção de oferta regular no mercado, já que consumiria a maior parte do magnésio metálico por ela produzido na confecção de titânio. Na verdade, conforme será melhor exposto adiante, a Rússia cessou completamente suas exportações para o Brasil desde 2014.
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>Percentual</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>61,19%</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>26,66%</p></td></tr><tr><td><p>Cazaquistão</p></td><td><p>8,55%</p></td></tr><tr><td><p>França</p></td><td><p>3,11%</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>0,26%</p></td></tr><tr><td><p>Bielorrússia</p></td><td><p>0,23%</p></td></tr></table>
+| Origens | Percentual |
+| --- | --- |
+| Estados Unidos | 61,19% |
+| Países Baixos | 26,66% |
+| Cazaquistão | 8,55% |
+| França | 3,11% |
+| Ucrânia | 0,26% |
+| Bielorrússia | 0,23% |
 
 Nesse sentido, considerando que os argumentos levantados pela ABAL de que certas origens (que não só a Rússia) destinariam suas vendas essencialmente para o mercado interno, buscou-se entender a dinâmica de importações e exportações por origens. Assim, considerou-se grandes exportadores no nível tarifário HS6, como Alemanha, Eslovênia e Holanda, como forma de explicar a existência de indícios de beneficiamento do produto dessas origens, com base no déficit interno desses países no produto, com a exceção da Holanda de 2015 a 2017, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>0</p></td><td><p>2011</p></td><td><p>2012</p></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td></tr><tr><td><p>China</p></td><td><p>185.712</p></td><td><p>174.416</p></td><td><p>212.054</p></td><td><p>226.654</p></td><td><p>204.041</p></td><td><p>180.708</p></td><td><p>246.782</p></td></tr><tr><td><p>Rússia</p></td><td><p>2.798</p></td><td><p>2.005</p></td><td><p>-1.796</p></td><td><p>-2.472</p></td><td><p>-685</p></td><td><p>1.034</p></td><td><p>5.687</p></td></tr><tr><td><p>Turquia</p></td><td><p>-2.466</p></td><td><p>-1.689</p></td><td><p>-3.044</p></td><td><p>-3.073</p></td><td><p>-3.325</p></td><td><p>-793</p></td><td><p>3.214</p></td></tr><tr><td><p>EUA</p></td><td><p>-8.508</p></td><td><p>-9.052</p></td><td><p>-9.389</p></td><td><p>-10.334</p></td><td><p>-8.622</p></td><td><p>-8.142</p></td><td><p>-14.682</p></td></tr><tr><td><p>Israel</p></td><td><p>15.120</p></td><td><p>19.232</p></td><td><p>11.074</p></td><td><p>15.881</p></td><td><p>13.415</p></td><td><p>13.072</p></td><td><p>20.226</p></td></tr><tr><td><p>Alemanha</p></td><td><p>-8.532</p></td><td><p>-7.473</p></td><td><p>-11.302</p></td><td><p>-15.785</p></td><td><p>-20.726</p></td><td><p>-17.985</p></td><td><p>-20.764</p></td></tr><tr><td><p>Eslovênia</p></td><td><p>-1.334</p></td><td><p>-1.294</p></td><td><p>-1.340</p></td><td><p>-1.466</p></td><td><p>-1.925</p></td><td><p>-2.557</p></td><td><p>-1.349</p></td></tr><tr><td><p>Holanda</p></td><td><p>-3.642</p></td><td><p>-389</p></td><td><p>-1.492</p></td><td><p>-4.000</p></td><td><p>106</p></td><td><p>826</p></td><td><p>42</p></td></tr></table>
+| 0 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| China | 185.712 | 174.416 | 212.054 | 226.654 | 204.041 | 180.708 | 246.782 |
+| Rússia | 2.798 | 2.005 | -1.796 | -2.472 | -685 | 1.034 | 5.687 |
+| Turquia | -2.466 | -1.689 | -3.044 | -3.073 | -3.325 | -793 | 3.214 |
+| EUA | -8.508 | -9.052 | -9.389 | -10.334 | -8.622 | -8.142 | -14.682 |
+| Israel | 15.120 | 19.232 | 11.074 | 15.881 | 13.415 | 13.072 | 20.226 |
+| Alemanha | -8.532 | -7.473 | -11.302 | -15.785 | -20.726 | -17.985 | -20.764 |
+| Eslovênia | -1.334 | -1.294 | -1.340 | -1.466 | -1.925 | -2.557 | -1.349 |
+| Holanda | -3.642 | -389 | -1.492 | -4.000 | 106 | 826 | 42 |
 
 Das origens não gravadas, Israel tem perfil de exportação bem definido, uma vez que apresentou superávits em exportação em todos períodos. Outras origens não gravadas como Estados Unidos, Alemanha e Eslovênia apresentaram déficit no saldo entre exportações e importações de forma contínua. Turquia, por sua vez, só não apresentou déficit em 2017.
 
 Para avaliar a disponibilidade de fontes alternativas, também deve-se observar não apenas o volume produzido e exportado no mundo, como também o comportamento dos preços praticados ao longo do período de 2011 a 2017, conforme quadros a seguir:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>2011</p></td><td><p>2012</p></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>(2011 -2017)</p></td></tr><tr><td><p>China</p></td><td><p>2.986,38</p></td><td><p>3.133,03</p></td><td><p>2.777,97</p></td><td><p>2.577,43</p></td><td><p>2.407,59</p></td><td><p>2.290,56</p></td><td><p>2.209,84</p></td><td><p>2.626,11</p></td></tr><tr><td><p>Israel</p></td><td><p>4.441,11</p></td><td><p>4.382,49</p></td><td><p>4.201,79</p></td><td><p>4.105,65</p></td><td><p>4.063,78</p></td><td><p>3.815,78</p></td><td><p>2.323,53</p></td><td><p>3.904,88</p></td></tr><tr><td><p>Alemanha</p></td><td><p>3.497,19</p></td><td><p>3.357,62</p></td><td><p>3.229,82</p></td><td><p>2.888,65</p></td><td><p>2.382,85</p></td><td><p>2.226,43</p></td><td><p>2.441,00</p></td><td><p>2.860,51</p></td></tr><tr><td><p>EUA</p></td><td><p>2.802,50</p></td><td><p>3.095,41</p></td><td><p>3.054,00</p></td><td><p>3.651,84</p></td><td><p>3.440,56</p></td><td><p>4.258,21</p></td><td><p>9.562,80</p></td><td><p>4.266,48</p></td></tr><tr><td><p>Holanda</p></td><td><p>3.423,03</p></td><td><p>3.520,38</p></td><td><p>3.194,14</p></td><td><p>3.200,73</p></td><td><p>2.438,84</p></td><td><p>2.253,68</p></td><td><p>2.478,75</p></td><td><p>2.929,94</p></td></tr><tr><td><p>Rússia</p></td><td><p>3.093,71</p></td><td><p>3.213,77</p></td><td><p>3.181,93</p></td><td><p>3.284,90</p></td><td><p>2.762,71</p></td><td><p>2.335,20</p></td><td><p>2.537,01</p></td><td><p>2.915,61</p></td></tr><tr><td><p>Eslovênia</p></td><td><p>3.310,34</p></td><td><p>3.316,30</p></td><td><p>2.892,49</p></td><td><p>2.584,94</p></td><td><p>2.225,12</p></td><td><p>2.130,71</p></td><td><p>2.289,14</p></td><td><p>2.678,44</p></td></tr><tr><td><p>Bélgica</p></td><td><p>3.400,00</p></td><td><p>3.315,12</p></td><td><p>3.137,25</p></td><td><p>2.971,19</p></td><td><p>2.588,20</p></td><td><p>2.229,09</p></td><td><p>2.419,51</p></td><td><p>2.865,77</p></td></tr><tr><td><p>Turquia</p></td><td><p>3.380,28</p></td><td><p>3.622,81</p></td><td><p>3.258,82</p></td><td><p>3.042,06</p></td><td><p>2.516,56</p></td><td><p>2.730,12</p></td><td><p>2.283,45</p></td><td><p>2.976,30</p></td></tr><tr><td><p>Média Mundial</p></td><td><p>3.128,73</p></td><td><p>3.252,18</p></td><td><p>2.877,17</p></td><td><p>2.726,93</p></td><td><p>2.540,55</p></td><td><p>2.415,34</p></td><td><p>2.300,17</p></td><td><p>2.729,70</p></td></tr></table>
+| Origem | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | (2011 -2017) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| China | 2.986,38 | 3.133,03 | 2.777,97 | 2.577,43 | 2.407,59 | 2.290,56 | 2.209,84 | 2.626,11 |
+| Israel | 4.441,11 | 4.382,49 | 4.201,79 | 4.105,65 | 4.063,78 | 3.815,78 | 2.323,53 | 3.904,88 |
+| Alemanha | 3.497,19 | 3.357,62 | 3.229,82 | 2.888,65 | 2.382,85 | 2.226,43 | 2.441,00 | 2.860,51 |
+| EUA | 2.802,50 | 3.095,41 | 3.054,00 | 3.651,84 | 3.440,56 | 4.258,21 | 9.562,80 | 4.266,48 |
+| Holanda | 3.423,03 | 3.520,38 | 3.194,14 | 3.200,73 | 2.438,84 | 2.253,68 | 2.478,75 | 2.929,94 |
+| Rússia | 3.093,71 | 3.213,77 | 3.181,93 | 3.284,90 | 2.762,71 | 2.335,20 | 2.537,01 | 2.915,61 |
+| Eslovênia | 3.310,34 | 3.316,30 | 2.892,49 | 2.584,94 | 2.225,12 | 2.130,71 | 2.289,14 | 2.678,44 |
+| Bélgica | 3.400,00 | 3.315,12 | 3.137,25 | 2.971,19 | 2.588,20 | 2.229,09 | 2.419,51 | 2.865,77 |
+| Turquia | 3.380,28 | 3.622,81 | 3.258,82 | 3.042,06 | 2.516,56 | 2.730,12 | 2.283,45 | 2.976,30 |
+| Média Mundial | 3.128,73 | 3.252,18 | 2.877,17 | 2.726,93 | 2.540,55 | 2.415,34 | 2.300,17 | 2.729,70 |
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Preço (US$/ton)</p></td><td><p>Comparação</p></td></tr><tr><td><p>China</p></td><td><p>2.209,84</p></td><td><p>4% abaixo da média</p></td></tr><tr><td><p>Alemanha</p></td><td><p>2.441,00</p></td><td><p>6% acima da média</p></td></tr><tr><td><p>Rússia</p></td><td><p>2.537,01</p></td><td><p>10% acima da média</p></td></tr><tr><td><p>Eslovênia</p></td><td><p>2.289,14</p></td><td><p>0,4% abaixo da média</p></td></tr><tr><td><p>Holanda</p></td><td><p>2.478,75</p></td><td><p>7% acima da média</p></td></tr><tr><td><p>EUA</p></td><td><p>9.562,80</p></td><td><p>315% acima da média</p></td></tr><tr><td><p>Turquia</p></td><td><p>2.283,45</p></td><td><p>0,7% abaixo da média</p></td></tr><tr><td><p>Bélgica</p></td><td><p>2.419,51</p></td><td><p>5% acima da média</p></td></tr><tr><td><p>Israel</p></td><td><p>2.323,53</p></td><td><p>1% acima da média</p></td></tr><tr><td><p>Média Mundial</p></td><td><p>2.300,17</p></td><td></td></tr></table>
+| Origem | Preço (US$/ton) | Comparação |
+| --- | --- | --- |
+| China | 2.209,84 | 4% abaixo da média |
+| Alemanha | 2.441,00 | 6% acima da média |
+| Rússia | 2.537,01 | 10% acima da média |
+| Eslovênia | 2.289,14 | 0,4% abaixo da média |
+| Holanda | 2.478,75 | 7% acima da média |
+| EUA | 9.562,80 | 315% acima da média |
+| Turquia | 2.283,45 | 0,7% abaixo da média |
+| Bélgica | 2.419,51 | 5% acima da média |
+| Israel | 2.323,53 | 1% acima da média |
+| Média Mundial | 2.300,17 |  |
 
 A partir do quadro em tela, observa-se que a origem gravada China, principal produtor e exportador mundial, exportou a preços abaixo da média mundial em todos os períodos em análise, enquanto a Rússia apresentou oscilação no período, com preços acima da média mundial de 2013 a 2015, e em 2017.
 
@@ -385,7 +482,20 @@ Quanto às barreiras técnicas, o produto em análise está sujeito ao licenciam
 
 O Brasil/Mercosul celebrou com alguns países acordos de complementação econômica, livre comércio e de preferências tarifárias regionais que reduzem a alíquota do imposto de importação incidente sobre o produto em tela. O quadro a seguir apresenta, por país, a preferência tarifária concedida pelo Brasil/Mercosul, além de sua respectiva base legal:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Base Legal</p></td><td><p>Preferência (%)</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE 36 - Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE 35 - Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE 72 - Mercosul - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>ACE 62 - Mercosul - Cuba</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59 - Mercosul - Equador</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC-Mercosul-Israel</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58 - Mercosul-Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28%</p></td></tr></table>
+| País | Base Legal | Preferência (%) |
+| --- | --- | --- |
+| Argentina | ACE 18 - Mercosul | 100% |
+| Bolívia | ACE 36 - Mercosul-Bolívia | 100% |
+| Chile | ACE 35 - Mercosul-Chile | 100% |
+| Colômbia | ACE 72 - Mercosul - Colômbia | 100% |
+| Cuba | ACE 62 - Mercosul - Cuba | 28% |
+| Equador | ACE 59 - Mercosul - Equador | 100% |
+| Israel | ALC-Mercosul-Israel | 100% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE 18 - Mercosul | 100% |
+| Peru | ACE 58 - Mercosul-Peru | 100% |
+| Uruguai | ACE 18 - Mercosul | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28% |
 
 Verifica-se que o Brasil atualmente concede 100% de preferência tarifária às importações de magnésio metálico originárias de 9 (nove) países, nenhum deles com medidas de defesa comercial em vigor.
 
@@ -421,7 +531,16 @@ c) Altamente concentrados: HHI acima de 2.500.
 
 No caso em análise, o índice HHI foi calculado de forma mais ampla, englobando a participação das importações por país exportador ao Brasil, conforme mostra o quadro abaixo.
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas Indústria Doméstica</p></td><td><p>China</p></td><td><p>Rússia</p></td><td><p>Israel</p></td><td><p>EUA</p></td><td><p>Malásia</p></td><td><p>Outros</p></td><td><p>Mercado Brasileiro</p></td><td><p>HHI</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>3.861</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>2.733</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>2.346</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>3.887</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>5.305</p></td></tr><tr><td><p>P6</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>4.760</p></td></tr><tr><td><p>P7</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>4.847</p></td></tr><tr><td><p>P1-P7</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100%</p></td><td><p>3.643</p></td></tr></table>
+| Período | Vendas Indústria Doméstica | China | Rússia | Israel | EUA | Malásia | Outros | Mercado Brasileiro | HHI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P1 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 3.861 |
+| P2 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 2.733 |
+| P3 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 2.346 |
+| P4 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 3.887 |
+| P5 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 5.305 |
+| P6 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 4.760 |
+| P7 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 4.847 |
+| P1-P7 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100% | 3.643 |
 
 Como é possível verificar, o mercado é altamente concentrado ao longo de P1 a P5, mantendo níveis superiores a 2.500 pontos. Ao se observar o período acumulado de P1 a P7, observa-se patamar médio de 3.643, registrando-se que a rivalidade no mercado se dá principalmente entre a indústria doméstica e Israel, uma vez que as origens gravadas perderam espaço no mercado brasileiro.
 
@@ -471,11 +590,40 @@ De outubro de 2011 a setembro de 2015 (P1 a P4 da avaliação de interesse públ
 
 De outubro de 2015 a setembro de 2018 (P5 a P7 da avaliação de interesse público), a representatividade das importações e da indústria doméstica em relação ao mercado brasileiro oscila: em P5, a indústria doméstica abastece [CONFIDENCIAL] da demanda nacional e as importações [CONFIDENCIAL] ; em P6, o cenário se inverte, representando a indústria doméstica [CONFIDENCIAL] e as importações [CONFIDENCIAL]; em P7, por sua vez, o cenário muda novamente, sendo a indústria doméstica responsável por [CONFIDENCIAL] e as importações por [CONFIDENCIAL] do mercado brasileiro. Ou seja, mesmo com a aplicação das medidas antidumping face à China e à Rússia, nota-se que as importações continuaram a representar parcela significativa do mercado brasileiro. E, como exposto no item 2.2.1, essas importações não são, em sua absoluta maioria, advindas das origens gravadas.
 
-<table><tr></tr><tr><td></td><td><p>Período Analisado</p></td><td><p>ID</p></td><td><p>Importações</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td></td><td></td><td><p>Ton</p></td><td><p>%</p></td><td><p>Ton</p></td><td><p>%</p></td><td><p>Ton</p></td><td><p>%</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr><tr><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td></td><td><p>[CONF.]</p></td><td><p>100</p></td></tr></table>
+|  | Período Analisado | ID | Importações | Mercado Brasileiro |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Ton | % | Ton | % | Ton | % |
+| [CONF.] | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+| [CONF.] | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+| [CONF.] | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+| [CONF.] | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+| [CONF.] | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
+|  | [CONF.] | [CONF.] |  | [CONF.] |  | [CONF.] | 100 |
 
 Vale observar que, ao longo do período de P1 a P7, não se constatou consumo cativo nem exportações por parte da indústria doméstica RIMA. Além disso, entre P1 e P7, o mercado brasileiro de magnésio metálico apresentou crescimento de 0,6%, totalizando cerca de [CONFIDENCIAL] toneladas em setembro de 2018, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Indústria Doméstica</p></td><td><p>China</p></td><td><p>Rússia</p></td><td><p>Israel</p></td><td><p>Estados Unidos da América</p></td><td><p>Malásia</p></td><td><p>Outros</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P2</p></td><td></td></tr><tr><td><p>P3</p></td><td></td></tr><tr><td><p>P4</p></td><td></td></tr><tr><td><p>P5</p></td><td></td></tr><tr><td><p>P6</p></td><td></td></tr><tr><td><p>P7</p></td><td></td></tr></table>
+| Período | Indústria Doméstica | China | Rússia | Israel | Estados Unidos da América | Malásia | Outros | Mercado Brasileiro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P1 | [CONFIDENCIAL] |  |  |  |  |  |  |  |
+| P2 |  |  |  |  |  |  |  |  |
+| P3 |  |  |  |  |  |  |  |  |
+| P4 |  |  |  |  |  |  |  |  |
+| P5 |  |  |  |  |  |  |  |  |
+| P6 |  |  |  |  |  |  |  |  |
+| P7 |  |  |  |  |  |  |  |  |
 
 Em relação à evolução do atendimento de mercado brasileiro pela indústria doméstica, observa-se que a indústria doméstica operou com grau de ociosidade médio de 37,3% durante todo o período em análise.
 
@@ -491,7 +639,13 @@ Já em manifestação trazida pela RIMA, foram apresentados correios eletrônico
 
 Sendo assim, a SDCOM buscou analisar de forma concreta eventual o volume de devoluções do produto nacional no período, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Devoluções (ton)</p></td><td><p>Vendas (ton)</p></td><td><p>Devoluções por Vendas (%)</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Período | Devoluções (ton) | Vendas (ton) | Devoluções por Vendas (%) |
+| --- | --- | --- | --- |
+| P1 | [CONF.] | [CONF.] | [CONF.] |
+| P2 | [CONF.] | [CONF.] | [CONF.] |
+| P3 | [CONF.] | [CONF.] | [CONF.] |
+| P4 | [CONF.] | [CONF.] | [CONF.] |
+| P5 | [CONF.] | [CONF.] | [CONF.] |
 
 Observa-se que as devoluções se mantiveram em patamar baixo, sempre inferior a [CONFIDENCIAL], sendo que em P1 [CONFIDENCIAL]. Ao se observar o percentual médio de devoluções ao longo do período, constatou-se que [CONFIDENCIAL] das vendas indústria doméstica foram alvo de devolução (em volume).
 
@@ -511,7 +665,16 @@ Verifica-se que os preços cobrados dos clientes [CONFIDENCIAL] são inferiores 
 
 Nesse sentido, as vendas para clientes diversificados em menor escala possuem preço superior à média, conforme a relação apresentada no quadro abaixo:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P6</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P7</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P1 a P7</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Período | [CONF.] | [CONF.] | [CONF.] |
+| --- | --- | --- | --- |
+| P1 | [CONF.] | [CONF.] | [CONF.] |
+| P2 | [CONF.] | [CONF.] | [CONF.] |
+| P3 | [CONF.] | [CONF.] | [CONF.] |
+| P4 | [CONF.] | [CONF.] | [CONF.] |
+| P5 | [CONF.] | [CONF.] | [CONF.] |
+| P6 | [CONF.] | [CONF.] | [CONF.] |
+| P7 | [CONF.] | [CONF.] | [CONF.] |
+| P1 a P7 | [CONF.] | [CONF.] | [CONF.] |
 
 Os preços de venda da indústria doméstica foram inferiores ao preço médio da empresa na seguinte relação a [CONFIDENCIAL]. Para os demais clientes, o preço médio foi [CONFIDENCIAL] superior à média apresentada de preço da indústria doméstica.
 
@@ -559,11 +722,26 @@ Na avaliação final das condições de custo/preço do produto submetido à an�
 
 Segundo estudo apresentado pela RIMA, a estimativa de custos do produto em análise seguiu informações pormenorizadas sobre a cesta de produtos afetadas por empresa consumidora com informações no processo, ou seja, CBA (ligas de alumínio das séries 1XXX, 3XXX, 6XXX e 7XXX e Novelis (corpo e tampa da lata):
 
-<table><tr></tr><tr><td><p>Consumidor</p></td><td><p>Produto afetado</p></td><td><p>Participação no custo de produção (%)</p></td></tr><tr><td><p>CBA</p></td><td><p>Série 1XXX (i)</p></td><td><p>0,01 - 0,25</p></td></tr><tr><td></td><td><p>Série 3XXX (ii)</p></td><td><p>0,05 - 1,30</p></td></tr><tr><td></td><td><p>Série 6XXX (iii)</p></td><td><p>0,25 - 1,50</p></td></tr><tr><td></td><td><p>Série 7XXX (iv)</p></td><td><p>0,50 - 3,70</p></td></tr><tr><td><p>Novelis</p></td><td><p>Corpo da lata</p></td><td><p>0,01 - 0,25</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>Tampa da lata</p></td><td><p>0,05 - 1,30</p></td></tr></table>
+| Consumidor | Produto afetado | Participação no custo de produção (%) |
+| --- | --- | --- |
+| CBA | Série 1XXX (i) | 0,01 - 0,25 |
+|  | Série 3XXX (ii) | 0,05 - 1,30 |
+|  | Série 6XXX (iii) | 0,25 - 1,50 |
+|  | Série 7XXX (iv) | 0,50 - 3,70 |
+| Novelis | Corpo da lata | 0,01 - 0,25 |
+|  | Tampa da lata | 0,05 - 1,30 |
 
 O Parecer Econômico apresentado pela RIMA mensurou, no caso dos produtos da CBA, a participação do custo de produção com base na série de produto afetado, nos preços médios da RIMA, nos principais elementos de liga de cada série e no rendimento médio da metalurgia do produto. Em relação aos produtos da Novelis, a metodologia indicada manteve a lógica com a introdução da ponderação da estimativa do percentual máximo de magnésio de cada liga de alumínio utilizada na produção de lata (3004 e 5182), obtendo-se o seguinte resultado:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Magnésio Contido (%)</p></td><td><p>Part. Custo (%)</p></td></tr><tr><td><p>Série 1XXX (i)</p></td><td><p>0,01 - 0,25</p></td><td><p>0,29 - 0,55</p></td></tr><tr><td><p>Série 3XXX (ii)</p></td><td><p>0,05 - 1,30</p></td><td><p>1,49 - 2,87</p></td></tr><tr><td><p>Série 6XXX (iii)</p></td><td><p>0,25 - 1,50</p></td><td><p>1,93 - 3,31</p></td></tr><tr><td><p>Série 7XXX (iv)</p></td><td><p>0,50 - 3,70</p></td><td><p>3,09 - 5,45</p></td></tr><tr><td><p>3004 (corpo da lata)</p></td><td><p>0,9 - 1,3</p></td><td><p>2,43 - 2,87</p></td></tr><tr><td><p>5182 (tampa da lata)</p></td><td><p>4,0 - 5,0</p></td><td><p>6,68 - 7,43</p></td></tr><tr><td><p>Lata</p></td><td><p>3004 (75%) e 5182 (25%)</p></td><td><p>3,84 - 4,38</p></td></tr></table>
+| Produto | Magnésio Contido (%) | Part. Custo (%) |
+| --- | --- | --- |
+| Série 1XXX (i) | 0,01 - 0,25 | 0,29 - 0,55 |
+| Série 3XXX (ii) | 0,05 - 1,30 | 1,49 - 2,87 |
+| Série 6XXX (iii) | 0,25 - 1,50 | 1,93 - 3,31 |
+| Série 7XXX (iv) | 0,50 - 3,70 | 3,09 - 5,45 |
+| 3004 (corpo da lata) | 0,9 - 1,3 | 2,43 - 2,87 |
+| 5182 (tampa da lata) | 4,0 - 5,0 | 6,68 - 7,43 |
+| Lata | 3004 (75%) e 5182 (25%) | 3,84 - 4,38 |
 
 Em relação à Novelis, foi indicado que, conforme composição das latas para bebidas, 25% do material seria utilizado na fabricação da tampa e 75% na fabricação do corpo da lata. Considerando a quantidade máxima de magnésio em cada tipo de liga, a participação do magnésio no custo de produção da lata seria de 4,38%, muito embora, ao se considerar o consumo ao final médio, o percentual efetivo do magnésio no custo da lata seria de aproximadamente 3,84%.
 
@@ -571,7 +749,12 @@ No caso da CBA, o estudo em tela indicou que as ligas possuem participação de 
 
 Ante esse estudo, com o intuito de avaliar a participação de magnésio metálico no custo de produção do produto afetado, a partir dos custos de produção reportados por empresa (CBA e Novelis), nos termos do pleito de interesse público, segregou-se por empresa e mix de produtos produzidos os custos de produção de forma anual (2015 a 2018), conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Empresa</p></td><td><p>Produtos</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td></tr><tr><td><p>Novelis</p></td><td><p>Tarugos</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Extrudados</p></td><td></td></tr><tr><td></td><td><p>Chapas de Alumínio</p></td><td></td></tr><tr><td><p>CBA</p></td><td><p>Bobinas de alumínio</p></td><td></td></tr></table>
+| Empresa | Produtos | 2015 | 2016 | 2017 | 2018 |
+| --- | --- | --- | --- | --- | --- |
+| Novelis | Tarugos | [CONFIDENCIAL] |  |  |  |
+|  | Extrudados |  |  |  |  |
+|  | Chapas de Alumínio |  |  |  |  |
+| CBA | Bobinas de alumínio |  |  |  |  |
 
 No caso da CBA, foram utilizadas as relações agregadas por tipo de produto afetado (tarugo, extrudados e chapas de alumínio), a posteriori, e foi observada a participação do custo do produto objeto de análise em relação custo de produção por ano. Nesse sentido, a participação média do custo do produto em análise ao longo do período analisado foi de [CONFIDENCIAL] na cesta total dos produtos da empresa CBA.
 
@@ -589,7 +772,13 @@ Com base nesse cenário, constatou-se que os preços apresentados foram superior
 
 Ainda consoante os dados obtidos na última revisão de final de período feita em relação à Rússia, de P1 a P5, a indústria doméstica teve [CONFIDENCIAL]. Não se verifica, portanto, descolamento significativo da relação custo-preço da indústria doméstica.
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>Variação do Custo de Produção</p></td><td><p>Variação no Preço de Vendas</p></td></tr><tr><td><p>P1 - P2</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P2 - P3</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P3 - P4</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P4 - P5</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P1 - P5</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Períodos | Variação do Custo de Produção | Variação no Preço de Vendas |
+| --- | --- | --- |
+| P1 - P2 | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P2 - P3 | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P3 - P4 | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P4 - P5 | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P1 - P5 | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Adicionalmente, com o objetivo de compreender a evolução dos preços internacionais do produto (em número-índice-US$) em comparação ao da indústria doméstica, bem como avaliar uma das argumentações trazidas pelas partes em que os preços praticados pela RIMA respondem aos preços internacionais, avaliou-se, nesse contexto, a comparação das variações de preços entre os principais produtores mundiais dos produtores, como os países apontados neste processo como possíveis origens alternativas.
 
@@ -603,7 +792,15 @@ Observou-se, de P1 a P7, que o comportamento de preço da indústria doméstica 
 
 Quanto às variações relativas de evolução de preços da indústria doméstica, constatou-se o comportamento descrito conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Indústria doméstica</p></td><td><p>Metalurgia dos metais não-ferrosos</p></td><td><p>Metalurgia Básica</p></td></tr><tr><td><p>P1 - P2</p></td><td><p>6,7%</p></td><td><p>5,5%</p></td><td><p>5,0%</p></td></tr><tr><td><p>P2 - P3</p></td><td><p>7,6%</p></td><td><p>5,8%</p></td><td><p>8,2%</p></td></tr><tr><td><p>P3 - P4</p></td><td><p>34,4%</p></td><td><p>18,8%</p></td><td><p>5,9%</p></td></tr><tr><td><p>P4 - P5</p></td><td><p>8,0%</p></td><td><p>12,3%</p></td><td><p>3,7%</p></td></tr><tr><td><p>P5 - P6</p></td><td><p>-15,3%</p></td><td><p>-3,0%</p></td><td><p>7,3%</p></td></tr><tr><td><p>P6 - P7</p></td><td><p>0,8%</p></td><td><p>15,6%</p></td><td><p>15,0%</p></td></tr><tr><td><p>P1 - P7</p></td><td><p>42,2%</p></td><td><p>67,1%</p></td><td><p>53,8%</p></td></tr></table>
+|  | Indústria doméstica | Metalurgia dos metais não-ferrosos | Metalurgia Básica |
+| --- | --- | --- | --- |
+| P1 - P2 | 6,7% | 5,5% | 5,0% |
+| P2 - P3 | 7,6% | 5,8% | 8,2% |
+| P3 - P4 | 34,4% | 18,8% | 5,9% |
+| P4 - P5 | 8,0% | 12,3% | 3,7% |
+| P5 - P6 | -15,3% | -3,0% | 7,3% |
+| P6 - P7 | 0,8% | 15,6% | 15,0% |
+| P1 - P7 | 42,2% | 67,1% | 53,8% |
 
 A partir do quadro acima, observou-se que as variações de preço da indústria doméstica foram inferiores aos dos setores listados (P1 a P7), ou seja, 42,2% para indústria doméstica, em comparação com 67,1% (metalurgia de metais não-ferrosos) e para metalurgia básica (53,8%), o que corrobora em certa medida o caráter de commodity do produto com base em precificação internacional. Destaca-se que de P3 para P4 a variação de elevação de preços da indústria doméstica foi superior aos dos setores (34,4%), em relação à elevação de metalurgia de metais não ferrosos (18,8%) e metalurgia básica (3,7%). Por outro lado, houve queda mais acentuada de P5 para P6 da variação de preço da indústria doméstica (-15,3%), em relação à metalurgia dos metais não-ferrosos (-3,0%), enquanto houve elevação de preços da metalurgia básica.
 
@@ -619,13 +816,26 @@ Em relação ao impacto em face a preços, um argumento utilizado no estudo foi 
 
 Ademais, foi realizado, no estudo, exercício para testar qual seria o impacto sobre custos de produção da indústria a jusante, decorrente desse aumento nos preços do magnésio metálico vendido pela RIMA, conforme magnésio contido nos produtos de alumínio, participação do alumínio contido no custo de cada produto e o impacto do aumento do preço do magnésio metálico nos custos de produção de cada produto, considerados aumentos de preço de 57,2% (AD - China) e 26,5% (AD - Rússia), obtendo-se o seguinte quadro:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Magnésio Contido (%)</p></td><td><p>Participação Custo (%)</p></td><td><p>Aumento de Preço do Magnésio (57,2%)</p></td><td><p>Aumento de Preço do Magnésio (26,5%)</p></td></tr><tr><td><p>Série 1XXX (i)</p></td><td><p>0,01 - 0,25</p></td><td><p>0,29 - 0,55</p></td><td><p>0,17 - 0,31</p></td><td><p>0,08 - 0,15</p></td></tr><tr><td><p>Série 3XXX (ii)</p></td><td><p>0,05 - 1,30</p></td><td><p>1,49 - 2,87</p></td><td><p>0,85 - 1,64</p></td><td><p>0,39 - 0,76</p></td></tr><tr><td><p>Série 6XXX (iii)</p></td><td><p>0,25 - 1,50</p></td><td><p>1,93 - 3,31</p></td><td><p>1,10 - 1,89</p></td><td><p>0,51 - 0,88</p></td></tr><tr><td><p>Série 7XXX (iv)</p></td><td><p>0,50 - 3,70</p></td><td><p>3,09 - 5,45</p></td><td><p>1.77 - 3,12</p></td><td><p>0,82 - 1,44</p></td></tr><tr><td><p>Corpo da lata</p></td><td><p>0,9 - 1,3</p></td><td><p>2,43 - 2,87</p></td><td><p>1,39 - 1,64</p></td><td><p>0,64 - 0,76</p></td></tr><tr><td><p>Tampa da lata</p></td><td><p>4,0 - 5,0</p></td><td><p>6,68 - 7,43</p></td><td><p>3,82 - 4,25</p></td><td><p>1,77 - 1,97</p></td></tr><tr><td><p>Lata</p></td><td><p>3004 / 5182</p></td><td><p>3,84 - 4,38</p></td><td><p>2,20 - 2,51</p></td><td><p>1,02 - 1,16</p></td></tr></table>
+| Produto | Magnésio Contido (%) | Participação Custo (%) | Aumento de Preço do Magnésio (57,2%) | Aumento de Preço do Magnésio (26,5%) |
+| --- | --- | --- | --- | --- |
+| Série 1XXX (i) | 0,01 - 0,25 | 0,29 - 0,55 | 0,17 - 0,31 | 0,08 - 0,15 |
+| Série 3XXX (ii) | 0,05 - 1,30 | 1,49 - 2,87 | 0,85 - 1,64 | 0,39 - 0,76 |
+| Série 6XXX (iii) | 0,25 - 1,50 | 1,93 - 3,31 | 1,10 - 1,89 | 0,51 - 0,88 |
+| Série 7XXX (iv) | 0,50 - 3,70 | 3,09 - 5,45 | 1.77 - 3,12 | 0,82 - 1,44 |
+| Corpo da lata | 0,9 - 1,3 | 2,43 - 2,87 | 1,39 - 1,64 | 0,64 - 0,76 |
+| Tampa da lata | 4,0 - 5,0 | 6,68 - 7,43 | 3,82 - 4,25 | 1,77 - 1,97 |
+| Lata | 3004 / 5182 | 3,84 - 4,38 | 2,20 - 2,51 | 1,02 - 1,16 |
 
 Quanto ao impacto sobre preços da indústria compradora, a estimativa trazida pela parte levou em consideração a elevação os direitos antidumping aplicados para as duas origens, mark ups de 25% da indústria a jusante/distribuidor e 10% de custo de logística, como também 21,25% dos impostos nas operações, bem como o nível de conteúdo utilizado de magnésio metálico.
 
 Para os produtos de alumínio com magnésio contido em termos médio, o aumento de preços de 57,2% provocaria um repasse aos preços do produto final de 0,07% a 1,52%. No caso do aumento de preços de 26,5%, o repasse seria de 0,03% a 0,71%. Já para os produtos de alumínio com magnésio contido máximo, o aumento de preços de 57,2% provocaria um repasse aos preços do produto final de 0,12% a 1,69%. No caso do aumento de preços de 26,5%, o repasse seria de 0,06% a 0,79%, conforme quadro abaixo:
 
-<table><tr></tr><tr><td></td><td><p>Aumento de 57,2%</p></td><td><p>Aumento de 26,5%</p></td></tr><tr><td><p>Conteúdo Médio</p></td><td><p>0,07% a 1,52%</p></td><td></td></tr><tr><td><p>Conteúdo Máximo</p></td><td><p>0,12% a 1,69%</p></td><td></td></tr><tr><td><p>Conteúdo Médio</p></td><td></td><td><p>0,03% a 0,71%</p></td></tr><tr><td><p>Conteúdo Máximo</p></td><td></td><td><p>0,06% a 0,79%</p></td></tr></table>
+|  | Aumento de 57,2% | Aumento de 26,5% |
+| --- | --- | --- |
+| Conteúdo Médio | 0,07% a 1,52% |  |
+| Conteúdo Máximo | 0,12% a 1,69% |  |
+| Conteúdo Médio |  | 0,03% a 0,71% |
+| Conteúdo Máximo |  | 0,06% a 0,79% |
 
 Quanto ao possível impacto a pequenos compradores, foi relatado que pequenos compradores domésticos seriam prejudicados caso a RIMA "encerrasse suas atividades", conforme trecho:
 
@@ -647,7 +857,13 @@ As simulações realizadas partiram de cenário de retirada de direito antidumpi
 
 Em relação à estimada distribuição da participação no mercado brasileiro, após a retirada do direito antidumping, estimou-se elevação da participação de mercado da China, com a elevação do patamar de 5,4% para o intervalo de [CONFIDENCIAL], ganhando participação de mercado detidas pela indústria doméstica, Israel e Turquia. A indústria doméstica cairia 61,4% para o intervalo de [CONFIDENCIAL], efeito esperado pela evolução das importações da origem China.
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Participação Inicial</p></td><td><p>Simulação</p></td></tr><tr><td></td><td></td><td><p>Participação Mínima</p></td><td><p>Participação Máxima</p></td></tr><tr><td><p>Produtor Nacional</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>China</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Israel</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Turquia</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Origem | Participação Inicial | Simulação |  |
+| --- | --- | --- | --- |
+|  |  | Participação Mínima | Participação Máxima |
+| Produtor Nacional | [CONF.] | [CONF.] | [CONF.] |
+| China | [CONF.] | [CONF.] | [CONF.] |
+| Israel | [CONF.] | [CONF.] | [CONF.] |
+| Turquia | [CONF.] | [CONF.] | [CONF.] |
 
 Em relação ao preço do produto ofertado, as simulações revelaram que o índice de preço total para magnésio, com base nas importações e nas operações nacionais, apresentaria queda estimada entre -7,4% a -2,9%. Já em relação ao preço da indústria doméstica de magnésio metálico poderia apresentar variações estimadas entre -4,2% e -0,6% em suas vendas ao elo seguinte da cadeia, ou seja, para os consumidores diretamente afetados.
 
@@ -667,7 +883,12 @@ O estudo da RIMA apontou no sentido de que a retirada das medidas antidumping ge
 
 Como forma de entender o impacto sobre a indústria doméstica de uma eventual retirada da medida de defesa comercial, a simulação realizada, nos termos do Anexo 1, indicou o cenário de variações no excedente do produtor doméstico, como também do consumidor, da arrecadação e do bem-estar, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Componente</p></td><td><p>Variação em US$ Milhões</p></td></tr><tr><td><p>Excedente do Consumidor</p></td><td><p>1,25</p></td></tr><tr><td><p>Excedente do Produtor</p></td><td><p>-0,28</p></td></tr><tr><td><p>Arrecadação</p></td><td><p>-0,28</p></td></tr><tr><td><p>Bem-estar líquido</p></td><td><p>0,69</p></td></tr></table>
+| Componente | Variação em US$ Milhões |
+| --- | --- |
+| Excedente do Consumidor | 1,25 |
+| Excedente do Produtor | -0,28 |
+| Arrecadação | -0,28 |
+| Bem-estar líquido | 0,69 |
 
 A estimativa realizada apurou que, com a queda de preços da indústria doméstica nas vendas de magnésio metálico com variações entre 4,2% e 0,6%, associada a perda de participação da indústria doméstica no mercado brasileiro, o produtor nacional teria perda de, aproximadamente, US$ 280 mil, sendo este o mesmo valor da perda da arrecadação tarifária. Por outro lado, haveria elevação de bem-estar para os consumidores no valor de US$ 1,25 milhão, uma vez que parte do seu excedente seria elevado em razão de preços menores e de quantidades consumidas maiores pelas importações realizadas. Assim, conforme sumarizado no quadro acima, o resultado líquido para o bem-estar líquido seria positivo no montante de US$ 690 mil.
 

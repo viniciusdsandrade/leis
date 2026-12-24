@@ -35,7 +35,9 @@ CÓRNEA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 01 SC 03</p></td></tr><tr><td><p>II - membro: Pedro Felipe Mylla Boso, oftalmologista, CRM 20062.</p></td></tr></table>
+I - Nº do SNT 1 11 01 SC 03
+
+II - membro: Pedro Felipe Mylla Boso, oftalmologista, CRM 20062.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

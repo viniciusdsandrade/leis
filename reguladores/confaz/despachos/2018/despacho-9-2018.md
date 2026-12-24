@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Certa Sistemas Informatizados Ltda</p> </td> <td> <p>02.792.912/0001-79</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1262017, nome: SISBCPAF, versão:4.0, código MD5:</p> <p>B187500E61E201125C496CFDF47D6242 *SISBCPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Certa Sistemas Informatizados Ltda | 02.792.912/0001-79 | Laudo de Análise Funcional PAF-ECF número: POL1262017, nome: SISBCPAF, versão:4.0, código MD5:<br>B187500E61E201125C496CFDF47D6242 \*SISBCPAF |
 
 2\. Fundação Instituto Nacional de Telecomunicações – INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Unisys Brasil Ltda.</p> <p> </p> </td> <td> <p>33.426.420/0025-60</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0052017R1, nome: TPLinux_AT , versão: AT.13.c00 , código MD5:</p> <p>D58189B9EB80B3788D1A85CA463D93CD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda. | 33.426.420/0025-60 | Laudo de Análise Funcional PAF-ECF número: INA0052017R1, nome: TPLinux\_AT , versão: AT.13.c00 , código MD5:<br>D58189B9EB80B3788D1A85CA463D93CD |
 
 BRUNO PESSANHA NEGRIS

@@ -21,7 +21,38 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Marché du Film", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS INTERNACIONAIS 2019</p><p>MARCHÉ DU FILM</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Gullane Entretenimento SA</p></td></tr><tr><td><p>2</p></td><td><p>Mira Filmes Ltda. - ME</p></td></tr><tr><td><p>3</p></td><td><p>Ocean Produção de Filmes Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Estúdio Giz Produções Ltda. - ME</p></td></tr><tr><td><p>5</p></td><td><p>Bananeira Filmes Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Sancho Filmes Ltda.</p></td></tr><tr><td><p>7</p></td><td><p>Biônica Cinema e TV Ltda. - ME</p></td></tr><tr><td><p>8</p></td><td><p>Aquarela Produções Culturais Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda.</p></td></tr><tr><td><p>10</p></td><td><p>Bubbles Produções Artísticas Ltda.</p></td></tr><tr><td><p>11</p></td><td><p>Sombumbo Filmes Ltda. - ME</p></td></tr><tr><td><p>12</p></td><td><p>Fm Produções Ltda. EPP</p></td></tr><tr><td><p>13</p></td><td><p>Conspiração Filmes Entretenimento 3º Milênio Ltda.</p></td></tr><tr><td><p>14</p></td><td><p>Coala Produções Audiovisuais Ltda.</p></td></tr><tr><td><p>15</p></td><td><p>Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda.</p></td></tr><tr><td><p>16</p></td><td><p>Artesã Comunicação e Filmes Ltda. - ME</p></td></tr><tr><td><p>17</p></td><td><p>Red Studio Brasil Produção e Animação Ltda.</p></td></tr><tr><td><p>18</p></td><td><p>Arissas Multimidia Ltda.</p></td></tr><tr><td><p>19</p></td><td><p>OKNA Produções Culturais Ltda.</p></td></tr><tr><td><p>20</p></td><td><p>Tabuleiro Filmes Ltda. - ME</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Plano Seis Produções Cinematográficas Eireli - ME</p></td></tr><tr><td><p>2</p></td><td><p>Coisa de Cinema - Cinema e Vídeo Ltda - ME</p></td></tr><tr><td><p>3</p></td><td><p>Cisma Produções Cinematográficas, Eventos e Teatro Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Parnaioca Cinematográfica Ltda. - ME</p></td></tr><tr><td><p>5</p></td><td><p>Franco Produções, Filmes, Eventos e Promoções Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Sergio J Andrade</p></td></tr><tr><td><p>7</p></td><td><p>O Quadro Produçãoes Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>P&amp;M Distribuidora de Filmes</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS INTERNACIONAIS 2019<br>MARCHÉ DU FILM |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Gullane Entretenimento SA |
+| 2 | Mira Filmes Ltda. - ME |
+| 3 | Ocean Produção de Filmes Ltda. |
+| 4 | Estúdio Giz Produções Ltda. - ME |
+| 5 | Bananeira Filmes Ltda. |
+| 6 | Sancho Filmes Ltda. |
+| 7 | Biônica Cinema e TV Ltda. - ME |
+| 8 | Aquarela Produções Culturais Ltda. |
+| 9 | Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda. |
+| 10 | Bubbles Produções Artísticas Ltda. |
+| 11 | Sombumbo Filmes Ltda. - ME |
+| 12 | Fm Produções Ltda. EPP |
+| 13 | Conspiração Filmes Entretenimento 3º Milênio Ltda. |
+| 14 | Coala Produções Audiovisuais Ltda. |
+| 15 | Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda. |
+| 16 | Artesã Comunicação e Filmes Ltda. - ME |
+| 17 | Red Studio Brasil Produção e Animação Ltda. |
+| 18 | Arissas Multimidia Ltda. |
+| 19 | OKNA Produções Culturais Ltda. |
+| 20 | Tabuleiro Filmes Ltda. - ME |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Plano Seis Produções Cinematográficas Eireli - ME |
+| 2 | Coisa de Cinema - Cinema e Vídeo Ltda - ME |
+| 3 | Cisma Produções Cinematográficas, Eventos e Teatro Ltda. |
+| 4 | Parnaioca Cinematográfica Ltda. - ME |
+| 5 | Franco Produções, Filmes, Eventos e Promoções Ltda. |
+| 6 | Sergio J Andrade |
+| 7 | O Quadro Produçãoes Ltda. |
+| 8 | P&amp;M Distribuidora de Filmes |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

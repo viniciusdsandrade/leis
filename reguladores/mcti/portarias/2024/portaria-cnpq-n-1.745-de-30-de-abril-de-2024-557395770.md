@@ -23,7 +23,9 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para pesquisador estrangeiro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ralf Gerhard Britz</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Senckenberg Naturhistorische Sammlungen, Dresden, Alemanha.</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Ralf Gerhard Britz | Alemã | Senckenberg Naturhistorische Sammlungen, Dresden, Alemanha. |
 
 **Art. 3º** As atividades de coleta de dados científicos são autorizadas para a localidade de Flona Caxiuanã, Portel (PA), com autorização do Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio , SISBIO Nº 89416-2.
 

@@ -91,4 +91,20 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Paulo Roberto Rodrigues</p></td><td><p>CPF: 057.565.768-51</p></td></tr><tr><td><p>Responsável técnico: Rubens Brandt</p></td><td><p>CPF: 253.748.468-17</p></td></tr><tr><td><p>Contador: Regis Satoru Narita</p></td><td><p>CPF: 256.785.568-86</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>99.867.140,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>32.460.450,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.341.720,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>135.669.310,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>90.629.430,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>31.275.650,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.219.750,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>125.124.830,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2022 a 1º de janeiro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Paulo Roberto Rodrigues | CPF: 057.565.768-51 |
+| Responsável técnico: Rubens Brandt | CPF: 253.748.468-17 |
+| Contador: Regis Satoru Narita | CPF: 256.785.568-86 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 99.867.140,00 |
+| Serviços | 32.460.450,00 |
+| Outros | 3.341.720,00 |
+| Total (1) | 135.669.310,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 90.629.430,00 |
+| Serviços | 31.275.650,00 |
+| Outros | 3.219.750,00 |
+| Total (2) | 125.124.830,00 |
+| Período de execução do projeto: De 1º de maio de 2022 a 1º de janeiro de 2023. |  |

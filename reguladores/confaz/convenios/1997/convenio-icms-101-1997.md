@@ -225,13 +225,31 @@ Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 93/01, ef
 
 Cláusula primeira Ficam isentas do ICMS as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tbody><tr><td> <p>DISCRIMINAÇÃO</p> </td> <td> <p>CÓDIGO NBM/SH</p> </td> </tr><tr><td> <p>Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos</p> </td> <td> <p>8412.80.00</p> </td> </tr><tr><td> <p>Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP</p> </td> <td> <p>8413.81.00</p> </td> </tr><tr><td> <p>Aquecedores solares de água</p> </td> <td> <p>8419.19.10</p> </td> </tr><tr><td> <p>Gerador fotovoltaico de potência não superior a 750W</p> </td> <td> <p>8501.31.20</p> </td> </tr><tr><td> <p>Gerador fotovoltaico de potência superior a 750W mas não superior a 75kW</p> </td> <td> <p>8501.32.20</p> </td> </tr><tr><td> <p>Gerador fotovoltaico de potência superior a 75kW mas não superior a 375kW</p> </td> <td> <p>8501.33.20</p> </td> </tr><tr><td> <p>Gerador fotovoltaico de potência superior a 375Kw</p> </td> <td> <p>8501.34.20</p> </td> </tr><tr><td> <p>Aerogeradores de energia eólica</p> </td> <td> <p>8502.31.00</p> </td> </tr><tr><td> <p>Células solares não montadas</p> </td> <td> <p>8541.40.16</p> </td> </tr><tr><td> <p>Células solares em módulos ou painéis</p> </td> <td> <p>8541.40.32</p> </td> </tr></tbody></table>
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos | 8412.80.00 |
+| Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP | 8413.81.00 |
+| Aquecedores solares de água | 8419.19.10 |
+| Gerador fotovoltaico de potência não superior a 750W | 8501.31.20 |
+| Gerador fotovoltaico de potência superior a 750W mas não superior a 75kW | 8501.32.20 |
+| Gerador fotovoltaico de potência superior a 75kW mas não superior a 375kW | 8501.33.20 |
+| Gerador fotovoltaico de potência superior a 375Kw | 8501.34.20 |
+| Aerogeradores de energia eólica | 8502.31.00 |
+| Células solares não montadas | 8541.40.16 |
+| Células solares em módulos ou painéis | 8541.40.32 |
 
 Redação anterior dada ao caput e à tabela da cláusula primeira pelo Conv. ICMS 61/00, efeitos de 25.10.00 a 21.10.01.
 
 Cláusula primeira Ficam isentas do ICMS as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tbody><tr><td> <p>DISCRIMINAÇÃO</p> </td> <td> <p>CÓDIGO NBM/SH</p> </td> </tr><tr><td> <p>Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos</p> </td> <td> <p><br> 8412.80.00</p> </td> </tr><tr><td> <p>Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP</p> </td> <td> <p><br> 8413.81.00</p> </td> </tr><tr><td> <p>Aquecedores solares de água</p> </td> <td> <p>8419.19.10</p> </td> </tr><tr><td> <p>Gerador fotovoltaico de potência não superior a 750W</p> </td> <td> <p>8501.31.20</p> </td> </tr><tr><td> <p>Aerogeradores de energia eólica</p> </td> <td> <p>8502.31.00</p> </td> </tr><tr><td> <p>Células solares não montadas</p> </td> <td> <p>8541.40.16</p> </td> </tr></tbody></table>
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos | 8412.80.00 |
+| Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP | 8413.81.00 |
+| Aquecedores solares de água | 8419.19.10 |
+| Gerador fotovoltaico de potência não superior a 750W | 8501.31.20 |
+| Aerogeradores de energia eólica | 8502.31.00 |
+| Células solares não montadas | 8541.40.16 |
 
 **Parágrafo único** O benefício previsto no caput somente se aplica aos equipamentos que forem isentos ou tributados à alíquota zero do Imposto sobre Produtos Industrializados.
 
@@ -239,13 +257,23 @@ Redação anterior dada ao “caput” e à tabela da cláusula primeira pelo Co
 
 Cláusula primeira Ficam isentas do ICMS as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tbody><tr><td> <p>DISCRIMINAÇÃO</p> </td> <td> <p>CÓDIGO NBM/SH</p> </td> </tr><tr><td> <p>Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos</p> </td> <td> <p> </p> <p> </p> <p>8412.80.00</p> </td> </tr><tr><td> <p>Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP</p> </td> <td> <p> </p> <p> </p> <p>8413.81.00</p> </td> </tr><tr><td> <p>Aquecedores solares de água</p> </td> <td> <p>8419.19.10</p> </td> </tr><tr><td> <p>Gerador fotovoltáico de potência não superior a 750W</p> </td> <td> <p>8501.31.20</p> </td> </tr><tr><td> <p>Aerogeradores de energia eólica</p> </td> <td> <p>8502.31.00</p> </td> </tr></tbody></table>
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos | 8412.80.00 |
+| Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP | 8413.81.00 |
+| Aquecedores solares de água | 8419.19.10 |
+| Gerador fotovoltáico de potência não superior a 750W | 8501.31.20 |
+| Aerogeradores de energia eólica | 8502.31.00 |
 
 Redação original do caput e da sua tabela, efeitos de 02.01.98 a 13.07.98.
 
 Cláusula primeira Ficam isentas do ICMS as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tbody><tr><td> <p>DISCRIMINAÇÃO</p> </td> <td> <p>CÓDIGO NBM/SH</p> </td> </tr><tr><td> <p>Aquecedores solares de água</p> </td> <td> <p>8419.19.10</p> </td> </tr><tr><td> <p>Módulos fotovoltáicos, aerogeradores para conversão da energia dos ventos em energia elétrica e seus respectivos acessórios, incluindo reguladores, controladores, inversores e retificadores, motores fotovoltáicos e geradores elétricos fotovoltáicos.</p> </td> <td> <p> </p> <p> </p> <p> </p> <p>8501</p> </td> </tr><tr><td> <p>Aerogeradores para conversão da energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos e motores de vento</p> </td> <td> <p> </p> <p> </p> <p>8412.80.00</p> </td> </tr></tbody></table>
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Aquecedores solares de água | 8419.19.10 |
+| Módulos fotovoltáicos, aerogeradores para conversão da energia dos ventos em energia elétrica e seus respectivos acessórios, incluindo reguladores, controladores, inversores e retificadores, motores fotovoltáicos e geradores elétricos fotovoltáicos. | 8501 |
+| Aerogeradores para conversão da energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos e motores de vento | 8412.80.00 |
 
 Redação original, efeitos de 02.01.98 a 24.10.00.
 

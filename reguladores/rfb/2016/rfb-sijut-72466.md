@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72466/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72466/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72466"
-sha256_texto: "022921d13339cd80cadd376a14b1796f143c34be7776879647420bc16b639278"
+sha256_texto: "81a45ebbc05c852687f55f9a36b0c4e667195e88ec7c682b813f42176736658d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 2, de 23 de março de 2016
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ – RJ, no uso das atribuiçõ
 
 Artigo 1~~º~~ Incluir no Registro de Ajudante de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			ANDRE HENRIQUES AZEVEDO</p>  		</td>  		<td>  			<p>030.713.607-89</p>  		</td>  		<td>  			<p>10074.721644/2014-39</p>  		</td>  	</tr>  </table>
+| Interessado | CPF | Processo |
+| --- | --- | --- |
+| MARCOS ANDRE HENRIQUES AZEVEDO | 030.713.607-89 | 10074.721644/2014-39 |
 
 Artigo 2~~º~~ Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

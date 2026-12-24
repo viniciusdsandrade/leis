@@ -33,7 +33,9 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CXLVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 65, de 23 de junho de 2020, publicada no D.O.U. de 25 de junho de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3904.10.20</p></td><td rowspan="1" colspan="1"><p>Obtido por processo de emulsão</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>12.000 toneladas</p></td><td rowspan="1" colspan="1"><p>26/07/2020 a 25/07/2021</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3904.10.20 | Obtido por processo de emulsão | 2% | 12.000 toneladas | 26/07/2020 a 25/07/2021 |
 
 a) uma parcela de 9.600 toneladas, correspondente a 80% (oitenta por cento) da cota global, será distribuída de acordo com a proporção, em quilogramas, das importações do produto realizadas pelas empresas interessadas, em relação à quantidade total importada pelo Brasil, desse produto, no período de julho de 2017 a junho de 2020, excluindo as importações amparadas por acordos comerciais, e contemplará as empresas que tenham importado, no período pesquisado, quantidade igual ou superior a 3,0% (três por cento) do total;
 

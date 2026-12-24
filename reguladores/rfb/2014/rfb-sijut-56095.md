@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56095/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56095/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56095"
-sha256_texto: "d5139d09a98d97da3b92cb56499b4a589c158a17d5781e976ea440437ae80ff9"
+sha256_texto: "38a157c0658622b5805075772604d4b25594d7006d82a8b3faf85799bbe36f83"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SJC nº 92, de 9 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DOS CAMPOS, no uso das atr
 
 **Art. 1º** Cancelar a Certidão "Positiva com Efeitos de Negativa de Débitos - CPD/EN" abaixo relacionada, liberada pela Agência da Receita Federal do Brasil em Mogi das Cruzes em cumprimento à liminar constante dos autos da ação cautelar nº 0002345-57.2014.403.6133 em trâmite na 1ª Vara Federal de Mogi das Cruzes, em nome da SOCIEDADE EDUCACIONAL BRAZ CUBAS LTDA., CNPJ nº 52.556.412/0001-06, em razão do provimento do Agravo de Instrumento interposto pela União no Tribunal Regional Federal da 3ª Região sob nº 0020754-50.2014.4.03.0000/SP, com efeito suspensivo, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>ITENS</p>  		</td>  		<td>  			<p>TIPO  			DE CERTIDÃO</p>  		</td>  		<td>  			<p>CPD-EN  			Nº</p>  		</td>  		<td>  			<p>DATAS  			DE EXPEDIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>Previdenciária</p>  		</td>  		<td>  			<p>224222014-88888412</p>  		</td>  		<td>  			<p>03/09/2014</p>  		</td>  	</tr>  </table>
+| ITENS | TIPO DE CERTIDÃO | CPD-EN Nº | DATAS DE EXPEDIÇÃO |
+| --- | --- | --- | --- |
+| 1 | Previdenciária | 224222014-88888412 | 03/09/2014 |
 
 **Art. 2º** A contar de 08/09/2014, data da publicação do referido Agravo no Diário Eletrônico da Justiça Federal da 3ª Região, fica cancelado os efeitos da certidão discriminada no artigo anterior, devendo ser recusada por qualquer instituição pública ou privada à qual venha a ser apresentada.
 

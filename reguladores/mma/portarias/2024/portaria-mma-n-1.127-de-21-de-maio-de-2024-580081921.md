@@ -21,7 +21,9 @@ O DIRETOR DO DEPARTAMENTO DE EDUCAÇÃO AMBIENTAL E CIDADANIA DO MINISTÉRIO DO 
 
 Art 1º Autorizar a instituição mencionada abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Transferegov) no instrumento de ajuste firmado com a União, por intermédio do Ministério do Meio Ambiente e Mudança do Clima, com base em prévia análise técnica sobre a necessidade de medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>Nº Termo de Fomento (Transferegov)</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Limite OBTV ao Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Gestão, Educação, Tecnologia e Inovação - INGETI (10.438.451/0001-69)</p></td>      <td rowspan="1" colspan="1"><p>962136/2024</p></td>      <td rowspan="1" colspan="1"><p>02000.005419/2024-69</p></td>      <td rowspan="1" colspan="1"><p>126.764,40</p></td>     </tr>    </tbody>   </table>
+| Convenente (CNPJ) | Nº Termo de Fomento (Transferegov) | Processo | Valor Limite OBTV ao Convenente (R$) |
+| --- | --- | --- | --- |
+| Instituto Nacional de Gestão, Educação, Tecnologia e Inovação - INGETI (10.438.451/0001-69) | 962136/2024 | 02000.005419/2024-69 | 126.764,40 |
 
 Art 2º Esta Portaria entra em vigor na data de sua publicação.
 

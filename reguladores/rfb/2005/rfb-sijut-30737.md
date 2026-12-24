@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30737/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30737/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30737"
-sha256_texto: "9e749eeaf31bc77d4ce4abe99125f100c57149be8540ba54a28cedd76145e131"
+sha256_texto: "abea9e5f9cc70d76b079e84312bdd03917b668d864de80df8aa34fb10fb7f7eb"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 4510, de 10 de outubro de 2005
@@ -27,7 +27,14 @@ O SECRETÁRIO-GERAL DA RECEITA FEDERAL DO BRASIL, no uso de suas atribuições, 
 
 Unidade Jurisdicionante Denominação do Município De Para 4ª Região Fiscal ARF-Assu (RN) Espírito Santo do Oeste Paraú 6ª Região Fiscal DRF-Governador Valadares (MG) Itabirinha de Mantena Itabirinha
 
-<table>   <tbody><tr>    <td>    <p>Unidade    Jurisdicionante </p>      </td>    <td colspan="2">    <p>Denominação    do Município </p>      </td>     </tr>   <tr>    <td>    <p> </p>      </td>    <td>    <p>De </p>      </td>     <td>    <p>Para </p>      </td>    </tr>   <tr>    <td>    <p>4<del>ª</del>     Região Fiscal </p>      </td>    <td>    <p> </p>      </td>    <td>    <p> </p>      </td>     </tr>   <tr>    <td>    <p>ARF-Assu (RN) </p>      </td>    <td>    <p>Espírito    Santo do Oeste </p>      </td>     <td>    <p>Paraú </p>      </td>    </tr>   <tr>    <td>    <p>6<del>ª</del>     Região Fiscal </p>      </td>    <td>    <p> </p>      </td>    <td>    <p> </p>      </td>     </tr>   <tr>    <td>    <p>DRF-Governador    Valadares (MG) </p>      </td>    <td>    <p>Itabirinha    de Mantena </p>      </td>     <td>    <p>Itabirinha    </p>           </td>    </tr>  </tbody></table>
+<table>
+<tr><td>Unidade Jurisdicionante</td><td colspan="2">Denominação do Município</td></tr>
+<tr><td></td><td>De</td><td>Para</td></tr>
+<tr><td>4<del>ª</del> Região Fiscal</td><td></td><td></td></tr>
+<tr><td>ARF-Assu (RN)</td><td>Espírito Santo do Oeste</td><td>Paraú</td></tr>
+<tr><td>6<del>ª</del> Região Fiscal</td><td></td><td></td></tr>
+<tr><td>DRF-Governador Valadares (MG)</td><td>Itabirinha de Mantena</td><td>Itabirinha</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

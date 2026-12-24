@@ -32,31 +32,60 @@ Os representantes das unidades federadas signatárias doProtocolo ICMS41/06 medi
 
 1\. TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>    <p>     NÚMERO    </p>   </td>   <td>    <p>     DATA DA EMISSÃO    </p>   </td>   <td>    <p>     FINALIDADE (homologação ou revisão)    </p>   </td>   <td>    <p>     LEGISLAÇÃO APLICÁVEL    </p>   </td>   <td>    <p>     LAUDO DE HARWRE, SE FOR O CASO (órgão técnico e  número)    </p>   </td>  </tr><tr><td>    <p>     020/2008    </p>   </td>   <td>    <p>     27/10/2008                  </p><p></p>                  </td>   <td>    <p>     Revisão    </p>   </td>   <td>    <p>     Convênio ICMS 85/01    </p>   </td>   <td>    <p>     CenPRA-ECF 021/2005    </p>   </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (homologação ou revisão) | LEGISLAÇÃO APLICÁVEL | LAUDO DE HARWRE, SE FOR O CASO (órgão técnico e número) |
+| --- | --- | --- | --- | --- |
+| 020/2008 | 27/10/2008 | Revisão | Convênio ICMS 85/01 | CenPRA-ECF 021/2005 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="3">    <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">    <p>     SOFTWARE BÁSICO    </p>   </td>  </tr><tr><td>    <p>     TIPO    </p>   </td>   <td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     VERSÃO    </p>   </td>   <td>    <p>     CHECKSUM    </p>   </td>   <td>    <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td>    <p>     ECF-IF    </p>   </td>   <td>    <p>           IBM      </p><p></p>            </td>   <td>    <p>           4610-KR4      </p><p></p>            </td>   <td>    <p>     01.03.03    </p>   </td>   <td>    <p>     48E9    </p>   </td>   <td>    <p>     UV EPROM, 27C040 ou equivalente, com 512 KB                      </p>   </td>  </tr><tr><td colspan="6">    <p>     Autenticações do Software Básico através de  algoritmos com função de hash obtidos com a utilização do programa Hexa    </p>    <p>                            Workshop:      </p><p></p>             <p>           MD5  : E0FBB0928B49F196EBDC6E38AF1FEAE5      </p><p></p>             <p>           SHA1:  6FBD3DB92C71FF47B72EC3D8C37C634112457A89      </p><p></p>            </td>  </tr><tr><td colspan="6">    <p>     O código nacional de identificação de equipamento  ecf (cniee) para este modelo e versão de software básico é: 18.01.04    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td>ECF-IF</td><td>IBM</td><td>4610-KR4</td><td>01.03.03</td><td>48E9</td><td>UV EPROM, 27C040 ou equivalente, com 512 KB</td></tr>
+<tr><td colspan="6">Autenticações do Software Básico através de algoritmos com função de hash obtidos com a utilização do programa Hexa<br>Workshop:<br>MD5 : E0FBB0928B49F196EBDC6E38AF1FEAE5<br>SHA1: 6FBD3DB92C71FF47B72EC3D8C37C634112457A89</td></tr>
+<tr><td colspan="6">O código nacional de identificação de equipamento ecf (cniee) para este modelo e versão de software básico é: 18.01.04</td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃODO EQUIPAMENTO:
 
-<table><tr><td>    <p>     FORMATAÇAO GERAL:    </p>    <p>     FFMMAALLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Onze caracteres alfanuméricos    </p>   </td>  </tr><tr><td>    <p>           FF  (COD. FABRICANTE):      </p><p></p>            </td>   <td>    <p>           IB      </p><p></p>            </td>  </tr><tr><td>    <p>           MM  (MODELO):      </p><p></p>            </td>   <td>    <p>     01    </p>   </td>  </tr><tr><td>    <p>     AA    </p>   </td>   <td>    <p>     ANO DE FABRICAÇÃO DO EQUIPAMENTO    </p>   </td>  </tr><tr><td>    <p>     LLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Caracteres seqüenciais livres atribuídos pelo  fabricante    </p>   </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL | Onze caracteres alfanuméricos |
+| --- | --- |
+| FF (COD. FABRICANTE): | IB |
+| MM (MODELO): | 01 |
+| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>    <p>     RAZÃO SOCIAL    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)    </p>   </td>  </tr><tr><td>    <p>     IBM BRASIL INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.    </p>   </td>   <td>    <p>     33.372.251/0001-56    </p>   </td>   <td>    <p>     81.213.534 (RJ)    </p>   </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
+| IBM BRASIL INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA. | 33.372.251/0001-56 | 81.213.534 (RJ) |
 
 4\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWAREBÁSICO:
 
-<table><tr><td>    <p>     ITEM    </p>   </td>   <td>    <p>     CARACTERISTICAS    </p>   </td>   <td>    <p>     SITUAÇÃO    </p>   </td>  </tr><tr><td>    <p>     4.1.    </p>   </td>   <td>    <p>     Cupom Fiscal para registro de prestação de serviço  de transporte de passageiro    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr><tr><td>    <p>     4.2.    </p>   </td>   <td>    <p>     Autenticação    </p>   </td>   <td>    <p>     Sim    </p>   </td>  </tr><tr><td>    <p>     4.3.    </p>   </td>   <td>    <p>     Impressão de cheque    </p>   </td>   <td>    <p>     Sim    </p>   </td>  </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 4.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 4.2. | Autenticação | Sim |
+| 4.3. | Impressão de cheque | Sim |
 
 4.1 OPERAÇÃO DE CANCELAMENTOS
 
-<table><tr><td colspan="14">    <p>     CANCELAMENTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     CUPOM EMITIDO    </p>   </td>   <td colspan="2">    <p>     CUPOM EM EMISSÃO    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃOACRÉSCIMO           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>     OPERAÇÃO    </p>    <p>     DESCONTO           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>     OPERAÇÃO ACRÉSCIMO           SUBTOTAL      </p><p></p>            </td>   <td colspan="2">    <p>     OPERAÇÃODESCONTO    </p>    <p>     SUBTOTAL           </p><p></p>            </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃOACRÉSCIMO ITEM</td><td colspan="2">OPERAÇÃO<br>DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRÉSCIMO SUBTOTAL</td><td colspan="2">OPERAÇÃODESCONTO<br>SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+</table>
 
 4.2 OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS
 
-<table><tr><td colspan="4">    <p>     ACRÉSCIMOS    </p>   </td>   <td colspan="4">    <p>     DESCONTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>           SUBTOTAL      </p><p></p>            </td>   <td colspan="2">    <p>           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>           SUBTOTAL             </p><p></p>                  </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim           </p><p></p>            </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim                  </p><p></p>                  </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim                  </p><p></p>                  </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+</table>
 
 5\. TOTALIZADORES:
 
@@ -72,35 +101,56 @@ As identificações textuais e siglas dos indicadoresobedecem as disposições d
 
 8\. SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADORGERAL (GT):
 
-<table><tr><td>    <p>     SIMBOLO:    </p>   </td>   <td>    <p>          </p>   </td>   <td>    <p>     LOCAL DE IMPRESSÃO NO CUPOM FISCAL:    </p>   </td>   <td>    <p>     Junto e após o valor do item    </p>   </td>  </tr></table>
+| SIMBOLO: | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | Junto e após o valor do item |
+| --- | --- | --- |
 
 9\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
 9.1 SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>    <p>     QTDE DE LACRES    </p>   </td>   <td>    <p>     LOCALIZAÇÃO E FIXAÇÃO    </p>   </td>  </tr><tr><td>    <p>     01 EXTERNO    </p>   </td>   <td>    <p>     Implementado através de sistema de lacração  constituído por dois pinos metálicos com furo transversal na extremidade  oposta à cabeça, uma plaqueta metálica retangular, com dois furos, e um par  de furos localizado no centro da face traseira do gabinete do equipamento,  sendo um dos furos situado no mecanismo impressor e o outro na base fiscal.    </p>    <p>     Os pinos são inseridos nos mencionados furos da  face traseira do equipamento, de modo que a cabeça de cada pino fique voltada  à parte interna do gabinete.    </p>    <p>     Após o acoplamento da base fiscal ao mecanismo  impressor, a placa metálica é encaixada nos pinos e, através dos furos desses  pinos, é aplicada a haste para instalação de um lacre.           </p><p></p>            </td>  </tr><tr><td>    <p>     02 INTERNO    </p>   </td>   <td>    <p>     UM sobre invólucro plástico que envolve a EPROM  que contém o software básico através de pino plástico perfurado e UM sobre a  placa controladora fiscal fixando o invólucro plástico que contém o  dispositivo de MFD.    </p>   </td>  </tr></table>
+| QTDE DE LACRES | LOCALIZAÇÃO E FIXAÇÃO |
+| --- | --- |
+| 01 EXTERNO | Implementado através de sistema de lacração constituído por dois pinos metálicos com furo transversal na extremidade oposta à cabeça, uma plaqueta metálica retangular, com dois furos, e um par de furos localizado no centro da face traseira do gabinete do equipamento, sendo um dos furos situado no mecanismo impressor e o outro na base fiscal.<br>Os pinos são inseridos nos mencionados furos da face traseira do equipamento, de modo que a cabeça de cada pino fique voltada à parte interna do gabinete.<br>Após o acoplamento da base fiscal ao mecanismo impressor, a placa metálica é encaixada nos pinos e, através dos furos desses pinos, é aplicada a haste para instalação de um lacre. |
+| 02 INTERNO | UM sobre invólucro plástico que envolve a EPROM que contém o software básico através de pino plástico perfurado e UM sobre a placa controladora fiscal fixando o invólucro plástico que contém o dispositivo de MFD. |
 
 9.2 PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>    <p>           MATERIAL      </p><p></p>            </td>   <td>    <p>           FIXAÇÃO      </p><p></p>            </td>   <td>    <p>           LOCALIZAÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           Alumínio      </p><p></p>            </td>   <td>    <p>           Rebitada      </p><p></p>            </td>   <td>    <p>           Posição  lateral direita do gabinete do ECF      </p><p></p>            </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Alumínio | Rebitada | Posição lateral direita do gabinete do ECF |
 
 9.3 MECANISMO IMPRESSOR:
 
-<table><tr><td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     COLUNAS    </p>   </td>   <td>    <p>     ALIMENTAÇÃO DE PAPEL    </p>   </td>  </tr><tr><td>    <p>     IBM           </p><p></p>            </td>   <td>    <p>     4610-TI4           </p><p></p>            </td>   <td>    <p>     Térmico e matricial    </p>   </td>   <td>    <p>     48    </p>   </td>   <td>    <p>     Sensor de ausência de papel do tipo óptico    </p>   </td>  </tr></table>
+| MARCA | MODELO | TIPO | COLUNAS | ALIMENTAÇÃO DE PAPEL |
+| --- | --- | --- | --- | --- |
+| IBM | 4610-TI4 | Térmico e matricial | 48 | Sensor de ausência de papel do tipo óptico |
 
 9.4 MEMÓRIA FISCAL:
 
-<table><tr><td>    <p>     TIPO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>  </tr><tr><td>    <p>     OTP PROM    </p>   </td>   <td>    <p>     27C4001 ou equivalente    </p>   </td>   <td>    <p>     512 KB    </p>   </td>   <td>    <p>     NÃO    </p>   </td>  </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP PROM | 27C4001 ou equivalente | 512 KB | NÃO |
 
 9.5 MEMÓRIA DE FITA-DETALHE:
 
-<table><tr><td>    <p>     CAPACIDADE:    </p>   </td>   <td>    <p>     VARIÁVEL DE 8 A 32 MB    </p>   </td>  </tr></table>
+| CAPACIDADE: | VARIÁVEL DE 8 A 32 MB |
+| --- | --- |
 
 9.6 PORTAS
 
 9.6.1. PLACA CONTROLADORA :
 
-<table><tr><td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     LOCAL    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     FUNÇÃO    </p>   </td>  </tr><tr><td>    <p>     CN1    </p>   </td>   <td>    <p>     interno    </p>   </td>   <td>    <p>     barra de                      pinos 1x5    </p>   </td>   <td>    <p>     alimentação para mecanismo impressor    </p>   </td>  </tr><tr><td>    <p>     CN2    </p>   </td>   <td>    <p>     interno    </p>   </td>   <td>    <p>     não instalado    </p>   </td>   <td>    <p>     expansão de memória (não utilizado)    </p>   </td>  </tr><tr><td>    <p>     CN3    </p>   </td>   <td>    <p>     interno    </p>   </td>   <td>    <p>     barra de pinos 2x20    </p>   </td>   <td>    <p>     conexão com a Memória de Fita-detalhe (MFD)    </p>   </td>  </tr><tr><td>    <p>     CN4    </p>   </td>   <td>    <p>     interno    </p>   </td>   <td>    <p>     barra de pinos 2x20    </p>   </td>   <td>    <p>     conexão com a Memória Fiscal (MF)    </p>   </td>  </tr><tr><td>    <p>     J1    </p>   </td>   <td>    <p>     externo    </p>   </td>   <td>    <p>     DB-fêmea    </p>   </td>   <td>    <p>     interface serial do FISCO    </p>   </td>  </tr><tr><td>    <p>     J2    </p>   </td>   <td>    <p>     externo    </p>   </td>   <td>    <p>     DB-fêmea    </p>   </td>   <td>    <p>     interface serial do aplicativo / usuário    </p>   </td>  </tr><tr><td>    <p>     J3    </p>   </td>   <td>    <p>     externo    </p>   </td>   <td>    <p>     conector retangular de 3 pinos    </p>   </td>   <td>    <p>     entrada de alimentação da fonte externa    </p>   </td>  </tr><tr><td>    <p>     J18    </p>   </td>   <td>    <p>     interno    </p>   </td>   <td>    <p>     barra de pinos 1x6    </p>   </td>   <td>    <p>     interface serial do mecanismo impressor    </p>   </td>  </tr><tr><td>    <p>     J27    </p>   </td>   <td>    <p>     interno    </p>   </td>   <td>    <p>     barra de pinos 1x3    </p>   </td>   <td>    <p>     ativação do modo de intervenção técnica                      (pinos 1 e 2 desconectados)    </p>   </td>  </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| CN1 | interno | barra de pinos 1x5 | alimentação para mecanismo impressor |
+| CN2 | interno | não instalado | expansão de memória (não utilizado) |
+| CN3 | interno | barra de pinos 2x20 | conexão com a Memória de Fita-detalhe (MFD) |
+| CN4 | interno | barra de pinos 2x20 | conexão com a Memória Fiscal (MF) |
+| J1 | externo | DB-fêmea | interface serial do FISCO |
+| J2 | externo | DB-fêmea | interface serial do aplicativo / usuário |
+| J3 | externo | conector retangular de 3 pinos | entrada de alimentação da fonte externa |
+| J18 | interno | barra de pinos 1x6 | interface serial do mecanismo impressor |
+| J27 | interno | barra de pinos 1x3 | ativação do modo de intervenção técnica (pinos 1 e 2 desconectados) |
 
 10\. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS:
 
@@ -224,6 +274,17 @@ b) até 31/07/2009, caso não ocorra o momento anterior;
 
 12\. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DOPROTOCOLO ICMS 41/06 INTEGRANTES DA EQUIPE DE ANÁLISE FUNCIONAL:
 
-<table><tr><td colspan="2">    <p>     COORDENADOR OPERACIONAL    </p>   </td>  </tr><tr><td>    <p>     NOME: Sergio Leal Teixeira    </p>   </td>   <td>    <p>     UF: SE    </p>   </td>  </tr><tr><td colspan="2">    <p>     ANALISADORES    </p>   </td>  </tr><tr><td>    <p>     NOME: Araken Dantas Oliveira Santos    </p>   </td>   <td>    <p>     UF: SE    </p>   </td>  </tr><tr><td>    <p>     NOME: Eduardo Calisto Ribeiro    </p>   </td>   <td>    <p>     UF: PB    </p>   </td>  </tr><tr><td>    <p>     NOME: Eduardo Hoy    </p>   </td>   <td>    <p>     UF: RS    </p>   </td>  </tr><tr><td>    <p>     NOME: José Ricardo Poderoso    </p>   </td>   <td>    <p>     UF: SE    </p>   </td>  </tr><tr><td colspan="2">    <p>     REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL    </p>   </td>  </tr><tr><td colspan="2">    <p>     NOME: Alexandre Rodrigues Talarico    </p>    <p>     CPF: 120.550.638-12    </p>    <p>     CARGO OU FUNÇÃO: Gerente de Produto    </p>    <p>     NOME: Alexandre da Silva Rios    </p>    <p>     CPF: 718.802.759-53    </p>    <p>     CARGO OU FUNÇÃO: Engenheiro    </p>   </td>  </tr><tr><td colspan="2">    <p>     Local e data da análise: Sergipe/SE, 17 de outubro  de 2008.    </p>    <p>           </p><p></p>        <p>     Assinatura do Coordenador Operacional:    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2">COORDENADOR OPERACIONAL</td></tr>
+<tr><td>NOME: Sergio Leal Teixeira</td><td>UF: SE</td></tr>
+<tr><td colspan="2">ANALISADORES</td></tr>
+<tr><td>NOME: Araken Dantas Oliveira Santos</td><td>UF: SE</td></tr>
+<tr><td>NOME: Eduardo Calisto Ribeiro</td><td>UF: PB</td></tr>
+<tr><td>NOME: Eduardo Hoy</td><td>UF: RS</td></tr>
+<tr><td>NOME: José Ricardo Poderoso</td><td>UF: SE</td></tr>
+<tr><td colspan="2">REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL</td></tr>
+<tr><td colspan="2">NOME: Alexandre Rodrigues Talarico<br>CPF: 120.550.638-12<br>CARGO OU FUNÇÃO: Gerente de Produto<br>NOME: Alexandre da Silva Rios<br>CPF: 718.802.759-53<br>CARGO OU FUNÇÃO: Engenheiro</td></tr>
+<tr><td colspan="2">Local e data da análise: Sergipe/SE, 17 de outubro de 2008.<br>Assinatura do Coordenador Operacional:</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

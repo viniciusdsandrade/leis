@@ -23,6 +23,24 @@ Homologar o resultado final de aprovados no XX CURSO DE FORMAÇÃO PROFISSIONAL 
 
 Aprovados em situação REGULAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1. ADRIELLE SANTOS FONTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2. CAIO ROCHA DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3. EMERSON SILVA SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4. EZEQUIAS HOLANDA FERREIRA DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5. HENRIQUE LUEDKE BIESDORF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6. IGOR CARRAZZONI SILVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>7. ISABELLE KARINE VIEIRA GONCALVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8. ISAC MARINHO DIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9. JACSON GLUZEZAK</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10. JESSICA DO CARMO RIVAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>11. MANUELLA CECILIA LINHARES DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>12. MATHEUS MEIRELLES TERRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13. RAFAELA NUNES BONACORSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>14. RODRIGO DE ALMEIDA OLIVEIRA PEIXOTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15. ROMENA SANGLARD SILVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16. TELMO GABRIEL DE JESUS TORRES DE MELO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17.</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS HAMMOUD CARLOS</p></td>     </tr>    </tbody>   </table>
+| Nº | NOME |
+| --- | --- |
+|  | 1. ADRIELLE SANTOS FONTES |
+|  | 2. CAIO ROCHA DA SILVA |
+|  | 3. EMERSON SILVA SANTOS |
+|  | 4. EZEQUIAS HOLANDA FERREIRA DA SILVA |
+|  | 5. HENRIQUE LUEDKE BIESDORF |
+|  | 6. IGOR CARRAZZONI SILVEIRA |
+|  | 7. ISABELLE KARINE VIEIRA GONCALVES |
+|  | 8. ISAC MARINHO DIAS |
+|  | 9. JACSON GLUZEZAK |
+|  | 10. JESSICA DO CARMO RIVAS |
+|  | 11. MANUELLA CECILIA LINHARES DA SILVA |
+|  | 12. MATHEUS MEIRELLES TERRA |
+|  | 13. RAFAELA NUNES BONACORSO |
+|  | 14. RODRIGO DE ALMEIDA OLIVEIRA PEIXOTO |
+|  | 15. ROMENA SANGLARD SILVEIRA |
+|  | 16. TELMO GABRIEL DE JESUS TORRES DE MELO |
+| 17. | VINICIUS HAMMOUD CARLOS |
 
 UMBERTO RAMOS RODRIGUES

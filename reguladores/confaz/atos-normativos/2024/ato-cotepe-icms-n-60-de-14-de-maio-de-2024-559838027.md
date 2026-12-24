@@ -29,7 +29,12 @@ I - o item 9 ao campo referente ao Estado do Espírito Santo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>34.274.233/0040-00</p></td>      <td rowspan="1" colspan="1"><p>080.269.26-5</p></td>      <td rowspan="1" colspan="1"><p>VIBRA ENERGIA S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>9</td><td>ES</td><td>34.274.233/0040-00</td><td>080.269.26-5</td><td>VIBRA ENERGIA S.A.</td></tr>
+</table>
 
 ";
 
@@ -37,7 +42,12 @@ II - o item 7 ao campo referente ao Estado de Santa Catarina:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>24.360.766/0003-07</p></td>      <td rowspan="1" colspan="1"><p>26.268.926-0</p></td>      <td rowspan="1" colspan="1"><p>NFE POWER LATAM PARTICIPACOES E COMERCIO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SANTA CATARINA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>7</td><td>SC</td><td>24.360.766/0003-07</td><td>26.268.926-0</td><td>NFE POWER LATAM PARTICIPACOES E COMERCIO LTDA</td></tr>
+</table>
 
 ".
 

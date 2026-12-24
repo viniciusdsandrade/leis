@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CLII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 88, de 14 de setembro de 2020, publicada no D.O.U. de 15 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2207.10.10</p></td><td rowspan="1" colspan="1"><p>Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico)</p></td><td rowspan="1" colspan="1"><p>0 %</p></td><td rowspan="1" colspan="1"><p>187.500.000 litros</p></td><td rowspan="1" colspan="1"><p>16/09/2020 a 14/12/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>2207.20.11</p></td><td rowspan="1" colspan="1"><p>Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico)</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2207.10.10 | Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico) | 0 % | 187.500.000 litros | 16/09/2020 a 14/12/2020 |
+| 2207.20.11 | Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico) |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

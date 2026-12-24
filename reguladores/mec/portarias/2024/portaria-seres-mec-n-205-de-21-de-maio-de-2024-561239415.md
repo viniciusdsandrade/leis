@@ -29,4 +29,6 @@ MARTA ABRAMO
 
 (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201930336</p></td>      <td rowspan="1" colspan="1"><p>ADMINISTRAÇÃO (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DE DIREITO DE ITÚ</p></td>      <td rowspan="1" colspan="1"><p>OSAC - ORGANIZACAO SOROCABANA DE ASSISTENCIA E CULTURA LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr></tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 201930336 | ADMINISTRAÇÃO (Bacharelado) | 300 | FACULDADE DE DIREITO DE ITÚ | OSAC - ORGANIZACAO SOROCABANA DE ASSISTENCIA E CULTURA LTDA. |

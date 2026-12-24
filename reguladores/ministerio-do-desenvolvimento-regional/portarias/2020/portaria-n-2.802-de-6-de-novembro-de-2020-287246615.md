@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Casa Nova</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>773</p></td>      <td rowspan="1" colspan="1"><p>25/09/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010001/2020-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Cáceres</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>527</p></td>      <td rowspan="1" colspan="1"><p>05/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.009996/2020-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Catanduvas</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>2.640</p></td>      <td rowspan="1" colspan="1"><p>14/08/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010016/2020-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Pinhão</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>086</p></td>      <td rowspan="1" colspan="1"><p>14/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010004/2020-03</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Casa Nova | Estiagem - 1.4.1.1.0 | 773 | 25/09/2020 | 59051.010001/2020-61 |
+| MT | Cáceres | Estiagem - 1.4.1.1.0 | 527 | 05/10/2020 | 59051.009996/2020-18 |
+| SC | Catanduvas | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 2.640 | 14/08/2020 | 59051.010016/2020-20 |
+| SE | Pinhão | Estiagem - 1.4.1.1.0 | 086 | 14/10/2020 | 59051.010004/2020-03 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

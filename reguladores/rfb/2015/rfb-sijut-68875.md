@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68875/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68875/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68875"
-sha256_texto: "117aef3350593654a6fbd7bc781ff4d2dd809017f84cac74679560a9fa287b98"
+sha256_texto: "f5e5d8b1cc1143f9ff865ac6fab4e4e3086b8c4525891346ee3cb61e74608c8a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 18, de 22 de outubro de 2015
@@ -25,7 +25,13 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAPHAEL  			SORES FELIX</p>  		</td>  		<td>  			<p>600.439.843-80</p>  		</td>  		<td>  			<p>11131.720886/2015-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GIZELY  			FERREIRA DE ANDRADE</p>  		</td>  		<td>  			<p>035.891.853-76</p>  		</td>  		<td>  			<p>11131.720922/2015-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FRANCISCO  			RAMALHO LEITE</p>  		</td>  		<td>  			<p>513.205.921-04</p>  		</td>  		<td>  			<p>11131.720801/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			COSTA DA SILVA</p>  		</td>  		<td>  			<p>035.636.103-98</p>  		</td>  		<td>  			<p>11131.720877/2015-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ERILENE  			ALVES DE FRANCA</p>  		</td>  		<td>  			<p>048.828.713-86 </p>  		</td>  		<td>  			<p>11131.720968/2015-71</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RAPHAEL SORES FELIX | 600.439.843-80 | 11131.720886/2015-27 |
+| GIZELY FERREIRA DE ANDRADE | 035.891.853-76 | 11131.720922/2015-52 |
+| FRANCISCO RAMALHO LEITE | 513.205.921-04 | 11131.720801/2015-19 |
+| RAFAEL COSTA DA SILVA | 035.636.103-98 | 11131.720877/2015-36 |
+| ERILENE ALVES DE FRANCA | 048.828.713-86 | 11131.720968/2015-71 |
 
 Art. 2~~º~~ Os Ajudantes de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA n~~º~~ 16, de 8/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA n~~º~~ 27, de 17 de setembro de 2013, publicado no DOU de 18/09/2013.
 

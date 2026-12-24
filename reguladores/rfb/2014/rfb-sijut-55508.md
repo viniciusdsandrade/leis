@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55508"
-sha256_texto: "08ae0e20cb41aa1e4d2684ec9373018e6a27b9870fc2bbf168734553056e66e3"
+sha256_texto: "19fedbb2327732fc8e7373b23fd496faf8af480ecdbcad6ecfb570b51799b81f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF04 nº 16, de 25 de agosto de 2014
@@ -27,11 +27,15 @@ A SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 4ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º.** Aplica-se o regime aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código/TIPI</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Poli  			(Tereftalato de Etileno)</p>  		</td>  		<td>  			<p>3907.60.00</p>  		</td>  		<td>  			<p>5%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Poli (Tereftalato de Etileno) | 3907.60.00 | 5% |
 
 **Art. 3º.** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos seguintes produtos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código/TIPI</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Esboços  			de garrafas de plástico – Pré-forma</p>  		</td>  		<td>  			<p>Produção  			de garrafas</p>  		</td>  		<td>  			<p>3923.30.00  			Ex. 01</p>  		</td>  		<td>  			<p>0%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Esboços de garrafas de plástico – Pré-forma | Produção de garrafas | 3923.30.00 Ex. 01 | 0% |
 
 **Art. 4º.** Este ADE não convalida a classificação fiscal nem a correspondente alíquota dos produtos mencionados nos arts. 2º e 3º.
 

@@ -29,7 +29,9 @@ Considerando a Portaria Conjunta nº 25/SAS/SCTIE/MS, de 22 de outubro de 2017, 
 
 **Art.1º** Fica alterado o atributo referente a quantidade máxima do medicamento pertencente ao Componente Especializado da Assistência Farmacêutica - CEAF, conforme se segue:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO CALTERAÇÃO</p></td></tr><tr><td><p>06.04.38.001-1 ADALIMUMABE 40MG (POR SERINGA PREENCHIDA)</p></td><td><p>Quantidade máxima: 3</p></td></tr></table>
+| PROCEDIMENTO CALTERAÇÃO |  |
+| --- | --- |
+| 06.04.38.001-1 ADALIMUMABE 40MG (POR SERINGA PREENCHIDA) | Quantidade máxima: 3 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS, a partir da competência julho de 2019.
 

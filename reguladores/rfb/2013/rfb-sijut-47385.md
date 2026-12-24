@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47385/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47385/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47385"
-sha256_texto: "5e9dc060db9c36fa1870bec501e1100ff037c1f2f79cd1f30dbfcf6d343afe08"
+sha256_texto: "c96e4e83a9653292bcd408c97e1ae2dc202659c3c01a0ddfedf4475d27392f21"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 39, de 23 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 **Art. 1º** Excluir do Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>Nº INSCRIÇÃO / CPF </p>    </td>    <td>    <p>Processo nº </p>    </td>   </tr>   <tr>    <td>    <p>MARIO ALADINO BARCI JUNIOR </p>    </td>    <td>    <p>8D.01.516 / 762.604.708-78 </p>    </td>    <td>    <p>13839-722.932/2013-29 </p>    </td>   </tr>  </table>
+| Nome | Nº INSCRIÇÃO / CPF | Processo nº |
+| --- | --- | --- |
+| MARIO ALADINO BARCI JUNIOR | 8D.01.516 / 762.604.708-78 | 13839-722.932/2013-29 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

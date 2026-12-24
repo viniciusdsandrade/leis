@@ -31,7 +31,11 @@ I – o item 8 ao campo referente ao Estado da Bahia:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>BA</p> </td> <td> <p>13.060.983/0003-65</p> </td> <td> <p>059.880.785</p> </td> <td> <p>MFX DO BRASIL EQUIPAMENTOS DE PETROLEO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>8</td><td>BA</td><td>13.060.983/0003-65</td><td>059.880.785</td><td>MFX DO BRASIL EQUIPAMENTOS DE PETROLEO LTDA</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ II – o item 16 ao campo referente ao Estado do Espírito Santo:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ES</p> </td> <td> <p>35.698.322/0001-30</p> </td> <td> <p>083.620.15-0</p> </td> <td> <p>DEEPSEA TECHNOLOGIES EQUIPAMENTOS INDUSTRIAIS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>16</td><td>ES</td><td>35.698.322/0001-30</td><td>083.620.15-0</td><td>DEEPSEA TECHNOLOGIES EQUIPAMENTOS INDUSTRIAIS LTDA</td></tr>
+</table>
 
 ”.
 

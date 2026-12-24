@@ -31,8 +31,125 @@ JEFERSON LUIS BITTENCOURT
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3006</p></td><td><p>Transporte Terrestre e Trânsito</p></td><td><p>22.160.734</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 782</p></td><td><p>3006 7W84</p></td><td><p>Adequação de Trecho Rodoviário - Trecho Estiva - Entroncamento BR-222 (Miranda do Norte) na BR-135/MA</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.160.734</p></td></tr><tr><td><p>26 782</p></td><td><p>3006 7W84 0021</p></td><td><p>Adequação de Trecho Rodoviário - Trecho Estiva - Entroncamento BR-222 (Miranda do Norte) na BR-135/MA - No Estado do Maranhão</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.160.734</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>7</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>22.160.734</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>22.160.734</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>22.160.734</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>5.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 244</p></td><td><p>6012 1211</p></td><td><p>Implementação de Infraestrutura Básica nos Municípios da Região do Calha Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.000.000</p></td></tr><tr><td><p>05 244</p></td><td><p>6012 1211 7001</p></td><td><p>Implementação de Infraestrutura Básica nos Municípios da Região do Calha Norte - Equipamentos e Material Permanente - No Estado de Rondônia</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>7</p></td><td><p>30</p></td><td><p>0</p></td><td><p>188</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52131 - Comando da Marinha</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>100.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 183</p></td><td><p>6012 2866</p></td><td><p>Ações de Caráter Sigiloso</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>100.000</p></td></tr><tr><td><p>05 183</p></td><td><p>6012 2866 0001</p></td><td><p>Ações de Caráter Sigiloso - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>100.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>8</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>100.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>100.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>100.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2217</p></td><td><p>Desenvolvimento Regional, Territorial e Urbano</p></td><td><p>100.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>15 244</p></td><td><p>2217 7K66</p></td><td><p>Apoio a Projetos de Desenvolvimento Sustentável Local Integrado</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>100.000.000</p></td></tr><tr><td><p>15 244</p></td><td><p>2217 7K66 0001</p></td><td><p>Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>100.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>8</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>100.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>100.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>100.000.000</p><p></p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3006 | Transporte Terrestre e Trânsito | 22.160.734 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 782 | 3006 7W84 | Adequação de Trecho Rodoviário - Trecho Estiva - Entroncamento BR-222 (Miranda do Norte) na BR-135/MA |  |  |  |  |  |  | 22.160.734 |
+| 26 782 | 3006 7W84 0021 | Adequação de Trecho Rodoviário - Trecho Estiva - Entroncamento BR-222 (Miranda do Norte) na BR-135/MA - No Estado do Maranhão |  |  |  |  |  |  | 22.160.734 |
+|  |  |  | F | 4 | 7 | 90 | 0 | 188 | 22.160.734 |
+| TOTAL - FISCAL | 22.160.734 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 22.160.734 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 5.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 244 | 6012 1211 | Implementação de Infraestrutura Básica nos Municípios da Região do Calha Norte |  |  |  |  |  |  | 5.000.000 |
+| 05 244 | 6012 1211 7001 | Implementação de Infraestrutura Básica nos Municípios da Região do Calha Norte - Equipamentos e Material Permanente - No Estado de Rondônia |  |  |  |  |  |  | 5.000.000 |
+|  |  |  | F | 4 | 7 | 30 | 0 | 188 | 5.000.000 |
+| TOTAL - FISCAL | 5.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52131 - Comando da Marinha |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 100.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 183 | 6012 2866 | Ações de Caráter Sigiloso |  |  |  |  |  |  | 100.000 |
+| 05 183 | 6012 2866 0001 | Ações de Caráter Sigiloso - Nacional |  |  |  |  |  |  | 100.000 |
+|  |  |  | F | 3 | 8 | 90 | 0 | 188 | 100.000 |
+| TOTAL - FISCAL | 100.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 100.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2217 | Desenvolvimento Regional, Territorial e Urbano | 100.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 15 244 | 2217 7K66 | Apoio a Projetos de Desenvolvimento Sustentável Local Integrado |  |  |  |  |  |  | 100.000.000 |
+| 15 244 | 2217 7K66 0001 | Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional |  |  |  |  |  |  | 100.000.000 |
+|  |  |  | F | 4 | 8 | 90 | 0 | 188 | 100.000.000 |
+| TOTAL - FISCAL | 100.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 100.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento</p></td></tr><tr><td><p>UNIDADE: 22201 - Instituto Nacional de Colonização e Reforma Agrária - INCRA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1040</p></td><td><p>Governança Fundiária</p></td><td><p>5.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>21 631</p></td><td><p>1040 211A</p></td><td><p>Consolidação de Assentamentos Rurais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.000.000</p></td></tr><tr><td><p>21 631</p></td><td><p>1040 211A 0001</p></td><td><p>Consolidação de Assentamentos Rurais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>7</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>5.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3006</p></td><td><p>Transporte Terrestre e Trânsito</p></td><td><p>22.160.734</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 782</p></td><td><p>3006 7XJ8</p></td><td><p>Adequação de Trecho Rodoviário - Bacabeira - Santa Rita - na BR-135/MA</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.160.734</p></td></tr><tr><td><p>26 782</p></td><td><p>3006 7XJ8 0021</p></td><td><p>Adequação de Trecho Rodoviário - Bacabeira - Santa Rita - na BR-135/MA - No Estado do Maranhão</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.160.734</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>7</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>22.160.734</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>22.160.734</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>22.160.734</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52131 - Comando da Marinha</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>100.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 183</p></td><td><p>6012 2866</p></td><td><p>Ações de Caráter Sigiloso</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>100.000</p></td></tr><tr><td><p>05 183</p></td><td><p>6012 2866 0001</p></td><td><p>Ações de Caráter Sigiloso - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>100.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>8</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>100.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>100.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>100.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2217</p></td><td><p>Desenvolvimento Regional, Territorial e Urbano</p></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>15 244</p></td><td><p>2217 7K66</p></td><td><p>Apoio a Projetos de Desenvolvimento Sustentável Local Integrado</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>50.000.000</p></td></tr><tr><td><p>15 244</p></td><td><p>2217 7K66 0001</p></td><td><p>Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>8</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>50.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>50.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>50.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2221</p></td><td><p>Recursos Hídricos</p></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 544</p></td><td><p>2221 15E7</p></td><td><p>Revitalização de Bacias Hidrográficas na Área de Atuação da Codevasf</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>50.000.000</p></td></tr><tr><td><p>18 544</p></td><td><p>2221 15E7 0001</p></td><td><p>Revitalização de Bacias Hidrográficas na Área de Atuação da Codevasf - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>8</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>50.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>50.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>50.000.000</p></td></tr></table>
+| ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 22201 - Instituto Nacional de Colonização e Reforma Agrária - INCRA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1040 | Governança Fundiária | 5.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 21 631 | 1040 211A | Consolidação de Assentamentos Rurais |  |  |  |  |  |  | 5.000.000 |
+| 21 631 | 1040 211A 0001 | Consolidação de Assentamentos Rurais - Nacional |  |  |  |  |  |  | 5.000.000 |
+|  |  |  | F | 3 | 7 | 90 | 0 | 188 | 5.000.000 |
+| TOTAL - FISCAL | 5.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3006 | Transporte Terrestre e Trânsito | 22.160.734 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 782 | 3006 7XJ8 | Adequação de Trecho Rodoviário - Bacabeira - Santa Rita - na BR-135/MA |  |  |  |  |  |  | 22.160.734 |
+| 26 782 | 3006 7XJ8 0021 | Adequação de Trecho Rodoviário - Bacabeira - Santa Rita - na BR-135/MA - No Estado do Maranhão |  |  |  |  |  |  | 22.160.734 |
+|  |  |  | F | 4 | 7 | 90 | 0 | 188 | 22.160.734 |
+| TOTAL - FISCAL | 22.160.734 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 22.160.734 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52131 - Comando da Marinha |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 100.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 183 | 6012 2866 | Ações de Caráter Sigiloso |  |  |  |  |  |  | 100.000 |
+| 05 183 | 6012 2866 0001 | Ações de Caráter Sigiloso - Nacional |  |  |  |  |  |  | 100.000 |
+|  |  |  | F | 4 | 8 | 90 | 0 | 188 | 100.000 |
+| TOTAL - FISCAL | 100.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 100.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2217 | Desenvolvimento Regional, Territorial e Urbano | 50.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 15 244 | 2217 7K66 | Apoio a Projetos de Desenvolvimento Sustentável Local Integrado |  |  |  |  |  |  | 50.000.000 |
+| 15 244 | 2217 7K66 0001 | Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional |  |  |  |  |  |  | 50.000.000 |
+|  |  |  | F | 3 | 8 | 90 | 0 | 188 | 50.000.000 |
+| TOTAL - FISCAL | 50.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 50.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2221 | Recursos Hídricos | 50.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 18 544 | 2221 15E7 | Revitalização de Bacias Hidrográficas na Área de Atuação da Codevasf |  |  |  |  |  |  | 50.000.000 |
+| 18 544 | 2221 15E7 0001 | Revitalização de Bacias Hidrográficas na Área de Atuação da Codevasf - Nacional |  |  |  |  |  |  | 50.000.000 |
+|  |  |  | F | 4 | 8 | 90 | 0 | 188 | 50.000.000 |
+| TOTAL - FISCAL | 50.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 50.000.000 |  |  |  |  |  |  |  |  |

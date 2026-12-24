@@ -39,4 +39,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da</p><p>Proposta</p></td><td><p>Valor</p><p>Repassado</p></td></tr><tr><td><p>MS</p></td><td><p>Aquidauana</p></td><td><p>2010</p></td><td><p>nova</p></td><td><p>I</p></td><td><p>03452.299000/ 1100-17</p></td><td><p>25000.064585/ 2010-05</p></td><td><p>PT 1.261/GM/MS</p><p>DOU 25/05/2010</p></td><td><p>R$ 1.400.000,00</p><p></p></td><td><p>R$ 1.400.000,00</p><p></p></td></tr></table>
+| UF | Município | Programa | Categoria | Porte | Proposta | NUP-SEI | Portaria de Habilitação | Valor da<br>Proposta | Valor<br>Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | Aquidauana | 2010 | nova | I | 03452.299000/ 1100-17 | 25000.064585/ 2010-05 | PT 1.261/GM/MS<br>DOU 25/05/2010 | R$ 1.400.000,00 | R$ 1.400.000,00 |

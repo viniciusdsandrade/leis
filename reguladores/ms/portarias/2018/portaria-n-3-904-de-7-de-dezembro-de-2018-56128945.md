@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>BA</p></td><td><p>Rio Real</p></td><td><p>292700</p></td><td><p>9488510</p></td><td><p>Opção III</p></td><td><p>82.41</p></td><td><p>25000.128341/2018-15</p></td><td><p>R$ 1.200.000,00</p></td><td><p>Municipal</p></td><td><p>44434</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | NUP-SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Rio Real | 292700 | 9488510 | Opção III | 82.41 | 25000.128341/2018-15 | R$ 1.200.000,00 | Municipal | 44434 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72241/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72241/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72241"
-sha256_texto: "a0957106959e4074540208919754d00454ccb1be7b5c17791b3bc99fdaa69aa7"
+sha256_texto: "9249c33130f7d587c71056fce6419deb076d0c0a3f626b95f88ea17ba2e41393"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 14, de 14 de março de 2016
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM PIRACICABA/SP, no uso das atr
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO   			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NICOLE  			FERRO ZANDONÁ</p>  		</td>  		<td>  			<p>327.440.928-60</p>  		</td>  		<td>  			<p>10831.720489/2016-86</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| NICOLE FERRO ZANDONÁ | 327.440.928-60 | 10831.720489/2016-86 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

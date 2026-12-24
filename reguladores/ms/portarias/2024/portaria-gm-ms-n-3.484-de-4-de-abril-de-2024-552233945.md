@@ -41,4 +41,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº de Leitos</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Nome do Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>Nº da proposta SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Valor (Parcela única)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431850</p></td>      <td rowspan="1" colspan="1"><p>São José do Norte</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>2233355</p></td>      <td rowspan="1" colspan="1"><p>Hospital Municipal São José do Norte IBASAUDE</p></td>      <td rowspan="1" colspan="1"><p>143178</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Gestão | Nº de Leitos | CNES | Nome do Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431850 | São José do Norte | Municipal | 8 | 2233355 | Hospital Municipal São José do Norte IBASAUDE | 143178 | R$ 32.000,00 |

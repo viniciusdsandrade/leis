@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39983/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39983/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39983"
-sha256_texto: "1f2e683e2fc37069c0a45ecd06984b9c7bcf36abe7ca0a9447863c395ed43fb9"
+sha256_texto: "33ba685ce1453b431ae6a15b822bec2d4e2b39a16e76b3059c942c92b54e6c28"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 12, de 6 de março de 2013
@@ -41,8 +41,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>236.911.075-91 </p>    </td>   </tr>  </table>
+236.911.075-91
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>15.030.802/0001-11 </p>    </td>    <td>    <p>13.006.366/0001-10 </p>    </td>   </tr>  </table>
+| 15.030.802/0001-11 | 13.006.366/0001-10 |
+| --- | --- |

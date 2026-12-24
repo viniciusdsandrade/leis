@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48959/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48959/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48959"
-sha256_texto: "a3f7b1d66769ffd29a96b2df9efc2a2b261d40852d024ad793178fd59c97acda"
+sha256_texto: "746422648698899da5e0b7e65ff1082c884c618b9ef7c9dfbac8f6a4f3572a5d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 52, de 23 de dezembro de 2013
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.721829/2013-15</p>    </td>    <td>    <p>LENO SOARES DE SOARES</p>    </td>    <td>    <p>019.417.720-30</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.721829/2013-15 | LENO SOARES DE SOARES | 019.417.720-30 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

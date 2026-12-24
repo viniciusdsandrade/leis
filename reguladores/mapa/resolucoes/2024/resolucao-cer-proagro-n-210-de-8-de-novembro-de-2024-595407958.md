@@ -23,7 +23,11 @@ A COMISSÃO ESPECIAL DE RECURSOS DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁ
 
 **Art. 1º** Negar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc.</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac.</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.022244/2023-53</p></td>      <td rowspan="1" colspan="1"><p>Claudemir Luiz Canssi</p></td>      <td rowspan="1" colspan="1"><p>20220224246</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.022248/2023-31</p></td>      <td rowspan="1" colspan="1"><p>Claudemir Luiz Canssi</p></td>      <td rowspan="1" colspan="1"><p>20220431571</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.022336/2023-33</p></td>      <td rowspan="1" colspan="1"><p>Janicio Elias</p></td>      <td rowspan="1" colspan="1"><p>20220352842</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc. | Mutuário | Ref. Bac. | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.022244/2023-53 | Claudemir Luiz Canssi | 20220224246 | Mais |
+| 2 | 21066.022248/2023-31 | Claudemir Luiz Canssi | 20220431571 | Mais |
+| 3 | 21066.022336/2023-33 | Janicio Elias | 20220352842 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAUREANE NUNES MASI</p></td>      <td rowspan="1" colspan="1"><p>9,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FABIANA CARDOSO VILELA GIUSTI</p></td>      <td rowspan="1" colspan="1"><p>8,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MAURICIO PENA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>8,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>STEFANI VALÉRIA FISCHER</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>GISLAINE DE ALMEIDA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,89</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LAUREANE NUNES MASI | 9,08 |
+| 2º | FABIANA CARDOSO VILELA GIUSTI | 8,65 |
+| 3º | MAURICIO PENA CUNHA | 8,27 |
+| 4º | STEFANI VALÉRIA FISCHER | 8,07 |
+| 5º | GISLAINE DE ALMEIDA PEREIRA | 7,89 |
 
 Lista de Pessoas com Deficiência:
 

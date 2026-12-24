@@ -8,7 +8,7 @@ revogada: null
 versao_texto: "Texto e notas oficiais do portal CONFAZ conforme a captura; sem certificação de vigência."
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV107_26"
 sha256_html_fonte: "9f4c75c63374c90068b399b5f5bfc2065f68c5625cc82573df230e16d0d50cd2"
-sha256_texto: "26062bd29899d57b9bef692e0b5213a2c781d3cd0ab50d267f9a141f3269e310"
+sha256_texto: "36ae314970805a735eb87e0c0c6d918c277eefdc322a13eeb7bc6c282466d582"
 baixado_em: "2026-10-27"
 observacao_captura: "timestamp original do cliente com fuso, convertido para America/Recife"
 observacao_efeitos: "Condições de ratificação e produção de efeitos preservadas literalmente. Nenhuma data de vigência calculada."
@@ -32,7 +32,10 @@ CONVÊNIO
 
 ## ANEXO XX
 
-<table><tbody><tr><td><p>ITEM</p></td><td><p>CEST</p></td><td><p>NCM/SH</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>46.0</p></td><td><p>21.046.00</p></td><td><p>8516.60.00</p></td><td><p>Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, exceto os portáteis e os classificados no CEST 21.046.01</p></td></tr><tr><td><p>47.0</p></td><td><p>21.047.00</p></td><td><p>8516.60.00</p></td><td><p>Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, portáteis, exceto os classificados no CEST 21.047.01</p></td></tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 46.0 | 21.046.00 | 8516.60.00 | Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, exceto os portáteis e os classificados no CEST 21.046.01 |
+| 47.0 | 21.047.00 | 8516.60.00 | Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, portáteis, exceto os classificados no CEST 21.047.01 |
 
 ”.
 
@@ -42,7 +45,11 @@ CONVÊNIO
 
 ## ANEXO XX
 
-<table><tbody><tr><td><p>ITEM</p></td><td><p>CEST</p></td><td><p>NCM/SH</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>46.1</p></td><td><p>21.046.01</p></td><td><p>8516.60.00</p></td><td><p>Fogões de cozinha, exceto os portáteis</p></td></tr><tr><td><p>47.1</p></td><td><p>21.047.01</p></td><td><p>8516.60.00</p></td><td><p>Fogões portáteis de cozinha</p></td></tr><tr><td><p>51.1</p></td><td><p>21.051.01</p></td><td><p>8516.90.00</p></td><td><p>Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01</p></td></tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 46.1 | 21.046.01 | 8516.60.00 | Fogões de cozinha, exceto os portáteis |
+| 47.1 | 21.047.01 | 8516.60.00 | Fogões portáteis de cozinha |
+| 51.1 | 21.051.01 | 8516.90.00 | Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01 |
 
 ”.
 

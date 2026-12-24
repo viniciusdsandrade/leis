@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital da Baleia / Fundação Benjamin Guimarães</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.200.429/0001-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2695324</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Juramento, nº 1464, Bairro: Saudade, Belo Horizonte/MG, CEP: 30.285-408.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital da Baleia / Fundação Benjamin Guimarães
+
+II - CNPJ: 17.200.429/0001-25
+
+III - CNES: 2695324
+
+IV - endereço: Rua Juramento, nº 1464, Bairro: Saudade, Belo Horizonte/MG, CEP: 30.285-408.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: EBSERH Hospital Universitário de São Luís / Empresa Brasileira de Serviços Hospitalares EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0004-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2726653</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Barão de Itapary, nº 227, Bairro: Centro, São Luís/MA, CEP: 65.020-070.</p></td>     </tr>    </tbody>   </table>
+I - denominação: EBSERH Hospital Universitário de São Luís / Empresa Brasileira de Serviços Hospitalares EBSERH
+
+II - CNPJ: 15.126.437/0004-96
+
+III - CNES: 2726653
+
+IV - endereço: Rua Barão de Itapary, nº 227, Bairro: Centro, São Luís/MA, CEP: 65.020-070.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

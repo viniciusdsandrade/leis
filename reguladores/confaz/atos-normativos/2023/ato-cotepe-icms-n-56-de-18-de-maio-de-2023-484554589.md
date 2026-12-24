@@ -29,7 +29,12 @@ I - o campo referente ao Distrito Federal, com o item 1:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>DISTRITO FEDERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL, GASOLINA, GLP/GLGN</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0019-</p><p>30</p></td>      <td rowspan="1" colspan="1"><p>07.342.722/002-03</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S/A -PETROBRAS</p></td>      <td rowspan="1" colspan="1"><p>1º.05.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">DISTRITO FEDERAL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>DF</td><td>ÓLEO DIESEL, GASOLINA, GLP/GLGN</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/0019-<br>30</td><td>07.342.722/002-03</td><td>PETROLEO BRASILEIRO S/A -PETROBRAS</td><td>1º.05.2023</td></tr>
+</table>
 
 ";
 
@@ -37,7 +42,12 @@ II - o campo referente ao Estado de Goiás, com o item 1:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>DIESEL, GLP, GASOLINA</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0021-55</p></td>      <td rowspan="1" colspan="1"><p>10.234723.9</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.05.2023 para diesel e GLP;</p><p>1º.06.2023 para gasolina.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>GO</td><td>DIESEL, GLP, GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/0021-55</td><td>10.234723.9</td><td>PETROLEO BRASILEIRO S/A</td><td>1º.05.2023 para diesel e GLP;<br>1º.06.2023 para gasolina.</td></tr>
+</table>
 
 ".
 

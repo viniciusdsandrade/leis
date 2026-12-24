@@ -27,4 +27,18 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL SCHWINGEL SCHMIDT</p></td>      <td rowspan="1" colspan="1"><p>20741</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIAGO BARBIZAN DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>20825</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JENIFER YASMIN AMARO WUNDER</p></td>      <td rowspan="1" colspan="1"><p>20300</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEAN FELIPE KINZEL PAIM</p></td>      <td rowspan="1" colspan="1"><p>20903</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARTTUR DE FARIAS NETO</p></td>      <td rowspan="1" colspan="1"><p>20730</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDSON BECKER VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>12427</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITANAJARA DA SILVA VARGAS</p></td>      <td rowspan="1" colspan="1"><p>20829</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BERNARDO DOS SANTOS DIAS</p></td>      <td rowspan="1" colspan="1"><p>20491</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLA IMLAU</p></td>      <td rowspan="1" colspan="1"><p>16543</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEXANDRE CARLÉ MACHADO</p></td>      <td rowspan="1" colspan="1"><p>20840</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAINÁ HÉLIDE BORELLA</p></td>      <td rowspan="1" colspan="1"><p>20842</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÉSSICA LUZARDO MARQUES</p></td>      <td rowspan="1" colspan="1"><p>18800</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PATRICIA MAURER TASCHETTO</p></td>      <td rowspan="1" colspan="1"><p>14600</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| GABRIEL SCHWINGEL SCHMIDT | 20741 | RS |
+| TIAGO BARBIZAN DO NASCIMENTO | 20825 | RS |
+| JENIFER YASMIN AMARO WUNDER | 20300 | RS |
+| JEAN FELIPE KINZEL PAIM | 20903 | RS |
+| ARTTUR DE FARIAS NETO | 20730 | RS |
+| EDSON BECKER VIEIRA | 12427 | RS |
+| ITANAJARA DA SILVA VARGAS | 20829 | RS |
+| BERNARDO DOS SANTOS DIAS | 20491 | RS |
+| CARLA IMLAU | 16543 | RS |
+| ALEXANDRE CARLÉ MACHADO | 20840 | RS |
+| THAINÁ HÉLIDE BORELLA | 20842 | RS |
+| JÉSSICA LUZARDO MARQUES | 18800 | RS |
+| PATRICIA MAURER TASCHETTO | 14600 | RS |

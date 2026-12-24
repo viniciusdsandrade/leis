@@ -39,4 +39,9 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>MA</p></td><td><p>211220</p></td><td><p>Timon</p></td></tr><tr><td><p>MG</p></td><td><p>316050</p></td><td><p>Santo Antônio do Rio Abaixo</p></td></tr><tr><td><p>MG</p></td><td><p>317050</p></td><td><p>Urucânia</p></td></tr><tr><td><p>PE</p></td><td><p>261390</p></td><td><p>Serra Talhada</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| MA | 211220 | Timon |
+| MG | 316050 | Santo Antônio do Rio Abaixo |
+| MG | 317050 | Urucânia |
+| PE | 261390 | Serra Talhada |

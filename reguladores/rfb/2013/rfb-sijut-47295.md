@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47295/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47295/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47295"
-sha256_texto: "f7cd1c4a0dd6ffd3a72d5396aaf7dd6917c828522fb7a98fa1167886f539b6e5"
+sha256_texto: "f94caa57300ddad3cffb838e440def851a3b1f0eb47a1c1f54743023c02f0397"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 17, de 24 de outubro de 2013
@@ -25,7 +25,9 @@ O Inspetor Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortalez
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>PEDRO PAULO GOES TEIXEIRA </p>    </td>    <td>    <p>010.437.133-10 </p>    </td>    <td>    <p>11131.721301/2013-24 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| PEDRO PAULO GOES TEIXEIRA | 010.437.133-10 | 11131.721301/2013-24 |
 
 **Art. 4º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

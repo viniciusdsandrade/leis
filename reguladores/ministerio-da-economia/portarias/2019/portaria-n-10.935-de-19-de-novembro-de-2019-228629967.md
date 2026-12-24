@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art.1º da Portaria SDCI/MDIC nº 34, de 16 de abril de 2018, os modelos de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Circuito impresso com componentes elétricos e eletrônicos, montados, para aparelho de transmissão e recepção de dados de medidores de energia elétrica ou outros dispositivos de medição remota, via radiofrequência, baseado em técnica digital</p></td><td><p>BUS; CBK4; PSU; CBK20; CPU; IOTLR; DRV; WPC; BWPC; CELL</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Circuito impresso com componentes elétricos e eletrônicos, montados, para aparelho de transmissão e recepção de dados de medidores de energia elétrica ou outros dispositivos de medição remota, via radiofrequência, baseado em técnica digital | BUS; CBK4; PSU; CBK20; CPU; IOTLR; DRV; WPC; BWPC; CELL |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

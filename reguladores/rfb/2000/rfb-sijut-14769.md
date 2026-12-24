@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/14769/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14769/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "14769"
-sha256_texto: "49c32254152cb1faf2f957b2997fa9139a1be9f62ee2924c53e321d68d92f03a"
+sha256_texto: "fc55b6d7429b9201034f72614a71480b34f7d325898afc7029cef35e94bc5d99"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 114, de 19 de dezembro de 2000
@@ -47,24 +47,48 @@ PEDIDO DE DEVOLUÇÃO DOS ADICIONAIS DA CRPSS
 
 1\. IDENTIFICAÇÃO DO CONTRIBUINTE
 
-<table>   <tr>    <td>    <p>NOME COMPLETO</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>SIAPE</p>    </td>   </tr>  </table>
+| NOME COMPLETO | CPF |
+| --- | --- |
+|  | SIAPE |
 
 2\. ENDEREÇO DO CONTRIBUINTE
 
-<table>   <tr>    <td colspan="2">    <p>LOGRADOURO (rua, avenida,    praça, etc ...)</p>    </td>    <td>    <p>NÚMERO</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>BAIRRO / DISTRITO</p>    </td>    <td>    <p>DDD / TELEFONE</p>    </td>   </tr>   <tr>    <td>    <p>MUNICÍPIO</p>    </td>    <td>    <p>UF</p>    </td>    <td>    <p>CEP</p>    </td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td colspan="2">LOGRADOURO (rua, avenida, praça, etc ...)</td><td>NÚMERO</td></tr>
+<tr><td colspan="2">BAIRRO / DISTRITO</td><td>DDD / TELEFONE</td></tr>
+<tr><td>MUNICÍPIO</td><td>UF</td><td>CEP</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 3\. IDENTIFICAÇÃO DO PROCURADOR/INVENTARIANTE
 
-<table>   <tr>    <td rowspan="2">    <p>NOME COMPLETO</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>DDD / TELEFONE</p>    </td>   </tr>  </table>
+<table>
+<tr><td rowspan="2">NOME COMPLETO</td><td>CPF</td></tr>
+<tr><td>DDD / TELEFONE</td></tr>
+</table>
 
 4\. ENDEREÇO DO PROCURADOR/INVENTARIANTE
 
-<table>   <tr>    <td colspan="2">    <p>LOGRADOURO (rua, avenida,    praça, etc ...)</p>    </td>    <td>    <p>NÚMERO</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>BAIRRO / DISTRITO</p>    </td>    <td>    <p>DDD / TELEFONE</p>    </td>   </tr>   <tr>    <td>    <p>MUNICÍPIO</p>    </td>    <td>    <p>UF</p>    </td>    <td>    <p>CEP</p>    </td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td colspan="2">LOGRADOURO (rua, avenida, praça, etc ...)</td><td>NÚMERO</td></tr>
+<tr><td colspan="2">BAIRRO / DISTRITO</td><td>DDD / TELEFONE</td></tr>
+<tr><td>MUNICÍPIO</td><td>UF</td><td>CEP</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 5\. DADOS PARA DEPÓSITO DO VALOR DEVOLVIDO
 
-<table>   <tr>    <td colspan="2">    <p>NOME DO BANCO</p>    </td>    <td>    <p>NOME DA AGÊNCIA</p>    </td>   </tr>   <tr>    <td>    <p>CIDADE</p>    </td>    <td>    <p>CÓDIGO DO BANCO E DA    AGÊNCIA</p>    </td>    <td>    <p>Nº DA CONTA CORRENTE</p>    </td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td colspan="2">NOME DO BANCO</td><td>NOME DA AGÊNCIA</td></tr>
+<tr><td>CIDADE</td><td>CÓDIGO DO BANCO E DA AGÊNCIA</td><td>Nº DA CONTA CORRENTE</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 6\. REQUERIMENTO
 
-<table>   <tr>    <td colspan="2">    <p>DECLARO, SOB AS PENAS DA    LEI, NÃO TER RECEBIDO A DEVOLUÇÃO DOS VALORES REFERENTES AOS ADICIONAIS DA    CONTRIBUIÇÃO PARA O REGIME DE PREVIDÊNCIA SOCIAL DO SERVIDOR PÚBLICO CIVIL DA    UNIÃO (CRPSS), SOLICITANDO O SEU PAGAMENTO MEDIANTE CRÉDITO NA CONTA CORRENTE    BANCÁRIA INFORMADA NO QUADRO 5.</p>    </td>    <td>    <p>CARIMBO DA RECEPÇÃO</p>    </td>   </tr>   <tr>    <td>    <p>LOCAL</p>    </td>    <td>    <p>DATA</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>ASSINATURA</p>    </td>    <td>    <p> </p>    </td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td colspan="2">DECLARO, SOB AS PENAS DA LEI, NÃO TER RECEBIDO A DEVOLUÇÃO DOS VALORES REFERENTES AOS ADICIONAIS DA CONTRIBUIÇÃO PARA O REGIME DE PREVIDÊNCIA SOCIAL DO SERVIDOR PÚBLICO CIVIL DA UNIÃO (CRPSS), SOLICITANDO O SEU PAGAMENTO MEDIANTE CRÉDITO NA CONTA CORRENTE BANCÁRIA INFORMADA NO QUADRO 5.</td><td>CARIMBO DA RECEPÇÃO</td></tr>
+<tr><td>LOCAL</td><td>DATA</td><td></td></tr>
+<tr><td colspan="2">ASSINATURA</td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.018251/2021-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.750.982-XX</p></td>      <td rowspan="1" colspan="1"><p>EDIELSON QUARESMA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>1600288</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>SANTANA</p></td>      <td rowspan="1" colspan="1"><p>12/06/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.018251/2021-12 | XXX.750.982-XX | EDIELSON QUARESMA BARBOSA | 1600288 | AP | SANTANA | 12/06/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.018251/2021-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.750.982-XX</p></td>      <td rowspan="1" colspan="1"><p>EDIELSON QUARESMA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>1600288</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>      <td rowspan="1" colspan="1"><p>25/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.018251/2021-12 | XXX.750.982-XX | EDIELSON QUARESMA BARBOSA | 1600288 | AP | MACAPÁ | 25/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

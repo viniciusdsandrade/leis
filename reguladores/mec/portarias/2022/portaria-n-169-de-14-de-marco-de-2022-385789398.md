@@ -31,8 +31,14 @@ MILTON RIBEIRO
 
 ## ANEXO I — Do IFSP para o MEC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COD.</p></td>      <td rowspan="1" colspan="1"><p>ÓRGÃO</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26439</p></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo.</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| COD. | ÓRGÃO | FG1 |
+| --- | --- | --- |
+| 26439 | Instituto Federal de Educação, Ciência e Tecnologia de São Paulo. | 4 |
+|  | Total | 4 |
 
 ## ANEXO II — Do MEC para o IFMG
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COD.</p></td>      <td rowspan="1" colspan="1"><p>ÓRGÃO</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26409</p></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais.</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| COD. | ÓRGÃO | FG1 |
+| --- | --- | --- |
+| 26409 | Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais. | 4 |
+|  | Total | 4 |

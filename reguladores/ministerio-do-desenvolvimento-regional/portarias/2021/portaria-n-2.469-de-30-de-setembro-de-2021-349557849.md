@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pintadas</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>179</p></td>      <td rowspan="1" colspan="1"><p>23/08/2021</p><p>59051.013196/2021-82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria da Vitória</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>4.785</p></td>      <td rowspan="1" colspan="1"><p>11/08/2021</p><p>59051.013244/2021-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Potiretama</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>040</p></td>      <td rowspan="1" colspan="1"><p>30/08/2021</p><p>59051.013218/2021-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Araruna</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>2.041</p></td>      <td rowspan="1" colspan="1"><p>23/09/2021</p><p>59051.013243/2021-98</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data<br>Processo |
+| --- | --- | --- | --- | --- |
+| BA | Pintadas | Estiagem - 1.4.1.1.0 | 179 | 23/08/2021<br>59051.013196/2021-82 |
+| BA | Santa Maria da Vitória | Estiagem - 1.4.1.1.0 | 4.785 | 11/08/2021<br>59051.013244/2021-32 |
+| CE | Potiretama | Estiagem - 1.4.1.1.0 | 040 | 30/08/2021<br>59051.013218/2021-12 |
+| PR | Araruna | Estiagem - 1.4.1.1.0 | 2.041 | 23/09/2021<br>59051.013243/2021-98 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

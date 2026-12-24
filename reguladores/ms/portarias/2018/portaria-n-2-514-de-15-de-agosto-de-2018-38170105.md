@@ -51,6 +51,8 @@ GILBERTO OCCHI
 
 MUNICÍPIO CREDENCIADO - AGENTES COMUNITÁRIOS DE SAÚDE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ACS Novo Credenciamento</p></td><td><p>Total de ACS*</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>Manaus</p></td><td><p>375</p></td><td><p>1373</p></td></tr></table>
+| UF | IBGE | Município | ACS Novo Credenciamento | Total de ACS\* |
+| --- | --- | --- | --- | --- |
+| AM | 130260 | Manaus | 375 | 1373 |
 
 (\*) Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

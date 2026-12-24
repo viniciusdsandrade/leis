@@ -31,7 +31,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MOACIR MANOEL RODRIGUES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CASSIANO RICARDO DALBERTO</p></td>      <td rowspan="1" colspan="1"><p>7,31</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | MOACIR MANOEL RODRIGUES JUNIOR | 8,90 |
+| 2º | CASSIANO RICARDO DALBERTO | 7,31 |
 
 Lista de Pessoas com Deficiência:
 

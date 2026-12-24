@@ -421,24 +421,59 @@ rt. 6º Havendo consenso para escolha dos representantes titulares e suplentes d
 
 JULHO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pleno do CNS</p><p>16 de julho (Sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Aprovação do Regimento Eleitoral para o triênio 2021/2024, do Calendário Eleitoral, da Comissão Eleitoral e escolha do presidente e dos 11 membros da Comissão Eleitoral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20 de julho (Terça-feira)</p><p></p></td>      <td rowspan="1" colspan="1"><p>Encaminhamento da Resolução que aprova o Regimento Eleitoral para o Gabinete do Ministro/Consultoria Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 de julho (Sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação da Resolução que aprova o Regimento Eleitoral no Diário Oficial da União (DOU)</p></td>     </tr>    </tbody>   </table>
+| Datas | Procedimentos |
+| --- | --- |
+| Pleno do CNS<br>16 de julho (Sexta-feira) | Aprovação do Regimento Eleitoral para o triênio 2021/2024, do Calendário Eleitoral, da Comissão Eleitoral e escolha do presidente e dos 11 membros da Comissão Eleitoral |
+| 20 de julho (Terça-feira) | Encaminhamento da Resolução que aprova o Regimento Eleitoral para o Gabinete do Ministro/Consultoria Jurídica |
+| 30 de julho (Sexta-feira) | Publicação da Resolução que aprova o Regimento Eleitoral no Diário Oficial da União (DOU) |
 
 AGOSTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05 e 06 de agosto (Quinta e sexta-feira)</p><p></p></td>      <td rowspan="1" colspan="1"><p>Primeira Reunião da Comissão Eleitoral após a condução dos membros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pleno do CNS</p><p>12 de agosto</p></td>      <td rowspan="1" colspan="1"><p>Aprovação do Edital de Convocação da Eleição em Reunião Ordinária/Extraordinária do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>16 de agosto (Segunda-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação do Edital de Convocação da Eleição do CNS no site do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>19 de agosto (Quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Disponibilização no site dos documentos e materiais relativos à inscrição das entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20 de agosto (Sexta-feira) a 05 de outubro (terça-feira)</p></td>      <td rowspan="1" colspan="1"><p>Período de inscrições das entidades para a Eleição do CNS</p></td>     </tr>    </tbody>   </table>
+| Datas | Procedimentos |
+| --- | --- |
+| 05 e 06 de agosto (Quinta e sexta-feira) | Primeira Reunião da Comissão Eleitoral após a condução dos membros |
+| Pleno do CNS<br>12 de agosto | Aprovação do Edital de Convocação da Eleição em Reunião Ordinária/Extraordinária do CNS |
+| Secretaria Executiva do CNS<br>16 de agosto (Segunda-feira) | Publicação do Edital de Convocação da Eleição do CNS no site do CNS |
+| Secretaria Executiva do CNS<br>19 de agosto (Quinta-feira) | Disponibilização no site dos documentos e materiais relativos à inscrição das entidades |
+| 20 de agosto (Sexta-feira) a 05 de outubro (terça-feira) | Período de inscrições das entidades para a Eleição do CNS |
 
 SETEMBRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 25 de setembro</p></td>      <td rowspan="1" colspan="1"><p>Período de envio de novos documentos</p></td>     </tr>    </tbody>   </table>
+| Datas | Procedimentos |
+| --- | --- |
+| Até 25 de setembro | Período de envio de novos documentos |
 
 OUTUBRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>05 de outubro (Terça-feira)</p></td>      <td rowspan="1" colspan="1"><p>Divulgação do formato (presencial ou remoto) da eleição do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>18 de outubro (Segunda-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação da lista das entidades inscritas no site do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20 e 21 de outubro (Quarta e quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Período do prazo de diligências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>25 de outubro (Segunda-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação da lista das entidades habilitadas no site do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27 e 28 de outubro (Quarta e quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para interposição de recursos</p></td>     </tr>    </tbody>   </table>
+| Datas | Procedimentos |
+| --- | --- |
+| Secretaria Executiva do CNS<br>05 de outubro (Terça-feira) | Divulgação do formato (presencial ou remoto) da eleição do CNS |
+| Secretaria Executiva do CNS<br>18 de outubro (Segunda-feira) | Publicação da lista das entidades inscritas no site do CNS |
+| 20 e 21 de outubro (Quarta e quinta-feira) | Período do prazo de diligências |
+| Secretaria Executiva do CNS<br>25 de outubro (Segunda-feira) | Publicação da lista das entidades habilitadas no site do CNS |
+| 27 e 28 de outubro (Quarta e quinta-feira) | Prazo para interposição de recursos |
 
 NOVEMBRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03 e 04 de novembro (Quarta e quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para julgamento dos recursos e publicação de resultados no site do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>05 de novembro (Sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação da lista final de entidades habilitadas ao processo eleitoral do CNS no site do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08 de novembro (Segunda-feira)</p></td>      <td rowspan="1" colspan="1"><p>Testagem e supervisão do sistema de votação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08 de novembro (Segunda-feira)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para o envio de apresentação da candidatura por meio de vídeo de até dois minutos, disponibilizado por meio da plataforma YouTube, pelas entidades habilitadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09 de novembro (Terça-feira)</p></td>      <td rowspan="1" colspan="1"><p>Oficina com as entidades e os movimentos sociais inscritos para apresentação do funcionamento do sistema de votação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11 de novembro (Quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Eleição do Conselho Nacional de Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11 de novembro (Quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação no site do CNS do resultado da eleição do Conselho Nacional de Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12 de novembro (Sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para envio por escrito das razões dos recursos via e-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16 de novembro (Terça-feira)</p></td>      <td rowspan="1" colspan="1"><p>Resultado dos recursos finais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva do CNS</p><p>17 de novembro (Quarta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Publicação do resultado final da Eleição no site do CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22 de novembro (Segunda-feira)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para a indicação dos representantes para compor o Conselho Nacional de Saúde</p></td>     </tr>    </tbody>   </table>
+| Datas | Procedimentos |
+| --- | --- |
+| 03 e 04 de novembro (Quarta e quinta-feira) | Prazo para julgamento dos recursos e publicação de resultados no site do CNS |
+| Secretaria Executiva do CNS<br>05 de novembro (Sexta-feira) | Publicação da lista final de entidades habilitadas ao processo eleitoral do CNS no site do CNS |
+| 08 de novembro (Segunda-feira) | Testagem e supervisão do sistema de votação |
+| 08 de novembro (Segunda-feira) | Prazo para o envio de apresentação da candidatura por meio de vídeo de até dois minutos, disponibilizado por meio da plataforma YouTube, pelas entidades habilitadas |
+| 09 de novembro (Terça-feira) | Oficina com as entidades e os movimentos sociais inscritos para apresentação do funcionamento do sistema de votação |
+| 11 de novembro (Quinta-feira) | Eleição do Conselho Nacional de Saúde |
+| 11 de novembro (Quinta-feira) | Publicação no site do CNS do resultado da eleição do Conselho Nacional de Saúde |
+| 12 de novembro (Sexta-feira) | Prazo para envio por escrito das razões dos recursos via e-mail |
+| 16 de novembro (Terça-feira) | Resultado dos recursos finais |
+| Secretaria Executiva do CNS<br>17 de novembro (Quarta-feira) | Publicação do resultado final da Eleição no site do CNS |
+| 22 de novembro (Segunda-feira) | Prazo para a indicação dos representantes para compor o Conselho Nacional de Saúde |
 
 DEZEMBRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Saúde</p><p>03 de dezembro (Sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para publicação da Portaria de designação dos membros do CNS no Diário Oficial da União (DOU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15 de dezembro de 2021 (Quarta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Última reunião do Pleno do CNS, triênio 2018-2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16 de dezembro de 2021 (Quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Posse dos(as) novos(as) conselheiros(as) em Reunião Extraordinária, eleição do(a) Presidente e da Mesa Diretora, triênio 2021-2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17 de dezembro de 2021 (Sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Primeira Reunião Ordinária, triênio 2021-2024</p></td>     </tr>    </tbody>   </table>
+| Datas | Procedimentos |
+| --- | --- |
+| Ministério da Saúde<br>03 de dezembro (Sexta-feira) | Prazo para publicação da Portaria de designação dos membros do CNS no Diário Oficial da União (DOU) |
+| 15 de dezembro de 2021 (Quarta-feira) | Última reunião do Pleno do CNS, triênio 2018-2021 |
+| 16 de dezembro de 2021 (Quinta-feira) | Posse dos(as) novos(as) conselheiros(as) em Reunião Extraordinária, eleição do(a) Presidente e da Mesa Diretora, triênio 2021-2024 |
+| 17 de dezembro de 2021 (Sexta-feira) | Primeira Reunião Ordinária, triênio 2021-2024 |

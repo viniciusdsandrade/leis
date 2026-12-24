@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44124/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44124/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44124"
-sha256_texto: "afba788ddd38cef27cffc18fd97c15998971320f9e5f3d58d14136e01f50dd51"
+sha256_texto: "6fd53f78d54df03a191688b39aceda7f8b93ab017f52b958cc3ac72fdfb1d1ee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 9, de 23 de julho de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe Substituto da Alfândega da Receita Federal do Brasil do Port
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME    </p>    </td>    <td>    <p>CPF    </p>    </td>    <td>    <p>PROCESSO    </p>    </td>   </tr>   <tr>    <td>    <p>JOSÉ    SÁVIO LIMA RIBEIRO </p>    </td>    <td>    <p>999.042.923-53    </p>    </td>    <td>    <p>11131.720882/2013-87    </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JOSÉ SÁVIO LIMA RIBEIRO | 999.042.923-53 | 11131.720882/2013-87 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

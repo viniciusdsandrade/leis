@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42507/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42507/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42507"
-sha256_texto: "90693f9d333293f7f7520d22b28c761bd5cb90613bac2924b8fad759de0b325b"
+sha256_texto: "387edfc03aa073d7a2f60c0f4982ec9e2c5ceb6602fbb8df0bf77684b491985a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 41, de 31 de maio de 2013
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)  </p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>MONTANHES</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>B </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.808.338/0001-53 | MONTANHES | De 181ml até 375ml | 2206.00.90 | B |

@@ -33,7 +33,12 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>819.150</p></td>      <td rowspan="1" colspan="1"><p>519.150</p></td>      <td rowspan="1" colspan="1"><p>239.150</p></td>      <td rowspan="1" colspan="1"><p>14.150</p></td>      <td rowspan="1" colspan="1"><p>14.150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>6.400</p></td>      <td rowspan="1" colspan="1"><p>12.800</p></td>      <td rowspan="1" colspan="1"><p>19.200</p></td>      <td rowspan="1" colspan="1"><p>25.600</p></td>      <td rowspan="1" colspan="1"><p>32.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>875.550</p></td>      <td rowspan="1" colspan="1"><p>581.950</p></td>      <td rowspan="1" colspan="1"><p>308.350</p></td>      <td rowspan="1" colspan="1"><p>89.750</p></td>      <td rowspan="1" colspan="1"><p>96.150</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 819.150 | 519.150 | 239.150 | 14.150 | 14.150 |
+| 26000 Ministério da Educação | 6.400 | 12.800 | 19.200 | 25.600 | 32.000 |
+| 30000 Ministério da Justiça e Segurança Pública | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 |
+| Total | 875.550 | 581.950 | 308.350 | 89.750 | 96.150 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +50,11 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>107.000</p></td>      <td rowspan="1" colspan="1"><p>184.000</p></td>      <td rowspan="1" colspan="1"><p>261.000</p></td>      <td rowspan="1" colspan="1"><p>338.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>67.000</p></td>      <td rowspan="1" colspan="1"><p>67.000</p></td>      <td rowspan="1" colspan="1"><p>67.000</p></td>      <td rowspan="1" colspan="1"><p>67.000</p></td>      <td rowspan="1" colspan="1"><p>67.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>97.000</p></td>      <td rowspan="1" colspan="1"><p>174.000</p></td>      <td rowspan="1" colspan="1"><p>251.000</p></td>      <td rowspan="1" colspan="1"><p>328.000</p></td>      <td rowspan="1" colspan="1"><p>405.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 30.000 | 107.000 | 184.000 | 261.000 | 338.000 |
+| 52000 Ministério da Defesa | 67.000 | 67.000 | 67.000 | 67.000 | 67.000 |
+| Total | 97.000 | 174.000 | 251.000 | 328.000 | 405.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +66,9 @@ REDUÇÃO NO ANEXO III DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>43.000</p></td>      <td rowspan="1" colspan="1"><p>121.000</p></td>      <td rowspan="1" colspan="1"><p>199.000</p></td>      <td rowspan="1" colspan="1"><p>277.000</p></td>      <td rowspan="1" colspan="1"><p>355.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 43.000 | 121.000 | 199.000 | 277.000 | 355.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,7 +80,11 @@ ACRÉSCIMO NO ANEXO III DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>70.305</p></td>      <td rowspan="1" colspan="1"><p>70.305</p></td>      <td rowspan="1" colspan="1"><p>70.305</p></td>      <td rowspan="1" colspan="1"><p>70.305</p></td>      <td rowspan="1" colspan="1"><p>70.305</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>120.305</p></td>      <td rowspan="1" colspan="1"><p>120.305</p></td>      <td rowspan="1" colspan="1"><p>120.305</p></td>      <td rowspan="1" colspan="1"><p>120.305</p></td>      <td rowspan="1" colspan="1"><p>120.305</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 |
+| 52000 Ministério da Defesa | 70.305 | 70.305 | 70.305 | 70.305 | 70.305 |
+| Total | 120.305 | 120.305 | 120.305 | 120.305 | 120.305 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -81,7 +96,9 @@ REDUÇÃO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO R
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>145.518</p></td>      <td rowspan="1" colspan="1"><p>145.518</p></td>      <td rowspan="1" colspan="1"><p>145.518</p></td>      <td rowspan="1" colspan="1"><p>145.518</p></td>      <td rowspan="1" colspan="1"><p>145.518</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 52000 Ministério da Defesa | 145.518 | 145.518 | 145.518 | 145.518 | 145.518 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -93,7 +110,11 @@ ACRÉSCIMO NO ANEXO IX DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>7.821</p></td>      <td rowspan="1" colspan="1"><p>7.821</p></td>      <td rowspan="1" colspan="1"><p>7.821</p></td>      <td rowspan="1" colspan="1"><p>7.821</p></td>      <td rowspan="1" colspan="1"><p>7.821</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>4.452</p></td>      <td rowspan="1" colspan="1"><p>8.904</p></td>      <td rowspan="1" colspan="1"><p>13.357</p></td>      <td rowspan="1" colspan="1"><p>17.809</p></td>      <td rowspan="1" colspan="1"><p>22.261</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>12.273</p></td>      <td rowspan="1" colspan="1"><p>16.725</p></td>      <td rowspan="1" colspan="1"><p>21.177</p></td>      <td rowspan="1" colspan="1"><p>25.630</p></td>      <td rowspan="1" colspan="1"><p>30.082</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 7.821 | 7.821 | 7.821 | 7.821 | 7.821 |
+| 26000 Ministério da Educação | 4.452 | 8.904 | 13.357 | 17.809 | 22.261 |
+| Total | 12.273 | 16.725 | 21.177 | 25.630 | 30.082 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -103,7 +124,11 @@ ACRÉSCIMO NO ANEXO X DO DECRETO Nº 10.699, DE 14 DE MAIO DE 2021 CRONOGRAMA DE
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>4.574</p></td>      <td rowspan="1" colspan="1"><p>4.574</p></td>      <td rowspan="1" colspan="1"><p>4.574</p></td>      <td rowspan="1" colspan="1"><p>4.574</p></td>      <td rowspan="1" colspan="1"><p>4.574</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>14.574</p></td>      <td rowspan="1" colspan="1"><p>14.574</p></td>      <td rowspan="1" colspan="1"><p>14.574</p></td>      <td rowspan="1" colspan="1"><p>14.574</p></td>      <td rowspan="1" colspan="1"><p>14.574</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| 25000 Ministério da Economia | 4.574 | 4.574 | 4.574 | 4.574 | 4.574 |
+| Total | 14.574 | 14.574 | 14.574 | 14.574 | 14.574 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -113,7 +138,9 @@ ACRÉSCIMO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>8.213</p></td>      <td rowspan="1" colspan="1"><p>8.213</p></td>      <td rowspan="1" colspan="1"><p>8.213</p></td>      <td rowspan="1" colspan="1"><p>8.213</p></td>      <td rowspan="1" colspan="1"><p>8.213</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 52000 Ministério da Defesa | 8.213 | 8.213 | 8.213 | 8.213 | 8.213 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -123,7 +150,11 @@ ACRÉSCIMO NO ANEXO XI-A DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENT
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>1.755</p></td>      <td rowspan="1" colspan="1"><p>1.755</p></td>      <td rowspan="1" colspan="1"><p>1.755</p></td>      <td rowspan="1" colspan="1"><p>1.755</p></td>      <td rowspan="1" colspan="1"><p>1.755</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3.755</p></td>      <td rowspan="1" colspan="1"><p>3.755</p></td>      <td rowspan="1" colspan="1"><p>3.755</p></td>      <td rowspan="1" colspan="1"><p>3.755</p></td>      <td rowspan="1" colspan="1"><p>3.755</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 |
+| 25000 Ministério da Economia | 1.755 | 1.755 | 1.755 | 1.755 | 1.755 |
+| Total | 3.755 | 3.755 | 3.755 | 3.755 | 3.755 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -133,7 +164,9 @@ ACRÉSCIMO NO ANEXO XII DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>1.948</p></td>      <td rowspan="1" colspan="1"><p>3.896</p></td>      <td rowspan="1" colspan="1"><p>5.844</p></td>      <td rowspan="1" colspan="1"><p>7.791</p></td>      <td rowspan="1" colspan="1"><p>9.739</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 26000 Ministério da Educação | 1.948 | 3.896 | 5.844 | 7.791 | 9.739 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -143,7 +176,11 @@ ACRÉSCIMO NO ANEXO XIII DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.570</p></td>      <td rowspan="1" colspan="1"><p>2.570</p></td>      <td rowspan="1" colspan="1"><p>3.570</p></td>      <td rowspan="1" colspan="1"><p>4.570</p></td>      <td rowspan="1" colspan="1"><p>5.570</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 1.000 | 2.000 | 3.000 | 4.000 | 5.000 |
+| 41000 Ministério das Comunicações | 570 | 570 | 570 | 570 | 570 |
+| Total | 1.570 | 2.570 | 3.570 | 4.570 | 5.570 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -153,6 +190,8 @@ REDUÇÃO NO ANEXO XIV DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>      <td rowspan="1" colspan="1"><p>570</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 41000 Ministério das Comunicações | 570 | 570 | 570 | 570 | 570 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

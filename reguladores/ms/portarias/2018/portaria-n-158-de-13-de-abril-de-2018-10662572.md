@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.219892/2013-74</p></td><td><p>YUREISIS VEGA BOLIVAR</p></td><td><p>3100200</p></td><td><p>MG</p></td><td><p>SÃO PEDRO DOS FERROS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.219892/2013-74 | YUREISIS VEGA BOLIVAR | 3100200 | MG | SÃO PEDRO DOS FERROS |

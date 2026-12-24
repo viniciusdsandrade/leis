@@ -95,28 +95,69 @@ ONYX DORNELLES LORENZONI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CICLO 1</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Quantidade de Crédito em Poupança Social Digital</p></td></tr><tr><td><p>22/JUL</p><p>(QUA)</p><p>3,8 MM</p><p>Nascidos</p><p>Janeiro</p></td><td><p>24/JUL</p><p>(SEX)</p><p>3,5 MM</p><p>Nascidos</p><p>Fevereiro</p></td><td><p>29/JUL</p><p>(QUA)</p><p>3,9 MM</p><p>Nascidos</p><p>Março</p></td><td><p>31/JUL</p><p>(SEX)</p><p>3,8 MM</p><p>Nascidos</p><p>Abril</p></td><td><p>05/AGO</p><p>(QUA)</p><p>3,9 MM</p><p>Nascidos</p><p>Maio</p></td><td><p>07/AGO</p><p>(SEX)</p><p>3,8 MM</p><p>Nascidos</p><p>Junho</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>12/AGO</p><p>(QUA)</p><p>3,9 MM</p><p>Nascidos</p><p>Julho</p></td><td><p>14/AGO</p><p>(SEX)</p><p>3,9 MM</p><p>Nascidos</p><p>Agosto</p></td><td><p>17/AGO</p><p>(SEG)</p><p>3,9 MM</p><p>Nascidos</p><p>Setembro</p></td><td><p>19/AGO</p><p>(QUA)</p><p>3,9 MM</p><p>Nascidos</p><p>Outubro</p></td><td><p>21/AGO</p><p>(SEX)</p><p>3,7 MM</p><p>Nascidos</p><p>Novembro</p></td><td><p>26/AGO</p><p>(QUA)</p><p>3,7 MM</p><p>Nascidos</p><p>Dezembro</p></td></tr></table>
+| CICLO 1<br>CALENDÁRIO DE PAGAMENTOS<br>Quantidade de Crédito em Poupança Social Digital |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 22/JUL<br>(QUA)<br>3,8 MM<br>Nascidos<br>Janeiro | 24/JUL<br>(SEX)<br>3,5 MM<br>Nascidos<br>Fevereiro | 29/JUL<br>(QUA)<br>3,9 MM<br>Nascidos<br>Março | 31/JUL<br>(SEX)<br>3,8 MM<br>Nascidos<br>Abril | 05/AGO<br>(QUA)<br>3,9 MM<br>Nascidos<br>Maio | 07/AGO<br>(SEX)<br>3,8 MM<br>Nascidos<br>Junho |
+| 12/AGO<br>(QUA)<br>3,9 MM<br>Nascidos<br>Julho | 14/AGO<br>(SEX)<br>3,9 MM<br>Nascidos<br>Agosto | 17/AGO<br>(SEG)<br>3,9 MM<br>Nascidos<br>Setembro | 19/AGO<br>(QUA)<br>3,9 MM<br>Nascidos<br>Outubro | 21/AGO<br>(SEX)<br>3,7 MM<br>Nascidos<br>Novembro | 26/AGO<br>(QUA)<br>3,7 MM<br>Nascidos<br>Dezembro |
 
-<table><tr></tr><tr><td><p>CICLO 1</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Saque em Dinheiro</p></td></tr><tr><td><p>25/JUL</p><p>(SÁB)</p><p>3,8 MM</p><p>Nascidos</p><p>Janeiro</p></td><td><p>01/AGO</p><p>(SÁB)</p><p>7,4 MM</p><p>Nascidos</p><p>FEV/MAR</p></td><td><p>08/AGO</p><p>(SÁB)</p><p>3,8 MM</p><p>Nascidos</p><p>Abril</p></td><td><p>13/AGO</p><p>(QUI)</p><p>3,8 MM</p><p>Nascidos</p><p>Maio</p></td><td><p>22/AGO</p><p>(SÁB)</p><p>3,8 MM</p><p>Nascidos</p><p>Junho</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>27/AGO</p><p>(QUI)</p><p>3,9 MM</p><p>Nascidos</p><p>Julho</p></td><td><p>01/SET</p><p>(TER)</p><p>3,9 MM</p><p>Nascidos</p><p>Agosto</p></td><td><p>05/SET</p><p>(SÁB)</p><p>3,9 MM</p><p>Nascidos</p><p>Setembro</p></td><td><p>12/SET</p><p>(SÁB)</p><p>7,6 MM</p><p>Nascidos</p><p>Out/Nov</p></td><td><p>17/SET</p><p>(QUI)</p><p>3,7 MM</p><p>Nascidos</p><p>Dezembro</p></td></tr></table>
+| CICLO 1<br>CALENDÁRIO DE PAGAMENTOS<br>Saque em Dinheiro |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 25/JUL<br>(SÁB)<br>3,8 MM<br>Nascidos<br>Janeiro | 01/AGO<br>(SÁB)<br>7,4 MM<br>Nascidos<br>FEV/MAR | 08/AGO<br>(SÁB)<br>3,8 MM<br>Nascidos<br>Abril | 13/AGO<br>(QUI)<br>3,8 MM<br>Nascidos<br>Maio | 22/AGO<br>(SÁB)<br>3,8 MM<br>Nascidos<br>Junho |
+| 27/AGO<br>(QUI)<br>3,9 MM<br>Nascidos<br>Julho | 01/SET<br>(TER)<br>3,9 MM<br>Nascidos<br>Agosto | 05/SET<br>(SÁB)<br>3,9 MM<br>Nascidos<br>Setembro | 12/SET<br>(SÁB)<br>7,6 MM<br>Nascidos<br>Out/Nov | 17/SET<br>(QUI)<br>3,7 MM<br>Nascidos<br>Dezembro |
 
-## ANEXO II — <table><tr></tr><tr><td><p>CICLO 2</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Quantidade de Crédito em Poupança Social Digital</p></td></tr></table>
+## ANEXO II —
 
-<table><tr></tr><tr><td><p>28/AGO</p><p>(SEX)</p><p>3,8 MM</p><p>Nascidos</p><p>Janeiro</p></td><td><p>02/SET</p><p>(QUA)</p><p>3,5 MM</p><p>Nascidos</p><p>Fevereiro</p></td><td><p>04/SET</p><p>(SEX)</p><p>3,9 MM</p><p>Nascidos</p><p>Março</p></td><td><p>09/SET</p><p>(QUA)</p><p>3,8 MM</p><p>Nascidos</p><p>Abril</p></td><td><p>11/SET</p><p>(SEX)</p><p>3,9 MM</p><p>Nascidos</p><p>Maio</p></td><td><p>16/SET</p><p>(QUA)</p><p>3,8 MM</p><p>Nascidos</p><p>Junho</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>18/SET</p><p>(SEX)</p><p>3,9 MM</p><p>Nascidos</p><p>Julho</p></td><td><p>23/SET</p><p>(QUA)</p><p>3,9 MM</p><p>Nascidos</p><p>Agosto</p></td><td><p>25/SET</p><p>(SEX)</p><p>3,9 MM</p><p>Nascidos</p><p>Setembro</p></td><td><p>28/SET</p><p>(SEG)</p><p>7,6 MM</p><p>Nascidos</p><p>Out/Nov</p></td><td><p>30/SET</p><p>(QUA)</p><p>3,7 MM</p><p>Nascidos</p><p>Dezembro</p></td><td><p></p></td></tr></table>
+CICLO 2
 
-<table><tr></tr><tr><td><p>CICLO 2</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Saque em Dinheiro</p></td></tr><tr><td><p>19/SET</p><p>(SÁB)</p><p>3,8 MM</p><p>Nascidos</p><p>Janeiro</p></td><td><p>22/SET</p><p>(TER)</p><p>3,5 MM</p><p>Nascidos</p><p>Fevereiro</p></td><td><p></p><p>29/SET</p><p>(TER)</p><p>3,9 MM</p><p>Nascidos</p><p>Março</p></td><td><p>01/OUT</p><p>(QUI)</p><p>3,8 MM</p><p>Nascidos</p><p>Abril</p></td><td><p>03/OUT</p><p>(SÁB)</p><p>3,9 MM</p><p>Nascidos</p><p>Maio</p></td><td><p>06/OUT</p><p>(TER)</p><p>3,8 MM</p><p>Nascidos</p><p>Junho</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>08/OUT</p><p>(QUI)</p><p>3,9 MM</p><p>Nascidos</p><p>Julho</p></td><td><p>13/OUT</p><p>(TER)</p><p>3,9 MM</p><p>Nascidos</p><p>Agosto</p></td><td><p>15/OUT</p><p>(QUI)</p><p>3,9 MM</p><p>Nascidos</p><p>Setembro</p></td><td><p>20/OUT</p><p>(TER)</p><p>3,9 MM</p><p>Nascidos</p><p>Outubro</p></td><td><p>22/OUT</p><p>(QUI)</p><p>3,7 MM</p><p>Nascidos</p><p>Novembro</p></td><td><p>27/OUT</p><p>(TER)</p><p>3,7 MM</p><p>Nascidos</p><p>Dezembro</p></td></tr></table>
+CALENDÁRIO DE PAGAMENTOS
 
-## ANEXO III — <table><tr></tr><tr><td><p>CICLO 3</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Quantidade de Créditos em Poupança Social Digital</p></td></tr></table>
+Quantidade de Crédito em Poupança Social Digital
 
-<table><tr></tr><tr><td><p>09/OUT</p><p>(SEX)</p><p>2,4 MM</p><p>Nascidos</p><p>Jan/Fev</p></td><td><p>16/OUT</p><p>(SEX)</p><p>2,5 MM</p><p>Nascidos</p><p>Mar/Abr</p></td><td><p>23/OUT</p><p>(SEX)</p><p>2,5 MM</p><p>Nascidos</p><p>Mai/Jun</p></td><td><p>30/OUT</p><p>(SEX)</p><p>2,5 MM</p><p>Nascidos</p><p>Jul/Ago</p></td><td><p>06/NOV</p><p>(SEX)</p><p>2,5 MM</p><p>Nascidos</p><p>Set/Out</p></td><td><p>13/NOV</p><p>(SEX)</p><p>2,5 MM</p><p>Nascidos</p><p>Nov/Dez</p></td></tr></table>
+| 28/AGO<br>(SEX)<br>3,8 MM<br>Nascidos<br>Janeiro | 02/SET<br>(QUA)<br>3,5 MM<br>Nascidos<br>Fevereiro | 04/SET<br>(SEX)<br>3,9 MM<br>Nascidos<br>Março | 09/SET<br>(QUA)<br>3,8 MM<br>Nascidos<br>Abril | 11/SET<br>(SEX)<br>3,9 MM<br>Nascidos<br>Maio | 16/SET<br>(QUA)<br>3,8 MM<br>Nascidos<br>Junho |
+| --- | --- | --- | --- | --- | --- |
+| 18/SET<br>(SEX)<br>3,9 MM<br>Nascidos<br>Julho | 23/SET<br>(QUA)<br>3,9 MM<br>Nascidos<br>Agosto | 25/SET<br>(SEX)<br>3,9 MM<br>Nascidos<br>Setembro | 28/SET<br>(SEG)<br>7,6 MM<br>Nascidos<br>Out/Nov | 30/SET<br>(QUA)<br>3,7 MM<br>Nascidos<br>Dezembro |  |
 
-<table><tr></tr><tr><td><p>CICLO 3</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Saque em Dinheiro (Qtd. Beneficiários APP/SITE e CAD. ÚNICO)</p></td></tr></table>
+| CICLO 2<br>CALENDÁRIO DE PAGAMENTOS<br>Saque em Dinheiro |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 19/SET<br>(SÁB)<br>3,8 MM<br>Nascidos<br>Janeiro | 22/SET<br>(TER)<br>3,5 MM<br>Nascidos<br>Fevereiro | 29/SET<br>(TER)<br>3,9 MM<br>Nascidos<br>Março | 01/OUT<br>(QUI)<br>3,8 MM<br>Nascidos<br>Abril | 03/OUT<br>(SÁB)<br>3,9 MM<br>Nascidos<br>Maio | 06/OUT<br>(TER)<br>3,8 MM<br>Nascidos<br>Junho |
+| 08/OUT<br>(QUI)<br>3,9 MM<br>Nascidos<br>Julho | 13/OUT<br>(TER)<br>3,9 MM<br>Nascidos<br>Agosto | 15/OUT<br>(QUI)<br>3,9 MM<br>Nascidos<br>Setembro | 20/OUT<br>(TER)<br>3,9 MM<br>Nascidos<br>Outubro | 22/OUT<br>(QUI)<br>3,7 MM<br>Nascidos<br>Novembro | 27/OUT<br>(TER)<br>3,7 MM<br>Nascidos<br>Dezembro |
 
-<table><tr></tr><tr><td><p>29/OUT</p><p>(QUI)</p><p>2,4 MM</p><p>Nascidos</p><p>Jan/Fev</p></td><td><p>03/NOV</p><p>(TER)</p><p>2,5 MM</p><p>Nascidos</p><p>Mar/Abr</p></td><td><p>10/NOV</p><p>(TER)</p><p>2,5 MM</p><p>Nascidos</p><p>Mai/Jun</p></td><td><p>12/NOV</p><p>(QUI)</p><p>2,5 MM</p><p>Nascidos</p><p>Jul/Ago</p></td><td><p>17/NOV</p><p>(TER)</p><p>2,5 MM</p><p>Nascidos</p><p>Set/Out</p></td><td><p>19/NOV</p><p>(QUI)</p><p>2,5 MM</p><p>Nascidos</p><p>Nov/Dez</p></td></tr></table>
+## ANEXO III —
 
-## ANEXO IV — <table><tr></tr><tr><td><p>CICLO 4</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Quantidade de Créditos em Poupança Social Digital</p></td></tr></table>
+CICLO 3
 
-<table><tr></tr><tr><td><p>16/NOV</p><p>(SEG)</p><p>1,0 MM</p><p>Nascidos</p><p>Jan/Fev</p></td><td><p>18/NOV</p><p>(QUA)</p><p>1,0 MM</p><p>Nascidos</p><p>Mar/Abr</p></td><td><p>20/NOV</p><p>(SEX)</p><p>1,1 MM</p><p>Nascidos</p><p>Mai/Jun</p></td><td><p>23/NOV</p><p>(SEG)</p><p>1,1 MM</p><p>Nascidos</p><p>Jul/Ago</p></td><td><p>27/NOV</p><p>(SEX)</p><p>1,0 MM</p><p>Nascidos</p><p>Set/Out</p></td><td><p>30/NOV</p><p>(SEG)</p><p>1,0 MM</p><p>Nascidos</p><p>Nov/Dez</p></td></tr></table>
+CALENDÁRIO DE PAGAMENTOS
 
-<table><tr></tr><tr><td><p>CICLO 4</p><p>CALENDÁRIO DE PAGAMENTOS</p><p>Saque em Dinheiro (Qtd. Beneficiários APP/SITE e CAD. ÚNICO)</p></td></tr></table>
+Quantidade de Créditos em Poupança Social Digital
 
-<table><tr></tr><tr><td><p>26/NOV</p><p>(QUI)</p><p>1,0 MM</p><p>Nascidos</p><p>Jan/Fev</p></td><td><p>01/DEZ</p><p>(TER)</p><p>1,0 MM</p><p>Nascidos</p><p>Mar/Abr</p></td><td><p>03/DEZ</p><p>(QUI)</p><p>1,1 MM</p><p>Nascidos</p><p>Mai/Jun</p></td><td><p>08/DEZ</p><p>(TER)</p><p>1,1 MM</p><p>Nascidos</p><p>Jul/Ago</p></td><td><p>10/DEZ</p><p>(QUI)</p><p>1,0 MM</p><p>Nascidos</p><p>Set/Out</p></td><td><p>15/DEZ</p><p>(TER)</p><p>1,0 MM</p><p>Nascidos</p><p>Nov/Dez</p></td></tr></table>
+| 09/OUT<br>(SEX)<br>2,4 MM<br>Nascidos<br>Jan/Fev | 16/OUT<br>(SEX)<br>2,5 MM<br>Nascidos<br>Mar/Abr | 23/OUT<br>(SEX)<br>2,5 MM<br>Nascidos<br>Mai/Jun | 30/OUT<br>(SEX)<br>2,5 MM<br>Nascidos<br>Jul/Ago | 06/NOV<br>(SEX)<br>2,5 MM<br>Nascidos<br>Set/Out | 13/NOV<br>(SEX)<br>2,5 MM<br>Nascidos<br>Nov/Dez |
+| --- | --- | --- | --- | --- | --- |
+
+CICLO 3
+
+CALENDÁRIO DE PAGAMENTOS
+
+Saque em Dinheiro (Qtd. Beneficiários APP/SITE e CAD. ÚNICO)
+
+| 29/OUT<br>(QUI)<br>2,4 MM<br>Nascidos<br>Jan/Fev | 03/NOV<br>(TER)<br>2,5 MM<br>Nascidos<br>Mar/Abr | 10/NOV<br>(TER)<br>2,5 MM<br>Nascidos<br>Mai/Jun | 12/NOV<br>(QUI)<br>2,5 MM<br>Nascidos<br>Jul/Ago | 17/NOV<br>(TER)<br>2,5 MM<br>Nascidos<br>Set/Out | 19/NOV<br>(QUI)<br>2,5 MM<br>Nascidos<br>Nov/Dez |
+| --- | --- | --- | --- | --- | --- |
+
+## ANEXO IV —
+
+CICLO 4
+
+CALENDÁRIO DE PAGAMENTOS
+
+Quantidade de Créditos em Poupança Social Digital
+
+| 16/NOV<br>(SEG)<br>1,0 MM<br>Nascidos<br>Jan/Fev | 18/NOV<br>(QUA)<br>1,0 MM<br>Nascidos<br>Mar/Abr | 20/NOV<br>(SEX)<br>1,1 MM<br>Nascidos<br>Mai/Jun | 23/NOV<br>(SEG)<br>1,1 MM<br>Nascidos<br>Jul/Ago | 27/NOV<br>(SEX)<br>1,0 MM<br>Nascidos<br>Set/Out | 30/NOV<br>(SEG)<br>1,0 MM<br>Nascidos<br>Nov/Dez |
+| --- | --- | --- | --- | --- | --- |
+
+CICLO 4
+
+CALENDÁRIO DE PAGAMENTOS
+
+Saque em Dinheiro (Qtd. Beneficiários APP/SITE e CAD. ÚNICO)
+
+| 26/NOV<br>(QUI)<br>1,0 MM<br>Nascidos<br>Jan/Fev | 01/DEZ<br>(TER)<br>1,0 MM<br>Nascidos<br>Mar/Abr | 03/DEZ<br>(QUI)<br>1,1 MM<br>Nascidos<br>Mai/Jun | 08/DEZ<br>(TER)<br>1,1 MM<br>Nascidos<br>Jul/Ago | 10/DEZ<br>(QUI)<br>1,0 MM<br>Nascidos<br>Set/Out | 15/DEZ<br>(TER)<br>1,0 MM<br>Nascidos<br>Nov/Dez |
+| --- | --- | --- | --- | --- | --- |

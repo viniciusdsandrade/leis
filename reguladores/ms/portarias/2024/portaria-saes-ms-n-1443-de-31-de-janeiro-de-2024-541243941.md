@@ -41,19 +41,59 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Bioclinica José Walter/ J W Serviços Médicos S S LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 03.172.790/0001-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3488578</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida N João Araújo Lima, nº 801, 2ª etapa, Bairro: José Walter, Fortaleza/CE, CEP: 60.750-015.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 CE 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 01 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica Dr. José Nilson LTDA - Oftalmoclínica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.209.664/0001-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2482258</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida 13 de Maio, nº 1.806, Bairro: Fátima, Fortaleza/CE, CEP: 60.040- 531.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Bioclinica José Walter/ J W Serviços Médicos S S LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 07 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Centro Avançado de Retina e Catarata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.788.565/0001-36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3232891</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dom Luís, nº 1.233, Bairro: Aldeota, Fortaleza/CE, CEP: 60.160- 230.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 03.172.790/0001-80
+
+III - CNES: 3488578
+
+IV - endereço: Avenida N João Araújo Lima, nº 801, 2ª etapa, Bairro: José Walter, Fortaleza/CE, CEP: 60.750-015.
+
+Nº do SNT: 2 11 01 CE 02
+
+I - denominação: Clínica Dr. José Nilson LTDA - Oftalmoclínica
+
+II - CNPJ: 12.209.664/0001-44
+
+III - CNES: 2482258
+
+IV - endereço: Avenida 13 de Maio, nº 1.806, Bairro: Fátima, Fortaleza/CE, CEP: 60.040- 531.
+
+Nº do SNT: 2 11 07 CE 01
+
+I - denominação: Centro Avançado de Retina e Catarata
+
+II - CNPJ: 04.788.565/0001-36
+
+III - CNES: 3232891
+
+IV - endereço: Avenida Dom Luís, nº 1.233, Bairro: Aldeota, Fortaleza/CE, CEP: 60.160- 230.
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 00 RJ 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: IBOL Botafogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 34.106.518/0001-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3148564</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praia de Botafogo, nº 206, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22250-040.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 00 RJ 22
+
+I - denominação: IBOL Botafogo
+
+II - CNPJ: 34.106.518/0001-26
+
+III - CNES: 3148564
+
+IV - endereço: Praia de Botafogo, nº 206, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22250-040.
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 22 PA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Oftalmológico do Pará - Centro Médico de Ananindeua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 18.394.275/0001-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7283423</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Cidade Nova 7, nº 142, WE 72, Bairro: Cidade Nova, Ananindeua/PA, CEP: 67140-520.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 22 PA 01
+
+I - denominação: Hospital Oftalmológico do Pará - Centro Médico de Ananindeua
+
+II - CNPJ: 18.394.275/0001-12
+
+III - CNES: 7283423
+
+IV - endereço: Cidade Nova 7, nº 142, WE 72, Bairro: Cidade Nova, Ananindeua/PA, CEP: 67140-520.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -67,7 +107,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 99 RJ 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: MS INCA Hospital do Câncer I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.394.544/0171-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2273454</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praça Cruz Vermelha, nº 23, Bairro: Centro, Rio de Janeiro/RJ, CEP: 20.230-130.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 99 RJ 29
+
+I - denominação: MS INCA Hospital do Câncer I
+
+II - CNPJ: 00.394.544/0171-50
+
+III - CNES: 2273454
+
+IV - endereço: Praça Cruz Vermelha, nº 23, Bairro: Centro, Rio de Janeiro/RJ, CEP: 20.230-130.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -75,19 +123,49 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rebeca Belizário Soares, oftalmologista, CRM 15140 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 CE 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Francisco Airton de Vasconcelos, oftalmologista, CRM 2341 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Jailton Vieira Silva, oftalmologista, CRM 5622 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 07 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marília Cavalcante Araújo, oftalmologista, CRM 7784 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcídia Soares Peixoto, oftalmologista, CRM 11658 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - - membro: Monike de Paula Gomes Vieira, oftalmologista, CRM 10192 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Régia Maria Gondim Ramos Sobral, oftalmologista, CRM 10303 - CE.</p></td>     </tr>    </tbody>   </table>
+II - membro: Rebeca Belizário Soares, oftalmologista, CRM 15140 - CE.
+
+Nº do SNT: 1 11 01 CE 01
+
+I - responsável técnico: Francisco Airton de Vasconcelos, oftalmologista, CRM 2341 - CE;
+
+II - membro: Jailton Vieira Silva, oftalmologista, CRM 5622 - CE;
+
+III - membro: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE.
+
+Nº do SNT: 1 11 07 CE 01
+
+I - responsável técnico: Marília Cavalcante Araújo, oftalmologista, CRM 7784 - CE;
+
+II - membro: Marcídia Soares Peixoto, oftalmologista, CRM 11658 - CE;
+
+III - - membro: Monike de Paula Gomes Vieira, oftalmologista, CRM 10192 - CE;
+
+IV - membro: Régia Maria Gondim Ramos Sobral, oftalmologista, CRM 10303 - CE.
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 00 RJ 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Fukuji Nakamura, oftalmologista, CRM 52203170 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marisa Florence, oftalmologista, CRM 52477766 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Priscila Rymer, oftalmologista, CRM 52838640 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Juliana Glicéria Monteiro da Silva, oftalmologista, CRM 52879690 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Raphael Monteiro Boechat, oftalmologista, CRM 52821667 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 00 RJ 13
+
+I - responsável técnico: Paulo Fukuji Nakamura, oftalmologista, CRM 52203170 - RJ;
+
+II - membro: Marisa Florence, oftalmologista, CRM 52477766 - RJ;
+
+III - membro: Priscila Rymer, oftalmologista, CRM 52838640 - RJ;
+
+IV - membro: Juliana Glicéria Monteiro da Silva, oftalmologista, CRM 52879690 - RJ;
+
+V - membro: Raphael Monteiro Boechat, oftalmologista, CRM 52821667 - RJ.
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 PA 01.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Pablo de Melo Maranhao Pereira, oftalmologista, CRM 10114 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 PA 01.
+
+I - responsável técnico: Pablo de Melo Maranhao Pereira, oftalmologista, CRM 10114 - PA.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -99,7 +177,17 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 99 RJ 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Décio Lerner, oncologista, CRM 52539750 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rita de Cassia Barbosa da Silva Tavares, oncologista pediátrica, CRM 52596132 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marta Colares Nogueira, hematologista e hemoterapeuta, CRM 52538525 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Maria Claúdia Rodrigues Moreira, hematologista e hemoterapeuta, CRM 52516771 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Simone Cunha Maradei Pereira, hematologista e hemoterapeuta, CRM 52655104 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 99 RJ 29
+
+I - responsável técnico: Décio Lerner, oncologista, CRM 52539750 - RJ;
+
+II - membro: Rita de Cassia Barbosa da Silva Tavares, oncologista pediátrica, CRM 52596132 - RJ;
+
+III - membro: Marta Colares Nogueira, hematologista e hemoterapeuta, CRM 52538525 - RJ;
+
+IV - membro: Maria Claúdia Rodrigues Moreira, hematologista e hemoterapeuta, CRM 52516771 - RJ;
+
+V - membro: Simone Cunha Maradei Pereira, hematologista e hemoterapeuta, CRM 52655104 - RJ.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -107,7 +195,19 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 52871850 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 52679798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Leandro Tavares Barbosa de Matos, cirurgião gera e vascular, CRM 52883271 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 52872652 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 52885410 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 52750433 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 22 RJ 04
+
+I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 52871850 - RJ;
+
+II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 52679798 - RJ;
+
+III - membro: Leandro Tavares Barbosa de Matos, cirurgião gera e vascular, CRM 52883271 - RJ;
+
+IV - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 52872652 - RJ;
+
+V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 52885410 - RJ;
+
+VI - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 52750433 - RJ.
 
 **Art. 6°** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

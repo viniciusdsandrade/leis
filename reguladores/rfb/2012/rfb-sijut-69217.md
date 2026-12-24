@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69217/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69217/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69217"
-sha256_texto: "c46932b6d95bdab69cbe76b5cc50b9cf7873c607aec6e4dd109b754195483c1b"
+sha256_texto: "cc76e53ba01bf50d6d26533c0eaa7f0ffcc0763331b4222f8fc64ba08c09b1cf"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/TSA nº 5, de 21 de dezembro de 2012
@@ -25,7 +25,15 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM TERESINA/PI, tendo em vista a compet
 
 **Art.1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p><strong>CNPJ</strong></p>  							</td>  							<td>  								<p><strong>NOME  								EMPRESARIAL</strong></p>  							</td>  							<td>  								<p><strong>PROCESSO</strong></p>  							</td>  							<td>  								<p><strong>EFEITOS</strong></p>  							</td>  						</tr>  						<tr>  							<td>  								<p><strong>00.397.154/0001-69</strong></p>  							</td>  							<td>  								<p><strong>A  								M MARTINS SOARES - ME</strong></p>  							</td>  							<td>  								<p><strong>10384.722810/2012-59</strong></p>  							</td>  							<td>  								<p><strong>01/01/2013</strong></p>  							</td>  						</tr>  						<tr>  							<td>  								<p><strong>06.670.673/0001-35</strong></p>  							</td>  							<td>  								<p><strong>J  								F DE CARVALHO - ME</strong></p>  							</td>  							<td>  								<p><strong>10384.723039/2012-37</strong></p>  							</td>  							<td>  								<p><strong>01/01/2013</strong></p>  							</td>  						</tr>  						<tr>  							<td>  								<p><strong>06.688.295/0001-17</strong></p>  							</td>  							<td>  								<p><strong>ARTEMETAL  								ARTEFATOS METALICOS LTDA - ME</strong></p>  							</td>  							<td>  								<p><strong>10384.723125/2012-40</strong></p>  							</td>  							<td>  								<p><strong>01/01/2013</strong></p>  							</td>  						</tr>  						<tr>  							<td>  								<p><strong>06.718.324/0001-46</strong></p>  							</td>  							<td>  								<p><strong>JOSE  								SILVA CONFECCOES - ME</strong></p>  							</td>  							<td>  								<p><strong>10384.723037/2012-48</strong></p>  							</td>  							<td>  								<p><strong>01/01/2013</strong></p>  							</td>  						</tr>  						<tr>  							<td>  								<p><strong>06.983.902/0001-71</strong></p>  							</td>  							<td>  								<p><strong>A  								P SAMPAIO CIA - ME</strong></p>  							</td>  							<td>  								<p><strong>10384.723100/2012-46</strong></p>  							</td>  							<td>  								<p><strong>01/01/2013</strong></p>  							</td>  						</tr>  						<tr>  							<td>  								<p>07.703.283/0001-87</p>  							</td>  							<td>  								<p>HONORINA  								LOPES DE CARVALHO - ME</p>  							</td>  							<td>  								<p>10384.723042/2012-51</p>  							</td>  							<td>  								<p>01/01/2013</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>41.517.558/0001-26</p>  							</td>  							<td>  								<p>DISMEC  								DISTRIBUIDORA DE MEDICAMENTOS E MAT CIRURG LTDA - ME</p>  							</td>  							<td>  								<p>10384.723038/2012-92</p>  							</td>  							<td>  								<p>01/01/2013</p>  							</td>  						</tr>  					</table>
+| **CNPJ** | **NOME EMPRESARIAL** | **PROCESSO** | **EFEITOS** |
+| --- | --- | --- | --- |
+| **00.397.154/0001-69** | **A M MARTINS SOARES - ME** | **10384.722810/2012-59** | **01/01/2013** |
+| **06.670.673/0001-35** | **J F DE CARVALHO - ME** | **10384.723039/2012-37** | **01/01/2013** |
+| **06.688.295/0001-17** | **ARTEMETAL ARTEFATOS METALICOS LTDA - ME** | **10384.723125/2012-40** | **01/01/2013** |
+| **06.718.324/0001-46** | **JOSE SILVA CONFECCOES - ME** | **10384.723037/2012-48** | **01/01/2013** |
+| **06.983.902/0001-71** | **A P SAMPAIO CIA - ME** | **10384.723100/2012-46** | **01/01/2013** |
+| 07.703.283/0001-87 | HONORINA LOPES DE CARVALHO - ME | 10384.723042/2012-51 | 01/01/2013 |
+| 41.517.558/0001-26 | DISMEC DISTRIBUIDORA DE MEDICAMENTOS E MAT CIRURG LTDA - ME | 10384.723038/2012-92 | 01/01/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

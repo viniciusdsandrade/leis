@@ -101,15 +101,35 @@ RELATÓRIO TÉCNICO DE ENTREVISTA COM INDICADO PARA FUNÇÃO DE AETQ DE EFPC
 
 I) Entrevista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Data da Reunião:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Horário:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b) Modalidade:</p></td>      <td rowspan="1" colspan="2"><p>( ) Presencial ( ) Meio Eletrônico</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>a) Data da Reunião:</td><td></td><td>Horário:</td><td></td></tr>
+<tr><td colspan="2">b) Modalidade:</td><td colspan="2">( ) Presencial ( ) Meio Eletrônico</td></tr>
+</table>
 
 II) Comitê de Entrevista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Diretor de Licenciamento</p></td>      <td rowspan="1" colspan="1"><p>( ) Titular ( ) Substituto ( ) Ausente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenador-Geral de Autorização para Funcionamento e Gestão de Cadastros</p></td>      <td rowspan="1" colspan="1"><p>( ) Titular ( ) Substituto ( ) Ausente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Coordenador de Habilitação de Dirigentes</p></td>      <td rowspan="1" colspan="1"><p>( ) Titular ( ) Substituto ( ) Ausente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Coordenador-Geral de Monitoramento</p></td>      <td rowspan="1" colspan="1"><p>( ) Titular ( ) Substituto ( ) Ausente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Coordenador-Geral de Orientação de Atuária e Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>( ) Titular ( ) Substituto ( ) Ausente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Coordenador-Geral de Inteligência e Gestão de Riscos</p></td>      <td rowspan="1" colspan="1"><p>( ) Titular ( ) Substituto ( ) Ausente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Outros que se fizerem presentes</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| a) Diretor de Licenciamento | ( ) Titular ( ) Substituto ( ) Ausente |
+| --- | --- |
+| b) Coordenador-Geral de Autorização para Funcionamento e Gestão de Cadastros | ( ) Titular ( ) Substituto ( ) Ausente |
+| c) Coordenador de Habilitação de Dirigentes | ( ) Titular ( ) Substituto ( ) Ausente |
+| d) Coordenador-Geral de Monitoramento | ( ) Titular ( ) Substituto ( ) Ausente |
+| e) Coordenador-Geral de Orientação de Atuária e Contabilidade | ( ) Titular ( ) Substituto ( ) Ausente |
+| f) Coordenador-Geral de Inteligência e Gestão de Riscos | ( ) Titular ( ) Substituto ( ) Ausente |
+| g) Outros que se fizerem presentes |  |
 
 III) Dados do habilitando e do mandato pretendido como AETQ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nome completo</p></td>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Área de formação superior</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Ano de formação:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Certificação de Investimentos</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Validade:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) EFPC</p></td>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Início do mandato pretendido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Término do mandato pretendido:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Nome do ocupante anterior do cargo</p></td>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Data da saída do ocupante anterior do cargo</p></td>      <td rowspan="1" colspan="4"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>a) Nome completo</td><td colspan="4"></td></tr>
+<tr><td>b) Área de formação superior</td><td colspan="2"></td><td>Ano de formação:</td><td></td></tr>
+<tr><td>c) Certificação de Investimentos</td><td colspan="2"></td><td>Validade:</td><td></td></tr>
+<tr><td>d) EFPC</td><td colspan="4"></td></tr>
+<tr><td>e) Início do mandato pretendido</td><td></td><td colspan="2">Término do mandato pretendido:</td><td></td></tr>
+<tr><td>f) Nome do ocupante anterior do cargo</td><td colspan="4"></td></tr>
+<tr><td>g) Data da saída do ocupante anterior do cargo</td><td colspan="4"></td></tr>
+</table>
 
 IV) Resumo referente a trajetória profissional do entrevistado
 

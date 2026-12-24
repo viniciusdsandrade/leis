@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 BAHIA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>LOUIS DREYFUS COMPANY BRASIL S.A. </p> </td> <td> <p>47.067.525/0209-90</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 16 | LOUIS DREYFUS COMPANY BRASIL S.A. | 47.067.525/0209-90 |
 
 ”.
 

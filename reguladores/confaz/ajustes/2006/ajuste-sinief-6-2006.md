@@ -33,4 +33,31 @@ Belém, PA, 6 de outubro de 2006.
 
 NOTA FISCAL / CONTA DE ENERGIA ELÉTRICA - mod. 6 - art. 1º, I e art. 6º
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>NOME DO EMITENTE:</p> </td> <td colspan="3"> <p>NOTA FISCAL / CONTA DE ENERGIA ELÉTRICA</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>ENDEREÇO:</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>CNPJ E INSCR. ESTADUAL:</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>DESTINATÁRIO:</p> </td> <td> <p>NOTA FISCAL Nº.:</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>ENDEREÇO:</p> </td> <td> <p>SÉRIE / SUBSÉRIE:</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>INSCR. ESTADUAL:</p> </td> <td> <p>DATA DA LEITURA</p> </td> <td> <p>DATA DE EMISSÃO</p> </td> <td> <p>DATA DE VENCIMENTO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>CNPJ / CPF:</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>ESPECIFICAÇÃO</p> </td> <td> <p>CONSUMO / DEMANDA</p> </td> <td> <p>VALOR R$</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>VALOR TOTAL</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>ALÍQUOTA</p> </td> <td> <p>ICMS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>RESERVADO AO FISCO</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>NOME DO EMITENTE:</td><td colspan="3">NOTA FISCAL / CONTA DE ENERGIA ELÉTRICA</td><td></td></tr>
+<tr><td></td><td>ENDEREÇO:</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>CNPJ E INSCR. ESTADUAL:</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>DESTINATÁRIO:</td><td>NOTA FISCAL Nº.:</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>ENDEREÇO:</td><td>SÉRIE / SUBSÉRIE:</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>INSCR. ESTADUAL:</td><td>DATA DA LEITURA</td><td>DATA DE EMISSÃO</td><td>DATA DE VENCIMENTO</td><td></td></tr>
+<tr><td></td><td>CNPJ / CPF:</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="2">ESPECIFICAÇÃO</td><td>CONSUMO / DEMANDA</td><td>VALOR R$</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>VALOR TOTAL</td><td>BASE DE CÁLCULO</td><td>ALÍQUOTA</td><td>ICMS</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>RESERVADO AO FISCO</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

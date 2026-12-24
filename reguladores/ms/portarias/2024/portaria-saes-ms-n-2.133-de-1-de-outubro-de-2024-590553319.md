@@ -33,7 +33,9 @@ Considerando a documentação apresentada na Proposta SAIPS nº 202399, NUP/SEI 
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir, como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I - código 32.02:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230195</p></td>      <td rowspan="1" colspan="1"><p>BARBALHA</p></td>      <td rowspan="1" colspan="1"><p>Ambulatório de Especialidades Médicas - FAMED</p></td>      <td rowspan="1" colspan="1"><p>6668828</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>32.02 - Laboratório de Exame Citopatológico do Colo do Útero - Tipo I</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | 230195 | BARBALHA | Ambulatório de Especialidades Médicas - FAMED | 6668828 | MUNICIPAL | 32.02 - Laboratório de Exame Citopatológico do Colo do Útero - Tipo I |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informação do SUS a partir da competência seguinte à da sua publicação.
 

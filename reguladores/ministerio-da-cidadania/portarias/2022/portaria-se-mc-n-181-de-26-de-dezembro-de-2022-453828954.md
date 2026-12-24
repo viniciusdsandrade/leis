@@ -53,4 +53,7 @@ CINARA WAGNER FREDO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>METAS DE EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Número Mínimo de Beneficiários Fornecedores</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>834</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Estado | METAS DE EXECUÇÃO | Limite financeiro de pagamentos a fornecedores pelo Governo Federal |
+| --- | --- | --- |
+|  | Número Mínimo de Beneficiários Fornecedores |  |
+| SC | 834 | R$ 10.000.000,00 |

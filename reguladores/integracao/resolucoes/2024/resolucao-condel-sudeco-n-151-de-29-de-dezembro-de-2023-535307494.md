@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 **Art. 1°** Aprovar a proposta formulada pela Secretaria-Executiva, a fim de estabelecer o calendário de reuniões ordinárias do Comitê Regional das Instituições Financeiras Federais (CRIFF) para o exercício de 2024, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>16/4/2024</p></td>      <td rowspan="1" colspan="1"><p>Terça-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>15/10/2024</p></td>      <td rowspan="1" colspan="1"><p>Terça-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 09ª Reunião Ordinária | 16/4/2024 | Terça-Feira | Brasília/DF |
+| 10ª Reunião Ordinária | 15/10/2024 | Terça-Feira | Brasília/DF |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56655/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56655/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56655"
-sha256_texto: "8c87ed079ccfa9b470d2cfd2567ce1588b826ee6cb48cfa6d3c2f900d4e5c51a"
+sha256_texto: "208aa009d122815d4b9728b69eeffc8774e17a036f4f57c42371bae2641b22c1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 317, de 24 de setembro de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 29/07/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IRINA  			PANIUSHKINA   			</p>  		</td>  		<td>  			<p>062.898.757-95  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| IRINA PANIUSHKINA | 062.898.757-95 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

@@ -23,7 +23,13 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 2º** - As bolsas terão vigência inicial de 12 (doze) meses, admitindo-se até 01 (uma) renovação por no máximo igual período, conforme Art. 3º da Portaria nº 140/2017, considerando, ainda, a disponibilidade orçamentária e financeira.
 
-<table><tr></tr><tr><td><p>Candidatos Aprovados</p></td><td><p>Modalidade de Bolsa Concedida</p></td></tr><tr><td><p>Cassandra Ribeiro Joye</p></td><td><p>DCT-2A 40%</p></td></tr><tr><td><p>Corneli Gomes Furtado Júnior</p></td><td><p>DCT-2B 40%</p></td></tr><tr><td><p>Débora Liberato Arruda Hissa</p></td><td><p>DCT-3A 40%</p></td></tr><tr><td><p>Otávio Alcântara de Lima Júnior</p></td><td><p>DCT-3A 40%</p></td></tr><tr><td><p>Regia Talina Silva Araujo</p></td><td><p>DCT-3A 40%</p></td></tr></table>
+| Candidatos Aprovados | Modalidade de Bolsa Concedida |
+| --- | --- |
+| Cassandra Ribeiro Joye | DCT-2A 40% |
+| Corneli Gomes Furtado Júnior | DCT-2B 40% |
+| Débora Liberato Arruda Hissa | DCT-3A 40% |
+| Otávio Alcântara de Lima Júnior | DCT-3A 40% |
+| Regia Talina Silva Araujo | DCT-3A 40% |
 
 **Art. 3º** - Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 17 de dezembro de 2018.
 

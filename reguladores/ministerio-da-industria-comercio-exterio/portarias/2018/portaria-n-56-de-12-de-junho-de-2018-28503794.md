@@ -23,7 +23,9 @@ A SECRETÁRIA DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL - Substituta, no u
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Indústrias Rossi Eletromecânica Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 00.736.546/0001-05, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho transmissor via RF, para acionamento de abertura de portões, com tecnica digital.</p></td><td><p>TX HCS; TX Click</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho transmissor via RF, para acionamento de abertura de portões, com tecnica digital. | TX HCS; TX Click |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

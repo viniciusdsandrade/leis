@@ -23,7 +23,36 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Acauã</p></td></tr><tr><td><p>2</p></td><td><p>Alagoinha do Piauí</p></td></tr><tr><td><p>3</p></td><td><p>Alegrete do Piauí</p></td></tr><tr><td><p>4</p></td><td><p>Anísio de Abreu</p></td></tr><tr><td><p>5</p></td><td><p>Belém do Piauí</p></td></tr><tr><td><p>6</p></td><td><p>Betânia do Piauí</p></td></tr><tr><td><p>7</p></td><td><p>Bonfim do Piauí</p></td></tr><tr><td><p>8</p></td><td><p>Caldeirão Grande do Piauí</p></td></tr><tr><td><p>9</p></td><td><p>Campo Alegre do Fidalgo</p></td></tr><tr><td><p>10</p></td><td><p>Capitão Gervásio Oliveira</p></td></tr><tr><td><p>11</p></td><td><p>Fartura do Piauí</p></td></tr><tr><td><p>12</p></td><td><p>Francisco Macedo</p></td></tr><tr><td><p>13</p></td><td><p>Francisco Santos</p></td></tr><tr><td><p>14</p></td><td><p>Fronteiras</p></td></tr><tr><td><p>15</p></td><td><p>Guaribas</p></td></tr><tr><td><p>16</p></td><td><p>Jurema</p></td></tr><tr><td><p>17</p></td><td><p>Lagoa do Barro do Piauí</p></td></tr><tr><td><p>18</p></td><td><p>Massapê do Piauí</p></td></tr><tr><td><p>19</p></td><td><p>Monsenhor Hipólito</p></td></tr><tr><td><p>20</p></td><td><p>Morro Cabeça no Tempo</p></td></tr><tr><td><p>21</p></td><td><p>Padre Marcos</p></td></tr><tr><td><p>22</p></td><td><p>Queimada Nova</p></td></tr><tr><td><p>23</p></td><td><p>São Braz do Piauí</p></td></tr><tr><td><p>24</p></td><td><p>São Francisco de Assis do Piauí</p></td></tr><tr><td><p>25</p></td><td><p>São Julião</p></td></tr><tr><td><p>26</p></td><td><p>São Lourenço do Piauí</p></td></tr><tr><td><p>27</p></td><td><p>São Raimundo Nonato</p></td></tr><tr><td><p>28</p></td><td><p>Várzea Branca</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Acauã |
+| 2 | Alagoinha do Piauí |
+| 3 | Alegrete do Piauí |
+| 4 | Anísio de Abreu |
+| 5 | Belém do Piauí |
+| 6 | Betânia do Piauí |
+| 7 | Bonfim do Piauí |
+| 8 | Caldeirão Grande do Piauí |
+| 9 | Campo Alegre do Fidalgo |
+| 10 | Capitão Gervásio Oliveira |
+| 11 | Fartura do Piauí |
+| 12 | Francisco Macedo |
+| 13 | Francisco Santos |
+| 14 | Fronteiras |
+| 15 | Guaribas |
+| 16 | Jurema |
+| 17 | Lagoa do Barro do Piauí |
+| 18 | Massapê do Piauí |
+| 19 | Monsenhor Hipólito |
+| 20 | Morro Cabeça no Tempo |
+| 21 | Padre Marcos |
+| 22 | Queimada Nova |
+| 23 | São Braz do Piauí |
+| 24 | São Francisco de Assis do Piauí |
+| 25 | São Julião |
+| 26 | São Lourenço do Piauí |
+| 27 | São Raimundo Nonato |
+| 28 | Várzea Branca |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

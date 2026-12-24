@@ -31,4 +31,7 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p><strong>NOME</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Match Hospitality AG – Lei nº 12.350/2010</p> </td> <td> <p>17.321.906/0001-00</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Match Services AG – Lei nº 12.350/2010</p> </td> <td> <p>17.321.044/0001-16</p> </td> </tr></tbody></table>
+|  | **NOME** | **CNPJ** |
+| --- | --- | --- |
+| 01 | Match Hospitality AG – Lei nº 12.350/2010 | 17.321.906/0001-00 |
+| 02 | Match Services AG – Lei nº 12.350/2010 | 17.321.044/0001-16 |

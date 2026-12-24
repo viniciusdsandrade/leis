@@ -27,7 +27,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo Pediátrica, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 18.717</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2537788</p></td><td><p>Hospital Regional do Oeste - Associação Hospitalar Lenoir Vargas Ferreira - Chapecó/SC</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.03 Pediátrica</p></td><td><p></p></td><td><p>05</p></td></tr></table>
+| Proposta SAIPS: 18.717 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2537788 | Hospital Regional do Oeste - Associação Hospitalar Lenoir Vargas Ferreira - Chapecó/SC |  |
+| Leito: 26.03 Pediátrica |  | 05 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos noTítulo X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

@@ -23,6 +23,8 @@ O CORDENADOR-GERAL DE FISCALIZAÇÃO, MONITORAMENTO E APURAÇÃO DE INFRAÇÕES,
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53504.002008/2020</p></td>      <td rowspan="1" colspan="1"><p>Sobral &amp; Mayrink Ltda</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Paulicéia</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Advertência</p></td>      <td rowspan="1" colspan="1"><p>Art. 38, § 6º, da Lei nº 4.117/62.</p></td>      <td rowspan="1" colspan="1"><p>Portaria CGFM n° 7944 de 15/03/2023</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53504.002008/2020 | Sobral &amp; Mayrink Ltda | FM | Paulicéia | SP | Advertência | Art. 38, § 6º, da Lei nº 4.117/62. | Portaria CGFM n° 7944 de 15/03/2023 | Portaria MC n° 112/2013 |
 
 FERNANDO RIBEIRO RAMOS

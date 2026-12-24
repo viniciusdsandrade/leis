@@ -27,7 +27,11 @@ Considerando a decisão do Plenário na 382ª Sessão Plenária Ordinária, real
 
 CONSELHO REGIONAL DE BIOLOGIA - 8ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.827.136,66</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.071.136,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>781.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.852.136,66</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.852.136,66</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.827.136,66 | Despesas Correntes | 2.071.136,66 |
+| Receitas de Capital | 25.000,00 | Despesas de Capital | 781.000,00 |
+| TOTAL | 2.852.136,66 |  | 2.852.136,66 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

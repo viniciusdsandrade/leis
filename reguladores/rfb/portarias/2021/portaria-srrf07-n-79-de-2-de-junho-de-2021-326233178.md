@@ -75,4 +75,10 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 Anexo Único
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipes Regionais SRRF07/Dipac</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal ‒ Eqpac1/Dipac/SRRF07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe de Programação, Avaliação e Controle da Atividade Fiscal ‒ Eqpac 2/Dipac/SRRF07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe de Informações Fiscais ‒ EIF/Dipac/SRRF07</p></td>     </tr>    </tbody>   </table>
+Equipes Regionais SRRF07/Dipac
+
+Equipe de Programação, Avaliação e Controle da Atividade Fiscal ‒ Eqpac1/Dipac/SRRF07
+
+Equipe de Programação, Avaliação e Controle da Atividade Fiscal ‒ Eqpac 2/Dipac/SRRF07
+
+Equipe de Informações Fiscais ‒ EIF/Dipac/SRRF07

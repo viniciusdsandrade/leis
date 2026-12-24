@@ -21,6 +21,10 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS SUBSTITUTO, no uso das atribuições
 
 Prorrogar por 01 (um) ano, a partir de 27/09/2024, o prazo de validade do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 08/2022, publicado no Diário Oficial da União de 29/12/2022, e cuja homologação foi publicada conforme Portaria n. 1054/2023, no Diário Oficial da União de 27/09/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Enfermagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Enfermagem na Atenção à Saúde do Idoso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Escola de Enfermagem |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Enfermagem na Atenção à Saúde do Idoso |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
 
 Leonardo Serafim Muricy

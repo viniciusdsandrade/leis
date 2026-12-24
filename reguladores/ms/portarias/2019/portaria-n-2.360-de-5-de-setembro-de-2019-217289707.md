@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>110013</p></td><td><p>RO</p></td><td><p>MACHADINHO D'OESTE</p></td><td><p>7627750</p></td><td><p>MUNICIPAL</p></td><td><p>26993</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>137.186,40</p></td></tr><tr><td><p>110013</p></td><td><p>RO</p></td><td><p>MACHADINHO D'OESTE</p></td><td><p>7627696</p></td><td><p>MUNICIPAL</p></td><td><p>26993</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>137.186,40</p></td></tr><tr><td><p>TOTAL</p></td><td><p>274.372,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 110013 | RO | MACHADINHO D'OESTE | 7627750 | MUNICIPAL | 26993 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 137.186,40 |
+| 110013 | RO | MACHADINHO D'OESTE | 7627696 | MUNICIPAL | 26993 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 137.186,40 |
+| TOTAL | 274.372,80 |  |  |  |  |  |  |  |

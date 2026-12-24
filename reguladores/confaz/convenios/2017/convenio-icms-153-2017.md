@@ -29,7 +29,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>12</p> </td> <td> <p>Rio de Janeiro</p> </td> <td> <p>01/12/2017</p> </td> </tr></tbody></table>
+| 12 | Rio de Janeiro | 01/12/2017 |
+| --- | --- | --- |
 
 ”.
 

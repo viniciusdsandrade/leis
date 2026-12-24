@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43889/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43889/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43889"
-sha256_texto: "144e3a60d2cccfefc62fd9d633a3ce92237e658da1e1af8591f782eef616744a"
+sha256_texto: "3c9401c1e9da51d4aaad185a50579b58478082704d2fa25657f927ceb70ca5bb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STM nº 21, de 9 de julho de 2013
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CEI das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>50.010.29815/04 </p>    </td>    <td>    <p>50.010.24459/02    </p>    </td>    <td>    <p>36.000.00884/91</p>    </td>   </tr>   <tr>    <td>    <p>36.130.00666/98 </p>    </td>    <td>    <p>36.130.00624/97    </p>    </td>    <td>    <p>36.130.00627/94</p>    </td>   </tr>   <tr>    <td>    <p>43.800.01910/04 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 50.010.29815/04 | 50.010.24459/02 | 36.000.00884/91 |
+| --- | --- | --- |
+| 36.130.00666/98 | 36.130.00624/97 | 36.130.00627/94 |
+| 43.800.01910/04 |  |  |

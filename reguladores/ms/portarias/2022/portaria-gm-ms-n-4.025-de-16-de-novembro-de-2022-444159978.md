@@ -41,7 +41,9 @@ Considerando a avaliação da Secretaria de Atenção Especializada à Saúde do
 
 **Art. 1º** Fica habilitado, no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento de saúde descrito a seguir, para realização do Tratamento do Glaucoma com Medicamentos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUTO BRASIL DE SAUDE POLICLINICA LTDA - OFTALMO PE FILIAL/GARANHUNS/PE</p></td>      <td rowspan="1" colspan="1"><p>0422207</p></td>      <td rowspan="1" colspan="1"><p>12.869.011/0002-72</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>      <td rowspan="1" colspan="1"><p>Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| INSTITUTO BRASIL DE SAUDE POLICLINICA LTDA - OFTALMO PE FILIAL/GARANHUNS/PE | 0422207 | 12.869.011/0002-72 | 05.06 | Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica |
 
 **Parágrafo único.** Não haverá recurso novo para esta habilitação, uma vez que a Portaria GM/MS nº 3.011, de 10 de novembro de 2017 e a Portaria GM/MS nº 2.141, de 12 de julho de 2018, já destinaram ao Estado de Pernambuco em seu Teto MAC, recurso financeiro para assistência aos pacientes acometidos de glaucoma.
 

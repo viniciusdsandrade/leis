@@ -121,4 +121,6 @@ Data final:
 
 Valor total:
 
-<table><tr></tr><tr><td><p>BOLETO</p></td><td><p>DATA DO USO</p></td><td><p>USUÁRIO</p></td><td><p>CENTRO DE CUSTO</p></td><td><p>ORIGEM</p></td><td><p>DESTINO</p></td><td><p>JUSTIFICATIVA</p></td><td><p>VALOR EM R$</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$</p></td></tr></table>
+| BOLETO | DATA DO USO | USUÁRIO | CENTRO DE CUSTO | ORIGEM | DESTINO | JUSTIFICATIVA | VALOR EM R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL |  |  |  |  |  |  | R$ |

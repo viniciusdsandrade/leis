@@ -96,4 +96,6 @@ Endereço eletrônico para solução de dúvidas sobre a remessa e preenchimento
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmento</p> 			</td> 			<td> 				<p> 					Subsegmento</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					93.7.7.001-0</p> 			</td> 			<td> 				<p> 					Pessoas Jurídicas Diversas</p> 			</td> 			<td> 				<p> 					Credenciadas em Auditoria Cooperativa</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmento | Subsegmento |
+| --- | --- | --- |
+| 93.7.7.001-0 | Pessoas Jurídicas Diversas | Credenciadas em Auditoria Cooperativa |

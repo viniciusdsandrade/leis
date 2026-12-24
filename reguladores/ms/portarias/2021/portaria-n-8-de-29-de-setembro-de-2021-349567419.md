@@ -29,11 +29,30 @@ Considerando o constante dos autos do processo nº 25000.131744/2021-39, resolve
 
 Unimed Porto Velho - Sociedade Cooperativa Médica Ltda. - ANS nº 33737-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonina Queiroz da Silva Rezende</p></td>      <td rowspan="1" colspan="1"><p>147.076.672-87</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 230</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Paulo Schroeder Ferreira</p></td>      <td rowspan="1" colspan="1"><p>789.426.912-34</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.385.964</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ariadne Paula Mendonça Cabral Ferreira</p></td>      <td rowspan="1" colspan="1"><p>019.314.262-79</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.642.533</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Alcebiades Ayres Calháo</p></td>      <td rowspan="1" colspan="1"><p>933.071.441-20</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 2631</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduardo Robertson de Carvalho</p></td>      <td rowspan="1" colspan="1"><p>021.380.304-66</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 2547</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elias Cosmo de Araújo Junior</p></td>      <td rowspan="1" colspan="1"><p>762.227.482-87</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 2852</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabrielle Nobre Miranda</p></td>      <td rowspan="1" colspan="1"><p>002.733.972-65</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.616.851</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Augusto de Araujo Santos</p></td>      <td rowspan="1" colspan="1"><p>022.164.812-70</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.661.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monique Soares da Silva de Queiroz</p></td>      <td rowspan="1" colspan="1"><p>850.645.802-15</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.460.331</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naiara Carvalho de Souza</p></td>      <td rowspan="1" colspan="1"><p>000.842.602-38</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.436.516</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olímpia Bezerra Tavernard</p></td>      <td rowspan="1" colspan="1"><p>220.702.572-15</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 0239</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Samira Nazif Rasul</p></td>      <td rowspan="1" colspan="1"><p>822.778.347-34</p></td>      <td rowspan="1" colspan="1"><p>CRM - RO 1778</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tainara Batista Pinheiro Bento</p></td>      <td rowspan="1" colspan="1"><p>024.250.522-83</p></td>      <td rowspan="1" colspan="1"><p>COREN - RO 000.590.503</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Amazonina Queiroz da Silva Rezende | 147.076.672-87 | CRM - RO 230 |
+| Antônio Paulo Schroeder Ferreira | 789.426.912-34 | COREN - RO 000.385.964 |
+| Ariadne Paula Mendonça Cabral Ferreira | 019.314.262-79 | COREN - RO 000.642.533 |
+| Bruno Alcebiades Ayres Calháo | 933.071.441-20 | CRM - RO 2631 |
+| Eduardo Robertson de Carvalho | 021.380.304-66 | CRM - RO 2547 |
+| Elias Cosmo de Araújo Junior | 762.227.482-87 | CRM - RO 2852 |
+| Gabrielle Nobre Miranda | 002.733.972-65 | COREN - RO 000.616.851 |
+| Guilherme Augusto de Araujo Santos | 022.164.812-70 | COREN - RO 000.661.113 |
+| Monique Soares da Silva de Queiroz | 850.645.802-15 | COREN - RO 000.460.331 |
+| Naiara Carvalho de Souza | 000.842.602-38 | COREN - RO 000.436.516 |
+| Olímpia Bezerra Tavernard | 220.702.572-15 | CRM - RO 0239 |
+| Samira Nazif Rasul | 822.778.347-34 | CRM - RO 1778 |
+| Tainara Batista Pinheiro Bento | 024.250.522-83 | COREN - RO 000.590.503 |
 
 SULMED - Assistência Médica Ltda. - ANS nº 33834-6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Ghiot Machado</p></td>      <td rowspan="1" colspan="1"><p>940.853.310.00</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.101.512</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela Mace Altmyer</p></td>      <td rowspan="1" colspan="1"><p>933.832.907-00</p></td>      <td rowspan="1" colspan="1"><p>CRM - RS 21650</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liana Maria Jeunehomme</p></td>      <td rowspan="1" colspan="1"><p>371.190.770-34</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.026.573</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa de Oliveira Apoitia Badaraco</p></td>      <td rowspan="1" colspan="1"><p>824.737.300-91</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.123.166</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Aline Ghiot Machado | 940.853.310.00 | COREN - RS 000.101.512 |
+| Daniela Mace Altmyer | 933.832.907-00 | CRM - RS 21650 |
+| Liana Maria Jeunehomme | 371.190.770-34 | COREN - RS 000.026.573 |
+| Vanessa de Oliveira Apoitia Badaraco | 824.737.300-91 | COREN - RS 000.123.166 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

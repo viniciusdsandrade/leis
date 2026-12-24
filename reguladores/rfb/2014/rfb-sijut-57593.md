@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57593/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57593/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57593"
-sha256_texto: "b856aec826a57982b2a369aa8a3d16b9989a88e2408b7e783076cb7ffe01b8bd"
+sha256_texto: "0935789965ce523e98d0e2fa7fc995403bbabce9cde4b6bbd27716110f12510f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 18, de 23 de outubro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE/RS, no uso das atr
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>922.960.840-87</p>  		</td>  		<td>  			<p>PATRICIA  			ILHA FARIAS</p>  		</td>  		<td>  			<p>10521.721037/2014-53</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 922.960.840-87 | PATRICIA ILHA FARIAS | 10521.721037/2014-53 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

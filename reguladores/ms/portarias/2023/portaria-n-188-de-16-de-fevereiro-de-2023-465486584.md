@@ -39,7 +39,33 @@ FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 23 CE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: José Airton Lopes Filho, cirurgião geral e do aparelho digestivo, CRM 9877 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Rita Chelly Félix Tavares, gastroenterologista, CRM 9896 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ana de Lourdes Sousa Teotonio de Oliveira, gastroenterologista, CRM 7568 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Camila Monteiro Veras, gastroenterologista, CRM 16127 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Themistocles Mesquita Teles de Carvalho, gastroenterologista, CRM 10791 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Renata de Almeida Leitão, gastroenterologista, CRM 16808 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Camilla Bezerra Bastos, gastroenterologista, CRM 15037 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Francisco Alan Barbosa Leal, cirurgião geral e do aparelho digestivo, CRM 11435 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Francisco André Macêdo Fernandes, cirurgião geral, CRM 12630 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Ticiana Mota Esmeraldo, gastroenterologista, CRM 7060 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: David Silveira Marinho, anestesiologista, CRM 10942 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: José Carlos Rodrigues Nascimento, anestesiologista, CRM 8579 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 23 CE 06
+
+I - responsável técnico: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;
+
+II - membro: José Airton Lopes Filho, cirurgião geral e do aparelho digestivo, CRM 9877 - CE;
+
+III - membro: Rita Chelly Félix Tavares, gastroenterologista, CRM 9896 - CE;
+
+IV - membro: Ana de Lourdes Sousa Teotonio de Oliveira, gastroenterologista, CRM 7568 - CE;
+
+V - membro: Camila Monteiro Veras, gastroenterologista, CRM 16127 - CE;
+
+VI - membro: Themistocles Mesquita Teles de Carvalho, gastroenterologista, CRM 10791 - CE;
+
+VII - membro: Renata de Almeida Leitão, gastroenterologista, CRM 16808 - CE;
+
+VIII - membro: Camilla Bezerra Bastos, gastroenterologista, CRM 15037 - CE;
+
+IX - membro: Francisco Alan Barbosa Leal, cirurgião geral e do aparelho digestivo, CRM 11435 - CE;
+
+X - membro: Francisco André Macêdo Fernandes, cirurgião geral, CRM 12630 - CE;
+
+XI - membro: Ticiana Mota Esmeraldo, gastroenterologista, CRM 7060 - CE;
+
+XII - membro: David Silveira Marinho, anestesiologista, CRM 10942 - CE;
+
+XIII - membro: José Carlos Rodrigues Nascimento, anestesiologista, CRM 8579 - CE.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -51,7 +77,11 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Simone de Castro Resende Franco, hematologista e hemoterapeuta, CRM 22316 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Paula Arruda Tacla, oncologista pediátrica, CRM 22885 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 DF 07
+
+I - responsável técnico: Simone de Castro Resende Franco, hematologista e hemoterapeuta, CRM 22316 - DF;
+
+II - membro: Paula Arruda Tacla, oncologista pediátrica, CRM 22885 - DF.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de rim e pâncreas conjugado à equipe de saúde a seguir identificada:
 
@@ -59,7 +89,19 @@ RIM/PÂNCREAS: 24.05
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 23 SP 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Sergio Luconi, nefrologista, CRM 43508 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Waldere Tania da Silva, nefrologista, CRM 77317 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Anderson Alcoforado de Araujo, anestesiologista, CRM 151010 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Marcos Joaquim de Castro, cirurgião geral e urologista, CRM 56073 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Paulo Roberto Rizzo Genestreti, endocrinologista, CRM 71516 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Huda Maria Noujaim, cirurgiã do aparelho digestivo, CRM 84044 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 23 SP 37
+
+I - responsável técnico: Paulo Sergio Luconi, nefrologista, CRM 43508 - SP;
+
+II - membro: Waldere Tania da Silva, nefrologista, CRM 77317 - SP;
+
+III - membro: Anderson Alcoforado de Araujo, anestesiologista, CRM 151010 - SP;
+
+IV - membro: Marcos Joaquim de Castro, cirurgião geral e urologista, CRM 56073 - SP;
+
+V - membro: Paulo Roberto Rizzo Genestreti, endocrinologista, CRM 71516 - SP;
+
+VI - membro: Huda Maria Noujaim, cirurgiã do aparelho digestivo, CRM 84044 - SP.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - para equipes especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

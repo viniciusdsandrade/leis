@@ -27,4 +27,10 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HELENA SUÑÉ DE BLANCO OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>17788</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAURÍCIO CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>12625</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÊMILY ZOTTIS</p></td>      <td rowspan="1" colspan="1"><p>17584</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABRÍCIO DIAS ALVES GULARTE</p></td>      <td rowspan="1" colspan="1"><p>19186</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME ZANATTA</p></td>      <td rowspan="1" colspan="1"><p>15448</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| HELENA SUÑÉ DE BLANCO OLIVEIRA | 17788 | RS |
+| MAURÍCIO CARDOSO | 12625 | RS |
+| ÊMILY ZOTTIS | 17584 | RS |
+| FABRÍCIO DIAS ALVES GULARTE | 19186 | RS |
+| GUILHERME ZANATTA | 15448 | RS |

@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INTERAGIR SOLUÇÕES LTDA ME</p> </td> <td> <p>10.142.368/0001-48</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3162014, nome: Onix System, versão: 4.1, código MD-5: 7A4460FC691C103157452F47196EE049 *FRENTE_ONIX</p> </td> </tr><tr><td> <p>A M L MOTA DE AGUIAR ME</p> </td> <td> <p>12.963.493/0001-44</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3192014, nome: CRIA SOFT PDV, versão: 2.00, código MD-5: 4711788FB60BB40272F7C5834EA207F4 *CriaPaf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INTERAGIR SOLUÇÕES LTDA ME | 10.142.368/0001-48 | Laudo de Análise Funcional de PAF-ECF número: POL3162014, nome: Onix System, versão: 4.1, código MD-5: 7A4460FC691C103157452F47196EE049 \*FRENTE\_ONIX |
+| A M L MOTA DE AGUIAR ME | 12.963.493/0001-44 | Laudo de Análise Funcional de PAF-ECF número: POL3192014, nome: CRIA SOFT PDV, versão: 2.00, código MD-5: 4711788FB60BB40272F7C5834EA207F4 \*CriaPaf |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GENESIS INFORMÁTICA LTDA.</p> </td> <td> <p>73.759.417/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0402014R1, nome: Commerce Dream, versão: 10.0, código MD-5:  71ab6a911930e02265b6bc156f19d554 *Commerce_FC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GENESIS INFORMÁTICA LTDA. | 73.759.417/0001-06 | Laudo de Análise Funcional de PAF-ECF número: PRS0402014R1, nome: Commerce Dream, versão: 10.0, código MD-5: 71ab6a911930e02265b6bc156f19d554 \*Commerce\_FC |
 
 3\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GTI - GESTÃO TECNOLÓGICA E INOVAÇÃO LTDA</p> </td> <td> <p>28.420.933/0001-57</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FAE0282014, nome: Gestor PDV, versão: 1.2.1, código MD-5: 94BAAB7B9C7408816627517E5705C306</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GTI - GESTÃO TECNOLÓGICA E INOVAÇÃO LTDA | 28.420.933/0001-57 | Laudo de Análise Funcional de PAF-ECF número FAE0282014, nome: Gestor PDV, versão: 1.2.1, código MD-5: 94BAAB7B9C7408816627517E5705C306 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

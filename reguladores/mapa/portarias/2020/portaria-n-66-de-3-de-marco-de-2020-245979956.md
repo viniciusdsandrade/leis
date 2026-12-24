@@ -29,4 +29,11 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Preços Mínimos - Cafés da Safra 2020/21</p></td></tr><tr><td><p>Espécie</p></td><td><p>Tipo</p></td><td><p>Regiões</p></td><td><p>Preço Mínimo (R$/ 60 kg) (1)</p></td><td><p>Período de Vigência</p></td></tr><tr><td></td><td></td><td></td><td><p>2019/2020</p></td><td><p>2020/2021</p></td><td><p>Variação</p></td><td></td></tr><tr><td><p>Café Arábica</p></td><td><p>tipo 6, bebida dura para melhor, com até 86 defeitos, peneira 13 acima, admitido até 10% de vazamento e teor de umidade de até 12,5%</p></td><td><p>Brasil</p></td><td><p>362,53</p></td><td><p>364,09</p></td><td><p>0,43%</p></td><td><p>abril/2020 a março/2021</p></td></tr><tr><td><p>Café<em>Conilon</em></p></td><td><p>tipo 7, com até 150 defeitos, peneira 13 acima e teor de umidade de até 12,5%</p></td><td><p>Brasil (exceto RO)</p></td><td><p>210,13</p></td><td><p>242,31</p></td><td><p>15,31%</p></td><td></td></tr><tr><td></td><td></td><td><p>RO</p></td><td><p>210,13</p></td><td><p>210,13</p></td><td><p>0,00%</p></td><td></td></tr><tr><td><p>(1) Preço Mínimo Básico</p></td></tr></table>
+| Preços Mínimos - Cafés da Safra 2020/21 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Espécie | Tipo | Regiões | Preço Mínimo (R$/ 60 kg) (1) | Período de Vigência |  |  |
+|  |  |  | 2019/2020 | 2020/2021 | Variação |  |
+| Café Arábica | tipo 6, bebida dura para melhor, com até 86 defeitos, peneira 13 acima, admitido até 10% de vazamento e teor de umidade de até 12,5% | Brasil | 362,53 | 364,09 | 0,43% | abril/2020 a março/2021 |
+| Café*Conilon* | tipo 7, com até 150 defeitos, peneira 13 acima e teor de umidade de até 12,5% | Brasil (exceto RO) | 210,13 | 242,31 | 15,31% |  |
+|  |  | RO | 210,13 | 210,13 | 0,00% |  |
+| (1) Preço Mínimo Básico |  |  |  |  |  |  |

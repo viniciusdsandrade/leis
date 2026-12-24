@@ -27,7 +27,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 1: Departamento de Finanças e Controladoria - Processo nº 23071.905278/2022-59 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 2 - Edital nº 9/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +35,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 5: Departamento de Medicina Veterinária - Processo nº 23071.905712/2022-78 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ABIAS SANTOS SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JOICE FATIMA MOREIRA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>JACIARA DIAVÃO</p></td>      <td rowspan="1" colspan="1"><p>6,10</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ABIAS SANTOS SILVA | 6,69 |
+| 2º | JOICE FATIMA MOREIRA SILVA | 6,11 |
+| 3º | JACIARA DIAVÃO | 6,10 |
 
 3 - Edital nº 11/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +47,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 7: Departamento de Letras Estrangeiras Modernas - Processo nº 23071.904907/2022-85 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 4 - Edital nº 15/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +55,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 10: Departamento de Artes e Design - Processo nº 23071.905608/2022-73 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCIO DE FRANCISCIS DOS REIS PIEDADE FILHO</p></td>      <td rowspan="1" colspan="1"><p>8,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE MORAES KOPKE</p></td>      <td rowspan="1" colspan="1"><p>7,19</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCIO DE FRANCISCIS DOS REIS PIEDADE FILHO | 8,05 |
+| 2º | HENRIQUE MORAES KOPKE | 7,19 |
 
 5 - Edital nº 18/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +66,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 11: Departamento de Clínica Médica - Processo nº 23071.906774/2022-19 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE PEREIRA MESQUITA</p></td>      <td rowspan="1" colspan="1"><p>6,77</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | FELIPE PEREIRA MESQUITA | 6,77 |
 
 6 - Edital nº 19/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -67,7 +76,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 6.1.1 - Seleção nº 12: Departamento de Odontologia - Processo nº 23071.905631/2022-34 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ERICK DE ALMEIDA GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUIZA MARTINS PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,55</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ERICK DE ALMEIDA GONÇALVES | 9,00 |
+| 2º | LUIZA MARTINS PEREIRA | 6,55 |
 
 7 - Edital nº 20/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -75,7 +87,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 7.1.1 - Seleção nº 13: Departamento de Educação Física - Processo nº 23071.906844/2022-69 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TÉRCIO APOLINÁRIO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>7,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO NOGUEIRA DA ROCHA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TÉRCIO APOLINÁRIO DE SOUZA | 7,80 |
+| 2º | JOÃO PAULO NOGUEIRA DA ROCHA SANTOS | 6,69 |
 
 8 - Edital nº 22/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -83,7 +98,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 8.1.1 - Seleção nº 15: Departamento de Medicina - Processo nº 23071.907375/2022-88 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO INSCRITO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO INSCRITO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

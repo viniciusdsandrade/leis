@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72393/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72393/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72393"
-sha256_texto: "47d61a6a226c8da6c53e2b2cc4d54bcf5931c2bc8ef1caf869d6365b1a27bcb3"
+sha256_texto: "efbe1fb8dd91431286c83b041680308f6b50f7fe5e75fd3e473c3a37190426b8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 8, de 21 de março de 2016
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Multimídia S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.622.116/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto DWDM Rota Curitiba-Canoas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>N<del>º</del>  			da Portaria de Autorização do Projeto: Portaria n<del>º</del>  			909, de 7 de março de 2016, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 8 de março de 2016, seção  			1, págs. 40 e 41.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 18/05/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto DWDM Rota Curitiba-Canoas
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 909, de 7 de março de 2016, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 8 de março de 2016, seção 1, págs. 40 e 41.
+
+Prazo Estimado do Projeto: 18/05/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

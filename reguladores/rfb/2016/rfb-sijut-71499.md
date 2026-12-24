@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71499/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71499/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71499"
-sha256_texto: "543cab2972e85f8ed3c27f5c1df20537ccfe0cb48c138c62d6038ba6ccc31b96"
+sha256_texto: "43ec71a7d532eefbf730a86ad5116a7390a8733f10763222de09751544aeaa73"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 1, de 5 de fevereiro de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das atribuições
 
 Art. 1~~º~~ Declarar NULO o CPF abaixo relacionado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROC.  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>015.544.601-07</p>  		</td>  		<td>  			<p>EMILIANA  			VERA</p>  		</td>  		<td>  			<p>13161.720088/2016-54</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 015.544.601-07 | EMILIANA VERA | 13161.720088/2016-54 |
 
 ELVIS CAIÇARA DA SILVA
 

@@ -29,7 +29,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do R
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>109</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>09.098.215/0001-61</p></td>      <td rowspan="1" colspan="1"><p>78.381.060</p></td>      <td rowspan="1" colspan="1"><p>MAERSK SUPPLY SERVICE APOIO MARÍTIMO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>29.980.141/0001-08</p></td>      <td rowspan="1" colspan="1"><p>85.516.639</p></td>      <td rowspan="1" colspan="1"><p>OCEÂNICA ENGENHARIA E CONSULTORIA S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>109</td><td>RJ</td><td>09.098.215/0001-61</td><td>78.381.060</td><td>MAERSK SUPPLY SERVICE APOIO MARÍTIMO LTDA.</td></tr>
+<tr><td>110</td><td>RJ</td><td>29.980.141/0001-08</td><td>85.516.639</td><td>OCEÂNICA ENGENHARIA E CONSULTORIA S.A.</td></tr>
+</table>
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54371/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54371"
-sha256_texto: "6806412c7404137ff1ffaa373f8fd98ba743a507c4be3d301927a01660bf5837"
+sha256_texto: "9c10a1c762c2fd53facda581ba5e50f5a06680d71c3f97ea9c9274d7e7389627"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 36, de 17 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.850.748/0001-09</p>  		</td>  		<td>  			<p>LIBRA  			TEXTIL INDUSTRIA LTDA</p>  		</td>  		<td>  			<p>10580.724626/2014-99</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 02.850.748/0001-09 | LIBRA TEXTIL INDUSTRIA LTDA | 10580.724626/2014-99 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

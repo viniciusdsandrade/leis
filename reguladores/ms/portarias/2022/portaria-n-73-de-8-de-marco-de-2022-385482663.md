@@ -41,7 +41,15 @@ RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 99 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Goiânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.619.790/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338351</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Campinas, nº 1.135, Bairro: Americano do Brasil, Goiânia/GO, CEP: 74.470-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 99 GO 01
+
+I - denominação: Santa Casa de Misericórdia de Goiânia
+
+II - CNPJ: 01.619.790/0001-50
+
+III - CNES: 2338351
+
+IV - endereço: Rua Campinas, nº 1.135, Bairro: Americano do Brasil, Goiânia/GO, CEP: 74.470-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,25 @@ RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ramon Ramos Filho, nefrologista, CRM 6741 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Erika Nien Hua Lee, nefrologista, CRM 12461 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Rodrigo Rosa de Lima, cirurgião geral e urologista, CRM 15274 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Theo Rodrigues Costa, cirurgião geral e urologista, CRM 10811 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Aylon Ferreira de Moura, urologista, CRM 6751 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Antonio Eustaquio Vieira Junior, nefrologista, CRM 9379 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Júlio César Soares Barreto, nefrologista, CRM 9633 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Douglas Richard Gomes, cirurgião geral e urologista, CRM 10471 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: João Paulo Figueiredo Camarço, cirurgião geral e urologista, CRM 10365 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 GO 01
+
+I - responsável técnico: Ramon Ramos Filho, nefrologista, CRM 6741 - GO;
+
+II - membro: Erika Nien Hua Lee, nefrologista, CRM 12461 - GO;
+
+III - membro: Rodrigo Rosa de Lima, cirurgião geral e urologista, CRM 15274 - GO;
+
+IV - membro: Theo Rodrigues Costa, cirurgião geral e urologista, CRM 10811 - GO;
+
+V - membro: Aylon Ferreira de Moura, urologista, CRM 6751 - GO;
+
+VI - membro: Antonio Eustaquio Vieira Junior, nefrologista, CRM 9379 - GO;
+
+VII - membro: Júlio César Soares Barreto, nefrologista, CRM 9633 - GO;
+
+VIII - membro: Douglas Richard Gomes, cirurgião geral e urologista, CRM 10471 - GO;
+
+IX - membro: João Paulo Figueiredo Camarço, cirurgião geral e urologista, CRM 10365 - GO.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terá validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

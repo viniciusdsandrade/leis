@@ -23,7 +23,10 @@ CONSIDERANDO a necessidade de ajustes para o melhor desempenho da Diretoria Fina
 
 **Art. 1º** Permutar os seguintes cargos no âmbito da estrutura da Diretoria Financeira (DIFIN) e Diretoria de Ações Educacionais (DIRAE):
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Função/Cargo Comissionada Executiva</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Origem</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Execução de Programas Educacionais</p><p>(COEPE/CGEOF/DIFIN)</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Orçamentária e Financeira da Alimentação Escolar</p><p>(COEFA/CGPAE/DIRAE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Orçamentária e Financeira da Alimentação Escolar</p><p>(COEFA/CGPAE/DIRAE)</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Execução de Programas Educacionais</p><p>(COEPE/CGEOF/DIFIN)</p></td>     </tr>    </tbody>   </table>
+| Função/Cargo Comissionada Executiva | Unidade de Origem | Unidade de Destino |
+| --- | --- | --- |
+| CCE 1.10 | Coordenação de Execução de Programas Educacionais<br>(COEPE/CGEOF/DIFIN) | Coordenação de Gestão Orçamentária e Financeira da Alimentação Escolar<br>(COEFA/CGPAE/DIRAE) |
+| FCE 1.10 | Coordenação de Gestão Orçamentária e Financeira da Alimentação Escolar<br>(COEFA/CGPAE/DIRAE) | Coordenação de Execução de Programas Educacionais<br>(COEPE/CGEOF/DIFIN) |
 
 **Art. 2º** Esta Portaria entrará em vigor 7 dias úteis após sua publicação.
 

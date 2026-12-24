@@ -33,8 +33,17 @@ PEDRO MARANHÃO
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA LIMITE</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para levantamento de cláusula suspensiva parcial</p></td>      <td rowspan="1" colspan="1"><p>30.12.2022</p></td>      <td rowspan="1" colspan="1"><p>CAIXA e Governo</p><p>Estadual/Municipal</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | DATA LIMITE | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30.12.2022 | CAIXA e Governo<br>Estadual/Municipal |
 
 ## ANEXO II — RELAÇÃO DE TERMOS DE COMPROMISSO ABRANGIDOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Termo de Compromisso</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>036793883</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Nova Friburgo</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>036794242</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Teresópolis</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>040253568</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Eldorado do Sul</p></td>      <td rowspan="1" colspan="1"><p>Estudos e Projetos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>040252657</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Estudos e Projetos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>040253234</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>São Leopoldo</p></td>      <td rowspan="1" colspan="1"><p>Estudos e Projetos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>040249252</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>     </tr>    </tbody>   </table>
+| Termo de Compromisso | UF | Proponente | Município Beneficiado | Modalidade |
+| --- | --- | --- | --- | --- |
+| 036793883 | RJ | Estado | Nova Friburgo | Manejo de Águas Pluviais |
+| 036794242 | RJ | Estado | Teresópolis | Manejo de Águas Pluviais |
+| 040253568 | RS | Município | Eldorado do Sul | Estudos e Projetos |
+| 040252657 | RS | Estado | Porto Alegre | Estudos e Projetos |
+| 040253234 | RS | Município | São Leopoldo | Estudos e Projetos |
+| 040249252 | RS | Município | Porto Alegre | Manejo de Águas Pluviais |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4585/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4585"
-sha256_texto: "35dc2eec5f11591e4747f4d86e3563c805c54d8318ccbbb9ea95b8f89348648f"
+sha256_texto: "6b5cd46c4c3d72cf1095bfefbb24d762ad20212de1812d15fa89d18a0b160eef"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 38, de 11 de agosto de 2003
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: Besta Versão: GS Grand Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.957 cm³ Marca: Kia Fabricante: Kia Ano/modelo: 2003/2004 e 2004/2004
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Besta</p>     <p>Versão: GS Grand</p>    <p>Capacidade de transporte:    16 (dezesseis) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por    compressão a diesel</p>    <p>Cilindradas: 2.957 cm³</p>    <p>Marca: Kia</p>    <p>Fabricante: Kia</p>     <p>Ano/modelo: 2003/2004 e    2004/2004</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Besta
+
+Versão: GS Grand
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.957 cm³
+
+Marca: Kia
+
+Fabricante: Kia
+
+Ano/modelo: 2003/2004 e 2004/2004

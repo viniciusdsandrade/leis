@@ -47,4 +47,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260790</p></td>      <td rowspan="1" colspan="1"><p>JABOATÃO DOS GUARARAPES</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO RICARDO SELVA</p></td>      <td rowspan="1" colspan="1"><p>9499199</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>189473</p></td>      <td rowspan="1" colspan="1"><p>1.445.281,87</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260790 | JABOATÃO DOS GUARARAPES | INSTITUTO RICARDO SELVA | 9499199 | MUNICIPAL | 189473 | 1.445.281,87 |

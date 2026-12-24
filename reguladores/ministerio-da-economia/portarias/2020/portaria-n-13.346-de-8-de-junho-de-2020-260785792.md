@@ -21,7 +21,12 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em São Paulo a realizar os procedimentos para alienação onerosa dos bens a seguir discriminados, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>01</p></td><td><p>SP</p></td><td><p>Campinas</p></td><td><p>Rua Engenheiro Cândido Gomide 171, Jardim Guanabara</p></td><td><p>74.760</p></td><td><p>2º Cartório de Registro de Imóveis</p></td><td><p>Terreno</p></td><td><p>Área do Terreno: 10.391,43 m²</p></td></tr><tr><td><p>02</p></td><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>Rua Engenheiro Teixeira Soares, 401, Butantã</p></td><td><p>181.502</p></td><td><p>18º Ofício de Registro de Imóveis</p></td><td><p>Casa</p></td><td><p>Área do Terreno: 448,00 m²</p><p>Área Construída: 348,74 m²</p></td></tr><tr><td><p>03</p></td><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>Rua Pernambuco 36/42, Higienópolis</p></td><td><p>28</p></td><td><p>5º Ofício de Registro de Imóveis</p></td><td><p>Casa</p></td><td><p>Área do Terreno: 412,00 m²</p><p>Área Construída: 180,00 m²</p></td></tr><tr><td><p>04</p></td><td><p>SP</p></td><td><p>São José do Rio Preto</p></td><td><p>Avenida das Águias S/N, Chácara 26, Parque dos Pássaros</p></td><td><p>14.675</p></td><td><p>1º Cartório de Registro de Imóveis</p></td><td><p>Terreno</p></td><td><p>3.660,00 m²</p></td></tr></table>
+| Item | UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | SP | Campinas | Rua Engenheiro Cândido Gomide 171, Jardim Guanabara | 74.760 | 2º Cartório de Registro de Imóveis | Terreno | Área do Terreno: 10.391,43 m² |
+| 02 | SP | São Paulo | Rua Engenheiro Teixeira Soares, 401, Butantã | 181.502 | 18º Ofício de Registro de Imóveis | Casa | Área do Terreno: 448,00 m²<br>Área Construída: 348,74 m² |
+| 03 | SP | São Paulo | Rua Pernambuco 36/42, Higienópolis | 28 | 5º Ofício de Registro de Imóveis | Casa | Área do Terreno: 412,00 m²<br>Área Construída: 180,00 m² |
+| 04 | SP | São José do Rio Preto | Avenida das Águias S/N, Chácara 26, Parque dos Pássaros | 14.675 | 1º Cartório de Registro de Imóveis | Terreno | 3.660,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

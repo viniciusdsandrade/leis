@@ -29,7 +29,12 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><thead><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>“11</p> </td> <td> <p>96.08</p> </td> <td> <p>Canetas esferográficas; canetas e marcadores, com ponta de feltro ou com outras pontas porosas; canetas-tinteiro e outras canetas; estiletes para duplicadores; lapiseiras; canetas porta-penas, porta-lápis e artigos semelhantes; suas partes (incluindo as tampas e prendedores), exceto os artigos da posição 96.09</p> </td> </tr></thead><tbody><tr><td> <p>17</p> </td> <td> <p>39.16</p> </td> <td> <p>Espiral - perfil para encadernação de plástico e outros materiais das posições 39.01 a 39.14</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>3920.20.19</p> </td> <td> <p>Papel Celofane e tipo celofane</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>3926.10.00</p> </td> <td> <p>Artigos de escritório e artigos escolares de plástico e outros materiais das posições 39.01 a 39.14, exceto estojos</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| “11 | 96.08 | Canetas esferográficas; canetas e marcadores, com ponta de feltro ou com outras pontas porosas; canetas-tinteiro e outras canetas; estiletes para duplicadores; lapiseiras; canetas porta-penas, porta-lápis e artigos semelhantes; suas partes (incluindo as tampas e prendedores), exceto os artigos da posição 96.09 |
+| 17 | 39.16 | Espiral - perfil para encadernação de plástico e outros materiais das posições 39.01 a 39.14 |
+| 18 | 3920.20.19 | Papel Celofane e tipo celofane |
+| 19 | 3926.10.00 | Artigos de escritório e artigos escolares de plástico e outros materiais das posições 39.01 a 39.14, exceto estojos |
 
 ”.
 
@@ -37,7 +42,14 @@ P R O T O C O L O
 
 **Cláusula terceira** Ficam acrescentados os itens 42 a 47 ao Anexo Único do Protocolo ICMS 40/09:
 
-<table><thead><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>4820.10.00</p> </td> <td> <p>Livros de registro e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes</p> </td> </tr></thead><tbody><tr><td> <p>43</p> </td> <td> <p>4820.20.00</p> </td> <td> <p>Cadernos</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>4820.30.00</p> </td> <td> <p>Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>4820.40.00</p> </td> <td> <p>Formulários em blocos tipo “manifold”, mesmo com folhas intercaladas de papel-carbono</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>4820.50.00</p> </td> <td> <p>Álbuns para amostras ou para coleções</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>4820.90.00</p> </td> <td> <p>Outros</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 42 | 4820.10.00 | Livros de registro e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes |
+| 43 | 4820.20.00 | Cadernos |
+| 44 | 4820.30.00 | Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos |
+| 45 | 4820.40.00 | Formulários em blocos tipo “manifold”, mesmo com folhas intercaladas de papel-carbono |
+| 46 | 4820.50.00 | Álbuns para amostras ou para coleções |
+| 47 | 4820.90.00 | Outros |
 
 **Cláusula quarta** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

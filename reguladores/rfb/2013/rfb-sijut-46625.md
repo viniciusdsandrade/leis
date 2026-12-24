@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46625/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46625"
-sha256_texto: "51ce8c4dcdb25cdc725c7157e865bff3059e578c2f65b349b7ee1c229ea3cde3"
+sha256_texto: "433cb9ff8648fccbaf0beb64135122089732d6d9efd7aedab3f82d1e827fcc41"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 28, de 3 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BAURU - SP, no uso de suas at
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>159.137.188-01 </p>    </td>    <td>    <p>ELIENE ODRIA CABALEIRO </p>    </td>    <td>    <p>10825.721.768/2013-01 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 159.137.188-01 | ELIENE ODRIA CABALEIRO | 10825.721.768/2013-01 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

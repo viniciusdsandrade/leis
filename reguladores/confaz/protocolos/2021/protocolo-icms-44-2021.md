@@ -35,7 +35,10 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Rumo Malha Central S.A</p> </td> <td> <p>33.572.408/0004-30</p> </td> <td> <p>29.499.240-5</p> </td> <td> <p>Palmas - TO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Ferrovia Centro-Atlantica S.A</p> </td> <td> <p>00.924.429/0006-80</p> </td> <td> <p>10.285.297-9</p> </td> <td> <p>Leopoldo de Bulhões - GO</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 6 | Rumo Malha Central S.A | 33.572.408/0004-30 | 29.499.240-5 | Palmas - TO |
+| 7 | Ferrovia Centro-Atlantica S.A | 00.924.429/0006-80 | 10.285.297-9 | Leopoldo de Bulhões - GO |
 
 ”.
 

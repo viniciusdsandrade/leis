@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39933"
-sha256_texto: "2363751ebbe0b4cd47e2d82b3cb8de6015621d340fb7686ded682ef0688118b8"
+sha256_texto: "498e7a26f6cad14ad1c51bc21300289896fdb7b8dadd8aa8c49f88e4864d9535"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 50, de 1º de março de 2013
@@ -25,7 +25,10 @@ A Inspetora-Chefe Adjunta da Receita Federal do Brasil no Estado do Rio de Janei
 
 **Art. 1º** Incluídas as seguintes inscrições no registro de Ajudantes de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO ROMA TERRA DE FREITAS</p>    </td>    <td>    <p>117.700.697-98</p>    </td>    <td>    <p>10074.721207/2012-53</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO JACKSON VASCONCELOS JARDIM</p>    </td>    <td>    <p>025.670.577-14</p>    </td>    <td>    <p>10074.720555/2013-94</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEANDRO ROMA TERRA DE FREITAS | 117.700.697-98 | 10074.721207/2012-53 |
+| ANTONIO JACKSON VASCONCELOS JARDIM | 025.670.577-14 | 10074.720555/2013-94 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

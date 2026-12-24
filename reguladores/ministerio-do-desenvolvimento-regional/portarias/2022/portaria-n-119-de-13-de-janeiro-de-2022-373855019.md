@@ -23,7 +23,228 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, por procedimento sumário, a Situação de Emergência nos Municípios do Estado de Minas Gerais, conforme municípios relacionados no quadro abaixo, em decorrência de Tempestade Local/Convectiva - Chuvas Intensas - COBRADE - 1.3.2.1.4, Decreto Estadual nº 17, de 11 de janeiro de 2022, do Governo do Estado de Minas Gerais/MG.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Abaeté</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Abre Campo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Açucena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Água Boa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Alagoa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Alto Rio Doce</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Alvinópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Angelândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Araújos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Arinos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Astolfo Dutra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Augusto de Lima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Baependi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Baldim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Barão de Cocais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Barra Longa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Bela Vista de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Belo Oriente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Belo Vale</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Betim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Bocaiúva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Bom Despacho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Bonito de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Brumadinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Bugre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Caeté</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Cajuri</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Campo Azul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Capim Branco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Capitólio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Caputira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Carandaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Caratinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Carbonita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Careaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Carmo do Cajuru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>Cataguases</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>Caxambu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Chalé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Chapada do Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Chiador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Conceição da Aparecida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Conceição de Ipanema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Pará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Rio Verde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Congonhal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Congonhas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro Pena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Contagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Coronel Frabiciano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>Córrego Danta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>Cristianto Otoni</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>Cristina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>Crucilândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>Delta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>Diamantina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>Dionísio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>Divinópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Dom Silvério</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Dom Cavati</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>Dom Viçoso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>Dona Euzébia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Dores de Guanhães</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Engenheiro Navarro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>Esmeraldas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Espera Feliz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Estrela Dalva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>Estrela de Indaía</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Eugenópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>Felício dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Ferros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Florestal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Francisco Badaró</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Francisco Dumont</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>Galiléia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Gameleiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Goiabeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Gonçalves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Governador Valadares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>Guaraciaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>Guarani</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>Iapu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>Ibiá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>Ibirité</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>Igarapé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87</p></td>      <td rowspan="1" colspan="1"><p>Igaratinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>Iguatama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89</p></td>      <td rowspan="1" colspan="1"><p>Imbé de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>Inhapim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>Inimutaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>Ipaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>Ipanema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94</p></td>      <td rowspan="1" colspan="1"><p>Itacarambi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>Itaguara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>Itatiaiuçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>Itaúna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>Jaboticatubas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>Januária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>Japonvar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>Jeceaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>Jenipapo de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>Jequeri</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>Jequitaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>Joanésia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106</p></td>      <td rowspan="1" colspan="1"><p>João Monlevade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>107</p></td>      <td rowspan="1" colspan="1"><p>João Pinheiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>Joaquim Felício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>109</p></td>      <td rowspan="1" colspan="1"><p>José Gonçalves de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>Juatuba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>111</p></td>      <td rowspan="1" colspan="1"><p>Juvenília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112</p></td>      <td rowspan="1" colspan="1"><p>Lagoa dos Patos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>113</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Dourada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>114</p></td>      <td rowspan="1" colspan="1"><p>Leandro Ferreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>Leme do Prado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>Liberdade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>117</p></td>      <td rowspan="1" colspan="1"><p>Lontra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>Luisburgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>119</p></td>      <td rowspan="1" colspan="1"><p>Luislândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>Maravilhas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>Maria da Fé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Mário Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>123</p></td>      <td rowspan="1" colspan="1"><p>Martinho Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>124</p></td>      <td rowspan="1" colspan="1"><p>Mateus Leme</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>125</p></td>      <td rowspan="1" colspan="1"><p>Matipó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126</p></td>      <td rowspan="1" colspan="1"><p>Mercês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>127</p></td>      <td rowspan="1" colspan="1"><p>Mesquita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>128</p></td>      <td rowspan="1" colspan="1"><p>Mirabela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>129</p></td>      <td rowspan="1" colspan="1"><p>Miradouro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>Moeda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>131</p></td>      <td rowspan="1" colspan="1"><p>Montalvânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>132</p></td>      <td rowspan="1" colspan="1"><p>Muriaé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>133</p></td>      <td rowspan="1" colspan="1"><p>Mutum</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>134</p></td>      <td rowspan="1" colspan="1"><p>Naque</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>Nova Era</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>136</p></td>      <td rowspan="1" colspan="1"><p>Nova Lima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>137</p></td>      <td rowspan="1" colspan="1"><p>Nova Porteitinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>138</p></td>      <td rowspan="1" colspan="1"><p>Nova Serrana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139</p></td>      <td rowspan="1" colspan="1"><p>Nova União</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>Onça do Pitangui</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>141</p></td>      <td rowspan="1" colspan="1"><p>Oratórios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>142</p></td>      <td rowspan="1" colspan="1"><p>Ouro Branco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>143</p></td>      <td rowspan="1" colspan="1"><p>Papagaios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>144</p></td>      <td rowspan="1" colspan="1"><p>Pará de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>145</p></td>      <td rowspan="1" colspan="1"><p>Paraisópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>146</p></td>      <td rowspan="1" colspan="1"><p>Patrocínio do Muriaé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>147</p></td>      <td rowspan="1" colspan="1"><p>Pedra Bonita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>148</p></td>      <td rowspan="1" colspan="1"><p>Pedras de Maria da Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>149</p></td>      <td rowspan="1" colspan="1"><p>Pedro Leopoldo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>Pequi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>151</p></td>      <td rowspan="1" colspan="1"><p>Perdigão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>152</p></td>      <td rowspan="1" colspan="1"><p>Piedade de Caratinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>153</p></td>      <td rowspan="1" colspan="1"><p>Piedade de Ponte Nova</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>154</p></td>      <td rowspan="1" colspan="1"><p>Piedade dos Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>155</p></td>      <td rowspan="1" colspan="1"><p>Pingo D'Água</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>156</p></td>      <td rowspan="1" colspan="1"><p>Pintópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>157</p></td>      <td rowspan="1" colspan="1"><p>Piranga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>158</p></td>      <td rowspan="1" colspan="1"><p>Pirapora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>159</p></td>      <td rowspan="1" colspan="1"><p>Pitangui</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160</p></td>      <td rowspan="1" colspan="1"><p>Pocrane</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>161</p></td>      <td rowspan="1" colspan="1"><p>Pompéu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>162</p></td>      <td rowspan="1" colspan="1"><p>Ponto Chique</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>163</p></td>      <td rowspan="1" colspan="1"><p>Pouso Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>164</p></td>      <td rowspan="1" colspan="1"><p>Presidente Juscelino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>165</p></td>      <td rowspan="1" colspan="1"><p>Raposos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>166</p></td>      <td rowspan="1" colspan="1"><p>Raul Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>167</p></td>      <td rowspan="1" colspan="1"><p>Reduto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>168</p></td>      <td rowspan="1" colspan="1"><p>Ressaquinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>Riacho dos Machados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>170</p></td>      <td rowspan="1" colspan="1"><p>Rio Acima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>171</p></td>      <td rowspan="1" colspan="1"><p>Rio Manso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>172</p></td>      <td rowspan="1" colspan="1"><p>Rio Piracicaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>173</p></td>      <td rowspan="1" colspan="1"><p>Sabará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>174</p></td>      <td rowspan="1" colspan="1"><p>Santa Bárbara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>175</p></td>      <td rowspan="1" colspan="1"><p>Santa Bárbara do Tugúrio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>176</p></td>      <td rowspan="1" colspan="1"><p>Santa Fé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>177</p></td>      <td rowspan="1" colspan="1"><p>Santa Luzia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>178</p></td>      <td rowspan="1" colspan="1"><p>Santa Margarida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>179</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria de Itabira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>180</p></td>      <td rowspan="1" colspan="1"><p>Santa Rosa da Serra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>181</p></td>      <td rowspan="1" colspan="1"><p>Santana de Pirapama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>182</p></td>      <td rowspan="1" colspan="1"><p>Santana do Manhuaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>183</p></td>      <td rowspan="1" colspan="1"><p>Santana do Paraíso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>184</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Grama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>185</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Monte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>186</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Retiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>187</p></td>      <td rowspan="1" colspan="1"><p>São Francisco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>188</p></td>      <td rowspan="1" colspan="1"><p>São Gonçalo do Rio Abaixo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>189</p></td>      <td rowspan="1" colspan="1"><p>São Gongalo do Pará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>190</p></td>      <td rowspan="1" colspan="1"><p>São João da Lagoa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>191</p></td>      <td rowspan="1" colspan="1"><p>São João da Ponte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>192</p></td>      <td rowspan="1" colspan="1"><p>São João do Oriente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>193</p></td>      <td rowspan="1" colspan="1"><p>São Joaquim de Bicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>194</p></td>      <td rowspan="1" colspan="1"><p>São José da Lapa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>195</p></td>      <td rowspan="1" colspan="1"><p>São José da Varginha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>São José do Mantimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>197</p></td>      <td rowspan="1" colspan="1"><p>São Pedro dos Ferros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>198</p></td>      <td rowspan="1" colspan="1"><p>São Roque de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>199</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião da Bela Vista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>Sarzedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>201</p></td>      <td rowspan="1" colspan="1"><p>Senhora de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>202</p></td>      <td rowspan="1" colspan="1"><p>Sete Lagoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>203</p></td>      <td rowspan="1" colspan="1"><p>Simonésia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>204</p></td>      <td rowspan="1" colspan="1"><p>Soledade de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>205</p></td>      <td rowspan="1" colspan="1"><p>Taparuba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>206</p></td>      <td rowspan="1" colspan="1"><p>Tapiraí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>207</p></td>      <td rowspan="1" colspan="1"><p>Taquaraçu de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>208</p></td>      <td rowspan="1" colspan="1"><p>Timóteo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>209</p></td>      <td rowspan="1" colspan="1"><p>Tombos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>210</p></td>      <td rowspan="1" colspan="1"><p>Três Corações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>211</p></td>      <td rowspan="1" colspan="1"><p>Turmalina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>212</p></td>      <td rowspan="1" colspan="1"><p>Ubaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>213</p></td>      <td rowspan="1" colspan="1"><p>Ubaporanga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>214</p></td>      <td rowspan="1" colspan="1"><p>Urucânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>Urucuia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>216</p></td>      <td rowspan="1" colspan="1"><p>Vargem Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>217</p></td>      <td rowspan="1" colspan="1"><p>Várzea da Palma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>218</p></td>      <td rowspan="1" colspan="1"><p>Veredinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>219</p></td>      <td rowspan="1" colspan="1"><p>Vespasiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220</p></td>      <td rowspan="1" colspan="1"><p>Vieiras</p></td>     </tr>    </tbody>   </table>
+| Nº | MUNICÍPIO |
+| --- | --- |
+| 01 | Abaeté |
+| 02 | Abre Campo |
+| 03 | Açucena |
+| 04 | Água Boa |
+| 05 | Alagoa |
+| 06 | Alto Rio Doce |
+| 07 | Alvinópolis |
+| 08 | Angelândia |
+| 09 | Araújos |
+| 10 | Arinos |
+| 11 | Astolfo Dutra |
+| 12 | Augusto de Lima |
+| 13 | Baependi |
+| 14 | Baldim |
+| 15 | Barão de Cocais |
+| 16 | Barra Longa |
+| 17 | Bela Vista de Minas |
+| 18 | Belo Horizonte |
+| 19 | Belo Oriente |
+| 20 | Belo Vale |
+| 21 | Betim |
+| 22 | Bocaiúva |
+| 23 | Bom Despacho |
+| 24 | Bonito de Minas |
+| 25 | Brumadinho |
+| 26 | Bugre |
+| 27 | Caeté |
+| 28 | Cajuri |
+| 29 | Campo Azul |
+| 30 | Capim Branco |
+| 31 | Capitólio |
+| 32 | Caputira |
+| 33 | Carandaí |
+| 34 | Caratinga |
+| 35 | Carbonita |
+| 36 | Careaçu |
+| 37 | Carmo do Cajuru |
+| 38 | Cataguases |
+| 39 | Caxambu |
+| 40 | Chalé |
+| 41 | Chapada do Norte |
+| 42 | Chiador |
+| 43 | Conceição da Aparecida |
+| 44 | Conceição de Ipanema |
+| 45 | Conceição do Pará |
+| 46 | Conceição do Rio Verde |
+| 47 | Congonhal |
+| 48 | Congonhas |
+| 49 | Conselheiro Pena |
+| 50 | Contagem |
+| 51 | Coronel Frabiciano |
+| 52 | Córrego Danta |
+| 53 | Cristianto Otoni |
+| 54 | Cristina |
+| 55 | Crucilândia |
+| 56 | Delta |
+| 57 | Diamantina |
+| 58 | Dionísio |
+| 59 | Divinópolis |
+| 60 | Dom Silvério |
+| 61 | Dom Cavati |
+| 62 | Dom Viçoso |
+| 63 | Dona Euzébia |
+| 64 | Dores de Guanhães |
+| 65 | Engenheiro Navarro |
+| 66 | Esmeraldas |
+| 67 | Espera Feliz |
+| 68 | Estrela Dalva |
+| 69 | Estrela de Indaía |
+| 70 | Eugenópolis |
+| 71 | Felício dos Santos |
+| 72 | Ferros |
+| 73 | Florestal |
+| 74 | Francisco Badaró |
+| 75 | Francisco Dumont |
+| 76 | Galiléia |
+| 77 | Gameleiras |
+| 78 | Goiabeira |
+| 79 | Gonçalves |
+| 80 | Governador Valadares |
+| 81 | Guaraciaba |
+| 82 | Guarani |
+| 83 | Iapu |
+| 84 | Ibiá |
+| 85 | Ibirité |
+| 86 | Igarapé |
+| 87 | Igaratinga |
+| 88 | Iguatama |
+| 89 | Imbé de Minas |
+| 90 | Inhapim |
+| 91 | Inimutaba |
+| 92 | Ipaba |
+| 93 | Ipanema |
+| 94 | Itacarambi |
+| 95 | Itaguara |
+| 96 | Itatiaiuçu |
+| 97 | Itaúna |
+| 98 | Jaboticatubas |
+| 99 | Januária |
+| 100 | Japonvar |
+| 101 | Jeceaba |
+| 102 | Jenipapo de Minas |
+| 103 | Jequeri |
+| 104 | Jequitaí |
+| 105 | Joanésia |
+| 106 | João Monlevade |
+| 107 | João Pinheiro |
+| 108 | Joaquim Felício |
+| 109 | José Gonçalves de Minas |
+| 110 | Juatuba |
+| 111 | Juvenília |
+| 112 | Lagoa dos Patos |
+| 113 | Lagoa Dourada |
+| 114 | Leandro Ferreira |
+| 115 | Leme do Prado |
+| 116 | Liberdade |
+| 117 | Lontra |
+| 118 | Luisburgo |
+| 119 | Luislândia |
+| 120 | Maravilhas |
+| 121 | Maria da Fé |
+| 122 | Mário Campos |
+| 123 | Martinho Campos |
+| 124 | Mateus Leme |
+| 125 | Matipó |
+| 126 | Mercês |
+| 127 | Mesquita |
+| 128 | Mirabela |
+| 129 | Miradouro |
+| 130 | Moeda |
+| 131 | Montalvânia |
+| 132 | Muriaé |
+| 133 | Mutum |
+| 134 | Naque |
+| 135 | Nova Era |
+| 136 | Nova Lima |
+| 137 | Nova Porteitinha |
+| 138 | Nova Serrana |
+| 139 | Nova União |
+| 140 | Onça do Pitangui |
+| 141 | Oratórios |
+| 142 | Ouro Branco |
+| 143 | Papagaios |
+| 144 | Pará de Minas |
+| 145 | Paraisópolis |
+| 146 | Patrocínio do Muriaé |
+| 147 | Pedra Bonita |
+| 148 | Pedras de Maria da Cruz |
+| 149 | Pedro Leopoldo |
+| 150 | Pequi |
+| 151 | Perdigão |
+| 152 | Piedade de Caratinga |
+| 153 | Piedade de Ponte Nova |
+| 154 | Piedade dos Gerais |
+| 155 | Pingo D'Água |
+| 156 | Pintópolis |
+| 157 | Piranga |
+| 158 | Pirapora |
+| 159 | Pitangui |
+| 160 | Pocrane |
+| 161 | Pompéu |
+| 162 | Ponto Chique |
+| 163 | Pouso Alegre |
+| 164 | Presidente Juscelino |
+| 165 | Raposos |
+| 166 | Raul Soares |
+| 167 | Reduto |
+| 168 | Ressaquinha |
+| 169 | Riacho dos Machados |
+| 170 | Rio Acima |
+| 171 | Rio Manso |
+| 172 | Rio Piracicaba |
+| 173 | Sabará |
+| 174 | Santa Bárbara |
+| 175 | Santa Bárbara do Tugúrio |
+| 176 | Santa Fé |
+| 177 | Santa Luzia |
+| 178 | Santa Margarida |
+| 179 | Santa Maria de Itabira |
+| 180 | Santa Rosa da Serra |
+| 181 | Santana de Pirapama |
+| 182 | Santana do Manhuaçu |
+| 183 | Santana do Paraíso |
+| 184 | Santo Antônio do Grama |
+| 185 | Santo Antônio do Monte |
+| 186 | Santo Antônio do Retiro |
+| 187 | São Francisco |
+| 188 | São Gonçalo do Rio Abaixo |
+| 189 | São Gongalo do Pará |
+| 190 | São João da Lagoa |
+| 191 | São João da Ponte |
+| 192 | São João do Oriente |
+| 193 | São Joaquim de Bicas |
+| 194 | São José da Lapa |
+| 195 | São José da Varginha |
+| 196 | São José do Mantimento |
+| 197 | São Pedro dos Ferros |
+| 198 | São Roque de Minas |
+| 199 | São Sebastião da Bela Vista |
+| 200 | Sarzedo |
+| 201 | Senhora de Oliveira |
+| 202 | Sete Lagoas |
+| 203 | Simonésia |
+| 204 | Soledade de Minas |
+| 205 | Taparuba |
+| 206 | Tapiraí |
+| 207 | Taquaraçu de Minas |
+| 208 | Timóteo |
+| 209 | Tombos |
+| 210 | Três Corações |
+| 211 | Turmalina |
+| 212 | Ubaí |
+| 213 | Ubaporanga |
+| 214 | Urucânia |
+| 215 | Urucuia |
+| 216 | Vargem Alegre |
+| 217 | Várzea da Palma |
+| 218 | Veredinha |
+| 219 | Vespasiano |
+| 220 | Vieiras |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

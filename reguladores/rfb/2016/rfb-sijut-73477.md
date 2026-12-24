@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73477/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73477/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73477"
-sha256_texto: "a6a9f696e6f92b25e6aaa3ba7feeb76d41a7840b4e8bf647d01f00b1055bdc5e"
+sha256_texto: "6aea4e1a4f5c836cdb0cb2ef31f483f501da943458fbef6bc61acfcfb2953eb0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 152, de 19 de abril de 2016
@@ -33,7 +33,13 @@ ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTON  			ROMANOV</p>  		</td>  		<td>  			<p>063.431.087-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HELENE  			VERDIER GORCIAS</p>  		</td>  		<td>  			<p>062.485.157.51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KARLA  			RAE PIPER</p>  		</td>  		<td>  			<p>063.410.697-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LAURA  			DAYNA LOUISE DEYELL</p>  		</td>  		<td>  			<p>063.397.107-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RITA  			BIBE DA COSTA</p>  		</td>  		<td>  			<p>700.920.004-10</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| ANTON ROMANOV | 063.431.087-93 |
+| HELENE VERDIER GORCIAS | 062.485.157.51 |
+| KARLA RAE PIPER | 063.410.697-07 |
+| LAURA DAYNA LOUISE DEYELL | 063.397.107-35 |
+| RITA BIBE DA COSTA | 700.920.004-10 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

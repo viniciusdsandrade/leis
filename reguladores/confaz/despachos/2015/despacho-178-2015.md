@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 178 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições, conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificada, para fabricação de bobinas de papel para uso em Equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PERFILGRAFICA LTDA.</p> </td> <td> <p>Rua Alameda das Hortênsias, 48, Imbiribeira, Recife, PE</p> </td> <td> <p>08.829.277/0001-33</p> </td> <td> <p>0097607-50</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| PERFILGRAFICA LTDA. | Rua Alameda das Hortênsias, 48, Imbiribeira, Recife, PE | 08.829.277/0001-33 | 0097607-50 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

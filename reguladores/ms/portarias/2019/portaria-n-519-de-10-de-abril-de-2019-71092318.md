@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>Código de incentivo</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>RS</p></td><td><p>Novo Hamburgo</p></td><td><p>431340</p></td><td><p>9361413</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.42</p></td><td><p>25000.217721/2018-15</p></td><td><p>R$ 2.100.000,00</p></td><td><p>Municipal</p></td><td><p>45953</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | Código de incentivo | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Novo Hamburgo | 431340 | 9361413 | Opção V | 6 (seis) | 82.42 | 25000.217721/2018-15 | R$ 2.100.000,00 | Municipal | 45953 |

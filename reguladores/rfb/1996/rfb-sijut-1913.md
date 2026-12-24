@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1913/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1913/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1913"
-sha256_texto: "781adf6af8d98364b68e3cb588a2d6debd1c3ae66c716f147a1fc1ef9caa63bc"
+sha256_texto: "3cb9bf2aa8cd3bf7a3c462cba1558f28517f7b88f66f14d9493719e6d96f57f5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 46, de 24 de outubro de 1996
@@ -27,6 +27,6 @@ Declara que o valor de ressarcimento dos selos de controle, por milheiro de unid
 
 Bebida exportação-miniatura azul marinho R$ 10,22 Bebida exportação azul marinho R$ 18,75
 
-<table>        <tbody>          <tr>            <td>                     Bebida exportação-miniatura azul marinho   R$ 10,22                     Bebida exportação azul marinho             R$ 18,75            </td>          </tr>        </tbody>      </table>
+Bebida exportação-miniatura azul marinho R$ 10,22 Bebida exportação azul marinho R$ 18,75
 
 EVERARDO MACIEL

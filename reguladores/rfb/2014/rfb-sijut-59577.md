@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59577/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59577/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59577"
-sha256_texto: "65bfec2113760c9ba36827c690f014361057ceecabf1ea1af6f2a4948b20f170"
+sha256_texto: "aeab4f7a1e0250bc364e25b3b8cce49c1fe2b7379ad9b2c5b626c879f21e15d1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 368, de 18 de dezembro de 2014
@@ -27,9 +27,17 @@ Anular as inscrições, no Cadastro Nacional de Pessoa Jurídica (CNPJ), dos con
 
 A anulação é motivada pela constatação de vício na inscrição do CNPJ, conforme previsto no inciso II do art. 33 da Instrução Normativa RFB nº 1.470 de 30/05/2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 13807.723573/2013-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MARCOS ANTONIO FERREIRA DA SILVA 02967632414</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.299.012/0001-73</p>  		</td>  	</tr>  </table>
+PROCESSO Nº: 13807.723573/2013-02
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 13062.720266/2013-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MARTA DE ARRUDA SCHUTZ BECKER 01251380085</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			15.256.965/0001-17</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: MARCOS ANTONIO FERREIRA DA SILVA 02967632414
+
+CNPJ: 14.299.012/0001-73
+
+PROCESSO Nº: 13062.720266/2013-12
+
+CONTRIBUINTE: MARTA DE ARRUDA SCHUTZ BECKER 01251380085
+
+CNPJ: 15.256.965/0001-17
 
 Data de cancelamento: efeitos a partir da data de inscrição.
 

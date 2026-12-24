@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>522045</p></td><td><p>GO</p></td><td><p>Senador Canedo</p></td><td><p>7157681</p></td><td><p>Municipal</p></td><td><p>53233</p></td><td><p>Opção V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V</p></td><td><p>NÃO</p></td><td><p>1.500.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 522045 | GO | Senador Canedo | 7157681 | Municipal | 53233 | Opção V | 82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V | NÃO | 1.500.000,00 |

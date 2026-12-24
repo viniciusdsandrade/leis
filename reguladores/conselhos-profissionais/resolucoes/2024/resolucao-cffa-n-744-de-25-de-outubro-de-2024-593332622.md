@@ -37,7 +37,15 @@ O Conselho Federal de Fonoaudiologia, no uso de suas atribuições legais e regi
 
 **Art. 4º** A anuidade devida pela pessoa jurídica inscrita nos Conselhos Regionais de Fonoaudiologia, a partir de 1º de janeiro de 2025, será cobrada de acordo com as seguintes classes de capital social:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital social</p></td>      <td rowspan="1" colspan="1"><p>Valor da anuidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 322,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 408,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 e até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 494,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 e até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 583,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 e até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 671,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 e até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 759,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 848,19</p></td>     </tr>    </tbody>   </table>
+| Faixas | Capital social | Valor da anuidade |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 322,10 |
+| 2ª | Acima de R$ 50.000,00 e até R$ 200.000,00 | R$ 408,32 |
+| 3ª | Acima de R$ 200.000,00 e até R$ 500.000,00 | R$ 494,51 |
+| 4ª | Acima de R$ 500.000,00 e até R$ 1.000.000,00 | R$ 583,90 |
+| 5ª | Acima de R$ 1.000.000,00 e até R$ 2.000.000,00 | R$ 671,89 |
+| 6ª | Acima de R$ 2.000.000,00 e até R$ 10.000.000,00 | R$ 759,85 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 848,19 |
 
 **Art. 5º** No pagamento da anuidade de pessoa jurídica, são válidas as seguintes condições: I - concessão de desconto de 10% (dez por cento) para pagamento efetuado, em cota única, até o dia 31 de janeiro de 2025; II - concessão de desconto de 5% (cinco por cento) para pagamento efetuado, em cota única, até o dia 28 de fevereiro de 2025; III - ausência de desconto para pagamento efetuado, em cota única, até o dia 31 de março de 2025; IV - ausência de desconto para pagamento em até 8 (oito) parcelas, mensais e consecutivas, vencendo-se cada uma no último dia do mês, a partir de janeiro.
 

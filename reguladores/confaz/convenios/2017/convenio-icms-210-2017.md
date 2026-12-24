@@ -43,7 +43,9 @@ b) com desoneração das contribuições para os Programas de Integração Socia
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Cloridrato de pazopanibe</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 69 | Cloridrato de pazopanibe |
 
 .”.
 

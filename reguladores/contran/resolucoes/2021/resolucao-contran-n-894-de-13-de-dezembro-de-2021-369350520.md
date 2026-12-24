@@ -87,4 +87,26 @@ Ministério das Relações Exteriores
 
 CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Data de vencimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de renovação</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março e abril de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio e junho de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de janeiro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho e agosto de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 28 de fevereiro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro e outubro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de março de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro e dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 30 de abril de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro e fevereiro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março e abril de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de junho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio e junho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de julho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho e agosto de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro e outubro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro e dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro e fevereiro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 30 de novembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março e abril de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de janeiro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 28 de fevereiro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de março de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 30 de abril de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 30 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de julho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de agosto de 2023</p></td>     </tr>    </tbody>   </table>
+| **Data de vencimento** | **Período de renovação** |
+| --- | --- |
+| Março e abril de 2020 | até 31 de dezembro de 2021 |
+| Maio e junho de 2020 | até 31 de janeiro de 2022 |
+| Julho e agosto de 2020 | até 28 de fevereiro de 2022 |
+| Setembro e outubro de 2020 | até 31 de março de 2022 |
+| Novembro e dezembro de 2020 | até 30 de abril de 2022 |
+| Janeiro e fevereiro de 2021 | até 31 de maio de 2022 |
+| Março e abril de 2021 | até 30 de junho de 2022 |
+| Maio e junho de 2021 | até 31 de julho de 2022 |
+| Julho e agosto de 2021 | até 31 de agosto de 2022 |
+| Setembro e outubro de 2021 | até 30 de setembro de 2022 |
+| Novembro e dezembro de 2021 | até 31 de outubro de 2022 |
+| Janeiro e fevereiro de 2022 | até 30 de novembro de 2022 |
+| Março e abril de 2022 | até 31 de dezembro de 2022 |
+| Maio de 2022 | até 31 de janeiro de 2023 |
+| Junho de 2022 | até 28 de fevereiro de 2023 |
+| Julho de 2022 | até 31 de março de 2023 |
+| Agosto de 2022 | até 30 de abril de 2023 |
+| Setembro de 2022 | até 31 de maio de 2023 |
+| Outubro de 2022 | até 30 de junho de 2023 |
+| Novembro de 2022 | até 31 de julho de 2023 |
+| Dezembro de 2022 | até 31 de agosto de 2023 |

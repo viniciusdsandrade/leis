@@ -35,7 +35,9 @@ II – o item seguinte ao Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>Descrição das mercadorias</p> </td> <td> <p>MVA ORIGINAL (%)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>3214.90.00</p> </td> <td> <p>Outras argamassas</p> </td> <td> <p>37%</p> </td> </tr></tbody></table>
+| Item | NCM/SH | Descrição das mercadorias | MVA ORIGINAL (%) |
+| --- | --- | --- | --- |
+|  | 3214.90.00 | Outras argamassas | 37% |
 
 “.
 

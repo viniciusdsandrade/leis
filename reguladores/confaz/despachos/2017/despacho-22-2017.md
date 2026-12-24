@@ -27,11 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande do sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SERVER INFORMÁTICA LTDA</p> </td> <td> <p>93.483.238/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0012017, nome:Business Shop, versão: 4.80.0, código MD-5: 7456d01ef0f5dbbaf9661f8795b35e33</p> <p>*Caixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SERVER INFORMÁTICA LTDA | 93.483.238/0001-04 | Laudo de Análise Funcional de PAF-ECF número: PRS0012017, nome:Business Shop, versão: 4.80.0, código MD-5: 7456d01ef0f5dbbaf9661f8795b35e33<br>\*Caixa |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SUPRIDATA TELEINFORMÁTICA LTDA</p> </td> <td> <p>03.675.332/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0102015Rn01, nome:Supridata PAF- ECF, versão:2.0, código MD-5:</p> <p>0b8bb7c2668364e9e6005d070c9daaea</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SUPRIDATA TELEINFORMÁTICA LTDA | 03.675.332/0001-64 | Laudo de Análise Funcional de PAF-ECF número: IFL0102015Rn01, nome:Supridata PAF- ECF, versão:2.0, código MD-5:<br>0b8bb7c2668364e9e6005d070c9daaea |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

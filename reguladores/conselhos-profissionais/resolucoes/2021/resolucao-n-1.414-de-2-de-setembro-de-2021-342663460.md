@@ -25,7 +25,10 @@ O PRESIDENTE DO CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atri
 
 I - 2ª Reformulação do CRMV-MA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.263.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.463.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.655.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.455.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.918.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.918.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.263.000,00 | Despesa Corrente | 1.463.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.655.000,00 | Despesa de Capital | 1.455.000,00 |
+| TOTAL | 2.918.000,00 | TOTAL | 2.918.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

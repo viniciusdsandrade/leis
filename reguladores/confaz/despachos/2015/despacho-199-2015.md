@@ -29,19 +29,30 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TOTAL AUTOMACAO E SOFTWARE LTDA EPP</p> </td> <td> <p>05.605.430/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1962015, nome: MS PDV, versão:2.0.3, código MD-5: AF166C45FA82434236DF08B25B584AF1</p> <p>* PAF.PDV</p> </td> </tr><tr><td> <p>TOTVS S.A.</p> </td> <td> <p>53.113.791/0001-22</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1892015, nome:PROTHEUS, versão:POL1892015, código MD-5:</p> <p>0478C6F3F8B48837EC5631A95B78146E *SIGAPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TOTAL AUTOMACAO E SOFTWARE LTDA EPP | 05.605.430/0001-50 | Laudo de Análise Funcional PAF-ECF número: POL1962015, nome: MS PDV, versão:2.0.3, código MD-5: AF166C45FA82434236DF08B25B584AF1<br>\* PAF.PDV |
+| TOTVS S.A. | 53.113.791/0001-22 | Laudo de Análise Funcional PAF-ECF número: POL1892015, nome:PROTHEUS, versão:POL1892015, código MD-5:<br>0478C6F3F8B48837EC5631A95B78146E \*SIGAPAF |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOFT N COMÉRCIO DE INFORMÁTICA LTDA ME</p> </td> <td> <p>10.225.005/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO1962015, nome: N Money, versão: 2.03a, código MD-5: CC88757 40E4227E56798513E7 46EFEF2</p> </td> </tr><tr><td> <p>CASA DA AUTOMAÇÃO LTDA</p> </td> <td> <p>14.618.783/0001·86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO1972015, nome: Casa Visual - PDV, versão: 1.4, código MD-5:</p> <p>E2840A2098DEB06DB90C778A5A8E6CBD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFT N COMÉRCIO DE INFORMÁTICA LTDA ME | 10.225.005/0001-76 | Laudo de Análise Funcional PAF-ECF número: UNO1962015, nome: N Money, versão: 2.03a, código MD-5: CC88757 40E4227E56798513E7 46EFEF2 |
+| CASA DA AUTOMAÇÃO LTDA | 14.618.783/0001·86 | Laudo de Análise Funcional PAF-ECF número: UNO1972015, nome: Casa Visual - PDV, versão: 1.4, código MD-5:<br>E2840A2098DEB06DB90C778A5A8E6CBD |
 
 3\. Pontíficia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VISUAL MIX SOLUÇÕES LTDA</p> </td> <td> <p>04.965.410/0001-28</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0142015, nome: Visual Store, versão: 100.23.30, código MD-5: 13521afdbd6036b18540eefd248a485c</p> </td> </tr><tr><td> <p>VISUAL MIX SOLUÇÕES LTDA</p> </td> <td> <p>04.965.410/0001-28</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0152015, nome: Visual Store, versão: 100.24.30, código MD-5: 7eda6ec05b2006f6342a1b88deb16a3f</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VISUAL MIX SOLUÇÕES LTDA | 04.965.410/0001-28 | Laudo de Análise Funcional PAF-ECF número: PSP0142015, nome: Visual Store, versão: 100.23.30, código MD-5: 13521afdbd6036b18540eefd248a485c |
+| VISUAL MIX SOLUÇÕES LTDA | 04.965.410/0001-28 | Laudo de Análise Funcional PAF-ECF número: PSP0152015, nome: Visual Store, versão: 100.24.30, código MD-5: 7eda6ec05b2006f6342a1b88deb16a3f |
 
 4\. Universidade Luterana do Brasil - ULB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFO WORD TECNOLOGIA E INFORMATICA - ME</p> </td> <td> <p>00.959.246/0001-95</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB00322014RN01, nome: AUTOMAFACIL PDV, versão: 4.0.40, código MD-5:</p> <p>f44223cf578467507542400a4812d9dea</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFO WORD TECNOLOGIA E INFORMATICA - ME | 00.959.246/0001-95 | Laudo de Análise Funcional PAF-ECF número: ULB00322014RN01, nome: AUTOMAFACIL PDV, versão: 4.0.40, código MD-5:<br>f44223cf578467507542400a4812d9dea |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

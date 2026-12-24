@@ -43,4 +43,6 @@ ROGÉRIO MARINHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - IN MCIDADES N. 22/2018
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Ribeirão Preto</p></td>      <td rowspan="1" colspan="1"><p>2562.9.0504/2021</p></td>      <td rowspan="1" colspan="1"><p>Prefeitura Municipal de Ribeirão Preto</p></td>      <td rowspan="1" colspan="1"><p>Estudos e Projetos</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de Projeto Básico e Estudos Ambientais para aproveitamento da água do rio Pardo para abastecimento público no município de Ribeirão Preto-SP</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| SP | Ribeirão Preto | 2562.9.0504/2021 | Prefeitura Municipal de Ribeirão Preto | Estudos e Projetos | Elaboração de Projeto Básico e Estudos Ambientais para aproveitamento da água do rio Pardo para abastecimento público no município de Ribeirão Preto-SP |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63234/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63234/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63234"
-sha256_texto: "ae208161b77050a5ef7556b1b30fd1fbb5a437582841b28606e38e7f060153d3"
+sha256_texto: "f3a0be40a776ef1fc0716774630716d6066b1c8fe09e1c84dcb147d7e2a54bda"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 10, de 14 de abril de 2015
@@ -33,4 +33,6 @@ DANIEL OLIVEIRA RIBEIRO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIG  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.910.576/0001-26</p>  		</td>  		<td>  			<p>CANA  			BOA</p>  		</td>  		<td>  			<p>De  			376 ml até 670 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIG TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 16.910.576/0001-26 | CANA BOA | De 376 ml até 670 ml | 2208.40.00 | D |

@@ -25,7 +25,10 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>112</p></td><td><p>COOPERATIVA DOS AGRICULTORES FAMILIARES DE POÇO FUNDO E REGIÃO LTDA. - COOPFAM</p></td><td><p>06.238.484/0001-98</p></td></tr><tr><td><p>113</p></td><td><p>ED&amp;F MAN VOLCAFE BRASIL LTDA</p></td><td><p>33.729.690/0018-11</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 112 | COOPERATIVA DOS AGRICULTORES FAMILIARES DE POÇO FUNDO E REGIÃO LTDA. - COOPFAM | 06.238.484/0001-98 |
+| 113 | ED&amp;F MAN VOLCAFE BRASIL LTDA | 33.729.690/0018-11 |
 
 "
 

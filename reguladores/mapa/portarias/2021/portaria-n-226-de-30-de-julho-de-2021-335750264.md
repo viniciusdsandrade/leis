@@ -23,15 +23,33 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1179 - SP</p></td>      <td rowspan="1" colspan="1"><p>Adriele de Souza Gomes</p></td>      <td rowspan="1" colspan="1"><p>47.145</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1180 - SP</p></td>      <td rowspan="1" colspan="1"><p>Aline Débora Dalazem</p></td>      <td rowspan="1" colspan="1"><p>49.510</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1181 - SP</p></td>      <td rowspan="1" colspan="1"><p>Felipe Aparecido Cassimiro</p></td>      <td rowspan="1" colspan="1"><p>49.214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1182 - SP</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Henrique Porto Araujo</p></td>      <td rowspan="1" colspan="1"><p>44.086</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1183 - SP</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Luis Mansine Sicchieri</p></td>      <td rowspan="1" colspan="1"><p>50.962</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1184 - SP</p></td>      <td rowspan="1" colspan="1"><p>Jair Cardoso Ribas</p></td>      <td rowspan="1" colspan="1"><p>41.229</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1185 - SP</p></td>      <td rowspan="1" colspan="1"><p>Laíra Aparecida Botelho</p></td>      <td rowspan="1" colspan="1"><p>47.648</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1186 - SP</p></td>      <td rowspan="1" colspan="1"><p>Letícia Albergaria Campos Segala</p></td>      <td rowspan="1" colspan="1"><p>51.845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1187 - SP</p></td>      <td rowspan="1" colspan="1"><p>Rafaella Adams Philippsen</p></td>      <td rowspan="1" colspan="1"><p>53.194</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1188 - SP</p></td>      <td rowspan="1" colspan="1"><p>Rafaella Prestes Di Pietro Benetton</p></td>      <td rowspan="1" colspan="1"><p>41.963</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1189 - SP</p></td>      <td rowspan="1" colspan="1"><p>Wesley Rodrigo Nanini dos Santos</p></td>      <td rowspan="1" colspan="1"><p>42.173</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1190 - SP</p></td>      <td rowspan="1" colspan="1"><p>Wilson Henrique Faria Junior</p></td>      <td rowspan="1" colspan="1"><p>41.159</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1179 - SP | Adriele de Souza Gomes | 47.145 |
+| 1180 - SP | Aline Débora Dalazem | 49.510 |
+| 1181 - SP | Felipe Aparecido Cassimiro | 49.214 |
+| 1182 - SP | Guilherme Henrique Porto Araujo | 44.086 |
+| 1183 - SP | Guilherme Luis Mansine Sicchieri | 50.962 |
+| 1184 - SP | Jair Cardoso Ribas | 41.229 |
+| 1185 - SP | Laíra Aparecida Botelho | 47.648 |
+| 1186 - SP | Letícia Albergaria Campos Segala | 51.845 |
+| 1187 - SP | Rafaella Adams Philippsen | 53.194 |
+| 1188 - SP | Rafaella Prestes Di Pietro Benetton | 41.963 |
+| 1189 - SP | Wesley Rodrigo Nanini dos Santos | 42.173 |
+| 1190 - SP | Wilson Henrique Faria Junior | 41.159 |
 
 EQUÍDEOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1191 - SP</p></td>      <td rowspan="1" colspan="1"><p>Luca Hamsi Caridá</p></td>      <td rowspan="1" colspan="1"><p>47.170</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1191 - SP | Luca Hamsi Caridá | 47.170 |
 
 ANIMAIS DE LABORATÓRIO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1192 - SP</p></td>      <td rowspan="1" colspan="1"><p>Christian Albert Merkel</p></td>      <td rowspan="1" colspan="1"><p>12.095</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1193 - SP</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Pompeu</p></td>      <td rowspan="1" colspan="1"><p>04.588</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1192 - SP | Christian Albert Merkel | 12.095 |
+| 1193 - SP | Eduardo Pompeu | 04.588 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

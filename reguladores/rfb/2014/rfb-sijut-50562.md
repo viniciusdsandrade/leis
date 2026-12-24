@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50562/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50562/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50562"
-sha256_texto: "8d3e399320d012f5203202d1521bf5900eb612aa8e3dae2b1bc4fccdfecab186"
+sha256_texto: "dd7ad0b0f1b3bd2b220d32a7c99b48397f97c8a58c807d32e0a2cffc532fbce5"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF09 nº 168, de 10 de março de 2014
@@ -31,7 +31,39 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 9ª REGIÃO FISCAL, no uso das
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Número do PER/DCOMP com    demonstrativo de crédito </p>    </td>    <td>    <p>CNPJ básico do    declarante/sucessor </p>    </td>    <td>    <p>Delegacia destino da    transferência </p>    </td>   </tr>   <tr>    <td>    <p>259957494125061213027877 </p>    </td>    <td>    <p>04.041.933 </p>    </td>    <td rowspan="5">    <p>DRF/Maringá/PR </p>    </td>   </tr>   <tr>    <td>    <p>059575297721121213026978 </p>    </td>    <td>    <p>02.147.467 </p>    </td>   </tr>   <tr>    <td>    <p>013313997616121017023644 </p>    </td>    <td>    <p>01.178.298 </p>    </td>   </tr>   <tr>    <td>    <p>119205405120041012029328 </p>    </td>    <td>    <p>01.655.350 </p>    </td>   </tr>   <tr>    <td>    <p>413594704319021013028810 </p>    </td>    <td>    <p>76.484.013 </p>    </td>   </tr>   <tr>    <td>    <p>275058163024031017058149 </p>    </td>    <td rowspan="2">    <p>75.055.772 </p>    </td>    <td rowspan="2">    <p>DRF/Foz do Iguaçu/PR </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>081498118104071213068009 </p>    </td>    <td rowspan="4">    <p>02.358.947 </p>    </td>    <td rowspan="19">    <p>DRF/Joinville/SC </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>393140906818111013060834 </p>    </td>    <td>    <p>08.693.584 </p>    </td>   </tr>   <tr>    <td>    <p>340713912427031313067580 </p>    </td>    <td rowspan="4">    <p>09.599.656 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>202512797905101013064207 </p>    </td>    <td rowspan="4">    <p>04.246.046 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>324467688204011313062972 </p>    </td>    <td rowspan="4">    <p>11.777.130 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>037320902106041013067111 </p>    </td>    <td rowspan="2">    <p>00.893.451 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>211674198020101113021720 </p>    </td>    <td>    <p>01.448.758 </p>    </td>    <td rowspan="4">    <p>DRF/Lages/SC </p>    </td>   </tr>   <tr>    <td>    <p>335697133821081217026880 </p>    </td>    <td>    <p>00.198.057 </p>    </td>   </tr>   <tr>    <td>    <p>090738342015101017039543 </p>    </td>    <td>    <p>04.081.068 </p>    </td>   </tr>   <tr>    <td>    <p>029583615128091217029062 </p>    </td>    <td>    <p>78.391.612 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Número do PER/DCOMP com demonstrativo de crédito</td><td>CNPJ básico do declarante/sucessor</td><td>Delegacia destino da transferência</td></tr>
+<tr><td>259957494125061213027877</td><td>04.041.933</td><td rowspan="5">DRF/Maringá/PR</td></tr>
+<tr><td>059575297721121213026978</td><td>02.147.467</td></tr>
+<tr><td>013313997616121017023644</td><td>01.178.298</td></tr>
+<tr><td>119205405120041012029328</td><td>01.655.350</td></tr>
+<tr><td>413594704319021013028810</td><td>76.484.013</td></tr>
+<tr><td>275058163024031017058149</td><td rowspan="2">75.055.772</td><td rowspan="2">DRF/Foz do Iguaçu/PR</td></tr>
+<tr><td></td></tr>
+<tr><td>081498118104071213068009</td><td rowspan="4">02.358.947</td><td rowspan="19">DRF/Joinville/SC</td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>393140906818111013060834</td><td>08.693.584</td></tr>
+<tr><td>340713912427031313067580</td><td rowspan="4">09.599.656</td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>202512797905101013064207</td><td rowspan="4">04.246.046</td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>324467688204011313062972</td><td rowspan="4">11.777.130</td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td>037320902106041013067111</td><td rowspan="2">00.893.451</td></tr>
+<tr><td></td></tr>
+<tr><td>211674198020101113021720</td><td>01.448.758</td><td rowspan="4">DRF/Lages/SC</td></tr>
+<tr><td>335697133821081217026880</td><td>00.198.057</td></tr>
+<tr><td>090738342015101017039543</td><td>04.081.068</td></tr>
+<tr><td>029583615128091217029062</td><td>78.391.612</td></tr>
+</table>
 
 LUIZ BERNARDI
 

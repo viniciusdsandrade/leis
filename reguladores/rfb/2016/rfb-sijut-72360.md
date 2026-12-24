@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72360/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72360/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72360"
-sha256_texto: "b1bf5623070c0bb93d76a66c78cd6f30e5c00e1f3d7fad4e9bcf138fd729e5c5"
+sha256_texto: "c295efe4cecc1e7bfc96bd317c19f918bfaee005c4c9f246ab9a2ca00ffca828"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 30, de 18 de março de 2016
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR no uso das atribuiçõe
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por esta empresa, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p> CNPJ  			  			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NET  			COBRANÇA ESPECIALIZADA LTDA - ME</p>  		</td>  		<td>  			<p>12.484.742/0001-19</p>  		</td>  		<td>  			<p>10980.720660/2016-43</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| NET COBRANÇA ESPECIALIZADA LTDA - ME | 12.484.742/0001-19 | 10980.720660/2016-43 |
 
 ARTHUR CEZAR ROCHA CAZELLA

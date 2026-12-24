@@ -25,21 +25,29 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17/09/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000727/2014-99</p></td>      <td rowspan="1" colspan="1"><p>BLUEPEX SECURITY SOLUTIONS</p></td>      <td rowspan="1" colspan="1"><p>02.227.843/0001-50</p></td>      <td rowspan="1" colspan="1"><p>BLUEPEX CONTROLE E SEGURANÇA EM TI LTDA.</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 17/09/2014 | 60314.000727/2014-99 | BLUEPEX SECURITY SOLUTIONS | 02.227.843/0001-50 | BLUEPEX CONTROLE E SEGURANÇA EM TI LTDA. |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17/09/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000727/2014-99</p></td>      <td rowspan="1" colspan="1"><p>BLUEPEX</p></td>      <td rowspan="1" colspan="1"><p>02.227.843/0001-50</p></td>      <td rowspan="1" colspan="1"><p>BLUEPEX TECNOLOGIA S/A.</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 17/09/2014 | 60314.000727/2014-99 | BLUEPEX | 02.227.843/0001-50 | BLUEPEX TECNOLOGIA S/A. |
 
 **Art. 2º** Alterar a Portaria GM-MD nº 5.179, de 15 de dezembro de 2021, publicada no Diário Oficial da União nº 237, de 17 de dezembro de 2021, seção 1, página 46, conforme informações constantes nas tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ON-HIGHWAY BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>36.519.422/0001-15</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 2. | ON-HIGHWAY BRASIL LTDA | 36.519.422/0001-15 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>IVG BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>36.519.422/0001-15</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 2. | IVG BRASIL LTDA | 36.519.422/0001-15 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

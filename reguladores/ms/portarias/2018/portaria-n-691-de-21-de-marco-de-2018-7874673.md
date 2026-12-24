@@ -37,11 +37,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica reclassificado para tipo III os leitos da Unidade de Tratamento Intensivo Adulto, Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 22.735</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2092611</p></td><td><p>Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP</p></td><td></td></tr><tr><td><p>Leito: 26.04 Adulto</p></td><td></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 22.735 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2092611 | Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP |  |
+| Leito: 26.04 Adulto |  | 10 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 22.733</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2092611</p></td><td><p>Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP</p></td><td></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td></td><td><p>20</p></td></tr></table>
+| Proposta SAIPS: 22.733 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2092611 | Santa Casa de Barretos - Santa Casa de Misericórdia de Barretos - Barretos/SP |  |
+| Leito: 26.01 Adulto |  | 20 |
 
 **Art. 3º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

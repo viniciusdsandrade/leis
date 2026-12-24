@@ -8,7 +8,7 @@ revogada: null
 versao_texto: "Texto e notas oficiais do portal CONFAZ conforme a captura; sem certificação de vigência."
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV053_26"
 sha256_html_fonte: "1a9b6e1b1d204336def9cbce44a8b7632c28c341d909b78f4cf186c87907a4c2"
-sha256_texto: "d39a10b1ee4998313923a89fc6a8150075318fcde55c6e84749b72447de83844"
+sha256_texto: "9518cc9e34eee732024dbdff19f1188433ea13be7bb199aebd421b773a7db97e"
 baixado_em: "2026-10-27"
 observacao_captura: "timestamp original do cliente com fuso, convertido para America/Recife"
 observacao_efeitos: "Condições de ratificação e produção de efeitos preservadas literalmente. Nenhuma data de vigência calculada."
@@ -36,4 +36,10 @@ CONVÊNIO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td><p>Item</p></td><td><p>Produto</p></td><td><p>NCM</p></td><td><p>Quantidade</p></td></tr><tr><td><p>1</p></td><td><p>OAZ PROT SOL E REPELENTE 30 FPS 120ML</p></td><td><p>38089199</p></td><td><p>88.208</p></td></tr><tr><td><p>2</p></td><td><p>OAZ PROT SOL E REPELENTE 60 FPS 120ML</p></td><td><p>38089199</p></td><td><p>50.404</p></td></tr><tr><td><p>3</p></td><td><p>OAZ REPELENTE 4H ADULTO 200ML</p></td><td><p>38089199</p></td><td><p>44.219</p></td></tr><tr><td><p>4</p></td><td><p>OAZ REPELENTE 4H KIDS 100ML</p></td><td><p>38089199</p></td><td><p>18.429</p></td></tr><tr><td><p> </p></td><td><p>Total Geral</p></td><td><p> </p></td><td><p>201.260</p></td></tr></tbody></table>
+| Item | Produto | NCM | Quantidade |
+| --- | --- | --- | --- |
+| 1 | OAZ PROT SOL E REPELENTE 30 FPS 120ML | 38089199 | 88.208 |
+| 2 | OAZ PROT SOL E REPELENTE 60 FPS 120ML | 38089199 | 50.404 |
+| 3 | OAZ REPELENTE 4H ADULTO 200ML | 38089199 | 44.219 |
+| 4 | OAZ REPELENTE 4H KIDS 100ML | 38089199 | 18.429 |
+|  | Total Geral |  | 201.260 |

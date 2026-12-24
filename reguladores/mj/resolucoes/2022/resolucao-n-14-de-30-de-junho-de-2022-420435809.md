@@ -23,7 +23,8 @@ A DIRETORIA COLEGIADA DA FUNDAÇÃO NACIONAL DO ÍNDIO, no uso das atribuições
 
 **Art. 2º** Fica alterado o item 63 do Anexo I da Resolução nº 10, de 25 de fevereiro de 2022, que passa a vigorar nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>63.</p></td>      <td rowspan="1" colspan="1"><p>Entregar cestas de alimentos</p></td>      <td rowspan="1" colspan="1"><p>Cesta de alimentos</p></td>      <td rowspan="1" colspan="1"><p>6.400</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>(Quant.Realizada/Quant. Prevista) x 100</p></td>      <td rowspan="1" colspan="1"><p>30/06/2022</p></td>      <td rowspan="1" colspan="1"><p>Número de cestas de Alimentos entregues</p></td>      <td rowspan="1" colspan="1"><p>SEDISC</p></td>      <td rowspan="1" colspan="1"><p>CR Litoral Sul - CR-LIS</p></td>      <td rowspan="1" colspan="1"><p>*</p></td>     </tr>    </tbody>   </table>
+| 63. | Entregar cestas de alimentos | Cesta de alimentos | 6.400 | Unidade | (Quant.Realizada/Quant. Prevista) x 100 | 30/06/2022 | Número de cestas de Alimentos entregues | SEDISC | CR Litoral Sul - CR-LIS | \* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
 

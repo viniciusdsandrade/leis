@@ -29,7 +29,18 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Pern
 
 “Anexo único
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>UF<br> CREDENCIADORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO<br> ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>UFs</p> <p>ANUENTES</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>AL</p> </td> <td> <p>33000167104586</p> </td> <td> <p>240616677</p> </td> <td> <p>PETROLEO BRASILEIRO S/A PETROBRAS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>AM</p> </td> <td> <p>33000167079379</p> </td> <td> <p>41056264</p> </td> <td> <p>PETROLEO BRASILEIRO S/A- PETROBRAS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>BA</p> </td> <td> <p>33000167014323</p> </td> <td> <p>9073803</p> </td> <td> <p>PETROLEO BRASILEIRO S/A- PETROBRAS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>BA</p> </td> <td> <p>04585532000199</p> </td> <td> <p>56849242</p> </td> <td> <p>DAX OIL REFINO S/A</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>RN</p> </td> <td> <p>33000167109111</p> </td> <td> <p>200180541</p> </td> <td> <p>PETROLEO BRASILEIRO S/A- PETROBRAS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>RS</p> </td> <td> <p>33000167085000</p> </td> <td> <p>1000310334</p> </td> <td> <p>PETROLEO BRASILEIRO S/A- PETROBRAS</p> </td> <td> <p>AL, AP, PB, PR, PE, SC</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>SP</p> </td> <td> <p>33000167014757</p> </td> <td> <p>283001526117</p> </td> <td> <p>PETROLEO BRASILEIRO S/A- PETROBRAS</p> </td> <td> <p>AL, AP, PB, PR, PE, RS, SC</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>SP</p> </td> <td> <p>33000167060350</p> </td> <td> <p>633030312114</p> </td> <td> <p>PETROLEO BRASILEIRO S/A- PETROBRAS</p> </td> <td> <p>AL, AP, PB, PR, PE, RS, SC</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>AM</p> </td> <td> <p>33000167038184</p> </td> <td> <p>054367646</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A. – PETROBRAS</p> </td> <td> <p>AL, AP, PB, PR, PE, RS, SC</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>AM</p> </td> <td> <p>33000167111957</p> </td> <td> <p>041050380</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A. – PETROBRAS</p> </td> <td> <p>AL, AP, PB, PR, PE, RS, SC</p> </td> </tr></tbody></table>
+| ITEM | UF<br>CREDENCIADORA | CNPJ | INSCRIÇÃO<br>ESTADUAL | RAZÃO SOCIAL | UFs<br>ANUENTES |
+| --- | --- | --- | --- | --- | --- |
+| 2 | AL | 33000167104586 | 240616677 | PETROLEO BRASILEIRO S/A PETROBRAS |  |
+| 3 | AM | 33000167079379 | 41056264 | PETROLEO BRASILEIRO S/A- PETROBRAS |  |
+| 4 | BA | 33000167014323 | 9073803 | PETROLEO BRASILEIRO S/A- PETROBRAS |  |
+| 5 | BA | 04585532000199 | 56849242 | DAX OIL REFINO S/A |  |
+| 15 | RN | 33000167109111 | 200180541 | PETROLEO BRASILEIRO S/A- PETROBRAS |  |
+| 19 | RS | 33000167085000 | 1000310334 | PETROLEO BRASILEIRO S/A- PETROBRAS | AL, AP, PB, PR, PE, SC |
+| 20 | SP | 33000167014757 | 283001526117 | PETROLEO BRASILEIRO S/A- PETROBRAS | AL, AP, PB, PR, PE, RS, SC |
+| 21 | SP | 33000167060350 | 633030312114 | PETROLEO BRASILEIRO S/A- PETROBRAS | AL, AP, PB, PR, PE, RS, SC |
+| 34 | AM | 33000167038184 | 054367646 | PETRÓLEO BRASILEIRO S.A. – PETROBRAS | AL, AP, PB, PR, PE, RS, SC |
+| 35 | AM | 33000167111957 | 041050380 | PETRÓLEO BRASILEIRO S.A. – PETROBRAS | AL, AP, PB, PR, PE, RS, SC |
 
 ”.
 

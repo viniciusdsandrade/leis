@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67406/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67406/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67406"
-sha256_texto: "e96ad97fb872c139ef124b70dd92a120d3274caafc9d8601c70a9cc63a4ee162"
+sha256_texto: "554ff10a3119917b71d14b769410a6b5aa8db54e27cfa6129ea201a7ae3aa2a2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 15, de 27 de agosto de 2015
@@ -25,7 +25,16 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no u
 
 **Art. 1º** - Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49, ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>   <col><col><col><col>   <tr>    <td>    <p>Piloto</p>    </td>    <td>    <p>Dados do    Veculo</p>    </td>    <td>    <p>Data do    Evento</p>    </td>    <td>    <p>Local do    Evento</p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Agenor Blans Rodrigues</p>    </td>    <td>    <p>Moto: KX 250F</p>    </td>    <td>    <p>05/09/2015 e 06/09/2015</p>    </td>    <td>    <p>Rio Bonito do Iguau</p>    </td>   </tr>   <tr>    <td>    <p>Chassi: JKAKXMZC3FA026100</p>    </td>    <td>    <p>10/10/2015 e 11/10/2015</p>    </td>    <td>    <p>Nova Auora ou Ubitrat</p>    </td>   </tr>   <tr>    <td>    <p>Moto: KX 250F</p>    </td>    <td rowspan="2">    <p>14/11/2015 e 15/11/2015</p>    </td>    <td rowspan="2">    <p>Siqueira Campos</p>    </td>   </tr>   <tr>    <td>    <p>Chassi: JKAKXMZC2FA025424</p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>Cesar Antonio Martinez de Souza</p>    </td>    <td>    <p>Moto: SUZUKI</p>    </td>    <td>    <p>05/09/2015 e 06/09/2015</p>    </td>    <td>    <p>Rio Bonito do Iguau</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>Chassi: JS1RJ42C3B2101148</p>    </td>    <td>    <p>10/10/2015 e 11/10/2015</p>    </td>    <td>    <p>Nova Auora ou Ubitrat</p>    </td>   </tr>   <tr>    <td>    <p>14/11/2015 e 15/11/2015</p>    </td>    <td>    <p>Siqueira Campos</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Piloto</td><td>Dados do Veculo</td><td>Data do Evento</td><td>Local do Evento</td></tr>
+<tr><td rowspan="4">Agenor Blans Rodrigues</td><td>Moto: KX 250F</td><td>05/09/2015 e 06/09/2015</td><td>Rio Bonito do Iguau</td></tr>
+<tr><td>Chassi: JKAKXMZC3FA026100</td><td>10/10/2015 e 11/10/2015</td><td>Nova Auora ou Ubitrat</td></tr>
+<tr><td>Moto: KX 250F</td><td rowspan="2">14/11/2015 e 15/11/2015</td><td rowspan="2">Siqueira Campos</td></tr>
+<tr><td>Chassi: JKAKXMZC2FA025424</td></tr>
+<tr><td rowspan="3">Cesar Antonio Martinez de Souza</td><td>Moto: SUZUKI</td><td>05/09/2015 e 06/09/2015</td><td>Rio Bonito do Iguau</td></tr>
+<tr><td rowspan="2">Chassi: JS1RJ42C3B2101148</td><td>10/10/2015 e 11/10/2015</td><td>Nova Auora ou Ubitrat</td></tr>
+<tr><td>14/11/2015 e 15/11/2015</td><td>Siqueira Campos</td></tr>
+</table>
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

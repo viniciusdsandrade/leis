@@ -23,7 +23,9 @@ A SECRETÁRIA DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL - Substituta, no u
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa ATEEI EQUIPAMENTOSELETROELETRONICOS INDUSTRIAIS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 04.395.147/0001-89, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELO</strong></p></td></tr><tr><td><p>Placa de Circuito Impresso, montada, para equipamentos de controle de velocidade</p></td><td><p>Placa RS3 Laser-rev1.2; PLACA CORE V1.3; PLACA BP_V4.1; PLACA PA V1.3; Placa mITS FA-rev1.1; PLACA DL3 V3.1</p></td></tr></table>
+| **PRODUTO** | **MODELO** |
+| --- | --- |
+| Placa de Circuito Impresso, montada, para equipamentos de controle de velocidade | Placa RS3 Laser-rev1.2; PLACA CORE V1.3; PLACA BP\_V4.1; PLACA PA V1.3; Placa mITS FA-rev1.1; PLACA DL3 V3.1 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

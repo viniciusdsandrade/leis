@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4692/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4692/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4692"
-sha256_texto: "0bcf3b036c8f630ff993c332df1227d1acebd23130e143006df48acadbdb5f3d"
+sha256_texto: "80333a7c2beebee091b3ee3235c46e5f9c9390d12e6152c4aef011bf79817281"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 42, de 12 de setembro de 2007
@@ -27,7 +27,9 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida L.A. Ice 4/9/2007
 
-<table>      <tbody>        <tr>          <td>            <p>                        Classe             Fiscal                        </p>            <div>            </div>          </td>          <td>            <p>Embalagem                        </p>            <div>            </div>          </td>          <td>            <p>Marca             Comercial                        </p>            <div>            </div>          </td>          <td>            <p>Versão                        </p>            <div>            </div>          </td>          <td>            <p>Vigência                        </p>            <div>            </div>          </td>        </tr>        <tr>          <td>            <p>III-R                        </p>            <div>            </div>          </td>          <td>            <p>Rígida                        </p>            <div>            </div>          </td>          <td>            <p>L.A.                        </p>            <div>            </div>          </td>          <td>            <p>Ice                        </p>            <div>            </div>          </td>          <td>            <p>4/9/2007</p></td>        </tr>      </tbody>    </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | L.A. | Ice | 4/9/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

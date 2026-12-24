@@ -39,4 +39,155 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIO EXECUTOR</p></td><td><p>VALOR</p></td></tr><tr><td><p>310000</p></td><td><p>Estado Minas Gerais</p></td><td><p>R$ 8.655.249,11</p></td></tr><tr><td><p>310090</p></td><td><p>Águas Formosas</p></td><td><p>R$ 22.841,94</p></td></tr><tr><td><p>310120</p></td><td><p>Aiuruoca</p></td><td><p>R$ 7.139,07</p></td></tr><tr><td><p>310170</p></td><td><p>Almenara</p></td><td><p>R$ 49.824,85</p></td></tr><tr><td><p>310260</p></td><td><p>Andradas</p></td><td><p>R$ 48.850,85</p></td></tr><tr><td><p>310280</p></td><td><p>Andrelândia</p></td><td><p>R$ 14.537,40</p></td></tr><tr><td><p>310340</p></td><td><p>Araçuaí</p></td><td><p>R$ 43.655,02</p></td></tr><tr><td><p>310350</p></td><td><p>Araguari</p></td><td><p>R$ 139.459,86</p></td></tr><tr><td><p>310400</p></td><td><p>Araxá</p></td><td><p>R$ 126.332,92</p></td></tr><tr><td><p>310490</p></td><td><p>Baependi</p></td><td><p>R$ 22.771,77</p></td></tr><tr><td><p>310540</p></td><td><p>Barão de Cocais</p></td><td><p>R$ 38.632,81</p></td></tr><tr><td><p>310560</p></td><td><p>Barbacena</p></td><td><p>R$ 163.299,58</p></td></tr><tr><td><p>310590</p></td><td><p>Barroso</p></td><td><p>R$ 24.748,31</p></td></tr><tr><td><p>310620</p></td><td><p>Belo Horizonte</p></td><td><p>R$ 2.987.481,00</p></td></tr><tr><td><p>310650</p></td><td><p>Berilo</p></td><td><p>R$ 14.190,14</p></td></tr><tr><td><p>310670</p></td><td><p>Betim</p></td><td><p>R$ 522.485,41</p></td></tr><tr><td><p>310710</p></td><td><p>Boa Esperança</p></td><td><p>R$ 47.721,06</p></td></tr><tr><td><p>310730</p></td><td><p>Bocaiúva</p></td><td><p>R$ 59.437,56</p></td></tr><tr><td><p>310740</p></td><td><p>Bom Despacho</p></td><td><p>R$ 60.182,03</p></td></tr><tr><td><p>310840</p></td><td><p>Botelhos</p></td><td><p>R$ 17.804,27</p></td></tr><tr><td><p>310860</p></td><td><p>Brasília de Minas</p></td><td><p>R$ 38.468,69</p></td></tr><tr><td><p>310900</p></td><td><p>Brumadinho</p></td><td><p>R$ 47.692,52</p></td></tr><tr><td><p>310930</p></td><td><p>Buritis</p></td><td><p>R$ 29.542,18</p></td></tr><tr><td><p>311000</p></td><td><p>Caeté</p></td><td><p>R$ 53.180,91</p></td></tr><tr><td><p>311100</p></td><td><p>Campestre</p></td><td><p>R$ 25.039,67</p></td></tr><tr><td><p>311120</p></td><td><p>Campo Belo</p></td><td><p>R$ 64.254,03</p></td></tr><tr><td><p>311150</p></td><td><p>Campos Altos</p></td><td><p>R$ 18.387,01</p></td></tr><tr><td><p>311160</p></td><td><p>Campos Gerais</p></td><td><p>R$ 34.219,50</p></td></tr><tr><td><p>311300</p></td><td><p>Caraí</p></td><td><p>R$ 28.167,40</p></td></tr><tr><td><p>311320</p></td><td><p>Carandaí</p></td><td><p>R$ 30.327,08</p></td></tr><tr><td><p>311340</p></td><td><p>Caratinga</p></td><td><p>R$ 109.484,80</p></td></tr><tr><td><p>311370</p></td><td><p>Carlos Chagas</p></td><td><p>R$ 22.401,92</p></td></tr><tr><td><p>311430</p></td><td><p>Carmo do Paranaíba</p></td><td><p>R$ 36.068,79</p></td></tr><tr><td><p>311440</p></td><td><p>Carmo do Rio Claro</p></td><td><p>R$ 25.241,85</p></td></tr><tr><td><p>311530</p></td><td><p>Cataguases</p></td><td><p>R$ 89.340,08</p></td></tr><tr><td><p>311550</p></td><td><p>Caxambu</p></td><td><p>R$ 25.754,41</p></td></tr><tr><td><p>311710</p></td><td><p>Conceição da Aparecida</p></td><td><p>R$ 12.239,77</p></td></tr><tr><td><p>311730</p></td><td><p>Conceição das Alagoas</p></td><td><p>R$ 33.171,77</p></td></tr><tr><td><p>311800</p></td><td><p>Congonhas</p></td><td><p>R$ 65.125,75</p></td></tr><tr><td><p>311830</p></td><td><p>Conselheiro Lafaiete</p></td><td><p>R$ 152.924,56</p></td></tr><tr><td><p>311840</p></td><td><p>Conselheiro Pena</p></td><td><p>R$ 27.258,82</p></td></tr><tr><td><p>311860</p></td><td><p>Contagem</p></td><td><p>R$ 789.490,04</p></td></tr><tr><td><p>311880</p></td><td><p>Coração de Jesus</p></td><td><p>R$ 31.636,45</p></td></tr><tr><td><p>311930</p></td><td><p>Coromandel</p></td><td><p>R$ 33.268,10</p></td></tr><tr><td><p>311940</p></td><td><p>Coronel Fabriciano</p></td><td><p>R$ 130.645,14</p></td></tr><tr><td><p>312080</p></td><td><p>Cruzília</p></td><td><p>R$ 18.334,68</p></td></tr><tr><td><p>312090</p></td><td><p>Curvelo</p></td><td><p>R$ 95.293,47</p></td></tr><tr><td><p>312160</p></td><td><p>Diamantina</p></td><td><p>R$ 56.754,61</p></td></tr><tr><td><p>312230</p></td><td><p>Divinópolis</p></td><td><p>R$ 283.315,20</p></td></tr><tr><td><p>312430</p></td><td><p>Espinosa</p></td><td><p>R$ 37.600,54</p></td></tr><tr><td><p>312560</p></td><td><p>Felisburgo</p></td><td><p>R$ 8.868,24</p></td></tr><tr><td><p>312610</p></td><td><p>Formiga</p></td><td><p>R$ 80.492,06</p></td></tr><tr><td><p>312670</p></td><td><p>Francisco Sá</p></td><td><p>R$ 31.249,94</p></td></tr><tr><td><p>312710</p></td><td><p>Frutal</p></td><td><p>R$ 70.755,66</p></td></tr><tr><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>R$ 332.853,44</p></td></tr><tr><td><p>312800</p></td><td><p>Guanhães</p></td><td><p>R$ 40.813,90</p></td></tr><tr><td><p>312870</p></td><td><p>Guaxupé</p></td><td><p>R$ 61.742,33</p></td></tr><tr><td><p>312940</p></td><td><p>Ibertioga</p></td><td><p>R$ 5.971,23</p></td></tr><tr><td><p>312950</p></td><td><p>Ibiá</p></td><td><p>R$ 29.967,93</p></td></tr><tr><td><p>312980</p></td><td><p>Ibirité</p></td><td><p>R$ 214.307,74</p></td></tr><tr><td><p>313130</p></td><td><p>Ipatinga</p></td><td><p>R$ 313.260,53</p></td></tr><tr><td><p>313170</p></td><td><p>Itabira</p></td><td><p>R$ 142.781,44</p></td></tr><tr><td><p>313240</p></td><td><p>Itajubá</p></td><td><p>R$ 115.201,53</p></td></tr><tr><td><p>313250</p></td><td><p>Itamarandiba</p></td><td><p>R$ 41.308,62</p></td></tr><tr><td><p>313270</p></td><td><p>Itambacuri</p></td><td><p>R$ 27.603,70</p></td></tr><tr><td><p>313300</p></td><td><p>Itamonte</p></td><td><p>R$ 18.527,34</p></td></tr><tr><td><p>313310</p></td><td><p>Itanhandu</p></td><td><p>R$ 18.232,40</p></td></tr><tr><td><p>313330</p></td><td><p>Itaobim</p></td><td><p>R$ 25.048,00</p></td></tr><tr><td><p>313380</p></td><td><p>Itaúna</p></td><td><p>R$ 110.854,82</p></td></tr><tr><td><p>313420</p></td><td><p>Ituiutaba</p></td><td><p>R$ 124.480,06</p></td></tr><tr><td><p>313440</p></td><td><p>Iturama</p></td><td><p>R$ 46.693,55</p></td></tr><tr><td><p>313470</p></td><td><p>Jacinto</p></td><td><p>R$ 14.658,70</p></td></tr><tr><td><p>313510</p></td><td><p>Janaúba</p></td><td><p>R$ 85.207,44</p></td></tr><tr><td><p>313520</p></td><td><p>Januária</p></td><td><p>R$ 80.562,22</p></td></tr><tr><td><p>313580</p></td><td><p>Jequitinhonha</p></td><td><p>R$ 30.196,27</p></td></tr><tr><td><p>313600</p></td><td><p>Joaíma</p></td><td><p>R$ 18.352,52</p></td></tr><tr><td><p>313620</p></td><td><p>João Monlevade</p></td><td><p>R$ 95.033,03</p></td></tr><tr><td><p>313630</p></td><td><p>João Pinheiro</p></td><td><p>R$ 56.432,33</p></td></tr><tr><td><p>313670</p></td><td><p>Juiz de Fora</p></td><td><p>R$ 676.532,63</p></td></tr><tr><td><p>313750</p></td><td><p>Lagoa Formosa</p></td><td><p>R$ 21.468,35</p></td></tr><tr><td><p>313760</p></td><td><p>Lagoa Santa</p></td><td><p>R$ 76.738,78</p></td></tr><tr><td><p>313820</p></td><td><p>Lavras</p></td><td><p>R$ 123.412,12</p></td></tr><tr><td><p>313860</p></td><td><p>Lima Duarte</p></td><td><p>R$ 19.858,11</p></td></tr><tr><td><p>313900</p></td><td><p>Machado</p></td><td><p>R$ 50.106,70</p></td></tr><tr><td><p>313920</p></td><td><p>Malacacheta</p></td><td><p>R$ 22.179,53</p></td></tr><tr><td><p>313930</p></td><td><p>Manga</p></td><td><p>R$ 21.890,54</p></td></tr><tr><td><p>313940</p></td><td><p>Manhuaçu</p></td><td><p>R$ 107.304,90</p></td></tr><tr><td><p>313960</p></td><td><p>Mantena</p></td><td><p>R$ 32.875,65</p></td></tr><tr><td><p>314110</p></td><td><p>Matozinhos</p></td><td><p>R$ 44.977,46</p></td></tr><tr><td><p>314140</p></td><td><p>Medina</p></td><td><p>R$ 24.760,20</p></td></tr><tr><td><p>314180</p></td><td><p>Minas Novas</p></td><td><p>R$ 37.442,37</p></td></tr><tr><td><p>314280</p></td><td><p>Monte Alegre de Minas</p></td><td><p>R$ 25.116,98</p></td></tr><tr><td><p>314290</p></td><td><p>Monte Azul</p></td><td><p>R$ 24.800,63</p></td></tr><tr><td><p>314310</p></td><td><p>Monte Carmelo</p></td><td><p>R$ 56.856,89</p></td></tr><tr><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>R$ 486.809,08</p></td></tr><tr><td><p>314430</p></td><td><p>Nanuque</p></td><td><p>R$ 48.461,97</p></td></tr><tr><td><p>314520</p></td><td><p>Nova Serrana</p></td><td><p>R$ 122.127,72</p></td></tr><tr><td><p>314530</p></td><td><p>Novo Cruzeiro</p></td><td><p>R$ 37.260,41</p></td></tr><tr><td><p>314590</p></td><td><p>Ouro Branco</p></td><td><p>R$ 46.975,40</p></td></tr><tr><td><p>314610</p></td><td><p>Ouro Preto</p></td><td><p>R$ 88.338,73</p></td></tr><tr><td><p>314700</p></td><td><p>Paracatu</p></td><td><p>R$ 110.788,22</p></td></tr><tr><td><p>314710</p></td><td><p>Pará de Minas</p></td><td><p>R$ 111.752,70</p></td></tr><tr><td><p>314720</p></td><td><p>Paraguaçu</p></td><td><p>R$ 25.584,35</p></td></tr><tr><td><p>314760</p></td><td><p>Passa Quatro</p></td><td><p>R$ 19.437,11</p></td></tr><tr><td><p>314800</p></td><td><p>Patos de Minas</p></td><td><p>R$ 181.346,46</p></td></tr><tr><td><p>314810</p></td><td><p>Patrocínio</p></td><td><p>R$ 107.932,83</p></td></tr><tr><td><p>314860</p></td><td><p>Peçanha</p></td><td><p>R$ 20.860,65</p></td></tr><tr><td><p>314870</p></td><td><p>Pedra Azul</p></td><td><p>R$ 28.927,33</p></td></tr><tr><td><p>314930</p></td><td><p>Pedro Leopoldo</p></td><td><p>R$ 76.418,87</p></td></tr><tr><td><p>314990</p></td><td><p>Perdões</p></td><td><p>R$ 25.438,07</p></td></tr><tr><td><p>315120</p></td><td><p>Pirapora</p></td><td><p>R$ 67.107,04</p></td></tr><tr><td><p>315170</p></td><td><p>Poço Fundo</p></td><td><p>R$ 19.968,71</p></td></tr><tr><td><p>315180</p></td><td><p>Poços de Caldas</p></td><td><p>R$ 199.077,00</p></td></tr><tr><td><p>315210</p></td><td><p>Ponte Nova</p></td><td><p>R$ 71.048,22</p></td></tr><tr><td><p>315220</p></td><td><p>Porteirinha</p></td><td><p>R$ 45.079,74</p></td></tr><tr><td><p>315250</p></td><td><p>Pouso Alegre</p></td><td><p>R$ 179.264,09</p></td></tr><tr><td><p>315400</p></td><td><p>Raul Soares</p></td><td><p>R$ 28.258,98</p></td></tr><tr><td><p>315460</p></td><td><p>Ribeirão das Neves</p></td><td><p>R$ 398.230,12</p></td></tr><tr><td><p>315550</p></td><td><p>Rio Paranaíba</p></td><td><p>R$ 14.643,24</p></td></tr><tr><td><p>315670</p></td><td><p>Sabará</p></td><td><p>R$ 162.147,20</p></td></tr><tr><td><p>315700</p></td><td><p>Salinas</p></td><td><p>R$ 49.386,01</p></td></tr><tr><td><p>315720</p></td><td><p>Santa Bárbara</p></td><td><p>R$ 37.252,09</p></td></tr><tr><td><p>315780</p></td><td><p>Santa Luzia</p></td><td><p>R$ 260.605,27</p></td></tr><tr><td><p>315990</p></td><td><p>Santo Antônio do Amparo</p></td><td><p>R$ 22.030,87</p></td></tr><tr><td><p>316070</p></td><td><p>Santos Dumont</p></td><td><p>R$ 55.284,70</p></td></tr><tr><td><p>316100</p></td><td><p>São Domingos do Prata</p></td><td><p>R$ 20.644,20</p></td></tr><tr><td><p>316210</p></td><td><p>São Gotardo</p></td><td><p>R$ 42.181,53</p></td></tr><tr><td><p>316250</p></td><td><p>São João del Rei</p></td><td><p>R$ 107.130,08</p></td></tr><tr><td><p>316270</p></td><td><p>São João do Paraíso</p></td><td><p>R$ 28.087,72</p></td></tr><tr><td><p>316290</p></td><td><p>São João Nepomuceno</p></td><td><p>R$ 31.349,84</p></td></tr><tr><td><p>316370</p></td><td><p>São Lourenço</p></td><td><p>R$ 54.528,33</p></td></tr><tr><td><p>316470</p></td><td><p>São Sebastião do Paraíso</p></td><td><p>R$ 84.384,47</p></td></tr><tr><td><p>316720</p></td><td><p>Sete Lagoas</p></td><td><p>R$ 284.990,85</p></td></tr><tr><td><p>316800</p></td><td><p>Taiobeiras</p></td><td><p>R$ 40.591,51</p></td></tr><tr><td><p>316860</p></td><td><p>Teófilo Otoni</p></td><td><p>R$ 167.199,14</p></td></tr><tr><td><p>316930</p></td><td><p>Três Corações</p></td><td><p>R$ 94.524,03</p></td></tr><tr><td><p>316935</p></td><td><p>Três Marias</p></td><td><p>R$ 38.479,40</p></td></tr><tr><td><p>316940</p></td><td><p>Três Pontas</p></td><td><p>R$ 67.485,22</p></td></tr><tr><td><p>317010</p></td><td><p>Uberaba</p></td><td><p>R$ 396.951,67</p></td></tr><tr><td><p>317020</p></td><td><p>Uberlândia</p></td><td><p>R$ 822.134,96</p></td></tr><tr><td><p>317040</p></td><td><p>Unaí</p></td><td><p>R$ 100.346,60</p></td></tr><tr><td><p>317052</p></td><td><p>Urucuia</p></td><td><p>R$ 20.056,71</p></td></tr><tr><td><p>317070</p></td><td><p>Varginha</p></td><td><p>R$ 161.212,45</p></td></tr><tr><td><p>317080</p></td><td><p>Várzea da Palma</p></td><td><p>R$ 46.967,08</p></td></tr><tr><td><p>317100</p></td><td><p>Vazante</p></td><td><p>R$ 24.486,67</p></td></tr><tr><td><p>317120</p></td><td><p>Vespasiano</p></td><td><p>R$ 151.749,58</p></td></tr><tr><td><p>317130</p></td><td><p>Viçosa</p></td><td><p>R$ 93.767,66</p></td></tr><tr><td><p>317160</p></td><td><p>Virgem da Lapa</p></td><td><p>R$ 16.354,58</p></td></tr><tr><td><p>317180</p></td><td><p>Virginópolis</p></td><td><p>R$ 12.499,03</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 25.175.000,00</p></td></tr></table>
+| IBGE | MUNICÍPIO EXECUTOR | VALOR |
+| --- | --- | --- |
+| 310000 | Estado Minas Gerais | R$ 8.655.249,11 |
+| 310090 | Águas Formosas | R$ 22.841,94 |
+| 310120 | Aiuruoca | R$ 7.139,07 |
+| 310170 | Almenara | R$ 49.824,85 |
+| 310260 | Andradas | R$ 48.850,85 |
+| 310280 | Andrelândia | R$ 14.537,40 |
+| 310340 | Araçuaí | R$ 43.655,02 |
+| 310350 | Araguari | R$ 139.459,86 |
+| 310400 | Araxá | R$ 126.332,92 |
+| 310490 | Baependi | R$ 22.771,77 |
+| 310540 | Barão de Cocais | R$ 38.632,81 |
+| 310560 | Barbacena | R$ 163.299,58 |
+| 310590 | Barroso | R$ 24.748,31 |
+| 310620 | Belo Horizonte | R$ 2.987.481,00 |
+| 310650 | Berilo | R$ 14.190,14 |
+| 310670 | Betim | R$ 522.485,41 |
+| 310710 | Boa Esperança | R$ 47.721,06 |
+| 310730 | Bocaiúva | R$ 59.437,56 |
+| 310740 | Bom Despacho | R$ 60.182,03 |
+| 310840 | Botelhos | R$ 17.804,27 |
+| 310860 | Brasília de Minas | R$ 38.468,69 |
+| 310900 | Brumadinho | R$ 47.692,52 |
+| 310930 | Buritis | R$ 29.542,18 |
+| 311000 | Caeté | R$ 53.180,91 |
+| 311100 | Campestre | R$ 25.039,67 |
+| 311120 | Campo Belo | R$ 64.254,03 |
+| 311150 | Campos Altos | R$ 18.387,01 |
+| 311160 | Campos Gerais | R$ 34.219,50 |
+| 311300 | Caraí | R$ 28.167,40 |
+| 311320 | Carandaí | R$ 30.327,08 |
+| 311340 | Caratinga | R$ 109.484,80 |
+| 311370 | Carlos Chagas | R$ 22.401,92 |
+| 311430 | Carmo do Paranaíba | R$ 36.068,79 |
+| 311440 | Carmo do Rio Claro | R$ 25.241,85 |
+| 311530 | Cataguases | R$ 89.340,08 |
+| 311550 | Caxambu | R$ 25.754,41 |
+| 311710 | Conceição da Aparecida | R$ 12.239,77 |
+| 311730 | Conceição das Alagoas | R$ 33.171,77 |
+| 311800 | Congonhas | R$ 65.125,75 |
+| 311830 | Conselheiro Lafaiete | R$ 152.924,56 |
+| 311840 | Conselheiro Pena | R$ 27.258,82 |
+| 311860 | Contagem | R$ 789.490,04 |
+| 311880 | Coração de Jesus | R$ 31.636,45 |
+| 311930 | Coromandel | R$ 33.268,10 |
+| 311940 | Coronel Fabriciano | R$ 130.645,14 |
+| 312080 | Cruzília | R$ 18.334,68 |
+| 312090 | Curvelo | R$ 95.293,47 |
+| 312160 | Diamantina | R$ 56.754,61 |
+| 312230 | Divinópolis | R$ 283.315,20 |
+| 312430 | Espinosa | R$ 37.600,54 |
+| 312560 | Felisburgo | R$ 8.868,24 |
+| 312610 | Formiga | R$ 80.492,06 |
+| 312670 | Francisco Sá | R$ 31.249,94 |
+| 312710 | Frutal | R$ 70.755,66 |
+| 312770 | Governador Valadares | R$ 332.853,44 |
+| 312800 | Guanhães | R$ 40.813,90 |
+| 312870 | Guaxupé | R$ 61.742,33 |
+| 312940 | Ibertioga | R$ 5.971,23 |
+| 312950 | Ibiá | R$ 29.967,93 |
+| 312980 | Ibirité | R$ 214.307,74 |
+| 313130 | Ipatinga | R$ 313.260,53 |
+| 313170 | Itabira | R$ 142.781,44 |
+| 313240 | Itajubá | R$ 115.201,53 |
+| 313250 | Itamarandiba | R$ 41.308,62 |
+| 313270 | Itambacuri | R$ 27.603,70 |
+| 313300 | Itamonte | R$ 18.527,34 |
+| 313310 | Itanhandu | R$ 18.232,40 |
+| 313330 | Itaobim | R$ 25.048,00 |
+| 313380 | Itaúna | R$ 110.854,82 |
+| 313420 | Ituiutaba | R$ 124.480,06 |
+| 313440 | Iturama | R$ 46.693,55 |
+| 313470 | Jacinto | R$ 14.658,70 |
+| 313510 | Janaúba | R$ 85.207,44 |
+| 313520 | Januária | R$ 80.562,22 |
+| 313580 | Jequitinhonha | R$ 30.196,27 |
+| 313600 | Joaíma | R$ 18.352,52 |
+| 313620 | João Monlevade | R$ 95.033,03 |
+| 313630 | João Pinheiro | R$ 56.432,33 |
+| 313670 | Juiz de Fora | R$ 676.532,63 |
+| 313750 | Lagoa Formosa | R$ 21.468,35 |
+| 313760 | Lagoa Santa | R$ 76.738,78 |
+| 313820 | Lavras | R$ 123.412,12 |
+| 313860 | Lima Duarte | R$ 19.858,11 |
+| 313900 | Machado | R$ 50.106,70 |
+| 313920 | Malacacheta | R$ 22.179,53 |
+| 313930 | Manga | R$ 21.890,54 |
+| 313940 | Manhuaçu | R$ 107.304,90 |
+| 313960 | Mantena | R$ 32.875,65 |
+| 314110 | Matozinhos | R$ 44.977,46 |
+| 314140 | Medina | R$ 24.760,20 |
+| 314180 | Minas Novas | R$ 37.442,37 |
+| 314280 | Monte Alegre de Minas | R$ 25.116,98 |
+| 314290 | Monte Azul | R$ 24.800,63 |
+| 314310 | Monte Carmelo | R$ 56.856,89 |
+| 314330 | Montes Claros | R$ 486.809,08 |
+| 314430 | Nanuque | R$ 48.461,97 |
+| 314520 | Nova Serrana | R$ 122.127,72 |
+| 314530 | Novo Cruzeiro | R$ 37.260,41 |
+| 314590 | Ouro Branco | R$ 46.975,40 |
+| 314610 | Ouro Preto | R$ 88.338,73 |
+| 314700 | Paracatu | R$ 110.788,22 |
+| 314710 | Pará de Minas | R$ 111.752,70 |
+| 314720 | Paraguaçu | R$ 25.584,35 |
+| 314760 | Passa Quatro | R$ 19.437,11 |
+| 314800 | Patos de Minas | R$ 181.346,46 |
+| 314810 | Patrocínio | R$ 107.932,83 |
+| 314860 | Peçanha | R$ 20.860,65 |
+| 314870 | Pedra Azul | R$ 28.927,33 |
+| 314930 | Pedro Leopoldo | R$ 76.418,87 |
+| 314990 | Perdões | R$ 25.438,07 |
+| 315120 | Pirapora | R$ 67.107,04 |
+| 315170 | Poço Fundo | R$ 19.968,71 |
+| 315180 | Poços de Caldas | R$ 199.077,00 |
+| 315210 | Ponte Nova | R$ 71.048,22 |
+| 315220 | Porteirinha | R$ 45.079,74 |
+| 315250 | Pouso Alegre | R$ 179.264,09 |
+| 315400 | Raul Soares | R$ 28.258,98 |
+| 315460 | Ribeirão das Neves | R$ 398.230,12 |
+| 315550 | Rio Paranaíba | R$ 14.643,24 |
+| 315670 | Sabará | R$ 162.147,20 |
+| 315700 | Salinas | R$ 49.386,01 |
+| 315720 | Santa Bárbara | R$ 37.252,09 |
+| 315780 | Santa Luzia | R$ 260.605,27 |
+| 315990 | Santo Antônio do Amparo | R$ 22.030,87 |
+| 316070 | Santos Dumont | R$ 55.284,70 |
+| 316100 | São Domingos do Prata | R$ 20.644,20 |
+| 316210 | São Gotardo | R$ 42.181,53 |
+| 316250 | São João del Rei | R$ 107.130,08 |
+| 316270 | São João do Paraíso | R$ 28.087,72 |
+| 316290 | São João Nepomuceno | R$ 31.349,84 |
+| 316370 | São Lourenço | R$ 54.528,33 |
+| 316470 | São Sebastião do Paraíso | R$ 84.384,47 |
+| 316720 | Sete Lagoas | R$ 284.990,85 |
+| 316800 | Taiobeiras | R$ 40.591,51 |
+| 316860 | Teófilo Otoni | R$ 167.199,14 |
+| 316930 | Três Corações | R$ 94.524,03 |
+| 316935 | Três Marias | R$ 38.479,40 |
+| 316940 | Três Pontas | R$ 67.485,22 |
+| 317010 | Uberaba | R$ 396.951,67 |
+| 317020 | Uberlândia | R$ 822.134,96 |
+| 317040 | Unaí | R$ 100.346,60 |
+| 317052 | Urucuia | R$ 20.056,71 |
+| 317070 | Varginha | R$ 161.212,45 |
+| 317080 | Várzea da Palma | R$ 46.967,08 |
+| 317100 | Vazante | R$ 24.486,67 |
+| 317120 | Vespasiano | R$ 151.749,58 |
+| 317130 | Viçosa | R$ 93.767,66 |
+| 317160 | Virgem da Lapa | R$ 16.354,58 |
+| 317180 | Virginópolis | R$ 12.499,03 |
+| TOTAL | R$ 25.175.000,00 |  |

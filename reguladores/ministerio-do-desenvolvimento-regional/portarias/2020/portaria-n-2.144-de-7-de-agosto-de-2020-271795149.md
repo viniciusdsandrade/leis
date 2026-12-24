@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>Itatim</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>104</p></td><td rowspan="1" colspan="1"><p>26/06/2020</p></td><td rowspan="1" colspan="1"><p>59051.009395/2020-13</p></td></tr><tr><td rowspan="1" colspan="1"><p>CE</p></td><td rowspan="1" colspan="1"><p>Campos Sales</p></td><td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>03/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009260/2020-40</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Estrela</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>134</p></td><td rowspan="1" colspan="1"><p>09/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009364/2020-54</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Santa Tereza</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>1.208</p></td><td rowspan="1" colspan="1"><p>10/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009416/2020-92</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Itatim | Estiagem - 1.4.1.1.0 | 104 | 26/06/2020 | 59051.009395/2020-13 |
+| CE | Campos Sales | Seca - 1.4.1.2.0 | 30 | 03/07/2020 | 59051.009260/2020-40 |
+| RS | Estrela | Inundações - 1.2.1.0.0 | 134 | 09/07/2020 | 59051.009364/2020-54 |
+| RS | Santa Tereza | Inundações - 1.2.1.0.0 | 1.208 | 10/07/2020 | 59051.009416/2020-92 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

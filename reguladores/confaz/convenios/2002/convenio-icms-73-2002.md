@@ -29,7 +29,13 @@ CONVÊNIO
 
 Os itens 1, 4, 5, 70 e 72 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passam a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      1     </p>    </td>    <td>               <p>      EMPRESA BRASILEIRA DE TELECOMUNICAÇÕES S.A - EMBRATEL     </p>    </td>    <td>          </td>    <td>               <p>      Todo Território Nacional     </p>    </td>   </tr><tr><td>               <p>      4     </p>    </td>    <td>               <p>      TELEMAR NORTE LESTE S/A     </p>    </td>    <td>               <p>      Rio de Janeiro-RJ     </p>    </td>    <td>               <p>      AL, PB, PE, RN, CE, ES, MG, BA, SE, PI, MA, PA, AP, AM, RR, RJ     </p>    </td>   </tr><tr><td>               <p>      5     </p>    </td>    <td>               <p>      TRANSIT DO BRASIL LTDA     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      SC, RS     </p>    </td>   </tr><tr><td>               <p>      70     </p>    </td>    <td>               <p>      INTELIG Telecomunicações Ltda.     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>    </td>   </tr><tr><td>               <p>      72     </p>    </td>    <td>               <p>      GLOBALSTAR DO BRASIL S.A.     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      Todo Território Nacional".     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 1 | EMPRESA BRASILEIRA DE TELECOMUNICAÇÕES S.A - EMBRATEL |  | Todo Território Nacional |
+| 4 | TELEMAR NORTE LESTE S/A | Rio de Janeiro-RJ | AL, PB, PE, RN, CE, ES, MG, BA, SE, PI, MA, PA, AP, AM, RR, RJ |
+| 5 | TRANSIT DO BRASIL LTDA | São Paulo - SP | SC, RS |
+| 70 | INTELIG Telecomunicações Ltda. | Rio de Janeiro - RJ | Todo Território Nacional |
+| 72 | GLOBALSTAR DO BRASIL S.A. | Rio de Janeiro - RJ | Todo Território Nacional". |
 
 **Cláusula segunda**
 

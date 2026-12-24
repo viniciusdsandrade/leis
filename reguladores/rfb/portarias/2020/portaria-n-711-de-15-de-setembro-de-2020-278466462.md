@@ -57,4 +57,17 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td rowspan="1" colspan="4"><p>Demac/RJO/Eqrat</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 1</p></td><td rowspan="1" colspan="2"><p>Equipe de Contencioso Judicial I (ECOJ1)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 2</p></td><td rowspan="1" colspan="2"><p>Equipe de Contencioso Judicial II (ECOJ2)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 3</p></td><td rowspan="1" colspan="2"><p>Equipe de Auditoria do Direito Creditório I (EQAUD1)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 4</p></td><td rowspan="1" colspan="2"><p>Equipe de Auditoria do Direito Creditório II (EQAUD2)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 5</p></td><td rowspan="1" colspan="2"><p>Equipe de Contencioso Administrativo (ECOA)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 6</p></td><td rowspan="1" colspan="2"><p>Equipe de Execução do Direito Creditório (EQCRE)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 7</p></td><td rowspan="1" colspan="2"><p>Equipe de Parcelamento (EQPAR)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 8</p></td><td rowspan="1" colspan="2"><p>Equipe de Cobrança e Garantia (ECOB)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 9</p></td><td rowspan="1" colspan="2"><p>Equipe de Benefícios Fiscais, Regimes Especiais e Cadastros (EBEN)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eqrat 10</p></td><td rowspan="1" colspan="2"><p>Equipe de Revisão do Crédito Tributário (EQREV)</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Demac/RJO/Eqrat</td></tr>
+<tr><td>Eqrat 1</td><td colspan="2">Equipe de Contencioso Judicial I (ECOJ1)</td></tr>
+<tr><td>Eqrat 2</td><td colspan="2">Equipe de Contencioso Judicial II (ECOJ2)</td></tr>
+<tr><td>Eqrat 3</td><td colspan="2">Equipe de Auditoria do Direito Creditório I (EQAUD1)</td></tr>
+<tr><td>Eqrat 4</td><td colspan="2">Equipe de Auditoria do Direito Creditório II (EQAUD2)</td></tr>
+<tr><td>Eqrat 5</td><td colspan="2">Equipe de Contencioso Administrativo (ECOA)</td></tr>
+<tr><td>Eqrat 6</td><td colspan="2">Equipe de Execução do Direito Creditório (EQCRE)</td></tr>
+<tr><td>Eqrat 7</td><td colspan="2">Equipe de Parcelamento (EQPAR)</td></tr>
+<tr><td>Eqrat 8</td><td colspan="2">Equipe de Cobrança e Garantia (ECOB)</td></tr>
+<tr><td>Eqrat 9</td><td colspan="2">Equipe de Benefícios Fiscais, Regimes Especiais e Cadastros (EBEN)</td></tr>
+<tr><td>Eqrat 10</td><td colspan="2">Equipe de Revisão do Crédito Tributário (EQREV)</td></tr>
+</table>

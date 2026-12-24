@@ -21,7 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º.** HOMOLOGAR o resultado do Concurso Público para provimento de cargos da Carreira de Magistério Superior da Fundação Universidade do Amazonas, objeto do Edital n° 001 de 03/01/2022, publicado no DOU em 04/01/2022, retificado em 13/01/2022, 14/01/2022, 07/02/2022, 14/02/2022 e 12/04/2022, referente ao CONCURSO PÚBLICO destinado ao provimento de vagas do cargo de PROFESSOR DO MAGISTÉRIO SUPERIOR, por Unidade, Código, Área de Conhecimento, Classe/Padrão/Nível, Regime de Trabalho e Ordem de Classificação dos candidatos, conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Nível</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Lista</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICE</p></td>      <td rowspan="1" colspan="1"><p>0122ICE</p></td>      <td rowspan="1" colspan="1"><p>Álgebra</p></td>      <td rowspan="1" colspan="1"><p>Adjunto A, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="3"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Código</td><td>Área</td><td>Classe/ Padrão/ Nível</td><td>Regime de Trabalho</td><td>Lista</td><td>Candidato</td><td>Classificação</td></tr>
+<tr><td>ICE</td><td>0122ICE</td><td>Álgebra</td><td>Adjunto A, Nível 1</td><td>DE</td><td colspan="3">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º.** ESTABELECER o prazo de validade do concurso em 02 (dois) anos, contado a partir da data de publicação da respectiva homologação, podendo ser prorrogado por igual período.
 

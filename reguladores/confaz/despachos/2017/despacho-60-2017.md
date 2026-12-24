@@ -27,26 +27,40 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIMADRI SERVIÇOS EM INFORMÁTICA LTDA</p> </td> <td> <p>07.218.898/0001-18</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0392017, nome: Magnus II, versão: 5.0, código MD5: A7420A6838457A40458D4ACF469BEA64 *UPDVSIMADRI</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIMADRI SERVIÇOS EM INFORMÁTICA LTDA | 07.218.898/0001-18 | Laudo de Análise Funcional PAF-ECF número: POL0392017, nome: Magnus II, versão: 5.0, código MD5: A7420A6838457A40458D4ACF469BEA64 \*UPDVSIMADRI |
 
 2\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAC’SISTEM EQUIP. MAQ. ESC. LTDA</p> </td> <td> <p>03.880.267/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0042017, nome: SymacPAF PDV, versão: 6.1.1.1, código MD5:</p> <p>360ce174141f3e30c1f611815ebbb672</p> <p>*Sy_PafPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAC’SISTEM EQUIP. MAQ. ESC. LTDA | 03.880.267/0001-09 | Laudo de Análise Funcional PAF-ECF número: UFG0042017, nome: SymacPAF PDV, versão: 6.1.1.1, código MD5:<br>360ce174141f3e30c1f611815ebbb672<br>\*Sy\_PafPDV |
 
 3\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DUTRA E BARROS COMERCIO E SERVICOS DE INFORMATICA LTDA ME</p> </td> <td> <p>11.178.691/0001-34</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0292017, nome: CASH, versão:1.0, código MD5:</p> <p>E083CCFF7B48172CA8B63193D06F69E2</p> <p>CASH</p> </td> </tr><tr><td> <p>CELTAWARE SISTEMAS, TECNOLOGIA E SERVIÇOS LTDA</p> </td> <td> <p>05.865.503/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0092017R1, nome: CELTA-PDV, versão: 6.0, código MD5:</p> <p>7a4e4e05b52bf95884c9a0de4db59050</p> <p>CeltaPDV</p> </td> </tr><tr><td> <p>GIPI SISTEMAS LTDA.-ME</p> </td> <td> <p>12.924.111/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0632016, nome: GIPI Emissor de Cupom Fiscal, versão: 1.1.20.21, código MD5:</p> <p>9420bd4f82133c32d30513f18278372f</p> <p>PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DUTRA E BARROS COMERCIO E SERVICOS DE INFORMATICA LTDA ME | 11.178.691/0001-34 | Laudo de Análise Funcional PAF-ECF número:FVC0292017, nome: CASH, versão:1.0, código MD5:<br>E083CCFF7B48172CA8B63193D06F69E2<br>CASH |
+| CELTAWARE SISTEMAS, TECNOLOGIA E SERVIÇOS LTDA | 05.865.503/0001-43 | Laudo de Análise Funcional PAF-ECF número:FVC0092017R1, nome: CELTA-PDV, versão: 6.0, código MD5:<br>7a4e4e05b52bf95884c9a0de4db59050<br>CeltaPDV |
+| GIPI SISTEMAS LTDA.-ME | 12.924.111/0001-73 | Laudo de Análise Funcional PAF-ECF número:FVC0632016, nome: GIPI Emissor de Cupom Fiscal, versão: 1.1.20.21, código MD5:<br>9420bd4f82133c32d30513f18278372f<br>PDV |
 
 4\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NEW UPDATE SISTEMAS DE INFORMATICA LTDA</p> <p> </p> </td> <td> <p>09.203.932/0001-06</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0022017, nome: MW:POS, versão: 1.5.5, código MD5: 8196FA4634DC994040226926E4868B84</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NEW UPDATE SISTEMAS DE INFORMATICA LTDA | 09.203.932/0001-06 | Laudo de Análise Funcional PAF-ECF número: INA0022017, nome: MW:POS, versão: 1.5.5, código MD5: 8196FA4634DC994040226926E4868B84 |
 
 5\. Universidade do Sul de Santa Catarina - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BITBRAS DESENVOLVIMENTO DE SISTEMAS DE INFORMÁTICA LTDA ME</p> </td> <td> <p>08.319.216/0001-26</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:UNS0042017, nome:SIAL, versão: 2.35.01, código MD5:</p> <p>ad8ddb2fc0ea7ead505c6f1b188f9b1f</p> <p>SIAL_ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BITBRAS DESENVOLVIMENTO DE SISTEMAS DE INFORMÁTICA LTDA ME | 08.319.216/0001-26 | Laudo de Análise Funcional PAF-ECF número:UNS0042017, nome:SIAL, versão: 2.35.01, código MD5:<br>ad8ddb2fc0ea7ead505c6f1b188f9b1f<br>SIAL\_ECF |
 
 6\. Fundaçêo Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SINGULAR SISTEMAS LTDA</p> </td> <td> <p>04.641.614/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:UNO2562017, nome: SINGULAR LITE, versão: 4.4, código MD5:</p> <p>OE58EE1EDF6BA4CC1FA728D1BC286FCA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SINGULAR SISTEMAS LTDA | 04.641.614/0001-03 | Laudo de Análise Funcional PAF-ECF número:UNO2562017, nome: SINGULAR LITE, versão: 4.4, código MD5:<br>OE58EE1EDF6BA4CC1FA728D1BC286FCA |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

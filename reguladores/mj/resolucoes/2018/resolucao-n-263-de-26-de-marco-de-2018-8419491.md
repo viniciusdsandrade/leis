@@ -25,7 +25,19 @@ A COMISSÃO PERMANENTE DE ANÁLISE DE BENFEITORIAS - CPAB, instituída pela Inst
 
 **Art. 2º** Considerar como derivadas da ocupação de boa-fé, em conformidade com o estabelecido no Art. 1º, as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados, cadastradas por Grupo Técnico designado pela Portaria n° 53/PRES, de 16 de janeiro de 1997, que em consonância com o Art. 23 da IN nº 02, de 03/02/2012, são passíveis de indenização:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Id</p></td></tr><tr><td><p>01</p></td><td><p>09</p></td><td><p>Antônio Barbosa Nascimento</p></td><td><p>19240</p></td></tr><tr><td><p>02</p></td><td><p>11</p></td><td><p>Antônio Vitor Ribeiro</p></td><td><p>19242</p></td></tr><tr><td><p>03</p></td><td><p>05</p></td><td><p>Edson Soares Cabral</p></td><td><p>19236</p></td></tr><tr><td><p>04</p></td><td><p>01</p></td><td><p>José Correa de Souza</p></td><td><p>19232</p></td></tr><tr><td><p>05</p></td><td><p>06</p></td><td><p>Orminda Soares dos Santos</p></td><td><p>19237</p></td></tr><tr><td><p>06</p></td><td><p>03</p></td><td><p>Paulo Craveiro da Silva</p></td><td><p>19234</p></td></tr><tr><td><p>07</p></td><td><p>02</p></td><td><p>Pedro</p></td><td><p>19233</p></td></tr><tr><td><p>08</p></td><td><p>10</p></td><td><p>Raimundo Ferreira da Silva</p></td><td><p>19241</p></td></tr><tr><td><p>09</p></td><td><p>07</p></td><td><p>Rubens Leo</p></td><td><p>19238</p></td></tr><tr><td><p>10</p></td><td><p>04</p></td><td><p>Sebastião Monteiro da Costa</p></td><td><p>19235</p></td></tr><tr><td><p>11</p></td><td><p>08</p></td><td><p>Secondino Pereira do Lago</p></td><td><p>19239</p></td></tr></table>
+| Nº | Laudo | Ocupante | Id |
+| --- | --- | --- | --- |
+| 01 | 09 | Antônio Barbosa Nascimento | 19240 |
+| 02 | 11 | Antônio Vitor Ribeiro | 19242 |
+| 03 | 05 | Edson Soares Cabral | 19236 |
+| 04 | 01 | José Correa de Souza | 19232 |
+| 05 | 06 | Orminda Soares dos Santos | 19237 |
+| 06 | 03 | Paulo Craveiro da Silva | 19234 |
+| 07 | 02 | Pedro | 19233 |
+| 08 | 10 | Raimundo Ferreira da Silva | 19241 |
+| 09 | 07 | Rubens Leo | 19238 |
+| 10 | 04 | Sebastião Monteiro da Costa | 19235 |
+| 11 | 08 | Secondino Pereira do Lago | 19239 |
 
 **Art. 3º** A presente Resolução poderá ser objeto de recurso fundamentado ao Presidente da Funai, no prazo de 30 dias, a contar da publicação desta no Diário Oficial da União, conforme o disposto no Art. 18 da IN nº 02, de 03/02/2012, cuja interposição deverá ser comprovada por meio do protocolo junto a qualquer unidade descentralizada ou na sede da Funai.
 

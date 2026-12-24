@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69566/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69566/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69566"
-sha256_texto: "1417142012997e0a05aee6373302d2435d5cdb71d47f958f8962f24bcf1bffb8"
+sha256_texto: "d729a46d78cebd3736b10d7a5341af869a652de92701585424dc5839324f743f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 117, de 16 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto Novas Fronteiras - Esteio</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>N<del>º</del>  								da Portaria de Autorização do Projeto: Portaria  								n<del>º</del> 1.820, de 28 de abril de 2015, do  								Departamento de Indústria, Ciência e Tecnologia  								do Ministério das Comunicações,  								publicada no DOU de 30 de abril de 2015, seção  								1, págs. 113 e 114.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - Esteio
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 1.820, de 28 de abril de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 30 de abril de 2015, seção 1, págs. 113 e 114.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

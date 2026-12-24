@@ -27,7 +27,14 @@ Art. Os itens 32, 33 e 34 ficam acrescidos ao campo referente ao Estado do Rio d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>08.926.302/0001- 05</p></td>      <td rowspan="1" colspan="1"><p>78.412.05-4</p></td>      <td rowspan="1" colspan="1"><p>PRIO BRAVO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>08.926.302/0015- 00</p></td>      <td rowspan="1" colspan="1"><p>14.474.17-0</p></td>      <td rowspan="1" colspan="1"><p>PRIO BRAVO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>08.926.302/0018- 45</p></td>      <td rowspan="1" colspan="1"><p>14.474.609</p></td>      <td rowspan="1" colspan="1"><p>PRIO BRAVO LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>32</td><td>RJ</td><td>08.926.302/0001- 05</td><td>78.412.05-4</td><td>PRIO BRAVO LTDA.</td></tr>
+<tr><td>33</td><td>RJ</td><td>08.926.302/0015- 00</td><td>14.474.17-0</td><td>PRIO BRAVO LTDA.</td></tr>
+<tr><td>34</td><td>RJ</td><td>08.926.302/0018- 45</td><td>14.474.609</td><td>PRIO BRAVO LTDA.</td></tr>
+</table>
 
 ".
 

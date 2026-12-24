@@ -31,4 +31,24 @@ EDUARDO REFINETTI GUARDIA
 
 ## ANEXO I — Quadro-Síntese de Informações sobre Reajuste e/ou Revisão Tarifária
 
-<table><tr></tr><tr><td><p>Número do Processo</p></td><td></td></tr><tr><td><p>Concessionária/Permissionária/Delegatária/Autorizada</p></td><td></td></tr><tr><td><p>Data do Último Reajuste/Revisão</p></td><td></td></tr><tr><td><p>Data-Base do Contrato</p></td><td></td></tr><tr><td><p>Pleito (Reajuste/Revisão Ordinária e/ou Extraordinária)</p></td><td></td></tr><tr><td><p>Dispositivo Legal/Contratual que embasa o pleito</p></td><td></td></tr><tr><td><p>Percentual de Reajuste</p></td><td></td></tr><tr><td><p>Percentual de Revisão Ordinária (Especificar)</p></td><td></td></tr><tr><td><p>Percentual Revisão Extraordinária (Especificar)</p></td><td></td></tr><tr><td><p>Percentual Resultante a ser Concedido</p></td><td></td></tr><tr><td><p>Data Estimada para Implementação do Reajuste/Revisão</p></td><td></td></tr></table>
+Número do Processo
+
+Concessionária/Permissionária/Delegatária/Autorizada
+
+Data do Último Reajuste/Revisão
+
+Data-Base do Contrato
+
+Pleito (Reajuste/Revisão Ordinária e/ou Extraordinária)
+
+Dispositivo Legal/Contratual que embasa o pleito
+
+Percentual de Reajuste
+
+Percentual de Revisão Ordinária (Especificar)
+
+Percentual Revisão Extraordinária (Especificar)
+
+Percentual Resultante a ser Concedido
+
+Data Estimada para Implementação do Reajuste/Revisão

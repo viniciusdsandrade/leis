@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado o laboratório Nova Era em Citologia, a seguir informado, como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I, com o código de habilitação 32.02.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO/CNPJ</p></td></tr><tr><td><p>RS</p></td><td><p>FARROUPILHA</p></td><td><p>MUNICIPAL</p></td><td><p>32.02</p></td><td><p>9473289</p></td><td><p>NOVA ERA EM CITOLOGIA / 29.138.357/0001-12</p></td></tr></table>
+| UF | MUNICÍPIO | GESTÃO | CÓDIGO HABILITAÇÃO | CNES | ESTABELECIMENTO/CNPJ |
+| --- | --- | --- | --- | --- | --- |
+| RS | FARROUPILHA | MUNICIPAL | 32.02 | 9473289 | NOVA ERA EM CITOLOGIA / 29.138.357/0001-12 |
 
 **Art. 2º** Fica estabelecido que a referida habilitação não terá impacto financeiro para o Ministério da Saúde.
 

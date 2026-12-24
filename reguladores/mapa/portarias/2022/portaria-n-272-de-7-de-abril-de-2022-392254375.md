@@ -27,7 +27,9 @@ O SECRETÁRIO DE INOVAÇÃO, DESENVOLVIMENTO SUSTENTÁVEL E IRRIGAÇÃO DO MINIS
 
 **§ 2°** A manifestação de que trata o caput deve ser apresentada no formato de planilha editável, conforme exemplo abaixo, devendo ser enviada para o e-mail: cgpa.decap@agro.gov.br.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do artigo, parágrafo, inciso e alínea</p></td>      <td rowspan="1" colspan="1"><p>Texto atual</p></td>      <td rowspan="1" colspan="1"><p>Proposta de alteração ou inclusão</p></td>      <td rowspan="1" colspan="1"><p>Justificativa técnica e legal para a alteração</p></td>      <td rowspan="1" colspan="1"><p>Dados do Contribuinte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXX</p></td>     </tr>    </tbody>   </table>
+| Identificação do artigo, parágrafo, inciso e alínea | Texto atual | Proposta de alteração ou inclusão | Justificativa técnica e legal para a alteração | Dados do Contribuinte |
+| --- | --- | --- | --- | --- |
+| XXXXXXXXXXX | XXXXXXX | XXXXXXXX | XXXXXXXXXXX | XXXXXXXXXXX |
 
 **§ 3°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a observância aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

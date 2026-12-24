@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VB SYSTEM AUTOMAÇÃO LTDA</p> </td> <td> <p>07.193.169/0001-54</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2772013, nome: VB System PAF-ECF, versão: 3.0 código:   MD-5: EE77C92FFC0612034EF88B6DB18FB84A *VBS_PAFECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VB SYSTEM AUTOMAÇÃO LTDA | 07.193.169/0001-54 | Laudo de Análise Funcional de PAF-ECF número: POL2772013, nome: VB System PAF-ECF, versão: 3.0 código: MD-5: EE77C92FFC0612034EF88B6DB18FB84A \*VBS\_PAFECF |
 
 4\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>HM AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>07.099.250/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0382013, nome: Corporate .Net PAFECF, versão: 1.80, código : MD-5 : 99de88108feb4f60de8c98148c43124c</p> </td> </tr><tr><td> <p>SAVASSI ENGENHARIA, CONSULTORIA E INFORMÁTICA S/A</p> </td> <td> <p>03.070.409/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0372013, nome: SINAC, versão: 2.01.0, código: MD-5 : 11b2ba6c3e6d2284d9032faf8c2b9347</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HM AUTOMAÇÃO COMERCIAL LTDA | 07.099.250/0001-70 | Laudo de Análise Funcional de PAF-ECF número: FVC0382013, nome: Corporate .Net PAFECF, versão: 1.80, código : MD-5 : 99de88108feb4f60de8c98148c43124c |
+| SAVASSI ENGENHARIA, CONSULTORIA E INFORMÁTICA S/A | 03.070.409/0001-72 | Laudo de Análise Funcional de PAF-ECF número: FVC0372013, nome: SINAC, versão: 2.01.0, código: MD-5 : 11b2ba6c3e6d2284d9032faf8c2b9347 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

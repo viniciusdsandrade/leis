@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68776/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68776/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68776"
-sha256_texto: "5ea937fd7d0076c4d00d537fd744a6d61eae49fc5f8847cbb1203e5bce3e90c6"
+sha256_texto: "22431de85983c1ce8af3d30d6473548b9e38f7102dd1deb38fa2323a0ed86f4c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 9, de 21 de outubro de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARACAJU(SE), no uso das atribuições
 
 **Art. 1º** Declarar CANCELADAS, com efeitos retroativos (ex tunc) a 13/10/2015, as seguintes Certidões Positivas com Efeito de Negativas de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União, emitidas em nome da empresa WINE COMUNICAÇÃO & CONSULTORIA LTDA - ME, CNPJ 09.660.998/0001-25:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			de Controle</p>  		</td>  		<td>  			<p>Data  			de Emissão</p>  		</td>  		<td>  			<p>Hora  			de Emissão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ACBA.0E8C.0743.8687</p>  		</td>  		<td>  			<p>13/10/2015</p>  		</td>  		<td>  			<p>12:00:33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4C85.35D7.40C2.A3A4</p>  		</td>  		<td>  			<p>13/10/2015</p>  		</td>  		<td>  			<p>12:20:55</p>  		</td>  	</tr>  </table>
+| Número de Controle | Data de Emissão | Hora de Emissão |
+| --- | --- | --- |
+| ACBA.0E8C.0743.8687 | 13/10/2015 | 12:00:33 |
+| 4C85.35D7.40C2.A3A4 | 13/10/2015 | 12:20:55 |
 
 MARLTON CALDAS DE SOUZA

@@ -33,7 +33,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 14 SC 06</p></td></tr><tr><td><p>II - membro: André Barros Vilela de Farias, ortopedista e traumatologista, CRM 8815.</p></td></tr></table>
+I - Nº do SNT: 1 12 14 SC 06
+
+II - membro: André Barros Vilela de Farias, ortopedista e traumatologista, CRM 8815.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

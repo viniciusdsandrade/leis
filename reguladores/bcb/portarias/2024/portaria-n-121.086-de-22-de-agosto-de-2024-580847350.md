@@ -167,23 +167,67 @@ CRISTIANO COZER
 
 ## ANEXO I — COMPETÊNCIA TERRITORIAL PARA APRESENTAÇÃO DE PROPOSTA DE TRANSAÇÃO INDIVIDUAL E DOCUMENTOS, COM BASE NO DOMICÍLIO DO DEVEDOR - ENDEREÇO ELETRÔNICO PARA APRESENTAÇÃO DA PROPOSTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO DA PROCURADORIA-GERAL DO BANCO CENTRAL</p></td>      <td rowspan="1" colspan="1"><p>DOMÍCILIO DO DEVEDOR</p></td>      <td rowspan="1" colspan="1"><p>ENDEREÇO ELETRÔNICO PARA APRESENTAÇÃO DA PROPOSTA DE TRANSAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1) Procuradoria Especializada de Processos da Dívida Ativa e Execução Fiscal - PRDIV</p></td>      <td rowspan="1" colspan="1"><p>Acre, Amapá, Amazonas, Distrito Federal, Goiás, Maranhão, Mato Grosso, Pará, Piauí, Rondônia, Roraima, Tocantins</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2) Procuradoria-Regional do Banco Central no Distrito Federal - PREDF</p></td>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3) Procuradoria-Regional do Banco Central no Rio de Janeiro - PRERJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro e Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4) Procuradoria-Regional do Banco Central em São Paulo - PRESP</p></td>      <td rowspan="1" colspan="1"><p>São Paulo e Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5) Procuradoria-Regional do Banco Central no Rio Grande do Sul - PRERS</p></td>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul e Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6) Procuradoria-Regional do Banco Central em Pernambuco - PREPE</p></td>      <td rowspan="1" colspan="1"><p>Pernambuco, Alagoas, Sergipe, Paraíba e Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7) Procuradoria-Regional do Banco Central no Paraná - PREPR</p></td>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8) Procuradoria-Regional do Banco Central no Ceará - PRECE</p></td>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9) Procuradoria-Regional do Banco Central em Minas Gerais - PREMG</p></td>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital</p></td>     </tr>    </tbody>   </table>
+| ÓRGÃO DA PROCURADORIA-GERAL DO BANCO CENTRAL | DOMÍCILIO DO DEVEDOR | ENDEREÇO ELETRÔNICO PARA APRESENTAÇÃO DA PROPOSTA DE TRANSAÇÃO |
+| --- | --- | --- |
+| 1) Procuradoria Especializada de Processos da Dívida Ativa e Execução Fiscal - PRDIV | Acre, Amapá, Amazonas, Distrito Federal, Goiás, Maranhão, Mato Grosso, Pará, Piauí, Rondônia, Roraima, Tocantins | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 2) Procuradoria-Regional do Banco Central no Distrito Federal - PREDF | Bahia | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 3) Procuradoria-Regional do Banco Central no Rio de Janeiro - PRERJ | Rio de Janeiro e Espírito Santo | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 4) Procuradoria-Regional do Banco Central em São Paulo - PRESP | São Paulo e Mato Grosso do Sul | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 5) Procuradoria-Regional do Banco Central no Rio Grande do Sul - PRERS | Rio Grande do Sul e Santa Catarina | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 6) Procuradoria-Regional do Banco Central em Pernambuco - PREPE | Pernambuco, Alagoas, Sergipe, Paraíba e Rio Grande do Norte | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 7) Procuradoria-Regional do Banco Central no Paraná - PREPR | Paraná | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 8) Procuradoria-Regional do Banco Central no Ceará - PRECE | Ceará | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
+| 9) Procuradoria-Regional do Banco Central em Minas Gerais - PREMG | Minas Gerais | Protocolo digital: https://www.bcb.gov.br/acessoinformacao/protocolodigital |
 
 ## ANEXO II — MODELO DE PROPOSTA DE TRANSAÇÃO - LEI Nº 13.988, DE 2020 - REQUERIMENTO - PESSOA NATURAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão competente da Procuradoria-Geral do banco Central, conforme o Anexo I da Portaria PGBC nº 121.086:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nacionalidade:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado Civil:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cônjuge:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF do cônjuge:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissão:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identidade:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço completo:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço eletrônico (e-mail):</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Órgão competente da Procuradoria-Geral do banco Central, conforme o Anexo I da Portaria PGBC nº 121.086:
+
+Nome completo:
+
+CPF:
+
+Nacionalidade:
+
+Estado Civil:
+
+Cônjuge:
+
+CPF do cônjuge:
+
+Profissão:
+
+Identidade:
+
+Endereço completo:
+
+Endereço eletrônico (e-mail):
+
+Telefone:
 
 a) O devedor acima qualificado, nos termos da Lei nº 13.988, de 14 de abril de 2020, e da Portaria Normativa AGU nº 130, de 8 de abril de 2024, vem, por meio do presente requerimento, reconhecer os débitos abaixo relacionados e solicitar a transação quanto aos correspondentes valores, nos termos do art. 24 da Portaria Normativa AGU nº 130, de 2024, no prazo de\_\_\_\_\_\_\_ meses.
 
 b) Relação de todos os créditos que serão objeto da transação proposta:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>#Nº do processo judicial ou administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM)</p></td>      <td rowspan="1" colspan="1"><p>Existe bem, direito ou valor que garanta a presente dívida*</p></td>      <td rowspan="1" colspan="1"><p>Valor Original da dívida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | #Nº do processo judicial ou administrativo | Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM) | Existe bem, direito ou valor que garanta a presente dívida\* | Valor Original da dívida |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+| 5 |  |  |  |  |
 
 \* Informar a existência de bem, valor, direito ou qualquer espécie de garantia que esteja penhorada ou que garanta o crédito objeto do pedido de transação, informando a sua natureza (penhora em dinheiro, depósito integral, depósito parcial, imóvel, veículos, seguro garantia etc.)
 
 c) Relação de todas as ações judiciais que questionem, discutam ou se relacionem de qualquer forma com os créditos que serão objeto de transação listados no item "b":
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>#Nº do processo judicial ou administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM)</p></td>      <td rowspan="1" colspan="1"><p>Espécie da Ação*</p></td>      <td rowspan="1" colspan="1"><p>Existe bem, direito ou valor que garanta a presente dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Original da dívida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | #Nº do processo judicial ou administrativo | Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM) | Espécie da Ação\* | Existe bem, direito ou valor que garanta a presente dívida | Valor Original da dívida |
+| --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
+| 3 |  |  |  |  |  |
+| 4 |  |  |  |  |  |
+| 5 |  |  |  |  |  |
 
 \* Embargos à execução fiscal, ação anulatória, ação ordinária etc.
 
@@ -209,7 +253,30 @@ i) O devedor declara, sob as penas da lei, que são verdadeiras e completas toda
 
 ## ANEXO III — MODELO DE PROPOSTA DE TRANSAÇÃO - LEI Nº 13.988, DE 2020 - REQUERIMENTO - PESSOA JURÍDICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão competente da Procuradoria-Geral do banco Central, conforme o Anexo I da Portaria PGBC nº 121.086:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1) Dados da Pessoa Jurídica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Fantasia:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Situação Cadastral:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza Jurídica:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço Completo:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço eletrônico (e-mail):</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2) Dados do Sócio Administrador, Contador, Gestor ou Representante Legal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nacionalidade:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado Civil:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissão:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cônjuge:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF do cônjuge:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço completo:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço eletrônico (e-mail):</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Órgão competente da Procuradoria-Geral do banco Central, conforme o Anexo I da Portaria PGBC nº 121.086:</td><td></td></tr>
+<tr><td colspan="2">1) Dados da Pessoa Jurídica:</td></tr>
+<tr><td>Nome Empresarial:</td><td></td></tr>
+<tr><td>Nome Fantasia:</td><td></td></tr>
+<tr><td>CNPJ:</td><td></td></tr>
+<tr><td>Situação Cadastral:</td><td></td></tr>
+<tr><td>Natureza Jurídica:</td><td></td></tr>
+<tr><td>Endereço Completo:</td><td></td></tr>
+<tr><td>Endereço eletrônico (e-mail):</td><td></td></tr>
+<tr><td>Telefone:</td><td></td></tr>
+<tr><td colspan="2">2) Dados do Sócio Administrador, Contador, Gestor ou Representante Legal:</td></tr>
+<tr><td>Nome completo:</td><td></td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Nacionalidade:</td><td></td></tr>
+<tr><td>Estado Civil:</td><td></td></tr>
+<tr><td>Profissão:</td><td></td></tr>
+<tr><td>Cônjuge:</td><td></td></tr>
+<tr><td>CPF do cônjuge:</td><td></td></tr>
+<tr><td>Endereço completo:</td><td></td></tr>
+<tr><td>Endereço eletrônico (e-mail):</td><td></td></tr>
+<tr><td>Telefone:</td><td></td></tr>
+</table>
 
 a) O devedor acima qualificado, nos termos da Lei nº 13.988, de 14 de abril de 2020, e da Portaria Normativa AGU nº 130, de 8 de abril de 2024, vem, por meio do presente requerimento, reconhecer os débitos abaixo relacionados e solicitar a transação quanto aos correspondentes valores, nos termos do:
 
@@ -223,13 +290,25 @@ a) O devedor acima qualificado, nos termos da Lei nº 13.988, de 14 de abril de 
 
 b) Relação de todos os créditos que serão objeto da transação proposta:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>#Nº do processo judicial ou administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM)</p></td>      <td rowspan="1" colspan="1"><p>Existe bem, direito ou valor que garanta a presente dívida*</p></td>      <td rowspan="1" colspan="1"><p>Valor Original da dívida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | #Nº do processo judicial ou administrativo | Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM) | Existe bem, direito ou valor que garanta a presente dívida\* | Valor Original da dívida |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+| 5 |  |  |  |  |
 
 \* Informar a existência de bem, valor, direito ou qualquer espécie de garantia que esteja penhorada ou que garanta o crédito objeto do pedido de transação, informando a sua natureza (penhora em dinheiro, depósito integral, depósito parcial, imóvel, veículos, seguro garantia etc.)
 
 c) Relação de todas as ações judiciais que questionem, discutam ou se relacionem de qualquer forma com os créditos que serão objeto de transação listados no item "b":
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>#Nº do processo judicial ou administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM)</p></td>      <td rowspan="1" colspan="1"><p>Espécie da Ação*</p></td>      <td rowspan="1" colspan="1"><p>Existe bem, direito ou valor que garanta a presente dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Original da dívida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | #Nº do processo judicial ou administrativo | Nº da Certidão de dívida ativa (CDA) ou do Sistema de Gerenciamento de Multas (SGM) | Espécie da Ação\* | Existe bem, direito ou valor que garanta a presente dívida | Valor Original da dívida |
+| --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
+| 3 |  |  |  |  |  |
+| 4 |  |  |  |  |  |
+| 5 |  |  |  |  |  |
 
 \* Embargos à execução fiscal, ação anulatória, ação ordinária etc.
 
@@ -267,7 +346,18 @@ Declaro, para os fins do art. 15, inciso VI, da Portaria Normativa AGU nº 130, 
 
 ## ANEXO V — RELAÇÃO DE TODAS AS AÇÕES JUDICIAIS EM QUE O DEVEDOR É PARTE, COM ESTIMATIVA DOS VALORES DEMANDADOS (inclusive trabalhistas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>#AÇÃO JUDICIAL Nº</p></td>      <td rowspan="1" colspan="1"><p>JUÍZO/TRIBUNAL</p></td>      <td rowspan="1" colspan="1"><p>AUTOR OU RÉU</p></td>      <td rowspan="1" colspan="1"><p>VALOR ESTIMADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | #AÇÃO JUDICIAL Nº | JUÍZO/TRIBUNAL | AUTOR OU RÉU | VALOR ESTIMADO |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+| 5 |  |  |  |  |
+| 6 |  |  |  |  |
+| 7 |  |  |  |  |
+| 8 |  |  |  |  |
+| 9 |  |  |  |  |
+| 10 |  |  |  |  |
 
 SEGUEM ANEXAS AS CERTIDÕES DE OBJETO E SITUAÇÃO PROCESSUAL DE TODAS AS AÇÕES JUDICIAIS DO REQUERENTE.
 
@@ -279,7 +369,11 @@ SEGUEM ANEXAS AS CERTIDÕES DE OBJETO E SITUAÇÃO PROCESSUAL DE TODAS AS AÇÕE
 
 ## ANEXO VI — TERMO DE TRANSAÇÃO - LEI Nº 13.988, DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CREDOR:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEVEDOR:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF/CNPJ:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+CREDOR:
+
+DEVEDOR:
+
+CPF/CNPJ:
 
 O presente instrumento de transação, com fulcro na Lei nº 13.988, de 14 de abril de 2020; na Portaria Normativa AGU nº 130, de 8 de abril de 2024; na Portaria PGBC nº 121.086, de 22 de agosto de 2024, e na proposta de transação apresentada pelo devedor, é firmado pelas partes abaixo nominadas:
 
@@ -293,13 +387,15 @@ B) (Nome do devedor), (CPF ou CNPJ), (Qualificação completa), (Endereço), (En
 
 1.2 O devedor, por este ato, reconhece ser devedor do(s) crédito(s) do Banco Central do Brasil no valor total de R$ (valor total dos créditos devidos sem qualquer redução), consolidado em (data da consolidação dos valores), objeto de cobrança nos processos listados abaixo: (poderão ser listados os processos de execução em ANEXO):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Processo Judicial</p></td>      <td rowspan="1" colspan="1"><p>Vara ou Tribunal</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Número do Processo Judicial | Vara ou Tribunal | Valor |
+| --- | --- | --- |
 
 1.3 O devedor renuncia a quaisquer alegações de direito, atuais ou futuras, sobre as quais se fundem ações judiciais, incluídas as coletivas, ou recursos que tenham por objeto os créditos incluídos neste termo de transação, conforme lista contida no item 1.2, por meio de requerimento de extinção do respectivo processo com resolução de mérito, nos termos do art. 487, inciso III, alínea "c", do Código de Processo Civil.
 
 1.4 A renúncia de que trata o item 1.3 alcança as seguintes ações judiciais e os correlatos recursos e/ou incidentes (poderão ser listadas em ANEXO):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Processo Judicial</p></td>      <td rowspan="1" colspan="1"><p>Vara ou Tribunal</p></td>      <td rowspan="1" colspan="1"><p>Créditos ou Processos de cobrança ao qual se relacionam</p></td>      <td rowspan="1" colspan="1"><p>Espécie da ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Número do Processo Judicial | Vara ou Tribunal | Créditos ou Processos de cobrança ao qual se relacionam | Espécie da ação |
+| --- | --- | --- | --- |
 
 1.5 A renúncia de que trata a cláusula 1.4 deverá ser protocolada no prazo de 30 (trinta) dias a contar da formalização da transação, em todas as ações e/ou recursos mencionados na lista mencionada, e não exime o devedor quanto à obrigação de pagar ônus sucumbenciais eventualmente fixados em decisão judicial.
 
@@ -307,7 +403,8 @@ B) (Nome do devedor), (CPF ou CNPJ), (Qualificação completa), (Endereço), (En
 
 1.7 O devedor se compromete a oferecer ou manter íntegras garantias e os bens penhorados nas ações judiciais, conforme abaixo listado:¹
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Oferecimento de novas garantias</p></td>      <td rowspan="1" colspan="1"><p>Número do processo judicial em que haverá manutenção das garantias apresentadas e dos bens penhorados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Oferecimento de novas garantias | Número do processo judicial em que haverá manutenção das garantias apresentadas e dos bens penhorados |
+| --- | --- |
 
 1.8 A formalização da transação autoriza o levantamento, desconstituição ou cancelamento da penhora, arresto de bens ou outras garantias efetivadas nas ações judiciais que tenham por objetos créditos incluídos na transação. ²
 

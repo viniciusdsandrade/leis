@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68156/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68156/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68156"
-sha256_texto: "5633b2f5747ebd8a03528a1a26309dc6223f6e218f4b4be553fd1f35e4796121"
+sha256_texto: "6d58a9f3f30778f6bfcc1c7baa731c7801c77172cadeb48dc1456ef8b8755bbe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 16, de 24 de setembro de 2015
@@ -25,7 +25,13 @@ A INSPETORA-CHEFE ADJUNTA DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			CARLOS ALVES JUNIOR</p>  		</td>  		<td>  			<p>049.743.789-96</p>  		</td>  		<td>  			<p>10909.721629/2015-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CAIO  			ALVES COUTINHO</p>  		</td>  		<td>  			<p>096.083.509-13</p>  		</td>  		<td>  			<p>10909.721947/2015-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDA  			DEOLA FERREIRA   			</p>  		</td>  		<td>  			<p>050.494.139-90</p>  		</td>  		<td>  			<p>10909.722000/2015-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MICHELLE  			CRUZ CARDOSO</p>  		</td>  		<td>  			<p>059.792.499-66</p>  		</td>  		<td>  			<p>10909.721885/2015-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SHIRLEY  			ANDRADE DE CARVALHO</p>  		</td>  		<td>  			<p>101.231.399-96</p>  		</td>  		<td>  			<p>10909.721797/2015-05</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ANTONIO CARLOS ALVES JUNIOR | 049.743.789-96 | 10909.721629/2015-10 |
+| CAIO ALVES COUTINHO | 096.083.509-13 | 10909.721947/2015-72 |
+| FERNANDA DEOLA FERREIRA | 050.494.139-90 | 10909.722000/2015-89 |
+| MICHELLE CRUZ CARDOSO | 059.792.499-66 | 10909.721885/2015-07 |
+| SHIRLEY ANDRADE DE CARVALHO | 101.231.399-96 | 10909.721797/2015-05 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

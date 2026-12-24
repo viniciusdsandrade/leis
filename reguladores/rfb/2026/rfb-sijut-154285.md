@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154285
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154285/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154285"
-sha256_texto: "691fa98ac8fd192fb1d08722da2d90fd77342361bf274e32da0b00e575d6aa82"
+sha256_texto: "4f9591b982cba1368338f4b05419a7effd721b3052657e33edc4a97312d022b5"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 113, de 23 de outubro de 2026
@@ -29,7 +29,30 @@ A DELEGADA-ADJUNTA DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, 
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>NCM</p>    </td>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Registro    MAPA</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Prata</p>    </td>    <td>    <p>MG    002102-4.000001</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Amburana</p>    </td>    <td>    <p>MG    002102-4.000002</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Carvalho</p>    </td>    <td>    <p>MG    002102-4.000003</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Jequitibá</p>    </td>    <td>    <p>MG    002102-4.000004</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Castanheira</p>    </td>    <td>    <p>MG    002102-4.000005</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Jatobá</p>    </td>    <td>    <p>MG    002102-4.000006</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Barão    Tito Jatobá</p>    </td>    <td>    <p>MG    002102-4.000006</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro 3 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000007</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Barão    Tito 3 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000007</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Bálsamo</p>    </td>    <td>    <p>MG    002102-4.000008</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Blend 5 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000009</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Blend 4 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000010</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Blend 3 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000011</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Canela Sassáfras</p>    </td>    <td>    <p>MG    002102-4.000012</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Exclusiva    de Minas Amburana</p>    </td>    <td>    <p>MG    002102-4.000019</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Exclusiva    de Minas Blend 3 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000020</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Exclusiva    de Minas Tradicional</p>    </td>    <td>    <p>MG    002102-4.000021</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Exclusiva    de Minas Jequitibá</p>    </td>    <td>    <p>MG    002102-4.000022</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Rio    Mineiro Prata Raiz</p>    </td>    <td>    <p>MG    002102-4.000023</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de Alambique Armazenada</p>    </td>    <td>    <p>Rio    Mineiro Carvalho Francês</p>    </td>    <td>    <p>MG    002102-4.000025</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de Alambique Armazenada</p>    </td>    <td>    <p>Caminhos    de Minas 4 Madeiras</p>    </td>    <td>    <p>MG    002102-4.000026</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de Alambique</p>    </td>    <td>    <p>A    Lavrasnovense</p>    </td>    <td>    <p>MG    002102-4.000027</p>    </td>   </tr>  </table>
+| NCM | Produto | Marca Comercial | Registro MAPA |
+| --- | --- | --- | --- |
+| 2208.40.00 | Cachaça | Rio Mineiro Prata | MG 002102-4.000001 |
+| 2208.40.00 | Cachaça | Rio Mineiro Amburana | MG 002102-4.000002 |
+| 2208.40.00 | Cachaça | Rio Mineiro Carvalho | MG 002102-4.000003 |
+| 2208.40.00 | Cachaça | Rio Mineiro Jequitibá | MG 002102-4.000004 |
+| 2208.40.00 | Cachaça | Rio Mineiro Castanheira | MG 002102-4.000005 |
+| 2208.40.00 | Cachaça | Rio Mineiro Jatobá | MG 002102-4.000006 |
+| 2208.40.00 | Cachaça | Barão Tito Jatobá | MG 002102-4.000006 |
+| 2208.40.00 | Cachaça | Rio Mineiro 3 Madeiras | MG 002102-4.000007 |
+| 2208.40.00 | Cachaça | Barão Tito 3 Madeiras | MG 002102-4.000007 |
+| 2208.40.00 | Cachaça | Rio Mineiro Bálsamo | MG 002102-4.000008 |
+| 2208.40.00 | Cachaça | Rio Mineiro Blend 5 Madeiras | MG 002102-4.000009 |
+| 2208.40.00 | Cachaça | Rio Mineiro Blend 4 Madeiras | MG 002102-4.000010 |
+| 2208.40.00 | Cachaça | Rio Mineiro Blend 3 Madeiras | MG 002102-4.000011 |
+| 2208.40.00 | Cachaça | Rio Mineiro Canela Sassáfras | MG 002102-4.000012 |
+| 2208.40.00 | Cachaça | Exclusiva de Minas Amburana | MG 002102-4.000019 |
+| 2208.40.00 | Cachaça | Exclusiva de Minas Blend 3 Madeiras | MG 002102-4.000020 |
+| 2208.40.00 | Cachaça | Exclusiva de Minas Tradicional | MG 002102-4.000021 |
+| 2208.40.00 | Cachaça | Exclusiva de Minas Jequitibá | MG 002102-4.000022 |
+| 2208.40.00 | Cachaça | Rio Mineiro Prata Raiz | MG 002102-4.000023 |
+| 2208.40.00 | Cachaça de Alambique Armazenada | Rio Mineiro Carvalho Francês | MG 002102-4.000025 |
+| 2208.40.00 | Cachaça de Alambique Armazenada | Caminhos de Minas 4 Madeiras | MG 002102-4.000026 |
+| 2208.40.00 | Cachaça de Alambique | A Lavrasnovense | MG 002102-4.000027 |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

@@ -41,8 +41,14 @@ GILBERTO OCCHI
 
 ## ANEXO I — Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria habilitação em custeio</p></td><td><p>Valor mensal do repasse do custeio da habilitação a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p></p><p>Ribeirão Preto</p><p></p></td><td><p></p><p>USA</p><p></p></td><td><p>6952801</p></td><td><p>Portaria nº 2.417/GM/MS, de 19/10/2012</p></td><td><p>R$ 38.500,00</p></td><td><p>Municipal</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 38.500,00</p></td><td><p></p></td></tr></table>
+| UF | Município | Descrição | CNES | Portaria habilitação em custeio | Valor mensal do repasse do custeio da habilitação a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Ribeirão Preto | USA | 6952801 | Portaria nº 2.417/GM/MS, de 19/10/2012 | R$ 38.500,00 | Municipal |
+|  | TOTAL/ ANO |  |  |  | R$ 38.500,00 |  |
 
 ## ANEXO II — Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria Qualificação em custeio</p></td><td><p>Valor mensal do repasse do custeio da qualificação a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p></p><p>Ribeirão Preto</p><p></p></td><td><p></p><p>USA</p><p></p></td><td><p>6952801</p></td><td><p>Portaria nº 50/GM/MS, de 16/1/2013</p></td><td><p>R$ 9.721,00</p></td><td><p>Municipal</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 9.721,00</p></td><td><p></p></td></tr></table>
+| UF | Município | Descrição | CNES | Portaria Qualificação em custeio | Valor mensal do repasse do custeio da qualificação a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Ribeirão Preto | USA | 6952801 | Portaria nº 50/GM/MS, de 16/1/2013 | R$ 9.721,00 | Municipal |
+|  | TOTAL/ ANO |  |  |  | R$ 9.721,00 |  |

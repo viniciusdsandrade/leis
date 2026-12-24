@@ -27,14 +27,20 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bruning Sistemas Ltda</p> <p>Rua Roberto Zumblick, 326, Humaitá</p> <p>Tubarão/SC</p> <p>CEP: 88.704-400</p> </td> <td> <p>14.593.670/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0192020</p> <p>Nome: BRUNING PAF-ECF</p> <p>Versão: 5.0.0.0</p> <p>Código MD5: 54399747de6294e4ab6138e7888317c9 PAF</p> <p>Data do término da análise: 23/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bruning Sistemas Ltda<br>Rua Roberto Zumblick, 326, Humaitá<br>Tubarão/SC<br>CEP: 88.704-400 | 14.593.670/0001-73 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0192020<br>Nome: BRUNING PAF-ECF<br>Versão: 5.0.0.0<br>Código MD5: 54399747de6294e4ab6138e7888317c9 PAF<br>Data do término da análise: 23/06/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Prismafive Informática Ltda</p> <p>Rua José Siqueira, 740, Sala 201, Ressacada</p> <p>Itajaí/SC</p> <p>CEP: 88.307-311</p> </td> <td> <p>72.216.518/0001-78</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3522020</p> <p>Nome: FarmaFacil Manipulação e Drogaria</p> <p>Versão: 20.01</p> <p>Código MD5: 23278195696CD48B52DCDF793633E3D5</p> <p>Data do término da análise: 25/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Prismafive Informática Ltda<br>Rua José Siqueira, 740, Sala 201, Ressacada<br>Itajaí/SC<br>CEP: 88.307-311 | 72.216.518/0001-78 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3522020<br>Nome: FarmaFacil Manipulação e Drogaria<br>Versão: 20.01<br>Código MD5: 23278195696CD48B52DCDF793633E3D5<br>Data do término da análise: 25/06/2020 |
 
 c) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CB Sistemas Ltda</p> <p>Rua João Pessoa, 1283, Sala 201, Velha</p> <p>Blumenau/SC</p> <p>CEP: 89.036-001</p> </td> <td> <p>73.241.333/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0052020</p> <p>Nome: CB ECF</p> <p>Versão: 3.0</p> <p>Código MD5: 73f9092c62e0cae8e0be5a71ad18797c</p> <p>Data do término da análise: 17/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CB Sistemas Ltda<br>Rua João Pessoa, 1283, Sala 201, Velha<br>Blumenau/SC<br>CEP: 89.036-001 | 73.241.333/0001-86 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0052020<br>Nome: CB ECF<br>Versão: 3.0<br>Código MD5: 73f9092c62e0cae8e0be5a71ad18797c<br>Data do término da análise: 17/06/2020 |
 
 BRUNO PESSANHA NEGRIS

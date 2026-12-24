@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73244"
-sha256_texto: "680350a74b2fa8b1f2393fa4a273237ef011c6fa7723911588c68f77c266062b"
+sha256_texto: "a3980203ce457a91ff38425631f22e965f6144020de2a87f1a8be8b2c1bd60f9"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/MGA nº 4, de 25 de abril de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Tornar insubsistente a exclusão da pessoa jurídica relacionada no
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PORTARIA  			DE EXCLUSÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>79.576.773/0001-70  			  			</p>  		</td>  		<td>  			<p>10950.721.259/2016-88  			  			</p>  		</td>  		<td>  			<p>JORGE  			T. SATO  E CIA LTDA EPP   			</p>  		</td>  		<td>  			<p>003  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 79.576.773/0001-70 | 10950.721.259/2016-88 | JORGE T. SATO E CIA LTDA EPP | 003 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

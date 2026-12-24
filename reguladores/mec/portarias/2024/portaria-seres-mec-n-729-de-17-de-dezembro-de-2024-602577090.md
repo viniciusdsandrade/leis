@@ -27,4 +27,6 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202204057</p></td>      <td rowspan="1" colspan="1"><p>PSICOLOGIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>100 (cem)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE EDUCAREMT</p></td>      <td rowspan="1" colspan="1"><p>MAILDES DELGADO SAMPAIO - ME</p></td>      <td rowspan="1" colspan="1"><p>RUA RIO DA CASCA, 18, QUADRA 28, GRANDE TERCEIRO, CUIABÁ/MT</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202204057 | PSICOLOGIA (Bacharelado) | 100 (cem) | FACULDADE EDUCAREMT | MAILDES DELGADO SAMPAIO - ME | RUA RIO DA CASCA, 18, QUADRA 28, GRANDE TERCEIRO, CUIABÁ/MT |

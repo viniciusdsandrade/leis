@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57166/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57166/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57166"
-sha256_texto: "fe6fa6fa8b1596cebe7ee39cd3d52f0ff02efa7c9b969f61e816e9214fba791d"
+sha256_texto: "905c5700e6701c85c1a5114f9d5e4f85f9945923b495b4121fe10149ea425b83"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 172, de 10 de outubro de 2014
@@ -29,7 +29,21 @@ DECLARA:
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados”:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino</p>  		</td>  		<td>  			<p>Dionisio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Teroldego</p>  		</td>  		<td>  			<p>Dionisio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Brut</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Extra Brut</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Merlot</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Pinot Noir</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto  de Mesa Seco Fino Tannat</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto e Mesa Seco Fino Tempranillo</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Teroldego</p>  		</td>  		<td>  			<p>Ravanello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Fino Chardonnay</p>  		</td>  		<td>  			<p>Ravanello</p>  			<p>Melhores  			Misturas</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Fino Chardonnay</p>  		</td>  		<td>  			<p>Ravanello</p>  			<p>Regiões  			Emblemáticas</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Tinto de Mesa Seco Fino | Dionisio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Teroldego | Dionisio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Branco Espumante Natural Brut | Ravanello | 2204.10.10 | não retornável | 750 ml |
+| Vinho Branco Espumante Natural Extra Brut | Ravanello | 2204.10.10 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Merlot | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Pinot Noir | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Tannat | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto e Mesa Seco Fino Tempranillo | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Teroldego | Ravanello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Branco de Mesa Seco Fino Chardonnay | Ravanello<br>Melhores Misturas | 2204.21.00 | não retornável | 750 ml |
+| Vinho Branco de Mesa Seco Fino Chardonnay | Ravanello<br>Regiões Emblemáticas | 2204.21.00 | não retornável | 750 ml |
 
 “
 

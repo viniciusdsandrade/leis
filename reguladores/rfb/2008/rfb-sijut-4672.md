@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4672/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4672/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4672"
-sha256_texto: "9348fa6d77d63deb57f4ba22fb84d3adf6a68db5ca4e034626b701da5db746c2"
+sha256_texto: "68c7dc032413c3d003447c0d52b75223b5dd8898609916b90b2a85397e3d5c59"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 41, de 10 de setembro de 2008
@@ -27,7 +27,10 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Free Fresh Sharing KS HL 18/8/2008 III-R Rígida Free Fresh Groovin RS HL 18/8/2008
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                                        </p>          <div>          </div>        </td>        <td>          <p>Free                                        </p>          <div>          </div>        </td>        <td>          <p>Fresh           Sharing KS HL                                        </p>          <div>          </div>        </td>        <td>          <p>18/8/2008                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                    </p>          <div>          </div>        </td>        <td>          <p>Free                                        </p>          <div>          </div>        </td>        <td>          <p>Fresh           Groovin RS HL                                        </p>          <div>          </div>        </td>        <td>          <p>18/8/2008</p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Free | Fresh Sharing KS HL | 18/8/2008 |
+| III-R | Rígida | Free | Fresh Groovin RS HL | 18/8/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

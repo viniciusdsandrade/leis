@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rafaela de Carvalho e Carvalho, oftalmologista, CRM 870471 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 RJ 04
+
+II - membro: Rafaela de Carvalho e Carvalho, oftalmologista, CRM 870471 - RJ.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada no art. 7º da Portaria SAS/MS nº 990, de 04 de julho de 2018, publicada no Diário Oficial da União (DOU) nº 129, de 06 de julho de 2018, seção 1, página 117, os membros a seguir:
 
@@ -47,7 +49,15 @@ PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 99 SP 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcos Naoyuki Samano, cirurgião torácico, CRM 90833 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: José Eduardo Afonso Junior, pneumologista, CRM 100716 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Maria José Carvalho Carmona, anestesiologista, CRM 54142 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Ludhmila Abrahão Hajjar, intensivista, CRM 103034 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 99 SP 20
+
+III - membro: Marcos Naoyuki Samano, cirurgião torácico, CRM 90833 - SP;
+
+VIII - membro: José Eduardo Afonso Junior, pneumologista, CRM 100716 - SP;
+
+X - membro: Maria José Carvalho Carmona, anestesiologista, CRM 54142 - SP;
+
+XV - membro: Ludhmila Abrahão Hajjar, intensivista, CRM 103034 - SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

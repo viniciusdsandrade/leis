@@ -115,14 +115,50 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Renato Volponi Lício</p> 			</td> 			<td> 			<p>CPF: 245.721.287-15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Antonio Garcia Rodenburg de Medeiros Netto Junior</p> 			</td> 			<td> 			<p>CPF: 223.125.088-85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Gustavo Mallet Gaspar</p> 			</td> 			<td> 			<p>CPF: 360.029.548-99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Alfredo Antonio Tessari Neto</p> 			</td> 			<td> 			<p>CPF: 162.979.298-58</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>137.347.290,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>22.879.940,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>7.074.120,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>167.301.350,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>124.642.670,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>20.763.550,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>6.419.760,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>151.825.980,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 30 de setembro de 2022 a 30 de dezembro de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Renato Volponi Lício</td><td>CPF: 245.721.287-15</td></tr>
+<tr><td>Representante legal: Antonio Garcia Rodenburg de Medeiros Netto Junior</td><td>CPF: 223.125.088-85</td></tr>
+<tr><td>Responsável técnico: Gustavo Mallet Gaspar</td><td>CPF: 360.029.548-99</td></tr>
+<tr><td>Contador: Alfredo Antonio Tessari Neto</td><td>CPF: 162.979.298-58</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>137.347.290,00</td></tr>
+<tr><td>Serviços</td><td>22.879.940,00</td></tr>
+<tr><td>Outros</td><td>7.074.120,00</td></tr>
+<tr><td>Total (1)</td><td>167.301.350,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>124.642.670,00</td></tr>
+<tr><td>Serviços</td><td>20.763.550,00</td></tr>
+<tr><td>Outros</td><td>6.419.760,00</td></tr>
+<tr><td>Total (2)</td><td>151.825.980,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 30 de setembro de 2022 a 30 de dezembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social</p>  			<p>EDP Renováveis Brasil S.A.</p> 			</td> 			<td> 			<p>CNPJ</p>  			<p>09.334.083/0001-20</p> 			</td> 			<td> 			<p>Participação</p>  			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>EDP Renováveis Brasil S.A.</td><td>CNPJ<br>09.334.083/0001-20</td><td>Participação<br>100 %</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Jerusalém I</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Aerogerador</p> 			</td> 			<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		<tr> 			 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>820.728</p> 			</td> 			<td> 			<p>9.379.055</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>820.739</p> 			</td> 			<td> 			<p>9.378.751</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>820.738</p> 			</td> 			<td> 			<p>9.378.432</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>820.830</p> 			</td> 			<td> 			<p>9.377.817</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>820.856</p> 			</td> 			<td> 			<p>9.377.465</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>820.146</p> 			</td> 			<td> 			<p>9.377.295</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>820.118</p> 			</td> 			<td> 			<p>9.376.966</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Jerusalém I</td></tr>
+<tr><td rowspan="2">Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>820.728</td><td>9.379.055</td></tr>
+<tr><td>2</td><td>820.739</td><td>9.378.751</td></tr>
+<tr><td>3</td><td>820.738</td><td>9.378.432</td></tr>
+<tr><td>4</td><td>820.830</td><td>9.377.817</td></tr>
+<tr><td>5</td><td>820.856</td><td>9.377.465</td></tr>
+<tr><td>6</td><td>820.146</td><td>9.377.295</td></tr>
+<tr><td>7</td><td>820.118</td><td>9.376.966</td></tr>
+</table>
 
 Fuso/Datum: 24S/SIRGAS2000.

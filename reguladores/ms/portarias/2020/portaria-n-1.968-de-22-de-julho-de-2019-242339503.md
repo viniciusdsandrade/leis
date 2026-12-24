@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Município de Paudalho/PE na Prop
 
 **Art. 1º** Fica habilitado o Centro de Parto Normal peri-hospitalar vinculado ao estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>SERVIÇO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO DE CPN</p></td><td><p>Nº DE QUARTOS PPP</p></td><td><p>HOSPITAL DE REFERÊNCIA</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PE</p></td><td><p>261060</p></td><td><p>PAUDALHO</p></td><td><p>CENTRO DE PARTO NORMAL DE PAUDALHO GABRIELLY RAMOS</p></td><td><p>9578161</p></td><td><p>MUNICIPAL</p></td><td><p>103383</p></td><td><p>PERI-HOSPITALAR</p></td><td><p>5</p></td><td><p>HOSPITAL ERMÍRIO COUTINHO</p></td><td><p>14.12 - UNIDADE DE CENTRO DE PARTO NORMAL PERI-HOSPITALAR 5PPP</p></td><td><p>1.200.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | SERVIÇO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO DE CPN | Nº DE QUARTOS PPP | HOSPITAL DE REFERÊNCIA | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 261060 | PAUDALHO | CENTRO DE PARTO NORMAL DE PAUDALHO GABRIELLY RAMOS | 9578161 | MUNICIPAL | 103383 | PERI-HOSPITALAR | 5 | HOSPITAL ERMÍRIO COUTINHO | 14.12 - UNIDADE DE CENTRO DE PARTO NORMAL PERI-HOSPITALAR 5PPP | 1.200.000,00 |
 
 **Parágrafo único.** O Ministério da Saúde acompanhará as informações sobre as ações executadas pelo Centro de Parto Normal, podendo suspender a habilitação do CPN a qualquer momento, caso constatado o não cumprimento dos requisitos de constituição e habilitação.
 

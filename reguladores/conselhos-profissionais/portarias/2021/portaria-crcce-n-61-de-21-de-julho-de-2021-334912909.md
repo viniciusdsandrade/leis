@@ -21,11 +21,23 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 56.600,00 (cinquenta e seis mil e seiscentos reais) para as seguintes dotações em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.029</p></td>      <td rowspan="1" colspan="1"><p>MANUT E CONSERV BENS MÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT E CONSERV BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>50.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>56.600,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.029 | MANUT E CONSERV BENS MÓVEIS | 1.500,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.030 | MANUT E CONSERV BENS IMÓVEIS | 5.000,00 |
+| 6.3.1.6.01.02.001 | COTA PARTE | 50.100,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 56.600,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.014</p></td>      <td rowspan="1" colspan="1"><p>JOVENS APRENDIZES</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ENERGIA ELÉTRICA</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.033</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ÁGUA E ESGOTO</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE EXERCÍCIOS ANTERIORES</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>DESP. MIÚDAS PRONTO PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.001</p></td>      <td rowspan="1" colspan="1"><p>VALE TRANSPORTE</p></td>      <td rowspan="1" colspan="1"><p>3.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>56.600,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS | 5.000,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.014 | JOVENS APRENDIZES | 5.000,00 |
+| 6.3.1.3.02.01.032 | SERVIÇOS DE ENERGIA ELÉTRICA | 11.000,00 |
+| 6.3.1.3.02.01.033 | SERVIÇOS DE ÁGUA E ESGOTO | 9.000,00 |
+| 6.3.1.9.01.01.003 | DESPESAS DE EXERCÍCIOS ANTERIORES | 3.000,00 |
+| 6.3.1.9.01.01.004 | DESP. MIÚDAS PRONTO PAGAMENTO | 20.000,00 |
+| 6.3.1.1.01.03.001 | VALE TRANSPORTE | 3.600,00 |
+|  | **TOTAL ANULAÇÃO** | 56.600,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

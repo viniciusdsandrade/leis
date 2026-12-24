@@ -31,7 +31,11 @@ O SECRETÁRIO NACIONAL DE TRÂNSITO, no uso da competência que lhe conferem os 
 
 VI - ........................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Periodicidade</p></td>      <td rowspan="1" colspan="1"><p>Valor Mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensal</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.947,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semanal</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.329,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diária</p></td>      <td rowspan="1" colspan="1"><p>R$ 31.636,99</p></td>     </tr>    </tbody>   </table>
+| Periodicidade | Valor Mensal |
+| --- | --- |
+| Mensal | R$ 18.947,50 |
+| Semanal | R$ 20.329,69 |
+| Diária | R$ 31.636,99 |
 
 ......................................................................................................................." (NR)
 

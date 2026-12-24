@@ -33,24 +33,60 @@ REDISTRIBUIÇÃO DO EFETIVO DE OFICIAIS DA ATIVA DA FORÇA AÉREA BRASILEIRA PAR
 
 1 - OFICIAIS DE CARREIRA
 
-<table><tr><td></td><td><p>Generais</p></td><td><p>Subtotal</p></td><td><p>Superiores</p></td><td><p>Intermediários e Subalternos</p></td><td></td><td></td></tr><tr><td><p>Quadros</p></td><td><p>Ten Brig</p></td><td><p>Maj Brig</p></td><td><p>Brig</p></td><td></td><td><p>Cel</p></td><td><p>Ten Cel</p></td><td><p>Maj</p></td><td><p>Cap</p></td><td><p>1º Ten</p></td><td><p>2º Ten</p></td><td><p>Subtotal</p></td><td><p>Total</p></td></tr><tr><td><p>Aviadores</p></td><td><p>8</p></td><td><p>21</p></td><td><p>32</p></td><td><p>61</p></td><td><p>315</p></td><td><p>360</p></td><td><p>455</p></td><td><p>580</p></td><td><p>600</p></td><td><p>200</p></td><td><p>2510</p></td><td><p>2571</p></td></tr><tr><td><p>Engenheiros</p></td><td><p>-</p></td><td><p>1</p></td><td><p>5</p></td><td><p>6</p></td><td><p>45</p></td><td><p>55</p></td><td><p>90</p></td><td><p>225</p></td><td><p>400</p></td><td><p>-</p></td><td><p>815</p></td><td><p>821</p></td></tr><tr><td><p>Intendentes</p></td><td><p>-</p></td><td><p>2</p></td><td><p>7</p></td><td><p>9</p></td><td><p>125</p></td><td><p>170</p></td><td><p>140</p></td><td><p>180</p></td><td><p>230</p></td><td><p>85</p></td><td><p>930</p></td><td><p>939</p></td></tr><tr><td><p>Médicos</p></td><td><p>-</p></td><td><p>1</p></td><td><p>4</p></td><td><p>5</p></td><td><p>57</p></td><td><p>120</p></td><td><p>190</p></td><td><p>360</p></td><td><p>405</p></td><td><p>-</p></td><td><p>1132</p></td><td><p>1137</p></td></tr><tr><td><p>Dentistas</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>16</p></td><td><p>48</p></td><td><p>80</p></td><td><p>160</p></td><td><p>130</p></td><td><p>-</p></td><td><p>434</p></td><td><p>434</p></td></tr><tr><td><p>Farmacêuticos</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>10</p></td><td><p>28</p></td><td><p>35</p></td><td><p>55</p></td><td><p>65</p></td><td><p>-</p></td><td><p>193</p></td><td><p>193</p></td></tr><tr><td><p>Infantaria</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td><td><p>39</p></td><td><p>75</p></td><td><p>75</p></td><td><p>90</p></td><td><p>110</p></td><td><p>50</p></td><td><p>439</p></td><td><p>441</p></td></tr><tr><td><p>Especialistas em Aviões</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>19</p></td><td><p>37</p></td><td><p>20</p></td><td><p>40</p></td><td><p>12</p></td><td><p>130</p></td><td><p>130</p></td></tr><tr><td><p>Especialistas em Comunicações</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td><td><p>14</p></td><td><p>55</p></td><td><p>52</p></td><td><p>40</p></td><td><p>12</p></td><td><p>176</p></td><td><p>176</p></td></tr><tr><td><p>Especialistas em Armamento</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>11</p></td><td><p>25</p></td><td><p>25</p></td><td><p>30</p></td><td><p>12</p></td><td><p>105</p></td><td><p>105</p></td></tr><tr><td><p>Especialistas em Fotografia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>7</p></td><td><p>25</p></td><td><p>18</p></td><td><p>15</p></td><td><p>8</p></td><td><p>74</p></td><td><p>74</p></td></tr><tr><td><p>Especialistas em Meteorologia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>15</p></td><td><p>25</p></td><td><p>30</p></td><td><p>30</p></td><td><p>8</p></td><td><p>110</p></td><td><p>110</p></td></tr><tr><td><p>Especialistas em Controle de Tráfego Aéreo</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>10</p></td><td><p>35</p></td><td><p>50</p></td><td><p>70</p></td><td><p>25</p></td><td><p>192</p></td><td><p>192</p></td></tr><tr><td><p>Especialistas em Suprimento Técnico</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>9</p></td><td><p>35</p></td><td><p>15</p></td><td><p>35</p></td><td><p>12</p></td><td><p>107</p></td><td><p>107</p></td></tr><tr><td><p>QOEA</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>370</p></td><td><p>550</p></td><td><p>260</p></td><td><p>1180</p></td><td><p>1180</p></td></tr><tr><td><p>APOIO</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100</p></td><td><p>-</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>Subtotal</p></td><td><p>8</p></td><td><p>25</p></td><td><p>50</p></td><td><p>83</p></td><td><p>620</p></td><td><p>941</p></td><td><p>1302</p></td><td><p>2230</p></td><td><p>2850</p></td><td><p>684</p></td><td><p>8627</p></td><td><p>8710</p></td></tr></table>
+|  | Generais | Subtotal | Superiores | Intermediários e Subalternos |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Quadros | Ten Brig | Maj Brig | Brig |  | Cel | Ten Cel | Maj | Cap | 1º Ten | 2º Ten | Subtotal | Total |
+| Aviadores | 8 | 21 | 32 | 61 | 315 | 360 | 455 | 580 | 600 | 200 | 2510 | 2571 |
+| Engenheiros | - | 1 | 5 | 6 | 45 | 55 | 90 | 225 | 400 | - | 815 | 821 |
+| Intendentes | - | 2 | 7 | 9 | 125 | 170 | 140 | 180 | 230 | 85 | 930 | 939 |
+| Médicos | - | 1 | 4 | 5 | 57 | 120 | 190 | 360 | 405 | - | 1132 | 1137 |
+| Dentistas | - | - | - | - | 16 | 48 | 80 | 160 | 130 | - | 434 | 434 |
+| Farmacêuticos | - | - | - | - | 10 | 28 | 35 | 55 | 65 | - | 193 | 193 |
+| Infantaria | - | - | 2 | 2 | 39 | 75 | 75 | 90 | 110 | 50 | 439 | 441 |
+| Especialistas em Aviões | - | - | - | - | 2 | 19 | 37 | 20 | 40 | 12 | 130 | 130 |
+| Especialistas em Comunicações | - | - | - | - | 3 | 14 | 55 | 52 | 40 | 12 | 176 | 176 |
+| Especialistas em Armamento | - | - | - | - | 2 | 11 | 25 | 25 | 30 | 12 | 105 | 105 |
+| Especialistas em Fotografia | - | - | - | - | 1 | 7 | 25 | 18 | 15 | 8 | 74 | 74 |
+| Especialistas em Meteorologia | - | - | - | - | 2 | 15 | 25 | 30 | 30 | 8 | 110 | 110 |
+| Especialistas em Controle de Tráfego Aéreo | - | - | - | - | 2 | 10 | 35 | 50 | 70 | 25 | 192 | 192 |
+| Especialistas em Suprimento Técnico | - | - | - | - | 1 | 9 | 35 | 15 | 35 | 12 | 107 | 107 |
+| QOEA | - | - | - | - | - | - | - | 370 | 550 | 260 | 1180 | 1180 |
+| APOIO | - | - | - | - | - | - | - | - | 100 | - | 100 | 100 |
+| Subtotal | 8 | 25 | 50 | 83 | 620 | 941 | 1302 | 2230 | 2850 | 684 | 8627 | 8710 |
 
 2 - CONSOLIDAÇÃO
 
-<table><tr><td></td><td><p>Generais</p></td><td></td><td><p>Superiores</p></td><td><p>Intermediários e Subalternos</p></td><td></td><td><p>Total</p></td></tr><tr><td><p>Total</p></td><td><p>Ten Brig</p></td><td><p>Maj Brig</p></td><td><p>Brig</p></td><td><p></p></td><td><p>Cel</p></td><td><p>Ten Cel</p></td><td><p>Maj</p></td><td><p>Cap</p></td><td><p>1º Ten</p></td><td><p>2º Ten</p></td><td><p></p></td><td><p>8710</p></td></tr><tr><td></td><td><p>83</p></td><td></td><td><p>2863</p></td><td><p>5764</p></td><td></td><td></td></tr></table>
+|  | Generais |  | Superiores | Intermediários e Subalternos |  | Total |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Ten Brig | Maj Brig | Brig |  | Cel | Ten Cel | Maj | Cap | 1º Ten | 2º Ten | 8710 |
+|  | 83 |  | 2863 | 5764 |  |  |  |  |  |  |  |
 
 3 - LIMITES FIXADOS PELAS LEIS Nº 11.320, DE 6 DE JULHO DE 2006 E Nº 12.243, DE 24 MAIO DE 2010
 
-<table><tr><td></td><td><p>Generais</p></td><td></td><td><p>Superiores</p></td><td><p>Intermediários e Subalternos</p></td><td></td><td></td></tr><tr><td><p>Quadros</p></td><td><p>Ten Brig</p></td><td><p>Maj Brig</p></td><td><p>Brig</p></td><td><p>Subtotal</p></td><td><p>Cel</p></td><td><p>Ten Cel</p></td><td><p>Maj</p></td><td><p>Cap</p></td><td><p>1º Ten</p></td><td><p>2º Ten</p></td><td><p>Subtotal</p></td><td><p>Total</p></td></tr><tr><td><p>Lei 11.320 e 12.243</p></td><td><p>87</p></td><td><p>87</p></td><td><p>3200</p></td><td><p>7800</p></td><td><p>11000</p></td><td><p>11087</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+|  | Generais |  | Superiores | Intermediários e Subalternos |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Quadros | Ten Brig | Maj Brig | Brig | Subtotal | Cel | Ten Cel | Maj | Cap | 1º Ten | 2º Ten | Subtotal | Total |
+| Lei 11.320 e 12.243 | 87 | 87 | 3200 | 7800 | 11000 | 11087 |  |  |  |  |  |  |
 
 4 - QUADRO FEMININO DE OFICIAIS (não é computado nos limites de efetivo fixados - art. 3º, VIII da Lei nº 11.320/2006)
 
-<table><tr><td></td><td><p>Generais</p></td><td></td><td><p>Superiores</p></td><td><p>Intermediários e Subalternos</p></td><td></td><td></td></tr><tr><td><p>Quadros</p></td><td><p>Ten Brig</p></td><td><p>Maj Brig</p></td><td><p>Brig</p></td><td><p></p></td><td><p>Cel</p></td><td><p>Ten Cel</p></td><td><p>Maj</p></td><td><p>Cap</p></td><td><p>1º Ten</p></td><td><p>2º Ten</p></td><td><p></p></td><td><p>Total</p></td></tr><tr><td><p>QFO</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>-</p></td><td><p>5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>5</p></td></tr></table>
+|  | Generais |  | Superiores | Intermediários e Subalternos |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Quadros | Ten Brig | Maj Brig | Brig |  | Cel | Ten Cel | Maj | Cap | 1º Ten | 2º Ten | Total |
+| QFO | - | - | - |  | - | 5 | - | - | - | - | 5 |
 
 5 - QUADRO DE OFICIAIS CAPELÃES (não é computado nos limites de efetivo fixados - art. 3º, XI da Lei nº 11.320/2006)
 
-<table><tr><td></td><td><p>Generais</p></td><td></td><td><p>Superiores</p></td><td><p>Intermediários e Subalternos</p></td><td></td><td></td></tr><tr><td><p>Quadros</p></td><td><p>Ten Brig</p></td><td><p>Maj Brig</p></td><td><p>Brig</p></td><td><p></p></td><td><p>Cel</p></td><td><p>Ten Cel</p></td><td><p>Maj</p></td><td><p>Cap</p></td><td><p>1º Ten</p></td><td><p>2º Ten</p></td><td><p></p></td><td><p>Total</p></td></tr><tr><td><p>QOCAPL</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>1</p></td><td><p>4</p></td><td><p>8</p></td><td><p>12</p></td><td><p>12</p></td><td><p>8</p></td><td><p></p></td><td><p>45</p></td></tr></table>
+|  | Generais |  | Superiores | Intermediários e Subalternos |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Quadros | Ten Brig | Maj Brig | Brig |  | Cel | Ten Cel | Maj | Cap | 1º Ten | 2º Ten | Total |
+| QOCAPL | - | - | - |  | 1 | 4 | 8 | 12 | 12 | 8 | 45 |
 
 6 - OFICIAIS TEMPORÁRIOS (não é computado nos limites de efetivo fixados - art. 3º, X da Lei nº 11.320/2006)
 
-<table><tr><td></td><td><p>Generais</p></td><td><p></p></td><td><p>Superiores</p></td><td><p>Intermediários e Subalternos</p></td><td></td><td></td></tr><tr><td><p>Quadros</p></td><td><p>Ten Brig</p></td><td><p>Maj Brig</p></td><td><p>Brig</p></td><td><p></p></td><td><p>Cel</p></td><td><p>Ten Cel</p></td><td><p>Maj</p></td><td><p>Cap</p></td><td><p>1º Ten</p></td><td><p>2º Ten</p></td><td><p></p></td><td><p>Total</p></td></tr><tr><td><p>QCOA</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>180</p></td><td><p>5</p></td><td><p></p></td><td><p>185</p></td></tr><tr><td><p>QOCON</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2800</p></td><td><p>2800</p></td><td><p></p></td><td><p>5600</p></td></tr><tr><td><p>Subtotal</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2980</p></td><td><p>2805</p></td><td><p></p></td><td><p>5785</p></td></tr></table>
+|  | Generais |  | Superiores | Intermediários e Subalternos |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Quadros | Ten Brig | Maj Brig | Brig |  | Cel | Ten Cel | Maj | Cap | 1º Ten | 2º Ten | Total |
+| QCOA | - | - | - |  | - | - | - | - | 180 | 5 | 185 |
+| QOCON | - | - | - |  | - | - | - | - | 2800 | 2800 | 5600 |
+| Subtotal | - | - | - |  | - | - | - | - | 2980 | 2805 | 5785 |

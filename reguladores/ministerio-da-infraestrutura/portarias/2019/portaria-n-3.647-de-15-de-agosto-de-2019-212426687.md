@@ -47,12 +47,21 @@ RELAÇÃO DE EMPREENDIMENTOS:
 
 A - Programa de Pavimentação e Drenagem de Rodovia:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RODOVIA</p></td><td><p>DETALHAMENTO DO TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>A.1</p></td><td><p>MS-223</p></td><td><p>Figueirão - Costa Rica; subtrecho: Estaca 1425 á 3051+9,55</p></td><td><p>15.442.000,00</p></td></tr><tr><td><p>A.2</p></td><td><p>MS-223</p></td><td><p>Figueirão - Costa Rica, Lote 01; subtrecho: Estaca 0 à 1425</p></td><td><p>14.520.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>29.962.000.00</p></td></tr></table>
+| ITEM | RODOVIA | DETALHAMENTO DO TRECHO | CUSTO (R$) |
+| --- | --- | --- | --- |
+| A.1 | MS-223 | Figueirão - Costa Rica; subtrecho: Estaca 1425 á 3051+9,55 | 15.442.000,00 |
+| A.2 | MS-223 | Figueirão - Costa Rica, Lote 01; subtrecho: Estaca 0 à 1425 | 14.520.000,00 |
+| TOTAL | 29.962.000.00 |  |  |
 
-<table><tr></tr><tr><td><p>TOTAL GERAL</p></td><td><p>29.962.000.00</p></td></tr></table>
+| TOTAL GERAL | 29.962.000.00 |
+| --- | --- |
 
 CRONOGRAMA FINANCEIRO
 
 Valores em R$.
 
-<table><tr></tr><tr><td><p>PROGRAMA</p></td><td><p>1º TRIMESTRE</p></td><td><p>2º TRIMESTRE</p></td><td><p>3º TRIMESTRE</p></td><td><p>4º TRIMESTRE</p></td><td><p>TOTAL CIDE</p></td></tr><tr><td><p>A / A.1</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>6.872.000,00</p></td><td><p>8.570.000,00</p></td><td><p>15.442.000,00</p></td></tr><tr><td><p>A / A.2</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>1.855.000,00</p></td><td><p>12.665.000,00</p></td><td><p>14.520.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>8.727.000,00</p></td><td><p>21.235.000,00</p></td><td><p>29.962.000.00</p></td></tr></table>
+| PROGRAMA | 1º TRIMESTRE | 2º TRIMESTRE | 3º TRIMESTRE | 4º TRIMESTRE | TOTAL CIDE |
+| --- | --- | --- | --- | --- | --- |
+| A / A.1 | 0,0 | 0,0 | 6.872.000,00 | 8.570.000,00 | 15.442.000,00 |
+| A / A.2 | 0,0 | 0,0 | 1.855.000,00 | 12.665.000,00 | 14.520.000,00 |
+| TOTAL | 0,0 | 0,0 | 8.727.000,00 | 21.235.000,00 | 29.962.000.00 |

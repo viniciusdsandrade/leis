@@ -35,7 +35,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 09 PR 06</p></td></tr><tr><td><p>VI - membro: Nestor Saucedo Saucedo Junior, cirurgião geral, CRM 22900.</p></td></tr></table>
+Nº do SNT 1 21 09 PR 06
+
+VI - membro: Nestor Saucedo Saucedo Junior, cirurgião geral, CRM 22900.
 
 **Art. 2º** Fica incluída na equipe de transplante habilitada no art. 12, pela Portaria nº 1.790/SAS/MS, de 24 de dezembro de 2017, publicada no Diário Oficial da União nº 226, de 27 de novembro de 2017, Seção 1, página 118, o membro a seguir:
 
@@ -47,7 +49,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 07 SP 55</p></td></tr><tr><td><p>VI - membro: Karoline Helena Silva da Silva, oncohematologista pediátrica, CRM 173212.</p></td></tr></table>
+Nº do SNT 1 21 07 SP 55
+
+VI - membro: Karoline Helena Silva da Silva, oncohematologista pediátrica, CRM 173212.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

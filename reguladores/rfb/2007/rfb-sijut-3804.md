@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3804/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3804/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3804"
-sha256_texto: "59798e620610a7e8ba426f84d2f3503e197ae7b8edf2c037ff73ea642e5abc6c"
+sha256_texto: "a2ff38407f0b84e8f5bd3b572f3a448b1d4c26ddb172b8db8d53155e1d755f0c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 15, de 17 de maio de 2007
@@ -31,6 +31,12 @@ ABRIL/2007
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 2,03310 2,03390 978 Euro 2,77498 2,77648 425 Franco Suíço 1,68331 1,68467 470 Iene Japonês 0,017012 0,017023 540 Libra Esterlina 4,06559 4,06821
 
-<table>    <tbody><tr>     <td>     <p>Código </p>        </td>          <td>     <p>Moeda </p>        </td>            <td>     <p>Cotação     Compra R$ </p>        </td>          <td>     <p>Cotação     Venda R$ </p>        </td>         </tr>    <tr>       <td>     <p>220 </p>        </td>          <td>     <p>Dólar dos     Estados Unidos </p>        </td>          <td>     <p>2,03310 </p>          </td>          <td>     <p>2,03390 </p>        </td>         </tr>    <tr>     <td>     <p>978 </p>          </td>          <td>     <p>Euro </p>        </td>          <td>     <p>2,77498 </p>        </td>          <td>       <p>2,77648 </p>        </td>         </tr>    <tr>     <td>     <p>425 </p>        </td>          <td>       <p>Franco     Suíço </p>        </td>          <td>     <p>1,68331 </p>        </td>          <td>     <p>1,68467 </p>          </td>         </tr>    <tr>     <td>     <p>470 </p>        </td>          <td>     <p>Iene     Japonês </p>          </td>          <td>     <p>0,017012 </p>        </td>          <td>     <p>0,017023 </p>        </td>         </tr>      <tr>     <td>     <p>540 </p>        </td>          <td>     <p>Libra     Esterlina </p>        </td>          <td>       <p>4,06559 </p>        </td>          <td>     <p>4,06821 </p>        </td>         </tr>   </tbody></table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,03310 | 2,03390 |
+| 978 | Euro | 2,77498 | 2,77648 |
+| 425 | Franco Suíço | 1,68331 | 1,68467 |
+| 470 | Iene Japonês | 0,017012 | 0,017023 |
+| 540 | Libra Esterlina | 4,06559 | 4,06821 |
 
 ADALTO LACERDA DA SILVA

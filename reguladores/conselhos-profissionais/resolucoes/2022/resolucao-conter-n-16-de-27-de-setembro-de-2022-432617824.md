@@ -103,7 +103,18 @@ CONSIDERANDO a decisão da 126ª Reunião de Diretoria Executiva da Junta Govern
 
 **Art. 15** OS PREÇOS DOS SERVIÇOS prestados à PESSOA FÍSICA são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Inscrição de Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; Principal</p></td>      <td rowspan="1" colspan="1"><p>R$ 94,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; Secundária</p></td>      <td rowspan="1" colspan="1"><p>R$ 47,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Expedição de Identificação Profissional</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; Carteira de Identidade Profissional (definitiva ou provisória) - em PVC</p></td>      <td rowspan="1" colspan="1"><p>R$ 42,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; Carteira de Identidade Profissional (definitiva ou provisória) - em papel</p></td>      <td rowspan="1" colspan="1"><p>R$ 37,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 2ª via de Identidade Profissional em PVC</p></td>      <td rowspan="1" colspan="1"><p>R$ 21,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 2ª via de Identidade Profissional em papel</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Cópias de documentos (por página)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Reativação de registro profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 47,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Transferência de jurisdição</p></td>      <td rowspan="1" colspan="1"><p>R$ 47,28</p></td>     </tr>    </tbody>   </table>
+| a) Inscrição de Pessoa Física | Valor (R$) |
+| --- | --- |
+| &gt; Principal | R$ 94,55 |
+| &gt; Secundária | R$ 47,28 |
+| b) Expedição de Identificação Profissional | Valor (R$) |
+| &gt; Carteira de Identidade Profissional (definitiva ou provisória) - em PVC | R$ 42,00 |
+| &gt; Carteira de Identidade Profissional (definitiva ou provisória) - em papel | R$ 37,00 |
+| &gt; 2ª via de Identidade Profissional em PVC | R$ 21,00 |
+| &gt; 2ª via de Identidade Profissional em papel | R$ 18,50 |
+| c) Cópias de documentos (por página) | R$ 0,27 |
+| d) Reativação de registro profissional | R$ 47,28 |
+| e) Transferência de jurisdição | R$ 47,28 |
 
 **§ 1º** Nos serviços previstos na alínea b, haverá isenção conforme Resolução CONTER nº 05/2020 em seu Art. 1º.
 
@@ -111,11 +122,31 @@ CONSIDERANDO a decisão da 126ª Reunião de Diretoria Executiva da Junta Govern
 
 **Art. 16** OS PREÇOS DOS SERVIÇOS prestados às PESSOAS JURÍDICAS, ressalvado o disposto na Lei Complementar nº 147/2014, são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Inscrição de Pessoa Jurídica (REGISTRO DE EMPRESA)</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; Matriz</p></td>      <td rowspan="1" colspan="1"><p>R$ 159,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; Filial</p></td>      <td rowspan="1" colspan="1"><p>R$ 79,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Expedição de Certificado</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; de Registro de Empresa</p></td>      <td rowspan="1" colspan="1"><p>R$ 55,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Cópias de documentos (por página)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Reativação de registro</p></td>      <td rowspan="1" colspan="1"><p>R$ 159,26</p></td>     </tr>    </tbody>   </table>
+| a) Inscrição de Pessoa Jurídica (REGISTRO DE EMPRESA) | Valor (R$) |
+| --- | --- |
+| &gt; Matriz | R$ 159,26 |
+| &gt; Filial | R$ 79,58 |
+| b) Expedição de Certificado | Valor (R$) |
+| &gt; de Registro de Empresa | R$ 55,00 |
+| c) Cópias de documentos (por página) | R$ 0,27 |
+| d) Reativação de registro | R$ 159,26 |
 
 **Art. 17** Os Conselhos Regionais de Técnicos em Radiologia, atendidas as formalidades legais, aplicarão multas às PESSOAS FÍSICAS, observando os valores discriminados a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Atividade sem inscrição/registro (sem habilitação, nos termos do Decreto nº 92.790/1986 em seu Art. 3º inciso III);</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Atividade sem inscrição/registro por transferência de jurisdição ou solicitação de inscrição secundária;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Atuar com inscrição secundária tendo cancelado sua inscrição principal;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Atividade após cancelamento ou inatividade;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Atividade em período de suspensão;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Falta não justificada à eleição (CONTER/CRTRs);</p></td>      <td rowspan="1" colspan="1"><p>R$ 82,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Não portar por meio físico ou digital a carteira de identidade profissional ou portá-la danificada (em estado em que não se consiga identificar o portador)</p><p>&gt; se Tecnólogo em Radiologia;</p><p>&gt; se Técnico em Radiologia/ Técnico em Radiologia Industrial</p><p>&gt; se Operador de Radiografia Industrial/Auxiliar em Radiologia;</p></td>      <td rowspan="1" colspan="1"><p>01 (uma) anuidade</p><p>R$ 427,38</p><p>R$ 342,15</p><p>R$ 115,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Portar carteira de identidade profissional com prazo de validade vencido ou em desacordo às resoluções vigentes;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Atuar como Supervisor das Aplicações das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e pela Lei nº 11.788/2008;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Estagiar na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e com a Lei nº 11.788/2008;</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Possuir empresa sem o devido registro de Pessoa Jurídica, conforme o disposto na Lei nº 6.839/1980, no seu Art. 1º e Resolução CONTER nº 13/2018.</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.952,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Atividade na área das técnicas radiológicas por parte do Auxiliar em Radiologia, sem a devida habilitação profissional de Técnico ou Tecnólogo em Radiologia.</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.549,76</p></td>     </tr>    </tbody>   </table>
+| a) Atividade sem inscrição/registro (sem habilitação, nos termos do Decreto nº 92.790/1986 em seu Art. 3º inciso III); | R$ 3.549,76 |
+| --- | --- |
+| b) Atividade sem inscrição/registro por transferência de jurisdição ou solicitação de inscrição secundária; | R$ 1.952,18 |
+| c) Atuar com inscrição secundária tendo cancelado sua inscrição principal; | R$ 1.952,18 |
+| c) Atividade após cancelamento ou inatividade; | R$ 3.549,76 |
+| d) Atividade em período de suspensão; | R$ 3.549,76 |
+| e) Falta não justificada à eleição (CONTER/CRTRs); | R$ 82,17 |
+| f) Não portar por meio físico ou digital a carteira de identidade profissional ou portá-la danificada (em estado em que não se consiga identificar o portador)<br>&gt; se Tecnólogo em Radiologia;<br>&gt; se Técnico em Radiologia/ Técnico em Radiologia Industrial<br>&gt; se Operador de Radiografia Industrial/Auxiliar em Radiologia; | 01 (uma) anuidade<br>R$ 427,38<br>R$ 342,15<br>R$ 115,25 |
+| g) Portar carteira de identidade profissional com prazo de validade vencido ou em desacordo às resoluções vigentes; | R$ 1.952,18 |
+| h) Atuar como Supervisor das Aplicações das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER; | R$ 1.952,18 |
+| i) Supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e pela Lei nº 11.788/2008; | R$ 1.952,18 |
+| j) Estagiar na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e com a Lei nº 11.788/2008; | R$ 1.952,18 |
+| k) Possuir empresa sem o devido registro de Pessoa Jurídica, conforme o disposto na Lei nº 6.839/1980, no seu Art. 1º e Resolução CONTER nº 13/2018. | R$ 1.952,18 |
+| l) Atividade na área das técnicas radiológicas por parte do Auxiliar em Radiologia, sem a devida habilitação profissional de Técnico ou Tecnólogo em Radiologia. | R$ 3.549,76 |
 
 **Parágrafo único** - As infrações ora dispostas aplicam-se aos profissionais regidos na Lei Federal nº 7.394/1985, regulamentada pelo Decreto nº 92.790/1986 (Tecnólogos e Técnicos e em Radiologia, Técnicos e Operadores em Radiologia Industrial, Auxiliares em Radiologia).
 
@@ -123,7 +154,18 @@ CONSIDERANDO a decisão da 126ª Reunião de Diretoria Executiva da Junta Govern
 
 **Art. 19** Os Conselhos Regionais de Técnicos em Radiologia, atendidas as formalidades legais, deverão impor os valores das multas a serem aplicadas às PESSOAS JURÍDICAS observando as fixações abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Atividade sem inscrição/registro;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Atividade após cancelamento ou após registro suspenso;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Atuar como FILIAL tendo cancelado sua inscrição como MATRIZ;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Manter pessoa física no exercício profissional em período de suspensão ou com registro cancelado;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Contratação e/ou acobertamento de pessoa não habilitada, nos termos da Lei nº 7.394/85, para o exercício da profissão;</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Contratação e/ou acobertamento de profissional e/ou pessoa jurídica sem registro na respectiva jurisdição;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Conceder e supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e Lei nº 11.788/2008;</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Ausência de Supervisor das Aplicações das Técnicas Radiológicas formalizado no Sistema CONTER/CRTRs;</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Supervisão das Aplicações das Técnicas Radiológicas realizada por profissionais não habilitados (conforme determina o Art. 10 da Lei 7.394/85);</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.137,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Não possuir Certificado de Registro de Pessoa Jurídica ou portá-lo vencido;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Sonegação de informações/documentos dos Profissionais das Técnicas Radiológicas;</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.924,51</p></td>     </tr>    </tbody>   </table>
+| a) Atividade sem inscrição/registro; | R$ 3.924,51 |
+| --- | --- |
+| b) Atividade após cancelamento ou após registro suspenso; | R$ 3.924,51 |
+| c) Atuar como FILIAL tendo cancelado sua inscrição como MATRIZ; | R$ 3.924,51 |
+| d) Manter pessoa física no exercício profissional em período de suspensão ou com registro cancelado; | R$ 3.924,51 |
+| e) Contratação e/ou acobertamento de pessoa não habilitada, nos termos da Lei nº 7.394/85, para o exercício da profissão; | R$ 7.137,10 |
+| f) Contratação e/ou acobertamento de profissional e/ou pessoa jurídica sem registro na respectiva jurisdição; | R$ 3.924,51 |
+| g) Conceder e supervisionar estágio na área das Técnicas Radiológicas em desacordo com as normas específicas expedidas pelo CONTER e Lei nº 11.788/2008; | R$ 7.137,10 |
+| h) Ausência de Supervisor das Aplicações das Técnicas Radiológicas formalizado no Sistema CONTER/CRTRs; | R$ 7.137,10 |
+| i) Supervisão das Aplicações das Técnicas Radiológicas realizada por profissionais não habilitados (conforme determina o Art. 10 da Lei 7.394/85); | R$ 7.137,10 |
+| j) Não possuir Certificado de Registro de Pessoa Jurídica ou portá-lo vencido; | R$ 3.924,51 |
+| k) Sonegação de informações/documentos dos Profissionais das Técnicas Radiológicas; | R$ 3.924,51 |
 
 **Art. 20** É vedada a aplicação de infrações e respectivos valores distintos das descritas nesta Resolução.
 
@@ -179,66 +221,148 @@ TECNÓLOGO EM RADIOLOGIA:
 
 PAGAMENTO EM COTA ÚNICA, COM DESCONTO DE 12%:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 376,09</p></td>     </tr>    </tbody>   </table>
+| Data de Vencimento | Total a Pagar |
+| --- | --- |
+| 10/01/2023 | R$ 376,09 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 85,50 |
+| 2ª parcela | 10/02/2023 | R$ 85,47 |
+| 3ª parcela | 10/03/2023 | R$ 85,47 |
+| 4ª parcela | 10/04/2023 | R$ 85,47 |
+| 5ª parcela | 10/05/2023 | R$ 85,47 |
 
 TÉCNICO EM RADIOLOGIA/TÉCNICO EM RADIOLOGIA INDUSTRIAL:
 
 PAGAMENTO EM COTA ÚNICA, COM DESCONTO DE 12%:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 301,09</p></td>     </tr>    </tbody>   </table>
+| Data de Vencimento | Total a Pagar |
+| --- | --- |
+| 10/01/2023 | R$ 301,09 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIOOU EM CARTÃO DE CRÉDITO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 68,43 |
+| 2ª parcela | 10/02/2023 | R$ 68,43 |
+| 3ª parcela | 10/03/2023 | R$ 68,43 |
+| 4ª parcela | 10/04/2023 | R$ 68,43 |
+| 5ª parcela | 10/05/2023 | R$ 68,43 |
 
 OPERADOR DE RADIOLOGIA INDUSTRIAL/AUXILIAR EM RADIOLOGIA:
 
 PAGAMENTO EM COTA ÚNICA COM DESCONTO DE 12%:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 101,42</p></td>     </tr>    </tbody>   </table>
+| Data de Vencimento | Total a Pagar |
+| --- | --- |
+| 10/01/2023 | R$ 101,42 |
 
 PAGAMENTO PARCELADO NO BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 23,05 |
+| 2ª parcela | 10/02/2023 | R$ 23,05 |
+| 3ª parcela | 10/03/2023 | R$ 23,05 |
+| 4ª parcela | 10/04/2023 | R$ 23,05 |
+| 5ª parcela | 10/05/2023 | R$ 23,05 |
 
 PESSOA JURÍDICA:
 
 PAGAMENTO EM COTA ÚNICA SEM DESCONTO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>Vencimento em 10/03/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.426,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.139,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.852,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.565,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.278,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.704,59</p></td>     </tr>    </tbody>   </table>
+| Faixas | Capital Social | Vencimento em 10/03/2021 |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 713,11 |
+| 2ª | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.426,22 |
+| 3ª | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 2.139,33 |
+| 4ª | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 2.852,37 |
+| 5ª | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.565,46 |
+| 6ª | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 4.278,55 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 5.704,59 |
 
 PAGAMENTO EM COTA ÚNICA COM DESCONTO DE 12%:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital social</p></td>      <td rowspan="1" colspan="1"><p>Com Vencimento em 10/01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 627,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.255,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.882,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.510,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.137,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.765,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.020,04</p></td>     </tr>    </tbody>   </table>
+| Faixas | Capital social | Com Vencimento em 10/01/2023 |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 627,54 |
+| 2ª | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.255,07 |
+| 3ª | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 1.882,61 |
+| 4ª | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 2.510,08 |
+| 5ª | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.137,60 |
+| 6ª | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 3.765,12 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 5.020,04 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (1ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 142,63 |
+| 2ª parcela | 10/02/2023 | R$ 142,62 |
+| 3ª parcela | 10/03/2023 | R$ 142,62 |
+| 4ª parcela | 10/04/2023 | R$ 142,62 |
+| 5ª parcela | 10/05/2023 | R$ 142,62 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (2ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 285,26 |
+| 2ª parcela | 10/02/2023 | R$ 285,24 |
+| 3ª parcela | 10/03/2023 | R$ 285,24 |
+| 4ª parcela | 10/04/2023 | R$ 285,24 |
+| 5ª parcela | 10/05/2023 | R$ 285,24 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (3ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 427,87 |
+| 2ª parcela | 10/02/2023 | R$ 427,87 |
+| 3ª parcela | 10/03/2023 | R$ 427,87 |
+| 4ª parcela | 10/04/2023 | R$ 427,87 |
+| 5ª parcela | 10/05/2023 | R$ 427,87 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (4ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 570,49 |
+| 2ª parcela | 10/02/2023 | R$ 570,47 |
+| 3ª parcela | 10/03/2023 | R$ 570,47 |
+| 4ª parcela | 10/04/2023 | R$ 570,47 |
+| 5ª parcela | 10/05/2023 | R$ 570,47 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (5ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 713,10 |
+| 2ª parcela | 10/02/2023 | R$ 713,09 |
+| 3ª parcela | 10/03/2023 | R$ 713,09 |
+| 4ª parcela | 10/04/2023 | R$ 713,09 |
+| 5ª parcela | 10/05/2023 | R$ 713,09 |
 
 PAGAMENTO PARCELADO EM BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (6ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 855,71 |
+| 2ª parcela | 10/02/2023 | R$ 855,71 |
+| 3ª parcela | 10/03/2023 | R$ 855,71 |
+| 4ª parcela | 10/04/2023 | R$ 855,71 |
+| 5ª parcela | 10/05/2023 | R$ 855,71 |
 
 PAGAMENTO PARCELADO BOLETO BANCÁRIO OU EM CARTÃO DE CRÉDITO (7ª Faixa)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de Vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/01/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/02/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/03/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,91</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de Vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/01/2023 | R$ 1.140,92 |
+| 2ª parcela | 10/02/2023 | R$ 1.140,92 |
+| 3ª parcela | 10/03/2023 | R$ 1.140,92 |
+| 4ª parcela | 10/04/2023 | R$ 1.140,92 |
+| 5ª parcela | 10/05/2023 | R$ 1.140,91 |

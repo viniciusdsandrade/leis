@@ -35,7 +35,9 @@ Considerando o Parecer Técnico nº 137/2022-CGSPD/DAET/SAES/MS, constante do NU
 
 **Art. 1º** Fica desabilitada a proposta de ampliação de Oficina Ortopédica Fixa no Município descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO IBGE</p></td>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>OBJETO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA FAF</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR EMPENHADO</p></td>      <td rowspan="1" colspan="1"><p>VALOR PAGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA</p></td>      <td rowspan="1" colspan="1"><p>270430</p></td>      <td rowspan="1" colspan="1"><p>OFICINA ORTOPÉDICA</p></td>      <td rowspan="1" colspan="1"><p>AMPLIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>05370016000119020</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS Nº 2.877, DE 7 DE NOVEMBRO DE 2019</p></td>      <td rowspan="1" colspan="1"><p>R$ 724.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$</p><p>724.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$</p><p>0,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CÓDIGO IBGE | COMPONENTE | OBJETO | GESTÃO | Nº PROPOSTA FAF | PORTARIA DE HABILITAÇÃO | VALOR DA PROPOSTA | VALOR EMPENHADO | VALOR PAGO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RR | BOA VISTA | 270430 | OFICINA ORTOPÉDICA | AMPLIAÇÃO | ESTADUAL | 05370016000119020 | PORTARIA GM/MS Nº 2.877, DE 7 DE NOVEMBRO DE 2019 | R$ 724.000,00 | R$<br>724.000,00 | R$<br>0,00 |
 
 **Parágrafo único.** A desabilitação decorre do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência.
 

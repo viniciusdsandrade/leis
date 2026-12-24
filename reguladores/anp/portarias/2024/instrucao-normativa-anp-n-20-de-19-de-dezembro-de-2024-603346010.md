@@ -83,4 +83,27 @@ ANEXO(a que se refere o Art. 2º da Instrução Normativa ANP Nº , DE DE DEZEMB
 
 CATÁLOGO DE TEMAS FINALÍSTICOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BLOCO</p></td>      <td rowspan="1" colspan="2"><p>TEMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Transição Energética</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Regulação Econômica do Gás Natural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Concorrência e Acesso a Infraestruturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Participações Governamentais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Planejamento da Fiscalização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Fiscalização do Downstream</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Processos Sancionadores - Upstream</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Processos Sancionadores - Downstream</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Gestão de Contratos - Fase de Exploração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Gestão de Contratos - Fase de Produção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Segurança Operacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Medição da Produção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Contratação de E&amp;P</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Dados Técnicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Conteúdo Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Pesquisa, Desenvolvimento e Inovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Gestão do Abastecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Controle da Qualidade de Produtos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Autorização da Produção de Combustíveis e de Instalações de Movimentação e Armazenamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Autorização do Abastecimento de Combustíveis</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>BLOCO</td><td colspan="2">TEMA</td></tr>
+<tr><td>1</td><td>A</td><td>Transição Energética</td></tr>
+<tr><td></td><td>B</td><td>Regulação Econômica do Gás Natural</td></tr>
+<tr><td></td><td>C</td><td>Concorrência e Acesso a Infraestruturas</td></tr>
+<tr><td></td><td>D</td><td>Participações Governamentais</td></tr>
+<tr><td>2</td><td>A</td><td>Planejamento da Fiscalização</td></tr>
+<tr><td></td><td>B</td><td>Fiscalização do Downstream</td></tr>
+<tr><td></td><td>C</td><td>Processos Sancionadores - Upstream</td></tr>
+<tr><td></td><td>D</td><td>Processos Sancionadores - Downstream</td></tr>
+<tr><td>3</td><td>A</td><td>Gestão de Contratos - Fase de Exploração</td></tr>
+<tr><td></td><td>B</td><td>Gestão de Contratos - Fase de Produção</td></tr>
+<tr><td></td><td>C</td><td>Segurança Operacional</td></tr>
+<tr><td></td><td>D</td><td>Medição da Produção</td></tr>
+<tr><td>4</td><td>A</td><td>Contratação de E&amp;P</td></tr>
+<tr><td></td><td>B</td><td>Dados Técnicos</td></tr>
+<tr><td></td><td>C</td><td>Conteúdo Local</td></tr>
+<tr><td></td><td>D</td><td>Pesquisa, Desenvolvimento e Inovação</td></tr>
+<tr><td>5</td><td>A</td><td>Gestão do Abastecimento</td></tr>
+<tr><td></td><td>B</td><td>Controle da Qualidade de Produtos</td></tr>
+<tr><td></td><td>C</td><td>Autorização da Produção de Combustíveis e de Instalações de Movimentação e Armazenamento</td></tr>
+<tr><td></td><td>D</td><td>Autorização do Abastecimento de Combustíveis</td></tr>
+</table>

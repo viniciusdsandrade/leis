@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54573/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54573/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54573"
-sha256_texto: "b6d1d54dd3c6c4b7cf705207fd7f2702bf7b77f3437442511b63e53e0d80ad3c"
+sha256_texto: "f27c2e1a8f29b4033d4c8c07ffeed0a4de34d65627db3a24f914ca4c51f0a93f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 30, de 29 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionada, por não ter sido localizada no endereço constante do CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.218.673/0001-07</p>  		</td>  		<td>  			<p>IRACO  			INDUSTRIA E COMERCIO LTDA</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 61.218.673/0001-07 | IRACO INDUSTRIA E COMERCIO LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

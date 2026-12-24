@@ -55,12 +55,19 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I — Município credenciado para recebimento do Incentivo a UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>com Consultório Odontológico</p></td></tr><tr><td><p>AM</p></td><td><p>1304237</p></td><td><p>Tonantins</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Total Geral</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | UBSF | com Consultório Odontológico |
+| --- | --- | --- | --- | --- |
+| AM | 1304237 | Tonantins | 1 | 1 |
+| Total Geral | - | 1 | 1 | 1 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>1304237</p></td><td><p>Tonantins</p></td><td><p>1</p></td><td><p>0000015008</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | UBSF | INE | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1304237 | Tonantins | 1 | 0000015008 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1304237</p></td><td><p>Tonantins</p></td><td><p>1</p></td><td><p>0000015008</p></td><td><p>-</p></td><td><p>-</p></td><td><p>11</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | UBSF | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1304237 | Tonantins | 1 | 0000015008 | - | - | 11 | - | 2 |

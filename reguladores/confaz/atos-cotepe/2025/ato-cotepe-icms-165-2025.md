@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado do Mato Grosso,
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>MATO GROSSO</strong></p> </td> </tr><tr><td> <p>60.</p> </td> <td> <p>MALTA EMPREENDIMENTOS LTDA</p> <p>CNPJ: 29.073.611/0001-41</p> <p>IE: 13.704.680-4</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>MATO GROSSO</strong></td></tr>
+<tr><td>60.</td><td>MALTA EMPREENDIMENTOS LTDA<br>CNPJ: 29.073.611/0001-41<br>IE: 13.704.680-4</td></tr>
+</table>
 
 ”.
 

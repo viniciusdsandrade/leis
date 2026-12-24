@@ -21,7 +21,14 @@ O Presidente do CRA/RR, no uso de suas atribuições: Considerando o disposto na
 
 **Art. 1º** Referendar os integrantes da Diretoria Executiva CRA/RR, composta pelos seguintes Conselheiros Regionais Efetivos:
 
-<table><tr></tr><tr><td><p>Presidente</p></td><td><p>Adm. Saturnino Moraes Ferreira</p></td><td><p>TITULAR</p></td></tr><tr><td><p>Vice Presidente</p></td><td><p>Adm. Roberto Leonel Vieira</p></td><td><p>TITULAR</p></td></tr><tr><td><p>Diretor Administrativo Financeiro</p></td><td><p>Adm. Anderson Bruno Matias Wanderley de Mello</p></td><td><p>TITULAR</p></td></tr><tr><td><p>Diretor Fiscalização e Registro</p></td><td><p>Adm. Euripdes Santos de Souza</p></td><td><p>TITULAR</p></td></tr><tr><td><p>Diretor de Formação Profissional</p></td><td><p>Adm. Luis Cláudio de Jesus Silva</p></td><td><p>TITULAR</p></td></tr><tr><td><p>Diretoria de Desenvolvimento Institucional e Eventos</p></td><td><p>Adma. Taciana Martins Rodrigues</p></td><td><p>TITULAR</p></td></tr><tr><td><p>Diretoria Relações Internacionais</p></td><td><p>Adm. Roberto Leonel Vieira</p></td><td><p>TITULAR</p></td></tr></table>
+| Presidente | Adm. Saturnino Moraes Ferreira | TITULAR |
+| --- | --- | --- |
+| Vice Presidente | Adm. Roberto Leonel Vieira | TITULAR |
+| Diretor Administrativo Financeiro | Adm. Anderson Bruno Matias Wanderley de Mello | TITULAR |
+| Diretor Fiscalização e Registro | Adm. Euripdes Santos de Souza | TITULAR |
+| Diretor de Formação Profissional | Adm. Luis Cláudio de Jesus Silva | TITULAR |
+| Diretoria de Desenvolvimento Institucional e Eventos | Adma. Taciana Martins Rodrigues | TITULAR |
+| Diretoria Relações Internacionais | Adm. Roberto Leonel Vieira | TITULAR |
 
 **Art. 2º** A presente Portaria entrará em vigor em 16 de janeiro de 2019.
 

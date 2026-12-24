@@ -35,7 +35,9 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Paraíba</p><p>Processo nº 50000. 032696/2023-14</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Paraíba
+
+Processo nº 50000. 032696/2023-14
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,12 +45,31 @@ Relação de Empreendimentos
 
 Implantação e Pavimentação de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovia/</p><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>      <td rowspan="1" colspan="1"><p>Realização física (%)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual</p></td>      <td rowspan="1" colspan="1"><p>Valor da Obra</p></td>      <td rowspan="1" colspan="2"><p>Execução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Término</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>Implantação e pavimentação das Rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</p></td>      <td rowspan="1" colspan="1"><p>20,83</p></td>      <td rowspan="1" colspan="1"><p>0,0</p></td>      <td rowspan="1" colspan="1"><p>Obra em andamento</p></td>      <td rowspan="1" colspan="1"><p>4.454.318,67</p></td>      <td rowspan="1" colspan="1"><p>Jan/24</p></td>      <td rowspan="1" colspan="1"><p>Dez/24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>Pavimentação da Rodovia PB-378. Trecho: Manaíra/Divisa PB/ES</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>      <td rowspan="1" colspan="1"><p>0,0</p></td>      <td rowspan="1" colspan="1"><p>Obra em andamento</p></td>      <td rowspan="1" colspan="1"><p>1.695.627,05</p></td>      <td rowspan="1" colspan="1"><p>Jan/24</p></td>      <td rowspan="1" colspan="1"><p>Dez/24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Total Geral...........</p></td>      <td rowspan="1" colspan="1"><p>6.149.945,72</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovia/<br>Trecho</td><td>Extensão (km)</td><td>Realização física (%)</td><td>Situação atual</td><td>Valor da Obra</td><td colspan="2">Execução</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Início</td><td>Término</td></tr>
+<tr><td>1.1</td><td>Implantação e pavimentação das Rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</td><td>20,83</td><td>0,0</td><td>Obra em andamento</td><td>4.454.318,67</td><td>Jan/24</td><td>Dez/24</td></tr>
+<tr><td>1.2</td><td>Pavimentação da Rodovia PB-378. Trecho: Manaíra/Divisa PB/ES</td><td>8,76</td><td>0,0</td><td>Obra em andamento</td><td>1.695.627,05</td><td>Jan/24</td><td>Dez/24</td></tr>
+<tr><td colspan="5">Total Geral...........</td><td>6.149.945,72</td><td>--------</td><td>--------</td></tr>
+</table>
 
 Cronograma Financeiro I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 1.1</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Implantação e pavimentação das Rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>4.454.318,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>1.113.579,67</p></td>      <td rowspan="1" colspan="1"><p>4.454.318,67</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item 1.1</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Implantação e pavimentação das Rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</td><td>1.113.579,67</td><td>1.113.579,67</td><td>1.113.579,67</td><td>1.113.579,67</td><td>4.454.318,67</td></tr>
+<tr><td>Totais</td><td>1.113.579,67</td><td>1.113.579,67</td><td>1.113.579,67</td><td>1.113.579,67</td><td>4.454.318,67</td></tr>
+</table>
 
 Cronograma Financeiro II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 1.2</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pavimentação da Rodovia PB-378. Trecho: Manaíra/Divisa PB/ES</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>1.695.627,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>423.906,76</p></td>      <td rowspan="1" colspan="1"><p>1.695.627,05</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item 1.2</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Pavimentação da Rodovia PB-378. Trecho: Manaíra/Divisa PB/ES</td><td>423.906,76</td><td>423.906,76</td><td>423.906,76</td><td>423.906,76</td><td>1.695.627,05</td></tr>
+<tr><td>Totais</td><td>423.906,76</td><td>423.906,76</td><td>423.906,76</td><td>423.906,76</td><td>1.695.627,05</td></tr>
+</table>

@@ -27,7 +27,13 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados-UCP, com um módulo de 20 leitos, no estabelecimento a seguir relacionado.
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Estado / Município</p></td><td><p>SP / Santa Fé do Sul</p></td></tr><tr><td><p>Hospital</p></td><td><p>Santa Casa de Santa Fé do Sul</p></td></tr><tr><td><p>Nº leitos</p></td><td><p>20</p></td></tr><tr><td><p>CNES</p></td><td><p>2093332</p></td></tr><tr><td><p>CNPJ</p></td><td><p>50.572.395/0001-75</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Estado / Município | SP / Santa Fé do Sul |
+| Hospital | Santa Casa de Santa Fé do Sul |
+| Nº leitos | 20 |
+| CNES | 2093332 |
+| CNPJ | 50.572.395/0001-75 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde - SAS/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6, de 28 de setembro de 2017, Capítulo II, Seção XI, artigos 948 a 966, terão suspensos os efeitos de seu cadastramento.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73754/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73754"
-sha256_texto: "83a8c8c39804feec90695611bcc26fcc5250447db10ef9ddcaf213876211513e"
+sha256_texto: "25733a6ba248ca7afb61c8b5b4c7b9b79a3212816b4e5f2c8c1034dc4ba3d2fa"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 10, de 10 de maio de 2016
@@ -45,4 +45,6 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>88.725.965/0001-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.893.295/0001-53</p>  		</td>  	</tr>  </table>
+88.725.965/0001-92
+
+93.893.295/0001-53

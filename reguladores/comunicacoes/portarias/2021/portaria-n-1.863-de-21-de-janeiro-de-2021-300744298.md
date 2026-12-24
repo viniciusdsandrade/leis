@@ -21,7 +21,9 @@ O SECRETÁRIO DE RADIODIFUSÃO, no uso das atribuições que lhe confere o art. 
 
 **Art. 1º** Classificar como Média a seguinte infração prevista em diploma normativo, relativo aos serviços de radiodifusão, e não constante do Anexo IV do Regulamento de Sanções Administrativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INFRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>DIPLOMA NORMATIVO</p></td>      <td rowspan="1" colspan="1"><p>GRADAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não possuir equipamento de áudio apto a atender o disposto no art. 71 do Código Brasileiro de Telecomunicações - CBT.</p></td>      <td rowspan="1" colspan="1"><p>OM, FM, FME, TV, TVE, TVD, OC, OT</p></td>      <td rowspan="1" colspan="1"><p>Art. 6º da Portaria MC n° 26, de 15 de fevereiro de 1996, c/c art. 71 do CBT.</p></td>      <td rowspan="1" colspan="1"><p>Média</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| INFRAÇÃO | SERVIÇO | DIPLOMA NORMATIVO | GRADAÇÃO | PONTOS |
+| --- | --- | --- | --- | --- |
+| Não possuir equipamento de áudio apto a atender o disposto no art. 71 do Código Brasileiro de Telecomunicações - CBT. | OM, FM, FME, TV, TVE, TVD, OC, OT | Art. 6º da Portaria MC n° 26, de 15 de fevereiro de 1996, c/c art. 71 do CBT. | Média | 4 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

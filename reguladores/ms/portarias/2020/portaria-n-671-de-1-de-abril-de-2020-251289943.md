@@ -47,8 +47,25 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO POR MÊS</p></td><td><p>HABILITAÇÃO</p></td></tr><tr><td><p>521310</p></td><td><p>GO</p></td><td><p>MINEIROS</p></td><td><p>9628088</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>312670</p></td><td><p>MG</p></td><td><p>FRANCISCO SÁ</p></td><td><p>9872450</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>317130</p></td><td><p>MG</p></td><td><p>VIÇOSA</p></td><td><p>6233309</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 11.000,00</p></td><td><p>404</p></td></tr><tr><td><p>150170</p></td><td><p>PA</p></td><td><p>BRAGANÇA</p></td><td><p>9958347</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>251430</p></td><td><p>PB</p></td><td><p>SÃO JOSÉ DE CAIANA</p></td><td><p>7834144</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>240590</p></td><td><p>RN</p></td><td><p>JOÃO DIAS</p></td><td><p>0051713</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>350160</p></td><td><p>SP</p></td><td><p>AMERICANA</p></td><td><p>2073331</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 11.000,00</p></td><td><p>404</p></td></tr><tr><td><p>TOTAL</p></td><td><p>7 MUNICÍPIOS</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>R$ 63.250,00</p></td><td><p>-</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO POR MÊS | HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 521310 | GO | MINEIROS | 9628088 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 312670 | MG | FRANCISCO SÁ | 9872450 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 317130 | MG | VIÇOSA | 6233309 | 2 | MUNICIPAL | CREDENCIAMENTO | R$ 11.000,00 | 404 |
+| 150170 | PA | BRAGANÇA | 9958347 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 251430 | PB | SÃO JOSÉ DE CAIANA | 7834144 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 240590 | RN | JOÃO DIAS | 0051713 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 350160 | SP | AMERICANA | 2073331 | 2 | MUNICIPAL | CREDENCIAMENTO | R$ 11.000,00 | 404 |
+| TOTAL | 7 MUNICÍPIOS | 7 | - | - | - | R$ 63.250,00 | - |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO POR MÊS</p></td></tr><tr><td><p>317020</p></td><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>2152940</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO À RCPD</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>317020</p></td><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>2152959</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO À RCPD</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>500620</p></td><td><p>MS</p></td><td><p>NOVA ANDRADINA</p></td><td><p>5611253</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO À RCPD</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>251700</p></td><td><p>PB</p></td><td><p>UMBUZEIRO</p></td><td><p>7500416</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO À RCPD</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>261220</p></td><td><p>PE</p></td><td><p>SALGUEIRO</p></td><td><p>9249281</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO À RCPD</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>330610</p></td><td><p>RJ</p></td><td><p>VALENÇA</p></td><td><p>2292769</p></td><td><p>3</p></td><td><p>MUNICIPAL</p></td><td><p>ADESÃO À RCPD</p></td><td><p>R$ 3.850,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5 MUNICÍPIOS</p></td><td><p>6</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>R$ 13.200,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO POR MÊS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 317020 | MG | UBERLÂNDIA | 2152940 | 1 | MUNICIPAL | ADESÃO À RCPD | R$ 1.650,00 |
+| 317020 | MG | UBERLÂNDIA | 2152959 | 1 | MUNICIPAL | ADESÃO À RCPD | R$ 1.650,00 |
+| 500620 | MS | NOVA ANDRADINA | 5611253 | 2 | MUNICIPAL | ADESÃO À RCPD | R$ 2.200,00 |
+| 251700 | PB | UMBUZEIRO | 7500416 | 1 | MUNICIPAL | ADESÃO À RCPD | R$ 1.650,00 |
+| 261220 | PE | SALGUEIRO | 9249281 | 2 | MUNICIPAL | ADESÃO À RCPD | R$ 2.200,00 |
+| 330610 | RJ | VALENÇA | 2292769 | 3 | MUNICIPAL | ADESÃO À RCPD | R$ 3.850,00 |
+| TOTAL | 5 MUNICÍPIOS | 6 | - | - | - | R$ 13.200,00 |  |

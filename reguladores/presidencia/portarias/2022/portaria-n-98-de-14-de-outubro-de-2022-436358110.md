@@ -31,4 +31,49 @@ CÉLIO FARIA JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE GOVERNO</p></td>      <td rowspan="1" colspan="1"><p>SeGov</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GAB/SeGov</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral Administrativa de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CGGAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Cerimonial</p></td>      <td rowspan="1" colspan="1"><p>CGCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>AESP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>ASCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GAB/SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão Interna</p></td>      <td rowspan="1" colspan="1"><p>CGGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>ASTEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GOVERNANÇA E DESENVOLVIMENTO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>DGDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Governança</p></td>      <td rowspan="1" colspan="1"><p>CGGov</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Estratégica</p></td>      <td rowspan="1" colspan="1"><p>CGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Transparência, Riscos e Integridade</p></td>      <td rowspan="1" colspan="1"><p>CTRI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Desenvolvimento Institucional</p></td>      <td rowspan="1" colspan="1"><p>CGDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Mapeamento e Melhoria de Processos</p></td>      <td rowspan="1" colspan="1"><p>CMAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE SOLUÇÕES DIGITAIS</p></td>      <td rowspan="1" colspan="1"><p>DIGIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Desenvolvimento Tecnológico</p></td>      <td rowspan="1" colspan="1"><p>CGTEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inteligência de Dados</p></td>      <td rowspan="1" colspan="1"><p>CGID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ASSUNTOS FEDERATIVOS</p></td>      <td rowspan="1" colspan="1"><p>SEAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SEAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE APERFEIÇOAMENTO DO PACTO FEDERATIVO</p></td>      <td rowspan="1" colspan="1"><p>DAPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GESTÃO INTERGOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>DGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE RELAÇÕES INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>SERI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SERI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO DO ORÇAMENTO IMPOSITIVO</p></td>      <td rowspan="1" colspan="1"><p>DAOI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Acompanhamento Orçamentário</p></td>      <td rowspan="1" colspan="1"><p>CGAO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Acompanhamento Financeiro</p></td>      <td rowspan="1" colspan="1"><p>CGAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE RELAÇÕES INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>DRI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ARTICULAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>SEAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SEAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PARTICIPAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Pesquisa e Estratégia</p></td>      <td rowspan="1" colspan="1"><p>CGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Promoção da Participação Social</p></td>      <td rowspan="1" colspan="1"><p>CGPPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE RELAÇÕES POLÍTICO-SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>DRPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação com Organizações Internacionais</p></td>      <td rowspan="1" colspan="1"><p>CGAOI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Interlocução Social</p></td>      <td rowspan="1" colspan="1"><p>CGIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação com Organizações da Sociedade Civil</p></td>      <td rowspan="1" colspan="1"><p>CGAOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ASSUNTOS PARLAMENTARES</p></td>      <td rowspan="1" colspan="1"><p>SEPAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB/SEPAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GESTÃO DA INFORMAÇÃO LEGISLATIVA</p></td>      <td rowspan="1" colspan="1"><p>DILEG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO JUNTO AO CONGRESSO NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>DACN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO JUNTO AO SENADO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>DASF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ACOMPANHAMENTO JUNTO À CÂMARA DOS DEPUTADOS</p></td>      <td rowspan="1" colspan="1"><p>DACD</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| SECRETARIA DE GOVERNO | SeGov |
+| GABINETE | GAB/SeGov |
+| Coordenação-Geral Administrativa de Gabinete | CGGAB |
+| Coordenação-Geral de Cerimonial | CGCE |
+| ASSESSORIA ESPECIAL | AESP |
+| ASSESSORIA DE COMUNICAÇÃO SOCIAL | ASCOM |
+| SECRETARIA-EXECUTIVA | SE |
+| GABINETE | GAB/SE |
+| Coordenação-Geral de Gestão Interna | CGGI |
+| ASSESSORIA TÉCNICA | ASTEC |
+| DIRETORIA DE GOVERNANÇA E DESENVOLVIMENTO INSTITUCIONAL | DGDI |
+| Coordenação-Geral de Governança | CGGov |
+| Coordenação de Gestão Estratégica | CGE |
+| Coordenação de Transparência, Riscos e Integridade | CTRI |
+| Coordenação-Geral de Desenvolvimento Institucional | CGDI |
+| Coordenação de Mapeamento e Melhoria de Processos | CMAP |
+| DIRETORIA DE SOLUÇÕES DIGITAIS | DIGIS |
+| Coordenação-Geral de Desenvolvimento Tecnológico | CGTEC |
+| Coordenação-Geral de Inteligência de Dados | CGID |
+| SECRETARIA ESPECIAL DE ASSUNTOS FEDERATIVOS | SEAF |
+| Gabinete | GAB/SEAF |
+| DIRETORIA DE APERFEIÇOAMENTO DO PACTO FEDERATIVO | DAPF |
+| DIRETORIA DE GESTÃO INTERGOVERNAMENTAL | DGI |
+| SECRETARIA ESPECIAL DE RELAÇÕES INSTITUCIONAIS | SERI |
+| Gabinete | GAB/SERI |
+| DIRETORIA DE ACOMPANHAMENTO DO ORÇAMENTO IMPOSITIVO | DAOI |
+| Coordenação-Geral de Acompanhamento Orçamentário | CGAO |
+| Coordenação-Geral de Acompanhamento Financeiro | CGAF |
+| DIRETORIA DE RELAÇÕES INSTITUCIONAIS | DRI |
+| SECRETARIA ESPECIAL DE ARTICULAÇÃO SOCIAL | SEAS |
+| Gabinete | GAB/SEAS |
+| DIRETORIA DE PARTICIPAÇÃO SOCIAL | DPS |
+| Coordenação-Geral de Pesquisa e Estratégia | CGPE |
+| Coordenação-Geral de Promoção da Participação Social | CGPPS |
+| DIRETORIA DE RELAÇÕES POLÍTICO-SOCIAIS | DRPS |
+| Coordenação-Geral de Articulação com Organizações Internacionais | CGAOI |
+| Coordenação-Geral de Interlocução Social | CGIS |
+| Coordenação-Geral de Articulação com Organizações da Sociedade Civil | CGAOS |
+| SECRETARIA ESPECIAL DE ASSUNTOS PARLAMENTARES | SEPAR |
+| Gabinete | GAB/SEPAR |
+| DIRETORIA DE GESTÃO DA INFORMAÇÃO LEGISLATIVA | DILEG |
+| DIRETORIA DE ACOMPANHAMENTO JUNTO AO CONGRESSO NACIONAL | DACN |
+| DIRETORIA DE ACOMPANHAMENTO JUNTO AO SENADO FEDERAL | DASF |
+| DIRETORIA DE ACOMPANHAMENTO JUNTO À CÂMARA DOS DEPUTADOS | DACD |

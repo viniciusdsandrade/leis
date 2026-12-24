@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 PI 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Natália de Sampaio Brandão, oftalmologista, CRM 5582.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 PI 01
+
+III - membro: Natália de Sampaio Brandão, oftalmologista, CRM 5582.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada no art. 8º da Portaria SAS/MS nº 563, de 9 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, seção 1, páginas 43 e 44, os membros a seguir:
 
@@ -45,7 +47,15 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rodrigo Andrey Rocco, hepatologista, CRM 127629 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Celso Eduardo Lourenco Matielo, gastroenterologista, CRM 87423 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Guilherme Eduardo Goncalves Felga, gastroenterologista, CRM 122055 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 27
+
+IV - membro: Rodrigo Andrey Rocco, hepatologista, CRM 127629 - SP;
+
+IX - membro: Celso Eduardo Lourenco Matielo, gastroenterologista, CRM 87423 - SP;
+
+XII - membro: Guilherme Eduardo Goncalves Felga, gastroenterologista, CRM 122055 - SP;
+
+XIII - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526 - SP.
 
 **Art. 3º** Ficam excluídos da equipe de transplante habilitada no art. 3° pela Portaria SAES/MS nº 952, de 29 de setembro de 2020, publicada no Diário Oficial da União nº 192, de 6 de outubro de 2020, seção 1, página 52, os membros a seguir:
 
@@ -53,7 +63,11 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 27
+
+XIX - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;
+
+XX - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP.
 
 **Art. 4º** Fica excluído da equipe de transplante habilitada no art. 14 da Portaria SAS/MS nº 1.691, de 24 de outubro de 2018, publicada no Diário Oficial da União nº 212, de 5 de novembro de 2018, seção 1, páginas 68 e 69, o membro a seguir:
 
@@ -61,7 +75,9 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 99 SP 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Caio Bottini Cruz, cirurgião cardiovascular, CRM 111900 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 99 SP 18
+
+III - membro: Caio Bottini Cruz, cirurgião cardiovascular, CRM 111900 - SP.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

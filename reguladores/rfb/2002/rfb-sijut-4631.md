@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4631/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4631/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4631"
-sha256_texto: "d191c98b1adcc69e9a09fb22e8b7f07cc84c7c679e97985e5bca977e9142e6f8"
+sha256_texto: "bffb604ea7b6ef35458a4302e94465df1bb1ac34cafc1911eab3c171657d982f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 40, de 6 de agosto de 2002
@@ -31,4 +31,20 @@ ANEXO ÚNICO
 
 Nome do veículo: Besta Versão: 12 P GS Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.665cm³ Marca: Kia Fabricante: Kia Ano/modelo: 2002/2003 e 2003/2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Besta</p>     <p>Versão: 12 P GS</p>    <p>Capacidade de    transporte: 12 (doze) pessoas sentadas,</p>    <p>incluindo o motorista</p>    <p>Tipo de Ignição: por    compressão a diesel</p>    <p>Cilindradas: 2.665cm³</p>    <p>Marca: Kia</p>     <p>Fabricante: Kia</p>    <p>Ano/modelo: 2002/2003 e    2003/2003 </p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Besta
+
+Versão: 12 P GS
+
+Capacidade de transporte: 12 (doze) pessoas sentadas,
+
+incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.665cm³
+
+Marca: Kia
+
+Fabricante: Kia
+
+Ano/modelo: 2002/2003 e 2003/2003

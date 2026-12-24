@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000049244/2014-25</p></td>      <td rowspan="1" colspan="1"><p>XXX.300.572-XX</p></td>      <td rowspan="1" colspan="1"><p>YINA KENY VARGAS GONZALES</p></td>      <td rowspan="1" colspan="1"><p>1301441</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>23/06/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000049244/2014-25 | XXX.300.572-XX | YINA KENY VARGAS GONZALES | 1301441 | AM | MANAUS | 23/06/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000049244/2014-25</p></td>      <td rowspan="1" colspan="1"><p>XXX.300.572-XX</p></td>      <td rowspan="1" colspan="1"><p>YINA KENY VARGAS GONZALES</p></td>      <td rowspan="1" colspan="1"><p>1205634</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>RIO BRANCO</p></td>      <td rowspan="1" colspan="1"><p>31/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000049244/2014-25 | XXX.300.572-XX | YINA KENY VARGAS GONZALES | 1205634 | AC | RIO BRANCO | 31/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

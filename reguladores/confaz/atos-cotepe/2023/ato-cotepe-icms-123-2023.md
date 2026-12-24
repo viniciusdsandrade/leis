@@ -31,7 +31,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 BAHIA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>COFCO INTERNATIONAL COMERCIO E ARMAZENAGEM DE GRAOS LTDA</p> </td> <td> <p>08.963.419/0005-84</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>COFCO INTERNATIONAL COMERCIO E ARMAZENAGEM DE GRAOS LTDA</p> </td> <td> <p>08.963.419/0002-31</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 14 | COFCO INTERNATIONAL COMERCIO E ARMAZENAGEM DE GRAOS LTDA | 08.963.419/0005-84 |
+| 15 | COFCO INTERNATIONAL COMERCIO E ARMAZENAGEM DE GRAOS LTDA | 08.963.419/0002-31 |
 
 ”.
 

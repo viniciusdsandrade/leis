@@ -41,4 +41,36 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA FEVEREIRO 2023
 
 (Safra 2021/2022)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Batalha</p></td>      <td rowspan="1" colspan="1"><p>2700706</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Inhapi</p></td>      <td rowspan="1" colspan="1"><p>2703304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Maravilha</p></td>      <td rowspan="1" colspan="1"><p>2704609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Mata Grande</p></td>      <td rowspan="1" colspan="1"><p>2705002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Ouro Branco</p></td>      <td rowspan="1" colspan="1"><p>2706109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Palestina</p></td>      <td rowspan="1" colspan="1"><p>2706208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Traipu</p></td>      <td rowspan="1" colspan="1"><p>2709202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ribeirão do Largo</p></td>      <td rowspan="1" colspan="1"><p>2926657</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Acaraú</p></td>      <td rowspan="1" colspan="1"><p>2300200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Itapiúna</p></td>      <td rowspan="1" colspan="1"><p>2306504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>São Gonçalo do Amarante</p></td>      <td rowspan="1" colspan="1"><p>2312403</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Itapecuru Mirim</p></td>      <td rowspan="1" colspan="1"><p>2105401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Rosário</p></td>      <td rowspan="1" colspan="1"><p>2109601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Santa Rita</p></td>      <td rowspan="1" colspan="1"><p>2110203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Juru</p></td>      <td rowspan="1" colspan="1"><p>2508000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Alagoinha</p></td>      <td rowspan="1" colspan="1"><p>2500502</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Barra de São Miguel</p></td>      <td rowspan="1" colspan="1"><p>2501708</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cabaceiras</p></td>      <td rowspan="1" colspan="1"><p>2503100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cacimba de Dentro</p></td>      <td rowspan="1" colspan="1"><p>2503506</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Caiçara</p></td>      <td rowspan="1" colspan="1"><p>2503605</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Esperança</p></td>      <td rowspan="1" colspan="1"><p>2506004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Frei Martinho</p></td>      <td rowspan="1" colspan="1"><p>2506202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Gurinhém</p></td>      <td rowspan="1" colspan="1"><p>2506400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Natuba</p></td>      <td rowspan="1" colspan="1"><p>2509909</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Remígio</p></td>      <td rowspan="1" colspan="1"><p>2512705</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São Domingos do Cariri</p></td>      <td rowspan="1" colspan="1"><p>2513943</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Serraria</p></td>      <td rowspan="1" colspan="1"><p>2515906</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Sossêgo</p></td>      <td rowspan="1" colspan="1"><p>2516151</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Umbuzeiro</p></td>      <td rowspan="1" colspan="1"><p>2517001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Terezinha</p></td>      <td rowspan="1" colspan="1"><p>2615102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Nossa Senhora da Glória</p></td>      <td rowspan="1" colspan="1"><p>2804508</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AL | Batalha | 2700706 |
+| AL | Inhapi | 2703304 |
+| AL | Maravilha | 2704609 |
+| AL | Mata Grande | 2705002 |
+| AL | Ouro Branco | 2706109 |
+| AL | Palestina | 2706208 |
+| AL | Traipu | 2709202 |
+| BA | Ribeirão do Largo | 2926657 |
+| CE | Acaraú | 2300200 |
+| CE | Itapiúna | 2306504 |
+| CE | São Gonçalo do Amarante | 2312403 |
+| MA | Itapecuru Mirim | 2105401 |
+| MA | Rosário | 2109601 |
+| MA | Santa Rita | 2110203 |
+| PB | Juru | 2508000 |
+| PB | Alagoinha | 2500502 |
+| PB | Barra de São Miguel | 2501708 |
+| PB | Cabaceiras | 2503100 |
+| PB | Cacimba de Dentro | 2503506 |
+| PB | Caiçara | 2503605 |
+| PB | Esperança | 2506004 |
+| PB | Frei Martinho | 2506202 |
+| PB | Gurinhém | 2506400 |
+| PB | Natuba | 2509909 |
+| PB | Remígio | 2512705 |
+| PB | São Domingos do Cariri | 2513943 |
+| PB | Serraria | 2515906 |
+| PB | Sossêgo | 2516151 |
+| PB | Umbuzeiro | 2517001 |
+| PE | Terezinha | 2615102 |
+| SE | Nossa Senhora da Glória | 2804508 |

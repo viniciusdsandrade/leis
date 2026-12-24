@@ -31,7 +31,14 @@ Considerando que o § 1º do art. 31-A, do Decreto nº 9.557, de 2018 prevê que
 
 **Art. 1º** Tornar público o resultado do processo de seleção de programas realizado pelo Conselho Gestor, e credenciar como prioritários, para os fins de que trata a Lei nº 13.755, de 10 de dezembro de 2019, os seguintes programas:
 
-<table><tr></tr><tr><td><p>Programa Prioritário</p></td><td><p>Instituição Coordenadora</p></td></tr><tr><td><p>Alavancagem de Alianças para o Setor Automotivo</p></td><td><p>Serviço Nacional de Aprendizagem Industrial - SENAI</p></td></tr><tr><td><p>P&amp;D para Mobilidade e Logística</p></td><td><p>Empresa Brasileira de Pesquisa e Inovação Industrial - EMBRAPII</p></td></tr><tr><td><p>Ferramentarias Brasileiras Mais Competitivas</p></td><td><p>Fundação de Desenvolvimento da Pesquisa - FUNDEP</p></td></tr><tr><td><p>Desenvolvimento de Tecnologias em Biocombustíveis, Segurança Veicular e Propulsão Alternativa à Combustão</p></td><td><p>Fundação de Desenvolvimento da Pesquisa - FUNDEP</p></td></tr><tr><td><p>FINEP 2030</p></td><td><p>Financiadora de Inovação e Pesquisa - FINEP</p></td></tr><tr><td><p>P&amp;D e Engenharia para a Cadeia Produtiva do Setor Automotivo</p></td><td><p>Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td></tr></table>
+| Programa Prioritário | Instituição Coordenadora |
+| --- | --- |
+| Alavancagem de Alianças para o Setor Automotivo | Serviço Nacional de Aprendizagem Industrial - SENAI |
+| P&amp;D para Mobilidade e Logística | Empresa Brasileira de Pesquisa e Inovação Industrial - EMBRAPII |
+| Ferramentarias Brasileiras Mais Competitivas | Fundação de Desenvolvimento da Pesquisa - FUNDEP |
+| Desenvolvimento de Tecnologias em Biocombustíveis, Segurança Veicular e Propulsão Alternativa à Combustão | Fundação de Desenvolvimento da Pesquisa - FUNDEP |
+| FINEP 2030 | Financiadora de Inovação e Pesquisa - FINEP |
+| P&amp;D e Engenharia para a Cadeia Produtiva do Setor Automotivo | Banco Nacional de Desenvolvimento Econômico e Social - BNDES |
 
 **Art. 2º** Após a publicação deste ato de credenciamento no Diário Oficial da União, as instituições coordenadoras dos programas prioritários relacionadas no art. 1º deverão firmar, em até 30 dias, Acordo de Cooperação Técnica junto à Secretaria Especial de Produtividade, Emprego e Competitividade, do Ministério da Economia.
 

@@ -27,10 +27,17 @@ Publicado no DOU em 06.11.15
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> FJ Tecnologia Ltda</p> <p> </p> <p> </p> </td> <td> <p> </p> <p> </p> <p>10.496.194/0001-11  </p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1712015, nome: Sistema de Gestão Elipse, versão:1.51.53, código MD-5:</p> <p>EFDFE8DDAA2B72269DA424FC12295AF2 * ELIPSE</p> </td> </tr><tr><td> <p>CONNECT SOFT SERVIÇOS LTDA ME</p> </td> <td> <p>03.609.246/0001-53</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2032015, nome: Shopcash, versão: 8.0, código MD-5:</p> <p>24E736CEDC30E9763E3A4F4092F55AD2</p> <p>*CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| FJ Tecnologia Ltda | 10.496.194/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL1712015, nome: Sistema de Gestão Elipse, versão:1.51.53, código MD-5:<br>EFDFE8DDAA2B72269DA424FC12295AF2 \* ELIPSE |
+| CONNECT SOFT SERVIÇOS LTDA ME | 03.609.246/0001-53 | Laudo de Análise Funcional de PAF-ECF número: POL2032015, nome: Shopcash, versão: 8.0, código MD-5:<br>24E736CEDC30E9763E3A4F4092F55AD2<br>\*CAIXA |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MERCODATA ENGENHARIA DE SISTEMAS LTDA</p> </td> <td> <p> </p> <p>00.606.458/0001-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0222015Rn01, nome: ECOPAF, versão: 1.4, código MD-5:</p> <p>7771EB0697B4EFAC888987E50BC4F73E</p> </td> </tr><tr><td> <p> </p> <p>CS Comércio de Informática Ltda</p> </td> <td> <p> </p> <p>07.841.532/0001-09</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0292015, nome: CES_PDV, versão: 4.0, código MD-5:</p> <p>F31602B57C2A5269A5460D7AA7D2B2A5</p> </td> </tr><tr><td> <p> </p> <p>Softise Sistemas Empresariais Ltda</p> </td> <td> <p> </p> <p>02.209.081/0001-60</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0312015, nome: SOFTISE PDV, versão: 1.16, código MD-5:</p> <p>1A050CD88EA95C7A9D80796D751A1787</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MERCODATA ENGENHARIA DE SISTEMAS LTDA | 00.606.458/0001-99 | Laudo de Análise Funcional de PAF-ECF número: IFL0222015Rn01, nome: ECOPAF, versão: 1.4, código MD-5:<br>7771EB0697B4EFAC888987E50BC4F73E |
+| CS Comércio de Informática Ltda | 07.841.532/0001-09 | Laudo de Análise Funcional de PAF-ECF número: IFL0292015, nome: CES\_PDV, versão: 4.0, código MD-5:<br>F31602B57C2A5269A5460D7AA7D2B2A5 |
+| Softise Sistemas Empresariais Ltda | 02.209.081/0001-60 | Laudo de Análise Funcional de PAF-ECF número: IFL0312015, nome: SOFTISE PDV, versão: 1.16, código MD-5:<br>1A050CD88EA95C7A9D80796D751A1787 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

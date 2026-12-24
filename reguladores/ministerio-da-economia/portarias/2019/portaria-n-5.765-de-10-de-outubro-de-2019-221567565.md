@@ -29,7 +29,50 @@ CRISTIANO ROCHA HECKERT
 
 Quadro Demonstrativo das GSISTE distribuídas aos Órgãos Central, Setoriais e Seccionais do Sistema de Serviços Gerais - SISG
 
-<table><tr></tr><tr><td><p>ÓRGÃO</p></td><td><p>QUANTITATIVO DE GSISTE</p></td></tr><tr><td></td><td><p>NÍVEL SUPERIOR</p></td><td><p>NÍVEL INTERMEDIÁRIO</p></td><td><p>NÍVEL AUXILIAR**</p></td><td><p>TOTAL</p></td></tr><tr><td><p>1. Órgão Central*</p></td><td><p>102</p></td><td><p>30</p></td><td><p>8</p></td><td><p>140</p></td></tr><tr><td><p>2. Órgãos Setoriais</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1. Advocacia Geral da União</p></td><td><p>37</p></td><td><p>16</p></td><td><p>5</p></td><td><p>58</p></td></tr><tr><td><p>2.2. Casa Civil/Presidência da República</p></td><td><p>49</p></td><td><p>18</p></td><td><p>5</p></td><td><p>72</p></td></tr><tr><td><p>2.3. Instituto Nacional de Colonização e Reforma agrária</p></td><td><p>12</p></td><td><p>6</p></td><td><p>5</p></td><td><p>23</p></td></tr><tr><td><p>2.4. Fundação Nacional da Saúde</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>2.5. Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>43</p></td><td><p>18</p></td><td><p>5</p></td><td><p>66</p></td></tr><tr><td><p>2.6. Ministério da Cultura</p></td><td><p>16</p></td><td><p>2</p></td><td><p>1</p></td><td><p>19</p></td></tr><tr><td><p>2.7. Instituto Brasileiro de Museus</p></td><td><p>5</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>2.8. Fundação Biblioteca Nacional</p></td><td><p>5</p></td><td><p>1</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>2.9. Fundação Cultural Palmares</p></td><td><p>6</p></td><td><p>1</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>2.10. Fundação Casa de Rui Barbosa</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>2.11. Fundação Nacional de Artes</p></td><td><p>5</p></td><td><p>1</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>2.12. Instituto do Patrimônio Hist. e Art. Nacional</p></td><td><p>11</p></td><td><p>1</p></td><td><p>1</p></td><td><p>13</p></td></tr><tr><td><p>2.13. Ministério da Defesa</p></td><td><p>11</p></td><td><p>7</p></td><td><p>5</p></td><td><p>23</p></td></tr><tr><td><p>2.14. Comando da Aeronáutica</p></td><td><p>9</p></td><td><p>3</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>2.15. Comando do Exército</p></td><td><p>9</p></td><td><p>3</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>2.16. Comando da Marinha</p></td><td><p>9</p></td><td><p>3</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>2.17. Ministério da Educação</p></td><td><p>40</p></td><td><p>15</p></td><td><p>5</p></td><td><p>60</p></td></tr><tr><td><p>2.18. Ministério da Fazenda</p></td><td><p>80</p></td><td><p>32</p></td><td><p>10</p></td><td><p>122</p></td></tr><tr><td><p>2.19. Ministério da Integração Nacional</p></td><td><p>25</p></td><td><p>10</p></td><td><p>5</p></td><td><p>40</p></td></tr><tr><td><p>2.20. Superintendência de Desenvolvimento do Centro-Oeste</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>2.21. Ministério da Justiça e Segurança Pública</p></td><td><p>46</p></td><td><p>20</p></td><td><p>5</p></td><td><p>71</p></td></tr><tr><td><p>2.22. Ministério da Saúde</p></td><td><p>43</p></td><td><p>18</p></td><td><p>5</p></td><td><p>66</p></td></tr><tr><td><p>2.23. Ministério das Cidades</p></td><td><p>20</p></td><td><p>5</p></td><td><p>5</p></td><td><p>30</p></td></tr><tr><td><p>2.24 Ministério das Relações Exteriores</p></td><td><p>17</p></td><td><p>8</p></td><td><p>5</p></td><td><p>30</p></td></tr><tr><td><p>2.25. Fundação Alexandre de Gusmão</p></td><td><p>12</p></td><td><p>3</p></td><td><p>0</p></td><td><p>15</p></td></tr><tr><td><p>2.26. Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>60</p></td><td><p>20</p></td><td><p>10</p></td><td><p>90</p></td></tr><tr><td><p>2.27. Ministério de Minas e Energia</p></td><td><p>15</p></td><td><p>17</p></td><td><p>0</p></td><td><p>32</p></td></tr><tr><td><p>2.28. Ministério do Desenvolvimento Social</p></td><td><p>20</p></td><td><p>5</p></td><td><p>5</p></td><td><p>30</p></td></tr><tr><td><p>2.29. Ministério da Indústria, Comércio Exterior e Serviços</p></td><td><p>26</p></td><td><p>9</p></td><td><p>5</p></td><td><p>40</p></td></tr><tr><td><p>2.30. Ministério do Meio Ambiente</p></td><td><p>25</p></td><td><p>12</p></td><td><p>5</p></td><td><p>42</p></td></tr><tr><td><p>2.31. Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td><p>41</p></td><td><p>42</p></td><td><p>5</p></td><td><p>88</p></td></tr><tr><td><p>2.32. Ministério do Trabalho</p></td><td><p>37</p></td><td><p>16</p></td><td><p>5</p></td><td><p>58</p></td></tr><tr><td><p>2.33. Ministério do Turismo</p></td><td><p>13</p></td><td><p>18</p></td><td><p>0</p></td><td><p>31</p></td></tr><tr><td><p>2.34. Ministério dos Esportes</p></td><td><p>20</p></td><td><p>5</p></td><td><p>5</p></td><td><p>30</p></td></tr><tr><td><p>2.35. Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>32</p></td><td><p>14</p></td><td><p>5</p></td><td><p>51</p></td></tr><tr><td><p>2.36. Superintendência de Previdência Complementar</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>2.37. Superintendência do Desenvolvimento da Amazônia</p></td><td><p>0</p></td><td><p>7</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>2.38. Superintendência do Desenvolvimento do Nordeste</p></td><td><p>0</p></td><td><p>12</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>TOTAL</p></td><td><p>912</p></td><td><p>401</p></td><td><p>123</p></td><td><p>1.436</p></td></tr></table>
+| ÓRGÃO | QUANTITATIVO DE GSISTE |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | NÍVEL SUPERIOR | NÍVEL INTERMEDIÁRIO | NÍVEL AUXILIAR\*\* | TOTAL |
+| 1. Órgão Central\* | 102 | 30 | 8 | 140 |
+| 2. Órgãos Setoriais |  |  |  |  |
+| 2.1. Advocacia Geral da União | 37 | 16 | 5 | 58 |
+| 2.2. Casa Civil/Presidência da República | 49 | 18 | 5 | 72 |
+| 2.3. Instituto Nacional de Colonização e Reforma agrária | 12 | 6 | 5 | 23 |
+| 2.4. Fundação Nacional da Saúde | 3 | 0 | 0 | 3 |
+| 2.5. Ministério da Agricultura, Pecuária e Abastecimento | 43 | 18 | 5 | 66 |
+| 2.6. Ministério da Cultura | 16 | 2 | 1 | 19 |
+| 2.7. Instituto Brasileiro de Museus | 5 | 1 | 0 | 6 |
+| 2.8. Fundação Biblioteca Nacional | 5 | 1 | 1 | 7 |
+| 2.9. Fundação Cultural Palmares | 6 | 1 | 1 | 8 |
+| 2.10. Fundação Casa de Rui Barbosa | 3 | 0 | 0 | 3 |
+| 2.11. Fundação Nacional de Artes | 5 | 1 | 1 | 7 |
+| 2.12. Instituto do Patrimônio Hist. e Art. Nacional | 11 | 1 | 1 | 13 |
+| 2.13. Ministério da Defesa | 11 | 7 | 5 | 23 |
+| 2.14. Comando da Aeronáutica | 9 | 3 | 0 | 12 |
+| 2.15. Comando do Exército | 9 | 3 | 0 | 12 |
+| 2.16. Comando da Marinha | 9 | 3 | 0 | 12 |
+| 2.17. Ministério da Educação | 40 | 15 | 5 | 60 |
+| 2.18. Ministério da Fazenda | 80 | 32 | 10 | 122 |
+| 2.19. Ministério da Integração Nacional | 25 | 10 | 5 | 40 |
+| 2.20. Superintendência de Desenvolvimento do Centro-Oeste | 3 | 0 | 0 | 3 |
+| 2.21. Ministério da Justiça e Segurança Pública | 46 | 20 | 5 | 71 |
+| 2.22. Ministério da Saúde | 43 | 18 | 5 | 66 |
+| 2.23. Ministério das Cidades | 20 | 5 | 5 | 30 |
+| 2.24 Ministério das Relações Exteriores | 17 | 8 | 5 | 30 |
+| 2.25. Fundação Alexandre de Gusmão | 12 | 3 | 0 | 15 |
+| 2.26. Ministério da Ciência, Tecnologia, Inovações e Comunicações | 60 | 20 | 10 | 90 |
+| 2.27. Ministério de Minas e Energia | 15 | 17 | 0 | 32 |
+| 2.28. Ministério do Desenvolvimento Social | 20 | 5 | 5 | 30 |
+| 2.29. Ministério da Indústria, Comércio Exterior e Serviços | 26 | 9 | 5 | 40 |
+| 2.30. Ministério do Meio Ambiente | 25 | 12 | 5 | 42 |
+| 2.31. Ministério do Planejamento, Desenvolvimento e Gestão | 41 | 42 | 5 | 88 |
+| 2.32. Ministério do Trabalho | 37 | 16 | 5 | 58 |
+| 2.33. Ministério do Turismo | 13 | 18 | 0 | 31 |
+| 2.34. Ministério dos Esportes | 20 | 5 | 5 | 30 |
+| 2.35. Ministério dos Transportes, Portos e Aviação Civil | 32 | 14 | 5 | 51 |
+| 2.36. Superintendência de Previdência Complementar | 2 | 2 | 0 | 4 |
+| 2.37. Superintendência do Desenvolvimento da Amazônia | 0 | 7 | 0 | 7 |
+| 2.38. Superintendência do Desenvolvimento do Nordeste | 0 | 12 | 0 | 12 |
+| TOTAL | 912 | 401 | 123 | 1.436 |
 
 \* Quantitativo máximo de servidores aos quais poderá ser concedida GSISTE no órgão central, incluídos servidores no Gabinete do Ministro e na Secretaria-Executiva do Ministério ao qual o órgão central esteja vinculado, conforme o Anexo III do Decreto nº 9.058, de 2017.
 

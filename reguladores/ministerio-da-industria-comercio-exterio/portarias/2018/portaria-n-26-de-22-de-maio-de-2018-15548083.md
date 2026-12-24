@@ -29,7 +29,43 @@ LISTA DE ENTIDADES HABILITADAS PELA SECEX A EMITIR
 
 CERTIFICADOS DE ORIGEM DITITAL (COD)
 
-<table><tr></tr><tr><td><p>Código da Entidade</p></td><td><p>Nome</p></td><td><p>Países para os quais as Entidades estão Habilitadas a Emitir COD (*)</p></td></tr><tr><td><p>002</p></td><td><p>Associação Comercial de Santos</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>003</p></td><td><p>Associação Comercial do Paraná</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>007</p></td><td><p>Confederação das Associações Comerciais e Empresariais do Brasil</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>010</p></td><td><p>Federação das Associações Comerciais e Empresariais da Bahia</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>012</p></td><td><p>Federação das Associações Comerciais do Estado de São Paulo</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>015</p></td><td><p>Federação das Associações Comerciais e de Serviços do Rio Grande do Sul</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>019</p></td><td><p>Federação das Associações Comerciais e Empresariais do Estado do Paraná</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>028</p></td><td><p>Federação das Associações Empresariais de Santa Catarina</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>031</p></td><td><p>Federação das Indústrias do Distrito Federal</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>032</p></td><td><p>Federação das Indústrias do Estado da Bahia</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>034</p></td><td><p>Federação das Indústrias do Estado de Alagoas</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>035</p></td><td><p>Federação das Indústrias do Estado de Goiás</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>036</p></td><td><p>Federação das Indústrias do Estado de Minas Gerais</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>037</p></td><td><p>Federação das Indústrias do Estado de Pernambuco</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>039</p></td><td><p>Federação das Indústrias do Estado de Roraima</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>040</p></td><td><p>Federação das Indústrias do Estado de Santa Catarina</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>041</p></td><td><p>Federação das Indústrias do Estado de São Paulo</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>042</p></td><td><p>Federação das Indústrias do Estado de Sergipe</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>044</p></td><td><p>Federação das Indústrias do Estado do Amazonas</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>045</p></td><td><p>Federação das Indústrias do Estado do Ceará</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>046</p></td><td><p>Federação das Indústrias do Estado do Espírito Santo</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>048</p></td><td><p>Federação das Indústrias do Estado de Mato Grosso</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>049</p></td><td><p>Federação das Indústrias do Estado de Mato Grosso do Sul</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>050</p></td><td><p>Federação das Indústrias do Estado do Pará</p></td><td><p>Uruguai</p></td></tr><tr><td><p>051</p></td><td><p>Federação das Indústrias do Estado do Paraná</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>053</p></td><td><p>Federação das Indústrias do Estado do Rio de Janeiro</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>055</p></td><td><p>Federação das Indústrias do Estado do Rio Grande do Sul</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>057</p></td><td><p>Federação do Comércio de Bens e de Serviços do Estado do Rio Grande do Sul</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>058</p></td><td><p>Federação do Comércio de Bens, Serviços e Turismo do Amazonas</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>061</p></td><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado de São Paulo</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>062</p></td><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado de Minas Gerais</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>069</p></td><td><p>Federação do Comércio de Bens, Serviços e Turismo de Santa Catarina</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>074</p></td><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado do Espírito Santo</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>082</p></td><td><p>Federação do Comércio de Bens, Serviços e Turismo do Paraná</p></td><td><p>Argentina e Uruguai</p></td></tr><tr><td><p>085</p></td><td><p>Associação Comercial da Bahia</p></td><td><p>Argentina e Uruguai</p></td></tr></table>
+| Código da Entidade | Nome | Países para os quais as Entidades estão Habilitadas a Emitir COD (\*) |
+| --- | --- | --- |
+| 002 | Associação Comercial de Santos | Argentina e Uruguai |
+| 003 | Associação Comercial do Paraná | Argentina e Uruguai |
+| 007 | Confederação das Associações Comerciais e Empresariais do Brasil | Argentina e Uruguai |
+| 010 | Federação das Associações Comerciais e Empresariais da Bahia | Argentina e Uruguai |
+| 012 | Federação das Associações Comerciais do Estado de São Paulo | Argentina e Uruguai |
+| 015 | Federação das Associações Comerciais e de Serviços do Rio Grande do Sul | Argentina e Uruguai |
+| 019 | Federação das Associações Comerciais e Empresariais do Estado do Paraná | Argentina e Uruguai |
+| 028 | Federação das Associações Empresariais de Santa Catarina | Argentina e Uruguai |
+| 031 | Federação das Indústrias do Distrito Federal | Argentina e Uruguai |
+| 032 | Federação das Indústrias do Estado da Bahia | Argentina e Uruguai |
+| 034 | Federação das Indústrias do Estado de Alagoas | Argentina e Uruguai |
+| 035 | Federação das Indústrias do Estado de Goiás | Argentina e Uruguai |
+| 036 | Federação das Indústrias do Estado de Minas Gerais | Argentina e Uruguai |
+| 037 | Federação das Indústrias do Estado de Pernambuco | Argentina e Uruguai |
+| 039 | Federação das Indústrias do Estado de Roraima | Argentina e Uruguai |
+| 040 | Federação das Indústrias do Estado de Santa Catarina | Argentina e Uruguai |
+| 041 | Federação das Indústrias do Estado de São Paulo | Argentina e Uruguai |
+| 042 | Federação das Indústrias do Estado de Sergipe | Argentina e Uruguai |
+| 044 | Federação das Indústrias do Estado do Amazonas | Argentina e Uruguai |
+| 045 | Federação das Indústrias do Estado do Ceará | Argentina e Uruguai |
+| 046 | Federação das Indústrias do Estado do Espírito Santo | Argentina e Uruguai |
+| 048 | Federação das Indústrias do Estado de Mato Grosso | Argentina e Uruguai |
+| 049 | Federação das Indústrias do Estado de Mato Grosso do Sul | Argentina e Uruguai |
+| 050 | Federação das Indústrias do Estado do Pará | Uruguai |
+| 051 | Federação das Indústrias do Estado do Paraná | Argentina e Uruguai |
+| 053 | Federação das Indústrias do Estado do Rio de Janeiro | Argentina e Uruguai |
+| 055 | Federação das Indústrias do Estado do Rio Grande do Sul | Argentina e Uruguai |
+| 057 | Federação do Comércio de Bens e de Serviços do Estado do Rio Grande do Sul | Argentina e Uruguai |
+| 058 | Federação do Comércio de Bens, Serviços e Turismo do Amazonas | Argentina e Uruguai |
+| 061 | Federação do Comércio de Bens, Serviços e Turismo do Estado de São Paulo | Argentina e Uruguai |
+| 062 | Federação do Comércio de Bens, Serviços e Turismo do Estado de Minas Gerais | Argentina e Uruguai |
+| 069 | Federação do Comércio de Bens, Serviços e Turismo de Santa Catarina | Argentina e Uruguai |
+| 074 | Federação do Comércio de Bens, Serviços e Turismo do Estado do Espírito Santo | Argentina e Uruguai |
+| 082 | Federação do Comércio de Bens, Serviços e Turismo do Paraná | Argentina e Uruguai |
+| 085 | Associação Comercial da Bahia | Argentina e Uruguai |
 
 (\*) Argentina: ACE 14 e ACE 18
 

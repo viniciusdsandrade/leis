@@ -59,4 +59,10 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 Anexo Único
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade Gestora</p></td><td rowspan="1" colspan="1"><p>Equipe de Fiscalização</p></td><td rowspan="1" colspan="1"><p>Estrutura Regimental</p></td></tr><tr><td rowspan="1" colspan="1"><p>DECEX/Rio de Janeiro</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA1</p></td><td rowspan="1" colspan="1"><p>EFA1/DECEX</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA2</p></td><td rowspan="1" colspan="1"><p>EFA2/DECEX</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA3</p></td><td rowspan="1" colspan="1"><p>SEFIA/ALF/GIG</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA4</p></td><td rowspan="1" colspan="1"><p>SAFIA/ALF/RJO</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA5</p></td><td rowspan="1" colspan="1"><p>SAFIA/ALF/VIT</p></td></tr></table>
+| Unidade Gestora | Equipe de Fiscalização | Estrutura Regimental |
+| --- | --- | --- |
+| DECEX/Rio de Janeiro | EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA1 | EFA1/DECEX |
+|  | EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA2 | EFA2/DECEX |
+|  | EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA3 | SEFIA/ALF/GIG |
+|  | EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA4 | SAFIA/ALF/RJO |
+|  | EQUIPE DE FISCALIZAÇÃO ADUANEIRA - EFA5 | SAFIA/ALF/VIT |

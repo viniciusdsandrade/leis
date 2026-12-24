@@ -23,7 +23,10 @@ A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUAÇÃO SUPERIOR SUBSTITUTA, no 
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>      <td rowspan="1" colspan="1"><p>Tipo (Concessão/Renovação)</p></td>      <td rowspan="1" colspan="1"><p>Período de Certificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>00.300.881/0001-66</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO CHANCE</p><p>INTERNACIONAL</p></td>      <td rowspan="1" colspan="1"><p>Campinas/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.028537/2018-77</p></td>      <td rowspan="1" colspan="1"><p>104/2021</p></td>      <td rowspan="1" colspan="1"><p>Concessão</p></td>      <td rowspan="1" colspan="1"><p>3 (três) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>78.624.202/0001-00</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO FILADELFIA</p><p>DE LONDRINA</p></td>      <td rowspan="1" colspan="1"><p>Londrina/</p><p>PR</p></td>      <td rowspan="1" colspan="1"><p>23000.023951/2015-47</p></td>      <td rowspan="1" colspan="1"><p>609/2021</p></td>      <td rowspan="1" colspan="1"><p>Concessão</p></td>      <td rowspan="1" colspan="1"><p>3 (três) anos</p></td>     </tr>    </tbody>   </table>
+|  | CNPJ | Nome da Entidade | Local | Nº do Processo | Nota Técnica | Tipo (Concessão/Renovação) | Período de Certificação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 00.300.881/0001-66 | ASSOCIACAO CHANCE<br>INTERNACIONAL | Campinas/SP | 23000.028537/2018-77 | 104/2021 | Concessão | 3 (três) anos |
+| 2 | 78.624.202/0001-00 | INSTITUTO FILADELFIA<br>DE LONDRINA | Londrina/<br>PR | 23000.023951/2015-47 | 609/2021 | Concessão | 3 (três) anos |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação
 

@@ -43,4 +43,149 @@ GERALDO JOSÉ DA CAMARA FERREIRA DE MELO FILHO
 
 ## ANEXO I — QUADRO DE CARGOS E FUNÇÕES - INCRA
 
-<table><tr></tr><tr><td><p>QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA</p></td><td></td><td></td><td></td></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/ FUNÇÃO Nº</p></td><td><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td><p>DAS/FCPE/FG</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Presidente</p></td><td><p>DAS 101.6</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Diretor de Programa</p></td><td><p>DAS 103.5</p></td></tr><tr><td></td><td><p>4</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>GABINETE</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe de Divisão</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria de Comunicação Social</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Assessoria Parlamentar</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Ouvidoria</p></td><td><p>1</p></td><td><p>Ouvidor</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>CÂMARA DE CONCILIAÇÃO AGRÁRIA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DIRETORIA DE GESTÃO ESTRATÉGICA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Planejamento Estratégico</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Monitoramento e Avaliação da Gestão</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DIRETORIA DE GESTÃO</p><p>OPERACIONAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td></td><td><p>5</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Administração e Serviços Gerais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>4</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Orçamento e Finanças</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Contabilidade</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>3</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>3</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Tecnologia e Gestão da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>PROCURADORIA FEDERAL ESPECIALIZADA</p></td><td><p>1</p></td><td><p>Procurador-Chefe</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Subprocurador-Chefe</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral Agrária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Orientação ao Contencioso Judicial</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Assuntos Jurídicos Administrativos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral Jurídica de Regularização Fundiária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>AUDITORIA INTERNA</p></td><td><p>1</p></td><td><p>Auditor-Chefe</p></td><td><p>FCPE 101.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>CORREGEDORIA-GERAL</p></td><td><p>1</p></td><td><p>Corregedor-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Serviço</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DIRETORIA DE GOVERNANÇA FUNDIÁRIA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Cadastro Rural</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Cartografia</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Regularização Fundiária</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Regularização de Territórios Quilombolas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>3</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>DIRETORIA DE DESENVOLVIMENTO E CONSOLIDAÇÃO DE PROJETOS DE ASSENTAMENTO</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Implantação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>2</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Infraestrutura</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Desenvolvimento de Assentamentos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL</p></td><td><p>10</p></td><td><p>Superintendente Regional</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL</p></td><td><p>19</p></td><td><p>Superintendente Regional</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td><p>16</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td></td><td><p>5</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td></td><td><p>64</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>20</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td><p>58</p></td><td></td><td><p>FG-1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>PROCURADORIA REGIONAL</p></td><td><p>29</p></td><td><p>Chefe de Procuradoria Regional</p></td><td><p>FCPE 101.2</p></td></tr><tr><td></td><td><p>17</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td></td><td><p>6</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Divisão</p></td><td><p>87</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>87</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>UNIDADES AVANÇADAS</p></td><td><p>33</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>UNIDADES AVANÇADAS</p></td><td><p>11</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>UNIDADE AVANÇADA ESPECIAL</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr></table>
+| QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA |  |  |  |
+| --- | --- | --- | --- |
+| UNIDADE | CARGO/ FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | DAS/FCPE/FG |
+|  | 1 | Presidente | DAS 101.6 |
+|  | 1 | Diretor de Programa | DAS 103.5 |
+|  | 4 | Assessor | DAS 102.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+|  | 2 | Assistente | DAS 102.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+| GABINETE | 1 | Chefe de Gabinete | FCPE 101.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe de Divisão | DAS 101.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Assessoria de Comunicação Social | 1 | Chefe de Assessoria | DAS 101.4 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Assessoria Parlamentar | 1 | Chefe de Assessoria | DAS 101.4 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Ouvidoria | 1 | Ouvidor | DAS 101.4 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| CÂMARA DE CONCILIAÇÃO AGRÁRIA | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| DIRETORIA DE GESTÃO ESTRATÉGICA | 1 | Diretor | DAS 101.5 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Planejamento Estratégico | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Monitoramento e Avaliação da Gestão | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 3 | Chefe | FCPE 101.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| DIRETORIA DE GESTÃO<br>OPERACIONAL | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 3 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 5 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Administração e Serviços Gerais | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 3 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Orçamento e Finanças | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 3 | Chefe | FCPE 101.2 |
+| Serviço | 1 | Chefe | FCPE 101.1 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+|  | 2 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Contabilidade | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 3 | Chefe | FCPE 101.2 |
+|  | 3 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Tecnologia e Gestão da Informação | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 1 | Chefe | FCPE 101.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| PROCURADORIA FEDERAL ESPECIALIZADA | 1 | Procurador-Chefe | DAS 101.5 |
+|  | 1 | Subprocurador-Chefe | FCPE 101.4 |
+|  | 2 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 2 | Assistente Técnico | DAS 102.1 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Coordenação-Geral Agrária | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Orientação ao Contencioso Judicial | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Assuntos Jurídicos Administrativos | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral Jurídica de Regularização Fundiária | 1 | Coordenador-Geral | FCPE 102.2 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| AUDITORIA INTERNA | 1 | Auditor-Chefe | FCPE 101.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+| CORREGEDORIA-GERAL | 1 | Corregedor-Geral | FCPE 101.4 |
+| Serviço | 1 | Chefe | FCPE 101.1 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente | FCPE 102.2 |
+| DIRETORIA DE GOVERNANÇA FUNDIÁRIA | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | FCPE 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Cadastro Rural | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+|  | 1 | Chefe | DAS 101.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Cartografia | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Regularização Fundiária | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Regularização de Territórios Quilombolas | 1 | Coordenador-Geral | DAS 101.4 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+|  | 3 | Assistente Técnico | FCPE 102.1 |
+| DIRETORIA DE DESENVOLVIMENTO E CONSOLIDAÇÃO DE PROJETOS DE ASSENTAMENTO | 1 | Diretor | DAS 101.5 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Implantação | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão | 2 | Chefe | DAS 101.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Infraestrutura | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Coordenação-Geral de Desenvolvimento de Assentamentos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| SUPERINTENDÊNCIA REGIONAL | 10 | Superintendente Regional | FCPE 101.4 |
+| SUPERINTENDÊNCIA REGIONAL | 19 | Superintendente Regional | DAS 101.4 |
+|  | 16 | Assistente | FCPE 102.2 |
+|  | 5 | Assistente | DAS 102.2 |
+|  | 64 | Assistente Técnico | FCPE 102.1 |
+|  | 20 | Assistente Técnico | DAS 102.1 |
+|  | 58 |  | FG-1 |
+| PROCURADORIA REGIONAL | 29 | Chefe de Procuradoria Regional | FCPE 101.2 |
+|  | 17 | Assistente Técnico | FCPE 102.1 |
+|  | 6 | Assistente Técnico | DAS 102.1 |
+| Divisão | 87 | Chefe | FCPE 101.2 |
+| Serviço | 87 | Chefe | FCPE 101.1 |
+| UNIDADES AVANÇADAS | 33 | Chefe | FCPE 101.1 |
+| UNIDADES AVANÇADAS | 11 | Chefe | DAS 101.1 |
+| UNIDADE AVANÇADA ESPECIAL | 2 | Chefe | FCPE 101.2 |
+| Serviço | 2 | Chefe | FCPE 101.1 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |

@@ -19,6 +19,436 @@ PORTARIA Nº 9, DE 16 DE JANEIRO DE 2020
 
 O Coordenador de Política de Classificação Indicativa Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Filme: UM NATAL INESPERADO (A CHRISTMAS DETOUR, Canadá - 2015)</p></td></tr><tr><td><p>Produtor(es): Ron Oliver</p></td></tr><tr><td><p>Diretor(es): Ron Oliver</p></td></tr><tr><td><p>Distribuidor(es): DISNEY - BUENA VISTA INTERNATIONAL, INC.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Comédia</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Contém: Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08000.040980/2018-22</p></td></tr><tr><td><p>Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p></td></tr><tr><td></td></tr><tr><td><p>Filme: O APLICATIVO (THE APP, Itália - 2019)</p></td></tr><tr><td><p>Diretor(es): Elisa Fukas</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Nudez e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.000021/2020-18</p></td></tr><tr><td></td></tr><tr><td><p>Filme: VIVER DUAS VEZES (VIVIR DOS VECES, Espanha - 2020)</p></td></tr><tr><td><p>Diretor(es): Maria Ripoll</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Comédia</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Drogas Lícitas e Temas Sensíveis</p></td></tr><tr><td><p>Processo: 08017.000025/2020-98</p></td></tr><tr><td></td></tr><tr><td><p>Filme: CAÍDO DO CÉU (COMO CAÍDO DEL CIELO, México - 2019)</p></td></tr><tr><td><p>Diretor(es): Pepe Bojórquez</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Romance</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência , Conteúdo Sexual e Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.000026/2020-32</p></td></tr><tr><td></td></tr><tr><td><p>Filme: PROIBIDO NASCER NO PARAÍSO (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Sambaqui Cultural</p></td></tr><tr><td><p>Diretor(es): Joana Nin</p></td></tr><tr><td><p>Distribuidor(es): BOULEVARD FILMES</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Contém: Temas Sensíveis</p></td></tr><tr><td><p>Processo: 08017.000030/2020-09</p></td></tr><tr><td><p>Requerente: SAMBAQUI CULTURAL CINE VÍDEO LTDA. ME</p></td></tr><tr><td></td></tr><tr><td><p>Filme: A HISTÓRIA REAL DE UM ASSASSINO FALSO (TRUE MEMOIRS OF AN INTERNATIONAL ASSASSIN, Estados Unidos da América - 2016)</p></td></tr><tr><td><p>Diretor(es): Jeff Wadlow</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Ação</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000040/2020-36</p></td></tr><tr><td></td></tr><tr><td><p>Filme: FRANKIE (França / Portugal - 2019)</p></td></tr><tr><td><p>Produtor(es): Saïd Ben Saïd &amp; Michel Merkt</p></td></tr><tr><td><p>Diretor(es): Ira Sachs</p></td></tr><tr><td><p>Distribuidor(es): SM Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual , Drogas Lícitas e Temas Sensíveis</p></td></tr><tr><td><p>Processo: 08017.000043/2020-70</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: QUEM ME AMA, ME SEGUE! (QUI M`AIME ME SUIVE!, França - 2019)</p></td></tr><tr><td><p>Diretor(es): Jose Alcala</p></td></tr><tr><td><p>Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama/Romance</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência</p></td></tr><tr><td><p>Processo: 08017.000044/2020-14</p></td></tr><tr><td><p>Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP</p></td></tr><tr><td></td></tr><tr><td><p>Filme: QUEM ME AMA, ME SEGUE! (QUI M`AIME ME SUIVE!, França - 2019)</p></td></tr><tr><td><p>Diretor(es): Jose Alcala</p></td></tr><tr><td><p>Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama/Romance</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.000045/2020-69</p></td></tr><tr><td><p>Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: AVES DE RAPINA - ARLEQUINA E SUA EMANCIPAÇÃO FANTABULOSA - TR 2F5 (BIRDS OF PREY - AND THE FANTABULOUS EMANCIPATION OF ONE HARLEY QUINN, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Produtor(es): Margot Robbie/Walter Hamada/Geoff Johns/Sue Kroll/Hans Ritter/Bryan Unkeless</p></td></tr><tr><td><p>Diretor(es): Cathy Yan</p></td></tr><tr><td><p>Distribuidor(es): Warner Bros. (South), Inc.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Aventura/Ação</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000051/2020-16</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: ENQUANTO ESTIVERMOS JUNTOS (I STILL BELIEVE, Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Kevin Downes</p></td></tr><tr><td><p>Diretor(es): Andrew Erwin/Jon Erwin</p></td></tr><tr><td><p>Distribuidor(es): SM Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Contém: Temas Sensíveis</p></td></tr><tr><td><p>Processo: 08017.000052/2020-61</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: BRAHMS: BONECO DO MAL II (BRAHMS: THE BOY, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Produtor(es): STXFilms/Lakeshore Entertainment</p></td></tr><tr><td><p>Diretor(es): William Brent Bell</p></td></tr><tr><td><p>Distribuidor(es): GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Suspense/Terror</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência e Medo</p></td></tr><tr><td><p>Processo: 08017.000063/2020-41</p></td></tr><tr><td><p>Requerente: GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: VOU NADAR ATÉ VOCÊ (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Coração da Selva</p></td></tr><tr><td><p>Diretor(es): Klaus Mitteldorf</p></td></tr><tr><td><p>Distribuidor(es): ELO AUDIO VISUAL SERVIÇOS LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.000078/2020-17</p></td></tr><tr><td><p>Requerente: ELO AUDIO VISUAL SERVIÇOS LTDA.</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: MORBIUS (Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Louise Rosner</p></td></tr><tr><td><p>Diretor(es): Daniel Espinosa</p></td></tr><tr><td><p>Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Drama/Ação</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência</p></td></tr><tr><td><p>Processo: 08017.000080/2020-88</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: MEU NOME É SARA (MY NAME IS SARA, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Diretor(es): Steven Oritt</p></td></tr><tr><td><p>Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Violência e Temas Sensíveis</p></td></tr><tr><td><p>Processo: 08017.000090/2020-13</p></td></tr><tr><td><p>Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: MAGNATAS DO CRIME (THE GENTLEMEN, Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Guy Ritchie/Ivan Atkinson/Bill Block</p></td></tr><tr><td><p>Diretor(es): Guy Ritchie</p></td></tr><tr><td><p>Distribuidor(es): SM Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Comédia/Ação/Policial</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Drogas e Violência</p></td></tr><tr><td><p>Processo: 08017.000093/2020-57</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Série: JOGO DE ESPIÕES (WHISKEY CAVALIER, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Produtor(es): David Hemingson</p></td></tr><tr><td><p>Diretor(es): David Hemingson</p></td></tr><tr><td><p>Distribuidor(es): WARNER BROS INTERNATIONAL TELEVISION DISTRIBUTION, INC.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Ação</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Recomenda-se sua exibição a partir das 21 horas</p></td></tr><tr><td><p>Contém: Drogas , Violência e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001535/2019-49</p></td></tr><tr><td><p>Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p></td></tr><tr><td></td></tr><tr><td><p>Especial: ROBERTO CARLOS - ALÉM DO HORIZONTE (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Central Globo de Produção</p></td></tr><tr><td><p>Diretor(es): LP Simonetti/Mario Meirelles</p></td></tr><tr><td><p>Distribuidor(es): Globo Comunicação e Participações S/A</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Musical</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.001731/2019-13</p></td></tr><tr><td><p>Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p></td></tr><tr><td></td></tr><tr><td><p>Série: TAINÁ E OS GUARDIÕES DA AMAZÔNIA (Brasil - 2018)</p></td></tr><tr><td><p>Produtor(es): Sincrocine - Produções Cinematográficas Ltda</p></td></tr><tr><td><p>Diretor(es): André Forni</p></td></tr><tr><td><p>Distribuidor(es): SINCROCINE - PRODUÇÕES CINEMATOGRÁFICAS LTDA</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Animação</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.001747/2019-26</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Programa: O FIGURANTE (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Rádio e Televisão Record S/A / Casablanca</p></td></tr><tr><td><p>Diretor(es): Ivan Zettel</p></td></tr><tr><td><p>Distribuidor(es): Rádio e Televisão Record S/A.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Recomenda-se sua exibição a partir das vinte horas</p></td></tr><tr><td><p>Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001761/2019-20</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Show Musical: AMIGOS - A HISTÓRIA CONTINUA (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Central Globo de Produção</p></td></tr><tr><td><p>Diretor(es): LP Simonetti/Mario Meirelles</p></td></tr><tr><td><p>Distribuidor(es): Globo Comunicação e Participações S/A</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Musical</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Contém: Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.001782/2019-45</p></td></tr><tr><td><p>Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p></td></tr><tr><td></td></tr><tr><td><p>Filme: OS ÓRFÃOS (THE TURNING, Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Amblin Entertainment/Vertigo Enterainment</p></td></tr><tr><td><p>Diretor(es): Floria Sigismondi</p></td></tr><tr><td><p>Distribuidor(es): UNIVERSAL PICTURES INTERNATIONAL BRAZIL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama/Suspense/Terror</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Violência , Medo e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.001836/2019-72</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Exibição de celebração religiosa: MISSA DE NATAL (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Arautos do Evangelho</p></td></tr><tr><td><p>Diretor(es): Fabio Sanches Marques</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Celebração Religiosa</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.001966/2019-13</p></td></tr><tr><td><p>Requerente: TV ÔMEGA LTDA</p></td></tr></table>
+Filme: UM NATAL INESPERADO (A CHRISTMAS DETOUR, Canadá - 2015)
+
+Produtor(es): Ron Oliver
+
+Diretor(es): Ron Oliver
+
+Distribuidor(es): DISNEY - BUENA VISTA INTERNATIONAL, INC.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Comédia
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Drogas Lícitas
+
+Processo: 08000.040980/2018-22
+
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
+
+Filme: O APLICATIVO (THE APP, Itália - 2019)
+
+Diretor(es): Elisa Fukas
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Nudez e Conteúdo Sexual
+
+Processo: 08017.000021/2020-18
+
+Filme: VIVER DUAS VEZES (VIVIR DOS VECES, Espanha - 2020)
+
+Diretor(es): Maria Ripoll
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Comédia
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Drogas Lícitas e Temas Sensíveis
+
+Processo: 08017.000025/2020-98
+
+Filme: CAÍDO DO CÉU (COMO CAÍDO DEL CIELO, México - 2019)
+
+Diretor(es): Pepe Bojórquez
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Romance
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência , Conteúdo Sexual e Drogas Lícitas
+
+Processo: 08017.000026/2020-32
+
+Filme: PROIBIDO NASCER NO PARAÍSO (Brasil - 2019)
+
+Produtor(es): Sambaqui Cultural
+
+Diretor(es): Joana Nin
+
+Distribuidor(es): BOULEVARD FILMES
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: livre
+
+Contém: Temas Sensíveis
+
+Processo: 08017.000030/2020-09
+
+Requerente: SAMBAQUI CULTURAL CINE VÍDEO LTDA. ME
+
+Filme: A HISTÓRIA REAL DE UM ASSASSINO FALSO (TRUE MEMOIRS OF AN INTERNATIONAL ASSASSIN, Estados Unidos da América - 2016)
+
+Diretor(es): Jeff Wadlow
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Ação
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas , Violência e Linguagem Imprópria
+
+Processo: 08017.000040/2020-36
+
+Filme: FRANKIE (França / Portugal - 2019)
+
+Produtor(es): Saïd Ben Saïd &amp; Michel Merkt
+
+Diretor(es): Ira Sachs
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Conteúdo Sexual , Drogas Lícitas e Temas Sensíveis
+
+Processo: 08017.000043/2020-70
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: QUEM ME AMA, ME SEGUE! (QUI M\`AIME ME SUIVE!, França - 2019)
+
+Diretor(es): Jose Alcala
+
+Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama/Romance
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência
+
+Processo: 08017.000044/2020-14
+
+Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP
+
+Filme: QUEM ME AMA, ME SEGUE! (QUI M\`AIME ME SUIVE!, França - 2019)
+
+Diretor(es): Jose Alcala
+
+Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama/Romance
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Drogas , Violência e Conteúdo Sexual
+
+Processo: 08017.000045/2020-69
+
+Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP
+
+Trailer: AVES DE RAPINA - ARLEQUINA E SUA EMANCIPAÇÃO FANTABULOSA - TR 2F5 (BIRDS OF PREY - AND THE FANTABULOUS EMANCIPATION OF ONE HARLEY QUINN, Estados Unidos da América - 2019)
+
+Produtor(es): Margot Robbie/Walter Hamada/Geoff Johns/Sue Kroll/Hans Ritter/Bryan Unkeless
+
+Diretor(es): Cathy Yan
+
+Distribuidor(es): Warner Bros. (South), Inc.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Aventura/Ação
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000051/2020-16
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: ENQUANTO ESTIVERMOS JUNTOS (I STILL BELIEVE, Estados Unidos da América - 2020)
+
+Produtor(es): Kevin Downes
+
+Diretor(es): Andrew Erwin/Jon Erwin
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama
+
+Classificação Atribuída: livre
+
+Contém: Temas Sensíveis
+
+Processo: 08017.000052/2020-61
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: BRAHMS: BONECO DO MAL II (BRAHMS: THE BOY, Estados Unidos da América - 2019)
+
+Produtor(es): STXFilms/Lakeshore Entertainment
+
+Diretor(es): William Brent Bell
+
+Distribuidor(es): GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência e Medo
+
+Processo: 08017.000063/2020-41
+
+Requerente: GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.
+
+Trailer: VOU NADAR ATÉ VOCÊ (Brasil - 2019)
+
+Produtor(es): Coração da Selva
+
+Diretor(es): Klaus Mitteldorf
+
+Distribuidor(es): ELO AUDIO VISUAL SERVIÇOS LTDA.
+
+Classificação Pretendida: livre
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Conteúdo Sexual
+
+Processo: 08017.000078/2020-17
+
+Requerente: ELO AUDIO VISUAL SERVIÇOS LTDA.
+
+Trailer: MORBIUS (Estados Unidos da América - 2020)
+
+Produtor(es): Louise Rosner
+
+Diretor(es): Daniel Espinosa
+
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama/Ação
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência
+
+Processo: 08017.000080/2020-88
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: MEU NOME É SARA (MY NAME IS SARA, Estados Unidos da América - 2019)
+
+Diretor(es): Steven Oritt
+
+Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência e Temas Sensíveis
+
+Processo: 08017.000090/2020-13
+
+Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP
+
+Trailer: MAGNATAS DO CRIME (THE GENTLEMEN, Estados Unidos da América - 2020)
+
+Produtor(es): Guy Ritchie/Ivan Atkinson/Bill Block
+
+Diretor(es): Guy Ritchie
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Comédia/Ação/Policial
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Drogas e Violência
+
+Processo: 08017.000093/2020-57
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Série: JOGO DE ESPIÕES (WHISKEY CAVALIER, Estados Unidos da América - 2019)
+
+Produtor(es): David Hemingson
+
+Diretor(es): David Hemingson
+
+Distribuidor(es): WARNER BROS INTERNATIONAL TELEVISION DISTRIBUTION, INC.
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Ação
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das 21 horas
+
+Contém: Drogas , Violência e Linguagem Imprópria
+
+Processo: 08017.001535/2019-49
+
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
+
+Especial: ROBERTO CARLOS - ALÉM DO HORIZONTE (Brasil - 2019)
+
+Produtor(es): Central Globo de Produção
+
+Diretor(es): LP Simonetti/Mario Meirelles
+
+Distribuidor(es): Globo Comunicação e Participações S/A
+
+Classificação Pretendida: livre
+
+Gênero: Musical
+
+Classificação Atribuída: livre
+
+Processo: 08017.001731/2019-13
+
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
+
+Série: TAINÁ E OS GUARDIÕES DA AMAZÔNIA (Brasil - 2018)
+
+Produtor(es): Sincrocine - Produções Cinematográficas Ltda
+
+Diretor(es): André Forni
+
+Distribuidor(es): SINCROCINE - PRODUÇÕES CINEMATOGRÁFICAS LTDA
+
+Classificação Pretendida: livre
+
+Gênero: Animação
+
+Classificação Atribuída: livre
+
+Processo: 08017.001747/2019-26
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Programa: O FIGURANTE (Brasil - 2019)
+
+Produtor(es): Rádio e Televisão Record S/A / Casablanca
+
+Diretor(es): Ivan Zettel
+
+Distribuidor(es): Rádio e Televisão Record S/A.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das vinte horas
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.001761/2019-20
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Show Musical: AMIGOS - A HISTÓRIA CONTINUA (Brasil - 2019)
+
+Produtor(es): Central Globo de Produção
+
+Diretor(es): LP Simonetti/Mario Meirelles
+
+Distribuidor(es): Globo Comunicação e Participações S/A
+
+Classificação Pretendida: livre
+
+Gênero: Musical
+
+Classificação Atribuída: livre
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001782/2019-45
+
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
+
+Filme: OS ÓRFÃOS (THE TURNING, Estados Unidos da América - 2020)
+
+Produtor(es): Amblin Entertainment/Vertigo Enterainment
+
+Diretor(es): Floria Sigismondi
+
+Distribuidor(es): UNIVERSAL PICTURES INTERNATIONAL BRAZIL LTDA.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama/Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência , Medo e Conteúdo Sexual
+
+Processo: 08017.001836/2019-72
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Exibição de celebração religiosa: MISSA DE NATAL (Brasil - 2019)
+
+Produtor(es): Arautos do Evangelho
+
+Diretor(es): Fabio Sanches Marques
+
+Classificação Pretendida: livre
+
+Gênero: Celebração Religiosa
+
+Classificação Atribuída: livre
+
+Processo: 08017.001966/2019-13
+
+Requerente: TV ÔMEGA LTDA
 
 EDUARDO DE ARAÚJO NEPOMUCENO

@@ -31,8 +31,16 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>185565</p></td><td><p>26ª Festitalia - Blumenau - SC</p></td><td><p>Fred Duerk Wacholz</p></td><td><p>Apresentações artísticas e culturais de grupos de danças folclóricas, bandas típicas italianas e grupos de canto-coral.</p></td><td><p>157.894,74</p></td></tr><tr><td><p>186153</p></td><td><p>Mashallah</p></td><td><p>ID Marketing Cultural Promoções e Eventos LTDA</p></td><td><p>Um livro de fotografia e arte que retrata o poder das mulheres em diversas culturas.</p></td><td><p>298.795,12</p></td></tr><tr><td><p>185062</p></td><td><p>Disco Mariana Aydar - Veia Nordestina</p></td><td><p>LFMAISC Produções Artísticas LTDA</p></td><td><p>Um projeto dedicado à música nordestina e ao empoderamento feminino no universo do forró.</p></td><td><p>160.000,00</p></td></tr><tr><td><p>177170</p></td><td><p>Museu Catavento Plano Anual de Atividades 2018</p></td><td><p>Catavento Cultural e Educacional</p></td><td><p>Dar continuidade, no ano de 2018, às atividades regulares do Museu Catavento - Espaço Cultural de Ciência: a visitação ao acervo.</p></td><td><p>580.000,00</p></td></tr><tr><td><p>153500</p></td><td><p>Desfile da Acadêmicos do Grande Rio 2016</p></td><td><p>G.R.E.S. Acadêmicos do Grande Rio</p></td><td><p>Produzir o desfile do Grêmio Recreativo Escola de Samba Acadêmicos do Grande Rio no Carnaval Carioca 2016.</p></td><td><p>1.131.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 185565 | 26ª Festitalia - Blumenau - SC | Fred Duerk Wacholz | Apresentações artísticas e culturais de grupos de danças folclóricas, bandas típicas italianas e grupos de canto-coral. | 157.894,74 |
+| 186153 | Mashallah | ID Marketing Cultural Promoções e Eventos LTDA | Um livro de fotografia e arte que retrata o poder das mulheres em diversas culturas. | 298.795,12 |
+| 185062 | Disco Mariana Aydar - Veia Nordestina | LFMAISC Produções Artísticas LTDA | Um projeto dedicado à música nordestina e ao empoderamento feminino no universo do forró. | 160.000,00 |
+| 177170 | Museu Catavento Plano Anual de Atividades 2018 | Catavento Cultural e Educacional | Dar continuidade, no ano de 2018, às atividades regulares do Museu Catavento - Espaço Cultural de Ciência: a visitação ao acervo. | 580.000,00 |
+| 153500 | Desfile da Acadêmicos do Grande Rio 2016 | G.R.E.S. Acadêmicos do Grande Rio | Produzir o desfile do Grêmio Recreativo Escola de Samba Acadêmicos do Grande Rio no Carnaval Carioca 2016. | 1.131.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>182631</p></td><td><p>Caros Ouvintes 2019</p></td><td><p>Cora Produções Artísticas LTDA.</p></td><td><p>Ensaios e apresentação de temporada do espetáculo teatral CAROS OUVINTES, premiado texto do dramaturgo Otavio Martins.</p></td><td><p>607.674,13</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 182631 | Caros Ouvintes 2019 | Cora Produções Artísticas LTDA. | Ensaios e apresentação de temporada do espetáculo teatral CAROS OUVINTES, premiado texto do dramaturgo Otavio Martins. | 607.674,13 |

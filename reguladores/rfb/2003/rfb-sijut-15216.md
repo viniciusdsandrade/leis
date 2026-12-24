@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/15216/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15216/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "15216"
-sha256_texto: "402c6b3e1fdba8d0f1398f845d340db87587c30289c17495c37a89f91c4c644a"
+sha256_texto: "17c7aae239f4c44db14b6d115829caf02290255473651d7b4125ce25d1412ddf"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 326, de 30 de abril de 2003
@@ -27,7 +27,15 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da atribuição que lhe confere o incis
 
 Lote Data 1º 16/06/2003 2º 15/07/2003 3º 15/08/2003 4º 15/09/2003 5º 15/10/2003 6º 17/11/2003 7º 15/12/2003
 
-<table>   <tbody><tr>    <td>    <p>Lote</p>       </td>    <td>    <p>Data</p>      </td>    </tr>   <tr>    <td>    <p>1º</p>       </td>    <td>    <p>16/06/2003</p>      </td>    </tr>   <tr>    <td>    <p>2º</p>       </td>    <td>    <p>15/07/2003</p>      </td>    </tr>   <tr>    <td>    <p>3º</p>       </td>    <td>    <p>15/08/2003</p>      </td>    </tr>   <tr>    <td>    <p>4º</p>       </td>    <td>    <p>15/09/2003</p>      </td>    </tr>   <tr>    <td>    <p>5º</p>       </td>    <td>    <p>15/10/2003</p>      </td>    </tr>   <tr>    <td>    <p>6º</p>       </td>    <td>    <p>17/11/2003</p>      </td>    </tr>   <tr>    <td>    <p>7º</p>       </td>    <td>    <p>15/12/2003</p>           </td>    </tr>  </tbody></table>
+| Lote | Data |
+| --- | --- |
+| 1º | 16/06/2003 |
+| 2º | 15/07/2003 |
+| 3º | 15/08/2003 |
+| 4º | 15/09/2003 |
+| 5º | 15/10/2003 |
+| 6º | 17/11/2003 |
+| 7º | 15/12/2003 |
 
 **Art. 2º** Para fins do disposto no art. 1º, as restituições serão priorizadas, em função da forma de apresentação da Declaração do Imposto de Renda Pessoa Física, obedecendo-se à seguinte ordem:
 

@@ -31,11 +31,17 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA DUARTE DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JEFERSON GERVASIO PIRES</p></td>      <td rowspan="1" colspan="1"><p>7,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CARLA SASSO SIMON</p></td>      <td rowspan="1" colspan="1"><p>7,74</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CAROLINA DUARTE DE SOUZA | 8,52 |
+| 2º | JEFERSON GERVASIO PIRES | 7,82 |
+| 3º | CARLA SASSO SIMON | 7,74 |
 
 Lista de Pessoas com Deficiência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA DUARTE DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8,52</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CAROLINA DUARTE DE SOUZA | 8,52 |
 
 Lista de Pessoas Negras:
 

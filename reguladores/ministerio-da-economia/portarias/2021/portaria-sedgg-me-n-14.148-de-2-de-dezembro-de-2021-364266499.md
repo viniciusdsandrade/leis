@@ -39,4 +39,10 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Qtd</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Censitário de Área (CCA)</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário de Administração e Informática (ACAI)</p></td>      <td rowspan="1" colspan="1"><p>1.781</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário de Pesquisa por Telefone (ACT)</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor Censitário de Pesquisas e Codificação</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.004</p></td>     </tr>    </tbody>   </table>
+| Função | Qtd |
+| --- | --- |
+| Coordenador Censitário de Área (CCA) | 31 |
+| Agente Censitário de Administração e Informática (ACAI) | 1.781 |
+| Agente Censitário de Pesquisa por Telefone (ACT) | 180 |
+| Supervisor Censitário de Pesquisas e Codificação | 12 |
+| TOTAL | 2.004 |

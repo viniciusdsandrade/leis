@@ -207,28 +207,170 @@ Parágrafo único: É vedado, em qualquer modalidade de bolsa ou hipótese de be
 
 ANDERSON RIBEIRO CORREIA
 
-<table><tr></tr><tr><td><p>ANEXO I - VALORES DE MENSALIDADES</p></td></tr><tr><td><p>TABELA 1 - BOLSAS NO EXTERIOR</p></td></tr><tr><td><p></p><p>Modalidades de Bolsas</p></td><td><p>Dólar Americano</p><p></p><p></p><p>US$</p></td><td><p></p><p>Euro</p><p></p><p></p><p></p><p>€</p></td><td><p></p><p>Libra</p><p></p><p></p><p></p><p>£</p></td><td><p>Dólar Canadense</p><p></p><p></p><p>CAN</p></td><td><p>Dólar Australiano</p><p></p><p></p><p>A$</p></td><td><p></p><p></p><p>Iene</p><p></p><p></p><p>¥</p><p></p></td><td><p>Coroa Sueca</p><p></p><p></p><p>SEK</p></td><td><p>Coroa Dinamarquesa</p><p></p><p></p><p>DKK</p></td><td><p>Coroa Norueguesa</p><p></p><p></p><p>NOK</p></td><td><p>Franco Suíço</p><p></p><p></p><p>CHF</p></td></tr><tr><td><p>Cátedra</p></td><td><p>5.000,00</p></td><td><p>3.500,00</p></td><td><p>3.500,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>31.620,00</p></td><td><p>26.120,00</p></td><td><p>28.410,00</p></td><td><p>4.270,00</p></td></tr><tr><td><p>Professor Visitante Sênior</p></td><td><p>2.300,00</p></td><td><p>2.300,00</p></td><td><p>1.900,00</p></td><td><p>3.060,00</p></td><td><p>3.420,00</p></td><td><p>311.300,00</p></td><td><p>20.780,00</p></td><td><p>17.160,00</p></td><td><p>18.670,00</p></td><td><p>2.810,00</p></td></tr><tr><td><p>Professor Visitante Júnior</p><p>Pós-Doutorado</p></td><td><p>2.100,00</p></td><td><p>2.100,00</p></td><td><p>1.700,00</p></td><td><p>2.660,00</p></td><td><p>3.000,00</p></td><td><p>270.700,00</p></td><td><p>18.980,00</p></td><td><p>15.670,00</p></td><td><p>17.050,00</p></td><td><p>2.570,00</p></td></tr><tr><td><p>Doutorado Pleno</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Doutorado Sanduíche</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Mestrado Pleno</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Mestrado Sanduíche</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Capacitação</p></td><td><p>1.300,00</p></td><td><p>1.300,00</p></td><td><p>1.300,00</p></td><td><p>1.470,00</p></td><td><p>1.650,00</p></td><td><p>148.890.00</p></td><td><p>11.750,00</p></td><td><p>9.700,00</p></td><td><p>10.550,00</p></td><td><p>1.590,00</p></td></tr><tr><td><p>Aperfeiçoamento Linguístico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Assistente de Ensino ou Pesquisa</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Desenvolvimento Tecnológico (II a IV)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Desenvolvimento Tecnológico (I)</p></td><td><p>870,00</p></td><td><p>870,00</p></td><td><p>870,00</p></td><td><p>984,00</p></td><td><p>1.300,00</p></td><td><p>99.642,00</p></td><td><p>7.860,00</p></td><td><p>6.490,00</p></td><td><p>7.060,00</p></td><td><p>1.060,00</p></td></tr></table>
+| ANEXO I - VALORES DE MENSALIDADES |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TABELA 1 - BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Modalidades de Bolsas | Dólar Americano<br>US$ | Euro<br>€ | Libra<br>£ | Dólar Canadense<br>CAN | Dólar Australiano<br>A$ | Iene<br>¥ | Coroa Sueca<br>SEK | Coroa Dinamarquesa<br>DKK | Coroa Norueguesa<br>NOK | Franco Suíço<br>CHF |
+| Cátedra | 5.000,00 | 3.500,00 | 3.500,00 | - | - | - | 31.620,00 | 26.120,00 | 28.410,00 | 4.270,00 |
+| Professor Visitante Sênior | 2.300,00 | 2.300,00 | 1.900,00 | 3.060,00 | 3.420,00 | 311.300,00 | 20.780,00 | 17.160,00 | 18.670,00 | 2.810,00 |
+| Professor Visitante Júnior<br>Pós-Doutorado | 2.100,00 | 2.100,00 | 1.700,00 | 2.660,00 | 3.000,00 | 270.700,00 | 18.980,00 | 15.670,00 | 17.050,00 | 2.570,00 |
+| Doutorado Pleno |  |  |  |  |  |  |  |  |  |  |
+| Doutorado Sanduíche |  |  |  |  |  |  |  |  |  |  |
+| Mestrado Pleno |  |  |  |  |  |  |  |  |  |  |
+| Mestrado Sanduíche |  |  |  |  |  |  |  |  |  |  |
+| Capacitação | 1.300,00 | 1.300,00 | 1.300,00 | 1.470,00 | 1.650,00 | 148.890.00 | 11.750,00 | 9.700,00 | 10.550,00 | 1.590,00 |
+| Aperfeiçoamento Linguístico |  |  |  |  |  |  |  |  |  |  |
+| Assistente de Ensino ou Pesquisa |  |  |  |  |  |  |  |  |  |  |
+| Desenvolvimento Tecnológico (II a IV) |  |  |  |  |  |  |  |  |  |  |
+| Desenvolvimento Tecnológico (I) | 870,00 | 870,00 | 870,00 | 984,00 | 1.300,00 | 99.642,00 | 7.860,00 | 6.490,00 | 7.060,00 | 1.060,00 |
 
-<table><tr></tr><tr><td><p>ANEXO I - VALORES DE MENSALIDADES</p></td></tr><tr><td><p>TABELA 2 - BOLSAS NO PAÍS</p></td></tr><tr><td><p>Modalidades de Bolsas</p></td><td><p>Real (R$)</p></td></tr><tr><td><p>Professor Convidado</p></td><td><p>24.000,00</p></td></tr><tr><td><p>Professor Visitante</p></td><td><p>14.000,00</p></td></tr><tr><td><p>Jovem Talento</p></td><td><p>8.000,00</p></td></tr><tr><td><p>Pós-Doutorado</p></td><td><p>4.100,00</p></td></tr><tr><td><p>Doutorado Pleno</p></td><td><p>2.200,00</p></td></tr><tr><td><p>Doutorado Sanduíche</p></td></tr><tr><td><p>Mestrado Pleno</p></td><td><p>1.500,00</p></td></tr><tr><td><p>Mestrado Sanduíche</p></td></tr><tr><td><p>Graduação Plena</p></td><td><p>830</p></td></tr><tr><td><p>Graduação Sanduíche</p></td></tr><tr><td><p>Assistente de Ensino ou Pesquisa</p></td><td><p>2.200,00</p></td></tr></table>
+| ANEXO I - VALORES DE MENSALIDADES |  |
+| --- | --- |
+| TABELA 2 - BOLSAS NO PAÍS |  |
+| Modalidades de Bolsas | Real (R$) |
+| Professor Convidado | 24.000,00 |
+| Professor Visitante | 14.000,00 |
+| Jovem Talento | 8.000,00 |
+| Pós-Doutorado | 4.100,00 |
+| Doutorado Pleno | 2.200,00 |
+| Doutorado Sanduíche |  |
+| Mestrado Pleno | 1.500,00 |
+| Mestrado Sanduíche |  |
+| Graduação Plena | 830 |
+| Graduação Sanduíche |  |
+| Assistente de Ensino ou Pesquisa | 2.200,00 |
 
-<table><tr></tr><tr><td><p>ANEXO II - VALORES DE AUXÍLIO DESLOCAMENTO</p></td></tr><tr><td><p>TABELA 1 - DESTINO EXTERIOR</p></td></tr><tr><td><p>Região Geográfica</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>África</p></td><td><p>1.300,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>América Central</p></td><td><p>1.260,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>América do Norte</p></td><td><p>1.260,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1.680,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>América do Sul</p></td><td><p>550,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Ásia</p></td><td><p>1.730,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>184.380,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Europa</p></td><td><p>1.050,00</p></td><td><p>950,00</p></td><td><p>850,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>10.320,00</p></td><td><p>7.120,00</p></td><td><p>9.550,00</p></td><td><p>1.050,00</p></td></tr><tr><td><p>Oceania</p></td><td><p>2.240,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.320,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>* O valor do auxílio deslocamento para dependente será correspondente ao do bolsista.</p></td></tr></table>
+| ANEXO II - VALORES DE AUXÍLIO DESLOCAMENTO |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TABELA 1 - DESTINO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Região Geográfica | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| África | 1.300,00 | - | - | - | - | - | - | - | - | - |
+| América Central | 1.260,00 | - | - | - | - | - | - | - | - | - |
+| América do Norte | 1.260,00 | - | - | 1.680,00 | - | - | - | - | - | - |
+| América do Sul | 550,00 | - | - | - | - | - | - | - | - | - |
+| Ásia | 1.730,00 | - | - | - | - | 184.380,00 | - | - | - | - |
+| Europa | 1.050,00 | 950,00 | 850,00 | - | - | - | 10.320,00 | 7.120,00 | 9.550,00 | 1.050,00 |
+| Oceania | 2.240,00 | - | - | - | 3.320,00 | - | - | - | - | - |
+| \* O valor do auxílio deslocamento para dependente será correspondente ao do bolsista. |  |  |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ANEXO II- VALORES DE AUXÍLIO DESLOCAMENTO</p></td></tr><tr><td><p>TABELA 2 - DESTINO BRASIL</p></td></tr><tr><td><p>Região Geográfica</p></td><td><p>Real (R$)</p></td></tr><tr><td><p>África</p></td><td><p>5.190,00</p></td></tr><tr><td><p>América Central</p></td><td><p>5.050,00</p></td></tr><tr><td><p>América do Norte</p></td><td><p>5.050,00</p></td></tr><tr><td><p>América do Sul</p></td><td><p>2.200,00</p></td></tr><tr><td><p>Ásia</p></td><td><p>6.910,00</p></td></tr><tr><td><p>Europa</p></td><td><p>4.190,00</p></td></tr><tr><td><p>Oceania</p></td><td><p>8.970,00</p></td></tr></table>
+| ANEXO II- VALORES DE AUXÍLIO DESLOCAMENTO |  |
+| --- | --- |
+| TABELA 2 - DESTINO BRASIL |  |
+| Região Geográfica | Real (R$) |
+| África | 5.190,00 |
+| América Central | 5.050,00 |
+| América do Norte | 5.050,00 |
+| América do Sul | 2.200,00 |
+| Ásia | 6.910,00 |
+| Europa | 4.190,00 |
+| Oceania | 8.970,00 |
 
-<table><tr></tr><tr><td><p>ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO</p></td></tr><tr><td><p>TABELA 1 - BOLSAS NO EXTERIOR</p></td></tr><tr><td><p>Modalidades de Bolsas</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>Cátedra</p></td><td><p>5.000,00</p></td><td><p>3.500,00</p></td><td><p>3.500,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>31.620,00</p></td><td><p>26.120,00</p></td><td><p>28.410,00</p></td><td><p>4.270,00</p></td></tr><tr><td><p>Professor Visitante</p></td><td><p>2.300,00</p></td><td><p>2.300,00</p></td><td><p>1.900,00</p></td><td><p>3.060,00</p></td><td><p>3.420,00</p></td><td><p>311.300,00</p></td><td><p>20.780,00</p></td><td><p>17.160,00</p></td><td><p>18.670,00</p></td><td><p>2.810,00</p></td></tr><tr><td><p>Sênior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Professor Visitante Júnior</p></td><td><p>2.100,00</p></td><td><p>2.100,00</p></td><td><p>1.700,00</p></td><td><p>2.660,00</p></td><td><p>3.000,00</p></td><td><p>270.700,00</p></td><td><p>18.980,00</p></td><td><p>15.670,00</p></td><td><p>17.050,00</p></td><td><p>2.570,00</p></td></tr><tr><td><p>Pós-Doutorado</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Doutorado Pleno</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Doutorado Sanduíche</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Mestrado Pleno</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Mestrado Sanduíche</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Capacitação</p></td><td><p></p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Aperfeiçoamento Linguístico</p></td><td><p>1.300,00</p></td><td><p>1.300,00</p></td><td><p>1.300,00</p></td><td><p>1.470,00</p></td><td><p>1.650,00</p></td><td><p>148.890.00</p></td><td><p>11.750,00</p></td><td><p>9.700,00</p></td><td><p>10.550,00</p></td><td><p>1.590,00</p></td></tr><tr><td><p>Assistente de Ensino ou Pesquisa</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Desenvolvimento Tecnológico (II a IV)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Desenvolvimento Tecnológico (I)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Graduação Plena</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Graduação Sanduíche</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TABELA 1 - BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Modalidades de Bolsas | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| Cátedra | 5.000,00 | 3.500,00 | 3.500,00 | - | - | - | 31.620,00 | 26.120,00 | 28.410,00 | 4.270,00 |
+| Professor Visitante | 2.300,00 | 2.300,00 | 1.900,00 | 3.060,00 | 3.420,00 | 311.300,00 | 20.780,00 | 17.160,00 | 18.670,00 | 2.810,00 |
+| Sênior |  |  |  |  |  |  |  |  |  |  |
+| Professor Visitante Júnior | 2.100,00 | 2.100,00 | 1.700,00 | 2.660,00 | 3.000,00 | 270.700,00 | 18.980,00 | 15.670,00 | 17.050,00 | 2.570,00 |
+| Pós-Doutorado |  |  |  |  |  |  |  |  |  |  |
+| Doutorado Pleno |  |  |  |  |  |  |  |  |  |  |
+| Doutorado Sanduíche |  |  |  |  |  |  |  |  |  |  |
+| Mestrado Pleno |  |  |  |  |  |  |  |  |  |  |
+| Mestrado Sanduíche |  |  |  |  |  |  |  |  |  |  |
+| Capacitação |  |  |  |  |  |  |  |  |  |  |
+| Aperfeiçoamento Linguístico | 1.300,00 | 1.300,00 | 1.300,00 | 1.470,00 | 1.650,00 | 148.890.00 | 11.750,00 | 9.700,00 | 10.550,00 | 1.590,00 |
+| Assistente de Ensino ou Pesquisa |  |  |  |  |  |  |  |  |  |  |
+| Desenvolvimento Tecnológico (II a IV) |  |  |  |  |  |  |  |  |  |  |
+| Desenvolvimento Tecnológico (I) |  |  |  |  |  |  |  |  |  |  |
+| Graduação Plena |  |  |  |  |  |  |  |  |  |  |
+| Graduação Sanduíche |  |  |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO</p></td></tr><tr><td><p>TABELA 2 - BOLSAS NO PAÍS</p></td></tr><tr><td><p>Modalidade</p></td><td><p>Real (R$)</p></td></tr><tr><td><p>Todas as modalidades de bolsas no país</p></td><td><p>2.200,00</p></td></tr></table>
+| ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO |  |
+| --- | --- |
+| TABELA 2 - BOLSAS NO PAÍS |  |
+| Modalidade | Real (R$) |
+| Todas as modalidades de bolsas no país | 2.200,00 |
 
-<table><tr></tr><tr><td><p>ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO</p></td></tr><tr><td><p>Tabela 3 - ADICIONAL INSTALAÇÃO DEPENDENTE - APENAS BOLSAS NO EXTERIOR</p></td></tr><tr><td><p>Condição Familiar</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>1 dependente</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>270,00</p></td><td><p>300,00</p></td><td><p>27.070,00</p></td><td><p>1.800,00</p></td><td><p>1.490,00</p></td><td><p>1.620,00</p></td><td><p>240,00</p></td></tr><tr><td><p>2 dependentes</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>540,00</p></td><td><p>600,00</p></td><td><p>54.140,00</p></td><td><p>3.600,00</p></td><td><p>2.980,00</p></td><td><p>3.240,00</p></td><td><p>480,00</p></td></tr></table>
+| ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tabela 3 - ADICIONAL INSTALAÇÃO DEPENDENTE - APENAS BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Condição Familiar | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| 1 dependente | 200,00 | 200,00 | 200,00 | 270,00 | 300,00 | 27.070,00 | 1.800,00 | 1.490,00 | 1.620,00 | 240,00 |
+| 2 dependentes | 400,00 | 400,00 | 400,00 | 540,00 | 600,00 | 54.140,00 | 3.600,00 | 2.980,00 | 3.240,00 | 480,00 |
 
 \*Quando previstos, serão acrescidos aos valores do auxílio instalação do bolsista.
 
-<table><tr></tr><tr><td><p>ANEXO IV - VALORES DE SEGURO SAÚDE (Adicional Dependente - Seguro Saúde incluso)</p></td></tr><tr><td><p>TABELA 1 - BOLSAS NO EXTERIOR</p></td></tr><tr><td><p>Condição familiar</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>Solteiro</p></td><td><p>90,00</p></td><td><p>90,00</p></td><td><p>90,00</p></td><td><p>100,00</p></td><td><p>110,00</p></td><td><p>9.480,00</p></td><td><p>810,00</p></td><td><p>670,00</p></td><td><p>730,00</p></td><td><p>110,00</p></td></tr><tr><td><p>1 dependente</p></td><td><p>120,00</p></td><td><p>120,00</p></td><td><p>120,00</p></td><td><p>145,00</p></td><td><p>160,00</p></td><td><p>13.535,00</p></td><td><p>1.080,00</p></td><td><p>900,00</p></td><td><p>970,00</p></td><td><p>150,00</p></td></tr><tr><td><p>2 dependentes</p></td><td><p>150,00</p></td><td><p>150,00</p></td><td><p>150,00</p></td><td><p>180,00</p></td><td><p>200,00</p></td><td><p>16.919,00</p></td><td><p>1.360,00</p></td><td><p>1.120,00</p></td><td><p>1.220,00</p></td><td><p>180,00</p></td></tr></table>
+| ANEXO IV - VALORES DE SEGURO SAÚDE (Adicional Dependente - Seguro Saúde incluso) |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TABELA 1 - BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Condição familiar | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| Solteiro | 90,00 | 90,00 | 90,00 | 100,00 | 110,00 | 9.480,00 | 810,00 | 670,00 | 730,00 | 110,00 |
+| 1 dependente | 120,00 | 120,00 | 120,00 | 145,00 | 160,00 | 13.535,00 | 1.080,00 | 900,00 | 970,00 | 150,00 |
+| 2 dependentes | 150,00 | 150,00 | 150,00 | 180,00 | 200,00 | 16.919,00 | 1.360,00 | 1.120,00 | 1.220,00 | 180,00 |
 
-<table><tr></tr><tr><td><p>ANEXO IV - VALORES DE SEGURO SAÚDE</p></td></tr><tr><td><p>TABELA 2 - BOLSAS NO PAÍS</p></td></tr><tr><td><p>Condição Familiar</p></td><td><p>Real (R$)</p></td></tr><tr><td><p>Solteiro</p></td><td><p>400,00</p></td></tr></table>
+| ANEXO IV - VALORES DE SEGURO SAÚDE |  |
+| --- | --- |
+| TABELA 2 - BOLSAS NO PAÍS |  |
+| Condição Familiar | Real (R$) |
+| Solteiro | 400,00 |
 
-<table><tr></tr><tr><td><p>ANEXO V - ADICIONAL DEPENDENTE - MENSALIDADE</p></td></tr><tr><td><p>Condição Familiar</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>1 dependente</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>270,00</p></td><td><p>300,00</p></td><td><p>27.070,00</p></td><td><p>1.800,00</p></td><td><p>1.490,00</p></td><td><p>1.620,00</p></td><td><p>240,00</p></td></tr><tr><td><p>2 dependentes</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>540,00</p></td><td><p>600,00</p></td><td><p>54.140,00</p></td><td><p>3.600,00</p></td><td><p>2.980,00</p></td><td><p>3.240,00</p></td><td><p>480,00</p></td></tr></table>
+| ANEXO V - ADICIONAL DEPENDENTE - MENSALIDADE |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Condição Familiar | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| 1 dependente | 200,00 | 200,00 | 200,00 | 270,00 | 300,00 | 27.070,00 | 1.800,00 | 1.490,00 | 1.620,00 | 240,00 |
+| 2 dependentes | 400,00 | 400,00 | 400,00 | 540,00 | 600,00 | 54.140,00 | 3.600,00 | 2.980,00 | 3.240,00 | 480,00 |
 
-<table><tr></tr><tr><td><p>ANEXO VI- EQUIVALÊNCIA ENTRE MODALIDADES DE BOLSAS ANTIGAS E NOVAS</p></td></tr><tr><td><p>TABELA 1 - BOLSAS NO EXTERIOR</p></td></tr><tr><td><p>Portaria nº 60/2015 (Revogada)</p></td><td><p>Portaria nº 201/20147 (Revogada)</p></td><td><p>Portaria nº 125/2018 e posteriores</p></td></tr><tr><td><p>Cátedra Harvard</p></td><td><p>Modalidade descontinuada</p></td><td><p>Modalidade descontinuada</p></td></tr><tr><td><p>Cátedra</p></td><td><p>Cátedra</p></td><td><p>Cátedra</p></td></tr><tr><td><p>Estágio Sênior</p></td><td><p>Professor Visitante no Exterior Sênior</p></td><td><p>Professor Visitante Sênior</p></td></tr><tr><td><p>Professor/Pesquisador Visitante no Exterior</p></td><td><p>Modalidade descontinuada</p></td><td><p>Modalidade descontinuada</p></td></tr><tr><td><p>Articulador Pedagógico</p></td><td><p>Modalidade descontinuada</p></td><td><p>Modalidade descontinuada</p></td></tr><tr><td><p>Estágio Docente</p></td><td><p>Modalidade descontinuada</p></td><td><p>Modalidade descontinuada</p></td></tr><tr><td><p>Estágio Pós-Doutoral (com vínculo empregatício com IES ou centros de pesquisa)</p></td><td><p>Professor Visitante no Exterior Júnior</p></td><td><p>Professor Visitante Júnior</p></td></tr><tr><td><p>Estágio Pós-Doutoral (sem vínculo empregatício com IES ou centros de pesquisa)</p></td><td><p>Pós-Doutorado</p></td><td><p>Pós-Doutorado</p></td></tr><tr><td><p>Doutorado Pleno (CsF)</p></td><td><p>Doutorado Pleno</p></td><td><p>Doutorado Pleno</p></td></tr><tr><td><p>Doutorado Sanduíche (CsF)</p></td><td><p>Doutorado Sanduíche</p></td><td><p>Doutorado Sanduíche</p></td></tr><tr><td><p>Mestrado Profissional (CsF)</p></td><td><p>Mestrado Pleno</p></td><td><p>Mestrado Pleno</p></td></tr><tr><td><p>Inexistente</p></td><td><p>Mestrado Sanduíche</p></td><td><p>Mestrado Sanduíche</p></td></tr><tr><td><p>Capacitação</p></td><td><p>Capacitação</p></td><td><p>Capacitação</p></td></tr><tr><td><p>Capacitação Professores da Educação Básica</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Aperfeiçoamento Linguístico</p></td><td><p>Aperfeiçoamento Linguístico</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Assistente de Ensino Linguístico no Exterior</p></td><td><p>Assistente de Ensino ou Pesquisa</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Desenvolvimento Tecnológico IV</p></td><td><p>Desenvolvimento Tecnológico IV</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Desenvolvimento Tecnológico III</p></td><td><p>Desenvolvimento Tecnológico III</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Desenvolvimento Tecnológico II</p></td><td><p>Desenvolvimento Tecnológico II</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Desenvolvimento Tecnológico I</p></td><td><p>Desenvolvimento Tecnológico I</p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Graduação Plena</p></td><td><p>Graduação Plena</p></td></tr><tr><td><p>Graduação Sanduíche (CsF)</p></td><td><p>Graduação Sanduíche</p></td><td><p>Graduação Sanduíche</p></td></tr><tr><td><p><em>Graduação Sanduíche (CsF) - mensalidades reduzidas</em></p></td><td><p>Modalidade descontinuada</p></td><td><p>Modalidade descontinuada</p></td></tr></table>
+| ANEXO VI- EQUIVALÊNCIA ENTRE MODALIDADES DE BOLSAS ANTIGAS E NOVAS |  |  |
+| --- | --- | --- |
+| TABELA 1 - BOLSAS NO EXTERIOR |  |  |
+| Portaria nº 60/2015 (Revogada) | Portaria nº 201/20147 (Revogada) | Portaria nº 125/2018 e posteriores |
+| Cátedra Harvard | Modalidade descontinuada | Modalidade descontinuada |
+| Cátedra | Cátedra | Cátedra |
+| Estágio Sênior | Professor Visitante no Exterior Sênior | Professor Visitante Sênior |
+| Professor/Pesquisador Visitante no Exterior | Modalidade descontinuada | Modalidade descontinuada |
+| Articulador Pedagógico | Modalidade descontinuada | Modalidade descontinuada |
+| Estágio Docente | Modalidade descontinuada | Modalidade descontinuada |
+| Estágio Pós-Doutoral (com vínculo empregatício com IES ou centros de pesquisa) | Professor Visitante no Exterior Júnior | Professor Visitante Júnior |
+| Estágio Pós-Doutoral (sem vínculo empregatício com IES ou centros de pesquisa) | Pós-Doutorado | Pós-Doutorado |
+| Doutorado Pleno (CsF) | Doutorado Pleno | Doutorado Pleno |
+| Doutorado Sanduíche (CsF) | Doutorado Sanduíche | Doutorado Sanduíche |
+| Mestrado Profissional (CsF) | Mestrado Pleno | Mestrado Pleno |
+| Inexistente | Mestrado Sanduíche | Mestrado Sanduíche |
+| Capacitação | Capacitação | Capacitação |
+| Capacitação Professores da Educação Básica |  |  |
+| *Inexistente* | Aperfeiçoamento Linguístico | Aperfeiçoamento Linguístico |
+| *Inexistente* | Assistente de Ensino Linguístico no Exterior | Assistente de Ensino ou Pesquisa |
+| *Inexistente* | Desenvolvimento Tecnológico IV | Desenvolvimento Tecnológico IV |
+| *Inexistente* | Desenvolvimento Tecnológico III | Desenvolvimento Tecnológico III |
+| *Inexistente* | Desenvolvimento Tecnológico II | Desenvolvimento Tecnológico II |
+| *Inexistente* | Desenvolvimento Tecnológico I | Desenvolvimento Tecnológico I |
+| *Inexistente* | Graduação Plena | Graduação Plena |
+| Graduação Sanduíche (CsF) | Graduação Sanduíche | Graduação Sanduíche |
+| *Graduação Sanduíche (CsF) - mensalidades reduzidas* | Modalidade descontinuada | Modalidade descontinuada |
 
-<table><tr></tr><tr><td><p>ANEXO VI - EQUIVALÊNCIA ENTRE MODALIDADES DE BOLSAS ANTIGAS E NOVAS</p></td></tr><tr><td><p>TABELA 2 - BOLSAS NO PAÍS</p></td></tr><tr><td><p>Portaria nº 60/2015 (Revogada)</p></td><td><p>Portaria nº 201/2017 (Revogada)</p></td><td><p>Portaria nº 125/2018 e posteriores</p></td></tr><tr><td><p>Escola de Altos Estudos</p></td><td><p>Professor Convidado do Exterior</p></td><td><p>Professor Convidado</p></td></tr><tr><td><p>Pesquisador Visitante Especial (CsF)</p></td><td><p>Professor Visitante no Brasil*</p></td><td><p>Professor Visitante</p></td></tr><tr><td><p>Professor Visitante do Exterior Sênior</p></td></tr><tr><td><p>Professor Visitante do Exterior Pleno</p></td></tr><tr><td><p>Jovens Talentos - A (CsF)</p></td><td><p>Jovem Talento com Experiência no Exterior</p></td><td><p>Jovem Talento</p></td></tr><tr><td><p>Jovens Talentos - B (CsF)</p></td></tr><tr><td><p>Pós-Doutorado</p></td><td><p>Pós-Doutorado para Residentes no Exterior</p></td><td><p>Pós-Doutorado</p></td></tr><tr><td><p>Doutorado Pleno</p></td><td><p>Doutorado Pleno para Estrangeiro no Brasil</p></td><td><p>Doutorado Pleno</p></td></tr><tr><td><p>Doutorado Sanduíche</p></td><td><p>Doutorado Sanduíche para Estrangeiro no Brasil</p></td><td><p>Doutorado Sanduíche</p></td></tr><tr><td><p>Mestrado Pleno</p></td><td><p>Mestrado Pleno para Estrangeiro no Brasil</p></td><td><p>Mestrado Pleno</p></td></tr><tr><td><p>Mestrado Sanduíche</p></td><td><p>Mestrado Sanduíche para Estrangeiro no Brasil</p></td><td><p>Mestrado Sanduíche</p></td></tr><tr><td><p>Graduação Plena</p></td><td><p>Graduação Plena para Estrangeiro no Brasil</p></td><td><p>Graduação Plena</p></td></tr><tr><td><p>Graduação Sanduíche</p></td><td><p>Graduação Sanduíche para Estrangeiro no Brasil</p></td><td><p>Graduação Sanduíche</p></td></tr><tr><td><p>Iniciação Científica (CsF)</p></td><td><p><em>Modalidade Descontinuada</em></p></td><td><p><em>Modalidade Descontinuada</em></p></td></tr><tr><td><p>Iniciação Tecnológica Industrial (CsF)</p></td><td><p><em>Modalidade Descontinuada</em></p></td><td><p><em>Modalidade Descontinuada</em></p></td></tr><tr><td><p><em>Inexistente</em></p></td><td><p>Assistente Estrangeiro de Ensino Linguístico no Brasil</p></td><td><p>Assistente de Ensino ou Pesquisa</p></td></tr></table>
+| ANEXO VI - EQUIVALÊNCIA ENTRE MODALIDADES DE BOLSAS ANTIGAS E NOVAS |  |  |
+| --- | --- | --- |
+| TABELA 2 - BOLSAS NO PAÍS |  |  |
+| Portaria nº 60/2015 (Revogada) | Portaria nº 201/2017 (Revogada) | Portaria nº 125/2018 e posteriores |
+| Escola de Altos Estudos | Professor Convidado do Exterior | Professor Convidado |
+| Pesquisador Visitante Especial (CsF) | Professor Visitante no Brasil\* | Professor Visitante |
+| Professor Visitante do Exterior Sênior |  |  |
+| Professor Visitante do Exterior Pleno |  |  |
+| Jovens Talentos - A (CsF) | Jovem Talento com Experiência no Exterior | Jovem Talento |
+| Jovens Talentos - B (CsF) |  |  |
+| Pós-Doutorado | Pós-Doutorado para Residentes no Exterior | Pós-Doutorado |
+| Doutorado Pleno | Doutorado Pleno para Estrangeiro no Brasil | Doutorado Pleno |
+| Doutorado Sanduíche | Doutorado Sanduíche para Estrangeiro no Brasil | Doutorado Sanduíche |
+| Mestrado Pleno | Mestrado Pleno para Estrangeiro no Brasil | Mestrado Pleno |
+| Mestrado Sanduíche | Mestrado Sanduíche para Estrangeiro no Brasil | Mestrado Sanduíche |
+| Graduação Plena | Graduação Plena para Estrangeiro no Brasil | Graduação Plena |
+| Graduação Sanduíche | Graduação Sanduíche para Estrangeiro no Brasil | Graduação Sanduíche |
+| Iniciação Científica (CsF) | *Modalidade Descontinuada* | *Modalidade Descontinuada* |
+| Iniciação Tecnológica Industrial (CsF) | *Modalidade Descontinuada* | *Modalidade Descontinuada* |
+| *Inexistente* | Assistente Estrangeiro de Ensino Linguístico no Brasil | Assistente de Ensino ou Pesquisa |

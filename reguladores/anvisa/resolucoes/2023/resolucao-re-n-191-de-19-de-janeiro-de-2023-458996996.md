@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08.190.722/0001-68</p></td>      <td rowspan="1" colspan="1"><p>25351.562363/2021-18</p></td>      <td rowspan="1" colspan="1"><p>4670537/22-6</p></td>      <td rowspan="1" colspan="1"><p>0052824/23-3</p></td>      <td rowspan="1" colspan="1"><p>ENSAIOS CLÍNICOS - Emenda Substancial a Protocolo Clínico</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Desistência** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 08.190.722/0001-68 | 25351.562363/2021-18 | 4670537/22-6 | 0052824/23-3 | ENSAIOS CLÍNICOS - Emenda Substancial a Protocolo Clínico |

@@ -29,4 +29,21 @@ ALTEMIR LINHARES DE MELO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>sERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DE ATENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Converter processo eletrônico em digital</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discordar de compensação de ofício</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obter cópia de declaração</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar processo</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar cadastro de pessoa jurídica (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>8h00 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de imposto de renda (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>7h às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de imposto sobre a propriedade territorial rural (ITR)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de obra (Sero)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em DCTFWeb</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em GFIP</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do Empregador Doméstico (eSocial)</p></td>      <td rowspan="1" colspan="1"><p>7h às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do Simples Nacional e MEI</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos objeto de Declaração de Compensação</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar demais débitos tributários (DCTF e Autos de Infração)</p></td>      <td rowspan="1" colspan="1"><p>7h30 às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar parcelamento de débitos declarados em GFIP</p></td>      <td rowspan="1" colspan="1"><p>7h às 18h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar parcelamento de demais débitos</p></td>      <td rowspan="1" colspan="1"><p>7h às 18h30</p></td>     </tr>    </tbody>   </table>
+| sERVIÇO | HORÁRIO DE ATENDIMENTO |
+| --- | --- |
+| Converter processo eletrônico em digital | 7h30 às 19h |
+| Discordar de compensação de ofício | 7h30 às 19h |
+| Obter cópia de declaração | 7h30 às 18h30 |
+| Protocolar processo | 7h30 às 19h |
+| Regularizar cadastro de pessoa jurídica (CNPJ) | 8h00 às 18h |
+| Regularizar débitos de imposto de renda (IRPF) | 7h às 18h30 |
+| Regularizar débitos de imposto sobre a propriedade territorial rural (ITR) | 7h30 às 18h30 |
+| Regularizar débitos de obra (Sero) | 7h30 às 18h |
+| Regularizar débitos declarados em DCTFWeb | 7h30 às 18h |
+| Regularizar débitos declarados em GFIP | 7h30 às 18h |
+| Regularizar débitos do Empregador Doméstico (eSocial) | 7h às 18h30 |
+| Regularizar débitos do Simples Nacional e MEI | 7h30 às 18h30 |
+| Regularizar débitos objeto de Declaração de Compensação | 7h30 às 18h |
+| Regularizar demais débitos tributários (DCTF e Autos de Infração) | 7h30 às 18h30 |
+| Regularizar parcelamento de débitos declarados em GFIP | 7h às 18h30 |
+| Regularizar parcelamento de demais débitos | 7h às 18h30 |

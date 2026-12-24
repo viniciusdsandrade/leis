@@ -35,4 +35,36 @@ JOSÉ CARLOS OLIVEIRA
 
 ## ANEXO I — RELAÇÃO DE BENEFÍCIOS COM CONSIGNAÇÃO ATIVA PARA ANÁLISE ADMINISTRATIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1210243951</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1239193421</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1205808148</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1172696621</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1193819048</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1187079275</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1179266185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1174167103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1145157812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1166798590</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1160905573</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1218056204</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1239031561</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1166797810</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1161049026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1235655234</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1217221341</p></td>     </tr>    </tbody>   </table>
+1210243951
+
+1239193421
+
+1205808148
+
+1172696621
+
+1193819048
+
+1187079275
+
+1179266185
+
+1174167103
+
+1145157812
+
+1166798590
+
+1160905573
+
+1218056204
+
+1239031561
+
+1166797810
+
+1161049026
+
+1235655234
+
+1217221341

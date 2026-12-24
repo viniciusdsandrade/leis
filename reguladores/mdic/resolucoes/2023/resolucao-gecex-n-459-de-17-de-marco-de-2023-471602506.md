@@ -23,11 +23,25 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam excluídos do Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, os produtos conforme discriminados no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4011.20.90</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.61.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3901.40.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3904.10.10</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3902.30.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 4011.20.90 | 001 |
+|  | 002 |
+|  | 003 |
+|  | 004 |
+|  | 005 |
+| 3907.61.00 | - |
+| 3901.40.00 | - |
+| 3904.10.10 | - |
+| 3902.30.00 | - |
 
 **Art. 2º** Ficam incluídos no Anexo V da Resolução Gecex nº 272, de 2021, os produtos conforme discriminados no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Unidade Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001.99.00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>-- Outros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º/4/2023</p></td>      <td rowspan="1" colspan="1"><p>31/07/2023</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1005.90.10</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>Em grão</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º/4/2023</p></td>      <td rowspan="1" colspan="1"><p>31/03/2024</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3824.99.86</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Mancozeb Técnico</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º/4/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Unidade Quota | Início da Vigência | Término da Vigência | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1001.99.00 |  | 0 | -- Outros |  |  | 1º/4/2023 | 31/07/2023 |  |
+| 1005.90.10 |  | 0 | Em grão |  |  | 1º/4/2023 | 31/03/2024 |  |
+| 3824.99.86 | 003 | 4 | Mancozeb Técnico |  |  | 1º/4/2023 | - |  |
 
 **Art. 3º** Esta Resolução entra em vigor em 1º de abril de 2023.
 

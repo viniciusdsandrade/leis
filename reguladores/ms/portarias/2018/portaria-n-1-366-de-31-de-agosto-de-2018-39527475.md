@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 16 SP 58</p></td></tr><tr><td><p>II - membro: Margareth Pauli Lallee, cirurgiã geral, CRM 64264.</p></td></tr></table>
+I - Nº do SNT: 1 02 16 SP 58
+
+II - membro: Margareth Pauli Lallee, cirurgiã geral, CRM 64264.
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

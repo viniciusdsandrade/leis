@@ -57,4 +57,33 @@ ANEXO ÚNICO
 
 Avaliação de Desempenho Individual
 
-<table><tr></tr><tr><td><p>1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</p></td><td></td></tr><tr><td><p>Nome:</p></td><td></td></tr><tr><td><p>Cargo:</p></td><td><p>Matrícula Siape:</p></td><td></td></tr><tr><td><p>Lotação/Exercício:</p></td><td></td><td></td></tr><tr><td><p>2. IDENTIFICAÇÃO DO AVALIADOR</p></td><td></td></tr><tr><td><p>Nome:</p></td><td></td></tr><tr><td><p>Cargo:</p></td><td><p>Matrícula Siape:</p></td><td></td></tr><tr><td><p>Lotação/Exercício:</p></td><td></td><td></td></tr><tr><td><p>3. PERÍODO AVALIATIVO</p></td><td></td></tr><tr><td><p>1º de agosto de 2018 a 31 de julho de 2019</p></td><td></td><td></td></tr><tr><td><p>4. INSTRUMENTO DE AVALIAÇÃO</p></td><td></td></tr><tr><td><p>Critérios de Pontuação para os fatores</p></td><td></td></tr><tr><td><p>1 (um) ponto: não atendimento, ou seja, não atendeu o esperado para o fator avaliativo;</p><p>2 (dois) pontos: atendimento parcial, ou seja, atendeu parcialmente o esperado para o fator avaliativo;</p><p>3 (três) pontos: atendimento satisfatório, ou seja, atendeu o esperado para o fator avaliativo, ainda que com pequenas necessidades de ajustes;</p></td><td></td></tr><tr><td><p>4 (quatro) pontos: atendimento totalmente satisfatório, ou seja, atendeu na totalidade o esperado para o fator avaliativo; e</p><p>5 (cinco) pontos: atendimento com excelência, ou seja, atendeu na totalidade o esperado para o fator avaliativo e ainda superou as expectativas.</p></td><td></td></tr><tr><td><p>Critérios de Pontuação para o Plano de Desenvolvimento Individual (PDI)</p></td><td></td></tr><tr><td><p>20 pontos: PDI:</p></td><td></td></tr><tr><td><p>4.1 - AVALIAÇÃO</p></td><td></td></tr><tr><td><p>Fatores</p></td><td><p>Descrição</p></td><td><p>Pontos</p></td><td></td></tr><tr><td><p>Capacidade técnica</p></td><td><p>Demonstra conhecimento técnico no desenvolvimento das atribuições do cargo, observando o cumprimento de prazos e de padrões de qualidade estabelecidos para o alcance dos objetivos organizacionais</p></td><td></td><td></td></tr><tr><td><p>Comprometimento com o trabalho</p></td><td><p>Orienta o desempenho das atividades profissionais para o alcance dos objetivos organizacionais</p></td><td></td><td></td></tr><tr><td><p>Conduta no desempenho das atribuições do cargo</p></td><td><p>Demonstra desempenho do trabalho conforme padrões éticos e conduta necessários para o exercício de suas atividades</p></td><td></td><td></td></tr><tr><td><p>Trabalho em equipe</p></td><td><p>Demonstra cooperação e participação ativa nas equipes de trabalho, com vistas a atingir os objetivos propostos e os resultados esperados</p></td><td></td><td></td></tr><tr><td><p>SUBTOTAL</p></td><td><p></p></td><td></td></tr><tr><td><p>Plano de Trabalho Individual (PDI)</p></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td></td></tr><tr><td><p>5. CHEFIA IMEDIATA</p></td></tr><tr><td><p>Local /Data</p><p>_______________________________________</p><p>Assinatura e Carimbo</p></td></tr><tr><td><p>6. CIÊNCIA DA AVALIAÇÃO</p></td></tr><tr><td><p>LOCAL /DATA</p><p>_______________________________________</p><p>Assinatura do Servidor</p></td></tr></table>
+| 1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO |  |  |
+| --- | --- | --- |
+| Nome: |  |  |
+| Cargo: | Matrícula Siape: |  |
+| Lotação/Exercício: |  |  |
+| 2. IDENTIFICAÇÃO DO AVALIADOR |  |  |
+| Nome: |  |  |
+| Cargo: | Matrícula Siape: |  |
+| Lotação/Exercício: |  |  |
+| 3. PERÍODO AVALIATIVO |  |  |
+| 1º de agosto de 2018 a 31 de julho de 2019 |  |  |
+| 4. INSTRUMENTO DE AVALIAÇÃO |  |  |
+| Critérios de Pontuação para os fatores |  |  |
+| 1 (um) ponto: não atendimento, ou seja, não atendeu o esperado para o fator avaliativo;<br>2 (dois) pontos: atendimento parcial, ou seja, atendeu parcialmente o esperado para o fator avaliativo;<br>3 (três) pontos: atendimento satisfatório, ou seja, atendeu o esperado para o fator avaliativo, ainda que com pequenas necessidades de ajustes; |  |  |
+| 4 (quatro) pontos: atendimento totalmente satisfatório, ou seja, atendeu na totalidade o esperado para o fator avaliativo; e<br>5 (cinco) pontos: atendimento com excelência, ou seja, atendeu na totalidade o esperado para o fator avaliativo e ainda superou as expectativas. |  |  |
+| Critérios de Pontuação para o Plano de Desenvolvimento Individual (PDI) |  |  |
+| 20 pontos: PDI: |  |  |
+| 4.1 - AVALIAÇÃO |  |  |
+| Fatores | Descrição | Pontos |
+| Capacidade técnica | Demonstra conhecimento técnico no desenvolvimento das atribuições do cargo, observando o cumprimento de prazos e de padrões de qualidade estabelecidos para o alcance dos objetivos organizacionais |  |
+| Comprometimento com o trabalho | Orienta o desempenho das atividades profissionais para o alcance dos objetivos organizacionais |  |
+| Conduta no desempenho das atribuições do cargo | Demonstra desempenho do trabalho conforme padrões éticos e conduta necessários para o exercício de suas atividades |  |
+| Trabalho em equipe | Demonstra cooperação e participação ativa nas equipes de trabalho, com vistas a atingir os objetivos propostos e os resultados esperados |  |
+| SUBTOTAL |  |  |
+| Plano de Trabalho Individual (PDI) |  |  |
+| TOTAL |  |  |
+| 5. CHEFIA IMEDIATA |  |  |
+| Local /Data<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura e Carimbo |  |  |
+| 6. CIÊNCIA DA AVALIAÇÃO |  |  |
+| LOCAL /DATA<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Servidor |  |  |

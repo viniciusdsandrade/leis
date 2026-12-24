@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/74044/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/74044/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "74044"
-sha256_texto: "e8085937a4e396a3ccc0342dedfa65ee921c8eae5850068250c8b26447c13da0"
+sha256_texto: "10ddca8a719d15c623e1ca908c525c6f76e1bab03dfd86d707c50a67b47be5c7"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 41, de 19 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Fica incluída no Registro de Ajudantes de Despachantes Aduaneiros 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIANA  			FLAVIA RIBEIRO VILLA REAL</p>  		</td>  		<td>  			<p>175.372.178-40</p>  		</td>  		<td>  			<p>10840.721360/2016-86</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| DIANA FLAVIA RIBEIRO VILLA REAL | 175.372.178-40 | 10840.721360/2016-86 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

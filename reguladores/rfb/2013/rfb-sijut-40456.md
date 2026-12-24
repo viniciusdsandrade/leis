@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40456/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40456/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40456"
-sha256_texto: "22ad414fc0d11886fe73fd5d719b6cef61fc90de0f3157a6d86b6282ee8d834e"
+sha256_texto: "e9e0e1a0715cd744245f63c91a60ad4de5f386d6bb051752bcb44cd2632dc0c9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PFO nº 7, de 21 de março de 2013
@@ -39,4 +39,18 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>05.113.460/0001-40 </p>    </td>    <td>    <p>VINHO BRANCO DE MESA    SECO-CANTINA GUARNIERI (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>13.153.610/0001-77 </p>    </td>    <td>    <p>GELAIN (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>13.153.610/0001-77 </p>    </td>    <td>    <p>GELAIN (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>13.153.610/0001-77 </p>    </td>    <td>    <p>GELAIN (VINHO COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>13.153.610/0001-77 </p>    </td>    <td>    <p>GELIAN (VINHO FINO) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>13.153.610/0001-77 </p>    </td>    <td>    <p>GELAIN (VINHO FINO) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>13.153.610/0001-77 </p>    </td>    <td>    <p>GELAIN (VINHO FINO) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87 </p>    </td>    <td>    <p>KROLOWA-BEBIDA ALCOOLICA    MISTA SABOR PESSEGO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87 </p>    </td>    <td>    <p>KROLOWA-BEBIDA ALCOOLICA    MISTA SABOR ABACAXI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87 </p>    </td>    <td>    <p>KROLOWA-BEBIDA ALCOOLICA    MISTA SABOR KIWI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87 </p>    </td>    <td>    <p>KROLOWA-BEBIDA ALCOOLICA    MISTA SABOR MORANGO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87 </p>    </td>    <td>    <p>KROLOWA-BEBIDA ALCOOLICA    MISTA SABOR MARACUJA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87 </p>    </td>    <td>    <p>KROLOWA-BEBIDA ALCOOLICA    MISTA SABOR CEREJA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.113.460/0001-40 | VINHO BRANCO DE MESA SECO-CANTINA GUARNIERI (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | C |
+| 13.153.610/0001-77 | GELAIN (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | C |
+| 13.153.610/0001-77 | GELAIN (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | C |
+| 13.153.610/0001-77 | GELAIN (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E |
+| 13.153.610/0001-77 | GELIAN (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | H |
+| 13.153.610/0001-77 | GELAIN (VINHO FINO) | Acima de 1000ml | 2204.21.00 | H |
+| 13.153.610/0001-77 | GELAIN (VINHO FINO) | Acima de 2000ml | 2204.29.00 | H |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOOLICA MISTA SABOR PESSEGO | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOOLICA MISTA SABOR ABACAXI | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOOLICA MISTA SABOR KIWI | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOOLICA MISTA SABOR MORANGO | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOOLICA MISTA SABOR MARACUJA | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOOLICA MISTA SABOR CEREJA | De 671ml até 1000ml | 2206.00.90 | D |

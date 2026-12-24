@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49561/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49561/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49561"
-sha256_texto: "f5de1dbadfb336965864088510045e379ed67bd019bcf2e3a1a6eaeeaf991dc0"
+sha256_texto: "47be47db98f27edf98d38a029af697cb6ed5e32d263147b0e502487e07414b2e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 11, de 24 de janeiro de 2014
@@ -29,7 +29,13 @@ DECLARA:
 
 **Art. 2º** Os produtos engarrafados pelo estabelecimento e incluídos no registro são os seguintes:
 
-<table>   <tr>    <td>    <p>PRODUTO</p>    </td>    <td>    <p>MARCA</p>    </td>    <td>    <p>Nº    REGISTRO MAPA</p>    </td>    <td>    <p>CAPACIDADE    RECIPIENTE</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto de Mesa Seco</p>    </td>    <td>    <p>Camino Del Cascalho</p>    </td>    <td>    <p>SC-22491    00005-4</p>    </td>    <td>    <p>720    ml, 2 L e 4,5 L</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto de Mesa Suave</p>    </td>    <td>    <p>Camino Del Cascalho</p>    </td>    <td>    <p>SC-22491    00003-8</p>    </td>    <td>    <p>720    ml, 2 L e 4,5 L</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto de Mesa Seco Bordô</p>    </td>    <td>    <p>Camino Del Cascalho</p>    </td>    <td>    <p>SC-22491    00004-6</p>    </td>    <td>    <p>720    ml, 2 L e 4,5 L</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco de Mesa Suave</p>    </td>    <td>    <p>Camino Del Cascalho</p>    </td>    <td>    <p>SC-22491    00001-1</p>    </td>    <td>    <p>720    ml, 2 L e 4,5 L</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco de Mesa Seco</p>    </td>    <td>    <p>Camino Del Cascalho</p>    </td>    <td>    <p>SC-22491    00002-0</p>    </td>    <td>    <p>720    ml, 2 L e 4,5 L</p>    </td>   </tr>  </table>
+| PRODUTO | MARCA | Nº REGISTRO MAPA | CAPACIDADE RECIPIENTE |
+| --- | --- | --- | --- |
+| Vinho Tinto de Mesa Seco | Camino Del Cascalho | SC-22491 00005-4 | 720 ml, 2 L e 4,5 L |
+| Vinho Tinto de Mesa Suave | Camino Del Cascalho | SC-22491 00003-8 | 720 ml, 2 L e 4,5 L |
+| Vinho Tinto de Mesa Seco Bordô | Camino Del Cascalho | SC-22491 00004-6 | 720 ml, 2 L e 4,5 L |
+| Vinho Branco de Mesa Suave | Camino Del Cascalho | SC-22491 00001-1 | 720 ml, 2 L e 4,5 L |
+| Vinho Branco de Mesa Seco | Camino Del Cascalho | SC-22491 00002-0 | 720 ml, 2 L e 4,5 L |
 
 **Art. 3º** Fica revogado o Ato Declaratório Executivo DRF/JOA nº 001, de 10/01/2014, publicado no DOU nº 17, de 24/01/2014, pela falta de discriminação dos produtos incluídos no registro.
 

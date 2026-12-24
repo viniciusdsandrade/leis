@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57863/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57863/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57863"
-sha256_texto: "be386634db4afbe2b67c8215b8f2d0a353a93923a4acf81cba09552a4536b843"
+sha256_texto: "6d96f251aafaf59728a32cdfbbe7007018590a1d2ce79e5b22a3f4bed65cb031"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 44, de 3 de novembro de 2014
@@ -27,7 +27,13 @@ DECLARA:
 
 **Art. 1º** Fica concedido à pessoa jurídica a seguir identificada Habilitação ao Regime de Suspensão da Contribuição para o PIS/PASEP e da COFINS, como Preponderantemente Exportadora, visando aquisição de Matérias-Primas, Produtos Intermediários e Materiais de Embalagem.
 
-<table>  	<col>  	<tr>  		<td>  			<p>INTERESSADO:WILLY  			INSTRUMENTOS DE MEDIÇÃO E CONTROLE LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF/CNPJ:07.645.541/0001-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENDEREÇO:Rua  			João Pessoa, 620 - Centro</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEP:  			95200-000 — SÃO CAETANO - SP</p>  		</td>  	</tr>  </table>
+INTERESSADO:WILLY INSTRUMENTOS DE MEDIÇÃO E CONTROLE LTDA
+
+CPF/CNPJ:07.645.541/0001-16
+
+ENDEREÇO:Rua João Pessoa, 620 - Centro
+
+CEP: 95200-000 — SÃO CAETANO - SP
 
 **Art. 2º** O estabelecimento está obrigado ao cumprimento das normas previstas na Lei 10.865/2004 e Instrução Normativa SRF nº 595/2005, com todas as suas alterações, e demais atos normativos que regem a matéria, sob pena de cancelamento do registro, na forma do art. 7º da referida IN-SRF 595/2005.
 

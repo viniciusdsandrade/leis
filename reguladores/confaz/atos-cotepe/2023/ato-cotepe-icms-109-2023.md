@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>RJ</p> </td> <td> <p>42.150.391/0047-53</p> </td> <td> <p>86.841.79-7</p> </td> <td> <p>BRASKEN S/A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>23</td><td>RJ</td><td>42.150.391/0047-53</td><td>86.841.79-7</td><td>BRASKEN S/A</td></tr>
+</table>
 
 ”.
 

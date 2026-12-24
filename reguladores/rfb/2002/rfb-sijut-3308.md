@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3308/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3308/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3308"
-sha256_texto: "9280b9fc88700f7159c2e68bf1602b6ed504a7db1e88e2e8566dc076837b0c4b"
+sha256_texto: "18ca3a47536a5bcc890764b808cba9801819082c5d3b73f9670136fb2d618d8c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 4, de 31 de janeiro de 2002
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: SCANIA/CMA COMETA Versão: passageiros Capacidade de transporte: 47 ou, na versão sem banheiro, 49 pessoas sentadas, incluindo o condutor. Tipo de Ignição: por compressão (diesel ou semidiesel) Cilindradas: 12.000 cm³ Marca: SCANIA Fabricante: CMA - Cia. Manufatureira Auxiliar Ano/modelo: 2002
 
-<table>   <tr>    <td>    <p>Nome do veículo: SCANIA/CMA COMETA</p>    </td>   </tr>   <tr>    <td>    <p>Versão: passageiros.</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 47 ou,na versão sem    banheiro, 49 pessoas sentadas,incluindo o condutor.</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de Ignição: por compressão (diesel ou semidiesel)</p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 12.000 cm³</p>    </td>   </tr>   <tr>    <td>    <p>Marca: SCANIA</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: CMA - Cia. Manufatureira Auxiliar</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2002</p>    </td>   </tr>  </table>
+Nome do veículo: SCANIA/CMA COMETA
+
+Versão: passageiros.
+
+Capacidade de transporte: 47 ou,na versão sem banheiro, 49 pessoas sentadas,incluindo o condutor.
+
+Tipo de Ignição: por compressão (diesel ou semidiesel)
+
+Cilindradas: 12.000 cm³
+
+Marca: SCANIA
+
+Fabricante: CMA - Cia. Manufatureira Auxiliar
+
+Ano/modelo: 2002

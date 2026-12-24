@@ -27,7 +27,11 @@ CONSELHO REGIONAL DE BIOMEDICINA 2ª REGIÃO
 
 1ª REFORMULAÇÃO ORÇAMENTÁRIA - EXERCÍCIO 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>10.239.089,00</p></td>      <td rowspan="1" colspan="1"><p>9.889.089,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>350.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.239.089,00</p></td>      <td rowspan="1" colspan="1"><p>10.239.089,00</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 10.239.089,00 | 9.889.089,00 |
+| RECEITAS E DESPESAS DE CAPITAL | 0,00 | 350.000,00 |
+| TOTAL | 10.239.089,00 | 10.239.089,00 |
 
 EDGAR GARCEZ JUNIOR
 

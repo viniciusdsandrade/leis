@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71897/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71897"
-sha256_texto: "a8fe823bfbb004b03e1ddd18cc681a20baf2553ae115178359b43429d029270d"
+sha256_texto: "8d766c580ad79c990a6891331535ba94da863f2a7b728993a2ccb540b3aa0051"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 47, de 29 de fevereiro de 2016
@@ -25,7 +25,35 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no exercício das a
 
 **Art. 1º** - Declarar canceladas as habilitações ao gozo dos benefícios fiscais referentes à realização no Brasil dos Jogos Olímpicos e Jogos Paraolímpicos de 2016, concedidas pelos Atos Declaratórios Executivos abaixo relacionados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ1/502/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>CCN  			CENTRO DE CONVENÇÕES LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>06.149.097/0001-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.018637/1015-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ1/198/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>NEOTREND  			ASSESSORIA EMPRESARIAL LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>08.218.105/0001-23</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.022168/0614-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ1/349/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>MKS  			EQUIPAMENTOS HIDRÁULICOS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>01.420.613/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.032643/0715-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ1/265/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>VIA  			MIDIA CONSULTORIA E SERVIÇOS DE MARKETING LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>07.057.213/0001-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.036177/0615-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ1/116/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>GADOTTI  			CAR SERALHERIA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>04.020.125/0001-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>10010.038861/0315-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ2/161/2013</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>SR  			PROMOÇÕES CULTURAIS LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>31.887.847/0001-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>18470.724977/2013-78</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADE:</p>  		</td>  		<td>  			<p>DRF/RJ2/160/2013</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMPRESA:</p>  		</td>  		<td>  			<p>SERIOUS  			UNUSUAL FORNECIMENTO DE EQUIPAMENTOS E SERVIÇOS PARA  			EVENTOS LTDA EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>17.703.456/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO/DOSSIÊ:</p>  		</td>  		<td>  			<p>18470.726289/2013-42</p>  		</td>  	</tr>  </table>
+| ADE: | DRF/RJ1/502/2015 |
+| --- | --- |
+| EMPRESA: | CCN CENTRO DE CONVENÇÕES LTDA |
+| CNPJ: | 06.149.097/0001-85 |
+| PROCESSO/DOSSIÊ: | 10010.018637/1015-28 |
+| ADE: | DRF/RJ1/198/2014 |
+| EMPRESA: | NEOTREND ASSESSORIA EMPRESARIAL LTDA - ME |
+| CNPJ: | 08.218.105/0001-23 |
+| PROCESSO/DOSSIÊ: | 10010.022168/0614-93 |
+| ADE: | DRF/RJ1/349/2015 |
+| EMPRESA: | MKS EQUIPAMENTOS HIDRÁULICOS LTDA |
+| CNPJ: | 01.420.613/0001-40 |
+| PROCESSO/DOSSIÊ: | 10010.032643/0715-83 |
+| ADE: | DRF/RJ1/265/2015 |
+| EMPRESA: | VIA MIDIA CONSULTORIA E SERVIÇOS DE MARKETING LTDA |
+| CNPJ: | 07.057.213/0001-07 |
+| PROCESSO/DOSSIÊ: | 10010.036177/0615-42 |
+| ADE: | DRF/RJ1/116/2015 |
+| EMPRESA: | GADOTTI CAR SERALHERIA LTDA - ME |
+| CNPJ: | 04.020.125/0001-34 |
+| PROCESSO/DOSSIÊ: | 10010.038861/0315-71 |
+| ADE: | DRF/RJ2/161/2013 |
+| EMPRESA: | SR PROMOÇÕES CULTURAIS LTDA - EPP |
+| CNPJ: | 31.887.847/0001-63 |
+| PROCESSO/DOSSIÊ: | 18470.724977/2013-78 |
+| ADE: | DRF/RJ2/160/2013 |
+| EMPRESA: | SERIOUS UNUSUAL FORNECIMENTO DE EQUIPAMENTOS E SERVIÇOS PARA EVENTOS LTDA EPP |
+| CNPJ: | 17.703.456/0001-10 |
+| PROCESSO/DOSSIÊ: | 18470.726289/2013-42 |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

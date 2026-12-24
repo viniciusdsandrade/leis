@@ -21,22 +21,98 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar os resultados dos Concursos Públicos para Carreira de Magistério Superior promovidos por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Engenharia de Transportes e Geodésia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Engenharia de Tráfego</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030649/2024-71</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><em>Campus:</em>Salvador</td><td>Unidade Universitária: Escola Politécnica</td></tr>
+<tr><td>Departamento: Engenharia de Transportes e Geodésia</td><td>Área de Conhecimento: Engenharia de Tráfego</td></tr>
+<tr><td>Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td>Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td>Processo: 23066.030649/2024-71</td><td>Vagas: 1</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Engenharia do Produto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030784/2024-17</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thayla Tavares de Sousa Zomer</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Escola Politécnica |
+| --- | --- |
+| Departamento: Engenharia Mecânica | Área de Conhecimento: Engenharia do Produto |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.030784/2024-17 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Thayla Tavares de Sousa Zomer |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Projetos Mecânicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030841/2024-68</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><em>Campus:</em>Salvador</td><td>Unidade Universitária: Escola Politécnica</td></tr>
+<tr><td>Departamento: Engenharia Mecânica</td><td>Área de Conhecimento: Projetos Mecânicos</td></tr>
+<tr><td>Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td>Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td>Processo: 23066.030841/2024-68</td><td>Vagas: 1</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MED D85 - Semiologia Médica; MED E17 - Medicina de Família e Comunidade II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.027401/2024-23</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Fernandes Weyll Pimentel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Maria Gabriela Fernandes Dezan</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Clarissa de Castro Carvalho Pedreira</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Faculdade de Medicina da Bahia |
+| --- | --- |
+| Departamento: Saúde da Família | Área de Conhecimento: MED D85 - Semiologia Médica; MED E17 - Medicina de Família e Comunidade II |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A | Regime de Trabalho: 40 Horas Semanais |
+| Processo: 23066.027401/2024-23 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Rodrigo Fernandes Weyll Pimentel |
+| 2º | Maria Gabriela Fernandes Dezan |
+| 3º | Clarissa de Castro Carvalho Pedreira |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Matemática e Estatística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Matemática</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Educação Matemática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030081/2024-99</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Katia Cristina Lima Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ismael Santos Lira</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Instituto de Matemática e Estatística |
+| --- | --- |
+| Departamento: Matemática | Área de Conhecimento: Educação Matemática |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.030081/2024-99 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Katia Cristina Lima Santana |
+| 2º | Ismael Santos Lira |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Matemática e Estatística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Matemática</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Matemática Pura e Aplicada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030155/2024-97</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Igor Chagas Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Francisco Javier Vielma Leal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ana Carolina de Carvalho Mancur</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Johnatan da Silva Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Shangjie Yang</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Instituto de Matemática e Estatística |
+| --- | --- |
+| Departamento: Matemática | Área de Conhecimento: Matemática Pura e Aplicada |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.030155/2024-97 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Igor Chagas Santos |
+| 2º | Francisco Javier Vielma Leal |
+| 3º | Ana Carolina de Carvalho Mancur |
+| 4º | Johnatan da Silva Costa |
+| 5º | Shangjie Yang |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Matemática e Estatística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Estatística</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Métodos Estatísticos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030411/2024-26</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rodney Vasconcelos Fonseca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Freitas de Mello e Silva</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Instituto de Matemática e Estatística |
+| --- | --- |
+| Departamento: Estatística | Área de Conhecimento: Métodos Estatísticos |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.030411/2024-26 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Rodney Vasconcelos Fonseca |
+| 2º | Juliana Freitas de Mello e Silva |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto Multidisciplinar em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Instituto Multidisciplinar em Saúde</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Medicina de Família e Comunidade/lnternato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.031297/2024-71</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Correia de Sousa da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Teixeira Ferro Pereira</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Vitória da Conquista | Unidade Universitária: Instituto Multidisciplinar em Saúde |
+| --- | --- |
+| Departamento: Instituto Multidisciplinar em Saúde | Área de Conhecimento: Medicina de Família e Comunidade/lnternato |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Auxiliar | Regime de Trabalho: 20 Horas Semanais |
+| Processo: 23066.031297/2024-71 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Rafael Correia de Sousa da Silva |
+| 2º | Amanda Teixeira Ferro Pereira |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto Multidisciplinar em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Instituto Multidisciplinar em Saúde</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Urgência e Emergência/lnternato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.031296/2024-27</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luciana Cardoso Silva Lima Prado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Cinara Dourado Pereira Correia Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Roberto de Matos Filho</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Vitória da Conquista | Unidade Universitária: Instituto Multidisciplinar em Saúde |
+| --- | --- |
+| Departamento: Instituto Multidisciplinar em Saúde | Área de Conhecimento: Urgência e Emergência/lnternato |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Auxiliar | Regime de Trabalho: 20 Horas Semanais |
+| Processo: 23066.031296/2024-27 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Luciana Cardoso Silva Lima Prado |
+| 2º | Cinara Dourado Pereira Correia Santos |
+| 3º | Carlos Roberto de Matos Filho |
 
 Jeilson Barreto Andrade

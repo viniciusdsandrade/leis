@@ -21,7 +21,9 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS - ANTAQ, no uso
 
 **Art. 1º** Aprovar a meta institucional global da ANTAQ para o período de 1º de agosto de 2024 a 31 de julho de 2025, para fins de concessão da Gratificação de Desempenho dos Planos Especiais de Cargos das Agências Reguladoras - GDPCAR, na forma estabelecida a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CUMPRIMENTO DO PLANO DE FISCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Realizar 1.185 ações de Fiscalização em Empresas de Serviços e de Exploração da Infraestrutura do Transporte Aquaviário.</p></td>     </tr>    </tbody>   </table>
+| N° | INDICADOR | META |
+| --- | --- | --- |
+| 1 | CUMPRIMENTO DO PLANO DE FISCALIZAÇÃO | Realizar 1.185 ações de Fiscalização em Empresas de Serviços e de Exploração da Infraestrutura do Transporte Aquaviário. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

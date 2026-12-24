@@ -43,4 +43,13 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>INCENTIVO FINANCEIRO (PARCELA ÚNICA)</p></td></tr><tr><td><p>310620</p></td><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>3</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 120.000,00</p></td></tr><tr><td><p>313630</p></td><td><p>MG</p></td><td><p>JOÃO PINHEIRO</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>315250</p></td><td><p>MG</p></td><td><p>POUSO ALEGRE</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 75.000,00</p></td></tr><tr><td><p>510840</p></td><td><p>MT</p></td><td><p>VÁRZEA GRANDE</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 75.000,00</p></td></tr><tr><td><p>330385</p></td><td><p>RJ</p></td><td><p>PATY DO ALFERES</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>240760</p></td><td><p>RN</p></td><td><p>MESSIAS TARGINO</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>110028</p></td><td><p>RO</p></td><td><p>ROLIM DE MOURA</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>IMPLANTAÇÃO</p></td><td><p>R$ 75.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>7 MUNICÍPIOS</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>R$ 525.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | TIPO CEO | GESTÃO | PEDIDO | INCENTIVO FINANCEIRO (PARCELA ÚNICA) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 310620 | MG | BELO HORIZONTE | 3 | MUNICIPAL | IMPLANTAÇÃO | R$ 120.000,00 |
+| 313630 | MG | JOÃO PINHEIRO | 1 | MUNICIPAL | IMPLANTAÇÃO | R$ 60.000,00 |
+| 315250 | MG | POUSO ALEGRE | 2 | MUNICIPAL | IMPLANTAÇÃO | R$ 75.000,00 |
+| 510840 | MT | VÁRZEA GRANDE | 2 | MUNICIPAL | IMPLANTAÇÃO | R$ 75.000,00 |
+| 330385 | RJ | PATY DO ALFERES | 1 | MUNICIPAL | IMPLANTAÇÃO | R$ 60.000,00 |
+| 240760 | RN | MESSIAS TARGINO | 1 | MUNICIPAL | IMPLANTAÇÃO | R$ 60.000,00 |
+| 110028 | RO | ROLIM DE MOURA | 2 | MUNICIPAL | IMPLANTAÇÃO | R$ 75.000,00 |
+| TOTAL | 7 MUNICÍPIOS | - | - | - | R$ 525.000,00 |  |

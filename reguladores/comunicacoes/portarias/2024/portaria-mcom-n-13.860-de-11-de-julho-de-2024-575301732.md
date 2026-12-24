@@ -31,8 +31,17 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE DE TELEVISÃO MANAUARA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO BARÉ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO DE URUCURITUBA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO BOAS NOVAS</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR (EMPATE) | SOCIEDADE DE TELEVISÃO MANAUARA LTDA. | HABILITADA |
+| 1° LUGAR (EMPATE) | RÁDIO BARÉ LTDA. | HABILITADA |
+| 3° LUGAR | MUNICÍPIO DE URUCURITUBA | HABILITADA |
+| 4° LUGAR | FUNDAÇÃO BOAS NOVAS | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 107/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.008684/2020-19.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e MUNICÍPIO DE URUCURITUBA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 107/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.008684/2020-19. |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e MUNICÍPIO DE URUCURITUBA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

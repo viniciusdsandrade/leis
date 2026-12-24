@@ -57,12 +57,21 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I — Municípios com adequação de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AC</p></td><td><p>1200393</p></td><td><p>Porto Walter</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1504000</p></td><td><p>Limoeiro do Ajuru</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AC | 1200393 | Porto Walter | 1 |
+| PA | 1504000 | Limoeiro do Ajuru | 1 |
+| Total | - | 2 | 2 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AC</p></td><td><p>1200393</p></td><td><p>Porto Walter</p></td><td><p>1</p></td><td><p>0000005487</p></td><td><p>-</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1504000</p></td><td><p>Limoeiro do Ajuru</p></td><td><p>1</p></td><td><p>0000025410</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| AC | 1200393 | Porto Walter | 1 | 0000005487 | - | 4 |
+| PA | 1504000 | Limoeiro do Ajuru | 1 | 0000025410 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>PA</p></td><td><p>1504000</p></td><td><p>Limoeiro do Ajuru</p></td><td><p>1</p></td><td><p>0000025410</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1504000 | Limoeiro do Ajuru | 1 | 0000025410 | - | - | 4 | - | - |

@@ -21,7 +21,11 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar as Superintendências do Patrimônio da União no Espírito Santo, Paraná e São Paulo, respectivamente, a realizar os procedimentos para alienação onerosa dos bens a seguir discriminados, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>ES</p></td><td><p>Vitória</p></td><td><p>Av. Vitória, 2073, Nazareth</p></td><td><p>75.701</p></td><td><p>2º Cartório de Registro de Imóveis</p></td><td><p>Terreno</p></td><td><p>2.431,00 m²</p></td></tr><tr><td><p>PR</p></td><td><p>Apucarana</p></td><td><p>Rodovia BR 376 - Rodovia do Café - S/Nº - KM 05 - Vila São Francisco</p></td><td><p>2.954</p></td><td><p>1º Ofício de Registro de Imóveis</p></td><td><p>Armazém</p></td><td><p>Terreno: 90.149,00 m²</p><p>Benfeitoria: 31.717,50 m²</p></td></tr><tr><td><p>SP</p></td><td><p>São Carlos</p></td><td><p>Lote 84, Quadra 02, Zona Industrial (Rua João Abdelnur, s/nº, Jd. Nova)</p></td><td><p>36.397</p></td><td><p>Cartório de Registro de Imóveis</p></td><td><p>Terreno</p></td><td><p>800,00 m²</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | Vitória | Av. Vitória, 2073, Nazareth | 75.701 | 2º Cartório de Registro de Imóveis | Terreno | 2.431,00 m² |
+| PR | Apucarana | Rodovia BR 376 - Rodovia do Café - S/Nº - KM 05 - Vila São Francisco | 2.954 | 1º Ofício de Registro de Imóveis | Armazém | Terreno: 90.149,00 m²<br>Benfeitoria: 31.717,50 m² |
+| SP | São Carlos | Lote 84, Quadra 02, Zona Industrial (Rua João Abdelnur, s/nº, Jd. Nova) | 36.397 | Cartório de Registro de Imóveis | Terreno | 800,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

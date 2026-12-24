@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39908/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39908/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39908"
-sha256_texto: "dacc0bf2859a720fca8db8196fb46c6bb0fbe460cc31fd96876ec4180f69a654"
+sha256_texto: "52e235d00d60d46735e52827f3ca349ba2ad30982f3ef0b94dd1db562802fb35"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 4, de 4 de março de 2013
@@ -35,6 +35,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DO PORTO DE SALVADOR, atendendo ao previsto no ar
 
 ## ANEXO
 
-<table>   <tr>    <td>    <p>Nº NO CNPJ </p>    </td>    <td>    <p>CONTRATANTE </p>    </td>    <td>    <p>Nº DO CONTRATO </p>    </td>    <td>    <p>TERMO FINAL </p>    </td>   </tr>   <tr>    <td>    <p>15.126.451/0001-47 </p>    </td>    <td rowspan="3">    <p>PETRÓLEO BRASILEIRO S.A.</p>    <p> </p>    <p> </p>    </td>    <td rowspan="3">    <p>2700.0013971.05.2 </p>    <p> </p>    <p> </p>    </td>    <td rowspan="3">    <p>24/08/2014 </p>    <p> </p>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>15.126.451/0004-90 </p>    </td>   </tr>   <tr>    <td>    <p>15.126.451/0020-00 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Nº NO CNPJ</td><td>CONTRATANTE</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>15.126.451/0001-47</td><td rowspan="3">PETRÓLEO BRASILEIRO S.A.</td><td rowspan="3">2700.0013971.05.2</td><td rowspan="3">24/08/2014</td></tr>
+<tr><td>15.126.451/0004-90</td></tr>
+<tr><td>15.126.451/0020-00</td></tr>
+</table>
 
 LUCIANO FREITAS MACIEL

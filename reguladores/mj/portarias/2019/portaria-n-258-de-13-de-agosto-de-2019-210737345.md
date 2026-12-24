@@ -33,4 +33,10 @@ Unidade de Avaliação: Arquivo Nacional
 
 Ano Base: 2018 - 2019
 
-<table><tr></tr><tr><td><p>PROGRAMA</p></td><td><p>AÇÃO</p></td><td><p>META FÍSICA</p></td><td><p>UNIDADE DE MEDIDA</p></td><td><p>PREVISTO</p></td><td><p>REALIZADO</p></td><td><p>PERCENTUAL (%)</p></td></tr><tr><td><p>Democratização do Acesso à Informação Arquivística do Governo Federal</p></td><td><p>Preservação do Acervo Nacional</p></td><td><p>Acervo Preservado</p></td><td><p>unidade</p></td><td><p>1.423.552</p></td><td><p>1.548.38</p></td><td><p>109</p></td></tr><tr><td></td><td><p>Gestão de Documentos da Administração Pública Federal</p></td><td><p>Órgão / Entidade Atendido</p></td><td><p>unidade</p></td><td><p>150</p></td><td><p>183</p></td><td><p>122</p></td></tr><tr><td></td><td><p>Sistema de Atendimento ao Usuário</p></td><td><p>Usuário Atendido</p></td><td><p>unidade</p></td><td><p>3.000.000</p></td><td><p>13.860.231</p></td><td><p>462</p></td></tr><tr><td></td><td><p>Promoção de Eventos Culturais</p></td><td><p>Evento Realizado</p></td><td><p>unidade</p></td><td><p>40</p></td><td><p>106</p></td><td><p>265</p></td></tr><tr><td><p>Índice Institucional Global</p></td><td><p>239,5</p></td></tr></table>
+| PROGRAMA | AÇÃO | META FÍSICA | UNIDADE DE MEDIDA | PREVISTO | REALIZADO | PERCENTUAL (%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Democratização do Acesso à Informação Arquivística do Governo Federal | Preservação do Acervo Nacional | Acervo Preservado | unidade | 1.423.552 | 1.548.38 | 109 |
+|  | Gestão de Documentos da Administração Pública Federal | Órgão / Entidade Atendido | unidade | 150 | 183 | 122 |
+|  | Sistema de Atendimento ao Usuário | Usuário Atendido | unidade | 3.000.000 | 13.860.231 | 462 |
+|  | Promoção de Eventos Culturais | Evento Realizado | unidade | 40 | 106 | 265 |
+| Índice Institucional Global | 239,5 |  |  |  |  |  |

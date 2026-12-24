@@ -35,4 +35,12 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>ESCOLARIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administrador</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Técnico-Administrativo</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Comunicação Social</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Assuntos Educacionais</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arquivista</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>    </tbody>   </table>
+| CARGO | ESCOLARIDADE | QUANTIDADE |
+| --- | --- | --- |
+| Administrador | NS | 5 |
+| Analista Técnico-Administrativo | NS | 3 |
+| Contador | NS | 1 |
+| Técnico em Comunicação Social | NS | 1 |
+| Técnico em Assuntos Educacionais | NS | 1 |
+| Arquivista | NS | 1 |
+| TOTAL | - | 12 |

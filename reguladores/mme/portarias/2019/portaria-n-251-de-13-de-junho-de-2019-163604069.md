@@ -39,7 +39,12 @@ III - a data de referência para desconto dos fluxos de caixa será a Data Efeti
 
 VI - os investimentos previstos nos fluxos de caixa deverão considerar as seguintes métricas de custos unitários, em milhões de dólares norte-americanos:
 
-<table><tr></tr><tr><td><p>Campo</p></td><td><p>Poços</p></td><td><p>Equipamentos</p><p>Submarinos</p></td><td><p>Plataformas de</p><p>Produção</p></td></tr><tr><td><p>Búzios</p></td><td><p>185,8</p></td><td><p>94,9</p></td><td><p>2.314,0</p></td></tr><tr><td><p>Sépia</p></td><td><p>172,1</p></td><td><p>87,8</p></td><td><p>2.116,6</p></td></tr><tr><td><p>Atapu</p></td><td><p>167,1</p></td><td><p>76,6</p></td><td><p>1.687,5</p></td></tr><tr><td><p>Itapu</p></td><td><p>176,1</p></td><td><p>95,1</p></td><td><p>1.629,1</p></td></tr></table>
+| Campo | Poços | Equipamentos<br>Submarinos | Plataformas de<br>Produção |
+| --- | --- | --- | --- |
+| Búzios | 185,8 | 94,9 | 2.314,0 |
+| Sépia | 172,1 | 87,8 | 2.116,6 |
+| Atapu | 167,1 | 76,6 | 1.687,5 |
+| Itapu | 176,1 | 95,1 | 1.629,1 |
 
 ..............................................................................................................................
 

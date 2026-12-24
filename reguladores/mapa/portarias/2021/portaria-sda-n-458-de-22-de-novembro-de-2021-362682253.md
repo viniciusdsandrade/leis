@@ -267,7 +267,10 @@ VI - revalidar a limpeza de arraste ou o sequenciamento da produção se os resu
 
 **§ 3º** A interpretação dos resultados dos testes de homogeneidade será feita de acordo com a tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Método</p></td>      <td rowspan="1" colspan="1"><p>Valores expressos em termos de</p></td>      <td rowspan="1" colspan="1"><p>Limite aceitável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação por contagem de partículas metálicas</p></td>      <td rowspan="1" colspan="1"><p>Probabilidade (p)</p></td>      <td rowspan="1" colspan="1"><p> &gt; 5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação da concentração de substância</p></td>      <td rowspan="1" colspan="1"><p>Coeficiente de variação (CV)</p></td>      <td rowspan="1" colspan="1"><p> &lt; 10%</p></td>     </tr>    </tbody>   </table>
+| Método | Valores expressos em termos de | Limite aceitável |
+| --- | --- | --- |
+| Avaliação por contagem de partículas metálicas | Probabilidade (p) | &gt; 5% |
+| Avaliação da concentração de substância | Coeficiente de variação (CV) | &lt; 10% |
 
 ##### Seção IV - Da validação de limpeza de arraste e da validação do plano de sequenciamento da produção
 

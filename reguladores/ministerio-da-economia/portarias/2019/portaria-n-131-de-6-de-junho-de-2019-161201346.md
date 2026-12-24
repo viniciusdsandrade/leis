@@ -29,4 +29,10 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 (Anexo I ao Decreto no 9.711, de 15 de fevereiro de 2019)
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>9.600.000</p></td><td><p>9.600.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>9.600.000</p></td><td><p>9.600.000</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 0 | 0 | 9.600.000 | 9.600.000 |
+|  | TOTAL | 0 | 0 | 0 | 9.600.000 | 9.600.000 |

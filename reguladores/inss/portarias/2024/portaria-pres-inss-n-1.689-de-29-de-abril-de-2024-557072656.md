@@ -51,13 +51,28 @@ SOLICITAÇÃO DE CADASTRO NO FALA.BR
 
 1\. DADOS DO OPERADOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME COMPLETO</p></td>      <td rowspan="1" colspan="1"><p>CPF nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE nº</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE VINCULAÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>OL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CARGO/FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>E-MAIL INSTITUCIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NOME COMPLETO</td><td>CPF nº</td></tr>
+<tr><td>MATRÍCULA SIAPE nº</td><td>UNIDADE DE VINCULAÇÃO</td><td>OL</td></tr>
+<tr><td colspan="3">CARGO/FUNÇÃO</td></tr>
+<tr><td colspan="3">E-MAIL INSTITUCIONAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 2\. RESPONSÁVEL PELA UNIDADE ADMINISTRATIVA DE VINCULAÇÃO DO CADASTRO
 
 GESTOR DA UNIDADE ou AUTORIDADE COMPETENTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME COMPLETO</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE nº</p></td>      <td rowspan="1" colspan="1"><p>CPF nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO OU FUNÇÃO</p></td>      <td rowspan="1" colspan="2"><p>UNIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>E-MAIL PARA RECEBER NOTIFICAÇÕES DO FALA.BR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ACESSO LIMITADO AO FORMULÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DENÚNCIA (abrange as manifestações do tipo denúncia, bem como a comunicação)</p><p></p><p>PADRÃO (abrange as manifestações do tipo elogio, reclamação, solicitação e sugestão.)</p><p></p><p>SIMPLIFIQUE (abrange a manifestação do tipo simplificação.)</p><p></p><p>ACESSO À INFORMAÇÃO (abrange a manifestação do tipo acesso à informação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>JUSTIFICATIVA e FINALIDADE DO ACESSO</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOME COMPLETO</td><td>MATRÍCULA SIAPE nº</td><td>CPF nº</td></tr>
+<tr><td>CARGO OU FUNÇÃO</td><td colspan="2">UNIDADE</td></tr>
+<tr><td colspan="3">E-MAIL PARA RECEBER NOTIFICAÇÕES DO FALA.BR</td></tr>
+<tr><td colspan="3">ACESSO LIMITADO AO FORMULÁRIO</td></tr>
+<tr><td colspan="3">DENÚNCIA (abrange as manifestações do tipo denúncia, bem como a comunicação)<br>PADRÃO (abrange as manifestações do tipo elogio, reclamação, solicitação e sugestão.)<br>SIMPLIFIQUE (abrange a manifestação do tipo simplificação.)<br>ACESSO À INFORMAÇÃO (abrange a manifestação do tipo acesso à informação)</td></tr>
+<tr><td colspan="3">JUSTIFICATIVA e FINALIDADE DO ACESSO</td></tr>
+</table>
 
 TERMO DE RESPONSABILIDADE
 

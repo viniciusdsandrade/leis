@@ -39,4 +39,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 RELAÇÃO DE PROJETOS DE APOIOS E DOS SERVIÇOS AMBULATORIAIS E HOSPITALARES ESSENCIAIS PARA O SUS NÃO REMUNERADOS, APTOS A TEREM A EXECUÇÃO MANTIDA NO PRAZO DEFINITIVO DE 90 (NOVENTA) DIAS, A PARTIR DE 1º DE JULHO DE 2018.
 
-<table><tr></tr><tr><td><p>SECRETARIA OU ÓRGÃO VINCULADO AO MINISTÉRIO DA SAÚDE</p></td><td><p>ENTIDADE DE SAÚDE DE RECONHECIDA EXCELÊNCIA</p></td><td><p>NUP</p></td><td><p>PROJETO</p></td></tr><tr><td><p>SAS</p></td><td><p>Sociedade Beneficente Israelita Brasileira - Hospital Albert Einstein</p></td><td><p>25000.014822/2015-93</p></td><td><p>Estudo de custos e desfechos clínicos de pacientes internados em um Hospital Municipal da Cidade de São Paulo</p></td></tr><tr><td><p>Gestor Local SMS/RS</p></td><td><p>Associação Hospitalar Moinhos deVento</p></td><td><p>25000.025856/2015-11</p></td><td><p>Serviços Assistenciais Complementares Atenção à Saúde</p></td></tr></table>
+| SECRETARIA OU ÓRGÃO VINCULADO AO MINISTÉRIO DA SAÚDE | ENTIDADE DE SAÚDE DE RECONHECIDA EXCELÊNCIA | NUP | PROJETO |
+| --- | --- | --- | --- |
+| SAS | Sociedade Beneficente Israelita Brasileira - Hospital Albert Einstein | 25000.014822/2015-93 | Estudo de custos e desfechos clínicos de pacientes internados em um Hospital Municipal da Cidade de São Paulo |
+| Gestor Local SMS/RS | Associação Hospitalar Moinhos deVento | 25000.025856/2015-11 | Serviços Assistenciais Complementares Atenção à Saúde |

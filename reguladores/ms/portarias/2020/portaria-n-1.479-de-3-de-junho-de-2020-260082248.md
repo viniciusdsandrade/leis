@@ -39,4 +39,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR A SER DEVOLVIDO</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>HGF HOSPITAL GERAL DE FORTALEZA</p></td><td><p>2497654</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>26</p></td><td><p>R$ 1.440.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL DE Nº LEITOS | VALOR A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 230440 | FORTALEZA | HGF HOSPITAL GERAL DE FORTALEZA | 2497654 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 26 | R$ 1.440.000,00 |

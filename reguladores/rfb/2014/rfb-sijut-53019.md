@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53019/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53019/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53019"
-sha256_texto: "438d2e8a23f530d32100fde12bf57ae58e93fb49a2e280dcc5b9fb73591a260e"
+sha256_texto: "358ee5170baa07847442bdef8a2b16f258d3e23ff57cff5436f60ee48bd23f38"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CTA nº 70, de 4 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, usando da competência que 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados em relação aos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas abaixo listadas, com efeitos a partir de 1º de julho de 2014, conforme os fatos relatados e propostas exaradas nos respectivos processos administrativos.
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>NOME</p>  							</td>  							<td>  								<p>Nº  								DO PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>78.432.739/0001-60  								  								</p>  							</td>  							<td>  								<p>J.  								PONTES &amp; CIA LTDA - ME</p>  							</td>  							<td>  								<p>18042-721467/2013-99</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>81.097.891/0001-48</p>  							</td>  							<td>  								<p>GIRASOL  								MATERIAIS DE CONSTRUCAO LTDA - ME</p>  							</td>  							<td>  								<p>18042-721392/2013-46</p>  							</td>  						</tr>  					</table>
+| CNPJ | NOME | Nº DO PROCESSO |
+| --- | --- | --- |
+| 78.432.739/0001-60 | J. PONTES &amp; CIA LTDA - ME | 18042-721467/2013-99 |
+| 81.097.891/0001-48 | GIRASOL MATERIAIS DE CONSTRUCAO LTDA - ME | 18042-721392/2013-46 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

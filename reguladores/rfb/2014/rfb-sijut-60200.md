@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60200/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60200/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60200"
-sha256_texto: "b1a0526805ed88e80d6aca7600be391a7366b333bb8e98af3ed84f13d80b6c25"
+sha256_texto: "71523389b363887bc8533104bcf342589564d43533e0ba53a515a7f9d312ba9f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SLS nº 10, de 30 de dezembro de 2014
@@ -41,8 +41,21 @@ MINISTÉRIO DA FAZENDA SECRETARIA DA RECEITA FEDERAL DO BRASIL
 
 IPI Solicitação de Enquadramento de Bebida Data: 30/12/2014
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Atendimento  			- Relação de ADE - Detalhes</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>03201  			- DRF-SAO LUIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			ADE:   			</p>  		</td>  		<td>  			<p> 000010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ano:  			  			</p>  		</td>  		<td>  			<p> 2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> Data  			de Criação do ADE:   			</p>  		</td>  		<td>  			<p> 30/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			ADE de Publicação no DOU:   			</p>  		</td>  		<td>  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de Publicação no DOU:   			</p>  		</td>  		<td>  			<p> 0</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Atendimento - Relação de ADE - Detalhes</td></tr>
+<tr><td colspan="2">03201 - DRF-SAO LUIS</td></tr>
+<tr><td>Número ADE:</td><td>000010</td></tr>
+<tr><td>Ano:</td><td>2014</td></tr>
+<tr><td>Data de Criação do ADE:</td><td>30/12/2014</td></tr>
+<tr><td>Número ADE de Publicação no DOU:</td><td>0</td></tr>
+<tr><td>Data de Publicação no DOU:</td><td>0</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			 (mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.185.037/0001-43</p>  		</td>  		<td>  			<p>SAO  			BRAZ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.185.037/0001-43</p>  		</td>  		<td>  			<p>3  			COROAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.185.037/0001-43</p>  		</td>  		<td>  			<p>GAÚCHO  			COROADO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.185.037/0001-43</p>  		</td>  		<td>  			<p>BRAZLOWA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.185.037/0001-43 | SAO BRAZ | De 671ml até 1000ml | 2206.00.90 | D |
+| 08.185.037/0001-43 | 3 COROAS | De 671ml até 1000ml | 2206.00.90 | D |
+| 08.185.037/0001-43 | GAÚCHO COROADO | De 671ml até 1000ml | 2206.00.90 | D |
+| 08.185.037/0001-43 | BRAZLOWA | De 671ml até 1000ml | 2208.90.00 | H |
 
 CATHERINE DE ASSUNÇÃO COSTA

@@ -33,7 +33,9 @@ Considerando a Portaria nº 2.699/GM/MS, de 5 de outubro de 2020, que autoriza a
 
 **Art. 1º** Fica desabilitada a proposta de construção do Município de Belém (PA), razão do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência, conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Componente</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Proposta FNS</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Valor da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Valor Empenhado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Belém</p></td>      <td rowspan="1" colspan="1"><p>150140</p></td>      <td rowspan="1" colspan="1"><p>Oficina Ortopédica</p></td>      <td rowspan="1" colspan="1"><p>Construção</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>83369835000118001</p></td>      <td rowspan="1" colspan="1"><p>4.046 de 27/12/18</p></td>      <td rowspan="1" colspan="1"><p>R$ 724.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 724.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Código IBGE | Componente | Objeto | Gestão | Nº Proposta FNS | Portaria de Habilitação | Valor da Proposta | Valor Empenhado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Belém | 150140 | Oficina Ortopédica | Construção | Estadual | 83369835000118001 | 4.046 de 27/12/18 | R$ 724.000,00 | R$ 724.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -39,7 +39,11 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hemopa Fundação Hemopa/Centro de Hemoterapia e Hematologia do Pará</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 05.837.521/0001-11</p><p>CNES: 2752697</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Hemopa Fundação Hemopa/Centro de Hemoterapia e Hematologia do Pará</td><td>CNPJ: 05.837.521/0001-11<br>CNES: 2752697</td></tr>
+</table>
 
 **Art. 2º** A renovação de autorização e habilitação concedidas por meio desta Portaria terão validade de 4 (quatro) anos, renováveis por períodos iguais e sucessivos.
 

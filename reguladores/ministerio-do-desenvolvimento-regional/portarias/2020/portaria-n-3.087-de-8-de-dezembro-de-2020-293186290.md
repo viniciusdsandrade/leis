@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ibotirama</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>177</p></td>      <td rowspan="1" colspan="1"><p>11/11/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010239/2020-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Cândido Godói</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>341</p></td>      <td rowspan="1" colspan="1"><p>12/11/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010224/2020-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Lindóia do Sul</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>3.439</p></td>      <td rowspan="1" colspan="1"><p>19/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010191/2020-17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Belmonte</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>22/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010181/2020-81</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Ibotirama | Estiagem - 1.4.1.1.0 | 177 | 11/11/2020 | 59051.010239/2020-97 |
+| RS | Cândido Godói | Estiagem - 1.4.1.1.0 | 341 | 12/11/2020 | 59051.010224/2020-29 |
+| SC | Lindóia do Sul | Estiagem - 1.4.1.1.0 | 3.439 | 19/10/2020 | 59051.010191/2020-17 |
+| SC | Belmonte | Estiagem - 1.4.1.1.0 | 118 | 22/10/2020 | 59051.010181/2020-81 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

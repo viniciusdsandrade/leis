@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27323/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27323/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27323"
-sha256_texto: "b016e5cb7f0d4dcad1fce11a6a6c2694648d29fdf10f000fe49410a90033f85b"
+sha256_texto: "6215de683f0663fdd15b307eb9324f59921815005e984b949da5e2d7b24e0398"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 387, de 30 de novembro de 2004
@@ -29,7 +29,11 @@ Valores em R$ milhões PERÍODO META GIFA ARRECADAÇÃO ÍNDICE PRO LABORE EFETI
 
 Valores em R$ milhões
 
-<table>   <tbody><tr>    <td>     <p>PERÍODO </p>      </td>    <td>    <p>META GIFA    </p>      </td>    <td>    <p>ARRECADAÇÃO    </p>       </td>    <td>    <p>ÍNDICE </p>      </td>    </tr>   <tr>    <td>    <p> </p>       </td>    <td>    <p>PRO LABORE </p>      </td>    <td>    <p>EFETIVA </p>      </td>    <td>     <p>REALIZAÇÃO </p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>    <td>     <p> </p>      </td>    <td>    <p> </p>      </td>    <td>    <p>DA META </p>      </td>     </tr>   <tr>    <td>    <p>até    outubro 2004 </p>      </td>    <td>    <p>231.044 </p>      </td>     <td>    <p>234.266 </p>      </td>    <td>    <p>101,39% </p>           </td>     </tr>  </tbody></table>
+| PERÍODO | META GIFA | ARRECADAÇÃO | ÍNDICE |
+| --- | --- | --- | --- |
+|  | PRO LABORE | EFETIVA | REALIZAÇÃO |
+|  |  |  | DA META |
+| até outubro 2004 | 231.044 | 234.266 | 101,39% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente ao mês de outubro de 2004, o percentual a ser atribuído aos integrantes da Carreira Auditoria da Receita Federal é de 45% (quarenta e cinco por cento), conforme art. 15 do Decreto nº 5.189, de 19 de agosto de 2004.
 

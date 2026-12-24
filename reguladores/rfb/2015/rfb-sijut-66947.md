@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66947/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66947/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66947"
-sha256_texto: "cad4d7c00e17846e6fe4281a90067251114eec8c25d9f2ae9656dd2e2b5500ee"
+sha256_texto: "25234c9574260f9dc11d03e5e4c914af422708e5480744782caef1e0eb79732c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 20, de 7 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, no uso das atribui�
 
 Art. 1º- Declarar cancelado a inscrição no CPF do Ministério da Fazenda do contribuinte indicado abaixo por decisão administrativa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NAUR  			DE BARROS CASTRO</p>  		</td>  		<td>  			<p>012.579.358-87</p>  		</td>  		<td>  			<p>10825.722176/2015-61</p>  		</td>  	</tr>  </table>
+| Contribuinte | CPF | Processo Administrativo |
+| --- | --- | --- |
+| NAUR DE BARROS CASTRO | 012.579.358-87 | 10825.722176/2015-61 |
 
 **Art. 2º** - Este Ato Declaratório entra em vigor na data da sua publicação.
 

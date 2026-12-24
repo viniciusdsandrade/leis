@@ -39,4 +39,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430430</p></td>      <td rowspan="1" colspan="1"><p>CÂNDIDO GODOI</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SANTO AFONSO</p></td>      <td rowspan="1" colspan="1"><p>2250675</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 22.589,34</p></td>      <td rowspan="1" colspan="1"><p></p><p>R$ 271.072,09</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430430 | CÂNDIDO GODOI | HOSPITAL SANTO AFONSO | 2250675 | ESTADUAL | R$ 22.589,34 | R$ 271.072,09 |

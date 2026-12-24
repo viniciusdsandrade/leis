@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42873/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42873/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42873"
-sha256_texto: "4e36fc79a57261f141b56d1ce99def7a4ace5b27441e003f062ddd3c6d7ced1b"
+sha256_texto: "c9c919e4f259fb9d289303c0718364524e7dbb7d265ad3b69297204b56cf2f46"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 16, de 11 de junho de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO</p>    </td>   </tr>   <tr>    <td>    <p>022.415.341-29 </p>    </td>    <td>    <p>MARCIA CRUZ </p>    </td>    <td>    <p>13161.720450/2012-63 </p>    </td>   </tr>   <tr>    <td>    <p>037.837.721-33 </p>    </td>    <td>    <p>CRESCENCIA AGUERO </p>    </td>    <td>    <p>13161.720904/2011-15 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 022.415.341-29 | MARCIA CRUZ | 13161.720450/2012-63 |
+| 037.837.721-33 | CRESCENCIA AGUERO | 13161.720904/2011-15 |
 
 ELVIS CAIÇARA DA SILVA
 

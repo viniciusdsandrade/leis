@@ -41,7 +41,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 15 SP 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Unimed de Sorocaba Dr. Miguel Villa Nova Soeiro.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.399.961/0002-30.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2708566.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Antônia Dias Petri, nº 135, Bairro: Parque Santa Isabel, Sorocaba/SP, CEP: 18.052-210.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 15 SP 11
+
+I - denominação: Hospital Unimed de Sorocaba Dr. Miguel Villa Nova Soeiro.
+
+II - CNPJ: 45.399.961/0002-30.
+
+III - CNES: 2708566.
+
+IV - endereço: Rua Antônia Dias Petri, nº 135, Bairro: Parque Santa Isabel, Sorocaba/SP, CEP: 18.052-210.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,9 +59,25 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 99 SP 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericordia de Sao Paulo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 62.779.145/0001-90.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2688689.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Cesario Mota Junior, nº 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01221-020.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 99 SP 42
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 15 SP 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Paulista e Pesquisas de Estudos em Oftalmologia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 67.187.070/0001-71.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7572468.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro de Toledo, nº 597, Bairro: Vila Clementino, São Paulo/SP, CEP: 04039-031.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericordia de Sao Paulo.
+
+II - CNPJ: 62.779.145/0001-90.
+
+III - CNES: 2688689.
+
+IV - endereço: Rua Dr. Cesario Mota Junior, nº 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01221-020.
+
+Nº do SNT: 2 11 15 SP 13
+
+I - denominação: Instituto Paulista e Pesquisas de Estudos em Oftalmologia.
+
+II - CNPJ: 67.187.070/0001-71.
+
+III - CNES: 7572468.
+
+IV - endereço: Rua Pedro de Toledo, nº 597, Bairro: Vila Clementino, São Paulo/SP, CEP: 04039-031.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +89,15 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 10 BA 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitario Professor Edgard Santos / Universidade Federal da Bahia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.180.714/0002-87.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0003816.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Augusto Viana, S/N, Bairro: Canela, Salvador/BA, CEP: 40110-060.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 10 BA 03
+
+I - denominação: Hospital Universitario Professor Edgard Santos / Universidade Federal da Bahia.
+
+II - CNPJ: 15.180.714/0002-87.
+
+III - CNES: 0003816.
+
+IV - endereço: Rua Augusto Viana, S/N, Bairro: Canela, Salvador/BA, CEP: 40110-060.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, aos estabelecimentos de saúde a seguir identificados:
 
@@ -75,9 +107,25 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 04 SP 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade Santa casa de Missericórdia de Limeira/ Santa Casa de Limeira.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 51.473.692/0001-26.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2081458.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Antonio Ometto, nº 675, Bairro: Vila Claudia, Limeira/SP, CEP: 13480-470.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 04 SP 16
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 15 SP 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Impar Servicos Hospitalares Filial Santa Paula/ Hospital Santa Paula.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.884.855/0033-31.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0255661.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Santo Amaro, 2468, Bairro: Vila Olimpia, São Paulo/SP, CEP: 04556-100.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade Santa casa de Missericórdia de Limeira/ Santa Casa de Limeira.
+
+II - CNPJ: 51.473.692/0001-26.
+
+III - CNES: 2081458.
+
+IV - endereço: Avenida Antonio Ometto, nº 675, Bairro: Vila Claudia, Limeira/SP, CEP: 13480-470.
+
+Nº do SNT: 2 21 15 SP 14
+
+I - denominação: Impar Servicos Hospitalares Filial Santa Paula/ Hospital Santa Paula.
+
+II - CNPJ: 60.884.855/0033-31.
+
+III - CNES: 0255661.
+
+IV - endereço: Avenida Santo Amaro, 2468, Bairro: Vila Olimpia, São Paulo/SP, CEP: 04556-100.
 
 **Art. 5º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -85,7 +133,15 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 SP 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Matheus Porto Sticca, oftalmologista, CRM 151319-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Maria Flavia de Lima Ribeiro, oftalmologista, CRM 133861-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Eduardo Jose Maidana Simon, oftalmologista, CRM 143954-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Luciana Lopes Rocha, oftalmologista, CRM 187313-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 SP 40
+
+I - responsável técnico: Matheus Porto Sticca, oftalmologista, CRM 151319-SP;
+
+II - membro: Maria Flavia de Lima Ribeiro, oftalmologista, CRM 133861-SP;
+
+III - membro: Eduardo Jose Maidana Simon, oftalmologista, CRM 143954-SP;
+
+IV - membro: Luciana Lopes Rocha, oftalmologista, CRM 187313-SP.
 
 **Art. 6º** Fica concedida renovação para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -95,7 +151,23 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 10 BA 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Alessandro de Moura Almeida, hematologista e hemoterapeuta, CRM 19381-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marco Aurelio Salvino de Araujo, hematologista e hemoterapeuta, CRM 17646-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Daniela Dourado Dutra, hematologista e hemoterapeuta, CRM 14171-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Dora Marcia Santana Alencar, pediatra, oncologista pediátrica, hematologista e hemoterapeuta, CRM 7955-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Herbert Henrique de Melo Santos, hematologista e hemoterapeuta, CRM 13719-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Jamile Souza Nicanor, pediatra, hematologista e hemoterapeuta pediátrica, CRM 20626-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcos Fonseca Chaves, hematologista e hemoterapeuta, CRM 13418-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Clarissa Lima e Moura de Souza, hematologista e hemoterapeuta, CRM 28071-BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 10 BA 06
+
+I - responsável técnico: Alessandro de Moura Almeida, hematologista e hemoterapeuta, CRM 19381-BA;
+
+II - membro: Marco Aurelio Salvino de Araujo, hematologista e hemoterapeuta, CRM 17646-BA;
+
+III - membro: Daniela Dourado Dutra, hematologista e hemoterapeuta, CRM 14171-BA;
+
+IV - membro: Dora Marcia Santana Alencar, pediatra, oncologista pediátrica, hematologista e hemoterapeuta, CRM 7955-BA;
+
+V - membro: Herbert Henrique de Melo Santos, hematologista e hemoterapeuta, CRM 13719-BA;
+
+VI - membro: Jamile Souza Nicanor, pediatra, hematologista e hemoterapeuta pediátrica, CRM 20626-BA;
+
+VII - membro: Marcos Fonseca Chaves, hematologista e hemoterapeuta, CRM 13418-BA;
+
+VIII - membro: Clarissa Lima e Moura de Souza, hematologista e hemoterapeuta, CRM 28071-BA.
 
 **Art. 7º** Fica concedida renovação para realizar retirada e transplante de medula óssea autogênico às equipes de saúde a seguir identificadas:
 
@@ -103,9 +175,19 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 04 SP 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Joao Paulo Marques Bighetti, hematologista e hemoterapeuta, CRM 81779-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ivania Favero, oncologista, CRM 100247-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Ana Helena Macedo de Padua, oncologista, CRM 126403-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 04 SP 52
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 15 SP 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Sergio Augusto Buzian Brasil, hemoterapeuta, CRM 80241-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Guilherme Henrique Hencklain Fonseca, oncologista, CRM 84227-SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Joao Paulo Marques Bighetti, hematologista e hemoterapeuta, CRM 81779-SP;
+
+II - membro: Ivania Favero, oncologista, CRM 100247-SP;
+
+III - membro: Ana Helena Macedo de Padua, oncologista, CRM 126403-SP.
+
+Nº do SNT: 1 21 15 SP 42
+
+I - responsável técnico: Sergio Augusto Buzian Brasil, hemoterapeuta, CRM 80241-SP;
+
+II - membro: Guilherme Henrique Hencklain Fonseca, oncologista, CRM 84227-SP.
 
 **Art. 8º** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -113,7 +195,35 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 15 SP 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Walberto Kushiyama, ortopedista e traumatologista, CRM 72956-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Iuri Stachurski, ortopedista e traumatologista, CRM 120689-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fernando Henrique Xavier dos Santos, ortopedista e traumatologista, CRM 121461-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Daniel Contri de Jesus, ortopedista e traumatologista, CRM 121210-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Joao Paulo Sobreiro Martins, ortopedista e traumatologista, CRM 126197-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marina Itapema de Castro Monteiro, ortopedista e traumatologista, CRM 121538-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Helio Massahiro Mimura, ortopedista e traumatologista, CRM 76597-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mauricio Sante Bettio Mod, ortopedista e traumatologista, CRM 83322-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Filippo Santos Zozolotto, ortopedista e traumatologista, CRM 142201-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Pedro Teodoro Rodrigues de Resende Filho, ortopedista e traumatologista, CRM 127245-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Luiz Angelo Vieira, ortopedista e traumatologista, CRM 60575-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Joao Marcelo Pedroso Wey, ortopedista e traumatologista, CRM 149839-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Sergio Pinheiro de Souza Meirelles, ortopedista e traumatologista, CRM 140092-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Rodrigo Joao Camargo da Silva, ortopedista e traumatologista, CRM 156367-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 15 SP 38
+
+I - responsável técnico: Walberto Kushiyama, ortopedista e traumatologista, CRM 72956-SP;
+
+II - membro: Iuri Stachurski, ortopedista e traumatologista, CRM 120689-SP;
+
+III - membro: Fernando Henrique Xavier dos Santos, ortopedista e traumatologista, CRM 121461-SP;
+
+IV - membro: Daniel Contri de Jesus, ortopedista e traumatologista, CRM 121210-SP;
+
+V - membro: Joao Paulo Sobreiro Martins, ortopedista e traumatologista, CRM 126197-SP;
+
+VI - membro: Marina Itapema de Castro Monteiro, ortopedista e traumatologista, CRM 121538-SP;
+
+VII - membro: Helio Massahiro Mimura, ortopedista e traumatologista, CRM 76597-SP;
+
+VIII - membro: Mauricio Sante Bettio Mod, ortopedista e traumatologista, CRM 83322-SP;
+
+IX - membro: Filippo Santos Zozolotto, ortopedista e traumatologista, CRM 142201-SP;
+
+X - membro: Pedro Teodoro Rodrigues de Resende Filho, ortopedista e traumatologista, CRM 127245-SP;
+
+XI - membro: Luiz Angelo Vieira, ortopedista e traumatologista, CRM 60575-SP;
+
+XII - membro: Joao Marcelo Pedroso Wey, ortopedista e traumatologista, CRM 149839-SP;
+
+XIII - membro: Sergio Pinheiro de Souza Meirelles, ortopedista e traumatologista, CRM 140092-SP;
+
+XIX - membro: Rodrigo Joao Camargo da Silva, ortopedista e traumatologista, CRM 156367-SP.
 
 **Art. 9º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

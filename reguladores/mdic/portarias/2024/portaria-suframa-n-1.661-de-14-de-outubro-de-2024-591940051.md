@@ -31,8 +31,22 @@ JOÃO BOSCO GOMES SARAIVA
 
 ## ANEXO I — SITUAÇÃO ATUAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPERINTENDÊNCIA ADJUNTA DE DESENVOLVIMENTO E INOVAÇÃO TECNOLÓGICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Superintendente Adjunto</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE ASSUNTOS INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/ FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| SUPERINTENDÊNCIA ADJUNTA DE DESENVOLVIMENTO E INOVAÇÃO TECNOLÓGICA | 1 | Superintendente Adjunto | CCE 1.15 |
+|  | 1 | Assessor Técnico | FCE 2.10 |
+|  | 4 | Assistente Técnico | CCE 2.02 |
+| [...] |  | [...] |  |
+| COORDENAÇÃO-GERAL DE ASSUNTOS INSTITUCIONAIS | 1 | Coordenador-Geral | CCE 1.13 |
+|  | 2 | Coordenador | CCE 1.10 |
 
 SITUAÇÃO PROPOSTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPERINTENDÊNCIA ADJUNTA DE DESENVOLVIMENTO E INOVAÇÃO TECNOLÓGICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Superintendente Adjunto</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE ASSUNTOS INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/ FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| SUPERINTENDÊNCIA ADJUNTA DE DESENVOLVIMENTO E INOVAÇÃO TECNOLÓGICA | 1 | Superintendente Adjunto | CCE 1.15 |
+|  | 1 | Assessor Técnico | FCE 2.10 |
+|  | 3 | Assistente Técnico | CCE 2.02 |
+| [...] |  | [...] |  |
+| COORDENAÇÃO-GERAL DE ASSUNTOS INSTITUCIONAIS | 1 | Coordenador-Geral | CCE 1.13 |
+|  | 2 | Coordenador | CCE 1.10 |

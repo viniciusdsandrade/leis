@@ -21,11 +21,25 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Agregar os valores das Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5954</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do TJDFT - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5880</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Gabinete da Presidência - GPR</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>s/n</p></td>      <td rowspan="1" colspan="1"><p>saldo originário da Portaria GPR 735, de 22/03/2024, publicada no DOU de 01/04/2024, Seção 1, fl. 253</p></td>      <td rowspan="1" colspan="1"><p>R$ 186,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.839,80</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>5954</td><td>FC-05 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do TJDFT - AGD</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>5880</td><td>FC-01 do Gabinete da Presidência - GPR</td><td>R$ 1.145,14</td></tr>
+<tr><td>3</td><td>s/n</td><td>saldo originário da Portaria GPR 735, de 22/03/2024, publicada no DOU de 01/04/2024, Seção 1, fl. 253</td><td>R$ 186,36</td></tr>
+<tr><td colspan="3">total</td><td>R$ 3.839,80</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das Funções Comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do TJDFT - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do TJDFT - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.729,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 110,62</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-04 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do TJDFT - AGD</td><td>R$ 2.179,66</td></tr>
+<tr><td>2</td><td>FC-03 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do TJDFT - AGD</td><td>R$ 1.549,52</td></tr>
+<tr><td colspan="2">total</td><td>R$ 3.729,18</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 110,62</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

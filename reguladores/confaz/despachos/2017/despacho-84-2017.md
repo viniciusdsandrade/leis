@@ -27,28 +27,44 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Loja Pro Sistemas Ltda</p> </td> <td> <p> </p> <p>81.356.065/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0692017, nome: Loja Pro, versão: 4.0, código MD5:</p> <p>C99369621C73C6612FCECA907F459F81 *LOJAPRO</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Loja Pro Sistemas Ltda | 81.356.065/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL0692017, nome: Loja Pro, versão: 4.0, código MD5:<br>C99369621C73C6612FCECA907F459F81 \*LOJAPRO |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>PRIORI TECNOLOGIA DA INFORMAÇÃO LTDA - EPP</p> </td> <td> <p> </p> <p>06.028.222/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0092017, nome: Priorize PDV, versão: 1.5.0, código MD5:</p> <p>229506A2FDA2CF578DDA54A7AAC343D3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRIORI TECNOLOGIA DA INFORMAÇÃO LTDA - EPP | 06.028.222/0001-07 | Laudo de Análise Funcional PAF-ECF número: IFL0092017, nome: Priorize PDV, versão: 1.5.0, código MD5:<br>229506A2FDA2CF578DDA54A7AAC343D3 |
 
 3\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MOSIMANN INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>85.381.408/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0052017, nome: MOSIMAX, versão: 3.4, código MD5:</p> <p>c26067a1210ed3ec2de2ef236fceb1c0 SFMECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MOSIMANN INFORMÁTICA LTDA | 85.381.408/0001-03 | Laudo de Análise Funcional PAF-ECF número: UNS0052017, nome: MOSIMAX, versão: 3.4, código MD5:<br>c26067a1210ed3ec2de2ef236fceb1c0 SFMECF |
 
 3\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Total Soluções Empresariais LTDA EPP.</p> </td> <td> <p> </p> <p>96.737.374/0001-63</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0322017, nome: Total Vendas, versão: 6.1N.2950, código MD5:</p> <p>1587e05fcc004f8ddc7bf77b3757b9e8 Vendas</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Total Soluções Empresariais LTDA EPP. | 96.737.374/0001-63 | Laudo de Análise Funcional PAF-ECF número:FVC0322017, nome: Total Vendas, versão: 6.1N.2950, código MD5:<br>1587e05fcc004f8ddc7bf77b3757b9e8 Vendas |
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SANTANA SOFT LTDA - ME</p> </td> <td> <p> </p> <p>11.681.104/0001-25</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0382017, nome: MEGASYS, versão: 5.0, código MD5:</p> <p>3CADD1F0F00C248FEF154799473E8BFD SYSPAF</p> </td> </tr><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>VBC Automação Comercial Ltda - ME</p> </td> <td> <p> </p> <p>05.229.436/0001-70</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0392017, nome: Sagaline-ECF, versão: 9.0.89, código MD5:</p> <p>fb05e400f207c14fdde16fa095aa3c6c Saga</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SANTANA SOFT LTDA - ME | 11.681.104/0001-25 | Laudo de Análise Funcional PAF-ECF número:FVC0382017, nome: MEGASYS, versão: 5.0, código MD5:<br>3CADD1F0F00C248FEF154799473E8BFD SYSPAF |
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| VBC Automação Comercial Ltda - ME | 05.229.436/0001-70 | Laudo de Análise Funcional PAF-ECF número:FVC0392017, nome: Sagaline-ECF, versão: 9.0.89, código MD5:<br>fb05e400f207c14fdde16fa095aa3c6c Saga |
 
 4\. Pontifícia Universidade Católica de São Paulo – PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:PSP0072017, nome:LINXPOS, versão: 7.6, código MD5:</p> <p>525215BE87B178E1920C1A7C004806B0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número:PSP0072017, nome:LINXPOS, versão: 7.6, código MD5:<br>525215BE87B178E1920C1A7C004806B0 |
 
 5\. Pontifícia Universidade Católica -PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Partner Sistemas de Informação Ltda</p> </td> <td> <p> </p> <p>00.829.816/0001-22</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:PRS0052017,nome:VERSA PAF, versão: 2.9.0 código MD5:</p> <p>a1f3dc02856de2e66af9c368e89eba85 * VERSAPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Partner Sistemas de Informação Ltda | 00.829.816/0001-22 | Laudo de Análise Funcional PAF-ECF número:PRS0052017,nome:VERSA PAF, versão: 2.9.0 código MD5:<br>a1f3dc02856de2e66af9c368e89eba85 \* VERSAPDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

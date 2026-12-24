@@ -33,4 +33,15 @@ GUSTAVO JOSÉ DE GUIMARÃES E SOUZA
 
 LIMITES PARA EMPENHO DE DESPESAS COM DIÁRIAS, PASSAGENS E OUTROS GASTOS CORRELACIONADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade/Entidade</p></td>      <td rowspan="1" colspan="1"><p>Valor Total, em R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete da Ministra</p></td>      <td rowspan="1" colspan="1"><p>835.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Executiva</p></td>      <td rowspan="1" colspan="1"><p>350.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Articulação Institucional</p></td>      <td rowspan="1" colspan="1"><p>280.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Orçamento Federal</p></td>      <td rowspan="1" colspan="1"><p>205.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Assuntos Internacionais e Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos</p></td>      <td rowspan="1" colspan="1"><p>115.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto de Pesquisa Econômica Aplicada - IPEA</p></td>      <td rowspan="1" colspan="1"><p>1.650.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Instituto Brasileiro de Geografia e Estatística - IBGE</p></td>      <td rowspan="1" colspan="1"><p>20.150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>24.565.000,00</p></td>     </tr>    </tbody>   </table>
+| Unidade/Entidade | Valor Total, em R$ |
+| --- | --- |
+| Gabinete da Ministra | 835.000,00 |
+| Secretaria-Executiva | 350.000,00 |
+| Secretaria de Articulação Institucional | 280.000,00 |
+| Secretaria Nacional de Planejamento | 150.000,00 |
+| Secretaria de Orçamento Federal | 205.000,00 |
+| Secretaria de Assuntos Internacionais e Desenvolvimento | 700.000,00 |
+| Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos | 115.000,00 |
+| Instituto de Pesquisa Econômica Aplicada - IPEA | 1.650.000,00 |
+| Fundação Instituto Brasileiro de Geografia e Estatística - IBGE | 20.150.000,00 |
+| TOTAL | 24.565.000,00 |

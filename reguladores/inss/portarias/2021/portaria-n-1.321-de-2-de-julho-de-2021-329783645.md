@@ -67,4 +67,20 @@ CRONOGRAMA DE RETOMADA DA ROTINA DE BLOQUEIO, SUSPENSÃO E
 
 CESSAÇÃO POR FALTA DA REALIZAÇÃO DE COMPROVAÇÃO DE VIDA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Competência de vencimento da comprovação de vida</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Competência de bloqueio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Até abril/2020</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Junho/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Maio e junho/2020</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Julho/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Julho e agosto/2020</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agosto/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Setembro e outubro/2020</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Setembro/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Novembro e dezembro/2020</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Outubro/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Janeiro e fevereiro/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Novembro/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Março e abril/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Dezembro/2021</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Maio e junho/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Janeiro/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Julho e agosto/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Fevereiro/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Setembro e outubro/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Março/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Novembro e dezembro/2021</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Abril/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Janeiro e fevereiro/2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Maio/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Março e abril/2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Junho/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Maio e junho/2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Julho/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Julho/2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agosto/2022</p> 			</td> 		</tr> 	</tbody> </table>
+| Competência de vencimento da comprovação de vida | Competência de bloqueio |
+| --- | --- |
+| Até abril/2020 | Junho/2021 |
+| Maio e junho/2020 | Julho/2021 |
+| Julho e agosto/2020 | Agosto/2021 |
+| Setembro e outubro/2020 | Setembro/2021 |
+| Novembro e dezembro/2020 | Outubro/2021 |
+| Janeiro e fevereiro/2021 | Novembro/2021 |
+| Março e abril/2021 | Dezembro/2021 |
+| Maio e junho/2021 | Janeiro/2022 |
+| Julho e agosto/2021 | Fevereiro/2022 |
+| Setembro e outubro/2021 | Março/2022 |
+| Novembro e dezembro/2021 | Abril/2022 |
+| Janeiro e fevereiro/2022 | Maio/2022 |
+| Março e abril/2022 | Junho/2022 |
+| Maio e junho/2022 | Julho/2022 |
+| Julho/2022 | Agosto/2022 |

@@ -29,7 +29,9 @@ Altera o Protocolo ICMS 64/15, que dispõe sobre remessas de petróleo bruto par
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>TOTAL E&amp;P DO BRASIL LTDA</p> </td> <td> <p>02.461.767/0006-58</p> </td> <td> <p>528.195.050.113</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| TOTAL E&amp;P DO BRASIL LTDA | 02.461.767/0006-58 | 528.195.050.113 |
 
 ”
 

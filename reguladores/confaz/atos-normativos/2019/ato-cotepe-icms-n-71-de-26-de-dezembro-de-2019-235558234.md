@@ -31,4 +31,7 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO DE JANEIRO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>RJ</p></td><td><p>06.248.349/0002-04</p></td><td><p>78.410.124</p></td><td><p>Transportadora Associada de Gás SA - TAG</p></td></tr></table>
+| Unidade Federada: RIO DE JANEIRO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | RJ | 06.248.349/0002-04 | 78.410.124 | Transportadora Associada de Gás SA - TAG |

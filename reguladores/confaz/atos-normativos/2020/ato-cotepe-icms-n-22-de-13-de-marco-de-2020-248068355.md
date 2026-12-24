@@ -25,7 +25,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Para
 
 **Art. 1º** Fica acrescido o campo referente ao Estado do Paraná, com o item 1, ao Anexo Único do Ato COTEPE/ICMS 02/20, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Unidade Federada: PARANÁ</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>PR</p></td><td><p>33.000.167/0809-70</p></td><td><p>107.00469-69</p></td><td><p>PETRÓLEO BRASILEIRO S.A. - PETROBRAS</p></td></tr></table>
+| Unidade Federada: PARANÁ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | PR | 33.000.167/0809-70 | 107.00469-69 | PETRÓLEO BRASILEIRO S.A. - PETROBRAS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

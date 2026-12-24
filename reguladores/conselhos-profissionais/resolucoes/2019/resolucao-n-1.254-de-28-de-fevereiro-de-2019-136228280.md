@@ -37,7 +37,13 @@ CONSIDERANDO que o processo relativo às obras de estanqueidade, no valor estima
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>6.3.1 - DESPESAS CORRENTES</p></td><td></td></tr><tr><td><p>6.3.1.3 - USO DE BENS E SERVIÇOS</p></td><td></td></tr><tr><td><p>6.3.1.3.02 - SERVIÇOS</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01 - SERVIÇOS</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.030 - Manutenção e Conservação de Bens Imóveis</p></td><td><p>R$ 3.500.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 3.500.000,00</p></td></tr></table>
+| 6.3.1 - DESPESAS CORRENTES |  |
+| --- | --- |
+| 6.3.1.3 - USO DE BENS E SERVIÇOS |  |
+| 6.3.1.3.02 - SERVIÇOS |  |
+| 6.3.1.3.02.01 - SERVIÇOS |  |
+| 6.3.1.3.02.01.030 - Manutenção e Conservação de Bens Imóveis | R$ 3.500.000,00 |
+| TOTAL | R$ 3.500.000,00 |
 
 Parágrafo Único - O valor do presente crédito será coberto com recursos provenientes do superávit financeiro apurado no balanço patrimonial do exercício de 2018.
 

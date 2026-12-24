@@ -59,6 +59,9 @@ LUIZ HENRIQUE MANDETTA
 
 Entes Habilitados para Recebimento de recurso do incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>P.O.</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RN</p></td><td><p>MOSSORO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000269403201900</p></td><td><p>0000</p></td><td><p>300.000,00</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>300.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | P.O. | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RN | MOSSORO | FUNDO MUNICIPAL DE SAUDE | 36000269403201900 | 0000 | 300.000,00 | 1030120152E890001 |
+| TOTAL | 1 PROPOSTAS |  | 300.000,00 |  |  |  |
 
 Republicada por ter saído no Diário Oficial da União nº 132-B, de11 de julho de 2019, Seção 1, Edição Extra, página 1, com incorreções no original.

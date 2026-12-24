@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>351880</p></td><td><p>SP</p></td><td><p>GUARULHOS</p></td><td><p>9400109</p></td><td><p>MUNICIPAL</p></td><td><p>34153</p></td><td><p>V</p></td><td><p>82.42 - UPA 24H NOVA OPCAO V</p></td><td><p>R$ 2.100.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351880 | SP | GUARULHOS | 9400109 | MUNICIPAL | 34153 | V | 82.42 - UPA 24H NOVA OPCAO V | R$ 2.100.000,00 |

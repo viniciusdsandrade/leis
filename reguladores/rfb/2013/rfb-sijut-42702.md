@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42702/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42702/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42702"
-sha256_texto: "7669a026a0dbd0d1f9b947078da6a2a87a620e9b45ab4fd597e6dde481472b1b"
+sha256_texto: "86cb2bd8cb4aafad1b3436f7d75c5f55bfd94f41ed96880968890cfdf830c3cf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 12, de 4 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>00.080.287/0001-07 </p>    </td>    <td>    <p>IBEROAMERICANA CONSULTORIA E SERVIÇOS LTDA </p>    </td>    <td>    <p>10580.723.908/2013-98 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 00.080.287/0001-07 | IBEROAMERICANA CONSULTORIA E SERVIÇOS LTDA | 10580.723.908/2013-98 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

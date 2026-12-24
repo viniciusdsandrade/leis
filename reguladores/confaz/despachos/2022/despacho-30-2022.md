@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Desbravador Software Ltda</p> <p>Rua Marechal José B Bormann, 1001-E, Jardim Itália</p> <p>Chapecó/SC</p> <p>CEP: 89.802-121</p> </td> <td> <p>82.176.983/0001-86</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3952022</p> <p>Nome: DESBRAVADOR GAS STATION</p> <p>Versão: DSL 1.9</p> <p>Código MD5: 675CDC2073A99C9CD8DAF8638E1B53A1</p> <p>Data do término da análise: 01/06/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Desbravador Software Ltda<br>Rua Marechal José B Bormann, 1001-E, Jardim Itália<br>Chapecó/SC<br>CEP: 89.802-121 | 82.176.983/0001-86 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3952022<br>Nome: DESBRAVADOR GAS STATION<br>Versão: DSL 1.9<br>Código MD5: 675CDC2073A99C9CD8DAF8638E1B53A1<br>Data do término da análise: 01/06/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

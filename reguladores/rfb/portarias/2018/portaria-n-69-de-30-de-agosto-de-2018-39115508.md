@@ -73,7 +73,15 @@ CLÁUSULA SEXTA - O presente Compromisso de Ajuste de Conduta Técnica e Operaci
 
 Por estarem justos e acordados, firmam o presente instrumento em [três vias] de igual teor e forma para que assim produza os seus efeitos legais e jurídicos.
 
-<table><tr><td><p>Local e data</p></td></tr><tr><td><p>_____________________________________________</p></td></tr><tr><td><p>Chefe da unidade da RFB com jurisdição sobre o local ou recinto</p></td></tr><tr><td><p>_____________________________________________</p></td></tr><tr><td><p>Representante Legal do(a) [pessoa jurídica responsável pela administração de local ou recinto alfandegado]</p></td></tr></table>
+Local e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Chefe da unidade da RFB com jurisdição sobre o local ou recinto
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Representante Legal do(a) [pessoa jurídica responsável pela administração de local ou recinto alfandegado]
 
 ANEXO ÚNICO AO TERMO DE COMPROMISSO DE AJUSTAMENTO DE CONDUTA TÉCNICA E OPERACIONAL DE ALFANDEGAMENTO (TCAC)
 

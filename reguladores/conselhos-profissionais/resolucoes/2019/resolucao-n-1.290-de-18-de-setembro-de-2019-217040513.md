@@ -27,21 +27,33 @@ Considerando a deliberação tomada pelo Plenário do CFMV durante a sua 328 ª 
 
 I - 2ª Reformulação do CFMV:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>35.439.099,00</p></td><td><p>Despesa Corrente</p></td><td><p>32.882.099,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>17.112.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>19.669.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>52.551.099,00</p></td><td><p>TOTAL</p></td><td><p>52.551.099,00</p></td></tr></table>
+| Receita Corrente | 35.439.099,00 | Despesa Corrente | 32.882.099,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 17.112.000,00 | Despesa de Capital | 19.669.000,00 |
+| TOTAL | 52.551.099,00 | TOTAL | 52.551.099,00 |
 
 **Art. 2º** Homologar as Reformulações Orçamentárias, exercício 2019, do CRMV-MG, do CRMV-PE e do CRMV-RN, conforme a seguir:
 
 I - 1ª Reformulação do CRMV - MG:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>10.978.741,53</p></td><td><p>Despesa Corrente</p></td><td><p>10.978.741,53</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>9.407.415,47</p></td><td><p>Despesa de Capital</p></td><td><p>9.407.415,47</p></td></tr><tr><td><p>TOTAL</p></td><td><p>20.386.157,00</p></td><td><p>TOTAL</p></td><td><p>20.386.157,00</p></td></tr></table>
+| Receita Corrente | 10.978.741,53 | Despesa Corrente | 10.978.741,53 |
+| --- | --- | --- | --- |
+| Receita de Capital | 9.407.415,47 | Despesa de Capital | 9.407.415,47 |
+| TOTAL | 20.386.157,00 | TOTAL | 20.386.157,00 |
 
 II - 2ª Reformulação do CRMV-PE:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>2.538.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>2.930.900,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>950.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>557.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.488.000,00</p></td><td><p>TOTAL</p></td><td><p>3.488.000,00</p></td></tr></table>
+| Receita Corrente | 2.538.000,00 | Despesa Corrente | 2.930.900,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 950.000,00 | Despesa de Capital | 557.100,00 |
+| TOTAL | 3.488.000,00 | TOTAL | 3.488.000,00 |
 
 III - 2ª Reformulação do CRMV-RN:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.408.561,53</p></td><td><p>Despesa Corrente</p></td><td><p>1.344.926,62</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>1.980.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>2.043.634,91</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.388.561,53</p></td><td><p>TOTAL</p></td><td><p>3.388.561,53</p></td></tr></table>
+| Receita Corrente | 1.408.561,53 | Despesa Corrente | 1.344.926,62 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.980.000,00 | Despesa de Capital | 2.043.634,91 |
+| TOTAL | 3.388.561,53 | TOTAL | 3.388.561,53 |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

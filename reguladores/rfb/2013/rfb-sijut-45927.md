@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45927/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45927/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45927"
-sha256_texto: "2ec0f0cb5c744087159cf489f8ce2441936b329db16a6b007946be719123c08e"
+sha256_texto: "ba1d4f21419ef9afca1a80133999baf320142952dce01805a6beb38caffb9920"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 197, de 11 de setembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.440 (dez mil, quatrocentos e quarenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>2.256</p>    </td>    <td>    <p>376</p>    </td>    <td>    <p>JD Single    Barrel</p>    </td>    <td>    <p>Uísque    Americano, em caixas de 6 garrafas de 750 ml 47 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>8.184</p>    </td>    <td>    <p>682</p>    </td>    <td>    <p>Jack    Daniel’s</p>    </td>    <td>    <p>Uísque    Americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 2.256 | 376 | JD Single Barrel | Uísque Americano, em caixas de 6 garrafas de 750 ml 47 GL idade até 8 anos. |
+| 8.184 | 682 | Jack Daniel’s | Uísque Americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

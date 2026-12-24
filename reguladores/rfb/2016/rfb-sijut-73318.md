@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73318/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73318/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73318"
-sha256_texto: "077c1a0fc311982480276783c924c7e30049573bcc0b674fc73ca862983f03f7"
+sha256_texto: "b7bf735e02856793c42fc3272308c5a9001944c2d08a26506091d500463ffc87"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 18, de 26 de abril de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade da inscrição no CPF do contribuinte abaixo relacionado, tendo em vista decisão judicial:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>708.485.851-27</p>  		</td>  		<td>  			<p>GREGORY  			PAUL MARGIS</p>  		</td>  		<td>  			<p>10166.723527/2016-42</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 708.485.851-27 | GREGORY PAUL MARGIS | 10166.723527/2016-42 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

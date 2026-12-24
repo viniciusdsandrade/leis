@@ -37,4 +37,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>OBJETO</p></td>      <td rowspan="1" colspan="1"><p>AGENTE FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE FINANCIAMENTO R$</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS BENEFICIADOS</p></td>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa Viação Cianorte LTDA</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus</p></td>      <td rowspan="1" colspan="1"><p>BRDE - Banco Regional de Desenvolvimento do Extremo Sul</p></td>      <td rowspan="1" colspan="1"><p>585.200,00</p></td>      <td rowspan="1" colspan="1"><p>Cianorte</p></td>      <td rowspan="1" colspan="1"><p>80000.014074/2023-67</p></td>     </tr>    </tbody>   </table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Empresa Viação Cianorte LTDA | Aquisição de Ônibus | BRDE - Banco Regional de Desenvolvimento do Extremo Sul | 585.200,00 | Cianorte | 80000.014074/2023-67 |

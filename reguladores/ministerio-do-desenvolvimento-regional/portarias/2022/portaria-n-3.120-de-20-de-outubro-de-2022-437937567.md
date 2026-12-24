@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Aracatu</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>30/09/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017693/2022-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Maetinga</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>041</p></td>      <td rowspan="1" colspan="1"><p>21/09/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017737/2022-22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>719</p></td>      <td rowspan="1" colspan="1"><p>15/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017672/2022-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Santana do Matos</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>793</p></td>      <td rowspan="1" colspan="1"><p>05/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017694/2022-85</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Aracatu | Estiagem - 1.4.1.1.0 | 58 | 30/09/2022 | 59051.017693/2022-31 |
+| BA | Maetinga | Estiagem - 1.4.1.1.0 | 041 | 21/09/2022 | 59051.017737/2022-22 |
+| PR | São Miguel do Iguaçu | Vendaval - 1.3.2.1.5 | 719 | 15/10/2022 | 59051.017672/2022-15 |
+| RN | Santana do Matos | Estiagem - 1.4.1.1.0 | 793 | 05/10/2022 | 59051.017694/2022-85 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo III, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 17.914</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 0013846</p></td><td><p>Hospital do Rocio - Maternidade e Cirurgia Nossa Senhora do Rocio SA - Campo Largo/PR</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.06 Pediátrico</p></td><td><p></p></td><td><p>12</p></td></tr></table>
+| Proposta SAIPS 17.914 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 0013846 | Hospital do Rocio - Maternidade e Cirurgia Nossa Senhora do Rocio SA - Campo Largo/PR |  |
+| Leito: 26.06 Pediátrico |  | 12 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, título X - Do Cuidado Progressivo ao Paciente Critico ou Grave, terão suspensos os efeitos de seu cadastramento.
 

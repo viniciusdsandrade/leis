@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Proponente</p></td><td><p>EMAP</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td></tr><tr><td><p>CE</p></td><td><p>230550</p></td><td><p>Iguatu</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 72.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>Porto Alegre</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 72.000,00</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>2</p></td><td><p>R$ 144.000,00</p></td><td><p>R$ 144.000,00</p></td></tr></table>
+| UF | IBGE | Município | Proponente | EMAP | VALOR ANUAL EMAP | VALOR ANUAL TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | 230550 | Iguatu | Municipal | 1 | R$ 72.000,00 | R$ 72.000,00 |
+| RS | 431490 | Porto Alegre | Municipal | 1 | R$ 72.000,00 | R$ 72.000,00 |
+| Total |  |  |  | 2 | R$ 144.000,00 | R$ 144.000,00 |

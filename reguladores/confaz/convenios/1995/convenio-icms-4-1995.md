@@ -41,7 +41,16 @@ I - a cláusula segunda:
 
 **§ 1º** Inexistindo o valor de que trata o *caput* a base de cálculo será obtida, tomando-se por base o montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, o frete e/ou carreto até o estabelecimento varejista e demais despesas cobradas ou debitadas ao destinatário, adicionada a parcela resultante da aplicação, sobre o referido montante, do percentual de:
 
-<table><tr><td>          </td>    <td>          </td>    <td colspan="2">               <p>      Percentual de Agregação     </p>    </td>   </tr><tr><td>               <p>      Estados de origem     </p>    </td>    <td>               <p>      Estados Destinatários     </p>    </td>    <td colspan="2">               <p>      Alíquota Interna da UF     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td colspan="2">               <p>      Destino     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td>               <p>      17%     </p>    </td>    <td>               <p>      18%     </p>    </td>   </tr><tr><td>               <p>      Sul e Sudeste, exceto Espírito Santo     </p>    </td>    <td>               <p>      Sul e Sudeste, exceto Espírito Santo     </p>    </td>    <td>               <p>      51,46%     </p>    </td>    <td>               <p>      53,30%     </p>    </td>   </tr><tr><td>               <p>      Sul e Sudeste, exceto Espírito Santo     </p>    </td>    <td>               <p>      Norte, Nordeste, Centro-Oeste e Espírito Santo     </p>    </td>    <td>               <p>      60,07%     </p>    </td>    <td>               <p>      62.02%     </p>    </td>   </tr><tr><td>               <p>      Norte, Nordeste, Centro-Oeste e Espírito Santo     </p>    </td>    <td>               <p>      Sul e Sudeste, exceto Espírito Santo     </p>    </td>    <td>               <p>      51,46%     </p>    </td>    <td>               <p>      53,30%     </p>    </td>   </tr><tr><td>               <p>      Operação interna     </p>    </td>    <td>          </td>    <td>               <p>      42,85%     </p>    </td>    <td>               <p>      42,85%     </p>    </td>   </tr></table>
+<table>
+<tr><td></td><td></td><td colspan="2">Percentual de Agregação</td></tr>
+<tr><td>Estados de origem</td><td>Estados Destinatários</td><td colspan="2">Alíquota Interna da UF</td></tr>
+<tr><td></td><td></td><td colspan="2">Destino</td></tr>
+<tr><td></td><td></td><td>17%</td><td>18%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>60,07%</td><td>62.02%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Operação interna</td><td></td><td>42,85%</td><td>42,85%</td></tr>
+</table>
 
 **§ 2º** As unidades da Federação que adotaram uma carga tributária diferente de 17% ou 18%, para a apuração do percentual de margem de lucro farão em suas legislações a necessária adequação.
 

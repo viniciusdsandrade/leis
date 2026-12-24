@@ -43,4 +43,6 @@ CÉSAR FERNANDO SCHIAVON ALDRIGHI
 
 ## ANEXO I — lista das comunidades quilombolas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SR</p></td>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Nº Processo</p></td>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Área/ha</p></td>      <td rowspan="1" colspan="1"><p>Nº de Famílias</p></td>      <td rowspan="1" colspan="1"><p>Código PNRA</p></td>      <td rowspan="1" colspan="1"><p>Edital RTID no DOU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR(AM)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>54270.001270/2007-61</p></td>      <td rowspan="1" colspan="1"><p>Tambor</p></td>      <td rowspan="1" colspan="1"><p>Novo Airão</p></td>      <td rowspan="1" colspan="1"><p>719880,6773</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>AM0168000</p></td>      <td rowspan="1" colspan="1"><p>16 e 20/01/200</p></td>     </tr>    </tbody>   </table>
+| SR | Nº | Nº Processo | Comunidade | Município | Área/ha | Nº de Famílias | Código PNRA | Edital RTID no DOU |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SR(AM) | 1 | 54270.001270/2007-61 | Tambor | Novo Airão | 719880,6773 | 17 | AM0168000 | 16 e 20/01/200 |

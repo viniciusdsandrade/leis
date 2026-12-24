@@ -35,7 +35,9 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 03 13 SP 30</p></td></tr><tr><td><p>X - membro: João Roberto Breda, cirurgião cardiovascular, CRM 83668.</p></td></tr></table>
+Nº do SNT 1 03 13 SP 30
+
+X - membro: João Roberto Breda, cirurgião cardiovascular, CRM 83668.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 3º da Portaria nº 415/SAS/MS, de 27 de março de 2019, publicada no Diário Oficial da União - DOU nº 64, de 3 de abril de 2019, seção 1, página 53 os membros a seguir:
 
@@ -43,7 +45,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 13 RJ 08</p></td></tr><tr><td><p>XXI - membro: Carlota de Andrade Santos Lopes da Costa, cirurgiã geral, CRM 5201073826;</p></td></tr><tr><td><p>XXII - membro: Fernando Bousfield Paula Ramos, cirurgião geral, CRM 5201054716;</p></td></tr><tr><td><p>XXIII - membro: Lucas Graça Aranha de Oliveira Couto, cirurgião geral, CRM 5201049399;</p></td></tr><tr><td><p>XXIV - membro: Matheus Mannarino Carmo Silva Ribeiro, cirurgião geral, CRM 521082159.</p></td></tr></table>
+Nº do SNT 1 01 13 RJ 08
+
+XXI - membro: Carlota de Andrade Santos Lopes da Costa, cirurgiã geral, CRM 5201073826;
+
+XXII - membro: Fernando Bousfield Paula Ramos, cirurgião geral, CRM 5201054716;
+
+XXIII - membro: Lucas Graça Aranha de Oliveira Couto, cirurgião geral, CRM 5201049399;
+
+XXIV - membro: Matheus Mannarino Carmo Silva Ribeiro, cirurgião geral, CRM 521082159.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -53,4 +53,33 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>SES/AC</p></td><td><p>120000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/AL</p></td><td><p>270000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/AM</p></td><td><p>130000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/AP</p></td><td><p>160000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/BA</p></td><td><p>290000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/CE</p></td><td><p>230000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/DF</p></td><td><p>530000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/ES</p></td><td><p>320000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/GO</p></td><td><p>520000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/MA</p></td><td><p>210000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/MG</p></td><td><p>310000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/MS</p></td><td><p>500000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/MT</p></td><td><p>510000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/PA</p></td><td><p>150000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/PB</p></td><td><p>250000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/PE</p></td><td><p>260000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/PI</p></td><td><p>220000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/PR</p></td><td><p>410000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/RJ</p></td><td><p>330000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/RN</p></td><td><p>240000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/RO</p></td><td><p>110000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/RR</p></td><td><p>140000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/RS</p></td><td><p>430000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/SC</p></td><td><p>420000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/SE</p></td><td><p>280000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/SP</p></td><td><p>350000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>SES/TO</p></td><td><p>170000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Total:</p></td><td><p>13.500.000,00</p></td></tr></table>
+| UF | IBGE | Valor (R$) |
+| --- | --- | --- |
+| SES/AC | 120000 | 500.000,00 |
+| SES/AL | 270000 | 500.000,00 |
+| SES/AM | 130000 | 500.000,00 |
+| SES/AP | 160000 | 500.000,00 |
+| SES/BA | 290000 | 500.000,00 |
+| SES/CE | 230000 | 500.000,00 |
+| SES/DF | 530000 | 500.000,00 |
+| SES/ES | 320000 | 500.000,00 |
+| SES/GO | 520000 | 500.000,00 |
+| SES/MA | 210000 | 500.000,00 |
+| SES/MG | 310000 | 500.000,00 |
+| SES/MS | 500000 | 500.000,00 |
+| SES/MT | 510000 | 500.000,00 |
+| SES/PA | 150000 | 500.000,00 |
+| SES/PB | 250000 | 500.000,00 |
+| SES/PE | 260000 | 500.000,00 |
+| SES/PI | 220000 | 500.000,00 |
+| SES/PR | 410000 | 500.000,00 |
+| SES/RJ | 330000 | 500.000,00 |
+| SES/RN | 240000 | 500.000,00 |
+| SES/RO | 110000 | 500.000,00 |
+| SES/RR | 140000 | 500.000,00 |
+| SES/RS | 430000 | 500.000,00 |
+| SES/SC | 420000 | 500.000,00 |
+| SES/SE | 280000 | 500.000,00 |
+| SES/SP | 350000 | 500.000,00 |
+| SES/TO | 170000 | 500.000,00 |
+| Total: | 13.500.000,00 |  |

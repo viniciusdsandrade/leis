@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71626/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71626"
-sha256_texto: "7d2eec2a6d575b1e4ebffc03b065463900b5f2af0a4656157a6223364fe7b1b6"
+sha256_texto: "455cac5d386855ec08dc98589ab1766f518b71d417406dde3784c22eeda18106"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 24, de 18 de fevereiro de 2016
@@ -27,7 +27,11 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			FAMOUS GROUSE</p>  		</td>  		<td>  			<p> 792  			cx com 12 garrafas de 1.000 ml</p>  		</td>  		<td>  			<p>9.504</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			MACALLAN AMBER</p>  		</td>  		<td>  			<p> 100  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			MACALLAN RUBY</p>  		</td>  		<td>  			<p>   50  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| THE FAMOUS GROUSE | 792 cx com 12 garrafas de 1.000 ml | 9.504 |
+| THE MACALLAN AMBER | 100 cx com 6 garrafas de 700 ml | 600 |
+| THE MACALLAN RUBY | 50 cx com 6 garrafas de 700 ml | 300 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

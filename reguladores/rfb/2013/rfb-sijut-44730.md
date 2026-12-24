@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44730"
-sha256_texto: "d0e1f22053b656d94ca8c8426a3b0f956c389198a0f570e6d245945e8163870a"
+sha256_texto: "2f3a4125f7562a6a5df748ec93cab148f39cbda8f6c4c3d8754d46f04dc645f6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 15, de 6 de agosto de 2013
@@ -25,6 +25,16 @@ CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT - DE PONTA G
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>Robson Adriano Fogaça Weiss</p>    </td>    <td>    <p>092.980.569-07</p>    </td>    <td>    <p>10940.721244/2013-96</p>    </td>   </tr>   <tr>    <td>    <p>Rosana Boutin</p>    </td>    <td>    <p>080.041.779-80</p>    </td>    <td>    <p>10940.721245/2013-31</p>    </td>   </tr>   <tr>    <td>    <p>Rudimar da Rosa</p>    </td>    <td>    <p>098.619.959-19</p>    </td>    <td>    <p>10940.721246/2013-85</p>    </td>   </tr>   <tr>    <td>    <p>Rosangela Gomes de Souza</p>    </td>    <td>    <p>093.046.859-74</p>    </td>    <td>    <p>10940.721247/2013-20</p>    </td>   </tr>   <tr>    <td>    <p>Paulo Sergio Xavier do Nascimento</p>    </td>    <td>    <p>096.298.859-64</p>    </td>    <td>    <p>10940.721260/2013-89</p>    </td>   </tr>   <tr>    <td>    <p>Paulo Sergio Xavier do Nascimento</p>    </td>    <td>    <p>098.630.229-50</p>    </td>    <td>    <p>10940.721260/2013-89</p>    </td>   </tr>   <tr>    <td>    <p>Ronaldo de Resendes</p>    </td>    <td>    <p>095.299.259-05</p>    </td>    <td>    <p>10940.721261/2013-23</p>    </td>   </tr>   <tr>    <td>    <p>Vanderlei da Silva</p>    </td>    <td>    <p>080.041.789-52</p>    </td>    <td>    <p>10940.721262/2013-78</p>    </td>   </tr>   <tr>    <td>    <p>Robson Willian Maciel de Souza</p>    </td>    <td>    <p>082.209.129-10</p>    </td>    <td>    <p>10940.721263/2013-12</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| Robson Adriano Fogaça Weiss | 092.980.569-07 | 10940.721244/2013-96 |
+| Rosana Boutin | 080.041.779-80 | 10940.721245/2013-31 |
+| Rudimar da Rosa | 098.619.959-19 | 10940.721246/2013-85 |
+| Rosangela Gomes de Souza | 093.046.859-74 | 10940.721247/2013-20 |
+| Paulo Sergio Xavier do Nascimento | 096.298.859-64 | 10940.721260/2013-89 |
+| Paulo Sergio Xavier do Nascimento | 098.630.229-50 | 10940.721260/2013-89 |
+| Ronaldo de Resendes | 095.299.259-05 | 10940.721261/2013-23 |
+| Vanderlei da Silva | 080.041.789-52 | 10940.721262/2013-78 |
+| Robson Willian Maciel de Souza | 082.209.129-10 | 10940.721263/2013-12 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

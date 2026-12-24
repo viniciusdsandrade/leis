@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 07 MG 04</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos do Hospital das Clínicas da Universidade Federal de Uberlândia</p></td></tr><tr><td><p>III - CNPJ: 25.648.387/0001-18</p></td></tr><tr><td><p>IV - CNES: 2146339</p></td></tr><tr><td><p>V - Endereço: Av. Pará, n° 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.</p></td></tr></table>
+I - Nº do SNT 3 51 07 MG 04
+
+II - Denominação: Banco de Olhos do Hospital das Clínicas da Universidade Federal de Uberlândia
+
+III - CNPJ: 25.648.387/0001-18
+
+IV - CNES: 2146339
+
+V - Endereço: Av. Pará, n° 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

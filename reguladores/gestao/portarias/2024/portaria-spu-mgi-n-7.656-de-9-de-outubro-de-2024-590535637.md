@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DA SECRETARIA DO PATRIMÔNIO DA UNIÃO, 
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em Minas Gerais a realizar os procedimentos para alienação onerosa, mediante venda com dispensa de licitação ao município de Governador Valadares, do imóvel da União, a seguir discriminado, nos termos das Leis nº 14.133 de 1º de abril de 2021, e nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Governador Valadares</p></td>      <td rowspan="1" colspan="1"><p>Avenida Santos Dumont, nº 1246, Bairro Lourdes</p></td>      <td rowspan="1" colspan="1"><p>36.889</p></td>      <td rowspan="1" colspan="1"><p>Registro de Imóveis do Primeiro Ofício de Governador Valadares</p></td>      <td rowspan="1" colspan="1"><p>Terreno com benfeitorias</p></td>      <td rowspan="1" colspan="1"><p>Terreno: 18.138,87 m²</p><p>Construção: 3.524,00 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | Governador Valadares | Avenida Santos Dumont, nº 1246, Bairro Lourdes | 36.889 | Registro de Imóveis do Primeiro Ofício de Governador Valadares | Terreno com benfeitorias | Terreno: 18.138,87 m²<br>Construção: 3.524,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

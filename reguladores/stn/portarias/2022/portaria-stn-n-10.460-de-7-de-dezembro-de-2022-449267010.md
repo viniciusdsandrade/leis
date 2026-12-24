@@ -33,7 +33,9 @@ Considerando o Decreto nº 10.139, de 28 de novembro de 2019, que dispõe sobre 
 
 **Art. 1º** Incluir, no Anexo da Portaria nº 831, de 7 de maio de 2021, as seguintes naturezas de receitas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.9.62.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferência da Compensação Financeira das Perdas com Arrecadação de ICMS - Art. 3º, §4º, LC nº 194/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.9.63.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferência da Compensação Financeira das Perdas com Arrecadação de ICMS referente à apropriação da parcela da CFEM devida a União - Art. 3º, §5º, LC nº 194/2022</p></td>     </tr>    </tbody>   </table>
+| 1.7.1.9.62.0.0 | Transferência da Compensação Financeira das Perdas com Arrecadação de ICMS - Art. 3º, §4º, LC nº 194/2022 |
+| --- | --- |
+| 1.7.1.9.63.0.0 | Transferência da Compensação Financeira das Perdas com Arrecadação de ICMS referente à apropriação da parcela da CFEM devida a União - Art. 3º, §5º, LC nº 194/2022 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir do exercício financeiro de 2023, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária.
 

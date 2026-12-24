@@ -35,20 +35,65 @@ Ricardo Magnus Osório Galvão
 
 1\. Tabela de Valores de Bolsas no País
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Categoria</p><p>/Nível</p></td>      <td rowspan="1" colspan="1"><p>Valor</p><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio Técnico à Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>AT</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>770,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NM</p></td>      <td rowspan="1" colspan="1"><p>560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento Científico e</p><p>Tecnológico Regional</p></td>      <td rowspan="1" colspan="1"><p>DCR</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>7.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>5.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutorado</p></td>      <td rowspan="1" colspan="1"><p>GD</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutorado Sanduíche</p></td>      <td rowspan="1" colspan="1"><p>SWP</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutorado Sanduíche Empresarial</p></td>      <td rowspan="1" colspan="1"><p>SWI</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iniciação Científica</p></td>      <td rowspan="1" colspan="1"><p>IC</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iniciação Científica Júnior</p></td>      <td rowspan="1" colspan="1"><p>ICJ</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iniciação Tecnológica (PIBITI)</p></td>      <td rowspan="1" colspan="1"><p>BIT</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mestrado</p></td>      <td rowspan="1" colspan="1"><p>GM</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisador Visitante</p></td>      <td rowspan="1" colspan="1"><p>PV</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pós-Doutorado Sênior</p></td>      <td rowspan="1" colspan="1"><p>PDS</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pós-Doutorado Júnior</p></td>      <td rowspan="1" colspan="1"><p>PDJ</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pós-Doutorado Empresarial</p></td>      <td rowspan="1" colspan="1"><p>PDI</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atração de Jovens Talentos</p></td>      <td rowspan="1" colspan="1"><p>BJT</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>7.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>4.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisador Visitante Especial</p></td>      <td rowspan="1" colspan="1"><p>PVE</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>14.000,00</p></td>     </tr>    </tbody>   </table>
+| Modalidade | Sigla | Categoria<br>/Nível | Valor<br>R$ |
+| --- | --- | --- | --- |
+| Apoio Técnico à Pesquisa | AT | NS | 770,00 |
+|  |  | NM | 560,00 |
+| Desenvolvimento Científico e<br>Tecnológico Regional | DCR | A | 7.750,00 |
+|  |  | B | 6.500,00 |
+|  |  | C | 5.250,00 |
+| Doutorado | GD | - | 3.100,00 |
+| Doutorado Sanduíche | SWP | - | 3.100,00 |
+| Doutorado Sanduíche Empresarial | SWI | - | 3.100,00 |
+| Iniciação Científica | IC | - | 700,00 |
+| Iniciação Científica Júnior | ICJ | - | 300,00 |
+| Iniciação Tecnológica (PIBITI) | BIT | - | 700,00 |
+| Mestrado | GM | - | 2.100,00 |
+| Pesquisador Visitante | PV | 1 | 6.500,00 |
+| Pós-Doutorado Sênior | PDS | - | 5.500,00 |
+| Pós-Doutorado Júnior | PDJ | - | 5.200,00 |
+| Pós-Doutorado Empresarial | PDI | - | 5.200,00 |
+| Atração de Jovens Talentos | BJT | A | 7.000,00 |
+|  |  | B | 4.100,00 |
+| Pesquisador Visitante Especial | PVE | - | 14.000,00 |
 
 2\. Tabela de Valores das Bolsas de Produtividade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Categoria / Nível</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Adicional de Bancada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtividade em Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>PQ</p></td>      <td rowspan="1" colspan="1"><p>Sr</p></td>      <td rowspan="1" colspan="1"><p>1.500,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1A</p></td>      <td rowspan="1" colspan="1"><p>1.500,00</p></td>      <td rowspan="1" colspan="1"><p>1.560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1B</p></td>      <td rowspan="1" colspan="1"><p>1.400,00</p></td>      <td rowspan="1" colspan="1"><p>1.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1C</p></td>      <td rowspan="1" colspan="1"><p>1.300,00</p></td>      <td rowspan="1" colspan="1"><p>1.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1D</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1.100,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora</p></td>      <td rowspan="1" colspan="1"><p>DT</p></td>      <td rowspan="1" colspan="1"><p>1A</p></td>      <td rowspan="1" colspan="1"><p>1.500,00</p></td>      <td rowspan="1" colspan="1"><p>1.560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1B</p></td>      <td rowspan="1" colspan="1"><p>1.400,00</p></td>      <td rowspan="1" colspan="1"><p>1.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1C</p></td>      <td rowspan="1" colspan="1"><p>1.300,00</p></td>      <td rowspan="1" colspan="1"><p>1.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1D</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1.100,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Modalidade | Sigla | Categoria / Nível | Valor | Adicional de Bancada |
+| --- | --- | --- | --- | --- |
+|  |  |  | R$ | R$ |
+| Produtividade em Pesquisa | PQ | Sr | 1.500,00 | - |
+|  |  | 1A | 1.500,00 | 1.560,00 |
+|  |  | 1B | 1.400,00 | 1.320,00 |
+|  |  | 1C | 1.300,00 | 1.320,00 |
+|  |  | 1D | 1.200,00 | 1.200,00 |
+|  |  | 2 | 1.100,00 | - |
+| Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora | DT | 1A | 1.500,00 | 1.560,00 |
+|  |  | 1B | 1.400,00 | 1.320,00 |
+|  |  | 1C | 1.300,00 | 1.320,00 |
+|  |  | 1D | 1.200,00 | 1.200,00 |
+|  |  | 2 | 1.100,00 | - |
 
 3\. Tabela de Valores do Adicional de Avaliação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Jornada de:</p></td>      <td rowspan="1" colspan="3"><p>Valor COM deslocamento</p></td>      <td rowspan="1" colspan="1"><p>Valor SEM deslocamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SE/CO</p></td>      <td rowspan="1" colspan="1"><p>S/NE</p></td>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 (um) dia</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.400,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 480,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 (três) dias</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.800,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 840,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 (cinco) dias</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.800,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia excedente</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 180,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Jornada de:</td><td colspan="3">Valor COM deslocamento</td><td>Valor SEM deslocamento</td></tr>
+<tr><td></td><td>SE/CO</td><td>S/NE</td><td>N</td><td></td></tr>
+<tr><td>1 (um) dia</td><td>R$ 1.600,00</td><td>R$ 2.100,00</td><td>R$ 2.400,00</td><td>R$ 480,00</td></tr>
+<tr><td>3 (três) dias</td><td>R$ 2.800,00</td><td>R$ 3.300,00</td><td>R$ 3.600,00</td><td>R$ 840,00</td></tr>
+<tr><td>5 (cinco) dias</td><td>R$ 4.000,00</td><td>R$ 4.500,00</td><td>R$ 4.800,00</td><td>R$ 1.200,00</td></tr>
+<tr><td>Dia excedente</td><td>R$ 600,00</td><td>R$ 600,00</td><td>R$ 600,00</td><td>R$ 180,00</td></tr>
+</table>
 
 4\. Tabela de Valores das Taxas de Bancada no País
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pós-Doutores</p></td>      <td rowspan="1" colspan="1"><p>R$ 480,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de cursos de Doutorado</p></td>      <td rowspan="1" colspan="1"><p>R$ 472,80</p></td>     </tr>    </tbody>   </table>
+| Pós-Doutores | R$ 480,00 |
+| --- | --- |
+| Alunos de cursos de Doutorado | R$ 472,80 |
 
 5\. Tabela de Valores das Taxas Escolares no País
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de cursos de Doutorado</p></td>      <td rowspan="1" colspan="1"><p>R$ 422,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de cursos de Mestrado</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,00</p></td>     </tr>    </tbody>   </table>
+| Alunos de cursos de Doutorado | R$ 422,33 |
+| --- | --- |
+| Alunos de cursos de Mestrado | R$ 285,00 |

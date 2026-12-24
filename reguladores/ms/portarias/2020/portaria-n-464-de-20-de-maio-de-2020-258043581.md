@@ -43,6 +43,38 @@ CLEUSA RODRIGUES DA SILVEIRA BERNARDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>02.13.01.072-0 PESQUISA DE SARS-COV-2 POR RT - PCR</p></td></tr><tr><td><p>Descrição</p></td><td><p>CONSISTE DE EXAME BASEADO EM TÉCNICA DE REAÇÃO EM CADEIA DA POLIMERASE COM TRANSCRIÇÃO REVERSA EM TEMPO REAL QUE AMPLIFICA SEQUÊNCIA DE RNA VIRAL, POSSIBILITANDO A IDENTIFICAÇÃO DO SARS-COV-2, CAUSA DA COVID-19.</p></td></tr><tr><td><p>Complexidade</p></td><td><p>Média Complexidade</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01 Ambulatorial</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>02 BPA (Individualizado)</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>07 Vigilância em Saúde</p></td></tr><tr><td><p>Valor Serviço Ambulatorial (SA)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial</p><p>Total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor do Serviço Hospitalar (SH)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor do Serviço Profissional (SP)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Total Hospitalar</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 meses</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 anos</p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>141/001 Serviço de Vigilância Epidemiológica/Vigilância Epidemiológica</p></td></tr><tr><td><p>CBO</p></td><td><p>221105 Biólogo</p><p>221205 Biomédico</p><p>223415 Farmacêutico analista clínico</p><p>225335 Médico patologista clínico / medicina laboratorial</p></td></tr></table>
+| Procedimento | 02.13.01.072-0 PESQUISA DE SARS-COV-2 POR RT - PCR |
+| --- | --- |
+| Descrição | CONSISTE DE EXAME BASEADO EM TÉCNICA DE REAÇÃO EM CADEIA DA POLIMERASE COM TRANSCRIÇÃO REVERSA EM TEMPO REAL QUE AMPLIFICA SEQUÊNCIA DE RNA VIRAL, POSSIBILITANDO A IDENTIFICAÇÃO DO SARS-COV-2, CAUSA DA COVID-19. |
+| Complexidade | Média Complexidade |
+| Modalidade | 01 Ambulatorial |
+| Instrumento de Registro | 02 BPA (Individualizado) |
+| Tipo de Financiamento | 07 Vigilância em Saúde |
+| Valor Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor Ambulatorial<br>Total | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Valor Total Hospitalar | R$ 0,00 |
+| Sexo | Ambos |
+| Idade Mínima | 0 meses |
+| Idade Máxima | 130 anos |
+| Serviço/Classificação | 141/001 Serviço de Vigilância Epidemiológica/Vigilância Epidemiológica |
+| CBO | 221105 Biólogo<br>221205 Biomédico<br>223415 Farmacêutico analista clínico<br>225335 Médico patologista clínico / medicina laboratorial |
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>02.14.01.016-3 TESTE RÁPIDO PARA DETECÇÃO DE SARS-COV-2</p></td></tr><tr><td><p>Descrição</p></td><td><p>CONSISTE DE TESTES SOROLÓGICOS DESENVOLVIDOS PARA DETECÇÃO DE ANTICORPOS IGG E IGM OU DETECÇÃO DE ANTÍGENOS ESPECÍFICOS DO SARS-COV-2, CUJA REALIZAÇÃO NÃO NECESSITA DE ESTRUTURA LABORATORIAL.</p></td></tr><tr><td><p>Complexidade</p></td><td><p>Atenção Básica</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01 Ambulatorial</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>02 BPA (Individualizado)</p><p>10 e-SUS APS</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>07 Vigilância em Saúde</p></td></tr><tr><td><p>Valor Serviço Ambulatorial (SA)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial</p><p>Total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor do Serviço Hospitalar (SH)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor do Serviço Profissional (SP)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Total Hospitalar</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 meses</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 anos</p></td></tr><tr><td><p>Família CBO</p></td><td><p>3222 Técnicos de Enfermagem</p><p>2212 Biomédicos</p><p>2235 Enfermeiros</p><p>2234 Farmacêuticos</p></td></tr><tr><td></td><td><p>2231 Médicos</p><p>2251 Médicos Clínicos</p><p>2252 Médicos em Especialidades Cirúrgicas</p><p>2253 Médicos em Medicina Diagnóstica e Terapêutica</p></td></tr></table>
+| Procedimento | 02.14.01.016-3 TESTE RÁPIDO PARA DETECÇÃO DE SARS-COV-2 |
+| --- | --- |
+| Descrição | CONSISTE DE TESTES SOROLÓGICOS DESENVOLVIDOS PARA DETECÇÃO DE ANTICORPOS IGG E IGM OU DETECÇÃO DE ANTÍGENOS ESPECÍFICOS DO SARS-COV-2, CUJA REALIZAÇÃO NÃO NECESSITA DE ESTRUTURA LABORATORIAL. |
+| Complexidade | Atenção Básica |
+| Modalidade | 01 Ambulatorial |
+| Instrumento de Registro | 02 BPA (Individualizado)<br>10 e-SUS APS |
+| Tipo de Financiamento | 07 Vigilância em Saúde |
+| Valor Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor Ambulatorial<br>Total | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Valor Total Hospitalar | R$ 0,00 |
+| Sexo | Ambos |
+| Idade Mínima | 0 meses |
+| Idade Máxima | 130 anos |
+| Família CBO | 3222 Técnicos de Enfermagem<br>2212 Biomédicos<br>2235 Enfermeiros<br>2234 Farmacêuticos |
+|  | 2231 Médicos<br>2251 Médicos Clínicos<br>2252 Médicos em Especialidades Cirúrgicas<br>2253 Médicos em Medicina Diagnóstica e Terapêutica |

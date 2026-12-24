@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Campo Novo</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>05/06/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036507/2024-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Lagoão</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>2243</p></td>      <td rowspan="1" colspan="1"><p>25/06/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036489/2024-81</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Campo Novo | Chuvas Intensas - 1.3.2.1.4 | 53 | 05/06/2024 | 59051.036507/2024-24 |
+| RS | Lagoão | Granizo - 1.3.2.1.3 | 2243 | 25/06/2024 | 59051.036489/2024-81 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

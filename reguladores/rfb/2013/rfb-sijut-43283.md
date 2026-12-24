@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43283/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43283/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43283"
-sha256_texto: "b4597a1b0a4b350e68bcca59ccc7e847d9dfe0399c3c002603506c41728fa1be"
+sha256_texto: "979a765337e47e31b8e1e54fce4ef4ccf7807ed320944bec3dbf05803c938faf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 17, de 25 de junho de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO os CPF’s abaixo relacionados por terem sido constatada fraude nas inscrições:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROC. ADMINISTRATIVO</p>    </td>   </tr>   <tr>    <td>    <p>034.682.901-10</p>    </td>    <td>    <p>MARIELA    OLASAR GOMES</p>    </td>    <td>    <p>13161.720995/2011-99</p>    </td>   </tr>   <tr>    <td>    <p>034.411.321-30</p>    </td>    <td>    <p>JOSE    DOLORES GIMENES</p>    </td>    <td>    <p>13161.721010/2011-42</p>    </td>   </tr>   <tr>    <td>    <p>034.412.431-29</p>    </td>    <td>    <p>PAULO    IBANES FIGUEIREDO</p>    </td>    <td>    <p>13161.721013/2011-86</p>    </td>   </tr>   <tr>    <td>    <p>008.566.411-11</p>    </td>    <td>    <p>CASIMIRA    PANAJO</p>    </td>    <td>    <p>13161.720881/2011-49</p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 034.682.901-10 | MARIELA OLASAR GOMES | 13161.720995/2011-99 |
+| 034.411.321-30 | JOSE DOLORES GIMENES | 13161.721010/2011-42 |
+| 034.412.431-29 | PAULO IBANES FIGUEIREDO | 13161.721013/2011-86 |
+| 008.566.411-11 | CASIMIRA PANAJO | 13161.720881/2011-49 |
 
 ELVIS CAIÇARA DA SILVA
 

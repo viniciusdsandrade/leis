@@ -37,7 +37,35 @@ CONSIDERANDO a deliberação em Reunião Ordinária do Plenário realizada em 22
 
 **Art. 1º** - Em atendimento ao disposto no parágrafo 2º do art. 10 do Regimento Interno do CONFEF (Resolução CONFEF nº 448/2022) e no parágrafo único do art. 44 da Resolução CONFEF nº 497/2023 e, com base no levantamento realizado nos sistemas cadastrais dos CREFs contemplando os Profissionais registrados e ativos até 31/12/2023, os CREFs que receberão os valores constantes no Fundo de Desenvolvimento dos CREFs no ano de 2025 são os elencados no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CREFs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF5/CE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF7/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF8/AM-AC-RO-RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF10/PB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF11/MS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF14/GO-TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF15/PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF16/RN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF17/MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF18/PA-AP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF19/AL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF20/SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF21/MA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CREF22/ES</p></td>     </tr>    </tbody>   </table>
+CREFs
+
+CREF5/CE
+
+CREF7/DF
+
+CREF8/AM-AC-RO-RR
+
+CREF10/PB
+
+CREF11/MS
+
+CREF14/GO-TO
+
+CREF15/PI
+
+CREF16/RN
+
+CREF17/MT
+
+CREF18/PA-AP
+
+CREF19/AL
+
+CREF20/SE
+
+CREF21/MA
+
+CREF22/ES
 
 **Art. 2º** - Esta Resolução entra em vigor a partir desta data.
 

@@ -47,4 +47,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 CENTRO DE ESPECIALIDADE ODONTOLÓGICA COM ALTERAÇÃO DE TIPO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICIPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNES</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TIPO CEO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>GESTÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PEDIDO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IMPACTO FINANCEIRO POR MÊS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>TRÊS LAGOAS</p></td>      <td rowspan="1" colspan="1"><p>500830</p></td>      <td rowspan="1" colspan="1"><p>2756927</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO DE TIPO 2 PARA TIPO 3</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.250,00</p></td>     </tr>    </tbody>   </table>
+| **UF** | **MUNICIPIO** | **IBGE** | **CNES** | **TIPO CEO** | **GESTÃO** | **PEDIDO** | **IMPACTO FINANCEIRO POR MÊS** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | TRÊS LAGOAS | 500830 | 2756927 | 2 | MUNICIPAL | ALTERAÇÃO DE TIPO 2 PARA TIPO 3 | R$ 8.250,00 |

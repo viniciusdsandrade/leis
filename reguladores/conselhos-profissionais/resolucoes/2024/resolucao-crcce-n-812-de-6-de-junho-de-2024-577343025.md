@@ -23,11 +23,29 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial no valor de R$ 960.000,00 (novecentos e sessenta mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.009</p></td>      <td rowspan="1" colspan="1"><p>SERV. SEG. PREDIAL E PREVENTIVA</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. CONSERV. BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>707.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>MÁQUINAS E EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>26.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>DESP. MIÚDAS PRONTO PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>7.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.004</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INSTRUTORES</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>16.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>19.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>12.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>35.030,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>22.470,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>INSS SOBRE SERVIÇOS PRESTADOS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>960.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.009 | SERV. SEG. PREDIAL E PREVENTIVA | 30.000,00 |
+| 6.3.1.3.02.01.030 | MANUT. CONSERV. BENS IMÓVEIS | 707.000,00 |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 26.000,00 |
+| 6.3.1.9.01.01.004 | DESP. MIÚDAS PRONTO PAGAMENTO | 7.500,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 50.000,00 |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES | 25.000,00 |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 16.200,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 19.800,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 12.000,00 |
+| 6.3.1.3.02.04.001 | PASSAGENS - FUNCIONÁRIOS | 35.030,00 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 4.000,00 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 22.470,00 |
+| 6.3.1.6.01.01.001 | INSS SOBRE SERVIÇOS PRESTADOS | 5.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 960.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial é com fonte de recursos proveniente da anulação/suplementação do superávit financeiro de exercícios anteriores
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>960.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>960.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 960.000,00 |
+|  | TOTAL ANULAÇÃO | 960.000,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

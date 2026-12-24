@@ -229,19 +229,49 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 1\. Instrutoria em curso de formação, ou instrutoria em cursos de desenvolvimento ou de treinamento para servidores, regularmente instituído no âmbito do INSS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade do Anexo I do Decreto nº 6.114, de 15 de maio de 2007</p></td>      <td rowspan="1" colspan="1"><p>Percentuais máximos por hora trabalhada do Anexo I do Decreto nº 6.114, de 2007</p></td>      <td rowspan="1" colspan="1"><p></p><p>Atividade correspondente</p></td>      <td rowspan="1" colspan="1"><p>% para fins de cálculo do valor a ser pago da GECC no INSS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>Instrutor, educador e mentor</p></td>      <td rowspan="1" colspan="1"><p>0,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tutoria em curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Até 0,97</p></td>      <td rowspan="1" colspan="1"><p>Tutor</p></td>      <td rowspan="1" colspan="1"><p>0,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>Até 0,97</p></td>      <td rowspan="1" colspan="1"><p>Conteudista</p></td>      <td rowspan="1" colspan="1"><p>a) 0,58 - quando o servidor atuar na elaboração do material em conjunto com um ou mais conteudistas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) 0,97 - quando o servidor atuar sozinho na elaboração do material.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>c) 0,24 - na atualização do conteúdo dos cursos, após o prazo previsto § 4º do art. 2º da IN.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia para curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>Multimídia - interpretação de roteiros, produção audiovisual e objetos de aprendizagem e interatividade, edição de imagens e sons, design gráfico, animação, gamificação e atividades afins.</p></td>      <td rowspan="1" colspan="1"><p>a) 0,88 - quando o servidor atuar na elaboração do material em conjunto com um ou mais profissionais de multimídia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) 0,97 - quando o servidor atuar sozinho na elaboração do material de multimídia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Design educacional - transposição de conteúdo para linguagem dialógica, indicação da necessidade de objetos de aprendizagem e interatividade, revisão de roteiro para videoaula, análise e proposição de adequação das avaliações de aprendizagem e geração de arquivos para disponibilização em plataforma virtual, web design e afins.</p></td>      <td rowspan="1" colspan="1"><p>0,88 - da carga horária total do curso<em>.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Audiodescrição, Legendagem para surdos, ensurdecidos e afins.</p></td>      <td rowspan="1" colspan="1"><p>0,73 da carga horária total do curso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Interpretação de Libras</p></td>      <td rowspan="1" colspan="1"><p>0,58 da carga horária total do curso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade de conferencista e de palestrante em evento de capacitação</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>Conferencista, palestrante e moderador.</p></td>      <td rowspan="1" colspan="1"><p></p><p>0,73</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Interpretação de Libras</p></td>      <td rowspan="1" colspan="1"><p>0,58</p></td>     </tr>    </tbody>   </table>
+| Atividade do Anexo I do Decreto nº 6.114, de 15 de maio de 2007 | Percentuais máximos por hora trabalhada do Anexo I do Decreto nº 6.114, de 2007 | Atividade correspondente | % para fins de cálculo do valor a ser pago da GECC no INSS |
+| --- | --- | --- | --- |
+| Instrutoria em curso de desenvolvimento e aperfeiçoamento | Até 1,47 | Instrutor, educador e mentor | 0,97 |
+| Tutoria em curso a distância | Até 0,97 | Tutor | 0,97 |
+| Elaboração de material didático | Até 0,97 | Conteudista | a) 0,58 - quando o servidor atuar na elaboração do material em conjunto com um ou mais conteudistas. |
+|  |  |  | b) 0,97 - quando o servidor atuar sozinho na elaboração do material. |
+|  |  |  | c) 0,24 - na atualização do conteúdo dos cursos, após o prazo previsto § 4º do art. 2º da IN. |
+| Elaboração de material multimídia para curso a distância | Até 1,47 | Multimídia - interpretação de roteiros, produção audiovisual e objetos de aprendizagem e interatividade, edição de imagens e sons, design gráfico, animação, gamificação e atividades afins. | a) 0,88 - quando o servidor atuar na elaboração do material em conjunto com um ou mais profissionais de multimídia. |
+|  |  |  | b) 0,97 - quando o servidor atuar sozinho na elaboração do material de multimídia. |
+|  |  | Design educacional - transposição de conteúdo para linguagem dialógica, indicação da necessidade de objetos de aprendizagem e interatividade, revisão de roteiro para videoaula, análise e proposição de adequação das avaliações de aprendizagem e geração de arquivos para disponibilização em plataforma virtual, web design e afins. | 0,88 - da carga horária total do curso*.* |
+|  |  | Audiodescrição, Legendagem para surdos, ensurdecidos e afins. | 0,73 da carga horária total do curso. |
+|  |  | Interpretação de Libras | 0,58 da carga horária total do curso. |
+| Atividade de conferencista e de palestrante em evento de capacitação | Até 1,47 | Conferencista, palestrante e moderador. | 0,73 |
+|  |  | Interpretação de Libras | 0,58 |
 
 2\. Participação em banca examinadora ou em comissão para exame oral, análise curricular, correção de prova discursiva, elaboração de questão de prova ou julgamento de recurso intentado por candidato:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade do Anexo I do Decreto nº 6.114, de 2007</p></td>      <td rowspan="1" colspan="1"><p>Percentuais máximos por hora trabalhada do Anexo I do Decreto nº 6.114, de 2007</p></td>      <td rowspan="1" colspan="1"><p>% para fins de cálculo do valor a ser pago da GECC no INSS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exame oral</p></td>      <td rowspan="1" colspan="1"><p>Até 1,37</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise curricular</p></td>      <td rowspan="1" colspan="1"><p>Até 0,80</p></td>      <td rowspan="1" colspan="1"><p>0,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>0,10</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova prática</p></td>      <td rowspan="1" colspan="1"><p>Até 1,17</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de concurso de monografia</p></td>      <td rowspan="1" colspan="1"><p>Até 1,47</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>    </tbody>   </table>
+| Atividade do Anexo I do Decreto nº 6.114, de 2007 | Percentuais máximos por hora trabalhada do Anexo I do Decreto nº 6.114, de 2007 | % para fins de cálculo do valor a ser pago da GECC no INSS |
+| --- | --- | --- |
+| Exame oral | Até 1,37 | 0,55 |
+| Análise curricular | Até 0,80 | 0,20 |
+| Correção de prova discursiva | Até 1,47 | 0,10 |
+| Elaboração de questão de prova | Até 1,47 | 0,25 |
+| Julgamento de recurso | Até 1,47 | 0,25 |
+| Prova prática | Até 1,17 | 0,60 |
+| Análise crítica de questão de prova | Até 1,47 | 0,25 |
+| Julgamento de concurso de monografia | Até 1,47 | 0,55 |
 
 3\. Logística de preparação e realização de curso ou concurso, envolvendo atividades de planejamento, coordenação, supervisão, execução e avaliação de resultado, quando tais atividades não estiverem incluídas entre as atribuições permanentes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo de Participantes</p></td>      <td rowspan="1" colspan="1"><p>% para fins de cálculo do valor a ser pago da GECC no INSS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 60 a 100</p></td>      <td rowspan="1" colspan="1"><p>0,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 101 a 150</p></td>      <td rowspan="1" colspan="1"><p>0,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de 151</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>     </tr>    </tbody>   </table>
+| Quantitativo de Participantes | % para fins de cálculo do valor a ser pago da GECC no INSS |
+| --- | --- |
+| De 60 a 100 | 0,35 |
+| De 101 a 150 | 0,45 |
+| A partir de 151 | 0,50 |
 
 4\. Aplicação, fiscalização ou supervisão de concurso público:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade do Anexo I do Decreto nº 6.114, de 2007</p></td>      <td rowspan="1" colspan="1"><p>Percentuais Máximos por hora trabalhada do Anexo I do Decreto nº 6.114, de 2007</p></td>      <td rowspan="1" colspan="1"><p>Percentuais Máximos por hora trabalhada para fins de cálculo do valor a ser pago da GECC no INSS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisão</p></td>      <td rowspan="1" colspan="1"><p>Até 0,80</p></td>      <td rowspan="1" colspan="1"><p>Até 0,80</p></td>     </tr>    </tbody>   </table>
+| Atividade do Anexo I do Decreto nº 6.114, de 2007 | Percentuais Máximos por hora trabalhada do Anexo I do Decreto nº 6.114, de 2007 | Percentuais Máximos por hora trabalhada para fins de cálculo do valor a ser pago da GECC no INSS |
+| --- | --- | --- |
+| Aplicação | Até 0,30 | Até 0,30 |
+| Fiscalização | Até 0,60 | Até 0,60 |
+| Supervisão | Até 0,80 | Até 0,80 |
 
 ## ANEXO II — MODELO DE OFÍCIO
 
@@ -281,9 +311,41 @@ Atenciosamente,
 
 De um lado, a Coordenação-Geral de Qualidade de Vida, Saúde e Desenvolvimento do Servidor - CGQSD da Diretoria de Gestão de Pessoas e Administração - DGPA do INSS, representada por: , com sede no Setor de Autarquias Sul, Quadra 02, Bloco "O", sala 201, Brasília/DF, e, de outro lado, o/a autor/autora do conteúdo identificado (a) a seguir, doravante denominado Conteudista:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Identificação do Conteudista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF nº:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>      <td rowspan="1" colspan="1"><p>Email:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"><p>Celular:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso:</p></td>      <td rowspan="1" colspan="1"><p>Carga Horária:*</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Identificação do Conteudista</td></tr>
+<tr><td colspan="2">Nome completo:</td></tr>
+<tr><td>CPF nº:</td><td>Matrícula nº:</td></tr>
+<tr><td>Lotação:</td><td>Email:</td></tr>
+<tr><td>Telefone:</td><td>Celular:</td></tr>
+<tr><td>Curso:</td><td>Carga Horária:*</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Material didático entregue</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Papel: formato A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Editor: Word ou Libre Office Write ( ) .rtf ( ) .doc ( ).odt</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fonte: Times New Romam ou Arial Fonte: 12</p><p>Margem: superior: 3 cm inferior: 2 cm esquerda: 3 cm direita: 2 cm</p><p>Espaçamento: entrelinhas: 1,5</p><p>Parágrafo: justificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meio:</p><p>( ) modalidade EAD - e-mail para área responsável</p><p>( ) modalidade presencial - e-mail para área responsável</p><p>( ) meio magnético (pendrive, armazenamento na nuvem etc).</p><p>( ) Outros - Especificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*Para pagamento da Gratificação por Encargo de Curso ou Concurso (Decreto nº 6.114, de 15 de maio de 2007)</p></td>     </tr>    </tbody>   </table>
+Material didático entregue
+
+Papel: formato A4
+
+Editor: Word ou Libre Office Write ( ) .rtf ( ) .doc ( ).odt
+
+Fonte: Times New Romam ou Arial Fonte: 12
+
+Margem: superior: 3 cm inferior: 2 cm esquerda: 3 cm direita: 2 cm
+
+Espaçamento: entrelinhas: 1,5
+
+Parágrafo: justificado
+
+Meio:
+
+( ) modalidade EAD - e-mail para área responsável
+
+( ) modalidade presencial - e-mail para área responsável
+
+( ) meio magnético (pendrive, armazenamento na nuvem etc).
+
+( ) Outros - Especificar:
+
+\*Para pagamento da Gratificação por Encargo de Curso ou Concurso (Decreto nº 6.114, de 15 de maio de 2007)
 
 Celebram este Termo, mediante as seguintes cláusulas:
 
@@ -313,7 +375,18 @@ Brasília - DF, de de .
 
 Por esta Declaração eu , matrícula SIAPE nº , ocupante do cargo de , do Quadro de Pessoal do \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, em exercício no (a) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ , declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso, concurso público ou exame vestibular, previstas no art. 76-A da Lei nº 8.112, 11 de dezembro de 1990, e no Decreto nº 6.114, de 15 de maio de 2007:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Horas Trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Instituição</td><td>Horas Trabalhadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</td><td></td></tr>
+</table>
 
 Declaro, sob minha inteira responsabilidade, serem exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.
 
@@ -327,21 +400,60 @@ Assinatura do (a) servidor (a)
 
 ## ANEXO V — PLANEJAMENTO DE COMPENSAÇÃO DE HORAS - PCH
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>IDENTIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula nº</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Lotação</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefia Imediata</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da ação de desenvolvimento e código da oferta quando (EAD)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de realização da ação de desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de horas da ação de desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">IDENTIFICAÇÃO</td></tr>
+<tr><td>Servidor</td><td></td></tr>
+<tr><td>Matrícula nº</td><td></td></tr>
+<tr><td>Unidade de Lotação</td><td></td></tr>
+<tr><td>Chefia Imediata</td><td></td></tr>
+<tr><td>Nome da ação de desenvolvimento e código da oferta quando (EAD)</td><td></td></tr>
+<tr><td>Período de realização da ação de desenvolvimento</td><td></td></tr>
+<tr><td>Total de horas da ação de desenvolvimento</td><td></td></tr>
+</table>
 
 Em atendimento à alínea "b" do inciso I do § 1º do art. 17, da Instrução Normativa PRES/INSS nº 112, de 11 de fevereiro de 2021, e ao art. 76-A e § 4º do art. 98, ambos da Lei nº 8.112, de 11 de dezembro de 1990, apresento, a seguir, a previsão de cronograma de compensação de horas executadas durante a jornada de trabalho, ciente de que só poderei iniciar a compensação a partir do dia subsequente ao término da ação de desenvolvimento.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRONOGRAMA DE COMPENSAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período/Data</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de Horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE HORAS</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRONOGRAMA DE COMPENSAÇÃO</td></tr>
+<tr><td>Período/Data</td><td>Quantidade de Horas</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>TOTAL DE HORAS</td><td></td></tr>
+</table>
 
 Alterações ou ajustes neste cronograma poderão ser realizados desde que não se alterem o quantitativo de horas total a serem compensadas e nem o prazo final de um ano para compensação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não informo a compensação de horas, em virtude de ter executado a atividade integralmente fora da minha jornada de trabalho.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Informo somente a compensação de xx horas, em virtude da atividade ter sido executada parcialmente durante a ação educacional.</p></td>     </tr>    </tbody>   </table>
+( ) Não informo a compensação de horas, em virtude de ter executado a atividade integralmente fora da minha jornada de trabalho.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>À Unidade de Gestão de Pessoas</p><p></p><p>Local, xx de xxxxx de 20xx.</p><p></p><p>Declaro, sob minha inteira responsabilidade, serem exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>ASSINATURA DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>De acordo.</p><p></p><p>Ciente de que, conforme disposto no § 3º do art. 18 da IN PRES/INSS nº 112, de 11 de fevereiro de 2021, o acompanhamento da compensação das horas está sob minha responsabilidade e que devo comunicar à Unidade de Gestão de Pessoas as horas não compensadas pelo servidor, para fins de cobrança da devolução dos valores correspondentes.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>ASSINATURA DA CHEFIA IMEDIATA</p></td>     </tr>    </tbody>   </table>
+( ) Informo somente a compensação de xx horas, em virtude da atividade ter sido executada parcialmente durante a ação educacional.
+
+À Unidade de Gestão de Pessoas
+
+Local, xx de xxxxx de 20xx.
+
+Declaro, sob minha inteira responsabilidade, serem exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.
+
+ASSINATURA DO SERVIDOR
+
+De acordo.
+
+Ciente de que, conforme disposto no § 3º do art. 18 da IN PRES/INSS nº 112, de 11 de fevereiro de 2021, o acompanhamento da compensação das horas está sob minha responsabilidade e que devo comunicar à Unidade de Gestão de Pessoas as horas não compensadas pelo servidor, para fins de cobrança da devolução dos valores correspondentes.
+
+ASSINATURA DA CHEFIA IMEDIATA
 
 ## ANEXO VI — DECLARAÇÃO DE CIÊNCIA/AUTORIZAÇÃO E CONHECIMENTO TÉCNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome Servidor (a):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da área de lotação:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Ação de Desenvolvimento:</p></td>      <td rowspan="1" colspan="1"><p>Período:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome Servidor (a):</td></tr>
+<tr><td>Lotação:</td><td>Matrícula:</td></tr>
+<tr><td>Código da área de lotação:</td><td>CPF:</td></tr>
+<tr><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td>Nome da Ação de Desenvolvimento:</td><td>Período:</td></tr>
+</table>
 
 Pelo presente termo, DECLARO que:
 
@@ -389,37 +501,97 @@ Cargo e Matrícula
 
 ## ANEXO VII — RELATÓRIO DO EDUCADOR E MENTOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Educador (es):</p></td>     </tr>    </tbody>   </table>
+Educador (es):
 
 AVALIAÇÃO GERAL DO EVENTO
 
 Local e infraestrutura
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>OBSERVAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O local atendeu às necessidades da ação de desenvolvimento?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os equipamentos foram adequados?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os recursos educacionais facilitaram a realização da ação de desenvolvimento?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| ITENS | SIM | NÃO | OBSERVAÇÕES |
+| --- | --- | --- | --- |
+| O local atendeu às necessidades da ação de desenvolvimento? |  |  |  |
+| Os equipamentos foram adequados? |  |  |  |
+| Os recursos educacionais facilitaram a realização da ação de desenvolvimento? |  |  |  |
 
 Conteúdo programático, metodologia e carga horária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>OBSERVAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O planejamento das atividades foi adequado?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O plano de aula foi vivenciado na íntegra?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O conteúdo foi integralmente ministrado?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O conteúdo foi suficiente para atender aos objetivos propostos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A metodologia utilizada favoreceu a participação dos educandos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A carga horária foi adequada?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| ITENS | SIM | NÃO | OBSERVAÇÕES |
+| --- | --- | --- | --- |
+| O planejamento das atividades foi adequado? |  |  |  |
+| O plano de aula foi vivenciado na íntegra? |  |  |  |
+| O conteúdo foi integralmente ministrado? |  |  |  |
+| O conteúdo foi suficiente para atender aos objetivos propostos? |  |  |  |
+| A metodologia utilizada favoreceu a participação dos educandos? |  |  |  |
+| A carga horária foi adequada? |  |  |  |
 
 Participação dos educandos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>OBSERVAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mostraram-se interessados, participativos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentaram dificuldades na absorção do conteúdo?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consideraram que os conteúdos ministrados facilitarão a execução das atividades?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foram solucionados os casos/dificuldades apresentados durante a ação de desenvolvimento?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foram apresentadas sugestões para melhoria da ação de desenvolvimento?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| ITENS | SIM | NÃO | OBSERVAÇÕES |
+| --- | --- | --- | --- |
+| Mostraram-se interessados, participativos? |  |  |  |
+| Apresentaram dificuldades na absorção do conteúdo? |  |  |  |
+| Consideraram que os conteúdos ministrados facilitarão a execução das atividades? |  |  |  |
+| Foram solucionados os casos/dificuldades apresentados durante a ação de desenvolvimento? |  |  |  |
+| Foram apresentadas sugestões para melhoria da ação de desenvolvimento? |  |  |  |
 
 Avaliação da aprendizagem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO MÉDIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foram aplicados exercícios para verificação de aprendizagem?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foi aplicada avaliação final de aprendizagem?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os servidores atingiram os objetivos de aprendizagem propostos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| ITENS | SIM | NÃO | RESULTADO MÉDIO |
+| --- | --- | --- | --- |
+| Foram aplicados exercícios para verificação de aprendizagem? |  |  |  |
+| Foi aplicada avaliação final de aprendizagem? |  |  |  |
+| Os servidores atingiram os objetivos de aprendizagem propostos? |  |  |  |
 
 1.5. Comentários/observações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>COMENTÁRIOS/ OBSERVAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Há necessidade de novas ações de desenvolvimento para aprofundamento de conteúdos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve comentários e reivindicações dos educandos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve contratempos diversos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve necessidade de flexibilização de tempo em face das necessidades/dificuldades dos educandos?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outros comentários e recomendações:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITENS</td><td>SIM</td><td>NÃO</td><td>COMENTÁRIOS/ OBSERVAÇÕES</td></tr>
+<tr><td>Há necessidade de novas ações de desenvolvimento para aprofundamento de conteúdos?</td><td></td><td></td><td></td></tr>
+<tr><td>Houve comentários e reivindicações dos educandos?</td><td></td><td></td><td></td></tr>
+<tr><td>Houve contratempos diversos?</td><td></td><td></td><td></td></tr>
+<tr><td>Houve necessidade de flexibilização de tempo em face das necessidades/dificuldades dos educandos?</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Outros comentários e recomendações:</td></tr>
+</table>
 
 2\. AUTOAVALIAÇÃO DO EDUCADOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Orientações:</p><p></p><p>1. Este questionário de auto avaliação visa promover uma oportunidade para que você reflita sobre sua atuação e amadurecimento como educador, bem como sobre os aspectos que podem ser melhorados para contribuir com o desenvolvimento continuado dos servidores, efetivamente.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. Quanto maior sua percepção sobre como você atua, melhor reconhecerá sua importância nesse processo de aprendizagem colaborativa e melhor poderá utilizar as estratégias que favoreçam a aprendizagem em futuros cursos.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3. Os itens abaixo enfocam aspectos relativos à instrutoria considerados essenciais para realização de ações de desenvolvimento continuada de qualidade, considerando o atual grau de amadurecimento dos processos educacionais no INSS.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4. Sua autoavaliação será considerada na avaliação final de desempenho nessa ação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leia atentamente cada item e faça sua AUTOAVALIAÇÃO atribuindo nota numa escala de zero (0) a dez (10), sendo zero (0) a menor nota e dez (10) a maior.</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetividade</p><p>(Resposta concisa e adequada às circunstâncias)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolubilidade</p><p>(Resposta que apresenta prontamente a solução do problema)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prontidão</p><p>(Presteza, agilidade e disponibilidade de buscar respostas)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cordialidade</p><p>(Comunicação afetiva e amenidade no trato)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunicação com clareza</p><p>(Facilidade de compreensão, concisa e coerente)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Favorecimento à formação continuada do aluno</p><p>(Incentiva a autonomia do participante, acrescenta informação relevante ao tema e promove a aprendizagem a partir da troca de informações)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proatividade</p><p>(Antecipa-se às situações, necessidades e problemas futuros)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comentários</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aspectos facilitadores</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aspectos restritivos</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Orientações:<br>1. Este questionário de auto avaliação visa promover uma oportunidade para que você reflita sobre sua atuação e amadurecimento como educador, bem como sobre os aspectos que podem ser melhorados para contribuir com o desenvolvimento continuado dos servidores, efetivamente.</td></tr>
+<tr><td colspan="2">2. Quanto maior sua percepção sobre como você atua, melhor reconhecerá sua importância nesse processo de aprendizagem colaborativa e melhor poderá utilizar as estratégias que favoreçam a aprendizagem em futuros cursos.</td></tr>
+<tr><td colspan="2">3. Os itens abaixo enfocam aspectos relativos à instrutoria considerados essenciais para realização de ações de desenvolvimento continuada de qualidade, considerando o atual grau de amadurecimento dos processos educacionais no INSS.</td></tr>
+<tr><td colspan="2">4. Sua autoavaliação será considerada na avaliação final de desempenho nessa ação.</td></tr>
+<tr><td>Leia atentamente cada item e faça sua AUTOAVALIAÇÃO atribuindo nota numa escala de zero (0) a dez (10), sendo zero (0) a menor nota e dez (10) a maior.</td><td>Nota</td></tr>
+<tr><td>Objetividade<br>(Resposta concisa e adequada às circunstâncias)</td><td></td></tr>
+<tr><td>Resolubilidade<br>(Resposta que apresenta prontamente a solução do problema)</td><td></td></tr>
+<tr><td>Prontidão<br>(Presteza, agilidade e disponibilidade de buscar respostas)</td><td></td></tr>
+<tr><td>Cordialidade<br>(Comunicação afetiva e amenidade no trato)</td><td></td></tr>
+<tr><td>Comunicação com clareza<br>(Facilidade de compreensão, concisa e coerente)</td><td></td></tr>
+<tr><td>Favorecimento à formação continuada do aluno<br>(Incentiva a autonomia do participante, acrescenta informação relevante ao tema e promove a aprendizagem a partir da troca de informações)</td><td></td></tr>
+<tr><td>Proatividade<br>(Antecipa-se às situações, necessidades e problemas futuros)</td><td></td></tr>
+<tr><td>Comentários</td><td></td></tr>
+<tr><td>Aspectos facilitadores</td><td></td></tr>
+<tr><td>Aspectos restritivos</td><td></td></tr>
+</table>
 
 3\. AVALIAÇÃO DA COORDENAÇÃO DO EVENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Orientações:</p><p></p><p>1. Este questionário de avaliação, quanto à coordenação do evento, visa promover melhorias na qualidade da gestão de cursos e o suporte adequado a você educador.</p><p></p><p>2. Os itens abaixo enfocam aspectos relativos à atuação do coordenador do evento, considerados essenciais para suporte aos educadores durante a realização de ações de desenvolvimento continuada de qualidade e processos educacionais no INSS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leia atentamente cada item e faça uma avaliação quanto à coordenação do evento, atribuindo nota numa escala de zero (0) a dez (10), sendo zero (0) a menor nota e dez (10) a maior.</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetividade</p><p>(Resposta concisa e adequada às circunstâncias)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolubilidade</p><p>(Resposta que apresenta prontamente a solução do problema)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prontidão</p><p>(Presteza, agilidade e disponibilidade de buscar respostas)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cordialidade</p><p>(Comunicação afetiva e amenidade no trato)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunicação com clareza</p><p>(Facilidade de compreensão, concisa e coerente)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Favorecimento à formação continuada do educador</p><p>(Incentivo à autonomia do educador a partir da troca de informações)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Comentários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aspectos facilitadores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aspectos restritivos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SUGESTÕES</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Orientações:<br>1. Este questionário de avaliação, quanto à coordenação do evento, visa promover melhorias na qualidade da gestão de cursos e o suporte adequado a você educador.<br>2. Os itens abaixo enfocam aspectos relativos à atuação do coordenador do evento, considerados essenciais para suporte aos educadores durante a realização de ações de desenvolvimento continuada de qualidade e processos educacionais no INSS.</td></tr>
+<tr><td>Leia atentamente cada item e faça uma avaliação quanto à coordenação do evento, atribuindo nota numa escala de zero (0) a dez (10), sendo zero (0) a menor nota e dez (10) a maior.</td><td>Nota</td></tr>
+<tr><td>Objetividade<br>(Resposta concisa e adequada às circunstâncias)</td><td></td></tr>
+<tr><td>Resolubilidade<br>(Resposta que apresenta prontamente a solução do problema)</td><td></td></tr>
+<tr><td>Prontidão<br>(Presteza, agilidade e disponibilidade de buscar respostas)</td><td></td></tr>
+<tr><td>Cordialidade<br>(Comunicação afetiva e amenidade no trato)</td><td></td></tr>
+<tr><td>Comunicação com clareza<br>(Facilidade de compreensão, concisa e coerente)</td><td></td></tr>
+<tr><td>Favorecimento à formação continuada do educador<br>(Incentivo à autonomia do educador a partir da troca de informações)</td><td></td></tr>
+<tr><td colspan="2">Comentários</td></tr>
+<tr><td colspan="2">Aspectos facilitadores</td></tr>
+<tr><td colspan="2">Aspectos restritivos</td></tr>
+<tr><td colspan="2">SUGESTÕES</td></tr>
+</table>
 
 Local: Data: de de .
 
@@ -427,21 +599,81 @@ Nome do (a) Educador (a) - Matrícula
 
 ## ANEXO VIII — RELATÓRIO DE TUTORIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados da Ação de Desenvolvimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do curso:</p></td>      <td rowspan="1" colspan="1"><p>Código da oferta:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de oferta:</p></td>      <td rowspan="1" colspan="1"><p>Carga horária do curso:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados da Ação de Desenvolvimento</td></tr>
+<tr><td>Nome do curso:</td><td>Código da oferta:</td></tr>
+<tr><td>Período de oferta:</td><td>Carga horária do curso:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Dados da Tutora ou Tutor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>Área de Atuação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"><p>Contato Telefônico:</p></td>      <td rowspan="1" colspan="1"><p>Cargo ou Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Realizou curso de formação de tutores da Escola Virtual? ( ) Sim ( ) Não</p><p>Em caso de formação fora da Escola Virtual, qual a entidade promotora?</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Dados da Tutora ou Tutor</td></tr>
+<tr><td colspan="2">Nome:</td><td>Área de Atuação:</td></tr>
+<tr><td>Matrícula:</td><td>Contato Telefônico:</td><td>Cargo ou Função:</td></tr>
+<tr><td colspan="3">Realizou curso de formação de tutores da Escola Virtual? ( ) Sim ( ) Não<br>Em caso de formação fora da Escola Virtual, qual a entidade promotora?</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Interatividade / Interação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensagens</p></td>      <td rowspan="1" colspan="1"><p>Número total de mensagens postadas pelos Educandos</p></td>      <td rowspan="1" colspan="1"><p>Número total de mensagens postadas pelo Tutor/Tutora</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fórum Mensagem da Tutoria</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fórum Sala do Cafezinho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fórum de Dúvidas</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fórum de Aprendizagem:(se houver)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve atividades síncronas (Exemplo: Chat, Mensagem on-line instantânea):</p></td>      <td rowspan="1" colspan="3"><p>( ) Sim ( ) Não ( ) Qual:  </p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Interatividade / Interação</td></tr>
+<tr><td>Mensagens</td><td>Número total de mensagens postadas pelos Educandos</td><td>Número total de mensagens postadas pelo Tutor/Tutora</td><td>Total</td></tr>
+<tr><td>Fórum Mensagem da Tutoria</td><td></td><td></td><td></td></tr>
+<tr><td>Fórum Sala do Cafezinho</td><td></td><td></td><td></td></tr>
+<tr><td>Fórum de Dúvidas</td><td></td><td></td><td></td></tr>
+<tr><td>Fórum de Aprendizagem:(se houver)</td><td></td><td></td><td></td></tr>
+<tr><td>Houve atividades síncronas (Exemplo: Chat, Mensagem on-line instantânea):</td><td colspan="3">( ) Sim ( ) Não ( ) Qual:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Estatísticas de Aproveitamento do Curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de participantes inscritos na turma:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de educando que concluíram o curso com aproveitamento igual ou superior à 70% de aproveitamento</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de educandos que concluíram o curso com aproveitamento inferior à média (entre 0 e 70%):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de educandos que não acessou o curso (média final igual a 0):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média de aproveitamento dos educandos não desistentes (média maior que 0)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Estatísticas de Aproveitamento do Curso</td></tr>
+<tr><td>Número de participantes inscritos na turma:</td><td></td></tr>
+<tr><td>Quantidade de educando que concluíram o curso com aproveitamento igual ou superior à 70% de aproveitamento</td><td></td></tr>
+<tr><td>Quantidade de educandos que concluíram o curso com aproveitamento inferior à média (entre 0 e 70%):</td><td></td></tr>
+<tr><td>Quantidade de educandos que não acessou o curso (média final igual a 0):</td><td></td></tr>
+<tr><td>Média de aproveitamento dos educandos não desistentes (média maior que 0)</td><td></td></tr>
+</table>
 
 A seguir você fará dois tipos de avaliação, uma autoavaliação de sua atuação como tutor e uma avaliação do gestor que acompanhou você e fez a Gestão da oferta.
 
 O objetivo das avaliações propostas pela Escola, e em especial dos questionários que se seguem, é obter informações para a melhoria dos processos educacionais na modalidade à distância.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Autoavaliação da Tutora ou do Tutor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Este questionário de autoavaliação visa promover uma oportunidade para que você reflita sobre sua atuação como tutor, seu amadurecimento, e aspectos que podem ser melhorados para que sua contribuição para a educação continuada dos servidores da Previdência Social seja cada vez mais efetiva.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Quanto maior sua percepção sobre como você atua, melhor você reconhecerá sua importância nesse processo de aprendizagem colaborativa a distância e melhor poderá utilizar as estratégias que favoreçam a aprendizagem em futuros cursos.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Os itens abaixo enfocam aspectos relativos à tutoria considerados essenciais para a realização de ações de educação a distância de qualidade, considerando o atual grau de amadurecimento dos processos educacionais da Escola Virtual da Coordenação de Formação e Aperfeiçoamento do INSS.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sua autoavaliação será considerada na avaliação final de seu desempenho nessa tutoria.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leia atentamente cada item e faça sua AUTOAVALIAÇÃO atribuindo nota numa escala de 0 (zero) a</p><p>10 (dez), sendo um a menor nota e dez a maior</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetividade</p><p>(Resposta concisa e adequada às circunstâncias)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolutividade</p><p>(Resposta que apresenta prontamente a solução do problema, busca resposta nos fóruns)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prontidão</p><p>(Presteza, agilidade e disponibilidade de buscar respostas. Responde as solicitações do tutor em até 24hs)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cordialidade</p><p>(Comunicação afetiva e amenidade no trato)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunicação com clareza</p><p>(Facilidade de compreensão, escrita coesa, concisa e coerente.)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Favorecimento à formação continuada do educando</p><p>(Incentiva a autonomia do educando, acrescenta informação relevante ao tema e promove a aprendizagem a partir da troca de informações)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proatividade</p><p>( Antecipa-se às situações, necessidades e problemas futuros)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Comentários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aspectos facilitadores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aspectos restritivos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Autoavaliação da Tutora ou do Tutor</td></tr>
+<tr><td colspan="2">Este questionário de autoavaliação visa promover uma oportunidade para que você reflita sobre sua atuação como tutor, seu amadurecimento, e aspectos que podem ser melhorados para que sua contribuição para a educação continuada dos servidores da Previdência Social seja cada vez mais efetiva.</td></tr>
+<tr><td colspan="2">Quanto maior sua percepção sobre como você atua, melhor você reconhecerá sua importância nesse processo de aprendizagem colaborativa a distância e melhor poderá utilizar as estratégias que favoreçam a aprendizagem em futuros cursos.</td></tr>
+<tr><td colspan="2">Os itens abaixo enfocam aspectos relativos à tutoria considerados essenciais para a realização de ações de educação a distância de qualidade, considerando o atual grau de amadurecimento dos processos educacionais da Escola Virtual da Coordenação de Formação e Aperfeiçoamento do INSS.</td></tr>
+<tr><td colspan="2">Sua autoavaliação será considerada na avaliação final de seu desempenho nessa tutoria.</td></tr>
+<tr><td>Leia atentamente cada item e faça sua AUTOAVALIAÇÃO atribuindo nota numa escala de 0 (zero) a<br>10 (dez), sendo um a menor nota e dez a maior</td><td>Nota</td></tr>
+<tr><td>Objetividade<br>(Resposta concisa e adequada às circunstâncias)</td><td></td></tr>
+<tr><td>Resolutividade<br>(Resposta que apresenta prontamente a solução do problema, busca resposta nos fóruns)</td><td></td></tr>
+<tr><td>Prontidão<br>(Presteza, agilidade e disponibilidade de buscar respostas. Responde as solicitações do tutor em até 24hs)</td><td></td></tr>
+<tr><td>Cordialidade<br>(Comunicação afetiva e amenidade no trato)</td><td></td></tr>
+<tr><td>Comunicação com clareza<br>(Facilidade de compreensão, escrita coesa, concisa e coerente.)</td><td></td></tr>
+<tr><td>Favorecimento à formação continuada do educando<br>(Incentiva a autonomia do educando, acrescenta informação relevante ao tema e promove a aprendizagem a partir da troca de informações)</td><td></td></tr>
+<tr><td>Proatividade<br>( Antecipa-se às situações, necessidades e problemas futuros)</td><td></td></tr>
+<tr><td colspan="2">Comentários</td></tr>
+<tr><td colspan="2">Aspectos facilitadores</td></tr>
+<tr><td colspan="2">Aspectos restritivos</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Avaliação do Gestor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Este questionário de avaliação do gestor visa promover melhorias na qualidade da Gestão de cursos e o suporte adequado a você tutor.</p><p></p><p>Os itens abaixo enfocam aspectos relativos à atuação do Gestor de Ofertas considerados essenciais para suporte aos tutores durante a realização de ações de educação a distância de qualidade e processos educacionais da Escola Virtual da Coordenação de Formação e Aperfeiçoamento do INSS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leia atentamente cada item e faça uma avaliação do GESTOR de sua oferta atribuindo nota numa escala de 0 (zero) a 10 (dez), sendo um a menor nota e dez a maior</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetividade</p><p>(Resposta concisa e adequada às circunstâncias)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolutividade</p><p>(Resposta que apresenta prontamente a solução do problema)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prontidão</p><p>(Presteza, agilidade e disponibilidade de buscar respostas. Responde as solicitações do tutor em até 24hs)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cordialidade</p><p>(Comunicação afetiva e amenidade no trato)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunicação com clareza</p><p>(Facilidade de compreensão, escrita coesa, concisa e coerente.)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Favorecimento à formação continuada do tutor</p><p>(Incentivo a autonomia do tutor a partir da troca de informações)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Comentários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aspectos facilitadores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aspectos restritivos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Avaliação do Gestor</td></tr>
+<tr><td colspan="2">Este questionário de avaliação do gestor visa promover melhorias na qualidade da Gestão de cursos e o suporte adequado a você tutor.<br>Os itens abaixo enfocam aspectos relativos à atuação do Gestor de Ofertas considerados essenciais para suporte aos tutores durante a realização de ações de educação a distância de qualidade e processos educacionais da Escola Virtual da Coordenação de Formação e Aperfeiçoamento do INSS.</td></tr>
+<tr><td>Leia atentamente cada item e faça uma avaliação do GESTOR de sua oferta atribuindo nota numa escala de 0 (zero) a 10 (dez), sendo um a menor nota e dez a maior</td><td>Nota</td></tr>
+<tr><td>Objetividade<br>(Resposta concisa e adequada às circunstâncias)</td><td></td></tr>
+<tr><td>Resolutividade<br>(Resposta que apresenta prontamente a solução do problema)</td><td></td></tr>
+<tr><td>Prontidão<br>(Presteza, agilidade e disponibilidade de buscar respostas. Responde as solicitações do tutor em até 24hs)</td><td></td></tr>
+<tr><td>Cordialidade<br>(Comunicação afetiva e amenidade no trato)</td><td></td></tr>
+<tr><td>Comunicação com clareza<br>(Facilidade de compreensão, escrita coesa, concisa e coerente.)</td><td></td></tr>
+<tr><td>Favorecimento à formação continuada do tutor<br>(Incentivo a autonomia do tutor a partir da troca de informações)</td><td></td></tr>
+<tr><td colspan="2">Comentários</td></tr>
+<tr><td colspan="2">Aspectos facilitadores</td></tr>
+<tr><td colspan="2">Aspectos restritivos</td></tr>
+</table>
 
 Declaro serem verdadeiras as informações aqui prestadas.
 
@@ -449,4 +681,19 @@ Assinatura da Tutora ou do Tutor
 
 ## ANEXO IX — RELATÓRIO DE ATIVIDADES DE LOGÍSTICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Identificação da Ação ou Grupo de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Período de realização:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome dos integrantes:</p></td>      <td rowspan="1" colspan="2"><p>Matrícula:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade Realizada</p></td>      <td rowspan="1" colspan="1"><p>Data/Período</p></td>      <td rowspan="1" colspan="1"><p>Nome do Servidor</p></td>      <td rowspan="1" colspan="1"><p>Qtd. Hora-aula</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p></td>      <td rowspan="1" colspan="2"><p>Total de horas trabalhadas:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Identificação da Ação ou Grupo de Trabalho</td></tr>
+<tr><td colspan="4">Período de realização:</td></tr>
+<tr><td colspan="2">Nome dos integrantes:</td><td colspan="2">Matrícula:</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Atividade Realizada</td><td>Data/Período</td><td>Nome do Servidor</td><td>Qtd. Hora-aula</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Observações:</td><td colspan="2">Total de horas trabalhadas:</td></tr>
+</table>

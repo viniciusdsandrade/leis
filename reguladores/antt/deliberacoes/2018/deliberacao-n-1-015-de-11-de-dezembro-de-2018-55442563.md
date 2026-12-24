@@ -31,4 +31,10 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>EMPRESA AUTO VIAÇÃO PROGRESSO S/A</p></td><td><p>10.788.677/0001-90</p></td><td><p>18</p></td></tr><tr><td><p>EXPRESSO DO SUL S.A.</p></td><td><p>04.080.646/0001-87</p></td><td><p>78</p></td></tr><tr><td><p>EXPRESSO SAO JOSE LTDA</p></td><td><p>91.873.372/0001-88</p></td><td><p>43</p></td></tr><tr><td><p>FÁTIMA TRANSPORTES E TURISMO LTDA</p></td><td><p>97.834.709/0001-24</p></td><td><p>05</p></td></tr><tr><td><p>VIAÇÃO JEQUIÉ CIDADE SOL LTDA.</p></td><td><p>14.602.189/0001-05</p></td><td><p>72</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| EMPRESA AUTO VIAÇÃO PROGRESSO S/A | 10.788.677/0001-90 | 18 |
+| EXPRESSO DO SUL S.A. | 04.080.646/0001-87 | 78 |
+| EXPRESSO SAO JOSE LTDA | 91.873.372/0001-88 | 43 |
+| FÁTIMA TRANSPORTES E TURISMO LTDA | 97.834.709/0001-24 | 05 |
+| VIAÇÃO JEQUIÉ CIDADE SOL LTDA. | 14.602.189/0001-05 | 72 |

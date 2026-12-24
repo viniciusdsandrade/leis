@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital GRAACC Instituto de Oncologia Pediátrica IOP / Grupo de Apoio ao Adolescente e a Criança com Câncer - GRAAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 67.185.694/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2089696</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro de Toledo, nº 572, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.039-001.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital GRAACC Instituto de Oncologia Pediátrica IOP / Grupo de Apoio ao Adolescente e a Criança com Câncer - GRAAC
+
+II - CNPJ: 67.185.694/0001-50
+
+III - CNES: 2089696
+
+IV - endereço: Rua Pedro de Toledo, nº 572, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.039-001.
 
 **Art. 2º** A renovação da classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

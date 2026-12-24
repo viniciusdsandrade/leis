@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63151/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63151/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63151"
-sha256_texto: "81f6cfbb15b5b7e979dd72bb507614521413ade1e58385bf1c13d25930f55836"
+sha256_texto: "357818831b66d522b50e68aaa9dafd89969df4d838eb95cc0d19f99aebfcf4ae"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 67, de 10 de abril de 2015
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Art. 1º** Inscrito no Registro Especial de bebidas alcoólicas sob o número 08190/196, na atividade de Produtor, o estabelecimento da empresa LUCANO INDÚSTRIA E COMÉRCIO DE BEBIDAS LTDA – ME, inscrito no CNPJ sob o número 58.023.482/0001-85, localizado na Rua Mirandinha nº 888, Jardim Concórdia - São Paulo/SP, de acordo com o dossiê 10010.021141/0414-58. Fica o estabelecimento autorizado a produzir os seguintes produtos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana (Amarela)</p>  		</td>  		<td>  			<p>Lucana</p>  		</td>  		<td>  			<p>Retornável</p>  		</td>  		<td>  			<p>900  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana   			</p>  		</td>  		<td>  			<p>Lucana</p>  		</td>  		<td>  			<p>Não-retornável</p>  		</td>  		<td>  			<p>900  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- |
+| Aguardente de Cana (Amarela) | Lucana | Retornável | 900 ml |
+| Aguardente de Cana | Lucana | Não-retornável | 900 ml |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

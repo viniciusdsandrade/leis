@@ -49,4 +49,30 @@ Laís Del Pino Leboutte
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>FUNÇÃO GRATIFICADA: ASSISTENTE DE EVENTOS</p></td></tr><tr><td><p>DAS ATRIBUIÇÕES E RESPONSABILIDADES</p></td></tr><tr><td><p>Acompanhar agenda de eventos, organizando e gerenciando a infraestrutura necessária para sua realização;</p></td></tr><tr><td><p>Responder pelo funcionamento dos sistemas e por toda infraestrutura de Tecnologia utilizada nos Eventos;</p></td></tr><tr><td><p>Supervisionar os eventos realizados por terceiros, organizando e gerenciando a infraestrutura necessária para sua realização;</p></td></tr><tr><td><p>Acompanhar eventos organizando e monitorando: Projeções; Noteboks e Computadores;</p></td></tr><tr><td><p>Realizar os atos necessários para gravações e transmissão de conteúdos via Streaming;</p></td></tr><tr><td><p>Auxiliar organizadores e palestrantes no decorrer de suas apresentações durante o evento;</p></td></tr><tr><td><p>Montar fiações de rede necessárias para o evento;</p></td></tr><tr><td><p>Organizar computadores necessários para recepção do evento;</p></td></tr><tr><td><p>Dar suporte aos recepcionistas e organizadores em questões ligadas a infraestrutura necessária para realização do evento;</p></td></tr><tr><td><p>Manusear equipamentos de áudio e/ou vídeo;</p></td></tr><tr><td><p>Organizar agenda de escala de trabalho dos funcionários para eventos, quando necessário;</p></td></tr><tr><td><p>Realizar demais atividades correlatas, conforme solicitação de seu superior imediato ou da Diretoria.</p></td></tr></table>
+FUNÇÃO GRATIFICADA: ASSISTENTE DE EVENTOS
+
+DAS ATRIBUIÇÕES E RESPONSABILIDADES
+
+Acompanhar agenda de eventos, organizando e gerenciando a infraestrutura necessária para sua realização;
+
+Responder pelo funcionamento dos sistemas e por toda infraestrutura de Tecnologia utilizada nos Eventos;
+
+Supervisionar os eventos realizados por terceiros, organizando e gerenciando a infraestrutura necessária para sua realização;
+
+Acompanhar eventos organizando e monitorando: Projeções; Noteboks e Computadores;
+
+Realizar os atos necessários para gravações e transmissão de conteúdos via Streaming;
+
+Auxiliar organizadores e palestrantes no decorrer de suas apresentações durante o evento;
+
+Montar fiações de rede necessárias para o evento;
+
+Organizar computadores necessários para recepção do evento;
+
+Dar suporte aos recepcionistas e organizadores em questões ligadas a infraestrutura necessária para realização do evento;
+
+Manusear equipamentos de áudio e/ou vídeo;
+
+Organizar agenda de escala de trabalho dos funcionários para eventos, quando necessário;
+
+Realizar demais atividades correlatas, conforme solicitação de seu superior imediato ou da Diretoria.

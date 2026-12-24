@@ -29,4 +29,11 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028938/2023-68</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Santana do Ipanema</p></td>      <td rowspan="1" colspan="1"><p>228</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028943/2023-71</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Viçosa</p></td>      <td rowspan="1" colspan="1"><p>255</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028855/2023-79</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Videira</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028812/2023-93</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Ponta Grossa</p></td>      <td rowspan="1" colspan="1"><p>216</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028814/2023-82</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Irati</p></td>      <td rowspan="1" colspan="1"><p>298</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.029171/2023-94</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Inconfidentes</p></td>      <td rowspan="1" colspan="1"><p>289</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.028938/2023-68 | AL | Santana do Ipanema | 228 | B1 |
+| 53115.028943/2023-71 | AL | Viçosa | 255 | B1 |
+| 53115.028855/2023-79 | SC | Videira | 250 | B1 |
+| 53115.028812/2023-93 | PR | Ponta Grossa | 216 | A4 |
+| 53115.028814/2023-82 | PR | Irati | 298 | A4 |
+| 53115.029171/2023-94 | MG | Inconfidentes | 289 | C |

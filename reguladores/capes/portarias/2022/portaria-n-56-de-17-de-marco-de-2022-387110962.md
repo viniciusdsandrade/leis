@@ -103,6 +103,11 @@ CLÁUDIA MANSANI QUEDA DE TOLEDO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Forma de Retorno</p></td>      <td rowspan="1" colspan="1"><p>Horário de entrada e saída</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir do dia 04/04/2022</p></td>      <td rowspan="1" colspan="1"><p>Revezamento da força de trabalho, de forma que 25% dos elegíveis estejam atuando de forma presencial diariamente.</p></td>      <td rowspan="1" colspan="1"><p>Grupo 1:</p><p>Entrada: das 07h às 8h</p><p>Saída: das 16h às 17h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir do dia 28/04/2022</p></td>      <td rowspan="1" colspan="1"><p>Revezamento da força de trabalho, de forma que 50% dos elegíveis estejam atuando de forma presencial diariamente.</p></td>      <td rowspan="1" colspan="1"><p>Grupo 2:</p><p>Entrada: das 08h às 9h</p><p>Saída: das 17h às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Grupo 3:</p><p>Entrada: das 09h às 10h</p><p>Saída: das 18h às 19h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir do dia 30/05/2022</p></td>      <td rowspan="1" colspan="1"><p>Trabalho presencial diário para todos os elegíveis</p></td>      <td rowspan="1" colspan="1"><p>Grupo 4:</p><p>Entrada: das 10h às 11h</p><p>Saída: das 19h às 20h</p></td>     </tr>    </tbody>   </table>
+| Data | Forma de Retorno | Horário de entrada e saída |
+| --- | --- | --- |
+| A partir do dia 04/04/2022 | Revezamento da força de trabalho, de forma que 25% dos elegíveis estejam atuando de forma presencial diariamente. | Grupo 1:<br>Entrada: das 07h às 8h<br>Saída: das 16h às 17h |
+| A partir do dia 28/04/2022 | Revezamento da força de trabalho, de forma que 50% dos elegíveis estejam atuando de forma presencial diariamente. | Grupo 2:<br>Entrada: das 08h às 9h<br>Saída: das 17h às 18h |
+|  |  | Grupo 3:<br>Entrada: das 09h às 10h<br>Saída: das 18h às 19h |
+| A partir do dia 30/05/2022 | Trabalho presencial diário para todos os elegíveis | Grupo 4:<br>Entrada: das 10h às 11h<br>Saída: das 19h às 20h |
 
 \* Caberá as chefias imediatas organizar as equipes de forma a ter um número proporcional de servidores nos diferentes horários de entrada

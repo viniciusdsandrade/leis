@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 BAHIA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>TEIXEIRA IMP E EXPORT DE CAFÉ LTDA.</p> </td> <td> <p>09.490.424/0001-56</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 13 | TEIXEIRA IMP E EXPORT DE CAFÉ LTDA. | 09.490.424/0001-56 |
 
 ”.
 

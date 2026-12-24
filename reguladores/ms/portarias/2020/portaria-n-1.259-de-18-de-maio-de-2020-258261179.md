@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PR</p></td><td><p>JAPURA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE JAPURA</p></td><td><p>36000312704202000</p></td><td><p>18760002</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>1030150192E890041</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | JAPURA | FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE JAPURA | 36000312704202000 | 18760002 | 100.000,00 | 100.000,00 | 1030150192E890041 |

@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Poções</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>030</p></td><td><p>08/02/2019</p></td><td><p>59051.006467/2019-29</p></td></tr><tr><td><p>BA</p></td><td><p>Presidente Jânio Quadros</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>04</p></td><td><p>30/01/2019</p></td><td><p>59051.006468/2019-73</p></td></tr><tr><td><p>ES</p></td><td><p>Águia Branca</p></td><td><p>Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4</p></td><td><p>8.200</p></td><td><p>07/01/2019</p></td><td><p>59051.006531/2019-71</p></td></tr><tr><td><p>ES</p></td><td><p>Castelo</p></td><td><p>Quedas, Tombamentos e rolamentos - Blocos - 1.1.3.1.1</p></td><td><p>16.629</p></td><td><p>08/02/2019</p></td><td><p>59051.006518/2019-12</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Poções | Estiagem - 1.4.1.1.0 | 030 | 08/02/2019 | 59051.006467/2019-29 |
+| BA | Presidente Jânio Quadros | Estiagem - 1.4.1.1.0 | 04 | 30/01/2019 | 59051.006468/2019-73 |
+| ES | Águia Branca | Tempestade Local/Convectiva - Chuvas Intensas - 1.3.2.1.4 | 8.200 | 07/01/2019 | 59051.006531/2019-71 |
+| ES | Castelo | Quedas, Tombamentos e rolamentos - Blocos - 1.1.3.1.1 | 16.629 | 08/02/2019 | 59051.006518/2019-12 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

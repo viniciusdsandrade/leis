@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oIncluir, na Portaria MDIC/SDCI no21, de 26 de março de 2018, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Acumuladores Elétricos e seus separadores, mesmo de forma quadrada ou retangular</p></td><td><p>J6; J8; Poly-Bat</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Acumuladores Elétricos e seus separadores, mesmo de forma quadrada ou retangular | J6; J8; Poly-Bat |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

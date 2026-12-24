@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69712/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69712"
-sha256_texto: "68fbac12478f6c55b16eaba46b1eace74ce7a5d7be288200f68a0b75381d352b"
+sha256_texto: "4a65c9b98fbe63303bbf413ae2c5b9b2943e023f14e6dde946c24d54baa3b34d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 34, de 20 de novembro de 2015
@@ -27,7 +27,20 @@ O DELEGADO AJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO, no
 
 **Art. 2º** O estabelecimento supra identificado está autorizado a produzir e engarrafar os produtos discriminados a seguir:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PRODUTO</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				DO REC</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				Fino de Curaçau Blue</p>  			</td>  			<td>  				<p>Bell</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				Fino de Pêssego</p>  			</td>  			<td>  				<p>Bell</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				Fino de Morango</p>  			</td>  			<td>  				<p>Bell</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				Fino de Chocolate</p>  			</td>  			<td>  				<p>Bell</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				Fino de Curaçau</p>  			</td>  			<td>  				<p>Bell</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				Fino de Curaçau Red</p>  			</td>  			<td>  				<p>Bell</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cocktail</p>  			</td>  			<td>  				<p>Bell  				Pina Colada</p>  			</td>  			<td>  				<p>720  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Vodka</p>  			</td>  			<td>  				<p>UP</p>  			</td>  			<td>  				<p>990  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Coktail  				Alcoolico Sabor Limão</p>  			</td>  			<td>  				<p>Master</p>  			</td>  			<td>  				<p>900  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Coktail  				Alcoolico</p>  			</td>  			<td>  				<p>Master</p>  			</td>  			<td>  				<p>900  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Rum</p>  			</td>  			<td>  				<p>Caravella</p>  			</td>  			<td>  				<p>950  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Vodka</p>  			</td>  			<td>  				<p>Russland</p>  			</td>  			<td>  				<p>950  				ml</p>  			</td>  		</tr>  	</table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO REC |
+| --- | --- | --- |
+| Licor Fino de Curaçau Blue | Bell | 720 ml |
+| Licor Fino de Pêssego | Bell | 720 ml |
+| Licor Fino de Morango | Bell | 720 ml |
+| Licor Fino de Chocolate | Bell | 720 ml |
+| Licor Fino de Curaçau | Bell | 720 ml |
+| Licor Fino de Curaçau Red | Bell | 720 ml |
+| Cocktail | Bell Pina Colada | 720 ml |
+| Vodka | UP | 990 ml |
+| Coktail Alcoolico Sabor Limão | Master | 900 ml |
+| Coktail Alcoolico | Master | 900 ml |
+| Rum | Caravella | 950 ml |
+| Vodka | Russland | 950 ml |
 
 **Art. 3º** O presente registro poderá ser cancelado a qualquer tempo em caso de desatendimento ou inobservância, pelo estabelecimento, dos requisitos que condicionaram sua concessão.
 

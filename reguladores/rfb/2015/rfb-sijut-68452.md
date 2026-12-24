@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68452/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68452/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68452"
-sha256_texto: "628c0b8af1132c8a3f293d4d8f0259abfb5a9cc97e201cd4978a6bc02a0066e8"
+sha256_texto: "883686a8f542b0026e72b5cecbed419883bfaffe5f6e97d5a841063655b118bc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 33, de 9 de outubro de 2015
@@ -25,11 +25,42 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 1º** Incluído(s) no Registro Especial de Bebidas nº-06107/196, na atividade de Engarrafador, do estabelecimento da empresa ENGENHO BURITI DE MINAS LTDA – ME, CNPJ: 13.085.837/0001-22, sito à Fazenda Pontinha, S/N, Zona Rural, Papagaios/MG, CEP: 35.669-000, o(s) produto(s)/marca(s) comercial(s)/capacidade(s), conforme relacionado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>JAMBUCANA</p>  		</td>  		<td>  			<p>500  			ml, 700 ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- |
+| Aguardente de Cana | JAMBUCANA | 500 ml, 700 ml |
 
 **Art. 2º** Consolidada a lista de produtos da referida empresa, em relação ao registro especial já referido, conforme relacionado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADES</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Buriti  			de Minas - Export - Carvalho</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 700 ml, 750 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Buriti  			Ouro</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 700 ml, 750 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Buriti  			Prata</p>  		</td>  		<td>  			<p>600  			ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Do  			Dedé</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Do  			Dedé - Amburana</p>  		</td>  		<td>  			<p>50  			ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Do  			Dedé - Carvalho</p>  		</td>  		<td>  			<p>50  			ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Do  			Dedé – Edição Limitada (Carvalho)</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Dona  			Branca</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Dona  			Branca - Export</p>  		</td>  		<td>  			<p>700  			ml, 750 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Famosinha  			de Minas</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 300 ml, 600 ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Famosinha  			de Minas-Export-Amburana</p>  		</td>  		<td>  			<p>700  			ml, 750 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Galopeira  			(Amburana)</p>  		</td>  		<td>  			<p>600  			ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Galopeira  			(Carvalho)</p>  		</td>  		<td>  			<p>600  			ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Galopeira  			Prata</p>  		</td>  		<td>  			<p>600  			ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>O  			Andante - Amburana</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 600 ml, 700 ml, 750 ml, 1000 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>O  			Andante - Carvalho</p>  		</td>  		<td>  			<p>250  			ml, 670 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>O  			Andante - Ouro</p>  		</td>  		<td>  			<p>50  			ml, 600 ml, 750 ml, 1000 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>O  			Andante - Prata</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 600 ml, 700 ml, 750 ml, 1000 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Santuário  			de Minas</p>  		</td>  		<td>  			<p>50  			ml, 250 ml, 700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Santuário  			de Minas -Export - Carvalho</p>  		</td>  		<td>  			<p>700  			ml, 750 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Ygaratá  			Reservada - Amburana</p>  		</td>  		<td>  			<p>50,  			700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Ygaratá  			Tradicional - Prata</p>  		</td>  		<td>  			<p>50,  			700 ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica</p>  		</td>  		<td>  			<p>Do  			Dedé - Melaço</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>GERIBÁ  			- CARVALHO</p>  		</td>  		<td colspan="2">  			<p>500  			ml, 700 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>GERIBÁ  			- AMBURANA</p>  		</td>  		<td colspan="2">  			<p>500  			ml, 700 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>GERIBÁ  			- PRATA</p>  		</td>  		<td colspan="2">  			<p>500  			ml, 700 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>JAMBUCANA</p>  		</td>  		<td colspan="2">  			<p>500  			ml, 700 ml</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>PRODUTO</td><td>MARCA COMERCIAL</td><td>CAPACIDADES</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Buriti de Minas - Export - Carvalho</td><td>50 ml, 250 ml, 700 ml, 750 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Buriti Ouro</td><td>50 ml, 250 ml, 700 ml, 750 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Buriti Prata</td><td>600 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Do Dedé</td><td>700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Do Dedé - Amburana</td><td>50 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Do Dedé - Carvalho</td><td>50 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Do Dedé – Edição Limitada (Carvalho)</td><td>700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Dona Branca</td><td>50 ml, 250 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Dona Branca - Export</td><td>700 ml, 750 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Famosinha de Minas</td><td>50 ml, 250 ml, 300 ml, 600 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Famosinha de Minas-Export-Amburana</td><td>700 ml, 750 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Galopeira (Amburana)</td><td>600 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Galopeira (Carvalho)</td><td>600 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Galopeira Prata</td><td>600 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>O Andante - Amburana</td><td>50 ml, 250 ml, 600 ml, 700 ml, 750 ml, 1000 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>O Andante - Carvalho</td><td>250 ml, 670 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>O Andante - Ouro</td><td>50 ml, 600 ml, 750 ml, 1000 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>O Andante - Prata</td><td>50 ml, 250 ml, 600 ml, 700 ml, 750 ml, 1000 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Santuário de Minas</td><td>50 ml, 250 ml, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Santuário de Minas -Export - Carvalho</td><td>700 ml, 750 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Ygaratá Reservada - Amburana</td><td>50, 700 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>Ygaratá Tradicional - Prata</td><td>50, 700 ml</td><td></td></tr>
+<tr><td>Bebida Alcoólica</td><td>Do Dedé - Melaço</td><td>500 ml</td><td></td></tr>
+<tr><td>Aguardente de Cana</td><td>GERIBÁ - CARVALHO</td><td colspan="2">500 ml, 700 ml</td></tr>
+<tr><td>Aguardente de Cana</td><td>GERIBÁ - AMBURANA</td><td colspan="2">500 ml, 700 ml</td></tr>
+<tr><td>Aguardente de Cana</td><td>GERIBÁ - PRATA</td><td colspan="2">500 ml, 700 ml</td></tr>
+<tr><td>Aguardente de Cana</td><td>JAMBUCANA</td><td colspan="2">500 ml, 700 ml</td></tr>
+</table>
 
 **Art. 4º** Este ato declaratório somente terá validade, após a sua publicação no Diário Oficial da União.
 

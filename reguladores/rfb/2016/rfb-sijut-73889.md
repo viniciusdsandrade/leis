@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73889/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73889/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73889"
-sha256_texto: "040114bd9ebb868b15643be840fd1778cba027faa32479bf16ec921d34781652"
+sha256_texto: "7c85bf31515f7c47590b0a36668807fa32510d2887abb62c432a9e74250305b5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 32, de 12 de maio de 2016
@@ -27,7 +27,12 @@ Art. 1~~º~~. Declarar INAPTA a inscrição no Cadastro Nacional da Pessoa Jurí
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p> CNPJ   			  			</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL    			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.770.927/0001-03  			  			</p>  		</td>  		<td>  			<p>RAFAEL  			LIMA NETO 00699681529</p>  		</td>  		<td>  			<p>13551.720231/2015-33  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.811.563/0001-09  			  			</p>  		</td>  		<td>  			<p>SALMACO  			DO BRASIL CONSULTORIA  E INFORMATICA LTDA  ME</p>  		</td>  		<td>  			<p>10010.008870/0715-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.218.712/0001-35</p>  		</td>  		<td>  			<p>AUTHENTIQUE  			PRODUÇÕES ARTISTICAS E CULTURAIS LTDA  ME</p>  		</td>  		<td>  			<p>10010.009533/0715-18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.913.367/0001-48   			  			</p>  		</td>  		<td>  			<p>NAJEM  			RAJAB KAHTAN - ME   			</p>  		</td>  		<td>  			<p>10010.009397/0715-66</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 17.770.927/0001-03 | RAFAEL LIMA NETO 00699681529 | 13551.720231/2015-33 |
+| 07.811.563/0001-09 | SALMACO DO BRASIL CONSULTORIA E INFORMATICA LTDA ME | 10010.008870/0715-98 |
+| 10.218.712/0001-35 | AUTHENTIQUE PRODUÇÕES ARTISTICAS E CULTURAIS LTDA ME | 10010.009533/0715-18 |
+| 13.913.367/0001-48 | NAJEM RAJAB KAHTAN - ME | 10010.009397/0715-66 |
 
 Efeito da inaptidão a partir da data da publicação deste Ato no Diário Oficial da União.
 

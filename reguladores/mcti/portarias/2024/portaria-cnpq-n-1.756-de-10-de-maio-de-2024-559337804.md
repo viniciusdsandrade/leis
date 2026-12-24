@@ -23,7 +23,13 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO 
 
 **Art. 2º** As atividades de coleta e remessa de dados geofísicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kristina Michelle Keating</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>The State University of New Jersey</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Samuel Lee</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>The State University of New Jersey</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joaquin Cambeiro</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>The State University of New Jersey</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sophia Abigail Estape</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>The State University of New Jersey</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andres Felipe Ospina Parra</p></td>      <td rowspan="1" colspan="1"><p>Colombiana</p></td>      <td rowspan="1" colspan="1"><p>The State University of New Jersey</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Kristina Michelle Keating | Americana | The State University of New Jersey |
+| Samuel Lee | Americana | The State University of New Jersey |
+| Joaquin Cambeiro | Americana | The State University of New Jersey |
+| Sophia Abigail Estape | Americana | The State University of New Jersey |
+| Andres Felipe Ospina Parra | Colombiana | The State University of New Jersey |
 
 **Art. 3º** As atividades de coleta e remessa com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº. 92786-1, para as seguintes localidades: (UF/município/nome da localidade/latitude/longitude)
 

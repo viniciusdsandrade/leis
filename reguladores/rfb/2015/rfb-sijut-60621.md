@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60621/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60621/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60621"
-sha256_texto: "b6f1af82b46961e75a8cfcde033e6ca0a7706ca21a7dfe49c0d638072a2f2aaa"
+sha256_texto: "e448be37fd0bf35b3204552f7013d8fceb5d201d69330b21c7df0e1ddee5ff80"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 18, de 28 de janeiro de 2015
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 02/07/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>KATHERINE  				LAURA BELL FILOCHOWSKI</p>  			</td>  			<td>  				<p>062.845.217-90</p>  			</td>  		</tr>  	</table>
+| NOME | CPF |
+| --- | --- |
+| KATHERINE LAURA BELL FILOCHOWSKI | 062.845.217-90 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

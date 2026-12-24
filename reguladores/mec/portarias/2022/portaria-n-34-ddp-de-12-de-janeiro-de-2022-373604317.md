@@ -27,6 +27,10 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Rugoni de Sousa</p></td>      <td rowspan="1" colspan="1"><p>9,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Stefania Peixer Lorenzini</p></td>      <td rowspan="1" colspan="1"><p>8,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Samantha Sabagg</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Gustavo Rugoni de Sousa | 9,11 |
+| 2º | Stefania Peixer Lorenzini | 8,91 |
+| 3º | Samantha Sabagg | 8,33 |
 
 ELIETE WARQUEN BAHIA COSTA

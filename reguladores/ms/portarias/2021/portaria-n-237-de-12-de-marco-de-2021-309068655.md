@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 53/2018, constante no NUP 25000.209786/2018-97,
 
 **Art. 1º** Fica habilitada, no código 12.02- Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 4 leitos, em regime de Hospital -Dia, a unidade de saúde a seguir identificada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Cianorte</p></td>      <td rowspan="1" colspan="1"><p>2732114</p></td>      <td rowspan="1" colspan="1"><p></p><p>02.773.167/0001-10</p><p></p></td>      <td rowspan="1" colspan="1"><p></p><p>Hospital de Olhos Noroeste do Paraná - HORNOP</p><p></p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| PR | Cianorte | 2732114 | 02.773.167/0001-10 | Hospital de Olhos Noroeste do Paraná - HORNOP | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do Município de Cianorte (PR).
 

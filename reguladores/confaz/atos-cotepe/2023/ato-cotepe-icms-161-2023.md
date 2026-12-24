@@ -29,7 +29,11 @@ CONSIDERANDO as solicitações recebidas da Secretaria da Fazenda e Planejamento
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO<br> DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA</p> </td> <td> <p>13.687.183/001-07</p> </td> <td> <p>664.241.635.115</p> </td> <td> <p>RAIZEN CENTRO SUL COMERCIALIZADORA S/A</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO<br>DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>46</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA</td><td>13.687.183/001-07</td><td>664.241.635.115</td><td>RAIZEN CENTRO SUL COMERCIALIZADORA S/A</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 
@@ -37,7 +41,11 @@ CONSIDERANDO as solicitações recebidas da Secretaria da Fazenda e Planejamento
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO<br> DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA</p> </td> <td> <p>48.708.267/0001- 64</p> </td> <td> <p>716.058.472.119</p> </td> <td> <p>NARDINI AGROINDUSTRIAL LTDA</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO<br>DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>197</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA</td><td>48.708.267/0001- 64</td><td>716.058.472.119</td><td>NARDINI AGROINDUSTRIAL LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

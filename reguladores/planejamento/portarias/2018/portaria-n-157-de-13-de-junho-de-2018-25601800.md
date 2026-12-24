@@ -37,4 +37,13 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CARGO</p> 			</td> 			<td> 			<p>CARREIRA</p> 			</td> 			<td> 			<p>ESCOLARIDADE</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Administrador</p> 			</td> 			<td> 			<p>Plano Geral de Cargos do Poder Executivo</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Analista Técnico Administrativo</p> 			</td> 			<td> </td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Arquivista</p> 			</td> 			<td> </td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bibliotecário</p> 			</td> 			<td> </td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador</p> 			</td> 			<td> </td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Técnico em Assuntos Educacionais</p> 			</td> 			<td> </td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Técnico em Comunicação Social</p> 			</td> 			<td> </td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 	</tbody> </table>
+| CARGO | CARREIRA | ESCOLARIDADE | QUANTIDADE |
+| --- | --- | --- | --- |
+| Administrador | Plano Geral de Cargos do Poder Executivo | NS | 48 |
+| Analista Técnico Administrativo |  | NS | 10 |
+| Arquivista |  | NS | 2 |
+| Bibliotecário |  | NS | 1 |
+| Contador |  | NS | 32 |
+| Técnico em Assuntos Educacionais |  | NS | 2 |
+| Técnico em Comunicação Social |  | NS | 5 |
+| Total | 100 |  |  |

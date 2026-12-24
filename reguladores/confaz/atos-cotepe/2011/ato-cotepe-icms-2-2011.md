@@ -37,7 +37,12 @@ Altera o Ato COTEPE/ICMS 09/08, que dispõe sobre as especificações técnicas 
 
 REGISTRO D697: REGISTRO DE INFORMAÇÕES DE OUTRAS UFs, RELATIVAMENTE AOS SERVIÇOS “NÃO-MEDIDOS” DE TELEVISÃO POR ASSINATURA VIA SATÉLITE.
 
-<table><tr><td>      <p>       Nº      </p>     </td>     <td>      <p>       Campo      </p>     </td>     <td>      <p>       Descrição      </p>     </td>     <td>      <p>       Tipo      </p>     </td>     <td>      <p>       Tam      </p>     </td>     <td>      <p>       Dec      </p>     </td>    </tr><tr><td>      <p>       01      </p>     </td>     <td>      <p>       REG      </p>     </td>     <td>      <p>       Texto fixo contendo "D697"      </p>     </td>     <td>      <p>       C      </p>     </td>     <td>      <p>       004      </p>     </td>     <td>      <p>       -      </p>     </td>    </tr><tr><td>      <p>       02      </p>     </td>     <td>      <p>       UF      </p>     </td>     <td>      <p>       Sigla da unidade da federação      </p>     </td>     <td>      <p>               C        </p><p></p>                  </td>     <td>      <p>               002*        </p><p></p>                  </td>     <td>      <p>               -        </p><p></p>                  </td>    </tr><tr><td>      <p>               03        </p><p></p>                  </td>     <td>      <p>               VL_BC_ICMS        </p><p></p>                  </td>     <td>      <p>       Valor da base de cálculo do ICMS      </p>     </td>     <td>      <p>               N        </p><p></p>                  </td>     <td>      <p>               -        </p><p></p>                  </td>     <td>      <p>               02        </p><p></p>                  </td>    </tr><tr><td>      <p>               04        </p><p></p>                  </td>     <td>      <p>               VL_ICMS        </p><p></p>                  </td>     <td>      <p>       Valor do ICMS devido      </p>     </td>     <td>      <p>       N      </p>     </td>     <td>      <p>       -      </p>     </td>     <td>      <p>       02      </p>     </td>    </tr></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "D697" | C | 004 | - |
+| 02 | UF | Sigla da unidade da federação | C | 002\* | - |
+| 03 | VL\_BC\_ICMS | Valor da base de cálculo do ICMS | N | - | 02 |
+| 04 | VL\_ICMS | Valor do ICMS devido | N | - | 02 |
 
 **Art. 5º** Alterar na tabela citada no item 2.6.1.3 - Bloco D a descrição do registro D697 para “Registro de informações de outras UFs, relativamente aos serviços “não-medidos” de televisão por assinatura via satélite”.
 

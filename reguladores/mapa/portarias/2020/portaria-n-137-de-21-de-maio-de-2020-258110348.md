@@ -65,11 +65,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -99,8 +108,216 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Amparo de São Francisco</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Aquidabã</p></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td><td><p>8 a 16</p></td></tr><tr><td><p>Aracaju</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Arauá</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Areia Branca</p></td><td><p>10 a 14</p></td><td><p>9 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Barra dos Coqueiros</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Boquim</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Brejo Grande</p></td><td><p>9 a 14</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Campo do Brito</p></td><td><p>9 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Canhoba</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Capela</p></td><td><p>10 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Carira</p></td><td></td><td></td><td><p>11 a 13</p></td></tr><tr><td><p>Carmópolis</p></td><td><p>9 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Cedro de São João</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Cristinápolis</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Cumbe</p></td><td><p>10 a 14</p></td><td><p>10 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Divina Pastora</p></td><td><p>10 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Estância</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Feira Nova</p></td><td></td><td><p>11 a 12</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Frei Paulo</p></td><td></td><td><p>11 a 12</p></td><td><p>11 a 14</p></td></tr><tr><td><p>General Maynard</p></td><td><p>9 a 14</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Gracho Cardoso</p></td><td></td><td><p>10 a 12</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Ilha das Flores</p></td><td><p>9 a 14</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Indiaroba</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Itabaiana</p></td><td><p>11 a 14</p></td><td><p>10 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Itabaianinha</p></td><td><p>8 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Itaporanga d'Ajuda</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Japaratuba</p></td><td><p>9 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Japoatã</p></td><td><p>9 a 14</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Lagarto</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Laranjeiras</p></td><td><p>9 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Macambira</p></td><td><p>11 a 14</p></td><td><p>9 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Malhada dos Bois</p></td><td><p>11 a 14</p></td><td><p>10 a 14</p></td><td><p>9 a 15</p></td></tr><tr><td><p>Malhador</p></td><td><p>10 a 14</p></td><td><p>9 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Maruim</p></td><td><p>9 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Moita Bonita</p></td><td><p>11 a 14</p></td><td><p>10 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Muribeca</p></td><td><p>10 a 14</p></td><td><p>10 a 14</p></td><td><p>8 a 17</p></td></tr><tr><td><p>Neópolis</p></td><td><p>9 a 14</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Nossa Senhora Aparecida</p></td><td></td><td></td><td><p>11 a 13</p></td></tr><tr><td><p>Nossa Senhora da Glória</p></td><td></td><td></td><td><p>11 a 13</p></td></tr><tr><td><p>Nossa Senhora das Dores</p></td><td><p>10 a 14</p></td><td><p>8 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Nossa Senhora do Socorro</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Pacatuba</p></td><td><p>9 a 14</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Pedra Mole</p></td><td><p>10 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Pedrinhas</p></td><td><p>8 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Pinhão</p></td><td><p>10 a 14</p></td><td><p>10 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Pirambu</p></td><td><p>9 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Poço Verde</p></td><td><p>12 a 15</p></td><td><p>11 a 16</p></td><td><p>10 a 18</p></td></tr><tr><td><p>Propriá</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Riachão do Dantas</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Riachuelo</p></td><td><p>10 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Ribeirópolis</p></td><td></td><td><p>11 a 14</p></td><td><p>10 a 15</p></td></tr><tr><td><p>Rosário do Catete</p></td><td><p>9 a 14</p></td><td><p>8 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Salgado</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Luzia do Itanhy</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Rosa de Lima</p></td><td><p>10 a 14</p></td><td><p>9 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santana do São Francisco</p></td><td><p>9 a 14</p></td><td><p>8 a 14</p></td><td><p>8 a 17</p></td></tr><tr><td><p>Santo Amaro das Brotas</p></td><td><p>9 a 14</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Cristóvão</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Domingos</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Francisco</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td></tr><tr><td><p>São Miguel do Aleixo</p></td><td></td><td><p>11 a 12</p></td><td><p>10 a 15</p></td></tr><tr><td><p>Simão Dias</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Siriri</p></td><td><p>10 a 14</p></td><td><p>8 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Telha</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 15</p></td></tr><tr><td><p>Tobias Barreto</p></td><td><p>11 a 15</p></td><td><p>10 a 16</p></td><td><p>9 a 18</p></td></tr><tr><td><p>Tomar do Geru</p></td><td><p>9 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Umbaúba</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Amparo de São Francisco |  | 10 a 11 | 10 a 14 |
+| Aquidabã | 10 a 11 | 10 a 14 | 8 a 16 |
+| Aracaju | 8 a 14 | 7 a 17 | 7 a 18 |
+| Arauá | 7 a 17 | 7 a 18 | 7 a 18 |
+| Areia Branca | 10 a 14 | 9 a 16 | 7 a 17 |
+| Barra dos Coqueiros | 8 a 14 | 7 a 17 | 7 a 18 |
+| Boquim | 7 a 17 | 7 a 18 | 7 a 18 |
+| Brejo Grande | 9 a 14 | 8 a 14 | 7 a 17 |
+| Campo do Brito | 9 a 15 | 7 a 16 | 7 a 18 |
+| Canhoba |  | 10 a 11 | 10 a 14 |
+| Capela | 10 a 14 | 8 a 17 | 7 a 18 |
+| Carira |  |  | 11 a 13 |
+| Carmópolis | 9 a 14 | 8 a 17 | 7 a 18 |
+| Cedro de São João |  | 10 a 11 | 10 a 14 |
+| Cristinápolis | 7 a 15 | 7 a 17 | 7 a 18 |
+| Cumbe | 10 a 14 | 10 a 15 | 7 a 17 |
+| Divina Pastora | 10 a 14 | 8 a 17 | 7 a 18 |
+| Estância | 7 a 18 | 7 a 18 | 7 a 18 |
+| Feira Nova |  | 11 a 12 | 10 a 14 |
+| Frei Paulo |  | 11 a 12 | 11 a 14 |
+| General Maynard | 9 a 14 | 7 a 17 | 7 a 18 |
+| Gracho Cardoso |  | 10 a 12 | 10 a 14 |
+| Ilha das Flores | 9 a 14 | 8 a 14 | 7 a 17 |
+| Indiaroba | 7 a 17 | 7 a 18 | 7 a 18 |
+| Itabaiana | 11 a 14 | 10 a 16 | 7 a 17 |
+| Itabaianinha | 8 a 15 | 7 a 16 | 7 a 18 |
+| Itaporanga d'Ajuda | 7 a 16 | 7 a 18 | 7 a 18 |
+| Japaratuba | 9 a 14 | 8 a 17 | 7 a 17 |
+| Japoatã | 9 a 14 | 8 a 14 | 7 a 17 |
+| Lagarto | 7 a 15 | 7 a 17 | 7 a 18 |
+| Laranjeiras | 9 a 14 | 8 a 17 | 7 a 18 |
+| Macambira | 11 a 14 | 9 a 14 | 7 a 17 |
+| Malhada dos Bois | 11 a 14 | 10 a 14 | 9 a 15 |
+| Malhador | 10 a 14 | 9 a 17 | 7 a 18 |
+| Maruim | 9 a 14 | 8 a 17 | 7 a 18 |
+| Moita Bonita | 11 a 14 | 10 a 16 | 7 a 17 |
+| Muribeca | 10 a 14 | 10 a 14 | 8 a 17 |
+| Neópolis | 9 a 14 | 8 a 14 | 7 a 17 |
+| Nossa Senhora Aparecida |  |  | 11 a 13 |
+| Nossa Senhora da Glória |  |  | 11 a 13 |
+| Nossa Senhora das Dores | 10 a 14 | 8 a 15 | 7 a 17 |
+| Nossa Senhora do Socorro | 8 a 14 | 7 a 17 | 7 a 18 |
+| Pacatuba | 9 a 14 | 8 a 14 | 7 a 17 |
+| Pedra Mole | 10 a 14 | 7 a 16 | 7 a 17 |
+| Pedrinhas | 8 a 15 | 7 a 16 | 7 a 18 |
+| Pinhão | 10 a 14 | 10 a 14 | 7 a 17 |
+| Pirambu | 9 a 14 | 8 a 17 | 7 a 18 |
+| Poço Verde | 12 a 15 | 11 a 16 | 10 a 18 |
+| Propriá |  | 10 a 11 | 10 a 14 |
+| Riachão do Dantas | 7 a 15 | 7 a 16 | 7 a 18 |
+| Riachuelo | 10 a 14 | 8 a 17 | 7 a 18 |
+| Ribeirópolis |  | 11 a 14 | 10 a 15 |
+| Rosário do Catete | 9 a 14 | 8 a 17 | 7 a 18 |
+| Salgado | 7 a 18 | 7 a 18 | 7 a 18 |
+| Santa Luzia do Itanhy | 7 a 18 | 7 a 18 | 7 a 18 |
+| Santa Rosa de Lima | 10 a 14 | 9 a 17 | 7 a 18 |
+| Santana do São Francisco | 9 a 14 | 8 a 14 | 8 a 17 |
+| Santo Amaro das Brotas | 9 a 14 | 7 a 17 | 7 a 18 |
+| São Cristóvão | 8 a 14 | 7 a 17 | 7 a 18 |
+| São Domingos | 7 a 15 | 7 a 16 | 7 a 18 |
+| São Francisco |  | 10 a 11 | 10 a 14 |
+| São Miguel do Aleixo |  | 11 a 12 | 10 a 15 |
+| Simão Dias | 7 a 15 | 7 a 17 | 7 a 18 |
+| Siriri | 10 a 14 | 8 a 16 | 7 a 18 |
+| Telha |  | 10 a 11 | 10 a 15 |
+| Tobias Barreto | 11 a 15 | 10 a 16 | 9 a 18 |
+| Tomar do Geru | 9 a 15 | 7 a 16 | 7 a 18 |
+| Umbaúba | 7 a 15 | 7 a 17 | 7 a 18 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Amparo de São Francisco</p></td><td></td><td><p>9 a 10</p></td><td><p>9 a 13</p></td></tr><tr><td><p>Aquidabã</p></td><td></td><td><p>9 a 13</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Aracaju</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Arauá</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Areia Branca</p></td><td><p>9 a 13</p></td><td><p>8 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Barra dos Coqueiros</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Boquim</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Brejo Grande</p></td><td><p>8 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Campo do Brito</p></td><td><p>8 a 14</p></td><td><p>7 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Canhoba</p></td><td></td><td></td><td><p>9 a 13</p></td></tr><tr><td><p>Capela</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Carira</p></td><td></td><td></td><td><p>11 a 12</p></td></tr><tr><td><p>Carmópolis</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Cedro de São João</p></td><td></td><td><p>9 a 10</p></td><td><p>9 a 13</p></td></tr><tr><td><p>Cristinápolis</p></td><td><p>7 a 13</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Cumbe</p></td><td><p>10 a 11</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Divina Pastora</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Estância</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Feira Nova</p></td><td></td><td></td><td><p>10 a 12</p></td></tr><tr><td><p>Frei Paulo</p></td><td></td><td></td><td><p>10 a 13</p></td></tr><tr><td><p>General Maynard</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Gracho Cardoso</p></td><td></td><td></td><td><p>9 a 13</p></td></tr><tr><td><p>Ilha das Flores</p></td><td><p>8 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Indiaroba</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Itabaiana</p></td><td><p>10 a 13</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Itabaianinha</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Itaporanga d'Ajuda</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Japaratuba</p></td><td><p>9 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Japoatã</p></td><td><p>8 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Lagarto</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Laranjeiras</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Macambira</p></td><td><p>10 a 13</p></td><td><p>8 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Malhada dos Bois</p></td><td></td><td><p>9 a 10</p></td><td><p>8 a 14</p></td></tr><tr><td><p>Malhador</p></td><td><p>9 a 14</p></td><td><p>8 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Maruim</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Moita Bonita</p></td><td><p>10 a 14</p></td><td><p>9 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Muribeca</p></td><td><p>10 a 11</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Neópolis</p></td><td><p>8 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Nossa Senhora Aparecida</p></td><td></td><td></td><td><p>11 a 12</p></td></tr><tr><td><p>Nossa Senhora da Glória</p></td><td></td><td></td><td><p>11 a 12</p></td></tr><tr><td><p>Nossa Senhora das Dores</p></td><td><p>10 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Nossa Senhora do Socorro</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Pacatuba</p></td><td><p>8 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Pedra Mole</p></td><td><p>9 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Pedrinhas</p></td><td><p>7 a 14</p></td><td><p>7 a 14</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Pinhão</p></td><td><p>10 a 13</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Pirambu</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Poço Verde</p></td><td><p>10 a 13</p></td><td><p>9 a 13</p></td><td><p>8 a 17</p></td></tr><tr><td><p>Propriá</p></td><td></td><td><p>9 a 10</p></td><td><p>9 a 13</p></td></tr><tr><td><p>Riachão do Dantas</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Riachuelo</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Ribeirópolis</p></td><td></td><td><p>10 a 13</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Rosário do Catete</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Salgado</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Luzia do Itanhy</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Rosa de Lima</p></td><td><p>9 a 14</p></td><td><p>8 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Santana do São Francisco</p></td><td><p>8 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Santo Amaro das Brotas</p></td><td><p>8 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>São Cristóvão</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>São Domingos</p></td><td><p>7 a 14</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>São Francisco</p></td><td></td><td><p>9 a 10</p></td><td><p>9 a 13</p></td></tr><tr><td><p>São Miguel do Aleixo</p></td><td></td><td><p>10 a 12</p></td><td><p>9 a 14</p></td></tr><tr><td><p>Simão Dias</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Siriri</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Telha</p></td><td></td><td><p>9 a 10</p></td><td><p>9 a 13</p></td></tr><tr><td><p>Tobias Barreto</p></td><td><p>10 a 13</p></td><td><p>9 a 13</p></td><td><p>8 a 17</p></td></tr><tr><td><p>Tomar do Geru</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Umbaúba</p></td><td><p>7 a 13</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Amparo de São Francisco |  | 9 a 10 | 9 a 13 |
+| Aquidabã |  | 9 a 13 | 7 a 16 |
+| Aracaju | 7 a 14 | 7 a 16 | 7 a 17 |
+| Arauá | 7 a 16 | 7 a 18 | 7 a 18 |
+| Areia Branca | 9 a 13 | 8 a 14 | 7 a 17 |
+| Barra dos Coqueiros | 7 a 14 | 7 a 16 | 7 a 17 |
+| Boquim | 7 a 16 | 7 a 18 | 7 a 18 |
+| Brejo Grande | 8 a 11 | 7 a 14 | 7 a 16 |
+| Campo do Brito | 8 a 14 | 7 a 14 | 7 a 17 |
+| Canhoba |  |  | 9 a 13 |
+| Capela | 9 a 14 | 7 a 16 | 7 a 17 |
+| Carira |  |  | 11 a 12 |
+| Carmópolis | 9 a 14 | 7 a 16 | 7 a 17 |
+| Cedro de São João |  | 9 a 10 | 9 a 13 |
+| Cristinápolis | 7 a 13 | 7 a 16 | 7 a 18 |
+| Cumbe | 10 a 11 | 9 a 14 | 7 a 16 |
+| Divina Pastora | 9 a 14 | 7 a 16 | 7 a 17 |
+| Estância | 7 a 17 | 7 a 18 | 7 a 18 |
+| Feira Nova |  |  | 10 a 12 |
+| Frei Paulo |  |  | 10 a 13 |
+| General Maynard | 9 a 14 | 7 a 16 | 7 a 17 |
+| Gracho Cardoso |  |  | 9 a 13 |
+| Ilha das Flores | 8 a 11 | 7 a 14 | 7 a 16 |
+| Indiaroba | 7 a 16 | 7 a 18 | 7 a 18 |
+| Itabaiana | 10 a 13 | 9 a 14 | 7 a 16 |
+| Itabaianinha | 7 a 13 | 7 a 14 | 7 a 18 |
+| Itaporanga d'Ajuda | 7 a 15 | 7 a 17 | 7 a 18 |
+| Japaratuba | 9 a 11 | 7 a 14 | 7 a 17 |
+| Japoatã | 8 a 11 | 7 a 14 | 7 a 16 |
+| Lagarto | 7 a 14 | 7 a 16 | 7 a 17 |
+| Laranjeiras | 9 a 14 | 7 a 16 | 7 a 17 |
+| Macambira | 10 a 13 | 8 a 14 | 7 a 15 |
+| Malhada dos Bois |  | 9 a 10 | 8 a 14 |
+| Malhador | 9 a 14 | 8 a 16 | 7 a 17 |
+| Maruim | 9 a 14 | 7 a 16 | 7 a 17 |
+| Moita Bonita | 10 a 14 | 9 a 16 | 7 a 17 |
+| Muribeca | 10 a 11 | 9 a 14 | 7 a 16 |
+| Neópolis | 8 a 11 | 7 a 14 | 7 a 16 |
+| Nossa Senhora Aparecida |  |  | 11 a 12 |
+| Nossa Senhora da Glória |  |  | 11 a 12 |
+| Nossa Senhora das Dores | 10 a 13 | 7 a 14 | 7 a 16 |
+| Nossa Senhora do Socorro | 7 a 14 | 7 a 16 | 7 a 17 |
+| Pacatuba | 8 a 11 | 7 a 14 | 7 a 16 |
+| Pedra Mole | 9 a 13 | 7 a 14 | 7 a 16 |
+| Pedrinhas | 7 a 14 | 7 a 14 | 7 a 18 |
+| Pinhão | 10 a 13 | 9 a 14 | 7 a 16 |
+| Pirambu | 8 a 13 | 7 a 14 | 7 a 17 |
+| Poço Verde | 10 a 13 | 9 a 13 | 8 a 17 |
+| Propriá |  | 9 a 10 | 9 a 13 |
+| Riachão do Dantas | 7 a 13 | 7 a 14 | 7 a 18 |
+| Riachuelo | 9 a 14 | 7 a 16 | 7 a 17 |
+| Ribeirópolis |  | 10 a 13 | 10 a 14 |
+| Rosário do Catete | 9 a 14 | 7 a 16 | 7 a 17 |
+| Salgado | 7 a 17 | 7 a 18 | 7 a 18 |
+| Santa Luzia do Itanhy | 7 a 17 | 7 a 18 | 7 a 18 |
+| Santa Rosa de Lima | 9 a 14 | 8 a 16 | 7 a 17 |
+| Santana do São Francisco | 8 a 11 | 7 a 14 | 7 a 16 |
+| Santo Amaro das Brotas | 8 a 14 | 7 a 16 | 7 a 17 |
+| São Cristóvão | 7 a 14 | 7 a 16 | 7 a 17 |
+| São Domingos | 7 a 14 | 7 a 14 | 7 a 16 |
+| São Francisco |  | 9 a 10 | 9 a 13 |
+| São Miguel do Aleixo |  | 10 a 12 | 9 a 14 |
+| Simão Dias | 7 a 14 | 7 a 16 | 7 a 17 |
+| Siriri | 9 a 14 | 7 a 16 | 7 a 17 |
+| Telha |  | 9 a 10 | 9 a 13 |
+| Tobias Barreto | 10 a 13 | 9 a 13 | 8 a 17 |
+| Tomar do Geru | 7 a 13 | 7 a 14 | 7 a 18 |
+| Umbaúba | 7 a 13 | 7 a 16 | 7 a 18 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Amparo de São Francisco</p></td><td></td><td></td><td><p>9 a 10</p></td></tr><tr><td><p>Aquidabã</p></td><td></td><td><p>8 a 12</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Aracaju</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Arauá</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Areia Branca</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Barra dos Coqueiros</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Boquim</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Brejo Grande</p></td><td><p>7 a 11</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Campo do Brito</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Canhoba</p></td><td></td><td></td><td><p>9 a 10</p></td></tr><tr><td><p>Capela</p></td><td><p>9 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Carmópolis</p></td><td><p>9 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Cedro de São João</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Cristinápolis</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Cumbe</p></td><td><p>9 a 10</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Divina Pastora</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Estância</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Feira Nova</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Frei Paulo</p></td><td></td><td></td><td><p>10 a 12</p></td></tr><tr><td><p>General Maynard</p></td><td><p>9 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Gracho Cardoso</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Ilha das Flores</p></td><td><p>7 a 11</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Indiaroba</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Itabaiana</p></td><td><p>10 a 12</p></td><td><p>8 a 15</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Itabaianinha</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Itaporanga d'Ajuda</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Japaratuba</p></td><td><p>9 a 11</p></td><td><p>7 a 13</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Japoatã</p></td><td><p>9 a 11</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Lagarto</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Laranjeiras</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Macambira</p></td><td><p>9 a 12</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Malhada dos Bois</p></td><td></td><td><p>8 a 10</p></td><td><p>8 a 13</p></td></tr><tr><td><p>Malhador</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Maruim</p></td><td><p>9 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Moita Bonita</p></td><td><p>10 a 13</p></td><td><p>9 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Muribeca</p></td><td><p>9 a 10</p></td><td><p>8 a 12</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Neópolis</p></td><td><p>7 a 11</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Nossa Senhora Aparecida</p></td><td></td><td></td><td><p>10 a 12</p></td></tr><tr><td><p>Nossa Senhora das Dores</p></td><td><p>9 a 12</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Nossa Senhora do Socorro</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Pacatuba</p></td><td><p>7 a 11</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Pedra Mole</p></td><td><p>8 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Pedrinhas</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Pinhão</p></td><td><p>9 a 12</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Pirambu</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Poço Verde</p></td><td><p>10 a 12</p></td><td><p>9 a 12</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Propriá</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Riachão do Dantas</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Riachuelo</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Ribeirópolis</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 12</p></td></tr><tr><td><p>Rosário do Catete</p></td><td><p>9 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Salgado</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Luzia do Itanhy</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Rosa de Lima</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Santana do São Francisco</p></td><td><p>8 a 11</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Santo Amaro das Brotas</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>São Cristóvão</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>São Domingos</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>São Francisco</p></td><td></td><td></td><td><p>8 a 11</p></td></tr><tr><td><p>São Miguel do Aleixo</p></td><td></td><td></td><td><p>9 a 13</p></td></tr><tr><td><p>Simão Dias</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Siriri</p></td><td><p>9 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Telha</p></td><td></td><td></td><td><p>9 a 10</p></td></tr><tr><td><p>Tobias Barreto</p></td><td><p>10 a 12</p></td><td><p>9 a 12</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Tomar do Geru</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Umbaúba</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Amparo de São Francisco |  |  | 9 a 10 |
+| Aquidabã |  | 8 a 12 | 7 a 14 |
+| Aracaju | 7 a 13 | 7 a 15 | 7 a 16 |
+| Arauá | 7 a 15 | 7 a 17 | 7 a 18 |
+| Areia Branca | 8 a 13 | 7 a 15 | 7 a 15 |
+| Barra dos Coqueiros | 7 a 13 | 7 a 15 | 7 a 16 |
+| Boquim | 7 a 15 | 7 a 17 | 7 a 18 |
+| Brejo Grande | 7 a 11 | 7 a 13 | 7 a 15 |
+| Campo do Brito | 7 a 13 | 7 a 15 | 7 a 16 |
+| Canhoba |  |  | 9 a 10 |
+| Capela | 9 a 13 | 7 a 15 | 7 a 16 |
+| Carmópolis | 9 a 13 | 7 a 15 | 7 a 16 |
+| Cedro de São João |  |  | 9 a 11 |
+| Cristinápolis | 7 a 13 | 7 a 15 | 7 a 16 |
+| Cumbe | 9 a 10 | 8 a 13 | 7 a 15 |
+| Divina Pastora | 8 a 13 | 7 a 15 | 7 a 16 |
+| Estância | 7 a 16 | 7 a 17 | 7 a 18 |
+| Feira Nova |  |  | 9 a 11 |
+| Frei Paulo |  |  | 10 a 12 |
+| General Maynard | 9 a 13 | 7 a 15 | 7 a 16 |
+| Gracho Cardoso |  |  | 9 a 11 |
+| Ilha das Flores | 7 a 11 | 7 a 13 | 7 a 15 |
+| Indiaroba | 7 a 15 | 7 a 17 | 7 a 18 |
+| Itabaiana | 10 a 12 | 8 a 15 | 7 a 15 |
+| Itabaianinha | 7 a 12 | 7 a 14 | 7 a 15 |
+| Itaporanga d'Ajuda | 7 a 14 | 7 a 16 | 7 a 17 |
+| Japaratuba | 9 a 11 | 7 a 13 | 7 a 16 |
+| Japoatã | 9 a 11 | 7 a 14 | 7 a 15 |
+| Lagarto | 7 a 13 | 7 a 15 | 7 a 16 |
+| Laranjeiras | 8 a 13 | 7 a 15 | 7 a 16 |
+| Macambira | 9 a 12 | 7 a 13 | 7 a 14 |
+| Malhada dos Bois |  | 8 a 10 | 8 a 13 |
+| Malhador | 8 a 13 | 7 a 15 | 7 a 16 |
+| Maruim | 9 a 13 | 7 a 15 | 7 a 16 |
+| Moita Bonita | 10 a 13 | 9 a 15 | 7 a 16 |
+| Muribeca | 9 a 10 | 8 a 12 | 7 a 14 |
+| Neópolis | 7 a 11 | 7 a 13 | 7 a 15 |
+| Nossa Senhora Aparecida |  |  | 10 a 12 |
+| Nossa Senhora das Dores | 9 a 12 | 7 a 13 | 7 a 15 |
+| Nossa Senhora do Socorro | 7 a 13 | 7 a 15 | 7 a 16 |
+| Pacatuba | 7 a 11 | 7 a 13 | 7 a 15 |
+| Pedra Mole | 8 a 12 | 7 a 14 | 7 a 15 |
+| Pedrinhas | 7 a 13 | 7 a 14 | 7 a 16 |
+| Pinhão | 9 a 12 | 8 a 13 | 7 a 15 |
+| Pirambu | 7 a 12 | 7 a 14 | 7 a 16 |
+| Poço Verde | 10 a 12 | 9 a 12 | 7 a 14 |
+| Propriá |  |  | 9 a 12 |
+| Riachão do Dantas | 7 a 13 | 7 a 14 | 7 a 16 |
+| Riachuelo | 8 a 13 | 7 a 15 | 7 a 16 |
+| Ribeirópolis |  | 10 a 11 | 10 a 12 |
+| Rosário do Catete | 9 a 13 | 7 a 15 | 7 a 16 |
+| Salgado | 7 a 16 | 7 a 17 | 7 a 18 |
+| Santa Luzia do Itanhy | 7 a 16 | 7 a 17 | 7 a 18 |
+| Santa Rosa de Lima | 8 a 13 | 7 a 15 | 7 a 16 |
+| Santana do São Francisco | 8 a 11 | 7 a 13 | 7 a 15 |
+| Santo Amaro das Brotas | 7 a 13 | 7 a 15 | 7 a 16 |
+| São Cristóvão | 7 a 13 | 7 a 15 | 7 a 16 |
+| São Domingos | 7 a 13 | 7 a 15 | 7 a 16 |
+| São Francisco |  |  | 8 a 11 |
+| São Miguel do Aleixo |  |  | 9 a 13 |
+| Simão Dias | 7 a 13 | 7 a 15 | 7 a 16 |
+| Siriri | 9 a 13 | 7 a 15 | 7 a 16 |
+| Telha |  |  | 9 a 10 |
+| Tobias Barreto | 10 a 12 | 9 a 12 | 7 a 14 |
+| Tomar do Geru | 7 a 12 | 7 a 14 | 7 a 15 |
+| Umbaúba | 7 a 13 | 7 a 15 | 7 a 17 |

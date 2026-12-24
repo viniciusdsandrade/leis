@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66629/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66629"
-sha256_texto: "b3e2c21aa4bd58aedf07b2b4b0fb74c084ed9c61555618e11088fb10b3c2cc8c"
+sha256_texto: "5794018d95760d0804db9119b09e7fca96c0b469cca4bafb4581a43c5d22009a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 5, de 27 de julho de 2015
@@ -27,7 +27,9 @@ O Inspetor-Chefe Adjunto da Inspetoria da Receita Federal do Brasil em Curitiba/
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DA INAPTIDÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLOBAN  			SERVIÇOS INTERNACIONAIS  LTDA. - ME</p>  		</td>  		<td>  			<p>03.754.903/0001-56</p>  		</td>  		<td>  			<p>15165.724006/2013-93</p>  		</td>  		<td>  			<p>01/01/2012</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| GLOBAN SERVIÇOS INTERNACIONAIS LTDA. - ME | 03.754.903/0001-56 | 15165.724006/2013-93 | 01/01/2012 |
 
 FABIANO BLONSKI
 

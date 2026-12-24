@@ -313,7 +313,11 @@ Presidente do Conselho
 
 Tabela 1 - Limites máximos de emissão de poluentes por categoria de veículos, para veículos da Fase PROCONVE L7
 
-<table><tr></tr><tr><td><p>Categoria</p></td><td><p>NMOG + NOx em mg/km</p></td><td><p>MP(1) em mg/km</p></td><td><p>CO em mg/km</p></td><td><p>Aldeídos(3)</p><p>em mg/km</p></td><td><p>NH3(2) em ppm</p></td><td><p>Evaporativa(5)</p></td><td><p>Emissão de abastecimento(5)</p></td></tr><tr><td><p>Leve Passageiro</p></td><td><p>80</p></td><td><p>6</p></td><td><p>1000</p></td><td><p>15</p></td><td><p>declarar</p></td><td><p>0,5 g/teste</p></td><td><p>50 mg/L abastecido</p></td></tr><tr><td><p>Leve Comercial</p></td><td><p>140(3)</p></td><td><p>6(3)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>320(4)</p></td><td><p>20(4)</p></td><td></td><td><p>-</p></td><td></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria | NMOG + NOx em mg/km | MP(1) em mg/km | CO em mg/km | Aldeídos(3)<br>em mg/km | NH3(2) em ppm | Evaporativa(5) | Emissão de abastecimento(5) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Leve Passageiro | 80 | 6 | 1000 | 15 | declarar | 0,5 g/teste | 50 mg/L abastecido |
+| Leve Comercial | 140(3) | 6(3) |  |  |  |  |  |
+|  | 320(4) | 20(4) |  | - |  | - | - |
 
 (1) Aplicável a veículos equipados com motores de ignição por centelha e injeção direta de combustível ou motores do ciclo Diesel
 
@@ -327,7 +331,26 @@ Tabela 1 - Limites máximos de emissão de poluentes por categoria de veículos,
 
 Tabela 2 - Níveis de emissão para veículos da Fase PROCONVE L8
 
-<table><tr></tr><tr><td></td><td></td><td></td><td><p>NMOG + NOx</p></td><td><p>MP(1)</p></td><td><p>CO</p></td><td><p>Aldeídos(3)</p></td><td><p>NH3(2)</p></td><td><p>Evaporativa(3)</p></td><td><p>Emissão de abastecimento</p></td></tr><tr><td></td><td></td><td></td><td><p>mg/km</p></td><td><p>mg/km</p></td><td><p>mg/km</p></td><td><p>mg/km</p></td><td><p>ppm</p></td><td><p>g/ensaio</p></td><td><p>mg/L</p></td></tr><tr><td></td><td></td><td><p>Nível</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Veículos leves comerciais diesel</p></td><td></td><td><p>320</p></td><td><p>320</p></td><td><p>20</p></td><td><p>1000</p></td><td><p>-</p></td><td><p>10</p></td><td><p>0,5</p></td><td><p>50</p></td></tr><tr><td></td><td></td><td><p>280</p></td><td><p>280</p></td><td><p>20</p></td><td><p>1000</p></td><td><p>-</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>250</p></td><td><p>250</p></td><td><p>20</p></td><td><p>1000</p></td><td><p>-</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>220</p></td><td><p>220</p></td><td><p>10</p></td><td><p>1000</p></td><td><p>-</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>200</p></td><td><p>200</p></td><td><p>10</p></td><td><p>1000</p></td><td><p>-</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>170</p></td><td><p>170</p></td><td><p>9</p></td><td><p>1000</p></td><td><p>-</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Veículos leves comerciais ignição por centelha, acima de 1700 kg de ME (4)</p></td><td></td><td><p>140</p></td><td><p>140</p></td><td><p>6</p></td><td><p>1000</p></td><td><p>15</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>110</p></td><td><p>110</p></td><td><p>6</p></td><td><p>1000</p></td><td><p>15</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Veículos leves de passageiros e comerciais leves até 1700 kg de ME (4)</p></td><td><p>80</p></td><td><p>80</p></td><td><p>6</p></td><td><p>1000</p></td><td><p>15</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>70</p></td><td><p>70</p></td><td><p>4</p></td><td><p>600</p></td><td><p>10</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>60</p></td><td><p>60</p></td><td><p>4</p></td><td><p>600</p></td><td><p>10</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>50</p></td><td><p>50</p></td><td><p>4</p></td><td><p>600</p></td><td><p>10</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>40</p></td><td><p>40</p></td><td><p>4</p></td><td><p>500</p></td><td><p>10</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>30</p></td><td><p>30</p></td><td><p>3</p></td><td><p>500</p></td><td><p>8</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>20</p></td><td><p>20</p></td><td><p>2</p></td><td><p>400</p></td><td><p>8</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>0</p></td><td><p>nula</p></td><td><p>nula</p></td><td><p>nula</p></td><td><p>nula</p></td><td><p>nula</p></td><td><p>nula</p></td><td><p>nula</p></td></tr></table>
+|  |  |  | NMOG + NOx | MP(1) | CO | Aldeídos(3) | NH3(2) | Evaporativa(3) | Emissão de abastecimento |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | mg/km | mg/km | mg/km | mg/km | ppm | g/ensaio | mg/L |  |
+|  |  | Nível |  |  |  |  |  |  |  |  |
+| Veículos leves comerciais diesel |  | 320 | 320 | 20 | 1000 | - | 10 | 0,5 | 50 |  |
+|  |  | 280 | 280 | 20 | 1000 | - |  |  |  |  |
+|  |  | 250 | 250 | 20 | 1000 | - |  |  |  |  |
+|  |  | 220 | 220 | 10 | 1000 | - |  |  |  |  |
+|  |  | 200 | 200 | 10 | 1000 | - |  |  |  |  |
+|  |  | 170 | 170 | 9 | 1000 | - |  |  |  |  |
+|  | Veículos leves comerciais ignição por centelha, acima de 1700 kg de ME (4) |  | 140 | 140 | 6 | 1000 | 15 |  |  |  |
+|  |  |  | 110 | 110 | 6 | 1000 | 15 |  |  |  |
+|  |  | Veículos leves de passageiros e comerciais leves até 1700 kg de ME (4) | 80 | 80 | 6 | 1000 | 15 |  |  |  |
+|  |  |  | 70 | 70 | 4 | 600 | 10 |  |  |  |
+|  |  |  | 60 | 60 | 4 | 600 | 10 |  |  |  |
+|  |  |  | 50 | 50 | 4 | 600 | 10 |  |  |  |
+|  |  |  | 40 | 40 | 4 | 500 | 10 |  |  |  |
+|  |  |  | 30 | 30 | 3 | 500 | 8 |  |  |  |
+|  |  |  | 20 | 20 | 2 | 400 | 8 |  |  |  |
+|  |  |  | 0 | nula | nula | nula | nula | nula | nula | nula |
 
 (1): Aplicável a veículos equipados com ignição por centelha com injeção direta de combustível ou motores do ciclo Diesel
 
@@ -339,15 +362,40 @@ Tabela 2 - Níveis de emissão para veículos da Fase PROCONVE L8
 
 Tabela 3 - Limites máximos de emissão de poluentes corporativo para veículos da Fase PROCONVE L8
 
-<table><tr></tr><tr><td><p>Data de Implantação</p></td><td><p>Nível corporativo</p><p>Veículos leves comerciais</p></td><td><p>Nível corporativo</p><p>Veículos leves de passageiros</p></td></tr><tr><td><p>01/01/2025</p></td><td><p>140</p></td><td><p>50</p></td></tr><tr><td><p>01/01/2027</p></td><td><p>110</p></td><td><p>40</p></td></tr><tr><td><p>01/01/2029</p></td><td><p>50</p></td><td><p>30</p></td></tr><tr><td><p>01/01/2031</p></td><td><p>30</p></td><td><p>30</p></td></tr></table>
+| Data de Implantação | Nível corporativo<br>Veículos leves comerciais | Nível corporativo<br>Veículos leves de passageiros |
+| --- | --- | --- |
+| 01/01/2025 | 140 | 50 |
+| 01/01/2027 | 110 | 40 |
+| 01/01/2029 | 50 | 30 |
+| 01/01/2031 | 30 | 30 |
 
 Tabela 4 - Fatores de deterioração
 
-<table><tr></tr><tr><td><p>Ciclo do motor</p></td><td><p>Fator multiplicativo para emissão de escapamento</p></td></tr><tr><td></td><td><p>NMHC</p></td><td><p>CO</p></td><td><p>NOx</p></td><td><p>Aldeídos</p></td><td><p>MP</p></td></tr><tr><td><p>Diesel</p></td><td><p>1,2</p></td><td><p>1,2</p></td><td><p>1,2</p></td><td><p>1,0</p></td><td><p>1,2</p></td></tr><tr><td><p>Otto</p></td><td><p>1,4</p></td><td><p>1,4</p></td><td><p>1,2</p></td><td><p>1,2</p></td><td><p>1,0</p></td></tr></table>
+| Ciclo do motor | Fator multiplicativo para emissão de escapamento |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | NMHC | CO | NOx | Aldeídos | MP |
+| Diesel | 1,2 | 1,2 | 1,2 | 1,0 | 1,2 |
+| Otto | 1,4 | 1,4 | 1,2 | 1,2 | 1,0 |
 
 Tabela 5 - Limites de emissão de ruído em dbA
 
-<table><tr></tr><tr><td><p>Categorias de Veículos</p></td><td><p>Veículos Leve de PASSAGEIROS</p></td><td><p>Fase 1</p></td><td><p>Fase 2</p></td><td><p>Fase 3</p></td></tr><tr><td><p>Data de entrada em Vigor (1º de janeiro de)</p></td><td><p>2022 Todos</p></td><td><p>2025 Novos 2027 Todos</p></td><td><p>2030 Novos 2032 Todos</p></td></tr><tr><td><p>M1</p></td><td><p>IPM £ 120</p></td><td><p>72</p></td><td><p>70</p></td><td><p>68</p></td></tr><tr><td></td><td><p>120 &lt; IPM £ 160</p></td><td><p>73</p></td><td><p>71</p></td><td><p>69</p></td></tr><tr><td></td><td><p>IPM &gt; 160</p></td><td><p>75</p></td><td><p>73</p></td><td><p>71</p></td></tr><tr><td></td><td><p>IPM &gt; 200 número de lugares &lt; 4, ponto R menor 450 mm do solo</p></td><td><p>75</p></td><td><p>74</p></td><td><p>72</p></td></tr><tr><td><p>M2</p><p>PBT &lt; 3856 kg</p></td><td><p>PBT £ 2,5 t</p></td><td><p>72</p></td><td><p>70</p></td><td><p>69</p></td></tr><tr><td></td><td><p>2,5 t &lt; PBT £ 3,85 t</p></td><td><p>74</p></td><td><p>72</p></td><td><p>71</p></td></tr><tr><td></td><td><p>PBT &gt; 3,5 T , Pn £ 135 kW</p></td><td><p>75</p></td><td><p>73</p></td><td><p>72</p></td></tr><tr><td></td><td><p>PBT &gt; 3,5 T , Pn &gt; 135 kW</p></td><td><p>75</p></td><td><p>74</p></td><td><p>72</p></td></tr><tr><td><p>Categorias de Veículos</p></td><td><p>Veículos Leve de PASSAGEIROS</p></td><td><p>Fase 1</p></td><td><p>Fase 2</p></td><td><p>Fase 3</p></td></tr><tr><td><p>Data de entrada em Vigor (1º de janeiro de)</p></td><td><p>2022 Todos</p></td><td><p>2025 Novos</p><p>2027 Todos</p></td><td><p>2030 Novos</p><p>2032 Todos</p></td></tr><tr><td><p>N1</p></td><td><p>PBT £ 2,5 t</p></td><td><p>72</p></td><td><p>71</p></td><td><p>69</p></td></tr><tr><td></td><td><p>PBT &gt; 2,5 t</p></td><td><p>74</p></td><td><p>73</p></td><td><p>71</p></td></tr><tr><td><p>N2</p><p>PBT&lt;3856 kg</p></td><td><p>Pn £ 135 kW</p></td><td><p>77</p></td><td><p>75</p></td><td><p>74</p></td></tr><tr><td></td><td><p>Pn &gt; 135 kW</p></td><td><p>78</p></td><td><p>76</p></td><td><p>75</p></td></tr></table>
+| Categorias de Veículos | Veículos Leve de PASSAGEIROS | Fase 1 | Fase 2 | Fase 3 |
+| --- | --- | --- | --- | --- |
+| Data de entrada em Vigor (1º de janeiro de) | 2022 Todos | 2025 Novos 2027 Todos | 2030 Novos 2032 Todos |  |
+| M1 | IPM £ 120 | 72 | 70 | 68 |
+|  | 120 &lt; IPM £ 160 | 73 | 71 | 69 |
+|  | IPM &gt; 160 | 75 | 73 | 71 |
+|  | IPM &gt; 200 número de lugares &lt; 4, ponto R menor 450 mm do solo | 75 | 74 | 72 |
+| M2<br>PBT &lt; 3856 kg | PBT £ 2,5 t | 72 | 70 | 69 |
+|  | 2,5 t &lt; PBT £ 3,85 t | 74 | 72 | 71 |
+|  | PBT &gt; 3,5 T , Pn £ 135 kW | 75 | 73 | 72 |
+|  | PBT &gt; 3,5 T , Pn &gt; 135 kW | 75 | 74 | 72 |
+| Categorias de Veículos | Veículos Leve de PASSAGEIROS | Fase 1 | Fase 2 | Fase 3 |
+| Data de entrada em Vigor (1º de janeiro de) | 2022 Todos | 2025 Novos<br>2027 Todos | 2030 Novos<br>2032 Todos |  |
+| N1 | PBT £ 2,5 t | 72 | 71 | 69 |
+|  | PBT &gt; 2,5 t | 74 | 73 | 71 |
+| N2<br>PBT&lt;3856 kg | Pn £ 135 kW | 77 | 75 | 74 |
+|  | Pn &gt; 135 kW | 78 | 76 | 75 |
 
 PBT = Peso Bruto Total
 

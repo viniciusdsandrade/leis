@@ -43,7 +43,45 @@ ANEXO - MODELO DE CERTIFICADO DE VENDA LIVRE DE PRODUTOS SANEANTES
 
 A (... descrição da área técnica responsável... ) da Agência Nacional de Vigilância Sanitária CERTIFICA que o produto abaixo detalhado cumpre devidamente com a regulamentação nacional, em conformidade com a normativa MERCOSUL vigente.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO PRODUTO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO PRODUTO NO PAÍS ONDE SERÁ COMERCIALIZADO (QUANDO FOR O CASO)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO DA NOTIFICAÇÃO OU DO REGISTRO DO PRODUTO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA DO PRODUTO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONDIÇÃO DE VENDA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VERSÃO(ÕES)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DA NOTIFICAÇÃO OU DO REGISTRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DO VENCIMENTO DA NOTIFICAÇÃO OU DO REGISTRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPRESA TITULAR DO REGISTRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUTORIZAÇÃO DE FUNCIONAMENTO DA</p><p>EMPRESA EMITIDA PELA AUTORIDADE</p><p>SANITÁRIACOMPETENTE DO ESTADO PARTE</p><p>E QUALQUER OUTRO NÚMERO DE</p><p>IDENTIFICAÇÃO DA EMPRESA, QUANDO FOR O CASO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS INFORMAÇÕES QUE A AUTORIDADE</p><p>SANITÁRIA COMPETENTE DO ESTADO PARTE</p><p>CONSIDERE NECESSÁRIAS (incluindo, por exemplo, a fórmula do produto e/ou a descrição dos</p><p>ingredientes ativos principais que definem o uso do produto)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAÍS DE DESTINO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+NOME DO PRODUTO
+
+NOME DO PRODUTO NO PAÍS ONDE SERÁ COMERCIALIZADO (QUANDO FOR O CASO)
+
+NÚMERO DA NOTIFICAÇÃO OU DO REGISTRO DO PRODUTO
+
+CATEGORIA DO PRODUTO
+
+CONDIÇÃO DE VENDA
+
+VERSÃO(ÕES)
+
+DATA DA NOTIFICAÇÃO OU DO REGISTRO
+
+DATA DO VENCIMENTO DA NOTIFICAÇÃO OU DO REGISTRO
+
+EMPRESA TITULAR DO REGISTRO
+
+ENDEREÇO
+
+AUTORIZAÇÃO DE FUNCIONAMENTO DA
+
+EMPRESA EMITIDA PELA AUTORIDADE
+
+SANITÁRIACOMPETENTE DO ESTADO PARTE
+
+E QUALQUER OUTRO NÚMERO DE
+
+IDENTIFICAÇÃO DA EMPRESA, QUANDO FOR O CASO
+
+OUTRAS INFORMAÇÕES QUE A AUTORIDADE
+
+SANITÁRIA COMPETENTE DO ESTADO PARTE
+
+CONSIDERE NECESSÁRIAS (incluindo, por exemplo, a fórmula do produto e/ou a descrição dos
+
+ingredientes ativos principais que definem o uso do produto)
+
+PAÍS DE DESTINO
 
 O presente CERTIFICADO somente terá validade se estiver assinado pelo responsável da área técnica responsável da ANVISA e se estiver devidamente legalizado, de acordo com o procedimento estabelecido pelo país de destino.
 

@@ -27,7 +27,27 @@ Considerando a necessidade do cumprimento e acompanhamento do PRA nas áreas sob
 
 **Art. 1º** Criar Grupo de Trabalho composto por servidores do INCRA, organizados da seguinte forma:
 
-<table><tr></tr><tr><td><p>SUPERINTENDÊNCIA</p></td><td><p>ÁREA DE ATUAÇÃO (UF)</p></td><td><p>BIOMAS ABRANGIDOS</p></td></tr><tr><td><p>SR01-PA</p></td><td><p>PA (parte)</p></td><td><p>Amazônia</p></td></tr><tr><td><p>SR03-PE</p></td><td><p>PE (parte)</p></td><td><p>Mata Atlântica e Caatinga</p></td></tr><tr><td><p>SR04-GO</p></td><td><p>GO (parte)</p></td><td><p>Mata Atlântica e Cerrado</p></td></tr><tr><td><p>SR05-BA</p></td><td><p>BA (parte)</p></td><td><p>Mata Atlântica, Caatinga e Cerrado</p></td></tr><tr><td><p>SR08-SP</p></td><td><p>SP</p></td><td><p>Mata Atlântica e Cerrado</p></td></tr><tr><td><p>SR09-PR</p></td><td><p>PR</p></td><td><p>Mata Atlântica e Cerrado</p></td></tr><tr><td><p>SR10-SC</p></td><td><p>SC</p></td><td><p>Mata Atlântica</p></td></tr><tr><td><p>SR11-RS</p></td><td><p>RS</p></td><td><p>Mata Atlântica e Pampa</p></td></tr><tr><td><p>SR12-MA</p></td><td><p>MA</p></td><td><p>Amazônia e Cerrado</p></td></tr><tr><td><p>SR13-MT</p></td><td><p>MT</p></td><td><p>Amazônia, Cerrado e Pantanal</p></td></tr><tr><td><p>SR14-AC</p></td><td><p>AC</p></td><td><p>Amazônia</p></td></tr><tr><td><p>SR18-PB</p></td><td><p>PB</p></td><td><p>Cerrado e Caatinga</p></td></tr><tr><td><p>SR19-RN</p></td><td><p>RN</p></td><td><p>Mata Atlântica e Caatinga</p></td></tr><tr><td><p>SR20-ES</p></td><td><p>ES</p></td><td><p>Mata Atlântica</p></td></tr><tr><td><p>SR21-AP</p></td><td><p>AP</p></td><td><p>Amazônia</p></td></tr><tr><td><p>SR25-RR</p></td><td><p>RR</p></td><td><p>Amazônia</p></td></tr><tr><td><p>SR26-TO</p></td><td><p>TO</p></td><td><p>Amazônia</p></td></tr><tr><td><p>SR27-MB</p></td><td><p>PA (parte)</p></td><td><p>Amazônia</p></td></tr><tr><td><p>SR28-DF</p></td><td><p>DF/MG (parte)/GO (parte)</p></td><td><p>Cerrado</p></td></tr></table>
+| SUPERINTENDÊNCIA | ÁREA DE ATUAÇÃO (UF) | BIOMAS ABRANGIDOS |
+| --- | --- | --- |
+| SR01-PA | PA (parte) | Amazônia |
+| SR03-PE | PE (parte) | Mata Atlântica e Caatinga |
+| SR04-GO | GO (parte) | Mata Atlântica e Cerrado |
+| SR05-BA | BA (parte) | Mata Atlântica, Caatinga e Cerrado |
+| SR08-SP | SP | Mata Atlântica e Cerrado |
+| SR09-PR | PR | Mata Atlântica e Cerrado |
+| SR10-SC | SC | Mata Atlântica |
+| SR11-RS | RS | Mata Atlântica e Pampa |
+| SR12-MA | MA | Amazônia e Cerrado |
+| SR13-MT | MT | Amazônia, Cerrado e Pantanal |
+| SR14-AC | AC | Amazônia |
+| SR18-PB | PB | Cerrado e Caatinga |
+| SR19-RN | RN | Mata Atlântica e Caatinga |
+| SR20-ES | ES | Mata Atlântica |
+| SR21-AP | AP | Amazônia |
+| SR25-RR | RR | Amazônia |
+| SR26-TO | TO | Amazônia |
+| SR27-MB | PA (parte) | Amazônia |
+| SR28-DF | DF/MG (parte)/GO (parte) | Cerrado |
 
 **Art. 2º** O Grupo de Trabalho será coordenado pela DT/DTM/DTM1;
 

@@ -47,4 +47,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA</p></td>      <td rowspan="1" colspan="1"><p>CENTRO BRASILEIRO DA VISÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>3055450</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>146100</p></td>      <td rowspan="1" colspan="1"><p>05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>2.636.427,89</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | CENTRO BRASILEIRO DA VISÃO LTDA | 3055450 | ESTADUAL | 146100 | 05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA | 2.636.427,89 |

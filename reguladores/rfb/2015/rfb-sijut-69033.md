@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69033/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69033/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69033"
-sha256_texto: "7bd35a599dc4bc032e77d686f1ce95d1c9b0d69f7fe86873529c96157bdf2ef9"
+sha256_texto: "b4b7c700d3df17b2996d672805e8caa93e96f1109d8f9fbde5b23256cfc23d5a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 235, de 28 de outubro de 2015
@@ -27,7 +27,14 @@ Art. 1~~º~~. Fica excluída do Regime Especial Unificado de Arrecadação de Tr
 
 a
 
-<table>  		<col>  		<col>  		<tbody>  			<tr>  				<td>  					<p>Nome</p>  				</td>  				<td>  					<p>MARIA  					DE LOURDES BARBOSA DE MORAIS - ME</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>14.855.964/0001-26</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td rowspan="3">  					<p>Descrição</p>  				</td>  				<td>  					<p>Possui  					débito com a Fazenda Pública Federal cuja  					exigibilidade não está suspensa.</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Período  					de Apuração: 06/2014</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Valor  					original: R$ 315,00</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>Fundamento  					Legal</p>  				</td>  				<td>  					<p>Artigo  					29, inciso I e artigo 17, inciso V da Lei Complementar nº  					123/2006.</p>  				</td>  			</tr>  		</tbody>  	</table>
+<table>
+<tr><td>Nome</td><td>MARIA DE LOURDES BARBOSA DE MORAIS - ME</td></tr>
+<tr><td>CNPJ</td><td>14.855.964/0001-26</td></tr>
+<tr><td rowspan="3">Descrição</td><td>Possui débito com a Fazenda Pública Federal cuja exigibilidade não está suspensa.</td></tr>
+<tr><td>Período de Apuração: 06/2014</td></tr>
+<tr><td>Valor original: R$ 315,00</td></tr>
+<tr><td>Fundamento Legal</td><td>Artigo 29, inciso I e artigo 17, inciso V da Lei Complementar nº 123/2006.</td></tr>
+</table>
 
 Art. 2~~º~~. Os efeitos da exclusão dar-se-ão a partir de 01/01/2016, conforme disposto no art. 31, inciso IV, da Lei Complementar n~~º~~ 123/2006.
 

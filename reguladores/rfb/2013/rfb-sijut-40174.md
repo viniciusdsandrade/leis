@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40174/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40174/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40174"
-sha256_texto: "fd5e5c852d725c4c5b420d12408bcd817023740d9e6ca33d40d2c2735dcbae14"
+sha256_texto: "e6edfc1c0b21b121df4ea21d41242f9956a79a11f5e13129b529b8eb497b5275"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 29, de 26 de fevereiro de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>11.695.665/ 0001- 83</p>    <p>10480.015099/2002-12</p>    </td>    <td>    <p>CAPOZZOLI REPRESENTAÇÕES    LTDA-ME</p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 11.695.665/ 0001- 83<br>10480.015099/2002-12 | CAPOZZOLI REPRESENTAÇÕES LTDA-ME |
 
 PAULO JOSÉ ANTUNES DE LIRA

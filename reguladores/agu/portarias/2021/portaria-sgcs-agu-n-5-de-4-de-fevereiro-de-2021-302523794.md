@@ -21,7 +21,12 @@ PORTARIA SGCS/AGU Nº 5, DE 4 DE FEVEREIRO DE 2021
 
 **Art. 1º** Destinar, para fins de reversão voluntária, vaga de Advogado da União, Categoria Especial, com as seguintes especificações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>Procuradoria-Seccional da União</p><p>em Campinas/SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo de vagas para reversão voluntária</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da vaga</p></td>      <td rowspan="1" colspan="1"><p>0586739</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Advogado da União</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | Procuradoria-Seccional da União<br>em Campinas/SP |
+| --- | --- |
+| Quantitativo de vagas para reversão voluntária | 01 |
+| Código da vaga | 0586739 |
+| Cargo | Advogado da União |
+| Escolaridade | NS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

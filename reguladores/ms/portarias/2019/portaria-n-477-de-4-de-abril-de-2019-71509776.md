@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de qualificação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>São Bernardo do Campo</p></td><td><p>3548708</p></td><td><p>6821197</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.164568/2012-21</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>16774</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de qualificação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São Bernardo do Campo | 3548708 | 6821197 | Opção V | 82.02 | 25000.164568/2012-21 | R$ 1.500.000,00 | Municipal | 16774 |

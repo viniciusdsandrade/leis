@@ -31,7 +31,11 @@ Considerando o Decreto nº 10.139, de 28 de novembro de 2019, que dispõe sobre 
 
 **Art. 1º** Incluir no Plano de Contas Aplicado ao Setor Público Estendido 2024, aprovado pela Portaria nº 687, de 6 de julho de 2023, com alterações posteriores, as contas contábeis detalhadas a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.3.00.00</p></td>      <td rowspan="1" colspan="1"><p>DEDUÇÃO POR REDUTOR DO FPM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.5.2.1.3.11.00</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA FINANCEIRA DO ACRÉSCIMO DO FPM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.9.9.6.3.11.00</p></td>      <td rowspan="1" colspan="1"><p>RESSARCIMENTO DO DECRÉSCIMO DO FPM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.9.9.6.3.99.00</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS INDENIZAÇÕES, RESTITUIÇÕES E RESSARCIMENTOS</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.3.3.00.00 | DEDUÇÃO POR REDUTOR DO FPM |
+| --- | --- |
+| 4.5.2.1.3.11.00 | TRANSFERÊNCIA FINANCEIRA DO ACRÉSCIMO DO FPM |
+| 3.9.9.6.3.11.00 | RESSARCIMENTO DO DECRÉSCIMO DO FPM |
+| 3.9.9.6.3.99.00 | OUTRAS INDENIZAÇÕES, RESTITUIÇÕES E RESSARCIMENTOS |
 
 **Art. 2º** As relações de contas do PCASP Estendido 2024 serão disponibilizadas no endereço eletrônico: https://sisweb.tesouro.gov.br/apex/f?p =60021:2:30727077976933::NO:2::
 

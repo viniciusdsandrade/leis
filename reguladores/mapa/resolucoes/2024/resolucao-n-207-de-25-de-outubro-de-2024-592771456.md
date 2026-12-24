@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Negar, por unanimidade na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proageo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.036394/2024-25</p></td>      <td rowspan="1" colspan="1"><p>Marilete Giacobbo Santin</p></td>      <td rowspan="1" colspan="1"><p>20231873564</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.036686/2024-68</p></td>      <td rowspan="1" colspan="1"><p>Olivo Santin</p></td>      <td rowspan="1" colspan="1"><p>20231873678</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proageo |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.036394/2024-25 | Marilete Giacobbo Santin | 20231873564 | Mais |
+| 2 | 21066.036686/2024-68 | Olivo Santin | 20231873678 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

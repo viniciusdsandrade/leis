@@ -35,9 +35,90 @@ PROTOCOLO
 
 **Cláusula terceira** O Anexo XII do Protocolo ICMS 04/14 passa a vigorar com a seguinte redação e leiaute:
 
-<table><tbody><tr><td colspan="6"> <p><strong>“ANEXO XII</strong></p> </td> </tr><tr><td colspan="6"> <p><strong>DEMONSTRATIVO DO RECOLHIMENTO DE ICMS INCIDENTE SOBRE O GLGN</strong></p> </td> </tr><tr><td colspan="2"> <p>PERÍODO:</p> </td> <td colspan="3"> <p>UF DESTINATÁRIA DO RELATÓRIO: </p> </td> <td> <p>FLS.           /</p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>DADOS DO EMITENTE DO RELATÓRIO</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td colspan="4"> <p>INSCRIÇÃO ESTADUAL:</p> </td> </tr><tr><td colspan="6"> <p>RAZÃO SOCIAL:</p> </td> </tr><tr><td colspan="5"> <p>ENDEREÇO:</p> </td> <td> <p>UF: </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>QUADRO 1 - OPERAÇÕES REALIZADAS PELO EMITENTE DO RELATÓRIO</p> </td> </tr><tr><td> <p>QUANTIDADE</p> </td> <td> <p>VL. DA OPERAÇÃO</p> </td> <td> <p>ICMS PRÓPRIO</p> </td> <td> <p>BASE DE CÁLCULO DA ST</p> </td> <td> <p>ICMS - ST</p> </td> <td> <p>TOTAL DO ICMS</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>TOTAL</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>QUADRO 2 - REPASSE POR OPERAÇÕES INTERESTADUAIS REALIZADAS POR DISTRIBUIDORAS</p> </td> </tr><tr><td colspan="6"> <p>UNIDADE FEDERADA DE ORIGEM:</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td colspan="4"> <p>RAZÃO SOCIAL</p> </td> <td> <p>ICMS A REPASSAR</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="5"> <p>TOTAL</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>QUADRO 3 - DEDUÇÃO POR OPERAÇÕES INTERESTADUAIS REALIZADAS POR DISTRIBUIDORAS</p> </td> </tr><tr><td colspan="6"> <p>UNIDADE FEDERADA DE ORIGEM:</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td colspan="4"> <p>RAZÃO SOCIAL</p> </td> <td> <p>ICMS A DEDUZIR</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="5"> <p>TOTAL</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>QUADRO 4 - DEDUÇÃO POR RESSARCIMENTO EFETUADO A DISTRIBUIDORA</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td colspan="4"> <p>RAZÃO SOCIAL</p> </td> <td> <p>ICMS RESSARCIDO</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="4"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="5"> <p>TOTAL</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>QUADRO 5 - DEDUÇÃO TRANFERIDA DE OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO POR SUBSTITUIÇÃO (§ 3º da Cláusula décima)</p> </td> </tr><tr><td> <p>UF</p> </td> <td colspan="2"> <p>CNPJ</p> </td> <td colspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>VALOR</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="5"> <p>TOTAL</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>QUADRO 6 - DEDUÇÃO TRANFERIDA PARA OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO POR SUBSTITUIÇÃO (§ 3º da Cláusula décima)</p> </td> </tr><tr><td> <p>UF</p> </td> <td colspan="2"> <p>CNPJ</p> </td> <td colspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>VALOR</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="5"> <p>TOTAL</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="6"><strong>“ANEXO XII</strong></td></tr>
+<tr><td colspan="6"><strong>DEMONSTRATIVO DO RECOLHIMENTO DE ICMS INCIDENTE SOBRE O GLGN</strong></td></tr>
+<tr><td colspan="2">PERÍODO:</td><td colspan="3">UF DESTINATÁRIA DO RELATÓRIO:</td><td>FLS. /</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">DADOS DO EMITENTE DO RELATÓRIO</td></tr>
+<tr><td colspan="2"></td><td colspan="4">INSCRIÇÃO ESTADUAL:</td></tr>
+<tr><td colspan="6">RAZÃO SOCIAL:</td></tr>
+<tr><td colspan="5">ENDEREÇO:</td><td>UF:</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">QUADRO 1 - OPERAÇÕES REALIZADAS PELO EMITENTE DO RELATÓRIO</td></tr>
+<tr><td>QUANTIDADE</td><td>VL. DA OPERAÇÃO</td><td>ICMS PRÓPRIO</td><td>BASE DE CÁLCULO DA ST</td><td>ICMS - ST</td><td>TOTAL DO ICMS</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>TOTAL</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">QUADRO 2 - REPASSE POR OPERAÇÕES INTERESTADUAIS REALIZADAS POR DISTRIBUIDORAS</td></tr>
+<tr><td colspan="6">UNIDADE FEDERADA DE ORIGEM:</td></tr>
+<tr><td>CNPJ</td><td colspan="4">RAZÃO SOCIAL</td><td>ICMS A REPASSAR</td></tr>
+<tr><td></td><td colspan="4"></td><td></td></tr>
+<tr><td></td><td colspan="4"></td><td></td></tr>
+<tr><td colspan="5">TOTAL</td><td></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">QUADRO 3 - DEDUÇÃO POR OPERAÇÕES INTERESTADUAIS REALIZADAS POR DISTRIBUIDORAS</td></tr>
+<tr><td colspan="6">UNIDADE FEDERADA DE ORIGEM:</td></tr>
+<tr><td>CNPJ</td><td colspan="4">RAZÃO SOCIAL</td><td>ICMS A DEDUZIR</td></tr>
+<tr><td></td><td colspan="4"></td><td></td></tr>
+<tr><td></td><td colspan="4"></td><td></td></tr>
+<tr><td colspan="5">TOTAL</td><td></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">QUADRO 4 - DEDUÇÃO POR RESSARCIMENTO EFETUADO A DISTRIBUIDORA</td></tr>
+<tr><td>CNPJ</td><td colspan="4">RAZÃO SOCIAL</td><td>ICMS RESSARCIDO</td></tr>
+<tr><td></td><td colspan="4"></td><td></td></tr>
+<tr><td></td><td colspan="4"></td><td></td></tr>
+<tr><td colspan="5">TOTAL</td><td></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">QUADRO 5 - DEDUÇÃO TRANFERIDA DE OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO POR SUBSTITUIÇÃO (§ 3º da Cláusula décima)</td></tr>
+<tr><td>UF</td><td colspan="2">CNPJ</td><td colspan="2">INSCRIÇÃO ESTADUAL</td><td>VALOR</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="5">TOTAL</td><td></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">QUADRO 6 - DEDUÇÃO TRANFERIDA PARA OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO POR SUBSTITUIÇÃO (§ 3º da Cláusula décima)</td></tr>
+<tr><td>UF</td><td colspan="2">CNPJ</td><td colspan="2">INSCRIÇÃO ESTADUAL</td><td>VALOR</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="5">TOTAL</td><td></td></tr>
+</table>
 
-<table><tbody><tr><td colspan="7"><br> <p><strong>ANEXO XII</strong></p> </td> </tr><tr><td colspan="7"> <p><strong>DEMONSTRATIVO DO RECOLHIMENTO DE ICMS INCIDENTE SOBRE O GLGN</strong></p> </td> </tr><tr><td colspan="2"> <p>PERÍODO:</p> </td> <td colspan="4"> <p>UF DESTINATÁRIA DO RELATÓRIO: </p> </td> <td> <p>FLS.           /</p> </td> </tr><tr><td colspan="7"> <p> </p> </td> </tr><tr><td colspan="7"> <p>DADOS DO EMITENTE DO RELATÓRIO</p> </td> </tr><tr><td colspan="3"> <p>CNPJ:</p> </td> <td colspan="4"> <p>INSCRIÇÃO ESTADUAL:</p> </td> </tr><tr><td colspan="7"> <p>RAZÃO SOCIAL:</p> </td> </tr><tr><td colspan="6"> <p>ENDEREÇO: </p> </td> <td> <p>UF: </p> </td> </tr><tr><td colspan="7"> <p> </p> </td> </tr><tr><td colspan="7"> <p>QUADRO 7 - APURAÇÃO DO ICMS DEVIDO</p> </td> </tr><tr><td colspan="6"> <p>7.1 - VALOR DO ICMS DEVIDO PELO EMITENTE</p> </td> <td> <p>R$</p> </td> </tr><tr><td colspan="6"> <p>7.1.1 - ICMS SOBRE OPERAÇÕES PRÓPRIAS (TOTAL QUADRO 1)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.1.2 - ICMS ST (TOTAL QUADRO 1)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.1.3 - SUB-TOTAL (5.1.1 + 5.1.2)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.2 - REPASSE POR OPERAÇÕES REALIZADAS POR DISTRIBUIDORA (TOTAL QUADRO 2)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.3 - DEDUÇÃO POR OPERAÇÕES REALIZADAS POR DISTRIBUIDORA (TOTAL QUADRO 3)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.4 - DEDUÇÃO POR RESSARCIMENTO EFETUADO A DISTRIBUIDORA (TOTAL QUADRO 4)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.5 - ICMS DEVIDO (7.1.3 + 7.2 - 7.3 - 7.4)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.5.1 DEDUÇÃO TRANSFERIDA DE OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO (TOTAL QUADRO 5)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.5.2 DEDUÇÃO TRANSFERIDA PARA OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO (TOTAL QUADRO 6)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p>7.5.3 - ICMS A RECOLHER (7.5 - 7.5.1 ) ou  (7.5 + 7.5.2)</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="7"> <p> </p> </td> </tr><tr><td colspan="3" rowspan="4"> <p>Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente</p> </td> <td colspan="3"> <p>IDENTIFICAÇÃO DO SIGNATÁRIO</p> </td> <td rowspan="2"> <p>VISTO DA FISCALIZAÇÃO</p> </td> </tr><tr><td> <p>NOME:</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>CPF-MF:</p> </td> <td colspan="2"> <p> </p> </td> <td rowspan="4"> <p> </p> </td> </tr><tr><td> <p>CÉLULA-RG:</p> </td> <td> <p> </p> </td> <td> <p>UF:</p> </td> </tr><tr><td> <p>LOCAL E DATA:</p> </td> <td colspan="2"> <p> </p> </td> <td> <p>CARGO:</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>ASSINATURA</p> </td> <td colspan="2"> <p> </p> </td> <td> <p>TELEFONE:</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>ANEXO XII</strong></td></tr>
+<tr><td colspan="7"><strong>DEMONSTRATIVO DO RECOLHIMENTO DE ICMS INCIDENTE SOBRE O GLGN</strong></td></tr>
+<tr><td colspan="2">PERÍODO:</td><td colspan="4">UF DESTINATÁRIA DO RELATÓRIO:</td><td>FLS. /</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">DADOS DO EMITENTE DO RELATÓRIO</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">INSCRIÇÃO ESTADUAL:</td></tr>
+<tr><td colspan="7">RAZÃO SOCIAL:</td></tr>
+<tr><td colspan="6">ENDEREÇO:</td><td>UF:</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">QUADRO 7 - APURAÇÃO DO ICMS DEVIDO</td></tr>
+<tr><td colspan="6">7.1 - VALOR DO ICMS DEVIDO PELO EMITENTE</td><td>R$</td></tr>
+<tr><td colspan="6">7.1.1 - ICMS SOBRE OPERAÇÕES PRÓPRIAS (TOTAL QUADRO 1)</td><td></td></tr>
+<tr><td colspan="6">7.1.2 - ICMS ST (TOTAL QUADRO 1)</td><td></td></tr>
+<tr><td colspan="6">7.1.3 - SUB-TOTAL (5.1.1 + 5.1.2)</td><td></td></tr>
+<tr><td colspan="6"></td><td></td></tr>
+<tr><td colspan="6">7.2 - REPASSE POR OPERAÇÕES REALIZADAS POR DISTRIBUIDORA (TOTAL QUADRO 2)</td><td></td></tr>
+<tr><td colspan="6"></td><td></td></tr>
+<tr><td colspan="6">7.3 - DEDUÇÃO POR OPERAÇÕES REALIZADAS POR DISTRIBUIDORA (TOTAL QUADRO 3)</td><td></td></tr>
+<tr><td colspan="6"></td><td></td></tr>
+<tr><td colspan="6">7.4 - DEDUÇÃO POR RESSARCIMENTO EFETUADO A DISTRIBUIDORA (TOTAL QUADRO 4)</td><td></td></tr>
+<tr><td colspan="6"></td><td></td></tr>
+<tr><td colspan="6">7.5 - ICMS DEVIDO (7.1.3 + 7.2 - 7.3 - 7.4)</td><td></td></tr>
+<tr><td colspan="6">7.5.1 DEDUÇÃO TRANSFERIDA DE OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO (TOTAL QUADRO 5)</td><td></td></tr>
+<tr><td colspan="6">7.5.2 DEDUÇÃO TRANSFERIDA PARA OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO (TOTAL QUADRO 6)</td><td></td></tr>
+<tr><td colspan="6">7.5.3 - ICMS A RECOLHER (7.5 - 7.5.1 ) ou (7.5 + 7.5.2)</td><td></td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="3" rowspan="4">Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente</td><td colspan="3">IDENTIFICAÇÃO DO SIGNATÁRIO</td><td rowspan="2">VISTO DA FISCALIZAÇÃO</td></tr>
+<tr><td>NOME:</td><td colspan="2"></td></tr>
+<tr><td>CPF-MF:</td><td colspan="2"></td><td rowspan="4"></td></tr>
+<tr><td>CÉLULA-RG:</td><td></td><td>UF:</td></tr>
+<tr><td>LOCAL E DATA:</td><td colspan="2"></td><td>CARGO:</td><td colspan="2"></td></tr>
+<tr><td>ASSINATURA</td><td colspan="2"></td><td>TELEFONE:</td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ”.
 

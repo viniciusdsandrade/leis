@@ -49,8 +49,13 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>PE</p><p></p></td><td><p>260000</p><p></p></td><td><p>PAULISTA</p><p></p></td><td><p>NEFROVIDA</p><p></p></td><td><p>9641823</p><p></p></td><td><p>ESTADUAL</p><p></p></td><td><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.05 - ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | 260000 | PAULISTA | NEFROVIDA | 9641823 | ESTADUAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |
+|  |  |  |  |  |  | 15.05 - ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>RECIFE</p></td><td><p>HOSPITAL SANTO AMARO</p></td><td><p>2777460</p></td><td><p>ESTADUAL</p></td><td><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | 260000 | RECIFE | HOSPITAL SANTO AMARO | 2777460 | ESTADUAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |

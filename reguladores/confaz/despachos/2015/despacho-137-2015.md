@@ -25,6 +25,12 @@ Em 23 de julho de 2015
 
 **Nº 137 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>Memória Ram Informática</p> </td> <td> <p> </p> <p>01.750.191/0001-71</p> </td> <td> <p>SIG Quadra 03 BL. B Loja 79 – Setor Industrial – Brasília – DF</p> <p>CEP:70.610-430</p> </td> </tr><tr><td> <p> </p> <p>PENTENET COMERCIO DE INFORMATICA LTDA</p> </td> <td> <p> </p> <p>09.532.113/0001-02</p> </td> <td> <p>Rua jose salu, 235-sl 01- centro, município de pentecoste-ce</p> <p>CEP:62.640.000</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>INFORTECH INFORMATICA</p> </td> <td> <p> </p> <p> </p> <p>22.469.553/0001-20</p> </td> <td> <p>R SAO PAULO; nº 2;   QUADRA: 28; LOTE: 01; SALA: 05; CENTRO; PIRENOPOLIS/GO</p> <p>CEP: 72.980-000</p> </td> </tr><tr><td> <p> </p> <p> Pousada Indiana Ltda.</p> <p> </p> </td> <td> <p> </p> <p>07.956.338/0001-60</p> </td> <td> <p>Rua das Flores 45600</p> <p>Bairro: Guagiru</p> <p>CEP: 62690-000 </p> </td> </tr><tr><td> <p> </p> <p>JC Automação</p> </td> <td> <p> </p> <p> </p> <p>22.221.563/0001-42</p> </td> <td> <p>R. Professora Stella Cochrane</p> <p>nº 340 – Bairro Itaperi</p> <p>Fortaleza/CE</p> <p>CEP: 60.743.670</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Memória Ram Informática | 01.750.191/0001-71 | SIG Quadra 03 BL. B Loja 79 – Setor Industrial – Brasília – DF<br>CEP:70.610-430 |
+| PENTENET COMERCIO DE INFORMATICA LTDA | 09.532.113/0001-02 | Rua jose salu, 235-sl 01- centro, município de pentecoste-ce<br>CEP:62.640.000 |
+| INFORTECH INFORMATICA | 22.469.553/0001-20 | R SAO PAULO; nº 2; QUADRA: 28; LOTE: 01; SALA: 05; CENTRO; PIRENOPOLIS/GO<br>CEP: 72.980-000 |
+| Pousada Indiana Ltda. | 07.956.338/0001-60 | Rua das Flores 45600<br>Bairro: Guagiru<br>CEP: 62690-000 |
+| JC Automação | 22.221.563/0001-42 | R. Professora Stella Cochrane<br>nº 340 – Bairro Itaperi<br>Fortaleza/CE<br>CEP: 60.743.670 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

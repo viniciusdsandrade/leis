@@ -39,7 +39,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Paolo Andrade Ladeia, cirurgião geral e cancerologista cirúrgico, CRM 19516 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 BA 01
+
+X - membro: Paolo Andrade Ladeia, cirurgião geral e cancerologista cirúrgico, CRM 19516 - BA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 3º da Portaria SAES/MS nº 851, de 5 de outubro de 2023, publicada no Diário Oficial da União nº 193, de 9 de outubro de 2023, seção 1, página 130, o membro a seguir:
 
@@ -47,7 +49,11 @@ TRANSPLANTE DE PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 23 SP 67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Tiago Noguchi Machuca, cirurgião torácico, CRM 117791 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Sílvia Vidal Campos, infectologista, CRM 110002 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 23 SP 67
+
+VIII - membro: Tiago Noguchi Machuca, cirurgião torácico, CRM 117791 - SP;
+
+IX - membro: Sílvia Vidal Campos, infectologista, CRM 110002 - SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 2º da Portaria SAES/MS nº 376, de 28 de abril de 2023, publicada no Diário Oficial da União nº 84, de 4 de maio de 2023, seção 1, página 66, o membro a seguir:
 
@@ -55,7 +61,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Alexandre Batista Esperidião, oftalmologista, CRM 24650 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 SC 04
+
+IV - membro: Alexandre Batista Esperidião, oftalmologista, CRM 24650 - SC.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 5º da Portaria SAES/MS nº 1781, de 27 de maio de 2024, publicada no Diário Oficial da União nº 102, de 28 de maio de 2024, seção 1, página 172, o membro a seguir:
 
@@ -63,7 +71,9 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 24 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Fábio Yoshihiro Matsumoto, ortopedista e traumatologista, CRM 34110 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 24 RS 05
+
+IX - membro: Fábio Yoshihiro Matsumoto, ortopedista e traumatologista, CRM 34110 - RS.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 3º da Portaria SAES/MS nº 990, de 24 de novembro de 2023, publicada no Diário Oficial da União nº 225, de 28 de novembro de 2023, seção 1, página 142, o membro a seguir:
 
@@ -71,7 +81,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 GO 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Flávio Vecchi Barbosa Júnior, gastroenterologista e hepatologista, CRM 11589 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 GO 06
+
+VIII - membro: Flávio Vecchi Barbosa Júnior, gastroenterologista e hepatologista, CRM 11589 - GO.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

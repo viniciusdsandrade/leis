@@ -31,7 +31,11 @@ O PRESIDENTE DO INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE - ICMB
 
 **Art. 2°** Fica alterado o Anexo II da Portaria ICMBio n° 554, de 25 de maio de 2020, conforme abaixo discriminado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BASES AVANÇADAS (BAV)/CENTRO DE VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LOCALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>BAV/CBC - Sul</p></td>      <td rowspan="1" colspan="1"><p>Curitiba/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>BAV/CBC - Norte</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho/RO</p></td>     </tr>    </tbody>   </table>
+| BASES AVANÇADAS (BAV)/CENTRO DE VINCULAÇÃO |  | LOCALIDADE |
+| --- | --- | --- |
+| ... |  |  |
+| 20 | BAV/CBC - Sul | Curitiba/PR |
+| 21 | BAV/CBC - Norte | Porto Velho/RO |
 
 **Art. 3º** Permanecem inalteradas as demais disposições da Portaria ICMBio n° 554, de 25 de maio de 2020.
 

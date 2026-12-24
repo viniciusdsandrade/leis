@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64558/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64558/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64558"
-sha256_texto: "f0d5e0f200c98b02d239f8ed3befb5c6445a565c268e6370e9f8003dc06a9490"
+sha256_texto: "db99abc152d26cb8096f5140813647ab70c50edb61cda15b1aae7f4ed82fae2d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 43, de 25 de maio de 2015
@@ -43,4 +43,4 @@ Uma parcela em atraso, por mais de dois meses.
 
 CNPJ da pessoa jurídica excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.749.187/0001-93  			  			</p>  		</td>  	</tr>  </table>
+01.749.187/0001-93

@@ -25,13 +25,17 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "LIV - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2921.19.23</p></td><td><p>Monoisopropilamina e seus sais</p></td><td><p>2%</p></td><td><p>26.282 toneladas</p></td><td><p>14/08/2018 a 13/08/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2921.19.23 | Monoisopropilamina e seus sais | 2% | 26.282 toneladas | 14/08/2018 a 13/08/2019 |
 
 .........................................................................." (NR)
 
 "LXXIV - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5503.30.00</p></td><td><p>- Acrílicas ou modacrílicas</p></td><td><p>2%</p></td><td><p>9.000 toneladas</p></td><td><p>14/08/2018 a 13/08/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5503.30.00 | - Acrílicas ou modacrílicas | 2% | 9.000 toneladas | 14/08/2018 a 13/08/2019 |
 
 .........................................................................." (NR)
 

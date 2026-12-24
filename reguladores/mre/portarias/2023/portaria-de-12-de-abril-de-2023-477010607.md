@@ -21,6 +21,9 @@ A MINISTRA DE ESTADO, SUBSTITUTA, DAS RELAÇÕES EXTERIORES, de acordo com o dis
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Expediente de solicitação</p></td>      <td rowspan="1" colspan="1"><p>Instituição solicitante</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Afonso Sant'Anna Bevilaqua</p></td>      <td rowspan="1" colspan="1"><p>Ofício SEI Nº 28441/2023/ME datado de 1º/03/2023</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>Diretor Executivo da constituency do Brasil junto ao Conselho Executivo do Fundo Monetário Internacional -FMI</p></td>      <td rowspan="1" colspan="1"><p>30/04/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Lúcia de Souza Mendonça</p></td>      <td rowspan="1" colspan="1"><p>Ofício SEI Nº 28441/2023/ME datado de 1º/03/2023</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>Dependente</p></td>      <td rowspan="1" colspan="1"><p>30/04/2025</p></td>     </tr>    </tbody>   </table>
+| Nomes | Expediente de solicitação | Instituição solicitante | Cargo | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Afonso Sant'Anna Bevilaqua | Ofício SEI Nº 28441/2023/ME datado de 1º/03/2023 | Ministério da Economia | Diretor Executivo da constituency do Brasil junto ao Conselho Executivo do Fundo Monetário Internacional -FMI | 30/04/2025 |
+| Ana Lúcia de Souza Mendonça | Ofício SEI Nº 28441/2023/ME datado de 1º/03/2023 | Ministério da Economia | Dependente | 30/04/2025 |
 
 MARIA LAURA DA ROCHA

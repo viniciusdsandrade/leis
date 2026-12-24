@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42484/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42484"
-sha256_texto: "3e6b00919e88669beba38eeba3bc26169c53e0e42dc93b426030b65a068c11d0"
+sha256_texto: "91abf9ed2bb3795ae29ef6504009b50c2e5d6641c8f0f4a98f2ec752fdb5ec17"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 125, de 28 de maio de 2013
@@ -27,6 +27,12 @@ Artº 1º. Está inscrito no Registro Especial de Bebidas sob o nº 10106/457, c
 
 Artº 2º. O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Classificação    Fiscal</p>    </td>    <td>    <p>Tipo do    Recipiente</p>    </td>    <td>    <p>Capacidade    do Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Moscato</p>    </td>    <td>    <p>Vinhos    J.G. Dalla</p>    </td>    <td>    <p>2204.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600    ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Bordô</p>    </td>    <td>    <p>Vinhos    J.G. Dalla</p>    </td>    <td>    <p>2204.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600    ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Bordô</p>    </td>    <td>    <p>Vinhos    J.G. Dalla</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750    ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave Bordô</p>    </td>    <td>    <p>Vinhos    J.G. Dalla</p>    </td>    <td>    <p>2204.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600    ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Suave Bordô</p>    </td>    <td>    <p>Vinhos    J.G. Dalla</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não    retornável</p>    </td>    <td>    <p>750    ml</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Moscato | Vinhos J.G. Dalla | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Seco Bordô | Vinhos J.G. Dalla | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Seco Bordô | Vinhos J.G. Dalla | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Suave Bordô | Vinhos J.G. Dalla | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Suave Bordô | Vinhos J.G. Dalla | 2204.21.00 | não retornável | 750 ml |
 
 LUIZ WESCHENFELDER

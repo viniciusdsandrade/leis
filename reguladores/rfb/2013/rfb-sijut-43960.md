@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43960/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43960/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43960"
-sha256_texto: "07d2863c0388ab8f809f9e3c99cf2dd4276c5d8242054a85edadfd91781aead2"
+sha256_texto: "3165c5a1ac8eec9a9201e53587cb656673ab2de1444496a0bd4e9925856606c5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 21, de 16 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>029.864.951-92 </p>    </td>    <td>    <p>EUGENIA OILDA VADORA OCAMPOS </p>    </td>    <td>    <p>13161.720403/2012-10 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 029.864.951-92 | EUGENIA OILDA VADORA OCAMPOS | 13161.720403/2012-10 |
 
 ELVIS CAIÇARA DA SILVA
 

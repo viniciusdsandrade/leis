@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71500/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71500/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71500"
-sha256_texto: "dc15296ede06ca6af17669ed7fdc4151b5540879c6ca9e118135c767a2299f2b"
+sha256_texto: "e4aeb4dcd82cbf595e537550a9348372426c8d906f11cff2d3b91d127c3154e9"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 2, de 5 de fevereiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.997.667/0001-12</p>  		</td>  		<td>  			<p>M  			R EMPREENDIMENTOS LTDA - ME    			</p>  		</td>  		<td>  			<p>10580.726.049/2015-51</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.997.667/0001-12 | M R EMPREENDIMENTOS LTDA - ME | 10580.726.049/2015-51 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

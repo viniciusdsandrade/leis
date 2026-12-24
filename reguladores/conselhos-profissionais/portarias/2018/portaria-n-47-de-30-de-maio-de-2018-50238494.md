@@ -23,11 +23,27 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no us
 
 **Art. 1º** Aprovar a abertura de crédito adicional suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2018, no valor de R$ 12.900,00 (Doze Mil Novecentos Reais) nas seguintes dotações: SUPLEMENTA.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>12.900,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>12.900,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>12.900,00</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>Manutenção e Conservação de Bens Imóveis</p></td><td><p>12.900,00</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>12.900,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3.1 | Despesas Correntes | 12.900,00 |
+| 6.3.1.3.02 | Serviços | 12.900,00 |
+| 6.3.1.3.02.01 | Serviços | 12.900,00 |
+| 6.3.1.3.02.01.030 | Manutenção e Conservação de Bens Imóveis | 12.900,00 |
+| Total |  | 12.900,00 |
 
 Parágrafo Único: Os Recursos para a cobertura do crédito serão provenientes da anulação parcial ou total das seguintes dotações: ANULA
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>3.900,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>3.900,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>3.900,00</p></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>Loc. de Bens Móveis, Máquinas e Equip.</p></td><td><p>3.900,00</p></td></tr><tr><td><p>6.3. 1 . 6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3. 1 . 6 .0 2</p></td><td><p>Tributárias e Contributivas</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.003</p></td><td><p>Despesas Judiciais</p></td><td><p>9.000,00</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>12.900,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3.1 | Despesas Correntes |  |
+| 6.3.1.3 | Uso de Bens e Serviços | 3.900,00 |
+| 6.3.1.3.02 | Serviços | 3.900,00 |
+| 6.3.1.3.02.01 | Serviços | 3.900,00 |
+| 6.3.1.3.02.01.026 | Loc. de Bens Móveis, Máquinas e Equip. | 3.900,00 |
+| 6.3. 1 . 6 | Tributárias e Contributivas | 9.000,00 |
+| 6.3. 1 . 6 .0 2 | Tributárias e Contributivas | 9.000,00 |
+| 6.3.1.3.02.01.003 | Despesas Judiciais | 9.000,00 |
+| Total |  | 12.900,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

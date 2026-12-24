@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Lavras da Mangabeira</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>01/04/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015459/2022-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Argirita</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>16/02/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015556/2022-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Nova Erechim</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>765</p></td>      <td rowspan="1" colspan="1"><p>21/12/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.015366/2022-44</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Lavras da Mangabeira | Chuvas Intensas - 1.3.2.1.4 | 13 | 01/04/2022 | 59051.015459/2022-79 |
+| MG | Argirita | Chuvas Intensas - 1.3.2.1.4 | 30 | 16/02/2022 | 59051.015556/2022-61 |
+| SC | Nova Erechim | Estiagem - 1.4.1.1.0 | 765 | 21/12/2021 | 59051.015366/2022-44 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

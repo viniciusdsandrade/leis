@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3142/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3142/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3142"
-sha256_texto: "a4ba2ec74ae8f1fb47983f1a9923ae6f1f9c5a649d351540f10b55789972f4a6"
+sha256_texto: "5141c106dc0c2a62b260d4357d3e0816fa996f108c7bcc8feeb1fe577e7d16fd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Conjunto Corat / Cotec nº 1, de 23 de março de 2006
@@ -29,7 +29,22 @@ COMPROVANTE DE PAGAMENTO DE DARF / DARF-SIMPLES
 
 Agente arrecadador: CNC NNN AAAAAAAAAA
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CÓDIGO  				DE BARRAS</p>  			</td>  			<td>  				<p>XXXXXXXXXXX  				XXXXXXXXXXX XXXXXXXXXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>XXXXXXXXXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DATA  				DO PAGAMENTO</p>  			</td>  			<td>  				<p>XX/XX/XXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PERÍODO  				DE APURAÇÃO</p>  			</td>  			<td>  				<p>XX/XX/XXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>NÚMERO  				DO CPF OU CNPJ</p>  			</td>  			<td>  				<p>XXXXXXXXXXXXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CÓDIGO  				DA RECEITA</p>  			</td>  			<td>  				<p>XXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>NÚMERO  				DE REFERÊNCIA</p>  			</td>  			<td>  				<p>XXXXXXXXXXXXXXXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DATA  				DE VENCIMENTO</p>  			</td>  			<td>  				<p>XX/XX/XXXX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VALOR  				DA RECEITA BRUTA ACUMULADA</p>  			</td>  			<td>  				<p>XXX.XXX.XXX.XXX,XX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PERCENTUAL</p>  			</td>  			<td>  				<p>XX,XX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VALOR  				DO PRINCIPAL</p>  			</td>  			<td>  				<p>XXX.XXX.XXX.XXX,XX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VALOR  				DA MULTA</p>  			</td>  			<td>  				<p>XXX.XXX.XXX.XXX,XX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VALOR  				DOS JUROS/ENCARGOS</p>  			</td>  			<td>  				<p>XXX.XXX.XXX.XXX,XX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VALOR  				TOTAL</p>  			</td>  			<td>  				<p>XXX.XXX.XXX.XXX,XX</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>AUTENTICAÇÃO</p>  			</td>  			<td>  				<p>XXXXXXXXXXXXXXXXXXXXXXX</p>  			</td>  		</tr>  	</table>
+| CÓDIGO DE BARRAS | XXXXXXXXXXX XXXXXXXXXXX XXXXXXXXXXX |
+| --- | --- |
+|  | XXXXXXXXXXX |
+| DATA DO PAGAMENTO | XX/XX/XXXX |
+| PERÍODO DE APURAÇÃO | XX/XX/XXXX |
+| NÚMERO DO CPF OU CNPJ | XXXXXXXXXXXXXX |
+| CÓDIGO DA RECEITA | XXXX |
+| NÚMERO DE REFERÊNCIA | XXXXXXXXXXXXXXXXX |
+| DATA DE VENCIMENTO | XX/XX/XXXX |
+| VALOR DA RECEITA BRUTA ACUMULADA | XXX.XXX.XXX.XXX,XX |
+| PERCENTUAL | XX,XX |
+| VALOR DO PRINCIPAL | XXX.XXX.XXX.XXX,XX |
+| VALOR DA MULTA | XXX.XXX.XXX.XXX,XX |
+| VALOR DOS JUROS/ENCARGOS | XXX.XXX.XXX.XXX,XX |
+| VALOR TOTAL | XXX.XXX.XXX.XXX,XX |
+| AUTENTICAÇÃO | XXXXXXXXXXXXXXXXXXXXXXX |
 
 Modelo aprovado pela SRF - ADE Conjunto Corat/Cotec nº 001, de 2006
 

@@ -29,12 +29,31 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: INFORMÁTICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Marcos de Souza</p></td>      <td rowspan="1" colspan="1"><p>94,67</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Tiago Teixeira da Silva</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Eliminado, conforme item 5.2.7 do Edital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Alexsandro Conceição dos Santos</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Eliminado, conforme item 5.2.7 do Edital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Yago Gil Malverdi de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Eliminado, conforme item 5.2.7 do Edital</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 14 | Marcos de Souza | 94,67 | 1° |
+| 06 | Tiago Teixeira da Silva | - | Eliminado, conforme item 5.2.7 do Edital |
+| 16 | Alexsandro Conceição dos Santos | - | Eliminado, conforme item 5.2.7 do Edital |
+| 07 | Yago Gil Malverdi de Oliveira | - | Eliminado, conforme item 5.2.7 do Edital |
 
 Área de Estudo/Disciplina: ENGENHARIA MECÂNICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Juliana Souza de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>70,60</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Ayrton Cavallini Zotelle</p></td>      <td rowspan="1" colspan="1"><p>62,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Tiago da Cruz Pimenta</p></td>      <td rowspan="1" colspan="1"><p>60,70</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>André Guilherme Alves Amorim</p></td>      <td rowspan="1" colspan="1"><p>55,20</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Romulo Fieni Fejoli</p></td>      <td rowspan="1" colspan="1"><p>47,80</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Diunay Zuliani Mantegazini</p></td>      <td rowspan="1" colspan="1"><p>45,80</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Morgana Gobbo Zanetti Pimenta</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Não habilitado, de acordo com o item 5.2.8 do Edital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Wesley Ferrari</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Não habilitado, de acordo com o item 5.2.8 do Edital</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 04 | Juliana Souza de Oliveira | 70,60 | 1° |
+| 02 | Ayrton Cavallini Zotelle | 62,20 | 2° |
+| 12 | Tiago da Cruz Pimenta | 60,70 | 3° |
+| 09 | André Guilherme Alves Amorim | 55,20 | 4° |
+| 08 | Romulo Fieni Fejoli | 47,80 | 5º |
+| 03 | Diunay Zuliani Mantegazini | 45,80 | 6º |
+| 13 | Morgana Gobbo Zanetti Pimenta | - | Não habilitado, de acordo com o item 5.2.8 do Edital |
+| 05 | Wesley Ferrari | - | Não habilitado, de acordo com o item 5.2.8 do Edital |
 
 Área de Estudo/Disciplina: ENGENHARIA ELÉTRICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Karla Rossini Gomes Santos</p></td>      <td rowspan="1" colspan="1"><p>84,80</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Zogaib Biral</p></td>      <td rowspan="1" colspan="1"><p>84,40</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Patrick Araujo de Jesus</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Thiago Senatore Morila</p></td>      <td rowspan="1" colspan="1"><p>55,60</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 15 | Karla Rossini Gomes Santos | 84,80 | 1° |
+| 11 | Guilherme Zogaib Biral | 84,40 | 2° |
+| 10 | Patrick Araujo de Jesus | 77,00 | 3° |
+| 01 | Thiago Senatore Morila | 55,60 | 4° |

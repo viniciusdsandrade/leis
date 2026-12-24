@@ -27,4 +27,8 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALVARO ARNOLDO MEZA RIVAS</p></td>      <td rowspan="1" colspan="1"><p>19298</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABIANI DA ROCHA EBLING</p></td>      <td rowspan="1" colspan="1"><p>19344</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZA SIMÕES PIRES RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>19635</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALVARO ARNOLDO MEZA RIVAS | 19298 | RS |
+| FABIANI DA ROCHA EBLING | 19344 | RS |
+| LUIZA SIMÕES PIRES RIBEIRO | 19635 | RS |

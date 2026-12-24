@@ -25,7 +25,44 @@ A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas 
 
 **Art. 2º** Em cumprimento ao Edital de Convocação nº 01/2024, torna público que estão INVALIDADAS a inscrição das obras listadas abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Coleção</p></td>      <td rowspan="1" colspan="1"><p>Código da Invalidação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0257 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0258 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0311 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0312 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0314 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0315 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0479 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0630 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0631 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0634 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0635 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0973 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0974 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1017 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1018 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1496 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1497 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1498 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1499 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1500 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1501 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1502 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1813 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit1a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1814 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit1a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0972 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1136 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1458 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0556 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1285 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1214 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1472 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1719 P26 01 03 000 003</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0435 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0876 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1474 P26 01 01 000 001</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1053 P26 01 02 000 002</p></td>      <td rowspan="1" colspan="1"><p>VLit31</p></td>     </tr>    </tbody>   </table>
+| Código da Coleção | Código da Invalidação |
+| --- | --- |
+| 0257 P26 01 01 000 001 | VLit49 |
+| 0258 P26 01 02 000 002 | VLit49 |
+| 0311 P26 01 01 000 001 | VLit49 |
+| 0312 P26 01 02 000 002 | VLit49 |
+| 0314 P26 01 01 000 001 | VLit49 |
+| 0315 P26 01 02 000 002 | VLit49 |
+| 0479 P26 01 02 000 002 | VLit49 |
+| 0630 P26 01 01 000 001 | VLit49 |
+| 0631 P26 01 02 000 002 | VLit49 |
+| 0634 P26 01 01 000 001 | VLit49 |
+| 0635 P26 01 02 000 002 | VLit49 |
+| 0973 P26 01 01 000 001 | VLit49 |
+| 0974 P26 01 02 000 002 | VLit49 |
+| 1017 P26 01 01 000 001 | VLit49 |
+| 1018 P26 01 02 000 002 | VLit49 |
+| 1496 P26 01 03 000 003 | VLit49 |
+| 1497 P26 01 03 000 003 | VLit49 |
+| 1498 P26 01 03 000 003 | VLit49 |
+| 1499 P26 01 03 000 003 | VLit49 |
+| 1500 P26 01 03 000 003 | VLit49 |
+| 1501 P26 01 03 000 003 | VLit49 |
+| 1502 P26 01 03 000 003 | VLit49 |
+| 1813 P26 01 01 000 001 | VLit1a |
+| 1814 P26 01 02 000 002 | VLit1a |
+| 0972 P26 01 02 000 002 | VLit11 |
+| 1136 P26 01 01 000 001 | VLit31 |
+| 1458 P26 01 01 000 001 | VLit31 |
+| 0556 P26 01 02 000 002 | VLit31 |
+| 1285 P26 01 03 000 003 | VLit31 |
+| 1214 P26 01 02 000 002 | VLit31 |
+| 1472 P26 01 01 000 001 | VLit31 |
+| 1719 P26 01 03 000 003 | VLit31 |
+| 0435 P26 01 02 000 002 | VLit31 |
+| 0876 P26 01 02 000 002 | VLit31 |
+| 1474 P26 01 01 000 001 | VLit31 |
+| 1053 P26 01 02 000 002 | VLit31 |
 
 **Art. 3º** Os recursos deverão ser apresentados exclusivamente via Plataforma PNLD Digital, no prazo de 10 dias corridos a contar da divulgação deste ato.
 

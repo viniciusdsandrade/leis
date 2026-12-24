@@ -29,7 +29,9 @@ I - o item 121, ao anexo I:
 
 ## ANEXO I — MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>EISA - EMPRESA INTERAGRÍCOLA S/A</p></td>      <td rowspan="1" colspan="1"><p>62.356.878/0048-85</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 121 | EISA - EMPRESA INTERAGRÍCOLA S/A | 62.356.878/0048-85 |
 
 ";
 
@@ -39,7 +41,9 @@ II - o item 9, ao anexo IV:
 
 ## ANEXO IV — BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>STEFENONI INTERAGRÍCOLA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>21.475.922/0002-06</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 9 | STEFENONI INTERAGRÍCOLA LTDA. | 21.475.922/0002-06 |
 
 ".
 

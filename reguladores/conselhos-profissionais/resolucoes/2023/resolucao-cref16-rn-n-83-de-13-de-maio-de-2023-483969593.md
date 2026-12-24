@@ -177,22 +177,34 @@ FRANCISCO BORGES DE ARAÚJO
 
 Dos valores das diárias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/</p><p>Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos na jurisdição do CREF16/RN</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para outras capitais de Estados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para Brasília/Manaus/ Rio de Janeiro/ São Paulo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 435,60</p></td>      <td rowspan="1" colspan="1"><p>R$ 575,40</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 704,20</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 311,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 493,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 603,60</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 452,20</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 553,05</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de cargo em comissão</p></td>      <td rowspan="1" colspan="1"><p>R$ 311,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 493,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 603,60</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 452,20</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 553,05</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 311,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 493,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 603,50</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/<br>Emprego/Função | Deslocamentos na jurisdição do CREF16/RN | Deslocamentos para outras capitais de Estados | Deslocamentos para Brasília/Manaus/ Rio de Janeiro/ São Paulo |
+| --- | --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 435,60 | R$ 575,40 | R$ 704,20 |
+| Funcionários enquadrados na tabela de nível superior | R$ 311,00 | R$ 493,00 | R$ 603,60 |
+| Funcionários enquadrados na tabela de nível médio | R$ 285,00 | R$ 452,20 | R$ 553,05 |
+| Ocupantes de cargo em comissão | R$ 311,00 | R$ 493,00 | R$ 603,60 |
+| Ocupantes de função gratificada de nível médio | R$ 285,00 | R$ 452,20 | R$ 553,05 |
+| Ocupantes de função gratificada de nível superior | R$ 311,00 | R$ 493,00 | R$ 603,50 |
 
 TABELA II
 
 Do valor do auxílio representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Jurisdição do CREF16/RN</p></td>      <td rowspan="1" colspan="1"><p>Presencial R$ 217,80</p><p>Virtual R$ 108,90</p></td>     </tr>    </tbody>   </table>
+| Jurisdição do CREF16/RN | Presencial R$ 217,80<br>Virtual R$ 108,90 |
+| --- | --- |
 
 TABELA III
 
 Dos valores da verba de representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação de forma presencial</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação em ambiente virtual</p></td>      <td rowspan="1" colspan="1"><p>R$ 230,00</p></td>     </tr>    </tbody>   </table>
+| Forma | Valor |
+| --- | --- |
+| Representação de forma presencial | R$ 460,00 |
+| Representação em ambiente virtual | R$ 230,00 |
 
 TABELA IV
 
 Do valor da Ajuda de Custos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Jurisdição do CREF16/RN</p></td>      <td rowspan="1" colspan="1"><p>Presencial R$ 217,80</p><p>Virtual R$ 108,90</p></td>     </tr>    </tbody>   </table>
+| Jurisdição do CREF16/RN | Presencial R$ 217,80<br>Virtual R$ 108,90 |
+| --- | --- |

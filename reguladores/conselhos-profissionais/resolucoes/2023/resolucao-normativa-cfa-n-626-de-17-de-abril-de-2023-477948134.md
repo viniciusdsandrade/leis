@@ -113,7 +113,11 @@ Cláusula Segunda - Para efeitos da presente CONCILIAÇÃO fica concedido o desc
 
 Cláusula Terceira - Fica estabelecido que o valor constante na Cláusula Segunda será solvido em \_\_\_\_ (\_\_\_\_\_) parcela(s), conforme abaixo discriminado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PARCELA(S)</p></td>      <td rowspan="1" colspan="1"><p>Vencimento</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| PARCELA(S) | Vencimento | VALOR |
+| --- | --- | --- |
+| 01 |  |  |
+| 02 |  |  |
+| 03 |  |  |
 
 Cláusula Quarta - O CREDOR não está obrigado a providenciar qualquer Notificação ou Interpelação para constituir o(a) DEVEDOR(A) em mora, ficando convencionado entre as partes as seguintes motivações para rescisão deste Termo:
 

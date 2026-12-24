@@ -33,7 +33,12 @@ P R O T O C O L O
 
 **"ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td colspan="2">      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               9404.10.00        </p><p></p>                  </td>     <td>      <p>               Suportes elásticos para cama        </p><p></p>                  </td>     <td>      <p>               143,06        </p><p></p>                  </td>     <td>      <p>              </p>     </td>    </tr><tr><td>      <p>               9404.2        </p><p></p>                  </td>     <td>      <p>               Colchões, inclusive    box        </p><p></p>                  </td>     <td>      <p>               76,87        </p><p></p>                  </td>     <td>      <p>              </p>     </td>    </tr><tr><td>      <p>               9404.90.00        </p><p></p>                  </td>     <td>      <p>               Travesseiros,        <em>         pillow        </em>        <em>         e protetores de    colchões         </em></p><p></p>                          </td>     <td>      <p>               83,54        </p><p></p>                  </td>     <td>      <p>              </p>     </td>    </tr></table>
+<table>
+<tr><td><strong>CÓDIGO NCM/SH</strong></td><td><strong>DESCRIÇÃO</strong></td><td colspan="2"><strong>MVA (%) ORIGINAL</strong></td></tr>
+<tr><td>9404.10.00</td><td>Suportes elásticos para cama</td><td>143,06</td><td></td></tr>
+<tr><td>9404.2</td><td>Colchões, inclusive box</td><td>76,87</td><td></td></tr>
+<tr><td>9404.90.00</td><td>Travesseiros, <em>pillow e protetores de colchões</em></td><td>83,54</td><td></td></tr>
+</table>
 
 **Cláusula terceira** Fica revogado o § 2º da cláusula sexta do Protocolo ICMS 190/09 .
 

@@ -31,4 +31,6 @@ ALEXANDRE PEREIRA DA SILVA
 
 ANEXO (reconhecimento de curso)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida (cód)</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202208633</p></td>      <td rowspan="1" colspan="1"><p>Gestão de Recursos Humanos (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>240 (duzentas e quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Faculdade Capital Federal (17854)</p></td>      <td rowspan="1" colspan="1"><p>FEDERAL EDUCACIONAL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Avenida Vida Nova, 166 - Jardim Maria Rosa - Taboão da Serra/SP</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Registro e-MEC | Curso | Nº vagas totais anuais | Mantida (cód) | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202208633 | Gestão de Recursos Humanos (Tecnológico) | 240 (duzentas e quarenta) | Faculdade Capital Federal (17854) | FEDERAL EDUCACIONAL LTDA. | Avenida Vida Nova, 166 - Jardim Maria Rosa - Taboão da Serra/SP |

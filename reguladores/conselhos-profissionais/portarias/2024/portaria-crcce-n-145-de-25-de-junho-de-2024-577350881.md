@@ -23,11 +23,23 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 83.600,29 (oitenta e três mil seiscentos reais e vinte e nove centavos) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT.CONSERV. BENS IMÓVEIS.</p></td>      <td rowspan="1" colspan="1"><p>14.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td>      <td rowspan="1" colspan="1"><p>15.552,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>BANDEIRAS, FLÂMULAS E PLACAS</p></td>      <td rowspan="1" colspan="1"><p>4.566,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>GÊNEROS DE ALIMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>3.6990,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.09.001</p></td>      <td rowspan="1" colspan="1"><p>OUTROS MATERIAIS DE CONSUMO</p></td>      <td rowspan="1" colspan="1"><p>12.280,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.009</p></td>      <td rowspan="1" colspan="1"><p>SERV.SEG. PREDIAL E PREVENTIVA</p></td>      <td rowspan="1" colspan="1"><p>211,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>83.600,29</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.030 | MANUT.CONSERV. BENS IMÓVEIS. | 14.000,00 |
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS | 15.552,55 |
+| 6.3.1.3.01.01.005 | BANDEIRAS, FLÂMULAS E PLACAS | 4.566,50 |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO | 3.6990,00 |
+| 6.3.1.3.01.09.001 | OUTROS MATERIAIS DE CONSUMO | 12.280,00 |
+| 6.3.1.3.02.01.009 | SERV.SEG. PREDIAL E PREVENTIVA | 211,24 |
+|  | TOTAL SUPLEMENTAÇÃO | 83.600,29 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. BENS MÓVEIS, MÁQ E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>13.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>73.044,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>83.600,29</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.026 | LOC. BENS MÓVEIS, MÁQ E EQUIP. | 13.500,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 73.044,81 |
+|  | TOTAL ANULAÇÃO | 83.600,29 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -27,7 +27,9 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 "
 
-<table><tr></tr><tr><td></td><td><p>EMPRESA</p></td><td><p>ENDEREÇO</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>C.N.P.J.</p></td><td><p>COR DOS "PALETES" E "CONTENTORES"</p></td><td><p>MARCA DISTINTIVA</p></td></tr><tr><td><p>18</p></td><td><p>MAUSER DO BRASIL EMBALAGENS INDUSTRIAIS S/A</p></td><td><p>Av. Eurico Ambrogi Santos, nº 1.021 - Distrito Industrial de Piracangaguá - Taubaté - SP - CEP 12.042-010</p></td><td><p>688.209.388.114</p></td><td><p>08.246.617/0010-94</p></td><td><p>Branca ou Aço Inoxidável</p></td><td><p>"MAUSER"</p></td></tr></table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS "PALETES" E "CONTENTORES" | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 18 | MAUSER DO BRASIL EMBALAGENS INDUSTRIAIS S/A | Av. Eurico Ambrogi Santos, nº 1.021 - Distrito Industrial de Piracangaguá - Taubaté - SP - CEP 12.042-010 | 688.209.388.114 | 08.246.617/0010-94 | Branca ou Aço Inoxidável | "MAUSER" |
 
 ".
 

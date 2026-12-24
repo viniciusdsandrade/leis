@@ -31,4 +31,118 @@ EDUARDO BERGAMASCHI FELIZOLA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ofício nº 323/2002 /SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ofício nº 133-2002/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ofício-Circular nº 50-2002/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ofício nº 335-2003/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº85-2009/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 217-2009/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº476-2009/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº569-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº334-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº313-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº140-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 171-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº1037-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº171-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº629-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº154-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 162-2010/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 529-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº126-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 54-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 312-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 348-2011/CSRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 235-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 17-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orientação Normativa nº 6-2011/SRH/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 124-2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº338-2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº49-2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 256/2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº 260/2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº 787/2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº 84/2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº114/2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 248-2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº317-2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº310-2012/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº76-2013/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 296-2013/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº288-2013/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº 196-2013/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº411-2013/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 158/2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 125-2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº184-2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº378-2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº123-2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº441-2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Informativa nº 331-2014/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº15-2015/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 29-2015/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 25-2015/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 24/2015/SEGEP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº110-2016/SEGPRT/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 4443/2017/SEGRT/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica n° 303/2017/SEGRT/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 16433/2018/SGP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 192-2018/SGP/MP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Técnica nº 886/2019/SGP/MP</p></td>     </tr>    </tbody>   </table>
+Ofício nº 323/2002 /SRH/MP
+
+Ofício nº 133-2002/SRH/MP
+
+Ofício-Circular nº 50-2002/SRH/MP
+
+Ofício nº 335-2003/SRH/MP
+
+Nota Técnica nº85-2009/SRH/MP
+
+Nota Técnica nº 217-2009/SRH/MP
+
+Nota Técnica nº476-2009/SRH/MP
+
+Nota Técnica nº569-2010/SRH/MP
+
+Nota Técnica nº334-2010/SRH/MP
+
+Nota Técnica nº313-2010/SRH/MP
+
+Nota Técnica nº140-2010/SRH/MP
+
+Nota Técnica nº 171-2010/SRH/MP
+
+Nota Técnica nº1037-2010/SRH/MP
+
+Nota Informativa nº171-2010/SRH/MP
+
+Nota Informativa nº629-2010/SRH/MP
+
+Nota Informativa nº154-2010/SRH/MP
+
+Nota Técnica nº 162-2010/SRH/MP
+
+Nota Técnica nº 529-2011/SRH/MP
+
+Nota Informativa nº126-2011/SRH/MP
+
+Nota Técnica nº 54-2011/SRH/MP
+
+Nota Técnica nº 312-2011/SRH/MP
+
+Nota Técnica nº 348-2011/CSRH/MP
+
+Nota Técnica nº 235-2011/SRH/MP
+
+Nota Técnica nº 17-2011/SRH/MP
+
+Orientação Normativa nº 6-2011/SRH/MP
+
+Nota Técnica nº 124-2012/SEGEP/MP
+
+Nota Técnica nº338-2012/SEGEP/MP
+
+Nota Informativa nº49-2012/SEGEP/MP
+
+Nota Técnica nº 256/2012/SEGEP/MP
+
+Nota Informativa nº 260/2012/SEGEP/MP
+
+Nota Informativa nº 787/2012/SEGEP/MP
+
+Nota Informativa nº 84/2012/SEGEP/MP
+
+Nota Informativa nº114/2012/SEGEP/MP
+
+Nota Técnica nº 248-2012/SEGEP/MP
+
+Nota Técnica nº317-2012/SEGEP/MP
+
+Nota Técnica nº310-2012/SEGEP/MP
+
+Nota Técnica nº76-2013/SEGEP/MP
+
+Nota Técnica nº 296-2013/SEGEP/MP
+
+Nota Técnica nº288-2013/SEGEP/MP
+
+Nota Informativa nº 196-2013/SEGEP/MP
+
+Nota Informativa nº411-2013/SEGEP/MP
+
+Nota Técnica nº 158/2014/SEGEP/MP
+
+Nota Técnica nº 125-2014/SEGEP/MP
+
+Nota Informativa nº184-2014/SEGEP/MP
+
+Nota Informativa nº378-2014/SEGEP/MP
+
+Nota Informativa nº123-2014/SEGEP/MP
+
+Nota Informativa nº441-2014/SEGEP/MP
+
+Nota Informativa nº 331-2014/SEGEP/MP
+
+Nota Técnica nº15-2015/SEGEP/MP
+
+Nota Técnica nº 29-2015/SEGEP/MP
+
+Nota Técnica nº 25-2015/SEGEP/MP
+
+Nota Técnica nº 24/2015/SEGEP/MP
+
+Nota Técnica nº110-2016/SEGPRT/MP
+
+Nota Técnica nº 4443/2017/SEGRT/MP
+
+Nota Técnica n° 303/2017/SEGRT/MP
+
+Nota Técnica nº 16433/2018/SGP/MP
+
+Nota Técnica nº 192-2018/SGP/MP
+
+Nota Técnica nº 886/2019/SGP/MP

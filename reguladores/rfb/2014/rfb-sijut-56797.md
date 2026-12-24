@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56797/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56797/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56797"
-sha256_texto: "7d00d0aaccd63ad7ccf00297affe337c46cf5e1e928b971658d3673eb31a73e3"
+sha256_texto: "d0f66cd67c659a983eeb310113639f34f1933271ef17ce9e642cd0c7b8110220"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 13, de 1º de outubro de 2014
@@ -39,4 +39,5 @@ ANEXO ÚNICO
 
 Relação das pessoas jurídicas excluídas do Parcelamento Excepcional (PAEX), pela ocorrência de dois meses consecutivos ou alternados sem recolhimento das parcelas, ou com pagamento de tais parcelas em valor parcial.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>55.972.251/0001-20</p>  		</td>  		<td>  			<p>85.062.115/0001-63</p>  		</td>  	</tr>  </table>
+| 55.972.251/0001-20 | 85.062.115/0001-63 |
+| --- | --- |

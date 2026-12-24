@@ -153,10 +153,34 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>68.600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>19.815.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>1.140.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>89.555.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>62.750.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>19.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>1.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>82.950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 1º de abril de 2023 a 1º de dezembro de 2023.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>68.600.000,00</td></tr>
+<tr><td>Serviços</td><td>19.815.000,00</td></tr>
+<tr><td>Outros</td><td>1.140.000,00</td></tr>
+<tr><td>Total (1)</td><td>89.555.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>62.750.000,00</td></tr>
+<tr><td>Serviços</td><td>19.100.000,00</td></tr>
+<tr><td>Outros</td><td>1.100.000,00</td></tr>
+<tr><td>Total (2)</td><td>82.950.000,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de abril de 2023 a 1º de dezembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Oeste Seridó II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aerogerador</p></td>      <td rowspan="1" colspan="2"><p>Coordenadas UTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>E (m)</p></td>      <td rowspan="1" colspan="1"><p>N (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>756.945</p></td>      <td rowspan="1" colspan="1"><p>9.248.408</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>756.939</p></td>      <td rowspan="1" colspan="1"><p>9.247.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>756.693</p></td>      <td rowspan="1" colspan="1"><p>9.246.508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>756.679</p></td>      <td rowspan="1" colspan="1"><p>9.248.206</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>756.860</p></td>      <td rowspan="1" colspan="1"><p>9.246.766</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Oeste Seridó II</td></tr>
+<tr><td>Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td></td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>756.945</td><td>9.248.408</td></tr>
+<tr><td>2</td><td>756.939</td><td>9.247.117</td></tr>
+<tr><td>3</td><td>756.693</td><td>9.246.508</td></tr>
+<tr><td>4</td><td>756.679</td><td>9.248.206</td></tr>
+<tr><td>5</td><td>756.860</td><td>9.246.766</td></tr>
+</table>
 
 Fuso/Datum: 24S/SIRGAS2000.

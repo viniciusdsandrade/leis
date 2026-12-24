@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61950/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61950/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61950"
-sha256_texto: "d8481c543b9c760253dd599429ee2b587e239bd1b1e226ea1d909daf6b6ff639"
+sha256_texto: "16f25e837e469750b5786aefa7fa390126ad2f0a22abf818eeb3d877761ba17f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cofis nº 18, de 11 de março de 2015
@@ -25,7 +25,15 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 **Art. 1º** Fica o estabelecimento da empresa Souza Cruz SA, CNPJ 33.009.911/0018-87, autorizado a importar cigarros de acordo com as especificações descritas abaixo.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>1)  			País de Origem</p>  		</td>  		<td>  			<p>Cuba</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2)  			Marca Comercial</p>  		</td>  		<td>  			<p>Plaza  			Gold KS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3)  			Cigarro   			</p>  		</td>  		<td>  			<p>King  			Size 83 mm</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4)  			Embalagem   			</p>  		</td>  		<td>  			<p>Maço</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5)  			Preço de Venda a Varejo</p>  		</td>  		<td>  			<p>R$  			6,25 / vintena</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6)  			Quantidade autorizada de vintenas</p>  		</td>  		<td>  			<p>1.080.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7)  			Valor Taxa art. 13 Lei nº 12.995/2014 - Cor dos Selos de  			Controle</p>  		</td>  		<td>  			<p>R$  			0,01 / vintena – Selo Vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8)  			Unidade da RFB para aquisição dos selos de controle</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil em Uberlândia / MG</p>  		</td>  	</tr>  </table>
+| 1) País de Origem | Cuba |
+| --- | --- |
+| 2) Marca Comercial | Plaza Gold KS |
+| 3) Cigarro | King Size 83 mm |
+| 4) Embalagem | Maço |
+| 5) Preço de Venda a Varejo | R$ 6,25 / vintena |
+| 6) Quantidade autorizada de vintenas | 1.080.000 |
+| 7) Valor Taxa art. 13 Lei nº 12.995/2014 - Cor dos Selos de Controle | R$ 0,01 / vintena – Selo Vermelho |
+| 8) Unidade da RFB para aquisição dos selos de controle | Delegacia da Receita Federal do Brasil em Uberlândia / MG |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -23,7 +23,14 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.014802/2021-45</p></td>      <td rowspan="1" colspan="1"><p>Alexsandro Jose Favero</p></td>      <td rowspan="1" colspan="1"><p>20210968887</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.014592/2021-95</p></td>      <td rowspan="1" colspan="1"><p>Bruna Lopes Cocoletto</p></td>      <td rowspan="1" colspan="1"><p>20201312655</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.014856/2021-19</p></td>      <td rowspan="1" colspan="1"><p>Cassiano Martins Seibert</p></td>      <td rowspan="1" colspan="1"><p>20210831442</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.014868/2021-35</p></td>      <td rowspan="1" colspan="1"><p>Cesar Variani</p></td>      <td rowspan="1" colspan="1"><p>20210235803</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.014758/2021-73</p></td>      <td rowspan="1" colspan="1"><p>Fernando Henrique Rogeri</p></td>      <td rowspan="1" colspan="1"><p>20210520067</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>21066.014786/2021-91</p></td>      <td rowspan="1" colspan="1"><p>Manoel Natalicio Venezian</p></td>      <td rowspan="1" colspan="1"><p>20210868237</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.014802/2021-45 | Alexsandro Jose Favero | 20210968887 | Mais |
+| 2 | 21066.014592/2021-95 | Bruna Lopes Cocoletto | 20201312655 | Tradicional |
+| 3 | 21066.014856/2021-19 | Cassiano Martins Seibert | 20210831442 | Mais |
+| 4 | 21066.014868/2021-35 | Cesar Variani | 20210235803 | Mais |
+| 5 | 21066.014758/2021-73 | Fernando Henrique Rogeri | 20210520067 | Mais |
+| 6 | 21066.014786/2021-91 | Manoel Natalicio Venezian | 20210868237 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

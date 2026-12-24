@@ -39,7 +39,8 @@ O item 22 do Anexo II do Convênio ICMS 52/91 , de 26 de setembro de 1991, passa
 
 "
 
-<table><tr><td>            <p>     22 Tratores agrícolas de rodas, sem esteiras    </p>   </td>   <td>            <p>     8701.90.90    </p>   </td>  </tr></table>
+| 22 Tratores agrícolas de rodas, sem esteiras | 8701.90.90 |
+| --- | --- |
 
 "
 

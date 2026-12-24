@@ -37,4 +37,18 @@ GUSTAVO JOSE DE GUIMARAES E SOUZA
 
 LIMITES PARA EMPENHO DE DESPESAS COM DIÁRIAS, PASSAGENS E OUTROS GASTOS CORRELACIONADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor Total (R$ 1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete da Ministra</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva</p></td>      <td rowspan="1" colspan="1"><p>125.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>212.724</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Orçamento Federal</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Assuntos Internacionais e Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>1.075.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos</p></td>      <td rowspan="1" colspan="1"><p>241.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Articulação Institucional</p></td>      <td rowspan="1" colspan="1"><p>125.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto de Pesquisa Econômica Aplicada - IPEA</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Instituto Brasileiro de Geografia e Estatística - IBGE*</p></td>      <td rowspan="1" colspan="1"><p>10.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>13.328.744</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>* Não considera as despesas realizadas com recursos da ação orçamentária 20U7 - Censos Demográfico, Agropecuário e Geográfico.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Valor Total (R$ 1,00)</td></tr>
+<tr><td>Gabinete da Ministra</td><td>500.000</td></tr>
+<tr><td>Secretaria Executiva</td><td>125.000</td></tr>
+<tr><td>Secretaria Nacional de Planejamento</td><td>212.724</td></tr>
+<tr><td>Secretaria de Orçamento Federal</td><td>50.000</td></tr>
+<tr><td>Secretaria de Assuntos Internacionais e Desenvolvimento</td><td>1.075.000</td></tr>
+<tr><td>Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos</td><td>241.020</td></tr>
+<tr><td>Secretaria de Articulação Institucional</td><td>125.000</td></tr>
+<tr><td>Instituto de Pesquisa Econômica Aplicada - IPEA</td><td>1.000.000</td></tr>
+<tr><td>Fundação Instituto Brasileiro de Geografia e Estatística - IBGE*</td><td>10.000.000</td></tr>
+<tr><td>TOTAL</td><td>13.328.744</td></tr>
+<tr><td colspan="2">* Não considera as despesas realizadas com recursos da ação orçamentária 20U7 - Censos Demográfico, Agropecuário e Geográfico.</td></tr>
+</table>

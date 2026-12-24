@@ -47,8 +47,14 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de</p><p>Habilitação</p></td><td><p>Classificação anterior da Habilitação</p></td><td><p>Nova Classificação</p><p>da Habilitação</p></td><td><p>Valor do acréscimo anual no Teto MAC</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Cód</p></td><td><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>Sertãozinho</p></td><td><p>355170</p></td><td><p>7792115</p></td><td><p>nº 2.127/GM/MS,</p><p>de 24/10/2016</p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>UPA 24h</p><p>Opção VIII</p></td><td><p>R$ 900.000,00</p></td><td><p>25000.177788/2015-67</p></td><td><p>Municipal</p></td><td><p>82.43</p></td><td><p>16451</p></td></tr><tr><td><p>Valor total do impacto anual R$ 900.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de<br>Habilitação | Classificação anterior da Habilitação | Nova Classificação<br>da Habilitação | Valor do acréscimo anual no Teto MAC | NUP-SEI | Gestão | Cód | Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Sertãozinho | 355170 | 7792115 | nº 2.127/GM/MS,<br>de 24/10/2016 | UPA 24h<br>Porte II | UPA 24h<br>Opção VIII | R$ 900.000,00 | 25000.177788/2015-67 | Municipal | 82.43 | 16451 |
+| Valor total do impacto anual R$ 900.000,00 |  |  |  |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Qualificação</p></td><td><p>Classificação anterior da Qualificação</p></td><td><p>Nova Classificação</p><p>Da Qualificação</p></td><td><p>Valor do acréscimo anual no Teto MAC</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Cód</p></td><td><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>Sertãozinho</p></td><td><p>355170</p></td><td><p>7792115</p></td><td><p>nº 2.456/GM/MS,</p><p>de 27/09/2017</p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>UPA 24h Opção VIII</p></td><td><p>R$ 1.500.000,00</p></td><td><p>25000.408396/2017-17</p></td><td><p>Municipal</p></td><td><p>82.03</p></td><td><p>16043</p></td></tr><tr><td></td><td><p>Valor total do Impacto Anual</p></td><td></td><td></td><td></td><td><p>R$ 1.500.000,00</p></td><td></td><td></td><td></td><td></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Qualificação | Classificação anterior da Qualificação | Nova Classificação<br>Da Qualificação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | Cód | Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Sertãozinho | 355170 | 7792115 | nº 2.456/GM/MS,<br>de 27/09/2017 | UPA 24h<br>Porte II | UPA 24h Opção VIII | R$ 1.500.000,00 | 25000.408396/2017-17 | Municipal | 82.03 | 16043 |
+|  | Valor total do Impacto Anual |  |  |  | R$ 1.500.000,00 |  |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57708/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57708"
-sha256_texto: "b3422a124e5c428f2696d23022e79aa0409cc1a3f95df1f7371c91c1c84157b0"
+sha256_texto: "020778490022fd6ac0dbfae3089ae2df15775c8b4c704bf8f7994165888d13cc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 6, de 30 de outubro de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ – RJ, no uso das atribuiçõ
 
 **Artigo 1º** Incluir no Registro de Ajudante de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADEMILSON  			FONTES DE AZEVEDO JUNIOR</p>  		</td>  		<td>  			<p>087.214.767-30</p>  		</td>  		<td>  			<p>10074.721645/2014-83</p>  		</td>  	</tr>  </table>
+| Interessado | CPF | Processo |
+| --- | --- | --- |
+| ADEMILSON FONTES DE AZEVEDO JUNIOR | 087.214.767-30 | 10074.721645/2014-83 |
 
 **Artigo 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

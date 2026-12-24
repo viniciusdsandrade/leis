@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60016/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60016/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60016"
-sha256_texto: "3ec1e4f8db3f678d05dc93ac7dc59b7901fb5f96a99fb24ba854608f9eb89063"
+sha256_texto: "6af8296cc5859748c46dc3044137a57ff97a44f41a29ab71141a5fa8afa2a398"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 60, de 31 de dezembro de 2014
@@ -55,4 +55,15 @@ Número ADE de Publicação no DOU:
 
 Data de Publicação no DOU:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>AGUARDENTE  			COMPOSTA ADOÇADA DA ARCO IRIS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>APERITIVO  			ERVAS AMARGAS ARCO IRIS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>LICOR  			CREME DE CACAU ARCO IRIS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA ARARA DIPLOMATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA ARARA DIPLOMATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA ARARA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA ARARA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA DIPLOMATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA DIPLOMATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0003-18</p>  		</td>  		<td>  			<p>CACHAÇA  			ADOÇADA DIPLOMATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 72.077.514/0003-18 | AGUARDENTE COMPOSTA ADOÇADA DA ARCO IRIS | De 671ml até 1000ml | 2208.90.00 | K |
+| 72.077.514/0003-18 | APERITIVO ERVAS AMARGAS ARCO IRIS | De 671ml até 1000ml | 2208.90.00 | L |
+| 72.077.514/0003-18 | LICOR CREME DE CACAU ARCO IRIS | De 671ml até 1000ml | 2208.70.00 | M |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA ARARA DIPLOMATA | De 376ml até 670ml | 2208.40.00 | E |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA ARARA DIPLOMATA | De 671ml até 1000ml | 2208.40.00 | G |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA ARARA | De 671ml até 1000ml | 2208.40.00 | G |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA ARARA | De 376ml até 670ml | 2208.40.00 | C |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA DIPLOMATA | De 376ml até 670ml | 2208.40.00 | E |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA DIPLOMATA | De 376ml até 670ml | 2208.40.00 | C |
+| 72.077.514/0003-18 | CACHAÇA ADOÇADA DIPLOMATA | De 671ml até 1000ml | 2208.40.00 | G |

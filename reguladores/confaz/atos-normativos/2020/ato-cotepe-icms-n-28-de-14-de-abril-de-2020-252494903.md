@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação encaminhada pelo Comando da Aeronáutica do Minist�
 
 "
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>151</p></td><td><p>EFIX SERVIÇOS AERONÁUTICOS LTDA.</p><p>CNPJ: 06.787.870/0002-10</p><p>IE: 645.854.653.118</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 151 | EFIX SERVIÇOS AERONÁUTICOS LTDA.<br>CNPJ: 06.787.870/0002-10<br>IE: 645.854.653.118 |
 
 ".
 

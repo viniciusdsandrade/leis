@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/37840/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/37840/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "37840"
-sha256_texto: "ee91e37772083fddd29a046e8f81e5a6ea5a4f704745cd6cbcfb79d12f923258"
+sha256_texto: "4f9cfa68d45ad7b8bd6cf74920a140fe3d4cc55ecd1953b8da78876d45f42590"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 5, de 18 de fevereiro de 2003
@@ -25,6 +25,8 @@ O COORDENADOR SUBSTITUTO DE ASSUNTOS TARIFÁRIOS E COMERCIAIS, no uso da compet�
 
 Artigo único. O regime aduaneiro especial de exportação e importação de bens destinados às atividades de pesquisa e de lavra das jazidas de petróleo e de gás natural - REPETRO, instituído pelo Decreto n° 3.161, de 2 de setembro de 1999, com alterações introduzidas pelo Decreto n° 3.663, de 16 de novembro de 2000, aplica-se aos bens a seguir relacionados, por serem adequados à utilização direta nas atividades-fim para aplicação do regime, e por garantirem a operacionalidade de pelo menos um dos bens constantes do anexo único à IN SRF n° 4, de 10 de janeiro de 2001, desde que não se enquadrem na restrição prevista no inciso II do § 2° do art. 2° da referida Instrução Normativa.
 
-<table>   <tr>    <td>    <p><strong>BEM</strong></p>    </td>    <td>    <p><strong>NCM</strong></p>    </td>   </tr>   <tr>    <td>    <p>Tubos    rígidos de aço, próprios para escoamento de petróleo e gás natural e ainda à    injeção de água e outros produtos, podendo ser envolto com revestimento    externo de proteção térmica e contra corrosão, denominado comercialmente de    "dutos rígidos".</p>    </td>    <td>    <p>7304.10.10    ou</p>    <p>7305.1</p>    </td>   </tr>  </table>
+| **BEM** | **NCM** |
+| --- | --- |
+| Tubos rígidos de aço, próprios para escoamento de petróleo e gás natural e ainda à injeção de água e outros produtos, podendo ser envolto com revestimento externo de proteção térmica e contra corrosão, denominado comercialmente de "dutos rígidos". | 7304.10.10 ou<br>7305.1 |
 
 DARIO DA SILVA BRAYNER FILHO

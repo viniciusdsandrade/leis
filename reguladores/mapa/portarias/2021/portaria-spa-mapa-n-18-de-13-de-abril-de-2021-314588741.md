@@ -39,4 +39,32 @@ CÉSAR HALUM
 
 (Safra 2019/2020)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>UF</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Município</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>IBGE</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Canapi</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2701605</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Girau do Ponciano</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2702900</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Olho D'Água das Flores</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2705705</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Ouro Branco</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2706109</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Piranhas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2707107</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Jacaré dos Homens</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2703403</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>AL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Palestina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2706208</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Ibiassucê</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2912004</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Pindaí</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2924504</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Itatira</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2306603</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Marco</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2307809</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Massapê</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2308005</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Moraújo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2308807</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>MG</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Itacambira</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3132008</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PB</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Araruna</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2501005</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PB</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Cacimba de Dentro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2503506</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Betânia</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2601805</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Petrolândia</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2611002</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Itaíba</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2607505</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Lajedo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2608800</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Manari</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2609154</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Serra Talhada</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2613909</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Aquidabã</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2800209</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Gararu</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2802403</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Itabi</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2803104</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Poço Redondo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2805406</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Porto da Folha</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2805604</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AL | Canapi | 2701605 |
+| AL | Girau do Ponciano | 2702900 |
+| AL | Olho D'Água das Flores | 2705705 |
+| AL | Ouro Branco | 2706109 |
+| AL | Piranhas | 2707107 |
+| AL | Jacaré dos Homens | 2703403 |
+| AL | Palestina | 2706208 |
+| BA | Ibiassucê | 2912004 |
+| BA | Pindaí | 2924504 |
+| CE | Itatira | 2306603 |
+| CE | Marco | 2307809 |
+| CE | Massapê | 2308005 |
+| CE | Moraújo | 2308807 |
+| MG | Itacambira | 3132008 |
+| PB | Araruna | 2501005 |
+| PB | Cacimba de Dentro | 2503506 |
+| PE | Betânia | 2601805 |
+| PE | Petrolândia | 2611002 |
+| PE | Itaíba | 2607505 |
+| PE | Lajedo | 2608800 |
+| PE | Manari | 2609154 |
+| PE | Serra Talhada | 2613909 |
+| SE | Aquidabã | 2800209 |
+| SE | Gararu | 2802403 |
+| SE | Itabi | 2803104 |
+| SE | Poço Redondo | 2805406 |
+| SE | Porto da Folha | 2805604 |

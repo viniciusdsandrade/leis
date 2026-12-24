@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59485"
-sha256_texto: "bce1e9cf3aa8fdf631f64fa1f0db6bc692b7a6d8073579a4896a0830beac0997"
+sha256_texto: "11cede7a799a5e404f982ac12ada1fa432da81cacbccf2e0cae15e8395e9ac69"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo RFB nº 7, de 17 de dezembro de 2014
@@ -37,12 +37,21 @@ CARLOS ALBERTO FREITAS BARRETO
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Código  			TIPI</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8418.69.40</p>  		</td>  		<td>  			<p>Grupos  			frigoríficos de compressão com capacidade inferior  			ou igual a 30.000 frigorias/hora</p>  		</td>  	</tr>  </table>
+| Código TIPI | DESCRIÇÃO |
+| --- | --- |
+| 8418.69.40 | Grupos frigoríficos de compressão com capacidade inferior ou igual a 30.000 frigorias/hora |
 
 ## ANEXO II
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NCM</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  		<td>  			<p>Alíquota  			(%)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>0801.11.00</p>  		</td>  		<td>  			<p>-  			- Dessecados</p>  		</td>  		<td>  			<p>NT</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2601.12</p>  		</td>  		<td>  			<p>-  			- Aglomerados</p>  		</td>  		<td>  			<p>NT</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2601.12.10</p>  		</td>  		<td>  			<p>Aglomerados  			por processo de peletização, de diâmetro  			superior ou igual a 8mm e inferior ou igual a 18mm</p>  		</td>  		<td>  			<p>NT</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2601.12.90</p>  		</td>  		<td>  			<p>Outros</p>  		</td>  		<td>  			<p>NT</p>  		</td>  	</tr>  </table>
+| NCM | DESCRIÇÃO | Alíquota (%) |
+| --- | --- | --- |
+| 0801.11.00 | - - Dessecados | NT |
+| 2601.12 | - - Aglomerados | NT |
+| 2601.12.10 | Aglomerados por processo de peletização, de diâmetro superior ou igual a 8mm e inferior ou igual a 18mm | NT |
+| 2601.12.90 | Outros | NT |
 
 ## ANEXO III
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NCM</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  		<td>  			<p>Alíquota  			(%)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>0801.11.00</p>  		</td>  		<td>  			<p>Ex  			01 - Acondicionados em embalagens de apresentação</p>  		</td>  		<td>  			<p>0</p>  		</td>  	</tr>  </table>
+| NCM | DESCRIÇÃO | Alíquota (%) |
+| --- | --- | --- |
+| 0801.11.00 | Ex 01 - Acondicionados em embalagens de apresentação | 0 |

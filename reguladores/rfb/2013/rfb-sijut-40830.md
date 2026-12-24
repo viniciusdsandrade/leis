@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40830/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40830/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40830"
-sha256_texto: "6c098f88905adac552a3dd49a50f1e31c6c1efee374b24e44648feb6d8f4e80f"
+sha256_texto: "284e39012e45b5387ee5fe86bdea00de3911aab8023db5db16c4f03441e34aa4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 45, de 3 de abril de 2013
@@ -45,4 +45,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.385.963/0001-86</p>    </td>   </tr>   <tr>    <td>    <p>03.957.356/0001-06</p>    </td>   </tr>  </table>
+02.385.963/0001-86
+
+03.957.356/0001-06

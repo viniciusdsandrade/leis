@@ -29,25 +29,596 @@ O**COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR**, com base no 
 
 "ANEXO I - BENS ELEGÍVEIS E PRAZOS MÁXIMOS DE FINANCIAMENTO E EQUALIZAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Prazo Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0102</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0105.11.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0504.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0511.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0511.91.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0511.99.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0511.99.20</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09, exceto 0901.1</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0901.21.00 e 0901.22.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12, exceto 1201</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1704</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1806, exceto 1806.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22, exceto 2207.10 e 2207.20.1</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2401.20</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2402.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2403.1</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2404.12</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2404.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2710</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2711</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2712</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2713</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30, exceto 3001</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40, exceto 4003.00 e 4004.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4302</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4303</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4503</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4504.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6702</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6704</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70, exceto 7001.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7103.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7104.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7113</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7114</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7115</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7116</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7117</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7118</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73, exceto 7302 a 7306, 7308, 7309.00, 7310.10, 7311.00, 7321 e 7322</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7302</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7303.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7304.1</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7304.2 a 7304.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7305, exceto 7305.1</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7305.1</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7306.1</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7306.2 a 7306.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.10</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.20</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.30</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.40</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.90.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.90.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7309.00</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7310.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7311.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7321, exceto 7321.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7321.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7322</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74, exceto 7401 a 7407 e 7411</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7411</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7505</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7506</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7507</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7508</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76, exceto 7601 a 7603, 7608, 7611.00, 7612 e 7613.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7608</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7611.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7612</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7613.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7804</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7806.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7904.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7905.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7907.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8003.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8007.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8101.96.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8101.99</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8102.95.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8102.96.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8102.99.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8103.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8104.90.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8105.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8106</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8108.90.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8109.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8110.90.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8111.00.20</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8111.00.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8112.19.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8112.29.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8112.39.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8112.49.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8112.59.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8112.99.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8113.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83, exceto 8303.00 e 8307.10.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8303.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8307.10.10</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8401, exceto 8401.30</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8401.30</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8402, exceto 8402.90</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8402.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8403, exceto 8403.90</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8403.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8404, exceto 8404.90</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8404.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8405, exceto 8405.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8405.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8406, exceto 8406.90</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8406.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8407</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8408</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8409</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8410.1</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8410.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8411, exceto 8411.9</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8411.9</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412, exceto 8412.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413, exceto 8413.9</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414, exceto 8414.20, 8414.51, 8414.60 e 8414.90</p></td>      <td rowspan="1" colspan="1"><p>48 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.20</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.51</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.60</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.90, exceto 8414.90.40</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.90.40</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8415, exceto 8415.81.90 e 8415.82.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8415.81.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8415.82.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8416, exceto 8416.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8416.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8417, exceto 8417.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>    </tbody>   </table>
+| NCM | Prazo Máximo |
+| --- | --- |
+| 0102 | 6 meses |
+| 0105.11.10 | 6 meses |
+| 02 | 6 meses |
+| 03 | 6 meses |
+| 04 | 6 meses |
+| 0504.00 | 6 meses |
+| 0511.10 | 6 meses |
+| 0511.91.10 | 6 meses |
+| 0511.99.10 | 6 meses |
+| 0511.99.20 | 6 meses |
+| 06 | 6 meses |
+| 07 | 6 meses |
+| 08 | 6 meses |
+| 09, exceto 0901.1 | 6 meses |
+| 0901.21.00 e 0901.22.00 | 6 meses |
+| 10 | 6 meses |
+| 11 | 6 meses |
+| 12, exceto 1201 | 6 meses |
+| 13 | 6 meses |
+| 15 | 6 meses |
+| 16 | 6 meses |
+| 1704 | 6 meses |
+| 1806, exceto 1806.10 | 6 meses |
+| 19 | 6 meses |
+| 20 | 6 meses |
+| 21 | 6 meses |
+| 22, exceto 2207.10 e 2207.20.1 | 6 meses |
+| 23 | 6 meses |
+| 2401.20 | 6 meses |
+| 2402.10 | 6 meses |
+| 2403.1 | 6 meses |
+| 2404.12 | 6 meses |
+| 2404.9 | 6 meses |
+| 2710 | 6 meses |
+| 2711 | 6 meses |
+| 2712 | 6 meses |
+| 2713 | 6 meses |
+| 28 | 6 meses |
+| 29 | 6 meses |
+| 30, exceto 3001 | 6 meses |
+| 31 | 6 meses |
+| 32 | 6 meses |
+| 33 | 6 meses |
+| 34 | 6 meses |
+| 35 | 6 meses |
+| 36 | 6 meses |
+| 37 | 6 meses |
+| 38 | 6 meses |
+| 39 | 6 meses |
+| 40, exceto 4003.00 e 4004.00 | 6 meses |
+| 41 | 12 meses |
+| 42 | 12 meses |
+| 4302 | 6 meses |
+| 4303 | 6 meses |
+| 44 | 12 meses |
+| 4503 | 6 meses |
+| 4504.90 | 6 meses |
+| 46 | 6 meses |
+| 47 | 6 meses |
+| 48 | 6 meses |
+| 49 | 6 meses |
+| 50 | 12 meses |
+| 51 | 12 meses |
+| 52 | 12 meses |
+| 53 | 12 meses |
+| 54 | 12 meses |
+| 55 | 12 meses |
+| 56 | 12 meses |
+| 57 | 12 meses |
+| 58 | 12 meses |
+| 59 | 12 meses |
+| 60 | 12 meses |
+| 61 | 12 meses |
+| 62 | 12 meses |
+| 63 | 12 meses |
+| 64 | 12 meses |
+| 65 | 6 meses |
+| 66 | 6 meses |
+| 6702 | 6 meses |
+| 6704 | 6 meses |
+| 68 | 12 meses |
+| 69 | 6 meses |
+| 70, exceto 7001.00 | 6 meses |
+| 7103.9 | 6 meses |
+| 7104.9 | 6 meses |
+| 7113 | 6 meses |
+| 7114 | 6 meses |
+| 7115 | 6 meses |
+| 7116 | 6 meses |
+| 7117 | 6 meses |
+| 7118 | 6 meses |
+| 72 | 6 meses |
+| 73, exceto 7302 a 7306, 7308, 7309.00, 7310.10, 7311.00, 7321 e 7322 | 6 meses |
+| 7302 | 18 meses |
+| 7303.00 | 18 meses |
+| 7304.1 | 96 meses |
+| 7304.2 a 7304.9 | 18 meses |
+| 7305, exceto 7305.1 | 18 meses |
+| 7305.1 | 96 meses |
+| 7306.1 | 96 meses |
+| 7306.2 a 7306.9 | 18 meses |
+| 7308.10 | 72 meses |
+| 7308.20 | 60 meses |
+| 7308.30 | 6 meses |
+| 7308.40 | 6 meses |
+| 7308.90.10 | 6 meses |
+| 7308.90.90 | 24 meses |
+| 7309.00 | 24 meses |
+| 7310.10 | 9 meses |
+| 7311.00 | 18 meses |
+| 7321, exceto 7321.90 | 12 meses |
+| 7321.90 | 6 meses |
+| 7322 | 12 meses |
+| 74, exceto 7401 a 7407 e 7411 | 6 meses |
+| 7411 | 18 meses |
+| 7505 | 6 meses |
+| 7506 | 6 meses |
+| 7507 | 6 meses |
+| 7508 | 6 meses |
+| 76, exceto 7601 a 7603, 7608, 7611.00, 7612 e 7613.00 | 6 meses |
+| 7608 | 18 meses |
+| 7611.00 | 18 meses |
+| 7612 | 9 meses |
+| 7613.00 | 18 meses |
+| 7804 | 6 meses |
+| 7806.00 | 6 meses |
+| 7904.00 | 6 meses |
+| 7905.00 | 6 meses |
+| 7907.00 | 6 meses |
+| 8003.00 | 6 meses |
+| 8007.00 | 6 meses |
+| 8101.96.00 | 6 meses |
+| 8101.99 | 6 meses |
+| 8102.95.00 | 6 meses |
+| 8102.96.00 | 6 meses |
+| 8102.99.00 | 6 meses |
+| 8103.9 | 6 meses |
+| 8104.90.00 | 6 meses |
+| 8105.90 | 6 meses |
+| 8106 | 6 meses |
+| 8108.90.00 | 6 meses |
+| 8109.9 | 6 meses |
+| 8110.90.00 | 6 meses |
+| 8111.00.20 | 6 meses |
+| 8111.00.90 | 6 meses |
+| 8112.19.00 | 6 meses |
+| 8112.29.00 | 6 meses |
+| 8112.39.00 | 6 meses |
+| 8112.49.00 | 6 meses |
+| 8112.59.00 | 6 meses |
+| 8112.99.00 | 6 meses |
+| 8113.00 | 6 meses |
+| 82 | 12 meses |
+| 83, exceto 8303.00 e 8307.10.10 | 6 meses |
+| 8303.00 | 18 meses |
+| 8307.10.10 | 36 meses |
+| 8401, exceto 8401.30 | 72 meses |
+| 8401.30 | 18 meses |
+| 8402, exceto 8402.90 | 72 meses |
+| 8402.90 | 18 meses |
+| 8403, exceto 8403.90 | 72 meses |
+| 8403.90 | 18 meses |
+| 8404, exceto 8404.90 | 72 meses |
+| 8404.90 | 18 meses |
+| 8405, exceto 8405.90 | 60 meses |
+| 8405.90 | 18 meses |
+| 8406, exceto 8406.90 | 96 meses |
+| 8406.90 | 24 meses |
+| 8407 | 18 meses |
+| 8408 | 18 meses |
+| 8409 | 6 meses |
+| 8410.1 | 120 meses |
+| 8410.90 | 24 meses |
+| 8411, exceto 8411.9 | 84 meses |
+| 8411.9 | 24 meses |
+| 8412, exceto 8412.90 | 18 meses |
+| 8412.90 | 6 meses |
+| 8413, exceto 8413.9 | 60 meses |
+| 8413.9 | 18 meses |
+| 8414, exceto 8414.20, 8414.51, 8414.60 e 8414.90 | 48 meses |
+| 8414.20 | 6 meses |
+| 8414.51 | 9 meses |
+| 8414.60 | 9 meses |
+| 8414.90, exceto 8414.90.40 | 9 meses |
+| 8414.90.40 | 12 meses |
+| 8415, exceto 8415.81.90 e 8415.82.90 | 18 meses |
+| 8415.81.90 | 36 meses |
+| 8415.82.90 | 36 meses |
+| 8416, exceto 8416.90 | 36 meses |
+| 8416.90 | 12 meses |
+| 8417, exceto 8417.90 | 36 meses |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8417.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8418, exceto 8418.10, 8418.2 e 8418.9</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8418.10</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8418.2</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8418.9</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419, exceto 8419.1 e 8419.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.1</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8420.10</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8420.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421, exceto 8421.9</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.9</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422, exceto 8422.11 e 8422.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.11</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423, exceto 8423.10, 8423.81 e 8423.90.2</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.81</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.90.2</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424, exceto 8424.10 e 8424.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425, exceto 8425.19.10 e 8425.49</p></td>      <td rowspan="1" colspan="1"><p>48 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425.19.10</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425.49</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8426</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8427</p></td>      <td rowspan="1" colspan="1"><p>48 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428</p></td>      <td rowspan="1" colspan="1"><p>48 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8429</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8430</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8431</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8432, exceto 8432.80</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8432.80</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8433, exceto 8433.1 e 8433.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8433.1</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8433.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8434, exceto 8434.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8434.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8435, exceto 8435.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8435.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8436, exceto 8436.9</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8436.9</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8437, exceto 8437.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8437.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438, exceto 8438.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8439, exceto 8439.9</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8439.9</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8440, exceto 8440.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8440.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8441, exceto 8441.90</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8441.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8442, exceto 8442.40 e 8442.50</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8442.40</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8442.50</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443, exceto 8443.9</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.9</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8444.00</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8445</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8446</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8447</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8448, exceto 8448.1</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8448.1</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8449.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8450, exceto 8450.1 e 8450.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8450.1</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8450.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8451, exceto 8451.21 e 8451.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8451.21</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8451.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.10</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.2</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.30</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.90, exceto 8452.90.20</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.90.20</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8453, exceto 8453.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8453.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8454, exceto 8454.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8454.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8455, exceto 8455.90</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8455.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8457</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8458</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8459</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8461</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8464</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8466</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8467, exceto 8467.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8467.9</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8468, exceto 8468.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8468.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8470</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8471</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8472</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8473</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8474, exceto 8474.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8474.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8475, exceto 8475.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8475.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8476, exceto 8476.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8476.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477, exceto 8477.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8478, exceto 8478.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8478.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479, exceto 8479.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8480</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481, exceto 8481.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8482</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8483</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8484</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.10.00</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.20.00</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.30.00</p></td>      <td rowspan="1" colspan="1"><p>48 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.80.00</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.90.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8486.20.00</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8487</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501, exceto 8501.10, 8501.20, 8501.31, 8501.40, 8501.64 e 8501.71</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.20</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.31</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.40</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.64</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.71</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>    </tbody>   </table>
+| 8417.90 | 12 meses |
+| --- | --- |
+| 8418, exceto 8418.10, 8418.2 e 8418.9 | 36 meses |
+| 8418.10 | 18 meses |
+| 8418.2 | 12 meses |
+| 8418.9 | 12 meses |
+| 8419, exceto 8419.1 e 8419.90 | 36 meses |
+| 8419.1 | 18 meses |
+| 8419.90 | 12 meses |
+| 8420.10 | 72 meses |
+| 8420.9 | 18 meses |
+| 8421, exceto 8421.9 | 36 meses |
+| 8421.9 | 12 meses |
+| 8422, exceto 8422.11 e 8422.90 | 36 meses |
+| 8422.11 | 12 meses |
+| 8422.90 | 12 meses |
+| 8423, exceto 8423.10, 8423.81 e 8423.90.2 | 36 meses |
+| 8423.10 | 9 meses |
+| 8423.81 | 9 meses |
+| 8423.90.2 | 12 meses |
+| 8424, exceto 8424.10 e 8424.90 | 36 meses |
+| 8424.10 | 9 meses |
+| 8424.90 | 12 meses |
+| 8425, exceto 8425.19.10 e 8425.49 | 48 meses |
+| 8425.19.10 | 12 meses |
+| 8425.49 | 9 meses |
+| 8426 | 72 meses |
+| 8427 | 48 meses |
+| 8428 | 48 meses |
+| 8429 | 84 meses |
+| 8430 | 84 meses |
+| 8431 | 12 meses |
+| 8432, exceto 8432.80 | 18 meses |
+| 8432.80 | 36 meses |
+| 8433, exceto 8433.1 e 8433.90 | 60 meses |
+| 8433.1 | 12 meses |
+| 8433.90 | 12 meses |
+| 8434, exceto 8434.90 | 60 meses |
+| 8434.90 | 12 meses |
+| 8435, exceto 8435.90 | 36 meses |
+| 8435.90 | 12 meses |
+| 8436, exceto 8436.9 | 60 meses |
+| 8436.9 | 12 meses |
+| 8437, exceto 8437.90 | 36 meses |
+| 8437.90 | 12 meses |
+| 8438, exceto 8438.90 | 60 meses |
+| 8438.90 | 12 meses |
+| 8439, exceto 8439.9 | 120 meses |
+| 8439.9 | 24 meses |
+| 8440, exceto 8440.90 | 36 meses |
+| 8440.90 | 12 meses |
+| 8441, exceto 8441.90 | 120 meses |
+| 8441.90 | 18 meses |
+| 8442, exceto 8442.40 e 8442.50 | 36 meses |
+| 8442.40 | 12 meses |
+| 8442.50 | 12 meses |
+| 8443, exceto 8443.9 | 60 meses |
+| 8443.9 | 12 meses |
+| 8444.00 | 36 meses |
+| 8445 | 36 meses |
+| 8446 | 36 meses |
+| 8447 | 36 meses |
+| 8448, exceto 8448.1 | 12 meses |
+| 8448.1 | 36 meses |
+| 8449.00 | 12 meses |
+| 8450, exceto 8450.1 e 8450.90 | 36 meses |
+| 8450.1 | 12 meses |
+| 8450.90 | 9 meses |
+| 8451, exceto 8451.21 e 8451.90 | 36 meses |
+| 8451.21 | 12 meses |
+| 8451.90 | 9 meses |
+| 8452.10 | 12 meses |
+| 8452.2 | 36 meses |
+| 8452.30 | 6 meses |
+| 8452.90, exceto 8452.90.20 | 12 meses |
+| 8452.90.20 | 9 meses |
+| 8453, exceto 8453.90 | 36 meses |
+| 8453.90 | 12 meses |
+| 8454, exceto 8454.90 | 36 meses |
+| 8454.90 | 12 meses |
+| 8455, exceto 8455.90 | 72 meses |
+| 8455.90 | 18 meses |
+| 8456 | 60 meses |
+| 8457 | 72 meses |
+| 8458 | 36 meses |
+| 8459 | 36 meses |
+| 8460 | 36 meses |
+| 8461 | 36 meses |
+| 8462 | 84 meses |
+| 8463 | 72 meses |
+| 8464 | 72 meses |
+| 8465 | 60 meses |
+| 8466 | 18 meses |
+| 8467, exceto 8467.9 | 18 meses |
+| 8467.9 | 9 meses |
+| 8468, exceto 8468.90 | 24 meses |
+| 8468.90 | 9 meses |
+| 8470 | 12 meses |
+| 8471 | 36 meses |
+| 8472 | 12 meses |
+| 8473 | 9 meses |
+| 8474, exceto 8474.90 | 60 meses |
+| 8474.90 | 12 meses |
+| 8475, exceto 8475.90 | 36 meses |
+| 8475.90 | 12 meses |
+| 8476, exceto 8476.90 | 18 meses |
+| 8476.90 | 9 meses |
+| 8477, exceto 8477.90 | 60 meses |
+| 8477.90 | 12 meses |
+| 8478, exceto 8478.90 | 36 meses |
+| 8478.90 | 12 meses |
+| 8479, exceto 8479.90 | 60 meses |
+| 8479.90 | 12 meses |
+| 8480 | 36 meses |
+| 8481, exceto 8481.90 | 36 meses |
+| 8481.90 | 12 meses |
+| 8482 | 9 meses |
+| 8483 | 12 meses |
+| 8484 | 6 meses |
+| 8485.10.00 | 72 meses |
+| 8485.20.00 | 60 meses |
+| 8485.30.00 | 48 meses |
+| 8485.80.00 | 60 meses |
+| 8485.90.00 | 12 meses |
+| 8486.20.00 | 36 meses |
+| 8487 | 6 meses |
+| 8501, exceto 8501.10, 8501.20, 8501.31, 8501.40, 8501.64 e 8501.71 | 36 meses |
+| 8501.10 | 9 meses |
+| 8501.20 | 9 meses |
+| 8501.31 | 24 meses |
+| 8501.40 | 24 meses |
+| 8501.64 | 120 meses |
+| 8501.71 | 24 meses |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8502, exceto 8502.31.00</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8502.31.00</p></td>      <td rowspan="1" colspan="1"><p>180 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8503.00</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504, exceto 8504.10, 8504.22, 8504.23, 8504.31, 8504.32, 8504.34, 8504.40.10 e 8504.90</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.22</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.23</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.31</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.32</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.34</p></td>      <td rowspan="1" colspan="1"><p>72 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.40.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8505, exceto 8505.90.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8505.90.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8506</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8507, exceto 8507.10 e 8507.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8507.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8507.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8508</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8509</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8510</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8511</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8512</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8513</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8514, exceto 8514.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8514.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8515, exceto 8515.1 e 8515.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8515.1</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8515.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8516</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517, exceto 8717.13.00, 8717.14.31, 8517.62.1, 8517.62.2, 8517.62.3, 8517.62.4, 8517.62.5, 8517.62.9 e 8517.69.00</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.13.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.14.31</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.1</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.2</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.3</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.4</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.5, exceto 8517.62.56</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.56</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.69.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8518</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8519</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8521</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8522</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523, exceto 8523.52</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.10</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8524.11.00</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8524.9</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8525.50.29</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8525.8</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8526, exceto 8526.92</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8526.92</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8527</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8528</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8529, exceto 8529.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8529.10</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8530, exceto 8530.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8530.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8531, exceto 8531.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8531.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8532, exceto 8532.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8532.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8533, exceto 8533.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8533.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8534.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8535, exceto 8535.10</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8535.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8536, exceto 8536.10 e 8536.6</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8536.10</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8536.6</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8537</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8538</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8539, exceto 8539.52</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8539.52</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8540, exceto 8540.9</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8540.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8541</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8542, exceto 8542.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8542.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8543, exceto 8543.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8543.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8544</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8545</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8546</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8547</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8548</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8549.1</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8601</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8602</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8603</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8604.00</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8605.00</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8606</p></td>      <td rowspan="1" colspan="1"><p>96 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8607</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8608.00</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8609.00</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8701</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8702</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8703</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.10</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.21</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.22</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.23</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.31</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.32</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.41</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.42</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.43</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.51</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.52</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.60</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8704.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8705</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8706.00</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8707, exceto 8707.10</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8707.10</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708, exceto 8708.40</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.40</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8709, exceto 8709.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8709.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8710.00</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8711, exceto 8711.10, 8711.20, 8711.60, e 87.11.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8711.10</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8711.20</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8711.60</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8711.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8712.00</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8713</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8714</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8715.00</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8716, exceto 8716.80 e 8716.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8716.80</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8716.90</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8801</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8802, exceto 8802.11 e 8802.20</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8802.11</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8802.20</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8804.00</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8805</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8806, exceto 8806.1</p></td>      <td rowspan="1" colspan="1"><p>48 meses</p></td>     </tr>    </tbody>   </table>
+| 8502, exceto 8502.31.00 | 36 meses |
+| --- | --- |
+| 8502.31.00 | 180 meses |
+| 8503.00 | 9 meses |
+| 8504, exceto 8504.10, 8504.22, 8504.23, 8504.31, 8504.32, 8504.34, 8504.40.10 e 8504.90 | 84 meses |
+| 8504.10 | 9 meses |
+| 8504.22 | 96 meses |
+| 8504.23 | 96 meses |
+| 8504.31 | 9 meses |
+| 8504.32 | 9 meses |
+| 8504.34 | 72 meses |
+| 8504.40.10 | 9 meses |
+| 8504.90 | 9 meses |
+| 8505, exceto 8505.90.90 | 24 meses |
+| 8505.90.90 | 12 meses |
+| 8506 | 6 meses |
+| 8507, exceto 8507.10 e 8507.90 | 12 meses |
+| 8507.10 | 9 meses |
+| 8507.90 | 6 meses |
+| 8508 | 9 meses |
+| 8509 | 9 meses |
+| 8510 | 9 meses |
+| 8511 | 9 meses |
+| 8512 | 9 meses |
+| 8513 | 9 meses |
+| 8514, exceto 8514.90 | 36 meses |
+| 8514.90 | 12 meses |
+| 8515, exceto 8515.1 e 8515.90 | 60 meses |
+| 8515.1 | 9 meses |
+| 8515.90 | 9 meses |
+| 8516 | 9 meses |
+| 8517, exceto 8717.13.00, 8717.14.31, 8517.62.1, 8517.62.2, 8517.62.3, 8517.62.4, 8517.62.5, 8517.62.9 e 8517.69.00 | 9 meses |
+| 8517.13.00 | 12 meses |
+| 8517.14.31 | 12 meses |
+| 8517.62.1 | 18 meses |
+| 8517.62.2 | 120 meses |
+| 8517.62.3 | 120 meses |
+| 8517.62.4 | 120 meses |
+| 8517.62.5, exceto 8517.62.56 | 18 meses |
+| 8517.62.56 | 9 meses |
+| 8517.62.9 | 18 meses |
+| 8517.69.00 | 18 meses |
+| 8518 | 12 meses |
+| 8519 | 12 meses |
+| 8521 | 12 meses |
+| 8522 | 6 meses |
+| 8523, exceto 8523.52 | 6 meses |
+| 8523.52.10 | 36 meses |
+| 8523.52.90 | 9 meses |
+| 8524.11.00 | 9 meses |
+| 8524.9 | 9 meses |
+| 8525.50.29 | 24 meses |
+| 8525.8 | 12 meses |
+| 8526, exceto 8526.92 | 60 meses |
+| 8526.92 | 12 meses |
+| 8527 | 18 meses |
+| 8528 | 18 meses |
+| 8529, exceto 8529.10 | 6 meses |
+| 8529.10 | 18 meses |
+| 8530, exceto 8530.90 | 36 meses |
+| 8530.90 | 12 meses |
+| 8531, exceto 8531.90 | 9 meses |
+| 8531.90 | 6 meses |
+| 8532, exceto 8532.90 | 9 meses |
+| 8532.90 | 6 meses |
+| 8533, exceto 8533.90 | 9 meses |
+| 8533.90 | 6 meses |
+| 8534.00 | 12 meses |
+| 8535, exceto 8535.10 | 36 meses |
+| 8535.10 | 9 meses |
+| 8536, exceto 8536.10 e 8536.6 | 18 meses |
+| 8536.10 | 6 meses |
+| 8536.6 | 6 meses |
+| 8537 | 60 meses |
+| 8538 | 9 meses |
+| 8539, exceto 8539.52 | 6 meses |
+| 8539.52 | 36 meses |
+| 8540, exceto 8540.9 | 12 meses |
+| 8540.9 | 6 meses |
+| 8541 | 6 meses |
+| 8542, exceto 8542.90 | 9 meses |
+| 8542.90 | 6 meses |
+| 8543, exceto 8543.90 | 36 meses |
+| 8543.90 | 9 meses |
+| 8544 | 12 meses |
+| 8545 | 6 meses |
+| 8546 | 12 meses |
+| 8547 | 6 meses |
+| 8548 | 6 meses |
+| 8549.1 | 6 meses |
+| 8601 | 96 meses |
+| 8602 | 96 meses |
+| 8603 | 96 meses |
+| 8604.00 | 96 meses |
+| 8605.00 | 96 meses |
+| 8606 | 96 meses |
+| 8607 | 36 meses |
+| 8608.00 | 24 meses |
+| 8609.00 | 24 meses |
+| 8701 | 60 meses |
+| 8702 | 24 meses |
+| 8703 | 24 meses |
+| 8704.10 | 36 meses |
+| 8704.21 | 24 meses |
+| 8704.22 | 60 meses |
+| 8704.23 | 60 meses |
+| 8704.31 | 24 meses |
+| 8704.32 | 36 meses |
+| 8704.41 | 24 meses |
+| 8704.42 | 60 meses |
+| 8704.43 | 60 meses |
+| 8704.51 | 24 meses |
+| 8704.52 | 36 meses |
+| 8704.60 | 24 meses |
+| 8704.90 | 24 meses |
+| 8705 | 60 meses |
+| 8706.00 | 60 meses |
+| 8707, exceto 8707.10 | 60 meses |
+| 8707.10 | 18 meses |
+| 8708, exceto 8708.40 | 12 meses |
+| 8708.40 | 18 meses |
+| 8709, exceto 8709.90 | 24 meses |
+| 8709.90 | 18 meses |
+| 8710.00 | 24 meses |
+| 8711, exceto 8711.10, 8711.20, 8711.60, e 87.11.90 | 18 meses |
+| 8711.10 | 9 meses |
+| 8711.20 | 9 meses |
+| 8711.60 | 9 meses |
+| 8711.90 | 9 meses |
+| 8712.00 | 7 meses |
+| 8713 | 7 meses |
+| 8714 | 6 meses |
+| 8715.00 | 7 meses |
+| 8716, exceto 8716.80 e 8716.90 | 24 meses |
+| 8716.80 | 7 meses |
+| 8716.90 | 7 meses |
+| 8801 | 24 meses |
+| 8802, exceto 8802.11 e 8802.20 | 144 meses |
+| 8802.11 | 84 meses |
+| 8802.20 | 84 meses |
+| 8804.00 | 9 meses |
+| 8805 | 60 meses |
+| 8806, exceto 8806.1 | 48 meses |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8806.1</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8807, exceto 8870.90</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8807.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8901</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8902.00</p></td>      <td rowspan="1" colspan="1"><p>84 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8903.1</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8903.2</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8903.3</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8903.9</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8904.00</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8905</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8906</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8907</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8908.00</p></td>      <td rowspan="1" colspan="1"><p>144 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001, exceto 9001.10</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001.10</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9002</p></td>      <td rowspan="1" colspan="1"><p>7 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9003</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9004</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9005, exceto 9005.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9005.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9006, exceto 9006.59.30</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9006.59.30</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9007, exceto 9007.9</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9007.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9008, exceto 9008.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9008.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9010, exceto 9010.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9010.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9011, exceto 9011.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9011.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9012, exceto 9012.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9012.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9013, exceto 9013.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9013.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9014, exceto 9014.90</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9014.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9015, exceto 9015.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9015.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9016.00</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9017, exceto 9017.10 e 9017.30</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9017.10</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9017.30</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018, exceto 9018.20, 9018.3 e 9018.4</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.20</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.3</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.4, exceto 9018.49.1 e 9018.49.20</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.49.1</p></td>      <td rowspan="1" colspan="1"><p>8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.49.20</p></td>      <td rowspan="1" colspan="1"><p>8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9019</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9020.00</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9021</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9022</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9023.00</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9024, exceto 9024.90</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9024.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9025, exceto 9025.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9025.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9026, exceto 9026.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9026.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027, exceto 9027.90.9</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027.90.9</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9028, exceto 9028.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9028.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9029, exceto 9029.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9029.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9030, exceto 9030.90</p></td>      <td rowspan="1" colspan="1"><p>18 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9030.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031, exceto 9031.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032, exceto 9032.90</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9033.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92, exceto 9209</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9209</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93, exceto 9305, 9306 e 9307.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9305</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9306, exceto 9306.90</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9306.90</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9307.00</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94, exceto 9406</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9406</p></td>      <td rowspan="1" colspan="1"><p>60 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>9 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>     </tr>    </tbody>   </table>
+| 8806.1 | 144 meses |
+| --- | --- |
+| 8807, exceto 8870.90 | 60 meses |
+| 8807.90 | 12 meses |
+| 8901 | 144 meses |
+| 8902.00 | 84 meses |
+| 8903.1 | 9 meses |
+| 8903.2 | 24 meses |
+| 8903.3 | 24 meses |
+| 8903.9 | 9 meses |
+| 8904.00 | 144 meses |
+| 8905 | 144 meses |
+| 8906 | 144 meses |
+| 8907 | 18 meses |
+| 8908.00 | 144 meses |
+| 9001, exceto 9001.10 | 7 meses |
+| 9001.10 | 18 meses |
+| 9002 | 7 meses |
+| 9003 | 6 meses |
+| 9004 | 9 meses |
+| 9005, exceto 9005.90 | 9 meses |
+| 9005.90 | 6 meses |
+| 9006, exceto 9006.59.30 | 9 meses |
+| 9006.59.30 | 36 meses |
+| 9007, exceto 9007.9 | 12 meses |
+| 9007.9 | 6 meses |
+| 9008, exceto 9008.90 | 18 meses |
+| 9008.90 | 6 meses |
+| 9010, exceto 9010.90 | 9 meses |
+| 9010.90 | 6 meses |
+| 9011, exceto 9011.90 | 36 meses |
+| 9011.90 | 12 meses |
+| 9012, exceto 9012.90 | 9 meses |
+| 9012.90 | 6 meses |
+| 9013, exceto 9013.90 | 9 meses |
+| 9013.90 | 6 meses |
+| 9014, exceto 9014.90 | 9 meses |
+| 9014.90 | 6 meses |
+| 9015, exceto 9015.90 | 18 meses |
+| 9015.90 | 6 meses |
+| 9016.00 | 18 meses |
+| 9017, exceto 9017.10 e 9017.30 | 6 meses |
+| 9017.10 | 18 meses |
+| 9017.30 | 18 meses |
+| 9018, exceto 9018.20, 9018.3 e 9018.4 | 36 meses |
+| 9018.20 | 18 meses |
+| 9018.3 | 9 meses |
+| 9018.4, exceto 9018.49.1 e 9018.49.20 | 24 meses |
+| 9018.49.1 | 8 meses |
+| 9018.49.20 | 8 meses |
+| 9019 | 24 meses |
+| 9020.00 | 24 meses |
+| 9021 | 12 meses |
+| 9022 | 36 meses |
+| 9023.00 | 9 meses |
+| 9024, exceto 9024.90 | 36 meses |
+| 9024.90 | 12 meses |
+| 9025, exceto 9025.90 | 18 meses |
+| 9025.90 | 6 meses |
+| 9026, exceto 9026.90 | 18 meses |
+| 9026.90 | 6 meses |
+| 9027, exceto 9027.90.9 | 18 meses |
+| 9027.90.9 | 6 meses |
+| 9028, exceto 9028.90 | 24 meses |
+| 9028.90 | 6 meses |
+| 9029, exceto 9029.90 | 18 meses |
+| 9029.90 | 6 meses |
+| 9030, exceto 9030.90 | 18 meses |
+| 9030.90 | 6 meses |
+| 9031, exceto 9031.90 | 24 meses |
+| 9031.90 | 6 meses |
+| 9032, exceto 9032.90 | 24 meses |
+| 9032.90 | 6 meses |
+| 9033.00 | 6 meses |
+| 91 | 9 meses |
+| 92, exceto 9209 | 12 meses |
+| 9209 | 6 meses |
+| 93, exceto 9305, 9306 e 9307.00 | 12 meses |
+| 9305 | 6 meses |
+| 9306, exceto 9306.90 | 6 meses |
+| 9306.90 | 12 meses |
+| 9307.00 | 6 meses |
+| 94, exceto 9406 | 12 meses |
+| 9406 | 60 meses |
+| 95 | 9 meses |
+| 96 | 6 meses |
+| 97 | 6 meses |
 
 " (NR)
 
 "ANEXO II - PRAZO MÁXIMO AMPLIADO EM RAZÃO DO VALOR UNITÁRIO (BENS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Unitário no Local de Embarque</p></td>      <td rowspan="1" colspan="1"><p>Limites para o prazo regulamentar ampliado (em meses)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De US$ 15 mil até US$ 40 mil</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de US$ 40 mil até US$ 90 mil</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de US$ 90 mil até US$ 180 mi</p></td>      <td rowspan="1" colspan="1"><p>96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de US$ 180 mil até US$ 2 milhões</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de US$ 2 milhões até US$ 5 milhões</p></td>      <td rowspan="1" colspan="1"><p>144</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de US$ 5 milhões</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>     </tr>    </tbody>   </table>
+| Valor Unitário no Local de Embarque | Limites para o prazo regulamentar ampliado (em meses) |
+| --- | --- |
+| De US$ 15 mil até US$ 40 mil | 48 |
+| Acima de US$ 40 mil até US$ 90 mil | 72 |
+| Acima de US$ 90 mil até US$ 180 mi | 96 |
+| Acima de US$ 180 mil até US$ 2 milhões | 120 |
+| Acima de US$ 2 milhões até US$ 5 milhões | 144 |
+| Acima de US$ 5 milhões | 180 |
 
 " (NR)
 
 "ANEXO III - SERVIÇOS ELEGÍVEIS E PRAZOS MÁXIMOS DE FINANCIAMENTOE EQUALIZAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Situação atual</p></td>      <td rowspan="1" colspan="2"><p>Modificação aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NBS</p></td>      <td rowspan="1" colspan="1"><p>Prazo Máximo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>BS</p></td>      <td rowspan="1" colspan="1"><p>Prazo Máximo de Financiamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0107, exceto 1.0170.10.00, 1.0170.20.00, 1.0170.30.00, 1.0170.40.00, 1.0170.50.00,</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107, exceto 1.0107.10.00, 1.0107.20.00, 1.0107.30.00, 1.0107.40.00, 1.0107.50.00,</p></td>      <td rowspan="1" colspan="1"><p>120 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.60.00 e 1.107.90.00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.0107.60.00 e 1.0107.90.00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.10.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107.10.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.20.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107.20.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.30.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107.30.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.40.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107.40.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.50.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107.50.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0170.60.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>1.0107.60.00</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Situação atual</td><td colspan="2">Modificação aprovada</td></tr>
+<tr><td>NBS</td><td>Prazo Máximo de Financiamento</td><td>BS</td><td>Prazo Máximo de Financiamento</td></tr>
+<tr><td>1.0107, exceto 1.0170.10.00, 1.0170.20.00, 1.0170.30.00, 1.0170.40.00, 1.0170.50.00,</td><td>120 meses</td><td>1.0107, exceto 1.0107.10.00, 1.0107.20.00, 1.0107.30.00, 1.0107.40.00, 1.0107.50.00,</td><td>120 meses</td></tr>
+<tr><td>1.0170.60.00 e 1.107.90.00</td><td></td><td>1.0107.60.00 e 1.0107.90.00</td><td></td></tr>
+<tr><td>1.0170.10.00</td><td>12 meses</td><td>1.0107.10.00</td><td>12 meses</td></tr>
+<tr><td>1.0170.20.00</td><td>12 meses</td><td>1.0107.20.00</td><td>12 meses</td></tr>
+<tr><td>1.0170.30.00</td><td>12 meses</td><td>1.0107.30.00</td><td>12 meses</td></tr>
+<tr><td>1.0170.40.00</td><td>12 meses</td><td>1.0107.40.00</td><td>12 meses</td></tr>
+<tr><td>1.0170.50.00</td><td>12 meses</td><td>1.0107.50.00</td><td>12 meses</td></tr>
+<tr><td>1.0170.60.00</td><td>12 meses</td><td>1.0107.60.00</td><td>12 meses</td></tr>
+</table>
 
 " (NR)
 

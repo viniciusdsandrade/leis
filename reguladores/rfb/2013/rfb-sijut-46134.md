@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46134/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46134/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46134"
-sha256_texto: "13479d462ea78a3b812578b6c5aa924f72d9244194deda0786ce5236a66df7b7"
+sha256_texto: "4d4e5a556727ba37536def97ae6420fac05d41a65b34a2830215c05f5b8014fa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 180, de 17 de setembro de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE - PE, no uso das atrib
 
 1\. Autorizar o fornecimento de 11.088 (onze mil e oitenta e oito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa BOMPREÇO SUPERMERCADOS DO NORDESTE LTDA., CNPJ nº 13.004.510/0001-89, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/037, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades </p>    </td>   </tr>   <tr>    <td>    <p>HIGHLAND BIRD </p>    </td>    <td>    <p>Caixas de 12 garrafas de 1    litro, 40 GL, idade até 3 anos </p>    </td>    <td>    <p>11.088 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| HIGHLAND BIRD | Caixas de 12 garrafas de 1 litro, 40 GL, idade até 3 anos | 11.088 |
 
 PAULO JOSÉ ANTUNES DE LIRA

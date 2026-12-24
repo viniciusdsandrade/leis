@@ -99,11 +99,22 @@ baixado_em: 2026-11-28
 
 2.5.4.1. internas:
 
-<table><tr><td>     <p>             Porta       </p><p></p>               </td>    <td>     <p>             Tipo de Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             CN1       </p><p></p>               </td>    <td>     <p>             Direto com 2 fios       </p><p></p>               </td>    <td>     <p>             Conector da chave de leitura automática       </p><p></p>               </td>   </tr><tr><td>     <p>             CN2       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2x5       </p><p></p>               </td>    <td>     <p>             Porta de comunicação com a placa    controladora do mecanismo impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             CN3       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2x5       </p><p></p>               </td>    <td>     <p>             Porta de comunicação com o PC e    alimentação       </p><p></p>               </td>   </tr><tr><td>     <p>             CN4       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2x17       </p><p></p>               </td>    <td>     <p>             Comunicação com a memória fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             JP1       </p><p></p>               </td>    <td>     <p>             Barra de pinos com 2 pinos       </p><p></p>               </td>    <td>     <p>             Intervenção técnica       </p><p></p>               </td>   </tr></table>
+| Porta | Tipo de Conector | Função |
+| --- | --- | --- |
+| CN1 | Direto com 2 fios | Conector da chave de leitura automática |
+| CN2 | Barra de pinos 2x5 | Porta de comunicação com a placa controladora do mecanismo impressor |
+| CN3 | Barra de pinos 2x5 | Porta de comunicação com o PC e alimentação |
+| CN4 | Barra de pinos 2x17 | Comunicação com a memória fiscal |
+| JP1 | Barra de pinos com 2 pinos | Intervenção técnica |
 
 2.5.4.2. externas:
 
-<table><tr><td>     <p>             Tipo de Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             EPSON       </p><p></p>               </td>    <td>     <p>             Alimentação       </p><p></p>               </td>   </tr><tr><td>     <p>             DB-9 MACHO       </p><p></p>               </td>    <td>     <p>             Comunicação com o PC, padrão RS-232-C       </p><p></p>               </td>   </tr><tr><td>     <p>             PUSH BUTTON       </p><p></p>               </td>    <td>     <p>             Leitura automática       </p><p></p>               </td>   </tr><tr><td>     <p>             RJ-45       </p><p></p>               </td>    <td>     <p>             Comunicação para gaveta       </p><p></p>               </td>   </tr></table>
+| Tipo de Conector | Função |
+| --- | --- |
+| EPSON | Alimentação |
+| DB-9 MACHO | Comunicação com o PC, padrão RS-232-C |
+| PUSH BUTTON | Leitura automática |
+| RJ-45 | Comunicação para gaveta |
 
 2.5.5. Memória fiscal:
 

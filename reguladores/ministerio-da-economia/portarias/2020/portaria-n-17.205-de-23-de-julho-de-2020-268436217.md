@@ -33,7 +33,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>734.113</p></td><td><p>910.657</p></td><td><p>1.089.199</p></td><td><p>1.280.842</p></td><td><p>1.471.885</p></td><td><p>1.663.425</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 734.113 | 910.657 | 1.089.199 | 1.280.842 | 1.471.885 | 1.663.425 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>39000 Ministério da Infraestrutura</p></td><td><p>12.500</p></td><td><p>18.000</p></td><td><p>23.500</p></td><td><p>29.000</p></td><td><p>34.500</p></td><td><p>40.000</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 39000 Ministério da Infraestrutura | 12.500 | 18.000 | 23.500 | 29.000 | 34.500 | 40.000 |
 
 ## ANEXO III
 
@@ -53,7 +57,11 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>39000 Ministério da Infraestrutura</p></td><td><p>230.000</p></td><td><p>345.000</p></td><td><p>460.000</p></td><td><p>575.000</p></td><td><p>690.000</p></td><td><p>800.000</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>53.000</p></td><td><p>75.000</p></td><td><p>97.000</p></td><td><p>118.000</p></td><td><p>139.000</p></td><td><p>160.000</p></td></tr><tr><td><p>Total</p></td><td><p>283.000</p></td><td><p>420.000</p></td><td><p>557.000</p></td><td><p>693.000</p></td><td><p>829.000</p></td><td><p>960.000</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 39000 Ministério da Infraestrutura | 230.000 | 345.000 | 460.000 | 575.000 | 690.000 | 800.000 |
+| 54000 Ministério do Turismo | 53.000 | 75.000 | 97.000 | 118.000 | 139.000 | 160.000 |
+| Total | 283.000 | 420.000 | 557.000 | 693.000 | 829.000 | 960.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -63,7 +71,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>30211 Conselho Administrativo de Defesa Econômica - CADE</p></td><td><p>-</p></td><td><p>2.847</p></td><td><p>3.947</p></td><td><p>3.947</p></td><td><p>3.947</p></td><td><p>3.947</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE | - | 2.847 | 3.947 | 3.947 | 3.947 | 3.947 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -73,7 +83,13 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>477.647</p></td><td><p>592.661</p></td><td><p>708.976</p></td><td><p>833.826</p></td><td><p>958.285</p></td><td><p>1.083.068</p></td></tr><tr><td><p>30211 Conselho Administrativo de Defesa Econômica - CADE</p></td><td><p>-</p></td><td><p>1.423</p></td><td><p>1.423</p></td><td><p>1.423</p></td><td><p>1.423</p></td><td><p>1.423</p></td></tr><tr><td><p>39000 Ministério da Infraestrutura</p></td><td><p>211.100</p></td><td><p>311.000</p></td><td><p>415.100</p></td><td><p>501.000</p></td><td><p>621.500</p></td><td><p>737.000</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>40.000</p></td><td><p>60.000</p></td><td><p>80.000</p></td><td><p>100.000</p></td><td><p>120.000</p></td><td><p>140.000</p></td></tr><tr><td><p>Total</p></td><td><p>728.747</p></td><td><p>965.084</p></td><td><p>1.205.499</p></td><td><p>1.436.249</p></td><td><p>1.701.208</p></td><td><p>1.961.491</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 477.647 | 592.661 | 708.976 | 833.826 | 958.285 | 1.083.068 |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE | - | 1.423 | 1.423 | 1.423 | 1.423 | 1.423 |
+| 39000 Ministério da Infraestrutura | 211.100 | 311.000 | 415.100 | 501.000 | 621.500 | 737.000 |
+| 54000 Ministério do Turismo | 40.000 | 60.000 | 80.000 | 100.000 | 120.000 | 140.000 |
+| Total | 728.747 | 965.084 | 1.205.499 | 1.436.249 | 1.701.208 | 1.961.491 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -85,7 +101,12 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>255.533</p></td><td><p>317.063</p></td><td><p>379.290</p></td><td><p>446.083</p></td><td><p>512.667</p></td><td><p>579.424</p></td></tr><tr><td><p>30211 Conselho Administrativo de Defesa Econômica - CADE</p></td><td><p>-</p></td><td><p>1.424</p></td><td><p>2.524</p></td><td><p>2.524</p></td><td><p>2.524</p></td><td><p>2.524</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>13.000</p></td><td><p>15.000</p></td><td><p>17.000</p></td><td><p>18.000</p></td><td><p>19.000</p></td><td><p>20.000</p></td></tr><tr><td><p>Total</p></td><td><p>268.533</p></td><td><p>333.487</p></td><td><p>398.814</p></td><td><p>466.607</p></td><td><p>534.191</p></td><td><p>601.948</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 255.533 | 317.063 | 379.290 | 446.083 | 512.667 | 579.424 |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE | - | 1.424 | 2.524 | 2.524 | 2.524 | 2.524 |
+| 54000 Ministério do Turismo | 13.000 | 15.000 | 17.000 | 18.000 | 19.000 | 20.000 |
+| Total | 268.533 | 333.487 | 398.814 | 466.607 | 534.191 | 601.948 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -97,7 +118,9 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>933</p></td><td><p>933</p></td><td><p>933</p></td><td><p>933</p></td><td><p>933</p></td><td><p>933</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 933 | 933 | 933 | 933 | 933 | 933 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -109,6 +132,8 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>39000 Ministério da Infraestrutura</p></td><td><p>31.400</p></td><td><p>52.000</p></td><td><p>68.400</p></td><td><p>103.000</p></td><td><p>103.000</p></td><td><p>103.000</p></td></tr></table>
+| Órgãos | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 39000 Ministério da Infraestrutura | 31.400 | 52.000 | 68.400 | 103.000 | 103.000 | 103.000 |
 
 1\. Exclui emendas impositivas individuais (RP6).

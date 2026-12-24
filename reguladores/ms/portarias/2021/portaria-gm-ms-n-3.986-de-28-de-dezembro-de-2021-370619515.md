@@ -35,4 +35,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 AJUSTE DA HABILITAÇÃO DE CENTRO DE ESPECIALIDADES ODONTOLÓGICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES DESABILITADO</p></td>      <td rowspan="1" colspan="1"><p>CNES HABILITADO APÓS PUBLICAÇÃO DA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE CEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>SANTANA</p></td>      <td rowspan="1" colspan="1"><p>160060</p></td>      <td rowspan="1" colspan="1"><p>2020947</p></td>      <td rowspan="1" colspan="1"><p>7288972</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>MOCOCA</p></td>      <td rowspan="1" colspan="1"><p>353050</p></td>      <td rowspan="1" colspan="1"><p>2054906</p></td>      <td rowspan="1" colspan="1"><p>6830145</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES DESABILITADO | CNES HABILITADO APÓS PUBLICAÇÃO DA PORTARIA | TIPO DE CEO |
+| --- | --- | --- | --- | --- | --- |
+| AP | SANTANA | 160060 | 2020947 | 7288972 | 1 |
+| SP | MOCOCA | 353050 | 2054906 | 6830145 | 2 |

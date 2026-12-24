@@ -63,4 +63,8 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PR</p></td><td><p>FIGUEIRA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000231535201800</p></td><td><p>28450005</p></td><td><p>66.400,00</p></td><td><p>66.400,00</p></td><td><p>10122201545250041</p></td></tr><tr><td><p>TO</p></td><td><p>MONTE DO CARMO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MONTE DO CARMO</p></td><td><p>36000231464201800</p></td><td><p>26910006</p></td><td><p>35,00</p></td><td><p>35,00</p></td><td><p>10122201545250017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>66.435,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | FIGUEIRA | FUNDO MUNICIPAL DE SAUDE | 36000231535201800 | 28450005 | 66.400,00 | 66.400,00 | 10122201545250041 |
+| TO | MONTE DO CARMO | FUNDO MUNICIPAL DE SAUDE DE MONTE DO CARMO | 36000231464201800 | 26910006 | 35,00 | 35,00 | 10122201545250017 |
+| TOTAL | 2 PROPOSTAS |  | 66.435,00 |  |  |  |  |

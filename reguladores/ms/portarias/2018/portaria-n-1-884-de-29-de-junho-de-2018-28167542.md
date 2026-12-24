@@ -43,4 +43,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Processo SEI</p></td><td><p>UPA 24h</p><p>nova</p></td><td><p></p><p>Portaria de Incentivo Financeiro de Investimento</p><p></p></td><td><p>Proposta</p></td><td><p>Valor da Proposta</p></td><td><p>Valor do incentivo do Investimento repassado a ser devolvido</p></td></tr><tr><td><p>RJ</p></td><td><p>Japeri</p></td><td><p>330227</p></td><td><p>25000.104440/2012-16</p></td><td><p>Porte II</p></td><td><p>nº 1.344/2012, de 29/6/2012</p></td><td><p>11294.684000/1120-01</p></td><td><p>R$ 2.000.000,00</p></td><td><p>R$ 1.800.000,00</p></td></tr></table>
+| UF | Município | IBGE | Processo SEI | UPA 24h<br>nova | Portaria de Incentivo Financeiro de Investimento | Proposta | Valor da Proposta | Valor do incentivo do Investimento repassado a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Japeri | 330227 | 25000.104440/2012-16 | Porte II | nº 1.344/2012, de 29/6/2012 | 11294.684000/1120-01 | R$ 2.000.000,00 | R$ 1.800.000,00 |

@@ -29,4 +29,21 @@ DÉCIO FABRICIO ODDONE DA COSTA
 
 ## ANEXO I — QUADRO QUANTITATIVO DE CARGOS COMISSIONADOS
 
-<table><tr></tr><tr><td><p>Cargo em Comissão</p></td><td><p>Valor Unitário de Remuneração do Cargo (R$)</p></td><td><p>Quantitativo</p></td></tr><tr><td><p>CD I</p></td><td><p>16.681,48</p></td><td><p>1</p></td></tr><tr><td><p>CD II</p></td><td><p>15.847,41</p></td><td><p>4</p></td></tr><tr><td><p>CGE I</p></td><td><p>15.013,32</p></td><td><p>24</p></td></tr><tr><td><p>CGE II</p></td><td><p>13.345,18</p></td><td><p>4</p></td></tr><tr><td><p>CGE III</p></td><td><p>12.511,1</p></td><td><p>26</p></td></tr><tr><td><p>CGE IV</p></td><td><p>8.340,73</p></td><td><p>21</p></td></tr><tr><td><p>CA I</p></td><td><p>13.345,18</p></td><td><p>11</p></td></tr><tr><td><p>CA II</p></td><td><p>12.511,1</p></td><td><p>6</p></td></tr><tr><td><p>CA III</p></td><td><p>3.483,1</p></td><td><p>12</p></td></tr><tr><td><p>CAS I</p></td><td><p>2.634,85</p></td><td><p>19</p></td></tr><tr><td><p>CAS II</p></td><td><p>2.283,53</p></td><td><p>17</p></td></tr><tr><td><p>CCT V</p></td><td><p>3.171,58</p></td><td><p>51</p></td></tr><tr><td><p>CCT IV</p></td><td><p>2.317,66</p></td><td><p>73</p></td></tr><tr><td><p>CCT III</p></td><td><p>1.176,02</p></td><td><p>95</p></td></tr><tr><td><p>CCT II</p></td><td><p>1.036,73</p></td><td><p>17</p></td></tr><tr><td><p>CCT I</p></td><td><p>917,98</p></td><td><p>11</p></td></tr></table>
+| Cargo em Comissão | Valor Unitário de Remuneração do Cargo (R$) | Quantitativo |
+| --- | --- | --- |
+| CD I | 16.681,48 | 1 |
+| CD II | 15.847,41 | 4 |
+| CGE I | 15.013,32 | 24 |
+| CGE II | 13.345,18 | 4 |
+| CGE III | 12.511,1 | 26 |
+| CGE IV | 8.340,73 | 21 |
+| CA I | 13.345,18 | 11 |
+| CA II | 12.511,1 | 6 |
+| CA III | 3.483,1 | 12 |
+| CAS I | 2.634,85 | 19 |
+| CAS II | 2.283,53 | 17 |
+| CCT V | 3.171,58 | 51 |
+| CCT IV | 2.317,66 | 73 |
+| CCT III | 1.176,02 | 95 |
+| CCT II | 1.036,73 | 17 |
+| CCT I | 917,98 | 11 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44264/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44264/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44264"
-sha256_texto: "0aabb3c8a01c2298f7c46b96293d4d5c9cf46e14a97f65c2533c07bf308a9790"
+sha256_texto: "5ede760857916cce19fea8b3c07caa525d7703027e40570f51ac98011b94b8b6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 125, de 29 de julho de 2013
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 7.800 (sete mil e oitocentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>GRANT’S PREMIUM 12 YEARS</p>    </td>    <td>    <p>Caixa de    6 garrafas de 1.000 ml, 40GL, idade até 12 anos</p>    </td>    <td>    <p>7.800</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT’S PREMIUM 12 YEARS | Caixa de 6 garrafas de 1.000 ml, 40GL, idade até 12 anos | 7.800 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

@@ -23,7 +23,11 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa BOARDTEC DO BRASIL LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 21.375.023/0001-50, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>PLACA-MÃE</p></td><td><p>LOG LN300; LOG LN200; LOG-H110M-G; LOG-BSWI-D2; LOG-Q270M-G; LOG-B250M-G; LOG-H310M-G; LOG-B360M-G; LOG-Q370M-G; DATENDH310MXV; DATENDB3PRO; DATENDQ3PRO; DATENDCJ4005-D; DATENDA3PRO; DATENDA320MXV; DATENDA3MT; DATENDCN3050-D; DATENDH3MT; DATENDH3UP; DATENDB3UP; DATENDQ3UP; DATENDA3UP</p></td></tr><tr><td><p>Unidade de armazenamento SSD</p></td><td><p>DATENDS500; DATEN DS500M; DATEN DS1000; DATEN DS1000M; DATEN DS1200; DATEN DS1200M; LOG SSD; LOG SSD M2</p></td></tr><tr><td><p>Modulo de Memoria</p></td><td><p>BTDIMM DDR3; BTSODIMM DDR3; BTDIMM DDR4; BTSODIMM DDR4; DT4G3D16; DT8G3D16; DT2G3N16; DT4G3N16; DT8G3N16; DT4G4D24; DT8G4D24; DT16G4D24; DT4G4N24; DT8G4N24; DT16G4N24; DT4G4D26; DT8G4D26; DT16G4D26; DT4G4N24; DT8G4N24; DT16G4N24; DT4G4D26; DT8G4D26; DT16G4D26; DT4G4N26; DT8G4N26</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| PLACA-MÃE | LOG LN300; LOG LN200; LOG-H110M-G; LOG-BSWI-D2; LOG-Q270M-G; LOG-B250M-G; LOG-H310M-G; LOG-B360M-G; LOG-Q370M-G; DATENDH310MXV; DATENDB3PRO; DATENDQ3PRO; DATENDCJ4005-D; DATENDA3PRO; DATENDA320MXV; DATENDA3MT; DATENDCN3050-D; DATENDH3MT; DATENDH3UP; DATENDB3UP; DATENDQ3UP; DATENDA3UP |
+| Unidade de armazenamento SSD | DATENDS500; DATEN DS500M; DATEN DS1000; DATEN DS1000M; DATEN DS1200; DATEN DS1200M; LOG SSD; LOG SSD M2 |
+| Modulo de Memoria | BTDIMM DDR3; BTSODIMM DDR3; BTDIMM DDR4; BTSODIMM DDR4; DT4G3D16; DT8G3D16; DT2G3N16; DT4G3N16; DT8G3N16; DT4G4D24; DT8G4D24; DT16G4D24; DT4G4N24; DT8G4N24; DT16G4N24; DT4G4D26; DT8G4D26; DT16G4D26; DT4G4N24; DT8G4N24; DT16G4N24; DT4G4D26; DT8G4D26; DT16G4D26; DT4G4N26; DT8G4N26 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

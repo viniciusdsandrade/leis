@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada - C
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir informado como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I, com o código de habilitação 32.02.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo de Habilitação</p></td><td><p>CNES</p></td><td><p>Laboratório</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>3513416</p></td><td><p>EDELWEISS LTDA</p></td></tr></table>
+| UF | Município | Gestão | Tipo de Habilitação | CNES | Laboratório |
+| --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | Municipal | I | 3513416 | EDELWEISS LTDA |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 109.500,00 (cento e nove mil e quinhentos reais) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul e Município de Porto Alegre.
 

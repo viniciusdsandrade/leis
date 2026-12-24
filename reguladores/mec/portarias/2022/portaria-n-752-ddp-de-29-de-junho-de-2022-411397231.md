@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TATIANA MINCHONI</p></td>      <td rowspan="1" colspan="1"><p>9,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARÍLIA DOS SANTOS AMARAL</p></td>      <td rowspan="1" colspan="1"><p>9,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL BOIANOVSKY KVELLER</p></td>      <td rowspan="1" colspan="1"><p>9,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO ROBERTI JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>LIANA CRISTINA DALLA VECCHIA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,81</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | TATIANA MINCHONI | 9,59 |
+| 2º | MARÍLIA DOS SANTOS AMARAL | 9,56 |
+| 3º | DANIEL BOIANOVSKY KVELLER | 9,04 |
+| 4º | JOÃO PAULO ROBERTI JUNIOR | 8,73 |
+| 5º | LIANA CRISTINA DALLA VECCHIA PEREIRA | 7,81 |
 
 Lista de Pessoas com Deficiência:
 

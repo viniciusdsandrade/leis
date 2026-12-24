@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marielli de Souza Schlickmann</p></td>      <td rowspan="1" colspan="1"><p>9,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Duarte Soroka</p></td>      <td rowspan="1" colspan="1"><p>8,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jackson Galvão Barbosa</p></td>      <td rowspan="1" colspan="1"><p>7,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Alyson Fernando de Barros</p></td>      <td rowspan="1" colspan="1"><p>7,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5°</p></td>      <td rowspan="1" colspan="1"><p>Letícia Recco Tramontin</p></td>      <td rowspan="1" colspan="1"><p>7,23</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Marielli de Souza Schlickmann | 9,31 |
+| 2º | Gustavo Duarte Soroka | 8,61 |
+| 3º | Jackson Galvão Barbosa | 7,83 |
+| 4º | Alyson Fernando de Barros | 7,47 |
+| 5° | Letícia Recco Tramontin | 7,23 |
 
 CARLA CERDOTE DA SILVA

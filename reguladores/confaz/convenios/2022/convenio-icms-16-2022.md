@@ -72,12 +72,70 @@ II – superior ao fator de equalização de carga tributária da unidade federa
 
 **ANEXO I – ALÍQUOTA “AD REM” NACIONAL**
 
-<table><tbody><tr><td> <p><strong>ALÍQUOTA</strong></p> <p> <strong>COMBUSTÍVEL</strong></p> </td> <td> <p><strong>ALÍQUOTA </strong><strong>"</strong><strong>AD REM</strong><strong>"</strong></p> <p><strong>(R$/POR LITRO)</strong></p> </td> </tr><tr><td> <p><strong>Óleo Diesel A Outros </strong></p> </td> <td> <p><strong>0,9986</strong></p> </td> </tr><tr><td> <p><strong>Óleo Diesel A S10</strong></p> </td> <td> <p><strong>1,0060</strong></p> </td> </tr></tbody></table>
+| **ALÍQUOTA**<br>**COMBUSTÍVEL** | **ALÍQUOTA "AD REM"**<br>**(R$/POR LITRO)** |
+| --- | --- |
+| **Óleo Diesel A Outros** | **0,9986** |
+| **Óleo Diesel A S10** | **1,0060** |
 
 **(\*) NOTA:** Alíquotas “AD REM” referentes ao percentual de óleo diesel A na mistura comercializada a consumidor final.
 
 **ANEXO II – FATOR DE EQUALIZAÇÃO DE CARGA TRIBUTÁRIA (\*)**
 
-<table><tbody><tr><td> <p><strong>UNIDADE FEDERADA</strong></p> </td> <td> <p><strong>COMBUSTÍVEL</strong></p> </td> <td> <p><strong>FATOR DE EQUALIZAÇÃO DE CARGA TRIBUTÁRIA</strong></p> <p><strong>(R$/POR LITRO)</strong></p> </td> </tr><tr><td> <p>AC</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,0000</p> </td> </tr><tr><td> <p>AC</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,0000</p> </td> </tr><tr><td> <p>AL</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1305</p> </td> </tr><tr><td> <p>AL</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1192</p> </td> </tr><tr><td> <p>AM</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1007</p> </td> </tr><tr><td> <p>AM</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,0903</p> </td> </tr><tr><td> <p>AP</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1493</p> </td> </tr><tr><td> <p>AP</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1381</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,0466</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,0230</p> </td> </tr><tr><td> <p>CE</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1763</p> </td> </tr><tr><td> <p>CE</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,0793</p> </td> </tr><tr><td> <p>DF</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,2829</p> </td> </tr><tr><td> <p>DF</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,2763</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,4579</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,4497</p> </td> </tr><tr><td> <p>GO</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,2006</p> </td> </tr><tr><td> <p>GO</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1974</p> </td> </tr><tr><td> <p>MA</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1507</p> </td> </tr><tr><td> <p>MA</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1479</p> </td> </tr><tr><td> <p>MG</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,2902</p> </td> </tr><tr><td> <p>MG</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,2902</p> </td> </tr><tr><td> <p>MS</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,4984</p> </td> </tr><tr><td> <p>MS</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,4969</p> </td> </tr><tr><td> <p>MT</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1525</p> </td> </tr><tr><td> <p>MT</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1435</p> </td> </tr><tr><td> <p>PA</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1332</p> </td> </tr><tr><td> <p>PA</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1458</p> </td> </tr><tr><td> <p>PB</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1107</p> </td> </tr><tr><td> <p>PB</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1026</p> </td> </tr><tr><td> <p>PE</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,2989</p> </td> </tr><tr><td> <p>PE</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,2530</p> </td> </tr><tr><td> <p>PI</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1292</p> </td> </tr><tr><td> <p>PI</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1276</p> </td> </tr><tr><td> <p>PR</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,4718</p> </td> </tr><tr><td> <p>PR</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,4756</p> </td> </tr><tr><td> <p>RJ</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,4129</p> </td> </tr><tr><td> <p>RJ</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,4109</p> </td> </tr><tr><td> <p>RN</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1025</p> </td> </tr><tr><td> <p>RN</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,0822</p> </td> </tr><tr><td> <p>RO</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1120</p> </td> </tr><tr><td> <p>RO</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1196</p> </td> </tr><tr><td> <p>RR</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,1323</p> </td> </tr><tr><td> <p>RR</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,1196</p> </td> </tr><tr><td> <p>RS</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,4213</p> </td> </tr><tr><td> <p>RS</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,4245</p> </td> </tr><tr><td> <p>SC</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,4526</p> </td> </tr><tr><td> <p>SC</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,4516</p> </td> </tr><tr><td> <p>SE</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,0919</p> </td> </tr><tr><td> <p>SE</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,0945</p> </td> </tr><tr><td> <p>SP</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,3463</p> </td> </tr><tr><td> <p>SP</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,3442</p> </td> </tr><tr><td> <p>TO</p> </td> <td> <p>ÓLEO DIESEL A OUTROS</p> </td> <td> <p>0,3560</p> </td> </tr><tr><td> <p>TO</p> </td> <td> <p>ÓLEO DIESEL A S10</p> </td> <td> <p>0,3580</p> </td> </tr></tbody></table>
+| **UNIDADE FEDERADA** | **COMBUSTÍVEL** | **FATOR DE EQUALIZAÇÃO DE CARGA TRIBUTÁRIA**<br>**(R$/POR LITRO)** |
+| --- | --- | --- |
+| AC | ÓLEO DIESEL A OUTROS | 0,0000 |
+| AC | ÓLEO DIESEL A S10 | 0,0000 |
+| AL | ÓLEO DIESEL A OUTROS | 0,1305 |
+| AL | ÓLEO DIESEL A S10 | 0,1192 |
+| AM | ÓLEO DIESEL A OUTROS | 0,1007 |
+| AM | ÓLEO DIESEL A S10 | 0,0903 |
+| AP | ÓLEO DIESEL A OUTROS | 0,1493 |
+| AP | ÓLEO DIESEL A S10 | 0,1381 |
+| BA | ÓLEO DIESEL A OUTROS | 0,0466 |
+| BA | ÓLEO DIESEL A S10 | 0,0230 |
+| CE | ÓLEO DIESEL A OUTROS | 0,1763 |
+| CE | ÓLEO DIESEL A S10 | 0,0793 |
+| DF | ÓLEO DIESEL A OUTROS | 0,2829 |
+| DF | ÓLEO DIESEL A S10 | 0,2763 |
+| ES | ÓLEO DIESEL A OUTROS | 0,4579 |
+| ES | ÓLEO DIESEL A S10 | 0,4497 |
+| GO | ÓLEO DIESEL A OUTROS | 0,2006 |
+| GO | ÓLEO DIESEL A S10 | 0,1974 |
+| MA | ÓLEO DIESEL A OUTROS | 0,1507 |
+| MA | ÓLEO DIESEL A S10 | 0,1479 |
+| MG | ÓLEO DIESEL A OUTROS | 0,2902 |
+| MG | ÓLEO DIESEL A S10 | 0,2902 |
+| MS | ÓLEO DIESEL A OUTROS | 0,4984 |
+| MS | ÓLEO DIESEL A S10 | 0,4969 |
+| MT | ÓLEO DIESEL A OUTROS | 0,1525 |
+| MT | ÓLEO DIESEL A S10 | 0,1435 |
+| PA | ÓLEO DIESEL A OUTROS | 0,1332 |
+| PA | ÓLEO DIESEL A S10 | 0,1458 |
+| PB | ÓLEO DIESEL A OUTROS | 0,1107 |
+| PB | ÓLEO DIESEL A S10 | 0,1026 |
+| PE | ÓLEO DIESEL A OUTROS | 0,2989 |
+| PE | ÓLEO DIESEL A S10 | 0,2530 |
+| PI | ÓLEO DIESEL A OUTROS | 0,1292 |
+| PI | ÓLEO DIESEL A S10 | 0,1276 |
+| PR | ÓLEO DIESEL A OUTROS | 0,4718 |
+| PR | ÓLEO DIESEL A S10 | 0,4756 |
+| RJ | ÓLEO DIESEL A OUTROS | 0,4129 |
+| RJ | ÓLEO DIESEL A S10 | 0,4109 |
+| RN | ÓLEO DIESEL A OUTROS | 0,1025 |
+| RN | ÓLEO DIESEL A S10 | 0,0822 |
+| RO | ÓLEO DIESEL A OUTROS | 0,1120 |
+| RO | ÓLEO DIESEL A S10 | 0,1196 |
+| RR | ÓLEO DIESEL A OUTROS | 0,1323 |
+| RR | ÓLEO DIESEL A S10 | 0,1196 |
+| RS | ÓLEO DIESEL A OUTROS | 0,4213 |
+| RS | ÓLEO DIESEL A S10 | 0,4245 |
+| SC | ÓLEO DIESEL A OUTROS | 0,4526 |
+| SC | ÓLEO DIESEL A S10 | 0,4516 |
+| SE | ÓLEO DIESEL A OUTROS | 0,0919 |
+| SE | ÓLEO DIESEL A S10 | 0,0945 |
+| SP | ÓLEO DIESEL A OUTROS | 0,3463 |
+| SP | ÓLEO DIESEL A S10 | 0,3442 |
+| TO | ÓLEO DIESEL A OUTROS | 0,3560 |
+| TO | ÓLEO DIESEL A S10 | 0,3580 |
 
 **(\*) NOTA:** Fatores de equalização referentes ao percentual de óleo diesel A na mistura comercializada a consumidor final.

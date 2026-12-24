@@ -29,7 +29,11 @@ O COMITÊ CENTRAL DE GOVERNANÇA DE DADOS, no uso das atribuições que lhe fora
 
 **Art. 3º** Alterar os prazos definidos na Resolução nº 2 do CCGD, Anexo Regras para compartilhamento de Dados - Capítulo 7. ROTEIRO PARA PUBLICAÇÃO DE REGRAS DE COMPARTILHAMENTO PELOS ÓRGÃOS para estes prazos:
 
-<table><tr></tr><tr><td><p>Versão</p></td><td><p>Prazo</p></td><td><p>Obs</p></td></tr><tr><td><p>1ª versão</p></td><td><p>90 dias da definição por Resolução do CCGD</p></td><td><p>Seguindo o art. 4º do Decreto nº 10.046, de 2019.</p></td></tr><tr><td><p>2ª versão</p></td><td><p>90 dias depois da publicação da 1ª versão</p></td><td><p>90 dias após a data de publicação das diretrizes do órgão.</p></td></tr><tr><td><p>3ª versão</p></td><td><p>90 dias depois da publicação da 2ª versão</p></td><td><p>180 dias após a data de publicação das diretrizes do órgão.</p></td></tr></table>
+| Versão | Prazo | Obs |
+| --- | --- | --- |
+| 1ª versão | 90 dias da definição por Resolução do CCGD | Seguindo o art. 4º do Decreto nº 10.046, de 2019. |
+| 2ª versão | 90 dias depois da publicação da 1ª versão | 90 dias após a data de publicação das diretrizes do órgão. |
+| 3ª versão | 90 dias depois da publicação da 2ª versão | 180 dias após a data de publicação das diretrizes do órgão. |
 
 **Art. 4º** Esta Resolução entra em vigor em 04 de maio de 2020.
 

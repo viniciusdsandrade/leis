@@ -21,7 +21,12 @@ O SECRETÁRIO-EXECUTIVO DA CONTROLADORIA-GERAL DA UNIÃO, com fundamento no inci
 
 **Art. 1º** Delegar competência aos ocupantes dos seguintes cargos para a prática dos atos de gestão orçamentária e financeira, no período de 24/01/2022 a 04/02/2022, referente às Unidades Gestoras Executoras 370002/COGEP/DGI/SE/CGU e 370003/CGLCD/DGI/SE/CGU:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>ENCARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor de Gestão Interna</p></td>      <td rowspan="1" colspan="1"><p>Ordenador de Despesas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor de Gestão Interna - Substituto</p></td>      <td rowspan="1" colspan="1"><p>Ordenador de Despesas - Substituto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador-Geral de Orçamento, Finanças e Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>Gestor Financeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Execução Orçamentária e Financeira</p></td>      <td rowspan="1" colspan="1"><p>Gestor Financeiro - Substituto</p></td>     </tr>    </tbody>   </table>
+| RESPONSÁVEL | ENCARGO |
+| --- | --- |
+| Diretor de Gestão Interna | Ordenador de Despesas |
+| Diretor de Gestão Interna - Substituto | Ordenador de Despesas - Substituto |
+| Coordenador-Geral de Orçamento, Finanças e Contabilidade | Gestor Financeiro |
+| Coordenador de Execução Orçamentária e Financeira | Gestor Financeiro - Substituto |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

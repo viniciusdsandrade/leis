@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44909/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44909"
-sha256_texto: "0d06357a8057b2094c81791a19df1c4aca726375fb2114ad888098d0f76c2768"
+sha256_texto: "6e3ed7af66213fb6771672c8ec38b8990773dd00367a763d21d54f0ad374969f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 17, de 15 de agosto de 2013
@@ -39,4 +39,22 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>SÃO FERNANDO (VINHO    COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>SÃO FERNANDO (VINHO    COMUM)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>SÃO FERNANDO (VINHO    COMUM)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>CENTENARO (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>SCOLARO (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>SCOLARO (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>CONFRADES (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>CONFRADES (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>VINHOS VICCINI (VINHO    COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>VINHOS VICCINI (VINHO    COMUM)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>TOASSI (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>TOASSI (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>TOASSI (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>TOASSI (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>DUE LUIGGI GRACIANI    (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>DUE LUIGGI GRACIANI    (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>11.555.858/0001-39</p>    </td>    <td>    <p>DUE LUIGGI GRACIANI    (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.555.858/0001-39 | SÃO FERNANDO (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E |
+| 11.555.858/0001-39 | SÃO FERNANDO (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | D |
+| 11.555.858/0001-39 | SÃO FERNANDO (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | D |
+| 11.555.858/0001-39 | CENTENARO (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | E |
+| 11.555.858/0001-39 | SCOLARO (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | F |
+| 11.555.858/0001-39 | SCOLARO (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | D |
+| 11.555.858/0001-39 | CONFRADES (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | F |
+| 11.555.858/0001-39 | CONFRADES (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | D |
+| 11.555.858/0001-39 | VINHOS VICCINI (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | F |
+| 11.555.858/0001-39 | VINHOS VICCINI (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | D |
+| 11.555.858/0001-39 | TOASSI (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | F |
+| 11.555.858/0001-39 | TOASSI (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | D |
+| 11.555.858/0001-39 | TOASSI (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | D |
+| 11.555.858/0001-39 | TOASSI (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | D |
+| 11.555.858/0001-39 | DUE LUIGGI GRACIANI (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | F |
+| 11.555.858/0001-39 | DUE LUIGGI GRACIANI (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | D |
+| 11.555.858/0001-39 | DUE LUIGGI GRACIANI (VINHO COMUM) | Acima de 2000ml | 2204.29.00 | D |

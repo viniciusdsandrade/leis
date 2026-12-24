@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       NCM/SH      </p>     </td>     <td>      <p>       Descrição das mercadorias      </p>     </td>     <td>      <p>       MVA (%) Original      </p>     </td>    </tr><tr><td>      <p>       59.      </p>     </td>     <td>      <p>       7323      </p>     </td>     <td>      <p>               Esponjas, esfregões,    luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes, de    ferro ou aço, exceto as esponjas de lã de aço ou ferro para limpeza    doméstica, classificadas na posição 7323.10.00 da NCM/SH        </p><p></p>                  </td>     <td>      <p>       69,13      </p>     </td>    </tr></table>
+| Item | NCM/SH | Descrição das mercadorias | MVA (%) Original |
+| --- | --- | --- | --- |
+| 59. | 7323 | Esponjas, esfregões, luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes, de ferro ou aço, exceto as esponjas de lã de aço ou ferro para limpeza doméstica, classificadas na posição 7323.10.00 da NCM/SH | 69,13 |
 
 “
 

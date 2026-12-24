@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 155 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>GRAWANDO COMERCIAL LTDA</p> </td> <td> <p>Rua Gilka Machado, 11, Bairro Santa Maria, Belo Horizonte, MG. CEP: 30.525-090</p> </td> <td> <p>25.698.473/0001-11</p> </td> <td> <p>062.839727.00-00</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| GRAWANDO COMERCIAL LTDA | Rua Gilka Machado, 11, Bairro Santa Maria, Belo Horizonte, MG. CEP: 30.525-090 | 25.698.473/0001-11 | 062.839727.00-00 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

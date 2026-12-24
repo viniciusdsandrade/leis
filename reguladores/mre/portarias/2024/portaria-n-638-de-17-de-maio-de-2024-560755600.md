@@ -21,6 +21,8 @@ A SECRETÁRIA-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Jacques da Silva</p></td>      <td rowspan="1" colspan="1"><p>Major da Polícia Militar do Estado de Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>Missão de paz da Organização das Nações Unidas - ONU no Chipre</p></td>      <td rowspan="1" colspan="1"><p>Polícia Militar do Estado de Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>2 (dois anos)</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Orgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Lucas Jacques da Silva | Major da Polícia Militar do Estado de Santa Catarina | Missão de paz da Organização das Nações Unidas - ONU no Chipre | Polícia Militar do Estado de Santa Catarina | 2 (dois anos) |
 
 MARIA LAURA DA ROCHA

@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>NATALIA VERIOSKAYA MONSALVE ARTAHONA</p></td><td><p>GO10144-R</p></td><td><p>4300645</p></td><td><p>25000.078224/2014-61</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| NATALIA VERIOSKAYA MONSALVE ARTAHONA | GO10144-R | 4300645 | 25000.078224/2014-61 |

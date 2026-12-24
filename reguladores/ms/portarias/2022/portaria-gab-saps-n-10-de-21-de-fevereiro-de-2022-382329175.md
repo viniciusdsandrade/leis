@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.157758/2019-68</p></td>      <td rowspan="1" colspan="1"><p>XXX.185.522-XX</p></td>      <td rowspan="1" colspan="1"><p>BRENDA CARLA CHAVES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>5000432</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>CAMPOS GRANDE</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO RMS** | **CPF** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- | --- |
+| 25000.157758/2019-68 | XXX.185.522-XX | BRENDA CARLA CHAVES DA SILVA | 5000432 | MS | CAMPOS GRANDE |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68858/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68858/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68858"
-sha256_texto: "9a7f07a01228dbae2193cc7e15c09c3e4399936ffcc8a137e7902ec29c11c426"
+sha256_texto: "49aa2307537abc6f595ace169a4210c7405ccfa9e6e8f162aaf2a200cd219686"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 182, de 22 de outubro de 2015
@@ -27,7 +27,9 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p> Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			CUTTY SARK</p>  		</td>  		<td>  			<p> 900  			cx(s) com 12 garrafas de 1.000 ml</p>  		</td>  		<td>  			<p>  10.800</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| WHISKY CUTTY SARK | 900 cx(s) com 12 garrafas de 1.000 ml | 10.800 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

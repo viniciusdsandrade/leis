@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Destino</p></td></tr><tr><td><p>01 (uma) FC-05 do Gabinete da Secretaria-Geral da Corregedoria - GSGC (código 1026)</p></td><td><p>01 (uma) FC-05 do Núcleo Permanente de Sistemas da Primeira Instância - NUSIS.</p></td></tr></table>
+| Origem | Destino |
+| --- | --- |
+| 01 (uma) FC-05 do Gabinete da Secretaria-Geral da Corregedoria - GSGC (código 1026) | 01 (uma) FC-05 do Núcleo Permanente de Sistemas da Primeira Instância - NUSIS. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

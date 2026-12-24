@@ -25,7 +25,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado da B
 
 **Art. 1º** Os itens 3 e 4 ficam acrescidos ao campo referente ao Estado da Bahia do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>07.035.044/0006-00</p></td>      <td rowspan="1" colspan="1"><p>153.892.273</p></td>      <td rowspan="1" colspan="1"><p>BORETS DO BRASIL SERVIÇOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>11.230.625/0003-28</p></td>      <td rowspan="1" colspan="1"><p>011.634.807</p></td>      <td rowspan="1" colspan="1"><p>MAHA ENERGY BRASIL LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>BA</td><td>07.035.044/0006-00</td><td>153.892.273</td><td>BORETS DO BRASIL SERVIÇOS</td></tr>
+<tr><td>4</td><td>BA</td><td>11.230.625/0003-28</td><td>011.634.807</td><td>MAHA ENERGY BRASIL LTDA.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

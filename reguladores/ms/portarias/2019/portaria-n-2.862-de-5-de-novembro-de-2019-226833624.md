@@ -45,4 +45,10 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Valor Anual do Incentivo Financeiro 100% SUS - Hospital Memorial Jaboatão</p></td></tr><tr><td><p>Descrição</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>Portarias publicadas (recursos já incorporados)</p></td><td><p>PORTARIA Nº 2.418/GM/MS, de 19/10/2012</p></td><td><p>552.203,52</p></td></tr><tr><td></td><td><p>PORTARIA Nº 2.017/GM/MS, de 19/10/2016</p></td><td><p>1.112.505,25</p></td></tr><tr><td><p>Recursos Novos (a incorporar)</p></td><td><p>Conforme o Plano Operativo/2018</p></td><td><p>2.590.252,00</p></td></tr><tr><td><p>Novo Valor Anual</p></td><td><p>4.254.960,77</p></td></tr></table>
+| Valor Anual do Incentivo Financeiro 100% SUS - Hospital Memorial Jaboatão |  |  |
+| --- | --- | --- |
+| Descrição | Valor Anual |  |
+| Portarias publicadas (recursos já incorporados) | PORTARIA Nº 2.418/GM/MS, de 19/10/2012 | 552.203,52 |
+|  | PORTARIA Nº 2.017/GM/MS, de 19/10/2016 | 1.112.505,25 |
+| Recursos Novos (a incorporar) | Conforme o Plano Operativo/2018 | 2.590.252,00 |
+| Novo Valor Anual | 4.254.960,77 |  |

@@ -37,4 +37,9 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td></tr><tr><td><p>MG</p></td><td><p>314040</p></td><td><p>Marmelópolis</p></td></tr><tr><td><p>MG</p></td><td><p>316050</p></td><td><p>Santo Antônio do Rio Abaixo</p></td></tr><tr><td><p>SP</p></td><td><p>351350</p></td><td><p>Cubatão</p></td></tr><tr><td><p>TO</p></td><td><p>170382</p></td><td><p>Cachoeirinha</p></td></tr></table>
+| UF | IBGE | Município |
+| --- | --- | --- |
+| MG | 314040 | Marmelópolis |
+| MG | 316050 | Santo Antônio do Rio Abaixo |
+| SP | 351350 | Cubatão |
+| TO | 170382 | Cachoeirinha |

@@ -39,13 +39,36 @@ A investigação foi iniciada por intermédio da Circular SECEX no14, de 18 de m
 
 Por intermédio da Resolução CAMEX no2, de 16 de janeiro de 2014, publicada no D.O.U. de 17 de janeiro de 2014, foram aplicados direitos antidumping provisórios às importações brasileiras de resina de PP, originárias da República da África do Sul, da República da Coreia e da República da Índia, a serem recolhidos sob as formas de alíquotas específicas fixas, nos montantes especificados a seguir:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Empresas</p></td><td><p>Direito Antidumping Provisório (US$/t)</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Sasol Polymers</p></td><td><p>111,78</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Demais empresas</p></td><td><p>161,96</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chem</p></td><td><p>26,11</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Lotte Chemical</p></td><td><p>30,30</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>GS Caltex</p></td><td><p>29,12</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Hyosung Corporation</p></td><td><p>29,12</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Samsung Total Petrochemicals</p></td><td><p>29,12</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Demais empresas</p></td><td><p>101,39</p></td></tr><tr><td><p>Índia</p></td><td><p>Reliance Industries</p></td><td><p>100,22</p></td></tr><tr><td><p>Índia</p></td><td><p>Demais empresas</p></td><td><p>109,89</p></td></tr></table>
+| País | Empresas | Direito Antidumping Provisório (US$/t) |
+| --- | --- | --- |
+| África do Sul | Sasol Polymers | 111,78 |
+| África do Sul | Demais empresas | 161,96 |
+| Coreia do Sul | LG Chem | 26,11 |
+| Coreia do Sul | Lotte Chemical | 30,30 |
+| Coreia do Sul | GS Caltex | 29,12 |
+| Coreia do Sul | Hyosung Corporation | 29,12 |
+| Coreia do Sul | Samsung Total Petrochemicals | 29,12 |
+| Coreia do Sul | Demais empresas | 101,39 |
+| Índia | Reliance Industries | 100,22 |
+| Índia | Demais empresas | 109,89 |
 
 Nos termos da Circular SECEX no8, de 21 de fevereiro de 2014, publicada no D.O.U de 24 de fevereiro de 2014, o prazo regulamentar para encerramento da investigação foi prorrogado por até seis meses, consoante o art. 39 do decreto nº 1.602, de 1995.
 
 Por intermédio da Resolução CAMEX no75, de 27 de agosto de 2014, publicada no D.O.U. de 28 de agosto de 2014, foi encerrada a investigação com a aplicação de direitos antidumping às importações de resina de PP originárias das República da África do Sul, República da Coreia e República da Índia na forma de alíquota ad valorem, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Ad Valorem</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Grupo Sasol</p></td><td><p>16%</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Demais empresas</p></td><td><p>16%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chem</p></td><td><p>3,2%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Lotte Chemical</p></td><td><p>2,4%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>GS Caltex</p></td><td><p>2,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Hyosung Corporation</p></td><td><p>2,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Samsung Total Petrochemicals</p></td><td><p>2,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>SK Chemical</p></td><td><p>6,3%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Demais empresas</p></td><td><p>6,3%</p></td></tr><tr><td><p>Índia</p></td><td><p>Reliance Industries Limited</p></td><td><p>6,4%</p></td></tr><tr><td><p>Índia</p></td><td><p>Demais empresas</p></td><td><p>9,9%</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Ad Valorem |
+| --- | --- | --- |
+| África do Sul | Grupo Sasol | 16% |
+| África do Sul | Demais empresas | 16% |
+| Coreia do Sul | LG Chem | 3,2% |
+| Coreia do Sul | Lotte Chemical | 2,4% |
+| Coreia do Sul | GS Caltex | 2,6% |
+| Coreia do Sul | Hyosung Corporation | 2,6% |
+| Coreia do Sul | Samsung Total Petrochemicals | 2,6% |
+| Coreia do Sul | SK Chemical | 6,3% |
+| Coreia do Sul | Demais empresas | 6,3% |
+| Índia | Reliance Industries Limited | 6,4% |
+| Índia | Demais empresas | 9,9% |
 
 1.2. Da investigação paralela de subsídios
 
@@ -339,7 +362,14 @@ Os ofícios convocando a audiência e indicando a data, local e os temas especí
 
 São apresentados no quadro abaixo os prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013, conforme estabelecido pelo § 5odo art. 65 do Regulamento Brasileiro. Recorde-se que tais prazos servirão de parâmetro para o restante da presente revisão:
 
-<table><tr></tr><tr><td><p>Disposição legal</p><p>Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art. 55</p></td><td><p>Audiência entre as partes</p></td><td><p>12/05/2020</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da revisão</p></td><td><p>25/05/2020</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>15/07/2020</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>30/06/2020</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo</p></td><td><p>20/07/2020</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final</p></td><td><p>30/07/2020</p></td></tr></table>
+| Disposição legal<br>Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 55 | Audiência entre as partes | 12/05/2020 |
+| art.59 | Encerramento da fase probatória da revisão | 25/05/2020 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 15/07/2020 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 30/06/2020 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo | 20/07/2020 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 30/07/2020 |
 
 3\. DO PRODUTO E DA SIMILARIDADE
 
@@ -437,13 +467,30 @@ Verificou-se que foram apresentadas meras alegações sobre diferenças entre o 
 
 O produto objeto do direito antidumping é comumente classificado no subitem 3902.10.20 da NCM, para a resina de PP homo, ao passo que a resina de PP copo é comumente classificada no item 3902.30.00. As descrições desses itens são apresentadas na tabela a seguir:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>3902.10.20</p></td><td><p>Polímeros de Propileno ou de Outras Olefinas, em Formas Primárias; Polipropileno; Sem Carga</p></td></tr><tr><td><p>3902.30.00</p></td><td><p>Polímeros de Propileno ou de Outras Olefinas, em Formas Primárias; Copolímeros de Propileno</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 3902.10.20 | Polímeros de Propileno ou de Outras Olefinas, em Formas Primárias; Polipropileno; Sem Carga |
+| 3902.30.00 | Polímeros de Propileno ou de Outras Olefinas, em Formas Primárias; Copolímeros de Propileno |
 
 A alíquota do Imposto de Importação desse item tarifário manteve-se em 14% durante todo o período de análise de indícios de continuação ou retomada do dano.
 
 Acrescenta-se que o Brasil possui os acordos de preferências tarifárias, exibidos na tabela a seguir, relativos aos supracitados códigos NCM, que vigoraram durante todo o período de análise de indícios de continuação ou retomada de dano.
 
-<table><tr></tr><tr><td><p>País beneficiado</p></td><td><p>Acordo</p></td><td><p>Preferência</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36- Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35- Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - Mercosul - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE59 - Mercosul - Equador</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE58 - Mercosul - Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>ACE59 - Mercosul - Venezuela</p></td><td><p>100%</p></td></tr><tr><td><p>Egito</p></td><td><p>Mercosul - Egito</p></td><td><p>25%</p></td></tr><tr><td><p>Panamá</p></td><td><p>APTR04 - Panamá - Brasil</p></td><td><p>28%</p></td></tr></table>
+| País beneficiado | Acordo | Preferência |
+| --- | --- | --- |
+| Argentina | ACE18 - Mercosul | 100% |
+| Bolívia | ACE36- Mercosul-Bolívia | 100% |
+| Chile | ACE35- Mercosul-Chile | 100% |
+| Colômbia | ACE59 - Mercosul - Colômbia | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28% |
+| Equador | ACE59 - Mercosul - Equador | 100% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE18 - Mercosul | 100% |
+| Peru | ACE58 - Mercosul - Peru | 100% |
+| Uruguai | ACE18 - Mercosul | 100% |
+| Venezuela | ACE59 - Mercosul - Venezuela | 100% |
+| Egito | Mercosul - Egito | 25% |
+| Panamá | APTR04 - Panamá - Brasil | 28% |
 
 As importações de PP da África do Sul, Coreia e Índia não recebem - e não receberam durante o período de revisão - qualquer preferência tarifária, de forma que a alíquota do imposto de importação incidente foi 14%, salvo no caso de operações realizadas sob o regime de drawback e para a Zona Franca de Manaus.
 
@@ -507,7 +554,20 @@ Cabe ressaltar que a estrutura de custo na Coreia do Sul foi apurada a partir de
 
 No que diz respeito à estrutura de custos, a metodologia proposta pela peticionária leva em consideração cinco tipos de tecnologia utilizados pelos produtores sul-coreanos para a produção de resina de PP homopolímero (PP Homo) e copolímero (PP Copo), a saber:
 
-<table><tr></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Capacidade (t/ano)</p></td></tr><tr><td><p>Unipol</p></td><td><p>PP Homo</p></td><td><p>400</p></td></tr><tr><td></td><td><p>PP Homo</p></td><td><p>500</p></td></tr><tr><td></td><td><p>PP Copo</p></td><td><p>400</p></td></tr><tr><td><p>Spheripol</p></td><td><p>PP Homo</p></td><td><p>400</p></td></tr><tr><td></td><td><p>PP Copo</p></td><td><p>400</p></td></tr><tr><td></td><td><p>PP Copo</p></td><td><p>600</p></td></tr><tr><td><p>Spherizone</p></td><td><p>PP Homo</p></td><td><p>400</p></td></tr><tr><td></td><td><p>PP Copo</p></td><td><p>400</p></td></tr><tr><td><p>Hypol</p></td><td><p>PP Homo</p></td><td><p>400</p></td></tr><tr><td></td><td><p>PP Copo</p></td><td><p>400</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>PP Homo</p></td><td><p>400</p></td></tr><tr><td></td><td><p>PP Copo</p></td><td><p>400</p></td></tr></table>
+| Tecnologia | Tipo de produto | Capacidade (t/ano) |
+| --- | --- | --- |
+| Unipol | PP Homo | 400 |
+|  | PP Homo | 500 |
+|  | PP Copo | 400 |
+| Spheripol | PP Homo | 400 |
+|  | PP Copo | 400 |
+|  | PP Copo | 600 |
+| Spherizone | PP Homo | 400 |
+|  | PP Copo | 400 |
+| Hypol | PP Homo | 400 |
+|  | PP Copo | 400 |
+| Sumitomo | PP Homo | 400 |
+|  | PP Copo | 400 |
 
 De acordo com a peticionária, o produtor Grace utilizaria o processo Unipol, a LyondellBasell utilizaria os processos Spheripol e Spherizone, a Mitsui, o processo Hypol e a Sumitomo, o processo Sumitomo.
 
@@ -535,25 +595,134 @@ Os preços do propileno e etileno, principais matérias-primas para a produção
 
 Cabe sublinhar que não foram considerados os preços constantes na publicação Nexant, já que estes dizem respeito unicamente ao segundo trimestre de 2018, enquanto no IHS Markit foi possível obter os preços médios de P5. Assim, foram considerados os preços de [CONFIDENCIAL] US$/t para propileno e [CONFIDENCIAL] US$/t para etileno, que dizem respeito aos preços praticados na Ásia em P5. Tais preços foram multiplicados pelos coeficientes técnicos de consumo dessas matérias-primas por tonelada de resina de PP produzida, publicados pela Nexant, conforme segue:
 
-<table><tr><td><p>Custo de Propileno [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Preço (US$/ton)</p><p>[A]</p></td><td><p>Coeficiente técnico (t propileno/t de resina de PP</p><p>[B]</p></td><td><p>Custo Propileno (US$/t resina de PP)</p><p>[A*B]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spherizone</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Propileno [CONFIDENCIAL] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Preço (US$/ton)<br>[A] | Coeficiente técnico (t propileno/t de resina de PP<br>[B] | Custo Propileno (US$/t resina de PP)<br>[A\*B] |
+| Unipol | Homo | [CONF.] | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Spheripol | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Spherizone | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Hypol | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Sumitomo | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
 
-<table><tr><td><p>Custo de Etileno [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Preço (US$/ton)</p><p>[A]</p></td><td><p>Coeficiente técnico (t etileno/t de resina de PP</p><p>[B]</p></td><td><p>Custo Etileno (US$/t de resina de PP)</p><p>[A*B]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spherizone</p></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Etileno [CONFIDENCIAL] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Preço (US$/ton)<br>[A] | Coeficiente técnico (t etileno/t de resina de PP<br>[B] | Custo Etileno (US$/t de resina de PP)<br>[A\*B] |
+| Unipol | Copo | [CONF.] | [CONF.] | [CONF.] |
+| Spheripol | Copo |  | [CONF.] | [CONF.] |
+| Spherizone | Copo |  | [CONF.] | [CONF.] |
+| Hypol | Copo |  | [CONF.] | [CONF.] |
+| Sumitomo | Copo |  | [CONF.] | [CONF.] |
 
 Ressalta-se, consoante disposto no item 3, ao se adicionar monômeros de eteno (ou etileno), obtém-se a resina de polipropileno na forma de copolímero (PP Copo). Desse modo, no processo produtivo para a obtenção de homopolímero (PP Homo), não se utiliza etileno.
 
 Para os demais itens de matéria-prima e insumos, como hidrogênio, catalisadores e químicos e aditivos de extrusão, foram considerados os valores e coeficientes técnicos divulgados pela Nexant, já que há pouca variação de preço e representam menos de [CONFIDENCIAL]% do custo variável de produção de resina de PP. Para o cálculo da rubrica catalisadores tendo por base resposta enviada pela Nexant por meio de correio eletrônico, a referência é a de [CONFIDENCIAL]. O valor representaria [CONFIDENCIAL]. No que diz respeito a químicos [CONFIDENCIAL] e pacote básico de aditivos, a peticionária informou que [CONFIDENCIAL]. Desse modo, tem-se:
 
-<table><tr><td><p>Custo de Hidrogênio [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Preço (US$/ton)</p><p>[A]</p></td><td><p>Coeficiente técnico (t Hidrogênio/t de resina de PP</p><p>[B]</p></td><td><p>Custo Hidrogênio (US$/t resina de PP)</p><p>[A*B]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spherizone</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Hidrogênio [CONFIDENCIAL] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Preço (US$/ton)<br>[A] | Coeficiente técnico (t Hidrogênio/t de resina de PP<br>[B] | Custo Hidrogênio (US$/t resina de PP)<br>[A\*B] |
+| Unipol | Homo | [CONF.] | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Spheripol | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Spherizone | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Hypol | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
+| Sumitomo | Homo |  | [CONF.] | [CONF.] |
+|  | Copo |  | [CONF.] | [CONF.] |
 
-<table><tr><td><p>Custo de Catalisadores e Químicos (C&amp;Q) [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Custo C&amp;Q (US$/t resina de PP)</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spherizone</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Catalisadores e Químicos (C&amp;Q) [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+| Tecnologia | Tipo de produto | Custo C&amp;Q (US$/t resina de PP) |
+| Unipol | Homo | [CONF.] |
+|  | Copo | [CONF.] |
+| Spheripol | Homo | [CONF.] |
+|  | Copo | [CONF.] |
+| Spherizone | Homo | [CONF.] |
+|  | Copo | [CONF.] |
+| Hypol | Homo | [CONF.] |
+|  | Copo | [CONF.] |
+| Sumitomo | Homo | [CONF.] |
+|  | Copo | [CONF.] |
 
-<table><tr><td><p>Custo de Aditivos de Extrusão [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Custo Aditivos (US$/t resina de PP)</p></td></tr><tr><td><p>Todas</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Copo</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Aditivos de Extrusão [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+| Tecnologia | Tipo de produto | Custo Aditivos (US$/t resina de PP) |
+| Todas | Homo | [CONF.] |
+|  | Copo | [CONF.] |
 
 Destaca-se que para as rubricas Catalisadores e Químicos, bem como Aditivos de extrusão, não foram apresentados pela Nexant coeficientes técnicos nem preço desses elementos.
 
 Já com relação às utilidades, foram utilizados coeficientes técnicos e preços por utilidade publicados pela Nexant, indicados no campo Utilities de cada estrutura de custo, levando também em consideração o tipo de produto e a tecnologia considerada, conforme segue:
 
-<table><tr><td><p>Custo de Utilidades [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Utilidade</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (t utilidade/t de resina de PP [B]</p></td><td><p>Custo Utilidades (US$/t resina de PP)</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sheripol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sheripol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sherizone</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sherizone</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Utilidades [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Utilidade | Preço (US$/unidade) | Coeficiente técnico (t utilidade/t de resina de PP [B] | Custo Utilidades (US$/t resina de PP) |
+| Unipol | Homo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Unipol | Copo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Sheripol | Homo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Sheripol | Copo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Sherizone | Homo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Sherizone | Copo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Hypol | Homo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Hypol | Copo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Sumitomo | Homo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Sumitomo | Copo | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 
 No que concerne o custo de mão de obra, a metodologia do estudo da Nexant considerou um total de [CONFIDENCIAL] para linha de produção para todas as tecnologias e tipos de produto considerados, [CONFIDENCIAL]. A respeito da metodologia utilizada, a peticionária esclareceu que o cálculo inclui [CONFIDENCIAL]. Em correio eletrônico enviado pela Nexant para a peticionária, anexado aos autos do processo, ainda foi explicado:
 
@@ -561,15 +730,134 @@ No que concerne o custo de mão de obra, a metodologia do estudo da Nexant consi
 
 Com o intuito de se chegar ao custo da mão de obra por tonelada de resina de PP, a quantidade de empregados foi multiplicada pelo salário anual e dividida pela capacidade anual de produção considerada:
 
-<table><tr><td><p>Custo de Mão-de-obra [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Função</p></td><td><p>Salário por empregado/ano (US$)</p></td><td><p>Quantidade empregados</p></td><td><p>Custo de mão de obra (US$/t)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>[CONF.] t/ano</p></td><td><p>[CONF.] t/ano</p></td><td><p>[CONF.] t/ano</p></td></tr><tr><td><p>Todas</p></td><td><p>Todos</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td><p>Total</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Mão-de-obra [CONFIDENCIAL] |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Função | Salário por empregado/ano (US$) | Quantidade empregados | Custo de mão de obra (US$/t) |  |  |
+|  |  |  |  |  | [CONF.] t/ano | [CONF.] t/ano | [CONF.] t/ano |
+| Todas | Todos | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+|  | Total | [CONF.] | [CONF.] | [CONF.] |  |  |  |
 
 Outros custos fixos e variáveis, como manutenção, gastos gerais, seguro e depreciação, foram baseados em percentuais estabelecidos no estudo da Nexant incidentes sobre os valores e/ou premissas adotadas no cálculo, que leva em consideração a capacidade de produção anual:
 
-<table><tr><td><p>Custo de Outros Custos Fixos/Variáveis [CONFIDENCIAL]</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Outros custos fixos/variáveis</p></td><td><p>Custo Utilidades</p><p>(US$/t resina de PP)</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p><p>(400 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p><p>(500 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sheripol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sheripol</p></td><td><p>Copo</p><p>(400 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sherizone</p></td><td><p>Copo</p><p>(600 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sherizone</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sherizone</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Custo de Outros Custos Fixos/Variáveis [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Outros custos fixos/variáveis | Custo Utilidades<br>(US$/t resina de PP) |
+| Unipol | Homo<br>(400 mil t) | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Unipol | Homo<br>(500 mil t) | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Unipol | Copo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sheripol | Homo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sheripol | Copo<br>(400 mil t) | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sherizone | Copo<br>(600 mil t) | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sherizone | Homo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sherizone | Copo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Hypol | Homo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Hypol | Copo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sumitomo | Homo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+| Sumitomo | Copo | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |
 
 Ao se somar os custos referentes a matérias-primas e insumo (propileno, etileno, hidrogênio, catalisadores e químicos e aditivos de extrusão), a utilidades, à mão de obra e a outros custos fixos/variáveis, obtém-se o custo de produção médio para cada rota tecnológica com base no tipo de produto:
 
-<table><tr></tr><tr><td><p>Custo de Produção [CONFIDENCIAL]</p><p>Em US$/t</p></td></tr><tr><td><p>Tecnologia</p></td><td><p>Tipo de produto</p></td><td><p>Rubricas</p></td><td><p>Custo Rubrica</p><p>(US$/t)</p></td><td><p>Custo de Produção</p><p>(US$/t)</p></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p><p>(400 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Unipol</p></td><td><p>Homo</p><p>(500 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Unipol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sheripol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sheripol</p></td><td><p>Copo</p><p>(400 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sherizone</p></td><td><p>Copo</p><p>(600 mil t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sherizone</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sherizone</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Hypol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td><p>Sumitomo</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr><tr><td></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td></td></tr></table>
+| Custo de Produção [CONFIDENCIAL]<br>Em US$/t |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Tecnologia | Tipo de produto | Rubricas | Custo Rubrica<br>(US$/t) | Custo de Produção<br>(US$/t) |
+| Unipol | Homo<br>(400 mil t) | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Unipol | Homo<br>(500 mil t) | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Unipol | Copo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sheripol | Homo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sheripol | Copo<br>(400 mil t) | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sherizone | Copo<br>(600 mil t) | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sherizone | Homo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sherizone | Copo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Hypol | Homo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Hypol | Copo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sumitomo | Homo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+| Sumitomo | Copo | [CONF.] | [CONF.] | [CONF.] |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
+|  |  | [CONF.] | [CONF.] |  |
 
 Ao custo de produção calculado foi acrescido montante a título de despesas gerais, administrativas e de vendas, bem como de um montante a título de lucro. No tocante às despesas, a peticionária sugeriu utilizar as despesas obtidas a partir de seus próprios dados, tendo em vista que fazem referência apenas ao negócio de resina de PP. As demonstrações financeiras da LG Chem englobam todos os negócios da empresa, como PVC, ABS, acrilatos, polímeros especiais, e não apenas o relacionado ao produto escopo desta revisão. Considerando que as rubricas referentes a despesas constantes nas demonstrações da LG Chem representam montante superior ao sugerido pela Braskem, a SDCOM, de forma conservadora, julgou razoável o argumento da peticionária e considerou o montante de [CONFIDENCIAL]/t a título de despesas gerais, administrativas e de vendas obtidas a partir das demonstrações de resultado da própria peticionária, com base no sistema SAP da empresa. Para se chegar ao valor em dólares estadunidenses por tonelada, foi dividido o montante calculado para as despesas em comento, em R$, pelo volume produzido pela Braskem em P5, convertido para dólares estadunidenses utilizando-se a taxa média anual obtida no sítio eletrônico do BACEN.
 
@@ -577,7 +865,22 @@ Posteriormente, foi aplicado sobre o custo de produção acrescido de despesas p
 
 Por fim, para se chegar a preço médio de resina de PP Homo e Copo em cada rota, foi feita média simples do preço de cada tipo de produto, chegando-se, assim, ao valor normal construído de US$ 1.427,12/t (um mil quatrocentos e vinte e sete dólares estadunidenses e doze centavos por tonelada) para a Coreia do Sul:
 
-<table><tr><td><p>Valor normal construído - Coreia do Sul [CONFIDENCIAL] - Em US$/t</p></td></tr><tr><td><p><strong>Tecnologia</strong></p></td><td><p>Família</p></td><td><p>Custo de Produção (US$/t)</p></td><td><p>SGA</p><p>(US$/t)</p></td><td><p>Custo Total</p><p>(US$/t)</p></td><td><p>Margem de Lucro</p><p>(US$/t)</p></td><td><p>Valor Normal</p><p>(US$/t)</p></td></tr><tr><td><p>Unipol 400</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Unipol 500</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Unipol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol 400</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spheripol 600</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spherizone</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Spherizone</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Hypol</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Homo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Sumitomo</p></td><td><p>Copo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>9,1%</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Média</p></td><td><p>1.427,12</p></td></tr></table>
+| Valor normal construído - Coreia do Sul [CONFIDENCIAL] - Em US$/t |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Tecnologia** | Família | Custo de Produção (US$/t) | SGA<br>(US$/t) | Custo Total<br>(US$/t) | Margem de Lucro<br>(US$/t) | Valor Normal<br>(US$/t) |
+| Unipol 400 | Homo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Unipol 500 | Homo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Unipol | Copo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Spheripol | Homo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Spheripol 400 | Copo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Spheripol 600 | Copo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Spherizone | Homo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Spherizone | Copo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Hypol | Homo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Hypol | Copo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Sumitomo | Homo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Sumitomo | Copo | [CONF.] | [CONF.] | [CONF.] | 9,1% | [CONF.] |
+| Média | 1.427,12 |  |  |  |  |  |
 
 Considerou-se, para fins de início da investigação, que o valor normal construído se encontra na condição delivered, já que as despesas comerciais consideradas abarcam gastos com frete.
 
@@ -589,7 +892,10 @@ Para fins de apuração do preço de exportação de resina de PP da Coreia do S
 
 Os dados referentes aos preços de exportação foram apurados tendo por base os dados detalhados das importações brasileiras, disponibilizados pela RFB, na condição FOB, excluindo-se as importações de produtos não abrangidos pelo escopo da investigação, conforme definição constante do item 3.1.
 
-<table><tr><td><p>Preço de Exportação [RESTRITO]</p></td></tr><tr><td><p>Valor FOB (Mil US$)</p></td><td><p>Volume (t)</p></td><td><p><strong>Preço de Exportação FOB (US$/t)</strong></p></td></tr><tr><td><p><strong>[RESTRITO]</strong></p></td><td><p>[RESTRITO]</p></td><td><p>1.348,65</p></td></tr></table>
+| Preço de Exportação [RESTRITO] |  |  |
+| --- | --- | --- |
+| Valor FOB (Mil US$) | Volume (t) | **Preço de Exportação FOB (US$/t)** |
+| **[RESTRITO]** | [RESTRITO] | 1.348,65 |
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da Coreia do Sul de US$ 1.348,65/t (um mil trezentos e quarenta e oito dólares estadunidenses e sessenta e cinco centavos por tonelada).
 
@@ -601,7 +907,10 @@ Para fins de início da revisão, considerou-se que a apuração do preço de ex
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a Coreia do Sul:
 
-<table><tr><td><p><strong>Margem de Dumping</strong></p></td></tr><tr><td><p><strong>Valor Normal</strong></p><p>US$/t</p></td><td><p>Preço de Exportação</p><p>US$/t</p></td><td><p>Margem de Dumping Absoluta</p><p>US$/t</p></td><td><p>Margem de Dumping Relativa</p><p>(%)</p></td></tr><tr><td><p>1.427,12</p></td><td><p>1.348,65</p></td><td><p>78,47</p></td><td><p>5,8</p></td></tr></table>
+| **Margem de Dumping** |  |  |  |
+| --- | --- | --- | --- |
+| **Valor Normal**<br>US$/t | Preço de Exportação<br>US$/t | Margem de Dumping Absoluta<br>US$/t | Margem de Dumping Relativa<br>(%) |
+| 1.427,12 | 1.348,65 | 78,47 | 5,8 |
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da Coreia do Sul alcançou US$ 78,47/t (setenta e oito dólares estadunidenses e quarenta e sete centavos por tonelada)
 
@@ -627,17 +936,188 @@ Mesmo assim, a título de margem de lucro, foi considerado percentual de 9,8% re
 
 As tabelas a seguir resumem a construção do valor normal para a África do Sul considerando rota tecnológica e tipo de produto:
 
-<table><tr><td><p>Valor Normal Construído</p><p>[CONFIDENCIAL] Innovene Homopolymer</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (unidade/t de resina PP</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Total matérias-primas</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.6) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C) Total mão de obra</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D) Total outros custos fixos e variáveis</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(F) Depreciação</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(H) Custo Total (E+F+G)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(J) Lucro</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(K) Preço (I+J)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr></table>
+| Valor Normal Construído<br>[CONFIDENCIAL] Innovene Homopolymer |  |  |  |
+| --- | --- | --- | --- |
+| Rubrica | Preço (US$/unidade) | Coeficiente técnico (unidade/t de resina PP | US$/t |
+| (A) Total matérias-primas |  |  | [Conf.] |
+| (A.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B) Total utilidades | [Conf.] | [Conf.] | [Conf.] |
+| (B.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.6) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C) Total mão de obra | [Conf.] | [Conf.] | [Conf.] |
+| (C.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D) Total outros custos fixos e variáveis | [Conf.] | [Conf.] | [Conf.] |
+| (D.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (E) Custo de Produção (A+B+C+D) |  |  | [Conf.] |
+| (F) Depreciação |  |  | [Conf.] |
+| (G) Despesas Gerais, Administrativas e Comerciais |  |  | [Conf.] |
+| (H) Custo Total (E+F+G) |  |  | [Conf.] |
+| (J) Lucro |  |  | [Conf.] |
+| (K) Preço (I+J) |  |  | [Conf.] |
 
-<table><tr><td><p>Valor Normal Construído</p><p>[CONFIDENCIAL] Innovene Copolymer</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (unidade/t de resina PP</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Total matérias-primas</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.1) Etileno</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.5) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.6) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C) Total mão de obra</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D) Total outros custos fixos e variáveis</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(F) Depreciação</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(H) Custo Total (E+F+G)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(J) Lucro</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(K) Preço (I+J)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr></table>
+| Valor Normal Construído<br>[CONFIDENCIAL] Innovene Copolymer |  |  |  |
+| --- | --- | --- | --- |
+| Rubrica | Preço (US$/unidade) | Coeficiente técnico (unidade/t de resina PP | US$/t |
+| (A) Total matérias-primas |  |  | [Conf.] |
+| (A.1) Etileno | [Conf.] | [Conf.] | [Conf.] |
+| (A.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.5) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B) Total utilidades | [Conf.] | [Conf.] | [Conf.] |
+| (B.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.6) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C) Total mão de obra | [Conf.] | [Conf.] | [Conf.] |
+| (C.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D) Total outros custos fixos e variáveis | [Conf.] | [Conf.] | [Conf.] |
+| (D.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (E) Custo de Produção (A+B+C+D) |  |  | [Conf.] |
+| (F) Depreciação |  |  | [Conf.] |
+| (G) Despesas Gerais, Administrativas e Comerciais |  |  | [Conf.] |
+| (H) Custo Total (E+F+G) |  |  | [Conf.] |
+| (J) Lucro |  |  | [Conf.] |
+| (K) Preço (I+J) |  |  | [Conf.] |
 
-<table><tr><td><p>Valor Normal Construído</p><p>[CONFIDENCIAL] Novelen Homopolymer</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (unidade/t de resina PP</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Total matérias-primas</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.6) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C) Total mão de obra</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D) Total outros custos fixos e variáveis</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(F) Depreciação</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(H) Custo Total (E+F+G)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(J) Lucro</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(K) Preço (I+J)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr></table>
+| Valor Normal Construído<br>[CONFIDENCIAL] Novelen Homopolymer |  |  |  |
+| --- | --- | --- | --- |
+| Rubrica | Preço (US$/unidade) | Coeficiente técnico (unidade/t de resina PP | US$/t |
+| (A) Total matérias-primas |  |  | [Conf.] |
+| (A.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B) Total utilidades | [Conf.] | [Conf.] | [Conf.] |
+| (B.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.6) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C) Total mão de obra | [Conf.] | [Conf.] | [Conf.] |
+| (C.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D) Total outros custos fixos e variáveis | [Conf.] | [Conf.] | [Conf.] |
+| (D.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (E) Custo de Produção (A+B+C+D) |  |  | [Conf.] |
+| (F) Depreciação |  |  | [Conf.] |
+| (G) Despesas Gerais, Administrativas e Comerciais |  |  | [Conf.] |
+| (H) Custo Total (E+F+G) |  |  | [Conf.] |
+| (J) Lucro |  |  | [Conf.] |
+| (K) Preço (I+J) |  |  | [Conf.] |
 
-<table><tr><td><p>Valor Normal Construído</p><p>[CONFIDENCIAL] Novelen Copolymer</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (unidade/t de resina PP</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Total matérias-primas</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.1) Etileno</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.5) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.6) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C) Total mão de obra</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D) Total outros custos fixos e variáveis</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(F) Depreciação</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(H) Custo Total (E+F+G)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(J) Lucro</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(K) Preço (I+J)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr></table>
+| Valor Normal Construído<br>[CONFIDENCIAL] Novelen Copolymer |  |  |  |
+| --- | --- | --- | --- |
+| Rubrica | Preço (US$/unidade) | Coeficiente técnico (unidade/t de resina PP | US$/t |
+| (A) Total matérias-primas |  |  | [Conf.] |
+| (A.1) Etileno | [Conf.] | [Conf.] | [Conf.] |
+| (A.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.5) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B) Total utilidades | [Conf.] | [Conf.] | [Conf.] |
+| (B.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.6) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C) Total mão de obra | [Conf.] | [Conf.] | [Conf.] |
+| (C.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D) Total outros custos fixos e variáveis | [Conf.] | [Conf.] | [Conf.] |
+| (D.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (E) Custo de Produção (A+B+C+D) |  |  | [Conf.] |
+| (F) Depreciação |  |  | [Conf.] |
+| (G) Despesas Gerais, Administrativas e Comerciais |  |  | [Conf.] |
+| (H) Custo Total (E+F+G) |  |  | [Conf.] |
+| (J) Lucro |  |  | [Conf.] |
+| (K) Preço (I+J) |  |  | [Conf.] |
 
-<table><tr><td><p>Valor Normal Construído</p><p>[CONFIDENCIAL] Sheripol Homopolymer</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (unidade/t de resina PP</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Total matérias-primas</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.6) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C) Total mão de obra</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D) Total outros custos fixos e variáveis</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(F) Depreciação</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(H) Custo Total (E+F+G)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(J) Lucro</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(K) Preço (I+J)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr></table>
+| Valor Normal Construído<br>[CONFIDENCIAL] Sheripol Homopolymer |  |  |  |
+| --- | --- | --- | --- |
+| Rubrica | Preço (US$/unidade) | Coeficiente técnico (unidade/t de resina PP | US$/t |
+| (A) Total matérias-primas |  |  | [Conf.] |
+| (A.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B) Total utilidades | [Conf.] | [Conf.] | [Conf.] |
+| (B.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.6) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C) Total mão de obra | [Conf.] | [Conf.] | [Conf.] |
+| (C.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D) Total outros custos fixos e variáveis | [Conf.] | [Conf.] | [Conf.] |
+| (D.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (E) Custo de Produção (A+B+C+D) |  |  | [Conf.] |
+| (F) Depreciação |  |  | [Conf.] |
+| (G) Despesas Gerais, Administrativas e Comerciais |  |  | [Conf.] |
+| (H) Custo Total (E+F+G) |  |  | [Conf.] |
+| (J) Lucro |  |  | [Conf.] |
+| (K) Preço (I+J) |  |  | [Conf.] |
 
-<table><tr><td><p>Valor Normal Construído</p><p>[CONFIDENCIAL] Sheripol Copolymer 400 e 600</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço (US$/unidade)</p></td><td><p>Coeficiente técnico (unidade/t de resina PP</p></td><td><p>US$/t</p></td></tr><tr><td><p>(A) Total matérias-primas</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.1) Etileno</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(A.5) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B) Total utilidades</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.2[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(B.6[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C) Total mão de obra</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(C.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D) Total outros custos fixos e variáveis</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.1) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.2) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.3) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(D.4) [Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>(E) Custo de Produção (A+B+C+D)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(F) Depreciação</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(G) Despesas Gerais, Administrativas e Comerciais</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(H) Custo Total (E+F+G)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(J) Lucro</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr><tr><td><p>(K) Preço (I+J)</p></td><td></td><td></td><td><p>[Conf.]</p></td></tr></table>
+| Valor Normal Construído<br>[CONFIDENCIAL] Sheripol Copolymer 400 e 600 |  |  |  |
+| --- | --- | --- | --- |
+| Rubrica | Preço (US$/unidade) | Coeficiente técnico (unidade/t de resina PP | US$/t |
+| (A) Total matérias-primas |  |  | [Conf.] |
+| (A.1) Etileno | [Conf.] | [Conf.] | [Conf.] |
+| (A.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (A.5) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B) Total utilidades | [Conf.] | [Conf.] | [Conf.] |
+| (B.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.2[Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (B.6[Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C) Total mão de obra | [Conf.] | [Conf.] | [Conf.] |
+| (C.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (C.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D) Total outros custos fixos e variáveis | [Conf.] | [Conf.] | [Conf.] |
+| (D.1) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.2) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.3) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (D.4) [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| (E) Custo de Produção (A+B+C+D) |  |  | [Conf.] |
+| (F) Depreciação |  |  | [Conf.] |
+| (G) Despesas Gerais, Administrativas e Comerciais |  |  | [Conf.] |
+| (H) Custo Total (E+F+G) |  |  | [Conf.] |
+| (J) Lucro |  |  | [Conf.] |
+| (K) Preço (I+J) |  |  | [Conf.] |
 
 Cabe destacar que para a rota [CONFIDENCIAL] a peticionária apresentou metodologia considerando [CONFIDENCIAL] / t. Tendo em vista que a metodologia da Nexant para calcular os custos fixos/variáveis leva em conta a capacidade da planta, tal diferenciação tem impacto no custo total apurado. Após realizar média simples dos dois custos calculados, aplicou-se a margem de lucro de 9,8%.
 
@@ -645,7 +1125,16 @@ Além disso, com relação as despesas gerais, administrativas e de vendas da Br
 
 Por fim, para se chegar a preço médio de resina de PP Homo e Copo em cada rota, foi feita média simples do preço de cada tipo de produto, chegando-se, assim, ao valor normal construído de US$ 1.545,58/t (mil quinhentos e quarenta e cinco dólares estadunidenses e cinquenta e oito centavos por tonelada) para a África do Sul:
 
-<table><tr><td><p>Valor normal construído - África do Sul [CONFIDENCIAL] Em US$/t</p></td></tr><tr><td><p><strong>Tecnologia</strong></p></td><td><p>Família</p></td><td><p>Custo de Produção (US$/t)</p></td><td><p>SGA</p><p>(US$/t)</p></td><td><p>Custo Total</p><p>(US$/t)</p></td><td><p>Margem de Lucro</p><p>(US$/t)</p></td><td><p>Valor Normal</p><p>(US$/t)</p></td></tr><tr><td><p>Innovene</p></td><td><p>HOMO</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Innovene</p></td><td><p>COPO</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Novolen</p></td><td><p>HOMO</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Novolen</p></td><td><p>COPO</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>HOMO</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Spheripol</p></td><td><p>COPO</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Média</p></td><td><p>[Restrito]</p></td></tr></table>
+| Valor normal construído - África do Sul [CONFIDENCIAL] Em US$/t |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Tecnologia** | Família | Custo de Produção (US$/t) | SGA<br>(US$/t) | Custo Total<br>(US$/t) | Margem de Lucro<br>(US$/t) | Valor Normal<br>(US$/t) |
+| Innovene | HOMO | [Conf.] | [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| Innovene | COPO | [Conf.] | [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| Novolen | HOMO | [Conf.] | [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| Novolen | COPO | [Conf.] | [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| Spheripol | HOMO | [Conf.] | [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| Spheripol | COPO | [Conf.] | [Conf.] | [Conf.] | [Conf.] | [Conf.] |
+| Média | [Restrito] |  |  |  |  |  |
 
 Considerou-se, para fins de início da investigação, que o valor normal construído se encontra na condição ex fabrica, já que foram deduzidas as despesas com fretes que constavam nos dados da Braskem.
 
@@ -659,7 +1148,15 @@ Para o cálculo das despesas de exportação (frete interno), frete e seguro int
 
 A partir dessas informações e do valor normal construído já apresentado, apurou-se o valor normal na condição CIF:
 
-<table><tr><td><p>Valor Normal Construído - CIF [RESTRITO] Em US$/t</p></td></tr><tr><td><p><strong>Rubrica</strong></p></td><td><p>US$/t</p></td></tr><tr><td><p><strong>Valor normal construído (condição ex fabrica)</strong></p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p><strong>Valor normal construído FOB</strong></p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal Construído - CIF [RESTRITO] Em US$/t |  |
+| --- | --- |
+| **Rubrica** | US$/t |
+| **Valor normal construído (condição ex fabrica)** | [RESTRITO] |
+| Despesas de Exportação | [RESTRITO] |
+| **Valor normal construído FOB** | [RESTRITO] |
+| Frete internacional | [RESTRITO] |
+| Seguro internacional | [RESTRITO] |
+| Valor normal construído CIF | [RESTRITO] |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações, com alíquota aplicada de 14%.
 
@@ -671,7 +1168,16 @@ Por fim, o valor CIF internado foi convertido de dólar estadunidense (US$) para
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e da conversão cambial.
 
-<table><tr><td><p><strong>Valor Normal Construído - CIF [RESTRITO]</strong></p><p>Em US$/t</p></td></tr><tr><td><p><strong>Rubrica</strong></p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) [a]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de importação (US$/t) [b] = [a] x 14%</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>AFRMM (US$/t) [c] = frete internacional x 25%</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) [d]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p><strong>Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d]</strong></p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Paridade média P5 (R$/US$) [f]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) [g] = [e] x [f]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| **Valor Normal Construído - CIF [RESTRITO]**<br>Em US$/t |  |
+| --- | --- |
+| **Rubrica** | US$/t |
+| Valor normal CIF (US$/t) [a] | [RESTRITO] |
+| Imposto de importação (US$/t) [b] = [a] x 14% | [RESTRITO] |
+| AFRMM (US$/t) [c] = frete internacional x 25% | [RESTRITO] |
+| Despesas de internação (US$/t) [d] | [RESTRITO] |
+| **Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d]** | [RESTRITO] |
+| Paridade média P5 (R$/US$) [f] | [RESTRITO] |
+| Valor normal CIF internado (R$/t) [g] = [e] x [f] | [RESTRITO] |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se o valor normal médio na condição CIF internado de [RESTRITO]R$/t ([RESTRITO]por tonelada).
 
@@ -681,7 +1187,10 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 Assim, para o cálculo do preço de venda da indústria doméstica no mercado interno, deduziram-se do faturamento bruto auferido as seguintes rubricas: descontos e abatimentos, devoluções, frete interno, IPI, ICMS, PIS e COFINS. O faturamento líquido assim obtido foi dividido pelo volume de vendas líquido de devoluções.
 
-<table><tr><td><p><strong>Preço de venda do produto similar no mercado brasileiro [RESTRITO]</strong></p></td></tr><tr><td><p>Faturamento líquido</p><p>(em mil R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço médio</p><p>(R$/t)</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| **Preço de venda do produto similar no mercado brasileiro [RESTRITO]** |  |  |
+| --- | --- | --- |
+| Faturamento líquido<br>(em mil R$) | Volume (t) | Preço médio<br>(R$/t) |
+| [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 Assim, apurou-se o preço médio de venda do produto similar no mercado brasileiro de R$ [RESTRITO]/t [RESTRITO]por tonelada), na condição ex fabrica.
 
@@ -693,7 +1202,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t)</p><p>[a]</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>[b]</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>[c] = [a] - [b]</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>[d] = [c] / [b]</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>1.315,90</p></td><td><p>22,9%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t)<br>[a] | Preço da Indústria Doméstica<br>(R$/t)<br>[b] | Diferença Absoluta<br>(R$/t)<br>[c] = [a] - [b] | Diferença Relativa<br>(%)<br>[d] = [c] / [b] |
+| --- | --- | --- | --- |
+| [RESTRITO] | [RESTRITO] | 1.315,90 | 22,9% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da África do Sul superou o preço de venda da indústria doméstica, conclui-se, para fins de início de revisão, que os produtores/exportadores sul-africanos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -719,7 +1230,13 @@ Para o cálculo do frete e seguro internacional, a peticionária apresentou valo
 
 A partir dessas informações e do valor normal apresentado no item anterior, apurou-se o valor normal na condição CIF:
 
-<table><tr><td><p>Valor Normal Índia - CIF [RESTRITO]</p><p>Em US$/t</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal FOB</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal CIF</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal Índia - CIF [RESTRITO]<br>Em US$/t |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal FOB | [RESTRITO] |
+| Frete internacional | [RESTRITO] |
+| Seguro internacional | [RESTRITO] |
+| Valor normal CIF | [RESTRITO] |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações, com alíquota aplicada de 14%.
 
@@ -731,7 +1248,16 @@ Por fim, o valor CIF internado foi convertido de dólar estadunidense (US$) para
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e da conversão cambial.
 
-<table><tr><td><p><strong>Valor Normal Índia - CIF internado [RESTRITO] -</strong>Em US$/t</p></td></tr><tr><td><p><strong>Rubrica</strong></p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) [a]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>Imposto de importação (US$/t) [b] = [a] x 14%</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>AFRMM (US$/t) [c] = frete internacional x 25%</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>Despesas de internação (US$/t) [d]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p><strong>Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d]</strong></p></td><td><p>[Restr.]</p></td></tr><tr><td><p>Paridade média P5 (R$/US$) [f]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) [g] = [e] x [f]</p></td><td><p>[Restr.]</p></td></tr></table>
+| **Valor Normal Índia - CIF internado [RESTRITO] -**Em US$/t |  |
+| --- | --- |
+| **Rubrica** | US$/t |
+| Valor normal CIF (US$/t) [a] | [Restr.] |
+| Imposto de importação (US$/t) [b] = [a] x 14% | [Restr.] |
+| AFRMM (US$/t) [c] = frete internacional x 25% | [Restr.] |
+| Despesas de internação (US$/t) [d] | [Restr.] |
+| **Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d]** | [Restr.] |
+| Paridade média P5 (R$/US$) [f] | [Restr.] |
+| Valor normal CIF internado (R$/t) [g] = [e] x [f] | [Restr.] |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se o valor normal médio na condição CIF internado de R$[RESTRITO] /t ([RESTRITO por tonelada).
 
@@ -741,7 +1267,10 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 Assim, para o cálculo do preço de venda da indústria doméstica no mercado interno, deduziram-se do faturamento bruto auferido as seguintes rubricas: descontos e abatimentos, devoluções, frete interno, IPI, ICMS, PIS e COFINS. O faturamento líquido assim obtido foi dividido pelo volume de vendas líquido de devoluções.
 
-<table><tr><td><p><strong>Preço de venda do produto similar no mercado brasileiro [RESTRITO]</strong></p></td></tr><tr><td><p>Faturamento líquido</p><p>(em mil R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço médio</p><p>(R$/t)</p></td></tr><tr><td><p>[RESTRITO</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| **Preço de venda do produto similar no mercado brasileiro [RESTRITO]** |  |  |
+| --- | --- | --- |
+| Faturamento líquido<br>(em mil R$) | Volume (t) | Preço médio<br>(R$/t) |
+| [RESTRITO | [RESTRITO] | [RESTRITO] |
 
 Assim, apurou-se o preço médio de venda do produto similar no mercado brasileiro de R$ [RESTRITO]/t ([RESTRITO por tonelada), na condição ex fabrica.
 
@@ -753,7 +1282,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor CIF Internado</p><p>(R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p><strong>511,75</strong></p></td><td><p>8,9%</p></td></tr></table>
+| Valor CIF Internado<br>(R$/t)<br>(a) | Preço da Indústria Doméstica<br>(R$/t)<br>(b) | Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| [RESTRITO] | [RESTRITO] | **511,75** | 8,9% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da Índia superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores indianos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -855,7 +1386,10 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas para efeito de determinação preliminar:
 
-<table><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>lor Normal</p><p>USD/t</p></td><td><p>Preço de Exportação</p><p>USD/t</p></td><td><p>Margem de Dumping Absoluta</p><p>USD/t</p></td><td><p>Margem de Dumping Relativa</p><p>(%)</p></td></tr><tr><td><p>1.208,37</p></td><td><p>1.218,59</p></td><td><p>-10,22</p></td><td><p>- 0,8%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| lor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 1.208,37 | 1.218,59 | -10,22 | - 0,8% |
 
 Dessa forma, para fins desta determinação preliminar, não foi constatada continuação da prática de dumping por parte da LG Chem em suas exportações para o Brasil. Todavia, os dados do questionário do produtor/exportador foram objeto de informações complementares, as quais não foram levadas em consideração neste documento, e ainda serão submetidos a procedimento de verificação in loco. Dessa forma, nos termos do art. 107, a determinação final acerca da continuação da prática de dumping levará em consideração tais elementos.
 
@@ -915,7 +1449,17 @@ As despesas de internação foram apuradas, para fins de determinação prelimin
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e da conversão cambial.
 
-<table><tr></tr><tr><td><p>Valor Normal África do Sul - CIF internado</p><p>[RESTRITO]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal CIF (US$/t) [a]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de importação (US$/t) [b] = [a] x 14%</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>AFRMM (US$/t) [c] = frete internacional x 25%</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) [d]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal África do Sul - CIF internado<br>[RESTRITO] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Preço FOB (US$/t) | [RESTRITO] |
+| Frete internacional (US$/t) | [RESTRITO] |
+| Seguro internacional (US$/t) | [RESTRITO] |
+| Valor normal CIF (US$/t) [a] | [RESTRITO] |
+| Imposto de importação (US$/t) [b] = [a] x 14% | [RESTRITO] |
+| AFRMM (US$/t) [c] = frete internacional x 25% | [RESTRITO] |
+| Despesas de internação (US$/t) [d] | [RESTRITO] |
+| Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d] | [RESTRITO] |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se o valor normal médio na condição CIF internado de [RESTRITO] US$/t ([RESTRITO] por tonelada).
 
@@ -927,11 +1471,26 @@ Assim, para o cálculo do preço de venda da indústria doméstica no mercado in
 
 Considerando que a Sasol vendeu apenas produtos dos tipos [CONFIDENCIAL] no mercado interno em P5, os preços do produto similar nacional se referem a estes tipos de produto e às categorias de cliente das vendas internas daquela empresa.
 
-<table><tr><td><p>Preços de venda no mercado brasileiro [CONFIDENCIAL]</p></td></tr><tr><td><p>Codip</p></td><td><p>Categoria de cliente</p></td><td><p>Faturamento líquido</p><p>(em mil US$)</p></td><td><p>Volume (t)</p></td><td><p>Preço médio</p><p>(US$/t)</p></td></tr><tr><td><p>1A</p></td><td><p>Usuário final</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td></td><td><p>Distribuidor</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>2A</p></td><td><p>Usuário final</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td></td><td><p>Distribuidor</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>2B</p></td><td><p>Usuário final</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr></table>
+| Preços de venda no mercado brasileiro [CONFIDENCIAL] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Codip | Categoria de cliente | Faturamento líquido<br>(em mil US$) | Volume (t) | Preço médio<br>(US$/t) |
+| 1A | Usuário final | [Conf.] | [Conf.] | [Conf.] |
+|  | Distribuidor | [Conf.] | [Conf.] | [Conf.] |
+| 2A | Usuário final | [Conf.] | [Conf.] | [Conf.] |
+|  | Distribuidor | [Conf.] | [Conf.] | [Conf.] |
+| 2B | Usuário final | [Conf.] | [Conf.] | [Conf.] |
 
 Após a obtenção dos preços médios por tonelada da indústria doméstica brasileira por CODIP e categoria de cliente, aqueles foram ponderados pelas quantidades correspondentes vendidas de cada um deles pela Sasol no mercado interno sul-africano. Dessa forma, chegou-se a um preço médio da indústria doméstica considerando o mix dos produtos vendidos pela Sasol no mercado interno sul-africano, conforme disposto na tabela seguinte:
 
-<table><tr><td><p>Preço médio ponderado [CONFIDENCIAL]/[RESTRITO]</p></td></tr><tr><td><p>Codip</p></td><td><p>Categoria de cliente</p></td><td><p>Volume vendido no mercado sul-africano (t)</p></td><td><p>Preço médio da ID</p><p>(US$/t)</p></td></tr><tr><td><p>1A</p></td><td><p>Usuário final</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td></td><td><p>Trading company</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>2A</p></td><td><p>Usuário final</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td></td><td><p>Trading company</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>2B</p></td><td><p>Usuário final</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td></td><td></td><td><p>Preço médio ponderado</p></td><td><p>[Rest.]</p></td></tr></table>
+| Preço médio ponderado [CONFIDENCIAL]/[RESTRITO] |  |  |  |
+| --- | --- | --- | --- |
+| Codip | Categoria de cliente | Volume vendido no mercado sul-africano (t) | Preço médio da ID<br>(US$/t) |
+| 1A | Usuário final | [Conf.] | [Conf.] |
+|  | Trading company | [Conf.] | [Conf.] |
+| 2A | Usuário final | [Conf.] | [Conf.] |
+|  | Trading company | [Conf.] | [Conf.] |
+| 2B | Usuário final | [Conf.] | [Conf.] |
+|  |  | Preço médio ponderado | [Rest.] |
 
 Assim, apurou-se o preço médio de venda do produto similar no mercado brasileiro, ponderado, de [RESTRITO] US$/t ([RESTRITO]), na condição ex fabrica.
 
@@ -941,7 +1500,10 @@ Para fins de determinação preliminar, considerou-se que o preço da indústria
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos, em termos absolutos e relativos.
 
-<table><tr><td><p>Da probabilidade de Reetomada do Dumping</p></td></tr><tr><td><p>Valor CIF Internado</p><p>(US$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(US$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(US$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>106,48</p></td><td><p>6,9%</p></td></tr></table>
+| Da probabilidade de Reetomada do Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor CIF Internado<br>(US$/t)<br>(a) | Preço da Indústria Doméstica<br>(US$/t)<br>(b) | Diferença Absoluta<br>(US$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| [Restr.] | [Restr.] | 106,48 | 6,9% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da África do Sul superou o preço de venda da indústria doméstica, conclui-se, para fins determinação preliminar, que o produtor/exportador sul-africano necessitaria, a fim de conseguir concorrer no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -971,7 +1533,13 @@ Neste sentido, nos termos do §3º do art. 50 do Decreto no8.058, de 2013. Tendo
 
 Deste modo, o valor normal para a Índia foi apurado com base no preço médio da resina de PP destinada ao consumo no mercado interno indiano na Índia, divulgados pela publicação Polymer Update. Para o cálculo do frete e seguro internacional, a peticionária apresentou valores cotados junto a empresa especializada em serviços logísticos, tendo como destino o porto de Santos. Assim como no parecer de início da revisão, foram utilizados os valores de [RESTRITO]/t para o transporte internacional de 25 toneladas do produto do porto de Nhava Sheva na Índia até o porto de Santos e [RESTRITO]/t para o seguro internacional.
 
-<table><tr><td><p>Valor Normal Índia - CIF [RESTRITO]</p><p>Em US$/t</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído FOB</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal Índia - CIF [RESTRITO]<br>Em US$/t |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal construído FOB | [RESTRITO] |
+| Frete internacional | [RESTRITO] |
+| Seguro internacional | [RESTRITO] |
+| Valor normal construído CIF | [RESTRITO] |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações, com alíquota aplicada de 14%.
 
@@ -983,7 +1551,16 @@ Por fim, o valor CIF internado foi convertido de dólar estadunidense (US$) para
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado e da conversão cambial.
 
-<table><tr><td><p>Valor Normal Índia - CIF internado [RESTRITO]</p><p>Em US$/t</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) [a]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de importação (US$/t) [b] = [a] x 14%</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>AFRMM (US$/t) [c] = frete internacional x 25%</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) [d]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Paridade média P5 (R$/US$) [f]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) [g] = [e] x [f]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal Índia - CIF internado [RESTRITO]<br>Em US$/t |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal CIF (US$/t) [a] | [RESTRITO] |
+| Imposto de importação (US$/t) [b] = [a] x 14% | [RESTRITO] |
+| AFRMM (US$/t) [c] = frete internacional x 25% | [RESTRITO] |
+| Despesas de internação (US$/t) [d] | [RESTRITO] |
+| Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d] | [RESTRITO] |
+| Paridade média P5 (R$/US$) [f] | [RESTRITO] |
+| Valor normal CIF internado (R$/t) [g] = [e] x [f] | [RESTRITO] |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se o valor normal médio na condição CIF internado de [RESTRITO] R$/t ([RESTRITO] por tonelada).
 
@@ -995,7 +1572,12 @@ Assim, para o cálculo do preço de venda da indústria doméstica no mercado in
 
 Considerando que a Índia exportou apenas homopolímero para o Brasil, em P5, a preço do produto similar nacional se refere apenas a este tipo de produto, ponderada pela categoria de cliente.
 
-<table><tr><td><p>Preço de venda de homopolímero no mercado brasileiro [CONFIDENCIAL]/[RESTRITO</p></td></tr><tr><td><p>Categoria</p></td><td><p>Faturamento líquido</p><p>(em mil R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço médio</p><p>(R$/t)</p></td></tr><tr><td><p>1</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>2</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>Preço médio ponderado</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Preço de venda de homopolímero no mercado brasileiro [CONFIDENCIAL]/[RESTRITO |  |  |  |
+| --- | --- | --- | --- |
+| Categoria | Faturamento líquido<br>(em mil R$) | Volume (t) | Preço médio<br>(R$/t) |
+| 1 | [Conf.] | [Conf.] | [Conf.] |
+| 2 | [Conf.] | [Conf.] | [Conf.] |
+| Preço médio ponderado | [RESTRITO] |  |  |
 
 Assim, apurou-se o preço médio de venda do produto similar no mercado brasileiro, ponderado, de [RESTRITO] R$/t ([RESTRITO por tonelada), na condição ex fabrica.
 
@@ -1005,7 +1587,10 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr><td><p>Da Probabilidade de Retomada do Dumping [RESTRITO]</p></td></tr><tr><td><p>Valor CIF Internado</p><p>(R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>830,90</p></td><td><p>15,1%</p></td></tr></table>
+| Da Probabilidade de Retomada do Dumping [RESTRITO] |  |  |  |
+| --- | --- | --- | --- |
+| Valor CIF Internado<br>(R$/t)<br>(a) | Preço da Indústria Doméstica<br>(R$/t)<br>(b) | Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| [RESTRITO] | [RESTRITO] | 830,90 | 15,1% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da Índia superou o preço de venda da indústria doméstica, conclui-se, para fins determinação preliminar, que os produtores/exportadores indianos necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -1039,7 +1624,24 @@ Cabe esclarecer que a peticionária apresentou dados sobre o panorama do mercado
 
 A evolução das referidas exportações, de janeiro de 2014 a dezembro de 2018, consta da tabela reproduzida a seguir.
 
-<table><tr><td><p>Volume exportado (t) (Subposições 390230 e 390210) - 10 maiores exportadores mundiais</p></td></tr><tr><td><p>Exportadores</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td><td><p>P5/P1</p></td></tr><tr><td><p>Coreia do Sul (A)</p></td><td><p>2.552.367</p></td><td><p>2.511.665</p></td><td><p>2.548.014</p></td><td><p>2.786.518</p></td><td><p>2.889.285</p></td><td><p>113%</p></td></tr><tr><td><p>África do Sul (B)</p></td><td><p>363.603</p></td><td><p>299.931</p></td><td><p>390.944</p></td><td><p>359.061</p></td><td><p>313.133</p></td><td><p>86%</p></td></tr><tr><td><p>Índia (C)</p></td><td><p>817.801</p></td><td><p>670.677</p></td><td><p>598.001</p></td><td><p>459.256</p></td><td><p>719.379</p></td><td><p>88%</p></td></tr><tr><td><p>Investigadas (D) (D=A+B+C)</p></td><td><p>3.733.771</p></td><td><p>3.482.273</p></td><td><p>3.536.959</p></td><td><p>3.604.835</p></td><td><p>3.921.797</p></td><td><p>105%</p></td></tr><tr><td><p>Bélgica</p></td><td><p>2.101.664</p></td><td><p>2.188.092</p></td><td><p>2.399.042</p></td><td><p>2.375.719</p></td><td><p>2.353.548</p></td><td><p>112%</p></td></tr><tr><td><p>Singapura</p></td><td><p>2.087.316</p></td><td><p>2.160.220</p></td><td><p>2.257.933</p></td><td><p>2.059.621</p></td><td><p>2.264.804</p></td><td><p>109%</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>943.930</p></td><td><p>954.912</p></td><td><p>980.415</p></td><td><p>1.079.226</p></td><td><p>1.066.043</p></td><td><p>113%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>1.789.899</p></td><td><p>1.891.763</p></td><td><p>1.956.283</p></td><td><p>1.986.862</p></td><td><p>1.919.806</p></td><td><p>107%</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>1.620.837</p></td><td><p>1.613.563</p></td><td><p>1.649.065</p></td><td><p>1.850.879</p></td><td><p>1.611.571</p></td><td><p>99%</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>662.787</p></td><td><p>700.346</p></td><td><p>796.497</p></td><td><p>928.211</p></td><td><p>1.035.508</p></td><td><p>156%</p></td></tr><tr><td><p>França</p></td><td><p>1.022.138</p></td><td><p>1.043.283</p></td><td><p>1.029.798</p></td><td><p>1.134.766</p></td><td><p>1.047.492</p></td><td><p>102%</p></td></tr><tr><td><p>Subtotal demais (E)</p></td><td><p>10.228.571</p></td><td><p>10.552.179</p></td><td><p>11.069.033</p></td><td><p>11.415.284</p></td><td><p>11.298.772</p></td><td><p>110%</p></td></tr><tr><td><p>Mundo (F)</p></td><td><p>17.136.004</p></td><td><p>17.610.902</p></td><td><p>19.248.956</p></td><td><p>19.185.474</p></td><td><p>19.964.598</p></td><td><p>117%</p></td></tr><tr><td><p>D/F</p></td><td><p>22%</p></td><td><p>20%</p></td><td><p>18%</p></td><td><p>19%</p></td><td><p>20%</p></td><td></td></tr><tr><td><p>E/F</p></td><td><p>60%</p></td><td><p>60%</p></td><td><p>58%</p></td><td><p>59%</p></td><td><p>57%</p></td><td></td></tr></table>
+| Volume exportado (t) (Subposições 390230 e 390210) - 10 maiores exportadores mundiais |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Exportadores | P1 | P2 | P3 | P4 | P5 | P5/P1 |
+| Coreia do Sul (A) | 2.552.367 | 2.511.665 | 2.548.014 | 2.786.518 | 2.889.285 | 113% |
+| África do Sul (B) | 363.603 | 299.931 | 390.944 | 359.061 | 313.133 | 86% |
+| Índia (C) | 817.801 | 670.677 | 598.001 | 459.256 | 719.379 | 88% |
+| Investigadas (D) (D=A+B+C) | 3.733.771 | 3.482.273 | 3.536.959 | 3.604.835 | 3.921.797 | 105% |
+| Bélgica | 2.101.664 | 2.188.092 | 2.399.042 | 2.375.719 | 2.353.548 | 112% |
+| Singapura | 2.087.316 | 2.160.220 | 2.257.933 | 2.059.621 | 2.264.804 | 109% |
+| Países Baixos | 943.930 | 954.912 | 980.415 | 1.079.226 | 1.066.043 | 113% |
+| Alemanha | 1.789.899 | 1.891.763 | 1.956.283 | 1.986.862 | 1.919.806 | 107% |
+| Estados Unidos da América | 1.620.837 | 1.613.563 | 1.649.065 | 1.850.879 | 1.611.571 | 99% |
+| Taipé Chinês | 662.787 | 700.346 | 796.497 | 928.211 | 1.035.508 | 156% |
+| França | 1.022.138 | 1.043.283 | 1.029.798 | 1.134.766 | 1.047.492 | 102% |
+| Subtotal demais (E) | 10.228.571 | 10.552.179 | 11.069.033 | 11.415.284 | 11.298.772 | 110% |
+| Mundo (F) | 17.136.004 | 17.610.902 | 19.248.956 | 19.185.474 | 19.964.598 | 117% |
+| D/F | 22% | 20% | 18% | 19% | 20% |  |
+| E/F | 60% | 60% | 58% | 59% | 57% |  |
 
 As exportações mundiais de Resina de PP aumentaram 17% no período de P1 a P5, sendo que, dos dez maiores exportadores, África do Sul e Índia, origens investigadas, tiveram as maiores reduções nesse período, 14% e 12%, respectivamente. Por outro lado, as exportações da Coreia do Sul aumentaram 13%, fazendo com que houvesse aumento de 5% de P1 a P5 quando analisadas em conjunto as três origens investigadas.
 
@@ -1055,7 +1657,17 @@ Ressalta-se que, em P5, as exportações de resina de PP das origens investigada
 
 Ressalte-se também que, além de relevantes exportadores de resina de PP, as três origens investigadas são importadoras do produto. A evolução das importações de resina de PP pela Coreia do Sul, África do Sul e Índia, assim como da análise de fluxo de comércio do produto, de janeiro de 2014 a dezembro de 2018, consta da tabela reproduzida a seguir.
 
-<table><tr><td><p>Volume importado (t) (Subposições 3902.10 e 3902.30)</p></td></tr><tr><td><p>Importadores</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Coreia do Sul (A)</p></td><td><p>30.810</p></td><td><p>30.274</p></td><td><p>28.639</p></td><td><p>36.836</p></td><td><p>35.145</p></td></tr><tr><td><p>Exportações líquidas Coreia do Sul</p></td><td><p>2.521.557</p></td><td><p>2.481.391</p></td><td><p>2.519.375</p></td><td><p>2.749.682</p></td><td><p>2.854.140</p></td></tr><tr><td><p>África do Sul (B)</p></td><td><p>33.477</p></td><td><p>39.797</p></td><td><p>36.216</p></td><td><p>42.123</p></td><td><p>51.871</p></td></tr><tr><td><p>Exportações líquidas África do Sul</p></td><td><p>330.126</p></td><td><p>260.134</p></td><td><p>354.728</p></td><td><p>316.938</p></td><td><p>261.262</p></td></tr><tr><td><p>Índia ( C )</p></td><td><p>557.518</p></td><td><p>679.192</p></td><td><p>734.577</p></td><td><p>870.868</p></td><td><p>848.264</p></td></tr><tr><td><p>Exportações líquidas Índia</p></td><td><p>260.283</p></td><td><p>-8.515</p></td><td><p>-136.576</p></td><td><p>-411.612</p></td><td><p>-128.885</p></td></tr><tr><td><p>Investigadas (D) (D= A+B+C)</p></td><td><p>621.805</p></td><td><p>749.263</p></td><td><p>799.432</p></td><td><p>949.827</p></td><td><p>935.280</p></td></tr><tr><td><p>Exportações - Importações</p></td><td><p>3.111.966</p></td><td><p>2.733.010</p></td><td><p>2.737.527</p></td><td><p>2.655.008</p></td><td><p>2.986.517</p></td></tr></table>
+| Volume importado (t) (Subposições 3902.10 e 3902.30) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Importadores | P1 | P2 | P3 | P4 | P5 |
+| Coreia do Sul (A) | 30.810 | 30.274 | 28.639 | 36.836 | 35.145 |
+| Exportações líquidas Coreia do Sul | 2.521.557 | 2.481.391 | 2.519.375 | 2.749.682 | 2.854.140 |
+| África do Sul (B) | 33.477 | 39.797 | 36.216 | 42.123 | 51.871 |
+| Exportações líquidas África do Sul | 330.126 | 260.134 | 354.728 | 316.938 | 261.262 |
+| Índia ( C ) | 557.518 | 679.192 | 734.577 | 870.868 | 848.264 |
+| Exportações líquidas Índia | 260.283 | -8.515 | -136.576 | -411.612 | -128.885 |
+| Investigadas (D) (D= A+B+C) | 621.805 | 749.263 | 799.432 | 949.827 | 935.280 |
+| Exportações - Importações | 3.111.966 | 2.733.010 | 2.737.527 | 2.655.008 | 2.986.517 |
 
 Observa-se que as importações realizadas pela Índia foram crescentes ao longo do período até P4, e superaram as exportações desta origem a partir de P2, tendo atingido a maior diferença em P4 (- 411.612 toneladas). Já em P5, as importações desse país diminuíram 3% em relação a P4, enquanto as exportações aumentaram 57%, levando a uma diminuição do déficit do volume de importações de resina de PP (- 128.885 toneladas).
 
@@ -1081,15 +1693,42 @@ Em relação ao panorama do mercado da África do Sul, Coreia do Sul e Índia, a
 
 Os dados do mercado da Coreia do Sul, África do Sul e Índia, constantes do relatório IHS Markit (edição 2019) apresentados na petição, são reproduzidos a seguir:
 
-<table><tr><td><p>Dados do Mercado- Coréia do Sul [RESTRITO] (Em mil toneladas) (Em número índice)</p></td></tr><tr><td><p>Coréia do Sul</p></td><td><p>Período Investigado</p></td></tr><tr><td></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td></tr><tr><td><p>Capacidade (A)</p></td><td><p>100,0</p></td><td><p>100,2</p></td><td><p>99,2</p></td><td><p>103,9</p></td><td><p>103,7</p></td></tr><tr><td><p>Produção (B)</p></td><td><p>100,0</p></td><td><p>99,2</p></td><td><p>100,9</p></td><td><p>105,3</p></td><td><p>101,4</p></td></tr><tr><td><p>Capacidade ociosa (C) (C = A - B)</p></td><td><p>100,0</p></td><td><p>142,3</p></td><td><p>84,5</p></td><td><p>92,6</p></td><td><p>176,5</p></td></tr><tr><td><p>Taxa de operação (B/A)</p></td><td><p>100,0</p></td><td><p>97,9</p></td><td><p>101,1</p></td><td><p>101,1</p></td><td><p>96,9</p></td></tr><tr><td><p>Demanda mundial (E)</p></td><td><p>100,0</p></td><td><p>107,6</p></td><td><p>105,8</p></td><td><p>104,4</p></td><td><p>105,3</p></td></tr><tr><td><p>Demanda brasileira (F)</p></td><td><p>100,0</p></td><td><p>93,6</p></td><td><p>106,4</p></td><td><p>104,8</p></td><td><p>100,3</p></td></tr></table>
+| Dados do Mercado- Coréia do Sul [RESTRITO] (Em mil toneladas) (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Coréia do Sul | Período Investigado |  |  |  |  |
+|  | 2014 | 2015 | 2016 | 2017 | 2018 |
+| Capacidade (A) | 100,0 | 100,2 | 99,2 | 103,9 | 103,7 |
+| Produção (B) | 100,0 | 99,2 | 100,9 | 105,3 | 101,4 |
+| Capacidade ociosa (C) (C = A - B) | 100,0 | 142,3 | 84,5 | 92,6 | 176,5 |
+| Taxa de operação (B/A) | 100,0 | 97,9 | 101,1 | 101,1 | 96,9 |
+| Demanda mundial (E) | 100,0 | 107,6 | 105,8 | 104,4 | 105,3 |
+| Demanda brasileira (F) | 100,0 | 93,6 | 106,4 | 104,8 | 100,3 |
 
 Observa-se a elevação da capacidade ociosa da Coreia do Sul, que aumentou [RESTRITO] toneladas de P1 para P5 (+ [RESTRITO] 3 p.p.).
 
-<table><tr><td><p>Dados do Mercado - África do Sul [RESTRITO] (Em mil toneladas) (Em número índice)</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Período Investigado</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Capacidade (A)</p></td><td><p>100,0</p></td><td><p>96,3</p></td><td><p>96,3</p></td><td><p>96,3</p></td><td><p>96,3</p></td></tr><tr><td><p>Produção (B)</p></td><td><p>100,0</p></td><td><p>96,3</p></td><td><p>97,6</p></td><td><p>97,9</p></td><td><p>99,8</p></td></tr><tr><td><p>Capacidade ociosa (C) (C = A - B)</p></td><td><p>100,0</p></td><td><p>171,9</p></td><td><p>125,5</p></td><td><p>117,4</p></td><td><p>101,2</p></td></tr><tr><td><p>Taxa de operação (B/A)</p></td><td><p>100,0</p></td><td><p>96,8</p></td><td><p>96,7</p></td><td><p>98,9</p></td><td><p>98,9</p></td></tr><tr><td><p>Demanda mundial (E)</p></td><td><p>100,0</p></td><td><p>107,6</p></td><td><p>105,8</p></td><td><p>104,4</p></td><td><p>105,3</p></td></tr><tr><td><p>Demanda brasileira (F)</p></td><td><p>100,0</p></td><td><p>93,6</p></td><td><p>106,4</p></td><td><p>104,8</p></td><td><p>100,3</p></td></tr></table>
+| Dados do Mercado - África do Sul [RESTRITO] (Em mil toneladas) (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| África do Sul | Período Investigado |  |  |  |  |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Capacidade (A) | 100,0 | 96,3 | 96,3 | 96,3 | 96,3 |
+| Produção (B) | 100,0 | 96,3 | 97,6 | 97,9 | 99,8 |
+| Capacidade ociosa (C) (C = A - B) | 100,0 | 171,9 | 125,5 | 117,4 | 101,2 |
+| Taxa de operação (B/A) | 100,0 | 96,8 | 96,7 | 98,9 | 98,9 |
+| Demanda mundial (E) | 100,0 | 107,6 | 105,8 | 104,4 | 105,3 |
+| Demanda brasileira (F) | 100,0 | 93,6 | 106,4 | 104,8 | 100,3 |
 
 Observa-se evolução da capacidade ociosa da África do Sul, que aumentou [RESTRITO] toneladas de P1 para P5 (+ [RESTRITO] p.p.).
 
-<table><tr><td><p>Dados do Mercado - Índia (Em mil toneladas) (em Número índice)</p></td></tr><tr><td><p>Índia</p></td><td><p>Período Investigado</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Capacidade (A)</p></td><td><p>100,0</p></td><td><p>116,8</p></td><td><p>118,0</p></td><td><p>119,1</p></td><td><p>115,2</p></td></tr><tr><td><p>Produção (B)</p></td><td><p>100,0</p></td><td><p>110,9</p></td><td><p>103,6</p></td><td><p>100,2</p></td><td><p>113,2</p></td></tr><tr><td><p>Capacidade ociosa (C) (C = A - B)</p></td><td><p>100,0</p></td><td><p>50,0</p></td><td><p>168,4</p></td><td><p>204,4</p></td><td><p>42,0</p></td></tr><tr><td><p>Taxa de operação (B/A)</p></td><td><p>100,0</p></td><td><p>105,5</p></td><td><p>96,9</p></td><td><p>93,5</p></td><td><p>109,2</p></td></tr><tr><td><p>Demanda mundial (E)</p></td><td><p>100,0</p></td><td><p>107,6</p></td><td><p>105,8</p></td><td><p>104,4</p></td><td><p>105,3</p></td></tr><tr><td><p>Demanda brasileira (F)</p></td><td><p>100,0</p></td><td><p>93,6</p></td><td><p>106,4</p></td><td><p>104,8</p></td><td><p>100,3</p></td></tr></table>
+| Dados do Mercado - Índia (Em mil toneladas) (em Número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Índia | Período Investigado |  |  |  |  |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Capacidade (A) | 100,0 | 116,8 | 118,0 | 119,1 | 115,2 |
+| Produção (B) | 100,0 | 110,9 | 103,6 | 100,2 | 113,2 |
+| Capacidade ociosa (C) (C = A - B) | 100,0 | 50,0 | 168,4 | 204,4 | 42,0 |
+| Taxa de operação (B/A) | 100,0 | 105,5 | 96,9 | 93,5 | 109,2 |
+| Demanda mundial (E) | 100,0 | 107,6 | 105,8 | 104,4 | 105,3 |
+| Demanda brasileira (F) | 100,0 | 93,6 | 106,4 | 104,8 | 100,3 |
 
 Observa-se a redução da capacidade ociosa da Índia, que retrocedeu [RESTRITO] toneladas de P1 para P5. Contudo, segundo o relatório IHS, haveria previsão de instalação de uma nova planta na Índia no início de 2019, com capacidade de [RESTRITO] toneladas, conforme corroborado por notícias encontradas na Internet. Há, adicionalmente, notícias sobre novas plantas entrando em produção com datas estimadas para janeiro de 2020, em Panipat, com duas linhas de capacidade de 340.000 toneladas/ano cada, as quais aparentemente somariam à capacidade de produção de resina de PP. Há, ainda, notícia sobre investimento da HPCL-Mittal Energy, previsto para 2021, em Bhatinda, com capacidade de 500.000 toneladas por ano, o qual se somaria a uma planta já existente da empresa no mesmo local de 440.000 toneladas por ano.
 
@@ -1125,7 +1764,15 @@ As conclusões sobre o potencial exportador para fins desta determinação preli
 
 Para fins de avaliação do desempenho dos produtores/exportadores em nível individual da empresa sul-africana, sul-coreana e indiana, foram utilizadas informações obtidas dos questionários enviados por esta SDCOM a essas empresas. Tais informações ainda estão pendentes das respostas aos pedidos de informação complementar e de verificação in loco a ser realizada por técnicos da autoridade investigadora. Por esse motivo, para fins desta determinação preliminar, optou-se por utilizar como parâmetro de ociosidade a capacidade instalada nominal, padronizando o tratamento para todas as empresas.
 
-<table><tr><td><p>Sasol (África do Sul) - potencial exportador resina de PP [RESTRITO]</p><p>Em toneladas</p></td></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada de Produção</p></td><td><p>Produção Total</p></td><td><p>Exportações</p></td><td><p>Capacidade Ociosa (nominal)</p></td><td><p>Estoque final</p></td></tr><tr><td></td><td><p>Nominal</p></td><td><p>Efetiva</p></td><td><p>Resina PP</p></td><td><p>Resina PP</p></td><td><p>Resina PP</p></td><td><p>Resina PP</p></td></tr><tr><td><p>P1</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P2</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P3</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P4</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P5</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td></tr></table>
+| Sasol (África do Sul) - potencial exportador resina de PP [RESTRITO]<br>Em toneladas |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Período | Capacidade Instalada de Produção | Produção Total | Exportações | Capacidade Ociosa (nominal) | Estoque final |  |
+|  | Nominal | Efetiva | Resina PP | Resina PP | Resina PP | Resina PP |
+| P1 | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] |
+| P2 | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] |
+| P3 | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] |
+| P4 | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] |
+| P5 | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] |
 
 A respeito da empresa sul-africana Sasol Ltd., primeiramente, convém destacar que sua capacidade instalada é similar àquela constante do relatório do IHS apresentado pela peticionária. Segundo informações disponíveis na Internet no sítio eletrônico da KAP Industrial Holdings Limited, a outra produtora de resina de PP da África do Sul seria a Safripol, cuja produção de resina de PP seria de 117.230 t.
 
@@ -1139,7 +1786,15 @@ A capacidade ociosa apresentou os seguintes percentuais em relação a capacidad
 
 Observou-se, ainda, relevante volume de estoque final de resina PP da Sasol em P5 ([RESTRITO] toneladas.
 
-<table><tr><td><p>LG Chem (Coreia do Sul) - potencial exportador resina de PP [CONFIDENCIAL]/[RESTRITO] - Em toneladas</p></td></tr><tr><td><p>Períodos</p></td><td><p>Capacidade Instalada de produção</p><p>Capacidade Nominal / Efetiva</p><p>(TON)</p></td><td><p>Produção Total</p><p>Resina de Polipropileno</p></td><td><p>Exportações</p></td><td><p>Capacidade ociosa</p></td><td><p>Estoque final</p></td></tr><tr><td></td><td></td><td><p>Total</p></td><td><p>Produto objeto da revisão</p></td><td><p>Produto fora do escopo da revisão</p></td><td></td><td></td><td></td></tr><tr><td><p>P1</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P2</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P3</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P4</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td></tr><tr><td><p>P5</p></td><td></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Restr.]</p></td><td><p>[Conf.]</p></td><td><p>[Restr.]</p></td></tr></table>
+| LG Chem (Coreia do Sul) - potencial exportador resina de PP [CONFIDENCIAL]/[RESTRITO] - Em toneladas |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Períodos | Capacidade Instalada de produção<br>Capacidade Nominal / Efetiva<br>(TON) | Produção Total<br>Resina de Polipropileno | Exportações | Capacidade ociosa | Estoque final |  |  |
+|  |  | Total | Produto objeto da revisão | Produto fora do escopo da revisão |  |  |  |
+| P1 | [Conf.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Conf.] | [Restr.] |
+| P2 | [Conf.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Conf.] | [Restr.] |
+| P3 | [Conf.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Conf.] | [Restr.] |
+| P4 | [Conf.] | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Conf.] | [Restr.] |
+| P5 |  | [Restr.] | [Restr.] | [Restr.] | [Restr.] | [Conf.] | [Restr.] |
 
 A respeito da empresa LG Chem Ltd., primeiramente, convém ressaltar que a empresa solicitou tratamento confidencial às informações de capacidade instalada constantes da tabela acima. Dessa forma, nos termos do §8odo art. 51 do Regulamento Brasileiro, a empresa foi instada a reapresentar os dados em bases restritas no ofício de informações complementares ao questionário. Observou-se que a capacidade instalada nominal e a efetiva foram reportadas com o mesmo valor. Ademais, verificou-se que a produção em P1 foi superior à capacidade instalada nominal, indicando, dessa forma, uma ocupação superior a 100% da capacidade instalada. Nesse sentido, a empresa também foi instada a esclarecer tais informações e reapresentá-las conforme as instruções da Subsecretaria.
 
@@ -1155,7 +1810,14 @@ A capacidade ociosa apresentou os seguintes percentuais em relação a capacidad
 
 Observou-se, ainda, a existência de estoque final de resina PP da LG Chem em P5 de ([RESTRITO] toneladas).
 
-<table><tr><td><p>Reliance (Índia) - potencial exportador resina de PP [RESTRITO] - Em toneladas</p></td></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada de Produção Nominal / Efetiva</p></td><td><p>Produção Total</p></td><td><p>Exportações</p></td><td><p>Capacidade Ociosa</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td></tr><tr><td><p>P2</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td></tr><tr><td><p>P3</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td></tr><tr><td><p>P4</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td></tr><tr><td><p>P5</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td><td><p>[RESTRITO</p></td></tr></table>
+| Reliance (Índia) - potencial exportador resina de PP [RESTRITO] - Em toneladas |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | Capacidade Instalada de Produção Nominal / Efetiva | Produção Total | Exportações | Capacidade Ociosa | Estoque Final |
+| P1 | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO |
+| P2 | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO |
+| P3 | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO |
+| P4 | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO |
+| P5 | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO | [RESTRITO |
 
 A respeito da empresa Reliance, primeiramente, convém observar que a capacidade instalada nominal e a efetiva foram reportadas com o mesmo valor. Ademais, verificou-se que a produção em P5 foi superior à capacidade instalada nominal, indicando, dessa forma, uma ocupação superior a 100% da capacidade instalada. Nesse sentido, assim como no caso da LG Chem, em ofício de informações complementares, a empresa foi instada a esclarecer tais informações e reapresentá-las conforme as instruções da Subsecretaria.
 
@@ -1241,7 +1903,21 @@ Com fulcro no artigo 104 do Regulamento Brasileiro, tendo em vista as análises 
 
 A tabela seguinte apresenta os volumes de importações totais de resina de PP, no período de investigação de indícios de retomada de dano à indústria doméstica, desconsiderando o volume de importações do Brasil do produto objeto originário do produtor sul-coreano LG Chem:
 
-<table><tr><td><p>Importações totais (t) [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>124,5</p></td><td><p>107,9</p></td><td><p>69,9</p></td><td><p>57,5</p></td></tr><tr><td><p>Índia</p></td><td><p>100</p></td><td><p>29,8</p></td><td><p>25,2</p></td><td><p>6,6</p></td><td><p>8,1</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100</p></td><td><p>6,3</p></td><td><p>-</p></td><td><p>0,1</p></td><td><p>0,2</p></td></tr><tr><td><p>Total Origens Objeto do Direito Antidumping</p></td><td><p>100</p></td><td><p>50,5</p></td><td><p>41,6</p></td><td><p>23,9</p></td><td><p>20,5</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>100</p></td><td><p>67,5</p></td><td><p>82,7</p></td><td><p>90,9</p></td><td><p>168,0</p></td></tr><tr><td><p>Argentina</p></td><td><p>100</p></td><td><p>91,5</p></td><td><p>162,6</p></td><td><p>211,3</p></td><td><p>281,6</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100</p></td><td><p>111,0</p></td><td><p>155,5</p></td><td><p>213,4</p></td><td><p>162,0</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100</p></td><td><p>103,0</p></td><td><p>104,8</p></td><td><p>110,0</p></td><td><p>129,7</p></td></tr><tr><td><p>Tailândia</p></td><td><p>100</p></td><td><p>209,1</p></td><td><p>121,3</p></td><td><p>60,6</p></td><td><p>20,0</p></td></tr><tr><td><p>Demais Países</p></td><td><p>100</p></td><td><p>130,7</p></td><td><p>138,0</p></td><td><p>120,7</p></td><td><p>147,3</p></td></tr><tr><td><p>Total (exceto investigada)</p></td><td><p>100</p></td><td><p>102,2</p></td><td><p>125,4</p></td><td><p>141,8</p></td><td><p>173,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>84,3</p></td><td><p>96,3</p></td><td><p>100,9</p></td><td><p>120,7</p></td></tr></table>
+| Importações totais (t) [RESTRITO] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| Coreia do Sul | 100 | 124,5 | 107,9 | 69,9 | 57,5 |
+| Índia | 100 | 29,8 | 25,2 | 6,6 | 8,1 |
+| África do Sul | 100 | 6,3 | - | 0,1 | 0,2 |
+| Total Origens Objeto do Direito Antidumping | 100 | 50,5 | 41,6 | 23,9 | 20,5 |
+| Arábia Saudita | 100 | 67,5 | 82,7 | 90,9 | 168,0 |
+| Argentina | 100 | 91,5 | 162,6 | 211,3 | 281,6 |
+| Colômbia | 100 | 111,0 | 155,5 | 213,4 | 162,0 |
+| Bélgica | 100 | 103,0 | 104,8 | 110,0 | 129,7 |
+| Tailândia | 100 | 209,1 | 121,3 | 60,6 | 20,0 |
+| Demais Países | 100 | 130,7 | 138,0 | 120,7 | 147,3 |
+| Total (exceto investigada) | 100 | 102,2 | 125,4 | 141,8 | 173,9 |
+| Total Geral | 100 | 84,3 | 96,3 | 100,9 | 120,7 |
 
 O volume das importações brasileiras de resina de PP das origens investigadas diminuiu em todos os períodos: 49,5% em P2, 17,7% em P3, 42,5% em P4 e 13,9% em P5, sempre em relação ao período imediatamente anterior. Observando os extremos da série, observa-se um decréscimo de 79,5% das importações brasileiras somadas da Coreia do Sul, Índia e África do Sul.
 
@@ -1251,7 +1927,23 @@ As importações brasileiras totais de resina de PP apresentaram diminuição ap
 
 Ademais, com fulcro no artigo 104 do Regulamento Brasileiro, tendo em vista as análises descritas no item 5.8.1, concluindo preliminarmente pela não probabilidade da continuação do dumping por parte da empresa LG Chem, única empresa que respondeu ao questionário de produtor/exportador, os dados apresentados a seguir foram atualizados, para fins de determinação preliminar, desconsiderando os volumes de importações de resina de PP do Brasil, de acordo com os dados da RFB, cujo produtor tenha sido a LG Chem.
 
-<table><tr><td><p>Importações totais (t) [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>124,5</p></td><td><p>107,9</p></td><td><p>69,9</p></td><td><p>57,5</p></td></tr><tr><td><p>Índia</p></td><td><p>100</p></td><td><p>29,8</p></td><td><p>25,2</p></td><td><p>6,6</p></td><td><p>8,1</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100</p></td><td><p>6,3</p></td><td><p>-</p></td><td><p>0,1</p></td><td><p>0,2</p></td></tr><tr><td><p>Total Origens Objeto do Direito Antidumping</p></td><td><p>100</p></td><td><p>50,5</p></td><td><p>41,6</p></td><td><p>23,9</p></td><td><p>20,5</p></td></tr><tr><td><p>LG Chem</p></td><td><p>100</p></td><td><p>173,0</p></td><td><p>214,2</p></td><td><p>145,9</p></td><td><p>115,3</p></td></tr><tr><td><p>Total Origens Objeto do Direito Antidumping sem a LG Chem</p></td><td><p>100</p></td><td><p>37,3</p></td><td><p>23,0</p></td><td><p>10,7</p></td><td><p>10,4</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>100</p></td><td><p>67,5</p></td><td><p>82,7</p></td><td><p>90,9</p></td><td><p>168,0</p></td></tr><tr><td><p>Argentina</p></td><td><p>100</p></td><td><p>91,5</p></td><td><p>162,6</p></td><td><p>211,3</p></td><td><p>281,6</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100</p></td><td><p>111,0</p></td><td><p>155,5</p></td><td><p>213,4</p></td><td><p>162,0</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100</p></td><td><p>103,0</p></td><td><p>104,8</p></td><td><p>110,0</p></td><td><p>129,7</p></td></tr><tr><td><p>Tailândia</p></td><td><p>100</p></td><td><p>209,1</p></td><td><p>121,3</p></td><td><p>60,6</p></td><td><p>20,0</p></td></tr><tr><td><p>Demais Países</p></td><td><p>100</p></td><td><p>130,7</p></td><td><p>138,0</p></td><td><p>120,7</p></td><td><p>147,3</p></td></tr><tr><td><p>Total (exceto investigada)</p></td><td><p>100</p></td><td><p>102,2</p></td><td><p>125,4</p></td><td><p>141,8</p></td><td><p>173,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>84,3</p></td><td><p>96,3</p></td><td><p>100,9</p></td><td><p>120,7</p></td></tr></table>
+| Importações totais (t) [RESTRITO] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| Coreia do Sul | 100 | 124,5 | 107,9 | 69,9 | 57,5 |
+| Índia | 100 | 29,8 | 25,2 | 6,6 | 8,1 |
+| África do Sul | 100 | 6,3 | - | 0,1 | 0,2 |
+| Total Origens Objeto do Direito Antidumping | 100 | 50,5 | 41,6 | 23,9 | 20,5 |
+| LG Chem | 100 | 173,0 | 214,2 | 145,9 | 115,3 |
+| Total Origens Objeto do Direito Antidumping sem a LG Chem | 100 | 37,3 | 23,0 | 10,7 | 10,4 |
+| Arábia Saudita | 100 | 67,5 | 82,7 | 90,9 | 168,0 |
+| Argentina | 100 | 91,5 | 162,6 | 211,3 | 281,6 |
+| Colômbia | 100 | 111,0 | 155,5 | 213,4 | 162,0 |
+| Bélgica | 100 | 103,0 | 104,8 | 110,0 | 129,7 |
+| Tailândia | 100 | 209,1 | 121,3 | 60,6 | 20,0 |
+| Demais Países | 100 | 130,7 | 138,0 | 120,7 | 147,3 |
+| Total (exceto investigada) | 100 | 102,2 | 125,4 | 141,8 | 173,9 |
+| Total Geral | 100 | 84,3 | 96,3 | 100,9 | 120,7 |
 
 6.1.2. Do valor e do preço das importações
 
@@ -1259,13 +1951,41 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 Os quadros a seguir apresentam a evolução do valor total e do preço CIF das importações totais de resinas de PP no período de revisão de indícios de retomada de dano à indústria doméstica, desconsiderando o volume de importações do Brasil do produto objeto originário do produtor sul-coreano LG Chem. [RESTRITO].
 
-<table><tr><td><p>Valor das importações totais (mil US$ CIF) [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>103,4</p></td><td><p>74,7</p></td><td><p>52,0</p></td><td><p>46,7</p></td></tr><tr><td><p>Índia</p></td><td><p>100</p></td><td><p>26,4</p></td><td><p>17,7</p></td><td><p>4,9</p></td><td><p>7,0</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100</p></td><td><p>5,5</p></td><td><p>-</p></td><td><p>0,1</p></td><td><p>0,3</p></td></tr><tr><td><p>Total Origens Objeto do Direito Antidumping</p></td><td><p>100</p></td><td><p>43,8</p></td><td><p>29,7</p></td><td><p>18,5</p></td><td><p>17,5</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>100</p></td><td><p>56,3</p></td><td><p>53,7</p></td><td><p>64,5</p></td><td><p>135,7</p></td></tr><tr><td><p>Argentina</p></td><td><p>100</p></td><td><p>73,9</p></td><td><p>103,5</p></td><td><p>141,6</p></td><td><p>213,8</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100</p></td><td><p>87,3</p></td><td><p>100,4</p></td><td><p>143,2</p></td><td><p>128,0</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100</p></td><td><p>76,6</p></td><td><p>64,8</p></td><td><p>80,2</p></td><td><p>111,2</p></td></tr><tr><td><p>Tailândia</p></td><td><p>100</p></td><td><p>174,1</p></td><td><p>80,0</p></td><td><p>44,8</p></td><td><p>16,6</p></td></tr><tr><td><p>Demais Países</p></td><td><p>100</p></td><td><p>104,4</p></td><td><p>96,4</p></td><td><p>90,4</p></td><td><p>123,0</p></td></tr><tr><td><p>Total (exceto investigada)</p></td><td><p>100</p></td><td><p>83,5</p></td><td><p>83,7</p></td><td><p>100,2</p></td><td><p>138,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>70,9</p></td><td><p>66,6</p></td><td><p>74,3</p></td><td><p>100,5</p></td></tr></table>
+| Valor das importações totais (mil US$ CIF) [RESTRITO] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| Coreia do Sul | 100 | 103,4 | 74,7 | 52,0 | 46,7 |
+| Índia | 100 | 26,4 | 17,7 | 4,9 | 7,0 |
+| África do Sul | 100 | 5,5 | - | 0,1 | 0,3 |
+| Total Origens Objeto do Direito Antidumping | 100 | 43,8 | 29,7 | 18,5 | 17,5 |
+| Arábia Saudita | 100 | 56,3 | 53,7 | 64,5 | 135,7 |
+| Argentina | 100 | 73,9 | 103,5 | 141,6 | 213,8 |
+| Colômbia | 100 | 87,3 | 100,4 | 143,2 | 128,0 |
+| Bélgica | 100 | 76,6 | 64,8 | 80,2 | 111,2 |
+| Tailândia | 100 | 174,1 | 80,0 | 44,8 | 16,6 |
+| Demais Países | 100 | 104,4 | 96,4 | 90,4 | 123,0 |
+| Total (exceto investigada) | 100 | 83,5 | 83,7 | 100,2 | 138,9 |
+| Total Geral | 100 | 70,9 | 66,6 | 74,3 | 100,5 |
 
 O valor das importações de resina de PP das origens objeto do direito antidumping apresentou retração em todo o período de revisão. De P1 a P2, houve diminuição de 56,2%; de P2 para P3, de 32,1%; de P3 para P4, de 37,9%; e de P4 para P5, de 5,4%. Considerando os extremos da série, observou-se decréscimo de 82,5% do valor das importações de resina de PP objeto do direito antidumping.
 
 Em relação ao produto similar importado das demais origens, observou-se queda apenas de P1 para P2, de 16,5%. Nos demais períodos, houve aumentos sucessivos: 0,2% de P2 para P3, 19,7% de P3 para P4 e 38,7% de P4 para P5. Considerando a variação de todo o período, de P1 a P5, observou-se um aumento de 38,9%.
 
-<table><tr><td><p>Preço das importações totais (US$ CIF/t) [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>83,0</p></td><td><p>69,2</p></td><td><p>74,4</p></td><td><p>81,1</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>88,6</p></td><td><p>70,1</p></td><td><p>73,6</p></td><td><p>87,0</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100,0</p></td><td><p>87,8</p></td><td><p>-</p></td><td><p>103,9</p></td><td><p>120,4</p></td></tr><tr><td><p>Total Origens Objeto do Direito Antidumping</p></td><td><p>100,0</p></td><td><p>86,7</p></td><td><p>71,5</p></td><td><p>77,4</p></td><td><p>85,0</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>100,0</p></td><td><p>83,5</p></td><td><p>65,0</p></td><td><p>70,9</p></td><td><p>80,8</p></td></tr><tr><td><p>Argentina</p></td><td><p>100,0</p></td><td><p>80,8</p></td><td><p>63,7</p></td><td><p>67,0</p></td><td><p>75,9</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100,0</p></td><td><p>78,6</p></td><td><p>64,6</p></td><td><p>67,1</p></td><td><p>79,0</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>74,4</p></td><td><p>61,9</p></td><td><p>73,2</p></td><td><p>86,0</p></td></tr><tr><td><p>Tailândia</p></td><td><p>100,0</p></td><td><p>83,2</p></td><td><p>66,0</p></td><td><p>73,9</p></td><td><p>83,2</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>79,2</p></td><td><p>69,9</p></td><td><p>74,9</p></td><td><p>83,6</p></td></tr><tr><td><p>Total (exceto investigada)</p></td><td><p>100,0</p></td><td><p>81,5</p></td><td><p>66,8</p></td><td><p>70,7</p></td><td><p>79,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>84,0</p></td><td><p>69,2</p></td><td><p>73,7</p></td><td><p>83,3</p></td></tr></table>
+| Preço das importações totais (US$ CIF/t) [RESTRITO] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| Coreia do Sul | 100,0 | 83,0 | 69,2 | 74,4 | 81,1 |
+| Índia | 100,0 | 88,6 | 70,1 | 73,6 | 87,0 |
+| África do Sul | 100,0 | 87,8 | - | 103,9 | 120,4 |
+| Total Origens Objeto do Direito Antidumping | 100,0 | 86,7 | 71,5 | 77,4 | 85,0 |
+| Arábia Saudita | 100,0 | 83,5 | 65,0 | 70,9 | 80,8 |
+| Argentina | 100,0 | 80,8 | 63,7 | 67,0 | 75,9 |
+| Colômbia | 100,0 | 78,6 | 64,6 | 67,1 | 79,0 |
+| Bélgica | 100,0 | 74,4 | 61,9 | 73,2 | 86,0 |
+| Tailândia | 100,0 | 83,2 | 66,0 | 73,9 | 83,2 |
+| Demais Países\* | 100,0 | 79,2 | 69,9 | 74,9 | 83,6 |
+| Total (exceto investigada) | 100,0 | 81,5 | 66,8 | 70,7 | 79,9 |
+| Total Geral | 100,0 | 84,0 | 69,2 | 73,7 | 83,3 |
 
 Observou-se que o preço CIF médio por tonelada das importações de resinas de PP das origens objeto do direito antidumping diminuiu de P1 para P2, em 14,2%, e de P2 para P3, em 16,6%; e aumentou de P3 para P4, em 8,2% e de P4 para P5, em 9,9%. Em P5, comparativamente a P1, o preço CIF médio por tonelada caiu 15,0% em P5, comparativamente a P1.
 
@@ -1277,7 +1997,14 @@ Com o objetivo de dimensionar o mercado brasileiro de resina de PP, foram consid
 
 Para fins de início desta revisão, considerou-se que o mercado brasileiro e o consumo nacional aparente se equivaleram, tendo em vista que não houve consumo cativo pela peticionária.
 
-<table><tr><td><p>Mercado brasileiro (t) [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Vendas indústria doméstica</p></td><td><p>Vendas outras empresas</p></td><td><p>Importações origem investigada</p></td><td><p>Importações outras origens</p></td><td><p>Mercado brasileiro</p></td></tr><tr><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>93,7</p></td><td><p>84,1</p></td><td><p>50,5</p></td><td><p>102,4</p></td><td><p>91,9</p></td></tr><tr><td><p>92,2</p></td><td><p>86,0</p></td><td><p>41,6</p></td><td><p>125,4</p></td><td><p>93,0</p></td></tr><tr><td><p>97,3</p></td><td><p>85,2</p></td><td><p>23,9</p></td><td><p>141,7</p></td><td><p>98,0</p></td></tr><tr><td><p>95,6</p></td><td><p>110,4</p></td><td><p>20,5</p></td><td><p>173,8</p></td><td><p>100,4</p></td></tr></table>
+| Mercado brasileiro (t) [RESTRITO] (Em número índice) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Vendas indústria doméstica | Vendas outras empresas | Importações origem investigada | Importações outras origens | Mercado brasileiro |
+| 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| 93,7 | 84,1 | 50,5 | 102,4 | 91,9 |
+| 92,2 | 86,0 | 41,6 | 125,4 | 93,0 |
+| 97,3 | 85,2 | 23,9 | 141,7 | 98,0 |
+| 95,6 | 110,4 | 20,5 | 173,8 | 100,4 |
 
 Observou-se que o mercado brasileiro de resinas de PP apresentou retração de 8,1% de P1 para P2 e sucessivos aumentos de P2 para P3 (1,2%), de P3 para P4 (5,4%) e de P4 para P5 (2,5%). Durante todo o período de investigação, de P1 a P5, o mercado brasileiro apresentou leve expansão de 0,4%.
 
@@ -1287,7 +2014,14 @@ Observou-se que o mercado brasileiro de resinas de PP apresentou retração de 8
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de resinas de PP.
 
-<table><tr><td><p>Participação no mercado brasileiro [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Mercado brasileiro (t) (A)</p></td><td><p>Importações origem investigada (t) (B)</p></td><td><p>Participação no mercado brasileiro (%) (B/A)</p></td><td><p>Importações outras</p><p>origens (t)</p><p>(C)</p></td><td><p>Participação no mercado brasileiro (%) (C/A)</p></td></tr><tr><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>91,9</p></td><td><p>50,5</p></td><td><p>55,2</p></td><td><p>102,4</p></td><td><p>111,5</p></td></tr><tr><td><p>93,0</p></td><td><p>41,6</p></td><td><p>44,8</p></td><td><p>125,4</p></td><td><p>134,8</p></td></tr><tr><td><p>98,0</p></td><td><p>23,9</p></td><td><p>23,9</p></td><td><p>141,7</p></td><td><p>144,7</p></td></tr><tr><td><p>100,4</p></td><td><p>20,5</p></td><td><p>20,9</p></td><td><p>173,8</p></td><td><p>173,1</p></td></tr></table>
+| Participação no mercado brasileiro [RESTRITO] (Em número índice) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Mercado brasileiro (t) (A) | Importações origem investigada (t) (B) | Participação no mercado brasileiro (%) (B/A) | Importações outras<br>origens (t)<br>(C) | Participação no mercado brasileiro (%) (C/A) |
+| 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| 91,9 | 50,5 | 55,2 | 102,4 | 111,5 |
+| 93,0 | 41,6 | 44,8 | 125,4 | 134,8 |
+| 98,0 | 23,9 | 23,9 | 141,7 | 144,7 |
+| 100,4 | 20,5 | 20,9 | 173,8 | 173,1 |
 
 Ao longo do período analisado, de P1 a P5, houve consistente queda de participação no mercado brasileiro das importações originárias da África do Sul, Coreia do Sul e Índia, equivalente a [RESTRITO]p.p. A maior queda foi verificada de P1 para P2, quando tal participação caiu em [RESTRITO]p.p.. Nos demais períodos, a variação continuou negativa: [RESTRITO]p.p. de P2 para P3, [RESTRITO]p.p. de P3 para P4 e [RESTRITO]p.p. de P4 para P5.
 
@@ -1299,7 +2033,14 @@ Apresenta-se, na tabela a seguir, a relação entre as importações objeto do d
 
 Ressalta-se que, para o cálculo da produção nacional, a SDCOM utilizou os dados de produção da Braskem, única produtora nacional do produto similar.
 
-<table><tr><td><p>Relação entre as importações investigadas e a produção nacional [RESTRITO] (Em número índice)</p></td></tr><tr><td></td><td><p>Produção nacional (t)</p><p>(A)</p></td><td><p>Importações da origem investigada (t)</p><p>(B)</p></td><td><p>[(B)/(A)] (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>94,6</p></td><td><p>50,5</p></td><td><p>53,2</p></td></tr><tr><td><p>P3</p></td><td><p>99,9</p></td><td><p>41,6</p></td><td><p>41,9</p></td></tr><tr><td><p>P4</p></td><td><p>107,5</p></td><td><p>23,9</p></td><td><p>22,6</p></td></tr><tr><td><p>P5</p></td><td><p>99,9</p></td><td><p>20,5</p></td><td><p>21,0</p></td></tr></table>
+| Relação entre as importações investigadas e a produção nacional [RESTRITO] (Em número índice) |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção nacional (t)<br>(A) | Importações da origem investigada (t)<br>(B) | [(B)/(A)] (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 94,6 | 50,5 | 53,2 |
+| P3 | 99,9 | 41,6 | 41,9 |
+| P4 | 107,5 | 23,9 | 22,6 |
+| P5 | 99,9 | 20,5 | 21,0 |
 
 Observou-se que a relação entre as importações da origem investigada e a produção nacional de resina de PP apresentou sucessivas reduções de P1 a P5. Verificaram-se reduções de [RESTRITO]p.p. de P1 para P2; [RESTRITO]p.p. de P2 para P3; [RESTRITO]p.p. de P3 para P4; e [RESTRITO]p.p. de P4 para P5. Ao considerar-se todo o período, a relação entre as importações das origens investigadas e a produção nacional apresentou decréscimo de [RESTRITO]p.p..
 
@@ -1329,7 +2070,14 @@ Cumpre ressaltar que os dados reportados pela indústria doméstica na petição
 
 A tabela a seguir apresenta as vendas da indústria doméstica de resina de polipropileno, homopolímero e copolímero de fabricação própria, destinadas ao mercado interno e ao mercado externo, líquidas de devoluções.
 
-<table><tr><td><p>Vendas da indústria doméstica [RESTRITO] (Em número índice)</p></td></tr><tr><td></td><td><p>Vendas totais</p><p>(t)</p></td><td><p>Vendas no mercado interno (t)</p></td><td><p>Participação no total (%)</p></td><td><p>Vendas no mercado externo (t)</p></td><td><p>Participação no total (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>93,9</p></td><td><p>93,7</p></td><td><p>99,7</p></td><td><p>94,8</p></td><td><p>100,8</p></td></tr><tr><td><p>P3</p></td><td><p>102,3</p></td><td><p>92,2</p></td><td><p>90,1</p></td><td><p>133,4</p></td><td><p>130,1</p></td></tr><tr><td><p>P4</p></td><td><p>107,2</p></td><td><p>97,3</p></td><td><p>90,8</p></td><td><p>137,6</p></td><td><p>128,0</p></td></tr><tr><td><p>P5</p></td><td><p>100,7</p></td><td><p>95,6</p></td><td><p>94,9</p></td><td><p>116,5</p></td><td><p>115,4</p></td></tr></table>
+| Vendas da indústria doméstica [RESTRITO] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas totais<br>(t) | Vendas no mercado interno (t) | Participação no total (%) | Vendas no mercado externo (t) | Participação no total (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 93,9 | 93,7 | 99,7 | 94,8 | 100,8 |
+| P3 | 102,3 | 92,2 | 90,1 | 133,4 | 130,1 |
+| P4 | 107,2 | 97,3 | 90,8 | 137,6 | 128,0 |
+| P5 | 100,7 | 95,6 | 94,9 | 116,5 | 115,4 |
 
 Observou-se que as vendas no mercado interno diminuíram 6,3% de P1 para P2 e reduziu 1,6% de P2 para P3. Nos períodos subsequentes, houve aumento de 5,5% entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 1,8%. Ao se considerar todo o período de análise, o indicador de vendas no mercado interno revelou variação negativa de 4,4% em P5, comparativamente a P1.
 
@@ -1341,7 +2089,14 @@ Ressalta-se, nesse ponto, que as vendas externas da indústria doméstica repres
 
 Apresenta-se, na tabela seguinte, a participação das vendas da indústria doméstica no mercado brasileiro.
 
-<table><tr><td><p>Participação das vendas da indústria doméstica no mercado brasileiro [RESTRITO]</p><p>(Em número índice)</p></td></tr><tr><td></td><td><p>Vendas no mercado interno</p><p>(t)</p></td><td><p>Mercado brasileiro</p><p>(t)</p></td><td><p>Participação</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>93,7</p></td><td><p>84,5</p></td><td><p>125,0</p></td></tr><tr><td><p>P3</p></td><td><p>92,2</p></td><td><p>96,3</p></td><td><p>100,0</p></td></tr><tr><td><p>P4</p></td><td><p>97,3</p></td><td><p>100,9</p></td><td><p>100,0</p></td></tr><tr><td><p>P5</p></td><td><p>95,6</p></td><td><p>120,6</p></td><td><p>75,0</p></td></tr></table>
+| Participação das vendas da indústria doméstica no mercado brasileiro [RESTRITO]<br>(Em número índice) |  |  |  |
+| --- | --- | --- | --- |
+|  | Vendas no mercado interno<br>(t) | Mercado brasileiro<br>(t) | Participação<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 93,7 | 84,5 | 125,0 |
+| P3 | 92,2 | 96,3 | 100,0 |
+| P4 | 97,3 | 100,9 | 100,0 |
+| P5 | 95,6 | 120,6 | 75,0 |
 
 Quando considerados os extremos da série, de P1 a P5, a participação das vendas da indústria doméstica no mercado brasileiro diminuiu [RESTRITO] p.p. A referida participação apresentou o seguinte comportamento, quanto considerados os intervalos individualmente: aumento de [RESTRITO] p.p. de P1 para P2, seguido de diminuição de [RESTRITO] p.p. de P2 para P3 e aumento de [RESTRITO] p.p. de P3 pra P4. Por último, observou-se queda de [RESTRITO] p.p. de P4 para P5.
 
@@ -1363,7 +2118,14 @@ Importa esclarecer que a Braskem denomina "subprodutos" os produtos que [CONFIDE
 
 Considerando os resultados da verificação in loco contidos no relatório de verificação in loco da Braskem, de 29 de novembro de 2019, houve a necessidade de ajustes na capacidade nominal das plantas PP1, PP3 e PP5, que, por sua vez, impactaram nos volumes verificação a título de capacidade efetiva. O volume verificado relativo à capacidade efetiva está descrito a seguir:
 
-<table><tr><td><p>Capacidade instalada e grau de ocupação (Em número índice)</p></td></tr><tr><td></td><td><p>Capacidade instalada efetiva (t)</p></td><td><p>Produção</p><p>(t)</p></td><td><p>Grau de ocupação</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>101,3</p></td><td><p>94,6</p></td><td><p>93,4</p></td></tr><tr><td><p>P3</p></td><td><p>99,7</p></td><td><p>99,9</p></td><td><p>100,1</p></td></tr><tr><td><p>P4</p></td><td><p>100,0</p></td><td><p>107,5</p></td><td><p>107,5</p></td></tr><tr><td><p>P5</p></td><td><p>99,2</p></td><td><p>99,9</p></td><td><p>100,7</p></td></tr></table>
+| Capacidade instalada e grau de ocupação (Em número índice) |  |  |  |
+| --- | --- | --- | --- |
+|  | Capacidade instalada efetiva (t) | Produção<br>(t) | Grau de ocupação<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 101,3 | 94,6 | 93,4 |
+| P3 | 99,7 | 99,9 | 100,1 |
+| P4 | 100,0 | 107,5 | 107,5 |
+| P5 | 99,2 | 99,9 | 100,7 |
 
 O volume de produção do produto similar da indústria doméstica diminuiu 5,4% de P1 para P2 e aumentou 5,6% de P2 para P3. Nos períodos subsequentes, houve aumento de 7,6% de P3 a P4, e, considerando o intervalo de P4 para P5, houve diminuição de 7,0%. Ao se considerar todo o período de análise, o indicador de o volume de produção do produto similar da indústria doméstica revelou estabilidade, variação de - 0,1% em P5 comparativamente a P1.
 
@@ -1375,7 +2137,14 @@ Observou-se que o indicador de grau de ocupação da capacidade instalada diminu
 
 A tabela a seguir indica o estoque acumulado no final de cada período investigado, considerando o estoque inicial, em P1, de [RESTRITO] t.
 
-<table><tr><td><p>Estoque final (t) [RESTRITO] (Em número índice)</p></td></tr><tr><td></td><td><p>Produção</p></td><td><p>Vendas no mercado interno (t)</p></td><td><p>Vendas no mercado externo</p></td><td><p>Importações (-) Revendas</p></td><td><p>Outras entradas/ saídas</p></td><td><p>Estoque final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>(100,0)</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>94,6</p></td><td><p>93,7</p></td><td><p>94,8</p></td><td><p>5.092,4</p></td><td><p>(84,7)</p></td><td><p>111,2</p></td></tr><tr><td><p>P3</p></td><td><p>99,9</p></td><td><p>92,2</p></td><td><p>133,4</p></td><td><p>(3.731,1)</p></td><td><p>(80,0)</p></td><td><p>88,5</p></td></tr><tr><td><p>P4</p></td><td><p>107,5</p></td><td><p>97,3</p></td><td><p>137,6</p></td><td><p>48,5</p></td><td><p>(107,1)</p></td><td><p>94,9</p></td></tr><tr><td><p>P5</p></td><td><p>99,9</p></td><td><p>95,6</p></td><td><p>116,5</p></td><td><p>112,1</p></td><td><p>(58,6)</p></td><td><p>92,3</p></td></tr></table>
+| Estoque final (t) [RESTRITO] (Em número índice) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Produção | Vendas no mercado interno (t) | Vendas no mercado externo | Importações (-) Revendas | Outras entradas/ saídas | Estoque final |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | (100,0) | 100,0 |
+| P2 | 94,6 | 93,7 | 94,8 | 5.092,4 | (84,7) | 111,2 |
+| P3 | 99,9 | 92,2 | 133,4 | (3.731,1) | (80,0) | 88,5 |
+| P4 | 107,5 | 97,3 | 137,6 | 48,5 | (107,1) | 94,9 |
+| P5 | 99,9 | 95,6 | 116,5 | 112,1 | (58,6) | 92,3 |
 
 Registre-se que as vendas no mercado interno e no mercado externo já estão líquidas de devoluções. A rubrica de outras entradas/saídas faz referência a [CONFIDENCIAL].
 
@@ -1383,7 +2152,14 @@ O volume do estoque final de resina de PP da indústria doméstica cresceu 11,2%
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de análise:
 
-<table><tr><td><p>Relação estoque final/produção [RESTRITO] (Em número índice)</p></td></tr><tr><td></td><td><p>Estoque final (t)</p><p>(A)</p></td><td><p>Produção (t)</p><p>(B)</p></td><td><p>Relação A/B</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>111,2</p></td><td><p>94,6</p></td><td><p>118,0</p></td></tr><tr><td><p>P3</p></td><td><p>88,5</p></td><td><p>99,9</p></td><td><p>88,8</p></td></tr><tr><td><p>P4</p></td><td><p>94,9</p></td><td><p>107,5</p></td><td><p>88,8</p></td></tr><tr><td><p>P5</p></td><td><p>92,3</p></td><td><p>99,9</p></td><td><p>93,3</p></td></tr></table>
+| Relação estoque final/produção [RESTRITO] (Em número índice) |  |  |  |
+| --- | --- | --- | --- |
+|  | Estoque final (t)<br>(A) | Produção (t)<br>(B) | Relação A/B<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 111,2 | 94,6 | 118,0 |
+| P3 | 88,5 | 99,9 | 88,8 |
+| P4 | 94,9 | 107,5 | 88,8 |
+| P5 | 92,3 | 99,9 | 93,3 |
 
 A relação estoque final/produção aumentou [RESTRITO]p.p., de P1 para P2 e [RESTRITO] p.p., de P4 para P5. No entanto, apresentou redução de [RESTRITO] p.p. de P2 para P3 e se manteve estável de P3 para P4. Comparativamente a P1, a relação estoque final/produção diminuiu [RESTRITO] p.p. em P5.
 
@@ -1393,7 +2169,12 @@ As tabelas a seguir apresentam o número de empregados, a produtividade e a mass
 
 Os dados de emprego e massa salarial apresentados nesses Apêndices foram extraídos [CONFIDENCIAL].
 
-<table><tr><td><p>Número de empregados [RESTRITO] (Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de produção</p></td><td><p>100,0</p></td><td><p>96,9</p></td><td><p>92,4</p></td><td><p>93,0</p></td><td><p>92,6</p></td></tr><tr><td><p>Administração e vendas</p></td><td><p>100,0</p></td><td><p>90,8</p></td><td><p>97,7</p></td><td><p>101,1</p></td><td><p>111,5</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>96,0</p></td><td><p>93,2</p></td><td><p>94,2</p></td><td><p>95,5</p></td></tr></table>
+| Número de empregados [RESTRITO] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de produção | 100,0 | 96,9 | 92,4 | 93,0 | 92,6 |
+| Administração e vendas | 100,0 | 90,8 | 97,7 | 101,1 | 111,5 |
+| Total | 100,0 | 96,0 | 93,2 | 94,2 | 95,5 |
 
 Observou-se que o indicador de empregados produção direta diminuiu 1,1% de P1 para P2 e 4,1% de P2 para P3. Nos períodos subsequentes, houve aumento de 0,8% de P3 a P4 e, considerando o intervalo de P4 a P5, houve crescimento de 1,1%. Ao se considerar todo o período de análise, o indicador de empregados produção direta revelou variação negativa de 3,3% em P5, comparativamente a P1.
 
@@ -1405,13 +2186,25 @@ Avaliando a variação de quantidade total de empregados no período analisado, 
 
 A tabela a seguir apresenta a produtividade por empregado da indústria doméstica em cada período de análise:
 
-<table><tr><td><p>Produtividade por empregado [RESTRITO] (Em número índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Empregados ligados à linha de produção</p></td><td><p>Produção (toneladas)</p></td><td><p>Produção por empregado da linha da produção (toneladas/empregado)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>96,9</p></td><td><p>94,6</p></td><td><p>97,7</p></td></tr><tr><td><p>P3</p></td><td><p>92,4</p></td><td><p>99,9</p></td><td><p>108,1</p></td></tr><tr><td><p>P4</p></td><td><p>93,0</p></td><td><p>107,5</p></td><td><p>115,6</p></td></tr><tr><td><p>P5</p></td><td><p>92,6</p></td><td><p>99,9</p></td><td><p>107,9</p></td></tr></table>
+| Produtividade por empregado [RESTRITO] (Em número índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Empregados ligados à linha de produção | Produção (toneladas) | Produção por empregado da linha da produção (toneladas/empregado) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 96,9 | 94,6 | 97,7 |
+| P3 | 92,4 | 99,9 | 108,1 |
+| P4 | 93,0 | 107,5 | 115,6 |
+| P5 | 92,6 | 99,9 | 107,9 |
 
 A produtividade dos empregados da linha de produção de resina de PP diminuiu 2,3% de P1 para P2 e aumentou 10,7% de P2 para P3. Houve aumento de 6,9% entre P3 e P4, e diminuição de 6,6% de P4 a P5. Ao se considerar todo o período de análise, o indicador de produtividade por empregado ligado à produção revelou variação positiva de 7,9% em P5, comparativamente a P1.
 
 As informações sobre a massa salarial relacionada à produção/venda de resinas de PP pela indústria doméstica encontram-se sumarizadas na tabela a seguir.
 
-<table><tr><td><p>Massa salarial (mil R$ atualizados) [CONFIDENCIAL] (Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Produção</p></td><td><p>100,0</p></td><td><p>100,1</p></td><td><p>96,9</p></td><td><p>99,3</p></td><td><p>92,0</p></td></tr><tr><td><p>Administração e vendas</p></td><td><p>100,0</p></td><td><p>96,5</p></td><td><p>99,9</p></td><td><p>102,7</p></td><td><p>101,6</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>99,4</p></td><td><p>97,5</p></td><td><p>100,0</p></td><td><p>93,9</p></td></tr></table>
+| Massa salarial (mil R$ atualizados) [CONFIDENCIAL] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Produção | 100,0 | 100,1 | 96,9 | 99,3 | 92,0 |
+| Administração e vendas | 100,0 | 96,5 | 99,9 | 102,7 | 101,6 |
+| Total | 100,0 | 99,4 | 97,5 | 100,0 | 93,9 |
 
 Observou-se que o indicador de linha de produção cresceu 0,1% de P1 para P2 e reduziu 3,2% de P2 para P3. Nos períodos subsequentes, houve aumento de 2,5% entre P3 e P4, e considerando o intervalo entre P4 e P5 houve diminuição de 7,3%. Ao se considerar todo o período de análise, o indicador de linha de produção revelou variação negativa de 8,0% em P5, comparativamente a P1.
 
@@ -1425,7 +2218,15 @@ Avaliando a variação de total no período analisado, entre P1 e P2 verifica-se
 
 A tabela a seguir indica as receitas líquidas obtidas pela indústria doméstica com a venda do produto similar nos mercados interno e externo. Cabe ressaltar que as receitas líquidas apresentadas estão deduzidas dos valores de fretes incorridos sobre essas vendas.
 
-<table><tr><td><p>Receita líquida das vendas da indústria doméstica (mil R$ atualizados)</p><p>(Em número índice) - [RESTRITO] [CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Receita total</p></td><td><p>Mercado interno</p></td><td><p>Mercado externo</p></td></tr><tr><td></td><td><p>Valor</p></td><td><p>Valor</p></td><td><p>%</p></td><td><p>Valor</p></td><td><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>[Conf.]</p></td><td><p>100,0</p></td><td><p>[Conf.]</p></td><td><p>100,0</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>P2</p></td><td><p>[Conf.]</p></td><td><p>93,5</p></td><td><p>[Conf.]</p></td><td><p>100,9</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>P3</p></td><td><p>[Conf.]</p></td><td><p>82,3</p></td><td><p>[Conf.]</p></td><td><p>111,9</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>P4</p></td><td><p>[Conf.]</p></td><td><p>82,2</p></td><td><p>[Conf.]</p></td><td><p>114,5</p></td><td><p>[Conf.]</p></td></tr><tr><td><p>P5</p></td><td><p>[Conf.]</p></td><td><p>93,6</p></td><td><p>[Conf.]</p></td><td><p>121,5</p></td><td><p>[Conf.]</p></td></tr></table>
+| Receita líquida das vendas da indústria doméstica (mil R$ atualizados)<br>(Em número índice) - [RESTRITO] [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita total | Mercado interno | Mercado externo |  |  |
+|  | Valor | Valor | % | Valor | % |
+| P1 | [Conf.] | 100,0 | [Conf.] | 100,0 | [Conf.] |
+| P2 | [Conf.] | 93,5 | [Conf.] | 100,9 | [Conf.] |
+| P3 | [Conf.] | 82,3 | [Conf.] | 111,9 | [Conf.] |
+| P4 | [Conf.] | 82,2 | [Conf.] | 114,5 | [Conf.] |
+| P5 | [Conf.] | 93,6 | [Conf.] | 121,5 | [Conf.] |
 
 Observou-se que a receita líquida no mercado interno diminuiu 6,5% de P1 para P2 e reduziu 12,0% de P2 para P3. Nos períodos subsequentes, houve redução de 0,2% entre P3 e P4, e considerando o intervalo entre P4 e P5 houve crescimento de 13,9%. Ao se considerar todo o período de análise, o indicador de mercado interno revelou variação negativa de 6,4% em P5, comparativamente a P1.
 
@@ -1437,7 +2238,14 @@ Avaliando a variação da receita líquida total no período analisado, entre P1
 
 Os preços médios ponderados de venda, constantes da tabela seguinte, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas de resina de PP, líquidas de devolução, apresentadas anteriormente.
 
-<table><tr><td><p>Preço médio de venda da indústria doméstica (R$ atualizados/kg) (Em número índice)</p></td></tr><tr><td><p>Período</p></td><td><p>Preço</p><p>(Mercado interno fabricação própria)</p></td><td><p>Preço</p><p>(Mercado externo)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>99,9</p></td><td><p>106,4</p></td></tr><tr><td><p>P3</p></td><td><p>89,3</p></td><td><p>83,9</p></td></tr><tr><td><p>P4</p></td><td><p>84,5</p></td><td><p>83,2</p></td></tr><tr><td><p>P5</p></td><td><p>97,9</p></td><td><p>104,4</p></td></tr></table>
+| Preço médio de venda da indústria doméstica (R$ atualizados/kg) (Em número índice) |  |  |
+| --- | --- | --- |
+| Período | Preço<br>(Mercado interno fabricação própria) | Preço<br>(Mercado externo) |
+| P1 | 100,0 | 100,0 |
+| P2 | 99,9 | 106,4 |
+| P3 | 89,3 | 83,9 |
+| P4 | 84,5 | 83,2 |
+| P5 | 97,9 | 104,4 |
 
 Observou-se que o preço de venda no mercado interno diminuiu 0,2% de P1 para P2 e reduziu 10,6% de P2 para P3. Nos períodos subsequentes, houve redução de 5,4% entre P3 e P4, e considerando o intervalo entre P4 e P5 houve crescimento de 15,8%. Ao se considerar todo o período de análise, o preço de venda no mercado interno revelou variação negativa de 2,2% em P5, comparativamente a P1.
 
@@ -1467,7 +2275,20 @@ Consta do demonstrativo financeiro da Braskem que as outras despesas/receitas se
 
 Convém sublinhar que as demonstrações de resultado obtido com a venda de resina de PP de fabricação própria no mercado interno, incluindo as vendas VIPE, foram objeto de verificação in loco e os resultados validados encontram-se a seguir:
 
-<table><tr><td><p>Demonstração de resultados (mil R$ atualizados) (Em número índice)</p></td></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita líquida</p></td><td><p>100,0</p></td><td><p>93,5</p></td><td><p>82,3</p></td><td><p>82,2</p></td><td><p>93,6</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>87,0</p></td><td><p>79,7</p></td><td><p>85,7</p></td><td><p>93,5</p></td></tr><tr><td><p>Resultado bruto</p></td><td><p>100,0</p></td><td><p>112,3</p></td><td><p>90,0</p></td><td><p>71,9</p></td><td><p>93,8</p></td></tr><tr><td><p>Despesas operacionais</p></td><td><p>100,0</p></td><td><p>97,6</p></td><td><p>78,0</p></td><td><p>85,5</p></td><td><p>78,5</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>115,0</p></td><td><p>99,0</p></td><td><p>112,7</p></td><td><p>113,6</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>79,9</p></td><td><p>66,2</p></td><td><p>69,9</p></td><td><p>69,6</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>104,8</p></td><td><p>78,6</p></td><td><p>70,5</p></td><td><p>56,5</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>100,0</p></td><td><p>36,6</p></td><td><p>42,1</p></td><td><p>143,6</p></td><td><p>152,8</p></td></tr><tr><td><p>Resultado operacional</p></td><td><p>100,0</p></td><td><p>123,3</p></td><td><p>99,0</p></td><td><p>61,8</p></td><td><p>105,2</p></td></tr><tr><td><p>Resultado operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>117,8</p></td><td><p>92,9</p></td><td><p>64,4</p></td><td><p>90,8</p></td></tr><tr><td><p>Resultado operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>114,3</p></td><td><p>90,7</p></td><td><p>67,8</p></td><td><p>93,4</p></td></tr></table>
+| Demonstração de resultados (mil R$ atualizados) (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita líquida | 100,0 | 93,5 | 82,3 | 82,2 | 93,6 |
+| CPV | 100,0 | 87,0 | 79,7 | 85,7 | 93,5 |
+| Resultado bruto | 100,0 | 112,3 | 90,0 | 71,9 | 93,8 |
+| Despesas operacionais | 100,0 | 97,6 | 78,0 | 85,5 | 78,5 |
+| Despesas gerais e administrativas | 100,0 | 115,0 | 99,0 | 112,7 | 113,6 |
+| Despesas com vendas | 100,0 | 79,9 | 66,2 | 69,9 | 69,6 |
+| Resultado financeiro (RF) | 100,0 | 104,8 | 78,6 | 70,5 | 56,5 |
+| Outras despesas (receitas) operacionais (OD) | 100,0 | 36,6 | 42,1 | 143,6 | 152,8 |
+| Resultado operacional | 100,0 | 123,3 | 99,0 | 61,8 | 105,2 |
+| Resultado operacional (exceto RF) | 100,0 | 117,8 | 92,9 | 64,4 | 90,8 |
+| Resultado operacional (exceto RF e OD) | 100,0 | 114,3 | 90,7 | 67,8 | 93,4 |
 
 Em relação à análise dos dados, verificou-se que o resultado bruto da indústria doméstica cresceu 12,3% de P1 para P2 e reduziu 19,9% de P2 para P3. Nos períodos subsequentes, houve redução de 20,1% entre P3 e P4, e, considerando o intervalo entre P4 e P,5 houve crescimento de 30,4%. Ao se considerar todo o período de análise, o indicador de resultado bruto revelou variação negativa de 6,2% em P5, comparativamente a P1.
 
@@ -1479,7 +2300,13 @@ Com relação ao resultado operacional, exceto resultado financeiro e outras des
 
 Encontram-se apresentadas, na tabela a seguir, as margens de lucro associadas aos resultados detalhados anteriormente.
 
-<table><tr><td><p>Margens de lucro (%) [CONFIDENCIAL] (Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem bruta</p></td><td><p>100,0</p></td><td><p>120,2</p></td><td><p>109,3</p></td><td><p>87,6</p></td><td><p>100,4</p></td></tr><tr><td><p>Margem operacional</p></td><td><p>100,0</p></td><td><p>131,8</p></td><td><p>119,6</p></td><td><p>75,0</p></td><td><p>112,2</p></td></tr><tr><td><p>Margem operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>125,7</p></td><td><p>112,9</p></td><td><p>78,1</p></td><td><p>96,7</p></td></tr><tr><td><p>Margem operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>122,4</p></td><td><p>110,5</p></td><td><p>82,6</p></td><td><p>100,0</p></td></tr></table>
+| Margens de lucro (%) [CONFIDENCIAL] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem bruta | 100,0 | 120,2 | 109,3 | 87,6 | 100,4 |
+| Margem operacional | 100,0 | 131,8 | 119,6 | 75,0 | 112,2 |
+| Margem operacional (exceto RF) | 100,0 | 125,7 | 112,9 | 78,1 | 96,7 |
+| Margem operacional (exceto RF e OD) | 100,0 | 122,4 | 110,5 | 82,6 | 100,0 |
 
 A margem bruta aumentou [CONFIDENCIAL] p.p., de P1 para P2, diminuiu [CONFIDENCIAL] p.p., de P2 para P3, retrocedeu [CONFIDENCIAL]p.p., de P3 para P4, e subiu [CONFIDENCIAL]p.p de P4 para P5. Na comparação de P5 com P1, a margem bruta da indústria doméstica aumentou [CONFIDENCIAL]p.p.
 
@@ -1491,7 +2318,20 @@ Por último, a margem operacional, exceto resultado financeiro e outras despesas
 
 O quadro a seguir apresenta o demonstrativo de resultados obtido com a venda do produto similar no mercado interno, por tonelada vendida.
 
-<table><tr><td><p>Demonstração de resultados (R$ atualizados/kg) (Em número índice) [CONFIDENCIAL] [RESTRITO]</p></td></tr><tr><td></td><td><p>100,0</p></td><td><p>99,9</p></td><td><p>89,3</p></td><td><p>84,5</p></td><td><p>97,9</p></td></tr><tr><td><p>Receita líquida</p></td><td><p>100,0</p></td><td><p>92,9</p></td><td><p>86,4</p></td><td><p>88,1</p></td><td><p>97,8</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>119,9</p></td><td><p>97,6</p></td><td><p>73,9</p></td><td><p>98,1</p></td></tr><tr><td><p>Resultado bruto</p></td><td><p>100,0</p></td><td><p>104,2</p></td><td><p>84,5</p></td><td><p>87,9</p></td><td><p>82,2</p></td></tr><tr><td><p>Despesas operacionais</p></td><td><p>100,0</p></td><td><p>122,8</p></td><td><p>107,3</p></td><td><p>115,8</p></td><td><p>118,8</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>85,3</p></td><td><p>71,8</p></td><td><p>71,9</p></td><td><p>72,8</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>111,9</p></td><td><p>85,2</p></td><td><p>72,5</p></td><td><p>59,1</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>39,1</p></td><td><p>45,7</p></td><td><p>147,6</p></td><td><p>159,9</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>100,0</p></td><td><p>131,6</p></td><td><p>107,3</p></td><td><p>63,5</p></td><td><p>110,0</p></td></tr><tr><td><p>Resultado operacional</p></td><td><p>100,0</p></td><td><p>125,8</p></td><td><p>100,8</p></td><td><p>66,2</p></td><td><p>95,0</p></td></tr><tr><td><p>Resultado operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>122,1</p></td><td><p>98,4</p></td><td><p>69,7</p></td><td><p>97,7</p></td></tr><tr><td><p>Resultado operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>99,9</p></td><td><p>89,3</p></td><td><p>84,5</p></td><td><p>97,9</p></td></tr></table>
+| Demonstração de resultados (R$ atualizados/kg) (Em número índice) [CONFIDENCIAL] [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 100,0 | 99,9 | 89,3 | 84,5 | 97,9 |
+| Receita líquida | 100,0 | 92,9 | 86,4 | 88,1 | 97,8 |
+| CPV | 100,0 | 119,9 | 97,6 | 73,9 | 98,1 |
+| Resultado bruto | 100,0 | 104,2 | 84,5 | 87,9 | 82,2 |
+| Despesas operacionais | 100,0 | 122,8 | 107,3 | 115,8 | 118,8 |
+| Despesas gerais e administrativas | 100,0 | 85,3 | 71,8 | 71,9 | 72,8 |
+| Despesas com vendas | 100,0 | 111,9 | 85,2 | 72,5 | 59,1 |
+| Resultado financeiro (RF) | 100,0 | 39,1 | 45,7 | 147,6 | 159,9 |
+| Outras despesas (receitas) operacionais (OD) | 100,0 | 131,6 | 107,3 | 63,5 | 110,0 |
+| Resultado operacional | 100,0 | 125,8 | 100,8 | 66,2 | 95,0 |
+| Resultado operacional (exceto RF) | 100,0 | 122,1 | 98,4 | 69,7 | 97,7 |
+| Resultado operacional (exceto RF e OD) | 100,0 | 99,9 | 89,3 | 84,5 | 97,9 |
 
 O CPV unitário diminuiu 7,1% de P1 para P2 e 7% de P2 para P3. Nos períodos subsequentes, houve aumento de 2,0% entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve crescimento de 11,0%. Ao se considerar todo o período de análise, o indicador de CPV revelou variação negativa de 2,2% em P5, comparativamente a P1.
 
@@ -1509,7 +2349,19 @@ Por fim, o resultado operacional unitário da indústria doméstica, exceto resu
 
 A tabela a seguir apresenta o custo de produção associado à fabricação de resina de PP pela indústria doméstica.
 
-<table><tr><td><p>Custo de produção (R$ atualizados/t) (Em número índice) [CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1 - Custos variáveis</p></td><td><p>100,0</p></td><td><p>84,0</p></td><td><p>73,9</p></td><td><p>80,0</p></td><td><p>102,8</p></td></tr><tr><td><p>Matéria-prima</p></td><td><p>100,0</p></td><td><p>81,4</p></td><td><p>70,1</p></td><td><p>78,0</p></td><td><p>102,7</p></td></tr><tr><td><p>Outros insumos</p></td><td><p>100,0</p></td><td><p>124,8</p></td><td><p>132,1</p></td><td><p>113,6</p></td><td><p>117,9</p></td></tr><tr><td><p>Utilidades</p></td><td><p>100,0</p></td><td><p>112,7</p></td><td><p>119,3</p></td><td><p>101,9</p></td><td><p>102,9</p></td></tr><tr><td><p>Outros custos variáveis</p></td><td><p>100,0</p></td><td><p>98,6</p></td><td><p>92,5</p></td><td><p>86,8</p></td><td><p>86,6</p></td></tr><tr><td><p>2 - Custos fixos</p></td><td><p>100,0</p></td><td><p>100,8</p></td><td><p>87,9</p></td><td><p>82,9</p></td><td><p>88,5</p></td></tr><tr><td><p>Depreciação</p></td><td><p>100,0</p></td><td><p>107,8</p></td><td><p>81,5</p></td><td><p>76,8</p></td><td><p>93,8</p></td></tr><tr><td><p>Outros custos fixos</p></td><td><p>100,0</p></td><td><p>92,0</p></td><td><p>89,9</p></td><td><p>84,3</p></td><td><p>80,1</p></td></tr><tr><td><p>Mão-de-obra direta</p></td><td><p>100,0</p></td><td><p>103,6</p></td><td><p>97,8</p></td><td><p>93,0</p></td><td><p>94,0</p></td></tr><tr><td><p>3 - Custo de produção (1+2)</p></td><td><p>100,0</p></td><td><p>84,9</p></td><td><p>74,6</p></td><td><p>80,1</p></td><td><p>102,0</p></td></tr></table>
+| Custo de produção (R$ atualizados/t) (Em número índice) [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| 1 - Custos variáveis | 100,0 | 84,0 | 73,9 | 80,0 | 102,8 |
+| Matéria-prima | 100,0 | 81,4 | 70,1 | 78,0 | 102,7 |
+| Outros insumos | 100,0 | 124,8 | 132,1 | 113,6 | 117,9 |
+| Utilidades | 100,0 | 112,7 | 119,3 | 101,9 | 102,9 |
+| Outros custos variáveis | 100,0 | 98,6 | 92,5 | 86,8 | 86,6 |
+| 2 - Custos fixos | 100,0 | 100,8 | 87,9 | 82,9 | 88,5 |
+| Depreciação | 100,0 | 107,8 | 81,5 | 76,8 | 93,8 |
+| Outros custos fixos | 100,0 | 92,0 | 89,9 | 84,3 | 80,1 |
+| Mão-de-obra direta | 100,0 | 103,6 | 97,8 | 93,0 | 94,0 |
+| 3 - Custo de produção (1+2) | 100,0 | 84,9 | 74,6 | 80,1 | 102,0 |
 
 Verificou-se que o custo unitário total de resina de PP apresentou a seguinte variação: diminuiu 15,1% de P1 para P2 e 12,1% de P2 para P3. Nos períodos subsequentes, houve aumento de 7,4% entre P3 e P4 e de 27,4% entre P4 e P5. Ao se considerar todo o período de análise, o indicador de custo de produção aumentou 2% em P5, comparativamente a P1.
 
@@ -1517,7 +2369,14 @@ Verificou-se que o custo unitário total de resina de PP apresentou a seguinte v
 
 A relação entre o custo e o preço, explicitada na tabela seguinte, indica a participação desse custo no preço de venda da indústria doméstica, no mercado interno, ao longo do período de investigação de indícios de retomada de dano.
 
-<table><tr><td><p>Participação do custo de produção no preço de venda [RESTRITO] [CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Custo de produção</p><p>(R$ atualizados/t) (A)</p></td><td><p>Preço de venda mercado interno</p><p>(R$ atualizados/t) (B)</p></td><td><p>Relação</p><p>(A)/(B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>84,9</p></td><td><p>99,9</p></td><td><p>85,0</p></td></tr><tr><td><p>P3</p></td><td><p>74,6</p></td><td><p>89,3</p></td><td><p>83,6</p></td></tr><tr><td><p>P4</p></td><td><p>80,1</p></td><td><p>84,5</p></td><td><p>94,9</p></td></tr><tr><td><p>P5</p></td><td><p>102,0</p></td><td><p>97,9</p></td><td><p>104,3</p></td></tr></table>
+| Participação do custo de produção no preço de venda [RESTRITO] [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+|  | Custo de produção<br>(R$ atualizados/t) (A) | Preço de venda mercado interno<br>(R$ atualizados/t) (B) | Relação<br>(A)/(B) (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 84,9 | 99,9 | 85,0 |
+| P3 | 74,6 | 89,3 | 83,6 |
+| P4 | 80,1 | 84,5 | 94,9 |
+| P5 | 102,0 | 97,9 | 104,3 |
 
 ]O indicador de participação do custo de produção no preço de venda diminuiu [CONFIDENCIAL] p.p. de P1 para P2 e [CONFIDENCIAL] p.p. de P2 para P3. Nos períodos subsequentes, houve aumento de [CONFIDENCIAL] p.p. entre P3 e P4 e de [CONFIDENCIAL] p.p. entre P4 e P5. Ao se considerar todo o período de análise, o indicador de participação do custo de produção no preço de venda revelou variação positiva de [CONFIDENCIAL] p.p. em P5, comparativamente a P1.
 
@@ -1527,7 +2386,13 @@ A tabela a seguir mostra o fluxo de caixa apresentado pela indústria doméstica
 
 Apesar de a peticionária ter indicado a informação como confidencial no Apêndice XVIII da petição, os dados referem-se a informações públicas constantes das demonstrações financeiras da Braskem, as quais foram apresentadas como anexos da versão restrita da petição, não se justificando o tratamento confidencial indicado pela parte interessada, o qual seria inconsistente com o disposto na alínea "e" do § 5odo art. 51 do Decreto no8.058, de 2013. Nesse sentido, tendo em vista que tais informações constam da versão restrita da petição na forma de Anexo, esta Subsecretaria apresenta a tabela a seguir em base restrita.
 
-<table><tr><td><p>Fluxo de caixa (mil R$ atualizados) (Em número índice) [CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa líquido gerado pelas atividades operacionais</p></td><td><p>100,0</p></td><td><p>471,5</p></td><td><p>572,9</p></td><td><p>575,6</p></td><td><p>(317,0)</p></td></tr><tr><td><p>Caixa líquido das atividades de investimentos</p></td><td><p>(100,0)</p></td><td><p>(116,8)</p></td><td><p>(133,4)</p></td><td><p>(146,4)</p></td><td><p>(130,2)</p></td></tr><tr><td><p>Caixa líquido das atividades de financiamento</p></td><td><p>(100,0)</p></td><td><p>(5.659,8)</p></td><td><p>(12.982,8)</p></td><td><p>(13.552,0)</p></td><td><p>9.586,1</p></td></tr><tr><td><p>Aumento/redução líquido(a) nas disponibilidades</p></td><td><p>100,0</p></td><td><p>567,8</p></td><td><p>(302,8)</p></td><td><p>(421,9)</p></td><td><p>15,3</p></td></tr></table>
+| Fluxo de caixa (mil R$ atualizados) (Em número índice) [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa líquido gerado pelas atividades operacionais | 100,0 | 471,5 | 572,9 | 575,6 | (317,0) |
+| Caixa líquido das atividades de investimentos | (100,0) | (116,8) | (133,4) | (146,4) | (130,2) |
+| Caixa líquido das atividades de financiamento | (100,0) | (5.659,8) | (12.982,8) | (13.552,0) | 9.586,1 |
+| Aumento/redução líquido(a) nas disponibilidades | 100,0 | 567,8 | (302,8) | (421,9) | 15,3 |
 
 Observou-se que o indicador de caixa líquido total gerado nas atividades da indústria doméstica teve incremento da ordem de 371,5% de P1 para P2, de 21,5% de P2 para P3 e de 0,5% de P3 para P4. Considerando o intervalo entre P4 e P5, houve redução de 155,1%. Ao se considerar todo o período de análise, o indicador de caixa líquido total gerado nas atividades da indústria doméstica revelou variação negativa de 417% em P5, comparativamente a P1.
 
@@ -1537,7 +2402,12 @@ Apresenta-se, na tabela seguinte, o retorno sobre investimentos, considerando a 
 
 Apesar de a peticionária ter indicado a informação como confidencial no Apêndice XVII da petição, os dados referem-se a informações públicas constantes das demonstrações financeiras da Braskem, as quais foram apresentadas como anexos da versão restrita da petição, não se justificando o tratamento confidencial indicado pela parte interessada, o qual seria inconsistente com o disposto na alínea "e" do § 5odo art. 51 do Decreto no8.058, de 2013. Nesse sentido, tendo em vista que tais informações constam da versão restrita da petição na forma de Anexo, esta Subsecretaria apresenta a tabela a seguir em base restrita.
 
-<table><tr><td><p>Retorno sobre investimentos [CONFIDENCIAL] (Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro líquido (A) (Mil R$)</p></td><td><p>100,0</p></td><td><p>286,2</p></td><td><p>(70,9)</p></td><td><p>318,4</p></td><td><p>218,8</p></td></tr><tr><td><p>Ativo total (B) (Mil R$)</p></td><td><p>100,0</p></td><td><p>110,1</p></td><td><p>86,9</p></td><td><p>82,7</p></td><td><p>83,8</p></td></tr><tr><td><p>Retorno (A/B) (%)</p></td><td><p>100,0</p></td><td><p>260,0</p></td><td><p>(81,5)</p></td><td><p>384,8</p></td><td><p>261,1</p></td></tr></table>
+| Retorno sobre investimentos [CONFIDENCIAL] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro líquido (A) (Mil R$) | 100,0 | 286,2 | (70,9) | 318,4 | 218,8 |
+| Ativo total (B) (Mil R$) | 100,0 | 110,1 | 86,9 | 82,7 | 83,8 |
+| Retorno (A/B) (%) | 100,0 | 260,0 | (81,5) | 384,8 | 261,1 |
 
 A taxa de retorno sobre investimentos da indústria doméstica, manteve-se positiva no período analisado, com exceção de P3. As oscilações observadas foram: aumento de [RESTRITO] p.p., de P1 para P2 e diminuição de [RESTRITO] p.p., de P2 para P3. Nos demais períodos, houve aumento de [RESTRITO] p.p. de P3 para P4 e nova queda de [RESTRITO] p.p. de P4 para P5. Considerando os extremos do período de análise de indícios de dano, houve aumento acumulado de [RESTRITO] p.p. do indicador em questão, de P1 para P5.
 
@@ -1547,7 +2417,11 @@ Para avaliar a capacidade de captar recursos, foram calculados os índices de li
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table><tr><td><p>Capacidade de captar recursos ou investimentos [CONFIDENCIAL] (Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Índice de liquidez geral</p></td><td><p>100,0</p></td><td><p>108,2</p></td><td><p>93,9</p></td><td><p>93,9</p></td><td><p>87,8</p></td></tr><tr><td><p>Índice de liquidez corrente</p></td><td><p>100,0</p></td><td><p>76,0</p></td><td><p>140,0</p></td><td><p>273,0</p></td><td><p>115,0</p></td></tr></table>
+| Capacidade de captar recursos ou investimentos [CONFIDENCIAL] (Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Índice de liquidez geral | 100,0 | 108,2 | 93,9 | 93,9 | 87,8 |
+| Índice de liquidez corrente | 100,0 | 76,0 | 140,0 | 273,0 | 115,0 |
 
 O índice de liquidez geral aumentou apenas P1 a P2 (8,2%). Nos demais períodos, houve diminuições de 13,2% de P2 para P3, manteve-se constante de P3 para P4 e voltou a diminuir, em 6,5%, de P4 para P5. Ao se considerar todo o período de análise, de P1 para P5, esse indicador diminuiu 12,2%.
 
@@ -1647,7 +2521,21 @@ Para a justa comparação, o preço da indústria doméstica foi ponderado pelo 
 
 A subcotação apurada pela peticionária - considerando, dentre outros fatores, o ajuste cambial de 90 dias para defasagem do trânsito das importações, os volumes de importação não depurados apresentados pela própria peticionária e os preços de venda da indústria doméstica desconsiderando determinadas operações de venda no mercado interno - segue na tabela abaixo:
 
-<table><tr><td><p>Subcotação Coreia do Sul [RESTRITO]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>Frete Internacional (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>Seguro Internacional (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,3</p></td><td><p>120,6</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>Imposto de Importação (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>Despesas de Internação (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>100,0</p></td><td><p>104,9</p></td><td><p>104,5</p></td><td><p>90,2</p></td><td><p>120,6</p></td></tr><tr><td><p>CIF Internado Corrigido (R$/t)</p></td><td><p>100,0</p></td><td><p>98,1</p></td><td><p>94,9</p></td><td><p>89,4</p></td><td><p>114,0</p></td></tr><tr><td><p>Preço da Indústria Doméstica (R$/t)</p></td><td><p>100,0</p></td><td><p>104,2</p></td><td><p>97,6</p></td><td><p>95,6</p></td><td><p>137,4</p></td></tr><tr><td><p>Preço da Indústria Doméstica Corrigido (R$/t)</p></td><td><p>100,0</p></td><td><p>99,3</p></td><td><p>88,5</p></td><td><p>94,7</p></td><td><p>129,9</p></td></tr><tr><td><p>Subcotação (R$/t)</p></td><td><p>100,0</p></td><td><p>141,7</p></td><td><p>-64,5</p></td><td><p>-95,4</p></td><td><p>659,2</p></td></tr></table>
+| Subcotação Coreia do Sul [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| Frete Internacional (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| Seguro Internacional (R$/t) | 100,0 | 104,9 | 104,5 | 90,3 | 120,6 |
+| Preço CIF (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| Imposto de Importação (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| AFRMM (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| Despesas de Internação (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| CIF Internado (R$/t) | 100,0 | 104,9 | 104,5 | 90,2 | 120,6 |
+| CIF Internado Corrigido (R$/t) | 100,0 | 98,1 | 94,9 | 89,4 | 114,0 |
+| Preço da Indústria Doméstica (R$/t) | 100,0 | 104,2 | 97,6 | 95,6 | 137,4 |
+| Preço da Indústria Doméstica Corrigido (R$/t) | 100,0 | 99,3 | 88,5 | 94,7 | 129,9 |
+| Subcotação (R$/t) | 100,0 | 141,7 | -64,5 | -95,4 | 659,2 |
 
 Pelos cálculos apresentados pela peticionária, caso o direito antidumping não seja prorrogado, o preço das exportações coreanas estaria subcotado em relação ao preço da indústria doméstica em todos os períodos, com exceção de P3.
 
@@ -1673,13 +2561,38 @@ Por fim, os preços CIF internados da África do Sul e da Índia foram comparado
 
 As tabelas abaixo consolidam os dados acerca das exportações da África do Sul e da Índia em suas exportações para o Brasil e para a China para cada tipo de produto (Homo e Copo):
 
-<table><tr><td><p>Quantidades (toneladas) exportadas pela África do Sul</p></td></tr><tr><td><p>SH</p></td><td><p>Destino</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>390210 HOMO</p></td><td><p>China</p></td><td><p>65.887</p></td><td><p>35.765</p></td><td><p>23.854</p></td><td><p>19.133</p></td><td><p>16.833</p></td></tr><tr><td><p>390230 COPO</p></td><td><p>China</p></td><td><p>5</p></td><td><p>0</p></td><td><p>12</p></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td><p>390210 HOMO</p></td><td><p>Brasil</p></td><td><p>18.883,00</p></td><td><p>594,00</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>390230 COPO</p></td><td><p>Brasil</p></td><td><p>9.307</p></td><td><p>99</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| Quantidades (toneladas) exportadas pela África do Sul |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| SH | Destino | P1 | P2 | P3 | P4 | P5 |
+| 390210 HOMO | China | 65.887 | 35.765 | 23.854 | 19.133 | 16.833 |
+| 390230 COPO | China | 5 | 0 | 12 | 5 | 0 |
+| 390210 HOMO | Brasil | 18.883,00 | 594,00 | 0 | 0 | 0 |
+| 390230 COPO | Brasil | 9.307 | 99 | 0 | 0 | 0 |
 
-<table><tr><td></td><td><p>Quantidades (toneladas) exportadas pela Índia</p></td><td></td><td></td></tr><tr><td><p>SH</p></td><td><p>Destino</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>390210 HOMO</p></td><td><p>China</p></td><td><p>205.801</p></td><td><p>180.023</p></td><td><p>105.384</p></td><td><p>74.472</p></td><td><p>156.774</p></td></tr><tr><td><p>390230 COPO</p></td><td><p>China</p></td><td><p>23</p></td><td><p>6</p></td><td><p>3529</p></td><td><p>218</p></td><td><p>28</p></td></tr><tr><td><p>390210 HOMO</p></td><td><p>Brasil</p></td><td><p>25.153</p></td><td><p>7.832</p></td><td><p>7.764</p></td><td><p>2.174</p></td><td><p>3.688</p></td></tr><tr><td><p>390230 COPO</p></td><td><p>Brasil</p></td><td><p>199</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+|  | Quantidades (toneladas) exportadas pela Índia |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| SH | Destino | P1 | P2 | P3 | P4 | P5 |
+| 390210 HOMO | China | 205.801 | 180.023 | 105.384 | 74.472 | 156.774 |
+| 390230 COPO | China | 23 | 6 | 3529 | 218 | 28 |
+| 390210 HOMO | Brasil | 25.153 | 7.832 | 7.764 | 2.174 | 3.688 |
+| 390230 COPO | Brasil | 199 | 0 | 0 | 0 | 0 |
 
 As tabelas a seguir demonstram os cálculos efetuados pela peticionária e os valores de subcotação obtidos em P5:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para a China</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>África do Sul</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço FOB (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Frete internacional (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Seguro internacional (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Imposto de Importação (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Despesas de internação (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço da ID (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Subcotação (R$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para a China<br>[RESTRITO] |  |  |
+| --- | --- | --- |
+|  | África do Sul | Índia |
+| Preço FOB (US$/t) | [Restrito] | [Restrito] |
+| Preço FOB (R$/t) | [Restrito] | [Restrito] |
+| Frete internacional (R$/t) | [Restrito] | [Restrito] |
+| Seguro internacional (R$/t) | [Restrito] | [Restrito] |
+| Preço CIF (R$/t) | [Restrito] | [Restrito] |
+| Imposto de Importação (R$/t) | [Restrito] | [Restrito] |
+| AFRMM (R$/t) | [Restrito] | [Restrito] |
+| Despesas de internação (R$/t) | [Restrito] | [Restrito] |
+| CIF Internado (R$/t) | [Restrito] | [Restrito] |
+| Preço da ID (R$/t) | [Restrito] | [Restrito] |
+| Subcotação (R$/t) | [Restrito] | [Restrito] |
 
 Observou-se, nos cálculos da peticionária, que, na hipótese de a África do Sul e a Índia voltassem a exportar resina de PP em volumes significantes para o Brasil, sem aplicação do direito antidumping, a preços semelhantes aos praticados para a China, seus preços de exportação estariam muito provavelmente subcotados em relação ao preço da indústria doméstica em todos os períodos. Dessa forma, ter-se-ia, por efeito provável da retirada da medida protetiva para a África do Sul e a Índia, um aumento da pressão sobre o preço do produto similar fabricado pela indústria doméstica.
 
@@ -1695,7 +2608,19 @@ Para cada período investigado, P1 a P5, foram estimadas a subcotação das impo
 
 Os resultados corrigidos se resumem na tabela a seguir:
 
-<table><tr><td><p>Subcotação Coreia do Sul [RESTRITO]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>82,6</p></td><td><p>83,4</p></td><td><p>104,3</p></td><td><p>109,6</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>100,0</p></td><td><p>89,1</p></td><td><p>87,3</p></td><td><p>179,8</p></td><td><p>101,7</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>100,0</p></td><td><p>79,6</p></td><td><p>74,4</p></td><td><p>78,5</p></td><td><p>204,1</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,6</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>80,6</p></td><td><p>89,5</p></td><td><p>114,7</p></td><td><p>85,4</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>89,0</p></td><td><p>86,6</p></td><td><p>168,0</p></td><td><p>109,0</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,6</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>82,7</p></td><td><p>84,2</p></td><td><p>108,8</p></td><td><p>106,5</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>100,0</p></td><td><p>75,7</p></td><td><p>93,9</p></td><td><p>103,5</p></td><td><p>108,8</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>100,0</p></td><td><p>355,7</p></td><td><p>3,3</p></td><td><p>1350,0</p></td><td><p>65,3</p></td></tr></table>
+| Subcotação Coreia do Sul [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (US$/t) | 100,0 | 82,6 | 83,4 | 104,3 | 109,6 |
+| Frete Internacional (US$/t) | 100,0 | 89,1 | 87,3 | 179,8 | 101,7 |
+| Seguro Internacional (US$/t) | 100,0 | 79,6 | 74,4 | 78,5 | 204,1 |
+| Preço CIF (US$/t) | 100,0 | 82,8 | 83,6 | 107,5 | 109,1 |
+| Imposto de Importação (US$/t) | 100,0 | 80,6 | 89,5 | 114,7 | 85,4 |
+| AFRMM (US$/t) | 100,0 | 89,0 | 86,6 | 168,0 | 109,0 |
+| Despesas de internação (US$/t) | 100,0 | 82,8 | 83,6 | 107,5 | 109,1 |
+| CIF Internado (US$/t) | 100,0 | 82,7 | 84,2 | 108,8 | 106,5 |
+| Preço da ID (US$/t) | 100,0 | 75,7 | 93,9 | 103,5 | 108,8 |
+| Subcotação (US$/t) | 100,0 | 355,7 | 3,3 | 1350,0 | 65,3 |
 
 Observa-se que, ao contrário do apresentado na petição, não seria encontrada subcotação em qualquer dos períodos considerados. Ressalta-se que, conforme já apontado no parecer de início da revisão, a aparente ausência de subcotação será analisada mais detidamente em face de informações e argumentos adicionais a serem reunidos ao longo da revisão.
 
@@ -1707,7 +2632,19 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 Diferentemente do apresentado pelas peticionárias, o preço CIF internado foi mantido em dólares por tonelada e comparado com o preço da indústria doméstica convertido de reais para dólares estadunidenses utilizando-se a taxa diária de câmbio obtida no sítio eletrônico do BACEN, respeitadas as condições estabelecidas no art. 23 do Decreto no8.058, de 2013. O resultando foi o preço médio igual a [RESTRITO]US$ /t (mil quatrocentos e noventa e sete dólares e cinquenta e seis centavos por tonelada) para resina de PP homopolímero e [RESTRITO] US$ /t (mil quinhentos e noventa e oito dólares e vinte e quatro centavos por tonelada) para resina de PP copolímero, na condição ex fabrica, em P5.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para a China - Apenas Homopolímero</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>África do Sul</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para a China - Apenas Homopolímero<br>[RESTRITO] |  |  |
+| --- | --- | --- |
+|  | África do Sul | Índia |
+| Preço FOB (US$/t) | [Restrito] | [Restrito] |
+| Frete internacional (US$/t) | [Restrito] | [Restrito] |
+| Seguro internacional (US$/t) | [Restrito] | [Restrito] |
+| Preço CIF (US$/t) | [Restrito] | [Restrito] |
+| Imposto de Importação (US$/t) | [Restrito] | [Restrito] |
+| AFRMM (US$/t) | [Restrito] | [Restrito] |
+| Despesas de internação (US$/t) | [Restrito] | [Restrito] |
+| CIF Internado (US$/t) | [Restrito] | [Restrito] |
+| Preço da ID (US$/t) | [Restrito] | [Restrito] |
+| Subcotação (US$/t) | [Restrito] | [Restrito] |
 
 De forma semelhante ao apresentado pela peticionária e reproduzido no item 8.3.1 supra, na hipótese de a África do Sul e a Índia voltarem a exportar resina de PP em volumes significantes para o Brasil, sem aplicação do direito antidumping, a preços semelhantes aos praticados para a China, seus preços de exportação ainda estariam subcotados em relação ao preço da indústria doméstica. Se considerada a taxa média de câmbio em P5, qual seja, 3,66 R$/US$, observa-se que as subcotações da tabela acima seriam [RESTRITO] R$/t e [RESTRITO] R$/t respectivamente para a África do Sul e Índia, menores, portanto, do que as estimadas pela peticionária.
 
@@ -1715,19 +2652,67 @@ Em busca de cenários alternativos para a estimação do preço provável das ex
 
 O primeiro exercício considerou o país para o qual a África do Sul e a Índia mais exportaram em P5 imediatamente após o destino proposto pela peticionária (China). Dessa forma, foram selecionados os Estados Unidos (5,39% do volume exportado pela África do Sul) e a Turquia (18,58% do volume exportado pela Índia), e aplicada a mesma metodologia anterior, tomando-se como base os preços FOB por tonelada das exportações das origens investigadas aos destinos citados.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para o EUA (África do Sul) e para a Turquia (Índia)</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>África do Sul</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para o EUA (África do Sul) e para a Turquia (Índia)<br>[RESTRITO] |  |  |
+| --- | --- | --- |
+|  | África do Sul | Índia |
+| Preço FOB (US$/t) | [Restrito] | [Restrito] |
+| Frete internacional (US$/t) | [Restrito] | [Restrito] |
+| Seguro internacional (US$/t) | [Restrito] | [Restrito] |
+| Preço CIF (US$/t) | [Restrito] | [Restrito] |
+| Imposto de Importação (US$/t) | [Restrito] | [Restrito] |
+| AFRMM (US$/t) | [Restrito] | [Restrito] |
+| Despesas de internação (US$/t) | [Restrito] | [Restrito] |
+| CIF Internado (US$/t) | [Restrito] | [Restrito] |
+| Preço da ID (US$/t) | [Restrito] | [Restrito] |
+| Subcotação (US$/t) | [Restrito] | [Restrito] |
 
 Em um segundo exercício, a subcotação de P5 foi analisada considerando como base o preço médio efetivamente praticado pelas origens objeto da revisão em suas exportações de resina de PP para o mundo, utilizando as mesmas premissas aplicadas na tabela anterior. Diferentemente dos cenários anteriores, foram consideradas as exportações tanto de homopolímeros como de copolímeros com origem na África do Sul. Tal adição ocorre porque, na investigação original, a África do Sul - ao contrário da Índia - exportou os dois tipos de resina de PP para o Brasil. Logo, é necessário examinar a hipótese do preço provável no caso da retomada das exportações caso o direito antidumping não fosse prorrogado. No caso da Índia, conforme já destacado, o argumento da peticionária de que deveriam ser consideradas apenas exportações de resina de PP Homo foi acatado. As exportações de resina de PP copolímero não foram somadas aos cenários das tabelas anteriores deste item, pois não ocorreram ou ocorreram em quantidades não significativas em P5 para os destinos selecionados.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para o Mundo</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>África do Sul (homopolímero)</p></td><td><p>África do Sul</p><p>(copolímero)</p></td><td><p>África do Sul</p><p>(ponderado)</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para o Mundo<br>[RESTRITO] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | África do Sul (homopolímero) | África do Sul<br>(copolímero) | África do Sul<br>(ponderado) | Índia |
+| Preço FOB (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Frete internacional (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Seguro internacional (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Preço CIF (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Imposto de Importação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| ARRMM (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Despesas de internação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| CIF Internado (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Preço da ID (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Subcotação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
 
 Verificou-se que, caso África do Sul e Índia praticassem para o Brasil os preços de exportação médios observados de suas exportações para o mundo, não haveria subcotação em relação ao preço da indústria doméstica para a África do Sul e tampouco para a Índia.
 
 Foram realizados ainda dois exercícios suplementares. O primeiro considerou o preço praticado nas exportações das origens objeto de análise para seus 10 maiores destinos em volume e o segundo para os 5 maiores destinos, conforme a seguir:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para os 10 maiores destinos em volume</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>África do Sul (homopolímero)</p></td><td><p>África do Sul (copolímero)</p></td><td><p>África do Sul</p><p>(ponderado)</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para os 10 maiores destinos em volume<br>[RESTRITO] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | África do Sul (homopolímero) | África do Sul (copolímero) | África do Sul<br>(ponderado) | Índia |
+| Preço FOB (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Frete internacional (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Seguro internacional (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Preço CIF (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Imposto de Importação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| ARRMM (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Despesas de internação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| CIF Internado (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Preço da ID (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Subcotação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
 
-<table><tr><td><p>Preço Médio CIF Exportações para os 5 maiores destinos em volume</p><p>Internado e Subcotação</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>África do Sul (homopolímero)</p></td><td><p>África do Sul (copolímero)</p></td><td><p>África do Sul</p><p>(ponderado)</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td><td><p>[Restrito]</p></td></tr></table>
+| Preço Médio CIF Exportações para os 5 maiores destinos em volume<br>Internado e Subcotação<br>[RESTRITO] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | África do Sul (homopolímero) | África do Sul (copolímero) | África do Sul<br>(ponderado) | Índia |
+| Preço FOB (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Frete internacional (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Seguro internacional (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Preço CIF (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Imposto de Importação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| ARRMM (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Despesas de internação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| CIF Internado (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Preço da ID (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
+| Subcotação (US$/t) | [Restrito] | [Restrito] | [Restrito] | [Restrito] |
 
 Verificou-se que, caso a África do Sul praticasse para o Brasil os preços exibidos nos dois cenários anteriores, não haveria subcotação em nenhum dos dois cenários. Por outro lado, as exportações da Índia para o Brasil chegariam subcotadas se o preço de exportação praticado fosse o mesmo que o apurado em P5 para seus cinco maiores destinos.
 
@@ -1751,7 +2736,19 @@ No que diz respeito à apuração da margem de subcotação da Coreia, além do 
 
 Com esses ajustes ([CONFIDENCIAL] e ajuste nas despesas de internação no preço CIF internado), o cálculo da margem de subcotação da Coreia ficaria da seguinte forma:
 
-<table><tr></tr><tr><td><p>Subcotação Coreia do Sul</p></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>82,5</p></td><td><p>83,4</p></td><td><p>104,3</p></td><td><p>109,6</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>90,9</p></td><td><p>86,4</p></td><td><p>179,8</p></td><td><p>101,7</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>82,9</p></td><td><p>76,9</p></td><td><p>78,5</p></td><td><p>204,1</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,5</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,5</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>90,8</p></td><td><p>85,8</p></td><td><p>168,0</p></td><td><p>109,0</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,5</p></td><td><p>107,5</p></td><td><p>109,0</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>82,9</p></td><td><p>83,5</p></td><td><p>108,0</p></td><td><p>109,1</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>100,0</p></td><td><p>74,0</p></td><td><p>88,9</p></td><td><p>102,7</p></td><td><p>117,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>467,8</p></td><td><p>46,2</p></td><td><p>178,6</p></td><td><p>48,9</p></td></tr></table>
+| Subcotação Coreia do Sul |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 82,5 | 83,4 | 104,3 | 109,6 |
+| Frete (US$/t) | 100,0 | 90,9 | 86,4 | 179,8 | 101,7 |
+| Seguro (US$/t) | 100,0 | 82,9 | 76,9 | 78,5 | 204,1 |
+| Preço CIF (US$/t) | 100,0 | 82,8 | 83,5 | 107,5 | 109,1 |
+| Imposto de Importação (US$/t) | 100,0 | 82,8 | 83,5 | 107,5 | 109,1 |
+| AFRMM (US$/t) | 100,0 | 90,8 | 85,8 | 168,0 | 109,0 |
+| Despesas de Internação (US$/t) | 100,0 | 82,8 | 83,5 | 107,5 | 109,0 |
+| CIF Internado (US$/t) | 100,0 | 82,9 | 83,5 | 108,0 | 109,1 |
+| Preço da Indústria Doméstica (US$/t) | 100,0 | 74,0 | 88,9 | 102,7 | 117,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 467,8 | 46,2 | 178,6 | 48,9 |
 
 Por meio dessa tabela, haveria uma baixa ausência de subcotação, que teria ocorrido, contudo, apenas porque a indústria doméstica não poderia (como de fato nunca pode) ter repassado o aumento do seu custo de produção para o seu preço em P5.
 
@@ -1767,15 +2764,85 @@ Entretanto, ao contrário do que teria sido concluído no Parecer de Abertura, e
 
 ·O preço da indústria doméstica teria sido apurado sem as [CONFIDENCIAL] e ponderado de acordo com os volumes de PP Homo e PP Copo exportados pela África do Sul para cada destino (ou conjunto de destinos). A Braskem teria esclarecido que, assim como teria sido feito para a apuração da margem de subcotação da Coreia do Sul, a ponderação aqui também seria necessária, pois o preço das resinas PP Homo e PP Copo seriam distintos, como já visto no item acima, e o mix de produtos exportado pela África do Sul e vendido pela Braskem no mercado interno seria diferente. Em P5, por exemplo, 97% das exportações sul-africanas para o mundo teriam sido de PP Homo, enquanto as vendas domésticas de PP Homo Braskem representariam apenas 67% do total de vendas da empresa.
 
-<table><tr></tr><tr><td><p>Subcotação África do Sul (Preço Médio para China/ PP Homo)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>72,1</p></td><td><p>83,1</p></td><td><p>114,3</p></td><td><p>114,6</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>72,1</p></td><td><p>83,1</p></td><td><p>114,3</p></td><td><p>114,7</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>72,2</p></td><td><p>82,8</p></td><td><p>114,4</p></td><td><p>114,6</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>72,1</p></td><td><p>83,1</p></td><td><p>114,3</p></td><td><p>114,6</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>72,1</p></td><td><p>83,1</p></td><td><p>114,3</p></td><td><p>114,6</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>72,2</p></td><td><p>83,0</p></td><td><p>114,4</p></td><td><p>114,6</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>72,1</p></td><td><p>83,1</p></td><td><p>114,3</p></td><td><p>114,6</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>72,1</p></td><td><p>83,1</p></td><td><p>114,3</p></td><td><p>114,6</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>100,0</p></td><td><p>79,4</p></td><td><p>76,3</p></td><td><p>109,0</p></td><td><p>121,9</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>124,8</p></td><td><p>52,0</p></td><td><p>78,6</p></td><td><p>183,4</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>168,4</p></td><td><p>62,5</p></td><td><p>70,0</p></td><td><p>157,1</p></td></tr><tr><td><p><em>Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI</em></p></td></tr></table>
+| Subcotação África do Sul (Preço Médio para China/ PP Homo) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 72,1 | 83,1 | 114,3 | 114,6 |
+| Frete (US$/t) | 100,0 | 72,1 | 83,1 | 114,3 | 114,7 |
+| Seguro (US$/t) | 100,0 | 72,2 | 82,8 | 114,4 | 114,6 |
+| Preço CIF (US$/t) | 100,0 | 72,1 | 83,1 | 114,3 | 114,6 |
+| Imposto de Importação (US$/t) | 100,0 | 72,1 | 83,1 | 114,3 | 114,6 |
+| AFRMM (US$/t) | 100,0 | 72,2 | 83,0 | 114,4 | 114,6 |
+| Despesas de Internação (US$/t) | 100,0 | 72,1 | 83,1 | 114,3 | 114,6 |
+| CIF Internado (US$/t) | 100,0 | 72,1 | 83,1 | 114,3 | 114,6 |
+| Preço da Indústria Doméstica (US$/t) | 100,0 | 79,4 | 76,3 | 109,0 | 121,9 |
+| Subcotação Absoluta (US$/t) | 100,0 | 124,8 | 52,0 | 78,6 | 183,4 |
+| Subcotação Relativa (%) | 100,0 | 168,4 | 62,5 | 70,0 | 157,1 |
+| *Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI* |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Subcotação África do Sul (Preço Médio para EUA)</p></td></tr><tr><td></td></tr><tr><td></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,0</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,0</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,2</p></td><td><p>98,4</p></td><td><p>124,8</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,0</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,0</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>68,8</p></td><td><p>90,9</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,0</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>68,7</p></td><td><p>91,0</p></td><td><p>98,5</p></td><td><p>125,0</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>100,0</p></td><td><p>74,6</p></td><td><p>88,8</p></td><td><p>103,4</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>201,2</p></td><td><p>72,7</p></td><td><p>147,8</p></td><td><p>61,4</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>320,0</p></td><td><p>81,3</p></td><td><p>146,2</p></td><td><p>47,4</p></td></tr><tr><td><p>Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI</p></td></tr></table>
+| Subcotação África do Sul (Preço Médio para EUA) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 68,7 | 91,0 | 98,5 | 125,0 |
+| Frete (US$/t) | 100,0 | 68,7 | 91,0 | 98,5 | 125,0 |
+| Seguro (US$/t) | 100,0 | 68,7 | 91,2 | 98,4 | 124,8 |
+| Preço CIF (US$/t) | 100,0 | 68,7 | 91,0 | 98,5 | 125,0 |
+| Imposto de Importação (US$/t) | 100,0 | 68,7 | 91,0 | 98,5 | 125,0 |
+| AFRMM (US$/t) | 100,0 | 68,8 | 90,9 | 98,5 | 125,0 |
+| Despesas de Internação (US$/t) | 100,0 | 68,7 | 91,0 | 98,5 | 125,0 |
+| CIF Internado (US$/t) | 100,0 | 68,7 | 91,0 | 98,5 | 125,0 |
+| Preço da Indústria Doméstica (US$/t) | 100,0 | 74,6 | 88,8 | 103,4 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 201,2 | 72,7 | 147,8 | 61,4 |
+| Subcotação Relativa (%) | 100,0 | 320,0 | 81,3 | 146,2 | 47,4 |
+| Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Subcotação África do Sul (Preço Médio para Mundo)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,6</p></td><td><p>118,2</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,7</p></td><td><p>118,2</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>75,2</p></td><td><p>80,3</p></td><td><p>113,7</p></td><td><p>118,2</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,6</p></td><td><p>118,2</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,6</p></td><td><p>118,2</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,6</p></td><td><p>118,2</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,6</p></td><td><p>118,2</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>80,4</p></td><td><p>113,6</p></td><td><p>118,2</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>100,0</p></td><td><p>73,1</p></td><td><p>88,5</p></td><td><p>104,9</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>37,7</p></td><td><p>352,4</p></td><td><p>40,3</p></td><td><p>70,3</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>57,1</p></td><td><p>400,0</p></td><td><p>37,5</p></td><td><p>50,0</p></td></tr><tr><td><p>Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI</p></td></tr></table>
+| Subcotação África do Sul (Preço Médio para Mundo) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 75,3 | 80,4 | 113,6 | 118,2 |
+| Frete (US$/t) | 100,0 | 75,3 | 80,4 | 113,7 | 118,2 |
+| Seguro (US$/t) | 100,0 | 75,2 | 80,3 | 113,7 | 118,2 |
+| Preço CIF (US$/t) | 100,0 | 75,3 | 80,4 | 113,6 | 118,2 |
+| Imposto de Importação (US$/t) | 100,0 | 75,3 | 80,4 | 113,6 | 118,2 |
+| AFRMM (US$/t) | 100,0 | 75,3 | 80,4 | 113,6 | 118,2 |
+| Despesas de Internação (US$/t) | 100,0 | 75,3 | 80,4 | 113,6 | 118,2 |
+| CIF Internado (US$/t) | 100,0 | 75,3 | 80,4 | 113,6 | 118,2 |
+| Preço da Indústria Doméstica (US$/t) | 100,0 | 73,1 | 88,5 | 104,9 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 37,7 | 352,4 | 40,3 | 70,3 |
+| Subcotação Relativa (%) | 100,0 | 57,1 | 400,0 | 37,5 | 50,0 |
+| Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Subcotação África do Sul (Preço Médio para 10 maiores destinos)</p></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,7</p></td><td><p>117,6</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,7</p></td><td><p>117,6</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,9</p></td><td><p>117,6</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,7</p></td><td><p>117,6</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,7</p></td><td><p>117,6</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,0</p></td><td><p>113,7</p></td><td><p>117,7</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,7</p></td><td><p>117,6</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>76,5</p></td><td><p>81,1</p></td><td><p>113,7</p></td><td><p>117,6</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>100,0</p></td><td><p>73,3</p></td><td><p>88,6</p></td><td><p>104,7</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>26,9</p></td><td><p>403,7</p></td><td><p>28,6</p></td><td><p>63,5</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>37,5</p></td><td><p>466,7</p></td><td><p>21,4</p></td><td><p>66,7</p></td></tr><tr><td><p>Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI</p></td></tr></table>
+| Subcotação África do Sul (Preço Médio para 10 maiores destinos) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 76,5 | 81,1 | 113,7 | 117,6 |
+| Frete (US$/t) | 100,0 | 76,5 | 81,1 | 113,7 | 117,6 |
+| Seguro (US$/t) | 100,0 | 76,5 | 81,1 | 113,9 | 117,6 |
+| Preço CIF (US$/t) | 100,0 | 76,5 | 81,1 | 113,7 | 117,6 |
+| Imposto de Importação (US$/t) | 100,0 | 76,5 | 81,1 | 113,7 | 117,6 |
+| AFRMM (US$/t) | 100,0 | 76,5 | 81,0 | 113,7 | 117,7 |
+| Despesas de Internação (US$/t) | 100,0 | 76,5 | 81,1 | 113,7 | 117,6 |
+| CIF Internado (US$/t) | 100,0 | 76,5 | 81,1 | 113,7 | 117,6 |
+| Preço da Indústria Doméstica (US$/t) | 100,0 | 73,3 | 88,6 | 104,7 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 26,9 | 403,7 | 28,6 | 63,5 |
+| Subcotação Relativa (%) | 100,0 | 37,5 | 466,7 | 21,4 | 66,7 |
+| Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Subcotação África do Sul (Preço Médio para 5 maiores destinos)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,5</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,5</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100</p></td><td><p>75,1</p></td><td><p>80,7</p></td><td><p>116,8</p></td><td><p>115,8</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,5</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,5</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,6</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,5</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>80,5</p></td><td><p>117</p></td><td><p>116</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>100</p></td><td><p>73,4</p></td><td><p>88,6</p></td><td><p>105</p></td><td><p>116</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100</p></td><td><p>50,6</p></td><td><p>261,7</p></td><td><p>25,1</p></td><td><p>115,8</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100</p></td><td><p>62,5</p></td><td><p>360</p></td><td><p>22,2</p></td><td><p>100</p></td></tr><tr><td><p>Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI</p></td></tr></table>
+| Subcotação África do Sul (Preço Médio para 5 maiores destinos) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100 | 75 | 80,5 | 117 | 116 |
+| Frete (US$/t) | 100 | 75 | 80,5 | 117 | 116 |
+| Seguro (US$/t) | 100 | 75,1 | 80,7 | 116,8 | 115,8 |
+| Preço CIF (US$/t) | 100 | 75 | 80,5 | 117 | 116 |
+| Imposto de Importação (US$/t) | 100 | 75 | 80,5 | 117 | 116 |
+| AFRMM (US$/t) | 100 | 75 | 80,6 | 117 | 116 |
+| Despesas de Internação (US$/t) | 100 | 75 | 80,5 | 117 | 116 |
+| CIF Internado (US$/t) | 100 | 75 | 80,5 | 117 | 116 |
+| Preço da Indústria Doméstica (US$/t) | 100 | 73,4 | 88,6 | 105 | 116 |
+| Subcotação Absoluta (US$/t) | 100 | 50,6 | 261,7 | 25,1 | 115,8 |
+| Subcotação Relativa (%) | 100 | 62,5 | 360 | 22,2 | 100 |
+| Fonte: Preço Exportação: Trade Map / Cotação Dólar: Banco Central do Brasil para cada período / Frete: Cotação obtida pela peticionária, estimado em 3% nos demais períodos / Seguro: Cotação obtida pela peticionária / Despesas de Internação obtidas pela peticionária, estimada em 2% para os demais períodos / Correção: IGP-DI |  |  |  |  |  |
 
 Em relação à subcotação da Índia, assim como a África do Sul, aquela origem não teria exportado quantidade significativa para o Brasil em P5, a análise de subcotação neste caso deveria ser feita a partir da comparação do preço provável de exportação com o preço da indústria doméstica.
 
@@ -1791,15 +2858,80 @@ O valor do frete em P5 teria sido extraído da cotação obtida de sua fornecedo
 
 ·O preço doméstico teria sido apurado apenas para as vendas de PP Homo e sem [CONFIDENCIAL] .
 
-<table><tr></tr><tr><td><p>Subcotação Índia (Preço para China)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,1</p></td><td><p>113,1</p></td><td><p>111,9</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,1</p></td><td><p>113,1</p></td><td><p>111,9</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>72,5</p></td><td><p>87,0</p></td><td><p>112,9</p></td><td><p>112,1</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,1</p></td><td><p>113,1</p></td><td><p>111,9</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,1</p></td><td><p>113,1</p></td><td><p>111,9</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,0</p></td><td><p>113,1</p></td><td><p>111,9</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,1</p></td><td><p>113,0</p></td><td><p>112,0</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>87,1</p></td><td><p>113,1</p></td><td><p>111,9</p></td></tr><tr><td><p>Preço da Indústria Doméstica (U$S/t)</p></td><td><p>100,0</p></td><td><p>73,4</p></td><td><p>89,0</p></td><td><p>105,3</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>84,9</p></td><td><p>107,3</p></td><td><p>43,7</p></td><td><p>199,7</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>120,0</p></td><td><p>125,0</p></td><td><p>40,0</p></td><td><p>166,7</p></td></tr></table>
+| Subcotação Índia (Preço para China) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 72,4 | 87,1 | 113,1 | 111,9 |
+| Frete (US$/t) | 100,0 | 72,4 | 87,1 | 113,1 | 111,9 |
+| Seguro (US$/t) | 100,0 | 72,5 | 87,0 | 112,9 | 112,1 |
+| Preço CIF (US$/t) | 100,0 | 72,4 | 87,1 | 113,1 | 111,9 |
+| Imposto de Importação (US$/t) | 100,0 | 72,4 | 87,1 | 113,1 | 111,9 |
+| AFRMM (US$/t) | 100,0 | 72,4 | 87,0 | 113,1 | 111,9 |
+| Despesas de Internação (US$/t) | 100,0 | 72,4 | 87,1 | 113,0 | 112,0 |
+| CIF Internado (US$/t) | 100,0 | 72,4 | 87,1 | 113,1 | 111,9 |
+| Preço da Indústria Doméstica (U$S/t) | 100,0 | 73,4 | 89,0 | 105,3 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 84,9 | 107,3 | 43,7 | 199,7 |
+| Subcotação Relativa (%) | 100,0 | 120,0 | 125,0 | 40,0 | 166,7 |
 
-<table><tr></tr><tr><td><p>Subcotação Índia (Preço para Turquia)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>75,5</p></td><td><p>83,6</p></td><td><p>111,2</p></td><td><p>114,7</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>75,4</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>75,3</p></td><td><p>83,7</p></td><td><p>111,0</p></td><td><p>114,8</p></td></tr><tr><td><p>Preço da Indústria Doméstica (U$S/t)</p></td><td><p>100,0</p></td><td><p>73,4</p></td><td><p>89,0</p></td><td><p>105,3</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>34,4</p></td><td><p>318,7</p></td><td><p>39,4</p></td><td><p>155,7</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>50,0</p></td><td><p>333,3</p></td><td><p>40,0</p></td><td><p>125,0</p></td></tr></table>
+| Subcotação Índia (Preço para Turquia) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 75,3 | 83,7 | 111,0 | 114,8 |
+| Frete (US$/t) | 100,0 | 75,3 | 83,7 | 111,0 | 114,8 |
+| Seguro (US$/t) | 100,0 | 75,5 | 83,6 | 111,2 | 114,7 |
+| Preço CIF (US$/t) | 100,0 | 75,3 | 83,7 | 111,0 | 114,8 |
+| Imposto de Importação (US$/t) | 100,0 | 75,3 | 83,7 | 111,0 | 114,8 |
+| AFRMM (US$/t) | 100,0 | 75,3 | 83,7 | 111,0 | 114,8 |
+| Despesas de Internação (US$/t) | 100,0 | 75,4 | 83,7 | 111,0 | 114,8 |
+| CIF Internado (US$/t) | 100,0 | 75,3 | 83,7 | 111,0 | 114,8 |
+| Preço da Indústria Doméstica (U$S/t) | 100,0 | 73,4 | 89,0 | 105,3 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 34,4 | 318,7 | 39,4 | 155,7 |
+| Subcotação Relativa (%) | 100,0 | 50,0 | 333,3 | 40,0 | 125,0 |
 
-<table><tr></tr><tr><td><p>Subcotação Índia (Preço Médio Mundo)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100</p></td><td><p>74,5</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100</p></td><td><p>74,5</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100</p></td><td><p>74,6</p></td><td><p>86,6</p></td><td><p>112</p></td><td><p>113,5</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100</p></td><td><p>74,5</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100</p></td><td><p>74,5</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100</p></td><td><p>74,5</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100</p></td><td><p>74,4</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100</p></td><td><p>74,5</p></td><td><p>86,6</p></td><td><p>112,1</p></td><td><p>113,7</p></td></tr><tr><td><p>Preço da Indústria Doméstica (U$S/t)</p></td><td><p>100</p></td><td><p>73,4</p></td><td><p>89</p></td><td><p>105,3</p></td><td><p>116</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100</p></td><td><p>58,2</p></td><td><p>132,7</p></td><td><p>24,5</p></td><td><p>240,2</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100</p></td><td><p>75</p></td><td><p>166,7</p></td><td><p>20</p></td><td><p>250</p></td></tr></table>
+| Subcotação Índia (Preço Médio Mundo) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100 | 74,5 | 86,6 | 112,1 | 113,7 |
+| Frete (US$/t) | 100 | 74,5 | 86,6 | 112,1 | 113,7 |
+| Seguro (US$/t) | 100 | 74,6 | 86,6 | 112 | 113,5 |
+| Preço CIF (US$/t) | 100 | 74,5 | 86,6 | 112,1 | 113,7 |
+| Imposto de Importação (US$/t) | 100 | 74,5 | 86,6 | 112,1 | 113,7 |
+| AFRMM (US$/t) | 100 | 74,5 | 86,6 | 112,1 | 113,7 |
+| Despesas de Internação (US$/t) | 100 | 74,4 | 86,6 | 112,1 | 113,7 |
+| CIF Internado (US$/t) | 100 | 74,5 | 86,6 | 112,1 | 113,7 |
+| Preço da Indústria Doméstica (U$S/t) | 100 | 73,4 | 89 | 105,3 | 116 |
+| Subcotação Absoluta (US$/t) | 100 | 58,2 | 132,7 | 24,5 | 240,2 |
+| Subcotação Relativa (%) | 100 | 75 | 166,7 | 20 | 250 |
 
-<table><tr></tr><tr><td><p>Subcotação Índia (Preço Médio 10 Principais Destinos)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,7</p></td><td><p>112,4</p></td><td><p>113,6</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,7</p></td><td><p>112,4</p></td><td><p>113,6</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>74,0</p></td><td><p>86,8</p></td><td><p>112,4</p></td><td><p>113,5</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,7</p></td><td><p>112,4</p></td><td><p>113,6</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,7</p></td><td><p>112,4</p></td><td><p>113,6</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,7</p></td><td><p>112,4</p></td><td><p>113,6</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,6</p></td><td><p>112,5</p></td><td><p>113,6</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>74,1</p></td><td><p>86,7</p></td><td><p>112,4</p></td><td><p>113,6</p></td></tr><tr><td><p>Preço da Indústria Doméstica (U$S/t)</p></td><td><p>100,0</p></td><td><p>73,4</p></td><td><p>89,0</p></td><td><p>105,3</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>63,6</p></td><td><p>127,0</p></td><td><p>24,4</p></td><td><p>242,2</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>87,5</p></td><td><p>142,9</p></td><td><p>20,0</p></td><td><p>250,0</p></td></tr></table>
+| Subcotação Índia (Preço Médio 10 Principais Destinos) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 74,1 | 86,7 | 112,4 | 113,6 |
+| Frete (US$/t) | 100,0 | 74,1 | 86,7 | 112,4 | 113,6 |
+| Seguro (US$/t) | 100,0 | 74,0 | 86,8 | 112,4 | 113,5 |
+| Preço CIF (US$/t) | 100,0 | 74,1 | 86,7 | 112,4 | 113,6 |
+| Imposto de Importação (US$/t) | 100,0 | 74,1 | 86,7 | 112,4 | 113,6 |
+| AFRMM (US$/t) | 100,0 | 74,1 | 86,7 | 112,4 | 113,6 |
+| Despesas de Internação (US$/t) | 100,0 | 74,1 | 86,6 | 112,5 | 113,6 |
+| CIF Internado (US$/t) | 100,0 | 74,1 | 86,7 | 112,4 | 113,6 |
+| Preço da Indústria Doméstica (U$S/t) | 100,0 | 73,4 | 89,0 | 105,3 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 63,6 | 127,0 | 24,4 | 242,2 |
+| Subcotação Relativa (%) | 100,0 | 87,5 | 142,9 | 20,0 | 250,0 |
 
-<table><tr></tr><tr><td><p>Subcotação Índia (Preço 5 Principais Destinos)</p></td></tr><tr><td></td></tr><tr><td><p></p></td><td><p>P1 (2014)</p></td><td><p>P2 (2015)</p></td><td><p>P3 (2016)</p></td><td><p>P4 (2017)</p></td><td><p>P5 (2018)</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,3</p></td><td><p>113,3</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,4</p></td><td><p>113,3</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>100,0</p></td><td><p>74,0</p></td><td><p>85,8</p></td><td><p>113,4</p></td><td><p>113,6</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,3</p></td><td><p>113,3</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,3</p></td><td><p>113,3</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,3</p></td><td><p>113,3</p></td></tr><tr><td><p>Despesas de Internação (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,4</p></td><td><p>113,3</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>85,8</p></td><td><p>113,3</p></td><td><p>113,3</p></td></tr><tr><td><p>Preço da Indústria Doméstica (U$S/t)</p></td><td><p>100,0</p></td><td><p>73,4</p></td><td><p>89,0</p></td><td><p>105,3</p></td><td><p>116,0</p></td></tr><tr><td><p>Subcotação Absoluta (US$/t)</p></td><td><p>100,0</p></td><td><p>62,3</p></td><td><p>142,3</p></td><td><p>23,6</p></td><td><p>247,1</p></td></tr><tr><td><p>Subcotação Relativa (%)</p></td><td><p>100,0</p></td><td><p>87,5</p></td><td><p>171,4</p></td><td><p>16,7</p></td><td><p>250,0</p></td></tr></table>
+| Subcotação Índia (Preço 5 Principais Destinos) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 (2014) | P2 (2015) | P3 (2016) | P4 (2017) | P5 (2018) |
+| Preço FOB (US$/t) | 100,0 | 74,2 | 85,8 | 113,3 | 113,3 |
+| Frete (US$/t) | 100,0 | 74,2 | 85,8 | 113,4 | 113,3 |
+| Seguro (US$/t) | 100,0 | 74,0 | 85,8 | 113,4 | 113,6 |
+| Preço CIF (US$/t) | 100,0 | 74,2 | 85,8 | 113,3 | 113,3 |
+| Imposto de Importação (US$/t) | 100,0 | 74,2 | 85,8 | 113,3 | 113,3 |
+| AFRMM (US$/t) | 100,0 | 74,2 | 85,8 | 113,3 | 113,3 |
+| Despesas de Internação (US$/t) | 100,0 | 74,2 | 85,8 | 113,4 | 113,3 |
+| CIF Internado (US$/t) | 100,0 | 74,2 | 85,8 | 113,3 | 113,3 |
+| Preço da Indústria Doméstica (U$S/t) | 100,0 | 73,4 | 89,0 | 105,3 | 116,0 |
+| Subcotação Absoluta (US$/t) | 100,0 | 62,3 | 142,3 | 23,6 | 247,1 |
+| Subcotação Relativa (%) | 100,0 | 87,5 | 171,4 | 16,7 | 250,0 |
 
 Nesse sentido, como visto nas tabelas, a peticionária afirmou que, diferente do afirmado no Parecer de Abertura, o preço das exportações indianas teria se mostrado subcotado em relação ao preço da indústria doméstica em todos os cenários simulados, o que mostraria que, caso o direito antidumping tivesse sido retirado, as exportações da Índia voltariam a entrar no Brasil a um preço inferior ao doméstico e que muito provavelmente causaria dano à indústria doméstica.
 
@@ -1869,7 +3001,19 @@ Assim, para cada período investigado, P1 a P5, foram estimadas a subcotação d
 
 A tabela a seguir demonstra os valores de subcotação obtidos para cada período de investigação de indícios de dano.
 
-<table><tr><td><p>Subcotação Coreia do Sul [RESTRITO]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>82,6</p></td><td><p>83,4</p></td><td><p>104,3</p></td><td><p>109,6</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>100,0</p></td><td><p>89,1</p></td><td><p>87,3</p></td><td><p>179,8</p></td><td><p>101,7</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>100,0</p></td><td><p>79,6</p></td><td><p>74,4</p></td><td><p>78,5</p></td><td><p>204,1</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,6</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,6</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>89,0</p></td><td><p>87,4</p></td><td><p>179,8</p></td><td><p>101,7</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>100,0</p></td><td><p>82,8</p></td><td><p>83,6</p></td><td><p>107,5</p></td><td><p>109,1</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>82,9</p></td><td><p>83,6</p></td><td><p>108,2</p></td><td><p>108,9</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>100,0</p></td><td><p>78,4</p></td><td><p>96,2</p></td><td><p>100,3</p></td><td><p>107,6</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>100,0</p></td><td><p>161,4</p></td><td><p>-23,3</p></td><td><p>-167,4</p></td><td><p>136,5</p></td></tr></table>
+| Subcotação Coreia do Sul [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (US$/t) | 100,0 | 82,6 | 83,4 | 104,3 | 109,6 |
+| Frete Internacional (US$/t) | 100,0 | 89,1 | 87,3 | 179,8 | 101,7 |
+| Seguro Internacional (US$/t) | 100,0 | 79,6 | 74,4 | 78,5 | 204,1 |
+| Preço CIF (US$/t) | 100,0 | 82,8 | 83,6 | 107,5 | 109,1 |
+| Imposto de Importação (US$/t) | 100,0 | 82,8 | 83,6 | 107,5 | 109,1 |
+| AFRMM (US$/t) | 100,0 | 89,0 | 87,4 | 179,8 | 101,7 |
+| Despesas de internação (US$/t) | 100,0 | 82,8 | 83,6 | 107,5 | 109,1 |
+| CIF Internado (US$/t) | 100,0 | 82,9 | 83,6 | 108,2 | 108,9 |
+| Preço da ID (US$/t) | 100,0 | 78,4 | 96,2 | 100,3 | 107,6 |
+| Subcotação (US$/t) | 100,0 | 161,4 | -23,3 | -167,4 | 136,5 |
 
 Neste cenário observa-se que somente houve subcotação em P3; nos demais períodos, identificou-se ausência de subcotação nas importações do produto objeto do direito originárias da Coreia do Sul, mesmo na ausência do direito antidumping.
 
@@ -1883,7 +3027,19 @@ Na sequência, foi adotada metodologia similar àquela utilizada no cenário ant
 
 A tabela a seguir demonstra os valores de subcotação obtidos para cada período de investigação de indícios de dano, sem as exportações realizadas pela LG:
 
-<table><tr><td><p>Subcotação Coreia do Sul sem as exportações da LG [RESTRITO]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,0</p></td><td><p>86,2</p></td><td><p>86,6</p></td><td><p>103,1</p></td><td><p>104,6</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>100,0</p></td><td><p>100,9</p></td><td><p>108,3</p></td><td><p>196,0</p></td><td><p>84,2</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>100,0</p></td><td><p>82,2</p></td><td><p>75,3</p></td><td><p>74,0</p></td><td><p>231,5</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,0</p></td><td><p>86,7</p></td><td><p>87,5</p></td><td><p>107,8</p></td><td><p>102,8</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100,0</p></td><td><p>86,5</p></td><td><p>88,8</p></td><td><p>106,6</p></td><td><p>100,7</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100,0</p></td><td><p>100,9</p></td><td><p>108,3</p></td><td><p>195,9</p></td><td><p>84,2</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>100,0</p></td><td><p>86,5</p></td><td><p>88,8</p></td><td><p>106,6</p></td><td><p>100,7</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100,0</p></td><td><p>86,8</p></td><td><p>87,9</p></td><td><p>108,6</p></td><td><p>102,1</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>100,0</p></td><td><p>78,3</p></td><td><p>95,9</p></td><td><p>100,6</p></td><td><p>108,3</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>100,0</p></td><td><p>207,4</p></td><td><p>44,6</p></td><td><p>201,2</p></td><td><p>66,8</p></td></tr></table>
+| Subcotação Coreia do Sul sem as exportações da LG [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (US$/t) | 100,0 | 86,2 | 86,6 | 103,1 | 104,6 |
+| Frete Internacional (US$/t) | 100,0 | 100,9 | 108,3 | 196,0 | 84,2 |
+| Seguro Internacional (US$/t) | 100,0 | 82,2 | 75,3 | 74,0 | 231,5 |
+| Preço CIF (US$/t) | 100,0 | 86,7 | 87,5 | 107,8 | 102,8 |
+| Imposto de Importação (US$/t) | 100,0 | 86,5 | 88,8 | 106,6 | 100,7 |
+| AFRMM (US$/t) | 100,0 | 100,9 | 108,3 | 195,9 | 84,2 |
+| Despesas de internação (US$/t) | 100,0 | 86,5 | 88,8 | 106,6 | 100,7 |
+| CIF Internado (US$/t) | 100,0 | 86,8 | 87,9 | 108,6 | 102,1 |
+| Preço da ID (US$/t) | 100,0 | 78,3 | 95,9 | 100,6 | 108,3 |
+| Subcotação (US$/t) | 100,0 | 207,4 | 44,6 | 201,2 | 66,8 |
 
 Neste cenário observa-se, em todos os períodos, a ausência de subcotação nas importações do produto objeto do direito originárias da Coreia do Sul, mesmo na ausência do direito antidumping.
 
@@ -1903,13 +3059,38 @@ Com vista a proceder à justa comparação, foram considerados, tanto no preço 
 
 Inicialmente foi apurada a subcotação considerando como preço provável o preço médio das exportações do produto similar exportado pela Índia para o mundo. A tabela a seguir demonstra os cálculos efetuados e os valores de subcotação obtidos.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação - Média Mundo P5 - [RESTRITO]</p></td></tr><tr><td></td><td><p>Exportações da Índia para o mundo</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.224,23</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço CIF (US$/t) (14% CIF)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) (1,81% CIF)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação - Média Mundo P5 - [RESTRITO] |  |
+| --- | --- |
+|  | Exportações da Índia para o mundo |
+| Preço FOB (US$/t) | 1.224,23 |
+| Frete (US$/t) | [RESTRITO] |
+| Seguro (US$/t) | [RESTRITO] |
+| Preço CIF (US$/t) (14% CIF) | [RESTRITO] |
+| Imposto de Importação (US$/t) | [RESTRITO] |
+| ARRMM (US$/t) | [RESTRITO] |
+| Despesas de internação (US$/t) (1,81% CIF) | [RESTRITO] |
+| CIF Internado (US$/t) | [RESTRITO] |
+| Preço da ID (US$/t) | [RESTRITO] |
+| Subcotação (US$/t) | [RESTRITO] |
 
 Verificou-se que, caso a Índia praticasse nas suas exportações para o Brasil os preços médios no cenário apresentado anteriormente, haveria subcotação em relação ao preço da indústria doméstica.
 
 Foram realizados ainda dois exercícios suplementares. O primeiro considerou o preço médio nas exportações da Índia para seus 5(cinco) maiores destinos em volume e o segundo para os 10 (dez) maiores destinos, apurados por meio do Trade Map, conforme exposto a seguir:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação -5 e 10 maiores destinos em volume [RESTRITO]</p></td></tr><tr><td></td><td><p>Índia</p></td></tr><tr><td><p>Exportações da India - homopolímero - P5</p></td><td><p>TOP 5</p></td><td><p>TOP 10</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.216,90</p></td><td><p>1.221,74</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço CIF (US$/t</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de Importação (US$/t) (14% CIF)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) (2,24% CIF)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação -5 e 10 maiores destinos em volume [RESTRITO] |  |  |
+| --- | --- | --- |
+|  | Índia |  |
+| Exportações da India - homopolímero - P5 | TOP 5 | TOP 10 |
+| Preço FOB (US$/t) | 1.216,90 | 1.221,74 |
+| Frete (US$/t) | [RESTRITO] | [RESTRITO] |
+| Seguro (US$/t) | [RESTRITO] | [RESTRITO] |
+| Preço CIF (US$/t | [RESTRITO] | [RESTRITO] |
+| Imposto de Importação (US$/t) (14% CIF) | [RESTRITO] | [RESTRITO] |
+| ARRMM (US$/t) | [RESTRITO] | [RESTRITO] |
+| Despesas de internação (US$/t) (2,24% CIF) | [RESTRITO] | [RESTRITO] |
+| CIF Internado (US$/t) | [RESTRITO] | [RESTRITO] |
+| Preço da ID (US$/t) | [RESTRITO] | [RESTRITO] |
+| Subcotação (US$/t) | [RESTRITO] | [RESTRITO] |
 
 Novamente, de acordo com as análises realizadas de acordo com as metodologias alternativas apresentadas, haveria subcotação para a Índia caso esta origem exporte o produto objeto do direito de acordo com os preços prováveis apurados.
 
@@ -1927,13 +3108,38 @@ Com vista a proceder à justa comparação, foram considerados, tanto no preço 
 
 Inicialmente foi apurada a subcotação considerando como preço provável o preço médio das exportações do produto similar exportado pela África do Sul para todos os destinos reportados em sua resposta ao questionário. A tabela a seguir demonstra os cálculos efetuados e os valores de subcotação obtidos.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação - Mundo (sem Índia) [RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Exportações da África do Sul para o mundo</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de Importação (US$/t) (14% CIF)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) (2,24% CIF)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação - Mundo (sem Índia) [RESTRITO]/[CONFIDENCIAL] |  |
+| --- | --- |
+|  | Exportações da África do Sul para o mundo |
+| Preço FOB (US$/t) | [RESTRITO] |
+| Frete (US$/t) | [RESTRITO] |
+| Seguro (US$/t) | [RESTRITO] |
+| Preço CIF (US$/t) | [RESTRITO] |
+| Imposto de Importação (US$/t) (14% CIF) | [RESTRITO] |
+| ARRMM (US$/t) | [RESTRITO] |
+| Despesas de internação (US$/t) (2,24% CIF) | [RESTRITO] |
+| CIF Internado (US$/t) | [RESTRITO] |
+| Preço da ID (US$/t) | [RESTRITO] |
+| Subcotação (US$/t) | [RESTRITO] |
 
 Verificou-se que, caso a África do Sul praticasse, nas suas exportações para o Brasil, os preços médios no cenário apresentado anteriormente, não haveria subcotação em relação ao preço da indústria doméstica.
 
 Foram realizados ainda dois exercícios suplementares. O primeiro considerou o preço médio nas exportações da África do Sul para seus 5(cinco) maiores destinos em volume e o segundo para os 10 (dez) maiores destinos:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação -5 e 10 maiores destinos em volume</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>África do Sul</p></td></tr><tr><td><p>Exportações da India - homopolímero - P5</p></td><td><p>TOP 5</p></td><td><p>TOP 10</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Frete (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Seguro (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Imposto de Importação (US$/t) (14% CIF)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Despesas de internação (US$/t) (2,24% CIF)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação -5 e 10 maiores destinos em volume<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | África do Sul |  |
+| Exportações da India - homopolímero - P5 | TOP 5 | TOP 10 |
+| Preço FOB (US$/t) | [RESTRITO] | [RESTRITO] |
+| Frete (US$/t) | [RESTRITO] | [RESTRITO] |
+| Seguro (US$/t) | [RESTRITO] | [RESTRITO] |
+| Preço CIF (US$/t) | [RESTRITO] | [RESTRITO] |
+| Imposto de Importação (US$/t) (14% CIF) | [RESTRITO] | [RESTRITO] |
+| ARRMM (US$/t) | [RESTRITO] | [RESTRITO] |
+| Despesas de internação (US$/t) (2,24% CIF) | [RESTRITO] | [RESTRITO] |
+| CIF Internado (US$/t) | [RESTRITO] | [RESTRITO] |
+| Preço da ID (US$/t) | [RESTRITO] | [RESTRITO] |
+| Subcotação (US$/t) | [RESTRITO] | [RESTRITO] |
 
 Novamente, de acordo com as análises realizadas de acordo com as metodologias alternativas apresentadas, não haveria subcotação para a África do Sul caso esta origem exporte o produto objeto do direito de acordo com os preços prováveis apurados.
 
@@ -1967,15 +3173,51 @@ O preço de exportação FOB para cada uma das três origens analisadas foi obti
 
 Na sequência foram adicionados o frete e seguro internacional, obtidos a partir dos dados oficiais de importação fornecidos pela RFB referentes ao produto similar originário de cada origem individualmente para se obter o preço CIF. Na sequência, foram acrescentados: (i) o imposto de importação (14%) e o (ii) AFRMM (25% sobre o frete internacional), quando aplicável, e as despesas de internação, apuradas com base nas respostas ao questionário do importador protocoladas tempestivamente. Os resultados obtidos são apresentados a seguir:
 
-<table><tr></tr><tr><td><p>Preço médio CIF internado e subcotação - Arábia Saudita [RESTRITO]</p><p>(Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100</p></td><td><p>83,5</p></td><td><p>65,9</p></td><td><p>71,8</p></td><td><p>81,8</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>100</p></td><td><p>94,7</p></td><td><p>69,2</p></td><td><p>64,7</p></td><td><p>65,8</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>100</p></td><td><p>107,4</p></td><td><p>62,1</p></td><td><p>81,1</p></td><td><p>80,0</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100</p></td><td><p>84,1</p></td><td><p>66,1</p></td><td><p>71,4</p></td><td><p>80,9</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>100</p></td><td><p>83,5</p></td><td><p>65,0</p></td><td><p>70,9</p></td><td><p>80,8</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>100</p></td><td><p>94,7</p></td><td><p>69,2</p></td><td><p>64,8</p></td><td><p>65,8</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>100</p></td><td><p>83,4</p></td><td><p>64,9</p></td><td><p>70,9</p></td><td><p>80,8</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100</p></td><td><p>84,1</p></td><td><p>66,0</p></td><td><p>71,3</p></td><td><p>80,8</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>100</p></td><td><p>80,2</p></td><td><p>74,2</p></td><td><p>77,4</p></td><td><p>80,6</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST]</p></td></tr></table>
+| Preço médio CIF internado e subcotação - Arábia Saudita [RESTRITO]<br>(Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (US$/t) | 100 | 83,5 | 65,9 | 71,8 | 81,8 |
+| Frete Internacional (US$/t) | 100 | 94,7 | 69,2 | 64,7 | 65,8 |
+| Seguro Internacional (US$/t) | 100 | 107,4 | 62,1 | 81,1 | 80,0 |
+| Preço CIF (US$/t) | 100 | 84,1 | 66,1 | 71,4 | 80,9 |
+| Imposto de Importação (US$/t) | 100 | 83,5 | 65,0 | 70,9 | 80,8 |
+| AFRMM (US$/t) | 100 | 94,7 | 69,2 | 64,8 | 65,8 |
+| Despesas de internação (US$/t) | 100 | 83,4 | 64,9 | 70,9 | 80,8 |
+| CIF Internado (US$/t) | 100 | 84,1 | 66,0 | 71,3 | 80,8 |
+| Preço da ID (US$/t) | 100 | 80,2 | 74,2 | 77,4 | 80,6 |
+| Subcotação (US$/t) | [REST.] | [REST.] | [REST.] | [REST.] | [REST] |
 
 Para a Arábia Saudita observa-se que houve subcotação em P3 e P4. Em P5 não houve subcotação, dado que a elevação do preço exportado foi superior ao aumento do preço da indústria doméstica.
 
-<table><tr></tr><tr><td><p>Preço médio CIF internado e subcotação - Colômbia [RESTRITO]</p><p>(Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100</p></td><td><p>78,6</p></td><td><p>64,5</p></td><td><p>67,6</p></td><td><p>79,7</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>100</p></td><td><p>80,2</p></td><td><p>68,2</p></td><td><p>60,3</p></td><td><p>59,0</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>100</p></td><td><p>48,2</p></td><td><p>26,2</p></td><td><p>30,5</p></td><td><p>38,3</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100</p></td><td><p>78,6</p></td><td><p>64,5</p></td><td><p>67,4</p></td><td><p>79,2</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>100</p></td><td><p>78,6</p></td><td><p>64,6</p></td><td><p>67,1</p></td><td><p>79,0</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100</p></td><td><p>78,6</p></td><td><p>64,5</p></td><td><p>67,4</p></td><td><p>79,2</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>100</p></td><td><p>79,8</p></td><td><p>74,9</p></td><td><p>77,0</p></td><td><p>80,6</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST]</p></td></tr></table>
+| Preço médio CIF internado e subcotação - Colômbia [RESTRITO]<br>(Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (US$/t) | 100 | 78,6 | 64,5 | 67,6 | 79,7 |
+| Frete Internacional (US$/t) | 100 | 80,2 | 68,2 | 60,3 | 59,0 |
+| Seguro Internacional (US$/t) | 100 | 48,2 | 26,2 | 30,5 | 38,3 |
+| Preço CIF (US$/t) | 100 | 78,6 | 64,5 | 67,4 | 79,2 |
+| Imposto de Importação (US$/t) | - | - | - | - | - |
+| AFRMM (US$/t) | - | - | - | - | - |
+| Despesas de internação (US$/t) | 100 | 78,6 | 64,6 | 67,1 | 79,0 |
+| CIF Internado (US$/t) | 100 | 78,6 | 64,5 | 67,4 | 79,2 |
+| Preço da ID (US$/t) | 100 | 79,8 | 74,9 | 77,0 | 80,6 |
+| Subcotação (US$/t) | [REST.] | [REST.] | [REST.] | [REST.] | [REST] |
 
 Para a Colômbia também se observa houve subcotação em P3 e P4. Em P5 não houve subcotação, dado que a elevação do preço similar exportado foi superior ao aumento do preço do produto similar doméstico.
 
-<table><tr></tr><tr><td><p>Preço médio CIF internado e subcotação - Argentina [RESTRITO]</p><p>(Em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100</p></td><td><p>81,1</p></td><td><p>64,1</p></td><td><p>67,7</p></td><td><p>77,0</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>100</p></td><td><p>93,2</p></td><td><p>78,5</p></td><td><p>62,0</p></td><td><p>56,9</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>100</p></td><td><p>152,8</p></td><td><p>69,9</p></td><td><p>60,2</p></td><td><p>65,3</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100</p></td><td><p>81,5</p></td><td><p>64,4</p></td><td><p>67,6</p></td><td><p>76,5</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>100</p></td><td><p>80,8</p></td><td><p>63,7</p></td><td><p>67,0</p></td><td><p>75,9</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>100</p></td><td><p>81,4</p></td><td><p>64,4</p></td><td><p>67,5</p></td><td><p>76,5</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>100</p></td><td><p>81,5</p></td><td><p>74,8</p></td><td><p>78,7</p></td><td><p>80,5</p></td></tr><tr><td><p>Subcotação (US$/t)</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST.]</p></td><td><p>[REST]</p></td></tr></table>
+| Preço médio CIF internado e subcotação - Argentina [RESTRITO]<br>(Em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço FOB (US$/t) | 100 | 81,1 | 64,1 | 67,7 | 77,0 |
+| Frete Internacional (US$/t) | 100 | 93,2 | 78,5 | 62,0 | 56,9 |
+| Seguro Internacional (US$/t) | 100 | 152,8 | 69,9 | 60,2 | 65,3 |
+| Preço CIF (US$/t) | 100 | 81,5 | 64,4 | 67,6 | 76,5 |
+| Imposto de Importação (US$/t) | - | - | - | - | - |
+| AFRMM (US$/t) | - | - | - | - | - |
+| Despesas de internação (US$/t) | 100 | 80,8 | 63,7 | 67,0 | 75,9 |
+| CIF Internado (US$/t) | 100 | 81,4 | 64,4 | 67,5 | 76,5 |
+| Preço da ID (US$/t) | 100 | 81,5 | 74,8 | 78,7 | 80,5 |
+| Subcotação (US$/t) | [REST.] | [REST.] | [REST.] | [REST.] | [REST] |
 
 Para a Argentina também se observa que houve subcotação em P3 e P4. Em P5 não houve subcotação, dado que a elevação do preço similar exportado foi superior ao aumento do preço do produto similar doméstico.
 
@@ -2319,15 +3561,55 @@ A investigação foi iniciada por meio da Circular SECEX nº 14, de 18 de março
 
 Por intermédio da Resolução CAMEX nº 2, de 16 de janeiro de 2014, foram aplicadas medidas antidumping provisórias às importações brasileiras de resina de PP, originárias da África do Sul, Coreia do Sul e Índia, a serem recolhidas sob as formas de alíquotas específicas fixas, nos montantes especificados a seguir:
 
-<table><tr></tr><tr><td><p>Medidas antidumping provisórias aplicadas às importações de resina de PP originárias da África do Sul, Coreia do Sul e Índia</p></td></tr><tr><td><p>País</p></td><td><p>Empresas</p></td><td><p>Medida Antidumping Provisória (US$/t)</p></td><td><p>Preço de Exportação (US$ CIF/t)</p></td><td><p>Equivalente<strong><em>ad valorem</em></strong></p></td></tr><tr><td><p>África do Sul</p></td><td><p>Sasol Polymers</p></td><td><p>111,78</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Demais empresas</p></td><td><p>161,96</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chem</p></td><td><p>26,11</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Lotte Chemical</p></td><td><p>30,30</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>GS Caltex</p></td><td><p>29,12</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Hyosung Corporation</p></td><td><p>29,12</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Samsung Total Petrochemicals</p></td><td><p>29,12</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Demais empresas</p></td><td><p>101,39</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Índia</p></td><td><p>Reliance Industries</p></td><td><p>100,22</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Índia</p></td><td><p>Demais empresas</p></td><td><p>109,89</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Medidas antidumping provisórias aplicadas às importações de resina de PP originárias da África do Sul, Coreia do Sul e Índia |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| País | Empresas | Medida Antidumping Provisória (US$/t) | Preço de Exportação (US$ CIF/t) | Equivalente***ad valorem*** |
+| África do Sul | Sasol Polymers | 111,78 | [CONF.] | [CONF.] |
+| África do Sul | Demais empresas | 161,96 | [CONF.] | [CONF.] |
+| Coreia do Sul | LG Chem | 26,11 | [CONF.] | [CONF.] |
+| Coreia do Sul | Lotte Chemical | 30,30 | [CONF.] | [CONF.] |
+| Coreia do Sul | GS Caltex | 29,12 | [CONF.] | [CONF.] |
+| Coreia do Sul | Hyosung Corporation | 29,12 | [CONF.] | [CONF.] |
+| Coreia do Sul | Samsung Total Petrochemicals | 29,12 | [CONF.] | [CONF.] |
+| Coreia do Sul | Demais empresas | 101,39 | [CONF.] | [CONF.] |
+| Índia | Reliance Industries | 100,22 | [CONF.] | [CONF.] |
+| Índia | Demais empresas | 109,89 | [CONF.] | [CONF.] |
 
 Por fim, por intermédio da Resolução CAMEX nº 75, de 27 de agosto de 2014, foi encerrada a investigação com a aplicação de medidas antidumping às importações de resina de PP originárias da África do Sul, Coreia do Sul e Índia na forma de alíquota ad valorem, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>Medidas antidumping definitivas aplicadas às importações de resina de PP originárias da África do Sul, Coreia do Sul e Índia</p></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Ad Valorem</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Grupo Sasol</p></td><td><p>16%</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Demais empresas</p></td><td><p>16%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chem</p></td><td><p>3,2%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Lotte Chemical</p></td><td><p>2,4%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>GS Caltex</p></td><td><p>2,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Hyosung Corporation</p></td><td><p>2,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Samsung Total Petrochemicals</p></td><td><p>2,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>SK Chemical</p></td><td><p>6,3%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Demais empresas</p></td><td><p>6,3%</p></td></tr><tr><td><p>Índia</p></td><td><p>Reliance Industries Limited</p></td><td><p>6,4%</p></td></tr><tr><td><p>Índia</p></td><td><p>Demais empresas</p></td><td><p>9,9%</p></td></tr></table>
+| Medidas antidumping definitivas aplicadas às importações de resina de PP originárias da África do Sul, Coreia do Sul e Índia |  |  |
+| --- | --- | --- |
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Ad Valorem |
+| África do Sul | Grupo Sasol | 16% |
+| África do Sul | Demais empresas | 16% |
+| Coreia do Sul | LG Chem | 3,2% |
+| Coreia do Sul | Lotte Chemical | 2,4% |
+| Coreia do Sul | GS Caltex | 2,6% |
+| Coreia do Sul | Hyosung Corporation | 2,6% |
+| Coreia do Sul | Samsung Total Petrochemicals | 2,6% |
+| Coreia do Sul | SK Chemical | 6,3% |
+| Coreia do Sul | Demais empresas | 6,3% |
+| Índia | Reliance Industries Limited | 6,4% |
+| Índia | Demais empresas | 9,9% |
 
 Dessa forma, consolidando as medidas em vigor sobre as importações brasileiras de resina de PP, tem-se:
 
-<table><tr></tr><tr><td><p>Medidas antidumping em vigor sobre as importações brasileiras de resina de PP</p></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo Ad Valorem</p></td><td><p>Prazo de Vigência</p></td></tr><tr><td><p>EUA</p></td><td><p>Todos exportadores</p></td><td><p>10,6%</p></td><td><p>1º/11/2021</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Grupo Sasol</p></td><td><p>16%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>África do Sul</p></td><td><p>Demais empresas</p></td><td><p>16%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Lotte Chemical</p></td><td><p>2,4%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>GS Caltex</p></td><td><p>2,6%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Hyosung Corporation</p></td><td><p>2,6%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Samsung Total Petrochemicals</p></td><td><p>2,6%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chem</p></td><td><p>3,2%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>SK Chemical</p></td><td><p>6,3%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Demais empresas</p></td><td><p>6,3%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Índia</p></td><td><p>Reliance Industries Limited</p></td><td><p>6,4%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>Índia</p></td><td><p>Demais empresas</p></td><td><p>9,9%</p></td><td><p>28/8/2019*</p></td></tr><tr><td><p>*Processo de revisão em curso.</p></td></tr></table>
+| Medidas antidumping em vigor sobre as importações brasileiras de resina de PP |  |  |  |
+| --- | --- | --- | --- |
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo Ad Valorem | Prazo de Vigência |
+| EUA | Todos exportadores | 10,6% | 1º/11/2021 |
+| África do Sul | Grupo Sasol | 16% | 28/8/2019\* |
+| África do Sul | Demais empresas | 16% | 28/8/2019\* |
+| Coreia do Sul | Lotte Chemical | 2,4% | 28/8/2019\* |
+| Coreia do Sul | GS Caltex | 2,6% | 28/8/2019\* |
+| Coreia do Sul | Hyosung Corporation | 2,6% | 28/8/2019\* |
+| Coreia do Sul | Samsung Total Petrochemicals | 2,6% | 28/8/2019\* |
+| Coreia do Sul | LG Chem | 3,2% | 28/8/2019\* |
+| Coreia do Sul | SK Chemical | 6,3% | 28/8/2019\* |
+| Coreia do Sul | Demais empresas | 6,3% | 28/8/2019\* |
+| Índia | Reliance Industries Limited | 6,4% | 28/8/2019\* |
+| Índia | Demais empresas | 9,9% | 28/8/2019\* |
+| \*Processo de revisão em curso. |  |  |  |
 
 Como referência, o período de análise de dano na revisão de final de período atualmente em curso face às importações da África do Sul, Coreia e Índia foi assim estabelecido:
 
@@ -2343,7 +3625,23 @@ P5 - janeiro a dezembro de 2018.
 
 Para fins de interesse público, o quadro abaixo delimita os períodos de análise da avaliação de interesse público de que trata este documento com base nos períodos observados em cada uma das investigações de defesa comercial, com intuito de refletir a temporalidade da medida de defesa comercial em vigor e de compreender as informações sobre mercado brasileiro ao longo da vigência da medida aplicada.
 
-<table><tr></tr><tr><td><p>Correspondência de períodos entre os processos de defesa comercial e a avaliação de interesse público de que trata este documento</p></td></tr><tr><td><p>Processos</p></td><td><p>Períodos</p><p>(Defesa Comercial)</p></td><td><p>Períodos</p></td><td><p>Períodos</p><p>(Interesse Público)</p></td></tr><tr><td><p>Original - EUA</p></td><td><p>P1</p></td><td><p>julho de 2004 a junho de 2005</p></td><td><p>T1</p></td></tr><tr><td></td><td><p>P2</p></td><td><p>julho de 2005 a junho de 2006</p></td><td><p>T2</p></td></tr><tr><td></td><td><p>P3</p></td><td><p>julho de 2006 a junho de 2007</p></td><td><p>T3</p></td></tr><tr><td></td><td><p>P4</p></td><td><p>julho de 2007 a junho de 2008</p></td><td><p>T4</p></td></tr><tr><td></td><td><p>P5</p></td><td><p>julho de 2008 a junho de 2009</p></td><td><p>T5</p></td></tr><tr><td><p>Primeira Revisão - EUA</p></td><td><p>P1</p></td><td><p>abril de 2010 a março de 2011</p></td><td><p>T6</p></td></tr><tr><td></td><td><p>P2</p></td><td><p>abril de 2011 a março de 2012</p></td><td><p>T7</p></td></tr><tr><td></td><td><p>P3</p></td><td><p>abril de 2012 a março de 2013</p></td><td><p>T8</p></td></tr><tr><td></td><td><p>P4</p></td><td><p>abril de 2013 a março de 2014</p></td><td><p>T9</p></td></tr><tr><td></td><td><p>P5</p></td><td><p>abril de 2014 a março de 2015</p></td><td><p>T10</p></td></tr><tr><td><p>Primeira Revisão - África do Sul, Coreia e Índia</p></td><td><p>P2</p></td><td><p>janeiro de 2015 a dezembro de 2015</p></td><td><p>T11</p></td></tr><tr><td></td><td><p>P3</p></td><td><p>janeiro de 2016 a dezembro de 2016</p></td><td><p>T12</p></td></tr><tr><td></td><td><p>P4</p></td><td><p>janeiro de 2017 a dezembro de 2017</p></td><td><p>T13</p></td></tr><tr><td></td><td><p>P5</p></td><td><p>janeiro de 2018 a dezembro de 2018</p></td><td><p>T14</p></td></tr></table>
+| Correspondência de períodos entre os processos de defesa comercial e a avaliação de interesse público de que trata este documento |  |  |  |
+| --- | --- | --- | --- |
+| Processos | Períodos<br>(Defesa Comercial) | Períodos | Períodos<br>(Interesse Público) |
+| Original - EUA | P1 | julho de 2004 a junho de 2005 | T1 |
+|  | P2 | julho de 2005 a junho de 2006 | T2 |
+|  | P3 | julho de 2006 a junho de 2007 | T3 |
+|  | P4 | julho de 2007 a junho de 2008 | T4 |
+|  | P5 | julho de 2008 a junho de 2009 | T5 |
+| Primeira Revisão - EUA | P1 | abril de 2010 a março de 2011 | T6 |
+|  | P2 | abril de 2011 a março de 2012 | T7 |
+|  | P3 | abril de 2012 a março de 2013 | T8 |
+|  | P4 | abril de 2013 a março de 2014 | T9 |
+|  | P5 | abril de 2014 a março de 2015 | T10 |
+| Primeira Revisão - África do Sul, Coreia e Índia | P2 | janeiro de 2015 a dezembro de 2015 | T11 |
+|  | P3 | janeiro de 2016 a dezembro de 2016 | T12 |
+|  | P4 | janeiro de 2017 a dezembro de 2017 | T13 |
+|  | P5 | janeiro de 2018 a dezembro de 2018 | T14 |
 
 Destaca-se que os períodos referentes à investigação original de dumping nas importações de África do Sul, Coreia do Sul e Índia, de abril de 2007 a março de 2012, não foram considerados, em função da sobreposição com períodos da investigação original e da revisão de final de período referente às importações originárias dos EUA.
 
@@ -2547,7 +3845,23 @@ No caso em análise, a Braskem é a única produtora nacional de resina de PP e,
 
 Ao observar o período como um todo, percebe-se, na tabela a seguir, que o mercado permaneceu altamente concentrado, com níveis superiores a 2.500 pontos, durante todo o intervalo de tempo considerado, ainda que exista um movimento de desconcentração, refletido no índice HHI dos extremos da série, que saiu de 8.848,84 em T1 para 6.030,44 pontos em T14.
 
-<table><tr></tr><tr><td><p>Composição do mercado brasileiro (%) e cálculo do índice HHI [CONFIDENCIAL]</p><p>[Em intervalos percentuais]</p></td></tr><tr><td><p>Períodos</p></td><td><p>Vendas ID</p></td><td><p>EUA</p></td><td><p>Coreia do Sul</p></td><td><p>Índia</p></td><td><p>África do Sul</p></td><td><p>Arábia Saudita</p></td><td><p>Argentina</p></td><td><p>Colômbia</p></td><td><p>Bélgica</p></td><td><p>Tailândia</p></td><td><p>Demais Origens</p></td><td><p>HHI</p></td></tr><tr><td><p>T1</p></td><td><p>90-100</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>8848,84</p></td></tr><tr><td><p>T2</p></td><td><p>90-100</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>8529,74</p></td></tr><tr><td><p>T3</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>7982,84</p></td></tr><tr><td><p>T4</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>7433,15</p></td></tr><tr><td><p>T5</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>7238,53</p></td></tr><tr><td><p>T6</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>7348,30</p></td></tr><tr><td><p>T7</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6686,20</p></td></tr><tr><td><p>T8</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>7329,04</p></td></tr><tr><td><p>T9</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6732,84</p></td></tr><tr><td><p>T10</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6627,61</p></td></tr><tr><td><p>T11</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6825,87</p></td></tr><tr><td><p>T12</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6479,72</p></td></tr><tr><td><p>T13</p></td><td><p>80-90</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6510,91</p></td></tr><tr><td><p>T14</p></td><td><p>70-80</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>6030,44</p></td></tr></table>
+| Composição do mercado brasileiro (%) e cálculo do índice HHI [CONFIDENCIAL]<br>[Em intervalos percentuais] |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Períodos | Vendas ID | EUA | Coreia do Sul | Índia | África do Sul | Arábia Saudita | Argentina | Colômbia | Bélgica | Tailândia | Demais Origens | HHI |
+| T1 | 90-100 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 8848,84 |
+| T2 | 90-100 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 8529,74 |
+| T3 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 7982,84 |
+| T4 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 7433,15 |
+| T5 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 7238,53 |
+| T6 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 7348,30 |
+| T7 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6686,20 |
+| T8 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 7329,04 |
+| T9 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6732,84 |
+| T10 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6627,61 |
+| T11 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6825,87 |
+| T12 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6479,72 |
+| T13 | 80-90 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6510,91 |
+| T14 | 70-80 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 6030,44 |
 
 Essa desconcentração ocorreu, de forma geral, em razão de o mercado ter crescido de forma mais acelerada que as vendas da indústria doméstica, tomando como referência os extremos da série. Nesse período, o mercado cresceu 50,1%, contra 22,8% de crescimento das vendas da indústria doméstica no mercado interno. Nesse cenário, as importações das origens não gravadas (em especial Arábia Saudita, Argentina e Colômbia) tiverem participação relevante para o atendimento da demanda adicional. De T1 a T14, o mercado cresceu, em valores absolutos, [CONFIDENCIAL] toneladas, das quais 42,7% foram supridas pela indústria doméstica e, 54,1%, pelas importações das origens não gravadas. Destaca-se ainda que, considerando o mesmo intervalo, as vendas da indústria doméstica para o mercado externo cresceram 158,5%, o que corresponde, em valor absoluto, a [CONFIDENCIAL] toneladas.
 
@@ -2599,13 +3913,105 @@ Convém destacar que mesmo origens gravadas podem continuar a ser ofertantes do 
 
 Acerca desse quesito, a Braskem apresentou os seguintes dados:
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td><td><p>Participação na produção mundial em 2018</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Origens | 2014 | 2015 | 2016 | 2017 | 2018 | Participação na produção mundial em 2018 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 
 A empresa argumenta que existem mais de 30 origens produtoras de PP e que a produção das origens gravadas com medida antidumping representou em média 25% da produção mundial entre P1 e P5.
 
 A ABIPLAST apresentou dados da capacidade instalada em setembro de 2019, os quais foram compilados na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Capacidade instalada de PP em 2019 [CONFIDENCIAL]</p></td></tr><tr><td><p>Origens</p></td><td><p>Soma de Capacidade (em Kt)</p></td><td><p>Participação na capacidade instalada mundial</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Capacidade instalada de PP em 2019 [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+| Origens | Soma de Capacidade (em Kt) | Participação na capacidade instalada mundial |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
+| [CONF.] | [CONF.] | [CONF.] |
 
 Segundo a ABIPLAST, estima-se que a capacidade instalada de produção de PP no mundo seria cerca de 75 milhões de toneladas/ano. Verifica-se ainda, da tabela acima, que as origens gravadas representariam 21,9% da capacidade instalada mundial em 2019.
 
@@ -2621,7 +4027,33 @@ ABINT, Sasol e Innova, assim como a Braskem, apresentaram dados do portal Trade 
 
 Os dados referentes aos dois códigos foram consolidados e apresentados na tabela a seguir, considerando os países com participação de pelo menos 1% nas exportações mundiais em termos de quantidade.
 
-<table><tr></tr><tr><td><p>Principais Exportadores em 2018 (HS 390210 e 390230)</p></td></tr><tr><td></td><td><p>Exportadores</p></td><td><p>Volume (t)</p></td><td><p>Participação nas exportações mundiais</p></td><td><p>Média de Preço (US$/t)</p></td></tr><tr><td><p>1</p></td><td><p>Arábia Saudita</p></td><td><p>5.102.796</p></td><td><p>17,1%</p></td><td><p>1.228,50</p></td></tr><tr><td><p>2</p></td><td><p>Coreia do Sul</p></td><td><p>2.889.285</p></td><td><p>9,7%</p></td><td><p>1.374,50</p></td></tr><tr><td><p>3</p></td><td><p>Bélgica</p></td><td><p>2.353.548</p></td><td><p>7,9%</p></td><td><p>1.644,50</p></td></tr><tr><td><p>4</p></td><td><p>Singapura</p></td><td><p>2.264.804</p></td><td><p>7,6%</p></td><td><p>1.412,00</p></td></tr><tr><td><p>5</p></td><td><p>Alemanha</p></td><td><p>1.922.372</p></td><td><p>6,5%</p></td><td><p>1.631,00</p></td></tr><tr><td><p>6</p></td><td><p>Estados Unidos</p></td><td><p>1.611.571</p></td><td><p>5,4%</p></td><td><p>1.942,00</p></td></tr><tr><td><p>7</p></td><td><p>Tailândia</p></td><td><p>1.100.658</p></td><td><p>3,7%</p></td><td><p>1.321,00</p></td></tr><tr><td><p>8</p></td><td><p>Países Baixos</p></td><td><p>1.066.043</p></td><td><p>3,6%</p></td><td><p>1.565,00</p></td></tr><tr><td><p>9</p></td><td><p>França</p></td><td><p>1.047.710</p></td><td><p>3,5%</p></td><td><p>1.644,00</p></td></tr><tr><td><p>10</p></td><td><p>Taipé Chinês</p></td><td><p>1.035.508</p></td><td><p>3,5%</p></td><td><p>1.294,50</p></td></tr><tr><td><p>11</p></td><td><p>Índia</p></td><td><p>719.379</p></td><td><p>2,4%</p></td><td><p>1.268,50</p></td></tr><tr><td><p>12</p></td><td><p>Espanha</p></td><td><p>715.989</p></td><td><p>2,4%</p></td><td><p>1.589,50</p></td></tr><tr><td><p>13</p></td><td><p>Emirados Árabes Unidos</p></td><td><p>555.306</p></td><td><p>1,9%</p></td><td><p>1.311,50</p></td></tr><tr><td><p>14</p></td><td><p>Itália</p></td><td><p>535.924</p></td><td><p>1,8%</p></td><td><p>1.727,00</p></td></tr><tr><td><p>15</p></td><td><p>Malásia</p></td><td><p>500.240</p></td><td><p>1,7%</p></td><td><p>1.161,00</p></td></tr><tr><td><p>16</p></td><td><p>Áustria</p></td><td><p>453.836</p></td><td><p>1,5%</p></td><td><p>1.563,00</p></td></tr><tr><td><p>17</p></td><td><p>Brasil</p></td><td><p>445.886</p></td><td><p>1,5%</p></td><td><p>1.366,50</p></td></tr><tr><td><p>18</p></td><td><p>Hong Kong, China</p></td><td><p>432.721</p></td><td><p>1,5%</p></td><td><p>1.417,00</p></td></tr><tr><td><p>19</p></td><td><p>China</p></td><td><p>356.029</p></td><td><p>1,2%</p></td><td><p>1.572,00</p></td></tr><tr><td><p>20</p></td><td><p>Japão</p></td><td><p>349.607</p></td><td><p>1,2%</p></td><td><p>1.641,50</p></td></tr><tr><td><p>21</p></td><td><p>Rússia</p></td><td><p>333.519</p></td><td><p>1,1%</p></td><td><p>1.332,00</p></td></tr><tr><td><p>22</p></td><td><p>África do Sul</p></td><td><p>313.133</p></td><td><p>1,1%</p></td><td><p>1.317,00</p></td></tr><tr><td><p>23</p></td><td><p>Colômbia</p></td><td><p>288.057</p></td><td><p>1,0%</p></td><td><p>1.563,00</p></td></tr><tr><td><p>24</p></td><td><p>República Tcheca</p></td><td><p>287.102</p></td><td><p>1,0%</p></td><td><p>1.736,50</p></td></tr></table>
+| Principais Exportadores em 2018 (HS 390210 e 390230) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Exportadores | Volume (t) | Participação nas exportações mundiais | Média de Preço (US$/t) |
+| 1 | Arábia Saudita | 5.102.796 | 17,1% | 1.228,50 |
+| 2 | Coreia do Sul | 2.889.285 | 9,7% | 1.374,50 |
+| 3 | Bélgica | 2.353.548 | 7,9% | 1.644,50 |
+| 4 | Singapura | 2.264.804 | 7,6% | 1.412,00 |
+| 5 | Alemanha | 1.922.372 | 6,5% | 1.631,00 |
+| 6 | Estados Unidos | 1.611.571 | 5,4% | 1.942,00 |
+| 7 | Tailândia | 1.100.658 | 3,7% | 1.321,00 |
+| 8 | Países Baixos | 1.066.043 | 3,6% | 1.565,00 |
+| 9 | França | 1.047.710 | 3,5% | 1.644,00 |
+| 10 | Taipé Chinês | 1.035.508 | 3,5% | 1.294,50 |
+| 11 | Índia | 719.379 | 2,4% | 1.268,50 |
+| 12 | Espanha | 715.989 | 2,4% | 1.589,50 |
+| 13 | Emirados Árabes Unidos | 555.306 | 1,9% | 1.311,50 |
+| 14 | Itália | 535.924 | 1,8% | 1.727,00 |
+| 15 | Malásia | 500.240 | 1,7% | 1.161,00 |
+| 16 | Áustria | 453.836 | 1,5% | 1.563,00 |
+| 17 | Brasil | 445.886 | 1,5% | 1.366,50 |
+| 18 | Hong Kong, China | 432.721 | 1,5% | 1.417,00 |
+| 19 | China | 356.029 | 1,2% | 1.572,00 |
+| 20 | Japão | 349.607 | 1,2% | 1.641,50 |
+| 21 | Rússia | 333.519 | 1,1% | 1.332,00 |
+| 22 | África do Sul | 313.133 | 1,1% | 1.317,00 |
+| 23 | Colômbia | 288.057 | 1,0% | 1.563,00 |
+| 24 | República Tcheca | 287.102 | 1,0% | 1.736,50 |
 
 A tabela mostra que as origens gravadas foram responsáveis por 18,6% das exportações mundiais em 2018. Ademais, verifica-se que o preço médio de exportação praticado pelas origens gravadas foi de US$ 1.475,50, enquanto que o preço médio das demais origens que representaram pelo menos 1% das exportações mundiais foi de US$ 1.486,05, sendo, portanto, equivalentes.
 
@@ -2641,7 +4073,18 @@ No que se refere às questões de preço, foi alegado que as principais origens 
 
 Diante disso, foram extraídos os dados de exportação do Trade Map, referentes ao ano de 2018, das principais origens alternativas para importações brasileiras, Argentina, Colômbia, Arábia Saudita e Bélgica. A partir desses dados, comparou-se o preço de exportação de cada origem para o Brasil com a média ponderada pela quantidade do preço praticado por essas origens para os demais destinos importadores, fora o Brasil. O resultado é apresentado na tabela adiante:
 
-<table><tr></tr><tr><td><p>Comparação entre os preços praticados pelas origens alternativas nas exportações para o Brasil e para os demais destinos consumidores</p></td></tr><tr><td></td><td><p>SH6</p></td><td><p>Preço de Exportação (US$/t)</p></td><td><p>Diferença percentual</p><p>[(a-b)/a]</p></td></tr><tr><td></td><td></td><td><p>Brasil</p><p>(a)</p></td><td><p>Outros</p><p>(b)</p></td><td></td></tr><tr><td><p>Argentina</p></td><td><p>390210</p></td><td><p>1.473,00</p></td><td><p>1.271,99</p></td><td><p>13,6%</p></td></tr><tr><td></td><td><p>390230</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td></tr><tr><td><p>Colômbia</p></td><td><p>390210</p></td><td><p>1.512,00</p></td><td><p>1.510,26</p></td><td><p>0,1%</p></td></tr><tr><td></td><td><p>390230</p></td><td><p>1.608,00</p></td><td><p>1.617,77</p></td><td><p>-0,6%</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>390210</p></td><td><p>1.290,00</p></td><td><p>1.207,36</p></td><td><p>6,4%</p></td></tr><tr><td></td><td><p>390230</p></td><td><p>1.332,00</p></td><td><p>1.244,92</p></td><td><p>6,5%</p></td></tr><tr><td><p>Bélgica</p></td><td><p>390210</p></td><td><p>1.475,00</p></td><td><p>1.619,29</p></td><td><p>-9,8%</p></td></tr><tr><td></td><td><p>390230</p></td><td><p>1.912,00</p></td><td><p>1.665,87</p></td><td><p>12,9%</p></td></tr></table>
+| Comparação entre os preços praticados pelas origens alternativas nas exportações para o Brasil e para os demais destinos consumidores |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | SH6 | Preço de Exportação (US$/t) | Diferença percentual<br>[(a-b)/a] |  |
+|  |  | Brasil<br>(a) | Outros<br>(b) |  |
+| Argentina | 390210 | 1.473,00 | 1.271,99 | 13,6% |
+|  | 390230 | - | - |  |
+| Colômbia | 390210 | 1.512,00 | 1.510,26 | 0,1% |
+|  | 390230 | 1.608,00 | 1.617,77 | -0,6% |
+| Arábia Saudita | 390210 | 1.290,00 | 1.207,36 | 6,4% |
+|  | 390230 | 1.332,00 | 1.244,92 | 6,5% |
+| Bélgica | 390210 | 1.475,00 | 1.619,29 | -9,8% |
+|  | 390230 | 1.912,00 | 1.665,87 | 12,9% |
 
 Observando a tabela, percebe-se que a maior diferença de preços ocorre nas exportações da Argentina referentes ao código 390210. Sobre isso, vale ponderar que existe uma desproporção muito grande entre as exportações do produto para o Brasil, que foi responsável por 97% das exportações argentinas, e para os demais destinos, que respondem apenas por exportações residuais. Assim, tal comparação de preços tende a ser pouco significante.
 
@@ -2651,7 +4094,19 @@ Quanto às outras origens, a Colômbia não apresenta diferenças relevantes ent
 
 Adicionalmente, com o intuito de avaliar o perfil dos maiores exportadores listados no item 2.2.1.2 acima, buscou-se também identificar a possibilidade de fornecimento ao mercado externo de tais origens com base no fluxo de comércio (exportações - importações), em termos de valor, dos dez principais países exportadores no nível do produto (HS6), conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Saldo da balança comercial por país - 2018 (Em U$ mil)</p></td></tr><tr><td></td><td><p>País exportador</p></td><td><p>Saldo</p></td></tr><tr><td><p>1</p></td><td><p>Arábia Saudita</p></td><td><p>6.073.514</p></td></tr><tr><td><p>2</p></td><td><p>Coreia do Sul</p></td><td><p>3.887.362</p></td></tr><tr><td><p>3</p></td><td><p>Bélgica</p></td><td><p>2.408.869</p></td></tr><tr><td><p>4</p></td><td><p>Singapura</p></td><td><p>2.599.072</p></td></tr><tr><td><p>5</p></td><td><p>Alemanha</p></td><td><p>143.126</p></td></tr><tr><td><p>6</p></td><td><p>Estados Unidos</p></td><td><p>2.077.350</p></td></tr><tr><td><p>7</p></td><td><p>Tailândia</p></td><td><p>1.072.114</p></td></tr><tr><td><p>8</p></td><td><p>Países Baixos</p></td><td><p>1.034.105</p></td></tr><tr><td><p>9</p></td><td><p>França</p></td><td><p>342.186</p></td></tr><tr><td><p>10</p></td><td><p>Taipé Chinês</p></td><td><p>1.127.891</p></td></tr></table>
+| Saldo da balança comercial por país - 2018 (Em U$ mil) |  |  |
+| --- | --- | --- |
+|  | País exportador | Saldo |
+| 1 | Arábia Saudita | 6.073.514 |
+| 2 | Coreia do Sul | 3.887.362 |
+| 3 | Bélgica | 2.408.869 |
+| 4 | Singapura | 2.599.072 |
+| 5 | Alemanha | 143.126 |
+| 6 | Estados Unidos | 2.077.350 |
+| 7 | Tailândia | 1.072.114 |
+| 8 | Países Baixos | 1.034.105 |
+| 9 | França | 342.186 |
+| 10 | Taipé Chinês | 1.127.891 |
 
 Da tabela, verifica-se que, considerando o saldo consolidado dos produtos 390210 e 390230, todos os dez maiores exportadores em 2018 apresentaram superávit comercial nas transações do produto sob análise.
 
@@ -2665,7 +4120,24 @@ Considerando o mesmo conjunto de dados, sob um outro prisma, percebe-se, que as 
 
 Quanto às importações totais do produto durante o período de revisão de final de período em relação à África do Sul, Coreia e Índia, os quais, em grande parte, equivalem a T11 a T14 (últimos períodos de análise da avaliação de interesse público de que trata este documento), tem-se o seguinte:
 
-<table><tr></tr><tr><td><p>Importações totais de resina de PP de P1 a P5 [CONFIDENCIAL]</p><p>[Em números-índices e intervalos percentuais]</p></td></tr><tr><td><p>Origem</p></td><td><p>P1*</p></td><td><p>P2</p><p>T11</p></td><td><p>P3</p><p>T12</p></td><td><p>P4</p><p>T13</p></td><td><p>P5</p><p>T14</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>124,5</p></td><td><p>10-20</p></td><td><p>107,9</p></td><td><p>10-20</p></td><td><p>69,9</p></td><td><p>0-10</p></td><td><p>57,5</p></td><td><p>0-10</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>29,8</p></td><td><p>0-10</p></td><td><p>25,2</p></td><td><p>0-10</p></td><td><p>6,6</p></td><td><p>0-10</p></td><td><p>8,1</p></td><td><p>0-10</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>6,3</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>-</p></td><td><p>0,1</p></td><td><p>0-10</p></td><td><p>0,2</p></td><td><p>0-10</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>128,4</p></td><td><p>0-10</p></td><td><p>295,8</p></td><td><p>0-10</p></td><td><p>318,7</p></td><td><p>0-10</p></td><td><p>283,3</p></td><td><p>0-10</p></td></tr><tr><td><p>Total origens gravadas</p></td><td><p>100,0</p></td><td><p>30-40</p></td><td><p>52,3</p></td><td><p>20-30</p></td><td><p>47,4</p></td><td><p>10-20</p></td><td><p>30,6</p></td><td><p>10-20</p></td><td><p>26,6</p></td><td><p>0-10</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>100,0</p></td><td><p>20-30</p></td><td><p>67,5</p></td><td><p>10-20</p></td><td><p>82,7</p></td><td><p>10-20</p></td><td><p>90,9</p></td><td><p>10-20</p></td><td><p>168,0</p></td><td><p>20-30</p></td></tr><tr><td><p>Argentina</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>91,5</p></td><td><p>10-20</p></td><td><p>162,6</p></td><td><p>20-30</p></td><td><p>211,3</p></td><td><p>20-30</p></td><td><p>281,6</p></td><td><p>20-30</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>111,0</p></td><td><p>10-20</p></td><td><p>155,5</p></td><td><p>20-30</p></td><td><p>213,4</p></td><td><p>20-30</p></td><td><p>162,0</p></td><td><p>10-20</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>102,8</p></td><td><p>0-10</p></td><td><p>104,3</p></td><td><p>0-10</p></td><td><p>109,6</p></td><td><p>0-10</p></td><td><p>129,2</p></td><td><p>0-10</p></td></tr><tr><td><p>Tailândia</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>209,1</p></td><td><p>0-10</p></td><td><p>121,3</p></td><td><p>0-10</p></td><td><p>60,6</p></td><td><p>0-10</p></td><td><p>20,0</p></td><td><p>0-10</p></td></tr><tr><td><p>Demais Países**</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>132,0</p></td><td><p>10-20</p></td><td><p>126,6</p></td><td><p>10-20</p></td><td><p>106,4</p></td><td><p>10-20</p></td><td><p>137,4</p></td><td><p>10-20</p></td></tr><tr><td><p>Total Outras Origens</p></td><td><p>100,0</p></td><td><p>60-70</p></td><td><p>102,1</p></td><td><p>70-80</p></td><td><p>123,2</p></td><td><p>80-90</p></td><td><p>139,5</p></td><td><p>80-90</p></td><td><p>172,4</p></td><td><p>90-100</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p></p></td><td><p>84,4</p></td><td><p></p></td><td><p>96,3</p></td><td><p></p></td><td><p>100,9</p></td><td><p></p></td><td><p>120,7</p></td><td><p></p></td></tr><tr><td><p>* Relembra-se que, conforme mencionado acima, o primeiro período da revisão referente às origens África do Sul, Coreia do Sul e Índia, janeiro a dezembro de 2014, foi desconsiderado da avaliação de interesse público de que trata este documento, em razão da sobreposição com o último período da revisão referente às importações dos EUA.</p></td></tr><tr><td><p>**Demais países: Alemanha, Austrália, Áustria, Brasil, Canadá, Chile, China, República Dominicana, Emirados Árabes Unidos, Equador, Eslováquia, Espanha, Finlândia, França, Grécia, Guatemala, Israel, Itália, Japão, Malásia, México, Omã, Países Baixos (Holanda), Paraguai, Peru, Polônia, Portugal, Reino Unido, Romênia, Rússia, Singapura, Suécia, Taipé Chinês, República Tcheca, Uruguai, Venezuela e Vietnã.</p></td></tr></table>
+| Importações totais de resina de PP de P1 a P5 [CONFIDENCIAL]<br>[Em números-índices e intervalos percentuais] |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | P1\* | P2<br>T11 | P3<br>T12 | P4<br>T13 | P5<br>T14 |  |  |  |  |  |
+| Coreia do Sul | 100,0 | 10-20 | 124,5 | 10-20 | 107,9 | 10-20 | 69,9 | 0-10 | 57,5 | 0-10 |
+| Índia | 100,0 | 10-20 | 29,8 | 0-10 | 25,2 | 0-10 | 6,6 | 0-10 | 8,1 | 0-10 |
+| África do Sul | 100,0 | 10-20 | 6,3 | 0-10 | - | - | 0,1 | 0-10 | 0,2 | 0-10 |
+| Estados Unidos | 100,0 | 0-10 | 128,4 | 0-10 | 295,8 | 0-10 | 318,7 | 0-10 | 283,3 | 0-10 |
+| Total origens gravadas | 100,0 | 30-40 | 52,3 | 20-30 | 47,4 | 10-20 | 30,6 | 10-20 | 26,6 | 0-10 |
+| Arábia Saudita | 100,0 | 20-30 | 67,5 | 10-20 | 82,7 | 10-20 | 90,9 | 10-20 | 168,0 | 20-30 |
+| Argentina | 100,0 | 10-20 | 91,5 | 10-20 | 162,6 | 20-30 | 211,3 | 20-30 | 281,6 | 20-30 |
+| Colômbia | 100,0 | 10-20 | 111,0 | 10-20 | 155,5 | 20-30 | 213,4 | 20-30 | 162,0 | 10-20 |
+| Bélgica | 100,0 | 0-10 | 102,8 | 0-10 | 104,3 | 0-10 | 109,6 | 0-10 | 129,2 | 0-10 |
+| Tailândia | 100,0 | 0-10 | 209,1 | 0-10 | 121,3 | 0-10 | 60,6 | 0-10 | 20,0 | 0-10 |
+| Demais Países\*\* | 100,0 | 10-20 | 132,0 | 10-20 | 126,6 | 10-20 | 106,4 | 10-20 | 137,4 | 10-20 |
+| Total Outras Origens | 100,0 | 60-70 | 102,1 | 70-80 | 123,2 | 80-90 | 139,5 | 80-90 | 172,4 | 90-100 |
+| Total Geral | 100,0 |  | 84,4 |  | 96,3 |  | 100,9 |  | 120,7 |  |
+| \* Relembra-se que, conforme mencionado acima, o primeiro período da revisão referente às origens África do Sul, Coreia do Sul e Índia, janeiro a dezembro de 2014, foi desconsiderado da avaliação de interesse público de que trata este documento, em razão da sobreposição com o último período da revisão referente às importações dos EUA. |  |  |  |  |  |  |  |  |  |  |
+| \*\*Demais países: Alemanha, Austrália, Áustria, Brasil, Canadá, Chile, China, República Dominicana, Emirados Árabes Unidos, Equador, Eslováquia, Espanha, Finlândia, França, Grécia, Guatemala, Israel, Itália, Japão, Malásia, México, Omã, Países Baixos (Holanda), Paraguai, Peru, Polônia, Portugal, Reino Unido, Romênia, Rússia, Singapura, Suécia, Taipé Chinês, República Tcheca, Uruguai, Venezuela e Vietnã. |  |  |  |  |  |  |  |  |  |  |
 
 A tabela mostra que as origens gravadas tiveram, em conjunto, sua participação nas importações totais reduzida de [CONFIDENCIAL] 30-40% em P1 para [CONFIDENCIAL] 0-10% em P5, ofertando [CONFIDENCIAL] toneladas a menos nesse último período em comparação a P1. Por outro lado, esse movimento foi mais que compensado pelo crescimento das importações de outras origens, que ofertaram, no mesmo intervalo de tempo, [CONFIDENCIAL] toneladas a mais, número 79% maior que a queda das importações gravadas.
 
@@ -2707,13 +4179,31 @@ Com base nas mesmas informações, a ABIPLAST destacou que o Brasil seria o úni
 
 A Sasol, por sua vez, informou o valor da medida aplicada pela Índia sobre as importações de Singapura, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Medida antidumping aplicada pela Índia sobre as importações de Singapura</p></td></tr><tr><td><p>País de Origem</p></td><td><p>País Exportador</p></td><td><p>Produtor</p></td><td><p>Exportador</p></td><td><p>Medida (US$/Mt)</p></td></tr><tr><td><p>Singapura</p></td><td><p>Singapura</p></td><td><p>The Polyolefin Company (Singapura) Pte. Ltd.</p></td><td><p>Itochu Plastics Pte. Ltd.</p></td><td><p>Nil</p></td></tr><tr><td><p>Singapura</p></td><td><p>Singapura</p></td><td><p>The Polyolefin Company (Singapura) Pte. Ltd.</p></td><td><p>Any other</p></td><td><p>145,2</p></td></tr><tr><td><p>Singapura</p></td><td><p>Singapura</p></td><td><p>Exxon Mobil Chemical Asia Pacific</p></td><td><p>Exxon Mobil Chemical Asia Pacific</p></td><td><p>Nil</p></td></tr><tr><td><p>Singapura</p></td><td><p>Singapura</p></td><td><p>Exxon Mobil Chemical Asia Pacific</p></td><td><p>Any other</p></td><td><p>145,2</p></td></tr><tr><td><p>Singapura</p></td><td><p>Singapura</p></td><td><p>Qualquer combinação entre os apresentados acima</p></td><td><p>145,2</p></td></tr><tr><td><p>Singapura</p></td><td><p>Qualquer país</p></td><td><p>Qualquer outro</p></td><td><p>145,2</p></td></tr><tr><td><p>Qualquer país</p></td><td><p>Singapura</p></td><td><p>Qualquer outro</p></td><td><p>145,2</p></td></tr></table>
+| Medida antidumping aplicada pela Índia sobre as importações de Singapura |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| País de Origem | País Exportador | Produtor | Exportador | Medida (US$/Mt) |
+| Singapura | Singapura | The Polyolefin Company (Singapura) Pte. Ltd. | Itochu Plastics Pte. Ltd. | Nil |
+| Singapura | Singapura | The Polyolefin Company (Singapura) Pte. Ltd. | Any other | 145,2 |
+| Singapura | Singapura | Exxon Mobil Chemical Asia Pacific | Exxon Mobil Chemical Asia Pacific | Nil |
+| Singapura | Singapura | Exxon Mobil Chemical Asia Pacific | Any other | 145,2 |
+| Singapura | Singapura | Qualquer combinação entre os apresentados acima | 145,2 |  |
+| Singapura | Qualquer país | Qualquer outro | 145,2 |  |
+| Qualquer país | Singapura | Qualquer outro | 145,2 |  |
 
 Ademais, a empresa informou que as Filipinas impuseram medidas antidumping sobre as importações de resina de PP originárias da Coreia do Sul no ano 2000.
 
 Por fim, a Sasol destacou outras medidas de defesa comercial que seriam aplicadas pelo Brasil na cadeia de termoplásticos:
 
-<table><tr></tr><tr><td><p>Medidas de defesa comercial aplicadas pelo Brasil na cadeia de termoplásticos segundo a empresa Sasol</p></td></tr><tr><td><p>Cadeia a montante</p></td><td><p>Cadeia da indústria de plásticos</p></td><td><p>Cadeia a jusante</p></td></tr><tr><td><p>Fenol - medidas antidumping contra EUA e União Europeia.</p></td><td><p>Resina de PP - medidas antidumping contra EUA, África do Sul, Coreia do Sul e India.</p></td><td><p>Calçados - medida antidumping contra a China.</p></td></tr><tr><td><p>Acrilato de Butila - medida antidumping contra EUA.</p></td><td><p>PVC-S - medidas antidumping contra EUA, Mexico, China e Coreia do Sul.</p></td><td><p>Filmes PET - medidas antidumping contra Bareine, Peru, Emirados Árabes Unidos, México, Turquia, China, Egito e Índia.</p></td></tr><tr><td><p>Etanolaminas - medidas antidumping contra EUA e Alemanha.</p></td><td><p>Resina PET - medidas antidumping contra China, Índia, Indonésia e Taiwan.</p></td><td><p>Lona de PVC - medida antidumping contra China.</p></td></tr><tr><td><p>N-butanol - medidas antidumping contra EUA, África do Sul e Rússia.</p></td><td></td><td><p>Canetas Esferográficas - medidas antidumping contra China.</p></td></tr><tr><td></td><td></td><td><p>Setor Têxtil - medida antidumping measure contra China.</p></td></tr><tr><td></td><td></td><td><p>Eletrodomésticos - medida antidumping contra China.</p></td></tr><tr><td></td><td></td><td><p>Setor Automotivo - medidas antidumping contra Coreia do Sul, Tailândia, Taiwan, Ucrânia, China, Índia, Vietnã, África do Sul, Japão e Rússia.</p></td></tr></table>
+| Medidas de defesa comercial aplicadas pelo Brasil na cadeia de termoplásticos segundo a empresa Sasol |  |  |
+| --- | --- | --- |
+| Cadeia a montante | Cadeia da indústria de plásticos | Cadeia a jusante |
+| Fenol - medidas antidumping contra EUA e União Europeia. | Resina de PP - medidas antidumping contra EUA, África do Sul, Coreia do Sul e India. | Calçados - medida antidumping contra a China. |
+| Acrilato de Butila - medida antidumping contra EUA. | PVC-S - medidas antidumping contra EUA, Mexico, China e Coreia do Sul. | Filmes PET - medidas antidumping contra Bareine, Peru, Emirados Árabes Unidos, México, Turquia, China, Egito e Índia. |
+| Etanolaminas - medidas antidumping contra EUA e Alemanha. | Resina PET - medidas antidumping contra China, Índia, Indonésia e Taiwan. | Lona de PVC - medida antidumping contra China. |
+| N-butanol - medidas antidumping contra EUA, África do Sul e Rússia. |  | Canetas Esferográficas - medidas antidumping contra China. |
+|  |  | Setor Têxtil - medida antidumping measure contra China. |
+|  |  | Eletrodomésticos - medida antidumping contra China. |
+|  |  | Setor Automotivo - medidas antidumping contra Coreia do Sul, Tailândia, Taiwan, Ucrânia, China, Índia, Vietnã, África do Sul, Japão e Rússia. |
 
 A Innova informou que, em 23 de outubro de 2019, estavam em vigor apenas as medidas aplicadas pelo Brasil. Nesse sentido, não havendo aplicação de medidas de defesa comercial em terceiros mercados, argumentou que não haveria possibilidade de redirecionamento de exportações adicionais para o Brasil.
 
@@ -2723,7 +4213,10 @@ De fato, conforme relatado pelas partes interessadas e já apresentado neste doc
 
 Acerca de medidas aplicadas por outros países, em consulta ao Portal Integrado de Inteligência Comercial (Integrated Trade Intelligence Portal - I-TIP) da OMC, verificou-se que, além das medidas antidumping aplicadas pelo Brasil, está em vigor a seguinte medida de defesa comercial, considerando os códigos do Sistema Harmonizado (SH) 3902.10 e 3902.30:
 
-<table><tr></tr><tr><td><p>Medidas de defesa comercial aplicadas por outros países sobre os produtos SH 390210 e 390230</p></td></tr><tr><td><p>Medida de Defesa Comercial</p></td><td><p>País/Membro aplicador</p></td><td><p>Parceiro Afetado</p></td><td><p>Data da primeira aplicação</p></td></tr><tr><td><p>Antidumping</p></td><td><p>Índia</p></td><td><p>Singapura</p></td><td><p>30/07/2009</p></td></tr></table>
+| Medidas de defesa comercial aplicadas por outros países sobre os produtos SH 390210 e 390230 |  |  |  |
+| --- | --- | --- | --- |
+| Medida de Defesa Comercial | País/Membro aplicador | Parceiro Afetado | Data da primeira aplicação |
+| Antidumping | Índia | Singapura | 30/07/2009 |
 
 Assim, atualmente, não há outras medidas de defesa comercial aplicadas por outros países sobre as importações de resina de PP originárias das origens gravadas pelo Brasil.
 
@@ -2755,11 +4248,41 @@ A tarifa brasileira de 14% está em um patamar mais elevado que a de 95,4% dos p
 
 Conforme o disposto na Circular nº 52, de 27 de agosto de 2019, o Brasil possui os seguintes acordos de preferências tarifárias relativos aos códigos NCM 3902.10.20 e 3902.30.00:
 
-<table><tr></tr><tr><td><p>Preferências tarifárias (NCMs 3902.10.20 e 3902.30.00)</p></td></tr><tr><td><p>País beneficiado</p></td><td><p>Acordo</p></td><td><p>Preferência</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36- Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35- Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - Mercosul - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE59 - Mercosul - Equador</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE58 - Mercosul - Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>ACE59 - Mercosul - Venezuela</p></td><td><p>100%</p></td></tr><tr><td><p>Egito</p></td><td><p>Mercosul - Egito</p></td><td><p>25%</p></td></tr><tr><td><p>Panamá</p></td><td><p>APTR04 - Panamá - Brasil</p></td><td><p>28%</p></td></tr></table>
+| Preferências tarifárias (NCMs 3902.10.20 e 3902.30.00) |  |  |
+| --- | --- | --- |
+| País beneficiado | Acordo | Preferência |
+| Argentina | ACE18 - Mercosul | 100% |
+| Bolívia | ACE36- Mercosul-Bolívia | 100% |
+| Chile | ACE35- Mercosul-Chile | 100% |
+| Colômbia | ACE59 - Mercosul - Colômbia | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28% |
+| Equador | ACE59 - Mercosul - Equador | 100% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE18 - Mercosul | 100% |
+| Peru | ACE58 - Mercosul - Peru | 100% |
+| Uruguai | ACE18 - Mercosul | 100% |
+| Venezuela | ACE59 - Mercosul - Venezuela | 100% |
+| Egito | Mercosul - Egito | 25% |
+| Panamá | APTR04 - Panamá - Brasil | 28% |
 
 A esse respeito, a Braskem argumentou que, em 2018, 45% do total das importações de PP teriam sido realizadas sem a incidência do imposto de importação, em razão das preferências tarifárias indicadas acima. Ademais, segundo a empresa, 9 das 13 origens preferenciais exportaram para o Brasil durante o período de revisão, conforme apresentado na tabela abaixo:
 
-<table><tr></tr><tr><td><p>Origens preferenciais que exportam para o Brasil</p></td></tr><tr><td><p>País Beneficiado</p></td><td><p>Preferência Tarifária</p></td><td><p>Possui Produção Nacional?</p></td><td><p>Exportou para o Brasil durante o período sob análise?</p></td></tr><tr><td><p>Argentina</p></td><td><p>100%</p></td><td><p>Sim</p></td><td><p>Sim</p></td></tr><tr><td><p>Bolívia</p></td><td><p>100%</p></td><td><p>Não</p></td><td><p>Não</p></td></tr><tr><td><p>Chile</p></td><td><p>100%</p></td><td><p>Sim</p></td><td><p>Sim</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100%</p></td><td><p>Sim</p></td><td><p>Sim</p></td></tr><tr><td><p>Cuba</p></td><td><p>28%</p></td><td><p>Não</p></td><td><p>Não</p></td></tr><tr><td><p>Equador</p></td><td><p>100%</p></td><td><p>Não</p></td><td><p>Sim</p></td></tr><tr><td><p>México</p></td><td><p>20%</p></td><td><p>Sim</p></td><td><p>Sim</p></td></tr><tr><td><p>Paraguai</p></td><td><p>100%</p></td><td><p>Não</p></td><td><p>Sim</p></td></tr><tr><td><p>Peru</p></td><td><p>100%</p></td><td><p>Não</p></td><td><p>Sim</p></td></tr><tr><td><p>Uruguai</p></td><td><p>100%</p></td><td><p>Não</p></td><td><p>Sim</p></td></tr><tr><td><p>Venezuela</p></td><td><p>100%</p></td><td><p>Sim</p></td><td><p>Sim</p></td></tr><tr><td><p>Egito</p></td><td><p>25%</p></td><td><p>Sim</p></td><td><p>Não</p></td></tr><tr><td><p>Panamá</p></td><td><p>28%</p></td><td><p>Não</p></td><td><p>Não</p></td></tr></table>
+| Origens preferenciais que exportam para o Brasil |  |  |  |
+| --- | --- | --- | --- |
+| País Beneficiado | Preferência Tarifária | Possui Produção Nacional? | Exportou para o Brasil durante o período sob análise? |
+| Argentina | 100% | Sim | Sim |
+| Bolívia | 100% | Não | Não |
+| Chile | 100% | Sim | Sim |
+| Colômbia | 100% | Sim | Sim |
+| Cuba | 28% | Não | Não |
+| Equador | 100% | Não | Sim |
+| México | 20% | Sim | Sim |
+| Paraguai | 100% | Não | Sim |
+| Peru | 100% | Não | Sim |
+| Uruguai | 100% | Não | Sim |
+| Venezuela | 100% | Sim | Sim |
+| Egito | 25% | Sim | Não |
+| Panamá | 28% | Não | Não |
 
 A ABINT, por sua vez, informou que, entre as origens que possuem preferências tarifárias, Argentina e Colômbia exportam para o Brasil, enquanto as demais origens pouco ou nada exportaram ao mundo e ao Brasil durante o período de avaliação de interesse público.
 
@@ -2825,7 +4348,23 @@ Conforme explicitado na Circular SECEX nº 52/2019, não houve consumo cativo po
 
 Nesse sentido, para dimensionar o mercado brasileiro de resina de PP, foram consideradas as quantidades vendidas no mercado interno, líquidas de devoluções, e as quantidades totais importadas, apuradas com base nos dados oficiais da Receita Federal do Brasil. Os dados são apresentados na tabela a seguir.
 
-<table><tr></tr><tr><td><p>Mercado Brasileiro [CONFIDENCIAL]</p><p>[Em números-índices e intervalos percentuais]</p></td></tr><tr><td><p>Período</p></td><td><p>Vendas ID -</p><p>Mercado Interno</p></td><td><p>%</p><p>mercado</p></td><td><p>Importações -</p><p>Origens em análise</p></td><td><p>%</p><p>mercado</p></td><td><p>Importações - Outras Origens</p></td><td><p>%</p><p>mercado</p></td><td><p>Mercado</p><p>Brasileiro</p></td></tr><tr><td><p>T1</p></td><td><p>100,0</p></td><td><p>90-100</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>100,0</p></td></tr><tr><td><p>T2</p></td><td><p>104,2</p></td><td><p>90-100</p></td><td><p>214,5</p></td><td><p>0-10</p></td><td><p>118,6</p></td><td><p>0-10</p></td><td><p>106,2</p></td></tr><tr><td><p>T3</p></td><td><p>108,5</p></td><td><p>80-90</p></td><td><p>428,9</p></td><td><p>0-10</p></td><td><p>154,1</p></td><td><p>0-10</p></td><td><p>114,4</p></td></tr><tr><td><p>T4</p></td><td><p>111,9</p></td><td><p>80-90</p></td><td><p>733,7</p></td><td><p>0-10</p></td><td><p>181,7</p></td><td><p>0-10</p></td><td><p>122,4</p></td></tr><tr><td><p>T5</p></td><td><p>102,5</p></td><td><p>80-90</p></td><td><p>764,7</p></td><td><p>0-10</p></td><td><p>174,7</p></td><td><p>0-10</p></td><td><p>113,6</p></td></tr><tr><td><p>T6</p></td><td><p>131,2</p></td><td><p>80-90</p></td><td><p>754,4</p></td><td><p>0-10</p></td><td><p>251,9</p></td><td><p>0-10</p></td><td><p>144,1</p></td></tr><tr><td><p>T7</p></td><td><p>124,8</p></td><td><p>80-90</p></td><td><p>1.206,4</p></td><td><p>0-10</p></td><td><p>266,0</p></td><td><p>0-10</p></td><td><p>144,0</p></td></tr><tr><td><p>T8</p></td><td><p>132,7</p></td><td><p>80-90</p></td><td><p>939,9</p></td><td><p>0-10</p></td><td><p>217,7</p></td><td><p>0-10</p></td><td><p>146,0</p></td></tr><tr><td><p>T9</p></td><td><p>134,2</p></td><td><p>80-90</p></td><td><p>1.232,7</p></td><td><p>0-10</p></td><td><p>290,2</p></td><td><p>0-10</p></td><td><p>154,3</p></td></tr><tr><td><p>T10</p></td><td><p>129,5</p></td><td><p>80-90</p></td><td><p>739,9</p></td><td><p>0-10</p></td><td><p>411,4</p></td><td><p>10-20</p></td><td><p>150,1</p></td></tr><tr><td><p>T11</p></td><td><p>120,3</p></td><td><p>80-90</p></td><td><p>465,4</p></td><td><p>0-10</p></td><td><p>391,6</p></td><td><p>10-20</p></td><td><p>137,4</p></td></tr><tr><td><p>T12</p></td><td><p>118,5</p></td><td><p>80-90</p></td><td><p>421,8</p></td><td><p>0-10</p></td><td><p>472,6</p></td><td><p>10-20</p></td><td><p>139,0</p></td></tr><tr><td><p>T13</p></td><td><p>125,0</p></td><td><p>80-90</p></td><td><p>272,7</p></td><td><p>0-10</p></td><td><p>535,2</p></td><td><p>10-20</p></td><td><p>146,5</p></td></tr><tr><td><p>T14</p></td><td><p>122,8</p></td><td><p>70-80</p></td><td><p>236,6</p></td><td><p>0-10</p></td><td><p>661,4</p></td><td><p>20-30</p></td><td><p>150,1</p></td></tr></table>
+| Mercado Brasileiro [CONFIDENCIAL]<br>[Em números-índices e intervalos percentuais] |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Período | Vendas ID -<br>Mercado Interno | %<br>mercado | Importações -<br>Origens em análise | %<br>mercado | Importações - Outras Origens | %<br>mercado | Mercado<br>Brasileiro |
+| T1 | 100,0 | 90-100 | 100,0 | 0-10 | 100,0 | 0-10 | 100,0 |
+| T2 | 104,2 | 90-100 | 214,5 | 0-10 | 118,6 | 0-10 | 106,2 |
+| T3 | 108,5 | 80-90 | 428,9 | 0-10 | 154,1 | 0-10 | 114,4 |
+| T4 | 111,9 | 80-90 | 733,7 | 0-10 | 181,7 | 0-10 | 122,4 |
+| T5 | 102,5 | 80-90 | 764,7 | 0-10 | 174,7 | 0-10 | 113,6 |
+| T6 | 131,2 | 80-90 | 754,4 | 0-10 | 251,9 | 0-10 | 144,1 |
+| T7 | 124,8 | 80-90 | 1.206,4 | 0-10 | 266,0 | 0-10 | 144,0 |
+| T8 | 132,7 | 80-90 | 939,9 | 0-10 | 217,7 | 0-10 | 146,0 |
+| T9 | 134,2 | 80-90 | 1.232,7 | 0-10 | 290,2 | 0-10 | 154,3 |
+| T10 | 129,5 | 80-90 | 739,9 | 0-10 | 411,4 | 10-20 | 150,1 |
+| T11 | 120,3 | 80-90 | 465,4 | 0-10 | 391,6 | 10-20 | 137,4 |
+| T12 | 118,5 | 80-90 | 421,8 | 0-10 | 472,6 | 10-20 | 139,0 |
+| T13 | 125,0 | 80-90 | 272,7 | 0-10 | 535,2 | 10-20 | 146,5 |
+| T14 | 122,8 | 70-80 | 236,6 | 0-10 | 661,4 | 20-30 | 150,1 |
 
 Conforme já antecipado no tópico sobre concentração de mercado, o mercado brasileiro cresceu 50,1% de T1 a T14. Nesse mesmo intervalo de tempo, as vendas da indústria doméstica no mercado interno cresceram 22,8%, as importações das origens em análise cresceram 136,6% e as importações das outras origens cresceram 561,4%.
 
@@ -2855,7 +4394,23 @@ Nesse contexto, com o intuito de avaliar o risco de desabastecimento e de interr
 
 A tabela abaixo apresenta os dados agregados do mercado brasileiro do produto e os dados da capacidade instalada efetiva, da produção, das vendas no mercado interno e das vendas do mercado externo da indústria nacional de resina de PP. Cabe novamente ressaltar que não houve consumo cativo por parte da indústria doméstica, como explicitado na seção anterior.
 
-<table><tr></tr><tr><td><p>Capacidade instalada, produção, vendas da indústria doméstica e mercado brasileiro</p><p>[Em números-índices]</p></td></tr><tr><td></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção</p></td><td><p>Vendas ID Mercado Interno</p></td><td><p>Vendas ID Mercado Externo</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>T1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>T2</p></td><td><p>102,6</p></td><td><p>102,6</p></td><td><p>104,2</p></td><td><p>125,3</p></td><td><p>106,2</p></td></tr><tr><td><p>T3</p></td><td><p>110,1</p></td><td><p>109,5</p></td><td><p>108,5</p></td><td><p>147,0</p></td><td><p>114,4</p></td></tr><tr><td><p>T4</p></td><td><p>108,7</p></td><td><p>103,2</p></td><td><p>111,9</p></td><td><p>104,4</p></td><td><p>122,4</p></td></tr><tr><td><p>T5</p></td><td><p>142,2</p></td><td><p>109,0</p></td><td><p>102,5</p></td><td><p>147,3</p></td><td><p>113,6</p></td></tr><tr><td><p>T6</p></td><td><p>154,2</p></td><td><p>137,6</p></td><td><p>131,2</p></td><td><p>208,7</p></td><td><p>144,1</p></td></tr><tr><td><p>T7</p></td><td><p>155,5</p></td><td><p>136,8</p></td><td><p>124,8</p></td><td><p>240,5</p></td><td><p>144,0</p></td></tr><tr><td><p>T8</p></td><td><p>160,5</p></td><td><p>141,6</p></td><td><p>132,7</p></td><td><p>217,3</p></td><td><p>146,0</p></td></tr><tr><td><p>T9</p></td><td><p>158,5</p></td><td><p>135,5</p></td><td><p>134,2</p></td><td><p>184,0</p></td><td><p>154,3</p></td></tr><tr><td><p>T10</p></td><td><p>161,8</p></td><td><p>132,7</p></td><td><p>129,5</p></td><td><p>203,5</p></td><td><p>150,1</p></td></tr><tr><td><p>T11</p></td><td><p>152,7</p></td><td><p>129,3</p></td><td><p>120,3</p></td><td><p>210,3</p></td><td><p>137,4</p></td></tr><tr><td><p>T12</p></td><td><p>150,3</p></td><td><p>136,5</p></td><td><p>118,5</p></td><td><p>296,0</p></td><td><p>139,0</p></td></tr><tr><td><p>T13</p></td><td><p>150,8</p></td><td><p>146,9</p></td><td><p>125,0</p></td><td><p>305,4</p></td><td><p>146,5</p></td></tr><tr><td><p>T14</p></td><td><p>149,3</p></td><td><p>136,5</p></td><td><p>122,8</p></td><td><p>258,5</p></td><td><p>150,1</p></td></tr></table>
+| Capacidade instalada, produção, vendas da indústria doméstica e mercado brasileiro<br>[Em números-índices] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Capacidade Instalada Efetiva | Produção | Vendas ID Mercado Interno | Vendas ID Mercado Externo | Mercado Brasileiro |
+| T1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| T2 | 102,6 | 102,6 | 104,2 | 125,3 | 106,2 |
+| T3 | 110,1 | 109,5 | 108,5 | 147,0 | 114,4 |
+| T4 | 108,7 | 103,2 | 111,9 | 104,4 | 122,4 |
+| T5 | 142,2 | 109,0 | 102,5 | 147,3 | 113,6 |
+| T6 | 154,2 | 137,6 | 131,2 | 208,7 | 144,1 |
+| T7 | 155,5 | 136,8 | 124,8 | 240,5 | 144,0 |
+| T8 | 160,5 | 141,6 | 132,7 | 217,3 | 146,0 |
+| T9 | 158,5 | 135,5 | 134,2 | 184,0 | 154,3 |
+| T10 | 161,8 | 132,7 | 129,5 | 203,5 | 150,1 |
+| T11 | 152,7 | 129,3 | 120,3 | 210,3 | 137,4 |
+| T12 | 150,3 | 136,5 | 118,5 | 296,0 | 139,0 |
+| T13 | 150,8 | 146,9 | 125,0 | 305,4 | 146,5 |
+| T14 | 149,3 | 136,5 | 122,8 | 258,5 | 150,1 |
 
 Ao observar os dados, verifica-se que a capacidade instalada efetiva da indústria doméstica foi sempre superior ao mercado brasileiro em todo o intervalo de T1 a T14. De forma similar, a produção doméstica foi superior ao mercado em quase todos os períodos, à exceção de T4, quando apresentaram números muito próximos, com o mercado superando a produção em apenas [CONFIDENCIAL] . Assim, observa-se que, a princípio, a indústria doméstica teria condições, em termos de volume, de atender o mercado brasileiro.
 

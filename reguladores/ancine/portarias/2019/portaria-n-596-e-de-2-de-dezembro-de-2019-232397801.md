@@ -21,7 +21,83 @@ O DIRETOR-PRESIDENTE INTERINO DA AGÊNCIA NACIONAL DO CINEMA-ANCINE, no uso das 
 
 **Art. 1°** Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "VENTANA SUR", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E, de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p></p><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS INTERNACIONAIS 2019</p><p></p><p>VENTANA SUR</p><p></p></td></tr><tr><td><p></p><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>Estúdio Giz Produções Ltda. - ME</p></td></tr><tr><td><p>2</p></td><td><p>Coração da Selva Transmídia S.A</p></td></tr><tr><td><p>3</p></td><td><p>Okna Produções Culturais Ltda</p></td></tr><tr><td><p>4</p></td><td><p>GP7 Cinema Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>PG Produções de Cinema, Vídeo e TV Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Biônica Cinema e TV Ltda_ME</p></td></tr><tr><td><p>7</p></td><td><p>Bananeira Filmes Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Syndrome Filmes e Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>Raccord Produções Artísticas e Cinematográficas Ltda.</p></td></tr><tr><td><p>10</p></td><td><p>Miração Filmes ltda</p></td></tr><tr><td><p>11</p></td><td><p>Novelo Filmes Produções Audiovisuais Ltda. ME</p></td></tr><tr><td><p>12</p></td><td><p>Campo Cerrado Produções e Serviços Audiovisuais Ltda.</p></td></tr><tr><td><p>13</p></td><td><p>Lascene Producoes Artisticas Ltda - Me</p></td></tr><tr><td><p>14</p></td><td><p>Fábulas negras Produções Artísticas Ltda.</p></td></tr><tr><td><p>15</p></td><td><p>Sobretudo Produção Audiovisual e Artística Ltda.</p></td></tr><tr><td><p>16</p></td><td><p>L L Mecchi Produções</p></td></tr><tr><td><p>17</p></td><td><p>Vison Produções Artísticas Ltda.</p></td></tr><tr><td><p>18</p></td><td><p>Araçá Azul Produção Eventos e Turismo Ltda.</p></td></tr><tr><td><p>19</p></td><td><p>Imagem Filmes Produtora Ltda</p></td></tr><tr><td><p>20</p></td><td><p>Pira Filmes e Produções Ltda. - ME</p></td></tr><tr><td><p>21</p></td><td><p>Valkyria Cine Eireli ME</p></td></tr><tr><td><p>22</p></td><td><p>Elo Audiovisual Serviços Ltda.</p></td></tr><tr><td><p>23</p></td><td><p>Latinamerica Entretenimento Internacional Ltda.</p></td></tr><tr><td><p>24</p></td><td><p>Studio Cine Video Ltda. - ME</p></td></tr><tr><td><p>25</p></td><td><p>Querosene Produções Artísticas e Cinematográficas LTDA.</p></td></tr><tr><td><p>26</p></td><td><p>Api Produções Artísticas e Audiovisuais Ltda EPP</p></td></tr><tr><td><p>27</p></td><td><p>Mono Entretenimento Ltda.</p></td></tr><tr><td><p>28</p></td><td><p>Sincrocine Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>29</p></td><td><p>UM Filmes Ltda.</p></td></tr><tr><td><p>30</p></td><td><p>Vagaluzes Filmes Ltda.</p></td></tr><tr><td><p></p><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>O Quadro Produções Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Aquarela Produções Culturais Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Antonio M G de Carvalho Produções Artísticas e Cinematográficas</p></td></tr><tr><td><p>4</p></td><td><p>Primeiro Corte Produções Ltda. - ME</p></td></tr><tr><td><p>5</p></td><td><p>88 Produções Artísticas e audiovisuais Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Vinil Filmes Produções Ltda ME</p></td></tr><tr><td><p>7</p></td><td><p>Liliane Curi Soares de Oliveira</p></td></tr><tr><td><p>8</p></td><td><p>Citizencrane - Producoes Cinematograficas Ltda</p></td></tr><tr><td><p>9</p></td><td><p>Kinoscopio Cinematografica e Comercio Ltda. EPP</p></td></tr><tr><td><p>10</p></td><td><p>Lupa Filmes Ltda</p></td></tr><tr><td><p>11</p></td><td><p>CAFÉ PRETO PRODUÇÕES AUDIOVISUAL LTDA-ME</p></td></tr><tr><td><p>12</p></td><td><p>Mac Comunicação e Produção Ltda</p></td></tr><tr><td><p>13</p></td><td><p>Na Laje Filmes Produções Ltda.</p></td></tr><tr><td><p>14</p></td><td><p>Alo Video Ltda. ME</p></td></tr><tr><td><p>15</p></td><td><p>TAMBELLINI FILMES E PRODUCOES AUDIOVISUAIS LTDA - ME</p></td></tr><tr><td><p>16</p></td><td><p>Mercúrio Produções Ltda - ME</p></td></tr><tr><td><p>17</p></td><td><p>Abuzza Filmes Eireli - ME</p></td></tr><tr><td><p>18</p></td><td><p>Galeria Cinema e Vídeo Produções Ltda.</p></td></tr><tr><td><p>19</p></td><td><p>Aroma Filmes Ltda. ME</p></td></tr><tr><td><p>20</p></td><td><p>Crystal Cinematográfica Ltda.</p></td></tr><tr><td><p>21</p></td><td><p>Videoforum Filmes Produções Artísticas Ltda</p></td></tr><tr><td><p>22</p></td><td><p>LAYEPAS PRODUÇÕES ARTÍSTICAS EIRELI ME</p></td></tr><tr><td><p>23</p></td><td><p>Escrevendo &amp; Filmes Ltda. ME</p></td></tr><tr><td><p>24</p></td><td><p>Abrolhos Produções LTDA</p></td></tr><tr><td><p>25</p></td><td><p>Chamon Producoes Artisticas e Cinematograficas Ltda</p></td></tr><tr><td><p>26</p></td><td><p>Sentimental Filme</p></td></tr><tr><td><p>27</p></td><td><p>Sabujo Filmes Eireli ME</p></td></tr><tr><td><p>28</p></td><td><p>Ramon Vasconcellos Produções Cinematográficas Ltda. ME</p></td></tr><tr><td><p>29</p></td><td><p>Mandra Filmes Produções Audiovisuais LTDA</p></td></tr><tr><td><p>30</p></td><td><p>Origem Comunicação Ltda</p></td></tr><tr><td><p>31</p></td><td><p>Voo Audiovisual Produções Artísticas Ltda. ME</p></td></tr><tr><td><p>32</p></td><td><p>Flora Filmes e Videos Produções Artísticas LTDA</p></td></tr><tr><td><p>33</p></td><td><p>Prosperidade Comunicação e Filmes</p></td></tr><tr><td><p>34</p></td><td><p>Cooperativa de Trabalho de Produção Audiovisual de Saúde, Saneamento e Meio-Ambiente LTDA</p></td></tr><tr><td><p>35</p></td><td><p>LILIAN ORTIZ DIEHL 11137263776</p></td></tr><tr><td><p>36</p></td><td><p>Coala Produções Audiovisuais Ltda.</p></td></tr><tr><td><p>37</p></td><td><p>Garimpo - Produção Audiovisual, Cultural e Comunicação Ltda.</p></td></tr><tr><td><p>38</p></td><td><p>Bang Bang Filmes Produções Eireli</p></td></tr><tr><td><p>39</p></td><td><p>Cultura OFF Produtora de Conteúdos e Narrativas Transmídia- Eireli</p></td></tr><tr><td><p>40</p></td><td><p>CR Entretenimento Ltda</p></td></tr><tr><td><p>41</p></td><td><p>Olhar Imaginário Ltda EPP</p></td></tr><tr><td><p>42</p></td><td><p>Feel Filmes e Produções Ltda.</p></td></tr><tr><td><p>43</p></td><td><p>Studio Z Design e Animação Ltda.</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS INTERNACIONAIS 2019<br>VENTANA SUR |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Estúdio Giz Produções Ltda. - ME |
+| 2 | Coração da Selva Transmídia S.A |
+| 3 | Okna Produções Culturais Ltda |
+| 4 | GP7 Cinema Ltda. |
+| 5 | PG Produções de Cinema, Vídeo e TV Ltda. |
+| 6 | Biônica Cinema e TV Ltda\_ME |
+| 7 | Bananeira Filmes Ltda. |
+| 8 | Syndrome Filmes e Produções Cinematográficas Ltda. |
+| 9 | Raccord Produções Artísticas e Cinematográficas Ltda. |
+| 10 | Miração Filmes ltda |
+| 11 | Novelo Filmes Produções Audiovisuais Ltda. ME |
+| 12 | Campo Cerrado Produções e Serviços Audiovisuais Ltda. |
+| 13 | Lascene Producoes Artisticas Ltda - Me |
+| 14 | Fábulas negras Produções Artísticas Ltda. |
+| 15 | Sobretudo Produção Audiovisual e Artística Ltda. |
+| 16 | L L Mecchi Produções |
+| 17 | Vison Produções Artísticas Ltda. |
+| 18 | Araçá Azul Produção Eventos e Turismo Ltda. |
+| 19 | Imagem Filmes Produtora Ltda |
+| 20 | Pira Filmes e Produções Ltda. - ME |
+| 21 | Valkyria Cine Eireli ME |
+| 22 | Elo Audiovisual Serviços Ltda. |
+| 23 | Latinamerica Entretenimento Internacional Ltda. |
+| 24 | Studio Cine Video Ltda. - ME |
+| 25 | Querosene Produções Artísticas e Cinematográficas LTDA. |
+| 26 | Api Produções Artísticas e Audiovisuais Ltda EPP |
+| 27 | Mono Entretenimento Ltda. |
+| 28 | Sincrocine Produções Cinematográficas Ltda. |
+| 29 | UM Filmes Ltda. |
+| 30 | Vagaluzes Filmes Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | O Quadro Produções Ltda. |
+| 2 | Aquarela Produções Culturais Ltda. |
+| 3 | Antonio M G de Carvalho Produções Artísticas e Cinematográficas |
+| 4 | Primeiro Corte Produções Ltda. - ME |
+| 5 | 88 Produções Artísticas e audiovisuais Ltda. |
+| 6 | Vinil Filmes Produções Ltda ME |
+| 7 | Liliane Curi Soares de Oliveira |
+| 8 | Citizencrane - Producoes Cinematograficas Ltda |
+| 9 | Kinoscopio Cinematografica e Comercio Ltda. EPP |
+| 10 | Lupa Filmes Ltda |
+| 11 | CAFÉ PRETO PRODUÇÕES AUDIOVISUAL LTDA-ME |
+| 12 | Mac Comunicação e Produção Ltda |
+| 13 | Na Laje Filmes Produções Ltda. |
+| 14 | Alo Video Ltda. ME |
+| 15 | TAMBELLINI FILMES E PRODUCOES AUDIOVISUAIS LTDA - ME |
+| 16 | Mercúrio Produções Ltda - ME |
+| 17 | Abuzza Filmes Eireli - ME |
+| 18 | Galeria Cinema e Vídeo Produções Ltda. |
+| 19 | Aroma Filmes Ltda. ME |
+| 20 | Crystal Cinematográfica Ltda. |
+| 21 | Videoforum Filmes Produções Artísticas Ltda |
+| 22 | LAYEPAS PRODUÇÕES ARTÍSTICAS EIRELI ME |
+| 23 | Escrevendo &amp; Filmes Ltda. ME |
+| 24 | Abrolhos Produções LTDA |
+| 25 | Chamon Producoes Artisticas e Cinematograficas Ltda |
+| 26 | Sentimental Filme |
+| 27 | Sabujo Filmes Eireli ME |
+| 28 | Ramon Vasconcellos Produções Cinematográficas Ltda. ME |
+| 29 | Mandra Filmes Produções Audiovisuais LTDA |
+| 30 | Origem Comunicação Ltda |
+| 31 | Voo Audiovisual Produções Artísticas Ltda. ME |
+| 32 | Flora Filmes e Videos Produções Artísticas LTDA |
+| 33 | Prosperidade Comunicação e Filmes |
+| 34 | Cooperativa de Trabalho de Produção Audiovisual de Saúde, Saneamento e Meio-Ambiente LTDA |
+| 35 | LILIAN ORTIZ DIEHL 11137263776 |
+| 36 | Coala Produções Audiovisuais Ltda. |
+| 37 | Garimpo - Produção Audiovisual, Cultural e Comunicação Ltda. |
+| 38 | Bang Bang Filmes Produções Eireli |
+| 39 | Cultura OFF Produtora de Conteúdos e Narrativas Transmídia- Eireli |
+| 40 | CR Entretenimento Ltda |
+| 41 | Olhar Imaginário Ltda EPP |
+| 42 | Feel Filmes e Produções Ltda. |
+| 43 | Studio Z Design e Animação Ltda. |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

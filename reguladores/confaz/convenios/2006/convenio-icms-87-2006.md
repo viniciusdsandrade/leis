@@ -33,7 +33,14 @@ O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vig
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      113     </p>    </td>    <td>               <p>      GEOLINK TELECOMUNICAÇÕES S.A.     </p>    </td>    <td>               <p>      Santana de Parnaíba - SP     </p>    </td>    <td>               <p>      GO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      114     </p>    </td>    <td>               <p>      SUPORTE TECNOLOGIA E INSTALAÇÕES LTDA.     </p>    </td>    <td>               <p>      Betim - MG     </p>    </td>    <td>               <p>      MG (STFC Local)     </p>    </td>   </tr><tr><td>               <p>      115     </p>    </td>    <td>               <p>      ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA.     </p>    </td>    <td>               <p>      Santana de Parnaíba - SP     </p>    </td>    <td>               <p>      SP (SFTC local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      116     </p>    </td>    <td>               <p>      GT GROUP INTERNATIONAL BRASIL TELECOM     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, MA, PA, AP, AM, RR, DF, RS, SC, PR, MS, MT GO, TO, RO, AC, SP. (SFTC local, LDN)     </p>    </td>   </tr><tr><td>               <p>      117     </p>    </td>    <td>               <p>      FONAR TELECOMUNICAÇÃO BRASILEIRA LTDA     </p>    </td>    <td>               <p>      Olinda - PE     </p>    </td>    <td>               <p>      RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, MA, PA, AP, AM, RR, DF, RS, SC, PR, MS, MT GO, TO, RO, AC, SP. (SFTC local, LDN)     </p>    </td>   </tr><tr><td>               <p>      118     </p>    </td>    <td>               <p>      TELENOVA COMUNICAÇÕES LTDA     </p>    </td>    <td>               <p>      Florianópolis - SC     </p>    </td>    <td>               <p>      ES, MG, PR, SC, RS, DF e GO (SFTC local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 113 | GEOLINK TELECOMUNICAÇÕES S.A. | Santana de Parnaíba - SP | GO (STFC Local, LDN e LDI) |
+| 114 | SUPORTE TECNOLOGIA E INSTALAÇÕES LTDA. | Betim - MG | MG (STFC Local) |
+| 115 | ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA. | Santana de Parnaíba - SP | SP (SFTC local, LDN e LDI) |
+| 116 | GT GROUP INTERNATIONAL BRASIL TELECOM | São Paulo - SP | RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, MA, PA, AP, AM, RR, DF, RS, SC, PR, MS, MT GO, TO, RO, AC, SP. (SFTC local, LDN) |
+| 117 | FONAR TELECOMUNICAÇÃO BRASILEIRA LTDA | Olinda - PE | RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, MA, PA, AP, AM, RR, DF, RS, SC, PR, MS, MT GO, TO, RO, AC, SP. (SFTC local, LDN) |
+| 118 | TELENOVA COMUNICAÇÕES LTDA | Florianópolis - SC | ES, MG, PR, SC, RS, DF e GO (SFTC local, LDN e LDI) |
 
 ".
 

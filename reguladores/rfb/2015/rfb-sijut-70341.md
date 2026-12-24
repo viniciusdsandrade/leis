@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70341/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70341/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70341"
-sha256_texto: "8b250fee2eca46dab72d6c0582ba63617f57e743eb00f6f90575d36906a3be88"
+sha256_texto: "d6a788891f36b1a89ba3c0cf3c72a2ee97fcdf6497b78df436fa561d0b7bbce7"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 107, de 10 de dezembro de 2015
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria SPDE/MME nº 297, de 18 de maio de 2012, publicada no D.O.U de 21 de maio de 2012 (para execução de obras de construção civil relativas ao projeto aprovado pela referida Portaria).
 
-<table>  		<col>  		<tr>  			<td>  				<p>EMPRESA:  				STK SISTEMAS DO BRASIL LTDA   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				: 10.842.207/0001-67</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CEI:  				51.215.84295/75</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ENQUADRAMENTO  				AO REIDI: Portaria SPDE/MME nº 297, de 18 de maio de 2012,  				publicada no DOU de 21 de maio de 2012, autorizada pelo Despacho  				SCG/ANEEL Nº 762, de 08 de março de 2012  				(Requerimento de Outorga), de titularidade da empresa SANTA  				URSULA ENERGIAS RENOVAVEIS S/A, CNPJ 12.053.891/0001-23  				habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do  				Brasil de Administração Tributária em São  				Paulo nº 56 de 25 de março de 2013, publicado no DOU  				de 28 de março de 2013.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DESCRIÇÃO  				DO PROJETO: EOL SANTA URSULA   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PRAZO  				ESTIMADO DE EXECUÇÃO: 27/12/2016   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SETOR  				DE INFRAESTRUTURA: Energia</p>  			</td>  		</tr>  	</table>
+EMPRESA: STK SISTEMAS DO BRASIL LTDA
+
+CNPJ : 10.842.207/0001-67
+
+CEI: 51.215.84295/75
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 297, de 18 de maio de 2012, publicada no DOU de 21 de maio de 2012, autorizada pelo Despacho SCG/ANEEL Nº 762, de 08 de março de 2012 (Requerimento de Outorga), de titularidade da empresa SANTA URSULA ENERGIAS RENOVAVEIS S/A, CNPJ 12.053.891/0001-23 habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil de Administração Tributária em São Paulo nº 56 de 25 de março de 2013, publicado no DOU de 28 de março de 2013.
+
+DESCRIÇÃO DO PROJETO: EOL SANTA URSULA
+
+PRAZO ESTIMADO DE EXECUÇÃO: 27/12/2016
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

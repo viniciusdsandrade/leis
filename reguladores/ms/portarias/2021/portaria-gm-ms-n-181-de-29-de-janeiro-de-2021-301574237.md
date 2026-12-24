@@ -47,4 +47,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Código IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>431490</p><p></p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>277.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>431960</p><p></p></td>      <td rowspan="1" colspan="1"><p>São Sepé</p></td>      <td rowspan="1" colspan="1"><p>19.250,00</p></td>     </tr>    </tbody>   </table>
+| Código IBGE | Municípios | Valor |
+| --- | --- | --- |
+| 431490 | Porto Alegre | 277.200,00 |
+| 431960 | São Sepé | 19.250,00 |

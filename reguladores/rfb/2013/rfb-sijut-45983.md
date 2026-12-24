@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45983/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45983/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45983"
-sha256_texto: "de239b2f804069ca86c2dc7730d1c41330c353d96f6b303c908a8b9854d08b90"
+sha256_texto: "82b6239e59b5072f4ff98f046cf848b9793acfa77b1bcf84c8e7e4f586d05b4b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 52, de 6 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>03.650.408/0001-05</p>    </td>    <td>    <p>CHAVEFORT EMPREENDIMENTOS LTDA - ME</p>    </td>    <td>    <p>10580.727289/2013-19</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.650.408/0001-05 | CHAVEFORT EMPREENDIMENTOS LTDA - ME | 10580.727289/2013-19 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

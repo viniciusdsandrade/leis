@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa DYNAMOX SOLUÇÕES CRIATIVAS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 09.008.497/0001-69, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Equipamento microprocessado para medição de temperatura e vibração com comunicação sem fio</p></td><td><p>DynaLogger AS; DynaLogger TCA; DynaLogger HF; DynaLogger AD; DynaLogger HT; Dynalogger Mob.</p></td></tr><tr><td><p>Tradutores (conversores) de protocolos para interconexão de redes (gateways)</p></td><td><p>DynaGateway; DynaGateway CX; DynaGateway 24 V; DynaGateway 3G; DynaGateway 3G CX; DynaGateway 3G 24 V; DynaGateway LoRa.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Equipamento microprocessado para medição de temperatura e vibração com comunicação sem fio | DynaLogger AS; DynaLogger TCA; DynaLogger HF; DynaLogger AD; DynaLogger HT; Dynalogger Mob. |
+| Tradutores (conversores) de protocolos para interconexão de redes (gateways) | DynaGateway; DynaGateway CX; DynaGateway 24 V; DynaGateway 3G; DynaGateway 3G CX; DynaGateway 3G 24 V; DynaGateway LoRa. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

@@ -35,6 +35,20 @@ Contadora
 
 ## ANEXO I — Orçamento Para o Exercício de 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>DESCRIÇÃO DAS RECEITAS (VALORES EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Anuidades para 2025</p></td>      <td rowspan="1" colspan="1"><p>14.827.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Expansão para 2025</p></td>      <td rowspan="1" colspan="1"><p>1.273.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Ganhos Financeiros</p></td>      <td rowspan="1" colspan="1"><p>1.950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Multas, Emolumentos e Taxas</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>18.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DESCRIÇÃO DAS DESPESAS (VALORES EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>7.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>1.745.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços e Encargos</p></td>      <td rowspan="1" colspan="1"><p>7.575.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Investimento de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>18.200.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">DESCRIÇÃO DAS RECEITAS (VALORES EM R$)</td></tr>
+<tr><td>1</td><td>Receitas de Anuidades para 2025</td><td>14.827.000,00</td></tr>
+<tr><td>2</td><td>Expansão para 2025</td><td>1.273.000,00</td></tr>
+<tr><td>3</td><td>Ganhos Financeiros</td><td>1.950.000,00</td></tr>
+<tr><td>4</td><td>Multas, Emolumentos e Taxas</td><td>150.000,00</td></tr>
+<tr><td></td><td>TOTAL</td><td>18.200.000,00</td></tr>
+<tr><td colspan="3">DESCRIÇÃO DAS DESPESAS (VALORES EM R$)</td></tr>
+<tr><td>1</td><td>Pessoal</td><td>7.500.000,00</td></tr>
+<tr><td>2</td><td>Material de Consumo</td><td>1.745.000,00</td></tr>
+<tr><td>3</td><td>Outros Serviços e Encargos</td><td>7.575.000,00</td></tr>
+<tr><td>5</td><td>Investimento de Capital</td><td>1.380.000,00</td></tr>
+<tr><td></td><td>TOTAL</td><td>18.200.000,00</td></tr>
+</table>
 
 O presente orçamento considera a arrecadação de 80% do valor da Anuidade para o exercício de 2025. Suplementação orçamentaria automática de 50%, bem como remanejamento interno. Para a abertura de créditos adicionais suplementares conforme previsto no Art.43 da Lei 4.320/64, na categoria econômica de Despesas de Capital, fica autorizado a utilização do Superávit Financeiro de exercícios anteriores.

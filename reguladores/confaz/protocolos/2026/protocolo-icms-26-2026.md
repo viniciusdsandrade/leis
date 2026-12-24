@@ -29,7 +29,10 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>WESTLAWN ENERGIA BRASIL LTDA. - FPSO Atlanta</p> </td> <td> <p>53.031.967/0002-88</p> </td> <td> <p>14.924.647</p> </td> </tr><tr><td> <p>EXXONMOBIL EXPLORACAO BRASIL LTDA.</p> </td> <td> <p>04.033.958/0003-00</p> </td> <td> <p>11.426.44-1</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| WESTLAWN ENERGIA BRASIL LTDA. - FPSO Atlanta | 53.031.967/0002-88 | 14.924.647 |
+| EXXONMOBIL EXPLORACAO BRASIL LTDA. | 04.033.958/0003-00 | 11.426.44-1 |
 
 ”.
 

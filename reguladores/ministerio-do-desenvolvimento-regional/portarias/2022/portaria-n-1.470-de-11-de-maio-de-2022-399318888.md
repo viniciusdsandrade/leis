@@ -21,7 +21,9 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL substituta, no uso da compet
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>São José do Cerrito</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>04/01/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015612/2022-68</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SC | São José do Cerrito | Estiagem - 1.4.1.1.0 | 002 | 04/01/2022 | 59051.015612/2022-68 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

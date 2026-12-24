@@ -31,7 +31,12 @@ RESOLVE:
 
 CAU/PB - 1ª REPROGRAMAÇÃO - 2018
 
-<table><tr></tr><tr><td><p>CAU/PB</p></td><td><p>RECEITAS</p></td><td><p>DESPESAS</p></td></tr><tr><td></td><td><p>Programação 2018</p></td><td><p>Reprogramação 2018</p></td><td><p>Programação 2018</p></td><td><p>Reprogramação 2018</p></td></tr><tr><td><p>Corrente</p></td><td><p>1.545.492,00</p></td><td><p>1.644.555,00</p></td><td><p>1.545.492,00</p></td><td><p>1.644.555,00</p></td></tr><tr><td><p>Capital</p></td><td><p>35.000,00</p></td><td><p>35.000,00</p></td><td><p>35.000,00</p></td><td><p>35.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>1.580.492,00</p></td><td><p>1.679.555,00</p></td><td><p>1.580.492</p></td><td><p>1.679.555</p></td></tr></table>
+| CAU/PB | RECEITAS | DESPESAS |  |  |
+| --- | --- | --- | --- | --- |
+|  | Programação 2018 | Reprogramação 2018 | Programação 2018 | Reprogramação 2018 |
+| Corrente | 1.545.492,00 | 1.644.555,00 | 1.545.492,00 | 1.644.555,00 |
+| Capital | 35.000,00 | 35.000,00 | 35.000,00 | 35.000,00 |
+| Total | 1.580.492,00 | 1.679.555,00 | 1.580.492 | 1.679.555 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

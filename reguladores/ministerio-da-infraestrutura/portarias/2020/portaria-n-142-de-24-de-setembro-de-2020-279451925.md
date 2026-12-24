@@ -83,24 +83,996 @@ TARCISIO GOMES DE FREITAS
 
 ## ANEXO I — 1ª ETAPA (30/11/2020)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>TIPO DE ATO</p></td><td rowspan="1" colspan="1"><p>NÚMERO DO ATO</p></td><td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO DO ATO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>521</p></td><td rowspan="1" colspan="1"><p>18/12/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>362</p></td><td rowspan="1" colspan="1"><p>20/08/1997</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>627</p></td><td rowspan="1" colspan="1"><p>23/11/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>617</p></td><td rowspan="1" colspan="1"><p>17/11/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1196</p></td><td rowspan="1" colspan="1"><p>08/04/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3785</p></td><td rowspan="1" colspan="1"><p>22/11/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1826</p></td><td rowspan="1" colspan="1"><p>19/06/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>945</p></td><td rowspan="1" colspan="1"><p>16/11/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>2182</p></td><td rowspan="1" colspan="1"><p>28/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>143</p></td><td rowspan="1" colspan="1"><p>27/05/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>015</p></td><td rowspan="1" colspan="1"><p>02/02/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>002</p></td><td rowspan="1" colspan="1"><p>04/01/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1806</p></td><td rowspan="1" colspan="1"><p>30/12/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>460</p></td><td rowspan="1" colspan="1"><p>12/08/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>621</p></td><td rowspan="1" colspan="1"><p>02/07/1993</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria Interministerial</p></td><td rowspan="1" colspan="1"><p>002</p></td><td rowspan="1" colspan="1"><p>12/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria Interministerial</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>19/03/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria Interministerial</p></td><td rowspan="1" colspan="1"><p>407</p></td><td rowspan="1" colspan="1"><p>28/03/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução de Serviço</p></td><td rowspan="1" colspan="1"><p>002</p></td><td rowspan="1" colspan="1"><p>29/06/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução de Serviço</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>29/06/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>095</p></td><td rowspan="1" colspan="1"><p>18/02/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>152</p></td><td rowspan="1" colspan="1"><p>27/03/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>011</p></td><td rowspan="1" colspan="1"><p>11/01/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>09/01/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>010</p></td><td rowspan="1" colspan="1"><p>29/07/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>009</p></td><td rowspan="1" colspan="1"><p>24/07/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>10/04/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>13/04/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>16/04/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>183</p></td><td rowspan="1" colspan="1"><p>14/08/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>4.580</p></td><td rowspan="1" colspan="1"><p>22/10/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>301</p></td><td rowspan="1" colspan="1"><p>11/12/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>527</p></td><td rowspan="1" colspan="1"><p>05/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>249</p></td><td rowspan="1" colspan="1"><p>29/11/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>110</p></td><td rowspan="1" colspan="1"><p>08/02/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>07/01/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>779</p></td><td rowspan="1" colspan="1"><p>17/06/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>778</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>777</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>776</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>774</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>766</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>764</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>732</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>725</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>705</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>699</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>692</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>688</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>685</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>683</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>659</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>658</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>653</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>633</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>621</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>604</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>579</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>572</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>571</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>558</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>543</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>542</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>528</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>523</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>522</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>515</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>507</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>503</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>493</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>484</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>481</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>467</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>465</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>464</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>456</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>455</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>435</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>432</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>422</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>421</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>420</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>415</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>413</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>411</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>410</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>409</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>403</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>392</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>375</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>365</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>358</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>315</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>307</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>285</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>258</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>242</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>235</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>222</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>215</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>205</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>169</p></td><td rowspan="1" colspan="1"><p>2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>168</p></td><td rowspan="1" colspan="1"><p>2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>143</p></td><td rowspan="1" colspan="1"><p>2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr></table>
+| TIPO DE ATO | NÚMERO DO ATO | DATA DE PUBLICAÇÃO DO ATO |
+| --- | --- | --- |
+| Portaria | 521 | 18/12/1999 |
+| Portaria | 362 | 20/08/1997 |
+| Portaria | 627 | 23/11/1994 |
+| Portaria | 617 | 17/11/1994 |
+| Portaria | 1196 | 08/04/2019 |
+| Portaria | 3785 | 22/11/2018 |
+| Portaria | 1826 | 19/06/2018 |
+| Portaria | 945 | 16/11/2017 |
+| Portaria | 2182 | 28/06/2017 |
+| Portaria | 143 | 27/05/2008 |
+| Portaria | 015 | 02/02/2007 |
+| Portaria | 002 | 04/01/2006 |
+| Portaria | 1806 | 30/12/2005 |
+| Portaria | 460 | 12/08/1994 |
+| Portaria | 621 | 02/07/1993 |
+| Portaria Interministerial | 002 | 12/06/2017 |
+| Portaria Interministerial | 001 | 19/03/2009 |
+| Portaria Interministerial | 407 | 28/03/2005 |
+| Instrução de Serviço | 002 | 29/06/2006 |
+| Instrução de Serviço | 001 | 29/06/2006 |
+| Portaria | 095 | 18/02/2004 |
+| Portaria | 152 | 27/03/2020 |
+| Portaria | 011 | 11/01/2006 |
+| Portaria | 001 | 09/01/2001 |
+| Resolução | 010 | 29/07/2013 |
+| Resolução | 009 | 24/07/2013 |
+| Instrução Normativa | 001 | 10/04/2001 |
+| Instrução Normativa | 001 | 13/04/2006 |
+| Instrução Normativa | 001 | 16/04/2007 |
+| Portaria | 183 | 14/08/2014 |
+| Portaria | 4.580 | 22/10/2019 |
+| Portaria | 301 | 11/12/2014 |
+| Portaria | 527 | 05/08/2019 |
+| Portaria | 249 | 29/11/2013 |
+| Portaria | 110 | 08/02/2013 |
+| Portaria | 3 | 07/01/2014 |
+| Resolução CONTRAN | 779 | 17/06/2019 |
+| Resolução CONTRAN | 778 | 2019 |
+| Resolução CONTRAN | 777 | 2019 |
+| Resolução CONTRAN | 776 | 2019 |
+| Resolução CONTRAN | 774 | 2019 |
+| Resolução CONTRAN | 766 | 2018 |
+| Resolução CONTRAN | 764 | 2018 |
+| Resolução CONTRAN | 732 | 2018 |
+| Resolução CONTRAN | 725 | 2018 |
+| Resolução CONTRAN | 705 | 2017 |
+| Resolução CONTRAN | 699 | 2017 |
+| Resolução CONTRAN | 692 | 2017 |
+| Resolução CONTRAN | 688 | 2017 |
+| Resolução CONTRAN | 685 | 2017 |
+| Resolução CONTRAN | 683 | 2017 |
+| Resolução CONTRAN | 659 | 2017 |
+| Resolução CONTRAN | 658 | 2017 |
+| Resolução CONTRAN | 653 | 2017 |
+| Resolução CONTRAN | 633 | 2016 |
+| Resolução CONTRAN | 621 | 2016 |
+| Resolução CONTRAN | 604 | 2016 |
+| Resolução CONTRAN | 579 | 2016 |
+| Resolução CONTRAN | 572 | 2015 |
+| Resolução CONTRAN | 571 | 2015 |
+| Resolução CONTRAN | 558 | 2015 |
+| Resolução CONTRAN | 543 | 2015 |
+| Resolução CONTRAN | 542 | 2015 |
+| Resolução CONTRAN | 528 | 2015 |
+| Resolução CONTRAN | 523 | 2015 |
+| Resolução CONTRAN | 522 | 2015 |
+| Resolução CONTRAN | 515 | 2014 |
+| Resolução CONTRAN | 507 | 2014 |
+| Resolução CONTRAN | 503 | 2014 |
+| Resolução CONTRAN | 493 | 2014 |
+| Resolução CONTRAN | 484 | 2014 |
+| Resolução CONTRAN | 481 | 2014 |
+| Resolução CONTRAN | 467 | 2013 |
+| Resolução CONTRAN | 465 | 2013 |
+| Resolução CONTRAN | 464 | 2013 |
+| Resolução CONTRAN | 456 | 2013 |
+| Resolução CONTRAN | 455 | 2013 |
+| Resolução CONTRAN | 435 | 2013 |
+| Resolução CONTRAN | 432 | 2013 |
+| Resolução CONTRAN | 422 | 2012 |
+| Resolução CONTRAN | 421 | 2012 |
+| Resolução CONTRAN | 420 | 2012 |
+| Resolução CONTRAN | 415 | 2012 |
+| Resolução CONTRAN | 413 | 2012 |
+| Resolução CONTRAN | 411 | 2012 |
+| Resolução CONTRAN | 410 | 2012 |
+| Resolução CONTRAN | 409 | 2012 |
+| Resolução CONTRAN | 403 | 2012 |
+| Resolução CONTRAN | 392 | 2011 |
+| Resolução CONTRAN | 375 | 2011 |
+| Resolução CONTRAN | 365 | 2010 |
+| Resolução CONTRAN | 358 | 2010 |
+| Resolução CONTRAN | 315 | 2009 |
+| Resolução CONTRAN | 307 | 2009 |
+| Resolução CONTRAN | 285 | 2008 |
+| Resolução CONTRAN | 258 | 2007 |
+| Resolução CONTRAN | 242 | 2007 |
+| Resolução CONTRAN | 235 | 2007 |
+| Resolução CONTRAN | 222 | 2007 |
+| Resolução CONTRAN | 215 | 2006 |
+| Resolução CONTRAN | 205 | 2006 |
+| Resolução CONTRAN | 169 | 2005 |
+| Resolução CONTRAN | 168 | 2004 |
+| Resolução CONTRAN | 143 | 2003 |
+| Resolução CONTRAN | 36 | 1998 |
+| Resolução CONTRAN | 35 | 1998 |
+| Resolução CONTRAN | 18 | 1998 |
 
 ## ANEXO II — 2ª ETAPA (26/02/2021)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>TIPO DE ATO</p></td><td rowspan="1" colspan="1"><p>NÚMERO DO ATO</p></td><td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO DO ATO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>594</p></td><td rowspan="1" colspan="1"><p>02/03/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>471</p></td><td rowspan="1" colspan="1"><p>13/02/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>5176</p></td><td rowspan="1" colspan="1"><p>23/12/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>21/01/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>25/05/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>05/05/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>04/01/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>26/03/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>163</p></td><td rowspan="1" colspan="1"><p>24/11/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>04/09/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>139</p></td><td rowspan="1" colspan="1"><p>21/11/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>159</p></td><td rowspan="1" colspan="1"><p>28/12/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>78</p></td><td rowspan="1" colspan="1"><p>31/03/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>23/01/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>04/01/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>11/05/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>409</p></td><td rowspan="1" colspan="1"><p>27/11/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>114</p></td><td rowspan="1" colspan="1"><p>23/03/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>444</p></td><td rowspan="1" colspan="1"><p>13/12/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>671</p></td><td rowspan="1" colspan="1"><p>20/12/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>01/07/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>17/04/1995</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>24/02/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>181</p></td><td rowspan="1" colspan="1"><p>26/07/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>206</p></td><td rowspan="1" colspan="1"><p>08/07/1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>243</p></td><td rowspan="1" colspan="1"><p>26/11/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>244</p></td><td rowspan="1" colspan="1"><p>26/11/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>261</p></td><td rowspan="1" colspan="1"><p>03/12/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>410</p></td><td rowspan="1" colspan="1"><p>27/11/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>583</p></td><td rowspan="1" colspan="1"><p>04/12/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3.407</p></td><td rowspan="1" colspan="1"><p>02/12/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>2.371</p></td><td rowspan="1" colspan="1"><p>14/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Norma Operacional</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>28/01/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Norma Operacional</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>05/12/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>773</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>739</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>723</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>710</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>698</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>689</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>678</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>677</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>672</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>637</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>636</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>626</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>622</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>619</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>616</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>609</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>607</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>560</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>555</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>554</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>538</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>532</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>471</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>461</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>390</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>382</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>376</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>357</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>339</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>321</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>304</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>303</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>302</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>299</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>276</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>234</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>197</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>158</p></td><td rowspan="1" colspan="1"><p>2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>154</p></td><td rowspan="1" colspan="1"><p>2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>108</p></td><td rowspan="1" colspan="1"><p>2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>92</p></td><td rowspan="1" colspan="1"><p>1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr></table>
+| TIPO DE ATO | NÚMERO DO ATO | DATA DE PUBLICAÇÃO DO ATO |
+| --- | --- | --- |
+| Portaria | 594 | 02/03/2020 |
+| Portaria | 471 | 13/02/2020 |
+| Portaria | 5176 | 23/12/2019 |
+| Portaria | 24 | 21/01/2014 |
+| Portaria | 3 | 25/05/2018 |
+| Portaria | 6 | 05/05/2018 |
+| Portaria | 24 | 04/01/2012 |
+| Portaria | 48 | 26/03/2013 |
+| Portaria | 163 | 24/11/2011 |
+| Portaria | 47 | 04/09/2012 |
+| Portaria | 139 | 21/11/2012 |
+| Portaria | 159 | 28/12/2012 |
+| Portaria | 78 | 31/03/2014 |
+| Portaria | 18 | 23/01/2012 |
+| Portaria | 24 | 04/01/2012 |
+| Instrução Normativa | 1 | 11/05/2017 |
+| Portaria | 409 | 27/11/2014 |
+| Portaria | 114 | 23/03/2016 |
+| Portaria | 444 | 13/12/1999 |
+| Portaria | 671 | 20/12/1994 |
+| Portaria | 3 | 01/07/2009 |
+| Portaria | 19 | 17/04/1995 |
+| Portaria | 23 | 24/02/2011 |
+| Portaria | 181 | 26/07/2011 |
+| Portaria | 206 | 08/07/1996 |
+| Portaria | 243 | 26/11/2009 |
+| Portaria | 244 | 26/11/2013 |
+| Portaria | 261 | 03/12/2012 |
+| Portaria | 410 | 27/11/2014 |
+| Portaria | 583 | 04/12/2019 |
+| Portaria | 3.407 | 02/12/2016 |
+| Portaria | 2.371 | 14/07/2017 |
+| Norma Operacional | 1 | 28/01/2016 |
+| Norma Operacional | 2 | 05/12/2016 |
+| Resolução CONTRAN | 773 | 2019 |
+| Resolução CONTRAN | 739 | 2018 |
+| Resolução CONTRAN | 723 | 2018 |
+| Resolução CONTRAN | 710 | 2017 |
+| Resolução CONTRAN | 698 | 2017 |
+| Resolução CONTRAN | 689 | 2017 |
+| Resolução CONTRAN | 678 | 2017 |
+| Resolução CONTRAN | 677 | 2017 |
+| Resolução CONTRAN | 672 | 2017 |
+| Resolução CONTRAN | 637 | 2016 |
+| Resolução CONTRAN | 636 | 2016 |
+| Resolução CONTRAN | 626 | 2016 |
+| Resolução CONTRAN | 622 | 2016 |
+| Resolução CONTRAN | 619 | 2016 |
+| Resolução CONTRAN | 616 | 2016 |
+| Resolução CONTRAN | 609 | 2016 |
+| Resolução CONTRAN | 607 | 2016 |
+| Resolução CONTRAN | 560 | 2015 |
+| Resolução CONTRAN | 555 | 2015 |
+| Resolução CONTRAN | 554 | 2015 |
+| Resolução CONTRAN | 538 | 2015 |
+| Resolução CONTRAN | 532 | 2015 |
+| Resolução CONTRAN | 471 | 2013 |
+| Resolução CONTRAN | 461 | 2013 |
+| Resolução CONTRAN | 390 | 2011 |
+| Resolução CONTRAN | 382 | 2011 |
+| Resolução CONTRAN | 376 | 2011 |
+| Resolução CONTRAN | 357 | 2010 |
+| Resolução CONTRAN | 339 | 2010 |
+| Resolução CONTRAN | 321 | 2009 |
+| Resolução CONTRAN | 304 | 2008 |
+| Resolução CONTRAN | 303 | 2008 |
+| Resolução CONTRAN | 302 | 2008 |
+| Resolução CONTRAN | 299 | 2008 |
+| Resolução CONTRAN | 276 | 2008 |
+| Resolução CONTRAN | 234 | 2007 |
+| Resolução CONTRAN | 197 | 2006 |
+| Resolução CONTRAN | 158 | 2004 |
+| Resolução CONTRAN | 154 | 2003 |
+| Resolução CONTRAN | 108 | 2000 |
+| Resolução CONTRAN | 92 | 1999 |
+| Resolução CONTRAN | 38 | 1998 |
+| Resolução CONTRAN | 37 | 1998 |
+| Resolução CONTRAN | 31 | 1998 |
+| Resolução CONTRAN | 22 | 1998 |
+| Resolução CONTRAN | 21 | 1998 |
+| Resolução CONTRAN | 4 | 1998 |
 
 ## ANEXO III — 3ª ETAPA (31/05/2021)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>TIPO DE ATO</p></td><td rowspan="1" colspan="1"><p>NÚMERO DO ATO</p></td><td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO DO ATO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>524</p></td><td rowspan="1" colspan="1"><p>31/07/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>143</p></td><td rowspan="1" colspan="1"><p>27/05/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>21/08/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>18/02/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>407</p></td><td rowspan="1" colspan="1"><p>28/03/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>23/01/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>228</p></td><td rowspan="1" colspan="1"><p>27/11/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>384</p></td><td rowspan="1" colspan="1"><p>15/05/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>02/11/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>04/01/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>244</p></td><td rowspan="1" colspan="1"><p>08/07/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>25/11/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>775</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>772</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>767</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>757</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>750</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>749</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>747</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>742</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>737</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>736</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>734</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>731</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>727</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>724</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>720</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>718</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>717</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>715</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>714</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>713</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>712</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>711</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>707</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>701</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>697</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>691</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>686</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>684</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>680</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>679</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>673</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>671</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>670</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>668</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>661</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>660</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>651</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>650</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>643</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>639</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>638</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>624</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>623</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>618</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>613</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>611</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>602</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>598</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>595</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>591</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>587</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>582</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>580</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>578</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>574</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>569</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>564</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>563</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>557</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>547</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>545</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>544</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>541</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>527</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>525</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>520</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>500</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>498</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>496</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>492</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>491</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>482</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>474</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>469</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>453</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>425</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>424</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>414</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>406</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>402</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>400</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>391</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>386</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>385</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>378</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>372</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>360</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>356</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>354</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>352</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>349</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>346</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>342</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>334</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>324</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>310</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>309</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>306</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>300</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>293</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>286</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>278</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>277</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>275</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>273</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>269</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>254</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>253</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>246</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>241</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>238</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>231</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>224</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>217</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>209</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>196</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>182</p></td><td rowspan="1" colspan="1"><p>2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>179</p></td><td rowspan="1" colspan="1"><p>2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>142</p></td><td rowspan="1" colspan="1"><p>2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>129</p></td><td rowspan="1" colspan="1"><p>2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>127</p></td><td rowspan="1" colspan="1"><p>2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>121</p></td><td rowspan="1" colspan="1"><p>2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>113</p></td><td rowspan="1" colspan="1"><p>2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>88</p></td><td rowspan="1" colspan="1"><p>1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr></table>
+| TIPO DE ATO | NÚMERO DO ATO | DATA DE PUBLICAÇÃO DO ATO |
+| --- | --- | --- |
+| Portaria | 524 | 31/07/2019 |
+| Portaria | 143 | 27/05/2008 |
+| Portaria | 3 | 21/08/2017 |
+| Portaria | 1 | 18/02/2016 |
+| Portaria | 407 | 28/03/2005 |
+| Portaria | 3 | 23/01/2017 |
+| Portaria | 228 | 27/11/2013 |
+| Portaria | 384 | 15/05/2018 |
+| Portaria | 24 | 02/11/2015 |
+| Portaria | 5 | 04/01/2017 |
+| Portaria | 244 | 08/07/2013 |
+| Portaria | 2 | 25/11/2019 |
+| Resolução CONTRAN | 775 | 2019 |
+| Resolução CONTRAN | 772 | 2019 |
+| Resolução CONTRAN | 767 | 2018 |
+| Resolução CONTRAN | 757 | 2018 |
+| Resolução CONTRAN | 750 | 2018 |
+| Resolução CONTRAN | 749 | 2018 |
+| Resolução CONTRAN | 747 | 2018 |
+| Resolução CONTRAN | 742 | 2018 |
+| Resolução CONTRAN | 737 | 2018 |
+| Resolução CONTRAN | 736 | 2018 |
+| Resolução CONTRAN | 734 | 2018 |
+| Resolução CONTRAN | 731 | 2018 |
+| Resolução CONTRAN | 727 | 2018 |
+| Resolução CONTRAN | 724 | 2018 |
+| Resolução CONTRAN | 720 | 2017 |
+| Resolução CONTRAN | 718 | 2017 |
+| Resolução CONTRAN | 717 | 2017 |
+| Resolução CONTRAN | 715 | 2017 |
+| Resolução CONTRAN | 714 | 2017 |
+| Resolução CONTRAN | 713 | 2017 |
+| Resolução CONTRAN | 712 | 2017 |
+| Resolução CONTRAN | 711 | 2017 |
+| Resolução CONTRAN | 707 | 2017 |
+| Resolução CONTRAN | 701 | 2017 |
+| Resolução CONTRAN | 697 | 2017 |
+| Resolução CONTRAN | 691 | 2017 |
+| Resolução CONTRAN | 686 | 2017 |
+| Resolução CONTRAN | 684 | 2017 |
+| Resolução CONTRAN | 680 | 2017 |
+| Resolução CONTRAN | 679 | 2017 |
+| Resolução CONTRAN | 673 | 2017 |
+| Resolução CONTRAN | 671 | 2017 |
+| Resolução CONTRAN | 670 | 2017 |
+| Resolução CONTRAN | 668 | 2017 |
+| Resolução CONTRAN | 661 | 2017 |
+| Resolução CONTRAN | 660 | 2017 |
+| Resolução CONTRAN | 651 | 2017 |
+| Resolução CONTRAN | 650 | 2017 |
+| Resolução CONTRAN | 643 | 2016 |
+| Resolução CONTRAN | 639 | 2016 |
+| Resolução CONTRAN | 638 | 2016 |
+| Resolução CONTRAN | 624 | 2016 |
+| Resolução CONTRAN | 623 | 2016 |
+| Resolução CONTRAN | 618 | 2016 |
+| Resolução CONTRAN | 613 | 2016 |
+| Resolução CONTRAN | 611 | 2016 |
+| Resolução CONTRAN | 602 | 2016 |
+| Resolução CONTRAN | 598 | 2016 |
+| Resolução CONTRAN | 595 | 2016 |
+| Resolução CONTRAN | 591 | 2016 |
+| Resolução CONTRAN | 587 | 2016 |
+| Resolução CONTRAN | 582 | 2016 |
+| Resolução CONTRAN | 580 | 2016 |
+| Resolução CONTRAN | 578 | 2016 |
+| Resolução CONTRAN | 574 | 2015 |
+| Resolução CONTRAN | 569 | 2015 |
+| Resolução CONTRAN | 564 | 2015 |
+| Resolução CONTRAN | 563 | 2015 |
+| Resolução CONTRAN | 557 | 2015 |
+| Resolução CONTRAN | 547 | 2015 |
+| Resolução CONTRAN | 545 | 2015 |
+| Resolução CONTRAN | 544 | 2015 |
+| Resolução CONTRAN | 541 | 2015 |
+| Resolução CONTRAN | 527 | 2015 |
+| Resolução CONTRAN | 525 | 2015 |
+| Resolução CONTRAN | 520 | 2015 |
+| Resolução CONTRAN | 500 | 2014 |
+| Resolução CONTRAN | 498 | 2014 |
+| Resolução CONTRAN | 496 | 2014 |
+| Resolução CONTRAN | 492 | 2014 |
+| Resolução CONTRAN | 491 | 2014 |
+| Resolução CONTRAN | 482 | 2014 |
+| Resolução CONTRAN | 474 | 2014 |
+| Resolução CONTRAN | 469 | 2013 |
+| Resolução CONTRAN | 453 | 2013 |
+| Resolução CONTRAN | 425 | 2012 |
+| Resolução CONTRAN | 424 | 2012 |
+| Resolução CONTRAN | 414 | 2012 |
+| Resolução CONTRAN | 406 | 2012 |
+| Resolução CONTRAN | 402 | 2012 |
+| Resolução CONTRAN | 400 | 2012 |
+| Resolução CONTRAN | 391 | 2011 |
+| Resolução CONTRAN | 386 | 2011 |
+| Resolução CONTRAN | 385 | 2011 |
+| Resolução CONTRAN | 378 | 2011 |
+| Resolução CONTRAN | 372 | 2011 |
+| Resolução CONTRAN | 360 | 2010 |
+| Resolução CONTRAN | 356 | 2010 |
+| Resolução CONTRAN | 354 | 2010 |
+| Resolução CONTRAN | 352 | 2010 |
+| Resolução CONTRAN | 349 | 2010 |
+| Resolução CONTRAN | 346 | 2010 |
+| Resolução CONTRAN | 342 | 2010 |
+| Resolução CONTRAN | 334 | 2009 |
+| Resolução CONTRAN | 324 | 2009 |
+| Resolução CONTRAN | 310 | 2009 |
+| Resolução CONTRAN | 309 | 2009 |
+| Resolução CONTRAN | 306 | 2009 |
+| Resolução CONTRAN | 300 | 2008 |
+| Resolução CONTRAN | 293 | 2008 |
+| Resolução CONTRAN | 286 | 2008 |
+| Resolução CONTRAN | 278 | 2008 |
+| Resolução CONTRAN | 277 | 2008 |
+| Resolução CONTRAN | 275 | 2008 |
+| Resolução CONTRAN | 273 | 2008 |
+| Resolução CONTRAN | 269 | 2008 |
+| Resolução CONTRAN | 254 | 2007 |
+| Resolução CONTRAN | 253 | 2007 |
+| Resolução CONTRAN | 246 | 2007 |
+| Resolução CONTRAN | 241 | 2007 |
+| Resolução CONTRAN | 238 | 2007 |
+| Resolução CONTRAN | 231 | 2007 |
+| Resolução CONTRAN | 224 | 2007 |
+| Resolução CONTRAN | 217 | 2006 |
+| Resolução CONTRAN | 209 | 2006 |
+| Resolução CONTRAN | 196 | 2006 |
+| Resolução CONTRAN | 182 | 2005 |
+| Resolução CONTRAN | 179 | 2005 |
+| Resolução CONTRAN | 142 | 2003 |
+| Resolução CONTRAN | 129 | 2001 |
+| Resolução CONTRAN | 127 | 2001 |
+| Resolução CONTRAN | 121 | 2001 |
+| Resolução CONTRAN | 113 | 2000 |
+| Resolução CONTRAN | 88 | 1999 |
+| Resolução CONTRAN | 69 | 1998 |
+| Resolução CONTRAN | 66 | 1998 |
+| Resolução CONTRAN | 32 | 1998 |
+| Resolução CONTRAN | 27 | 1998 |
+| Resolução CONTRAN | 26 | 1998 |
 
-<table><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>827</p></td><td rowspan="1" colspan="1"><p>1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>793</p></td><td rowspan="1" colspan="1"><p>1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>790</p></td><td rowspan="1" colspan="1"><p>1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>714</p></td><td rowspan="1" colspan="1"><p>1988</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>594</p></td><td rowspan="1" colspan="1"><p>1982</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>580</p></td><td rowspan="1" colspan="1"><p>1981</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>569</p></td><td rowspan="1" colspan="1"><p>1980</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>507</p></td><td rowspan="1" colspan="1"><p>1976</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>466</p></td><td rowspan="1" colspan="1"><p>1974</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>383</p></td><td rowspan="1" colspan="1"><p>1967</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/1986</p></td><td rowspan="1" colspan="1"><p>6/3/1986</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/1988</p></td><td rowspan="1" colspan="1"><p>28/3/1988</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>26/1991</p></td><td rowspan="1" colspan="1"><p>18/6/1991</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>08/1993</p></td><td rowspan="1" colspan="1"><p>17/3/1993</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>28/1993</p></td><td rowspan="1" colspan="1"><p>28/3/1993</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>31/1993</p></td><td rowspan="1" colspan="1"><p>9/6/1993</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>32/1993</p></td><td rowspan="1" colspan="1"><p>8/6/1993</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/1994</p></td><td rowspan="1" colspan="1"><p>28/1/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/1994</p></td><td rowspan="1" colspan="1"><p>28/1/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>29/1994</p></td><td rowspan="1" colspan="1"><p>4/7/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>45/1994</p></td><td rowspan="1" colspan="1"><p>12/12/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>46/1994</p></td><td rowspan="1" colspan="1"><p>12/12/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/1996</p></td><td rowspan="1" colspan="1"><p>9/1/1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/1996</p></td><td rowspan="1" colspan="1"><p>9/1/1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/1996</p></td><td rowspan="1" colspan="1"><p>9/1/1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/1998</p></td><td rowspan="1" colspan="1"><p>5/2/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>11/1998</p></td><td rowspan="1" colspan="1"><p>3/9/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>12/1998</p></td><td rowspan="1" colspan="1"><p>9/9/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/1999</p></td><td rowspan="1" colspan="1"><p>7/1/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>05/1999</p></td><td rowspan="1" colspan="1"><p>21/1/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>28/1999</p></td><td rowspan="1" colspan="1"><p>8/3/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47/1999</p></td><td rowspan="1" colspan="1"><p>18/3/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>58/2000</p></td><td rowspan="1" colspan="1"><p>28/8/2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>59/2000</p></td><td rowspan="1" colspan="1"><p>15/9/2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>28/2001</p></td><td rowspan="1" colspan="1"><p>30/05/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>29/2001</p></td><td rowspan="1" colspan="1"><p>30/5/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>57/2001</p></td><td rowspan="1" colspan="1"><p>20/12/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>59/2002</p></td><td rowspan="1" colspan="1"><p>21/11/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>65/2002</p></td><td rowspan="1" colspan="1"><p>27/12/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>66/2002</p></td><td rowspan="1" colspan="1"><p>27/12/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>10/2003</p></td><td rowspan="1" colspan="1"><p>27/08/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/2004</p></td><td rowspan="1" colspan="1"><p>11/03/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>15/2004</p></td><td rowspan="1" colspan="1"><p>19/08/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>25/2004</p></td><td rowspan="1" colspan="1"><p>17/11/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>15/2005</p></td><td rowspan="1" colspan="1"><p>31/05/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>20/2005</p></td><td rowspan="1" colspan="1"><p>24/06/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>26/2005</p></td><td rowspan="1" colspan="1"><p>29/06/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>15/2006</p></td><td rowspan="1" colspan="1"><p>02/03/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24/2006</p></td><td rowspan="1" colspan="1"><p>31/03/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>25/2006</p></td><td rowspan="1" colspan="1"><p>31/03/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47/2006</p></td><td rowspan="1" colspan="1"><p>06/06/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>68/2006</p></td><td rowspan="1" colspan="1"><p>01/08/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>82/2006</p></td><td rowspan="1" colspan="1"><p>16/11/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/2007</p></td><td rowspan="1" colspan="1"><p>19/01/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24/2007</p></td><td rowspan="1" colspan="1"><p>15/05/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>29/2007</p></td><td rowspan="1" colspan="1"><p>30/05/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>30/2007</p></td><td rowspan="1" colspan="1"><p>01/06/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>11/2008</p></td><td rowspan="1" colspan="1"><p>19/02/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>58/2008</p></td><td rowspan="1" colspan="1"><p>30/06/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>72/2008</p></td><td rowspan="1" colspan="1"><p>29/07/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>74/2008</p></td><td rowspan="1" colspan="1"><p>28/08/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>88/2008</p></td><td rowspan="1" colspan="1"><p>18/09/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>101/2008</p></td><td rowspan="1" colspan="1"><p>29/10/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>147/2009</p></td><td rowspan="1" colspan="1"><p>02/06/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>251/2009</p></td><td rowspan="1" colspan="1"><p>21/07/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>60/2010</p></td><td rowspan="1" colspan="1"><p>25/01/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>227/2010</p></td><td rowspan="1" colspan="1"><p>30/03/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>393/2010</p></td><td rowspan="1" colspan="1"><p>05/07/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>470/2010</p></td><td rowspan="1" colspan="1"><p>03/08/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>712/2010</p></td><td rowspan="1" colspan="1"><p>30/09/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1279/2010</p></td><td rowspan="1" colspan="1"><p>23/12/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>281/2011</p></td><td rowspan="1" colspan="1"><p>17/03/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>407/2011</p></td><td rowspan="1" colspan="1"><p>27/04/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>429/2011</p></td><td rowspan="1" colspan="1"><p>02/05/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>494/2011</p></td><td rowspan="1" colspan="1"><p>02/06/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>558/2011</p></td><td rowspan="1" colspan="1"><p>22/06/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>570/2011</p></td><td rowspan="1" colspan="1"><p>27/06/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>571/2011</p></td><td rowspan="1" colspan="1"><p>27/06/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>604/2011</p></td><td rowspan="1" colspan="1"><p>12/07/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>641/2011</p></td><td rowspan="1" colspan="1"><p>03/08/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>697/2011</p></td><td rowspan="1" colspan="1"><p>29/08/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>808/2011</p></td><td rowspan="1" colspan="1"><p>11/10/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>862/2011</p></td><td rowspan="1" colspan="1"><p>24/10/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>984/2011</p></td><td rowspan="1" colspan="1"><p>24/11/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>320/2012</p></td><td rowspan="1" colspan="1"><p>21/06/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>322/2012</p></td><td rowspan="1" colspan="1"><p>27/06/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>437/2012</p></td><td rowspan="1" colspan="1"><p>14/08/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>513/2012</p></td><td rowspan="1" colspan="1"><p>17/10/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>538/2012</p></td><td rowspan="1" colspan="1"><p>08/11/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>53/2013</p></td><td rowspan="1" colspan="1"><p>13/02/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>150/2013</p></td><td rowspan="1" colspan="1"><p>19/06/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>167/2013</p></td><td rowspan="1" colspan="1"><p>07/08/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>168/2013</p></td><td rowspan="1" colspan="1"><p>07/08/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>172/2013</p></td><td rowspan="1" colspan="1"><p>13/08/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>231/2013</p></td><td rowspan="1" colspan="1"><p>03/12/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>18/2014</p></td><td rowspan="1" colspan="1"><p>30/01/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>99/2014</p></td><td rowspan="1" colspan="1"><p>10/07/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>130/2014</p></td><td rowspan="1" colspan="1"><p>25/08/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>153/2014</p></td><td rowspan="1" colspan="1"><p>15/09/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>160/2014</p></td><td rowspan="1" colspan="1"><p>17/09/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>180/2014</p></td><td rowspan="1" colspan="1"><p>01/10/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>238/2014</p></td><td rowspan="1" colspan="1"><p>31/12/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>06/2015</p></td><td rowspan="1" colspan="1"><p>28/01/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>70/2015</p></td><td rowspan="1" colspan="1"><p>30/06/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>95/2015</p></td><td rowspan="1" colspan="1"><p>28/07/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>117/2015</p></td><td rowspan="1" colspan="1"><p>14/08/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>242/2015</p></td><td rowspan="1" colspan="1"><p>03/12/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>270/2015</p></td><td rowspan="1" colspan="1"><p>30/12/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>15/2016</p></td><td rowspan="1" colspan="1"><p>18/01/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>45/2016</p></td><td rowspan="1" colspan="1"><p>01/03/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>55/2016</p></td><td rowspan="1" colspan="1"><p>11/03/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>132/2016</p></td><td rowspan="1" colspan="1"><p>30/06/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>135/2016</p></td><td rowspan="1" colspan="1"><p>15/07/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>246/2016</p></td><td rowspan="1" colspan="1"><p>21/12/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/2017</p></td><td rowspan="1" colspan="1"><p>02/01/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>49/2017</p></td><td rowspan="1" colspan="1"><p>03/04/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>72/2017</p></td><td rowspan="1" colspan="1"><p>12/05/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>123/2017</p></td><td rowspan="1" colspan="1"><p>16/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>139/2017</p></td><td rowspan="1" colspan="1"><p>29/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>176/2017</p></td><td rowspan="1" colspan="1"><p>09/08/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>178/2017</p></td><td rowspan="1" colspan="1"><p>21/08/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>181/2017</p></td><td rowspan="1" colspan="1"><p>16/08/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>183/2017</p></td><td rowspan="1" colspan="1"><p>17/08/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>184/2017</p></td><td rowspan="1" colspan="1"><p>17/08/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>219/2017</p></td><td rowspan="1" colspan="1"><p>09/10/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>248/2017</p></td><td rowspan="1" colspan="1"><p>16/11/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>266/2017</p></td><td rowspan="1" colspan="1"><p>07/12/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/2018</p></td><td rowspan="1" colspan="1"><p>30/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>02/2018</p></td><td rowspan="1" colspan="1"><p>08/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/2018</p></td><td rowspan="1" colspan="1"><p>10/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>53/2018</p></td><td rowspan="1" colspan="1"><p>23/03/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>66/2018</p></td><td rowspan="1" colspan="1"><p>02/04/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>85/2018</p></td><td rowspan="1" colspan="1"><p>09/05/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>91/2018</p></td><td rowspan="1" colspan="1"><p>17/05/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>149/2018</p></td><td rowspan="1" colspan="1"><p>12/07/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>215/2018</p></td><td rowspan="1" colspan="1"><p>06/08/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>489/2018</p></td><td rowspan="1" colspan="1"><p>05/09/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>573/2018</p></td><td rowspan="1" colspan="1"><p>17/09/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>760/2018</p></td><td rowspan="1" colspan="1"><p>25/10/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>788/2018</p></td><td rowspan="1" colspan="1"><p>29/10/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1515/2018</p></td><td rowspan="1" colspan="1"><p>18/12/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>4312/2019</p></td><td rowspan="1" colspan="1"><p>04/10/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>4934/2019</p></td><td rowspan="1" colspan="1"><p>21/11/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>395/2020</p></td><td rowspan="1" colspan="1"><p>06/02/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>892/2020</p></td><td rowspan="1" colspan="1"><p>15/4/2020</p></td></tr></table>
+| Resolução CONTRAN | 19 | 1998 |
+| --- | --- | --- |
+| Resolução CONTRAN | 11 | 1998 |
+| Resolução CONTRAN | 827 | 1996 |
+| Resolução CONTRAN | 793 | 1994 |
+| Resolução CONTRAN | 790 | 1994 |
+| Resolução CONTRAN | 714 | 1988 |
+| Resolução CONTRAN | 594 | 1982 |
+| Resolução CONTRAN | 580 | 1981 |
+| Resolução CONTRAN | 569 | 1980 |
+| Resolução CONTRAN | 507 | 1976 |
+| Resolução CONTRAN | 466 | 1974 |
+| Resolução CONTRAN | 383 | 1967 |
+| Portaria | 03/1986 | 6/3/1986 |
+| Portaria | 02/1988 | 28/3/1988 |
+| Portaria | 26/1991 | 18/6/1991 |
+| Portaria | 08/1993 | 17/3/1993 |
+| Portaria | 28/1993 | 28/3/1993 |
+| Portaria | 31/1993 | 9/6/1993 |
+| Portaria | 32/1993 | 8/6/1993 |
+| Portaria | 02/1994 | 28/1/1994 |
+| Portaria | 03/1994 | 28/1/1994 |
+| Portaria | 29/1994 | 4/7/1994 |
+| Portaria | 45/1994 | 12/12/1994 |
+| Portaria | 46/1994 | 12/12/1994 |
+| Portaria | 01/1996 | 9/1/1996 |
+| Portaria | 02/1996 | 9/1/1996 |
+| Portaria | 03/1996 | 9/1/1996 |
+| Portaria | 02/1998 | 5/2/1998 |
+| Portaria | 11/1998 | 3/9/1998 |
+| Portaria | 12/1998 | 9/9/1998 |
+| Portaria | 02/1999 | 7/1/1999 |
+| Portaria | 05/1999 | 21/1/1999 |
+| Portaria | 28/1999 | 8/3/1999 |
+| Portaria | 47/1999 | 18/3/1999 |
+| Portaria | 58/2000 | 28/8/2000 |
+| Portaria | 59/2000 | 15/9/2000 |
+| Portaria | 28/2001 | 30/05/2001 |
+| Portaria | 29/2001 | 30/5/2001 |
+| Portaria | 57/2001 | 20/12/2001 |
+| Portaria | 59/2002 | 21/11/2002 |
+| Portaria | 65/2002 | 27/12/2002 |
+| Portaria | 66/2002 | 27/12/2002 |
+| Portaria | 10/2003 | 27/08/2003 |
+| Portaria | 03/2004 | 11/03/2004 |
+| Portaria | 15/2004 | 19/08/2004 |
+| Portaria | 25/2004 | 17/11/2004 |
+| Portaria | 15/2005 | 31/05/2005 |
+| Portaria | 20/2005 | 24/06/2005 |
+| Portaria | 26/2005 | 29/06/2005 |
+| Portaria | 15/2006 | 02/03/2006 |
+| Portaria | 24/2006 | 31/03/2006 |
+| Portaria | 25/2006 | 31/03/2006 |
+| Portaria | 47/2006 | 06/06/2006 |
+| Portaria | 68/2006 | 01/08/2006 |
+| Portaria | 82/2006 | 16/11/2006 |
+| Portaria | 02/2007 | 19/01/2007 |
+| Portaria | 24/2007 | 15/05/2007 |
+| Portaria | 29/2007 | 30/05/2007 |
+| Portaria | 30/2007 | 01/06/2007 |
+| Portaria | 11/2008 | 19/02/2008 |
+| Portaria | 58/2008 | 30/06/2008 |
+| Portaria | 72/2008 | 29/07/2008 |
+| Portaria | 74/2008 | 28/08/2008 |
+| Portaria | 88/2008 | 18/09/2008 |
+| Portaria | 101/2008 | 29/10/2008 |
+| Portaria | 147/2009 | 02/06/2009 |
+| Portaria | 251/2009 | 21/07/2009 |
+| Portaria | 60/2010 | 25/01/2010 |
+| Portaria | 227/2010 | 30/03/2010 |
+| Portaria | 393/2010 | 05/07/2010 |
+| Portaria | 470/2010 | 03/08/2010 |
+| Portaria | 712/2010 | 30/09/2010 |
+| Portaria | 1279/2010 | 23/12/2010 |
+| Portaria | 281/2011 | 17/03/2011 |
+| Portaria | 407/2011 | 27/04/2011 |
+| Portaria | 429/2011 | 02/05/2011 |
+| Portaria | 494/2011 | 02/06/2011 |
+| Portaria | 558/2011 | 22/06/2011 |
+| Portaria | 570/2011 | 27/06/2011 |
+| Portaria | 571/2011 | 27/06/2011 |
+| Portaria | 604/2011 | 12/07/2011 |
+| Portaria | 641/2011 | 03/08/2011 |
+| Portaria | 697/2011 | 29/08/2011 |
+| Portaria | 808/2011 | 11/10/2011 |
+| Portaria | 862/2011 | 24/10/2011 |
+| Portaria | 984/2011 | 24/11/2011 |
+| Portaria | 320/2012 | 21/06/2012 |
+| Portaria | 322/2012 | 27/06/2012 |
+| Portaria | 437/2012 | 14/08/2012 |
+| Portaria | 513/2012 | 17/10/2012 |
+| Portaria | 538/2012 | 08/11/2012 |
+| Portaria | 53/2013 | 13/02/2013 |
+| Portaria | 150/2013 | 19/06/2013 |
+| Portaria | 167/2013 | 07/08/2013 |
+| Portaria | 168/2013 | 07/08/2013 |
+| Portaria | 172/2013 | 13/08/2013 |
+| Portaria | 231/2013 | 03/12/2013 |
+| Portaria | 18/2014 | 30/01/2014 |
+| Portaria | 99/2014 | 10/07/2014 |
+| Portaria | 130/2014 | 25/08/2014 |
+| Portaria | 153/2014 | 15/09/2014 |
+| Portaria | 160/2014 | 17/09/2014 |
+| Portaria | 180/2014 | 01/10/2014 |
+| Portaria | 238/2014 | 31/12/2014 |
+| Portaria | 06/2015 | 28/01/2015 |
+| Portaria | 70/2015 | 30/06/2015 |
+| Portaria | 95/2015 | 28/07/2015 |
+| Portaria | 117/2015 | 14/08/2015 |
+| Portaria | 242/2015 | 03/12/2015 |
+| Portaria | 270/2015 | 30/12/2015 |
+| Portaria | 15/2016 | 18/01/2016 |
+| Portaria | 45/2016 | 01/03/2016 |
+| Portaria | 55/2016 | 11/03/2016 |
+| Portaria | 132/2016 | 30/06/2016 |
+| Portaria | 135/2016 | 15/07/2016 |
+| Portaria | 246/2016 | 21/12/2016 |
+| Portaria | 01/2017 | 02/01/2017 |
+| Portaria | 49/2017 | 03/04/2017 |
+| Portaria | 72/2017 | 12/05/2017 |
+| Portaria | 123/2017 | 16/06/2017 |
+| Portaria | 139/2017 | 29/06/2017 |
+| Portaria | 176/2017 | 09/08/2017 |
+| Portaria | 178/2017 | 21/08/2017 |
+| Portaria | 181/2017 | 16/08/2017 |
+| Portaria | 183/2017 | 17/08/2017 |
+| Portaria | 184/2017 | 17/08/2017 |
+| Portaria | 219/2017 | 09/10/2017 |
+| Portaria | 248/2017 | 16/11/2017 |
+| Portaria | 266/2017 | 07/12/2017 |
+| Portaria | 01/2018 | 30/01/2018 |
+| Portaria | 02/2018 | 08/01/2018 |
+| Portaria | 03/2018 | 10/01/2018 |
+| Portaria | 53/2018 | 23/03/2018 |
+| Portaria | 66/2018 | 02/04/2018 |
+| Portaria | 85/2018 | 09/05/2018 |
+| Portaria | 91/2018 | 17/05/2018 |
+| Portaria | 149/2018 | 12/07/2018 |
+| Portaria | 215/2018 | 06/08/2018 |
+| Portaria | 489/2018 | 05/09/2018 |
+| Portaria | 573/2018 | 17/09/2018 |
+| Portaria | 760/2018 | 25/10/2018 |
+| Portaria | 788/2018 | 29/10/2018 |
+| Portaria | 1515/2018 | 18/12/2018 |
+| Portaria | 4312/2019 | 04/10/2019 |
+| Portaria | 4934/2019 | 21/11/2019 |
+| Portaria | 395/2020 | 06/02/2020 |
+| Portaria | 892/2020 | 15/4/2020 |
 
 ## ANEXO IV — 4ª ETAPA (31/08/2021)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>TIPO DE ATO</p></td><td rowspan="1" colspan="1"><p>NÚMERO DO ATO</p></td><td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO DO ATO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>478</p></td><td rowspan="1" colspan="1"><p>08/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>766</p></td><td rowspan="1" colspan="1"><p>16/12/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>893</p></td><td rowspan="1" colspan="1"><p>09/09/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>274</p></td><td rowspan="1" colspan="1"><p>19/12/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>2787</p></td><td rowspan="1" colspan="1"><p>24/06/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>116</p></td><td rowspan="1" colspan="1"><p>30/04/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>12/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>135</p></td><td rowspan="1" colspan="1"><p>31/12/2016.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>577</p></td><td rowspan="1" colspan="1"><p>08/11/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>003</p></td><td rowspan="1" colspan="1"><p>10/04/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>780</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>765</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>763</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>762</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>760</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>759</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>756</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>755</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>753</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>752</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>751</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>740</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>721</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>716</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>676</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>675</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>674</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>666</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>664</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>646</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>645</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>644</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>641</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>631</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>629</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>606</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>605</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>596</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>593</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>589</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>570</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>567</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>552</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>535</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>514</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>508</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>506</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>505</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>504</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>499</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>466</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>463</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>452</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>451</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>441</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>416</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>395</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>380</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>379</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>359</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>280</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>268</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>255</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>247</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>192</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>187</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>134</p></td><td rowspan="1" colspan="1"><p>2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>133</p></td><td rowspan="1" colspan="1"><p>2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>130</p></td><td rowspan="1" colspan="1"><p>2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>802</p></td><td rowspan="1" colspan="1"><p>1995</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>779</p></td><td rowspan="1" colspan="1"><p>1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>729</p></td><td rowspan="1" colspan="1"><p>1989</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>721</p></td><td rowspan="1" colspan="1"><p>1988</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>664</p></td><td rowspan="1" colspan="1"><p>1986</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>521</p></td><td rowspan="1" colspan="1"><p>1977</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>501</p></td><td rowspan="1" colspan="1"><p>1976</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>486</p></td><td rowspan="1" colspan="1"><p>1975</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>463</p></td><td rowspan="1" colspan="1"><p>1973</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>04/1986</p></td><td rowspan="1" colspan="1"><p>6/3/1986</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>07/1986</p></td><td rowspan="1" colspan="1"><p>24/6/1986</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>08/1986</p></td><td rowspan="1" colspan="1"><p>24/6/1986</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>04/1987</p></td><td rowspan="1" colspan="1"><p>15/5/1987</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/1989</p></td><td rowspan="1" colspan="1"><p>26/1/1989</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/1989</p></td><td rowspan="1" colspan="1"><p>4/9/1989</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>19/1991</p></td><td rowspan="1" colspan="1"><p>6/6/1991</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/1994</p></td><td rowspan="1" colspan="1"><p>10/1/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>08/1996</p></td><td rowspan="1" colspan="1"><p>15/2/1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>28/1996</p></td><td rowspan="1" colspan="1"><p>30/12/1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>18/1997</p></td><td rowspan="1" colspan="1"><p>23/10/1997</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/1998</p></td><td rowspan="1" colspan="1"><p>8/6/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>04/1998</p></td><td rowspan="1" colspan="1"><p>10/7/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>13/1998</p></td><td rowspan="1" colspan="1"><p>25/9/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47/1998</p></td><td rowspan="1" colspan="1"><p>29/12/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>48/1998</p></td><td rowspan="1" colspan="1"><p>29/12/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/1999</p></td><td rowspan="1" colspan="1"><p>15/1/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>77/1999</p></td><td rowspan="1" colspan="1"><p>7/5/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>166/1999</p></td><td rowspan="1" colspan="1"><p>4/10/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>203/1999</p></td><td rowspan="1" colspan="1"><p>18/11/1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>16/2000</p></td><td rowspan="1" colspan="1"><p>22/3/2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>17/2000</p></td><td rowspan="1" colspan="1"><p>22/3/2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>07/2001</p></td><td rowspan="1" colspan="1"><p>23/01/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>20/2001</p></td><td rowspan="1" colspan="1"><p>23/03/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>23/2001</p></td><td rowspan="1" colspan="1"><p>03/05/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/2002</p></td><td rowspan="1" colspan="1"><p>21/01/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>19/2002</p></td><td rowspan="1" colspan="1"><p>18/03/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>20/2002</p></td><td rowspan="1" colspan="1"><p>18/03/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>27/2002</p></td><td rowspan="1" colspan="1"><p>07/05/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47/2002</p></td><td rowspan="1" colspan="1"><p>15/08/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>60/2002</p></td><td rowspan="1" colspan="1"><p>26/11/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>14/2003</p></td><td rowspan="1" colspan="1"><p>27/11/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>11/2004</p></td><td rowspan="1" colspan="1"><p>22/07/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>17/2004</p></td><td rowspan="1" colspan="1"><p>27/9/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24/2005</p></td><td rowspan="1" colspan="1"><p>15/07/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>10/2006</p></td><td rowspan="1" colspan="1"><p>06/02/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>11/2006</p></td><td rowspan="1" colspan="1"><p>10/02/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>30/2006</p></td><td rowspan="1" colspan="1"><p>05/05/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>27/2007</p></td><td rowspan="1" colspan="1"><p>24/05/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47/2007</p></td><td rowspan="1" colspan="1"><p>20/08/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>272/2007</p></td><td rowspan="1" colspan="1"><p>21/12/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>59/2008</p></td><td rowspan="1" colspan="1"><p>30/06/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>60/2008</p></td><td rowspan="1" colspan="1"><p>02/07/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>93/2008</p></td><td rowspan="1" colspan="1"><p>01/10/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>102/2008</p></td><td rowspan="1" colspan="1"><p>31/10/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>127/2008</p></td><td rowspan="1" colspan="1"><p>17/12/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>129/2008</p></td><td rowspan="1" colspan="1"><p>18/12/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>131/2008</p></td><td rowspan="1" colspan="1"><p>23/12/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>63/2009</p></td><td rowspan="1" colspan="1"><p>31/03/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>133/2009</p></td><td rowspan="1" colspan="1"><p>27/05/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>190/2009</p></td><td rowspan="1" colspan="1"><p>29/06/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>253/2009</p></td><td rowspan="1" colspan="1"><p>22/07/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>288/2009</p></td><td rowspan="1" colspan="1"><p>05/08/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>659/2009</p></td><td rowspan="1" colspan="1"><p>16/12/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>660/2009</p></td><td rowspan="1" colspan="1"><p>18/12/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>25/2010</p></td><td rowspan="1" colspan="1"><p>20/01/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>124/2010</p></td><td rowspan="1" colspan="1"><p>19/02/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>279/2010</p></td><td rowspan="1" colspan="1"><p>15/04/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>296/2010</p></td><td rowspan="1" colspan="1"><p>22/04/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>312/2010</p></td><td rowspan="1" colspan="1"><p>27/04/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>313/2010</p></td><td rowspan="1" colspan="1"><p>29/04/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>431/2010</p></td><td rowspan="1" colspan="1"><p>21/07/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>628/2010</p></td><td rowspan="1" colspan="1"><p>03/09/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1164/2010</p></td><td rowspan="1" colspan="1"><p>17/12/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1207/2010</p></td><td rowspan="1" colspan="1"><p>17/12/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1334/2010</p></td><td rowspan="1" colspan="1"><p>30/12/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>46/2011</p></td><td rowspan="1" colspan="1"><p>18/01/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>467/2011</p></td><td rowspan="1" colspan="1"><p>20/05/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>631/2011</p></td><td rowspan="1" colspan="1"><p>02/08/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>902/2011</p></td><td rowspan="1" colspan="1"><p>08/11/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1100/2011</p></td><td rowspan="1" colspan="1"><p>20/12/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1101/2011</p></td><td rowspan="1" colspan="1"><p>20/12/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>85/2012</p></td><td rowspan="1" colspan="1"><p>25/01/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>247/2012</p></td><td rowspan="1" colspan="1"><p>09/05/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>309/2012</p></td><td rowspan="1" colspan="1"><p>15/06/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>514/2012</p></td><td rowspan="1" colspan="1"><p>17/10/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>11/2013</p></td><td rowspan="1" colspan="1"><p>09/01/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>26/2013</p></td><td rowspan="1" colspan="1"><p>25/01/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>27/2013</p></td><td rowspan="1" colspan="1"><p>25/01/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>85/2013</p></td><td rowspan="1" colspan="1"><p>27/03/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>130/2013</p></td><td rowspan="1" colspan="1"><p>07/06/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>166/2013</p></td><td rowspan="1" colspan="1"><p>25/07/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>214/2013</p></td><td rowspan="1" colspan="1"><p>07/11/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>29/2014</p></td><td rowspan="1" colspan="1"><p>24/02/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>66/2014</p></td><td rowspan="1" colspan="1"><p>19/05/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>124/2014</p></td><td rowspan="1" colspan="1"><p>19/08/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>236/2014</p></td><td rowspan="1" colspan="1"><p>29/12/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>47/2015</p></td><td rowspan="1" colspan="1"><p>17/04/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>96/2015</p></td><td rowspan="1" colspan="1"><p>28/07/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>21/2016</p></td><td rowspan="1" colspan="1"><p>02/02/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>64/2016</p></td><td rowspan="1" colspan="1"><p>24/03/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>65/2016</p></td><td rowspan="1" colspan="1"><p>24/03/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>127/2016</p></td><td rowspan="1" colspan="1"><p>21/06/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>197/2016</p></td><td rowspan="1" colspan="1"><p>29/09/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>223/2016</p></td><td rowspan="1" colspan="1"><p>18/11/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>249/2016</p></td><td rowspan="1" colspan="1"><p>29/12/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>27/2017</p></td><td rowspan="1" colspan="1"><p>25/01/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>33/2017</p></td><td rowspan="1" colspan="1"><p>06/02/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>58/2017</p></td><td rowspan="1" colspan="1"><p>27/04/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>59/2017</p></td><td rowspan="1" colspan="1"><p>27/04/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>60/2017</p></td><td rowspan="1" colspan="1"><p>27/04/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>78/2017</p></td><td rowspan="1" colspan="1"><p>17/05/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>86/2017</p></td><td rowspan="1" colspan="1"><p>31/05/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>100/2017</p></td><td rowspan="1" colspan="1"><p>02/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>101/2017</p></td><td rowspan="1" colspan="1"><p>02/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>102/2017</p></td><td rowspan="1" colspan="1"><p>02/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>159/2017</p></td><td rowspan="1" colspan="1"><p>26/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>160/2017</p></td><td rowspan="1" colspan="1"><p>26/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>164/2017</p></td><td rowspan="1" colspan="1"><p>26/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>213/2017</p></td><td rowspan="1" colspan="1"><p>02/10/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>247/2017</p></td><td rowspan="1" colspan="1"><p>16/11/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>265/2017</p></td><td rowspan="1" colspan="1"><p>07/12/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>09/2018</p></td><td rowspan="1" colspan="1"><p>08/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>10/2018</p></td><td rowspan="1" colspan="1"><p>09/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>19/2018</p></td><td rowspan="1" colspan="1"><p>19/02/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>38/2018</p></td><td rowspan="1" colspan="1"><p>28/02/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>49/2018</p></td><td rowspan="1" colspan="1"><p>08/03/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>505/2018</p></td><td rowspan="1" colspan="1"><p>05/09/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1556/2018</p></td><td rowspan="1" colspan="1"><p>18/12/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1097/2019</p></td><td rowspan="1" colspan="1"><p>02/04/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1497/2019</p></td><td rowspan="1" colspan="1"><p>24/04/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>2911/2019</p></td><td rowspan="1" colspan="1"><p>02/07/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3480/2019</p></td><td rowspan="1" colspan="1"><p>02/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3678/2019</p></td><td rowspan="1" colspan="1"><p>19/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3679/2019</p></td><td rowspan="1" colspan="1"><p>19/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>173/2020</p></td><td rowspan="1" colspan="1"><p>20/01/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>374/2020</p></td><td rowspan="1" colspan="1"><p>04/02/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>681/2020</p></td><td rowspan="1" colspan="1"><p>12/03/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>962/2020</p></td><td rowspan="1" colspan="1"><p>5/5/2020</p></td></tr></table>
+| TIPO DE ATO | NÚMERO DO ATO | DATA DE PUBLICAÇÃO DO ATO |
+| --- | --- | --- |
+| Portaria | 478 | 08/06/2017 |
+| Portaria | 766 | 16/12/2002 |
+| Portaria | 893 | 09/09/2003 |
+| Portaria | 274 | 19/12/2007 |
+| Portaria | 2787 | 24/06/2019 |
+| Portaria | 116 | 30/04/2008 |
+| Instrução Normativa | 001 | 12/07/2017 |
+| Portaria | 135 | 31/12/2016. |
+| Portaria | 577 | 08/11/2019 |
+| Portaria | 003 | 10/04/2001 |
+| Resolução CONTRAN | 780 | 2019 |
+| Resolução CONTRAN | 765 | 2018 |
+| Resolução CONTRAN | 763 | 2018 |
+| Resolução CONTRAN | 762 | 2018 |
+| Resolução CONTRAN | 760 | 2018 |
+| Resolução CONTRAN | 759 | 2018 |
+| Resolução CONTRAN | 756 | 2018 |
+| Resolução CONTRAN | 755 | 2018 |
+| Resolução CONTRAN | 753 | 2018 |
+| Resolução CONTRAN | 752 | 2018 |
+| Resolução CONTRAN | 751 | 2018 |
+| Resolução CONTRAN | 740 | 2018 |
+| Resolução CONTRAN | 721 | 2018 |
+| Resolução CONTRAN | 716 | 2017 |
+| Resolução CONTRAN | 676 | 2017 |
+| Resolução CONTRAN | 675 | 2017 |
+| Resolução CONTRAN | 674 | 2017 |
+| Resolução CONTRAN | 666 | 2017 |
+| Resolução CONTRAN | 664 | 2017 |
+| Resolução CONTRAN | 646 | 2016 |
+| Resolução CONTRAN | 645 | 2016 |
+| Resolução CONTRAN | 644 | 2016 |
+| Resolução CONTRAN | 641 | 2016 |
+| Resolução CONTRAN | 631 | 2016 |
+| Resolução CONTRAN | 629 | 2016 |
+| Resolução CONTRAN | 606 | 2016 |
+| Resolução CONTRAN | 605 | 2016 |
+| Resolução CONTRAN | 596 | 2016 |
+| Resolução CONTRAN | 593 | 2016 |
+| Resolução CONTRAN | 589 | 2016 |
+| Resolução CONTRAN | 570 | 2015 |
+| Resolução CONTRAN | 567 | 2015 |
+| Resolução CONTRAN | 552 | 2015 |
+| Resolução CONTRAN | 535 | 2015 |
+| Resolução CONTRAN | 514 | 2014 |
+| Resolução CONTRAN | 508 | 2014 |
+| Resolução CONTRAN | 506 | 2014 |
+| Resolução CONTRAN | 505 | 2014 |
+| Resolução CONTRAN | 504 | 2014 |
+| Resolução CONTRAN | 499 | 2014 |
+| Resolução CONTRAN | 466 | 2013 |
+| Resolução CONTRAN | 463 | 2013 |
+| Resolução CONTRAN | 452 | 2013 |
+| Resolução CONTRAN | 451 | 2013 |
+| Resolução CONTRAN | 441 | 2013 |
+| Resolução CONTRAN | 416 | 2012 |
+| Resolução CONTRAN | 395 | 2011 |
+| Resolução CONTRAN | 380 | 2011 |
+| Resolução CONTRAN | 379 | 2011 |
+| Resolução CONTRAN | 359 | 2010 |
+| Resolução CONTRAN | 280 | 2008 |
+| Resolução CONTRAN | 268 | 2008 |
+| Resolução CONTRAN | 255 | 2007 |
+| Resolução CONTRAN | 247 | 2007 |
+| Resolução CONTRAN | 192 | 2006 |
+| Resolução CONTRAN | 187 | 2006 |
+| Resolução CONTRAN | 134 | 2002 |
+| Resolução CONTRAN | 133 | 2002 |
+| Resolução CONTRAN | 130 | 2002 |
+| Resolução CONTRAN | 61 | 1998 |
+| Resolução CONTRAN | 16 | 1998 |
+| Resolução CONTRAN | 802 | 1995 |
+| Resolução CONTRAN | 779 | 1994 |
+| Resolução CONTRAN | 729 | 1989 |
+| Resolução CONTRAN | 721 | 1988 |
+| Resolução CONTRAN | 664 | 1986 |
+| Resolução CONTRAN | 521 | 1977 |
+| Resolução CONTRAN | 501 | 1976 |
+| Resolução CONTRAN | 486 | 1975 |
+| Resolução CONTRAN | 463 | 1973 |
+| Portaria | 04/1986 | 6/3/1986 |
+| Portaria | 07/1986 | 24/6/1986 |
+| Portaria | 08/1986 | 24/6/1986 |
+| Portaria | 04/1987 | 15/5/1987 |
+| Portaria | 01/1989 | 26/1/1989 |
+| Portaria | 03/1989 | 4/9/1989 |
+| Portaria | 19/1991 | 6/6/1991 |
+| Portaria | 01/1994 | 10/1/1994 |
+| Portaria | 08/1996 | 15/2/1996 |
+| Portaria | 28/1996 | 30/12/1996 |
+| Portaria | 18/1997 | 23/10/1997 |
+| Portaria | 03/1998 | 8/6/1998 |
+| Portaria | 04/1998 | 10/7/1998 |
+| Portaria | 13/1998 | 25/9/1998 |
+| Portaria | 47/1998 | 29/12/1998 |
+| Portaria | 48/1998 | 29/12/1998 |
+| Portaria | 03/1999 | 15/1/1999 |
+| Portaria | 77/1999 | 7/5/1999 |
+| Portaria | 166/1999 | 4/10/1999 |
+| Portaria | 203/1999 | 18/11/1999 |
+| Portaria | 16/2000 | 22/3/2000 |
+| Portaria | 17/2000 | 22/3/2000 |
+| Portaria | 07/2001 | 23/01/2001 |
+| Portaria | 20/2001 | 23/03/2001 |
+| Portaria | 23/2001 | 03/05/2001 |
+| Portaria | 03/2002 | 21/01/2002 |
+| Portaria | 19/2002 | 18/03/2002 |
+| Portaria | 20/2002 | 18/03/2002 |
+| Portaria | 27/2002 | 07/05/2002 |
+| Portaria | 47/2002 | 15/08/2002 |
+| Portaria | 60/2002 | 26/11/2002 |
+| Portaria | 14/2003 | 27/11/2003 |
+| Portaria | 11/2004 | 22/07/2004 |
+| Portaria | 17/2004 | 27/9/2004 |
+| Portaria | 24/2005 | 15/07/2005 |
+| Portaria | 10/2006 | 06/02/2006 |
+| Portaria | 11/2006 | 10/02/2006 |
+| Portaria | 30/2006 | 05/05/2006 |
+| Portaria | 27/2007 | 24/05/2007 |
+| Portaria | 47/2007 | 20/08/2007 |
+| Portaria | 272/2007 | 21/12/2007 |
+| Portaria | 59/2008 | 30/06/2008 |
+| Portaria | 60/2008 | 02/07/2008 |
+| Portaria | 93/2008 | 01/10/2008 |
+| Portaria | 102/2008 | 31/10/2008 |
+| Portaria | 127/2008 | 17/12/2008 |
+| Portaria | 129/2008 | 18/12/2008 |
+| Portaria | 131/2008 | 23/12/2008 |
+| Portaria | 63/2009 | 31/03/2009 |
+| Portaria | 133/2009 | 27/05/2009 |
+| Portaria | 190/2009 | 29/06/2009 |
+| Portaria | 253/2009 | 22/07/2009 |
+| Portaria | 288/2009 | 05/08/2009 |
+| Portaria | 659/2009 | 16/12/2009 |
+| Portaria | 660/2009 | 18/12/2009 |
+| Portaria | 25/2010 | 20/01/2010 |
+| Portaria | 124/2010 | 19/02/2010 |
+| Portaria | 279/2010 | 15/04/2010 |
+| Portaria | 296/2010 | 22/04/2010 |
+| Portaria | 312/2010 | 27/04/2010 |
+| Portaria | 313/2010 | 29/04/2010 |
+| Portaria | 431/2010 | 21/07/2010 |
+| Portaria | 628/2010 | 03/09/2010 |
+| Portaria | 1164/2010 | 17/12/2010 |
+| Portaria | 1207/2010 | 17/12/2010 |
+| Portaria | 1334/2010 | 30/12/2010 |
+| Portaria | 46/2011 | 18/01/2011 |
+| Portaria | 467/2011 | 20/05/2011 |
+| Portaria | 631/2011 | 02/08/2011 |
+| Portaria | 902/2011 | 08/11/2011 |
+| Portaria | 1100/2011 | 20/12/2011 |
+| Portaria | 1101/2011 | 20/12/2011 |
+| Portaria | 85/2012 | 25/01/2012 |
+| Portaria | 247/2012 | 09/05/2012 |
+| Portaria | 309/2012 | 15/06/2012 |
+| Portaria | 514/2012 | 17/10/2012 |
+| Portaria | 11/2013 | 09/01/2013 |
+| Portaria | 26/2013 | 25/01/2013 |
+| Portaria | 27/2013 | 25/01/2013 |
+| Portaria | 85/2013 | 27/03/2013 |
+| Portaria | 130/2013 | 07/06/2013 |
+| Portaria | 166/2013 | 25/07/2013 |
+| Portaria | 214/2013 | 07/11/2013 |
+| Portaria | 29/2014 | 24/02/2014 |
+| Portaria | 66/2014 | 19/05/2014 |
+| Portaria | 124/2014 | 19/08/2014 |
+| Portaria | 236/2014 | 29/12/2014 |
+| Portaria | 47/2015 | 17/04/2015 |
+| Portaria | 96/2015 | 28/07/2015 |
+| Portaria | 21/2016 | 02/02/2016 |
+| Portaria | 64/2016 | 24/03/2016 |
+| Portaria | 65/2016 | 24/03/2016 |
+| Portaria | 127/2016 | 21/06/2016 |
+| Portaria | 197/2016 | 29/09/2016 |
+| Portaria | 223/2016 | 18/11/2016 |
+| Portaria | 249/2016 | 29/12/2016 |
+| Portaria | 27/2017 | 25/01/2017 |
+| Portaria | 33/2017 | 06/02/2017 |
+| Portaria | 58/2017 | 27/04/2017 |
+| Portaria | 59/2017 | 27/04/2017 |
+| Portaria | 60/2017 | 27/04/2017 |
+| Portaria | 78/2017 | 17/05/2017 |
+| Portaria | 86/2017 | 31/05/2017 |
+| Portaria | 100/2017 | 02/06/2017 |
+| Portaria | 101/2017 | 02/06/2017 |
+| Portaria | 102/2017 | 02/06/2017 |
+| Portaria | 159/2017 | 26/07/2017 |
+| Portaria | 160/2017 | 26/07/2017 |
+| Portaria | 164/2017 | 26/07/2017 |
+| Portaria | 213/2017 | 02/10/2017 |
+| Portaria | 247/2017 | 16/11/2017 |
+| Portaria | 265/2017 | 07/12/2017 |
+| Portaria | 09/2018 | 08/01/2018 |
+| Portaria | 10/2018 | 09/01/2018 |
+| Portaria | 19/2018 | 19/02/2018 |
+| Portaria | 38/2018 | 28/02/2018 |
+| Portaria | 49/2018 | 08/03/2018 |
+| Portaria | 505/2018 | 05/09/2018 |
+| Portaria | 1556/2018 | 18/12/2018 |
+| Portaria | 1097/2019 | 02/04/2019 |
+| Portaria | 1497/2019 | 24/04/2019 |
+| Portaria | 2911/2019 | 02/07/2019 |
+| Portaria | 3480/2019 | 02/08/2019 |
+| Portaria | 3678/2019 | 19/08/2019 |
+| Portaria | 3679/2019 | 19/08/2019 |
+| Portaria | 173/2020 | 20/01/2020 |
+| Portaria | 374/2020 | 04/02/2020 |
+| Portaria | 681/2020 | 12/03/2020 |
+| Portaria | 962/2020 | 5/5/2020 |
 
 ## ANEXO V — 5ª ETAPA (30/11/2021)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>TIPO DE ATO</p></td><td rowspan="1" colspan="1"><p>NÚMERO DO ATO</p></td><td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO DO ATO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>593</p></td><td rowspan="1" colspan="1"><p>18/12/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>457</p></td><td rowspan="1" colspan="1"><p>23/07/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>961</p></td><td rowspan="1" colspan="1"><p>24/11/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>378</p></td><td rowspan="1" colspan="1"><p>07/12/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>106</p></td><td rowspan="1" colspan="1"><p>26/07/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>204</p></td><td rowspan="1" colspan="1"><p>16/10/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>665</p></td><td rowspan="1" colspan="1"><p>07/12/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>246</p></td><td rowspan="1" colspan="1"><p>11/05/1994</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>268</p></td><td rowspan="1" colspan="1"><p>13/12/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>228</p></td><td rowspan="1" colspan="1"><p>11/10/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>30/10/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>512</p></td><td rowspan="1" colspan="1"><p>27/09/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>517</p></td><td rowspan="1" colspan="1"><p>05/10/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>03/08/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>12/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>15/02/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>72</p></td><td rowspan="1" colspan="1"><p>18/03/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>5.174</p></td><td rowspan="1" colspan="1"><p>23/12/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>235</p></td><td rowspan="1" colspan="1"><p>28/03/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>866</p></td><td rowspan="1" colspan="1"><p>17/10/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>164</p></td><td rowspan="1" colspan="1"><p>15/06/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>154</p></td><td rowspan="1" colspan="1"><p>15/02/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>26/07/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>18/08/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>771</p></td><td rowspan="1" colspan="1"><p>2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>761</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>758</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>754</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>746</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>743</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>738</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>735</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>730</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>722</p></td><td rowspan="1" colspan="1"><p>2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>719</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>708</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>704</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>703</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>702</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>700</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>696</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>695</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>694</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>693</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>690</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>682</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>681</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>669</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>667</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>665</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>663</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>662</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>657</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>654</p></td><td rowspan="1" colspan="1"><p>2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>642</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>640</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>635</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>634</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>632</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>630</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>628</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>625</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>614</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>612</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>610</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>608</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>601</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>600</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>597</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>592</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>585</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>581</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>577</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>576</p></td><td rowspan="1" colspan="1"><p>2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>575</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>573</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>566</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>565</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>561</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>559</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>556</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>551</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>550</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>540</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>537</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>536</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>534</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>533</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>531</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>526</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>521</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>519</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>518</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>516</p></td><td rowspan="1" colspan="1"><p>2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>509</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>502</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>501</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>497</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>486</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>485</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>483</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>480</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>479</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>478</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>477</p></td><td rowspan="1" colspan="1"><p>2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>472</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>468</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>459</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>458</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>457</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>454</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>450</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>448</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>445</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>443</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>442</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>436</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>430</p></td><td rowspan="1" colspan="1"><p>2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>428</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>426</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>419</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>407</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>401</p></td><td rowspan="1" colspan="1"><p>2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>397</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>396</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>394</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>389</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>387</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>384</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>383</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>381</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>377</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>373</p></td><td rowspan="1" colspan="1"><p>2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>371</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>370</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>369</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>366</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>364</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>351</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>348</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>343</p></td><td rowspan="1" colspan="1"><p>2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>333</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>332</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>330</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>329</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>325</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>323</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>322</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>319</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>318</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>314</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>311</p></td><td rowspan="1" colspan="1"><p>2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>298</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>294</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>292</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>291</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>290</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>289</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>284</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>282</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>272</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>265</p></td><td rowspan="1" colspan="1"><p>2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>259</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>256</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>245</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>243</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>240</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>236</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>228</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>227</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>226</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>225</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>223</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>221</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>220</p></td><td rowspan="1" colspan="1"><p>2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>216</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>211</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>210</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>202</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>195</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>194</p></td><td rowspan="1" colspan="1"><p>2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>181</p></td><td rowspan="1" colspan="1"><p>2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>180</p></td><td rowspan="1" colspan="1"><p>2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>174</p></td><td rowspan="1" colspan="1"><p>2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>165</p></td><td rowspan="1" colspan="1"><p>2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>160</p></td><td rowspan="1" colspan="1"><p>2004</p></td></tr></table>
+| TIPO DE ATO | NÚMERO DO ATO | DATA DE PUBLICAÇÃO DO ATO |
+| --- | --- | --- |
+| Portaria | 593 | 18/12/2019 |
+| Portaria | 457 | 23/07/2018 |
+| Portaria | 961 | 24/11/2017 |
+| Portaria | 378 | 07/12/2015 |
+| Portaria | 106 | 26/07/2013 |
+| Portaria | 204 | 16/10/2006 |
+| Portaria | 665 | 07/12/1994 |
+| Portaria | 246 | 11/05/1994 |
+| Portaria | 268 | 13/12/2002 |
+| Portaria | 228 | 11/10/2007 |
+| Resolução | 3 | 30/10/2003 |
+| Portaria | 512 | 27/09/2018 |
+| Portaria | 517 | 05/10/2018 |
+| Portaria | 17 | 03/08/2016 |
+| Portaria | 21 | 12/01/2018 |
+| Portaria | 30 | 15/02/2012 |
+| Portaria | 72 | 18/03/2008 |
+| Portaria | 5.174 | 23/12/2019 |
+| Portaria | 235 | 28/03/2018 |
+| Portaria | 866 | 17/10/2017 |
+| Resolução | 164 | 15/06/2018 |
+| Resolução | 154 | 15/02/2017 |
+| Resolução | 41 | 26/07/2007 |
+| Instrução Normativa | 1 | 18/08/2015 |
+| Resolução CONTRAN | 771 | 2019 |
+| Resolução CONTRAN | 761 | 2018 |
+| Resolução CONTRAN | 758 | 2018 |
+| Resolução CONTRAN | 754 | 2018 |
+| Resolução CONTRAN | 746 | 2018 |
+| Resolução CONTRAN | 743 | 2018 |
+| Resolução CONTRAN | 738 | 2018 |
+| Resolução CONTRAN | 735 | 2018 |
+| Resolução CONTRAN | 730 | 2018 |
+| Resolução CONTRAN | 722 | 2018 |
+| Resolução CONTRAN | 719 | 2017 |
+| Resolução CONTRAN | 708 | 2017 |
+| Resolução CONTRAN | 704 | 2017 |
+| Resolução CONTRAN | 703 | 2017 |
+| Resolução CONTRAN | 702 | 2017 |
+| Resolução CONTRAN | 700 | 2017 |
+| Resolução CONTRAN | 696 | 2017 |
+| Resolução CONTRAN | 695 | 2017 |
+| Resolução CONTRAN | 694 | 2017 |
+| Resolução CONTRAN | 693 | 2017 |
+| Resolução CONTRAN | 690 | 2017 |
+| Resolução CONTRAN | 682 | 2017 |
+| Resolução CONTRAN | 681 | 2017 |
+| Resolução CONTRAN | 669 | 2017 |
+| Resolução CONTRAN | 667 | 2017 |
+| Resolução CONTRAN | 665 | 2017 |
+| Resolução CONTRAN | 663 | 2017 |
+| Resolução CONTRAN | 662 | 2017 |
+| Resolução CONTRAN | 657 | 2017 |
+| Resolução CONTRAN | 654 | 2017 |
+| Resolução CONTRAN | 642 | 2016 |
+| Resolução CONTRAN | 640 | 2016 |
+| Resolução CONTRAN | 635 | 2016 |
+| Resolução CONTRAN | 634 | 2016 |
+| Resolução CONTRAN | 632 | 2016 |
+| Resolução CONTRAN | 630 | 2016 |
+| Resolução CONTRAN | 628 | 2016 |
+| Resolução CONTRAN | 625 | 2016 |
+| Resolução CONTRAN | 614 | 2016 |
+| Resolução CONTRAN | 612 | 2016 |
+| Resolução CONTRAN | 610 | 2016 |
+| Resolução CONTRAN | 608 | 2016 |
+| Resolução CONTRAN | 601 | 2016 |
+| Resolução CONTRAN | 600 | 2016 |
+| Resolução CONTRAN | 597 | 2016 |
+| Resolução CONTRAN | 592 | 2016 |
+| Resolução CONTRAN | 585 | 2016 |
+| Resolução CONTRAN | 581 | 2016 |
+| Resolução CONTRAN | 577 | 2016 |
+| Resolução CONTRAN | 576 | 2016 |
+| Resolução CONTRAN | 575 | 2015 |
+| Resolução CONTRAN | 573 | 2015 |
+| Resolução CONTRAN | 566 | 2015 |
+| Resolução CONTRAN | 565 | 2015 |
+| Resolução CONTRAN | 561 | 2015 |
+| Resolução CONTRAN | 559 | 2015 |
+| Resolução CONTRAN | 556 | 2015 |
+| Resolução CONTRAN | 551 | 2015 |
+| Resolução CONTRAN | 550 | 2015 |
+| Resolução CONTRAN | 540 | 2015 |
+| Resolução CONTRAN | 537 | 2015 |
+| Resolução CONTRAN | 536 | 2015 |
+| Resolução CONTRAN | 534 | 2015 |
+| Resolução CONTRAN | 533 | 2015 |
+| Resolução CONTRAN | 531 | 2015 |
+| Resolução CONTRAN | 526 | 2015 |
+| Resolução CONTRAN | 521 | 2015 |
+| Resolução CONTRAN | 519 | 2015 |
+| Resolução CONTRAN | 518 | 2015 |
+| Resolução CONTRAN | 516 | 2015 |
+| Resolução CONTRAN | 509 | 2014 |
+| Resolução CONTRAN | 502 | 2014 |
+| Resolução CONTRAN | 501 | 2014 |
+| Resolução CONTRAN | 497 | 2014 |
+| Resolução CONTRAN | 486 | 2014 |
+| Resolução CONTRAN | 485 | 2014 |
+| Resolução CONTRAN | 483 | 2014 |
+| Resolução CONTRAN | 480 | 2014 |
+| Resolução CONTRAN | 479 | 2014 |
+| Resolução CONTRAN | 478 | 2014 |
+| Resolução CONTRAN | 477 | 2014 |
+| Resolução CONTRAN | 472 | 2013 |
+| Resolução CONTRAN | 468 | 2013 |
+| Resolução CONTRAN | 459 | 2013 |
+| Resolução CONTRAN | 458 | 2013 |
+| Resolução CONTRAN | 457 | 2013 |
+| Resolução CONTRAN | 454 | 2013 |
+| Resolução CONTRAN | 450 | 2013 |
+| Resolução CONTRAN | 448 | 2013 |
+| Resolução CONTRAN | 445 | 2013 |
+| Resolução CONTRAN | 443 | 2013 |
+| Resolução CONTRAN | 442 | 2013 |
+| Resolução CONTRAN | 436 | 2013 |
+| Resolução CONTRAN | 430 | 2013 |
+| Resolução CONTRAN | 428 | 2012 |
+| Resolução CONTRAN | 426 | 2012 |
+| Resolução CONTRAN | 419 | 2012 |
+| Resolução CONTRAN | 407 | 2012 |
+| Resolução CONTRAN | 401 | 2012 |
+| Resolução CONTRAN | 397 | 2011 |
+| Resolução CONTRAN | 396 | 2011 |
+| Resolução CONTRAN | 394 | 2011 |
+| Resolução CONTRAN | 389 | 2011 |
+| Resolução CONTRAN | 387 | 2011 |
+| Resolução CONTRAN | 384 | 2011 |
+| Resolução CONTRAN | 383 | 2011 |
+| Resolução CONTRAN | 381 | 2011 |
+| Resolução CONTRAN | 377 | 2011 |
+| Resolução CONTRAN | 373 | 2011 |
+| Resolução CONTRAN | 371 | 2010 |
+| Resolução CONTRAN | 370 | 2010 |
+| Resolução CONTRAN | 369 | 2010 |
+| Resolução CONTRAN | 366 | 2010 |
+| Resolução CONTRAN | 364 | 2010 |
+| Resolução CONTRAN | 351 | 2010 |
+| Resolução CONTRAN | 348 | 2010 |
+| Resolução CONTRAN | 343 | 2010 |
+| Resolução CONTRAN | 333 | 2009 |
+| Resolução CONTRAN | 332 | 2009 |
+| Resolução CONTRAN | 330 | 2009 |
+| Resolução CONTRAN | 329 | 2009 |
+| Resolução CONTRAN | 325 | 2009 |
+| Resolução CONTRAN | 323 | 2009 |
+| Resolução CONTRAN | 322 | 2009 |
+| Resolução CONTRAN | 319 | 2009 |
+| Resolução CONTRAN | 318 | 2009 |
+| Resolução CONTRAN | 314 | 2009 |
+| Resolução CONTRAN | 311 | 2009 |
+| Resolução CONTRAN | 298 | 2008 |
+| Resolução CONTRAN | 294 | 2008 |
+| Resolução CONTRAN | 292 | 2008 |
+| Resolução CONTRAN | 291 | 2008 |
+| Resolução CONTRAN | 290 | 2008 |
+| Resolução CONTRAN | 289 | 2008 |
+| Resolução CONTRAN | 284 | 2008 |
+| Resolução CONTRAN | 282 | 2008 |
+| Resolução CONTRAN | 272 | 2008 |
+| Resolução CONTRAN | 265 | 2008 |
+| Resolução CONTRAN | 259 | 2007 |
+| Resolução CONTRAN | 256 | 2007 |
+| Resolução CONTRAN | 245 | 2007 |
+| Resolução CONTRAN | 243 | 2007 |
+| Resolução CONTRAN | 240 | 2007 |
+| Resolução CONTRAN | 236 | 2007 |
+| Resolução CONTRAN | 228 | 2007 |
+| Resolução CONTRAN | 227 | 2007 |
+| Resolução CONTRAN | 226 | 2007 |
+| Resolução CONTRAN | 225 | 2007 |
+| Resolução CONTRAN | 223 | 2007 |
+| Resolução CONTRAN | 221 | 2007 |
+| Resolução CONTRAN | 220 | 2007 |
+| Resolução CONTRAN | 216 | 2006 |
+| Resolução CONTRAN | 211 | 2006 |
+| Resolução CONTRAN | 210 | 2006 |
+| Resolução CONTRAN | 202 | 2006 |
+| Resolução CONTRAN | 195 | 2006 |
+| Resolução CONTRAN | 194 | 2006 |
+| Resolução CONTRAN | 181 | 2005 |
+| Resolução CONTRAN | 180 | 2005 |
+| Resolução CONTRAN | 174 | 2005 |
+| Resolução CONTRAN | 165 | 2004 |
+| Resolução CONTRAN | 160 | 2004 |
 
-<table><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>157</p></td><td rowspan="1" colspan="1"><p>2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>148</p></td><td rowspan="1" colspan="1"><p>2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>140</p></td><td rowspan="1" colspan="1"><p>2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>128</p></td><td rowspan="1" colspan="1"><p>2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>116</p></td><td rowspan="1" colspan="1"><p>2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>115</p></td><td rowspan="1" colspan="1"><p>2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>87</p></td><td rowspan="1" colspan="1"><p>1999</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>78</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>836</p></td><td rowspan="1" colspan="1"><p>1997</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>833</p></td><td rowspan="1" colspan="1"><p>1997</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>831</p></td><td rowspan="1" colspan="1"><p>1997</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>810</p></td><td rowspan="1" colspan="1"><p>1996</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>776</p></td><td rowspan="1" colspan="1"><p>1993</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>558</p></td><td rowspan="1" colspan="1"><p>1980</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>545</p></td><td rowspan="1" colspan="1"><p>1978</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>533</p></td><td rowspan="1" colspan="1"><p>1978</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>493</p></td><td rowspan="1" colspan="1"><p>1975</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>393/2010</p></td><td rowspan="1" colspan="1"><p>1968</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução CONTRAN</p></td><td rowspan="1" colspan="1"><p>110</p></td><td rowspan="1" colspan="1"><p>2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>05/1986</p></td><td rowspan="1" colspan="1"><p>6/3/1986</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>17/1997</p></td><td rowspan="1" colspan="1"><p>26/9/1997</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/1998</p></td><td rowspan="1" colspan="1"><p>5/2/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>38/1998</p></td><td rowspan="1" colspan="1"><p>10/12/1998</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/2000</p></td><td rowspan="1" colspan="1"><p>7/1/2000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24/2001</p></td><td rowspan="1" colspan="1"><p>07/05/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>52/2001</p></td><td rowspan="1" colspan="1"><p>3/12/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>12/2002</p></td><td rowspan="1" colspan="1"><p>21/02/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>24/2002</p></td><td rowspan="1" colspan="1"><p>23/04/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>28/2002</p></td><td rowspan="1" colspan="1"><p>08/05/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>15/2003</p></td><td rowspan="1" colspan="1"><p>30/12/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>16/2004</p></td><td rowspan="1" colspan="1"><p>21/09/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>27/2005</p></td><td rowspan="1" colspan="1"><p>30/06/2005</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>88/2006</p></td><td rowspan="1" colspan="1"><p>27/12/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>28/2007</p></td><td rowspan="1" colspan="1"><p>29/5/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>59/2007</p></td><td rowspan="1" colspan="1"><p>25/10/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>263/2007</p></td><td rowspan="1" colspan="1"><p>28/11/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>15/2008</p></td><td rowspan="1" colspan="1"><p>05/03/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>18/2008</p></td><td rowspan="1" colspan="1"><p>11/03/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>53/2008</p></td><td rowspan="1" colspan="1"><p>13/06/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>333/2009</p></td><td rowspan="1" colspan="1"><p>21/08/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>141/2010</p></td><td rowspan="1" colspan="1"><p>01/03/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>468/2010</p></td><td rowspan="1" colspan="1"><p>02/08/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>469/2010</p></td><td rowspan="1" colspan="1"><p>02/08/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>588/2010</p></td><td rowspan="1" colspan="1"><p>20/08/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>870/2010</p></td><td rowspan="1" colspan="1"><p>26/10/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>340/2011</p></td><td rowspan="1" colspan="1"><p>29/03/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>632/2011</p></td><td rowspan="1" colspan="1"><p>03/08/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>807/2011</p></td><td rowspan="1" colspan="1"><p>11/10/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>861/2011</p></td><td rowspan="1" colspan="1"><p>20/10/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1069/2011</p></td><td rowspan="1" colspan="1"><p>07/12/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>1113/2011</p></td><td rowspan="1" colspan="1"><p>21/12/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>276/2012</p></td><td rowspan="1" colspan="1"><p>24/05/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>375/2012</p></td><td rowspan="1" colspan="1"><p>27/07/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>31/2013</p></td><td rowspan="1" colspan="1"><p>29/01/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>32/2013</p></td><td rowspan="1" colspan="1"><p>29/01/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>38/2014</p></td><td rowspan="1" colspan="1"><p>01/04/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>85/2014</p></td><td rowspan="1" colspan="1"><p>12/06/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>115/2014</p></td><td rowspan="1" colspan="1"><p>04/08/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>217/2014</p></td><td rowspan="1" colspan="1"><p>04/11/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>219/2014</p></td><td rowspan="1" colspan="1"><p>19/11/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>100/2015</p></td><td rowspan="1" colspan="1"><p>30/07/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>101/2015</p></td><td rowspan="1" colspan="1"><p>04/08/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>102/2015</p></td><td rowspan="1" colspan="1"><p>06/08/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>112/2015</p></td><td rowspan="1" colspan="1"><p>12/08/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>179/2015</p></td><td rowspan="1" colspan="1"><p>08/10/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>220/2015</p></td><td rowspan="1" colspan="1"><p>11/11/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>221/2015</p></td><td rowspan="1" colspan="1"><p>12/11/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>225/2015</p></td><td rowspan="1" colspan="1"><p>19/11/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>03/2016</p></td><td rowspan="1" colspan="1"><p>06/01/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>34/2016</p></td><td rowspan="1" colspan="1"><p>25/02/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>39/2016</p></td><td rowspan="1" colspan="1"><p>25/02/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>41/2016</p></td><td rowspan="1" colspan="1"><p>25/02/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>94/2017</p></td><td rowspan="1" colspan="1"><p>31/05/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>99/2017</p></td><td rowspan="1" colspan="1"><p>01/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>124/2017</p></td><td rowspan="1" colspan="1"><p>19/06/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>167/2017</p></td><td rowspan="1" colspan="1"><p>31/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3327/2019</p></td><td rowspan="1" colspan="1"><p>22/07/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3476/2019</p></td><td rowspan="1" colspan="1"><p>02/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3546/2019</p></td><td rowspan="1" colspan="1"><p>07/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>3677/2019</p></td><td rowspan="1" colspan="1"><p>19/08/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>346/2020</p></td><td rowspan="1" colspan="1"><p>31/01/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>498/2020</p></td><td rowspan="1" colspan="1"><p>18/02/2020</p></td></tr></table>
+| Resolução CONTRAN | 157 | 2004 |
+| --- | --- | --- |
+| Resolução CONTRAN | 148 | 2003 |
+| Resolução CONTRAN | 140 | 2002 |
+| Resolução CONTRAN | 128 | 2001 |
+| Resolução CONTRAN | 116 | 2000 |
+| Resolução CONTRAN | 115 | 2000 |
+| Resolução CONTRAN | 87 | 1999 |
+| Resolução CONTRAN | 78 | 1998 |
+| Resolução CONTRAN | 62 | 1998 |
+| Resolução CONTRAN | 60 | 1998 |
+| Resolução CONTRAN | 56 | 1998 |
+| Resolução CONTRAN | 48 | 1998 |
+| Resolução CONTRAN | 46 | 1998 |
+| Resolução CONTRAN | 44 | 1998 |
+| Resolução CONTRAN | 43 | 1998 |
+| Resolução CONTRAN | 34 | 1998 |
+| Resolução CONTRAN | 30 | 1998 |
+| Resolução CONTRAN | 28 | 1998 |
+| Resolução CONTRAN | 24 | 1998 |
+| Resolução CONTRAN | 14 | 1998 |
+| Resolução CONTRAN | 6 | 1998 |
+| Resolução CONTRAN | 3 | 1998 |
+| Resolução CONTRAN | 836 | 1997 |
+| Resolução CONTRAN | 833 | 1997 |
+| Resolução CONTRAN | 831 | 1997 |
+| Resolução CONTRAN | 810 | 1996 |
+| Resolução CONTRAN | 776 | 1993 |
+| Resolução CONTRAN | 558 | 1980 |
+| Resolução CONTRAN | 545 | 1978 |
+| Resolução CONTRAN | 533 | 1978 |
+| Resolução CONTRAN | 493 | 1975 |
+| Resolução CONTRAN | 393/2010 | 1968 |
+| Resolução CONTRAN | 110 | 2000 |
+| Portaria | 05/1986 | 6/3/1986 |
+| Portaria | 17/1997 | 26/9/1997 |
+| Portaria | 01/1998 | 5/2/1998 |
+| Portaria | 38/1998 | 10/12/1998 |
+| Portaria | 01/2000 | 7/1/2000 |
+| Portaria | 24/2001 | 07/05/2001 |
+| Portaria | 52/2001 | 3/12/2001 |
+| Portaria | 12/2002 | 21/02/2002 |
+| Portaria | 24/2002 | 23/04/2002 |
+| Portaria | 28/2002 | 08/05/2002 |
+| Portaria | 15/2003 | 30/12/2003 |
+| Portaria | 16/2004 | 21/09/2004 |
+| Portaria | 27/2005 | 30/06/2005 |
+| Portaria | 88/2006 | 27/12/2006 |
+| Portaria | 28/2007 | 29/5/2007 |
+| Portaria | 59/2007 | 25/10/2007 |
+| Portaria | 263/2007 | 28/11/2007 |
+| Portaria | 15/2008 | 05/03/2008 |
+| Portaria | 18/2008 | 11/03/2008 |
+| Portaria | 53/2008 | 13/06/2008 |
+| Portaria | 333/2009 | 21/08/2009 |
+| Portaria | 141/2010 | 01/03/2010 |
+| Portaria | 468/2010 | 02/08/2010 |
+| Portaria | 469/2010 | 02/08/2010 |
+| Portaria | 588/2010 | 20/08/2010 |
+| Portaria | 870/2010 | 26/10/2010 |
+| Portaria | 340/2011 | 29/03/2011 |
+| Portaria | 632/2011 | 03/08/2011 |
+| Portaria | 807/2011 | 11/10/2011 |
+| Portaria | 861/2011 | 20/10/2011 |
+| Portaria | 1069/2011 | 07/12/2011 |
+| Portaria | 1113/2011 | 21/12/2011 |
+| Portaria | 276/2012 | 24/05/2012 |
+| Portaria | 375/2012 | 27/07/2012 |
+| Portaria | 31/2013 | 29/01/2013 |
+| Portaria | 32/2013 | 29/01/2013 |
+| Portaria | 38/2014 | 01/04/2014 |
+| Portaria | 85/2014 | 12/06/2014 |
+| Portaria | 115/2014 | 04/08/2014 |
+| Portaria | 217/2014 | 04/11/2014 |
+| Portaria | 219/2014 | 19/11/2014 |
+| Portaria | 100/2015 | 30/07/2015 |
+| Portaria | 101/2015 | 04/08/2015 |
+| Portaria | 102/2015 | 06/08/2015 |
+| Portaria | 112/2015 | 12/08/2015 |
+| Portaria | 179/2015 | 08/10/2015 |
+| Portaria | 220/2015 | 11/11/2015 |
+| Portaria | 221/2015 | 12/11/2015 |
+| Portaria | 225/2015 | 19/11/2015 |
+| Portaria | 03/2016 | 06/01/2016 |
+| Portaria | 34/2016 | 25/02/2016 |
+| Portaria | 39/2016 | 25/02/2016 |
+| Portaria | 41/2016 | 25/02/2016 |
+| Portaria | 94/2017 | 31/05/2017 |
+| Portaria | 99/2017 | 01/06/2017 |
+| Portaria | 124/2017 | 19/06/2017 |
+| Portaria | 167/2017 | 31/07/2017 |
+| Portaria | 3327/2019 | 22/07/2019 |
+| Portaria | 3476/2019 | 02/08/2019 |
+| Portaria | 3546/2019 | 07/08/2019 |
+| Portaria | 3677/2019 | 19/08/2019 |
+| Portaria | 346/2020 | 31/01/2020 |
+| Portaria | 498/2020 | 18/02/2020 |

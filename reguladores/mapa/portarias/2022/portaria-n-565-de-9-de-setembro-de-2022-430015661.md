@@ -23,7 +23,9 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EQUÍDEOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1129 - SP</p></td>      <td rowspan="1" colspan="1"><p>Bruna Pedroza Furlan</p></td>      <td rowspan="1" colspan="1"><p>48.573</p></td>      <td rowspan="1" colspan="1"><p>SAA-EXP-2022/05304, de 28/06/2022 - Campinas.</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1129 - SP | Bruna Pedroza Furlan | 48.573 | SAA-EXP-2022/05304, de 28/06/2022 - Campinas. |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

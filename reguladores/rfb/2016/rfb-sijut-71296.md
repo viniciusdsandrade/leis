@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71296/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71296/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71296"
-sha256_texto: "c7cccc8d0f4cb9dc18baa497a1ee4e4ffb30f4c3c181b270c345eb6706e17a14"
+sha256_texto: "727e3ddf96420ee9f9280bb064f074847eb5905fae8d3d5228e81f33acb571a5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 1, de 1º de fevereiro de 2016
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA-RJ, no uso das 
 
 **Art. 1º** - Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 003772015-88888102, expedida em 11 de novembro de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.013.72102/79</p>  		</td>  		<td>  			<p>CONSTRUTORA  			M N LTDA</p>  		</td>  		<td>  			<p>10010.023946/0116-18</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 60.013.72102/79 | CONSTRUTORA M N LTDA | 10010.023946/0116-18 |
 
 **Art. 2º** - Este Ato Declaratório entra em vigor na data de sua publicação.
 

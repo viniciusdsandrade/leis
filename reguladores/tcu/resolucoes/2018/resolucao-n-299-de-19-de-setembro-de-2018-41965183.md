@@ -105,4 +105,326 @@ RAIMUNDO CARREIRO
 
 DISTRIBUIÇÃO DAS FUNÇÕES DE CONFIANÇA NA SEGECEX
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Denominação</p></td><td><p>Nível</p></td><td><p>Natureza</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p>Assessoramento</p></td><td><p>Direção</p></td><td></td></tr><tr><td><p>Gabinete</p></td><td><p>Secretário-Geral</p></td><td><p>FC-6</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor de Secretário-Geral</p></td><td><p>FC-4</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>3</p></td><td><p>-</p></td><td><p>3</p></td></tr><tr><td><p>Total Gabinete</p></td><td><p>5</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>Adgecex</p></td><td><p>Secretário-Geral Adjunto</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Adgecex</p></td><td><p>3</p></td><td><p>6</p></td><td><p>9</p></td></tr><tr><td><p>Cogef</p></td><td><p>Coordenador-Geral</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Cogef</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Coestados</p></td><td><p>Coordenador-Geral</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Coestados</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Coinfra</p></td><td><p>Coordenador-Geral</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Total Coinfra</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>Coger</p></td><td><p>Coordenador-Geral</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Coger</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Semec</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>Total Semec</p></td><td><p>4</p></td><td><p>5</p></td><td><p>9</p></td></tr><tr><td><p>Secex-AC</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-AC</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>SecexAdministração</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexAdministração</p></td><td><p>2</p></td><td><p>5</p></td><td><p>7</p></td></tr><tr><td><p>Secex-AL</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-AL</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>Secex-AM</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-AM</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SecexAgroAmbiental</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>Total SecexAgroAmbiental</p></td><td><p>2</p></td><td><p>4</p></td><td><p>6</p></td></tr><tr><td><p>Secex-AP</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-AP</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>Secex-BA</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-BA</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-CE</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-CE</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SecexDefesa</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexDefesa</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SecexDesenvolvimento</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexDesenvolvimento</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>SecexEducação</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexEducação</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Secex-ES</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-ES</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SecexEstataisRJ</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexEstataisRJ</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SecexFazenda</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexFazenda</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Secex-GO</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-GO</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-MA</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-MA</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-MG</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-MG</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Secex-MS</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-MS</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>Secex-MT</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-MT</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-PA</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-PA</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-PB</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-PB</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-PE</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-PE</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-PI</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-PI</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-PR</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>3</p></td><td><p>-</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-PR</p></td><td><p>4</p></td><td><p>4</p></td><td><p>8</p></td></tr><tr><td><p>SecexPrevidência</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexPrevidência</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-RJ</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-RJ</p></td><td><p>3</p></td><td><p>7</p></td><td><p>10</p></td></tr><tr><td><p>Secex-RN</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-RN</p></td><td><p>3</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>Secex-RO</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total Secex-RO</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>Secex-RR</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-RR</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>Secex-RS</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-RS</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>SecexSaúde</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SecexSaúde</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Secex-SC</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-SC</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Secex-SE</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-SE</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>Secex-SP</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-SP</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Secex-TO</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Secex-TO</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>SecexTCE</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total SecexTCE</p></td><td><p>1</p></td><td><p>6</p></td><td><p>7</p></td></tr><tr><td><p>Sefip</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Sefip</p></td><td><p>3</p></td><td><p>8</p></td><td><p>11</p></td></tr><tr><td><p>Sefti</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Sefti</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SGI</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>Total SGI</p></td><td><p>1</p></td><td><p>5</p></td><td><p>6</p></td></tr><tr><td><p>SeinfraCOM</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SeinfraCOM</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>SeinfraOperações</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Total SeinfraOperações</p></td><td><p>1</p></td><td><p>4</p></td><td><p>5</p></td></tr><tr><td><p>SeinfraElétrica</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>Total SeinfraElétrica</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>SeinfraPortoFerrovia</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p></p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SeinfraPortoFerrovia</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>SeinfraPetróleo</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SeinfraPetróleo</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>SeinfraRodoviaAviação</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SeinfraRodoviaAviação</p></td><td><p>3</p></td><td><p>6</p></td><td><p>9</p></td></tr><tr><td><p>SeinfraUrbana</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total SeinfraUrbana</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Selog</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p></p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Selog</p></td><td><p>3</p></td><td><p>6</p></td><td><p>9</p></td></tr><tr><td><p>Semag</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>Total Semag</p></td><td><p>4</p></td><td><p>6</p></td><td><p>10</p></td></tr><tr><td><p>Serur</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Diretor</p></td><td><p>FC-4</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Chefe de Serviço</p></td><td><p>FC-3</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Serur</p></td><td><p>3</p></td><td><p>8</p></td><td><p>11</p></td></tr><tr><td><p>Seccor</p></td><td><p>Secretário</p></td><td><p>FC-5</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Assessor</p></td><td><p>FC-3</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Assistente Administrativo</p></td><td><p>FC-1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>Total Seccor</p></td><td><p>3</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>Total</p></td><td><p>147</p></td><td><p>232</p></td><td><p>380"</p></td></tr></table>
+| Unidade | Denominação | Nível | Natureza | Total |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Assessoramento | Direção |  |
+| Gabinete | Secretário-Geral | FC-6 | - | 1 | 1 |
+|  | Assessor de Secretário-Geral | FC-4 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 3 | - | 3 |
+| Total Gabinete | 5 | 2 | 7 |  |  |
+| Adgecex | Secretário-Geral Adjunto | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 4 | 4 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Adgecex | 3 | 6 | 9 |  |  |
+| Cogef | Coordenador-Geral | FC-5 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+| Total Cogef | 1 | 1 | 2 |  |  |
+| Coestados | Coordenador-Geral | FC-5 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+| Total Coestados | 1 | 1 | 2 |  |  |
+| Coinfra | Coordenador-Geral | FC-5 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+| Total Coinfra | 1 | 2 | 3 |  |  |
+| Coger | Coordenador-Geral | FC-5 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+| Total Coger | 1 | 1 | 2 |  |  |
+| Semec | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 2 | - | 2 |
+| Total Semec | 4 | 5 | 9 |  |  |
+| Secex-AC | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | - | - |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-AC | 2 | 2 | 4 |  |  |
+| SecexAdministração | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexAdministração | 2 | 5 | 7 |  |  |
+| Secex-AL | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-AL | 2 | 3 | 5 |  |  |
+| Secex-AM | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-AM | 3 | 4 | 7 |  |  |
+| SecexAgroAmbiental | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+| Total SecexAgroAmbiental | 2 | 4 | 6 |  |  |
+| Secex-AP | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | - | - |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-AP | 2 | 2 | 4 |  |  |
+| Secex-BA | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-BA | 3 | 4 | 7 |  |  |
+| Secex-CE | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-CE | 3 | 4 | 7 |  |  |
+| SecexDefesa | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexDefesa | 3 | 4 | 7 |  |  |
+| SecexDesenvolvimento | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexDesenvolvimento | 2 | 3 | 5 |  |  |
+| SecexEducação | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexEducação | 3 | 5 | 8 |  |  |
+| Secex-ES | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-ES | 3 | 4 | 7 |  |  |
+| SecexEstataisRJ | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | - | - |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexEstataisRJ | 3 | 4 | 7 |  |  |
+| SecexFazenda | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexFazenda | 3 | 5 | 8 |  |  |
+| Secex-GO | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-GO | 3 | 4 | 7 |  |  |
+| Secex-MA | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-MA | 3 | 4 | 7 |  |  |
+| Secex-MG | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-MG | 3 | 5 | 8 |  |  |
+| Secex-MS | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-MS | 2 | 3 | 5 |  |  |
+| Secex-MT | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-MT | 3 | 4 | 7 |  |  |
+| Secex-PA | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-PA | 3 | 4 | 7 |  |  |
+| Secex-PB | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-PB | 3 | 4 | 7 |  |  |
+| Secex-PE | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-PE | 3 | 4 | 7 |  |  |
+| Secex-PI | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-PI | 3 | 4 | 7 |  |  |
+| Secex-PR | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 3 | - | 3 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-PR | 4 | 4 | 8 |  |  |
+| SecexPrevidência | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | - | - |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexPrevidência | 3 | 4 | 7 |  |  |
+| Secex-RJ | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 4 | 4 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 2 | 2 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-RJ | 3 | 7 | 10 |  |  |
+| Secex-RN | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-RN | 3 | 3 | 6 |  |  |
+| Secex-RO | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | - | - | - |
+| Total Secex-RO | 2 | 2 | 4 |  |  |
+| Secex-RR | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | - | - |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-RR | 2 | 2 | 4 |  |  |
+| Secex-RS | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-RS | 3 | 5 | 8 |  |  |
+| SecexSaúde | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SecexSaúde | 3 | 5 | 8 |  |  |
+| Secex-SC | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-SC | 3 | 4 | 7 |  |  |
+| Secex-SE | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-SE | 2 | 3 | 5 |  |  |
+| Secex-SP | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-SP | 3 | 5 | 8 |  |  |
+| Secex-TO | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 1 | 1 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Secex-TO | 2 | 3 | 5 |  |  |
+| SecexTCE | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 4 | 4 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | - | - | - |
+| Total SecexTCE | 1 | 6 | 7 |  |  |
+| Sefip | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 4 | 4 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 3 | 3 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Sefip | 3 | 8 | 11 |  |  |
+| Sefti | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Sefti | 3 | 4 | 7 |  |  |
+| SGI | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 2 | 2 |
+| Total SGI | 1 | 5 | 6 |  |  |
+| SeinfraCOM | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | - | - |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SeinfraCOM | 3 | 4 | 7 |  |  |
+| SeinfraOperações | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 1 | - | 1 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+| Total SeinfraOperações | 1 | 4 | 5 |  |  |
+| SeinfraElétrica | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 2 | 2 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+| Total SeinfraElétrica | 2 | 3 | 5 |  |  |
+| SeinfraPortoFerrovia | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 |  | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SeinfraPortoFerrovia | 3 | 5 | 8 |  |  |
+| SeinfraPetróleo | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SeinfraPetróleo | 3 | 5 | 8 |  |  |
+| SeinfraRodoviaAviação | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 4 | 4 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SeinfraRodoviaAviação | 3 | 6 | 9 |  |  |
+| SeinfraUrbana | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total SeinfraUrbana | 3 | 5 | 8 |  |  |
+| Selog | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 4 | 4 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 |  | 1 | 1 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Selog | 3 | 6 | 9 |  |  |
+| Semag | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 3 | 3 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 2 | 2 |
+|  | Assistente Administrativo | FC-1 | 2 | - | 2 |
+| Total Semag | 4 | 6 | 10 |  |  |
+| Serur | Secretário | FC-5 | - | 1 | 1 |
+|  | Diretor | FC-4 | - | 4 | 4 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Chefe de Serviço | FC-3 | - | 3 | 3 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Serur | 3 | 8 | 11 |  |  |
+| Seccor | Secretário | FC-5 | - | 1 | 1 |
+|  | Assessor | FC-3 | 2 | - | 2 |
+|  | Assistente Administrativo | FC-1 | 1 | - | 1 |
+| Total Seccor | 3 | 1 | 4 |  |  |
+| Total | 147 | 232 | 380" |  |  |

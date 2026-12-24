@@ -31,7 +31,9 @@ Classe/Denominação/Nível: A/Auxiliar/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DAIANE APARECIDA SPIESS</p></td>      <td rowspan="1" colspan="1"><p>8,62</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | DAIANE APARECIDA SPIESS | 8,62 |
 
 Lista de Pessoas com Deficiência:
 

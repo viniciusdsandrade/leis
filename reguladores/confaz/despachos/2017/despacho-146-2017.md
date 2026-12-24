@@ -27,22 +27,34 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Microsffer Soluções Tecnológicas Ltda</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>05.070.591/0001-97</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1072017, nome: SIGPOSTO, versão: 6.0.7.9076, código </p> <p>MD-5:</p> <p>5E50EF18189F97C9CCF378A8D5A8DC70 *VENDA</p> </td> </tr><tr><td> <p>Password Interativa Sistemas Ltda</p> </td> <td> <p> </p> <p>58.108.408/0001-61</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1742017, nome: VIXEN PDV, versão: 1.60, código </p> <p>MD-5:</p> <p>4C6FA6E6448DDD38205740D8531FB4E1 *VIXEN</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Microsffer Soluções Tecnológicas Ltda | 05.070.591/0001-97 | Laudo de Análise Funcional de PAF-ECF número: POL1072017, nome: SIGPOSTO, versão: 6.0.7.9076, código<br>MD-5:<br>5E50EF18189F97C9CCF378A8D5A8DC70 \*VENDA |
+| Password Interativa Sistemas Ltda | 58.108.408/0001-61 | Laudo de Análise Funcional de PAF-ECF número: POL1742017, nome: VIXEN PDV, versão: 1.60, código<br>MD-5:<br>4C6FA6E6448DDD38205740D8531FB4E1 \*VIXEN |
 
 2\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TECNUV SISTEMAS LTDA - ME</p> </td> <td> <p> </p> <p> 26.838.449/0001-17</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0112017, nome:</p> <p>Posto Gestor PAF, versão: 1.0, código </p> <p>MD-5:</p> <p>38ba7100359172d815687947d778fcf5</p> <p>PostoGestorPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECNUV SISTEMAS LTDA - ME | 26.838.449/0001-17 | Laudo de Análise Funcional de PAF-ECF número: UNS0112017, nome:<br>Posto Gestor PAF, versão: 1.0, código<br>MD-5:<br>38ba7100359172d815687947d778fcf5<br>PostoGestorPAF |
 
 3\. Instituto Filadélfia de Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TTJ SISTEMAS LTDA-ME</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>03.086.192/0001-99</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0202017Rn01, nome:</p> <p>EASYPDV, versão:1.8.1, código </p> <p>MD-5:</p> <p>CB575A2F96DAC2088D8DE8B5AE2CB0FD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TTJ SISTEMAS LTDA-ME | 03.086.192/0001-99 | Laudo de Análise Funcional de PAF-ECF número: IFL0202017Rn01, nome:<br>EASYPDV, versão:1.8.1, código<br>MD-5:<br>CB575A2F96DAC2088D8DE8B5AE2CB0FD |
 
 4\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SUPREMA INFORMÁTICA LTDA.</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>86.631.033/0001-55</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFG0092017, nome:</p> <p>SUPPREMAECF, versão:2.0.1.8, código </p> <p>MD-5:</p> <p>8b3769d5413b0dc15c0f11f0cdbfbb4a</p> <p>*SupremaEcf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SUPREMA INFORMÁTICA LTDA. | 86.631.033/0001-55 | Laudo de Análise Funcional de PAF-ECF número: UFG0092017, nome:<br>SUPPREMAECF, versão:2.0.1.8, código<br>MD-5:<br>8b3769d5413b0dc15c0f11f0cdbfbb4a<br>\*SupremaEcf |
 
 5\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Digisat Tecnologia ltda</p> <p> </p> </td> <td> <p> </p> <p>81.783.912/0001-89</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2652017, nome:</p> <p>Sistema Comercial Geração 6, versão: 1,0.0.0, código </p> <p>MD-5:</p> <p>616FB4A7781775770A592AD0978785AE</p> </td> </tr><tr><td> <p> </p> <p>Priori Consultoria e Sistemas Ltda</p> </td> <td> <p> </p> <p>02-363-150/0001-95</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2662017, nome:</p> <p>PRIORICFG, versão: 3.0, código </p> <p>MD-5:</p> <p>966176200FC44964CBB6AAAOE80CC6A8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Digisat Tecnologia ltda | 81.783.912/0001-89 | Laudo de Análise Funcional de PAF-ECF número: UNO2652017, nome:<br>Sistema Comercial Geração 6, versão: 1,0.0.0, código<br>MD-5:<br>616FB4A7781775770A592AD0978785AE |
+| Priori Consultoria e Sistemas Ltda | 02-363-150/0001-95 | Laudo de Análise Funcional de PAF-ECF número: UNO2662017, nome:<br>PRIORICFG, versão: 3.0, código<br>MD-5:<br>966176200FC44964CBB6AAAOE80CC6A8 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

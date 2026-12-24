@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58951/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58951"
-sha256_texto: "6042a9331b5fe122793903ae505187130cdd438b4c912280c4a1cdfd6feb94a4"
+sha256_texto: "7f716e35caecc384e35b91438e9d55931af42c63b464eb8c7276ce451ef8a279"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 96, de 1º de dezembro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso da comp
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JEFERSON  			ALMEIDA DE SALES</p>  		</td>  		<td>  			<p>129.133.517-00</p>  		</td>  		<td>  			<p>10074.721663/2014-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUILHERME  			BATCKE LAPOLLI MOTA</p>  		</td>  		<td>  			<p>136.703.737-99</p>  		</td>  		<td>  			<p>10730.723443/2014-95</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JEFERSON ALMEIDA DE SALES | 129.133.517-00 | 10074.721663/2014-65 |
+| GUILHERME BATCKE LAPOLLI MOTA | 136.703.737-99 | 10730.723443/2014-95 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

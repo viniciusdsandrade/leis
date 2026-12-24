@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44205/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44205/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44205"
-sha256_texto: "e9769bc1ef329981ed4e431aa3cd1822337d6fc6496c0fc2cff4face45aae5c2"
+sha256_texto: "55406650b25d5bff74a80be39c215ee50795b2a0d7e108697a4fd65029d18e98"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 26, de 24 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF    </p>    </td>    <td>    <p>NOME    </p>    </td>    <td>    <p>PROC.    ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>036.563.961-32    </p>    </td>    <td>    <p>SANTA    VERA </p>    </td>    <td>    <p>13161.720439/2013-84    </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 036.563.961-32 | SANTA VERA | 13161.720439/2013-84 |
 
 ELVIS CAIÇARA DA SILVA
 

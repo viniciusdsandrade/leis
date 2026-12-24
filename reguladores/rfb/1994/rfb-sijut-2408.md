@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2408/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2408/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2408"
-sha256_texto: "31838041fad092d32c383147d7e28de52beda8f0a452eedda859b52438dad0ba"
+sha256_texto: "a9b546e85a3066ec1ee77bc90d9781114a4417bbb2bd97a1d5ebf0e616df531d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 83, de 16 de junho de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 20 e 21 de junho de
 
 DIA CR$ 20/06/94 1.316,75 21/06/94 1.340,08
 
-<table>   <tr>    <td>               DIA         CR$            20/06/94     1.316,75            21/06/94     1.340,08</td>   </tr>  </table>
+DIA CR$ 20/06/94 1.316,75 21/06/94 1.340,08
 
 OSIRIS DE AZEVEDO LOPES FILHO

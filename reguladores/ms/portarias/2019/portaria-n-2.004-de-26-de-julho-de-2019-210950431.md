@@ -47,8 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>310620</p></td><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>0026697</p></td><td><p>MUNICIPAL</p></td><td><p>34233</p></td><td><p>CAPS III</p></td><td><p>06.18 - CAPS III</p></td><td><p>1.009.608,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 310620 | MG | BELO HORIZONTE | 0026697 | MUNICIPAL | 34233 | CAPS III | 06.18 - CAPS III | 1.009.608,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>310620</p></td><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>0027626</p></td><td><p>MUNICIPAL</p></td><td><p>52933</p></td><td><p>CAPS</p></td><td><p>06.19 - CAPS ÁLCOOL E DROGAS</p></td><td><p>06.35 - CAPS AD III</p></td><td><p>782.640,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 310620 | MG | BELO HORIZONTE | 0027626 | MUNICIPAL | 52933 | CAPS | 06.19 - CAPS ÁLCOOL E DROGAS | 06.35 - CAPS AD III | 782.640,00 |

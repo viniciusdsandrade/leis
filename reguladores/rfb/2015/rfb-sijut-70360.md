@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70360/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70360/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70360"
-sha256_texto: "2d8358b9b7fbfb6c873d9b27649775cbaf505b22659049d76ca46a4391f0f48d"
+sha256_texto: "3f4dcf84dbe89238afab2ffdabb9ba714028b801eb0a175d8f9869be929a7c08"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 4, de 16 de novembro de 2015
@@ -41,4 +41,19 @@ Relação das pessoas físicas e jurídicas excluídas do Parcelamento Especial 
 
 a
 
-<table>  		<col>  		<col>  		<tr>  			<td colspan="2">  				<p>Parcelamento  				Especial (Paes)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				/ CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.327.017/0001-58</p>  			</td>  			<td>  				<p>COLOMBO  				COMERCIO DE PAES E DOCES LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.819.550/0001-08</p>  			</td>  			<td>  				<p>R.B.  				MANUTENÇÕES E REPAROS – EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>07.156.482/0001-12</p>  			</td>  			<td>  				<p>ESTUDANTE  				REPRESENTAÇÕES LTDA – EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>07.201.171/0001-28</p>  			</td>  			<td>  				<p>POSTO  				DE MOLAS CEARA LTDA – ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>07.344.385/0001-53</p>  			</td>  			<td>  				<p>CERAMICA  				ROCHA LTDA – ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>07.646.912/0001-84</p>  			</td>  			<td>  				<p>CONFIANÇA  				COM IND GRAFICA EDITORA LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.478.279/0001-77</p>  			</td>  			<td>  				<p>SILVIA  				HELENA MOREIRA DE SOUSA – ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.652.609/0001-61</p>  			</td>  			<td>  				<p>CERAMICA  				ARAIBU LTDA – ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>34.987.909/0001-05</p>  			</td>  			<td>  				<p>EDLANY  				PINTO CORDEIRO – ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>000.151.993-04</p>  			</td>  			<td>  				<p>JOSÉ  				ISAAC PONTES FILHO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>001.823.623-53</p>  			</td>  			<td>  				<p>FRANCISCO  				GOMES DA SILVA CAMARA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>053.741.033-34</p>  			</td>  			<td>  				<p>ARNALDO  				ROCHA LEITE</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td colspan="2">Parcelamento Especial (Paes)</td></tr>
+<tr><td>CNPJ / CPF</td><td>NOME</td></tr>
+<tr><td>00.327.017/0001-58</td><td>COLOMBO COMERCIO DE PAES E DOCES LTDA</td></tr>
+<tr><td>01.819.550/0001-08</td><td>R.B. MANUTENÇÕES E REPAROS – EPP</td></tr>
+<tr><td>07.156.482/0001-12</td><td>ESTUDANTE REPRESENTAÇÕES LTDA – EPP</td></tr>
+<tr><td>07.201.171/0001-28</td><td>POSTO DE MOLAS CEARA LTDA – ME</td></tr>
+<tr><td>07.344.385/0001-53</td><td>CERAMICA ROCHA LTDA – ME</td></tr>
+<tr><td>07.646.912/0001-84</td><td>CONFIANÇA COM IND GRAFICA EDITORA LTDA</td></tr>
+<tr><td>10.478.279/0001-77</td><td>SILVIA HELENA MOREIRA DE SOUSA – ME</td></tr>
+<tr><td>11.652.609/0001-61</td><td>CERAMICA ARAIBU LTDA – ME</td></tr>
+<tr><td>34.987.909/0001-05</td><td>EDLANY PINTO CORDEIRO – ME</td></tr>
+<tr><td>000.151.993-04</td><td>JOSÉ ISAAC PONTES FILHO</td></tr>
+<tr><td>001.823.623-53</td><td>FRANCISCO GOMES DA SILVA CAMARA</td></tr>
+<tr><td>053.741.033-34</td><td>ARNALDO ROCHA LEITE</td></tr>
+</table>

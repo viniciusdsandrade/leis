@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3579/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3579/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3579"
-sha256_texto: "977735d98aacd004a26a662f37ded97061d69e600e78b5502806582dedac978f"
+sha256_texto: "99594ee74d5e33c91d17a2b9c5dcf2eb8fb6cdc4102e36a6b32c2a4ed0783ccc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 10, de 5 de abril de 2001
@@ -31,4 +31,130 @@ ANEXO ÚNICO
 
 Nome do veículo: PICCOLO Versão: Microônibus Capacidade de transporte: 21 (vinte e uma) pessoas sentadas, incluindo o condutor e o cobrador Tipo de Ignição: por compressão Cilindradas: de 3.972 a 4.300 cm3 Marcas: VW/Induscar, M.Benz/Induscar, Agrale/Induscar Fabricantes: VW/Induscar, M.Benz/Induscar, Agrale/Induscar Ano: 2001
 
-<table>   <tr>    <td>    <p><strong>Nome do veículo: APACHE S21</strong><br>    Versão: Ônibus<br>    Capacidade de transporte: 40 (quarenta) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindradas: de 4.249 a 9.000 cm³<br>    Marcas: VW/Induscar, Ford/Induscar, M.Benz/Induscar, Volvo/Induscar,    Scania/Induscar<br>    Fabricantes: VW/Induscar, Ford/Induscar, M.Benz/Induscar, Volvo/Induscar,    Scania/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p><strong>Nome do veículo: MILLENNIUM</strong><br>    Versão: Ônibus<br>    Capacidade de transporte: 47 (quarenta e sete) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindradas: de 5.958 a 9.600 cm³<br>    Marcas: M.Benz/Induscar, Volvo/Induscar, Scania/Induscar<br>    Fabricantes: M.Benz/Induscar, Volvo/Induscar, Scania/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p>No<strong>me do veículo: ALPHA    INTERCITY</strong><br>    Versão: Ônibus<br>    Capacidade de transporte: 45 (quarenta ecinco) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindradas: de 4.249 a 6.450 cm³<br>    Marcas: VW/Induscar, Ford/Induscar, M.Benz/Induscar<br>    Fabricantes: VW/Induscar, Ford/Induscar, M.Benz/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p><strong>Nome do veículo: PAPA-FILA    ARTICULADO</strong><br>    Versão: Ônibus<br>    Capacidade de transporte: 42 (quarenta e duas) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindrada: 9.600 cm³<br>    Marca: Volvo/Induscar<br>    Fabricante: Volvo/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p><strong>Nome do veículo: PAPA-FILA    BIARTICULADO</strong><br>    Versão: Ônibus<br>    Capacidade de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindrada: 9.600 cm³<br>    Marca: Volvo/Induscar<br>    Fabricante: Volvo/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p><strong>Nome do veículo: PICCOLO</strong><br>    Versão: Microônibus<br>    Capacidade de transporte: 21 (vinte e uma) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindradas: de 3.972 a 4.300 cm³<br>    Marcas: VW/Induscar, M.Benz/Induscar, Agrale/Induscar<br>    Fabricantes: VW/Induscar, M.Benz/Induscar, Agrale/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p><strong>Nome do veículo: PICCOLINO</strong><br>    Versão: Microônibus<br>    Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindradas: de 3.972 a 4.300 cm³<br>    Marcas: VW/Induscar, M.Benz/Induscar, Agrale/Induscar<br>    Fabricantes: VW/Induscar, M.Benz/Induscar, Agrale/Induscar<br>    Ano: 2001</p>    </td>   </tr>   <tr>    <td>    <p><strong>Nome do veículo: BAMBINO</strong><br>    Versão: Microônibus<br>    Capacidade de transporte: 21 (vinte e uma) pessoas sentadas, incluindo o    condutor e o cobrador<br>    Tipo de Ignição: por compressão<br>    Cilindrada: de 2.495 cm³<br>    Marca: M.Benz/Induscar<br>    Fabricantes: M.Benz/Induscar<br>    Ano: 2001</p>    </td>   </tr>  </table>
+**Nome do veículo: APACHE S21**
+
+Versão: Ônibus
+
+Capacidade de transporte: 40 (quarenta) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindradas: de 4.249 a 9.000 cm³
+
+Marcas: VW/Induscar, Ford/Induscar, M.Benz/Induscar, Volvo/Induscar, Scania/Induscar
+
+Fabricantes: VW/Induscar, Ford/Induscar, M.Benz/Induscar, Volvo/Induscar, Scania/Induscar
+
+Ano: 2001
+
+**Nome do veículo: MILLENNIUM**
+
+Versão: Ônibus
+
+Capacidade de transporte: 47 (quarenta e sete) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindradas: de 5.958 a 9.600 cm³
+
+Marcas: M.Benz/Induscar, Volvo/Induscar, Scania/Induscar
+
+Fabricantes: M.Benz/Induscar, Volvo/Induscar, Scania/Induscar
+
+Ano: 2001
+
+No**me do veículo: ALPHA INTERCITY**
+
+Versão: Ônibus
+
+Capacidade de transporte: 45 (quarenta ecinco) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindradas: de 4.249 a 6.450 cm³
+
+Marcas: VW/Induscar, Ford/Induscar, M.Benz/Induscar
+
+Fabricantes: VW/Induscar, Ford/Induscar, M.Benz/Induscar
+
+Ano: 2001
+
+**Nome do veículo: PAPA-FILA ARTICULADO**
+
+Versão: Ônibus
+
+Capacidade de transporte: 42 (quarenta e duas) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindrada: 9.600 cm³
+
+Marca: Volvo/Induscar
+
+Fabricante: Volvo/Induscar
+
+Ano: 2001
+
+**Nome do veículo: PAPA-FILA BIARTICULADO**
+
+Versão: Ônibus
+
+Capacidade de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindrada: 9.600 cm³
+
+Marca: Volvo/Induscar
+
+Fabricante: Volvo/Induscar
+
+Ano: 2001
+
+**Nome do veículo: PICCOLO**
+
+Versão: Microônibus
+
+Capacidade de transporte: 21 (vinte e uma) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindradas: de 3.972 a 4.300 cm³
+
+Marcas: VW/Induscar, M.Benz/Induscar, Agrale/Induscar
+
+Fabricantes: VW/Induscar, M.Benz/Induscar, Agrale/Induscar
+
+Ano: 2001
+
+**Nome do veículo: PICCOLINO**
+
+Versão: Microônibus
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindradas: de 3.972 a 4.300 cm³
+
+Marcas: VW/Induscar, M.Benz/Induscar, Agrale/Induscar
+
+Fabricantes: VW/Induscar, M.Benz/Induscar, Agrale/Induscar
+
+Ano: 2001
+
+**Nome do veículo: BAMBINO**
+
+Versão: Microônibus
+
+Capacidade de transporte: 21 (vinte e uma) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindrada: de 2.495 cm³
+
+Marca: M.Benz/Induscar
+
+Fabricantes: M.Benz/Induscar
+
+Ano: 2001

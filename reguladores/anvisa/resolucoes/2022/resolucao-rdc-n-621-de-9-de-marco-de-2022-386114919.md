@@ -569,8 +569,32 @@ ANTONIO BARRA TORRES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TERMO DE RESPONSABILIDADE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Calibração/Qualificação de Equipamento/Instrumentos</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eu, nome, inscrito no CPF nº. e CRF/UF nº. , Responsável Técnico do razão social do laboratório candidato à Centro de Equivalência Farmacêutica / Centro candidato à renovação de sua habilitação / Centro ou Laboratório contratado na terceirização de ensaios, inscrito no CNPJ nº. , mediante este instrumento, declaro responsabilizar-me em garantir a calibração/qualificação de todos os equipamentos e instrumentos do laboratório pelo qual sou responsável; em cumprir o cronograma de calibração/qualificação de equipamentos e instrumentos estabelecidos no Portal da Anvisa, no sítio da Equivalência Farmacêutica; em garantir que a faixa na qual o equipamento ou instrumento foi calibrado ou qualificado está de acordo com a forma farmacêutica a que se destina e em garantir que os resultados descritos nos certificados de calibração/qualificação estão dentro das especificações ou critérios de aceitação estabelecidos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>____________________________________</p><p>localidade e data</p><p>__________________________________________</p><p>assinatura do Responsável Técnico</p></td>     </tr>    </tbody>   </table>
+**TERMO DE RESPONSABILIDADE**
+
+**Calibração/Qualificação de Equipamento/Instrumentos**
+
+Eu, nome, inscrito no CPF nº. e CRF/UF nº. , Responsável Técnico do razão social do laboratório candidato à Centro de Equivalência Farmacêutica / Centro candidato à renovação de sua habilitação / Centro ou Laboratório contratado na terceirização de ensaios, inscrito no CNPJ nº. , mediante este instrumento, declaro responsabilizar-me em garantir a calibração/qualificação de todos os equipamentos e instrumentos do laboratório pelo qual sou responsável; em cumprir o cronograma de calibração/qualificação de equipamentos e instrumentos estabelecidos no Portal da Anvisa, no sítio da Equivalência Farmacêutica; em garantir que a faixa na qual o equipamento ou instrumento foi calibrado ou qualificado está de acordo com a forma farmacêutica a que se destina e em garantir que os resultados descritos nos certificados de calibração/qualificação estão dentro das especificações ou critérios de aceitação estabelecidos.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+localidade e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+assinatura do Responsável Técnico
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TERMO DE RESPONSABILIDADE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Qualificação de Analistas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eu, nome, inscrito no CPF nº. e CRF/UF nº. , Responsável Técnico do razão social do laboratório candidato à Centro de Equivalência Farmacêutica / Centro candidato à renovação de sua habilitação / Centro ou Laboratório contratado na terceirização de ensaios, inscrito no CNPJ nº. , mediante este instrumento, declaro responsabilizar-me pela devida qualificação dos analistas envolvidos com os seguintes ensaios ou escopos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>_______________________________________</p><p>localidade e data</p><p>________________________________________</p><p>assinatura do Responsável Técnico</p></td>     </tr>    </tbody>   </table>
+**TERMO DE RESPONSABILIDADE**
+
+**Qualificação de Analistas**
+
+Eu, nome, inscrito no CPF nº. e CRF/UF nº. , Responsável Técnico do razão social do laboratório candidato à Centro de Equivalência Farmacêutica / Centro candidato à renovação de sua habilitação / Centro ou Laboratório contratado na terceirização de ensaios, inscrito no CNPJ nº. , mediante este instrumento, declaro responsabilizar-me pela devida qualificação dos analistas envolvidos com os seguintes ensaios ou escopos:
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+localidade e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+assinatura do Responsável Técnico

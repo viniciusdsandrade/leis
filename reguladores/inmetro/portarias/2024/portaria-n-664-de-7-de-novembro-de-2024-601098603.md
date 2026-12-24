@@ -37,7 +37,31 @@ Considerando o que consta no processo SEI n.º 0052600.007601/2024-63; resolve:
 
 **Art. 2º** Serão observados os prazos e as hipóteses de aplicabilidade conforme tabela 1 a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato público de liberação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo máximo (dias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuência para importação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de objetos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de declaração do fornecedor - Serviço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprovação de modelo de instrumento de medição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>    </tbody>   </table>
+Tabela 1
+
+Ato público de liberação
+
+Prazo máximo (dias)
+
+Anuência para importação
+
+7
+
+Registro de objetos
+
+7
+
+Registro de declaração do fornecedor - Serviço
+
+100
+
+Aprovação de modelo de instrumento de medição
+
+150
+
+Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados
+
+60
 
 (...)
 

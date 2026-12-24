@@ -53,10 +53,18 @@ GILBERTO OCCHI
 
 ## ANEXO I — Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Unidade de Apoio</p></td><td><p>Identificação da Embarcação</p></td></tr><tr><td><p>AC</p></td><td><p>1200394</p></td><td><p>Porto Walter</p></td><td><p>0000005487</p></td><td><p>4</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Unidade de Apoio | Identificação da Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| AC | 1200394 | Porto Walter | 0000005487 | 4 | - |
 
 ## ANEXO II — Profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>0000014788</p></td><td><p>-</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>0001582178</p></td><td><p>-</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>0000014796</p></td><td><p>-</p></td><td><p>5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1501303</p></td><td><p>Barcarena</p></td><td><p>0000019283</p></td><td><p>4</p></td><td><p>-</p></td><td><p>3</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1501303</p></td><td><p>Barcarena</p></td><td><p>0000019380</p></td><td><p>4*</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1304203 | Tefé | 0000014788 | - | 3 | - | - | - |
+| AM | 1304203 | Tefé | 0001582178 | - | 3 | - | - | - |
+| AM | 1304203 | Tefé | 0000014796 | - | 5 | - | - | - |
+| PA | 1501303 | Barcarena | 0000019283 | 4 | - | 3 | - | 2 |
+| PA | 1501303 | Barcarena | 0000019380 | 4\* | - | 1 | - | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS), acrescidos à composição mínima das ESFR, já se encontram credenciados para o respectivo município.

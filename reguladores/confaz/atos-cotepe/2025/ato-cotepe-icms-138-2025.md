@@ -29,7 +29,18 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0001-92</p> </td> <td> <p>77.338.330</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0006-05</p> </td> <td> <p>78.556.773</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0008-69</p> </td> <td> <p>79.537.594</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0011-64</p> </td> <td> <p>12.470.819</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0012-45</p> </td> <td> <p>12.761.562</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0013-26</p> </td> <td> <p>12.761.554</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0014-07</p> </td> <td> <p>12.879.466</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>RJ</p> </td> <td> <p>04.954.351/0016-79</p> </td> <td> <p>14.823.522</p> </td> <td> <p>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>132</td><td>RJ</td><td>04.954.351/0001-92</td><td>77.338.330</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>133</td><td>RJ</td><td>04.954.351/0006-05</td><td>78.556.773</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>134</td><td>RJ</td><td>04.954.351/0008-69</td><td>79.537.594</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>135</td><td>RJ</td><td>04.954.351/0011-64</td><td>12.470.819</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>136</td><td>RJ</td><td>04.954.351/0012-45</td><td>12.761.562</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>137</td><td>RJ</td><td>04.954.351/0013-26</td><td>12.761.554</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>138</td><td>RJ</td><td>04.954.351/0014-07</td><td>12.879.466</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+<tr><td>139</td><td>RJ</td><td>04.954.351/0016-79</td><td>14.823.522</td><td>SUBSEA 7 DO BRASIL SERVIÇOS LTDA</td></tr>
+</table>
 
 ”.
 

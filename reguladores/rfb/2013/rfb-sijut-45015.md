@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45015/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45015/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45015"
-sha256_texto: "ddf282b315d561fe366f3a88a396215a6e962d24f38e03444e084ba37b5fa825"
+sha256_texto: "90e36f0ad37825483d61ad789868480a87b5e04188af232b0a399a1baaa59bf9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 32, de 19 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>   <tr>    <td>    <p>Nº REGISTRO (CPF): </p>    </td>    <td>    <p>NOME: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>014.681.806-73 </p>    </td>    <td>    <p>DIEGO MARCELINO COSTA </p>    </td>    <td>    <p>10660.721986/2013-68 </p>    </td>   </tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 014.681.806-73 | DIEGO MARCELINO COSTA | 10660.721986/2013-68 |
 
 NEWTON KLEBER DE ABREU JÚNIOR
 

@@ -25,7 +25,9 @@ A SECRETÁRIA NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL - SUBSTITUTA DO MIN
 
 b) Consórcios Públicos Municipais:
 
-<table><tr></tr><tr><td><p>Consórcios Públicos Municipais Convenentes</p></td><td><p>Nº Convênio</p></td><td><p>Nº SICONV</p></td><td><p>Processo</p></td><td><p>Valor OBTV para Convenente</p></td></tr><tr><td><p>Consórcio Público Portal do Sertão</p></td><td><p>016/2013</p></td><td><p>794638</p></td><td><p>71000.024414/2013-03</p></td><td><p>R$ 256.429,32</p></td></tr></table>
+| Consórcios Públicos Municipais Convenentes | Nº Convênio | Nº SICONV | Processo | Valor OBTV para Convenente |
+| --- | --- | --- | --- | --- |
+| Consórcio Público Portal do Sertão | 016/2013 | 794638 | 71000.024414/2013-03 | R$ 256.429,32 |
 
 **Art. 2º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

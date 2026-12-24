@@ -23,7 +23,11 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material científico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Christina Islas Lynggaard</p></td>      <td rowspan="1" colspan="1"><p>Dinamarquesa</p></td>      <td rowspan="1" colspan="1"><p>Globe Institute, University of Copenhagen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kristine Bohmann</p></td>      <td rowspan="1" colspan="1"><p>Dinamarquesa</p></td>      <td rowspan="1" colspan="1"><p>Globe Institute, University of Copenhagen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kasun Harshana Bodawatta</p></td>      <td rowspan="1" colspan="1"><p>Esrilanquês</p></td>      <td rowspan="1" colspan="1"><p>Globe Institute, University of Copenhagen</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Christina Islas Lynggaard | Dinamarquesa | Globe Institute, University of Copenhagen |
+| Kristine Bohmann | Dinamarquesa | Globe Institute, University of Copenhagen |
+| Kasun Harshana Bodawatta | Esrilanquês | Globe Institute, University of Copenhagen |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade da Floresta Nacional de Carajás e sua zona de amortecimento, Parauapebas, Canaã dos Carajás, Pará, com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 90105-2.
 

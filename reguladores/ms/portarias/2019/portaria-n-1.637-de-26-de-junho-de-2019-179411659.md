@@ -57,4 +57,7 @@ JOAO GABBARDO DOS REIS
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMBIÊNCIA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>41090291000119022</p></td><td><p>37670016</p></td><td><p>99.996,00</p></td><td><p>99.996,00</p></td><td><p>10302201585350026</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>99.996,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | RECIFE | FUNDO MUNICIPAL DE SAUDE | 41090291000119022 | 37670016 | 99.996,00 | 99.996,00 | 10302201585350026 |
+| TOTAL | 1 PROPOSTAS |  | 99.996,00 |  |  |  |  |

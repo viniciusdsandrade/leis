@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41341/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41341/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41341"
-sha256_texto: "2c37923472297fb21370909d6405c2779d5a86b1c646ea32b037f4185ef107fd"
+sha256_texto: "43df023e652337f27625a8e3d06e473faaf0f63e39e522fcd71f530202e34ead"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRRF06 nº 191, de 16 de abril de 2013
@@ -25,7 +25,19 @@ O SUPERINTENDENTE-SUBSTITUTO DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL,
 
 Art. 1º- Transferir para a Delegacia da Receita Federal do Brasil em Montes Claros/MG, até o dia 31 de dezembro de 2013, a competência definida no artigos 75 da Instrução Normativa RFB nº 1.300, de 20 de novembro de 2012, para executar os procedimentos relativos à compensação de contribuições previdenciárias informadas em Guia de Recolhimento do Fundo de Garantia por Tempo de Serviço e Informações à Previdência Social - GFIP, através do sistema AUDCOMP-P, dos contribuintes relacionados abaixo, com jurisdição na Delegacia da Receita Federal do Brasil em Coronel Fabriciano/ MG.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>ANO </p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>05.646.373/0001-58 </p>    </td>    <td rowspan="3">    <p>LFX Construção Tecnologia de Concreto e Comércio    Ltda </p>    </td>    <td>    <p>2010 </p>    </td>   </tr>   <tr>    <td>    <p>2011 </p>    </td>   </tr>   <tr>    <td>    <p>2012 </p>    </td>   </tr>   <tr>    <td>    <p>11.616.556/0001-23 </p>    </td>    <td>    <p>EMALTO Estruturas Metálicas Ltda </p>    </td>    <td>    <p>2012 </p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>18.922.815/0001-93 </p>    </td>    <td rowspan="2">    <p>PROTEÇÃO E VESTUÁRIO IND E COM. LTDA </p>    </td>    <td>    <p>2011 </p>    </td>   </tr>   <tr>    <td>    <p>2012 </p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>19.160.126/0001-51 </p>    </td>    <td rowspan="3">    <p>FERMAG FERRITAS MAGNÉTICAS LTDA </p>    </td>    <td>    <p>2009 </p>    </td>   </tr>   <tr>    <td>    <p>2010 </p>    </td>   </tr>   <tr>    <td>    <p>2011 </p>    </td>   </tr>   <tr>    <td>    <p>21.025.986/0001-24 </p>    </td>    <td>    <p>EMALTO Indústria Mecânica Ltda </p>    </td>    <td>    <p>2012 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td></td><td>ANO</td></tr>
+<tr><td rowspan="3">05.646.373/0001-58</td><td rowspan="3">LFX Construção Tecnologia de Concreto e Comércio Ltda</td><td>2010</td></tr>
+<tr><td>2011</td></tr>
+<tr><td>2012</td></tr>
+<tr><td>11.616.556/0001-23</td><td>EMALTO Estruturas Metálicas Ltda</td><td>2012</td></tr>
+<tr><td rowspan="2">18.922.815/0001-93</td><td rowspan="2">PROTEÇÃO E VESTUÁRIO IND E COM. LTDA</td><td>2011</td></tr>
+<tr><td>2012</td></tr>
+<tr><td rowspan="3">19.160.126/0001-51</td><td rowspan="3">FERMAG FERRITAS MAGNÉTICAS LTDA</td><td>2009</td></tr>
+<tr><td>2010</td></tr>
+<tr><td>2011</td></tr>
+<tr><td>21.025.986/0001-24</td><td>EMALTO Indústria Mecânica Ltda</td><td>2012</td></tr>
+</table>
 
 **Parágrafo único.** Esta transferência não exclui a competência regimental da Delegacia da Receita Federal do Brasil em Coronel Fabriciano/MG, que poderá atuar de forma concorrente.
 

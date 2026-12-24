@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67217/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67217/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67217"
-sha256_texto: "841f2b4f043e6739a983f2a2d429aa4e8463b43677f45662cc1fabce2b53d7e4"
+sha256_texto: "40600d2db5d48c26b7e8d7509c95d29b9bbd4b479cf9643a46568333d387b549"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 31, de 19 de agosto de 2015
@@ -43,4 +43,5 @@ Saldo devedor equivalente a, pelo menos, três parcelas consecutivas do Paes.
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>46.388.435/0001-56</p>  		</td>  		<td>  			<p>49.568.371/0001-63</p>  		</td>  		<td>  			<p>50.341.395/0001-64</p>  		</td>  	</tr>  </table>
+| 46.388.435/0001-56 | 49.568.371/0001-63 | 50.341.395/0001-64 |
+| --- | --- | --- |

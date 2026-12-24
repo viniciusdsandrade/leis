@@ -29,4 +29,14 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICIPIO</p></td></tr><tr><td><p>25000.010145/2019-68</p></td><td><p>RODRIGO MARTINS DE FREITAS</p></td><td><p>5100408</p></td><td><p>MT</p></td><td><p>JUARA</p></td></tr><tr><td><p>25000.224091/2018-35</p></td><td><p>FRANCY ANNE OLIVEIRA CAMARA</p></td><td><p>2700402</p></td><td><p>AL</p></td><td><p>COITE DO NOIA</p></td></tr><tr><td><p>25000.223268/2018-86</p></td><td><p>JOSE RICARDO RODRIGUES SOARES</p></td><td><p>2601149</p></td><td><p>PE</p></td><td><p>CARUARU</p></td></tr><tr><td><p>25000.007494/2019-01</p></td><td><p>JAQUELINE DE SOUZA SANTA QUITERIA</p></td><td><p>2902352</p></td><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td></tr><tr><td><p>25000.007496/2019-91</p></td><td><p>HADAILTON AMARAL JUNIOR</p></td><td><p>2902387</p></td><td><p>BA</p></td><td><p>GLORIA</p></td></tr><tr><td><p>25000.010698/2018-30</p></td><td><p>LEANDRO RODRIGUES COSTA ESTEVES</p></td><td><p>5200693</p></td><td><p>GO</p></td><td><p>URUAÇU</p></td></tr><tr><td><p>25000.224436/2018-51</p></td><td><p>THAYLINE SARA DE OLIVEIRA PEREIRA</p></td><td><p>3504041</p></td><td><p>SP</p></td><td><p>GUARULHOS</p></td></tr><tr><td><p>25000.216910/2018-71</p></td><td><p>ALEXANDRE NOGUEIRA FIXINA</p></td><td><p>2301300</p></td><td><p>CE</p></td><td><p>SOBRAL</p></td></tr><tr><td><p>25000.223164/2018-71</p></td><td><p>MILENA GOMES DOS SANTOS DE OLIVEIRA</p></td><td><p>2301308</p></td><td><p>CE</p></td><td><p>IPU</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICIPIO |
+| --- | --- | --- | --- | --- |
+| 25000.010145/2019-68 | RODRIGO MARTINS DE FREITAS | 5100408 | MT | JUARA |
+| 25000.224091/2018-35 | FRANCY ANNE OLIVEIRA CAMARA | 2700402 | AL | COITE DO NOIA |
+| 25000.223268/2018-86 | JOSE RICARDO RODRIGUES SOARES | 2601149 | PE | CARUARU |
+| 25000.007494/2019-01 | JAQUELINE DE SOUZA SANTA QUITERIA | 2902352 | BA | FEIRA DE SANTANA |
+| 25000.007496/2019-91 | HADAILTON AMARAL JUNIOR | 2902387 | BA | GLORIA |
+| 25000.010698/2018-30 | LEANDRO RODRIGUES COSTA ESTEVES | 5200693 | GO | URUAÇU |
+| 25000.224436/2018-51 | THAYLINE SARA DE OLIVEIRA PEREIRA | 3504041 | SP | GUARULHOS |
+| 25000.216910/2018-71 | ALEXANDRE NOGUEIRA FIXINA | 2301300 | CE | SOBRAL |
+| 25000.223164/2018-71 | MILENA GOMES DOS SANTOS DE OLIVEIRA | 2301308 | CE | IPU |

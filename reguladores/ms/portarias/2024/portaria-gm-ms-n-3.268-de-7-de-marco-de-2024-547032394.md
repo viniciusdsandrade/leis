@@ -37,8 +37,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — VALORES DESTINADOS AOS ESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.285.591,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO ESTADUAL | IBGE | Total |
+| --- | --- | --- | --- |
+| SC | Santa Catarina | 420000 | R$ 2.285.591,00 |
 
 ## ANEXO II — VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Dom Cavati</p></td>      <td rowspan="1" colspan="1"><p>312250</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.338,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| MG | Dom Cavati | 312250 | R$ 14.338,00 |

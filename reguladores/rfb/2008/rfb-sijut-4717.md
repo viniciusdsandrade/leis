@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4717/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4717/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4717"
-sha256_texto: "617e209323473872c32652788ecb23dbb7135db0a18b24dce0206a40810f2b90"
+sha256_texto: "747cb30340f5aa4902a2244eb154d70dd3874ae9ac419fa6bbe83abd0f11f58c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 43, de 10 de setembro de 2008
@@ -27,7 +27,9 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço Milhão Azul 27/8/2008
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I                    </p>          <div>          </div>        </td>        <td>          <p>Maço                    </p>          <div>          </div>        </td>        <td>          <p>Milhão                    </p>          <div>          </div>        </td>        <td>          <p>Azul                    </p>          <div>          </div>        </td>        <td>          <p>27/8/2008</p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Milhão | Azul | 27/8/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

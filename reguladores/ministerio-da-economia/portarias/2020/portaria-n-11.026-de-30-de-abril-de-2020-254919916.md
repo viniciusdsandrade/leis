@@ -33,7 +33,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>256.000</p></td><td><p>336.000</p></td><td><p>361.000</p></td><td><p>386.000</p></td><td><p>411.000</p></td><td><p>436.000</p></td><td><p>461.000</p></td><td><p>486.000</p></td><td><p>486.000</p></td></tr></table>
+| Órgãos | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações | 256.000 | 336.000 | 361.000 | 386.000 | 411.000 | 436.000 | 461.000 | 486.000 | 486.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 - Ministério da Cidadania</p></td><td><p>21.000</p></td><td><p>36.000</p></td><td><p>40.000</p></td><td><p>44.242</p></td><td><p>44.242</p></td><td><p>44.242</p></td><td><p>44.242</p></td><td><p>44.242</p></td><td><p>44.242</p></td></tr></table>
+| Órgãos | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 55000 - Ministério da Cidadania | 21.000 | 36.000 | 40.000 | 44.242 | 44.242 | 44.242 | 44.242 | 44.242 | 44.242 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -55,7 +59,11 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>256.000</p></td><td><p>336.000</p></td><td><p>361.000</p></td><td><p>386.000</p></td><td><p>411.000</p></td><td><p>436.000</p></td><td><p>461.000</p></td><td><p>486.000</p></td><td><p>486.000</p></td></tr><tr><td><p>39250 - Agência Nacional de Transportes Terrestres - ANTT*</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>1.500</p></td><td><p>1.000</p></td><td><p>500</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>258.000</p></td><td><p>338.000</p></td><td><p>363.000</p></td><td><p>387.500</p></td><td><p>412.000</p></td><td><p>436.500</p></td><td><p>461.000</p></td><td><p>486.000</p></td><td><p>486.000</p></td></tr></table>
+| Órgãos | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações | 256.000 | 336.000 | 361.000 | 386.000 | 411.000 | 436.000 | 461.000 | 486.000 | 486.000 |
+| 39250 - Agência Nacional de Transportes Terrestres - ANTT\* | 2.000 | 2.000 | 2.000 | 1.500 | 1.000 | 500 | - | - | - |
+| Total | 258.000 | 338.000 | 363.000 | 387.500 | 412.000 | 436.500 | 461.000 | 486.000 | 486.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,7 +77,13 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>30000 - Ministério da Justiça e Segurança Pública</p></td><td><p>21.000</p></td><td><p>26.000</p></td><td><p>30.000</p></td><td><p>34.242</p></td><td><p>34.242</p></td><td><p>34.242</p></td><td><p>34.242</p></td><td><p>34.242</p></td><td><p>34.242</p></td></tr><tr><td><p>32000 - Ministério de Minas e Energia</p></td><td><p>62.080</p></td><td><p>54.161</p></td><td><p>46.241</p></td><td><p>38.322</p></td><td><p>30.402</p></td><td><p>22.483</p></td><td><p>14.563</p></td><td><p>6.643</p></td><td><p>-</p></td></tr><tr><td><p>39250 - Agência Nacional de Transportes Terrestres - ANTT*</p></td><td><p>5.000</p></td><td><p>5.000</p></td><td><p>4.250</p></td><td><p>3.500</p></td><td><p>2.750</p></td><td><p>2.000</p></td><td><p>1.250</p></td><td><p>500</p></td><td><p>-</p></td></tr><tr><td><p>55000 - Ministério da Cidadania</p></td><td><p>-</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td></tr><tr><td><p>Total</p></td><td><p>88.080</p></td><td><p>95.161</p></td><td><p>90.491</p></td><td><p>86.064</p></td><td><p>77.394</p></td><td><p>68.725</p></td><td><p>60.055</p></td><td><p>51.385</p></td><td><p>44.242</p></td></tr></table>
+| Órgãos | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 - Ministério da Justiça e Segurança Pública | 21.000 | 26.000 | 30.000 | 34.242 | 34.242 | 34.242 | 34.242 | 34.242 | 34.242 |
+| 32000 - Ministério de Minas e Energia | 62.080 | 54.161 | 46.241 | 38.322 | 30.402 | 22.483 | 14.563 | 6.643 | - |
+| 39250 - Agência Nacional de Transportes Terrestres - ANTT\* | 5.000 | 5.000 | 4.250 | 3.500 | 2.750 | 2.000 | 1.250 | 500 | - |
+| 55000 - Ministério da Cidadania | - | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| Total | 88.080 | 95.161 | 90.491 | 86.064 | 77.394 | 68.725 | 60.055 | 51.385 | 44.242 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -83,7 +97,9 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS COM 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF*</p></td><td><p>2.400</p></td><td><p>1.400</p></td><td><p>4.090</p></td><td><p>3.090</p></td><td><p>2.090</p></td><td><p>1.090</p></td><td><p>90</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Órgãos | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF\* | 2.400 | 1.400 | 4.090 | 3.090 | 2.090 | 1.090 | 90 | - | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

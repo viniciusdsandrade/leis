@@ -25,7 +25,9 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 Art. 1oExcluir a seguinte fonte de recursos no Anexo à Portaria SOF no1, de 19 de fevereiro de 2001:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>31</p></td><td><p>Selos de Controle e Lojas Francas</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 31 | Selos de Controle e Lojas Francas |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação, operando efeitos retroativos às receitas orçamentárias arrecadadas a partir de 1º de janeiro de 2018.
 

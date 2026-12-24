@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Estado da Fazenda do Espírito Sa
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>57.</p> </td> <td> <p>ABOVE AVIACAO COMERCIO E IMPORTACAO DE AERONAVES E PECAS LTDA</p> <p>CNPJ: 44.078.055/0002-70</p> <p>IE: 083.842.43-8</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td>57.</td><td>ABOVE AVIACAO COMERCIO E IMPORTACAO DE AERONAVES E PECAS LTDA<br>CNPJ: 44.078.055/0002-70<br>IE: 083.842.43-8</td></tr>
+</table>
 
 ”.
 

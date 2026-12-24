@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 03 PR 01</p></td></tr><tr><td><p>II - membro: José Henrique Casemiro, oftalmologista, CRM 24536.</p></td></tr></table>
+I - Nº do SNT 1 11 03 PR 01
+
+II - membro: José Henrique Casemiro, oftalmologista, CRM 24536.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pela Portaria nº 2.046/SAS/MS, de 28 de dezembro de 2018, publicada no Diário Oficial da União nº 250, de 31 de dezembro de 2018, Seção 1, páginas 122, 123 e 124, o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 RJ 49</p></td></tr><tr><td><p>II - membro: Paulo Phillipe do Vale Ricardo Moreira, oftalmologista, CRM 52919780.</p></td></tr></table>
+I - Nº do SNT 1 11 16 RJ 49
+
+II - membro: Paulo Phillipe do Vale Ricardo Moreira, oftalmologista, CRM 52919780.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,7 +37,15 @@ INCREMENTO FINANCEIRO SNT RIM NÍVEL C: 24.48
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: UCPEL Hospital Universitário São Francisco de Paula - Associação Pelotense de Assistência e Cultura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Nº do SNT: 2 01 10 RS 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 92.238.914/0002-94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2253046</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Rua Marechal Deodoro, nº 1.123, Bairro: Centro, Pelotas/RS, CEP: 96.020-220.</p></td>     </tr>    </tbody>   </table>
+I - denominação: UCPEL Hospital Universitário São Francisco de Paula - Associação Pelotense de Assistência e Cultura
+
+II - Nº do SNT: 2 01 10 RS 10
+
+III - CNPJ: 92.238.914/0002-94
+
+IV - CNES: 2253046
+
+V - endereço: Rua Marechal Deodoro, nº 1.123, Bairro: Centro, Pelotas/RS, CEP: 96.020-220.
 
 **Art. 2º** As classificações concedidas aos serviços de transplante por meio desta Portaria, em conformidade com o art. 9º, Parágrafo Único, da Portaria GM/MS nº 1.262, de 12 de setembro de 2023, possuem validade por prazo indeterminado.
 

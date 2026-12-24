@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art.1º da SDCI/MDIC nº 54, de 08 de junho de 2018, o modelo de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Eletrificador de cerca, baseado em técnica digital</p></td><td><p>SH1800W</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Eletrificador de cerca, baseado em técnica digital | SH1800W |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

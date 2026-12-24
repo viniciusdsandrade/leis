@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>VALOR</p><p>R$</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>UNIDADE DE URGÊNCIA DE TERESINA PROF ZENON ROCHA HUT</p></td><td><p>5828856</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>53</p></td><td><p>53</p></td><td><p>2.544.000,00</p></td><td><p>7.632.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 221100 | TERESINA | UNIDADE DE URGÊNCIA DE TERESINA PROF ZENON ROCHA HUT | 5828856 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 53 | 53 | 2.544.000,00 | 7.632.000,00 |

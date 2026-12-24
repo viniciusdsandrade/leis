@@ -25,15 +25,56 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 Art. 1oExcluir do Anexo da Portaria SOF no45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.3.3.3.00.1.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público</p></td></tr><tr><td><p>1.3.3.3.00.2.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado</p></td></tr><tr><td><p>1.3.3.3.00.3.0</p></td><td><p>Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens</p></td></tr><tr><td><p>1.3.3.3.00.4.0</p></td><td><p>Cessão do Direito de Uso de Radiofrequência</p></td></tr><tr><td><p>1.3.3.3.00.5.0</p></td><td><p>Cessão do Direito de Exploração de Satélite Brasileiro</p></td></tr><tr><td><p>1.3.3.3.00.6.0</p></td><td><p>Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência</p></td></tr><tr><td><p>1.3.3.3.00.7.0</p></td><td><p>Concessão de Licenças e Autorizações da Agência Espacial Brasileira</p></td></tr><tr><td><p>1.3.3.3.00.9.0</p></td><td><p>Outras Delegações dos Serviços de Telecomunicação</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.3.3.3.00.1.0 | Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público |
+| 1.3.3.3.00.2.0 | Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado |
+| 1.3.3.3.00.3.0 | Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens |
+| 1.3.3.3.00.4.0 | Cessão do Direito de Uso de Radiofrequência |
+| 1.3.3.3.00.5.0 | Cessão do Direito de Exploração de Satélite Brasileiro |
+| 1.3.3.3.00.6.0 | Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência |
+| 1.3.3.3.00.7.0 | Concessão de Licenças e Autorizações da Agência Espacial Brasileira |
+| 1.3.3.3.00.9.0 | Outras Delegações dos Serviços de Telecomunicação |
 
 Art. 2oAlterar, no Anexo da Portaria SOF no45, de 2015, a descrição das seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.1.2.1.02.1.0</p></td><td><p>Taxa de Fiscalização de Instalação - TFI - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.1.2.1.02.2.0</p></td><td><p>Taxa de Fiscalização de Funcionamento - TFF - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.9.1.0.02.1.0</p></td><td><p>Multas Previstas na Lei Geral das Telecomunicações - Não Proveniente da Utilização de Posições Orbitais</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.1.2.1.02.1.0 | Taxa de Fiscalização de Instalação - TFI - Não Proveniente da Utilização de Posições Orbitais |
+| 1.1.2.1.02.2.0 | Taxa de Fiscalização de Funcionamento - TFF - Não Proveniente da Utilização de Posições Orbitais |
+| 1.9.1.0.02.1.0 | Multas Previstas na Lei Geral das Telecomunicações - Não Proveniente da Utilização de Posições Orbitais |
 
 Art. 3oIncluir, no Anexo da Portaria SOF no45, de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.1.2.1.02.3.0</p></td><td><p>Taxa de Fiscalização de Instalação - TFI - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.1.2.1.02.4.0</p></td><td><p>Taxa de Fiscalização de Funcionamento - TFF - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.01.0.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público</p></td></tr><tr><td><p>1.3.3.3.01.1.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.01.2.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.02.0.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado</p></td></tr><tr><td><p>1.3.3.3.02.1.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.02.2.0</p></td><td><p>Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado - Proveniente da utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.03.0.0</p></td><td><p>Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens</p></td></tr><tr><td><p>1.3.3.3.03.1.0</p></td><td><p>Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.03.2.0</p></td><td><p>Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.04.0.0</p></td><td><p>Cessão do Direito de Uso de Radiofrequência</p></td></tr><tr><td><p>1.3.3.3.04.1.0</p></td><td><p>Cessão do Direito de Uso de Radiofrequência - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.04.2.0</p></td><td><p>Cessão do Direito de Uso de Radiofrequência - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.05.0.0</p></td><td><p>Cessão do Direito de Exploração de Satélite Brasileiro</p></td></tr><tr><td><p>1.3.3.3.05.1.0</p></td><td><p>Cessão do Direito de Exploração de Satélite Brasileiro</p></td></tr><tr><td><p>1.3.3.3.06.0.0</p></td><td><p>Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência</p></td></tr><tr><td><p>1.3.3.3.06.1.0</p></td><td><p>Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.06.2.0</p></td><td><p>Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.07.0.0</p></td><td><p>Concessão de Licenças e Autorizações da Agência Espacial Brasileira</p></td></tr><tr><td><p>1.3.3.3.07.1.0</p></td><td><p>Concessão de Licenças e Autorizações da Agência Espacial Brasileira</p></td></tr><tr><td><p>1.3.3.3.49.0.0</p></td><td><p>Outras Delegações dos Serviços de Telecomunicação</p></td></tr><tr><td><p>1.3.3.3.49.1.0</p></td><td><p>Outras Delegações dos Serviços de Telecomunicação - Não Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.3.3.3.49.2.0</p></td><td><p>Outras Delegações dos Serviços de Telecomunicação - Proveniente da Utilização de Posições Orbitais</p></td></tr><tr><td><p>1.6.1.0.05.0.0</p></td><td><p>Serviços Técnicos e Aprovação de Laudos de Telecomunicações</p></td></tr><tr><td><p>1.6.1.0.05.1.0</p></td><td><p>Serviços Técnicos e Aprovação de Laudos de Telecomunicações</p></td></tr><tr><td><p>1.9.1.0.02.2.0</p></td><td><p>Multas Previstas na Lei Geral das Telecomunicações - Proveniente da Utilização de Posições Orbitais</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.1.2.1.02.3.0 | Taxa de Fiscalização de Instalação - TFI - Proveniente da Utilização de Posições Orbitais |
+| 1.1.2.1.02.4.0 | Taxa de Fiscalização de Funcionamento - TFF - Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.01.0.0 | Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público |
+| 1.3.3.3.01.1.0 | Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público - Não Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.01.2.0 | Delegação dos Serviços de Telecomunicação - Poder Concedente no Regime Público - Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.02.0.0 | Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado |
+| 1.3.3.3.02.1.0 | Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado - Não Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.02.2.0 | Delegação dos Serviços de Telecomunicação - Atividade Ordenadora no Regime Privado - Proveniente da utilização de Posições Orbitais |
+| 1.3.3.3.03.0.0 | Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens |
+| 1.3.3.3.03.1.0 | Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens - Não Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.03.2.0 | Delegação dos Serviços de Radiodifusão Sonora e de Sons e Imagens - Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.04.0.0 | Cessão do Direito de Uso de Radiofrequência |
+| 1.3.3.3.04.1.0 | Cessão do Direito de Uso de Radiofrequência - Não Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.04.2.0 | Cessão do Direito de Uso de Radiofrequência - Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.05.0.0 | Cessão do Direito de Exploração de Satélite Brasileiro |
+| 1.3.3.3.05.1.0 | Cessão do Direito de Exploração de Satélite Brasileiro |
+| 1.3.3.3.06.0.0 | Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência |
+| 1.3.3.3.06.1.0 | Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência - Não Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.06.2.0 | Transferência da Delegação dos Serviços de Telecomunicações ou do Direito de Uso de Radiofrequência - Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.07.0.0 | Concessão de Licenças e Autorizações da Agência Espacial Brasileira |
+| 1.3.3.3.07.1.0 | Concessão de Licenças e Autorizações da Agência Espacial Brasileira |
+| 1.3.3.3.49.0.0 | Outras Delegações dos Serviços de Telecomunicação |
+| 1.3.3.3.49.1.0 | Outras Delegações dos Serviços de Telecomunicação - Não Proveniente da Utilização de Posições Orbitais |
+| 1.3.3.3.49.2.0 | Outras Delegações dos Serviços de Telecomunicação - Proveniente da Utilização de Posições Orbitais |
+| 1.6.1.0.05.0.0 | Serviços Técnicos e Aprovação de Laudos de Telecomunicações |
+| 1.6.1.0.05.1.0 | Serviços Técnicos e Aprovação de Laudos de Telecomunicações |
+| 1.9.1.0.02.2.0 | Multas Previstas na Lei Geral das Telecomunicações - Proveniente da Utilização de Posições Orbitais |
 
 Art. 4oEsta Portaria entra em vigor na data de sua publicação, com efeitos retroativos a 1º de janeiro de 2019.
 

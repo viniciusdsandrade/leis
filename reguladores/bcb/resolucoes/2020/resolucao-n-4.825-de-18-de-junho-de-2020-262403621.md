@@ -39,6 +39,41 @@ Presidente do Banco Central do Brasil
 
 ## ANEXO
 
-<table><tr><td><p>Tabela 2 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2020 a 9/7/2021</p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados</p></td><td><p>Unidade</p></td><td><p>Preço Garantidor (R$/un)</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Abacaxi</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>0,64</p></td></tr><tr><td><p>Algodão em pluma</p></td><td><p>Nordeste (exceto BA-Sul) e Norte</p></td><td><p>15 kg</p></td><td><p>72,00</p></td></tr><tr><td><p>Alho</p></td><td><p>Sul</p></td><td><p>kg</p></td><td><p>7,44</p></td></tr><tr><td></td><td><p>Centro-Oeste, Nordeste e Sudeste</p></td><td></td><td><p>6,06</p></td></tr><tr><td><p>Banana</p></td><td><p>Brasil (exceto SC e MT)</p></td><td><p>20 kg</p></td><td><p>17,76</p></td></tr><tr><td></td><td><p>SC e MT</p></td><td></td><td><p>7,60</p></td></tr><tr><td><p>Borracha</p></td><td><p>Brasil</p></td><td><p>Kg</p></td><td><p>2,40</p></td></tr><tr><td><p>Cacau cultivado (amêndoa)</p></td><td><p>Centro-Oeste e Norte</p></td><td><p>kg</p></td><td><p>7,39</p></td></tr><tr><td></td><td><p>Nordeste e ES</p></td><td></td><td><p>7,39</p></td></tr><tr><td><p>Castanha de caju</p></td><td><p>Nordeste e Norte</p></td><td><p>kg</p></td><td><p>3,98</p></td></tr><tr><td><p>Café Arábica</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>364,09</p></td></tr><tr><td><p>Café Robusta</p></td><td><p>Brasil (exceto RO)</p></td><td><p>60 kg</p></td><td><p>242,31</p></td></tr><tr><td></td><td><p>RO</p></td><td></td><td><p>210,13</p></td></tr><tr><td><p>Erva-Mate</p></td><td><p>Sul</p></td><td><p>kg</p></td><td><p>8,61</p></td></tr><tr><td><p>Girassol</p></td><td><p>Centro-Oeste, Sudeste, Sul</p></td><td><p>60 kg</p></td><td><p>57,12</p></td></tr><tr><td><p>Laranja</p></td><td><p>Brasil</p></td><td><p>40,8 kg</p></td><td><p>15,53</p></td></tr><tr><td><p>Leite</p></td><td><p>Sudeste e Sul</p></td><td><p>litro</p></td><td><p>1,08</p></td></tr><tr><td></td><td><p>Centro-Oeste (exceto MT)</p></td><td></td><td><p>1,06</p></td></tr><tr><td></td><td><p>Norte e MT</p></td><td></td><td><p>0,96</p></td></tr><tr><td></td><td><p>Nordeste</p></td><td></td><td><p>1,10</p></td></tr><tr><td><p>Mamona (baga)</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>108,21</p></td></tr><tr><td><p>Mel de abelha</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>8,54</p></td></tr><tr><td><p>Milho</p></td><td><p>Nordeste (exceto BA, MA e PI)</p></td><td><p>60 kg</p></td><td><p>24,89</p></td></tr><tr><td><p>Sisal (fibra bruta beneficiada)</p></td><td><p>BA, PB e RN</p></td><td><p>kg</p></td><td><p>2,55</p></td></tr><tr><td><p>Sorgo</p></td><td><p>Nordeste</p></td><td><p>60 kg</p></td><td><p>19,07</p></td></tr><tr><td><p>Trigo</p></td><td><p>Sul</p></td><td><p>60 kg</p></td><td><p>43,39</p></td></tr><tr><td></td><td><p>Sudeste</p></td><td></td><td><p>47,74</p></td></tr><tr><td></td><td><p>Centro-Oeste e BA</p></td><td></td><td><p>49,69</p></td></tr><tr><td><p>Triticale</p></td><td><p>Centro-Oeste, Sudeste e Sul</p></td><td><p>60 kg</p></td><td><p>25,28</p></td></tr></table>
+| Tabela 2 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2020 a 9/7/2021 |  |  |  |
+| --- | --- | --- | --- |
+| Produtos | Regiões e Estados | Unidade | Preço Garantidor (R$/un) |
+| Abacaxi | Brasil | kg | 0,64 |
+| Algodão em pluma | Nordeste (exceto BA-Sul) e Norte | 15 kg | 72,00 |
+| Alho | Sul | kg | 7,44 |
+|  | Centro-Oeste, Nordeste e Sudeste |  | 6,06 |
+| Banana | Brasil (exceto SC e MT) | 20 kg | 17,76 |
+|  | SC e MT |  | 7,60 |
+| Borracha | Brasil | Kg | 2,40 |
+| Cacau cultivado (amêndoa) | Centro-Oeste e Norte | kg | 7,39 |
+|  | Nordeste e ES |  | 7,39 |
+| Castanha de caju | Nordeste e Norte | kg | 3,98 |
+| Café Arábica | Brasil | 60 kg | 364,09 |
+| Café Robusta | Brasil (exceto RO) | 60 kg | 242,31 |
+|  | RO |  | 210,13 |
+| Erva-Mate | Sul | kg | 8,61 |
+| Girassol | Centro-Oeste, Sudeste, Sul | 60 kg | 57,12 |
+| Laranja | Brasil | 40,8 kg | 15,53 |
+| Leite | Sudeste e Sul | litro | 1,08 |
+|  | Centro-Oeste (exceto MT) |  | 1,06 |
+|  | Norte e MT |  | 0,96 |
+|  | Nordeste |  | 1,10 |
+| Mamona (baga) | Brasil | 60 kg | 108,21 |
+| Mel de abelha | Brasil | kg | 8,54 |
+| Milho | Nordeste (exceto BA, MA e PI) | 60 kg | 24,89 |
+| Sisal (fibra bruta beneficiada) | BA, PB e RN | kg | 2,55 |
+| Sorgo | Nordeste | 60 kg | 19,07 |
+| Trigo | Sul | 60 kg | 43,39 |
+|  | Sudeste |  | 47,74 |
+|  | Centro-Oeste e BA |  | 49,69 |
+| Triticale | Centro-Oeste, Sudeste e Sul | 60 kg | 25,28 |
 
-<table><tr><td><p>Tabela 3 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2020 a 9/1/2021</p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados</p></td><td><p>Unidade</p></td><td><p>Preço Garantidor (R$/un)</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Milho</p></td><td><p>Norte (exceto RO e TO)</p></td><td><p>60 kg</p></td><td><p>24,27</p></td></tr><tr><td><p>Sorgo</p></td><td><p>Norte (exceto RO e TO)</p></td><td><p>60 kg</p></td><td><p>19,07</p></td></tr></table>
+| Tabela 3 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2020 a 9/1/2021 |  |  |  |
+| --- | --- | --- | --- |
+| Produtos | Regiões e Estados | Unidade | Preço Garantidor (R$/un) |
+| Milho | Norte (exceto RO e TO) | 60 kg | 24,27 |
+| Sorgo | Norte (exceto RO e TO) | 60 kg | 19,07 |

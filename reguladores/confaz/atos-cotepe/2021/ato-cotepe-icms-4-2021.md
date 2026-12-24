@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 297ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>24.1</p> </td> <td> <p>SubGT Integração dos Cadastros de RG (estaduais) e a base de dados do CPF (federal)</p> </td> <td> <p>Debater, promover estudos, propor normas e trocar experiências relacionadas ao Intercâmbio de Informações do Registro Geral ou “carteira de identidade” (“RG”), e à Prestação de Serviços de CPF pelas Secretarias Estaduais.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 24.1 | SubGT Integração dos Cadastros de RG (estaduais) e a base de dados do CPF (federal) | Debater, promover estudos, propor normas e trocar experiências relacionadas ao Intercâmbio de Informações do Registro Geral ou “carteira de identidade” (“RG”), e à Prestação de Serviços de CPF pelas Secretarias Estaduais. |
 
 ”.
 

@@ -31,25 +31,135 @@ O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezem
 
 "Tabela 1 - Alíquotas básicas do adicional para enquadramento de empreendimento no Proagro de 1º/7/2022 até 30/6/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="2"><p>Alíquotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</p></td>      <td rowspan="1" colspan="2"><p>6,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</p></td>      <td rowspan="1" colspan="2"><p>3,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Milho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª safra</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>9,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>7,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soja</p></td>      <td rowspan="1" colspan="1"><p>6,10%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maçã</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sem estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p>12,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Com estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nectarina e Pêssego</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trigo</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aveia, Cevada e Canola</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul e Sudeste</p></td>      <td rowspan="1" colspan="1"><p>8,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>15,90%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Feijão</p><p>1ª safra</p><p>2ª safra</p><p>3ª safra</p></td>      <td rowspan="1" colspan="1"><p>7,00%</p><p>7,00%</p><p>7,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais culturas zoneadas</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Produto</td><td colspan="2">Alíquotas</td></tr>
+<tr><td>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</td><td colspan="2">6,00%</td></tr>
+<tr><td>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</td><td colspan="2">3,00%</td></tr>
+<tr><td>Milho</td><td></td><td></td></tr>
+<tr><td>1ª safra</td><td>6,00%</td><td></td></tr>
+<tr><td>2ª safra</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>9,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>7,00%</td><td></td></tr>
+<tr><td>Soja</td><td>6,10%</td><td></td></tr>
+<tr><td>Maçã</td><td></td><td></td></tr>
+<tr><td>Sem estrutura de proteção contra granizo</td><td>12,00%</td><td></td></tr>
+<tr><td>Com estrutura de proteção contra granizo</td><td>6,00%</td><td></td></tr>
+<tr><td>Nectarina e Pêssego</td><td>6,00%</td><td></td></tr>
+<tr><td>Trigo</td><td>10,00%</td><td></td></tr>
+<tr><td>Aveia, Cevada e Canola</td><td></td><td></td></tr>
+<tr><td>Região Sul e Sudeste</td><td>8,50%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>15,90%</td><td></td></tr>
+<tr><td>Feijão<br>1ª safra<br>2ª safra<br>3ª safra</td><td>7,00%<br>7,00%<br>7,00%</td><td></td></tr>
+<tr><td>Uva</td><td>6,00%</td><td></td></tr>
+<tr><td>Demais culturas zoneadas</td><td>6,00%</td><td></td></tr>
+</table>
 
 " (NR)
 
 "Tabela 2 - Alíquotas básicas do adicional para enquadramento de empreendimento no Proagro a partir de 1º/7/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="2"><p>Alíquotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</p></td>      <td rowspan="1" colspan="2"><p>6,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</p></td>      <td rowspan="1" colspan="2"><p>4,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Milho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª safra</p></td>      <td rowspan="1" colspan="1"><p>9,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª safra</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>7,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soja</p></td>      <td rowspan="1" colspan="1"><p>6,10%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maçã</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sem estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p>12,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Com estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nectarina e Pêssego</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trigo</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aveia, Cevada e Canola</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul e Sudeste</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>15,90%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Feijão</p><p>1ª safra</p><p>2ª safra</p><p>3ª safra</p></td>      <td rowspan="1" colspan="1"><p>7,00%</p><p>7,00%</p><p>7,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais culturas zoneadas</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Produto</td><td colspan="2">Alíquotas</td></tr>
+<tr><td>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</td><td colspan="2">6,00%</td></tr>
+<tr><td>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</td><td colspan="2">4,00%</td></tr>
+<tr><td>Milho</td><td></td><td></td></tr>
+<tr><td>1ª safra</td><td>9,00%</td><td></td></tr>
+<tr><td>2ª safra</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>10,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>7,00%</td><td></td></tr>
+<tr><td>Soja</td><td>6,10%</td><td></td></tr>
+<tr><td>Maçã</td><td></td><td></td></tr>
+<tr><td>Sem estrutura de proteção contra granizo</td><td>12,00%</td><td></td></tr>
+<tr><td>Com estrutura de proteção contra granizo</td><td>6,00%</td><td></td></tr>
+<tr><td>Nectarina e Pêssego</td><td>6,00%</td><td></td></tr>
+<tr><td>Trigo</td><td>10,00%</td><td></td></tr>
+<tr><td>Aveia, Cevada e Canola</td><td></td><td></td></tr>
+<tr><td>Região Sul e Sudeste</td><td>10,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>15,90%</td><td></td></tr>
+<tr><td>Feijão<br>1ª safra<br>2ª safra<br>3ª safra</td><td>7,00%<br>7,00%<br>7,00%</td><td></td></tr>
+<tr><td>Uva</td><td>6,00%</td><td></td></tr>
+<tr><td>Demais culturas zoneadas</td><td>6,00%</td><td></td></tr>
+</table>
 
 " (NR)
 
 "Tabela 3 - Alíquotas básicas do adicional para enquadramento de empreendimento no Proagro Mais de 1º/7/2022 até 30/6/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="2"><p>Alíquotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</p></td>      <td rowspan="1" colspan="2"><p>6,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</p></td>      <td rowspan="1" colspan="2"><p>3,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Milho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª safra</p></td>      <td rowspan="1" colspan="1"><p>5,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª safra</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>8,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>7,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soja</p></td>      <td rowspan="1" colspan="1"><p>6,10%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ameixa, Maçã, Nectarina e Pêssego</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sem estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>9,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Com estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trigo</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aveia, Cevada e Canola</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul e Sudeste</p></td>      <td rowspan="1" colspan="1"><p>7,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Feijão</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olericulturas</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cebola</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>8,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beterraba</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorgo</p></td>      <td rowspan="1" colspan="1"><p>7,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais culturas em áreas não zoneadas para o empreendimento</p></td>      <td rowspan="1" colspan="1"><p>4,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais culturas zoneadas</p></td>      <td rowspan="1" colspan="1"><p>4,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Produto</td><td colspan="2">Alíquotas</td></tr>
+<tr><td>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</td><td colspan="2">6,00%</td></tr>
+<tr><td>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</td><td colspan="2">3,00%</td></tr>
+<tr><td>Milho</td><td></td><td></td></tr>
+<tr><td>1ª safra</td><td>5,50%</td><td></td></tr>
+<tr><td>2ª safra</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>8,50%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>7,00%</td><td></td></tr>
+<tr><td>Soja</td><td>6,10%</td><td></td></tr>
+<tr><td>Ameixa, Maçã, Nectarina e Pêssego</td><td></td><td></td></tr>
+<tr><td>Sem estrutura de proteção contra granizo</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>9,50%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>10,00%</td><td></td></tr>
+<tr><td>Com estrutura de proteção contra granizo</td><td>6,00%</td><td></td></tr>
+<tr><td>Trigo</td><td>10,00%</td><td></td></tr>
+<tr><td>Aveia, Cevada e Canola</td><td></td><td></td></tr>
+<tr><td>Região Sul e Sudeste</td><td>7,50%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>10,00%</td><td></td></tr>
+<tr><td>Feijão</td><td></td><td></td></tr>
+<tr><td>1ª safra</td><td>6,00%</td><td></td></tr>
+<tr><td>2ª safra</td><td>6,00%</td><td></td></tr>
+<tr><td>3ª safra</td><td>6,50%</td><td></td></tr>
+<tr><td>Olericulturas</td><td>5,00%</td><td></td></tr>
+<tr><td>Uva</td><td>6,00%</td><td></td></tr>
+<tr><td>Cebola</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>8,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>6,00%</td><td></td></tr>
+<tr><td>Beterraba</td><td>6,00%</td><td></td></tr>
+<tr><td>Sorgo</td><td>7,50%</td><td></td></tr>
+<tr><td>Demais culturas em áreas não zoneadas para o empreendimento</td><td>4,00%</td><td></td></tr>
+<tr><td>Demais culturas zoneadas</td><td>4,00%</td><td></td></tr>
+</table>
 
 " (NR)
 
 "Tabela 4 - Alíquotas básicas do adicional para enquadramento de empreendimento no Proagro Mais a partir de 1º/7/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="2"><p>Alíquotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</p></td>      <td rowspan="1" colspan="2"><p>6,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</p></td>      <td rowspan="1" colspan="2"><p>4,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Milho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª safra</p></td>      <td rowspan="1" colspan="1"><p>7,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª safra</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>7,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soja</p></td>      <td rowspan="1" colspan="1"><p>6,10%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ameixa, Maça, Nectarina e Pêssego</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sem estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>12,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Com estrutura de proteção contra granizo</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trigo</p></td>      <td rowspan="1" colspan="1"><p>11,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aveia, Cevada e Canola</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul e Sudeste</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Feijão</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª safra</p></td>      <td rowspan="1" colspan="1"><p>6,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olericulturas</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cebola</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>11,20%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais regiões</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beterraba</p></td>      <td rowspan="1" colspan="1"><p>6,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorgo</p></td>      <td rowspan="1" colspan="1"><p>10,50%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais culturas em áreas não zoneadas para o empreendimento</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais culturas zoneadas</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Produto</td><td colspan="2">Alíquotas</td></tr>
+<tr><td>Produto de empreendimento de lavoura irrigada, inclusive cultivos protegidos</td><td colspan="2">6,00%</td></tr>
+<tr><td>Produto de empreendimento cultivado em sistema de produção de base agroecológica ou orgânica, ou em transição para sistema de base agroecológica, conforme padronização estabelecida pelo Ministério da Agricultura, Pecuária e Abastecimento (Mapa)</td><td colspan="2">4,00%</td></tr>
+<tr><td>Milho</td><td></td><td></td></tr>
+<tr><td>1ª safra</td><td>7,50%</td><td></td></tr>
+<tr><td>2ª safra</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>10,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>7,00%</td><td></td></tr>
+<tr><td>Soja</td><td>6,10%</td><td></td></tr>
+<tr><td>Ameixa, Maça, Nectarina e Pêssego</td><td></td><td></td></tr>
+<tr><td>Sem estrutura de proteção contra granizo</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>12,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>10,00%</td><td></td></tr>
+<tr><td>Com estrutura de proteção contra granizo</td><td>6,00%</td><td></td></tr>
+<tr><td>Trigo</td><td>11,50%</td><td></td></tr>
+<tr><td>Aveia, Cevada e Canola</td><td></td><td></td></tr>
+<tr><td>Região Sul e Sudeste</td><td>10,00%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>10,00%</td><td></td></tr>
+<tr><td>Feijão</td><td></td><td></td></tr>
+<tr><td>1ª safra</td><td>6,00%</td><td></td></tr>
+<tr><td>2ª safra</td><td>6,00%</td><td></td></tr>
+<tr><td>3ª safra</td><td>6,50%</td><td></td></tr>
+<tr><td>Olericulturas</td><td>5,00%</td><td></td></tr>
+<tr><td>Uva</td><td>6,00%</td><td></td></tr>
+<tr><td>Cebola</td><td></td><td></td></tr>
+<tr><td>Região Sul</td><td>11,20%</td><td></td></tr>
+<tr><td>Demais regiões</td><td>6,00%</td><td></td></tr>
+<tr><td>Beterraba</td><td>6,00%</td><td></td></tr>
+<tr><td>Sorgo</td><td>10,50%</td><td></td></tr>
+<tr><td>Demais culturas em áreas não zoneadas para o empreendimento</td><td>5,00%</td><td></td></tr>
+<tr><td>Demais culturas zoneadas</td><td>5,00%</td><td></td></tr>
+</table>
 
 " (NR)
 

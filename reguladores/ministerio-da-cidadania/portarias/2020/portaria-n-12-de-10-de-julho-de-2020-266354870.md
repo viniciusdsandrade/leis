@@ -39,4 +39,14 @@ LUCIANA SIQUEIRA LIRA DE MIRANDA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE METAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>BA</p></td><td><p>Itagi</p></td><td><p>10/06/2020</p></td><td><p>100</p></td></tr><tr><td><p>2</p></td><td><p>BA</p></td><td><p>Lajedão</p></td><td><p>18/06/2020</p></td><td><p>50</p></td></tr><tr><td><p>3</p></td><td><p>MG</p></td><td><p>Catuji</p></td><td><p>23/06/2020</p></td><td><p>100</p></td></tr><tr><td><p>4</p></td><td><p>MG</p></td><td><p>Jacinto</p></td><td><p>26/06/2020</p></td><td><p>100</p></td></tr><tr><td><p>5</p></td><td><p>PB</p></td><td><p>Bayeux</p></td><td><p>26/06/2020</p></td><td><p>800</p></td></tr><tr><td><p>6</p></td><td><p>PB</p></td><td><p>Juazeirinho</p></td><td><p>02/06/2020</p></td><td><p>100</p></td></tr><tr><td><p>7</p></td><td><p>SE</p></td><td><p>Japaratuba</p></td><td><p>19/06/2020</p></td><td><p>100</p></td></tr><tr><td><p>8</p></td><td><p>SE</p></td><td><p>Riachuelo</p></td><td><p>18/06/2020</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>SE</p></td><td><p>Telha</p></td><td><p>15/06/2020</p></td><td><p>50</p></td></tr></table>
+| Nº | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | BA | Itagi | 10/06/2020 | 100 |
+| 2 | BA | Lajedão | 18/06/2020 | 50 |
+| 3 | MG | Catuji | 23/06/2020 | 100 |
+| 4 | MG | Jacinto | 26/06/2020 | 100 |
+| 5 | PB | Bayeux | 26/06/2020 | 800 |
+| 6 | PB | Juazeirinho | 02/06/2020 | 100 |
+| 7 | SE | Japaratuba | 19/06/2020 | 100 |
+| 8 | SE | Riachuelo | 18/06/2020 | 100 |
+| 9 | SE | Telha | 15/06/2020 | 50 |

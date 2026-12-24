@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>39.11</p> </td> <td> <p>SubGT Modelo Operacional de Cobrança e Arrecadação</p> </td> <td> <p>Debater, promover estudos e propor anteprojeto de lei complementar referente a cobrança e arrecadação do IBS, especialmente classificação fiscal de mercadorias e serviços; apuração, recolhimento (inclusive split payment) e ressarcimento. Harmonização com a CBS.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 39.11 | SubGT Modelo Operacional de Cobrança e Arrecadação | Debater, promover estudos e propor anteprojeto de lei complementar referente a cobrança e arrecadação do IBS, especialmente classificação fiscal de mercadorias e serviços; apuração, recolhimento (inclusive split payment) e ressarcimento. Harmonização com a CBS. |
 
 ".
 

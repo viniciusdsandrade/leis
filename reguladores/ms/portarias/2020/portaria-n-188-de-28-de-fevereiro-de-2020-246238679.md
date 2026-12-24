@@ -35,7 +35,13 @@ NÍVEL B: 24.27
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu</p></td></tr><tr><td><p>II - CNPJ: 46.230.439/0001-01</p></td></tr><tr><td><p>III - CNES: 2748223</p></td></tr><tr><td><p>IV - endereço: Avenida Professor Mário Rubens Guimarães Montenegro, S/N, Bairro: UNESP Campus de Botucatu, Botucatu/SP, CEP: 18.618-687.</p></td></tr></table>
+I - denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu
+
+II - CNPJ: 46.230.439/0001-01
+
+III - CNES: 2748223
+
+IV - endereço: Avenida Professor Mário Rubens Guimarães Montenegro, S/N, Bairro: UNESP Campus de Botucatu, Botucatu/SP, CEP: 18.618-687.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -61,6 +61,24 @@ WELINGTON COIMBRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Quantidade de pessoas</p></td><td><p>Referencial temporal para cálculo da parcela única</p></td><td><p>Valor a ser repassado</p></td></tr><tr><td><p>Amazonas</p></td><td><p>220</p></td><td><p>6 meses</p></td><td><p>R$ 528.000,00</p></td></tr><tr><td><p>Pará</p></td><td><p>200</p></td><td><p>6 meses</p></td><td><p>R$ 480.000,00</p></td></tr></table>
+| Estado | Quantidade de pessoas | Referencial temporal para cálculo da parcela única | Valor a ser repassado |
+| --- | --- | --- | --- |
+| Amazonas | 220 | 6 meses | R$ 528.000,00 |
+| Pará | 200 | 6 meses | R$ 480.000,00 |
 
-<table><tr></tr><tr><td><p>Local</p></td><td><p>Valor</p></td><td><p>Quantidade de pessoas/referência</p></td></tr><tr><td><p>Prefeitura Municipal de Manaus/AM/SEMASC</p></td><td><p>R$ 1.800.000,00</p></td><td><p>750</p></td></tr><tr><td><p>Pacaraima/RR</p></td><td><p>R$ 1.200.000,00</p></td><td><p>500</p></td></tr><tr><td><p>Parauapebas/PA</p></td><td><p>R$ 480.000,00</p></td><td><p>200</p></td></tr><tr><td><p>Araçariguama/SP</p></td><td><p>R$ 240.000,00</p></td><td><p>100</p></td></tr><tr><td><p>Teresina/PI</p></td><td><p>R$ 840.000,00</p></td><td><p>350</p></td></tr><tr><td><p>Belém/PA - FUNPAPA</p></td><td><p>R$ 1.440.000,00</p></td><td><p>600</p></td></tr><tr><td><p>Porto Velho/RO</p></td><td><p>R$ 120.000,00</p></td><td><p>50</p></td></tr><tr><td><p>São Luís/MA</p></td><td><p>R$ 480.000,00</p></td><td><p>200</p></td></tr><tr><td><p>Recife/PE</p></td><td><p>R$ 288.000,00</p></td><td><p>120</p></td></tr><tr><td><p>Imperatriz/MA</p></td><td><p>R$ 120.000,00</p></td><td><p>50</p></td></tr><tr><td><p>Monte Alegre/PA</p></td><td><p>R$ 120.000,00</p></td><td><p>50</p></td></tr><tr><td><p>Manacapuru/AM</p></td><td><p>R$288.000,00</p></td><td><p>120</p></td></tr><tr><td><p>Parintins/AM</p></td><td><p>R$127.200,00</p></td><td><p>53</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 8.551.200,00</p></td><td><p>3.563</p></td></tr></table>
+| Local | Valor | Quantidade de pessoas/referência |
+| --- | --- | --- |
+| Prefeitura Municipal de Manaus/AM/SEMASC | R$ 1.800.000,00 | 750 |
+| Pacaraima/RR | R$ 1.200.000,00 | 500 |
+| Parauapebas/PA | R$ 480.000,00 | 200 |
+| Araçariguama/SP | R$ 240.000,00 | 100 |
+| Teresina/PI | R$ 840.000,00 | 350 |
+| Belém/PA - FUNPAPA | R$ 1.440.000,00 | 600 |
+| Porto Velho/RO | R$ 120.000,00 | 50 |
+| São Luís/MA | R$ 480.000,00 | 200 |
+| Recife/PE | R$ 288.000,00 | 120 |
+| Imperatriz/MA | R$ 120.000,00 | 50 |
+| Monte Alegre/PA | R$ 120.000,00 | 50 |
+| Manacapuru/AM | R$288.000,00 | 120 |
+| Parintins/AM | R$127.200,00 | 53 |
+| Total | R$ 8.551.200,00 | 3.563 |

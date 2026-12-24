@@ -25,14 +25,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Pontifícia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CAPTA TECNOLOGIA EM SISTEMAS LTDA</p> </td> <td> <p>58.025.446/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0142018, nome: CAPTA 2017, versão: 1.0, código MD5:</p> <p>00BB41B6BE3D7A38D74C9B597331ED50</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CAPTA TECNOLOGIA EM SISTEMAS LTDA | 58.025.446/0001-50 | Laudo de Análise Funcional PAF-ECF número: PSP0142018, nome: CAPTA 2017, versão: 1.0, código MD5:<br>00BB41B6BE3D7A38D74C9B597331ED50 |
 
 2\. Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sensum Sistemas de Informática Ltda - Sensum Sistemas de Informática Ltda - Epp</p> </td> <td> <p>07.454.154/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0052018, nome: SENSUM, versão: 2018.204.0, código MD5:</p> <p>332ddceb61e632e5bc37b9498d6df677</p> <p>PAF_ECF</p> </td> </tr><tr><td> <p>HighSoft Sistemas LTDA ME</p> </td> <td> <p>02.994.444/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0062018, nome: HSPafECF Programa Aplicativo Fiscal, versão: 6.1.0.10, código MD5:</p> <p>473598e1dec84a2f644f04dbbbde8d95</p> <p>HSPAFECF</p> </td> </tr><tr><td> <p>IBS Informática Ltda</p> </td> <td> <p>72.378.391/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0072018, nome: SisFatura, versão: 2.7, código MD5:</p> <p>fdbdab1118002166ee7891212eb68035</p> <p>IbsFiscalPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sensum Sistemas de Informática Ltda - Sensum Sistemas de Informática Ltda - Epp | 07.454.154/0001-00 | Laudo de Análise Funcional PAF-ECF número: UNS0052018, nome: SENSUM, versão: 2018.204.0, código MD5:<br>332ddceb61e632e5bc37b9498d6df677<br>PAF\_ECF |
+| HighSoft Sistemas LTDA ME | 02.994.444/0001-15 | Laudo de Análise Funcional PAF-ECF número: UNS0062018, nome: HSPafECF Programa Aplicativo Fiscal, versão: 6.1.0.10, código MD5:<br>473598e1dec84a2f644f04dbbbde8d95<br>HSPAFECF |
+| IBS Informática Ltda | 72.378.391/0001-93 | Laudo de Análise Funcional PAF-ECF número: UNS0072018, nome: SisFatura, versão: 2.7, código MD5:<br>fdbdab1118002166ee7891212eb68035<br>IbsFiscalPAF |
 
 3\. Universidade Potiguar – UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PROABAKUS DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>13.107.496.0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1382018, nome: EasyAssist-Windows, versão:4.0.0, código MD5:</p> <p>bf29510182a204b6d0168a0d7354a7da</p> <p>* EasyAssist-Windows</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PROABAKUS DESENVOLVIMENTO DE SISTEMAS LTDA | 13.107.496.0001-49 | Laudo de Análise Funcional PAF-ECF número: UNP1382018, nome: EasyAssist-Windows, versão:4.0.0, código MD5:<br>bf29510182a204b6d0168a0d7354a7da<br>\* EasyAssist-Windows |
 
 BRUNO PESSANHA NEGRIS

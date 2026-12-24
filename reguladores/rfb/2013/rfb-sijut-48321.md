@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48321/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48321/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48321"
-sha256_texto: "5079aca689f3231726ad4cb339a465ad9fabd86e3c59d42c649c6ae4cb71a9bc"
+sha256_texto: "afee9603a4d3a8df16976354b20e940e8b5cfe763cf5096d6d54e66dad1ccfb1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 46, de 3 de dezembro de 2013
@@ -25,6 +25,8 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º.** Fica baixada a inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, nos termos do inciso II, alínea “a” do artigo 27, da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011, em face da constatação de que a mesma nunca esteve instalada no endereço informado, caracterizando a falta de patrimônio e capacidade operacional necessários à realização de seu objeto conforme apurado no processo administrativo nº 10845.724998/2013-86:
 
-<table>   <tr>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>INSCRIÇÃO NO CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO ALVES DA SILVA    38451415814 </p>    </td>    <td>    <p>17.884.526/0001-84 </p>    </td>   </tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| RODRIGO ALVES DA SILVA 38451415814 | 17.884.526/0001-84 |
 
 AMÉLIA RIVERA SALGADO GOTARDI

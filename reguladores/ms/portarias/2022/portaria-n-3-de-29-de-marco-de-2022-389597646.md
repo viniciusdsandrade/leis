@@ -29,17 +29,26 @@ Considerando o constante dos autos do processo nº 25000.037664/2022-79, resolve
 
 Unimed Campinas Cooperativa de Trabalho Médico - ANS nº 335690
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Augusto Berni</p></td>      <td rowspan="1" colspan="1"><p>102.605.038-35</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 95380</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Almir José Dias Valverde</p></td>      <td rowspan="1" colspan="1"><p>588.190.377-34</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 52770</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcia Cristina Amador Pellizer</p></td>      <td rowspan="1" colspan="1"><p>150.035.398-19</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 63271</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Crepaldi Jammal</p></td>      <td rowspan="1" colspan="1"><p>268.229.188-09</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 107564</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Alexandre Augusto Berni | 102.605.038-35 | CRM - SP 95380 |
+| Almir José Dias Valverde | 588.190.377-34 | CRM - SP 52770 |
+| Marcia Cristina Amador Pellizer | 150.035.398-19 | COREN - SP 63271 |
+| Vanessa Crepaldi Jammal | 268.229.188-09 | COREN - SP 107564 |
 
 Austaclínicas Assistência Médica e Hospitalar Ltda. - ANS nº 32741-7
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flavio Henrique Borin</p></td>      <td rowspan="1" colspan="1"><p>181.436.788-81</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 108935</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Flavio Henrique Borin | 181.436.788-81 | CRM - SP 108935 |
 
 **Art. 2º** - Descredenciar o profissional de saúde, da atribuição de auditor da Operadora de Planos e Seguros de Saúde abaixo relacionado:
 
 Austaclínicas Assistência Médica e Hospitalar Ltda. - ANS nº 32741-7
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Maluf Homsi</p></td>      <td rowspan="1" colspan="1"><p>025.857.448-84</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 52.316</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Carlos Maluf Homsi | 025.857.448-84 | CRM - SP 52.316 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

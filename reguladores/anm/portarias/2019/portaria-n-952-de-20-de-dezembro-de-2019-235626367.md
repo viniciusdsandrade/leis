@@ -33,4 +33,17 @@ Diretor-Geral
 
 CALENDÁRIO DE REUNIÕES ORDINÁRIAS PÚBLICAS DA DIRETORIA COLEGIADA DA ANM NO ANO DE 2020.
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Dia da Reunião</p></td></tr><tr><td><p>Janeiro</p></td><td><p>22</p></td></tr><tr><td><p>Fevereiro</p></td><td><p>19</p></td></tr><tr><td><p>Março</p></td><td><p>18</p></td></tr><tr><td><p>Abril</p></td><td><p>15</p></td></tr><tr><td><p>Maio</p></td><td><p>20</p></td></tr><tr><td><p>Junho</p></td><td><p>17</p></td></tr><tr><td><p>Julho</p></td><td><p>22</p></td></tr><tr><td><p>Agosto</p></td><td><p>19</p></td></tr><tr><td><p>Setembro</p></td><td><p>16</p></td></tr><tr><td><p>Outubro</p></td><td><p>21</p></td></tr><tr><td><p>Novembro</p></td><td><p>18</p></td></tr><tr><td><p>Dezembro</p></td><td><p>09</p></td></tr></table>
+| Mês | Dia da Reunião |
+| --- | --- |
+| Janeiro | 22 |
+| Fevereiro | 19 |
+| Março | 18 |
+| Abril | 15 |
+| Maio | 20 |
+| Junho | 17 |
+| Julho | 22 |
+| Agosto | 19 |
+| Setembro | 16 |
+| Outubro | 21 |
+| Novembro | 18 |
+| Dezembro | 09 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3750/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3750/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3750"
-sha256_texto: "5542f98a8932ca705cd41d2f5e8b5bb895a77b416a2690ed927e255a8a48f9df"
+sha256_texto: "1aa3e264b3a7f5ca1b6abd30d33904796f2c4ff986521e0f3d88171dc78f6d04"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 14, de 7 de maio de 2003
@@ -31,6 +31,12 @@ Abril/2003
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 2,88900 2,88980 Euro 3,22742 3,23444 Franco Suíço 2,12821 2,13250 Iene Japonês 0,024245 0,024296 Libra Esterlina 4,61431 4,62310
 
-<table>    <tbody><tr>     <td>     <p>Moeda</p>        </td>          <td>     <p>Cotação Compra R$</p>          </td>          <td>     <p>Cotação Venda R$</p>        </td>         </tr>    <tr>     <td>     <p>Dólar dos Estados Unidos</p>          </td>          <td>     <p>2,88900</p>        </td>          <td>     <p>2,88980</p>        </td>         </tr>      <tr>     <td>     <p>Euro</p>        </td>          <td>     <p>3,22742</p>        </td>          <td>       <p>3,23444</p>        </td>         </tr>    <tr>     <td>     <p>Franco Suíço</p>        </td>          <td>       <p>2,12821</p>        </td>          <td>     <p>2,13250</p>        </td>         </tr>    <tr>     <td>       <p>Iene Japonês</p>        </td>          <td>     <p>0,024245</p>        </td>          <td>     <p>0,024296</p>          </td>         </tr>    <tr>     <td>     <p>Libra Esterlina</p>        </td>          <td>     <p>4,61431</p>          </td>          <td>     <p>4,62310</p>        </td>         </tr>   </tbody></table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,88900 | 2,88980 |
+| Euro | 3,22742 | 3,23444 |
+| Franco Suíço | 2,12821 | 2,13250 |
+| Iene Japonês | 0,024245 | 0,024296 |
+| Libra Esterlina | 4,61431 | 4,62310 |
 
 REGINA MARIA FERNANDES BARROSO

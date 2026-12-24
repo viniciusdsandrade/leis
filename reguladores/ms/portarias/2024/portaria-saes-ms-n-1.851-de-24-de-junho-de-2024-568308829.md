@@ -39,7 +39,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 12 PA 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Filipe Moreira de Araújo, oftalmologista, CRM: 13491-PA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Thais de Oliveira Lisboa, oftalmologista, CRM 10431-PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 12 PA 08
+
+III - membro: Filipe Moreira de Araújo, oftalmologista, CRM: 13491-PA.
+
+IV - membro: Thais de Oliveira Lisboa, oftalmologista, CRM 10431-PA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pel8 art. 8º, da Portaria SAES/MS nº 853, de 5 de outubro de 2023, publicada no Diário Oficial da União nº 193, de 9 de outubro de 2023, seção 1, páginas 130 a 132, os membros a seguir:
 
@@ -47,7 +51,13 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Aline Hagui, oftalmologista, CRM 40560-PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Guilherme Muller Sant'Ana, oftalmologista, CRM 41220-PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Rafael Sonoda Akamine, oftalmologista, CRM 41619-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 PR 22
+
+XIV - membro: Aline Hagui, oftalmologista, CRM 40560-PR;
+
+XV - membro: Guilherme Muller Sant'Ana, oftalmologista, CRM 41220-PR;
+
+XVI - membro: Rafael Sonoda Akamine, oftalmologista, CRM 41619-PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 8º, da Portaria SAES/MS nº 853, de 5 de outubro de 2023, publicada no Diário Oficial da União nº 193, de 9 de outubro de 2023, seção 1, páginas 130 a 132, o membro a seguir:
 
@@ -55,7 +65,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 PR 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Rafaela Cesário Pereira Maluf, oftalmologista, CRM 30697-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 PR 17
+
+XX - membro: Rafaela Cesário Pereira Maluf, oftalmologista, CRM 30697-PR.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 3º, da Portaria SAES/MS nº 988, de 24 de novembro de 2023, publicada no Diário Oficial da União nº 225, de 28 de novembro de 2023, seção 1, páginas 141 e 142, o membro a seguir:
 
@@ -63,7 +75,9 @@ TRANSPLANTE DE RIM: 24.08
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 23 AL 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Luiz Eduardo Caloête Ximenes, urologista, CRM 5954-AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 23 AL 02
+
+VIII - membro: Luiz Eduardo Caloête Ximenes, urologista, CRM 5954-AL.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 8º, da Portaria SAES/MS nº 214, de 2 de março de 2023, publicada no Diário Oficial da União nº 44, de 6 de junho de 2023, seção 1, páginas 222 a 224, o membro a seguir:
 
@@ -71,7 +85,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 PB 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Renata Ferreira Bezerra, cirurgiã do aparelho digestivo, CRM 11884-PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 PB 03
+
+XIII - membro: Renata Ferreira Bezerra, cirurgiã do aparelho digestivo, CRM 11884-PB.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 214, de 2 de março de 2023, publicada no Diário Oficial da União nº 44, de 6 de março de 2023, seção 1, páginas 222 a 224, o membro a seguir:
 
@@ -79,7 +95,9 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 18 PB 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Tauanny Stephane Frazão e Silva, cardiologista, CRM 8909-PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 18 PB 01
+
+XIII - membro: Tauanny Stephane Frazão e Silva, cardiologista, CRM 8909-PB.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pelo art. 4º, da Portaria SAES/MS nº 509, de 20 de junho de 2023, publicada no Diário Oficial da União nº 117, de 22 de junho de 2023, Seção 1, páginas 300 a 301, o membro a seguir:
 
@@ -87,7 +105,9 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 23 PA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Hermes da Silva Feitosa Junior, ortopedista e traumatologista, CRM 9054-PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 23 PA 04
+
+V - membro: Hermes da Silva Feitosa Junior, ortopedista e traumatologista, CRM 9054-PA.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

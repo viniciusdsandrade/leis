@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>9386157</p></td><td><p>MUNICIPAL</p></td><td><p>18.837</p></td><td><p>MOTOLÂNCIA</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>9386165</p></td><td><p>MUNICIPAL</p></td><td><p>18.838</p></td><td><p>MOTOLÂNCIA</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>168.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500270 | MS | CAMPO GRANDE | 9386157 | MUNICIPAL | 18.837 | MOTOLÂNCIA | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192 | 84.000,00 |
+| 500270 | MS | CAMPO GRANDE | 9386165 | MUNICIPAL | 18.838 | MOTOLÂNCIA | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192 | 84.000,00 |
+| TOTAL | 168.000,00 |  |  |  |  |  |  |  |

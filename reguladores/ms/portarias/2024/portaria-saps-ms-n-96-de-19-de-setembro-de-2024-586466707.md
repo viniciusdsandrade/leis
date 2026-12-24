@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.101643/2024-86</p></td>      <td rowspan="1" colspan="1"><p>XXX..479.321-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCUS VINÍCIUS SILVA SALAZAR FROTA</p></td>      <td rowspan="1" colspan="1"><p>2905726</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BAIXA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>27/08/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.101643/2024-86 | XXX..479.321-XX | MARCUS VINÍCIUS SILVA SALAZAR FROTA | 2905726 | BA | BAIXA GRANDE | 27/08/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.101643/2024-86</p></td>      <td rowspan="1" colspan="1"><p>XXX..479.321-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCUS VINÍCIUS SILVA SALAZAR FROTA</p></td>      <td rowspan="1" colspan="1"><p>5305605</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA</p></td>      <td rowspan="1" colspan="1"><p>20/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.101643/2024-86 | XXX..479.321-XX | MARCUS VINÍCIUS SILVA SALAZAR FROTA | 5305605 | DF | BRASÍLIA | 20/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

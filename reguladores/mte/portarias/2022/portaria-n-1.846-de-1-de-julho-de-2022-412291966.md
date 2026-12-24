@@ -25,7 +25,13 @@ O MINISTRO DE ESTADO DO TRABALHO E PREVIDÊNCIA, no uso das atribuições que lh
 
 **Art. 2º** Determinar, conforme previsto nos art. 117 e 118 da Portaria MTP nº 672, de 8 de novembro de 2021, que a NR-13 e seus anexos sejam interpretados conforme o disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regulamento</p></td>      <td rowspan="1" colspan="1"><p>Tipificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NR-13</p></td>      <td rowspan="1" colspan="1"><p>NR Especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo I</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo III</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo IV</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>    </tbody>   </table>
+| Regulamento | Tipificação |
+| --- | --- |
+| NR-13 | NR Especial |
+| Anexo I | Tipo 1 |
+| Anexo II | Tipo 1 |
+| Anexo III | Tipo 1 |
+| Anexo IV | Tipo 1 |
 
 **Art. 3º** Estabelecer o prazo de quatro anos, após a publicação desta Portaria, para aplicabilidade do disposto na alínea "f" do item 13.2.1.
 
@@ -547,7 +553,15 @@ e) Grupo 5 - P.V &lt; 1.
 
 Tabela 1 - Categorização de vasos de pressão
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe do Fluido</p></td>      <td rowspan="1" colspan="5"><p>Grupo de Potencial de Risco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>V</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>V</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Classe do Fluido</td><td colspan="5">Grupo de Potencial de Risco</td></tr>
+<tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+<tr><td>A</td><td>I</td><td>I</td><td>II</td><td>III</td><td>III</td></tr>
+<tr><td>B</td><td>I</td><td>II</td><td>III</td><td>IV</td><td>IV</td></tr>
+<tr><td>C</td><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td></tr>
+<tr><td>D</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>V</td></tr>
+</table>
 
 13.5.1.2 Os vasos de pressão devem ser dotados dos seguintes itens:
 
@@ -687,7 +701,17 @@ b) para os vasos de pressão em operação antes de 02 de maio de 2014, a execu�
 
 Tabela 2 - Prazos máximos para as inspeções de segurança periódicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="2"><p>Estabelecimento sem SPIE</p></td>      <td rowspan="1" colspan="2"><p>Estabelecimento com SPIE¹</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exame Externo</p></td>      <td rowspan="1" colspan="1"><p>Exame Interno</p></td>      <td rowspan="1" colspan="1"><p>Exame Externo</p></td>      <td rowspan="1" colspan="1"><p>Exame Interno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>1 ano</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>6 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>      <td rowspan="1" colspan="1"><p>4 anos</p></td>      <td rowspan="1" colspan="1"><p>4 anos</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>6 anos</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>10 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>4 anos</p></td>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>6 anos</p></td>      <td rowspan="1" colspan="1"><p>12 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>10 anos</p></td>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>a critério</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Nota 1: Consideradas as tolerâncias previstas, de acordo com as alíneas "a" a "h", do item 1, do Anexo II.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Categoria</td><td colspan="2">Estabelecimento sem SPIE</td><td colspan="2">Estabelecimento com SPIE¹</td></tr>
+<tr><td></td><td>Exame Externo</td><td>Exame Interno</td><td>Exame Externo</td><td>Exame Interno</td></tr>
+<tr><td>I</td><td>1 ano</td><td>3 anos</td><td>3 anos</td><td>6 anos</td></tr>
+<tr><td>II</td><td>2 anos</td><td>4 anos</td><td>4 anos</td><td>8 anos</td></tr>
+<tr><td>III</td><td>3 anos</td><td>6 anos</td><td>5 anos</td><td>10 anos</td></tr>
+<tr><td>IV</td><td>4 anos</td><td>8 anos</td><td>6 anos</td><td>12 anos</td></tr>
+<tr><td>V</td><td>5 anos</td><td>10 anos</td><td>7 anos</td><td>a critério</td></tr>
+<tr><td colspan="5">Nota 1: Consideradas as tolerâncias previstas, de acordo com as alíneas "a" a "h", do item 1, do Anexo II.</td></tr>
+</table>
 
 13.5.4.5.1 Os estabelecimentos que possuam SPIE certificado poderão ampliar os prazos disciplinados na Tabela 2, nos casos de implementação de metodologia documentada de inspeção baseada em risco, observado o limite máximo de 10 (dez) anos para o exame interno de vasos categoria I.
 

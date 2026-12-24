@@ -149,7 +149,17 @@ Nota: quando o lote for composto em sua totalidade por bulbos sem túnicas, isto
 
 Tabela 1 - Calibres em função do maior diâmetro transversal, expressos em milímetros (mm).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Calibre</p></td>      <td rowspan="1" colspan="1"><p>Maior diâmetro transversal (mm)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Menor ou igual a 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>31 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>41 - 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>46 - 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>51 - 55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>56 - 60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>61 - 65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Maior ou igual a 66</p></td>     </tr>    </tbody>   </table>
+| Calibre | Maior diâmetro transversal (mm) |
+| --- | --- |
+| 1 | Menor ou igual a 20 |
+| 2 | 21 - 30 |
+| 3 | 31 - 40 |
+| 4 | 41 - 45 |
+| 5 | 46 - 50 |
+| 6 | 51 - 55 |
+| 7 | 56 - 60 |
+| 8 | 61 - 65 |
+| 9 | Maior ou igual a 66 |
 
 5.1.2.1 - Tolerância de calibre: para todas as categorias permite-se uma tolerância total de dez por cento (10%) em número ou em peso de alhos que não cumpram com os requisitos de calibre, desde que os bulbos pertençam ao calibre imediatamente inferior ou superior.
 
@@ -161,7 +171,14 @@ Tabela 1 - Calibres em função do maior diâmetro transversal, expressos em mil
 
 Tabela 2 - Limites máximos de tolerância de defeitos por categoria, expressos em percentual de bulbos na amostra.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="5"><p>DEFEITOS GRAVES</p></td>      <td rowspan="1" colspan="2"><p>TOTAL DEFEITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PODRIDÃO</p></td>      <td rowspan="1" colspan="1"><p>MOFADO</p></td>      <td rowspan="1" colspan="1"><p>BROTADO</p></td>      <td rowspan="1" colspan="1"><p>DANOS PROFUNDOS</p></td>      <td rowspan="1" colspan="1"><p>CHOCHO</p></td>      <td rowspan="1" colspan="1"><p>GRAVES</p></td>      <td rowspan="1" colspan="1"><p>LEVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXTRA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CATEGORIA</td><td colspan="5">DEFEITOS GRAVES</td><td colspan="2">TOTAL DEFEITOS</td></tr>
+<tr><td></td><td>PODRIDÃO</td><td>MOFADO</td><td>BROTADO</td><td>DANOS PROFUNDOS</td><td>CHOCHO</td><td>GRAVES</td><td>LEVES</td></tr>
+<tr><td>EXTRA</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>5</td></tr>
+<tr><td>CATEGORIA I</td><td>1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>5</td><td>10</td></tr>
+<tr><td>CATEGORIA II</td><td>2</td><td>3</td><td>3</td><td>3</td><td>4</td><td>10</td><td>20</td></tr>
+</table>
 
 5.1.3.1 - Será considerado como fora de categoria o lote de alhos que apresentar os percentuais de tolerância de defeitos graves individualmente, ou o total de defeitos graves, ou o total de defeitos leves, que excedam os limites máximos estabelecidos para a Categoria II, na Tabela 2 do presente RTM, devendo ser rebeneficiado e reclassificado para efeito de enquadramento em categoria.
 
@@ -237,7 +254,14 @@ III - odor estranho, impróprio ao produto, e que inviabilize sua utilização p
 
 Tabela 3: Tomada de amostra no lote.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de embalagens que compõem o lote</p></td>      <td rowspan="1" colspan="1"><p>Número mínimo de embalagens a amostrar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01 a 10</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11 a 100</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101 a 300</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>301 a 500</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>501 a 10.000</p></td>      <td rowspan="1" colspan="1"><p>1% do lote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 10.000</p></td>      <td rowspan="1" colspan="1"><p>raiz quadrada do número de embalagens que compõem o lote</p></td>     </tr>    </tbody>   </table>
+| Número de embalagens que compõem o lote | Número mínimo de embalagens a amostrar |
+| --- | --- |
+| 01 a 10 | 01 |
+| 11 a 100 | 02 |
+| 101 a 300 | 04 |
+| 301 a 500 | 05 |
+| 501 a 10.000 | 1% do lote |
+| Mais de 10.000 | raiz quadrada do número de embalagens que compõem o lote |
 
 10.1.1 - Conformação da amostra composta:
 

@@ -23,7 +23,14 @@ O COMITÊ COORDENADOR DA REDE EQUIDADE, instituído pelo Acordo de Cooperação 
 
 Aprovar, nesta data, o Regulamento da Rede Equidade, consolidado, conforme Anexo Único desta Portaria.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ ANS</p><p>RENATO CADER DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>p/ MDS</p><p>ADELAIDE SUELY DE OLIVEIRA e</p><p>JÉSSICA LEITE SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ CD</p><p>CLARISSA TOLENTINO RIBEIRO ESTRELA</p></td>      <td rowspan="1" colspan="1"><p>p/ SF</p><p>MARIA TEREZINHA NUNES</p><p>LUI TEIXEIRA OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ CJF</p><p>ERICO ALESSANDRO FAGUNDES</p></td>      <td rowspan="1" colspan="1"><p>p/ STJ</p><p>KETLIN FEITOSA DE ALBUQUERQUE LIMA SCARTEZINI</p><p>CRISTIANO DE SOUSA NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ CNJ</p><p>FABIANA ANDRADE GOMES E SILVA</p></td>      <td rowspan="1" colspan="1"><p>p/ TCU</p><p>MARCELA DE OLIVEIRA TIMÓTEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ EBC</p><p>ALVIMAR ROSA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>p/ TJDFT</p><p>ANDREIA OLIVEIRA DE SIQUEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ INPI</p><p>RAFAELA DI SABATO GUERRANTE</p></td>      <td rowspan="1" colspan="1"><p>p/ TRT-PB</p><p>BRENNA SUANY COSTA CAVALCANTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p/ MCom</p><p>LUDYMILLA CRISTINNE DOS SANTOS CHAGAS</p></td>      <td rowspan="1" colspan="1"><p>p/ TSE</p><p>SAMARA CARVALHO SANTOS</p></td>     </tr>    </tbody>   </table>
+| p/ ANS<br>RENATO CADER DA SILVA | p/ MDS<br>ADELAIDE SUELY DE OLIVEIRA e<br>JÉSSICA LEITE SILVA |
+| --- | --- |
+| p/ CD<br>CLARISSA TOLENTINO RIBEIRO ESTRELA | p/ SF<br>MARIA TEREZINHA NUNES<br>LUI TEIXEIRA OLIVEIRA |
+| p/ CJF<br>ERICO ALESSANDRO FAGUNDES | p/ STJ<br>KETLIN FEITOSA DE ALBUQUERQUE LIMA SCARTEZINI<br>CRISTIANO DE SOUSA NASCIMENTO |
+| p/ CNJ<br>FABIANA ANDRADE GOMES E SILVA | p/ TCU<br>MARCELA DE OLIVEIRA TIMÓTEO |
+| p/ EBC<br>ALVIMAR ROSA DE SOUZA | p/ TJDFT<br>ANDREIA OLIVEIRA DE SIQUEIRA |
+| p/ INPI<br>RAFAELA DI SABATO GUERRANTE | p/ TRT-PB<br>BRENNA SUANY COSTA CAVALCANTI |
+| p/ MCom<br>LUDYMILLA CRISTINNE DOS SANTOS CHAGAS | p/ TSE<br>SAMARA CARVALHO SANTOS |
 
 ANEXO ÚNICOREGULAMENTO DA REDE EQUIDADE
 

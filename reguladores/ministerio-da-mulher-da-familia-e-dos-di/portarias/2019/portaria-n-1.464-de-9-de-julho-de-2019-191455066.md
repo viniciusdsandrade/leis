@@ -37,8 +37,30 @@ SITUAÇÃO ATUAL DO QUADRO DE CARGOS E FUNÇÕES DO DEPARTAMENTO DE GESTÃO E RE
 
 (Anexo II, alínea "a" do Decreto nº 9.673, de 2 de janeiro de 2019)
 
-<table><tr></tr><tr><td><p>...................................................</p></td><td><p></p></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE GESTÃO E RELAÇÕES INTERINSTITUCIONAIS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Relações Interinstitucionais</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Conselho Nacional dos Direitos da Pessoa com Deficiência</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral da Comissão Interministerial de Avaliação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral das Pessoas com Doenças Raras</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>......................................................</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| ................................................... |  |  |  |
+| --- | --- | --- | --- |
+| DEPARTAMENTO DE GESTÃO E RELAÇÕES INTERINSTITUCIONAIS | 1 | Diretor | DAS 101.5 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Gestão | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Relações Interinstitucionais | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral do Conselho Nacional dos Direitos da Pessoa com Deficiência | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral da Comissão Interministerial de Avaliação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral das Pessoas com Doenças Raras | 1 | Coordenador-Geral | DAS 101.4 |
+| ...................................................... |  |  |  |
 
 SITUAÇÃO NOVA DO QUADRO DE CARGOS E FUNÇÕES DO DEPARTAMENTO DE GESTÃO E RELAÇÕES INTERINSTITUCIONAIS DA SECRETARIA NACIONAL DOS DIREITOS DA PESSOA COM DEFICIÊNCIA
 
-<table><tr></tr><tr><td><p>.................................................</p></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE GESTÃO E RELAÇÕES INTERINSTITUCIONAIS</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão (NR)</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Relações Interinstitucionais (NR)</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral do Conselho Nacional dos Direitos da Pessoa com Deficiência</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral da Comissão Interministerial de Avaliação</p></td><td><p></p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral das Pessoas com Doenças Raras</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>.............................................</p></td><td></td><td></td><td></td></tr></table>
+| ................................................. |  |  |  |
+| --- | --- | --- | --- |
+| DEPARTAMENTO DE GESTÃO E RELAÇÕES INTERINSTITUCIONAIS | 1 | Diretor | DAS 101.5 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Gestão (NR) | 1 | Coordenador-Geral | DAS 101.4 |
+|  | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Relações Interinstitucionais (NR) | 1 | Coordenador-Geral | FCPE 101.4 |
+|  | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral do Conselho Nacional dos Direitos da Pessoa com Deficiência | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral da Comissão Interministerial de Avaliação |  | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral das Pessoas com Doenças Raras | 1 | Coordenador-Geral | DAS 101.4 |
+| ............................................. |  |  |  |

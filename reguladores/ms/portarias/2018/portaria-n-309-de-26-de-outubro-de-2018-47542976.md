@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>DELY MERCEDES YAZAWA VALERO</p></td><td><p>G011511-L</p></td><td><p>4300641</p></td><td><p>25000.078107/2014-06</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| DELY MERCEDES YAZAWA VALERO | G011511-L | 4300641 | 25000.078107/2014-06 |

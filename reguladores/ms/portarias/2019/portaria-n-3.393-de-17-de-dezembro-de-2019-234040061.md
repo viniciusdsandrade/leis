@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Presidente Prudente
 
 **Art. 1º** Fica alterada a classificação anterior e habilitada o Centro de Atenção Psicossocial - CAPS, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO ANTERIOR</p></td><td><p>TIPO NOVO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>354140</p></td><td><p>PRESIDENTE PRUDENTE</p></td><td><p>5360404</p></td><td><p>MUNICIPAL</p></td><td><p>12808</p></td><td><p>CAPS AD (Portaria nº 576/SAS/MS, de 6 de Outubro de 2008)</p></td><td><p>CAPS AD III</p></td><td><p>06.19 - CAPS AD</p></td><td><p>06.35 - CAPS AD III</p></td><td><p>782.640,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO ANTERIOR | TIPO NOVO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354140 | PRESIDENTE PRUDENTE | 5360404 | MUNICIPAL | 12808 | CAPS AD (Portaria nº 576/SAS/MS, de 6 de Outubro de 2008) | CAPS AD III | 06.19 - CAPS AD | 06.35 - CAPS AD III | 782.640,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 782.640,00 (setecentos e oitenta dois mil e seiscentos e quarenta reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de São Paulo e Município de Presidente Prudente.
 

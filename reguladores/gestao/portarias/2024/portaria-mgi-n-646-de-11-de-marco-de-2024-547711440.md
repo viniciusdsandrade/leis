@@ -65,8 +65,16 @@ ESTHER DWECK
 
 ANEXOPARENTES EM LINHA RETA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau</p></td>      <td rowspan="1" colspan="1"><p>Consaguinidade</p></td>      <td rowspan="1" colspan="1"><p>Afinidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Mãe/pai, filha/filho do agente público</p></td>      <td rowspan="1" colspan="1"><p>Sogra/sogro, nora/genro, madrastra/padrasto, enteada/enteado do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Avó/avô, neta/neto do agente público</p></td>      <td rowspan="1" colspan="1"><p>Avó/avô, neta/neto do cônjuge ou companheira/companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bisavó/Bisavô, bisneta/bisneto do agente público</p></td>      <td rowspan="1" colspan="1"><p>Bisavó/Bisavô, bisneta/bisneto, cônjuge ou companheira/companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+| Grau | Consaguinidade | Afinidade |
+| --- | --- | --- |
+| 1º | Mãe/pai, filha/filho do agente público | Sogra/sogro, nora/genro, madrastra/padrasto, enteada/enteado do agente público |
+| 2º | Avó/avô, neta/neto do agente público | Avó/avô, neta/neto do cônjuge ou companheira/companheiro do agente público |
+| 3º | Bisavó/Bisavô, bisneta/bisneto do agente público | Bisavó/Bisavô, bisneta/bisneto, cônjuge ou companheira/companheiro do agente público |
 
 PARENTES EM LINHA COLATERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau</p></td>      <td rowspan="1" colspan="1"><p>Consaguinidade</p></td>      <td rowspan="1" colspan="1"><p>Afinidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Irmã/irmão do agente público</p></td>      <td rowspan="1" colspan="1"><p>Cunhada/cunhado do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Tia/tio, sobrinha/sobrinho do agente público</p></td>      <td rowspan="1" colspan="1"><p>Tia/tio, sobrinha/sobrinho do cônjuge ou companheira/companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+| Grau | Consaguinidade | Afinidade |
+| --- | --- | --- |
+| 1º | ---------- | ---------- |
+| 2º | Irmã/irmão do agente público | Cunhada/cunhado do agente público |
+| 3º | Tia/tio, sobrinha/sobrinho do agente público | Tia/tio, sobrinha/sobrinho do cônjuge ou companheira/companheiro do agente público |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154439
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154439"
-sha256_texto: "465e677909b542dd807d1b7e9aae6a8f66896a3b2a8d0eb16521a8ecba6acab1"
+sha256_texto: "dc488c912c90b60e74fdc0d83d24f46af671f5c2c65269d24580ba997f5e45d0"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 115, de 4 de novembro de 2026
@@ -27,7 +27,10 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA/MG, no 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICAS    DO PRODUTO</p>    </td>    <td>    <p>QUANTIDADE</p>    </td>   </tr>   <tr>    <td>    <p>JAMESON</p>    </td>    <td>    <p>2.870    caixas com 12 garrafas de 750 ml cada de Blended Scotch Uísque, graduação    alcoólica de 40%.</p>    </td>    <td>    <p>34.440</p>    </td>   </tr>   <tr>    <td>    <p>JAMESON</p>    </td>    <td>    <p>1.650    caixas com 12 garrafas de 1000 ml cada de Blended Scotch Uísque, graduação    alcoólica de 40%.</p>    </td>    <td>    <p>19.800</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICAS DO PRODUTO | QUANTIDADE |
+| --- | --- | --- |
+| JAMESON | 2.870 caixas com 12 garrafas de 750 ml cada de Blended Scotch Uísque, graduação alcoólica de 40%. | 34.440 |
+| JAMESON | 1.650 caixas com 12 garrafas de 1000 ml cada de Blended Scotch Uísque, graduação alcoólica de 40%. | 19.800 |
 
 **Parágrafo único.** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, principalmente a de efetuar o pagamento dos selos e retirá-los na unidade da RFB de seu domicílio fiscal no prazo de 15 (quinze dias) a contar da data de publicação deste ADE, sob pena de ficar sem efeito a autorização para a importação.
 

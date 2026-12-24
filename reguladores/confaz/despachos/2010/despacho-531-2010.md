@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Adaptivesoft Tecnologia da Informação Ltda     </p>    </td>    <td>     <p>      06.173.891/0001-64     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FSO0762010, nome: Petros, versão: 2.02.01, código MD-5:  9932e81c89905ad4006082888d934a57     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Adaptivesoft Tecnologia da Informação Ltda | 06.173.891/0001-64 | Laudo de Análise Funcional de PAF-ECF número FSO0762010, nome: Petros, versão: 2.02.01, código MD-5: 9932e81c89905ad4006082888d934a57 |
 
 2\. Instituto Federal de Educação, Ciência e Tecnologia daParaíba - IFPB
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Cupom Fiscal Automação Ltda     </p>    </td>    <td>     <p>      07.311.342/0001-71     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  IPB0012010, nome: Cupom Fiscal PAF, versão: 7.0, código MD-5:  3A25CC4EF11D3B2B6D8ECEBAEADA5C6A     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cupom Fiscal Automação Ltda | 07.311.342/0001-71 | Laudo de Análise Funcional de PAF-ECF número IPB0012010, nome: Cupom Fiscal PAF, versão: 7.0, código MD-5: 3A25CC4EF11D3B2B6D8ECEBAEADA5C6A |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

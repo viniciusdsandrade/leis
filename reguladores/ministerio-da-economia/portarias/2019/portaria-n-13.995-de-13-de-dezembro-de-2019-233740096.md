@@ -23,7 +23,13 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa SIAM Indústria de Automação e Monitoramento Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 09.405.185/0001-99, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Teclado para controladores de acesso.</p></td><td><p>Touch 6B; Touch 12B.</p></td></tr><tr><td><p>Aparelho para controle de acesso baseado em técnica digital.</p></td><td><p>1P4L; Elevador; TCP/IP; Catraca 1CXL.</p></td></tr><tr><td><p>Transmissor infravermelho para automação, baseado em técnica digital.</p></td><td><p>Interface Atuador Infrared.</p></td></tr><tr><td><p>Conversor de protocolos para equipamentos de automação residencial, contendo entradas/saídas (I/Os) auxiliares.</p></td><td><p>I8O2A; Atuador Relé; IMU Discreto; TRIAC; IP Control Alarm; Dual Gate.</p></td></tr><tr><td><p>Equipamento microprocessado para controle de automação residencial.</p></td><td><p>IDBM+.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Teclado para controladores de acesso. | Touch 6B; Touch 12B. |
+| Aparelho para controle de acesso baseado em técnica digital. | 1P4L; Elevador; TCP/IP; Catraca 1CXL. |
+| Transmissor infravermelho para automação, baseado em técnica digital. | Interface Atuador Infrared. |
+| Conversor de protocolos para equipamentos de automação residencial, contendo entradas/saídas (I/Os) auxiliares. | I8O2A; Atuador Relé; IMU Discreto; TRIAC; IP Control Alarm; Dual Gate. |
+| Equipamento microprocessado para controle de automação residencial. | IDBM+. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

@@ -23,6 +23,9 @@ I - Homologar o Resultado Final do Processo Seletivo Simplificado destinado à C
 
 Curso/Disciplina: Informática - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230305</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS DUTRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>65,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230301</p></td>      <td rowspan="1" colspan="1"><p>HELENA APARECIDA RIBEIRO GOMES</p></td>      <td rowspan="1" colspan="1"><p>56,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 230305 | MATHEUS DUTRA DE OLIVEIRA | 65,80 | 1º |
+| 230301 | HELENA APARECIDA RIBEIRO GOMES | 56,40 | 2º |
 
 GIBSON DALL'ORTO MUNIZ DA SILVA

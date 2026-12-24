@@ -23,7 +23,14 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table><tr></tr><tr><td><p>Unidades</p></td><td><p>Datas</p></td></tr><tr><td><p>Boa Vista/RR</p></td><td><p>24 e 25 de agosto</p></td></tr><tr><td><p>Manaus/AM</p></td><td><p>26, 27 e 28 de agosto</p></td></tr><tr><td><p>Altamira/PA</p></td><td><p>14 e 15 de setembro</p></td></tr><tr><td><p>Santarém/PA</p></td><td><p>17 e 18 de setembro</p></td></tr><tr><td><p>Belém/PA</p></td><td><p>21, 22 e 23 de setembro</p></td></tr><tr><td><p>Macapá/AP</p></td><td><p>24 e 25 de setembro</p></td></tr></table>
+| Unidades | Datas |
+| --- | --- |
+| Boa Vista/RR | 24 e 25 de agosto |
+| Manaus/AM | 26, 27 e 28 de agosto |
+| Altamira/PA | 14 e 15 de setembro |
+| Santarém/PA | 17 e 18 de setembro |
+| Belém/PA | 21, 22 e 23 de setembro |
+| Macapá/AP | 24 e 25 de setembro |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

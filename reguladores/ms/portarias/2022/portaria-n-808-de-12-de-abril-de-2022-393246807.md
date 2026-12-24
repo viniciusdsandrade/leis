@@ -55,4 +55,7 @@ MARCELO ANTONIO CARTAXO QUEIROGA LOPES
 
 Entes habilitados a receberem recursos federais destinados à execução de obras Fundo a Fundo de ampliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>CARIACICA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE CARIACICA</p></td>      <td rowspan="1" colspan="1"><p>13917136000122002</p></td>      <td rowspan="1" colspan="1"><p>249.935,00</p></td>      <td rowspan="1" colspan="1"><p>0000</p></td>      <td rowspan="1" colspan="1"><p>10301501985810001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>249.935,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | CARIACICA | FUNDO MUNICIPAL DE SAUDE DE CARIACICA | 13917136000122002 | 249.935,00 | 0000 | 10301501985810001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 249.935,00 |  |  |

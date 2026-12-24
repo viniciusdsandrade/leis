@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS</p></td><td><p>VALOR CUSTEIO HABILITAÇÃO DE 10 (DEZ) LEITOS</p></td><td><p>COMPLEMENTO DO CUSTEIO RAU PARA 10 (DEZ) LEITOS</p></td><td><p>VALOR CUSTEIO TOTAL (R$ ANO)</p></td></tr><tr><td><p>291360</p></td><td><p>BA</p></td><td><p>ILHÉUS</p></td><td><p>HOSPITAL REGIONAL COSTA DO CACAU</p></td><td><p>9388133</p></td><td><p>MUNICIPAL</p></td><td><p>49.453</p></td><td><p>UTI</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>20</p></td><td><p>1.397.862,40</p></td><td><p>2.628.000,00</p></td><td><p>4.025.862,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS | VALOR CUSTEIO HABILITAÇÃO DE 10 (DEZ) LEITOS | COMPLEMENTO DO CUSTEIO RAU PARA 10 (DEZ) LEITOS | VALOR CUSTEIO TOTAL (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 291360 | BA | ILHÉUS | HOSPITAL REGIONAL COSTA DO CACAU | 9388133 | MUNICIPAL | 49.453 | UTI | 26.01 - UTI II ADULTO | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 20 | 1.397.862,40 | 2.628.000,00 | 4.025.862,40 |

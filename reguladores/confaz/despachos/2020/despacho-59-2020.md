@@ -27,16 +27,22 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Agro-Comercial Afubra Ltda</p> <p>Rua Júlio de Castilhos, 1021, Centro</p> <p>Santa Cruz do Sul/RS</p> <p>CEP: 96.810-156</p> </td> <td> <p>74.072.513/0001-44</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0242020</p> <p>Nome: PDV Afubra</p> <p>Versão: 02.09</p> <p>Código MD5: 250a80d3ca25898f6cde352f3739fc44 caixa</p> <p>Data do término da análise: 12/08/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Agro-Comercial Afubra Ltda<br>Rua Júlio de Castilhos, 1021, Centro<br>Santa Cruz do Sul/RS<br>CEP: 96.810-156 | 74.072.513/0001-44 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0242020<br>Nome: PDV Afubra<br>Versão: 02.09<br>Código MD5: 250a80d3ca25898f6cde352f3739fc44 caixa<br>Data do término da análise: 12/08/2020 |
 
 b) Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alterdata Tecnologia em Informática Ltda.</p> <p>Rua Prefeito Sebastião Teixeira, 227, Centro</p> <p>Teresópolis/RJ</p> <p>CEP: 25.953-200</p> </td> <td> <p>36.462.778/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0072020</p> <p>Nome: PDV ALTERDATA</p> <p>Versão: 6.1353.89.1</p> <p>Código MD5: 351506BF52CB3612673EF48B81BCA702</p> <p>Data do término da análise: 06/08/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alterdata Tecnologia em Informática Ltda.<br>Rua Prefeito Sebastião Teixeira, 227, Centro<br>Teresópolis/RJ<br>CEP: 25.953-200 | 36.462.778/0001-60 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0072020<br>Nome: PDV ALTERDATA<br>Versão: 6.1353.89.1<br>Código MD5: 351506BF52CB3612673EF48B81BCA702<br>Data do término da análise: 06/08/2020 |
 
 II - Constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>H&amp;S Hardware e Software Ltda</p> <p>Rua Pio XII, 464 - D, Centro</p> <p>Chapecó/SC</p> <p>CEP: 89.801-010</p> </td> <td> <p>79.821.559/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3572020</p> <p>Nome: HSPDV</p> <p>Versão: 9.08.20</p> <p>Código MD5: 1B1800853E423AE2A8A9ED2C7C74E1D3</p> <p>Data do término da análise: 14/08/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| H&amp;S Hardware e Software Ltda<br>Rua Pio XII, 464 - D, Centro<br>Chapecó/SC<br>CEP: 89.801-010 | 79.821.559/0001-32 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3572020<br>Nome: HSPDV<br>Versão: 9.08.20<br>Código MD5: 1B1800853E423AE2A8A9ED2C7C74E1D3<br>Data do término da análise: 14/08/2020 |
 
 BRUNO PESSANHA NEGRIS

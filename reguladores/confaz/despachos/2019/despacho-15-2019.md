@@ -26,16 +26,23 @@ I - Não constatado “não conformidade”
 
 a) Fundação Universitária do Desenvolvimento do Oeste – FUNDESTE
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Wonder Sistemas de Informação Ltda</p> <p>Rua Pedro Alvares Cabral, 574, Sala 805, Centro</p> <p>Erechim/RS</p> <p>CEP: 99.700-252</p> </td> <td> <p>01.121.592/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3122019</p> <p>Nome: Probus ECF</p> <p>Versão: 1.160</p> <p>Código MD5: D0D698094609AE17F298EDF9BA334C54</p> <p>Data do término da análise: 02/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Wonder Sistemas de Informação Ltda<br>Rua Pedro Alvares Cabral, 574, Sala 805, Centro<br>Erechim/RS<br>CEP: 99.700-252 | 01.121.592/0001-62 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3122019<br>Nome: Probus ECF<br>Versão: 1.160<br>Código MD5: D0D698094609AE17F298EDF9BA334C54<br>Data do término da análise: 02/04/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tecnologia da Informação Ltda</p> <p>Rua Heitor Stockler de França, 396, Sala 911, 9º Andar, Centro Cívico</p> <p>Curitiba/PR</p> <p>CEP: 80.030-030</p> </td> <td> <p>81.442.378/0001-47</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0022019</p> <p>Nome: TINFO PDV</p> <p>Versão: 1.11.0.0</p> <p>Código MD5: a7474584859743869abfeb29d7f0c84e</p> <p>Data do término da análise: 25/03/2019</p> </td> </tr><tr><td> <p>LS Technologies Ltda - ME</p> <p>Rua Arthur Staude, 189, Uberaba</p> <p>Curitiba/PR</p> <p>CEP: 81.550-190</p> </td> <td> <p>08.899.124/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0032019</p> <p>Nome: LS PAFECF</p> <p>Versão: 2.0</p> <p>Código MD5: 16ea6cfbfd3d8bcb9ddc5c12f83c35bb</p> <p>Data do término da análise: 29/03/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tecnologia da Informação Ltda<br>Rua Heitor Stockler de França, 396, Sala 911, 9º Andar, Centro Cívico<br>Curitiba/PR<br>CEP: 80.030-030 | 81.442.378/0001-47 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0022019<br>Nome: TINFO PDV<br>Versão: 1.11.0.0<br>Código MD5: a7474584859743869abfeb29d7f0c84e<br>Data do término da análise: 25/03/2019 |
+| LS Technologies Ltda - ME<br>Rua Arthur Staude, 189, Uberaba<br>Curitiba/PR<br>CEP: 81.550-190 | 08.899.124/0001-62 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0032019<br>Nome: LS PAFECF<br>Versão: 2.0<br>Código MD5: 16ea6cfbfd3d8bcb9ddc5c12f83c35bb<br>Data do término da análise: 29/03/2019 |
 
 b) Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Paquetá Calçados Ltda</p> <p>Rua Antonio Frederico Ozanan, 2601, 2º Andar, Brigadeira</p> <p>Canoas/RS</p> <p>CEP: 92.420-360</p> </td> <td> <p>01.098.983/0134-34</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0062019</p> <p>Nome: PDV-MULTIEMPRESAS</p> <p>Versão: 5.0.0.2000</p> <p>Código MD5: df311038b6f02742766da90723ed6f4f *PdvMultiEmpresa</p> <p>Data do término da análise: 27/03/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Paquetá Calçados Ltda<br>Rua Antonio Frederico Ozanan, 2601, 2º Andar, Brigadeira<br>Canoas/RS<br>CEP: 92.420-360 | 01.098.983/0134-34 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0062019<br>Nome: PDV-MULTIEMPRESAS<br>Versão: 5.0.0.2000<br>Código MD5: df311038b6f02742766da90723ed6f4f \*PdvMultiEmpresa<br>Data do término da análise: 27/03/2019 |
 
 BRUNO PESSANHA NEGRIS

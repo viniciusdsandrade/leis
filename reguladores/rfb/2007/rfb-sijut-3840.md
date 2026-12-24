@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3840/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3840/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3840"
-sha256_texto: "09d793733ad081b830ff36b85ccc9fb0a07fa4e009746ffeda586477165b31af"
+sha256_texto: "182d3c7dc15de8dd2836fc7211ba9604f4cd51d372a09536f5c9f678d5a3fd2d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 16, de 6 de março de 2007
@@ -27,6 +27,18 @@ Artigo único. Dar publicidade ao número total de parcelamentos deferidos e res
 
 RF PARCELAMENTO DEFERIDO VALOR PARCELADO (R$) 1ª 905 11.037.347,25 2ª 551 8.209.838,18 3ª 544 4.145.751,81 4ª 1.298 10.312.666,96 5ª 618 16.689.122,78 6ª 1.012 8.552.324,06 7ª 1.220 17.978.123,36 8ª 2.500 128.303.720,86 9ª 1.111 19.911.485,90 10ª 800 7.634.480,99 TOTA L 10.559 232.774.862,15
 
-<table>    <tbody><tr>     <td>     <p>RF</p>       </td>          <td>     <p>PARCELAMENTO     DEFERIDO</p>     </td>          <td>     <p>VALOR     PARCELADO (R$)</p>     </td>         </tr>      <tr>     <td>     <p>1<del>ª</del></p>     </td>          <td>     <p>905     </p>     </td>            <td>     <p>11.037.347,25     </p>     </td>         </tr>    <tr>     <td>     <p>2<del>ª</del></p>       </td>          <td>     <p>551     </p>     </td>          <td>     <p>8.209.838,18     </p>     </td>         </tr>      <tr>     <td>     <p>3<del>ª</del></p>     </td>          <td>     <p>544     </p>     </td>            <td>     <p>4.145.751,81     </p>     </td>         </tr>    <tr>     <td>     <p>4<del>ª</del></p>       </td>          <td>     <p>1.298     </p>     </td>          <td>     <p>10.312.666,96     </p>     </td>         </tr>      <tr>     <td>     <p>5<del>ª</del></p>     </td>          <td>     <p>618     </p>     </td>            <td>     <p>16.689.122,78     </p>     </td>         </tr>    <tr>     <td>     <p>6<del>ª</del></p>       </td>          <td>     <p>1.012 </p>     </td>          <td>     <p>8.552.324,06     </p>     </td>         </tr>      <tr>     <td>     <p>7<del>ª</del></p>     </td>          <td>     <p>1.220 </p>     </td>            <td>     <p>17.978.123,36     </p>     </td>         </tr>    <tr>     <td>     <p>8<del>ª</del></p>       </td>          <td>     <p>2.500 </p>     </td>          <td>     <p>128.303.720,86     </p>     </td>         </tr>      <tr>     <td>     <p>9<del>ª</del></p>     </td>          <td>     <p>1.111 </p>     </td>            <td>     <p>19.911.485,90     </p>     </td>         </tr>    <tr>     <td>     <p>10<del>ª</del></p>       </td>          <td>     <p>800 </p>     </td>          <td>     <p>7.634.480,99     </p>     </td>         </tr>      <tr>     <td>     <p>TOTA L</p>     </td>          <td>     <p>10.559 </p>     </td>          <td>       <p>232.774.862,15     </p>     </td>         </tr>   </tbody></table>
+| RF | PARCELAMENTO DEFERIDO | VALOR PARCELADO (R$) |
+| --- | --- | --- |
+| 1~~ª~~ | 905 | 11.037.347,25 |
+| 2~~ª~~ | 551 | 8.209.838,18 |
+| 3~~ª~~ | 544 | 4.145.751,81 |
+| 4~~ª~~ | 1.298 | 10.312.666,96 |
+| 5~~ª~~ | 618 | 16.689.122,78 |
+| 6~~ª~~ | 1.012 | 8.552.324,06 |
+| 7~~ª~~ | 1.220 | 17.978.123,36 |
+| 8~~ª~~ | 2.500 | 128.303.720,86 |
+| 9~~ª~~ | 1.111 | 19.911.485,90 |
+| 10~~ª~~ | 800 | 7.634.480,99 |
+| TOTA L | 10.559 | 232.774.862,15 |
 
 MICHIAKI HASHIMURA

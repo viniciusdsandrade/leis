@@ -29,11 +29,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica desabilitado o Hospital São Francisco como Unidade de Assistência de Alta Complexidade em Oncologia -UNACON (código 17.06).
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital São Francisco - Tupã/SP</p></td><td><p>2080672</p></td><td><p>UNACON</p></td><td><p>54.722.822/0001-05</p></td></tr></table>
+| Estabelecimento | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital São Francisco - Tupã/SP | 2080672 | UNACON | 54.722.822/0001-05 |
 
 **Art. 2º** Fica habilitada a Santa Casa de Misericórdia de Tupã/SP como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON (código 17.06)
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Santa Casa - Tupã/SP</p></td><td><p>2080664</p></td><td><p>UNACON</p></td><td><p>72.547.623/0001-90</p></td></tr></table>
+| Estabelecimento | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Santa Casa - Tupã/SP | 2080664 | UNACON | 72.547.623/0001-90 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

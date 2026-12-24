@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435176/2017-66</p></td><td><p>ICURITI DE SOUZA PINHEIRO</p></td><td><p></p></td><td><p>RR</p></td><td><p>RORAINOPOLIS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435176/2017-66 | ICURITI DE SOUZA PINHEIRO |  | RR | RORAINOPOLIS |

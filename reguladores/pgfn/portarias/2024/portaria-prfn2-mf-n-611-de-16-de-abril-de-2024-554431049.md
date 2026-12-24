@@ -23,7 +23,13 @@ A PROCURADORA-REGIONAL DA FAZENDA NACIONAL NA 2ª REGIÃO, no uso das atribuiç�
 
 **Art. 1º** Anular as Certidões Conjuntas de Regularidade Fiscal em favor de GERPLAN ENGENHARIA LTDA, CNPJ 07.070.679/0001-34, expedidas sob os códigos de controle constantes na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Controle</p></td>      <td rowspan="1" colspan="1"><p>Data de Emissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D386.CA4C.147C.95DA</p></td>      <td rowspan="1" colspan="1"><p>14/04/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC3F.099C.31B7.0722</p></td>      <td rowspan="1" colspan="1"><p>18/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4977.37A8.4137.DAD9</p></td>      <td rowspan="1" colspan="1"><p>19/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20BD.A505.4F51.9404</p></td>      <td rowspan="1" colspan="1"><p>24/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ED14.EB38.0E1D.C25A</p></td>      <td rowspan="1" colspan="1"><p>24/11/2023</p></td>     </tr>    </tbody>   </table>
+| Código de Controle | Data de Emissão |
+| --- | --- |
+| D386.CA4C.147C.95DA | 14/04/2023 |
+| FC3F.099C.31B7.0722 | 18/09/2023 |
+| 4977.37A8.4137.DAD9 | 19/09/2023 |
+| 20BD.A505.4F51.9404 | 24/10/2023 |
+| ED14.EB38.0E1D.C25A | 24/11/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

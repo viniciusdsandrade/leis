@@ -37,9 +37,19 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 19 AL 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Universitário Professor Alberto Antunes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 24.464.109/2000-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2006197</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Lourival Melo Mota, s/n°, Bairro: Tabuleiro dos Martins, Maceió/AL, CEP: 57.072-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 19 AL 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Andrea Maria Cavalcante Santos, oftalmologista, CRM 3656 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Mário Jorge Santos, oftalmologista, CRM 1723 - AL.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital Universitário Professor Alberto Antunes
+
+II - CNPJ: 24.464.109/2000-29
+
+III - CNES: 2006197
+
+IV - Endereço: Avenida Lourival Melo Mota, s/n°, Bairro: Tabuleiro dos Martins, Maceió/AL, CEP: 57.072-900.
+
+I - Responsável Técnico: Andrea Maria Cavalcante Santos, oftalmologista, CRM 3656 - AL;
+
+II - Responsável Técnico Substituto: Mário Jorge Santos, oftalmologista, CRM 1723 - AL.
 
 **Art. 2º** A renovação de autorização, concedida por meio desta Portaria, terá validade de 1 (um) ano.
 

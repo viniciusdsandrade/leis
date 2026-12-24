@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56585/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56585"
-sha256_texto: "999f0de4d772a2438f9d0e6040fc0569bfe46dfd0b8676d33231aa932766d87a"
+sha256_texto: "b48afc62e3e927ac07146159cd830f4484e190dbfc3e98983b87efe6d6145b3c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 8, de 24 de setembro de 2014
@@ -25,7 +25,9 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>NOME</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ANNA  					NEIVA PINHO PACHECO</p>  				</td>  				<td>  					<p>031.901.323-56</p>  				</td>  				<td>  					<p>11131.721127/2014-09</p>  				</td>  			</tr>  		</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANNA NEIVA PINHO PACHECO | 031.901.323-56 | 11131.721127/2014-09 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro retromencionada deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro e Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

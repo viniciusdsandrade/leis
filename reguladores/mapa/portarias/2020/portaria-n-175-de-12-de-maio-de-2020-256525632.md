@@ -23,7 +23,19 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EQUÍDEOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV - SP nº</p></td></tr><tr><td><p>1097 - SP</p></td><td><p>Ana Paula Ackel Pinto Monteiro</p></td><td><p>37.858</p></td></tr><tr><td><p>1098 - SP</p></td><td><p>Íria Rozin Moraes</p></td><td><p>46.807</p></td></tr><tr><td><p>1099 - SP</p></td><td><p>Jaqueline Vieira de Oliveira</p></td><td><p>37.519</p></td></tr><tr><td><p>1100 - SP</p></td><td><p>Leandro José Mondi Paiva</p></td><td><p>25.485</p></td></tr><tr><td><p>1101 - SP</p></td><td><p>Lúcia Helena de Paula Leoni</p></td><td><p>22.556</p></td></tr><tr><td><p>1102 - SP</p></td><td><p>Marcela de Araujo Davoli Graciola</p></td><td><p>45.670</p></td></tr><tr><td><p>1103 - SP</p></td><td><p>Mariana Massêo de Castro Rossi</p></td><td><p>44.871</p></td></tr><tr><td><p>1104 - SP</p></td><td><p>Murillo Alves Macedo</p></td><td><p>27.345</p></td></tr><tr><td><p>1105 - SP</p></td><td><p>Nathália Ramos Rodrigues</p></td><td><p>32.988</p></td></tr><tr><td><p>1106 - SP</p></td><td><p>Raissa Morena de Oliveira Galli</p></td><td><p>46.826</p></td></tr><tr><td><p>1107 - SP</p></td><td><p>Raul Leandro Lourenço</p></td><td><p>18.610</p></td></tr></table>
+| Número | Médico Veterinário | CRMV - SP nº |
+| --- | --- | --- |
+| 1097 - SP | Ana Paula Ackel Pinto Monteiro | 37.858 |
+| 1098 - SP | Íria Rozin Moraes | 46.807 |
+| 1099 - SP | Jaqueline Vieira de Oliveira | 37.519 |
+| 1100 - SP | Leandro José Mondi Paiva | 25.485 |
+| 1101 - SP | Lúcia Helena de Paula Leoni | 22.556 |
+| 1102 - SP | Marcela de Araujo Davoli Graciola | 45.670 |
+| 1103 - SP | Mariana Massêo de Castro Rossi | 44.871 |
+| 1104 - SP | Murillo Alves Macedo | 27.345 |
+| 1105 - SP | Nathália Ramos Rodrigues | 32.988 |
+| 1106 - SP | Raissa Morena de Oliveira Galli | 46.826 |
+| 1107 - SP | Raul Leandro Lourenço | 18.610 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

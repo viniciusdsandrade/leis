@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ALBANO JOSÉ LOPES SALES</p></td><td><p>02660102880</p></td><td><p>Música</p></td><td><p>Música Popular- Música Erudita - Música Instrumental</p></td><td><p>Nível II</p></td></tr></table>
+| ALBANO JOSÉ LOPES SALES | 02660102880 | Música | Música Popular- Música Erudita - Música Instrumental | Nível II |
+| --- | --- | --- | --- | --- |

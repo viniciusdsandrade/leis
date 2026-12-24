@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54830/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54830/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54830"
-sha256_texto: "3a6dd5f0ba119b3f29d786040359d9af3329b69bdea205143908cf3ab3b7f91b"
+sha256_texto: "17c6f34f8a45be8c1d34b92181475426a231fef330a6da4537bdf40e1a0a354f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 13, de 25 de julho de 2014
@@ -29,13 +29,17 @@ DECLARA:
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Caixas,  			sacos, bolsas, cartuchos e outras embalagens, de papel, cartão,  			pasta (ouate) de celulose ou de mantas de fibras de celulose;  			cartonagens para escritórios, lojas e estabelecimentos  			semelhantes: Outros sacos; bolsas e cartuchos.</p>  		</td>  		<td>  			<p>4819.40.00</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Caixas, sacos, bolsas, cartuchos e outras embalagens, de papel, cartão, pasta (ouate) de celulose ou de mantas de fibras de celulose; cartonagens para escritórios, lojas e estabelecimentos semelhantes: Outros sacos; bolsas e cartuchos. | 4819.40.00 |
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões,  			produtos e preparações orgânicos tensoativos,  			em barras, pães, pedaços ou figuras moldadas, e  			papel, pastas (ouates), feltros e falsos tecidos, impregnados,  			revestidos ou recobertos de sabão ou de detergentes: Outros  			– Ex 01 – Sabão.</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabões, produtos e preparações orgânicos tensoativos, em barras, pães, pedaços ou figuras moldadas, e papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes: Outros – Ex 01 – Sabão. | Industrialização | 3401.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

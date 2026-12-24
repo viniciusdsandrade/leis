@@ -29,4 +29,6 @@ DANIELA DE CARVALHO RIBEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.009123/2019-55</p></td><td><p>RENATO MATSUO GARRIDO OHASHI</p></td><td><p>1301005</p></td><td><p>AM</p></td><td><p>Parintins</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.009123/2019-55 | RENATO MATSUO GARRIDO OHASHI | 1301005 | AM | Parintins |

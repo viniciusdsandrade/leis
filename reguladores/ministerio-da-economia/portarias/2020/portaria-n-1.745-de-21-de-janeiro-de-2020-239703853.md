@@ -21,7 +21,10 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa dos bens a seguir discriminados, mediante permuta, nos termos das Leis nos8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>AL</p></td><td><p>Maceió</p></td><td><p>Avenida Assis Chateaubriand, n.º 4.118, Trapiche da Barra</p></td><td><p>10624</p></td><td><p>2º Cartório de Registro de Imóveis</p></td><td><p>Prédio</p></td><td><p>1.356,80 m²</p></td></tr><tr><td><p>AL</p></td><td><p>Maceió</p></td><td><p>Avenida Menino Marcelo, Serraria</p></td><td><p>75305</p></td><td><p>1º Registro Geral de Imóveis</p></td><td><p>Terreno</p></td><td><p>4.375,00 m²</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| AL | Maceió | Avenida Assis Chateaubriand, n.º 4.118, Trapiche da Barra | 10624 | 2º Cartório de Registro de Imóveis | Prédio | 1.356,80 m² |
+| AL | Maceió | Avenida Menino Marcelo, Serraria | 75305 | 1º Registro Geral de Imóveis | Terreno | 4.375,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

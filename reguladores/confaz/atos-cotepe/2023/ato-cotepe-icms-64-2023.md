@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>RJ</p> </td> <td> <p>30.653.538/0006-70</p> </td> <td> <p>12.729.979</p> </td> <td> <p>PETRONAS PETRÓLEO BRASIL LTDA.</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>RJ</p> </td> <td> <p>30.653.538/0007-51</p> </td> <td> <p>12.729.995</p> </td> <td> <p>PETRONAS PETRÓLEO BRASIL LTDA.</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>RJ</p> </td> <td> <p>30.653.538/0008-32</p> </td> <td> <p>12.729.987</p> </td> <td> <p>PETRONAS PETRÓLEO BRASIL LTDA.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>16</td><td>RJ</td><td>30.653.538/0006-70</td><td>12.729.979</td><td>PETRONAS PETRÓLEO BRASIL LTDA.</td></tr>
+<tr><td>17</td><td>RJ</td><td>30.653.538/0007-51</td><td>12.729.995</td><td>PETRONAS PETRÓLEO BRASIL LTDA.</td></tr>
+<tr><td>18</td><td>RJ</td><td>30.653.538/0008-32</td><td>12.729.987</td><td>PETRONAS PETRÓLEO BRASIL LTDA.</td></tr>
+</table>
 
 ”.
 

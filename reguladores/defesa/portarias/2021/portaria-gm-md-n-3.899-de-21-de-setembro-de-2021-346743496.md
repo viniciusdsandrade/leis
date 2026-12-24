@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** Desclassificar, como Produto Estratégico de Defesa - PED, o item abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>INTEGRAÇÃO DE SISTEMA/INFRAESTRUTURAS CRÍTICAS - AGDS</p></td>      <td rowspan="1" colspan="1"><p>ANDRADE GUTIERREZ DEFESA &amp; SEGURANCA</p><p>11.218.949/0001-89</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.345/MD, DE 28 DE MAIO DE 2014, publicada no DOU nº 102, de 30 de maio de 2014, Seção 1, pág. 60.</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PED | NOME EMPRESARIAL/CNPJ | PORTARIA DE CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 1. | INTEGRAÇÃO DE SISTEMA/INFRAESTRUTURAS CRÍTICAS - AGDS | ANDRADE GUTIERREZ DEFESA &amp; SEGURANCA<br>11.218.949/0001-89 | PORTARIA Nº 1.345/MD, DE 28 DE MAIO DE 2014, publicada no DOU nº 102, de 30 de maio de 2014, Seção 1, pág. 60. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

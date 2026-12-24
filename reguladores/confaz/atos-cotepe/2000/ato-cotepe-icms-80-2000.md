@@ -122,15 +122,32 @@ Homologação do ECF da marca YANCO, tipo ECF-MR, modelo YANCO2000 (Convênios I
 
 2.5.4.1. externas:
 
-<table><tr><td>     <p>      Conector RJ11     </p>    </td>    <td>     <p>      Saída para gaveta     </p>    </td>   </tr><tr><td>     <p>      DB9 macho     </p>    </td>    <td>     <p>      Comunicação com balança     </p>    </td>   </tr><tr><td>     <p>      DB9 macho     </p>    </td>    <td>     <p>      Comunicação com PC     </p>    </td>   </tr><tr><td>     <p>      Mini-dim 6     </p>    </td>    <td>     <p>      Entrada para fonte de alimentação     </p>    </td>   </tr><tr><td>     <p>      DB9 macho     </p>    </td>    <td>     <p>      Comunicação com scanner     </p>    </td>   </tr><tr><td>     <p>      DB9 macho     </p>    </td>    <td>     <p>      Comunicação com impressora de cheque     </p>    </td>   </tr><tr><td>     <p>      DB9 macho     </p>    </td>    <td>     <p>      Comunicação com modem para TEF     </p>    </td>   </tr></table>
+| Conector RJ11 | Saída para gaveta |
+| --- | --- |
+| DB9 macho | Comunicação com balança |
+| DB9 macho | Comunicação com PC |
+| Mini-dim 6 | Entrada para fonte de alimentação |
+| DB9 macho | Comunicação com scanner |
+| DB9 macho | Comunicação com impressora de cheque |
+| DB9 macho | Comunicação com modem para TEF |
 
 2.5.4.2. internas:
 
-<table><tr><td>     <p>      P9     </p>    </td>    <td>     <p>      Barra de Pinos 1x14     </p>    </td>    <td>     <p>      Display do operador     </p>    </td>   </tr><tr><td>     <p>      P10     </p>    </td>    <td>     <p>      Barra de Pinos 1x14     </p>    </td>    <td>     <p>      Display do cliente ou torre display do cliente     </p>    </td>   </tr><tr><td>     <p>      P12     </p>    </td>    <td>     <p>      Barra de Pinos 1x2     </p>    </td>    <td>     <p>      Chave “liga e desliga”     </p>    </td>   </tr><tr><td>     <p>      P13     </p>    </td>    <td>     <p>      Barra de Pinos 1x2     </p>    </td>    <td>     <p>      Backlight                          do display do cliente ou da                          torre do display do cliente     </p>    </td>   </tr><tr><td>     <p>      P14     </p>    </td>    <td>     <p>      Barra de Pinos 1x2     </p>    </td>    <td>     <p>      Sensor de fim de papel     </p>    </td>   </tr><tr><td>     <p>      P15     </p>    </td>    <td>     <p>      Barra de pinos 1x3     </p>    </td>    <td>     <p>      Motor do rebobinador     </p>    </td>   </tr><tr><td>     <p>      P16     </p>    </td>    <td>     <p>      FCC 23 trilhas     </p>    </td>    <td>     <p>      Mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      P17     </p>    </td>    <td>     <p>      Barra de pinos 2x17     </p>    </td>    <td>     <p>      Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      P18     </p>    </td>    <td>     <p>      Barra de Pinos 1x14     </p>    </td>    <td>     <p>      Teclado     </p>    </td>   </tr></table>
+| P9 | Barra de Pinos 1x14 | Display do operador |
+| --- | --- | --- |
+| P10 | Barra de Pinos 1x14 | Display do cliente ou torre display do cliente |
+| P12 | Barra de Pinos 1x2 | Chave “liga e desliga” |
+| P13 | Barra de Pinos 1x2 | Backlight do display do cliente ou da torre do display do cliente |
+| P14 | Barra de Pinos 1x2 | Sensor de fim de papel |
+| P15 | Barra de pinos 1x3 | Motor do rebobinador |
+| P16 | FCC 23 trilhas | Mecanismo impressor |
+| P17 | Barra de pinos 2x17 | Memória Fiscal |
+| P18 | Barra de Pinos 1x14 | Teclado |
 
 2.5.4.3. jumper:
 
-<table><tr><td>     <p>      P8     </p>    </td>    <td>     <p>      Barra de Pinos 2x8     </p>    </td>    <td>     <p>      OP1 – Jumper de intervenção fiscal                         </p>     <p>      OP2 – Jumper de                          reiniciação – zera a RAM     </p>     <p>      OP3 a OP7 – desativados     </p>     <p>      OP8 – com jumper desativa log                          de vendas     </p>    </td>   </tr></table>
+| P8 | Barra de Pinos 2x8 | OP1 – Jumper de intervenção fiscal<br>OP2 – Jumper de reiniciação – zera a RAM<br>OP3 a OP7 – desativados<br>OP8 – com jumper desativa log de vendas |
+| --- | --- | --- |
 
 2.5.5. Memória Fiscal:
 

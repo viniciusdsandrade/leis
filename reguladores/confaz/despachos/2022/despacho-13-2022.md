@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Kollsoft Informática Ltda Me</p> <p>Rua Adolfo Weber Senior, 130, Centro</p> <p>São Bento do Sul/SC</p> <p>CEP: 89.280-184</p> </td> <td> <p>03.934.293/0001-72</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3932022</p> <p>Nome: BEM-PAF-ECF</p> <p>Versão: 2.023</p> <p>Código MD5: 533FEF7DDC7CCCBCCE8F07DC00788929</p> <p>Data do término da análise: 15/03/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Kollsoft Informática Ltda Me<br>Rua Adolfo Weber Senior, 130, Centro<br>São Bento do Sul/SC<br>CEP: 89.280-184 | 03.934.293/0001-72 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3932022<br>Nome: BEM-PAF-ECF<br>Versão: 2.023<br>Código MD5: 533FEF7DDC7CCCBCCE8F07DC00788929<br>Data do término da análise: 15/03/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

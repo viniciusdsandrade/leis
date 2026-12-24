@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Afonso Bezerra</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>069</p></td>      <td rowspan="1" colspan="1"><p>26/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028289/2024-54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Coronel Ezequiel</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>158</p></td>      <td rowspan="1" colspan="1"><p>08/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028590/2024-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Cruzeta</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>1335</p></td>      <td rowspan="1" colspan="1"><p>12/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028550/2024-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Ielmo Marinho</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>035</p></td>      <td rowspan="1" colspan="1"><p>22/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028210/2024-95</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RN | Afonso Bezerra | Seca - 1.4.1.2.0 | 069 | 26/12/2023 | 59051.028289/2024-54 |
+| RN | Coronel Ezequiel | Seca - 1.4.1.2.0 | 158 | 08/01/2024 | 59051.028590/2024-68 |
+| RN | Cruzeta | Vendaval - 1.3.2.1.5 | 1335 | 12/02/2024 | 59051.028550/2024-16 |
+| RN | Ielmo Marinho | Seca - 1.4.1.2.0 | 035 | 22/12/2023 | 59051.028210/2024-95 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

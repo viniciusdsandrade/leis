@@ -21,7 +21,10 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Ibaiti</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>2178</p></td>      <td rowspan="1" colspan="1"><p>10/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011848/2021-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Rondon</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>5337</p></td>      <td rowspan="1" colspan="1"><p>07/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011521/2021-72</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Ibaiti | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 2178 | 10/02/2021 | 59051.011848/2021-44 |
+| PR | Rondon | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 5337 | 07/04/2021 | 59051.011521/2021-72 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

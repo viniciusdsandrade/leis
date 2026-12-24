@@ -23,7 +23,9 @@ O SECRETÁRIO DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE, no uso das atrib
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>RG</p> 			</td> 			<td> 			<p>RMS</p> 			</td> 			<td> 			<p>PROCESSO/SIPAR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SILVANE PEREIRA DE SOUZA SANTOS</p> 			</td> 			<td> 			<p>806517</p> 			</td> 			<td> 			<p>3503872</p> 			</td> 			<td> 			<p>25000.434399/2017-14</p> 			</td> 		</tr> 	</tbody> </table>
+| NOME | RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| SILVANE PEREIRA DE SOUZA SANTOS | 806517 | 3503872 | 25000.434399/2017-14 |
 
 ROGÉRIO LUIZ ZERAIK ABDALLA
 

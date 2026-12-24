@@ -27,7 +27,14 @@ CONSIDERANDO a decisão tomada pelo XVIII Plenário, em sua 71ª Reunião Plená
 
 XXIV - CONSELHO REGIONAL DE PSICOLOGIA - 24ª REGIÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.431.583,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.401.483,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>30.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>2.431.583,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>2.431.583,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte (Superávit Financeiro)</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Orçamento Bruto</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>4.431.583,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receitas Correntes</td><td>2.431.583,00</td><td>Despesas Correntes</td><td>2.401.483,00</td></tr>
+<tr><td>Receitas de Capital</td><td>0,00</td><td>Despesas de Capital</td><td>30.100,00</td></tr>
+<tr><td>Receita Total</td><td>2.431.583,00</td><td>Despesa Total</td><td>2.431.583,00</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte (Superávit Financeiro)</td><td>2.000.000,00</td></tr>
+<tr><td colspan="3"><strong>Orçamento Bruto</strong></td><td><strong>4.431.583,00</strong></td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor no dia 1º de janeiro de 2023.
 

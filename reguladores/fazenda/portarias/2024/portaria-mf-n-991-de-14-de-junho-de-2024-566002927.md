@@ -51,4 +51,12 @@ FERNANDO HADDAD
 
 MONTANTE DE RECURSOS DISPONÍVEL PARA RESSARCIMENTO DO DESCONTO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição Financeira</p></td>      <td rowspan="1" colspan="1"><p>Limite de Recursos para Ressarcimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco do Brasil</p></td>      <td rowspan="1" colspan="1"><p>R$ 450.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>      <td rowspan="1" colspan="1"><p>R$ 250.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banrisul</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sicredi</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sicoob</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.000.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"></td></tr>
+<tr><td>Instituição Financeira</td><td>Limite de Recursos para Ressarcimento</td></tr>
+<tr><td>Banco do Brasil</td><td>R$ 450.000.000,00</td></tr>
+<tr><td>Caixa Econômica Federal</td><td>R$ 250.000.000,00</td></tr>
+<tr><td>Banrisul</td><td>R$ 30.000.000,00</td></tr>
+<tr><td>Sicredi</td><td>R$ 200.000.000,00</td></tr>
+<tr><td>Sicoob</td><td>R$ 70.000.000,00</td></tr>
+</table>

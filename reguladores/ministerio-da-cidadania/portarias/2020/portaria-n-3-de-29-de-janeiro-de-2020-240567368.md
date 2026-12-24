@@ -39,8 +39,26 @@ LUANA KONZEN NUNES
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p></p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Data do aceite</p></td><td><p>Total de metas aceitas</p></td></tr><tr><td><p>108</p></td><td><p>MG</p></td><td><p>São Sebastião da Bela Vista</p></td><td><p>13/11/2019</p></td><td><p>100</p></td></tr></table>
+|  | UF | Município | Data do aceite | Total de metas aceitas |
+| --- | --- | --- | --- | --- |
+| 108 | MG | São Sebastião da Bela Vista | 13/11/2019 | 100 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p></p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Data do aceite</p></td><td><p>Total de metas aceitas</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Oliveira dos Brejinhos</p></td><td><p>04/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>10</p></td><td><p>BA</p></td><td><p>São Gonçalo dos Campos</p></td><td><p>20/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>24</p></td><td><p>MG</p></td><td><p>Caputira</p></td><td><p>20/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>41</p></td><td><p>MG</p></td><td><p>Recreio</p></td><td><p>16/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>50</p></td><td><p>MT</p></td><td><p>Canarana</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>52</p></td><td><p>PA</p></td><td><p>Canaã dos Carajás</p></td><td><p>01/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>55</p></td><td><p>PB</p></td><td><p>Maturéia</p></td><td><p>18/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>62</p></td><td><p>PR</p></td><td><p>Andirá</p></td><td><p>22/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>70</p></td><td><p>PR</p></td><td><p>Ponta Grossa</p></td><td><p>19/11/2019</p></td><td><p>1000</p></td></tr><tr><td><p>75</p></td><td><p>PR</p></td><td><p>Teixeira Soares</p></td><td><p>28/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>77</p></td><td><p>PR</p></td><td><p>Ubiratã</p></td><td><p>21/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>79</p></td><td><p>RJ</p></td><td><p>Rio Claro</p></td><td><p>21/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>93</p></td><td><p>SP</p></td><td><p>Barretos</p></td><td><p>11/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>98</p></td><td><p>SP</p></td><td><p>Monte Azul Paulista</p></td><td><p>22/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>100</p></td><td><p>SP</p></td><td><p>Presidente Prudente</p></td><td><p>11/12/2019</p></td><td><p>600</p></td></tr></table>
+|  | UF | Município | Data do aceite | Total de metas aceitas |
+| --- | --- | --- | --- | --- |
+| 7 | BA | Oliveira dos Brejinhos | 04/11/2019 | 150 |
+| 10 | BA | São Gonçalo dos Campos | 20/11/2019 | 150 |
+| 24 | MG | Caputira | 20/11/2019 | 100 |
+| 41 | MG | Recreio | 16/12/2019 | 100 |
+| 50 | MT | Canarana | 11/12/2019 | 100 |
+| 52 | PA | Canaã dos Carajás | 01/11/2019 | 200 |
+| 55 | PB | Maturéia | 18/11/2019 | 100 |
+| 62 | PR | Andirá | 22/11/2019 | 150 |
+| 70 | PR | Ponta Grossa | 19/11/2019 | 1000 |
+| 75 | PR | Teixeira Soares | 28/11/2019 | 100 |
+| 77 | PR | Ubiratã | 21/11/2019 | 150 |
+| 79 | RJ | Rio Claro | 21/11/2019 | 200 |
+| 93 | SP | Barretos | 11/12/2019 | 200 |
+| 98 | SP | Monte Azul Paulista | 22/11/2019 | 100 |
+| 100 | SP | Presidente Prudente | 11/12/2019 | 600 |

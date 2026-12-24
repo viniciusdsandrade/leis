@@ -33,13 +33,51 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>834.050,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>834.050,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>PESSOAL E ENCARGOS</p></td><td><p>170.000,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>PESSOAL E ENCARGOS</p></td><td><p>170.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>REMUNERAÇÃO PESSOAL</p></td><td><p>170.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>626.050,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>12.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>12.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>614.050,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>101.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>212.300,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>300.750,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>18.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>18.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>TRIBUTOS</p></td><td><p>18.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.2.1.05</p></td><td><p>INTANGÍVEL</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.2.1.05.01</p></td><td><p>INTANGÍVEL</p></td><td><p>20.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>834.050,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 834.050,00 |
+| 6.3.1 | DESPESAS CORRENTES | 834.050,00 |
+| 6.3.1.1 | PESSOAL E ENCARGOS | 170.000,00 |
+| 6.3.1.1.01 | PESSOAL E ENCARGOS | 170.000,00 |
+| 6.3.1.3.01.01 | REMUNERAÇÃO PESSOAL | 170.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 626.050,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 12.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 12.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 614.050,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 101.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 212.300,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 300.750,00 |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUTIVAS | 18.000,00 |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS | 18.000,00 |
+| 6.3.1.6.01.01 | TRIBUTOS | 18.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 20.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 20.000,00 |
+| 6.3.2.1.05 | INTANGÍVEL | 20.000,00 |
+| 6.3.2.1.05.01 | INTANGÍVEL | 20.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 834.050,00 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>834.050,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>757.050,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>PESSOAL E ENCARGOS</p></td><td><p>170.000,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>PESSOAL E ENCARGOS</p></td><td><p>170.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>REMUNERAÇÃO PESSOAL</p></td><td><p>170.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>587.050,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>25.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.3.01.02</p></td><td><p>DESPESA COM VEÍCULOS</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>562.050,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>562.050,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>77.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>77.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>77.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>77.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>834.050,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 834.050,00 |
+| 6.3.1 | DESPESAS CORRENTES | 757.050,00 |
+| 6.3.1.1 | PESSOAL E ENCARGOS | 170.000,00 |
+| 6.3.1.1.01 | PESSOAL E ENCARGOS | 170.000,00 |
+| 6.3.1.3.01.01 | REMUNERAÇÃO PESSOAL | 170.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 587.050,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 25.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 15.000,00 |
+| 6.3.1.3.01.02 | DESPESA COM VEÍCULOS | 10.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 562.050,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 562.050,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 77.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 77.000,00 |
+| 6.3.2.1.03 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 77.000,00 |
+| 6.3.2.1.03.01 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 77.000,00 |
+| TOTAL DAS ANULAÇÕES | 834.050,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

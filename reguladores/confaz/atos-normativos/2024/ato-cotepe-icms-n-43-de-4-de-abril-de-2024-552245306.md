@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado do Rio de Janei
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>119.</p></td>      <td rowspan="1" colspan="1"><p>LÍDER TÁXI AÉREO S.A. - AIR BRASIL</p><p>CNPJ: 17.162.579/0049-36</p><p>IE: 12.882.521</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>119.</td><td>LÍDER TÁXI AÉREO S.A. - AIR BRASIL<br>CNPJ: 17.162.579/0049-36<br>IE: 12.882.521</td></tr>
+</table>
 
 ".
 

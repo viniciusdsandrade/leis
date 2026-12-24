@@ -27,7 +27,10 @@ Considerando a documentação apresentada pelos gestores locais do Sistema Únic
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em regime de Hospital Dia, os estabelecimentos de saúde descritos a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>VARGINHA</p></td>      <td rowspan="1" colspan="1"><p>317070</p></td>      <td rowspan="1" colspan="1"><p>2761092</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL BOM PASTOR</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>153825</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>2296616</p></td>      <td rowspan="1" colspan="1"><p>UFRJ IPPMG INST DE PUER PED MARTAGÃO GESTEIRA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>146445</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CÓDIGO IBGE | CNES | ESTABELECIMENTO | GESTÃO | Nº DE LEITOS | Nº PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | VARGINHA | 317070 | 2761092 | HOSPITAL BOM PASTOR | MUNICIPAL | 12 | 153825 |
+| RJ | RIO DE JANEIRO | 330455 | 2296616 | UFRJ IPPMG INST DE PUER PED MARTAGÃO GESTEIRA | MUNICIPAL | 6 | 146445 |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará impacto financeiro do Estado e/ou Município, conforme disposto no inciso V do art. 7º do Anexo 1 do Anexo XXIV da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

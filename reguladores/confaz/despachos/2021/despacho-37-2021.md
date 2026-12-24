@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Password Interativa Sistemas Ltda</p> <p>Rua Professor Carlos Reis, 39, Pinheiros</p> <p>São Paulo/SP</p> <p>CEP: 05.424-020</p> </td> <td> <p>58.108.408/0001-61</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0022021</p> <p>Nome: VIXEN PDV</p> <p>Versão: 1.80</p> <p>Código MD5: 0A3E6FE6AC65C46A459F6CFC8A55914B</p> <p>Data do término da análise: 28/05/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Password Interativa Sistemas Ltda<br>Rua Professor Carlos Reis, 39, Pinheiros<br>São Paulo/SP<br>CEP: 05.424-020 | 58.108.408/0001-61 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0022021<br>Nome: VIXEN PDV<br>Versão: 1.80<br>Código MD5: 0A3E6FE6AC65C46A459F6CFC8A55914B<br>Data do término da análise: 28/05/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

@@ -31,8 +31,20 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>H. M. M. CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA DE TELEVISÃO RIO URU LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p></p><p>Não classificada em razão da desistência em continuar a participar do processo seletivo. (53115.006971/2024-18)</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA. | HABILITADA |
+| 1° LUGAR (EMPATE) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 1° LUGAR (EMPATE) | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 4° LUGAR (EMPATE) | H. M. M. CASTRO &amp; CIA LTDA. | HABILITADA |
+| 4° LUGAR (EMPATE) | SISTEMA DE TELEVISÃO RIO URU LTDA. | HABILITADA |
+| 4° LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
+| -- | RÁDIO CURIMÃ LTDA. | Não classificada em razão da desistência em continuar a participar do processo seletivo. (53115.006971/2024-18) |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.012984/2020-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e SISTEMA DE TELEVISÃO RIO URU LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 89 |
+| --- | --- |
+| Processo Administrativo | nº 53115.012984/2020-01 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e SISTEMA DE TELEVISÃO RIO URU LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

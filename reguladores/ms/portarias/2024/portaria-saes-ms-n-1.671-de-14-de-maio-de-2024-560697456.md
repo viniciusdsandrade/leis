@@ -41,7 +41,15 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 24 SP 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Barretos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 44.782.779/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2092611</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. 23, nº 1208, Bairro: Centro, Barretos - SP, CEP: 14780-320.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 24 SP 02
+
+I - denominação: Santa Casa de Misericórdia de Barretos
+
+II - CNPJ: 44.782.779/0001-10
+
+III - CNES: 2092611
+
+IV - endereço: Av. 23, nº 1208, Bairro: Centro, Barretos - SP, CEP: 14780-320.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 24 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Barra Mansa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.683.712/0001-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2280051</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: R. Pinto Ribeiro, nº 205, Bairro Centro, Barra Mansa - RJ, CEP: 27310-420.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 24 RJ 04
+
+I - denominação: Santa Casa de Misericórdia de Barra Mansa
+
+II - CNPJ: 28.683.712/0001-71
+
+III - CNES: 2280051
+
+IV - endereço: R. Pinto Ribeiro, nº 205, Bairro Centro, Barra Mansa - RJ, CEP: 27310-420.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,17 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 24 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Matheus Mannarino Carmo Silva Ribeiro, cirurgião geral, CRM 52. 1082159 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ana Ventorini Salomon, cirurgiã geral, CRM 52. 1097326 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Lucas Graça Aranha de Oliveira Couto, urologista, CRM 52. 1049399 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carolina Fernandes de Oliveira, nefrologista, CRM 1111310 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Daniela Liz Medina Alba, nefrologista, CRM: 52. 1300067 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 24 RJ 04
+
+I - responsável técnico: Matheus Mannarino Carmo Silva Ribeiro, cirurgião geral, CRM 52. 1082159 - RJ;
+
+II - membro: Ana Ventorini Salomon, cirurgiã geral, CRM 52. 1097326 - RJ;
+
+III - membro: Lucas Graça Aranha de Oliveira Couto, urologista, CRM 52. 1049399 - RJ;
+
+IV - membro: Carolina Fernandes de Oliveira, nefrologista, CRM 1111310 - RJ;
+
+V - membro: Daniela Liz Medina Alba, nefrologista, CRM: 52. 1300067 - RJ.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -67,7 +93,17 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 24 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Andre Monti Garzesi, cirurgião cardiovascular, CRM 139483 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Luis Alexandre Filippi Cicchetto, cardiologista, CRM 112974 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Mauricio Campos Cusmanich, cirurgião torácico, CRM 95092 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leticia Tereza Dornelas de Melo, anestesista, CRM 240615 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Camila Cristina da Silva, anestesista, CRM 195014 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 24 SP 03
+
+I - responsável técnico: Andre Monti Garzesi, cirurgião cardiovascular, CRM 139483 - SP;
+
+II - membro: Luis Alexandre Filippi Cicchetto, cardiologista, CRM 112974 - SP;
+
+III - membro: Mauricio Campos Cusmanich, cirurgião torácico, CRM 95092 - SP;
+
+IV - membro: Leticia Tereza Dornelas de Melo, anestesista, CRM 240615 - SP;
+
+V - membro: Camila Cristina da Silva, anestesista, CRM 195014 - SP.
 
 **Art. 5º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -75,7 +111,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 MS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marina Xavier Molina Tabosa, oftalmologista, CRM 6475 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 MS 02
+
+I - responsável técnico: Marina Xavier Molina Tabosa, oftalmologista, CRM 6475 - MS.
 
 **Art. 6º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 4 (quatro) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

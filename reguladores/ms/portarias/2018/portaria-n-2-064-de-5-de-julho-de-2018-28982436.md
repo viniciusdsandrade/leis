@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir, como Unidade de Atenção Especializada em Alta Complexidade em Oftalmologia - Habilitação - 0503 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA - Unidade de atenção em alta complexidade em oftalmologia:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO/GESTÃO/Município/Estado</p></td></tr><tr><td><p>21.106.841.0001/58-12</p></td><td><p>7780745</p></td><td><p>Centro Médico de Araçatuba-Hospital Central - Gestão Municipal/Araçatuba/SP</p></td></tr></table>
+| CNPJ | CNES | ESTABELECIMENTO/GESTÃO/Município/Estado |
+| --- | --- | --- |
+| 21.106.841.0001/58-12 | 7780745 | Centro Médico de Araçatuba-Hospital Central - Gestão Municipal/Araçatuba/SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 2.490.113,64 (dois milhões, quatrocentos e noventa e cento e treze reais e sessenta e quatro centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo e Município de Araçatuba.
 

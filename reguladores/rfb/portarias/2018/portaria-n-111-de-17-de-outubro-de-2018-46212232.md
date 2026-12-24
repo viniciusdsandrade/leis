@@ -23,7 +23,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 -inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000-, as pessoas jurídicas relacionadas no quadro abaixo, com efeito a partir de 01 de novembro de 2018, conforme Despachos Decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>Nome do Contribuinte</p></td><td><p>Processo</p></td></tr><tr><td><p>92.732.338/0001-56</p></td><td><p>JAYME WAINBERG SA INDÚSTRIA E COMÉRCIO DE ENXOVAIS</p></td><td><p>11080-726.820/2018-36</p></td></tr><tr><td><p>91.462.473/0001-66</p></td><td><p>MAGSUL INDÚSTRIA, COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA</p></td><td><p>11080-727.022/2018-21</p></td></tr></table>
+| CNPJ | Nome do Contribuinte | Processo |
+| --- | --- | --- |
+| 92.732.338/0001-56 | JAYME WAINBERG SA INDÚSTRIA E COMÉRCIO DE ENXOVAIS | 11080-726.820/2018-36 |
+| 91.462.473/0001-66 | MAGSUL INDÚSTRIA, COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA | 11080-727.022/2018-21 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

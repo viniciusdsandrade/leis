@@ -53,7 +53,34 @@ MARIA LUIZA CARVALHO RIBEIRO FELIX
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>MUNICÍPIOS SELECIONADOS</p></td><td><p>POPULAÇÃO (CENSO 2010)</p></td></tr><tr><td><p>1</p></td><td><p>Amparo de São Francisco</p></td><td><p>2.275</p></td></tr><tr><td><p>2</p></td><td><p>Aquidabã</p></td><td><p>20.066</p></td></tr><tr><td><p>3</p></td><td><p>Areia Branca</p></td><td><p>16.882</p></td></tr><tr><td><p>4</p></td><td><p>Barra dos Coqueiros</p></td><td><p>25.012</p></td></tr><tr><td><p>5</p></td><td><p>Cumbe</p></td><td><p>3.813</p></td></tr><tr><td><p>6</p></td><td><p>Feira Nova</p></td><td><p>5.325</p></td></tr><tr><td><p>7</p></td><td><p>General Maynard</p></td><td><p>2.914</p></td></tr><tr><td><p>8</p></td><td><p>Itabi</p></td><td><p>4.972</p></td></tr><tr><td><p>9</p></td><td><p>Laranjeiras</p></td><td><p>26.903</p></td></tr><tr><td><p>10</p></td><td><p>Macambira</p></td><td><p>6.411</p></td></tr><tr><td><p>11</p></td><td><p>Malhada dos Bois</p></td><td><p>3.461</p></td></tr><tr><td><p>12</p></td><td><p>Malhador</p></td><td><p>12.056</p></td></tr><tr><td><p>13</p></td><td><p>Moita Bonita</p></td><td><p>11.034</p></td></tr><tr><td><p>14</p></td><td><p>Muribeca</p></td><td><p>7.342</p></td></tr><tr><td><p>15</p></td><td><p>Nossa Senhora de Lourdes</p></td><td><p>6.242</p></td></tr><tr><td><p>16</p></td><td><p>Pedra Mole</p></td><td><p>2.968</p></td></tr><tr><td><p>17</p></td><td><p>Pirambu</p></td><td><p>8.369</p></td></tr><tr><td><p>18</p></td><td><p>Poço Verde</p></td><td><p>21.968</p></td></tr><tr><td><p>19</p></td><td><p>Porto da Folha</p></td><td><p>27.124</p></td></tr><tr><td><p>20</p></td><td><p>Riachão do Dantas</p></td><td><p>19.394</p></td></tr><tr><td><p>21</p></td><td><p>Santa Rosa de Lima</p></td><td><p>3.752</p></td></tr><tr><td><p>22</p></td><td><p>Santo Amaro das Brotas</p></td><td><p>11.389</p></td></tr><tr><td><p>23</p></td><td><p>São Miguel do Aleixo</p></td><td><p>3.702</p></td></tr><tr><td><p>24</p></td><td><p>Simão Dias</p></td><td><p>38.724</p></td></tr><tr><td><p>25</p></td><td><p>Tomar do Geru</p></td><td><p>12.873</p></td></tr><tr><td><p>26</p></td><td><p>Umbaúba</p></td><td><p>22.660</p></td></tr></table>
+| ITEM | MUNICÍPIOS SELECIONADOS | POPULAÇÃO (CENSO 2010) |
+| --- | --- | --- |
+| 1 | Amparo de São Francisco | 2.275 |
+| 2 | Aquidabã | 20.066 |
+| 3 | Areia Branca | 16.882 |
+| 4 | Barra dos Coqueiros | 25.012 |
+| 5 | Cumbe | 3.813 |
+| 6 | Feira Nova | 5.325 |
+| 7 | General Maynard | 2.914 |
+| 8 | Itabi | 4.972 |
+| 9 | Laranjeiras | 26.903 |
+| 10 | Macambira | 6.411 |
+| 11 | Malhada dos Bois | 3.461 |
+| 12 | Malhador | 12.056 |
+| 13 | Moita Bonita | 11.034 |
+| 14 | Muribeca | 7.342 |
+| 15 | Nossa Senhora de Lourdes | 6.242 |
+| 16 | Pedra Mole | 2.968 |
+| 17 | Pirambu | 8.369 |
+| 18 | Poço Verde | 21.968 |
+| 19 | Porto da Folha | 27.124 |
+| 20 | Riachão do Dantas | 19.394 |
+| 21 | Santa Rosa de Lima | 3.752 |
+| 22 | Santo Amaro das Brotas | 11.389 |
+| 23 | São Miguel do Aleixo | 3.702 |
+| 24 | Simão Dias | 38.724 |
+| 25 | Tomar do Geru | 12.873 |
+| 26 | Umbaúba | 22.660 |
 
 ## ANEXO II
 

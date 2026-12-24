@@ -27,7 +27,12 @@ Considerando Parecer Técnico nº 914/2018-CGUE/DAHU/SAS/MS, constante do proces
 
 **Art. 1º** Fica alterada a gestão do Município de Olinda (PE), constante no Anexo II da Portaria nº 45/GM/MS, de 11 de janeiro de 2016, publicada no Diário Oficial da União nº 7, de 12 de janeiro de 2016, conforme descrito a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>VALOR ANUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>260960</p> 			</td> 			<td> 			<p>Olinda</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>2.482.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>2.482.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>VALOR ANUAL</td></tr>
+<tr><td>260960</td><td>Olinda</td><td>Municipal</td><td>2.482.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>2.482.000,00</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

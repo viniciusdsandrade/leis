@@ -305,7 +305,12 @@ Especificar a capacidade diária de atendimento, detalhar público (gênero, fai
 
 2.1. - Público atendido - comunidade terapêutica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Público - Gênero</p></td>      <td rowspan="1" colspan="1"><p>(a) Capacidade de acolhimento/dia(*)</p></td>      <td rowspan="1" colspan="1"><p>(b) Acolhimentos/dia(*) gratuitos - SEM contraprestação pecuniária do beneficiado (acolhido) (1)</p></td>      <td rowspan="1" colspan="1"><p>(c) Acolhimentos/dia(*) COM prestação pecuniária do beneficiado (acolhido) (2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Feminino</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Masculino</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de</p><p>acolhimentos/dia</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentuais (%)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Público - Gênero | (a) Capacidade de acolhimento/dia(\*) | (b) Acolhimentos/dia(\*) gratuitos - SEM contraprestação pecuniária do beneficiado (acolhido) (1) | (c) Acolhimentos/dia(\*) COM prestação pecuniária do beneficiado (acolhido) (2) |
+| --- | --- | --- | --- |
+| Feminino |  |  |  |
+| Masculino |  |  |  |
+| Total de<br>acolhimentos/dia |  |  |  |
+| Percentuais (%) |  |  |  |
 
 (\*) No caso de alteração da capacidade de atendimentos de acolhimentos-dia durante o ano, especificar a capacidade de acolhimento/dia indicando o período de vigência de cada uma. Acolhimento/dia é cada pessoa acolhida na CT, conta-se como uma diária,
 
@@ -319,11 +324,22 @@ Observação: Este demonstrativo deverá ser parte integrante das Notas Explicat
 
 2.2. Atendimentos de prevenção, de apoio, de mútua ajuda, de atendimento psicossocial e de ressocialização de dependentes do álcool e de outras drogas e seus familiares
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Público</p></td>      <td rowspan="1" colspan="1"><p>Atendimentos gratuitos - SEM contraprestação pecuniária do beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Atendimentos COM prestação pecuniária do beneficiado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações de prevenção;</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações de Grupos de Apoio e Ajuda Mútua;</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações de Reinserção Social;</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atendimento psicossocial</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Público | Atendimentos gratuitos - SEM contraprestação pecuniária do beneficiado | Atendimentos COM prestação pecuniária do beneficiado |
+| --- | --- | --- |
+| Ações de prevenção; |  |  |
+| Ações de Grupos de Apoio e Ajuda Mútua; |  |  |
+| Ações de Reinserção Social; |  |  |
+| Atendimento psicossocial |  |  |
+| Total |  |  |
 
 2.2.1. DEMONSTRAÇÃO DOS CUSTOS E DESPESAS GRATUITOS OU MEDIANTE PRESTAÇÃO PECUNIÁRIA DO BENEFICIADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>(a) TOTAL</p></td>      <td rowspan="1" colspan="1"><p>(b) GRATUITOS - SEM contraprestação pecuniária do beneficiado</p></td>      <td rowspan="1" colspan="1"><p>(c) NÃO GRATUITOS - COM contraprestação pecuniária do beneficiado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>R$ %</p></td>      <td rowspan="1" colspan="1"><p>R$ %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CUSTOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAIS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | (a) TOTAL | (b) GRATUITOS - SEM contraprestação pecuniária do beneficiado | (c) NÃO GRATUITOS - COM contraprestação pecuniária do beneficiado |
+| --- | --- | --- | --- |
+|  | R$ | R$ % | R$ % |
+| CUSTOS |  |  |  |
+| DESPESAS |  |  |  |
+| TOTAIS |  |  |  |
 
 (b) % deverá ser apurado pela divisão da coluna "b" dividida pela coluna "a", multiplicado por 100.
 
@@ -405,7 +421,16 @@ Tempo de duração das atividades/projetos/serviços/programas.
 
 Citar os profissionais que atuaram em cada oferta, conforme o modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do funcionário</p></td>      <td rowspan="1" colspan="1"><p>Profissão</p></td>      <td rowspan="1" colspan="1"><p>Função na entidade</p></td>      <td rowspan="1" colspan="1"><p>Carga Horária Semanal</p></td>      <td rowspan="1" colspan="1"><p>Vínculo com a entidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xxx</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xxx</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xxx</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xxx</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>TOTAL:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome do funcionário</td><td>Profissão</td><td>Função na entidade</td><td>Carga Horária Semanal</td><td>Vínculo com a entidade</td></tr>
+<tr><td>Xxx</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Xxx</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Xxx</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Xxx</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>...</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">TOTAL:</td></tr>
+</table>
 
 3.8 ABRANGÊNCIA TERRITORIAL
 
@@ -439,6 +464,8 @@ CPF:
 
 ## ANEXO III — COMPROVAÇÃO DOS ACOLHIDOS NA ENTIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ DA ENTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NOME DA ENTIDADE | CNPJ DA ENTIDADE |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO ACOLHIDO</p></td>      <td rowspan="1" colspan="1"><p>CPF DO ACOLHIDO</p></td>      <td rowspan="1" colspan="1"><p>DATA DE ENTRADA DO ACOLHIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NOME DO ACOLHIDO | CPF DO ACOLHIDO | DATA DE ENTRADA DO ACOLHIDO |
+| --- | --- | --- |

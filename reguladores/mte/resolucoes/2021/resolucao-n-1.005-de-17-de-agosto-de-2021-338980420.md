@@ -29,7 +29,13 @@ Considerando a necessidade de adequação do nome do indicador Unidades habitaci
 
 "ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PERSPECTIVA SOCIEDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO(S) RELACIONADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aderência do Orçamento de Desconto</p></td>      <td rowspan="1" colspan="1"><p>.............................................</p></td>      <td rowspan="1" colspan="1"><p>..............................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................</p></td>      <td rowspan="1" colspan="1"><p>.............................................</p></td>      <td rowspan="1" colspan="1"><p>..............................................</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PERSPECTIVA SOCIEDADE</td></tr>
+<tr><td>INDICADOR</td><td>DESCRIÇÃO</td><td>OBJETIVO(S) RELACIONADO</td></tr>
+<tr><td>Aderência do Orçamento de Desconto</td><td>.............................................</td><td>..............................................</td></tr>
+<tr><td>...........................................</td><td>.............................................</td><td>..............................................</td></tr>
+</table>
 
 "
 

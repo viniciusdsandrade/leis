@@ -27,11 +27,23 @@ Art. Os dispositivos a seguir indicados ficam acrescidos ao Anexo Único do Ato 
 
 I - o campo referente ao Estado de Alagoas com os itens 1 a 3:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ALAGOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>34.186.669/0002-12</p></td>      <td rowspan="1" colspan="1"><p>24025079-6</p></td>      <td rowspan="1" colspan="1"><p>ORIGEM ENERGIA ALAGOAS S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>34.186.669/0003-01</p></td>      <td rowspan="1" colspan="1"><p>24025082-6</p></td>      <td rowspan="1" colspan="1"><p>ORIGEM ENERGIA ALAGOAS S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>34.186.669/0005-65</p></td>      <td rowspan="1" colspan="1"><p>24025080-0</p></td>      <td rowspan="1" colspan="1"><p>ORIGEM ENERGIA ALAGOAS S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ALAGOAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>AL</td><td>34.186.669/0002-12</td><td>24025079-6</td><td>ORIGEM ENERGIA ALAGOAS S.A.</td></tr>
+<tr><td>2</td><td>AL</td><td>34.186.669/0003-01</td><td>24025082-6</td><td>ORIGEM ENERGIA ALAGOAS S.A.</td></tr>
+<tr><td>3</td><td>AL</td><td>34.186.669/0005-65</td><td>24025080-0</td><td>ORIGEM ENERGIA ALAGOAS S.A.</td></tr>
+</table>
 
 II - o item 2 no campo referente ao Estado do Espírito Santo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>02.857.854/0009-71</p></td>      <td rowspan="1" colspan="1"><p>083.827.63-3</p></td>      <td rowspan="1" colspan="1"><p>3R PETROLEUM OFFSHORE S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>2</td><td>ES</td><td>02.857.854/0009-71</td><td>083.827.63-3</td><td>3R PETROLEUM OFFSHORE S.A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -63,4 +63,10 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>CE</p></td><td><p>QUITERIANOPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE QUITERIANOPOLIS CE</p></td><td><p>36000233573201800</p></td><td><p>16530018</p></td><td><p>390.000,00</p></td><td><p>390.000,00</p></td><td><p>10122201545250023</p></td></tr><tr><td><p>MG</p></td><td><p>VICOSA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000233768201800</p></td><td><p>38100006</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>10122201545250031</p></td></tr><tr><td><p>PB</p></td><td><p>CACIMBAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CACIMBAS</p></td><td><p>36000233567201800</p></td><td><p>37740018</p></td><td><p>88.100,00</p></td><td><p>88.100,00</p></td><td><p>10122201545250025</p></td></tr><tr><td><p>RS</p></td><td><p>MORRO REUTER</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICPIO DE MORRO REUTER</p></td><td><p>36000234029201800</p></td><td><p>29220001</p></td><td><p>59.542,00</p></td><td><p>59.542,00</p></td><td><p>10122201545250043</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 PROPOSTAS</p></td><td></td><td><p>787.642,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | QUITERIANOPOLIS | FUNDO MUNICIPAL DE SAUDE DE QUITERIANOPOLIS CE | 36000233573201800 | 16530018 | 390.000,00 | 390.000,00 | 10122201545250023 |
+| MG | VICOSA | FUNDO MUNICIPAL DE SAUDE | 36000233768201800 | 38100006 | 250.000,00 | 250.000,00 | 10122201545250031 |
+| PB | CACIMBAS | FUNDO MUNICIPAL DE SAUDE DE CACIMBAS | 36000233567201800 | 37740018 | 88.100,00 | 88.100,00 | 10122201545250025 |
+| RS | MORRO REUTER | FUNDO MUNICIPAL DE SAUDE DO MUNICPIO DE MORRO REUTER | 36000234029201800 | 29220001 | 59.542,00 | 59.542,00 | 10122201545250043 |
+| TOTAL | 4 PROPOSTAS |  | 787.642,00 |  |  |  |  |

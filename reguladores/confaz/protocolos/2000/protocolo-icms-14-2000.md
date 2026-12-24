@@ -49,4 +49,10 @@ Boa Vista, RR, 7 de julho de 2000.
 
 ANEXO ÚNICO
 
-<table><tr><td>                  <p>       ITEM      </p>     </td>     <td>                  <p>       ESPECIFICAÇÃO      </p>     </td>     <td>                  <p>       CÓDIGO NBM/SH      </p>     </td>    </tr><tr><td>                  <p>       I      </p>     </td>     <td>                  <p>       Navalhas e aparelhos de barbear      </p>     </td>     <td>            </td>    </tr><tr><td>            </td>     <td>                  <p>       - aparelhos      </p>     </td>     <td>                  <p>       8212.10.20      </p>     </td>    </tr><tr><td>                  <p>       II      </p>     </td>     <td>                  <p>       Lâminas de barbear de segurança, incluídos os esboços em tiras      </p>     </td>     <td>            </td>    </tr><tr><td>            </td>     <td>                  <p>       - lâminas      </p>     </td>     <td>                  <p>       8212.20.10      </p>     </td>    </tr><tr><td>                  <p>       III      </p>     </td>     <td>                  <p>       Isqueiros de bolso, a gás, não recarregáveis      </p>     </td>     <td>                  <p>       9613.10.00      </p>     </td>    </tr></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NBM/SH |
+| --- | --- | --- |
+| I | Navalhas e aparelhos de barbear |  |
+|  | - aparelhos | 8212.10.20 |
+| II | Lâminas de barbear de segurança, incluídos os esboços em tiras |  |
+|  | - lâminas | 8212.20.10 |
+| III | Isqueiros de bolso, a gás, não recarregáveis | 9613.10.00 |

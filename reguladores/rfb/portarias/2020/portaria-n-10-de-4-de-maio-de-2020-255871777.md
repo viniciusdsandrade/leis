@@ -27,11 +27,15 @@ O COORDENADOR-ESPECIAL DE MAIORES CONTRIBUINTES, no uso da atribuição que lhe 
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Monitorar Grandes Contribuintes</p></td><td><p>1,15</p></td><td><p>1,82</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Monitorar Grandes Contribuintes | 1,15 | 1,82 |
 
 Leia-se:
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Monitorar Grandes Contribuintes</p></td><td><p>1,15</p></td><td><p>1,80</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Monitorar Grandes Contribuintes | 1,15 | 1,80 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

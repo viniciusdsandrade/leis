@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67709/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67709/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67709"
-sha256_texto: "0a7d036240fa783e9bd1bbbfe7c5e0b0515c46f50c549158eb2d38af301423b7"
+sha256_texto: "0ae583291ea37ab6e5bcfda53526a858df7c54b535c2167941af6bc07a130050"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 31, de 2 de setembro de 2015
@@ -25,11 +25,24 @@ O CHEFE-SUBSTITUTO DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluído(s) no Registro Especial de Bebidas nº-06107/200, na atividade de Engarrafador, do estabelecimento da empresa SANTÍSSIMA AGRO INDÚSTRIA PITANGUI LTDA, CNPJ: 14.417.774/0001-27, sito à Rodovia BR 352- Km 478, Zona Rural, Pitangui/MG , CEP: 35.650-000, o(s) produto(s)/marca(s) comercial(s)/capacidade(s), conforme relacionado abaixo:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PRODUTO</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Bem  				Me Quer Ouro   				</p>  			</td>  			<td>  				<p>160,  				275, 300, 700, 750 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Bem  				Me Quer Prata   				</p>  			</td>  			<td>  				<p>160,  				275, 300, 700, 750 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Santa  				Romana Ouro   				</p>  			</td>  			<td>  				<p>160,  				275, 300, 700, 750 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Santa  				Romana Prata</p>  			</td>  			<td>  				<p>160,  				275, 300, 700, 750 ml</p>  			</td>  		</tr>  	</table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- |
+| Aguardente de Cana | Bem Me Quer Ouro | 160, 275, 300, 700, 750 ml |
+| Aguardente de Cana | Bem Me Quer Prata | 160, 275, 300, 700, 750 ml |
+| Aguardente de Cana | Santa Romana Ouro | 160, 275, 300, 700, 750 ml |
+| Aguardente de Cana | Santa Romana Prata | 160, 275, 300, 700, 750 ml |
 
 **Art. 2º** Consolidada a lista de produtos da referida empresa, em relação ao registro especial já referido, conforme relacionado abaixo:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PRODUTO</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Bem  				Me Quer Prata</p>  			</td>  			<td>  				<p>50,160,  				275, 300, 350, 600, 670,  700, 750, 960, 1000 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Bem  				Me Quer Ouro</p>  			</td>  			<td>  				<p>50,  				160, 275, 300, 350, 600, 670,  700, 750, 960, 1000 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Santa  				Romana Prata</p>  			</td>  			<td>  				<p>50,  				160, 275, 300, 350, 600, 670, 700, 750, 960, 1000 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Santa  				Romana Ouro</p>  			</td>  			<td>  				<p>50,  				160, 275, 300, 350, 600, 670,  700, 750, 960, 1000 ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Souza  				Paiol Prata</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Souza  				Paiol Ouro   				</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Souza  				Paiol Amburana</p>  			</td>  			<td>  				<p>600  				ml</p>  			</td>  		</tr>  	</table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- |
+| Aguardente de Cana | Bem Me Quer Prata | 50,160, 275, 300, 350, 600, 670, 700, 750, 960, 1000 ml |
+| Aguardente de Cana | Bem Me Quer Ouro | 50, 160, 275, 300, 350, 600, 670, 700, 750, 960, 1000 ml |
+| Aguardente de Cana | Santa Romana Prata | 50, 160, 275, 300, 350, 600, 670, 700, 750, 960, 1000 ml |
+| Aguardente de Cana | Santa Romana Ouro | 50, 160, 275, 300, 350, 600, 670, 700, 750, 960, 1000 ml |
+| Aguardente de Cana | Souza Paiol Prata | 500 ml |
+| Aguardente de Cana | Souza Paiol Ouro | 500 ml |
+| Aguardente de Cana | Souza Paiol Amburana | 600 ml |
 
 **Art. 3º** Este ato declaratório somente terá validade, após a sua publicação no Diário Oficial da União.
 

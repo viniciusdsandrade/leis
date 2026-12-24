@@ -43,56 +43,238 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba I Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.380.592/0001-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Central Geradora Fotovoltaica - UFV Janaúba 1; CEG: UFV.RS.MG.040857-3.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização:</p><p>Resolução Autorizativa ANEEL nº 8.465, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.291, de 13 de outubro de 2020 ) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Julho/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba I Geração Solar Energia S.A.</td><td>CNPJ:<br>37.380.592/0001-24</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Central Geradora Fotovoltaica - UFV Janaúba 1; CEG: UFV.RS.MG.040857-3.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização:<br>Resolução Autorizativa ANEEL nº 8.465, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.291, de 13 de outubro de 2020 ) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Julho/2022.</td></tr>
+</table>
 
 ## ANEXO 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba II Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.405.455/0001-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 2; CEG: UFV.RS.MG.040858-1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.466, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.292, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Agosto/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba II Geração Solar Energia S.A.</td><td>CNPJ:<br>37.405.455/0001-05</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 2; CEG: UFV.RS.MG.040858-1.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.466, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.292, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Agosto/2022.</td></tr>
+</table>
 
 ## ANEXO 3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba III Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.381.467/0001-39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 3; CEG: UFV.RS.MG.040859-0.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.467, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.293, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Julho/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba III Geração Solar Energia S.A.</td><td>CNPJ:<br>37.381.467/0001-39</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 3; CEG: UFV.RS.MG.040859-0.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.467, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.293, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Julho/2022.</td></tr>
+</table>
 
 ## ANEXO 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba IV Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.381.255/0001-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 4; CEG: UFV.RS.MG.040860-3.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.468, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.294, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Julho/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba IV Geração Solar Energia S.A.</td><td>CNPJ:<br>37.381.255/0001-51</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 4; CEG: UFV.RS.MG.040860-3.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.468, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.294, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Julho/2022.</td></tr>
+</table>
 
 ## ANEXO 5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba V Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.380.653/0001-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 5; CEG: UFV.RS.MG.040861-1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.469, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.295, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Outubro/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba V Geração Solar Energia S.A.</td><td>CNPJ:<br>37.380.653/0001-53</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 5; CEG: UFV.RS.MG.040861-1.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.469, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.295, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Outubro/2022.</td></tr>
+</table>
 
 ## ANEXO 6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba VI Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.380.936/0001-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 6; CEG: UFV.RS.MG.040862-0.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.470, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.296, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Setembro/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba VI Geração Solar Energia S.A.</td><td>CNPJ:<br>37.380.936/0001-03</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 6; CEG: UFV.RS.MG.040862-0.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.470, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.296, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Setembro/2022.</td></tr>
+</table>
 
 ## ANEXO 7
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba VII Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.380.859/0001-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 7; CEG: UFV.RS.MG.040863-8.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.471, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.297, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Setembro/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba VII Geração Solar Energia S.A.</td><td>CNPJ:<br>37.380.859/0001-83</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 7; CEG: UFV.RS.MG.040863-8.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.471, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.297, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Setembro/2022.</td></tr>
+</table>
 
 ## ANEXO 8
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba VIII Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.381.661/0001-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 8; CEG: UFV.RS.MG.040864-6.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.472, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.298, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Setembro/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba VIII Geração Solar Energia S.A.</td><td>CNPJ:<br>37.381.661/0001-14</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 8; CEG: UFV.RS.MG.040864-6.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.472, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.298, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Setembro/2022.</td></tr>
+</table>
 
 ## ANEXO 9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba IX Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.381.180/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 9; CEG: UFV.RS.MG.040865-4.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>473, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.299, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Agosto/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba IX Geração Solar Energia S.A.</td><td>CNPJ:<br>37.381.180/0001-09</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 9; CEG: UFV.RS.MG.040865-4.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>473, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.299, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Agosto/2022.</td></tr>
+</table>
 
 ## ANEXO 10
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba X Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>405.824/0001-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 10; CEG: UFV.RS.MG.040866-2.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.474, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.300, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Outubro/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba X Geração Solar Energia S.A.</td><td>CNPJ:<br>405.824/0001-51</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 10; CEG: UFV.RS.MG.040866-2.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.474, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.300, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Outubro/2022</td></tr>
+</table>
 
 ## ANEXO 11
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba XI Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.381.300/0001-78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 11; CEG: UFV.RS.MG.040867-0.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.475, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.301, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Outubro/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba XI Geração Solar Energia S.A.</td><td>CNPJ:<br>37.381.300/0001-78</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 11; CEG: UFV.RS.MG.040867-0.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.475, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.301, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Outubro/2022</td></tr>
+</table>
 
 ## ANEXO 12
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba XII Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.381.730/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 12; CEG: UFV.RS.MG.040868-9.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.476, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.302, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Agosto/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba XII Geração Solar Energia S.A.</td><td>CNPJ:<br>37.381.730/0001-90</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 12; CEG: UFV.RS.MG.040868-9.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.476, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.302, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Agosto/2022.</td></tr>
+</table>
 
 ## ANEXO 13
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba XIII Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.405.654/0001-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 13; CEG: UFV.RS.MG.040869-7.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.477, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.303, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Setembro/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba XIII Geração Solar Energia S.A.</td><td>CNPJ:<br>37.405.654/0001-05</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 13; CEG: UFV.RS.MG.040869-7.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.477, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.303, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Setembro/2022.</td></tr>
+</table>
 
 ## ANEXO 14
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Processo nº 48340.004641/2023-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Titular do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p><p>Janaúba XIV Geração Solar Energia S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>37.380.661/0001-08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p><p>Janaúba Holding S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p><p>32.606.182/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Participação (%):</p><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Características do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do projeto:</p><p>Central Geradora Fotovoltaica - UFV Janaúba 14; CEG: UFV.RS.MG.040870-0.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Outorga de Autorização :</p><p>Resolução Autorizativa ANEEL nº 8.478, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.304, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p><p>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF]:</p><p>Estado de Minas Gerais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Mês/Ano de Conclusão do Projeto:</p><p>Setembro/2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Processo nº 48340.004641/2023-11</td></tr>
+<tr><td colspan="3">Titular do Projeto</td></tr>
+<tr><td colspan="2">Razão Social:<br>Janaúba XIV Geração Solar Energia S.A.</td><td>CNPJ:<br>37.380.661/0001-08</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada):</td></tr>
+<tr><td>Razão Social:<br>Janaúba Holding S.A.</td><td>CNPJ:<br>32.606.182/0001-35</td><td>Participação (%):<br>100</td></tr>
+<tr><td colspan="3">Características do Projeto</td></tr>
+<tr><td colspan="3">Nome do projeto:<br>Central Geradora Fotovoltaica - UFV Janaúba 14; CEG: UFV.RS.MG.040870-0.01</td></tr>
+<tr><td colspan="3">Outorga de Autorização :<br>Resolução Autorizativa ANEEL nº 8.478, de 17 de dezembro de 2019 (Resolução Autorizativa ANEEL nº 9.304, de 13 de outubro de 2020) e Despacho ANEEL nº 3.196 de 30 de agosto de 2023.</td></tr>
+<tr><td colspan="3">Descrição:<br>Central Geradora Fotovoltaica com 50.000 kW de capacidade instalada, constituída por 294 (duzentos e noventa e quatro) unidades geradoras de 170,07 kW e sistema de transmissão de interesse restrito.</td></tr>
+<tr><td colspan="3">Localização [UF]:<br>Estado de Minas Gerais.</td></tr>
+<tr><td colspan="3">Mês/Ano de Conclusão do Projeto:<br>Setembro/2022.</td></tr>
+</table>

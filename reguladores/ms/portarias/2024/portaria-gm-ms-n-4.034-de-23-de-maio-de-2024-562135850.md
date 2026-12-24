@@ -55,8 +55,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>350320</p></td>      <td rowspan="1" colspan="1"><p>ARARAQUARA</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE ARARAQUARA</p></td>      <td rowspan="1" colspan="1"><p>2082527</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>186415</p></td>      <td rowspan="1" colspan="1"><p>05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA</p><p></p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350320 | ARARAQUARA | SANTA CASA DE ARARAQUARA | 2082527 | MUNICIPAL | 186415 | 05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>350320</p></td>      <td rowspan="1" colspan="1"><p>ARARAQUARA</p></td>      <td rowspan="1" colspan="1"><p>CENTRO REFERÊNCIA DE ENSINO E PESQUISA - CRESEP</p></td>      <td rowspan="1" colspan="1"><p>7221967</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>186415</p></td>      <td rowspan="1" colspan="1"><p>05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350320 | ARARAQUARA | CENTRO REFERÊNCIA DE ENSINO E PESQUISA - CRESEP | 7221967 | MUNICIPAL | 186415 | 05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA |

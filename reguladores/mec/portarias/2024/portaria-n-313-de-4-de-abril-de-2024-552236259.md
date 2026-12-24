@@ -21,6 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeado pelo Decreto de 30
 
 **Art. 1º** ALTERAR, a partir de 01/03/2024, a Estrutura Organizacional do(a) Pró-Reitoria de Planejamento e Gestão Estratégica - PROPLAN, para transferência de Função Gratificada, nos moldes do quadro abaixo, conforme Despacho nº 0728/2024-GR-UFRPE, de 01/04/2024, constante no processo mencionado (Processo UFRPE nº 23082.017109/2023-13):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTRUTURA ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>ESTRUTURA ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-03</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Administrativa da Pró-Reitoria de Planejamento - SECAD/ PROPLAN</p></td>      <td rowspan="1" colspan="1"><p>FG-05</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Administrativa da Pró-Reitoria de Planejamento - SECAD/ PROPLAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-05</p></td>      <td rowspan="1" colspan="1"><p>Seção de Modernização de Processos - SMPO/ CMO</p></td>      <td rowspan="1" colspan="1"><p>FG-03</p></td>      <td rowspan="1" colspan="1"><p>Seção de Modernização de Processos - SMPO/ CMO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESTRUTURA ANTERIOR</td><td colspan="2">ESTRUTURA ATUAL</td></tr>
+<tr><td>FG-03</td><td>Secretaria Administrativa da Pró-Reitoria de Planejamento - SECAD/ PROPLAN</td><td>FG-05</td><td>Secretaria Administrativa da Pró-Reitoria de Planejamento - SECAD/ PROPLAN</td></tr>
+<tr><td>FG-05</td><td>Seção de Modernização de Processos - SMPO/ CMO</td><td>FG-03</td><td>Seção de Modernização de Processos - SMPO/ CMO</td></tr>
+</table>
 
 MARCELO BRITO CARNEIRO LEÃO

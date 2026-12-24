@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SGBR Sistemas Eireli</p> <p>Rua dr.Maruri, Sala 402, 990, Centro</p> <p>Concórdia/SC</p> <p>CEP: 89.700-168</p> </td> <td> <p>17.089.484/0001-90</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3862021</p> <p>Nome: SG MASTERPDV</p> <p>Versão: X6</p> <p>Código MD5: 6D9F1CAAEAABFD97A20966F95BF55E2B</p> <p>Data do término da análise: 10/08/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SGBR Sistemas Eireli<br>Rua dr.Maruri, Sala 402, 990, Centro<br>Concórdia/SC<br>CEP: 89.700-168 | 17.089.484/0001-90 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3862021<br>Nome: SG MASTERPDV<br>Versão: X6<br>Código MD5: 6D9F1CAAEAABFD97A20966F95BF55E2B<br>Data do término da análise: 10/08/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

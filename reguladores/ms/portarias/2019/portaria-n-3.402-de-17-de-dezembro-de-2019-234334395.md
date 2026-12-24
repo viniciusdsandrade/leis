@@ -35,7 +35,10 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/Parenteral.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>420000</p></td><td><p>SC</p></td><td><p>CAÇADOR</p></td><td><p>HOSPITAL MAICÉ</p></td><td><p>2301830</p></td><td><p>ESTADUAL</p></td><td><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p></td><td><p>194.555,52</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 420000 | SC | CAÇADOR | HOSPITAL MAICÉ | 2301830 | ESTADUAL | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL | 194.555,52 |
+|  |  |  |  |  |  | 23.04 - ENTERAL E PARENTERAL |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual no montante anual de R$ 194.555,52 (cento e noventa e quatro mil e quinhentos e cinquenta e cinco reais e cinquenta e dois centavos) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Santa Catarina
 

@@ -35,14 +35,35 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Rondônia</p><p>Processo nº 50000.031961/2023-39</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Rondônia
+
+Processo nº 50000.031961/2023-39
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pavimentação Asfáltica de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 1ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Execução de pavimentação asfáltica em Concreto Betuminoso Usinado à Quente - CBUQ, na Rodovia RO-133, trecho Entronc. RO-387 / Usina de Calcário - Lote 1 - Extensão 10,0 km</p></td>      <td rowspan="1" colspan="1"><p>5.923.892,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - Execução de Pavimentação Asfáltica em Concreto Betuminoso Usinado à Quente - CBUQ, Drenagem e Sinalização Rodoviária, na rodovia R0-370; trecho: Entrº R0-485/R0-489 (Corumbiara) Parecis, Subtrecho: Distrito de Vitória da União - Entr. R0-391 (Trevo da Pedra), segmento: Estaca 2000+00 - Estaca 3218+15,617, com extensão de 24,38 km</p></td>      <td rowspan="1" colspan="1"><p>3.560.471,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>9.484.364,68</p></td>     </tr>    </tbody>   </table>
+| Programa de Pavimentação Asfáltica de Rodovias | Proposta Aprovada da 1ª Alteração 2024 |
+| --- | --- |
+| Investimentos | Valor R$ |
+| 1 - Execução de pavimentação asfáltica em Concreto Betuminoso Usinado à Quente - CBUQ, na Rodovia RO-133, trecho Entronc. RO-387 / Usina de Calcário - Lote 1 - Extensão 10,0 km | 5.923.892,91 |
+| 2 - Execução de Pavimentação Asfáltica em Concreto Betuminoso Usinado à Quente - CBUQ, Drenagem e Sinalização Rodoviária, na rodovia R0-370; trecho: Entrº R0-485/R0-489 (Corumbiara) Parecis, Subtrecho: Distrito de Vitória da União - Entr. R0-391 (Trevo da Pedra), segmento: Estaca 2000+00 - Estaca 3218+15,617, com extensão de 24,38 km | 3.560.471,87 |
+| Total do Programa | 9.484.364,68 |
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Pavimentação Asfáltica de Rodovias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação / Programa</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Execução de pavimentação asfáltica em Concreto</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Betuminoso Usinado à Quente - CBUQ, na Rodovia RO-133,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trecho Entronc. RO-387 / Usina de Calcário - Lote 1 - Extensão 10,0 km</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.923.892,91</p></td>      <td rowspan="1" colspan="1"><p>5.923.892,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - Execução de Pavimentação Asfáltica em Concreto Betuminoso</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usinado à Quente - CBUQ, Drenagem e Sinalização Rodoviária, na rodovia R0-370;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trecho: Entrº R0-485/R0-489 (Corumbiara) Parecis, Sub-Trecho: Distrito</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de Vitória da União - Entr. R0-391 (Trevo da Pedra), segmento: Estaca</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2000+00 - Estaca 3218+15,617, com extensão de 24,38 km</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.560.471,87</p></td>      <td rowspan="1" colspan="1"><p>3.560.471,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>9.484.364,68</p></td>      <td rowspan="1" colspan="1"><p>9.484.364,68</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Pavimentação Asfáltica de Rodovias</td></tr>
+<tr><td>Discriminação / Programa</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>1 - Execução de pavimentação asfáltica em Concreto</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Betuminoso Usinado à Quente - CBUQ, na Rodovia RO-133,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>trecho Entronc. RO-387 / Usina de Calcário - Lote 1 - Extensão 10,0 km</td><td>-</td><td>-</td><td>-</td><td>5.923.892,91</td><td>5.923.892,91</td></tr>
+<tr><td>2 - Execução de Pavimentação Asfáltica em Concreto Betuminoso</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Usinado à Quente - CBUQ, Drenagem e Sinalização Rodoviária, na rodovia R0-370;</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>trecho: Entrº R0-485/R0-489 (Corumbiara) Parecis, Sub-Trecho: Distrito</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>de Vitória da União - Entr. R0-391 (Trevo da Pedra), segmento: Estaca</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2000+00 - Estaca 3218+15,617, com extensão de 24,38 km</td><td>-</td><td>-</td><td>-</td><td>3.560.471,87</td><td>3.560.471,87</td></tr>
+<tr><td>Total do Programa</td><td>-</td><td>-</td><td>-</td><td>9.484.364,68</td><td>9.484.364,68</td></tr>
+</table>

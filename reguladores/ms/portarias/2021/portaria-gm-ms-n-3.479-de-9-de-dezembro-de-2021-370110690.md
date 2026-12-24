@@ -47,4 +47,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430310</p></td>      <td rowspan="1" colspan="1"><p>CACHOEIRINHA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL PADRE JEREMIAS</p></td>      <td rowspan="1" colspan="1"><p>2232103</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>117264</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.269.699,02</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PROPOSTA SAIPS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430310 | CACHOEIRINHA | HOSPITAL PADRE JEREMIAS | 2232103 | ESTADUAL | 117264 | R$ 1.269.699,02 |

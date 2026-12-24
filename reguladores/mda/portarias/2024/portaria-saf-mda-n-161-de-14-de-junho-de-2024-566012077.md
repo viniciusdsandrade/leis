@@ -39,4 +39,8 @@ VANDERLEY ZIGER
 
 (Safra 2022/2023)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Envira</p></td>      <td rowspan="1" colspan="1"><p>1301506</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Ipixuna</p></td>      <td rowspan="1" colspan="1"><p>1301803</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Santa Terezinha</p></td>      <td rowspan="1" colspan="1"><p>2928505</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AM | Envira | 1301506 |
+| AM | Ipixuna | 1301803 |
+| BA | Santa Terezinha | 2928505 |

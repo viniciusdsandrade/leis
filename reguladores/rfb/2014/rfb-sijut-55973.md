@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55973/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55973/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55973"
-sha256_texto: "ef8c03cbbcfec379e65d58e8bd809243f42db69ff995fcb87533a3ec06aa8ebc"
+sha256_texto: "5fb6f3cdae3e0c27341fb40a1c5619ef043ee7c8894024b9d25abb732e356b9b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 170, de 8 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU - PR, no uso das atrib
 
 **Art. 1º** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ADRIANA  				APARECIDA DA SILVA IMPORTACAO - ME</p>  			</td>  			<td>  				<p>09.606.466/0001-00</p>  			</td>  			<td>  				<p>10936.721142/2014-11</p>  			</td>  		</tr>  	</table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ADRIANA APARECIDA DA SILVA IMPORTACAO - ME | 09.606.466/0001-00 | 10936.721142/2014-11 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

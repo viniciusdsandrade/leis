@@ -27,7 +27,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Amaz
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>33000167038184</p></td>      <td rowspan="1" colspan="1"><p>054367646</p></td>      <td rowspan="1" colspan="1"><p>PETRÓLEO BRASILEIRO S.A. - PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>33000167111957</p></td>      <td rowspan="1" colspan="1"><p>041050380</p></td>      <td rowspan="1" colspan="1"><p>PETRÓLEO BRASILEIRO S.A. - PETROBRAS</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 34 | AM | 33000167038184 | 054367646 | PETRÓLEO BRASILEIRO S.A. - PETROBRAS |
+| 35 | AM | 33000167111957 | 041050380 | PETRÓLEO BRASILEIRO S.A. - PETROBRAS |
 
 ".
 

@@ -29,21 +29,32 @@ Considerando o constante dos autos do processo nº 25000.016135/2022-31, resolve
 
 Central Nacional Unimed - Cooperativa Central - ANS nº 33967-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caroline Tiago de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>310.392.168-38</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.162.242</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Caroline Tiago de Oliveira | 310.392.168-38 | COREN - SP 000.162.242 |
 
 Quallity Pró Saúde Plano de Assistência Médica Ltda. - ANS nº 418170
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Luiz de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>710.986.581-91</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.696.379</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dirceu Soares Neves</p></td>      <td rowspan="1" colspan="1"><p>004.212.791-25</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.325.843</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamiris Rodrigues Gomes</p></td>      <td rowspan="1" colspan="1"><p>049.758.781-51</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.434.061</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| André Luiz de Oliveira | 710.986.581-91 | COREN - DF 000.696.379 |
+| Dirceu Soares Neves | 004.212.791-25 | COREN - DF 000.325.843 |
+| Tamiris Rodrigues Gomes | 049.758.781-51 | COREN - DF 000.434.061 |
 
 Associação Saúde Conceição - ANS nº 330892
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pericles Brasil Spártalis Júnior</p></td>      <td rowspan="1" colspan="1"><p>004.754.949-11</p></td>      <td rowspan="1" colspan="1"><p>CRM - SC 11672</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Márcia Maria Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>206.300.818-32</p></td>      <td rowspan="1" colspan="1"><p>COREN - SC 000.177.542</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Pericles Brasil Spártalis Júnior | 004.754.949-11 | CRM - SC 11672 |
+| Márcia Maria Gonçalves | 206.300.818-32 | COREN - SC 000.177.542 |
 
 **Art. 2º** - Descadastrar a profissional de saúde, da atribuição de auditora da Operadora de Planos e Seguros de Saúde abaixo relacionado:
 
 Quallity Pró Saúde Plano de Assistência Médica Ltda. - ANS nº 418170
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sirlene Silva de Oliveira Rebouças</p></td>      <td rowspan="1" colspan="1"><p>872.040.615-00</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| Sirlene Silva de Oliveira Rebouças | 872.040.615-00 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

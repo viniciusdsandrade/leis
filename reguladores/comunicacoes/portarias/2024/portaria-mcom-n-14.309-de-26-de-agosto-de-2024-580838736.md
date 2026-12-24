@@ -21,6 +21,8 @@ O SECRETÁRIO DE COMUNICAÇÃO SOCIAL ELETRÔNICA DO MINISTÉRIO DAS COMUNICAÇ�
 
 **Art. 1º** O Anexo da Portaria MCOM nº 12.219, de 19 de fevereiro de 2024, passa a vigorar com o acréscimo de dispensa da obrigação de transmitir o Programa Oficial de Informações dos Poderes da República (A Voz do Brasil), nos dias 04, 05 e 06 de setembro de 2024, com abrangência restrita ao município de Jaru/RO, em decorrência da realização da 12ª ExpoJaru - Exposição do Agronegócio de Jaru, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12ª ExpoJaru - Exposição do Agronegócio de Jaru</p></td>      <td rowspan="1" colspan="1"><p>04, 05 e 06/09/2024</p></td>      <td rowspan="1" colspan="1"><p>Dispensa</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Jaru</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 12ª ExpoJaru - Exposição do Agronegócio de Jaru | 04, 05 e 06/09/2024 | Dispensa | Municipal | Jaru | RO |
 
 Wilson Diniz Wellisch

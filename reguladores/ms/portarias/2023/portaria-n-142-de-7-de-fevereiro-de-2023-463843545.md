@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 06 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Pompéia/ Pio Sodalício das Damas de Caridade de Caxias do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 88.633.227/0001-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2223546</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Julio de Castilhos, n° 2163, Bairro: Centro, Caxias do Sul/RS, CEP: 95.010-005.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 06 RS 03
+
+I - Denominação: Hospital Pompéia/ Pio Sodalício das Damas de Caridade de Caxias do Sul.
+
+II - CNPJ: 88.633.227/0001-15
+
+III - CNES: 2223546
+
+IV - Endereço: Avenida Julio de Castilhos, n° 2163, Bairro: Centro, Caxias do Sul/RS, CEP: 95.010-005.
 
 **Art. 2º** A prorrogação concedida por meio desta Portaria terá validade de 60 (sessenta) dias.
 

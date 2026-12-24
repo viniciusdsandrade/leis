@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73383/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73383/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73383"
-sha256_texto: "4cf8dcc59bc312277e34b3d3a4d908d754b5c88c92415a5b6ec172ced8352be6"
+sha256_texto: "fce4fa62df6b97ee1d5c03b3751c6473b9edd3a3b2cf168dd7ea9bebed650924"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 54, de 2 de maio de 2016
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>00.282.500/0001-63</p>  		</td>  		<td>  			<p>CENTRO  			DISTRIBUIDORA DA CONSTRUÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24.341.240/0001-18</p>  		</td>  		<td>  			<p>CIPROL  			INDÚSTRIA E COMÉRCIO DE PRODUTOS ÓTICOS LTDA</p>  		</td>  	</tr>  </table>
+| 00.282.500/0001-63 | CENTRO DISTRIBUIDORA DA CONSTRUÇÃO |
+| --- | --- |
+| 24.341.240/0001-18 | CIPROL INDÚSTRIA E COMÉRCIO DE PRODUTOS ÓTICOS LTDA |

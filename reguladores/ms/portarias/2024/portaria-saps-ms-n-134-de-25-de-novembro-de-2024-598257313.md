@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.070526.2014-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.475.871.XX</p></td>      <td rowspan="1" colspan="1"><p>ALEXIS IGLESIA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>4105690</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>ROLÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>10/11/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.070526.2014-91 | XXX.475.871.XX | ALEXIS IGLESIA CRUZ | 4105690 | PR | ROLÂNDIA | 10/11/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.070526.2014-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.475.871.XX</p></td>      <td rowspan="1" colspan="1"><p>ALEXIS IGLESIA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>4105690</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CAMPO LARGO</p></td>      <td rowspan="1" colspan="1"><p>16/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.070526.2014-91 | XXX.475.871.XX | ALEXIS IGLESIA CRUZ | 4105690 | PR | CAMPO LARGO | 16/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

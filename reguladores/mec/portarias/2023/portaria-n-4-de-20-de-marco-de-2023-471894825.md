@@ -21,6 +21,9 @@ A Presidenta da FUNDAÇÃO JOAQUIM NABUCO, no uso das atribuições que lhe são
 
 **Art. 1º** - Homologar o resultado do Concurso de Boas Práticas Pedagógicas em Educação Contextualizada para Convivência com o Seminário Brasileiro, tornando pública a decisão do resultado das práticas premiadas no referido certame:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prática</p></td>      <td rowspan="1" colspan="1"><p>Autor</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESCOLA NA CAATINGA: Riqueza Conhecimento e Resistência</p></td>      <td rowspan="1" colspan="1"><p>Rênia Waléria Ramos da Silva</p></td>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OS CAMPOS DE EXPERIÊNCIA NA EDUCAÇÃO CONTEXTUALIZADA</p></td>      <td rowspan="1" colspan="1"><p>Márcia Valéria de Souza Nogueira</p></td>      <td rowspan="1" colspan="1"><p>2º lugar</p></td>     </tr>    </tbody>   </table>
+| Prática | Autor | Classificação |
+| --- | --- | --- |
+| ESCOLA NA CAATINGA: Riqueza Conhecimento e Resistência | Rênia Waléria Ramos da Silva | 1º lugar |
+| OS CAMPOS DE EXPERIÊNCIA NA EDUCAÇÃO CONTEXTUALIZADA | Márcia Valéria de Souza Nogueira | 2º lugar |
 
 Márcia Angela da Silva Aguiar

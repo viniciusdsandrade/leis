@@ -63,15 +63,27 @@ O registro das situações de que trata este anexo deverá ser realizado nos seg
 
 Em caso de operações internas:
 
-<table><tr><td>      <p>       Evento      </p>     </td>     <td>      <p>       Inciso do § 1º da cláusula 15ª-A      </p>     </td>     <td>      <p>       Dias      </p>     </td>    </tr><tr><td>      <p>       Confirmação da Operação      </p>     </td>     <td>      <p>       V      </p>     </td>     <td>      <p>       20      </p>     </td>    </tr><tr><td>      <p>       Operação não Realizada      </p>     </td>     <td>      <p>       VI      </p>     </td>     <td>      <p>       20      </p>     </td>    </tr><tr><td>      <p>       Desconhecimento da Operação      </p>     </td>     <td>      <p>       VII      </p>     </td>     <td>      <p>       10      </p>     </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Confirmação da Operação | V | 20 |
+| Operação não Realizada | VI | 20 |
+| Desconhecimento da Operação | VII | 10 |
 
 Em caso de operações interestaduais:
 
-<table><tr><td>      <p>       Evento      </p>     </td>     <td>      <p>       Inciso do § 1º da cláusula 15ª-A      </p>     </td>     <td>      <p>       Dias      </p>     </td>    </tr><tr><td>      <p>       Confirmação da Operação      </p>     </td>     <td>      <p>       V      </p>     </td>     <td>      <p>       35      </p>     </td>    </tr><tr><td>      <p>       Operação não Realizada      </p>     </td>     <td>      <p>       VI      </p>     </td>     <td>      <p>       35      </p>     </td>    </tr><tr><td>      <p>       Desconhecimento da Operação      </p>     </td>     <td>      <p>       VII      </p>     </td>     <td>      <p>       15      </p>     </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Confirmação da Operação | V | 35 |
+| Operação não Realizada | VI | 35 |
+| Desconhecimento da Operação | VII | 15 |
 
 Em caso de operações interestaduais destinadas a área incentivada:
 
-<table><tr><td>      <p>       Evento      </p>     </td>     <td>      <p>       Inciso do § 1º da cláusula 15ª-A      </p>     </td>     <td>      <p>       Dias      </p>     </td>    </tr><tr><td>      <p>       Confirmação da Operação      </p>     </td>     <td>      <p>       V      </p>     </td>     <td>      <p>       70      </p>     </td>    </tr><tr><td>      <p>       Operação não Realizada      </p>     </td>     <td>      <p>       VI      </p>     </td>     <td>      <p>       70      </p>     </td>    </tr><tr><td>      <p>       Desconhecimento da Operação      </p>     </td>     <td>      <p>       VII      </p>     </td>     <td>      <p>       15      </p>     </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Confirmação da Operação | V | 70 |
+| Operação não Realizada | VI | 70 |
+| Desconhecimento da Operação | VII | 15 |
 
 ”.
 

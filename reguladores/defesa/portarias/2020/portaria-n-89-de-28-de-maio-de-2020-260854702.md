@@ -35,6 +35,12 @@ Almirante de Esquadra CLÁUDIO PORTUGAL DE VIVEIROS
 
 RESULTADO DAS METAS GLOBAIS DE DESEMPENHO INSTITUCIONAL
 
-<table><tr></tr><tr><td><p>OBJETIVO</p></td><td><p>INDICADOR</p></td><td><p>FÓRMULA</p></td><td><p>META</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>Valorizar a atividade-fim de cada Organização Militar (OM), com o propósito de efetivamente atender a respectiva missão.</p></td><td><p>Quantidade de pessoal capacitado para desenvolver competências aplicáveis na OM.</p></td><td><p>(Quantitativo de pessoal submetido a ações de capacitação / efetivo da OM) x 100%.</p></td><td><p>50%</p></td><td><p>89,63%</p></td></tr><tr><td><p>Aplicar os conceitos de gesto e empreendedorismo nas OM, a fim de obter maior produtividade e eficiência. Empregar ferramentas modernas de administração, aprimorando procedimentos e estimulando a cultura de inovação.</p></td><td><p>Resposta tempestiva das solicitações protocolizadas na OM.</p></td><td><p>(Nº de solicitações atendidas no prazo estipulado/total de solicitações) x 100%.</p></td><td><p>90%</p></td><td><p>96,43%</p></td></tr><tr><td><p>Racionalizar custos, combater o desperdício e otimizar recursos, em todos os níveis e atividades.</p></td><td><p>Aquisições efetuadas, conforme o planejamento do Programa Anual de Aplicação de Recursos (PAR).</p></td><td><p>(Quantidade de aquisições/quantidade de aquisições previstas no PAR) x 100%.</p></td><td><p>80%</p></td><td><p>87,23%</p></td></tr></table>
+| OBJETIVO | INDICADOR | FÓRMULA | META | RESULTADO ALCANÇADO |
+| --- | --- | --- | --- | --- |
+| Valorizar a atividade-fim de cada Organização Militar (OM), com o propósito de efetivamente atender a respectiva missão. | Quantidade de pessoal capacitado para desenvolver competências aplicáveis na OM. | (Quantitativo de pessoal submetido a ações de capacitação / efetivo da OM) x 100%. | 50% | 89,63% |
+| Aplicar os conceitos de gesto e empreendedorismo nas OM, a fim de obter maior produtividade e eficiência. Empregar ferramentas modernas de administração, aprimorando procedimentos e estimulando a cultura de inovação. | Resposta tempestiva das solicitações protocolizadas na OM. | (Nº de solicitações atendidas no prazo estipulado/total de solicitações) x 100%. | 90% | 96,43% |
+| Racionalizar custos, combater o desperdício e otimizar recursos, em todos os níveis e atividades. | Aquisições efetuadas, conforme o planejamento do Programa Anual de Aplicação de Recursos (PAR). | (Quantidade de aquisições/quantidade de aquisições previstas no PAR) x 100%. | 80% | 87,23% |
 
-<table><tr></tr><tr><td><p>Média dos Resultados Alcançados</p></td><td><p>91,10%</p></td></tr><tr><td><p>Pontos Correspondentes</p></td><td><p>80 pontos</p></td></tr></table>
+| Média dos Resultados Alcançados | 91,10% |
+| --- | --- |
+| Pontos Correspondentes | 80 pontos |

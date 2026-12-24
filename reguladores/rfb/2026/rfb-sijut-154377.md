@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154377
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154377/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154377"
-sha256_texto: "5f5d91df3265d87d211b0c6fc563e74ae9c374cc9aabd8efa6b5f5bcd4bed6d3"
+sha256_texto: "4e58ff14f24ba8a7bb7efa4622534bccbcf1b3283de5fb4adfe5d9a3e8dd7f41"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/BHE nº 67, de 28 de outubro de 2026
@@ -27,7 +27,9 @@ O Delegado da Alfândega da Receita Federal do Brasil em Belo Horizonte, uso da 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME DO    INTERESSADO</p>    </td>    <td>    <p>Nº do CPF</p>    </td>    <td>    <p>Nº DO    PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>CINTIA DE    SOUZA SANTOS</p>    </td>    <td>    <p>***.764.***-**</p>    </td>    <td>    <p>13031.487041/2026-21</p>    </td>   </tr>  </table>
+| NOME DO INTERESSADO | Nº do CPF | Nº DO PROCESSO |
+| --- | --- | --- |
+| CINTIA DE SOUZA SANTOS | \*\*\*.764.\*\*\*-\*\* | 13031.487041/2026-21 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Intervenientes do Portal Único do Comércio Exterior (Cadint/Pucomex), para fins de sua efetivação no Registro Informatizado de Ajudantes Despachantes Aduaneiros.
 

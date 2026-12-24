@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67612/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67612/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67612"
-sha256_texto: "79aa91e58d274bb034c10e5631ee24198e8bf83bfe341aa70756f06fe594079c"
+sha256_texto: "3444e8db317956c4dcce26f3e1e18669bca5eff7bb64d79ae81a90a5a92fe0d3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 186, de 3 de setembro de 2015
@@ -25,6 +25,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso 
 
 Artigo único. Declarar a NULIDADE das inscrições no Cadastro de Pessoas Físicas (CPF) abaixo identificadas, com efeitos retroativos à data da inscrição, tendo em vista a constatação de fraude, conforme apurado no processo administrativo fiscal nº 10945.721647/2013-95.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>126.192.086-45</p>  			</td>  			<td>  				<p>ELISANGELA  				RODRIGUES RIBEIRO LEITAO   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>126.855.906-76</p>  			</td>  			<td>  				<p>ELIZANGELA  				RODRIGUES RIBEIRO LEITAO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>043.850.650-20</p>  			</td>  			<td>  				<p>ELISANGELA  				RODRIGUES RIBEIRO LEITAO</p>  			</td>  		</tr>  	</table>
+| CPF | NOME |
+| --- | --- |
+| 126.192.086-45 | ELISANGELA RODRIGUES RIBEIRO LEITAO |
+| 126.855.906-76 | ELIZANGELA RODRIGUES RIBEIRO LEITAO |
+| 043.850.650-20 | ELISANGELA RODRIGUES RIBEIRO LEITAO |
 
 IVAIR LUIS HOFFMANN

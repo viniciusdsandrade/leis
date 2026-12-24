@@ -21,6 +21,16 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 03/2019, publicado no DOU de 29/11/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Humanidades, Artes e Ciências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Desenvolvimento, Território e Direitos Humanos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.006850/22-76</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Diana Aguiar Orrico Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Morgana Gertrudes Martins Krieger</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Lucas Dutra Salgado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Priscila Cabral Almeida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Isabella Alves Lamas</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Humanidades, Artes e Ciências |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Desenvolvimento, Território e Direitos Humanos |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.006850/22-76 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Diana Aguiar Orrico Santos |
+| 2º | Morgana Gertrudes Martins Krieger |
+| 3º | Pedro Lucas Dutra Salgado |
+| 4º | Priscila Cabral Almeida |
+| 5º | Isabella Alves Lamas |
 
 DENISE VIEIRA DA SILVA

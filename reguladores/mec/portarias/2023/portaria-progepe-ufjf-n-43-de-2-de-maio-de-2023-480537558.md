@@ -27,7 +27,9 @@ O Pró-Reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 40: Departamento Materno Infantil - Processo nº 23071.906573/2023-13 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA GUEDES LOPES TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,73</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GABRIELA GUEDES LOPES TEIXEIRA | 7,73 |
 
 2 - Edital nº 53/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,9 @@ O Pró-Reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 2.1.1 - Seleção nº 41: Departamento de Desportos - Processo nº 23071.909328/2023-50 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLA BRITTO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CARLA BRITTO DA SILVA | 7,20 |
 
 3 - Edital nº 55/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +47,7 @@ O Pró-Reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 3.1.1 - Seleção nº 43: Departamento de Odontologia Restauradora - Processo nº 23071.910016/2023-99 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

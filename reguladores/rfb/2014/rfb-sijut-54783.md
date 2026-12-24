@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54783/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54783/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54783"
-sha256_texto: "7c47f32e74ae97a3915b381116e45fc9c88d14b8f51dff269a8668fbc4cddffa"
+sha256_texto: "e13b2f28d8d2408a057005cc0f7ead2d2be6ec36688fdef9b010e2125ac2257f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 220, de 30 de julho de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 09/07/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PATRICK  			ANDRÉ STALDER</p>  		</td>  		<td>  			<p>062.302.137-45</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| PATRICK ANDRÉ STALDER | 062.302.137-45 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

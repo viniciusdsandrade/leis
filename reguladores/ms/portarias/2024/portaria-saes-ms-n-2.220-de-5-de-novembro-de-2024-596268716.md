@@ -39,7 +39,15 @@ INCREMENTO FINANCEIRO SNT FÍGADO NÍVEL B: 24.52
 
 ACRE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Hospital Estadual do Acre - FUNDHACRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Nº do SNT: 2 02 13 AC 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 63.602.940/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2001586</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: BR 364 KM 2, nº 02, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Hospital Estadual do Acre - FUNDHACRE
+
+II - Nº do SNT: 2 02 13 AC 01
+
+III - CNPJ: 63.602.940/0001-70
+
+IV - CNES: 2001586
+
+V - endereço: BR 364 KM 2, nº 02, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.
 
 **Art. 2º** Fica reclassificado, no Incremento Financeiro do Sistema Nacional de Transplantes, no âmbito do Sistema Único de Saúde - SUS, o serviço de transplante do estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +55,15 @@ INCREMENTO FINANCEIRO SNT RIM NÍVEL B: 24.47
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Conferencia São José do Avaí - Hospital São José do Avaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Nº do SNT: 2 01 15 RJ 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 29.640.612/0001-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2278855</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Rua Coronel Luiz Ferraz, nº 397<strong>,</strong>Bairro: Centro, Itaperuna/RJ CEP: 28.300-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Conferencia São José do Avaí - Hospital São José do Avaí
+
+II - Nº do SNT: 2 01 15 RJ 07
+
+III - CNPJ: 29.640.612/0001-20
+
+IV - CNES: 2278855
+
+V - endereço: Rua Coronel Luiz Ferraz, nº 397**,**Bairro: Centro, Itaperuna/RJ CEP: 28.300-000.
 
 **Art. 3º** As reclassificações concedidas aos serviços de transplante por meio desta Portaria estão em conformidade com o art. 12, inciso II, da Portaria GM/MS nº 1.262, de 12 de setembro de 2023, e possuem validade por prazo indeterminado.
 

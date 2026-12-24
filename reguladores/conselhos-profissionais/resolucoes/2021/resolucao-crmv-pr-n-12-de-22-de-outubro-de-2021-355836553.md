@@ -85,4 +85,7 @@ Secretário-Geral
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1</strong></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR MÍNIMO (R$)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR MÁXIMO (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>Atuação integral até o final do processo</p></td>      <td rowspan="1" colspan="1"><p>R$ 850,00 (oitocentos e cinquenta reais)</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.100,00 (um mil e cem reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>Atuação parcial na defesa</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00 (quatrocentos reais)</p></td>      <td rowspan="1" colspan="1"><p>Inferior ao valor mínimo previsto para defesa integral, proporcional à totalidade da defesa apresentada</p></td>     </tr>    </tbody>   </table>
+| **1** |  | **VALOR MÍNIMO (R$)** | **VALOR MÁXIMO (R$)** |
+| --- | --- | --- | --- |
+| 1.1 | Atuação integral até o final do processo | R$ 850,00 (oitocentos e cinquenta reais) | R$ 1.100,00 (um mil e cem reais) |
+| 1.2 | Atuação parcial na defesa | R$ 400,00 (quatrocentos reais) | Inferior ao valor mínimo previsto para defesa integral, proporcional à totalidade da defesa apresentada |

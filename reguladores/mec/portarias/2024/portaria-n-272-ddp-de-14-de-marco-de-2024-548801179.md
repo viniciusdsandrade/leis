@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUZ ELENA DURÁN CARABALI</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MAURICIO PENA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>8,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ LUÍS FERREIRA DE MEIRELES</p></td>      <td rowspan="1" colspan="1"><p>7,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>MARCOS LISBOA NEVES</p></td>      <td rowspan="1" colspan="1"><p>7,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>PRISCILA MARQUES SOSA</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LUZ ELENA DURÁN CARABALI | 8,33 |
+| 2º | MAURICIO PENA CUNHA | 8,01 |
+| 3º | ANDRÉ LUÍS FERREIRA DE MEIRELES | 7,88 |
+| 4º | MARCOS LISBOA NEVES | 7,50 |
+| 5º | PRISCILA MARQUES SOSA | 7,20 |
 
 Lista de Pessoas com Deficiência:
 
@@ -37,6 +43,8 @@ NÃO HOUVE CANDIDATO INSCRITO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUZ ELENA DURÁN CARABALI</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LUZ ELENA DURÁN CARABALI | 8,33 |
 
 CARLA CERDOTE DA SILVA

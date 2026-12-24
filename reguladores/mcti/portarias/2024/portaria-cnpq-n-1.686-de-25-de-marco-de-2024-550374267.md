@@ -23,7 +23,13 @@ O PRESIDENTE SUBSTITUTO DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TE
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lawrence Joseph Niles</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Conserve Wildlife Foundation of New Jersey</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joanna Burger</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Rutgers University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Gillbert Lathrop Jr.</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Rutgers University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amanda Diggins Dey</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Western Hemisphere Shorebird Reserve Network (WHSRN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Stephanie Erin Feigin</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Wildlife Restoration Partnerships (WRP)</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Lawrence Joseph Niles | Estados Unidos | Conserve Wildlife Foundation of New Jersey |
+| Joanna Burger | Estados Unidos | Rutgers University |
+| Richard Gillbert Lathrop Jr. | Estados Unidos | Rutgers University |
+| Amanda Diggins Dey | Estados Unidos | Western Hemisphere Shorebird Reserve Network (WHSRN) |
+| Stephanie Erin Feigin | Estados Unidos | Wildlife Restoration Partnerships (WRP) |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade do Parque Nacional da Lagoa do Peixe, localizado na planície costeira do litoral do estado do Rio Grande do Sul, abrangendo os municípios de Tavares e Mostardas, entre as coordenadas 31º04' - 31º29'S, 50º46' - 51º09´W; Litoral Médio do Rio Grande do Sul entre os municípios de Balneário Pinhal (30º15`S; 50º15´W) até a barra da Lagoa do Peixe (30º35´S;51º04´W), com Autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 77148-1, Parecer da Comissão de Ética no Uso de Animais nº 03.2022 (CEUA/UNISINOS) e Autorização do Centro Nacional de Pesquisa e Conservação de Aves Silvestres (CEMAVE) Nº 6624086.
 

@@ -131,7 +131,9 @@ ATUAÇÃO DE NUTRICIONISTA EM UTI
 
 Tabela 1. Parâmetros numéricos mínimos de referência para atuação de Nutricionista em Unidades de Terapia Intensiva.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº de leitos</p></td><td rowspan="1" colspan="1"><p>Nº de Nutricionistas</p></td></tr><tr><td rowspan="1" colspan="1"><p>A cada 15 - por turno de trabalho</p></td><td rowspan="1" colspan="1"><p>1</p></td></tr></table>
+| Nº de leitos | Nº de Nutricionistas |
+| --- | --- |
+| A cada 15 - por turno de trabalho | 1 |
 
 Observações:
 

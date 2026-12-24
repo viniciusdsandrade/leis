@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/38084/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38084/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "38084"
-sha256_texto: "99a69b48854b2557cdbd7d9f4da917137b44f4b0d075bc6d89d01fcbe265d225"
+sha256_texto: "3dbb0cb957ffec6fd805c743b1803e4ddecc3752e31a447e71ed0628e3edf5f2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 16, de 5 de junho de 2012
@@ -29,6 +29,12 @@ A COORDENADORA DE TRIBUTOS SOBRE A RENDA, PATRIMÔNIO E OPERAÇÕES FINANCEIRAS,
 
 Maio/2012
 
-<table>   <tr>    <td>    <p>Código </p>    </td>    <td>    <p>Moeda </p>    </td>    <td>    <p>Cotação Compra R$ </p>    </td>    <td>    <p>Cotação Venda R$ </p>    </td>   </tr>   <tr>    <td>    <p>220 </p>    </td>    <td>    <p>Dólar dos Estados Unidos </p>    </td>    <td>    <p>2,0217 </p>    </td>    <td>    <p>2,0223</p>    </td>   </tr>   <tr>    <td>    <p>978 </p>    </td>    <td>    <p>Euro </p>    </td>    <td>    <p>2,4992 </p>    </td>    <td>    <p>2,5002</p>    </td>   </tr>   <tr>    <td>    <p>425 </p>    </td>    <td>    <p>Franco Suíço </p>    </td>    <td>    <p>2,0810 </p>    </td>    <td>    <p>2,0818</p>    </td>   </tr>   <tr>    <td>    <p>470 </p>    </td>    <td>    <p>Iene Japonês </p>    </td>    <td>    <p>0,02582 </p>    </td>    <td>    <p>0,02583</p>    </td>   </tr>   <tr>    <td>    <p>540 </p>    </td>    <td>    <p>Libra Esterlina </p>    </td>    <td>    <p>3,1142 </p>    </td>    <td>    <p>3,1154 </p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,0217 | 2,0223 |
+| 978 | Euro | 2,4992 | 2,5002 |
+| 425 | Franco Suíço | 2,0810 | 2,0818 |
+| 470 | Iene Japonês | 0,02582 | 0,02583 |
+| 540 | Libra Esterlina | 3,1142 | 3,1154 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

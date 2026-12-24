@@ -61,7 +61,12 @@ VI – cláusula décima primeira:
 
 VII – item X do Anexo Único:
 
-<table><tr><td>     <p>             ITEM       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             CÓDIGO    NCM/SH       </p><p></p>               </td>   </tr><tr><td rowspan="2">     <p>             X           </p>    </td>    <td>     <p>             OUTROS SUPORTES       </p><p></p>               </td>    <td>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>             - discos para sistema de leitura por raio “laser” com    possibilidade de serem gravados uma única vez (CD-R)       </p><p></p>               </td>    <td>     <p>             8523.40.11           </p>    </td>   </tr><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>             - outros       </p><p></p>               </td>    <td>     <p>             8523.29.90,    8523.40.19           </p>    </td>   </tr></table>
+<table>
+<tr><td>ITEM</td><td>ESPECIFICAÇÃO</td><td>CÓDIGO NCM/SH</td></tr>
+<tr><td rowspan="2">X</td><td>OUTROS SUPORTES</td><td></td></tr>
+<tr><td>- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</td><td>8523.40.11</td></tr>
+<tr><td></td><td>- outros</td><td>8523.29.90, 8523.40.19</td></tr>
+</table>
 
 **Cláusula segunda** Ficam acrescentados os §§ 1º, 2º, 3º e 4º à cláusula terceira, do Protocolo ICM 19/85, de 25 de julho de 1985 com as redações que seguem:
 
@@ -81,7 +86,12 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 I – com relação ao § 1º :
 
-<table><tr><td rowspan="2">     <p>            </p>    </td>    <td colspan="3">     <p>      Alíquota    interna na unidade federada de destino     </p>    </td>   </tr><tr><td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>    <td>     <p>      19%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 7%     </p>    </td>    <td>     <p>      40,06%     </p>    </td>    <td>     <p>      41,77%     </p>    </td>    <td>     <p>      43,52%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 12%     </p>    </td>    <td>     <p>      32,53%     </p>    </td>    <td>     <p>      34,15%     </p>    </td>    <td>     <p>      35,80%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>40,06%</td><td>41,77%</td><td>43,52%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>32,53%</td><td>34,15%</td><td>35,80%</td></tr>
+</table>
 
 II – nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 

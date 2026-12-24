@@ -65,4 +65,9 @@ ALEXANDRE SILVEIRA
 
 Ampliação da Capacidade de Potência Instalada do Parque Principal da Usina Térmica - UTE Tubarão
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Potência (kW)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potência Máxima Requerida</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>6.132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>6.534</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2026</p></td>      <td rowspan="1" colspan="1"><p>6.863</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2027</p></td>      <td rowspan="1" colspan="1"><p>7.209</p></td>     </tr>    </tbody>   </table>
+|  | Ano | Potência (kW) |
+| --- | --- | --- |
+| Potência Máxima Requerida | 2024 | 6.132 |
+|  | 2025 | 6.534 |
+|  | 2026 | 6.863 |
+|  | 2027 | 7.209 |

@@ -49,4 +49,6 @@ Ministra de Estado da Gestão e da Inovaçãoem Serviços Públicos
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Eixo</p></td>      <td rowspan="1" colspan="1"><p>Subeixo</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Água para Todos</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura Hídrica</p></td>      <td rowspan="1" colspan="1"><p>Canal do Sertão Alagoano - Trecho V</p></td>      <td rowspan="1" colspan="1"><p>MIDR</p></td>      <td rowspan="1" colspan="1"><p>São José da Tapera/AL; Monteirópolis/AL;Olho d'Água das Flores/AL</p></td>     </tr>    </tbody>   </table>
+| Eixo | Subeixo | Empreendimento | Órgão | Localização |
+| --- | --- | --- | --- | --- |
+| Água para Todos | Infraestrutura Hídrica | Canal do Sertão Alagoano - Trecho V | MIDR | São José da Tapera/AL; Monteirópolis/AL;Olho d'Água das Flores/AL |

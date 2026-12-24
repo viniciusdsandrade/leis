@@ -23,7 +23,9 @@ O SECRETÁRIO NACIONAL DE INCLUSÃO SOCIAL E PRODUTIVA, no uso das atribuições
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor OBTV ao convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUTO TRAVESSIA</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p>883157/2019</p><p></p></td>      <td rowspan="1" colspan="1"><p>71000.017825/2019-20</p></td>      <td rowspan="1" colspan="1"><p>R$ 90.651,65</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº Plataforma +Brasil | Processo | Valor OBTV ao convenente |
+| --- | --- | --- | --- |
+| INSTITUTO TRAVESSIA | 883157/2019 | 71000.017825/2019-20 | R$ 90.651,65 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

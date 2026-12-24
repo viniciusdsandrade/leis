@@ -39,4 +39,13 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.135572/2024-15</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Humaitá</p></td>      <td rowspan="1" colspan="1"><p>130170</p></td>      <td rowspan="1" colspan="1"><p>R$ 274.108,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.135556/2024-22</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Careiro</p></td>      <td rowspan="1" colspan="1"><p>130110</p></td>      <td rowspan="1" colspan="1"><p>R$ 172.797,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.137019/2024-17</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Ipixuna</p></td>      <td rowspan="1" colspan="1"><p>130180</p></td>      <td rowspan="1" colspan="1"><p>R$ 96.336,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.135202/2024-88</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Careiro da Várzea</p></td>      <td rowspan="1" colspan="1"><p>130115</p></td>      <td rowspan="1" colspan="1"><p>R$ 111.589,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.135544/2024-06</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manacapuru</p></td>      <td rowspan="1" colspan="1"><p>130250</p></td>      <td rowspan="1" colspan="1"><p>R$ 242.262,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p>05 Municípios</p></td>      <td rowspan="1" colspan="1"><p>R$ 897.092,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Processo</td><td>UF</td><td>Município</td><td>IBGE</td><td>VALOR</td></tr>
+<tr><td>25000.135572/2024-15</td><td>AM</td><td>Humaitá</td><td>130170</td><td>R$ 274.108,00</td></tr>
+<tr><td>25000.135556/2024-22</td><td>AM</td><td>Careiro</td><td>130110</td><td>R$ 172.797,00</td></tr>
+<tr><td>25000.137019/2024-17</td><td>AM</td><td>Ipixuna</td><td>130180</td><td>R$ 96.336,00</td></tr>
+<tr><td>25000.135202/2024-88</td><td>AM</td><td>Careiro da Várzea</td><td>130115</td><td>R$ 111.589,00</td></tr>
+<tr><td>25000.135544/2024-06</td><td>AM</td><td>Manacapuru</td><td>130250</td><td>R$ 242.262,00</td></tr>
+<tr><td></td><td></td><td colspan="2">05 Municípios</td><td>R$ 897.092,00</td></tr>
+</table>

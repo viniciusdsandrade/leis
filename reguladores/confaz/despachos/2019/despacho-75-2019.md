@@ -27,12 +27,16 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – FUNDESTE
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Intelidata Informática Ltda</p> <p>Rua Felipe Scmidt, 172, salas 301, 302, 303, 304 e 306, Centro</p> <p>Brusque/SC</p> <p>CEP: 88.351-000</p> </td> <td> <p>01.212.344/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3312019</p> <p>Nome: UniPaf</p> <p>Versão: 8.6.1</p> <p>Código MD5: 09E9C09E348B0DF7E4C6882B4FE16C4F</p> <p>Data do término da análise: 02/10/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Intelidata Informática Ltda<br>Rua Felipe Scmidt, 172, salas 301, 302, 303, 304 e 306, Centro<br>Brusque/SC<br>CEP: 88.351-000 | 01.212.344/0001-27 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3312019<br>Nome: UniPaf<br>Versão: 8.6.1<br>Código MD5: 09E9C09E348B0DF7E4C6882B4FE16C4F<br>Data do término da análise: 02/10/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Solimoes Transportes de Passageiros e Cargas Ltda.</p> <p>AV Tancredo Neves, 2222, Centro</p> <p>Cascavel/PR</p> <p>CEP: 85.805-000</p> </td> <td> <p>07.549.414/0001-13</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0162019</p> <p>Nome: SGE XE</p> <p>Versão: 3.0</p> <p>Código MD5: 07929DE8EF5EEA6C2D36859BEC9A56DE</p> <p>Data do término da análise: 09/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Solimoes Transportes de Passageiros e Cargas Ltda.<br>AV Tancredo Neves, 2222, Centro<br>Cascavel/PR<br>CEP: 85.805-000 | 07.549.414/0001-13 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0162019<br>Nome: SGE XE<br>Versão: 3.0<br>Código MD5: 07929DE8EF5EEA6C2D36859BEC9A56DE<br>Data do término da análise: 09/09/2019 |
 
 BRUNO PESSANHA NEGRIS

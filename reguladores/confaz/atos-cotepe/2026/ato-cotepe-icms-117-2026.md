@@ -31,7 +31,11 @@ CONSIDERANDO as manifestações das unidades federadas registradas no processo S
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>14.</p> </td> <td> <p>AERO AVIONICS ML LTDA</p> <p>CNPJ: 04.124.734/0001-33</p> <p>IE: 669463770110</p> </td> </tr><tr><td> <p>307.</p> </td> <td> <p>MITSUBISHI MATERIALS BRASIL LTDA</p> <p>CNPJ: 02.801.696/0001-80</p> <p>IE: 115203223111</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>14.</td><td>AERO AVIONICS ML LTDA<br>CNPJ: 04.124.734/0001-33<br>IE: 669463770110</td></tr>
+<tr><td>307.</td><td>MITSUBISHI MATERIALS BRASIL LTDA<br>CNPJ: 02.801.696/0001-80<br>IE: 115203223111</td></tr>
+</table>
 
 ”.
 
@@ -43,4 +47,44 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td colspan="2"> <p><strong>ALAGOAS</strong></p> </td> </tr><tr><td> <p>17.</p> </td> <td> <p>BLUE AIR TAXI AEREO LTDA</p> <p>CNPJ: 07.875.653/0004-06</p> <p>IE: 24180837-5</p> </td> </tr><tr><td colspan="2"> <p><strong>ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>83.</p> </td> <td> <p>DESH GLOBAL TRADING S.A.</p> <p>CNPJ: 40.944.047/0001-28</p> <p>IE: 084921080</p> </td> </tr><tr><td> <p>84.</p> </td> <td> <p>MASTER CARGAS BRASIL LTDA</p> <p>CNPJ: 03.537.589/0040-66</p> <p>IE: 085049484</p> </td> </tr><tr><td> <p>85.</p> </td> <td> <p>NW DRONES COMERCIO E MANUTENCAO DE DRONES LTDA</p> <p>CNPJ: 32.907.435/0011-82</p> <p>IE: 084396946</p> </td> </tr><tr><td> <p>86.</p> </td> <td> <p>TECTON COMERCIO EXTERIOR LTDA</p> <p>CNPJ: 07.897.709/0001-80</p> <p>IE: 82404259</p> </td> </tr><tr><td colspan="2"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>112.</p> </td> <td> <p>AGROBOX COMERCIO E SERVICOS LTDA</p> <p>CNPJ: 41.749.186/0001-63</p> <p>IE: 108380947</p> </td> </tr><tr><td> <p>113.</p> </td> <td> <p>AGROMAQ MAQUINAS AGRICOLAS LTDA</p> <p>CNPJ: 11.483.816/0001-30</p> <p>IE: 104629959</p> </td> </tr><tr><td> <p>114.</p> </td> <td> <p>AVANTI AVIACAO COMERCIO DE PECAS LTDA</p> <p>CNPJ: 11.105.786/0003-90</p> <p>IE: 20.315.995-0</p> </td> </tr><tr><td colspan="2"> <p><strong>MATO GROSSO</strong></p> </td> </tr><tr><td> <p>67.</p> </td> <td> <p>MICK &amp; MICK LTDA</p> <p>CNPJ: 18.599.925/0001-66</p> <p>IE: 135024978</p> </td> </tr><tr><td> <p>68.</p> </td> <td> <p>MICK &amp; MICK LTDA</p> <p>CNPJ: 18.599.925/0002-47</p> <p>IE: 136443737</p> </td> </tr><tr><td> <p>69.</p> </td> <td> <p>SANTIAGO COM. DE MAQUINAS AGRICOLAS LTDA</p> <p>CNPJ: 10.876.277/0001-36</p> <p>IE: 133723445</p> </td> </tr><tr><td colspan="2"> <p><strong>MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>107.</p> </td> <td> <p>DESH GLOBAL TRADING S.A.</p> <p>CNPJ: 40.944.047/0003-90</p> <p>IE: 40198800002</p> </td> </tr><tr><td> <p>108.</p> </td> <td> <p>DITRASA MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA.</p> <p>CNPJ: 18.460.972/0001-24</p> <p>IE: 4801796120060</p> </td> </tr><tr><td colspan="2"> <p><strong>PARANÁ</strong></p> </td> </tr><tr><td> <p>98.</p> </td> <td> <p>BOAZ AERONAUTICAL TECHNOLOGY SOLUTIONS LTDA</p> <p>CNPJ: 65.142.253/0001-45</p> <p>IE: 91205873-55</p> </td> </tr><tr><td> <p>99.</p> </td> <td> <p>MASTER CARGAS BRASIL LTDA</p> <p>CNPJ: 03.537.589/0001-50</p> <p>IE: 90492553-54</p> </td> </tr><tr><td colspan="2"> <p><strong>RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>133.</p> </td> <td> <p>B &amp; A COMERCIO DE EPI IMPORTACAO E EXPORTACAO LTDA</p> <p>CNPJ: 10.679.936/0001-44</p> <p>IE: 78742178</p> </td> </tr><tr><td colspan="2"> <p><strong>RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>65.</p> </td> <td> <p>FTUGS EQUIPAMENTOS LTDA.</p> <p>CNPJ: 54.425.754/0001-12</p> <p>IE: 0290730279</p> </td> </tr><tr><td colspan="2"> <p><strong>RONDÔNIA</strong></p> </td> </tr><tr><td> <p>70.</p> </td> <td> <p>BOASAFRA COMERCIO E REPRESENTACOES LTDA</p> <p>CNPJ: 05.662.861/0021-00</p> <p>IE: 00000006495401</p> </td> </tr><tr><td> <p>71.</p> </td> <td> <p>TRACTOR-TERRA PECAS P/ TRATORES LTDA</p> <p>CNPJ: 10.408.092/0007-92</p> <p>IE: 00000007645597</p> </td> </tr><tr><td> <p>72.</p> </td> <td> <p>TRACTOR-TERRA PECAS P/ TRATORES LTDA</p> <p>CNPJ: 10.408.092/0008-73</p> <p>IE: 00000007669496</p> </td> </tr><tr><td colspan="2"> <p><strong>SANTA CATARINA</strong></p> </td> </tr><tr><td> <p>103.</p> </td> <td> <p>MASTER CARGAS BRASIL LTDA</p> <p>CNPJ: 03.537.589/0005-83</p> <p>IE: 260243701</p> </td> </tr><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>818.</p> </td> <td> <p>AVIATION CENTER COMERCIO E SERVICOS LTDA</p> <p>CNPJ: 73.698.565/0002-49</p> <p>IE: 152108815110</p> </td> </tr><tr><td> <p>819.</p> </td> <td> <p>ESCOLA PARANAENSE DE AVIACAO S/A</p> <p>CNPJ: 75.263.921/0009-01</p> <p>IE: 137.330.079.118</p> </td> </tr><tr><td> <p>820.</p> </td> <td> <p>ESTRELA DOURADA AVIATION LTDA</p> <p>CNPJ: 65.858.429/0001-60</p> <p>IE: 375.185.757.116</p> </td> </tr><tr><td> <p>821.</p> </td> <td> <p>FINELLI  INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA</p> <p>CNPJ: 64.059.009/0001-50</p> <p>IE: 374028462114</p> </td> </tr><tr><td> <p>822.</p> </td> <td> <p>METALAC SPS INDUSTRIA E COMERCIO LTDA.</p> <p>CNPJ: 44.068.211/0001-31</p> <p>IE: 669.182.200.114</p> </td> </tr><tr><td> <p>823.</p> </td> <td> <p>NEXUS ROSTOV LTDA</p> <p>CNPJ: 58.025.240/0001-20</p> <p>IE: 151530452110</p> </td> </tr><tr><td> <p>824.</p> </td> <td> <p>OMNI TAXI AEREO S/A</p> <p>CNPJ: 03.670.763/0021-81</p> <p>IE: 255877661110</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>ALAGOAS</strong></td></tr>
+<tr><td>17.</td><td>BLUE AIR TAXI AEREO LTDA<br>CNPJ: 07.875.653/0004-06<br>IE: 24180837-5</td></tr>
+<tr><td colspan="2"><strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td>83.</td><td>DESH GLOBAL TRADING S.A.<br>CNPJ: 40.944.047/0001-28<br>IE: 084921080</td></tr>
+<tr><td>84.</td><td>MASTER CARGAS BRASIL LTDA<br>CNPJ: 03.537.589/0040-66<br>IE: 085049484</td></tr>
+<tr><td>85.</td><td>NW DRONES COMERCIO E MANUTENCAO DE DRONES LTDA<br>CNPJ: 32.907.435/0011-82<br>IE: 084396946</td></tr>
+<tr><td>86.</td><td>TECTON COMERCIO EXTERIOR LTDA<br>CNPJ: 07.897.709/0001-80<br>IE: 82404259</td></tr>
+<tr><td colspan="2"><strong>GOIÁS</strong></td></tr>
+<tr><td>112.</td><td>AGROBOX COMERCIO E SERVICOS LTDA<br>CNPJ: 41.749.186/0001-63<br>IE: 108380947</td></tr>
+<tr><td>113.</td><td>AGROMAQ MAQUINAS AGRICOLAS LTDA<br>CNPJ: 11.483.816/0001-30<br>IE: 104629959</td></tr>
+<tr><td>114.</td><td>AVANTI AVIACAO COMERCIO DE PECAS LTDA<br>CNPJ: 11.105.786/0003-90<br>IE: 20.315.995-0</td></tr>
+<tr><td colspan="2"><strong>MATO GROSSO</strong></td></tr>
+<tr><td>67.</td><td>MICK &amp; MICK LTDA<br>CNPJ: 18.599.925/0001-66<br>IE: 135024978</td></tr>
+<tr><td>68.</td><td>MICK &amp; MICK LTDA<br>CNPJ: 18.599.925/0002-47<br>IE: 136443737</td></tr>
+<tr><td>69.</td><td>SANTIAGO COM. DE MAQUINAS AGRICOLAS LTDA<br>CNPJ: 10.876.277/0001-36<br>IE: 133723445</td></tr>
+<tr><td colspan="2"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td>107.</td><td>DESH GLOBAL TRADING S.A.<br>CNPJ: 40.944.047/0003-90<br>IE: 40198800002</td></tr>
+<tr><td>108.</td><td>DITRASA MAQUINAS E IMPLEMENTOS AGRICOLAS LTDA.<br>CNPJ: 18.460.972/0001-24<br>IE: 4801796120060</td></tr>
+<tr><td colspan="2"><strong>PARANÁ</strong></td></tr>
+<tr><td>98.</td><td>BOAZ AERONAUTICAL TECHNOLOGY SOLUTIONS LTDA<br>CNPJ: 65.142.253/0001-45<br>IE: 91205873-55</td></tr>
+<tr><td>99.</td><td>MASTER CARGAS BRASIL LTDA<br>CNPJ: 03.537.589/0001-50<br>IE: 90492553-54</td></tr>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>133.</td><td>B &amp; A COMERCIO DE EPI IMPORTACAO E EXPORTACAO LTDA<br>CNPJ: 10.679.936/0001-44<br>IE: 78742178</td></tr>
+<tr><td colspan="2"><strong>RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>65.</td><td>FTUGS EQUIPAMENTOS LTDA.<br>CNPJ: 54.425.754/0001-12<br>IE: 0290730279</td></tr>
+<tr><td colspan="2"><strong>RONDÔNIA</strong></td></tr>
+<tr><td>70.</td><td>BOASAFRA COMERCIO E REPRESENTACOES LTDA<br>CNPJ: 05.662.861/0021-00<br>IE: 00000006495401</td></tr>
+<tr><td>71.</td><td>TRACTOR-TERRA PECAS P/ TRATORES LTDA<br>CNPJ: 10.408.092/0007-92<br>IE: 00000007645597</td></tr>
+<tr><td>72.</td><td>TRACTOR-TERRA PECAS P/ TRATORES LTDA<br>CNPJ: 10.408.092/0008-73<br>IE: 00000007669496</td></tr>
+<tr><td colspan="2"><strong>SANTA CATARINA</strong></td></tr>
+<tr><td>103.</td><td>MASTER CARGAS BRASIL LTDA<br>CNPJ: 03.537.589/0005-83<br>IE: 260243701</td></tr>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>818.</td><td>AVIATION CENTER COMERCIO E SERVICOS LTDA<br>CNPJ: 73.698.565/0002-49<br>IE: 152108815110</td></tr>
+<tr><td>819.</td><td>ESCOLA PARANAENSE DE AVIACAO S/A<br>CNPJ: 75.263.921/0009-01<br>IE: 137.330.079.118</td></tr>
+<tr><td>820.</td><td>ESTRELA DOURADA AVIATION LTDA<br>CNPJ: 65.858.429/0001-60<br>IE: 375.185.757.116</td></tr>
+<tr><td>821.</td><td>FINELLI INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA<br>CNPJ: 64.059.009/0001-50<br>IE: 374028462114</td></tr>
+<tr><td>822.</td><td>METALAC SPS INDUSTRIA E COMERCIO LTDA.<br>CNPJ: 44.068.211/0001-31<br>IE: 669.182.200.114</td></tr>
+<tr><td>823.</td><td>NEXUS ROSTOV LTDA<br>CNPJ: 58.025.240/0001-20<br>IE: 151530452110</td></tr>
+<tr><td>824.</td><td>OMNI TAXI AEREO S/A<br>CNPJ: 03.670.763/0021-81<br>IE: 255877661110</td></tr>
+</table>

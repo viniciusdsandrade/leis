@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58269/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58269/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58269"
-sha256_texto: "48cc50257f1783d9debe4901d29a4d6a4932beb1afc41c89f578069e10399864"
+sha256_texto: "8aeb2a6f2fd3e9ab41060cfb4fc5f0461096f094df47df3bc59724b091ab9558"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 136, de 13 de novembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 18/01/2007, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JM  			&amp; CABRAL COMÉRCIO DE VECULOS LTDA - ME</p>  		</td>  		<td>  			<p>09.175.055/0001-07</p>  		</td>  		<td>  			<p>19985.723333/2014-14</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| JM &amp; CABRAL COMÉRCIO DE VECULOS LTDA - ME | 09.175.055/0001-07 | 19985.723333/2014-14 |
 
 ARTHUR CEZAR ROCHA CAZELLA

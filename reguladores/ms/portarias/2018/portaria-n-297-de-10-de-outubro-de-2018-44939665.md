@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.116705/2016-44</p></td><td><p>ARICEL RICART ESTRADA</p></td><td><p>3300864</p></td><td><p>RJ</p></td><td><p>Teresópolis/RJ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.116705/2016-44 | ARICEL RICART ESTRADA | 3300864 | RJ | Teresópolis/RJ |

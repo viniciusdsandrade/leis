@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>U</strong>F</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td><td><p>PERÍODO REFERENCIADO PARA DEVOLUÇÃO</p></td><td><p>VALOR MENSAL A SER DEVOLVIDO</p></td></tr><tr><td><p>SC</p></td><td><p>421720</p></td><td><p>SÃO MIGUEL DO OESTE</p></td><td><p>6065651</p></td><td><p>MUNICIPAL</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>263.028,00</p></td><td><p>de fevereiro de 2019 (até a publicação da Portaria de desabilitação)</p></td><td><p>21.919,00</p></td></tr></table>
+| **U**F | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR A SER DEDUZIDO (R$ ANO) | PERÍODO REFERENCIADO PARA DEVOLUÇÃO | VALOR MENSAL A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 421720 | SÃO MIGUEL DO OESTE | 6065651 | MUNICIPAL | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 263.028,00 | de fevereiro de 2019 (até a publicação da Portaria de desabilitação) | 21.919,00 |

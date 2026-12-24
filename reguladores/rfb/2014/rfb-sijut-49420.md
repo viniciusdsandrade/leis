@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49420/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49420/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49420"
-sha256_texto: "3bafecab35ed184b87cc30148c390f56399592205d5bf0c07fe04005b8de2cbf"
+sha256_texto: "3845aea3c8de36315ff6fee5929ff5bf106f3ed97a2c7192011f5d88bf5432a6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 8, de 23 de janeiro de 2014
@@ -27,7 +27,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das at
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>   <tr>    <td>    <p>Projeto:</p>    </td>    <td>    <p>I – Linha    de Transmissão Sobral III – Acaraú II, Circuito Simples, em 230 kV,    constituída pelo Segundo Circuito, com extensão aproximada de noventa e sete    quilômetros, com origem na Subestação Sobral III e término na Subestação    Acaraú II.</p>    </td>   </tr>   <tr>    <td>    <p>Nº da    Portaria de aprovação:</p>    </td>    <td>    <p>227, de    seis de abril de 2011</p>    </td>   </tr>   <tr>    <td>    <p>Setor de    infraestrutura favorecido:</p>    </td>    <td>    <p>Energia    elétrica</p>    </td>   </tr>   <tr>    <td>    <p>Prazo    estimado para execução da obra</p>    </td>    <td>    <p>Vinte e um    meses</p>    </td>   </tr>  </table>
+| Projeto: | I – Linha de Transmissão Sobral III – Acaraú II, Circuito Simples, em 230 kV, constituída pelo Segundo Circuito, com extensão aproximada de noventa e sete quilômetros, com origem na Subestação Sobral III e término na Subestação Acaraú II. |
+| --- | --- |
+| Nº da Portaria de aprovação: | 227, de seis de abril de 2011 |
+| Setor de infraestrutura favorecido: | Energia elétrica |
+| Prazo estimado para execução da obra | Vinte e um meses |
 
 **Art. 3º** Em atendimento ao artigo 11, parágrafo 5º, da Instrução Normativa RFB nº 758/2007, alterada pela IN RFB nº 955/2009, cabe destacar que a requerente forma consórcio com as empresas MULTIEMPREENDIMENTOS ENGENHARIA CONSULTIVA LTDA, CNPJ nº 09.265.110/0001-50, e PROCABLE ENERGIA E TELECOMUNICAÇÕES S.A, CNPJ nº 02.513.112/0001-71.
 

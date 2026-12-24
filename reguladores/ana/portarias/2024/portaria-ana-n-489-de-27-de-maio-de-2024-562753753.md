@@ -261,7 +261,12 @@ As atividades específicas não se limitam às listadas neste Plano de Trabalho 
 
 Para organizar a interlocução com as instituições parceiras, são indicadas as UORGs responsáveis que atuarão como ponto focal para mobilização, articulação de entregas e toda a relação necessária à execução dos trabalhos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UORG</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SHE</p></td>      <td rowspan="1" colspan="1"><p>IPH-UFRGS; CEPED-UFRGS INPE; ABRHidro; UnB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SOE</p></td>      <td rowspan="1" colspan="1"><p>USACE; SEMA-RS; ONS; Cemaden; CENAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRB</p></td>      <td rowspan="1" colspan="1"><p>DMAE; ANEEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SGH</p></td>      <td rowspan="1" colspan="1"><p>SGB</p></td>     </tr>    </tbody>   </table>
+| UORG | INSTITUIÇÕES |
+| --- | --- |
+| SHE | IPH-UFRGS; CEPED-UFRGS INPE; ABRHidro; UnB |
+| SOE | USACE; SEMA-RS; ONS; Cemaden; CENAD |
+| SRB | DMAE; ANEEL |
+| SGH | SGB |
 
 Ao longo do desenvolvimento dos trabalhos, serão necessárias ações de comunicação voltadas para a divulgação dos resultados obtidos e esclarecimentos de dúvidas e conceitos para a imprensa e para a sociedade.
 

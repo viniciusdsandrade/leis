@@ -30,27 +30,54 @@ Os representantes das unidades federadas signatáriasdo Protocolo ICMS 37/13 med
 
 TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>    <p>           </p><p></p>        <p>     NÚMERO    </p>   </td>   <td>    <p>           </p><p></p>        <p>     DATA DA EMISSÃO    </p>   </td>   <td>    <p>     FINALIDADE (ANÁLISE INICIAL OU DE REVISÃO)    </p>   </td>   <td>    <p>     LEGISLAÇÃO APLICÁVEL/ DATA DO PROTOCOLO    </p>   </td>   <td>    <p>           </p><p></p>        <p>     LAUDO DA    </p>    <p>     ANÁLISE ESTRUTURAL    </p>   </td>  </tr><tr><td>    <p>     003/2014    </p>   </td>   <td>    <p>     06/06/2014    </p>   </td>   <td>    <p>     ANÁLISE INICIAL    </p>   </td>   <td>    <p>     Conv. ICMS 09/09    </p>    <p>     Data de protocolo 30/08/2011    </p>   </td>   <td>    <p>     Instituto de Tecnologia do Paraná – TECPAR    </p>    <p>     Nª. 10198    </p>   </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (ANÁLISE INICIAL OU DE REVISÃO) | LEGISLAÇÃO APLICÁVEL/ DATA DO PROTOCOLO | LAUDO DA<br>ANÁLISE ESTRUTURAL |
+| --- | --- | --- | --- | --- |
+| 003/2014 | 06/06/2014 | ANÁLISE INICIAL | Conv. ICMS 09/09<br>Data de protocolo 30/08/2011 | Instituto de Tecnologia do Paraná – TECPAR<br>Nª. 10198 |
 
 IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="3">    <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">    <p>     SOFTWARE BÁSICO    </p>   </td>  </tr><tr><td>    <p>     TIPO    </p>   </td>   <td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     VERSÃO    </p>   </td>   <td>    <p>     CHECKSUM    </p>   </td>   <td>    <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td>    <p>     ECF-IF    </p>   </td>   <td>    <p>     SWEDA    </p>   </td>   <td>    <p>     IF SB200    </p>   </td>   <td>    <p>     01.00.00    </p>   </td>   <td>    <p>     3BCB    </p>   </td>   <td>    <p>     S29AL16J70TFI01    </p>   </td>  </tr><tr><td colspan="6">    <p>     Autenticação do arquivo binário do Software  Básico:    </p>   </td>  </tr><tr><td colspan="6">    <p>     MD5: 86491e4dfaea5bc49e9f29a69a0c7fa4    </p>   </td>  </tr><tr><td colspan="6">    <p>     SHA1: 5ff7de5a0038d9844c25381fa8c98b8221778708    </p>   </td>  </tr><tr><td colspan="6">    <p>     O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE  EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É:  38.23.01    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td>ECF-IF</td><td>SWEDA</td><td>IF SB200</td><td>01.00.00</td><td>3BCB</td><td>S29AL16J70TFI01</td></tr>
+<tr><td colspan="6">Autenticação do arquivo binário do Software Básico:</td></tr>
+<tr><td colspan="6">MD5: 86491e4dfaea5bc49e9f29a69a0c7fa4</td></tr>
+<tr><td colspan="6">SHA1: 5ff7de5a0038d9844c25381fa8c98b8221778708</td></tr>
+<tr><td colspan="6">O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 38.23.01</td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DEFABRICAÇÃO DO EQUIPAMENTO:
 
-<table><tr><td>    <p>     FORMATAÇAO GERAL:    </p>   </td>   <td>    <p>      FFMMAALLLLLLLLLLLLLL    </p>   </td>  </tr><tr><td>    <p>     FF (COD. FABRICANTE):    </p>   </td>   <td>    <p>     SW    </p>   </td>  </tr><tr><td>    <p>     MM (MODELO):    </p>   </td>   <td>    <p>     07    </p>   </td>  </tr><tr><td>    <p>     AA    </p>   </td>   <td>    <p>     Ano de fabricação do equipamento    </p>   </td>  </tr><tr><td>    <p>     LLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Caracteres sequenciais livres atribuídos pelo  fabricante    </p>   </td>  </tr></table>
+| FORMATAÇAO GERAL: | FFMMAALLLLLLLLLLLLLL |
+| --- | --- |
+| FF (COD. FABRICANTE): | SW |
+| MM (MODELO): | 07 |
+| AA | Ano de fabricação do equipamento |
+| LLLLLLLLLLLLLL | Caracteres sequenciais livres atribuídos pelo fabricante |
 
 3\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>    <p>           </p><p></p>        <p>     RAZÃO SOCIAL    </p>   </td>   <td>    <p>           </p><p></p>        <p>     CNPJ    </p>   </td>   <td>    <p>     INSCRIÇÃO ESTADUAL  (no estado de  localização)    </p>   </td>  </tr><tr><td>    <p>     sweda informática ltda    </p>   </td>   <td>    <p>     53.485.215/0001-06    </p>   </td>   <td>    <p>     111.072.115.110    </p>   </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (no estado de localização) |
+| --- | --- | --- |
+| sweda informática ltda | 53.485.215/0001-06 | 111.072.115.110 |
 
 4\. OPERAÇÕES DE CANCELAMENTOS:
 
-<table><tr><td colspan="14">    <p>     CANCELAMENTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>           </p><p></p>        <p>     ITEM    </p>   </td>   <td colspan="2">    <p>           </p><p></p>        <p>     CUPOM EMITIDO    </p>   </td>   <td colspan="2">    <p>           </p><p></p>        <p>     CUPOM EM EMISSÃO    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESC. ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO DESCONTO ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESC. SUBTOTAL    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO DESCONTO SUBTOTAL    </p>   </td>  </tr><tr><td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRESC. ITEM</td><td colspan="2">OPERAÇÃO DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRESC. SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td></tr>
+</table>
 
 5\. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS:
 
-<table><tr><td colspan="4">    <p>     ACRÉSCIMOS    </p>   </td>   <td colspan="4">    <p>     DESCONTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     SUBTOTAL    </p>   </td>   <td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     SUBTOTAL    </p>   </td>  </tr><tr><td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     SIM    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td></tr>
+</table>
 
 6\. TOTALIZADORES:
 
@@ -66,7 +93,8 @@ Os indicadores atendem as especificações de sigla,nome, descrição, formato, 
 
 9\. SÍMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NOTOTALIZADOR GERAL (GT):
 
-<table><tr><td>    <p>     SÍMBOLO    </p>   </td>   <td>    <p>                 </p>   </td>   <td>    <p>     LOCAL DE IMPRESSÃO NO CUPOM FISCAL:    </p>    <p>     À DIREITA DO VALOR DO ITEM    </p>   </td>  </tr></table>
+| SÍMBOLO | LOCAL DE IMPRESSÃO NO CUPOM FISCAL:<br>À DIREITA DO VALOR DO ITEM |
+| --- | --- |
 
 10\. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDASPELO HARDWARE:
 
@@ -74,29 +102,54 @@ Os indicadores atendem as especificações de sigla,nome, descrição, formato, 
 
 10.2. PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>    <p>     MATERIAL    </p>   </td>   <td>    <p>     FIXAÇÃO    </p>   </td>   <td>    <p>     LOCALIZAÇÃO    </p>   </td>  </tr><tr><td>    <p>     Plástico    </p>   </td>   <td>    <p>     Gravado em relevo no MFB    </p>   </td>   <td>    <p>     Lateral esquerda.    </p>   </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Plástico | Gravado em relevo no MFB | Lateral esquerda. |
 
 10.3. MECANISMO IMPRESSOR:
 
-<table><tr><td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     COLUNAS    </p>   </td>  </tr><tr><td>    <p>     Diebold Procomp    </p>   </td>   <td>    <p>     TSP143MGF-001    </p>   </td>   <td>    <p>     Térmica    </p>   </td>   <td>    <p>     57    </p>   </td>  </tr></table>
+| MARCA | MODELO | TIPO | COLUNAS |
+| --- | --- | --- | --- |
+| Diebold Procomp | TSP143MGF-001 | Térmica | 57 |
 
 10.4. MEMÓRIA FISCAL
 
-<table><tr><td>    <p>     TIPO DE DISPOSITIVO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>     S29AL008J70TFI01    </p>   </td>   <td>    <p>     8 Megabit    </p>   </td>   <td>    <p>     Não possui    </p>   </td>  </tr></table>
+| TIPO DE DISPOSITIVO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| Flash | S29AL008J70TFI01 | 8 Megabit | Não possui |
 
 10.5. MEMÓRIA DE FITA DETALHE:
 
-<table><tr><td>    <p>     TIPO DE DISPOSITIVO    </p>   </td>   <td>    <p>           </p><p></p>        <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>           </p><p></p>        <p>     CAPACIDADE    </p>   </td>   <td>    <p>           </p><p></p>        <p>     TIPO DE FIXAÇÃO    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>     S29GL512P11TFI01    </p>   </td>   <td>    <p>     512 Megabit    </p>   </td>   <td>    <p>     Conectado à PCF pelo conector J1    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>     S29GL01GP11TFI01    </p>   </td>   <td>    <p>     1 Gigabit    </p>   </td>   <td>    <p>     Conectado à PCF pelo conector J1    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>     S29GL01GP11FFIR1    </p>   </td>   <td>    <p>     1 Gigabit    </p>   </td>   <td>    <p>     Conectado à PCF pelo conector J1    </p>   </td>  </tr></table>
+| TIPO DE DISPOSITIVO | IDENTIFICAÇÃO | CAPACIDADE | TIPO DE FIXAÇÃO |
+| --- | --- | --- | --- |
+| Flash | S29GL512P11TFI01 | 512 Megabit | Conectado à PCF pelo conector J1 |
+| Flash | S29GL01GP11TFI01 | 1 Gigabit | Conectado à PCF pelo conector J1 |
+| Flash | S29GL01GP11FFIR1 | 1 Gigabit | Conectado à PCF pelo conector J1 |
 
 10.6. PORTAS:
 
 10.6.1. PLACA CONTROLADORA FISCAL (DE ACORDO COMCERTIFICADO DE CONFORMIDADE DE HARDWARE EMITIDO PELA TECPAR):
 
-<table><tr><td>    <p>     Conector    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     Função    </p>   </td>  </tr><tr><td>    <p>     Porta Ethernet    </p>   </td>   <td>    <p>     Conector RJ-45    </p>   </td>   <td>    <p>     Porta para comunicação remota com o ECF    </p>   </td>  </tr><tr><td>    <p>     Porta USB Device    </p>   </td>   <td>    <p>     USB Tipo B    </p>   </td>   <td>    <p>     Porta para comunicação com o PAF-ECF    </p>   </td>  </tr><tr><td>    <p>     Porta USB Host    </p>   </td>   <td>    <p>     USB Tipo A    </p>   </td>   <td>    <p>     Porta para comunicação com dispositivo de  armazenamento externo    </p>   </td>  </tr><tr><td>    <p>     Entrada DC    </p>   </td>   <td>    <p>     Conector circular de alimentação 3 pinos    </p>   </td>   <td>    <p>     Entrada DC para conectar a fonte de  alimentação    </p>   </td>  </tr></table>
+| Conector | Tipo | Função |
+| --- | --- | --- |
+| Porta Ethernet | Conector RJ-45 | Porta para comunicação remota com o ECF |
+| Porta USB Device | USB Tipo B | Porta para comunicação com o PAF-ECF |
+| Porta USB Host | USB Tipo A | Porta para comunicação com dispositivo de armazenamento externo |
+| Entrada DC | Conector circular de alimentação 3 pinos | Entrada DC para conectar a fonte de alimentação |
 
 10.6.2. CONECTORES E JUMPERS DA PCF (DE ACORDOCOM CERTIFICADO DE CONFORMIDADE DE HARDWARE EMITIDO PELA tecpar):
 
-<table><tr><td>    <p>     Identificação    </p>   </td>   <td>    <p>     Local    </p>   </td>   <td>    <p>     Função    </p>   </td>  </tr><tr><td>    <p>     J2    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Comunicação com o Bootloader    </p>   </td>  </tr><tr><td>    <p>     J3    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Comunicação com o Bootloader    </p>   </td>  </tr><tr><td>    <p>     J5    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com o ECF    </p>   </td>  </tr><tr><td>    <p>     J6    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com a placa do painel traseiro para  Ethernet    </p>   </td>  </tr><tr><td>    <p>     J7    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com a placa do painel traseiro para  USB    </p>   </td>  </tr><tr><td>    <p>     J8    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com a placa MFD    </p>   </td>  </tr><tr><td>    <p>     J9    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com a placa MF    </p>   </td>  </tr><tr><td>    <p>     J10    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com a chave de força    </p>   </td>  </tr><tr><td>    <p>     J11    </p>   </td>   <td>    <p>     Interno    </p>   </td>   <td>    <p>     Conexão com a placa do painel traseiro para  fonte de energia externa    </p>   </td>  </tr></table>
+| Identificação | Local | Função |
+| --- | --- | --- |
+| J2 | Interno | Comunicação com o Bootloader |
+| J3 | Interno | Comunicação com o Bootloader |
+| J5 | Interno | Conexão com o ECF |
+| J6 | Interno | Conexão com a placa do painel traseiro para Ethernet |
+| J7 | Interno | Conexão com a placa do painel traseiro para USB |
+| J8 | Interno | Conexão com a placa MFD |
+| J9 | Interno | Conexão com a placa MF |
+| J10 | Interno | Conexão com a chave de força |
+| J11 | Interno | Conexão com a placa do painel traseiro para fonte de energia externa |
 
 11\. DISPOSIÇÕES GERAIS:
 
@@ -124,14 +177,42 @@ Os indicadores atendem as especificações de sigla,nome, descrição, formato, 
 
 11.10 – Identificação eletrônica por meio do códigoMD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demaisarquivos auxiliares necessários ao funcionamento do programa eECFc:
 
-<table><tr><td>    <p>     NOME ARQUIVO    </p>   </td>   <td>    <p>     AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)    </p>   </td>  </tr><tr><td>    <p>     eECF.dll    </p>   </td>   <td>    <p>     7b331422a7b0e6948d3fb3b1a1c8c429    </p>   </td>  </tr><tr><td>    <p>     eECF2.dll    </p>   </td>   <td>    <p>     b4511db40145bd7a96244728966ed508    </p>   </td>  </tr><tr><td>    <p>     SWMFD.dll    </p>   </td>   <td>    <p>     f991088d552c8bfd1179d9ad3dfbb9d2    </p>   </td>  </tr></table>
+| NOME ARQUIVO | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- |
+| eECF.dll | 7b331422a7b0e6948d3fb3b1a1c8c429 |
+| eECF2.dll | b4511db40145bd7a96244728966ed508 |
+| SWMFD.dll | f991088d552c8bfd1179d9ad3dfbb9d2 |
 
 12\. REPRESENTANTES DAS UNIDADES FEDERADASSIGNATÁRIAS DO PROTOCOLO ICMS 37/13 INTEGRANTES DA EQUIPE DE ANÁLISEFUNCIONAL:
 
-<table><tr><td colspan="2">    <p>     Coordenador Operacional    </p>   </td>  </tr><tr><td>    <p>     Felipe Letsch    </p>   </td>   <td>    <p>     SEF/SC    </p>   </td>  </tr><tr><td colspan="2">    <p>     Analisadores    </p>   </td>  </tr><tr><td>    <p>     Nome    </p>   </td>   <td>    <p>     UF    </p>   </td>  </tr><tr><td>    <p>     Gilson Henrique Simionato    </p>   </td>   <td>    <p>     SEFA/PR    </p>   </td>  </tr><tr><td>    <p>     José Galvone Scarpati Júnior (virtual)    </p>   </td>   <td>    <p>     SEFAZ/ES    </p>   </td>  </tr><tr><td>    <p>     José Gustavo Quadro    </p>   </td>   <td>    <p>     SEF/SC    </p>   </td>  </tr><tr><td>    <p>     Reinaldo Prado de Albuquerque Mello    </p>   </td>   <td>    <p>     SEFAZ/MS    </p>   </td>  </tr><tr><td>    <p>     Susana Garcia Pereira    </p>   </td>   <td>    <p>     SEF/DF    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2">Coordenador Operacional</td></tr>
+<tr><td>Felipe Letsch</td><td>SEF/SC</td></tr>
+<tr><td colspan="2">Analisadores</td></tr>
+<tr><td>Nome</td><td>UF</td></tr>
+<tr><td>Gilson Henrique Simionato</td><td>SEFA/PR</td></tr>
+<tr><td>José Galvone Scarpati Júnior (virtual)</td><td>SEFAZ/ES</td></tr>
+<tr><td>José Gustavo Quadro</td><td>SEF/SC</td></tr>
+<tr><td>Reinaldo Prado de Albuquerque Mello</td><td>SEFAZ/MS</td></tr>
+<tr><td>Susana Garcia Pereira</td><td>SEF/DF</td></tr>
+</table>
 
 13\. REPRESENTANTES DO FABRICANTE NA ANÁLISEFUNCIONAL:
 
-<table><tr><td>    <p>           </p><p></p>        <p>     NOME: Patrícia de Oliveira Soares    </p>    <p>     CPF: 151.067.148-00    </p>    <p>     CARGO OU FUNÇÃO: Representante Legal do  fabricante    </p>    <p>           </p>    <p>     NOME: Július Cesar Bueno da Rocha    </p>    <p>     CPF: 253.181.718-26    </p>    <p>     CARGO OU FUNÇÃO: Programador Pleno    </p>    <p>          </p>    <p>             </p>    <p>     LOCAL E DATA DA  ANÁLISE:  Florianópolis- SC, 06 de junho de 2014.    </p>    <p>           </p><p></p>        <p>     ASSINATURA DO COORDENADOR OPERACIONAL:    </p>   </td>  </tr><tr><td>    <p>          </p>    <p>          </p>   </td>  </tr></table>
+NOME: Patrícia de Oliveira Soares
+
+CPF: 151.067.148-00
+
+CARGO OU FUNÇÃO: Representante Legal do fabricante
+
+NOME: Július Cesar Bueno da Rocha
+
+CPF: 253.181.718-26
+
+CARGO OU FUNÇÃO: Programador Pleno
+
+LOCAL E DATA DA ANÁLISE: Florianópolis- SC, 06 de junho de 2014.
+
+ASSINATURA DO COORDENADOR OPERACIONAL:
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

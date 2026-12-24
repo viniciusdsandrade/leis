@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46327/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46327/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46327"
-sha256_texto: "2de3d1089e196bde02a911abc6e7c2157db3fdfbd2009c62db4da635f49af072"
+sha256_texto: "d6b1cb8cbca1b3892e381d209656d93f6b8ca805c2ee1b08c979a847a52304f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 64, de 23 de setembro de 2013
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoa jurídica e CPFs das pessoas físicas:
 
-<table>   <tr>    <td>    <p>94.000.163/0001-18 </p>    </td>    <td>    <p>MILTON EDGAR F BADO - ME </p>    </td>   </tr>   <tr>    <td>    <p>073.650.390-00 </p>    </td>    <td>    <p>RENE GUEDES DA LUZ FILHO </p>    </td>   </tr>   <tr>    <td>    <p>093.708.970-20 </p>    </td>    <td>    <p>BLAS CARLOS SAUL BARRANCOS    TERRAZAS </p>    </td>   </tr>  </table>
+| 94.000.163/0001-18 | MILTON EDGAR F BADO - ME |
+| --- | --- |
+| 073.650.390-00 | RENE GUEDES DA LUZ FILHO |
+| 093.708.970-20 | BLAS CARLOS SAUL BARRANCOS TERRAZAS |

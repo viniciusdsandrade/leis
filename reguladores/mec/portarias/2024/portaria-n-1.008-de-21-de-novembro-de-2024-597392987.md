@@ -25,7 +25,27 @@ A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas 
 
 **Art. 2º** As seguintes obras estão inabilitadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>0513 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0514 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0484 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0590 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0428 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0429 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0726 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1181 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1182 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0329 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0903 P23 03 02 000 000</p></td>     </tr>    </tbody>   </table>
+0513 P23 03 01 000 000
+
+0514 P23 03 02 000 000
+
+0484 P23 03 01 000 000
+
+0590 P23 03 02 000 000
+
+0428 P23 03 01 000 000
+
+0429 P23 03 02 000 000
+
+0726 P23 03 01 000 000
+
+1181 P23 03 01 000 000
+
+1182 P23 03 02 000 000
+
+0329 P23 03 01 000 000
+
+0903 P23 03 02 000 000
 
 **Art. 3º** O prazo para apresentação de recurso será de cinco dias úteis, a contar da publicação do resultado.
 

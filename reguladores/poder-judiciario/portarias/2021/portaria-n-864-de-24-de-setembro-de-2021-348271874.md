@@ -35,7 +35,13 @@ RGF - ANEXO 1 (LRF, art. 55, inciso I, alínea "a")
 
 INSERIR IMAGEM 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>% SOBRE A RCL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE LÍQUIDA - RCL (IV)</p></td>      <td rowspan="1" colspan="1"><p>938.730.994.036,87</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESA TOTAL COM PESSOAL - DTP (V)=(A)+(B)</p></td>      <td rowspan="1" colspan="1"><p>264.672.928,73</p></td>      <td rowspan="1" colspan="1"><p>0,028195%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE MÁXIMO (VI) (incisos I, II e III, art. 20 da LRF)</p></td>      <td rowspan="1" colspan="1"><p>461.996.458,72</p></td>      <td rowspan="1" colspan="1"><p>0,049215%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE PRUDENCIAL (VII) = (0,95 x VI) (parágrafo único do art. 22 da LRF)</p></td>      <td rowspan="1" colspan="1"><p>438.896.635,78</p></td>      <td rowspan="1" colspan="1"><p>0,046754%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE DE ALERTA (VIII) = (0,90 x VI) (inciso II do §1º do art. 59 da LRF)</p></td>      <td rowspan="1" colspan="1"><p>415.796.812,84</p></td>      <td rowspan="1" colspan="1"><p>0,044294%</p></td>     </tr>    </tbody>   </table>
+| APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL | VALOR | % SOBRE A RCL |
+| --- | --- | --- |
+| RECEITA CORRENTE LÍQUIDA - RCL (IV) | 938.730.994.036,87 |  |
+| DESPESA TOTAL COM PESSOAL - DTP (V)=(A)+(B) | 264.672.928,73 | 0,028195% |
+| LIMITE MÁXIMO (VI) (incisos I, II e III, art. 20 da LRF) | 461.996.458,72 | 0,049215% |
+| LIMITE PRUDENCIAL (VII) = (0,95 x VI) (parágrafo único do art. 22 da LRF) | 438.896.635,78 | 0,046754% |
+| LIMITE DE ALERTA (VIII) = (0,90 x VI) (inciso II do §1º do art. 59 da LRF) | 415.796.812,84 | 0,044294% |
 
 FONTE: Tesouro Gerencial, TRT 23ª Região, 22/09/2021, 10h.
 
@@ -63,7 +69,22 @@ SETEMBRO/2020 A AGOSTO/2021
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"></td>      <td rowspan="1" colspan="3"><p>DESPESAS EXECUTADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DESPESA BRUTA COM PESSOAL (I)</p></td>      <td rowspan="1" colspan="3"><p>298.689.509,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DESPESAS NÃO COMPUTADAS (§ 1º do art. 19 da LRF) (II)</p></td>      <td rowspan="1" colspan="3"><p>34.016.580,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DESPESA LÍQUIDA COM PESSOAL (III)=(I-II)</p></td>      <td rowspan="1" colspan="3"><p>264.672.928,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>RECEITA CORRENTE LÍQUIDA - RCL (IV)</p></td>      <td rowspan="1" colspan="3"><p>938.730.994.036,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>% da DESPESA TOTAL COM PESSOAL DTP sobre a RCL (V)=(III/IV)*100</p></td>      <td rowspan="1" colspan="3"><p>0,028195%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"></td>      <td rowspan="1" colspan="1"><p>% DA RCL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE MÁXIMO \1</p></td>      <td rowspan="1" colspan="4"><p>LRF, art. 20, incisos I, II e III</p></td>      <td rowspan="1" colspan="1"><p>0,038991%</p></td>      <td rowspan="1" colspan="1"><p>366.020.601,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resol CNJ 5/2005</p></td>      <td rowspan="1" colspan="1"><p>Ato decorrente \2:</p></td>      <td rowspan="1" colspan="2"><p>ATO.SEOF.GDGCA.GP Nº 239/2005</p></td>      <td rowspan="1" colspan="1"><p>0,038980%</p></td>      <td rowspan="1" colspan="1"><p>365.917.341,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resol CNJ 26/2006</p></td>      <td rowspan="1" colspan="1"><p>Ato decorrente \2:</p></td>      <td rowspan="1" colspan="2"><p>ATO CONJUNTO TST/CSJT Nº 1/2007</p></td>      <td rowspan="1" colspan="1"><p>0,034312%</p></td>      <td rowspan="1" colspan="1"><p>322.097.378,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resol CNJ 177/2013</p></td>      <td rowspan="1" colspan="1"><p>Ato decorrente \2:</p></td>      <td rowspan="1" colspan="2"><p>ATO CONJUNTO TST/CSJT Nº 30/2013</p></td>      <td rowspan="1" colspan="1"><p>0,034248%</p></td>      <td rowspan="1" colspan="1"><p>321.496.590,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p>Justiça do Trabalho / Ato Conjunto TST.CSJT 12/2015\3</p></td>      <td rowspan="1" colspan="1"><p>0,049215%</p></td>      <td rowspan="1" colspan="1"><p>461.996.458,72</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"></td><td colspan="3">DESPESAS EXECUTADAS</td></tr>
+<tr><td colspan="4">DESPESA BRUTA COM PESSOAL (I)</td><td colspan="3">298.689.509,44</td></tr>
+<tr><td colspan="4">DESPESAS NÃO COMPUTADAS (§ 1º do art. 19 da LRF) (II)</td><td colspan="3">34.016.580,71</td></tr>
+<tr><td colspan="4">DESPESA LÍQUIDA COM PESSOAL (III)=(I-II)</td><td colspan="3">264.672.928,73</td></tr>
+<tr><td colspan="7">APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL</td></tr>
+<tr><td colspan="4">RECEITA CORRENTE LÍQUIDA - RCL (IV)</td><td colspan="3">938.730.994.036,87</td></tr>
+<tr><td colspan="4">% da DESPESA TOTAL COM PESSOAL DTP sobre a RCL (V)=(III/IV)*100</td><td colspan="3">0,028195%</td></tr>
+<tr><td colspan="5"></td><td>% DA RCL</td><td>VALOR</td></tr>
+<tr><td>LIMITE MÁXIMO \1</td><td colspan="4">LRF, art. 20, incisos I, II e III</td><td>0,038991%</td><td>366.020.601,88</td></tr>
+<tr><td></td><td>Resol CNJ 5/2005</td><td>Ato decorrente \2:</td><td colspan="2">ATO.SEOF.GDGCA.GP Nº 239/2005</td><td>0,038980%</td><td>365.917.341,48</td></tr>
+<tr><td></td><td>Resol CNJ 26/2006</td><td>Ato decorrente \2:</td><td colspan="2">ATO CONJUNTO TST/CSJT Nº 1/2007</td><td>0,034312%</td><td>322.097.378,67</td></tr>
+<tr><td></td><td>Resol CNJ 177/2013</td><td>Ato decorrente \2:</td><td colspan="2">ATO CONJUNTO TST/CSJT Nº 30/2013</td><td>0,034248%</td><td>321.496.590,84</td></tr>
+<tr><td></td><td colspan="4">Justiça do Trabalho / Ato Conjunto TST.CSJT 12/2015\3</td><td>0,049215%</td><td>461.996.458,72</td></tr>
+</table>
 
 \\1 Limite máximo da despesa com pessoal do Órgão fixado segundo o critério da LRF (art. 20, § 1º), pelo respectivo Ato do Conselho Nacional da Justiça ou por Ato próprio do Órgão, se for o caso
 

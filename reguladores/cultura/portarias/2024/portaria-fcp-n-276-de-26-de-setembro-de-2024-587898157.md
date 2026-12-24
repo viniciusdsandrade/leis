@@ -21,7 +21,9 @@ O PRESIDENTE SUBSTITUTO DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuiçõe
 
 **Art. 1º** Esta portaria certifica que a comunidade, a seguir identificada, se autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.100067/2024-41:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BUQUEIRÃO DO SALAZAR (Composta pelas comunidades: BUQUEIRÃO DO SALAZAR, MANCAL E PAVOCAL E RUMO)</p></td>      <td rowspan="1" colspan="1"><p>CODÓ</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| BUQUEIRÃO DO SALAZAR (Composta pelas comunidades: BUQUEIRÃO DO SALAZAR, MANCAL E PAVOCAL E RUMO) | CODÓ | MA |
 
 **Art. 2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 21, sob o n.º 3124, às fls. 148.
 

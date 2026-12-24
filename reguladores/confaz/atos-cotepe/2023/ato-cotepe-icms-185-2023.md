@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado do Mato
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO<br> DA VIGÊNCIA DA<br> CONCESSÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA</p> </td> <td> <p>07.903.169/0017-68</p> </td> <td> <p>28.337.553-1</p> </td> <td> <p>ADECOAGRO VALE DO IVINHEMA S/A</p> </td> <td> <p>1º.12.2023</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA</p> </td> <td> <p>07.903.169/0001-09</p> </td> <td> <p>28.338.917-6</p> </td> <td> <p>ADECOAGRO VALE DO IVINHEMA S/A</p> </td> <td> <p>1º.12.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO<br>DA VIGÊNCIA DA<br>CONCESSÃO</td></tr>
+<tr><td>1</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA</td><td>07.903.169/0017-68</td><td>28.337.553-1</td><td>ADECOAGRO VALE DO IVINHEMA S/A</td><td>1º.12.2023</td></tr>
+<tr><td>2</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA</td><td>07.903.169/0001-09</td><td>28.338.917-6</td><td>ADECOAGRO VALE DO IVINHEMA S/A</td><td>1º.12.2023</td></tr>
+</table>
 
 ”.
 

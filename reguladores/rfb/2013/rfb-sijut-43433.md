@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43433/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43433/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43433"
-sha256_texto: "2fae16993ae7f13b349961ca5b03efd7d1c92cef25021e34d5a5a9e0942b39f3"
+sha256_texto: "c57bceb896885f8b957bc0e345ea405b5625189b3334113c06ada1332f78a936"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 99, de 28 de junho de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 39, de 27 de março de 2013, publicado no Diário Oficial da União Nº 61, do dia 1 de abril de 2013, Seção 1, página 53, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE DE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE DE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA  DO  PRODUTO</p>    </td>   </tr>   <tr>    <td>    <p>148.584 </p>    </td>    <td>    <p>12.382 </p>    </td>    <td>    <p>Uísque Johnnie Walker Red Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até    8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>26.532 </p>    </td>    <td>    <p>2.211 </p>    </td>    <td>    <p>Uísque Johnnie Walker Black Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade    entre 8 e 12 anos. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE DE CAIXAS | QUANTIDADE DE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| 148.584 | 12.382 | Uísque Johnnie Walker Red Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 26.532 | 2.211 | Uísque Johnnie Walker Black Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade entre 8 e 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

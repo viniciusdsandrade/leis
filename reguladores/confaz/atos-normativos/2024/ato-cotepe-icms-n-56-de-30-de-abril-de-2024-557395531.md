@@ -29,7 +29,16 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>05.635.291/0003-70</p></td>      <td rowspan="1" colspan="1"><p>11.137.814</p></td>      <td rowspan="1" colspan="1"><p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>05.635.291/0005-31</p></td>      <td rowspan="1" colspan="1"><p>77.566.449</p></td>      <td rowspan="1" colspan="1"><p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>05.635.291/0010-07</p></td>      <td rowspan="1" colspan="1"><p>79.474.665</p></td>      <td rowspan="1" colspan="1"><p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>05.635.291/0008-84</p></td>      <td rowspan="1" colspan="1"><p>77.174.338</p></td>      <td rowspan="1" colspan="1"><p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>05.635.291/0013-41</p></td>      <td rowspan="1" colspan="1"><p>86.581.957</p></td>      <td rowspan="1" colspan="1"><p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>55</td><td>RJ</td><td>05.635.291/0003-70</td><td>11.137.814</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>56</td><td>RJ</td><td>05.635.291/0005-31</td><td>77.566.449</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>57</td><td>RJ</td><td>05.635.291/0010-07</td><td>79.474.665</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>58</td><td>RJ</td><td>05.635.291/0008-84</td><td>77.174.338</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>59</td><td>RJ</td><td>05.635.291/0013-41</td><td>86.581.957</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+</table>
 
 ";
 

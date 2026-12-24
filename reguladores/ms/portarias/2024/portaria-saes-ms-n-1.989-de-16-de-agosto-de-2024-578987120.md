@@ -41,11 +41,27 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 02 AM 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Oculistas Associados de Manaus Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.424.552/0001-88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2018330</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Sete de Setembro, nº 1.639, Bairro: Centro. Manaus/AM. CEP: 69020-120</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 02 AM 02
+
+I - denominação: Oculistas Associados de Manaus Ltda
+
+II - CNPJ: 04.424.552/0001-88
+
+III - CNES: 2018330
+
+IV - endereço: Avenida Sete de Setembro, nº 1.639, Bairro: Centro. Manaus/AM. CEP: 69020-120
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 TO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto de Olhos de Palmas LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 37.377.041/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6187226</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: : Avenida Teotonio Segurado, Quadra 402 Sul Conjunto 01 Lote 02, S/N, Bairro: Centro, Palmas/TO, CEP: 77.021- 622.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 TO 02
+
+I - denominação: Instituto de Olhos de Palmas LTDA
+
+II - CNPJ: 37.377.041/0001-01
+
+III - CNES: 6187226
+
+IV - endereço: : Avenida Teotonio Segurado, Quadra 402 Sul Conjunto 01 Lote 02, S/N, Bairro: Centro, Palmas/TO, CEP: 77.021- 622.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -53,15 +69,43 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 AM 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jacob Moyses Cohen, oftalmologista, CRM 611-AM;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcos Jacob Cohen, oftalmologista, CRM 6212-AM;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Sabrina Veloso Avi Cohen, oftalmologista, CRM 6003-AM.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 AM 03
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 13 AM 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Cláudio do Carmo Chaves, oftalmologista, CRM 610-AM;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Cláudio do Carmo Chaves Filho, oftalmologista, CRM 5271-AM;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cláudia Maria Osório Chaves, oftalmologista, CRM 3617-AM.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Jacob Moyses Cohen, oftalmologista, CRM 611-AM;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 AM 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcos Jacob Cohen, oftalmologista, CRM 6212-AM;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Sabrina Veloso Avi Cohen, oftalmologista, CRM 6003-AM;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Jacob Moyses Cohen, oftalmologista, CRM 611-AM.</p></td>     </tr>    </tbody>   </table>
+II - membro: Marcos Jacob Cohen, oftalmologista, CRM 6212-AM;
+
+III - membro: Sabrina Veloso Avi Cohen, oftalmologista, CRM 6003-AM.
+
+Nº do SNT: 1 11 13 AM 01
+
+I - responsável técnico: Cláudio do Carmo Chaves, oftalmologista, CRM 610-AM;
+
+II - membro: Cláudio do Carmo Chaves Filho, oftalmologista, CRM 5271-AM;
+
+III - membro: Cláudia Maria Osório Chaves, oftalmologista, CRM 3617-AM.
+
+Nº do SNT: 1 11 15 AM 01
+
+I - responsável técnico: Marcos Jacob Cohen, oftalmologista, CRM 6212-AM;
+
+II - membro: Sabrina Veloso Avi Cohen, oftalmologista, CRM 6003-AM;
+
+III - membro: Jacob Moyses Cohen, oftalmologista, CRM 611-AM.
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 TO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Beatriz Dias, oftalmologista, CRM 962 - TO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Gustavo Hermano Lage, oftalmologista, CRM 1466 - TO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Nubia Cristina de Freitas Maia, oftalmologista, CRM 1488 - TO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Millane Vieira Santos, oftalmologista, CRM 6516 - TO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marco Tulio Chater Viegas, oftalmologista, CRM 2407 - TO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 TO 02
+
+I - responsável técnico: Ana Beatriz Dias, oftalmologista, CRM 962 - TO;
+
+II - membro: Gustavo Hermano Lage, oftalmologista, CRM 1466 - TO;
+
+III - membro: Nubia Cristina de Freitas Maia, oftalmologista, CRM 1488 - TO;
+
+IV - membro: Millane Vieira Santos, oftalmologista, CRM 6516 - TO;
+
+V - membro: Marco Tulio Chater Viegas, oftalmologista, CRM 2407 - TO.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 3 (três) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

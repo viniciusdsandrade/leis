@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73819"
-sha256_texto: "4ce922627ecc77b0bfd6080c1c60777d2b02c514ef28557297b516da4f96e0a8"
+sha256_texto: "ceb96c851b6bf07198267a7ebe750db7f86b2422740e83582b07ad025ceec76d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Codac nº 13, de 12 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ O código de receita 4863, constante do item 22 do Anexo Único do 
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Item</p>  		</td>  		<td>  			<p>Código  			de Receita (Darf)   			</p>  		</td>  		<td>  			<p>Especificação  			da Receita   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22</p>  		</td>  		<td>  			<p>4863</p>  		</td>  		<td>  			<p>Contribuição  			Previdenciária sobre a Comercialização da  			Produção Rural - Lançamento de Ofício</p>  		</td>  	</tr>  </table>
+| Item | Código de Receita (Darf) | Especificação da Receita |
+| --- | --- | --- |
+| 22 | 4863 | Contribuição Previdenciária sobre a Comercialização da Produção Rural - Lançamento de Ofício |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

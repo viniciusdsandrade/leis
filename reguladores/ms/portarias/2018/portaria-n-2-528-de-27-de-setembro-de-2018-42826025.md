@@ -29,11 +29,17 @@ Considerando a solicitação do respectivo Estado, resolve:
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Terapia Intensiva Coronariana (UCO), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 14.515</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2755483</p></td><td><p>Clínica Dom Rodrigo Ltda - João Pessoa/PB</p></td><td><p></p></td></tr><tr><td><p>26.08 - UCO</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS 14.515 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2755483 | Clínica Dom Rodrigo Ltda - João Pessoa/PB |  |
+| 26.08 - UCO |  | 10 |
 
 **Art. 2º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2755483</p></td><td><p>Clínica Dom Rodrigo Ltda - João Pessoa/PB</p></td><td><p></p></td></tr><tr><td><p>26.01</p></td><td><p></p></td><td><p>5</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2755483 | Clínica Dom Rodrigo Ltda - João Pessoa/PB |  |
+| 26.01 |  | 5 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

@@ -25,6 +25,13 @@ BEMATECH - Identificação eletrônica de arquivos do eECFc
 
 **Nº 67 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso de suas atribuições que lhe sãoconferidas pelo inciso IX, do art. 5º do Regimento desse Conselho e emconformidade com o disposto no inciso I do art. 3º do Ato COTEPE/ICMS nº 10/09 ,de 19de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca BEMATECH, fabricados pela Bematech S/A, CNPJ nº82.373.077/0001-71, ficando cancelado o Despachonº 389 , de 21 de junho de 2010 :
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      Bematech.dll     </p>    </td>    <td>     <p>      27/10/2010     </p>    </td>    <td>     <p>      01EA93F27FA014DC23AE1160FFDB8E0E     </p>    </td>   </tr><tr><td>     <p>      BemaMFD2.dll     </p>    </td>    <td>     <p>      26/01/2011     </p>    </td>    <td>     <p>      2F53EAC58CF3029A7D41B136FF2BB032     </p>    </td>   </tr><tr><td>     <p>      BemaFI32.dll     </p>    </td>    <td>     <p>      23/12/2010     </p>    </td>    <td>     <p>      E891CD33369AF71645D48F466A848E7F     </p>    </td>   </tr><tr><td>     <p>      BemaMFD.dll     </p>    </td>    <td>     <p>      23/02/2011     </p>    </td>    <td>     <p>      0AC47548B76D3FC7143BE8867A3A2790     </p>    </td>   </tr><tr><td>     <p>      BemaMFD2_MP4000THFI.dll     </p>    </td>    <td>     <p>      26/01/2011     </p>    </td>    <td>     <p>      2F53EAC58CF3029A7D41B136FF2BB032     </p>    </td>   </tr><tr><td>     <p>      leitmf.exe     </p>    </td>    <td>     <p>      17/06/2008     </p>    </td>    <td>     <p>      A4A6EB32B07E8F57BA6660FA5C1175A4     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| Bematech.dll | 27/10/2010 | 01EA93F27FA014DC23AE1160FFDB8E0E |
+| BemaMFD2.dll | 26/01/2011 | 2F53EAC58CF3029A7D41B136FF2BB032 |
+| BemaFI32.dll | 23/12/2010 | E891CD33369AF71645D48F466A848E7F |
+| BemaMFD.dll | 23/02/2011 | 0AC47548B76D3FC7143BE8867A3A2790 |
+| BemaMFD2\_MP4000THFI.dll | 26/01/2011 | 2F53EAC58CF3029A7D41B136FF2BB032 |
+| leitmf.exe | 17/06/2008 | A4A6EB32B07E8F57BA6660FA5C1175A4 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

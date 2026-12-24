@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51276/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51276/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51276"
-sha256_texto: "e02f08f0b7a620e0a4f6bf44441ccf0d6285f8b6d0ec165c7ff37500909c982a"
+sha256_texto: "864180cecc5e7723865ed0655920cf8e3e01c247bb3b182dcda55a3e2efe8a6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/REC nº 1, de 2 de abril de 2014
@@ -25,7 +25,9 @@ A Inspetor-Chefe da Receita Federal do Brasil no Recife, no uso da competência 
 
 INCLUIR no Registro de Ajudante de Despachantes Aduaneiros a pessoa física:
 
-<table>   <tr>    <td>    <p> INSCRIÇÃO    Nº</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO Nº</p>    </td>   </tr>   <tr>    <td>    <p>4A.0.592</p>    </td>    <td>    <p>Alessandra Gonçalves Cardozo</p>    </td>    <td>    <p>051.270.374-40</p>    </td>    <td>    <p>10480.721044/2014-89</p>    </td>   </tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4A.0.592 | Alessandra Gonçalves Cardozo | 051.270.374-40 | 10480.721044/2014-89 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

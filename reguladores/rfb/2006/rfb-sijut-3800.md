@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3800/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3800/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3800"
-sha256_texto: "bbb3fec343cab653b82ae3e9b15bc5fe030ba175246102ddf5a49023bd4e34f1"
+sha256_texto: "aad058be67f1a49e138e78ebacf4125c34f9c5bea169956207a14d5e6c7c4329"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 15, de 15 de março de 2006
@@ -29,7 +29,17 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO.
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-R Lennon Vermelho 20/04/2005 III-R Lennon Azul 20/04/2005 III-R Lennon Prata 20/04/2005 Especial (Exportação) Hummer KS Full Flavor 20/04/2005 Especial (Exportação) Hummer SKS Full Flavor 20/04/2005 Especial (Exportação) Hummer KS Menthol 20/04/2005 Especial (Exportação) Hummer SKS Menthol 20/04/2005 Especial (Exportação) Hummer KS Mild 20/04/2005 Especial (Exportação) Hummer SKS Mild 20/04/2005
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL </p>       </td>    <td>    <p>MARCA    COMERCIAL </p>      </td>    <td>    <p>VERSÃO </p>      </td>    <td>     <p>VIGÊNCIA </p>      </td>    </tr>   <tr>    <td>    <p>III-R </p>      </td>    <td>     <p>Lennon </p>      </td>    <td>    <p>Vermelho </p>      </td>    <td>    <p>20/04/2005 </p>       </td>    </tr>   <tr>    <td>    <p>III-R </p>      </td>    <td>    <p>Lennon </p>       </td>    <td>    <p>Azul </p>      </td>    <td>    <p>20/04/2005    </p>      </td>    </tr>    <tr>    <td>    <p>III-R </p>      </td>    <td>    <p>Lennon </p>      </td>    <td>     <p>Prata </p>      </td>    <td>    <p>20/04/2005 </p>      </td>    </tr>   <tr>    <td>     <p>Especial    (Exportação) </p>      </td>    <td>    <p>Hummer </p>      </td>    <td>    <p>KS Full Flavor </p>       </td>    <td>    <p>20/04/2005    </p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>       </td>    <td>    <p>Hummer </p>      </td>    <td>    <p>SKS Full Flavor </p>      </td>    <td>     <p>20/04/2005    </p>      </td>    </tr>   <tr>    <td>    <p>Especial (Exportação) </p>      </td>    <td>     <p>Hummer </p>      </td>    <td>    <p>KS Menthol </p>      </td>    <td>    <p>20/04/2005 </p>       </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>      </td>    <td>    <p>Hummer </p>       </td>    <td>    <p>SKS Menthol </p>      </td>    <td>    <p>20/04/2005    </p>      </td>    </tr>    <tr>    <td>    <p>Especial (Exportação) </p>      </td>    <td>    <p>Hummer </p>      </td>    <td>     <p>KS Mild </p>      </td>    <td>    <p>20/04/2005 </p>      </td>    </tr>   <tr>    <td>     <p>Especial    (Exportação) </p>      </td>    <td>    <p>Hummer </p>      </td>    <td>    <p>SKS Mild </p>       </td>    <td>    <p>20/04/2005    </p>           </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | Lennon | Vermelho | 20/04/2005 |
+| III-R | Lennon | Azul | 20/04/2005 |
+| III-R | Lennon | Prata | 20/04/2005 |
+| Especial (Exportação) | Hummer | KS Full Flavor | 20/04/2005 |
+| Especial (Exportação) | Hummer | SKS Full Flavor | 20/04/2005 |
+| Especial (Exportação) | Hummer | KS Menthol | 20/04/2005 |
+| Especial (Exportação) | Hummer | SKS Menthol | 20/04/2005 |
+| Especial (Exportação) | Hummer | KS Mild | 20/04/2005 |
+| Especial (Exportação) | Hummer | SKS Mild | 20/04/2005 |
 
 **Art. 2º** Os enquadramentos a que se refere o art. 1º foram comunicados à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544,de 2002.
 

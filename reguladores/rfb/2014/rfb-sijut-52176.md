@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52176"
-sha256_texto: "8d98bddbb1b0f5f887d644b4bb96e0fa9ec40cb57cdc1a599dc30b850dcd133a"
+sha256_texto: "f976cc36a96882b51dda8a93b4a0538aae87b949820e884c529f5186f442e578"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 69, de 17 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>AUTO CENTER CAVALO DE TROIA LTDA. EPP</p>    </td>    <td>    <p>03.170.200/0001-80</p>    </td>    <td>    <p>19515.722591/2013-21</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| AUTO CENTER CAVALO DE TROIA LTDA. EPP | 03.170.200/0001-80 | 19515.722591/2013-21 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 9, de 14 de fevereiro de 2014, publicado no DOU nº 38, de 24 de fevereiro de 2014, pág. 104, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

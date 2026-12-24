@@ -51,4 +51,73 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Estado / Municípios</p></td><td><p>Valor Anual</p></td><td><p>Valor Mensal</p></td></tr><tr><td><p>310000</p></td><td><p>SES Minas Gerais</p></td><td><p>2.703.421,00</p></td><td><p>225.285,08</p></td></tr><tr><td><p>310090</p></td><td><p>Águas Formosas</p></td><td><p>64.006,54</p></td><td><p>5.333,88</p></td></tr><tr><td><p>310150</p></td><td><p>Além Paraíba</p></td><td><p>63.544,86</p></td><td><p>5.295,41</p></td></tr><tr><td><p>310160</p></td><td><p>Alfenas</p></td><td><p>136.276,35</p></td><td><p>11.356,36</p></td></tr><tr><td><p>310260</p></td><td><p>Andradas</p></td><td><p>93.344,53</p></td><td><p>7.778,71</p></td></tr><tr><td><p>310340</p></td><td><p>Araçuaí</p></td><td><p>71.263,57</p></td><td><p>5.938,63</p></td></tr><tr><td><p>310350</p></td><td><p>Araguari</p></td><td><p>142.503,30</p></td><td><p>11.875,27</p></td></tr><tr><td><p>310400</p></td><td><p>Araxá</p></td><td><p>102.699,82</p></td><td><p>8.558,32</p></td></tr><tr><td><p>310560</p></td><td><p>Barbacena</p></td><td><p>132.264,78</p></td><td><p>11.022,06</p></td></tr><tr><td><p>310620</p></td><td><p>Belo Horizonte</p></td><td><p>3.414.988,84</p></td><td><p>284.582,40</p></td></tr><tr><td><p>310670</p></td><td><p>Betim</p></td><td><p>302.541,84</p></td><td><p>25.211,82</p></td></tr><tr><td><p>311330</p></td><td><p>Carangola</p></td><td><p>77.791,07</p></td><td><p>6.482,59</p></td></tr><tr><td><p>311340</p></td><td><p>Caratinga</p></td><td><p>50.618,70</p></td><td><p>4.218,23</p></td></tr><tr><td><p>311830</p></td><td><p>Conselheiro Lafaiete</p></td><td><p>153.243,95</p></td><td><p>12.770,33</p></td></tr><tr><td><p>311860</p></td><td><p>Contagem</p></td><td><p>387.633,10</p></td><td><p>32.302,76</p></td></tr><tr><td><p>311940</p></td><td><p>Coronel Fabriciano</p></td><td><p>118.112,43</p></td><td><p>9.842,70</p></td></tr><tr><td><p>312160</p></td><td><p>Diamantina</p></td><td><p>124.340,91</p></td><td><p>10.361,74</p></td></tr><tr><td><p>312230</p></td><td><p>Divinópolis</p></td><td><p>325.936,90</p></td><td><p>27.161,41</p></td></tr><tr><td><p>312510</p></td><td><p>Extrema</p></td><td><p>101.751,77</p></td><td><p>8.479,31</p></td></tr><tr><td><p>312710</p></td><td><p>Frutal</p></td><td><p>121.451,34</p></td><td><p>10.120,95</p></td></tr><tr><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>150.501,10</p></td><td><p>12.541,76</p></td></tr><tr><td><p>312980</p></td><td><p>Ibirité</p></td><td><p>109.615,39</p></td><td><p>9.134,62</p></td></tr><tr><td><p>313130</p></td><td><p>Ipatinga</p></td><td><p>286.317,03</p></td><td><p>23.859,75</p></td></tr><tr><td><p>313170</p></td><td><p>Itabira</p></td><td><p>103.226,10</p></td><td><p>8.602,17</p></td></tr><tr><td><p>313190</p></td><td><p>Itabirito</p></td><td><p>59.813,94</p></td><td><p>4.984,50</p></td></tr><tr><td><p>313240</p></td><td><p>Itajubá</p></td><td><p>125.667,81</p></td><td><p>10.472,32</p></td></tr><tr><td><p>313330</p></td><td><p>Itaobim</p></td><td><p>64.583,31</p></td><td><p>5.381,94</p></td></tr><tr><td><p>313380</p></td><td><p>Itaúna</p></td><td><p>52.457,13</p></td><td><p>4.371,43</p></td></tr><tr><td><p>313420</p></td><td><p>Ituiutaba</p></td><td><p>147.365,99</p></td><td><p>12.280,50</p></td></tr><tr><td><p>313510</p></td><td><p>Janaúba</p></td><td><p>66.734,98</p></td><td><p>5.561,25</p></td></tr><tr><td><p>313620</p></td><td><p>João Monlevade</p></td><td><p>87.490,02</p></td><td><p>7.290,84</p></td></tr><tr><td><p>313670</p></td><td><p>Juiz de Fora</p></td><td><p>838.373,57</p></td><td><p>69.864,46</p></td></tr><tr><td><p>313820</p></td><td><p>Lavras</p></td><td><p>128.037,84</p></td><td><p>10.669,82</p></td></tr><tr><td><p>313940</p></td><td><p>Manhuaçu</p></td><td><p>148.232,18</p></td><td><p>12.352,68</p></td></tr><tr><td><p>313960</p></td><td><p>Mantena</p></td><td><p>50.106,06</p></td><td><p>4.175,51</p></td></tr><tr><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>292.179,14</p></td><td><p>24.348,26</p></td></tr><tr><td><p>314390</p></td><td><p>Muriaé</p></td><td><p>141.915,16</p></td><td><p>11.826,26</p></td></tr><tr><td><p>314480</p></td><td><p>Nova Lima</p></td><td><p>99.444,47</p></td><td><p>8.287,04</p></td></tr><tr><td><p>314610</p></td><td><p>Ouro Preto</p></td><td><p>75.141,26</p></td><td><p>6.261,77</p></td></tr><tr><td><p>314730</p></td><td><p>Paraisópolis</p></td><td><p>94.429,34</p></td><td><p>7.869,11</p></td></tr><tr><td><p>314790</p></td><td><p>Passos</p></td><td><p>129.525,70</p></td><td><p>10.793,81</p></td></tr><tr><td><p>314800</p></td><td><p>Patos de Minas</p></td><td><p>215.798,38</p></td><td><p>17.983,20</p></td></tr><tr><td><p>314810</p></td><td><p>Patrocínio</p></td><td><p>50.618,70</p></td><td><p>4.218,23</p></td></tr><tr><td><p>315120</p></td><td><p>Pirapora</p></td><td><p>91.247,03</p></td><td><p>7.603,92</p></td></tr><tr><td><p>315180</p></td><td><p>Poços de Caldas</p></td><td><p>154.666,48</p></td><td><p>12.888,87</p></td></tr><tr><td><p>315210</p></td><td><p>Ponte Nova</p></td><td><p>114.375,90</p></td><td><p>9.531,33</p></td></tr><tr><td><p>315250</p></td><td><p>Pouso Alegre</p></td><td><p>151.657,67</p></td><td><p>12.638,14</p></td></tr><tr><td><p>315460</p></td><td><p>Ribeirão das Neves</p></td><td><p>130.531,70</p></td><td><p>10.877,64</p></td></tr><tr><td><p>315670</p></td><td><p>Sabará</p></td><td><p>111.846,93</p></td><td><p>9.320,58</p></td></tr><tr><td><p>315780</p></td><td><p>Santa Luzia</p></td><td><p>109.947,41</p></td><td><p>9.162,28</p></td></tr><tr><td><p>315960</p></td><td><p>Santa Rita do Sapucaí</p></td><td><p>91.568,88</p></td><td><p>7.630,74</p></td></tr><tr><td><p>316070</p></td><td><p>Santos Dumont</p></td><td><p>71.705,33</p></td><td><p>5.975,44</p></td></tr><tr><td><p>316250</p></td><td><p>São João Del Rei</p></td><td><p>121.193,42</p></td><td><p>10.099,45</p></td></tr><tr><td><p>316370</p></td><td><p>São Lourenço</p></td><td><p>120.521,73</p></td><td><p>10.043,48</p></td></tr><tr><td><p>316470</p></td><td><p>São Sebastião do Paraíso</p></td><td><p>121.989,27</p></td><td><p>10.165,77</p></td></tr><tr><td><p>316720</p></td><td><p>Sete Lagoas</p></td><td><p>225.297,89</p></td><td><p>18.774,82</p></td></tr><tr><td><p>316860</p></td><td><p>Teófilo Otoni</p></td><td><p>167.086,19</p></td><td><p>13.923,85</p></td></tr><tr><td><p>316870</p></td><td><p>Timóteo</p></td><td><p>104.456,00</p></td><td><p>8.704,67</p></td></tr><tr><td><p>316930</p></td><td><p>Três Corações</p></td><td><p>113.141,44</p></td><td><p>9.428,45</p></td></tr><tr><td><p>316940</p></td><td><p>Três Pontas</p></td><td><p>122.441,79</p></td><td><p>10.203,48</p></td></tr><tr><td><p>316990</p></td><td><p>Ubá</p></td><td><p>58.138,94</p></td><td><p>4.844,91</p></td></tr><tr><td><p>317010</p></td><td><p>Uberaba</p></td><td><p>329.024,02</p></td><td><p>27.418,67</p></td></tr><tr><td><p>317020</p></td><td><p>Uberlândia</p></td><td><p>819.128,15</p></td><td><p>68.260,68</p></td></tr><tr><td><p>317040</p></td><td><p>Unaí</p></td><td><p>101.925,43</p></td><td><p>8.493,79</p></td></tr><tr><td><p>317070</p></td><td><p>Varginha</p></td><td><p>127.254,84</p></td><td><p>10.604,57</p></td></tr><tr><td><p>317120</p></td><td><p>Vespasiano</p></td><td><p>131.076,81</p></td><td><p>10.923,07</p></td></tr><tr><td><p>317130</p></td><td><p>Viçosa</p></td><td><p>107.887,54</p></td><td><p>8.990,63</p></td></tr><tr><td><p>Total</p></td><td><p>16.003.421,00</p></td><td><p>1.333.618,42</p></td></tr></table>
+| IBGE | Estado / Municípios | Valor Anual | Valor Mensal |
+| --- | --- | --- | --- |
+| 310000 | SES Minas Gerais | 2.703.421,00 | 225.285,08 |
+| 310090 | Águas Formosas | 64.006,54 | 5.333,88 |
+| 310150 | Além Paraíba | 63.544,86 | 5.295,41 |
+| 310160 | Alfenas | 136.276,35 | 11.356,36 |
+| 310260 | Andradas | 93.344,53 | 7.778,71 |
+| 310340 | Araçuaí | 71.263,57 | 5.938,63 |
+| 310350 | Araguari | 142.503,30 | 11.875,27 |
+| 310400 | Araxá | 102.699,82 | 8.558,32 |
+| 310560 | Barbacena | 132.264,78 | 11.022,06 |
+| 310620 | Belo Horizonte | 3.414.988,84 | 284.582,40 |
+| 310670 | Betim | 302.541,84 | 25.211,82 |
+| 311330 | Carangola | 77.791,07 | 6.482,59 |
+| 311340 | Caratinga | 50.618,70 | 4.218,23 |
+| 311830 | Conselheiro Lafaiete | 153.243,95 | 12.770,33 |
+| 311860 | Contagem | 387.633,10 | 32.302,76 |
+| 311940 | Coronel Fabriciano | 118.112,43 | 9.842,70 |
+| 312160 | Diamantina | 124.340,91 | 10.361,74 |
+| 312230 | Divinópolis | 325.936,90 | 27.161,41 |
+| 312510 | Extrema | 101.751,77 | 8.479,31 |
+| 312710 | Frutal | 121.451,34 | 10.120,95 |
+| 312770 | Governador Valadares | 150.501,10 | 12.541,76 |
+| 312980 | Ibirité | 109.615,39 | 9.134,62 |
+| 313130 | Ipatinga | 286.317,03 | 23.859,75 |
+| 313170 | Itabira | 103.226,10 | 8.602,17 |
+| 313190 | Itabirito | 59.813,94 | 4.984,50 |
+| 313240 | Itajubá | 125.667,81 | 10.472,32 |
+| 313330 | Itaobim | 64.583,31 | 5.381,94 |
+| 313380 | Itaúna | 52.457,13 | 4.371,43 |
+| 313420 | Ituiutaba | 147.365,99 | 12.280,50 |
+| 313510 | Janaúba | 66.734,98 | 5.561,25 |
+| 313620 | João Monlevade | 87.490,02 | 7.290,84 |
+| 313670 | Juiz de Fora | 838.373,57 | 69.864,46 |
+| 313820 | Lavras | 128.037,84 | 10.669,82 |
+| 313940 | Manhuaçu | 148.232,18 | 12.352,68 |
+| 313960 | Mantena | 50.106,06 | 4.175,51 |
+| 314330 | Montes Claros | 292.179,14 | 24.348,26 |
+| 314390 | Muriaé | 141.915,16 | 11.826,26 |
+| 314480 | Nova Lima | 99.444,47 | 8.287,04 |
+| 314610 | Ouro Preto | 75.141,26 | 6.261,77 |
+| 314730 | Paraisópolis | 94.429,34 | 7.869,11 |
+| 314790 | Passos | 129.525,70 | 10.793,81 |
+| 314800 | Patos de Minas | 215.798,38 | 17.983,20 |
+| 314810 | Patrocínio | 50.618,70 | 4.218,23 |
+| 315120 | Pirapora | 91.247,03 | 7.603,92 |
+| 315180 | Poços de Caldas | 154.666,48 | 12.888,87 |
+| 315210 | Ponte Nova | 114.375,90 | 9.531,33 |
+| 315250 | Pouso Alegre | 151.657,67 | 12.638,14 |
+| 315460 | Ribeirão das Neves | 130.531,70 | 10.877,64 |
+| 315670 | Sabará | 111.846,93 | 9.320,58 |
+| 315780 | Santa Luzia | 109.947,41 | 9.162,28 |
+| 315960 | Santa Rita do Sapucaí | 91.568,88 | 7.630,74 |
+| 316070 | Santos Dumont | 71.705,33 | 5.975,44 |
+| 316250 | São João Del Rei | 121.193,42 | 10.099,45 |
+| 316370 | São Lourenço | 120.521,73 | 10.043,48 |
+| 316470 | São Sebastião do Paraíso | 121.989,27 | 10.165,77 |
+| 316720 | Sete Lagoas | 225.297,89 | 18.774,82 |
+| 316860 | Teófilo Otoni | 167.086,19 | 13.923,85 |
+| 316870 | Timóteo | 104.456,00 | 8.704,67 |
+| 316930 | Três Corações | 113.141,44 | 9.428,45 |
+| 316940 | Três Pontas | 122.441,79 | 10.203,48 |
+| 316990 | Ubá | 58.138,94 | 4.844,91 |
+| 317010 | Uberaba | 329.024,02 | 27.418,67 |
+| 317020 | Uberlândia | 819.128,15 | 68.260,68 |
+| 317040 | Unaí | 101.925,43 | 8.493,79 |
+| 317070 | Varginha | 127.254,84 | 10.604,57 |
+| 317120 | Vespasiano | 131.076,81 | 10.923,07 |
+| 317130 | Viçosa | 107.887,54 | 8.990,63 |
+| Total | 16.003.421,00 | 1.333.618,42 |  |

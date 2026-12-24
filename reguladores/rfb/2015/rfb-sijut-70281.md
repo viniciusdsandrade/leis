@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70281/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70281/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70281"
-sha256_texto: "7a4b098a2d832a45db408d3aa5203fe68e369efcc46832f56346033cd9800819"
+sha256_texto: "f9eb19f85b06708b9000ca0b2d7d4ce8404f878ae76d2a80e9661c2887c4c9f3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 39, de 9 de dezembro de 2015
@@ -35,4 +35,6 @@ ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRADAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>21.392.652/0001-99</p>  			</td>  			<td>  				<p>KOSIMENKO  				VODKA</p>  			</td>  			<td>  				<p>De  				671 ml a 1000 ml</p>  			</td>  			<td>  				<p>2208.60.00</p>  			</td>  			<td>  				<p>S</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRADAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 21.392.652/0001-99 | KOSIMENKO VODKA | De 671 ml a 1000 ml | 2208.60.00 | S |

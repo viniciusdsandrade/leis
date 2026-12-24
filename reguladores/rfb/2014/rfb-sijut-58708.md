@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58708/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58708"
-sha256_texto: "89f00f3d3175007deb47cd1236d23199bcb0859a01220b8e6b6b901968a13ea1"
+sha256_texto: "a5be47f3413d096edb0b596f3cd44a4bc860226215ccd89baa818439e347a4d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 130, de 27 de novembro de 2014
@@ -25,7 +25,17 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM UBERABA (MG), no uso de suas 
 
 1\. BAIXADA de ofício, por inexistência de fato, a pessoa jurídica abaixo identificada, com base no art. 27, inciso II, e art. 29 da IN RFB nº 1.470, de 30/05/2014, publicada no Diário Oficial da União em 03/06/2014, conforme apurado no processo administrativo mencionado.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica: BOAIAVES COMERCIO E INDUSTRIA DE CARNES LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			08.880.500/0001-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:  			Av. Leopoldino de Oliveira nº 4.113, sala 332   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEP:  			38010-000 – Uberaba/MG</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos  			a partir de 16/07/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			administrativo nº 10972-720045/2014-74</p>  		</td>  	</tr>  </table>
+Pessoa Jurídica: BOAIAVES COMERCIO E INDUSTRIA DE CARNES LTDA
+
+CNPJ: 08.880.500/0001-77
+
+Endereço: Av. Leopoldino de Oliveira nº 4.113, sala 332
+
+CEP: 38010-000 – Uberaba/MG
+
+Efeitos a partir de 16/07/2014
+
+Processo administrativo nº 10972-720045/2014-74
 
 2\. O contribuinte será considerado cientificado da baixa aqui referida na data da publicação deste Ato no Diário Oficial da União.
 

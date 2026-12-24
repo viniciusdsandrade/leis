@@ -23,7 +23,17 @@ REFORMULAÇÃO ORÇAMENTÁRIA SINTÉTICA EXERCÍCIO DE 2019 (EM REAIS)
 
 Resolução CRCMG n.º 418, de 22/11/2019 (disponível no portal www.crcmg.org.br)
 
-<table><tr></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td></td><td><p>31.218.856,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>12.995.154,00</p></td><td></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>11.169.154,00</p></td><td></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>361.400,00</p></td><td></td></tr><tr><td><p>6.3.1.5</p></td><td><p>Transferências</p></td><td><p>220.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>6.385.620,00</p></td><td></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p> 87.528,00 </p></td><td></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td></td><td><p>1.412.144,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p> 1.412.144,00 </p></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td></td><td><p>32.631.000,00</p></td></tr></table>
+| 6.3.1 | DESPESAS CORRENTES |  | 31.218.856,00 |
+| --- | --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 12.995.154,00 |  |
+| 6.3.1.3 | Uso de Bens e Serviços | 11.169.154,00 |  |
+| 6.3.1.4 | Financeiras | 361.400,00 |  |
+| 6.3.1.5 | Transferências | 220.000,00 |  |
+| 6.3.1.6 | Tributárias e Contributivas | 6.385.620,00 |  |
+| 6.3.1.9 | Outras Despesas Correntes | 87.528,00 |  |
+| 6.3.2 | DESPESAS DE CAPITAL |  | 1.412.144,00 |
+| 6.3.2.1 | Investimentos | 1.412.144,00 |  |
+|  | TOTAL |  | 32.631.000,00 |
 
 Recursos Utilizados: Anulações parciais e/ou totais de diversas rubricas de despesas............................. R$ 696.000,00
 

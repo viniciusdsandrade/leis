@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 CE 01</p></td></tr><tr><td><p>II - membro: Pedro Veras Franco, oftalmologista, CRM 14705.</p></td></tr></table>
+I - Nº do SNT 1 11 16 CE 01
+
+II - membro: Pedro Veras Franco, oftalmologista, CRM 14705.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 918/SAS/MS, de 21 de junho de 2018, publicada no Diário Oficial da União nº 128, de 5 de julho de 2018, Seção 1, páginas 64 e 65 o membro a seguir:
 
@@ -43,7 +45,9 @@ CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 18 MG 08</p></td></tr><tr><td><p>II - membro: Adson Patrick Vieira Carvalho, cardiologista, CRM 57997.</p></td></tr></table>
+I - Nº do SNT 1 03 18 MG 08
+
+II - membro: Adson Patrick Vieira Carvalho, cardiologista, CRM 57997.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

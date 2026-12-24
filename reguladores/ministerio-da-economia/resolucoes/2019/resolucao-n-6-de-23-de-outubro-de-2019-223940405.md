@@ -23,7 +23,9 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 Art. 1oFica alterada para dois por cento, por um período de cento e oitenta dias, a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul - NCM, conforme quota discriminada na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>2903.15.00</p></td><td><p>Dicloreto de etileno (ISO) (1,2-dicloroetano)</p></td><td><p>400.000 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 2903.15.00 | Dicloreto de etileno (ISO) (1,2-dicloroetano) | 400.000 toneladas |
 
 Art. 2oA alíquota correspondente ao código acima, da Nomenclatura Comum do Mercosul - NCM, fica assinalada com o sinal gráfico \*\*, enquanto vigorar a referida redução tarifária.
 

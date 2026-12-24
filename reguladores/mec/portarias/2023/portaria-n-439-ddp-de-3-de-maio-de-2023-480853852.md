@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Robert Filipe dos Passos</p></td>      <td rowspan="1" colspan="1"><p>9,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Heloísa Petry</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ana Cláudia Monzon Zampoli</p></td>      <td rowspan="1" colspan="1"><p>7,72</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Robert Filipe dos Passos | 9,50 |
+| 2º | Heloísa Petry | 8,51 |
+| 3º | Ana Cláudia Monzon Zampoli | 7,72 |
 
 CARLA CERDOTE DA SILVA

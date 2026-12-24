@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica incluído no Anexo IV da Resolução Gecex nº 272, de 19 de novembro de 2021, o produto conforme informações a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº EX</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA (%)</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUOTA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE QUOTA</p></td>      <td rowspan="1" colspan="1"><p>ENQUADRAMENTO ANEXO RES. GMC 49/19</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DA VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>TÉRMINO DA VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2921.51.33</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>N-(1,3-Dimetilbutil)-N'-fenil-<em>p-</em>fenilenodiamina</p></td>      <td rowspan="1" colspan="1"><p>10.440</p></td>      <td rowspan="1" colspan="1"><p>toneladas</p></td>      <td rowspan="1" colspan="1"><p>Art. 2º Inciso 1</p></td>      <td rowspan="1" colspan="1"><p>19/05/2022</p></td>      <td rowspan="1" colspan="1"><p>18/05/2023</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº EX | ALÍQUOTA (%) | DESCRIÇÃO | QUOTA | UNIDADE QUOTA | ENQUADRAMENTO ANEXO RES. GMC 49/19 | INÍCIO DA VIGÊNCIA | TÉRMINO DA VIGÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2921.51.33 | - | 0 | N-(1,3-Dimetilbutil)-N'-fenil-*p-*fenilenodiamina | 10.440 | toneladas | Art. 2º Inciso 1 | 19/05/2022 | 18/05/2023 |
 
 **Art. 2º** A Secretaria de Comércio Exterior do Ministério da Economia editará norma complementar visando estabelecer os critérios de alocação da quota mencionada nesta Resolução.
 

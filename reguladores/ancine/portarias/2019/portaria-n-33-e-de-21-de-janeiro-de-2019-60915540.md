@@ -21,7 +21,31 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 Art. 1°-Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "European Film Market", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p><strong>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</strong></p><p><strong>EM EVENTOS INTERNACIONAIS 2019</strong></p><p><strong>EUROPEAN FILM MARKET</strong></p></td></tr><tr><td><p><strong>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</strong></p><p><strong>CONCESSÃO DO APOIO FINANCEIRO</strong></p></td></tr><tr><td><p>1</p></td><td><p>Gullane Entretenimento SA</p></td></tr><tr><td><p>2</p></td><td><p>Ocean Produção de Filmes Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Eder San Júnior Cinematográfica e Arte Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Dezenove Som e Imagens Produções Ltda</p></td></tr><tr><td><p>5</p></td><td><p>Anavilhana Filmes Ltda-ME</p></td></tr><tr><td><p>6</p></td><td><p>Biônica Cinema e TV Ltda- ME</p></td></tr><tr><td><p>7</p></td><td><p>Syndrome Filmes e Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>Sombumbo Filmes Ltda. - ME</p></td></tr><tr><td><p>10</p></td><td><p>Campo Cerrado Produções e Serviços Audiovisuais Ltda</p></td></tr><tr><td><p>11</p></td><td><p>Mendina de Morais Santos Produções Ltda.</p></td></tr><tr><td><p>12</p></td><td><p>Coisa de Cinema - Cinema e Vídeo Ltda - ME</p></td></tr><tr><td><p>13</p></td><td><p>34 FILMES LTDA ME</p></td></tr><tr><td><p>14</p></td><td><p>Carnaval Filmes Ltda.</p></td></tr><tr><td><p>15</p></td><td><p>FM Produções Ltda. EPP</p></td></tr><tr><td><p><strong>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</strong></p><p><strong>CONCESSÃO DO APOIO FINANCEIRO</strong></p></td></tr><tr><td><p>1</p></td><td><p>REC Produtores Associados LTDA</p></td></tr><tr><td><p>2</p></td><td><p>Spray Filmes S.A</p></td></tr><tr><td><p>3</p></td><td><p>Multiverso Filmes Produções Artísticas Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Abrolhos Produções Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>KinoTV Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Simonia dos Santos Queiroz EIRELI ME</p></td></tr><tr><td></td><td></td></tr></table>
+| **PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA**<br>**EM EVENTOS INTERNACIONAIS 2019**<br>**EUROPEAN FILM MARKET** |  |
+| --- | --- |
+| **RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA**<br>**CONCESSÃO DO APOIO FINANCEIRO** |  |
+| 1 | Gullane Entretenimento SA |
+| 2 | Ocean Produção de Filmes Ltda. |
+| 3 | Eder San Júnior Cinematográfica e Arte Ltda. |
+| 4 | Dezenove Som e Imagens Produções Ltda |
+| 5 | Anavilhana Filmes Ltda-ME |
+| 6 | Biônica Cinema e TV Ltda- ME |
+| 7 | Syndrome Filmes e Produções Cinematográficas Ltda. |
+| 8 | Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda. |
+| 9 | Sombumbo Filmes Ltda. - ME |
+| 10 | Campo Cerrado Produções e Serviços Audiovisuais Ltda |
+| 11 | Mendina de Morais Santos Produções Ltda. |
+| 12 | Coisa de Cinema - Cinema e Vídeo Ltda - ME |
+| 13 | 34 FILMES LTDA ME |
+| 14 | Carnaval Filmes Ltda. |
+| 15 | FM Produções Ltda. EPP |
+| **RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA**<br>**CONCESSÃO DO APOIO FINANCEIRO** |  |
+| 1 | REC Produtores Associados LTDA |
+| 2 | Spray Filmes S.A |
+| 3 | Multiverso Filmes Produções Artísticas Ltda. |
+| 4 | Abrolhos Produções Ltda. |
+| 5 | KinoTV Ltda. |
+| 6 | Simonia dos Santos Queiroz EIRELI ME |
 
 Art. 2°-Esta Portaria entra em vigor na data de sua publicação.
 

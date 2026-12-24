@@ -29,4 +29,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>NAZARE</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE NAZARE</p></td><td><p>36000306584202000</p></td><td><p>40310010</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>1030150192E890029</p></td></tr><tr><td><p>CE</p></td><td><p>MAURITI</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE MAURITI</p></td><td><p>36000308124202000</p></td><td><p>24410023</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>1030150192E890023</p></td></tr><tr><td><p>CE</p></td><td><p>TARRAFAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000293059202000</p></td><td><p>24410023</p></td><td><p>150.000,00</p></td><td><p>150.000,00</p></td><td><p>1030150192E890023</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | NAZARE | FUNDO MUNICIPAL DE SAÚDE DE NAZARE | 36000306584202000 | 40310010 | 100.000,00 | 100.000,00 | 1030150192E890029 |
+| CE | MAURITI | FUNDO MUNICIPAL DE SAÚDE DE MAURITI | 36000308124202000 | 24410023 | 250.000,00 | 250.000,00 | 1030150192E890023 |
+| CE | TARRAFAS | FUNDO MUNICIPAL DE SAÚDE | 36000293059202000 | 24410023 | 150.000,00 | 150.000,00 | 1030150192E890023 |

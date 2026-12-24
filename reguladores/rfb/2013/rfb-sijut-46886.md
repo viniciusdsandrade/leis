@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46886/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46886/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46886"
-sha256_texto: "f6e203c6090d7d35cbedae5a0491dbd3d19a1152eb457f111f9a38e531cb6e93"
+sha256_texto: "4e340072adcb9b5d390facf5fc33d06ab0982c840e820a3772b9ca4bfa31cff5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 193, de 9 de outubro de 2013
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1.Autorizar o fornecimento de 1.440 (mil, quatrocentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de  Unidades </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY CHIVAS REGAL 18 YO</p>    </td>    <td>    <p>Caixas de 6 garrafas de 750    ml, 40%, idade 18 anos</p>    </td>    <td>    <p>1440</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| WHISKY CHIVAS REGAL 18 YO | Caixas de 6 garrafas de 750 ml, 40%, idade 18 anos | 1440 |
 
 DANIEL DE SOUZA TRIGUEIRO

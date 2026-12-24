@@ -31,7 +31,11 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica alterada a habilitação do Conjunto Hospitalar Sorocaba/SP, CNES 2081695, localizado no Município de Sorocaba/SP, para Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com Serviço de Hematologia e da Santa Casa de Itu/SP, CNES 2092298, localizado no Município de Itu/SP, para Hospital Geral com Cirurgia de Câncer de Complexo Hospitalar, conforme especificado a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SOROCABA</p></td><td><p>CONJUNTO HOSPITALAR SOROCABA</p></td><td><p>2081695</p></td><td><p>ESTADUAL</p></td><td><p>17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA</p></td><td><p>-</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>ITU</p></td><td><p>SANTA CASA DE ITU</p></td><td><p>2092298</p></td><td><p>ESTADUAL</p></td><td><p>17.21 - HOSPITAL GERAL COM CIRURGIA DE CÂNCER DE COMPLEXO HOSPITALAR</p></td><td><p>2.285.821,34</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.285.821,34</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SOROCABA | CONJUNTO HOSPITALAR SOROCABA | 2081695 | ESTADUAL | 17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA | - |
+| 350000 | SP | ITU | SANTA CASA DE ITU | 2092298 | ESTADUAL | 17.21 - HOSPITAL GERAL COM CIRURGIA DE CÂNCER DE COMPLEXO HOSPITALAR | 2.285.821,34 |
+| TOTAL | 2.285.821,34 |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 2.285.821,34 (dois milhões, duzentos e oitenta e cinco mil oitocentos e vinte e um reais e trinta e quatro centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de São Paulo.
 

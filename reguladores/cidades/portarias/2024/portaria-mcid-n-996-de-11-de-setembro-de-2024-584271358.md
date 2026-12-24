@@ -29,6 +29,17 @@ Leia-se: "Valor máximo enquadrado R$ 66.216.016,00".
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Titular do Projeto</p></td>      <td rowspan="1" colspan="1"><p>Engie Soluções Cidades Inteligentes e Infraestrutura de Uberlândia S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>36.030.967/0001-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação de Pessoas Jurídicas</p></td>      <td rowspan="1" colspan="1"><p>SADENCO SUL-AMERICANA DE ENGENHARIA E COMÉRCIO LTDA. - Participação: 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Projeto</p></td>      <td rowspan="1" colspan="1"><p>PPP Iluminação Pública Uberlândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição do Projeto</p></td>      <td rowspan="1" colspan="1"><p>O projeto visa beneficiar cerca de 699 mil habitantes do município de Uberlândia/MG com ações de iluminação, através da concessão administrativa para prestação de serviços na rede municipal, nela incluídas a modernização e eficientização energética.</p><p></p><p>O projeto prevê serviços de modernização e eficientização, a ampliação da infraestrutura da rede municipal de iluminação pública, a implantação do sistema de telegestão e implantação de iluminação de destaque em espaços históricos do município.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor</p></td>      <td rowspan="1" colspan="1"><p>Iluminação Pública</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Expansão e/ou Modernização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local de Implantação do Projeto</p></td>      <td rowspan="1" colspan="1"><p>Uberlândia - MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor máximo enquadrado</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.216.016,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para Implantação do Projeto</p></td>      <td rowspan="1" colspan="1"><p>23 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>59000.010485/2021-25</p></td>     </tr>    </tbody>   </table>
+| Titular do Projeto | Engie Soluções Cidades Inteligentes e Infraestrutura de Uberlândia S.A. |
+| --- | --- |
+| CNPJ | 36.030.967/0001-63 |
+| Relação de Pessoas Jurídicas | SADENCO SUL-AMERICANA DE ENGENHARIA E COMÉRCIO LTDA. - Participação: 100% |
+| Nome do Projeto | PPP Iluminação Pública Uberlândia |
+| Descrição do Projeto | O projeto visa beneficiar cerca de 699 mil habitantes do município de Uberlândia/MG com ações de iluminação, através da concessão administrativa para prestação de serviços na rede municipal, nela incluídas a modernização e eficientização energética.<br>O projeto prevê serviços de modernização e eficientização, a ampliação da infraestrutura da rede municipal de iluminação pública, a implantação do sistema de telegestão e implantação de iluminação de destaque em espaços históricos do município. |
+| Setor | Iluminação Pública |
+| Modalidade | Expansão e/ou Modernização |
+| Local de Implantação do Projeto | Uberlândia - MG |
+| Valor máximo enquadrado | R$ 66.216.016,00 |
+| Prazo para Implantação do Projeto | 23 meses |
+| Processo Administrativo | 59000.010485/2021-25 |
 
 JADER FONTENELLE BARBALHO FILHO

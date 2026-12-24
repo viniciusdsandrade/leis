@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Olho D`Água do Casado</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>369</p></td>      <td rowspan="1" colspan="1"><p>26/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034695/2024-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cajazeiras</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>021</p></td>      <td rowspan="1" colspan="1"><p>20/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.035169/2024-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Alexandria</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>569</p></td>      <td rowspan="1" colspan="1"><p>21/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034967/2024-18</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AL | Olho D\`Água do Casado | Estiagem - 1.4.1.1.0 | 369 | 26/04/2024 | 59051.034695/2024-56 |
+| PB | Cajazeiras | Estiagem - 1.4.1.1.0 | 021 | 20/05/2024 | 59051.035169/2024-11 |
+| RN | Alexandria | Estiagem - 1.4.1.1.0 | 569 | 21/05/2024 | 59051.034967/2024-18 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

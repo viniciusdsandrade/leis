@@ -41,4 +41,6 @@ MAIRA BATISTA BOTELHO
 
 ACRE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/AC</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 02/2022</p></td>      <td rowspan="1" colspan="1"><p>PORTO VELHO/RO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>NATIVIDA - NÚCLEO DE ATENDIMENTO EM TRIAGEM NEONATAL</p><p>LTDA CNES 2807203</p></td>      <td rowspan="1" colspan="1"><p>978</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/AC | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 02/2022 | PORTO VELHO/RO | ESTADUAL | NATIVIDA - NÚCLEO DE ATENDIMENTO EM TRIAGEM NEONATAL<br>LTDA CNES 2807203 | 978 |

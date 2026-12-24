@@ -23,7 +23,11 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kumaran Nagalingam</p></td>      <td rowspan="1" colspan="1"><p>Australiana</p></td>      <td rowspan="1" colspan="1"><p>Commonwealth Scientific and Industrial Research Organization CSIRO / Austrália</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Michelle Amy Rafter</p></td>      <td rowspan="1" colspan="1"><p>Australiana</p></td>      <td rowspan="1" colspan="1"><p>Commonwealth Scientific and Industrial Research Organization CSIRO / Austrália</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raghu Sathyamurthy</p></td>      <td rowspan="1" colspan="1"><p>Australiana</p></td>      <td rowspan="1" colspan="1"><p>Commonwealth Scientific and Industrial Research Organization CSIRO / Austrália</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Kumaran Nagalingam | Australiana | Commonwealth Scientific and Industrial Research Organization CSIRO / Austrália |
+| Michelle Amy Rafter | Australiana | Commonwealth Scientific and Industrial Research Organization CSIRO / Austrália |
+| Raghu Sathyamurthy | Australiana | Commonwealth Scientific and Industrial Research Organization CSIRO / Austrália |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios compreendendo as áreas de: Camboriú - Santa Catarina (SC) 26° 59` 52,74`` S / 48° 37` 57,29`` W; Blumenau - SC 26º 54` 59,68`` S / 49° 04` 18,24`` W; Brusque SC 27° 05` 56,39`` S / 48° 55` 01,45`` W; Gaspar - SC 26° 55` 54,36`` S / 48° 57` 17,91`` W; Luiz Alves - SC 26° 42` 42,73`` S / 48° 54` 34,43`` W; Arco Verde - Pernambuco (PE) 08° 24` 50,06`` S / 37° 01` 41,61`` W, Serra Talhada - PE 07° 58` 54,33`` S / 48° 38` 18,01`` W; Fortaleza - Ceará (CE) 03° 43` 00,79`` S / 38° 32` 12,61`` W; e Cumbuco - CE 03° 38` 00,44`` S / 38° 42` 59,53`` W, com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº: 11858-2 e 11856-3.
 

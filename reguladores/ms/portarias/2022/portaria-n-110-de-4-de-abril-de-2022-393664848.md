@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 PA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Natercia Trindade Pinto Jéha, oftalmologista, CRM 8820 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 PA 05
+
+I - responsável técnico: Natercia Trindade Pinto Jéha, oftalmologista, CRM 8820 - PA.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria - para equipe especializada - terá validade até 01/2023, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

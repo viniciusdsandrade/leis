@@ -21,7 +21,21 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art.1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Kidscreen Summit 2019", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p><strong>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 KIDSCREEN SUMMIT 2019</strong></p></td></tr><tr><td><p><strong>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</strong></p></td></tr><tr><td><p>1</p></td><td><p>Luciana Gomes da Silva Druzina ME</p></td></tr><tr><td><p>2</p></td><td><p>Elevation Tecnologia &amp; Comunicação Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Belli Studio Design Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Webcore Serviços Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>Animaking Produções, Promoções Artísticas e Cinematográficas e Com. Ltda. EPP</p></td></tr><tr><td><p>6</p></td><td><p>Api Produções Artísticas e Audiovisuais Ltda EPP</p></td></tr><tr><td><p>7</p></td><td><p>Chatrone America Latina Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Hype Studio Computação Gráfica Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>UP! Licensing Licenciamento e Serviços Ltda - EPP</p></td></tr><tr><td><p>10</p></td><td><p>Kampai Animações Ltda.</p></td></tr><tr><td><p><strong>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</strong></p></td></tr><tr><td><p>1</p></td><td><p>Mude Filmes, Entretenimento, Comunicação e Multimídia Ltda.</p></td></tr></table>
+| **PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 KIDSCREEN SUMMIT 2019** |  |
+| --- | --- |
+| **RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO** |  |
+| 1 | Luciana Gomes da Silva Druzina ME |
+| 2 | Elevation Tecnologia &amp; Comunicação Ltda. |
+| 3 | Belli Studio Design Ltda. |
+| 4 | Webcore Serviços Ltda. |
+| 5 | Animaking Produções, Promoções Artísticas e Cinematográficas e Com. Ltda. EPP |
+| 6 | Api Produções Artísticas e Audiovisuais Ltda EPP |
+| 7 | Chatrone America Latina Produções Cinematográficas Ltda. |
+| 8 | Hype Studio Computação Gráfica Ltda. |
+| 9 | UP! Licensing Licenciamento e Serviços Ltda - EPP |
+| 10 | Kampai Animações Ltda. |
+| **RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA CONCESSÃO DO APOIO FINANCEIRO** |  |
+| 1 | Mude Filmes, Entretenimento, Comunicação e Multimídia Ltda. |
 
 **Art.2°** - Esta Portaria entra em vigor na data de sua publicação.
 

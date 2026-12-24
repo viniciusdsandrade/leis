@@ -45,4 +45,11 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="3"><p>PROGRAMA DE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10.305.5123.20ALVigilância em Saúde</p></td>      <td rowspan="1" colspan="1"><p>10.301.5119.219AAtenção Primária à Saúde</p></td>      <td rowspan="1" colspan="1"><p>10.302.5118.8585Atenção em Média e Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Corupá</p></td>      <td rowspan="1" colspan="1"><p>420450</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.107,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.439,00</p></td>      <td rowspan="1" colspan="1"><p>R$ -</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Princesa</p></td>      <td rowspan="1" colspan="1"><p>421415</p></td>      <td rowspan="1" colspan="1"><p>R$ -</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.213,00</p></td>      <td rowspan="1" colspan="1"><p>R$ -</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Chavantes</p></td>      <td rowspan="1" colspan="1"><p>355720</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.967,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.159,00</p></td>      <td rowspan="1" colspan="1"><p>R$ -</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Município</td><td>IBGE</td><td colspan="3">PROGRAMA DE TRABALHO</td></tr>
+<tr><td></td><td></td><td></td><td>10.305.5123.20ALVigilância em Saúde</td><td>10.301.5119.219AAtenção Primária à Saúde</td><td>10.302.5118.8585Atenção em Média e Alta Complexidade</td></tr>
+<tr><td>SC</td><td>Corupá</td><td>420450</td><td>R$ 4.107,00</td><td>R$ 5.439,00</td><td>R$ -</td></tr>
+<tr><td>SC</td><td>Princesa</td><td>421415</td><td>R$ -</td><td>R$ 10.213,00</td><td>R$ -</td></tr>
+<tr><td>SP</td><td>Chavantes</td><td>355720</td><td>R$ 1.967,00</td><td>R$ 28.159,00</td><td>R$ -</td></tr>
+</table>

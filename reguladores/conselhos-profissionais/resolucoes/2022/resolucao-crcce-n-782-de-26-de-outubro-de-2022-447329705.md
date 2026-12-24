@@ -23,11 +23,17 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial no valor de R$ 40.000,00 (quarenta mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>MAQUINAS E EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>4<strong>0.000,00</strong></p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.3.2.1.03.01.002 | MAQUINAS E EQUIPAMENTOS | 40.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 4**0.000,00** |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial é com fonte de recursos proveniente da anulação da rubrica como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS DE PROCES DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>40.000,00</strong></p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS DE PROCES DE DADOS | 40.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | **40.000,00** |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

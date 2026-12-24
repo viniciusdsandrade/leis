@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52458"
-sha256_texto: "065d49e487fd0ab41f576e91e055e85a7d2999235e1a5551cd41ade11d8837b3"
+sha256_texto: "6aea1cf07a0f5d7ad53c20cff0ff79f01ac0f9bbfbf13eb9d0a414fdf6e61c44"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PVO nº 12, de 13 de maio de 2014
@@ -43,8 +43,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF´s das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>005.746.352-20</p>    </td>    <td>    <p>078.942.792-34</p>    </td>    <td>    <p>090.975.112-91</p>    </td>    <td>    <p>412.000.712-04</p>    </td>   </tr>   <tr>    <td>    <p>513.479.380-87</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 005.746.352-20 | 078.942.792-34 | 090.975.112-91 | 412.000.712-04 |
+| --- | --- | --- | --- |
+| 513.479.380-87 |  |  |  |
 
 Relação dos CNPJ´s das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.600.685/0001-07</p>    </td>    <td>    <p>01.345.595/0001-80</p>    </td>    <td>    <p>01.774.456/0001-71</p>    </td>    <td>    <p>02.367.575/0001-72</p>    </td>   </tr>   <tr>    <td>    <p>02.872.624/0001-24</p>    </td>    <td>    <p>02.928.020/0001-52</p>    </td>    <td>    <p>03.446.889/0001-23</p>    </td>    <td>    <p>03.542.550/0001-20</p>    </td>   </tr>   <tr>    <td>    <p>03.684.890/0001-96</p>    </td>    <td>    <p>03.973.303/0001-89</p>    </td>    <td>    <p>03.988.313/0001-98</p>    </td>    <td>    <p>04.186.245/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>05.682.182/0001-41</p>    </td>    <td>    <p>05.784.673/0001-01</p>    </td>    <td>    <p>05.923.834/0001-92</p>    </td>    <td>    <p>05.940.812/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>14.661.318/0001-28</p>    </td>    <td>    <p>34.458.430/0001-73</p>    </td>    <td>    <p>34.782.979/0001-19</p>    </td>    <td>    <p>84.550.086/0001-16</p>    </td>   </tr>   <tr>    <td>    <p>84.599.141/0001-62</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.600.685/0001-07 | 01.345.595/0001-80 | 01.774.456/0001-71 | 02.367.575/0001-72 |
+| --- | --- | --- | --- |
+| 02.872.624/0001-24 | 02.928.020/0001-52 | 03.446.889/0001-23 | 03.542.550/0001-20 |
+| 03.684.890/0001-96 | 03.973.303/0001-89 | 03.988.313/0001-98 | 04.186.245/0001-06 |
+| 05.682.182/0001-41 | 05.784.673/0001-01 | 05.923.834/0001-92 | 05.940.812/0001-30 |
+| 14.661.318/0001-28 | 34.458.430/0001-73 | 34.782.979/0001-19 | 84.550.086/0001-16 |
+| 84.599.141/0001-62 |  |  |  |

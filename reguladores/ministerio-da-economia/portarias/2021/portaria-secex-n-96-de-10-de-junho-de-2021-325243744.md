@@ -23,7 +23,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 **Art. 1º** A alocação de cota para importação estabelecida pela Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 210, de 28 de maio de 2021, publicada no D.O.U. de 31 de maio de 2021, será realizada conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>COTA GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>COTA MÁXIMA INICIAL POR EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1513.29.10</p></td>      <td rowspan="1" colspan="1"><p>De amêndoa de palma (palmiste) (coconote)</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>59.500 toneladas</p></td>      <td rowspan="1" colspan="1"><p>6.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>01/06/2021 a 29/08/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | COTA GLOBAL | COTA MÁXIMA INICIAL POR EMPRESA | VIGÊNCIA |
+| --- | --- | --- | --- | --- | --- |
+| 1513.29.10 | De amêndoa de palma (palmiste) (coconote) | 0% | 59.500 toneladas | 6.000 toneladas | 01/06/2021 a 29/08/2021 |
 
 a) o exame dos pedidos de Licença de Importação (LI) será realizado por ordem de registro no Sistema Integrado de Comércio Exterior (SISCOMEX);
 

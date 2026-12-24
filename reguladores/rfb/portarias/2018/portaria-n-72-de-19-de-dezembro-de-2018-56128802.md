@@ -23,7 +23,61 @@ CONSIDERANDO o disposto na Instrução Normativa RFB no 1.800, de 21 de março d
 
 **Art. 1º** - Credenciar, a título precário e sem vínculo empregatício com a Receita Federal do Brasil, para prestação de serviço de perícia para identificação e quantificação de mercadoria importada e a exportar e à emissão de laudos periciais sobre o estado e o valor residual de bens, na forma prevista na Instrução Normativa RFB no 1.800, de 21 de março de 2018, para o período de 01 de janeiro de 2019 a 31 de dezembro de 2020, os profissionais abaixo identificados nas respectivas áreas de atuação:
 
-<table><tr><td></td><td><p>ARQUEAÇÃO DE NAVIOS (10 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Jose Roberto da Silva</p></td><td><p>19378.720317/2018-43</p></td><td><p>7</p></td></tr><tr><td><p>2</p></td><td><p>Luiz Fernando Correa do Prado</p></td><td><p>19378.720263/2018-16</p></td><td><p>6</p></td></tr><tr><td><p>3</p></td><td><p>Helio Renato Strobel</p></td><td><p>19378.720307/2018-16</p></td><td><p>6</p></td></tr><tr><td><p>4</p></td><td><p>Jose Augusto Correa do Prado</p></td><td><p>19378.720304/2018-74</p></td><td><p>6</p></td></tr><tr><td><p>5</p></td><td><p>Wladiney Barros Carvalho</p></td><td><p>19378.720322/2018-56</p></td><td><p>6</p></td></tr><tr><td><p>6</p></td><td><p>Agnaldo Araujo Santana</p></td><td><p>19378.720337/2018-14</p></td><td><p>5,5</p></td></tr><tr><td><p>7</p></td><td><p>Jorge Campelo Cabral</p></td><td><p>19378.720296/2018-66</p></td><td><p>5</p></td></tr><tr><td><p>8</p></td><td><p>Wilmar Barros de Carvalho</p></td><td><p>19378.720282/2018-42</p></td><td><p>5</p></td></tr><tr><td><p>9</p></td><td><p>Ana Paula Cerquinho Bezerra</p></td><td><p>19378.720324/2018-45</p></td><td><p>5</p></td></tr><tr><td><p>10</p></td><td><p>Carmem Virginia da Silva Xavier</p></td><td><p>19378.720300/2018-96</p></td><td><p>5</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>AVALIAÇÃO DE OBRAS DE ARTE E ANTIGUIDADES (02 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Leandro Pereira da Costa</p></td><td><p>19378.720367/2018-21</p></td><td><p>6</p></td></tr><tr><td><p>2</p></td><td><p>*</p></td><td><p>*</p></td><td><p>*</p></td></tr><tr><td></td><td><p>* não preenchida</p></td><td></td><td></td></tr><tr><td></td><td><p>ENGENHARIA CIVIL (02 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Nina Celeste Macario Simoes da Silva</p></td><td><p>19378.720341/2018-82</p></td><td><p>7</p></td></tr><tr><td><p>2</p></td><td><p>Marlon de Barros Cavalcanti</p></td><td><p>19378.720335/2018-25</p></td><td><p>7</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>ENGENHARIA ELÉTRICA (02 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Cristiane dos Santos Silva</p></td><td><p>19378.720329/2018-78</p></td><td><p>6,5</p></td></tr><tr><td><p>2</p></td><td><p>Leonardo Guterres de Sousa</p></td><td><p>19378.720327/2018-89</p></td><td><p>6</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>ENGENHARIA ELETRÔNICA (02 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Reilton Loureiro Vieira</p></td><td><p>19378.720284/2018-31</p></td><td><p>7</p></td></tr><tr><td><p>2</p></td><td><p>Cicero da Silva Pereira Guerra Junior</p></td><td><p>19378.720377/2018-66</p></td><td><p>6</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>ENGENHARIA MECÂNICA (08 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Jose Augusto Correa do Prado</p></td><td><p>19378.720305/2018-19</p></td><td><p>10</p></td></tr><tr><td><p>2</p></td><td><p>Agnaldo Araujo Santana</p></td><td><p>19378.720336/2018-70</p></td><td><p>9,5</p></td></tr><tr><td><p>3</p></td><td><p>Ildefonso Luiz Andrade de Almeida Lopes</p></td><td><p>19378.720268/2018-49</p></td><td><p>9,5</p></td></tr><tr><td><p>4</p></td><td><p>Paulo Fernando Pontual</p></td><td><p>19378.720361/2018-53</p></td><td><p>9</p></td></tr><tr><td><p>5</p></td><td><p>Fabio Campos Fatalla</p></td><td><p>19378.720289/2018-64</p></td><td><p>9</p></td></tr><tr><td><p>6</p></td><td><p>Elmo Thiago Lins Couras Ford</p></td><td><p>19378.720269/2018-93</p></td><td><p>9</p></td></tr><tr><td><p>7</p></td><td><p>Silvio Marcos Braz</p></td><td><p>19378.720379/2018-55</p></td><td><p>7</p></td></tr><tr><td><p>8</p></td><td><p>Jose Felipe Andre Gomes Wavrik</p></td><td><p>19378.720400/2018-12</p></td><td><p>7</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>ENGENHARIA NAVAL (02 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Wladiney Barros Carvalho</p></td><td><p>19378.720321/2018-10</p></td><td><p>5,5</p></td></tr><tr><td><p>2</p></td><td><p>*</p></td><td><p>*</p></td><td><p>*</p></td></tr><tr><td></td><td><p>* não preenchida</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>ENGENHARIA QUÍMICA (04 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Veralucia Timoteo de Oliveira</p></td><td><p>19378.720267/2018-02</p></td><td><p>10</p></td></tr><tr><td><p>2</p></td><td><p>Luiz Fernando Correa do Prado</p></td><td><p>19378.720262/2018-71</p></td><td><p>9</p></td></tr><tr><td><p>3</p></td><td><p>Jorge Campelo Cabral</p></td><td><p>19378.720295/2018-11</p></td><td><p>8</p></td></tr><tr><td><p>4</p></td><td><p>Eveline Haiana Costa de Oliveira</p></td><td><p>19378.720273/2018-51</p></td><td><p>8</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>GEMOLOGIA (02 vagas)</p></td><td></td><td></td></tr><tr><td></td><td><p>Nome</p></td><td><p>Processo</p></td><td><p>Pontos</p></td></tr><tr><td><p>1</p></td><td><p>Daniel Vitor Gomes da Silva</p></td><td><p>19378.720325/2018-90</p></td><td><p>5</p></td></tr><tr><td><p>2</p></td><td><p>Sandra de Brito Barreto</p></td><td><p>19378.720404/2018-09</p></td><td><p>4</p></td></tr></table>
+|  | ARQUEAÇÃO DE NAVIOS (10 vagas) |  |  |
+| --- | --- | --- | --- |
+|  | Nome | Processo | Pontos |
+| 1 | Jose Roberto da Silva | 19378.720317/2018-43 | 7 |
+| 2 | Luiz Fernando Correa do Prado | 19378.720263/2018-16 | 6 |
+| 3 | Helio Renato Strobel | 19378.720307/2018-16 | 6 |
+| 4 | Jose Augusto Correa do Prado | 19378.720304/2018-74 | 6 |
+| 5 | Wladiney Barros Carvalho | 19378.720322/2018-56 | 6 |
+| 6 | Agnaldo Araujo Santana | 19378.720337/2018-14 | 5,5 |
+| 7 | Jorge Campelo Cabral | 19378.720296/2018-66 | 5 |
+| 8 | Wilmar Barros de Carvalho | 19378.720282/2018-42 | 5 |
+| 9 | Ana Paula Cerquinho Bezerra | 19378.720324/2018-45 | 5 |
+| 10 | Carmem Virginia da Silva Xavier | 19378.720300/2018-96 | 5 |
+|  | AVALIAÇÃO DE OBRAS DE ARTE E ANTIGUIDADES (02 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Leandro Pereira da Costa | 19378.720367/2018-21 | 6 |
+| 2 | \* | \* | \* |
+|  | \* não preenchida |  |  |
+|  | ENGENHARIA CIVIL (02 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Nina Celeste Macario Simoes da Silva | 19378.720341/2018-82 | 7 |
+| 2 | Marlon de Barros Cavalcanti | 19378.720335/2018-25 | 7 |
+|  | ENGENHARIA ELÉTRICA (02 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Cristiane dos Santos Silva | 19378.720329/2018-78 | 6,5 |
+| 2 | Leonardo Guterres de Sousa | 19378.720327/2018-89 | 6 |
+|  | ENGENHARIA ELETRÔNICA (02 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Reilton Loureiro Vieira | 19378.720284/2018-31 | 7 |
+| 2 | Cicero da Silva Pereira Guerra Junior | 19378.720377/2018-66 | 6 |
+|  | ENGENHARIA MECÂNICA (08 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Jose Augusto Correa do Prado | 19378.720305/2018-19 | 10 |
+| 2 | Agnaldo Araujo Santana | 19378.720336/2018-70 | 9,5 |
+| 3 | Ildefonso Luiz Andrade de Almeida Lopes | 19378.720268/2018-49 | 9,5 |
+| 4 | Paulo Fernando Pontual | 19378.720361/2018-53 | 9 |
+| 5 | Fabio Campos Fatalla | 19378.720289/2018-64 | 9 |
+| 6 | Elmo Thiago Lins Couras Ford | 19378.720269/2018-93 | 9 |
+| 7 | Silvio Marcos Braz | 19378.720379/2018-55 | 7 |
+| 8 | Jose Felipe Andre Gomes Wavrik | 19378.720400/2018-12 | 7 |
+|  | ENGENHARIA NAVAL (02 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Wladiney Barros Carvalho | 19378.720321/2018-10 | 5,5 |
+| 2 | \* | \* | \* |
+|  | \* não preenchida |  |  |
+|  | ENGENHARIA QUÍMICA (04 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Veralucia Timoteo de Oliveira | 19378.720267/2018-02 | 10 |
+| 2 | Luiz Fernando Correa do Prado | 19378.720262/2018-71 | 9 |
+| 3 | Jorge Campelo Cabral | 19378.720295/2018-11 | 8 |
+| 4 | Eveline Haiana Costa de Oliveira | 19378.720273/2018-51 | 8 |
+|  | GEMOLOGIA (02 vagas) |  |  |
+|  | Nome | Processo | Pontos |
+| 1 | Daniel Vitor Gomes da Silva | 19378.720325/2018-90 | 5 |
+| 2 | Sandra de Brito Barreto | 19378.720404/2018-09 | 4 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

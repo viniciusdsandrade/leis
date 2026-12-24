@@ -79,24 +79,50 @@ Presidente do Comitê Nacional para os Refugiados
 
 1\. DO REQUERENTE DO PEDIDO:
 
-<table><tr></tr><tr><td><p>1. Requerente</p></td></tr><tr><td><p>2. Endereço</p></td><td><p>3. Cidade</p></td></tr><tr><td><p>4. UF</p></td><td><p>5. CEP</p></td><td><p>6. Telefone</p></td><td><p>7. Correio eletrônico</p></td><td><p>8. CNPJ/CPF</p></td></tr></table>
+| 1. Requerente |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 2. Endereço | 3. Cidade |  |  |  |
+| 4. UF | 5. CEP | 6. Telefone | 7. Correio eletrônico | 8. CNPJ/CPF |
 
 2\. DO SOLICITANTE DE RECONHECIMENTO DA CONDIÇÃO DE REFUGIADO:
 
-<table><tr></tr><tr><td><p>9. Nome</p></td></tr><tr><td><p>10. Filiação</p><p>Pai:</p><p>Mãe:</p></td><td><p>11. Correio eletrônico</p></td></tr><tr><td><p>12. Sexo</p></td><td><p>13. Estado civil</p></td><td><p>14. Data de nascimento</p></td><td><p>15. Escolaridade</p></td><td><p>16. Profissão</p></td></tr><tr><td><p>17. Nacionalidade</p></td><td><p>18. Nº Documento de viagem:</p></td><td><p>19. Validade do documento de viagem:</p></td></tr><tr><td><p>20. Nº do Protocolo de Solicitação:</p></td></tr></table>
+| 9. Nome |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 10. Filiação<br>Pai:<br>Mãe: | 11. Correio eletrônico |  |  |  |
+| 12. Sexo | 13. Estado civil | 14. Data de nascimento | 15. Escolaridade | 16. Profissão |
+| 17. Nacionalidade | 18. Nº Documento de viagem: | 19. Validade do documento de viagem: |  |  |
+| 20. Nº do Protocolo de Solicitação: |  |  |  |  |
 
 3\. DA JUSTIFICATIVA:
 
-<table><tr></tr><tr><td><p>21. Justificativa da solicitação de autorização de residência:</p></td></tr></table>
+21. Justificativa da solicitação de autorização de residência:
 
 5\. DO REPRESENTENTE LEGAL: (preencher quando se fizer representar por procurador)
 
-<table><tr></tr><tr><td><p>22. Nome</p></td></tr><tr><td><p>23. CPF / CNPJ</p></td><td><p>24. Correio eletrônico</p></td></tr></table>
+| 22. Nome |  |
+| --- | --- |
+| 23. CPF / CNPJ | 24. Correio eletrônico |
 
 6\. declaraÇÃO DE DESISTÊNCIA DE RECONHECIMENTO DA CONDIÇÃO DE REFUGIADO:
 
-<table><tr></tr><tr><td><p>25. INFORMAÇÕES GERAIS</p><p>·A desistência é individual e não acarreta nenhum prejuízo aos demais membros da família que tinham seu pedido vinculado ao solicitante principal. Cada membro de um grupo familiar terá que preencher um formulário individual.</p></td></tr><tr><td><p>·A desistência de reconhecimento da condição de refugiado implica o cancelamento e a não renovação do protocolo provisório de identidade do estrangeiro que é o documento que comprova condição migratória regular no Brasil.</p></td></tr><tr><td><p>·A desistência e posterior extinção da solicitação de reconhecimento da condição de refugiado perante o CONARE não obsta uma segunda solicitação de reconhecimento da condição de refugiado a qualquer momento.</p></td></tr><tr><td><p>25.1. Declaro que entendo que ao efetuar o registro, da residência com base nesta Resolução Conjunta nº 01 CNIg/CONARE, junto a Polícia Federal, eu estou desistindo expressa e voluntariamente da minha solicitação de reconhecimento da condição de refugiado, que será EXTINTA perante o CONARE.</p></td></tr><tr><td><p>(LOCAL E DATA)</p><p>Assinatura do solicitante de reconhecimento da condição de refugiado.</p></td></tr></table>
+25. INFORMAÇÕES GERAIS
+
+·A desistência é individual e não acarreta nenhum prejuízo aos demais membros da família que tinham seu pedido vinculado ao solicitante principal. Cada membro de um grupo familiar terá que preencher um formulário individual.
+
+·A desistência de reconhecimento da condição de refugiado implica o cancelamento e a não renovação do protocolo provisório de identidade do estrangeiro que é o documento que comprova condição migratória regular no Brasil.
+
+·A desistência e posterior extinção da solicitação de reconhecimento da condição de refugiado perante o CONARE não obsta uma segunda solicitação de reconhecimento da condição de refugiado a qualquer momento.
+
+25.1. Declaro que entendo que ao efetuar o registro, da residência com base nesta Resolução Conjunta nº 01 CNIg/CONARE, junto a Polícia Federal, eu estou desistindo expressa e voluntariamente da minha solicitação de reconhecimento da condição de refugiado, que será EXTINTA perante o CONARE.
+
+(LOCAL E DATA)
+
+Assinatura do solicitante de reconhecimento da condição de refugiado.
 
 6\. TERMO DE RESPONSABILIDADE:
 
-<table><tr></tr><tr><td><p>26. Declaro, sob as penas do art. 299 do Código Penal Brasileiro, serem verdadeiras as informações transcritas neste documento, comprometendo-me, inclusive, a comprová-las, mediante a apresentação dos documentos próprios à fiscalização.</p></td></tr><tr><td><p>(LOCAL E DATA)</p><p>Assinatura do requerente ou do solicitante de reconhecimento da condição de refugiado ou de seu representante legal, discriminando-se o nome completo e CPF.</p></td></tr></table>
+26. Declaro, sob as penas do art. 299 do Código Penal Brasileiro, serem verdadeiras as informações transcritas neste documento, comprometendo-me, inclusive, a comprová-las, mediante a apresentação dos documentos próprios à fiscalização.
+
+(LOCAL E DATA)
+
+Assinatura do requerente ou do solicitante de reconhecimento da condição de refugiado ou de seu representante legal, discriminando-se o nome completo e CPF.

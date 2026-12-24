@@ -35,7 +35,19 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 10 PR 01</p></td></tr><tr><td><p>II - responsável técnico: Carolina Maria Pozzi, nefrologista, CRM 19705;</p><p>III - membro: Maurus Vinícius Stier Serpe, urologista, CRM 9902;</p></td></tr><tr><td><p>IV - membro: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;</p><p>V - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;</p></td></tr><tr><td><p>VI - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704;</p><p>VII - membro: Miguel Carlos Riella, nefrologista, CRM 2370.</p></td></tr></table>
+I - Nº do SNT 1 01 10 PR 01
+
+II - responsável técnico: Carolina Maria Pozzi, nefrologista, CRM 19705;
+
+III - membro: Maurus Vinícius Stier Serpe, urologista, CRM 9902;
+
+IV - membro: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;
+
+V - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;
+
+VI - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704;
+
+VII - membro: Miguel Carlos Riella, nefrologista, CRM 2370.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria - para equipe especializada de saúde - terá validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

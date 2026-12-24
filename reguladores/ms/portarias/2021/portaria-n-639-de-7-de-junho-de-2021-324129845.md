@@ -33,7 +33,11 @@ Considerando a Nota Técnica Nº 62/2021-CGSNT/DAET/SAES/MS, constante do NUP/SE
 
 **Art. 1º** Ficam suspensos, cautelarmente, por até 60 dias, os membros a seguir relacionados, pertencentes à equipe de transplante renal identificada pelo número de SNT 1 01 13 RJ 08, autorizada pela Portaria nº 415/SAES/MS, de 27 de março de 2019, publicada no Diário Oficial da União (DOU) nº 64 de 03 de abril de 2019, seção 1, páginas 52 e 53.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT: 1 01 13 RJ 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro II - nefrologista.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro XIV - cirurgião geral</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT: 1 01 13 RJ 08
+
+Membro II - nefrologista.
+
+Membro XIV - cirurgião geral
 
 **Art. 2º** Essa Portaria entra em vigor na data de sua publicação.
 

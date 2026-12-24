@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43219/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43219/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43219"
-sha256_texto: "c605104064f0f8f60de012485b523682869414da0758b1397b31067afdf0eee4"
+sha256_texto: "22180db683234cb75fb3728ab2333df89ad34aa712a2ef0c87ce4953cd320b52"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 136, de 21 de junho de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>03.318.977/0001-40 </p>    </td>    <td>    <p>CONTROL DO BRASIL LTDA - ME </p>    </td>   </tr>  </table>
+| 03.318.977/0001-40 | CONTROL DO BRASIL LTDA - ME |
+| --- | --- |

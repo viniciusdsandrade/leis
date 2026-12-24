@@ -35,7 +35,9 @@ RIM: 24.08
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 99 CE 01</p></td></tr><tr><td><p>II - membro: Daniel Costa Cavalcante Aragão, cirurgião geral e urologista, CRM 11089.</p></td></tr></table>
+I - Nº do SNT: 1 01 99 CE 01
+
+II - membro: Daniel Costa Cavalcante Aragão, cirurgião geral e urologista, CRM 11089.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3328/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3328/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3328"
-sha256_texto: "1c8394aafcc341c8bb069e6e8d25fec7f8e29ceafd0104ab7d60c1165f13aaf5"
+sha256_texto: "e63038e5d32506dbd40b194ec0545239d1bb6a5d2f5c7d1d0bcbbbedeb80f94e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 4, de 1º de fevereiro de 2007
@@ -31,6 +31,12 @@ Janeiro/2007
 
 Moeda COTAÇÃO COMPRA R$ Cotação Venda R$ Dólar dos Estados Unidos 2,12390 2,12470 Euro 2,76256 2,76466 Franco Suíço 1,70348 1,70467 Iene Japonês 0,017554 0,017568 Libra Esterlina 4,16561 4,16781
 
-<table>    <tbody><tr>     <td>     <p>Moeda</p>     </td>            <td>     <p>COTAÇÃO COMPRA     R$</p>     </td>          <td>     <p>Cotação Venda     R$</p>     </td>         </tr>    <tr>       <td>     <p>Dólar dos     Estados Unidos</p>     </td>          <td>     <p>2,12390</p>     </td>          <td>     <p>2,12470</p>       </td>         </tr>    <tr>     <td>     <p>Euro</p>     </td>          <td>     <p>2,76256</p>       </td>          <td>     <p>2,76466</p>     </td>         </tr>    <tr>     <td>     <p>Franco Suíço</p>       </td>          <td>     <p>1,70348</p>     </td>          <td>     <p>1,70467</p>     </td>         </tr>      <tr>     <td>     <p>Iene Japonês</p>     </td>          <td>     <p>0,017554</p>     </td>          <td>       <p>0,017568</p>     </td>         </tr>    <tr>     <td>     <p>Libra Esterlina</p>     </td>          <td>       <p>4,16561</p>     </td>          <td>     <p>4,16781</p>     </td>         </tr>   </tbody></table>
+| Moeda | COTAÇÃO COMPRA R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,12390 | 2,12470 |
+| Euro | 2,76256 | 2,76466 |
+| Franco Suíço | 1,70348 | 1,70467 |
+| Iene Japonês | 0,017554 | 0,017568 |
+| Libra Esterlina | 4,16561 | 4,16781 |
 
 REGINA MARIA FERNANDES BARROSO

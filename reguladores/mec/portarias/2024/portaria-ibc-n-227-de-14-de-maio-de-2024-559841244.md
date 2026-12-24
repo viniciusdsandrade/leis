@@ -31,4 +31,7 @@ Cargo: Professor Substituto
 
 Área: Oftalmologia geral, ambulatório e cirurgia de glaucoma
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO BRAZUNA</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>THOMAZ GONÇALVES DOS SANTOS MARTINS</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome | Pontuação | Classificação |
+| --- | --- | --- | --- |
+| 02 | RODRIGO BRAZUNA | 90 | 1º |
+| 01 | THOMAZ GONÇALVES DOS SANTOS MARTINS | 63 | 2º |

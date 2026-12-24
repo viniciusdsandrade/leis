@@ -37,7 +37,21 @@ PRONUNCIAMENTO TÉCNICO CPC 12
 
 Ajuste a Valor Presente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetivo</p></td>      <td rowspan="1" colspan="1"><p>1 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcance</p></td>      <td rowspan="1" colspan="1"><p>4 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração</p></td>      <td rowspan="1" colspan="1"><p>7 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretrizes gerais</p></td>      <td rowspan="1" colspan="1"><p>7 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco e incerteza: taxa de desconto</p></td>      <td rowspan="1" colspan="1"><p>13 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relevância e confiabilidade</p></td>      <td rowspan="1" colspan="1"><p>17 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos x benefícios</p></td>      <td rowspan="1" colspan="1"><p>19 - 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretrizes mais específicas</p></td>      <td rowspan="1" colspan="1"><p>21 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos não contratuais</p></td>      <td rowspan="1" colspan="1"><p>25 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Efeitos fiscais</p></td>      <td rowspan="1" colspan="1"><p>29 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>31 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| Objetivo | 1 - 3 |
+| Alcance | 4 - 6 |
+| Mensuração | 7 - 24 |
+| Diretrizes gerais | 7 - 12 |
+| Risco e incerteza: taxa de desconto | 13 - 16 |
+| Relevância e confiabilidade | 17 - 18 |
+| Custos x benefícios | 19 - 20 |
+| Diretrizes mais específicas | 21 - 24 |
+| Passivos não contratuais | 25 - 28 |
+| Efeitos fiscais | 29 - 30 |
+| Classificação | 31 - 32 |
+| Divulgação | 33 |
+| Anexo |  |
 
 Objetivo
 
@@ -197,7 +211,16 @@ Cenário: a entidade efetua uma venda a prazo no valor de $ 10.000 mil para rece
 
 No caso de aplicação da técnica de ajuste a valor presente, passado o primeiro ano, o reconhecimento da receita financeira deve respeitar a taxa de juros da transação na data de sua origem (ou seja, 10% ao ano), independentemente da taxa de juros de mercado em períodos subseqüentes. Assim, depois de um ano, o valor das contas a receber, para fins de registros contábeis, será de $ 6.830 mil, independentemente de variações da taxa de juros no mercado. Ao fim de cada um dos cinco exercícios, a contabilidade deverá refletir os seguintes efeitos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="5"><p>$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Juros (taxa efetiva)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Saldo atualizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6.210</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>620</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.830</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6.830</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>683</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>7.513</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.513</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>751</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8.264</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>8.264</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>827</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9.091</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>9.091</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>909</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ano</td><td colspan="5">$ mil</td></tr>
+<tr><td></td><td>Valor</td><td></td><td>Juros (taxa efetiva)</td><td></td><td>Saldo atualizado</td></tr>
+<tr><td>1</td><td>6.210</td><td></td><td>620</td><td></td><td>6.830</td></tr>
+<tr><td>2</td><td>6.830</td><td></td><td>683</td><td></td><td>7.513</td></tr>
+<tr><td>3</td><td>7.513</td><td></td><td>751</td><td></td><td>8.264</td></tr>
+<tr><td>4</td><td>8.264</td><td></td><td>827</td><td></td><td>9.091</td></tr>
+<tr><td>5</td><td>9.091</td><td></td><td>909</td><td></td><td>10.000</td></tr>
+</table>
 
 A aplicação da técnica de marcação a mercado, apenas para fins de referência e comparação, poderia ser ilustrada com uma situação na qual a taxa de juros saísse de 10% ao ano, no momento inicial da transação, para 15% ao ano, no fim do primeiro ano. Nessa situação, o valor justo das contas a receber, calculado mediante o ajuste a valor presente nessa nova data e com a atual condição de mercado, seria de $ 5.718 mil ($ 10.000 mil/1,15 4 ), ou seja, seu valor justo no fim do primeiro ano é bem inferior ao valor contabilizado com base na técnica do ajuste a valor presente.
 
@@ -277,7 +300,15 @@ Essa questão da reclassificação da parcela do ICMS calculada sobre os juros e
 
 O quadro a seguir ilustra esses efeitos, depois de decorrido todo o período desde a venda até o recebimento, com apropriação dos juros no prazo da transação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ICMS sem segregação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ICMS com segregação entre a parcela sobre venda e a parcela sobre receita financeira</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de vendas</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Receita de vendas</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deduções de vendas - ICMS</p></td>      <td rowspan="1" colspan="1"><p>(10)</p></td>      <td rowspan="1" colspan="1"><p>Deduções de vendas - ICMS</p></td>      <td rowspan="1" colspan="1"><p>(8)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPV</p></td>      <td rowspan="1" colspan="1"><p>(50)</p></td>      <td rowspan="1" colspan="1"><p>CPV</p></td>      <td rowspan="1" colspan="1"><p>(50)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro bruto</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Lucro bruto</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita financeira</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Receita financeira</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ICMS sobre receita financeira</p></td>      <td rowspan="1" colspan="1"><p>(2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro antes do IR/CS</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Lucro antes do IR/CS</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>    </tbody>   </table>
+| ICMS sem segregação |  | ICMS com segregação entre a parcela sobre venda e a parcela sobre receita financeira |  |
+| --- | --- | --- | --- |
+| Receita de vendas | 80 | Receita de vendas | 80 |
+| Deduções de vendas - ICMS | (10) | Deduções de vendas - ICMS | (8) |
+| CPV | (50) | CPV | (50) |
+| Lucro bruto | 20 | Lucro bruto | 22 |
+| Receita financeira | 20 | Receita financeira | 20 |
+|  |  | ICMS sobre receita financeira | (2) |
+| Lucro antes do IR/CS | 40 | Lucro antes do IR/CS | 40 |
 
 Esse mesmo conceito é aplicável para os demais tributos incidentes sobre venda, tais como IPI, PIS e COFINS.
 

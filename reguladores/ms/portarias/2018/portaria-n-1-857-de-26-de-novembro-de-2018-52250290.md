@@ -35,7 +35,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir, como Unidade de Assistência de Alta Complexidade em Nefrologia - código 1501, no Município do Rio de Janeiro/RJ.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>33.570.052/0061-93</p></td><td><p>2270544</p></td><td><p>Hospital São Vicente de Paulo/Rio de Janeiro/RJ</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 33.570.052/0061-93 | 2270544 | Hospital São Vicente de Paulo/Rio de Janeiro/RJ |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

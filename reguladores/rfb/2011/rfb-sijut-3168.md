@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3168/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3168/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3168"
-sha256_texto: "02c30b3aad47e184a7f0bdaa2ff0ca8eb4fac40a92970abc995e501c1470713a"
+sha256_texto: "c47684e447605eebd0bed52ef43ddcda56efadbd1d5bad71681120ac92b009ba"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 1, de 6 de janeiro de 2011
@@ -39,16 +39,24 @@ CARLOS ALBERTO DE FREITAS BARRETO
 
 NCM DESCRIÇÃO 8473.30.43 Placas de micro processamento, mesmo com dispositivo de dissipação de calor
 
-<table>    <tr>     <td>     <p>NCM </p>     </td>          <td>     <p>DESCRIÇÃO </p>     </td>         </tr>    <tr>     <td>     <p>8473.30.43     </p>     </td>          <td>     <p>Placas de     micro processamento, mesmo com dispositivo de dissipação de calor </p>     </td>         </tr>   </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 8473.30.43 | Placas de micro processamento, mesmo com dispositivo de dissipação de calor |
 
 ## ANEXO II
 
 NCM DESCRIÇÃO ALÍQUOTA (%) 8409.99.9 Outras 8409.99.91 Camisas de cilindro soldadas a cabeçotes, com diâmetro superior ou igual a 200mm 5 8409.99.99 Outras 5
 
-<table>    <tr>     <td>     <p>NCM </p>     </td>          <td>     <p>DESCRIÇÃO </p>     </td>          <td>     <p>ALÍQUOTA     (%) </p>     </td>         </tr>    <tr>     <td>     <p>8409.99.9 </p>     </td>          <td>     <p>Outras </p>     </td>          <td>     <p> </p>     </td>         </tr>    <tr>     <td>     <p>8409.99.91     </p>     </td>          <td>     <p>Camisas de     cilindro soldadas a cabeçotes, com diâmetro superior ou igual a 200mm </p>     </td>          <td>     <p>5 </p>     </td>         </tr>    <tr>     <td>     <p>8409.99.99     </p>     </td>          <td>     <p>Outras </p>     </td>          <td>     <p>5 </p>     </td>         </tr>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 8409.99.9 | Outras |  |
+| 8409.99.91 | Camisas de cilindro soldadas a cabeçotes, com diâmetro superior ou igual a 200mm | 5 |
+| 8409.99.99 | Outras | 5 |
 
 ## ANEXO III
 
 NCM DESCRIÇÃO ALÍQUOTA (%) 8409.99.99 Ex 01 - Carcaças de motores de ônibus ou caminhões, de potência igual ou superior a 125HP 4
 
-<table>    <tr>     <td>     <p>NCM </p>     </td>          <td>     <p>DESCRIÇÃO </p>     </td>          <td>     <p>ALÍQUOTA     (%) </p>     </td>         </tr>    <tr>     <td>     <p>8409.99.99     </p>     </td>          <td>     <p>Ex 01 -     Carcaças de motores de ônibus ou caminhões, de potência igual ou superior a     125HP </p>     </td>          <td>     <p>4 </p>     </td>         </tr>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 8409.99.99 | Ex 01 - Carcaças de motores de ônibus ou caminhões, de potência igual ou superior a 125HP | 4 |

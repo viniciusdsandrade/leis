@@ -27,7 +27,9 @@ Considerando o que consta nos processos Sei nº 0052600.008894/2021-53 e 0052600
 
 **Art. 1º** Tornar pública a concessão de 01 (uma) bolsa, na modalidade Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 244, de 01 de junho de 2021, publicada no DOU de 14/06/2021, seção nº 01, página nº 17, por um período de 07 (sete) meses, a contar de 01/04/2023, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle da Silva Cavalcante</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>DIMCI</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Isabelle da Silva Cavalcante | DCT-5B 100% | DIMCI |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -35,7 +35,9 @@ Considerando o Parecer Técnico nº 1096/2019-CGURG/DAHU/SAES/MS, constante do p
 
 **Art. 1º** Fica restabelecida a transferência de recurso financeiro destinado ao incentivo de custeio mensal da Unidade de Pronto Atendimento (UPA 24h), ampliada, do Município de Ibirité (MG), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>OPÇÃO</p></td><td><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA DE SUSPENSÃO</p></td><td><p>PARCELA PARA RESTABELECIMENTO</p></td><td><p>VALOR DE CUSTEIO A SER RESTABELECIDO ANUAL R$</p></td></tr><tr><td><p>MG</p></td><td><p>312980</p></td><td><p>IBIRITÉ</p></td><td><p>2115786</p></td><td><p>MUNICIPAL</p></td><td><p>OPÇÃO V</p></td><td><p>PORTARIA Nº 3/GM/MS, DE 9 DE JANEIRO DE 2012</p></td><td><p>PORTARIA Nº 1.999/GM/MS, DE 2 DE AGOSTO DE 2019</p></td><td><p>10/19</p></td><td><p>2.100.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | OPÇÃO | PORTARIA DE HABILITAÇÃO EM CUSTEIO | PORTARIA DE SUSPENSÃO | PARCELA PARA RESTABELECIMENTO | VALOR DE CUSTEIO A SER RESTABELECIDO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 312980 | IBIRITÉ | 2115786 | MUNICIPAL | OPÇÃO V | PORTARIA Nº 3/GM/MS, DE 9 DE JANEIRO DE 2012 | PORTARIA Nº 1.999/GM/MS, DE 2 DE AGOSTO DE 2019 | 10/19 | 2.100.000,00 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para o restabelecimento, regular e automático, em parcelas mensais, para o Fundo Municipal de Saúde de Ibirité (MG) - IBGE 312980.
 

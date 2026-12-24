@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40998"
-sha256_texto: "09f25c8a875a26b444fffd9e07120008701a10627b9d797112ca22ee2855626b"
+sha256_texto: "8b53485e62468a5cf02ee0431c1a3805b9826b38f9e5caabfd9cd866e6aa2c9e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRRF01 nº 6, de 5 de abril de 2013
@@ -27,11 +27,24 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no exercí
 
 **Art. 2º** O regime especial aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Suportes de chave em geral </p>    </td>    <td>    <p>7616.9900 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Ima permanente em geral </p>    </td>    <td>    <p>7326.9000 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Construções e suas partes em geral </p>    </td>    <td>    <p>7308.9090 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Parafusos, pinos, porcas em geral </p>    </td>    <td>    <p>7318.1500 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Porcas em geral </p>    </td>    <td>    <p>7318.1600 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Ganchos e armelas em geral </p>    </td>    <td>    <p>7318.1300 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Tachas, pregos, escápulas e parafusos em geral </p>    </td>    <td>    <p>7616.1000 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Rodízio </p>    </td>    <td>    <p>7302.2000 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| Suportes de chave em geral | 7616.9900 | 5% |
+| Ima permanente em geral | 7326.9000 | 5% |
+| Construções e suas partes em geral | 7308.9090 | 5% |
+| Parafusos, pinos, porcas em geral | 7318.1500 | 10% |
+| Porcas em geral | 7318.1600 | 10% |
+| Ganchos e armelas em geral | 7318.1300 | 10% |
+| Tachas, pregos, escápulas e parafusos em geral | 7616.1000 | 10% |
+| Rodízio | 7302.2000 | 10% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/Tipí </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Portas de Sala limpas, portas Frigoríficas em    geral, porta Nassau. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.30.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Pass trought. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7326.9090 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Painel termoisolante e telhas de aço em geral. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.9090 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/Tipí | Alíquota |
+| --- | --- | --- | --- |
+| Portas de Sala limpas, portas Frigoríficas em geral, porta Nassau. | Industrialização | 7308.30.00 | 0% |
+| Pass trought. | Industrialização | 7326.9090 | 5% |
+| Painel termoisolante e telhas de aço em geral. | Industrialização | 7308.9090 | 5% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

@@ -23,7 +23,13 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angela Victorina Gallego-Sala</p></td>      <td rowspan="1" colspan="1"><p>Espanhola</p></td>      <td rowspan="1" colspan="1"><p>University of Exeter</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amy E Zanne</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Miami, Cary Institute</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Genevieve LaBombard Noyce</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Smithsonian Institution</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roy Lawrence Rich</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Smithsonian Institution</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benjamin Nathan Sulman</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Oak Ridge National Laboratory</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Angela Victorina Gallego-Sala | Espanhola | University of Exeter |
+| Amy E Zanne | Americana | University of Miami, Cary Institute |
+| Genevieve LaBombard Noyce | Americana | Smithsonian Institution |
+| Roy Lawrence Rich | Americana | Smithsonian Institution |
+| Benjamin Nathan Sulman | Americana | Oak Ridge National Laboratory |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 92774-1, para as seguintes localidades (UF -município ): Goiás/ Município Alto Paraíso de Goiás, localidades: Aldeia Multiétnica: -14.195350° e -47.602499° , Vale Verde: -14.181327° e -47.577427°, Parque Nacional da Chapada dos Veadeiros: -14.041132° e -47.623712° (Principal área de coleta de dados) e Parque Estadual Águas do Paraíso: -14.278687° e -47.735374
 

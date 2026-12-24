@@ -31,7 +31,9 @@ Considerando o Parecer Técnico nº 1.399/CGURG/DAHU/SAES/MS, constante no NUP-S
 
 **Art. 1º** Fica estabelecida a devolução do recurso financeiro de custeio mensal do Pronto Atendimento 24hs e Maternidade Presidente Café Filho - CNES: 2409283, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td><td><p>PERÍODO DE REFERÊNCIA PARA DEVOLUÇÃO</p></td><td><p>VALOR ANUAL REPASSADO A SER DEVOLVIDO R$</p></td></tr><tr><td><p>240360</p></td><td><p>RN</p></td><td><p>EXTREMOZ</p></td><td><p>2409283</p></td><td><p>PRONTO ATENDIMENTO 24HS E MATERNIDADE PRESIDENTE CAFÉ FILHO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA CLÍNICA</p></td><td><p>MUNICIPAL</p></td><td><p>JUNHO/2012 A MAIO DE 2017</p></td><td><p>8.542.216,67</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | ESTABELECIMENTO | DESCRIÇÃO | GESTÃO | PERÍODO DE REFERÊNCIA PARA DEVOLUÇÃO | VALOR ANUAL REPASSADO A SER DEVOLVIDO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 240360 | RN | EXTREMOZ | 2409283 | PRONTO ATENDIMENTO 24HS E MATERNIDADE PRESIDENTE CAFÉ FILHO | LEITOS DE ENFERMARIA DE RETAGUARDA CLÍNICA | MUNICIPAL | JUNHO/2012 A MAIO DE 2017 | 8.542.216,67 |
 
 **Art. 2º** A Secretaria de Atenção Especializada à Saúde adotará os procedimentos junto ao Fundo Municipal de Saúde de Extremoz (RN) para a devolução do recurso financeiro repassado, acrescido da correção monetária prevista em lei, caso ainda não devolvidos, e a baixa no sistema de controle de repasse fundo a fundo do Ministério de Saúde.
 

@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “**ANEXO IV**
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>UF</strong></p> </td> <td> <p><strong>TIPO DE COMBUSTÍVEL (EAC)</strong></p> </td> <td> <p><strong>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> <td> <p><strong>INSCRIÇÃO ESTADUAL</strong></p> </td> <td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>DATA DO INÍCIO DA VIGÊNCIA</strong><br><strong> DA CONCESSÃO</strong></p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>17.246.618/0001-39</p> <p> </p> </td> <td> <p>126.755.560.116</p> <p> </p> </td> <td> <p>ITUMBIARA TRADING COMERCIO IMPORTACAO E EXPORTACAO LTDA</p> </td> <td> <p>31.08.2026</p> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>UF</strong></td><td><strong>TIPO DE COMBUSTÍVEL (EAC)</strong></td><td><strong>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</strong></td><td><strong>CNPJ</strong></td><td><strong>INSCRIÇÃO ESTADUAL</strong></td><td><strong>RAZÃO SOCIAL</strong></td><td><strong>DATA DO INÍCIO DA VIGÊNCIA</strong><br><strong>DA CONCESSÃO</strong></td></tr>
+<tr><td>87</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>17.246.618/0001-39</td><td>126.755.560.116</td><td>ITUMBIARA TRADING COMERCIO IMPORTACAO E EXPORTACAO LTDA</td><td>31.08.2026</td></tr>
+</table>
 
 ”.
 

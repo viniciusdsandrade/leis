@@ -27,7 +27,10 @@ Considerando a deliberação do Plenário do CFMV na 331ª Sessão Plenária Ord
 
 I - CFMV:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>38.094.361,51</p></td><td><p>Despesa Corrente</p></td><td><p>37.627.961,51</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>23.002.400,00</p></td><td><p>Despesa de Capital</p></td><td><p>23.468.800,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>61.096.761,51</p></td><td><p>TOTAL</p></td><td><p>61.096.761,51</p></td></tr></table>
+| Receita Corrente | 38.094.361,51 | Despesa Corrente | 37.627.961,51 |
+| --- | --- | --- | --- |
+| Receita de Capital | 23.002.400,00 | Despesa de Capital | 23.468.800,00 |
+| TOTAL | 61.096.761,51 | TOTAL | 61.096.761,51 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

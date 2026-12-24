@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55075/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55075/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55075"
-sha256_texto: "7fbb018fd9b6cdcffef357df4dd49c8484409eb23d122c528b1e6289599e36e5"
+sha256_texto: "f9241d307f12a17c537d6be3d43bd9696cd8b8dbec278998be9f729298e0aea6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 51, de 12 de agosto de 2014
@@ -27,11 +27,16 @@ O Delegado da Receita Federal do Brasil em Piracicaba, no uso da atribuição qu
 
 **Artigo 2º** – A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código/TIPI  			  			</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Filme  			215mm EFS 108/25 Fosco</p>  		</td>  		<td>  			<p>3920.20.19</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Filme  			BOPP Fosco S 20C 220mm</p>  		</td>  		<td>  			<p>3920.20.19</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Filme 215mm EFS 108/25 Fosco | 3920.20.19 | 15% |
+| Filme BOPP Fosco S 20C 220mm | 3920.20.19 | 15% |
 
 **Artigo 3º** – Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização do produto a seguir relacionado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código/TIPI  			  			</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões  			toucador em barra</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90  			EX 01</p>  		</td>  		<td>  			<p>0%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Sabões toucador em barra | Industrialização | 3401.11.90 EX 01 | 0% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

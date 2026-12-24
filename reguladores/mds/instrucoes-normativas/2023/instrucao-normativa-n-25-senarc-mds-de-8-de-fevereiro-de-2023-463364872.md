@@ -23,7 +23,9 @@ A SECRETÁRIA NACIONAL DE RENDA DE CIDADANIA, no uso das atribuições que lhe c
 
 **Art. 1º** O Anexo IV da Instrução Normativa nº 23/SEDS/SENARC/MC, de 26 de dezembro de 2022, passa a vigorar com as seguintes alterações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para que a interrupção temporária dos efeitos do descumprimento de condicionalidades passe a ser vigente no mês seguinte à sua ativação no Sicon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>17/02/2023</p></td>     </tr>    </tbody>   </table>
+| Mês | Data-limite para que a interrupção temporária dos efeitos do descumprimento de condicionalidades passe a ser vigente no mês seguinte à sua ativação no Sicon |
+| --- | --- |
+| Fevereiro | 17/02/2023 |
 
 **Art. 2º** Esta Instrução Normativa entra em vigor na data de sua publicação.
 

@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>VALOR MENSAL R$</p></td></tr><tr><td><p>PI</p></td><td><p>220770</p></td><td><p>Parnaíba /Piauí</p></td><td><p>Municipal</p></td><td><p>Planície Litorânea</p></td><td><p>Ambulatorial</p></td><td><p>I</p></td><td><p>Portaria nº 132/GM/MS, de 22 de janeiro de 2014 (DOU de 23/01/2014)</p></td><td><p>5149177</p></td><td><p>194.400,00</p></td><td><p>16.200,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL R$ | VALOR MENSAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 220770 | Parnaíba /Piauí | Municipal | Planície Litorânea | Ambulatorial | I | Portaria nº 132/GM/MS, de 22 de janeiro de 2014 (DOU de 23/01/2014) | 5149177 | 194.400,00 | 16.200,00 |

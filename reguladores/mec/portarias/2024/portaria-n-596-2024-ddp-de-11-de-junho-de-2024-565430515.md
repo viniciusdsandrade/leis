@@ -31,6 +31,9 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luís Carlos Iuñes de Oliveira Filho</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Jorge Manuel Rodrigues Tavares</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Luís Carlos Iuñes de Oliveira Filho | 9,20 |
+| 2º | Jorge Manuel Rodrigues Tavares | 7,40 |
 
 CARLA CERDOTE DA SILVA

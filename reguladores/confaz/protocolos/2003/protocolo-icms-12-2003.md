@@ -127,4 +127,62 @@ Brasília, DF, 18 de junho de 2003
 
 ANEXO I - ESTABELECIMENTO ENCOMENDANTE
 
-<table><tr><td>             <p>     1-FILIAL CUIABA    </p>    <p>     BUNGE ALIMENTOS S/A    </p>    <p>     CNPJ  84.046.101/0341 - 79    </p>    <p>     I. E. 13.067.137 - 1    </p>    <p>     Av.  O, N.º 1804 - DISTRITO INDUSTRIAL    </p>    <p>     78098 - 410 - Cuiabá - MT    </p>   </td>  </tr><tr><td>             <p>     2-FILIAL CUIABA    </p>    <p>     BUNGE ALIMENTOS S/A    </p>    <p>     CNPJ  84.046.101/0054 - 03    </p>    <p>     I. E. 13.057.877 - 0    </p>    <p>     Av. O, N.º 1804 Bloco A - DISTRITO INDUSTRIAL    </p>    <p>     78098 - 410  - Cuiabá  - MT    </p>   </td>  </tr><tr><td>             <p>     3-FILIAL RONDONÓPOLIS    </p>    <p>     BUNGE ALIMENTOS S/A    </p>    <p>     CNPJ  84.046.101/0247 - 00    </p>    <p>     I. E. 13.079.418 - 0    </p>    <p>     ROD BR 364 s/n, Km 200, DIST. IND. VETORASO    </p>    <p>     78700 - 000 - Rondonópolis - MT.    </p>   </td>  </tr><tr><td>             <p>     4-FILIAL SORRISO    </p>    <p>     BUNGE ALIMENTOS S/A    </p>    <p>     CNPJ  84.046.101/0348 - 45    </p>    <p>     I. E. 13.195.345 - 1    </p>    <p>     ROD BR 163 s/n, Km 805 - GLEBA ATLÂNTICA    </p>    <p>     78890 - 000 - Sorriso - MT    </p>   </td>  </tr><tr><td>             <p>     5-FILIAL CAMPO VERDE    </p>    <p>     BUNGE ALIMENTOS S/A    </p>    <p>     CNPJ  84.046.101/0331 - 05    </p>    <p>     I. E. 13.181.987 - 9    </p>    <p>     ROD BR 070 s/n, Km 382 - CENTRO    </p>    <p>     78840-000 - Campo Verde-MT    </p>   </td>  </tr></table>
+1-FILIAL CUIABA
+
+BUNGE ALIMENTOS S/A
+
+CNPJ 84.046.101/0341 - 79
+
+I. E. 13.067.137 - 1
+
+Av. O, N.º 1804 - DISTRITO INDUSTRIAL
+
+78098 - 410 - Cuiabá - MT
+
+2-FILIAL CUIABA
+
+BUNGE ALIMENTOS S/A
+
+CNPJ 84.046.101/0054 - 03
+
+I. E. 13.057.877 - 0
+
+Av. O, N.º 1804 Bloco A - DISTRITO INDUSTRIAL
+
+78098 - 410 - Cuiabá - MT
+
+3-FILIAL RONDONÓPOLIS
+
+BUNGE ALIMENTOS S/A
+
+CNPJ 84.046.101/0247 - 00
+
+I. E. 13.079.418 - 0
+
+ROD BR 364 s/n, Km 200, DIST. IND. VETORASO
+
+78700 - 000 - Rondonópolis - MT.
+
+4-FILIAL SORRISO
+
+BUNGE ALIMENTOS S/A
+
+CNPJ 84.046.101/0348 - 45
+
+I. E. 13.195.345 - 1
+
+ROD BR 163 s/n, Km 805 - GLEBA ATLÂNTICA
+
+78890 - 000 - Sorriso - MT
+
+5-FILIAL CAMPO VERDE
+
+BUNGE ALIMENTOS S/A
+
+CNPJ 84.046.101/0331 - 05
+
+I. E. 13.181.987 - 9
+
+ROD BR 070 s/n, Km 382 - CENTRO
+
+78840-000 - Campo Verde-MT

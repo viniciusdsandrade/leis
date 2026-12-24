@@ -43,6 +43,295 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>RECURSO MENSAL SUSPENSO</p></td></tr><tr><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>JAPARATINGA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270720</p></td><td><p>POÇO DAS TRINCHEIRAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270790</p></td><td><p>SANTA LUZIA DO NORTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AM</p></td><td><p>130006</p></td><td><p>AMATURÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AM</p></td><td><p>130080</p></td><td><p>BORBA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AP</p></td><td><p>160010</p></td><td><p>AMAPÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>AP</p></td><td><p>160055</p></td><td><p>PRACUÚBA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290035</p></td><td><p>ADUSTINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290090</p></td><td><p>ALMADINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290210</p></td><td><p>ARACI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290220</p></td><td><p>ARAMARI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290450</p></td><td><p>BROTAS DE MACAÚBAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290930</p></td><td><p>CORRENTINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291240</p></td><td><p>IBIPEBA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291330</p></td><td><p>ICHU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>ILHÉUS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291650</p></td><td><p>ITAPICURU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291830</p></td><td><p>JITAÚNA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291900</p></td><td><p>LAJEDINHO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292120</p></td><td><p>MIGUEL CALMON</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292145</p></td><td><p>MIRANTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292190</p></td><td><p>MUCUGÊ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292260</p></td><td><p>NILO PEÇANHA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292400</p></td><td><p>PAULO AFONSO</p></td><td><p>Municipal</p></td><td><p>R$ 12.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230200</p></td><td><p>BARRO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>CRATO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>CE</p></td><td><p>231160</p></td><td><p>REDENÇÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>CE</p></td><td><p>231200</p></td><td><p>SANTANA DO ACARAÚ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>CE</p></td><td><p>231280</p></td><td><p>SENADOR SÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>CE</p></td><td><p>231330</p></td><td><p>TAUÁ</p></td><td><p>Estadual</p></td><td><p>R$ 12.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320200</p></td><td><p>DORES DO RIO PRETO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>ES</p></td><td><p>320250</p></td><td><p>IBIRAÇU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>520010</p></td><td><p>ABADIÂNIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>520580</p></td><td><p>CORUMBÁ DE GOIÁS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>520590</p></td><td><p>CORUMBAÍBA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>520915</p></td><td><p>GOUVELÂNDIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>521130</p></td><td><p>ITARUMÃ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>521375</p></td><td><p>MONTIVIDIU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>521973</p></td><td><p>SANTO ANTÔNIO DE GOIÁS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>GO</p></td><td><p>522060</p></td><td><p>SILVÂNIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>AÇAILÂNDIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210055</p></td><td><p>AMAPÁ DO MARANHÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210110</p></td><td><p>AXIXÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210180</p></td><td><p>BENEDITO LEITE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210315</p></td><td><p>CENTRO DO GUILHERME</p></td><td><p>Estadual</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210317</p></td><td><p>CENTRO NOVO DO MARANHÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210667</p></td><td><p>MILAGRES DO MARANHÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210760</p></td><td><p>PALMEIRÂNDIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210805</p></td><td><p>PAULINO NEVES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210840</p></td><td><p>PERI MIRIM</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210975</p></td><td><p>SANTA FILOMENA DO MARANHÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210980</p></td><td><p>SANTA HELENA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>211003</p></td><td><p>SANTA LUZIA DO PARUÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>211172</p></td><td><p>SATUBINHA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>310520</p></td><td><p>BANDEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>310650</p></td><td><p>BERILO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>BETIM</p></td><td><p>Municipal</p></td><td><p>R$ 18.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310920</p></td><td><p>BUENÓPOLIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>310940</p></td><td><p>BURITIZEIRO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>310960</p></td><td><p>CACHOEIRA DA PRATA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>311070</p></td><td><p>CAMBUQUIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>311570</p></td><td><p>CENTRAL DE MINAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>311630</p></td><td><p>CIPOTÂNEA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>311670</p></td><td><p>COIMBRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>311980</p></td><td><p>CÓRREGO DANTA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>312000</p></td><td><p>CÓRREGO NOVO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>312320</p></td><td><p>DORES DO INDAIÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>312620</p></td><td><p>FORMOSO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>312650</p></td><td><p>FRANCISCO BADARÓ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>312790</p></td><td><p>GRUPIARA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313000</p></td><td><p>IBITURUNA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313160</p></td><td><p>IRAÍ DE MINAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313210</p></td><td><p>ITACARAMBI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313280</p></td><td><p>ITAMBÉ DO MATO DENTRO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313370</p></td><td><p>ITATIAIUÇU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313690</p></td><td><p>JURUAIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313740</p></td><td><p>LAGOA DOURADA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>313867</p></td><td><p>LUISBURGO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314015</p></td><td><p>MÁRIO CAMPOS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314053</p></td><td><p>MARTINS SOARES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314055</p></td><td><p>MATA VERDE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314460</p></td><td><p>NEPOMUCENO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314465</p></td><td><p>NINHEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314470</p></td><td><p>NOVA ERA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314930</p></td><td><p>PEDRO LEOPOLDO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>314950</p></td><td><p>PEQUERI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315053</p></td><td><p>PINGO-D'ÁGUA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315330</p></td><td><p>PRESIDENTE KUBITSCHEK</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315720</p></td><td><p>SANTA BÁRBARA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315725</p></td><td><p>SANTA BÁRBARA DO LESTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315770</p></td><td><p>SANTA JULIANA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315860</p></td><td><p>SANTANA DO DESERTO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>315940</p></td><td><p>SANTA RITA DE IBITIPOCA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316030</p></td><td><p>SANTO ANTÔNIO DO JACINTO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316140</p></td><td><p>SÃO FRANCISCO DO GLÓRIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316255</p></td><td><p>SÃO JOÃO DO MANHUAÇU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316260</p></td><td><p>SÃO JOÃO DO ORIENTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316510</p></td><td><p>SÃO TOMÁS DE AQUINO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316520</p></td><td><p>SÃO THOMÉ DAS LETRAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316600</p></td><td><p>SENHORA DE OLIVEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>316760</p></td><td><p>SIMONÉSIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500020</p></td><td><p>ÁGUA CLARA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500085</p></td><td><p>ANGÉLICA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500090</p></td><td><p>ANTÔNIO JOÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500350</p></td><td><p>DOURADINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500390</p></td><td><p>FIGUEIRÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510010</p></td><td><p>ACORIZAL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510040</p></td><td><p>ALTO GARÇAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510060</p></td><td><p>ALTO TAQUARI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510180</p></td><td><p>BARRA DO GARÇAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510263</p></td><td><p>CAMPO NOVO DO PARECIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510269</p></td><td><p>CANABRAVA DO NORTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510305</p></td><td><p>CLÁUDIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510330</p></td><td><p>COMODORO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510520</p></td><td><p>JUSCIMEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510618</p></td><td><p>NOVA LACERDA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510629</p></td><td><p>PARANAÍTA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510790</p></td><td><p>SINOP</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510830</p></td><td><p>UNIÃO DO SUL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>MT</p></td><td><p>510835</p></td><td><p>VALE DE SÃO DOMINGOS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150175</p></td><td><p>BREJO GRANDE DO ARAGUAIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150210</p></td><td><p>CAMETÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150250</p></td><td><p>CHAVES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150310</p></td><td><p>GURUPÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150503</p></td><td><p>NOVO PROGRESSO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150790</p></td><td><p>SOURE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PA</p></td><td><p>150815</p></td><td><p>URUARÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PB</p></td><td><p>250200</p></td><td><p>BELÉM DO BREJO DO CRUZ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PB</p></td><td><p>250290</p></td><td><p>BREJO DOS SANTOS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PB</p></td><td><p>250400</p></td><td><p>CAMPINA GRANDE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PB</p></td><td><p>251650</p></td><td><p>TAPEROÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PE</p></td><td><p>260030</p></td><td><p>AGRESTINA</p></td><td><p>Estadual</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PE</p></td><td><p>260110</p></td><td><p>ARARIPINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PE</p></td><td><p>261090</p></td><td><p>PESQUEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PE</p></td><td><p>261410</p></td><td><p>SERTÂNIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PE</p></td><td><p>261470</p></td><td><p>TACAIMBÓ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220080</p></td><td><p>ANTÔNIO ALMEIDA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220435</p></td><td><p>GEMINIANO</p></td><td><p>Estadual</p></td><td><p>R$7.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220785</p></td><td><p>PAVUSSU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220940</p></td><td><p>SANTO ANTÔNIO DE LISBOA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410030</p></td><td><p>AGUDOS DO SUL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410050</p></td><td><p>ALTÔNIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410110</p></td><td><p>ANDIRÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410500</p></td><td><p>CATANDUVAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410520</p></td><td><p>CERRO AZUL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410765</p></td><td><p>FAZENDA RIO GRANDE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410770</p></td><td><p>FÊNIX</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410832</p></td><td><p>FRANCISCO ALVES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410975</p></td><td><p>IBEMA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410990</p></td><td><p>ICARAÍMA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411100</p></td><td><p>ITAMBARACÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411373</p></td><td><p>LUIZIANA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411480</p></td><td><p>MARIALVA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411550</p></td><td><p>MARUMBI</p></td><td><p>Municipal</p></td><td><p>R$7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411695</p></td><td><p>NOVA ESPERANÇA DO SUDOESTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411730</p></td><td><p>ORTIGUEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411800</p></td><td><p>PARAÍSO DO NORTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411860</p></td><td><p>PAULA FREITAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411950</p></td><td><p>PIRAQUARA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412030</p></td><td><p>PORTO VITÓRIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412110</p></td><td><p>QUINTA DO SOL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412440</p></td><td><p>SANTO ANTÔNIO DO SUDOESTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412640</p></td><td><p>SERTANEJA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412785</p></td><td><p>TRÊS BARRAS DO PARANÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>BELFORD ROXO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330160</p></td><td><p>DUAS BARRAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>MAGÉ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330520</p></td><td><p>SÃO PEDRO DA ALDEIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>240140</p></td><td><p>BAÍA FORMOSA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>240790</p></td><td><p>MONTE DAS GAMELEIRAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>240870</p></td><td><p>PARAÚ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>240880</p></td><td><p>PARAZINHO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>240910</p></td><td><p>PASSA E FICA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>241110</p></td><td><p>RUY BARBOSA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>241430</p></td><td><p>TIMBAÚBA DOS BATISTAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>241445</p></td><td><p>TRIUNFO POTIGUAR</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RN</p></td><td><p>241450</p></td><td><p>UMARIZAL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RO</p></td><td><p>110011</p></td><td><p>JARU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430085</p></td><td><p>ARAMBARÉ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430240</p></td><td><p>BOM RETIRO DO SUL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430310</p></td><td><p>CACHOEIRINHA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430540</p></td><td><p>CHIAPETTA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430545</p></td><td><p>CIDREIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430570</p></td><td><p>CONDOR</p></td><td><p>Estadual</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430845</p></td><td><p>FORTALEZA DOS VALOS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431115</p></td><td><p>JÓIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431120</p></td><td><p>JÚLIO DE CASTILHOS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431142</p></td><td><p>LAJEADO DO BUGRE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431210</p></td><td><p>MATA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431247</p></td><td><p>MORRO REUTER</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431337</p></td><td><p>NOVA SANTA RITA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431380</p></td><td><p>PALMITINHO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431500</p></td><td><p>PORTO LUCENA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431550</p></td><td><p>RESTINGA SECA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431647</p></td><td><p>SALVADOR DAS MISSÕES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431790</p></td><td><p>SANTO CRISTO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431920</p></td><td><p>SÃO NICOLAU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432050</p></td><td><p>SERTÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432067</p></td><td><p>SINIMBU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432132</p></td><td><p>TAQUARUÇU DO SUL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432149</p></td><td><p>TOROPI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432237</p></td><td><p>UNISTALDA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420010</p></td><td><p>ABELARDO LUZ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420209</p></td><td><p>BARRA BONITA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420395</p></td><td><p>CAPIVARI DE BAIXO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420580</p></td><td><p>GARUVA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420768</p></td><td><p>IPUAÇU</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420870</p></td><td><p>JACINTO MACHADO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420960</p></td><td><p>LAURO MULLER</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421020</p></td><td><p>MAJOR GERCINO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421090</p></td><td><p>MODELO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421105</p></td><td><p>MONTE CARLO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>PALHOÇA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421265</p></td><td><p>PESCARIA BRAVA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421300</p></td><td><p>PINHEIRO PRETO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421390</p></td><td><p>PRESIDENTE CASTELLO BRANCO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421440</p></td><td><p>RIO DAS ANTAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421530</p></td><td><p>SALETE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421810</p></td><td><p>TIMBÉ DO SUL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421917</p></td><td><p>VARGEM BONITA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421930</p></td><td><p>VIDEIRA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>421960</p></td><td><p>XAVANTINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SE</p></td><td><p>280150</p></td><td><p>CARMÓPOLIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SE</p></td><td><p>280160</p></td><td><p>CEDRO DE SÃO JOÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SE</p></td><td><p>280210</p></td><td><p>ESTÂNCIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SE</p></td><td><p>280430</p></td><td><p>MURIBECA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>350090</p></td><td><p>ALTAIR</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>350395</p></td><td><p>ASPÁSIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>351015</p></td><td><p>CANITAR</p></td><td><p>Municipal</p></td><td><p>R$ 12.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351070</p></td><td><p>CARDOSO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>351080</p></td><td><p>CASA BRANCA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr></table>
+| UF | CÓDIGO | MUNICÍPIO | GESTÃO | RECURSO MENSAL SUSPENSO |
+| --- | --- | --- | --- | --- |
+| AL | 270020 | ANADIA | Municipal | R$ 7.500,00 |
+| AL | 270070 | BATALHA | Municipal | R$ 7.500,00 |
+| AL | 270235 | CRAÍBAS | Municipal | R$ 7.500,00 |
+| AL | 270360 | JAPARATINGA | Municipal | R$ 7.500,00 |
+| AL | 270450 | MARAGOGI | Municipal | R$ 7.500,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | Municipal | R$ 7.500,00 |
+| AL | 270720 | POÇO DAS TRINCHEIRAS | Municipal | R$ 7.500,00 |
+| AL | 270790 | SANTA LUZIA DO NORTE | Municipal | R$ 7.500,00 |
+| AM | 130006 | AMATURÁ | Municipal | R$ 7.500,00 |
+| AM | 130080 | BORBA | Municipal | R$ 7.500,00 |
+| AP | 160010 | AMAPÁ | Municipal | R$ 7.500,00 |
+| AP | 160055 | PRACUÚBA | Municipal | R$ 7.500,00 |
+| BA | 290035 | ADUSTINA | Municipal | R$ 7.500,00 |
+| BA | 290090 | ALMADINA | Municipal | R$ 7.500,00 |
+| BA | 290210 | ARACI | Municipal | R$ 7.500,00 |
+| BA | 290220 | ARAMARI | Municipal | R$ 7.500,00 |
+| BA | 290450 | BROTAS DE MACAÚBAS | Municipal | R$ 7.500,00 |
+| BA | 290930 | CORRENTINA | Municipal | R$ 7.500,00 |
+| BA | 291240 | IBIPEBA | Municipal | R$ 7.500,00 |
+| BA | 291330 | ICHU | Municipal | R$ 7.500,00 |
+| BA | 291360 | ILHÉUS | Municipal | R$ 7.500,00 |
+| BA | 291650 | ITAPICURU | Municipal | R$ 7.500,00 |
+| BA | 291830 | JITAÚNA | Municipal | R$ 7.500,00 |
+| BA | 291900 | LAJEDINHO | Municipal | R$ 7.500,00 |
+| BA | 292120 | MIGUEL CALMON | Municipal | R$ 7.500,00 |
+| BA | 292145 | MIRANTE | Municipal | R$ 7.500,00 |
+| BA | 292190 | MUCUGÊ | Municipal | R$ 7.500,00 |
+| BA | 292260 | NILO PEÇANHA | Municipal | R$ 7.500,00 |
+| BA | 292400 | PAULO AFONSO | Municipal | R$ 12.000,00 |
+| CE | 230200 | BARRO | Municipal | R$ 7.500,00 |
+| CE | 230420 | CRATO | Municipal | R$ 7.500,00 |
+| CE | 231160 | REDENÇÃO | Municipal | R$ 7.500,00 |
+| CE | 231200 | SANTANA DO ACARAÚ | Municipal | R$ 7.500,00 |
+| CE | 231280 | SENADOR SÁ | Municipal | R$ 7.500,00 |
+| CE | 231330 | TAUÁ | Estadual | R$ 12.000,00 |
+| ES | 320200 | DORES DO RIO PRETO | Municipal | R$ 7.500,00 |
+| ES | 320250 | IBIRAÇU | Municipal | R$ 7.500,00 |
+| GO | 520010 | ABADIÂNIA | Municipal | R$ 7.500,00 |
+| GO | 520580 | CORUMBÁ DE GOIÁS | Municipal | R$ 7.500,00 |
+| GO | 520590 | CORUMBAÍBA | Municipal | R$ 7.500,00 |
+| GO | 520915 | GOUVELÂNDIA | Municipal | R$ 7.500,00 |
+| GO | 521130 | ITARUMÃ | Municipal | R$ 7.500,00 |
+| GO | 521375 | MONTIVIDIU | Municipal | R$ 7.500,00 |
+| GO | 521973 | SANTO ANTÔNIO DE GOIÁS | Municipal | R$ 7.500,00 |
+| GO | 522060 | SILVÂNIA | Municipal | R$ 7.500,00 |
+| MA | 210005 | AÇAILÂNDIA | Municipal | R$ 7.500,00 |
+| MA | 210055 | AMAPÁ DO MARANHÃO | Municipal | R$ 7.500,00 |
+| MA | 210110 | AXIXÁ | Municipal | R$ 7.500,00 |
+| MA | 210180 | BENEDITO LEITE | Municipal | R$ 7.500,00 |
+| MA | 210315 | CENTRO DO GUILHERME | Estadual | R$ 7.500,00 |
+| MA | 210317 | CENTRO NOVO DO MARANHÃO | Municipal | R$ 7.500,00 |
+| MA | 210667 | MILAGRES DO MARANHÃO | Municipal | R$ 7.500,00 |
+| MA | 210760 | PALMEIRÂNDIA | Municipal | R$ 7.500,00 |
+| MA | 210805 | PAULINO NEVES | Municipal | R$ 7.500,00 |
+| MA | 210840 | PERI MIRIM | Municipal | R$ 7.500,00 |
+| MA | 210975 | SANTA FILOMENA DO MARANHÃO | Municipal | R$ 7.500,00 |
+| MA | 210980 | SANTA HELENA | Municipal | R$ 7.500,00 |
+| MA | 211003 | SANTA LUZIA DO PARUÁ | Municipal | R$ 7.500,00 |
+| MA | 211172 | SATUBINHA | Municipal | R$ 7.500,00 |
+| MG | 310520 | BANDEIRA | Municipal | R$ 7.500,00 |
+| MG | 310650 | BERILO | Municipal | R$ 7.500,00 |
+| MG | 310670 | BETIM | Municipal | R$ 18.000,00 |
+| MG | 310920 | BUENÓPOLIS | Municipal | R$ 7.500,00 |
+| MG | 310940 | BURITIZEIRO | Municipal | R$ 7.500,00 |
+| MG | 310960 | CACHOEIRA DA PRATA | Municipal | R$ 7.500,00 |
+| MG | 311070 | CAMBUQUIRA | Municipal | R$ 7.500,00 |
+| MG | 311570 | CENTRAL DE MINAS | Municipal | R$ 7.500,00 |
+| MG | 311630 | CIPOTÂNEA | Municipal | R$ 7.500,00 |
+| MG | 311670 | COIMBRA | Municipal | R$ 7.500,00 |
+| MG | 311860 | CONTAGEM | Municipal | R$ 7.500,00 |
+| MG | 311980 | CÓRREGO DANTA | Municipal | R$ 7.500,00 |
+| MG | 312000 | CÓRREGO NOVO | Municipal | R$ 7.500,00 |
+| MG | 312320 | DORES DO INDAIÁ | Municipal | R$ 7.500,00 |
+| MG | 312620 | FORMOSO | Municipal | R$ 7.500,00 |
+| MG | 312650 | FRANCISCO BADARÓ | Municipal | R$ 7.500,00 |
+| MG | 312790 | GRUPIARA | Municipal | R$ 7.500,00 |
+| MG | 313000 | IBITURUNA | Municipal | R$ 7.500,00 |
+| MG | 313160 | IRAÍ DE MINAS | Municipal | R$ 7.500,00 |
+| MG | 313210 | ITACARAMBI | Municipal | R$ 7.500,00 |
+| MG | 313280 | ITAMBÉ DO MATO DENTRO | Municipal | R$ 7.500,00 |
+| MG | 313370 | ITATIAIUÇU | Municipal | R$ 7.500,00 |
+| MG | 313690 | JURUAIA | Municipal | R$ 7.500,00 |
+| MG | 313740 | LAGOA DOURADA | Municipal | R$ 7.500,00 |
+| MG | 313867 | LUISBURGO | Municipal | R$ 7.500,00 |
+| MG | 314015 | MÁRIO CAMPOS | Municipal | R$ 7.500,00 |
+| MG | 314053 | MARTINS SOARES | Municipal | R$ 7.500,00 |
+| MG | 314055 | MATA VERDE | Municipal | R$ 7.500,00 |
+| MG | 314460 | NEPOMUCENO | Municipal | R$ 7.500,00 |
+| MG | 314465 | NINHEIRA | Municipal | R$ 7.500,00 |
+| MG | 314470 | NOVA ERA | Municipal | R$ 7.500,00 |
+| MG | 314930 | PEDRO LEOPOLDO | Municipal | R$ 7.500,00 |
+| MG | 314950 | PEQUERI | Municipal | R$ 7.500,00 |
+| MG | 315053 | PINGO-D'ÁGUA | Municipal | R$ 7.500,00 |
+| MG | 315330 | PRESIDENTE KUBITSCHEK | Municipal | R$ 7.500,00 |
+| MG | 315720 | SANTA BÁRBARA | Municipal | R$ 7.500,00 |
+| MG | 315725 | SANTA BÁRBARA DO LESTE | Municipal | R$ 7.500,00 |
+| MG | 315770 | SANTA JULIANA | Municipal | R$ 7.500,00 |
+| MG | 315860 | SANTANA DO DESERTO | Municipal | R$ 7.500,00 |
+| MG | 315940 | SANTA RITA DE IBITIPOCA | Municipal | R$ 7.500,00 |
+| MG | 316030 | SANTO ANTÔNIO DO JACINTO | Municipal | R$ 7.500,00 |
+| MG | 316140 | SÃO FRANCISCO DO GLÓRIA | Municipal | R$ 7.500,00 |
+| MG | 316255 | SÃO JOÃO DO MANHUAÇU | Municipal | R$ 7.500,00 |
+| MG | 316260 | SÃO JOÃO DO ORIENTE | Municipal | R$ 7.500,00 |
+| MG | 316510 | SÃO TOMÁS DE AQUINO | Municipal | R$ 7.500,00 |
+| MG | 316520 | SÃO THOMÉ DAS LETRAS | Municipal | R$ 7.500,00 |
+| MG | 316600 | SENHORA DE OLIVEIRA | Municipal | R$ 7.500,00 |
+| MG | 316760 | SIMONÉSIA | Municipal | R$ 7.500,00 |
+| MS | 500020 | ÁGUA CLARA | Municipal | R$ 7.500,00 |
+| MS | 500085 | ANGÉLICA | Municipal | R$ 7.500,00 |
+| MS | 500090 | ANTÔNIO JOÃO | Municipal | R$ 7.500,00 |
+| MS | 500350 | DOURADINA | Municipal | R$ 7.500,00 |
+| MS | 500390 | FIGUEIRÃO | Municipal | R$ 7.500,00 |
+| MT | 510010 | ACORIZAL | Municipal | R$ 7.500,00 |
+| MT | 510040 | ALTO GARÇAS | Municipal | R$ 7.500,00 |
+| MT | 510060 | ALTO TAQUARI | Municipal | R$ 7.500,00 |
+| MT | 510180 | BARRA DO GARÇAS | Municipal | R$ 7.500,00 |
+| MT | 510263 | CAMPO NOVO DO PARECIS | Municipal | R$ 7.500,00 |
+| MT | 510269 | CANABRAVA DO NORTE | Municipal | R$ 7.500,00 |
+| MT | 510305 | CLÁUDIA | Municipal | R$ 7.500,00 |
+| MT | 510330 | COMODORO | Municipal | R$ 7.500,00 |
+| MT | 510520 | JUSCIMEIRA | Municipal | R$ 7.500,00 |
+| MT | 510618 | NOVA LACERDA | Municipal | R$ 7.500,00 |
+| MT | 510629 | PARANAÍTA | Municipal | R$ 7.500,00 |
+| MT | 510790 | SINOP | Municipal | R$ 7.500,00 |
+| MT | 510830 | UNIÃO DO SUL | Municipal | R$ 7.500,00 |
+| MT | 510835 | VALE DE SÃO DOMINGOS | Municipal | R$ 7.500,00 |
+| PA | 150175 | BREJO GRANDE DO ARAGUAIA | Municipal | R$ 7.500,00 |
+| PA | 150210 | CAMETÁ | Municipal | R$ 7.500,00 |
+| PA | 150250 | CHAVES | Municipal | R$ 7.500,00 |
+| PA | 150310 | GURUPÁ | Municipal | R$ 7.500,00 |
+| PA | 150503 | NOVO PROGRESSO | Municipal | R$ 7.500,00 |
+| PA | 150790 | SOURE | Municipal | R$ 7.500,00 |
+| PA | 150815 | URUARÁ | Municipal | R$ 7.500,00 |
+| PB | 250200 | BELÉM DO BREJO DO CRUZ | Municipal | R$ 7.500,00 |
+| PB | 250290 | BREJO DOS SANTOS | Municipal | R$ 7.500,00 |
+| PB | 250400 | CAMPINA GRANDE | Municipal | R$ 7.500,00 |
+| PB | 251650 | TAPEROÁ | Municipal | R$ 7.500,00 |
+| PE | 260030 | AGRESTINA | Estadual | R$ 7.500,00 |
+| PE | 260110 | ARARIPINA | Municipal | R$ 7.500,00 |
+| PE | 261090 | PESQUEIRA | Municipal | R$ 7.500,00 |
+| PE | 261410 | SERTÂNIA | Municipal | R$ 7.500,00 |
+| PE | 261470 | TACAIMBÓ | Municipal | R$ 7.500,00 |
+| PI | 220080 | ANTÔNIO ALMEIDA | Municipal | R$ 7.500,00 |
+| PI | 220435 | GEMINIANO | Estadual | R$7.500,00 |
+| PI | 220785 | PAVUSSU | Municipal | R$ 7.500,00 |
+| PI | 220940 | SANTO ANTÔNIO DE LISBOA | Municipal | R$ 7.500,00 |
+| PR | 410030 | AGUDOS DO SUL | Municipal | R$ 7.500,00 |
+| PR | 410050 | ALTÔNIA | Municipal | R$ 7.500,00 |
+| PR | 410110 | ANDIRÁ | Municipal | R$ 7.500,00 |
+| PR | 410500 | CATANDUVAS | Municipal | R$ 7.500,00 |
+| PR | 410520 | CERRO AZUL | Municipal | R$ 7.500,00 |
+| PR | 410765 | FAZENDA RIO GRANDE | Municipal | R$ 7.500,00 |
+| PR | 410770 | FÊNIX | Municipal | R$ 7.500,00 |
+| PR | 410832 | FRANCISCO ALVES | Municipal | R$ 7.500,00 |
+| PR | 410975 | IBEMA | Municipal | R$ 7.500,00 |
+| PR | 410990 | ICARAÍMA | Municipal | R$ 7.500,00 |
+| PR | 411100 | ITAMBARACÁ | Municipal | R$ 7.500,00 |
+| PR | 411373 | LUIZIANA | Municipal | R$ 7.500,00 |
+| PR | 411480 | MARIALVA | Municipal | R$ 7.500,00 |
+| PR | 411550 | MARUMBI | Municipal | R$7.500,00 |
+| PR | 411695 | NOVA ESPERANÇA DO SUDOESTE | Municipal | R$ 7.500,00 |
+| PR | 411730 | ORTIGUEIRA | Municipal | R$ 7.500,00 |
+| PR | 411800 | PARAÍSO DO NORTE | Municipal | R$ 7.500,00 |
+| PR | 411860 | PAULA FREITAS | Municipal | R$ 7.500,00 |
+| PR | 411950 | PIRAQUARA | Municipal | R$ 7.500,00 |
+| PR | 412030 | PORTO VITÓRIA | Municipal | R$ 7.500,00 |
+| PR | 412110 | QUINTA DO SOL | Municipal | R$ 7.500,00 |
+| PR | 412440 | SANTO ANTÔNIO DO SUDOESTE | Municipal | R$ 7.500,00 |
+| PR | 412640 | SERTANEJA | Municipal | R$ 7.500,00 |
+| PR | 412785 | TRÊS BARRAS DO PARANÁ | Municipal | R$ 7.500,00 |
+| RJ | 330045 | BELFORD ROXO | Municipal | R$ 7.500,00 |
+| RJ | 330160 | DUAS BARRAS | Municipal | R$ 7.500,00 |
+| RJ | 330250 | MAGÉ | Municipal | R$ 7.500,00 |
+| RJ | 330520 | SÃO PEDRO DA ALDEIA | Municipal | R$ 7.500,00 |
+| RN | 240140 | BAÍA FORMOSA | Municipal | R$ 7.500,00 |
+| RN | 240790 | MONTE DAS GAMELEIRAS | Municipal | R$ 7.500,00 |
+| RN | 240870 | PARAÚ | Municipal | R$ 7.500,00 |
+| RN | 240880 | PARAZINHO | Municipal | R$ 7.500,00 |
+| RN | 240910 | PASSA E FICA | Municipal | R$ 7.500,00 |
+| RN | 241110 | RUY BARBOSA | Municipal | R$ 7.500,00 |
+| RN | 241430 | TIMBAÚBA DOS BATISTAS | Municipal | R$ 7.500,00 |
+| RN | 241445 | TRIUNFO POTIGUAR | Municipal | R$ 7.500,00 |
+| RN | 241450 | UMARIZAL | Municipal | R$ 7.500,00 |
+| RO | 110011 | JARU | Municipal | R$ 7.500,00 |
+| RS | 430085 | ARAMBARÉ | Municipal | R$ 7.500,00 |
+| RS | 430240 | BOM RETIRO DO SUL | Municipal | R$ 7.500,00 |
+| RS | 430310 | CACHOEIRINHA | Municipal | R$ 7.500,00 |
+| RS | 430540 | CHIAPETTA | Municipal | R$ 7.500,00 |
+| RS | 430545 | CIDREIRA | Municipal | R$ 7.500,00 |
+| RS | 430570 | CONDOR | Estadual | R$ 7.500,00 |
+| RS | 430845 | FORTALEZA DOS VALOS | Municipal | R$ 7.500,00 |
+| RS | 431115 | JÓIA | Municipal | R$ 7.500,00 |
+| RS | 431120 | JÚLIO DE CASTILHOS | Municipal | R$ 7.500,00 |
+| RS | 431142 | LAJEADO DO BUGRE | Municipal | R$ 7.500,00 |
+| RS | 431210 | MATA | Municipal | R$ 7.500,00 |
+| RS | 431247 | MORRO REUTER | Municipal | R$ 7.500,00 |
+| RS | 431337 | NOVA SANTA RITA | Municipal | R$ 7.500,00 |
+| RS | 431380 | PALMITINHO | Municipal | R$ 7.500,00 |
+| RS | 431500 | PORTO LUCENA | Municipal | R$ 7.500,00 |
+| RS | 431550 | RESTINGA SECA | Municipal | R$ 7.500,00 |
+| RS | 431647 | SALVADOR DAS MISSÕES | Municipal | R$ 7.500,00 |
+| RS | 431790 | SANTO CRISTO | Municipal | R$ 7.500,00 |
+| RS | 431920 | SÃO NICOLAU | Municipal | R$ 7.500,00 |
+| RS | 432050 | SERTÃO | Municipal | R$ 7.500,00 |
+| RS | 432067 | SINIMBU | Municipal | R$ 7.500,00 |
+| RS | 432132 | TAQUARUÇU DO SUL | Municipal | R$ 7.500,00 |
+| RS | 432149 | TOROPI | Municipal | R$ 7.500,00 |
+| RS | 432237 | UNISTALDA | Municipal | R$ 7.500,00 |
+| SC | 420010 | ABELARDO LUZ | Municipal | R$ 7.500,00 |
+| SC | 420209 | BARRA BONITA | Municipal | R$ 7.500,00 |
+| SC | 420395 | CAPIVARI DE BAIXO | Municipal | R$ 7.500,00 |
+| SC | 420580 | GARUVA | Municipal | R$ 7.500,00 |
+| SC | 420768 | IPUAÇU | Municipal | R$ 7.500,00 |
+| SC | 420870 | JACINTO MACHADO | Municipal | R$ 7.500,00 |
+| SC | 420960 | LAURO MULLER | Municipal | R$ 7.500,00 |
+| SC | 421020 | MAJOR GERCINO | Municipal | R$ 7.500,00 |
+| SC | 421090 | MODELO | Municipal | R$ 7.500,00 |
+| SC | 421105 | MONTE CARLO | Municipal | R$ 7.500,00 |
+| SC | 421190 | PALHOÇA | Municipal | R$ 7.500,00 |
+| SC | 421265 | PESCARIA BRAVA | Municipal | R$ 7.500,00 |
+| SC | 421300 | PINHEIRO PRETO | Municipal | R$ 7.500,00 |
+| SC | 421390 | PRESIDENTE CASTELLO BRANCO | Municipal | R$ 7.500,00 |
+| SC | 421440 | RIO DAS ANTAS | Municipal | R$ 7.500,00 |
+| SC | 421530 | SALETE | Municipal | R$ 7.500,00 |
+| SC | 421810 | TIMBÉ DO SUL | Municipal | R$ 7.500,00 |
+| SC | 421917 | VARGEM BONITA | Municipal | R$ 7.500,00 |
+| SC | 421930 | VIDEIRA | Municipal | R$ 7.500,00 |
+| SC | 421960 | XAVANTINA | Municipal | R$ 7.500,00 |
+| SE | 280150 | CARMÓPOLIS | Municipal | R$ 7.500,00 |
+| SE | 280160 | CEDRO DE SÃO JOÃO | Municipal | R$ 7.500,00 |
+| SE | 280210 | ESTÂNCIA | Municipal | R$ 7.500,00 |
+| SE | 280430 | MURIBECA | Municipal | R$ 7.500,00 |
+| SP | 350090 | ALTAIR | Municipal | R$ 7.500,00 |
+| SP | 350395 | ASPÁSIA | Municipal | R$ 7.500,00 |
+| SP | 351015 | CANITAR | Municipal | R$ 12.000,00 |
+| SP | 351070 | CARDOSO | Municipal | R$ 7.500,00 |
+| SP | 351080 | CASA BRANCA | Municipal | R$ 7.500,00 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>351140</p></td><td><p>CERQUEIRA CÉSAR</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>351600</p></td><td><p>FLÓRIDA PAULISTA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>351660</p></td><td><p>GÁLIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>351910</p></td><td><p>IACANGA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>352180</p></td><td><p>ITAÍ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>352265</p></td><td><p>ITAPIRAPUÃ PAULISTA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>352270</p></td><td><p>ITÁPOLIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>352330</p></td><td><p>ITARIRI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>352420</p></td><td><p>JABORANDI</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>352760</p></td><td><p>LUÍS ANTÔNIO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>353040</p></td><td><p>MIRASSOLÂNDIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>353060</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>353140</p></td><td><p>MONTE APRAZÍVEL</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>353150</p></td><td><p>MONTE AZUL PAULISTA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>353890</p></td><td><p>PIRAJUÍ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>353930</p></td><td><p>PIRASSUNUNGA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354075</p></td><td><p>POTIM</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354090</p></td><td><p>PRADÓPOLIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354190</p></td><td><p>QUELUZ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354460</p></td><td><p>SABINO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354540</p></td><td><p>SALTO GRANDE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354750</p></td><td><p>SANTA RITA DO PASSA QUATRO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354805</p></td><td><p>SANTO ANTÔNIO DO ARACANGUÁ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>354920</p></td><td><p>SÃO JOÃO DAS DUAS PONTES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>355190</p></td><td><p>SEVERÍNIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>355330</p></td><td><p>TAMBAÚ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>355430</p></td><td><p>TEODORO SAMPAIO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>355480</p></td><td><p>TREMEMBÉ</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>355720</p></td><td><p>CHAVANTES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170130</p></td><td><p>ARAGOMINAS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170230</p></td><td><p>ARAPOEMA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170510</p></td><td><p>CHAPADA DA NATIVIDADE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170600</p></td><td><p>COUTO MAGALHÃES</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170700</p></td><td><p>DIANÓPOLIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170740</p></td><td><p>ESPERANTINA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170830</p></td><td><p>GOIANORTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>170900</p></td><td><p>GOIATINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171190</p></td><td><p>LAGOA DA CONFUSÃO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171245</p></td><td><p>LUZINÓPOLIS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171250</p></td><td><p>MARIANÓPOLIS DO TOCANTINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171280</p></td><td><p>MAURILÂNDIA DO TOCANTINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171360</p></td><td><p>MONTE DO CARMO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171395</p></td><td><p>MURICILÂNDIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171830</p></td><td><p>PRAIA NORTE</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171875</p></td><td><p>RIO SONO</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171886</p></td><td><p>SANTA FÉ DO ARAGUAIA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>171888</p></td><td><p>SANTA MARIA DO TOCANTINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>172000</p></td><td><p>SANTA TEREZINHA DO TOCANTINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>172015</p></td><td><p>SÃO FÉLIX DO TOCANTINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>172125</p></td><td><p>TUPIRAMA</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p></td></tr><tr><td><p>TO</p></td><td><p>172130</p></td><td><p>TUPIRATINS</p></td><td><p>Municipal</p></td><td><p>R$ 7.500,00</p><p></p></td></tr></table>
+| SP | 351140 | CERQUEIRA CÉSAR | Municipal | R$ 7.500,00 |
+| --- | --- | --- | --- | --- |
+| SP | 351600 | FLÓRIDA PAULISTA | Municipal | R$ 7.500,00 |
+| SP | 351660 | GÁLIA | Municipal | R$ 7.500,00 |
+| SP | 351910 | IACANGA | Municipal | R$ 7.500,00 |
+| SP | 352180 | ITAÍ | Municipal | R$ 7.500,00 |
+| SP | 352265 | ITAPIRAPUÃ PAULISTA | Municipal | R$ 7.500,00 |
+| SP | 352270 | ITÁPOLIS | Municipal | R$ 7.500,00 |
+| SP | 352330 | ITARIRI | Municipal | R$ 7.500,00 |
+| SP | 352420 | JABORANDI | Municipal | R$ 7.500,00 |
+| SP | 352760 | LUÍS ANTÔNIO | Municipal | R$ 7.500,00 |
+| SP | 353040 | MIRASSOLÂNDIA | Municipal | R$ 7.500,00 |
+| SP | 353060 | MOGI DAS CRUZES | Municipal | R$ 7.500,00 |
+| SP | 353140 | MONTE APRAZÍVEL | Municipal | R$ 7.500,00 |
+| SP | 353150 | MONTE AZUL PAULISTA | Municipal | R$ 7.500,00 |
+| SP | 353890 | PIRAJUÍ | Municipal | R$ 7.500,00 |
+| SP | 353930 | PIRASSUNUNGA | Municipal | R$ 7.500,00 |
+| SP | 354075 | POTIM | Municipal | R$ 7.500,00 |
+| SP | 354090 | PRADÓPOLIS | Municipal | R$ 7.500,00 |
+| SP | 354190 | QUELUZ | Municipal | R$ 7.500,00 |
+| SP | 354460 | SABINO | Municipal | R$ 7.500,00 |
+| SP | 354540 | SALTO GRANDE | Municipal | R$ 7.500,00 |
+| SP | 354750 | SANTA RITA DO PASSA QUATRO | Municipal | R$ 7.500,00 |
+| SP | 354805 | SANTO ANTÔNIO DO ARACANGUÁ | Municipal | R$ 7.500,00 |
+| SP | 354920 | SÃO JOÃO DAS DUAS PONTES | Municipal | R$ 7.500,00 |
+| SP | 355190 | SEVERÍNIA | Municipal | R$ 7.500,00 |
+| SP | 355330 | TAMBAÚ | Municipal | R$ 7.500,00 |
+| SP | 355430 | TEODORO SAMPAIO | Municipal | R$ 7.500,00 |
+| SP | 355480 | TREMEMBÉ | Municipal | R$ 7.500,00 |
+| SP | 355720 | CHAVANTES | Municipal | R$ 7.500,00 |
+| TO | 170130 | ARAGOMINAS | Municipal | R$ 7.500,00 |
+| TO | 170230 | ARAPOEMA | Municipal | R$ 7.500,00 |
+| TO | 170510 | CHAPADA DA NATIVIDADE | Municipal | R$ 7.500,00 |
+| TO | 170600 | COUTO MAGALHÃES | Municipal | R$ 7.500,00 |
+| TO | 170700 | DIANÓPOLIS | Municipal | R$ 7.500,00 |
+| TO | 170740 | ESPERANTINA | Municipal | R$ 7.500,00 |
+| TO | 170830 | GOIANORTE | Municipal | R$ 7.500,00 |
+| TO | 170900 | GOIATINS | Municipal | R$ 7.500,00 |
+| TO | 171190 | LAGOA DA CONFUSÃO | Municipal | R$ 7.500,00 |
+| TO | 171245 | LUZINÓPOLIS | Municipal | R$ 7.500,00 |
+| TO | 171250 | MARIANÓPOLIS DO TOCANTINS | Municipal | R$ 7.500,00 |
+| TO | 171280 | MAURILÂNDIA DO TOCANTINS | Municipal | R$ 7.500,00 |
+| TO | 171360 | MONTE DO CARMO | Municipal | R$ 7.500,00 |
+| TO | 171395 | MURICILÂNDIA | Municipal | R$ 7.500,00 |
+| TO | 171830 | PRAIA NORTE | Municipal | R$ 7.500,00 |
+| TO | 171875 | RIO SONO | Municipal | R$ 7.500,00 |
+| TO | 171886 | SANTA FÉ DO ARAGUAIA | Municipal | R$ 7.500,00 |
+| TO | 171888 | SANTA MARIA DO TOCANTINS | Municipal | R$ 7.500,00 |
+| TO | 172000 | SANTA TEREZINHA DO TOCANTINS | Municipal | R$ 7.500,00 |
+| TO | 172015 | SÃO FÉLIX DO TOCANTINS | Municipal | R$ 7.500,00 |
+| TO | 172125 | TUPIRAMA | Municipal | R$ 7.500,00 |
+| TO | 172130 | TUPIRATINS | Municipal | R$ 7.500,00 |

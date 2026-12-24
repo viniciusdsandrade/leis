@@ -51,4 +51,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE LEITO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS QUALIFICADOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510340</p></td>      <td rowspan="1" colspan="1"><p>CUIABÁ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>2659107</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>UCINCO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 39.420,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO DE LEITO | Nº DE LEITOS QUALIFICADOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510340 | CUIABÁ | HOSPITAL GERAL | 2659107 | MUNICIPAL | UCINCO | 1 | R$ 39.420,00 |

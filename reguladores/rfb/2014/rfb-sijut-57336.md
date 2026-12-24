@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57336/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57336"
-sha256_texto: "b578a3dc405004ea5e03ae2565c1fe34e2476b5cdb0411231615fd51964d33c2"
+sha256_texto: "293fde38c2d2c95fcd861c1b52a86e4b2b403e525f0a3b536a6ef33e6fd2041b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 126, de 29 de setembro de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123 / 2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94 / 2011.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Pessoa  				Jurídica</p>  			</td>  			<td>  				<p>CNPJ  				N.º</p>  			</td>  			<td>  				<p>Data  				de início dos Efeitos da Exclusão</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DILCE  				ZANCANARO DOS SANTOS - ME</p>  			</td>  			<td>  				<p>14.374.849/0001-30</p>  			</td>  			<td>  				<p>01/02/201</p>  			</td>  		</tr>  	</table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| DILCE ZANCANARO DOS SANTOS - ME | 14.374.849/0001-30 | 01/02/201 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinamento constante no art. 75 da Resolução CGSN nº 94 / 2011.
 

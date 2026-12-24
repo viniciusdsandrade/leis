@@ -33,7 +33,9 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.087266/2021-17, resolve
 
 **Art. 2º** Em razão da criação, o quantitativo final do cargo comissionado citado no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a Resolução Interna nº 37/2021</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>267</p></td>      <td rowspan="1" colspan="1"><p>268</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a Resolução Interna nº 37/2021 | Quantidade proposta |
+| --- | --- | --- |
+| CCT-IV | 267 | 268 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor na data da sua publicação no Diário Oficial da União, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60576/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60576/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60576"
-sha256_texto: "b6bdfff78b5235f08ba908f55b3c243fa87965a939ee6f3994de1bd1c562e0cd"
+sha256_texto: "082b42f0342e2d5c62088c53bd83cb29f811873aa2cf82d4fb0908ca4616be68"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 5, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto  				:</p>  			</td>  			<td>  				<p>EOL  				Tabua</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular :</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Tabua S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº :</p>  			</td>  			<td>  				<p>18.870.007/0001-20</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação :</p>  			</td>  			<td>  				<p>MME  				nº 229, de 28 de agosto de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido :</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra :</p>  			</td>  			<td>  				<p>De  				01/01/2015 a 01/09/2015</p>  			</td>  		</tr>  	</table>
+| Projeto : | EOL Tabua |
+| --- | --- |
+| Pessoa Jurídica Titular : | Centrais Eólicas Tabua S.A. |
+| CNPJ nº : | 18.870.007/0001-20 |
+| Nº da Portaria de aprovação : | MME nº 229, de 28 de agosto de 2014 |
+| Setor de infraestrutura favorecido : | Energia elétrica |
+| Prazo estimado para execução da obra : | De 01/01/2015 a 01/09/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

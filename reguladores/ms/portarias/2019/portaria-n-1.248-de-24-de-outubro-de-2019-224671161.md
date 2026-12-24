@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado do Amazonas, fica assim distribuído:
 
-<table><tr></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>414.622.037,60</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>149.713.849,21</p></td></tr><tr><td><p>TOTAL</p></td><td><p>564.335.886,81</p></td></tr></table>
+| DESTINAÇÃO | VALOR ANUAL (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 414.622.037,60 |
+| Fundos Municipais de Saúde | 149.713.849,21 |
+| TOTAL | 564.335.886,81 |
 
 **§ 2º** O Estado e os Municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

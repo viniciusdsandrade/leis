@@ -407,7 +407,13 @@ III - acompanhar as tarefas de pesquisa, de preparo e de redação de TCC de dou
 
 **Art. 57.** O Coeficiente de Rendimento (CR) será calculado pela média ponderada das disciplinas com conceito "A", "B", "C" ou "D", considerando como pesos o número de créditos das disciplinas ou atividades, observada a seguinte tabela de equivalência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conceito</p></td>      <td rowspan="1" colspan="1"><p>Significado</p></td>      <td rowspan="1" colspan="1"><p>Equivalência Numérica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Excelente</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Bom</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Regular</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Insuficiente</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Incompleto</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| Conceito | Significado | Equivalência Numérica |
+| --- | --- | --- |
+| A | Excelente | 3 |
+| B | Bom | 2 |
+| C | Regular | 1 |
+| D | Insuficiente | 0 |
+| I | Incompleto | 0 |
 
 **§ 1º.** O conceito "I" só poderá vigorar até o encerramento do período letivo subsequente à sua atribuição.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65870/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65870/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65870"
-sha256_texto: "b804a70b905c38351d598552336e48bc6c9fbc749de9a199edf9d44fd7ce7b59"
+sha256_texto: "b6c3dd4bca27dba7f375a387e2670d102a532d5591222ee88b3c0df3a21165db"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 13, de 25 de junho de 2015
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO   			</p>  		</td>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>CPF  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10983.720762/2015-58  			  			</p>  		</td>  		<td>  			<p>NILO  			PASSOS DA SILVA   			</p>  		</td>  		<td>  			<p>942.617.680-20  			  			</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 10983.720762/2015-58 | NILO PASSOS DA SILVA | 942.617.680-20 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudante de Despachante Aduaneiro, em razão da inclusão no Registro de Despachante Aduaneiro, a seguinte pessoa.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO   			</p>  		</td>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>CPF  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10983.720762/2015-58  			  			</p>  		</td>  		<td>  			<p>NILO  			PASSOS DA SILVA   			</p>  		</td>  		<td>  			<p>942.617.680-20  			  			</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 10983.720762/2015-58 | NILO PASSOS DA SILVA | 942.617.680-20 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

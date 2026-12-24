@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54302/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54302/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54302"
-sha256_texto: "df009185ad39e5473032a09e550450419cb86ac8d50043443b5fad52081d4294"
+sha256_texto: "a7235e35bf50896cea380df312029ab754608027af1b74b26c097898b4058523"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 5, de 17 de julho de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** A inclusão no Registro de Ajudantes de Despachantes Aduaneiros da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>053.426.308-94</p>  		</td>  		<td>  			<p>SUELI  			APARECIDA DE QUEIROS ARANA</p>  		</td>  		<td>  			<p>10907.720030/2014-90</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 053.426.308-94 | SUELI APARECIDA DE QUEIROS ARANA | 10907.720030/2014-90 |
 
 **Art. 2º** A Ajudante de Despachantes Aduaneiros supramencionada deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de despachantes aduaneiros e ajudantes de despachantes aduaneiros, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

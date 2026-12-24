@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1325/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1325/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1325"
-sha256_texto: "3acc753e64cc75a8bdab3dc4312a279a06c7e4662165ff5cea66e96f4a1eb2e3"
+sha256_texto: "3120eb3c1fc020ffcbf79d5b6818cf2ac88d291c29b10acec868408578e5e4e1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 24, de 9 de maio de 1997
@@ -27,6 +27,6 @@ Declara que, a partir de 19 de maio de 1997, as águas minerais e as águas gase
 
 CÓDIGO TIPI DESCRIÇÃO DO IPI UNIDADE PRODUTO/RECIPIENTE R$ 2201.10.00 Águas minerais e águas gaseificadas Garrafa de vidro, retornável 1. Até 260 ml 0,12 12 2. De 261 a 360 ml 0,14 12 3. De 361 a 660 ml 0,16 12 4. De 661 a 1.100 ml 0,30 12 Garrafa de vidro, não retornável 5. Até 260 ml 0,36 24 6. De 261 a 360 ml 0,45 24 7. De 361 a 660 ml 0,45 12 8. De 661 a 1.100 ml 0,72 12 Garrafa de plástico, não retornável 9. De 361 a 660 ml 0,12 12 10. De 661 a 1.100 ml 0,15 12 11. Acima de 1.100 ml 0,18 12 Embalagens plásticas 12. Até 260 ml 0,20 48 Lata 13. De 261 a 360 ml 0,48 24
 
-<table>    <tbody>      <tr>        <td>          <div>            CÓDIGO TIPI           DESCRIÇÃO DO            IPI  UNIDADE                     PRODUTO/RECIPIENTE         R$  2201.10.00 Águas minerais e águas gaseifi-             cadas             Garrafa de vidro, retornável              1. Até 260 ml                     0,12     12              2. De 261 a 360 ml                0,14     12              3. De 361 a 660 ml                0,16     12              4. De 661 a 1.100 ml              0,30     12             Garrafa de vidro, não retornável              5. Até 260 ml                     0,36     24              6. De 261 a 360 ml                0,45     24              7. De 361 a 660 ml                0,45     12              8. De 661 a 1.100 ml              0,72     12             Garrafa de plástico, não retornável              9. De 361 a 660 ml                0,12     12             10. De 661 a 1.100 ml              0,15     12             11. Acima de 1.100 ml              0,18     12             Embalagens plásticas             12. Até 260 ml                     0,20     48             Lata             13. De 261 a 360 ml                0,48     24          </div>          </td>        </tr>      </tbody>    </table>
+CÓDIGO TIPI DESCRIÇÃO DO IPI UNIDADE PRODUTO/RECIPIENTE R$ 2201.10.00 Águas minerais e águas gaseifi- cadas Garrafa de vidro, retornável 1. Até 260 ml 0,12 12 2. De 261 a 360 ml 0,14 12 3. De 361 a 660 ml 0,16 12 4. De 661 a 1.100 ml 0,30 12 Garrafa de vidro, não retornável 5. Até 260 ml 0,36 24 6. De 261 a 360 ml 0,45 24 7. De 361 a 660 ml 0,45 12 8. De 661 a 1.100 ml 0,72 12 Garrafa de plástico, não retornável 9. De 361 a 660 ml 0,12 12 10. De 661 a 1.100 ml 0,15 12 11. Acima de 1.100 ml 0,18 12 Embalagens plásticas 12. Até 260 ml 0,20 48 Lata 13. De 261 a 360 ml 0,48 24
 
 EVERARDO MACIEL

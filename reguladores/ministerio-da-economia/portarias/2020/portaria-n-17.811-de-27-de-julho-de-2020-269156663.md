@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante permuta, nos termos das Leis nos8.666, de 21 de junho de 1993, nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Item</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Logradouro</p></td><td rowspan="1" colspan="1"><p>Matrícula</p></td><td rowspan="1" colspan="1"><p>Cartório</p></td><td rowspan="1" colspan="1"><p>Descrição</p></td><td rowspan="1" colspan="1"><p>Metragem</p></td></tr><tr><td rowspan="1" colspan="1"><p>01</p></td><td rowspan="1" colspan="1"><p>DF</p></td><td rowspan="1" colspan="1"><p>Brasília</p></td><td rowspan="1" colspan="1"><p>SQN 307, Bloco E, Apartamento 106</p></td><td rowspan="1" colspan="1"><p>43318</p></td><td rowspan="1" colspan="1"><p>2º Ofício de Registro de Imóveis do Distrito Federal</p></td><td rowspan="1" colspan="1"><p>Apartamento</p></td><td rowspan="1" colspan="1"><p>Área Privativa 122,48 m²</p></td></tr></table>
+| Item | UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | DF | Brasília | SQN 307, Bloco E, Apartamento 106 | 43318 | 2º Ofício de Registro de Imóveis do Distrito Federal | Apartamento | Área Privativa 122,48 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

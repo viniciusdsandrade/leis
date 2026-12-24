@@ -23,6 +23,8 @@ ANEXO (\*)
 
 MUNICÍPIOS HABILITADOS - EQUIPE DE SAÚDE QUE ATUA NO SISTEMA PRISIONAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE PAGAMENTO</p></td><td><p>IBGE LOCALIZAÇÃO EABP</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>INE</p></td><td><p>Equipe</p></td><td><p>Gestão</p></td><td><p>VALOR</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>520860</p></td><td><p>GOIANÉSIA</p></td><td><p>9374558</p></td><td><p>1666169</p></td><td><p>52</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 25.141,06</p></td></tr></table>
+| UF | IBGE PAGAMENTO | IBGE LOCALIZAÇÃO EABP | Município | CNES | INE | Equipe | Gestão | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520860 | 520860 | GOIANÉSIA | 9374558 | 1666169 | 52 | MUNICIPAL | R$ 25.141,06 |
 
 Republicado por ter saído no Diário Oficial da União nº 200, de 15 de outubro de 2019, Seção 1, página 140, por ter saído com incorreção no original.

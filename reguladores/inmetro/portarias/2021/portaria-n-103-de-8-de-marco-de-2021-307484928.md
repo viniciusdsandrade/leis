@@ -129,7 +129,9 @@ Todo certificado possui neste campo o nome X.500 da Autoridade Certificadora do 
 
 O algoritmo utilizado para a geração das chaves dos certificados de Autoridade Certificadora é o EdDSA (Ed448-Goldilocks).
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tamanho de Chave</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Processo de Geração de Chave Criptográfica</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>448</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hardware</p> 			</td> 		</tr> 	</tbody> </table>
+| Tamanho de Chave | Processo de Geração de Chave Criptográfica |
+| --- | --- |
+| 448 | Hardware |
 
 1.1.4 Algoritmo de Assinatura Digital
 
@@ -151,7 +153,30 @@ Conforme definido na RFC 5280.
 
 Todas as sequências de caracteres nos certificados, inclusive as dos DN (Distinguished Name) devem obedecer ao Código NBR 9611, que inclui os caracteres alfanuméricos e os caracteres especiais descritos na tabela abaixo. Os acentos não são suportados e devem ser substituídos pelo caractere não acentuado e o cedilha deve ser substituído pelo caractere 'c'.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Caractere</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Código NBR 9611 (hexadecimal)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>branco</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>!</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>21</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>"</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>22</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>#23</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>$</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>24</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>25</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&amp;</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>26</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>'</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>27</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>(</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>28</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>))</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>29</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>*</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2A</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>+</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2B</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>,</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2C</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2D</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2E</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>/</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2F</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3A</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>;</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3B</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>=</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3D</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>?</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>@</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>\</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5C</p> 			</td> 		</tr> 	</tbody> </table>
+| Caractere | Código NBR 9611 (hexadecimal) |
+| --- | --- |
+| branco | 20 |
+| ! | 21 |
+| " | 22 |
+|  | #23 |
+| $ | 24 |
+| % | 25 |
+| &amp; | 26 |
+| ' | 27 |
+| ( | 28 |
+| )) | 29 |
+| \* | 2A |
+| + | 2B |
+| , | 2C |
+| - | 2D |
+| . | 2E |
+| / | 2F |
+| : | 3A |
+| ; | 3B |
+| = | 3D |
+| ? | 3F |
+| @ | 40 |
+| \ | 5C |
 
 1.1.9 Identificação e Assinatura Digital da Autoridade Certificadora do INMETRO
 
@@ -271,7 +296,9 @@ Todo certificado OM-BR possui neste campo o nome X.500 da Autoridade Certificado
 
 O algoritmo utilizado para a geração das chaves dos certificados OM-BR é o ECDSA [1] (Elliptic Curve Digital Signature Algorithm), com o seguinte requisito:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tipo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tamanho de Chave [2] (bits)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Processo de Geração de Chave Criptográfica</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>OM-BR</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>256 ou 448 ou 521</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hardware</p> 			</td> 		</tr> 	</tbody> </table>
+| Tipo | Tamanho de Chave [2] (bits) | Processo de Geração de Chave Criptográfica |
+| --- | --- | --- |
+| OM-BR | 256 ou 448 ou 521 | Hardware |
 
 2.1.4. Algoritmo de Assinatura Digital
 
@@ -293,9 +320,32 @@ Conforme definido na RFC 5280.
 
 Todas as sequências de caracteres nos certificados, inclusive as dos Distinguished Name (DN) devem obedecer ao Código NBR 9611, que inclui os caracteres alfanuméricos e os caracteres especiais descritos na tabela abaixo. Os acentos não são suportados e devem ser substituídos pelo caractere não acentuado e o cedilha deve ser substituído pelo caractere 'c'.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Caractere</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Código NBR 9611 (hexadecimal)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>branco</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>!</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>21</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>"</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>22</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>#23</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>$</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>24</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>25</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&amp;</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>26</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>'</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>27</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>(</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>28</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>))</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>29</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>*</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2A</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>+</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2B</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>,</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2C</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2D</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2E</p> 			</td> 		</tr> 	</tbody> </table>
+| Caractere | Código NBR 9611 (hexadecimal) |
+| --- | --- |
+| branco | 20 |
+| ! | 21 |
+| " | 22 |
+|  | #23 |
+| $ | 24 |
+| % | 25 |
+| &amp; | 26 |
+| ' | 27 |
+| ( | 28 |
+| )) | 29 |
+| \* | 2A |
+| + | 2B |
+| , | 2C |
+| - | 2D |
+| . | 2E |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>/</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2F</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3A</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>;</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3B</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>=</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3D</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>?</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>@</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>\</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5C</p> 			</td> 		</tr> 	</tbody> </table>
+| / | 2F |
+| --- | --- |
+| : | 3A |
+| ; | 3B |
+| = | 3D |
+| ? | 3F |
+| @ | 40 |
+| \ | 5C |
 
 2.1.9. Identificação e Assinatura Digital da Autoridade Certificadora Emitente
 

@@ -29,11 +29,23 @@ CONSIDERANDO as solicitações recebidas da Secretaria da Fazenda dos Estados da
 
 I - os itens 17 e 18, no campo referente ao Estado da Bahia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>23.018.639/0004-42</p></td>      <td rowspan="1" colspan="1"><p>182.717.220</p></td>      <td rowspan="1" colspan="1"><p>3R CANDEIAS S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>35.156.290/0002-22</p></td>      <td rowspan="1" colspan="1"><p>176.708.249</p></td>      <td rowspan="1" colspan="1"><p>3R RIO VENTURA S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>17</td><td>BA</td><td>23.018.639/0004-42</td><td>182.717.220</td><td>3R CANDEIAS S/A</td></tr>
+<tr><td>18</td><td>BA</td><td>35.156.290/0002-22</td><td>176.708.249</td><td>3R RIO VENTURA S/A</td></tr>
+</table>
 
 II - os itens 3 e 4, no campo referente ao Estado do Paraná:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>02.743.574/0001-85</p></td>      <td rowspan="1" colspan="1"><p>902.03879-52</p></td>      <td rowspan="1" colspan="1"><p>UEG Araucária S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>02.743.574/0002-66</p></td>      <td rowspan="1" colspan="1"><p>902.30328-61</p></td>      <td rowspan="1" colspan="1"><p>UEG Araucária S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: PARANÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>PR</td><td>02.743.574/0001-85</td><td>902.03879-52</td><td>UEG Araucária S/A</td></tr>
+<tr><td>4</td><td>PR</td><td>02.743.574/0002-66</td><td>902.30328-61</td><td>UEG Araucária S/A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

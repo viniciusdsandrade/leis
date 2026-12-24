@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluído o Município de Camocim de São Félix - PE, IBGE 260350, constante do Anexo da Portaria nº 1.402/GM/MS, de 18 de junho de 2019, publicada no Diário Oficial da União nº 118, de 21 de junho de 2019, Seção 1, Página 47, conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Tipo</p></td><td><p>Gestão do Recurso</p></td><td><p>CRU</p></td><td><p>Portaria de Habilitação em custeio</p></td><td><p>Portaria de Qualificação</p></td><td><p>Valor anual a ser suspenso</p></td></tr><tr><td><p>PE</p></td><td><p>Camocim de São Félix</p></td><td><p>260350</p></td><td><p>7255721</p></td><td><p>USB</p></td><td><p>SMS</p></td><td><p>Caruaru (Agreste)</p></td><td><p>PORTARIA Nº 2.628/GM/MS, DE 04 DE NOVEMBRO DE 2013</p></td><td><p></p></td><td><p>R$ 157.500,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Tipo | Gestão do Recurso | CRU | Portaria de Habilitação em custeio | Portaria de Qualificação | Valor anual a ser suspenso |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | Camocim de São Félix | 260350 | 7255721 | USB | SMS | Caruaru (Agreste) | PORTARIA Nº 2.628/GM/MS, DE 04 DE NOVEMBRO DE 2013 |  | R$ 157.500,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos retroativos a partir da 7ª parcela de 2019.
 

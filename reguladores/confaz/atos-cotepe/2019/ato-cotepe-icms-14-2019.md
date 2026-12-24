@@ -24,11 +24,19 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 175ª reunião
 
 **Art. 1º** Ficam alterados os itens 25, 58, 90 e 97 do Anexo Único do Ato COTEPE/ICMS 13/13, de 13 de março de 2013, que passam a vigorar com a seguintes redações:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>DB3 SERVIÇOS DE TELECOMUNICAÇÕES EIRELI</p> </td> <td> <p>41.644.220/0001-35</p> </td> <td> <p>Fortaleza - CE</p> </td> <td> <p>AM, AP, BA, CE, DF, MA, MS, MT, PB, PE, PI, RO e RR</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>CENTURYLINK COMUNICAÇÕES DO BRASIL LTDA.</p> </td> <td> <p>72.843.212/0001-41</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AM, AP, CE, DF, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS e SP</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>TELEXPERTS TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>07.625.852/0001-13</p> </td> <td> <p>Rio de Janeiro - RJ</p> </td> <td> <p>AM, AP, BA, MS, MT, PB, RJ, RO, RR, SC</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>UNIFIQUE TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>02.255.187/0001-08</p> </td> <td> <p>Timbó - SC</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR , SC e SP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 25 | DB3 SERVIÇOS DE TELECOMUNICAÇÕES EIRELI | 41.644.220/0001-35 | Fortaleza - CE | AM, AP, BA, CE, DF, MA, MS, MT, PB, PE, PI, RO e RR |
+| 58 | CENTURYLINK COMUNICAÇÕES DO BRASIL LTDA. | 72.843.212/0001-41 | São Paulo - SP | AM, AP, CE, DF, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS e SP |
+| 90 | TELEXPERTS TELECOMUNICAÇÕES LTDA | 07.625.852/0001-13 | Rio de Janeiro - RJ | AM, AP, BA, MS, MT, PB, RJ, RO, RR, SC |
+| 97 | UNIFIQUE TELECOMUNICAÇÕES LTDA | 02.255.187/0001-08 | Timbó - SC | AM, AP, MS, MT, PB, RO, RR , SC e SP |
 
 **Art. 2º** Ficam acrescidos os itens 146 e 147 ao Anexo Único do Ato COTEPE/ICMS 13/13, com as seguintes redações:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>ACESSOLINE TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>14.798.740/0001-20</p> </td> <td> <p>Chapecó - SC</p> </td> <td> <p>SC</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>VOCÊ TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>07.656.757/0001-87</p> </td> <td> <p>Macapá - AP</p> </td> <td> <p>AP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 146 | ACESSOLINE TELECOMUNICAÇÕES LTDA | 14.798.740/0001-20 | Chapecó - SC | SC |
+| 147 | VOCÊ TELECOMUNICAÇÕES LTDA | 07.656.757/0001-87 | Macapá - AP | AP |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

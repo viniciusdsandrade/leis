@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43803/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43803/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43803"
-sha256_texto: "549c4a3f3b6568c39dca267358a094b89417f037a19ecc8630e858e06096753f"
+sha256_texto: "a2e7aaf53226188e083e1d7f84e3f10f85efeeb40ee9b3748441f172d3c6bb0a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 8, de 10 de julho de 2013
@@ -25,6 +25,8 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT - DE PONTA G
 
 Artigo único. Declarar baixada por inexistência de fato a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por não dispor de patrimônio e capacidade operacional necessários à realização de seu objeto, nem a comprovação da integralização do capital social na forma prevista em lei, apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>EMERSON    ABEL TOWENKO GARCIA ME</p>    </td>    <td>    <p>11809865/0001-10 </p>    </td>    <td>    <p>10907.720269/2013-89 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| EMERSON ABEL TOWENKO GARCIA ME | 11809865/0001-10 | 10907.720269/2013-89 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

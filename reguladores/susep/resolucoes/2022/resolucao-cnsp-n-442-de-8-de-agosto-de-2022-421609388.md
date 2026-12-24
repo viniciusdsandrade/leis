@@ -99,7 +99,13 @@ VI - Cobertura Básica nº 6: Responsabilidade Civil por Atraso de Embarque.
 
 **§ 1º** As coberturas básicas descritas no caput devem ser contratadas conforme o seguinte quadro com os tipos de aeronaves:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COBERTURAS BÁSICAS Nº</p></td>      <td rowspan="1" colspan="1"><p>AERONAVES PARA AS QUAIS A CONTRATAÇÃO É OBRIGATÓRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Todas, à exceção daquelas que possuam assentos exclusivamente para a tripulação e das aeronaves não tripuladas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Todas, à exceção das aeronaves não tripuladas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 e 4</p></td>      <td rowspan="1" colspan="1"><p>Todas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>As que prestam serviço de transporte aéreo, regular ou não, doméstico ou internacional, inclusive táxis aéreos, identificadas dentro das Especificações Operativas da Empresa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>As que prestam serviço de transporte aéreo regular, doméstico ou internacional, identificadas dentro das Especificações Operativas da Empresa.</p></td>     </tr>    </tbody>   </table>
+| COBERTURAS BÁSICAS Nº | AERONAVES PARA AS QUAIS A CONTRATAÇÃO É OBRIGATÓRIA |
+| --- | --- |
+| 1 | Todas, à exceção daquelas que possuam assentos exclusivamente para a tripulação e das aeronaves não tripuladas. |
+| 2 | Todas, à exceção das aeronaves não tripuladas. |
+| 3 e 4 | Todas. |
+| 5 | As que prestam serviço de transporte aéreo, regular ou não, doméstico ou internacional, inclusive táxis aéreos, identificadas dentro das Especificações Operativas da Empresa. |
+| 6 | As que prestam serviço de transporte aéreo regular, doméstico ou internacional, identificadas dentro das Especificações Operativas da Empresa. |
 
 **§ 2º** No caso das aeronaves não tripuladas, a obrigatoriedade de seguro deverá obedecer às determinações da ANAC.
 

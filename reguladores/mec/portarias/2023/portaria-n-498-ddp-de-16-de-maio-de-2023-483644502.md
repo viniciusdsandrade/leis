@@ -29,10 +29,15 @@ Nº de Vagas: 01 (uma)
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Kariane Regina Laurindo</p></td>      <td rowspan="1" colspan="1"><p>9,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Jônatas Edison da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,15</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Kariane Regina Laurindo | 9,62 |
+| 2º | Jônatas Edison da Silva | 9,15 |
 
 Lista candidatos negros:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Kariane Regina Laurindo</p></td>      <td rowspan="1" colspan="1"><p>9,62</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Kariane Regina Laurindo | 9,62 |
 
 CARLA CERDOTE DA SILVA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2898/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2898/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2898"
-sha256_texto: "b2eb5e1fb318e95c326915ecafe47eba1fc2cfc1ca5f94eff870edb5eb9bd7db"
+sha256_texto: "d077e931eeb1e44b3c42f3afa7b7155dd43bbdf252eaefd48ffcdf3a97f7f1f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 157, de 27 de outubro de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 3, 4 e 5 de novembr
 
 DIA CR$ 03/11/93 104,14 04/11/93 105,71 05/11/93 107,31
 
-<table>          <tbody>            <tr>              <td>                                 DIA             CR$                                03/11/93       104,14                                04/11/93       105,71                                05/11/93       107,31              </td>            </tr>          </tbody>        </table>
+DIA CR$ 03/11/93 104,14 04/11/93 105,71 05/11/93 107,31
 
 OSIRES DE AZEVEDO LOPES FILHO

@@ -37,4 +37,50 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIOS</p></td><td><p>LIMITE FINANCEIRO</p></td></tr><tr><td><p>430000</p></td><td><p>Gestão estadual</p></td><td><p>R$ 7.603.411,94</p></td></tr><tr><td><p>430080</p></td><td><p>Antônio Prado</p></td><td><p>R$ 5.247,69</p></td></tr><tr><td><p>430210</p></td><td><p>Bento Gonçalves</p></td><td><p>R$ 64.625,89</p></td></tr><tr><td><p>430245</p></td><td><p>Boqueirão do Leão</p></td><td><p>R$ 4.418,51</p></td></tr><tr><td><p>430300</p></td><td><p>Cachoeira do Sul</p></td><td><p>R$ 102.361,24</p></td></tr><tr><td><p>430390</p></td><td><p>Campo Bom</p></td><td><p>R$ 48.993,51</p></td></tr><tr><td><p>430420</p></td><td><p>Candelária</p></td><td><p>R$ 17.965,59</p></td></tr><tr><td><p>430440</p></td><td><p>Canela</p></td><td><p>R$ 32.851,31</p></td></tr><tr><td><p>430460</p></td><td><p>Canoas</p></td><td><p>R$ 493.739,93</p></td></tr><tr><td><p>430470</p></td><td><p>Carazinho</p></td><td><p>R$ 79.192,75</p></td></tr><tr><td><p>430480</p></td><td><p>Carlos Barbosa</p></td><td><p>R$ 12.203,21</p></td></tr><tr><td><p>430510</p></td><td><p>Caxias do Sul</p></td><td><p>R$ 362.926,85</p></td></tr><tr><td><p>430680</p></td><td><p>Encantado</p></td><td><p>R$ 269.200,35</p></td></tr><tr><td><p>430770</p></td><td><p>Esteio</p></td><td><p>R$ 53.314,01</p></td></tr><tr><td><p>430780</p></td><td><p>Estrela</p></td><td><p>R$ 24.356,83</p></td></tr><tr><td><p>430790</p></td><td><p>Farroupilha</p></td><td><p>R$ 153.887,24</p></td></tr><tr><td><p>430810</p></td><td><p>Feliz</p></td><td><p>R$ 5.447,54</p></td></tr><tr><td><p>430820</p></td><td><p>Flores da Cunha</p></td><td><p>R$ 12.363,22</p></td></tr><tr><td><p>430860</p></td><td><p>Garibaldi</p></td><td><p>R$ 17.004,01</p></td></tr><tr><td><p>430900</p></td><td><p>Giruá</p></td><td><p>R$ 8.673,34</p></td></tr><tr><td><p>430910</p></td><td><p>Gramado</p></td><td><p>R$ 15.882,06</p></td></tr><tr><td><p>430920</p></td><td><p>Gravataí</p></td><td><p>R$ 206.739,78</p></td></tr><tr><td><p>430940</p></td><td><p>Guaporé</p></td><td><p>R$ 12.644,37</p></td></tr><tr><td><p>431290</p></td><td><p>Nova Bassano</p></td><td><p>R$ 3.987,44</p></td></tr><tr><td><p>431320</p></td><td><p>Nova Petrópolis</p></td><td><p>R$ 21.960,05</p></td></tr><tr><td><p>431330</p></td><td><p>Nova Prata</p></td><td><p>R$ 168.001,42</p></td></tr><tr><td><p>431340</p></td><td><p>Novo Hamburgo</p></td><td><p>R$ 312.854,75</p></td></tr><tr><td><p>431400</p></td><td><p>Paraí</p></td><td><p>R$ 3.079,04</p></td></tr><tr><td><p>431440</p></td><td><p>Pelotas</p></td><td><p>R$ 301.354,77</p></td></tr><tr><td><p>431490</p></td><td><p>Porto Alegre</p></td><td><p>R$ 2.170.930,09</p></td></tr><tr><td><p>431530</p></td><td><p>Quaraí</p></td><td><p>R$ 12.401,10</p></td></tr><tr><td><p>431570</p></td><td><p>Rio Pardo</p></td><td><p>R$ 55.317,09</p></td></tr><tr><td><p>431680</p></td><td><p>Santa Cruz do Sul</p></td><td><p>R$ 191.926,41</p></td></tr><tr><td><p>431720</p></td><td><p>Santa Rosa</p></td><td><p>R$ 121.863,91</p></td></tr><tr><td><p>431710</p></td><td><p>Sant'Ana do Livramento</p></td><td><p>R$ 39.069,15</p></td></tr><tr><td><p>431800</p></td><td><p>São Borja</p></td><td><p>R$ 32.669,71</p></td></tr><tr><td><p>431870</p></td><td><p>São Leopoldo</p></td><td><p>R$ 157.434,06</p></td></tr><tr><td><p>431900</p></td><td><p>São Marcos</p></td><td><p>R$ 8.668,13</p></td></tr><tr><td><p>432000</p></td><td><p>Sapucaia do Sul</p></td><td><p>R$ 192.493,09</p></td></tr><tr><td><p>432130</p></td><td><p>Taquari</p></td><td><p>R$ 15.386,31</p></td></tr><tr><td><p>432145</p></td><td><p>Teutônia</p></td><td><p>R$ 19.034,99</p></td></tr><tr><td><p>432250</p></td><td><p>Vacaria</p></td><td><p>R$ 26.627,68</p></td></tr><tr><td><p>432260</p></td><td><p>Venâncio Aires</p></td><td><p>R$ 51.937,60</p></td></tr><tr><td><p>432280</p></td><td><p>Veranópolis</p></td><td><p>R$ 10.552,07</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 13.525.000,03</p></td></tr></table>
+| IBGE | MUNICÍPIOS | LIMITE FINANCEIRO |
+| --- | --- | --- |
+| 430000 | Gestão estadual | R$ 7.603.411,94 |
+| 430080 | Antônio Prado | R$ 5.247,69 |
+| 430210 | Bento Gonçalves | R$ 64.625,89 |
+| 430245 | Boqueirão do Leão | R$ 4.418,51 |
+| 430300 | Cachoeira do Sul | R$ 102.361,24 |
+| 430390 | Campo Bom | R$ 48.993,51 |
+| 430420 | Candelária | R$ 17.965,59 |
+| 430440 | Canela | R$ 32.851,31 |
+| 430460 | Canoas | R$ 493.739,93 |
+| 430470 | Carazinho | R$ 79.192,75 |
+| 430480 | Carlos Barbosa | R$ 12.203,21 |
+| 430510 | Caxias do Sul | R$ 362.926,85 |
+| 430680 | Encantado | R$ 269.200,35 |
+| 430770 | Esteio | R$ 53.314,01 |
+| 430780 | Estrela | R$ 24.356,83 |
+| 430790 | Farroupilha | R$ 153.887,24 |
+| 430810 | Feliz | R$ 5.447,54 |
+| 430820 | Flores da Cunha | R$ 12.363,22 |
+| 430860 | Garibaldi | R$ 17.004,01 |
+| 430900 | Giruá | R$ 8.673,34 |
+| 430910 | Gramado | R$ 15.882,06 |
+| 430920 | Gravataí | R$ 206.739,78 |
+| 430940 | Guaporé | R$ 12.644,37 |
+| 431290 | Nova Bassano | R$ 3.987,44 |
+| 431320 | Nova Petrópolis | R$ 21.960,05 |
+| 431330 | Nova Prata | R$ 168.001,42 |
+| 431340 | Novo Hamburgo | R$ 312.854,75 |
+| 431400 | Paraí | R$ 3.079,04 |
+| 431440 | Pelotas | R$ 301.354,77 |
+| 431490 | Porto Alegre | R$ 2.170.930,09 |
+| 431530 | Quaraí | R$ 12.401,10 |
+| 431570 | Rio Pardo | R$ 55.317,09 |
+| 431680 | Santa Cruz do Sul | R$ 191.926,41 |
+| 431720 | Santa Rosa | R$ 121.863,91 |
+| 431710 | Sant'Ana do Livramento | R$ 39.069,15 |
+| 431800 | São Borja | R$ 32.669,71 |
+| 431870 | São Leopoldo | R$ 157.434,06 |
+| 431900 | São Marcos | R$ 8.668,13 |
+| 432000 | Sapucaia do Sul | R$ 192.493,09 |
+| 432130 | Taquari | R$ 15.386,31 |
+| 432145 | Teutônia | R$ 19.034,99 |
+| 432250 | Vacaria | R$ 26.627,68 |
+| 432260 | Venâncio Aires | R$ 51.937,60 |
+| 432280 | Veranópolis | R$ 10.552,07 |
+| TOTAL | R$ 13.525.000,03 |  |

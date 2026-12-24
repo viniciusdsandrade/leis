@@ -43,7 +43,9 @@ ANEXO I À MINUTA DE NORMA
 
 ANEXO I DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>SUBGRUPO</p></td>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>CAPÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OD</p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>DUT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TERAPIA PARA DOENÇA DE FABRY CLÁSSICA (COM DIRETRIZ DE UTILIZAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>TERAPÊUTICA</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>161</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO | SUBGRUPO | GRUPO | CAPÍTULO | OD | AMB | HCO | HSO | REF | PAC | DUT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TERAPIA PARA DOENÇA DE FABRY CLÁSSICA (COM DIRETRIZ DE UTILIZAÇÃO) | TERAPÊUTICA | PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES | PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES |  | AMB | HCO | HSO | REF | PAC | 161 |
 
 ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 

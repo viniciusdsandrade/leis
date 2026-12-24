@@ -25,6 +25,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 273 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 3 de abril de 2009, torna público que estão habilitados a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     COMPBRASIL INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     03.288.855/0001-58    </p>   </td>   <td>    <p>     Rua Coronel Oliveira, n° 388 - Centro    </p>    <p>     Andradas - MG.    </p>    <p>     CEP: 37795-000    </p>   </td>  </tr><tr><td>    <p>     SUPRIMIXX COMERCIO E SERVIÇOS LTDA.    </p>   </td>   <td>    <p>     01.491.282/0001-30    </p>   </td>   <td>    <p>     Rua Mariz e Barros, n° 39 Lojas 12 e 26, Praça da  Bandeira    </p>    <p>     Rio de Janeiro - RJ.    </p>    <p>     CEP: 20270-000    </p>   </td>  </tr><tr><td>    <p>     ALIBER MAQUINAS LTDA.    </p>   </td>   <td>    <p>     25.940.685/0001-87    </p>   </td>   <td>    <p>     Rua Matilde Rocha Balbi n°586 Lj 4 e 5    </p>    <p>     Ubá - MG.    </p>    <p>     CEP: 36.500-000    </p>   </td>  </tr><tr><td>    <p>     DIGISUPRI INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     23.987.415/0001-04    </p>   </td>   <td>    <p>     Rua Visconde de Mauá, n° 199 - Fundos - Santa  Helena    </p>    <p>     Juiz de Fora - MG.    </p>    <p>     CEP: 36015-260    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| COMPBRASIL INFORMÁTICA LTDA. | 03.288.855/0001-58 | Rua Coronel Oliveira, n° 388 - Centro<br>Andradas - MG.<br>CEP: 37795-000 |
+| SUPRIMIXX COMERCIO E SERVIÇOS LTDA. | 01.491.282/0001-30 | Rua Mariz e Barros, n° 39 Lojas 12 e 26, Praça da Bandeira<br>Rio de Janeiro - RJ.<br>CEP: 20270-000 |
+| ALIBER MAQUINAS LTDA. | 25.940.685/0001-87 | Rua Matilde Rocha Balbi n°586 Lj 4 e 5<br>Ubá - MG.<br>CEP: 36.500-000 |
+| DIGISUPRI INFORMÁTICA LTDA. | 23.987.415/0001-04 | Rua Visconde de Mauá, n° 199 - Fundos - Santa Helena<br>Juiz de Fora - MG.<br>CEP: 36015-260 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

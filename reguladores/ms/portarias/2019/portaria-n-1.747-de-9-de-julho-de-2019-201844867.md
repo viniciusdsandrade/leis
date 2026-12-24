@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>316720</p></td><td><p>MG</p></td><td><p>SETE LAGOAS</p></td><td><p>HOSPITAL MUNICIPAL MONSENHOR FLAVIO DAMATO</p></td><td><p>2109867</p></td><td><p>MUNICIPAL</p></td><td><p>23.03 - ENTERAL</p></td><td><p>235.681,67</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 316720 | MG | SETE LAGOAS | HOSPITAL MUNICIPAL MONSENHOR FLAVIO DAMATO | 2109867 | MUNICIPAL | 23.03 - ENTERAL | 235.681,67 |

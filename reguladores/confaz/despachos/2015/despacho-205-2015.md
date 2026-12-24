@@ -27,18 +27,29 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SHX INFORMATICA LTDA</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>71.827.349/0001-40</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1942015, nome: GIX, versão: 2.260, código MD-5:</p> <p>6C3787C8054E1120A72B42A87F909500 *PDV</p> </td> </tr><tr><td> <p> </p> <p>CEOSoftware Sistemas de Informática LTDA</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>65.237.752/0001-16</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1952015, nome: CEOSoftware PDV, versão: 3.2.1.0, código MD-5:</p> <p>B310967674236FD3E67F3297D434E1C4 *PDVENDA</p> </td> </tr><tr><td> <p> </p> <p>Mabiti Soluções em Tecnologia da Informação Ltda - ME</p> <p> </p> </td> <td> <p> </p> <p>07.659.574/0001-15</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0902015, nome: 3PDV, versão: 3.0, código MD-5:</p> <p>9E00A5B031403B4BE2D076A66148E6FC</p> <p>* TRIPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SHX INFORMATICA LTDA | 71.827.349/0001-40 | Laudo de Análise Funcional PAF-ECF número: POL1942015, nome: GIX, versão: 2.260, código MD-5:<br>6C3787C8054E1120A72B42A87F909500 \*PDV |
+| CEOSoftware Sistemas de Informática LTDA | 65.237.752/0001-16 | Laudo de Análise Funcional PAF-ECF número: POL1952015, nome: CEOSoftware PDV, versão: 3.2.1.0, código MD-5:<br>B310967674236FD3E67F3297D434E1C4 \*PDVENDA |
+| Mabiti Soluções em Tecnologia da Informação Ltda - ME | 07.659.574/0001-15 | Laudo de Análise Funcional PAF-ECF número: POL0902015, nome: 3PDV, versão: 3.0, código MD-5:<br>9E00A5B031403B4BE2D076A66148E6FC<br>\* TRIPDV |
 
 2\. Pontífia Universidade Católica de São Paulo – PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>OPÇÃO VIRTUAL TECNOLOGIA E SERVIÇOS LTDA-ME</p> </td> <td> <p> </p> <p>15.353.349/0001-84</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0172015, nome: ATENDPAF, versão: 3.5, código MD-5:</p> <p>d850962acd22306e536b61847cf70657</p> </td> </tr><tr><td> <p>VAREJONLINE  TECNOLOGIA E INFORMATICA LTDA</p> </td> <td> <p> </p> <p>23.479.438/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0162015, nome: PDV VAREJOLINE, versão: 4.0, código MD-5:</p> <p>C4E6C886B9E94FBFFC2DE3EF1305546C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| OPÇÃO VIRTUAL TECNOLOGIA E SERVIÇOS LTDA-ME | 15.353.349/0001-84 | Laudo de Análise Funcional PAF-ECF número: PSP0172015, nome: ATENDPAF, versão: 3.5, código MD-5:<br>d850962acd22306e536b61847cf70657 |
+| VAREJONLINE TECNOLOGIA E INFORMATICA LTDA | 23.479.438/0001-08 | Laudo de Análise Funcional PAF-ECF número: PSP0162015, nome: PDV VAREJOLINE, versão: 4.0, código MD-5:<br>C4E6C886B9E94FBFFC2DE3EF1305546C |
 
 3\. Universidade Potiguar – UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Mouritz Adriadno Lima ME</p> <p> </p> </td> <td> <p> </p> <p>35.298.116/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1552015, nome: SiserpPDV, versão: 7.0, código MD-5:</p> <p>97b3ff5f9fa295aff765938e75b5b6e7</p> <p>*SiserpPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Mouritz Adriadno Lima ME | 35.298.116/0001-33 | Laudo de Análise Funcional PAF-ECF número: UNP1552015, nome: SiserpPDV, versão: 7.0, código MD-5:<br>97b3ff5f9fa295aff765938e75b5b6e7<br>\*SiserpPDV |
 
 4\. Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Gdoor Sistemas Ltda  EPP</p> <p> </p> </td> <td> <p> </p> <p>09.358.661/0001-68</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO1982015, nome: GDOOR, versão: 2016, código MD-5:</p> <p>9F3C5D00C0CB4DA0D11301559FDB4D1 D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Gdoor Sistemas Ltda EPP | 09.358.661/0001-68 | Laudo de Análise Funcional de PAF-ECF número: UNO1982015, nome: GDOOR, versão: 2016, código MD-5:<br>9F3C5D00C0CB4DA0D11301559FDB4D1 D |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

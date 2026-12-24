@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TTJ SISTEMAS LTDA – ME</p> </td> <td> <p> </p> <p>03.086.192/0001-99</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0202017, nome: EASYPDV, versão: 1.8.1, código MD5:</p> <p>CB575A2F96DAC2088D8DE8B5AE2CB0FD</p> </td> </tr><tr><td> <p> </p> <p>Virtual Age Soluções em Tecnologia LTDA</p> </td> <td> <p> </p> <p>14.934.661/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0182017, nome: VirtualPDV, versão: 1.0, código MD5:</p> <p>0837D32EFD7C2E149FD84321831C9433</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TTJ SISTEMAS LTDA – ME | 03.086.192/0001-99 | Laudo de Análise Funcional PAF-ECF número: IFL0202017, nome: EASYPDV, versão: 1.8.1, código MD5:<br>CB575A2F96DAC2088D8DE8B5AE2CB0FD |
+| Virtual Age Soluções em Tecnologia LTDA | 14.934.661/0001-07 | Laudo de Análise Funcional PAF-ECF número: IFL0182017, nome: VirtualPDV, versão: 1.0, código MD5:<br>0837D32EFD7C2E149FD84321831C9433 |
 
 2\. UNISUL - Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>APRESI PRESTACAO DE SERVICOS DE INFORMATICA LTDA ME</p> </td> <td> <p> </p> <p>00.457.684/0001-55</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0102017, nome: FinestSystem FrenteDeCaixa, versão: 6.5, código MD5:</p> <p>e6d9bc14cac6b3e6c6a7333e94f72168 Frente de Caixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| APRESI PRESTACAO DE SERVICOS DE INFORMATICA LTDA ME | 00.457.684/0001-55 | Laudo de Análise Funcional PAF-ECF número: UNS0102017, nome: FinestSystem FrenteDeCaixa, versão: 6.5, código MD5:<br>e6d9bc14cac6b3e6c6a7333e94f72168 Frente de Caixa |
 
 3\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>DARI AGOSTINHO VARINI JUNIOR ME</p> </td> <td> <p> </p> <p>11.172.508/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0582017, nome: APLICATIVO DE GESTOR FISCAL, versão: 3.0.0.7 código MD5:</p> <p>F2958937CF5AF2383F44BED541613B1D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DARI AGOSTINHO VARINI JUNIOR ME | 11.172.508/0001-93 | Laudo de Análise Funcional PAF-ECF número: FVC0582017, nome: APLICATIVO DE GESTOR FISCAL, versão: 3.0.0.7 código MD5:<br>F2958937CF5AF2383F44BED541613B1D |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

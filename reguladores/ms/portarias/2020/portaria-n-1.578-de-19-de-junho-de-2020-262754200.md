@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO</p></td><td><p>CRU</p></td><td><p>GESTÃO</p></td><td><p>PORTARIA DE QUALIFICAÇÃO</p></td><td><p>PORTARIA DE SUSPENSÃO</p></td><td><p>VALOR DO REPASSE A SER RESTABELECIDO ANUAL (R$)</p></td></tr><tr><td><p>520430</p></td><td><p>GO</p></td><td><p>CAÇU</p></td><td><p>6833977</p></td><td><p>USB</p></td><td><p>RIO VERDE (SUDOESTE I E II)</p></td><td><p>MUNICIPAL</p></td><td><p>PORTARIA Nº 1.315/GM/MS, DE 25 DE MAIO DE 2017</p></td><td><p>PORTARIA Nº 59/GM/MS, DE 10 DE JANEIRO DE 2020</p></td><td><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO | CRU | GESTÃO | PORTARIA DE QUALIFICAÇÃO | PORTARIA DE SUSPENSÃO | VALOR DO REPASSE A SER RESTABELECIDO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 520430 | GO | CAÇU | 6833977 | USB | RIO VERDE (SUDOESTE I E II) | MUNICIPAL | PORTARIA Nº 1.315/GM/MS, DE 25 DE MAIO DE 2017 | PORTARIA Nº 59/GM/MS, DE 10 DE JANEIRO DE 2020 | 105.528,00 |

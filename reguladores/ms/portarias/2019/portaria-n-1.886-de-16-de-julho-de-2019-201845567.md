@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>411520</p></td><td><p>PR</p></td><td><p>MARINGÁ</p></td><td><p>HOSPITAL E MATERNIDADE SANTA RITA</p></td><td><p>2743469</p></td><td><p>MUNICIPAL</p></td><td><p>0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS</p></td><td><p>819.915,60</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 411520 | PR | MARINGÁ | HOSPITAL E MATERNIDADE SANTA RITA | 2743469 | MUNICIPAL | 0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS | 819.915,60 |

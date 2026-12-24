@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47214/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47214/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47214"
-sha256_texto: "f8afe5049f080feb8d42dfdd0b03ca137009486b4ff21d5904408306e65a4303"
+sha256_texto: "cde5ddeb5223b6e4d127362c7e378b03407dcf886a93696a7bae923e6b1ceda6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 221, de 23 de outubro de 2013
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 2º.** O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar o produto abaixo discriminado:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Registro do Produto no Ministério da Agricultura Pecuária e    Abastecimento Nº SC-22219</p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade do Recipiente (ml) </p>    </td>    <td>    <p>Nº recibo enquadramento</p>    </td>   </tr>   <tr>    <td>    <p>VODKA </p>    </td>    <td>    <p>00002-6 </p>    </td>    <td>    <p>LAND'S </p>    </td>    <td>    <p>1000 </p>    </td>    <td>    <p>05980843742907 </p>    </td>   </tr>  </table>
+| Produto | Registro do Produto no Ministério da Agricultura Pecuária e Abastecimento Nº SC-22219 | Marca Comercial | Capacidade do Recipiente (ml) | Nº recibo enquadramento |
+| --- | --- | --- | --- | --- |
+| VODKA | 00002-6 | LAND'S | 1000 | 05980843742907 |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

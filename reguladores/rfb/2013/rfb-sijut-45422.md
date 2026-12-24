@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45422"
-sha256_texto: "aeeeff4f4502a0abe8c4677e058f09452e2e0d204d36eb7d7f36923bb429bbf5"
+sha256_texto: "82fa01691433fd024a7b9f6dc6d35264165068751ce04f544cf25a60016ff85f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 231, de 29 de agosto de 2013
@@ -25,7 +25,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atribuições qu
 
 **Art. 1º** Autorizar o fornecimento de 16.344 selos de controle tipo Uísque, cor amarela, para selagem pelo fabricante no exterior, à empresa CASA FLORA LTDA, CNPJ nº 62.808.506/0004-21, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/065, na categoria de Importador, conforme discriminado abaixo:
 
-<table>   <tr>    <td>    <p>Produto (em garrafas de    vidro) Características físicas </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QTDE. </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 40%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>JURA ORIGIN 10YO </p>    </td>    <td>    <p>6.300 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 40%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>JURA DIURACHS OWN 16YO </p>    </td>    <td>    <p>1.260 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 40%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>DALMORE 12YO </p>    </td>    <td>    <p>2.160 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 40%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>DALMORE 15YO </p>    </td>    <td>    <p>1.080 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 43%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>DALMORE 18YO </p>    </td>    <td>    <p>288 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 1 L Vol. 40% (Blended Scotch Whisky) Caixa    c/12 </p>    </td>    <td>    <p>WHYTE &amp; MACKAY SPECIAL </p>    </td>    <td>    <p>2.880 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 46%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>JURA PROPHECY </p>    </td>    <td>    <p>108 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,70 L Vol. 40%    (Single Malt Scotch Whisky) Caixa c/6 </p>    </td>    <td>    <p>DALMORE III KING ALEXANDER </p>    </td>    <td>    <p>108 </p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 1 L Vol. 40%    (Single Malt Scotch Whisky) Caixa c/12 </p>    </td>    <td>    <p>WHYTE &amp; MACKAY 13 ANOS </p>    </td>    <td>    <p>2.160 </p>    </td>   </tr>  </table>
+| Produto (em garrafas de vidro) Características físicas | MARCA COMERCIAL | QTDE. |
+| --- | --- | --- |
+| Garrafas de 0,70 L Vol. 40% (Single Malt Scotch Whisky) Caixa c/6 | JURA ORIGIN 10YO | 6.300 |
+| Garrafas de 0,70 L Vol. 40% (Single Malt Scotch Whisky) Caixa c/6 | JURA DIURACHS OWN 16YO | 1.260 |
+| Garrafas de 0,70 L Vol. 40% (Single Malt Scotch Whisky) Caixa c/6 | DALMORE 12YO | 2.160 |
+| Garrafas de 0,70 L Vol. 40% (Single Malt Scotch Whisky) Caixa c/6 | DALMORE 15YO | 1.080 |
+| Garrafas de 0,70 L Vol. 43% (Single Malt Scotch Whisky) Caixa c/6 | DALMORE 18YO | 288 |
+| Garrafas de 1 L Vol. 40% (Blended Scotch Whisky) Caixa c/12 | WHYTE &amp; MACKAY SPECIAL | 2.880 |
+| Garrafas de 0,70 L Vol. 46% (Single Malt Scotch Whisky) Caixa c/6 | JURA PROPHECY | 108 |
+| Garrafas de 0,70 L Vol. 40% (Single Malt Scotch Whisky) Caixa c/6 | DALMORE III KING ALEXANDER | 108 |
+| Garrafas de 1 L Vol. 40% (Single Malt Scotch Whisky) Caixa c/12 | WHYTE &amp; MACKAY 13 ANOS | 2.160 |
 
 **Art. 2º** O presente Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.
 

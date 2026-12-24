@@ -37,4 +37,9 @@ Presidente do Comitê Executivo de Gestão
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 			<td> 			<p>Alíquota</p> 			</td> 			<td> 			<p>Quota</p> 			</td> 			<td> 			<p>Prazo</p> 			</td> 			<td> 			<p>Início</p> 			</td> 			<td> 			<p>Resolução</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>5402.20.00</p> 			</td> 			<td> 			<p>- Fios de alta tenacidade de poliésteres, mesmo texturizados</p> 			</td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex</p> 			</td> 			<td> 			<p>2%</p> 			</td> 			<td> 			<p>8.400 toneladas</p> 			</td> 			<td> 			<p>Até 23/07/2019</p> 			</td> 			<td> 			<p>24/07/2018</p> 			</td> 			<td> 			<p>48/2018 e 67/2018</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>NCM</td><td>Descrição</td><td>Alíquota</td><td>Quota</td><td>Prazo</td><td>Início</td><td>Resolução</td></tr>
+<tr><td rowspan="2">5402.20.00</td><td>- Fios de alta tenacidade de poliésteres, mesmo texturizados</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex</td><td>2%</td><td>8.400 toneladas</td><td>Até 23/07/2019</td><td>24/07/2018</td><td>48/2018 e 67/2018</td></tr>
+</table>

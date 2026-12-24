@@ -45,4 +45,7 @@ Secretário Especial do Programa de Parceriasde Investimentos
 
 ## ANEXO I — Cronograma
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Empreendimento</p> 			</td> 			<td> 			<p>Estimativa de edital publicado</p> 			</td> 			<td> 			<p>Estimativa de leilão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Companhia Brasileira de Trens Urbanos (CBTU)</p> 			</td> 			<td> 			<p>2º semestre de 2021</p> 			</td> 			<td> 			<p>1º semestre de 2022</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Empresa de Trens Urbanos de Porto Alegre S.A. (Trensurb)</p> 			</td> 			<td> 			<p>1º semestre 2021</p> 			</td> 			<td> 			<p>2º semestre 2021</p> 			</td> 		</tr> 	</tbody> </table>
+| Empreendimento | Estimativa de edital publicado | Estimativa de leilão |
+| --- | --- | --- |
+| Companhia Brasileira de Trens Urbanos (CBTU) | 2º semestre de 2021 | 1º semestre de 2022 |
+| Empresa de Trens Urbanos de Porto Alegre S.A. (Trensurb) | 1º semestre 2021 | 2º semestre 2021 |

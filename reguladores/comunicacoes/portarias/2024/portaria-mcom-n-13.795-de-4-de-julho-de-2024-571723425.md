@@ -29,4 +29,11 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.019175/2023-64</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Aquidauana</p></td>      <td rowspan="1" colspan="1"><p>221</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028817/2023-16</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Ivaiporã</p></td>      <td rowspan="1" colspan="1"><p>276</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.026651/2023-01</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Leopoldina</p></td>      <td rowspan="1" colspan="1"><p>216</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000794/2024-66</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Coité</p></td>      <td rowspan="1" colspan="1"><p>254</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.011363/2022-63</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Governador Valadares</p></td>      <td rowspan="1" colspan="1"><p>190</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.033557/2023-09</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Sapiranga</p></td>      <td rowspan="1" colspan="1"><p>191</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.019175/2023-64 | MS | Aquidauana | 221 | A4 |
+| 53115.028817/2023-16 | PR | Ivaiporã | 276 | B1 |
+| 53115.026651/2023-01 | MG | Leopoldina | 216 | C |
+| 53115.000794/2024-66 | BA | Conceição do Coité | 254 | B1 |
+| 53115.011363/2022-63 | MG | Governador Valadares | 190 | A4 |
+| 53115.033557/2023-09 | RS | Sapiranga | 191 | B1 |

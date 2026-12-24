@@ -31,7 +31,10 @@ WALDERY RODRIGUES JÚNIOR
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO II DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p><strong>R$ mil</strong></p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>35.267</p></td><td><p>45.535</p></td><td><p>55.802</p></td><td><p>66.070</p></td><td><p>76.338</p></td><td><p>86.605</p></td><td><p>96.873</p></td><td><p>107.141</p></td></tr></table>
+| **R$ mil** |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 35.267 | 45.535 | 55.802 | 66.070 | 76.338 | 86.605 | 96.873 | 107.141 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +44,12 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO II DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>46.150</p></td><td><p>39.292</p></td><td><p>32.435</p></td><td><p>25.578</p></td><td><p>19.721</p></td><td><p>13.864</p></td><td><p>8.007</p></td><td><p>-</p></td></tr><tr><td><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td></tr><tr><td><p>Total</p></td><td><p>48.150</p></td><td><p>41.292</p></td><td><p>34.435</p></td><td><p>27.578</p></td><td><p>21.721</p></td><td><p>15.864</p></td><td><p>10.007</p></td><td><p>2.000</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 20000 Presidência da República | 46.150 | 39.292 | 32.435 | 25.578 | 19.721 | 13.864 | 8.007 | - |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 |
+| Total | 48.150 | 41.292 | 34.435 | 27.578 | 21.721 | 15.864 | 10.007 | 2.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +59,10 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO III DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019 (1) (2)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>35.267</p></td><td><p>45.535</p></td><td><p>55.802</p></td><td><p>66.070</p></td><td><p>76.338</p></td><td><p>86.605</p></td><td><p>96.873</p></td><td><p>107.141</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 35.267 | 45.535 | 55.802 | 66.070 | 76.338 | 86.605 | 96.873 | 107.141 |
 
 (1) Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,6 +72,9 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - PAC (1) - ANEXO IV DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>53000 Ministério do Desenvolvimento Regional</p></td><td><p>300.000</p></td><td><p>800.000</p></td><td><p>800.000</p></td><td><p>800.000</p></td><td><p>800.000</p></td><td><p>800.000</p></td><td><p>800.000</p></td><td><p>800.000</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 53000 Ministério do Desenvolvimento Regional | 300.000 | 800.000 | 800.000 | 800.000 | 800.000 | 800.000 | 800.000 | 800.000 |
 
 1\. Exclui emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).

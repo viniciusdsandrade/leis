@@ -23,7 +23,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1o** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista na Lei no 9.964, de 10 de abril de 2000, em seu artigo 3º, inciso IV e artigo 5º, incisos I, II e III, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta exarada no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>96.598.453/0001-30</p></td><td><p>Q&amp;D SISTEMAS ELETRÔNICOS LTDA</p></td><td><p>16191.010.337/2019-83</p></td><td><p>01/08/2020</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 96.598.453/0001-30 | Q&amp;D SISTEMAS ELETRÔNICOS LTDA | 16191.010.337/2019-83 | 01/08/2020 |
 
 **Art. 2o** Esta Portaria entra em vigor na data de sua publicação.
 

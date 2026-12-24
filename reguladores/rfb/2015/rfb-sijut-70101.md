@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70101/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70101/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70101"
-sha256_texto: "5509f9e83be8824839212246c2b6df00fe1563ef662ac2a4063ea1540bfa59d2"
+sha256_texto: "0f08a7a2f5fa70232cb98d2903915e823db37fd4498bf45fa04420f34b391706"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 67, de 2 de dezembro de 2015
@@ -27,7 +27,12 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM JOAÇABA-SC, no us
 
 a
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Nome  				empresarial</p>  			</td>  			<td>  				<p>HACKER  				INDUSTRIAL LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>83.430.355/0001-48</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nome  				do projeto</p>  			</td>  			<td>  				<p>PCH  				Hacker   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Ato  				de Habilitação</p>  			</td>  			<td>  				<p>ADE  				nº 25, de 06 de maio de 2013, DRF/Joaçaba (Publicado  				no DOU em 17/06/2013)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia</p>  			</td>  		</tr>  	</table>
+| Nome empresarial | HACKER INDUSTRIAL LTDA |
+| --- | --- |
+| CNPJ | 83.430.355/0001-48 |
+| Nome do projeto | PCH Hacker |
+| Ato de Habilitação | ADE nº 25, de 06 de maio de 2013, DRF/Joaçaba (Publicado no DOU em 17/06/2013) |
+| Setor de infraestrutura favorecido | Energia |
 
 **Art. 2º** – Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

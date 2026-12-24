@@ -79,4 +79,5 @@ Presidente do Conselho
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro que indicou</p></td>      <td rowspan="1" colspan="1"><p>Nome do indicado</p></td>      <td rowspan="1" colspan="1"><p>E-mail</p></td>      <td rowspan="1" colspan="1"><p>Telefone</p></td>      <td rowspan="1" colspan="1"><p>Qualificações</p><p>(formação, atuação ou notório saber)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Conselheiro que indicou | Nome do indicado | E-mail | Telefone | Qualificações<br>(formação, atuação ou notório saber) |
+| --- | --- | --- | --- | --- |

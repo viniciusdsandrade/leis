@@ -61,4 +61,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td></tr><tr><td><p>500110</p></td><td><p>MS</p></td><td><p>AQUIDAUANA</p></td><td><p>HOSPITAL DA CIDADE</p></td><td><p>2659417</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 500110 | MS | AQUIDAUANA | HOSPITAL DA CIDADE | 2659417 | MUNICIPAL | 81.04 - IAE - PI |

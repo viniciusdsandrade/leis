@@ -21,7 +21,9 @@ O Presidente da Comissão de Financiamentos Externos - Cofiex, no uso de suas at
 
 Autorizar, com as ressalvas estipuladas, a preparação do programa, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome:</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA INTEGRADO DE SANEAMENTO E RECURSOS HÍDRICOS E SEUS IMPACTOS NA SAÚDE DA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>POPULAÇÃO DO ESTADO DA BAHIA</p></td>     </tr>    </tbody>   </table>
+| 1. Nome: | PROGRAMA INTEGRADO DE SANEAMENTO E RECURSOS HÍDRICOS E SEUS IMPACTOS NA SAÚDE DA |
+| --- | --- |
+|  | POPULAÇÃO DO ESTADO DA BAHIA |
 
 2\. Mutuário: Estado da Bahia
 

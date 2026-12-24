@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4587/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4587/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4587"
-sha256_texto: "1bff00a9d15e48fca5dba8630683de100e6fc3daea7a0bcfaecd3322d07db624"
+sha256_texto: "9061b580995d429d55598e060040160b5edd49d6db304bc362bc5df7131bbe7b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 38, de 2 de dezembro de 2004
@@ -29,6 +29,12 @@ A COORDENADORA-GERAL DE TRIBUTAÇÃO, no uso da atribuição que lhe confere o i
 
 Moeda COTAÇÃO COMPRA R$ Cotação Venda R$ Dólar dos Estados Unidos 2,72990 2,73070 Euro 3,62678 3,63421 Franco Suíço 2,39157 2,39676 Iene Japonês 0,026473 0,026533 Libra Esterlina 5,21695 5,22645
 
-<table>   <tr>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>Dólar dos Estados Unidos</p>    </td>    <td>    <p>2,72990</p>    </td>    <td>    <p>2,73070</p>    </td>   </tr>   <tr>    <td>    <p>Euro</p>    </td>    <td>    <p>3,62678</p>    </td>    <td>    <p>3,63421</p>    </td>   </tr>   <tr>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>2,39157</p>    </td>    <td>    <p>2,39676</p>    </td>   </tr>   <tr>    <td>    <p>Iene    Japonês</p>    </td>    <td>    <p>0,026473</p>    </td>    <td>    <p>0,026533</p>    </td>   </tr>   <tr>    <td>    <p>Libra Esterlina</p>    </td>    <td>    <p>5,21695</p>    </td>    <td>    <p>5,22645</p>    </td>   </tr>  </table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,72990 | 2,73070 |
+| Euro | 3,62678 | 3,63421 |
+| Franco Suíço | 2,39157 | 2,39676 |
+| Iene Japonês | 0,026473 | 0,026533 |
+| Libra Esterlina | 5,21695 | 5,22645 |
 
 REGINA MARIA FERNANDES BARROSO

@@ -123,14 +123,46 @@ FERNANDO COELHO FILHO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>INFORMAÇÕES DO PROJETO DE ENQUADRAMENTO NO REIDI - REGIME ESPECIAL DE INCENTIVOS PARA O DESENVOLVIMENTO DA INFRAESTRUTURA</p></td></tr><tr><td><p>REPRESENTANTE, RESPONSÁVEL TÉCNICO E CONTADOR DA PESSOA JURÍDICA</p></td></tr><tr><td><p>Representante: Gustavo Barros Mattos.</p></td><td><p>CPF: 270.807.728-77.</p></td></tr><tr><td><p>Representante: Ana Carolina Rennó Guimarães.</p></td><td><p>CPF: 051.521.346-24.</p></td></tr><tr><td><p>Responsável Técnico: Ana Carolina Rennó Guimarães.</p></td><td><p>CPF: 051.521.346-24.</p></td></tr><tr><td><p>Contador: Leandro Nunes de Souza Silva.</p></td><td><p>CPF: 310.088.198-24.</p></td></tr><tr><td><p>ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM INCIDÊNCIA DE PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>115.066.280,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>18.010.640,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>296.720,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>133.373.640,00.</p></td></tr><tr><td><p>ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO SEM INCIDÊNCIA DE PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>104.422.670,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>17.353.250,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>296.720,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>122.072.640,00.</p></td></tr><tr><td><p>PERÍODO DE EXECUÇÃO DO PROJETO: De 1º de dezembro de 2021 a 1º de janeiro de 2023.</p></td></tr></table>
+| INFORMAÇÕES DO PROJETO DE ENQUADRAMENTO NO REIDI - REGIME ESPECIAL DE INCENTIVOS PARA O DESENVOLVIMENTO DA INFRAESTRUTURA |  |
+| --- | --- |
+| REPRESENTANTE, RESPONSÁVEL TÉCNICO E CONTADOR DA PESSOA JURÍDICA |  |
+| Representante: Gustavo Barros Mattos. | CPF: 270.807.728-77. |
+| Representante: Ana Carolina Rennó Guimarães. | CPF: 051.521.346-24. |
+| Responsável Técnico: Ana Carolina Rennó Guimarães. | CPF: 051.521.346-24. |
+| Contador: Leandro Nunes de Souza Silva. | CPF: 310.088.198-24. |
+| ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM INCIDÊNCIA DE PIS/PASEP E COFINS (R$) |  |
+| Bens | 115.066.280,00. |
+| Serviços | 18.010.640,00. |
+| Outros | 296.720,00. |
+| Total (1) | 133.373.640,00. |
+| ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO SEM INCIDÊNCIA DE PIS/PASEP E COFINS (R$) |  |
+| Bens | 104.422.670,00. |
+| Serviços | 17.353.250,00. |
+| Outros | 296.720,00. |
+| Total (2) | 122.072.640,00. |
+| PERÍODO DE EXECUÇÃO DO PROJETO: De 1º de dezembro de 2021 a 1º de janeiro de 2023. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>INFORMAÇÕES DO PROJETO PARA APROVAÇÃO COMO PRIORITÁRIO, PARA FINS DO DISPOSTO NO ART. 2º DA LEI Nº 12.431/2011</p></td></tr><tr><td><p>RELAÇÃO DOS ACIONISTAS DA EMPRESA TITULAR DO PROJETO (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Ômega Desenvolvimento de Energia do Maranhão S.A.</p></td><td><p>CNPJ</p><p>26.136.557/0001-48.</p></td><td><p>Participação (%)</p><p>100 %.</p></td></tr></table>
+| INFORMAÇÕES DO PROJETO PARA APROVAÇÃO COMO PRIORITÁRIO, PARA FINS DO DISPOSTO NO ART. 2º DA LEI Nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| RELAÇÃO DOS ACIONISTAS DA EMPRESA TITULAR DO PROJETO (Cia. Fechada) |  |  |
+| Razão Social<br>Ômega Desenvolvimento de Energia do Maranhão S.A. | CNPJ<br>26.136.557/0001-48. | Participação (%)<br>100 %. |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>COORDENADAS PLANIMÉTRICAS DA LOCALIZAÇÃO DAS UNIDADES GERADORAS DA EOL DELTA 5 I</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>765444</p></td><td><p>9705998</p></td></tr><tr><td><p>2</p></td><td><p>765642</p></td><td><p>9705854</p></td></tr><tr><td><p>3</p></td><td><p>765877</p></td><td><p>9705786</p></td></tr><tr><td><p>4</p></td><td><p>766073</p></td><td><p>9705654</p></td></tr><tr><td><p>5</p></td><td><p>766258</p></td><td><p>9705510</p></td></tr><tr><td><p>6</p></td><td><p>765179</p></td><td><p>9705474</p></td></tr><tr><td><p>7</p></td><td><p>765257</p></td><td><p>9705306</p></td></tr><tr><td><p>8</p></td><td><p>765336</p></td><td><p>9705133</p></td></tr><tr><td><p>9</p></td><td><p>765417</p></td><td><p>9704961</p></td></tr></table>
+| COORDENADAS PLANIMÉTRICAS DA LOCALIZAÇÃO DAS UNIDADES GERADORAS DA EOL DELTA 5 I |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 765444 | 9705998 |
+| 2 | 765642 | 9705854 |
+| 3 | 765877 | 9705786 |
+| 4 | 766073 | 9705654 |
+| 5 | 766258 | 9705510 |
+| 6 | 765179 | 9705474 |
+| 7 | 765257 | 9705306 |
+| 8 | 765336 | 9705133 |
+| 9 | 765417 | 9704961 |
 
 Fuso/Datum: 23S/SIRGAS2000.

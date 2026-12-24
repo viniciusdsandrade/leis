@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71774/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71774/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71774"
-sha256_texto: "d82623d68d48cac1ca46194dbfc3ab9c2e2c6fa04500cfd545efcf502b7f025e"
+sha256_texto: "5511ac4f8e4717fc0de7074322fdb263596924384b373b37a99c0b04322c9640"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PPE nº 1, de 24 de fevereiro de 2016
@@ -45,4 +45,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.615.321/0001-26</p>  		</td>  		<td>  			<p>55.327.266/0001-35</p>  		</td>  	</tr>  </table>
+| 02.615.321/0001-26 | 55.327.266/0001-35 |
+| --- | --- |

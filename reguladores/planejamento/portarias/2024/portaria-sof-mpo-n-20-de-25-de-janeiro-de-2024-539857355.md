@@ -29,4 +29,8 @@ PAULO ROBERTO SIMÃO BIJOS
 
 ## ANEXO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Onde se lê</p></td>      <td rowspan="1" colspan="1"><p>Leia-se</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84201 - Fundação Nacional do Índio - FUNAI</p></td>      <td rowspan="1" colspan="1"><p>84201 - Fundação Nacional dos Povos Indígenas - FUNAI</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"></td></tr>
+<tr><td>Onde se lê</td><td>Leia-se</td></tr>
+<tr><td>84201 - Fundação Nacional do Índio - FUNAI</td><td>84201 - Fundação Nacional dos Povos Indígenas - FUNAI</td></tr>
+</table>

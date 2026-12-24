@@ -57,4 +57,6 @@ OSMAR GASPARINI TERRA
 
 Valor do Repasse
 
-<table><tr></tr><tr><td><p>Quantidade de Pessoas</p></td><td><p>Quantidade de Grupos</p></td><td><p>Referência Temporal</p></td><td><p>Valor do Repasse Imediato</p></td></tr><tr><td><p>200</p></td><td><p>4 grupos</p></td><td><p>6 meses</p></td><td><p>R$ 480.000,00</p></td></tr></table>
+| Quantidade de Pessoas | Quantidade de Grupos | Referência Temporal | Valor do Repasse Imediato |
+| --- | --- | --- | --- |
+| 200 | 4 grupos | 6 meses | R$ 480.000,00 |

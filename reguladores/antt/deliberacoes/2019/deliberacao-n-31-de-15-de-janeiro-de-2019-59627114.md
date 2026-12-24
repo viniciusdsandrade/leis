@@ -31,4 +31,9 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>CONSÓRCIO FEDERAL DE TRANSPORTES</p></td><td><p>23.562.535/0001-51</p></td><td><p>121</p></td></tr><tr><td><p>EXPRESSO SÃO LUIZ LTDA</p></td><td><p>01.543.354/0001-45</p></td><td><p>096</p></td></tr><tr><td><p>ROTA DO MAR VIAGENS LTDA</p></td><td><p>08.284.332/0001-57</p></td><td><p>050</p></td></tr><tr><td><p>VIAÇÃO SANTA CLARA LTDA</p></td><td><p>16.084.121/0001-07</p></td><td><p>077</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| CONSÓRCIO FEDERAL DE TRANSPORTES | 23.562.535/0001-51 | 121 |
+| EXPRESSO SÃO LUIZ LTDA | 01.543.354/0001-45 | 096 |
+| ROTA DO MAR VIAGENS LTDA | 08.284.332/0001-57 | 050 |
+| VIAÇÃO SANTA CLARA LTDA | 16.084.121/0001-07 | 077 |

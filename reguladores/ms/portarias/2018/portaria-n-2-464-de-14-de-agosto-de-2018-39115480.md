@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p></p><p>Santa Casa de Misericórdia de São João Del Rei</p><p></p></td><td><p>2161354</p></td><td><p>UNACON com Serviço de Radioterapia</p></td><td><p></p><p>49.150.352/0001-12</p><p></p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Santa Casa de Misericórdia de São João Del Rei | 2161354 | UNACON com Serviço de Radioterapia | 49.150.352/0001-12 |

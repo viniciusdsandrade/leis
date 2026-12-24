@@ -79,7 +79,11 @@ Tendo por base a relação do público para acompanhamento, as Secretarias Munic
 
 Para realizar o acompanhamento de saúde de mulheres, deverão ser coletados e registrados no referido Sistema os dados descritos na Tabela 1.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mulheres</p></td>      <td rowspan="1" colspan="1"><p>Gestantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Situação gestacional</p><p>(SIM ou NÃO)</p></td>      <td rowspan="1" colspan="1"><p>Situação: "gestante"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Data da última menstruação (DUM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Situação da realização do pré-natal</p></td>     </tr>    </tbody>   </table>
+| Mulheres | Gestantes |
+| --- | --- |
+| Situação gestacional<br>(SIM ou NÃO) | Situação: "gestante" |
+| - | Data da última menstruação (DUM) |
+| - | Situação da realização do pré-natal |
 
 Fonte: DEPROS/SAPS/MS.
 

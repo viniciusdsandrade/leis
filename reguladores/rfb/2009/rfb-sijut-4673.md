@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4673/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4673/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4673"
-sha256_texto: "75cf2a7e6180254a45d7c3e221db0c2b80b79ce899a8136bdab98a08102482ec"
+sha256_texto: "8c0c7d5b45e7f598a7525909b18b14cddf599c76183fe752afb1f3dc5546405a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 41, de 1º de junho de 2009
@@ -35,7 +35,10 @@ b) do mês subsequente ao do evento, para eventos ocorridos no período de 1º d
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 30 DIPJ - Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ - Lucro Presumido e Arbitrado Ano-calendário de 2008
 
-<table>   <tbody><tr>    <td>    <p>Data de    Apresentação</p>      </td>    <td>    <p>Declarações,    Demonstrativos e Documentos</p>      </td>     <td>    <p>Período    de Apuração</p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>De    Interesse Principal das Pessoas Jurídicas</p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>     <td>    <p>30</p>      </td>    <td>    <p>DIPJ -    Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ    - Lucro Presumido e Arbitrado</p>      </td>    <td>    <p>Ano-calendário    de 2008</p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 30 | DIPJ - Declaração de Informações Econômico-fiscais das Pessoas Jurídicas - Demais PJ - Lucro Presumido e Arbitrado | Ano-calendário de 2008 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

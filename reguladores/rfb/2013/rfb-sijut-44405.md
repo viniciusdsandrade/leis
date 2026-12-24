@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44405/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44405/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44405"
-sha256_texto: "9d33f5bcfccee3f596d3089b74087c31d4b93226393c55b345001f36e588ce07"
+sha256_texto: "1a045df170d6b6f4d8252011c98fac3177932b7cee30d05810ff5c766bbe4561"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 10, de 31 de julho de 2013
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Ficam inscritas no Registro de Ajudantes de Despachantes Aduaneiros, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, as seguintes pessoas físicas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>HARRYSON MERCER MACEDO </p>    </td>    <td>    <p>124.222.357-60 </p>    </td>    <td>    <p>10921.720626/2013-21</p>    </td>   </tr>   <tr>    <td>    <p>GABRIELA BUTZKE MACHADO </p>    </td>    <td>    <p>089.897.789-48 </p>    </td>    <td>    <p>10921.720627/2013-75</p>    </td>   </tr>   <tr>    <td>    <p>ANTÔNIO ALMEIDA BURITI NETO </p>    </td>    <td>    <p>063.280.229-48 </p>    </td>    <td>    <p>10921.720628/2013-10</p>    </td>   </tr>   <tr>    <td>    <p>FERNANDA MAURER CORREA PATRUNI </p>    </td>    <td>    <p>082.911.88 -63 </p>    </td>    <td>    <p>10921.720629/2013-64</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| HARRYSON MERCER MACEDO | 124.222.357-60 | 10921.720626/2013-21 |
+| GABRIELA BUTZKE MACHADO | 089.897.789-48 | 10921.720627/2013-75 |
+| ANTÔNIO ALMEIDA BURITI NETO | 063.280.229-48 | 10921.720628/2013-10 |
+| FERNANDA MAURER CORREA PATRUNI | 082.911.88 -63 | 10921.720629/2013-64 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

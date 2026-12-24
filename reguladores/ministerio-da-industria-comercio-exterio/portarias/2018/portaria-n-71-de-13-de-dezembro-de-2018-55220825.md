@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XLII - Resolução CAMEX nº 91, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7607.11.90</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>2.137 toneladas</p></td><td><p>01/02/2019 a 31/01/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Folhas e tiras, folheadas ou chapeadas em uma ou em ambas as faces, obtidas por laminação de folhas de diferentes ligas de alumínio</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7607.11.90 | Outras | 2% | 2.137 toneladas | 01/02/2019 a 31/01/2020 |
+|  | Ex 001 - Folhas e tiras, folheadas ou chapeadas em uma ou em ambas as faces, obtidas por laminação de folhas de diferentes ligas de alumínio |  |  |  |
 
 .....................................................................................
 

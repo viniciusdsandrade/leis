@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.006052/2017-77</p></td><td><p>KIRENIA CAMPOS SAMADA</p></td><td><p>3503941</p></td><td><p>SP</p></td><td><p>ARTUR NOGUEIRAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.006052/2017-77 | KIRENIA CAMPOS SAMADA | 3503941 | SP | ARTUR NOGUEIRAS |

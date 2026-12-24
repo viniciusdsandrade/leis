@@ -23,7 +23,30 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>N°</p> 			</td> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Beberibe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Boa Viagem</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Campos Sales</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Caririaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Catunda</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Deputado Irapuan Pinheiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Itapagé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Jaguaretama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Jaguaribara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Jati</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Milhã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Mombaça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Monsenhor Tabosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Morada Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Nova Olinda</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Pedra Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Pereiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Piquet Carneiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Saboeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Solonópole</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Tarrafas</p> 			</td> 		</tr> 	</tbody> </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Beberibe |
+| 02 | Boa Viagem |
+| 03 | Campos Sales |
+| 04 | Caririaçu |
+| 05 | Catarina |
+| 06 | Catunda |
+| 07 | Deputado Irapuan Pinheiro |
+| 08 | Itapagé |
+| 09 | Jaguaretama |
+| 10 | Jaguaribara |
+| 11 | Jati |
+| 12 | Milhã |
+| 13 | Mombaça |
+| 14 | Monsenhor Tabosa |
+| 15 | Morada Nova |
+| 16 | Nova Olinda |
+| 17 | Pedra Branca |
+| 18 | Pereiro |
+| 19 | Piquet Carneiro |
+| 20 | Saboeiro |
+| 21 | Solonópole |
+| 22 | Tarrafas |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

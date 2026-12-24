@@ -33,7 +33,9 @@ Considerando documentação apresentada pelo Município de Piratininga (SP) em P
 
 **Art. 1º** Fica renovada qualificação da Unidade de Suporte Básico (USB) destinada ao Serviço e Atendimento Móvel de Urgência (SAMU 192), do Município de Piratininga (SP), conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>353940</p></td><td><p>SP</p></td><td><p>Piratininga</p></td><td><p>7746938</p></td><td><p>Municipal</p></td><td><p>98972</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | PROPOSTA | DESCRIÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 353940 | SP | Piratininga | 7746938 | Municipal | 98972 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 105.528,00 |
 
 **Parágrafo único.** A qualificação será válida por dois anos, podendo ser renovada mediante novo processo de avaliação, de acordo com art. 928, da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

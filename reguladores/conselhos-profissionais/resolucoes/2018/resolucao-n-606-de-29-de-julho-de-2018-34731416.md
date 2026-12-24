@@ -21,10 +21,18 @@ A Vice-Presidente no Exercício da Presidência do Conselho Federal de Nutricion
 
 CRN-1 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.100.000,00</p></td><td><p>Despesa Corrente: 3.100.000,00</p></td></tr><tr><td><p>Receita Capital: 400.000,00</p></td><td><p>Despesa Capital: 400.000,00</p></td></tr><tr><td><p>TOTAL: 3.500.000,00</p></td><td><p>TOTAL: 3.500.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.100.000,00 | Despesa Corrente: 3.100.000,00 |
+| Receita Capital: 400.000,00 | Despesa Capital: 400.000,00 |
+| TOTAL: 3.500.000,00 | TOTAL: 3.500.000,00 |
 
 CRN-5 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.115.317,52</p></td><td><p>Despesa Corrente: 3.029.652,30</p></td></tr><tr><td><p>Receita Capital: 372.151,78</p></td><td><p>Despesa Capital: 457.817,00</p></td></tr><tr><td><p>TOTAL: 3.487.469,30</p></td><td><p>TOTAL: 3.487.469,30</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.115.317,52 | Despesa Corrente: 3.029.652,30 |
+| Receita Capital: 372.151,78 | Despesa Capital: 457.817,00 |
+| TOTAL: 3.487.469,30 | TOTAL: 3.487.469,30 |
 
 ALBANEIDE MARIA LIMA PEIXINHO

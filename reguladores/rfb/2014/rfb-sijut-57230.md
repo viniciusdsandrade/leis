@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57230/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57230"
-sha256_texto: "85bdcfd48a1b2cf6d32c903727960d94dedc82b2993319ea7c862737d0b6ec73"
+sha256_texto: "329a98ac9622d703ab094c04255854838e16f9e2ce7afb59101a1a224975c10e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 37, de 13 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 Art. Único. Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir identificada, considerada inexistente de fato nos termos da alínea “b” do inciso II do artigo 27, da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, pelo fato de não ser localizada em seu endereço constante do CNPJ, além de não serem localizados os seus representantes legais. Conforme constatado no processo administrativo nº 10845.724257/2014-86:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARTINS  			– COMÉRCIO DE ALIMENTOS E GORDURAS EIRELI</p>  		</td>  		<td>  			<p>16.422.000/0001-10</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| MARTINS – COMÉRCIO DE ALIMENTOS E GORDURAS EIRELI | 16.422.000/0001-10 |
 
 RENATO CESAR LEITE

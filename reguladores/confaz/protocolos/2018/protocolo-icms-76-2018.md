@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós, incluídos os compactos</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| 14 | 3304.91.00 | Pós, incluídos os compactos |
 
 “.
 

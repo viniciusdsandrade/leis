@@ -37,7 +37,10 @@ II – o Anexo Único:
 
 Estabelecimentos depositantes
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>I.E</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>BP BIOENERGIA ITUMBIARA S.A.</p> </td> <td> <p>Estrada Municipal de Itumbiara A Cachoeira Dourada Km 18, S/N, Fazenda Jandaia – Gleba B, Zona Rural da Cidade de Itumbiara, Estado de Goiás, CEP 75.503-970</p> </td> <td> <p>10.407.572-4</p> </td> <td> <p>08.517.600/0001-33</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>BP BIOENERGIA TROPICAL S. A.</p> </td> <td> <p>Rodovia GO 410, Km 51 à esquerda, S/N, Fazenda Canadá – Zona Rural da Cidade de Edéia, Estado de Goiás, CEP 75.940-000</p> </td> <td> <p>10.403.013-5</p> </td> <td> <p>08.195.806/0001-94</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | ENDEREÇO | I.E | C.N.P.J. |
+| --- | --- | --- | --- | --- |
+| 1 | BP BIOENERGIA ITUMBIARA S.A. | Estrada Municipal de Itumbiara A Cachoeira Dourada Km 18, S/N, Fazenda Jandaia – Gleba B, Zona Rural da Cidade de Itumbiara, Estado de Goiás, CEP 75.503-970 | 10.407.572-4 | 08.517.600/0001-33 |
+| 2 | BP BIOENERGIA TROPICAL S. A. | Rodovia GO 410, Km 51 à esquerda, S/N, Fazenda Canadá – Zona Rural da Cidade de Edéia, Estado de Goiás, CEP 75.940-000 | 10.403.013-5 | 08.195.806/0001-94 |
 
 ”.
 

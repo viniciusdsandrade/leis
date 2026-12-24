@@ -23,7 +23,16 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0013 - SP</p></td>      <td rowspan="1" colspan="1"><p>Camilo de Lélis Carnielli</p></td>      <td rowspan="1" colspan="1"><p>06.528</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1196 - SP</p></td>      <td rowspan="1" colspan="1"><p>Ariadne Bortolozzo Leão</p></td>      <td rowspan="1" colspan="1"><p>44.958</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1197 - SP</p></td>      <td rowspan="1" colspan="1"><p>Carlos Aparecido Datorre</p></td>      <td rowspan="1" colspan="1"><p>48.887</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1198 - SP</p></td>      <td rowspan="1" colspan="1"><p>Fabíola Fernandes Schwartz</p></td>      <td rowspan="1" colspan="1"><p>04.592</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1199 - SP</p></td>      <td rowspan="1" colspan="1"><p>Igor Leonardo dos Santos</p></td>      <td rowspan="1" colspan="1"><p>24.440</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200 - SP</p></td>      <td rowspan="1" colspan="1"><p>Júlia Mayumi Fujii Ferrazo</p></td>      <td rowspan="1" colspan="1"><p>46.065</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1201 - SP</p></td>      <td rowspan="1" colspan="1"><p>Leandro Andrade Caldana</p></td>      <td rowspan="1" colspan="1"><p>49.018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1202 - SP</p></td>      <td rowspan="1" colspan="1"><p>Samara Batista Santos</p></td>      <td rowspan="1" colspan="1"><p>30.379</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 0013 - SP | Camilo de Lélis Carnielli | 06.528 |
+| 1196 - SP | Ariadne Bortolozzo Leão | 44.958 |
+| 1197 - SP | Carlos Aparecido Datorre | 48.887 |
+| 1198 - SP | Fabíola Fernandes Schwartz | 04.592 |
+| 1199 - SP | Igor Leonardo dos Santos | 24.440 |
+| 1200 - SP | Júlia Mayumi Fujii Ferrazo | 46.065 |
+| 1201 - SP | Leandro Andrade Caldana | 49.018 |
+| 1202 - SP | Samara Batista Santos | 30.379 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72138/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72138/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72138"
-sha256_texto: "1d12291d2d8692f219c32d4082656b7eb58c3c0d421049d208b3882cb7ac29bf"
+sha256_texto: "2f952aac841350bd8f16365b91b982d20f3560aea724f4bb32bcfbd4b3cfc717"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 83, de 8 de março de 2016
@@ -25,11 +25,22 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no exercício das a
 
 Art. 1~~º~~ - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22; 37, inciso II; e 39, inciso I; da Instrução Normativa RFB n~~º~~ 1.470, em virtude de não terem sido localizadas em seu domicílio tributário:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>12448.720895/2016-06</p>  			</td>  			<td>  				<p>02.673.559/0001-08</p>  			</td>  			<td>  				<p>A  				C M E – SERVICOS ADUANEIRAS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11707.721040/2015-42</p>  			</td>  			<td>  				<p>68.744.101/0001-00</p>  			</td>  			<td>  				<p>MEIO  				DO CÉU COMUNICAÇÃO VISUAL LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11707.721020/2015-71</p>  			</td>  			<td>  				<p>01.183.840/0001-08</p>  			</td>  			<td>  				<p>MJS  				CANTINA LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.727315/2015-12</p>  			</td>  			<td>  				<p>08.079.296/0001-90</p>  			</td>  			<td>  				<p>CLASS  				HOUSE EMPREENDIMENTOS IMOBILIÁRIOS LTDA.</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.720895/2016-06 | 02.673.559/0001-08 | A C M E – SERVICOS ADUANEIRAS LTDA - ME |
+| 11707.721040/2015-42 | 68.744.101/0001-00 | MEIO DO CÉU COMUNICAÇÃO VISUAL LTDA |
+| 11707.721020/2015-71 | 01.183.840/0001-08 | MJS CANTINA LTDA |
+| 12448.727315/2015-12 | 08.079.296/0001-90 | CLASS HOUSE EMPREENDIMENTOS IMOBILIÁRIOS LTDA. |
 
 Art. 2~~º~~ - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2~~º~~, da Instrução Normativa RFB n~~º~~ 1.470/2014, com redação dada pela Instrução Normativa RFB n~~º~~ 1.511/2014, em virtude de encontrarem-se omissas de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>11707.720981/2015-69</p>  			</td>  			<td>  				<p>04.387.692/0001-23</p>  			</td>  			<td>  				<p>IMPORTADORA  				E EXPORTADORA AGROPECUARIA S FRANCISCO LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10010.013502/1215-00</p>  			</td>  			<td>  				<p>02.580.297/0001-37</p>  			</td>  			<td>  				<p>IODI  				TRANSPORTES E SERVIÇOS LTDA FALIDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10010.013541/1215-07</p>  			</td>  			<td>  				<p>42.330.480/0001-07</p>  			</td>  			<td>  				<p>EL  				MOLINO LANCHES LTDA FALIDO - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10070.000101/1115-12</p>  			</td>  			<td>  				<p>33.616.749/0001-17</p>  			</td>  			<td>  				<p>KINOTECNICA  				SERVICOS E EQUIPAMENTOS ELETRONICOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>13317.720226/2013-31</p>  			</td>  			<td>  				<p>15.017.365/0001-04</p>  			</td>  			<td>  				<p>N  				J MARQUES RESTAURANTE LTDA</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720981/2015-69 | 04.387.692/0001-23 | IMPORTADORA E EXPORTADORA AGROPECUARIA S FRANCISCO LTDA - ME |
+| 10010.013502/1215-00 | 02.580.297/0001-37 | IODI TRANSPORTES E SERVIÇOS LTDA FALIDA - ME |
+| 10010.013541/1215-07 | 42.330.480/0001-07 | EL MOLINO LANCHES LTDA FALIDO - ME |
+| 10070.000101/1115-12 | 33.616.749/0001-17 | KINOTECNICA SERVICOS E EQUIPAMENTOS ELETRONICOS LTDA - ME |
+| 13317.720226/2013-31 | 15.017.365/0001-04 | N J MARQUES RESTAURANTE LTDA |
 
 Art. 3~~º~~- Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -31,4 +31,18 @@ BENTO ALBUQUERQUE
 
 Sistemas Isolados a serem Interligados ao SIN
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Sistema Isolado</p></td><td><p>Investimentos Estimados para a Interligação ao SIN (em milhões)</p></td><td><p>Prazo para Interligação</p></td><td><p>Distribuidora Responsável pela Execução</p></td></tr><tr><td><p>Rondônia</p></td><td><p>Campo Novo de Rondônia</p></td><td><p>Campo Novo</p></td><td><p>R$ 16,9</p></td><td><p>dez/2021</p></td><td><p>Energisa Rondônia - Distribuidora de Energia S.A.</p></td></tr><tr><td></td><td><p>Costa Marques</p></td><td><p>Costa Marques</p></td><td><p>R$ 68,9</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td><p>Cujubim</p></td><td><p>Cujubim</p></td><td><p>R$ 46,6</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td><p>Buritis</p></td><td><p>Buritis</p></td><td><p>R$ 78,5</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td><p>Machadinho D'Oeste</p></td><td><p>Machadinho D'Oeste</p></td><td><p>R$ 99,1</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td><p>Espigão D'Oeste</p></td><td><p>Paracaranã</p></td><td><p>R$ 16,8</p></td><td><p>dez/2022</p></td><td></td></tr><tr><td></td><td><p>São Francisco do Guaporé</p></td><td><p>São Francisco</p></td><td><p>R$ 112,2</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td><p>Vale do Anari</p></td><td><p>Vale do Anari</p></td><td><p>R$ 14,3</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td><p>Porto Velho</p></td><td><p>União Bandeirantes</p></td><td><p>R$ 39,6</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td></td><td><p>Nova Califórnia</p></td><td><p>R$ 22,2</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td></td><td><p>Vila Extrema</p></td><td><p>R$ 34,1</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td></td><td></td><td><p>Vista Alegre</p></td><td><p>R$ 51,4</p></td><td><p>dez/2021</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 600,5</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Estado | Município | Sistema Isolado | Investimentos Estimados para a Interligação ao SIN (em milhões) | Prazo para Interligação | Distribuidora Responsável pela Execução |
+| --- | --- | --- | --- | --- | --- |
+| Rondônia | Campo Novo de Rondônia | Campo Novo | R$ 16,9 | dez/2021 | Energisa Rondônia - Distribuidora de Energia S.A. |
+|  | Costa Marques | Costa Marques | R$ 68,9 | dez/2020 |  |
+|  | Cujubim | Cujubim | R$ 46,6 | dez/2021 |  |
+|  | Buritis | Buritis | R$ 78,5 | dez/2021 |  |
+|  | Machadinho D'Oeste | Machadinho D'Oeste | R$ 99,1 | dez/2021 |  |
+|  | Espigão D'Oeste | Paracaranã | R$ 16,8 | dez/2022 |  |
+|  | São Francisco do Guaporé | São Francisco | R$ 112,2 | dez/2020 |  |
+|  | Vale do Anari | Vale do Anari | R$ 14,3 | dez/2021 |  |
+|  | Porto Velho | União Bandeirantes | R$ 39,6 | dez/2021 |  |
+|  |  | Nova Califórnia | R$ 22,2 | dez/2021 |  |
+|  |  | Vila Extrema | R$ 34,1 | dez/2021 |  |
+|  |  | Vista Alegre | R$ 51,4 | dez/2021 |  |
+| TOTAL | R$ 600,5 |  |  |  |  |

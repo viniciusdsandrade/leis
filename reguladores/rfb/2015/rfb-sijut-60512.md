@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60512/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60512/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60512"
-sha256_texto: "62fd3279e7bd4d1bb0f3c2d91abcd470d02547ec23cf7fd1816670c45830a1ef"
+sha256_texto: "bb6f057b70a90f15a710b41a2a0e23ea3986a93229ad0122f2bead0c3378bf72"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 8, de 26 de janeiro de 2015
@@ -25,7 +25,11 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AILTON  			FORMAGGINE SOARES GUIMARÃES</p>  		</td>  		<td>  			<p>348.264.327-04</p>  		</td>  		<td>  			<p>10074.721382/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CAROLINA  			DE SOUZA SANTOS</p>  		</td>  		<td>  			<p>132.135.857-18</p>  		</td>  		<td>  			<p>10074.721839/2014-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDUARDO  			FIGUEIRA CARVALHO LOPES FRANCO</p>  		</td>  		<td>  			<p>055.033.957-43</p>  		</td>  		<td>  			<p>10074.721878/2014-86</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| AILTON FORMAGGINE SOARES GUIMARÃES | 348.264.327-04 | 10074.721382/2014-11 |
+| CAROLINA DE SOUZA SANTOS | 132.135.857-18 | 10074.721839/2014-89 |
+| EDUARDO FIGUEIRA CARVALHO LOPES FRANCO | 055.033.957-43 | 10074.721878/2014-86 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

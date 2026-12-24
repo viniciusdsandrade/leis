@@ -41,7 +41,9 @@ Considerando a documentação apresentada pelo Município de Uberlândia/MG na P
 
 **Art. 1º** Fica habilitado, para realização do Tratamento do Glaucoma com Medicamentos no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>317020</p></td>      <td rowspan="1" colspan="1"><p>UBERLÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>ISO OLHOS INSTITUTO DE SAÚDE OCULAR LTDA</p></td>      <td rowspan="1" colspan="1"><p>2697254</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>150991</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 317020 | UBERLÂNDIA | ISO OLHOS INSTITUTO DE SAÚDE OCULAR LTDA | 2697254 | MUNICIPAL | 150991 | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |
 
 **Art. 2º** Não haverá recurso novo para esta habilitação, considerando que já houve transferência de recursos ao Fundo de Ações Estratégicas e Compensação (FAEC) para o Teto Financeiro Anual da Assistência Ambulatorial e Hospitalar de Média e Alta Complexidade (MAC), do Estado de Minas Gerais, para assistência aos pacientes acometidos de glaucoma, pela Portaria GM/MS nº 3011, de 10 de novembro de 2017.
 

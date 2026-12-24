@@ -103,17 +103,38 @@ I - Identificação
 
 a. Responsável pelo Instituto que acessará os dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Completo:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tel Fixo:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tel Celular:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Email:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>    </tbody>   </table>
+| Cargo: | xxxxxx |
+| --- | --- |
+| Nome Completo: | xxxxxx |
+| CPF: | xxxxxx |
+| Matrícula SIAPE: | xxxxxx |
+| Tel Fixo: | xxxxxx |
+| Tel Celular: | xxxxxx |
+| Email: | xxxxxx |
 
 b. Responsável Técnico/dirigente de TI, que tem certificado digital:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Completo:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tel Fixo:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tel Celular:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Email:</p></td>      <td rowspan="1" colspan="1"><p>xxxxxx</p></td>     </tr>    </tbody>   </table>
+| Cargo: | xxxxxx |
+| --- | --- |
+| Nome Completo: | xxxxxx |
+| CPF: | xxxxxx |
+| Matrícula SIAPE: | xxxxxx |
+| Tel Fixo: | xxxxxx |
+| Tel Celular: | xxxxxx |
+| Email: | xxxxxx |
 
 II - Faixa de IP que irá consulta a API
 
 III - Demonstração da necessidade do compartilhamento e das finalidades de uso dos dados solicitados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da API ou Rede Blockchain Solicitada</p></td>      <td rowspan="1" colspan="1"><p>Volumetria Anual Solicitada</p></td>      <td rowspan="1" colspan="1"><p>Finalidade do Tratamento de Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-Conferência Biométrica Digital</p><p>-Conferência biográfica</p><p>-Conferência Biométrica Facial</p><p>-API WALLET GOV.BR</p></td>      <td rowspan="1" colspan="1"><p>Jan a Dez:</p></td>      <td rowspan="1" colspan="1"><p>Hipótese de tratamento de dados pessoais adotada (conforme art. 7º ou 11 da LGPD)</p><p>[ X ] Cumprimento de obrigação legal ou regulatória pelo controlador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Como o dado será utilizado</p><p>A coleta biográfica e biométrica continuará sendo realizada pelo instituto de identificação civil do Estado em contato direto com o titular dos dados pessoais, para fins de expedição da Carteira de Identidade. A partir do dado coletado, haverá um procedimento de validação com as informações contidas no Serviço de Identificação do Cidadão via plataforma gov.br.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Políticas Públicas Impactadas</p><p>Serviço de Identificação do Cidadão como o Sistema Nacional de Registro de Identificação Civil.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Previsão Legal</p><p>Lei nº 7.116, de 29 de agosto de 1983</p><p>Lei nº 9.454, de 7 de abril de 1997</p><p>Decreto nº 10.900, de 17 de dezembro de 2021</p><p>Decreto nº 10.977, de 23 de fevereiro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resultados pretendidos para o cidadão</p><p>Garantia de integridade dos dados apresentados e mitigação de fraudes no processo de emissão da Carteira de Identidade Nacional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Duração do Tratamento</p><p>Permanente</p></td>     </tr>    </tbody>   </table>
+| Nome da API ou Rede Blockchain Solicitada | Volumetria Anual Solicitada | Finalidade do Tratamento de Dados |
+| --- | --- | --- |
+| -Conferência Biométrica Digital<br>-Conferência biográfica<br>-Conferência Biométrica Facial<br>-API WALLET GOV.BR | Jan a Dez: | Hipótese de tratamento de dados pessoais adotada (conforme art. 7º ou 11 da LGPD)<br>[ X ] Cumprimento de obrigação legal ou regulatória pelo controlador |
+|  |  | Como o dado será utilizado<br>A coleta biográfica e biométrica continuará sendo realizada pelo instituto de identificação civil do Estado em contato direto com o titular dos dados pessoais, para fins de expedição da Carteira de Identidade. A partir do dado coletado, haverá um procedimento de validação com as informações contidas no Serviço de Identificação do Cidadão via plataforma gov.br. |
+|  |  | Políticas Públicas Impactadas<br>Serviço de Identificação do Cidadão como o Sistema Nacional de Registro de Identificação Civil. |
+|  |  | Previsão Legal<br>Lei nº 7.116, de 29 de agosto de 1983<br>Lei nº 9.454, de 7 de abril de 1997<br>Decreto nº 10.900, de 17 de dezembro de 2021<br>Decreto nº 10.977, de 23 de fevereiro de 2022 |
+|  |  | Resultados pretendidos para o cidadão<br>Garantia de integridade dos dados apresentados e mitigação de fraudes no processo de emissão da Carteira de Identidade Nacional. |
+|  |  | Duração do Tratamento<br>Permanente |
 
 4\. Os representantes do órgão que assinam este ofício concordam com as seguintes condições de utilização dos serviços providos pelo programa Conecta gov.br:
 

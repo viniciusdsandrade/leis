@@ -23,7 +23,11 @@ O MINISTRO DE ESTADO DA SAÚDE, SUBSTITUTO, no uso das atribuições que lhe con
 
 "Art. 1º Ficam habilitados 60 leitos de enfermaria clínica de retaguarda disponíveis ao SUS, conforme quadro a seguir:"
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>2200473</p></td><td><p>Hospital Municipal de Contagem</p></td><td><p>Municipal</p></td><td><p>40</p></td><td><p>20</p></td><td><p>60</p></td></tr><tr><td><p>Total</p></td><td><p>3.723.000,00</p></td><td><p>1.241.000,00</p></td><td><p>4.964.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados |  |
+| MG | 311860 | Contagem | 2200473 | Hospital Municipal de Contagem | Municipal | 40 | 20 | 60 |
+| Total | 3.723.000,00 | 1.241.000,00 | 4.964.000,00 |  |  |  |  |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

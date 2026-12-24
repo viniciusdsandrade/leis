@@ -29,4 +29,15 @@ ANA PAULA CUNHA MACHADO CAVALCANTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendário de Atividades</p><p>Aeroportos Coordenados e de Interesse</p><p>Resolução no338/2014</p></td>      <td rowspan="1" colspan="1"><p>Verão 2022 (S22)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Declaração de Capacidade</p></td>      <td rowspan="1" colspan="1"><p>06/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Lista de Histórico (SHL)</p></td>      <td rowspan="1" colspan="1"><p>13/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para Validação dos Históricos de Slot (AHD)</p></td>      <td rowspan="1" colspan="1"><p>30/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para a Submissão Inicial (ISD)</p></td>      <td rowspan="1" colspan="1"><p>07/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Alocação Inicial (SAL)</p></td>      <td rowspan="1" colspan="1"><p>04/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conferência Internacional de Slot (SC)</p></td>      <td rowspan="1" colspan="1"><p>16/11/2021 a 19/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para Devolução de Slot (SRD)</p></td>      <td rowspan="1" colspan="1"><p>15/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conferência Nacional de Slot (SCB)</p></td>      <td rowspan="1" colspan="1"><p>19/01/2022 a 21/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Base de Referência (BDR)</p></td>      <td rowspan="1" colspan="1"><p>31/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigência da Temporada</p></td>      <td rowspan="1" colspan="1"><p>27/03/2022 a 29/10/2022</p></td>     </tr>    </tbody>   </table>
+| Calendário de Atividades<br>Aeroportos Coordenados e de Interesse<br>Resolução no338/2014 | Verão 2022 (S22) |
+| --- | --- |
+| Divulgação da Declaração de Capacidade | 06/09/2021 |
+| Divulgação da Lista de Histórico (SHL) | 13/09/2021 |
+| Limite para Validação dos Históricos de Slot (AHD) | 30/09/2021 |
+| Limite para a Submissão Inicial (ISD) | 07/10/2021 |
+| Divulgação da Alocação Inicial (SAL) | 04/11/2021 |
+| Conferência Internacional de Slot (SC) | 16/11/2021 a 19/11/2021 |
+| Limite para Devolução de Slot (SRD) | 15/01/2022 |
+| Conferência Nacional de Slot (SCB) | 19/01/2022 a 21/01/2022 |
+| Divulgação da Base de Referência (BDR) | 31/01/2022 |
+| Vigência da Temporada | 27/03/2022 a 29/10/2022 |

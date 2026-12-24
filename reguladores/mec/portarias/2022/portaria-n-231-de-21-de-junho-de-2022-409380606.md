@@ -23,11 +23,17 @@ Art. 1ºHomologar o resultado final do Concurso Público para provimento de 02 (
 
 I - Área: Fisioterapia Cardiorrespiratória Ambulatorial, Hospitalar e em Terapia Intensiva. Estágio Supervisionado em Fisioterapia Cardiorrespiratória Ambulatorial, Hospitalar e em Terapia Intensiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA DANTAS CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUANA GABRIELLE DE FRANÇA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º | GABRIELA DANTAS CARVALHO | Aprovada/classificada |
+| 2º | LUANA GABRIELLE DE FRANÇA FERREIRA | Aprovada |
 
 II - Área: Fisioterapia Musculoesquelética Ambulatorial e Hospitalar. Estágio Supervisionado em Fisioterapia Musculoesquelética Ambulatorial e Hospitalar. Fisioterapia Aquática. Estágio Supervisionado em Fisioterapia Aquática.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GLAUKO ANDRÉ DE FIGUEIREDO DANTAS</p></td>      <td rowspan="1" colspan="1"><p>Aprovado/classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>KALINE DE MELO ROCHA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º | GLAUKO ANDRÉ DE FIGUEIREDO DANTAS | Aprovado/classificado |
+| 2º | KALINE DE MELO ROCHA | Aprovada |
 
 Art. 2ºEsta Portaria entra em vigor na data de sua publicação.
 

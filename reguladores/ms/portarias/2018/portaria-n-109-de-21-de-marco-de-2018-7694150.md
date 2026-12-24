@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.062073/2014-20</p></td><td><p>ERIC ADOLFO CASTELLANOS AGUERO</p></td><td><p>2300645</p></td><td><p>CE</p></td><td><p>MADALENA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.062073/2014-20 | ERIC ADOLFO CASTELLANOS AGUERO | 2300645 | CE | MADALENA |

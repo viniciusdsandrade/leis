@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44159/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44159/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44159"
-sha256_texto: "083cf4f994ff11d9cd3e1638e0a56b114e929935c23dac29c370c5f86f8e8335"
+sha256_texto: "1461eb17de374afdebfcbaa5c67b260be555ef249b4bd9744b5167d442c6bcf9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 28, de 24 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada:
 
-<table>   <tr>    <td>    <p>CNPJ    </p>    </td>    <td>    <p>RAZÃO    SOCIAL </p>    </td>    <td>    <p>PROCESSO    </p>    </td>   </tr>   <tr>    <td>    <p>06.948.355/0001-93    </p>    </td>    <td>    <p>MONTE    SINAI SERVICE LOCAÇÃO DE MÃO DE OBRA LTDA </p>    </td>    <td>    <p>10580.725.735/2013-42    </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 06.948.355/0001-93 | MONTE SINAI SERVICE LOCAÇÃO DE MÃO DE OBRA LTDA | 10580.725.735/2013-42 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao ELO COMUNICAÇÃO LTDA, pessoa jurídica inscrita no CNPJ sob o nº 02.380.966/0001-27, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>BELÉM DO SÃO FRANCISCO</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| PE | BELÉM DO SÃO FRANCISCO | 21 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da ELO COMUNICAÇÃO LTDA, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 02.380.966/0001-27, cuja outorga foi deferida por meio do Decreto s/n, de 03 de abril de 2002, publicado no Diário Oficial da União de 4 de abril de 2002, e ratificado por meio do Decreto Legislativo nº 150, de 2003, publicado no Diário Oficial de 17 de abril de 2003, para execução do serviço no município de Caruaru, estado de Pernambuco.
 

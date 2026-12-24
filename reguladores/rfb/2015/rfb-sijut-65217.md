@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65217/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65217/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65217"
-sha256_texto: "bd108a3bb27664bd71aa5e531d842b41cf25fc427a59ca6132f02d1815a6a3c4"
+sha256_texto: "ae1e5e78d59fbb61f063108f5b8b86c8a6fe7caca84a0b7c8c13abeb885a69c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 41, de 15 de junho de 2015
@@ -41,4 +41,16 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.929.429/0001-70</p>  		</td>  		<td>  			<p>HAGERWOLF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			ICE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>VODKA  			SHIRLOF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			RED FRUITS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			LEMON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			BLUE BERRY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			MAÇÃ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			BLACK COLA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>SHIRLOF  			BIG APPLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.206.591/0001-01</p>  		</td>  		<td>  			<p>POWER  			NATUS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.586.405/0001-46</p>  		</td>  		<td>  			<p>MIKS  			- MAÇÃ VERDE, CHÁ MATE E ÁGUA TONICA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.929.429/0001-70 | HAGERWOLF | De 671ml até 1000ml | 2208.70.00 | O |
+| 10.206.591/0001-01 | SHIRLOF ICE | De 671ml até 1000ml | 2208.90.00 Ex 02 | J |
+| 10.206.591/0001-01 | VODKA SHIRLOF | De 671ml até 1000ml | 2208.60.00 | L |
+| 10.206.591/0001-01 | SHIRLOF RED FRUITS | De 671ml até 1000ml | 2208.90.00 | K |
+| 10.206.591/0001-01 | SHIRLOF LEMON | De 671ml até 1000ml | 2208.90.00 | K |
+| 10.206.591/0001-01 | SHIRLOF BLUE BERRY | De 671ml até 1000ml | 2208.90.00 | K |
+| 10.206.591/0001-01 | SHIRLOF MAÇÃ | De 671ml até 1000ml | 2208.90.00 | K |
+| 10.206.591/0001-01 | SHIRLOF BLACK COLA | De 671ml até 1000ml | 2208.90.00 | K |
+| 10.206.591/0001-01 | SHIRLOF BIG APPLE | De 671ml até 1000ml | 2208.90.00 | K |
+| 10.206.591/0001-01 | POWER NATUS | De 671ml até 1000ml | 2208.30.20 | O |
+| 90.586.405/0001-46 | MIKS - MAÇÃ VERDE, CHÁ MATE E ÁGUA TONICA | De 181ml até 375ml | 2208.90.00 Ex 02 | G |

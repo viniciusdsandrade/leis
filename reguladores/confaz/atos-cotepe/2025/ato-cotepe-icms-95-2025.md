@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Cear
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: CEARÁ</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>CE</p> </td> <td> <p>44.186.763/0009-00</p> </td> <td> <p>07.243059-1</p> </td> <td> <p>3R POTIGUAR S.A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: CEARÁ</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>13</td><td>CE</td><td>44.186.763/0009-00</td><td>07.243059-1</td><td>3R POTIGUAR S.A.</td></tr>
+</table>
 
 ”.
 

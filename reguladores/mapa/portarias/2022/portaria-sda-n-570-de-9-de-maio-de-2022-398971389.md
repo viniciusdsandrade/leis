@@ -163,7 +163,12 @@ IV - elementos estranhos.
 
 Tabela 1 - Amostragem em meios de transporte rodoviário, ferroviário e hidroviário.
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Quantidade do produto que constitui o lote (toneladas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Número mínimo de pontos a serem amostrados</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>até 15 toneladas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 15 até 30 toneladas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>8</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 30 até 500 toneladas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>11</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Acima de 500 toneladas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Adotar a metodologia para amostragem em equipamentos de movimentação</p> 			</td> 		</tr> 	</tbody> </table>
+| Quantidade do produto que constitui o lote (toneladas) | Número mínimo de pontos a serem amostrados |
+| --- | --- |
+| até 15 toneladas | 5 |
+| de 15 até 30 toneladas | 8 |
+| de 30 até 500 toneladas | 11 |
+| Acima de 500 toneladas | Adotar a metodologia para amostragem em equipamentos de movimentação |
 
 **Art. 25.** A amostragem em equipamentos de movimentação nos casos de carga, descarga ou transilagem deverá obedecer à seguinte metodologia:
 
@@ -189,7 +194,23 @@ V - as amostras parciais que foram reservadas de cada lote de até 500 t (quinhe
 
 Tabela 2 - Amostragem em armazéns convencionais no produto ensacado ou em fardos
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Quantidade do produto que constitui o lote (sacos ou fardos)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Número mínimo de sacos ou fardos a serem amostrados</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Até 10</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Todos</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 11 até 100</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 101 até 150</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>13</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 151 até 200</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>15</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 201 até 300</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>18</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 301 até 400</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 401 até 500</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>23</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 501 até 600</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>25</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 601 até 1.000</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>33</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 1.001 até 1.500</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 1.501 até 2.000</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>46</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 2.001 até 3.000</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>56</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 3.001 até 5.000</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>72</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 5.001 até 8.000</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>89</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>de 8.001 até 10.000</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>100</p> 			</td> 		</tr> 	</tbody> </table>
+| Quantidade do produto que constitui o lote (sacos ou fardos) | Número mínimo de sacos ou fardos a serem amostrados |
+| --- | --- |
+| Até 10 | Todos |
+| de 11 até 100 | 10 |
+| de 101 até 150 | 13 |
+| de 151 até 200 | 15 |
+| de 201 até 300 | 18 |
+| de 301 até 400 | 20 |
+| de 401 até 500 | 23 |
+| de 501 até 600 | 25 |
+| de 601 até 1.000 | 33 |
+| de 1.001 até 1.500 | 40 |
+| de 1.501 até 2.000 | 46 |
+| de 2.001 até 3.000 | 56 |
+| de 3.001 até 5.000 | 72 |
+| de 5.001 até 8.000 | 89 |
+| de 8.001 até 10.000 | 100 |
 
 **Art. 28.** A amostragem em produto empacotado, considerando-se que este se apresenta homogêneo quanto à qualidade e identificação, será realizada de acordo com a forma de apresentação.
 
@@ -333,7 +354,11 @@ JOSÉ GUILHERME TOLLSTADIUS LEAL
 
 ## ANEXO I — PARÂMETROS DE QUALIDADE DO CAFÉ TORRADO
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Parâmetro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tipo Único</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Somatório de matérias estranhas e impurezas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Máximo 1,0%*</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Elementos estranhos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Ausência**</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Teor de cafeína no café descafeinado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Máximo 0,1%</p> 			</td> 		</tr> 	</tbody> </table>
+| Parâmetro | Tipo Único |
+| --- | --- |
+| Somatório de matérias estranhas e impurezas | Máximo 1,0%\* |
+| Elementos estranhos | Ausência\*\* |
+| Teor de cafeína no café descafeinado | Máximo 0,1% |
 
 \* Matéria estranha e impureza acima de 1,0% (um por cento) é considerado desclassificado; e
 
@@ -341,22 +366,56 @@ JOSÉ GUILHERME TOLLSTADIUS LEAL
 
 ## ANEXO II — PARÂMETROS COMPLEMENTARES DE QUALIDADE DO CAFÉ TORRADO
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Parâmetro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tipo Único</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Fora de Tipo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Extrato aquoso</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Mínimo de 20%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> &lt;  20%</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Teor de cafeína no café não descafeinado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Mínimo 0,5%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt;0,1% e  &lt; 0,5%</p> 			</td> 		</tr> 	</tbody> </table>
+| Parâmetro | Tipo Único | Fora de Tipo |
+| --- | --- | --- |
+| Extrato aquoso | Mínimo de 20% | &lt; 20% |
+| Teor de cafeína no café não descafeinado | Mínimo 0,5% | &gt;0,1% e &lt; 0,5% |
 
 ## ANEXO III — CARACTERÍSTICAS SENSORIAIS DO CAFÉ TORRADO
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Atributos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tipo Único</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Fora de Tipo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Fragrância do pó</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Regular a excelente</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desagradável, inaceitável, repugnante, estranho ao produto.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Aroma da bebida</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Regular a excelente</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desagradável, inaceitável, estranho ao produto.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Acidez</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Baixa a alta</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desagradável, azeda.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Amargor</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Intenso a leve</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desagradável e excessivo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sabor</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Regular a excepcional</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desagradável, estranho ao produto.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Adstringência</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Intensa a nula</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Repugnante</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Corpo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Leve a moderadamente encorpado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Incipiente</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Percepção dos defeitos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Moderado a intenso</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Excessiva percepção, com realce dos grãos mofados, sujos e terrosos.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sabor residual</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Regular a excelente</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desagradável, excessivo sabor fenicado e sujo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Qualidade Global</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Regular a Excelente e nota de Qualidade Global igual ou maior que 4,5 pontos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Abaixo de 4,5 pontos</p> 			</td> 		</tr> 	</tbody> </table>
+| Atributos | Tipo Único | Fora de Tipo |
+| --- | --- | --- |
+| Fragrância do pó | Regular a excelente | Desagradável, inaceitável, repugnante, estranho ao produto. |
+| Aroma da bebida | Regular a excelente | Desagradável, inaceitável, estranho ao produto. |
+| Acidez | Baixa a alta | Desagradável, azeda. |
+| Amargor | Intenso a leve | Desagradável e excessivo |
+| Sabor | Regular a excepcional | Desagradável, estranho ao produto. |
+| Adstringência | Intensa a nula | Repugnante |
+| Corpo | Leve a moderadamente encorpado | Incipiente |
+| Percepção dos defeitos | Moderado a intenso | Excessiva percepção, com realce dos grãos mofados, sujos e terrosos. |
+| Sabor residual | Regular a excelente | Desagradável, excessivo sabor fenicado e sujo |
+| Qualidade Global | Regular a Excelente e nota de Qualidade Global igual ou maior que 4,5 pontos | Abaixo de 4,5 pontos |
 
 ## ANEXO IV — CARACTERÍSTICAS DE TORREFAÇÃO DO CAFÉ
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ponto de torra</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Nº Disco Agtron</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Classificação da torra</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p>  			<p>Escura</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>25</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Muito escura</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>35</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>escura</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>45</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Moderadamente escura</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Média</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>55</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>média</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>65</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Média clara</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Clara</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>75</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Moderadamente clara</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>85</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>clara</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>95</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Muito clara</p> 			</td> 		</tr> 	</tbody> </table>
+| Ponto de torra | Nº Disco Agtron | Classificação da torra |
+| --- | --- | --- |
+| Escura | 25 | Muito escura |
+|  | 35 | escura |
+|  | 45 | Moderadamente escura |
+| Média | 55 | média |
+|  | 65 | Média clara |
+| Clara | 75 | Moderadamente clara |
+|  | 85 | clara |
+|  | 95 | Muito clara |
 
 ## ANEXO V — CARACTERÍSTICAS DE MOAGEM DO CAFÉ TORRADO
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Grau de Moagem</p> 			</td> 			<td colspan="5" rowspan="1"> 			<p>% DE RETENÇÃO MÁXIMA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Peneiras ASTM</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Peneiras ASTM</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Peneiras ASTM</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>Fundo</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>N0 30 e 35</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>N0 45</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>N0 50 e 60</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>GROSSA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>55</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>MÉDIA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FINA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>45</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>15</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>Grau de Moagem</td><td colspan="5">% DE RETENÇÃO MÁXIMA</td></tr>
+<tr><td></td><td>Peneiras ASTM</td><td>Peneiras ASTM</td><td>Peneiras ASTM</td><td colspan="2">Fundo</td></tr>
+<tr><td></td><td>N0 30 e 35</td><td>N0 45</td><td>N0 50 e 60</td></tr>
+<tr><td>GROSSA</td><td>30</td><td>55</td><td>10</td><td colspan="2">5</td></tr>
+<tr><td>MÉDIA</td><td>20</td><td>40</td><td>30</td><td colspan="2">10</td></tr>
+<tr><td>FINA</td><td>10</td><td>30</td><td>45</td><td colspan="2">15</td></tr>
+</table>
 
 TOLERÂNCIA = 15% acima ou abaixo de retenções em cada peneira
 
 TABELA DE EQUIVALÊNCIA DAS PENEIRAS
 
-<table> 	<tbody> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>N 0 peneira - ATMS/U.S MESH</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>12</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>16</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>35</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>45</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>50</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>60</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>N 0 peneira -Tyler MESH</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>14</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>28</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>32</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>35</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>42</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>48</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>60</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Abertura mm</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1,65</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1,17</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,83</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,59</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,50</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,42</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,35</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,30</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Abertura μm</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1651</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1168</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>833</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>589</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>495</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>417</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>351</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>295</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>246</p> 			</td> 		</tr> 	</tbody> </table>
+| N 0 peneira - ATMS/U.S MESH | 12 | 16 | 20 | 30 | 35 | 40 | 45 | 50 | 60 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| N 0 peneira -Tyler MESH | 10 | 14 | 20 | 28 | 32 | 35 | 42 | 48 | 60 |
+| Abertura mm | 1,65 | 1,17 | 0,83 | 0,59 | 0,50 | 0,42 | 0,35 | 0,30 | 0,25 |
+| Abertura μm | 1651 | 1168 | 833 | 589 | 495 | 417 | 351 | 295 | 246 |

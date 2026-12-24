@@ -31,8 +31,23 @@ JOÃO BOSCO GOMES SARAIVA
 
 ## ANEXO I — SITUAÇÃO ATUAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPERINTENDÊNCIA ADJUNTA DE PROJETOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Superintendente Adjunto</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| SUPERINTENDÊNCIA ADJUNTA DE PROJETOS | 1 | Superintendente Adjunto | CCE 1.15 |
+|  | 1 | Assessor Técnico | CCE 2.10 |
+|  | 2 | Assistente Técnico | CCE 2.02 |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação-Geral | 2 | Coordenador-Geral | FCE 1.13 |
+| Coordenação | 6 | Coordenador | FCE 1.10 |
 
 SITUAÇÃO PROPOSTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPERINTENDÊNCIA ADJUNTA DE PROJETOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Superintendente Adjunto</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| SUPERINTENDÊNCIA ADJUNTA DE PROJETOS | 1 | Superintendente Adjunto | CCE 1.15 |
+|  | 1 | Assessor Técnico | CCE 2.10 |
+|  | 1 | Assistente Técnico | CCE 2.02 |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação-Geral | 2 | Coordenador-Geral | FCE 1.13 |
+|  | 1 | Assistente Técnico | CCE 2.02 |
+| Coordenação | 6 | Coordenador | FCE 1.10 |

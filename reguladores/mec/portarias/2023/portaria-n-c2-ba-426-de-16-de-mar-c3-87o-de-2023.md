@@ -21,6 +21,14 @@ O Pró-Reitor de Desenvolvimento de Pessoas, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 04/2022, publicado no DOU de 21/07/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Filosofia e Ciências Humanas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Filosofia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: História da Filosofia Contemporânea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.013080/23-07</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord. Classif. Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Flávio Vieira Curvello</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Alt Fróes Garcia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Allan Josué Vieira</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Filosofia e Ciências Humanas |
+| --- | --- |
+| Departamento: Filosofia | Área de Conhecimento: História da Filosofia Contemporânea |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.013080/23-07 | Vagas: 1 |
+| Ord. Classif. Geral | Nome |
+| 1º | Flávio Vieira Curvello |
+| 2º | Fernanda Alt Fróes Garcia |
+| 3º | Allan Josué Vieira |
 
 JEILSON BARRETO ANDRADE

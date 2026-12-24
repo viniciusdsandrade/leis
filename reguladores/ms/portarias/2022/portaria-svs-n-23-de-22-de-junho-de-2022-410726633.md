@@ -33,4 +33,6 @@ Substituto
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Incentivo (Parcela única) R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>Repasse anual (R$ 1,00)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1200401</p></td>      <td rowspan="1" colspan="1"><p>RIO BRANCO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>360.0000,00</p></td>      <td rowspan="1" colspan="1"><p>410.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | Incentivo (Parcela única) R$ 1,00 | Repasse anual (R$ 1,00) | TOTAL<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | 1200401 | RIO BRANCO | ESTADUAL | CEREST | 82.40 - CEREST REGIONAL | 50.000,00 | 360.0000,00 | 410.000,00 |

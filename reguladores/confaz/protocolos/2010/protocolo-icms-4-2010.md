@@ -31,7 +31,11 @@ baixado_em: 2026-11-23
 
 **ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>                        </p><p></p>                   <p>               9404.10.00        </p><p></p>                  </td>     <td>      <p>                        </p><p></p>                   <p>               Suportes elásticos para cama        </p><p></p>                  </td>     <td>      <p>               143,06        </p><p></p>                  </td>    </tr><tr><td>      <p>               9404.2        </p><p></p>                  </td>     <td>      <p>               Colchões, inclusive box        </p><p></p>                  </td>     <td>      <p>               76,87                 </p><p></p>                          </td>    </tr><tr><td>      <p>               9404.90.00        </p><p></p>                  </td>     <td>      <p>               Travesseiros e        <em>         pillow        </em>        </p><p></p>                  </td>     <td>      <p>               83,54                 </p><p></p>                          </td>    </tr></table>
+| **CÓDIGO NCM/SH** | **DESCRIÇÃO** | **MVA (%) ORIGINAL** |
+| --- | --- | --- |
+| 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 9404.2 | Colchões, inclusive box | 76,87 |
+| 9404.90.00 | Travesseiros e *pillow* | 83,54 |
 
 “
 

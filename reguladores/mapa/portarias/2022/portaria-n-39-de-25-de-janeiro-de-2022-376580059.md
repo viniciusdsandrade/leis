@@ -27,4 +27,9 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ERICK NUNES SILVA</p></td>      <td rowspan="1" colspan="1"><p>20006</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME BOEIRA ROVARIS</p></td>      <td rowspan="1" colspan="1"><p>19596</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIANA CECHIN QUINHONES</p></td>      <td rowspan="1" colspan="1"><p>13875</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MICHELLE DUARTE</p></td>      <td rowspan="1" colspan="1"><p>18709</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ERICK NUNES SILVA | 20006 | RS |
+| GUILHERME BOEIRA ROVARIS | 19596 | RS |
+| JULIANA CECHIN QUINHONES | 13875 | RS |
+| MICHELLE DUARTE | 18709 | RS |

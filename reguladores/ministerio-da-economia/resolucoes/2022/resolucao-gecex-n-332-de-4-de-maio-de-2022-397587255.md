@@ -39,7 +39,10 @@ ANEXO ÚNICO
 
 "ANEXO VIII - CONCESSÕES TARIFÁRIAS DECORRENTES DE COMPROMISSOS NA ORGANIZAÇÃO MUNDIAL DO COMÉRCIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº EX</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA (%)</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUOTA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE QUOTA</p></td>      <td rowspan="1" colspan="1"><p>OBSERVAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001.19.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>-- Outros</p></td>      <td rowspan="1" colspan="1"><p>750.000</p></td>      <td rowspan="1" colspan="1"><p>Toneladas</p></td>      <td rowspan="1" colspan="1"><p>Quota conjunta paras as NCMs 1001.19.00 e 1001.99.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001.99.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>-- Outros</p></td>      <td rowspan="1" colspan="1"><p>750.000</p></td>      <td rowspan="1" colspan="1"><p>Toneladas</p></td>      <td rowspan="1" colspan="1"><p>Quota conjunta paras as NCMs 1001.19.00 e 1001.99.00</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº EX | ALÍQUOTA (%) | DESCRIÇÃO | QUOTA | UNIDADE QUOTA | OBSERVAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1001.19.00 | - | 0 | -- Outros | 750.000 | Toneladas | Quota conjunta paras as NCMs 1001.19.00 e 1001.99.00 |
+| 1001.99.00 | - | 0 | -- Outros | 750.000 | Toneladas | Quota conjunta paras as NCMs 1001.19.00 e 1001.99.00 |
 
 1) As importações provenientes de países com os quais o Brasil possua acordo comercial que estabeleça o livre comércio para os respectivos bens não poderão usufruir da quota estabelecida neste Anexo.
 

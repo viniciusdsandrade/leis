@@ -23,11 +23,45 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 **Art. 1º** Aprovar a abertura de crédito adicional suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2020, no valor de R$ 33.050,00 (trinta e três mil e cinquenta reais) nas seguintes dotações: SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>33.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>33.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>Demais Serviços Profissionais</p></td>      <td rowspan="1" colspan="1"><p>4.212,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.029</p></td>      <td rowspan="1" colspan="1"><p>Manutenção e Conservação Bens Móveis</p></td>      <td rowspan="1" colspan="1"><p>1.423,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>Publicações Técnicas</p></td>      <td rowspan="1" colspan="1"><p>12.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.045</p></td>      <td rowspan="1" colspan="1"><p>Cópias e Microfilmagem de Documentos</p></td>      <td rowspan="1" colspan="1"><p>415,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01</p></td>      <td rowspan="1" colspan="1"><p>Tributos</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>Despesas Judiciais</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 33.050,00 |
+| 6.3.1 | Despesas Correntes | 33.050,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 18.050,00 |
+| 6.3.1.3.02 | Serviços | 18.050,00 |
+| 6.3.1.1.02.01 | Serviços | 18.050,00 |
+| 6.3.1.3.02.01.022 | Demais Serviços Profissionais | 4.212,00 |
+| 6.3.1.3.02.01.029 | Manutenção e Conservação Bens Móveis | 1.423,00 |
+| 6.3.1.3.02.01.040 | Publicações Técnicas | 12.000,00 |
+| 6.3.1.3.02.01.045 | Cópias e Microfilmagem de Documentos | 415,00 |
+| 6.3.1.6 | Tributárias e Contributivas | 15.000,00 |
+| 6.3.1.6.01 | Tributárias e Contributivas | 15.000,00 |
+| 6.3.1.6.01.01 | Tributos | 15.000,00 |
+| 6.3.1.6.01.01.003 | Despesas Judiciais | 15.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações: ANULA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>33.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>18.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.035</p></td>      <td rowspan="1" colspan="1"><p>Postagem de Correspondência Institucional</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03</p></td>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>Diárias - Funcionários</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04</p></td>      <td rowspan="1" colspan="1"><p>Passagens</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>Passagens - Funcionários</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>14.350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>14.350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>14.350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>14.350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>Móveis e Utensílios de Escritório</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>10.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.003</p></td>      <td rowspan="1" colspan="1"><p>Instalações</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.004</p></td>      <td rowspan="1" colspan="1"><p>Utensílios de Copa e Cozinha</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.005</p></td>      <td rowspan="1" colspan="1"><p>Veículos</p></td>      <td rowspan="1" colspan="1"><p>1.350,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 33.050,00 |
+| 6.3.1 | Despesas Correntes | 18.700,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 18.700,00 |
+| 6.3.1.3.02 | Serviços | 18.700,00 |
+| 6.3.1.3.02.01 | Serviços | 15.000,00 |
+| 6.3.1.3.02.01.035 | Postagem de Correspondência Institucional | 15.000,00 |
+| 6.3.1.3.02.03 | Diárias | 1.200,00 |
+| 6.3.1.3.02.03.001 | Diárias - Funcionários | 1.200,00 |
+| 6.3.1.3.02.04 | Passagens | 2.500,00 |
+| 6.3.1.3.02.04.001 | Passagens - Funcionários | 2.500,00 |
+| 6.3.2 | Despesas de Capital | 14.350,00 |
+| 6.3.2.1 | Investimentos | 14.350,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 14.350,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 14.350,00 |
+| 6.3.2.1.03.01.001 | Móveis e Utensílios de Escritório | 1.000,00 |
+| 6.3.2.1.03.01.002 | Máquinas e Equipamentos | 10.500,00 |
+| 6.3.2.1.03.01.003 | Instalações | 500,00 |
+| 6.3.2.1.03.01.004 | Utensílios de Copa e Cozinha | 1.000,00 |
+| 6.3.2.1.03.01.005 | Veículos | 1.350,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

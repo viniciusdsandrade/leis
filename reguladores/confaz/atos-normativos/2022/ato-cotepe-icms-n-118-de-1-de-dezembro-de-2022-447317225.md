@@ -23,7 +23,14 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** Os itens relativos ao Estado do Amazonas do Anexo Único do Ato COTEPE/ICMS nº 74, de 28 de outubro de 2021, passam a vigorar com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>PRODUTO</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE PETRÓLEO OU BASE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Óleo Diesel</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MANAUS S.A.</p><p>CNPJ 40.180.943/0001-68</p><p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gasolina Automotiva</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MANAUS S.A.</p><p>CNPJ 40.180.943/0001-68</p><p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gasolina de Aviação</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MANAUS S.A.</p><p>CNPJ 40.180.943/0001-68</p><p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Querosene de Aviação</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MANAUS S.A.</p><p>CNPJ 40.180.943/0001-68</p><p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gás Liquefeito de Petróleo - GLP</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MANAUS S.A.</p><p>CNPJ 40.180.943/0001-68</p><p>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Óleo Combustível</p></td>      <td rowspan="1" colspan="1"><p>O produto não está na substituição tributária</p></td>     </tr>    </tbody>   </table>
+| UF | PRODUTO | REFINARIA DE PETRÓLEO OU BASE |
+| --- | --- | --- |
+| AM | Óleo Diesel | REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070 |
+|  | Gasolina Automotiva | REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070 |
+|  | Gasolina de Aviação | REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070 |
+|  | Querosene de Aviação | REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070 |
+|  | Gás Liquefeito de Petróleo - GLP | REFINARIA DE MANAUS S.A.<br>CNPJ 40.180.943/0001-68<br>RUA RIO QUIXITO, Nº 1, VILA BURITI, MANAUS/AM - CEP: 69.072-070 |
+|  | Óleo Combustível | O produto não está na substituição tributária |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

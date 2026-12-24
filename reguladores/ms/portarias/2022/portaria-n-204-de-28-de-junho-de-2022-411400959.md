@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 02 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Provisão Hospital de Olhos de Maringá e Materbaby Reprod. Humana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.438.461/0001-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2586452</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida XV de Novembro, nº 1232, Bairro: Centro, Maringá/PR, CEP: 87.013-230.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 02 PR 05
+
+I - denominação: Provisão Hospital de Olhos de Maringá e Materbaby Reprod. Humana
+
+II - CNPJ: 02.438.461/0001-76
+
+III - CNES: 2586452
+
+IV - endereço: Avenida XV de Novembro, nº 1232, Bairro: Centro, Maringá/PR, CEP: 87.013-230.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PR 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Edna Emilia Gomes da Motta Almodin, oftalmologista, CRM 7500 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Flavia Motta Almodin Camin, oftalmologista, CRM 34627 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 PR 11
+
+I - responsável técnico: Edna Emilia Gomes da Motta Almodin, oftalmologista, CRM 7500 - PR;
+
+II - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059 - PR;
+
+III - membro: Flavia Motta Almodin Camin, oftalmologista, CRM 34627 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para estabelecimento de saúde e equipe especializada - terão validade de um ano, em conformidade com o estabelecido nos § 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

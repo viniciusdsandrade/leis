@@ -31,8 +31,48 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>13.599.034</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>2058 20X7</p></td><td><p>Emprego Conjunto ou Combinado das Forças Armadas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.599.034</p></td></tr><tr><td><p>05 153</p></td><td><p>2058 20X7 0001</p></td><td><p>Emprego Conjunto ou Combinado das Forças Armadas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.599.034</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>12.599.034</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>13.599.034</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>13.599.034</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>4.400.966</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>2058 20XN</p></td><td><p>Aprestamento da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.400.966</p></td></tr><tr><td><p>05 152</p></td><td><p>2058 20XN 0001</p></td><td><p>Aprestamento da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.400.966</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>4.400.966</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.400.966</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.400.966</p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2058 | Defesa Nacional | 13.599.034 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 2058 20X7 | Emprego Conjunto ou Combinado das Forças Armadas |  |  |  |  |  |  | 13.599.034 |
+| 05 153 | 2058 20X7 0001 | Emprego Conjunto ou Combinado das Forças Armadas - Nacional |  |  |  |  |  |  | 13.599.034 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 12.599.034 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.000.000 |
+| TOTAL - FISCAL | 13.599.034 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 13.599.034 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2058 | Defesa Nacional | 4.400.966 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 152 | 2058 20XN | Aprestamento da Marinha |  |  |  |  |  |  | 4.400.966 |
+| 05 152 | 2058 20XN 0001 | Aprestamento da Marinha - Nacional |  |  |  |  |  |  | 4.400.966 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 4.400.966 |
+| TOTAL - FISCAL | 4.400.966 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.400.966 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0999</p></td><td><p>Reserva de Contingência</p></td><td><p>18.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01</p></td><td><p>Reserva de Contingência Fiscal - Primária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>18.000.000</p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01 0001</p></td><td><p>Reserva de Contingência Fiscal - Primária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>18.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>18.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>18.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>18.000.000</p></td></tr></table>
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0999 | Reserva de Contingência | 18.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 99 999 | 0999 0Z01 | Reserva de Contingência Fiscal - Primária |  |  |  |  |  |  | 18.000.000 |
+| 99 999 | 0999 0Z01 0001 | Reserva de Contingência Fiscal - Primária - Nacional |  |  |  |  |  |  | 18.000.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 18.000.000 |
+| TOTAL - FISCAL | 18.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 18.000.000 |  |  |  |  |  |  |  |  |

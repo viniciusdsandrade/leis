@@ -27,18 +27,27 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>NI10 TECNOLOGIA E CONSULTORIA EM INFORMATICA</p> <p>LTDA - ME</p> </td> <td> <p> </p> <p>10.552.364/0001-38</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0172017, nome: ERGON PDV, versão: 2017, código MD-5:</p> <p>55287184449E3A8FEA304A1B232313F7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NI10 TECNOLOGIA E CONSULTORIA EM INFORMATICA<br>LTDA - ME | 10.552.364/0001-38 | Laudo de Análise Funcional de PAF-ECF número: IFL0172017, nome: ERGON PDV, versão: 2017, código MD-5:<br>55287184449E3A8FEA304A1B232313F7 |
 
 2.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Databox Sistemas de Gestão Ltda</p> </td> <td> <p> </p> <p>03.320.415/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0922017, nome: Box Empresa - Frente de Caixa,versão: 05.01.27, código MD-5:</p> <p>7B271DBB7A6CCAFEC385C43516D1AB41 *FRENTE_DE_CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Databox Sistemas de Gestão Ltda | 03.320.415/0001-30 | Laudo de Análise Funcional de PAF-ECF número: POL0922017, nome: Box Empresa - Frente de Caixa,versão: 05.01.27, código MD-5:<br>7B271DBB7A6CCAFEC385C43516D1AB41 \*FRENTE\_DE\_CAIXA |
 
 3\. Fundação Visconde Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ALBATROZ SERVICOS DE COMPUTACAO EIRELI - ME</p> </td> <td> <p> </p> <p>02.411.202/0001-51</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0492017, nome:</p> <p>ALBATROZ, versão: 5.0, código MD-5:</p> <p>455b39fbf9e269f2adedc902d7a71d31</p> <p>frente</p> </td> </tr><tr><td> <p> </p> <p>F. B. DA SILVA SOFTWARE ME</p> </td> <td> <p> </p> <p>14.133.070/0001-22</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0522017, nome:</p> <p>FrenteDeCaixa, versão: 2017, código MD-5:</p> <p>c70067ecf1f60404f20a81d29c2c063a</p> <p> FrenteDeCaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALBATROZ SERVICOS DE COMPUTACAO EIRELI - ME | 02.411.202/0001-51 | Laudo de Análise Funcional de PAF-ECF número: FVC0492017, nome:<br>ALBATROZ, versão: 5.0, código MD-5:<br>455b39fbf9e269f2adedc902d7a71d31<br>frente |
+| F. B. DA SILVA SOFTWARE ME | 14.133.070/0001-22 | Laudo de Análise Funcional de PAF-ECF número: FVC0522017, nome:<br>FrenteDeCaixa, versão: 2017, código MD-5:<br>c70067ecf1f60404f20a81d29c2c063a<br>FrenteDeCaixa |
 
 4\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Anderson Binotto &amp; Cia Ltda - ME</p> </td> <td> <p> </p> <p>83.055.855/0001-47</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0112017, nome:</p> <p>TrollPDV, versão: 3.00, código MD-5:</p> <p>93a2b6af05ae47566c63dfa49e636018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Anderson Binotto &amp; Cia Ltda - ME | 83.055.855/0001-47 | Laudo de Análise Funcional de PAF-ECF número: TEC0112017, nome:<br>TrollPDV, versão: 3.00, código MD-5:<br>93a2b6af05ae47566c63dfa49e636018 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

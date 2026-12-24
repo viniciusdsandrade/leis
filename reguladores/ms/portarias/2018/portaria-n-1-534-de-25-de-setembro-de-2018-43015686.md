@@ -37,7 +37,15 @@ CORAÇÃO: 24.11
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 03 16 CE 05</p></td></tr><tr><td><p>II - denominação: Hospital Monte Klinikum - ESHO Empresa de Serviços Hospitalares S. A.</p></td></tr><tr><td><p>III - CNPJ: 29.435.005/0074-84</p></td></tr><tr><td><p>IV - CNES: 3055426</p></td></tr><tr><td><p>V - endereço: Rua República do Líbano, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60160-140.</p></td></tr></table>
+I - Nº do SNT: 2 03 16 CE 05
+
+II - denominação: Hospital Monte Klinikum - ESHO Empresa de Serviços Hospitalares S. A.
+
+III - CNPJ: 29.435.005/0074-84
+
+IV - CNES: 3055426
+
+V - endereço: Rua República do Líbano, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60160-140.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,23 @@ CORAÇÃO: 24.11
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 16 CE 05</p></td></tr><tr><td><p>II - responsável técnico: João David de Souza Neto, cardiologista, CRM 3535;</p></td></tr><tr><td><p>III - membro: Juan Alberto Cosquillo Mejia, cardiologista/cirurgião cardíaco, CRM 6547;</p></td></tr><tr><td><p>IV - membro: Fernando Antônio de Mesquita, cirurgião cardíaco vascular, CRM 2820;</p></td></tr><tr><td><p>V - membro: Glauber Gean de Vasconcelos, cardiologista, CRM 6928;</p></td></tr><tr><td><p>VI - membro: Juliana Rolim Fernandes, cardiologista/cirurgião cardíaco, CRM 6773;</p></td></tr><tr><td><p>VII - membro: Antero Gomes Neto, cirurgião torácico, CRM 3674;</p></td></tr><tr><td><p>VIII - membro: Ricardo Barreira Uchôa, anestesista, CRM 6309;</p></td></tr><tr><td><p>IX - membro: Alessandra Costa da Silva, anestesista, CRM 7204.</p></td></tr></table>
+I - Nº do SNT: 1 03 16 CE 05
+
+II - responsável técnico: João David de Souza Neto, cardiologista, CRM 3535;
+
+III - membro: Juan Alberto Cosquillo Mejia, cardiologista/cirurgião cardíaco, CRM 6547;
+
+IV - membro: Fernando Antônio de Mesquita, cirurgião cardíaco vascular, CRM 2820;
+
+V - membro: Glauber Gean de Vasconcelos, cardiologista, CRM 6928;
+
+VI - membro: Juliana Rolim Fernandes, cardiologista/cirurgião cardíaco, CRM 6773;
+
+VII - membro: Antero Gomes Neto, cirurgião torácico, CRM 3674;
+
+VIII - membro: Ricardo Barreira Uchôa, anestesista, CRM 6309;
+
+IX - membro: Alessandra Costa da Silva, anestesista, CRM 7204.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

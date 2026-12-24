@@ -31,4 +31,6 @@ RAFAEL ARRUDA FURTADO
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201817780</p></td>      <td rowspan="1" colspan="1"><p>GASTRONOMIA (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>50 (cinquenta)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA SENAC MINAS - UNIDADE BARBACENA</p></td>      <td rowspan="1" colspan="1"><p>SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - SENAC MINAS</p></td>      <td rowspan="1" colspan="1"><p>RUA MUCURÍ, 201, CAIÇARAS, BARBACENA/MG</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201817780 | GASTRONOMIA (Tecnológico) | 50 (cinquenta) | FACULDADE DE TECNOLOGIA SENAC MINAS - UNIDADE BARBACENA | SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - SENAC MINAS | RUA MUCURÍ, 201, CAIÇARAS, BARBACENA/MG |

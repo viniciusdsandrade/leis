@@ -41,4 +41,31 @@ JOSÉ DE ASSIS FERRAZ NETO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade</p></td><td rowspan="1" colspan="1"><p>Período Diário de Atendimento</p></td><td rowspan="1" colspan="1"><p>Horário de Atendimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAC Maceió (AL)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Arapiraca (AL)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Palmeira dos Índios (AL)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAC João Pessoa (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Campina Grande (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Guarabira (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Itabaiana (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Patos (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Santa Rita (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Sousa (PB)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAC Caruaru (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Arcoverde (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Garanhuns (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Ouricuri (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Serra Talhada (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAC Recife (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Jaboatão dos Guararapes (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Limoeiro (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Paulista (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Palmares</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Petrolina (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Vitória de Santo Antão (PE)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAC Natal (RN)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Assu (RN)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Caicó (RN)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>ARF Mossoró (RN)</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr></table>
+| Unidade | Período Diário de Atendimento | Horário de Atendimento |
+| --- | --- | --- |
+| CAC Maceió (AL) | 4 horas | 08h00 às 12h00 |
+| ARF Arapiraca (AL) | 4 horas | 08h00 às 12h00 |
+| ARF Palmeira dos Índios (AL) | 4 horas | 08h00 às 12h00 |
+| CAC João Pessoa (PB) | 4 horas | 08h00 às 12h00 |
+| ARF Campina Grande (PB) | 4 horas | 08h00 às 12h00 |
+| ARF Guarabira (PB) | 4 horas | 08h00 às 12h00 |
+| ARF Itabaiana (PB) | 4 horas | 08h00 às 12h00 |
+| ARF Patos (PB) | 4 horas | 08h00 às 12h00 |
+| ARF Santa Rita (PB) | 4 horas | 08h00 às 12h00 |
+| ARF Sousa (PB) | 4 horas | 08h00 às 12h00 |
+| CAC Caruaru (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Arcoverde (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Garanhuns (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Ouricuri (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Serra Talhada (PE) | 4 horas | 08h00 às 12h00 |
+| CAC Recife (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Jaboatão dos Guararapes (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Limoeiro (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Paulista (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Palmares | 4 horas | 08h00 às 12h00 |
+| ARF Petrolina (PE) | 4 horas | 08h00 às 12h00 |
+| ARF Vitória de Santo Antão (PE) | 4 horas | 08h00 às 12h00 |
+| CAC Natal (RN) | 4 horas | 08h00 às 12h00 |
+| ARF Assu (RN) | 4 horas | 08h00 às 12h00 |
+| ARF Caicó (RN) | 4 horas | 08h00 às 12h00 |
+| ARF Mossoró (RN) | 4 horas | 08h00 às 12h00 |

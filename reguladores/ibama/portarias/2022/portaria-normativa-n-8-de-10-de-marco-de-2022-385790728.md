@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RE
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ibama, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº do Convênio - Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor acréscimo OBTV ao convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto de Desenvolvimento Sustentável - IDS</p></td>      <td rowspan="1" colspan="1"><p>919568/2021</p></td>      <td rowspan="1" colspan="1"><p>02001.027085/2021-21</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.500,00</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº do Convênio - Plataforma +Brasil | Processo | Valor acréscimo OBTV ao convenente |
+| --- | --- | --- | --- |
+| Instituto de Desenvolvimento Sustentável - IDS | 919568/2021 | 02001.027085/2021-21 | R$ 20.500,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

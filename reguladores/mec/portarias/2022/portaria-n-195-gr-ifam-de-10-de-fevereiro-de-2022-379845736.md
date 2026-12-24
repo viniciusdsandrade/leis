@@ -21,17 +21,43 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
 
 I. EXTINGUIR, da Estrutura Organizacional da Pró-Reitoria de Ensino do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - PROEN/IFAM, as Coordenações e Núcleos, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Controle e Registro Acadêmico</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Políticas Afirmativas</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Processo Seletivo do Ensino</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Atendimento às Pessoas com Necessidades Educacionais Especiais</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Educação do Campo e Educação Escolar Indígena</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| **NOMENCLATURA** | CÓDIGO |
+| --- | --- |
+| Coordenação de Controle e Registro Acadêmico | FG-01 |
+| Coordenação Geral de Políticas Afirmativas | FG-01 |
+| Coordenação Geral de Processo Seletivo do Ensino | FG-02 |
+| Núcleo de Atendimento às Pessoas com Necessidades Educacionais Especiais | S/F |
+| Núcleo de Educação do Campo e Educação Escolar Indígena | S/F |
 
 II. CRIAR, na estrutura organizacional da Pró-Reitoria de Ensino do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - PROEN/IFAM, os Departamentos, as Coordenações e o Núcleo, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p><strong>VINCULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Registro Acadêmico - DRA</p></td>      <td rowspan="1" colspan="1"><p>PROEN</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Processo Seletivo do Ensino - DPSE</p></td>      <td rowspan="1" colspan="1"><p>PROEN</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Atendimento às Pessoas com Necessidades Específicas - CAPNE</p></td>      <td rowspan="1" colspan="1"><p>DAES</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de EJA-EPT e Certificações - CEJA-EPT</p></td>      <td rowspan="1" colspan="1"><p>DBS</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Avaliação do Ensino - CAE</p></td>      <td rowspan="1" colspan="1"><p>DAPEX</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Educação Escolar Indígena e Educação do Campo - CEEIEC</p></td>      <td rowspan="1" colspan="1"><p>DBS</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Avaliação da Atividade Docente no Ensino - NAADE</p></td>      <td rowspan="1" colspan="1"><p>CAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Apoio à Execução do Processo Seletivo do Ensino - NAEPSE</p></td>      <td rowspan="1" colspan="1"><p>DPSE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | **VINCULAÇÃO** | CÓDIGO |
+| --- | --- | --- |
+| Departamento de Registro Acadêmico - DRA | PROEN | CD-04 |
+| Departamento de Processo Seletivo do Ensino - DPSE | PROEN | CD-04 |
+| Coordenação de Atendimento às Pessoas com Necessidades Específicas - CAPNE | DAES | FG-01 |
+| Coordenação de EJA-EPT e Certificações - CEJA-EPT | DBS | FG-01 |
+| Coordenação de Avaliação do Ensino - CAE | DAPEX | FG-02 |
+| Coordenação de Educação Escolar Indígena e Educação do Campo - CEEIEC | DBS | FG-02 |
+| Núcleo de Avaliação da Atividade Docente no Ensino - NAADE | CAE | S/F |
+| Núcleo de Apoio à Execução do Processo Seletivo do Ensino - NAEPSE | DPSE | S/F |
 
 III. ALTERAR, na estrutura organizacional da Pró-Reitoria de Ensino do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - PROEN/IFAM, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="4"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>De</p></td>      <td rowspan="1" colspan="2"><p>Para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria Técnica de Ensino</p></td>      <td rowspan="1" colspan="2"><p>FG-02</p></td>      <td rowspan="1" colspan="2"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="3"><p>VINCULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>De</p></td>      <td rowspan="1" colspan="1"><p>Para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Coordenação da Procuradoria Educacional e da Avaliação do Ensino</p></td>      <td rowspan="1" colspan="2"><p>DGA</p></td>      <td rowspan="1" colspan="1"><p>DRA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOMENCLATURA</td><td colspan="4">CÓDIGO</td></tr>
+<tr><td></td><td colspan="2">De</td><td colspan="2">Para</td></tr>
+<tr><td>Assessoria Técnica de Ensino</td><td colspan="2">FG-02</td><td colspan="2">FG-01</td></tr>
+<tr><td colspan="2">NOMENCLATURA</td><td colspan="3">VINCULAÇÃO</td></tr>
+<tr><td colspan="2"></td><td colspan="2">De</td><td>Para</td></tr>
+<tr><td colspan="2">Coordenação da Procuradoria Educacional e da Avaliação do Ensino</td><td colspan="2">DGA</td><td>DRA</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Gestão Acadêmica - DGA</p></td>      <td rowspan="1" colspan="1"><p>CD-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Avaliação, Permanência e Êxito - DAPEX</p></td>      <td rowspan="1" colspan="1"><p>CD-03</p></td>     </tr>    </tbody>   </table>
+|  | NOMENCLATURA | CÓDIGO |
+| --- | --- | --- |
+| DE | Diretoria de Gestão Acadêmica - DGA | CD-03 |
+| PARA | Diretoria de Avaliação, Permanência e Êxito - DAPEX | CD-03 |
 
 IV. Esta Portaria entra em vigor a partir da data de sua publicação.
 

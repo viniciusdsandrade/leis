@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 Art. 1oIncluir no Anexo da Portaria SOF no45, de 26 de agosto de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>2.2.2.0.00.3.0</p></td><td><p>Adicional sobre a Alienação de Bens Imóveis</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 2.2.2.0.00.3.0 | Adicional sobre a Alienação de Bens Imóveis |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

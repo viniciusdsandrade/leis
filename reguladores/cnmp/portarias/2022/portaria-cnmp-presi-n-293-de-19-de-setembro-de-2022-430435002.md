@@ -27,11 +27,35 @@ O PRESIDENTE DO CONSELHO NACIONAL DO MINISTÉRIO PÚBLICO, no uso de suas atribu
 
 ## ANEXO VII — DISTRIBUIÇÃO DOS CARGOS EFETIVOS CRIADOS PELA LEI Nº 11.415, DE 2006, POR ÁREA DE ATIVIDADE/ESPECIALIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO SINTÉTICA DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Jurídico</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Arquitetura</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Biblioteconomia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Comunicação Social</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Estatística</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Engenharia Civil</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Arquivologia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Gestão Pública</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Controle Interno</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Planejamento e Orçamento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Desenvolvimento de Sistemas</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Suporte e Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtotal</p></td>      <td rowspan="1" colspan="1"><p>91</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO SINTÉTICA DO CARGO | QUANTIDADE |
+| --- | --- |
+| Analista Jurídico | 43 |
+| Analista de Arquitetura | 1 |
+| Analista de Biblioteconomia | 1 |
+| Analista de Comunicação Social | 6 |
+| Analista de Contabilidade | 1 |
+| Analista de Estatística | 2 |
+| Analista de Engenharia Civil | 2 |
+| Analista de Arquivologia | 1 |
+| Analista de Gestão Pública | 5 |
+| Analista de Controle Interno | 5 |
+| Analista de Planejamento e Orçamento | 1 |
+| Analista de Desenvolvimento de Sistemas | 14 |
+| Analista de Suporte e Infraestrutura | 9 |
+| Subtotal | 91 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO SINTÉTICA DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Administrativo</p></td>      <td rowspan="1" colspan="1"><p>104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico de Controle Interno</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico de Orçamento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico de Segurança Institucional</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico de Tecnologia da Informação e Comunicação</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtotal</p></td>      <td rowspan="1" colspan="1"><p>114</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO SINTÉTICA DO CARGO | QUANTIDADE |
+| --- | --- |
+| Técnico Administrativo | 104 |
+| Técnico de Controle Interno | 1 |
+| Técnico de Orçamento | 1 |
+| Técnico de Segurança Institucional | 5 |
+| Técnico de Tecnologia da Informação e Comunicação | 3 |
+| Subtotal | 114 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>205</p></td>     </tr>    </tbody>   </table>
+|  | QUANTIDADE |
+| --- | --- |
+| TOTAL | 205 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

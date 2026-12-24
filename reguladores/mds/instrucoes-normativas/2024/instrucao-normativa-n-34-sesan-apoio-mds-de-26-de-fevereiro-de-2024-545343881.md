@@ -65,7 +65,35 @@ Modelo da tecnologia social de acesso à água nº 29: microssistema de abasteci
 
 6\. Os valores unitários de referência para a implementação da referida tecnologia social, por modelo de sistema de bombeamento de água, são os dispostos na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Microssistema com bombeamento de água por motobomba</p></td>      <td rowspan="1" colspan="1"><p>Microssistema com bombeamento de água por sistema fotovoltaico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.297,96</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.974,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.298,77</p></td>      <td rowspan="1" colspan="1"><p>R$ 61.987,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.458,97</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.547,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.829,39</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.180,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.245,65</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.448,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.970,97</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.757,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>R$ 59.928,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.795,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.770,89</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.907,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.420,61</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.333,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.992,81</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.395,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>R$ 58.639,89</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.836,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.741,27</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.051,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.656,11</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.925,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.812,59</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.556,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.587,19</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.399,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.231,55</p></td>      <td rowspan="1" colspan="1"><p>R$ 65.231,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.152,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 59.972,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 57.597,11</p></td>      <td rowspan="1" colspan="1"><p>R$ 65.943,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>R$ 58.356,71</p></td>      <td rowspan="1" colspan="1"><p>R$ 68.400,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.790,97</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.529,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.947,79</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.497,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>R$ 52.327,90</p></td>      <td rowspan="1" colspan="1"><p>R$ 58.279,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>R$ 53.635,72</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.909,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>R$ 65.192,14</p></td>      <td rowspan="1" colspan="1"><p>R$ 77.416,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.298,17</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.195,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>R$ 59.397,55</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.388,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.762,82</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.635,21</p></td>     </tr>    </tbody>   </table>
+| UF | Microssistema com bombeamento de água por motobomba | Microssistema com bombeamento de água por sistema fotovoltaico |
+| --- | --- | --- |
+| AC | R$ 55.297,96 | R$ 60.974,96 |
+| AL | R$ 54.298,77 | R$ 61.987,46 |
+| AM | R$ 55.458,97 | R$ 62.547,16 |
+| AP | R$ 54.829,39 | R$ 60.180,91 |
+| BA | R$ 54.245,65 | R$ 63.448,90 |
+| CE | R$ 56.970,97 | R$ 63.757,28 |
+| DF | R$ 59.928,80 | R$ 66.795,11 |
+| ES | R$ 55.770,89 | R$ 63.907,69 |
+| GO | R$ 56.420,61 | R$ 64.333,56 |
+| MA | R$ 56.992,81 | R$ 64.395,03 |
+| MG | R$ 58.639,89 | R$ 66.836,41 |
+| MS | R$ 56.741,27 | R$ 64.051,35 |
+| MT | R$ 54.656,11 | R$ 62.925,04 |
+| PA | R$ 55.812,59 | R$ 62.556,17 |
+| PB | R$ 55.587,19 | R$ 62.399,83 |
+| PE | R$ 56.231,55 | R$ 65.231,36 |
+| PI | R$ 54.152,50 | R$ 59.972,33 |
+| PR | R$ 57.597,11 | R$ 65.943,57 |
+| RJ | R$ 58.356,71 | R$ 68.400,44 |
+| RN | R$ 56.790,97 | R$ 64.529,56 |
+| RO | R$ 55.947,79 | R$ 62.497,38 |
+| RR | R$ 52.327,90 | R$ 58.279,82 |
+| RS | R$ 53.635,72 | R$ 60.909,82 |
+| SC | R$ 65.192,14 | R$ 77.416,90 |
+| SE | R$ 56.298,17 | R$ 62.195,15 |
+| SP | R$ 59.397,55 | R$ 66.388,75 |
+| TO | R$ 54.762,82 | R$ 63.635,21 |
 
 7\. Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados junto às entidades executoras deve considerar a exação efetiva do ISS em cada municipalidade.
 

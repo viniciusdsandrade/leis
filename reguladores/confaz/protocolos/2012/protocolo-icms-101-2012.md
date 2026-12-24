@@ -53,7 +53,16 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 “ANEXO ÚNICO
 
-<table><tr><td rowspan="2">      <p>       <strong>        ITEM        </strong></p><p></p>                  </td>     <td rowspan="2">      <p>               <strong>         CÓDIGO NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         DESCRIÇÃO         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       92.01      </p>     </td>     <td>      <p>       Pianos, mesmo automáticos; cravos e outros    instrumentos de cordas, com teclado      </p>     </td>     <td>     </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       92.02      </p>     </td>     <td>      <p>       Outros instrumentos musicais de cordas (por    exemplo: guitarras (violões), violinos, harpas)      </p>     </td>     <td>     </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       92.05      </p>     </td>     <td>      <p>       Outros instrumentos musicais de sopro (por    exemplo: clarinetes, trompetes, gaitas de foles)      </p>     </td>     <td>     </td>    </tr><tr><td>      <p>       4      </p>     </td>     <td>      <p>       9206.00.00      </p>     </td>     <td>      <p>       Instrumentos musicais de percussão (por exemplo:    tambores, caixas, xilofones, pratos, castanholas, maracás)      </p>     </td>     <td>     </td>    </tr><tr><td>      <p>       5      </p>     </td>     <td>      <p>       92.07      </p>     </td>     <td>      <p>       Instrumentos musicais cujo som é produzido ou deva    ser amplificado por meios elétricos (por exemplo: órgãos, guitarras,    acordeões)      </p>     </td>     <td>     </td>    </tr><tr><td>      <p>       6      </p>     </td>     <td>      <p>       92.09      </p>     </td>     <td>      <p>       Partes (mecanismos de caixas de música, por    exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos    mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os    tipos.      </p>     </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>ITEM</strong></td><td rowspan="2"><strong>CÓDIGO NCM/SH</strong></td><td rowspan="2"><strong>DESCRIÇÃO</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>1</td><td>92.01</td><td>Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado</td><td></td></tr>
+<tr><td>2</td><td>92.02</td><td>Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)</td><td></td></tr>
+<tr><td>3</td><td>92.05</td><td>Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)</td><td></td></tr>
+<tr><td>4</td><td>9206.00.00</td><td>Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)</td><td></td></tr>
+<tr><td>5</td><td>92.07</td><td>Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)</td><td></td></tr>
+<tr><td>6</td><td>92.09</td><td>Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.</td><td></td></tr>
+</table>
 
 “
 

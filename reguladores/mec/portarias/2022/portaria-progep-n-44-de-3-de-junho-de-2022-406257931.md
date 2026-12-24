@@ -23,11 +23,15 @@ O PRÓ-REITOR DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DE UBERLÂNDIA, no u
 
 No Anexo III, onde se lê
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Edital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Tipo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Unidade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Área</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Publicação da homologação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Validade LC 173</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Validade Lei 14.314</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23/2019</p></td>      <td rowspan="1" colspan="1"><p>Concurso Público</p></td>      <td rowspan="1" colspan="1"><p>FAMEV</p></td>      <td rowspan="1" colspan="1"><p>MEDICINA VETERINÁRIA</p></td>      <td rowspan="1" colspan="1"><p>13/06/2019</p></td>      <td rowspan="1" colspan="1"><p>17/01/2022</p></td>      <td rowspan="1" colspan="1"><p>17/01/2022</p></td>     </tr>    </tbody>   </table>
+| **Edital** | **Tipo** | **Unidade** | **Área** | **Publicação da homologação** | **Validade LC 173** | **Validade Lei 14.314** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 23/2019 | Concurso Público | FAMEV | MEDICINA VETERINÁRIA | 13/06/2019 | 17/01/2022 | 17/01/2022 |
 
 Leia-se
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Edital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Tipo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Unidade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Área</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Publicação da homologação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Validade LC 173</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Validade Lei 14.314</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23/2019</p></td>      <td rowspan="1" colspan="1"><p>Concurso Público</p></td>      <td rowspan="1" colspan="1"><p>FAMEV</p></td>      <td rowspan="1" colspan="1"><p>MEDICINA VETERINÁRIA</p></td>      <td rowspan="1" colspan="1"><p>13/06/2019</p></td>      <td rowspan="1" colspan="1"><p>17/01/2022</p></td>      <td rowspan="1" colspan="1"><p><strong>17/01/2023</strong></p></td>     </tr>    </tbody>   </table>
+| **Edital** | **Tipo** | **Unidade** | **Área** | **Publicação da homologação** | **Validade LC 173** | **Validade Lei 14.314** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 23/2019 | Concurso Público | FAMEV | MEDICINA VETERINÁRIA | 13/06/2019 | 17/01/2022 | **17/01/2023** |
 
 **Art. 2º** Esta Portaria de Pessoal entra em vigor na data de sua publicação.
 

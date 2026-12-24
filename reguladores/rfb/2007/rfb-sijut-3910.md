@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3910/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3910/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3910"
-sha256_texto: "dae2d6ebfa00d90b77b97a029a1e6271a5494f780d195d688dbfc194b740bd40"
+sha256_texto: "d1b59b8c76a70897cef42044b0061bd49b3c11548606ef4d79366993dd2a0277"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 18, de 26 de junho de 2007
@@ -27,7 +27,10 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que l
 
 CLASSE FISCAL EMBALAGEM MARCA COMERCIAL VERSÃO VIGÊNCIA III RÍGIDA F LY MENTA 14/06/2007 III RÍGIDA FLY CRAVO 14/06/2007
 
-<table>    <tbody>      <tr>        <td>          <p>CLASSE           FISCAL</p>          <div>          </div>        </td>        <td>          <p>EMBALAGEM</p>          <div>          </div>        </td>        <td>          <p>MARCA           COMERCIAL</p>          <div>          </div>        </td>        <td>          <p>VERSÃO</p>          <div>          </div>        </td>        <td>          <p>VIGÊNCIA</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III</p>          <div>          </div>        </td>        <td>          <p>RÍGIDA</p>          <div>          </div>        </td>        <td>          <p>F           LY                    </p>          <div>          </div>        </td>        <td>          <p>MENTA                    </p>          <div>          </div>        </td>        <td>          <p>14/06/2007</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III</p>          <div>          </div>        </td>        <td>          <p>RÍGIDA</p>          <div>          </div>        </td>        <td>          <p>FLY</p>          <div>          </div>        </td>        <td>          <p>CRAVO</p>          <div>          </div>        </td>        <td>          <p>14/06/2007</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| CLASSE FISCAL | EMBALAGEM | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| III | RÍGIDA | F LY | MENTA | 14/06/2007 |
+| III | RÍGIDA | FLY | CRAVO | 14/06/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

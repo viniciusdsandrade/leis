@@ -41,8 +41,108 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LEITOS PERTENCENTES À REDE DE ATENÇÃO ÀS URGÊNCIAS E EMERGÊNCIAS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS NOVOS A SEREM HABILITADOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE Nº DE LEITOS HABILITADOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS NOVOS A SEREM QUALIFICADOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE Nº LEITOS QUALIFICADOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR ANUAL TOTAL RAU (R$)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>354980</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DO RIO PRETO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL DE BASE DE SÃO JOSÉ DO RIO PRETO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2077396</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADUAL</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130635</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.04 - UTI ADULTO TIPO III</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1.501.200,00</p><p></p></td>     </tr>    </tbody>   </table>
+LEITOS PERTENCENTES À REDE DE ATENÇÃO ÀS URGÊNCIAS E EMERGÊNCIAS
+
+UF
+
+IBGE
+
+MUNICÍPIO
+
+ESTABELECIMENTO
+
+CNES
+
+GESTÃO
+
+Nº PROPOSTA SAIPS
+
+CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO
+
+Nº DE LEITOS NOVOS A SEREM HABILITADOS
+
+TOTAL DE Nº DE LEITOS HABILITADOS
+
+CÓDIGO E DESCRIÇÃO DO INCENTIVO
+
+Nº DE LEITOS NOVOS A SEREM QUALIFICADOS
+
+TOTAL DE Nº LEITOS QUALIFICADOS
+
+VALOR ANUAL TOTAL RAU (R$)
+
+SP
+
+354980
+
+SÃO JOSÉ DO RIO PRETO
+
+HOSPITAL DE BASE DE SÃO JOSÉ DO RIO PRETO
+
+2077396
+
+ESTADUAL
+
+130635
+
+26.04 - UTI ADULTO TIPO III
+
+4
+
+102
+
+82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA
+
+4
+
+25
+
+R$ 1.501.200,00
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LEITOS NÃO PERTENCENTES À REDE DE ATENÇÃO ÀS URGÊNCIAS E EMERGÊNCIAS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS NOVOS A SEREM HABILITADOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE Nº DE LEITOS HABILITADOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR ANUAL MAC (LEITOS NOVOS) (R$)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>354980</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DO RIO PRETO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL DE BASE DE SÃO JOSÉ DO RIO PRETO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2077396</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADUAL</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130635</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.04 - UTI ADULTO TIPO III</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>108</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 891.119,76</p><p></p><p> </p></td>     </tr>    </tbody>   </table>
+LEITOS NÃO PERTENCENTES À REDE DE ATENÇÃO ÀS URGÊNCIAS E EMERGÊNCIAS
+
+UF
+
+IBGE
+
+MUNICÍPIO
+
+ESTABELECIMENTO
+
+CNES
+
+GESTÃO
+
+Nº PROPOSTA SAIPS
+
+CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO
+
+Nº DE LEITOS NOVOS A SEREM HABILITADOS
+
+TOTAL DE Nº DE LEITOS HABILITADOS
+
+VALOR ANUAL MAC (LEITOS NOVOS) (R$)
+
+SP
+
+354980
+
+SÃO JOSÉ DO RIO PRETO
+
+HOSPITAL DE BASE DE SÃO JOSÉ DO RIO PRETO
+
+2077396
+
+ESTADUAL
+
+130635
+
+26.04 - UTI ADULTO TIPO III
+
+6
+
+108
+
+R$ 891.119,76

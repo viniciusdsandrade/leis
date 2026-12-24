@@ -45,6 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>VALOR R$ ANUAL</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>JANDAIA DO SUL</p></td><td><p>HOSPITAL REGIONAL DO VALE DO IVAÍ</p></td><td><p>2573504</p></td><td><p>ESTADUAL</p></td><td><p>88395</p></td><td><p>796.031,68</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR R$ ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410000 | JANDAIA DO SUL | HOSPITAL REGIONAL DO VALE DO IVAÍ | 2573504 | ESTADUAL | 88395 | 796.031,68 |
 
 Republicada por ter saído no Diário Oficial da União nº 248, de 24 de dezembro de 2019, Seção 1, página 280, com incorreções no original.

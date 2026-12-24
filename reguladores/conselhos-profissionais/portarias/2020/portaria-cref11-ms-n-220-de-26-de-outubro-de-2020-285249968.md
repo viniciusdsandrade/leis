@@ -41,8 +41,12 @@ JOACYR LIMA DE OLIVEIRA JÚNIOR
 
 ## ANEXO I — AUXÍLIO REPRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>160,55</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | VALOR (R$) |
+| --- | --- |
+| AUXÍLIO REPRESENTAÇÃO | 160,55 |
 
 ## ANEXO II — JETON
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JETON</p></td>      <td rowspan="1" colspan="1"><p>160,55</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | VALOR (R$) |
+| --- | --- |
+| JETON | 160,55 |

@@ -39,4 +39,9 @@ NILTON PEREIRA JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p>DESABILITAÇÃO DE LEITOS DE UTI TIPO I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS A DESABILITAR</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE LEITOS REMANESCENTES</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO E CUSTEIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355100</p></td>      <td rowspan="1" colspan="1"><p>SÃO VICENTE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SÃO JOSÉ SÃO VICENTE</p></td>      <td rowspan="1" colspan="1"><p>2080729</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>26.96 UTI I ADULTO</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>N/A - OF GS Nº 4407/2008</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10">DESABILITAÇÃO DE LEITOS DE UTI TIPO I</td></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</td><td>Nº LEITOS A DESABILITAR</td><td>TOTAL DE LEITOS REMANESCENTES</td><td>PORTARIA DE HABILITAÇÃO E CUSTEIO</td></tr>
+<tr><td>SP</td><td>355100</td><td>SÃO VICENTE</td><td>HOSPITAL SÃO JOSÉ SÃO VICENTE</td><td>2080729</td><td>MUNICIPAL</td><td>26.96 UTI I ADULTO</td><td>6</td><td>0</td><td>N/A - OF GS Nº 4407/2008</td></tr>
+</table>

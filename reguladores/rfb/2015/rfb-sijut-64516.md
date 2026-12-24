@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64516/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64516/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64516"
-sha256_texto: "88ed631264d2928ed0bfd39fa6728bc170bd966af416eca09746cb58ad1ff292"
+sha256_texto: "d4b7dfbe9586c10656edaea59b1f0e69d952d00d2fb9bb8c4ab4d87b395f3d9c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 72, de 25 de maio de 2015
@@ -27,7 +27,20 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco</p>  		</td>  		<td>  			<p>Casa  			Colonial</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Fino Prosseco</p>  		</td>  		<td>  			<p>Casa  			Colonial</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado de Mesa Seco</p>  		</td>  		<td>  			<p>Casa  			Colonial</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Casa  			Colonial</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Casa  			Colonial</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Merlot</p>  		</td>  		<td>  			<p>Casa  			Colonial</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Brut</p>  		</td>  		<td>  			<p>Scomazzon</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Demi Sec</p>  		</td>  		<td>  			<p>Scomazzon</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Fino Chardonnay</p>  		</td>  		<td>  			<p>Scomazzon</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Scomazzon</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Merlot</p>  		</td>  		<td>  			<p>Scomazzon</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco</p>  		</td>  		<td>  			<p>Scomazzon  			- Prosecco</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Branco de Mesa Seco | Casa Colonial | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Branco de Mesa Seco Fino Prosseco | Casa Colonial | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Rosado de Mesa Seco | Casa Colonial | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco | Casa Colonial | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon | Casa Colonial | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco Fino Merlot | Casa Colonial | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Branco Espumante Natural Brut | Scomazzon | 2204.10.10 | não retornável | 750 ml |
+| Vinho Branco Espumante Natural Demi Sec | Scomazzon | 2204.10.10 | não retornável | 750 ml |
+| Vinho Branco de Mesa Seco Fino Chardonnay | Scomazzon | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon | Scomazzon | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Merlot | Scomazzon | 2204.21.00 | não retornável | 750 ml |
+| Vinho Branco de Mesa Seco | Scomazzon - Prosecco | 2204.21.00 | não retornável | 750 ml |
 
 .”
 

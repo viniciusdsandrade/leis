@@ -33,4 +33,6 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       Descrição das mercadorias      </p>     </td>     <td>      <p>       NCM      </p>     </td>     <td>      <p>       MVA - ST      </p>     </td>    </tr><tr><td>      <p>       <br>       1      </p>     </td>     <td>      <p>       Triciclos, patinetes, carros de pedais e    outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos,    outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento,    mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo.      </p>     </td>     <td>      <p>       <br>       9503.00      </p>     </td>     <td>      <p>       <br>       73,22%      </p>     </td>    </tr></table>
+| Item | Descrição das mercadorias | NCM | MVA - ST |
+| --- | --- | --- | --- |
+| 1 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. | 9503.00 | 73,22% |

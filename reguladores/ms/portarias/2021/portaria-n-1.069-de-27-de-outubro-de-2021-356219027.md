@@ -37,7 +37,9 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 01 PR 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Carlos Eduardo de Alcantara Castilho, cirurgião cardiovascular, CRM 19854 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 01 PR 25
+
+II - membro: Carlos Eduardo de Alcantara Castilho, cirurgião cardiovascular, CRM 19854 - PR.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

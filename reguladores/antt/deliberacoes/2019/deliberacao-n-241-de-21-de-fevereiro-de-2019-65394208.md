@@ -31,4 +31,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>LOPES E OLIVEIRA TRANSPORTES E TURISMO LTDA.</p></td><td><p>05.423.509/0001-60</p></td><td><p>103</p></td></tr><tr><td><p>PARAIBUNA TRANSPORTES LTDA</p></td><td><p>20.448.221/0001-34</p></td><td><p>01</p></td></tr><tr><td><p>TRANSBRAZ LTDA - EPP</p></td><td><p>03.456.707/0001-03</p></td><td><p>136</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| LOPES E OLIVEIRA TRANSPORTES E TURISMO LTDA. | 05.423.509/0001-60 | 103 |
+| PARAIBUNA TRANSPORTES LTDA | 20.448.221/0001-34 | 01 |
+| TRANSBRAZ LTDA - EPP | 03.456.707/0001-03 | 136 |

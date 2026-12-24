@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69533/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69533/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69533"
-sha256_texto: "0c388806097679e52fdc0927b95ff38ee46d87f0e696cb564fea473c4d96a980"
+sha256_texto: "28e5ba4bcf641135fb9b38cef3a0ab660bb002f3dd3263fb267038a27ce022f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 205, de 16 de novembro de 2015
@@ -31,7 +31,10 @@ DECLARA:
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Descrição  								do Produto</p>  							</td>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Classificação  								Fiscal</p>  							</td>  							<td>  								<p>Tipo  								do Recipiente</p>  							</td>  							<td>  								<p>Capacidade  								do Recipiente</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cooler  								com Vinho Branco e Suco de Pêssego</p>  							</td>  							<td>  								<p>Star  								Cooler</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>retornável</p>  							</td>  							<td>  								<p>4.500  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cooler  								com Vinho Rosado e Suco de Pêssego</p>  							</td>  							<td>  								<p>Star  								Cooler</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>retornável</p>  							</td>  							<td>  								<p>4.500  								ml</p>  							</td>  						</tr>  					</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Cooler com Vinho Branco e Suco de Pêssego | Star Cooler | 2206.00.90 | retornável | 4.500 ml |
+| Cooler com Vinho Rosado e Suco de Pêssego | Star Cooler | 2206.00.90 | retornável | 4.500 ml |
 
 “
 

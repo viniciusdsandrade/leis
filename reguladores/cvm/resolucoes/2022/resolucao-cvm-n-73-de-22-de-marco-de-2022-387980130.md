@@ -39,7 +39,28 @@ ATIVO IMOBILIZADO
 
 Correlação às Normas Internacionais de Contabilidade - IAS 16
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>7 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos iniciais</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos subsequentes</p></td>      <td rowspan="1" colspan="1"><p>12 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO NO RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>15 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elementos do custo</p></td>      <td rowspan="1" colspan="1"><p>16 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração do custo</p></td>      <td rowspan="1" colspan="1"><p>23 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO APÓS O RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>29 - 66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do custo</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método da reavaliação</p></td>      <td rowspan="1" colspan="1"><p>31 - 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação</p></td>      <td rowspan="1" colspan="1"><p>43 - 62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor depreciável e período de depreciação</p></td>      <td rowspan="1" colspan="1"><p>50 - 59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método de depreciação</p></td>      <td rowspan="1" colspan="1"><p>60 - 62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Redução ao valor recuperável de ativos</p></td>      <td rowspan="1" colspan="1"><p>63 - 64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indenização de perda por desvalorização</p></td>      <td rowspan="1" colspan="1"><p>65 - 66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIXA</p></td>      <td rowspan="1" colspan="1"><p>67 - 72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>73 - 79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÃO TRANSITÓRIA</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 5 |
+| DEFINIÇÕES | 6 |
+| RECONHECIMENTO | 7 - 14 |
+| Custos iniciais | 11 |
+| Custos subsequentes | 12 - 14 |
+| MENSURAÇÃO NO RECONHECIMENTO | 15 - 28 |
+| Elementos do custo | 16 - 22 |
+| Mensuração do custo | 23 - 28 |
+| MENSURAÇÃO APÓS O RECONHECIMENTO | 29 - 66 |
+| Método do custo | 30 |
+| Método da reavaliação | 31 - 42 |
+| Depreciação | 43 - 62 |
+| Valor depreciável e período de depreciação | 50 - 59 |
+| Método de depreciação | 60 - 62 |
+| Redução ao valor recuperável de ativos | 63 - 64 |
+| Indenização de perda por desvalorização | 65 - 66 |
+| BAIXA | 67 - 72 |
+| DIVULGAÇÃO | 73 - 79 |
+| DISPOSIÇÃO TRANSITÓRIA | 80 |
 
 Objetivo
 

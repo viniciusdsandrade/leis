@@ -23,11 +23,19 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-4 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 7.332.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 6.994.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 591.400,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 929.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 7.924.200,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 7.924.200,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 7.332.800,00 | Despesa Corrente: 6.994.900,00 |
+| Receita Capital: 591.400,00 | Despesa Capital: 929.300,00 |
+| TOTAL: 7.924.200,00 | TOTAL: 7.924.200,00 |
 
 CRN-6 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 11.382.236,75</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 11.382.236,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 12.382,236,75</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 12.382.236,75</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 11.382.236,75 | Despesa Corrente: 11.382.236,75 |
+| Receita Capital: 1.000.000,00 | Despesa Capital: 1.000.000,00 |
+| TOTAL: 12.382,236,75 | TOTAL: 12.382.236,75 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

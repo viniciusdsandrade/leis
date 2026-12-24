@@ -33,4 +33,6 @@ CLOVIS BELBUTE PERES
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Atividade</p></td><td rowspan="1" colspan="1"><p>Meta</p></td><td rowspan="1" colspan="1"><p>Resultado</p></td></tr><tr><td rowspan="1" colspan="1"><p>Gerir Cadastros Tributários e Aduaneiros</p></td><td rowspan="1" colspan="1"><p>1,00</p></td><td rowspan="1" colspan="1"><p>1,33</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Gerir Cadastros Tributários e Aduaneiros | 1,00 | 1,33 |

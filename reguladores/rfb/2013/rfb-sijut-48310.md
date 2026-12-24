@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48310/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48310/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48310"
-sha256_texto: "742584db9ca700ebacc7b66467a1c4644200260857550788e38da2f774f5ab66"
+sha256_texto: "3a023501433c8846238a6529a78fbc310338a2b788c971729bad719b35f19c9a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 64, de 4 de dezembro de 2013
@@ -31,4 +31,8 @@ MARA RUBIA ALVES CORREIA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>05.928.331/0001-00 </p>    </td>    <td>    <p>CACHACA SERRA DE AREIA    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>11.490.705/0001-50 </p>    </td>    <td>    <p>CACHAÇA GREGORIO (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>11.490.705/0001-50 </p>    </td>    <td>    <p>CACHAÇA GREGORIO (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.928.331/0001-00 | CACHACA SERRA DE AREIA (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | E |
+| 11.490.705/0001-50 | CACHAÇA GREGORIO (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | C |
+| 11.490.705/0001-50 | CACHAÇA GREGORIO (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | H |

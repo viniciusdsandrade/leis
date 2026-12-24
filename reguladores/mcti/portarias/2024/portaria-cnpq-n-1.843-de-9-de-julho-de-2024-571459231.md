@@ -23,7 +23,11 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados biológicos e científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Konatsu Robin Ono</p></td>      <td rowspan="1" colspan="1"><p>Francesa</p></td>      <td rowspan="1" colspan="1"><p>University of Zurich</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Judith Maria Burkart Natalucci</p></td>      <td rowspan="1" colspan="1"><p>Suíça</p></td>      <td rowspan="1" colspan="1"><p>University of Zurich</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carolus Philippus van Schaik</p></td>      <td rowspan="1" colspan="1"><p>Holandesa</p></td>      <td rowspan="1" colspan="1"><p>University of Zurich</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Konatsu Robin Ono | Francesa | University of Zurich |
+| Judith Maria Burkart Natalucci | Suíça | University of Zurich |
+| Carolus Philippus van Schaik | Holandesa | University of Zurich |
 
 **Art. 3º** As atividades de coleta de dados biológicos e científicos têm aprovação do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 87903-3, cadastro no Sistema Nacional de Gestão do Patrimônio Genético e do Conhecimento Tradicional Associado - SisGen nº AE3AD65 e Certificado do Comitê de Ética de Uso de Animais - CEUA - nº 339.020/2023, para a seguinte localidade:
 

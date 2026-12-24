@@ -49,4 +49,10 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO</p></td><td><p>CRU</p></td><td><p>GESTÃO E FUNDO PARA REPASSE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE SUSPENSÃO</p></td><td><p>PORTARIA DE DESABILITAÇÃO</p></td><td><p>VALOR DE CUSTEIO MENSAL</p></td><td><p>VALOR A SER DEVOLVIDO POR MOTO (21 MESES - OUT/2016 A JUN/2018)</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td><p>6955673</p></td><td><p>MOTOLÂNCIA</p></td><td><p>CAMPINAS</p></td><td><p>MUNICIPAL</p></td><td><p>PORTARIA Nº 2.151/GM/MS, DE 28 DE JULHO DE 2010</p></td><td><p>PORTARIA Nº 2.044/GM/MS, DE 5 DE JULHO DE 2018</p></td><td><p>PORTARIA Nº 1.471/GM/MS, DE 19 DE JUNHO DE 2019</p></td><td><p>R$ 7.000,00</p></td><td><p>R$ 147.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6955681</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>R$ 7.000,00</p></td><td><p>R$ 147.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6955703</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>R$ 7.000,00</p></td><td><p>R$ 147.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6955754</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>R$ 7.000,00</p></td><td><p>R$ 147.000,00</p></td></tr><tr><td><p>TOTAL A SER DEVOLVIDO</p></td><td><p>R$ 588.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | TIPO | CRU | GESTÃO E FUNDO PARA REPASSE | PORTARIA DE HABILITAÇÃO | PORTARIA DE SUSPENSÃO | PORTARIA DE DESABILITAÇÃO | VALOR DE CUSTEIO MENSAL | VALOR A SER DEVOLVIDO POR MOTO (21 MESES - OUT/2016 A JUN/2018) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350950 | CAMPINAS | 6955673 | MOTOLÂNCIA | CAMPINAS | MUNICIPAL | PORTARIA Nº 2.151/GM/MS, DE 28 DE JULHO DE 2010 | PORTARIA Nº 2.044/GM/MS, DE 5 DE JULHO DE 2018 | PORTARIA Nº 1.471/GM/MS, DE 19 DE JUNHO DE 2019 | R$ 7.000,00 | R$ 147.000,00 |
+|  |  |  | 6955681 |  |  |  |  |  |  | R$ 7.000,00 | R$ 147.000,00 |
+|  |  |  | 6955703 |  |  |  |  |  |  | R$ 7.000,00 | R$ 147.000,00 |
+|  |  |  | 6955754 |  |  |  |  |  |  | R$ 7.000,00 | R$ 147.000,00 |
+| TOTAL A SER DEVOLVIDO | R$ 588.000,00 |  |  |  |  |  |  |  |  |  |  |

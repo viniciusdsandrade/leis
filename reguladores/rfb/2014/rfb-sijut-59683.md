@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59683/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59683/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59683"
-sha256_texto: "84105dda2b61a815761daad1cc7d094a90c9db9de1b1ce803646fd12c501f88e"
+sha256_texto: "331d06d25b3e284f6e8c718e552adefc8243eae29472677b003eb878b43f4634"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 20, de 18 de dezembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluído no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachantes Aduaneiros:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LEONARDO  				LUCENA SCHULZE</p>  			</td>  			<td>  				<p>060.058.909-99</p>  			</td>  			<td>  				<p>10909.004068/2007-72</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LEONARDO LUCENA SCHULZE | 060.058.909-99 | 10909.004068/2007-72 |
 
 **Art. 2º** O Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16, de 08/06/2012, publicado no DOU de 11/06/2012.
 

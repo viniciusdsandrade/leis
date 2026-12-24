@@ -29,7 +29,10 @@ Onde se lê:
 
 6.1.1 - Seleção nº 11: Departamento de Enfermagem Aplicada - Processo nº 23071.900378/2023-71 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA RODRIGUES BRAZ</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>THAIS VIDAL DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PATRICIA RODRIGUES BRAZ | 8,88 |
+| 2º | THAIS VIDAL DE OLIVEIRA | 8,87 |
 
 Leia-se:
 
@@ -39,7 +42,10 @@ Leia-se:
 
 6.1.1 - Seleção nº 11: Departamento de Enfermagem Aplicada - Processo nº 23071.900378/2023-71 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THAIS VIDAL DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA RODRIGUES BRAZ</p></td>      <td rowspan="1" colspan="1"><p>8,84</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | THAIS VIDAL DE OLIVEIRA | 8,87 |
+| 2º | PATRICIA RODRIGUES BRAZ | 8,84 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

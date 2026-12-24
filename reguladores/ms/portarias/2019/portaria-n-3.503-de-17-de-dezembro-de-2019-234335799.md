@@ -33,7 +33,11 @@ Considerando as documentações apresentadas pelos Municípios de Campo Grande (
 
 **Art. 1º** Ficam habilitados os Centro de Atenção Psicossocial - CAPS nos Municípios descritos a seguir, para realizarem os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>3973611</p></td><td><p>MUNICIPAL</p></td><td><p>85118</p></td><td><p>CAPS AD IV REESTRUTURADO</p></td><td><p>06.37 - CAPS AD IV</p></td><td><p>R$ 3.540.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>31062</p></td><td><p>BELO HORIZONTE</p></td><td><p>9891749</p></td><td><p>MUNICIPAL</p></td><td><p>102060</p></td><td><p>CAPS AD IV</p></td><td><p>06.37 - CAPS AD IV</p></td><td><p>R$ 4.800.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 8.340.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500270 | CAMPO GRANDE | 3973611 | MUNICIPAL | 85118 | CAPS AD IV REESTRUTURADO | 06.37 - CAPS AD IV | R$ 3.540.000,00 |
+| MG | 31062 | BELO HORIZONTE | 9891749 | MUNICIPAL | 102060 | CAPS AD IV | 06.37 - CAPS AD IV | R$ 4.800.000,00 |
+| TOTAL | R$ 8.340.000,00 |  |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 8.340.000,00 (oito milhões e trezentos e quarenta mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC dos Estados e Municípios.
 

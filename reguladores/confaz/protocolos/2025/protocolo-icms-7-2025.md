@@ -29,7 +29,10 @@ PROTOCOLO
 
 “ANEXO II (ESTABELECIMENTO DE MINAS GERAIS)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>YARA BRASIL FERTILIZANTES S/A</p> </td> <td> <p>92.660.604/0154-57</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>YARA BRASIL FERTILIZANTES S/A</p> </td> <td> <p>92.660.604/0119-74</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 7 | YARA BRASIL FERTILIZANTES S/A | 92.660.604/0154-57 |
+| 8 | YARA BRASIL FERTILIZANTES S/A | 92.660.604/0119-74 |
 
 ”.
 

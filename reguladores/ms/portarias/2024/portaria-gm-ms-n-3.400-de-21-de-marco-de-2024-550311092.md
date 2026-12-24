@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO PARCELA ÚNICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410480</p></td>      <td rowspan="1" colspan="1"><p>CASCAVEL</p></td>      <td rowspan="1" colspan="1"><p>LABCELL</p></td>      <td rowspan="1" colspan="1"><p>2470942</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>194429</p></td>      <td rowspan="1" colspan="1"><p>32.02 - LABORATORIO DE EXAMES CITOPATOLOGICOS DO COLO DO UTERO - TIPO I</p></td>      <td rowspan="1" colspan="1"><p>R$ 69.640,71</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | INCENTIVO FINANCEIRO PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410480 | CASCAVEL | LABCELL | 2470942 | ESTADUAL | 194429 | 32.02 - LABORATORIO DE EXAMES CITOPATOLOGICOS DO COLO DO UTERO - TIPO I | R$ 69.640,71 |

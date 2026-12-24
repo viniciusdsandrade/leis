@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68766/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68766/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68766"
-sha256_texto: "163ef88988cd778e3647cfb8019182c0f581398c148fd3a28db0b98701b3d694"
+sha256_texto: "af0e36af7098be10ceacd75ccc99efb1886bb8e02850314b61a3fd5c0103917b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cofis nº 73, de 21 de outubro de 2015
@@ -25,7 +25,20 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 Art. 1~~º~~ Fica o estabelecimento da empresa JT Internacional do Brasil Ltda, CNPJ 03.922.088/0001-97, autorizado a importar cigarros de acordo com as especificações descritas abaixo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>1)  			País de Origem</p>  		</td>  		<td colspan="2">  			<p>Alemanha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2)  			Marca Comercial</p>  		</td>  		<td>  			<p>3)  			Preço de Venda a Varejo</p>  		</td>  		<td>  			<p>4)  			Quantidade autorizada de vintenas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.1)  			Winston Classic</p>  		</td>  		<td>  			<p>3.1)  			R$ 5,00 / vintena</p>  		</td>  		<td>  			<p>4.1)  			100.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.2)  			Winston Blue</p>  		</td>  		<td>  			<p>3.2)  			R$ 5,00 / vintena</p>  		</td>  		<td>  			<p>4.2)  			160.500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.3)  			Camel Option</p>  		</td>  		<td>  			<p>3.3)  			R$ 6,75 / vintena</p>  		</td>  		<td>  			<p>4.3)  			111.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.4)  			Camel Double</p>  		</td>  		<td>  			<p>3.4)  			R$ 6,75 / vintena</p>  		</td>  		<td>  			<p>4.4)  			68.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.5)  			Camel Blue</p>  		</td>  		<td>  			<p>3.5)  			R$ 6,75 / vintena</p>  		</td>  		<td>  			<p>4.5)  			390.500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.6)  			Camel Filters</p>  		</td>  		<td>  			<p>3.6)  			R$ 6,75 / vintena</p>  		</td>  		<td>  			<p>4.6)  			362.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5)  			Cigarro</p>  		</td>  		<td colspan="2">  			<p>King  			Size 84 mm</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6)  			Embalagem</p>  		</td>  		<td colspan="2">  			<p>Rígida  			(Box)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7)  			Valor Taxa art. 13 Lei n<del>º </del>12.995/2014 –  			Cor dos Selos de Controle</p>  		</td>  		<td colspan="2">  			<p>R$  			0,01 / vintena – Selo Vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8)  			Unidade da RFB para recebimento dos selos de controle</p>  		</td>  		<td colspan="2">  			<p>Delegacia  			da Receita Federal do Brasil Rio de Janeiro I</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>1) País de Origem</td><td colspan="2">Alemanha</td></tr>
+<tr><td>2) Marca Comercial</td><td>3) Preço de Venda a Varejo</td><td>4) Quantidade autorizada de vintenas</td></tr>
+<tr><td>2.1) Winston Classic</td><td>3.1) R$ 5,00 / vintena</td><td>4.1) 100.000</td></tr>
+<tr><td>2.2) Winston Blue</td><td>3.2) R$ 5,00 / vintena</td><td>4.2) 160.500</td></tr>
+<tr><td>2.3) Camel Option</td><td>3.3) R$ 6,75 / vintena</td><td>4.3) 111.000</td></tr>
+<tr><td>2.4) Camel Double</td><td>3.4) R$ 6,75 / vintena</td><td>4.4) 68.000</td></tr>
+<tr><td>2.5) Camel Blue</td><td>3.5) R$ 6,75 / vintena</td><td>4.5) 390.500</td></tr>
+<tr><td>2.6) Camel Filters</td><td>3.6) R$ 6,75 / vintena</td><td>4.6) 362.000</td></tr>
+<tr><td>5) Cigarro</td><td colspan="2">King Size 84 mm</td></tr>
+<tr><td>6) Embalagem</td><td colspan="2">Rígida (Box)</td></tr>
+<tr><td>7) Valor Taxa art. 13 Lei n<del>º</del> 12.995/2014 – Cor dos Selos de Controle</td><td colspan="2">R$ 0,01 / vintena – Selo Vermelho</td></tr>
+<tr><td>8) Unidade da RFB para recebimento dos selos de controle</td><td colspan="2">Delegacia da Receita Federal do Brasil Rio de Janeiro I</td></tr>
+</table>
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

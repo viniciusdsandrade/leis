@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR</p></td>      <td rowspan="1" colspan="1"><p>COMPETÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420910</p></td>      <td rowspan="1" colspan="1"><p>JOINVILLE</p></td>      <td rowspan="1" colspan="1"><p>2436469</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL SÃO JOSÉ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS Nº 936,DE 10/05/2021</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | PORTARIA DE AUTORIZAÇÃO | Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR | COMPETÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420910 | JOINVILLE | 2436469 | HOSPITAL MUNICIPAL SÃO JOSÉ | MUNICIPAL | PORTARIA GM/MS Nº 936,DE 10/05/2021 | 16 | AGOSTO |

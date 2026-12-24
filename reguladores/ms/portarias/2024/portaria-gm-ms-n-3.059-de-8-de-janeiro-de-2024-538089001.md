@@ -47,6 +47,8 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO CUSTEIO</p><p>(ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>MANOEL URBANO</p></td>      <td rowspan="1" colspan="1"><p>120034</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>171099</p></td>      <td rowspan="1" colspan="1"><p>9698000</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS E EMERGÊNCIAS</p><p>SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS.</p></td>      <td rowspan="1" colspan="1"><p>178.342,32</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | DESCRIÇÃO | Nº PROPOSTA SAIPS | CNES | GESTÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR DO CUSTEIO<br>(ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | MANOEL URBANO | 120034 | USB | 171099 | 9698000 | ESTADUAL | SIM | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS E EMERGÊNCIAS<br>SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS. | 178.342,32 |
 
 Republicada, por ter saído no Diário Oficial da União nº 6, de 9 de janeiro de 2024, Seção 1, página 150, com incorreção no original.

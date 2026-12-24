@@ -333,4 +333,28 @@ Presidente do Conselho
 
 APLICAÇÃO DE SANÇÕES ADMINISTRATIVAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DO NOTIFICADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>EMPRESA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PREPOSTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO COMPLETO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>INSTRUMENTO DE CONTRATAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO ADMINISTRATIVO Nº: ........../ ..........</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Abaixo, assinalar de qual instrumento de contratação a ocorrência se trata:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) ATA DE REGISTRO DE PREÇOS Nº ........../ ..........</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) CONTRATO Nº........../ ..........</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) LICITAÇÃO Nº ........../ ..........</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VENCIMENTO: ........../........../ ..........</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>GARANTIA CONTRATUAL: ( ) Sim ( ) Não</p><p>TIPO DE GARANTIA: ( ) Caução ( ) Seguro Garantia ( ) Fiança Bancária</p><p>ITEM(S):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FATOS</p></td>      <td rowspan="1" colspan="1"><p>REFERÊNCIA CONTRATUAL/EDITALÍCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>MOTIVAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PENALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PARA SANÇÕES PREVISTAS NOS INCISOS III E IV DO CAPUT DO ART. 3º DA PORTARIA n° 03/2024 REQUERERÁ A INSTAURAÇÃO DE PROCESSO DE RESPONSABILIZAÇÃO, A SER CONDUZIDO POR COMISSÃO, NOS TERMOS DO ART. 158 DA LEI Nº 14.133/2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>São Paulo, ..... de ............................... de 20.....</p><p>______________________________________</p><p>&lt;Nome&gt;</p><p>&lt;Cargo&gt;</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DO NOTIFICADO</td></tr>
+<tr><td colspan="2">EMPRESA:</td></tr>
+<tr><td colspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">PREPOSTO:</td></tr>
+<tr><td colspan="2">ENDEREÇO COMPLETO:</td></tr>
+<tr><td colspan="2">E-MAIL:</td></tr>
+<tr><td colspan="2">INSTRUMENTO DE CONTRATAÇÃO</td></tr>
+<tr><td colspan="2">PROCESSO ADMINISTRATIVO Nº: ........../ ..........</td></tr>
+<tr><td colspan="2">Abaixo, assinalar de qual instrumento de contratação a ocorrência se trata:</td></tr>
+<tr><td colspan="2">( ) ATA DE REGISTRO DE PREÇOS Nº ........../ ..........</td></tr>
+<tr><td colspan="2">( ) CONTRATO Nº........../ ..........</td></tr>
+<tr><td colspan="2">( ) LICITAÇÃO Nº ........../ ..........</td></tr>
+<tr><td colspan="2">VENCIMENTO: ........../........../ ..........</td></tr>
+<tr><td colspan="2">GARANTIA CONTRATUAL: ( ) Sim ( ) Não<br>TIPO DE GARANTIA: ( ) Caução ( ) Seguro Garantia ( ) Fiança Bancária<br>ITEM(S):</td></tr>
+<tr><td>FATOS</td><td>REFERÊNCIA CONTRATUAL/EDITALÍCIA</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">MOTIVAÇÃO</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">PENALIDADE</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">PARA SANÇÕES PREVISTAS NOS INCISOS III E IV DO CAPUT DO ART. 3º DA PORTARIA n° 03/2024 REQUERERÁ A INSTAURAÇÃO DE PROCESSO DE RESPONSABILIZAÇÃO, A SER CONDUZIDO POR COMISSÃO, NOS TERMOS DO ART. 158 DA LEI Nº 14.133/2021.</td></tr>
+<tr><td colspan="2">São Paulo, ..... de ............................... de 20.....<br>______________________________________<br>&lt;Nome&gt;<br>&lt;Cargo&gt;</td></tr>
+</table>

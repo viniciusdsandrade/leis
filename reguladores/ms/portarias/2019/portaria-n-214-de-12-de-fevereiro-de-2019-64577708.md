@@ -35,11 +35,15 @@ Considerando a avaliação técnica realizada pela Coordenação Geral de Saúde
 
 **Art. 1°** Fica desabilitado o Centro de Reabilitação Auditiva, Ambulatório Amélio Marques, na Alta Complexidade, descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>MG</p></td><td><p>Uberlândia</p></td><td><p>Ambulatório Amélio Marques</p></td><td><p>2146339</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| MG | Uberlândia | Ambulatório Amélio Marques | 2146339 | Municipal | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
 
 **Art. 2°** Fica habilitado o Hospital das Clinicas de Uberlândia como Centro de Reabilitação Auditiva na Alta Complexidade, para realizar serviço de reabilitação previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>MG</p></td><td><p>Uberlândia</p></td><td><p>Hospital de Clinicas de Uberlândia</p></td><td><p>146355</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| MG | Uberlândia | Hospital de Clinicas de Uberlândia | 146355 | Municipal | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
 
 **Art. 3°** O estabelecimento habilitado será monitorado e caso apresente irregularidades na prestação dos serviços, será advertido, ficando a cargo da Coordenação Geral de Saúde da Pessoa com Deficiência/CGSPD/DAPES/SAS/MS, a análise sobre a continuidade ou não da habilitação.
 

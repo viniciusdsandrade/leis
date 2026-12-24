@@ -29,7 +29,9 @@ CONSIDERANDO que as empresas abaixo relacionadas receberam manifestação favor�
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>15</p></td><td><p>EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A.</p><p>CNPJ: 56.035.876/0001-28 IE: 645.101.283.117</p><p>END: Av. Deputado Benedito Matarazzo, 7981 Vila Betania</p><p>São José dos Campos - SP, CEP: 12.245-615</p></td></tr><tr><td><p>16</p></td><td><p>EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A.</p><p>CNPJ: 56.035.876/0003-90 IE: 645.526.708.115</p><p>END: Rua Lagoa Santa, 420 - Chácaras Reunidas,</p><p>São José dos Campos - SP, CEP: 70.630-901</p></td></tr></table>
+| 15 | EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A.<br>CNPJ: 56.035.876/0001-28 IE: 645.101.283.117<br>END: Av. Deputado Benedito Matarazzo, 7981 Vila Betania<br>São José dos Campos - SP, CEP: 12.245-615 |
+| --- | --- |
+| 16 | EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A.<br>CNPJ: 56.035.876/0003-90 IE: 645.526.708.115<br>END: Rua Lagoa Santa, 420 - Chácaras Reunidas,<br>São José dos Campos - SP, CEP: 70.630-901 |
 
 **Art.2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

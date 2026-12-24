@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Par�
 
 **Art. 1º** O campo referente ao Estado do Pará fica acrescido, com o item 1, ao Anexo Único do Ato COTEPE/ICMS nº 3, de 13 de janeiro de 2022, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada:PARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>39.796.014/0001-07</p></td>      <td rowspan="1" colspan="1"><p>OLEOPLAN PARÁ INDÚSTRIA DE BIOCOMBUSTÍVEL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>19.10.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada:PARÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>PA</td><td>39.796.014/0001-07</td><td>OLEOPLAN PARÁ INDÚSTRIA DE BIOCOMBUSTÍVEL LTDA.</td><td>19.10.2022</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

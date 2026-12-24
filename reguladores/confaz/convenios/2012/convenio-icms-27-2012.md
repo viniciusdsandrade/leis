@@ -37,7 +37,9 @@ CLÁUSULA PRIMEIRA DO CONVÊNIO ICMS 52/91
 
 MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>13.7</p> </td> <td> <p>Outros fornos industriais.</p> </td> <td> <p>8417.80.90</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 13.7 | Outros fornos industriais. | 8417.80.90 |
 
 .”.
 

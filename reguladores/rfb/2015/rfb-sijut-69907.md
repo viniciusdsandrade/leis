@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69907/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69907/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69907"
-sha256_texto: "82ad86e4a871b97bfa8f6abfc6c02c87fefa6aea91e61bd60c38dbc9a2a063cd"
+sha256_texto: "53288fdc15336f737f0ced87f1c2c29cf8870f25fa29cd47b518f7dabd35ebe4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 135, de 25 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>Nome  				Empresarial: Algar Celular S/A</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				05.835.916/0001-85</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nome  				do Projeto: Projeto Ger4ção LTE - Uberlândia</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de Autorização do Projeto: Portaria nº  				2.043, de 13 de maio de 2015, do Departamento de Indústria,  				Ciência e Tecnologia do Ministério das Comunicações,  				publicada no DOU de 14 de maio de 2015, seção 1,  				pág. 65.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				Estimado do Projeto: 02/01/2015 a 30/12/2016.</p>  			</td>  		</tr>  	</table>
+Nome Empresarial: Algar Celular S/A
+
+CNPJ: 05.835.916/0001-85
+
+Nome do Projeto: Projeto Ger4ção LTE - Uberlândia
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 2.043, de 13 de maio de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 14 de maio de 2015, seção 1, pág. 65.
+
+Prazo Estimado do Projeto: 02/01/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

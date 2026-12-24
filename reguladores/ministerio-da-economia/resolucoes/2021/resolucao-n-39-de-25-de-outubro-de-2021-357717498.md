@@ -31,7 +31,9 @@ Autorizar, em substituição à Resolução COFIEX nº 07/0138, de 18 de dezembr
 
 4\. Entidade Financiadora: Banco Interamericano de Desenvolvimento - BID e New Development Bank - NDB
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>5. Valor do Empréstimo:até USD 110.000.000,00 - Banco Interamericano de Desenvolvimento - BID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até USD 90.000.000,00 - New Development Bank - NDB</p></td>     </tr>    </tbody>   </table>
+5. Valor do Empréstimo:até USD 110.000.000,00 - Banco Interamericano de Desenvolvimento - BID
+
+até USD 90.000.000,00 - New Development Bank - NDB
 
 Ressalvas:
 

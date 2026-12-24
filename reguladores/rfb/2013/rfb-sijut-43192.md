@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43192/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43192/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43192"
-sha256_texto: "b440545440922a6a1fd087112de9ccff23e37c0812800bc0da4aca3e59cac2a7"
+sha256_texto: "d5e7fdb3c4f661dc4340ab2fe82adddfe26b262dd5bd96cd2986c5184d183277"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 15, de 21 de junho de 2013
@@ -25,7 +25,11 @@ O INSPETOR - CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das at
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/Nº REGISTRO: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>FLÁVIO BORGES DA COSTA </p>    </td>    <td>    <p>030.040.716-57 </p>    </td>    <td>    <p>13603.721918/2013-71 </p>    </td>   </tr>   <tr>    <td>    <p>MAICON JHONN SOUSA DE OLIVEIRA</p>    </td>    <td>    <p>102.277.956-79 </p>    </td>    <td>    <p>10630.720201/2013-97 </p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO ALMEIDA DE SOUZA </p>    </td>    <td>    <p>116.370.506-31 </p>    </td>    <td>    <p>13609.721231/2013-86 </p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | Nº PROCESSO: |
+| --- | --- | --- |
+| FLÁVIO BORGES DA COSTA | 030.040.716-57 | 13603.721918/2013-71 |
+| MAICON JHONN SOUSA DE OLIVEIRA | 102.277.956-79 | 10630.720201/2013-97 |
+| RODRIGO ALMEIDA DE SOUZA | 116.370.506-31 | 13609.721231/2013-86 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CADADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

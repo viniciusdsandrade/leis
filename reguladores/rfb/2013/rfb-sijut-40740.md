@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40740/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40740/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40740"
-sha256_texto: "3360bba3db55212dc75e3db1e9b60c911b32c43f942b20df8eef98fc7ba7bdd1"
+sha256_texto: "237ef6a7fa4417ba36e2f081ade40011a17d3321ffa6dced2ea864ad8d193647"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 41, de 2 de abril de 2013
@@ -37,4 +37,10 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO    (letra/ nº recibo)</p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32</p>    </td>    <td>    <p>BUTIÁ BOMME</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90-00</p>    </td>    <td>    <p>D</p>    </td>    <td>    <p>05681437739913</p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32</p>    </td>    <td>    <p>BUTIÁ MOECANA</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2206.00.90-EX01</p>    </td>    <td>    <p>H</p>    </td>    <td>    <p>05681651739915</p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32</p>    </td>    <td>    <p>AÇAÍ BOMME</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90-00</p>    </td>    <td>    <p>D</p>    </td>    <td>    <p>05681769739916</p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32</p>    </td>    <td>    <p>AÇAÍ BOMME</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2206.00.90-00</p>    </td>    <td>    <p>D</p>    </td>    <td>    <p>05681876739917</p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>09.067.962/0001-32</td><td>BUTIÁ BOMME</td><td>De 671ml até 1000ml</td><td>2206.00.90-00</td><td>D</td><td>05681437739913</td></tr>
+<tr><td>09.067.962/0001-32</td><td>BUTIÁ MOECANA</td><td>Acima de 1000ml</td><td>2206.00.90-EX01</td><td>H</td><td>05681651739915</td></tr>
+<tr><td>09.067.962/0001-32</td><td>AÇAÍ BOMME</td><td>De 671ml até 1000ml</td><td>2206.00.90-00</td><td>D</td><td>05681769739916</td></tr>
+<tr><td>09.067.962/0001-32</td><td>AÇAÍ BOMME</td><td>Acima de 1000ml</td><td>2206.00.90-00</td><td>D</td><td>05681876739917</td></tr>
+</table>

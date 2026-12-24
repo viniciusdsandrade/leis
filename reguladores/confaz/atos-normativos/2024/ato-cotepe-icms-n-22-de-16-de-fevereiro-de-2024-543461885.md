@@ -29,7 +29,13 @@ I - os itens 45 e 46 ao campo referente ao Estado do Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>30.334.288/0001-00</p></td>      <td rowspan="1" colspan="1"><p>82.413.529</p></td>      <td rowspan="1" colspan="1"><p>M B INDUSTRIA MECANICA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>33.220.880/0001-60</p></td>      <td rowspan="1" colspan="1"><p>83.321.195</p></td>      <td rowspan="1" colspan="1"><p>EBSE ENGENHARIA DE SOLUÇÕES SA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>45</td><td>RJ</td><td>30.334.288/0001-00</td><td>82.413.529</td><td>M B INDUSTRIA MECANICA LTDA</td></tr>
+<tr><td>46</td><td>RJ</td><td>33.220.880/0001-60</td><td>83.321.195</td><td>EBSE ENGENHARIA DE SOLUÇÕES SA.</td></tr>
+</table>
 
 ";
 
@@ -37,7 +43,15 @@ II - os itens 19 a 22 ao campo referente ao Estado de São Paulo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>19.293.040/0001-05</p></td>      <td rowspan="1" colspan="1"><p>119.636.676.117</p></td>      <td rowspan="1" colspan="1"><p>SELTEN PARTICIPACOES S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>60.894.730/0063-08</p></td>      <td rowspan="1" colspan="1"><p>283.121.985.115</p></td>      <td rowspan="1" colspan="1"><p>USINAS SIDERURGICAS DE MINAS GERAIS S/A - USIMINAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>60.894.730/0040-11</p></td>      <td rowspan="1" colspan="1"><p>113.646.119.116</p></td>      <td rowspan="1" colspan="1"><p>USINAS SIDERURGICAS DE MINAS GERAIS S/A - USIMINAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>60.894.730/0037-16</p></td>      <td rowspan="1" colspan="1"><p>688.147.267.114</p></td>      <td rowspan="1" colspan="1"><p>USINAS SIDERURGICAS DE MINAS GERAIS S/A - USIMINAS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>19</td><td>SP</td><td>19.293.040/0001-05</td><td>119.636.676.117</td><td>SELTEN PARTICIPACOES S.A.</td></tr>
+<tr><td>20</td><td>SP</td><td>60.894.730/0063-08</td><td>283.121.985.115</td><td>USINAS SIDERURGICAS DE MINAS GERAIS S/A - USIMINAS</td></tr>
+<tr><td>21</td><td>SP</td><td>60.894.730/0040-11</td><td>113.646.119.116</td><td>USINAS SIDERURGICAS DE MINAS GERAIS S/A - USIMINAS</td></tr>
+<tr><td>22</td><td>SP</td><td>60.894.730/0037-16</td><td>688.147.267.114</td><td>USINAS SIDERURGICAS DE MINAS GERAIS S/A - USIMINAS</td></tr>
+</table>
 
 ".
 

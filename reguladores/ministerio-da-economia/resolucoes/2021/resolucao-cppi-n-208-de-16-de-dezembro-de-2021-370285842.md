@@ -45,4 +45,8 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 Cronograma
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de Publicação do Edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa do Leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAR03</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIG71</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TGSFS</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2022</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de Publicação do Edital | Estimativa do Leilão |
+| --- | --- | --- |
+| PAR03 | 3º trimestre de 2022 | 4º trimestre de 2022 |
+| RIG71 | 1º trimestre de 2022 | 2º trimestre de 2022 |
+| TGSFS | 1º trimestre de 2022 | 2º trimestre de 2022 |

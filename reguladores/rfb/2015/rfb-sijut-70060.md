@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70060/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70060/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70060"
-sha256_texto: "1e394e15aa27b6a5074e58ae672ebcfcf9604a9ec439f12533926505d49ee73a"
+sha256_texto: "9a63b6075f05ebb3b91ea69f0ec05389917342e6a8d3fdad1e7a459fe2a045b2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 74, de 3 de dezembro de 2015
@@ -37,7 +37,13 @@ Art. 2~~º~~ O presente Ato Declaratório autoriza o estabelecimento supracitado
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tbody>  			<tr>  				<td>  					<p>Produto</p>  				</td>  				<td>  					<p>Marca  					Comercial</p>  				</td>  				<td>  					<p>Capacidade  					do recipiente   					</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>Cachaça</p>  				</td>  				<td>  					<p>Caraguatai</p>  				</td>  				<td>  					<p>300  					ml   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Cachaça  					  					</p>  				</td>  				<td>  					<p>Caraguatai</p>  				</td>  				<td>  					<p>500  					ml</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Cachaça  					  					</p>  				</td>  				<td>  					<p>Caraguatai</p>  				</td>  				<td>  					<p>670  					ml</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Cachaça  					  					</p>  				</td>  				<td>  					<p>Chapada  					Diamantina   					</p>  				</td>  				<td>  					<p>300  					ml</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Cachaça  					  					</p>  				</td>  				<td>  					<p>Chapada  					Diamantina   					</p>  				</td>  				<td>  					<p>670  					ml   					</p>  				</td>  			</tr>  		</tbody>  	</table>
+| Produto | Marca Comercial | Capacidade do recipiente |
+| --- | --- | --- |
+| Cachaça | Caraguatai | 300 ml |
+| Cachaça | Caraguatai | 500 ml |
+| Cachaça | Caraguatai | 670 ml |
+| Cachaça | Chapada Diamantina | 300 ml |
+| Cachaça | Chapada Diamantina | 670 ml |
 
 Art. 3~~º~~ O estabelecimento fica obrigado a comunicar a esta Delegacia as alterações verificadas nos elementos constantes do art. 4~~º~~ da IN RFB n~~º~~ 1432, de 2013, conforme dispõe o art. 9~~º~~ da referida Instrução Normativa.
 

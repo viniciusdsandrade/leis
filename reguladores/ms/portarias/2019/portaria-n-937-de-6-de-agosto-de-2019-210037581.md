@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Estado do Rio Grande do Sul na Pr
 
 **Art. 1º** Fica reabilitado o estabelecimento, descrito a seguir, como Centro de Assistência de Alta Complexidade em Oncologia - CACON, com Serviço de Oncologia Pediátrica:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>IRMANDADE DA SANTA CASA DE MISERICORDIA DE PORTO ALEGRE</p></td><td><p>2237253</p></td><td><p>MUNICIPAL</p></td><td><p>63.233</p></td><td><p>17.13 - CACON COM SERVIÇO DE ONCOLOGIA PEDIÁTRICA</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 431490 | RS | PORTO ALEGRE | IRMANDADE DA SANTA CASA DE MISERICORDIA DE PORTO ALEGRE | 2237253 | MUNICIPAL | 63.233 | 17.13 - CACON COM SERVIÇO DE ONCOLOGIA PEDIÁTRICA |
 
 **Parágrafo único.** O recurso financeiro previsto para essa habilitação já está alocado ao teto de média e alta complexidade do gestor municipal.
 

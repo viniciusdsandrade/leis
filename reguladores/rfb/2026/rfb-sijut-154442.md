@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154442
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154442/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154442"
-sha256_texto: "4d84ac461475a36ea01b343753e79ead4830b1573885119ba7e1e8276c3275a6"
+sha256_texto: "9f01b022b7138d02a886878363e88b678b2a49585417b01393a8d0b3ae774f01"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 118, de 4 de novembro de 2026
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA/MG, no 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICAS    DO PRODUTO</p>    </td>    <td>    <p>QUANTIDADE</p>    </td>   </tr>   <tr>    <td>    <p>JIM BEAM    WHITE 1L</p>    </td>    <td>    <p>9.717    caixas com 12 garrafas de 1000 ml de uísque, de graduação alcoólica de 40%.</p>    </td>    <td>    <p>116.604</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICAS DO PRODUTO | QUANTIDADE |
+| --- | --- | --- |
+| JIM BEAM WHITE 1L | 9.717 caixas com 12 garrafas de 1000 ml de uísque, de graduação alcoólica de 40%. | 116.604 |
 
 **Parágrafo único.** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, principalmente a de efetuar o pagamento dos selos e retirá-los na unidade da RFB de seu domicílio fiscal no prazo de 15 (quinze dias) a contar da data de publicação deste ADE, sob pena de ficar sem efeito a autorização para a importação.
 

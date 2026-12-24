@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43140/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43140/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43140"
-sha256_texto: "beec1a41a0f5af3ed4ce59832281dee6d166547c6dbcdc888d0ed125af8a7482"
+sha256_texto: "df83f847b35eec61a2e86fab1215bf1e2c0ce69ae619d9f3ca283b767d183400"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 14, de 13 de junho de 2013
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Santo Ângelo, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>JULIANA PEDROSO LOUZADA </p>    </td>    <td>    <p>011.915.080-80 </p>    </td>   </tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| JULIANA PEDROSO LOUZADA | 011.915.080-80 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

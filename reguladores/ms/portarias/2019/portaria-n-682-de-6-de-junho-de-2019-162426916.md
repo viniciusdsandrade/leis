@@ -35,7 +35,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 17 PR 04</p></td></tr><tr><td><p>II - denominação: Instituto Policlínica de Pato Branco</p></td></tr><tr><td><p>III - CNPJ: 12.651.010/0001-76</p></td></tr><tr><td><p>IV - CNES: 0017868</p></td></tr><tr><td><p>V - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250</p></td></tr></table>
+I - Nº do SNT: 2 12 17 PR 04
+
+II - denominação: Instituto Policlínica de Pato Branco
+
+III - CNPJ: 12.651.010/0001-76
+
+IV - CNES: 0017868
+
+V - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 17 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Edir Soccol Júnior, ortopedista e traumatologista, CRM 20903.</p></td></tr></table>
+I - Nº do SNT: 1 12 17 PR 03
+
+II - responsável técnico: Edir Soccol Júnior, ortopedista e traumatologista, CRM 20903.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

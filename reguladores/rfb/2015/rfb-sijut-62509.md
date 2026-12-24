@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62509/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62509/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62509"
-sha256_texto: "21bcf2c18b7c41ef1d8ee56822820225af042398add9bdedd7967052d65e56aa"
+sha256_texto: "84dd21b9944170903fdab7821dfd0758a35163def9ae633fd42f2cecb0c43917"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CGE nº 43, de 25 de março de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE (MS), tendo em vista a c
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal – Refis, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos relativamente às parcelas do Refis, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 1º de abril de 2015, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24.624.686/0001-50</p>  		</td>  		<td>  			<p>RONALDO  			TREVISAN</p>  		</td>  		<td>  			<p>14116.000001/2015-56</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>33.170.887/0001-15</p>  		</td>  		<td>  			<p>AUTO  			ELÉTRICA MM LTDA-ME</p>  		</td>  		<td>  			<p>14116.000002/2015-09</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 24.624.686/0001-50 | RONALDO TREVISAN | 14116.000001/2015-56 |
+| 33.170.887/0001-15 | AUTO ELÉTRICA MM LTDA-ME | 14116.000002/2015-09 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

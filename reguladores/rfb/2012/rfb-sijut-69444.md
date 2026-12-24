@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69444/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69444/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69444"
-sha256_texto: "5ddfb02fc9c1dd5db941c6612832b96439f64edf838611b663f8802e8f1ffb3e"
+sha256_texto: "d905a3e2779183c505b4b053aa8a32a955aef5f81fdc17726d2841fa6181a732"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 350, de 10 de outubro de 2012
@@ -27,7 +27,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>54.621.008/0001-02  			  			</p>  		</td>  		<td>  			<p>INDIANÓPOLIS  			DISTRIBUIDORA DE VEÍCULOS E PECAS LTDA – ME   			</p>  		</td>  		<td>  			<p>19839-003.941/2009-17  			  			</p>  		</td>  		<td>  			<p>01/09/2011  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 54.621.008/0001-02 | INDIANÓPOLIS DISTRIBUIDORA DE VEÍCULOS E PECAS LTDA – ME | 19839-003.941/2009-17 | 01/09/2011 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

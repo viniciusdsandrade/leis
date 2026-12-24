@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ASSUNTO</p></td><td><p>CNPJ</p></td><td><p>EMPRESA</p></td><td><p>PROCESSO</p></td><td><p>EXPEDIENTE</p></td><td><p>NOME COMERCIAL</p></td></tr><tr><td><p>8017 - IVD - Registro de produtos importados em família</p></td><td><p>19933144000129</p></td><td><p>QR Consulting, Importação e Distribuição de Produtos Médicos Ltda</p></td><td><p>25351189190202006</p></td><td><p>0805264206</p></td><td><p>Teste Rápido em Cassete 2019-nCoV IgG/IgM (sangue total/soro/plasma)</p></td></tr></table>
+| ASSUNTO | CNPJ | EMPRESA | PROCESSO | EXPEDIENTE | NOME COMERCIAL |
+| --- | --- | --- | --- | --- | --- |
+| 8017 - IVD - Registro de produtos importados em família | 19933144000129 | QR Consulting, Importação e Distribuição de Produtos Médicos Ltda | 25351189190202006 | 0805264206 | Teste Rápido em Cassete 2019-nCoV IgG/IgM (sangue total/soro/plasma) |

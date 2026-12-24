@@ -65,12 +65,23 @@ VICTOR GODOY VEIGA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ato Regulatório</strong></p><p><strong>(Presencial e EaD)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de protocolo do pedido no Sistema e-MEC</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento</p></td>      <td rowspan="1" colspan="1"><p>De 1º de<strong>abril</strong>de 2022</p><p>a 31 de<strong>dezembro</strong>de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recredenciamento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De 1º de<strong>abril</strong>de 2022</p><p>a 31 de<strong>dezembro</strong>de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização de cursos</p></td>      <td rowspan="1" colspan="1"><p>De 1º de<strong>abril</strong>de 2022</p><p>a 31 de<strong>dezembro</strong>de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credenciamento como Centro Universitário;</p><p>Credenciamento de<em>Campus</em>fora de sede;</p><p>Autorização* Vinculada a Credenciamento de<em>Campus</em>Fora de Sede; e</p><p>Credenciamento Escola de Governo</p></td>      <td rowspan="1" colspan="1"><p></p><p>De 1º de<strong>abril</strong>de 2022</p><p>a 31 de<strong>dezembro</strong>de 2022</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credenciamento de IES e Autorização* de curso em processo vinculado</p></td>      <td rowspan="1" colspan="1"><p>De 1º de<strong>abril</strong>de 2022</p><p>a 31 de<strong>dezembro</strong>de 2022</p></td>     </tr>    </tbody>   </table>
+| **Ato Regulatório**<br>**(Presencial e EaD)** | **Período de protocolo do pedido no Sistema e-MEC** |
+| --- | --- |
+| Reconhecimento | De 1º de**abril**de 2022<br>a 31 de**dezembro**de 2022 |
+| Recredenciamento |  |
+|  | De 1º de**abril**de 2022<br>a 31 de**dezembro**de 2022 |
+| Autorização de cursos | De 1º de**abril**de 2022<br>a 31 de**dezembro**de 2022 |
+| Credenciamento como Centro Universitário;<br>Credenciamento de*Campus*fora de sede;<br>Autorização\* Vinculada a Credenciamento de*Campus*Fora de Sede; e<br>Credenciamento Escola de Governo | De 1º de**abril**de 2022<br>a 31 de**dezembro**de 2022 |
+| Credenciamento de IES e Autorização\* de curso em processo vinculado | De 1º de**abril**de 2022<br>a 31 de**dezembro**de 2022 |
 
 \* As autorizações de curso vinculadas aos processos de credenciamento aguardarão a conclusão destes para que possam ser finalizadas.
 
 ## ANEXO II — ADITAMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ato Regulatório</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de protocolo do pedido no Sistema e-MEC</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extinção voluntária de cursos por IES sem autonomia;</p><p>Alteração de denominação de curso*;</p><p>Alteração de denominação de IES;</p><p>Mudança de local de oferta de curso (presencial);</p><p>Unificação de mantidas; e</p><p>Transferência de Mantença</p></td>      <td rowspan="1" colspan="1"><p>Protocolo aberto o ano todo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descredenciamento Voluntário de Instituições*</p></td>      <td rowspan="1" colspan="1"><p>Protocolo aberto o ano todo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aumento de vagas</p></td>      <td rowspan="1" colspan="1"><p>De 1º de<strong>abril</strong>de 2022</p><p>a 31 de<strong>dezembro</strong>de 2022</p></td>     </tr>    </tbody>   </table>
+| **Ato Regulatório** | **Período de protocolo do pedido no Sistema e-MEC** |
+| --- | --- |
+| Extinção voluntária de cursos por IES sem autonomia;<br>Alteração de denominação de curso\*;<br>Alteração de denominação de IES;<br>Mudança de local de oferta de curso (presencial);<br>Unificação de mantidas; e<br>Transferência de Mantença | Protocolo aberto o ano todo |
+| Descredenciamento Voluntário de Instituições\* | Protocolo aberto o ano todo |
+| Aumento de vagas | De 1º de**abril**de 2022<br>a 31 de**dezembro**de 2022 |
 
 \* Inexistente a funcionalidade no Sistema e-MEC: os pedidos deverão ser protocolados por meio de ofício remetido à Secretaria de Regulação e Supervisão da Educação Superior - SERES.

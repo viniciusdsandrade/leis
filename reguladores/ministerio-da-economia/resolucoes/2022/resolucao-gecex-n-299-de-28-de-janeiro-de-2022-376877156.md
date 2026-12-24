@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica excluído do Anexo I da Resolução Gecex nº 285, de 21 de dezembro de 2021, o seguinte Ex-tarifário:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato legal que concedeu o Ex-tarifário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413.91.90</p></td>      <td rowspan="1" colspan="1"><p>020</p></td>      <td rowspan="1" colspan="1"><p>Resolução Gecex nº 285, de 2021</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Ato legal que concedeu o Ex-tarifário |
+| --- | --- | --- |
+| 8413.91.90 | 020 | Resolução Gecex nº 285, de 2021 |
 
 **Art. 2º** Esta Resolução entra em vigor sete dias após a data de sua publicação.
 

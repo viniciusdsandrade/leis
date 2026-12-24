@@ -45,13 +45,41 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 72 16 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente de Senhoras Hospital Sírio Libanês - Hospital Sírio Libanes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.590.410/0001-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 72 16 SP 05
+
+I - denominação: Sociedade Beneficente de Senhoras Hospital Sírio Libanês - Hospital Sírio Libanes
+
+II - CNPJ: 61.590.410/0001-24
+
+III - CNES: 2079127
+
+IV - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde especializada a seguir identificada:
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 20 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: João Seda Neto, cirurgião pediátrico, CRM 82280 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Paulo Chapchap, cirurgião pediátrico, CRM 34774 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcel Albeiro Ruiz Benavides, cirurgião geral, CRM 103433 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Karina Moreira de Oliveira Roda, cirurgiã geral, CRM 133977 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Rodrigo Vincenzi, cirurgião geral, CRM 104586 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Caio Márcio Vieira de Oliveira, cirurgião geral, CRM 195179 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Gilda Porta, pediatra, CRM 20466 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mário Kondo, gastroenterologista, CRM 47175 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Enis Donizetti Silva, anestesiologista, CRM 58650 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Fernando David Goehler, anestesiologista, CRM 66291 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 20 RJ 04
+
+I - responsável técnico: João Seda Neto, cirurgião pediátrico, CRM 82280 - SP;
+
+II - membro: Paulo Chapchap, cirurgião pediátrico, CRM 34774 - SP;
+
+III - membro: Marcel Albeiro Ruiz Benavides, cirurgião geral, CRM 103433 - SP;
+
+IV - membro: Karina Moreira de Oliveira Roda, cirurgiã geral, CRM 133977 - SP;
+
+V - membro: Rodrigo Vincenzi, cirurgião geral, CRM 104586 - SP;
+
+VI - membro: Caio Márcio Vieira de Oliveira, cirurgião geral, CRM 195179 - SP;
+
+VII - membro: Gilda Porta, pediatra, CRM 20466 - SP;
+
+VIII - membro: Mário Kondo, gastroenterologista, CRM 47175 - SP;
+
+IX - membro: Enis Donizetti Silva, anestesiologista, CRM 58650 - SP;
+
+X - membro: Fernando David Goehler, anestesiologista, CRM 66291 - SP.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de quatro anos, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

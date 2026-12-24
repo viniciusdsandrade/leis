@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LM Informática</p> </td> <td> <p> </p> <p>40.251.563/0001-77</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1002017,nome: LM PDV, versão: 3.0, código MD-5:</p> <p>6E2535C13124BC9E2EE8F2FBDA546879 *ELLOPDV</p> </td> </tr><tr><td> <p> </p> <p>Ello Tech Sistemas Ltda</p> </td> <td> <p> </p> <p>18.211.004/0001-84</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0962017,nome: Ello PDV, versão: 3.0, código MD-5:</p> <p>EB2E37C1F456265CBD15DC349A304FF0 *ELLOPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LM Informática | 40.251.563/0001-77 | Laudo de Análise Funcional de PAF-ECF número:POL1002017,nome: LM PDV, versão: 3.0, código MD-5:<br>6E2535C13124BC9E2EE8F2FBDA546879 \*ELLOPDV |
+| Ello Tech Sistemas Ltda | 18.211.004/0001-84 | Laudo de Análise Funcional de PAF-ECF número:POL0962017,nome: Ello PDV, versão: 3.0, código MD-5:<br>EB2E37C1F456265CBD15DC349A304FF0 \*ELLOPDV |
 
 2.Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Dessis Informática Ltda - EPP</p> <p> </p> </td> <td> <p> </p> <p>00.491.237/0001-12</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:TEC0122017,nome: Balcão, versão: 3.7, código MD-5:</p> <p>8feed98fe4fc3a7d76efefe06492ad5e</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dessis Informática Ltda - EPP | 00.491.237/0001-12 | Laudo de Análise Funcional de PAF-ECF número:TEC0122017,nome: Balcão, versão: 3.7, código MD-5:<br>8feed98fe4fc3a7d76efefe06492ad5e |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -41,7 +41,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 MS 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marina Xavier Molina Tabosa, oftalmologista, CRM 6475 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 MS 04
+
+I - responsável técnico: Marina Xavier Molina Tabosa, oftalmologista, CRM 6475 - MS.
 
 **Art. 2º** A autorização concedida por meio desta Portaria - para equipe especializada - terá validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -43,4 +43,62 @@ Diretor-Geral
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>REQUERIMENTO DE AUTORIZAÇÃO DE OFI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1. IDENTIFICAÇÃO DA SOCIEDADE EMPRESÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome Fantasia:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Inscrição estadual:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone: ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço Comercial:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço Eletrônico:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Descrição do Objeto Social (atividade principal e secundária):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DOS REPRESENTANTES LEGAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone: ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone: ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DOS ADMINISTRADORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. HABILITAÇÃO JURÍDICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sociedade Empresária:</p></td>      <td rowspan="1" colspan="1"><p>Sociedade por Ações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato constitutivo registrado na Junta Comercial da respectiva sede, em que figure objeto social compatível com as atividades do OFI, acompanhado de documento comprobatório ou de eleição de seus administradores. (art. 8º, I)</p></td>      <td rowspan="1" colspan="1"><p>Ato constitutivo registrado na Junta Comercial da respectiva sede, em que figure objeto social compatível com as atividades do OFI, acompanhado de documento de eleição de seus administradores e publicação em Diário Oficial. (art. 8º, II)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sim ( ) Não ( )</p></td>      <td rowspan="1" colspan="1"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3. HABILITAÇÃO ECONÔMICO-FINANCEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Certidão negativa de falência e de recuperação judicial ou extrajudicial expedida pelos órgãos competentes, com data não anterior a 60 (sessenta) dias do requerimento de autorização. (art. 9º, I)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Termo de Compromisso de Contratação de Seguros, emitido pelo OFI, de forma a garantir que dispõe ou se compromete a dispor dos seguros exigidos nesta Resolução. (art. 9º, II)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4. HABILITAÇÃO FISCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Certidão de regularidade de débitos relativos às contribuições previdenciárias e certidão negativa de débitos relativos aos tributos federais e à dívida ativa da união. (art. 10, I)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Certidão de regularidade de débitos relativos aos tributos estaduais e à dívida ativa do Estado ou do Distrito Federal. (art. 10, II)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Certidão de regularidade de débitos relativos aos tributos municipais e à dívida ativa do Município. (art. 10, III)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Certidão de regularidade do Fundo de Garantia do Tempo de Serviço - FGTS. (art. 10, IV)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Regularidade de obrigações pecuniárias vencidas e não pagas perante a ANTT. (art. 10, V)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Certidão de regularidade de débitos trabalhistas, expedida pela Justiça do Trabalho. (art. 10, VI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>5. HABILITAÇÃO TÉCNICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Termo de Compromisso de Qualificação Técnica (art. 11)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6. ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade - UF, 00 de mês de 0000.</p><p>_________________________________________ Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">REQUERIMENTO DE AUTORIZAÇÃO DE OFI</td></tr>
+<tr><td colspan="2">1. IDENTIFICAÇÃO DA SOCIEDADE EMPRESÁRIA</td></tr>
+<tr><td colspan="2">Razão Social:</td></tr>
+<tr><td colspan="2">Nome Fantasia:</td></tr>
+<tr><td colspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">Inscrição estadual:</td></tr>
+<tr><td colspan="2">Telefone: ( )</td></tr>
+<tr><td colspan="2">Endereço Comercial:</td></tr>
+<tr><td colspan="2">Endereço Eletrônico:</td></tr>
+<tr><td colspan="2">Descrição do Objeto Social (atividade principal e secundária):</td></tr>
+<tr><td colspan="2">DADOS DOS REPRESENTANTES LEGAIS</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td colspan="2">Telefone: ( )</td></tr>
+<tr><td colspan="2">E-mail:</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td colspan="2">Telefone: ( )</td></tr>
+<tr><td colspan="2">E-mail:</td></tr>
+<tr><td colspan="2">DADOS DOS ADMINISTRADORES</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">CPF:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">CPF:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">CPF:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td colspan="2">2. HABILITAÇÃO JURÍDICA</td></tr>
+<tr><td>Sociedade Empresária:</td><td>Sociedade por Ações:</td></tr>
+<tr><td>Ato constitutivo registrado na Junta Comercial da respectiva sede, em que figure objeto social compatível com as atividades do OFI, acompanhado de documento comprobatório ou de eleição de seus administradores. (art. 8º, I)</td><td>Ato constitutivo registrado na Junta Comercial da respectiva sede, em que figure objeto social compatível com as atividades do OFI, acompanhado de documento de eleição de seus administradores e publicação em Diário Oficial. (art. 8º, II)</td></tr>
+<tr><td>Sim ( ) Não ( )</td><td>Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">3. HABILITAÇÃO ECONÔMICO-FINANCEIRA</td></tr>
+<tr><td colspan="2">Certidão negativa de falência e de recuperação judicial ou extrajudicial expedida pelos órgãos competentes, com data não anterior a 60 (sessenta) dias do requerimento de autorização. (art. 9º, I)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">Termo de Compromisso de Contratação de Seguros, emitido pelo OFI, de forma a garantir que dispõe ou se compromete a dispor dos seguros exigidos nesta Resolução. (art. 9º, II)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">4. HABILITAÇÃO FISCAL</td></tr>
+<tr><td colspan="2">Certidão de regularidade de débitos relativos às contribuições previdenciárias e certidão negativa de débitos relativos aos tributos federais e à dívida ativa da união. (art. 10, I)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">Certidão de regularidade de débitos relativos aos tributos estaduais e à dívida ativa do Estado ou do Distrito Federal. (art. 10, II)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">Certidão de regularidade de débitos relativos aos tributos municipais e à dívida ativa do Município. (art. 10, III)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">Certidão de regularidade do Fundo de Garantia do Tempo de Serviço - FGTS. (art. 10, IV)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">Regularidade de obrigações pecuniárias vencidas e não pagas perante a ANTT. (art. 10, V)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">Certidão de regularidade de débitos trabalhistas, expedida pela Justiça do Trabalho. (art. 10, VI)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">5. HABILITAÇÃO TÉCNICA</td></tr>
+<tr><td colspan="2">Termo de Compromisso de Qualificação Técnica (art. 11)</td></tr>
+<tr><td colspan="2">Sim ( ) Não ( )</td></tr>
+<tr><td colspan="2">6. ASSINATURA</td></tr>
+<tr><td colspan="2">Cidade - UF, 00 de mês de 0000.<br>_________________________________________ Assinatura</td></tr>
+</table>

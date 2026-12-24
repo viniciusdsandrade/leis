@@ -45,7 +45,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 19 RN 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Casa de Saúde São Lucas S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 08.319.329/0001-21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2654016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Maxaranguape, nº 614, Bairro: Tirol, Natal/RN, CEP: 59.020-160.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 19 RN 02
+
+I - denominação: Casa de Saúde São Lucas S A
+
+II - CNPJ: 08.319.329/0001-21
+
+III - CNES: 2654016
+
+IV - endereço: Rua Maxaranguape, nº 614, Bairro: Tirol, Natal/RN, CEP: 59.020-160.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -57,7 +65,39 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 RN 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Henrique Eduardo Macedo Fonseca, hematologista e hemoterapeuta, CRM 2986 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcos Dias Leão, hematologista e hemoterapeuta, CRM 2037 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Edlene Melo Reis do Nascimento, pediatra, CRM 3741 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Felipe Costa de Andrade Marinho, pneumologista e intensivista, CRM 4897 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Flávio Ribeiro Dantas de Aguiar, nefrologista, CRM 4703 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Kleber Giovanni Luz, pediatra e infectologista, CRM 2602 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Roberto Duarte Galvao, cirurgião geral, CRM 2071 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Fernando Jose Vieira de Souza, radiologista e diagnóstico por imagem, CRM 2213 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Valéria Soraya de Farias Sales, alergista e imunologista, CRM 3103 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Elka Antunes Falcão de Medeiros, enfermeira oncologista, COREN 61822 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Bruno Giovenasi Gabriel, farmacêutico, CRF 2857 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Maria Danielly Azevedo da Silva Nóbrega, assistente social, CRESS 3389 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Mônica Guimarães Klemig Gomes de Melo Britto, psicóloga, CRP 0859 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Maria do Socorro Barbosa Nascimento, nutricionista, CRN-6 1141 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Victória Alexandra Arboleda Soria, fisioterapeuta, CREFITO 30474-F - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Leonardo Ferreira Nobre de Souza, anestesiologista, CRM 6411 - RN.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 RN 03
+
+I - responsável técnico: Henrique Eduardo Macedo Fonseca, hematologista e hemoterapeuta, CRM 2986 - RN;
+
+II - membro: Marcos Dias Leão, hematologista e hemoterapeuta, CRM 2037 - RN;
+
+III - membro: Edlene Melo Reis do Nascimento, pediatra, CRM 3741 - RN;
+
+IV - membro: Felipe Costa de Andrade Marinho, pneumologista e intensivista, CRM 4897 - RN;
+
+V - membro: Flávio Ribeiro Dantas de Aguiar, nefrologista, CRM 4703 - RN;
+
+VI - membro: Kleber Giovanni Luz, pediatra e infectologista, CRM 2602 - RN;
+
+VII - membro: Roberto Duarte Galvao, cirurgião geral, CRM 2071 - RN;
+
+VIII - membro: Fernando Jose Vieira de Souza, radiologista e diagnóstico por imagem, CRM 2213 - RN;
+
+IX - membro: Valéria Soraya de Farias Sales, alergista e imunologista, CRM 3103 - RN;
+
+X - membro: Elka Antunes Falcão de Medeiros, enfermeira oncologista, COREN 61822 - RN;
+
+XI - membro: Bruno Giovenasi Gabriel, farmacêutico, CRF 2857 - RN;
+
+XII - membro: Maria Danielly Azevedo da Silva Nóbrega, assistente social, CRESS 3389 - RN;
+
+XIII - membro: Mônica Guimarães Klemig Gomes de Melo Britto, psicóloga, CRP 0859 - RN;
+
+XIV - membro: Maria do Socorro Barbosa Nascimento, nutricionista, CRN-6 1141 - RN;
+
+XV - membro: Victória Alexandra Arboleda Soria, fisioterapeuta, CREFITO 30474-F - RN;
+
+XVI - membro: Leonardo Ferreira Nobre de Souza, anestesiologista, CRM 6411 - RN.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

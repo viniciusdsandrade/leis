@@ -39,4 +39,7 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DELIBERAÇÃO CIB/MA</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 07/2022</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUÍS/MA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES - EBSERH - HOSPITAL UNIVERSITÁRIO DE SÃO LUÍS - SERVIÇO DE LABORATÓRIO DE HISTOCOMPATIBILIDADE, CNES 2726653</p></td>      <td rowspan="1" colspan="1"><p>953</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TERESINA/PI</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL E DE FOMENTO À PESQUISA ENSINO E EXTENSÃO - LABORATORIO DE IMUNOGENETICA E BIOLOGIA MOLECULAR, CNES 2406748</p></td>      <td rowspan="1" colspan="1"><p>952</p></td>     </tr>    </tbody>   </table>
+| DELIBERAÇÃO CIB/MA | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 07/2022 | SÃO LUÍS/MA | MUNICIPAL | EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES - EBSERH - HOSPITAL UNIVERSITÁRIO DE SÃO LUÍS - SERVIÇO DE LABORATÓRIO DE HISTOCOMPATIBILIDADE, CNES 2726653 | 953 |
+|  | TERESINA/PI | MUNICIPAL | FUNDAÇÃO CULTURAL E DE FOMENTO À PESQUISA ENSINO E EXTENSÃO - LABORATORIO DE IMUNOGENETICA E BIOLOGIA MOLECULAR, CNES 2406748 | 952 |

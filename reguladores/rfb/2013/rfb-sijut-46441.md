@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46441/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46441"
-sha256_texto: "99b82f92b3ac0ce0f34d3f90c23d9a72aa92a3511dec67cca190ed605623827f"
+sha256_texto: "c5177cf4652d44d83a22ae178f89b686acbad07d1079c8f220ec46b344ce6bd9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/ATA nº 7, de 27 de setembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>03.339.832/0001-25 </p>    </td>    <td>    <p>58.811.233/0001-54 </p>    </td>   </tr>  </table>
+| 03.339.832/0001-25 | 58.811.233/0001-54 |
+| --- | --- |

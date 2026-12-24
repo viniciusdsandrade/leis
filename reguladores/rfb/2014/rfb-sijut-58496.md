@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58496/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58496/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58496"
-sha256_texto: "fbb95594bdeaac82284a9dbac47a126a59eb6239bb65f2cd9654beb3fb3591d7"
+sha256_texto: "f333719569e3fba78e3efe84ade7a731f133197e4986306ab7518ef19f8e0e88"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 97, de 17 de novembro de 2014
@@ -33,6 +33,14 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.222.211/0001-31</p>  		</td>  		<td>  			<p>FORMOSA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>PASTOFF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>GREEM  			APPLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>SÃO  			JOÃO FELIZ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>PASTOZANO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>SUPERMENT</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.310.081/0001-61</p>  		</td>  		<td>  			<p>DINDAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.222.211/0001-31 | FORMOSA | De 376ml até 670ml | 2208.40.00 | F |
+| 39.310.081/0001-61 | PASTOFF | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 39.310.081/0001-61 | GREEM APPLE | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 39.310.081/0001-61 | SÃO JOÃO FELIZ | De 671ml até 1000ml | 2208.90.00 | I |
+| 39.310.081/0001-61 | PASTOZANO | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 39.310.081/0001-61 | SUPERMENT | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 39.310.081/0001-61 | DINDAL | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
 
 NOTA SIJUT: Este ato foi originalmente publicado sem a ementa.

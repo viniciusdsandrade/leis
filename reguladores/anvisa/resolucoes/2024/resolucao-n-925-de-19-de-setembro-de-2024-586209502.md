@@ -179,15 +179,96 @@ Diretor-Presidente
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TERMO DE RESPONSABILIDADE E ESCLARECIMENTO PARA A UTILIZAÇÃO EXCEPCIONAL DO DISPOSITIVO MÉDICO SOB MEDIDA DE FABRICAÇÃO NACIONAL</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A ser preenchido pelo profissional de saúde:</p><p>Eu,______________________________________________, registrado no conselho profissional _________ sob o número___________ telefone__________________ e-mail _______________________________ sou o responsável pelo tratamento e acompanhamento do (a) paciente _____________________________________ do sexo ____________________, com idade de ________ anos completos, com diagnóstico de_____________________________________, CID:________, para quem estou indicando o</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dispositivo médico sob medida ________________________________________________________, fabricante responsável______________________________________________________ endereço_____________________________________________________ e unidade fabril</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>_____________________________________________________________ endereço ________________________________________________ por entender que esta é uma melhor opção terapêutica em relação ao uso de produtos regularizados na Anvisa.</p><p>Declaro que informei ao paciente/responsável legal que este produtonão possui registro no Brasil, portanto não possui a sua segurança e eficácia avaliada pela Anvisa, podendo causar reações adversas inesperadas ao paciente.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>________________________, ____ de _____________, de_______</p><p>Local e data</p><p></p><p>__________________________________________________</p><p>Assinatura e carimbo do(a) profissional de saúde</p><p>Número de Inscrição no Conselho Profissional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>A ser preenchido pelo paciente ou responsável legal:</p><p>Eu, _____________________________________________________, (paciente / responsável legal pelo paciente acima citado), carteira de identidade nº ______________, órgão expedidor ___________, CPF nº ________________, residente à_____________________________________________ bairro____________________ cidade ____________________ estado________, telefone ______________, e-mail _______________________________________, recebi pessoalmente as informações do(a) prescritor(a) sobre o tratamento e:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>☐ declaro que entendi as orientações recebidas, incluindo as restrições e recomendações de uso, prestadas pelo profissional de saúde e estou de acordo com a proposta de utilização excepcional de dispositivo médico sob medida do tratamento indicado.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>________________________, ____ de _____________, de_______</p><p>Local e data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>___________________________________________________</p><p></p><p>Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+TERMO DE RESPONSABILIDADE E ESCLARECIMENTO PARA A UTILIZAÇÃO EXCEPCIONAL DO DISPOSITIVO MÉDICO SOB MEDIDA DE FABRICAÇÃO NACIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>TERMO DE RESPONSABILIDADE E ESCLARECIMENTO PARA A UTILIZAÇÃO EXCEPCIONAL DO DISPOSITIVO MÉDICO SOB MEDIDA IMPORTADO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A ser preenchido pelo profissional de saúde:</p><p>Eu,________________________________________________, registrado no conselho profissional _____________ sob o número___________ telefone______________ e-mail _________________________ sou o responsável pelo tratamento e acompanhamento do (a) paciente _____________________________________ do sexo ____________________, com idade de ________ anos completos, com diagnóstico de__________________________________, CID:________, para quem estou indicando o dispositivo médico sob medida ____________________________________________________________, importado pela empresa _____________________________________________ (CNPJ__________________),</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>fabricante responsável_____________________________________________________________endereço_____________________________________________________________________________ e unidade fabril _____________________________________________________________endereço __________________________________________________________________________________ por entender que esta é uma melhor opção terapêutica em relação ao uso de produtos regularizados na Anvisa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaro que informei ao paciente/responsável legal que este produtonão possui registro no Brasil, portanto não possui a sua segurança e eficácia avaliada pela Anvisa, podendo causar reações adversas inesperadas ao paciente.</p><p></p><p>________________________, ____ de _____________, de_______</p><p>Local e data</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>__________________________________________________</p><p>Assinatura e carimbo do(a) profissional de saúde</p><p>Número de Inscrição no Conselho Profissional</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A ser preenchido pelo paciente ou responsável legal:</p><p>Eu, _____________________________________________________, (paciente / responsável legal pelo paciente acima citado), carteira de identidade nº ______________, órgão expedidor ___________, CPF nº ________________, residente à_____________________________________________ bairro____________________ cidade ____________________ estado________, telefone ______________, e-mail _______________________________________, recebi pessoalmente as informações do(a) prescritor(a) sobre o tratamento e:</p><p>☐declaro que entendi as orientações recebidas, incluindo as restrições e recomendações de uso, prestadas pelo profissional de saúde e estou de acordo com a proposta de utilização excepcional de dispositivo médico sob medida do tratamento indicado.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>________________________, ____ de _____________, de_______</p><p>Local e data</p><p></p><p>___________________________________________________</p><p>Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+A ser preenchido pelo profissional de saúde:
+
+Eu,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, registrado no conselho profissional \_\_\_\_\_\_\_\_\_ sob o número\_\_\_\_\_\_\_\_\_\_\_ telefone\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e-mail \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sou o responsável pelo tratamento e acompanhamento do (a) paciente \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ do sexo \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, com idade de \_\_\_\_\_\_\_\_ anos completos, com diagnóstico de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, CID:\_\_\_\_\_\_\_\_, para quem estou indicando o
+
+dispositivo médico sob medida \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, fabricante responsável\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ endereço\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e unidade fabril
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ endereço \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ por entender que esta é uma melhor opção terapêutica em relação ao uso de produtos regularizados na Anvisa.
+
+Declaro que informei ao paciente/responsável legal que este produtonão possui registro no Brasil, portanto não possui a sua segurança e eficácia avaliada pela Anvisa, podendo causar reações adversas inesperadas ao paciente.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_, de\_\_\_\_\_\_\_
+
+Local e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura e carimbo do(a) profissional de saúde
+
+Número de Inscrição no Conselho Profissional
+
+A ser preenchido pelo paciente ou responsável legal:
+
+Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, (paciente / responsável legal pelo paciente acima citado), carteira de identidade nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_, órgão expedidor \_\_\_\_\_\_\_\_\_\_\_, CPF nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, residente à\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ bairro\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ cidade \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ estado\_\_\_\_\_\_\_\_, telefone \_\_\_\_\_\_\_\_\_\_\_\_\_\_, e-mail \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, recebi pessoalmente as informações do(a) prescritor(a) sobre o tratamento e:
+
+☐ declaro que entendi as orientações recebidas, incluindo as restrições e recomendações de uso, prestadas pelo profissional de saúde e estou de acordo com a proposta de utilização excepcional de dispositivo médico sob medida do tratamento indicado.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_, de\_\_\_\_\_\_\_
+
+Local e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura
+
+TERMO DE RESPONSABILIDADE E ESCLARECIMENTO PARA A UTILIZAÇÃO EXCEPCIONAL DO DISPOSITIVO MÉDICO SOB MEDIDA IMPORTADO
+
+A ser preenchido pelo profissional de saúde:
+
+Eu,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, registrado no conselho profissional \_\_\_\_\_\_\_\_\_\_\_\_\_ sob o número\_\_\_\_\_\_\_\_\_\_\_ telefone\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e-mail \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sou o responsável pelo tratamento e acompanhamento do (a) paciente \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ do sexo \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, com idade de \_\_\_\_\_\_\_\_ anos completos, com diagnóstico de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, CID:\_\_\_\_\_\_\_\_, para quem estou indicando o dispositivo médico sob medida \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, importado pela empresa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (CNPJ\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_),
+
+fabricante responsável\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_endereço\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e unidade fabril \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_endereço \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ por entender que esta é uma melhor opção terapêutica em relação ao uso de produtos regularizados na Anvisa.
+
+Declaro que informei ao paciente/responsável legal que este produtonão possui registro no Brasil, portanto não possui a sua segurança e eficácia avaliada pela Anvisa, podendo causar reações adversas inesperadas ao paciente.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_, de\_\_\_\_\_\_\_
+
+Local e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura e carimbo do(a) profissional de saúde
+
+Número de Inscrição no Conselho Profissional
+
+A ser preenchido pelo paciente ou responsável legal:
+
+Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, (paciente / responsável legal pelo paciente acima citado), carteira de identidade nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_, órgão expedidor \_\_\_\_\_\_\_\_\_\_\_, CPF nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, residente à\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ bairro\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ cidade \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ estado\_\_\_\_\_\_\_\_, telefone \_\_\_\_\_\_\_\_\_\_\_\_\_\_, e-mail \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, recebi pessoalmente as informações do(a) prescritor(a) sobre o tratamento e:
+
+☐declaro que entendi as orientações recebidas, incluindo as restrições e recomendações de uso, prestadas pelo profissional de saúde e estou de acordo com a proposta de utilização excepcional de dispositivo médico sob medida do tratamento indicado.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_, de\_\_\_\_\_\_\_
+
+Local e data
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura
 
 ## ANEXO II — DECLARAÇÃO DE RESPONSABILIDADE DO DETENTOR DE ANUÊNCIA DE DISPOSITIVO MÉDICO SOB MEDIDA
 
 Dados do Fabricante Nacional ou Importador
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Razão Social</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>CEP</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Telefone</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>E-mail</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Responsável Técnico</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Responsável Legal</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Autorização de Funcionamento</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Atividades</p><p>☐Fabricar</p><p>☐Importar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação dos tipos de dispositivos médicos sob medida a serem fabricados</p></td>      <td rowspan="1" colspan="2"><p>Nº de registro do dispositivo médico com mesma classe de risco e indicação de uso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1)</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2)</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Razão Social</td></tr>
+<tr><td colspan="2">Endereço</td><td>CNPJ</td></tr>
+<tr><td>Cidade</td><td>UF</td><td>CEP</td></tr>
+<tr><td colspan="3">Telefone</td></tr>
+<tr><td colspan="3">E-mail</td></tr>
+<tr><td colspan="3">Responsável Técnico</td></tr>
+<tr><td colspan="3">Responsável Legal</td></tr>
+<tr><td colspan="3">Autorização de Funcionamento</td></tr>
+<tr><td colspan="3">Atividades<br>☐Fabricar<br>☐Importar</td></tr>
+<tr><td>Identificação dos tipos de dispositivos médicos sob medida a serem fabricados</td><td colspan="2">Nº de registro do dispositivo médico com mesma classe de risco e indicação de uso</td></tr>
+<tr><td>1)</td><td colspan="2"></td></tr>
+<tr><td>2)</td><td colspan="2"></td></tr>
+<tr><td>...</td><td colspan="2"></td></tr>
+</table>
 
 A empresa, nas pessoas de seus responsáveis legal e técnico, assegura e se responsabiliza pelo cumprimento dos requisitos estabelecidos nos regulamentos aplicáveis para fabricação, importação, comercialização e exposição ao uso de dispositivos médicos sob medida, bem como pelas informações aqui prestadas, estando ciente de que é responsável pela eficácia e segurança dos dispositivos por ela fabricados/importados.
 
@@ -207,23 +288,62 @@ Nome do responsável legal do detentor da anuência
 
 1\. Dados do dispositivo médico sob medida
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome comercial</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome técnico</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regra de classificação</p><p></p></td>      <td rowspan="1" colspan="1"><p>Classe de risco</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Número de rastreio</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Data de fabricação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Matéria prima do dispositivo e respectiva norma técnica</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Região anatômica de implantação</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome comercial</td></tr>
+<tr><td colspan="2">Nome técnico</td></tr>
+<tr><td>Regra de classificação</td><td>Classe de risco</td></tr>
+<tr><td colspan="2">Número de rastreio</td></tr>
+<tr><td colspan="2">Data de fabricação</td></tr>
+<tr><td colspan="2">Matéria prima do dispositivo e respectiva norma técnica</td></tr>
+<tr><td colspan="2">Região anatômica de implantação</td></tr>
+</table>
 
 2\. Origem do dispositivo médico sob medida
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Fabricante Responsável</p><p></p><p>Endereço</p><p></p><p>País</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Unidade Fabril</p><p></p><p>Endereço</p><p></p><p>País</p><p></p></td>     </tr>    </tbody>   </table>
+Nome do Fabricante Responsável
+
+Endereço
+
+País
+
+Nome da Unidade Fabril
+
+Endereço
+
+País
 
 3\. Dados do paciente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de nascimento (dd/mm/aaaa): _____ / ______ / _____</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF ou outro documento de identificação na ausência do CPF</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contato do paciente (Telefone/E-mail)</p><p></p></td>     </tr>    </tbody>   </table>
+Nome completo
+
+Data de nascimento (dd/mm/aaaa): \_\_\_\_\_ / \_\_\_\_\_\_ / \_\_\_\_\_
+
+CPF ou outro documento de identificação na ausência do CPF
+
+Contato do paciente (Telefone/E-mail)
 
 4\. Dados do profissional responsável pelo paciente
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Completo</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição no Conselho Profissional-UF</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contato do profissional (Telefone/E-mail)</p><p></p></td>     </tr>    </tbody>   </table>
+Nome Completo
+
+CPF
+
+Inscrição no Conselho Profissional-UF
+
+Contato do profissional (Telefone/E-mail)
 
 5\. Dados do Procedimento Cirúrgico
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da cirurgia</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Hospital</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ do Hospital</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>     </tr>    </tbody>   </table>
+Data da cirurgia
+
+Nome do Hospital
+
+CNPJ do Hospital
+
+Município
+
+UF
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_, de\_\_\_\_\_\_\_
 

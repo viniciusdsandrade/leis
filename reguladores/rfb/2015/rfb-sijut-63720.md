@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63720/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63720/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63720"
-sha256_texto: "6013fa14f5bebf187675d45960b48a99aa93e50ed63a34a9f728d758b0a0e3ae"
+sha256_texto: "34448e4700d8c62a027ed44b478a296126b7f5b628fbc96992345eef54e1cd1d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 34, de 30 de abril de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Multimídia S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.622.116/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto “Distribuição Internet  			SJC/JFA”</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>N<del>º</del>  			da Portaria de Autorização do Projeto: Portaria n<del>º</del>  			1.265, de 18 de março de 2015, do Departamento de  			Indústria, Ciência e Tecnologia do Ministério  			das Comunicações, publicada no DOU de 19 de março  			de 2015, seção 1, pág. 45.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 08/02/2016 a 12/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto “Distribuição Internet SJC/JFA”
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 1.265, de 18 de março de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 19 de março de 2015, seção 1, pág. 45.
+
+Prazo Estimado do Projeto: 08/02/2016 a 12/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

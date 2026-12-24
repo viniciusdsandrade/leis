@@ -32,7 +32,9 @@ CONVÊNIO
 
 Passa a vigorar com a seguinte redação, o item IX do Anexo ao Convênio ICMS 74/94 , de 30 de junho de 1994:
 
-<table><tr><td>               <p>      ITEM     </p>    </td>    <td>               <p>      ESPECIFICAÇÃO     </p>    </td>    <td>               <p>      CÓDIGO DA NBM/SH     </p>    </td>   </tr><tr><td>               <p>      "IX     </p>    </td>    <td>               <p>      Xadrez e pós assemelhados, exceto pigmento à base de dióxido de titânio classificado no código NBM/SH 3206.10.0102     </p>    </td>    <td>               <p>      2821.10, 3204.17.0000 e 3206"     </p>    </td>   </tr></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO DA NBM/SH |
+| --- | --- | --- |
+| "IX | Xadrez e pós assemelhados, exceto pigmento à base de dióxido de titânio classificado no código NBM/SH 3206.10.0102 | 2821.10, 3204.17.0000 e 3206" |
 
 **Cláusula segunda**
 

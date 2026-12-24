@@ -31,7 +31,10 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do E
 
 ESPÍRITO SANTO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>STEFENONI INTERAGRICOLA LTDA</p> </td> <td> <p>21.475.922/0003-97</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>FORJA IMPORTAÇÃO E EXPORTAÇÃO LTDA</p> </td> <td> <p>20.241.158/0001-60</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 54 | STEFENONI INTERAGRICOLA LTDA | 21.475.922/0003-97 |
+| 55 | FORJA IMPORTAÇÃO E EXPORTAÇÃO LTDA | 20.241.158/0001-60 |
 
 ”.
 

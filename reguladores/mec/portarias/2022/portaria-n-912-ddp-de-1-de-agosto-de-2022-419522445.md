@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VINCENT GRANDJEAN</p></td>      <td rowspan="1" colspan="1"><p>9,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>OSCAR FRANCISCO MARQUEZ SOSA</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>BRUNO DE LESSA VICTOR</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>CAMILO CAMPANA</p></td>      <td rowspan="1" colspan="1"><p>7,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE DO NASCIMENTO OLIVEIRA SOUSA</p></td>      <td rowspan="1" colspan="1"><p>7,32</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | VINCENT GRANDJEAN | 9,06 |
+| 2º | OSCAR FRANCISCO MARQUEZ SOSA | 8,36 |
+| 3º | BRUNO DE LESSA VICTOR | 8,10 |
+| 4º | CAMILO CAMPANA | 7,41 |
+| 5º | ALEXANDRE DO NASCIMENTO OLIVEIRA SOUSA | 7,32 |
 
 Lista de Pessoas com Deficiência:
 

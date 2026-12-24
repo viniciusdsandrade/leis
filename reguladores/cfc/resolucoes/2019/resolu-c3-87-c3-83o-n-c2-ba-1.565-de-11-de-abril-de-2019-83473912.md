@@ -33,7 +33,21 @@ Considerando a análise da execução orçamentária, em que foi verificada a ne
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>4.391.719,85</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>4.391.719,85</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>4.091.719,85</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>4.086.719,85</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>3.566.919,85</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>269.800,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>300.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>300.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>300.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>4.391.719,85</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 4.391.719,85 |
+| 6.3.1 | DESPESAS CORRENTES | 4.391.719,85 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 4.091.719,85 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 5.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 5.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 4.086.719,85 |
+| 6.3.1.3.02.01 | SERVIÇOS | 3.566.919,85 |
+| 6.3.1.3.02.03 | DIÁRIAS | 269.800,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 250.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 300.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 300.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 300.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 4.391.719,85 |  |
 
 **Art. 2º** Será utilizado como fonte de recurso o Superávit Financeiro de Exercício Anterior.
 

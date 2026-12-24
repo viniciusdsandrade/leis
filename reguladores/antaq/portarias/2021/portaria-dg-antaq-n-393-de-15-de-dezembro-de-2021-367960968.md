@@ -19,7 +19,9 @@ PORTARIA DG ANTAQ Nº 393, de 15 de dezembro de 2021
 
 A DIRETORA-GERAL SUBSTITUTA DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS - ANTAQ, no uso das atribuições que lhe conferem os incisos IV e VII do art. 20 do Regimento Interno da ANTAQ, em cumprimento ao disposto na Lei n.º 10.871, de 20 de maio de 2004 e Decreto n.º 7.133, de 19 de março de 2010,resolve:Art. 1° Aprovar a meta institucional global da ANTAQ, para o período de 01 de agosto de 2021 a 31 de julho de 2022, para fins de concessão da Gratificação de Desempenho dos Planos Especiais de Cargos das Agências Reguladoras - GDPCAR, na forma estabelecida a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CUMPRIMENTO DO PLANO DE FISCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Realizar 1.324 ações de Fiscalização em Empresas de Serviços e de Exploração da Infraestrutura do Transporte Aquaviário.</p></td>     </tr>    </tbody>   </table>
+| N° | INDICADOR | META |
+| --- | --- | --- |
+| 1 | CUMPRIMENTO DO PLANO DE FISCALIZAÇÃO | Realizar 1.324 ações de Fiscalização em Empresas de Serviços e de Exploração da Infraestrutura do Transporte Aquaviário. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

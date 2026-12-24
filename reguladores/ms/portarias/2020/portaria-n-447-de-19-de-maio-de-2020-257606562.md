@@ -35,7 +35,13 @@ NÍVEL B: 24.27
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Meridional S.A</p></td></tr><tr><td><p>II - CNPJ: 00.625.711/0001-51</p></td></tr><tr><td><p>III - CNES: 2494450</p></td></tr><tr><td><p>IV - endereço: Avenida Meridional, nº 200, Bairro: Alto Lage, Cariacica/ES, CEP: 29.151-920.</p></td></tr></table>
+I - denominação: Hospital Meridional S.A
+
+II - CNPJ: 00.625.711/0001-51
+
+III - CNES: 2494450
+
+IV - endereço: Avenida Meridional, nº 200, Bairro: Alto Lage, Cariacica/ES, CEP: 29.151-920.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

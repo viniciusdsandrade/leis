@@ -201,7 +201,11 @@ III. Representante do Gerente Executivo do CFQ, no Pool de Serviços Compartilha
 
 **Art. 13.** A operacionalização do rodízio, que visa garantir a representatividade de todos àqueles que aderiram ao Pool de Serviços Compartilhados do Sistema CFQ/CRQ, será realizada de acordo com o enquadramento dos Conselhos Regionais de Química, conforme descrito abaixo:
 
-<table><tr></tr><tr><td><p>Grupo I</p></td><td><p>CRQ II (MG) - CRQ III (RJ) - CRQ IV (SP) - CRQ V (RS) - CRQ IX (PR) - CRQ XIII (SC)</p></td></tr><tr><td><p>Grupo II</p></td><td><p>CRQ I (PE) - CRQ VII (BA) - CRQ X(CE) - CRQ XI (MA) - CRQ XII (GO) - CRQ XIV (AM)</p></td></tr><tr><td><p>Grupo III</p></td><td><p>CRQ VI (PA) - CRQ XV (RN) - CRQ XVI (MT) - CRQ XX (MS) - CRQ XXI (ES)</p></td></tr><tr><td><p>Grupo IV</p></td><td><p>CRQ VIII (SE) - CRQ XVII (AL) - CRQ XV III (PI) - CRQ XIX (PB)</p></td></tr></table>
+| Grupo I | CRQ II (MG) - CRQ III (RJ) - CRQ IV (SP) - CRQ V (RS) - CRQ IX (PR) - CRQ XIII (SC) |
+| --- | --- |
+| Grupo II | CRQ I (PE) - CRQ VII (BA) - CRQ X(CE) - CRQ XI (MA) - CRQ XII (GO) - CRQ XIV (AM) |
+| Grupo III | CRQ VI (PA) - CRQ XV (RN) - CRQ XVI (MT) - CRQ XX (MS) - CRQ XXI (ES) |
+| Grupo IV | CRQ VIII (SE) - CRQ XVII (AL) - CRQ XV III (PI) - CRQ XIX (PB) |
 
 **Art. 14.** Dessa forma, no ano 1, o representante dos Presidentes de CRQ, no Comitê de Pool de Serviços Compartilhados do Sistema CFQ/CRQ, será o Presidente que integra o Grupo I. No ano seguinte será um Presidente que integra o Grupo II, e assim sucessivamente.
 
@@ -295,11 +299,21 @@ III. critério de repasse/cobrança: driver pré-fixado
 
 **Art. 32.** O Fator de Compartilhamento dos Gastos do Pool (FCGP) dos gastos incorridos na gestão, na manutenção e na evolução dos serviços ofertados pelo Pool de Serviços Compartilhados do Sistema CFQ/CRQs atenderá ao seguinte:
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>Fator de Compartilhamento dos Gastos do Pool (FCGP)</p></td></tr><tr><td></td><td><p>CFQ</p></td><td><p>CRQ</p></td></tr><tr><td><p>1</p></td><td><p>95%</p></td><td><p>5%</p></td></tr><tr><td><p>2</p></td><td><p>85%</p></td><td><p>15%</p></td></tr><tr><td><p>3</p></td><td><p>80%</p></td><td><p>20%</p></td></tr><tr><td><p>4</p></td><td><p>70%</p></td><td><p>30%</p></td></tr><tr><td><p>5</p></td><td><p>60%</p></td><td><p>40%</p></td></tr></table>
+| Ano | Fator de Compartilhamento dos Gastos do Pool (FCGP) |  |
+| --- | --- | --- |
+|  | CFQ | CRQ |
+| 1 | 95% | 5% |
+| 2 | 85% | 15% |
+| 3 | 80% | 20% |
+| 4 | 70% | 30% |
+| 5 | 60% | 40% |
 
 **Art. 33.** A perpetuidade do Fator de Compartilhamento dos Gastos do Pool (FCGP) de gastos do Pool de Serviços Compartilhados do Sistema CFQ/CRQ, ocorrerá a partir do 5º (quinto) ano de operação, ficando na seguinte proporção:
 
-<table><tr></tr><tr><td><p>Fator de Compartilhamento dos Gastos do Pool (FCGP)</p></td></tr><tr><td><p>CFQ</p></td><td><p>CRQ</p></td></tr><tr><td><p>60%</p></td><td><p>40%</p></td></tr></table>
+| Fator de Compartilhamento dos Gastos do Pool (FCGP) |  |
+| --- | --- |
+| CFQ | CRQ |
+| 60% | 40% |
 
 **Art. 34.** Os percentuais máximos de compartilhamento, estabelecidos nos artigos 31 e 32, em função da necessidade da sustentabilidade econômico-financeira, do Sistema CFQ/CRQ e do Pool de Serviços do Sistema CFQ/CRQ, podem ser revistos a qualquer momento pela Diretoria do Conselho Federal de Química, e, se for o caso, repactuados entre àqueles que fazem parte do Pool de Serviços Compartilhados do Sistema CFQ/CRQ.
 

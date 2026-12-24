@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54176"
-sha256_texto: "32a3779a7e1e86aa63643f4a1ef6400272a48b96d221390f220f802311ca51cc"
+sha256_texto: "3c4b2c84b24be673a54e6f71d0c524fbdbb3a4f3186c65e018ceb9263c5f95c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 228, de 15 de julho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 11.028 (onze mil e vinte oito) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5.088</p>  		</td>  		<td>  			<p>424</p>  		</td>  		<td>  			<p>Jack  			Daniel´s black upright tin</p>  		</td>  		<td>  			<p>Uísque  			americano. em caixas de 12 garrafas de 1.000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5.940</p>  		</td>  		<td>  			<p>495</p>  		</td>  		<td>  			<p>Jack  			Daniel´s</p>  		</td>  		<td>  			<p>Uísque  			Americano, em caixas de 12 garrafas de 1.000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 5.088 | 424 | Jack Daniel´s black upright tin | Uísque americano. em caixas de 12 garrafas de 1.000 ml 40 GL idade até 8 anos. |
+| 5.940 | 495 | Jack Daniel´s | Uísque Americano, em caixas de 12 garrafas de 1.000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

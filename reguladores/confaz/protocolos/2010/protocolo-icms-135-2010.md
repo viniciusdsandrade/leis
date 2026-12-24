@@ -92,10 +92,18 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 99/13, efeitos a partir de 0
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>Suportes para cama (somiês), inclusive “Box”</p> </td> <td> <p>106,06</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>9404.2</p> </td> <td> <p>Colchões</p> </td> <td> <p>  83,20</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e pillow</p> </td> <td> <p>  79,26</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 9404.10.00 | Suportes para cama (somiês), inclusive “Box” | 106,06 |
+| 2 | 9404.2 | Colchões | 83,20 |
+| 3 | 9404.90.00 | Travesseiros e pillow | 79,26 |
 
 Redação original, efeitos até 30.11.13.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>143,06</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>9404.2</p> </td> <td> <p>Colchões, inclusive box</p> </td> <td> <p>76,87</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e <em>pillow</em></p> </td> <td> <p>83,54</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 2 | 9404.2 | Colchões, inclusive box | 76,87 |
+| 3 | 9404.90.00 | Travesseiros e *pillow* | 83,54 |

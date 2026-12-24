@@ -23,7 +23,18 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no uso de suas atri
 
 **Art. 1º** - Aprovar o pedido de abertura de Crédito Adicional Suplementar ao Orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2020, no valor de R$ 385.000,00 (trezentos e oitenta e cinco mil reais), conforme demonstrado a seguir: SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>385.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>385.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>385.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>385.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Remuneração Pessoal</p></td>      <td rowspan="1" colspan="1"><p>257.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010</p></td>      <td rowspan="1" colspan="1"><p>Indenizações Trabalhistas</p></td>      <td rowspan="1" colspan="1"><p>257.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>Encargos Patronais</p></td>      <td rowspan="1" colspan="1"><p>128.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS</p></td>      <td rowspan="1" colspan="1"><p>85.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.003</p></td>      <td rowspan="1" colspan="1"><p>PIS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 385.000,00 |
+| 6.3.1 | Despesas Correntes | 385.000,00 |
+| 6.3.1.1 | Pessoal e Encargos | 385.000,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 385.000,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 257.000,00 |
+| 6.3.1.1.01.01.010 | Indenizações Trabalhistas | 257.000,00 |
+| 6.3.1.1.01.02 | Encargos Patronais | 128.000,00 |
+| 6.3.1.1.01.02.001 | INSS | 85.000,00 |
+| 6.3.1.1.01.02.002 | FGTS | 40.000,00 |
+| 6.3.1.1.01.02.003 | PIS | 3.000,00 |
 
 **Art.2º** - Os recursos utilizados para a cobertura do presente Crédito Adicionais Suplementar foram oriundos da aprovação da Deliberação do CFC - CDO nº 137/2020 pela aprovação do repasse do auxílio financeiro ao Regional para pagamento às despesas de Custeio referente ao cumprimento de processos e acordos judiciais em execução, assim como do recolhimento de FGTS aos ocupantes de Cargos em Comissão.
 

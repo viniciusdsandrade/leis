@@ -35,4 +35,10 @@ PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL
 
 R$1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="2"><p>DESEMBOLSO ACUMULADO DOS MESES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>53.675.576</p></td>      <td rowspan="1" colspan="1"><p>36.430.259</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação e recomposição de limitação de empenho e/ou créditos adicionais.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>MÊS</td><td colspan="2">DESEMBOLSO ACUMULADO DOS MESES</td></tr>
+<tr><td></td><td>PESSOAL E ENCARGOS SOCIAIS</td><td>OUTRAS DESPESAS CORRENTES E CAPITAL</td></tr>
+<tr><td>ATÉ DEZEMBRO</td><td>53.675.576</td><td>36.430.259</td></tr>
+<tr><td colspan="3">Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação e recomposição de limitação de empenho e/ou créditos adicionais.</td></tr>
+</table>

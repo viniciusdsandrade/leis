@@ -23,13 +23,20 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluída no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 2016, a mercadoria abaixo, conforme descrição e alíquota a seguir discriminada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.15.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 041 - Elotuzumabe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALIQUOTA (%) |
+| --- | --- | --- |
+| 3002.15.90 | Outros | 2 |
+|  | Ex 041 - Elotuzumabe | 0 |
 
 **Art. 2º** Fica alterada a quota, de 262.000 (duzentos e sessenta e dois mil) para 288.000 (duzentos e oitenta e oito mil) toneladas, referente à redução tarifária para o Ex 001 "Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar" do código 7601.10.00 da Nomenclatura Comum do Mercosul - NCM, de que trata o art. 3º da Resolução do Comitê Executivo de Gestão - Gecex nº 129, de 24 de dezembro de 2020.
 
 **Art. 3º** Ficam incluídas no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 2016, as mercadorias abaixo, conforme descrição, quota e alíquota a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA (%)</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4002.99.90</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Borracha sintética tribloco de estireno-butadieno-estireno (SBS), apresentada em estado sólido granular, com teor de estireno entre 27 e 35 % e</p><p>índice de fluidez (200°C/5 kg) máximo de 78 g/10 min</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>625 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex - 002 - Borracha de estireno-butadieno-estireno (SBS), grau industrial, apresentada em grânulos, para a produção de solados de calçados</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>5.000 toneladas</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALIQUOTA (%) | Quota |
+| --- | --- | --- | --- |
+| 4002.99.90 | Outras | 12 |  |
+|  | Ex 001 - Borracha sintética tribloco de estireno-butadieno-estireno (SBS), apresentada em estado sólido granular, com teor de estireno entre 27 e 35 % e<br>índice de fluidez (200°C/5 kg) máximo de 78 g/10 min | 0 | 625 toneladas |
+|  | Ex - 002 - Borracha de estireno-butadieno-estireno (SBS), grau industrial, apresentada em grânulos, para a produção de solados de calçados | 0 | 5.000 toneladas |
 
 **Art. 4º** A Secretaria de Comércio Exterior do Ministério da Economia editará norma complementar, visando estabelecer os critérios de alocação das quotas mencionadas nesta Resolução.
 

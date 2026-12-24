@@ -37,4 +37,7 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Três Corações</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>965.2.0111/2017</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal - CAIXA</p></td>      <td rowspan="1" colspan="1"><p>4.085.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mormaço</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>3655.2.2507/2018</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal - CAIXA</p></td>      <td rowspan="1" colspan="1"><p>1.531.818,87</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Três Corações | MG | 965.2.0111/2017 | Obras de Qualificação Viária | Caixa Econômica Federal - CAIXA | 4.085.000,00 |
+| Mormaço | RS | 3655.2.2507/2018 | Obras de Qualificação Viária | Caixa Econômica Federal - CAIXA | 1.531.818,87 |

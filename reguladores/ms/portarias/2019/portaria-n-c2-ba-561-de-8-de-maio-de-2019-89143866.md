@@ -37,7 +37,15 @@ CORAÇÃO: 24.11
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 03 19 PB 02</p></td></tr><tr><td><p>II - denominação: Hospital Nossa Senhora das Neves</p></td></tr><tr><td><p>III - CNPJ: 01.817.749/0001-99</p></td></tr><tr><td><p>IV - CNES: 7870930</p></td></tr><tr><td><p>V - endereço: Rua Etelvina Macedo de Mendonça, nº 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.</p></td></tr></table>
+I - Nº do SNT: 2 03 19 PB 02
+
+II - denominação: Hospital Nossa Senhora das Neves
+
+III - CNPJ: 01.817.749/0001-99
+
+IV - CNES: 7870930
+
+V - endereço: Rua Etelvina Macedo de Mendonça, nº 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,23 @@ CORAÇÃO: 24.11
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 19 PB 02</p></td></tr><tr><td><p>II - responsável técnico: Thiago Cavalcanti Vila Nova de Araújo, cirurgião cardiovascular, CRM 7254;</p></td></tr><tr><td><p>III - membro: Tiago Bernardo Nery, cirurgião cardiovascular, CRM 11539;</p></td></tr><tr><td><p>IV - membro: Antônio Cavalcanti Pedrosa Sobrinho, cirurgião cardiovascular, CRM 5084;</p></td></tr><tr><td><p>V - membro: Otávio Penna Braga, cirurgião cardiovascular, CRM 9706;</p></td></tr><tr><td><p>VI - membro: Roberta Tavares Barreto Teixeira, cardiologista, CRM 6461;</p></td></tr><tr><td><p>VII - membro: Cesar Freire de Melo Vasconcelos, cirurgião torácico, CRM 20571;</p></td></tr><tr><td><p>VIII - membro: Gustavo de Albuquerque Cavalcanti Mendes, anestesiologista, CRM 7273;</p></td></tr><tr><td><p>IX - membro: Gilvandro Lins de Oliveira Júnior, anestesiologista, CRM 6685.</p></td></tr></table>
+I - Nº do SNT: 1 03 19 PB 02
+
+II - responsável técnico: Thiago Cavalcanti Vila Nova de Araújo, cirurgião cardiovascular, CRM 7254;
+
+III - membro: Tiago Bernardo Nery, cirurgião cardiovascular, CRM 11539;
+
+IV - membro: Antônio Cavalcanti Pedrosa Sobrinho, cirurgião cardiovascular, CRM 5084;
+
+V - membro: Otávio Penna Braga, cirurgião cardiovascular, CRM 9706;
+
+VI - membro: Roberta Tavares Barreto Teixeira, cardiologista, CRM 6461;
+
+VII - membro: Cesar Freire de Melo Vasconcelos, cirurgião torácico, CRM 20571;
+
+VIII - membro: Gustavo de Albuquerque Cavalcanti Mendes, anestesiologista, CRM 7273;
+
+IX - membro: Gilvandro Lins de Oliveira Júnior, anestesiologista, CRM 6685.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

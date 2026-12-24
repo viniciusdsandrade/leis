@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 14 SP 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Tacio de Melo Freire, oftalmologista, CRM 120469 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 14 SP 28
+
+III - membro: Tacio de Melo Freire, oftalmologista, CRM 120469 - SP.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 11 da Portaria SAES/MS nº 949, de 8 de agosto de 2019, publicada no Diário Oficial da União nº 156, de 14 de agosto de 2019, seção 1, página 77 e 78, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 07 SP 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Tacio de Melo Freire, oftalmologista, CRM 120469 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 07 SP 29
+
+III - membro: Tacio de Melo Freire, oftalmologista, CRM 120469 - SP.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 7º da Portaria SAS/MS nº 509, de 17 de abril de 2019, publicada no Diário Oficial da União nº 79, de 25 de abril de 2019, Seção 1, páginas 50 e 51, o membro a seguir:
 
@@ -53,7 +57,9 @@ RIM: 24.08
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 01 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Alexandre Hatsumura Casini, urologista, CRM 7583 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 01 ES 02
+
+VII - membro: Alexandre Hatsumura Casini, urologista, CRM 7583 - ES.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

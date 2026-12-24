@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir informado como Laboratório de Exame Citopatológico do Colo do Útero, Tipo II, com o código de habilitação 32.03.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo de Habilitação</p></td><td><p>CNES</p></td><td><p>Laboratório</p></td></tr><tr><td><p>SP</p></td><td><p>Campinas</p></td><td><p>Estadual</p></td><td><p>II</p></td><td><p>2079798</p></td><td><p>Hospital das Clinicas - UNICAMP</p></td></tr></table>
+| UF | Município | Gestão | Tipo de Habilitação | CNES | Laboratório |
+| --- | --- | --- | --- | --- | --- |
+| SP | Campinas | Estadual | II | 2079798 | Hospital das Clinicas - UNICAMP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação
 

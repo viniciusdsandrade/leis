@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2712/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2712"
-sha256_texto: "8e9f0d032f2903475f4f9f2fbc979c02cb6ed9597c77356103c125b32e61077a"
+sha256_texto: "9c6342ac224707f6f84a3a5ee01815e16454ca44ecf02e24a9baeb64f2fd7079"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 122, de 1º de setembro de 1998
@@ -27,6 +27,6 @@ que os produtos relacionados neste Ato Declaratório, para efeito de cálculo e 
 
 ------------------------------------------------------------ CGC MARCA CÓD. TIPI/NCM CAPA- LE- COMERCIAL CIDADE TRA ------------------------------------------------------------ 35.504.133/0001-80 Moscatel 2204.10.90 Ex 720 C Imperial 01 35.504.133/0001-80 Moscatel 2204.10.90 Ex 890 C 01 ------------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>              -----------------------------------------------------------                     CGC           MARCA     CÓD. TIPI/NCM    CAPA-    LE-                                 COMERCIAL                    CIDADE   TRA              ------------------------------------------------------------              35.504.133/0001-80 Moscatel    2204.10.90 Ex    720      C                                 Imperial         01              35.504.133/0001-80 Moscatel    2204.10.90 Ex    890      C                                                  01              ------------------------------------------------------------            </td>          </tr>        </tbody>      </table>
+----------------------------------------------------------- CGC MARCA CÓD. TIPI/NCM CAPA- LE- COMERCIAL CIDADE TRA ------------------------------------------------------------ 35.504.133/0001-80 Moscatel 2204.10.90 Ex 720 C Imperial 01 35.504.133/0001-80 Moscatel 2204.10.90 Ex 890 C 01 ------------------------------------------------------------
 
 EVERARDO MACIEL

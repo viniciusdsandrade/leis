@@ -23,6 +23,8 @@ baixado_em: 2026-11-28
 
 Nº 180 - O Secretário-Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso das atribuições que lhe são conferidas pelo inciso IX, do art.5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna públicoque estão habilitadas a exercer a atividade de distribuição e revenda de equipamentosEmissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           Leonardo             Alquimim            Gonçalves Me      </p><p></p>            </td>   <td>    <p>           03.950.069/0001-74      </p><p></p>            </td>   <td>               Rua João             Cristino            da Silva,             1096            <p></p>                        Bairro Pernambuco, cidade de                     Cassilândia-MS                   <p></p>                               CEP:                      79.540-000      <p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| Leonardo Alquimim Gonçalves Me | 03.950.069/0001-74 | Rua João Cristino da Silva, 1096<br>Bairro Pernambuco, cidade de Cassilândia-MS<br>CEP: 79.540-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

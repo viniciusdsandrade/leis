@@ -21,6 +21,9 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edir Macedo Bezerra</p></td>      <td rowspan="1" colspan="1"><p>Religioso</p></td>      <td rowspan="1" colspan="1"><p>Participar de atividades religiosas no exterior</p></td>      <td rowspan="1" colspan="1"><p>Igreja Universal do Reino de Deus</p></td>      <td rowspan="1" colspan="1"><p>Três anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester Eunice Rangel Bezerra</p></td>      <td rowspan="1" colspan="1"><p>Religiosa</p></td>      <td rowspan="1" colspan="1"><p>Participar de atividades religiosas no exterior</p></td>      <td rowspan="1" colspan="1"><p>Igreja Universal do Reino de Deus</p></td>      <td rowspan="1" colspan="1"><p>Três anos</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Instituição | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Edir Macedo Bezerra | Religioso | Participar de atividades religiosas no exterior | Igreja Universal do Reino de Deus | Três anos |
+| Ester Eunice Rangel Bezerra | Religiosa | Participar de atividades religiosas no exterior | Igreja Universal do Reino de Deus | Três anos |
 
 CARLOS ALBERTO FRANCO FRANÇA

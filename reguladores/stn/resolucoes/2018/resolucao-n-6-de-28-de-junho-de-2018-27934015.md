@@ -33,13 +33,36 @@ PROGRAMA DE INTEGRAÇÃO SOCIAL - PIS
 
 NAS AGÊNCIAS DA CAIXA ECONÔMICA FEDERAL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>NASCIDOS EM</p> 			</td> 			<td> 			<p>RECEBEM A PARTIR DE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JULHO</p> 			</td> 			<td> 			<p>26 / 07 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGOSTO</p> 			</td> 			<td> 			<p>16 / 08 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SETEMBRO</p> 			</td> 			<td> 			<p>13 / 09 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>OUTUBRO</p> 			</td> 			<td> 			<p>18 / 10 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVEMBRO</p> 			</td> 			<td> 			<p>20 / 11 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DEZEMBRO</p> 			</td> 			<td> 			<p>13 / 12 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JANEIRO</p> 			</td> 			<td> 			<p>17 / 01 / 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FEVEREIRO</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>MARÇO</p> 			</td> 			<td> 			<p>21 / 02 / 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ABRIL</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>MAIO</p> 			</td> 			<td> 			<p>14 / 03 / 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JUNHO</p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+| NASCIDOS EM | RECEBEM A PARTIR DE |
+| --- | --- |
+| JULHO | 26 / 07 / 2018 |
+| AGOSTO | 16 / 08 / 2018 |
+| SETEMBRO | 13 / 09 / 2018 |
+| OUTUBRO | 18 / 10 / 2018 |
+| NOVEMBRO | 20 / 11 / 2018 |
+| DEZEMBRO | 13 / 12 / 2018 |
+| JANEIRO | 17 / 01 / 2019 |
+| FEVEREIRO |  |
+| MARÇO | 21 / 02 / 2019 |
+| ABRIL |  |
+| MAIO | 14 / 03 / 2019 |
+| JUNHO |  |
 
 Pagamentos disponíveis para saque até 28/06/2019.
 
 O crédito em conta para correntistas da CAIXA será efetuado a partir de julho/2018 conforme tabela a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>NASCIDOS EM</p> 			</td> 			<td> 			<p>CRÉDITO EM CONTA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JULHO</p> 			</td> 			<td> 			<p>24 / 07 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGOSTO</p> 			</td> 			<td> 			<p>14 / 08 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SETEMBRO</p> 			</td> 			<td> 			<p>11 / 09 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>OUTUBRO</p> 			</td> 			<td> 			<p>16 / 10 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVEMBRO</p> 			</td> 			<td> 			<p>13 / 11 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DEZEMBRO</p> 			</td> 			<td> 			<p>11 / 12 / 2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JANEIRO</p>  			<p>FEVEREIRO</p> 			</td> 			<td> 			<p>15 / 01 / 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARÇO</p>  			<p>ABRIL</p> 			</td> 			<td> 			<p>19 / 02 / 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MAIO</p>  			<p>JUNHO</p> 			</td> 			<td> 			<p>12 / 03 / 2019</p> 			</td> 		</tr> 	</tbody> </table>
+| NASCIDOS EM | CRÉDITO EM CONTA |
+| --- | --- |
+| JULHO | 24 / 07 / 2018 |
+| AGOSTO | 14 / 08 / 2018 |
+| SETEMBRO | 11 / 09 / 2018 |
+| OUTUBRO | 16 / 10 / 2018 |
+| NOVEMBRO | 13 / 11 / 2018 |
+| DEZEMBRO | 11 / 12 / 2018 |
+| JANEIRO<br>FEVEREIRO | 15 / 01 / 2019 |
+| MARÇO<br>ABRIL | 19 / 02 / 2019 |
+| MAIO<br>JUNHO | 12 / 03 / 2019 |
 
 ## ANEXO II — CRONOGRAMA DE PAGAMENTO DOS RENDIMENTOS - EXERCÍCIO 2017/2018
 
@@ -47,7 +70,16 @@ PROGRAMA DE FORMAÇÃO DO PATRIMÔNIO DO SERVIDOR PÚBLICO - PASEP
 
 NAS AGÊNCIAS DO BANCO DO BRASIL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Final de Inscrição</p> 			</td> 			<td> 			<p>Recebem a partir de</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>26/07/2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>16/08/2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>13/09/2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>18/10/2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>20/11/2018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>17/01/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6 e 7</p> 			</td> 			<td> 			<p>21/02/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8 e 9</p> 			</td> 			<td> 			<p>14/03/2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Final de Inscrição | Recebem a partir de |
+| --- | --- |
+| 0 | 26/07/2018 |
+| 1 | 16/08/2018 |
+| 2 | 13/09/2018 |
+| 3 | 18/10/2018 |
+| 4 | 20/11/2018 |
+| 5 | 17/01/2019 |
+| 6 e 7 | 21/02/2019 |
+| 8 e 9 | 14/03/2019 |
 
 Pagamentos disponíveis para saque até 28/06/2019.
 

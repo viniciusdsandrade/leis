@@ -23,7 +23,10 @@ O MINISTRO DE ESTADO DO TRABALHO E EMPREGO, no uso das atribuições que lhe for
 
 **Art. 1º** Aprovar as metas globais para o 8º (oitavo) ciclo de avaliação de desempenho referente ao período de 1º de março de 2023 a 29 de fevereiro de 2024 para fins de apuração da Gratificação de Desempenho de Atividade de Ciência e Tecnologia (GDACT), conforme tabela:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição das Metas Globais</p></td>      <td rowspan="1" colspan="1"><p>Valor Numérico a ser Atingido no Final do Período de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolver estudos e pesquisas visando à melhoria das condições de trabalho e ao subsídio de políticas públicas de prevenção em segurança e saúde no trabalho</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Trabalhos técnicos finalizados e aprovados pela autoridade competente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaborar cursos com conteúdo relacionado à formação em segurança e saúde no trabalho na modalidade de ensino à distância</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>    </tbody>   </table>
+| Descrição das Metas Globais | Valor Numérico a ser Atingido no Final do Período de Avaliação | Unidade de Medida |
+| --- | --- | --- |
+| Desenvolver estudos e pesquisas visando à melhoria das condições de trabalho e ao subsídio de políticas públicas de prevenção em segurança e saúde no trabalho | 20 | Trabalhos técnicos finalizados e aprovados pela autoridade competente |
+| Elaborar cursos com conteúdo relacionado à formação em segurança e saúde no trabalho na modalidade de ensino à distância | 4 | Unidade |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

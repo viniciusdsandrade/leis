@@ -21,7 +21,9 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Cancelar a habilitação do laboratório abaixo relacionado na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS).
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Motivação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUISSE Controle de Qualidade EIRELI</p></td>      <td rowspan="1" colspan="1"><p>25351.764661/2020-60</p></td>      <td rowspan="1" colspan="1"><p>Avenida Presidente Affonso Camargo, 849 - módulo 4A - bairro Cristo Rei - cidade Curitiba</p></td>      <td rowspan="1" colspan="1"><p>Curitiba/PR</p></td>      <td rowspan="1" colspan="1"><p>27.016.905/0001-06</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do art. 4º, VII, da RDC nº 390/2020</p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Processo | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| SUISSE Controle de Qualidade EIRELI | 25351.764661/2020-60 | Avenida Presidente Affonso Camargo, 849 - módulo 4A - bairro Cristo Rei - cidade Curitiba | Curitiba/PR | 27.016.905/0001-06 | Descumprimento do art. 4º, VII, da RDC nº 390/2020 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

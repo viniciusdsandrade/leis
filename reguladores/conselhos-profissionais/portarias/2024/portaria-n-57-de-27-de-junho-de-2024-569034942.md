@@ -25,11 +25,19 @@ Parágrafo único: O valor adicional de R$ 1.823.000,00 (um milhão, oitocentos 
 
 1ª Dotação Orçamentária: 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.392.780,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.446.780,00</p></td>     </tr>    </tbody>   </table>
+| DISCRIMINAÇÃO | VALOR |
+| --- | --- |
+| Correntes | R$ 10.392.780,00 |
+| Capital | R$ 54.000,00 |
+| TOTAL | R$ 10.446.780,00 |
 
 1ª Reformulação Orçamentária: 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inicial</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.446.780,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplementação Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.823.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.269.780,00</p></td>     </tr>    </tbody>   </table>
+| DISCRIMINAÇÃO | VALOR |
+| --- | --- |
+| Inicial | R$ 10.446.780,00 |
+| Suplementação Despesa Corrente | R$ 1.823.000,00 |
+| TOTAL | R$ 12.269.780,00 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua deliberação.
 

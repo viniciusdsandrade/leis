@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manaus</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>5.983</p></td>      <td rowspan="1" colspan="1"><p>11/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037310/2024-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>São Félix do Xingu</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>1.463</p></td>      <td rowspan="1" colspan="1"><p>05/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037309/2024-88</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Manaus | Estiagem - 1.4.1.1.0 | 5.983 | 11/09/2024 | 59051.037310/2024-11 |
+| PA | São Félix do Xingu | Estiagem - 1.4.1.1.0 | 1.463 | 05/09/2024 | 59051.037309/2024-88 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

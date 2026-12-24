@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZONIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RJ</p></td><td><p>330490</p></td><td><p>SÃO GONÇALO</p></td><td><p>9126597</p></td><td><p>MUNICIPAL</p></td><td><p>99350</p></td><td><p>V</p></td><td><p>NÃO</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V</p></td><td><p>R$ 1.500.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZONIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330490 | SÃO GONÇALO | 9126597 | MUNICIPAL | 99350 | V | NÃO | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V | R$ 1.500.000,00 |

@@ -23,7 +23,11 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Dar provimento, por unanimidade na votação, aos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.007924/2020-02</p></td>      <td rowspan="1" colspan="1"><p>Angela Maria Dos Reis</p></td>      <td rowspan="1" colspan="1"><p>20190537942</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.009902/2021-50</p></td>      <td rowspan="1" colspan="1"><p>Severino Albani</p></td>      <td rowspan="1" colspan="1"><p>20200437866</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.010406/2021-49</p></td>      <td rowspan="1" colspan="1"><p>Vilson Domingos Lorencini</p></td>      <td rowspan="1" colspan="1"><p>20201296979</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.007924/2020-02 | Angela Maria Dos Reis | 20190537942 | Mais |
+| 2 | 21066.009902/2021-50 | Severino Albani | 20200437866 | Mais |
+| 3 | 21066.010406/2021-49 | Vilson Domingos Lorencini | 20201296979 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

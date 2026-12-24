@@ -31,4 +31,6 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Unidade Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2916.12.40</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>10,8</p></td>      <td rowspan="1" colspan="1"><p>De 2-etilexila</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>19/07/2024</p></td>      <td rowspan="1" colspan="1"><p>18/07/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Ex | Alíquota (%) | Descrição | Quota | Unidade Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2916.12.40 | - | 10,8 | De 2-etilexila | - | - | 19/07/2024 | 18/07/2025 |

@@ -39,4 +39,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 (Desabilitação de 1 proposta de Ampliação e 1 propostas de Construção de Unidades Básicas de Saúde)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da proposta</p></td>      <td rowspan="1" colspan="1"><p>Ano Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Número da portaria</p></td>      <td rowspan="1" colspan="1"><p>Data da portaria</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83102277000109003</p></td>      <td rowspan="1" colspan="1"><p>2009</p></td>      <td rowspan="1" colspan="1"><p>3172</p></td>      <td rowspan="1" colspan="1"><p>18/12/2009</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>ITAJAI</p></td>      <td rowspan="1" colspan="1"><p>Construção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11907806000115002</p></td>      <td rowspan="1" colspan="1"><p>2015</p></td>      <td rowspan="1" colspan="1"><p>1741</p></td>      <td rowspan="1" colspan="1"><p>22/10/2015</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>TACIMA</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>    </tbody>   </table>
+| Número da proposta | Ano Habilitação | Número da portaria | Data da portaria | UF | Município | Objeto |
+| --- | --- | --- | --- | --- | --- | --- |
+| 83102277000109003 | 2009 | 3172 | 18/12/2009 | SC | ITAJAI | Construção |
+| 11907806000115002 | 2015 | 1741 | 22/10/2015 | PB | TACIMA | Ampliação |

@@ -63,7 +63,11 @@ VII – Anexo Único:
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>             ITEM       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             CÓDIGO NCM/SH       </p><p></p>               </td>   </tr><tr><td>     <p>             I       </p><p></p>               </td>    <td>     <p>             aparelhos de barbear               </p><p></p>                      </td>    <td>     <p>              8212.10.20       </p><p></p>               </td>   </tr><tr><td>     <p>             II       </p><p></p>               </td>    <td>     <p>             lâminas de barbear               </p><p></p>                      </td>    <td>     <p>              8212.20.10       </p><p></p>               </td>   </tr><tr><td>     <p>             III       </p><p></p>               </td>    <td>     <p>             isqueiros de bolso,    a gás, não recarregáveis               </p><p></p>                      </td>    <td>     <p>                                    9613.10.00       </p><p></p>               </td>   </tr></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NCM/SH |
+| --- | --- | --- |
+| I | aparelhos de barbear | 8212.10.20 |
+| II | lâminas de barbear | 8212.20.10 |
+| III | isqueiros de bolso, a gás, não recarregáveis | 9613.10.00 |
 
 ”.
 
@@ -85,7 +89,12 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 I – com relação ao § 1º:
 
-<table><tr><td rowspan="2">     <p>                     </p><p></p>               </td>    <td colspan="3">     <p>             Alíquota    interna na unidade federada de destino       </p><p></p>               </td>   </tr><tr><td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             18%       </p><p></p>               </td>    <td>     <p>             19%       </p><p></p>               </td>   </tr><tr><td>     <p>             Alíquota    interestadual de 7%       </p><p></p>               </td>    <td>     <p>             45,66%       </p><p></p>               </td>    <td>     <p>             47,44%       </p><p></p>               </td>    <td>     <p>             49,26%       </p><p></p>               </td>   </tr><tr><td>     <p>             Alíquota    interestadual de 12%       </p><p></p>               </td>    <td>     <p>             37,83%       </p><p></p>               </td>    <td>     <p>             39,51%       </p><p></p>               </td>    <td>     <p>             41,23%       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>45,66%</td><td>47,44%</td><td>49,26%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>37,83%</td><td>39,51%</td><td>41,23%</td></tr>
+</table>
 
 II – nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 

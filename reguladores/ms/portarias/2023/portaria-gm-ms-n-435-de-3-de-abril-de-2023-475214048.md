@@ -37,4 +37,16 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>290860</p></td>      <td rowspan="1" colspan="1"><p>Conde</p></td>      <td rowspan="1" colspan="1"><p>8.702,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220415</p></td>      <td rowspan="1" colspan="1"><p>Francisco Macedo</p></td>      <td rowspan="1" colspan="1"><p>1.195,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220553</p></td>      <td rowspan="1" colspan="1"><p>Jurema</p></td>      <td rowspan="1" colspan="1"><p>1.685,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220750</p></td>      <td rowspan="1" colspan="1"><p>Palmeirais</p></td>      <td rowspan="1" colspan="1"><p>4.736,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220850</p></td>      <td rowspan="1" colspan="1"><p>Porto</p></td>      <td rowspan="1" colspan="1"><p>4.121,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220945</p></td>      <td rowspan="1" colspan="1"><p>Santo Antonio dos Milagres</p></td>      <td rowspan="1" colspan="1"><p>822,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220965</p></td>      <td rowspan="1" colspan="1"><p>São Francisco de Assis do Piauí</p></td>      <td rowspan="1" colspan="1"><p>1.997,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>221035</p></td>      <td rowspan="1" colspan="1"><p>São Lourenço do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2.230,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>25.491,24</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>VALOR (R$)</td></tr>
+<tr><td>BA</td><td>290860</td><td>Conde</td><td>8.702,43</td></tr>
+<tr><td>PI</td><td>220415</td><td>Francisco Macedo</td><td>1.195,54</td></tr>
+<tr><td>PI</td><td>220553</td><td>Jurema</td><td>1.685,60</td></tr>
+<tr><td>PI</td><td>220750</td><td>Palmeirais</td><td>4.736,55</td></tr>
+<tr><td>PI</td><td>220850</td><td>Porto</td><td>4.121,06</td></tr>
+<tr><td>PI</td><td>220945</td><td>Santo Antonio dos Milagres</td><td>822,11</td></tr>
+<tr><td>PI</td><td>220965</td><td>São Francisco de Assis do Piauí</td><td>1.997,42</td></tr>
+<tr><td>PI</td><td>221035</td><td>São Lourenço do Piauí</td><td>2.230,54</td></tr>
+<tr><td colspan="3">Total</td><td>25.491,24</td></tr>
+</table>

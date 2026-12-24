@@ -31,7 +31,14 @@ WALDERY RODRIGUES JÚNIOR
 
 Acréscimo no Anexo II ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table><tr></tr><tr><td rowspan="1" colspan="6"><p>R$ mil</p></td></tr><tr><td rowspan="1" colspan="1"><p>Órgãos</p></td><td rowspan="1" colspan="1"><p>Até Ago</p></td><td rowspan="1" colspan="1"><p>Até Set</p></td><td rowspan="1" colspan="1"><p>Até Out</p></td><td rowspan="1" colspan="1"><p>Até Nov</p></td><td rowspan="1" colspan="1"><p>Até Dez</p></td></tr><tr><td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td></tr><tr><td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td><td rowspan="1" colspan="1"><p>39.000</p></td><td rowspan="1" colspan="1"><p>43.500</p></td><td rowspan="1" colspan="1"><p>47.000</p></td><td rowspan="1" colspan="1"><p>47.000</p></td><td rowspan="1" colspan="1"><p>47.000</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>279.000</p></td><td rowspan="1" colspan="1"><p>283.500</p></td><td rowspan="1" colspan="1"><p>287.000</p></td><td rowspan="1" colspan="1"><p>287.000</p></td><td rowspan="1" colspan="1"><p>287.000</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>240.000</td><td>240.000</td><td>240.000</td><td>240.000</td><td>240.000</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>39.000</td><td>43.500</td><td>47.000</td><td>47.000</td><td>47.000</td></tr>
+<tr><td>Total</td><td>279.000</td><td>283.500</td><td>287.000</td><td>287.000</td><td>287.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +48,12 @@ Acréscimo no Anexo II ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONO
 
 Redução no Anexo III ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 DAS FONTES ESPECIFICADAS (1)(2) - DESPESAS ELENCADAS NA SEÇÃO I DO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019, COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "2"
 
-<table><tr></tr><tr><td rowspan="1" colspan="6"><p>R$ mil</p></td></tr><tr><td rowspan="1" colspan="1"><p>Órgãos</p></td><td rowspan="1" colspan="1"><p>Até Ago</p></td><td rowspan="1" colspan="1"><p>Até Set</p></td><td rowspan="1" colspan="1"><p>Até Out</p></td><td rowspan="1" colspan="1"><p>Até Nov</p></td><td rowspan="1" colspan="1"><p>Até Dez</p></td></tr><tr><td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td><td rowspan="1" colspan="1"><p>39.000</p></td><td rowspan="1" colspan="1"><p>43.500</p></td><td rowspan="1" colspan="1"><p>47.000</p></td><td rowspan="1" colspan="1"><p>47.000</p></td><td rowspan="1" colspan="1"><p>47.000</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>39.000</td><td>43.500</td><td>47.000</td><td>47.000</td><td>47.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,6 +63,11 @@ Redução no Anexo III ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONO
 
 Redução no Anexo X ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table><tr></tr><tr><td rowspan="1" colspan="6"><p>R$ mil</p></td></tr><tr><td rowspan="1" colspan="1"><p>Órgãos</p></td><td rowspan="1" colspan="1"><p>Até Ago</p></td><td rowspan="1" colspan="1"><p>Até Set</p></td><td rowspan="1" colspan="1"><p>Até Out</p></td><td rowspan="1" colspan="1"><p>Até Nov</p></td><td rowspan="1" colspan="1"><p>Até Dez</p></td></tr><tr><td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td><td rowspan="1" colspan="1"><p>240.000</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="6">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>240.000</td><td>240.000</td><td>240.000</td><td>240.000</td><td>240.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46680/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46680/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46680"
-sha256_texto: "65d256278cffdf233b19694a4d581f323cd0e00b96d22287431c9645c0255060"
+sha256_texto: "8114c7b0afe1f21e786e48db62ed99f9cfb82f045fc4a8f676d23e77f8c86c49"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 127, de 12 de agosto de 2013
@@ -27,11 +27,43 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA EM SÃO P
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA LAMINADO A QUENTE DECAPADA</p>    </td>    <td>    <p>            7208.26.90</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA LAMINADO A QUENTE DECAPADA</p>    </td>    <td>    <p>            7208.27.10</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA LAMINADO A QUENTE </p>    </td>    <td>    <p>            7208.38.90</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA LAMINADO A QUENTE </p>    </td>    <td>    <p>            7208.39.90</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA A FRIO</p>    </td>    <td>    <p>            7209.15.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA A FRIO</p>    </td>    <td>    <p>            7209.16.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA A FRIO</p>    </td>    <td>    <p>            7209.17.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA GALVANIZADA A QUENTE </p>    </td>    <td>    <p>            7210.49.10</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA A QUENTE DECAPADA</p>    </td>    <td>    <p>            7225.30.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>BOBINA GALVANIZADA A QUENTE </p>    </td>    <td>    <p>            7225.92.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| BOBINA LAMINADO A QUENTE DECAPADA | 7208.26.90 | 5,00% |
+| BOBINA LAMINADO A QUENTE DECAPADA | 7208.27.10 | 5,00% |
+| BOBINA LAMINADO A QUENTE | 7208.38.90 | 5,00% |
+| BOBINA LAMINADO A QUENTE | 7208.39.90 | 5,00% |
+| BOBINA A FRIO | 7209.15.00 | 5,00% |
+| BOBINA A FRIO | 7209.16.00 | 5,00% |
+| BOBINA A FRIO | 7209.17.00 | 5,00% |
+| BOBINA GALVANIZADA A QUENTE | 7210.49.10 | 5,00% |
+| BOBINA A QUENTE DECAPADA | 7225.30.00 | 5,00% |
+| BOBINA GALVANIZADA A QUENTE | 7225.92.00 | 5,00% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Finalidade</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p> Rolo    de aço laminado a  quente (NBR 5906)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.38.90</p>    <p> </p>    </td>    <td>    <p>5 %</p>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.39.90</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>Tira de    aço laminado a quente (NBR 5906)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.40.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>Blank de    aço laminado a quente  (NBR 5906)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.51.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.52.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.53.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7208.54.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.15.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.16.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.17.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.18.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.25.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.26.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.27.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7209.28.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7210.28.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7210.30.10</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>Chapa de    aço zincada a quente (NBR 7008)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7210.49.10</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7211.23.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>   <tr>    <td>    <p>Rolo de    aço laminado a quente (NBR 5906)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7212.30.00</p>    </td>    <td>    <p>5,00%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Rolo de aço laminado a quente (NBR 5906) | Industrialização | 7208.38.90 | 5 % |
+|  | Industrialização | 7208.39.90 | 5,00% |
+| Tira de aço laminado a quente (NBR 5906) | Industrialização | 7208.40.00 | 5,00% |
+| Blank de aço laminado a quente (NBR 5906) | Industrialização | 7208.51.00 | 5,00% |
+|  | Industrialização | 7208.52.00 | 5,00% |
+|  | Industrialização | 7208.53.00 | 5,00% |
+|  | Industrialização | 7208.54.00 | 5,00% |
+|  | Industrialização | 7209.15.00 | 5,00% |
+|  | Industrialização | 7209.16.00 | 5,00% |
+|  | Industrialização | 7209.17.00 | 5,00% |
+|  | Industrialização | 7209.18.00 | 5,00% |
+|  | Industrialização | 7209.25.00 | 5,00% |
+|  | Industrialização | 7209.26.00 | 5,00% |
+|  | Industrialização | 7209.27.00 | 5,00% |
+|  | Industrialização | 7209.28.00 | 5,00% |
+|  | Industrialização | 7210.28.00 | 5,00% |
+|  | Industrialização | 7210.30.10 | 5,00% |
+| Chapa de aço zincada a quente (NBR 7008) | Industrialização | 7210.49.10 | 5,00% |
+|  | Industrialização | 7211.23.00 | 5,00% |
+| Rolo de aço laminado a quente (NBR 5906) | Industrialização | 7212.30.00 | 5,00% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

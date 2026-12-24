@@ -23,7 +23,22 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam alteradas as alíquotas dos códigos tarifários da Nomenclatura Comum do Mercosul, que compõem a Tarifa Externa Comum - TEC, de que trata o Anexo I da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.10</p></td>      <td rowspan="1" colspan="1"><p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes com rodas; carrinhos para bonecos</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.21</p></td>      <td rowspan="1" colspan="1"><p>Bonecos, mesmo vestidos, com mecanismo a corda ou elétrico</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.22</p></td>      <td rowspan="1" colspan="1"><p>Outros bonecos, mesmo vestidos</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.31</p></td>      <td rowspan="1" colspan="1"><p>Com enchimento</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.39</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.40</p></td>      <td rowspan="1" colspan="1"><p>Trens elétricos, incluindo os trilhos, sinais e outros acessórios</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.50</p></td>      <td rowspan="1" colspan="1"><p>Modelos reduzidos, mesmo animados, em conjuntos para montagem, exceto os do item 9503.00.40</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.60</p></td>      <td rowspan="1" colspan="1"><p>Outros conjuntos e brinquedos, para construção</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.70</p></td>      <td rowspan="1" colspan="1"><p>Quebra-cabeças (<em>puzzles</em>)</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.80</p></td>      <td rowspan="1" colspan="1"><p>Outros brinquedos, apresentados em sortidos ou em panóplias</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.91</p></td>      <td rowspan="1" colspan="1"><p>Instrumentos e aparelhos musicais, de brinquedo</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.97</p></td>      <td rowspan="1" colspan="1"><p>Outros brinquedos, com motor elétrico</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.98</p></td>      <td rowspan="1" colspan="1"><p>Outros brinquedos, com motor não elétrico</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9503.00.99</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | TEC (%) |
+| --- | --- | --- |
+| 9503.00.10 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes com rodas; carrinhos para bonecos | 20 |
+| 9503.00.21 | Bonecos, mesmo vestidos, com mecanismo a corda ou elétrico | 20 |
+| 9503.00.22 | Outros bonecos, mesmo vestidos | 20 |
+| 9503.00.31 | Com enchimento | 20 |
+| 9503.00.39 | Outros | 20 |
+| 9503.00.40 | Trens elétricos, incluindo os trilhos, sinais e outros acessórios | 20 |
+| 9503.00.50 | Modelos reduzidos, mesmo animados, em conjuntos para montagem, exceto os do item 9503.00.40 | 20 |
+| 9503.00.60 | Outros conjuntos e brinquedos, para construção | 20 |
+| 9503.00.70 | Quebra-cabeças (*puzzles*) | 20 |
+| 9503.00.80 | Outros brinquedos, apresentados em sortidos ou em panóplias | 20 |
+| 9503.00.91 | Instrumentos e aparelhos musicais, de brinquedo | 20 |
+| 9503.00.97 | Outros brinquedos, com motor elétrico | 20 |
+| 9503.00.98 | Outros brinquedos, com motor não elétrico | 20 |
+| 9503.00.99 | Outros | 20 |
 
 **Art. 2º** Esta Resolução entrará em vigor na data de sua publicação, produzindo efeitos a partir de 1º de dezembro de 2020.
 

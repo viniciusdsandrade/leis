@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43899"
-sha256_texto: "c804e86f8573d099714a6b130323547273211c15bc739fd7351221d0f6050c77"
+sha256_texto: "6001d02b1d9a637218fe7fd8055c25f79fc2c9063d685fdd6101403812e866b1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 151, de 16 de julho de 2013
@@ -39,4 +39,7 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>12.654.721/0001-02 </p>    </td>    <td>    <p>TERRA DO ZEBU (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376 ml até 670 ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>86.364.023/0001-09 </p>    </td>    <td>    <p>DONA BEJA (RECIPIENTE    NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180 ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.654.721/0001-02 | TERRA DO ZEBU (RECIPIENTE NAO-RETORNAVEL) | De 376 ml até 670 ml | 2208.40.00 | N |
+| 86.364.023/0001-09 | DONA BEJA (RECIPIENTE NAO-RETORNAVEL) | Até 180 ml | 2208.40.00 | G |

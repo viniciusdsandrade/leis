@@ -21,7 +21,14 @@ A CORREGEDORA-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, in
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiânia-GO</p></td>      <td rowspan="1" colspan="1"><p>04 e 05 de novembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palmas-TO</p></td>      <td rowspan="1" colspan="1"><p>07 e 08 de novembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Montes Claros-TO</p></td>      <td rowspan="1" colspan="1"><p>25 e 26 de novembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uberlândia-MG</p></td>      <td rowspan="1" colspan="1"><p>28 e 29 de novembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Altamira-PA</p></td>      <td rowspan="1" colspan="1"><p>09 e 10 de dezembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manaus-AM</p></td>      <td rowspan="1" colspan="1"><p>12 e 13 de dezembro de 2024</p></td>     </tr>    </tbody>   </table>
+| UNIDADES | DATAS |
+| --- | --- |
+| Goiânia-GO | 04 e 05 de novembro de 2024 |
+| Palmas-TO | 07 e 08 de novembro de 2024 |
+| Montes Claros-TO | 25 e 26 de novembro de 2024 |
+| Uberlândia-MG | 28 e 29 de novembro de 2024 |
+| Altamira-PA | 09 e 10 de dezembro de 2024 |
+| Manaus-AM | 12 e 13 de dezembro de 2024 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

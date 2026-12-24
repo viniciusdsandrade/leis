@@ -41,11 +41,23 @@ HOSPITAL DIA: 12.04
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São José dos Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.186.053/0001-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2748029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de São José dos Campos
+
+II - CNPJ: 45.186.053/0001-87
+
+III - CNES: 2748029
+
+IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Congregação de Santa Catarina - Casa de Saúde São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.922.168/0003-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2271443</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Macedo Sobrinho, nº 21, Bairro: Humaita, Rio de Janeiro/RJ, CEP: 22.271-080.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Congregação de Santa Catarina - Casa de Saúde São José
+
+II - CNPJ: 60.922.168/0003-48
+
+III - CNES: 2271443
+
+IV - endereço: Rua Macedo Sobrinho, nº 21, Bairro: Humaita, Rio de Janeiro/RJ, CEP: 22.271-080.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

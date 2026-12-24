@@ -41,4 +41,51 @@ GILBERTO OCCHI
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p>Anexo I</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>AC</p></td><td><p>120080</p></td><td><p>Porto Acre</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo II</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>Taquarana</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo III</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>MA</p></td><td><p>210020</p></td><td><p>Alcântara</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210095</p></td><td><p>Arame</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210135</p></td><td><p>Bacurituba</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210465</p></td><td><p>Governador Newton Bello</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210510</p></td><td><p>Icatu</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210635</p></td><td><p>Marajá do Sena</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210690</p></td><td><p>Monção</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210760</p></td><td><p>Palmeirândia</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210805</p></td><td><p>Paulino Neves</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210825</p></td><td><p>Pedro do Rosário</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210840</p></td><td><p>Peri Mirim</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210940</p></td><td><p>Primeira Cruz</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210975</p></td><td><p>Santa Filomena do Maranhão</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211027</p></td><td><p>Santo Amaro do Maranhão</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211080</p></td><td><p>São Félix de Balsas</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211090</p></td><td><p>São Francisco do Maranhão</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211140</p></td><td><p>São Luís Gonzaga do Maranhão</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211170</p></td><td><p>São Vicente Ferrer</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211178</p></td><td><p>Serrano do Maranhão</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo IV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>MG</p></td><td><p>315057</p></td><td><p>Pintópolis</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo V</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>PA</p></td><td><p>150250</p></td><td><p>Chaves</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150276</p></td><td><p>Cumaru do Norte</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150350</p></td><td><p>Irituia</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo VI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>RO</p></td><td><p>110070</p></td><td><p>Campo Novo de Rondônia</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo VII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>RR</p></td><td><p>140005</p></td><td><p>Alto Alegre</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>RR</p></td><td><p>140002</p></td><td><p>Amajari</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>RR</p></td><td><p>140040</p></td><td><p>Normandia</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>RR</p></td><td><p>140070</p></td><td><p>Uiramutã</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo VIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciado</p></td><td><p>UOM Credenciado Atual</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>3</p></td><td><p>0</p></td></tr></table>
+| Anexo I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| AC | 120080 | Porto Acre | 1 | 0 |
+| Anexo II |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| AL | 270910 | Taquarana | 1 | 0 |
+| Anexo III |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| MA | 210020 | Alcântara | 1 | 0 |
+| MA | 210095 | Arame | 1 | 0 |
+| MA | 210135 | Bacurituba | 1 | 0 |
+| MA | 210465 | Governador Newton Bello | 1 | 0 |
+| MA | 210510 | Icatu | 1 | 0 |
+| MA | 210635 | Marajá do Sena | 1 | 0 |
+| MA | 210690 | Monção | 1 | 0 |
+| MA | 210760 | Palmeirândia | 1 | 0 |
+| MA | 210805 | Paulino Neves | 1 | 0 |
+| MA | 210825 | Pedro do Rosário | 1 | 0 |
+| MA | 210840 | Peri Mirim | 1 | 0 |
+| MA | 210940 | Primeira Cruz | 1 | 0 |
+| MA | 210975 | Santa Filomena do Maranhão | 1 | 0 |
+| MA | 211027 | Santo Amaro do Maranhão | 1 | 0 |
+| MA | 211080 | São Félix de Balsas | 1 | 0 |
+| MA | 211090 | São Francisco do Maranhão | 1 | 0 |
+| MA | 211140 | São Luís Gonzaga do Maranhão | 1 | 0 |
+| MA | 211170 | São Vicente Ferrer | 1 | 0 |
+| MA | 211178 | Serrano do Maranhão | 1 | 0 |
+| Anexo IV |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| MG | 315057 | Pintópolis | 1 | 0 |
+| Anexo V |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| PA | 150250 | Chaves | 1 | 0 |
+| PA | 150276 | Cumaru do Norte | 1 | 0 |
+| PA | 150350 | Irituia | 1 | 0 |
+| Anexo VI |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| RO | 110070 | Campo Novo de Rondônia | 1 | 0 |
+| Anexo VII |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| RR | 140005 | Alto Alegre | 1 | 0 |
+| RR | 140002 | Amajari | 1 | 0 |
+| RR | 140040 | Normandia | 1 | 0 |
+| RR | 140070 | Uiramutã | 1 | 0 |
+| Anexo VIII |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciado | UOM Credenciado Atual |
+| SP | 355030 | São Paulo | 3 | 0 |

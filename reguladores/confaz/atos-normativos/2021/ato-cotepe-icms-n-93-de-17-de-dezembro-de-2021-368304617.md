@@ -25,7 +25,13 @@ CONSIDERANDO as solicitações da Secretaria da Fazenda e Planejamento de São P
 
 **Art. 1º** Os itens 21 a 22 ficam acrescidos no campo referente ao Estado de São Paulo do Anexo Único do Ato COTEPE/ICMS nº 2, de 03 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>03.024.705/0001-37</p></td>      <td rowspan="1" colspan="1"><p>181.175.330.112</p></td>      <td rowspan="1" colspan="1"><p>GAS BRASILIANO DISTRIBUIDORA S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>02.270.689/0018-48</p></td>      <td rowspan="1" colspan="1"><p>352.027.960.116</p></td>      <td rowspan="1" colspan="1"><p>REPSOL SINOPEC BRASIL S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>21</td><td>SP</td><td>03.024.705/0001-37</td><td>181.175.330.112</td><td>GAS BRASILIANO DISTRIBUIDORA S/A</td></tr>
+<tr><td>22</td><td>SP</td><td>02.270.689/0018-48</td><td>352.027.960.116</td><td>REPSOL SINOPEC BRASIL S/A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

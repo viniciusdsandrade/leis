@@ -27,7 +27,18 @@ BRUNO MARTINS RODRIGUES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ANEXO: RELATÓRIO DE ACOMPANHAMENTO DO TELETRABALHO (RA/ANS 68, art. 13, caput)</p></td></tr><tr><td></td></tr><tr><td><p>DIRETORIA: Diretoria de Gestão (Portaria nº15, de 18/02/2018)</p></td></tr><tr><td><p>Período do Teletrabalho:</p></td><td><p>01/07/2019</p></td><td><p>a</p></td><td><p>30/09/2019</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMINISTRATIVA (*)</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO (**)</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>COARR</p></td><td><p>5</p></td><td><p>111%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>COEFI</p></td><td><p>2</p></td><td><p>137%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CCPAR</p></td><td><p>2</p></td><td><p>137%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>COGEC</p></td><td><p>2</p></td><td><p>105%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CGDOC</p></td><td><p>3</p></td><td><p>102%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CAD/DF</p></td><td><p>3</p></td><td><p>152%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>ASSAF</p></td><td><p>2</p></td><td><p>117%</p></td></tr></table>
+| ANEXO: RELATÓRIO DE ACOMPANHAMENTO DO TELETRABALHO (RA/ANS 68, art. 13, caput) |  |  |  |
+| --- | --- | --- | --- |
+| DIRETORIA: Diretoria de Gestão (Portaria nº15, de 18/02/2018) |  |  |  |
+| Período do Teletrabalho: | 01/07/2019 | a | 30/09/2019 |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMINISTRATIVA (\*) | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO (\*\*) |
+| 001/2018/DIGES | COARR | 5 | 111% |
+| 001/2018/DIGES | COEFI | 2 | 137% |
+| 001/2018/DIGES | CCPAR | 2 | 137% |
+| 001/2018/DIGES | COGEC | 2 | 105% |
+| 001/2018/DIGES | CGDOC | 3 | 102% |
+| 001/2018/DIGES | CAD/DF | 3 | 152% |
+| 001/2018/DIGES | ASSAF | 2 | 117% |
 
 (\*) As demais Unidades Organizacionais não tiveram servidores em regime de teletrabalho no período.
 

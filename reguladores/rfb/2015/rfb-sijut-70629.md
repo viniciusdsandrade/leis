@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70629/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70629"
-sha256_texto: "5b16617390def961b180fa69695c1d84f2c43ae127ecc6422b284b23516ca7b2"
+sha256_texto: "774093026185c4e75c79e4e903912833fffc62f11fc968d19c5a27de3936e4d2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 76, de 21 de dezembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da empresa abaixo identificada, em virtude de não ter sido localizada no endereço constante do CNPJ.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.023.253/0001-05</p>  			</td>  			<td>  				<p>ALLIANCE  				MANUTENCAO E SERVICOS LTDA- ME</p>  			</td>  			<td>  				<p>10580.729583/2015-19</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 11.023.253/0001-05 | ALLIANCE MANUTENCAO E SERVICOS LTDA- ME | 10580.729583/2015-19 |
 
 .
 

@@ -21,7 +21,16 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTA, no uso da comp
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Cotegipe</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>50</p></td><td><p>28/11/2019</p></td><td><p>59051.007749/2020-87</p></td></tr><tr><td><p>BA</p></td><td><p>Itambé</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>078</p></td><td><p>04/12/2019</p></td><td><p>59051.007754/2019-56</p></td></tr><tr><td><p>BA</p></td><td><p>Maetinga</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>090</p></td><td><p>05/12/2019</p></td><td><p>59051.007798/2020-10</p></td></tr><tr><td><p>BA</p></td><td><p>Remanso</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2565</p></td><td><p>23/12/2019</p></td><td><p>59051.007775/2020-13</p></td></tr><tr><td><p>CE</p></td><td><p>Caririaçu</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>25</p></td><td><p>10/10/2019</p></td><td><p>59051.007797/2020-75</p></td></tr><tr><td><p>MT</p></td><td><p>Cáceres</p></td><td><p>Tempestade Local Convectiva/ Vendaval - 1.3.2.1.5</p></td><td><p>754</p></td><td><p>20/12/2019</p></td><td><p>59051.007762/2019-01</p></td></tr><tr><td><p>RS</p></td><td><p>Itapuca</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>057</p></td><td><p>05/11/2019</p></td><td><p>59051.007751/2019-12</p></td></tr><tr><td><p>SE</p></td><td><p>Tobias Barreto</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>1301</p></td><td><p>20/12/2019</p></td><td><p>59051.007776/2020-50</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Cotegipe | Estiagem - 1.4.1.1.0 | 50 | 28/11/2019 | 59051.007749/2020-87 |
+| BA | Itambé | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 078 | 04/12/2019 | 59051.007754/2019-56 |
+| BA | Maetinga | Estiagem - 1.4.1.1.0 | 090 | 05/12/2019 | 59051.007798/2020-10 |
+| BA | Remanso | Estiagem - 1.4.1.1.0 | 2565 | 23/12/2019 | 59051.007775/2020-13 |
+| CE | Caririaçu | Seca - 1.4.1.2.0 | 25 | 10/10/2019 | 59051.007797/2020-75 |
+| MT | Cáceres | Tempestade Local Convectiva/ Vendaval - 1.3.2.1.5 | 754 | 20/12/2019 | 59051.007762/2019-01 |
+| RS | Itapuca | Enxurradas - 1.2.2.0.0 | 057 | 05/11/2019 | 59051.007751/2019-12 |
+| SE | Tobias Barreto | Seca - 1.4.1.2.0 | 1301 | 20/12/2019 | 59051.007776/2020-50 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

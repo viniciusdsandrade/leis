@@ -27,7 +27,13 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados-UCP no estabelecimento a seguir relacionado, com dois módulos de 20 leitos cada.
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Estado / Município</p></td><td><p>AL / Coruripe</p></td></tr><tr><td><p>Hospital</p></td><td><p>Carvalho Beltrão Serviços de Saúde Ltda</p></td></tr><tr><td><p>Nº leitos</p></td><td><p>40</p></td></tr><tr><td><p>CNES</p></td><td><p>2010356</p></td></tr><tr><td><p>CNPJ</p></td><td><p>35.642.172/0001-43</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Estado / Município | AL / Coruripe |
+| Hospital | Carvalho Beltrão Serviços de Saúde Ltda |
+| Nº leitos | 40 |
+| CNES | 2010356 |
+| CNPJ | 35.642.172/0001-43 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde - SAS/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6, de 28 de setembro de 2017, Capítulo II, Seção XI, artigos 948 a 966, terão suspensos os efeitos de seu cadastramento.
 

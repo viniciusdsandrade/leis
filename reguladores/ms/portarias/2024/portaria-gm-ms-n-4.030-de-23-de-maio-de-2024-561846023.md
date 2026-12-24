@@ -39,4 +39,8 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Miradouro</p></td>      <td rowspan="1" colspan="1"><p>314210</p></td>      <td rowspan="1" colspan="1"><p>R$ 22.302,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Amparo</p></td>      <td rowspan="1" colspan="1"><p>350190</p></td>      <td rowspan="1" colspan="1"><p>R$ 129.260,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Joanópolis</p></td>      <td rowspan="1" colspan="1"><p>352550</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.606,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| MG | Miradouro | 314210 | R$ 22.302,00 |
+| SP | Amparo | 350190 | R$ 129.260,00 |
+| SP | Joanópolis | 352550 | R$ 19.606,00 |

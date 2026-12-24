@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3677/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3677/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3677"
-sha256_texto: "fb762094c24bbc8904fce238af87c7ccf78d5b84e127186abdd3abb0f08e92e7"
+sha256_texto: "38c6c8ef37f0e35ca3f53762fa3bb2c082cc76f3f67b296ce941303ac8338291"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 12, de 7 de abril de 2003
@@ -31,4 +31,22 @@ ANEXO ÚNICO
 
 Nome do veículo: Ducato Minibus Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Fiat Modelo: Ducato Versão: Minibus Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do    veículo: Ducato Minibus</p>    <p>Capacidade de    transporte: 16 (dezesseis) pessoas sentadas,</p>     <p>incluindo o    motorista</p>    <p>Tipo de    Ignição: por compressão a diesel</p>    <p>Cilindradas:    2.800cm³</p>    <p>Marca: Fiat</p>    <p>Modelo:    Ducato</p>    <p>Versão:    Minibus</p>     <p>Fabricante:    Iveco Fiat Brasil Ltda - Brasil</p>    <p>Ano/modelo:    2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Ducato Minibus
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas,
+
+incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Fiat
+
+Modelo: Ducato
+
+Versão: Minibus
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2003

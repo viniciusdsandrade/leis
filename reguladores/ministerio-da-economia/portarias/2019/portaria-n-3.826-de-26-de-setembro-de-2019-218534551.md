@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Laurenti Equipamentos para Processamento de Dados Eireli., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 62.807.599/0001-27, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Terminal de Autoatendimento Multifuncional, com Recursos Multimidias incorporados e Rede Wi-fi</p></td><td><p>TSC 4213, TSC 4214 e TSC 4600</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Terminal de Autoatendimento Multifuncional, com Recursos Multimidias incorporados e Rede Wi-fi | TSC 4213, TSC 4214 e TSC 4600 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

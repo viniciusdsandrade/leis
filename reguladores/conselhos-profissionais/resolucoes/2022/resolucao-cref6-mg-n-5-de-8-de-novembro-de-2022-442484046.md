@@ -29,7 +29,21 @@ Marco Túlio Maciel Pinheiro
 
 ## ANEXO I — Orçamento Para O Exercício de 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>DESCRIÇÃO DAS RECEITAS (VALORES EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Anuidades para 2023</p></td>      <td rowspan="1" colspan="1"><p>11.787.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Expansão para 2023</p></td>      <td rowspan="1" colspan="1"><p>1.023.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Ganhos Financeiros</p></td>      <td rowspan="1" colspan="1"><p>475.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Multas, Emolumentos e Taxas</p></td>      <td rowspan="1" colspan="1"><p>137.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>13.422,000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DESCRIÇÃO DAS DESPESAS (VALORES EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>5.300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços e Encargos</p></td>      <td rowspan="1" colspan="1"><p>6.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Investimento de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.122.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>13.422.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">DESCRIÇÃO DAS RECEITAS (VALORES EM R$)</td></tr>
+<tr><td>1</td><td>Receitas de Anuidades para 2023</td><td>11.787.000,00</td></tr>
+<tr><td>2</td><td>Expansão para 2023</td><td>1.023.000,00</td></tr>
+<tr><td>3</td><td>Ganhos Financeiros</td><td>475.300,00</td></tr>
+<tr><td>4</td><td>Multas, Emolumentos e Taxas</td><td>137.000,00</td></tr>
+<tr><td></td><td>TOTAL</td><td>13.422,000,00</td></tr>
+<tr><td colspan="3">DESCRIÇÃO DAS DESPESAS (VALORES EM R$)</td></tr>
+<tr><td>1</td><td>Pessoal</td><td>5.300.000,00</td></tr>
+<tr><td>2</td><td>Material de Consumo</td><td>1.000.000,0</td></tr>
+<tr><td>3</td><td>Outros Serviços e Encargos</td><td>6.000.000,00</td></tr>
+<tr><td>5</td><td>Investimento de Capital</td><td>1.122.000,00</td></tr>
+<tr><td></td><td>TOTAL</td><td>13.422.000,00</td></tr>
+</table>
 
 O presente orçamento considera a arrecadação de 80% da Anuidade de 2023.
 

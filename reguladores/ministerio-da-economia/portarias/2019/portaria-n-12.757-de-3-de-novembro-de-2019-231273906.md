@@ -29,8 +29,39 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24205 - Agência Espacial Brasileira</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2056</p></td><td><p>Política Espacial</p></td><td><p>2.824.489</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 572</p></td><td><p>2056 20VC</p></td><td><p>Desenvolvimento, Lançamento e Operação de Satélites, com a Infraestrutura Associada</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>824.489</p></td></tr><tr><td><p>19 572</p></td><td><p>2056 20VC 0001</p></td><td><p>Desenvolvimento, Lançamento e Operação de Satélites, com a Infraestrutura Associada - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>824.489</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>824.489</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 572</p></td><td><p>2056 154L</p></td><td><p>Implementação do Plano de Absorção e Transferência de Tecnologia no Âmbito do Satélite Geoestacionário de Defesa e Comunicações Estratégicas - SGDC</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td><p>19 572</p></td><td><p>2056 154L 0001</p></td><td><p>Implementação do Plano de Absorção e Transferência de Tecnologia no Âmbito do Satélite Geoestacionário de Defesa e Comunicações Estratégicas - SGDC - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.824.489</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.824.489</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24205 - Agência Espacial Brasileira |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2056 | Política Espacial | 2.824.489 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 572 | 2056 20VC | Desenvolvimento, Lançamento e Operação de Satélites, com a Infraestrutura Associada |  |  |  |  |  |  | 824.489 |
+| 19 572 | 2056 20VC 0001 | Desenvolvimento, Lançamento e Operação de Satélites, com a Infraestrutura Associada - Nacional |  |  |  |  |  |  | 824.489 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 824.489 |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 19 572 | 2056 154L | Implementação do Plano de Absorção e Transferência de Tecnologia no Âmbito do Satélite Geoestacionário de Defesa e Comunicações Estratégicas - SGDC |  |  |  |  |  |  | 2.000.000 |
+| 19 572 | 2056 154L 0001 | Implementação do Plano de Absorção e Transferência de Tecnologia no Âmbito do Satélite Geoestacionário de Defesa e Comunicações Estratégicas - SGDC - Nacional |  |  |  |  |  |  | 2.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 2.000.000 |
+| TOTAL - FISCAL | 2.824.489 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.824.489 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24205 - Agência Espacial Brasileira</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2056</p></td><td><p>Política Espacial</p></td><td><p>2.824.489</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 572</p></td><td><p>2056 20VB</p></td><td><p>Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.824.489</p></td></tr><tr><td><p>19 572</p></td><td><p>2056 20VB 0001</p></td><td><p>Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.824.489</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>824.489</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.824.489</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.824.489</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24205 - Agência Espacial Brasileira |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2056 | Política Espacial | 2.824.489 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 572 | 2056 20VB | Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial |  |  |  |  |  |  | 2.824.489 |
+| 19 572 | 2056 20VB 0001 | Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial - Nacional |  |  |  |  |  |  | 2.824.489 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 2.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 824.489 |
+| TOTAL - FISCAL | 2.824.489 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.824.489 |  |  |  |  |  |  |  |  |

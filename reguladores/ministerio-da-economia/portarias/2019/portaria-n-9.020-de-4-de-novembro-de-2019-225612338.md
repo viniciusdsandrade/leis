@@ -33,4 +33,10 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>18.000.000</p></td><td><p>18.000.000</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>1.222.995</p></td><td><p>0</p></td><td><p>0</p></td><td><p>21.893.956</p></td><td><p>23.116.951</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>1.222.995</p></td><td><p>0</p></td><td><p>0</p></td><td><p>39.893.956</p></td><td><p>41.116.951</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 52000 | Ministério da Defesa | 0 | 0 | 0 | 18.000.000 | 18.000.000 |
+| 53000 | Ministério do Desenvolvimento Regional | 1.222.995 | 0 | 0 | 21.893.956 | 23.116.951 |
+|  | TOTAL | 1.222.995 | 0 | 0 | 39.893.956 | 41.116.951 |

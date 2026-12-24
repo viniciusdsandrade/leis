@@ -35,7 +35,13 @@ CONVÊNIO
 
 Passa a vigorar com a seguinte redação o item VII do Anexo ao Convênio ICMS 74/94 , de 30 de junho de 1994:
 
-<table><tr><td>               <p>      ITEM     </p>    </td>    <td>               <p>      ESPECIFICAÇÃO     </p>    </td>    <td>               <p>      CÓDIGO NBM/SH     </p>    </td>   </tr><tr><td>               <p>      "VII     </p>    </td>    <td>               <p>      Ceras, encáusticas, preparações e outros     </p>    </td>    <td>               <p>      3404.90.0199     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td>               <p>      3404.90.0200     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td>               <p>      3405.20.0000     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>     </p>    </td>    <td>               <p>      3405.30.0000     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td>               <p>      3405.90.0000"     </p>    </td>   </tr></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NBM/SH |
+| --- | --- | --- |
+| "VII | Ceras, encáusticas, preparações e outros | 3404.90.0199 |
+|  |  | 3404.90.0200 |
+|  |  | 3405.20.0000 |
+|  |  | 3405.30.0000 |
+|  |  | 3405.90.0000" |
 
 Cláusula segunda
 

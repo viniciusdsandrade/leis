@@ -153,7 +153,31 @@ Revisão do ECF da marca CORISCO, tipo ECF-IF, modelo ECF-IF CT7000-V3, aprovado
 
 2.5.3. a placa fiscal possui os seguintes jumpers, conectores, interruptores e portas de comunicação:
 
-<table><tr><td>     <p>      Identificação     </p>    </td>    <td>     <p>      Tipo de Jumper     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      ST1     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Habilita/Desabilita a intervenção técnica     </p>    </td>   </tr><tr><td>     <p>      ST2     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Permite colocar a memória de trabalho no estado de    iniciação     </p>    </td>   </tr><tr><td>     <p>      ST3     </p>    </td>    <td>     <p>      Fio fechado 1x2     </p>    </td>    <td>     <p>      Seleção da memória do Software Básico     </p>    </td>   </tr><tr><td>     <p>      ST4     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Conexão com o botão fiscal     </p>    </td>   </tr><tr><td>     <p>      ST5     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Previsto para seleção 5 volts; não utilizado nesta    versão     </p>    </td>   </tr><tr><td>     <p>      ST6     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Define capacidade da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      ST7     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Define capacidade da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      ST8     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Habilita/Desabilita a programação do relógio     </p>    </td>   </tr><tr><td>     <p>      ST9     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Define capacidade da Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      ST10     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Seleção do tamanho da memória Software Básico     </p>    </td>   </tr><tr><td>     <p>      Identificação     </p>    </td>    <td>     <p>      Tipo de Conector     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      CN1     </p>    </td>    <td>     <p>      Barra de pinos 1x6     </p>    </td>    <td>     <p>      Conexão do leitor de cartão magnético     </p>    </td>   </tr><tr><td>     <p>      CN2     </p>    </td>    <td>     <p>      Barra de pinos 1x3     </p>    </td>    <td>     <p>                          Conexão ao    botão de Reset     </p>    </td>   </tr><tr><td>     <p>             CN3       </p><p></p>               </td>    <td>     <p>      DB9 fêmea     </p>    </td>    <td>     <p>                          Não existente     </p>    </td>   </tr><tr><td>     <p>      CN4     </p>    </td>    <td>     <p>      Barra de pinos 2x3     </p>    </td>    <td>     <p>      Interface Serial RS 232-C, sem função     </p>    </td>   </tr><tr><td>     <p>      CN5     </p>    </td>    <td>     <p>      Barra de pinos 2x12     </p>    </td>    <td>     <p>      Interface com a placa de potência que aciona o    mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      CN6     </p>    </td>    <td>     <p>      Barra de pinos 2x17     </p>    </td>    <td>     <p>      Interface com a Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      CN7     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Conexão de “led” de sinalização (sem função)     </p>    </td>   </tr><tr><td>     <p>      CN8     </p>    </td>    <td>     <p>      RJ11     </p>    </td>    <td>     <p>      Interface com a gaveta de valores     </p>    </td>   </tr><tr><td>     <p>             CN9       </p><p></p>               </td>    <td>     <p>      Conector RJ45     </p>    </td>    <td>     <p>      Não existente     </p>    </td>   </tr><tr><td>     <p>      CN10     </p>    </td>    <td>     <p>      Header                          1x4     </p>    </td>    <td>     <p>      Alimentação DC regulada da Placa Controladora Fiscal     </p>    </td>   </tr><tr><td>     <p>      CN11     </p>    </td>    <td>     <p>      Conector     </p>    </td>    <td>     <p>      Alimentação DC não regulada     </p>    </td>   </tr><tr><td>     <p>      CN12     </p>    </td>    <td>     <p>      Barra de pinos 2x4     </p>    </td>    <td>     <p>      Interface serial RS 232-C, conexão com DB(fêmea) para    comunicação com PC (aplicativo)                         </p>    </td>   </tr></table>
+| Identificação | Tipo de Jumper | Função |
+| --- | --- | --- |
+| ST1 | Barra de pinos 1x2 | Habilita/Desabilita a intervenção técnica |
+| ST2 | Barra de pinos 1x2 | Permite colocar a memória de trabalho no estado de iniciação |
+| ST3 | Fio fechado 1x2 | Seleção da memória do Software Básico |
+| ST4 | Barra de pinos 1x2 | Conexão com o botão fiscal |
+| ST5 | Barra de pinos 1x2 | Previsto para seleção 5 volts; não utilizado nesta versão |
+| ST6 | Fio fechado 2x3 | Define capacidade da Memória Fiscal |
+| ST7 | Fio fechado 2x3 | Define capacidade da Memória Fiscal |
+| ST8 | Barra de pinos 1x2 | Habilita/Desabilita a programação do relógio |
+| ST9 | Fio fechado 2x3 | Define capacidade da Memória Fiscal |
+| ST10 | Fio fechado 2x3 | Seleção do tamanho da memória Software Básico |
+| Identificação | Tipo de Conector | Função |
+| CN1 | Barra de pinos 1x6 | Conexão do leitor de cartão magnético |
+| CN2 | Barra de pinos 1x3 | Conexão ao botão de Reset |
+| CN3 | DB9 fêmea | Não existente |
+| CN4 | Barra de pinos 2x3 | Interface Serial RS 232-C, sem função |
+| CN5 | Barra de pinos 2x12 | Interface com a placa de potência que aciona o mecanismo impressor |
+| CN6 | Barra de pinos 2x17 | Interface com a Memória Fiscal |
+| CN7 | Barra de pinos 1x2 | Conexão de “led” de sinalização (sem função) |
+| CN8 | RJ11 | Interface com a gaveta de valores |
+| CN9 | Conector RJ45 | Não existente |
+| CN10 | Header 1x4 | Alimentação DC regulada da Placa Controladora Fiscal |
+| CN11 | Conector | Alimentação DC não regulada |
+| CN12 | Barra de pinos 2x4 | Interface serial RS 232-C, conexão com DB(fêmea) para comunicação com PC (aplicativo) |
 
 2.5.4. Memória Fiscal:
 

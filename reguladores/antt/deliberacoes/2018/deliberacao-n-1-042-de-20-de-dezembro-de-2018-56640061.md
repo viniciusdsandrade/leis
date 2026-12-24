@@ -31,4 +31,10 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>AMATUR AMAZÔNIA TURISMO LTDA</p></td><td><p>34.805.903/0001-61</p></td><td><p>65</p></td></tr><tr><td><p>EXPRESSO BRASILEIRO VIAÇÃO LTDA</p></td><td><p>60.765.633/0001-12</p></td><td><p>117</p></td></tr><tr><td><p>EXPRESSO SATÉLITE NORTE LTDA</p></td><td><p>01.031.060/0001-34</p></td><td><p>28</p></td></tr><tr><td><p>VIACÃO COMETA S/A</p></td><td><p>61.084.018/0001-03</p></td><td><p>74</p></td></tr><tr><td><p>VIAÇÃO GARCIA LTDA</p></td><td><p>78.586.674/0001-07</p></td><td><p>11</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| AMATUR AMAZÔNIA TURISMO LTDA | 34.805.903/0001-61 | 65 |
+| EXPRESSO BRASILEIRO VIAÇÃO LTDA | 60.765.633/0001-12 | 117 |
+| EXPRESSO SATÉLITE NORTE LTDA | 01.031.060/0001-34 | 28 |
+| VIACÃO COMETA S/A | 61.084.018/0001-03 | 74 |
+| VIAÇÃO GARCIA LTDA | 78.586.674/0001-07 | 11 |

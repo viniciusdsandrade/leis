@@ -19,9 +19,23 @@ O Plenário do Conselho Regional de Farmácia do Estado do Ceará, no uso das at
 
 Art 1º - Dar publicidade aos valores de anuidades de pessoas físicas e jurídicas consoante ao disposto no artigo 22 da Lei Federal nº 3820/60 para o exercício de 2018:
 
-<table><tr></tr><tr><td><p> Pessoa Física</p></td><td><p>Valor da Anuidade</p></td></tr><tr><td><p>Farmacêutico</p></td><td><p>R$ 522,19</p></td></tr><tr><td><p>Auxiliar Laboratório de Análises Clínicas</p></td><td><p>R$ 261,09</p></td></tr><tr><td><p>Auxiliar Técnico em Laboratório</p></td><td><p>R$ 261,09</p></td></tr><tr><td><p>Recém Inscrito-Farmacêutico (1ª. Inscrição)</p></td><td><p>R$ 261,09</p></td></tr><tr><td><p>Recém Inscrito-Auxiliar Laboratório e Técnico em Laboratório Análises Clínicas (1ª. Inscrição).</p></td><td><p>R$ 130,54</p></td></tr></table>
+| Pessoa Física | Valor da Anuidade |
+| --- | --- |
+| Farmacêutico | R$ 522,19 |
+| Auxiliar Laboratório de Análises Clínicas | R$ 261,09 |
+| Auxiliar Técnico em Laboratório | R$ 261,09 |
+| Recém Inscrito-Farmacêutico (1ª. Inscrição) | R$ 261,09 |
+| Recém Inscrito-Auxiliar Laboratório e Técnico em Laboratório Análises Clínicas (1ª. Inscrição). | R$ 130,54 |
 
-<table><tr></tr><tr><td><p> Pessoa Jurídica</p></td><td><p>Capital Social (R$)</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Faixa 1</p></td><td><p>Até 50.000,00</p></td><td><p>725,28</p></td></tr><tr><td><p>Faxia 2</p></td><td><p>Acima de 50.000,00 até 200.000,00</p></td><td><p>1.450,59</p></td></tr><tr><td><p>Faixa 3</p></td><td><p>Acima de 200.000,00 até 500.000,00 </p></td><td><p>2.175,87</p></td></tr><tr><td><p>Faixa 4</p></td><td><p>Acima de 500.000,00 até 1.000.000,00</p></td><td><p>2.901,15</p></td></tr><tr><td><p>Faixa 5</p></td><td><p>Acima de 1.000.000,00 até 2.000.000,00</p></td><td><p>3.626,47</p></td></tr><tr><td><p>Faixa 6</p></td><td><p>Acima de 2.000.000,00 até 10.000.000,00</p></td><td><p>4.351,75</p></td></tr><tr><td><p>Faixa 7</p></td><td><p>Acima de 10.000.000,00</p></td><td><p>5.802,32</p></td></tr></table>
+| Pessoa Jurídica | Capital Social (R$) | Valor (R$) |
+| --- | --- | --- |
+| Faixa 1 | Até 50.000,00 | 725,28 |
+| Faxia 2 | Acima de 50.000,00 até 200.000,00 | 1.450,59 |
+| Faixa 3 | Acima de 200.000,00 até 500.000,00 | 2.175,87 |
+| Faixa 4 | Acima de 500.000,00 até 1.000.000,00 | 2.901,15 |
+| Faixa 5 | Acima de 1.000.000,00 até 2.000.000,00 | 3.626,47 |
+| Faixa 6 | Acima de 2.000.000,00 até 10.000.000,00 | 4.351,75 |
+| Faixa 7 | Acima de 10.000.000,00 | 5.802,32 |
 
 Art 2º - O pagamento da anuidade será efetuado ao Conselho Regional de Farmácia da respectiva jurisdição, até o dia 31 de março de cada exercício. Terá direito a um desconto de 15% (quinze por cento), se efetivado até 31 de janeiro, de 10% (dez por cento) se efetivado até 28 de fevereiro, ressalvado o ano bissexto (29 de fevereiro), ou em 6 (seis) parcelas sem desconto, vencendo-se a primeira em 31 de janeiro.
 

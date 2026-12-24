@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60021/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60021/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60021"
-sha256_texto: "17d5746cd326a6f32c49b421b3f40800cce4ef717cdeefaad3685cfb50b545b4"
+sha256_texto: "14d345753197630031b274a87de9ce74d0c45339a9fe84363c9359d1072e7c46"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 3, de 5 de janeiro de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DISPHOL  			COMERCIAL E DISTRIBUIÇÃO DE ALIMENTOS LTDA</p>  		</td>  		<td>  			<p>07.911.934/0001-24</p>  		</td>  		<td>  			<p>19515.720479/2014-36</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| DISPHOL COMERCIAL E DISTRIBUIÇÃO DE ALIMENTOS LTDA | 07.911.934/0001-24 | 19515.720479/2014-36 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 52, de 14 de outubro de 2014, publicado no DOU nº 202, de 20 de outubro de 2014, pág. 107, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

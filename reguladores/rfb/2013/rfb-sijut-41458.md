@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41458"
-sha256_texto: "bd10ac7605fd4345a6f9939ea72154d5ad01c4f3e65b9aa5faa962b9f00a3802"
+sha256_texto: "e5d49a678964147e48dfebbd93d180aa2226c4afeff433e154be689a2c2593d9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 2, de 24 de abril de 2013
@@ -25,7 +25,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SALVADOR
 
 **Art. 1º** Os interessados abaixo relacionados atenderam aos requisitos para inscrição no Registro Informatizado de Ajudantes de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO N° </p>    </td>   </tr>   <tr>    <td>    <p>965.815.495-68 </p>    </td>    <td>    <p>CLÁUDIA CRISTINA ALVES PINHEIRO </p>    </td>    <td>    <p>12689.721202/2012-28 </p>    </td>   </tr>   <tr>    <td>    <p>051.348.665-89 </p>    </td>    <td>    <p>AGNALDO DOS SANTOS SANCHES </p>    </td>    <td>    <p>12689.720215/2013-61 </p>    </td>   </tr>   <tr>    <td>    <p>058.599.604-09 </p>    </td>    <td>    <p>LUCAS VASQUES SANTANA BACELAR </p>    </td>    <td>    <p>12689.720438/2013-28 </p>    </td>   </tr>   <tr>    <td>    <p>015.120.125-05 </p>    </td>    <td>    <p>ELISÂNGELA REIS DE SOUZA </p>    </td>    <td>    <p>12689.720589/2013-86 </p>    </td>   </tr>   <tr>    <td>    <p>030.779.365-69 </p>    </td>    <td>    <p>GABRIEL DE JESUS DAS NEVES </p>    </td>    <td>    <p>12689.720597/2013-22 </p>    </td>   </tr>   <tr>    <td>    <p>829.754.185-15 </p>    </td>    <td>    <p>GUILHERME DA SILVA DE OLIVEIRA </p>    </td>    <td>    <p>12689.720216/2013-13 </p>    </td>   </tr>   <tr>    <td>    <p>041.748.825-41 </p>    </td>    <td>    <p>TIAGO GIFFONI VIEIRA DOS SANTOS </p>    </td>    <td>    <p>12689.720274/2013-39 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO N° |
+| --- | --- | --- |
+| 965.815.495-68 | CLÁUDIA CRISTINA ALVES PINHEIRO | 12689.721202/2012-28 |
+| 051.348.665-89 | AGNALDO DOS SANTOS SANCHES | 12689.720215/2013-61 |
+| 058.599.604-09 | LUCAS VASQUES SANTANA BACELAR | 12689.720438/2013-28 |
+| 015.120.125-05 | ELISÂNGELA REIS DE SOUZA | 12689.720589/2013-86 |
+| 030.779.365-69 | GABRIEL DE JESUS DAS NEVES | 12689.720597/2013-22 |
+| 829.754.185-15 | GUILHERME DA SILVA DE OLIVEIRA | 12689.720216/2013-13 |
+| 041.748.825-41 | TIAGO GIFFONI VIEIRA DOS SANTOS | 12689.720274/2013-39 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º, 2º e 4º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

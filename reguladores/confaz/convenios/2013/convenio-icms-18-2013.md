@@ -29,7 +29,10 @@ C O N V Ê N I O
 
 **Cláusula primeira** Ficam acrescidos os itens 1105, 1106 e 1107 na tabela 11.5 (Tabela de Classificação do Item de Documento Fiscal) do Anexo Único do Convênio ICMS 115/03 , de 12 de dezembro de 2003, com as seguintes redações:
 
-<table><tbody><tr><td> <p>11. Cessão de Meios de Rede</p> </td> <td> <p>1105</p> </td> <td> <p>Lançamento de ICMS proporcional às saídas isentas, não tributadas ou com redução de base de cálculo (§ 1º, Cláusula terceira, Convênio ICMS 17/2013)</p> </td> </tr><tr><td> <p>11. Cessão de Meios de Rede</p> </td> <td> <p>1106</p> </td> <td> <p>Lançamento de ICMS proporcional às cessões de meio destinadas a consumo próprio (§ 1º , Cláusula terceira, Convênio ICMS 17/2013)</p> </td> </tr><tr><td> <p>11. Cessão de Meios de Rede</p> </td> <td> <p>1107</p> </td> <td> <p>Lançamento de ICMS complementar, na condição de responsável tributário (§ 2º, Cláusula terceira, Convênio 17/2013)</p> </td> </tr></tbody></table>
+| 11. Cessão de Meios de Rede | 1105 | Lançamento de ICMS proporcional às saídas isentas, não tributadas ou com redução de base de cálculo (§ 1º, Cláusula terceira, Convênio ICMS 17/2013) |
+| --- | --- | --- |
+| 11. Cessão de Meios de Rede | 1106 | Lançamento de ICMS proporcional às cessões de meio destinadas a consumo próprio (§ 1º , Cláusula terceira, Convênio ICMS 17/2013) |
+| 11. Cessão de Meios de Rede | 1107 | Lançamento de ICMS complementar, na condição de responsável tributário (§ 2º, Cláusula terceira, Convênio 17/2013) |
 
 **Cláusula segunda** Este convênio entra em vigor na data da sua publicação no Diário Oficial da União.
 

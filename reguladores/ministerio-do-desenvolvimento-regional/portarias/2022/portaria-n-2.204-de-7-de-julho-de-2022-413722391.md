@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Chã Preta</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>0307-001</p></td>      <td rowspan="1" colspan="1"><p>03/07/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016626/2022-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Estrela de Alagoas</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>14/06/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016501/2022-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Cortês</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>095</p></td>      <td rowspan="1" colspan="1"><p>02/07/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016659/2022-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Aurora</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>05/05/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016505/2022-57</p></td>     </tr>    </tbody>   </table>
+| **UF** | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AL | Chã Preta | Chuvas Intensas - 1.3.2.1.4 | 0307-001 | 03/07/2022 | 59051.016626/2022-07 |
+| AL | Estrela de Alagoas | Chuvas Intensas - 1.3.2.1.4 | 22 | 14/06/2022 | 59051.016501/2022-79 |
+| PE | Cortês | Chuvas Intensas - 1.3.2.1.4 | 095 | 02/07/2022 | 59051.016659/2022-49 |
+| SC | Aurora | Inundações - 1.2.1.0.0 | 20 | 05/05/2022 | 59051.016505/2022-57 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

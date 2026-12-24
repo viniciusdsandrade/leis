@@ -91,6 +91,20 @@ a) Das micro, pequenas e pequenas-médias empresas, inclusive empreendedores ind
 
 6\. Conforme estabelecido no § 3º, do art. 2° da Portaria MDR n. 1.955, de 15/8/2019, segue abaixo a tabela com as prioridades vinculadas às respectivas diretrizes:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Melhoria da Educação e Fortalecimento do Sistema de Pesquisa e Desenvolvimento</p></td><td><p>Gestão Ambiental e Recuperação do Meio Ambiente</p></td><td><p>Ampliação da Infraestrutura Social e Urbana</p></td><td><p>Diversificação e Adensamento das Cadeias Produtivas</p></td><td><p>Rede Policêntrica de cidades no Centro-Oeste</p></td><td><p>Novos Centros, Atividades e Pólos Dinâmicos</p></td></tr><tr><td><p>P1 - Economia Solidária</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P2 - Alimentos</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>P3 - Proteção do Meio Ambiente</p></td><td><p></p></td><td><p>X</p></td><td><p></p></td><td><p>X</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P4 - Tecnologia</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P5 - Turismo</p></td><td><p></p></td><td><p>X</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>P6 - Indústria</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P7 - Comércio</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>P8 - Agropecuária Irrigada</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P9 - Águas, Esgotos e Efluentes</p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P10 - Polos Dinâmicos</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>P11 - Energia</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>P12 - PNDR Regiões estagnadas e RIDE</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P13 - Pequeno e micro produtor rural; Micro e Pequenas Empresas</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td></tr></table>
+|  | Melhoria da Educação e Fortalecimento do Sistema de Pesquisa e Desenvolvimento | Gestão Ambiental e Recuperação do Meio Ambiente | Ampliação da Infraestrutura Social e Urbana | Diversificação e Adensamento das Cadeias Produtivas | Rede Policêntrica de cidades no Centro-Oeste | Novos Centros, Atividades e Pólos Dinâmicos |
+| --- | --- | --- | --- | --- | --- | --- |
+| P1 - Economia Solidária |  |  | X |  |  |  |
+| P2 - Alimentos |  |  | X |  | X | X |
+| P3 - Proteção do Meio Ambiente |  | X |  | X |  |  |
+| P4 - Tecnologia | X |  |  |  |  |  |
+| P5 - Turismo |  | X |  |  | X | X |
+| P6 - Indústria | X | X | X | X |  |  |
+| P7 - Comércio | X |  |  | X | X | X |
+| P8 - Agropecuária Irrigada |  |  | X | X |  |  |
+| P9 - Águas, Esgotos e Efluentes |  | X | X |  |  |  |
+| P10 - Polos Dinâmicos |  |  | X | X |  | X |
+| P11 - Energia | X | X | X |  | X | X |
+| P12 - PNDR Regiões estagnadas e RIDE |  |  | X | X |  |  |
+| P13 - Pequeno e micro produtor rural; Micro e Pequenas Empresas |  |  | X | X |  |  |
 
 GUSTAVO H. RIGODANZO CANUTO

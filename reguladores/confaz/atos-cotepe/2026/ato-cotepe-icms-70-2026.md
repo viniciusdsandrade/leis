@@ -29,7 +29,19 @@ Considerando a ocorrência de problemas técnicos com o servidor do Sistema de C
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="3"> <p><strong>CALENDÁRIO 2026</strong></p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS nº 110/07;</p> </td> <td colspan="2" rowspan="3"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 199/22;</p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 15/23</p> </td> </tr><tr><td></td> <td> <p>JUN</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>3 e 4</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>1, 2, 3 e 4</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>V – a</p> </td> <td> <p>Até dia 13</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>V – b</p> </td> <td> <p>Até dia 23</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3"><strong>CALENDÁRIO 2026</strong></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS nº 110/07;</td><td colspan="2" rowspan="3">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 199/22;</td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS nº 15/23</td></tr>
+<tr><td></td><td>JUN</td><td></td></tr>
+<tr><td>I</td><td>1</td><td></td></tr>
+<tr><td>II</td><td>2</td><td></td></tr>
+<tr><td>III</td><td>3 e 4</td><td></td></tr>
+<tr><td>IV</td><td>1, 2, 3 e 4</td><td></td></tr>
+<tr><td>V – a</td><td>Até dia 13</td><td></td></tr>
+<tr><td>V – b</td><td>Até dia 23</td><td></td></tr>
+</table>
 
 ”.
 

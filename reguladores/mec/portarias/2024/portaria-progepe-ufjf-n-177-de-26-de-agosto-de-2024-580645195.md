@@ -27,7 +27,9 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 39: Departamento Estatística - Processo nº 23071.918705/2024-22 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS ALBERTO HUAIRA CONTRERAS</p></td>      <td rowspan="1" colspan="1"><p>7,28</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CARLOS ALBERTO HUAIRA CONTRERAS | 7,28 |
 
 2 - Edital nº 56/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,9 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 2.1.1 - Seleção nº 50: Departamento de Farmácia - Processo nº 23071.913379/2024-67 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VANESSA GONÇALVES MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VANESSA GONÇALVES MEDEIROS | 8,47 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

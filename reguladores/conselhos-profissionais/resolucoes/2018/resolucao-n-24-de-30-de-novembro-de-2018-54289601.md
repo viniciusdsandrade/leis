@@ -25,11 +25,20 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 13ª REGIÃO - CREF13
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.1.1.01</p></td><td><p>RECEITA CORRENTE</p></td><td><p>R$ 4.239.173,41</p></td></tr><tr><td><p>6.2.1.1.01.01</p></td><td><p>RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA - CREF13/BA</p></td><td><p>R$ 3.935.173,41</p></td></tr><tr><td><p>6.2.1.1.01.04</p></td><td><p>EXPLORAÇÃO DE SERVIÇOS</p></td><td><p>R$ 4.000,00</p></td></tr><tr><td><p>6.2.1.1.01.05</p></td><td><p>FINANCEIRAS</p></td><td><p>R$ 250.000,00</p></td></tr><tr><td><p>6.2.1.1.01.06</p></td><td><p>TRANSFERÊNCIAS</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td></td><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 4.239.173,41</p></td></tr></table>
+| 6.2.1.1.01 | RECEITA CORRENTE | R$ 4.239.173,41 |
+| --- | --- | --- |
+| 6.2.1.1.01.01 | RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA - CREF13/BA | R$ 3.935.173,41 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 4.000,00 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 250.000,00 |
+| 6.2.1.1.01.06 | TRANSFERÊNCIAS | R$ 50.000,00 |
+|  | TOTAL DA RECEITA | R$ 4.239.173,41 |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.2.1.01.01</p></td><td><p>DESPESA CORRENTE</p></td><td><p>R$ 4.151.173,41</p></td></tr><tr><td><p>6.2.2.1.01.02</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>R$ 88.000,00</p></td></tr><tr><td></td><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 4.239.173,41</p></td></tr></table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 4.151.173,41 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESAS DE CAPITAL | R$ 88.000,00 |
+|  | TOTAL DA DESPESA | R$ 4.239.173,41 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/64, será exigida, obrigatoriamente, a indicação das fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares até o limite de 50% (cinquenta por cento) do total deste orçamento. Art. 5º - Esta Resolução entra em vigor nesta data, revogando as disposições em contrário.
 

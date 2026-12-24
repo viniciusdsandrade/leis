@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "CVI - Resolução CAMEX nº 48, de 23 de julho de 2018, publicada no D.O.U. de 24 de julho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>- Fios de alta tenacidade de poliésteres, mesmo texturizados</p></td><td><p>2%</p></td><td><p>4.200 toneladas</p></td><td><p>24/07/2018 a 23/01/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.20.00 | - Fios de alta tenacidade de poliésteres, mesmo texturizados | 2% | 4.200 toneladas | 24/07/2018 a 23/01/2019 |
+|  | Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex. |  |  |  |
 
 .....................................................................................
 

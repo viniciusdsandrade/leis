@@ -27,23 +27,41 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Visconde De Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ELIANE RODRIGUES MONTALVAO</p> </td> <td> <p>14.092.513/0001-84</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0712016, nome: TEF, versão: 012016, código MD5: D5BDF416DF448E54216054B5BF0E235D</p> </td> </tr><tr><td> <p>. DE B. COSTA ME</p> </td> <td> <p>07.089.723/0001-58</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0692016, nome:BahiaPDV, versão: 3.0.0.0, código MD5: b8583fe717a4ee75986ab84e666761dc BahiaPDV</p> </td> </tr><tr><td> <p>E. DE B. COSTA ME</p> </td> <td> <p>07.089.723/0001-58</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0752016, nome: BahiaPharma , versão: 3.0.0.0, código MD5: 98eed5a438175dbe4ee82a9582d240af BahiaPharma.</p> </td> </tr><tr><td> <p>J M TAVARES MOREIRA ME</p> </td> <td> <p>08.878.633/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0702016, nome: GRIFOPDV, versão: 2.7.0.0, código MD5: 1f3ccc3792d08a2320468237c1723f1c GrifoPDV</p> </td> </tr><tr><td> <p>RAIA DROGASIL S.A</p> </td> <td> <p>61.585.865/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPT0712016R1, nome:</p> <p>PDV, versão: 4.125, código MD5:</p> <p>87cbda147bc1b8cb7c94ad9e54af9210 pdv.</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ELIANE RODRIGUES MONTALVAO | 14.092.513/0001-84 | Laudo de Análise Funcional PAF-ECF número: FVC0712016, nome: TEF, versão: 012016, código MD5: D5BDF416DF448E54216054B5BF0E235D |
+| . DE B. COSTA ME | 07.089.723/0001-58 | Laudo de Análise Funcional PAF-ECF número: FVC0692016, nome:BahiaPDV, versão: 3.0.0.0, código MD5: b8583fe717a4ee75986ab84e666761dc BahiaPDV |
+| E. DE B. COSTA ME | 07.089.723/0001-58 | Laudo de Análise Funcional PAF-ECF número: FVC0752016, nome: BahiaPharma , versão: 3.0.0.0, código MD5: 98eed5a438175dbe4ee82a9582d240af BahiaPharma. |
+| J M TAVARES MOREIRA ME | 08.878.633/0001-09 | Laudo de Análise Funcional PAF-ECF número: FVC0702016, nome: GRIFOPDV, versão: 2.7.0.0, código MD5: 1f3ccc3792d08a2320468237c1723f1c GrifoPDV |
+| RAIA DROGASIL S.A | 61.585.865/0001-51 | Laudo de Análise Funcional PAF-ECF número: IPT0712016R1, nome:<br>PDV, versão: 4.125, código MD5:<br>87cbda147bc1b8cb7c94ad9e54af9210 pdv. |
 
 2\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td colspan="2"> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td colspan="2"> <p>CIA LATINO AMERICANA DE MEDICAMENTOS</p> </td> <td> <p>84683481000177</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0302016, nome: Sistema Caixa, versão: 14.0, código MD5: aeb27eae3a9c40d7519d2786036f730e</p> </td> </tr><tr><td colspan="2"> <p>FC NET COMERCIO DE EQUIPAMENTOS PARA INFORMATICA LTDA ME</p> </td> <td> <p>144999200001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0312016, nome: NETSYSTEM PDV, versão: 6.0, código MD5:</p> <p>c48b394498176c78eacff940696add3f</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>CAMPOS E SAVI INFORMATICA LTDA</p> </td> <td> <p>05155050000161</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0322016, nome: RSPDV, versão: 2.03, código MD5: 0314854b07ea5f58c54f163a7453d30d</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">EMPRESA DESENVOLVEDORA</td><td>CNPJ</td><td>ESPECIFICAÇÕES DO LAUDO</td></tr>
+<tr><td colspan="2">CIA LATINO AMERICANA DE MEDICAMENTOS</td><td>84683481000177</td><td>Laudo de Análise Funcional PAF-ECF número: UNS0302016, nome: Sistema Caixa, versão: 14.0, código MD5: aeb27eae3a9c40d7519d2786036f730e</td></tr>
+<tr><td colspan="2">FC NET COMERCIO DE EQUIPAMENTOS PARA INFORMATICA LTDA ME</td><td>144999200001-00</td><td>Laudo de Análise Funcional PAF-ECF número: UNS0312016, nome: NETSYSTEM PDV, versão: 6.0, código MD5:<br>c48b394498176c78eacff940696add3f</td></tr>
+<tr><td></td><td>CAMPOS E SAVI INFORMATICA LTDA</td><td>05155050000161</td><td>Laudo de Análise Funcional PAF-ECF número: UNS0322016, nome: RSPDV, versão: 2.03, código MD5: 0314854b07ea5f58c54f163a7453d30d</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RCKY INFORMÁTICA LTDA</p> </td> <td> <p>00.163.903/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0182016 , nome: MASTER RETAIL, versão 2.0, código MD5: 9449E44592EC9BA898CA29C8098D1497</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RCKY INFORMÁTICA LTDA | 00.163.903/0001-93 | Laudo de Análise Funcional PAF-ECF número: IFL0182016 , nome: MASTER RETAIL, versão 2.0, código MD5: 9449E44592EC9BA898CA29C8098D1497 |
 
 4\. Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIAGRI SISTEMAS DE GESTÃO LTDA</p> </td> <td> <p>02.435.301/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0162016, nome: SIAGRI AGRIBUSINESS-PONTO DE VENDAS, versão: 3.5.74.0, código MD5:</p> <p>f5a3eb0d0d80898f2ce52a22eee1d55d *SAgrVecf.</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIAGRI SISTEMAS DE GESTÃO LTDA | 02.435.301/0001-73 | Laudo de Análise Funcional PAF-ECF número: UFG0162016, nome: SIAGRI AGRIBUSINESS-PONTO DE VENDAS, versão: 3.5.74.0, código MD5:<br>f5a3eb0d0d80898f2ce52a22eee1d55d \*SAgrVecf. |
 
 5\. Universidade luterana do Brasil (ULBRA) - ULB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DATAWEB TECNOLOGIA LTDA-ME</p> </td> <td> <p>09.321.296/0001-17</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB0012016, nome: DATAWEB COMMERCIO, versão: 2016.1, código MD5:</p> <p>58427A2E67A997A406B9E78F0A24380C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DATAWEB TECNOLOGIA LTDA-ME | 09.321.296/0001-17 | Laudo de Análise Funcional PAF-ECF número: ULB0012016, nome: DATAWEB COMMERCIO, versão: 2016.1, código MD5:<br>58427A2E67A997A406B9E78F0A24380C |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

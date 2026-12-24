@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72294/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72294/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72294"
-sha256_texto: "899fb27b12ce3c31d0644a4ae3ae872487256841f41d5c7ddab4ac098de03380"
+sha256_texto: "fd13c69a5e615f277905bf97bde72183e7b17d0244f11d6ff90ced373b33039f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 7, de 15 de março de 2016
@@ -25,7 +25,10 @@ O Delegado da Receita Federal do Brasil em Goiânia - GO, exercendo a atribuiç�
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº GP-01201/285, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de gráfica (GP), enquadrando-o no art. 1º, § 1º, inciso V, da mencionada Instrução Normativa.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Estabelecimento:</p>  		</td>  		<td>  			<p>ALÍVIO  			IMPRESSÕES ESPECIAIS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>19.663.274/0001-99</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:</p>  		</td>  		<td>  			<p>Rua  			44, esquina com rua 49, Qd 36, Lt 10, Jardim Bela Vista, Aparecida  			de Goiânia/GO, CEP 74912-160</p>  		</td>  	</tr>  </table>
+| Estabelecimento: | ALÍVIO IMPRESSÕES ESPECIAIS LTDA - ME |
+| --- | --- |
+| CNPJ nº: | 19.663.274/0001-99 |
+| Endereço: | Rua 44, esquina com rua 49, Qd 36, Lt 10, Jardim Bela Vista, Aparecida de Goiânia/GO, CEP 74912-160 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF - Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

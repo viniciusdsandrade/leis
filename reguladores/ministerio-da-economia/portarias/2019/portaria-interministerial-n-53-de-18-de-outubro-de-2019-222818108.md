@@ -23,11 +23,27 @@ O SECRETÁRIO ESPECIAL DE PRODUTIVIDADE, EMPREGO E COMPETITIVIDADE DO MINISTÉRI
 
 **Art. 1º** Fica estabelecido para "APARELHO EMISSOR COM RECEPTOR INCORPORADO, DIGITAL, COM TECNOLOGIAS DE TRANSMISSÃO/RECEPÇÃO SEM FIO, TELA SENSÍVEL AO TOQUE E PULSEIRA, COM FUNÇÃO PRINCIPAL DE CONECTIVIDADE SEM FIO COM APARELHOS PORTÁTEIS DE TELEFONIA CELULAR - SMARTWATCH", industrializado no País, o seguinte Processo Produtivo Básico, observado o disposto no art. 2º:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Etapas produtivas</p></td><td><p>Pontuação</p></td></tr><tr><td><p>I</p></td><td><p>Projeto e desenvolvimento no País - Portaria MCT nº 950, de 12 de dezembro de 2006, ou Portaria MCTI nº 1.309, de 19 de dezembro de 2013, ou Portaria MCTIC nº 356, de 19 de janeiro de 2018, ou Portaria MCTIC nº 3.303, de 25 de junho de 2018.</p></td><td><p>16</p></td></tr><tr><td><p>II</p></td><td><p>Investimento adicional de 1% em P&amp;D, para cada 2 pontos, limitado a 6 pontos.</p></td><td><p>6</p></td></tr><tr><td><p>III</p></td><td><p>Corte do wafer e encapsulamento dos circuitos integrados de memória.</p></td><td><p>16</p></td></tr><tr><td><p>IV</p></td><td><p>Montagem e soldagem das células acumuladoras de carga formando um conjunto, e integração com a placa de circuito impresso, quando aplicável.</p></td><td><p>7</p></td></tr><tr><td><p>V</p></td><td><p>Injeção das partes plásticas, moldagem ou outro processo de conformação (impressão 3D) da "caixa" ou "fundo da caixa".</p></td><td><p>6</p></td></tr><tr><td><p>VI</p></td><td><p>Estampagem ou usinagem das partes metálicas.</p></td><td><p>5</p></td></tr><tr><td><p>VI</p></td><td><p>Montagem e soldagem dos componentes na placa principal.</p></td><td><p>13</p></td></tr><tr><td><p>VII</p></td><td><p>Montagem e soldagem dos componentes na placa do carregador.</p></td><td><p>6</p></td></tr><tr><td><p>VIII</p></td><td><p>Montagem das partes elétricas e mecânicas, totalmente desagregadas, em nível básico de componentes, do subconjunto tela (display).</p></td><td><p>12</p></td></tr><tr><td><p>IX</p></td><td><p>Montagem das partes elétricas e mecânicas, totalmente desagregadas, em nível básico de componentes, da base para carregador.</p></td><td><p>6</p></td></tr><tr><td><p>X</p></td><td><p>Montagem das partes elétricas e mecânicas, totalmente desagregadas, em nível básico de componentes, do carregador.</p></td><td><p>4</p></td></tr><tr><td><p>XI</p></td><td><p>Integração das partes e peças, montadas de acordo com as etapas acima, na formação do produto final.</p></td><td><p>6</p></td></tr><tr><td><p>XII</p></td><td><p>Integração das partes e peças, montadas de acordo com as etapas acima, na formação do produto final.</p></td><td><p>3</p></td></tr></table>
+|  | Etapas produtivas | Pontuação |
+| --- | --- | --- |
+| I | Projeto e desenvolvimento no País - Portaria MCT nº 950, de 12 de dezembro de 2006, ou Portaria MCTI nº 1.309, de 19 de dezembro de 2013, ou Portaria MCTIC nº 356, de 19 de janeiro de 2018, ou Portaria MCTIC nº 3.303, de 25 de junho de 2018. | 16 |
+| II | Investimento adicional de 1% em P&amp;D, para cada 2 pontos, limitado a 6 pontos. | 6 |
+| III | Corte do wafer e encapsulamento dos circuitos integrados de memória. | 16 |
+| IV | Montagem e soldagem das células acumuladoras de carga formando um conjunto, e integração com a placa de circuito impresso, quando aplicável. | 7 |
+| V | Injeção das partes plásticas, moldagem ou outro processo de conformação (impressão 3D) da "caixa" ou "fundo da caixa". | 6 |
+| VI | Estampagem ou usinagem das partes metálicas. | 5 |
+| VI | Montagem e soldagem dos componentes na placa principal. | 13 |
+| VII | Montagem e soldagem dos componentes na placa do carregador. | 6 |
+| VIII | Montagem das partes elétricas e mecânicas, totalmente desagregadas, em nível básico de componentes, do subconjunto tela (display). | 12 |
+| IX | Montagem das partes elétricas e mecânicas, totalmente desagregadas, em nível básico de componentes, da base para carregador. | 6 |
+| X | Montagem das partes elétricas e mecânicas, totalmente desagregadas, em nível básico de componentes, do carregador. | 4 |
+| XI | Integração das partes e peças, montadas de acordo com as etapas acima, na formação do produto final. | 6 |
+| XII | Integração das partes e peças, montadas de acordo com as etapas acima, na formação do produto final. | 3 |
 
 **§ 1º** Os pontos totais serão atribuídos a cada etapa de produção realizada, conforme o disposto nos incisos do caput do art. 1º, sendo que a empresa deverá acumular um total de pontos por ano calendário, conforme o seguinte cronograma:
 
-<table><tr></tr><tr><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>2023 em diante</p></td></tr><tr><td><p>15</p></td><td><p>20</p></td><td><p>25</p></td><td><p>30</p></td><td><p>40</p></td></tr></table>
+| 2019 | 2020 | 2021 | 2022 | 2023 em diante |
+| --- | --- | --- | --- | --- |
+| 15 | 20 | 25 | 30 | 40 |
 
 **§ 2º** A etapa estabelecida no inciso I do art. 1º, que trata de Projeto e Desenvolvimento, só será pontuada para produto que atenda às especificações, normas e padrões adotados pela legislação brasileira e cujas especificações, projetos e desenvolvimentos tenham sido realizados no País, por técnicos de comprovado conhecimento em tais atividades, residentes e domiciliados no Brasil, além de atender à legislação de Portarias específicas do Ministério da Ciência, Tecnologia, Inovações e Comunicações - MCTIC.
 

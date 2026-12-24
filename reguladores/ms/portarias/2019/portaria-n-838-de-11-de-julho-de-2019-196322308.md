@@ -35,7 +35,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 41 13 PR 03</p></td></tr><tr><td><p>II - denominação: Hospital do Coração de Londrina</p></td></tr><tr><td><p>III - CNPJ: 04.762.301/0001-03</p></td></tr><tr><td><p>IV - CNES: 2758083</p></td></tr><tr><td><p>V - endereço: Rua Paes Leme, nº 1351, Bairro: Vila Ipiranga, Londrina /PR, CEP: 86010-610.</p></td></tr></table>
+I - Nº do SNT: 2 41 13 PR 03
+
+II - denominação: Hospital do Coração de Londrina
+
+III - CNPJ: 04.762.301/0001-03
+
+IV - CNES: 2758083
+
+V - endereço: Rua Paes Leme, nº 1351, Bairro: Vila Ipiranga, Londrina /PR, CEP: 86010-610.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 41 13 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Gualter Sebastião Pinheiro Junior, cirurgião cardiovascular, CRM 13332;</p></td></tr><tr><td><p>III - membro: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159;</p></td></tr><tr><td><p>IV - membro: Kengo Baba, cirurgião cardiovascular, CRM 7115;</p></td></tr><tr><td><p>V - membro: Cristhiane Ikeda Bavoso, cardiologista, CRM 13351.</p></td></tr></table>
+I - Nº do SNT: 1 41 13 PR 03
+
+II - responsável técnico: Gualter Sebastião Pinheiro Junior, cirurgião cardiovascular, CRM 13332;
+
+III - membro: Arnaldo Akio Okino, cirurgião cardiovascular, CRM 15159;
+
+IV - membro: Kengo Baba, cirurgião cardiovascular, CRM 7115;
+
+V - membro: Cristhiane Ikeda Bavoso, cardiologista, CRM 13351.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

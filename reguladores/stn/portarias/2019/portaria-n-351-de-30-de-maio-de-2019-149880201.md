@@ -23,7 +23,29 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>13.147.669.929,48</p></td><td><p>1.095.639.160,79</p></td></tr><tr><td><p>BAHIA</p></td><td><p>31.245.675.757,68</p></td><td><p>2.603.806.313,14</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>18.018.449.822,16</p></td><td><p>1.501.537.485,18</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>RORAIMA</p></td><td><p>3.480.997.030,20</p></td><td><p>290.083.085,85</p></td></tr><tr><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>Apucarana/PR</p></td><td><p>204.853.184,40</p></td><td><p>17.071.098,70</p></td></tr><tr><td><p>Bauru/SP</p></td><td><p>681.166.357,68</p></td><td><p>56.763.863,14</p></td></tr><tr><td><p>Blumenau/SC</p></td><td><p>731.640.448,44</p></td><td><p>60.970.037,37</p></td></tr><tr><td><p>Campina Grande/PB</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Caxias/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Coelho Neto/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Cristalina/GO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Diadema/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Guarapuava/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Juazeiro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Maringá/PR</p></td><td><p>1.117.168.527,96</p></td><td><p>93.097.377,33</p></td></tr><tr><td><p>Mirador/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Serra/ES</p></td><td><p>934.506.954,72</p></td><td><p>77.875.579,56</p></td></tr><tr><td><p>Valinhos/SP</p></td><td><p>405.485.842,56</p></td><td><p>33.790.486,88</p></td></tr></table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| AMAZONAS | 13.147.669.929,48 | 1.095.639.160,79 |
+| BAHIA | 31.245.675.757,68 | 2.603.806.313,14 |
+| DISTRITO FEDERAL | 18.018.449.822,16 | 1.501.537.485,18 |
+| MARANHÃO | Faltam Dados | Faltam Dados |
+| RORAIMA | 3.480.997.030,20 | 290.083.085,85 |
+|  |  | R$ 1,00 |
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| Apucarana/PR | 204.853.184,40 | 17.071.098,70 |
+| Bauru/SP | 681.166.357,68 | 56.763.863,14 |
+| Blumenau/SC | 731.640.448,44 | 60.970.037,37 |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Caxias/MA | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | Faltam Dados | Faltam Dados |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.117.168.527,96 | 93.097.377,33 |
+| Mirador/PR | Faltam Dados | Faltam Dados |
+| Serra/ES | 934.506.954,72 | 77.875.579,56 |
+| Valinhos/SP | 405.485.842,56 | 33.790.486,88 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 738, de 23 de outubro de 2018, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -31,11 +53,32 @@ R$ 1,00
 
 **Art. 2º** As retificações dos valores da RLR da unidade da Federação abaixo, tendo em vista alterações nas apurações, são as seguintes:
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>RORAIMA</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>abr/18</p></td><td><p>293 de 27/04/18</p></td><td><p>2.619.015.953,52</p></td><td><p>218.251.329,46</p></td><td><p>2.615.909.877,96</p></td><td><p>217.992.489,83</p></td></tr><tr><td><p>mai/18</p></td><td><p>293 de 27/04/18</p></td><td><p>2.652.230.128,44</p></td><td><p>221.019.177,37</p></td><td><p>2.644.358.211,12</p></td><td><p>220.363.184,26</p></td></tr><tr><td><p>jun/18</p></td><td><p>350 de 29/05/18</p></td><td><p>2.699.481.472,44</p></td><td><p>224.956.789,37</p></td><td><p>2.687.528.535,60</p></td><td><p>223.960.711,30</p></td></tr><tr><td><p>jul/18</p></td><td><p>474 de 29/06/18</p></td><td><p>2.730.550.152,60</p></td><td><p>227.545.846,05</p></td><td><p>2.716.678.517,40</p></td><td><p>226.389.876,45</p></td></tr><tr><td><p>ago/18</p></td><td><p>542 de 31/07/18</p></td><td><p>2.779.733.070,48</p></td><td><p>231.644.422,54</p></td><td><p>2.764.102.081,92</p></td><td><p>230.341.840,16</p></td></tr><tr><td><p>set/18</p></td><td><p>606 de 31/08/18</p></td><td><p>2.819.747.347,08</p></td><td><p>234.978.945,59</p></td><td><p>2.802.013.999,92</p></td><td><p>233.501.166,66</p></td></tr><tr><td><p>out/18</p></td><td><p>674 de 28/09/18</p></td><td><p>2.880.621.778,92</p></td><td><p>240.051.814,91</p></td><td><p>2.860.446.541,92</p></td><td><p>238.370.545,16</p></td></tr><tr><td><p>nov/18</p></td><td><p>752 de 31/10/18</p></td><td><p>2.904.466.319,28</p></td><td><p>242.038.859,94</p></td><td><p>2.881.918.178,16</p></td><td><p>240.159.848,18</p></td></tr><tr><td><p>dez/18</p></td><td><p>837 de 29/11/18</p></td><td><p>2.922.106.349,52</p></td><td><p>243.508.862,46</p></td><td><p>2.896.608.850,56</p></td><td><p>241.384.070,88</p></td></tr><tr><td><p>jan/19</p></td><td><p>916 de 27/12/18</p></td><td><p>3.014.651.514,96</p></td><td><p>251.220.959,58</p></td><td><p>2.986.684.382,88</p></td><td><p>248.890.365,24</p></td></tr><tr><td><p>fev/19</p></td><td><p>063 de 30/01/19</p></td><td><p>3.048.162.646,44</p></td><td><p>254.013.553,87</p></td><td><p>3.045.832.551,24</p></td><td><p>253.819.379,27</p></td></tr><tr><td><p>mar/19</p></td><td><p>133 de 28/02/19</p></td><td><p>3.328.323.885,00</p></td><td><p>277.360.323,75</p></td><td><p>3.327.037.563,12</p></td><td><p>277.253.130,26</p></td></tr><tr><td><p>abr/19</p></td><td><p>197 de 29/03/19</p></td><td><p>3.405.721.673,76</p></td><td><p>283.810.139,48</p></td><td><p>3.404.307.756,12</p></td><td><p>283.692.313,01</p></td></tr><tr><td><p>mai/19</p></td><td><p>276 de 30/04/19</p></td><td><p>3.443.708.462,88</p></td><td><p>286.975.705,24</p></td><td><p>3.427.582.507,80</p></td><td><p>285.631.875,65</p></td></tr></table>
+|  |  |  |  |  | R$ 1,00 |
+| --- | --- | --- | --- | --- | --- |
+| RORAIMA |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| abr/18 | 293 de 27/04/18 | 2.619.015.953,52 | 218.251.329,46 | 2.615.909.877,96 | 217.992.489,83 |
+| mai/18 | 293 de 27/04/18 | 2.652.230.128,44 | 221.019.177,37 | 2.644.358.211,12 | 220.363.184,26 |
+| jun/18 | 350 de 29/05/18 | 2.699.481.472,44 | 224.956.789,37 | 2.687.528.535,60 | 223.960.711,30 |
+| jul/18 | 474 de 29/06/18 | 2.730.550.152,60 | 227.545.846,05 | 2.716.678.517,40 | 226.389.876,45 |
+| ago/18 | 542 de 31/07/18 | 2.779.733.070,48 | 231.644.422,54 | 2.764.102.081,92 | 230.341.840,16 |
+| set/18 | 606 de 31/08/18 | 2.819.747.347,08 | 234.978.945,59 | 2.802.013.999,92 | 233.501.166,66 |
+| out/18 | 674 de 28/09/18 | 2.880.621.778,92 | 240.051.814,91 | 2.860.446.541,92 | 238.370.545,16 |
+| nov/18 | 752 de 31/10/18 | 2.904.466.319,28 | 242.038.859,94 | 2.881.918.178,16 | 240.159.848,18 |
+| dez/18 | 837 de 29/11/18 | 2.922.106.349,52 | 243.508.862,46 | 2.896.608.850,56 | 241.384.070,88 |
+| jan/19 | 916 de 27/12/18 | 3.014.651.514,96 | 251.220.959,58 | 2.986.684.382,88 | 248.890.365,24 |
+| fev/19 | 063 de 30/01/19 | 3.048.162.646,44 | 254.013.553,87 | 3.045.832.551,24 | 253.819.379,27 |
+| mar/19 | 133 de 28/02/19 | 3.328.323.885,00 | 277.360.323,75 | 3.327.037.563,12 | 277.253.130,26 |
+| abr/19 | 197 de 29/03/19 | 3.405.721.673,76 | 283.810.139,48 | 3.404.307.756,12 | 283.692.313,01 |
+| mai/19 | 276 de 30/04/19 | 3.443.708.462,88 | 286.975.705,24 | 3.427.582.507,80 | 285.631.875,65 |
 
 **Art. 3º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de junho de 2019, é:
 
-<table><tr><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>BAHIA</p></td><td><p>30.498.992.792,04</p></td><td><p>2.541.582.732,67</p></td></tr></table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| BAHIA | 30.498.992.792,04 | 2.541.582.732,67 |
 
 **Art. 4º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

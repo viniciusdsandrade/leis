@@ -31,4 +31,17 @@ DIretor-Geral
 
 ## ANEXO I — CALENDÁRIO DE REUNIÕES ORDINÁRIAS PÚBLICAS DA DIRETORIA COLEGIADA DA ANM NO ANO DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>DIAS DE REUNIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>    </tbody>   </table>
+| MÊS | DIAS DE REUNIÃO |
+| --- | --- |
+| Janeiro | 26 |
+| Fevereiro | 23 |
+| Março | 30 |
+| Abril | 27 |
+| Maio | 25 |
+| Junho | 29 |
+| Julho | 27 |
+| Agosto | 31 |
+| Setembro | 28 |
+| Outubro | 19 |
+| Novembro | 30 |
+| Dezembro | 14 |

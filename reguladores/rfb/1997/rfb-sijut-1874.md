@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1874/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1874/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1874"
-sha256_texto: "a11e541511ab17c60433f0223a7d683ebcda3195b9ed2f89cbaa5a53b8ecab63"
+sha256_texto: "d74785be69e898f7393ab18715db9d9bff32ec4774169b092b1648a632a2494b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 44, de 22 de julho de 1997
@@ -25,6 +25,6 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da delegação de competência conferid
 
 ------------------------------------------------------------- EMPRESA CLASSES VALOR VIGÊNCIA ------------------------------------------------------------- Ciamérica - Cigarros Americana Ltda. A R$ 30,30 11 de julho de 1997 ------------------------------------------------------------- Sulamericana Ind. e Com. de Tabacos Ltda. A R$ 26,26 13 de março de 1997 -------------------------------------------------------------
 
-<table>      <tbody>        <tr>          <td>            -------------------------------------------------------------      EMPRESA             CLASSES   VALOR        VIGÊNCIA  -------------------------------------------------------------      Ciamérica - Cigarros      Americana Ltda.        A    R$ 30,30  11 de julho de 1997  -------------------------------------------------------------      Sulamericana Ind. e      Com. de Tabacos Ltda.  A    R$ 26,26  13 de março de 1997  -------------------------------------------------------------          </td>        </tr>      </tbody>    </table>
+------------------------------------------------------------- EMPRESA CLASSES VALOR VIGÊNCIA ------------------------------------------------------------- Ciamérica - Cigarros Americana Ltda. A R$ 30,30 11 de julho de 1997 ------------------------------------------------------------- Sulamericana Ind. e Com. de Tabacos Ltda. A R$ 26,26 13 de março de 1997 -------------------------------------------------------------
 
 EVERARDO MACIEL

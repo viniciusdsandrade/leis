@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4754/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4754"
-sha256_texto: "9b704d0fe32348c55e19870f02e4b853c522a4b9be14804ccb0152c1abc627bb"
+sha256_texto: "8db3a6ab0a7e1667ab5338b39cd6b86566ba77b62917dc314b1fb7b302a6220f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 45, de 11 de outubro de 2004
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome dos veículos: H100 GLS Versão: GLS Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante:Hyundai Motor Company-Coréia do Sul Ano/modelo: 2003/2004
 
-<table>   <tbody><tr>    <td>    <p>Nome dos veículos: H100 GLS</p>     <p>Versão: GLS</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas    sentadas, incluindo o motorista</p>    <p>Tipo de Ignição: por compressão a diesel</p>    <p>Cilindradas: 2.607cm³</p>    <p>Marca: Hyundai</p>    <p>Fabricante:Hyundai Motor Company-Coréia do Sul</p>     <p>Ano/modelo: 2003/2004</p>    </td>    </tr>  </tbody></table>
+Nome dos veículos: H100 GLS
+
+Versão: GLS
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante:Hyundai Motor Company-Coréia do Sul
+
+Ano/modelo: 2003/2004

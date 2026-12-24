@@ -23,7 +23,9 @@ O SUPERINTENDENTE DA SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS, no uso das atri
 
 **Art. 1º** Suspender, por 90 dias, com base no § 4º do art. 27 da Resolução CAS nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha dos produtos abaixo listado, da empresa DSA INDÚSTRIA DE APARELHOS ELÉTRICOS LTDA, beneficiária do incentivo previsto no art. 7º, § 4º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, que se encontra inadimplente quanto aos investimentos em P&D, decorrente de dispensas de etapas de Processo Produtivo Básico, previstos na Portaria Interministerial MDIC/MCT nº 28/2017.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APARELHO PARA ALISAR CABELO(1416)</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 140, de 07/03/2015.</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| APARELHO PARA ALISAR CABELO(1416) | Portaria nº 140, de 07/03/2015. |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.
 

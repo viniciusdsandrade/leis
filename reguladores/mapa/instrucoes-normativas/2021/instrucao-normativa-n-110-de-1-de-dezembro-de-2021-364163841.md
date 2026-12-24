@@ -851,91 +851,127 @@ GERALDO JOSÉ DA CAMARA FERREIRA DE MELO FILHO
 
 1\. Avalie sua participação em relação aos seguintes aspectos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Péssimo</p></td>      <td rowspan="1" colspan="1"><p>Ruim</p></td>      <td rowspan="1" colspan="1"><p>Bom</p></td>      <td rowspan="1" colspan="1"><p>Ótimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assiduidade e pontualidade.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação na aula.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acredito que terei oportunidade de aplicação das competências adquiridas no meu trabalho.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sinto-me à vontade para socializar os conhecimentos oferecidos à minha equipe de trabalho.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+|  | Péssimo | Ruim | Bom | Ótimo |
+| --- | --- | --- | --- | --- |
+| Assiduidade e pontualidade. |  |  |  |  |
+| Participação na aula. |  |  |  |  |
+| Acredito que terei oportunidade de aplicação das competências adquiridas no meu trabalho. |  |  |  |  |
+| Sinto-me à vontade para socializar os conhecimentos oferecidos à minha equipe de trabalho. |  |  |  |  |
 
 2\. Avalie o curso em relação aos seguintes aspectos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Péssimo</p></td>      <td rowspan="1" colspan="1"><p>Ruim</p></td>      <td rowspan="1" colspan="1"><p>Bom</p></td>      <td rowspan="1" colspan="1"><p>Ótimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conteúdo: atualizado, informativo, útil, aplicável.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contribuição do curso para aquisição de novos conhecimentos e melhoria do desempenho no trabalho.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do material didático utilizado.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adequação da carga horária.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+|  | Péssimo | Ruim | Bom | Ótimo |
+| --- | --- | --- | --- | --- |
+| Conteúdo: atualizado, informativo, útil, aplicável. |  |  |  |  |
+| Contribuição do curso para aquisição de novos conhecimentos e melhoria do desempenho no trabalho. |  |  |  |  |
+| Qualidade do material didático utilizado. |  |  |  |  |
+| Adequação da carga horária. |  |  |  |  |
 
 3\. Em sua opinião, quais os pontos positivos do curso realizado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 4\. Em sua opinião, quais os pontos negativos do curso realizado:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 5\. Sugestões para aprimoramento da ação de capacitação (caso seja promovida pelo Incra):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 6\. Sobre a Instrutoria:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Discordo Totalmente</p></td>      <td rowspan="1" colspan="1"><p>Discordo Parcialmente</p></td>      <td rowspan="1" colspan="1"><p>Concordo Parcialmente</p></td>      <td rowspan="1" colspan="1"><p>Concordo Totalmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrou domínio conceitual e prático do tema abordado</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Esclareceu as dúvidas dos participantes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilizou os recursos instrucionais de forma adequada</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Repassou o conteúdo de forma clara</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+|  | Discordo Totalmente | Discordo Parcialmente | Concordo Parcialmente | Concordo Totalmente |
+| --- | --- | --- | --- | --- |
+| Demonstrou domínio conceitual e prático do tema abordado |  |  |  |  |
+| Esclareceu as dúvidas dos participantes |  |  |  |  |
+| Utilizou os recursos instrucionais de forma adequada |  |  |  |  |
+| Repassou o conteúdo de forma clara |  |  |  |  |
 
 7\. A ação atendeu às suas expectativas?
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Totalmente;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Parcialmente;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Não atendeu.</p></td>     </tr>    </tbody>   </table>
+Totalmente;
+
+Parcialmente;
+
+Não atendeu.
 
 ## ANEXO II — PROJETO DE CAPACITAÇÃO
 
 IDENTIFICAÇÃO DA AÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item PDP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade administrativa que está propondo a ação de capacitação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta (quantidade de participantes):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abrangência: ( ) Local ( ) Regional/Nacional</p></td>     </tr>    </tbody>   </table>
+Nome do Curso:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>No caso de abrangência Regional/Nacional, especificar:</p></td>      <td rowspan="1" colspan="1"><p>( ) evento único;</p><p>( ) o mesmo curso se repete em:</p><p>( ) dois eventos;</p><p>( ) três eventos;</p><p>( ) quatro eventos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Modalidade: ( ) Presencial; ( ) Híbrido; ( ) À distância.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Quanto à carga horária: ( ) Curta duração; ( ) Média Duração; ( ) Longa Duração.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Quanto ao curso: ( ) Com ônus; ( ) Com ônus limitado.</p></td>     </tr>    </tbody>   </table>
+Item PDP:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Realizado por meio de:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>( ) instrutoria interna com incorrência de GECC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) instrutoria interna sem incorrência de GECC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) instrutoria externa com incorrência de GECC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) instrutoria externa sem incorrência de GECC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) parceria com instituição pública;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) contratação de empresa para ministrar o curso.</p></td>     </tr>    </tbody>   </table>
+Unidade administrativa que está propondo a ação de capacitação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Carga horária da ação:</p></td>      <td rowspan="1" colspan="1"><p>Data de realização:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Horário de realização:</p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF:</p></td>     </tr>    </tbody>   </table>
+Meta (quantidade de participantes):
+
+Abrangência: ( ) Local ( ) Regional/Nacional
+
+<table>
+<tr></tr>
+<tr><td>No caso de abrangência Regional/Nacional, especificar:</td><td>( ) evento único;<br>( ) o mesmo curso se repete em:<br>( ) dois eventos;<br>( ) três eventos;<br>( ) quatro eventos.</td></tr>
+<tr><td colspan="2">Modalidade: ( ) Presencial; ( ) Híbrido; ( ) À distância.</td></tr>
+<tr><td colspan="2">Quanto à carga horária: ( ) Curta duração; ( ) Média Duração; ( ) Longa Duração.</td></tr>
+<tr><td colspan="2">Quanto ao curso: ( ) Com ônus; ( ) Com ônus limitado.</td></tr>
+</table>
+
+| Realizado por meio de: | ( ) instrutoria interna com incorrência de GECC; |
+| --- | --- |
+|  | ( ) instrutoria interna sem incorrência de GECC; |
+|  | ( ) instrutoria externa com incorrência de GECC; |
+|  | ( ) instrutoria externa sem incorrência de GECC; |
+|  | ( ) parceria com instituição pública; |
+|  | ( ) contratação de empresa para ministrar o curso. |
+
+| Carga horária da ação: | Data de realização: |
+| --- | --- |
+| Horário de realização: | Cidade/UF: |
 
 2\. JUSTIFICATIVA: Descrição do problema que originou a proposição do Projeto; a delimitação da proposta de trabalho do projeto e possibilidade de mudanças da problemática descrita; demais informações que julgar relevantes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 3\. OBJETIVOS:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 4\. METODOLOGIA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 5\. PESQUISA DE PREÇOS PARA CONTRATAÇÃO DA AÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO / EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR HORA/AULA (R$)</p></td>      <td rowspan="1" colspan="1"><p>MÍNIMO E MÁXIMO DE PARTICIPANTE</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARTICIPANTE (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| INSTITUIÇÃO / EMPRESA | SEI | CARGA HORÁRIA | VALOR TOTAL (R$) | VALOR HORA/AULA (R$) | MÍNIMO E MÁXIMO DE PARTICIPANTE | VALOR POR PARTICIPANTE (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 6\. INSTRUTORIA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO INSTRUTOR</p></td>      <td rowspan="1" colspan="1"><p>SIAPE</p></td>      <td rowspan="1" colspan="1"><p>LOTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INSTRUTOR INTERNO OU EXTERNO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>      <td rowspan="1" colspan="1"><p>INCORRE EM GECC? (Sim/Não)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NOME DO INSTRUTOR | SIAPE | LOTAÇÃO | INSTRUTOR INTERNO OU EXTERNO | CARGA HORÁRIA | INCORRE EM GECC? (Sim/Não) |
+| --- | --- | --- | --- | --- | --- |
 
 7\. RESULTADOS ESPERADOS: Relacionar os resultados esperados com a realização da ação, vinculando às atividades que os participantes desenvolvem na Autarquia, à oportunidade e à aplicabilidade nas atividades institucionais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 8\. FORMAS DE AVALIAÇÃO (indicar as formas de avaliação):
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 9\. PARTICIPANTES COM NECESSIDADES ESPECIAIS: Indicar a necessidade de viabilizar apoio e infraestrutura necessária para a participação de portadores de necessidades especiais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 10\. RESPONSABILIDADE TÉCNICA DO PROJETO: Responde pelo conteúdo técnico e pela fundamentação teórica da ação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Telefone</p></td>      <td rowspan="1" colspan="1"><p>Lotação</p></td>      <td rowspan="1" colspan="1"><p>E-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome | Telefone | Lotação | E-mail |
+| --- | --- | --- | --- |
 
 11\. RECURSOS NECESSÁRIOS: Descrição dos custos previstos para capacitação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário (R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>309014 - Diárias</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>309033 - Transporte</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>309030 - Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>309039 - Serviço de Terceiros - Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | Quantidade | Valor Unitário (R$) | Valor Total (R$) |
+| --- | --- | --- | --- |
+| 309014 - Diárias |  |  |  |
+| 309033 - Transporte |  |  |  |
+| 309030 - Material de Consumo |  |  |  |
+| 309039 - Serviço de Terceiros - Pessoa Jurídica |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>309036 - Serviços de Terceiros - Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>339036 -Serviço de pessoa física - Com GECC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+309036 - Serviços de Terceiros - Pessoa Física
+
+339036 -Serviço de pessoa física - Com GECC
+
+Total:
 
 Este quadro é um resumo, o detalhamento da previsão orçamentária poderá ser anexado ao processo.
 
 12\. ORIGEM DO RECURSO: (se houver mais de uma fonte de recursos, citar todas).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa - Ação</p></td>      <td rowspan="1" colspan="1"><p>PTRES</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Programa - Ação | PTRES | PI |
+| --- | --- | --- |
 
 Este formulário deverá ser assinado eletronicamente pelo:
 
@@ -947,11 +983,24 @@ Unidade administrativa que está propondo a ação de capacitação.
 
 1\. IDENTIFICAÇÃO DO SERVIDOR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo/Nível/Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone Institucional:</p></td>      <td rowspan="1" colspan="1"><p>Telefone celular:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail Institucional:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome completo:</td></tr>
+<tr><td colspan="2">Cargo/Nível/Função:</td></tr>
+<tr><td>Matrícula SIAPE:</td><td>Lotação:</td></tr>
+<tr><td>Telefone Institucional:</td><td>Telefone celular:</td></tr>
+<tr><td colspan="2">E-mail Institucional:</td></tr>
+</table>
 
 2\. IDENTIFICAÇÃO DA AÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome da ação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Local de realização:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade de realização/UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período da ação:</p></td>      <td rowspan="1" colspan="1"><p>Carga horária:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome da ação:</td></tr>
+<tr><td colspan="2">Local de realização:</td></tr>
+<tr><td colspan="2">Cidade de realização/UF:</td></tr>
+<tr><td>Período da ação:</td><td>Carga horária:</td></tr>
+</table>
 
 3\. Pelo presente TERMO DE COMPROMISSO E RESPONSABILIDADE, assumo, na forma da legislação vigente, os seguintes compromissos:
 
@@ -985,31 +1034,61 @@ Este formulário deverá ser assinado eletronicamente pelo servidor.
 
 IDENTIFICAÇÃO DO INSTRUTOR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo no Serviço Público Federal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula Siape:</p></td>      <td rowspan="1" colspan="1"><p>CPF (em caso de pagamento por ordem bancária):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgão de origem:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome completo:</td></tr>
+<tr><td colspan="2">Cargo no Serviço Público Federal:</td></tr>
+<tr><td>Matrícula Siape:</td><td>CPF (em caso de pagamento por ordem bancária):</td></tr>
+<tr><td colspan="2">Órgão de origem:</td></tr>
+<tr><td colspan="2">Telefone:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail institucional:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da UG do órgão de origem:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão do Órgão de Origem:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dados bancários (Banco, agência e conta corrente),<strong>quando for o caso</strong>:</p><p></p></td>     </tr>    </tbody>   </table>
+E-mail institucional:
+
+Número da UG do órgão de origem:
+
+Gestão do Órgão de Origem:
+
+Dados bancários (Banco, agência e conta corrente),**quando for o caso**:
 
 2\. FORMAÇÃO ACADÊMICA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau de instrução:</p></td>      <td rowspan="1" colspan="1"><p>Nome do curso:</p></td>      <td rowspan="1" colspan="1"><p>Instituição de ensino:</p></td>      <td rowspan="1" colspan="1"><p>Ano de conclusão:</p></td>     </tr>    </tbody>   </table>
+| Grau de instrução: | Nome do curso: | Instituição de ensino: | Ano de conclusão: |
+| --- | --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Superior:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialização ou MBA:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mestrado:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutorado:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pós-Doutorado:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Superior:
+
+Especialização ou MBA:
+
+Mestrado:
+
+Doutorado:
+
+Pós-Doutorado:
 
 3\. TABELA DE COMPENSAÇÃO DE HORAS:
 
 Período:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dias da Semana</p></td>      <td rowspan="1" colspan="1"><p>Das</p></td>      <td rowspan="1" colspan="1"><p>Até</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>hora(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>hora(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>hora(s)</p></td>     </tr>    </tbody>   </table>
+| Dias da Semana | Das | Até | Total |
+| --- | --- | --- | --- |
+| Segunda-feira | : | : | hora(s) |
+| Terça-feira | : | : | hora(s) |
+| Quarta-feira | : | : | hora(s) |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>hora(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>hora(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>hora(s)</p></td>     </tr>    </tbody>   </table>
+| Quinta-feira | : | : | hora(s) |
+| --- | --- | --- | --- |
+| Sexta-feira | : | : | hora(s) |
+| Total |  |  | hora(s) |
 
 4\. DECLARAÇÃO:
 
 Pelo presente, declaro ter participado, no ano em curso, das seguintes atividades relacionadas ao pagamento da GECC, previstas no art. 76-A da Lei n° 8.112/90, e no Decreto n° 6.114/07.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade:</p></td>      <td rowspan="1" colspan="1"><p>Instituição:</p></td>      <td rowspan="1" colspan="1"><p>Horas trabalhadas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Atividade: | Instituição: | Horas trabalhadas: |
+| --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Horas de GECC recebidas no ano em curso:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Horas de GECC recebidas no ano em curso:
 
 Declaro, sob minha inteira responsabilidade serem exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.
 
@@ -1045,93 +1124,115 @@ Unidade Demandante da ação de capacitação.
 
 1\. IDENTIFICAÇÃO DO(S) PARTICIPANTE(S):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Matrícula Siape</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Lotação</p></td>      <td rowspan="1" colspan="1"><p>E-mail</p></td>      <td rowspan="1" colspan="1"><p>Telefone</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome | Matrícula Siape | Cargo | Lotação | E-mail | Telefone |
+| --- | --- | --- | --- | --- | --- |
 
 2\. CLASSIFICAÇÃO DA AÇÃO:
 
 2.1. CATEGORIA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ação de Desenvolvimento em Serviço;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ação em Afastamento Integral.</p></td>     </tr>    </tbody>   </table>
+Ação de Desenvolvimento em Serviço;
+
+Ação em Afastamento Integral.
 
 2.2. MODALIDADE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Presencial;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Híbrida;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>À distância.</p></td>     </tr>    </tbody>   </table>
+Presencial;
+
+Híbrida;
+
+À distância.
 
 2.3. QUANTO AO ÔNUS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Com ônus;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Com ônus Limitado.</p></td>     </tr>    </tbody>   </table>
+Com ônus;
+
+Com ônus Limitado.
 
 2.4. DURAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Curta;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Média;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Longa.</p></td>     </tr>    </tbody>   </table>
+Curta;
+
+Média;
+
+Longa.
 
 2.4.1. PÓS-GRADUAÇÃO (Em caso de longa duração):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Especialização/MBA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mestrado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Doutorado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Pós-Doutorado.</p></td>     </tr>    </tbody>   </table>
+Especialização/MBA;
+
+Mestrado;
+
+Doutorado;
+
+Pós-Doutorado.
 
 2.4.2. TÍTULO DO PROJETO DE PESQUISA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 2.4.3. QUADRO DE HORÁRIOS (preencher em caso de longa duração - ação de desenvolvimento em serviço):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina</p></td>      <td rowspan="1" colspan="1"><p>Dias da Semana</p></td>      <td rowspan="1" colspan="1"><p>Horário das aulas</p></td>      <td rowspan="1" colspan="1"><p>Datas - Duração do Semestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Disciplina | Dias da Semana | Horário das aulas | Datas - Duração do Semestre |
+| --- | --- | --- | --- |
 
 3\. IDENTIFICAÇÃO DA AÇÃO:
 
 ITEM DO PDP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 NOME DO CURSO/AÇÃO:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 LOCAL DE REALIZAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 CIDADE/UF:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 PERÍODO DO CURSO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA INÍCIO:</p></td>      <td rowspan="1" colspan="1"><p>DATA FIM:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE INÍCIO: (no caso de afastamento)</p></td>      <td rowspan="1" colspan="1"><p>DATA FIM:</p></td>     </tr>    </tbody>   </table>
+| DATA INÍCIO: | DATA FIM: |
+| --- | --- |
+| DATA DE INÍCIO: (no caso de afastamento) | DATA FIM: |
 
 CARGA HORÁRIA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 4\. JUSTIFICATIVA DA NECESSIDADE DO CURSO PARA O DESEMPENHO DE SUAS FUNÇÕES:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 5\. PREENCHER EM CASO DE SOLICITAÇÃO DE CURSO DE PÓS-GRADUAÇÃO: descrever de que maneira o curso de pós-graduação contribuirá para o desempenho de suas funções, bem como, a correlação do tema da pesquisa com as competências da sua unidade de exercício. Caso solicite afastamento integral, justificativa quanto à incompatibilidade de horário e local para realizar a pós-graduação simultaneamente com o exercício do cargo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 6\. CUSTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário</p></td>      <td rowspan="1" colspan="1"><p>Valor Total</p></td>     </tr>    </tbody>   </table>
+| Descrição | Quantidade | Valor Unitário | Valor Total |
+| --- | --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensalidade</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passagens</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total Geral (R$)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td></td><td></td><td></td></tr>
+<tr><td>Mensalidade</td><td></td><td></td><td></td></tr>
+<tr><td>Diárias</td><td></td><td></td><td></td></tr>
+<tr><td>Passagens</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Total Geral (R$)</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INFORMAR O TRAJETO SOLICITADO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INFORMAR OS DIAS DE DESLOCAMENTO:</p></td>     </tr>    </tbody>   </table>
+INFORMAR O TRAJETO SOLICITADO:
+
+INFORMAR OS DIAS DE DESLOCAMENTO:
 
 Obs. A participação em ação de desenvolvimento de pessoas que implicar despesas c/ diárias e passagens, somente poderá ser realizada se o custo total for inferior ao custo de participação em evento c/ objetivo similar na própria localidade de exercício (art.17 Decreto 9.991/2019).
 
 7\. INSTITUIÇÃO PROMOTORA DA AÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS BANCÁRIOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2">ENDEREÇO:</td></tr>
+<tr><td colspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">DADOS BANCÁRIOS:</td></tr>
+<tr><td>TELEFONE:</td><td>E-MAIL:</td></tr>
+</table>
 
 7.1. RAZÃO DA ESCOLHA DA INSTITUIÇÃO PROMOTORA: Justificar a escolha da instituição promotora do evento levando em consideração, características tais como faixa de preço praticada no mercado, o objetivo do curso, o conteúdo programático, os instrutores, o local de realização, etc.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 8\. PESQUISA DE PREÇO PARA CONTRATAÇÃO (quando for com ônus para a Autarquia):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO / EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>SEI (Nº Proposta Comercial)</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR HORA/AULA (R$)</p></td>      <td rowspan="1" colspan="1"><p>MÍNIMO E MÁXIMO DE PARTICIPANTE</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARTICIPANTE (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| INSTITUIÇÃO / EMPRESA | SEI (Nº Proposta Comercial) | CARGA HORÁRIA | VALOR TOTAL (R$) | VALOR HORA/AULA (R$) | MÍNIMO E MÁXIMO DE PARTICIPANTE | VALOR POR PARTICIPANTE (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 9\. AO PREENCHER O FORMULÁRIO, O SERVIDOR DECLARA:
 
@@ -1169,25 +1270,53 @@ Assinatura eletrônica do Servidor.
 
 ## ANEXO VI — RELATÓRIO DE ATIVIDADES DE SERVIDOR AFASTADO PARA PÓS-STRICTO SENSU
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO</p></td>      <td rowspan="1" colspan="1"><p>SEMESTRE /ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PERÍODO | SEMESTRE /ANO |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. IDENTIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Afastamento:</p></td>     </tr>    </tbody>   </table>
+1. IDENTIFICAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico:</p></td>      <td rowspan="1" colspan="1"><p>Fone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do Orientador:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico:</p></td>      <td rowspan="1" colspan="1"><p>Fone:</p></td>     </tr>    </tbody>   </table>
+Nome:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2. DADOS SOBRE A CAPACITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO: Mestrado ( ) Doutorado ( ) Doutorado Sanduíche ( ) Pós-Doutorado ( )</p></td>     </tr>    </tbody>   </table>
+Lotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Data de Início do Curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Instituição de Destino:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Nome do Curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de créditos exigidos pelo Curso:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total de créditos realizados:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Período de Afastamento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1 PROJETO DE PESQUISA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Endereço Eletrônico:</td><td>Fone:</td></tr>
+<tr><td colspan="2">Nome do Orientador:</td></tr>
+<tr><td>Endereço Eletrônico:</td><td>Fone:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Andamento do curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Definição do Tema</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Análise de Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Elaboração do Projeto</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Redação Preliminar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coleta de Dados</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Redação Definitiva</p></td>     </tr>    </tbody>   </table>
+2. DADOS SOBRE A CAPACITAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2 ATIVIDADES DESENVOLVIDAS NO SEMESTRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
+CURSO: Mestrado ( ) Doutorado ( ) Doutorado Sanduíche ( ) Pós-Doutorado ( )
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3 PRODUÇÃO CIENTÍFICA (reuniões, eventos, produtos, publicações, etc.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Data de Início do Curso:</td></tr>
+<tr><td colspan="4">Instituição de Destino:</td></tr>
+<tr><td colspan="4">Nome do Curso:</td></tr>
+<tr><td>Total de créditos exigidos pelo Curso:</td><td></td><td>Total de créditos realizados:</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3. PARECER DO(A) ORIENTADOR(A)/SUPERVISOR(A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+2.1 PROJETO DE PESQUISA
+
+Título:
+
+<table>
+<tr></tr>
+<tr><td colspan="4">Andamento do curso:</td></tr>
+<tr><td></td><td>Definição do Tema</td><td></td><td>Análise de Dados</td></tr>
+<tr><td></td><td>Elaboração do Projeto</td><td></td><td>Redação Preliminar</td></tr>
+<tr><td></td><td>Coleta de Dados</td><td></td><td>Redação Definitiva</td></tr>
+</table>
+
+2.2 ATIVIDADES DESENVOLVIDAS NO SEMESTRE
+
+2.3 PRODUÇÃO CIENTÍFICA (reuniões, eventos, produtos, publicações, etc.)
+
+3. PARECER DO(A) ORIENTADOR(A)/SUPERVISOR(A)
 
 Declaro, para os devidos fins, a veracidade das informações expostas neste formulário.
 
@@ -1199,43 +1328,62 @@ Assinatura do(a) orientador:
 
 DADOS DO SERVIDOR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo/Nível/Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CI n°:</p></td>      <td rowspan="1" colspan="1"><p>Data de nascimento:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome completo:</td></tr>
+<tr><td colspan="2">Cargo/Nível/Função:</td></tr>
+<tr><td>Matrícula SIAPE:</td><td>CPF:</td></tr>
+<tr><td>CI n°:</td><td>Data de nascimento:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do passaporte:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone Institucional:</p></td>      <td rowspan="1" colspan="1"><p>Telefone celular:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail Institucional:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Número do passaporte:</td><td>Lotação:</td></tr>
+<tr><td>Telefone Institucional:</td><td>Telefone celular:</td></tr>
+<tr><td colspan="2">E-mail Institucional:</td></tr>
+</table>
 
 2\. DADOS DA VIAGEM:
 
 Título da Ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 Local/Cidade/País:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 Período da Ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de início</p></td>      <td rowspan="1" colspan="1"><p>Data de fim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Data de início | Data de fim |
+| --- | --- |
 
 Período do Afastamento incluindo trânsito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de início</p></td>      <td rowspan="1" colspan="1"><p>Data de fim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Data de início | Data de fim |
+| --- | --- |
 
 Tipo de Viagem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>com ônus, quando implicarem direito a passagens e diárias, assegurados ao servidor o vencimento ou salário e demais vantagens de cargo, função ou emprego;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>com ônus limitado, quando implicarem direito apenas ao vencimento ou salário e demais vantagens do cargo, função ou emprego;</p></td>     </tr>    </tbody>   </table>
+com ônus, quando implicarem direito a passagens e diárias, assegurados ao servidor o vencimento ou salário e demais vantagens de cargo, função ou emprego;
+
+com ônus limitado, quando implicarem direito apenas ao vencimento ou salário e demais vantagens do cargo, função ou emprego;
 
 Estimativa de Custo da Viagem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passagens</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Diárias
+
+Passagens
+
+Total Geral
 
 Existe orçamento/financeiro para a realização do deslocamento (Diárias e Passagens?
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Sim;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Não;</p></td>     </tr>    </tbody>   </table>
+Sim;
+
+Não;
 
 Existe alguma despesa custeada pela organizadora do evento?
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Sim;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Não;</p></td>     </tr>    </tbody>   </table>
+Sim;
+
+Não;
 
 Qual? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1243,31 +1391,37 @@ Qual? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Objetivo da Viagem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 Descrição das atividades a serem desenvolvidas:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 Relação e relevância da capacitação para a finalidade da Unidade de lotação do servidor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 Outras informações que julgar pertinentes:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
 
 Em atendimento à Portaria Nº 185, de 11 de Setembro de 2019, da Ministra de Estado da Agricultura, Pecuária e Abastecimento, no uso das atribuições que lhe confere o art. 87, parágrafo único, inciso II, da Constituição, tendo em vista o disposto no Decreto nº 10.193, de 27 de dezembro de 2019, no Decreto nº 5.992, de 19 de dezembro de 2006, na Instrução Normativa nº 03, de 11 de fevereiro de 2015, do Ministério do Planejamento, Orçamento e Gestão, faz-se necessário o preenchimento do formulário de proposta de concessão de diárias e passagens cadastrada no SCDP, abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>BILHETE DE PASSAGENS/Pesquisa</p></td>      <td rowspan="1" colspan="3"><p>Voo</p></td>      <td rowspan="1" colspan="3"><p>Diárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Hora Partida</p></td>      <td rowspan="1" colspan="1"><p>Hora Chegada</p></td>      <td rowspan="1" colspan="1"><p>Código Reserva</p></td>      <td rowspan="1" colspan="1"><p>Qtd.</p></td>      <td rowspan="1" colspan="1"><p>Valor US$</p></td>      <td rowspan="1" colspan="1"><p>Descontar (US$)</p></td>      <td rowspan="1" colspan="1"><p>Total US$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aux. Alim.</p></td>      <td rowspan="1" colspan="1"><p>Vl Transp.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">BILHETE DE PASSAGENS/Pesquisa</td><td colspan="3">Voo</td><td colspan="3">Diárias</td></tr>
+<tr><td>Empresa</td><td>Trecho</td><td>Data</td><td>Hora Partida</td><td>Hora Chegada</td><td>Código Reserva</td><td>Qtd.</td><td>Valor US$</td><td>Descontar (US$)</td><td>Total US$</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Aux. Alim.</td><td>Vl Transp.</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor das passagens em dólar US$</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Valor total das diárias em US$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor das passagens em real R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Valor total das diárias em real R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total geral a receber, diária + passagens em R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total geral a receber diária + passagens em US$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Valor das passagens em dólar US$ | Valor total das diárias em US$ |
+| --- | --- |
+| Valor das passagens em real R$ | Valor total das diárias em real R$ |
+| Total geral a receber, diária + passagens em R$ | Total geral a receber diária + passagens em US$ |
 
 A Pesquisa/ Bilhetes de passagens deverá conter as seguintes informações:
 
 Nome da Empresa; Trecho; Data; Voo (hora partida, hora chegada, código reserva, quantidade) e Diárias (valor US$, valor aux. Alimentação, valor, aux. Transporte).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisa 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisa 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisa 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Pesquisa 1
+
+Pesquisa 2
+
+Pesquisa 3
 
 Declaro estar ciente de que, no prazo máximo de 5 dias, contado do retorno da viagem, devo prestar contas: original ou 2° via dos canhotos dos cartões de embarque ou recibo do check-in via internet, bilhetes ou declaração de empresa de transporte e relatório de vigem. Consoante: Decreto nº 5.992, de 19/12/2007 e Portaria nº 505, de 29/12/2009.
 
@@ -1299,31 +1453,66 @@ As solicitações de afastamento do país devem ser instruídas em conformidade 
 
 1\. IDENTIFICAÇÃO DO SERVIDOR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula Siape:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail institucional:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td>Matrícula Siape:</td><td>Lotação:</td></tr>
+<tr><td colspan="2">Telefone:</td></tr>
+<tr><td colspan="2">E-mail institucional:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupa função: ( ) Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitado</p><p>( ) não</p><p>( ) sim, órgão cessionário:</p></td>     </tr>    </tbody>   </table>
+Ocupa função: ( ) Sim ( ) Não
+
+Requisitado
+
+( ) não
+
+( ) sim, órgão cessionário:
 
 2\. OBJETO DA LICENÇA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período pretendido:</p></td>      <td rowspan="1" colspan="1"><p>DATA INÍCIO:</p></td>      <td rowspan="1" colspan="1"><p>DATA FIM:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total de dias:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Item PDP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Curso na modalidade presencial, híbrida ou à distância;</p><p>( ) Elaboração de monografia, dissertação ou tese;</p><p>( ) Participação em curso presencial ou intercâmbio para aprendizado de língua estrangeira</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Período pretendido:</td><td>DATA INÍCIO:</td><td>DATA FIM:</td></tr>
+<tr><td colspan="3">Total de dias:</td></tr>
+<tr><td colspan="3">Item PDP:</td></tr>
+<tr><td colspan="3">( ) Curso na modalidade presencial, híbrida ou à distância;<br>( ) Elaboração de monografia, dissertação ou tese;<br>( ) Participação em curso presencial ou intercâmbio para aprendizado de língua estrangeira</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Curso conjugado com:</p><p>( ) Atividades práticas em posto de trabalho, em órgão ou entidade da administração pública direta ou indireta dos entes federativos, dos poderes da união ou de outros países ou em organismos internacionais;</p><p>( ) Realização de atividade voluntária em entidade que preste serviços dessa natureza no país.</p><p></p></td>     </tr>    </tbody>   </table>
+Curso conjugado com:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Data prevista para a apresentação: Título do trabalho:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Especificação dos cursos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do curso</p></td>      <td rowspan="1" colspan="1"><p>Instituição promotora</p></td>      <td rowspan="1" colspan="1"><p>Carga horária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Carga horária Total</em></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+( ) Atividades práticas em posto de trabalho, em órgão ou entidade da administração pública direta ou indireta dos entes federativos, dos poderes da união ou de outros países ou em organismos internacionais;
+
+( ) Realização de atividade voluntária em entidade que preste serviços dessa natureza no país.
+
+<table>
+<tr></tr>
+<tr><td colspan="3">Data prevista para a apresentação: Título do trabalho:</td></tr>
+<tr><td colspan="3">Especificação dos cursos</td></tr>
+<tr><td>Nome do curso</td><td>Instituição promotora</td><td>Carga horária</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2"><em>Carga horária Total</em></td><td></td></tr>
+</table>
 
 Nas opções de curso conjugado, devem ser inseridos os documentos previstos nos artigos 34 ou 36 da Instrução Normativa SGP-ENAP/SEDGG/ME Nº 21/2021.
 
 3\. O PERÍODO QUINQUENAL AQUISITIVO A SER USUFRUÍDA A LICENÇA PARA CAPACITAÇÃO É:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Fim</p></td>      <td rowspan="1" colspan="1"><p>SEI Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Início | Fim | SEI Nº |
+| --- | --- | --- |
 
 4\. JÁ USUFRUIU DA LICENÇA CAPACITAÇÃO PARA ESTE PERÍODO QUINQUENAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim ( ) Não</p></td>      <td rowspan="1" colspan="1"><p>Quantos dias:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo SEI nº</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>( ) Sim ( ) Não</td><td>Quantos dias:</td></tr>
+<tr><td colspan="2">Processo SEI nº</td></tr>
+</table>
 
 5\. JUSTIFICATIVA DA NECESSIDADE DA AÇÃO PARA O DESEMPENHO DE SUAS FUNÇÕES:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 6\. AO PREENCHER O FORMULÁRIO, O SERVIDOR DECLARA:
 
@@ -1353,29 +1542,50 @@ Assinatura eletrônica do servidor.
 
 1\. UNIDADE DE ORIGEM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>"Barra de rolagem com todas as SR’s e DOH-2.1"</p></td>     </tr>    </tbody>   </table>
+"Barra de rolagem com todas as SR’s e DOH-2.1"
 
 2\. DADOS DO SERVIDOR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula Siape:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Ocupa função: ( ) Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Requisitado</p><p>( ) não</p><p>( ) sim, órgão cessionário:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">Cargo:</td></tr>
+<tr><td>Matrícula Siape:</td><td>Lotação:</td></tr>
+<tr><td colspan="2">Ocupa função: ( ) Sim ( ) Não</td></tr>
+<tr><td colspan="2">Requisitado<br>( ) não<br>( ) sim, órgão cessionário:</td></tr>
+</table>
 
 3\. O PERÍODO QUINQUENAL AQUISITIVO PARA USUFRUTO DA LICENÇA CAPACITAÇÃO É:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Fim</p></td>      <td rowspan="1" colspan="1"><p>SEI Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Início | Fim | SEI Nº |
+| --- | --- | --- |
 
 4\. O SERVIDOR JÁ USUFRUIU DA LICENÇA CAPACITAÇÃO PARA ESTE PERÍODO QUINQUENAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim ( ) Não</p></td>      <td rowspan="1" colspan="1"><p>Quantos dias:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo SEI nº</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>( ) Sim ( ) Não</td><td>Quantos dias:</td></tr>
+<tr><td colspan="2">Processo SEI nº</td></tr>
+</table>
 
 5\. ANÁLISE DOCUMENTAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Consta nos autos formulário de solicitação da Licença para Capacitação devidamente preenchido e assinado pelo servidor.</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consta currículo cadastrado no SIGEPE Banco de Talentos</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consta dos autos manifestação da chefia imediata do servidor e do Superintendente Regional.</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato com dados funcionais do servidor emitido pelo SIAPENet.</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato funcional de afastamentos do servidor emitido pelo SIAPENet.</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>    </tbody>   </table>
+| Consta nos autos formulário de solicitação da Licença para Capacitação devidamente preenchido e assinado pelo servidor. | SEI |
+| --- | --- |
+| Consta currículo cadastrado no SIGEPE Banco de Talentos | SEI |
+| Consta dos autos manifestação da chefia imediata do servidor e do Superintendente Regional. | SEI |
+| Extrato com dados funcionais do servidor emitido pelo SIAPENet. | SEI |
+| Extrato funcional de afastamentos do servidor emitido pelo SIAPENet. | SEI |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ementa dos cursos e comprovante de matrícula ou documento da instituição de ensino com previsão de data de defesa do trabalho final.</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A licença para Capacitação do servidor não excede 3% da força de trabalho</p></td>      <td rowspan="1" colspan="1"><p>SEI</p></td>     </tr>    </tbody>   </table>
+| Ementa dos cursos e comprovante de matrícula ou documento da instituição de ensino com previsão de data de defesa do trabalho final. | SEI |
+| --- | --- |
+| A licença para Capacitação do servidor não excede 3% da força de trabalho | SEI |
 
 6\. ANÁLISE DO PEDIDO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>A solicitação atende aos requisitos previstos na Instrução Normativa vigente</p></td>      <td rowspan="1" colspan="1"><p>( ) Sim ( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A carga horária total atende os requisitos previstos no normativo do INCRA?</p></td>      <td rowspan="1" colspan="1"><p>( ) Sim ( ) Não</p></td>     </tr>    </tbody>   </table>
+| A solicitação atende aos requisitos previstos na Instrução Normativa vigente | ( ) Sim ( ) Não |
+| --- | --- |
+| A carga horária total atende os requisitos previstos no normativo do INCRA? | ( ) Sim ( ) Não |
 
 Assinatura eletrônica da área de gestão de pessoas da Unidade.
 
@@ -1383,23 +1593,44 @@ Assinatura eletrônica da área de gestão de pessoas da Unidade.
 
 1\. IDENTIFICAÇÃO DO SERVIDOR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo/Nível/Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone Institucional:</p></td>      <td rowspan="1" colspan="1"><p>Telefone celular:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail Institucional:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome completo:</td></tr>
+<tr><td colspan="2">Cargo/Nível/Função:</td></tr>
+<tr><td>Matrícula SIAPE:</td><td>Lotação:</td></tr>
+<tr><td>Telefone Institucional:</td><td>Telefone celular:</td></tr>
+<tr><td colspan="2">E-mail Institucional:</td></tr>
+</table>
 
 2\. IDENTIFICAÇÃO DA AÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome da ação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Local de realização:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade de realização/UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período da ação:</p></td>      <td rowspan="1" colspan="1"><p>Carga horária:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome da ação:</td></tr>
+<tr><td colspan="2">Local de realização:</td></tr>
+<tr><td colspan="2">Cidade de realização/UF:</td></tr>
+<tr><td>Período da ação:</td><td>Carga horária:</td></tr>
+</table>
 
 3\. MODALIDADE\*:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Desistência;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Suspensão;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Interrupção.</p></td>     </tr>    </tbody>   </table>
+Desistência;
+
+Suspensão;
+
+Interrupção.
 
 4\. MOTIVO DA DESISTÊNCIA/SUSPENSÃO/INTERRUPÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Doença própria;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Doença de pessoa da família do servidor;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Licença Maternidade;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Interesse da Administração.</p></td>     </tr>    </tbody>   </table>
+Doença própria;
+
+Doença de pessoa da família do servidor;
+
+Licença Maternidade;
+
+Interesse da Administração.
 
 5\. JUSTIFICATIVA DA DESISTÊNCIA/SUSPENSÃO/INTERRUPÇÃO (registrar e fundamentar os motivos que impediram ou dificultaram sua participação na ação):
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 \* As classificações de modalidade encontram no Capítulo VI da Instrução Normativa do Incra.
 

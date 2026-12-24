@@ -29,7 +29,13 @@ A PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 20ª REGIÃO - CREF20
 
 **Art. 2º** - A anuidade de PESSOA FÍSICA dos profissionais já registrados poderá ser paga com os seguintes descontos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA ANUIDADE COM DESCONTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 02 de janeiro a 10 de fevereiro de 2025</p></td>      <td rowspan="1" colspan="1"><p>53,34%</p></td>      <td rowspan="1" colspan="1"><p>R$ 281,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 11 de fevereiro a 10 de março de 2025</p></td>      <td rowspan="1" colspan="1"><p>45%</p></td>      <td rowspan="1" colspan="1"><p>R$ 331,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 11 de março a 10 de abril de 2025</p></td>      <td rowspan="1" colspan="1"><p>35%</p></td>      <td rowspan="1" colspan="1"><p>R$ 392,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 11 de abril a 30 de abril de 2025</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>R$ 452,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 01 de maio a 31 de maio de 2025</p></td>      <td rowspan="1" colspan="1"><p>Valor Integral</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>     </tr>    </tbody>   </table>
+| DATA DE PAGAMENTO | DESCONTO | VALOR TOTAL DA ANUIDADE COM DESCONTO |
+| --- | --- | --- |
+| De 02 de janeiro a 10 de fevereiro de 2025 | 53,34% | R$ 281,40 |
+| De 11 de fevereiro a 10 de março de 2025 | 45% | R$ 331,70 |
+| De 11 de março a 10 de abril de 2025 | 35% | R$ 392,00 |
+| De 11 de abril a 30 de abril de 2025 | 25% | R$ 452,30 |
+| De 01 de maio a 31 de maio de 2025 | Valor Integral | R$ 603,07 |
 
 Parágrafo Único - após 31 de maio de 2025 será cobrado o valor R$ 603,07 (seiscentos e três reais e sete centavos), multa de 2% e juros moratórios legais (SELIC).
 
@@ -43,7 +49,16 @@ Parágrafo Único - após 31 de maio de 2025 será cobrado o valor R$ 603,07 (se
 
 **Art. 7º** - A anuidade de PESSOA JURÍDICA poderá ser paga até 31/05/2025, para pagamento à vista, com os seguintes descontos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 02 de janeiro a 10 de fevereiro de 2025</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>R$ 596,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>De 11 de fevereiro a 31 de maio de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital social até R$ 50.000,00 (cinquenta mil reais)</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>R$ 894,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital social de R$ 50.000,01 (cinquenta mil reais e um centavo) até R$ 100.000,00 (cem mil reais)</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.043,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital social a partir de R$ 100.000,01 (cem mil reais e um centavo)</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.192,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Após 31 de maio de 2025</p></td>      <td rowspan="1" colspan="1"><p>Valor integral</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>REFERÊNCIA</td><td>DESCONTO</td><td>VALOR DA ANUIDADE</td></tr>
+<tr><td>De 02 de janeiro a 10 de fevereiro de 2025</td><td>60%</td><td>R$ 596,20</td></tr>
+<tr><td colspan="3">De 11 de fevereiro a 31 de maio de 2025</td></tr>
+<tr><td>Capital social até R$ 50.000,00 (cinquenta mil reais)</td><td>40%</td><td>R$ 894,24</td></tr>
+<tr><td>Capital social de R$ 50.000,01 (cinquenta mil reais e um centavo) até R$ 100.000,00 (cem mil reais)</td><td>30%</td><td>R$ 1.043,30</td></tr>
+<tr><td>Capital social a partir de R$ 100.000,01 (cem mil reais e um centavo)</td><td>20%</td><td>R$ 1.192,30</td></tr>
+<tr><td>Após 31 de maio de 2025</td><td>Valor integral</td><td>R$ 1.490,40</td></tr>
+</table>
 
 **§ 1º** - O desconto previsto no caput deste artigo trata exclusivamente para pagamento à vista, sendo que o não pagamento na data prevista acarretará a perda do benefício e a inclusão multa de 2% e juros moratórios legais (SELIC). § 2º - Para ser concedido o desconto constante neste artigo, a Pessoa jurídica deverá: a) Preencher requerimento de concessão de desconto até a data limite de pagamento; b) Estar em dia com as anuidades pretéritas; c) Apresentar contrato social atualizado com certidão da JUCESE, apontando o valor do capital social; d) Não ter sido autuado por nenhum tipo de infração no exercício anterior; d) Todos os Profissionais de Educação Física do quadro técnico estar registrado no CREF20/SE e estar em dia com as anuidades. § 3º - Considera-se integrante do Quadro Técnico, para fins de concessão de desconto de anuidade, TODO Profissional de Educação Física que ministre aulas no estabelecimento, independentemente da existência ou não de vínculo empregatício. § 4º - após 31 de maio de 2025 será cobrado o valor R$ 1.490,40 (mil quatrocentos e noventa reais e quarenta centavos), multa de 2% e juros moratórios legais (SELIC).
 

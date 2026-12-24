@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art. 1º da Portaria nº 3.044, de 20 de setembro de 2019, os modelos de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Cabo de fibra óptica, com revestimento externo de material dielétrico</p></td><td><p>CABO AUTOSSUSTENTADO FIT CFOA-SM-AS-VARIAÇÕES 80S1F A 120S-12F; DROP MINI LOW FRICTION CFOI - BLI A/B - CM - 01F - BA - LSZH (2X3); DROP MINI LOW FRICTION CFOI - BLI A/B - CM - 01F - BA - LSZH (1,6X2)</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Cabo de fibra óptica, com revestimento externo de material dielétrico | CABO AUTOSSUSTENTADO FIT CFOA-SM-AS-VARIAÇÕES 80S1F A 120S-12F; DROP MINI LOW FRICTION CFOI - BLI A/B - CM - 01F - BA - LSZH (2X3); DROP MINI LOW FRICTION CFOI - BLI A/B - CM - 01F - BA - LSZH (1,6X2) |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

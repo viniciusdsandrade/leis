@@ -53,8 +53,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ATUAL DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>Votuporanga</p></td><td><p>6767400</p></td><td><p>MUNICIPAL</p></td><td><p>15775</p></td><td><p>UPA 24h</p><p>Opção III</p></td><td><p>UPA 24h</p><p>Opção IV</p></td><td><p>82.41 HABILITAÇÃO UPA 24H NOVA OPÇÃO III</p></td><td><p>82.68 HABILITAÇÃO UPA 24H - OPÇÃO IV</p></td><td><p>444.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ATUAL DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355710 | Votuporanga | 6767400 | MUNICIPAL | 15775 | UPA 24h<br>Opção III | UPA 24h<br>Opção IV | 82.41 HABILITAÇÃO UPA 24H NOVA OPÇÃO III | 82.68 HABILITAÇÃO UPA 24H - OPÇÃO IV | 444.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO ATUAL DA QUALIFICAÇÃO</p></td><td><p>OPÇÃO NOVA DA QUALIFICAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$ ANO)</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>Votuporanga</p></td><td><p>6767400</p></td><td><p>MUNICIPAL</p></td><td><p>18895</p></td><td><p>UPA 24h</p><p>Opção III</p></td><td><p>UPA 24h</p><p>Opção IV</p></td><td><p>82.01 QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III</p></td><td><p>82.58 QUALIFICAÇÃO UPA 24H - OPÇÃO IV</p></td><td><p>336.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO ATUAL DA QUALIFICAÇÃO | OPÇÃO NOVA DA QUALIFICAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO NOVO INCENTIVO | VALOR ACRÉSCIMO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355710 | Votuporanga | 6767400 | MUNICIPAL | 18895 | UPA 24h<br>Opção III | UPA 24h<br>Opção IV | 82.01 QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III | 82.58 QUALIFICAÇÃO UPA 24H - OPÇÃO IV | 336.000,00 |

@@ -47,12 +47,32 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — UNIDADE BÁSICA DE SAÚDE FLUVIAL CREDENCIADA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UBSF com Consultório Odontológico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150030</p></td>      <td rowspan="1" colspan="1"><p>AFUÁ</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150310</p></td>      <td rowspan="1" colspan="1"><p>GURUPÁ</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>UBSF com Consultório Odontológico</td></tr>
+<tr><td>PA</td><td>150030</td><td>AFUÁ</td><td>1</td></tr>
+<tr><td>PA</td><td>150310</td><td>GURUPÁ</td><td>1</td></tr>
+<tr><td colspan="3">Total</td><td>2</td></tr>
+</table>
 
 ## ANEXO II — QUANTIDADE DE UNIDADES DE APOIO E EMBARCAÇÕES DE PEQUENO PORTE CREDENCIADAS POR INE DA ESF DA UBSF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE da UBSF</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de Unidade de Apoio</p></td>      <td rowspan="1" colspan="1"><p>Quantidade da Embarcação de pequeno porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130290</p></td>      <td rowspan="1" colspan="1"><p>MAUÉS</p></td>      <td rowspan="1" colspan="1"><p>0001675702</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150030</p></td>      <td rowspan="1" colspan="1"><p>AFUÁ</p></td>      <td rowspan="1" colspan="1"><p>0002192659</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150310</p></td>      <td rowspan="1" colspan="1"><p>GURUPÁ</p></td>      <td rowspan="1" colspan="1"><p>0002295784</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE da UBSF</td><td>Quantidade de Unidade de Apoio</td><td>Quantidade da Embarcação de pequeno porte</td></tr>
+<tr><td>AM</td><td>130290</td><td>MAUÉS</td><td>0001675702</td><td>4</td><td>0</td></tr>
+<tr><td>PA</td><td>150030</td><td>AFUÁ</td><td>0002192659</td><td>4</td><td>4</td></tr>
+<tr><td>PA</td><td>150310</td><td>GURUPÁ</td><td>0002295784</td><td>3</td><td>3</td></tr>
+<tr><td colspan="4">Total</td><td>11</td><td>7</td></tr>
+</table>
 
 ## ANEXO III — QUANTIDADE DE PROFISSIONAIS EXTRAS CREDENCIADOS CREDENCIADOS E ACRESCIDOS À COMPOSIÇÃO MÍNIMA POR INE DA ESF DA UBSF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE da UBSF</p></td>      <td rowspan="1" colspan="1"><p>Agente Comunitário de Saúde</p></td>      <td rowspan="1" colspan="1"><p>Microscopista</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>Profissional de nível superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130290</p></td>      <td rowspan="1" colspan="1"><p>MAUÉS</p></td>      <td rowspan="1" colspan="1"><p>0001675702</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150030</p></td>      <td rowspan="1" colspan="1"><p>AFUÁ</p></td>      <td rowspan="1" colspan="1"><p>0002192659</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150310</p></td>      <td rowspan="1" colspan="1"><p>GURUPÁ</p></td>      <td rowspan="1" colspan="1"><p>0002295784</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE da UBSF</td><td>Agente Comunitário de Saúde</td><td>Microscopista</td><td>Auxiliar/Técnico de Enfermagem</td><td>Auxiliar/Técnico de Saúde Bucal</td><td>Profissional de nível superior</td></tr>
+<tr><td>AM</td><td>130290</td><td>MAUÉS</td><td>0001675702</td><td>0</td><td>12</td><td>11</td><td>1</td><td>2</td></tr>
+<tr><td>PA</td><td>150030</td><td>AFUÁ</td><td>0002192659</td><td>0</td><td>3</td><td>5</td><td>1</td><td>2</td></tr>
+<tr><td>PA</td><td>150310</td><td>GURUPÁ</td><td>0002295784</td><td>0</td><td>1</td><td>3</td><td>0</td><td>2</td></tr>
+<tr><td colspan="4">Total</td><td>0</td><td>16</td><td>19</td><td>2</td><td>6</td></tr>
+</table>

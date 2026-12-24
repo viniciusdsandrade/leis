@@ -35,4 +35,31 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ANEXO - Relação das Entidades e Instituições Parceiras do PBQP-H no SiNAT
 
-<table><tr></tr><tr><td><p>ENTIDADE/INSTITUIÇÃO</p></td><td><p>SIGLA</p></td></tr><tr><td><p>Associação Brasileira da Indústria de Artefatos Metálicos para Construção</p></td><td><p>ABINCON</p></td></tr><tr><td><p>Associação Brasileira das Indústrias de Nãotecidos e Tecidos Técnicos</p></td><td><p>ABINT</p></td></tr><tr><td><p>Associação Brasileira das Indústrias de Portas e Janelas Padronizadas</p></td><td><p>ABRAESP</p></td></tr><tr><td><p>Associação Brasileira de Cimento Portland</p></td><td><p>ABCP</p></td></tr><tr><td><p>Associação Brasileira de COHABs e Agentes Públicos de Habitação</p></td><td><p>ABC</p></td></tr><tr><td><p>Associação Brasileira de Incorporadoras Imobiliárias</p></td><td><p>ABRAINC</p></td></tr><tr><td><p>Associação Brasileira dos Escritórios de Arquitetura</p></td><td><p>ASBEA</p></td></tr><tr><td><p>Associação Brasileira dos Fabricantes de Chapas para Drywall</p></td><td><p>DRYWALL</p></td></tr><tr><td><p>Associação Brasileira dos Fabricantes de Materiais da Construção</p></td><td><p>ABRAMAT</p></td></tr><tr><td><p>Associação Brasileira dos Fabricantes de Materiais e Equip. p/ Saneamento</p></td><td><p>ASFAMAS</p></td></tr><tr><td><p>Associação Brasileira dos Fabricantes de Perfis de PVC para Constr. Civil</p></td><td><p>AFAP</p></td></tr><tr><td><p>Associação Brasileira dos Fabricantes de Tintas</p></td><td><p>ABRAFATI</p></td></tr><tr><td><p>Associação dos Fabricantes de Sist., Perfis e Comp. p/ Esquadrias de PVC</p></td><td><p>ASPEC PVC</p></td></tr><tr><td><p>Associação Latino-Americana de Materiais Compósitos</p></td><td><p>ALMACO</p></td></tr><tr><td><p>Associação Nacional da Indústria Cerâmica</p></td><td><p>ANICER</p></td></tr><tr><td><p>Associação Nacional de Fabricantes de Esquadrias de Alumínio</p></td><td><p>AFEAL</p></td></tr><tr><td><p>Associação Nacional de Tecnologia do Ambiente Construído</p></td><td><p>ANTAC</p></td></tr><tr><td><p>Associação Nacional dos Fabricantes de Cerâmica para Revestimento</p></td><td><p>ANFACER</p></td></tr><tr><td><p>Associação Nacional dos Fabricantes de Esquadrias de Aço</p></td><td><p>AFEAÇO</p></td></tr><tr><td><p>Câmara Brasileira da Indústria da Construção</p></td><td><p>CBIC</p></td></tr><tr><td><p>Conselho Brasileiro de Construção Sustentável</p></td><td><p>CBCS</p></td></tr><tr><td><p>Financiadora de Estudos e Projetos</p></td><td><p>FINEP</p></td></tr><tr><td><p>Indústria Brasileira de Árvores</p></td><td><p>IBÁ</p></td></tr><tr><td><p>Sindicato da Indústria de Artefatos de Materiais não Ferrosos de São Paulo</p></td><td><p>SIAMFESP</p></td></tr><tr><td><p>Sindicato Nacional da Indústria de Produtos de Cimento</p></td><td><p>SINAPROCIM</p></td></tr><tr><td><p>Sindicato Nacional das Empresas de Arquitetura e Engenharia Consultiva</p></td><td><p>SINAENCO</p></td></tr></table>
+| ENTIDADE/INSTITUIÇÃO | SIGLA |
+| --- | --- |
+| Associação Brasileira da Indústria de Artefatos Metálicos para Construção | ABINCON |
+| Associação Brasileira das Indústrias de Nãotecidos e Tecidos Técnicos | ABINT |
+| Associação Brasileira das Indústrias de Portas e Janelas Padronizadas | ABRAESP |
+| Associação Brasileira de Cimento Portland | ABCP |
+| Associação Brasileira de COHABs e Agentes Públicos de Habitação | ABC |
+| Associação Brasileira de Incorporadoras Imobiliárias | ABRAINC |
+| Associação Brasileira dos Escritórios de Arquitetura | ASBEA |
+| Associação Brasileira dos Fabricantes de Chapas para Drywall | DRYWALL |
+| Associação Brasileira dos Fabricantes de Materiais da Construção | ABRAMAT |
+| Associação Brasileira dos Fabricantes de Materiais e Equip. p/ Saneamento | ASFAMAS |
+| Associação Brasileira dos Fabricantes de Perfis de PVC para Constr. Civil | AFAP |
+| Associação Brasileira dos Fabricantes de Tintas | ABRAFATI |
+| Associação dos Fabricantes de Sist., Perfis e Comp. p/ Esquadrias de PVC | ASPEC PVC |
+| Associação Latino-Americana de Materiais Compósitos | ALMACO |
+| Associação Nacional da Indústria Cerâmica | ANICER |
+| Associação Nacional de Fabricantes de Esquadrias de Alumínio | AFEAL |
+| Associação Nacional de Tecnologia do Ambiente Construído | ANTAC |
+| Associação Nacional dos Fabricantes de Cerâmica para Revestimento | ANFACER |
+| Associação Nacional dos Fabricantes de Esquadrias de Aço | AFEAÇO |
+| Câmara Brasileira da Indústria da Construção | CBIC |
+| Conselho Brasileiro de Construção Sustentável | CBCS |
+| Financiadora de Estudos e Projetos | FINEP |
+| Indústria Brasileira de Árvores | IBÁ |
+| Sindicato da Indústria de Artefatos de Materiais não Ferrosos de São Paulo | SIAMFESP |
+| Sindicato Nacional da Indústria de Produtos de Cimento | SINAPROCIM |
+| Sindicato Nacional das Empresas de Arquitetura e Engenharia Consultiva | SINAENCO |

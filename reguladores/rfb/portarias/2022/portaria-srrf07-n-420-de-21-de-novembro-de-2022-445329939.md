@@ -33,12 +33,24 @@ Superintendente-adjunto
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades de atendimento presencial</p></td>      <td rowspan="1" colspan="1"><p>Horário do jogo</p></td>      <td rowspan="1" colspan="1"><p>Horário de atendimento ao público</p></td>      <td rowspan="1" colspan="1"><p>Horário de funcionamento da unidade de atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centros de atendimento ao Contribuinte (CAC) vinculados à DRF/RF1 e DRF/RJ2</p><p>Centros de atendimento ao Contribuinte (CAC) e Agências da RFB vinculados à DRF/Nova Iguaçu e DRF/Volta Redonda</p><p>Centros de atendimento ao Contribuinte (CAC), Agências da RFB em Cabo Frio, Nova Friburgo, Rio Bonito, São Gonçalo e Equipes de Atendimento em Macaé, todos vinculados à DRF/Niterói</p><p>Centro de atendimento ao Contribuinte (CAC) vinculado à DRF/Vitória</p></td>      <td rowspan="1" colspan="1"><p>12h</p></td>      <td rowspan="1" colspan="1"><p>Não haverá atendimento</p></td>      <td rowspan="1" colspan="1"><p>Não haverá funcionamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13h</p></td>      <td rowspan="1" colspan="1"><p>9h às 10h</p></td>      <td rowspan="1" colspan="1"><p>9h às 11h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16h</p></td>      <td rowspan="1" colspan="1"><p>9h às 13h</p></td>      <td rowspan="1" colspan="1"><p>9h às 14h</p></td>     </tr>    </tbody>   </table>
+| Unidades de atendimento presencial | Horário do jogo | Horário de atendimento ao público | Horário de funcionamento da unidade de atendimento |
+| --- | --- | --- | --- |
+| Centros de atendimento ao Contribuinte (CAC) vinculados à DRF/RF1 e DRF/RJ2<br>Centros de atendimento ao Contribuinte (CAC) e Agências da RFB vinculados à DRF/Nova Iguaçu e DRF/Volta Redonda<br>Centros de atendimento ao Contribuinte (CAC), Agências da RFB em Cabo Frio, Nova Friburgo, Rio Bonito, São Gonçalo e Equipes de Atendimento em Macaé, todos vinculados à DRF/Niterói<br>Centro de atendimento ao Contribuinte (CAC) vinculado à DRF/Vitória | 12h | Não haverá atendimento | Não haverá funcionamento |
+|  | 13h | 9h às 10h | 9h às 11h |
+|  | 16h | 9h às 13h | 9h às 14h |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades de atendimento presencial</p></td>      <td rowspan="1" colspan="1"><p>Horário do jogo</p></td>      <td rowspan="1" colspan="1"><p>Horário de atendimento ao público</p></td>      <td rowspan="1" colspan="1"><p>Horário de funcionamento da unidade de atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agências da RFB em Cachoeiro de Itapemirim, Colatina e Linhares, vinculadas à DRF/Vitória</p><p>Agências da RFB em Itaperuna, Santo Antônio de Pádua e a Equipe de atendimento de Campos dos Goytacazes, todas vinculadas à DRF/Niterói</p></td>      <td rowspan="1" colspan="1"><p>12h</p></td>      <td rowspan="1" colspan="1"><p>Não haverá atendimento</p></td>      <td rowspan="1" colspan="1"><p>Não haverá funcionamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13h</p></td>      <td rowspan="1" colspan="1"><p>8h às 10h</p></td>      <td rowspan="1" colspan="1"><p>8h às 11 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16h</p></td>      <td rowspan="1" colspan="1"><p>8h às 12h</p></td>      <td rowspan="1" colspan="1"><p>8h às 14h</p></td>     </tr>    </tbody>   </table>
+| Unidades de atendimento presencial | Horário do jogo | Horário de atendimento ao público | Horário de funcionamento da unidade de atendimento |
+| --- | --- | --- | --- |
+| Agências da RFB em Cachoeiro de Itapemirim, Colatina e Linhares, vinculadas à DRF/Vitória<br>Agências da RFB em Itaperuna, Santo Antônio de Pádua e a Equipe de atendimento de Campos dos Goytacazes, todas vinculadas à DRF/Niterói | 12h | Não haverá atendimento | Não haverá funcionamento |
+|  | 13h | 8h às 10h | 8h às 11 h |
+|  | 16h | 8h às 12h | 8h às 14h |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atendimento</p></td>      <td rowspan="1" colspan="1"><p>Horário do jogo</p></td>      <td rowspan="1" colspan="1"><p>Horário de atendimento ao público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chat RFB</p></td>      <td rowspan="1" colspan="1"><p>12h</p></td>      <td rowspan="1" colspan="1"><p>Não haverá atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13h</p></td>      <td rowspan="1" colspan="1"><p>7h às 11h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16h</p></td>      <td rowspan="1" colspan="1"><p>7h às 14h</p></td>     </tr>    </tbody>   </table>
+| Atendimento | Horário do jogo | Horário de atendimento ao público |
+| --- | --- | --- |
+| Chat RFB | 12h | Não haverá atendimento |
+|  | 13h | 7h às 11h |
+|  | 16h | 7h às 14h |

@@ -61,4 +61,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>CORONEL FABRICIANO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CORONEL FABRICIANO-MG</p></td><td><p>15248034000118002</p></td><td><p>38200001</p></td><td><p>81.000,00</p></td><td><p>81.000,00</p></td><td><p>10301201520YL0031</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>81.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | CORONEL FABRICIANO | FUNDO MUNICIPAL DE SAUDE DE CORONEL FABRICIANO-MG | 15248034000118002 | 38200001 | 81.000,00 | 81.000,00 | 10301201520YL0031 |
+| TOTAL | 1 PROPOSTAS |  | 81.000,00 |  |  |  |  |

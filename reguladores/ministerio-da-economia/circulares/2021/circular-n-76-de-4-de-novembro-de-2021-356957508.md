@@ -23,7 +23,13 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 2\. Tornar públicos os fatos que justificaram a decisão, nos termos do Anexo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto no 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.59</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase probatória da investigação</p></td>      <td rowspan="1" colspan="1"><p>27 de abril de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 60</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td>      <td rowspan="1" colspan="1"><p>17 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 61</p></td>      <td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>16 de junho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>6 de julho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>26 de julho de 2022</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto no 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 27 de abril de 2022 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 17 de maio de 2022 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 16 de junho de 2022 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 6 de julho de 2022 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 26 de julho de 2022 |
 
 LUCAS FERRAZ
 

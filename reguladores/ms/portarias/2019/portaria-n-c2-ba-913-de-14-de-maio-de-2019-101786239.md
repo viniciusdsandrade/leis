@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Tipo de eMAESM</p></td><td><p>Código</p></td><td><p>Plano Interno</p></td><td><p>CNES</p></td><td><p>Nome do Hospital ou Clinica</p></td><td><p>Gestão do serviço</p></td><td><p>CNPJ</p></td><td><p>Valor do Custeio Anual</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>3</p></td><td><p>59</p></td><td><p>0</p></td><td><p>6883338</p></td><td><p>EESCA IAPI</p></td><td><p>Municipal</p></td><td><p>11.358.235/0001-76</p></td><td><p>R$ 360.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>3</p></td><td><p>59</p></td><td><p>0</p></td><td><p>6883273</p></td><td><p>EESCA LENO</p></td><td><p>Municipal</p></td><td><p>11.358.235/0001-76</p></td><td><p>R$ 360.000,00</p></td></tr><tr><td><p>TOTAL R$ 720.000,00</p></td></tr></table>
+| UF | Município | IBGE | Tipo de eMAESM | Código | Plano Interno | CNES | Nome do Hospital ou Clinica | Gestão do serviço | CNPJ | Valor do Custeio Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | 431490 | 3 | 59 | 0 | 6883338 | EESCA IAPI | Municipal | 11.358.235/0001-76 | R$ 360.000,00 |
+| RS | Porto Alegre | 431490 | 3 | 59 | 0 | 6883273 | EESCA LENO | Municipal | 11.358.235/0001-76 | R$ 360.000,00 |
+| TOTAL R$ 720.000,00 |  |  |  |  |  |  |  |  |  |  |

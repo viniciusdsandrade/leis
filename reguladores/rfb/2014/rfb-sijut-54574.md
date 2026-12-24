@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54574/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54574/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54574"
-sha256_texto: "f04b0d4f40a42ec94d41c44c164cf8fae7677a10040b4c1f7d146c9d1492193b"
+sha256_texto: "733b7292b25a3bd7dce78e314c2f3590e6bd040eef6b05a33211897217a8746c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 31, de 29 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionada , por não ter sido localizada no endereço constante do CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.767.764/0001-20</p>  		</td>  		<td>  			<p>T.C.  			CALDERARIA E FUNILARIA INDUSTRIAL LTDA - ME</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 05.767.764/0001-20 | T.C. CALDERARIA E FUNILARIA INDUSTRIAL LTDA - ME |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

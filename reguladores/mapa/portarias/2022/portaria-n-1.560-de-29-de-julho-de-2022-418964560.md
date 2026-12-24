@@ -41,16 +41,52 @@ GERALDO JOSÉ DA CÂMARA FERREIRA DE MELO FILHO
 
 ## ANEXO I — ATOS MANTIDOS PARA REVISÃO MAIS PROFUNDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>ESPÉCIE</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>14 DE NOVEMBRO DE 2001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>11 DE ABRIL DE 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>24 DE JULHO DE 1979</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>28 DE MAIO DE 1980</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>25 DE MARÇO DE 1982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>6 DE MAIO DE 1983</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>8 DE FEVEREIRO DE 1984</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>23 DE JANEIRO DE 1985</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>29 DE JANEIRO DE 1992</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>5 DE FEVEREIRO DE 1990</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | ESPÉCIE | NÚMERO | DATA |
+| --- | --- | --- | --- |
+| INCRA | INSTRUÇÃO ESPECIAL | 1 | 14 DE NOVEMBRO DE 2001 |
+| INCRA | INSTRUÇÃO ESPECIAL | 3 | 11 DE ABRIL DE 2005 |
+| INCRA | INSTRUÇÃO ESPECIAL | 16 | 24 DE JULHO DE 1979 |
+| INCRA | INSTRUÇÃO ESPECIAL | 20 | 28 DE MAIO DE 1980 |
+| INCRA | INSTRUÇÃO ESPECIAL | 23 | 25 DE MARÇO DE 1982 |
+| INCRA | INSTRUÇÃO ESPECIAL | 27 | 6 DE MAIO DE 1983 |
+| INCRA | INSTRUÇÃO ESPECIAL | 29 | 8 DE FEVEREIRO DE 1984 |
+| INCRA | INSTRUÇÃO ESPECIAL | 32 | 23 DE JANEIRO DE 1985 |
+| INCRA | INSTRUÇÃO ESPECIAL | 33 | 29 DE JANEIRO DE 1992 |
+| INCRA | INSTRUÇÃO ESPECIAL | 39 | 5 DE FEVEREIRO DE 1990 |
 
 ## ANEXO II — ATOS REVOGADOS TACITAMENTE OU CUJOS EFEITOS TENHAM SE EXAURIDO NO TEMPO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>ESPÉCIE</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO NORMATIVA</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>25 DE NOVEMBRO DE 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>INSTRUÇÃO NORMATIVA</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>20 DE DEZEMBRO DE 2005</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | ESPÉCIE | NÚMERO | DATA |
+| --- | --- | --- | --- |
+| INCRA | INSTRUÇÃO NORMATIVA | 23 | 25 DE NOVEMBRO DE 2005 |
+| INCRA | INSTRUÇÃO NORMATIVA | 27 | 20 DE DEZEMBRO DE 2005 |
 
 ## ANEXO III — ATOS DESTITUÍDOS DE CONTEÚDO NORMATIVO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>ESPÉCIE</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>MANUAL</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>      <td rowspan="1" colspan="1"><p>3 DE DEZEMBRO DE 2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>MANUAL</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>      <td rowspan="1" colspan="1"><p>23 DE AGOSTO DE 2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>MANUAL</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>      <td rowspan="1" colspan="1"><p>1ª EDIÇÃO/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>MANUAL</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>      <td rowspan="1" colspan="1"><p>1ª EDIÇÃO/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>MANUAL OPERACIONAL</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>      <td rowspan="1" colspan="1"><p>15 DE MAIO DE 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>30 DE ABRIL DE 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>24 DE OUTUBRO DE 2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>14 DE JULHO DE 2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>20 DE ABRIL DE 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>30 DE ABRIL DE 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>12 DE NOVEMBRO DE 2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>16 DE FEVEREIRO DE 2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>5 DE JULHO DE 2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA</p></td>      <td rowspan="1" colspan="1"><p>432</p></td>      <td rowspan="1" colspan="1"><p>26 DE MARÇO DE 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA CONJUNTA</p></td>      <td rowspan="1" colspan="1"><p>9A</p></td>      <td rowspan="1" colspan="1"><p>4 DE NOVEMBRO DE 2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>NOTA TÉCNICA CONJUNTA</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>29 DE AGOSTO DE 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>22 DE MAIO DE 1987</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCRA</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>284</p></td>      <td rowspan="1" colspan="1"><p>30 DE MAIO DE 2005</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | ESPÉCIE | NÚMERO | DATA |
+| --- | --- | --- | --- |
+| INCRA | MANUAL | S/N | 3 DE DEZEMBRO DE 2009 |
+| INCRA | MANUAL | S/N | 23 DE AGOSTO DE 2013 |
+| INCRA | MANUAL | S/N | 1ª EDIÇÃO/2013 |
+| INCRA | MANUAL | S/N | 1ª EDIÇÃO/2013 |
+| INCRA | MANUAL OPERACIONAL | S/N | 15 DE MAIO DE 2017 |
+| INCRA | NOTA TÉCNICA | 1 | 30 DE ABRIL DE 2017 |
+| INCRA | NOTA TÉCNICA | 2 | 24 DE OUTUBRO DE 2008 |
+| INCRA | NOTA TÉCNICA | 2 | 14 DE JULHO DE 2011 |
+| INCRA | NOTA TÉCNICA | 2 | 20 DE ABRIL DE 2017 |
+| INCRA | NOTA TÉCNICA | 3 | 30 DE ABRIL DE 2017 |
+| INCRA | NOTA TÉCNICA | 4 | 12 DE NOVEMBRO DE 2014 |
+| INCRA | NOTA TÉCNICA | 5 | 16 DE FEVEREIRO DE 2009 |
+| INCRA | NOTA TÉCNICA | 7 | 5 DE JULHO DE 2009 |
+| INCRA | NOTA TÉCNICA | 432 | 26 DE MARÇO DE 2018 |
+| INCRA | NOTA TÉCNICA CONJUNTA | 9A | 4 DE NOVEMBRO DE 2016 |
+| INCRA | NOTA TÉCNICA CONJUNTA | 10 | 29 DE AGOSTO DE 2017 |
+| INCRA | PORTARIA | 75 | 22 DE MAIO DE 1987 |
+| INCRA | PORTARIA | 284 | 30 DE MAIO DE 2005 |
 
 ## ANEXO IV — ATOS EXPRESSAMENTE REVOGADOS ANTERIORMENTE À INCLUSÃO NA PORTARIA INCRA Nº 552, DE 30 DE MARÇO DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>ESPÉCIE</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEAD</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>523</p></td>      <td rowspan="1" colspan="1"><p>24 DE AGOSTO DE 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MDA/INCRA</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA CONJUNTA</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>22 DE AGOSTO DE 2005</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | ESPÉCIE | NÚMERO | DATA |
+| --- | --- | --- | --- |
+| SEAD | PORTARIA | 523 | 24 DE AGOSTO DE 2018 |
+| MDA/INCRA | PORTARIA CONJUNTA | 13 | 22 DE AGOSTO DE 2005 |

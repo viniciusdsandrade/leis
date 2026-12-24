@@ -43,4 +43,14 @@ Carlos Higino Ribeiro De Alencar
 
 (Portaria CARF nº 600, de 15 de abril de 2024)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do agente público:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Título do evento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período:</p></td>      <td rowspan="1" colspan="1"><p>Local:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Entidade promotora do evento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Tema a ser abordado:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>O evento coincide com o horário de trabalho ou de reunião de julgamento síncrona do seu colegiado, conforme art. 2º da Portaria CARF nº 600, de 15 de abril de 2024?</p><p>Não ( ) Sim ( ) solicito autorização.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Declaro que a participação no evento acima não infringe o disposto na ON CGU nº 02/2014, na ON Conjunta CGU-CEP nº 01/2016 e no Código de Ética do CARF.</p><p>_________________, ___, de ___________, de ____</p><p>__________________________________</p><p>Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome do agente público:</td></tr>
+<tr><td>Cargo:</td><td>Matrícula:</td></tr>
+<tr><td colspan="2">Título do evento:</td></tr>
+<tr><td>Período:</td><td>Local:</td></tr>
+<tr><td colspan="2">Entidade promotora do evento:</td></tr>
+<tr><td colspan="2">Tema a ser abordado:</td></tr>
+<tr><td colspan="2">O evento coincide com o horário de trabalho ou de reunião de julgamento síncrona do seu colegiado, conforme art. 2º da Portaria CARF nº 600, de 15 de abril de 2024?<br>Não ( ) Sim ( ) solicito autorização.</td></tr>
+<tr><td colspan="2">Declaro que a participação no evento acima não infringe o disposto na ON CGU nº 02/2014, na ON Conjunta CGU-CEP nº 01/2016 e no Código de Ética do CARF.<br>_________________, ___, de ___________, de ____<br>__________________________________<br>Assinatura</td></tr>
+</table>

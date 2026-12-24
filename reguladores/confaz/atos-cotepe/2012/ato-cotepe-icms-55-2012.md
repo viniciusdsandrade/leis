@@ -27,7 +27,9 @@ Acrescenta item ao anexo único do Ato COTEPE/ICMS 2/08 que divulga relação da
 
 “
 
-<table><tr><td>      <p>              </p>     </td>     <td>      <p>       EMPRESA      </p>     </td>     <td>      <p>       ENDEREÇO      </p>     </td>     <td>      <p>       INSCRIÇÃO ESTADUAL      </p>     </td>     <td>      <p>               C.N.P.J.        </p><p></p>                  </td>     <td>      <p>       COR DOS ”PALETES” E “CONTENTORES”      </p>     </td>     <td>      <p>       MARCA DISTINTIVA      </p>     </td>    </tr><tr><td>      <p>       13      </p>     </td>     <td>      <p>       GEP      </p>      <p>       Gestão Eficiente de Paletes Ltda-ME      </p>     </td>     <td>      <p>       Rua Melo Barreto, 174, sala 01, Bairro Brás, São    Paulo-SP.      </p>      <p>       CEP 03041-040      </p>     </td>     <td>      <p>       147.124.347.117      </p>     </td>     <td>      <p>       11.438.953/0001-52      </p>     </td>     <td>      <p>       vermelha      </p>     </td>     <td>      <p>       GEP      </p>     </td>    </tr></table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS ”PALETES” E “CONTENTORES” | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13 | GEP<br>Gestão Eficiente de Paletes Ltda-ME | Rua Melo Barreto, 174, sala 01, Bairro Brás, São Paulo-SP.<br>CEP 03041-040 | 147.124.347.117 | 11.438.953/0001-52 | vermelha | GEP |
 
 ”.
 

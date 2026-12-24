@@ -31,8 +31,21 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>Fistel: 08008001500</p><p>Canal: 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>Fistel: 50416256708</p><p>Canal: 226</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>H. M. M. CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>      <td rowspan="1" colspan="1"><p>L DE J DOS SANTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° Lugar | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 2° Lugar<br>(Empate) | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2° Lugar<br>(Empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>Fistel: 08008001500<br>Canal: 232 | HABILITADA |
+| 2° Lugar<br>(Empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>Fistel: 50416256708<br>Canal: 226 | HABILITADA |
+| 5° Lugar<br>(Empate) | AURORA FM LTDA. | HABILITADA |
+| 5° Lugar<br>(Empate) | H. M. M. CASTRO &amp; CIA LTDA. | HABILITADA |
+| DESISTENTE | RÁDIO CURIMÃ LTDA. | DESISTENTE |
+| INABILITADA | L DE J DOS SANTOS LTDA. | INABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 170/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013552/2020-17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA..</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 170/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013552/2020-17 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

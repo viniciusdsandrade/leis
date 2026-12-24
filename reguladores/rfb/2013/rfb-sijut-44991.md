@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44991/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44991/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44991"
-sha256_texto: "43b88f96f647fd1800c53c4dd02cf00850d582d4a1f53fa3bc340fed8ab35982"
+sha256_texto: "cab2222d54d7158bef4a9dd36c0d3f018ca0821747c5ec27e72cacdf66d82504"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 48, de 19 de agosto de 2013
@@ -37,4 +37,15 @@ FRANCISCO JOSE BRANCO PESSOA
 
 Adega Adivana Industria e Comercio de Bebidas Ltda
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>ADIVANA (aguardente de cana recipiente não    retornável) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>ADIVANA (aguardente de cana recipiente não    retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>ADIVANA (aguardente composta recipiente não    retornável) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>ADIVANA (aguardente composta recipiente não    retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>O </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>ADIVANA (aguardente composta recipiente não    retornável) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>ADIVANA MARABÔ-LARANJA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.70.00 </p>    </td>    <td>    <p>P </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>LICOR DE CANELA MARABÔ </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.70.00 </p>    </td>    <td>    <p>P </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>PORTAL DA AHUIA TINTO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>AGUARDENTE DE CANA ADIVANA (AMARELA) (não    retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>13.414.573/0001-03 </p>    </td>    <td>    <p>AGUARDENTE DE CANA MOONSHINER (não retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.414.573/0001-03 | ADIVANA (aguardente de cana recipiente não retornável) | De 376ml até 670ml | 2208.40.00 | N |
+| 13.414.573/0001-03 | ADIVANA (aguardente de cana recipiente não retornável) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 13.414.573/0001-03 | ADIVANA (aguardente composta recipiente não retornável) | De 376ml até 670ml | 2208.90.00 | N |
+| 13.414.573/0001-03 | ADIVANA (aguardente composta recipiente não retornável) | De 671ml até 1000ml | 2208.90.00 | O |
+| 13.414.573/0001-03 | ADIVANA (aguardente composta recipiente não retornável) | De 376ml até 670ml | 2208.90.00 | N |
+| 13.414.573/0001-03 | ADIVANA MARABÔ-LARANJA | De 376ml até 670ml | 2208.70.00 | P |
+| 13.414.573/0001-03 | LICOR DE CANELA MARABÔ | De 376ml até 670ml | 2208.70.00 | P |
+| 13.414.573/0001-03 | PORTAL DA AHUIA TINTO | De 671ml até 1000ml | 2204.21.00 | Q |
+| 13.414.573/0001-03 | AGUARDENTE DE CANA ADIVANA (AMARELA) (não retornável) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 13.414.573/0001-03 | AGUARDENTE DE CANA MOONSHINER (não retornável) | De 671ml até 1000ml | 2208.40.00 | Q |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52248/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52248/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52248"
-sha256_texto: "aed20ada304b360eee03ece12f991fafaf3dda03c74ab21f49715868d18998ef"
+sha256_texto: "0793081eb0d3f423ecb0fb82d6389cf9501dfb2bfa09031f4996ce2f7189fd88"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 22, de 21 de março de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>04.123.891/0001-24</p>    </td>    <td>    <p>MADEPASA -    INDUSTRIA E COMERCIO DE ARTEFATOS</p>    </td>   </tr>   <tr>    <td>    <p>85.350.684/0001-04</p>    </td>    <td>    <p>NUTRISUI CARGA E DESCARGA LTDA - ME</p>    </td>   </tr>  </table>
+| 04.123.891/0001-24 | MADEPASA - INDUSTRIA E COMERCIO DE ARTEFATOS |
+| --- | --- |
+| 85.350.684/0001-04 | NUTRISUI CARGA E DESCARGA LTDA - ME |

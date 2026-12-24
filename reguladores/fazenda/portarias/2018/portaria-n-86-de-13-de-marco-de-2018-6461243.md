@@ -29,4 +29,7 @@ HENRIQUE DE CAMPOS MEIRELLES
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR - EMENDAS INDIVIDUAIS E EMENDAS IMPOSITIVAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Mar</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>71101 Encargos Financeiros da União MF</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>209.976</p></td><td><p>104.988</p></td><td><p>-</p></td></tr></table>
+|  |  |  |  |  |  | R$ mil |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Mar | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 71101 Encargos Financeiros da União MF | 209.976 | 209.976 | 209.976 | 209.976 | 209.976 | 209.976 | 209.976 | 209.976 | 104.988 | - |

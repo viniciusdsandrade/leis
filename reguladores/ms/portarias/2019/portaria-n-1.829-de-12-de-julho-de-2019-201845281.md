@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA CLASSIFICAÇÃO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>Fortaleza</p></td><td><p>Hospital Geral de Fortaleza</p></td><td><p>2497654</p></td><td><p>MUNICIPAL</p></td><td><p>32.953</p></td><td><p>UTI</p></td><td><p>26. 01 - UTI II ADULTO</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>36</p></td><td><p>314.413,92</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA CLASSIFICAÇÃO ANTERIOR | CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO | Nº DE LEITOS EXISTENTES | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 230440 | CE | Fortaleza | Hospital Geral de Fortaleza | 2497654 | MUNICIPAL | 32.953 | UTI | 26. 01 - UTI II ADULTO | 26.04 - UTI III ADULTO | 36 | 314.413,92 |

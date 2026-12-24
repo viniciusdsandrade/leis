@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** O anexo da Portaria nº 1.346/MD, de 28 de maio de 2014, passa a vigorar acrescido das Empresas Estratégicas de Defesa - EED, constantes no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>PADTEC S/A</p></td>      <td rowspan="1" colspan="1"><p>03.549.807/0001-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>SAFETLINE EQUIPAMENTOS DE SEGURANÇA LTDA</p></td>      <td rowspan="1" colspan="1"><p>45.750.411/0001-32</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ |
+| --- | --- | --- |
+| 1. | PADTEC S/A | 03.549.807/0001-76 |
+| 2. | SAFETLINE EQUIPAMENTOS DE SEGURANÇA LTDA | 45.750.411/0001-32 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

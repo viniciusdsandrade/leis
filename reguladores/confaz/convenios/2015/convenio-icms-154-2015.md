@@ -41,7 +41,10 @@ III - os seguintes itens do Anexo I:
 
 “
 
-<table><tbody><tr><td> <p>39.5</p> </td> <td> <p>Outras máquinas de lavar de capacidade superior a 20 kg, em peso de roupa seca de uso não doméstico</p> </td> <td> <p>8450.20.90</p> </td> </tr><tr><td> <p>40.4</p> </td> <td> <p>Outras máquinas de secar, com capacidade superior a 15 Kg, de uso não doméstico</p> </td> <td> <p>8451.29.90</p> </td> </tr><tr><td> <p>40.8</p> </td> <td> <p>Máquinas para lavar, com capacidade superior a 15 kg, de uso não doméstico</p> </td> <td> <p>8451.40.10</p> </td> </tr></tbody></table>
+| 39.5 | Outras máquinas de lavar de capacidade superior a 20 kg, em peso de roupa seca de uso não doméstico | 8450.20.90 |
+| --- | --- | --- |
+| 40.4 | Outras máquinas de secar, com capacidade superior a 15 Kg, de uso não doméstico | 8451.29.90 |
+| 40.8 | Máquinas para lavar, com capacidade superior a 15 kg, de uso não doméstico | 8451.40.10 |
 
 ”.
 

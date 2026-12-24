@@ -23,7 +23,10 @@ O SECRETÁRIO SUBSTITUTO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRES
 
 **Art. 1º** Fixar o limite máximo do quadro de pessoal próprio da Banco do Brasil S.A. - BB conforme abaixo:
 
-<table><tr></tr><tr><td><p>Data de Vigência</p></td><td><p>Quadro Permanente</p></td></tr><tr><td><p>5.7.2017</p></td><td><p>106.247</p></td></tr><tr><td><p>1º.12.2018</p></td><td><p>105.774</p></td></tr></table>
+| Data de Vigência | Quadro Permanente |
+| --- | --- |
+| 5.7.2017 | 106.247 |
+| 1º.12.2018 | 105.774 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, admitidos por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos e requisitados, os empregados reintegrados, os empregados contratados por prazo determinado e os que estão licenciados por doença, acidente de trabalho ou quaisquer outros motivos de licenças e afastamentos.
 

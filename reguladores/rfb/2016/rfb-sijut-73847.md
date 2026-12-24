@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73847/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73847/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73847"
-sha256_texto: "d69563bb1bbb620dd4bd0e56d0fb4ba95c6d1e1a2a5a808c7111c1acc5bf4f47"
+sha256_texto: "d2ba0412a9aa0c506c1a33ebafa3c3cfc774e67f869580e85432c50b9295f37f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 23, de 12 de maio de 2016
@@ -27,7 +27,13 @@ Art. 1~~º~~ - Fica habilitada a pessoa jurídica abaixo identificada no Program
 
 A
 
-<table>  	<col>  	<tr>  		<td>  			<p>  			Nome  			empresarial: LACTICINIO SANTA  			HELENA  			QUEIJOS FINOS LT-  			 DA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			CNPJ:  			02.662.803/0001-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Edital  			de Aprovação de Projeto emitido pela Secretaria do  			Produtor Rural e Cooperativismo, subordinada ao Ministério  			da Agricultura, Pecuária e Abastecimento, publicado no  			DOU nº 58, de 28 de março de 2016, seção  			3, pág.  8.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Período  			de vigência do Projeto: 01/05/2016 a  30/04/2019</p>  		</td>  	</tr>  </table>
+Nome empresarial: LACTICINIO SANTA HELENA QUEIJOS FINOS LT- DA
+
+CNPJ: 02.662.803/0001-37
+
+Edital de Aprovação de Projeto emitido pela Secretaria do Produtor Rural e Cooperativismo, subordinada ao Ministério da Agricultura, Pecuária e Abastecimento, publicado no DOU nº 58, de 28 de março de 2016, seção 3, pág. 8.
+
+Período de vigência do Projeto: 01/05/2016 a 30/04/2019
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

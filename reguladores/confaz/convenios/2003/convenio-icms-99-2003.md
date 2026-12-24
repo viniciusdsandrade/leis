@@ -51,4 +51,16 @@ São Luís, MA, 10 de outubro de 2003.
 
 ANEXO ÚNICO
 
-<table><tr><td>            <p>     ITEM    </p>   </td>   <td>            <p>     PRODUTOS    </p>   </td>   <td>            <p>     NBM/SH    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     Camundongos - animais vivos    </p>   </td>   <td>            <p>     0106.19.00    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     Semente de iodo    </p>   </td>   <td>            <p>     2844.40.90    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     Ácidos nucléicos e sais    </p>   </td>   <td>            <p>     2934.99.34    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     Sangue humano    </p>   </td>   <td>            <p>     3002.10.19    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     Enzimas    </p>   </td>   <td>            <p>     3507.90.39    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     Meios de cultura preparados para o desenvolvimento de microorganismos    </p>   </td>   <td>            <p>     3821.00.00    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     Membrana de nylon    </p>   </td>   <td>            <p>     3920.79.00    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     Artigos de laboratório    </p>   </td>   <td>            <p>     3926.90.40    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     Artefatos de vidro para laboratório    </p>   </td>   <td>            <p>     7017.90.00    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     Lentes    </p>   </td>   <td>            <p>     9001.90.10    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>            <p>     Partes e acessórios de microscópios eletrônicos    </p>   </td>   <td>            <p>     9012.90.10    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+| ITEM | PRODUTOS | NBM/SH |
+| --- | --- | --- |
+| 01 | Camundongos - animais vivos | 0106.19.00 |
+| 02 | Semente de iodo | 2844.40.90 |
+| 03 | Ácidos nucléicos e sais | 2934.99.34 |
+| 04 | Sangue humano | 3002.10.19 |
+| 05 | Enzimas | 3507.90.39 |
+| 06 | Meios de cultura preparados para o desenvolvimento de microorganismos | 3821.00.00 |
+| 07 | Membrana de nylon | 3920.79.00 |
+| 08 | Artigos de laboratório | 3926.90.40 |
+| 09 | Artefatos de vidro para laboratório | 7017.90.00 |
+| 10 | Lentes | 9001.90.10 |
+| 11 | Partes e acessórios de microscópios eletrônicos | 9012.90.10 |

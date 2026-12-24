@@ -45,4 +45,6 @@ ADRIANO MASSUDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>211130</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUÍS</p></td>      <td rowspan="1" colspan="1"><p>CLÍNICA DE OLHOS ESPAÇO VISÃO LTDA / ESPAÇO VISÃO</p></td>      <td rowspan="1" colspan="1"><p>9581448</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>192652</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 211130 | SÃO LUÍS | CLÍNICA DE OLHOS ESPAÇO VISÃO LTDA / ESPAÇO VISÃO | 9581448 | ESTADUAL | 192652 | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |

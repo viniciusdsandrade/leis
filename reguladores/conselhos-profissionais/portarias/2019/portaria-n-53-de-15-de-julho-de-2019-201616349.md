@@ -23,7 +23,9 @@ O Diretor-Presidente do Conselho Regional dos Representantes Comerciais no Estad
 
 **Art. 2º** - Nomear o candidato abaixo relacionado para exercer em caráter efetivo o cargo de Técnico de Informática, em acordo com o resultado final do Concurso Público nº 01/2018 publicado em 28/08/2018 no Diário Oficial da União, Seção 3, página 181.
 
-<table><tr></tr><tr><td><p>Nº Inscrição</p></td><td><p>Classificação</p></td><td><p>Nome</p></td><td><p>Cargo</p></td></tr><tr><td><p>38.064</p></td><td><p>3º</p></td><td><p>Marcus Vinicius Theodoro Martins da Silva</p></td><td><p>Técnico de Informática</p></td></tr></table>
+| Nº Inscrição | Classificação | Nome | Cargo |
+| --- | --- | --- | --- |
+| 38.064 | 3º | Marcus Vinicius Theodoro Martins da Silva | Técnico de Informática |
 
 **Art. 3º** - O candidato nomeado pela presente Portaria deverá comparecer na sede do CORE-MS, situada na Rua Quintino Bocaiuva nº 766 Jardim TV Morena CEP 79.050-112 em Campo Grande/MS, no prazo de até trinta dias, a contar da data de publicação desta Portaria, cumprindo os requisitos do item 14.2 e, apresentando os documentos especificados no item 14.3 do Edital de Concurso nº 01/2018, de 13/04/2018, publicado no Diário Oficial da União em 17/04/2018, Seção 3, página 145. Não serão aceitos protocolos de documentos. As fotocópias deverão ser acompanhadas da apresentação do correspondente original ou autenticadas em cartório conforme item 14.4 do Edital de Concurso 01/2018 do CORE-MS.
 

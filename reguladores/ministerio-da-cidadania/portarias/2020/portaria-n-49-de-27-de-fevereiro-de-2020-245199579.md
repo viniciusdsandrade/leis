@@ -31,4 +31,6 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>131713</p></td><td><p>Mostra de Artes Cênicas: Dança, Teatro e Narrativa na XXV Festa Nacional do Pinhão</p></td><td><p>Fundação Cultural de Lages</p></td><td><p>Apresentação de artes cênicas gratuitamente durante a Festa Nac. do Pinhão.</p></td><td><p>195.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 131713 | Mostra de Artes Cênicas: Dança, Teatro e Narrativa na XXV Festa Nacional do Pinhão | Fundação Cultural de Lages | Apresentação de artes cênicas gratuitamente durante a Festa Nac. do Pinhão. | 195.000,00 |

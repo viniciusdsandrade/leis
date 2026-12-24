@@ -21,6 +21,11 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaportes diplomáticos, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Cargo / Função</p></td>      <td rowspan="1" colspan="1"><p>Missão / Justificativa</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Alves Lemos Júnior</p></td>      <td rowspan="1" colspan="1"><p>Polícia Federal</p></td>      <td rowspan="1" colspan="1"><p>Adido policial federal adjunto em Montevidéu</p></td>      <td rowspan="1" colspan="1"><p>Desempenho de funções análogas às do adido e substituição deste em suas ausências.</p></td>      <td rowspan="1" colspan="1"><p>28/04/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luana de Godoy Cadete</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>28/04/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anita Ferreira Lemos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Filha dependente</p></td>      <td rowspan="1" colspan="1"><p>28/04/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rafael Cadete Lemos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Filho dependente</p></td>      <td rowspan="1" colspan="1"><p>28/04/2026</p></td>     </tr>    </tbody>   </table>
+| Nomes | Instituição | Cargo / Função | Missão / Justificativa | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Fernando Alves Lemos Júnior | Polícia Federal | Adido policial federal adjunto em Montevidéu | Desempenho de funções análogas às do adido e substituição deste em suas ausências. | 28/04/2026 |
+| Luana de Godoy Cadete |  |  | Cônjuge | 28/04/2026 |
+| Anita Ferreira Lemos |  |  | Filha dependente | 28/04/2026 |
+| Rafael Cadete Lemos |  |  | Filho dependente | 28/04/2026 |
 
 CARLOS ALBERTO FRANCO FRANÇA

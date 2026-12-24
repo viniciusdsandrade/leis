@@ -21,7 +21,11 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, as seguintes instituições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.006885/2024-24</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSITÀ DEL SALENTO</p></td>      <td rowspan="1" colspan="1"><p>Thomas Wulstan Christiansen</p></td>      <td rowspan="1" colspan="1"><p>Via Vito Mario Stampacchia n, 42 - 73100 Lecce (LE), Itália</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.006886/2024-79</p></td>      <td rowspan="1" colspan="1"><p>University College Cork (UCC)</p></td>      <td rowspan="1" colspan="1"><p>Helena Buffery</p></td>      <td rowspan="1" colspan="1"><p>First Floor - Block B East O'Rahilly Building University College Cork, Irlanda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.005927/2024-18</p></td>      <td rowspan="1" colspan="1"><p>Universidade Eötvös Loránd (ELTE)</p></td>      <td rowspan="1" colspan="1"><p>Ildikó Szijj</p></td>      <td rowspan="1" colspan="1"><p>Múzeum Krt., 4/C, Centro, 1088, Budapeste, Hungria</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| 23036.006885/2024-24 | UNIVERSITÀ DEL SALENTO | Thomas Wulstan Christiansen | Via Vito Mario Stampacchia n, 42 - 73100 Lecce (LE), Itália |
+| 23036.006886/2024-79 | University College Cork (UCC) | Helena Buffery | First Floor - Block B East O'Rahilly Building University College Cork, Irlanda |
+| 23036.005927/2024-18 | Universidade Eötvös Loránd (ELTE) | Ildikó Szijj | Múzeum Krt., 4/C, Centro, 1088, Budapeste, Hungria |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 01 (um) ano.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42682/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42682/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42682"
-sha256_texto: "8cdbb55337816e2a0bf4e1c96636f0a7037136c7e68a1e99dcb3c6937b7e7d3a"
+sha256_texto: "68a9b396ad04bf2296e6e8dcde7825cd8d67e72fabc3ab3500254e6034aa07d8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/URA nº 23, de 28 de maio de 2013
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.720542/2013-78 </p>    </td>    <td>    <p>DAFYNE PIRES MENDES </p>    </td>    <td>    <p>029.846.200-11 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720542/2013-78 | DAFYNE PIRES MENDES | 029.846.200-11 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

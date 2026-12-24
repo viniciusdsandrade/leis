@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50151/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50151/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50151"
-sha256_texto: "9085902a8174c4649a74bc9cc8a0d326f9af6b2c5b84fbfae1269a30f4ad0e1d"
+sha256_texto: "6fa0ab53f645185d095e87792340d2d2dba7538d30de51b03a076ac3e814252e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 33, de 20 de fevereiro de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.862.370/0001-09 </p>    </td>    <td>    <p>02.343.823/0001-45 </p>    </td>    <td>    <p>76.756.188/0001-64 </p>    </td>   </tr>  </table>
+| 01.862.370/0001-09 | 02.343.823/0001-45 | 76.756.188/0001-64 |
+| --- | --- | --- |

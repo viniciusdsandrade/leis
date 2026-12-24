@@ -37,7 +37,13 @@ I) alterado os itens 60, 66, 87 e 117 e acrescido o item 119:
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     60    </p>   </td>   <td>            <p>     BCP S/A    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     PE, AL, PB, CE, RN e PI    </p>   </td>  </tr><tr><td>            <p>     66    </p>   </td>   <td>            <p>     BCP S/A    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     SP    </p>   </td>  </tr><tr><td>            <p>     87    </p>   </td>   <td>            <p>     BCP S/A    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     BA e SE    </p>   </td>  </tr><tr><td>            <p>     117    </p>   </td>   <td>            <p>     FONAR TELECOMUNICAÇÃO BRASILEIRA LTDA.    </p>    <p>          </p>    <p>          </p>   </td>   <td>            <p>     Olinda - PE    </p>   </td>   <td>            <p>     RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, MA, PA, AP, AM, RR, DF, RS, SC, PR, MS, MT, GO, TO, RO, AC, SP. (SFTC local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     119    </p>   </td>   <td>            <p>     SIGNALLINK INFORMÁTICA LTDA.    </p>   </td>   <td>            <p>     Curitiba - PR    </p>   </td>   <td>            <p>     SP, RJ, MG, PR, SC, RS, DF, GO, BA, PE, AL, RN, CE e AM (SFTC local, LDN e LDI)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 60 | BCP S/A | São Paulo - SP | PE, AL, PB, CE, RN e PI |
+| 66 | BCP S/A | São Paulo - SP | SP |
+| 87 | BCP S/A | São Paulo - SP | BA e SE |
+| 117 | FONAR TELECOMUNICAÇÃO BRASILEIRA LTDA. | Olinda - PE | RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, MA, PA, AP, AM, RR, DF, RS, SC, PR, MS, MT, GO, TO, RO, AC, SP. (SFTC local, LDN e LDI) |
+| 119 | SIGNALLINK INFORMÁTICA LTDA. | Curitiba - PR | SP, RJ, MG, PR, SC, RS, DF, GO, BA, PE, AL, RN, CE e AM (SFTC local, LDN e LDI) |
 
 ".
 

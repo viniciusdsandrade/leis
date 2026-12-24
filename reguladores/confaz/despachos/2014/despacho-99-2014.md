@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 II – Empresas Convertedoras:
 
-<table><tr><td>     <p>      EMPRESA     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>    <td>     <p>      CNPJ     </p>     <p>             </p><p></p>         </td>    <td>     <p>      INSCRIÇÃO ESTADUAL     </p>    </td>   </tr><tr><td>     <p>       ETIQUETAS BARÃO LTDA     </p>    </td>    <td>     <p>      Rua Domenico Fin,     </p>     <p>      nº 378, Farroupilha - RS     </p>    </td>    <td>     <p>       87.551.487/0001-89     </p>    </td>    <td>     <p>      045/0013324     </p>    </td>   </tr></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| ETIQUETAS BARÃO LTDA | Rua Domenico Fin,<br>nº 378, Farroupilha - RS | 87.551.487/0001-89 | 045/0013324 |
 
 MANUEL DOS ANJOS MARQUESTEIXEIRA

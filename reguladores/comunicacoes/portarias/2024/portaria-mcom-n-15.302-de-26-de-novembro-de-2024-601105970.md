@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao RÁDIO E TELEVISÃO BANDEIRANTES DE MINAS GERAIS LTDA., pessoa jurídica inscrita no CNPJ sob o nº 17.184.649/0001-02, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>ITAPECERICA</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| MG | ITAPECERICA | 20 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da RÁDIO E TELEVISÃO BANDEIRANTES DE MINAS GERAIS LTDA, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 17.184.649/0001-02, cuja renovação de outorga foi deferida por meio do Decreto nº 11.290, de 20 de dezembro de 2022, publicado no Diário Oficial da União de 21 de dezembro de 2022, e ratificado por meio do Decreto Legislativo nº 83, de 26 de junho de 2024, publicado no Diário Oficial de 27 de junho de 2024, para execução do serviço no município de Belo Horizonte, estado de Minas Gerais.
 

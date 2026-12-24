@@ -23,7 +23,135 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Almenara</p></td></tr><tr><td><p>02</p></td><td><p>Araçuaí</p></td></tr><tr><td><p>03</p></td><td><p>Arinos</p></td></tr><tr><td><p>04</p></td><td><p>Augusto de Lima</p></td></tr><tr><td><p>05</p></td><td><p>Bandeira</p></td></tr><tr><td><p>06</p></td><td><p>Berilo</p></td></tr><tr><td><p>07</p></td><td><p>Berizal</p></td></tr><tr><td><p>08</p></td><td><p>Bocaiúva</p></td></tr><tr><td><p>09</p></td><td><p>Bonito de Minas</p></td></tr><tr><td><p>10</p></td><td><p>Botumirim</p></td></tr><tr><td><p>11</p></td><td><p>Brasília de Minas</p></td></tr><tr><td><p>12</p></td><td><p>Buritizeiro</p></td></tr><tr><td><p>13</p></td><td><p>Caghoeira do Pajeú</p></td></tr><tr><td><p>14</p></td><td><p>Campo Azul</p></td></tr><tr><td><p>15</p></td><td><p>Capitão Enéas</p></td></tr><tr><td><p>16</p></td><td><p>Caraí</p></td></tr><tr><td><p>17</p></td><td><p>Carbonita</p></td></tr><tr><td><p>18</p></td><td><p>Catuti</p></td></tr><tr><td><p>19</p></td><td><p>Chapada do Norte</p></td></tr><tr><td><p>20</p></td><td><p>Chapada Gaúcha</p></td></tr><tr><td><p>21</p></td><td><p>Claro dos Poções</p></td></tr><tr><td><p>22</p></td><td><p>Comercinho</p></td></tr><tr><td><p>23</p></td><td><p>Cônego Marinho</p></td></tr><tr><td><p>24</p></td><td><p>Coração de Jesus</p></td></tr><tr><td><p>25</p></td><td><p>Coronel Murta</p></td></tr><tr><td><p>26</p></td><td><p>Cristália</p></td></tr><tr><td><p>27</p></td><td><p>Curral de Dentro</p></td></tr><tr><td><p>28</p></td><td><p>Diamantina</p></td></tr><tr><td><p>29</p></td><td><p>Engenheiro Navarro</p></td></tr><tr><td><p>30</p></td><td><p>Espinosa</p></td></tr><tr><td><p>31</p></td><td><p>Felício dos Santos</p></td></tr><tr><td><p>32</p></td><td><p>Felisburgo</p></td></tr><tr><td><p>33</p></td><td><p>Francisco Badaró</p></td></tr><tr><td><p>34</p></td><td><p>Francisco Dumont</p></td></tr><tr><td><p>35</p></td><td><p>Fruta de Leite</p></td></tr><tr><td><p>36</p></td><td><p>Galiléia</p></td></tr><tr><td><p>37</p></td><td><p>Gameleiras</p></td></tr><tr><td><p>38</p></td><td><p>Glaucilândia</p></td></tr><tr><td><p>39</p></td><td><p>Gouveia</p></td></tr><tr><td><p>40</p></td><td><p>Grão Mogol</p></td></tr><tr><td><p>41</p></td><td><p>Guaraciama</p></td></tr><tr><td><p>42</p></td><td><p>Ibiaí</p></td></tr><tr><td><p>43</p></td><td><p>Ibiracatu</p></td></tr><tr><td><p>44</p></td><td><p>Icaraí de Minas</p></td></tr><tr><td><p>45</p></td><td><p>Indaiabira</p></td></tr><tr><td><p>46</p></td><td><p>Itacambira</p></td></tr><tr><td><p>47</p></td><td><p>Itacarambi</p></td></tr><tr><td><p>48</p></td><td><p>Itaipé</p></td></tr><tr><td><p>49</p></td><td><p>Itueta</p></td></tr><tr><td><p>50</p></td><td><p>Jacinto</p></td></tr><tr><td><p>51</p></td><td><p>Jaíba</p></td></tr><tr><td><p>52</p></td><td><p>Janaúba</p></td></tr><tr><td><p>53</p></td><td><p>Januária</p></td></tr><tr><td><p>54</p></td><td><p>Japonvar</p></td></tr><tr><td><p>55</p></td><td><p>Jenipapo de Minas</p></td></tr><tr><td><p>56</p></td><td><p>Jequitaí</p></td></tr><tr><td><p>57</p></td><td><p>Jequitinhonha</p></td></tr><tr><td><p>58</p></td><td><p>Joaíma</p></td></tr><tr><td><p>59</p></td><td><p>Joaquim Felício</p></td></tr><tr><td><p>60</p></td><td><p>José Gonçalves de Minas</p></td></tr><tr><td><p>61</p></td><td><p>Josenópolis</p></td></tr><tr><td><p>62</p></td><td><p>Juramento</p></td></tr><tr><td><p>63</p></td><td><p>Juvenília</p></td></tr><tr><td><p>64</p></td><td><p>Ladainha</p></td></tr><tr><td><p>65</p></td><td><p>Lagoa dos Patos</p></td></tr><tr><td><p>66</p></td><td><p>Lontra</p></td></tr><tr><td><p>67</p></td><td><p>Luislândia</p></td></tr><tr><td><p>68</p></td><td><p>Machacalis</p></td></tr><tr><td><p>69</p></td><td><p>Malacacheta</p></td></tr><tr><td><p>70</p></td><td><p>Mamonas</p></td></tr><tr><td><p>71</p></td><td><p>Manga</p></td></tr><tr><td><p>72</p></td><td><p>Mata Verde</p></td></tr><tr><td><p>73</p></td><td><p>Matias Cardoso</p></td></tr><tr><td><p>74</p></td><td><p>Mato Verde</p></td></tr><tr><td><p>75</p></td><td><p>Medina</p></td></tr><tr><td><p>76</p></td><td><p>Mirabela</p></td></tr><tr><td><p>77</p></td><td><p>Monte Azul</p></td></tr><tr><td><p>78</p></td><td><p>Monte Formoso</p></td></tr><tr><td><p>79</p></td><td><p>Montes Claros</p></td></tr><tr><td><p>80</p></td><td><p>Montezuma</p></td></tr><tr><td><p>81</p></td><td><p>Morro da Garça</p></td></tr><tr><td><p>82</p></td><td><p>Ninheira</p></td></tr><tr><td><p>83</p></td><td><p>Nova Porteirinha</p></td></tr><tr><td><p>84</p></td><td><p>Novo Cruzeiro</p></td></tr><tr><td><p>85</p></td><td><p>Novorizonte</p></td></tr><tr><td><p>86</p></td><td><p>Olhos D'água</p></td></tr><tr><td><p>87</p></td><td><p>Padre Carvalho</p></td></tr><tr><td><p>88</p></td><td><p>Padre Paraíso</p></td></tr><tr><td><p>89</p></td><td><p>Pai Pedro</p></td></tr><tr><td><p>90</p></td><td><p>Patis</p></td></tr><tr><td><p>91</p></td><td><p>Pedra Azul</p></td></tr><tr><td><p>92</p></td><td><p>Pedras de Maria da Cruz</p></td></tr><tr><td><p>93</p></td><td><p>Pintópolis</p></td></tr><tr><td><p>94</p></td><td><p>Pirapora</p></td></tr><tr><td><p>95</p></td><td><p>Ponto Chique</p></td></tr><tr><td><p>96</p></td><td><p>Ponto dos Volantes</p></td></tr><tr><td><p>97</p></td><td><p>Porteirinha</p></td></tr><tr><td><p>98</p></td><td><p>Riachinho</p></td></tr><tr><td><p>99</p></td><td><p>Riacho dos Machados</p></td></tr><tr><td><p>100</p></td><td><p>Rio Pardo de Minas</p></td></tr><tr><td><p>101</p></td><td><p>Rubelita</p></td></tr><tr><td><p>102</p></td><td><p>Rubim</p></td></tr><tr><td><p>103</p></td><td><p>Salinas</p></td></tr><tr><td><p>104</p></td><td><p>Santa Cruz de Salinas</p></td></tr><tr><td><p>105</p></td><td><p>Santa Fé de Minas</p></td></tr><tr><td><p>106</p></td><td><p>Santa Maria do Salto</p></td></tr><tr><td><p>107</p></td><td><p>Santo Antônio do Jacinto</p></td></tr><tr><td><p>108</p></td><td><p>Santo Antônio do Retiro</p></td></tr><tr><td><p>109</p></td><td><p>São Francisco</p></td></tr><tr><td><p>110</p></td><td><p>São Gonçalo do Rio Preto</p></td></tr><tr><td><p>111</p></td><td><p>São João da Lagoa</p></td></tr><tr><td><p>112</p></td><td><p>São João da Ponte</p></td></tr><tr><td><p>113</p></td><td><p>São João das Missões</p></td></tr><tr><td><p>114</p></td><td><p>São João do Pacuí</p></td></tr><tr><td><p>115</p></td><td><p>São João do Paraíso</p></td></tr><tr><td><p>116</p></td><td><p>São Romão</p></td></tr><tr><td><p>117</p></td><td><p>Senador Modestino Gonçalves</p></td></tr><tr><td><p>118</p></td><td><p>Serranópolis de Minas</p></td></tr><tr><td><p>119</p></td><td><p>Taiobeiras</p></td></tr><tr><td><p>120</p></td><td><p>Teófilo Otoni</p></td></tr><tr><td><p>121</p></td><td><p>Ubaí</p></td></tr><tr><td><p>122</p></td><td><p>Urucuia</p></td></tr><tr><td><p>123</p></td><td><p>Vargem Grande do Rio Pardo</p></td></tr><tr><td><p>124</p></td><td><p>Várzea da Palma</p></td></tr><tr><td><p>125</p></td><td><p>Varzelândia</p></td></tr><tr><td><p>126</p></td><td><p>Verdelândia</p></td></tr><tr><td><p>127</p></td><td><p>Virgem da Lapa</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Almenara |
+| 02 | Araçuaí |
+| 03 | Arinos |
+| 04 | Augusto de Lima |
+| 05 | Bandeira |
+| 06 | Berilo |
+| 07 | Berizal |
+| 08 | Bocaiúva |
+| 09 | Bonito de Minas |
+| 10 | Botumirim |
+| 11 | Brasília de Minas |
+| 12 | Buritizeiro |
+| 13 | Caghoeira do Pajeú |
+| 14 | Campo Azul |
+| 15 | Capitão Enéas |
+| 16 | Caraí |
+| 17 | Carbonita |
+| 18 | Catuti |
+| 19 | Chapada do Norte |
+| 20 | Chapada Gaúcha |
+| 21 | Claro dos Poções |
+| 22 | Comercinho |
+| 23 | Cônego Marinho |
+| 24 | Coração de Jesus |
+| 25 | Coronel Murta |
+| 26 | Cristália |
+| 27 | Curral de Dentro |
+| 28 | Diamantina |
+| 29 | Engenheiro Navarro |
+| 30 | Espinosa |
+| 31 | Felício dos Santos |
+| 32 | Felisburgo |
+| 33 | Francisco Badaró |
+| 34 | Francisco Dumont |
+| 35 | Fruta de Leite |
+| 36 | Galiléia |
+| 37 | Gameleiras |
+| 38 | Glaucilândia |
+| 39 | Gouveia |
+| 40 | Grão Mogol |
+| 41 | Guaraciama |
+| 42 | Ibiaí |
+| 43 | Ibiracatu |
+| 44 | Icaraí de Minas |
+| 45 | Indaiabira |
+| 46 | Itacambira |
+| 47 | Itacarambi |
+| 48 | Itaipé |
+| 49 | Itueta |
+| 50 | Jacinto |
+| 51 | Jaíba |
+| 52 | Janaúba |
+| 53 | Januária |
+| 54 | Japonvar |
+| 55 | Jenipapo de Minas |
+| 56 | Jequitaí |
+| 57 | Jequitinhonha |
+| 58 | Joaíma |
+| 59 | Joaquim Felício |
+| 60 | José Gonçalves de Minas |
+| 61 | Josenópolis |
+| 62 | Juramento |
+| 63 | Juvenília |
+| 64 | Ladainha |
+| 65 | Lagoa dos Patos |
+| 66 | Lontra |
+| 67 | Luislândia |
+| 68 | Machacalis |
+| 69 | Malacacheta |
+| 70 | Mamonas |
+| 71 | Manga |
+| 72 | Mata Verde |
+| 73 | Matias Cardoso |
+| 74 | Mato Verde |
+| 75 | Medina |
+| 76 | Mirabela |
+| 77 | Monte Azul |
+| 78 | Monte Formoso |
+| 79 | Montes Claros |
+| 80 | Montezuma |
+| 81 | Morro da Garça |
+| 82 | Ninheira |
+| 83 | Nova Porteirinha |
+| 84 | Novo Cruzeiro |
+| 85 | Novorizonte |
+| 86 | Olhos D'água |
+| 87 | Padre Carvalho |
+| 88 | Padre Paraíso |
+| 89 | Pai Pedro |
+| 90 | Patis |
+| 91 | Pedra Azul |
+| 92 | Pedras de Maria da Cruz |
+| 93 | Pintópolis |
+| 94 | Pirapora |
+| 95 | Ponto Chique |
+| 96 | Ponto dos Volantes |
+| 97 | Porteirinha |
+| 98 | Riachinho |
+| 99 | Riacho dos Machados |
+| 100 | Rio Pardo de Minas |
+| 101 | Rubelita |
+| 102 | Rubim |
+| 103 | Salinas |
+| 104 | Santa Cruz de Salinas |
+| 105 | Santa Fé de Minas |
+| 106 | Santa Maria do Salto |
+| 107 | Santo Antônio do Jacinto |
+| 108 | Santo Antônio do Retiro |
+| 109 | São Francisco |
+| 110 | São Gonçalo do Rio Preto |
+| 111 | São João da Lagoa |
+| 112 | São João da Ponte |
+| 113 | São João das Missões |
+| 114 | São João do Pacuí |
+| 115 | São João do Paraíso |
+| 116 | São Romão |
+| 117 | Senador Modestino Gonçalves |
+| 118 | Serranópolis de Minas |
+| 119 | Taiobeiras |
+| 120 | Teófilo Otoni |
+| 121 | Ubaí |
+| 122 | Urucuia |
+| 123 | Vargem Grande do Rio Pardo |
+| 124 | Várzea da Palma |
+| 125 | Varzelândia |
+| 126 | Verdelândia |
+| 127 | Virgem da Lapa |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,10 @@ O SUPERVISOR DA EQUIPE REGIONAL DE PARCELAMENTOS FAZENDÁRIOS, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso VIII da Lei nº 9.964, de 10 de abril de 2000 - declaração de inaptidão da inscrição no Cadastro Nacional da Pessoa Jurídica, nos termos dos arts. 80 e 81 da Lei nº 9.430, de 1996 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>50.433.507/0001-07</p></td><td><p>COMERCIAL EDMA'S LTDA</p></td><td><p>13074.720111/2020-76</p></td><td><p>01/02/2019</p></td></tr><tr><td><p>02.691.894/0001-39</p></td><td><p>VEDAÇÕES SÃO CARLOS INDÚSTRIA E COMÉRCIO LTDA</p></td><td><p>13074.720112/2020-11</p></td><td><p>01/02/2019</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 50.433.507/0001-07 | COMERCIAL EDMA'S LTDA | 13074.720111/2020-76 | 01/02/2019 |
+| 02.691.894/0001-39 | VEDAÇÕES SÃO CARLOS INDÚSTRIA E COMÉRCIO LTDA | 13074.720112/2020-11 | 01/02/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

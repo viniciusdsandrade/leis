@@ -23,7 +23,10 @@ O CONSELHO CURADOR DO FUNDO DE GARANTIA DO TEMPO DE SERVIÇO, no uso das atribui
 
 **Art. 1º** Aprovar a agenda de Avaliação de Resultado Regulatório - ARR do FGTS para o exercício de 2022, a ser concluída até 31 de dezembro de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Assunto</p></td>      <td rowspan="1" colspan="1"><p>Resolução CCFGTS</p></td>      <td rowspan="1" colspan="1"><p>Responsável pelo ARR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Critérios para reposição de valores ao FGTS, pelos bancos arrecadadores e pagadores de valores do FGTS, empregadores e agentes financeiros</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 388, de 27 de maio de 2002</p></td>      <td rowspan="1" colspan="1"><p>Agente Operador do FGTS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estabelece procedimentos a serem observados pelo Agente Operador nas ocorrências de pagamentos a maior ou a menor, nos saques do FGTS</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 519, de 7 de dezembro de 2006</p></td>      <td rowspan="1" colspan="1"><p>Agente Operador do FGTS</p></td>     </tr>    </tbody>   </table>
+| Assunto | Resolução CCFGTS | Responsável pelo ARR |
+| --- | --- | --- |
+| Critérios para reposição de valores ao FGTS, pelos bancos arrecadadores e pagadores de valores do FGTS, empregadores e agentes financeiros | Resolução nº 388, de 27 de maio de 2002 | Agente Operador do FGTS |
+| Estabelece procedimentos a serem observados pelo Agente Operador nas ocorrências de pagamentos a maior ou a menor, nos saques do FGTS | Resolução nº 519, de 7 de dezembro de 2006 | Agente Operador do FGTS |
 
 **Parágrafo único.** A agenda e as avaliações de ARR deverão ser publicadas no sítio do FGTS no link (https://www.fgts.gov.br/Pages/numeros-fgts/transparencia-prestacao.aspx).
 

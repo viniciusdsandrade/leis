@@ -27,6 +27,7 @@ PROTOCOLO ICMS 94, DE 9 DE JULHO DE 2010
 
 **Cláusula primeira** O item 1 do Anexo I do Protocolo ICMS 35/05 , de 30 de setembro de 2005, passa a vigorar com a seguinte redação:
 
-<table><tr><td>      <p>               1        </p><p></p>                  </td>     <td>      <p>               FIBRIA CELULOSE S/A        </p><p></p>                  </td>     <td>      <p>               60.643.228/0465-47        </p><p></p>                  </td>     <td>      <p>               84.944.371        </p><p></p>                  </td>     <td>      <p>               BA        </p><p></p>                  </td>    </tr></table>
+| 1 | FIBRIA CELULOSE S/A | 60.643.228/0465-47 | 84.944.371 | BA |
+| --- | --- | --- | --- | --- |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.

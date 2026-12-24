@@ -41,4 +41,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>6.062.120,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410430</p></td>      <td rowspan="1" colspan="1"><p>Campo Mourão</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>172.068,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410830</p></td>      <td rowspan="1" colspan="1"><p>Foz do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>300.421,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411370</p></td>      <td rowspan="1" colspan="1"><p>Londrina</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>1.009.430,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411520</p></td>      <td rowspan="1" colspan="1"><p>Maringá</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>856.048,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412810</p></td>      <td rowspan="1" colspan="1"><p>Umuarama</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>312.452,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>8.712.542,01</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>VALOR</td></tr>
+<tr><td>PR</td><td>410000</td><td>Paraná</td><td>E</td><td>6.062.120,46</td></tr>
+<tr><td>PR</td><td>410430</td><td>Campo Mourão</td><td>M</td><td>172.068,35</td></tr>
+<tr><td>PR</td><td>410830</td><td>Foz do Iguaçu</td><td>M</td><td>300.421,65</td></tr>
+<tr><td>PR</td><td>411370</td><td>Londrina</td><td>M</td><td>1.009.430,37</td></tr>
+<tr><td>PR</td><td>411520</td><td>Maringá</td><td>M</td><td>856.048,65</td></tr>
+<tr><td>PR</td><td>412810</td><td>Umuarama</td><td>M</td><td>312.452,53</td></tr>
+<tr><td colspan="4">TOTAL</td><td>8.712.542,01</td></tr>
+</table>

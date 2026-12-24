@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72546/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72546/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72546"
-sha256_texto: "16925e4a3b5728285d20d8b44fcf848e31d9b7aaf7f832d4910b8a1ecd8cd5f9"
+sha256_texto: "44b1b222ba730287428fc9604a412671ff463c202324ce14e599cff49eba5504"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/DIV nº 7, de 18 de março de 2016
@@ -33,4 +33,19 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte  			  			</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bocão  			Ltda – ME      			</p>  		</td>  		<td>  			<p>21.899646/0001-22   			  			</p>  		</td>  		<td>  			<p>10665.722086/2015-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Casa  			de D. Dorica      			</p>  		</td>  		<td>  			<p>16.852709/0001-55   			  			</p>  		</td>  		<td>  			<p>10665.722105/2015-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Climax  			Ind. De Roupas Ltda – ME    			</p>  		</td>  		<td>  			<p>26.183772/0001-08   			  			</p>  		</td>  		<td>  			<p>10665.722128/2015-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fundação  			Educacional Vale S Francisco   			</p>  		</td>  		<td>  			<p>00.887172/0001-29   			  			</p>  		</td>  		<td>  			<p>10665.722112/2015-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Hertran  			Transportes Ltda  -  ME    			</p>  		</td>  		<td>  			<p>41.662677/0001-72   			  			</p>  		</td>  		<td>  			<p>10665.722084/2015-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Inst.Ed.  			Charles Perraul Sociedade    			</p>  		</td>  		<td>  			<p>20.932646/0001-14   			  			</p>  		</td>  		<td>  			<p>10665.722114/2015-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Maqplast  			Ltda – ME      			</p>  		</td>  		<td>  			<p>20.895181/0001-79   			  			</p>  		</td>  		<td>  			<p>10665.722097/2015-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NBC  			Ind. e Com. Ltda – ME     			</p>  		</td>  		<td>  			<p>19.770031/0001-50   			  			</p>  		</td>  		<td>  			<p>10665.722113/2015-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Panificadora  			Ragazzi Ltda – ME    			</p>  		</td>  		<td>  			<p>01.277274/0001-95   			  			</p>  		</td>  		<td>  			<p>10665.722133/2015-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ponto  			da Moda Ind e Com. Ltda – ME   			</p>  		</td>  		<td>  			<p>71.410989/0001-50   			  			</p>  		</td>  		<td>  			<p>10665.722132/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sapataria  			Ideal Ltda – ME     			</p>  		</td>  		<td>  			<p>21.253562/0001-17   			  			</p>  		</td>  		<td>  			<p>10665.722096/2015-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Thasa  			Engenharia Ind e Com Ltda – ME   			</p>  		</td>  		<td>  			<p>22.514210/0001-30   			  			</p>  		</td>  		<td>  			<p>10665.722124/2015-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vila  			Vicentina Furtado de Menezes    			</p>  		</td>  		<td>  			<p>18.656025/0001-03   			  			</p>  		</td>  		<td>  			<p>10665.722075/2015-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Young  			Line Ind e Com Ltda  - EPP    			</p>  		</td>  		<td>  			<p>24.059347/0001-78   			  			</p>  		</td>  		<td>  			<p>10665.722085/2015-13</p>  		</td>  	</tr>  </table>
+| Contribuinte | CNPJ | Processo |
+| --- | --- | --- |
+| Bocão Ltda – ME | 21.899646/0001-22 | 10665.722086/2015-50 |
+| Casa de D. Dorica | 16.852709/0001-55 | 10665.722105/2015-48 |
+| Climax Ind. De Roupas Ltda – ME | 26.183772/0001-08 | 10665.722128/2015-52 |
+| Fundação Educacional Vale S Francisco | 00.887172/0001-29 | 10665.722112/2015-40 |
+| Hertran Transportes Ltda - ME | 41.662677/0001-72 | 10665.722084/2015-61 |
+| Inst.Ed. Charles Perraul Sociedade | 20.932646/0001-14 | 10665.722114/2015-39 |
+| Maqplast Ltda – ME | 20.895181/0001-79 | 10665.722097/2015-30 |
+| NBC Ind. e Com. Ltda – ME | 19.770031/0001-50 | 10665.722113/2015-94 |
+| Panificadora Ragazzi Ltda – ME | 01.277274/0001-95 | 10665.722133/2015-65 |
+| Ponto da Moda Ind e Com. Ltda – ME | 71.410989/0001-50 | 10665.722132/2015-11 |
+| Sapataria Ideal Ltda – ME | 21.253562/0001-17 | 10665.722096/2015-95 |
+| Thasa Engenharia Ind e Com Ltda – ME | 22.514210/0001-30 | 10665.722124/2015-74 |
+| Vila Vicentina Furtado de Menezes | 18.656025/0001-03 | 10665.722075/2015-70 |
+| Young Line Ind e Com Ltda - EPP | 24.059347/0001-78 | 10665.722085/2015-13 |

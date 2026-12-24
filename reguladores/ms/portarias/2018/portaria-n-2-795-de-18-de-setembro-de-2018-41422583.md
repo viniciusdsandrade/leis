@@ -51,6 +51,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Unidade da Federação</p></td><td><p>Valor médio mensal aprovado em março, abril e maio de 2018.</p></td><td><p>Ajuste Mensal a Maior (1)</p></td><td><p>Valor de pagamento de julho, agosto e setembro (R$)</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>R$ 1.584.616,31</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.584.616,31</p></td></tr><tr><td><p>Total</p></td><td><p>R$1.584.616,31</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.584.616,31</p></td></tr></table>
+| Unidade da Federação | Valor médio mensal aprovado em março, abril e maio de 2018. | Ajuste Mensal a Maior (1) | Valor de pagamento de julho, agosto e setembro (R$) |
+| --- | --- | --- | --- |
+| Espírito Santo | R$ 1.584.616,31 | R$ 0,00 | R$ 1.584.616,31 |
+| Total | R$1.584.616,31 | R$ 0,00 | R$ 1.584.616,31 |
 
 1\. (Conforme § 2, § 3º e § 4º do artigo 1º).

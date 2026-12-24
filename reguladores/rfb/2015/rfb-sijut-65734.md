@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65734/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65734/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65734"
-sha256_texto: "12d52ab32516397b0e0cb232309291807443827b28b8a694972b5fffe8784101"
+sha256_texto: "d8f9bf5833410af50699211bd9b9ea45cce39f9ce5b659f0e1f9b80e49dcddae"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 57, de 29 de junho de 2015
@@ -31,6 +31,8 @@ O Delegado da Receita Federal do Brasil em Joaçaba - Santa Catarina, no uso das
 
 **Art. 4º** Este ato entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MOHAMAD  			A MOURAD</p>  		</td>  		<td>  			<p>07.461.608/0001-62</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ Nº |
+| --- | --- |
+| MOHAMAD A MOURAD | 07.461.608/0001-62 |
 
 OTTO MARESCH

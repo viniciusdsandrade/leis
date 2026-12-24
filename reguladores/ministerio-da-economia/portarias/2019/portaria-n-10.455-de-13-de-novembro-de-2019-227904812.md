@@ -25,11 +25,15 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Alterar, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, a descrição da seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.9.9.0.08.0.0</p></td><td><p>Receitas do Seguro Obrigatório de Danos Pessoais Causados por Veículos Automotores de Vias Terrestres - DPVAT</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.9.0.08.0.0 | Receitas do Seguro Obrigatório de Danos Pessoais Causados por Veículos Automotores de Vias Terrestres - DPVAT |
 
 **Art. 2º** Incluir no Anexo da Portaria SOF nº 45, de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.9.9.0.08.2.0</p></td><td><p>Reversão da Provisão de Sinistros Ocorridos e Não Avisados - IBNR do Seguro Obrigatório de Danos Pessoais Causados por Veículos Automotores de Vias Terrestres - DPVAT</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.9.0.08.2.0 | Reversão da Provisão de Sinistros Ocorridos e Não Avisados - IBNR do Seguro Obrigatório de Danos Pessoais Causados por Veículos Automotores de Vias Terrestres - DPVAT |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

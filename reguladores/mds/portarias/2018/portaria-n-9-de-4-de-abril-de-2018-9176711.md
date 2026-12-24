@@ -33,4 +33,34 @@ HALIM ANTONIO GIRADE
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA DE ADESÃO</p></td><td><p>METAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>AM</p></td><td><p>Anori</p></td><td><p>09/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>2</p></td><td><p>AM</p></td><td><p>Boca do Acre</p></td><td><p>15/03/2018</p></td><td><p>150</p></td></tr><tr><td><p>3</p></td><td><p>AM</p></td><td><p>Jutaí</p></td><td><p>16/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>4</p></td><td><p>PA</p></td><td><p>Itupiranga</p></td><td><p>19/03/2018</p></td><td><p>600</p></td></tr><tr><td><p>5</p></td><td><p>PA</p></td><td><p>Medicilândia</p></td><td><p>16/03/2018</p></td><td><p>150</p></td></tr><tr><td><p>6</p></td><td><p>PA</p></td><td><p>Novo Repartimento</p></td><td><p>29/03/2018</p></td><td><p>500</p></td></tr><tr><td><p>7</p></td><td><p>AP</p></td><td><p>Oiapoque</p></td><td><p>20/03/2018</p></td><td><p>150</p></td></tr><tr><td><p>8</p></td><td><p>MA</p></td><td><p>Brejo de Areia</p></td><td><p>07/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>MA</p></td><td><p>São Félix de Balsas</p></td><td><p>26/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>10</p></td><td><p>MA</p></td><td><p>Vila Nova dos Martírios</p></td><td><p>08/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>PI</p></td><td><p>Luís Correia</p></td><td><p>27/03/2018</p></td><td><p>300</p></td></tr><tr><td><p>12</p></td><td><p>PB</p></td><td><p>Cajazeiras</p></td><td><p>06/03/2018</p></td><td><p>200</p></td></tr><tr><td><p>13</p></td><td><p>PB</p></td><td><p>Capim</p></td><td><p>07/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>14</p></td><td><p>PE</p></td><td><p>Condado</p></td><td><p>13/03/2018</p></td><td><p>150</p></td></tr><tr><td><p>15</p></td><td><p>PE</p></td><td><p>Paranatama</p></td><td><p>20/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>16</p></td><td><p>AL</p></td><td><p>Coité do Nóia</p></td><td><p>12/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>17</p></td><td><p>AL</p></td><td><p>Santana do Mundaú</p></td><td><p>13/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>18</p></td><td><p>BA</p></td><td><p>Cícero Dantas</p></td><td><p>28/03/2018</p></td><td><p>150</p></td></tr><tr><td><p>19</p></td><td><p>BA</p></td><td><p>São José da Vitória</p></td><td><p>07/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>20</p></td><td><p>MG</p></td><td><p>Frei Inocêncio</p></td><td><p>26/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>21</p></td><td><p>MG</p></td><td><p>Itaipé</p></td><td><p>13/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>22</p></td><td><p>MG</p></td><td><p>Iturama</p></td><td><p>20/03/2018</p></td><td><p>300</p></td></tr><tr><td><p>23</p></td><td><p>MG</p></td><td><p>Palmópolis</p></td><td><p>14/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>24</p></td><td><p>MG</p></td><td><p>São João do Paraíso</p></td><td><p>16/03/2018</p></td><td><p>300</p></td></tr><tr><td><p>25</p></td><td><p>ES</p></td><td><p>Águia Branca</p></td><td><p>07/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>26</p></td><td><p>RJ</p></td><td><p>Magé</p></td><td><p>26/03/2018</p></td><td><p>1600</p></td></tr><tr><td><p>27</p></td><td><p>SP</p></td><td><p>Nova Europa</p></td><td><p>13/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>28</p></td><td><p>SP</p></td><td><p>Sete Barras</p></td><td><p>13/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>29</p></td><td><p>RS</p></td><td><p>Quaraí</p></td><td><p>22/03/2018</p></td><td><p>150</p></td></tr></table>
+|  | UF | MUNICÍPIO | DATA DE ADESÃO | METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | AM | Anori | 09/03/2018 | 100 |
+| 2 | AM | Boca do Acre | 15/03/2018 | 150 |
+| 3 | AM | Jutaí | 16/03/2018 | 100 |
+| 4 | PA | Itupiranga | 19/03/2018 | 600 |
+| 5 | PA | Medicilândia | 16/03/2018 | 150 |
+| 6 | PA | Novo Repartimento | 29/03/2018 | 500 |
+| 7 | AP | Oiapoque | 20/03/2018 | 150 |
+| 8 | MA | Brejo de Areia | 07/03/2018 | 100 |
+| 9 | MA | São Félix de Balsas | 26/03/2018 | 100 |
+| 10 | MA | Vila Nova dos Martírios | 08/03/2018 | 100 |
+| 11 | PI | Luís Correia | 27/03/2018 | 300 |
+| 12 | PB | Cajazeiras | 06/03/2018 | 200 |
+| 13 | PB | Capim | 07/03/2018 | 100 |
+| 14 | PE | Condado | 13/03/2018 | 150 |
+| 15 | PE | Paranatama | 20/03/2018 | 100 |
+| 16 | AL | Coité do Nóia | 12/03/2018 | 100 |
+| 17 | AL | Santana do Mundaú | 13/03/2018 | 100 |
+| 18 | BA | Cícero Dantas | 28/03/2018 | 150 |
+| 19 | BA | São José da Vitória | 07/03/2018 | 100 |
+| 20 | MG | Frei Inocêncio | 26/03/2018 | 100 |
+| 21 | MG | Itaipé | 13/03/2018 | 100 |
+| 22 | MG | Iturama | 20/03/2018 | 300 |
+| 23 | MG | Palmópolis | 14/03/2018 | 100 |
+| 24 | MG | São João do Paraíso | 16/03/2018 | 300 |
+| 25 | ES | Águia Branca | 07/03/2018 | 100 |
+| 26 | RJ | Magé | 26/03/2018 | 1600 |
+| 27 | SP | Nova Europa | 13/03/2018 | 100 |
+| 28 | SP | Sete Barras | 13/03/2018 | 100 |
+| 29 | RS | Quaraí | 22/03/2018 | 150 |

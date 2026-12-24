@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3746/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3746/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3746"
-sha256_texto: "024828a00a2c766e2d5b68d5f65ae8eddb72df79c9818724068318e7f10e08a1"
+sha256_texto: "ce294538afee1b96768f9eeeedae88c14297477cb1d5da35acb91af31a4ea96c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 14, de 26 de março de 2002
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Peugeot Boxer 320 M Versão: 320 M Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2002 Nome do veículo: Peugeot Boxer 320 M Versão: 320 M Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo:    Peugeot Boxer 320 M <br>     Versão: 320 M <br>    Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o    motorista <br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.800cm³<br>    Marca: Peugeot <br>    Fabricante: Iveco Fiat Brasil Ltda - Brasil <br>     Ano/modelo: 2002</p>    </td>    </tr>   <tr>    <td>    <p>Nome do veículo:    Peugeot Boxer 320 M <br>    Versão: 320 M <br>     Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o    motorista <br>    Tipo de Ignição: por compressão a diesel <br>    Cilindradas: 2.800cm³<br>    Marca: Peugeot <br>    Fabricante: Iveco Fiat Brasil Ltda - Brasil</p>    <p>Ano/modelo: 2002</p>     </td>    </tr>  </tbody></table>
+Nome do veículo: Peugeot Boxer 320 M
+
+Versão: 320 M
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2002
+
+Nome do veículo: Peugeot Boxer 320 M
+
+Versão: 320 M
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2002

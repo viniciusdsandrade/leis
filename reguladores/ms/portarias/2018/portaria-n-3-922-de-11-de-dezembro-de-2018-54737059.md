@@ -55,18 +55,1206 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>REPASSE RECURSO</p></td></tr><tr><td><p>1</p></td><td><p>AC</p></td><td><p>120005</p></td><td><p>ASSIS BRASIL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>2</p></td><td><p>AC</p></td><td><p>120039</p></td><td><p>PORTO WALTER</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>3</p></td><td><p>AC</p></td><td><p>120042</p></td><td><p>RODRIGUES ALVES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>AC TOTAL</p></td><td><p>R$ 18.000,00</p></td></tr><tr><td><p>4</p></td><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>5</p></td><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>6</p></td><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>7</p></td><td><p>AL</p></td><td><p>270090</p></td><td><p>BELO MONTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>8</p></td><td><p>AL</p></td><td><p>270120</p></td><td><p>CACIMBINHAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>9</p></td><td><p>AL</p></td><td><p>270150</p></td><td><p>CAMPO GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>10</p></td><td><p>AL</p></td><td><p>270160</p></td><td><p>CANAPI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>11</p></td><td><p>AL</p></td><td><p>270190</p></td><td><p>CHÃ PRETA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>12</p></td><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>13</p></td><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>14</p></td><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>15</p></td><td><p>AL</p></td><td><p>270250</p></td><td><p>DOIS RIACHOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>16</p></td><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>17</p></td><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>18</p></td><td><p>AL</p></td><td><p>270270</p></td><td><p>FELIZ DESERTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>19</p></td><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>20</p></td><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>21</p></td><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>22</p></td><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>23</p></td><td><p>AL</p></td><td><p>270330</p></td><td><p>INHAPI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>24</p></td><td><p>AL</p></td><td><p>270340</p></td><td><p>JACARÉ DOS HOMENS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>25</p></td><td><p>AL</p></td><td><p>270370</p></td><td><p>JARAMATAIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>26</p></td><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>27</p></td><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>28</p></td><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>29</p></td><td><p>AL</p></td><td><p>270500</p></td><td><p>MATA GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>30</p></td><td><p>AL</p></td><td><p>270530</p></td><td><p>MINADOR DO NEGRÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>31</p></td><td><p>AL</p></td><td><p>270540</p></td><td><p>MONTEIRÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>32</p></td><td><p>AL</p></td><td><p>270560</p></td><td><p>NOVO LINO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>33</p></td><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO DÁGUA DAS FLORES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>34</p></td><td><p>AL</p></td><td><p>270580</p></td><td><p>OLHO DÁGUA DO CASADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>35</p></td><td><p>AL</p></td><td><p>270600</p></td><td><p>OLIVENÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>36</p></td><td><p>AL</p></td><td><p>270620</p></td><td><p>PALESTINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>37</p></td><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>38</p></td><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>39</p></td><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>40</p></td><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>41</p></td><td><p>AL</p></td><td><p>270720</p></td><td><p>POÇO DAS TRINCHEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>42</p></td><td><p>AL</p></td><td><p>270740</p></td><td><p>PORTO DE PEDRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>43</p></td><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>44</p></td><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>45</p></td><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>46</p></td><td><p>AL</p></td><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>47</p></td><td><p>AL</p></td><td><p>270820</p></td><td><p>SÃO BRÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>48</p></td><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>49</p></td><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>50</p></td><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>51</p></td><td><p>AL</p></td><td><p>270900</p></td><td><p>TANQUE DARCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>52</p></td><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>53</p></td><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>AL TOTAL</p></td><td><p>R$ 300.000,00</p></td></tr><tr><td><p>54</p></td><td><p>AM</p></td><td><p>130040</p></td><td><p>BARCELOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>55</p></td><td><p>AM</p></td><td><p>130080</p></td><td><p>BORBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>56</p></td><td><p>AM</p></td><td><p>130140</p></td><td><p>EIRUNEPÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>57</p></td><td><p>AM</p></td><td><p>130300</p></td><td><p>NHAMUNDÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>58</p></td><td><p>AM</p></td><td><p>130380</p></td><td><p>SÃO GABRIEL DA CACHOEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>AM TOTAL</p></td><td><p>R$ 30.000,00</p></td></tr><tr><td><p>59</p></td><td><p>AP</p></td><td><p>160080</p></td><td><p>VITÓRIA DO JARI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>AP TOTAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>60</p></td><td><p>BA</p></td><td><p>290010</p></td><td><p>ABAÍRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>61</p></td><td><p>BA</p></td><td><p>290020</p></td><td><p>ABARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>62</p></td><td><p>BA</p></td><td><p>290035</p></td><td><p>ADUSTINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>63</p></td><td><p>BA</p></td><td><p>290050</p></td><td><p>ÉRICO CARDOSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>64</p></td><td><p>BA</p></td><td><p>290100</p></td><td><p>AMARGOSA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>65</p></td><td><p>BA</p></td><td><p>290115</p></td><td><p>AMÉRICA DOURADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>66</p></td><td><p>BA</p></td><td><p>290120</p></td><td><p>ANAGÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>67</p></td><td><p>BA</p></td><td><p>290130</p></td><td><p>ANDARAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>68</p></td><td><p>BA</p></td><td><p>290135</p></td><td><p>ANDORINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>69</p></td><td><p>BA</p></td><td><p>290140</p></td><td><p>ANGICAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>70</p></td><td><p>BA</p></td><td><p>290150</p></td><td><p>ANGUERA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>71</p></td><td><p>BA</p></td><td><p>290170</p></td><td><p>ANTÔNIO CARDOSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>72</p></td><td><p>BA</p></td><td><p>290180</p></td><td><p>ANTÔNIO GONÇALVES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>73</p></td><td><p>BA</p></td><td><p>290205</p></td><td><p>ARAÇAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>74</p></td><td><p>BA</p></td><td><p>290210</p></td><td><p>ARACI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>75</p></td><td><p>BA</p></td><td><p>290260</p></td><td><p>BAIXA GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>76</p></td><td><p>BA</p></td><td><p>290265</p></td><td><p>BANZAÊ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>77</p></td><td><p>BA</p></td><td><p>290270</p></td><td><p>BARRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>78</p></td><td><p>BA</p></td><td><p>290280</p></td><td><p>BARRA DA ESTIVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>79</p></td><td><p>BA</p></td><td><p>290290</p></td><td><p>BARRA DO CHOÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>80</p></td><td><p>BA</p></td><td><p>290300</p></td><td><p>BARRA DO MENDES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>81</p></td><td><p>BA</p></td><td><p>290323</p></td><td><p>BARRO ALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>82</p></td><td><p>BA</p></td><td><p>290350</p></td><td><p>BELO CAMPO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>83</p></td><td><p>BA</p></td><td><p>290390</p></td><td><p>BOM JESUS DA LAPA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>84</p></td><td><p>BA</p></td><td><p>290395</p></td><td><p>BOM JESUS DA SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>85</p></td><td><p>BA</p></td><td><p>290420</p></td><td><p>BOTUPORÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>86</p></td><td><p>BA</p></td><td><p>290440</p></td><td><p>BREJOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>87</p></td><td><p>BA</p></td><td><p>290460</p></td><td><p>BRUMADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>88</p></td><td><p>BA</p></td><td><p>290485</p></td><td><p>CABACEIRAS DO PARAGUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>89</p></td><td><p>BA</p></td><td><p>290500</p></td><td><p>CACULÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>90</p></td><td><p>BA</p></td><td><p>290510</p></td><td><p>CAÉM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>91</p></td><td><p>BA</p></td><td><p>290530</p></td><td><p>CAFARNAUM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>92</p></td><td><p>BA</p></td><td><p>290550</p></td><td><p>CALDEIRÃO GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>93</p></td><td><p>BA</p></td><td><p>290580</p></td><td><p>CAMAMU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>94</p></td><td><p>BA</p></td><td><p>290670</p></td><td><p>CÂNDIDO SALES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>95</p></td><td><p>BA</p></td><td><p>290685</p></td><td><p>CAPELA DO ALTO ALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>96</p></td><td><p>BA</p></td><td><p>290687</p></td><td><p>CAPIM GROSSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>97</p></td><td><p>BA</p></td><td><p>290710</p></td><td><p>CARINHANHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>98</p></td><td><p>BA</p></td><td><p>290730</p></td><td><p>CASTRO ALVES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>99</p></td><td><p>BA</p></td><td><p>290740</p></td><td><p>CATOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>100</p></td><td><p>BA</p></td><td><p>290860</p></td><td><p>CONDE</p></td><td><p>R$ 6.000,00</p></td></tr></table>
+| Nº | UF | IBGE | MUNICIPIO | REPASSE RECURSO |
+| --- | --- | --- | --- | --- |
+| 1 | AC | 120005 | ASSIS BRASIL | R$ 6.000,00 |
+| 2 | AC | 120039 | PORTO WALTER | R$ 6.000,00 |
+| 3 | AC | 120042 | RODRIGUES ALVES | R$ 6.000,00 |
+| AC TOTAL | R$ 18.000,00 |  |  |  |
+| 4 | AL | 270010 | ÁGUA BRANCA | R$ 6.000,00 |
+| 5 | AL | 270020 | ANADIA | R$ 6.000,00 |
+| 6 | AL | 270070 | BATALHA | R$ 6.000,00 |
+| 7 | AL | 270090 | BELO MONTE | R$ 6.000,00 |
+| 8 | AL | 270120 | CACIMBINHAS | R$ 6.000,00 |
+| 9 | AL | 270150 | CAMPO GRANDE | R$ 6.000,00 |
+| 10 | AL | 270160 | CANAPI | R$ 6.000,00 |
+| 11 | AL | 270190 | CHÃ PRETA | R$ 6.000,00 |
+| 12 | AL | 270200 | COITÉ DO NÓIA | R$ 6.000,00 |
+| 13 | AL | 270235 | CRAÍBAS | R$ 6.000,00 |
+| 14 | AL | 270240 | DELMIRO GOUVEIA | R$ 6.000,00 |
+| 15 | AL | 270250 | DOIS RIACHOS | R$ 6.000,00 |
+| 16 | AL | 270255 | ESTRELA DE ALAGOAS | R$ 6.000,00 |
+| 17 | AL | 270260 | FEIRA GRANDE | R$ 6.000,00 |
+| 18 | AL | 270270 | FELIZ DESERTO | R$ 6.000,00 |
+| 19 | AL | 270290 | GIRAU DO PONCIANO | R$ 6.000,00 |
+| 20 | AL | 270300 | IBATEGUARA | R$ 6.000,00 |
+| 21 | AL | 270310 | IGACI | R$ 6.000,00 |
+| 22 | AL | 270320 | IGREJA NOVA | R$ 6.000,00 |
+| 23 | AL | 270330 | INHAPI | R$ 6.000,00 |
+| 24 | AL | 270340 | JACARÉ DOS HOMENS | R$ 6.000,00 |
+| 25 | AL | 270370 | JARAMATAIA | R$ 6.000,00 |
+| 26 | AL | 270410 | LAGOA DA CANOA | R$ 6.000,00 |
+| 27 | AL | 270420 | LIMOEIRO DE ANADIA | R$ 6.000,00 |
+| 28 | AL | 270440 | MAJOR ISIDORO | R$ 6.000,00 |
+| 29 | AL | 270500 | MATA GRANDE | R$ 6.000,00 |
+| 30 | AL | 270530 | MINADOR DO NEGRÃO | R$ 6.000,00 |
+| 31 | AL | 270540 | MONTEIRÓPOLIS | R$ 6.000,00 |
+| 32 | AL | 270560 | NOVO LINO | R$ 6.000,00 |
+| 33 | AL | 270570 | OLHO DÁGUA DAS FLORES | R$ 6.000,00 |
+| 34 | AL | 270580 | OLHO DÁGUA DO CASADO | R$ 6.000,00 |
+| 35 | AL | 270600 | OLIVENÇA | R$ 6.000,00 |
+| 36 | AL | 270620 | PALESTINA | R$ 6.000,00 |
+| 37 | AL | 270630 | PALMEIRA DOS ÍNDIOS | R$ 6.000,00 |
+| 38 | AL | 270640 | PÃO DE AÇÚCAR | R$ 6.000,00 |
+| 39 | AL | 270650 | PASSO DE CAMARAGIBE | R$ 6.000,00 |
+| 40 | AL | 270680 | PIAÇABUÇU | R$ 6.000,00 |
+| 41 | AL | 270720 | POÇO DAS TRINCHEIRAS | R$ 6.000,00 |
+| 42 | AL | 270740 | PORTO DE PEDRAS | R$ 6.000,00 |
+| 43 | AL | 270750 | PORTO REAL DO COLÉGIO | R$ 6.000,00 |
+| 44 | AL | 270760 | QUEBRANGULO | R$ 6.000,00 |
+| 45 | AL | 270800 | SANTANA DO IPANEMA | R$ 6.000,00 |
+| 46 | AL | 270810 | SANTANA DO MUNDAÚ | R$ 6.000,00 |
+| 47 | AL | 270820 | SÃO BRÁS | R$ 6.000,00 |
+| 48 | AL | 270840 | SÃO JOSÉ DA TAPERA | R$ 6.000,00 |
+| 49 | AL | 270880 | SÃO SEBASTIÃO | R$ 6.000,00 |
+| 50 | AL | 270895 | SENADOR RUI PALMEIRA | R$ 6.000,00 |
+| 51 | AL | 270900 | TANQUE DARCA | R$ 6.000,00 |
+| 52 | AL | 270920 | TRAIPU | R$ 6.000,00 |
+| 53 | AL | 270940 | VIÇOSA | R$ 6.000,00 |
+| AL TOTAL | R$ 300.000,00 |  |  |  |
+| 54 | AM | 130040 | BARCELOS | R$ 6.000,00 |
+| 55 | AM | 130080 | BORBA | R$ 6.000,00 |
+| 56 | AM | 130140 | EIRUNEPÉ | R$ 6.000,00 |
+| 57 | AM | 130300 | NHAMUNDÁ | R$ 6.000,00 |
+| 58 | AM | 130380 | SÃO GABRIEL DA CACHOEIRA | R$ 6.000,00 |
+| AM TOTAL | R$ 30.000,00 |  |  |  |
+| 59 | AP | 160080 | VITÓRIA DO JARI | R$ 6.000,00 |
+| AP TOTAL | R$ 6.000,00 |  |  |  |
+| 60 | BA | 290010 | ABAÍRA | R$ 6.000,00 |
+| 61 | BA | 290020 | ABARÉ | R$ 6.000,00 |
+| 62 | BA | 290035 | ADUSTINA | R$ 6.000,00 |
+| 63 | BA | 290050 | ÉRICO CARDOSO | R$ 6.000,00 |
+| 64 | BA | 290100 | AMARGOSA | R$ 6.000,00 |
+| 65 | BA | 290115 | AMÉRICA DOURADA | R$ 6.000,00 |
+| 66 | BA | 290120 | ANAGÉ | R$ 6.000,00 |
+| 67 | BA | 290130 | ANDARAÍ | R$ 6.000,00 |
+| 68 | BA | 290135 | ANDORINHA | R$ 6.000,00 |
+| 69 | BA | 290140 | ANGICAL | R$ 6.000,00 |
+| 70 | BA | 290150 | ANGUERA | R$ 6.000,00 |
+| 71 | BA | 290170 | ANTÔNIO CARDOSO | R$ 6.000,00 |
+| 72 | BA | 290180 | ANTÔNIO GONÇALVES | R$ 6.000,00 |
+| 73 | BA | 290205 | ARAÇAS | R$ 6.000,00 |
+| 74 | BA | 290210 | ARACI | R$ 6.000,00 |
+| 75 | BA | 290260 | BAIXA GRANDE | R$ 6.000,00 |
+| 76 | BA | 290265 | BANZAÊ | R$ 6.000,00 |
+| 77 | BA | 290270 | BARRA | R$ 6.000,00 |
+| 78 | BA | 290280 | BARRA DA ESTIVA | R$ 6.000,00 |
+| 79 | BA | 290290 | BARRA DO CHOÇA | R$ 6.000,00 |
+| 80 | BA | 290300 | BARRA DO MENDES | R$ 6.000,00 |
+| 81 | BA | 290323 | BARRO ALTO | R$ 6.000,00 |
+| 82 | BA | 290350 | BELO CAMPO | R$ 6.000,00 |
+| 83 | BA | 290390 | BOM JESUS DA LAPA | R$ 6.000,00 |
+| 84 | BA | 290395 | BOM JESUS DA SERRA | R$ 6.000,00 |
+| 85 | BA | 290420 | BOTUPORÃ | R$ 6.000,00 |
+| 86 | BA | 290440 | BREJOLÂNDIA | R$ 6.000,00 |
+| 87 | BA | 290460 | BRUMADO | R$ 6.000,00 |
+| 88 | BA | 290485 | CABACEIRAS DO PARAGUAÇU | R$ 6.000,00 |
+| 89 | BA | 290500 | CACULÉ | R$ 6.000,00 |
+| 90 | BA | 290510 | CAÉM | R$ 6.000,00 |
+| 91 | BA | 290530 | CAFARNAUM | R$ 6.000,00 |
+| 92 | BA | 290550 | CALDEIRÃO GRANDE | R$ 6.000,00 |
+| 93 | BA | 290580 | CAMAMU | R$ 6.000,00 |
+| 94 | BA | 290670 | CÂNDIDO SALES | R$ 6.000,00 |
+| 95 | BA | 290685 | CAPELA DO ALTO ALEGRE | R$ 6.000,00 |
+| 96 | BA | 290687 | CAPIM GROSSO | R$ 6.000,00 |
+| 97 | BA | 290710 | CARINHANHA | R$ 6.000,00 |
+| 98 | BA | 290730 | CASTRO ALVES | R$ 6.000,00 |
+| 99 | BA | 290740 | CATOLÂNDIA | R$ 6.000,00 |
+| 100 | BA | 290860 | CONDE | R$ 6.000,00 |
 
-<table><tr></tr><tr><td><p>101</p></td><td><p>BA</p></td><td><p>290870</p></td><td><p>CONDEÚBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>102</p></td><td><p>BA</p></td><td><p>290900</p></td><td><p>CORDEIROS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>103</p></td><td><p>BA</p></td><td><p>290930</p></td><td><p>CORRENTINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>104</p></td><td><p>BA</p></td><td><p>290950</p></td><td><p>CRAVOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>105</p></td><td><p>BA</p></td><td><p>290960</p></td><td><p>CRISÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>106</p></td><td><p>BA</p></td><td><p>290970</p></td><td><p>CRISTÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>107</p></td><td><p>BA</p></td><td><p>290990</p></td><td><p>CURAÇÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>108</p></td><td><p>BA</p></td><td><p>291010</p></td><td><p>DOM BASÍLIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>109</p></td><td><p>BA</p></td><td><p>291030</p></td><td><p>ELÍSIO MEDRADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>110</p></td><td><p>BA</p></td><td><p>291040</p></td><td><p>ENCRUZILHADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>111</p></td><td><p>BA</p></td><td><p>291077</p></td><td><p>FEIRA DA MATA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>112</p></td><td><p>BA</p></td><td><p>291085</p></td><td><p>FILADÉLFIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>113</p></td><td><p>BA</p></td><td><p>291140</p></td><td><p>GLÓRIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>114</p></td><td><p>BA</p></td><td><p>291165</p></td><td><p>GUAJERU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>115</p></td><td><p>BA</p></td><td><p>291170</p></td><td><p>GUANAMBI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>116</p></td><td><p>BA</p></td><td><p>291200</p></td><td><p>IBIASSUCÊ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>117</p></td><td><p>BA</p></td><td><p>291220</p></td><td><p>IBICOARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>118</p></td><td><p>BA</p></td><td><p>291250</p></td><td><p>IBIPITANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>119</p></td><td><p>BA</p></td><td><p>291310</p></td><td><p>IBITITÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>120</p></td><td><p>BA</p></td><td><p>291340</p></td><td><p>IGAPORÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>121</p></td><td><p>BA</p></td><td><p>291345</p></td><td><p>IGRAPIÚNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>122</p></td><td><p>BA</p></td><td><p>291380</p></td><td><p>IPECAETÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>123</p></td><td><p>BA</p></td><td><p>291420</p></td><td><p>IRAJUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>124</p></td><td><p>BA</p></td><td><p>291440</p></td><td><p>IRAQUARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>125</p></td><td><p>BA</p></td><td><p>291500</p></td><td><p>ITAETÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>126</p></td><td><p>BA</p></td><td><p>291640</p></td><td><p>ITAPETINGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>127</p></td><td><p>BA</p></td><td><p>291650</p></td><td><p>ITAPICURU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>128</p></td><td><p>BA</p></td><td><p>291670</p></td><td><p>ITAQUARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>129</p></td><td><p>BA</p></td><td><p>291685</p></td><td><p>ITATIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>130</p></td><td><p>BA</p></td><td><p>291710</p></td><td><p>ITORORÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>131</p></td><td><p>BA</p></td><td><p>291733</p></td><td><p>IUIÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>132</p></td><td><p>BA</p></td><td><p>291735</p></td><td><p>JABORANDI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>133</p></td><td><p>BA</p></td><td><p>291740</p></td><td><p>JACARACI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>134</p></td><td><p>BA</p></td><td><p>291750</p></td><td><p>JACOBINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>135</p></td><td><p>BA</p></td><td><p>291780</p></td><td><p>JAGUARIPE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>136</p></td><td><p>BA</p></td><td><p>291820</p></td><td><p>JIQUIRIÇÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>137</p></td><td><p>BA</p></td><td><p>291830</p></td><td><p>JITAÚNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>138</p></td><td><p>BA</p></td><td><p>291835</p></td><td><p>JOÃO DOURADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>139</p></td><td><p>BA</p></td><td><p>291870</p></td><td><p>LAFAIETE COUTINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>140</p></td><td><p>BA</p></td><td><p>291875</p></td><td><p>LAGOA REAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>141</p></td><td><p>BA</p></td><td><p>291910</p></td><td><p>LAMARÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>142</p></td><td><p>BA</p></td><td><p>291940</p></td><td><p>LICÍNIO DE ALMEIDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>143</p></td><td><p>BA</p></td><td><p>291960</p></td><td><p>MACAJUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>144</p></td><td><p>BA</p></td><td><p>292010</p></td><td><p>MAIRI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>145</p></td><td><p>BA</p></td><td><p>292030</p></td><td><p>MALHADA DE PEDRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>146</p></td><td><p>BA</p></td><td><p>292050</p></td><td><p>MARACÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>147</p></td><td><p>BA</p></td><td><p>292105</p></td><td><p>MATINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>148</p></td><td><p>BA</p></td><td><p>292120</p></td><td><p>MIGUEL CALMON</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>149</p></td><td><p>BA</p></td><td><p>292140</p></td><td><p>MIRANGABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>150</p></td><td><p>BA</p></td><td><p>292145</p></td><td><p>MIRANTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>151</p></td><td><p>BA</p></td><td><p>292170</p></td><td><p>MORRO DO CHAPÉU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>152</p></td><td><p>BA</p></td><td><p>292180</p></td><td><p>MORTUGABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>153</p></td><td><p>BA</p></td><td><p>292205</p></td><td><p>MULUNGU DO MORRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>154</p></td><td><p>BA</p></td><td><p>292210</p></td><td><p>MUNDO NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>155</p></td><td><p>BA</p></td><td><p>292260</p></td><td><p>NILO PEÇANHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>156</p></td><td><p>BA</p></td><td><p>292265</p></td><td><p>NORDESTINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>157</p></td><td><p>BA</p></td><td><p>292273</p></td><td><p>NOVA FÁTIMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>158</p></td><td><p>BA</p></td><td><p>292280</p></td><td><p>NOVA ITARANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>159</p></td><td><p>BA</p></td><td><p>292340</p></td><td><p>PALMAS DE MONTE ALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>160</p></td><td><p>BA</p></td><td><p>292370</p></td><td><p>PARATINGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>161</p></td><td><p>BA</p></td><td><p>292390</p></td><td><p>PAU BRASIL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>162</p></td><td><p>BA</p></td><td><p>292405</p></td><td><p>PÉ DE SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>163</p></td><td><p>BA</p></td><td><p>292410</p></td><td><p>PEDRÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>164</p></td><td><p>BA</p></td><td><p>292440</p></td><td><p>PILÃO ARCADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>165</p></td><td><p>BA</p></td><td><p>292465</p></td><td><p>PINTADAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>166</p></td><td><p>BA</p></td><td><p>292470</p></td><td><p>PIRIPÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>167</p></td><td><p>BA</p></td><td><p>292480</p></td><td><p>PIRITIBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>168</p></td><td><p>BA</p></td><td><p>292500</p></td><td><p>PLANALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>169</p></td><td><p>BA</p></td><td><p>292510</p></td><td><p>POÇÕES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>170</p></td><td><p>BA</p></td><td><p>292525</p></td><td><p>PONTO NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>171</p></td><td><p>BA</p></td><td><p>292540</p></td><td><p>POTIRAGUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>172</p></td><td><p>BA</p></td><td><p>292570</p></td><td><p>PRESIDENTE JÂNIO QUADROS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>173</p></td><td><p>BA</p></td><td><p>292580</p></td><td><p>QUEIMADAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>174</p></td><td><p>BA</p></td><td><p>292590</p></td><td><p>QUIJINGUE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>175</p></td><td><p>BA</p></td><td><p>292593</p></td><td><p>QUIXABEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>176</p></td><td><p>BA</p></td><td><p>292600</p></td><td><p>REMANSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>177</p></td><td><p>BA</p></td><td><p>292620</p></td><td><p>RIACHÃO DAS NEVES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>178</p></td><td><p>BA</p></td><td><p>292665</p></td><td><p>RIBEIRÃO DO LARGO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>179</p></td><td><p>BA</p></td><td><p>292690</p></td><td><p>RIO DO PIRES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>180</p></td><td><p>BA</p></td><td><p>292700</p></td><td><p>RIO REAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>181</p></td><td><p>BA</p></td><td><p>292710</p></td><td><p>RODELAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>182</p></td><td><p>BA</p></td><td><p>292760</p></td><td><p>SANTA BRÍGIDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>183</p></td><td><p>BA</p></td><td><p>292850</p></td><td><p>SANTA TERESINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>184</p></td><td><p>BA</p></td><td><p>292890</p></td><td><p>SÃO DESIDÉRIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>185</p></td><td><p>BA</p></td><td><p>292895</p></td><td><p>SÃO DOMINGOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>186</p></td><td><p>BA</p></td><td><p>292905</p></td><td><p>SÃO FÉLIX DO CORIBE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>187</p></td><td><p>BA</p></td><td><p>292925</p></td><td><p>SÃO GABRIEL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>188</p></td><td><p>BA</p></td><td><p>292937</p></td><td><p>SÃO JOSÉ DO JACUÍPE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>189</p></td><td><p>BA</p></td><td><p>292980</p></td><td><p>SAÚDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>190</p></td><td><p>BA</p></td><td><p>293000</p></td><td><p>SEBASTIÃO LARANJEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>191</p></td><td><p>BA</p></td><td><p>293010</p></td><td><p>SENHOR DO BONFIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>192</p></td><td><p>BA</p></td><td><p>293030</p></td><td><p>SERRA DOURADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>193</p></td><td><p>BA</p></td><td><p>293060</p></td><td><p>SERROLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>194</p></td><td><p>BA</p></td><td><p>293077</p></td><td><p>SOBRADINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>195</p></td><td><p>BA</p></td><td><p>293080</p></td><td><p>SOUTO SOARES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>196</p></td><td><p>BA</p></td><td><p>293090</p></td><td><p>TABOCAS DO BREJO VELHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>197</p></td><td><p>BA</p></td><td><p>293110</p></td><td><p>TANQUINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>198</p></td><td><p>BA</p></td><td><p>293160</p></td><td><p>TEOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>199</p></td><td><p>BA</p></td><td><p>293180</p></td><td><p>TREMEDAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>200</p></td><td><p>BA</p></td><td><p>293200</p></td><td><p>UAUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>201</p></td><td><p>BA</p></td><td><p>293240</p></td><td><p>UIBAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>202</p></td><td><p>BA</p></td><td><p>293310</p></td><td><p>VÁRZEA DO POÇO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>203</p></td><td><p>BA</p></td><td><p>293315</p></td><td><p>VÁRZEA NOVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>204</p></td><td><p>BA</p></td><td><p>293317</p></td><td><p>VARZEDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>205</p></td><td><p>BA</p></td><td><p>293345</p></td><td><p>WANDERLEY</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>BA TOTAL</p></td><td><p>R$ 876.000,00</p></td></tr><tr><td><p>206</p></td><td><p>CE</p></td><td><p>230015</p></td><td><p>ACARAPE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>207</p></td><td><p>CE</p></td><td><p>230020</p></td><td><p>ACARAÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>208</p></td><td><p>CE</p></td><td><p>230050</p></td><td><p>ALCÂNTARAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>209</p></td><td><p>CE</p></td><td><p>230060</p></td><td><p>ALTANEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>210</p></td><td><p>CE</p></td><td><p>230070</p></td><td><p>ALTO SANTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>211</p></td><td><p>CE</p></td><td><p>230075</p></td><td><p>AMONTADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>212</p></td><td><p>CE</p></td><td><p>230080</p></td><td><p>ANTONINA DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>213</p></td><td><p>CE</p></td><td><p>230090</p></td><td><p>APUIARÉS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>214</p></td><td><p>CE</p></td><td><p>230110</p></td><td><p>ARACATI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>215</p></td><td><p>CE</p></td><td><p>230120</p></td><td><p>ARACOIABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>216</p></td><td><p>CE</p></td><td><p>230125</p></td><td><p>ARARENDÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>217</p></td><td><p>CE</p></td><td><p>230130</p></td><td><p>ARARIPE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>218</p></td><td><p>CE</p></td><td><p>230140</p></td><td><p>ARATUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>219</p></td><td><p>CE</p></td><td><p>230160</p></td><td><p>ASSARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>220</p></td><td><p>CE</p></td><td><p>230170</p></td><td><p>AURORA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>221</p></td><td><p>CE</p></td><td><p>230185</p></td><td><p>BANABUIÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>222</p></td><td><p>CE</p></td><td><p>230190</p></td><td><p>BARBALHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>223</p></td><td><p>CE</p></td><td><p>230195</p></td><td><p>BARREIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>224</p></td><td><p>CE</p></td><td><p>230200</p></td><td><p>BARRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>225</p></td><td><p>CE</p></td><td><p>230205</p></td><td><p>BARROQUINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>226</p></td><td><p>CE</p></td><td><p>230210</p></td><td><p>BATURITÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>227</p></td><td><p>CE</p></td><td><p>230230</p></td><td><p>BELA CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>228</p></td><td><p>CE</p></td><td><p>230240</p></td><td><p>BOA VIAGEM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>229</p></td><td><p>CE</p></td><td><p>230250</p></td><td><p>BREJO SANTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>230</p></td><td><p>CE</p></td><td><p>230260</p></td><td><p>CAMOCIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>231</p></td><td><p>CE</p></td><td><p>230270</p></td><td><p>CAMPOS SALES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>232</p></td><td><p>CE</p></td><td><p>230290</p></td><td><p>CAPISTRANO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>233</p></td><td><p>CE</p></td><td><p>230300</p></td><td><p>CARIDADE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>234</p></td><td><p>CE</p></td><td><p>230310</p></td><td><p>CARIRÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>235</p></td><td><p>CE</p></td><td><p>230320</p></td><td><p>CARIRIAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>236</p></td><td><p>CE</p></td><td><p>230340</p></td><td><p>CARNAUBAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>237</p></td><td><p>CE</p></td><td><p>230360</p></td><td><p>CATARINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>238</p></td><td><p>CE</p></td><td><p>230365</p></td><td><p>CATUNDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>239</p></td><td><p>CE</p></td><td><p>230380</p></td><td><p>CEDRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>240</p></td><td><p>CE</p></td><td><p>230390</p></td><td><p>CHAVAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>241</p></td><td><p>CE</p></td><td><p>230393</p></td><td><p>CHORÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>242</p></td><td><p>CE</p></td><td><p>230395</p></td><td><p>CHOROZINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>243</p></td><td><p>CE</p></td><td><p>230400</p></td><td><p>COREAÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>244</p></td><td><p>CE</p></td><td><p>230410</p></td><td><p>CRATEÚS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>245</p></td><td><p>CE</p></td><td><p>230423</p></td><td><p>CROATÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>246</p></td><td><p>CE</p></td><td><p>230425</p></td><td><p>CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>247</p></td><td><p>CE</p></td><td><p>230426</p></td><td><p>DEPUTADO IRAPUAN PINHEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>248</p></td><td><p>CE</p></td><td><p>230427</p></td><td><p>ERERÊ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>249</p></td><td><p>CE</p></td><td><p>230430</p></td><td><p>FARIAS BRITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>250</p></td><td><p>CE</p></td><td><p>230435</p></td><td><p>FORQUILHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>251</p></td><td><p>CE</p></td><td><p>230450</p></td><td><p>FRECHEIRINHA</p></td><td><p>R$ 6.000,00</p></td></tr></table>
+| 101 | BA | 290870 | CONDEÚBA | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 102 | BA | 290900 | CORDEIROS | R$ 6.000,00 |
+| 103 | BA | 290930 | CORRENTINA | R$ 6.000,00 |
+| 104 | BA | 290950 | CRAVOLÂNDIA | R$ 6.000,00 |
+| 105 | BA | 290960 | CRISÓPOLIS | R$ 6.000,00 |
+| 106 | BA | 290970 | CRISTÓPOLIS | R$ 6.000,00 |
+| 107 | BA | 290990 | CURAÇÁ | R$ 6.000,00 |
+| 108 | BA | 291010 | DOM BASÍLIO | R$ 6.000,00 |
+| 109 | BA | 291030 | ELÍSIO MEDRADO | R$ 6.000,00 |
+| 110 | BA | 291040 | ENCRUZILHADA | R$ 6.000,00 |
+| 111 | BA | 291077 | FEIRA DA MATA | R$ 6.000,00 |
+| 112 | BA | 291085 | FILADÉLFIA | R$ 6.000,00 |
+| 113 | BA | 291140 | GLÓRIA | R$ 6.000,00 |
+| 114 | BA | 291165 | GUAJERU | R$ 6.000,00 |
+| 115 | BA | 291170 | GUANAMBI | R$ 6.000,00 |
+| 116 | BA | 291200 | IBIASSUCÊ | R$ 6.000,00 |
+| 117 | BA | 291220 | IBICOARA | R$ 6.000,00 |
+| 118 | BA | 291250 | IBIPITANGA | R$ 6.000,00 |
+| 119 | BA | 291310 | IBITITÁ | R$ 6.000,00 |
+| 120 | BA | 291340 | IGAPORÃ | R$ 6.000,00 |
+| 121 | BA | 291345 | IGRAPIÚNA | R$ 6.000,00 |
+| 122 | BA | 291380 | IPECAETÁ | R$ 6.000,00 |
+| 123 | BA | 291420 | IRAJUBA | R$ 6.000,00 |
+| 124 | BA | 291440 | IRAQUARA | R$ 6.000,00 |
+| 125 | BA | 291500 | ITAETÉ | R$ 6.000,00 |
+| 126 | BA | 291640 | ITAPETINGA | R$ 6.000,00 |
+| 127 | BA | 291650 | ITAPICURU | R$ 6.000,00 |
+| 128 | BA | 291670 | ITAQUARA | R$ 6.000,00 |
+| 129 | BA | 291685 | ITATIM | R$ 6.000,00 |
+| 130 | BA | 291710 | ITORORÓ | R$ 6.000,00 |
+| 131 | BA | 291733 | IUIÚ | R$ 6.000,00 |
+| 132 | BA | 291735 | JABORANDI | R$ 6.000,00 |
+| 133 | BA | 291740 | JACARACI | R$ 6.000,00 |
+| 134 | BA | 291750 | JACOBINA | R$ 6.000,00 |
+| 135 | BA | 291780 | JAGUARIPE | R$ 6.000,00 |
+| 136 | BA | 291820 | JIQUIRIÇÁ | R$ 6.000,00 |
+| 137 | BA | 291830 | JITAÚNA | R$ 6.000,00 |
+| 138 | BA | 291835 | JOÃO DOURADO | R$ 6.000,00 |
+| 139 | BA | 291870 | LAFAIETE COUTINHO | R$ 6.000,00 |
+| 140 | BA | 291875 | LAGOA REAL | R$ 6.000,00 |
+| 141 | BA | 291910 | LAMARÃO | R$ 6.000,00 |
+| 142 | BA | 291940 | LICÍNIO DE ALMEIDA | R$ 6.000,00 |
+| 143 | BA | 291960 | MACAJUBA | R$ 6.000,00 |
+| 144 | BA | 292010 | MAIRI | R$ 6.000,00 |
+| 145 | BA | 292030 | MALHADA DE PEDRAS | R$ 6.000,00 |
+| 146 | BA | 292050 | MARACÁS | R$ 6.000,00 |
+| 147 | BA | 292105 | MATINA | R$ 6.000,00 |
+| 148 | BA | 292120 | MIGUEL CALMON | R$ 6.000,00 |
+| 149 | BA | 292140 | MIRANGABA | R$ 6.000,00 |
+| 150 | BA | 292145 | MIRANTE | R$ 6.000,00 |
+| 151 | BA | 292170 | MORRO DO CHAPÉU | R$ 6.000,00 |
+| 152 | BA | 292180 | MORTUGABA | R$ 6.000,00 |
+| 153 | BA | 292205 | MULUNGU DO MORRO | R$ 6.000,00 |
+| 154 | BA | 292210 | MUNDO NOVO | R$ 6.000,00 |
+| 155 | BA | 292260 | NILO PEÇANHA | R$ 6.000,00 |
+| 156 | BA | 292265 | NORDESTINA | R$ 6.000,00 |
+| 157 | BA | 292273 | NOVA FÁTIMA | R$ 6.000,00 |
+| 158 | BA | 292280 | NOVA ITARANA | R$ 6.000,00 |
+| 159 | BA | 292340 | PALMAS DE MONTE ALTO | R$ 6.000,00 |
+| 160 | BA | 292370 | PARATINGA | R$ 6.000,00 |
+| 161 | BA | 292390 | PAU BRASIL | R$ 6.000,00 |
+| 162 | BA | 292405 | PÉ DE SERRA | R$ 6.000,00 |
+| 163 | BA | 292410 | PEDRÃO | R$ 6.000,00 |
+| 164 | BA | 292440 | PILÃO ARCADO | R$ 6.000,00 |
+| 165 | BA | 292465 | PINTADAS | R$ 6.000,00 |
+| 166 | BA | 292470 | PIRIPÁ | R$ 6.000,00 |
+| 167 | BA | 292480 | PIRITIBA | R$ 6.000,00 |
+| 168 | BA | 292500 | PLANALTO | R$ 6.000,00 |
+| 169 | BA | 292510 | POÇÕES | R$ 6.000,00 |
+| 170 | BA | 292525 | PONTO NOVO | R$ 6.000,00 |
+| 171 | BA | 292540 | POTIRAGUÁ | R$ 6.000,00 |
+| 172 | BA | 292570 | PRESIDENTE JÂNIO QUADROS | R$ 6.000,00 |
+| 173 | BA | 292580 | QUEIMADAS | R$ 6.000,00 |
+| 174 | BA | 292590 | QUIJINGUE | R$ 6.000,00 |
+| 175 | BA | 292593 | QUIXABEIRA | R$ 6.000,00 |
+| 176 | BA | 292600 | REMANSO | R$ 6.000,00 |
+| 177 | BA | 292620 | RIACHÃO DAS NEVES | R$ 6.000,00 |
+| 178 | BA | 292665 | RIBEIRÃO DO LARGO | R$ 6.000,00 |
+| 179 | BA | 292690 | RIO DO PIRES | R$ 6.000,00 |
+| 180 | BA | 292700 | RIO REAL | R$ 6.000,00 |
+| 181 | BA | 292710 | RODELAS | R$ 6.000,00 |
+| 182 | BA | 292760 | SANTA BRÍGIDA | R$ 6.000,00 |
+| 183 | BA | 292850 | SANTA TERESINHA | R$ 6.000,00 |
+| 184 | BA | 292890 | SÃO DESIDÉRIO | R$ 6.000,00 |
+| 185 | BA | 292895 | SÃO DOMINGOS | R$ 6.000,00 |
+| 186 | BA | 292905 | SÃO FÉLIX DO CORIBE | R$ 6.000,00 |
+| 187 | BA | 292925 | SÃO GABRIEL | R$ 6.000,00 |
+| 188 | BA | 292937 | SÃO JOSÉ DO JACUÍPE | R$ 6.000,00 |
+| 189 | BA | 292980 | SAÚDE | R$ 6.000,00 |
+| 190 | BA | 293000 | SEBASTIÃO LARANJEIRAS | R$ 6.000,00 |
+| 191 | BA | 293010 | SENHOR DO BONFIM | R$ 6.000,00 |
+| 192 | BA | 293030 | SERRA DOURADA | R$ 6.000,00 |
+| 193 | BA | 293060 | SERROLÂNDIA | R$ 6.000,00 |
+| 194 | BA | 293077 | SOBRADINHO | R$ 6.000,00 |
+| 195 | BA | 293080 | SOUTO SOARES | R$ 6.000,00 |
+| 196 | BA | 293090 | TABOCAS DO BREJO VELHO | R$ 6.000,00 |
+| 197 | BA | 293110 | TANQUINHO | R$ 6.000,00 |
+| 198 | BA | 293160 | TEOLÂNDIA | R$ 6.000,00 |
+| 199 | BA | 293180 | TREMEDAL | R$ 6.000,00 |
+| 200 | BA | 293200 | UAUÁ | R$ 6.000,00 |
+| 201 | BA | 293240 | UIBAÍ | R$ 6.000,00 |
+| 202 | BA | 293310 | VÁRZEA DO POÇO | R$ 6.000,00 |
+| 203 | BA | 293315 | VÁRZEA NOVA | R$ 6.000,00 |
+| 204 | BA | 293317 | VARZEDO | R$ 6.000,00 |
+| 205 | BA | 293345 | WANDERLEY | R$ 6.000,00 |
+| BA TOTAL | R$ 876.000,00 |  |  |  |
+| 206 | CE | 230015 | ACARAPE | R$ 6.000,00 |
+| 207 | CE | 230020 | ACARAÚ | R$ 6.000,00 |
+| 208 | CE | 230050 | ALCÂNTARAS | R$ 6.000,00 |
+| 209 | CE | 230060 | ALTANEIRA | R$ 6.000,00 |
+| 210 | CE | 230070 | ALTO SANTO | R$ 6.000,00 |
+| 211 | CE | 230075 | AMONTADA | R$ 6.000,00 |
+| 212 | CE | 230080 | ANTONINA DO NORTE | R$ 6.000,00 |
+| 213 | CE | 230090 | APUIARÉS | R$ 6.000,00 |
+| 214 | CE | 230110 | ARACATI | R$ 6.000,00 |
+| 215 | CE | 230120 | ARACOIABA | R$ 6.000,00 |
+| 216 | CE | 230125 | ARARENDÁ | R$ 6.000,00 |
+| 217 | CE | 230130 | ARARIPE | R$ 6.000,00 |
+| 218 | CE | 230140 | ARATUBA | R$ 6.000,00 |
+| 219 | CE | 230160 | ASSARÉ | R$ 6.000,00 |
+| 220 | CE | 230170 | AURORA | R$ 6.000,00 |
+| 221 | CE | 230185 | BANABUIÚ | R$ 6.000,00 |
+| 222 | CE | 230190 | BARBALHA | R$ 6.000,00 |
+| 223 | CE | 230195 | BARREIRA | R$ 6.000,00 |
+| 224 | CE | 230200 | BARRO | R$ 6.000,00 |
+| 225 | CE | 230205 | BARROQUINHA | R$ 6.000,00 |
+| 226 | CE | 230210 | BATURITÉ | R$ 6.000,00 |
+| 227 | CE | 230230 | BELA CRUZ | R$ 6.000,00 |
+| 228 | CE | 230240 | BOA VIAGEM | R$ 6.000,00 |
+| 229 | CE | 230250 | BREJO SANTO | R$ 6.000,00 |
+| 230 | CE | 230260 | CAMOCIM | R$ 6.000,00 |
+| 231 | CE | 230270 | CAMPOS SALES | R$ 6.000,00 |
+| 232 | CE | 230290 | CAPISTRANO | R$ 6.000,00 |
+| 233 | CE | 230300 | CARIDADE | R$ 6.000,00 |
+| 234 | CE | 230310 | CARIRÉ | R$ 6.000,00 |
+| 235 | CE | 230320 | CARIRIAÇU | R$ 6.000,00 |
+| 236 | CE | 230340 | CARNAUBAL | R$ 6.000,00 |
+| 237 | CE | 230360 | CATARINA | R$ 6.000,00 |
+| 238 | CE | 230365 | CATUNDA | R$ 6.000,00 |
+| 239 | CE | 230380 | CEDRO | R$ 6.000,00 |
+| 240 | CE | 230390 | CHAVAL | R$ 6.000,00 |
+| 241 | CE | 230393 | CHORÓ | R$ 6.000,00 |
+| 242 | CE | 230395 | CHOROZINHO | R$ 6.000,00 |
+| 243 | CE | 230400 | COREAÚ | R$ 6.000,00 |
+| 244 | CE | 230410 | CRATEÚS | R$ 6.000,00 |
+| 245 | CE | 230423 | CROATÁ | R$ 6.000,00 |
+| 246 | CE | 230425 | CRUZ | R$ 6.000,00 |
+| 247 | CE | 230426 | DEPUTADO IRAPUAN PINHEIRO | R$ 6.000,00 |
+| 248 | CE | 230427 | ERERÊ | R$ 6.000,00 |
+| 249 | CE | 230430 | FARIAS BRITO | R$ 6.000,00 |
+| 250 | CE | 230435 | FORQUILHA | R$ 6.000,00 |
+| 251 | CE | 230450 | FRECHEIRINHA | R$ 6.000,00 |
 
-<table><tr></tr><tr><td><p>252</p></td><td><p>CE</p></td><td><p>230460</p></td><td><p>GENERAL SAMPAIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>253</p></td><td><p>CE</p></td><td><p>230465</p></td><td><p>GRAÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>254</p></td><td><p>CE</p></td><td><p>230470</p></td><td><p>GRANJA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>255</p></td><td><p>CE</p></td><td><p>230480</p></td><td><p>GRANJEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>256</p></td><td><p>CE</p></td><td><p>230490</p></td><td><p>GROAÍRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>257</p></td><td><p>CE</p></td><td><p>230510</p></td><td><p>GUARAMIRANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>258</p></td><td><p>CE</p></td><td><p>230520</p></td><td><p>HIDROLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>259</p></td><td><p>CE</p></td><td><p>230530</p></td><td><p>IBIAPINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>260</p></td><td><p>CE</p></td><td><p>230533</p></td><td><p>IBICUITINGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>261</p></td><td><p>CE</p></td><td><p>230535</p></td><td><p>ICAPUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>262</p></td><td><p>CE</p></td><td><p>230540</p></td><td><p>ICÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>263</p></td><td><p>CE</p></td><td><p>230560</p></td><td><p>INDEPENDÊNCIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>264</p></td><td><p>CE</p></td><td><p>230565</p></td><td><p>IPAPORANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>265</p></td><td><p>CE</p></td><td><p>230570</p></td><td><p>IPAUMIRIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>266</p></td><td><p>CE</p></td><td><p>230580</p></td><td><p>IPU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>267</p></td><td><p>CE</p></td><td><p>230590</p></td><td><p>IPUEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>268</p></td><td><p>CE</p></td><td><p>230600</p></td><td><p>IRACEMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>269</p></td><td><p>CE</p></td><td><p>230610</p></td><td><p>IRAUÇUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>270</p></td><td><p>CE</p></td><td><p>230620</p></td><td><p>ITAIÇABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>271</p></td><td><p>CE</p></td><td><p>230630</p></td><td><p>ITAPAJÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>272</p></td><td><p>CE</p></td><td><p>230650</p></td><td><p>ITAPIÚNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>273</p></td><td><p>CE</p></td><td><p>230655</p></td><td><p>ITAREMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>274</p></td><td><p>CE</p></td><td><p>230660</p></td><td><p>ITATIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>275</p></td><td><p>CE</p></td><td><p>230670</p></td><td><p>JAGUARETAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>276</p></td><td><p>CE</p></td><td><p>230680</p></td><td><p>JAGUARIBARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>277</p></td><td><p>CE</p></td><td><p>230690</p></td><td><p>JAGUARIBE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>278</p></td><td><p>CE</p></td><td><p>230700</p></td><td><p>JAGUARUANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>279</p></td><td><p>CE</p></td><td><p>230710</p></td><td><p>JARDIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>280</p></td><td><p>CE</p></td><td><p>230740</p></td><td><p>JUCÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>281</p></td><td><p>CE</p></td><td><p>230750</p></td><td><p>LAVRAS DA MANGABEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>282</p></td><td><p>CE</p></td><td><p>230760</p></td><td><p>LIMOEIRO DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>283</p></td><td><p>CE</p></td><td><p>230763</p></td><td><p>MADALENA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>284</p></td><td><p>CE</p></td><td><p>230790</p></td><td><p>MARTINÓPOLE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>285</p></td><td><p>CE</p></td><td><p>230800</p></td><td><p>MASSAPÊ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>286</p></td><td><p>CE</p></td><td><p>230810</p></td><td><p>MAURITI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>287</p></td><td><p>CE</p></td><td><p>230820</p></td><td><p>MERUOCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>288</p></td><td><p>CE</p></td><td><p>230835</p></td><td><p>MILHÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>289</p></td><td><p>CE</p></td><td><p>230837</p></td><td><p>MIRAÍMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>290</p></td><td><p>CE</p></td><td><p>230840</p></td><td><p>MISSÃO VELHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>291</p></td><td><p>CE</p></td><td><p>230850</p></td><td><p>MOMBAÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>292</p></td><td><p>CE</p></td><td><p>230860</p></td><td><p>MONSENHOR TABOSA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>293</p></td><td><p>CE</p></td><td><p>230870</p></td><td><p>MORADA NOVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>294</p></td><td><p>CE</p></td><td><p>230880</p></td><td><p>MORAÚJO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>295</p></td><td><p>CE</p></td><td><p>230890</p></td><td><p>MORRINHOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>296</p></td><td><p>CE</p></td><td><p>230900</p></td><td><p>MUCAMBO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>297</p></td><td><p>CE</p></td><td><p>230910</p></td><td><p>MULUNGU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>298</p></td><td><p>CE</p></td><td><p>230920</p></td><td><p>NOVA OLINDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>299</p></td><td><p>CE</p></td><td><p>230930</p></td><td><p>NOVA RUSSAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>300</p></td><td><p>CE</p></td><td><p>230940</p></td><td><p>NOVO ORIENTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>301</p></td><td><p>CE</p></td><td><p>230945</p></td><td><p>OCARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>302</p></td><td><p>CE</p></td><td><p>230950</p></td><td><p>ORÓS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>303</p></td><td><p>CE</p></td><td><p>230960</p></td><td><p>PACAJUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>304</p></td><td><p>CE</p></td><td><p>230980</p></td><td><p>PACOTI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>305</p></td><td><p>CE</p></td><td><p>230990</p></td><td><p>PACUJÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>306</p></td><td><p>CE</p></td><td><p>231010</p></td><td><p>PALMÁCIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>307</p></td><td><p>CE</p></td><td><p>231050</p></td><td><p>PEDRA BRANCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>308</p></td><td><p>CE</p></td><td><p>231070</p></td><td><p>PENTECOSTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>309</p></td><td><p>CE</p></td><td><p>231080</p></td><td><p>PEREIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>310</p></td><td><p>CE</p></td><td><p>231090</p></td><td><p>PIQUET CARNEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>311</p></td><td><p>CE</p></td><td><p>231100</p></td><td><p>PORANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>312</p></td><td><p>CE</p></td><td><p>231120</p></td><td><p>POTENGI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>313</p></td><td><p>CE</p></td><td><p>231126</p></td><td><p>QUITERIANÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>314</p></td><td><p>CE</p></td><td><p>231130</p></td><td><p>QUIXADÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>315</p></td><td><p>CE</p></td><td><p>231135</p></td><td><p>QUIXELÔ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>316</p></td><td><p>CE</p></td><td><p>231140</p></td><td><p>QUIXERAMOBIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>317</p></td><td><p>CE</p></td><td><p>231150</p></td><td><p>QUIXERÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>318</p></td><td><p>CE</p></td><td><p>231160</p></td><td><p>REDENÇÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>319</p></td><td><p>CE</p></td><td><p>231170</p></td><td><p>RERIUTABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>320</p></td><td><p>CE</p></td><td><p>231180</p></td><td><p>RUSSAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>321</p></td><td><p>CE</p></td><td><p>231195</p></td><td><p>SALITRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>322</p></td><td><p>CE</p></td><td><p>231200</p></td><td><p>SANTANA DO ACARAÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>323</p></td><td><p>CE</p></td><td><p>231210</p></td><td><p>SANTANA DO CARIRI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>324</p></td><td><p>CE</p></td><td><p>231220</p></td><td><p>SANTA QUITÉRIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>325</p></td><td><p>CE</p></td><td><p>231230</p></td><td><p>SÃO BENEDITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>326</p></td><td><p>CE</p></td><td><p>231250</p></td><td><p>SÃO JOÃO DO JAGUARIBE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>327</p></td><td><p>CE</p></td><td><p>231270</p></td><td><p>SENADOR POMPEU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>328</p></td><td><p>CE</p></td><td><p>231280</p></td><td><p>SENADOR SÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>329</p></td><td><p>CE</p></td><td><p>231300</p></td><td><p>SOLONÓPOLE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>330</p></td><td><p>CE</p></td><td><p>231310</p></td><td><p>TABULEIRO DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>331</p></td><td><p>CE</p></td><td><p>231320</p></td><td><p>TAMBORIL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>332</p></td><td><p>CE</p></td><td><p>231325</p></td><td><p>TARRAFAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>333</p></td><td><p>CE</p></td><td><p>231330</p></td><td><p>TAUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>334</p></td><td><p>CE</p></td><td><p>231335</p></td><td><p>TEJUÇUOCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>335</p></td><td><p>CE</p></td><td><p>231340</p></td><td><p>TIANGUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>336</p></td><td><p>CE</p></td><td><p>231350</p></td><td><p>TRAIRI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>337</p></td><td><p>CE</p></td><td><p>231355</p></td><td><p>TURURU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>338</p></td><td><p>CE</p></td><td><p>231360</p></td><td><p>UBAJARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>339</p></td><td><p>CE</p></td><td><p>231375</p></td><td><p>UMIRIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>340</p></td><td><p>CE</p></td><td><p>231380</p></td><td><p>URUBURETAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>341</p></td><td><p>CE</p></td><td><p>231390</p></td><td><p>URUOCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>342</p></td><td><p>CE</p></td><td><p>231395</p></td><td><p>VARJOTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>343</p></td><td><p>CE</p></td><td><p>231400</p></td><td><p>VÁRZEA ALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>344</p></td><td><p>CE</p></td><td><p>231410</p></td><td><p>VIÇOSA DO CEARÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>CE TOTAL</p></td><td><p>R$ 834.000,00</p></td></tr><tr><td><p>345</p></td><td><p>ES</p></td><td><p>320010</p></td><td><p>AFONSO CLÁUDIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>346</p></td><td><p>ES</p></td><td><p>320035</p></td><td><p>ALTO RIO NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>347</p></td><td><p>ES</p></td><td><p>320050</p></td><td><p>APIACÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>348</p></td><td><p>ES</p></td><td><p>320160</p></td><td><p>CONCEIÇÃO DA BARRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>349</p></td><td><p>ES</p></td><td><p>320180</p></td><td><p>DIVINO DE SÃO LOURENÇO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>350</p></td><td><p>ES</p></td><td><p>320200</p></td><td><p>DORES DO RIO PRETO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>351</p></td><td><p>ES</p></td><td><p>320255</p></td><td><p>IBITIRAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>352</p></td><td><p>ES</p></td><td><p>320316</p></td><td><p>LARANJA DA TERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>353</p></td><td><p>ES</p></td><td><p>320370</p></td><td><p>MUNIZ FREIRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>354</p></td><td><p>ES</p></td><td><p>320430</p></td><td><p>PRESIDENTE KENNEDY</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>ES TOTAL</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>355</p></td><td><p>GO</p></td><td><p>520017</p></td><td><p>ÁGUA FRIA DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>356</p></td><td><p>GO</p></td><td><p>520080</p></td><td><p>ALVORADA DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>357</p></td><td><p>GO</p></td><td><p>520396</p></td><td><p>BURITINÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>358</p></td><td><p>GO</p></td><td><p>520455</p></td><td><p>CALDAZINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>359</p></td><td><p>GO</p></td><td><p>520490</p></td><td><p>CAMPOS BELOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>360</p></td><td><p>GO</p></td><td><p>520505</p></td><td><p>CASTELÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>361</p></td><td><p>GO</p></td><td><p>520530</p></td><td><p>CAVALCANTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>362</p></td><td><p>GO</p></td><td><p>520551</p></td><td><p>COCALZINHO DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>363</p></td><td><p>GO</p></td><td><p>520790</p></td><td><p>FLORES DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>364</p></td><td><p>GO</p></td><td><p>520840</p></td><td><p>GOIANÁPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>365</p></td><td><p>GO</p></td><td><p>520940</p></td><td><p>GUARANI DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>366</p></td><td><p>GO</p></td><td><p>520945</p></td><td><p>GUARINOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>367</p></td><td><p>GO</p></td><td><p>520990</p></td><td><p>IACIARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>368</p></td><td><p>GO</p></td><td><p>521305</p></td><td><p>MIMOSO DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>369</p></td><td><p>GO</p></td><td><p>521308</p></td><td><p>MINAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>370</p></td><td><p>GO</p></td><td><p>521377</p></td><td><p>MONTIVIDIU DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>371</p></td><td><p>GO</p></td><td><p>521405</p></td><td><p>MUNDO NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>372</p></td><td><p>GO</p></td><td><p>521460</p></td><td><p>NIQUELÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>373</p></td><td><p>GO</p></td><td><p>521525</p></td><td><p>NOVO PLANALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>374</p></td><td><p>GO</p></td><td><p>521540</p></td><td><p>OURO VERDE DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>375</p></td><td><p>GO</p></td><td><p>521830</p></td><td><p>POSSE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>376</p></td><td><p>GO</p></td><td><p>521970</p></td><td><p>SANTA TEREZINHA DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>377</p></td><td><p>GO</p></td><td><p>521980</p></td><td><p>SÃO DOMINGOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>378</p></td><td><p>GO</p></td><td><p>522000</p></td><td><p>SÃO JOÃO DALIANÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>379</p></td><td><p>GO</p></td><td><p>522108</p></td><td><p>TERESINA DE GOIÁS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>380</p></td><td><p>GO</p></td><td><p>522220</p></td><td><p>VILA BOA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>GO TOTAL</p></td><td><p>R$ 156.000,00</p></td></tr><tr><td><p>381</p></td><td><p>MA</p></td><td><p>210040</p></td><td><p>ALTAMIRA DO MARANHÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>382</p></td><td><p>MA</p></td><td><p>210047</p></td><td><p>ALTO ALEGRE DO PINDARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>383</p></td><td><p>MA</p></td><td><p>210060</p></td><td><p>AMARANTE DO MARANHÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>384</p></td><td><p>MA</p></td><td><p>210135</p></td><td><p>BACURITUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>385</p></td><td><p>MA</p></td><td><p>210315</p></td><td><p>CENTRO DO GUILHERME</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>386</p></td><td><p>MA</p></td><td><p>210409</p></td><td><p>FORMOSA DA SERRA NEGRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>387</p></td><td><p>MA</p></td><td><p>210420</p></td><td><p>FORTUNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>388</p></td><td><p>MA</p></td><td><p>210880</p></td><td><p>PIRAPEMAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>389</p></td><td><p>MA</p></td><td><p>211125</p></td><td><p>SÃO JOSÉ DOS BASÍLIOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>390</p></td><td><p>MA</p></td><td><p>211180</p></td><td><p>SÍTIO NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>MA TOTAL</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>391</p></td><td><p>MG</p></td><td><p>310060</p></td><td><p>ÁGUA BOA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>392</p></td><td><p>MG</p></td><td><p>310090</p></td><td><p>ÁGUAS FORMOSAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>393</p></td><td><p>MG</p></td><td><p>310100</p></td><td><p>ÁGUAS VERMELHAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>394</p></td><td><p>MG</p></td><td><p>310170</p></td><td><p>ALMENARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>395</p></td><td><p>MG</p></td><td><p>310210</p></td><td><p>ALTO RIO DOCE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>396</p></td><td><p>MG</p></td><td><p>310220</p></td><td><p>ALVARENGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>397</p></td><td><p>MG</p></td><td><p>310270</p></td><td><p>CACHOEIRA DE PAJEÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>398</p></td><td><p>MG</p></td><td><p>310285</p></td><td><p>ANGELÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>399</p></td><td><p>MG</p></td><td><p>310340</p></td><td><p>ARAÇUAÍ</p></td><td><p>R$ 6.000,00</p></td></tr></table>
+| 252 | CE | 230460 | GENERAL SAMPAIO | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 253 | CE | 230465 | GRAÇA | R$ 6.000,00 |
+| 254 | CE | 230470 | GRANJA | R$ 6.000,00 |
+| 255 | CE | 230480 | GRANJEIRO | R$ 6.000,00 |
+| 256 | CE | 230490 | GROAÍRAS | R$ 6.000,00 |
+| 257 | CE | 230510 | GUARAMIRANGA | R$ 6.000,00 |
+| 258 | CE | 230520 | HIDROLÂNDIA | R$ 6.000,00 |
+| 259 | CE | 230530 | IBIAPINA | R$ 6.000,00 |
+| 260 | CE | 230533 | IBICUITINGA | R$ 6.000,00 |
+| 261 | CE | 230535 | ICAPUÍ | R$ 6.000,00 |
+| 262 | CE | 230540 | ICÓ | R$ 6.000,00 |
+| 263 | CE | 230560 | INDEPENDÊNCIA | R$ 6.000,00 |
+| 264 | CE | 230565 | IPAPORANGA | R$ 6.000,00 |
+| 265 | CE | 230570 | IPAUMIRIM | R$ 6.000,00 |
+| 266 | CE | 230580 | IPU | R$ 6.000,00 |
+| 267 | CE | 230590 | IPUEIRAS | R$ 6.000,00 |
+| 268 | CE | 230600 | IRACEMA | R$ 6.000,00 |
+| 269 | CE | 230610 | IRAUÇUBA | R$ 6.000,00 |
+| 270 | CE | 230620 | ITAIÇABA | R$ 6.000,00 |
+| 271 | CE | 230630 | ITAPAJÉ | R$ 6.000,00 |
+| 272 | CE | 230650 | ITAPIÚNA | R$ 6.000,00 |
+| 273 | CE | 230655 | ITAREMA | R$ 6.000,00 |
+| 274 | CE | 230660 | ITATIRA | R$ 6.000,00 |
+| 275 | CE | 230670 | JAGUARETAMA | R$ 6.000,00 |
+| 276 | CE | 230680 | JAGUARIBARA | R$ 6.000,00 |
+| 277 | CE | 230690 | JAGUARIBE | R$ 6.000,00 |
+| 278 | CE | 230700 | JAGUARUANA | R$ 6.000,00 |
+| 279 | CE | 230710 | JARDIM | R$ 6.000,00 |
+| 280 | CE | 230740 | JUCÁS | R$ 6.000,00 |
+| 281 | CE | 230750 | LAVRAS DA MANGABEIRA | R$ 6.000,00 |
+| 282 | CE | 230760 | LIMOEIRO DO NORTE | R$ 6.000,00 |
+| 283 | CE | 230763 | MADALENA | R$ 6.000,00 |
+| 284 | CE | 230790 | MARTINÓPOLE | R$ 6.000,00 |
+| 285 | CE | 230800 | MASSAPÊ | R$ 6.000,00 |
+| 286 | CE | 230810 | MAURITI | R$ 6.000,00 |
+| 287 | CE | 230820 | MERUOCA | R$ 6.000,00 |
+| 288 | CE | 230835 | MILHÃ | R$ 6.000,00 |
+| 289 | CE | 230837 | MIRAÍMA | R$ 6.000,00 |
+| 290 | CE | 230840 | MISSÃO VELHA | R$ 6.000,00 |
+| 291 | CE | 230850 | MOMBAÇA | R$ 6.000,00 |
+| 292 | CE | 230860 | MONSENHOR TABOSA | R$ 6.000,00 |
+| 293 | CE | 230870 | MORADA NOVA | R$ 6.000,00 |
+| 294 | CE | 230880 | MORAÚJO | R$ 6.000,00 |
+| 295 | CE | 230890 | MORRINHOS | R$ 6.000,00 |
+| 296 | CE | 230900 | MUCAMBO | R$ 6.000,00 |
+| 297 | CE | 230910 | MULUNGU | R$ 6.000,00 |
+| 298 | CE | 230920 | NOVA OLINDA | R$ 6.000,00 |
+| 299 | CE | 230930 | NOVA RUSSAS | R$ 6.000,00 |
+| 300 | CE | 230940 | NOVO ORIENTE | R$ 6.000,00 |
+| 301 | CE | 230945 | OCARA | R$ 6.000,00 |
+| 302 | CE | 230950 | ORÓS | R$ 6.000,00 |
+| 303 | CE | 230960 | PACAJUS | R$ 6.000,00 |
+| 304 | CE | 230980 | PACOTI | R$ 6.000,00 |
+| 305 | CE | 230990 | PACUJÁ | R$ 6.000,00 |
+| 306 | CE | 231010 | PALMÁCIA | R$ 6.000,00 |
+| 307 | CE | 231050 | PEDRA BRANCA | R$ 6.000,00 |
+| 308 | CE | 231070 | PENTECOSTE | R$ 6.000,00 |
+| 309 | CE | 231080 | PEREIRO | R$ 6.000,00 |
+| 310 | CE | 231090 | PIQUET CARNEIRO | R$ 6.000,00 |
+| 311 | CE | 231100 | PORANGA | R$ 6.000,00 |
+| 312 | CE | 231120 | POTENGI | R$ 6.000,00 |
+| 313 | CE | 231126 | QUITERIANÓPOLIS | R$ 6.000,00 |
+| 314 | CE | 231130 | QUIXADÁ | R$ 6.000,00 |
+| 315 | CE | 231135 | QUIXELÔ | R$ 6.000,00 |
+| 316 | CE | 231140 | QUIXERAMOBIM | R$ 6.000,00 |
+| 317 | CE | 231150 | QUIXERÉ | R$ 6.000,00 |
+| 318 | CE | 231160 | REDENÇÃO | R$ 6.000,00 |
+| 319 | CE | 231170 | RERIUTABA | R$ 6.000,00 |
+| 320 | CE | 231180 | RUSSAS | R$ 6.000,00 |
+| 321 | CE | 231195 | SALITRE | R$ 6.000,00 |
+| 322 | CE | 231200 | SANTANA DO ACARAÚ | R$ 6.000,00 |
+| 323 | CE | 231210 | SANTANA DO CARIRI | R$ 6.000,00 |
+| 324 | CE | 231220 | SANTA QUITÉRIA | R$ 6.000,00 |
+| 325 | CE | 231230 | SÃO BENEDITO | R$ 6.000,00 |
+| 326 | CE | 231250 | SÃO JOÃO DO JAGUARIBE | R$ 6.000,00 |
+| 327 | CE | 231270 | SENADOR POMPEU | R$ 6.000,00 |
+| 328 | CE | 231280 | SENADOR SÁ | R$ 6.000,00 |
+| 329 | CE | 231300 | SOLONÓPOLE | R$ 6.000,00 |
+| 330 | CE | 231310 | TABULEIRO DO NORTE | R$ 6.000,00 |
+| 331 | CE | 231320 | TAMBORIL | R$ 6.000,00 |
+| 332 | CE | 231325 | TARRAFAS | R$ 6.000,00 |
+| 333 | CE | 231330 | TAUÁ | R$ 6.000,00 |
+| 334 | CE | 231335 | TEJUÇUOCA | R$ 6.000,00 |
+| 335 | CE | 231340 | TIANGUÁ | R$ 6.000,00 |
+| 336 | CE | 231350 | TRAIRI | R$ 6.000,00 |
+| 337 | CE | 231355 | TURURU | R$ 6.000,00 |
+| 338 | CE | 231360 | UBAJARA | R$ 6.000,00 |
+| 339 | CE | 231375 | UMIRIM | R$ 6.000,00 |
+| 340 | CE | 231380 | URUBURETAMA | R$ 6.000,00 |
+| 341 | CE | 231390 | URUOCA | R$ 6.000,00 |
+| 342 | CE | 231395 | VARJOTA | R$ 6.000,00 |
+| 343 | CE | 231400 | VÁRZEA ALEGRE | R$ 6.000,00 |
+| 344 | CE | 231410 | VIÇOSA DO CEARÁ | R$ 6.000,00 |
+| CE TOTAL | R$ 834.000,00 |  |  |  |
+| 345 | ES | 320010 | AFONSO CLÁUDIO | R$ 6.000,00 |
+| 346 | ES | 320035 | ALTO RIO NOVO | R$ 6.000,00 |
+| 347 | ES | 320050 | APIACÁ | R$ 6.000,00 |
+| 348 | ES | 320160 | CONCEIÇÃO DA BARRA | R$ 6.000,00 |
+| 349 | ES | 320180 | DIVINO DE SÃO LOURENÇO | R$ 6.000,00 |
+| 350 | ES | 320200 | DORES DO RIO PRETO | R$ 6.000,00 |
+| 351 | ES | 320255 | IBITIRAMA | R$ 6.000,00 |
+| 352 | ES | 320316 | LARANJA DA TERRA | R$ 6.000,00 |
+| 353 | ES | 320370 | MUNIZ FREIRE | R$ 6.000,00 |
+| 354 | ES | 320430 | PRESIDENTE KENNEDY | R$ 6.000,00 |
+| ES TOTAL | R$ 60.000,00 |  |  |  |
+| 355 | GO | 520017 | ÁGUA FRIA DE GOIÁS | R$ 6.000,00 |
+| 356 | GO | 520080 | ALVORADA DO NORTE | R$ 6.000,00 |
+| 357 | GO | 520396 | BURITINÓPOLIS | R$ 6.000,00 |
+| 358 | GO | 520455 | CALDAZINHA | R$ 6.000,00 |
+| 359 | GO | 520490 | CAMPOS BELOS | R$ 6.000,00 |
+| 360 | GO | 520505 | CASTELÂNDIA | R$ 6.000,00 |
+| 361 | GO | 520530 | CAVALCANTE | R$ 6.000,00 |
+| 362 | GO | 520551 | COCALZINHO DE GOIÁS | R$ 6.000,00 |
+| 363 | GO | 520790 | FLORES DE GOIÁS | R$ 6.000,00 |
+| 364 | GO | 520840 | GOIANÁPOLIS | R$ 6.000,00 |
+| 365 | GO | 520940 | GUARANI DE GOIÁS | R$ 6.000,00 |
+| 366 | GO | 520945 | GUARINOS | R$ 6.000,00 |
+| 367 | GO | 520990 | IACIARA | R$ 6.000,00 |
+| 368 | GO | 521305 | MIMOSO DE GOIÁS | R$ 6.000,00 |
+| 369 | GO | 521308 | MINAÇU | R$ 6.000,00 |
+| 370 | GO | 521377 | MONTIVIDIU DO NORTE | R$ 6.000,00 |
+| 371 | GO | 521405 | MUNDO NOVO | R$ 6.000,00 |
+| 372 | GO | 521460 | NIQUELÂNDIA | R$ 6.000,00 |
+| 373 | GO | 521525 | NOVO PLANALTO | R$ 6.000,00 |
+| 374 | GO | 521540 | OURO VERDE DE GOIÁS | R$ 6.000,00 |
+| 375 | GO | 521830 | POSSE | R$ 6.000,00 |
+| 376 | GO | 521970 | SANTA TEREZINHA DE GOIÁS | R$ 6.000,00 |
+| 377 | GO | 521980 | SÃO DOMINGOS | R$ 6.000,00 |
+| 378 | GO | 522000 | SÃO JOÃO DALIANÇA | R$ 6.000,00 |
+| 379 | GO | 522108 | TERESINA DE GOIÁS | R$ 6.000,00 |
+| 380 | GO | 522220 | VILA BOA | R$ 6.000,00 |
+| GO TOTAL | R$ 156.000,00 |  |  |  |
+| 381 | MA | 210040 | ALTAMIRA DO MARANHÃO | R$ 6.000,00 |
+| 382 | MA | 210047 | ALTO ALEGRE DO PINDARÉ | R$ 6.000,00 |
+| 383 | MA | 210060 | AMARANTE DO MARANHÃO | R$ 6.000,00 |
+| 384 | MA | 210135 | BACURITUBA | R$ 6.000,00 |
+| 385 | MA | 210315 | CENTRO DO GUILHERME | R$ 6.000,00 |
+| 386 | MA | 210409 | FORMOSA DA SERRA NEGRA | R$ 6.000,00 |
+| 387 | MA | 210420 | FORTUNA | R$ 6.000,00 |
+| 388 | MA | 210880 | PIRAPEMAS | R$ 6.000,00 |
+| 389 | MA | 211125 | SÃO JOSÉ DOS BASÍLIOS | R$ 6.000,00 |
+| 390 | MA | 211180 | SÍTIO NOVO | R$ 6.000,00 |
+| MA TOTAL | R$ 60.000,00 |  |  |  |
+| 391 | MG | 310060 | ÁGUA BOA | R$ 6.000,00 |
+| 392 | MG | 310090 | ÁGUAS FORMOSAS | R$ 6.000,00 |
+| 393 | MG | 310100 | ÁGUAS VERMELHAS | R$ 6.000,00 |
+| 394 | MG | 310170 | ALMENARA | R$ 6.000,00 |
+| 395 | MG | 310210 | ALTO RIO DOCE | R$ 6.000,00 |
+| 396 | MG | 310220 | ALVARENGA | R$ 6.000,00 |
+| 397 | MG | 310270 | CACHOEIRA DE PAJEÚ | R$ 6.000,00 |
+| 398 | MG | 310285 | ANGELÂNDIA | R$ 6.000,00 |
+| 399 | MG | 310340 | ARAÇUAÍ | R$ 6.000,00 |
 
-<table><tr></tr><tr><td><p>400</p></td><td><p>MG</p></td><td><p>310450</p></td><td><p>ARINOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>401</p></td><td><p>MG</p></td><td><p>310650</p></td><td><p>BERILO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>402</p></td><td><p>MG</p></td><td><p>310825</p></td><td><p>BONITO DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>403</p></td><td><p>MG</p></td><td><p>310870</p></td><td><p>BRÁS PIRES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>404</p></td><td><p>MG</p></td><td><p>311115</p></td><td><p>CAMPO AZUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>405</p></td><td><p>MG</p></td><td><p>311270</p></td><td><p>CAPITÃO ENÉAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>406</p></td><td><p>MG</p></td><td><p>311290</p></td><td><p>CAPUTIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>407</p></td><td><p>MG</p></td><td><p>311300</p></td><td><p>CARAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>408</p></td><td><p>MG</p></td><td><p>311545</p></td><td><p>CATUJI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>409</p></td><td><p>MG</p></td><td><p>311547</p></td><td><p>CATUTI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>410</p></td><td><p>MG</p></td><td><p>311610</p></td><td><p>CHAPADA DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>411</p></td><td><p>MG</p></td><td><p>311615</p></td><td><p>CHAPADA GAÚCHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>412</p></td><td><p>MG</p></td><td><p>311630</p></td><td><p>CIPOTÂNEA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>413</p></td><td><p>MG</p></td><td><p>311680</p></td><td><p>COLUNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>414</p></td><td><p>MG</p></td><td><p>311950</p></td><td><p>CORONEL MURTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>415</p></td><td><p>MG</p></td><td><p>312015</p></td><td><p>CRISÓLITA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>416</p></td><td><p>MG</p></td><td><p>312170</p></td><td><p>DIOGO DE VASCONCELOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>417</p></td><td><p>MG</p></td><td><p>312200</p></td><td><p>DIVINO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>418</p></td><td><p>MG</p></td><td><p>312235</p></td><td><p>DIVISA ALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>419</p></td><td><p>MG</p></td><td><p>312245</p></td><td><p>DIVISÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>420</p></td><td><p>MG</p></td><td><p>312430</p></td><td><p>ESPINOSA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>421</p></td><td><p>MG</p></td><td><p>312560</p></td><td><p>FELISBURGO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>422</p></td><td><p>MG</p></td><td><p>312595</p></td><td><p>FERVEDOURO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>423</p></td><td><p>MG</p></td><td><p>312650</p></td><td><p>FRANCISCO BADARÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>424</p></td><td><p>MG</p></td><td><p>312670</p></td><td><p>FRANCISCO SÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>425</p></td><td><p>MG</p></td><td><p>312695</p></td><td><p>FREI LAGONEGRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>426</p></td><td><p>MG</p></td><td><p>312707</p></td><td><p>FRUTA DE LEITE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>427</p></td><td><p>MG</p></td><td><p>312733</p></td><td><p>GAMELEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>428</p></td><td><p>MG</p></td><td><p>312825</p></td><td><p>GUARACIAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>429</p></td><td><p>MG</p></td><td><p>312960</p></td><td><p>IBIAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>430</p></td><td><p>MG</p></td><td><p>313055</p></td><td><p>IMBÉ DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>431</p></td><td><p>MG</p></td><td><p>313065</p></td><td><p>INDAIABIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>432</p></td><td><p>MG</p></td><td><p>313210</p></td><td><p>ITACARAMBI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>433</p></td><td><p>MG</p></td><td><p>313270</p></td><td><p>ITAMBACURI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>434</p></td><td><p>MG</p></td><td><p>313330</p></td><td><p>ITAOBIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>435</p></td><td><p>MG</p></td><td><p>313390</p></td><td><p>ITAVERAVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>436</p></td><td><p>MG</p></td><td><p>313470</p></td><td><p>JACINTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>437</p></td><td><p>MG</p></td><td><p>313505</p></td><td><p>JAÍBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>438</p></td><td><p>MG</p></td><td><p>313510</p></td><td><p>JANAÚBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>439</p></td><td><p>MG</p></td><td><p>313535</p></td><td><p>JAPONVAR</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>440</p></td><td><p>MG</p></td><td><p>313545</p></td><td><p>JENIPAPO DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>441</p></td><td><p>MG</p></td><td><p>313550</p></td><td><p>JEQUERI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>442</p></td><td><p>MG</p></td><td><p>313580</p></td><td><p>JEQUITINHONHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>443</p></td><td><p>MG</p></td><td><p>313600</p></td><td><p>JOAÍMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>444</p></td><td><p>MG</p></td><td><p>313650</p></td><td><p>JORDÂNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>445</p></td><td><p>MG</p></td><td><p>313652</p></td><td><p>JOSÉ GONÇALVES DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>446</p></td><td><p>MG</p></td><td><p>313657</p></td><td><p>JOSENÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>447</p></td><td><p>MG</p></td><td><p>313695</p></td><td><p>JUVENÍLIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>448</p></td><td><p>MG</p></td><td><p>313700</p></td><td><p>LADAINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>449</p></td><td><p>MG</p></td><td><p>313920</p></td><td><p>MALACACHETA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>450</p></td><td><p>MG</p></td><td><p>313925</p></td><td><p>MAMONAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>451</p></td><td><p>MG</p></td><td><p>313930</p></td><td><p>MANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>452</p></td><td><p>MG</p></td><td><p>314085</p></td><td><p>MATIAS CARDOSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>453</p></td><td><p>MG</p></td><td><p>314100</p></td><td><p>MATO VERDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>454</p></td><td><p>MG</p></td><td><p>314140</p></td><td><p>MEDINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>455</p></td><td><p>MG</p></td><td><p>314180</p></td><td><p>MINAS NOVAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>456</p></td><td><p>MG</p></td><td><p>314200</p></td><td><p>MIRABELA</p></td><td><p>R$ 18.000,00</p></td></tr><tr><td><p>457</p></td><td><p>MG</p></td><td><p>314270</p></td><td><p>MONTALVÂNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>458</p></td><td><p>MG</p></td><td><p>314290</p></td><td><p>MONTE AZUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>459</p></td><td><p>MG</p></td><td><p>314315</p></td><td><p>MONTE FORMOSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>460</p></td><td><p>MG</p></td><td><p>314345</p></td><td><p>MONTEZUMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>461</p></td><td><p>MG</p></td><td><p>314467</p></td><td><p>NOVA BELÉM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>462</p></td><td><p>MG</p></td><td><p>314530</p></td><td><p>NOVO CRUZEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>463</p></td><td><p>MG</p></td><td><p>314537</p></td><td><p>NOVORIZONTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>464</p></td><td><p>MG</p></td><td><p>314587</p></td><td><p>ORIZÂNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>465</p></td><td><p>MG</p></td><td><p>314655</p></td><td><p>PAI PEDRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>466</p></td><td><p>MG</p></td><td><p>314675</p></td><td><p>PALMÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>467</p></td><td><p>MG</p></td><td><p>314795</p></td><td><p>PATIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>468</p></td><td><p>MG</p></td><td><p>314840</p></td><td><p>PAULISTAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>469</p></td><td><p>MG</p></td><td><p>314850</p></td><td><p>PAVÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>470</p></td><td><p>MG</p></td><td><p>314870</p></td><td><p>PEDRA AZUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>471</p></td><td><p>MG</p></td><td><p>314875</p></td><td><p>PEDRA BONITA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>472</p></td><td><p>MG</p></td><td><p>314900</p></td><td><p>PEDRA DOURADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>473</p></td><td><p>MG</p></td><td><p>315000</p></td><td><p>PESCADOR</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>474</p></td><td><p>MG</p></td><td><p>315080</p></td><td><p>PIRANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>475</p></td><td><p>MG</p></td><td><p>315217</p></td><td><p>PONTO DOS VOLANTES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>476</p></td><td><p>MG</p></td><td><p>315445</p></td><td><p>RIACHINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>477</p></td><td><p>MG</p></td><td><p>315510</p></td><td><p>RIO DO PRADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>478</p></td><td><p>MG</p></td><td><p>315560</p></td><td><p>RIO PARDO DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>479</p></td><td><p>MG</p></td><td><p>315600</p></td><td><p>RIO VERMELHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>480</p></td><td><p>MG</p></td><td><p>315650</p></td><td><p>RUBELITA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>481</p></td><td><p>MG</p></td><td><p>315700</p></td><td><p>SALINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>482</p></td><td><p>MG</p></td><td><p>315710</p></td><td><p>SALTO DA DIVISA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>483</p></td><td><p>MG</p></td><td><p>315750</p></td><td><p>SANTA EFIGÊNIA DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>484</p></td><td><p>MG</p></td><td><p>315765</p></td><td><p>SANTA HELENA DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>485</p></td><td><p>MG</p></td><td><p>315790</p></td><td><p>SANTA MARGARIDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>486</p></td><td><p>MG</p></td><td><p>315810</p></td><td><p>SANTA MARIA DO SALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>487</p></td><td><p>MG</p></td><td><p>316030</p></td><td><p>SANTO ANTÔNIO DO JACINTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>488</p></td><td><p>MG</p></td><td><p>316045</p></td><td><p>SANTO ANTÔNIO DO RETIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>489</p></td><td><p>MG</p></td><td><p>316050</p></td><td><p>SANTO ANTÔNIO DO RIO ABAIXO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>490</p></td><td><p>MG</p></td><td><p>316105</p></td><td><p>SÃO FÉLIX DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>491</p></td><td><p>MG</p></td><td><p>316225</p></td><td><p>SÃO JOÃO DA LAGOA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>492</p></td><td><p>MG</p></td><td><p>316245</p></td><td><p>SÃO JOÃO DAS MISSÕES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>493</p></td><td><p>MG</p></td><td><p>316255</p></td><td><p>SÃO JOÃO DO MANHUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>494</p></td><td><p>MG</p></td><td><p>316270</p></td><td><p>SÃO JOÃO DO PARAÍSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>495</p></td><td><p>MG</p></td><td><p>316420</p></td><td><p>SÃO ROMÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>496</p></td><td><p>MG</p></td><td><p>316550</p></td><td><p>SARDOÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>497</p></td><td><p>MG</p></td><td><p>316620</p></td><td><p>SENHORA DOS REMÉDIOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>498</p></td><td><p>MG</p></td><td><p>316650</p></td><td><p>SERRA AZUL DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>499</p></td><td><p>MG</p></td><td><p>316695</p></td><td><p>SERRANÓPOLIS DE MINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>500</p></td><td><p>MG</p></td><td><p>316710</p></td><td><p>SERRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>501</p></td><td><p>MG</p></td><td><p>317030</p></td><td><p>UMBURATIBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>502</p></td><td><p>MG</p></td><td><p>317065</p></td><td><p>VARGEM GRANDE DO RIO PARDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>503</p></td><td><p>MG</p></td><td><p>317090</p></td><td><p>VARZELÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>504</p></td><td><p>MG</p></td><td><p>317115</p></td><td><p>VERMELHO NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>505</p></td><td><p>MG</p></td><td><p>317160</p></td><td><p>VIRGEM DA LAPA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>506</p></td><td><p>MG</p></td><td><p>317190</p></td><td><p>VIRGOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>MG TOTAL</p></td><td><p>R$ 708.000,00</p></td></tr><tr><td><p>507</p></td><td><p>MS</p></td><td><p>500124</p></td><td><p>ARAL MOREIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>508</p></td><td><p>MS</p></td><td><p>500315</p></td><td><p>CORONEL SAPUCAIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>509</p></td><td><p>MS</p></td><td><p>500450</p></td><td><p>ITAPORÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>510</p></td><td><p>MS</p></td><td><p>500515</p></td><td><p>JUTI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>511</p></td><td><p>MS</p></td><td><p>500580</p></td><td><p>NIOAQUE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>512</p></td><td><p>MS</p></td><td><p>500635</p></td><td><p>PARANHOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>513</p></td><td><p>MS</p></td><td><p>500795</p></td><td><p>TACURU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>MS TOTAL</p></td><td><p>R$ 42.000,00</p></td></tr><tr><td><p>514</p></td><td><p>MT</p></td><td><p>510025</p></td><td><p>ALTA FLORESTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>515</p></td><td><p>MT</p></td><td><p>510035</p></td><td><p>ALTO BOA VISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>516</p></td><td><p>MT</p></td><td><p>510140</p></td><td><p>ARIPUANÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>517</p></td><td><p>MT</p></td><td><p>510335</p></td><td><p>CONFRESA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>518</p></td><td><p>MT</p></td><td><p>510370</p></td><td><p>FELIZ NATAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>519</p></td><td><p>MT</p></td><td><p>510385</p></td><td><p>GAÚCHA DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>520</p></td><td><p>MT</p></td><td><p>510390</p></td><td><p>GENERAL CARNEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>521</p></td><td><p>MT</p></td><td><p>510515</p></td><td><p>JUÍNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>522</p></td><td><p>MT</p></td><td><p>510530</p></td><td><p>LUCIARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>523</p></td><td><p>MT</p></td><td><p>510610</p></td><td><p>NOSSA SENHORA DO LIVRAMENTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>524</p></td><td><p>MT</p></td><td><p>510618</p></td><td><p>NOVA LACERDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>525</p></td><td><p>MT</p></td><td><p>510642</p></td><td><p>PEIXOTO DE AZEVEDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>526</p></td><td><p>MT</p></td><td><p>510680</p></td><td><p>PORTO DOS GAÚCHOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>527</p></td><td><p>MT</p></td><td><p>510706</p></td><td><p>QUERÊNCIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>528</p></td><td><p>MT</p></td><td><p>510718</p></td><td><p>RIBEIRÃO CASCALHEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>529</p></td><td><p>MT</p></td><td><p>510757</p></td><td><p>RONDOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>MT TOTAL</p></td><td><p>R$ 96.000,00</p></td></tr><tr><td><p>530</p></td><td><p>PA</p></td><td><p>150060</p></td><td><p>ALTAMIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>531</p></td><td><p>PA</p></td><td><p>150085</p></td><td><p>ANAPU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>532</p></td><td><p>PA</p></td><td><p>150145</p></td><td><p>BELTERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>533</p></td><td><p>PA</p></td><td><p>150172</p></td><td><p>BRASIL NOVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>534</p></td><td><p>PA</p></td><td><p>150190</p></td><td><p>BUJARU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>535</p></td><td><p>PA</p></td><td><p>150290</p></td><td><p>CURUÇÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>536</p></td><td><p>PA</p></td><td><p>150293</p></td><td><p>DOM ELISEU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>537</p></td><td><p>PA</p></td><td><p>150300</p></td><td><p>FARO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>538</p></td><td><p>PA</p></td><td><p>150304</p></td><td><p>FLORESTA DO ARAGUAIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>539</p></td><td><p>PA</p></td><td><p>150350</p></td><td><p>IRITUIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>540</p></td><td><p>PA</p></td><td><p>150400</p></td><td><p>LIMOEIRO DO AJURU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>541</p></td><td><p>PA</p></td><td><p>150503</p></td><td><p>NOVO PROGRESSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>542</p></td><td><p>PA</p></td><td><p>150540</p></td><td><p>OURÉM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>543</p></td><td><p>PA</p></td><td><p>150548</p></td><td><p>PACAJÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>544</p></td><td><p>PA</p></td><td><p>150658</p></td><td><p>SANTA MARIA DAS BARREIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>545</p></td><td><p>PA</p></td><td><p>150670</p></td><td><p>SANTANA DO ARAGUAIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>546</p></td><td><p>PA</p></td><td><p>150720</p></td><td><p>SÃO DOMINGOS DO CAPIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>547</p></td><td><p>PA</p></td><td><p>150730</p></td><td><p>SÃO FÉLIX DO XINGU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>548</p></td><td><p>PA</p></td><td><p>150770</p></td><td><p>SÃO SEBASTIÃO DA BOA VISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>549</p></td><td><p>PA</p></td><td><p>150780</p></td><td><p>SENADOR JOSÉ PORFÍRIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>550</p></td><td><p>PA</p></td><td><p>150795</p></td><td><p>TAILÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>551</p></td><td><p>PA</p></td><td><p>150812</p></td><td><p>ULIANÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>552</p></td><td><p>PA</p></td><td><p>150815</p></td><td><p>URUARÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>553</p></td><td><p>PA</p></td><td><p>150835</p></td><td><p>VITÓRIA DO XINGU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>PA TOTAL</p></td><td><p>R$ 144.000,00</p></td></tr></table>
+| 400 | MG | 310450 | ARINOS | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 401 | MG | 310650 | BERILO | R$ 6.000,00 |
+| 402 | MG | 310825 | BONITO DE MINAS | R$ 6.000,00 |
+| 403 | MG | 310870 | BRÁS PIRES | R$ 6.000,00 |
+| 404 | MG | 311115 | CAMPO AZUL | R$ 6.000,00 |
+| 405 | MG | 311270 | CAPITÃO ENÉAS | R$ 6.000,00 |
+| 406 | MG | 311290 | CAPUTIRA | R$ 6.000,00 |
+| 407 | MG | 311300 | CARAÍ | R$ 6.000,00 |
+| 408 | MG | 311545 | CATUJI | R$ 6.000,00 |
+| 409 | MG | 311547 | CATUTI | R$ 6.000,00 |
+| 410 | MG | 311610 | CHAPADA DO NORTE | R$ 6.000,00 |
+| 411 | MG | 311615 | CHAPADA GAÚCHA | R$ 6.000,00 |
+| 412 | MG | 311630 | CIPOTÂNEA | R$ 6.000,00 |
+| 413 | MG | 311680 | COLUNA | R$ 6.000,00 |
+| 414 | MG | 311950 | CORONEL MURTA | R$ 6.000,00 |
+| 415 | MG | 312015 | CRISÓLITA | R$ 6.000,00 |
+| 416 | MG | 312170 | DIOGO DE VASCONCELOS | R$ 6.000,00 |
+| 417 | MG | 312200 | DIVINO | R$ 6.000,00 |
+| 418 | MG | 312235 | DIVISA ALEGRE | R$ 6.000,00 |
+| 419 | MG | 312245 | DIVISÓPOLIS | R$ 6.000,00 |
+| 420 | MG | 312430 | ESPINOSA | R$ 6.000,00 |
+| 421 | MG | 312560 | FELISBURGO | R$ 6.000,00 |
+| 422 | MG | 312595 | FERVEDOURO | R$ 6.000,00 |
+| 423 | MG | 312650 | FRANCISCO BADARÓ | R$ 6.000,00 |
+| 424 | MG | 312670 | FRANCISCO SÁ | R$ 6.000,00 |
+| 425 | MG | 312695 | FREI LAGONEGRO | R$ 6.000,00 |
+| 426 | MG | 312707 | FRUTA DE LEITE | R$ 6.000,00 |
+| 427 | MG | 312733 | GAMELEIRAS | R$ 6.000,00 |
+| 428 | MG | 312825 | GUARACIAMA | R$ 6.000,00 |
+| 429 | MG | 312960 | IBIAÍ | R$ 6.000,00 |
+| 430 | MG | 313055 | IMBÉ DE MINAS | R$ 6.000,00 |
+| 431 | MG | 313065 | INDAIABIRA | R$ 6.000,00 |
+| 432 | MG | 313210 | ITACARAMBI | R$ 6.000,00 |
+| 433 | MG | 313270 | ITAMBACURI | R$ 6.000,00 |
+| 434 | MG | 313330 | ITAOBIM | R$ 6.000,00 |
+| 435 | MG | 313390 | ITAVERAVA | R$ 6.000,00 |
+| 436 | MG | 313470 | JACINTO | R$ 6.000,00 |
+| 437 | MG | 313505 | JAÍBA | R$ 6.000,00 |
+| 438 | MG | 313510 | JANAÚBA | R$ 6.000,00 |
+| 439 | MG | 313535 | JAPONVAR | R$ 6.000,00 |
+| 440 | MG | 313545 | JENIPAPO DE MINAS | R$ 6.000,00 |
+| 441 | MG | 313550 | JEQUERI | R$ 6.000,00 |
+| 442 | MG | 313580 | JEQUITINHONHA | R$ 6.000,00 |
+| 443 | MG | 313600 | JOAÍMA | R$ 6.000,00 |
+| 444 | MG | 313650 | JORDÂNIA | R$ 6.000,00 |
+| 445 | MG | 313652 | JOSÉ GONÇALVES DE MINAS | R$ 6.000,00 |
+| 446 | MG | 313657 | JOSENÓPOLIS | R$ 6.000,00 |
+| 447 | MG | 313695 | JUVENÍLIA | R$ 6.000,00 |
+| 448 | MG | 313700 | LADAINHA | R$ 6.000,00 |
+| 449 | MG | 313920 | MALACACHETA | R$ 6.000,00 |
+| 450 | MG | 313925 | MAMONAS | R$ 6.000,00 |
+| 451 | MG | 313930 | MANGA | R$ 6.000,00 |
+| 452 | MG | 314085 | MATIAS CARDOSO | R$ 6.000,00 |
+| 453 | MG | 314100 | MATO VERDE | R$ 6.000,00 |
+| 454 | MG | 314140 | MEDINA | R$ 6.000,00 |
+| 455 | MG | 314180 | MINAS NOVAS | R$ 6.000,00 |
+| 456 | MG | 314200 | MIRABELA | R$ 18.000,00 |
+| 457 | MG | 314270 | MONTALVÂNIA | R$ 6.000,00 |
+| 458 | MG | 314290 | MONTE AZUL | R$ 6.000,00 |
+| 459 | MG | 314315 | MONTE FORMOSO | R$ 6.000,00 |
+| 460 | MG | 314345 | MONTEZUMA | R$ 6.000,00 |
+| 461 | MG | 314467 | NOVA BELÉM | R$ 6.000,00 |
+| 462 | MG | 314530 | NOVO CRUZEIRO | R$ 6.000,00 |
+| 463 | MG | 314537 | NOVORIZONTE | R$ 6.000,00 |
+| 464 | MG | 314587 | ORIZÂNIA | R$ 6.000,00 |
+| 465 | MG | 314655 | PAI PEDRO | R$ 6.000,00 |
+| 466 | MG | 314675 | PALMÓPOLIS | R$ 6.000,00 |
+| 467 | MG | 314795 | PATIS | R$ 6.000,00 |
+| 468 | MG | 314840 | PAULISTAS | R$ 6.000,00 |
+| 469 | MG | 314850 | PAVÃO | R$ 6.000,00 |
+| 470 | MG | 314870 | PEDRA AZUL | R$ 6.000,00 |
+| 471 | MG | 314875 | PEDRA BONITA | R$ 6.000,00 |
+| 472 | MG | 314900 | PEDRA DOURADA | R$ 6.000,00 |
+| 473 | MG | 315000 | PESCADOR | R$ 6.000,00 |
+| 474 | MG | 315080 | PIRANGA | R$ 6.000,00 |
+| 475 | MG | 315217 | PONTO DOS VOLANTES | R$ 6.000,00 |
+| 476 | MG | 315445 | RIACHINHO | R$ 6.000,00 |
+| 477 | MG | 315510 | RIO DO PRADO | R$ 6.000,00 |
+| 478 | MG | 315560 | RIO PARDO DE MINAS | R$ 6.000,00 |
+| 479 | MG | 315600 | RIO VERMELHO | R$ 6.000,00 |
+| 480 | MG | 315650 | RUBELITA | R$ 6.000,00 |
+| 481 | MG | 315700 | SALINAS | R$ 6.000,00 |
+| 482 | MG | 315710 | SALTO DA DIVISA | R$ 6.000,00 |
+| 483 | MG | 315750 | SANTA EFIGÊNIA DE MINAS | R$ 6.000,00 |
+| 484 | MG | 315765 | SANTA HELENA DE MINAS | R$ 6.000,00 |
+| 485 | MG | 315790 | SANTA MARGARIDA | R$ 6.000,00 |
+| 486 | MG | 315810 | SANTA MARIA DO SALTO | R$ 6.000,00 |
+| 487 | MG | 316030 | SANTO ANTÔNIO DO JACINTO | R$ 6.000,00 |
+| 488 | MG | 316045 | SANTO ANTÔNIO DO RETIRO | R$ 6.000,00 |
+| 489 | MG | 316050 | SANTO ANTÔNIO DO RIO ABAIXO | R$ 6.000,00 |
+| 490 | MG | 316105 | SÃO FÉLIX DE MINAS | R$ 6.000,00 |
+| 491 | MG | 316225 | SÃO JOÃO DA LAGOA | R$ 6.000,00 |
+| 492 | MG | 316245 | SÃO JOÃO DAS MISSÕES | R$ 6.000,00 |
+| 493 | MG | 316255 | SÃO JOÃO DO MANHUAÇU | R$ 6.000,00 |
+| 494 | MG | 316270 | SÃO JOÃO DO PARAÍSO | R$ 6.000,00 |
+| 495 | MG | 316420 | SÃO ROMÃO | R$ 6.000,00 |
+| 496 | MG | 316550 | SARDOÁ | R$ 6.000,00 |
+| 497 | MG | 316620 | SENHORA DOS REMÉDIOS | R$ 6.000,00 |
+| 498 | MG | 316650 | SERRA AZUL DE MINAS | R$ 6.000,00 |
+| 499 | MG | 316695 | SERRANÓPOLIS DE MINAS | R$ 6.000,00 |
+| 500 | MG | 316710 | SERRO | R$ 6.000,00 |
+| 501 | MG | 317030 | UMBURATIBA | R$ 6.000,00 |
+| 502 | MG | 317065 | VARGEM GRANDE DO RIO PARDO | R$ 6.000,00 |
+| 503 | MG | 317090 | VARZELÂNDIA | R$ 6.000,00 |
+| 504 | MG | 317115 | VERMELHO NOVO | R$ 6.000,00 |
+| 505 | MG | 317160 | VIRGEM DA LAPA | R$ 6.000,00 |
+| 506 | MG | 317190 | VIRGOLÂNDIA | R$ 6.000,00 |
+| MG TOTAL | R$ 708.000,00 |  |  |  |
+| 507 | MS | 500124 | ARAL MOREIRA | R$ 6.000,00 |
+| 508 | MS | 500315 | CORONEL SAPUCAIA | R$ 6.000,00 |
+| 509 | MS | 500450 | ITAPORÃ | R$ 6.000,00 |
+| 510 | MS | 500515 | JUTI | R$ 6.000,00 |
+| 511 | MS | 500580 | NIOAQUE | R$ 6.000,00 |
+| 512 | MS | 500635 | PARANHOS | R$ 6.000,00 |
+| 513 | MS | 500795 | TACURU | R$ 6.000,00 |
+| MS TOTAL | R$ 42.000,00 |  |  |  |
+| 514 | MT | 510025 | ALTA FLORESTA | R$ 6.000,00 |
+| 515 | MT | 510035 | ALTO BOA VISTA | R$ 6.000,00 |
+| 516 | MT | 510140 | ARIPUANÃ | R$ 6.000,00 |
+| 517 | MT | 510335 | CONFRESA | R$ 6.000,00 |
+| 518 | MT | 510370 | FELIZ NATAL | R$ 6.000,00 |
+| 519 | MT | 510385 | GAÚCHA DO NORTE | R$ 6.000,00 |
+| 520 | MT | 510390 | GENERAL CARNEIRO | R$ 6.000,00 |
+| 521 | MT | 510515 | JUÍNA | R$ 6.000,00 |
+| 522 | MT | 510530 | LUCIARA | R$ 6.000,00 |
+| 523 | MT | 510610 | NOSSA SENHORA DO LIVRAMENTO | R$ 6.000,00 |
+| 524 | MT | 510618 | NOVA LACERDA | R$ 6.000,00 |
+| 525 | MT | 510642 | PEIXOTO DE AZEVEDO | R$ 6.000,00 |
+| 526 | MT | 510680 | PORTO DOS GAÚCHOS | R$ 6.000,00 |
+| 527 | MT | 510706 | QUERÊNCIA | R$ 6.000,00 |
+| 528 | MT | 510718 | RIBEIRÃO CASCALHEIRA | R$ 6.000,00 |
+| 529 | MT | 510757 | RONDOLÂNDIA | R$ 6.000,00 |
+| MT TOTAL | R$ 96.000,00 |  |  |  |
+| 530 | PA | 150060 | ALTAMIRA | R$ 6.000,00 |
+| 531 | PA | 150085 | ANAPU | R$ 6.000,00 |
+| 532 | PA | 150145 | BELTERRA | R$ 6.000,00 |
+| 533 | PA | 150172 | BRASIL NOVO | R$ 6.000,00 |
+| 534 | PA | 150190 | BUJARU | R$ 6.000,00 |
+| 535 | PA | 150290 | CURUÇÁ | R$ 6.000,00 |
+| 536 | PA | 150293 | DOM ELISEU | R$ 6.000,00 |
+| 537 | PA | 150300 | FARO | R$ 6.000,00 |
+| 538 | PA | 150304 | FLORESTA DO ARAGUAIA | R$ 6.000,00 |
+| 539 | PA | 150350 | IRITUIA | R$ 6.000,00 |
+| 540 | PA | 150400 | LIMOEIRO DO AJURU | R$ 6.000,00 |
+| 541 | PA | 150503 | NOVO PROGRESSO | R$ 6.000,00 |
+| 542 | PA | 150540 | OURÉM | R$ 6.000,00 |
+| 543 | PA | 150548 | PACAJÁ | R$ 6.000,00 |
+| 544 | PA | 150658 | SANTA MARIA DAS BARREIRAS | R$ 6.000,00 |
+| 545 | PA | 150670 | SANTANA DO ARAGUAIA | R$ 6.000,00 |
+| 546 | PA | 150720 | SÃO DOMINGOS DO CAPIM | R$ 6.000,00 |
+| 547 | PA | 150730 | SÃO FÉLIX DO XINGU | R$ 6.000,00 |
+| 548 | PA | 150770 | SÃO SEBASTIÃO DA BOA VISTA | R$ 6.000,00 |
+| 549 | PA | 150780 | SENADOR JOSÉ PORFÍRIO | R$ 6.000,00 |
+| 550 | PA | 150795 | TAILÂNDIA | R$ 6.000,00 |
+| 551 | PA | 150812 | ULIANÓPOLIS | R$ 6.000,00 |
+| 552 | PA | 150815 | URUARÁ | R$ 6.000,00 |
+| 553 | PA | 150835 | VITÓRIA DO XINGU | R$ 6.000,00 |
+| PA TOTAL | R$ 144.000,00 |  |  |  |
 
-<table><tr></tr><tr><td><p>554</p></td><td><p>PB</p></td><td><p>250010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>555</p></td><td><p>PB</p></td><td><p>250020</p></td><td><p>AGUIAR</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>556</p></td><td><p>PB</p></td><td><p>250040</p></td><td><p>ALAGOA NOVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>557</p></td><td><p>PB</p></td><td><p>250053</p></td><td><p>ALCANTIL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>558</p></td><td><p>PB</p></td><td><p>250070</p></td><td><p>SÃO JOÃO DO RIO DO PEIXE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>559</p></td><td><p>PB</p></td><td><p>250073</p></td><td><p>AMPARO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>560</p></td><td><p>PB</p></td><td><p>250077</p></td><td><p>APARECIDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>561</p></td><td><p>PB</p></td><td><p>250080</p></td><td><p>ARAÇAGI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>562</p></td><td><p>PB</p></td><td><p>250115</p></td><td><p>AREIA DE BARAÚNAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>563</p></td><td><p>PB</p></td><td><p>250120</p></td><td><p>AREIAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>564</p></td><td><p>PB</p></td><td><p>250153</p></td><td><p>BARAÚNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>565</p></td><td><p>PB</p></td><td><p>250170</p></td><td><p>BARRA DE SÃO MIGUEL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>566</p></td><td><p>PB</p></td><td><p>250200</p></td><td><p>BELÉM DO BREJO DO CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>567</p></td><td><p>PB</p></td><td><p>250205</p></td><td><p>BERNARDINO BATISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>568</p></td><td><p>PB</p></td><td><p>250210</p></td><td><p>BOA VENTURA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>569</p></td><td><p>PB</p></td><td><p>250250</p></td><td><p>BOQUEIRÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>570</p></td><td><p>PB</p></td><td><p>250260</p></td><td><p>IGARACY</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>571</p></td><td><p>PB</p></td><td><p>250310</p></td><td><p>CABACEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>572</p></td><td><p>PB</p></td><td><p>250340</p></td><td><p>CACIMBA DE AREIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>573</p></td><td><p>PB</p></td><td><p>250350</p></td><td><p>CACIMBA DE DENTRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>574</p></td><td><p>PB</p></td><td><p>250375</p></td><td><p>CAJAZEIRINHAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>575</p></td><td><p>PB</p></td><td><p>250390</p></td><td><p>CAMALAÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>576</p></td><td><p>PB</p></td><td><p>250407</p></td><td><p>CARAÚBAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>577</p></td><td><p>PB</p></td><td><p>250415</p></td><td><p>CASSERENGUE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>578</p></td><td><p>PB</p></td><td><p>250435</p></td><td><p>CATURITÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>579</p></td><td><p>PB</p></td><td><p>250440</p></td><td><p>CONCEIÇÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>580</p></td><td><p>PB</p></td><td><p>250450</p></td><td><p>CONDADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>581</p></td><td><p>PB</p></td><td><p>250470</p></td><td><p>CONGO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>582</p></td><td><p>PB</p></td><td><p>250490</p></td><td><p>CRUZ DO ESPÍRITO SANTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>583</p></td><td><p>PB</p></td><td><p>250510</p></td><td><p>CUITÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>584</p></td><td><p>PB</p></td><td><p>250527</p></td><td><p>CURRAL DE CIMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>585</p></td><td><p>PB</p></td><td><p>250535</p></td><td><p>DAMIÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>586</p></td><td><p>PB</p></td><td><p>250550</p></td><td><p>VISTA SERRANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>587</p></td><td><p>PB</p></td><td><p>250560</p></td><td><p>DIAMANTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>588</p></td><td><p>PB</p></td><td><p>250570</p></td><td><p>DONA INÊS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>589</p></td><td><p>PB</p></td><td><p>250580</p></td><td><p>DUAS ESTRADAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>590</p></td><td><p>PB</p></td><td><p>250590</p></td><td><p>EMAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>591</p></td><td><p>PB</p></td><td><p>250625</p></td><td><p>GADO BRAVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>592</p></td><td><p>PB</p></td><td><p>250650</p></td><td><p>GURJÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>593</p></td><td><p>PB</p></td><td><p>250660</p></td><td><p>IBIARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>594</p></td><td><p>PB</p></td><td><p>250680</p></td><td><p>INGÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>595</p></td><td><p>PB</p></td><td><p>250690</p></td><td><p>ITABAIANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>596</p></td><td><p>PB</p></td><td><p>250700</p></td><td><p>ITAPORANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>597</p></td><td><p>PB</p></td><td><p>250720</p></td><td><p>ITATUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>598</p></td><td><p>PB</p></td><td><p>250740</p></td><td><p>JERICÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>599</p></td><td><p>PB</p></td><td><p>250770</p></td><td><p>JUAZEIRINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>600</p></td><td><p>PB</p></td><td><p>250790</p></td><td><p>JURIPIRANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>601</p></td><td><p>PB</p></td><td><p>250800</p></td><td><p>JURU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>602</p></td><td><p>PB</p></td><td><p>250810</p></td><td><p>LAGOA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>603</p></td><td><p>PB</p></td><td><p>250820</p></td><td><p>LAGOA DE DENTRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>604</p></td><td><p>PB</p></td><td><p>250850</p></td><td><p>LIVRAMENTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>605</p></td><td><p>PB</p></td><td><p>250855</p></td><td><p>LOGRADOURO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>606</p></td><td><p>PB</p></td><td><p>250870</p></td><td><p>MÃE DÁGUA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>607</p></td><td><p>PB</p></td><td><p>250900</p></td><td><p>MANAÍRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>608</p></td><td><p>PB</p></td><td><p>250910</p></td><td><p>MARI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>609</p></td><td><p>PB</p></td><td><p>250939</p></td><td><p>MATURÉIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>610</p></td><td><p>PB</p></td><td><p>250950</p></td><td><p>MONTADAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>611</p></td><td><p>PB</p></td><td><p>250970</p></td><td><p>MONTEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>612</p></td><td><p>PB</p></td><td><p>250980</p></td><td><p>MULUNGU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>613</p></td><td><p>PB</p></td><td><p>250990</p></td><td><p>NATUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>614</p></td><td><p>PB</p></td><td><p>251000</p></td><td><p>NAZAREZINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>615</p></td><td><p>PB</p></td><td><p>251020</p></td><td><p>NOVA OLINDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>616</p></td><td><p>PB</p></td><td><p>251030</p></td><td><p>NOVA PALMEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>617</p></td><td><p>PB</p></td><td><p>251050</p></td><td><p>OLIVEDOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>618</p></td><td><p>PB</p></td><td><p>251060</p></td><td><p>OURO VELHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>619</p></td><td><p>PB</p></td><td><p>251065</p></td><td><p>PARARI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>620</p></td><td><p>PB</p></td><td><p>251090</p></td><td><p>PAULISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>621</p></td><td><p>PB</p></td><td><p>251100</p></td><td><p>PEDRA BRANCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>622</p></td><td><p>PB</p></td><td><p>251110</p></td><td><p>PEDRA LAVRADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>623</p></td><td><p>PB</p></td><td><p>251140</p></td><td><p>PICUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>624</p></td><td><p>PB</p></td><td><p>251150</p></td><td><p>PILAR</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>625</p></td><td><p>PB</p></td><td><p>251170</p></td><td><p>PILÕEZINHOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>626</p></td><td><p>PB</p></td><td><p>251180</p></td><td><p>PIRPIRITUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>627</p></td><td><p>PB</p></td><td><p>251200</p></td><td><p>POCINHOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>628</p></td><td><p>PB</p></td><td><p>251210</p></td><td><p>POMBAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>629</p></td><td><p>PB</p></td><td><p>251230</p></td><td><p>PRINCESA ISABEL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>630</p></td><td><p>PB</p></td><td><p>251240</p></td><td><p>PUXINANÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>631</p></td><td><p>PB</p></td><td><p>251278</p></td><td><p>RIACHO DE SANTO ANTÔNIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>632</p></td><td><p>PB</p></td><td><p>251315</p></td><td><p>SANTA CECÍLIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>633</p></td><td><p>PB</p></td><td><p>251330</p></td><td><p>SANTA HELENA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>634</p></td><td><p>PB</p></td><td><p>251340</p></td><td><p>SANTA LUZIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>635</p></td><td><p>PB</p></td><td><p>251350</p></td><td><p>SANTANA DE MANGUEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>636</p></td><td><p>PB</p></td><td><p>251360</p></td><td><p>SANTANA DOS GARROTES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>637</p></td><td><p>PB</p></td><td><p>251365</p></td><td><p>JOCA CLAUDINO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>638</p></td><td><p>PB</p></td><td><p>251385</p></td><td><p>SANTO ANDRÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>639</p></td><td><p>PB</p></td><td><p>251390</p></td><td><p>SÃO BENTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>640</p></td><td><p>PB</p></td><td><p>251392</p></td><td><p>SÃO BENTINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>641</p></td><td><p>PB</p></td><td><p>251396</p></td><td><p>SÃO DOMINGOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>642</p></td><td><p>PB</p></td><td><p>251398</p></td><td><p>SÃO FRANCISCO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>643</p></td><td><p>PB</p></td><td><p>251410</p></td><td><p>SÃO JOÃO DO TIGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>644</p></td><td><p>PB</p></td><td><p>251420</p></td><td><p>SÃO JOSÉ DA LAGOA TAPADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>645</p></td><td><p>PB</p></td><td><p>251430</p></td><td><p>SÃO JOSÉ DE CAIANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>646</p></td><td><p>PB</p></td><td><p>251440</p></td><td><p>SÃO JOSÉ DE ESPINHARAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>647</p></td><td><p>PB</p></td><td><p>251445</p></td><td><p>SÃO JOSÉ DOS RAMOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>648</p></td><td><p>PB</p></td><td><p>251455</p></td><td><p>SÃO JOSÉ DE PRINCESA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>649</p></td><td><p>PB</p></td><td><p>251465</p></td><td><p>SÃO JOSÉ DO BREJO DO CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>650</p></td><td><p>PB</p></td><td><p>251490</p></td><td><p>SÃO MAMEDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>651</p></td><td><p>PB</p></td><td><p>251510</p></td><td><p>SÃO SEBASTIÃO DE LAGOA DE ROÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>652</p></td><td><p>PB</p></td><td><p>251520</p></td><td><p>SÃO SEBASTIÃO DO UMBUZEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>653</p></td><td><p>PB</p></td><td><p>251550</p></td><td><p>SERRA BRANCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>654</p></td><td><p>PB</p></td><td><p>251570</p></td><td><p>SERRA GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>655</p></td><td><p>PB</p></td><td><p>251597</p></td><td><p>SOBRADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>656</p></td><td><p>PB</p></td><td><p>251600</p></td><td><p>SOLÂNEA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>657</p></td><td><p>PB</p></td><td><p>251630</p></td><td><p>SUMÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>658</p></td><td><p>PB</p></td><td><p>251660</p></td><td><p>TAVARES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>659</p></td><td><p>PB</p></td><td><p>251670</p></td><td><p>TEIXEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>660</p></td><td><p>PB</p></td><td><p>251680</p></td><td><p>TRIUNFO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>661</p></td><td><p>PB</p></td><td><p>251690</p></td><td><p>UIRAÚNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>662</p></td><td><p>PB</p></td><td><p>251700</p></td><td><p>UMBUZEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>663</p></td><td><p>PB</p></td><td><p>251710</p></td><td><p>VÁRZEA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>664</p></td><td><p>PB</p></td><td><p>251740</p></td><td><p>ZABELÊ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>PB TOTAL</p></td><td><p>R$ 666.000,00</p></td></tr><tr><td><p>665</p></td><td><p>PE</p></td><td><p>260010</p></td><td><p>AFOGADOS DA INGAZEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>666</p></td><td><p>PE</p></td><td><p>260030</p></td><td><p>AGRESTINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>667</p></td><td><p>PE</p></td><td><p>260050</p></td><td><p>ÁGUAS BELAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>668</p></td><td><p>PE</p></td><td><p>260060</p></td><td><p>ALAGOINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>669</p></td><td><p>PE</p></td><td><p>260100</p></td><td><p>ANGELIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>670</p></td><td><p>PE</p></td><td><p>260120</p></td><td><p>ARCOVERDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>671</p></td><td><p>PE</p></td><td><p>260180</p></td><td><p>BETÂNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>672</p></td><td><p>PE</p></td><td><p>260200</p></td><td><p>BODOCÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>673</p></td><td><p>PE</p></td><td><p>260220</p></td><td><p>BOM JARDIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>674</p></td><td><p>PE</p></td><td><p>260230</p></td><td><p>BONITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>675</p></td><td><p>PE</p></td><td><p>260240</p></td><td><p>BREJÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>676</p></td><td><p>PE</p></td><td><p>260250</p></td><td><p>BREJINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>677</p></td><td><p>PE</p></td><td><p>260260</p></td><td><p>BREJO DA MADRE DE DEUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>678</p></td><td><p>PE</p></td><td><p>260300</p></td><td><p>CABROBÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>679</p></td><td><p>PE</p></td><td><p>260310</p></td><td><p>CACHOEIRINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>680</p></td><td><p>PE</p></td><td><p>260320</p></td><td><p>CAETÉS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>681</p></td><td><p>PE</p></td><td><p>260330</p></td><td><p>CALÇADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>682</p></td><td><p>PE</p></td><td><p>260340</p></td><td><p>CALUMBI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>683</p></td><td><p>PE</p></td><td><p>260380</p></td><td><p>CAPOEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>684</p></td><td><p>PE</p></td><td><p>260390</p></td><td><p>CARNAÍBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>685</p></td><td><p>PE</p></td><td><p>260392</p></td><td><p>CARNAUBEIRA DA PENHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>686</p></td><td><p>PE</p></td><td><p>260430</p></td><td><p>CEDRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>687</p></td><td><p>PE</p></td><td><p>260450</p></td><td><p>CHÃ GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>688</p></td><td><p>PE</p></td><td><p>260470</p></td><td><p>CORRENTES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>689</p></td><td><p>PE</p></td><td><p>260515</p></td><td><p>DORMENTES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>690</p></td><td><p>PE</p></td><td><p>260530</p></td><td><p>EXU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>691</p></td><td><p>PE</p></td><td><p>260560</p></td><td><p>FLORES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>692</p></td><td><p>PE</p></td><td><p>260570</p></td><td><p>FLORESTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>693</p></td><td><p>PE</p></td><td><p>260630</p></td><td><p>GRANITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>694</p></td><td><p>PE</p></td><td><p>260640</p></td><td><p>GRAVATÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>695</p></td><td><p>PE</p></td><td><p>260650</p></td><td><p>IATI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>696</p></td><td><p>PE</p></td><td><p>260660</p></td><td><p>IBIMIRIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>697</p></td><td><p>PE</p></td><td><p>260690</p></td><td><p>IGUARACY</p></td><td><p>R$ 6.000,00</p></td></tr></table>
+| 554 | PB | 250010 | ÁGUA BRANCA | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 555 | PB | 250020 | AGUIAR | R$ 6.000,00 |
+| 556 | PB | 250040 | ALAGOA NOVA | R$ 6.000,00 |
+| 557 | PB | 250053 | ALCANTIL | R$ 6.000,00 |
+| 558 | PB | 250070 | SÃO JOÃO DO RIO DO PEIXE | R$ 6.000,00 |
+| 559 | PB | 250073 | AMPARO | R$ 6.000,00 |
+| 560 | PB | 250077 | APARECIDA | R$ 6.000,00 |
+| 561 | PB | 250080 | ARAÇAGI | R$ 6.000,00 |
+| 562 | PB | 250115 | AREIA DE BARAÚNAS | R$ 6.000,00 |
+| 563 | PB | 250120 | AREIAL | R$ 6.000,00 |
+| 564 | PB | 250153 | BARAÚNA | R$ 6.000,00 |
+| 565 | PB | 250170 | BARRA DE SÃO MIGUEL | R$ 6.000,00 |
+| 566 | PB | 250200 | BELÉM DO BREJO DO CRUZ | R$ 6.000,00 |
+| 567 | PB | 250205 | BERNARDINO BATISTA | R$ 6.000,00 |
+| 568 | PB | 250210 | BOA VENTURA | R$ 6.000,00 |
+| 569 | PB | 250250 | BOQUEIRÃO | R$ 6.000,00 |
+| 570 | PB | 250260 | IGARACY | R$ 6.000,00 |
+| 571 | PB | 250310 | CABACEIRAS | R$ 6.000,00 |
+| 572 | PB | 250340 | CACIMBA DE AREIA | R$ 6.000,00 |
+| 573 | PB | 250350 | CACIMBA DE DENTRO | R$ 6.000,00 |
+| 574 | PB | 250375 | CAJAZEIRINHAS | R$ 6.000,00 |
+| 575 | PB | 250390 | CAMALAÚ | R$ 6.000,00 |
+| 576 | PB | 250407 | CARAÚBAS | R$ 6.000,00 |
+| 577 | PB | 250415 | CASSERENGUE | R$ 6.000,00 |
+| 578 | PB | 250435 | CATURITÉ | R$ 6.000,00 |
+| 579 | PB | 250440 | CONCEIÇÃO | R$ 6.000,00 |
+| 580 | PB | 250450 | CONDADO | R$ 6.000,00 |
+| 581 | PB | 250470 | CONGO | R$ 6.000,00 |
+| 582 | PB | 250490 | CRUZ DO ESPÍRITO SANTO | R$ 6.000,00 |
+| 583 | PB | 250510 | CUITÉ | R$ 6.000,00 |
+| 584 | PB | 250527 | CURRAL DE CIMA | R$ 6.000,00 |
+| 585 | PB | 250535 | DAMIÃO | R$ 6.000,00 |
+| 586 | PB | 250550 | VISTA SERRANA | R$ 6.000,00 |
+| 587 | PB | 250560 | DIAMANTE | R$ 6.000,00 |
+| 588 | PB | 250570 | DONA INÊS | R$ 6.000,00 |
+| 589 | PB | 250580 | DUAS ESTRADAS | R$ 6.000,00 |
+| 590 | PB | 250590 | EMAS | R$ 6.000,00 |
+| 591 | PB | 250625 | GADO BRAVO | R$ 6.000,00 |
+| 592 | PB | 250650 | GURJÃO | R$ 6.000,00 |
+| 593 | PB | 250660 | IBIARA | R$ 6.000,00 |
+| 594 | PB | 250680 | INGÁ | R$ 6.000,00 |
+| 595 | PB | 250690 | ITABAIANA | R$ 6.000,00 |
+| 596 | PB | 250700 | ITAPORANGA | R$ 6.000,00 |
+| 597 | PB | 250720 | ITATUBA | R$ 6.000,00 |
+| 598 | PB | 250740 | JERICÓ | R$ 6.000,00 |
+| 599 | PB | 250770 | JUAZEIRINHO | R$ 6.000,00 |
+| 600 | PB | 250790 | JURIPIRANGA | R$ 6.000,00 |
+| 601 | PB | 250800 | JURU | R$ 6.000,00 |
+| 602 | PB | 250810 | LAGOA | R$ 6.000,00 |
+| 603 | PB | 250820 | LAGOA DE DENTRO | R$ 6.000,00 |
+| 604 | PB | 250850 | LIVRAMENTO | R$ 6.000,00 |
+| 605 | PB | 250855 | LOGRADOURO | R$ 6.000,00 |
+| 606 | PB | 250870 | MÃE DÁGUA | R$ 6.000,00 |
+| 607 | PB | 250900 | MANAÍRA | R$ 6.000,00 |
+| 608 | PB | 250910 | MARI | R$ 6.000,00 |
+| 609 | PB | 250939 | MATURÉIA | R$ 6.000,00 |
+| 610 | PB | 250950 | MONTADAS | R$ 6.000,00 |
+| 611 | PB | 250970 | MONTEIRO | R$ 6.000,00 |
+| 612 | PB | 250980 | MULUNGU | R$ 6.000,00 |
+| 613 | PB | 250990 | NATUBA | R$ 6.000,00 |
+| 614 | PB | 251000 | NAZAREZINHO | R$ 6.000,00 |
+| 615 | PB | 251020 | NOVA OLINDA | R$ 6.000,00 |
+| 616 | PB | 251030 | NOVA PALMEIRA | R$ 6.000,00 |
+| 617 | PB | 251050 | OLIVEDOS | R$ 6.000,00 |
+| 618 | PB | 251060 | OURO VELHO | R$ 6.000,00 |
+| 619 | PB | 251065 | PARARI | R$ 6.000,00 |
+| 620 | PB | 251090 | PAULISTA | R$ 6.000,00 |
+| 621 | PB | 251100 | PEDRA BRANCA | R$ 6.000,00 |
+| 622 | PB | 251110 | PEDRA LAVRADA | R$ 6.000,00 |
+| 623 | PB | 251140 | PICUÍ | R$ 6.000,00 |
+| 624 | PB | 251150 | PILAR | R$ 6.000,00 |
+| 625 | PB | 251170 | PILÕEZINHOS | R$ 6.000,00 |
+| 626 | PB | 251180 | PIRPIRITUBA | R$ 6.000,00 |
+| 627 | PB | 251200 | POCINHOS | R$ 6.000,00 |
+| 628 | PB | 251210 | POMBAL | R$ 6.000,00 |
+| 629 | PB | 251230 | PRINCESA ISABEL | R$ 6.000,00 |
+| 630 | PB | 251240 | PUXINANÃ | R$ 6.000,00 |
+| 631 | PB | 251278 | RIACHO DE SANTO ANTÔNIO | R$ 6.000,00 |
+| 632 | PB | 251315 | SANTA CECÍLIA | R$ 6.000,00 |
+| 633 | PB | 251330 | SANTA HELENA | R$ 6.000,00 |
+| 634 | PB | 251340 | SANTA LUZIA | R$ 6.000,00 |
+| 635 | PB | 251350 | SANTANA DE MANGUEIRA | R$ 6.000,00 |
+| 636 | PB | 251360 | SANTANA DOS GARROTES | R$ 6.000,00 |
+| 637 | PB | 251365 | JOCA CLAUDINO | R$ 6.000,00 |
+| 638 | PB | 251385 | SANTO ANDRÉ | R$ 6.000,00 |
+| 639 | PB | 251390 | SÃO BENTO | R$ 6.000,00 |
+| 640 | PB | 251392 | SÃO BENTINHO | R$ 6.000,00 |
+| 641 | PB | 251396 | SÃO DOMINGOS | R$ 6.000,00 |
+| 642 | PB | 251398 | SÃO FRANCISCO | R$ 6.000,00 |
+| 643 | PB | 251410 | SÃO JOÃO DO TIGRE | R$ 6.000,00 |
+| 644 | PB | 251420 | SÃO JOSÉ DA LAGOA TAPADA | R$ 6.000,00 |
+| 645 | PB | 251430 | SÃO JOSÉ DE CAIANA | R$ 6.000,00 |
+| 646 | PB | 251440 | SÃO JOSÉ DE ESPINHARAS | R$ 6.000,00 |
+| 647 | PB | 251445 | SÃO JOSÉ DOS RAMOS | R$ 6.000,00 |
+| 648 | PB | 251455 | SÃO JOSÉ DE PRINCESA | R$ 6.000,00 |
+| 649 | PB | 251465 | SÃO JOSÉ DO BREJO DO CRUZ | R$ 6.000,00 |
+| 650 | PB | 251490 | SÃO MAMEDE | R$ 6.000,00 |
+| 651 | PB | 251510 | SÃO SEBASTIÃO DE LAGOA DE ROÇA | R$ 6.000,00 |
+| 652 | PB | 251520 | SÃO SEBASTIÃO DO UMBUZEIRO | R$ 6.000,00 |
+| 653 | PB | 251550 | SERRA BRANCA | R$ 6.000,00 |
+| 654 | PB | 251570 | SERRA GRANDE | R$ 6.000,00 |
+| 655 | PB | 251597 | SOBRADO | R$ 6.000,00 |
+| 656 | PB | 251600 | SOLÂNEA | R$ 6.000,00 |
+| 657 | PB | 251630 | SUMÉ | R$ 6.000,00 |
+| 658 | PB | 251660 | TAVARES | R$ 6.000,00 |
+| 659 | PB | 251670 | TEIXEIRA | R$ 6.000,00 |
+| 660 | PB | 251680 | TRIUNFO | R$ 6.000,00 |
+| 661 | PB | 251690 | UIRAÚNA | R$ 6.000,00 |
+| 662 | PB | 251700 | UMBUZEIRO | R$ 6.000,00 |
+| 663 | PB | 251710 | VÁRZEA | R$ 6.000,00 |
+| 664 | PB | 251740 | ZABELÊ | R$ 6.000,00 |
+| PB TOTAL | R$ 666.000,00 |  |  |  |
+| 665 | PE | 260010 | AFOGADOS DA INGAZEIRA | R$ 6.000,00 |
+| 666 | PE | 260030 | AGRESTINA | R$ 6.000,00 |
+| 667 | PE | 260050 | ÁGUAS BELAS | R$ 6.000,00 |
+| 668 | PE | 260060 | ALAGOINHA | R$ 6.000,00 |
+| 669 | PE | 260100 | ANGELIM | R$ 6.000,00 |
+| 670 | PE | 260120 | ARCOVERDE | R$ 6.000,00 |
+| 671 | PE | 260180 | BETÂNIA | R$ 6.000,00 |
+| 672 | PE | 260200 | BODOCÓ | R$ 6.000,00 |
+| 673 | PE | 260220 | BOM JARDIM | R$ 6.000,00 |
+| 674 | PE | 260230 | BONITO | R$ 6.000,00 |
+| 675 | PE | 260240 | BREJÃO | R$ 6.000,00 |
+| 676 | PE | 260250 | BREJINHO | R$ 6.000,00 |
+| 677 | PE | 260260 | BREJO DA MADRE DE DEUS | R$ 6.000,00 |
+| 678 | PE | 260300 | CABROBÓ | R$ 6.000,00 |
+| 679 | PE | 260310 | CACHOEIRINHA | R$ 6.000,00 |
+| 680 | PE | 260320 | CAETÉS | R$ 6.000,00 |
+| 681 | PE | 260330 | CALÇADO | R$ 6.000,00 |
+| 682 | PE | 260340 | CALUMBI | R$ 6.000,00 |
+| 683 | PE | 260380 | CAPOEIRAS | R$ 6.000,00 |
+| 684 | PE | 260390 | CARNAÍBA | R$ 6.000,00 |
+| 685 | PE | 260392 | CARNAUBEIRA DA PENHA | R$ 6.000,00 |
+| 686 | PE | 260430 | CEDRO | R$ 6.000,00 |
+| 687 | PE | 260450 | CHÃ GRANDE | R$ 6.000,00 |
+| 688 | PE | 260470 | CORRENTES | R$ 6.000,00 |
+| 689 | PE | 260515 | DORMENTES | R$ 6.000,00 |
+| 690 | PE | 260530 | EXU | R$ 6.000,00 |
+| 691 | PE | 260560 | FLORES | R$ 6.000,00 |
+| 692 | PE | 260570 | FLORESTA | R$ 6.000,00 |
+| 693 | PE | 260630 | GRANITO | R$ 6.000,00 |
+| 694 | PE | 260640 | GRAVATÁ | R$ 6.000,00 |
+| 695 | PE | 260650 | IATI | R$ 6.000,00 |
+| 696 | PE | 260660 | IBIMIRIM | R$ 6.000,00 |
+| 697 | PE | 260690 | IGUARACY | R$ 6.000,00 |
 
-<table><tr></tr><tr><td><p>698</p></td><td><p>PE</p></td><td><p>260710</p></td><td><p>INGAZEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>699</p></td><td><p>PE</p></td><td><p>260730</p></td><td><p>IPUBI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>700</p></td><td><p>PE</p></td><td><p>260740</p></td><td><p>ITACURUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>701</p></td><td><p>PE</p></td><td><p>260770</p></td><td><p>ITAPETIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>702</p></td><td><p>PE</p></td><td><p>260800</p></td><td><p>JATAÚBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>703</p></td><td><p>PE</p></td><td><p>260805</p></td><td><p>JATOBÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>704</p></td><td><p>PE</p></td><td><p>260810</p></td><td><p>JOÃO ALFREDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>705</p></td><td><p>PE</p></td><td><p>260825</p></td><td><p>JUCATI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>706</p></td><td><p>PE</p></td><td><p>260840</p></td><td><p>JUREMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>707</p></td><td><p>PE</p></td><td><p>260870</p></td><td><p>LAGOA DOS GATOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>708</p></td><td><p>PE</p></td><td><p>260875</p></td><td><p>LAGOA GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>709</p></td><td><p>PE</p></td><td><p>260880</p></td><td><p>LAJEDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>710</p></td><td><p>PE</p></td><td><p>260930</p></td><td><p>MIRANDIBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>711</p></td><td><p>PE</p></td><td><p>260970</p></td><td><p>OROBÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>712</p></td><td><p>PE</p></td><td><p>260980</p></td><td><p>OROCÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>713</p></td><td><p>PE</p></td><td><p>260990</p></td><td><p>OURICURI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>714</p></td><td><p>PE</p></td><td><p>261030</p></td><td><p>PARANATAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>715</p></td><td><p>PE</p></td><td><p>261050</p></td><td><p>PASSIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>716</p></td><td><p>PE</p></td><td><p>261080</p></td><td><p>PEDRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>717</p></td><td><p>PE</p></td><td><p>261090</p></td><td><p>PESQUEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>718</p></td><td><p>PE</p></td><td><p>261100</p></td><td><p>PETROLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>719</p></td><td><p>PE</p></td><td><p>261153</p></td><td><p>QUIXABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>720</p></td><td><p>PE</p></td><td><p>261200</p></td><td><p>SAIRÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>721</p></td><td><p>PE</p></td><td><p>261210</p></td><td><p>SALGADINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>722</p></td><td><p>PE</p></td><td><p>261230</p></td><td><p>SALOÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>723</p></td><td><p>PE</p></td><td><p>261245</p></td><td><p>SANTA CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>724</p></td><td><p>PE</p></td><td><p>261247</p></td><td><p>SANTA CRUZ DA BAIXA VERDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>725</p></td><td><p>PE</p></td><td><p>261260</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>726</p></td><td><p>PE</p></td><td><p>261280</p></td><td><p>SANTA TEREZINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>727</p></td><td><p>PE</p></td><td><p>261290</p></td><td><p>SÃO BENEDITO DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>728</p></td><td><p>PE</p></td><td><p>261310</p></td><td><p>SÃO CAITANO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>729</p></td><td><p>PE</p></td><td><p>261320</p></td><td><p>SÃO JOÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>730</p></td><td><p>PE</p></td><td><p>261330</p></td><td><p>SÃO JOAQUIM DO MONTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>731</p></td><td><p>PE</p></td><td><p>261350</p></td><td><p>SÃO JOSÉ DO BELMONTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>732</p></td><td><p>PE</p></td><td><p>261360</p></td><td><p>SÃO JOSÉ DO EGITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>733</p></td><td><p>PE</p></td><td><p>261380</p></td><td><p>SÃO VICENTE FERRER</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>734</p></td><td><p>PE</p></td><td><p>261390</p></td><td><p>SERRA TALHADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>735</p></td><td><p>PE</p></td><td><p>261400</p></td><td><p>SERRITA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>736</p></td><td><p>PE</p></td><td><p>261410</p></td><td><p>SERTÂNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>737</p></td><td><p>PE</p></td><td><p>261430</p></td><td><p>MOREILÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>738</p></td><td><p>PE</p></td><td><p>261440</p></td><td><p>SOLIDÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>739</p></td><td><p>PE</p></td><td><p>261450</p></td><td><p>SURUBIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>740</p></td><td><p>PE</p></td><td><p>261460</p></td><td><p>TABIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>741</p></td><td><p>PE</p></td><td><p>261480</p></td><td><p>TACARATU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>742</p></td><td><p>PE</p></td><td><p>261500</p></td><td><p>TAQUARITINGA DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>743</p></td><td><p>PE</p></td><td><p>261510</p></td><td><p>TEREZINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>744</p></td><td><p>PE</p></td><td><p>261560</p></td><td><p>TRINDADE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>745</p></td><td><p>PE</p></td><td><p>261570</p></td><td><p>TRIUNFO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>746</p></td><td><p>PE</p></td><td><p>261590</p></td><td><p>TUPARETAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>747</p></td><td><p>PE</p></td><td><p>261610</p></td><td><p>VERDEJANTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>748</p></td><td><p>PE</p></td><td><p>261618</p></td><td><p>VERTENTE DO LÉRIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>PE TOTAL</p></td><td><p>R$ 504.000,00</p></td></tr><tr><td><p>749</p></td><td><p>PI</p></td><td><p>220105</p></td><td><p>ASSUNÇÃO DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>750</p></td><td><p>PI</p></td><td><p>220117</p></td><td><p>BARRA DALCÂNTARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>751</p></td><td><p>PI</p></td><td><p>220170</p></td><td><p>BERTOLÍNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>752</p></td><td><p>PI</p></td><td><p>220190</p></td><td><p>BOM JESUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>753</p></td><td><p>PI</p></td><td><p>220192</p></td><td><p>BONFIM DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>754</p></td><td><p>PI</p></td><td><p>220202</p></td><td><p>BURITI DOS MONTES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>755</p></td><td><p>PI</p></td><td><p>220230</p></td><td><p>CANTO DO BURITI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>756</p></td><td><p>PI</p></td><td><p>220265</p></td><td><p>CAXINGÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>757</p></td><td><p>PI</p></td><td><p>220300</p></td><td><p>CRISTALÂNDIA DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>758</p></td><td><p>PI</p></td><td><p>220455</p></td><td><p>GUARIBAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>759</p></td><td><p>PI</p></td><td><p>220470</p></td><td><p>INHUMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>760</p></td><td><p>PI</p></td><td><p>220553</p></td><td><p>JUREMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>761</p></td><td><p>PI</p></td><td><p>220556</p></td><td><p>LAGOA DO BARRO DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>762</p></td><td><p>PI</p></td><td><p>220605</p></td><td><p>MASSAPÊ DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>763</p></td><td><p>PI</p></td><td><p>220670</p></td><td><p>NAZARÉ DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>764</p></td><td><p>PI</p></td><td><p>220760</p></td><td><p>PARNAGUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>765</p></td><td><p>PI</p></td><td><p>220777</p></td><td><p>PATOS DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>766</p></td><td><p>PI</p></td><td><p>220779</p></td><td><p>PAU DARCO DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>767</p></td><td><p>PI</p></td><td><p>220780</p></td><td><p>PAULISTANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>768</p></td><td><p>PI</p></td><td><p>220820</p></td><td><p>PIO IX</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>769</p></td><td><p>PI</p></td><td><p>220830</p></td><td><p>PIRACURUCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>770</p></td><td><p>PI</p></td><td><p>220840</p></td><td><p>PIRIPIRI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>771</p></td><td><p>PI</p></td><td><p>220870</p></td><td><p>REDENÇÃO DO GURGUÉIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>772</p></td><td><p>PI</p></td><td><p>220985</p></td><td><p>SÃO JOÃO DA CANABRAVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>773</p></td><td><p>PI</p></td><td><p>221000</p></td><td><p>SÃO JOÃO DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>774</p></td><td><p>PI</p></td><td><p>221063</p></td><td><p>SEBASTIÃO LEAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>775</p></td><td><p>PI</p></td><td><p>221080</p></td><td><p>SIMPLÍCIO MENDES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>776</p></td><td><p>PI</p></td><td><p>221160</p></td><td><p>VILA NOVA DO PIAUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>PI TOTAL</p></td><td><p>R$ 168.000,00</p></td></tr><tr><td><p>777</p></td><td><p>PR</p></td><td><p>410020</p></td><td><p>ADRIANÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>778</p></td><td><p>PR</p></td><td><p>410130</p></td><td><p>ANTÔNIO OLINTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>779</p></td><td><p>PR</p></td><td><p>410165</p></td><td><p>ARAPUÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>780</p></td><td><p>PR</p></td><td><p>410185</p></td><td><p>ARIRANHA DO IVAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>781</p></td><td><p>PR</p></td><td><p>410290</p></td><td><p>BITURUNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>782</p></td><td><p>PR</p></td><td><p>410304</p></td><td><p>BOA VENTURA DE SÃO ROQUE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>783</p></td><td><p>PR</p></td><td><p>410315</p></td><td><p>BOM JESUS DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>784</p></td><td><p>PR</p></td><td><p>410440</p></td><td><p>CÂNDIDO DE ABREU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>785</p></td><td><p>PR</p></td><td><p>410445</p></td><td><p>CANTAGALO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>786</p></td><td><p>PR</p></td><td><p>410520</p></td><td><p>CERRO AZUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>787</p></td><td><p>PR</p></td><td><p>410600</p></td><td><p>CONGONHINHAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>788</p></td><td><p>PR</p></td><td><p>410645</p></td><td><p>CORONEL DOMINGOS SOARES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>789</p></td><td><p>PR</p></td><td><p>410680</p></td><td><p>CRUZ MACHADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>790</p></td><td><p>PR</p></td><td><p>410754</p></td><td><p>ESPIGÃO ALTO DO IGUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>791</p></td><td><p>PR</p></td><td><p>410773</p></td><td><p>FERNANDES PINHEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>792</p></td><td><p>PR</p></td><td><p>410845</p></td><td><p>FOZ DO JORDÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>793</p></td><td><p>PR</p></td><td><p>410855</p></td><td><p>GODOY MOREIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>794</p></td><td><p>PR</p></td><td><p>410870</p></td><td><p>GRANDES RIOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>795</p></td><td><p>PR</p></td><td><p>410950</p></td><td><p>GUARAQUEÇABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>796</p></td><td><p>PR</p></td><td><p>410965</p></td><td><p>HONÓRIO SERPA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>797</p></td><td><p>PR</p></td><td><p>411020</p></td><td><p>INÁCIO MARTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>798</p></td><td><p>PR</p></td><td><p>411080</p></td><td><p>IRETAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>799</p></td><td><p>PR</p></td><td><p>411250</p></td><td><p>JARDIM ALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>800</p></td><td><p>PR</p></td><td><p>411290</p></td><td><p>JUNDIAÍ DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>801</p></td><td><p>PR</p></td><td><p>411325</p></td><td><p>LARANJAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>802</p></td><td><p>PR</p></td><td><p>411435</p></td><td><p>MANFRINÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>803</p></td><td><p>PR</p></td><td><p>411440</p></td><td><p>MANGUEIRINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>804</p></td><td><p>PR</p></td><td><p>411450</p></td><td><p>MANOEL RIBAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>805</p></td><td><p>PR</p></td><td><p>411510</p></td><td><p>MARILUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>806</p></td><td><p>PR</p></td><td><p>411680</p></td><td><p>NOVA CANTU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>807</p></td><td><p>PR</p></td><td><p>411705</p></td><td><p>NOVA LARANJEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>808</p></td><td><p>PR</p></td><td><p>411721</p></td><td><p>NOVA SANTA BÁRBARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>809</p></td><td><p>PR</p></td><td><p>411727</p></td><td><p>NOVA TEBAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>810</p></td><td><p>PR</p></td><td><p>411730</p></td><td><p>ORTIGUEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>811</p></td><td><p>PR</p></td><td><p>411780</p></td><td><p>PALMITAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>812</p></td><td><p>PR</p></td><td><p>411960</p></td><td><p>PITANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>813</p></td><td><p>PR</p></td><td><p>412015</p></td><td><p>PORTO BARREIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>814</p></td><td><p>PR</p></td><td><p>412060</p></td><td><p>PRUDENTÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>815</p></td><td><p>PR</p></td><td><p>412090</p></td><td><p>QUEDAS DO IGUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>816</p></td><td><p>PR</p></td><td><p>412120</p></td><td><p>QUITANDINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>817</p></td><td><p>PR</p></td><td><p>412150</p></td><td><p>REBOUÇAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>818</p></td><td><p>PR</p></td><td><p>412160</p></td><td><p>RENASCENÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>819</p></td><td><p>PR</p></td><td><p>412170</p></td><td><p>RESERVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>820</p></td><td><p>PR</p></td><td><p>412175</p></td><td><p>RESERVA DO IGUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>821</p></td><td><p>PR</p></td><td><p>412215</p></td><td><p>RIO BONITO DO IGUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>822</p></td><td><p>PR</p></td><td><p>412265</p></td><td><p>ROSÁRIO DO IVAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>823</p></td><td><p>PR</p></td><td><p>412380</p></td><td><p>SANTA IZABEL DO OESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>824</p></td><td><p>PR</p></td><td><p>412385</p></td><td><p>SANTA MARIA DO OESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>825</p></td><td><p>PR</p></td><td><p>412400</p></td><td><p>SANTANA DO ITARARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>826</p></td><td><p>PR</p></td><td><p>412440</p></td><td><p>SANTO ANTÔNIO DO SUDOESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>827</p></td><td><p>PR</p></td><td><p>412470</p></td><td><p>SÃO JERÔNIMO DA SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>828</p></td><td><p>PR</p></td><td><p>412667</p></td><td><p>TAMARANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>829</p></td><td><p>PR</p></td><td><p>412796</p></td><td><p>TURVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>830</p></td><td><p>PR</p></td><td><p>412855</p></td><td><p>VERA CRUZ DO OESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>831</p></td><td><p>PR</p></td><td><p>412863</p></td><td><p>DOUTOR ULYSSES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>PR TOTAL</p></td><td><p>R$ 330.000,00</p></td></tr><tr><td><p>832</p></td><td><p>RJ</p></td><td><p>330090</p></td><td><p>CAMBUCI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>833</p></td><td><p>RJ</p></td><td><p>330385</p></td><td><p>PATY DO ALFERES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>834</p></td><td><p>RJ</p></td><td><p>330410</p></td><td><p>PORCIÚNCULA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>835</p></td><td><p>RJ</p></td><td><p>330513</p></td><td><p>SÃO JOSÉ DE UBÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>836</p></td><td><p>RJ</p></td><td><p>330530</p></td><td><p>SÃO SEBASTIÃO DO ALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>837</p></td><td><p>RJ</p></td><td><p>330540</p></td><td><p>SAPUCAIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>838</p></td><td><p>RJ</p></td><td><p>330560</p></td><td><p>SILVA JARDIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>839</p></td><td><p>RJ</p></td><td><p>330570</p></td><td><p>SUMIDOURO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>840</p></td><td><p>RJ</p></td><td><p>330590</p></td><td><p>TRAJANO DE MORAES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>RJ TOTAL</p></td><td><p>R$ 54.000,00</p></td></tr><tr><td><p>841</p></td><td><p>RN</p></td><td><p>240010</p></td><td><p>ACARI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>842</p></td><td><p>RN</p></td><td><p>240020</p></td><td><p>AÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>843</p></td><td><p>RN</p></td><td><p>240030</p></td><td><p>AFONSO BEZERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>844</p></td><td><p>RN</p></td><td><p>240040</p></td><td><p>ÁGUA NOVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>845</p></td><td><p>RN</p></td><td><p>240050</p></td><td><p>ALEXANDRIA</p></td><td><p>R$ 6.000,00</p></td></tr></table>
+| 698 | PE | 260710 | INGAZEIRA | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 699 | PE | 260730 | IPUBI | R$ 6.000,00 |
+| 700 | PE | 260740 | ITACURUBA | R$ 6.000,00 |
+| 701 | PE | 260770 | ITAPETIM | R$ 6.000,00 |
+| 702 | PE | 260800 | JATAÚBA | R$ 6.000,00 |
+| 703 | PE | 260805 | JATOBÁ | R$ 6.000,00 |
+| 704 | PE | 260810 | JOÃO ALFREDO | R$ 6.000,00 |
+| 705 | PE | 260825 | JUCATI | R$ 6.000,00 |
+| 706 | PE | 260840 | JUREMA | R$ 6.000,00 |
+| 707 | PE | 260870 | LAGOA DOS GATOS | R$ 6.000,00 |
+| 708 | PE | 260875 | LAGOA GRANDE | R$ 6.000,00 |
+| 709 | PE | 260880 | LAJEDO | R$ 6.000,00 |
+| 710 | PE | 260930 | MIRANDIBA | R$ 6.000,00 |
+| 711 | PE | 260970 | OROBÓ | R$ 6.000,00 |
+| 712 | PE | 260980 | OROCÓ | R$ 6.000,00 |
+| 713 | PE | 260990 | OURICURI | R$ 6.000,00 |
+| 714 | PE | 261030 | PARANATAMA | R$ 6.000,00 |
+| 715 | PE | 261050 | PASSIRA | R$ 6.000,00 |
+| 716 | PE | 261080 | PEDRA | R$ 6.000,00 |
+| 717 | PE | 261090 | PESQUEIRA | R$ 6.000,00 |
+| 718 | PE | 261100 | PETROLÂNDIA | R$ 6.000,00 |
+| 719 | PE | 261153 | QUIXABA | R$ 6.000,00 |
+| 720 | PE | 261200 | SAIRÉ | R$ 6.000,00 |
+| 721 | PE | 261210 | SALGADINHO | R$ 6.000,00 |
+| 722 | PE | 261230 | SALOÁ | R$ 6.000,00 |
+| 723 | PE | 261245 | SANTA CRUZ | R$ 6.000,00 |
+| 724 | PE | 261247 | SANTA CRUZ DA BAIXA VERDE | R$ 6.000,00 |
+| 725 | PE | 261260 | SANTA MARIA DA BOA VISTA | R$ 6.000,00 |
+| 726 | PE | 261280 | SANTA TEREZINHA | R$ 6.000,00 |
+| 727 | PE | 261290 | SÃO BENEDITO DO SUL | R$ 6.000,00 |
+| 728 | PE | 261310 | SÃO CAITANO | R$ 6.000,00 |
+| 729 | PE | 261320 | SÃO JOÃO | R$ 6.000,00 |
+| 730 | PE | 261330 | SÃO JOAQUIM DO MONTE | R$ 6.000,00 |
+| 731 | PE | 261350 | SÃO JOSÉ DO BELMONTE | R$ 6.000,00 |
+| 732 | PE | 261360 | SÃO JOSÉ DO EGITO | R$ 6.000,00 |
+| 733 | PE | 261380 | SÃO VICENTE FERRER | R$ 6.000,00 |
+| 734 | PE | 261390 | SERRA TALHADA | R$ 6.000,00 |
+| 735 | PE | 261400 | SERRITA | R$ 6.000,00 |
+| 736 | PE | 261410 | SERTÂNIA | R$ 6.000,00 |
+| 737 | PE | 261430 | MOREILÂNDIA | R$ 6.000,00 |
+| 738 | PE | 261440 | SOLIDÃO | R$ 6.000,00 |
+| 739 | PE | 261450 | SURUBIM | R$ 6.000,00 |
+| 740 | PE | 261460 | TABIRA | R$ 6.000,00 |
+| 741 | PE | 261480 | TACARATU | R$ 6.000,00 |
+| 742 | PE | 261500 | TAQUARITINGA DO NORTE | R$ 6.000,00 |
+| 743 | PE | 261510 | TEREZINHA | R$ 6.000,00 |
+| 744 | PE | 261560 | TRINDADE | R$ 6.000,00 |
+| 745 | PE | 261570 | TRIUNFO | R$ 6.000,00 |
+| 746 | PE | 261590 | TUPARETAMA | R$ 6.000,00 |
+| 747 | PE | 261610 | VERDEJANTE | R$ 6.000,00 |
+| 748 | PE | 261618 | VERTENTE DO LÉRIO | R$ 6.000,00 |
+| PE TOTAL | R$ 504.000,00 |  |  |  |
+| 749 | PI | 220105 | ASSUNÇÃO DO PIAUÍ | R$ 6.000,00 |
+| 750 | PI | 220117 | BARRA DALCÂNTARA | R$ 6.000,00 |
+| 751 | PI | 220170 | BERTOLÍNIA | R$ 6.000,00 |
+| 752 | PI | 220190 | BOM JESUS | R$ 6.000,00 |
+| 753 | PI | 220192 | BONFIM DO PIAUÍ | R$ 6.000,00 |
+| 754 | PI | 220202 | BURITI DOS MONTES | R$ 6.000,00 |
+| 755 | PI | 220230 | CANTO DO BURITI | R$ 6.000,00 |
+| 756 | PI | 220265 | CAXINGÓ | R$ 6.000,00 |
+| 757 | PI | 220300 | CRISTALÂNDIA DO PIAUÍ | R$ 6.000,00 |
+| 758 | PI | 220455 | GUARIBAS | R$ 6.000,00 |
+| 759 | PI | 220470 | INHUMA | R$ 6.000,00 |
+| 760 | PI | 220553 | JUREMA | R$ 6.000,00 |
+| 761 | PI | 220556 | LAGOA DO BARRO DO PIAUÍ | R$ 6.000,00 |
+| 762 | PI | 220605 | MASSAPÊ DO PIAUÍ | R$ 6.000,00 |
+| 763 | PI | 220670 | NAZARÉ DO PIAUÍ | R$ 6.000,00 |
+| 764 | PI | 220760 | PARNAGUÁ | R$ 6.000,00 |
+| 765 | PI | 220777 | PATOS DO PIAUÍ | R$ 6.000,00 |
+| 766 | PI | 220779 | PAU DARCO DO PIAUÍ | R$ 6.000,00 |
+| 767 | PI | 220780 | PAULISTANA | R$ 6.000,00 |
+| 768 | PI | 220820 | PIO IX | R$ 6.000,00 |
+| 769 | PI | 220830 | PIRACURUCA | R$ 6.000,00 |
+| 770 | PI | 220840 | PIRIPIRI | R$ 6.000,00 |
+| 771 | PI | 220870 | REDENÇÃO DO GURGUÉIA | R$ 6.000,00 |
+| 772 | PI | 220985 | SÃO JOÃO DA CANABRAVA | R$ 6.000,00 |
+| 773 | PI | 221000 | SÃO JOÃO DO PIAUÍ | R$ 6.000,00 |
+| 774 | PI | 221063 | SEBASTIÃO LEAL | R$ 6.000,00 |
+| 775 | PI | 221080 | SIMPLÍCIO MENDES | R$ 6.000,00 |
+| 776 | PI | 221160 | VILA NOVA DO PIAUÍ | R$ 6.000,00 |
+| PI TOTAL | R$ 168.000,00 |  |  |  |
+| 777 | PR | 410020 | ADRIANÓPOLIS | R$ 6.000,00 |
+| 778 | PR | 410130 | ANTÔNIO OLINTO | R$ 6.000,00 |
+| 779 | PR | 410165 | ARAPUÃ | R$ 6.000,00 |
+| 780 | PR | 410185 | ARIRANHA DO IVAÍ | R$ 6.000,00 |
+| 781 | PR | 410290 | BITURUNA | R$ 6.000,00 |
+| 782 | PR | 410304 | BOA VENTURA DE SÃO ROQUE | R$ 6.000,00 |
+| 783 | PR | 410315 | BOM JESUS DO SUL | R$ 6.000,00 |
+| 784 | PR | 410440 | CÂNDIDO DE ABREU | R$ 6.000,00 |
+| 785 | PR | 410445 | CANTAGALO | R$ 6.000,00 |
+| 786 | PR | 410520 | CERRO AZUL | R$ 6.000,00 |
+| 787 | PR | 410600 | CONGONHINHAS | R$ 6.000,00 |
+| 788 | PR | 410645 | CORONEL DOMINGOS SOARES | R$ 6.000,00 |
+| 789 | PR | 410680 | CRUZ MACHADO | R$ 6.000,00 |
+| 790 | PR | 410754 | ESPIGÃO ALTO DO IGUAÇU | R$ 6.000,00 |
+| 791 | PR | 410773 | FERNANDES PINHEIRO | R$ 6.000,00 |
+| 792 | PR | 410845 | FOZ DO JORDÃO | R$ 6.000,00 |
+| 793 | PR | 410855 | GODOY MOREIRA | R$ 6.000,00 |
+| 794 | PR | 410870 | GRANDES RIOS | R$ 6.000,00 |
+| 795 | PR | 410950 | GUARAQUEÇABA | R$ 6.000,00 |
+| 796 | PR | 410965 | HONÓRIO SERPA | R$ 6.000,00 |
+| 797 | PR | 411020 | INÁCIO MARTINS | R$ 6.000,00 |
+| 798 | PR | 411080 | IRETAMA | R$ 6.000,00 |
+| 799 | PR | 411250 | JARDIM ALEGRE | R$ 6.000,00 |
+| 800 | PR | 411290 | JUNDIAÍ DO SUL | R$ 6.000,00 |
+| 801 | PR | 411325 | LARANJAL | R$ 6.000,00 |
+| 802 | PR | 411435 | MANFRINÓPOLIS | R$ 6.000,00 |
+| 803 | PR | 411440 | MANGUEIRINHA | R$ 6.000,00 |
+| 804 | PR | 411450 | MANOEL RIBAS | R$ 6.000,00 |
+| 805 | PR | 411510 | MARILUZ | R$ 6.000,00 |
+| 806 | PR | 411680 | NOVA CANTU | R$ 6.000,00 |
+| 807 | PR | 411705 | NOVA LARANJEIRAS | R$ 6.000,00 |
+| 808 | PR | 411721 | NOVA SANTA BÁRBARA | R$ 6.000,00 |
+| 809 | PR | 411727 | NOVA TEBAS | R$ 6.000,00 |
+| 810 | PR | 411730 | ORTIGUEIRA | R$ 6.000,00 |
+| 811 | PR | 411780 | PALMITAL | R$ 6.000,00 |
+| 812 | PR | 411960 | PITANGA | R$ 6.000,00 |
+| 813 | PR | 412015 | PORTO BARREIRO | R$ 6.000,00 |
+| 814 | PR | 412060 | PRUDENTÓPOLIS | R$ 6.000,00 |
+| 815 | PR | 412090 | QUEDAS DO IGUAÇU | R$ 6.000,00 |
+| 816 | PR | 412120 | QUITANDINHA | R$ 6.000,00 |
+| 817 | PR | 412150 | REBOUÇAS | R$ 6.000,00 |
+| 818 | PR | 412160 | RENASCENÇA | R$ 6.000,00 |
+| 819 | PR | 412170 | RESERVA | R$ 6.000,00 |
+| 820 | PR | 412175 | RESERVA DO IGUAÇU | R$ 6.000,00 |
+| 821 | PR | 412215 | RIO BONITO DO IGUAÇU | R$ 6.000,00 |
+| 822 | PR | 412265 | ROSÁRIO DO IVAÍ | R$ 6.000,00 |
+| 823 | PR | 412380 | SANTA IZABEL DO OESTE | R$ 6.000,00 |
+| 824 | PR | 412385 | SANTA MARIA DO OESTE | R$ 6.000,00 |
+| 825 | PR | 412400 | SANTANA DO ITARARÉ | R$ 6.000,00 |
+| 826 | PR | 412440 | SANTO ANTÔNIO DO SUDOESTE | R$ 6.000,00 |
+| 827 | PR | 412470 | SÃO JERÔNIMO DA SERRA | R$ 6.000,00 |
+| 828 | PR | 412667 | TAMARANA | R$ 6.000,00 |
+| 829 | PR | 412796 | TURVO | R$ 6.000,00 |
+| 830 | PR | 412855 | VERA CRUZ DO OESTE | R$ 6.000,00 |
+| 831 | PR | 412863 | DOUTOR ULYSSES | R$ 6.000,00 |
+| PR TOTAL | R$ 330.000,00 |  |  |  |
+| 832 | RJ | 330090 | CAMBUCI | R$ 6.000,00 |
+| 833 | RJ | 330385 | PATY DO ALFERES | R$ 6.000,00 |
+| 834 | RJ | 330410 | PORCIÚNCULA | R$ 6.000,00 |
+| 835 | RJ | 330513 | SÃO JOSÉ DE UBÁ | R$ 6.000,00 |
+| 836 | RJ | 330530 | SÃO SEBASTIÃO DO ALTO | R$ 6.000,00 |
+| 837 | RJ | 330540 | SAPUCAIA | R$ 6.000,00 |
+| 838 | RJ | 330560 | SILVA JARDIM | R$ 6.000,00 |
+| 839 | RJ | 330570 | SUMIDOURO | R$ 6.000,00 |
+| 840 | RJ | 330590 | TRAJANO DE MORAES | R$ 6.000,00 |
+| RJ TOTAL | R$ 54.000,00 |  |  |  |
+| 841 | RN | 240010 | ACARI | R$ 6.000,00 |
+| 842 | RN | 240020 | AÇU | R$ 6.000,00 |
+| 843 | RN | 240030 | AFONSO BEZERRA | R$ 6.000,00 |
+| 844 | RN | 240040 | ÁGUA NOVA | R$ 6.000,00 |
+| 845 | RN | 240050 | ALEXANDRIA | R$ 6.000,00 |
 
-<table><tr></tr><tr><td><p>846</p></td><td><p>RN</p></td><td><p>240060</p></td><td><p>ALMINO AFONSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>847</p></td><td><p>RN</p></td><td><p>240080</p></td><td><p>ANGICOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>848</p></td><td><p>RN</p></td><td><p>240090</p></td><td><p>ANTÔNIO MARTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>849</p></td><td><p>RN</p></td><td><p>240100</p></td><td><p>APODI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>850</p></td><td><p>RN</p></td><td><p>240120</p></td><td><p>ARÊS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>851</p></td><td><p>RN</p></td><td><p>240145</p></td><td><p>BARAÚNA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>852</p></td><td><p>RN</p></td><td><p>240150</p></td><td><p>BARCELONA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>853</p></td><td><p>RN</p></td><td><p>240165</p></td><td><p>BODÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>854</p></td><td><p>RN</p></td><td><p>240170</p></td><td><p>BOM JESUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>855</p></td><td><p>RN</p></td><td><p>240180</p></td><td><p>BREJINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>856</p></td><td><p>RN</p></td><td><p>240200</p></td><td><p>CAICÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>857</p></td><td><p>RN</p></td><td><p>240210</p></td><td><p>CAMPO REDONDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>858</p></td><td><p>RN</p></td><td><p>240220</p></td><td><p>CANGUARETAMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>859</p></td><td><p>RN</p></td><td><p>240230</p></td><td><p>CARAÚBAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>860</p></td><td><p>RN</p></td><td><p>240270</p></td><td><p>CERRO CORÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>861</p></td><td><p>RN</p></td><td><p>240290</p></td><td><p>CORONEL JOÃO PESSOA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>862</p></td><td><p>RN</p></td><td><p>240300</p></td><td><p>CRUZETA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>863</p></td><td><p>RN</p></td><td><p>240320</p></td><td><p>DOUTOR SEVERIANO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>864</p></td><td><p>RN</p></td><td><p>240330</p></td><td><p>ENCANTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>865</p></td><td><p>RN</p></td><td><p>240375</p></td><td><p>FERNANDO PEDROZA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>866</p></td><td><p>RN</p></td><td><p>240390</p></td><td><p>FRANCISCO DANTAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>867</p></td><td><p>RN</p></td><td><p>240400</p></td><td><p>FRUTUOSO GOMES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>868</p></td><td><p>RN</p></td><td><p>240430</p></td><td><p>GOVERNADOR DIX-SEPT ROSADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>869</p></td><td><p>RN</p></td><td><p>240450</p></td><td><p>GUAMARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>870</p></td><td><p>RN</p></td><td><p>240480</p></td><td><p>IPUEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>871</p></td><td><p>RN</p></td><td><p>240485</p></td><td><p>ITAJÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>872</p></td><td><p>RN</p></td><td><p>240490</p></td><td><p>ITAÚ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>873</p></td><td><p>RN</p></td><td><p>240500</p></td><td><p>JAÇANÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>874</p></td><td><p>RN</p></td><td><p>240520</p></td><td><p>JANDUÍS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>875</p></td><td><p>RN</p></td><td><p>240530</p></td><td><p>JANUÁRIO CICCO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>876</p></td><td><p>RN</p></td><td><p>240540</p></td><td><p>JAPI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>877</p></td><td><p>RN</p></td><td><p>240550</p></td><td><p>JARDIM DE ANGICOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>878</p></td><td><p>RN</p></td><td><p>240560</p></td><td><p>JARDIM DE PIRANHAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>879</p></td><td><p>RN</p></td><td><p>240570</p></td><td><p>JARDIM DO SERIDÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>880</p></td><td><p>RN</p></td><td><p>240580</p></td><td><p>JOÃO CÂMARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>881</p></td><td><p>RN</p></td><td><p>240600</p></td><td><p>JOSÉ DA PENHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>882</p></td><td><p>RN</p></td><td><p>240610</p></td><td><p>JUCURUTU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>883</p></td><td><p>RN</p></td><td><p>240630</p></td><td><p>LAGOA DE PEDRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>884</p></td><td><p>RN</p></td><td><p>240660</p></td><td><p>LAGOA SALGADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>885</p></td><td><p>RN</p></td><td><p>240670</p></td><td><p>LAJES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>886</p></td><td><p>RN</p></td><td><p>240680</p></td><td><p>LAJES PINTADAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>887</p></td><td><p>RN</p></td><td><p>240690</p></td><td><p>LUCRÉCIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>888</p></td><td><p>RN</p></td><td><p>240700</p></td><td><p>LUÍS GOMES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>889</p></td><td><p>RN</p></td><td><p>240725</p></td><td><p>MAJOR SALES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>890</p></td><td><p>RN</p></td><td><p>240740</p></td><td><p>MARTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>891</p></td><td><p>RN</p></td><td><p>240760</p></td><td><p>MESSIAS TARGINO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>892</p></td><td><p>RN</p></td><td><p>240780</p></td><td><p>MONTE ALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>893</p></td><td><p>RN</p></td><td><p>240790</p></td><td><p>MONTE DAS GAMELEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>894</p></td><td><p>RN</p></td><td><p>240830</p></td><td><p>NOVA CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>895</p></td><td><p>RN</p></td><td><p>240840</p></td><td><p>OLHO-DÁGUA DO BORGES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>896</p></td><td><p>RN</p></td><td><p>240850</p></td><td><p>OURO BRANCO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>897</p></td><td><p>RN</p></td><td><p>240860</p></td><td><p>PARANÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>898</p></td><td><p>RN</p></td><td><p>240890</p></td><td><p>PARELHAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>899</p></td><td><p>RN</p></td><td><p>240895</p></td><td><p>RIO DO FOGO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>900</p></td><td><p>RN</p></td><td><p>240910</p></td><td><p>PASSA E FICA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>901</p></td><td><p>RN</p></td><td><p>240920</p></td><td><p>PASSAGEM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>902</p></td><td><p>RN</p></td><td><p>240933</p></td><td><p>SANTA MARIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>903</p></td><td><p>RN</p></td><td><p>240940</p></td><td><p>PAU DOS FERROS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>904</p></td><td><p>RN</p></td><td><p>240950</p></td><td><p>PEDRA GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>905</p></td><td><p>RN</p></td><td><p>240960</p></td><td><p>PEDRA PRETA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>906</p></td><td><p>RN</p></td><td><p>240990</p></td><td><p>PENDÊNCIAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>907</p></td><td><p>RN</p></td><td><p>241020</p></td><td><p>PORTALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>908</p></td><td><p>RN</p></td><td><p>241025</p></td><td><p>PORTO DO MANGUE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>909</p></td><td><p>RN</p></td><td><p>241030</p></td><td><p>SERRA CAIADA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>910</p></td><td><p>RN</p></td><td><p>241050</p></td><td><p>RAFAEL FERNANDES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>911</p></td><td><p>RN</p></td><td><p>241060</p></td><td><p>RAFAEL GODEIRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>912</p></td><td><p>RN</p></td><td><p>241070</p></td><td><p>RIACHO DA CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>913</p></td><td><p>RN</p></td><td><p>241080</p></td><td><p>RIACHO DE SANTANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>914</p></td><td><p>RN</p></td><td><p>241100</p></td><td><p>RODOLFO FERNANDES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>915</p></td><td><p>RN</p></td><td><p>241105</p></td><td><p>TIBAU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>916</p></td><td><p>RN</p></td><td><p>241110</p></td><td><p>RUY BARBOSA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>917</p></td><td><p>RN</p></td><td><p>241150</p></td><td><p>SANTO ANTÔNIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>918</p></td><td><p>RN</p></td><td><p>241170</p></td><td><p>SÃO BENTO DO TRAIRÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>919</p></td><td><p>RN</p></td><td><p>241180</p></td><td><p>SÃO FERNANDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>920</p></td><td><p>RN</p></td><td><p>241190</p></td><td><p>SÃO FRANCISCO DO OESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>921</p></td><td><p>RN</p></td><td><p>241210</p></td><td><p>SÃO JOÃO DO SABUGI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>922</p></td><td><p>RN</p></td><td><p>241230</p></td><td><p>SÃO JOSÉ DO CAMPESTRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>923</p></td><td><p>RN</p></td><td><p>241240</p></td><td><p>SÃO JOSÉ DO SERIDÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>924</p></td><td><p>RN</p></td><td><p>241250</p></td><td><p>SÃO MIGUEL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>925</p></td><td><p>RN</p></td><td><p>241255</p></td><td><p>SÃO MIGUEL DO GOSTOSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>926</p></td><td><p>RN</p></td><td><p>241260</p></td><td><p>SÃO PAULO DO POTENGI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>927</p></td><td><p>RN</p></td><td><p>241270</p></td><td><p>SÃO PEDRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>928</p></td><td><p>RN</p></td><td><p>241290</p></td><td><p>SÃO TOMÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>929</p></td><td><p>RN</p></td><td><p>241300</p></td><td><p>SÃO VICENTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>930</p></td><td><p>RN</p></td><td><p>241310</p></td><td><p>SENADOR ELÓI DE SOUZA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>931</p></td><td><p>RN</p></td><td><p>241330</p></td><td><p>SERRA DE SÃO BENTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>932</p></td><td><p>RN</p></td><td><p>241340</p></td><td><p>SERRA NEGRA DO NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>933</p></td><td><p>RN</p></td><td><p>241350</p></td><td><p>SERRINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>934</p></td><td><p>RN</p></td><td><p>241355</p></td><td><p>SERRINHA DOS PINTOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>935</p></td><td><p>RN</p></td><td><p>241360</p></td><td><p>SEVERIANO MELO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>936</p></td><td><p>RN</p></td><td><p>241380</p></td><td><p>TABOLEIRO GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>937</p></td><td><p>RN</p></td><td><p>241390</p></td><td><p>TAIPU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>938</p></td><td><p>RN</p></td><td><p>241400</p></td><td><p>TANGARÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>939</p></td><td><p>RN</p></td><td><p>241410</p></td><td><p>TENENTE ANANIAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>940</p></td><td><p>RN</p></td><td><p>241430</p></td><td><p>TIMBAÚBA DOS BATISTAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>941</p></td><td><p>RN</p></td><td><p>241440</p></td><td><p>TOUROS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>942</p></td><td><p>RN</p></td><td><p>241450</p></td><td><p>UMARIZAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>943</p></td><td><p>RN</p></td><td><p>241470</p></td><td><p>VÁRZEA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>944</p></td><td><p>RN</p></td><td><p>241475</p></td><td><p>VENHA-VER</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>945</p></td><td><p>RN</p></td><td><p>241480</p></td><td><p>VERA CRUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>946</p></td><td><p>RN</p></td><td><p>241490</p></td><td><p>VIÇOSA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>RN TOTAL</p></td><td><p>R$ 636.000,00</p></td></tr><tr><td><p>947</p></td><td><p>RO</p></td><td><p>110032</p></td><td><p>SÃO MIGUEL DO GUAPORÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>948</p></td><td><p>RO</p></td><td><p>110037</p></td><td><p>ALTO ALEGRE DOS PARECIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>949</p></td><td><p>RO</p></td><td><p>110045</p></td><td><p>BURITIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>950</p></td><td><p>RO</p></td><td><p>110070</p></td><td><p>CAMPO NOVO DE RONDÔNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>951</p></td><td><p>RO</p></td><td><p>110100</p></td><td><p>GOVERNADOR JORGE TEIXEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>952</p></td><td><p>RO</p></td><td><p>110110</p></td><td><p>ITAPUÃ DO OESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>953</p></td><td><p>RO</p></td><td><p>110120</p></td><td><p>MINISTRO ANDREAZZA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>954</p></td><td><p>RO</p></td><td><p>110130</p></td><td><p>MIRANTE DA SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>955</p></td><td><p>RO</p></td><td><p>110147</p></td><td><p>PRIMAVERA DE RONDÔNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>956</p></td><td><p>RO</p></td><td><p>110149</p></td><td><p>SÃO FRANCISCO DO GUAPORÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>957</p></td><td><p>RO</p></td><td><p>110175</p></td><td><p>VALE DO ANARI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>958</p></td><td><p>RO</p></td><td><p>110180</p></td><td><p>VALE DO PARAÍSO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>RO TOTAL</p></td><td><p>R$ 72.000,00</p></td></tr><tr><td><p>959</p></td><td><p>RR</p></td><td><p>140015</p></td><td><p>BONFIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>RR TOTAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>960</p></td><td><p>RS</p></td><td><p>430200</p></td><td><p>BARROS CASSAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>961</p></td><td><p>RS</p></td><td><p>430450</p></td><td><p>CANGUÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>962</p></td><td><p>RS</p></td><td><p>430465</p></td><td><p>CAPÃO DO CIPÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>963</p></td><td><p>RS</p></td><td><p>430517</p></td><td><p>CERRO GRANDE DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>964</p></td><td><p>RS</p></td><td><p>430607</p></td><td><p>CRISTAL DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>965</p></td><td><p>RS</p></td><td><p>430635</p></td><td><p>DEZESSEIS DE NOVEMBRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>966</p></td><td><p>RS</p></td><td><p>430650</p></td><td><p>DOM FELICIANO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>967</p></td><td><p>RS</p></td><td><p>430781</p></td><td><p>ESTRELA VELHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>968</p></td><td><p>RS</p></td><td><p>430915</p></td><td><p>GRAMADO XAVIER</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>969</p></td><td><p>RS</p></td><td><p>431113</p></td><td><p>JARI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>970</p></td><td><p>RS</p></td><td><p>431115</p></td><td><p>JÓIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>971</p></td><td><p>RS</p></td><td><p>431125</p></td><td><p>LAGOÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>972</p></td><td><p>RS</p></td><td><p>431342</p></td><td><p>NOVO MACHADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>973</p></td><td><p>RS</p></td><td><p>431406</p></td><td><p>PASSA SETE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>974</p></td><td><p>RS</p></td><td><p>431407</p></td><td><p>PASSO DO SOBRADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>975</p></td><td><p>RS</p></td><td><p>431449</p></td><td><p>PINHEIRINHO DO VALE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>976</p></td><td><p>RS</p></td><td><p>431450</p></td><td><p>PINHEIRO MACHADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>977</p></td><td><p>RS</p></td><td><p>431470</p></td><td><p>PLANALTO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>978</p></td><td><p>RS</p></td><td><p>431532</p></td><td><p>QUEVEDOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>979</p></td><td><p>RS</p></td><td><p>431540</p></td><td><p>REDENTORA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>980</p></td><td><p>RS</p></td><td><p>431630</p></td><td><p>ROQUE GONZALES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>981</p></td><td><p>RS</p></td><td><p>431642</p></td><td><p>SAGRADA FAMÍLIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>982</p></td><td><p>RS</p></td><td><p>431912</p></td><td><p>SÃO MARTINHO DA SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>983</p></td><td><p>RS</p></td><td><p>431915</p></td><td><p>SÃO MIGUEL DAS MISSÕES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>984</p></td><td><p>RS</p></td><td><p>431973</p></td><td><p>SÃO VALÉRIO DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>985</p></td><td><p>RS</p></td><td><p>432026</p></td><td><p>SEGREDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>986</p></td><td><p>RS</p></td><td><p>432067</p></td><td><p>SINIMBU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>987</p></td><td><p>RS</p></td><td><p>432140</p></td><td><p>TENENTE PORTELA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>988</p></td><td><p>RS</p></td><td><p>432215</p></td><td><p>TUNAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>989</p></td><td><p>RS</p></td><td><p>432345</p></td><td><p>VILA NOVA DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>RS TOTAL</p></td><td><p>R$ 180.000,00</p></td></tr><tr><td><p>990</p></td><td><p>SC</p></td><td><p>420005</p></td><td><p>ABDON BATISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>991</p></td><td><p>SC</p></td><td><p>420070</p></td><td><p>ALFREDO WAGNER</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>992</p></td><td><p>SC</p></td><td><p>420090</p></td><td><p>ANGELINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>993</p></td><td><p>SC</p></td><td><p>420208</p></td><td><p>BANDEIRANTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>994</p></td><td><p>SC</p></td><td><p>420213</p></td><td><p>BELA VISTA DO TOLDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>995</p></td><td><p>SC</p></td><td><p>420253</p></td><td><p>BOM JESUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>996</p></td><td><p>SC</p></td><td><p>420315</p></td><td><p>CALMON</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>997</p></td><td><p>SC</p></td><td><p>420445</p></td><td><p>CORONEL MARTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>998</p></td><td><p>SC</p></td><td><p>420535</p></td><td><p>FLOR DO SERTÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>999</p></td><td><p>SC</p></td><td><p>420560</p></td><td><p>GALVÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1000</p></td><td><p>SC</p></td><td><p>420768</p></td><td><p>IPUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1001</p></td><td><p>SC</p></td><td><p>420810</p></td><td><p>ITAIÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1002</p></td><td><p>SC</p></td><td><p>420917</p></td><td><p>JUPIÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1003</p></td><td><p>SC</p></td><td><p>420980</p></td><td><p>LEOBERTO LEAL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1004</p></td><td><p>SC</p></td><td><p>421020</p></td><td><p>MAJOR GERCINO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1005</p></td><td><p>SC</p></td><td><p>421125</p></td><td><p>MORRO GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1006</p></td><td><p>SC</p></td><td><p>421205</p></td><td><p>PALMEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1007</p></td><td><p>SC</p></td><td><p>421507</p></td><td><p>RIQUEZA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1008</p></td><td><p>SC</p></td><td><p>421520</p></td><td><p>ROMELÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1009</p></td><td><p>SC</p></td><td><p>421535</p></td><td><p>SALTINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1010</p></td><td><p>SC</p></td><td><p>421569</p></td><td><p>SANTIAGO DO SUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1011</p></td><td><p>SC</p></td><td><p>421680</p></td><td><p>SÃO JOSÉ DO CERRITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1012</p></td><td><p>SC</p></td><td><p>421775</p></td><td><p>SUL BRASIL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1013</p></td><td><p>SC</p></td><td><p>421885</p></td><td><p>UNIÃO DO OESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1014</p></td><td><p>SC</p></td><td><p>421915</p></td><td><p>VARGEM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>SC TOTAL</p></td><td><p>R$ 150.000,00</p></td></tr></table>
+| 846 | RN | 240060 | ALMINO AFONSO | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 847 | RN | 240080 | ANGICOS | R$ 6.000,00 |
+| 848 | RN | 240090 | ANTÔNIO MARTINS | R$ 6.000,00 |
+| 849 | RN | 240100 | APODI | R$ 6.000,00 |
+| 850 | RN | 240120 | ARÊS | R$ 6.000,00 |
+| 851 | RN | 240145 | BARAÚNA | R$ 6.000,00 |
+| 852 | RN | 240150 | BARCELONA | R$ 6.000,00 |
+| 853 | RN | 240165 | BODÓ | R$ 6.000,00 |
+| 854 | RN | 240170 | BOM JESUS | R$ 6.000,00 |
+| 855 | RN | 240180 | BREJINHO | R$ 6.000,00 |
+| 856 | RN | 240200 | CAICÓ | R$ 6.000,00 |
+| 857 | RN | 240210 | CAMPO REDONDO | R$ 6.000,00 |
+| 858 | RN | 240220 | CANGUARETAMA | R$ 6.000,00 |
+| 859 | RN | 240230 | CARAÚBAS | R$ 6.000,00 |
+| 860 | RN | 240270 | CERRO CORÁ | R$ 6.000,00 |
+| 861 | RN | 240290 | CORONEL JOÃO PESSOA | R$ 6.000,00 |
+| 862 | RN | 240300 | CRUZETA | R$ 6.000,00 |
+| 863 | RN | 240320 | DOUTOR SEVERIANO | R$ 6.000,00 |
+| 864 | RN | 240330 | ENCANTO | R$ 6.000,00 |
+| 865 | RN | 240375 | FERNANDO PEDROZA | R$ 6.000,00 |
+| 866 | RN | 240390 | FRANCISCO DANTAS | R$ 6.000,00 |
+| 867 | RN | 240400 | FRUTUOSO GOMES | R$ 6.000,00 |
+| 868 | RN | 240430 | GOVERNADOR DIX-SEPT ROSADO | R$ 6.000,00 |
+| 869 | RN | 240450 | GUAMARÉ | R$ 6.000,00 |
+| 870 | RN | 240480 | IPUEIRA | R$ 6.000,00 |
+| 871 | RN | 240485 | ITAJÁ | R$ 6.000,00 |
+| 872 | RN | 240490 | ITAÚ | R$ 6.000,00 |
+| 873 | RN | 240500 | JAÇANÃ | R$ 6.000,00 |
+| 874 | RN | 240520 | JANDUÍS | R$ 6.000,00 |
+| 875 | RN | 240530 | JANUÁRIO CICCO | R$ 6.000,00 |
+| 876 | RN | 240540 | JAPI | R$ 6.000,00 |
+| 877 | RN | 240550 | JARDIM DE ANGICOS | R$ 6.000,00 |
+| 878 | RN | 240560 | JARDIM DE PIRANHAS | R$ 6.000,00 |
+| 879 | RN | 240570 | JARDIM DO SERIDÓ | R$ 6.000,00 |
+| 880 | RN | 240580 | JOÃO CÂMARA | R$ 6.000,00 |
+| 881 | RN | 240600 | JOSÉ DA PENHA | R$ 6.000,00 |
+| 882 | RN | 240610 | JUCURUTU | R$ 6.000,00 |
+| 883 | RN | 240630 | LAGOA DE PEDRAS | R$ 6.000,00 |
+| 884 | RN | 240660 | LAGOA SALGADA | R$ 6.000,00 |
+| 885 | RN | 240670 | LAJES | R$ 6.000,00 |
+| 886 | RN | 240680 | LAJES PINTADAS | R$ 6.000,00 |
+| 887 | RN | 240690 | LUCRÉCIA | R$ 6.000,00 |
+| 888 | RN | 240700 | LUÍS GOMES | R$ 6.000,00 |
+| 889 | RN | 240725 | MAJOR SALES | R$ 6.000,00 |
+| 890 | RN | 240740 | MARTINS | R$ 6.000,00 |
+| 891 | RN | 240760 | MESSIAS TARGINO | R$ 6.000,00 |
+| 892 | RN | 240780 | MONTE ALEGRE | R$ 6.000,00 |
+| 893 | RN | 240790 | MONTE DAS GAMELEIRAS | R$ 6.000,00 |
+| 894 | RN | 240830 | NOVA CRUZ | R$ 6.000,00 |
+| 895 | RN | 240840 | OLHO-DÁGUA DO BORGES | R$ 6.000,00 |
+| 896 | RN | 240850 | OURO BRANCO | R$ 6.000,00 |
+| 897 | RN | 240860 | PARANÁ | R$ 6.000,00 |
+| 898 | RN | 240890 | PARELHAS | R$ 6.000,00 |
+| 899 | RN | 240895 | RIO DO FOGO | R$ 6.000,00 |
+| 900 | RN | 240910 | PASSA E FICA | R$ 6.000,00 |
+| 901 | RN | 240920 | PASSAGEM | R$ 6.000,00 |
+| 902 | RN | 240933 | SANTA MARIA | R$ 6.000,00 |
+| 903 | RN | 240940 | PAU DOS FERROS | R$ 6.000,00 |
+| 904 | RN | 240950 | PEDRA GRANDE | R$ 6.000,00 |
+| 905 | RN | 240960 | PEDRA PRETA | R$ 6.000,00 |
+| 906 | RN | 240990 | PENDÊNCIAS | R$ 6.000,00 |
+| 907 | RN | 241020 | PORTALEGRE | R$ 6.000,00 |
+| 908 | RN | 241025 | PORTO DO MANGUE | R$ 6.000,00 |
+| 909 | RN | 241030 | SERRA CAIADA | R$ 6.000,00 |
+| 910 | RN | 241050 | RAFAEL FERNANDES | R$ 6.000,00 |
+| 911 | RN | 241060 | RAFAEL GODEIRO | R$ 6.000,00 |
+| 912 | RN | 241070 | RIACHO DA CRUZ | R$ 6.000,00 |
+| 913 | RN | 241080 | RIACHO DE SANTANA | R$ 6.000,00 |
+| 914 | RN | 241100 | RODOLFO FERNANDES | R$ 6.000,00 |
+| 915 | RN | 241105 | TIBAU | R$ 6.000,00 |
+| 916 | RN | 241110 | RUY BARBOSA | R$ 6.000,00 |
+| 917 | RN | 241150 | SANTO ANTÔNIO | R$ 6.000,00 |
+| 918 | RN | 241170 | SÃO BENTO DO TRAIRÍ | R$ 6.000,00 |
+| 919 | RN | 241180 | SÃO FERNANDO | R$ 6.000,00 |
+| 920 | RN | 241190 | SÃO FRANCISCO DO OESTE | R$ 6.000,00 |
+| 921 | RN | 241210 | SÃO JOÃO DO SABUGI | R$ 6.000,00 |
+| 922 | RN | 241230 | SÃO JOSÉ DO CAMPESTRE | R$ 6.000,00 |
+| 923 | RN | 241240 | SÃO JOSÉ DO SERIDÓ | R$ 6.000,00 |
+| 924 | RN | 241250 | SÃO MIGUEL | R$ 6.000,00 |
+| 925 | RN | 241255 | SÃO MIGUEL DO GOSTOSO | R$ 6.000,00 |
+| 926 | RN | 241260 | SÃO PAULO DO POTENGI | R$ 6.000,00 |
+| 927 | RN | 241270 | SÃO PEDRO | R$ 6.000,00 |
+| 928 | RN | 241290 | SÃO TOMÉ | R$ 6.000,00 |
+| 929 | RN | 241300 | SÃO VICENTE | R$ 6.000,00 |
+| 930 | RN | 241310 | SENADOR ELÓI DE SOUZA | R$ 6.000,00 |
+| 931 | RN | 241330 | SERRA DE SÃO BENTO | R$ 6.000,00 |
+| 932 | RN | 241340 | SERRA NEGRA DO NORTE | R$ 6.000,00 |
+| 933 | RN | 241350 | SERRINHA | R$ 6.000,00 |
+| 934 | RN | 241355 | SERRINHA DOS PINTOS | R$ 6.000,00 |
+| 935 | RN | 241360 | SEVERIANO MELO | R$ 6.000,00 |
+| 936 | RN | 241380 | TABOLEIRO GRANDE | R$ 6.000,00 |
+| 937 | RN | 241390 | TAIPU | R$ 6.000,00 |
+| 938 | RN | 241400 | TANGARÁ | R$ 6.000,00 |
+| 939 | RN | 241410 | TENENTE ANANIAS | R$ 6.000,00 |
+| 940 | RN | 241430 | TIMBAÚBA DOS BATISTAS | R$ 6.000,00 |
+| 941 | RN | 241440 | TOUROS | R$ 6.000,00 |
+| 942 | RN | 241450 | UMARIZAL | R$ 6.000,00 |
+| 943 | RN | 241470 | VÁRZEA | R$ 6.000,00 |
+| 944 | RN | 241475 | VENHA-VER | R$ 6.000,00 |
+| 945 | RN | 241480 | VERA CRUZ | R$ 6.000,00 |
+| 946 | RN | 241490 | VIÇOSA | R$ 6.000,00 |
+| RN TOTAL | R$ 636.000,00 |  |  |  |
+| 947 | RO | 110032 | SÃO MIGUEL DO GUAPORÉ | R$ 6.000,00 |
+| 948 | RO | 110037 | ALTO ALEGRE DOS PARECIS | R$ 6.000,00 |
+| 949 | RO | 110045 | BURITIS | R$ 6.000,00 |
+| 950 | RO | 110070 | CAMPO NOVO DE RONDÔNIA | R$ 6.000,00 |
+| 951 | RO | 110100 | GOVERNADOR JORGE TEIXEIRA | R$ 6.000,00 |
+| 952 | RO | 110110 | ITAPUÃ DO OESTE | R$ 6.000,00 |
+| 953 | RO | 110120 | MINISTRO ANDREAZZA | R$ 6.000,00 |
+| 954 | RO | 110130 | MIRANTE DA SERRA | R$ 6.000,00 |
+| 955 | RO | 110147 | PRIMAVERA DE RONDÔNIA | R$ 6.000,00 |
+| 956 | RO | 110149 | SÃO FRANCISCO DO GUAPORÉ | R$ 6.000,00 |
+| 957 | RO | 110175 | VALE DO ANARI | R$ 6.000,00 |
+| 958 | RO | 110180 | VALE DO PARAÍSO | R$ 6.000,00 |
+| RO TOTAL | R$ 72.000,00 |  |  |  |
+| 959 | RR | 140015 | BONFIM | R$ 6.000,00 |
+| RR TOTAL | R$ 6.000,00 |  |  |  |
+| 960 | RS | 430200 | BARROS CASSAL | R$ 6.000,00 |
+| 961 | RS | 430450 | CANGUÇU | R$ 6.000,00 |
+| 962 | RS | 430465 | CAPÃO DO CIPÓ | R$ 6.000,00 |
+| 963 | RS | 430517 | CERRO GRANDE DO SUL | R$ 6.000,00 |
+| 964 | RS | 430607 | CRISTAL DO SUL | R$ 6.000,00 |
+| 965 | RS | 430635 | DEZESSEIS DE NOVEMBRO | R$ 6.000,00 |
+| 966 | RS | 430650 | DOM FELICIANO | R$ 6.000,00 |
+| 967 | RS | 430781 | ESTRELA VELHA | R$ 6.000,00 |
+| 968 | RS | 430915 | GRAMADO XAVIER | R$ 6.000,00 |
+| 969 | RS | 431113 | JARI | R$ 6.000,00 |
+| 970 | RS | 431115 | JÓIA | R$ 6.000,00 |
+| 971 | RS | 431125 | LAGOÃO | R$ 6.000,00 |
+| 972 | RS | 431342 | NOVO MACHADO | R$ 6.000,00 |
+| 973 | RS | 431406 | PASSA SETE | R$ 6.000,00 |
+| 974 | RS | 431407 | PASSO DO SOBRADO | R$ 6.000,00 |
+| 975 | RS | 431449 | PINHEIRINHO DO VALE | R$ 6.000,00 |
+| 976 | RS | 431450 | PINHEIRO MACHADO | R$ 6.000,00 |
+| 977 | RS | 431470 | PLANALTO | R$ 6.000,00 |
+| 978 | RS | 431532 | QUEVEDOS | R$ 6.000,00 |
+| 979 | RS | 431540 | REDENTORA | R$ 6.000,00 |
+| 980 | RS | 431630 | ROQUE GONZALES | R$ 6.000,00 |
+| 981 | RS | 431642 | SAGRADA FAMÍLIA | R$ 6.000,00 |
+| 982 | RS | 431912 | SÃO MARTINHO DA SERRA | R$ 6.000,00 |
+| 983 | RS | 431915 | SÃO MIGUEL DAS MISSÕES | R$ 6.000,00 |
+| 984 | RS | 431973 | SÃO VALÉRIO DO SUL | R$ 6.000,00 |
+| 985 | RS | 432026 | SEGREDO | R$ 6.000,00 |
+| 986 | RS | 432067 | SINIMBU | R$ 6.000,00 |
+| 987 | RS | 432140 | TENENTE PORTELA | R$ 6.000,00 |
+| 988 | RS | 432215 | TUNAS | R$ 6.000,00 |
+| 989 | RS | 432345 | VILA NOVA DO SUL | R$ 6.000,00 |
+| RS TOTAL | R$ 180.000,00 |  |  |  |
+| 990 | SC | 420005 | ABDON BATISTA | R$ 6.000,00 |
+| 991 | SC | 420070 | ALFREDO WAGNER | R$ 6.000,00 |
+| 992 | SC | 420090 | ANGELINA | R$ 6.000,00 |
+| 993 | SC | 420208 | BANDEIRANTE | R$ 6.000,00 |
+| 994 | SC | 420213 | BELA VISTA DO TOLDO | R$ 6.000,00 |
+| 995 | SC | 420253 | BOM JESUS | R$ 6.000,00 |
+| 996 | SC | 420315 | CALMON | R$ 6.000,00 |
+| 997 | SC | 420445 | CORONEL MARTINS | R$ 6.000,00 |
+| 998 | SC | 420535 | FLOR DO SERTÃO | R$ 6.000,00 |
+| 999 | SC | 420560 | GALVÃO | R$ 6.000,00 |
+| 1000 | SC | 420768 | IPUAÇU | R$ 6.000,00 |
+| 1001 | SC | 420810 | ITAIÓPOLIS | R$ 6.000,00 |
+| 1002 | SC | 420917 | JUPIÁ | R$ 6.000,00 |
+| 1003 | SC | 420980 | LEOBERTO LEAL | R$ 6.000,00 |
+| 1004 | SC | 421020 | MAJOR GERCINO | R$ 6.000,00 |
+| 1005 | SC | 421125 | MORRO GRANDE | R$ 6.000,00 |
+| 1006 | SC | 421205 | PALMEIRA | R$ 6.000,00 |
+| 1007 | SC | 421507 | RIQUEZA | R$ 6.000,00 |
+| 1008 | SC | 421520 | ROMELÂNDIA | R$ 6.000,00 |
+| 1009 | SC | 421535 | SALTINHO | R$ 6.000,00 |
+| 1010 | SC | 421569 | SANTIAGO DO SUL | R$ 6.000,00 |
+| 1011 | SC | 421680 | SÃO JOSÉ DO CERRITO | R$ 6.000,00 |
+| 1012 | SC | 421775 | SUL BRASIL | R$ 6.000,00 |
+| 1013 | SC | 421885 | UNIÃO DO OESTE | R$ 6.000,00 |
+| 1014 | SC | 421915 | VARGEM | R$ 6.000,00 |
+| SC TOTAL | R$ 150.000,00 |  |  |  |
 
-<table><tr></tr><tr><td><p>1015</p></td><td><p>SE</p></td><td><p>280020</p></td><td><p>AQUIDABÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1016</p></td><td><p>SE</p></td><td><p>280040</p></td><td><p>ARAUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1017</p></td><td><p>SE</p></td><td><p>280067</p></td><td><p>BOQUIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1018</p></td><td><p>SE</p></td><td><p>280130</p></td><td><p>CAPELA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1019</p></td><td><p>SE</p></td><td><p>280140</p></td><td><p>CARIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1020</p></td><td><p>SE</p></td><td><p>280160</p></td><td><p>CEDRO DE SÃO JOÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1021</p></td><td><p>SE</p></td><td><p>280170</p></td><td><p>CRISTINÁPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1022</p></td><td><p>SE</p></td><td><p>280190</p></td><td><p>CUMBE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1023</p></td><td><p>SE</p></td><td><p>280230</p></td><td><p>FREI PAULO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1024</p></td><td><p>SE</p></td><td><p>280280</p></td><td><p>INDIAROBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1025</p></td><td><p>SE</p></td><td><p>280320</p></td><td><p>ITAPORANGA DAJUDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1026</p></td><td><p>SE</p></td><td><p>280440</p></td><td><p>NEÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1027</p></td><td><p>SE</p></td><td><p>280445</p></td><td><p>NOSSA SENHORA APARECIDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1028</p></td><td><p>SE</p></td><td><p>280470</p></td><td><p>NOSSA SENHORA DE LOURDES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1029</p></td><td><p>SE</p></td><td><p>280490</p></td><td><p>PACATUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1030</p></td><td><p>SE</p></td><td><p>280550</p></td><td><p>POÇO VERDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1031</p></td><td><p>SE</p></td><td><p>280570</p></td><td><p>PROPRIÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1032</p></td><td><p>SE</p></td><td><p>280580</p></td><td><p>RIACHÃO DO DANTAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1033</p></td><td><p>SE</p></td><td><p>280600</p></td><td><p>RIBEIRÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1034</p></td><td><p>SE</p></td><td><p>280630</p></td><td><p>SANTA LUZIA DO ITANHY</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1035</p></td><td><p>SE</p></td><td><p>280700</p></td><td><p>SÃO MIGUEL DO ALEIXO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1036</p></td><td><p>SE</p></td><td><p>280710</p></td><td><p>SIMÃO DIAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1037</p></td><td><p>SE</p></td><td><p>280730</p></td><td><p>TELHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1038</p></td><td><p>SE</p></td><td><p>280750</p></td><td><p>TOMAR DO GERU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1039</p></td><td><p>SE</p></td><td><p>280760</p></td><td><p>UMBAÚBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>SE TOTAL</p></td><td><p>R$ 150.000,00</p></td></tr><tr><td><p>1040</p></td><td><p>SP</p></td><td><p>350120</p></td><td><p>ÁLVARES FLORENCE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1041</p></td><td><p>SP</p></td><td><p>350260</p></td><td><p>APARECIDA DOESTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1042</p></td><td><p>SP</p></td><td><p>350270</p></td><td><p>APIAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1043</p></td><td><p>SP</p></td><td><p>350390</p></td><td><p>ARUJÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1044</p></td><td><p>SP</p></td><td><p>350500</p></td><td><p>BARÃO DE ANTONINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1045</p></td><td><p>SP</p></td><td><p>350540</p></td><td><p>BARRA DO TURVO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1046</p></td><td><p>SP</p></td><td><p>350660</p></td><td><p>BIRITIBA-MIRIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1047</p></td><td><p>SP</p></td><td><p>350690</p></td><td><p>BOFETE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1048</p></td><td><p>SP</p></td><td><p>350800</p></td><td><p>BURI</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1049</p></td><td><p>SP</p></td><td><p>350910</p></td><td><p>CAIUÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1050</p></td><td><p>SP</p></td><td><p>350945</p></td><td><p>CAMPINA DO MONTE ALEGRE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1051</p></td><td><p>SP</p></td><td><p>351020</p></td><td><p>CAPÃO BONITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1052</p></td><td><p>SP</p></td><td><p>351100</p></td><td><p>CASTILHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1053</p></td><td><p>SP</p></td><td><p>351260</p></td><td><p>CORONEL MACEDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1054</p></td><td><p>SP</p></td><td><p>351480</p></td><td><p>ELDORADO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1055</p></td><td><p>SP</p></td><td><p>351510</p></td><td><p>EMBU-GUAÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1056</p></td><td><p>SP</p></td><td><p>351535</p></td><td><p>EUCLIDES DA CUNHA PAULISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1057</p></td><td><p>SP</p></td><td><p>351565</p></td><td><p>FERNÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1058</p></td><td><p>SP</p></td><td><p>351610</p></td><td><p>FLORÍNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1059</p></td><td><p>SP</p></td><td><p>351885</p></td><td><p>GUATAPARÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1060</p></td><td><p>SP</p></td><td><p>351950</p></td><td><p>IBIRAREMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1061</p></td><td><p>SP</p></td><td><p>352042</p></td><td><p>ILHA COMPRIDA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1062</p></td><td><p>SP</p></td><td><p>352100</p></td><td><p>IPERÓ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1063</p></td><td><p>SP</p></td><td><p>352170</p></td><td><p>ITABERÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1064</p></td><td><p>SP</p></td><td><p>352215</p></td><td><p>ITAÓCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1065</p></td><td><p>SP</p></td><td><p>352240</p></td><td><p>ITAPEVA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1066</p></td><td><p>SP</p></td><td><p>352265</p></td><td><p>ITAPIRAPUÃ PAULISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1067</p></td><td><p>SP</p></td><td><p>352280</p></td><td><p>ITAPORANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1068</p></td><td><p>SP</p></td><td><p>352300</p></td><td><p>ITAPURA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1069</p></td><td><p>SP</p></td><td><p>352320</p></td><td><p>ITARARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1070</p></td><td><p>SP</p></td><td><p>352460</p></td><td><p>JACUPIRANGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1071</p></td><td><p>SP</p></td><td><p>352610</p></td><td><p>JUQUIÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1072</p></td><td><p>SP</p></td><td><p>352620</p></td><td><p>JUQUITIBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1073</p></td><td><p>SP</p></td><td><p>352990</p></td><td><p>MIRACATU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1074</p></td><td><p>SP</p></td><td><p>353020</p></td><td><p>MIRANTE DO PARANAPANEMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1075</p></td><td><p>SP</p></td><td><p>353040</p></td><td><p>MIRASSOLÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1076</p></td><td><p>SP</p></td><td><p>353205</p></td><td><p>MOTUCA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1077</p></td><td><p>SP</p></td><td><p>353230</p></td><td><p>NATIVIDADE DA SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1078</p></td><td><p>SP</p></td><td><p>353284</p></td><td><p>NOVA CANAÃ PAULISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1079</p></td><td><p>SP</p></td><td><p>353620</p></td><td><p>PARIQUERA-AÇU</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1080</p></td><td><p>SP</p></td><td><p>353720</p></td><td><p>PEDRO DE TOLEDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1081</p></td><td><p>SP</p></td><td><p>353780</p></td><td><p>PIEDADE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1082</p></td><td><p>SP</p></td><td><p>353910</p></td><td><p>PIRAPORA DO BOM JESUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1083</p></td><td><p>SP</p></td><td><p>353950</p></td><td><p>PITANGUEIRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1084</p></td><td><p>SP</p></td><td><p>353970</p></td><td><p>PLATINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1085</p></td><td><p>SP</p></td><td><p>354050</p></td><td><p>PORANGABA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1086</p></td><td><p>SP</p></td><td><p>354090</p></td><td><p>PRADÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1087</p></td><td><p>SP</p></td><td><p>354190</p></td><td><p>QUELUZ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1088</p></td><td><p>SP</p></td><td><p>354260</p></td><td><p>REGISTRO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1089</p></td><td><p>SP</p></td><td><p>354280</p></td><td><p>RIBEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1090</p></td><td><p>SP</p></td><td><p>354325</p></td><td><p>RIBEIRÃO GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1091</p></td><td><p>SP</p></td><td><p>354350</p></td><td><p>RIVERSUL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1092</p></td><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1093</p></td><td><p>SP</p></td><td><p>354425</p></td><td><p>ROSANA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1094</p></td><td><p>SP</p></td><td><p>354450</p></td><td><p>RUBINÉIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1095</p></td><td><p>SP</p></td><td><p>354540</p></td><td><p>SALTO GRANDE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1096</p></td><td><p>SP</p></td><td><p>354550</p></td><td><p>SANDOVALINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1097</p></td><td><p>SP</p></td><td><p>354625</p></td><td><p>SANTA CRUZ DA ESPERANÇA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1098</p></td><td><p>SP</p></td><td><p>354680</p></td><td><p>SANTA ISABEL</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1099</p></td><td><p>SP</p></td><td><p>354950</p></td><td><p>SÃO JOSÉ DA BELA VISTA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1100</p></td><td><p>SP</p></td><td><p>355020</p></td><td><p>SÃO MIGUEL ARCANJO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1101</p></td><td><p>SP</p></td><td><p>355110</p></td><td><p>SARAPUÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1102</p></td><td><p>SP</p></td><td><p>355180</p></td><td><p>SETE BARRAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1103</p></td><td><p>SP</p></td><td><p>355255</p></td><td><p>SUZANÁPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1104</p></td><td><p>SP</p></td><td><p>355350</p></td><td><p>TAPIRAÍ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1105</p></td><td><p>SP</p></td><td><p>355380</p></td><td><p>TAQUARITUBA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1106</p></td><td><p>SP</p></td><td><p>355430</p></td><td><p>TEODORO SAMPAIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>SP TOTAL</p></td><td><p>R$ 402.000,00</p></td></tr><tr><td><p>1107</p></td><td><p>TO</p></td><td><p>170040</p></td><td><p>ALMAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1108</p></td><td><p>TO</p></td><td><p>170130</p></td><td><p>ARAGOMINAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1109</p></td><td><p>TO</p></td><td><p>170190</p></td><td><p>ARAGUACEMA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1110</p></td><td><p>TO</p></td><td><p>170220</p></td><td><p>ARAGUATINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1111</p></td><td><p>TO</p></td><td><p>170240</p></td><td><p>ARRAIAS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1112</p></td><td><p>TO</p></td><td><p>170270</p></td><td><p>AURORA DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1113</p></td><td><p>TO</p></td><td><p>170290</p></td><td><p>AXIXÁ DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1114</p></td><td><p>TO</p></td><td><p>170380</p></td><td><p>BURITI DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1115</p></td><td><p>TO</p></td><td><p>170382</p></td><td><p>CACHOEIRINHA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1116</p></td><td><p>TO</p></td><td><p>170384</p></td><td><p>CAMPOS LINDOS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1117</p></td><td><p>TO</p></td><td><p>170389</p></td><td><p>CARRASCO BONITO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1118</p></td><td><p>TO</p></td><td><p>170390</p></td><td><p>CASEARA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1119</p></td><td><p>TO</p></td><td><p>170410</p></td><td><p>CENTENÁRIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1120</p></td><td><p>TO</p></td><td><p>170560</p></td><td><p>CONCEIÇÃO DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1121</p></td><td><p>TO</p></td><td><p>170600</p></td><td><p>COUTO MAGALHÃES</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1122</p></td><td><p>TO</p></td><td><p>170650</p></td><td><p>DARCINÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1123</p></td><td><p>TO</p></td><td><p>170720</p></td><td><p>DOIS IRMÃOS DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1124</p></td><td><p>TO</p></td><td><p>170900</p></td><td><p>GOIATINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1125</p></td><td><p>TO</p></td><td><p>171050</p></td><td><p>ITACAJÁ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1126</p></td><td><p>TO</p></td><td><p>171090</p></td><td><p>ITAPIRATINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1127</p></td><td><p>TO</p></td><td><p>171180</p></td><td><p>JUARINA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1128</p></td><td><p>TO</p></td><td><p>171195</p></td><td><p>LAGOA DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1129</p></td><td><p>TO</p></td><td><p>171215</p></td><td><p>LAVANDEIRA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1130</p></td><td><p>TO</p></td><td><p>171245</p></td><td><p>LUZINÓPOLIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1131</p></td><td><p>TO</p></td><td><p>171270</p></td><td><p>MATEIROS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1132</p></td><td><p>TO</p></td><td><p>171280</p></td><td><p>MAURILÂNDIA DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1133</p></td><td><p>TO</p></td><td><p>171360</p></td><td><p>MONTE DO CARMO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1134</p></td><td><p>TO</p></td><td><p>171380</p></td><td><p>PALMEIRAS DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1135</p></td><td><p>TO</p></td><td><p>171430</p></td><td><p>NAZARÉ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1136</p></td><td><p>TO</p></td><td><p>171500</p></td><td><p>NOVA ROSALÂNDIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1137</p></td><td><p>TO</p></td><td><p>171510</p></td><td><p>NOVO ACORDO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1138</p></td><td><p>TO</p></td><td><p>171525</p></td><td><p>NOVO JARDIM</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1139</p></td><td><p>TO</p></td><td><p>171570</p></td><td><p>PALMEIRANTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1140</p></td><td><p>TO</p></td><td><p>171620</p></td><td><p>PARANÃ</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1141</p></td><td><p>TO</p></td><td><p>171700</p></td><td><p>PINDORAMA DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1142</p></td><td><p>TO</p></td><td><p>171780</p></td><td><p>PONTE ALTA DO BOM JESUS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1143</p></td><td><p>TO</p></td><td><p>171800</p></td><td><p>PORTO ALEGRE DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1144</p></td><td><p>TO</p></td><td><p>171830</p></td><td><p>PRAIA NORTE</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1145</p></td><td><p>TO</p></td><td><p>171855</p></td><td><p>RIACHINHO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1146</p></td><td><p>TO</p></td><td><p>171865</p></td><td><p>RIO DA CONCEIÇÃO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1147</p></td><td><p>TO</p></td><td><p>171870</p></td><td><p>RIO DOS BOIS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1148</p></td><td><p>TO</p></td><td><p>171875</p></td><td><p>RIO SONO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1149</p></td><td><p>TO</p></td><td><p>171880</p></td><td><p>SAMPAIO</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1150</p></td><td><p>TO</p></td><td><p>171890</p></td><td><p>SANTA ROSA DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1151</p></td><td><p>TO</p></td><td><p>172000</p></td><td><p>SANTA TEREZINHA DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1152</p></td><td><p>TO</p></td><td><p>172010</p></td><td><p>SÃO BENTO DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1153</p></td><td><p>TO</p></td><td><p>172015</p></td><td><p>SÃO FÉLIX DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1154</p></td><td><p>TO</p></td><td><p>172025</p></td><td><p>SÃO SALVADOR DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1155</p></td><td><p>TO</p></td><td><p>172030</p></td><td><p>SÃO SEBASTIÃO DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1156</p></td><td><p>TO</p></td><td><p>172080</p></td><td><p>SÍTIO NOVO DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1157</p></td><td><p>TO</p></td><td><p>172090</p></td><td><p>TAGUATINGA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1158</p></td><td><p>TO</p></td><td><p>172093</p></td><td><p>TAIPAS DO TOCANTINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1159</p></td><td><p>TO</p></td><td><p>172110</p></td><td><p>TOCANTÍNIA</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>1160</p></td><td><p>TO</p></td><td><p>172130</p></td><td><p>TUPIRATINS</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>TO TOTAL</p></td><td><p>R$ 324.000,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>R$ 6.972.000,00</p></td></tr></table>
+| 1015 | SE | 280020 | AQUIDABÃ | R$ 6.000,00 |
+| --- | --- | --- | --- | --- |
+| 1016 | SE | 280040 | ARAUÁ | R$ 6.000,00 |
+| 1017 | SE | 280067 | BOQUIM | R$ 6.000,00 |
+| 1018 | SE | 280130 | CAPELA | R$ 6.000,00 |
+| 1019 | SE | 280140 | CARIRA | R$ 6.000,00 |
+| 1020 | SE | 280160 | CEDRO DE SÃO JOÃO | R$ 6.000,00 |
+| 1021 | SE | 280170 | CRISTINÁPOLIS | R$ 6.000,00 |
+| 1022 | SE | 280190 | CUMBE | R$ 6.000,00 |
+| 1023 | SE | 280230 | FREI PAULO | R$ 6.000,00 |
+| 1024 | SE | 280280 | INDIAROBA | R$ 6.000,00 |
+| 1025 | SE | 280320 | ITAPORANGA DAJUDA | R$ 6.000,00 |
+| 1026 | SE | 280440 | NEÓPOLIS | R$ 6.000,00 |
+| 1027 | SE | 280445 | NOSSA SENHORA APARECIDA | R$ 6.000,00 |
+| 1028 | SE | 280470 | NOSSA SENHORA DE LOURDES | R$ 6.000,00 |
+| 1029 | SE | 280490 | PACATUBA | R$ 6.000,00 |
+| 1030 | SE | 280550 | POÇO VERDE | R$ 6.000,00 |
+| 1031 | SE | 280570 | PROPRIÁ | R$ 6.000,00 |
+| 1032 | SE | 280580 | RIACHÃO DO DANTAS | R$ 6.000,00 |
+| 1033 | SE | 280600 | RIBEIRÓPOLIS | R$ 6.000,00 |
+| 1034 | SE | 280630 | SANTA LUZIA DO ITANHY | R$ 6.000,00 |
+| 1035 | SE | 280700 | SÃO MIGUEL DO ALEIXO | R$ 6.000,00 |
+| 1036 | SE | 280710 | SIMÃO DIAS | R$ 6.000,00 |
+| 1037 | SE | 280730 | TELHA | R$ 6.000,00 |
+| 1038 | SE | 280750 | TOMAR DO GERU | R$ 6.000,00 |
+| 1039 | SE | 280760 | UMBAÚBA | R$ 6.000,00 |
+| SE TOTAL | R$ 150.000,00 |  |  |  |
+| 1040 | SP | 350120 | ÁLVARES FLORENCE | R$ 6.000,00 |
+| 1041 | SP | 350260 | APARECIDA DOESTE | R$ 6.000,00 |
+| 1042 | SP | 350270 | APIAÍ | R$ 6.000,00 |
+| 1043 | SP | 350390 | ARUJÁ | R$ 6.000,00 |
+| 1044 | SP | 350500 | BARÃO DE ANTONINA | R$ 6.000,00 |
+| 1045 | SP | 350540 | BARRA DO TURVO | R$ 6.000,00 |
+| 1046 | SP | 350660 | BIRITIBA-MIRIM | R$ 6.000,00 |
+| 1047 | SP | 350690 | BOFETE | R$ 6.000,00 |
+| 1048 | SP | 350800 | BURI | R$ 6.000,00 |
+| 1049 | SP | 350910 | CAIUÁ | R$ 6.000,00 |
+| 1050 | SP | 350945 | CAMPINA DO MONTE ALEGRE | R$ 6.000,00 |
+| 1051 | SP | 351020 | CAPÃO BONITO | R$ 6.000,00 |
+| 1052 | SP | 351100 | CASTILHO | R$ 6.000,00 |
+| 1053 | SP | 351260 | CORONEL MACEDO | R$ 6.000,00 |
+| 1054 | SP | 351480 | ELDORADO | R$ 6.000,00 |
+| 1055 | SP | 351510 | EMBU-GUAÇU | R$ 6.000,00 |
+| 1056 | SP | 351535 | EUCLIDES DA CUNHA PAULISTA | R$ 6.000,00 |
+| 1057 | SP | 351565 | FERNÃO | R$ 6.000,00 |
+| 1058 | SP | 351610 | FLORÍNIA | R$ 6.000,00 |
+| 1059 | SP | 351885 | GUATAPARÁ | R$ 6.000,00 |
+| 1060 | SP | 351950 | IBIRAREMA | R$ 6.000,00 |
+| 1061 | SP | 352042 | ILHA COMPRIDA | R$ 6.000,00 |
+| 1062 | SP | 352100 | IPERÓ | R$ 6.000,00 |
+| 1063 | SP | 352170 | ITABERÁ | R$ 6.000,00 |
+| 1064 | SP | 352215 | ITAÓCA | R$ 6.000,00 |
+| 1065 | SP | 352240 | ITAPEVA | R$ 6.000,00 |
+| 1066 | SP | 352265 | ITAPIRAPUÃ PAULISTA | R$ 6.000,00 |
+| 1067 | SP | 352280 | ITAPORANGA | R$ 6.000,00 |
+| 1068 | SP | 352300 | ITAPURA | R$ 6.000,00 |
+| 1069 | SP | 352320 | ITARARÉ | R$ 6.000,00 |
+| 1070 | SP | 352460 | JACUPIRANGA | R$ 6.000,00 |
+| 1071 | SP | 352610 | JUQUIÁ | R$ 6.000,00 |
+| 1072 | SP | 352620 | JUQUITIBA | R$ 6.000,00 |
+| 1073 | SP | 352990 | MIRACATU | R$ 6.000,00 |
+| 1074 | SP | 353020 | MIRANTE DO PARANAPANEMA | R$ 6.000,00 |
+| 1075 | SP | 353040 | MIRASSOLÂNDIA | R$ 6.000,00 |
+| 1076 | SP | 353205 | MOTUCA | R$ 6.000,00 |
+| 1077 | SP | 353230 | NATIVIDADE DA SERRA | R$ 6.000,00 |
+| 1078 | SP | 353284 | NOVA CANAÃ PAULISTA | R$ 6.000,00 |
+| 1079 | SP | 353620 | PARIQUERA-AÇU | R$ 6.000,00 |
+| 1080 | SP | 353720 | PEDRO DE TOLEDO | R$ 6.000,00 |
+| 1081 | SP | 353780 | PIEDADE | R$ 6.000,00 |
+| 1082 | SP | 353910 | PIRAPORA DO BOM JESUS | R$ 6.000,00 |
+| 1083 | SP | 353950 | PITANGUEIRAS | R$ 6.000,00 |
+| 1084 | SP | 353970 | PLATINA | R$ 6.000,00 |
+| 1085 | SP | 354050 | PORANGABA | R$ 6.000,00 |
+| 1086 | SP | 354090 | PRADÓPOLIS | R$ 6.000,00 |
+| 1087 | SP | 354190 | QUELUZ | R$ 6.000,00 |
+| 1088 | SP | 354260 | REGISTRO | R$ 6.000,00 |
+| 1089 | SP | 354280 | RIBEIRA | R$ 6.000,00 |
+| 1090 | SP | 354325 | RIBEIRÃO GRANDE | R$ 6.000,00 |
+| 1091 | SP | 354350 | RIVERSUL | R$ 6.000,00 |
+| 1092 | SP | 354410 | RIO GRANDE DA SERRA | R$ 6.000,00 |
+| 1093 | SP | 354425 | ROSANA | R$ 6.000,00 |
+| 1094 | SP | 354450 | RUBINÉIA | R$ 6.000,00 |
+| 1095 | SP | 354540 | SALTO GRANDE | R$ 6.000,00 |
+| 1096 | SP | 354550 | SANDOVALINA | R$ 6.000,00 |
+| 1097 | SP | 354625 | SANTA CRUZ DA ESPERANÇA | R$ 6.000,00 |
+| 1098 | SP | 354680 | SANTA ISABEL | R$ 6.000,00 |
+| 1099 | SP | 354950 | SÃO JOSÉ DA BELA VISTA | R$ 6.000,00 |
+| 1100 | SP | 355020 | SÃO MIGUEL ARCANJO | R$ 6.000,00 |
+| 1101 | SP | 355110 | SARAPUÍ | R$ 6.000,00 |
+| 1102 | SP | 355180 | SETE BARRAS | R$ 6.000,00 |
+| 1103 | SP | 355255 | SUZANÁPOLIS | R$ 6.000,00 |
+| 1104 | SP | 355350 | TAPIRAÍ | R$ 6.000,00 |
+| 1105 | SP | 355380 | TAQUARITUBA | R$ 6.000,00 |
+| 1106 | SP | 355430 | TEODORO SAMPAIO | R$ 6.000,00 |
+| SP TOTAL | R$ 402.000,00 |  |  |  |
+| 1107 | TO | 170040 | ALMAS | R$ 6.000,00 |
+| 1108 | TO | 170130 | ARAGOMINAS | R$ 6.000,00 |
+| 1109 | TO | 170190 | ARAGUACEMA | R$ 6.000,00 |
+| 1110 | TO | 170220 | ARAGUATINS | R$ 6.000,00 |
+| 1111 | TO | 170240 | ARRAIAS | R$ 6.000,00 |
+| 1112 | TO | 170270 | AURORA DO TOCANTINS | R$ 6.000,00 |
+| 1113 | TO | 170290 | AXIXÁ DO TOCANTINS | R$ 6.000,00 |
+| 1114 | TO | 170380 | BURITI DO TOCANTINS | R$ 6.000,00 |
+| 1115 | TO | 170382 | CACHOEIRINHA | R$ 6.000,00 |
+| 1116 | TO | 170384 | CAMPOS LINDOS | R$ 6.000,00 |
+| 1117 | TO | 170389 | CARRASCO BONITO | R$ 6.000,00 |
+| 1118 | TO | 170390 | CASEARA | R$ 6.000,00 |
+| 1119 | TO | 170410 | CENTENÁRIO | R$ 6.000,00 |
+| 1120 | TO | 170560 | CONCEIÇÃO DO TOCANTINS | R$ 6.000,00 |
+| 1121 | TO | 170600 | COUTO MAGALHÃES | R$ 6.000,00 |
+| 1122 | TO | 170650 | DARCINÓPOLIS | R$ 6.000,00 |
+| 1123 | TO | 170720 | DOIS IRMÃOS DO TOCANTINS | R$ 6.000,00 |
+| 1124 | TO | 170900 | GOIATINS | R$ 6.000,00 |
+| 1125 | TO | 171050 | ITACAJÁ | R$ 6.000,00 |
+| 1126 | TO | 171090 | ITAPIRATINS | R$ 6.000,00 |
+| 1127 | TO | 171180 | JUARINA | R$ 6.000,00 |
+| 1128 | TO | 171195 | LAGOA DO TOCANTINS | R$ 6.000,00 |
+| 1129 | TO | 171215 | LAVANDEIRA | R$ 6.000,00 |
+| 1130 | TO | 171245 | LUZINÓPOLIS | R$ 6.000,00 |
+| 1131 | TO | 171270 | MATEIROS | R$ 6.000,00 |
+| 1132 | TO | 171280 | MAURILÂNDIA DO TOCANTINS | R$ 6.000,00 |
+| 1133 | TO | 171360 | MONTE DO CARMO | R$ 6.000,00 |
+| 1134 | TO | 171380 | PALMEIRAS DO TOCANTINS | R$ 6.000,00 |
+| 1135 | TO | 171430 | NAZARÉ | R$ 6.000,00 |
+| 1136 | TO | 171500 | NOVA ROSALÂNDIA | R$ 6.000,00 |
+| 1137 | TO | 171510 | NOVO ACORDO | R$ 6.000,00 |
+| 1138 | TO | 171525 | NOVO JARDIM | R$ 6.000,00 |
+| 1139 | TO | 171570 | PALMEIRANTE | R$ 6.000,00 |
+| 1140 | TO | 171620 | PARANÃ | R$ 6.000,00 |
+| 1141 | TO | 171700 | PINDORAMA DO TOCANTINS | R$ 6.000,00 |
+| 1142 | TO | 171780 | PONTE ALTA DO BOM JESUS | R$ 6.000,00 |
+| 1143 | TO | 171800 | PORTO ALEGRE DO TOCANTINS | R$ 6.000,00 |
+| 1144 | TO | 171830 | PRAIA NORTE | R$ 6.000,00 |
+| 1145 | TO | 171855 | RIACHINHO | R$ 6.000,00 |
+| 1146 | TO | 171865 | RIO DA CONCEIÇÃO | R$ 6.000,00 |
+| 1147 | TO | 171870 | RIO DOS BOIS | R$ 6.000,00 |
+| 1148 | TO | 171875 | RIO SONO | R$ 6.000,00 |
+| 1149 | TO | 171880 | SAMPAIO | R$ 6.000,00 |
+| 1150 | TO | 171890 | SANTA ROSA DO TOCANTINS | R$ 6.000,00 |
+| 1151 | TO | 172000 | SANTA TEREZINHA DO TOCANTINS | R$ 6.000,00 |
+| 1152 | TO | 172010 | SÃO BENTO DO TOCANTINS | R$ 6.000,00 |
+| 1153 | TO | 172015 | SÃO FÉLIX DO TOCANTINS | R$ 6.000,00 |
+| 1154 | TO | 172025 | SÃO SALVADOR DO TOCANTINS | R$ 6.000,00 |
+| 1155 | TO | 172030 | SÃO SEBASTIÃO DO TOCANTINS | R$ 6.000,00 |
+| 1156 | TO | 172080 | SÍTIO NOVO DO TOCANTINS | R$ 6.000,00 |
+| 1157 | TO | 172090 | TAGUATINGA | R$ 6.000,00 |
+| 1158 | TO | 172093 | TAIPAS DO TOCANTINS | R$ 6.000,00 |
+| 1159 | TO | 172110 | TOCANTÍNIA | R$ 6.000,00 |
+| 1160 | TO | 172130 | TUPIRATINS | R$ 6.000,00 |
+| TO TOTAL | R$ 324.000,00 |  |  |  |
+|  |  |  | TOTAL | R$ 6.972.000,00 |

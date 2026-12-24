@@ -29,7 +29,11 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NBM/SH     </p>    </td>    <td>     <p>      % MVA-INTERNA     </p>    </td>    <td>     <p>      ALIQ.     </p>     <p>      INTERNA     </p>    </td>   </tr><tr><td>     <p>      20     </p>    </td>    <td>     <p>      Outras preparações capilares     </p>    </td>    <td>     <p>      3305.90.00     </p>    </td>    <td>     <p>      40     </p>    </td>    <td>     <p>      25%     </p>    </td>   </tr><tr><td>     <p>      20.1     </p>    </td>    <td>     <p>      Condicionadores Capilares     </p>    </td>    <td>     <p>      3305.90.00     </p>    </td>    <td>     <p>      40     </p>    </td>    <td>     <p>      12%     </p>    </td>   </tr><tr><td>     <p>      21     </p>    </td>    <td>     <p>      Tintura para o cabelo     </p>    </td>    <td>     <p>      3305.90.00     </p>    </td>    <td>     <p>      35     </p>    </td>    <td>     <p>      25%     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NBM/SH | % MVA-INTERNA | ALIQ.<br>INTERNA |
+| --- | --- | --- | --- | --- |
+| 20 | Outras preparações capilares | 3305.90.00 | 40 | 25% |
+| 20.1 | Condicionadores Capilares | 3305.90.00 | 40 | 12% |
+| 21 | Tintura para o cabelo | 3305.90.00 | 35 | 25% |
 
 ”.
 

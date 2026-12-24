@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51146/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51146/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51146"
-sha256_texto: "5095ab0d9c6d7baff2abbe6cb284e7888b93737bcc3a84d5b7c442dff8d78eae"
+sha256_texto: "656e1dc546ef1659ed855dc9eb19729a431de862401185f3860b003a4dfc2a6d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 46, de 27 de março de 2014
@@ -27,7 +27,11 @@ DECLARA:
 
 **Art. 1º** A nulidade das inscrições no Cadastro de Pessoas Físicas (CPF) abaixo identificadas, com efeitos ex tunc, a partir das datas de inscrição mencionadas, tendo em vista a constatação de fraude na inscrição ou mesmo hipótese de inexistência da pessoa física, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>DATA DE INSCRIÇÃO</p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>SÍLVIO CESAR BENTO</p>    </td>    <td>    <p>102.024.764-99</p>    </td>    <td>    <p>23/07/2009</p>    </td>    <td>    <p>11089.720007/2014-49</p>    </td>   </tr>   <tr>    <td>    <p>SÍLVIO CEZAR BENTO</p>    </td>    <td>    <p>088.646.429-35</p>    </td>    <td>    <p>29/07/2009</p>    </td>    <td>    <p>11089.720011/2014-15</p>    </td>   </tr>   <tr>    <td>    <p>JESSICA CAMARGO    CORDEIRO                                             </p>    </td>    <td>    <p>093.863.039-30              </p>    </td>    <td>    <p>30/07/2010</p>    </td>    <td>    <p>11089.720012/2014-51</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| SÍLVIO CESAR BENTO | 102.024.764-99 | 23/07/2009 | 11089.720007/2014-49 |
+| SÍLVIO CEZAR BENTO | 088.646.429-35 | 29/07/2009 | 11089.720011/2014-15 |
+| JESSICA CAMARGO CORDEIRO | 093.863.039-30 | 30/07/2010 | 11089.720012/2014-51 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

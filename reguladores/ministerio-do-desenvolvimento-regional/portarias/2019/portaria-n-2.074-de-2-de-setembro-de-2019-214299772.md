@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Ibicaraí</p></td><td><p>Deslizamentos - 1.1.3.2.1</p></td><td><p>76</p></td><td><p>31/07/2019</p></td><td><p>59051.007295/2019-19</p></td></tr><tr><td><p>BA</p></td><td><p>Quijingue</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>403</p></td><td><p>12/08/2019</p></td><td><p>59051.007301/2019-20</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Ibicaraí | Deslizamentos - 1.1.3.2.1 | 76 | 31/07/2019 | 59051.007295/2019-19 |
+| BA | Quijingue | Estiagem - 1.4.1.1.0 | 403 | 12/08/2019 | 59051.007301/2019-20 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

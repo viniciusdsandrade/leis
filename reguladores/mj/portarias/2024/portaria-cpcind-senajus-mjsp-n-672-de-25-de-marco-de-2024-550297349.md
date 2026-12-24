@@ -19,6 +19,18 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 672, DE 25 DE MARÇO DE 2024
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título no Brasil: Cyberpunk Red (Estados Unidos - 2024)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título Original: Cyberpunk Red</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: Não recomendado para menores de 18 (dezoito) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma(s): Livro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: Não recomendado para menores de 18 (dezoito) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Conteúdo Sexual, Drogas e Violência Extrema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001099/2024-75.</p></td>     </tr>    </tbody>   </table>
+Título no Brasil: Cyberpunk Red (Estados Unidos - 2024)
+
+Título Original: Cyberpunk Red
+
+Classificação Pretendida: Não recomendado para menores de 18 (dezoito) anos
+
+Plataforma(s): Livro
+
+Classificação Atribuída: Não recomendado para menores de 18 (dezoito) anos
+
+Contém: Conteúdo Sexual, Drogas e Violência Extrema
+
+Processo: 08017.001099/2024-75.
 
 EDUARDO DE ARAÚJO NEPOMUCENO

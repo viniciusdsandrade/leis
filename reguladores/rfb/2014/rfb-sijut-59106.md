@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59106/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59106/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59106"
-sha256_texto: "c590de4a95ac89fb5ce50b1904056a340907917dffc226002e34a2aa4fee91b5"
+sha256_texto: "e47fb2563cd48bd6dca7e6b9d2fd427852e3308d5c75164847457d29dae78959"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 153, de 1º de dezembro de 2014
@@ -27,6 +27,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AMERIGRAPH  			LTDA. ME</p>  		</td>  		<td>  			<p>04.275.286/0001-79</p>  		</td>  		<td>  			<p>11089.720066/2014-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARCOBRÁS  			ARGAMASSAS E CONCRETO DO BRASIL LTDA. ME</p>  		</td>  		<td>  			<p>80.815.798/0001-69</p>  		</td>  		<td>  			<p>11089.720067/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BASE  			FORTE TRANSP. E LOG. LTDA. ME</p>  		</td>  		<td>  			<p>06.228.599/0001-00</p>  		</td>  		<td>  			<p>11089.720068/2014-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JJ  			SERV. REPROGRÁFICOS S/C LTDA. ME</p>  		</td>  		<td>  			<p>76.469.527/0001-21</p>  		</td>  		<td>  			<p>11089.720069/2014-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PJV  			IND. E COM. MADEIRAS LTDA. ME</p>  		</td>  		<td>  			<p>73.615.742/0001-03</p>  		</td>  		<td>  			<p>11089.720070/2014-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELOFORT  			DIST. MAT. CONSTR. LTDA. ME</p>  		</td>  		<td>  			<p>12.126.841/0001-29</p>  		</td>  		<td>  			<p>11089.720072/2014-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELYAS  			DERGHAME ME</p>  		</td>  		<td>  			<p>80.311.921/0001-04</p>  		</td>  		<td>  			<p>11089.720073/2014-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VD  			COM. DE CONFECÇÕES LTDA. ME</p>  		</td>  		<td>  			<p>82.267.600/0001-85</p>  		</td>  		<td>  			<p>11089.720076/2014-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DATASUL  			COMPUTADORES LTDA. ME</p>  		</td>  		<td>  			<p>78.350.618/0001-79</p>  		</td>  		<td>  			<p>11089.720077/2014-05</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| AMERIGRAPH LTDA. ME | 04.275.286/0001-79 | 11089.720066/2014-17 |
+| ARCOBRÁS ARGAMASSAS E CONCRETO DO BRASIL LTDA. ME | 80.815.798/0001-69 | 11089.720067/2014-61 |
+| BASE FORTE TRANSP. E LOG. LTDA. ME | 06.228.599/0001-00 | 11089.720068/2014-14 |
+| JJ SERV. REPROGRÁFICOS S/C LTDA. ME | 76.469.527/0001-21 | 11089.720069/2014-51 |
+| PJV IND. E COM. MADEIRAS LTDA. ME | 73.615.742/0001-03 | 11089.720070/2014-85 |
+| ELOFORT DIST. MAT. CONSTR. LTDA. ME | 12.126.841/0001-29 | 11089.720072/2014-74 |
+| ELYAS DERGHAME ME | 80.311.921/0001-04 | 11089.720073/2014-19 |
+| VD COM. DE CONFECÇÕES LTDA. ME | 82.267.600/0001-85 | 11089.720076/2014-52 |
+| DATASUL COMPUTADORES LTDA. ME | 78.350.618/0001-79 | 11089.720077/2014-05 |
 
 ARTHUR CEZAR ROCHA CAZELLA

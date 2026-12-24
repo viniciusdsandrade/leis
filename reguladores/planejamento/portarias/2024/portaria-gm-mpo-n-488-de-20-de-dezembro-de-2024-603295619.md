@@ -31,10 +31,26 @@ SIMONE TEBET
 
 (Anexo I ao Decreto nº 11.927, de 22 de fevereiro de 2024)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="6"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="3"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Individuais (RP 6)</p></td>      <td rowspan="1" colspan="1"><p>Bancada (RP 7)</p></td>      <td rowspan="1" colspan="1"><p>Comissão (RP 8)</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>47.244.527</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>47.244.527</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>47.244.527</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>47.244.527</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">R$ 1,00</td></tr>
+<tr><td colspan="2"></td><td colspan="6">Despesas Primárias Discricionárias</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Emendas Impositivas</td><td colspan="3">Demais</td><td>Total</td></tr>
+<tr><td colspan="2"></td><td>Individuais (RP 6)</td><td>Bancada (RP 7)</td><td>Comissão (RP 8)</td><td>RP 2</td><td>RP 3</td><td></td></tr>
+<tr><td>26000</td><td>Ministério da Educação</td><td>0</td><td>0</td><td>0</td><td>47.244.527</td><td>0</td><td>47.244.527</td></tr>
+<tr><td colspan="2">TOTAL</td><td>0</td><td>0</td><td>0</td><td>47.244.527</td><td>0</td><td>47.244.527</td></tr>
+</table>
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 (Anexo I ao Decreto nº 11.927, de 22 de fevereiro de 2024)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="8"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="6"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="3"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Individuais (RP 6)</p></td>      <td rowspan="1" colspan="1"><p>Bancada (RP 7)</p></td>      <td rowspan="1" colspan="1"><p>Comissão (RP 8)</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>72.182.888</p></td>      <td rowspan="1" colspan="1"><p>72.182.888</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>72.182.888</p></td>      <td rowspan="1" colspan="1"><p>72.182.888</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">R$ 1,00</td></tr>
+<tr><td colspan="2"></td><td colspan="6">Despesas Primárias Discricionárias</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Emendas Impositivas</td><td colspan="3">Demais</td><td>Total</td></tr>
+<tr><td colspan="2"></td><td>Individuais (RP 6)</td><td>Bancada (RP 7)</td><td>Comissão (RP 8)</td><td>RP 2</td><td>RP 3</td><td></td></tr>
+<tr><td>26000</td><td>Ministério da Educação</td><td>0</td><td>0</td><td>0</td><td>0</td><td>72.182.888</td><td>72.182.888</td></tr>
+<tr><td colspan="2">TOTAL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>72.182.888</td><td>72.182.888</td></tr>
+</table>

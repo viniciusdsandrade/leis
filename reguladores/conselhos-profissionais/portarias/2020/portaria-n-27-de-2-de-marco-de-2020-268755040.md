@@ -25,11 +25,33 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td><td rowspan="1" colspan="1"><p>VALOR R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3</p></td><td rowspan="1" colspan="1"><p>Execução da Despesa</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1</p></td><td rowspan="1" colspan="1"><p>Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>1.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1</p></td><td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td><td rowspan="1" colspan="1"><p>1.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td><td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td><td rowspan="1" colspan="1"><p>1.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1.01.01</p></td><td rowspan="1" colspan="1"><p>Remuneração Pessoal</p></td><td rowspan="1" colspan="1"><p>1.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010</p></td><td rowspan="1" colspan="1"><p>Indenizações Trabalhistas</p></td><td rowspan="1" colspan="1"><p>1.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3</p></td><td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td><td rowspan="1" colspan="1"><p>15.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td><td rowspan="1" colspan="1"><p>Material de Consumo</p></td><td rowspan="1" colspan="1"><p>550,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01.01</p></td><td rowspan="1" colspan="1"><p>Material de Consumo</p></td><td rowspan="1" colspan="1"><p>550,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td><td rowspan="1" colspan="1"><p>Gêneros de Alimentação</p></td><td rowspan="1" colspan="1"><p>550,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td><td rowspan="1" colspan="1"><p>Serviços</p></td><td rowspan="1" colspan="1"><p>14.450,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td><td rowspan="1" colspan="1"><p>Serviços</p></td><td rowspan="1" colspan="1"><p>14.450,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01.008</p></td><td rowspan="1" colspan="1"><p>Serv. De Limpeza, Conserv. E Jardinagem</p></td><td rowspan="1" colspan="1"><p>14.050,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td><td rowspan="1" colspan="1"><p>Manutenção e Conservação Bens Imóveis</p></td><td rowspan="1" colspan="1"><p>400,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 16.200,00 |
+| 6.3.1 | Despesas Correntes | 1.200,00 |
+| 6.3.1.1 | Pessoal e Encargos | 1.200,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 1.200,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 1.200,00 |
+| 6.3.1.1.01.01.010 | Indenizações Trabalhistas | 1.200,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 15.000,00 |
+| 6.3.1.3.01 | Material de Consumo | 550,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 550,00 |
+| 6.3.1.3.01.01.015 | Gêneros de Alimentação | 550,00 |
+| 6.3.1.3.02 | Serviços | 14.450,00 |
+| 6.3.1.3.02.01 | Serviços | 14.450,00 |
+| 6.3.1.3.02.01.008 | Serv. De Limpeza, Conserv. E Jardinagem | 14.050,00 |
+| 6.3.1.3.02.01.030 | Manutenção e Conservação Bens Imóveis | 400,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:ANULA:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td><td rowspan="1" colspan="1"><p>VALOR R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3</p></td><td rowspan="1" colspan="1"><p>Execução da Despesa</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1</p></td><td rowspan="1" colspan="1"><p>Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3</p></td><td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td><td rowspan="1" colspan="1"><p>Serviços</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td><td rowspan="1" colspan="1"><p>Serviços</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01.027</p></td><td rowspan="1" colspan="1"><p>Locação de Bens Imóveis</p></td><td rowspan="1" colspan="1"><p>16.200,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 16.200,00 |
+| 6.3.1 | Despesas Correntes | 16.200,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 16.200,00 |
+| 6.3.1.3.02 | Serviços | 16.200,00 |
+| 6.3.1.3.02.01 | Serviços | 16.200,00 |
+| 6.3.1.3.02.01.027 | Locação de Bens Imóveis | 16.200,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

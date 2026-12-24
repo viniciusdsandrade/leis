@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 09 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Manoel Paulo Souza de Sena Junior, oftalmologista, CRM 22184 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 09 BA 01
+
+VII - membro: Manoel Paulo Souza de Sena Junior, oftalmologista, CRM 22184 - BA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 5º, da Portaria SAES/MS nº 430, de 14 de abril de 2021, publicada no Diário Oficial da União nº 72, de 19 de abril de 2021, seção 1, página 173 e 174, o membro a seguir:
 
@@ -47,7 +49,9 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 00 PR 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Antonio Sérgio Momesso, urologista, CRM 8110 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 00 PR 08
+
+XIX - membro: Antonio Sérgio Momesso, urologista, CRM 8110 - PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 7º, da Portaria SAES/MS nº 183, de 28 de fevereiro de 2020, publicada no Diário Oficial da União nº 44, de 05 de março de 2020, seção 1, página 130,131 e 132, o membro a seguir:
 
@@ -55,7 +59,9 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 03 PR 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Antonio Sérgio Momesso, urologista, CRM 8110 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 32 03 PR 07
+
+XIV - membro: Antonio Sérgio Momesso, urologista, CRM 8110 - PR.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 3, de 05 de janeiro de 2021, publicada no Diário Oficial da União nº 5, de 08 de janeiro de 2021, seção 1, página 63, o membro a seguir:
 
@@ -63,7 +69,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 03 PR 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Antonio Sérgio Momesso, urologista, CRM 8110 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 03 PR 09
+
+XVII - membro: Antonio Sérgio Momesso, urologista, CRM 8110 - PR.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada pelo art. 7º, da Portaria SAES/MS nº 163, de 13 de maio de 2022, publicada no Diário Oficial da União nº 92, de 17 de maio de 2022, seção 1, página 122, os membros a seguir:
 
@@ -71,7 +79,19 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Maria Lúcia de Pinho Apezzato, cirurgiã pediátrica, CRM: 82355 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Fábio de Barros, cirurgião pediátrico, CRM: 108250 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Guilherme de Freitas Paganoti, cirurgião pediátrico, CRM: 152293 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Ricardo Katsuya Toma, hepatologista pediátrico, CRM: 80430 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Suzana Barbosa de Miranda Teruya, anestesiologista, CRM: 87315 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Fernanda Salomão Turazzi Pécora, anestesiologista, CRM: 120269 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 27
+
+XIII - membro: Maria Lúcia de Pinho Apezzato, cirurgiã pediátrica, CRM: 82355 - SP;
+
+XIV - membro: Fábio de Barros, cirurgião pediátrico, CRM: 108250 - SP;
+
+XV - membro: Guilherme de Freitas Paganoti, cirurgião pediátrico, CRM: 152293 - SP;
+
+XVI - membro: Ricardo Katsuya Toma, hepatologista pediátrico, CRM: 80430 - SP;
+
+XVII - membro: Suzana Barbosa de Miranda Teruya, anestesiologista, CRM: 87315 - SP;
+
+XVIII - membro: Fernanda Salomão Turazzi Pécora, anestesiologista, CRM: 120269 - SP.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pelo art. 7º, da Portaria SAS/MS nº 2.019, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de setembro de 2018, seção 1, página 429, o membro a seguir:
 
@@ -79,7 +99,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 14 SP 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Frederico Nogueira Percope Rodrigues Guerra, oftalmologista, CRM 149545 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 14 SP 50
+
+V - membro: Frederico Nogueira Percope Rodrigues Guerra, oftalmologista, CRM 149545 - SP.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 107, de 11 de fevereiro de 2020, publicada no Diário Oficial da União nº 32, de 14 de fevereiro de 2020, seção 1, página 102, o membro a seguir:
 
@@ -87,7 +109,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Bruno Trombeta, ortopedista e traumatologista, CRM 175425 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 20 SP 06
+
+XIII - membro: Bruno Trombeta, ortopedista e traumatologista, CRM 175425 - SP.
 
 **Art. 8º** Fica incluído na equipe de transplante habilitada pelo art. 15, da Portaria SAES/MS nº 74, de 8 de março de 2022, publicada no Diário Oficial da União nº 49, de 14 de março de 2022, seção 1, página 93, o membro a seguir:
 
@@ -95,7 +119,9 @@ CÓRNEA/ESCLERA: 24.07
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 TO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marcos Rodrigues Souza, oftalmologista, CRM 1738 - TO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 TO 01
+
+V - membro: Marcos Rodrigues Souza, oftalmologista, CRM 1738 - TO.
 
 **Art. 9º** Ficam incluídos na equipe de transplante habilitada pelo art. 11, da Portaria SAES/MS nº 90, de 18 de março de 2022, publicada no Diário Oficial da União nº 57, de 24 de março de 2022, seção 1, página 151, os membros a seguir:
 
@@ -103,7 +129,19 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 18 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Alexandre Sallum Bull, cirurgião geral e urologista, CRM 129592 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Hernani de Oliveira Marinho Neto, urologista, CRM 124742 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Felipe Saraiva Bernardes, urologista, CRM 156749 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Guilherme Alonso Daud Patavino, urologista, CRM 145535 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Giovanni Scala Marchini, urologista, CRM 124952 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Joao Ferreira Neves Neto, urologista, CRM 97258 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 18 SP 06
+
+VI - membro: Alexandre Sallum Bull, cirurgião geral e urologista, CRM 129592 - SP;
+
+VII - membro: Hernani de Oliveira Marinho Neto, urologista, CRM 124742 - SP;
+
+VIII - membro: Felipe Saraiva Bernardes, urologista, CRM 156749 - SP;
+
+IX - membro: Guilherme Alonso Daud Patavino, urologista, CRM 145535 - SP;
+
+X - membro: Giovanni Scala Marchini, urologista, CRM 124952 - SP;
+
+XI - membro: Joao Ferreira Neves Neto, urologista, CRM 97258 - SP.
 
 **Art. 10** Esta Portaria entra em vigor na data de sua publicação.
 

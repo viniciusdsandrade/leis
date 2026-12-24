@@ -31,4 +31,6 @@ HELENA SAMPAIO
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202223613</p></td>      <td rowspan="1" colspan="1"><p>LICENCIATURA INTERCULTURAL INDÍGENA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DE SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DE SAO PAULO</p></td>      <td rowspan="1" colspan="1"><p>RUA SILVA JARDIM, 136, VILA MATHIAS, SANTOS/SP</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202223613 | LICENCIATURA INTERCULTURAL INDÍGENA (Licenciatura) | 40 (quarenta) | UNIVERSIDADE FEDERAL DE SÃO PAULO | UNIVERSIDADE FEDERAL DE SAO PAULO | RUA SILVA JARDIM, 136, VILA MATHIAS, SANTOS/SP |

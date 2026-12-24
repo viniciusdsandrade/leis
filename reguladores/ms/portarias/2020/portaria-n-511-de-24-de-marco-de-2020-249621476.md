@@ -57,12 +57,18 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — MUNICÍPIO COM ADEQUAÇÃO DE ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>130165</p></td><td><p>Guajara</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 130165 | Guajara | 1 |
 
 ## ANEXO II — EMBARCAÇÃO DE PEQUENO PORTE E UNIDADES DE APOIO DAS ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>130165</p></td><td><p>Guajara</p></td><td><p>1531328</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Quantidade de Unidade de Apoio | Quantidade de Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| AM | 130165 | Guajara | 1531328 | 4 | 4 |
 
 ## ANEXO III — NÚMERO DE PROFISSIONAIS ACRESCIDOS À COMPOSIÇÃO MÍNIMA DAS ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico Enfermagem</p></td><td><p>Auxiliar ou Técnico Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>130165</p></td><td><p>Guajara</p></td><td><p>-</p></td><td><p>1</p></td><td><p>10</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico Enfermagem | Auxiliar ou Técnico Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130165 | Guajara | - | 1 | 10 | - | 2 |

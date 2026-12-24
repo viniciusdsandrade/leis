@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70342/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70342/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70342"
-sha256_texto: "c82a70cedf5b71db3b5540a6958f57fe4884435ec4a7f2c99d4231d2fdba9b14"
+sha256_texto: "95548e1dc8730d3219d3d949a793b041b0b3aea0923e9fcc57b8081783a2741e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 108, de 10 de dezembro de 2015
@@ -27,7 +27,19 @@ Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>EMPRESA:  				STK SISTEMAS DO BRASIL LTDA   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				: 10.842.207/0001-67</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CEI:  				51.215.84242/74</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ENQUADRAMENTO  				AO REIDI: Portaria SPDE/MME nº 310, de 23 de maio de 2012,  				publicada no DOU de 25 de maio de 2012, autorizada pelo Despacho  				SCG/ANEEL Nº 761, de 08 de março de 2012  				(Requerimento de Outorga), de titularidade da empresa SANTA  				MONICA ENERGIAS RENOVAVEIS S/A, CNPJ 12.053.687/0001-02  				habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do  				Brasil de Administração Tributária em São  				Paulo nº 57 de 25 de março de 2013, publicado no DOU  				de 28 de março de 2013.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DESCRIÇÃO  				DO PROJETO: EOL SANTA MONICA   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PRAZO  				ESTIMADO DE EXECUÇÃO: 27/12/2016   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SETOR  				DE INFRAESTRUTURA: Energia</p>  			</td>  		</tr>  	</table>
+EMPRESA: STK SISTEMAS DO BRASIL LTDA
+
+CNPJ : 10.842.207/0001-67
+
+CEI: 51.215.84242/74
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 310, de 23 de maio de 2012, publicada no DOU de 25 de maio de 2012, autorizada pelo Despacho SCG/ANEEL Nº 761, de 08 de março de 2012 (Requerimento de Outorga), de titularidade da empresa SANTA MONICA ENERGIAS RENOVAVEIS S/A, CNPJ 12.053.687/0001-02 habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil de Administração Tributária em São Paulo nº 57 de 25 de março de 2013, publicado no DOU de 28 de março de 2013.
+
+DESCRIÇÃO DO PROJETO: EOL SANTA MONICA
+
+PRAZO ESTIMADO DE EXECUÇÃO: 27/12/2016
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

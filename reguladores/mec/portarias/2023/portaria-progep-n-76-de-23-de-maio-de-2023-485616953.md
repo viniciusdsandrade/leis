@@ -21,7 +21,10 @@ O PRÓ-REITOR DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DE UBERLÂNDIA, no u
 
 **Art. 1º** PRORROGAR, o prazo de validade dos Processos Seletivos Simplificados regidos pelos seguintes editais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do edital</p></td>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área/Subárea</p></td>      <td rowspan="1" colspan="1"><p>Publicação da homologação</p></td>      <td rowspan="1" colspan="1"><p>Validade inicial</p></td>      <td rowspan="1" colspan="1"><p>Novo prazo de validade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/2020</p></td>      <td rowspan="1" colspan="1"><p>Processo Seletivo</p></td>      <td rowspan="1" colspan="1"><p>Faculdade de Arquitetura, Urbanismo e Design</p></td>      <td rowspan="1" colspan="1"><p>Design / Design Gráfico</p></td>      <td rowspan="1" colspan="1"><p>30/06/2021</p></td>      <td rowspan="1" colspan="1"><p>30/06/2023</p></td>      <td rowspan="1" colspan="1"><p>30/06/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46/2022</p></td>      <td rowspan="1" colspan="1"><p>Professor Visitante</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Letras e Linguística</p></td>      <td rowspan="1" colspan="1"><p>Letras / Estudos Literários</p></td>      <td rowspan="1" colspan="1"><p>02/06/2022</p></td>      <td rowspan="1" colspan="1"><p>02/06/2023</p></td>      <td rowspan="1" colspan="1"><p>06/06/2024</p></td>     </tr>    </tbody>   </table>
+| Número do edital | Tipo | Unidade | Área/Subárea | Publicação da homologação | Validade inicial | Novo prazo de validade |
+| --- | --- | --- | --- | --- | --- | --- |
+| 29/2020 | Processo Seletivo | Faculdade de Arquitetura, Urbanismo e Design | Design / Design Gráfico | 30/06/2021 | 30/06/2023 | 30/06/2025 |
+| 46/2022 | Professor Visitante | Instituto de Letras e Linguística | Letras / Estudos Literários | 02/06/2022 | 02/06/2023 | 06/06/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor nesta data.
 

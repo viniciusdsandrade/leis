@@ -29,7 +29,12 @@ considerando a Resolução-RE nº 392, de 20 de fevereiro de 2018, resolve:
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nome da empresa</strong>: NCC Certificações do Brasil Ltda</p><p></p><p> </p></td>      <td rowspan="1" colspan="1"><p><strong>Número de identificação DUNS: </strong> 90-373-3449</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Endereço:  </strong>360 Orosimbo Maia Ave. Suites 101A114 and 211A215,  Campinas, São Paulo, Brazil</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Nº do Processo</strong>: 25351.925028/2020-54</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Nome da empresa</strong>: NCC Certificações do Brasil Ltda</td><td><strong>Número de identificação DUNS:</strong> 90-373-3449</td></tr>
+<tr><td colspan="2"><strong>Endereço:</strong> 360 Orosimbo Maia Ave. Suites 101A114 and 211A215, Campinas, São Paulo, Brazil</td></tr>
+<tr><td colspan="2"><strong>Nº do Processo</strong>: 25351.925028/2020-54</td></tr>
+</table>
 
 **Art. 2º** O Organismo Auditor reconhecido deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação.
 

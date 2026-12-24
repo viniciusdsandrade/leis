@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** O anexo da Portaria nº 2.056/MD, de 15 de agosto de 2014, passa a vigorar acrescido das Empresas de Defesa - ED, constantes no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>PFM MEDICAL CONSULTORIA EMPRESARIAL E PARTICIPAÇÕES SOCIETÁRIAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>37.608.087/0001-94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ON-HIGHWAY BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>36.519.422/0001-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL - SENAI</p></td>      <td rowspan="1" colspan="1"><p>03.851.105/0001-42</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | PFM MEDICAL CONSULTORIA EMPRESARIAL E PARTICIPAÇÕES SOCIETÁRIAS LTDA | 37.608.087/0001-94 |
+| 2. | ON-HIGHWAY BRASIL LTDA | 36.519.422/0001-15 |
+| 3. | SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL - SENAI | 03.851.105/0001-42 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

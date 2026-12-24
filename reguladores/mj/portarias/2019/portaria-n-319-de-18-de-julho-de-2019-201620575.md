@@ -143,12 +143,58 @@ Substituto
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>FICHA DE IDENTIFICAÇÃO Nº  </p></td></tr><tr><td><p></p></td></tr><tr><td><p>Nome completo</p><p>(uma ficha para cada inscrito na proposta)</p></td><td><p></p></td></tr><tr><td><p>CPF</p></td><td><p></p></td></tr><tr><td><p>Cédula de Identidade</p></td><td><p></p></td></tr><tr><td><p>Órgão Emissor</p></td><td><p></p></td></tr><tr><td><p>Data de emissão</p></td><td><p></p></td></tr><tr><td><p>Endereço residencial</p></td><td><p></p></td></tr><tr><td><p>Bairro</p></td><td><p></p></td></tr><tr><td><p>Cidade</p></td><td><p></p></td></tr><tr><td><p>Unidade Federativa</p></td><td><p></p></td></tr><tr><td><p>CEP</p></td><td><p></p></td></tr><tr><td><p>Telefone fixo com DDD</p></td><td><p></p></td></tr><tr><td><p>Telefone celular com DDD</p></td><td><p></p></td></tr><tr><td><p>Correio eletrônico</p></td><td><p></p></td></tr><tr><td><p>Órgão / Empresa em que trabalha</p></td><td><p></p></td></tr><tr><td><p>Cargo / Função</p></td><td><p></p></td></tr><tr><td><p>Assinatura</p></td><td></td><td></td></tr><tr><td></td><td><p></p><p></p></td></tr></table>
+FICHA DE IDENTIFICAÇÃO Nº
+
+Nome completo
+
+(uma ficha para cada inscrito na proposta)
+
+CPF
+
+Cédula de Identidade
+
+Órgão Emissor
+
+Data de emissão
+
+Endereço residencial
+
+Bairro
+
+Cidade
+
+Unidade Federativa
+
+CEP
+
+Telefone fixo com DDD
+
+Telefone celular com DDD
+
+Correio eletrônico
+
+Órgão / Empresa em que trabalha
+
+Cargo / Função
+
+Assinatura
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>TERMO DE COMPROMISSO DE CONCORDÂNCIA</p></td></tr><tr><td><p>Eu [<em>Nome completo do autor da proposta de logotipo</em>], por meio do presente Termo, declaro estar ciente e concordar com as regras estabelecidas nesta Portaria para Criação de Logotipo para a Revista Brasileira de Execução Penal, bem como a Declaração de Cessão de Direitos Patrimoniais/Autorais.</p><p>Brasília - DF, em de de 2019.</p></td></tr><tr><td><p>Assinatura CPF nº:</p></td><td><p></p></td></tr></table>
+TERMO DE COMPROMISSO DE CONCORDÂNCIA
+
+Eu [*Nome completo do autor da proposta de logotipo*], por meio do presente Termo, declaro estar ciente e concordar com as regras estabelecidas nesta Portaria para Criação de Logotipo para a Revista Brasileira de Execução Penal, bem como a Declaração de Cessão de Direitos Patrimoniais/Autorais.
+
+Brasília - DF, em de de 2019.
+
+Assinatura CPF nº:
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>DECLARAÇÃO DE CESSÃO DOS DIREITOS PATRIMONIAIS/AUTORAIS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Eu [<em>Nome completo do autor da proposta de logotipo</em>], por meio da presente Declaração transfiro ao Departamento Penitenciário Nacional, os direitos de criação do Logotipo da Revista Brasileira de Execução, e assim, ceder em caráter definitivo os direitos patrimoniais do logotipo supramencionado, podendo a instituição usá-la sem qualquer restrição, seja a que título for.</p><p>Brasília - DF, em de de 2019.</p></td></tr><tr><td><p>Assinatura CPF nº:</p></td><td><p></p></td></tr></table>
+DECLARAÇÃO DE CESSÃO DOS DIREITOS PATRIMONIAIS/AUTORAIS
+
+Eu [*Nome completo do autor da proposta de logotipo*], por meio da presente Declaração transfiro ao Departamento Penitenciário Nacional, os direitos de criação do Logotipo da Revista Brasileira de Execução, e assim, ceder em caráter definitivo os direitos patrimoniais do logotipo supramencionado, podendo a instituição usá-la sem qualquer restrição, seja a que título for.
+
+Brasília - DF, em de de 2019.
+
+Assinatura CPF nº:

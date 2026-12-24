@@ -27,7 +27,13 @@ O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais 
 
 Em reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="2"><p>Profissionais</p></td>      <td rowspan="1" colspan="5"><p>Organizações Contábeis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>Técnico em Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>SLU</p></td>      <td rowspan="1" colspan="4"><p>Sociedades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2 sócios</p></td>      <td rowspan="1" colspan="1"><p>3 sócios</p></td>      <td rowspan="1" colspan="1"><p>4 sócios</p></td>      <td rowspan="1" colspan="1"><p>Acima de 4 sócios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 31/5/2023</p></td>      <td rowspan="1" colspan="1"><p>606,00</p></td>      <td rowspan="1" colspan="1"><p>537,00</p></td>      <td rowspan="1" colspan="1"><p>301,00</p></td>      <td rowspan="1" colspan="1"><p>606,00</p></td>      <td rowspan="1" colspan="1"><p>911,00</p></td>      <td rowspan="1" colspan="1"><p>1.218,00</p></td>      <td rowspan="1" colspan="1"><p>1.522,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Prazos</td><td colspan="2">Profissionais</td><td colspan="5">Organizações Contábeis</td></tr>
+<tr><td></td><td>Contador</td><td>Técnico em Contabilidade</td><td>SLU</td><td colspan="4">Sociedades</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>2 sócios</td><td>3 sócios</td><td>4 sócios</td><td>Acima de 4 sócios</td></tr>
+<tr><td>Até 31/5/2023</td><td>606,00</td><td>537,00</td><td>301,00</td><td>606,00</td><td>911,00</td><td>1.218,00</td><td>1.522,00</td></tr>
+</table>
 
 **Art. 3º** A parcela decorrente de parcelamentos já realizados, referentes à anuidade de 2023 com vencimento a partir de 1º de março de 2023 a 31 de março de 2023, será prorrogada para 31 de maio de 2023.
 

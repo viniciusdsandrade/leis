@@ -27,4 +27,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renylab Laboratório de Controle de Qualidade Ltda</p><p></p></td>      <td rowspan="1" colspan="1"><p>2707837211</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Baronesa Maria Rosa, 68 Loja - Boa Morte</p><p></p></td>      <td rowspan="1" colspan="1"><p>Barbacena/MG</p><p></p></td>      <td rowspan="1" colspan="1"><p>07.258.038/0001-08</p><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| Renylab Laboratório de Controle de Qualidade Ltda | 2707837211 | Rua Baronesa Maria Rosa, 68 Loja - Boa Morte | Barbacena/MG | 07.258.038/0001-08 |  |

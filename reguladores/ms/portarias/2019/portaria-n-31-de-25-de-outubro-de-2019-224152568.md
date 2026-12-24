@@ -29,4 +29,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>SINDYA CRISTINA PEREIRA ALMEIDA</p></td><td><p>2101226</p></td><td><p>25000.011104/2018-16</p></td></tr></table>
+| NOME | RMS | PROCESSO/SIPAR |
+| --- | --- | --- |
+| SINDYA CRISTINA PEREIRA ALMEIDA | 2101226 | 25000.011104/2018-16 |

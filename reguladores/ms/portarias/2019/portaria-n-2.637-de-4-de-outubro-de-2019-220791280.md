@@ -41,4 +41,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Descrição</p></td><td><p>Portaria de Habilitação em custeio</p></td><td><p>Valor anual do custeio da habilitação R$</p></td><td><p>Valor anual do incremento de custeio da Portaria n° 1473/2013 R$</p></td><td><p>Valor da complementação do custeio (2015) R$</p></td><td><p>Valor anual a ser suspenso R$</p></td></tr><tr><td><p>500830</p></td><td><p>MS</p></td><td><p>Três Lagoas</p></td><td><p>6259391</p></td><td><p>Municipal</p></td><td><p>CRU</p></td><td><p>Portaria nº 1.662/GM/MS, de 13 de agosto de 2008</p></td><td><p>228.000,00</p></td><td><p>91.200,00</p></td><td><p>184.800,00</p></td><td><p>504.000,00</p></td></tr></table>
+| IBGE | UF | Município | CNES | Gestão | Descrição | Portaria de Habilitação em custeio | Valor anual do custeio da habilitação R$ | Valor anual do incremento de custeio da Portaria n° 1473/2013 R$ | Valor da complementação do custeio (2015) R$ | Valor anual a ser suspenso R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500830 | MS | Três Lagoas | 6259391 | Municipal | CRU | Portaria nº 1.662/GM/MS, de 13 de agosto de 2008 | 228.000,00 | 91.200,00 | 184.800,00 | 504.000,00 |

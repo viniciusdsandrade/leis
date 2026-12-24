@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354780</p></td>      <td rowspan="1" colspan="1"><p>SANTO ANDRÉ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL MARIO COVAS DE SANTO ANDRÉ</p></td>      <td rowspan="1" colspan="1"><p>2080273</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>199087</p></td>      <td rowspan="1" colspan="1"><p>02.03 - ASSISTÊNCIA DE ALTA COMPLEXIDADE AO INDIVÍDUO COM OBESIDADE</p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE MUNICÍPIO | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354780 | SANTO ANDRÉ | HOSPITAL ESTADUAL MARIO COVAS DE SANTO ANDRÉ | 2080273 | ESTADUAL | 199087 | 02.03 - ASSISTÊNCIA DE ALTA COMPLEXIDADE AO INDIVÍDUO COM OBESIDADE |

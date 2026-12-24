@@ -313,4 +313,11 @@ ANTONIO WALDEZ GOES DA SILVA
 
 Quadro de Unidades Gestoras
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE PERTENCENTE A ÓRGÃOS DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO</p></td>      <td rowspan="1" colspan="1"><p>UG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Administração</p></td>      <td rowspan="1" colspan="1"><p>530001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃOS ESPECÍFICOS SINGULARES</p></td>      <td rowspan="1" colspan="1"><p>UG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>530012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Segurança Hídrica</p></td>      <td rowspan="1" colspan="1"><p>530013, 530016, 530021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Políticas de Desenvolvimento Regional e Territorial</p></td>      <td rowspan="1" colspan="1"><p>530023, 530020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Fundos e Instrumentos Financeiros</p></td>      <td rowspan="1" colspan="1"><p>530024</p></td>     </tr>    </tbody>   </table>
+| UNIDADE PERTENCENTE A ÓRGÃOS DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO | UG |
+| --- | --- |
+| Diretoria de Administração | 530001 |
+| ÓRGÃOS ESPECÍFICOS SINGULARES | UG |
+| Secretaria Nacional de Proteção e Defesa Civil | 530012 |
+| Secretaria Nacional de Segurança Hídrica | 530013, 530016, 530021 |
+| Secretaria Nacional de Políticas de Desenvolvimento Regional e Territorial | 530023, 530020 |
+| Secretaria Nacional de Fundos e Instrumentos Financeiros | 530024 |

@@ -33,6 +33,78 @@ BRUNO LIMA E SILVA FALCÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Países</p></td><td><p>Agentes diplomáticos consulares acreditados junto ao Governo Local*</p></td><td><p>Funcionários técnico-administrativos da Embaixada ou de repartições consulares**</p></td><td><p>Portadores de passaporte diplomático em missão eventual, não acreditados</p></td><td><p>Portadores de passaporte oficial em missão eventual, não acreditados</p></td></tr><tr><td><p>Arábia Saudita</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Argentina</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Austrália</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Bolívia</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Chipre</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Colômbia</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Coreia do Norte</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Costa Rica</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Dominica</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Estônia</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Granada</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Haiti</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Honduras</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Japão</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Kwaite</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Libéria</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>México</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Nicarágua</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Nova Zelândia</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Omã</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Paquistão</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Paraguai</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>São Tomé e Príncipe</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Togo</p></td><td><p>SIM</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td><td><p>NÃO</p></td></tr><tr><td><p>Uruguai</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>NÃO</p></td></tr><tr><td><p>Zâmbia</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>SIM</p></td></tr><tr><td><p>Observações</p></td></tr><tr><td><p>* Documentos de Identidade emitidos pela CGPI/MRE das categorias CD e CC.</p></td></tr><tr><td><p>** Documentos de Identidade emitidos pela CGPI/MRE das categorias AD e AC.</p></td></tr></table>
+| Países | Agentes diplomáticos consulares acreditados junto ao Governo Local\* | Funcionários técnico-administrativos da Embaixada ou de repartições consulares\*\* | Portadores de passaporte diplomático em missão eventual, não acreditados | Portadores de passaporte oficial em missão eventual, não acreditados |
+| --- | --- | --- | --- | --- |
+| Arábia Saudita | SIM | NÃO | NÃO | NÃO |
+| Argentina | SIM | SIM | NÃO | NÃO |
+| Austrália | SIM | NÃO | SIM | NÃO |
+| Bolívia | SIM | SIM | NÃO | NÃO |
+| Chipre | SIM | NÃO | NÃO | NÃO |
+| Colômbia | SIM | SIM | SIM | SIM |
+| Coreia do Norte | SIM | NÃO | SIM | NÃO |
+| Costa Rica | SIM | SIM | NÃO | NÃO |
+| Dominica | SIM | SIM | SIM | NÃO |
+| Estônia | SIM | NÃO | NÃO | NÃO |
+| Estados Unidos | SIM | SIM | SIM | SIM |
+| Granada | SIM | SIM | SIM | SIM |
+| Haiti | SIM | SIM | NÃO | NÃO |
+| Honduras | SIM | SIM | SIM | SIM |
+| Japão | SIM | NÃO | NÃO | NÃO |
+| Kwaite | SIM | SIM | SIM | NÃO |
+| Libéria | SIM | SIM | SIM | SIM |
+| México | SIM | SIM | SIM | SIM |
+| Nicarágua | SIM | NÃO | SIM | NÃO |
+| Nova Zelândia | SIM | NÃO | NÃO | NÃO |
+| Omã | SIM | SIM | SIM | SIM |
+| Paquistão | SIM | NÃO | SIM | NÃO |
+| Paraguai | SIM | SIM | SIM | SIM |
+| São Tomé e Príncipe | SIM | SIM | SIM | SIM |
+| Togo | SIM | NÃO | NÃO | NÃO |
+| Uruguai | SIM | SIM | SIM | NÃO |
+| Zâmbia | SIM | SIM | SIM | SIM |
+| Observações |  |  |  |  |
+| \* Documentos de Identidade emitidos pela CGPI/MRE das categorias CD e CC. |  |  |  |  |
+| \*\* Documentos de Identidade emitidos pela CGPI/MRE das categorias AD e AC. |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Organismos Internacionais no Brasil</p></td></tr><tr><td><p>Agência Brasileiro-Argentina de Contabilidade e Controle de Materiais Nucleares (ABACC)</p></td><td><p>NÃO</p></td></tr><tr><td><p>Alto Comissariado das Nações Unidas para Refugiados (ACNUR, UNHRC)</p></td><td><p>SIM</p></td></tr><tr><td><p>Banco Interamericano de Desenvolvimento (BID)</p></td><td><p>SIM</p></td></tr><tr><td><p>Banco Internacional para a Reconstrução e o Desenvolvimento (BIRD)</p></td><td><p>SIM</p></td></tr><tr><td><p>Centro de Informações das Nações Unidas (UNIC Rio)</p></td><td><p>SIM</p></td></tr><tr><td><p>Centro Internacional de Políticas para o Crescimento Inclusivo - Programa das Nações Unidas para o Desenvolvimento (PNUD CIP-CI) - (UNDP IPC-IG)</p></td><td><p>SIM</p></td></tr><tr><td><p>Comissão Econômica das Nações Unidas para a América Latina e o Caribe (CEPAL)</p></td><td><p>SIM</p></td></tr><tr><td><p>Comissão Jurídica Interamericana da Organização dos Estados Americanos (CJI-OEA)</p></td><td><p>SIM</p></td></tr><tr><td><p>Comitê Internacional da Cruz Vermelha (CICV)</p></td><td><p>SIM i</p></td></tr><tr><td><p>Corporação Andina de Fomento (CAF)</p></td><td><p>SIM</p></td></tr><tr><td><p>Corporação Financeira Internacional (CFI, IFC)</p></td><td><p>SIM</p></td></tr><tr><td><p>Escritório das Nações Unidas sobre Drogas e Crime (UNODC)</p></td><td><p>SIM</p></td></tr><tr><td><p>Faculdade Latino-Americana de Ciências Sociais (FLACSO)</p></td><td><p>NÃO</p></td></tr><tr><td><p>Fundo das Nações Unidas para a Infância (UNICEF)</p></td><td><p>SIM</p></td></tr><tr><td><p>Fundo de Desenvolvimento das Nações Unidas para a Mulher (UNIFEM)</p></td><td><p>SIM</p></td></tr><tr><td><p>Fundo de População das Nações Unidas (UNFPA)</p></td><td><p>SIM</p></td></tr><tr><td><p>Fundo Monetário Internacional (FMI)</p></td><td><p>SIM</p></td></tr><tr><td><p>Instituto Interamericano de Cooperação para a Agricultura (IICA)</p></td><td><p>SIM</p></td></tr><tr><td><p>Instituto Interamericano para Pesquisa em Mudanças Globais (IAI)</p></td><td><p>SIM</p></td></tr><tr><td><p>Japan Bank for International Cooperation (JBIC)</p></td><td><p>SIM</p></td></tr><tr><td><p>Liga dos Estados Árabes (LEA)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização das Nações Unidas no Brasil (ONU)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização das Nações Unidas para a Agricultura e Alimentação (FAO)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização das Nações Unidas para o Desenvolvimento Industrial (UNIDO)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização do Tratado de Cooperação Amazônica (OTCA)</p></td><td><p>NÃO</p></td></tr><tr><td><p>Organização dos Estados Americanos (OEA)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização dos Estados Ibero-Americanos (OEI)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização Internacional para as Migrações (OIM)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização Internacional do Trabalho (OIT)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização Mundial de Meteorologia (OMM)</p></td><td><p>SIM</p></td></tr><tr><td><p>Organização Pan-Americana da Saúde e Organização Mundial da Saúde (OPAS - OMS)</p></td><td><p>SIM</p></td></tr><tr><td><p>Parlamento Latino Americano (PARLATINO)</p></td><td><p>SIM</p></td></tr><tr><td><p>Programa Conjunto das Nações Unidas sobre HIV/AIDS (UNAIDS)</p></td><td><p>SIM</p></td></tr><tr><td><p>Programa das Nações Unidas para o Desenvolvimento (PNUD, UNDP)</p></td><td><p>SIM</p></td></tr><tr><td><p>Programa das Nações Unidas para o Meio Ambiente (PNUMA)</p></td><td><p>SIM</p></td></tr><tr><td><p>Programa Mundial de Alimentos das Nações Unidas - Centro de Excelência Contra a Fome</p></td><td><p>SIM</p></td></tr><tr><td><p>Rede de Informação Tecnológica Latino-Americana (RITLA)</p></td><td><p>NÃO</p></td></tr><tr><td><p>União Internacional de Telecomunicações (UIT)</p></td><td><p>SIM</p></td></tr><tr><td><p>i Ao chefe da missão</p></td></tr></table>
+| Organismos Internacionais no Brasil |  |
+| --- | --- |
+| Agência Brasileiro-Argentina de Contabilidade e Controle de Materiais Nucleares (ABACC) | NÃO |
+| Alto Comissariado das Nações Unidas para Refugiados (ACNUR, UNHRC) | SIM |
+| Banco Interamericano de Desenvolvimento (BID) | SIM |
+| Banco Internacional para a Reconstrução e o Desenvolvimento (BIRD) | SIM |
+| Centro de Informações das Nações Unidas (UNIC Rio) | SIM |
+| Centro Internacional de Políticas para o Crescimento Inclusivo - Programa das Nações Unidas para o Desenvolvimento (PNUD CIP-CI) - (UNDP IPC-IG) | SIM |
+| Comissão Econômica das Nações Unidas para a América Latina e o Caribe (CEPAL) | SIM |
+| Comissão Jurídica Interamericana da Organização dos Estados Americanos (CJI-OEA) | SIM |
+| Comitê Internacional da Cruz Vermelha (CICV) | SIM i |
+| Corporação Andina de Fomento (CAF) | SIM |
+| Corporação Financeira Internacional (CFI, IFC) | SIM |
+| Escritório das Nações Unidas sobre Drogas e Crime (UNODC) | SIM |
+| Faculdade Latino-Americana de Ciências Sociais (FLACSO) | NÃO |
+| Fundo das Nações Unidas para a Infância (UNICEF) | SIM |
+| Fundo de Desenvolvimento das Nações Unidas para a Mulher (UNIFEM) | SIM |
+| Fundo de População das Nações Unidas (UNFPA) | SIM |
+| Fundo Monetário Internacional (FMI) | SIM |
+| Instituto Interamericano de Cooperação para a Agricultura (IICA) | SIM |
+| Instituto Interamericano para Pesquisa em Mudanças Globais (IAI) | SIM |
+| Japan Bank for International Cooperation (JBIC) | SIM |
+| Liga dos Estados Árabes (LEA) | SIM |
+| Organização das Nações Unidas no Brasil (ONU) | SIM |
+| Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO) | SIM |
+| Organização das Nações Unidas para a Agricultura e Alimentação (FAO) | SIM |
+| Organização das Nações Unidas para o Desenvolvimento Industrial (UNIDO) | SIM |
+| Organização do Tratado de Cooperação Amazônica (OTCA) | NÃO |
+| Organização dos Estados Americanos (OEA) | SIM |
+| Organização dos Estados Ibero-Americanos (OEI) | SIM |
+| Organização Internacional para as Migrações (OIM) | SIM |
+| Organização Internacional do Trabalho (OIT) | SIM |
+| Organização Mundial de Meteorologia (OMM) | SIM |
+| Organização Pan-Americana da Saúde e Organização Mundial da Saúde (OPAS - OMS) | SIM |
+| Parlamento Latino Americano (PARLATINO) | SIM |
+| Programa Conjunto das Nações Unidas sobre HIV/AIDS (UNAIDS) | SIM |
+| Programa das Nações Unidas para o Desenvolvimento (PNUD, UNDP) | SIM |
+| Programa das Nações Unidas para o Meio Ambiente (PNUMA) | SIM |
+| Programa Mundial de Alimentos das Nações Unidas - Centro de Excelência Contra a Fome | SIM |
+| Rede de Informação Tecnológica Latino-Americana (RITLA) | NÃO |
+| União Internacional de Telecomunicações (UIT) | SIM |
+| i Ao chefe da missão |  |

@@ -35,7 +35,15 @@ V - pessoas jurídicas enquadradas no regime tributário do SIMPLES.
 
 **§ 2º** Para as demais pessoas jurídicas não incluídas no § 1º deste artigo, serão adotados os valores abaixo conforme a faixa de capital social da empresa:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXAS DO CAPITAL SOCIAL (EM REAIS)</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE (EM REAIS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 785,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 50.000,01 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.571,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 200.000,01 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.357,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 500.000,01 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.143,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 1.000.000,01 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.929,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2.000.000,01 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.715,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.286,68</p></td>     </tr>    </tbody>   </table>
+| FAIXAS DO CAPITAL SOCIAL (EM REAIS) | VALOR DA ANUIDADE (EM REAIS) |
+| --- | --- |
+| Até R$ 50.000,00 | R$ 785,84 |
+| De 50.000,01 até 200.000,00 | R$ 1.571,67 |
+| De 200.000,01 até 500.000,00 | R$ 2.357,50 |
+| De 500.000,01 até 1.000.000,00 | R$ 3.143,36 |
+| De 1.000.000,01 até 2.000.000,00 | R$ 3.929,17 |
+| De 2.000.000,01 até 10.000.000,00 | R$ 4.715,02 |
+| Acima de 10.000.000,00 | R$ 6.286,68 |
 
 **§ 3º** Com exceção das Eirelis (empresas individuais de responsabilidade limitada), as empresas cujo único sócio seja Nutricionista regularmente inscrito no seu respectivo Conselho Regional de Nutricionistas enquadradas em quaisquer das situações previstas no § 1º deste artigo, quando requerido, e após deferimento pelos respectivos Regionais, ficarão isentos do pagamento da anuidade prevista no artigo supracitado, desde que o sócio nutricionista esteja em dia com o pagamento de sua anuidade no exercício de 2021.
 

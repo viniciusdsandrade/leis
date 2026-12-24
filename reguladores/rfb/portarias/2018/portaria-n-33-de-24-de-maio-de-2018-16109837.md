@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, tendo em vista a competênc
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no artigo 3º c/c artigo 5º, inciso II, da Lei no 9.964 de 10 de abril de 2000, inadimplência em razão de pagamento de valores irrisórios a título de prestação mensal, de acordo com o entendimento disposto no Parecer PGFN/CDA nº 1.206/2013, a pessoa jurídica relacionada no quadro abaixo, conforme proposta da Procuradoria Seccional da Fazenda Nacional em Bauru/SP exarada no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>67.899.617/0001-61</p></td><td><p>CMM CORRETORA DE SEGUROS LTDA.</p></td><td><p>15372.001241/2017-71</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 67.899.617/0001-61 | CMM CORRETORA DE SEGUROS LTDA. | 15372.001241/2017-71 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

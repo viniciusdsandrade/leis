@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58317/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58317"
-sha256_texto: "1888503af51d176c62264dd6579c35c637122a1137b351adf3c6485f799ea92f"
+sha256_texto: "69c50d1d5d49a2d16e3234009c5d512d43ffba53a3ecca0e863448e3641fb6eb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 348, de 17 de novembro de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>03.023.920/0001-13</p>  		</td>  		<td>  			<p>73.680.415/0001-27</p>  		</td>  	</tr>  </table>
+| 03.023.920/0001-13 | 73.680.415/0001-27 |
+| --- | --- |

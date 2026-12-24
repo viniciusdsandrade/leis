@@ -21,7 +21,21 @@ A DIRETORA-PRESIDENTE DA AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA,
 
 **Art. 1º** Determinar que, em atendimento ao art. 4º § 1º, do Anexo I da Resolução nº 76/2019, que aprovou o Regimento Interno da ANA, a supervisão das Unidades Organizacionais - UORGs seja exercida pelos Diretores, nos termos a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I. Área de Gestão de Recursos Hídricos - AG:</p></td><td rowspan="1" colspan="1"><p>RICARDO MEDEIROS DE ANDRADE</p></td></tr><tr><td rowspan="1" colspan="1"><p>I.1 Superintendência de Apoio ao Sistema Nacional de Gerenciamento de Recursos Hídricos - SAS</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>I.2 Superintendência de Implementação de Programas e Projetos - SIP.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>II. Área de Planejamento - AP:</p></td><td rowspan="1" colspan="1"><p>MARCELO CRUZ</p></td></tr><tr><td rowspan="1" colspan="1"><p>II.1 Superintendência de Planejamento de Recursos Hídricos - SPR;</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>II.2 Superintendência de Tecnologia da Informação - STI.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>III. Área de Regulação - AR:</p></td><td rowspan="1" colspan="1"><p>OSCAR DE MORAES CORDEIRO NETTO</p></td></tr><tr><td rowspan="1" colspan="1"><p>III.1 Superintendência de Regulação - SRE;</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>III.2 Superintendência de Fiscalização - SFI.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>IV. Área de Hidrologia - AH:</p></td><td rowspan="1" colspan="1"><p>RODRIGO FLECHA FERREIRA ALVES</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV.1 Superintendência de Gestão da Rede Hidrometeorológica - SGH</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>IV.2 Superintendência de Operações e Eventos Críticos - SOE</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>V. Área de Administração - AA:</p></td><td rowspan="1" colspan="1"><p>CHRISTIANNE DIAS FERREIRA</p></td></tr><tr><td rowspan="1" colspan="1"><p>V.1 Superintendência de Administração, Finanças e Gestão de Pessoas - SAF.</p></td><td rowspan="1" colspan="1"></td></tr></table>
+| I. Área de Gestão de Recursos Hídricos - AG: | RICARDO MEDEIROS DE ANDRADE |
+| --- | --- |
+| I.1 Superintendência de Apoio ao Sistema Nacional de Gerenciamento de Recursos Hídricos - SAS |  |
+| I.2 Superintendência de Implementação de Programas e Projetos - SIP. |  |
+| II. Área de Planejamento - AP: | MARCELO CRUZ |
+| II.1 Superintendência de Planejamento de Recursos Hídricos - SPR; |  |
+| II.2 Superintendência de Tecnologia da Informação - STI. |  |
+| III. Área de Regulação - AR: | OSCAR DE MORAES CORDEIRO NETTO |
+| III.1 Superintendência de Regulação - SRE; |  |
+| III.2 Superintendência de Fiscalização - SFI. |  |
+| IV. Área de Hidrologia - AH: | RODRIGO FLECHA FERREIRA ALVES |
+| IV.1 Superintendência de Gestão da Rede Hidrometeorológica - SGH |  |
+| IV.2 Superintendência de Operações e Eventos Críticos - SOE |  |
+| V. Área de Administração - AA: | CHRISTIANNE DIAS FERREIRA |
+| V.1 Superintendência de Administração, Finanças e Gestão de Pessoas - SAF. |  |
 
 **Art. 2º** Revogar a Resolução nº 5, de 17 de fevereiro de 2020, publicada no DOU, em 21 de fevereiro de 2020, seção 1, página 48.
 

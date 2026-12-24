@@ -25,13 +25,43 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>19.615,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>19.615,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>18.667,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>18.667,00</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>2.667,00</p></td></tr><tr><td><p>6.3.1.1.01.01.001</p></td><td><p>Salários</p></td><td><p>2.667,00</p></td></tr><tr><td><p>6.3.1.1.01.02</p></td><td><p>Encargos Patronais</p></td><td><p>16.000,00</p></td></tr><tr><td><p>6.3.1.1.01.02.001</p></td><td><p>Inss Entidade</p></td><td><p>12.000,00</p></td></tr><tr><td><p>6.3.1.1.01.02.002</p></td><td><p>Fgts</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>948,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>948,00</p></td></tr><tr><td><p>6.3.1.3.01.02</p></td><td><p>Despesas com Veículos</p></td><td><p>948,00</p></td></tr><tr><td><p>6.3.1.3.01.02.002</p></td><td><p>Peças e Acessórios</p></td><td><p>948,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 19.615,00 |
+| 6.3.1 | Despesas Correntes | 19.615,00 |
+| 6.3.1.1 | Pessoal e Encargos | 18.667,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 18.667,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 2.667,00 |
+| 6.3.1.1.01.01.001 | Salários | 2.667,00 |
+| 6.3.1.1.01.02 | Encargos Patronais | 16.000,00 |
+| 6.3.1.1.01.02.001 | Inss Entidade | 12.000,00 |
+| 6.3.1.1.01.02.002 | Fgts | 4.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 948,00 |
+| 6.3.1.3.01 | Material de Consumo | 948,00 |
+| 6.3.1.3.01.02 | Despesas com Veículos | 948,00 |
+| 6.3.1.3.01.02.002 | Peças e Acessórios | 948,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>19.615,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>19.615,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03.002</p></td><td><p>Programa de Alimentação do Trabalhador</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>13.615,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>13.615,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>4.255,00</p></td></tr><tr><td><p>6.3.1.3.02.01.008</p></td><td><p>Serv. De Limpeza, Conserv. E Jardinagem</p></td><td><p>1.255,00</p></td></tr><tr><td><p>6.3.1.3.02.01.031</p></td><td><p>Manutenção e Conservação de Veículos</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>Passagens</p></td><td><p>9.360,00</p></td></tr><tr><td><p>6.3.1.3.02.04.001</p></td><td><p>Funcionários</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.002</p></td><td><p>Conselheiros</p></td><td><p>4.860,00</p></td></tr><tr><td><p>6.3.1.3.02.04.003</p></td><td><p>Colaboradores</p></td><td><p>1.500,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 19.615,00 |
+| 6.3.1 | Despesas Correntes | 19.615,00 |
+| 6.3.1.1 | Pessoal e Encargos | 6.000,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 6.000,00 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 6.000,00 |
+| 6.3.1.1.01.03.002 | Programa de Alimentação do Trabalhador | 6.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 13.615,00 |
+| 6.3.1.3.02 | Serviços | 13.615,00 |
+| 6.3.1.3.02.01 | Serviços | 4.255,00 |
+| 6.3.1.3.02.01.008 | Serv. De Limpeza, Conserv. E Jardinagem | 1.255,00 |
+| 6.3.1.3.02.01.031 | Manutenção e Conservação de Veículos | 3.000,00 |
+| 6.3.1.3.02.04 | Passagens | 9.360,00 |
+| 6.3.1.3.02.04.001 | Funcionários | 3.000,00 |
+| 6.3.1.3.02.04.002 | Conselheiros | 4.860,00 |
+| 6.3.1.3.02.04.003 | Colaboradores | 1.500,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

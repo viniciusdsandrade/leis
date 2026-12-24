@@ -39,7 +39,9 @@ TRANSPLANTE CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 SP 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Camila Palmeira Griz, oftalmologista, CRM 180055 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 SP 43
+
+VII - membro: Camila Palmeira Griz, oftalmologista, CRM 180055 - SP.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 874, de 25 de novembro de 2022, publicada no Diário Oficial da União (DOU) nº 225, de 1 de dezembro de 2022, seção 1, páginas 105 a 109, o membro a seguir:
 
@@ -47,7 +49,9 @@ TRANSPLANTE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 04 PR 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Juliano de Marchi Silveira, oftalmologista, CRM 52225 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 04 PR 12
+
+V - membro: Juliano de Marchi Silveira, oftalmologista, CRM 52225 - PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 6º, da Portaria SAES/MS nº 1.225, de 21 de outubro de 2019, publicada no Diário Oficial da União (DOU) nº 215, de 6 de novembro de 2019, seção 1, páginas 197 a 198, o membro a seguir:
 
@@ -55,7 +59,9 @@ TRANSPLANTE PULMÃO: 24.10
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 17 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Sheila Rampazzo Luz, cirurgiã geral e torácica, CRM 26979 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 17 PR 05
+
+XIV - membro: Sheila Rampazzo Luz, cirurgiã geral e torácica, CRM 26979 - PR.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 4º, da Portaria SAES/MS nº 410, de 4 de maio de 2020, publicada no Diário Oficial da União (DOU) nº 85, de 6 de maio de 2020, seção 1, página 77, o membro a seguir:
 
@@ -63,7 +69,9 @@ TRANSPLANTE RENAL: 24.08
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 DF 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Cecília Teixeira Peixoto, clínica médica e nefrologista, CRM 20230 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 20 DF 04
+
+VI - membro: Cecília Teixeira Peixoto, clínica médica e nefrologista, CRM 20230 - DF.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

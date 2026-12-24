@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48703/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48703/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48703"
-sha256_texto: "3f7a4963f167f8e941326ab9a5042c796268dd42a98c4a0b51081d0b78721c5e"
+sha256_texto: "a8ac0bd157092e3d11c94e56bfa7c1ac23a9e05c592e2f71783fb0e7a785404f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 63, de 17 de dezembro de 2013
@@ -27,7 +27,11 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>   <tr>    <td>    <p>Projeto: </p>    </td>    <td>    <p>I - Linha de Transmissão Mascarenhas - Linhares, Circuito Simples, em    230 kv, com extensão aproximada de noventa e dois quilômetros, com origem na    Subestação Mascarenhas e término na Subestação Linhares, constituída de    Entradas de Linha, Barramentos, instalações vinculadas e demais instalações    necessárias às funções de medição, supervisão, proteção, comando, controle,    telecomunicação, administração e apoio. </p>    </td>   </tr>   <tr>    <td>    <p>Nº da Portaria de aprovação: </p>    </td>    <td>    <p>931, de 17 de novembro de 2010 </p>    </td>   </tr>   <tr>    <td>    <p>Setor de infraestrutura favorecido: </p>    </td>    <td>    <p>Energia elétrica </p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução da obra: </p>    </td>    <td>    <p>Vinte e dois meses </p>    </td>   </tr>  </table>
+| Projeto: | I - Linha de Transmissão Mascarenhas - Linhares, Circuito Simples, em 230 kv, com extensão aproximada de noventa e dois quilômetros, com origem na Subestação Mascarenhas e término na Subestação Linhares, constituída de Entradas de Linha, Barramentos, instalações vinculadas e demais instalações necessárias às funções de medição, supervisão, proteção, comando, controle, telecomunicação, administração e apoio. |
+| --- | --- |
+| Nº da Portaria de aprovação: | 931, de 17 de novembro de 2010 |
+| Setor de infraestrutura favorecido: | Energia elétrica |
+| Prazo estimado para execução da obra: | Vinte e dois meses |
 
 **Art. 3º** Em atendimento ao artigo 11, parágrafo 5º, da Instrução Normativa RFB nº 758/2007, alterada pela IN RFB nº 955/2009, cabe destacar que a requerente forma consórcio com as empresas TACTA ENERCOM SERVIÇOS DE ENGENHARIA S/C LTDA., CNPJ nº 03.232.914/0001-76; PROCABLE ENERGIA E TELECOMUNICAÇÕES S.A, CNPJ nº 02.513.112/0001-71; CEPEMAR - SERVIÇOS DE CONSULTORIA EM MEIO AMBIENTE LTDA, CNPJ nº 03.770.522/0001-60.
 

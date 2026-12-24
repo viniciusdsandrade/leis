@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.144890/2023-96</p></td>      <td rowspan="1" colspan="1"><p>XXX.778.443-XX</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO ALEXANDRE MAGALHAES FILHO</p></td>      <td rowspan="1" colspan="1"><p>3306023</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.144890/2023-96 | XXX.778.443-XX | FRANCISCO ALEXANDRE MAGALHAES FILHO | 3306023 | RJ | RIO DE JANEIRO |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.144890/2023-96</p></td>      <td rowspan="1" colspan="1"><p>XXX.778.443-XX</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO ALEXANDRE MAGALHAES FILHO</p></td>      <td rowspan="1" colspan="1"><p>2805623</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.144890/2023-96 | XXX.778.443-XX | FRANCISCO ALEXANDRE MAGALHAES FILHO | 2805623 | SE | ARACAJU |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

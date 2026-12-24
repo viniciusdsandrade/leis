@@ -21,7 +21,21 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>MA</p></td><td><p>Arari</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>016</p></td><td><p>08/04/2020</p></td><td><p>59051.008569/2020-12</p></td></tr><tr><td><p>MG</p></td><td><p>Pirapora</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>114</p></td><td><p>13/03/2020</p></td><td><p>59051.008911/2020-84</p></td></tr><tr><td><p>MG</p></td><td><p>Ponto dos Volantes</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>002</p></td><td><p>06/01/2020</p></td><td><p>59051.008897/2020-19</p></td></tr><tr><td><p>MS</p></td><td><p>Campo Grande</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (DENGUE)</p></td><td><p>14.160</p></td><td><p>28/02/2020</p></td><td><p>59051.008467/2020-05</p></td></tr><tr><td><p>MT</p></td><td><p>Novo Santo Antônio</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>20</p></td><td><p>24/04/2020</p></td><td><p>59051.008910/2020-30</p></td></tr><tr><td><p>RS</p></td><td><p>Campestre da Serra</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.654</p></td><td><p>26/03/2020</p></td><td><p>59051.008908/2020-61</p></td></tr><tr><td><p>RS</p></td><td><p>Caraá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.567</p></td><td><p>02/04/2020</p></td><td><p>59051.008497/2020-11</p></td></tr><tr><td><p>RS</p></td><td><p>Constantina</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>033</p></td><td><p>09/04/2020</p></td><td><p>59051.008906/2020-71</p></td></tr><tr><td><p>RS</p></td><td><p>Redentora</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3217</p></td><td><p>31/03/2020</p></td><td><p>59051.008907/2020-16</p></td></tr><tr><td><p>RS</p></td><td><p>Santa Bárbara do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4.882</p></td><td><p>16/03/2020</p></td><td><p>59051.008395/2020-98</p></td></tr><tr><td><p>RS</p></td><td><p>Santo Ângelo</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.894</p></td><td><p>20/03/2020</p></td><td><p>59051.008898/2020-63</p></td></tr><tr><td><p>RS</p></td><td><p>São Valentim</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>360</p></td><td><p>27/03/2020</p></td><td><p>59051.008901/2020-49</p></td></tr><tr><td><p>RS</p></td><td><p>Vista Alegre</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>18</p></td><td><p>08/04/2020</p></td><td><p>59051.008899/2020-16</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MA | Arari | Inundações - 1.2.1.0.0 | 016 | 08/04/2020 | 59051.008569/2020-12 |
+| MG | Pirapora | Chuvas Intensas - 1.3.2.1.4 | 114 | 13/03/2020 | 59051.008911/2020-84 |
+| MG | Ponto dos Volantes | Estiagem - 1.4.1.1.0 | 002 | 06/01/2020 | 59051.008897/2020-19 |
+| MS | Campo Grande | Doenças Infecciosas Virais - 1.5.1.1.0 (DENGUE) | 14.160 | 28/02/2020 | 59051.008467/2020-05 |
+| MT | Novo Santo Antônio | Chuvas Intensas - 1.3.2.1.4 | 20 | 24/04/2020 | 59051.008910/2020-30 |
+| RS | Campestre da Serra | Estiagem - 1.4.1.1.0 | 1.654 | 26/03/2020 | 59051.008908/2020-61 |
+| RS | Caraá | Estiagem - 1.4.1.1.0 | 1.567 | 02/04/2020 | 59051.008497/2020-11 |
+| RS | Constantina | Estiagem - 1.4.1.1.0 | 033 | 09/04/2020 | 59051.008906/2020-71 |
+| RS | Redentora | Estiagem - 1.4.1.1.0 | 3217 | 31/03/2020 | 59051.008907/2020-16 |
+| RS | Santa Bárbara do Sul | Estiagem - 1.4.1.1.0 | 4.882 | 16/03/2020 | 59051.008395/2020-98 |
+| RS | Santo Ângelo | Estiagem - 1.4.1.1.0 | 3.894 | 20/03/2020 | 59051.008898/2020-63 |
+| RS | São Valentim | Estiagem - 1.4.1.1.0 | 360 | 27/03/2020 | 59051.008901/2020-49 |
+| RS | Vista Alegre | Estiagem - 1.4.1.1.0 | 18 | 08/04/2020 | 59051.008899/2020-16 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

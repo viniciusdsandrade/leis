@@ -29,7 +29,11 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0048-20</p> </td> <td> <p>11.699.25-1</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0017-04</p> </td> <td> <p>11.699.32-4</p> </td> </tr><tr><td> <p>TOTAL E&amp;P DO BRASIL LTDA</p> </td> <td> <p>02.461.767/0009-09</p> </td> <td> <p>11.699.626</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0048-20 | 11.699.25-1 |
+| PETROGAL BRASIL S/A | 03.571.723/0017-04 | 11.699.32-4 |
+| TOTAL E&amp;P DO BRASIL LTDA | 02.461.767/0009-09 | 11.699.626 |
 
 ”
 

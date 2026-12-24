@@ -79,4 +79,25 @@ INCLUSÃO NA TABELA DE PROCEDIMENTOS, MEDICAMENTOS, ÓRTESES, PRÓTESES E MATERI
 
 GRUPO 03 - PROCEDIMENTOS CLÍNICOS, SUBGRUPO 05-TRATAMENTO EM NEFROLOGIA E FORMA DE ORGANIZAÇÃO 01-TRATAMENTO DIALÍTICO:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Procedimento:</p> 			</td> 			<td> 			<p>03.05.01.021-2 - IDENTIFICAÇÃO DE PACIENTE SOB TRATAMENTO DIALÍTICO EM TRÂNSITO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Descrição:</p> 			</td> 			<td> 			<p>Procedimento registrado para identificar o paciente sob tratamento dialítico que se encontra em trânsito, visando a continuidade do tratamento em estabelecimento de saúde situado em localidade que não a do estabelecimento de saúde que originalmente se submete, em um período máximo de 30 dias.</p>  			<p> </p>  			<p>Este procedimento deve ser registrado em conjunto com um dos seguintes procedimentos principais: 03.05.01.010-7 - Hemodiálise (máximo 3 sessões por semana) ou 03.05.01.011-5 - Hemodiálise em paciente com sorologia positiva para HIV ou 03.05.01.020-4 - Hemodiálise pediátrica (máximo 04 sessões por semana).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Origem:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Modalidade de Atendimento:</p> 			</td> 			<td> 			<p>Ambulatorial</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Complexidade:</p> 			</td> 			<td> 			<p>Alta Complexidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Financiamento:</p> 			</td> 			<td> 			<p>Fundo de Ações Estratégicas e Compensações (FAEC)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instrumento de Registro:</p> 			</td> 			<td> 			<p>APAC (Proc. Secundário)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sexo:</p> 			</td> 			<td> 			<p>Ambos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Quantidade Máxima:</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Idade Mínima:</p> 			</td> 			<td> 			<p>0 meses</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Idade Máxima:</p> 			</td> 			<td> 			<p>130 anos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Atributos</p> 			</td> 			<td> 			<p>CNS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço Ambulatorial</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Ambulatorial:</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço Hospitalar:</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço Profissional:</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Hospitalar</p> 			</td> 			<td> 			<p>R$ 0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CBO</p> 			</td> 			<td> 			<p>225109</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço/Classificação</p> 			</td> 			<td> 			<p>130 - 001 Tratamento Dialítico-Hemodiálise</p>  			<p>(Atenção à Doença Renal Crônica)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Habilitação</p> 			</td> 			<td> 			<p>1504 Unidade de Assistência de Alta Complexidade em Nefrologia com Hemodiálise</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Renases</p> 			</td> 			<td> 			<p>115 Tratamento em Nefrologia: Tratamento Dialítico</p> 			</td> 		</tr> 	</tbody> </table>
+| Procedimento: | 03.05.01.021-2 - IDENTIFICAÇÃO DE PACIENTE SOB TRATAMENTO DIALÍTICO EM TRÂNSITO |
+| --- | --- |
+| Descrição: | Procedimento registrado para identificar o paciente sob tratamento dialítico que se encontra em trânsito, visando a continuidade do tratamento em estabelecimento de saúde situado em localidade que não a do estabelecimento de saúde que originalmente se submete, em um período máximo de 30 dias.<br>Este procedimento deve ser registrado em conjunto com um dos seguintes procedimentos principais: 03.05.01.010-7 - Hemodiálise (máximo 3 sessões por semana) ou 03.05.01.011-5 - Hemodiálise em paciente com sorologia positiva para HIV ou 03.05.01.020-4 - Hemodiálise pediátrica (máximo 04 sessões por semana). |
+| Origem: |  |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Alta Complexidade |
+| Financiamento: | Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Instrumento de Registro: | APAC (Proc. Secundário) |
+| Sexo: | Ambos |
+| Quantidade Máxima: | 01 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos | CNS |
+| Serviço Ambulatorial | R$ 0,00 |
+| Total Ambulatorial: | R$ 0,00 |
+| Serviço Hospitalar: | R$ 0,00 |
+| Serviço Profissional: | R$ 0,00 |
+| Total Hospitalar | R$ 0,00 |
+| CBO | 225109 |
+| Serviço/Classificação | 130 - 001 Tratamento Dialítico-Hemodiálise<br>(Atenção à Doença Renal Crônica) |
+| Habilitação | 1504 Unidade de Assistência de Alta Complexidade em Nefrologia com Hemodiálise |
+| Renases | 115 Tratamento em Nefrologia: Tratamento Dialítico |

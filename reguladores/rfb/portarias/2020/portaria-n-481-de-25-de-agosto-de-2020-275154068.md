@@ -23,7 +23,15 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 3ª REGIÃO FISCAL, no uso das
 
 **Art. 1º** Denominar as Equipes de Fiscalização no âmbito da 3ª Região Fiscal e definir suas respectivas áreas temáticas de atuação especializada, conforme abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade Dirigente</p></td><td rowspan="1" colspan="1"><p>Nome no SA3</p></td><td rowspan="1" colspan="1"><p>Nome da Equipe</p></td><td rowspan="1" colspan="1"><p>Área Temática</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/FOR</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI1/FOR</p></td><td rowspan="1" colspan="1"><p>EQFAZ1</p></td><td rowspan="1" colspan="1"><p>IR, CSLL, CIDE, PIS/COFINS, IOF e IPI</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/FOR</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI2/FOR</p></td><td rowspan="1" colspan="1"><p>EQPREV1</p></td><td rowspan="1" colspan="1"><p>Contribuições Previdenciárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/FOR</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI3/FOR</p></td><td rowspan="1" colspan="1"><p>EQPREV2</p></td><td rowspan="1" colspan="1"><p>Contribuições Previdenciárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/FOR</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI4/FOR</p></td><td rowspan="1" colspan="1"><p>EQPF</p></td><td rowspan="1" colspan="1"><p>IRPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/JNE</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI1/JNE</p></td><td rowspan="1" colspan="1"><p>EQMAPJ</p></td><td rowspan="1" colspan="1"><p>Malha Pessoa Jurídica</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/TSA</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI1/TSA</p></td><td rowspan="1" colspan="1"><p>EQFAZ2</p></td><td rowspan="1" colspan="1"><p>IR, CSLL, CIDE, PIS/COFINS e IOF</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/SLS</p></td><td rowspan="1" colspan="1"><p>EQUIPE DE FISCALIZAÇÃO - EFI1/SLS</p></td><td rowspan="1" colspan="1"><p>EQMALHA</p></td><td rowspan="1" colspan="1"><p>Malha Pessoa Física e Revisão de Malha PF</p></td></tr></table>
+| Unidade Dirigente | Nome no SA3 | Nome da Equipe | Área Temática |
+| --- | --- | --- | --- |
+| DRF/FOR | EQUIPE DE FISCALIZAÇÃO - EFI1/FOR | EQFAZ1 | IR, CSLL, CIDE, PIS/COFINS, IOF e IPI |
+| DRF/FOR | EQUIPE DE FISCALIZAÇÃO - EFI2/FOR | EQPREV1 | Contribuições Previdenciárias |
+| DRF/FOR | EQUIPE DE FISCALIZAÇÃO - EFI3/FOR | EQPREV2 | Contribuições Previdenciárias |
+| DRF/FOR | EQUIPE DE FISCALIZAÇÃO - EFI4/FOR | EQPF | IRPF |
+| DRF/JNE | EQUIPE DE FISCALIZAÇÃO - EFI1/JNE | EQMAPJ | Malha Pessoa Jurídica |
+| DRF/TSA | EQUIPE DE FISCALIZAÇÃO - EFI1/TSA | EQFAZ2 | IR, CSLL, CIDE, PIS/COFINS e IOF |
+| DRF/SLS | EQUIPE DE FISCALIZAÇÃO - EFI1/SLS | EQMALHA | Malha Pessoa Física e Revisão de Malha PF |
 
 **Art. 2º** A atuação do Auditor-Fiscal da Receita Federal do Brasil pode extrapolar a área temática da respectiva equipe, sempre que for relevante para o deslinde do procedimento fiscal sob sua responsabilidade.
 

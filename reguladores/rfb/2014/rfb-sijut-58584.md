@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58584/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58584/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58584"
-sha256_texto: "2e0d551abf6cd2ef7ddd64ea368086dfed0c27b03fea39b0348ea27b6ef8a057"
+sha256_texto: "676fa184968fe1885e8e37070e579fb67e4d9578acedb25311dc2da198fd94c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 68, de 19 de novembro de 2014
@@ -25,11 +25,15 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de inclusão no Registro de Despachantes Aduaneiros, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAPHAEL  			SANCHES</p>  		</td>  		<td>  			<p>275.083.208-08</p>  		</td>  		<td>  			<p>17747.001038/11-30</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| RAPHAEL SANCHES | 275.083.208-08 | 17747.001038/11-30 |
 
 **Art. 2º** Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAPHAEL  			SANCHES</p>  		</td>  		<td>  			<p>275.083.208-08</p>  		</td>  		<td>  			<p>10314.7275911/14-90  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| RAPHAEL SANCHES | 275.083.208-08 | 10314.7275911/14-90 |
 
 **Art. 3º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

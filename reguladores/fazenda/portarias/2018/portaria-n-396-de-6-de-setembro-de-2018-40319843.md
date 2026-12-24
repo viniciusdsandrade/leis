@@ -31,8 +31,68 @@ EDUARDO REFINETTI GUARDIA
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - Órgão por Unidade Orçamentária:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A) Órgão 25000 - Ministério da Fazenda - Diárias e Passagens:</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Unidade Orçamentária</p> 			</td> 			<td> 			<p>Valor (Em R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25101 - Ministério da Fazenda</p> 			</td> 			<td> 			<p>8.775.862</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25103 - Secretaria da Receita Federal do Brasil</p> 			</td> 			<td> 			<p>16.500.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25104 - Procuradoria-Geral da Fazenda Nacional</p> 			</td> 			<td> 			<p>1.972.327</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25201 - Banco Central do Brasil</p> 			</td> 			<td> 			<p>12.291.005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25203 - Comissão de Valores Mobiliários</p> 			</td> 			<td> 			<p>1.466.314</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25206 - Superintendência Nacional de Previdência Complementar</p> 			</td> 			<td> 			<p>616.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25208 - Superintendência de Seguros Privados</p> 			</td> 			<td> 			<p>483.350</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25913 - Fundo Especial de Treinamento e Desenvolvimento</p> 			</td> 			<td> 			<p>345.268</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>42.450.126</p> 			</td> 		</tr> 	</tbody> </table>
+| I - Órgão por Unidade Orçamentária: |  |
+| --- | --- |
+| A) Órgão 25000 - Ministério da Fazenda - Diárias e Passagens: |  |
+| Unidade Orçamentária | Valor (Em R$) |
+| 25101 - Ministério da Fazenda | 8.775.862 |
+| 25103 - Secretaria da Receita Federal do Brasil | 16.500.000 |
+| 25104 - Procuradoria-Geral da Fazenda Nacional | 1.972.327 |
+| 25201 - Banco Central do Brasil | 12.291.005 |
+| 25203 - Comissão de Valores Mobiliários | 1.466.314 |
+| 25206 - Superintendência Nacional de Previdência Complementar | 616.000 |
+| 25208 - Superintendência de Seguros Privados | 483.350 |
+| 25913 - Fundo Especial de Treinamento e Desenvolvimento | 345.268 |
+| Total | 42.450.126 |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>II - UO 25101 - Ministério da Fazenda por Unidade Gestora Responsável:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A) UO 25101 - Ministério da Fazenda - Diárias e Passagens:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Unidade Gestora Responsável</p> 			</td> 			<td> 			<p>Valor (Em R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gabinete do Ministro</p> 			</td> 			<td> 			<p>733.517</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria-Executiva</p> 			</td> 			<td> 			<p>405.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Conselho Nacional de Política Fazendária (CONFAZ)</p> 			</td> 			<td> 			<p>40.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Conselho de Recursos do Sistema Financeiro Nacional (CRSFN)</p> 			</td> 			<td> 			<p>41.594</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ouvidoria</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria de Acompanhamento Econômico (SEAE)</p> 			</td> 			<td> 			<p>537.042</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria de Assuntos Internacionais (SAIN)</p> 			</td> 			<td> 			<p>1.185.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Conselho de Controle de Atividades Financeiras (COAF)</p> 			</td> 			<td> 			<p>185.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria de Política Econômica (SPE)</p> 			</td> 			<td> 			<p>355.464</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Unidade de Coordenação de Programas (UCP)</p> 			</td> 			<td> 			<p>79.110</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PMIMF</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subsecretaria de Planejamento, Orçamento e Administração (SPOA)</p> 			</td> 			<td> 			<p>696.759</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria do Tesouro Nacional - CODIN/STN</p> 			</td> 			<td> 			<p>660.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria de Previdência</p> 			</td> 			<td> 			<p>3.600.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Corregedoria-Geral do Ministério da Fazenda</p> 			</td> 			<td> 			<p>253.376</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>8.775.862</p> 			</td> 		</tr> 	</tbody> </table>
+| II - UO 25101 - Ministério da Fazenda por Unidade Gestora Responsável: |  |
+| --- | --- |
+| A) UO 25101 - Ministério da Fazenda - Diárias e Passagens: |  |
+| Unidade Gestora Responsável | Valor (Em R$) |
+| Gabinete do Ministro | 733.517 |
+| Secretaria-Executiva | 405.000 |
+| Conselho Nacional de Política Fazendária (CONFAZ) | 40.000 |
+| Conselho de Recursos do Sistema Financeiro Nacional (CRSFN) | 41.594 |
+| Ouvidoria | 2.000 |
+| Secretaria de Acompanhamento Econômico (SEAE) | 537.042 |
+| Secretaria de Assuntos Internacionais (SAIN) | 1.185.000 |
+| Conselho de Controle de Atividades Financeiras (COAF) | 185.000 |
+| Secretaria de Política Econômica (SPE) | 355.464 |
+| Unidade de Coordenação de Programas (UCP) | 79.110 |
+| PMIMF | 2.000 |
+| Subsecretaria de Planejamento, Orçamento e Administração (SPOA) | 696.759 |
+| Secretaria do Tesouro Nacional - CODIN/STN | 660.000 |
+| Secretaria de Previdência | 3.600.000 |
+| Corregedoria-Geral do Ministério da Fazenda | 253.376 |
+| Total | 8.775.862 |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>B) UO 25101 - Subsecretaria de Planejamento, Orçamen to e Administração (SPOA) - MF - Diárias e Passagens:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Unidade Gestora Responsável</p> 			</td> 			<td> 			<p>Valor (Em R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação Geral de Gestão de Pessoas (COGEP)</p> 			</td> 			<td> 			<p>160.963</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subsecretaria de Planejamento, Orçamento e Administração (SPOA)</p> 			</td> 			<td> 			<p>420.792</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação Geral de Recursos Logísticos (COGRL)</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação Geral de Tecnologia da Informação (COGTI)</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/MA</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/PI</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/CE</p> 			</td> 			<td> 			<p>5.932</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/RN</p> 			</td> 			<td> 			<p>9.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/PB</p> 			</td> 			<td> 			<p>2.241</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/PE</p> 			</td> 			<td> 			<p>2.330</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/AL</p> 			</td> 			<td> 			<p>1.132</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/SE</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/BA</p> 			</td> 			<td> 			<p>15.326</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/MG</p> 			</td> 			<td> 			<p>22.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/ES</p> 			</td> 			<td> 			<p>5.014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/MS</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/RJ</p> 			</td> 			<td> 			<p>4.200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/SP</p> 			</td> 			<td> 			<p>1.600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/PR</p> 			</td> 			<td> 			<p>2.737</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/SC</p> 			</td> 			<td> 			<p>10.812</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/RS</p> 			</td> 			<td> 			<p>2.551</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/MT</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/GO</p> 			</td> 			<td> 			<p>10.129</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/AM</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/PA</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Administração do MF/DF</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>696.759</p> 			</td> 		</tr> 	</tbody> </table>
+| B) UO 25101 - Subsecretaria de Planejamento, Orçamen to e Administração (SPOA) - MF - Diárias e Passagens: |  |
+| --- | --- |
+| Unidade Gestora Responsável | Valor (Em R$) |
+| Coordenação Geral de Gestão de Pessoas (COGEP) | 160.963 |
+| Subsecretaria de Planejamento, Orçamento e Administração (SPOA) | 420.792 |
+| Coordenação Geral de Recursos Logísticos (COGRL) | 2.000 |
+| Coordenação Geral de Tecnologia da Informação (COGTI) | 2.000 |
+| Superintendência de Administração do MF/MA | 2.000 |
+| Superintendência de Administração do MF/PI | 2.000 |
+| Superintendência de Administração do MF/CE | 5.932 |
+| Superintendência de Administração do MF/RN | 9.000 |
+| Superintendência de Administração do MF/PB | 2.241 |
+| Superintendência de Administração do MF/PE | 2.330 |
+| Superintendência de Administração do MF/AL | 1.132 |
+| Superintendência de Administração do MF/SE | 2.000 |
+| Superintendência de Administração do MF/BA | 15.326 |
+| Superintendência de Administração do MF/MG | 22.000 |
+| Superintendência de Administração do MF/ES | 5.014 |
+| Superintendência de Administração do MF/MS | 2.000 |
+| Superintendência de Administração do MF/RJ | 4.200 |
+| Superintendência de Administração do MF/SP | 1.600 |
+| Superintendência de Administração do MF/PR | 2.737 |
+| Superintendência de Administração do MF/SC | 10.812 |
+| Superintendência de Administração do MF/RS | 2.551 |
+| Superintendência de Administração do MF/MT | 2.000 |
+| Superintendência de Administração do MF/GO | 10.129 |
+| Superintendência de Administração do MF/AM | 2.000 |
+| Superintendência de Administração do MF/PA | 2.000 |
+| Superintendência de Administração do MF/DF | 2.000 |
+| Total | 696.759 |

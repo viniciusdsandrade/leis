@@ -33,7 +33,11 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO D
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>5.700</p></td>      <td rowspan="1" colspan="1"><p>5.700</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 20000 Presidência da República | 700 | 700 |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 5.000 | 5.000 |
+| Total | 5.700 | 5.700 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +49,9 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60000 Gabinete da Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 60000 Gabinete da Vice-Presidência da República | 700 | 700 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,6 +63,8 @@ ACRÉSCIMO NO ANEXO X DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO R
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 24000 Ministério da Ciência, Tecnologia e Inovações | 5.000 | 5.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

@@ -69,7 +69,14 @@ Ministro de Estado da Saúde
 
 Contratações autorizadas com fundamento no inciso I do art. 2º da Lei nº 8.745, de 1993.
 
-<table><tr></tr><tr><td><p>Escolaridade</p></td><td><p>Função</p></td><td><p>Vagas</p></td></tr><tr><td><p>NS</p></td><td><p>Médico</p></td><td><p>1.137</p></td></tr><tr><td><p>NS</p></td><td><p>Enfermagem</p></td><td><p>996</p></td></tr><tr><td><p>NI</p></td><td><p>Técnico de Enfermagem</p></td><td><p>865</p></td></tr><tr><td><p>NS</p></td><td><p>Atividades de Gestão e Manutenção Hospitalar, Apoio Técnico e Diagnóstico</p></td><td><p>604</p></td></tr><tr><td><p>NI</p></td><td><p>Atividades de Suporte em Gestão e Manutenção Hospitalar, Apoio Técnico e Diagnóstico</p></td><td><p>515</p></td></tr><tr><td><p>Total</p></td><td><p>4.117</p></td></tr></table>
+| Escolaridade | Função | Vagas |
+| --- | --- | --- |
+| NS | Médico | 1.137 |
+| NS | Enfermagem | 996 |
+| NI | Técnico de Enfermagem | 865 |
+| NS | Atividades de Gestão e Manutenção Hospitalar, Apoio Técnico e Diagnóstico | 604 |
+| NI | Atividades de Suporte em Gestão e Manutenção Hospitalar, Apoio Técnico e Diagnóstico | 515 |
+| Total | 4.117 |  |
 
 (NS) Nível Superior
 

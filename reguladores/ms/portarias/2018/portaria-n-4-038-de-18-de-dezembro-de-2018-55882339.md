@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>IBICARAI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE IBICARAI</p></td><td><p>10796695000118007</p></td><td><p>34870009</p></td><td><p>199.993,00</p></td><td><p>199.993,00</p></td><td><p>10301201585810029</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>199.993,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | IBICARAI | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE IBICARAI | 10796695000118007 | 34870009 | 199.993,00 | 199.993,00 | 10301201585810029 |
+| TOTAL | 1 PROPOSTAS |  | 199.993,00 |  |  |  |  |

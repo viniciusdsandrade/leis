@@ -27,19 +27,31 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>QUALITY AUTOMAÇÃO LTDA</p> </td> <td> <p> </p> <p>10.353.336<strong>/</strong>0001-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1292016, nome: QualityPDV, versão: 3.0.0.0, código MD5:</p> <p>FE7057044F49E21C8ABD7B37C76ED28A *QUALITYPDV</p> </td> </tr><tr><td> <p> </p> <p>INFORMÁTICA BRASIL LTDA</p> </td> <td> <p> </p> <p>00.352.495/0001-18</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1442016, nome: SAB-SISTEMA DE AUTOMAÇÃO BRASIL, versão: 3.40, código MD5:</p> <p>4654B806582AA9D1FC5E2CF4B4F78CD1 *FRENTE</p> </td> </tr><tr><td> <p> </p> <p>EQUAL SISTEMAS LTDA</p> </td> <td> <p> </p> <p>05.756.306/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1342016, nome: ELETROCAIXA, versão: 2.5, código MD5:</p> <p>CDB20BA7DADA97A03306161CB54F43F5 *ELETROCAIXA</p> </td> </tr><tr><td> <p> </p> <p>W.M. DE SANTANA SOFTWARES</p> </td> <td> <p> </p> <p>03.652.170/0001-49.</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1202016, nome: FUTURAPDVPAF, versão: 4.0, código MD5:</p> <p>1C408A666378A913FCD3E3393AE066EC *FUTURAPDVPAF</p> </td> </tr><tr><td> <p> </p> <p>APOTHEKE SERVIÇOS DE INFORMÁTICA LTDA - EPP</p> </td> <td> <p> </p> <p>74.673.328/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0792016, nome: SISTEMA SEVENSHOP, versão: 4.0, código MD5:</p> <p>9CDE92C59E8C604DE50F37FC6A5C2112 *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| QUALITY AUTOMAÇÃO LTDA | 10.353.336**/**0001-91 | Laudo de Análise Funcional PAF-ECF número: POL1292016, nome: QualityPDV, versão: 3.0.0.0, código MD5:<br>FE7057044F49E21C8ABD7B37C76ED28A \*QUALITYPDV |
+| INFORMÁTICA BRASIL LTDA | 00.352.495/0001-18 | Laudo de Análise Funcional PAF-ECF número: POL1442016, nome: SAB-SISTEMA DE AUTOMAÇÃO BRASIL, versão: 3.40, código MD5:<br>4654B806582AA9D1FC5E2CF4B4F78CD1 \*FRENTE |
+| EQUAL SISTEMAS LTDA | 05.756.306/0001-96 | Laudo de Análise Funcional PAF-ECF número: POL1342016, nome: ELETROCAIXA, versão: 2.5, código MD5:<br>CDB20BA7DADA97A03306161CB54F43F5 \*ELETROCAIXA |
+| W.M. DE SANTANA SOFTWARES | 03.652.170/0001-49. | Laudo de Análise Funcional PAF-ECF número: POL1202016, nome: FUTURAPDVPAF, versão: 4.0, código MD5:<br>1C408A666378A913FCD3E3393AE066EC \*FUTURAPDVPAF |
+| APOTHEKE SERVIÇOS DE INFORMÁTICA LTDA - EPP | 74.673.328/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL0792016, nome: SISTEMA SEVENSHOP, versão: 4.0, código MD5:<br>9CDE92C59E8C604DE50F37FC6A5C2112 \*PDV |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>BEMATECH S.A</p> <p> </p> </td> <td> <p> </p> <p>82.373.077/0001-71</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0112016, nome:</p> <p>Bematech MisterChef , versão: 01.81.00, código MD5: 4C9740CC9881CC921B781ED3EAEDA4F7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BEMATECH S.A | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF número: INA0112016, nome:<br>Bematech MisterChef , versão: 01.81.00, código MD5: 4C9740CC9881CC921B781ED3EAEDA4F7 |
 
 3\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INDUSOFT SISTEMAS DE INFORMATICA LTDA</p> </td> <td> <p> </p> <p>00.099.253/0001-64</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0162016, nome: I_2000_ECF, versão: 5.0, código MD5: 5fa01c825ed127ad191927539086d214</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INDUSOFT SISTEMAS DE INFORMATICA LTDA | 00.099.253/0001-64 | Laudo de Análise Funcional PAF-ECF número: TEC0162016, nome: I\_2000\_ECF, versão: 5.0, código MD5: 5fa01c825ed127ad191927539086d214 |
 
 4\. Faculdades Integradas Espírito Santense - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ITAPEMIRIM INFORMÁTICA LTDA.</p> <p> </p> </td> <td> <p> </p> <p>28.527.067/0001-06</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0132016, nome: SIAPAF, versão:</p> <p>02.16 , código MD5:</p> <p>52CBA297F1FA59A4ECC2EF5B5F684F70</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ITAPEMIRIM INFORMÁTICA LTDA. | 28.527.067/0001-06 | Laudo de Análise Funcional PAF-ECF número: FAE0132016, nome: SIAPAF, versão:<br>02.16 , código MD5:<br>52CBA297F1FA59A4ECC2EF5B5F684F70 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

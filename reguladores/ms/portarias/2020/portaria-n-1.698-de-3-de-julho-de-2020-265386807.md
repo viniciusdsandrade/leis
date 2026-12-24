@@ -45,4 +45,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR (R$)</p><p>ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>BELÉM</p></td><td><p>HOSPITAL REGIONAL PÚBLICO DR ABELARDO SANTOS</p></td><td><p>9917322</p></td><td><p>ESTADUAL</p></td><td><p>124.176</p></td><td><p>UTI PEDIÁTRICA TIPO II</p></td><td><p>26.03 - UTI II PEDIÁTRICA</p></td><td><p>20</p></td><td><p>20</p></td><td><p>2.795.724,80</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>BELÉM</p></td><td><p>HOSPITAL REGIONAL PÚBLICO DR ABELARDO SANTOS</p></td><td><p>9917322</p></td><td><p>ESTADUAL</p></td><td><p>124.177</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>20</p></td><td><p>20</p></td><td><p>2.795.724,80</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>40</p></td><td><p>40</p></td><td><p>5.591.449,60</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR (R$)<br>ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150000 | BELÉM | HOSPITAL REGIONAL PÚBLICO DR ABELARDO SANTOS | 9917322 | ESTADUAL | 124.176 | UTI PEDIÁTRICA TIPO II | 26.03 - UTI II PEDIÁTRICA | 20 | 20 | 2.795.724,80 |
+| PA | 150000 | BELÉM | HOSPITAL REGIONAL PÚBLICO DR ABELARDO SANTOS | 9917322 | ESTADUAL | 124.177 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 20 | 20 | 2.795.724,80 |
+| TOTAL R$ | 40 | 40 | 5.591.449,60 |  |  |  |  |  |  |  |  |

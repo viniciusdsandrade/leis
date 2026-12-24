@@ -33,7 +33,9 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>30.803</p></td>      <td rowspan="1" colspan="1"><p>65.803</p></td>      <td rowspan="1" colspan="1"><p>105.803</p></td>      <td rowspan="1" colspan="1"><p>145.803</p></td>      <td rowspan="1" colspan="1"><p>185.803</p></td>      <td rowspan="1" colspan="1"><p>225.803</p></td>      <td rowspan="1" colspan="1"><p>265.803</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 30.803 | 65.803 | 105.803 | 145.803 | 185.803 | 225.803 | 265.803 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,9 @@ REDUÇÃO NO ANEXO III DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>222.000</p></td>      <td rowspan="1" colspan="1"><p>275.000</p></td>      <td rowspan="1" colspan="1"><p>328.000</p></td>      <td rowspan="1" colspan="1"><p>381.000</p></td>      <td rowspan="1" colspan="1"><p>431.000</p></td>      <td rowspan="1" colspan="1"><p>481.000</p></td>      <td rowspan="1" colspan="1"><p>531.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 222.000 | 275.000 | 328.000 | 381.000 | 431.000 | 481.000 | 531.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +61,9 @@ ACRÉSCIMO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,7 +75,9 @@ ACRÉSCIMO NO ANEXO V DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO R
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>9.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 3.000 | 6.000 | 9.000 | 12.000 | 12.000 | 12.000 | 12.000 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -81,7 +89,9 @@ ACRÉSCIMO NO ANEXO IX DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>      <td rowspan="1" colspan="1"><p>2.197</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 2.197 | 2.197 | 2.197 | 2.197 | 2.197 | 2.197 | 2.197 |
 
 ## ANEXO VI
 
@@ -89,7 +99,9 @@ ACRÉSCIMO NO ANEXO XI DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>177.000</p></td>      <td rowspan="1" colspan="1"><p>187.000</p></td>      <td rowspan="1" colspan="1"><p>197.000</p></td>      <td rowspan="1" colspan="1"><p>207.000</p></td>      <td rowspan="1" colspan="1"><p>217.000</p></td>      <td rowspan="1" colspan="1"><p>227.000</p></td>      <td rowspan="1" colspan="1"><p>237.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 177.000 | 187.000 | 197.000 | 207.000 | 217.000 | 227.000 | 237.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -99,6 +111,8 @@ ACRÉSCIMO NO ANEXO XII DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>7.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 7.000 | 12.000 | 12.000 | 12.000 | 12.000 | 12.000 | 12.000 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

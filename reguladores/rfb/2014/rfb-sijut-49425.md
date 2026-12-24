@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49425/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49425/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49425"
-sha256_texto: "8ba3f47ce8f44fde8d18db8c877d904b568dbb0dabb4054b94c2c588f55e938c"
+sha256_texto: "8f3579444c0e10f7dfae9d9233dc7c55b2426a249fa788ac1592f413230beffe"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NHO nº 16, de 23 de janeiro de 2014
@@ -35,4 +35,8 @@ RELAÇÃO DOS EXCLUÍDOS DO PROGRAMA DE RECUPERAÇÃ FISCAL- REFIS.
 
 Art. 5º, II, da Lei nº 9.964/2000
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CONTRIBUINTE</p>    </td>   </tr>   <tr>    <td>    <p>96.750.740/0001-14</p>    </td>    <td>    <p>CONSTRUTEC INDÚSTRIA DA COSNTRUÇÃO LTDA-ME</p>    </td>   </tr>   <tr>    <td>    <p>92.118.264/0001-62</p>    </td>    <td>    <p>COMPECASTE INDÚSTRIA E COMÉRCIO DE MÁQUINAS LTDA-ME</p>    </td>   </tr>   <tr>    <td>    <p>94.993.474/0001-25</p>    </td>    <td>    <p>HUGO BEM    INDÚSTRIA METALÚRGICA LTDA-ME</p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE |
+| --- | --- |
+| 96.750.740/0001-14 | CONSTRUTEC INDÚSTRIA DA COSNTRUÇÃO LTDA-ME |
+| 92.118.264/0001-62 | COMPECASTE INDÚSTRIA E COMÉRCIO DE MÁQUINAS LTDA-ME |
+| 94.993.474/0001-25 | HUGO BEM INDÚSTRIA METALÚRGICA LTDA-ME |

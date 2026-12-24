@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado da Bahia, receb
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>BAHIA</strong></p> </td> </tr><tr><td> <p>28.</p> </td> <td> <p>CLAUDIO AEROPECAS E MANUTENCAO AERONAUTICA LTDA</p> <p>CNPJ: 11.366.470/0013-23</p> <p>IE: 225.087.213</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>BAHIA</strong></td></tr>
+<tr><td>28.</td><td>CLAUDIO AEROPECAS E MANUTENCAO AERONAUTICA LTDA<br>CNPJ: 11.366.470/0013-23<br>IE: 225.087.213</td></tr>
+</table>
 
 ”.
 

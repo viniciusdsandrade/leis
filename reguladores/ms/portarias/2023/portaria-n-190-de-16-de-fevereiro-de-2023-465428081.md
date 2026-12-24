@@ -35,7 +35,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 9º da Portaria SAES/MS nº 736, de 12 de julho de 2021, publicada no Diário Oficial da União nº 133, de 16 de julho de 2021, seção 1, página 67, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 21 RJ 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carlos Henrique Ribeiro Boasquevisque, cirurgião torácico, CRM 52443276 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 21 RJ 17
+
+I - responsável técnico: Carlos Henrique Ribeiro Boasquevisque, cirurgião torácico, CRM 52443276 - RJ.
 
 **Parágrafo único.** Caio César Bianchi de Castro, cirurgião geral e torácico, CRM 52996700 - RJ, será excluído da referida equipe de transplante.
 

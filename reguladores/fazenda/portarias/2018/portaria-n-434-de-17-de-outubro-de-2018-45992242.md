@@ -29,7 +29,12 @@ EDUARDO REFINETTI GUARDIA
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>51000 Ministério do Esporte</p></td><td><p>22.730</p></td><td><p>22.730</p></td><td><p>22.730</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>47.327</p></td><td><p>162.221</p></td><td><p>267.116</p></td></tr><tr><td><p>Total</p></td><td><p>70.057</p></td><td><p>184.951</p></td><td><p>289.846</p></td></tr></table>
+| R$ mil |  |  |  |
+| --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Out | Até Nov | Até Dez |
+| 51000 Ministério do Esporte | 22.730 | 22.730 | 22.730 |
+| 52000 Ministério da Defesa | 47.327 | 162.221 | 267.116 |
+| Total | 70.057 | 184.951 | 289.846 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -39,7 +44,10 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>71101 Encargos Financeiros da União - MF</p></td><td><p>244.296</p></td><td><p>244.296</p></td><td><p>244.296</p></td></tr></table>
+| R$ mil |  |  |  |
+| --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Out | Até Nov | Até Dez |
+| 71101 Encargos Financeiros da União - MF | 244.296 | 244.296 | 244.296 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -49,7 +57,10 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO III DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>71101 Encargos Financeiros da União - MF</p></td><td><p>244.296</p></td><td><p>244.296</p></td><td><p>244.296</p></td></tr></table>
+| R$ mil |  |  |  |
+| --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Out | Até Nov | Até Dez |
+| 71101 Encargos Financeiros da União - MF | 244.296 | 244.296 | 244.296 |
 
 1\. Fontes: 150, 163, 180, 250, 263, 280, 293 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -59,7 +70,10 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO III DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>47.327</p></td><td><p>162.221</p></td><td><p>267.116</p></td></tr></table>
+| R$ mil |  |  |  |
+| --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Out | Até Nov | Até Dez |
+| 52000 Ministério da Defesa | 47.327 | 162.221 | 267.116 |
 
 1\. Fontes: 150, 163, 180, 250, 263, 280, 293 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,6 +83,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - PAC - ANEXO IV DO DECRETO Nº 9.276, DE 02 DE FEVEREIRO DE 2018(1)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>51000 Ministério do Esporte</p></td><td><p>22.730</p></td><td><p>22.730</p></td><td><p>22.730</p></td></tr><tr><td><p>53000 Ministério da Integração Nacional</p></td><td><p>117.737</p></td><td><p>233.737</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>140.467</p></td><td><p>256.467</p></td><td><p>22.730</p></td></tr></table>
+| R$ mil |  |  |  |
+| --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Out | Até Nov | Até Dez |
+| 51000 Ministério do Esporte | 22.730 | 22.730 | 22.730 |
+| 53000 Ministério da Integração Nacional | 117.737 | 233.737 | - |
+| Total | 140.467 | 256.467 | 22.730 |
 
 (1) Não inclui emendas impositivas individuais e emendas impositivas de bancada.

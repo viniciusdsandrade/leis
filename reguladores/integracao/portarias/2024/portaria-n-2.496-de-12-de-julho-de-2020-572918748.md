@@ -23,7 +23,9 @@ A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO RE
 
 **Art. 1º** Autorizar o empenho e o repasse de recursos federais de forma sumária, conforme Portaria nº 1384, de 06 de maio de 2024, aos municípios relacionados abaixo, exclusivamente para a execução de ações de socorro e assistência voltadas para a aquisição de insumos para animais de estimação domésticos, conforme Portaria nº 1710, de 17 de maio de 2024, Processo nº 59000.009601/2024-14.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municipio</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relvado - RS</p></td>      <td rowspan="1" colspan="1"><p>92.402.510/0001-03</p></td>      <td rowspan="1" colspan="1"><p>45.000,00</p></td>     </tr>    </tbody>   </table>
+| Municipio | CNPJ | Valor |
+| --- | --- | --- |
+| Relvado - RS | 92.402.510/0001-03 | 45.000,00 |
 
 **Art. 2º** Os recursos financeiros serão empenhados a título de Transferência Obrigatória, conforme legislação vigente, observando a classificação orçamentária: PT: 06.182.2318.22BO.6504; GND: 3.3.40.41; Fonte: 3000; UG: 530012.
 

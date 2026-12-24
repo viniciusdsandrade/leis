@@ -43,4 +43,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>N SAIPS EMAD</p></td><td><p>N SAIPS EMAP</p></td></tr><tr><td><p>SC</p></td><td><p>Brusque</p></td><td><p>420290</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td><td><p>79033</p></td><td><p>79275</p></td></tr><tr><td><p>SC</p></td><td><p>Lages</p></td><td><p>420930</p></td><td><p>Municipal</p></td><td><p>2</p></td><td><p>1</p></td><td><p>R$ 1.200.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 1.272.000,00</p></td><td><p>44853</p></td><td><p>44893</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3</p></td><td><p>2</p></td><td><p>R$ 1.800.000,00</p></td><td><p>R$ 144.000,00</p></td><td><p>R$ 1.944.000,00</p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | Nº EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | N SAIPS EMAD | N SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Brusque | 420290 | Municipal | 1 | 1 | R$ 600.000,00 | R$ 72.000,00 | R$ 672.000,00 | 79033 | 79275 |
+| SC | Lages | 420930 | Municipal | 2 | 1 | R$ 1.200.000,00 | R$ 72.000,00 | R$ 1.272.000,00 | 44853 | 44893 |
+| TOTAL | 3 | 2 | R$ 1.800.000,00 | R$ 144.000,00 | R$ 1.944.000,00 |  |  |  |  |  |

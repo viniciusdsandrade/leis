@@ -23,7 +23,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PELOTAS - RS, tendo em vista a compet
 
 Art. 1oExcluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, relativamente a qualquer dos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 -, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01 de novembro de 2018, conforme despachos decisórios exarados nos respectivos processos administrativos, a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>88.139.910/0001-09</p></td><td><p>ANA MARTA LOPES SOARES</p></td><td><p>11040.721783/2018-46</p></td></tr><tr><td><p>87.473.633/0001-03</p></td><td><p>FERRAGEM ELMO LTDA</p></td><td><p>11040.721714/2018-32</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 88.139.910/0001-09 | ANA MARTA LOPES SOARES | 11040.721783/2018-46 |
+| 87.473.633/0001-03 | FERRAGEM ELMO LTDA | 11040.721714/2018-32 |
 
 Art 2oEsta Portaria entra em vigor na data de sua publicação.
 

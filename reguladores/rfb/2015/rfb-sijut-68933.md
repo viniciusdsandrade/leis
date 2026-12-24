@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68933"
-sha256_texto: "d10756545baf08e8d6a58ef1672764ad847d33f6fb8dc526a11e5f6895f231c1"
+sha256_texto: "6b1d254c641b5c9e4c6e6a2275254773c9cdb9a5704823fed7c8fad50cffccb4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/STM nº 53, de 28 de outubro de 2015
@@ -27,7 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS, tendo em vista a comp
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>87.203.741/0001-58</p>  		</td>  		<td>  			<p>GRÁFICA  			E EDITORA GAZETA DE ALEGRETE LTDA - ME</p>  		</td>  		<td>  			<p>11060.723187/2015-10</p>  		</td>  		<td>  			<p>01/11/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.878.723/0001-39</p>  		</td>  		<td>  			<p>VALMIR  			VARGAS PAIXÃO CIA LTDA – ME</p>  		</td>  		<td>  			<p>110607232011/2015-85</p>  		</td>  		<td>  			<p>01/11/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>87.405.965/0001-42</p>  		</td>  		<td>  			<p>OLIVIA  			C STELLA - ME</p>  		</td>  		<td>  			<p>11060.723218/2015-32</p>  		</td>  		<td>  			<p>01/11/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 87.203.741/0001-58 | GRÁFICA E EDITORA GAZETA DE ALEGRETE LTDA - ME | 11060.723187/2015-10 | 01/11/2015 |
+| 88.878.723/0001-39 | VALMIR VARGAS PAIXÃO CIA LTDA – ME | 110607232011/2015-85 | 01/11/2015 |
+| 87.405.965/0001-42 | OLIVIA C STELLA - ME | 11060.723218/2015-32 | 01/11/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União ou Boletim de Serviço da RFB.
 

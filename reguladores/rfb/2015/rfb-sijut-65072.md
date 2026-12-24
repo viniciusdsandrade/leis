@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65072/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65072/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65072"
-sha256_texto: "8ca342e5f155b543a4c07aaa1e88c7f62203d637f2042c1d439393bef9df395d"
+sha256_texto: "22d63979fd119caa2e92c2f8d1a17f122f27b579552395b42cca0b0e3d31fa6e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LFS nº 11, de 10 de junho de 2015
@@ -25,7 +25,17 @@ O CHEFE DA SEÇÃO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA - Saort, no uso da com
 
 **Art. 1º** Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) a pessoa jurídica a seguir identificada, consoante o apurado no processo nº 13502.720.596/2015-43, pela ocorrência da situação excludente indicada abaixo.
 
-<table>  	<col>  	<tr>  		<td>  			<p><strong>Nome  			Empresarial: PRESSÃO SERVIÇOS INDUSTRIAIS –  			EIRELI</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p><strong>CNPJ:  			06.144.515/0001-41</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Situação  			excludente: sócio administrador da empresa PRESSÃO  			SERVIÇOS INDUSTRIAIS EIRELI atuava também como sócio  			administrador de outra pessoa jurídica com fins lucrativos,  			e a receita bruta global de ambas as empresas, em 31/12/2010,  			ultrapassava o limite normativo estabelecido de R$ 3.600.000,00  			(três milhões e seiscentos mil reais).</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Datas  			da opção pelo Simples Nacional: 01/07/2007.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Competência  			da ocorrência: 31/12/2010.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><strong>Fundamentação  			Legal: art. 3º, §4º, inciso V e art. 29, inciso I,  			da Lei complementar nº 123, de 2006, e suas alterações  			posteriores.</strong></p>  		</td>  	</tr>  </table>
+**Nome Empresarial: PRESSÃO SERVIÇOS INDUSTRIAIS – EIRELI**
+
+**CNPJ: 06.144.515/0001-41**
+
+Situação excludente: sócio administrador da empresa PRESSÃO SERVIÇOS INDUSTRIAIS EIRELI atuava também como sócio administrador de outra pessoa jurídica com fins lucrativos, e a receita bruta global de ambas as empresas, em 31/12/2010, ultrapassava o limite normativo estabelecido de R$ 3.600.000,00 (três milhões e seiscentos mil reais).
+
+Datas da opção pelo Simples Nacional: 01/07/2007.
+
+Competência da ocorrência: 31/12/2010.
+
+**Fundamentação Legal: art. 3º, §4º, inciso V e art. 29, inciso I, da Lei complementar nº 123, de 2006, e suas alterações posteriores.**
 
 **Art. 2º** Os efeitos da exclusão dar-se-ão a partir do dia 01 de janeiro de 2011, conforme o disposto no inciso II do art. 31, da Lei Complementar nº 123, de 2006.
 

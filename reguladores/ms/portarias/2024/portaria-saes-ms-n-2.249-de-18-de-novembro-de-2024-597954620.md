@@ -41,11 +41,27 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 99 CE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Oftalmed Centro de Oftalmologia / Centro de Oftalmologia SS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 09.501.255/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2562480</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Carlos Vasconcelos, n° 1.516, Bairro: Aldeota, Fortaleza/CE, CEP: 60.115-170</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 99 CE 06
+
+I - denominação: Oftalmed Centro de Oftalmologia / Centro de Oftalmologia SS LTDA
+
+II - CNPJ: 09.501.255/0001-02
+
+III - CNES: 2562480
+
+IV - endereço: Rua Carlos Vasconcelos, n° 1.516, Bairro: Aldeota, Fortaleza/CE, CEP: 60.115-170
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 11 PA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Visual Laser Clínica e Cirurgia Oftalm SS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.769.643/0001-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3058522</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Travessa 14 de Março, nº 1622, Bairro Nazaré, Belém/PA, CEP 66.055-490.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 11 PA 01
+
+I - denominação: Visual Laser Clínica e Cirurgia Oftalm SS LTDA
+
+II - CNPJ: 01.769.643/0001-67
+
+III - CNES: 3058522
+
+IV - endereço: Travessa 14 de Março, nº 1622, Bairro Nazaré, Belém/PA, CEP 66.055-490.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -57,7 +73,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 14 RJ 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica São Vicente - Hospitais Integrados da Gávea S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 31.635.857/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2297833</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua João Borges, nº 204, Bairro Gávea, Rio de Janeiro/RJ, CEP 22.451-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 14 RJ 08
+
+I - denominação: Clínica São Vicente - Hospitais Integrados da Gávea S A
+
+II - CNPJ: 31.635.857/0001-01
+
+III - CNES: 2297833
+
+IV - endereço: Rua João Borges, nº 204, Bairro Gávea, Rio de Janeiro/RJ, CEP 22.451-100.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -65,7 +89,23 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 20 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Ribeiro de Moraes Neto, cirurgião cardiovascular, CRM 9398 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: : Euclides Martins Tenório, cirurgião cardiovascular, CRM 8113 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Edmilson Cardoso dos Santos Filho, cirurgião geral e cirurgião cardiovascular, CRM 12006 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Tereza Arraes de Alencar Pinheiro, cardiologista pediátrica, CRM 16798 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Cleusa Cavalcanti Lapa Santos, cardiologista, CRM 7254 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Antônio Silvino de Souza Teles, anestesiologista, CRM 11050 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Waston Vieira Silva, anestesiologista, CRM 17951 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Luziene Alencar Bonates dos Santos, cardiologista pediátrica, CRM 12438 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 20 PE 01
+
+I - responsável técnico: Fernando Ribeiro de Moraes Neto, cirurgião cardiovascular, CRM 9398 - PE;
+
+II - membro: : Euclides Martins Tenório, cirurgião cardiovascular, CRM 8113 - PE;
+
+III - membro: Edmilson Cardoso dos Santos Filho, cirurgião geral e cirurgião cardiovascular, CRM 12006 - PE;
+
+IV - membro: Tereza Arraes de Alencar Pinheiro, cardiologista pediátrica, CRM 16798 - PE;
+
+V - membro: Cleusa Cavalcanti Lapa Santos, cardiologista, CRM 7254 - PE;
+
+VI - membro: Antônio Silvino de Souza Teles, anestesiologista, CRM 11050 - PE;
+
+VII - membro: Waston Vieira Silva, anestesiologista, CRM 17951 - PE;
+
+VIII - membro: Luziene Alencar Bonates dos Santos, cardiologista pediátrica, CRM 12438 - PE.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -73,15 +113,27 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 12 PE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lorenza Morgane Français, oftalmologista, CRM 15394 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 12 PE 05
+
+I - responsável técnico: Lorenza Morgane Français, oftalmologista, CRM 15394 - PE;
+
+II - membro: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990 - PE.
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Dias Marques Nogueira, oftalmologista, CRM 2742 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Sisley Jean Araújo Viana, oftalmologista, CRM 6318 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Antônio Abel Barbosa Laurindo Filho, oftalmologista, CRM 11571 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 20 CE 02
+
+I - responsável técnico: Rafael Dias Marques Nogueira, oftalmologista, CRM 2742 - CE;
+
+II - membro: Sisley Jean Araújo Viana, oftalmologista, CRM 6318 - CE;
+
+III - membro: Antônio Abel Barbosa Laurindo Filho, oftalmologista, CRM 11571 - CE.
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 PA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Armando Sérgio Cardoso Vidonho, oftalmologista, CRM 4665 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 PA 04
+
+I - responsável técnico: Armando Sérgio Cardoso Vidonho, oftalmologista, CRM 4665 - PA.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde, terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

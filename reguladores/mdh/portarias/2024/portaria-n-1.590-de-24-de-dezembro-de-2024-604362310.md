@@ -27,4 +27,8 @@ MACAÉ EVARISTO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERENTE</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI/MDHC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>J.B.C.</p></td>      <td rowspan="1" colspan="1"><p>00135.225903/2022-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M.G.A.</p></td>      <td rowspan="1" colspan="1"><p>00135.227557/2023-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M.C.C.C.</p></td>      <td rowspan="1" colspan="1"><p>00005.015191/2008-20</p></td>     </tr>    </tbody>   </table>
+| REQUERENTE | PROCESSO SEI/MDHC |
+| --- | --- |
+| J.B.C. | 00135.225903/2022-90 |
+| M.G.A. | 00135.227557/2023-65 |
+| M.C.C.C. | 00005.015191/2008-20 |

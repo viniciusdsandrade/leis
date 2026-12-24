@@ -153,4 +153,11 @@ PORTARIA PRES/INSS Nº 1.490, DE 8 DE SETEMBRO DE 2022
 
 DISTRIBUIÇÃO DAS DEMANDAS JUDICIAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendências Regionais</p></td>      <td rowspan="1" colspan="1"><p>Tribunal Regional Federal - TRF de abrangência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR Sudeste I (SRSE-I)</p></td>      <td rowspan="1" colspan="1"><p>TRF 3ª Região, apenas os processos oriundos de São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR Sudeste II (SRSE-II)</p></td>      <td rowspan="1" colspan="1"><p>TRF 6ª Região</p><p>TRF 2ª Região, apenas os processos oriundos do Espírito Santo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR Sudeste III (SRSE-III)</p></td>      <td rowspan="1" colspan="1"><p>TRF 2 ª Região, apenas os processos oriundos do Rio de Janeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR Nordeste (SRNE)</p></td>      <td rowspan="1" colspan="1"><p>TRF 1ª Região, apenas os processos oriundos do Maranhão, Piauí e Bahia</p><p>TRF 5ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR Sul (SRSUL)</p></td>      <td rowspan="1" colspan="1"><p>TRF 4ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SR Norte/Centro-Oeste (SRNCO)</p></td>      <td rowspan="1" colspan="1"><p>TRF 1ª Região, exceto os processos oriundos do Maranhão, Piauí e Bahia</p><p>TRF 3ª Região, apenas os processos oriundos de Mato Grosso do Sul</p></td>     </tr>    </tbody>   </table>
+| Superintendências Regionais | Tribunal Regional Federal - TRF de abrangência |
+| --- | --- |
+| SR Sudeste I (SRSE-I) | TRF 3ª Região, apenas os processos oriundos de São Paulo |
+| SR Sudeste II (SRSE-II) | TRF 6ª Região<br>TRF 2ª Região, apenas os processos oriundos do Espírito Santo |
+| SR Sudeste III (SRSE-III) | TRF 2 ª Região, apenas os processos oriundos do Rio de Janeiro |
+| SR Nordeste (SRNE) | TRF 1ª Região, apenas os processos oriundos do Maranhão, Piauí e Bahia<br>TRF 5ª Região |
+| SR Sul (SRSUL) | TRF 4ª Região |
+| SR Norte/Centro-Oeste (SRNCO) | TRF 1ª Região, exceto os processos oriundos do Maranhão, Piauí e Bahia<br>TRF 3ª Região, apenas os processos oriundos de Mato Grosso do Sul |

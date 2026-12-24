@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56919/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56919/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56919"
-sha256_texto: "d15a8e99661d1c1aafe97f1816c2ca4ce0c9ff3b886c6d6444ec54b0696ef8eb"
+sha256_texto: "837a16718076f494f4e12355831be8fe2d8458769855cacbdd51a5ff96d70570"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 304, de 3 de outubro de 2014
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 62.382 (sessenta e dois mil, trezentos e oitenta e dois) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26.532</p>  		</td>  		<td>  			<p>2.211</p>  		</td>  		<td>  			<p>Johnnie  			Walker Black Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 12 garrafas de 1000 ml 40 GL idade  			acima de 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.138</p>  		</td>  		<td>  			<p>523</p>  		</td>  		<td>  			<p>Gold  			Label Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 6 garrafas de 750 ml 40 GL idade acima  			12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>25.476</p>  		</td>  		<td>  			<p>2.123</p>  		</td>  		<td>  			<p>White  			Horse</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 12 garrafas de 1000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7.236</p>  		</td>  		<td>  			<p>603</p>  		</td>  		<td>  			<p>Cardhu</p>  		</td>  		<td>  			<p>Uísque  			escocês single malt, em caixas com 12 garrafas de 1000 ml 40  			GL idade entre 8  e 12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 26.532 | 2.211 | Johnnie Walker Black Label | Uísque escocês em caixas com 12 garrafas de 1000 ml 40 GL idade acima de 12 anos. |
+| 3.138 | 523 | Gold Label Reserve | Uísque escocês em caixas com 6 garrafas de 750 ml 40 GL idade acima 12 anos. |
+| 25.476 | 2.123 | White Horse | Uísque escocês em caixas com 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 7.236 | 603 | Cardhu | Uísque escocês single malt, em caixas com 12 garrafas de 1000 ml 40 GL idade entre 8 e 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

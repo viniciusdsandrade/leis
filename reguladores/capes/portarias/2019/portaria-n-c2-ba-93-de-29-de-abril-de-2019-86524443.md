@@ -23,7 +23,13 @@ CONSIDERANDO O constante dos autos do processo nº 23038.014647/2018-24, resolve
 
 **Art. 1º** Alterar o Art. 1º da Portaria nº 250, de 09 de novembro de 2018, que estabelece o calendário de atividades da Diretoria de Avaliação para o ano de 2019, publicado no D.O.U de 13.11.2018, seção 1, pág. 23.
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA</p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2018</p><p>Envio dos dados pelo coordenador de programa</p></td><td><p>8 de março</p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2018</p><p>Chancela pela Pró-reitoria</p></td><td><p>15 de março</p></td></tr><tr><td><p>Submissão de Propostas de Cursos Novos (APCN)</p></td><td><p>1º de julho a 9 de agosto</p></td></tr><tr><td><p>Seminário de Meio Termo</p></td><td><p>12 de agosto a 04 de outubro</p></td></tr><tr><td><p>Mudança de Área Básica/Área de Avaliação/Modalidade</p></td><td><p>2 de setembro a 27 de setembro</p></td></tr></table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| Prazo Final do COLETA - ano base 2018<br>Envio dos dados pelo coordenador de programa | 8 de março |
+| Prazo Final do COLETA - ano base 2018<br>Chancela pela Pró-reitoria | 15 de março |
+| Submissão de Propostas de Cursos Novos (APCN) | 1º de julho a 9 de agosto |
+| Seminário de Meio Termo | 12 de agosto a 04 de outubro |
+| Mudança de Área Básica/Área de Avaliação/Modalidade | 2 de setembro a 27 de setembro |
 
 Art 2 º Esta Portaria entra em vigor na data de sua publicação.
 

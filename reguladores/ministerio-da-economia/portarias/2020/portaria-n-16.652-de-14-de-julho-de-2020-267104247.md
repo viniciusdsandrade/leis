@@ -21,7 +21,95 @@ O SUPERINTENDENTE REGIONAL DO TRABALHO NO ESTADO DA PARAÍBA, no uso das atribui
 
 **Art. 1º** A Gerência Regional do Trabalho em Campina Grande - GRTb/CAMPINA GRANDE, vinculada administrativamente à Superintendência Regional do Trabalho na Paraíba - SRTb/PB, possui como jurisdição de atuação os seguintes municípios:
 
-<table><tr></tr><tr><td><p>CÓD IBGE</p></td><td><p>NOME DO MUNICÍPIO</p></td></tr><tr><td><p>1907-0</p></td><td><p>ALAGOA NOVA</p></td></tr><tr><td><p>0440-5</p></td><td><p>ALCANTIL</p></td></tr><tr><td><p>0442-1</p></td><td><p>ALGODÃO DE JANDAÍRA</p></td></tr><tr><td><p>0444-8</p></td><td><p>AMPARO</p></td></tr><tr><td><p>1917-8</p></td><td><p>ARARA</p></td></tr><tr><td><p>1919-4</p></td><td><p>ARARUNA</p></td></tr><tr><td><p>1923-2</p></td><td><p>AREIAL</p></td></tr><tr><td><p>1925-9</p></td><td><p>AROEIRAS</p></td></tr><tr><td><p>0450-2</p></td><td><p>ASSUNÇÃO</p></td></tr><tr><td><p>0452-9</p></td><td><p>BARAÚNA</p></td></tr><tr><td><p>1933-0</p></td><td><p>BARRA DE SANTA ROSA</p></td></tr><tr><td><p>0454-5</p></td><td><p>BARRA DE SANTANA</p></td></tr><tr><td><p>1935-6</p></td><td><p>BARRA DE SÃO MIGUEL</p></td></tr><tr><td><p>0458-8</p></td><td><p>BOA VISTA</p></td></tr><tr><td><p>1951-8</p></td><td><p>BOQUEIRÃO</p></td></tr><tr><td><p>1955-0</p></td><td><p>BORBOREMA</p></td></tr><tr><td><p>1963-1</p></td><td><p>CABACEIRAS</p></td></tr><tr><td><p>1971-2</p></td><td><p>CACIMBA DE DENTRO</p></td></tr><tr><td><p>0460-0</p></td><td><p>CACIMBAS</p></td></tr><tr><td><p>1979-8</p></td><td><p>CAMALAÚ</p></td></tr><tr><td><p>1981-0</p></td><td><p>CAMPINA GRANDE</p></td></tr><tr><td><p>2229-2</p></td><td><p>CAMPO DE SANTANA</p></td></tr><tr><td><p>0466-9</p></td><td><p>CARAÚBAS</p></td></tr><tr><td><p>0470-7</p></td><td><p>CATURITÉ</p></td></tr><tr><td><p>1995-0</p></td><td><p>CONGO</p></td></tr><tr><td><p>0472-3</p></td><td><p>COXIXOLA</p></td></tr><tr><td><p>2001-0</p></td><td><p>CUBATI</p></td></tr><tr><td><p>2003-6</p></td><td><p>CUITÉ</p></td></tr><tr><td><p>0478-2</p></td><td><p>DAMIÃO</p></td></tr><tr><td><p>2009-5</p></td><td><p>DESTERRO</p></td></tr><tr><td><p>2015-0</p></td><td><p>DONA INÊS</p></td></tr><tr><td><p>2021-4</p></td><td><p>ESPERANÇA</p></td></tr><tr><td><p>2023-0</p></td><td><p>FAGUNDES</p></td></tr><tr><td><p>2025-7</p></td><td><p>FREI MARTINHO</p></td></tr><tr><td><p>0480-4</p></td><td><p>GADO BRAVO</p></td></tr><tr><td><p>2031-1</p></td><td><p>GURJÃO</p></td></tr><tr><td><p>2037-0</p></td><td><p>INGÁ</p></td></tr><tr><td><p>2045-1</p></td><td><p>ITATUBA</p></td></tr><tr><td><p>2055-9</p></td><td><p>JUAZEIRINHO</p></td></tr><tr><td><p>2057-5</p></td><td><p>JUNCO DO SERIDÓ</p></td></tr><tr><td><p>2067-2</p></td><td><p>LAGOA SECA</p></td></tr><tr><td><p>2071-0</p></td><td><p>LIVRAMENTO</p></td></tr><tr><td><p>2085-0</p></td><td><p>MASSARANDUBA</p></td></tr><tr><td><p>0488-0</p></td><td><p>MATINHAS</p></td></tr><tr><td><p>2091-5</p></td><td><p>MONTADAS</p></td></tr><tr><td><p>2095-8</p></td><td><p>MONTEIRO</p></td></tr><tr><td><p>2099-0</p></td><td><p>NATUBA</p></td></tr><tr><td><p>2103-2</p></td><td><p>NOVA FLORESTA</p></td></tr><tr><td><p>2107-5</p></td><td><p>NOVA PALMEIRA</p></td></tr><tr><td><p>2111-3</p></td><td><p>OLIVEDOS</p></td></tr><tr><td><p>2113-0</p></td><td><p>OURO VELHO</p></td></tr><tr><td><p>0494-4</p></td><td><p>PARARI</p></td></tr><tr><td><p>2115-6</p></td><td><p>PASSAGEM</p></td></tr><tr><td><p>2123-7</p></td><td><p>PEDRA LAVRADA</p></td></tr><tr><td><p>2129-6</p></td><td><p>PICUÍ</p></td></tr><tr><td><p>2133-4</p></td><td><p>PILÕES</p></td></tr><tr><td><p>2141-5</p></td><td><p>POCINHOS</p></td></tr><tr><td><p>2145-8</p></td><td><p>PRATA</p></td></tr><tr><td><p>2149-0</p></td><td><p>PUXINANÃ</p></td></tr><tr><td><p>2151-2</p></td><td><p>QUEIMADAS</p></td></tr><tr><td><p>2155-5</p></td><td><p>REMÍGIO</p></td></tr><tr><td><p>0502-9</p></td><td><p>RIACHÃO</p></td></tr><tr><td><p>0504-5</p></td><td><p>RIACHÃO DO CACAMARTE</p></td></tr><tr><td><p>0508-8</p></td><td><p>RIACHO DE SANTO ANTÔNIO</p></td></tr><tr><td><p>2161-0</p></td><td><p>SALGADINHO</p></td></tr><tr><td><p>0510-0</p></td><td><p>SANTA CECÍLIA</p></td></tr><tr><td><p>2169-5</p></td><td><p>SANTA LUZIA</p></td></tr><tr><td><p>0516-9</p></td><td><p>SANTO ANDRÉ</p></td></tr><tr><td><p>0520-7</p></td><td><p>SÃO DOMINGOS DO CARIRI</p></td></tr><tr><td><p>2181-4</p></td><td><p>SÃO JOÃO DO CARIRI</p></td></tr><tr><td><p>2183-0</p></td><td><p>SÃO JOÃO DO TIGRE</p></td></tr><tr><td><p>2195-4</p></td><td><p>SÃO JOSÉ DO SABUGI</p></td></tr><tr><td><p>2197-0</p></td><td><p>SÃO JOSÉ DOS CORDEIROS</p></td></tr><tr><td><p>2203-9</p></td><td><p>SÃO SEBASTIÃO DE LAGOA DA ROÇA</p></td></tr><tr><td><p>2205-5</p></td><td><p>SÃO SEBASTIÃO DO UMBUZEIRO</p></td></tr><tr><td><p>2209-8</p></td><td><p>SERIDÓ</p></td></tr><tr><td><p>2211-0</p></td><td><p>SERRA BRANCA</p></td></tr><tr><td><p>2217-9</p></td><td><p>SERRA REDONDA</p></td></tr><tr><td><p>2219-5</p></td><td><p>SERRARIA</p></td></tr><tr><td><p>2223-3</p></td><td><p>SOLEDADE</p></td></tr><tr><td><p>0536-3</p></td><td><p>SESSÊGO</p></td></tr><tr><td><p>2227-6</p></td><td><p>SUMÉ</p></td></tr><tr><td><p>2231-4</p></td><td><p>TAPEROÁ</p></td></tr><tr><td><p>0538-0</p></td><td><p>TENÓRIO</p></td></tr><tr><td><p>2241-1</p></td><td><p>UMBUZEIRO</p></td></tr><tr><td><p>2243-8</p></td><td><p>VÁRZEA</p></td></tr><tr><td><p>0542-8</p></td><td><p>ZABELÊ</p></td></tr></table>
+| CÓD IBGE | NOME DO MUNICÍPIO |
+| --- | --- |
+| 1907-0 | ALAGOA NOVA |
+| 0440-5 | ALCANTIL |
+| 0442-1 | ALGODÃO DE JANDAÍRA |
+| 0444-8 | AMPARO |
+| 1917-8 | ARARA |
+| 1919-4 | ARARUNA |
+| 1923-2 | AREIAL |
+| 1925-9 | AROEIRAS |
+| 0450-2 | ASSUNÇÃO |
+| 0452-9 | BARAÚNA |
+| 1933-0 | BARRA DE SANTA ROSA |
+| 0454-5 | BARRA DE SANTANA |
+| 1935-6 | BARRA DE SÃO MIGUEL |
+| 0458-8 | BOA VISTA |
+| 1951-8 | BOQUEIRÃO |
+| 1955-0 | BORBOREMA |
+| 1963-1 | CABACEIRAS |
+| 1971-2 | CACIMBA DE DENTRO |
+| 0460-0 | CACIMBAS |
+| 1979-8 | CAMALAÚ |
+| 1981-0 | CAMPINA GRANDE |
+| 2229-2 | CAMPO DE SANTANA |
+| 0466-9 | CARAÚBAS |
+| 0470-7 | CATURITÉ |
+| 1995-0 | CONGO |
+| 0472-3 | COXIXOLA |
+| 2001-0 | CUBATI |
+| 2003-6 | CUITÉ |
+| 0478-2 | DAMIÃO |
+| 2009-5 | DESTERRO |
+| 2015-0 | DONA INÊS |
+| 2021-4 | ESPERANÇA |
+| 2023-0 | FAGUNDES |
+| 2025-7 | FREI MARTINHO |
+| 0480-4 | GADO BRAVO |
+| 2031-1 | GURJÃO |
+| 2037-0 | INGÁ |
+| 2045-1 | ITATUBA |
+| 2055-9 | JUAZEIRINHO |
+| 2057-5 | JUNCO DO SERIDÓ |
+| 2067-2 | LAGOA SECA |
+| 2071-0 | LIVRAMENTO |
+| 2085-0 | MASSARANDUBA |
+| 0488-0 | MATINHAS |
+| 2091-5 | MONTADAS |
+| 2095-8 | MONTEIRO |
+| 2099-0 | NATUBA |
+| 2103-2 | NOVA FLORESTA |
+| 2107-5 | NOVA PALMEIRA |
+| 2111-3 | OLIVEDOS |
+| 2113-0 | OURO VELHO |
+| 0494-4 | PARARI |
+| 2115-6 | PASSAGEM |
+| 2123-7 | PEDRA LAVRADA |
+| 2129-6 | PICUÍ |
+| 2133-4 | PILÕES |
+| 2141-5 | POCINHOS |
+| 2145-8 | PRATA |
+| 2149-0 | PUXINANÃ |
+| 2151-2 | QUEIMADAS |
+| 2155-5 | REMÍGIO |
+| 0502-9 | RIACHÃO |
+| 0504-5 | RIACHÃO DO CACAMARTE |
+| 0508-8 | RIACHO DE SANTO ANTÔNIO |
+| 2161-0 | SALGADINHO |
+| 0510-0 | SANTA CECÍLIA |
+| 2169-5 | SANTA LUZIA |
+| 0516-9 | SANTO ANDRÉ |
+| 0520-7 | SÃO DOMINGOS DO CARIRI |
+| 2181-4 | SÃO JOÃO DO CARIRI |
+| 2183-0 | SÃO JOÃO DO TIGRE |
+| 2195-4 | SÃO JOSÉ DO SABUGI |
+| 2197-0 | SÃO JOSÉ DOS CORDEIROS |
+| 2203-9 | SÃO SEBASTIÃO DE LAGOA DA ROÇA |
+| 2205-5 | SÃO SEBASTIÃO DO UMBUZEIRO |
+| 2209-8 | SERIDÓ |
+| 2211-0 | SERRA BRANCA |
+| 2217-9 | SERRA REDONDA |
+| 2219-5 | SERRARIA |
+| 2223-3 | SOLEDADE |
+| 0536-3 | SESSÊGO |
+| 2227-6 | SUMÉ |
+| 2231-4 | TAPEROÁ |
+| 0538-0 | TENÓRIO |
+| 2241-1 | UMBUZEIRO |
+| 2243-8 | VÁRZEA |
+| 0542-8 | ZABELÊ |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

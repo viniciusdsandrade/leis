@@ -31,7 +31,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado de Ala
 
 **§1º** O total do recurso MAC anual do Estado de Alagoas fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual</p><p>(R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>204.509.725,92</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>599.449.877,91</p></td></tr><tr><td><p>TOTAL</p></td><td><p>803.959.603,83</p></td></tr></table>
+| Destinação | Valor Anual<br>(R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 204.509.725,92 |
+| Fundos Municipais de Saúde | 599.449.877,91 |
+| TOTAL | 803.959.603,83 |
 
 **§ 2º** A efetivação do remanejamento do recurso MAC por meio desta Portaria, não acarreta impacto financeiro ao Ministério da Saúde.
 

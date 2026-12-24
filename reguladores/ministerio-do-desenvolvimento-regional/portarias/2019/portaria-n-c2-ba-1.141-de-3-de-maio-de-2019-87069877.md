@@ -21,7 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Encruzilhada</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>018</p></td><td><p>03/04/2019</p></td><td><p>59051.006823/2019-12</p></td></tr><tr><td><p>BA</p></td><td><p>Igaporã</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>22</p></td><td><p>21/03/2019</p></td><td><p>59051.006735/2019-11</p></td></tr><tr><td><p>BA</p></td><td><p>Jacobina</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>054</p></td><td><p>05/04/2019</p></td><td><p>59051.006841/2019-96</p></td></tr><tr><td><p>MA</p></td><td><p>Icatu</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>06</p></td><td><p>12/03/2019</p></td><td><p>59051.006768/2019-52</p></td></tr><tr><td><p>MA</p></td><td><p>Paço do Lumiar</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>3307</p></td><td><p>27/03/2019</p></td><td><p>59051.006770/2019-21</p></td></tr><tr><td><p>MT</p></td><td><p>Nortelândia</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>311</p></td><td><p>22/03/2019</p></td><td><p>59051.006809/2019-19</p></td></tr><tr><td><p>PA</p></td><td><p>Bragança</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>072</p></td><td><p>01/04/2019</p></td><td><p>59051.006785/2019-90</p></td></tr><tr><td><p>PA</p></td><td><p>Monte Alegre</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>156</p></td><td><p>11/04/2019</p></td><td><p>59051.006815/2019-68</p></td></tr><tr><td><p>PI</p></td><td><p>Caridade do Piauí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>005</p></td><td><p>25/03/2019</p></td><td><p>59051.006764/2019-74</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Encruzilhada | Estiagem - 1.4.1.1.0 | 018 | 03/04/2019 | 59051.006823/2019-12 |
+| BA | Igaporã | Enxurradas - 1.2.2.0.0 | 22 | 21/03/2019 | 59051.006735/2019-11 |
+| BA | Jacobina | Inundações - 1.2.1.0.0 | 054 | 05/04/2019 | 59051.006841/2019-96 |
+| MA | Icatu | Tempestade<br>Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 06 | 12/03/2019 | 59051.006768/2019-52 |
+| MA | Paço do Lumiar | Alagamentos - 1.2.3.0.0 | 3307 | 27/03/2019 | 59051.006770/2019-21 |
+| MT | Nortelândia | Tempestade<br>Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 311 | 22/03/2019 | 59051.006809/2019-19 |
+| PA | Bragança | Tempestade<br>Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 072 | 01/04/2019 | 59051.006785/2019-90 |
+| PA | Monte Alegre | Enxurradas - 1.2.2.0.0 | 156 | 11/04/2019 | 59051.006815/2019-68 |
+| PI | Caridade do Piauí | Estiagem - 1.4.1.1.0 | 005 | 25/03/2019 | 59051.006764/2019-74 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

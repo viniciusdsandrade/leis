@@ -49,4 +49,28 @@ Segunda-Secretária
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CARGO DE ASSESSOR DE COMUNICAÇÃO INSTITUCIONAL</p></td></tr><tr><td><p>DAS ATRIBUIÇÕES E RESPONSABILIDADES</p></td></tr><tr><td><p>Elaborar, analisar e revisar textos jornalísticos a serem publicados pelo CREMERS nos diversos meios de comunicação interna e externa, passando para aprovação da Gerência administrativa e/ou Diretoria;</p></td></tr><tr><td><p>Acompanhar a realização do material para a edição da revista do CREMERS;</p></td></tr><tr><td><p>Administrar e gerar conteúdo para as redes sociais do CREMERS, inclusive, audiovisual;</p></td></tr><tr><td><p>Auxiliar na organização de entrevistas coletivas, solenidades e demais eventos;</p></td></tr><tr><td><p>Realizar gravações de reportagens sobre a área da saúde, entrevistas da diretoria, denúncias de médicos, em programas de rádio, encaminhar ou arquivar;</p></td></tr><tr><td><p>Acompanhar taxação, ou seja, arquivar todas as reportagens dos grandes jornais de POA ou as encaminhadas pelas delegacias, sobre assuntos médicos ou de interesse do CREMERS, passando para a Diretoria;</p></td></tr><tr><td><p>Acompanhar Diretoria e demais membros do CREMERS em entrevistas, solenidades e outros eventos, gerando conteúdo para divulgação;</p></td></tr><tr><td><p>Contatar com veículos, representantes de meios de comunicação e de organizações públicas ou privadas, quanto à divulgação de assuntos de interesse para o CREMERS;</p></td></tr><tr><td><p>Contatar com autoridades, imprensa e órgãos representativos, com a finalidade de obter informações, divulgações e firmar convênios;</p></td></tr><tr><td><p>Acompanhar o andamento da produção e da gravação de programas realizados pelo CREMERS;</p></td></tr><tr><td><p>Realizar coleta de informações e relatórios semanais e mensais quanto às atividades sob sua responsabilidade;</p></td></tr></table>
+CARGO DE ASSESSOR DE COMUNICAÇÃO INSTITUCIONAL
+
+DAS ATRIBUIÇÕES E RESPONSABILIDADES
+
+Elaborar, analisar e revisar textos jornalísticos a serem publicados pelo CREMERS nos diversos meios de comunicação interna e externa, passando para aprovação da Gerência administrativa e/ou Diretoria;
+
+Acompanhar a realização do material para a edição da revista do CREMERS;
+
+Administrar e gerar conteúdo para as redes sociais do CREMERS, inclusive, audiovisual;
+
+Auxiliar na organização de entrevistas coletivas, solenidades e demais eventos;
+
+Realizar gravações de reportagens sobre a área da saúde, entrevistas da diretoria, denúncias de médicos, em programas de rádio, encaminhar ou arquivar;
+
+Acompanhar taxação, ou seja, arquivar todas as reportagens dos grandes jornais de POA ou as encaminhadas pelas delegacias, sobre assuntos médicos ou de interesse do CREMERS, passando para a Diretoria;
+
+Acompanhar Diretoria e demais membros do CREMERS em entrevistas, solenidades e outros eventos, gerando conteúdo para divulgação;
+
+Contatar com veículos, representantes de meios de comunicação e de organizações públicas ou privadas, quanto à divulgação de assuntos de interesse para o CREMERS;
+
+Contatar com autoridades, imprensa e órgãos representativos, com a finalidade de obter informações, divulgações e firmar convênios;
+
+Acompanhar o andamento da produção e da gravação de programas realizados pelo CREMERS;
+
+Realizar coleta de informações e relatórios semanais e mensais quanto às atividades sob sua responsabilidade;

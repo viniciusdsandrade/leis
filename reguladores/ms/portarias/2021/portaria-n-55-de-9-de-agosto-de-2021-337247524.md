@@ -45,4 +45,7 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 EAP COM ALTERAÇÃO DA GESTÃO E ESTADOS HABILITADOS AO RECEBIMENTO DO INCENTIVO FINANCEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CIDADE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE DA EAP</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manaus</p></td>      <td rowspan="1" colspan="1"><p>6463525</p></td>      <td rowspan="1" colspan="1"><p>1550268</p></td>      <td rowspan="1" colspan="1"><p>GM/MS nº 3.855 de 27 de dezembro de 2017</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande</p></td>      <td rowspan="1" colspan="1"><p>5456185</p></td>      <td rowspan="1" colspan="1"><p>1687107</p></td>      <td rowspan="1" colspan="1"><p>GM/MS nº 3.192 de 9 de dezembro de 2019</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>     </tr>    </tbody>   </table>
+| UF | CIDADE | CNES | INE DA EAP | PORTARIA DE HABILITAÇÃO | ALTERAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| AM | Manaus | 6463525 | 1550268 | GM/MS nº 3.855 de 27 de dezembro de 2017 | GESTÃO ESTADUAL |
+| MS | Campo Grande | 5456185 | 1687107 | GM/MS nº 3.192 de 9 de dezembro de 2019 | GESTÃO ESTADUAL |

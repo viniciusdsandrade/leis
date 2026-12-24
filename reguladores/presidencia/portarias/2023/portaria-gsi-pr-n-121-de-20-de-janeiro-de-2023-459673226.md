@@ -31,4 +31,57 @@ MARCO EDSON GONÇALVES DIAS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE DE SEGURANÇA INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>GSI/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>Gab Min</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/Gab Min</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>AssPar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>AssCom</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - GABINETE</p></td>      <td rowspan="1" colspan="1"><p>Gab SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - ASSESSORIA ESPECIAL DE PLANEJAMENTO E ASSUNTOS ESTRATÉGICOS</p></td>      <td rowspan="1" colspan="1"><p>AsPAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DEPARTAMENTO DE GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DGES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/DGES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação de Assuntos Funcionais</p></td>      <td rowspan="1" colspan="1"><p>CAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Coordenação de Orçamento, Finanças e Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>COFIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Coordenação de Assuntos Remuneratórios</p></td>      <td rowspan="1" colspan="1"><p>CAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Coordenação-Geral de Gestão, Inovação e Normas</p></td>      <td rowspan="1" colspan="1"><p>CGIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Coordenação-Geral de Pessoal Militar</p></td>      <td rowspan="1" colspan="1"><p>CGPMIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE SEGURANÇA E COORDENAÇÃO PRESIDENCIAL</p></td>      <td rowspan="1" colspan="1"><p>SCP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/SCP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - DEPARTAMENTO DE SEGURANÇA PRESIDENCIAL</p></td>      <td rowspan="1" colspan="1"><p>DSeg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação-Geral de Segurança de Instalações</p></td>      <td rowspan="1" colspan="1"><p>CGSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação-Geral de Operações de Segurança Presidencial</p></td>      <td rowspan="1" colspan="1"><p>CGOSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Coordenação-Geral de Capacitação</p></td>      <td rowspan="1" colspan="1"><p>CGC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Coordenação-Geral de Pessoal</p></td>      <td rowspan="1" colspan="1"><p>CGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Coordenação-Geral de Logística</p></td>      <td rowspan="1" colspan="1"><p>CGLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Coordenação-Geral de Planejamento e Doutrina</p></td>      <td rowspan="1" colspan="1"><p>CGPD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DEPARTAMENTO DE COORDENAÇÃO DE EVENTOS, VIAGENS E CERIMONIAL MILITAR</p></td>      <td rowspan="1" colspan="1"><p>DCEV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação-Geral de Eventos, Viagens e Cerimonial Militar</p></td>      <td rowspan="1" colspan="1"><p>CGEV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação-Geral de Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>CGTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - ESCRITÓRIOS DE REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ER/GSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE COORDENAÇÃO DE SISTEMAS</p></td>      <td rowspan="1" colspan="1"><p>SCS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/SCS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - DEPARTAMENTO DE COORDENAÇÃO NUCLEAR</p></td>      <td rowspan="1" colspan="1"><p>DCNuc</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação-Geral de Emergência Nuclear</p></td>      <td rowspan="1" colspan="1"><p>Cogen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação-Geral de Segurança Física Nuclear</p></td>      <td rowspan="1" colspan="1"><p>Cosen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Coordenação-Geral de Desenvolvimento Nuclear</p></td>      <td rowspan="1" colspan="1"><p>Coden</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DEPARTAMENTO DE ACOMPANHAMENTO DE ASSUNTOS ESPACIAIS</p></td>      <td rowspan="1" colspan="1"><p>DAAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação-Geral de Acompanhamento de Assuntos Espaciais</p></td>      <td rowspan="1" colspan="1"><p>CGAAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação-Geral Institucional</p></td>      <td rowspan="1" colspan="1"><p>CGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE ASSUNTOS DE DEFESA E SEGURANÇA NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>SADSN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/SADSN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - DEPARTAMENTO DE ASSUNTOS DE DEFESA E SEGURANÇA NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>DADSN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação-Geral de Assuntos de Defesa Nacional</p></td>      <td rowspan="1" colspan="1"><p>CGADN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação de Informação e Geoprocessamento</p></td>      <td rowspan="1" colspan="1"><p>CIGEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DEPARTAMENTO DE ASSUNTOS DA CÂMARA DE RELAÇÕES EXTERIORES E DEFESA NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>DCreden</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Coordenação-Geral de Segurança de Infraestruturas Críticas</p></td>      <td rowspan="1" colspan="1"><p>CGSIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação-Geral de Segurança de Fronteiras</p></td>      <td rowspan="1" colspan="1"><p>CGFron</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE SEGURANÇA DA INFORMAÇÃO E CIBERNÉTICA</p></td>      <td rowspan="1" colspan="1"><p>SSIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - DEPARTAMENTO DE SEGURANÇA DA INFORMAÇÃO E CIBERNÉTICA</p></td>      <td rowspan="1" colspan="1"><p>DSIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Divisão Administrativa</p></td>      <td rowspan="1" colspan="1"><p>DA/DSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenação-Geral do Núcleo de Segurança e Credenciamento</p></td>      <td rowspan="1" colspan="1"><p>CGNSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Coordenação-Geral de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos do Governo</p></td>      <td rowspan="1" colspan="1"><p>CGCTIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Coordenação-Geral de Gestão de Segurança da Informação</p></td>      <td rowspan="1" colspan="1"><p>CGGSI</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| GABINETE DE SEGURANÇA INSTITUCIONAL | GSI/PR |
+| GABINETE | Gab Min |
+| I - Divisão Administrativa | DA/Gab Min |
+| ASSESSORIA ESPECIAL PARLAMENTAR | AssPar |
+| ASSESSORIA ESPECIAL DE COMUNICAÇÃO SOCIAL | AssCom |
+| SECRETARIA-EXECUTIVA | SE |
+| I - GABINETE | Gab SE |
+| a) Divisão Administrativa | DA/SE |
+| II - ASSESSORIA ESPECIAL DE PLANEJAMENTO E ASSUNTOS ESTRATÉGICOS | AsPAE |
+| III - DEPARTAMENTO DE GESTÃO | DGES |
+| a) Divisão Administrativa | DA/DGES |
+| b) Coordenação de Assuntos Funcionais | CAF |
+| c) Coordenação de Orçamento, Finanças e Contabilidade | COFIC |
+| d) Coordenação de Assuntos Remuneratórios | CAR |
+| e) Coordenação-Geral de Gestão, Inovação e Normas | CGIN |
+| f) Coordenação-Geral de Pessoal Militar | CGPMIL |
+| SECRETARIA DE SEGURANÇA E COORDENAÇÃO PRESIDENCIAL | SCP |
+| I - Divisão Administrativa | DA/SCP |
+| II - DEPARTAMENTO DE SEGURANÇA PRESIDENCIAL | DSeg |
+| a) Coordenação-Geral de Segurança de Instalações | CGSI |
+| b) Coordenação-Geral de Operações de Segurança Presidencial | CGOSP |
+| c) Coordenação-Geral de Capacitação | CGC |
+| d) Coordenação-Geral de Pessoal | CGP |
+| e) Coordenação-Geral de Logística | CGLOG |
+| f) Coordenação-Geral de Planejamento e Doutrina | CGPD |
+| III - DEPARTAMENTO DE COORDENAÇÃO DE EVENTOS, VIAGENS E CERIMONIAL MILITAR | DCEV |
+| a) Coordenação-Geral de Eventos, Viagens e Cerimonial Militar | CGEV |
+| b) Coordenação-Geral de Transporte Aéreo | CGTA |
+| IV - ESCRITÓRIOS DE REPRESENTAÇÃO | ER/GSI |
+| SECRETARIA DE COORDENAÇÃO DE SISTEMAS | SCS |
+| I - Divisão Administrativa | DA/SCS |
+| II - DEPARTAMENTO DE COORDENAÇÃO NUCLEAR | DCNuc |
+| a) Coordenação-Geral de Emergência Nuclear | Cogen |
+| b) Coordenação-Geral de Segurança Física Nuclear | Cosen |
+| c) Coordenação-Geral de Desenvolvimento Nuclear | Coden |
+| III - DEPARTAMENTO DE ACOMPANHAMENTO DE ASSUNTOS ESPACIAIS | DAAE |
+| a) Coordenação-Geral de Acompanhamento de Assuntos Espaciais | CGAAE |
+| b) Coordenação-Geral Institucional | CGI |
+| SECRETARIA DE ASSUNTOS DE DEFESA E SEGURANÇA NACIONAL | SADSN |
+| I - Divisão Administrativa | DA/SADSN |
+| II - DEPARTAMENTO DE ASSUNTOS DE DEFESA E SEGURANÇA NACIONAL | DADSN |
+| a) Coordenação-Geral de Assuntos de Defesa Nacional | CGADN |
+| b) Coordenação de Informação e Geoprocessamento | CIGEO |
+| III - DEPARTAMENTO DE ASSUNTOS DA CÂMARA DE RELAÇÕES EXTERIORES E DEFESA NACIONAL | DCreden |
+| a) Coordenação-Geral de Segurança de Infraestruturas Críticas | CGSIC |
+| b) Coordenação-Geral de Segurança de Fronteiras | CGFron |
+| SECRETARIA DE SEGURANÇA DA INFORMAÇÃO E CIBERNÉTICA | SSIC |
+| I - DEPARTAMENTO DE SEGURANÇA DA INFORMAÇÃO E CIBERNÉTICA | DSIC |
+| a) Divisão Administrativa | DA/DSI |
+| b) Coordenação-Geral do Núcleo de Segurança e Credenciamento | CGNSC |
+| c) Coordenação-Geral de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos do Governo | CGCTIR |
+| d) Coordenação-Geral de Gestão de Segurança da Informação | CGGSI |

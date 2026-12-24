@@ -43,4 +43,7 @@ DELCIMAR DE OLIVEIRA SILVA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Número da Emenda Parlamentar</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Metas de Execução</p></td>      <td rowspan="1" colspan="1"><p>Valor Total da Emenda Parlamentar</p></td>      <td rowspan="1" colspan="1"><p>Limite Financeiro de Pagamentos a Fornecedores pelo Governo Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Número Mínimo de Beneficiários Fornecedores</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>CAXIAS DO SUL</p></td>      <td rowspan="1" colspan="1"><p>28620011 - 2022</p></td>      <td rowspan="1" colspan="1"><p>4305108</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>R$ 216.713,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 216.713,00</p></td>     </tr>    </tbody>   </table>
+| Estado | Município | Número da Emenda Parlamentar | Código IBGE | Metas de Execução | Valor Total da Emenda Parlamentar | Limite Financeiro de Pagamentos a Fornecedores pelo Governo Federal |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Número Mínimo de Beneficiários Fornecedores |  |  |
+| RS | CAXIAS DO SUL | 28620011 - 2022 | 4305108 | 19 | R$ 216.713,00 | R$ 216.713,00 |

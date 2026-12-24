@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45186/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45186/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45186"
-sha256_texto: "8908dba6dd20f1bbcacf3c2912fc88112782c443b91e8b71523d8eded5a5beb0"
+sha256_texto: "a6646ea0c5eb087b82dba9f5889c6f7ee67b12a848fca854455f206cab9b1bc4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 226, de 20 de agosto de 2013
@@ -27,6 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da atribuiç�
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas pessoas jurídicas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>REDE NACIONAL PRO-UNIDADES DE CONSERVAÇÃO </p>    </td>    <td>    <p>03.765.675/0001-10</p>    </td>    <td>    <p>11089.720033/2013-96</p>    </td>   </tr>   <tr>    <td>    <p>JOSE COLETA RIBEIRO NETO</p>    </td>    <td>    <p>76.950.294/0001-84</p>    </td>    <td>    <p>11089.720038/2013-19</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| REDE NACIONAL PRO-UNIDADES DE CONSERVAÇÃO | 03.765.675/0001-10 | 11089.720033/2013-96 |
+| JOSE COLETA RIBEIRO NETO | 76.950.294/0001-84 | 11089.720038/2013-19 |
 
 ARTHUR CEZAR ROCHA CAZELLA

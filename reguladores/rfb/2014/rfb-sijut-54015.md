@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54015/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54015/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54015"
-sha256_texto: "662dba21037cfd5a23773676a816c348b3dcd98075508aba800dfb43672b18d0"
+sha256_texto: "15cafe5c1dc03b94c3ca314e8c5f71c3861a11aee583e50454e92e4150a9882e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 26, de 1º de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, no uso das atribu
 
 **Art. 1º** Fica incluída no Registro de Ajudantes de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PEDRO  			IVO TORRES GATTO</p>  		</td>  		<td>  			<p>403.966.318-78</p>  		</td>  		<td>  			<p>10813.720198/2014-44</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| PEDRO IVO TORRES GATTO | 403.966.318-78 | 10813.720198/2014-44 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

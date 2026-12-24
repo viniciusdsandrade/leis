@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52380/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52380/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52380"
-sha256_texto: "8e4c5f0e5a0ea21d52bcffdac568720807c59403b0f8bbdc9b8a39bc0c10ac2c"
+sha256_texto: "a7cf9cef76b2bb73b7479c18f59c09eecac726c66f501cf120143b6f74179f4f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 76, de 6 de maio de 2014
@@ -41,4 +41,24 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>   <tr>    <td colspan="2">    <p>RELAÇÃO DOS CNPJ DAS PESSOS JURÍDICAS EXCLUÍDAS (DRF    07108) LOTE 55</p>    </td>   </tr>   <tr>    <td>    <p>00.392.780/0001-62</p>    </td>    <td>    <p>29.767.209/0001-67</p>    </td>   </tr>   <tr>    <td>    <p>00.410.980/0001-09</p>    </td>    <td>    <p>30.481.980/0001-52</p>    </td>   </tr>   <tr>    <td>    <p>01.178.990/0001-15</p>    </td>    <td>    <p>33.155.698/0001-73</p>    </td>   </tr>   <tr>    <td>    <p>01.281.968/0001-04</p>    </td>    <td>    <p>33.406.265/0001-43</p>    </td>   </tr>   <tr>    <td>    <p>01.483.097/0001-01</p>    </td>    <td>    <p>33.419.409/0001-04</p>    </td>   </tr>   <tr>    <td>    <p>01.594.582/0001-44</p>    </td>    <td>    <p>33.591.991/0001-83</p>    </td>   </tr>   <tr>    <td>    <p>02.218.435/0001-32</p>    </td>    <td>    <p>33.992.298/0001-12</p>    </td>   </tr>   <tr>    <td>    <p>02.737.173/0001-12</p>    </td>    <td>    <p>34.261.826/0001-26</p>    </td>   </tr>   <tr>    <td>    <p>02.887.197/0001-58</p>    </td>    <td>    <p>35.810.050/0001-19</p>    </td>   </tr>   <tr>    <td>    <p>02.928.341/0001-57</p>    </td>    <td>    <p>40.221.970/0001-31</p>    </td>   </tr>   <tr>    <td>    <p>03.087.094/0001-76</p>    </td>    <td>    <p>40.290.884/0001-80</p>    </td>   </tr>   <tr>    <td>    <p>03.375.017/0001-11</p>    </td>    <td>    <p>40.388.696/0001-90</p>    </td>   </tr>   <tr>    <td>    <p>03.532.938/0001-40</p>    </td>    <td>    <p>42.167.171/0001-50</p>    </td>   </tr>   <tr>    <td>    <p>03.578.827/0001-75</p>    </td>    <td>    <p>68.730.910/0001-63</p>    </td>   </tr>   <tr>    <td>    <p>04.072.133/0001-24</p>    </td>    <td>    <p>72.353.873/0001-99</p>    </td>   </tr>   <tr>    <td>    <p>27.824.721/0001-72</p>    </td>    <td>    <p>73.805.517/0001-21</p>    </td>   </tr>   <tr>    <td>    <p>28.885.507/0001-99</p>    </td>    <td>    <p>86.955.077/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>29.302.528/0001-05</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">RELAÇÃO DOS CNPJ DAS PESSOS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 55</td></tr>
+<tr><td>00.392.780/0001-62</td><td>29.767.209/0001-67</td></tr>
+<tr><td>00.410.980/0001-09</td><td>30.481.980/0001-52</td></tr>
+<tr><td>01.178.990/0001-15</td><td>33.155.698/0001-73</td></tr>
+<tr><td>01.281.968/0001-04</td><td>33.406.265/0001-43</td></tr>
+<tr><td>01.483.097/0001-01</td><td>33.419.409/0001-04</td></tr>
+<tr><td>01.594.582/0001-44</td><td>33.591.991/0001-83</td></tr>
+<tr><td>02.218.435/0001-32</td><td>33.992.298/0001-12</td></tr>
+<tr><td>02.737.173/0001-12</td><td>34.261.826/0001-26</td></tr>
+<tr><td>02.887.197/0001-58</td><td>35.810.050/0001-19</td></tr>
+<tr><td>02.928.341/0001-57</td><td>40.221.970/0001-31</td></tr>
+<tr><td>03.087.094/0001-76</td><td>40.290.884/0001-80</td></tr>
+<tr><td>03.375.017/0001-11</td><td>40.388.696/0001-90</td></tr>
+<tr><td>03.532.938/0001-40</td><td>42.167.171/0001-50</td></tr>
+<tr><td>03.578.827/0001-75</td><td>68.730.910/0001-63</td></tr>
+<tr><td>04.072.133/0001-24</td><td>72.353.873/0001-99</td></tr>
+<tr><td>27.824.721/0001-72</td><td>73.805.517/0001-21</td></tr>
+<tr><td>28.885.507/0001-99</td><td>86.955.077/0001-30</td></tr>
+<tr><td>29.302.528/0001-05</td><td></td></tr>
+</table>

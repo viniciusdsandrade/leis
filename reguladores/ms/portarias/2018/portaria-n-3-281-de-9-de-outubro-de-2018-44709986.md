@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>WENCESLAU GUIMARAES</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE FMS</p> 			</td> 			<td> 			<p>11317931000118005</p> 			</td> 			<td> 			<p>37700004</p> 			</td> 			<td> 			<p>350.065,00</p> 			</td> 			<td> 			<p>350.065,00</p> 			</td> 			<td> 			<p>10301201585810029</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>1 PROPOSTAS</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>350.065,00</p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>BA</td><td>WENCESLAU GUIMARAES</td><td>FUNDO MUNICIPAL DE SAUDE FMS</td><td>11317931000118005</td><td>37700004</td><td>350.065,00</td><td>350.065,00</td><td>10301201585810029</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td></td><td></td><td>350.065,00</td><td></td></tr>
+</table>

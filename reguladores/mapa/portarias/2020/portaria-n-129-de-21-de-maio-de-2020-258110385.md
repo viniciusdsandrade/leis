@@ -75,11 +75,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -109,8 +118,225 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Anadia</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Arapiraca</p></td><td></td><td></td><td><p>10 a 11</p></td></tr><tr><td><p>Atalaia</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Barra de Santo Antônio</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Barra de São Miguel</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Belém</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Boca da Mata</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Branquinha</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Cajueiro</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Campestre</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Campo Alegre</p></td><td><p>10 a 15</p></td><td><p>9 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Campo Grande</p></td><td></td><td><p>10 a 12</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Capela</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Chã Preta</p></td><td><p>8 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coité do Nóia</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 13</p></td></tr><tr><td><p>Colônia Leopoldina</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coqueiro Seco</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coruripe</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Feira Grande</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Feliz Deserto</p></td><td><p>9 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Flexeiras</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Girau do Ponciano</p></td><td></td><td></td><td><p>10 a 11</p></td></tr><tr><td><p>Ibateguara</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Igaci</p></td><td></td><td><p>10 a 11</p></td><td><p>10 a 13</p></td></tr><tr><td><p>Igreja Nova</p></td><td><p>10 a 14</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Jacuípe</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Japaratinga</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Jequiá da Praia</p></td><td><p>9 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Joaquim Gomes</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Jundiá</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Junqueiro</p></td><td><p>11 a 13</p></td><td><p>10 a 13</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Lagoa da Canoa</p></td><td></td><td><p>10 a 12</p></td><td><p>10 a 14</p></td></tr><tr><td><p>Limoeiro de Anadia</p></td><td><p>10 a 14</p></td><td><p>9 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Maceió</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Mar Vermelho</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Maragogi</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Marechal Deodoro</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Maribondo</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Matriz de Camaragibe</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Messias</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Murici</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Novo Lino</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Olho d'Água Grande</p></td><td><p>11 a 12</p></td><td><p>10 a 12</p></td><td><p>9 a 15</p></td></tr><tr><td><p>Palmeira dos Índios</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Paripueira</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Passo de Camaragibe</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Paulo Jacinto</p></td><td><p>8 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Penedo</p></td><td><p>9 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Piaçabuçu</p></td><td><p>9 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Pilar</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Pindoba</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto Calvo</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto de Pedras</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto Real do Colégio</p></td><td><p>11 a 13</p></td><td><p>10 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Quebrangulo</p></td><td><p>9 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Rio Largo</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Roteiro</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santa Luzia do Norte</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santana do Mundaú</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Brás</p></td><td></td><td></td><td><p>10 a 15</p></td></tr><tr><td><p>São José da Laje</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Luís do Quitunde</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Miguel dos Campos</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Miguel dos Milagres</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Sebastião</p></td><td><p>11 a 13</p></td><td><p>10 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Satuba</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Tanque d'Arca</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Taquarana</p></td><td><p>9 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Teotônio Vilela</p></td><td><p>10 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>União dos Palmares</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Viçosa</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Anadia | 7 a 16 | 7 a 17 | 7 a 18 |
+| Arapiraca |  |  | 10 a 11 |
+| Atalaia | 7 a 16 | 7 a 18 | 7 a 18 |
+| Barra de Santo Antônio | 7 a 18 | 7 a 18 | 7 a 18 |
+| Barra de São Miguel | 7 a 16 | 7 a 17 | 7 a 18 |
+| Belém | 7 a 16 | 7 a 17 | 7 a 18 |
+| Boca da Mata | 7 a 17 | 7 a 18 | 7 a 18 |
+| Branquinha | 7 a 16 | 7 a 17 | 7 a 18 |
+| Cajueiro | 7 a 16 | 7 a 17 | 7 a 18 |
+| Campestre | 7 a 16 | 7 a 18 | 7 a 18 |
+| Campo Alegre | 10 a 15 | 9 a 16 | 7 a 17 |
+| Campo Grande |  | 10 a 12 | 10 a 14 |
+| Capela | 7 a 16 | 7 a 17 | 7 a 18 |
+| Chã Preta | 8 a 16 | 7 a 17 | 7 a 18 |
+| Coité do Nóia |  | 10 a 11 | 10 a 13 |
+| Colônia Leopoldina | 7 a 16 | 7 a 18 | 7 a 18 |
+| Coqueiro Seco | 7 a 17 | 7 a 18 | 7 a 18 |
+| Coruripe | 9 a 14 | 7 a 16 | 7 a 17 |
+| Feira Grande |  | 10 a 11 | 10 a 14 |
+| Feliz Deserto | 9 a 14 | 7 a 15 | 7 a 17 |
+| Flexeiras | 7 a 16 | 7 a 18 | 7 a 18 |
+| Girau do Ponciano |  |  | 10 a 11 |
+| Ibateguara | 7 a 16 | 7 a 18 | 7 a 18 |
+| Igaci |  | 10 a 11 | 10 a 13 |
+| Igreja Nova | 10 a 14 | 9 a 14 | 7 a 16 |
+| Jacuípe | 7 a 16 | 7 a 18 | 7 a 18 |
+| Japaratinga | 7 a 16 | 7 a 18 | 7 a 18 |
+| Jequiá da Praia | 9 a 15 | 7 a 16 | 7 a 17 |
+| Joaquim Gomes | 7 a 16 | 7 a 18 | 7 a 18 |
+| Jundiá | 7 a 16 | 7 a 18 | 7 a 18 |
+| Junqueiro | 11 a 13 | 10 a 13 | 7 a 16 |
+| Lagoa da Canoa |  | 10 a 12 | 10 a 14 |
+| Limoeiro de Anadia | 10 a 14 | 9 a 14 | 7 a 17 |
+| Maceió | 7 a 17 | 7 a 18 | 7 a 18 |
+| Mar Vermelho | 7 a 16 | 7 a 17 | 7 a 18 |
+| Maragogi | 7 a 16 | 7 a 18 | 7 a 18 |
+| Marechal Deodoro | 7 a 17 | 7 a 18 | 7 a 18 |
+| Maribondo | 7 a 16 | 7 a 17 | 7 a 18 |
+| Matriz de Camaragibe | 7 a 17 | 7 a 18 | 7 a 18 |
+| Messias | 7 a 16 | 7 a 18 | 7 a 18 |
+| Murici | 7 a 16 | 7 a 17 | 7 a 18 |
+| Novo Lino | 7 a 16 | 7 a 18 | 7 a 18 |
+| Olho d'Água Grande | 11 a 12 | 10 a 12 | 9 a 15 |
+| Palmeira dos Índios | 9 a 14 | 7 a 16 | 7 a 18 |
+| Paripueira | 7 a 17 | 7 a 18 | 7 a 18 |
+| Passo de Camaragibe | 7 a 18 | 7 a 18 | 7 a 18 |
+| Paulo Jacinto | 8 a 16 | 7 a 17 | 7 a 18 |
+| Penedo | 9 a 14 | 7 a 15 | 7 a 17 |
+| Piaçabuçu | 9 a 14 | 7 a 15 | 7 a 17 |
+| Pilar | 7 a 17 | 7 a 18 | 7 a 18 |
+| Pindoba | 7 a 16 | 7 a 17 | 7 a 18 |
+| Porto Calvo | 7 a 16 | 7 a 18 | 7 a 18 |
+| Porto de Pedras | 7 a 17 | 7 a 18 | 7 a 18 |
+| Porto Real do Colégio | 11 a 13 | 10 a 13 | 7 a 15 |
+| Quebrangulo | 9 a 15 | 7 a 17 | 7 a 18 |
+| Rio Largo | 7 a 16 | 7 a 18 | 7 a 18 |
+| Roteiro | 7 a 16 | 7 a 17 | 7 a 18 |
+| Santa Luzia do Norte | 7 a 17 | 7 a 18 | 7 a 18 |
+| Santana do Mundaú | 7 a 16 | 7 a 17 | 7 a 18 |
+| São Brás |  |  | 10 a 15 |
+| São José da Laje | 7 a 16 | 7 a 18 | 7 a 18 |
+| São Luís do Quitunde | 7 a 18 | 7 a 18 | 7 a 18 |
+| São Miguel dos Campos | 7 a 17 | 7 a 18 | 7 a 18 |
+| São Miguel dos Milagres | 7 a 17 | 7 a 18 | 7 a 18 |
+| São Sebastião | 11 a 13 | 10 a 13 | 7 a 15 |
+| Satuba | 7 a 17 | 7 a 18 | 7 a 18 |
+| Tanque d'Arca | 7 a 16 | 7 a 17 | 7 a 18 |
+| Taquarana | 9 a 14 | 7 a 16 | 7 a 18 |
+| Teotônio Vilela | 10 a 14 | 7 a 15 | 7 a 17 |
+| União dos Palmares | 7 a 16 | 7 a 17 | 7 a 18 |
+| Viçosa | 7 a 16 | 7 a 17 | 7 a 18 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Anadia</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Arapiraca</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Atalaia</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Barra de Santo Antônio</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Barra de São Miguel</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Belém</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Boca da Mata</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Branquinha</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Cajueiro</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Campestre</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Campo Alegre</p></td><td><p>8 a 14</p></td><td><p>8 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Campo Grande</p></td><td></td><td></td><td><p>9 a 13</p></td></tr><tr><td><p>Capela</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Chã Preta</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coité do Nóia</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Colônia Leopoldina</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coqueiro Seco</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coruripe</p></td><td><p>8 a 14</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Feira Grande</p></td><td></td><td><p>10 a 12</p></td><td><p>9 a 13</p></td></tr><tr><td><p>Feliz Deserto</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Flexeiras</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Girau do Ponciano</p></td><td></td><td></td><td><p>10 a 11</p></td></tr><tr><td><p>Ibateguara</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Igaci</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Igreja Nova</p></td><td><p>9 a 11</p></td><td><p>8 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Jacuípe</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Japaratinga</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Jequiá da Praia</p></td><td><p>8 a 14</p></td><td><p>7 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Joaquim Gomes</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Jundiá</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Junqueiro</p></td><td></td><td><p>9 a 12</p></td><td><p>8 a 15</p></td></tr><tr><td><p>Lagoa da Canoa</p></td><td></td><td><p>10 a 12</p></td><td><p>9 a 13</p></td></tr><tr><td><p>Limoeiro de Anadia</p></td><td><p>9 a 12</p></td><td><p>8 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Maceió</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Mar Vermelho</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Maragogi</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Marechal Deodoro</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Maribondo</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Matriz de Camaragibe</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Messias</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Murici</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Novo Lino</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Olho d'Água Grande</p></td><td></td><td><p>9 a 10</p></td><td><p>9 a 14</p></td></tr><tr><td><p>Palmeira dos Índios</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Paripueira</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Passo de Camaragibe</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Paulo Jacinto</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Penedo</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Piaçabuçu</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Pilar</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Pindoba</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto Calvo</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto de Pedras</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto Real do Colégio</p></td><td><p>10 a 11</p></td><td><p>9 a 13</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Quebrangulo</p></td><td><p>8 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Rio Largo</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Roteiro</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Santa Luzia do Norte</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santana do Mundaú</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Brás</p></td><td></td><td></td><td><p>9 a 13</p></td></tr><tr><td><p>São José da Laje</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Luís do Quitunde</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Miguel dos Campos</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Miguel dos Milagres</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Sebastião</p></td><td></td><td><p>9 a 12</p></td><td><p>8 a 14</p></td></tr><tr><td><p>Satuba</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Tanque d'Arca</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Taquarana</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Teotônio Vilela</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>União dos Palmares</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Viçosa</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Anadia | 7 a 15 | 7 a 16 | 7 a 18 |
+| Arapiraca |  |  | 9 a 11 |
+| Atalaia | 7 a 16 | 7 a 17 | 7 a 18 |
+| Barra de Santo Antônio | 7 a 16 | 7 a 18 | 7 a 18 |
+| Barra de São Miguel | 7 a 15 | 7 a 16 | 7 a 18 |
+| Belém | 7 a 14 | 7 a 16 | 7 a 18 |
+| Boca da Mata | 7 a 16 | 7 a 17 | 7 a 18 |
+| Branquinha | 7 a 15 | 7 a 16 | 7 a 18 |
+| Cajueiro | 7 a 16 | 7 a 16 | 7 a 18 |
+| Campestre | 7 a 15 | 7 a 17 | 7 a 18 |
+| Campo Alegre | 8 a 14 | 8 a 14 | 7 a 16 |
+| Campo Grande |  |  | 9 a 13 |
+| Capela | 7 a 16 | 7 a 16 | 7 a 18 |
+| Chã Preta | 7 a 15 | 7 a 16 | 7 a 18 |
+| Coité do Nóia |  |  | 9 a 12 |
+| Colônia Leopoldina | 7 a 15 | 7 a 17 | 7 a 18 |
+| Coqueiro Seco | 7 a 16 | 7 a 17 | 7 a 18 |
+| Coruripe | 8 a 14 | 7 a 14 | 7 a 16 |
+| Feira Grande |  | 10 a 12 | 9 a 13 |
+| Feliz Deserto | 8 a 13 | 7 a 14 | 7 a 16 |
+| Flexeiras | 7 a 16 | 7 a 18 | 7 a 18 |
+| Girau do Ponciano |  |  | 10 a 11 |
+| Ibateguara | 7 a 15 | 7 a 17 | 7 a 18 |
+| Igaci |  |  | 9 a 12 |
+| Igreja Nova | 9 a 11 | 8 a 14 | 7 a 15 |
+| Jacuípe | 7 a 15 | 7 a 17 | 7 a 18 |
+| Japaratinga | 7 a 16 | 7 a 17 | 7 a 18 |
+| Jequiá da Praia | 8 a 14 | 7 a 14 | 7 a 17 |
+| Joaquim Gomes | 7 a 15 | 7 a 17 | 7 a 18 |
+| Jundiá | 7 a 15 | 7 a 17 | 7 a 18 |
+| Junqueiro |  | 9 a 12 | 8 a 15 |
+| Lagoa da Canoa |  | 10 a 12 | 9 a 13 |
+| Limoeiro de Anadia | 9 a 12 | 8 a 13 | 7 a 15 |
+| Maceió | 7 a 16 | 7 a 18 | 7 a 18 |
+| Mar Vermelho | 7 a 16 | 7 a 16 | 7 a 18 |
+| Maragogi | 7 a 16 | 7 a 17 | 7 a 18 |
+| Marechal Deodoro | 7 a 16 | 7 a 17 | 7 a 18 |
+| Maribondo | 7 a 15 | 7 a 16 | 7 a 18 |
+| Matriz de Camaragibe | 7 a 16 | 7 a 18 | 7 a 18 |
+| Messias | 7 a 16 | 7 a 17 | 7 a 18 |
+| Murici | 7 a 16 | 7 a 16 | 7 a 18 |
+| Novo Lino | 7 a 15 | 7 a 17 | 7 a 18 |
+| Olho d'Água Grande |  | 9 a 10 | 9 a 14 |
+| Palmeira dos Índios | 8 a 13 | 7 a 14 | 7 a 17 |
+| Paripueira | 7 a 16 | 7 a 18 | 7 a 18 |
+| Passo de Camaragibe | 7 a 16 | 7 a 18 | 7 a 18 |
+| Paulo Jacinto | 7 a 16 | 7 a 16 | 7 a 17 |
+| Penedo | 8 a 13 | 7 a 14 | 7 a 16 |
+| Piaçabuçu | 8 a 13 | 7 a 14 | 7 a 16 |
+| Pilar | 7 a 16 | 7 a 17 | 7 a 18 |
+| Pindoba | 7 a 16 | 7 a 16 | 7 a 18 |
+| Porto Calvo | 7 a 16 | 7 a 18 | 7 a 18 |
+| Porto de Pedras | 7 a 16 | 7 a 18 | 7 a 18 |
+| Porto Real do Colégio | 10 a 11 | 9 a 13 | 7 a 14 |
+| Quebrangulo | 8 a 14 | 7 a 16 | 7 a 17 |
+| Rio Largo | 7 a 16 | 7 a 17 | 7 a 18 |
+| Roteiro | 7 a 15 | 7 a 16 | 7 a 17 |
+| Santa Luzia do Norte | 7 a 16 | 7 a 17 | 7 a 18 |
+| Santana do Mundaú | 7 a 15 | 7 a 16 | 7 a 18 |
+| São Brás |  |  | 9 a 13 |
+| São José da Laje | 7 a 15 | 7 a 17 | 7 a 18 |
+| São Luís do Quitunde | 7 a 16 | 7 a 18 | 7 a 18 |
+| São Miguel dos Campos | 7 a 16 | 7 a 17 | 7 a 18 |
+| São Miguel dos Milagres | 7 a 16 | 7 a 18 | 7 a 18 |
+| São Sebastião |  | 9 a 12 | 8 a 14 |
+| Satuba | 7 a 16 | 7 a 18 | 7 a 18 |
+| Tanque d'Arca | 7 a 15 | 7 a 16 | 7 a 18 |
+| Taquarana | 8 a 13 | 7 a 14 | 7 a 17 |
+| Teotônio Vilela | 8 a 13 | 7 a 14 | 7 a 16 |
+| União dos Palmares | 7 a 15 | 7 a 16 | 7 a 18 |
+| Viçosa | 7 a 16 | 7 a 16 | 7 a 18 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Anadia</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Atalaia</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Barra de Santo Antônio</p></td><td><p>7 a 15</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Barra de São Miguel</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Belém</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Boca da Mata</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Branquinha</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Cajueiro</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Campestre</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Campo Alegre</p></td><td><p>9 a 13</p></td><td><p>8 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Campo Grande</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Capela</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Chã Preta</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Coité do Nóia</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Colônia Leopoldina</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coqueiro Seco</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Coruripe</p></td><td><p>7 a 13</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Feira Grande</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Feliz Deserto</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Flexeiras</p></td><td><p>7 a 15</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Ibateguara</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Igaci</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Igreja Nova</p></td><td><p>8 a 10</p></td><td><p>8 a 13</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Jacuípe</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Japaratinga</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Jequiá da Praia</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Joaquim Gomes</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Jundiá</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Junqueiro</p></td><td></td><td><p>8 a 12</p></td><td><p>8 a 13</p></td></tr><tr><td><p>Lagoa da Canoa</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Limoeiro de Anadia</p></td><td><p>9 a 10</p></td><td><p>8 a 12</p></td><td><p>7 a 14</p></td></tr><tr><td><p>Maceió</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Mar Vermelho</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Maragogi</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Marechal Deodoro</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Maribondo</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Matriz de Camaragibe</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Messias</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Murici</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Novo Lino</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Olho d'Água Grande</p></td><td></td><td><p>9 a 10</p></td><td><p>8 a 13</p></td></tr><tr><td><p>Palmeira dos Índios</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Paripueira</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Passo de Camaragibe</p></td><td><p>7 a 15</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Paulo Jacinto</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Penedo</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Piaçabuçu</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td></tr><tr><td><p>Pilar</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Pindoba</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Porto Calvo</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto de Pedras</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Porto Real do Colégio</p></td><td></td><td><p>8 a 12</p></td><td><p>7 a 13</p></td></tr><tr><td><p>Quebrangulo</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Rio Largo</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Roteiro</p></td><td><p>7 a 14</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Santa Luzia do Norte</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Santana do Mundaú</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>São Brás</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>São José da Laje</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>São Luís do Quitunde</p></td><td><p>7 a 15</p></td><td><p>7 a 18</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Miguel dos Campos</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Miguel dos Milagres</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 18</p></td></tr><tr><td><p>São Sebastião</p></td><td></td><td><p>8 a 12</p></td><td><p>8 a 13</p></td></tr><tr><td><p>Satuba</p></td><td><p>7 a 15</p></td><td><p>7 a 17</p></td><td><p>7 a 18</p></td></tr><tr><td><p>Tanque d'Arca</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Taquarana</p></td><td><p>7 a 12</p></td><td><p>7 a 14</p></td><td><p>7 a 16</p></td></tr><tr><td><p>Teotônio Vilela</p></td><td><p>9 a 12</p></td><td><p>7 a 13</p></td><td><p>7 a 15</p></td></tr><tr><td><p>União dos Palmares</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr><tr><td><p>Viçosa</p></td><td><p>7 a 15</p></td><td><p>7 a 16</p></td><td><p>7 a 17</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Anadia | 7 a 14 | 7 a 15 | 7 a 17 |
+| Atalaia | 7 a 15 | 7 a 16 | 7 a 17 |
+| Barra de Santo Antônio | 7 a 15 | 7 a 18 | 7 a 18 |
+| Barra de São Miguel | 7 a 15 | 7 a 16 | 7 a 17 |
+| Belém | 7 a 14 | 7 a 16 | 7 a 17 |
+| Boca da Mata | 7 a 15 | 7 a 16 | 7 a 18 |
+| Branquinha | 7 a 15 | 7 a 16 | 7 a 17 |
+| Cajueiro | 7 a 15 | 7 a 16 | 7 a 17 |
+| Campestre | 7 a 15 | 7 a 16 | 7 a 18 |
+| Campo Alegre | 9 a 13 | 8 a 14 | 7 a 15 |
+| Campo Grande |  |  | 9 a 12 |
+| Capela | 7 a 15 | 7 a 16 | 7 a 17 |
+| Chã Preta | 7 a 15 | 7 a 16 | 7 a 17 |
+| Coité do Nóia |  |  | 9 a 11 |
+| Colônia Leopoldina | 7 a 15 | 7 a 16 | 7 a 18 |
+| Coqueiro Seco | 7 a 15 | 7 a 16 | 7 a 18 |
+| Coruripe | 7 a 13 | 7 a 14 | 7 a 15 |
+| Feira Grande |  |  | 9 a 11 |
+| Feliz Deserto | 7 a 12 | 7 a 14 | 7 a 15 |
+| Flexeiras | 7 a 15 | 7 a 18 | 7 a 18 |
+| Ibateguara | 7 a 15 | 7 a 16 | 7 a 17 |
+| Igaci |  |  | 9 a 11 |
+| Igreja Nova | 8 a 10 | 8 a 13 | 7 a 14 |
+| Jacuípe | 7 a 15 | 7 a 16 | 7 a 18 |
+| Japaratinga | 7 a 15 | 7 a 16 | 7 a 18 |
+| Jequiá da Praia | 7 a 14 | 7 a 15 | 7 a 16 |
+| Joaquim Gomes | 7 a 15 | 7 a 16 | 7 a 18 |
+| Jundiá | 7 a 15 | 7 a 16 | 7 a 18 |
+| Junqueiro |  | 8 a 12 | 8 a 13 |
+| Lagoa da Canoa |  |  | 9 a 12 |
+| Limoeiro de Anadia | 9 a 10 | 8 a 12 | 7 a 14 |
+| Maceió | 7 a 15 | 7 a 17 | 7 a 18 |
+| Mar Vermelho | 7 a 15 | 7 a 16 | 7 a 17 |
+| Maragogi | 7 a 15 | 7 a 16 | 7 a 18 |
+| Marechal Deodoro | 7 a 15 | 7 a 16 | 7 a 18 |
+| Maribondo | 7 a 14 | 7 a 15 | 7 a 17 |
+| Matriz de Camaragibe | 7 a 15 | 7 a 17 | 7 a 18 |
+| Messias | 7 a 15 | 7 a 16 | 7 a 18 |
+| Murici | 7 a 15 | 7 a 16 | 7 a 17 |
+| Novo Lino | 7 a 15 | 7 a 16 | 7 a 18 |
+| Olho d'Água Grande |  | 9 a 10 | 8 a 13 |
+| Palmeira dos Índios | 7 a 12 | 7 a 14 | 7 a 16 |
+| Paripueira | 7 a 15 | 7 a 17 | 7 a 18 |
+| Passo de Camaragibe | 7 a 15 | 7 a 18 | 7 a 18 |
+| Paulo Jacinto | 7 a 15 | 7 a 16 | 7 a 16 |
+| Penedo | 7 a 12 | 7 a 14 | 7 a 15 |
+| Piaçabuçu | 7 a 12 | 7 a 14 | 7 a 15 |
+| Pilar | 7 a 15 | 7 a 16 | 7 a 18 |
+| Pindoba | 7 a 15 | 7 a 16 | 7 a 17 |
+| Porto Calvo | 7 a 15 | 7 a 16 | 7 a 18 |
+| Porto de Pedras | 7 a 15 | 7 a 16 | 7 a 18 |
+| Porto Real do Colégio |  | 8 a 12 | 7 a 13 |
+| Quebrangulo | 7 a 13 | 7 a 15 | 7 a 16 |
+| Rio Largo | 7 a 15 | 7 a 16 | 7 a 18 |
+| Roteiro | 7 a 14 | 7 a 15 | 7 a 16 |
+| Santa Luzia do Norte | 7 a 15 | 7 a 16 | 7 a 18 |
+| Santana do Mundaú | 7 a 15 | 7 a 16 | 7 a 17 |
+| São Brás |  |  | 9 a 12 |
+| São José da Laje | 7 a 15 | 7 a 16 | 7 a 17 |
+| São Luís do Quitunde | 7 a 15 | 7 a 18 | 7 a 18 |
+| São Miguel dos Campos | 7 a 15 | 7 a 16 | 7 a 18 |
+| São Miguel dos Milagres | 7 a 15 | 7 a 16 | 7 a 18 |
+| São Sebastião |  | 8 a 12 | 8 a 13 |
+| Satuba | 7 a 15 | 7 a 17 | 7 a 18 |
+| Tanque d'Arca | 7 a 14 | 7 a 16 | 7 a 17 |
+| Taquarana | 7 a 12 | 7 a 14 | 7 a 16 |
+| Teotônio Vilela | 9 a 12 | 7 a 13 | 7 a 15 |
+| União dos Palmares | 7 a 15 | 7 a 16 | 7 a 17 |
+| Viçosa | 7 a 15 | 7 a 16 | 7 a 17 |

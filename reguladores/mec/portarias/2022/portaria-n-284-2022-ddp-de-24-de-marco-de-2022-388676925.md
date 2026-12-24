@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lilian Patricia Lima</p></td>      <td rowspan="1" colspan="1"><p>9,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Raquel Roberta Bertoldo</p></td>      <td rowspan="1" colspan="1"><p>8,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Steffany Temóteo Martins</p></td>      <td rowspan="1" colspan="1"><p>7,37</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Lilian Patricia Lima | 9,03 |
+| 2º | Raquel Roberta Bertoldo | 8,94 |
+| 3º | Steffany Temóteo Martins | 7,37 |
 
 ELIETE WARQUEN BAHIA COSTA

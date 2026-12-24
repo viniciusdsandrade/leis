@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44891/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44891/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44891"
-sha256_texto: "1058069655f140f9cd19beb3930a9f0a687d68bf67fbc7171719b88aa5b691ff"
+sha256_texto: "b4c988eedd1f1aae9e3115ed8a49968abb4f959341d9e1ac7e875ee021244906"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 16, de 14 de agosto de 2013
@@ -25,11 +25,16 @@ O INSPETOR CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>7A/03.952 </p>    </td>    <td>    <p>VALCILENE FELIPE DE OLIVEIRA </p>    </td>    <td>    <p>127.757.137-69 </p>    </td>    <td>    <p>12466.001853/2007-55 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/03.952 | VALCILENE FELIPE DE OLIVEIRA | 127.757.137-69 | 12466.001853/2007-55 |
 
 **Art. 2°** Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>VALCILENE FELIPE DE OLIVEIRA </p>    </td>    <td>    <p>127.757.137-69 </p>    </td>    <td>    <p>12466.724609/2012-21 </p>    </td>   </tr>   <tr>    <td>    <p>VALDINEA MACHADO PIANISSOLA </p>    </td>    <td>    <p>246.135.358-16 </p>    </td>    <td>    <p>12466.721291/2013-16 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VALCILENE FELIPE DE OLIVEIRA | 127.757.137-69 | 12466.724609/2012-21 |
+| VALDINEA MACHADO PIANISSOLA | 246.135.358-16 | 12466.721291/2013-16 |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

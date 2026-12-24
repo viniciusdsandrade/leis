@@ -21,7 +21,14 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Japurá</p></td><td><p>Erosão de Margem Fluvial - 1.1.4.2.0</p></td><td><p>047</p></td><td><p>21/11/2019</p></td><td><p>59051.007915/2020-45</p></td></tr><tr><td><p>RS</p></td><td><p>Estrela Velha</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.035</p></td><td><p>14/01/2020</p></td><td><p>59051.007859/2020-49</p></td></tr><tr><td><p>RS</p></td><td><p>Herveiras</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2834</p></td><td><p>13/01/2020</p></td><td><p>59051.007855/2020-61</p></td></tr><tr><td><p>RS</p></td><td><p>Lagoão</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1888</p></td><td><p>09/01/2020</p></td><td><p>59051.007882/2020-33</p></td></tr><tr><td><p>RS</p></td><td><p>Pinhal Grande</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.132</p></td><td><p>15/01/2020</p></td><td><p>59051.007863/2020-15</p></td></tr><tr><td><p>RS</p></td><td><p>Ponte Preta</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.310</p></td><td><p>07/01/2020</p></td><td><p>59051.007881/2020-99</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Japurá | Erosão de Margem Fluvial - 1.1.4.2.0 | 047 | 21/11/2019 | 59051.007915/2020-45 |
+| RS | Estrela Velha | Estiagem - 1.4.1.1.0 | 2.035 | 14/01/2020 | 59051.007859/2020-49 |
+| RS | Herveiras | Estiagem - 1.4.1.1.0 | 2834 | 13/01/2020 | 59051.007855/2020-61 |
+| RS | Lagoão | Estiagem - 1.4.1.1.0 | 1888 | 09/01/2020 | 59051.007882/2020-33 |
+| RS | Pinhal Grande | Estiagem - 1.4.1.1.0 | 2.132 | 15/01/2020 | 59051.007863/2020-15 |
+| RS | Ponte Preta | Estiagem - 1.4.1.1.0 | 2.310 | 07/01/2020 | 59051.007881/2020-99 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

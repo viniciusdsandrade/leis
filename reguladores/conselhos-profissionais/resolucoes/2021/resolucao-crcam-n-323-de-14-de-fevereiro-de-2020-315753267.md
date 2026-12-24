@@ -29,13 +29,30 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.014</p></td>      <td rowspan="1" colspan="1"><p>UNIFORMES, TECIDOS E AVIAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>5013</p></td>      <td rowspan="1" colspan="1"><p>AQUISIÇÃO DE BENS DE CONSUMO</p></td>      <td rowspan="1" colspan="1"><p>16.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.011</p></td>      <td rowspan="1" colspan="1"><p>SELEÇÃO, TREINAMENTO E ORG/APLICAÇÃO DE EXAMES</p></td>      <td rowspan="1" colspan="1"><p>5005</p></td>      <td rowspan="1" colspan="1"><p>CAPACITAÇÃO E DESENVOLVIMENTO DE RECURSOS HUMANOS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.019</p></td>      <td rowspan="1" colspan="1"><p>PRÊMIOS, DIPLOMAS E MEDALHAS</p></td>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>CAMPANHAS INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>1.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS MIÚDAS DE PRONTO PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>5001</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADMINISTRATIVOS</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>5001</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADMINISTRATIVOS</p></td>      <td rowspan="1" colspan="1"><p>43.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.027</p></td>      <td rowspan="1" colspan="1"><p>LOCAÇÃO DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>5008</p></td>      <td rowspan="1" colspan="1"><p>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>131.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>CAMPANHAS INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>2006</p></td>      <td rowspan="1" colspan="1"><p>CAMPANHAS INSTITUCIONAIS</p></td>      <td rowspan="1" colspan="1"><p>1.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>221.300,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.3.1.3.01.01.014</td><td>UNIFORMES, TECIDOS E AVIAMENTOS</td><td>5013</td><td>AQUISIÇÃO DE BENS DE CONSUMO</td><td>16.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.011</td><td>SELEÇÃO, TREINAMENTO E ORG/APLICAÇÃO DE EXAMES</td><td>5005</td><td>CAPACITAÇÃO E DESENVOLVIMENTO DE RECURSOS HUMANOS</td><td>4.000,00</td></tr>
+<tr><td>6.3.1.3.01.01.019</td><td>PRÊMIOS, DIPLOMAS E MEDALHAS</td><td>2006</td><td>CAMPANHAS INSTITUCIONAIS</td><td>1.100,00</td></tr>
+<tr><td>6.3.1.9.01.01.004</td><td>DESPESAS MIÚDAS DE PRONTO PAGAMENTO</td><td>5001</td><td>SERVIÇOS ADMINISTRATIVOS</td><td>8.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.022</td><td>DEMAIS SERVIÇOS PROFISSIONAIS</td><td>5001</td><td>SERVIÇOS ADMINISTRATIVOS</td><td>43.500,00</td></tr>
+<tr><td>6.3.1.3.02.01.027</td><td>LOCAÇÃO DE BENS IMÓVEIS</td><td>5008</td><td>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</td><td>131.800,00</td></tr>
+<tr><td>6.3.1.3.02.01.026</td><td>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</td><td>2006</td><td>CAMPANHAS INSTITUCIONAIS</td><td>15.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.022</td><td>DEMAIS SERVIÇOS PROFISSIONAIS</td><td>2006</td><td>CAMPANHAS INSTITUCIONAIS</td><td>1.900,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>221.300,00</td></tr>
+</table>
 
 Parágrafo Único - Os Recursos utilizados para a cobertura deste Crédito Adicional Suplementar será oriunda de utilização do Superávit Financeiro do Exercício Anterior.
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>221.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>221.300,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.2.3.1.01.01.001</td><td>SUPERÁVIT FINANCEIRO</td><td></td><td></td><td>221.300,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>221.300,00</td></tr>
+</table>
 
 JOSENY GUSMÃO DA SILVA
 

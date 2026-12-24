@@ -31,4 +31,10 @@ RESULTADO FINAL DO PROCESSO SELETIVO
 
 ÁREA DE ESTUDO: Engenharia de Produção - 40 Horas - Campus Cariacica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CANDIDATO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PONTUAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p><p><strong>FINAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>007</p></td>      <td rowspan="1" colspan="1"><p>THIARA CEZANA GOMES</p></td>      <td rowspan="1" colspan="1"><p>78,70</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>JULIA FERNANDES SANT'ANA</p></td>      <td rowspan="1" colspan="1"><p>71,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>012</p></td>      <td rowspan="1" colspan="1"><p>VITOR DOS SANTOS AMORIM</p></td>      <td rowspan="1" colspan="1"><p>67,20</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>FELIPE ZANELLATO COELHO</p></td>      <td rowspan="1" colspan="1"><p>65,80</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>STEPHANY PEREIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>51,20</p></td>      <td rowspan="1" colspan="1"><p>5°</p></td>     </tr>    </tbody>   </table>
+| **INSCRIÇÃO** | **CANDIDATO** | **PONTUAÇÃO** | **CLASSIFICAÇÃO**<br>**FINAL** |
+| --- | --- | --- | --- |
+| 007 | THIARA CEZANA GOMES | 78,70 | 1° |
+| 001 | JULIA FERNANDES SANT'ANA | 71,20 | 2° |
+| 012 | VITOR DOS SANTOS AMORIM | 67,20 | 3° |
+| 004 | FELIPE ZANELLATO COELHO | 65,80 | 4° |
+| 002 | STEPHANY PEREIRA DOS SANTOS | 51,20 | 5° |

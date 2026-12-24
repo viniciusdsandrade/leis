@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>RN</p> </td> <td> <p>44.186.763/0008-10</p> </td> <td> <p>20.681.868-8</p> </td> <td> <p>3R POTIGUAR S.A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>35</td><td>RN</td><td>44.186.763/0008-10</td><td>20.681.868-8</td><td>3R POTIGUAR S.A</td></tr>
+</table>
 
 ”.
 

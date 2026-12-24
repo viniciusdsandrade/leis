@@ -31,7 +31,10 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2594366</p></td><td><p>Instituto Nossa Senhora Aparecida - Umuarama/PR</p></td><td><p></p></td></tr><tr><td><p>26.03 Pediátrica</p></td><td></td><td><p>02</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2594366 | Instituto Nossa Senhora Aparecida - Umuarama/PR |  |
+| 26.03 Pediátrica |  | 02 |
 
 **Art. 2º** Fica estabelecida a dedução de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 73.290,24 (setenta e três mil duzentos e noventa reais e vinte e quatro centavos), incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado do Paraná e Município de Umuarama em decorrência da desabilitação de que trata o art. 1º, conforme anexo a esta Portaria.
 
@@ -43,4 +46,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI TIPO II</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE CUSTEIO</p></td><td><p>VALORA SER DEDUZIDO DO TETO MAC R$ ANO</p></td></tr><tr><td><p>PR</p></td><td><p>UMUARAMA</p></td><td><p>HOSPITAL NOSSA SENHORA APARECIDA</p></td><td><p>2594366</p></td><td><p>MUNICIPAL</p></td><td><p>2 LEITOS UTI PEDIÁTRICO</p></td><td><p>PT/GM 2.187 DE 09/11/2005</p></td><td><p>PT/GM 2.200 DE 09/11/2005</p></td><td><p>R$ 73.290,24</p></td></tr><tr><td><p>TOTAL A SER DEDUZIDO DO TETO MAC</p></td><td><p>02 LEITOS</p></td><td><p></p></td><td><p></p></td><td><p>R$ 73.290,24</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | LEITOS UTI TIPO II | PORTARIA DE HABILITAÇÃO | PORTARIA DE CUSTEIO | VALORA SER DEDUZIDO DO TETO MAC R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | UMUARAMA | HOSPITAL NOSSA SENHORA APARECIDA | 2594366 | MUNICIPAL | 2 LEITOS UTI PEDIÁTRICO | PT/GM 2.187 DE 09/11/2005 | PT/GM 2.200 DE 09/11/2005 | R$ 73.290,24 |
+| TOTAL A SER DEDUZIDO DO TETO MAC | 02 LEITOS |  |  | R$ 73.290,24 |  |  |  |  |

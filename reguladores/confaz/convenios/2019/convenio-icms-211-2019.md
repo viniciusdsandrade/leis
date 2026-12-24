@@ -33,7 +33,22 @@ CONVÊNIO
 
 **Cláusula primeira** Ficam acrescidos os itens 221 a 224 ao Anexo Único do Convênio ICMS 87/02, de 28 de junho de 2002, com as seguintes redações:
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="4"> <p>221</p> </td> <td rowspan="4"> <p>Insulina Glulisina</p> </td> <td rowspan="4"> <p>2937.19.90</p> </td> <td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml</p> </td> <td rowspan="4"> <p>3004.39.29</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 5 ml</p> </td> </tr><tr><td rowspan="6"> <p>222</p> </td> <td rowspan="6"> <p>Insulina Lispro</p> </td> <td rowspan="6"> <p>2937.19.90</p> </td> <td> <p>100 ui/ml sol inj ct 5 carp vd inc x 3 ml</p> </td> <td rowspan="6"> <p>3004.39.29</p> </td> </tr><tr><td> <p>100 ui/ml sol inj ct 1 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 2 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas</p> </td> </tr><tr><td> <p>223</p> </td> <td> <p>Insulina Humana NPH</p> </td> <td> <p>2937.12.00</p> </td> <td> <p>Caneta Injetável 100 UI/ML x 3 ML</p> </td> <td> <p>3004.31.00</p> </td> </tr><tr><td> <p>224</p> </td> <td> <p>Insulina Humana NPH</p> </td> <td> <p>2937.12.00</p> </td> <td> <p>Caneta Injetável 100 UI/ML x 3 ML x 5</p> </td> <td> <p>3004.31.00</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="4">221</td><td rowspan="4">Insulina Glulisina</td><td rowspan="4">2937.19.90</td><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml</td><td rowspan="4">3004.39.29</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 5 ml</td></tr>
+<tr><td rowspan="6">222</td><td rowspan="6">Insulina Lispro</td><td rowspan="6">2937.19.90</td><td>100 ui/ml sol inj ct 5 carp vd inc x 3 ml</td><td rowspan="6">3004.39.29</td></tr>
+<tr><td>100 ui/ml sol inj ct 1 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 2 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas</td></tr>
+<tr><td>223</td><td>Insulina Humana NPH</td><td>2937.12.00</td><td>Caneta Injetável 100 UI/ML x 3 ML</td><td>3004.31.00</td></tr>
+<tr><td>224</td><td>Insulina Humana NPH</td><td>2937.12.00</td><td>Caneta Injetável 100 UI/ML x 3 ML x 5</td><td>3004.31.00</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação no Diário Oficial da União de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.
 
@@ -57,7 +72,16 @@ No item 222 da cláusula primeira do Convênio ICMS 211/19, de 13 de dezembro de
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="6"> <p>222</p> </td> <td rowspan="6"> <p>Insulina Lispro</p> </td> <td rowspan="6"> <p>2937.19.90</p> </td> <td> <p>100 ui/ml sol inj ct 5 carp vd inc x 3 ml</p> </td> <td rowspan="6"> <p> </p> </td> </tr><tr><td> <p>100 ui/ml sol inj ct 1 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 2 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="6">222</td><td rowspan="6">Insulina Lispro</td><td rowspan="6">2937.19.90</td><td>100 ui/ml sol inj ct 5 carp vd inc x 3 ml</td><td rowspan="6"></td></tr>
+<tr><td>100 ui/ml sol inj ct 1 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 2 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas</td></tr>
+</table>
 
 ”,
 
@@ -65,7 +89,16 @@ No item 222 da cláusula primeira do Convênio ICMS 211/19, de 13 de dezembro de
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="6"> <p>222</p> </td> <td rowspan="6"> <p>Insulina Lispro</p> </td> <td rowspan="6"> <p>2937.19.90</p> </td> <td> <p>100 ui/ml sol inj ct 5 carp vd inc x 3 ml</p> </td> <td rowspan="6"> <p>3004.39.29</p> </td> </tr><tr><td> <p>100 ui/ml sol inj ct 1 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 2 carp vd inc x 3 ml</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</p> </td> </tr><tr><td> <p>100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="6">222</td><td rowspan="6">Insulina Lispro</td><td rowspan="6">2937.19.90</td><td>100 ui/ml sol inj ct 5 carp vd inc x 3 ml</td><td rowspan="6">3004.39.29</td></tr>
+<tr><td>100 ui/ml sol inj ct 1 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 2 carp vd inc x 3 ml</td></tr>
+<tr><td>100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas</td></tr>
+<tr><td>100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas</td></tr>
+</table>
 
 ”.
 

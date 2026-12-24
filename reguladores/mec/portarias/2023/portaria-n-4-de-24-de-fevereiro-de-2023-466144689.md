@@ -21,7 +21,15 @@ O PRÓ-REITOR DE GESTÃO DE PESSOAS, DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍ
 
 **Art. 1º** Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Fisioterapia, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como segue
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>KALINE DE MELO ROCHA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIA HELENA DA SILVA CURVINA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>REBECA BARBOSA DA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>KAMILA SANTOS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>LAYSA SILVA E OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>NARA CALAÇA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>CARULINE RODRIGUES ALVARENGA</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º | KALINE DE MELO ROCHA | Aprovada/classificada |
+| 2º | MARIA HELENA DA SILVA CURVINA | Aprovada/classificada |
+| 3º | REBECA BARBOSA DA ROCHA | Aprovada |
+| 4º | KAMILA SANTOS DA SILVA | Aprovada |
+| 5º | LAYSA SILVA E OLIVEIRA | Aprovada |
+| 6º | NARA CALAÇA RIBEIRO | Aprovada |
+| 7º | CARULINE RODRIGUES ALVARENGA | Aprovada |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

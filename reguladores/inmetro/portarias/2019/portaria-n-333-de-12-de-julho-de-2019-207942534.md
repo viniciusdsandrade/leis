@@ -21,11 +21,29 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Aprovar a renovação de 15 (quinze) bolsas concedidas a pesquisadores e técnicos selecionados no âmbito do Edital 5/2018, por um período de 12 (doze) meses, conforme quadros abaixo, objetivando dar continuidade às atividades de pesquisa, desenvolvimento e inovação nas áreas de Metrologia, Qualidade e Tecnologia, em consonância com o disposto nas Portarias Inmetro nº 174, de 28 junho de 2017 (DOU 03/07/2017) e nº 144, de 16 de março de 2018 (DOU de 19/03/2018).
 
-<table><tr><td><p>Quadro 1 - Diretoria de Metrologia Científica e Tecnologia - DIMCI</p></td></tr><tr><td><p>Nome do Bolsista</p></td><td><p>Nível da Bolsa</p></td><td><p>Período de Renovação</p></td></tr><tr><td><p>Carlos da Silva Nunes</p></td><td><p>DCT-3C 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Jaci Rodrigues Nascimento Junior</p></td><td><p>DCT-5A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Jéssica Menezes de Melo Luzardo</p></td><td><p>DCT-5B 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Juliana do Nascimento Lunz</p></td><td><p>DCT-3A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Jussif Junior Abularach Arnez</p></td><td><p>DCT-4A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Letícia Rigueira dos Santos</p></td><td><p>DCT-6A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Priscila Azevedo Costa Bessa</p></td><td><p>DCT-5A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Raphaela de Melo Baêsso e Silva</p></td><td><p>DCT-4A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Vanessa Kapps</p></td><td><p>DCT-4B 100%</p></td><td><p>01/10/2019 a 30/09/2020</p></td></tr></table>
+| Quadro 1 - Diretoria de Metrologia Científica e Tecnologia - DIMCI |  |  |
+| --- | --- | --- |
+| Nome do Bolsista | Nível da Bolsa | Período de Renovação |
+| Carlos da Silva Nunes | DCT-3C 100% | 01/08/2019 a 31/07/2020 |
+| Jaci Rodrigues Nascimento Junior | DCT-5A 100% | 01/08/2019 a 31/07/2020 |
+| Jéssica Menezes de Melo Luzardo | DCT-5B 100% | 01/08/2019 a 31/07/2020 |
+| Juliana do Nascimento Lunz | DCT-3A 100% | 01/08/2019 a 31/07/2020 |
+| Jussif Junior Abularach Arnez | DCT-4A 100% | 01/08/2019 a 31/07/2020 |
+| Letícia Rigueira dos Santos | DCT-6A 100% | 01/08/2019 a 31/07/2020 |
+| Priscila Azevedo Costa Bessa | DCT-5A 100% | 01/08/2019 a 31/07/2020 |
+| Raphaela de Melo Baêsso e Silva | DCT-4A 100% | 01/08/2019 a 31/07/2020 |
+| Vanessa Kapps | DCT-4B 100% | 01/10/2019 a 30/09/2020 |
 
 Quadro 2 - Diretoria de Metrologia Aplicada às Ciências da Vida - DIMAV
 
-<table><tr></tr><tr><td><p>Nome do Bolsista</p></td><td><p>Nível da Bolsa</p></td><td><p>Período de Renovação</p></td></tr><tr><td><p>Bianca Marigliani</p></td><td><p>DCT-4A 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Daniella Paiva Bonfim</p></td><td><p>DCT-5B 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Lucas Jorge Marianno Costa</p></td><td><p>DCT-5B 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Luis Mauricio Trambaioli da Rocha e Lima</p></td><td><p>DCT-1 20%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Paulo Emílio Corrêa Leite</p></td><td><p>DCT-2B 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr><tr><td><p>Tácio Vinício Amorim Fernandes</p></td><td><p>DCT-3B 100%</p></td><td><p>01/08/2019 a 31/07/2020</p></td></tr></table>
+| Nome do Bolsista | Nível da Bolsa | Período de Renovação |
+| --- | --- | --- |
+| Bianca Marigliani | DCT-4A 100% | 01/08/2019 a 31/07/2020 |
+| Daniella Paiva Bonfim | DCT-5B 100% | 01/08/2019 a 31/07/2020 |
+| Lucas Jorge Marianno Costa | DCT-5B 100% | 01/08/2019 a 31/07/2020 |
+| Luis Mauricio Trambaioli da Rocha e Lima | DCT-1 20% | 01/08/2019 a 31/07/2020 |
+| Paulo Emílio Corrêa Leite | DCT-2B 100% | 01/08/2019 a 31/07/2020 |
+| Tácio Vinício Amorim Fernandes | DCT-3B 100% | 01/08/2019 a 31/07/2020 |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

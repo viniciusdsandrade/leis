@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pela Coordenação Geral de Saúde da 
 
 **Art. 1º** Ficam qualificados leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do estabelecimento descrito no anexo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>HOSPITAL E MATERNIDADE DRA ZILDA ARNS NEUMANN</p></td><td><p>7047428</p></td><td><p>MUNICIPAL</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>10</p></td><td><p>394.200,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS QUALIFICADOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 230440 | FORTALEZA | HOSPITAL E MATERNIDADE DRA ZILDA ARNS NEUMANN | 7047428 | MUNICIPAL | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 10 | 394.200,00 |
 
 **Parágrafo único.** Fica determinado que a referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

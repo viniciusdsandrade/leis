@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62181/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62181/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62181"
-sha256_texto: "3e94c9dd2ebd45f04de303dbf803358dc9d3a22059d40f5af34fcfb724f6f6e0"
+sha256_texto: "cb869e664c60efc1146cb8a05dee7f68b62103a44f3144496e28ca3c00b50e74"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 58, de 16 de março de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 15.384 (quinze mil, trezentos e oitenta e quatro) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.960</p>  		</td>  		<td>  			<p>330</p>  		</td>  		<td>  			<p>Jack  			Daniel´s</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 12 garrafas de 1.000 ml, 40% GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.704</p>  		</td>  		<td>  			<p>98</p>  		</td>  		<td>  			<p>Jack  			Daniel´s Black LB</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 48 garrafas de 200 ml, 40% GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.080</p>  		</td>  		<td>  			<p>680</p>  		</td>  		<td>  			<p>Gentleman  			Jack</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 6 garrafas de 1.000 ml, 40% GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>660</p>  		</td>  		<td>  			<p>110</p>  		</td>  		<td>  			<p>Woodford  			Reserve</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 6 garrafas de 750 ml, 43,20% GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.296</p>  		</td>  		<td>  			<p>216</p>  		</td>  		<td>  			<p>Jack  			Daniel´s Single Barrel Redesign</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 6 garrafas de 750 ml, 47% GL idade até  			8 anos</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.960 | 330 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1.000 ml, 40% GL idade até 8 anos. |
+| 4.704 | 98 | Jack Daniel´s Black LB | Uísque americano, em caixas de 48 garrafas de 200 ml, 40% GL idade até 8 anos. |
+| 4.080 | 680 | Gentleman Jack | Uísque americano, em caixas de 6 garrafas de 1.000 ml, 40% GL idade até 8 anos. |
+| 660 | 110 | Woodford Reserve | Uísque americano, em caixas de 6 garrafas de 750 ml, 43,20% GL idade até 8 anos. |
+| 1.296 | 216 | Jack Daniel´s Single Barrel Redesign | Uísque americano, em caixas de 6 garrafas de 750 ml, 47% GL idade até 8 anos |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

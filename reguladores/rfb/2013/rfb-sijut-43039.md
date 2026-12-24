@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43039/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43039/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43039"
-sha256_texto: "f412cd54e3ae328e937e46f037302eaad59b107bcb8d0074015bf195be696914"
+sha256_texto: "cf63f3bbb4db474520dcf33c28c9c3c59ca9b8fec904ff137f25ec9400136694"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 141, de 13 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>SUNSTEC COMÉRCIO DE ELETRÔNICOS LTDA. </p>    </td>    <td>    <p>07.460.944/0001-90 </p>    </td>    <td>    <p>19515.722942/2012-12 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| SUNSTEC COMÉRCIO DE ELETRÔNICOS LTDA. | 07.460.944/0001-90 | 19515.722942/2012-12 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 22, de 3 de abril de 2013, publicado no DOU nº 74, de 18 de abril de 2013, pág. 82, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

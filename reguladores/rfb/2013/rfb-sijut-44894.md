@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44894"
-sha256_texto: "99bd6361b4521a7d377b54c5afe95ef0f718dcf24d0d5b9a879a6c9ad5466347"
+sha256_texto: "14a169747a79ce3fe8c073a2a1bb2b2a000b9f7dffd290df94778fd018b0e629"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 19, de 14 de agosto de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Cancelar no Registro de Perito de Assistência Técnica, na área de Telecomunicações, POR MOTIVO DE CASSAÇÃO DA HABILITAÇÃO, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>BRENO GUIMARÃES RAMOS </p>    </td>    <td>    <p>093.657.987-01 </p>    </td>    <td>    <p>10783.723141/2011-59 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| BRENO GUIMARÃES RAMOS | 093.657.987-01 | 10783.723141/2011-59 |
 
 **Art. 3°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

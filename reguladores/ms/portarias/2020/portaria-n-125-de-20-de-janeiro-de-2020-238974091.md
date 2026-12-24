@@ -41,4 +41,10 @@ JOÃO GABBARDO DOS REIS
 
 MESES SEM DADOS NO SISAB: JUNHO, JULHO E AGOSTO DE 2019
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>EMAD I</p></td><td><p>EMAD II</p></td><td><p>EMAP</p></td><td><p>VALOR EMAD I</p></td><td><p>VALOR EMAD II</p></td><td><p>VALOR EMAP</p></td><td><p>VALOR TOTAL SUSPENSO</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>GOIANESIA</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 56.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>Municipal</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 100.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 106.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280210</p></td><td><p>ESTANCIA</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>5</p></td><td><p>0</p></td><td><p>2</p></td><td><p>R$ 250.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 12.000,00</p></td><td><p>R$ 262.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | PROPONENTE | EMAD I | EMAD II | EMAP | VALOR EMAD I | VALOR EMAD II | VALOR EMAP | VALOR TOTAL SUSPENSO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 292740 | SALVADOR | Municipal | 1 | 0 | 0 | R$ 50.000,00 | R$ 0,00 | R$ 0,00 | R$ 50.000,00 |
+| GO | 520860 | GOIANESIA | Municipal | 1 | 0 | 1 | R$ 50.000,00 | R$ 0,00 | R$ 6.000,00 | R$ 56.000,00 |
+| SE | 280030 | ARACAJU | Municipal | 2 | 0 | 1 | R$ 100.000,00 | R$ 0,00 | R$ 6.000,00 | R$ 106.000,00 |
+| SE | 280210 | ESTANCIA | Municipal | 1 | 0 | 0 | R$ 50.000,00 | R$ 0,00 | R$ 0,00 | R$ 50.000,00 |
+|  |  |  |  | 5 | 0 | 2 | R$ 250.000,00 | R$ 0,00 | R$ 12.000,00 | R$ 262.000,00 |

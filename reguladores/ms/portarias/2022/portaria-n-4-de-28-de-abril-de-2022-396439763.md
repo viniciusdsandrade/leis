@@ -29,13 +29,17 @@ Considerando o constante dos autos do processo nº 25000.049862/2022-85, resolve
 
 Central Nacional Unimed - ANS nº 33967-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dayana Ormelezi Brasil</p></td>      <td rowspan="1" colspan="1"><p>325.966.908-61</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 250035</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Dayana Ormelezi Brasil | 325.966.908-61 | COREN - SP 250035 |
 
 **Art. 2º** - Descredenciar o profissional de saúde, da atribuição de auditor da Operadora de Planos e Seguros de Saúde abaixo relacionado:
 
 Unimed de Dracena - Cooperativa de Trabalho Médico - ANS nº 31.478-1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cassio Edvan Paulino da Silva</p></td>      <td rowspan="1" colspan="1"><p>164.088.068-21</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 87073</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Cassio Edvan Paulino da Silva | 164.088.068-21 | CRM - SP 87073 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

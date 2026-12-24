@@ -41,4 +41,16 @@ RELAÇÃO DOS MUNICÍPIOS - FOLHA JUNHO 2021
 
 SAFRA 2019/2020
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p><strong>UF</strong></p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Município</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>IBGE</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Andorinha</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2901353</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Caculé</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2905008</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Cansanção</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2906808</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Mairi</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2920106</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Quijingue</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2925907</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Santa Bárbara</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2927507</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Santaluz</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2928000</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>São Domingos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2928950</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Várzea da Roça</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2933059</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>MG</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>São João da Lagoa</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3162252</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PB</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Damião</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2505352</p> 			</td> 		</tr> 	</tbody> </table>
+| **UF** | Município | IBGE |
+| --- | --- | --- |
+| BA | Andorinha | 2901353 |
+| BA | Caculé | 2905008 |
+| BA | Cansanção | 2906808 |
+| BA | Mairi | 2920106 |
+| BA | Quijingue | 2925907 |
+| BA | Santa Bárbara | 2927507 |
+| BA | Santaluz | 2928000 |
+| BA | São Domingos | 2928950 |
+| BA | Várzea da Roça | 2933059 |
+| MG | São João da Lagoa | 3162252 |
+| PB | Damião | 2505352 |

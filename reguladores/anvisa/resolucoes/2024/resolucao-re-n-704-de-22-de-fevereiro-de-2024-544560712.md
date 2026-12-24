@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Reativação de DDCM Suspenso</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.588.595/0010-92</p></td>      <td rowspan="1" colspan="1"><p>25351.574566/2020-76</p></td>      <td rowspan="1" colspan="1"><p>1984131/20-1</p></td>      <td rowspan="1" colspan="1"><p>1310704/23-6</p></td>      <td rowspan="1" colspan="1"><p>10829 - ENSAIOS CLÍNICOS - Reativação de DDCM suspenso</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Reativação de DDCM Suspenso** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 10.588.595/0010-92 | 25351.574566/2020-76 | 1984131/20-1 | 1310704/23-6 | 10829 - ENSAIOS CLÍNICOS - Reativação de DDCM suspenso |

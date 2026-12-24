@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50105/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50105/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50105"
-sha256_texto: "83def28529db4b80df0c526ebcb67cd32c3587a0b83e3c53e330d0380a759d50"
+sha256_texto: "2d08d9f60ce8f24387cfeedf044d4478124639ef100a99c459be829f9e6d1382"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PVO nº 2, de 17 de fevereiro de 2014
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF E CNPJ das pessoas físicas e jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>149.583.25204</p>    </td>   </tr>  </table>
+149.583.25204

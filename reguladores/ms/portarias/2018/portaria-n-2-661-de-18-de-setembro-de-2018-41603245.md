@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>Proposta</p> 			</td> 			<td> 			<p>Opção</p> 			</td> 			<td> 			<p>CÓD</p> 			</td> 			<td> 			<p>SIPAR</p> 			</td> 			<td> 			<p>Valor Anual de Qualificação</p> 			</td> 			<td> 			<p>Gestão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Fortaleza</p> 			</td> 			<td> 			<p>230440</p> 			</td> 			<td> 			<p>7018800</p> 			</td> 			<td> 			<p>50813</p> 			</td> 			<td> 			<p>VIII</p> 			</td> 			<td> 			<p>82.03</p> 			</td> 			<td> 			<p>25000.218019/2012-83</p> 			</td> 			<td> 			<p>R$ 3.000.000,00</p> 			</td> 			<td> 			<p>Estadual</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | IBGE | CNES | Proposta | Opção | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Fortaleza | 230440 | 7018800 | 50813 | VIII | 82.03 | 25000.218019/2012-83 | R$ 3.000.000,00 | Estadual |

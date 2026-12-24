@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67215/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67215/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67215"
-sha256_texto: "594e1845ac1e8ecdd9503b98036eaabd67300b297ceedcd71c0798afbefd5b7b"
+sha256_texto: "cc7cd29a18973557fb12061fa4d3e5c83adcb8a5c4aa837d036b06fe7605f5a9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 43, de 3 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 **Art.1º.** Declarar nulo o Ato Declaratório Executivo nº 41 de 16 de julho de 2015 em razão de erros no texto e declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 047592012-21031051, expedida em 24 de janeiro de 2012, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.019.55726/62</p>  		</td>  		<td>  			<p>EDILSON  			EDUARDO BIAGIOTTI</p>  		</td>  		<td>  			<p>10010.021026/0715-52</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 50.019.55726/62 | EDILSON EDUARDO BIAGIOTTI | 10010.021026/0715-52 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 225 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 3 de abril de 2009, torna público que está cancelada a habilitação, prevista no Despacho SE/CONFAZ nº 83/11, para exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) do seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>ZENIR BORGES PEREIRA  ME</p> </td> <td> <p>11.765.040/0001-40</p> </td> <td> <p>Av. Goiás nº 444 – A Setor Centro</p> <p>Goianésia - GO</p> <p>CEP: 76.380-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ZENIR BORGES PEREIRA ME | 11.765.040/0001-40 | Av. Goiás nº 444 – A Setor Centro<br>Goianésia - GO<br>CEP: 76.380-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -23,7 +23,14 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa POSITIVO TECNOLOGIA S/A., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 81.243.735/0001-48, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pelas habilitações definitivas em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Controle Remoto</p></td><td><p>Controle Remoto Smart Home</p></td></tr><tr><td><p>Aparelho de reconhecimento de padrões de voz, para comunicação com assistente virtual inteligente em redes sem fio, com tela própria sensível ao toque.</p></td><td><p>Smart Display POS</p></td></tr><tr><td><p>Aparelho controlador de operações de demanda industriais</p></td><td><p>LS6000 POS; LS8000 POS</p></td></tr><tr><td><p>Totem auto-atendimento bancário</p></td><td><p>S10 POS; S10e POS; S10+ POS</p></td></tr><tr><td><p>Aparelho emissor com receptor incorporado, digital com tecnologias de transmissão / recepção sem fio</p></td><td><p>Pulseira Schood POS</p></td></tr><tr><td><p>Aparelho para interface entre dispositivos sensores e central de alarme, capaz de transmitir sinais para acionamento remoto de cargas, baseado em técnica digital - "Módulo de expansão de zonas"</p></td><td><p>Módulo 8 zonas POS</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Controle Remoto | Controle Remoto Smart Home |
+| Aparelho de reconhecimento de padrões de voz, para comunicação com assistente virtual inteligente em redes sem fio, com tela própria sensível ao toque. | Smart Display POS |
+| Aparelho controlador de operações de demanda industriais | LS6000 POS; LS8000 POS |
+| Totem auto-atendimento bancário | S10 POS; S10e POS; S10+ POS |
+| Aparelho emissor com receptor incorporado, digital com tecnologias de transmissão / recepção sem fio | Pulseira Schood POS |
+| Aparelho para interface entre dispositivos sensores e central de alarme, capaz de transmitir sinais para acionamento remoto de cargas, baseado em técnica digital - "Módulo de expansão de zonas" | Módulo 8 zonas POS |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

@@ -27,11 +27,17 @@ Considerando a deliberação do Plenário do CFMV na 324ª Sessão Plenária Ord
 
 I - 1ª Reformulação do CRMV-AL:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>966.508,00</p></td><td><p>Despesa Corrente</p></td><td><p>945.408,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>0,00</p></td><td><p>Despesa de Capital</p></td><td><p>21.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>966.508,00</p></td><td><p>TOTAL</p></td><td><p>966.508,00</p></td></tr></table>
+| Receita Corrente | 966.508,00 | Despesa Corrente | 945.408,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 21.100,00 |
+| TOTAL | 966.508,00 | TOTAL | 966.508,00 |
 
 II - 1ª Reformulação do CRMV-RN:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.408.561,53</p></td><td><p>Despesa Corrente</p></td><td><p>464.137,50</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>1.980.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>(74.800,00)</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.388.561,53</p></td><td><p>TOTAL</p></td><td><p>389.337,50</p></td></tr></table>
+| Receita Corrente | 1.408.561,53 | Despesa Corrente | 464.137,50 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.980.000,00 | Despesa de Capital | (74.800,00) |
+| TOTAL | 3.388.561,53 | TOTAL | 389.337,50 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

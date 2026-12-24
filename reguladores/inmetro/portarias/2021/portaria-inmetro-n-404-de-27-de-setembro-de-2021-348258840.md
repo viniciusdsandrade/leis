@@ -23,7 +23,12 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar público o chamamento de 04 (quatro) candidatos(as) classificados como "Recomendados Sem Prioridade" para substituição de propostas selecionadas no processo seletivo do Edital 1/2019, no âmbito do Subprograma Pronametro-CBA, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do candidato</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Nascimento Motta</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ginarajadaça Ferreira dos Santos Oliveira</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mayane Pereira de Souza</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-4A 100%</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orlando Amazonas da Rocha Loureiro Paes</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do candidato | Nível da Bolsa |
+| --- | --- |
+| Daniel Nascimento Motta | DCT-5A 100% |
+| Ginarajadaça Ferreira dos Santos Oliveira | DCT-3A 100% |
+| Mayane Pereira de Souza | DCT-4A 100% |
+| Orlando Amazonas da Rocha Loureiro Paes | DCT-5A 100% |
 
 **Art. 2º** O período de vigência das bolsas será de até 12 (doze) meses, a contar de 01/10/2021, com possibilidade de renovação mediante aprovação de relatório técnico-científico parcial de atividades a ser apresentado pelos(as) bolsistas, condicionada à disponibilidade orçamentária e financeira, bem como ao prazo de vigência do Termo de Execução Descentralizada nº 04/2019/Suframa/Inmetro.
 

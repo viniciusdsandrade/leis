@@ -71,4 +71,18 @@ Diretor de Regulação
 
 ## ANEXO I — Tabela de grupos de instituições para remessa de documentos ao Banco Central do Brasil
 
-<table><tr></tr><tr><td><p>Grupo</p></td><td><p>Instituições</p></td></tr><tr><td><p>Grupo 01</p></td><td><p>Bancos comerciais, bancos múltiplos com carteira comercial e caixas econômicas.</p></td></tr><tr><td><p>Grupo 02</p></td><td><p>Instituições responsáveis por conglomerados e instituições responsáveis por consolidados.</p></td></tr><tr><td><p>Grupo 03</p></td><td><p>Bancos múltiplos sem carteira comercial, bancos de câmbio, bancos de desenvolvimento, bancos de investimento e o Banco Nacional de Desenvolvimento Econômico e Social (BNDES).</p></td></tr><tr><td><p>Grupo 04</p></td><td><p>Sociedades de arrendamento mercantil, agências de fomento, sociedades de crédito, financiamento e investimento, associações de poupança e empréstimo, companhias hipotecárias e sociedades de crédito imobiliário.</p></td></tr><tr><td><p>Grupo 05</p></td><td><p>Cooperativas de crédito.</p></td></tr><tr><td><p>Grupo 06</p></td><td><p>Sociedades corretoras de câmbio, sociedades corretoras de títulos e valores mobiliários e sociedades distribuidoras de títulos e valores mobiliários.</p></td></tr><tr><td><p>Grupo 07</p></td><td><p>Sociedades de crédito ao microempreendedor e à empresa de pequeno porte, sociedades de crédito direto e sociedades de empréstimo entre pessoas.</p></td></tr><tr><td><p>Grupo 08</p></td><td><p>Administradoras de consórcio.</p></td></tr><tr><td><p>Grupo 09</p></td><td><p>Administradoras de consórcio sem fins lucrativos.</p></td></tr><tr><td><p>Grupo 10</p></td><td><p>Cooperativas centrais de crédito, confederações de centrais, bancos comerciais cooperativos e bancos múltiplos cooperativos responsáveis por balancetes combinados do respectivo sistema cooperativo.</p></td></tr><tr><td><p>Grupo 11</p></td><td><p>Instituições de pagamento.</p></td></tr><tr><td><p>Grupo 12</p></td><td><p>Instituições que compõem os grupos 1, 2, 3, 5 e 11, quando em regime de liquidação extrajudicial.</p></td></tr><tr><td><p>Grupo 13</p></td><td><p>Instituições que compõem os grupos 4, 6, 7, 8 e 9, quando em regime de liquidação extrajudicial.</p></td></tr></table>
+| Grupo | Instituições |
+| --- | --- |
+| Grupo 01 | Bancos comerciais, bancos múltiplos com carteira comercial e caixas econômicas. |
+| Grupo 02 | Instituições responsáveis por conglomerados e instituições responsáveis por consolidados. |
+| Grupo 03 | Bancos múltiplos sem carteira comercial, bancos de câmbio, bancos de desenvolvimento, bancos de investimento e o Banco Nacional de Desenvolvimento Econômico e Social (BNDES). |
+| Grupo 04 | Sociedades de arrendamento mercantil, agências de fomento, sociedades de crédito, financiamento e investimento, associações de poupança e empréstimo, companhias hipotecárias e sociedades de crédito imobiliário. |
+| Grupo 05 | Cooperativas de crédito. |
+| Grupo 06 | Sociedades corretoras de câmbio, sociedades corretoras de títulos e valores mobiliários e sociedades distribuidoras de títulos e valores mobiliários. |
+| Grupo 07 | Sociedades de crédito ao microempreendedor e à empresa de pequeno porte, sociedades de crédito direto e sociedades de empréstimo entre pessoas. |
+| Grupo 08 | Administradoras de consórcio. |
+| Grupo 09 | Administradoras de consórcio sem fins lucrativos. |
+| Grupo 10 | Cooperativas centrais de crédito, confederações de centrais, bancos comerciais cooperativos e bancos múltiplos cooperativos responsáveis por balancetes combinados do respectivo sistema cooperativo. |
+| Grupo 11 | Instituições de pagamento. |
+| Grupo 12 | Instituições que compõem os grupos 1, 2, 3, 5 e 11, quando em regime de liquidação extrajudicial. |
+| Grupo 13 | Instituições que compõem os grupos 4, 6, 7, 8 e 9, quando em regime de liquidação extrajudicial. |

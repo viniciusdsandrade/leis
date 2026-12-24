@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000010938/2018-04</p></td>      <td rowspan="1" colspan="1"><p>XXX.971.269-XX</p></td>      <td rowspan="1" colspan="1"><p>Lia Nuernberg</p></td>      <td rowspan="1" colspan="1"><p>4200967</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>LAGUNA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000010938/2018-04 | XXX.971.269-XX | Lia Nuernberg | 4200967 | RS | LAGUNA |

@@ -25,6 +25,8 @@ Publica o Credenciamento das Empresas Fabricantes-Convertedoras de Bobina de Pap
 
 **Nº 220 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>REAL INDÚSTRIA DE FORMULÁRIOS LTDA</p> </td> <td> <p>Rua Mossoró, Qd 56, LT 05 e 06 - Jardim Luz - Aparecida de Goiânia -GO.</p> <p>CEP: 74.915-170</p> </td> <td> <p>01.821.394/0001-01</p> </td> <td> <p>10.292.105-9</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| REAL INDÚSTRIA DE FORMULÁRIOS LTDA | Rua Mossoró, Qd 56, LT 05 e 06 - Jardim Luz - Aparecida de Goiânia -GO.<br>CEP: 74.915-170 | 01.821.394/0001-01 | 10.292.105-9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

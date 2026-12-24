@@ -25,6 +25,8 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 165 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>LAILA APARECIDA FERNANDES 07734628648</p> </td> <td> <p>17.426.722/0001-05</p> </td> <td> <p>Av. RIO BRANCO, 2001 - sala 1304 - Centro - Century XXI</p> <p>Juiz de fora/MG</p> <p>CEP: 36.013-020</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| LAILA APARECIDA FERNANDES 07734628648 | 17.426.722/0001-05 | Av. RIO BRANCO, 2001 - sala 1304 - Centro - Century XXI<br>Juiz de fora/MG<br>CEP: 36.013-020 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

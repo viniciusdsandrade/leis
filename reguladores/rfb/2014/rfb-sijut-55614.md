@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55614/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55614/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55614"
-sha256_texto: "eb23c746e667987f5d7465cbafa00ffc45ce83a65689aa068ca0f10cd99ffbec"
+sha256_texto: "daba0cc8560d07b96e47b9b18c89ecd85b448800d6b525b4ba1d1488eb8eca4b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TSA nº 3, de 28 de agosto de 2014
@@ -43,8 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas Físicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>218.174.723-72</p>  		</td>  	</tr>  </table>
+218.174.723-72
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>23.620.313/0001-48  			  			</p>  		</td>  	</tr>  </table>
+23.620.313/0001-48

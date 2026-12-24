@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72338/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72338/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72338"
-sha256_texto: "56072325dde51fe46e418cc7c759c63e967c8c7a7d4fd88d756e49f40ac899fd"
+sha256_texto: "671cdb0850d005accf9cfa940788031526ed36440ce9a09d5b36ecba484bae1c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 31, de 16 de março de 2016
@@ -27,7 +27,10 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 112
 
 “Art. 2~~º~~ O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Classificação  				Fiscal</p>  			</td>  			<td>  				<p>Tipo  				do Recipiente</p>  			</td>  			<td>  				<p>Capacidade  				do Recipiente</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Sangria  				com Vinho Branco</p>  			</td>  			<td>  				<p>Bonna</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>Retornável</p>  			</td>  			<td>  				<p>4.550  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Sangria  				com Vinho Tinto   				</p>  			</td>  			<td>  				<p>Bonna</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>Retornável</p>  			</td>  			<td>  				<p>4.550  				ml</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Sangria com Vinho Branco | Bonna | 2206.00.90 | Retornável | 4.550 ml |
+| Sangria com Vinho Tinto | Bonna | 2206.00.90 | Retornável | 4.550 ml |
 
 .”
 

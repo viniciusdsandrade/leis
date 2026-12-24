@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50203/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50203/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50203"
-sha256_texto: "9bb38ef40e1fe39a20e5ab16cc966b9cd73e0a6e5768622ade643915e091e22e"
+sha256_texto: "e169e32aa1a2400b15d424c68e922f32c4ed983e2afc7b9425b1b205a9cc45d6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 34, de 20 de fevereiro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso das atribuiçõ
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, com efeitos a partir de 13/04/2005 para o CNPJ 05.720.344/0001-99 e, com efeito a partir de 08/11/2006 para o cnpj 08.416.140/0001-57, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>FRANZ HAAS WAFFELMASCHINEN IND. AG </p>    </td>    <td>    <p>05.720.344/0001-99 </p>    </td>    <td>    <p>19985.720904/2013-70 </p>    </td>   </tr>   <tr>    <td>    <p>FRANZ HAAS VERMOGENS-UND BETEILIGUNGS AKTIENGESELLSCHAFT </p>    </td>    <td>    <p>08.416.140/0001-57 </p>    </td>    <td>    <p>19985.720904/2013-70 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FRANZ HAAS WAFFELMASCHINEN IND. AG | 05.720.344/0001-99 | 19985.720904/2013-70 |
+| FRANZ HAAS VERMOGENS-UND BETEILIGUNGS AKTIENGESELLSCHAFT | 08.416.140/0001-57 | 19985.720904/2013-70 |
 
 ARTHUR CEZAR ROCHA CAZELLA

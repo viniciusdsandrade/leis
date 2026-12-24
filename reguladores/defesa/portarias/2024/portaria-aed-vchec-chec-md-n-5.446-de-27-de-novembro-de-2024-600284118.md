@@ -581,28 +581,56 @@ ANEXOCRONOGRAMA DE ATIVIDADES DOS CURSOS PARA 2025 E FLUXO DE DOCUMENTOS
 
 CURSO DE ALTOS ESTUDOS DE POLÍTICA E ESTRATÉGIA (CAEPE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>27SET2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>29NOV2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>13DEZ2024</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPlAvE | 27SET2024 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 29NOV2024 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPlAvE | 13DEZ2024 |
 
 CURSO DE ESTADO-MAIOR CONJUNTO (CEMC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>24JAN2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>10FEV2025</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 24JAN2025 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPlAvE | 10FEV2025 |
 
 CURSO SUPERIOR DE SEGURANÇA E DEFESA CIBERNÉTICA (CSSDC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>04ABR2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>06JUN2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>23JUN2025</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPlAvE | 04ABR2025 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 06JUN2025 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPlAvE | 23JUN2025 |
 
 CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-RJ)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>17FEV2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>28FEV2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>18ABR2025</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPlAvE | 17FEV2025 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 28FEV2025 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPlAvE | 18ABR2025 |
 
 CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-SP)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>30MAI2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>27JUN2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>11JUL2025</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPlAvE | 30MAI2025 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 27JUN2025 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPlAvE | 11JUL2025 |
 
 CURSO AVANÇADO DE DEFESA PARA COMUNIDADE DOS PAÍSES DE LÍNGUA PORTUGUESA (CAD-CPLP)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>06JUN2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>18JUL2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPlAvE</p></td>      <td rowspan="1" colspan="1"><p>05AGO2025</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPlAvE | 06JUN2025 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 18JUL2025 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPlAvE | 05AGO2025 |
 
 FLUXO DE DOCUMENTOS DE RESPONSABILIDADE DA ESG E DA AC/MD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTOS</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEIS</p></td>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sugestões para os cursos/2026</p></td>      <td rowspan="1" colspan="1"><p>CHEC e MD</p></td>      <td rowspan="1" colspan="1"><p>18ABR2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proposta de Diretriz para 2026</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>31JUL2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedidos de Cooperação de Ensino/2026</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>31OUT2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendários e Currículos dos Cursos/2026</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>20NOV2025</p></td>     </tr>    </tbody>   </table>
+| DOCUMENTOS | RESPONSÁVEIS | PRAZOS |
+| --- | --- | --- |
+| Sugestões para os cursos/2026 | CHEC e MD | 18ABR2025 |
+| Proposta de Diretriz para 2026 | ESG | 31JUL2025 |
+| Pedidos de Cooperação de Ensino/2026 | ESG | 31OUT2025 |
+| Calendários e Currículos dos Cursos/2026 | ESG | 20NOV2025 |

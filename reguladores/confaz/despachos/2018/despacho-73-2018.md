@@ -27,16 +27,22 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Desbravador Software Ltda</p> <p>Rua Marechal José Bormann, 1001-E, Jardim Itália</p> <p>Chapecó/SC</p> <p>CEP: 89.302-121</p> </td> <td> <p>82.176.983/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2832018</p> <p>Nome: DESBRAVADOR GAS STATION</p> <p>Versão: DSL 1.5</p> <p>Código MD5:</p> <p> 884B6D179D4EB8240353B083CC614523 GASPDV</p> <p>Data do término da análise: 30/05/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Desbravador Software Ltda<br>Rua Marechal José Bormann, 1001-E, Jardim Itália<br>Chapecó/SC<br>CEP: 89.302-121 | 82.176.983/0001-86 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2832018<br>Nome: DESBRAVADOR GAS STATION<br>Versão: DSL 1.5<br>Código MD5:<br>884B6D179D4EB8240353B083CC614523 GASPDV<br>Data do término da análise: 30/05/2018 |
 
 b) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Trunci &amp; Trunci Ltda – EPP</p> <p>Rua Professor Brandão, 281, Alto da XV </p> <p>Curitiba/PR</p> <p>CEP: 80.045-135</p> </td> <td> <p>00.961.333/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082018</p> <p>Nome: Shop Control 9 Fiscal</p> <p>Versão: 9.1.22.0</p> <p>Código MD5: </p> <p>8031e2a633ad4d55ec7d7e4787a14305</p> <p>Data do término da análise: 25/05/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Trunci &amp; Trunci Ltda – EPP<br>Rua Professor Brandão, 281, Alto da XV<br>Curitiba/PR<br>CEP: 80.045-135 | 00.961.333/0001-87 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082018<br>Nome: Shop Control 9 Fiscal<br>Versão: 9.1.22.0<br>Código MD5:<br>8031e2a633ad4d55ec7d7e4787a14305<br>Data do término da análise: 25/05/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bematech S/A </p> <p>Av. Rui Barbosa, </p> <p>2529, Módulos 07 e 08, Ipê</p> <p>São José dos Pinhais/PR </p> <p>CEP: 83.055-320</p> </td> <td> <p>82.373.077/0001-71 </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0052018</p> <p>Nome: SmartECF </p> <p>Versão: 1.0.0.41 </p> <p>Código MD5:</p> <p> 5F74E2B7B49D3863C880A07292109B7A</p> <p>Data do término da análise: 21/05/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bematech S/A<br>Av. Rui Barbosa,<br>2529, Módulos 07 e 08, Ipê<br>São José dos Pinhais/PR<br>CEP: 83.055-320 | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0052018<br>Nome: SmartECF<br>Versão: 1.0.0.41<br>Código MD5:<br>5F74E2B7B49D3863C880A07292109B7A<br>Data do término da análise: 21/05/2018 |
 
 BRUNO PESSANHA NEGRIS

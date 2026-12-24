@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46374/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46374/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46374"
-sha256_texto: "87ba9ee80f3b300b1f62abff141608de7c0c3f28648e43419370db4f1a4f1cce"
+sha256_texto: "ffb6ad081dcf97b7c546bc1b31659582d5a4bc402ff1df30d5666f6e00f4a367"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 12, de 16 de setembro de 2013
@@ -27,7 +27,10 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 VIDALVO DADA COSTA - CNPJ: 07.020.166/0001-19
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE </p>    </td>    <td>    <p>CÓDIGO </p>    </td>    <td>    <p>ENQUADRAMENTO </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>(mililitros) </p>    </td>    <td>    <p>TIPI </p>    </td>    <td>    <p>(letra) </p>    </td>   </tr>   <tr>    <td>    <p>SIBAÚMA (recipiente não    retornável) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.03    </p>    </td>    <td>    <p>E </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE | CÓDIGO | ENQUADRAMENTO |
+| --- | --- | --- | --- |
+|  | (mililitros) | TIPI | (letra) |
+| SIBAÚMA (recipiente não retornável) | De 181ml até 375ml | 2208.40.03 | E |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -31,8 +31,51 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 ANXO I
 
-<table><tr><td><p>ÓRGÃO: 59000 - Conselho Nacional do Ministério Público</p></td></tr><tr><td><p>UNIDADE: 59101 - Conselho Nacional do Ministério Público</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>23.968</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.968</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 5664</p></td><td><p>Aposentadorias e Pensões Civis da União - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.968</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>23.968</p></td></tr><tr><td><p>2100</p></td><td><p>Aprimoramento do Ministério Público</p></td><td><p>2.769.843</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 301</p></td><td><p>2100 2004</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>112.494</p></td></tr><tr><td><p>03 301</p></td><td><p>2100 2004 5664</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>112.494</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>112.494</p></td></tr><tr><td><p>03 122</p></td><td><p>2100 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.563.030</p></td></tr><tr><td><p>03 122</p></td><td><p>2100 20TP 5664</p></td><td><p>Ativos Civis da União - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.563.030</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.563.030</p></td></tr><tr><td><p>03 331</p></td><td><p>2100 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>94.319</p></td></tr><tr><td><p>03 331</p></td><td><p>2100 212B 5664</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>94.319</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>94.319</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.657.349</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>136.462</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.793.811</p></td></tr></table>
+| ÓRGÃO: 59000 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 59101 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 23.968 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 23.968 |
+| 09 272 | 0089 0181 5664 | Aposentadorias e Pensões Civis da União - Em Brasília - DF |  |  |  |  |  |  | 23.968 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 23.968 |
+| 2100 | Aprimoramento do Ministério Público | 2.769.843 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 301 | 2100 2004 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 112.494 |
+| 03 301 | 2100 2004 5664 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Em Brasília - DF |  |  |  |  |  |  | 112.494 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 112.494 |
+| 03 122 | 2100 20TP | Ativos Civis da União |  |  |  |  |  |  | 2.563.030 |
+| 03 122 | 2100 20TP 5664 | Ativos Civis da União - Em Brasília - DF |  |  |  |  |  |  | 2.563.030 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 2.563.030 |
+| 03 331 | 2100 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 94.319 |
+| 03 331 | 2100 212B 5664 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Em Brasília - DF |  |  |  |  |  |  | 94.319 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 94.319 |
+| TOTAL - FISCAL | 2.657.349 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 136.462 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.793.811 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 59000 - Conselho Nacional do Ministério Público</p></td></tr><tr><td><p>UNIDADE: 59101 - Conselho Nacional do Ministério Público</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0999</p></td><td><p>Reserva de Contingência</p></td><td><p>1.080.745</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01</p></td><td><p>Reserva de Contingência Fiscal - Primária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.080.745</p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01 0001</p></td><td><p>Reserva de Contingência Fiscal - Primária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.080.745</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.080.745</p></td></tr><tr><td><p>2100</p></td><td><p>Aprimoramento do Ministério Público</p></td><td><p>1.713.066</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 032</p></td><td><p>2100 8010</p></td><td><p>Atuação Estratégica para Controle e Fortalecimento do Ministério Público</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.713.066</p></td></tr><tr><td><p>03 032</p></td><td><p>2100 8010 0001</p></td><td><p>Atuação Estratégica para Controle e Fortalecimento do Ministério Público - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.713.066</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>213.066</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.793.811</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.793.811</p></td></tr></table>
+| ÓRGÃO: 59000 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 59101 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0999 | Reserva de Contingência | 1.080.745 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 99 999 | 0999 0Z01 | Reserva de Contingência Fiscal - Primária |  |  |  |  |  |  | 1.080.745 |
+| 99 999 | 0999 0Z01 0001 | Reserva de Contingência Fiscal - Primária - Nacional |  |  |  |  |  |  | 1.080.745 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 1.080.745 |
+| 2100 | Aprimoramento do Ministério Público | 1.713.066 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 032 | 2100 8010 | Atuação Estratégica para Controle e Fortalecimento do Ministério Público |  |  |  |  |  |  | 1.713.066 |
+| 03 032 | 2100 8010 0001 | Atuação Estratégica para Controle e Fortalecimento do Ministério Público - Nacional |  |  |  |  |  |  | 1.713.066 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 213.066 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.500.000 |
+| TOTAL - FISCAL | 2.793.811 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.793.811 |  |  |  |  |  |  |  |  |

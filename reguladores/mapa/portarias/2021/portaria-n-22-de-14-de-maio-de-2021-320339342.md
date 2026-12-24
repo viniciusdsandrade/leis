@@ -41,4 +41,59 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA MAIO 2021
 
 (Safra 2019/2020)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Município</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Palmeira dos Índios</p></td>      <td rowspan="1" colspan="1"><p>2706307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Água Fria</p></td>      <td rowspan="1" colspan="1"><p>2900405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Anguera</p></td>      <td rowspan="1" colspan="1"><p>2901502</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Antônio Cardoso</p></td>      <td rowspan="1" colspan="1"><p>2901700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Antônio Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>2901809</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Baixa Grande</p></td>      <td rowspan="1" colspan="1"><p>2902609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Banzaê</p></td>      <td rowspan="1" colspan="1"><p>2902658</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Barrocas</p></td>      <td rowspan="1" colspan="1"><p>2903276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Biritinga</p></td>      <td rowspan="1" colspan="1"><p>2903607</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Brejões</p></td>      <td rowspan="1" colspan="1"><p>2904308</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Caém</p></td>      <td rowspan="1" colspan="1"><p>2905107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Caldeirão Grande</p></td>      <td rowspan="1" colspan="1"><p>2905503</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Candeal</p></td>      <td rowspan="1" colspan="1"><p>2906402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Cipó</p></td>      <td rowspan="1" colspan="1"><p>2907905</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Coração de Maria</p></td>      <td rowspan="1" colspan="1"><p>2908903</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Coronel João Sá</p></td>      <td rowspan="1" colspan="1"><p>2909208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Feira de Santana</p></td>      <td rowspan="1" colspan="1"><p>2910800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Filadélfia</p></td>      <td rowspan="1" colspan="1"><p>2910859</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Glória</p></td>      <td rowspan="1" colspan="1"><p>2911402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ichu</p></td>      <td rowspan="1" colspan="1"><p>2913309</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ipecaetá</p></td>      <td rowspan="1" colspan="1"><p>2913804</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ipirá</p></td>      <td rowspan="1" colspan="1"><p>2914000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Irará</p></td>      <td rowspan="1" colspan="1"><p>2914505</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itatim</p></td>      <td rowspan="1" colspan="1"><p>2916856</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itiúba</p></td>      <td rowspan="1" colspan="1"><p>2917003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Jacobina</p></td>      <td rowspan="1" colspan="1"><p>2917508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Lamarão</p></td>      <td rowspan="1" colspan="1"><p>2919108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Miguel Calmon</p></td>      <td rowspan="1" colspan="1"><p>2921203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Milagres</p></td>      <td rowspan="1" colspan="1"><p>2921302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Monte Santo</p></td>      <td rowspan="1" colspan="1"><p>2921500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Nordestina</p></td>      <td rowspan="1" colspan="1"><p>2922656</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Nova Itarana</p></td>      <td rowspan="1" colspan="1"><p>2922805</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Nova Soure</p></td>      <td rowspan="1" colspan="1"><p>2922904</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Olindina</p></td>      <td rowspan="1" colspan="1"><p>2923100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Paulo Afonso</p></td>      <td rowspan="1" colspan="1"><p>2924009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pedro Alexandre</p></td>      <td rowspan="1" colspan="1"><p>2924207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pindobaçu</p></td>      <td rowspan="1" colspan="1"><p>2924603</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pintadas</p></td>      <td rowspan="1" colspan="1"><p>2924652</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ponto Novo</p></td>      <td rowspan="1" colspan="1"><p>2925253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Queimadas</p></td>      <td rowspan="1" colspan="1"><p>2925808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Rafael Jambeiro</p></td>      <td rowspan="1" colspan="1"><p>2925956</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ribeira do Amparo</p></td>      <td rowspan="1" colspan="1"><p>2926509</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Ribeira do Pombal</p></td>      <td rowspan="1" colspan="1"><p>2926608</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Santanópolis</p></td>      <td rowspan="1" colspan="1"><p>2928307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Santo Estêvão</p></td>      <td rowspan="1" colspan="1"><p>2928802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Saúde</p></td>      <td rowspan="1" colspan="1"><p>2929800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Senhor do Bonfim</p></td>      <td rowspan="1" colspan="1"><p>2930105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Serra Preta</p></td>      <td rowspan="1" colspan="1"><p>2930402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Serrinha</p></td>      <td rowspan="1" colspan="1"><p>2930501</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Serrolândia</p></td>      <td rowspan="1" colspan="1"><p>2930600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Tanquinho</p></td>      <td rowspan="1" colspan="1"><p>2931103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Tapiramutá</p></td>      <td rowspan="1" colspan="1"><p>2931301</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Teofilândia</p></td>      <td rowspan="1" colspan="1"><p>2931509</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Várzea do Poço</p></td>      <td rowspan="1" colspan="1"><p>2933109</p></td>     </tr>    </tbody>   </table>
+| **UF** | **Município** | **IBGE** |
+| --- | --- | --- |
+| AL | Palmeira dos Índios | 2706307 |
+| BA | Água Fria | 2900405 |
+| BA | Anguera | 2901502 |
+| BA | Antônio Cardoso | 2901700 |
+| BA | Antônio Gonçalves | 2901809 |
+| BA | Baixa Grande | 2902609 |
+| BA | Banzaê | 2902658 |
+| BA | Barrocas | 2903276 |
+| BA | Biritinga | 2903607 |
+| BA | Brejões | 2904308 |
+| BA | Caém | 2905107 |
+| BA | Caldeirão Grande | 2905503 |
+| BA | Candeal | 2906402 |
+| BA | Cipó | 2907905 |
+| BA | Coração de Maria | 2908903 |
+| BA | Coronel João Sá | 2909208 |
+| BA | Feira de Santana | 2910800 |
+| BA | Filadélfia | 2910859 |
+| BA | Glória | 2911402 |
+| BA | Ichu | 2913309 |
+| BA | Ipecaetá | 2913804 |
+| BA | Ipirá | 2914000 |
+| BA | Irará | 2914505 |
+| BA | Itatim | 2916856 |
+| BA | Itiúba | 2917003 |
+| BA | Jacobina | 2917508 |
+| BA | Lamarão | 2919108 |
+| BA | Miguel Calmon | 2921203 |
+| BA | Milagres | 2921302 |
+| BA | Monte Santo | 2921500 |
+| BA | Nordestina | 2922656 |
+| BA | Nova Itarana | 2922805 |
+| BA | Nova Soure | 2922904 |
+| BA | Olindina | 2923100 |
+| BA | Paulo Afonso | 2924009 |
+| BA | Pedro Alexandre | 2924207 |
+| BA | Pindobaçu | 2924603 |
+| BA | Pintadas | 2924652 |
+| BA | Ponto Novo | 2925253 |
+| BA | Queimadas | 2925808 |
+| BA | Rafael Jambeiro | 2925956 |
+| BA | Ribeira do Amparo | 2926509 |
+| BA | Ribeira do Pombal | 2926608 |
+| BA | Santanópolis | 2928307 |
+| BA | Santo Estêvão | 2928802 |
+| BA | Saúde | 2929800 |
+| BA | Senhor do Bonfim | 2930105 |
+| BA | Serra Preta | 2930402 |
+| BA | Serrinha | 2930501 |
+| BA | Serrolândia | 2930600 |
+| BA | Tanquinho | 2931103 |
+| BA | Tapiramutá | 2931301 |
+| BA | Teofilândia | 2931509 |
+| BA | Várzea do Poço | 2933109 |

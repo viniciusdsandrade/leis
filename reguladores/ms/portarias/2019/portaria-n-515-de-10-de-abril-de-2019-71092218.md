@@ -29,11 +29,17 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 44.056</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2232030</p></td><td><p>Fundação de Saúde Pública São Camilo de Esteio - Esteio/RS</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td><p></p></td><td><p>03</p></td></tr></table>
+| Proposta SAIPS: 44.056 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2232030 | Fundação de Saúde Pública São Camilo de Esteio - Esteio/RS |  |
+| Leito: 28.02 UCINCo |  | 03 |
 
 **Art.2º** Fica habilitado, o número de leitos da Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 44.053</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2232030</p></td><td><p>Fundação de Saúde Pública São Camilo de Esteio - Esteio/RS</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.03 UCINCa</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS: 44.053 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2232030 | Fundação de Saúde Pública São Camilo de Esteio - Esteio/RS |  |
+| Leito: 28.03 UCINCa |  | 02 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -51,4 +57,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>RS</p></td><td><p>ESTEIO</p></td><td><p>FUNDAÇÃO DE SAÚDE PÚBLICA SÃO CAMILO DE ESTEIO</p></td><td><p>2232030</p></td><td><p>44056 (UCINCo)</p></td><td><p>Municipal</p></td><td><p>3</p></td><td><p>R$ 157.680,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>44053 (UCINCa)</p></td><td></td><td><p>2</p></td><td><p>R$ 98.550,00</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p><strong>5</strong></p></td><td><p><strong>R$ 256.230,00</strong></p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | ESTEIO | FUNDAÇÃO DE SAÚDE PÚBLICA SÃO CAMILO DE ESTEIO | 2232030 | 44056 (UCINCo) | Municipal | 3 | R$ 157.680,00 |
+|  |  |  |  | 44053 (UCINCa) |  | 2 | R$ 98.550,00 |
+| TOTAL IMPACTO FINANCEIRO | **5** | **R$ 256.230,00** |  |  |  |  |  |

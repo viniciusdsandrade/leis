@@ -185,24 +185,126 @@ Cláusula quinta Este convênio entra em vigor na data de sua publicação no Di
 
 Nova redação dada ao Anexo Único pelo Conv. ICMS 104/15, efeitos a partir de 08.10.15.
 
-<table><tbody><tr><td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UNIDADES FEDERADAS</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Santa Catarina</p> </td> <td> <p>01/10/2013</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td colspan="3"> <p>Revogado o item 4 pelo Conv. ICMS 225/21, efeitos a partir de 01.01.22.</p> </td> </tr><tr><td colspan="3"><strong>Redação anterior dada ao item 4 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 31.12.21</strong></td> </tr><tr><td> <p>4</p> </td> <td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td colspan="3"> <p>Revogado o item 7 pelo Conv. ICMS 89/20, efeitos a partir de 01.10.20.</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 7 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 30.09.20.</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td colspan="3"> <p>Revogado o item 8 pelo Conv. ICMS 79/17, efeitos a partir de 20.07.17.</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 8 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 19.07.17.</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Rondônia</p> </td> <td> <p>01/03/2014</p> </td> </tr><tr><td colspan="3"> <p>Revogado o item 9 pelo Conv. ICMS 71/18, efeitos a partir de 01.11.18.</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 9 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 31.10.18.</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Pernambuco</p> </td> <td> <p>01/01/2016</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Paraná</p> </td> <td> <p>01/08/2015</p> </td> </tr><tr><td colspan="3"> <p>Revogado o item 11 pelo Conv. ICMS 185/17, efeitos a partir de 28.11.17.</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 11 pelo Conv. ICMS 79/17, efeitos de 01.08.17 a 27.11.17.</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Amazonas</p> </td> <td> <p>01/08/2017</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 12 pelo Conv. ICMS 182/17, efeitos a partir de 28.11.17.</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rio de Janeiro</p> </td> <td> <p>01/01/2018</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 12 pelo Conv. ICMS 153/17, efeitos de 26.10.17 a 27.11.17.</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rio de Janeiro</p> </td> <td> <p>01/12/2017</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 12 pelo Conv. ICMS 98/17, efeitos de 11.09.17 a 25.10.17.</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rio de Janeiro</p> </td> <td> <p>01/11/2017</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 12 pelo Conv. ICMS 79/17, efeitos de 01.10.17 a 10.09.17.</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rio de Janeiro</p> </td> <td> <p>01/10/2017</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>ITEM</td><td>UNIDADES FEDERADAS</td><td>DATA</td></tr>
+<tr><td>1</td><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>2</td><td>Santa Catarina</td><td>01/10/2013</td></tr>
+<tr><td>3</td><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td colspan="3">Revogado o item 4 pelo Conv. ICMS 225/21, efeitos a partir de 01.01.22.</td></tr>
+<tr><td colspan="3"><strong>Redação anterior dada ao item 4 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 31.12.21</strong></td></tr>
+<tr><td>4</td><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>5</td><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>6</td><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td colspan="3">Revogado o item 7 pelo Conv. ICMS 89/20, efeitos a partir de 01.10.20.</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 7 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 30.09.20.</td></tr>
+<tr><td>7</td><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td colspan="3">Revogado o item 8 pelo Conv. ICMS 79/17, efeitos a partir de 20.07.17.</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 8 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 19.07.17.</td></tr>
+<tr><td>8</td><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td colspan="3">Revogado o item 9 pelo Conv. ICMS 71/18, efeitos a partir de 01.11.18.</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 9 pelo Conv. ICMS 104/15, efeitos de 08.10.15 a 31.10.18.</td></tr>
+<tr><td>9</td><td>Pernambuco</td><td>01/01/2016</td></tr>
+<tr><td>10</td><td>Paraná</td><td>01/08/2015</td></tr>
+<tr><td colspan="3">Revogado o item 11 pelo Conv. ICMS 185/17, efeitos a partir de 28.11.17.</td></tr>
+<tr><td colspan="3">Acrescido o item 11 pelo Conv. ICMS 79/17, efeitos de 01.08.17 a 27.11.17.</td></tr>
+<tr><td>11</td><td>Amazonas</td><td>01/08/2017</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 12 pelo Conv. ICMS 182/17, efeitos a partir de 28.11.17.</td></tr>
+<tr><td>12</td><td>Rio de Janeiro</td><td>01/01/2018</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 12 pelo Conv. ICMS 153/17, efeitos de 26.10.17 a 27.11.17.</td></tr>
+<tr><td>12</td><td>Rio de Janeiro</td><td>01/12/2017</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 12 pelo Conv. ICMS 98/17, efeitos de 11.09.17 a 25.10.17.</td></tr>
+<tr><td>12</td><td>Rio de Janeiro</td><td>01/11/2017</td></tr>
+<tr><td colspan="3">Acrescido o item 12 pelo Conv. ICMS 79/17, efeitos de 01.10.17 a 10.09.17.</td></tr>
+<tr><td>12</td><td>Rio de Janeiro</td><td>01/10/2017</td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Conv. ICMS 46/15, efeitos de 05.06.15 a 07.10.15.
 
-<table><tbody><tr><td colspan="2"> <p>ANEXO ÚNICO</p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>Rondônia</p> </td> <td> <p>01/03/2014</p> </td> </tr><tr><td> <p>Paraná</p> </td> <td> <p>01/08/2015</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td> <p>01/01/2016</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td>DATA</td></tr>
+<tr><td>Minas Gerais</td><td>01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td>01/01/2012</td></tr>
+<tr><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td>Paraná</td><td>01/08/2015</td></tr>
+<tr><td>Pernambuco</td><td>01/01/2016</td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Conv. ICMS 40/15, efeitos de 22.05.15 a 04.06.15.
 
-<table><tbody><tr><td colspan="2"> <p>ANEXO ÚNICO</p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>Rondônia</p> </td> <td> <p>01/03/2014</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td> <p>01/09/2014</p> </td> </tr><tr><td> <p>Paraná</p> </td> <td> <p>01/08/2015</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td>DATA</td></tr>
+<tr><td>Minas Gerais</td><td>01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td>01/01/2012</td></tr>
+<tr><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td>Pernambuco</td><td>01/09/2014</td></tr>
+<tr><td>Paraná</td><td>01/08/2015</td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Conv. ICMS 61/14, efeitos de 01.07.14 a 19.05.15.
 
-<table><tbody><tr><td colspan="2"> <p>ANEXO ÚNICO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td colspan="2"> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td colspan="2"> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td colspan="2"> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td colspan="2"> <p>01/01/2013</p> </td> </tr><tr><td> <p>Rondônia</p> </td> <td colspan="2"> <p>01/03/2014</p> </td> </tr><tr><td colspan="3"> <p>Alterado o prazo de PE para 01.01.16, pelo Conv. ICMS 34/15.</p> <p>Alterado o prazo de PE para 01.07.15, pelo Conv. ICMS 105/14.</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td colspan="2"> <p>01/09/2014</p> </td> </tr><tr><td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td><td></td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td colspan="2">DATA</td></tr>
+<tr><td>Minas Gerais</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Sergipe</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>São Paulo</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Bahia</td><td colspan="2">01/09/2012</td></tr>
+<tr><td>Goiás</td><td colspan="2">01/09/2012</td></tr>
+<tr><td>Maranhão</td><td colspan="2">01/01/2013</td></tr>
+<tr><td>Rondônia</td><td colspan="2">01/03/2014</td></tr>
+<tr><td colspan="3">Alterado o prazo de PE para 01.01.16, pelo Conv. ICMS 34/15.<br>Alterado o prazo de PE para 01.07.15, pelo Conv. ICMS 105/14.</td></tr>
+<tr><td>Pernambuco</td><td colspan="2">01/09/2014</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Conv. ICMS 185/13, efeitos de 12.12.13 até 30.06.14.
 
-<table><tbody><tr><td colspan="2"> <p>ANEXO ÚNICO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td colspan="2"> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td colspan="2"> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td colspan="2"> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td colspan="2"> <p>01/01/2013</p> </td> </tr><tr><td> <p>Rondônia</p> </td> <td colspan="2"> <p>01/03/2014</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td colspan="2"> <p>01/07/2014</p> </td> </tr><tr><td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td><td></td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td colspan="2">DATA</td></tr>
+<tr><td>Minas Gerais</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Sergipe</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>São Paulo</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Bahia</td><td colspan="2">01/09/2012</td></tr>
+<tr><td>Goiás</td><td colspan="2">01/09/2012</td></tr>
+<tr><td>Maranhão</td><td colspan="2">01/01/2013</td></tr>
+<tr><td>Rondônia</td><td colspan="2">01/03/2014</td></tr>
+<tr><td>Pernambuco</td><td colspan="2">01/07/2014</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Acrescido o Anexo Único pelo Conv. ICMS 143/13, efeitos de 01.12.13 a 11.12.13.
 
-<table><tbody><tr><td colspan="2"> <p>ANEXO ÚNICO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td colspan="2"> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td colspan="2"> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td colspan="2"> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td colspan="2"> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td colspan="2"> <p>01/01/2013</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td colspan="2"> <p>01/01/2014</p> </td> </tr><tr><td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td><td></td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td colspan="2">DATA</td></tr>
+<tr><td>Minas Gerais</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Sergipe</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>São Paulo</td><td colspan="2">01/01/2012</td></tr>
+<tr><td>Bahia</td><td colspan="2">01/09/2012</td></tr>
+<tr><td>Goiás</td><td colspan="2">01/09/2012</td></tr>
+<tr><td>Maranhão</td><td colspan="2">01/01/2013</td></tr>
+<tr><td>Pernambuco</td><td colspan="2">01/01/2014</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>

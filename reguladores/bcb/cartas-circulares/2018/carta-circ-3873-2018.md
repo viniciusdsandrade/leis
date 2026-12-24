@@ -60,7 +60,26 @@ Anexo 1 ........................................................................
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Sociedades Corretoras de Câmbio</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Bancos de Desenvolvimento</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Bancos de Investimento</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Bancos de Câmbio</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Banco Nacional de Desenvolvimento Econômico e Social</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Conglomerados Prudenciais</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Sociedades de Arrendamento Mercantil</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Sociedades Corretoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Sociedades Distribuidoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Associação de Poupança e Empréstimo</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Cooperativas Centrais de Crédito</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Cooperativas de Crédito</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Companhias Hipotecárias</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Sociedades de Crédito, Financiamento e Investimento</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Sociedades de Crédito Imobiliário</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 	</tbody> </table>
+| Segmentos | Subsegmentos |
+| --- | --- |
+| Bancos Comerciais | Todas as instituições |
+| Sociedades Corretoras de Câmbio | (\*) |
+| Bancos de Desenvolvimento | Todas as instituições |
+| Bancos de Investimento | Todas as instituições |
+| Bancos Múltiplos | Todas as instituições |
+| Bancos de Câmbio | Todas as instituições |
+| Banco Nacional de Desenvolvimento Econômico e Social | Instituição única |
+| Caixa Econômica Federal | Instituição única |
+| Conglomerados Prudenciais | (\*) |
+| Sociedades de Arrendamento Mercantil | (\*) |
+| Sociedades Corretoras de Títulos e Valores Mobiliários | (\*) |
+| Sociedades Distribuidoras de Títulos e Valores Mobiliários | (\*) |
+| Associação de Poupança e Empréstimo | (\*) |
+| Cooperativas Centrais de Crédito | (\*) |
+| Cooperativas de Crédito | (\*) |
+| Companhias Hipotecárias | (\*) |
+| Sociedades de Crédito, Financiamento e Investimento | (\*) |
+| Sociedades de Crédito Imobiliário | (\*) |
 
 (\*) Todas as instituições, exceto as optantes pela utilização de metodologia simplificadas para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PR&lt;sub>S5&lt;/sub>) de que trata a Resolução nº 4.606, de 19 de outubro de 2017.” (NR)
 

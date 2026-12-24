@@ -27,6 +27,9 @@ EPSON - Identificação eletrônica de arquivos do eECFc.
 
 **Nº 176 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , em conformidade com o disposto no inciso I doart. 3º do Ato COTEPE/ICMS nº10/09 , de 19 de março de 2009, divulga a identificação eletrônica por meiodo código MD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) edemais arquivos auxiliares necessários ao funcionamento do programa eECFc comos equipamentos ECF da marca EPSON, fabricados pela Epson do Brasil Indústria eComércio Ltda, CNPJ nº 52.106.911/0001-00, ficando cancelado o Despacho nº 164/09 :
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      EpsonInterface.dll     </p>    </td>    <td>     <p>      16/05/2011     </p>    </td>    <td>     <p>      27BDA547A00E1A4146CCAFE960B4D190     </p>    </td>   </tr><tr><td>     <p>      Epson_eEcf.dll     </p>    </td>    <td>     <p>      16/05/2011     </p>    </td>    <td>     <p>      60FBEED4913AD5BDD2571C69F88EFBC4     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| EpsonInterface.dll | 16/05/2011 | 27BDA547A00E1A4146CCAFE960B4D190 |
+| Epson\_eEcf.dll | 16/05/2011 | 60FBEED4913AD5BDD2571C69F88EFBC4 |
 
 MANUEL DOSANJOS MA RQUES TEIXEIRA

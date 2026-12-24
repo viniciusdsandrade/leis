@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>CONCEICAO DO COITE</p></td><td><p>HOSPITAL PORTUGUES UNIDADE REGIONAL DE C DO COITE</p></td><td><p>2598183</p></td><td><p>ESTADUAL</p></td><td><p>608.018,50</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 290000 | CONCEICAO DO COITE | HOSPITAL PORTUGUES UNIDADE REGIONAL DE C DO COITE | 2598183 | ESTADUAL | 608.018,50 |

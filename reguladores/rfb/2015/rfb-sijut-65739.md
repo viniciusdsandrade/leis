@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65739/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65739/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65739"
-sha256_texto: "dc37fa12534c400ee5c6e0637aef739880462928ce416d93e14415a5d179fc70"
+sha256_texto: "16582e72f572593950155b7534649942284e8b68a2c026b710c0a0be3fdd618e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 16, de 30 de junho de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE PARANAGU
 
 **Art. 1º** A inclusão no Registro de Ajudantes de Despachante Aduaneiro das seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>070.244.389-16</p>  		</td>  		<td>  			<p>ANILSON  			MENDES COLAÇO</p>  		</td>  		<td>  			<p>10907.720724/2015-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>061.239.509-08</p>  		</td>  		<td>  			<p>THANAANE  			FORNAZARI SANTOS</p>  		</td>  		<td>  			<p>10907.720706/2015-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>089.420.779-27</p>  		</td>  		<td>  			<p>VANESSA  			TEODORO</p>  		</td>  		<td>  			<p>10907.720725/2015-52</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 070.244.389-16 | ANILSON MENDES COLAÇO | 10907.720724/2015-16 |
+| 061.239.509-08 | THANAANE FORNAZARI SANTOS | 10907.720706/2015-26 |
+| 089.420.779-27 | VANESSA TEODORO | 10907.720725/2015-52 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro supramencionados deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

@@ -65,11 +65,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -97,10 +106,259 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Açu</p></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Água Nova</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Alexandria</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Almino Afonso</p></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Antônio Martins</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Apodi</p></td><td><p>1 a 2</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Arês</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Baía Formosa</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Baraúna</p></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Bom Jesus</p></td><td><p>4 a 13</p></td><td><p>4 a 14</p></td></tr><tr><td><p>Brejinho</p></td><td><p>9 a 11</p></td><td><p>5 a 13</p></td></tr><tr><td><p>Campo Grande</p></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Canguaretama</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Caraúbas</p></td><td></td><td><p>1 a 5</p></td></tr><tr><td><p>Ceará-Mirim</p></td><td><p>4 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Coronel João Pessoa</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Doutor Severiano</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Encanto</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>8 a 12</p></td><td><p>4 a 13</p></td></tr><tr><td><p>Extremoz</p></td><td><p>4 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Felipe Guerra</p></td><td></td><td><p>1 a 5</p></td></tr><tr><td><p>Francisco Dantas</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Frutuoso Gomes</p></td><td><p>1 a 2</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Goianinha</p></td><td><p>3 a 13</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Governador Dix-Sept Rosado</p></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Ielmo Marinho</p></td><td></td><td><p>4 a 12</p></td></tr><tr><td><p>Itaú</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Jandaíra</p></td><td><p>3 a 11</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Janduís</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>João Dias</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>José da Penha</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Jundiá</p></td><td><p>9 a 11</p></td><td><p>5 a 13</p></td></tr><tr><td><p>Lagoa de Pedras</p></td><td><p>9 a 10</p></td><td><p>8 a 12</p></td></tr><tr><td><p>Lucrécia</p></td><td><p>1 a 2</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Luís Gomes</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Macaíba</p></td><td><p>4 a 13</p></td><td><p>4 a 14</p></td></tr><tr><td><p>Major Sales</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Marcelino Vieira</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Martins</p></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Maxaranguape</p></td><td><p>3 a 13</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Messias Targino</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Montanhas</p></td><td><p>10 a 11</p></td><td><p>8 a 12</p></td></tr><tr><td><p>Monte Alegre</p></td><td><p>9 a 12</p></td><td><p>4 a 13</p></td></tr><tr><td><p>Mossoró</p></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Nísia Floresta</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Nova Cruz</p></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Olho-d'Água do Borges</p></td><td><p>1 a 2</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Paraná</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Parazinho</p></td><td><p>3 a 11</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Parnamirim</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Passagem</p></td><td><p>9 a 10</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Patu</p></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Pau dos Ferros</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Pedro Velho</p></td><td><p>8 a 12</p></td><td><p>4 a 14</p></td></tr><tr><td><p>Pilões</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Portalegre</p></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Pureza</p></td><td><p>3 a 12</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Rafael Fernandes</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Rafael Godeiro</p></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Riacho da Cruz</p></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Riacho de Santana</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Rio do Fogo</p></td><td><p>3 a 13</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Rodolfo Fernandes</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Santo Antônio</p></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>São Francisco do Oeste</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São Gonçalo do Amarante</p></td><td><p>4 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>São José de Mipibu</p></td><td><p>4 a 13</p></td><td><p>3 a 14</p></td></tr><tr><td><p>São Miguel</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Senador Georgino Avelino</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Serrinha dos Pintos</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Severiano Melo</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Taboleiro Grande</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Taipu</p></td><td></td><td><p>4 a 12</p></td></tr><tr><td><p>Tenente Ananias</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Tibau do Sul</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Touros</p></td><td><p>3 a 11</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Triunfo Potiguar</p></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Umarizal</p></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Várzea</p></td><td><p>9 a 10</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Venha-Ver</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Vera Cruz</p></td><td><p>8 a 11</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Viçosa</p></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Vila Flor</p></td><td><p>3 a 14</p></td><td><p>3 a 14</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |
+| --- | --- | --- |
+|  | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Açu |  | 2 a 3 |
+| Água Nova | 1 a 2 | 1 a 4 |
+| Alexandria |  | 1 a 4 |
+| Almino Afonso | 1 a 3 | 1 a 5 |
+| Antônio Martins | 1 a 2 | 1 a 4 |
+| Apodi | 1 a 2 | 1 a 5 |
+| Arês | 3 a 14 | 3 a 14 |
+| Baía Formosa | 3 a 14 | 3 a 14 |
+| Baraúna |  | 2 a 3 |
+| Bom Jesus | 4 a 13 | 4 a 14 |
+| Brejinho | 9 a 11 | 5 a 13 |
+| Campo Grande |  | 2 a 3 |
+| Canguaretama | 3 a 14 | 3 a 14 |
+| Caraúbas |  | 1 a 5 |
+| Ceará-Mirim | 4 a 14 | 3 a 14 |
+| Coronel João Pessoa | 1 a 2 | 1 a 4 |
+| Doutor Severiano |  | 1 a 4 |
+| Encanto |  | 1 a 4 |
+| Espírito Santo | 8 a 12 | 4 a 13 |
+| Extremoz | 4 a 14 | 3 a 14 |
+| Felipe Guerra |  | 1 a 5 |
+| Francisco Dantas | 1 a 2 | 1 a 4 |
+| Frutuoso Gomes | 1 a 2 | 1 a 5 |
+| Goianinha | 3 a 13 | 3 a 14 |
+| Governador Dix-Sept Rosado |  | 2 a 3 |
+| Ielmo Marinho |  | 4 a 12 |
+| Itaú | 1 a 2 | 1 a 4 |
+| Jandaíra | 3 a 11 | 3 a 14 |
+| Janduís |  | 1 a 4 |
+| João Dias | 1 a 2 | 1 a 4 |
+| José da Penha |  | 1 a 4 |
+| Jundiá | 9 a 11 | 5 a 13 |
+| Lagoa de Pedras | 9 a 10 | 8 a 12 |
+| Lucrécia | 1 a 2 | 1 a 5 |
+| Luís Gomes |  | 1 a 4 |
+| Macaíba | 4 a 13 | 4 a 14 |
+| Major Sales |  | 1 a 4 |
+| Marcelino Vieira |  | 1 a 4 |
+| Martins | 1 a 4 | 1 a 5 |
+| Maxaranguape | 3 a 13 | 3 a 14 |
+| Messias Targino | 1 a 2 | 1 a 4 |
+| Montanhas | 10 a 11 | 8 a 12 |
+| Monte Alegre | 9 a 12 | 4 a 13 |
+| Mossoró |  | 2 a 3 |
+| Nísia Floresta | 3 a 14 | 3 a 14 |
+| Nova Cruz |  | 9 a 11 |
+| Olho-d'Água do Borges | 1 a 2 | 1 a 5 |
+| Paraná |  | 1 a 4 |
+| Parazinho | 3 a 11 | 3 a 14 |
+| Parnamirim | 3 a 14 | 3 a 14 |
+| Passagem | 9 a 10 | 5 a 12 |
+| Patu | 1 a 3 | 1 a 5 |
+| Pau dos Ferros | 1 a 2 | 1 a 4 |
+| Pedro Velho | 8 a 12 | 4 a 14 |
+| Pilões |  | 1 a 4 |
+| Portalegre | 1 a 4 | 1 a 5 |
+| Pureza | 3 a 12 | 3 a 14 |
+| Rafael Fernandes | 1 a 2 | 1 a 4 |
+| Rafael Godeiro | 1 a 3 | 1 a 5 |
+| Riacho da Cruz | 1 a 3 | 1 a 5 |
+| Riacho de Santana | 1 a 2 | 1 a 4 |
+| Rio do Fogo | 3 a 13 | 3 a 14 |
+| Rodolfo Fernandes | 1 a 2 | 1 a 4 |
+| Santo Antônio |  | 9 a 11 |
+| São Francisco do Oeste | 1 a 2 | 1 a 4 |
+| São Gonçalo do Amarante | 4 a 14 | 3 a 14 |
+| São José de Mipibu | 4 a 13 | 3 a 14 |
+| São Miguel |  | 1 a 4 |
+| Senador Georgino Avelino | 3 a 14 | 3 a 14 |
+| Serrinha dos Pintos | 1 a 2 | 1 a 4 |
+| Severiano Melo | 1 a 2 | 1 a 4 |
+| Taboleiro Grande | 1 a 3 | 1 a 4 |
+| Taipu |  | 4 a 12 |
+| Tenente Ananias |  | 1 a 4 |
+| Tibau do Sul | 3 a 14 | 3 a 14 |
+| Touros | 3 a 11 | 3 a 14 |
+| Triunfo Potiguar |  | 2 a 3 |
+| Umarizal | 1 a 3 | 1 a 5 |
+| Várzea | 9 a 10 | 5 a 12 |
+| Venha-Ver | 1 a 2 | 1 a 4 |
+| Vera Cruz | 8 a 11 | 4 a 12 |
+| Viçosa | 1 a 4 | 1 a 5 |
+| Vila Flor | 3 a 14 | 3 a 14 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO</p><p>GRUPO II</p></td></tr><tr><td></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Açu</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Água Nova</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Alexandria</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Almino Afonso</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Antônio Martins</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Apodi</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Arês</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Baía Formosa</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Baraúna</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Bom Jesus</p></td><td><p>3 a 12</p></td><td><p>3 a 13</p></td></tr><tr><td><p>Brejinho</p></td><td><p>8 a 10</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Campo Grande</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Canguaretama</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Caraúbas</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Ceará-Mirim</p></td><td><p>3 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Coronel João Pessoa</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Doutor Severiano</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Encanto</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>7 a 10</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Extremoz</p></td><td><p>3 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Felipe Guerra</p></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Francisco Dantas</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Frutuoso Gomes</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Goianinha</p></td><td><p>3 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Governador Dix-Sept Rosado</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Ielmo Marinho</p></td><td></td><td><p>4 a 11</p></td></tr><tr><td><p>Itaú</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Jandaíra</p></td><td><p>3 a 10</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Janduís</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>João Dias</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>José da Penha</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Jundiá</p></td><td><p>8 a 10</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Lagoa de Pedras</p></td><td><p>7 a 8</p></td><td><p>7 a 11</p></td></tr><tr><td><p>Lucrécia</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Luís Gomes</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Macaíba</p></td><td><p>3 a 12</p></td><td><p>3 a 13</p></td></tr><tr><td><p>Major Sales</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Marcelino Vieira</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Martins</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Maxaranguape</p></td><td><p>3 a 13</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Messias Targino</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Montanhas</p></td><td><p>8 a 9</p></td><td><p>8 a 11</p></td></tr><tr><td><p>Monte Alegre</p></td><td><p>7 a 10</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Mossoró</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Nísia Floresta</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Nova Cruz</p></td><td></td><td><p>9 a 10</p></td></tr><tr><td><p>Olho-d'Água do Borges</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Paraná</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Parazinho</p></td><td><p>3 a 10</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Parnamirim</p></td><td><p>3 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Passagem</p></td><td><p>8 a 9</p></td><td><p>4 a 11</p></td></tr><tr><td><p>Patu</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Pau dos Ferros</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pedro Velho</p></td><td><p>7 a 10</p></td><td><p>4 a 13</p></td></tr><tr><td><p>Pilões</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Portalegre</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Pureza</p></td><td><p>3 a 12</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Rafael Fernandes</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Rafael Godeiro</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Riacho da Cruz</p></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Riacho de Santana</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Rio do Fogo</p></td><td><p>3 a 12</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Rodolfo Fernandes</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santo Antônio</p></td><td></td><td><p>8 a 10</p></td></tr><tr><td><p>São Francisco do Oeste</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São Gonçalo do Amarante</p></td><td><p>3 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>São José de Mipibu</p></td><td><p>3 a 12</p></td><td><p>3 a 14</p></td></tr><tr><td><p>São Miguel</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Senador Georgino Avelino</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Serrinha dos Pintos</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Severiano Melo</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Taboleiro Grande</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Taipu</p></td><td></td><td><p>3 a 11</p></td></tr><tr><td><p>Tenente Ananias</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Tibau do Sul</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Touros</p></td><td><p>3 a 10</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Triunfo Potiguar</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Umarizal</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Várzea</p></td><td><p>8 a 9</p></td><td><p>4 a 11</p></td></tr><tr><td><p>Venha-Ver</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Vera Cruz</p></td><td><p>7 a 10</p></td><td><p>4 a 11</p></td></tr><tr><td><p>Viçosa</p></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Vila Flor</p></td><td><p>2 a 13</p></td><td><p>2 a 14</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO<br>GRUPO II |  |
+| --- | --- | --- |
+|  | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Açu |  | 1 a 2 |
+| Água Nova | 1 a 2 | 1 a 3 |
+| Alexandria |  | 1 a 3 |
+| Almino Afonso | 1 a 2 | 1 a 4 |
+| Antônio Martins | 1 a 2 | 1 a 3 |
+| Apodi | 1 a 2 | 1 a 4 |
+| Arês | 2 a 13 | 2 a 14 |
+| Baía Formosa | 2 a 13 | 2 a 14 |
+| Baraúna |  | 1 a 3 |
+| Bom Jesus | 3 a 12 | 3 a 13 |
+| Brejinho | 8 a 10 | 4 a 12 |
+| Campo Grande |  | 1 a 2 |
+| Canguaretama | 2 a 13 | 2 a 14 |
+| Caraúbas |  | 1 a 4 |
+| Ceará-Mirim | 3 a 13 | 2 a 14 |
+| Coronel João Pessoa | 1 a 2 | 1 a 3 |
+| Doutor Severiano |  | 1 a 3 |
+| Encanto | 1 a 2 | 1 a 3 |
+| Espírito Santo | 7 a 10 | 4 a 12 |
+| Extremoz | 3 a 13 | 2 a 14 |
+| Felipe Guerra |  | 1 a 4 |
+| Francisco Dantas | 1 a 2 | 1 a 3 |
+| Frutuoso Gomes | 1 a 3 | 1 a 4 |
+| Goianinha | 3 a 12 | 2 a 14 |
+| Governador Dix-Sept Rosado |  | 1 a 3 |
+| Ielmo Marinho |  | 4 a 11 |
+| Itaú | 1 a 2 | 1 a 3 |
+| Jandaíra | 3 a 10 | 2 a 13 |
+| Janduís |  | 1 a 3 |
+| João Dias | 1 a 2 | 1 a 3 |
+| José da Penha |  | 1 a 3 |
+| Jundiá | 8 a 10 | 4 a 12 |
+| Lagoa de Pedras | 7 a 8 | 7 a 11 |
+| Lucrécia | 1 a 3 | 1 a 4 |
+| Luís Gomes |  | 1 a 3 |
+| Macaíba | 3 a 12 | 3 a 13 |
+| Major Sales |  | 1 a 3 |
+| Marcelino Vieira |  | 1 a 3 |
+| Martins | 1 a 3 | 1 a 4 |
+| Maxaranguape | 3 a 13 | 2 a 13 |
+| Messias Targino | 1 a 2 | 1 a 3 |
+| Montanhas | 8 a 9 | 8 a 11 |
+| Monte Alegre | 7 a 10 | 4 a 12 |
+| Mossoró |  | 1 a 2 |
+| Nísia Floresta | 2 a 13 | 2 a 14 |
+| Nova Cruz |  | 9 a 10 |
+| Olho-d'Água do Borges | 1 a 2 | 1 a 4 |
+| Paraná |  | 1 a 3 |
+| Parazinho | 3 a 10 | 2 a 13 |
+| Parnamirim | 3 a 13 | 2 a 14 |
+| Passagem | 8 a 9 | 4 a 11 |
+| Patu | 1 a 2 | 1 a 4 |
+| Pau dos Ferros | 1 a 2 | 1 a 3 |
+| Pedro Velho | 7 a 10 | 4 a 13 |
+| Pilões |  | 1 a 3 |
+| Portalegre | 1 a 3 | 1 a 4 |
+| Pureza | 3 a 12 | 2 a 13 |
+| Rafael Fernandes | 1 a 2 | 1 a 3 |
+| Rafael Godeiro | 1 a 3 | 1 a 4 |
+| Riacho da Cruz | 1 a 2 | 1 a 4 |
+| Riacho de Santana | 1 a 2 | 1 a 3 |
+| Rio do Fogo | 3 a 12 | 2 a 13 |
+| Rodolfo Fernandes | 1 a 2 | 1 a 3 |
+| Santo Antônio |  | 8 a 10 |
+| São Francisco do Oeste | 1 a 2 | 1 a 3 |
+| São Gonçalo do Amarante | 3 a 13 | 2 a 14 |
+| São José de Mipibu | 3 a 12 | 3 a 14 |
+| São Miguel |  | 1 a 3 |
+| Senador Georgino Avelino | 2 a 13 | 2 a 14 |
+| Serrinha dos Pintos | 1 a 2 | 1 a 3 |
+| Severiano Melo | 1 a 2 | 1 a 3 |
+| Taboleiro Grande | 1 a 2 | 1 a 3 |
+| Taipu |  | 3 a 11 |
+| Tenente Ananias |  | 1 a 3 |
+| Tibau do Sul | 2 a 13 | 2 a 14 |
+| Touros | 3 a 10 | 2 a 13 |
+| Triunfo Potiguar |  | 1 a 2 |
+| Umarizal | 1 a 3 | 1 a 4 |
+| Várzea | 8 a 9 | 4 a 11 |
+| Venha-Ver |  | 1 a 3 |
+| Vera Cruz | 7 a 10 | 4 a 11 |
+| Viçosa | 1 a 3 | 1 a 4 |
+| Vila Flor | 2 a 13 | 2 a 14 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO</p><p>GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Água Nova</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Alexandria</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Almino Afonso</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Antônio Martins</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Apodi</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Arês</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Baía Formosa</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Bom Jesus</p></td><td><p>3 a 11</p></td><td><p>2 a 12</p></td></tr><tr><td><p>Brejinho</p></td><td><p>7 a 10</p></td><td><p>6 a 11</p></td></tr><tr><td><p>Canguaretama</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Caraúbas</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Ceará-Mirim</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Coronel João Pessoa</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Doutor Severiano</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Encanto</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>7 a 10</p></td><td><p>3 a 11</p></td></tr><tr><td><p>Extremoz</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Felipe Guerra</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Francisco Dantas</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Frutuoso Gomes</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Goianinha</p></td><td><p>2 a 11</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Ielmo Marinho</p></td><td></td><td><p>3 a 10</p></td></tr><tr><td><p>Itaú</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Jandaíra</p></td><td><p>2 a 10</p></td><td><p>1 a 12</p></td></tr><tr><td><p>Janduís</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>João Dias</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>José da Penha</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Jundiá</p></td><td><p>7 a 10</p></td><td><p>3 a 11</p></td></tr><tr><td><p>Lagoa de Pedras</p></td><td></td><td><p>7 a 10</p></td></tr><tr><td><p>Lucrécia</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Luís Gomes</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Macaíba</p></td><td><p>3 a 11</p></td><td><p>2 a 12</p></td></tr><tr><td><p>Major Sales</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Marcelino Vieira</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Martins</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Maxaranguape</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Messias Targino</p></td><td></td><td><p>1 a 2</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO<br>GRUPO III |  |
+| --- | --- | --- |
+|  | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Água Nova |  | 1 a 3 |
+| Alexandria |  | 1 a 2 |
+| Almino Afonso | 1 a 2 | 1 a 3 |
+| Antônio Martins |  | 1 a 2 |
+| Apodi |  | 1 a 3 |
+| Arês | 2 a 12 | 1 a 13 |
+| Baía Formosa | 2 a 12 | 1 a 13 |
+| Bom Jesus | 3 a 11 | 2 a 12 |
+| Brejinho | 7 a 10 | 6 a 11 |
+| Canguaretama | 2 a 12 | 1 a 13 |
+| Caraúbas |  | 1 a 2 |
+| Ceará-Mirim | 2 a 12 | 1 a 13 |
+| Coronel João Pessoa |  | 1 a 3 |
+| Doutor Severiano |  | 1 a 3 |
+| Encanto |  | 1 a 3 |
+| Espírito Santo | 7 a 10 | 3 a 11 |
+| Extremoz | 2 a 12 | 1 a 13 |
+| Felipe Guerra |  | 1 a 2 |
+| Francisco Dantas | 1 a 2 | 1 a 3 |
+| Frutuoso Gomes | 1 a 2 | 1 a 3 |
+| Goianinha | 2 a 11 | 2 a 13 |
+| Ielmo Marinho |  | 3 a 10 |
+| Itaú |  | 1 a 3 |
+| Jandaíra | 2 a 10 | 1 a 12 |
+| Janduís |  | 1 a 2 |
+| João Dias |  | 1 a 2 |
+| José da Penha |  | 1 a 3 |
+| Jundiá | 7 a 10 | 3 a 11 |
+| Lagoa de Pedras |  | 7 a 10 |
+| Lucrécia | 1 a 2 | 1 a 3 |
+| Luís Gomes |  | 1 a 3 |
+| Macaíba | 3 a 11 | 2 a 12 |
+| Major Sales |  | 1 a 3 |
+| Marcelino Vieira |  | 1 a 2 |
+| Martins | 1 a 2 | 1 a 3 |
+| Maxaranguape | 2 a 12 | 1 a 13 |
+| Messias Targino |  | 1 a 2 |
 
-<table><tr></tr><tr><td><p>Montanhas</p></td><td></td><td><p>7 a 10</p></td></tr><tr><td><p>Monte Alegre</p></td><td><p>7 a 10</p></td><td><p>3 a 11</p></td></tr><tr><td><p>Nísia Floresta</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Olho-d'Água do Borges</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Paraná</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Parazinho</p></td><td><p>2 a 10</p></td><td><p>1 a 12</p></td></tr><tr><td><p>Parnamirim</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Passagem</p></td><td><p>7 a 8</p></td><td><p>4 a 11</p></td></tr><tr><td><p>Patu</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Pau dos Ferros</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Pedro Velho</p></td><td><p>6 a 10</p></td><td><p>3 a 11</p></td></tr><tr><td><p>Pilões</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Portalegre</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pureza</p></td><td><p>2 a 4 + 7 a 11</p></td><td><p>1 a 12</p></td></tr><tr><td><p>Rafael Fernandes</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Rafael Godeiro</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Riacho da Cruz</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Riacho de Santana</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Rio do Fogo</p></td><td><p>2 a 11</p></td><td><p>1 a 12</p></td></tr><tr><td><p>Rodolfo Fernandes</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Santo Antônio</p></td><td></td><td><p>7 a 8</p></td></tr><tr><td><p>São Francisco do Oeste</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São Gonçalo do Amarante</p></td><td><p>2 a 12</p></td><td><p>2 a 13</p></td></tr><tr><td><p>São José de Mipibu</p></td><td><p>3 a 11</p></td><td><p>2 a 13</p></td></tr><tr><td><p>São Miguel</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Senador Georgino Avelino</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Serrinha dos Pintos</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Severiano Melo</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Taboleiro Grande</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Taipu</p></td><td></td><td><p>3 a 4 + 8 a 10</p></td></tr><tr><td><p>Tenente Ananias</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Tibau do Sul</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Touros</p></td><td><p>2 a 10</p></td><td><p>1 a 12</p></td></tr><tr><td><p>Triunfo Potiguar</p></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Umarizal</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Várzea</p></td><td></td><td><p>4 a 10</p></td></tr><tr><td><p>Venha-Ver</p></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Vera Cruz</p></td><td><p>7 a 10</p></td><td><p>3 a 11</p></td></tr><tr><td><p>Viçosa</p></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Vila Flor</p></td><td><p>2 a 12</p></td><td><p>1 a 13</p></td></tr></table>
+| Montanhas |  | 7 a 10 |
+| --- | --- | --- |
+| Monte Alegre | 7 a 10 | 3 a 11 |
+| Nísia Floresta | 2 a 12 | 1 a 13 |
+| Olho-d'Água do Borges | 1 a 2 | 1 a 3 |
+| Paraná |  | 1 a 3 |
+| Parazinho | 2 a 10 | 1 a 12 |
+| Parnamirim | 2 a 12 | 1 a 13 |
+| Passagem | 7 a 8 | 4 a 11 |
+| Patu |  | 1 a 3 |
+| Pau dos Ferros |  | 1 a 3 |
+| Pedro Velho | 6 a 10 | 3 a 11 |
+| Pilões |  | 1 a 2 |
+| Portalegre | 1 a 2 | 1 a 3 |
+| Pureza | 2 a 4 + 7 a 11 | 1 a 12 |
+| Rafael Fernandes |  | 1 a 3 |
+| Rafael Godeiro | 1 a 2 | 1 a 3 |
+| Riacho da Cruz | 1 a 2 | 1 a 3 |
+| Riacho de Santana |  | 1 a 3 |
+| Rio do Fogo | 2 a 11 | 1 a 12 |
+| Rodolfo Fernandes |  | 1 a 3 |
+| Santo Antônio |  | 7 a 8 |
+| São Francisco do Oeste |  | 1 a 3 |
+| São Gonçalo do Amarante | 2 a 12 | 2 a 13 |
+| São José de Mipibu | 3 a 11 | 2 a 13 |
+| São Miguel |  | 1 a 3 |
+| Senador Georgino Avelino | 2 a 12 | 1 a 13 |
+| Serrinha dos Pintos | 1 a 2 | 1 a 3 |
+| Severiano Melo |  | 1 a 3 |
+| Taboleiro Grande | 1 a 2 | 1 a 3 |
+| Taipu |  | 3 a 4 + 8 a 10 |
+| Tenente Ananias |  | 1 a 2 |
+| Tibau do Sul | 2 a 12 | 1 a 13 |
+| Touros | 2 a 10 | 1 a 12 |
+| Triunfo Potiguar |  | 1 a 2 |
+| Umarizal | 1 a 2 | 1 a 3 |
+| Várzea |  | 4 a 10 |
+| Venha-Ver |  | 1 a 3 |
+| Vera Cruz | 7 a 10 | 3 a 11 |
+| Viçosa | 1 a 2 | 1 a 3 |
+| Vila Flor | 2 a 12 | 1 a 13 |

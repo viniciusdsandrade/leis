@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68355/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68355/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68355"
-sha256_texto: "590ec5347cf24546632dab8d5f39d9de4b65f422e750a2fbfa2a39a14445ef16"
+sha256_texto: "5829e4177d4dc070ddfdad34a9bae9fb0d6e14ea2ccec997f26dfd7399f674c0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 189, de 6 de outubro de 2015
@@ -37,4 +37,15 @@ LUIZ WESCHENFELDER
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  		<td>  			<p>MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.144.347/0001-69</p>  		</td>  		<td>  			<p>DEL  			TCHODO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00475-1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.582.471/0001-06</p>  		</td>  		<td>  			<p>SIMONETTO</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00474-3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.582.471/0001-06</p>  		</td>  		<td>  			<p>SIMONETTO</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00474-3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.455.809/0001-97</p>  		</td>  		<td>  			<p>MEZZACASA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00476-0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.455.809/0001-97</p>  		</td>  		<td>  			<p>MEZZACASA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00476-0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.962.344/0001-95</p>  		</td>  		<td>  			<p>QUINTA  			DO CARVALHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00464-6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.962.344/0001-95</p>  		</td>  		<td>  			<p>QUINTA  			DO CARVALHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00464-6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.188.094/0001-20</p>  		</td>  		<td>  			<p>VINO  			DELLANNO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00473-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.188.094/0001-20</p>  		</td>  		<td>  			<p>DELLANNO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.30.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00473-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>98.670.003/0001-37</p>  		</td>  		<td>  			<p>NOÉ</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00459-0</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 04.144.347/0001-69 | DEL TCHODO | De 671ml até 1000ml | 2204.21.00 | F | 10.1.06.00-2015-00475-1 |
+| 04.582.471/0001-06 | SIMONETTO | Acima de 1000ml | 2204.21.00 | I | 10.1.06.00-2015-00474-3 |
+| 04.582.471/0001-06 | SIMONETTO | Acima de 1000ml | 2204.21.00 | I | 10.1.06.00-2015-00474-3 |
+| 12.455.809/0001-97 | MEZZACASA | De 671ml até 1000ml | 2204.21.00 | F | 10.1.06.00-2015-00476-0 |
+| 12.455.809/0001-97 | MEZZACASA | De 671ml até 1000ml | 2204.21.00 | F | 10.1.06.00-2015-00476-0 |
+| 89.962.344/0001-95 | QUINTA DO CARVALHO | De 671ml até 1000ml | 2204.21.00 | F | 10.1.06.00-2015-00464-6 |
+| 89.962.344/0001-95 | QUINTA DO CARVALHO | De 671ml até 1000ml | 2204.21.00 | F | 10.1.06.00-2015-00464-6 |
+| 91.188.094/0001-20 | VINO DELLANNO | De 671ml até 1000ml | 2204.21.00 | E | 10.1.06.00-2015-00473-5 |
+| 91.188.094/0001-20 | DELLANNO | De 671ml até 1000ml | 2204.30.00 | F | 10.1.06.00-2015-00473-5 |
+| 98.670.003/0001-37 | NOÉ | Acima de 2000ml | 2204.29.00 | D | 10.1.06.00-2015-00459-0 |

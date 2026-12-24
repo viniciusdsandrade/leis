@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53975/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53975/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53975"
-sha256_texto: "3e002f04bb845db562929de82a2d58c4c2ba1378577cc059fa9bbaf82757d3ea"
+sha256_texto: "42aa233be728b3c11cfda75ff81364e37e4cea164e7b3ebf7d363aaa11d6429e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 174, de 2 de julho de 2014
@@ -29,7 +29,13 @@ PROCESSO(DOSSIÊ): 10010.002073/0614-53
 
 FORNECEDORES INDICADOS:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRADESCO  			SAÚDE S.A</p>  		</td>  		<td>  			<p>92.693.118/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRADESCO  			AUTO/RE COMPANHIA DE SEGUROS</p>  		</td>  		<td>  			<p>92.682.038/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRADESCO  			VIDA E PREVIDÊNCIA S.A.</p>  		</td>  		<td>  			<p>51.990.695/0001-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ODONTOPREV  			S.A.</p>  		</td>  		<td>  			<p>58.119.199/0001-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EUROP  			ASSISTANCE SERVIÇOS DE ASSISTÊNCIA S.A.</p>  		</td>  		<td>  			<p>01.020.029/0001-06</p>  		</td>  	</tr>  </table>
+| NOME | CNPJ |
+| --- | --- |
+| BRADESCO SAÚDE S.A | 92.693.118/0001-60 |
+| BRADESCO AUTO/RE COMPANHIA DE SEGUROS | 92.682.038/0001-00 |
+| BRADESCO VIDA E PREVIDÊNCIA S.A. | 51.990.695/0001-37 |
+| ODONTOPREV S.A. | 58.119.199/0001-51 |
+| EUROP ASSISTANCE SERVIÇOS DE ASSISTÊNCIA S.A. | 01.020.029/0001-06 |
 
 DATA INÍCIO VIGÊNCIA: 27/06/2014
 

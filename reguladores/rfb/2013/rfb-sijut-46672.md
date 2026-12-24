@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46672/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46672/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46672"
-sha256_texto: "de0ab46b30bcf10e452d343a1ebbfde58159d71570b6326b95c0f65483642ef0"
+sha256_texto: "da47c94e492ae9869de2e53d6b4a7a955030986e70b9559f94de692b4d17bf25"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 53, de 3 de outubro de 2013
@@ -35,4 +35,15 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>07.553.010/0001-01</p>    </td>    <td>    <p>CACHAÇA OPÇÃO    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO OURO (BALSAMO) (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO OURO (IMBURANA) (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO PRATA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO OURO (IMBURANA) (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO OURO (BALSAMO) (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO PRATA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO OURO (IMBURANA) (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO OURO (BALSAMO) (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>09.661.169/0001-67</p>    </td>    <td>    <p>NASCENTE DO VELHO    CHICO PRATA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 07.553.010/0001-01 | CACHAÇA OPÇÃO (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (BALSAMO) (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (IMBURANA) (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO PRATA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (IMBURANA) (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | M |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (BALSAMO) (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | M |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO PRATA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | L |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (IMBURANA) (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | H |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO OURO (BALSAMO) (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | H |
+| 09.661.169/0001-67 | NASCENTE DO VELHO CHICO PRATA (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | H |

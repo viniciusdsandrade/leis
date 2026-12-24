@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56189/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56189/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56189"
-sha256_texto: "9024282faa97d01ec3cc7bdd72c5bf52da221a68d18f005a830fbe21c57c1afd"
+sha256_texto: "b76fd0efa8d652533e55e46f4ae054f8790dd6d27fb5d50ce6a4ec6cc916cc42"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 229, de 5 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Empresa:</p>  			</td>  			<td>  				<p>CNPJ  				nº:</p>  			</td>  			<td>  				<p>Processo:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FABI  				COMÉRCIO DE GRÃOS LTDA.</p>  			</td>  			<td>  				<p>07.738.465/0001-93</p>  			</td>  			<td>  				<p>19515.720630/2014-36</p>  			</td>  		</tr>  	</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FABI COMÉRCIO DE GRÃOS LTDA. | 07.738.465/0001-93 | 19515.720630/2014-36 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 28, de 27 de junho de 2014, publicado no DOU nº 128, de 08 de julho de 2014, pág. 90, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

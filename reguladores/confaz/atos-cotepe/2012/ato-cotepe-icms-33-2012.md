@@ -27,11 +27,13 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 No Estado de Alagoas:
 
-<table><tr><td>      <p>       CARISMA COMERCIAL LTDA.      </p>      <p>       CNPJ: 00.411.210/0006-87      </p>      <p>       I.E.: 24220494-5      </p>      <p>       AV HUMBERTO MENDES, 796, SALA 38, EDIFÍCIO    EMPRESARIAL WALL STREET      </p>      <p>       POÇO                                                      CEP: 57020-580      </p>      <p>       MACEIÓ                                                   ( AL )      </p>     </td>     <td>      <p>       IMPORTAÇÃO E COMÉRCIO DE AERONAVES E SIMULADORES,    SUAS PARTES, PEÇAS, ACESSÓRIOS, COMPONENTES, SISTEMAS DE RADIO-NAVEGAÇÃO E/OU    COMUNICAÇÃO, INSTRUMENTOS, EQUIPAMENTOS, MOTORES, PNEUS, DISPOSITIVOS,    PUBLICAÇÕES TÉCNICAS. EQUIPAMENTOS DE APOIO NO SOLO, SUAS PARTES , PEÇAS,    ACESSÓRIOS E COMPONENTES DE USO AERONÁUTICO.      </p>      <p>       PA 1511C/CDI/2011      </p>      <p>               </p><p></p>           </td>    </tr></table>
+| CARISMA COMERCIAL LTDA.<br>CNPJ: 00.411.210/0006-87<br>I.E.: 24220494-5<br>AV HUMBERTO MENDES, 796, SALA 38, EDIFÍCIO EMPRESARIAL WALL STREET<br>POÇO CEP: 57020-580<br>MACEIÓ ( AL ) | IMPORTAÇÃO E COMÉRCIO DE AERONAVES E SIMULADORES, SUAS PARTES, PEÇAS, ACESSÓRIOS, COMPONENTES, SISTEMAS DE RADIO-NAVEGAÇÃO E/OU COMUNICAÇÃO, INSTRUMENTOS, EQUIPAMENTOS, MOTORES, PNEUS, DISPOSITIVOS, PUBLICAÇÕES TÉCNICAS. EQUIPAMENTOS DE APOIO NO SOLO, SUAS PARTES , PEÇAS, ACESSÓRIOS E COMPONENTES DE USO AERONÁUTICO.<br>PA 1511C/CDI/2011 |
+| --- | --- |
 
 No Estado de Goiás:
 
-<table><tr><td>      <p>       AVIÕES WEB IMPORTADORA E EXPORTADORA LTDA      </p>      <p>       CNPJ: 11.490.727/0001-10      </p>      <p>       I.E: 10.461.957-0      </p>      <p>       AV. BELO HORIZONTE, QUADRA 04 -LOTE 07 e 08      </p>      <p>       SETOR INDUSTRIAL AEROPORTO, CEP: 75104-230      </p>      <p>       ANÁPOLIS                                    (GO)      </p>     </td>     <td>      <p>       IMPORTAÇÃO E COMÉRCIO DE AERONAVES, PARTES E PEÇAS DE    TREM DE POUSO, HÉLICES E MOTOR PARA USO AERONÁUTICO.      </p>      <p>       P.A. 1366/CDI/2010      </p>      <p>               </p><p></p>           </td>    </tr></table>
+| AVIÕES WEB IMPORTADORA E EXPORTADORA LTDA<br>CNPJ: 11.490.727/0001-10<br>I.E: 10.461.957-0<br>AV. BELO HORIZONTE, QUADRA 04 -LOTE 07 e 08<br>SETOR INDUSTRIAL AEROPORTO, CEP: 75104-230<br>ANÁPOLIS (GO) | IMPORTAÇÃO E COMÉRCIO DE AERONAVES, PARTES E PEÇAS DE TREM DE POUSO, HÉLICES E MOTOR PARA USO AERONÁUTICO.<br>P.A. 1366/CDI/2010 |
+| --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

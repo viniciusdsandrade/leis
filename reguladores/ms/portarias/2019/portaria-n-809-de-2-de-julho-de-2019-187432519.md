@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 19 AL 01</p></td></tr><tr><td><p>II - Denominação: Hospital Universitário Professor Alberto Antunes</p></td></tr><tr><td><p>III - CNPJ: 24.464.109/2000-29</p></td></tr><tr><td><p>IV - CNES: 2006197</p></td></tr><tr><td><p>V - Endereço: Avenida Lourival Melo Mota, s/n°, Bairro: Tabuleiro dos Martins, Maceió/AL, CEP: 57.072-970.</p></td></tr></table>
+I - Nº do SNT 3 51 19 AL 01
+
+II - Denominação: Hospital Universitário Professor Alberto Antunes
+
+III - CNPJ: 24.464.109/2000-29
+
+IV - CNES: 2006197
+
+V - Endereço: Avenida Lourival Melo Mota, s/n°, Bairro: Tabuleiro dos Martins, Maceió/AL, CEP: 57.072-970.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Ocular Humano dos estabelecimentos de saúde a seguir identificados:
 
@@ -45,11 +53,27 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 06 MS 02</p></td></tr><tr><td><p>II - Denominação: Associação Beneficente de Campo Grande</p></td></tr><tr><td><p>III - CNPJ: 03.276.524/0001-06</p></td></tr><tr><td><p>IV - CNES: 0009717</p></td></tr><tr><td><p>V - Endereço: Rua Eduardo Santos Pereira, n° 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.</p></td></tr></table>
+I - Nº do SNT 3 51 06 MS 02
+
+II - Denominação: Associação Beneficente de Campo Grande
+
+III - CNPJ: 03.276.524/0001-06
+
+IV - CNES: 0009717
+
+V - Endereço: Rua Eduardo Santos Pereira, n° 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 06 PR 03</p></td></tr><tr><td><p>II - Denominação: Hospital de Olhos de Cascavel</p></td></tr><tr><td><p>III - CNPJ: 81.270.209/0001-77</p></td></tr><tr><td><p>IV - CNES: 2738090</p></td></tr><tr><td><p>V - Endereço: Rua Minas Gerais, n° 1.986, Bairro: Centro, Cascavel/PR, CEP: 85.812-030.</p></td></tr></table>
+I - Nº do SNT 3 51 06 PR 03
+
+II - Denominação: Hospital de Olhos de Cascavel
+
+III - CNPJ: 81.270.209/0001-77
+
+IV - CNES: 2738090
+
+V - Endereço: Rua Minas Gerais, n° 1.986, Bairro: Centro, Cascavel/PR, CEP: 85.812-030.
 
 **Art. 3º** A autorização e a renovação de autorização concedida por meio desta Portaria terão validade de quatro anos a contar desta publicação.
 

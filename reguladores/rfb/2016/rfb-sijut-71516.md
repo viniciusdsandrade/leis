@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71516/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71516/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71516"
-sha256_texto: "6f3b1ffbcc8d9815f2cd59a070e92a5c26df64f928946c5de965aea796544443"
+sha256_texto: "a3235a995d8397dcee67f963836e680840fefb43f4e6d4f9b97fd26224a7cea5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 9, de 10 de fevereiro de 2016
@@ -27,7 +27,27 @@ Art. 1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			GERAÇÃO BIOMASSA SANTA CÂNDIDA II S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.759.176/0001-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.227.58262/70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME Nº 388, de 18 de dezembro de  			2014, publicada no DOU de 22 de dezembro de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> NOME  			DO PROJETO: UTE Santa Cândida II Central Geradora  			Termelétrica denominada UTE Santa Cândida II,  			compreendendo:  I – Uma unidade Geradora de 25.000 kW e Uma  			Unidade Geradora de 30.000   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>kW,  			totalizando 55.000 kW de capacidade instalada; e  II –  			Sistema de Transmissão de Interesse Restrito constituído  			de uma Subestação Elevadora de 13,8/138 kv  			compartilhada com   UTE Santa Cândida I, junto às  			Usinas e uma Linha de Transmissão, em 138 kv,</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>também  			de uso compartilhado., com aproximadamente trinta quilômetros  			de extensão, em Circuito Duplo, interligando a Subestação  			Elevadora ao Barramento de 138 kv da Subestação  			Gavião Peixoto, de propriedade da Companhia Paulista de  			Força e Luz – CPFl.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ATO  			AUTORIZATIVO: Portaria MME nº 391, de 1º de agosto de  			2014 e pelo despacho SCG/ANEEL nº 4701 de 04 de dezembro de  			2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> RESOLUÇÃO  			AUTORIZATIVA : Res. Aneel nº 5.462, de 22 de setembro de  			2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 15/09/2014 a 19/03/2016  			conforme anexo da Portaria SPDE/MME 388/2014, sendo que na  			Portaria 391/2014 a previsão para entrada em operação  			seria até 01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: GERAÇÃO BIOMASSA SANTA CÂNDIDA II S/A
+
+CNPJ: 14.759.176/0001-36
+
+CEI: 51.227.58262/70
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 388, de 18 de dezembro de 2014, publicada no DOU de 22 de dezembro de 2014.
+
+NOME DO PROJETO: UTE Santa Cândida II Central Geradora Termelétrica denominada UTE Santa Cândida II, compreendendo: I – Uma unidade Geradora de 25.000 kW e Uma Unidade Geradora de 30.000
+
+kW, totalizando 55.000 kW de capacidade instalada; e II – Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Elevadora de 13,8/138 kv compartilhada com UTE Santa Cândida I, junto às Usinas e uma Linha de Transmissão, em 138 kv,
+
+também de uso compartilhado., com aproximadamente trinta quilômetros de extensão, em Circuito Duplo, interligando a Subestação Elevadora ao Barramento de 138 kv da Subestação Gavião Peixoto, de propriedade da Companhia Paulista de Força e Luz – CPFl.
+
+ATO AUTORIZATIVO: Portaria MME nº 391, de 1º de agosto de 2014 e pelo despacho SCG/ANEEL nº 4701 de 04 de dezembro de 2014.
+
+RESOLUÇÃO AUTORIZATIVA : Res. Aneel nº 5.462, de 22 de setembro de 2015.
+
+PRAZO ESTIMADO DE EXECUÇÃO: 15/09/2014 a 19/03/2016 conforme anexo da Portaria SPDE/MME 388/2014, sendo que na Portaria 391/2014 a previsão para entrada em operação seria até 01/06/2016
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

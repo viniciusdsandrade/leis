@@ -25,13 +25,18 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "LI - Resolução CAMEX nº 46, de 03 de julho de 2018, publicada no D.O.U. de 04 de julho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA</p><p>DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7601.10.00</p></td><td><p>- Alumínio não ligado</p></td><td><p>0%</p></td><td><p>282.500 toneladas</p></td><td><p>04/07/2018 a 03/07/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA<br>DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7601.10.00 | - Alumínio não ligado | 0% | 282.500 toneladas | 04/07/2018 a 03/07/2019 |
+|  | Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar |  |  |  |
 
 ................................................................................" (NR)
 
 " LXXIII - Resolução CAMEX nº 46, de 03 de julho de 2018, publicada no D.O.U. de 04 de julho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5501.30.00</p></td><td><p>- Acrílicos ou modacrílicos</p></td><td><p>2%</p></td><td><p>6.240 toneladas</p></td><td><p>04/07/2018 a 03/07/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5501.30.00 | - Acrílicos ou modacrílicos | 2% | 6.240 toneladas | 04/07/2018 a 03/07/2019 |
 
 ................................................................................" (NR)
 
@@ -39,7 +44,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "CXXIV - Resolução CAMEX nº 46, de 03 de julho de 2018, publicada no D.O.U. de 04 de julho de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>4805.92.90</p></td><td><p>- Outros</p></td><td><p>2%</p></td><td><p>31.985 toneladas</p></td><td><p>04/07/2018 a 03/07/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 4805.92.90 | - Outros | 2% | 31.985 toneladas | 04/07/2018 a 03/07/2019 |
+|  | Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

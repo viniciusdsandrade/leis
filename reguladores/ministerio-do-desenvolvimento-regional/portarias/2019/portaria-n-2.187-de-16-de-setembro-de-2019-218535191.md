@@ -37,4 +37,6 @@ JOSÉ LINDOSO DE ALBUQUERQUE FILHO
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Transportes Futuro LTDA</p></td><td><p>Aquisição de 29 ônibus</p></td><td><p>Banco Mercedes Benz Brasil S.A</p></td><td><p>10.909.800,00</p></td><td><p>Rio de Janeiro</p></td><td><p>59000.022502/2019-52</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Transportes Futuro LTDA | Aquisição de 29 ônibus | Banco Mercedes Benz Brasil S.A | 10.909.800,00 | Rio de Janeiro | 59000.022502/2019-52 |

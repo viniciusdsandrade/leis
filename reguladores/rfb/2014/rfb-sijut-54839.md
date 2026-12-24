@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54839/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54839/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54839"
-sha256_texto: "54623cf03206b063ab6cc2442af5f9b104f50cef7d451f274a4198d37e4eed91"
+sha256_texto: "0c3dde343b46d6f43c33d7b81b26663eb6fe909835c54a95d872121037efe4b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 22, de 24 de julho de 2014
@@ -27,13 +27,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Outras  			chapas, folhas, películas, tiras e lâminas, de  			plásticos: Outras - Estratificadas, reforçadas ou  			com suporte - Outras.   			</p>  		</td>  		<td>  			<p>3921.90.19</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Outras chapas, folhas, películas, tiras e lâminas, de plásticos: Outras - Estratificadas, reforçadas ou com suporte - Outras. | 3921.90.19 |
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões,  			produtos e preparações orgânicos tensoativos,  			em barras, pães, pedaços ou figuras moldadas, e  			papel, pastas (ouates), feltros e falsos tecidos, impregnados,  			revestidos ou recobertos de sabão ou de detergentes: Outros  			– Ex 01 – Sabão.</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabões, produtos e preparações orgânicos tensoativos, em barras, pães, pedaços ou figuras moldadas, e papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes: Outros – Ex 01 – Sabão. | Industrialização | 3401.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54845/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54845/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54845"
-sha256_texto: "081b157045a15468458d591db9f645a8fe7216382777052c59925b86a67976b3"
+sha256_texto: "84f175382310fb22c08c1bb4aa54e31cf05991682406429cfa19a9a66b19ab3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 20, de 4 de agosto de 2014
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1º** Incluir no registro de Ajudante de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LORENA  			GUIDONI CUNHA</p>  		</td>  		<td>  			<p>096.687.347-50</p>  		</td>  		<td>  			<p>12466.721565/2013-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			ERICK CHAVES DE SOUSA</p>  		</td>  		<td>  			<p>093.675.297-16</p>  		</td>  		<td>  			<p>12466.720929/2014-74</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LORENA GUIDONI CUNHA | 096.687.347-50 | 12466.721565/2013-69 |
+| JOSÉ ERICK CHAVES DE SOUSA | 093.675.297-16 | 12466.720929/2014-74 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

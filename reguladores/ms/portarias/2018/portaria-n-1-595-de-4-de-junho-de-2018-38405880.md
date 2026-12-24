@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 13.698</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2427427</p></td><td><p>Hospital Barão de Lucena - Secretaria de Saúde - Recife/PE</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.03 UCINCa</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 13.698 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2427427 | Hospital Barão de Lucena - Secretaria de Saúde - Recife/PE |  |
+| Leito: 28.03 UCINCa |  | 10 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 3/GM/MS, terão suspensos os efeitos de seu cadastramento.
 

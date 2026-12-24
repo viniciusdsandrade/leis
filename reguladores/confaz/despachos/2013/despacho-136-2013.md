@@ -25,6 +25,9 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 136 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>VALEFORM FORMULÁRIOS CONTÍNUOS LTDA - EPP</p> </td> <td> <p>Av. Dom Pedro I, nº 7047, Piracanguaba</p> <p>Taubaté - SP</p> <p>CEP: 12091-000</p> </td> <td> <p>02.563.395/0001-66</p> </td> <td> <p>688.234.870.118</p> </td> </tr><tr><td> <p>AUTOPEL AUTOMAÇÃO</p> <p>COMERCIAL E INFORMÁTICA</p> <p>LTDA</p> </td> <td> <p>Estrada Marica</p> <p>Marques, 580/620, Fazendinha</p> <p>Santana de Parnaíba-SP CEP: 06529-210</p> </td> <td> <p>06.698.091/0005-90</p> </td> <td> <p>623.038.037.114</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| VALEFORM FORMULÁRIOS CONTÍNUOS LTDA - EPP | Av. Dom Pedro I, nº 7047, Piracanguaba<br>Taubaté - SP<br>CEP: 12091-000 | 02.563.395/0001-66 | 688.234.870.118 |
+| AUTOPEL AUTOMAÇÃO<br>COMERCIAL E INFORMÁTICA<br>LTDA | Estrada Marica<br>Marques, 580/620, Fazendinha<br>Santana de Parnaíba-SP CEP: 06529-210 | 06.698.091/0005-90 | 623.038.037.114 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

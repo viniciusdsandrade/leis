@@ -31,7 +31,11 @@ I - o item 9 ao campo referente ao Estado do Rio Grande do Sul:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>RS</p> </td> <td> <p>00.350.763/0025-30</p> </td> <td> <p>153/0213484</p> </td> <td> <p>J&amp;F S.A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>9</td><td>RS</td><td>00.350.763/0025-30</td><td>153/0213484</td><td>J&amp;F S.A.</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ II - o item 35 ao campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>SP</p> </td> <td> <p>33.611.500/0184-09</p> </td> <td> <p>528.357.983.117</p> </td> <td> <p>GERDAU S.A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>35</td><td>SP</td><td>33.611.500/0184-09</td><td>528.357.983.117</td><td>GERDAU S.A.</td></tr>
+</table>
 
 ”.
 

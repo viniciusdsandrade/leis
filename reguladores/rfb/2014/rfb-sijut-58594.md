@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58594/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58594/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58594"
-sha256_texto: "182c52c7656afa62e526e7411757dbd5fa8ee8113689b9cb935633d8828b987c"
+sha256_texto: "706e56bac11060709e8b6e06ebf812f3856605a36eb8349c2ec5b9d178f56401"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/POA nº 275, de 24 de novembro de 2014
@@ -27,6 +27,16 @@ RESOLVE:
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 –, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de dezembro de 2014, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.050.097/0001-30</p>  		</td>  		<td>  			<p>PLANITRADE  			ASSESSORIA COMÉRCIO E REPRESENTAÇÕES LTDA</p>  		</td>  		<td>  			<p>11080.731.698/2014-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.227.152/0001-72</p>  		</td>  		<td>  			<p>ROMA-SUL  			TRANSPORTES RODOVIÁRIOS LTDA</p>  		</td>  		<td>  			<p>11080.731.699/2014-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>87.828.430/0001-84</p>  		</td>  		<td>  			<p>RFL  			SISTEMAS S/A</p>  		</td>  		<td>  			<p>11080.731.700/2014-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.309.631/0001-78</p>  		</td>  		<td>  			<p>CC&amp;D  			SERVIÇOS DE INFORMÁTICA LTDA</p>  		</td>  		<td>  			<p>11080.731.702/2014-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.539.759/0001-00</p>  		</td>  		<td>  			<p>SEGMENTO  			PESQUISAS E ANÁLISE DE MERCADO LTDA. - EPP</p>  		</td>  		<td>  			<p>11080.731.703/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.380.281/0001-69</p>  		</td>  		<td>  			<p>UNIVERSO  			MERC EDITORA GRAFI IND E MERCADO DE EMB  LTDA - EPP</p>  		</td>  		<td>  			<p>11080.731.704/2014-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>98.748.791/0001-37</p>  		</td>  		<td>  			<p>C.A.  			TAVARES &amp; CIA LTDA - ME</p>  		</td>  		<td>  			<p>11080.731.705/2014-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>97.735.047/0001-35</p>  		</td>  		<td>  			<p>JOSÉ  			MARCELINO MOREIRA DA SILVA – ME</p>  		</td>  		<td>  			<p>11080.731.706/2014-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.665.760/0001-73</p>  		</td>  		<td>  			<p>CALÇADOS  			EVOCRI LIMITADA - ME</p>  		</td>  		<td>  			<p>11080.731.707/2014-49</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 90.050.097/0001-30 | PLANITRADE ASSESSORIA COMÉRCIO E REPRESENTAÇÕES LTDA | 11080.731.698/2014-96 |
+| 88.227.152/0001-72 | ROMA-SUL TRANSPORTES RODOVIÁRIOS LTDA | 11080.731.699/2014-31 |
+| 87.828.430/0001-84 | RFL SISTEMAS S/A | 11080.731.700/2014-27 |
+| 93.309.631/0001-78 | CC&amp;D SERVIÇOS DE INFORMÁTICA LTDA | 11080.731.702/2014-16 |
+| 91.539.759/0001-00 | SEGMENTO PESQUISAS E ANÁLISE DE MERCADO LTDA. - EPP | 11080.731.703/2014-61 |
+| 89.380.281/0001-69 | UNIVERSO MERC EDITORA GRAFI IND E MERCADO DE EMB LTDA - EPP | 11080.731.704/2014-13 |
+| 98.748.791/0001-37 | C.A. TAVARES &amp; CIA LTDA - ME | 11080.731.705/2014-50 |
+| 97.735.047/0001-35 | JOSÉ MARCELINO MOREIRA DA SILVA – ME | 11080.731.706/2014-02 |
+| 91.665.760/0001-73 | CALÇADOS EVOCRI LIMITADA - ME | 11080.731.707/2014-49 |
 
 MARISTELA MOREIRA MACHADO BULCAO BITTENCOURT

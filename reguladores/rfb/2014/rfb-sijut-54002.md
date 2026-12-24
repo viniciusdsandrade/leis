@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54002/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54002/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54002"
-sha256_texto: "dba54fb195bd55b16b58bb24a673ab3188886de7337bd04c487cb33df8d39dbf"
+sha256_texto: "3d3433737e5da0029ac2f820487596c905608014ec694fc313b2a49977d23baa"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JPA nº 85, de 11 de julho de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM JOÃO PESSOA/PB, tendo em 
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 combinado com o item II, do art 2º, da Resolução CG/REFIS nº 09/2001– inadimplência de pagamentos REFIS, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de agosto de 2014, conforme Despacho Decisório DRF/JPA nº 296/2014 exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.426.642/0001-31</p>  		</td>  		<td>  			<p> JK  			ALIMENTOS LTDA - EPP</p>  		</td>  		<td>  			<p> 14747.720014/2014-38</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 35.426.642/0001-31 | JK ALIMENTOS LTDA - EPP | 14747.720014/2014-38 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

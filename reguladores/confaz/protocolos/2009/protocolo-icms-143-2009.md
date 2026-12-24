@@ -53,11 +53,13 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>               4014.90.90                      </p><p></p>                  </td>     <td>      <p>               Chupetas e bicos para mamadeiras e chupetas                      </p><p></p>                  </td>     <td>      <p>               50,90        </p><p></p>                  </td>    </tr></table>
+| 4014.90.90 | Chupetas e bicos para mamadeiras e chupetas | 50,90 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>               3923.30.00        <br>        3924.10.00 4014.90.90 7010.20.00                      </p><p></p>                  </td>     <td>      <p>               Mamadeiras                      </p><p></p>                  </td>     <td>      <p>               50,90        </p><p></p>                  </td>    </tr></table>
+| 3923.30.00<br>3924.10.00 4014.90.90 7010.20.00 | Mamadeiras | 50,90 |
+| --- | --- | --- |
 
 ”
 
@@ -65,11 +67,22 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>               4014.90.90                      </p><p></p>                  </td>     <td>      <p>                        Chupetas e bicos para    mamadeiras                              </p><p></p>                  </td>     <td>      <p>               50,90        </p><p></p>                  </td>    </tr></table>
+| 4014.90.90 | Chupetas e bicos para mamadeiras | 50,90 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        3924.90.00 4014.90.90                              </p><p></p>                  </td>     <td>      <p>               Mamadeiras                      </p><p></p>                  </td>     <td>      <p>               50,90        </p><p></p>                  </td>    </tr><tr><td>      <p>                        3304.30.00                              </p><p></p>                  </td>     <td>      <p>                        Preparações para    manicuros e pedicuros                              </p><p></p>                  </td>     <td>      <p>                        57,87                              </p><p></p>                  </td>    </tr><tr><td>      <p>                        3306.20.00                              </p><p></p>                  </td>     <td>      <p>                        Fios utilizados para    limpar os espaços interdentais (fios e fitas dentais)                              </p><p></p>                  </td>     <td>      <p>                        70,36         </p><p></p>                           <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>                        4818.20.00                              </p><p></p>                  </td>     <td>      <p>                        Lenços (incluídos os    de maquilagem) e toalhas de mão                              </p><p></p>                  </td>     <td>      <p>                        81,02         </p><p></p>                           <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>               4818.20.00        </p><p></p>                  </td>     <td>      <p>                        Papel toalha do tipo    comercializado em rolos de 100 m ou mais                                                           </p><p></p>                  </td>     <td>      <p>                        48,62                              </p><p></p>                   <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>               4818.30.00        </p><p></p>                  </td>     <td>      <p>                        Toalhas e guardanapos    de mesa                              </p><p></p>                  </td>     <td>      <p>                        56,37                              </p><p></p>                   <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>                        4818.40.20                              </p><p></p>                  </td>     <td>      <p>                        Tampões higiênicos                              </p><p></p>                  </td>     <td>      <p>                        66,04         </p><p></p>                           <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>                        4818.40.90                              </p><p></p>                  </td>     <td>      <p>                        Absorventes higiênicos    externos                              </p><p></p>                  </td>     <td>      <p>                        64,43                              </p><p></p>                   <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>                        5601.10.00                              </p><p></p>                  </td>     <td>      <p>                        Absorventes e tampões    higiênicos e fraldas de fibras têxteis                              </p><p></p>                  </td>     <td>      <p>                        66,04                              </p><p></p>                   <p>               </p><p>                  </p>                  </td>    </tr><tr><td>      <p>                        9603.21.00                              </p><p></p>                  </td>     <td>      <p>                        Escovas de dentes,    incluídas as escovas para dentaduras                              </p><p></p>                  </td>     <td>      <p>                        56,39                              </p><p></p>                   <p>               </p><p>                  </p>                  </td>    </tr></table>
+| 3924.90.00 4014.90.90 | Mamadeiras | 50,90 |
+| --- | --- | --- |
+| 3304.30.00 | Preparações para manicuros e pedicuros | 57,87 |
+| 3306.20.00 | Fios utilizados para limpar os espaços interdentais (fios e fitas dentais) | 70,36 |
+| 4818.20.00 | Lenços (incluídos os de maquilagem) e toalhas de mão | 81,02 |
+| 4818.20.00 | Papel toalha do tipo comercializado em rolos de 100 m ou mais | 48,62 |
+| 4818.30.00 | Toalhas e guardanapos de mesa | 56,37 |
+| 4818.40.20 | Tampões higiênicos | 66,04 |
+| 4818.40.90 | Absorventes higiênicos externos | 64,43 |
+| 5601.10.00 | Absorventes e tampões higiênicos e fraldas de fibras têxteis | 66,04 |
+| 9603.21.00 | Escovas de dentes, incluídas as escovas para dentaduras | 56,39 |
 
 ”
 

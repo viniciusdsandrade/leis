@@ -33,7 +33,10 @@ III.2 - Partes relacionadas ao chassi:
 
 **Art. 2º** Incluir os insumos descritos a seguir, nas partes relacionadas ao chassi das motocicletas acima de 450 cm3, constantes na Nota Técnica nº 116/2001 - SPR/DEAPl/COPIN:
 
-<table><tr></tr><tr><td><p>Descrição do insumo</p></td><td><p>NCM</p></td><td><p>Quantidade/anual</p></td></tr><tr><td><p>Amortecedor eletrônico da suspensão dianteira</p></td><td><p>8714.10.00</p></td><td><p>12.000</p></td></tr><tr><td><p>Amortecedor eletrônico da suspensão traseira</p></td><td><p>8714.10.00</p></td><td><p>12.000</p></td></tr></table>
+| Descrição do insumo | NCM | Quantidade/anual |
+| --- | --- | --- |
+| Amortecedor eletrônico da suspensão dianteira | 8714.10.00 | 12.000 |
+| Amortecedor eletrônico da suspensão traseira | 8714.10.00 | 12.000 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

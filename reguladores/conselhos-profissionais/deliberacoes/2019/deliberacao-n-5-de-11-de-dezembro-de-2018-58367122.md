@@ -23,7 +23,20 @@ O CONSELHO REGIONAL DE FARMÁCIA DO ESTADO DE SERGIPE, no uso das suas atribuiç
 
 **Art.1º** FIXAR nos termos da Resolução nº 663/18 do CFF, de 21 de novembro de 2018, publicado no Diário Oficial da União de 26/11/2018, Seção I, pg. 218, os valores de anuidades devidas pelas pessoas Físicas e Jurídicas sob a jurisdição do Conselho Regional de Farmácia do Estado de Sergipe, na forma da Tabela abaixo estabelecida.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>PESSOA</p> 			</td> 			<td> 			<p>CAPITAL SOCIAL (R$)</p> 			</td> 			<td> 			<p>VALOR DA ANUIDADE (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FISICA - NIVEL SUPERIOR</p> 			</td> 			<td> </td> 			<td> 			<p>543,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FISICA - NIVEL MÉDIO</p> 			</td> 			<td> </td> 			<td> 			<p>271,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RECÉM - FORMADO</p>  			<p>(1ª INSCRIÇÃO)</p> 			</td> 			<td> </td> 			<td> 			<p>50% dos respectivos valores para nível superior e para nível médio</p> 			</td> 		</tr> 		<tr> 			<td rowspan="7"> 			<p>JURIDICA</p> 			</td> 			<td> 			<p>Até 50.000,00</p> 			</td> 			<td> 			<p>754,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 50.000,00 até 200.000,00</p> 			</td> 			<td> 			<p>1.508,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 200.000,00 até 500.000,00</p> 			</td> 			<td> 			<p>2.262,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 500.000,00 até 1.000.000,00</p> 			</td> 			<td> 			<p>3.017,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 1.000.000,00 até 2.000.000,00</p> 			</td> 			<td> 			<p>3.771,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 2.000.000,00 até 10.000.000,00</p> 			</td> 			<td> 			<p>4.525,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 10.000.000,00</p> 			</td> 			<td> 			<p>6.034,41</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>PESSOA</td><td>CAPITAL SOCIAL (R$)</td><td>VALOR DA ANUIDADE (R$)</td></tr>
+<tr><td>FISICA - NIVEL SUPERIOR</td><td></td><td>543,08</td></tr>
+<tr><td>FISICA - NIVEL MÉDIO</td><td></td><td>271,53</td></tr>
+<tr><td>RECÉM - FORMADO<br>(1ª INSCRIÇÃO)</td><td></td><td>50% dos respectivos valores para nível superior e para nível médio</td></tr>
+<tr><td rowspan="7">JURIDICA</td><td>Até 50.000,00</td><td>754,29</td></tr>
+<tr><td>Acima de 50.000,00 até 200.000,00</td><td>1.508,61</td></tr>
+<tr><td>Acima de 200.000,00 até 500.000,00</td><td>2.262,90</td></tr>
+<tr><td>Acima de 500.000,00 até 1.000.000,00</td><td>3.017,20</td></tr>
+<tr><td>Acima de 1.000.000,00 até 2.000.000,00</td><td>3.771,53</td></tr>
+<tr><td>Acima de 2.000.000,00 até 10.000.000,00</td><td>4.525,82</td></tr>
+<tr><td>Acima de 10.000.000,00</td><td>6.034,41</td></tr>
+</table>
 
 **Art. 2º** - O pagamento de anuidade será efetuado ao Conselho Regional de Farmácia do Estado de Sergipe, até o dia 31 de março de cada exercício, com desconto de 15% (quinze por cento) se efetivado até 31 de janeiro, de 10% (dez por centro) se efetivado até 28 de fevereiro, ressalvando o ano bissexto (29 de fevereiro), ou em 6 (seis) parcelas sem desconto, vencendo-se a primeira em 31 de janeiro.
 

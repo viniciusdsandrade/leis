@@ -27,7 +27,12 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24, § 1º da Resolução n
 
 **Art. 1º** Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos de informática, abaixo listados, da empresa SEMP TOSHIBA AMAZONAS S/A., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&D conforme dispõe o art. 5º do Decreto n° 6.008, de 2006.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO / CÓDIGO SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monitor de vídeo com tela de cristal líquido (uso em informática) / 0320</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 308, de 01/11/2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone celular digital combinado ou não com outras tecnologias / 0089</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 216, de 31/10/2007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Microcomputador portátil / 0307</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 123, de 19/08/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Microcomputador portátil, sem teclado físico, com tela sensível ao toque (tablet) / 1987</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 346 de 09/09/2014</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO / CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| Monitor de vídeo com tela de cristal líquido (uso em informática) / 0320 | Resolução nº 308, de 01/11/2005 |
+| Telefone celular digital combinado ou não com outras tecnologias / 0089 | Resolução nº 216, de 31/10/2007 |
+| Microcomputador portátil / 0307 | Resolução nº 123, de 19/08/2013 |
+| Microcomputador portátil, sem teclado físico, com tela sensível ao toque (tablet) / 1987 | Portaria nº 346 de 09/09/2014 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto no o art. 26 da Resolução Suframa nº 71, de 2016, relativo aos tributos do período de inadimplemento.
 

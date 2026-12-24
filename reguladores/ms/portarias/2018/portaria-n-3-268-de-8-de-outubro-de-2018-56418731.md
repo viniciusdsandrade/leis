@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p><p>14.179</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 6601804</p></td><td><p>Hospital e Maternidade Municipal Dr Odelmo Leão Carneiro - Uberlândia/MG</p></td><td></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS<br>14.179 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 6601804 | Hospital e Maternidade Municipal Dr Odelmo Leão Carneiro - Uberlândia/MG |  |
+| Leito: 28.02 UCINCo |  | 10 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

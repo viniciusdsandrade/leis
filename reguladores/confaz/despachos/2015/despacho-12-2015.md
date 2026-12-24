@@ -29,15 +29,21 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOFTPLUS INFORMÁTICA LTDA</p> </td> <td> <p>93.632.370/0001-22</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0012015, nome: APCONW FOR WINDOWS, versão: 1.10.0, código</p> <p>MD-5:</p> <p>C534E2121C947A8ECAEA1399D9DAEDA8 *APCONWIN</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFTPLUS INFORMÁTICA LTDA | 93.632.370/0001-22 | Laudo de Análise Funcional de PAF-ECF número: POL0012015, nome: APCONW FOR WINDOWS, versão: 1.10.0, código<br>MD-5:<br>C534E2121C947A8ECAEA1399D9DAEDA8 \*APCONWIN |
 
 2\. Instituto de Tecnologia do Paraná - Tecpar
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JR PDV SISTEMAS E AUTOMAÇÃO LTDA - ME</p> </td> <td> <p> </p> <p>97.536.548/0001-92</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0032015, nome: JR PDV Light, versão: 1.0, código MD-5:</p> <p>3507A65E43700400E2F7C2AEA26AE87F</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JR PDV SISTEMAS E AUTOMAÇÃO LTDA - ME | 97.536.548/0001-92 | Laudo de Análise Funcional de PAF-ECF número TEC0032015, nome: JR PDV Light, versão: 1.0, código MD-5:<br>3507A65E43700400E2F7C2AEA26AE87F |
 
 3\. Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>WYSE SISTEMAS DE INFORMÁTICA LTDA.</p> </td> <td> <p> </p> <p>56.824.519/0001-49</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0292014, nome: Colibri 8 , versão: 8.4.0.24, código MD-5:</p> <p>8574A17CC1BBD8F2B958A0780ABEC943</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WYSE SISTEMAS DE INFORMÁTICA LTDA. | 56.824.519/0001-49 | Laudo de Análise Funcional de PAF-ECF número: INA0292014, nome: Colibri 8 , versão: 8.4.0.24, código MD-5:<br>8574A17CC1BBD8F2B958A0780ABEC943 |
 
 MANUEL DOS ANJOS MARQUES
 

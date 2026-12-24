@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Demétrio Jorge Rocha Pereira</p></td>      <td rowspan="1" colspan="1"><p>9,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Velasco Leão</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Andre Piazera Zacchi</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Fumeo Almeida</p></td>      <td rowspan="1" colspan="1"><p>8,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Collaço da Silva</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Demétrio Jorge Rocha Pereira | 9,66 |
+| 2º | Daniel Velasco Leão | 9,00 |
+| 3º | Andre Piazera Zacchi | 8,60 |
+| 4º | Guilherme Fumeo Almeida | 8,35 |
+| 5º | Alessandra Collaço da Silva | 8,03 |
 
 ELIETE WARQUEN BAHIA COSTA

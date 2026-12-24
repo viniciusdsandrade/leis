@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Unisys Brasil Ltda.</p> <p> </p> </td> <td> <p>33.426.420/0025-60</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0022018, nome:</p> <p>TPLinux, versão: T.CA.08c00, código</p> <p> MD-5: 76E0BB68F29AD719BC2D80D0E8BC4507</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda. | 33.426.420/0025-60 | Laudo de Análise Funcional de PAF-ECF número: INA0022018, nome:<br>TPLinux, versão: T.CA.08c00, código<br>MD-5: 76E0BB68F29AD719BC2D80D0E8BC4507 |
 
 2\. Instituto de Tecnonologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PROCEL INFORMÁTICA LTDA</p> <p>- EPP</p> </td> <td> <p>79.889.978/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0012018, nome:</p> <p>G3 Checkwin, versão:5.2, código</p> <p> MD-5:</p> <p>8453cbea8739d065da6a9f3accb054d6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PROCEL INFORMÁTICA LTDA<br>- EPP | 79.889.978/0001-06 | Laudo de Análise Funcional de PAF-ECF número: TEC0012018, nome:<br>G3 Checkwin, versão:5.2, código<br>MD-5:<br>8453cbea8739d065da6a9f3accb054d6 |
 
 BRUNO PESSANHA NEGRIS

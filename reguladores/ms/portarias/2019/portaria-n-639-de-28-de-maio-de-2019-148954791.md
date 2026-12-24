@@ -33,7 +33,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: A. C. Camargo Cancer Center - Fundação Antônio Prudente</p></td></tr><tr><td><p>II - CNPJ: 60.961.968/0001-06</p></td></tr><tr><td><p>III - CNES: 2077531</p></td></tr><tr><td><p>IV - endereço: Rua Professor Antônio Prudente, n° 211, Bairro: Liberdade, São Paulo/SP, CEP: 01.509-900.</p></td></tr></table>
+I - denominação: A. C. Camargo Cancer Center - Fundação Antônio Prudente
+
+II - CNPJ: 60.961.968/0001-06
+
+III - CNES: 2077531
+
+IV - endereço: Rua Professor Antônio Prudente, n° 211, Bairro: Liberdade, São Paulo/SP, CEP: 01.509-900.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

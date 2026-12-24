@@ -25,7 +25,24 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 44ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ALBATROSS INDÚSTRIA AERONÁUTICA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>30.898.800/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ATC SYSTEMS REPRESENTAÇÕES LTDA.</p></td>      <td rowspan="1" colspan="1"><p>02.502.905/0001-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>AZANONATEC INDÚSTRIA E COMÉRCIO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>05.677.041/0001-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>BRENG ENGENHARIA E TECNOLOGIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>27.101.737/0001-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>COMTEC COMPOSTOS DE SEGURANÇA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>05.509.004/0001-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>DSM MODULAR COMÉRCIO E SERVIÇOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>13.798.385/0001-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>ÉRIX TÊXTIL E EQUIPAMENTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>04.044.223/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>FIBERWORK COMUNICAÇÕES ÓPTICAS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>03.254.681/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.</p></td>      <td rowspan="1" colspan="1"><p>GENERAL MTM! MERCADO TÁTICO MAYNARD LTDA.</p></td>      <td rowspan="1" colspan="1"><p>48.727.347/0001-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>IRONFENCE INTELIGÊNCIA ARTIFICIAL S/A.</p></td>      <td rowspan="1" colspan="1"><p>34.460.760/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.</p></td>      <td rowspan="1" colspan="1"><p>MAVIPE SISTEMAS ESPACIAIS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>53.857.072/0001-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>NAFA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>14.647.098/0001-88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.</p></td>      <td rowspan="1" colspan="1"><p>PLASMAHUB ENGENHARIA E INDÚSTRIA, EXPORTAÇÃO E IMPORTAÇÃO S/A.</p></td>      <td rowspan="1" colspan="1"><p>05.954.751/0001-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.</p></td>      <td rowspan="1" colspan="1"><p>PROVOLT TECNOLOGIA ELETRÔNICA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>80.663.883/0001-59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI.</p></td>      <td rowspan="1" colspan="1"><p>03.848.688/0009-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16.</p></td>      <td rowspan="1" colspan="1"><p>TS4 SERVIÇOS, CONSULTORIA E TREINAMENTO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>51.539.197/0001-72</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ |
+| --- | --- | --- |
+| 1. | ALBATROSS INDÚSTRIA AERONÁUTICA LTDA. | 30.898.800/0001-32 |
+| 2. | ATC SYSTEMS REPRESENTAÇÕES LTDA. | 02.502.905/0001-95 |
+| 3. | AZANONATEC INDÚSTRIA E COMÉRCIO LTDA. | 05.677.041/0001-30 |
+| 4. | BRENG ENGENHARIA E TECNOLOGIA LTDA. | 27.101.737/0001-57 |
+| 5. | COMTEC COMPOSTOS DE SEGURANÇA LTDA. | 05.509.004/0001-13 |
+| 6. | DSM MODULAR COMÉRCIO E SERVIÇOS LTDA. | 13.798.385/0001-26 |
+| 7. | ÉRIX TÊXTIL E EQUIPAMENTOS LTDA. | 04.044.223/0001-01 |
+| 8. | FIBERWORK COMUNICAÇÕES ÓPTICAS LTDA. | 03.254.681/0001-02 |
+| 9. | GENERAL MTM! MERCADO TÁTICO MAYNARD LTDA. | 48.727.347/0001-67 |
+| 10. | IRONFENCE INTELIGÊNCIA ARTIFICIAL S/A. | 34.460.760/0001-01 |
+| 11. | MAVIPE SISTEMAS ESPACIAIS LTDA. | 53.857.072/0001-16 |
+| 12. | NAFA LTDA. | 14.647.098/0001-88 |
+| 13. | PLASMAHUB ENGENHARIA E INDÚSTRIA, EXPORTAÇÃO E IMPORTAÇÃO S/A. | 05.954.751/0001-60 |
+| 14. | PROVOLT TECNOLOGIA ELETRÔNICA LTDA. | 80.663.883/0001-59 |
+| 15. | SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI. | 03.848.688/0009-00 |
+| 16. | TS4 SERVIÇOS, CONSULTORIA E TREINAMENTO LTDA. | 51.539.197/0001-72 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

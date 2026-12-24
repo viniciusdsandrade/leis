@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68891/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68891/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68891"
-sha256_texto: "e445c8ad541240c158b66d636b533ce69a2b8621bf537deb9ca9c983dca7c7b7"
+sha256_texto: "4c9f210d013280e40b1cf93287524c167263616d5e2fc4fde3b3e336f6f347fb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 17, de 26 de outubro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALLAN  			PAULO DA ROCHA</p>  		</td>  		<td>  			<p>078.687.769-35</p>  		</td>  		<td>  			<p>10909.721083/2015-99</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ALLAN PAULO DA ROCHA | 078.687.769-35 | 10909.721083/2015-99 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

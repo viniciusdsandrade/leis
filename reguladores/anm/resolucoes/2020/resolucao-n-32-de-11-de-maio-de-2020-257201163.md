@@ -133,11 +133,18 @@ Art. 22
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Volume III</p><p>Registros e Controles</p></td><td><p>6.........</p><p>d) Análise da estabilidade da Barragem de Mineração a qual concluirá pela declaração de Condição de Estabilidade tendo por base os índices de fator de segurança descritos na Resolução nº 13/2019 e na Norma Brasileira ABNT NBR 13.028 e ou normas que venham a sucedê-las, fazendo uso das boas práticas da engenharia;</p><p>(...)</p><p>7.........</p><p>j) Estudos sísmicos da Barragem de Mineração tendo por base a Norma Brasileira ABNT NBR 13.028 e ou norma que venha a sucedê-la;</p><p>k) Ciente do empreendedor ou de seu representante legal;</p></td></tr></table>
+| Volume III<br>Registros e Controles | 6.........<br>d) Análise da estabilidade da Barragem de Mineração a qual concluirá pela declaração de Condição de Estabilidade tendo por base os índices de fator de segurança descritos na Resolução nº 13/2019 e na Norma Brasileira ABNT NBR 13.028 e ou normas que venham a sucedê-las, fazendo uso das boas práticas da engenharia;<br>(...)<br>7.........<br>j) Estudos sísmicos da Barragem de Mineração tendo por base a Norma Brasileira ABNT NBR 13.028 e ou norma que venha a sucedê-la;<br>k) Ciente do empreendedor ou de seu representante legal; |
+| --- | --- |
 
 ## ANEXO V
 
-<table><tr></tr><tr><td><p>QUADRO 2 - MATRIZ DE CLASSIFICAÇÃO QUANTO À CATEGORIA DE RISCO (RESÍDUOS E REJEITOS)</p><p>1 - CARACTERÍSTICAS TÉCNICAS (CT)</p></td></tr><tr><td><p>étodo Construtivo (d)</p></td></tr><tr><td><p>Alteamento a montante ou desconhecido (10)</p></td></tr></table>
+QUADRO 2 - MATRIZ DE CLASSIFICAÇÃO QUANTO À CATEGORIA DE RISCO (RESÍDUOS E REJEITOS)
+
+1 - CARACTERÍSTICAS TÉCNICAS (CT)
+
+étodo Construtivo (d)
+
+Alteamento a montante ou desconhecido (10)
 
 **Art. 2º** Revoga-se o art. 15 da Resolução nº 13, de 08 de agosto de 2019, publicada em 12 de agosto de 2019.
 

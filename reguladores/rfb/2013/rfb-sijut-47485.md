@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47485"
-sha256_texto: "4b556db0bbb73de416530b9bcecbf0ec75abbd8f7e5b3be5b9c4c5ab6936cfe9"
+sha256_texto: "e2cd52f5ca341453b8ada48278c77a7b1638580c81518fa7d8f0bfddc38ca16b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 60, de 4 de novembro de 2013
@@ -31,4 +31,7 @@ JOÃO BATISTA BARROS DA SILVA FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>05.997.125/0001-51 </p>    </td>    <td>    <p>ENGENHO SAO BRAZ (AGUARDENTE    COMPOSTA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>05.997.125/0001-51 </p>    </td>    <td>    <p>ENGENHO SAO BRAZ - MEIOTA    (AGUARDENTE COMPOSTA) </p>    </td>    <td>    <p>De 670ml 376ml até</p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>F </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.997.125/0001-51 | ENGENHO SAO BRAZ (AGUARDENTE COMPOSTA) | De 671ml até 1000ml | 2208.90.00 | J |
+| 05.997.125/0001-51 | ENGENHO SAO BRAZ - MEIOTA (AGUARDENTE COMPOSTA) | De 670ml 376ml até | 2208.90.00 | F |

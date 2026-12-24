@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48208"
-sha256_texto: "25cf05c7a3662b31faac1919e2d1e08360565bbbbd25e494972cb35a01c7dbcb"
+sha256_texto: "be37fbe00a365cc55e32f3c338aaf089291793ddce911ddc03cd4875ee663167"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 41, de 29 de novembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>33.792.128/0001-94 </p>    </td>    <td>    <p>36.798.734/0001-05 </p>    </td>   </tr>  </table>
+| 33.792.128/0001-94 | 36.798.734/0001-05 |
+| --- | --- |

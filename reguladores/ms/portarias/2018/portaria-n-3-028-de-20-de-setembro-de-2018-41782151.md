@@ -75,6 +75,70 @@ II - promoção do SNA: até 30 (trinta) dias.
 
 ADEILSON LOUREIRO CAVALCANTE
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>Plano de Metas 1º ciclo 2018</p><p>1º de abril de 2018 a 30 de setembro de 2018</p></td></tr><tr><td><p>UF</p></td><td><p>Pontos Atividades de promoção do SNA</p></td><td><p>Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento e visitas técnicas)</p></td></tr><tr><td><p>AC</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>AL</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>AM</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AP</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>BA</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>CE</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>DF</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>ES</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>GO</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>MA</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>MG</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>MS</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>MT</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PA</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>PB</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>PE</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PI</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PR</p></td><td><p>2</p></td><td><p>11</p></td></tr><tr><td><p>RJ</p></td><td><p>2</p></td><td><p>15</p></td></tr><tr><td><p>RN</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>RO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>RR</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>RS</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>SC</p></td><td><p>2</p></td><td><p>15</p></td></tr><tr><td><p>SE</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>SP</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>TO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>TOTAL</p></td><td><p>54</p></td><td><p>211</p></td></tr><tr><td><p>SOMA</p></td><td><p>265</p></td></tr></table>
+| ANEXO I |  |  |
+| --- | --- | --- |
+| Plano de Metas 1º ciclo 2018<br>1º de abril de 2018 a 30 de setembro de 2018 |  |  |
+| UF | Pontos Atividades de promoção do SNA | Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento e visitas técnicas) |
+| AC | 2 | 3 |
+| AL | 2 | 6 |
+| AM | 2 | 2 |
+| AP | 2 | 3 |
+| BA | 2 | 13 |
+| CE | 2 | 13 |
+| DF | 2 | 3 |
+| ES | 2 | 8 |
+| GO | 2 | 13 |
+| MA | 2 | 13 |
+| MG | 2 | 10 |
+| MS | 2 | 8 |
+| MT | 2 | 5 |
+| PA | 2 | 8 |
+| PB | 2 | 8 |
+| PE | 2 | 5 |
+| PI | 2 | 5 |
+| PR | 2 | 11 |
+| RJ | 2 | 15 |
+| RN | 2 | 5 |
+| RO | 2 | 3 |
+| RR | 2 | 2 |
+| RS | 2 | 13 |
+| SC | 2 | 15 |
+| SE | 2 | 7 |
+| SP | 2 | 13 |
+| TO | 2 | 3 |
+| TOTAL | 54 | 211 |
+| SOMA | 265 |  |
 
-<table><tr></tr><tr><td><p>ANEXO II</p></td></tr><tr><td><p>Plano de Metas 2º ciclo 2018</p><p>1º de outubro de 2018 a 31 de março de 2019</p></td></tr><tr><td><p>UF</p></td><td><p>Pontos Atividades de promoção do SNA</p></td><td><p>Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento e visitas técnicas)</p></td></tr><tr><td><p>AC</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>AL</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>AM</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AP</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>BA</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>CE</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>DF</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>ES</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>GO</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>MA</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>MG</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>MS</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>MT</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PA</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>PB</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>PE</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PI</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PR</p></td><td><p>2</p></td><td><p>11</p></td></tr><tr><td><p>RJ</p></td><td><p>2</p></td><td><p>15</p></td></tr><tr><td><p>RN</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>RO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>RR</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>RS</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>SC</p></td><td><p>2</p></td><td><p>15</p></td></tr><tr><td><p>SE</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>SP</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>TO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>TOTAL</p></td><td><p>54</p></td><td><p>211</p></td></tr><tr><td><p>SOMA</p></td><td><p>265</p></td></tr></table>
+| ANEXO II |  |  |
+| --- | --- | --- |
+| Plano de Metas 2º ciclo 2018<br>1º de outubro de 2018 a 31 de março de 2019 |  |  |
+| UF | Pontos Atividades de promoção do SNA | Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento e visitas técnicas) |
+| AC | 2 | 3 |
+| AL | 2 | 6 |
+| AM | 2 | 2 |
+| AP | 2 | 3 |
+| BA | 2 | 13 |
+| CE | 2 | 13 |
+| DF | 2 | 3 |
+| ES | 2 | 8 |
+| GO | 2 | 13 |
+| MA | 2 | 13 |
+| MG | 2 | 10 |
+| MS | 2 | 8 |
+| MT | 2 | 5 |
+| PA | 2 | 8 |
+| PB | 2 | 8 |
+| PE | 2 | 5 |
+| PI | 2 | 5 |
+| PR | 2 | 11 |
+| RJ | 2 | 15 |
+| RN | 2 | 5 |
+| RO | 2 | 3 |
+| RR | 2 | 2 |
+| RS | 2 | 13 |
+| SC | 2 | 15 |
+| SE | 2 | 7 |
+| SP | 2 | 13 |
+| TO | 2 | 3 |
+| TOTAL | 54 | 211 |
+| SOMA | 265 |  |

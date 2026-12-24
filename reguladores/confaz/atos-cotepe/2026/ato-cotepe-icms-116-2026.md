@@ -67,8 +67,14 @@ Presidente da COTEPE/ICMS - Carlos Henrique de Azevedo Oliveira; Secretaria Espe
 
 ## ANEXO I
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> <td> <p>NÚMERO DA AUTORIZAÇÃO DA ANP</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>BA</p> </td> <td> <p>CAMAÇARI</p> </td> <td> <p>BRASKEM S/A</p> </td> <td> <p>42.150.391/0001-70</p> </td> <td> <p>676, de 01 de setembro de 2023</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>RS</p> </td> <td> <p>TRIUNFO</p> </td> <td> <p>BRASKEM S/A</p> </td> <td> <p>42.150.391/0038-62</p> </td> <td> <p>76, de 08 de fevereiro de 2024</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>SP</p> </td> <td> <p>SANTO ANDRÉ</p> </td> <td> <p>BRASKEM S/A</p> </td> <td> <p>42.150.391/0050-59</p> </td> <td> <p>299, de 19 de maio de 2022</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>SP</p> </td> <td> <p>MAUÁ</p> </td> <td> <p>BRASKEM S/A</p> </td> <td> <p>42.150.391/0054-82</p> </td> <td> <p>895, de 28 de novembro de 2023</p> </td> </tr></tbody></table>
+| ITEM | UF | MUNICÍPIO | RAZÃO SOCIAL | CNPJ | NÚMERO DA AUTORIZAÇÃO DA ANP |
+| --- | --- | --- | --- | --- | --- |
+| 01 | BA | CAMAÇARI | BRASKEM S/A | 42.150.391/0001-70 | 676, de 01 de setembro de 2023 |
+| 02 | RS | TRIUNFO | BRASKEM S/A | 42.150.391/0038-62 | 76, de 08 de fevereiro de 2024 |
+| 03 | SP | SANTO ANDRÉ | BRASKEM S/A | 42.150.391/0050-59 | 299, de 19 de maio de 2022 |
+| 04 | SP | MAUÁ | BRASKEM S/A | 42.150.391/0054-82 | 895, de 28 de novembro de 2023 |
 
 ## ANEXO II
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> <td> <p>NÚMERO DA AUTORIZAÇÃO DA ANP</p> </td> <td> <p>Data Início Credenciamento</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM | UF | MUNICÍPIO | RAZÃO SOCIAL | CNPJ | NÚMERO DA AUTORIZAÇÃO DA ANP | Data Início Credenciamento |
+| --- | --- | --- | --- | --- | --- | --- |

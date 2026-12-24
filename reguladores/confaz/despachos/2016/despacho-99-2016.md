@@ -29,43 +29,68 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CLAUDINO S/A LOJAS DE DEPARTAMENTOS</p> </td> <td> <p>06.862.627/ 0001-38</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0702016, nome: APLICECF - PAF, versão: 4.0, código MD5:  </p> <p>98367711B016BF77516F9DA9A729413C *APLICECF</p> </td> </tr><tr><td> <p>ALPHA SISTEMAS DO BRASIL LTDA ME</p> </td> <td> <p>09.037.857/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0632016, nome: Alpha PDV, versão: 4.0, código MD5: B80B8C85CCD9002E1AE9B12C6E3F66E7</p> <p>* PAFECF</p> </td> </tr><tr><td> <p>CIRINE CENTRO DE INFORMÁTICA RIO NEGRO LTDA - ME</p> </td> <td> <p>00.550.316/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0932016, nome: Sisauto, versão:10, código MD5:</p> <p>DD19D8B217C3DF0CA38BF3891205BDAE *PJCHECKOUT</p> </td> </tr><tr><td> <p>LAZARIM &amp; TRAVAGLIA LTDA</p> </td> <td> <p>00.608.804/0001-78</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1072016, nome: MicroWork ECF, versão: 2.00.000, código MD5:</p> <p>DE14218B9E7233D452C29C9C64E848B2</p> <p>* ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CLAUDINO S/A LOJAS DE DEPARTAMENTOS | 06.862.627/ 0001-38 | Laudo de Análise Funcional PAF-ECF número: POL0702016, nome: APLICECF - PAF, versão: 4.0, código MD5:<br>98367711B016BF77516F9DA9A729413C \*APLICECF |
+| ALPHA SISTEMAS DO BRASIL LTDA ME | 09.037.857/0001-50 | Laudo de Análise Funcional PAF-ECF número: POL0632016, nome: Alpha PDV, versão: 4.0, código MD5: B80B8C85CCD9002E1AE9B12C6E3F66E7<br>\* PAFECF |
+| CIRINE CENTRO DE INFORMÁTICA RIO NEGRO LTDA - ME | 00.550.316/0001-57 | Laudo de Análise Funcional PAF-ECF número: POL0932016, nome: Sisauto, versão:10, código MD5:<br>DD19D8B217C3DF0CA38BF3891205BDAE \*PJCHECKOUT |
+| LAZARIM &amp; TRAVAGLIA LTDA | 00.608.804/0001-78 | Laudo de Análise Funcional PAF-ECF número: POL1072016, nome: MicroWork ECF, versão: 2.00.000, código MD5:<br>DE14218B9E7233D452C29C9C64E848B2<br>\* ECF |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DATAMAIS SISTEMAS LTDA EPP</p> </td> <td> <p>01.470.919/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0062016, nome: SGCA, versão: 2.8, código MD5:</p> <p>9903b49d58d23df3a95144aaf9005ce5</p> </td> </tr><tr><td> <p>D&amp;M SERVIÇOS E COMÉRCIO DE SOFTWARE LTDA.</p> </td> <td> <p>09.452.751/0001-13</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0072016, nome: Live SystemPaf, versão: 2.0, código MD5:</p> <p>5ED4F76C7EE179E3A95E08296F436C9B</p> </td> </tr><tr><td> <p>COMPUSOFT SOLUÇÕES EM INFORMAÇÕES LTDA</p> </td> <td> <p>15.547.455/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0082016, nome: COMPUSOFT SOLUÇÕES EM INFORMAÇÕES LTDA, versão: 2.5, código MD5:</p> <p>D9425B476D038AA83A5CB2492B68D261</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DATAMAIS SISTEMAS LTDA EPP | 01.470.919/0001-01 | Laudo de Análise Funcional PAF-ECF número: IFL0062016, nome: SGCA, versão: 2.8, código MD5:<br>9903b49d58d23df3a95144aaf9005ce5 |
+| D&amp;M SERVIÇOS E COMÉRCIO DE SOFTWARE LTDA. | 09.452.751/0001-13 | Laudo de Análise Funcional PAF-ECF número: IFL0072016, nome: Live SystemPaf, versão: 2.0, código MD5:<br>5ED4F76C7EE179E3A95E08296F436C9B |
+| COMPUSOFT SOLUÇÕES EM INFORMAÇÕES LTDA | 15.547.455/0001-07 | Laudo de Análise Funcional PAF-ECF número: IFL0082016, nome: COMPUSOFT SOLUÇÕES EM INFORMAÇÕES LTDA, versão: 2.5, código MD5:<br>D9425B476D038AA83A5CB2492B68D261 |
 
 3\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> HEXTOR SISTEMAS LTDA EPP</p> </td> <td> <p>08.234.944/0001-35</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2222016, nome:</p> <p>Raffinato 3.5, versão: 3.5.0.0, código MD5:</p> <p>01bf01ceb5b2b06d7a88048cbddc53ce</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HEXTOR SISTEMAS LTDA EPP | 08.234.944/0001-35 | Laudo de Análise Funcional PAF-ECF número: UNO2222016, nome:<br>Raffinato 3.5, versão: 3.5.0.0, código MD5:<br>01bf01ceb5b2b06d7a88048cbddc53ce |
 
 4\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JMV COMERCIO VAREJISTA DE EQUIPAMENTOS DE INFORMÁTICA EIRELI - ME</p> </td> <td> <p> 09.069.381/0001-30</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0162016, nome:</p> <p> SGAP, versão: 3.00, código MD5:</p> <p>409b29a0ace052811d6e91d1dd47e64e PDVSGAP</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JMV COMERCIO VAREJISTA DE EQUIPAMENTOS DE INFORMÁTICA EIRELI - ME | 09.069.381/0001-30 | Laudo de Análise Funcional PAF-ECF número: UNS0162016, nome:<br>SGAP, versão: 3.00, código MD5:<br>409b29a0ace052811d6e91d1dd47e64e PDVSGAP |
 
 5\. Universidade Federal do Ceará – UFC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SM SISTEMAS &amp; AUTOMACAO LTDA - ME</p> </td> <td> <p> 09.494.186/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFC0102016, nome:</p> <p> PRO_COMMERCE, versão: 16.4.1, código MD5:</p> <p>5b5685e31b33c7578ac3e82f080393a2 Pro_Commerce1</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SM SISTEMAS &amp; AUTOMACAO LTDA - ME | 09.494.186/0001-57 | Laudo de Análise Funcional PAF-ECF número: UFC0102016, nome:<br>PRO\_COMMERCE, versão: 16.4.1, código MD5:<br>5b5685e31b33c7578ac3e82f080393a2 Pro\_Commerce1 |
 
 6\. Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EVERTON DAMIANI ME</p> </td> <td> <p> 00.307.518/0001-72</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0112016, nome: SIC – SISTEMA INTEGRADO DE CONTAS, versão: 5.3, código MD5:</p> <p>a3bb20cdea36a8ffde982ef624fa84ab</p> <p>*SIC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EVERTON DAMIANI ME | 00.307.518/0001-72 | Laudo de Análise Funcional PAF-ECF número: UFG0112016, nome: SIC – SISTEMA INTEGRADO DE CONTAS, versão: 5.3, código MD5:<br>a3bb20cdea36a8ffde982ef624fa84ab<br>\*SIC |
 
 7\. Instituto de Pesquisas Tecnológicas do Estado de Goiás S.A – IPT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NEXT TECNOLOGIA COMÉRCIO E SERVIÇO  LTDA.</p> </td> <td> <p> 74.515.958/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPT0722016R1, nome: Next Tecnologia GIN PDV, versão: 5.5, código MD5:</p> <p>005d354b72c4f56c69efad908170e2c0</p> <p>AppGin5PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NEXT TECNOLOGIA COMÉRCIO E SERVIÇO LTDA. | 74.515.958/0001-51 | Laudo de Análise Funcional PAF-ECF número: IPT0722016R1, nome: Next Tecnologia GIN PDV, versão: 5.5, código MD5:<br>005d354b72c4f56c69efad908170e2c0<br>AppGin5PDV |
 
 8\. Instituto Federal de Educação, Ciência e Tecnologia da Paraíba – IPB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ROBSON DE OLIVEIRA BENEDITO EPP</p> </td> <td> <p> 05.017.821/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPB0022016, nome: B2ClickPAF, versão: 10.30, código MD5:</p> <p>644EFD1397FB047882E355A011AAAF3C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ROBSON DE OLIVEIRA BENEDITO EPP | 05.017.821/0001-54 | Laudo de Análise Funcional PAF-ECF número: IPB0022016, nome: B2ClickPAF, versão: 10.30, código MD5:<br>644EFD1397FB047882E355A011AAAF3C |
 
 9\. Universidade Federal de Tocantins – UFT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INOVE SISTEMAS COM PROD ELETR. LTDA</p> </td> <td> <p> 08.405.133/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFT0012016R1, nome: ADCOM PDV, versão: 1.6, código MD5: d88193d48fb1b84f4c62da982a1908b0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INOVE SISTEMAS COM PROD ELETR. LTDA | 08.405.133/0001-50 | Laudo de Análise Funcional PAF-ECF número: UFT0012016R1, nome: ADCOM PDV, versão: 1.6, código MD5: d88193d48fb1b84f4c62da982a1908b0 |
 
 10\. Pontifícia Universidade Católica de São Paulo – PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINIX SISTEMA E CONSULTORIA  LTDA</p> </td> <td> <p> 54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0192016, nome: EASY LINX FRENTE LOJA, versão: V02.15, código MD5:</p> <p>5d0bdca5b1d8490bcee7b6455aeec148</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINIX SISTEMA E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0192016, nome: EASY LINX FRENTE LOJA, versão: V02.15, código MD5:<br>5d0bdca5b1d8490bcee7b6455aeec148 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

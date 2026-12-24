@@ -31,4 +31,70 @@ JEFFERSON CORITEAC
 
 (Safra 2016/2017)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td></tr><tr><td><p>BA</p></td><td><p>Pilão Arcado</p></td><td><p>2924405</p></td></tr><tr><td><p>CE</p></td><td><p>Cascavel</p></td><td><p>2303501</p></td></tr><tr><td><p>PB</p></td><td><p>Bernardino Batista</p></td><td><p>2502052</p></td></tr><tr><td><p>PB</p></td><td><p>Bom Sucesso</p></td><td><p>2502300</p></td></tr><tr><td><p>PB</p></td><td><p>Marizópolis</p></td><td><p>2509156</p></td></tr><tr><td><p>PB</p></td><td><p>Monteiro</p></td><td><p>2509701</p></td></tr><tr><td><p>PB</p></td><td><p>Poço de José de Moura</p></td><td><p>2512077</p></td></tr><tr><td><p>PB</p></td><td><p>Riacho dos Cavalos</p></td><td><p>2512804</p></td></tr><tr><td><p>PB</p></td><td><p>Santana dos Garrotes</p></td><td><p>2513604</p></td></tr><tr><td><p>PE</p></td><td><p>Brejinho</p></td><td><p>2602506</p></td></tr><tr><td><p>PE</p></td><td><p>Ingazeira</p></td><td><p>2607109</p></td></tr><tr><td><p>PE</p></td><td><p>Arcoverde</p></td><td><p>2601201</p></td></tr><tr><td><p>PE</p></td><td><p>Itaíba</p></td><td><p>2607505</p></td></tr><tr><td><p>PE</p></td><td><p>Lagoa do Ouro</p></td><td><p>2608602</p></td></tr><tr><td><p>PE</p></td><td><p>Terezinha</p></td><td><p>2615102</p></td></tr><tr><td><p>PE</p></td><td><p>Venturosa</p></td><td><p>2616001</p></td></tr><tr><td><p>PI</p></td><td><p>Alagoinha do Piauí</p></td><td><p>2200251</p></td></tr><tr><td><p>PI</p></td><td><p>Belém do Piauí</p></td><td><p>2201572</p></td></tr><tr><td><p>PI</p></td><td><p>Caldeirão Grande do Piauí</p></td><td><p>2202091</p></td></tr><tr><td><p>PI</p></td><td><p>Itainópolis</p></td><td><p>2205003</p></td></tr><tr><td><p>PI</p></td><td><p>Jaicós</p></td><td><p>2205201</p></td></tr><tr><td><p>PI</p></td><td><p>Marcolândia</p></td><td><p>2205953</p></td></tr><tr><td><p>PI</p></td><td><p>Pio IX</p></td><td><p>2208205</p></td></tr><tr><td><p>PI</p></td><td><p>São Julião</p></td><td><p>2210300</p></td></tr><tr><td><p>PI</p></td><td><p>São Luis do Piauí</p></td><td><p>2210375</p></td></tr><tr><td><p>PI</p></td><td><p>Simões</p></td><td><p>2210706</p></td></tr><tr><td><p>RN</p></td><td><p>Grossos</p></td><td><p>2404408</p></td></tr><tr><td><p>RN</p></td><td><p>Jardim de Piranhas</p></td><td><p>2405603</p></td></tr><tr><td><p>RN</p></td><td><p>Jucurutu</p></td><td><p>2406106</p></td></tr><tr><td><p>RN</p></td><td><p>São Vicente</p></td><td><p>2413003</p></td></tr><tr><td><p>RN</p></td><td><p>Barcelona</p></td><td><p>2401503</p></td></tr><tr><td><p>RN</p></td><td><p>Bento Fernandes</p></td><td><p>2401602</p></td></tr><tr><td><p>RN</p></td><td><p>Caiçara do Rio do Vento</p></td><td><p>2401909</p></td></tr><tr><td><p>RN</p></td><td><p>Campo Redondo</p></td><td><p>2402105</p></td></tr><tr><td><p>RN</p></td><td><p>Coronel Ezequiel</p></td><td><p>2402808</p></td></tr><tr><td><p>RN</p></td><td><p>Guamaré</p></td><td><p>2404507</p></td></tr><tr><td><p>RN</p></td><td><p>Ielmo Marinho</p></td><td><p>2404606</p></td></tr><tr><td><p>RN</p></td><td><p>Jaçanã</p></td><td><p>2405009</p></td></tr><tr><td><p>RN</p></td><td><p>Japi</p></td><td><p>2405405</p></td></tr><tr><td><p>RN</p></td><td><p>Jardim de Angicos</p></td><td><p>2405504</p></td></tr><tr><td><p>RN</p></td><td><p>João Câmara</p></td><td><p>2405801</p></td></tr><tr><td><p>RN</p></td><td><p>Lagoa de Velhos</p></td><td><p>2406403</p></td></tr><tr><td><p>RN</p></td><td><p>Lajes Pintadas</p></td><td><p>2406809</p></td></tr><tr><td><p>RN</p></td><td><p>Macaíba</p></td><td><p>2407104</p></td></tr><tr><td><p>RN</p></td><td><p>Macau</p></td><td><p>2407203</p></td></tr><tr><td><p>RN</p></td><td><p>Monte das Gameleiras</p></td><td><p>2407906</p></td></tr><tr><td><p>RN</p></td><td><p>Pedra Grande</p></td><td><p>2409506</p></td></tr><tr><td><p>RN</p></td><td><p>Pedra Preta</p></td><td><p>2409605</p></td></tr><tr><td><p>RN</p></td><td><p>Pureza</p></td><td><p>2410405</p></td></tr><tr><td><p>RN</p></td><td><p>Riachuelo</p></td><td><p>2410900</p></td></tr><tr><td><p>RN</p></td><td><p>Ruy Barbosa</p></td><td><p>2411106</p></td></tr><tr><td><p>RN</p></td><td><p>Santa Cruz</p></td><td><p>2411205</p></td></tr><tr><td><p>RN</p></td><td><p>Santa Maria</p></td><td><p>2409332</p></td></tr><tr><td><p>RN</p></td><td><p>São Bento do Norte</p></td><td><p>2411601</p></td></tr><tr><td><p>RN</p></td><td><p>São Bento do Trairi</p></td><td><p>2411700</p></td></tr><tr><td><p>RN</p></td><td><p>São José do Campestre</p></td><td><p>2412302</p></td></tr><tr><td><p>RN</p></td><td><p>São Miguel do Gostoso</p></td><td><p>2412559</p></td></tr><tr><td><p>RN</p></td><td><p>São Paulo do Potengi</p></td><td><p>2412609</p></td></tr><tr><td><p>RN</p></td><td><p>São Pedro</p></td><td><p>2412708</p></td></tr><tr><td><p>RN</p></td><td><p>São Tomé</p></td><td><p>2412906</p></td></tr><tr><td><p>RN</p></td><td><p>Sítio Novo</p></td><td><p>2413706</p></td></tr><tr><td><p>RN</p></td><td><p>Taipu</p></td><td><p>2413904</p></td></tr><tr><td><p>RN</p></td><td><p>Tangará</p></td><td><p>2414001</p></td></tr><tr><td><p>RN</p></td><td><p>Touros</p></td><td><p>2414407</p></td></tr><tr><td><p>RN</p></td><td><p>Vera Cruz</p></td><td><p>2414803</p></td></tr></table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| BA | Pilão Arcado | 2924405 |
+| CE | Cascavel | 2303501 |
+| PB | Bernardino Batista | 2502052 |
+| PB | Bom Sucesso | 2502300 |
+| PB | Marizópolis | 2509156 |
+| PB | Monteiro | 2509701 |
+| PB | Poço de José de Moura | 2512077 |
+| PB | Riacho dos Cavalos | 2512804 |
+| PB | Santana dos Garrotes | 2513604 |
+| PE | Brejinho | 2602506 |
+| PE | Ingazeira | 2607109 |
+| PE | Arcoverde | 2601201 |
+| PE | Itaíba | 2607505 |
+| PE | Lagoa do Ouro | 2608602 |
+| PE | Terezinha | 2615102 |
+| PE | Venturosa | 2616001 |
+| PI | Alagoinha do Piauí | 2200251 |
+| PI | Belém do Piauí | 2201572 |
+| PI | Caldeirão Grande do Piauí | 2202091 |
+| PI | Itainópolis | 2205003 |
+| PI | Jaicós | 2205201 |
+| PI | Marcolândia | 2205953 |
+| PI | Pio IX | 2208205 |
+| PI | São Julião | 2210300 |
+| PI | São Luis do Piauí | 2210375 |
+| PI | Simões | 2210706 |
+| RN | Grossos | 2404408 |
+| RN | Jardim de Piranhas | 2405603 |
+| RN | Jucurutu | 2406106 |
+| RN | São Vicente | 2413003 |
+| RN | Barcelona | 2401503 |
+| RN | Bento Fernandes | 2401602 |
+| RN | Caiçara do Rio do Vento | 2401909 |
+| RN | Campo Redondo | 2402105 |
+| RN | Coronel Ezequiel | 2402808 |
+| RN | Guamaré | 2404507 |
+| RN | Ielmo Marinho | 2404606 |
+| RN | Jaçanã | 2405009 |
+| RN | Japi | 2405405 |
+| RN | Jardim de Angicos | 2405504 |
+| RN | João Câmara | 2405801 |
+| RN | Lagoa de Velhos | 2406403 |
+| RN | Lajes Pintadas | 2406809 |
+| RN | Macaíba | 2407104 |
+| RN | Macau | 2407203 |
+| RN | Monte das Gameleiras | 2407906 |
+| RN | Pedra Grande | 2409506 |
+| RN | Pedra Preta | 2409605 |
+| RN | Pureza | 2410405 |
+| RN | Riachuelo | 2410900 |
+| RN | Ruy Barbosa | 2411106 |
+| RN | Santa Cruz | 2411205 |
+| RN | Santa Maria | 2409332 |
+| RN | São Bento do Norte | 2411601 |
+| RN | São Bento do Trairi | 2411700 |
+| RN | São José do Campestre | 2412302 |
+| RN | São Miguel do Gostoso | 2412559 |
+| RN | São Paulo do Potengi | 2412609 |
+| RN | São Pedro | 2412708 |
+| RN | São Tomé | 2412906 |
+| RN | Sítio Novo | 2413706 |
+| RN | Taipu | 2413904 |
+| RN | Tangará | 2414001 |
+| RN | Touros | 2414407 |
+| RN | Vera Cruz | 2414803 |

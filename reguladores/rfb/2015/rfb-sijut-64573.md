@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64573/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64573/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64573"
-sha256_texto: "f1c1736241a3a648e87d1b6e2be45a8e36d7bfc40ef6a71188f29328b06c16c8"
+sha256_texto: "ffb6947580e74659cab23b477a7cbca9b5c6222678fec1272f246f26cd57e4c8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 17, de 26 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, por ficar constatada a ocorrência da situação para exclusão de ofício prevista no § 2º do artigo 26 da Lei Complementar nº 123/2006, uma vez que não apresentou o Livro-Caixa e nem a escrituração contábil que dispensaria a apresentação do Livro-Caixa, incorrendo na hipótese de exclusão de ofício previsto no inciso VIII do caput e no § 1º do artigo 29 da Lei Complementar nº 123/2006, como se pode ver nos autos do processo administrativo nº 15983.720078/2015-90:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>MINI  			MERCADO VIJORGAN LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>07.126.301/0001-05</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL: | MINI MERCADO VIJORGAN LTDA - ME |
+| --- | --- |
+| CNPJ: | 07.126.301/0001-05 |
 
 **Art. 2º** - Os efeitos da exclusão dar-se-ão a partir de dia 01/01/2012, impedindo nova opção pelo Simples Nacional pelos 3 (três) anos-calendário subsequentes, conforme disposto no inciso VIII do caput e no § 1º do artigo 29 da Lei Complementar nº 123/2006 e no artigo 76, inciso IV, da Resolução nº 94, de 29 de novembro de 2011, do Comitê Gestor do Simples Nacional.
 

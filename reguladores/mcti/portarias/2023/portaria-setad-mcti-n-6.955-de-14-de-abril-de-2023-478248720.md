@@ -23,13 +23,17 @@ O SECRETÁRIO DE CIÊNCIA E TECNOLOGIA PARA TRANSFORMAÇÃO DIGITAL DO MINISTÉR
 
 Considerando que a empresa LUPA TECNOLOGIA E SISTEMAS LTDA, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF sob o nº 04.849.297/0001-15, é titular dos direitos e obrigações decorrentes da seguinte Portaria Interministerial:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTI/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.079</p></td>      <td rowspan="1" colspan="1"><p>17/10/2013</p></td>      <td rowspan="1" colspan="1"><p>18/10/2013</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTI/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.079 | 17/10/2013 | 18/10/2013 |
 
 Considerando que a empresa LUPA TECNOLOGIA E SISTEMAS LTDA alterou sua denominação social para LUPA TECNOLOGIA E SISTEMAS S.A., mantido o CNPJ/MF sob o nº 04.849.297/0001-15, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes da Portaria Interministerial MCTI/MDIC acima indicada, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de LUPA TECNOLOGIA E SISTEMAS LTDA para LUPA TECNOLOGIA E SISTEMAS S.A., CNPJ/MF nº 04.849.297/0001-15, a partir da data em que se efetivou a alteração da denominação social da empresa, na seguinte Portaria Interministerial MCTI/MDIC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTI/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.079</p></td>      <td rowspan="1" colspan="1"><p>17/10/2013</p></td>      <td rowspan="1" colspan="1"><p>18/10/2013</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTI/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.079 | 17/10/2013 | 18/10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa LUPA TECNOLOGIA E SISTEMAS S.A., CNPJ/MF nº 04.849.297/0001-15, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

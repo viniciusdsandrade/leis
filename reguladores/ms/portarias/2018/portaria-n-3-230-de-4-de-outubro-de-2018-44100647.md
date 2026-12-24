@@ -63,4 +63,10 @@ ADEILSON CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO REFORMA
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>PROGRAMA ORÇAMENTÁRIO</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>PEREIRO</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE PEREIRO</p> 			</td> 			<td> 			<p>11265959000118005</p> 			</td> 			<td> 			<p>147.496,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10301201585810001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>PEREIRO</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE PEREIRO</p> 			</td> 			<td> 			<p>11265959000118006</p> 			</td> 			<td> 			<p>100.240,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10301201585810001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>PASSOS</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE PASSOS (MG)</p> 			</td> 			<td> 			<p>12163368000118005</p> 			</td> 			<td> 			<p>353.750,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10301201585810001</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>3 PROPOSTAS</p> 			</td> 			<td> 			<p>601.486,00</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>PROGRAMA ORÇAMENTÁRIO</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>CE</td><td>PEREIRO</td><td>FUNDO MUNICIPAL DE SAUDE DE PEREIRO</td><td>11265959000118005</td><td>147.496,00</td><td>0000</td><td>10301201585810001</td></tr>
+<tr><td>CE</td><td>PEREIRO</td><td>FUNDO MUNICIPAL DE SAUDE DE PEREIRO</td><td>11265959000118006</td><td>100.240,00</td><td>0000</td><td>10301201585810001</td></tr>
+<tr><td>MG</td><td>PASSOS</td><td>FUNDO MUNICIPAL DE SAUDE DE PASSOS (MG)</td><td>12163368000118005</td><td>353.750,00</td><td>0000</td><td>10301201585810001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>3 PROPOSTAS</td><td>601.486,00</td><td></td><td></td></tr>
+</table>

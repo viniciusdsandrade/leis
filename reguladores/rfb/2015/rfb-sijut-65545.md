@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65545/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65545/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65545"
-sha256_texto: "f8654aa9f0868ba72f776716f2ccc02bd390d83ef793aa9710eea65029361785"
+sha256_texto: "0b1a79144a9ecbf38b5899b0a199eeef1550f8532f2c6d062fde989260d5d07a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 45, de 23 de junho de 2015
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a CO-HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>Engecampo  			Engenharia Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>91.894.774/0001-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da Matrícula CEI    			</p>  		</td>  		<td>  			<p>51.228.99060/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto   			</p>  		</td>  		<td>  			<p>EOL  			Fazenda Vera Cruz</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto   			</p>  		</td>  		<td>  			<p>Portaria  			MME nº 21, de 28/01/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido   			</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução da obra</p>  		</td>  		<td>  			<p>31/08/2014  			a 01/01/2016</p>  		</td>  	</tr>  </table>
+| Nome empresarial | Engecampo Engenharia Ltda |
+| --- | --- |
+| CNPJ | 91.894.774/0001-69 |
+| Número da Matrícula CEI | 51.228.99060/73 |
+| Nome do projeto | EOL Fazenda Vera Cruz |
+| Número da portaria de aprovação do projeto | Portaria MME nº 21, de 28/01/2015 |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução da obra | 31/08/2014 a 01/01/2016 |
 
 **Art. 2º** A co-habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de quaisquer dos requisitos que condicionaram a concessão do regime.
 

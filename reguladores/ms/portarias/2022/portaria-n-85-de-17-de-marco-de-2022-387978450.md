@@ -31,7 +31,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 18 PA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Vitria Oftalmologia LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 84.154.467/0001-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3395227</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. Conselheiro Furtado Sala 08 e 10, nº 2.865, Ed Sintese 21, Bairro: São Braz, Belém/PA, CEP: 66.025-160.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 18 PA 02
+
+I - denominação: Vitria Oftalmologia LTDA
+
+II - CNPJ: 84.154.467/0001-86
+
+III - CNES: 3395227
+
+IV - endereço: Av. Conselheiro Furtado Sala 08 e 10, nº 2.865, Ed Sintese 21, Bairro: São Braz, Belém/PA, CEP: 66.025-160.
 
 (NR)".
 

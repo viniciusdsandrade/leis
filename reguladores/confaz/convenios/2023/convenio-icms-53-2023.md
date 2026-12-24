@@ -31,7 +31,11 @@ I – os itens 1.0 a 3.0 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>17.001.00</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00 </p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>17.002.00</p> </td> <td> <p>1806.31.10</p> </td> <td> <p>Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>17.003.00</p> </td> <td> <p>1806.32.10</p> </td> <td> <p>Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1.0 | 17.001.00 | 1704.90.10 | Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00 |
+| 2.0 | 17.002.00 | 1806.31.10 | Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg |
+| 3.0 | 17.003.00 | 1806.32.10 | Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg |
 
 ”;
 
@@ -39,7 +43,9 @@ II - o item 2.0 do Anexo XXII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>23.002.00</p> </td> <td> <p>1806</p> <p>1901</p> <p>2106</p> <p>0404</p> </td> <td> <p>Preparados para fabricação de sorvete em máquina</p> <p> </p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 2.0 | 23.002.00 | 1806<br>1901<br>2106<br>0404 | Preparados para fabricação de sorvete em máquina |
 
 ”;
 
@@ -47,7 +53,11 @@ III – os itens 1 a 3 em “CHOCOLATES CONSTANTES DO ANEXO XVII” do Anexo XXV
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>17.001.00</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00 </p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>17.002.00</p> </td> <td> <p>1806.31.10</p> </td> <td> <p>Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>17.003.00</p> </td> <td> <p>1806.32.10</p> </td> <td> <p>Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1 | 17.001.00 | 1704.90.10 | Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00 |
+| 2 | 17.002.00 | 1806.31.10 | Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg |
+| 3 | 17.003.00 | 1806.32.10 | Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg |
 
 ”.
 
@@ -57,7 +67,15 @@ I – os itens 1.1, 1.2, 1.3, 2.1, 2.2, 2.3 e 3.1 ao Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>17.001.01</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00</p> </td> </tr><tr><td> <p>1.2</p> </td> <td> <p>17.001.02</p> </td> <td> <p>1704.90.90</p> </td> <td> <p>Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.008.00</p> </td> </tr><tr><td> <p>1.3</p> </td> <td> <p>17.001.03</p> </td> <td> <p>1704.90.90</p> </td> <td> <p>Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.008.00</p> </td> </tr><tr><td> <p>2.1</p> </td> <td> <p>17.002.01</p> </td> <td> <p>1806.31.10</p> </td> <td> <p>Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>2.2</p> </td> <td> <p>17.002.02</p> </td> <td> <p>1806.31.20</p> </td> <td> <p>Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td> <p>2.3</p> </td> <td> <p>17.002.03</p> </td> <td> <p>1806.31.20</p> </td> <td> <p>Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>3.1</p> </td> <td> <p>17.003.01</p> </td> <td> <p>1806.32.20</p> </td> <td> <p>Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1.1 | 17.001.01 | 1704.90.10 | Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00 |
+| 1.2 | 17.001.02 | 1704.90.90 | Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.008.00 |
+| 1.3 | 17.001.03 | 1704.90.90 | Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.008.00 |
+| 2.1 | 17.002.01 | 1806.31.10 | Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg |
+| 2.2 | 17.002.02 | 1806.31.20 | Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg |
+| 2.3 | 17.002.03 | 1806.31.20 | Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg |
+| 3.1 | 17.003.01 | 1806.32.20 | Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg |
 
 ”;
 
@@ -65,7 +83,15 @@ II – os itens 1.1, 1.2, 1.3, 2.1, 2.2, 2.3 e 3.1 aos “CHOCOLATES CONSTANTES 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>17.001.01</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00</p> </td> </tr><tr><td> <p>1.2</p> </td> <td> <p>17.001.02</p> </td> <td> <p>1704.90.90</p> </td> <td> <p>Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.008.00</p> </td> </tr><tr><td> <p>1.3</p> </td> <td> <p>17.001.03</p> </td> <td> <p>1704.90.90</p> </td> <td> <p>Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.008.00</p> </td> </tr><tr><td> <p>2.1</p> </td> <td> <p>17.002.01</p> </td> <td> <p>1806.31.10</p> </td> <td> <p>Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>2.2</p> </td> <td> <p>17.002.02</p> </td> <td> <p>1806.31.20</p> </td> <td> <p>Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td> <p>2.3</p> </td> <td> <p>17.002.03</p> </td> <td> <p>1806.31.20</p> </td> <td> <p>Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>3.1</p> </td> <td> <p>17.003.01</p> </td> <td> <p>1806.32.20</p> </td> <td> <p>Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1.1 | 17.001.01 | 1704.90.10 | Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00 |
+| 1.2 | 17.001.02 | 1704.90.90 | Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.008.00 |
+| 1.3 | 17.001.03 | 1704.90.90 | Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.008.00 |
+| 2.1 | 17.002.01 | 1806.31.10 | Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg |
+| 2.2 | 17.002.02 | 1806.31.20 | Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg |
+| 2.3 | 17.002.03 | 1806.31.20 | Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg |
+| 3.1 | 17.003.01 | 1806.32.20 | Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg |
 
 ”.
 

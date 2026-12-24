@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44438/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44438/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44438"
-sha256_texto: "d51e602194d4bde87f8712a89a9065d03405ad3ae3f526ea2f5ada5e9ac625f4"
+sha256_texto: "91a3383c2fce706964bc98147b2795e09f682315dbe64d51f3796659948abbab"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 44, de 31 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, no uso das atribu
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>GRACIELA ROMUALDO DE BARROS </p>    </td>    <td>    <p>313.870.768-84 </p>    </td>    <td>    <p>10813.720479/2013-16 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| GRACIELA ROMUALDO DE BARROS | 313.870.768-84 | 10813.720479/2013-16 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

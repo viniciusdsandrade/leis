@@ -41,7 +41,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.2 Por programas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>64.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>34.550.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>5.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>105.650.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 64.000.000 |
+| Carta de Crédito Individual | 34.550.000 |
+| Carta de Crédito Associativo | 300.000 |
+| Pró-Cotista | 5.500.000 |
+| Pró-Moradia | 1.300.000 |
+| TOTAL | 105.650.000 |
 
 " (NR)
 

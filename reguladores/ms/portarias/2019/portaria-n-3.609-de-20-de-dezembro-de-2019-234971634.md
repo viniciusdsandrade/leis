@@ -53,6 +53,75 @@ Considerando a decisão da 11ª Reunião da Comissão Intergestores Tripartite-C
 
 JOÃO GABBARDO DOS REIS
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>UF</p></td><td><p>Resolução CIB</p></td></tr><tr><td><p>AM</p></td><td><p>Resolução nº 99, de 6 de novembro de 2019</p></td></tr></table>
+| ANEXO I |  |
+| --- | --- |
+| UF | Resolução CIB |
+| AM | Resolução nº 99, de 6 de novembro de 2019 |
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p>ANEXO II</p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>SES/AM</p></td><td><p>9.243.153,36</p></td></tr><tr><td><p>AM</p></td><td><p>130002</p></td><td><p>Alvarães</p></td><td><p>251.364,36</p></td></tr><tr><td><p>AM</p></td><td><p>130006</p></td><td><p>Amaturá</p></td><td><p>97.566,84</p></td></tr><tr><td><p>AM</p></td><td><p>130008</p></td><td><p>Anamã</p></td><td><p>102.464,16</p></td></tr><tr><td><p>AM</p></td><td><p>130010</p></td><td><p>Anori</p></td><td><p>140.766,12</p></td></tr><tr><td><p>AM</p></td><td><p>130014</p></td><td><p>Apuí</p></td><td><p>212.891,88</p></td></tr><tr><td><p>AM</p></td><td><p>130020</p></td><td><p>Atalaia do Norte</p></td><td><p>158.468,52</p></td></tr><tr><td><p>AM</p></td><td><p>130030</p></td><td><p>Autazes</p></td><td><p>406.315,80</p></td></tr><tr><td><p>AM</p></td><td><p>130040</p></td><td><p>Barcelos</p></td><td><p>216.456,12</p></td></tr><tr><td><p>AM</p></td><td><p>130050</p></td><td><p>Barreirinha</p></td><td><p>188.621,16</p></td></tr><tr><td><p>AM</p></td><td><p>130060</p></td><td><p>Benjamin Constant</p></td><td><p>288.063,12</p></td></tr><tr><td><p>AM</p></td><td><p>130063</p></td><td><p>Beruri</p></td><td><p>113.488,44</p></td></tr><tr><td><p>AM</p></td><td><p>130068</p></td><td><p>Boa Vista do Ramos</p></td><td><p>128.826,48</p></td></tr><tr><td><p>AM</p></td><td><p>130070</p></td><td><p>Boca do Acre</p></td><td><p>204.372,48</p></td></tr><tr><td><p>AM</p></td><td><p>130080</p></td><td><p>Borba</p></td><td><p>446.193,96</p></td></tr><tr><td><p>AM</p></td><td><p>130083</p></td><td><p>Caapiranga</p></td><td><p>96.408,00</p></td></tr><tr><td><p>AM</p></td><td><p>130090</p></td><td><p>Canutama</p></td><td><p>92.630,20</p></td></tr><tr><td><p>AM</p></td><td><p>130100</p></td><td><p>Carauari</p></td><td><p>197.508,84</p></td></tr><tr><td><p>AM</p></td><td><p>130110</p></td><td><p>Careiro</p></td><td><p>298.070,03</p></td></tr><tr><td><p>AM</p></td><td><p>130115</p></td><td><p>Careiro da Várzea</p></td><td><p>256.925,04</p></td></tr><tr><td><p>AM</p></td><td><p>130120</p></td><td><p>Coari</p></td><td><p>858.920,40</p></td></tr><tr><td><p>AM</p></td><td><p>130130</p></td><td><p>Codajás</p></td><td><p>166.345,66</p></td></tr><tr><td><p>AM</p></td><td><p>130140</p></td><td><p>Eirunepé</p></td><td><p>208.630,24</p></td></tr><tr><td><p>AM</p></td><td><p>130150</p></td><td><p>Envira</p></td><td><p>135.859,20</p></td></tr><tr><td><p>AM</p></td><td><p>130160</p></td><td><p>Fonte Boa</p></td><td><p>178.327,80</p></td></tr><tr><td><p>AM</p></td><td><p>130165</p></td><td><p>Guajará</p></td><td><p>97.707,22</p></td></tr><tr><td><p>AM</p></td><td><p>130170</p></td><td><p>Humaitá</p></td><td><p>544.541,88</p></td></tr><tr><td><p>AM</p></td><td><p>130180</p></td><td><p>Ipixuna</p></td><td><p>169.228,02</p></td></tr><tr><td><p>AM</p></td><td><p>130185</p></td><td><p>Iranduba</p></td><td><p>670.830,24</p></td></tr><tr><td><p>AM</p></td><td><p>130190</p></td><td><p>Itacoatiara</p></td><td><p>795.836,38</p></td></tr><tr><td><p>AM</p></td><td><p>130195</p></td><td><p>Itamarati</p></td><td><p>54.996,60</p></td></tr><tr><td><p>AM</p></td><td><p>130200</p></td><td><p>Itapiranga</p></td><td><p>92.911,44</p></td></tr><tr><td><p>AM</p></td><td><p>130210</p></td><td><p>Japurá</p></td><td><p>195.818,16</p></td></tr><tr><td><p>AM</p></td><td><p>130220</p></td><td><p>Juruá</p></td><td><p>94.674,00</p></td></tr><tr><td><p>AM</p></td><td><p>130230</p></td><td><p>Jutaí</p></td><td><p>278.513,76</p></td></tr><tr><td><p>AM</p></td><td><p>130240</p></td><td><p>Lábrea</p></td><td><p>268.268,78</p></td></tr><tr><td><p>AM</p></td><td><p>130250</p></td><td><p>Manacapuru</p></td><td><p>984.827,52</p></td></tr><tr><td><p>AM</p></td><td><p>130255</p></td><td><p>Manaquiri</p></td><td><p>240.869,34</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>Manaus</p></td><td><p>15.244.804,84</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td><td><p>381.314,76</p></td></tr><tr><td><p>AM</p></td><td><p>130280</p></td><td><p>Maraã</p></td><td><p>110.815,38</p></td></tr><tr><td><p>AM</p></td><td><p>130290</p></td><td><p>Maués</p></td><td><p>433.617,60</p></td></tr><tr><td><p>AM</p></td><td><p>130300</p></td><td><p>Nhamundá</p></td><td><p>124.993,96</p></td></tr><tr><td><p>AM</p></td><td><p>130310</p></td><td><p>Nova Olinda do Norte</p></td><td><p>253.923,96</p></td></tr><tr><td><p>AM</p></td><td><p>130320</p></td><td><p>Novo Airão</p></td><td><p>226.401,48</p></td></tr><tr><td><p>AM</p></td><td><p>130330</p></td><td><p>Novo Aripuanã</p></td><td><p>235.650,60</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>Parintins</p></td><td><p>793.409,04</p></td></tr><tr><td><p>AM</p></td><td><p>130350</p></td><td><p>Pauini</p></td><td><p>180.359,40</p></td></tr><tr><td><p>AM</p></td><td><p>130353</p></td><td><p>Presidente Figueiredo</p></td><td><p>578.286,60</p></td></tr><tr><td><p>AM</p></td><td><p>130356</p></td><td><p>Rio Preto da Eva</p></td><td><p>286.837,08</p></td></tr><tr><td><p>AM</p></td><td><p>130360</p></td><td><p>Santa Isabel do Rio Negro</p></td><td><p>221.327,88</p></td></tr><tr><td><p>AM</p></td><td><p>130370</p></td><td><p>Santo Antônio do Içá</p></td><td><p>137.988,50</p></td></tr><tr><td><p>AM</p></td><td><p>130380</p></td><td><p>São Gabriel da Cachoeira</p></td><td><p>266.426,94</p></td></tr><tr><td><p>AM</p></td><td><p>130390</p></td><td><p>São Paulo de Olivença</p></td><td><p>227.521,06</p></td></tr><tr><td><p>AM</p></td><td><p>130395</p></td><td><p>São Sebastião do Uatumã</p></td><td><p>80.257,58</p></td></tr><tr><td><p>AM</p></td><td><p>130400</p></td><td><p>Silves</p></td><td><p>91.635,60</p></td></tr><tr><td><p>AM</p></td><td><p>130406</p></td><td><p>Tabatinga</p></td><td><p>380.537,30</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>116.648,64</p></td></tr><tr><td><p>AM</p></td><td><p>130420</p></td><td><p>Tefé</p></td><td><p>445.321,20</p></td></tr><tr><td><p>AM</p></td><td><p>130423</p></td><td><p>Tonantins</p></td><td><p>116.660,52</p></td></tr><tr><td><p>AM</p></td><td><p>130426</p></td><td><p>Uarini</p></td><td><p>80.299,44</p></td></tr><tr><td><p>AM</p></td><td><p>130430</p></td><td><p>Urucará</p></td><td><p>153.252,48</p></td></tr><tr><td><p>AM</p></td><td><p>130440</p></td><td><p>Urucurituba</p></td><td><p>132.445,04</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL:</p></td><td><p>40.478.398,43</p></td></tr></table>
+|  |  | ANEXO II |  |
+| --- | --- | --- | --- |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| AM | 130000 | SES/AM | 9.243.153,36 |
+| AM | 130002 | Alvarães | 251.364,36 |
+| AM | 130006 | Amaturá | 97.566,84 |
+| AM | 130008 | Anamã | 102.464,16 |
+| AM | 130010 | Anori | 140.766,12 |
+| AM | 130014 | Apuí | 212.891,88 |
+| AM | 130020 | Atalaia do Norte | 158.468,52 |
+| AM | 130030 | Autazes | 406.315,80 |
+| AM | 130040 | Barcelos | 216.456,12 |
+| AM | 130050 | Barreirinha | 188.621,16 |
+| AM | 130060 | Benjamin Constant | 288.063,12 |
+| AM | 130063 | Beruri | 113.488,44 |
+| AM | 130068 | Boa Vista do Ramos | 128.826,48 |
+| AM | 130070 | Boca do Acre | 204.372,48 |
+| AM | 130080 | Borba | 446.193,96 |
+| AM | 130083 | Caapiranga | 96.408,00 |
+| AM | 130090 | Canutama | 92.630,20 |
+| AM | 130100 | Carauari | 197.508,84 |
+| AM | 130110 | Careiro | 298.070,03 |
+| AM | 130115 | Careiro da Várzea | 256.925,04 |
+| AM | 130120 | Coari | 858.920,40 |
+| AM | 130130 | Codajás | 166.345,66 |
+| AM | 130140 | Eirunepé | 208.630,24 |
+| AM | 130150 | Envira | 135.859,20 |
+| AM | 130160 | Fonte Boa | 178.327,80 |
+| AM | 130165 | Guajará | 97.707,22 |
+| AM | 130170 | Humaitá | 544.541,88 |
+| AM | 130180 | Ipixuna | 169.228,02 |
+| AM | 130185 | Iranduba | 670.830,24 |
+| AM | 130190 | Itacoatiara | 795.836,38 |
+| AM | 130195 | Itamarati | 54.996,60 |
+| AM | 130200 | Itapiranga | 92.911,44 |
+| AM | 130210 | Japurá | 195.818,16 |
+| AM | 130220 | Juruá | 94.674,00 |
+| AM | 130230 | Jutaí | 278.513,76 |
+| AM | 130240 | Lábrea | 268.268,78 |
+| AM | 130250 | Manacapuru | 984.827,52 |
+| AM | 130255 | Manaquiri | 240.869,34 |
+| AM | 130260 | Manaus | 15.244.804,84 |
+| AM | 130270 | Manicoré | 381.314,76 |
+| AM | 130280 | Maraã | 110.815,38 |
+| AM | 130290 | Maués | 433.617,60 |
+| AM | 130300 | Nhamundá | 124.993,96 |
+| AM | 130310 | Nova Olinda do Norte | 253.923,96 |
+| AM | 130320 | Novo Airão | 226.401,48 |
+| AM | 130330 | Novo Aripuanã | 235.650,60 |
+| AM | 130340 | Parintins | 793.409,04 |
+| AM | 130350 | Pauini | 180.359,40 |
+| AM | 130353 | Presidente Figueiredo | 578.286,60 |
+| AM | 130356 | Rio Preto da Eva | 286.837,08 |
+| AM | 130360 | Santa Isabel do Rio Negro | 221.327,88 |
+| AM | 130370 | Santo Antônio do Içá | 137.988,50 |
+| AM | 130380 | São Gabriel da Cachoeira | 266.426,94 |
+| AM | 130390 | São Paulo de Olivença | 227.521,06 |
+| AM | 130395 | São Sebastião do Uatumã | 80.257,58 |
+| AM | 130400 | Silves | 91.635,60 |
+| AM | 130406 | Tabatinga | 380.537,30 |
+| AM | 130410 | Tapauá | 116.648,64 |
+| AM | 130420 | Tefé | 445.321,20 |
+| AM | 130423 | Tonantins | 116.660,52 |
+| AM | 130426 | Uarini | 80.299,44 |
+| AM | 130430 | Urucará | 153.252,48 |
+| AM | 130440 | Urucurituba | 132.445,04 |
+|  |  | TOTAL: | 40.478.398,43 |

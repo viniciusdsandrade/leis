@@ -23,7 +23,23 @@ Considerando a deliberação do Comitê Central de Alienação de Imóveis da Un
 
 **Art. 1º** Autorizar a doação, com encargo, ao Município de Fortaleza, de 14 (catorze) imóveis da União (especificados logo abaixo), não contínuos, e registrados todos no 6° Ofício de Registro de Imóveis da Comarca de Fortaleza, em que consta os respectivos memoriais descritivos, no total de 112.803,53 m², localizados no Bairro Cajazeiras:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Matrícula no 6° Ofício</p></td><td><p>Processo no SEI</p></td><td><p>Área (m2)</p></td></tr><tr><td><p>1</p></td><td><p>55.337</p></td><td><p>04988.201646/2015-91</p></td><td><p>495,00</p></td></tr><tr><td><p>2</p></td><td><p>55.338</p></td><td><p>04988.201641/2015-69</p></td><td><p>495,00</p></td></tr><tr><td><p>3</p></td><td><p>55.339</p></td><td><p>04988.201758/2015-42</p></td><td><p>5.942,45</p></td></tr><tr><td><p>4</p></td><td><p>4090</p></td><td><p>04988.201774/2015-35</p></td><td><p>2.590,50</p></td></tr><tr><td><p>5</p></td><td><p>4092</p></td><td><p>04988.201773/2015-91</p></td><td><p>5.709,00</p></td></tr><tr><td><p>6</p></td><td><p>4091</p></td><td><p>04988.201761/2015-66</p></td><td><p>891,00</p></td></tr><tr><td><p>7</p></td><td><p>4095</p></td><td><p>04988.201767/2015-33</p></td><td><p>2772,00</p></td></tr><tr><td><p>8</p></td><td><p>4096</p></td><td><p>04988.201775/2015-80</p></td><td><p>300,37</p></td></tr><tr><td><p>9</p></td><td><p>5270</p></td><td><p>04988.201776/2015-24</p></td><td><p>459,33</p></td></tr><tr><td><p>10</p></td><td><p>5271</p></td><td><p>04988.201777/2015-79</p></td><td><p>4059,00</p></td></tr><tr><td><p>11</p></td><td><p>5272</p></td><td><p>04988.201778/2015-13</p></td><td><p>1831,12</p></td></tr><tr><td><p>12</p></td><td><p>4929</p><p>(contem uma parte em área não edificante)</p></td><td><p>04988.201606/2015-40</p></td><td><p>86.390,80</p></td></tr><tr><td><p>13</p></td><td><p>4093</p><p>(contem uma parte em área não edificante)</p></td><td><p>04988.201634/2015-67</p></td><td><p>396,00</p></td></tr><tr><td><p>14</p></td><td><p>55.988</p><p>(contem uma parte em área não edificante)</p></td><td><p>04988.201590/2015-75</p><p></p></td><td><p>471,96</p></td></tr><tr><td><p>Área total</p></td><td><p>112.803,53</p></td></tr></table>
+|  | Matrícula no 6° Ofício | Processo no SEI | Área (m2) |
+| --- | --- | --- | --- |
+| 1 | 55.337 | 04988.201646/2015-91 | 495,00 |
+| 2 | 55.338 | 04988.201641/2015-69 | 495,00 |
+| 3 | 55.339 | 04988.201758/2015-42 | 5.942,45 |
+| 4 | 4090 | 04988.201774/2015-35 | 2.590,50 |
+| 5 | 4092 | 04988.201773/2015-91 | 5.709,00 |
+| 6 | 4091 | 04988.201761/2015-66 | 891,00 |
+| 7 | 4095 | 04988.201767/2015-33 | 2772,00 |
+| 8 | 4096 | 04988.201775/2015-80 | 300,37 |
+| 9 | 5270 | 04988.201776/2015-24 | 459,33 |
+| 10 | 5271 | 04988.201777/2015-79 | 4059,00 |
+| 11 | 5272 | 04988.201778/2015-13 | 1831,12 |
+| 12 | 4929<br>(contem uma parte em área não edificante) | 04988.201606/2015-40 | 86.390,80 |
+| 13 | 4093<br>(contem uma parte em área não edificante) | 04988.201634/2015-67 | 396,00 |
+| 14 | 55.988<br>(contem uma parte em área não edificante) | 04988.201590/2015-75 | 471,96 |
+| Área total | 112.803,53 |  |  |
 
 **Art. 2º** A doação de que trata o art. 1º será efetivada para fins de execução do Projeto de Regularização Fundiária de Interesse Social, em benefício de aproximadamente 715 famílias, na comunidade Che Guevara, que utilizam a área predominantemente para moradia, como também para a prática do comércio no âmbito local.
 

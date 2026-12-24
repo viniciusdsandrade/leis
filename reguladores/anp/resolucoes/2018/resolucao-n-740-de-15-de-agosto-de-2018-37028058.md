@@ -35,7 +35,12 @@ I - as amostras-testemunha, pelo prazo mínimo de três meses, a contar da data 
 
 "Tabela V - Especificações do EAC, do EHC e do EHCP1
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td><p>EHCP2</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>NBR</p></td><td><p>ASTM/EN/ISO</p></td></tr><tr><td><p>................................</p></td><td><p>...................</p></td><td><p>........</p></td><td><p>.........</p></td><td><p>..........</p></td><td><p>........</p></td><td><p>.............</p></td></tr><tr><td><p>Teor de metanol, máx. 21, 22</p></td><td><p>% volume</p></td><td><p>0,5</p></td><td><p>16041</p></td><td><p>1388-8</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC | EHCP2 |  |  |
+|  |  |  |  |  | NBR | ASTM/EN/ISO |
+| ................................ | ................... | ........ | ......... | .......... | ........ | ............. |
+| Teor de metanol, máx. 21, 22 | % volume | 0,5 | 16041 | 1388-8 |  |  |
 
 ....................................................................................................................................................." (NR)
 

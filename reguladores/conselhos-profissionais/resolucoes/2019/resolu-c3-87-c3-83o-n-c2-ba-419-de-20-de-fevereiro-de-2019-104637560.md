@@ -29,7 +29,10 @@ CONSIDERANDO o parecer favorável da Câmara de Controle Interno do Conselho Reg
 
 **Art. 1º** - Abrir Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade de Santa Catarina, para o exercício financeiro de 2019, no valor de R$ 1.000.000,00 (um milhão de reais);
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>PROJETO</p></td></tr><tr><td><p>6.3.2.1.01.01.002</p></td><td><p>REFORMAS</p></td><td><p>R$ 1.000.000,00</p></td><td><p>5007</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>R$ 1.000.000,00</p></td><td></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | PROJETO |
+| --- | --- | --- | --- |
+| 6.3.2.1.01.01.002 | REFORMAS | R$ 1.000.000,00 | 5007 |
+| TOTAL |  | R$ 1.000.000,00 |  |
 
 Parágrafo Único - Para a abertura do presente "Crédito Adicional Suplementar" serão utilizados recursos provenientes do SUPERÁVIT FINANCEIRO APURADO NO BALANÇO PATRIMONIAL DO EXERCÍCIO ANTERIOR.
 

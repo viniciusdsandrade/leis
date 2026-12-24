@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53726/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53726/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53726"
-sha256_texto: "1cbcc2989cd7fc297c3a5faa40b92fe7b3dd17ec909f32a1d4f21b6ebe8ccb48"
+sha256_texto: "51f5b28cbfcae04df57f54b1d8d79531bc8ed0f6bab4cf7b93a1d7e58eb59125"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 34, de 27 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA, no uso da competência conf
 
 **Art. 1º** Autorizar a inclusão no Registro de Ajudantes de Despachante Aduaneiro da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALINE  			DIAS WITCEL</p>  		</td>  		<td>  			<p>074.387.929-51</p>  		</td>  		<td>  			<p>10926-720.899/2014-14</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ALINE DIAS WITCEL | 074.387.929-51 | 10926-720.899/2014-14 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retro mencionado também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior CADADUANA, para fins da sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o art. 9º, § 1º da IN RFB 1.273, de 8 de junho de 2012.
 

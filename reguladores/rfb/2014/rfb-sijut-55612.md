@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55612/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55612/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55612"
-sha256_texto: "10b6ba683bfa366c7240a96962616c660901177244eb348ac7bc6ae3567c9ce5"
+sha256_texto: "06627eb0e8f85e2c776eda1d9df78ae1d7a1aa66bb4433f5d4a001330f4f6f75"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PAL nº 7, de 25 de agosto de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PALMAS/TO, no uso das atribuições q
 
 **Art. 1º** CANCELAR as Certidões Conjunta Positiva com Efeitos de Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União abaixo discriminadas, emitidas indevidamente em favor do contribuinte TEC CENTER COMERCIAL LTDA - EPP, CNPJ nº 05.063.935/0001-30, tudo de acordo com o Despacho Decisório 709/2014 – DRF/PAL/TO, exarado no processo nº 11843.720101/2014-17.
 
-<table>   <tr>    <td>    <p>Código de Controle da    Certidão</p>    </td>    <td>    <p>Data de emissão</p>    </td>    <td>    <p>Hora da Emissão</p>    </td>   </tr>   <tr>    <td>    <p>0EBA.BA16.E9F9.FCAC</p>    </td>    <td>    <p>21/05/2014</p>    </td>    <td>    <p>09:08:00</p>    </td>   </tr>   <tr>    <td>    <p>BC95.31DB.E4A6.087F</p>    </td>    <td>    <p>21/05/2014</p>    </td>    <td>    <p>09:12:02</p>    </td>   </tr>   <tr>    <td>    <p>B5F2.D824.83E2.68B8</p>    </td>    <td>    <p>23/05/2014</p>    </td>    <td>    <p>10:11:54</p>    </td>   </tr>  </table>
+| Código de Controle da Certidão | Data de emissão | Hora da Emissão |
+| --- | --- | --- |
+| 0EBA.BA16.E9F9.FCAC | 21/05/2014 | 09:08:00 |
+| BC95.31DB.E4A6.087F | 21/05/2014 | 09:12:02 |
+| B5F2.D824.83E2.68B8 | 23/05/2014 | 10:11:54 |
 
 Art. 2º- Este Ato Declaratório Executivo entrará em vigor na data de sua publicação.
 

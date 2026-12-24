@@ -41,4 +41,14 @@ MARCOS HELENO GUERSON DE OLIVEIRA JUNIOR
 
 Tabela 1 - Tolerância individual (T)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conteúdo Nominal Qn (g ou ml)</p></td>      <td rowspan="1" colspan="1"><p>Percentual de Qn</p></td>      <td rowspan="1" colspan="1"><p>g ou ml</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 a 50</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50 a 100</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>13,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100 a 200</p></td>      <td rowspan="1" colspan="1"><p>13,5</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>200 a 300</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>300 a 500</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>500 a 1000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1000 a 10000</p></td>      <td rowspan="1" colspan="1"><p>4,5</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10000 a 15000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15000 a 25000</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Conteúdo Nominal Qn (g ou ml) | Percentual de Qn | g ou ml |
+| --- | --- | --- |
+| 5 a 50 | 27 | - |
+| 50 a 100 | - | 13,5 |
+| 100 a 200 | 13,5 | - |
+| 200 a 300 | - | 27 |
+| 300 a 500 | 9 | - |
+| 500 a 1000 | - | 45 |
+| 1000 a 10000 | 4,5 | - |
+| 10000 a 15000 | - | 450 |
+| 15000 a 25000 | 3 | - |

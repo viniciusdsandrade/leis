@@ -39,9 +39,19 @@ BANCO DE PELE: 24.19
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 53 13 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Pele do Hospital Universitário Evangélico Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 53 13 PR 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Luiz Henrique Auerswald Calomeno, Cirurgião Plástico, CRM 7920 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Marcelus Vinicius de Araujo Santos Nigro, Cirurgião Geral e Plástico, CRM-PR 16678.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Banco de Pele do Hospital Universitário Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - Endereço: Rua Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
+
+I - Responsável Técnico: Luiz Henrique Auerswald Calomeno, Cirurgião Plástico, CRM 7920 - PR;
+
+II - Responsável Técnico Substituto: Marcelus Vinicius de Araujo Santos Nigro, Cirurgião Geral e Plástico, CRM-PR 16678.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

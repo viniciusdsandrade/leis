@@ -23,13 +23,31 @@ O CAPITÃO DOS PORTOS DA AMAZÔNIA OCIDENTAL, no uso das atribuições que lhe s
 
 **Art. 1º** Autorizar o tráfego de comboio formado por 15 barcaças (arranjo geométrico das barcaças no dispositivo de 3 x 5) e empurrador fluvial do Tipo 1, de acordo com as características abaixo listadas, entre os trechos dos municípios de Borba - AM a Parintins-AM, devendo ser observadas as restrições para navegação noturna contidas nas Normas e Procedimentos da Capitania Fluvial - NPCF/CFAOC, bem como o calado máximo recomendado de acordo com o nível da régua do Rio Madeira.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Empurrador Fluvial Tipo 1</strong></p></td>     </tr>    </tbody>   </table>
+**Empurrador Fluvial Tipo 1**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comprimento Total</p></td>      <td rowspan="1" colspan="1"><p>30,55 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boca Moldada</p></td>      <td rowspan="1" colspan="1"><p>10,00 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontal Moldado</p></td>      <td rowspan="1" colspan="1"><p>2,90 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calado Carregado</p></td>      <td rowspan="1" colspan="1"><p>2,52 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deslocamento Leve</p></td>      <td rowspan="1" colspan="1"><p>268,6 t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deslocamento Carregado</p></td>      <td rowspan="1" colspan="1"><p>547,9 t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte Bruto</p></td>      <td rowspan="1" colspan="1"><p>279,3 t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arqueação Bruta</p></td>      <td rowspan="1" colspan="1"><p>341</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arqueação Líquida</p></td>      <td rowspan="1" colspan="1"><p>208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de Motores</p></td>      <td rowspan="1" colspan="1"><p>3 x 1.138 HP (BB, Central e BE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potência Instalada</p></td>      <td rowspan="1" colspan="1"><p>3.414 HP (2.511 kW)</p></td>     </tr>    </tbody>   </table>
+| Comprimento Total | 30,55 m |
+| --- | --- |
+| Boca Moldada | 10,00 m |
+| Pontal Moldado | 2,90 m |
+| Calado Carregado | 2,52 m |
+| Deslocamento Leve | 268,6 t |
+| Deslocamento Carregado | 547,9 t |
+| Porte Bruto | 279,3 t |
+| Arqueação Bruta | 341 |
+| Arqueação Líquida | 208 |
+| Quantidade de Motores | 3 x 1.138 HP (BB, Central e BE) |
+| Potência Instalada | 3.414 HP (2.511 kW) |
 
 \- Características do comboio formado por empurrador fluvial Tipo 1 e por 15 barcaças de arranjo geométrico 3 (sentido transversal) x 5 (sentido longitudinal), com comprimento total de 340,55 m e boca máxima de 36,00 m, conforme a seguintes características:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de Barcaças</p></td>      <td rowspan="1" colspan="1"><p>15 unidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comprimento Total do Comboio</p></td>      <td rowspan="1" colspan="1"><p>340,55 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boca Máxima do Comboio</p></td>      <td rowspan="1" colspan="1"><p>36,00 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calado Carregado do Empurrador</p></td>      <td rowspan="1" colspan="1"><p>2,52 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calado Carregado das Balsas</p></td>      <td rowspan="1" colspan="1"><p>4,08 m</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deslocamento Total do comboio carregado</p></td>      <td rowspan="1" colspan="1"><p>39.433,28 t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deslocamento Total do comboio descarregado</p></td>      <td rowspan="1" colspan="1"><p>5.380,00 t</p></td>     </tr>    </tbody>   </table>
+| Quantidade de Barcaças | 15 unidades |
+| --- | --- |
+| Comprimento Total do Comboio | 340,55 m |
+| Boca Máxima do Comboio | 36,00 m |
+| Calado Carregado do Empurrador | 2,52 m |
+| Calado Carregado das Balsas | 4,08 m |
+| Deslocamento Total do comboio carregado | 39.433,28 t |
+| Deslocamento Total do comboio descarregado | 5.380,00 t |
 
 **Art. 2º** Esta Portaria entra em vigor na presente data.
 

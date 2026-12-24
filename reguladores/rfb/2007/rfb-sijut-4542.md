@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4542/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4542/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4542"
-sha256_texto: "cab5f2f0de0070470b27b36dc1f7569c967cc3a14e84f11a31506771825185f4"
+sha256_texto: "c9df02edb461eb2d4db5f311ad154fbf13826196661a6c08ec65d303889b9523"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 36, de 30 de agosto de 2007
@@ -33,4 +33,15 @@ ANEXO ÚNICO
 
 MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 18/05/2005 à 15/06/2005 MARKOFF De 671 a 1000 2206.00.90 D MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 16/06/2005 à 04/04/2006 MARKOFF De 671 a 1000 2206.00.90 Ex 01 D MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) A partir de 18/05/2005 CHOCOMARK De 671 a 1000 2208.90.00 L MARKO BONNEKAMPF De 671 a 1000 2208.90.00 L
 
-<table>    <tbody>      <tr>        <td rowspan="2">          <p>MARCA</p>          <p>COMERCIAL</p>        </td>        <td rowspan="2">          <p>CAPACIDADE</p>          <p>(mililitros)</p>        </td>        <td rowspan="2">          <strong>CÓDIGO</strong>          <p>TIPI</p>        </td>        <td>          <p>ENQUADRAMENTO</p>          <p>(letra)</p>        </td>      </tr>      <tr>        <td>          <p>18/05/2005</p>          <p>à</p>          <p>15/06/2005</p>        </td>      </tr>      <tr>        <td>          <p>MARKOFF</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2206.00.90</p>        </td>        <td>          <p>D</p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>MARCA</p>          <p>COMERCIAL</p>        </td>        <td rowspan="2">          <p>CAPACIDADE</p>          <p>(mililitros)</p>        </td>        <td rowspan="2">          <strong>CÓDIGO</strong>          <p>TIPI</p>        </td>        <td>          <p>ENQUADRAMENTO</p>          <p>(letra)</p>        </td>      </tr>      <tr>        <td>          <p>16/06/2005</p>          <p>à</p>          <p>04/04/2006</p>        </td>      </tr>      <tr>        <td>          <p>MARKOFF</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2206.00.90           Ex 01</p>        </td>        <td>          <p>D</p>        </td>      </tr>      <tr>        <td rowspan="2">          <p>MARCA</p>          <p>COMERCIAL</p>        </td>        <td rowspan="2">          <p>CAPACIDADE</p>          <p>(mililitros)</p>        </td>        <td rowspan="2">          <strong>CÓDIGO</strong>          <p>TIPI</p>        </td>        <td>          <p>ENQUADRAMENTO</p>          <p>(letra)</p>        </td>      </tr>      <tr>        <td>          <p>A           partir de 18/05/2005</p>        </td>      </tr>      <tr>        <td>          <p>CHOCOMARK</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2208.90.00</p>        </td>        <td>          <p>L</p>        </td>      </tr>      <tr>        <td>          <p>MARKO           BONNEKAMPF</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2208.90.00</p>        </td>        <td>          <p>L</p>        </td>      </tr>    </tbody>  </table>
+<table>
+<tr><td rowspan="2">MARCA<br>COMERCIAL</td><td rowspan="2">CAPACIDADE<br>(mililitros)</td><td rowspan="2"><strong>CÓDIGO</strong><br>TIPI</td><td>ENQUADRAMENTO<br>(letra)</td></tr>
+<tr><td>18/05/2005<br>à<br>15/06/2005</td></tr>
+<tr><td>MARKOFF</td><td>De 671 a 1000</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td rowspan="2">MARCA<br>COMERCIAL</td><td rowspan="2">CAPACIDADE<br>(mililitros)</td><td rowspan="2"><strong>CÓDIGO</strong><br>TIPI</td><td>ENQUADRAMENTO<br>(letra)</td></tr>
+<tr><td>16/06/2005<br>à<br>04/04/2006</td></tr>
+<tr><td>MARKOFF</td><td>De 671 a 1000</td><td>2206.00.90 Ex 01</td><td>D</td></tr>
+<tr><td rowspan="2">MARCA<br>COMERCIAL</td><td rowspan="2">CAPACIDADE<br>(mililitros)</td><td rowspan="2"><strong>CÓDIGO</strong><br>TIPI</td><td>ENQUADRAMENTO<br>(letra)</td></tr>
+<tr><td>A partir de 18/05/2005</td></tr>
+<tr><td>CHOCOMARK</td><td>De 671 a 1000</td><td>2208.90.00</td><td>L</td></tr>
+<tr><td>MARKO BONNEKAMPF</td><td>De 671 a 1000</td><td>2208.90.00</td><td>L</td></tr>
+</table>

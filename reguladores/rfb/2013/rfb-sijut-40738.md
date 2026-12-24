@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40738/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40738/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40738"
-sha256_texto: "0ea36757e950dde50775951906837347a45c647ee63684dbb874a72836e9e2ca"
+sha256_texto: "476311760cf24e0cb3dc5246ad360d40742c677c6496a41ff3459a2656c985c7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 105, de 19 de março de 2013
@@ -27,7 +27,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>PLASTIMPRESS ACABAMENTOS GRÁFICOS LTDA. </p>    </td>    <td>    <p>07.286.557/0001-80 </p>    </td>    <td>    <p>19515.720383/2013-97 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| PLASTIMPRESS ACABAMENTOS GRÁFICOS LTDA. | 07.286.557/0001-80 | 19515.720383/2013-97 |
 
 **Art. 3º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

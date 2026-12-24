@@ -23,19 +23,38 @@ O PRESIDENTE DA COMISSÃO PERMANENTE DE ANÁLISE DE BENFEITORIAS-CPAB, instituí
 
 **Art. 2º** Considerar como derivadas da ocupação de boa-fé e passível de indenização, as benfeitorias dos ocupantes não indígenas abaixo relacionados, instaladas em conformidade com o marco temporal:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>1</p></td><td><p>Francisco Carlos Rodrigues Martins</p></td><td><p>Fazenda Sayonara</p></td><td><p>23.962</p></td></tr><tr><td><p>2</p></td><td><p>2</p></td><td><p>Agropecuária Bensi Ltda</p></td><td><p>Fazenda Portal do Xingu</p></td><td><p>23.963</p></td></tr><tr><td><p>3</p></td><td><p>4</p></td><td><p>LAG Empreendimentos e Participações S/A</p></td><td><p>Fazenda Tropical do Xingu</p></td><td><p>23.965</p></td></tr><tr><td><p>4</p></td><td><p>15</p></td><td><p>Aldo Pedreschi Filho e outros</p></td><td><p>Fazenda Três Rios</p></td><td><p>23.960</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | Francisco Carlos Rodrigues Martins | Fazenda Sayonara | 23.962 |
+| 2 | 2 | Agropecuária Bensi Ltda | Fazenda Portal do Xingu | 23.963 |
+| 3 | 4 | LAG Empreendimentos e Participações S/A | Fazenda Tropical do Xingu | 23.965 |
+| 4 | 15 | Aldo Pedreschi Filho e outros | Fazenda Três Rios | 23.960 |
 
 **Art. 3º** Considerar como não passíveis de indenização as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados, pelo fato destes terem exercido a posse da área de modo a causar a degradação ambiental aliada à exploração predatória dos recursos naturais, em consonância ao inciso VI do Art. 5º da IN nº 02:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>5</p></td><td><p>Ataualpa Ribeiro Catalan</p></td><td><p>Pousada Rancho Xingu</p></td><td><p>23.966</p></td></tr><tr><td><p>2</p></td><td><p>6</p></td><td><p>Sergio Antônio Galvão Carneiro Duval</p></td><td><p>Pousada Kuluene (atual Canoa Velha)</p></td><td><p>23.967</p></td></tr><tr><td><p>3</p></td><td><p>6</p></td><td><p>Eduardo Jorge Silva Mendes</p></td><td><p>Pousada Mutum</p></td><td><p>23.968</p></td></tr><tr><td><p>4</p></td><td><p>8</p></td><td><p>Marcos Antonio Dias Jacinto</p></td><td><p>Fazenda Barranco Alto II</p></td><td><p>23.969</p></td></tr><tr><td><p>5</p></td><td><p>11</p></td><td><p>Espólio de Selmo Oliveira de Sousa</p></td><td><p>Fazenda Oliveira</p></td><td><p>23.971</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 5 | Ataualpa Ribeiro Catalan | Pousada Rancho Xingu | 23.966 |
+| 2 | 6 | Sergio Antônio Galvão Carneiro Duval | Pousada Kuluene (atual Canoa Velha) | 23.967 |
+| 3 | 6 | Eduardo Jorge Silva Mendes | Pousada Mutum | 23.968 |
+| 4 | 8 | Marcos Antonio Dias Jacinto | Fazenda Barranco Alto II | 23.969 |
+| 5 | 11 | Espólio de Selmo Oliveira de Sousa | Fazenda Oliveira | 23.971 |
 
 **Art. 4º** Considerar como não passíveis de indenização as benfeitorias dos ocupantes não indígenas abaixo relacionados, por terem sido instaladas posterior ao marco temporal. Adicionalmente, fica caracterizada a má-fé da ocupação, pelo fato dos ocupantes não indígenas terem exercido a posse da área sabendo que se tratava de terra indígena e de forma a causar degradação ambiental aliada à exploração predatória dos recursos naturais, em consonância aos incisos II, III, IV e VI do Art. 5º da IN nº 02
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>20</p></td><td><p>Gilberto Luiz dos Santos</p></td><td><p>Fazenda Santa Fé</p></td><td><p>23.973</p></td></tr><tr><td><p>2</p></td><td><p>21</p></td><td><p>Clarice Piacentini</p></td><td><p>Pousada Cotovelo do Xingu</p></td><td><p>23.974</p></td></tr><tr><td><p>3</p></td><td><p>22</p></td><td><p>Adelar Tafarel</p></td><td><p>Pousada do Sol</p></td><td><p>23.975</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 20 | Gilberto Luiz dos Santos | Fazenda Santa Fé | 23.973 |
+| 2 | 21 | Clarice Piacentini | Pousada Cotovelo do Xingu | 23.974 |
+| 3 | 22 | Adelar Tafarel | Pousada do Sol | 23.975 |
 
 **Art. 5º** Considerar como portadoras de valor de indenização nulo as seguintes ocupações dos não indígenas relacionados no quadro abaixo, tendo em vista que por ocasião do levantamento de campo não se constatou a existência de benfeitorias implantadas na área.
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>3</p></td><td><p>Vera Cruz Participações Ltda</p></td><td><p>Fazenda Vera Cruz</p></td><td><p>23.964</p></td></tr><tr><td><p>2</p></td><td><p>10</p></td><td><p>Marcos Antonio Dias Jacinto</p></td><td><p>Barranco Alto do Kuluene S/A</p></td><td><p>23.969</p></td></tr><tr><td><p>3</p></td><td><p>18</p></td><td><p>Celso Carlos Rochetto e outros</p></td><td><p>Fazenda Canaã</p></td><td><p>23.972</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 3 | Vera Cruz Participações Ltda | Fazenda Vera Cruz | 23.964 |
+| 2 | 10 | Marcos Antonio Dias Jacinto | Barranco Alto do Kuluene S/A | 23.969 |
+| 3 | 18 | Celso Carlos Rochetto e outros | Fazenda Canaã | 23.972 |
 
 **Art. 6º** Conforme determinado na IN nº 02 em seus Artigos 7º e 23, a Comissão de Pagamento deverá previamente ao ato indenizatório realizar a conferência das benfeitorias quanto a sua existência, estado de conservação e atendimento às normas ambientais vigentes.
 

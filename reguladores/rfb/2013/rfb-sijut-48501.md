@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48501/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48501/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48501"
-sha256_texto: "d0ec24b0898cddc3ed74eb2e4a9c1b2b66eb3d49d42f5eb16df235db2e7884b2"
+sha256_texto: "e2fdf2db338b3c7555c2fe23991e7ac42acf659bd942cf4c1c61b07483bd5391"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo RFB nº 6, de 10 de dezembro de 2013
@@ -33,4 +33,13 @@ ANEXO ÚNICO
 
 PARECERES NORMATIVOS CST CONSIDERADOS REVOGADOS PELO ADE RFB Nº .6, DE 10 DE .DEZEMBRO DE 2013.
 
-<table>   <tr>    <td>    <p>ANO</p>    </td>    <td>    <p>PARECER NORMATIVO CST Nº </p>    </td>    <td>    <p>Assunto </p>    </td>   </tr>   <tr>    <td>    <p>1970</p>    </td>    <td>    <p>150, 333 e 340 </p>    </td>    <td rowspan="3">    <p>Imposto sobre Produtos Industrializados    </p>    </td>   </tr>   <tr>    <td>    <p>1971</p>    </td>    <td>    <p>98, 147, 283, 518 e 637 </p>    </td>   </tr>   <tr>    <td>    <p>1972</p>    </td>    <td>    <p>122 </p>    </td>   </tr>   <tr>    <td>    <p>1977</p>    </td>    <td>    <p>73 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>1978</p>    </td>    <td>    <p>31, 63 e 111 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>1979</p>    </td>    <td>    <p>9, 36, 37, 54 e 58 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>1980</p>    </td>    <td>    <p>39 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td>ANO</td><td>PARECER NORMATIVO CST Nº</td><td>Assunto</td></tr>
+<tr><td>1970</td><td>150, 333 e 340</td><td rowspan="3">Imposto sobre Produtos Industrializados</td></tr>
+<tr><td>1971</td><td>98, 147, 283, 518 e 637</td></tr>
+<tr><td>1972</td><td>122</td></tr>
+<tr><td>1977</td><td>73</td><td></td></tr>
+<tr><td>1978</td><td>31, 63 e 111</td><td></td></tr>
+<tr><td>1979</td><td>9, 36, 37, 54 e 58</td><td></td></tr>
+<tr><td>1980</td><td>39</td><td></td></tr>
+</table>

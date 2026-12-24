@@ -33,21 +33,32 @@ ANEXO ÚNICO
 
 V - MOLHOS, TEMPEROS e CONDIMENTOS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "1     </p>    </td>    <td>     <p>      2103.20.10     </p>    </td>    <td>     <p>      Catchup em embalagens imediatas de conteúdo    inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes    individualizados (sachês) de conteúdo igual ou inferior a 10 gramas"     </p>    </td>   </tr><tr><td>     <p>      "3     </p>    </td>    <td>     <p>      2103.10.10     </p>    </td>    <td>     <p>      Molhos de soja preparados em embalagens    imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens    contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a    10 gramas"     </p>    </td>   </tr><tr><td>     <p>      "5     </p>    </td>    <td>     <p>      2103.30.21     </p>    </td>    <td>     <p>      Mostarda preparada em embalagens imediatas de    conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo    envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas     </p>    </td>   </tr><tr><td>     <p>      6     </p>    </td>    <td>     <p>      2103.90.11     </p>    </td>    <td>     <p>      Maionese em embalagens imediatas de conteúdo    inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes    individualizados (sachês) de conteúdo igual ou inferior a 10 gramas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "1 | 2103.20.10 | Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas" |
+| "3 | 2103.10.10 | Molhos de soja preparados em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas" |
+| "5 | 2103.30.21 | Mostarda preparada em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas |
+| 6 | 2103.90.11 | Maionese em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas" |
 
 X - PRODUTOS HORTÍCULAS e FRUTAS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "8     </p>    </td>    <td>     <p>      20.07     </p>    </td>    <td>     <p>      Doces, geleias, “marmelades”, purês e pastas    de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros    edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as    embalagens individuais de conteúdo igual ou inferior a 10 gramas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "8 | 20.07 | Doces, geleias, “marmelades”, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas" |
 
 XI - OUTROS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "14     </p>    </td>    <td>     <p>      2924.29.91 2925.11.00 2929.90.11 2905.43.00    2905.44.00 2940.00.93 2106.90.30 2106.90.90     </p>    </td>    <td>     <p>      Edulcorantes em geral em embalagem de conteúdo    igual ou inferior a 5 litros ou a 5 kg"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "14 | 2924.29.91 2925.11.00 2929.90.11 2905.43.00 2905.44.00 2940.00.93 2106.90.30 2106.90.90 | Edulcorantes em geral em embalagem de conteúdo igual ou inferior a 5 litros ou a 5 kg" |
 
 **Cláusula segunda** Fica acrescentado o item 11 ao grupo VII do Anexo Único do Protocolo ICMS 95/09 , de 23 de julho de 2009:
 
 VII - PRODUTOS A BASE DE TRIGO E FARINHAS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "11     </p>    </td>    <td>     <p>      1902.30.00     </p>    </td>    <td>     <p>      Massas alimentícias tipo instantâneas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "11 | 1902.30.00 | Massas alimentícias tipo instantâneas" |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

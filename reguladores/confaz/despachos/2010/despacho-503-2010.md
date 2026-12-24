@@ -25,10 +25,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Sara Lopes da Silva Fiorotti ME     </p>    </td>    <td>     <p>      08.919.905/0001-71     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FAE0472010, nome: LHSISTEMAS, versão: 1.1, código MD-5:  CBED60BE6A58CB9496ED0B9E223EA8C3     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sara Lopes da Silva Fiorotti ME | 08.919.905/0001-71 | Laudo de Análise Funcional de PAF-ECF número FAE0472010, nome: LHSISTEMAS, versão: 1.1, código MD-5: CBED60BE6A58CB9496ED0B9E223EA8C3 |
 
 2\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Luma Soluções em TI Ltda     </p>    </td>    <td>     <p>      08.621.068/0001-06     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FSO0742010, nome: FreedomPos, versão: 3.05, código MD-5: bc16bf43e60545c0d7cd894df5ce5315     </p>    </td>   </tr><tr><td>     <p>      User System Informática Ltda     </p>    </td>    <td>     <p>      00.464.884/0001-35     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FSO0722010, nome: PDV, versão: 8.10, código MD-5:  036326289f6d8068921fc0f64490c33c     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Luma Soluções em TI Ltda | 08.621.068/0001-06 | Laudo de Análise Funcional de PAF-ECF número FSO0742010, nome: FreedomPos, versão: 3.05, código MD-5: bc16bf43e60545c0d7cd894df5ce5315 |
+| User System Informática Ltda | 00.464.884/0001-35 | Laudo de Análise Funcional de PAF-ECF número FSO0722010, nome: PDV, versão: 8.10, código MD-5: 036326289f6d8068921fc0f64490c33c |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

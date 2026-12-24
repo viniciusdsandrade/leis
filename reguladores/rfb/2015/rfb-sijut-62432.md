@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62432/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62432"
-sha256_texto: "0759f5da464e6fc85c3ce683acf97b646c8552be588a78c69a0036a7e32287b0"
+sha256_texto: "628b64b45fa41a7e3b8fc786fce1ed46d83345420ded38b07d6bd02a9328b093"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 9, de 24 de março de 2015
@@ -25,7 +25,10 @@ O Delegado Adjunto da Receita Federal do Brasil em Goiânia – GO, exercendo a 
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº GP-01201/274, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de gráfica (GP), enquadrando-o no art. 1º, §1º, inciso V, da mencionada Instrução Normativa.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Estabelecimento:</p>  		</td>  		<td>  			<p>OITOENE  			GRÁFICA E EDITORA EIRELI EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>21.937.790/0001-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:</p>  		</td>  		<td>  			<p>Rua  			Cati, Qd 100, Lts 09, 10 e 11, Jardim Helvécia, Aparecida  			de Goiânia/GO, CEP 74933-290</p>  		</td>  	</tr>  </table>
+| Estabelecimento: | OITOENE GRÁFICA E EDITORA EIRELI EPP |
+| --- | --- |
+| CNPJ nº: | 21.937.790/0001-06 |
+| Endereço: | Rua Cati, Qd 100, Lts 09, 10 e 11, Jardim Helvécia, Aparecida de Goiânia/GO, CEP 74933-290 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF – Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

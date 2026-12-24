@@ -71,4 +71,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411440</p></td>      <td rowspan="1" colspan="1"><p>MANGUEIRINHA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>CAPS I</p></td>      <td rowspan="1" colspan="1"><p>9216928</p></td>      <td rowspan="1" colspan="1"><p>40.759,20</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CÓDIGO DO INCENTIVO | ESTABELECIMENTO | CNES | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 411440 | MANGUEIRINHA | MUNICIPAL | 81.04 - IAE - PI | CAPS I | 9216928 | 40.759,20 |

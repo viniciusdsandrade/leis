@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52108/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52108/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52108"
-sha256_texto: "27f11dc2ad3e2c4d3b8ef2ae9d89b92b2952e1d3ee4415c10de612e4a623e760"
+sha256_texto: "50fd81f7590991bfa71b4da61ec3863ac9094c7793e74527403c31e357e435d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 64, de 29 de abril de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar as nulidades das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>CLAUDIANE TETAR FERREIRA 00686772946</p>    </td>    <td>    <p>19.552.584/0001-36</p>    </td>    <td>    <p>19985.721002/2014-31</p>    </td>    <td>    <p>20/01/2014</p>    </td>   </tr>   <tr>    <td>    <p>ANDREIA SILVA DE OLIVEIRA 00619023902</p>    </td>    <td>    <p>11.829.651/0001-05</p>    </td>    <td>    <p>19985.720891/2014-10</p>    </td>    <td>    <p>17/04/2010</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| CLAUDIANE TETAR FERREIRA 00686772946 | 19.552.584/0001-36 | 19985.721002/2014-31 | 20/01/2014 |
+| ANDREIA SILVA DE OLIVEIRA 00619023902 | 11.829.651/0001-05 | 19985.720891/2014-10 | 17/04/2010 |
 
 ARTHUR CEZAR ROCHA CAZELLA

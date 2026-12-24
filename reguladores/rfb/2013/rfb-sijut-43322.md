@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43322/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43322/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43322"
-sha256_texto: "1e01e46a261c46aa90594d767a9e3823ea3122b20fa3740f830a47325a478b91"
+sha256_texto: "f88b9e03e900829fb61c70204310f0e4d22970c805a6643d45ee2ded9f6cf2bc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 6, de 25 de junho de 2013
@@ -35,4 +35,13 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade (mililitros) </p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Enquadramento    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>11.509.834/0001-43 </p>    </td>    <td>    <p>CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q</p>    </td>   </tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 11.509.834/0001-43 | CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | E |
+| 11.509.834/0001-43 | CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | K |
+| 11.509.834/0001-43 | CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 11.509.834/0001-43 | CARAÇUÍPE OURO (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 11.509.834/0001-43 | CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | E |
+| 11.509.834/0001-43 | CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | K |
+| 11.509.834/0001-43 | CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 11.509.834/0001-43 | CARAÇUÍPE PRATA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |

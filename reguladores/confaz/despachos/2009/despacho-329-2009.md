@@ -74,13 +74,15 @@ No Despacho 329, de 21 de setembro de 2009, publicado noDOU de 22 de setembro de
 
 “...
 
-<table><tr><td>    <p>     ICE Cartões Especiais Ltda.    </p>   </td>   <td>    <p>     01.175.647/0001-17    </p>   </td>   <td>    <p>     Av. Jornalista Paulo Zingg, 447 - Jardim Jaraguá    </p>    <p>     CEP: 05.157-130    </p>   </td>  </tr></table>
+| ICE Cartões Especiais Ltda. | 01.175.647/0001-17 | Av. Jornalista Paulo Zingg, 447 - Jardim Jaraguá<br>CEP: 05.157-130 |
+| --- | --- | --- |
 
 ...”.
 
 **leia-se:** “...
 
-<table><tr><td>    <p>     ICE Cartões Especiais Ltda.    </p>   </td>   <td>    <p>     01.175.647/0001-17    </p>   </td>   <td>    <p>     Av. Jornalista Paulo Zingg, 417 - Jardim Jaraguá    </p>    <p>     CEP: 05.157-130    </p>   </td>  </tr></table>
+| ICE Cartões Especiais Ltda. | 01.175.647/0001-17 | Av. Jornalista Paulo Zingg, 417 - Jardim Jaraguá<br>CEP: 05.157-130 |
+| --- | --- | --- |
 
 ...”.
 

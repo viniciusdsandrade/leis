@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 101: Departamento de Nutrição - Processo nº 23071.951710/2023-66 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>BÁRBARA NERY ENES</p></td>      <td rowspan="1" colspan="1"><p>7,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | BÁRBARA NERY ENES | 7,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

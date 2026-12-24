@@ -83,7 +83,11 @@ Para realizar o acompanhamento de saúde de mulheres, deverão ser coletados e r
 
 Tabela 1 - Dados obrigatórios para o acompanhamento das condicionalidades de saúde informados no Sistema de Gestão do PAB na Saúde/MS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mulheres</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Gestantes</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Situação gestacional</p>  			<p>(SIM ou NÃO)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Situação: "gestante"</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Data da última menstruação (DUM)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Situação da realização do pré-natal</p> 			</td> 		</tr> 	</tbody> </table>
+| Mulheres | Gestantes |
+| --- | --- |
+| Situação gestacional<br>(SIM ou NÃO) | Situação: "gestante" |
+| - | Data da última menstruação (DUM) |
+| - | Situação da realização do pré-natal |
 
 Fonte: DEPROS/SAPS/MS.
 

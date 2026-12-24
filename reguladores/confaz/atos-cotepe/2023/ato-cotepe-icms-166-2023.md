@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>RJ</p> </td> <td> <p>29.566.858/0001-08</p> </td> <td> <p>80.014.996</p> </td> <td> <p>COMPANHIA BRASILEIRA DE AMARRAS BRASILAMARRAS</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>36</td><td>RJ</td><td>29.566.858/0001-08</td><td>80.014.996</td><td>COMPANHIA BRASILEIRA DE AMARRAS BRASILAMARRAS</td></tr>
+</table>
 
 ”.
 

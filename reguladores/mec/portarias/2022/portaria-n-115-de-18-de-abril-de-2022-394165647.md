@@ -79,11 +79,46 @@ Substituto
 
 ## ANEXO I — REDS APROVADOS CONDICIONADOS À CORREÇÃO DE FALHAS PONTUAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Recursos Educacionais Digitais (REDs)</p><p>OBJETO 4 - PNLD 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria 1: Áreas do Conhecimento/</p><p>especialidades</p></td>      <td rowspan="1" colspan="1"><p>Código da Coleção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matemática e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0012 PP21 04 01 202 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matemática e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0002 PP21 04 01 202 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matemática e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0008 PP21 04 01 202 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matemática e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0021 PP21 04 01 202 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Humanas e Sociais Aplicadas</p></td>      <td rowspan="1" colspan="1"><p>0004 PP21 04 01 204 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Humanas e Sociais Aplicadas</p></td>      <td rowspan="1" colspan="1"><p>0010 PP21 04 01 204 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Humanas e Sociais Aplicadas</p></td>      <td rowspan="1" colspan="1"><p>0014 PP21 04 01 204 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Portuguesa (Práticas de Linguagem)</p></td>      <td rowspan="1" colspan="1"><p>0006 PP21 04 01 013 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0003 PP21 04 01 203 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0009 PP21 04 01 203 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linguagens e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0001 PP21 04 01 201 000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Recursos Educacionais Digitais (REDs)<br>OBJETO 4 - PNLD 2021</td></tr>
+<tr><td>Categoria 1: Áreas do Conhecimento/<br>especialidades</td><td>Código da Coleção</td></tr>
+<tr><td>Matemática e suas Tecnologias</td><td>0012 PP21 04 01 202 000</td></tr>
+<tr><td>Matemática e suas Tecnologias</td><td>0002 PP21 04 01 202 000</td></tr>
+<tr><td>Matemática e suas Tecnologias</td><td>0008 PP21 04 01 202 000</td></tr>
+<tr><td>Matemática e suas Tecnologias</td><td>0021 PP21 04 01 202 000</td></tr>
+<tr><td>Ciências Humanas e Sociais Aplicadas</td><td>0004 PP21 04 01 204 000</td></tr>
+<tr><td>Ciências Humanas e Sociais Aplicadas</td><td>0010 PP21 04 01 204 000</td></tr>
+<tr><td>Ciências Humanas e Sociais Aplicadas</td><td>0014 PP21 04 01 204 000</td></tr>
+<tr><td>Língua Portuguesa (Práticas de Linguagem)</td><td>0006 PP21 04 01 013 000</td></tr>
+<tr><td>Ciências da Natureza e suas Tecnologias</td><td>0003 PP21 04 01 203 000</td></tr>
+<tr><td>Ciências da Natureza e suas Tecnologias</td><td>0009 PP21 04 01 203 000</td></tr>
+<tr><td>Linguagens e suas Tecnologias</td><td>0001 PP21 04 01 201 000</td></tr>
+</table>
 
 REDS REPROVADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Recursos Educacionais Digitais (REDs) - OBJETO 4 - PNLD 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria 1: Áreas do Conhecimento/</p><p>especialidades</p></td>      <td rowspan="1" colspan="1"><p>Código da Coleção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matemática e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0024 PP21 04 01 202 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Humanas e Sociais Aplicadas</p></td>      <td rowspan="1" colspan="1"><p>0026 PP21 04 01 204 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Humanas e Sociais Aplicadas</p></td>      <td rowspan="1" colspan="1"><p>0023 PP21 04 01 204 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Inglesa</p></td>      <td rowspan="1" colspan="1"><p>0011 PP21 04 01 093 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Inglesa</p></td>      <td rowspan="1" colspan="1"><p>0005 PP21 04 01 093 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Portuguesa (Práticas de Linguagem)</p></td>      <td rowspan="1" colspan="1"><p>0027 PP21 04 01 013 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Portuguesa (Práticas de Linguagem)</p></td>      <td rowspan="1" colspan="1"><p>0029 PP21 04 01 013 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Portuguesa (Práticas de Linguagem)</p></td>      <td rowspan="1" colspan="1"><p>0015 PP21 04 01 013 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0013 PP21 04 01 203 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0025 PP21 04 01 203 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0022 PP21 04 01 203 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linguagens e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0020 PP21 04 01 201 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linguagens e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0007 PP21 04 01 201 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria 2: Temas Integradores</p></td>      <td rowspan="1" colspan="1"><p>Código da Coleção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0018 PP21 04 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linguagens e suas Tecnologias</p></td>      <td rowspan="1" colspan="1"><p>0016 PP21 04 02 000 000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Recursos Educacionais Digitais (REDs) - OBJETO 4 - PNLD 2021</td></tr>
+<tr><td>Categoria 1: Áreas do Conhecimento/<br>especialidades</td><td>Código da Coleção</td></tr>
+<tr><td>Matemática e suas Tecnologias</td><td>0024 PP21 04 01 202 000</td></tr>
+<tr><td>Ciências Humanas e Sociais Aplicadas</td><td>0026 PP21 04 01 204 000</td></tr>
+<tr><td>Ciências Humanas e Sociais Aplicadas</td><td>0023 PP21 04 01 204 000</td></tr>
+<tr><td>Língua Inglesa</td><td>0011 PP21 04 01 093 000</td></tr>
+<tr><td>Língua Inglesa</td><td>0005 PP21 04 01 093 000</td></tr>
+<tr><td>Língua Portuguesa (Práticas de Linguagem)</td><td>0027 PP21 04 01 013 000</td></tr>
+<tr><td>Língua Portuguesa (Práticas de Linguagem)</td><td>0029 PP21 04 01 013 000</td></tr>
+<tr><td>Língua Portuguesa (Práticas de Linguagem)</td><td>0015 PP21 04 01 013 000</td></tr>
+<tr><td>Ciências da Natureza e suas Tecnologias</td><td>0013 PP21 04 01 203 000</td></tr>
+<tr><td>Ciências da Natureza e suas Tecnologias</td><td>0025 PP21 04 01 203 000</td></tr>
+<tr><td>Ciências da Natureza e suas Tecnologias</td><td>0022 PP21 04 01 203 000</td></tr>
+<tr><td>Linguagens e suas Tecnologias</td><td>0020 PP21 04 01 201 000</td></tr>
+<tr><td>Linguagens e suas Tecnologias</td><td>0007 PP21 04 01 201 000</td></tr>
+<tr><td>Categoria 2: Temas Integradores</td><td>Código da Coleção</td></tr>
+<tr><td>Ciências da Natureza e suas Tecnologias</td><td>0018 PP21 04 02 000 000</td></tr>
+<tr><td>Linguagens e suas Tecnologias</td><td>0016 PP21 04 02 000 000</td></tr>
+</table>
 
 ## ANEXO II — MODELO DE DECLARAÇÃO DE CORREÇÃO DE FALHAS PONTUAIS
 
@@ -99,7 +134,14 @@ Nome legível e cargo
 
 Esta ficha deverá expressar, de forma clara e precisa, as correções feitas nos REDs, pelo detentor de direito autoral, descrevendo os problemas e as suas respectivas correções tanto no livro impresso quanto no material digital.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Volume</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Falha</p></td>      <td rowspan="1" colspan="1"><p>Página/Minuto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição da Falha:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Recomendações:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Correção:</p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Código do Volume</td><td>Tipo de Falha</td><td>Página/Minuto</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Descrição da Falha:</td></tr>
+<tr><td colspan="3">Recomendações:</td></tr>
+<tr><td colspan="3">Correção:</td></tr>
+</table>
 
 O editor responsável assume, perante a Secretaria de Educação Básica e o FNDE, a veracidade das informações acima prestadas, comprometendo-se à apresentação das versões inteiramente corrigidas nas etapas posteriores do Programa Nacional do Livro e do Material Didático (PNLD) 2021 Ensino Médio Objeto 4, em especial na distribuição.
 

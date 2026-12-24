@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SOROCABA</p></td><td><p>CONJUNTO HOSPITALAR SOROCABA</p></td><td><p>2081695</p></td><td><p>ESTADUAL</p></td><td><p>13.142</p></td><td><p>26.11 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO III - UTIN III</p></td><td><p>4</p></td><td><p>6</p></td><td><p>10</p></td><td><p>891.119,76</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS EXISTENTES | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SOROCABA | CONJUNTO HOSPITALAR SOROCABA | 2081695 | ESTADUAL | 13.142 | 26.11 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO III - UTIN III | 4 | 6 | 10 | 891.119,76 |

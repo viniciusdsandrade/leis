@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56338/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56338/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56338"
-sha256_texto: "af6f34b35bec2f9eeec2a9cd8c4331cbf6c943da534c2b738a74ab3cee82338a"
+sha256_texto: "7510da28ad879a516d7cb73863cae9f2f19041155e14780268eb0eab64a6f24e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 136, de 16 de setembro de 2014
@@ -33,6 +33,60 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DO RIO DE JANEIRO II, no uso das atribui
 
 .
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>NOME</p>  				</td>  				<td>  					<p>NACIONALDADE</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>DELPHINE  					STEPHANIE MOULIN</p>  				</td>  				<td>  					<p>FRANCESA</p>  				</td>  				<td>  					<p>061.838.347-69</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>LORRAINE  					MAUREEN SMITH</p>  				</td>  				<td>  					<p>CANADENSE</p>  				</td>  				<td>  					<p>061.813.537-55</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ZAYDA  					MARIELA GONZALEZ CRUZ</p>  				</td>  				<td>  					<p>MEXICANA</p>  				</td>  				<td>  					<p>061.813.707-85</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ARIEL  					VALDES CHAVEZ</p>  				</td>  				<td>  					<p>MEXICANA</p>  				</td>  				<td>  					<p>061.813.697-59</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>KATY  					ISOBEL DUNNET</p>  				</td>  				<td>  					<p>CANADENSE</p>  				</td>  				<td>  					<p>062.135.807-00</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>LUCI  					A MONTANARELLA</p>  				</td>  				<td>  					<p>ITALIANA</p>  				</td>  				<td>  					<p>235.908.928-54</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CHRISTOPHER  					LOREN CROWLEY</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.135.207-16</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>THOMAS  					DAVID JOHN WARWICK</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.198.787-52</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>TODD  					ERIC SEVERSON</p>  				</td>  				<td>  					<p>AUSTRALIANA</p>  				</td>  				<td>  					<p>062.198.727-11</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ANNE  					MAREE HOLLAND</p>  				</td>  				<td>  					<p>AUSTRALIANA</p>  				</td>  				<td>  					<p>062.223.807-86</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>PIERRE-EDOUARD  					TIMOTHEE LECLERC</p>  				</td>  				<td>  					<p>FRANCESA</p>  				</td>  				<td>  					<p>062.223.767-54</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>STEFAN  					ANTONIUS HENDRIKUS TIMMERMANS</p>  				</td>  				<td>  					<p>NEERLANDESA</p>  				</td>  				<td>  					<p>060.451.477-82</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>SANTIAGO  					FACET GALLEGO</p>  				</td>  				<td>  					<p>ESPANHOLA</p>  				</td>  				<td>  					<p>062.256.927-97</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ALBERT  					GARRIGA GUIXA</p>  				</td>  				<td>  					<p>ESPANHOLA</p>  				</td>  				<td>  					<p>062.246.777-86</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>JAMES  					DALE EDINGER BUCCI</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.216.927-09</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>FRANÇOISE  					PERROUD</p>  				</td>  				<td>  					<p>SUIÇA</p>  				</td>  				<td>  					<p>059.808.047-30</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>FRANCESCO  					SANTORO</p>  				</td>  				<td>  					<p>ITALIANA</p>  				</td>  				<td>  					<p>234.640.618-09</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MELINA  					XANTHOPOULOU</p>  				</td>  				<td>  					<p>GREGA</p>  				</td>  				<td>  					<p>062.243.707-02</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>BEVERLEY  					ANN KLIPPERT</p>  				</td>  				<td>  					<p>IRLANDESA</p>  				</td>  				<td>  					<p>062.318.827-99</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>SARAH  					CLAIRE PATERSON</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.262.227-78</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>JOHN  					ALBERT SHARP</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.287.427-60</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>JULIE  					ANNE HOLWELL DUFFUS</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.296.157-89</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>IOANNA  					MARINOU</p>  				</td>  				<td>  					<p>GREGA</p>  				</td>  				<td>  					<p>062.279.087-03</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>LEONARD  					AHMED ABBEY</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>060.285.627-26</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>EMMA  					REBECCA PAINTER</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.280.357-38</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>GAVIN  					MCMAHON</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.318.807-45</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CHRISTOPHER  					PLATTS</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.243.667-80</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>JESSICA  					STEIN</p>  				</td>  				<td>  					<p>AUSTRALIANA</p>  				</td>  				<td>  					<p>062.243.687-24</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>DANIEL  					ROBINSON ZAYAS</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.221.577-93</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>VASILIKI  					MAZANITOU</p>  				</td>  				<td>  					<p>GREGA</p>  				</td>  				<td>  					<p>062.287.437-32</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CHAN  					HENG HONG</p>  				</td>  				<td>  					<p>MALAIO</p>  				</td>  				<td>  					<p>062.287.417-99</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ANASTASIOS  					KOUTSOGIANNIS</p>  				</td>  				<td>  					<p>GREGA</p>  				</td>  				<td>  					<p>062.287.447-04</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>DANIEL  					ROBIN CHANNON</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.348.657-12</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>JASON  					SIDNEY BYRON ALLEYNE</p>  				</td>  				<td>  					<p>CANADENSE</p>  				</td>  				<td>  					<p>704.314.551-12</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>PEDRO  					DE MATOS NORONHA DA CAMARA</p>  				</td>  				<td>  					<p>PORTUGUESA</p>  				</td>  				<td>  					<p>702.738.581-30</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>AMBER  					LEE WALBECK</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.456.227-19</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>JAMES  					HOWARD WRIGHT</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.348.647-40</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>PHILIP  					WILKINSON</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.328.107-40</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CRAIG  					DOUGLAS HOLLAND</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.243.647-37</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>SARA  					KRISTIN   INGRAM</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.501.847-83</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>SANDRO  					VOLPATO</p>  				</td>  				<td>  					<p>ITALIANA</p>  				</td>  				<td>  					<p>062.456.157-71</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MICHAEL  					LALEUNE</p>  				</td>  				<td>  					<p>CANADENSE</p>  				</td>  				<td>  					<p>062.386.407-07</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>BRIANNE  					LYNN CAMILLERI</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.348.597-47</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>AMEDEO  					RICOTTILLI</p>  				</td>  				<td>  					<p>ITALIANA</p>  				</td>  				<td>  					<p>062.357.087-42</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MICHAEL  					STEPHEN PAINTER</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.280.347-66</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CHRISTOPHER  					ALAN HILL</p>  				</td>  				<td>  					<p>AUSTRALIANA</p>  				</td>  				<td>  					<p>062.427.097-16</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>THOMAS  					HARWARD BENSON</p>  				</td>  				<td>  					<p>NORTE  					AMERICANA</p>  				</td>  				<td>  					<p>062.427.257-54</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MARIOLA  					ZARCO DE GRACIA</p>  				</td>  				<td>  					<p>ESPANHOLA</p>  				</td>  				<td>  					<p>062.426.817-90</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>AURELIE  					YVETTE LETELLIER BERAK</p>  				</td>  				<td>  					<p>FRANCESA</p>  				</td>  				<td>  					<p>062.501.877-07</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ANDREW  					SCOTT MCALLISTER</p>  				</td>  				<td>  					<p>AUSTRALIANA</p>  				</td>  				<td>  					<p>062.464.587-85</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>SOPHIE  					ELIZABETH SCOWEN</p>  				</td>  				<td>  					<p>BRITÂNICA</p>  				</td>  				<td>  					<p>062.493.487-00</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>FRANCISCO  					BIOSCA GASOS</p>  				</td>  				<td>  					<p>ESPANHOLA</p>  				</td>  				<td>  					<p>060.285.647-70</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>COLLEEN  					JILL ORSMOND</p>  				</td>  				<td>  					<p>SUL-AFRICANA</p>  				</td>  				<td>  					<p>062.529.577-39</p>  				</td>  			</tr>  		</table>
+| NOME | NACIONALDADE | CPF |
+| --- | --- | --- |
+| DELPHINE STEPHANIE MOULIN | FRANCESA | 061.838.347-69 |
+| LORRAINE MAUREEN SMITH | CANADENSE | 061.813.537-55 |
+| ZAYDA MARIELA GONZALEZ CRUZ | MEXICANA | 061.813.707-85 |
+| ARIEL VALDES CHAVEZ | MEXICANA | 061.813.697-59 |
+| KATY ISOBEL DUNNET | CANADENSE | 062.135.807-00 |
+| LUCI A MONTANARELLA | ITALIANA | 235.908.928-54 |
+| CHRISTOPHER LOREN CROWLEY | NORTE AMERICANA | 062.135.207-16 |
+| THOMAS DAVID JOHN WARWICK | BRITÂNICA | 062.198.787-52 |
+| TODD ERIC SEVERSON | AUSTRALIANA | 062.198.727-11 |
+| ANNE MAREE HOLLAND | AUSTRALIANA | 062.223.807-86 |
+| PIERRE-EDOUARD TIMOTHEE LECLERC | FRANCESA | 062.223.767-54 |
+| STEFAN ANTONIUS HENDRIKUS TIMMERMANS | NEERLANDESA | 060.451.477-82 |
+| SANTIAGO FACET GALLEGO | ESPANHOLA | 062.256.927-97 |
+| ALBERT GARRIGA GUIXA | ESPANHOLA | 062.246.777-86 |
+| JAMES DALE EDINGER BUCCI | NORTE AMERICANA | 062.216.927-09 |
+| FRANÇOISE PERROUD | SUIÇA | 059.808.047-30 |
+| FRANCESCO SANTORO | ITALIANA | 234.640.618-09 |
+| MELINA XANTHOPOULOU | GREGA | 062.243.707-02 |
+| BEVERLEY ANN KLIPPERT | IRLANDESA | 062.318.827-99 |
+| SARAH CLAIRE PATERSON | BRITÂNICA | 062.262.227-78 |
+| JOHN ALBERT SHARP | BRITÂNICA | 062.287.427-60 |
+| JULIE ANNE HOLWELL DUFFUS | BRITÂNICA | 062.296.157-89 |
+| IOANNA MARINOU | GREGA | 062.279.087-03 |
+| LEONARD AHMED ABBEY | NORTE AMERICANA | 060.285.627-26 |
+| EMMA REBECCA PAINTER | BRITÂNICA | 062.280.357-38 |
+| GAVIN MCMAHON | BRITÂNICA | 062.318.807-45 |
+| CHRISTOPHER PLATTS | BRITÂNICA | 062.243.667-80 |
+| JESSICA STEIN | AUSTRALIANA | 062.243.687-24 |
+| DANIEL ROBINSON ZAYAS | NORTE AMERICANA | 062.221.577-93 |
+| VASILIKI MAZANITOU | GREGA | 062.287.437-32 |
+| CHAN HENG HONG | MALAIO | 062.287.417-99 |
+| ANASTASIOS KOUTSOGIANNIS | GREGA | 062.287.447-04 |
+| DANIEL ROBIN CHANNON | BRITÂNICA | 062.348.657-12 |
+| JASON SIDNEY BYRON ALLEYNE | CANADENSE | 704.314.551-12 |
+| PEDRO DE MATOS NORONHA DA CAMARA | PORTUGUESA | 702.738.581-30 |
+| AMBER LEE WALBECK | NORTE AMERICANA | 062.456.227-19 |
+| JAMES HOWARD WRIGHT | NORTE AMERICANA | 062.348.647-40 |
+| PHILIP WILKINSON | BRITÂNICA | 062.328.107-40 |
+| CRAIG DOUGLAS HOLLAND | NORTE AMERICANA | 062.243.647-37 |
+| SARA KRISTIN INGRAM | NORTE AMERICANA | 062.501.847-83 |
+| SANDRO VOLPATO | ITALIANA | 062.456.157-71 |
+| MICHAEL LALEUNE | CANADENSE | 062.386.407-07 |
+| BRIANNE LYNN CAMILLERI | NORTE AMERICANA | 062.348.597-47 |
+| AMEDEO RICOTTILLI | ITALIANA | 062.357.087-42 |
+| MICHAEL STEPHEN PAINTER | BRITÂNICA | 062.280.347-66 |
+| CHRISTOPHER ALAN HILL | AUSTRALIANA | 062.427.097-16 |
+| THOMAS HARWARD BENSON | NORTE AMERICANA | 062.427.257-54 |
+| MARIOLA ZARCO DE GRACIA | ESPANHOLA | 062.426.817-90 |
+| AURELIE YVETTE LETELLIER BERAK | FRANCESA | 062.501.877-07 |
+| ANDREW SCOTT MCALLISTER | AUSTRALIANA | 062.464.587-85 |
+| SOPHIE ELIZABETH SCOWEN | BRITÂNICA | 062.493.487-00 |
+| FRANCISCO BIOSCA GASOS | ESPANHOLA | 060.285.647-70 |
+| COLLEEN JILL ORSMOND | SUL-AFRICANA | 062.529.577-39 |
 
 LUIZ AUGUSTO DO COUTO CHAGAS

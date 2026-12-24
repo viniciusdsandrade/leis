@@ -203,31 +203,93 @@ CAIO MARIO PAES DE ANDRADE
 
 DECLARAÇÃO DE TEMPO DE CONTRIBUIÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Nº DA DECLARAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ÓRGÃO EMITENTE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME DO SERVIDOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="2"><p>ÓRGÃO EXPEDIDOR:</p></td>      <td rowspan="1" colspan="1"><p>DATA DE EXPEDIÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="2"><p>TÍTULO DE ELEITOR:</p></td>      <td rowspan="1" colspan="1"><p>PIS/PASEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA DE NASCIMENTO:</p></td>      <td rowspan="1" colspan="2"><p>FILIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Nº DA DECLARAÇÃO:</td></tr>
+<tr><td colspan="4">ÓRGÃO EMITENTE:</td></tr>
+<tr><td colspan="4">NOME DO SERVIDOR:</td></tr>
+<tr><td colspan="4">MATRÍCULA:</td></tr>
+<tr><td>RG:</td><td colspan="2">ÓRGÃO EXPEDIDOR:</td><td>DATA DE EXPEDIÇÃO:</td></tr>
+<tr><td>CPF:</td><td colspan="2">TÍTULO DE ELEITOR:</td><td>PIS/PASEP:</td></tr>
+<tr><td colspan="2">DATA DE NASCIMENTO:</td><td colspan="2">FILIAÇÃO</td></tr>
+<tr><td colspan="4">ENDEREÇO:</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO EFETIVO EXERCIDO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DA PORTARIA DE NOMEAÇÃO:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO NO DIÁRIO OFICIAL:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DA ENTRADA EM EXERCÍCIO:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DA PORTARIA DE EXONERAÇÃO/POSSE EM OUTRO CARGO INACUMULÁVEL /DEMISSÃO:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO NO DIÁRIO OFICIAL:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CARGO EFETIVO EXERCIDO:</td></tr>
+<tr><td>Nº DA PORTARIA DE NOMEAÇÃO:</td><td></td></tr>
+<tr><td>DATA DE PUBLICAÇÃO NO DIÁRIO OFICIAL:</td><td></td></tr>
+<tr><td>DATA DA ENTRADA EM EXERCÍCIO:</td><td></td></tr>
+<tr><td>Nº DA PORTARIA DE EXONERAÇÃO/POSSE EM OUTRO CARGO INACUMULÁVEL /DEMISSÃO:</td><td></td></tr>
+<tr><td>DATA DE PUBLICAÇÃO NO DIÁRIO OFICIAL:</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA DECLARAÇÃO:</p><p>DE ____/____/_______ A ____/____/______</p></td>     </tr>    </tbody>   </table>
+PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA DECLARAÇÃO:
+
+DE \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_ A \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_
 
 FREQUÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANO</p></td>      <td rowspan="1" colspan="1"><p>TEMPO BRUTO</p></td>      <td rowspan="1" colspan="6"><p>DEDUÇÕES</p></td>      <td rowspan="1" colspan="1"><p>TEMPO LÍQUIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FALTAS(*)</p></td>      <td rowspan="1" colspan="1"><p>LICENÇAS(*)</p></td>      <td rowspan="1" colspan="1"><p>LICENÇA SEM CONTRIBUIÇÃO (*)</p></td>      <td rowspan="1" colspan="1"><p>SUSPENSÕES (*)</p></td>      <td rowspan="1" colspan="1"><p>DISPONIBILIDADE (*)</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS (*)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL (em dias) =</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ANO</td><td>TEMPO BRUTO</td><td colspan="6">DEDUÇÕES</td><td>TEMPO LÍQUIDO</td></tr>
+<tr><td></td><td></td><td>FALTAS(*)</td><td>LICENÇAS(*)</td><td>LICENÇA SEM CONTRIBUIÇÃO (*)</td><td>SUSPENSÕES (*)</td><td>DISPONIBILIDADE (*)</td><td>OUTRAS (*)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="8">TOTAL (em dias) =</td><td></td></tr>
+</table>
 
 (\*) Vide períodos discriminados no verso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DECLARO que, até a data de vacância, o servidor contava com o tempo de contribuição líquido de ____dias, correspondendo a ___ano(s), ___mês(es), ___dia(s) de exercício filiado ao Regime Próprio de Previdência Social da União, no âmbito do Poder Executivo Federal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>OBSERVAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>LOCAL e DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>RESPONSÁVEL PELAS INFORMAÇÕES NOME/MATRÍCULA/CARGO:</p></td>      <td rowspan="1" colspan="1"><p></p><p>Carimbo e assinatura do Dirigente</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DECLARO que, até a data de vacância, o servidor contava com o tempo de contribuição líquido de ____dias, correspondendo a ___ano(s), ___mês(es), ___dia(s) de exercício filiado ao Regime Próprio de Previdência Social da União, no âmbito do Poder Executivo Federal.</td></tr>
+<tr><td colspan="2">OBSERVAÇÃO:</td></tr>
+<tr><td colspan="2">LOCAL e DATA:</td></tr>
+<tr><td>RESPONSÁVEL PELAS INFORMAÇÕES NOME/MATRÍCULA/CARGO:</td><td>Carimbo e assinatura do Dirigente</td></tr>
+</table>
 
 [ Verso da Declaração de Tempo de Contribuição nº \_\_\_\_\_\_\_\_\_\_\_\_\_ ]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>FREQUÊNCIA - DISCRIMINAÇÃO DAS DEDUÇÕES DO TEMPO BRUTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>Tempo em dias</p></td>      <td rowspan="1" colspan="1"><p>Identificação da ocorrência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">FREQUÊNCIA - DISCRIMINAÇÃO DAS DEDUÇÕES DO TEMPO BRUTO</td></tr>
+<tr><td>Períodos</td><td>Tempo em dias</td><td>Identificação da ocorrência</td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TEMPO ESPECIAL INCLUÍDO, SEM CONVERSÃO, NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA DECLARAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificação do exercício do tempo especial</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Tempo em dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>I - Na condição de segurado com deficiência:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) grave</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) moderada</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) leve</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - No cargo de policial, agente penitenciário ou de agente socioeducativo.</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Em atividades sob condições especiais que prejudiquem a saúde ou a integridade física ou com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde.</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TEMPO ESPECIAL INCLUÍDO, SEM CONVERSÃO, NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA DECLARAÇÃO</td></tr>
+<tr><td>Especificação do exercício do tempo especial</td><td>Período</td><td>Tempo em dias</td></tr>
+<tr><td colspan="3">I - Na condição de segurado com deficiência:</td></tr>
+<tr><td>a) grave</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>b) moderada</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>c) leve</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>II - No cargo de policial, agente penitenciário ou de agente socioeducativo.</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>III - Em atividades sob condições especiais que prejudiquem a saúde ou a integridade física ou com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde.</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TEMPO DE EFETIVO EXERCÍCIO DAS FUNÇÕES DE MAGISTÉRIO NA EDUCAÇÃO INFANTIL E NO ENSINO FUNDAMENTAL E MÉDIO NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA DECLARAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>Tempo em dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/________ A ___/___/________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/________ A ___/___/________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/________ A ___/___/________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TEMPO DE EFETIVO EXERCÍCIO DAS FUNÇÕES DE MAGISTÉRIO NA EDUCAÇÃO INFANTIL E NO ENSINO FUNDAMENTAL E MÉDIO NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA DECLARAÇÃO</td></tr>
+<tr><td>Períodos</td><td>Tempo em dias</td></tr>
+<tr><td>DE ___/___/________ A ___/___/________</td><td></td></tr>
+<tr><td>DE ___/___/________ A ___/___/________</td><td></td></tr>
+<tr><td>DE ___/___/________ A ___/___/________</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBSERVAÇOES:</p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+OBSERVAÇOES:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>___________________________________________ Assinatura do servidor que lavrou a declaração Nome/Cargo/Matrícula</p></td>      <td rowspan="1" colspan="1"><p></p><p>_________________________________________ Assinatura do Dirigente do Órgão Nome/Cargo/Matrícula</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura do servidor que lavrou a declaração Nome/Cargo/Matrícula | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura do Dirigente do Órgão Nome/Cargo/Matrícula |
+| --- | --- |
 
 ESTA DECLARAÇÃO NÃO CONTÉM EMENDAS NEM RASURAS
 
@@ -239,11 +301,35 @@ RELAÇÃO DAS BASES DE CÁLCULO DE CONTRIBUIÇÃO
 
 REFERENTE À DECLARAÇÃO DE TEMPO DE CONTRIBUIÇÃO Nº \_\_\_\_\_\_, DE \_\_\_/\_\_\_/\_\_\_\_.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÓRGÃO EXPEDIDOR:</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME DO SERVIDOR:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME DA MÃE:</p></td>      <td rowspan="1" colspan="1"><p>DATA DE NASCIMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE INÍCIO DA CONTRIBUIÇÃO/ADMISSÃO:</p></td>      <td rowspan="1" colspan="1"><p>DATA DA VACÂNCIA:</p></td>      <td rowspan="1" colspan="1"><p>PIS/PASEP:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÓRGÃO EXPEDIDOR:</td><td>CNPJ:</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR:</td><td>MATRÍCULA</td></tr>
+<tr><td colspan="3">NOME DA MÃE:</td><td>DATA DE NASCIMENTO:</td></tr>
+<tr><td>DATA DE INÍCIO DA CONTRIBUIÇÃO/ADMISSÃO:</td><td>DATA DA VACÂNCIA:</td><td>PIS/PASEP:</td><td>CPF:</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Ano:</p></td>      <td rowspan="1" colspan="1"><p>Ano:</p></td>      <td rowspan="1" colspan="1"><p>Ano:</p></td>      <td rowspan="1" colspan="1"><p>Ano:</p></td>      <td rowspan="1" colspan="1"><p>Ano:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRATIFICAÇÃO NATALINA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Mês | Ano: | Ano: | Ano: | Ano: | Ano: |
+| --- | --- | --- | --- | --- | --- |
+| JANEIRO | VALOR | VALOR | VALOR | VALOR | VALOR |
+| FEVEREIRO |  |  |  |  |  |
+| MARÇO |  |  |  |  |  |
+| ABRIL |  |  |  |  |  |
+| MAIO |  |  |  |  |  |
+| JUNHO |  |  |  |  |  |
+| JULHO |  |  |  |  |  |
+| AGOSTO |  |  |  |  |  |
+| SETEMBRO |  |  |  |  |  |
+| NOVEMBRO |  |  |  |  |  |
+| DEZEMBRO |  |  |  |  |  |
+| GRATIFICAÇÃO NATALINA |  |  |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>LOCAL E DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>___________________________________________ Assinatura do servidor que lavrou a declaração Nome/Cargo/Matrícula</p></td>      <td rowspan="1" colspan="1"><p></p><p>_________________________________________ Assinatura do Dirigente do Órgão Nome/Cargo/Matrícula</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">LOCAL E DATA</td></tr>
+<tr><td>___________________________________________ Assinatura do servidor que lavrou a declaração Nome/Cargo/Matrícula</td><td>_________________________________________ Assinatura do Dirigente do Órgão Nome/Cargo/Matrícula</td></tr>
+</table>
 
 ## ANEXO III
 
@@ -251,10 +337,28 @@ REFERENTE À DECLARAÇÃO DE TEMPO DE CONTRIBUIÇÃO Nº \_\_\_\_\_\_, DE \_\_\_
 
 CERTIDÃO ESPECÍFICA DE TEMPO DE CONTRIBUIÇÃO PRESTADO PELO SEGURADO AO PRÓPRIO ENTE INSTITUIDOR PARA FINS DE COMPENSAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Nº DA CERTIDÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ÓRGÃO EXPEDIDOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME DO SERVIDOR:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIS/PASEP:</p></td>      <td rowspan="1" colspan="1"><p>Data de Nascimento:</p></td>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Admissão:</p></td>      <td rowspan="1" colspan="2"><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>FILIAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Nº DA CERTIDÃO:</td></tr>
+<tr><td colspan="4">ÓRGÃO EXPEDIDOR:</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR:</td><td>MATRÍCULA:</td></tr>
+<tr><td>PIS/PASEP:</td><td>Data de Nascimento:</td><td colspan="2">CPF:</td></tr>
+<tr><td colspan="2">Admissão:</td><td colspan="2">Cargo:</td></tr>
+<tr><td colspan="4">FILIAÇÃO:</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO COMPREENDIDO/FILIADO AO RGPS:</p></td>      <td rowspan="1" colspan="1"><p>ANO(S)</p></td>      <td rowspan="1" colspan="1"><p>MÊS(S)</p></td>      <td rowspan="1" colspan="1"><p>DIA(S)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PERÍODO COMPREENDIDO/FILIADO AO RGPS: | ANO(S) | MÊS(S) | DIA(S) |
+| --- | --- | --- | --- |
+| TOTAL |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CERTIFICO que o(a) interessado(a) conta com o tempo de serviço líquido de ____dias, correspondendo a ___ano(s), ___mês(es), ___dia(s) de exercício filiado ao Regime Geral de Previdência Social - RGPS, calculado conforme as normas legais do INSS, para fins de Compensação Previdenciária entre o RGPS e os Regimes Próprios de Previdência Social dos Servidores Públicos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DECLARO que o período certificado foi averbado até 18 de janeiro de 2019 e não foi incluído o tempo Regime Especial de contribuição em que tinha garantido apenas os benefícios de família, na forma do parágrafo único do art. 3º da Lei nº 3.807, de 26 de agosto de 1960 e no § 3º do art. 3º do Decreto 10.188, de 20 de dezembro de 2019, sob pena de aplicação das penalidades previstas no art. 299 do Código Penal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>OBSERVAÇÕES:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Local e Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL PELAS INFORMAÇÕES NOME/MATRÍCULA/CARGO:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Carimbo e assinatura do Dirigente</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CERTIFICO que o(a) interessado(a) conta com o tempo de serviço líquido de ____dias, correspondendo a ___ano(s), ___mês(es), ___dia(s) de exercício filiado ao Regime Geral de Previdência Social - RGPS, calculado conforme as normas legais do INSS, para fins de Compensação Previdenciária entre o RGPS e os Regimes Próprios de Previdência Social dos Servidores Públicos.</td></tr>
+<tr><td colspan="2">DECLARO que o período certificado foi averbado até 18 de janeiro de 2019 e não foi incluído o tempo Regime Especial de contribuição em que tinha garantido apenas os benefícios de família, na forma do parágrafo único do art. 3º da Lei nº 3.807, de 26 de agosto de 1960 e no § 3º do art. 3º do Decreto 10.188, de 20 de dezembro de 2019, sob pena de aplicação das penalidades previstas no art. 299 do Código Penal.</td></tr>
+<tr><td colspan="2">OBSERVAÇÕES:</td></tr>
+<tr><td colspan="2">Local e Data</td></tr>
+<tr><td>RESPONSÁVEL PELAS INFORMAÇÕES NOME/MATRÍCULA/CARGO:</td><td>Carimbo e assinatura do Dirigente</td></tr>
+</table>
 
 ESTA DECLARAÇÃO NÃO CONTÉM EMENDAS NEM RASURAS

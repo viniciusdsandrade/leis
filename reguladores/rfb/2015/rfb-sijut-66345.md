@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66345/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66345/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66345"
-sha256_texto: "aeedba2934ce6db2e28c8c82011e04e26f15995e2e45867596f953d8e84b139b"
+sha256_texto: "e2ab496029df9710ecea80dcc4e813ed0488018359c6d05e44addf97a06a5fd1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 11, de 14 de julho de 2015
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HIAGO  			ROBERTO FONSECA   			</p>  		</td>  		<td>  			<p>079.850.079-46</p>  		</td>  		<td>  			<p>10909.721353/2015-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JONATHA  			ALCIDES DOS SANTOS</p>  		</td>  		<td>  			<p>067.655.039-86</p>  		</td>  		<td>  			<p>10909.721084/2015-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSIEL  			FARIA JARDIM</p>  		</td>  		<td>  			<p>076.022.369-63</p>  		</td>  		<td>  			<p>10909.721486/2015-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KEROLYN  			FELICIANO FRANCO   			</p>  		</td>  		<td>  			<p>100.673.159-84</p>  		</td>  		<td>  			<p>10909.721190/2015-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			ANTONIO DA SILVA</p>  		</td>  		<td>  			<p>049.526.599-33</p>  		</td>  		<td>  			<p>10909.721354/2015-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SAMARA  			ISQUIERDO ZIMMERMANN</p>  		</td>  		<td>  			<p>018.924.150-03</p>  		</td>  		<td>  			<p>10909.721430/2015-83</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| HIAGO ROBERTO FONSECA | 079.850.079-46 | 10909.721353/2015-61 |
+| JONATHA ALCIDES DOS SANTOS | 067.655.039-86 | 10909.721084/2015-33 |
+| JOSIEL FARIA JARDIM | 076.022.369-63 | 10909.721486/2015-38 |
+| KEROLYN FELICIANO FRANCO | 100.673.159-84 | 10909.721190/2015-17 |
+| MARCOS ANTONIO DA SILVA | 049.526.599-33 | 10909.721354/2015-14 |
+| SAMARA ISQUIERDO ZIMMERMANN | 018.924.150-03 | 10909.721430/2015-83 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

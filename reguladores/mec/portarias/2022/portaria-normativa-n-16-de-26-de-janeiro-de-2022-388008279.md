@@ -21,7 +21,10 @@ O REITOR EM EXERCÍCIO DA UNIVERSIDADE FEDERAL DE LAVRAS, no uso de suas atribui
 
 **Art. 1º** Declarar como consolidados os atos normativos inferiores a Decreto, emitidos no âmbito da FAELCH, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Ato Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colegiado do Curso de Letras Português/Inglês</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colegiado do Curso de Pedagogia</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2019</p></td>     </tr>    </tbody>   </table>
+| Órgão | Ato Normativo |
+| --- | --- |
+| Colegiado do Curso de Letras Português/Inglês | Resolução nº 2/2019 |
+| Colegiado do Curso de Pedagogia | Resolução nº 2/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

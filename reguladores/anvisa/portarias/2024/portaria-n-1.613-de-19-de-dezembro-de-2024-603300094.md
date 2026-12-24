@@ -29,7 +29,11 @@ Considerando o percentual obtido de atendimento aos critérios de avaliação do
 
 **Art. 1º** Delegar competência para a realização das inspeções para verificação do cumprimento das Boas Práticas de Fabricação de fabricantes de produtos para a saúde de classe de risco III e IV e medicamentos, exceto gases medicinais, para fins de emissão da Autorização de Funcionamento e do Certificado de Boas Práticas de Fabricação, ao seguinte órgão do Sistema Nacional de Vigilância Sanitária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do órgão: Coordenadoria de Vigilância Sanitária (CVIS) da Diretoria de Atenção e Vigilância em Saúde (DAV) da Secretaria de Estado da Saúde do Estado do Paraná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: Rua Piquiri 170 - Rebouças - Curitiba/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do Processo: 25351.911919/2022-95</p></td>     </tr>    </tbody>   </table>
+Nome do órgão: Coordenadoria de Vigilância Sanitária (CVIS) da Diretoria de Atenção e Vigilância em Saúde (DAV) da Secretaria de Estado da Saúde do Estado do Paraná
+
+Endereço: Rua Piquiri 170 - Rebouças - Curitiba/PR
+
+Nº do Processo: 25351.911919/2022-95
 
 **Art. 2º** Esta delegação é condicionada ao cumprimento dos requisitos estabelecidos na Instrução Normativa - IN nº 32, de 12 de abril de 2019, e suas atualizações, e tem validade até dezembro de 2027, podendo ser revogada ou renovada a critério da Anvisa.
 

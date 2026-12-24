@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 02 PR 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Evangélico de Londrina / Associação Evangélica Beneficente de Londrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 78.613.841/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2550792</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Bandeirantes, nº 618, Bairro: JD Londrilar, Londrina/PR, CEP: 86.015-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 02 PR 17
+
+I - denominação: Hospital Evangélico de Londrina / Associação Evangélica Beneficente de Londrina
+
+II - CNPJ: 78.613.841/0001-61
+
+III - CNES: 2550792
+
+IV - endereço: Avenida Bandeirantes, nº 618, Bairro: JD Londrilar, Londrina/PR, CEP: 86.015-900.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,19 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 PR 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Abel Esteves Soares, nefrologista, CRM 12733 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Luiz Fernando Kunii, nefrologista, CRM 19322 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcel Jaqueto, nefrologista, CRM 19933 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Andre Ramos Sorgi Macedo, urologista, CRM 25769 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Vinicius Jose Andreotti Panico, urologista, CRM 40670 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Arnold Peter Paul Achermann, urologista, CRM 30561 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 PR 14
+
+I - responsável técnico: Abel Esteves Soares, nefrologista, CRM 12733 - PR;
+
+II - membro: Luiz Fernando Kunii, nefrologista, CRM 19322 - PR;
+
+III - membro: Marcel Jaqueto, nefrologista, CRM 19933 - PR;
+
+IV - membro: Andre Ramos Sorgi Macedo, urologista, CRM 25769 - PR;
+
+V - membro: Vinicius Jose Andreotti Panico, urologista, CRM 40670 - PR;
+
+VI - membro: Arnold Peter Paul Achermann, urologista, CRM 30561 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

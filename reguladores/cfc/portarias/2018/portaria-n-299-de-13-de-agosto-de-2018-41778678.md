@@ -35,13 +35,79 @@ resolve:
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.625.333,83</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.124.333,83</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>989.333,83</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>291.984,64</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>289.984,64</p></td></tr><tr><td><p>6.3.1.3.01.01.001</p></td><td><p>MATERIAIS DE EXPEDIENTE</p></td><td><p>11.449,44</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>IMP. FORM. PAPÉIS</p></td><td><p>1.121,70</p></td></tr><tr><td><p>6.3.1.3.01.01.005</p></td><td><p>BANDEIRAS, FLÂMULAS E PLACAS</p></td><td><p>6.930,00</p></td></tr><tr><td><p>6.3.1.3.01.01.007</p></td><td><p>MATERIAL DE DIVULGAÇÃO</p></td><td><p>600,00</p></td></tr><tr><td><p>6.3.1.3.01.01.017</p></td><td><p>BENS MÓVEIS NÃO ATIVAVEIS</p></td><td><p>9.920,00</p></td></tr><tr><td><p>6.3.1.3.01.01.018</p></td><td><p>MATERIAIS DE DISTRIBUIÇÃO GRATUITA</p></td><td><p>259.963,50</p></td></tr><tr><td><p>6.3.1.3.01.02</p></td><td><p>DESPESA COM VEÍCULOS</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.01.02.002</p></td><td><p>PEÇAS E ACESSÓRIOS</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>683.120,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>640.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.010</p></td><td><p>SERVIÇOS DE MEDICINA DO TRABALHO</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.020</p></td><td><p>SERVIÇOS DE REPRESENTAÇÕES</p></td><td><p>625.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>INCRIÇÕES</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>20.820,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>FUNCIONÁRIOS - DIÁRIAS</p></td><td><p>20.820,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>22.300,00</p></td></tr><tr><td><p>6.3.1.3.02.04.001</p></td><td><p>FUNCIONÁRIOS - PASSAGENS</p></td><td><p>22.300,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>TRIBUTOS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>IMPOSTOS E TAXAS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>14.229,19</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>14.229,19</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>DEMAIS DESPESAS CORRENTES</p></td><td><p>14.229,19</p></td></tr><tr><td><p>6.3.1.9.01.01.002</p></td><td><p>INDENIZAÇÕES, RESTITUIÇÕES E REPOSIÇÕES</p></td><td><p>14.229,19</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>501.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.003</p></td><td><p>INSTALAÇÕES</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.2</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>410.000,00</p></td></tr><tr><td><p>6.3.2.2.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>410.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>410.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01.002</p></td><td><p>EMPRÉST. P/ AQUIS, CONSTR. E REF. DE SEDE</p></td><td><p>410.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>26.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>26.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>26.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01.001</p></td><td><p>AUXÍLIOS</p></td><td><p>26.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>1.625.333,83</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.625.333,83 |
+| 6.3.1 | DESPESAS CORRENTES | 1.124.333,83 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 989.333,83 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 291.984,64 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 289.984,64 |
+| 6.3.1.3.01.01.001 | MATERIAIS DE EXPEDIENTE | 11.449,44 |
+| 6.3.1.3.01.01.002 | IMP. FORM. PAPÉIS | 1.121,70 |
+| 6.3.1.3.01.01.005 | BANDEIRAS, FLÂMULAS E PLACAS | 6.930,00 |
+| 6.3.1.3.01.01.007 | MATERIAL DE DIVULGAÇÃO | 600,00 |
+| 6.3.1.3.01.01.017 | BENS MÓVEIS NÃO ATIVAVEIS | 9.920,00 |
+| 6.3.1.3.01.01.018 | MATERIAIS DE DISTRIBUIÇÃO GRATUITA | 259.963,50 |
+| 6.3.1.3.01.02 | DESPESA COM VEÍCULOS | 2.000,00 |
+| 6.3.1.3.01.02.002 | PEÇAS E ACESSÓRIOS | 2.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 683.120,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 640.000,00 |
+| 6.3.1.3.02.01.010 | SERVIÇOS DE MEDICINA DO TRABALHO | 10.000,00 |
+| 6.3.1.3.02.01.020 | SERVIÇOS DE REPRESENTAÇÕES | 625.000,00 |
+| 6.3.1.3.02.01.047 | INCRIÇÕES | 5.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 20.820,00 |
+| 6.3.1.3.02.03.001 | FUNCIONÁRIOS - DIÁRIAS | 20.820,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 22.300,00 |
+| 6.3.1.3.02.04.001 | FUNCIONÁRIOS - PASSAGENS | 22.300,00 |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUTIVAS | 135.000,00 |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS | 135.000,00 |
+| 6.3.1.6.01.01 | TRIBUTOS | 135.000,00 |
+| 6.3.1.6.01.01.002 | IMPOSTOS E TAXAS | 135.000,00 |
+| 6.3.1.9 | OUTRAS DESPESAS CORRENTES | 14.229,19 |
+| 6.3.1.9.01 | OUTRAS DESPESAS CORRENTES | 14.229,19 |
+| 6.3.1.9.01.01 | DEMAIS DESPESAS CORRENTES | 14.229,19 |
+| 6.3.1.9.01.01.002 | INDENIZAÇÕES, RESTITUIÇÕES E REPOSIÇÕES | 14.229,19 |
+| 6.3.2 | DESPESAS DE CAPITAL | 501.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 65.000,00 |
+| 6.3.2.1.03 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 65.000,00 |
+| 6.3.2.1.03.01 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 65.000,00 |
+| 6.3.2.1.03.01.003 | INSTALAÇÕES | 65.000,00 |
+| 6.3.2.2 | EMPRÉSTIMOS CONCEDIDOS | 410.000,00 |
+| 6.3.2.2.01 | EMPRÉSTIMOS CONCEDIDOS | 410.000,00 |
+| 6.3.2.2.01.01 | EMPRÉSTIMOS CONCEDIDOS | 410.000,00 |
+| 6.3.2.2.01.01.002 | EMPRÉST. P/ AQUIS, CONSTR. E REF. DE SEDE | 410.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 26.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 26.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 26.000,00 |
+| 6.3.2.4.01.01.001 | AUXÍLIOS | 26.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 1.625.333,83 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação da seguinte dotação:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.625.333,83</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.560.333,83</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>1.560.333,83</p></td></tr><tr><td><p>6.3.1.3.01.02</p></td><td><p>DESPESAS COM VEÍCULOS</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.01.02.001</p></td><td><p>COMBUSTÍVEIS E LUBRIFICANTES</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>1.558.333,83</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>1.558.333,83</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>SERVIÇOS DE INFORMÁTICA</p></td><td><p>54.276,19</p></td></tr><tr><td><p>6.3.1.3.02.01.011</p></td><td><p>SELEÇÃO, TREINA.E ORG/APLICAÇÃO DE EXAMES</p></td><td><p>750.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.016</p></td><td><p>SERVIÇOS DE TRADUÇÃO</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.018</p></td><td><p>COMUNICAÇÃO INSTITUCIONAL</p></td><td><p>180.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>LOCAÇÃO DE BENS IMÓVEIS</p></td><td><p>400.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.038</p></td><td><p>TELEMARKETING</p></td><td><p>84.057,64</p></td></tr><tr><td><p>6.3.1.3.02.01.045</p></td><td><p>COPIAS E MICROFILMAGENS</p></td><td><p>50.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>1.625.333,83</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.625.333,83 |
+| 6.3.1 | DESPESAS CORRENTES | 1.560.333,83 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.560.333,83 |
+| 6.3.1.3.01.02 | DESPESAS COM VEÍCULOS | 2.000,00 |
+| 6.3.1.3.01.02.001 | COMBUSTÍVEIS E LUBRIFICANTES | 2.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 1.558.333,83 |
+| 6.3.1.3.02.01 | SERVIÇOS | 1.558.333,83 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA | 54.276,19 |
+| 6.3.1.3.02.01.011 | SELEÇÃO, TREINA.E ORG/APLICAÇÃO DE EXAMES | 750.000,00 |
+| 6.3.1.3.02.01.016 | SERVIÇOS DE TRADUÇÃO | 40.000,00 |
+| 6.3.1.3.02.01.018 | COMUNICAÇÃO INSTITUCIONAL | 180.000,00 |
+| 6.3.1.3.02.01.027 | LOCAÇÃO DE BENS IMÓVEIS | 400.000,00 |
+| 6.3.1.3.02.01.038 | TELEMARKETING | 84.057,64 |
+| 6.3.1.3.02.01.045 | COPIAS E MICROFILMAGENS | 50.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 65.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 65.000,00 |
+| 6.3.2.1.03 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 65.000,00 |
+| 6.3.2.1.03.01 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 65.000,00 |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 65.000,00 |
+| TOTAL DAS ANULAÇÕES | 1.625.333,83 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

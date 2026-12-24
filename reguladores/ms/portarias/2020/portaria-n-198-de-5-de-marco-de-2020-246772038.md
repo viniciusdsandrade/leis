@@ -37,4 +37,6 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>GESTÃO</p></td><td><p>LIMITE FINANCEIRO</p></td></tr><tr><td><p>170000</p></td><td><p>TO</p></td><td><p>ESTADUAL</p></td><td><p>R$ 1.875.000,00</p></td></tr></table>
+| IBGE | UF | GESTÃO | LIMITE FINANCEIRO |
+| --- | --- | --- | --- |
+| 170000 | TO | ESTADUAL | R$ 1.875.000,00 |

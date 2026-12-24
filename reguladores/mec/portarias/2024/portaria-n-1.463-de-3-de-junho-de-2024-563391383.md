@@ -27,10 +27,20 @@ O Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Espírito 
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3019570</p></td>      <td rowspan="1" colspan="1"><p>DIEGO LILARGEM ROCHA</p></td>      <td rowspan="1" colspan="1"><p>634,77</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3011230</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO ANDSON MARQUES</p></td>      <td rowspan="1" colspan="1"><p>630,29</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3001380</p></td>      <td rowspan="1" colspan="1"><p>UALLASHENRIQUE DE OLIVEIRA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>624,71</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia Mecânica |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 3019570 | DIEGO LILARGEM ROCHA | 634,77 | 1º |
+| 3011230 | FRANCISCO ANDSON MARQUES | 630,29 | 2º |
+| 3001380 | UALLASHENRIQUE DE OLIVEIRA DE BRITO | 624,71 | 3º |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Mecânica)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3001380</p></td>      <td rowspan="1" colspan="1"><p>UALLASHENRIQUE DE OLIVEIRA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>635,21</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3019570</p></td>      <td rowspan="1" colspan="1"><p>DIEGO LILARGEM ROCHA</p></td>      <td rowspan="1" colspan="1"><p>634,77</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3011230</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO ANDSON MARQUES</p></td>      <td rowspan="1" colspan="1"><p>630,29</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia Mecânica) |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 3001380 | UALLASHENRIQUE DE OLIVEIRA DE BRITO | 635,21 | 1º |
+| 3019570 | DIEGO LILARGEM ROCHA | 634,77 | 2º |
+| 3011230 | FRANCISCO ANDSON MARQUES | 630,29 | 3º |
 
 Jadir Jose Pela

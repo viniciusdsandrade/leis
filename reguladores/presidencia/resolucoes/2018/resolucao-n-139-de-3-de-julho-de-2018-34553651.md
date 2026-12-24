@@ -71,7 +71,10 @@ Art. 3ºO item 1.1.8, do DOC-ICP-04, versão 6.5, passa a vigorar com a seguinte
 
 "1.2.2 .................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Certificado</p></td><td><p>OID</p></td></tr><tr><td><p>.......................................................</p></td><td><p>............................................................</p></td></tr><tr><td><p>OM-BR</p></td><td><p>2.16.76.1.2.550.n</p></td></tr></table>
+| Tipo de Certificado | OID |
+| --- | --- |
+| ....................................................... | ............................................................ |
+| OM-BR | 2.16.76.1.2.550.n |
 
 "(NR)
 
@@ -87,7 +90,10 @@ Art. 5ºO DOC-ICP-04, versão 6.5, passa a vigorar acrescido do item 1.3.5.8:
 
 "6.1.1.7 .............................................................................................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Certificado</p></td><td><p>Mídia Armazenadora de Chave Criptográfica (Requisitos Mínimos)</p></td></tr><tr><td><p>.....................................................</p></td><td><p>..............................................................</p></td></tr><tr><td><p>OM-BR</p></td><td><p>Hardware criptográfico, homologado junto à ICP-Brasil ou com certificação INMETRO.</p></td></tr></table>
+| Tipo de Certificado | Mídia Armazenadora de Chave Criptográfica (Requisitos Mínimos) |
+| --- | --- |
+| ..................................................... | .............................................................. |
+| OM-BR | Hardware criptográfico, homologado junto à ICP-Brasil ou com certificação INMETRO. |
 
 "(NR)
 
@@ -95,7 +101,10 @@ Art. 5ºO DOC-ICP-04, versão 6.5, passa a vigorar acrescido do item 1.3.5.8:
 
 "6.1.8 ...............................................................................................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Certificado</p></td><td><p>Processo de Geração de Chave Criptográfica</p></td></tr><tr><td><p>............................................................</p></td><td><p>........................................................</p></td></tr><tr><td><p>OM-BR</p></td><td><p>Hardware</p></td></tr></table>
+| Tipo de Certificado | Processo de Geração de Chave Criptográfica |
+| --- | --- |
+| ............................................................ | ........................................................ |
+| OM-BR | Hardware |
 
 "(NR)
 
@@ -107,7 +116,10 @@ Art. 10.A Tabela do item 6.3.2.3, do DOC-ICP-04, versão 6.5, passa a vigorar ac
 
 "6.3.2.3. ..........................................................................................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Certificado</p></td><td><p>Período Máximo de Validade do Certificado (em anos)</p></td></tr><tr><td><p>..................................................</p></td><td><p>...................................................................</p></td></tr><tr><td><p>OM-BR</p></td><td><p><em>10</em></p></td></tr></table>
+| Tipo de Certificado | Período Máximo de Validade do Certificado (em anos) |
+| --- | --- |
+| .................................................. | ................................................................... |
+| OM-BR | *10* |
 
 " (NR)
 
@@ -133,7 +145,10 @@ iii. OID = 2.16.76.1.3.12 e conteúdo= nas primeiras 8 (oito) posições, a data
 
 .....................................................................................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Certificado</p></td><td><p>Chave Criptográfica</p></td><td><p>Validade máxima do certificado (anos)</p></td><td><p>Frequência de emissão de LCR (horas)</p></td><td><p>Tempo limite para revogação (horas)</p></td></tr><tr><td></td><td><p>Tamanho (bits)</p></td><td><p>Processo de Geração</p></td><td><p>Mídia Armazenadora</p></td><td></td><td></td><td></td></tr><tr><td><p>OM-BR</p></td><td><p>ECDSA (Ver Nota 2)</p></td><td><p>Hardware</p></td><td><p>Hardware criptográfico, homologado junto à ICP- Brasil ou com certificação INMETRO</p></td><td><p>10</p></td><td><p>6</p></td><td><p>12</p></td></tr></table>
+| Tipo de Certificado | Chave Criptográfica | Validade máxima do certificado (anos) | Frequência de emissão de LCR (horas) | Tempo limite para revogação (horas) |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Tamanho (bits) | Processo de Geração | Mídia Armazenadora |  |  |  |
+| OM-BR | ECDSA (Ver Nota 2) | Hardware | Hardware criptográfico, homologado junto à ICP- Brasil ou com certificação INMETRO | 10 | 6 | 12 |
 
 NOTA 1: ........................................................................................................................................................
 
@@ -215,7 +230,11 @@ Art. 19.A tabela do item 2.5, do DOC-ICP-04.01, versão 3.3, passa a vigorar acr
 
 ..................................................................................................................................................................
 
-<table><tr></tr><tr><td><p>OID</p></td><td><p>Utilização</p></td></tr><tr><td><p>.....................</p></td><td><p>................................................................................</p></td></tr><tr><td><p>2.16.76.1.2.550.n</p></td><td><p>Identificação de Políticas de Certificados do tipo OM-BR</p></td></tr><tr><td><p>.....................</p></td><td><p>................................................................................</p></td></tr></table>
+| OID | Utilização |
+| --- | --- |
+| ..................... | ................................................................................ |
+| 2.16.76.1.2.550.n | Identificação de Políticas de Certificados do tipo OM-BR |
+| ..................... | ................................................................................ |
 
 ....................................................................................................................................................." (NR)
 

@@ -101,11 +101,21 @@ c) Filhos não emancipados, de qualquer condição, menor de 21 (vinte e um) ano
 
 **Art. 12º.** Os empregados do CRCSC que solicitarem adesão aos planos coletivos de saúde e odontológico oferecidos pelo CRCSC, participarão mensalmente do custeio das suas mensalidades, como titulares do benefício, de acordo com a faixa de salário base a qual estiverem enquadrados na tabela abaixo, mediante desconto em folha de pagamento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Custeio dos Planos - Mensalidade dos EMPREGADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salários até R$ 2.900,00 - 10% do valor da mensalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salários a partir de R$ 2.901,00 até R$ 4.700,00 - 20% do valor da mensalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salários a partir de R$ 4.701,00 - 30% do valor da mensalidade</p></td>     </tr>    </tbody>   </table>
+Custeio dos Planos - Mensalidade dos EMPREGADOS
+
+Salários até R$ 2.900,00 - 10% do valor da mensalidade
+
+Salários a partir de R$ 2.901,00 até R$ 4.700,00 - 20% do valor da mensalidade
+
+Salários a partir de R$ 4.701,00 - 30% do valor da mensalidade
 
 **Art. 13º.** Os empregados do CRCSC que solicitarem adesão de dependentes, nos termos dessa resolução, aos planos coletivos de saúde e odontológico oferecidos pelo CRCSC, participarão mensalmente do custeio das mensalidades, de acordo a tabela abaixo, mediante desconto em folha de pagamento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Custeio dos Planos - Mensalidade dos DEPENDENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cônjuges e Companheiros - 100% do valor da mensalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Filhos, enteados e menor tutelado* - 30% do valor da mensalidade</p></td>     </tr>    </tbody>   </table>
+Custeio dos Planos - Mensalidade dos DEPENDENTES
+
+Cônjuges e Companheiros - 100% do valor da mensalidade
+
+Filhos, enteados e menor tutelado\* - 30% do valor da mensalidade
 
 **Art. 14º.** Em caso de desligamento do empregado, por qualquer motivo, deverão ser apurados os valores devidos a título de mensalidade e coparticipação e descontados das verbas rescisórias, ficando assegurada ao CRCSC a cobrança de valores posteriormente identificados e não quitados por ocasião do desligamento.
 

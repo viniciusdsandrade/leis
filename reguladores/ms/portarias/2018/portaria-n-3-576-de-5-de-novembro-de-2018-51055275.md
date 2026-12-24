@@ -47,4 +47,9 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO ADICIONAL (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>BA</p></td><td><p>291340</p></td><td><p>IGAPORÃ</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLÓGICAS</p></td><td><p>2413280</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>2.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>316470</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLÓGICAS</p></td><td><p>5096952</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>2.200,00</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>4.400,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO ADICIONAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL |
+| BA | 291340 | IGAPORÃ | CENTRO DE ESPECIALIDADES ODONTOLÓGICAS | 2413280 | MUNICIPAL | 2 | 2.200,00 |
+| MG | 316470 | SÃO SEBASTIÃO DO PARAÍSO | CENTRO DE ESPECIALIDADES ODONTOLÓGICAS | 5096952 | MUNICIPAL | 2 | 2.200,00 |
+| TOTAL GERAL | 4.400,00 |  |  |  |  |  |  |

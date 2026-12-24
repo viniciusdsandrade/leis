@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado como Unidade de Assistência de Alta Complexidade em Nefrologia - código 1501 - Hospital Evangélico Dr. e Sra Goldsby King, inscrito no CNES sob o número 2371375, no município de Dourados/MS.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>03.604.782/0001-66</p></td><td><p>2371375</p></td><td><p>Hospital Evangélico Dr. e Sra Goldsby King/ Associação Beneficente Douradense/Dourados/MS</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 03.604.782/0001-66 | 2371375 | Hospital Evangélico Dr. e Sra Goldsby King/ Associação Beneficente Douradense/Dourados/MS |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

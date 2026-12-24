@@ -27,4 +27,7 @@ HENILTON PARENTE MENEZES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARDES MONCAO AMANCIO</p></td>      <td rowspan="1" colspan="1"><p>04745997604</p></td>      <td rowspan="1" colspan="1"><p>Audiovisual</p></td>      <td rowspan="1" colspan="1"><p>Ações de capacitação e treinamento de pessoal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Produção de conteúdo audiovisual de curta e média metragem, incluindo rádios e TVs educativas e culturais</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ÁREA | SEGMENTO |
+| --- | --- | --- | --- |
+| CARDES MONCAO AMANCIO | 04745997604 | Audiovisual | Ações de capacitação e treinamento de pessoal |
+|  |  |  | Produção de conteúdo audiovisual de curta e média metragem, incluindo rádios e TVs educativas e culturais |

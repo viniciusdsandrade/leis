@@ -31,7 +31,10 @@ Considerando a documentação apresentada pelo Município de Araçatuba/SP no Si
 
 **Art. 1º** Ficam habilitados os Centros de Atenção Psicossocial a seguir relacionados, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>Araçatuba</p></td><td><p>350280</p></td><td><p>CAPS infantil</p></td><td><p>9212582</p></td><td><p>11.834.275/0001-47</p></td><td><p>Municipal</p></td><td><p>15961</p></td><td><p>385.560,00</p></td></tr><tr><td><p>SP</p></td><td><p>Araçatuba</p></td><td><p>350280</p></td><td><p>CAPS III</p></td><td><p>9212582</p></td><td><p>11.834.275/0001-47</p></td><td><p>Municipal</p></td><td><p>15961</p></td><td><p>1.009.608,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Araçatuba | 350280 | CAPS infantil | 9212582 | 11.834.275/0001-47 | Municipal | 15961 | 385.560,00 |
+| SP | Araçatuba | 350280 | CAPS III | 9212582 | 11.834.275/0001-47 | Municipal | 15961 | 1.009.608,00 |
 
 **Art. 2º** Fica estabelecido recurso no montante anual de R$ 1.395.168,00 (um milhão trezentos e noventa e cinco mil cento e sessenta e oito reais) a ser incorporado ao Bloco de Custeio das Ações e Serviços Públicos de Saúde do Estado de São Paulo e Município de Araçatuba (SP).
 

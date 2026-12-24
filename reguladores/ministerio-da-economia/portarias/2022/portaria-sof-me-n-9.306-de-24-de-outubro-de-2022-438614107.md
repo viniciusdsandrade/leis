@@ -25,7 +25,11 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, as seguintes Fontes/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>014</p></td>      <td rowspan="1" colspan="1"><p>Recursos do Fundo Social destinados à Educação e à Saúde Públicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>287</p></td>      <td rowspan="1" colspan="1"><p>Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>447</p></td>      <td rowspan="1" colspan="1"><p>Objeto Contratual da Operação de Crédito Interna em Bens e/ou Serviços</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 014 | Recursos do Fundo Social destinados à Educação e à Saúde Públicas |
+| 287 | Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital |
+| 447 | Objeto Contratual da Operação de Crédito Interna em Bens e/ou Serviços |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando os seus efeitos a partir de 1º de janeiro de 2023.
 

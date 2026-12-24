@@ -27,7 +27,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 69: Departamento de Educação - Processo nº 23071.929846/2024-71 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATALIA AIMAR FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DIOVANA PAULA DE JESUS BERTOLOTTI</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | NATALIA AIMAR FERREIRA | 7,98 |
+| 2º | DIOVANA PAULA DE JESUS BERTOLOTTI | 7,92 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

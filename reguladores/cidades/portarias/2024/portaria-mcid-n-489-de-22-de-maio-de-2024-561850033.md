@@ -45,4 +45,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 PROPOSTAS DE EMPREENDIMENTOS HABITACIONAIS AUTORIZADAS À CONTRATAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>PROTOCOLO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>NOME DO EMPREENDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>META DO ART. 1º DA PORTARIA MCID Nº 727, DE 2023, CORRESPONDENTE</p></td>      <td rowspan="1" colspan="1"><p>UNIDADES HABITACIONAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Matão</p></td>      <td rowspan="1" colspan="1"><p>20230811173846</p></td>      <td rowspan="1" colspan="1"><p>Construtora</p></td>      <td rowspan="1" colspan="1"><p>11507197000176</p></td>      <td rowspan="1" colspan="1"><p>Residencial Vila Florida 5</p></td>      <td rowspan="1" colspan="1"><p>incisos I e II</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | PROTOCOLO | TIPO DE PROPONENTE | CNPJ PROPONENTE | NOME DO EMPREENDIMENTO | META DO ART. 1º DA PORTARIA MCID Nº 727, DE 2023, CORRESPONDENTE | UNIDADES HABITACIONAIS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Matão | 20230811173846 | Construtora | 11507197000176 | Residencial Vila Florida 5 | incisos I e II | 90 |

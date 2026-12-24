@@ -25,14 +25,36 @@ Alterar a Portaria nº 381, de 13 de novembro de 2020, que publiciza a relação
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>METAS GLOBAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO ESTRATEGICO</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>DP</p></td>      <td rowspan="1" colspan="1"><p>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</p></td>      <td rowspan="1" colspan="1"><p>Capacitar 100 (cem) pessoas (estudantes, produtores, profissionais afins e demais interessados</p></td>      <td rowspan="1" colspan="1"><p>Pessoa capacitada</p></td>      <td rowspan="1" colspan="1"><p>Somatório de Pessoas capacitadas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">METAS GLOBAIS</td></tr>
+<tr><td>Nº</td><td>ÁREA</td><td>OBJETIVO ESTRATEGICO</td><td>META</td><td>INDICADOR</td><td>FÓRMULA</td></tr>
+<tr><td>07</td><td>DP</td><td>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</td><td>Capacitar 100 (cem) pessoas (estudantes, produtores, profissionais afins e demais interessados</td><td>Pessoa capacitada</td><td>Somatório de Pessoas capacitadas</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>METAS INTERMEDIÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO ESTRATEGICO</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p><p>18</p></td>      <td rowspan="1" colspan="1"><p>CEST/PB</p><p>CEST/MG</p></td>      <td rowspan="1" colspan="1"><p>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</p></td>      <td rowspan="1" colspan="1"><p>Recuperar 02 (duas) Barragens do PISF</p></td>      <td rowspan="1" colspan="1"><p>Barragem recuperada</p></td>      <td rowspan="1" colspan="1"><p>Somatório de Barragens recuperadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfurar e instalar 40 poços</p></td>      <td rowspan="1" colspan="1"><p>Poços perfurados e instalados</p></td>      <td rowspan="1" colspan="1"><p>Somatório de poços perfurados e instalados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">METAS INTERMEDIÁRIAS</td></tr>
+<tr><td>Nº</td><td>ÁREA</td><td>OBJETIVO ESTRATEGICO</td><td>META</td><td>INDICADOR</td><td>FÓRMULA</td></tr>
+<tr><td>17<br>18</td><td>CEST/PB<br>CEST/MG</td><td>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</td><td>Recuperar 02 (duas) Barragens do PISF</td><td>Barragem recuperada</td><td>Somatório de Barragens recuperadas</td></tr>
+<tr><td></td><td></td><td></td><td>Perfurar e instalar 40 poços</td><td>Poços perfurados e instalados</td><td>Somatório de poços perfurados e instalados</td></tr>
+</table>
 
 Leia:se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>METAS GLOBAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO ESTRATEGICO</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>DP</p></td>      <td rowspan="1" colspan="1"><p>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</p></td>      <td rowspan="1" colspan="1"><p>Capacitar 10 (dez) pessoas (estudantes, produtores, profissionais afins e demais interessados</p></td>      <td rowspan="1" colspan="1"><p>Pessoa capacitada</p></td>      <td rowspan="1" colspan="1"><p>Somatório de Pessoas capacitadas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">METAS GLOBAIS</td></tr>
+<tr><td>Nº</td><td>ÁREA</td><td>OBJETIVO ESTRATEGICO</td><td>META</td><td>INDICADOR</td><td>FÓRMULA</td></tr>
+<tr><td>07</td><td>DP</td><td>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</td><td>Capacitar 10 (dez) pessoas (estudantes, produtores, profissionais afins e demais interessados</td><td>Pessoa capacitada</td><td>Somatório de Pessoas capacitadas</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>METAS INTERMEDIÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO ESTRATEGICO</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p><p>18</p></td>      <td rowspan="1" colspan="1"><p>CEST/PB</p><p>CEST/MG</p></td>      <td rowspan="1" colspan="1"><p>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</p></td>      <td rowspan="1" colspan="1"><p>Realizar 10% e 5% da execução física da recuperação das barragens São Gonçalo e Poções.</p></td>      <td rowspan="1" colspan="1"><p>Barragem recuperada</p></td>      <td rowspan="1" colspan="1"><p>Somatório de Barragens recuperadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfurar e instalar 10 poços</p></td>      <td rowspan="1" colspan="1"><p>Poços perfurados e instalados</p></td>      <td rowspan="1" colspan="1"><p>Somatório de poços perfurados e instalados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">METAS INTERMEDIÁRIAS</td></tr>
+<tr><td>Nº</td><td>ÁREA</td><td>OBJETIVO ESTRATEGICO</td><td>META</td><td>INDICADOR</td><td>FÓRMULA</td></tr>
+<tr><td>17<br>18</td><td>CEST/PB<br>CEST/MG</td><td>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</td><td>Realizar 10% e 5% da execução física da recuperação das barragens São Gonçalo e Poções.</td><td>Barragem recuperada</td><td>Somatório de Barragens recuperadas</td></tr>
+<tr><td></td><td></td><td></td><td>Perfurar e instalar 10 poços</td><td>Poços perfurados e instalados</td><td>Somatório de poços perfurados e instalados</td></tr>
+</table>
 
 FERNANDO MARCONDES DE ARAÚJO LEÃO

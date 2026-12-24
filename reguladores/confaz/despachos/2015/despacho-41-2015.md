@@ -29,15 +29,26 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> 54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0452015, nome: PRISMA, versão: 4026 código MD-5:</p> <p>E26E0B42BD01726E9455976A1FF60003 *CXBASE2</p> </td> </tr><tr><td> <p>WELLINGTON RANILSON DA SILVA LINHARES - ME</p> </td> <td> <p>08.765.012/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3272013, nome: SMART, versão: 2.13   código MD-5:</p> <p>D48426FB4D940C466E599B049B7A39DB *Smart</p> </td> </tr><tr><td> <p>ALISSON MARQUES DE SOUZA ME</p> </td> <td> <p>13.046.991/0001-95</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0112015, nome: 7, versão: Softwin, código MD-5:</p> <p>27C84C4400CB4C5781D13B2DDB2DB6F4 * ECFSOFT</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: POL0452015, nome: PRISMA, versão: 4026 código MD-5:<br>E26E0B42BD01726E9455976A1FF60003 \*CXBASE2 |
+| WELLINGTON RANILSON DA SILVA LINHARES - ME | 08.765.012/0001-19 | Laudo de Análise Funcional de PAF-ECF número: POL3272013, nome: SMART, versão: 2.13 código MD-5:<br>D48426FB4D940C466E599B049B7A39DB \*Smart |
+| ALISSON MARQUES DE SOUZA ME | 13.046.991/0001-95 | Laudo de Análise Funcional de PAF-ECF número: POL0112015, nome: 7, versão: Softwin, código MD-5:<br>27C84C4400CB4C5781D13B2DDB2DB6F4 \* ECFSOFT |
 
 2\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UYBA SOFTWARE</p> </td> <td> <p>03.343.192/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0752014, nome: IBI - GESTOR, versão: 4.2a, código MD-5: 06A26021AD134B8371EE42E0717B3D7C Uybaven</p> </td> </tr><tr><td> <p>RODRIGO SANTANA MACHADO</p> </td> <td> <p>12.439.637/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0902014, nome: ePAF, versão: 7.5.0.0, código MD-5: 87AB9125B81CFB90D12BF02C09F4F252 ePDV</p> </td> </tr><tr><td> <p>ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA</p> </td> <td> <p>07.214.037/0001-61</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0072015, nome: ESGE-ECF, versão: 115, código MD-5: 3A3AC128DCDBA7630B6BDFDD1A7AEF46ESGE-ECF</p> </td> </tr><tr><td> <p>MONTEIRO BRAGA INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p>63.356.000/0001-49</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0062015, nome: DealerNet/FiatNet, versão: 6.3, código MD-5: e0a474bc57fd18c5303d42273407a3d0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UYBA SOFTWARE | 03.343.192/0001-27 | Laudo de Análise Funcional PAF-ECF número: FVC0752014, nome: IBI - GESTOR, versão: 4.2a, código MD-5: 06A26021AD134B8371EE42E0717B3D7C Uybaven |
+| RODRIGO SANTANA MACHADO | 12.439.637/0001-68 | Laudo de Análise Funcional PAF-ECF número: FVC0902014, nome: ePAF, versão: 7.5.0.0, código MD-5: 87AB9125B81CFB90D12BF02C09F4F252 ePDV |
+| ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA | 07.214.037/0001-61 | Laudo de Análise Funcional PAF-ECF número: FVC0072015, nome: ESGE-ECF, versão: 115, código MD-5: 3A3AC128DCDBA7630B6BDFDD1A7AEF46ESGE-ECF |
+| MONTEIRO BRAGA INFORMÁTICA LTDA | 63.356.000/0001-49 | Laudo de Análise Funcional PAF-ECF número: FVC0062015, nome: DealerNet/FiatNet, versão: 6.3, código MD-5: e0a474bc57fd18c5303d42273407a3d0 |
 
 3\. Universidade do Sul de Santa Catarina - UNISUL - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TAYOS SISTEMAS LTDA. ME</p> </td> <td> <p>02.534.756/0001-46</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0012015, nome: TAYOS PAF-ECF, versão: 1.00, código MD-5:</p> <p>02dfe7bf4ef48905dac40f1cf6993209</p> <p>Tayos</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TAYOS SISTEMAS LTDA. ME | 02.534.756/0001-46 | Laudo de Análise Funcional de PAF-ECF número: UNS0012015, nome: TAYOS PAF-ECF, versão: 1.00, código MD-5:<br>02dfe7bf4ef48905dac40f1cf6993209<br>Tayos |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

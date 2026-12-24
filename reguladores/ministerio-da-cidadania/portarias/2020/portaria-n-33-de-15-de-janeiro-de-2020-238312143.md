@@ -27,4 +27,5 @@ CAMILO CALANDRELI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>LUCIANA DE ASSIS FONSECA TONELLI</p></td><td><p>76171930687</p></td><td><p>HUMANIDADES</p></td><td><p>Obras de Referências - Acervo Bibliográfico - Livros de valor Artística - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações.</p></td><td><p>Nível II</p></td></tr></table>
+| LUCIANA DE ASSIS FONSECA TONELLI | 76171930687 | HUMANIDADES | Obras de Referências - Acervo Bibliográfico - Livros de valor Artística - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações. | Nível II |
+| --- | --- | --- | --- | --- |

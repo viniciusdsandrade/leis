@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61816/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61816/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61816"
-sha256_texto: "1d9defc9e854d5689c2d8f9aa70eea24c803a664c38e97b5caee9d26f69beb5d"
+sha256_texto: "06bbd846e0508b2b4ea8bacf81ca325c51a762f5f143822cef78a02327cd2e21"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 49, de 24 de fevereiro de 2015
@@ -31,7 +31,15 @@ DATA INÍCIO VIGÊNCIA: 09/02/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DENISE  			MARIE JOAN IRVINE</p>  		</td>  		<td>  			<p>063.143.667-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INGRID  			THERESE TOZER</p>  		</td>  		<td>  			<p>063.148.257-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JORGE  			VAZQUEZ MONROY</p>  		</td>  		<td>  			<p>063.147.517-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			ANDRES DHOOMA</p>  		</td>  		<td>  			<p>063.143.627-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SAMUEL  			RYAN KELLY</p>  		</td>  		<td>  			<p>063.143.597-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANTIAGO  			MARTIN RAMALLO</p>  		</td>  		<td>  			<p>063.102.867-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WAYNE  			MICHAEL BESTER</p>  		</td>  		<td>  			<p>063.114.577-09</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| DENISE MARIE JOAN IRVINE | 063.143.667-71 |
+| INGRID THERESE TOZER | 063.148.257-17 |
+| JORGE VAZQUEZ MONROY | 063.147.517-64 |
+| JOSE ANDRES DHOOMA | 063.143.627-84 |
+| SAMUEL RYAN KELLY | 063.143.597-24 |
+| SANTIAGO MARTIN RAMALLO | 063.102.867-65 |
+| WAYNE MICHAEL BESTER | 063.114.577-09 |
 
 **Art. 2º** - O aludido benefício será aplicado à matriz e a todos os seus estabelecimentos.
 

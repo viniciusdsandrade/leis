@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 36: Departamento de Educação - Processo nº 23071.907647/2023-21 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FABIANA GOMES DE MAGALHÃES</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>SANDRA LIA DE OLIVEIRA NEVES</p></td>      <td rowspan="1" colspan="1"><p>7,39</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | FABIANA GOMES DE MAGALHÃES | 7,55 |
+| 2º | SANDRA LIA DE OLIVEIRA NEVES | 7,39 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

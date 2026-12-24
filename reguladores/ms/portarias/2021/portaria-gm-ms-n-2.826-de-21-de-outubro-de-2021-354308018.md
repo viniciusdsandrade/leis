@@ -35,7 +35,9 @@ Considerando a correspondente avaliação da Coordenação-Geral de Atenção Es
 
 **Art. 1º** Fica desabilitado como Unidade de Atenção Especializada em DRC com hemodiálise - código 15.04 o estabelecimento a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clínica SEDIT Itaquera Nefrologia Diálise e Transplante LTDA - São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>7683154</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>21.244.573/0001-30</p></td>      <td rowspan="1" colspan="1"><p>15.04</p></td>      <td rowspan="1" colspan="1"><p>Atenção Especializada em DRC com hemodiálise</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | GESTÃO | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- | --- |
+| Clínica SEDIT Itaquera Nefrologia Diálise e Transplante LTDA - São Paulo/SP | 7683154 | Municipal | 21.244.573/0001-30 | 15.04 | Atenção Especializada em DRC com hemodiálise |
 
 **Art. 2º** Fica excluído o código de habilitação 15.04 - Atenção Especializada em DRC com hemodiálise - da Clínica SEDIT Itaquera Nefrologia Diálise e Transplante LTDA, CNES 7683154.
 

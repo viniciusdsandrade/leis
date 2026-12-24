@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55990/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55990/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55990"
-sha256_texto: "ad3183dce95eea0676bedc840699193c5df64c8c7d7dd79bc1c1b9f8e65ffccb"
+sha256_texto: "0adfb133ed130d8a9b999379a9ab729c1c70c2c241e4aeee8300399d8fc65d13"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 201, de 4 de setembro de 2014
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1 Autorizar o fornecimento de 9.048(nove mil e quarenta e oito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidades</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GOLD  				LABEL RESERVE BULLION</p>  			</td>  			<td>  				<p>Caixas  				de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos</p>  			</td>  			<td>  				<p>9.048</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| GOLD LABEL RESERVE BULLION | Caixas de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos | 9.048 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

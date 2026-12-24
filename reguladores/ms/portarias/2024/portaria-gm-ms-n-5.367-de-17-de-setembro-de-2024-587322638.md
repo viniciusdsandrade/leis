@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>270380</p></td>      <td rowspan="1" colspan="1"><p>Joaquim Gomes</p></td>      <td rowspan="1" colspan="1"><p>209242</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Hospital Municipal Ana Anita Gomes Fragoso</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 3.699 de 22/12/2020</p></td>      <td rowspan="1" colspan="1"><p>R$ 372.600,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÃO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270380 | Joaquim Gomes | 209242 | Municipal | Hospital Municipal Ana Anita Gomes Fragoso | Portaria GM/MS nº 3.699 de 22/12/2020 | R$ 372.600,00 |

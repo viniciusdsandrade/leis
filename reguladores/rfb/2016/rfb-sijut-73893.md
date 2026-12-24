@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73893"
-sha256_texto: "cd9a13b257dda8c2f99b57c17dedc5debea2d4cdef95910bf97c6718720415f2"
+sha256_texto: "08c1f02eb8081d566a8af59581abf038c3b5c1310f6ee53afdb70b39079ecc80"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 28, de 12 de maio de 2016
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento in
 
 A
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>67.761.486/0001-51</p>  		</td>  		<td>  			<p>ELEMAIA  			ELETRICIDADE DO BRASIL LTDA - ME</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 67.761.486/0001-51 | ELEMAIA ELETRICIDADE DO BRASIL LTDA - ME |

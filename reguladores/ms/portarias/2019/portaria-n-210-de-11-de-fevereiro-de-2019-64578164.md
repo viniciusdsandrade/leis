@@ -35,7 +35,9 @@ Considerando a Deliberação CIB-RJ Nº 5.480 de 13 de setembro de 2018, realiza
 
 **Art. 1º** Ficam desabilitados os leitos psiquiátricos do Hospital Psiquiátrico Henrique Roxo, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CGC/ CNPJ</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Quantidade de Leitos</p></td></tr><tr><td><p>RJ</p></td><td><p>Leitos Psiquiatria - 47</p></td><td><p>2696444</p></td><td><p>28.930.451/0001-47</p></td><td><p>Campos dos Goytacazes</p></td><td><p>330100</p></td><td><p>Municipal</p></td><td><p>120</p></td></tr></table>
+| UF | Tipo | CNES | CGC/ CNPJ | Município | IBGE | Gestão | Quantidade de Leitos |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Leitos Psiquiatria - 47 | 2696444 | 28.930.451/0001-47 | Campos dos Goytacazes | 330100 | Municipal | 120 |
 
 **Art. 2º** O município de Campos dos Goytacazes (RJ), por meio da Comissão Intergestores Bipartite do Estado do Rio de Janeiro, deve informar à Coordenação Geral de Saúde Mental, Álcool e outras Drogas (CGMAD), do Ministério da Saúde, sobre o destino dos recursos correspondente ao financiamento do estabelecimento ora desabilitado, que deverão ser aplicados na sua rede de atenção psicossocial, para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

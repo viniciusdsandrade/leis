@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 40: Departamento Materno Infantil - Processo nº 23071.918682/2024-56 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LARISSA MOREIRA CAMPOS LIMA</p></td>      <td rowspan="1" colspan="1"><p>7,54</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LARISSA MOREIRA CAMPOS LIMA | 7,54 |
 
 2- Edital nº 48/2024- GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,12 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 43: Departamento de Enfermagem Aplicada - Processo nº 23071.918879/2024-95 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARGARETH ALVES BASTOS E CASTRO</p></td>      <td rowspan="1" colspan="1"><p>7,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>TEREZINO LARA SANTANA</p></td>      <td rowspan="1" colspan="1"><p>7,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA ALVES MATOS DE MENEZES</p></td>      <td rowspan="1" colspan="1"><p>6,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>GRACE KELLY SILVA DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>6,82</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARGARETH ALVES BASTOS E CASTRO | 7,75 |
+| 2º | TEREZINO LARA SANTANA | 7,14 |
+| 3º | CAROLINA ALVES MATOS DE MENEZES | 6,97 |
+| 4º | GRACE KELLY SILVA DE FREITAS | 6,82 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

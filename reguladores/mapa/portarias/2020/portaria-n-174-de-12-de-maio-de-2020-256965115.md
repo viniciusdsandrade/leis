@@ -21,7 +21,21 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 **Art. 1** - HABILITAR os Médicos Veterinários abaixo discriminados para a colheita de material e envio de amostras aos laboratórios credenciados para o diagnóstico de Mormo, observando as normas e dispositivos legais em vigor.
 
-<table><tr></tr><tr><td><p>ORDEM</p></td><td><p><strong>NOME</strong></p></td><td><p>CRMV-SP</p></td></tr><tr><td><p>1</p></td><td><p>ANTONIO DA COSTA FERREIRA</p></td><td><p>48380</p></td></tr><tr><td><p>2</p></td><td><p>ARETHA DE BARROS PENHA</p></td><td><p>38502</p></td></tr><tr><td><p>3</p></td><td><p>BRUNA PEDROZA FURLAN</p></td><td><p>48573</p></td></tr><tr><td><p>4</p></td><td><p>FABIANO GOZZO</p></td><td><p>25287</p></td></tr><tr><td><p>5</p></td><td><p>JOSÉ REINALDO SALVATTI JUNIOR</p></td><td><p>42093</p></td></tr><tr><td><p>6</p></td><td><p>LUCAS LORENZETTI BATISTA DA COSTA</p></td><td><p>41108</p></td></tr><tr><td><p>7</p></td><td><p>MARÍLIA AUGUSTA DE SOUZA</p></td><td><p>48577</p></td></tr><tr><td><p>8</p></td><td><p>MONIQUE DE PAULA FRANCO</p></td><td><p>47110</p></td></tr><tr><td><p>9</p></td><td><p>RAFAELA NOVAIS MATTHES ROSSI BAZILLI</p></td><td><p>47433</p></td></tr><tr><td><p>10</p></td><td><p>SÉRGIO OSTRONOFF</p></td><td><p>1085</p></td></tr><tr><td><p>11</p></td><td><p>TELMA ROCHA TAVARES</p></td><td><p>22443</p></td></tr><tr><td><p>12</p></td><td><p>THAIS PASCHOAL BORGES</p></td><td><p>47659</p></td></tr><tr><td><p>13</p></td><td><p>VINICIUS TAVEIRA PUCCI</p></td><td><p>13245</p></td></tr></table>
+| ORDEM | **NOME** | CRMV-SP |
+| --- | --- | --- |
+| 1 | ANTONIO DA COSTA FERREIRA | 48380 |
+| 2 | ARETHA DE BARROS PENHA | 38502 |
+| 3 | BRUNA PEDROZA FURLAN | 48573 |
+| 4 | FABIANO GOZZO | 25287 |
+| 5 | JOSÉ REINALDO SALVATTI JUNIOR | 42093 |
+| 6 | LUCAS LORENZETTI BATISTA DA COSTA | 41108 |
+| 7 | MARÍLIA AUGUSTA DE SOUZA | 48577 |
+| 8 | MONIQUE DE PAULA FRANCO | 47110 |
+| 9 | RAFAELA NOVAIS MATTHES ROSSI BAZILLI | 47433 |
+| 10 | SÉRGIO OSTRONOFF | 1085 |
+| 11 | TELMA ROCHA TAVARES | 22443 |
+| 12 | THAIS PASCHOAL BORGES | 47659 |
+| 13 | VINICIUS TAVEIRA PUCCI | 13245 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente.
 

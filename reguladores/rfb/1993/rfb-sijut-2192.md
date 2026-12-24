@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2192/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2192/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2192"
-sha256_texto: "b3ea559e34356aa4345cce4b9995be7da5f3b6afe21cf044e5ae7316ad059acc"
+sha256_texto: "d12325999d1dbcfb9d75609ce8bf734733d2a6df34263ed5853a9d7f7f491b00"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 66, de 26 de maio de 1993
@@ -27,6 +27,10 @@ Declara a expressão monetária da UFIR diária para os dias 27 e 28 de maio de 
 
 DIAS Cr$ 27/05/93 24.215,38 28/05/93 24.514,67
 
-<table>          <tbody>            <tr>              <td>                <div>                                DIAS                Cr$                </div>                <div>                             27/05/93            24.215,38                </div>                <div>                             28/05/93            24.514,67                </div>              </td>            </tr>          </tbody>        </table>
+DIAS Cr$
+
+27/05/93 24.215,38
+
+28/05/93 24.514,67
 
 OSIRIS DE AZEVEDO LOPES FILHO

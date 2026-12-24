@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4229/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4229/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4229"
-sha256_texto: "8806d3a11a16b62cf7dde24f3c81bbccbf577703f96bc2442c83d51371c99513"
+sha256_texto: "bae32750731093ffbcae68041da2dddc7955bc9954ff05203317fda767452e62"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 27, de 6 de agosto de 2002
@@ -31,6 +31,12 @@ Julho/2002
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 3,42770 3,42850 Euro 3,35027 3,35784 Franco Suíço 2,30474 2,30913 Iene Japonês 0,028555 0,028614 Libra Esterlina 5,36031 5,37033
 
-<table>   <tr>    <td>    <p>MOEDA</p>    </td>    <td>    <p>COTAÇÃO    COMPRA R$</p>    </td>    <td>    <p>COTAÇÃO    VENDA R$</p>    </td>   </tr>   <tr>    <td>    <p>Dólar dos    Estados Unidos</p>    </td>    <td>    <p>3,42770</p>    </td>    <td>    <p>3,42850</p>    </td>   </tr>   <tr>    <td>    <p>Euro</p>    </td>    <td>    <p>3,35027</p>    </td>    <td>    <p>3,35784</p>    </td>   </tr>   <tr>    <td>    <p>Franco    Suíço</p>    </td>    <td>    <p>2,30474</p>    </td>    <td>    <p>2,30913</p>    </td>   </tr>   <tr>    <td>    <p>Iene    Japonês</p>    </td>    <td>    <p>0,028555</p>    </td>    <td>    <p>0,028614</p>    </td>   </tr>   <tr>    <td>    <p>Libra    Esterlina</p>    </td>    <td>    <p>5,36031</p>    </td>    <td>    <p>5,37033</p>    </td>   </tr>  </table>
+| MOEDA | COTAÇÃO COMPRA R$ | COTAÇÃO VENDA R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 3,42770 | 3,42850 |
+| Euro | 3,35027 | 3,35784 |
+| Franco Suíço | 2,30474 | 2,30913 |
+| Iene Japonês | 0,028555 | 0,028614 |
+| Libra Esterlina | 5,36031 | 5,37033 |
 
 REGINA MARIA FERNANDES BARROSO

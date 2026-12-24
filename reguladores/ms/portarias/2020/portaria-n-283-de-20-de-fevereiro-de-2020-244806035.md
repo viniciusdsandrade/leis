@@ -39,4 +39,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>OPÇÃO DE CUSTEIO</p></td><td><p>GESTÃO</p></td><td><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>291955</p></td><td><p>BA</p></td><td><p>LUÍS EDUARDO MAGALHÃES</p></td><td><p>6855180</p></td><td><p>OPÇÃO III</p></td><td><p>MUNICIPAL</p></td><td><p>PORTARIA Nº 573/GM/MS, DE 11 DE ABRIL DE 2014</p></td><td><p>840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | OPÇÃO DE CUSTEIO | GESTÃO | PORTARIA QUALIFICAÇÃO EM CUSTEIO | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 291955 | BA | LUÍS EDUARDO MAGALHÃES | 6855180 | OPÇÃO III | MUNICIPAL | PORTARIA Nº 573/GM/MS, DE 11 DE ABRIL DE 2014 | 840.000,00 |

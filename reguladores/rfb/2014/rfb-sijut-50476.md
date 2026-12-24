@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50476/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50476/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50476"
-sha256_texto: "5ce0caa38d52b100d862af6ebcdd2b827f061fff9e49b91a5f719798ef0b232d"
+sha256_texto: "f219650bd2bc7fbf86c7aade572e1c886266f46824f0cc818571df36270b7c36"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 4, de 26 de fevereiro de 2014
@@ -25,11 +25,17 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.720269/2014-62 </p>    </td>    <td>    <p>ARGEU FIORAVANTE DOS SANTOS </p>    </td>    <td>    <p>920.808.630-53 </p>    </td>   </tr>   <tr>    <td>    <p>11075.720270/2014-97 </p>    </td>    <td>    <p>ANTONI DE ALMEIDA SOARES </p>    </td>    <td>    <p>017.314.140-48 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720269/2014-62 | ARGEU FIORAVANTE DOS SANTOS | 920.808.630-53 |
+| 11075.720270/2014-97 | ANTONI DE ALMEIDA SOARES | 017.314.140-48 |
 
 **Art. 2.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, as seguintes pessoas.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.000813/98-20 </p>    </td>    <td>    <p>ARGEU FIORAVANTE DOS SANTOS </p>    </td>    <td>    <p>920.808.630-53 </p>    </td>   </tr>   <tr>    <td>    <p>11075.002975/2005-38 </p>    </td>    <td>    <p>ANTONI DE ALMEIDA SOARES </p>    </td>    <td>    <p>017.314.140-48 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.000813/98-20 | ARGEU FIORAVANTE DOS SANTOS | 920.808.630-53 |
+| 11075.002975/2005-38 | ANTONI DE ALMEIDA SOARES | 017.314.140-48 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

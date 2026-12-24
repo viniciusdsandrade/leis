@@ -107,12 +107,24 @@ p/Ministério da Justiça e Segurança Pública
 
 ## ANEXO I — CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC VENCIDAS EM 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Período de renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março, abril, maio, junho e julho de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto, setembro, outubro, novembro e dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de julho de 2022</p></td>     </tr>    </tbody>   </table>
+| Data de vencimento | Período de renovação |
+| --- | --- |
+| Março, abril, maio, junho e julho de 2020 | até 31 de maio de 2022 |
+| Agosto, setembro, outubro, novembro e dezembro de 2020 | até 31 de julho de 2022 |
 
 CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC VENCIDAS EM 2021 E 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Período de renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro, fevereiro, março, abril, maio e junho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho, agosto, setembro, outubro, novembro e dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro, fevereiro e março de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro de 2022</p></td>     </tr>    </tbody>   </table>
+| Data de vencimento | Período de renovação |
+| --- | --- |
+| Janeiro, fevereiro, março, abril, maio e junho de 2021 | até 31 de setembro de 2022 |
+| Julho, agosto, setembro, outubro, novembro e dezembro de 2021 | até 31 de dezembro de 2022 |
+| Janeiro, fevereiro e março de 2022 | até 31 de dezembro de 2022 |
 
 ## ANEXO II — CRONOGRAMA PARA TRANSFERÊNCIA DE PROPRIEDADE DE VEÍCULOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da compra do veículo</p></td>      <td rowspan="1" colspan="1"><p>Período para transferência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro, fevereiro, março, abril e maio de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho, julho, agosto e setembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de junho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro, novembro e dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de julho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro, fevereiro e março de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 30 de agosto de 2022</p></td>     </tr>    </tbody>   </table>
+| Data da compra do veículo | Período para transferência |
+| --- | --- |
+| Janeiro, fevereiro, março, abril e maio de 2021 | até 31 de maio de 2022 |
+| Junho, julho, agosto e setembro de 2021 | até 30 de junho de 2022 |
+| Outubro, novembro e dezembro de 2021 | até 31 de julho de 2022 |
+| Janeiro, fevereiro e março de 2022 | até 30 de agosto de 2022 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60581/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60581/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60581"
-sha256_texto: "6c011b6c32678327a478415b88f82ce675e254dcc755b19e5b4e23edc0fe5b71"
+sha256_texto: "b49ee5a5b34bd21cfdc1121c3054435699e783e63ba68955e9b1ea9fa20e5464"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 10, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto</p>  			</td>  			<td>  				<p>EOL  				Vaqueta</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Vaqueta S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº</p>  			</td>  			<td>  				<p>18.684.356/0001-57</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação</p>  			</td>  			<td>  				<p>MME  				nº 239, de 1º de setembro de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra</p>  			</td>  			<td>  				<p>De  				01/01/2015 a 01/09/2015</p>  			</td>  		</tr>  	</table>
+| Projeto | EOL Vaqueta |
+| --- | --- |
+| Pessoa Jurídica Titular | Centrais Eólicas Vaqueta S.A. |
+| CNPJ nº | 18.684.356/0001-57 |
+| Nº da Portaria de aprovação | MME nº 239, de 1º de setembro de 2014 |
+| Setor de infraestrutura favorecido | Energia elétrica |
+| Prazo estimado para execução da obra | De 01/01/2015 a 01/09/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

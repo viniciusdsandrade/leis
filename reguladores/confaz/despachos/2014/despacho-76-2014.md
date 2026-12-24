@@ -25,23 +25,34 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     SM SISTEMAS E AUTOMAÇÃO LTDA    </p>   </td>   <td>    <p>     09.494.186/0001-57    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0822014, nome: PRO_COMMERCE, versão: 14.3.19, código MD-5:  6A946A3D3E52B1C8BEF16E0E11B8DFE7 *PRO_COMMERCE1    </p>   </td>  </tr><tr><td>    <p>     DBSOFT INFORMATICA LTDA    </p>   </td>   <td>    <p>     03.754.648/0001-41    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0762014, nome: FRETE DE CAIXA DBSOFT, versão: 3.2, código MD-5:  9F781469F385D69FC59A138C1B03E5E1 *ECF_FB    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SM SISTEMAS E AUTOMAÇÃO LTDA | 09.494.186/0001-57 | Laudo de Análise Funcional de PAF-ECF número: POL0822014, nome: PRO\_COMMERCE, versão: 14.3.19, código MD-5: 6A946A3D3E52B1C8BEF16E0E11B8DFE7 \*PRO\_COMMERCE1 |
+| DBSOFT INFORMATICA LTDA | 03.754.648/0001-41 | Laudo de Análise Funcional de PAF-ECF número: POL0762014, nome: FRETE DE CAIXA DBSOFT, versão: 3.2, código MD-5: 9F781469F385D69FC59A138C1B03E5E1 \*ECF\_FB |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     GERMAN TECH SISTEMAS LTDA    </p>   </td>   <td>    <p>     11.586.637/0001-28    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  IFL0052014, nome: ECF/NFE, versão: 2.8.8, código MD-5:  4f569dd145fdf0e64d85f138ad7c1b07    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GERMAN TECH SISTEMAS LTDA | 11.586.637/0001-28 | Laudo de Análise Funcional de PAF-ECF número: IFL0052014, nome: ECF/NFE, versão: 2.8.8, código MD-5: 4f569dd145fdf0e64d85f138ad7c1b07 |
 
 3\. Universidadedo Sul de Santa Catarina - UNS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ALDUS INFORMATICA LTDA    </p>   </td>   <td>    <p>     04.632.696/0001-20    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:           UNS          0132014, nome: GENIOPAF,  versão: 14, código MD-5: 553361dfacc078f47878c2f540c09ec8                                 GenioPaf    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALDUS INFORMATICA LTDA | 04.632.696/0001-20 | Laudo de Análise Funcional de PAF-ECF número: UNS 0132014, nome: GENIOPAF, versão: 14, código MD-5: 553361dfacc078f47878c2f540c09ec8 GenioPaf |
 
 4\. Pontifícia Universidade Católica do Rio Grande doSul - PUCRS
 
-<table><tr><td>    <p>     EMPRESA DESENVELVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     BITBAR MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA  LTDA    </p>   </td>   <td>    <p>     06.338.117/0001-66    </p>    <p>     </p><p>            </p>       </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:           PRS006          2014, nome:BitBar,  versão:2.71,                      código MD-5:  c2a8e19cf7b81204226f28aa3a0f2e98    </p>   </td>  </tr></table>
+| EMPRESA DESENVELVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BITBAR MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA LTDA | 06.338.117/0001-66 | Laudo de Análise Funcional de PAF-ECF número: PRS006 2014, nome:BitBar, versão:2.71, código MD-5: c2a8e19cf7b81204226f28aa3a0f2e98 |
 
 5\. Fundação Educacional Serra dos Órgãos - FSO
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     INFORMARCA COMÉRCIO E SERVIÇOS LTDA    </p>   </td>   <td>    <p>     01.886.620/0001-32    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FSO0052014, nome: SVEN, versão: 1.00.005, código MD5:  63dcf1ecf0b6141d963f8e5180928181    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFORMARCA COMÉRCIO E SERVIÇOS LTDA | 01.886.620/0001-32 | Laudo de Análise Funcional de PAF-ECF número: FSO0052014, nome: SVEN, versão: 1.00.005, código MD5: 63dcf1ecf0b6141d963f8e5180928181 |
 
 .
 

@@ -43,21 +43,51 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 11 MG 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Regional João Penido/Fundação Hospital do Estado de Minas Gerais FHEMIG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 19.843.929/0010-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2111624</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Juiz de Fora, n° 2555, Bairro: Grama, Juiz de Fora /MG, CEP: 36.048-001.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 11 MG 17
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Frederico Atalla Barletta, oftalmologista, CRM 45736 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Mônica do Carmo Passos, oftalmologista, CRM 31419 - MG.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital Regional João Penido/Fundação Hospital do Estado de Minas Gerais FHEMIG
+
+II - CNPJ: 19.843.929/0010-00
+
+III - CNES: 2111624
+
+IV - Endereço: Avenida Juiz de Fora, n° 2555, Bairro: Grama, Juiz de Fora /MG, CEP: 36.048-001.
+
+I - Responsável Técnico: Frederico Atalla Barletta, oftalmologista, CRM 45736 - MG;
+
+II - Responsável Técnico Substituto: Mônica do Carmo Passos, oftalmologista, CRM 31419 - MG.
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 16 TO 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Geral de Palmas Dr. Francisco Ayres</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 25.053.117/0024-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2786117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: 201 Sul NS 01 Conjunto 02 Lote, n° 01, Bairro: Centro, Palmas/TO, CEP: 77.015-202.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 16 TO 04
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Ana Beatriz Dias, oftalmologista, CRM 962 - TO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Jorge Manuel Bregieiro Mendes, oftalmologista, CRM 855- TO.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital Geral de Palmas Dr. Francisco Ayres
+
+II - CNPJ: 25.053.117/0024-50
+
+III - CNES: 2786117
+
+IV - Endereço: 201 Sul NS 01 Conjunto 02 Lote, n° 01, Bairro: Centro, Palmas/TO, CEP: 77.015-202.
+
+I - Responsável Técnico: Ana Beatriz Dias, oftalmologista, CRM 962 - TO;
+
+II - Responsável Técnico Substituto: Jorge Manuel Bregieiro Mendes, oftalmologista, CRM 855- TO.
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 09 PB 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital de Emergência e Trauma Senador Humberto Lucena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 08.778.268/0037-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2593262</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Orestes Lisboa, s/n°, Bairro: Pedro Godim, João Pessoa/PB, CEP: 58.031-090.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 09 PB 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Camila Melo Gadelha Pereira Diniz, oftalmologista, CRM 6789 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Luiz Augusto Pereira da Costa Carvalho, oftalmologista, CRM 5721- PB.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital de Emergência e Trauma Senador Humberto Lucena
+
+II - CNPJ: 08.778.268/0037-71
+
+III - CNES: 2593262
+
+IV - Endereço: Rua Orestes Lisboa, s/n°, Bairro: Pedro Godim, João Pessoa/PB, CEP: 58.031-090.
+
+I - Responsável Técnico: Camila Melo Gadelha Pereira Diniz, oftalmologista, CRM 6789 - PB;
+
+II - Responsável Técnico Substituto: Luiz Augusto Pereira da Costa Carvalho, oftalmologista, CRM 5721- PB.
 
 **Art. 2º** A renovação de autorização concedida por meio desta portaria terá validade de 2 (dois) anos.
 

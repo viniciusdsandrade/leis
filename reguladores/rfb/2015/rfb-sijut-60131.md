@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60131/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60131/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60131"
-sha256_texto: "2b57351cb711c087aa6614dfb3e1c2491ff275de6155950bedca1973c81fe917"
+sha256_texto: "d73dc0deb9174adb22b7a64ae01f19f25e3dc25f23730c5ada83af4f10bfb343"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 3, de 9 de janeiro de 2015
@@ -25,7 +25,24 @@ O DELEGADO ADJUNTO DA DELEGACIA DA SECRETARIA DA RECEITA FEDERAL DO BRASIL EM GU
 
 **Art. 1º.** INAPTAS - LOCALIZAÇÃO DESCONHECIDA, a inscrição no Cadastro Nacional da Pessoa Jurídica dos contribuintes com nomes empresariais/CNPJ abaixo relacionadas, com os efeitos previstos nos artigos 42 a 45 da IN RFB Nº 1.470/2014.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>032570010001</p>  		</td>  		<td>  			<p>SOUZA  			REPRESENTAÇÕES COM. EMBALAGENS LTDA. ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>134676140001</p>  		</td>  		<td>  			<p>LUCIANO  			ALVES COUTO INFORMÁTICA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>130268870001</p>  		</td>  		<td>  			<p>WALDIR  			GERARDI ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>108426920001</p>  		</td>  		<td>  			<p>JOSE  			ALUISIO FOLMON ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>108565200001</p>  		</td>  		<td>  			<p>JOSE  			TADEU SIMIELLI BARRIONUEVO ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>108565370001</p>  		</td>  		<td>  			<p>CLAUDIO  			JOSE RODRIGUES VALENTE ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>109003230001</p>  		</td>  		<td>  			<p>MARIA  			JOSE DELGADO DA SILVA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>109428830001</p>  		</td>  		<td>  			<p>JUSCELINO  			RIBEIRO DA SILVA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>112706990001</p>  		</td>  		<td>  			<p>ALFREDO  			DELEO TOMBOLY MACHADO ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>114219280001</p>  		</td>  		<td>  			<p>FERNANDO  			COELHO DE OLIVEIRA ADMINISTRATIVO ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>114219310001</p>  		</td>  		<td>  			<p>CELSO  			GARIBALDE ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>128041500001</p>  		</td>  		<td>  			<p>LAERTE  			GUSMÃO PRATES ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>076498810001</p>  		</td>  		<td>  			<p>ALVARO  			MOREIRA MARQUES JUNIOR ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>096181230001</p>  		</td>  		<td>  			<p>MARIA  			DE FATIMA NEVES ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>049836120001</p>  		</td>  		<td>  			<p>S.M.S  			SERVIÇOS TECNICOS RADIOLOGICOS LTDA EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>080715480001</p>  		</td>  		<td>  			<p>IMPACTA  			REPRESENTAÇOES COMERCIAIS LTDA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>129977270001</p>  		</td>  		<td>  			<p>APARECIDO  			DE MENEZES</p>  		</td>  	</tr>  </table>
+| 032570010001 | SOUZA REPRESENTAÇÕES COM. EMBALAGENS LTDA. ME |
+| --- | --- |
+| 134676140001 | LUCIANO ALVES COUTO INFORMÁTICA ME |
+| 130268870001 | WALDIR GERARDI ME |
+| 108426920001 | JOSE ALUISIO FOLMON ME |
+| 108565200001 | JOSE TADEU SIMIELLI BARRIONUEVO ME |
+| 108565370001 | CLAUDIO JOSE RODRIGUES VALENTE ME |
+| 109003230001 | MARIA JOSE DELGADO DA SILVA ME |
+| 109428830001 | JUSCELINO RIBEIRO DA SILVA ME |
+| 112706990001 | ALFREDO DELEO TOMBOLY MACHADO ME |
+| 114219280001 | FERNANDO COELHO DE OLIVEIRA ADMINISTRATIVO ME |
+| 114219310001 | CELSO GARIBALDE ME |
+| 128041500001 | LAERTE GUSMÃO PRATES ME |
+| 076498810001 | ALVARO MOREIRA MARQUES JUNIOR ME |
+| 096181230001 | MARIA DE FATIMA NEVES ME |
+| 049836120001 | S.M.S SERVIÇOS TECNICOS RADIOLOGICOS LTDA EPP |
+| 080715480001 | IMPACTA REPRESENTAÇOES COMERCIAIS LTDA ME |
+| 129977270001 | APARECIDO DE MENEZES |
 
 **Art. 2º** - São considerados tributariamente ineficazes os documentos emitidos pelo citado contribuinte a partir da publicação do presente Ato Declaratório Executivo.
 

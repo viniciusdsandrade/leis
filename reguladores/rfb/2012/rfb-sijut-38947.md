@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/38947/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38947/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "38947"
-sha256_texto: "ad67a568e764df6a728aa0d6226d63555e97647a432d87c3e7c87798142342ad"
+sha256_texto: "501b14f3dc1139e2ca204aff5e0c0f2dc897cfc339d4f815427656ad006879bc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 101, de 13 de novembro de 2012
@@ -29,6 +29,8 @@ BRUNNO SÉRGIO SILVA DE ANDRADE
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Item </p>    </td>    <td>    <p>Código de </p>    <p>Receita </p>    </td>    <td>    <p>Especificação da Receita </p>    </td>   </tr>   <tr>    <td>    <p>9 </p>    </td>    <td>    <p>2261 </p>    </td>    <td>    <p>Contribuição Devida a Outras Entidades e Fundos - Fundo    de Desenvolvimento do Ensino Profissional Marítimo -FDEPM - Lançamento de    Ofício </p>    </td>   </tr>  </table>
+| Item | Código de<br>Receita | Especificação da Receita |
+| --- | --- | --- |
+| 9 | 2261 | Contribuição Devida a Outras Entidades e Fundos - Fundo de Desenvolvimento do Ensino Profissional Marítimo -FDEPM - Lançamento de Ofício |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.

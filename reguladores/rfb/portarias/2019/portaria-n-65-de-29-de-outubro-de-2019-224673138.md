@@ -31,4 +31,6 @@ GUSTAVO ANDRADE MANRIQUE
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Preparo, análise, decisão e execução de processos de arrecadação, cobrança, cumprimento das obrigações acessórias e garantia do crédito tributário</p></td><td><p>1,15</p></td><td><p>1,38</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Preparo, análise, decisão e execução de processos de arrecadação, cobrança, cumprimento das obrigações acessórias e garantia do crédito tributário | 1,15 | 1,38 |

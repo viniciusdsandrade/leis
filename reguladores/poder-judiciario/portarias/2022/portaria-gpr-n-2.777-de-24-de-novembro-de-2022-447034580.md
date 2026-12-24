@@ -21,15 +21,29 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Nível/Descrição/Localização CJ</p></td>      <td rowspan="1" colspan="1"><p>valor 100%</p></td>      <td rowspan="1" colspan="1"><p>valor 65%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Primeira Vice-Presidência-PVP (sequencial 6970)</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.216,74</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.990,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>saldo originário do artigo 3º da Portaria GPR n. 2333, de 13/10/2022, publicada no DOU de 14/10/2022, Seção 1, fl. 185</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.436,64</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.533,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.653,38</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.524,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>Nível/Descrição/Localização CJ</td><td>valor 100%</td><td>valor 65%</td></tr>
+<tr><td>1</td><td>CJ-01 do Gabinete da Primeira Vice-Presidência-PVP (sequencial 6970)</td><td>R$ 9.216,74</td><td>R$ 5.990,88</td></tr>
+<tr><td>2</td><td>saldo originário do artigo 3º da Portaria GPR n. 2333, de 13/10/2022, publicada no DOU de 14/10/2022, Seção 1, fl. 185</td><td>R$ 5.436,64</td><td>R$ 3.533,82</td></tr>
+<tr><td colspan="2">total</td><td>R$ 14.653,38</td><td>R$ 9.524,70</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação do Cargo em Comissão abaixo relacionado, destinando-o conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Nível/Descrição/Localização CJ</p></td>      <td rowspan="1" colspan="1"><p>valor 100%</p></td>      <td rowspan="1" colspan="1"><p>valor 65%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CJ-03 de Coordenador do Centro de Inteligência da Justiça do Distrito Federal - CIJDF</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.940,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.411,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.940,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.411,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>1.713,36</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.113,69</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>Nível/Descrição/Localização CJ</td><td>valor 100%</td><td>valor 65%</td></tr>
+<tr><td>1</td><td>CJ-03 de Coordenador do Centro de Inteligência da Justiça do Distrito Federal - CIJDF</td><td>R$ 12.940,02</td><td>R$ 8.411,01</td></tr>
+<tr><td colspan="2">total</td><td>R$ 12.940,02</td><td>R$ 8.411,01</td></tr>
+<tr><td colspan="2">saldo</td><td>1.713,36</td><td>R$ 1.113,69</td></tr>
+</table>
 
 **Art. 3º** Transformar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino FC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>4702</p></td>      <td rowspan="1" colspan="1"><p>FC-04 de Supervisor do Centro de Inteligência da Justiça do Distrito Federal - CIJDF</p></td>      <td rowspan="1" colspan="1"><p>FC-04 do Centro de Inteligência da Justiça do Distrito Federal - CIJDF</p></td>     </tr>    </tbody>   </table>
+| item | código FC | nível, descrição e origem FC | nível, descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 4702 | FC-04 de Supervisor do Centro de Inteligência da Justiça do Distrito Federal - CIJDF | FC-04 do Centro de Inteligência da Justiça do Distrito Federal - CIJDF |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

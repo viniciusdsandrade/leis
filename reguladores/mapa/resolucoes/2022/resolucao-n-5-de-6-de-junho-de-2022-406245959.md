@@ -23,7 +23,9 @@ A Comissão Especial de Recursos (CER) do Programa de Garantia da Atividade Agro
 
 **Art. 1º.** Não dar provimento, por unanimidade na votação, ao pedido de revisão do recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.006350/2020-47</p></td>      <td rowspan="1" colspan="1"><p>Vinicius Casagrande Faller</p></td>      <td rowspan="1" colspan="1"><p>20190754451</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.006350/2020-47 | Vinicius Casagrande Faller | 20190754451 | Tradicional |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -32,37 +32,74 @@ Os representantes do Protocolo ICMS 41/06 na análisefuncional do equipamento ab
 
 1\. TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>    <p>     NÚMERO    </p>   </td>   <td>    <p>     DATA DA EMISSÃO    </p>   </td>   <td>    <p>     FINALIDADE (Análise Inicial ou de Revisão)    </p>   </td>   <td>    <p>     LEGISLAÇÃO APLICÁVEL    </p>   </td>   <td>    <p>     LAUDO DE HARDWARE, SE FOR O CASO (órgão técnico e  número)    </p>   </td>  </tr><tr><td>    <p>     017/2007           </p><p></p>            </td>   <td>    <p>     03/09/2007           </p><p></p>            </td>   <td>    <p>     Análise Inicial    </p>   </td>   <td>    <p>     Convênio ICMS 85/01    </p>   </td>   <td>    <p>     TECPAR-ECF 10008           /          2006    </p>   </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (Análise Inicial ou de Revisão) | LEGISLAÇÃO APLICÁVEL | LAUDO DE HARDWARE, SE FOR O CASO (órgão técnico e número) |
+| --- | --- | --- | --- | --- |
+| 017/2007 | 03/09/2007 | Análise Inicial | Convênio ICMS 85/01 | TECPAR-ECF 10008 / 2006 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="4">    <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">    <p>     SOFTWARE BÁSICO    </p>   </td>  </tr><tr><td colspan="2">    <p>     TIPO    </p>   </td>   <td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     VERSÃO    </p>   </td>   <td>    <p>     CHECKSUM    </p>   </td>   <td>    <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td colspan="2">    <p>     ECF-PDV    </p>   </td>   <td>    <p>     ELGIN    </p>   </td>   <td>    <p>     FX7    </p>   </td>   <td>    <p>     01.00.07    </p>   </td>   <td>    <p>     EA00    </p>   </td>   <td>    <p>     27C4001 OU 27C040 com 512 KB                     </p>   </td>  </tr><tr><td colspan="7">    <p>     AUTENTICAÇÕES DO SOFTWARE BÁSICO ATRAVÉS DE  ALGORITMOS COM FUNÇÃO DE HASH OBTIDOS COM A UTILIZAÇÃO DO PROGRAMA HEX  WORKSHOP:           </p><p></p>            </td>  </tr><tr><td>    <p>     MD5           </p><p></p>            </td>   <td colspan="6">    <p>           7BE78250CE30F8224B0A0C1797901CF5      </p><p></p>            </td>  </tr><tr><td>    <p>     SHA1           </p><p></p>            </td>   <td colspan="6">    <p>           CA68DEE5B5F0F4130F278B5558EFA8F8345151D6      </p><p></p>            </td>  </tr><tr><td colspan="7">    <p>     O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO  ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 14.12.01    </p>   </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td colspan="2">TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td colspan="2">ECF-PDV</td><td>ELGIN</td><td>FX7</td><td>01.00.07</td><td>EA00</td><td>27C4001 OU 27C040 com 512 KB</td></tr>
+<tr><td colspan="7">AUTENTICAÇÕES DO SOFTWARE BÁSICO ATRAVÉS DE ALGORITMOS COM FUNÇÃO DE HASH OBTIDOS COM A UTILIZAÇÃO DO PROGRAMA HEX WORKSHOP:</td></tr>
+<tr><td>MD5</td><td colspan="6">7BE78250CE30F8224B0A0C1797901CF5</td></tr>
+<tr><td>SHA1</td><td colspan="6">CA68DEE5B5F0F4130F278B5558EFA8F8345151D6</td></tr>
+<tr><td colspan="7">O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 14.12.01</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃODO EQUIPAMENTO:
 
-<table><tr><td>    <p>     FORMATAÇAO GERAL:    </p>    <p>     FFMMAALLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Vinte caracteres alfanuméricos    </p>   </td>  </tr><tr><td>    <p>           FF  (COD. FABRICANTE):      </p><p></p>            </td>   <td>    <p>           EL      </p><p></p>            </td>  </tr><tr><td>    <p>     MM (MODELO):    </p>   </td>   <td>    <p>     03    </p>   </td>  </tr><tr><td>    <p>     AA    </p>   </td>   <td>    <p>     Ano de fabricação do equipamento    </p>   </td>  </tr><tr><td>    <p>     LLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Caracteres seqüenciais livres atribuídos pelo  fabricante    </p>   </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL | Vinte caracteres alfanuméricos |
+| --- | --- |
+| FF (COD. FABRICANTE): | EL |
+| MM (MODELO): | 03 |
+| AA | Ano de fabricação do equipamento |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>    <p>     RAZÃO SOCIAL    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)    </p>   </td>  </tr><tr><td>    <p>     ELGIN INDUSTRIAL                      DA AMAZÔNIA S/A    </p>   </td>   <td>    <p>     14.200.166/0001-66    </p>   </td>   <td>    <p>     062.002.252(SP)    </p>   </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
+| ELGIN INDUSTRIAL DA AMAZÔNIA S/A | 14.200.166/0001-66 | 062.002.252(SP) |
 
 4\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWAREBÁSICO:
 
-<table><tr><td>    <p>     ITEM    </p>   </td>   <td>    <p>     CARACTERISTICAS    </p>   </td>   <td>    <p>     SITUAÇÃO    </p>   </td>  </tr><tr><td>    <p>     4.1.    </p>   </td>   <td>    <p>     Cupom Fiscal para registro de prestação de serviço  de transporte de passageiro    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr><tr><td>    <p>     4.2.    </p>   </td>   <td>    <p>     Autenticação    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr><tr><td>    <p>     4.3.    </p>   </td>   <td>    <p>     Impressão de cheque    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 4.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 4.2. | Autenticação | Não |
+| 4.3. | Impressão de cheque | Não |
 
 5\. OPERAÇÕES DE CANCELAMENTOS:
 
-<table><tr><td colspan="14">    <p>     CANCELAMENTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     CUPOM EMITIDO    </p>   </td>   <td colspan="2">    <p>     CUPOM EM EMISSÃO    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESC.                        ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇAO DESCONTO ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESC. SUBTOTAL    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO DESCONTO SUBTOTAL    </p>   </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRESC. ITEM</td><td colspan="2">OPERAÇAO DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRESC. SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+</table>
 
 6\. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS
 
-<table><tr><td colspan="4">    <p>     ACRÉSCIMOS    </p>   </td>   <td colspan="4">    <p>     DESCONTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>           SUBTOTAL      </p><p></p>            </td>   <td colspan="2">    <p>           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>           SUBTOTAL             </p><p></p>                  </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim           </p><p></p>            </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim           </p><p></p>            </td>  </tr><tr><td colspan="8">    <p>     Descontos e Acréscimos em Item e Subtotal para ISSQN  são parametrizáveis    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><td colspan="8">Descontos e Acréscimos em Item e Subtotal para ISSQN são parametrizáveis</td></tr>
+</table>
 
 7\. TOTALIZADORES:
 
 As identificações textuais e siglas dos totalizadoresobedecem as disposições do Ato COTEPE ICMS 43/04;
 
-<table><tr><td>    <p>     Tributados, programáveis para ICMS ou para o ISSQN    </p>   </td>   <td>    <p>     16 (dezesseis)                     </p>   </td>  </tr><tr><td>    <p>     Meios de Pagamento    </p>   </td>   <td>    <p>     01 (um) fixo e 15 (quinze) programáveis    </p>   </td>  </tr><tr><td>    <p>     Comprovantes Não Fiscais    </p>   </td>   <td>    <p>     15 (quinze)    </p>   </td>  </tr><tr><td>    <p>     Relatório Gerencial    </p>   </td>   <td>    <p>     20 (vinte) programáveis e 01 (um) fixo    </p>   </td>  </tr></table>
+| Tributados, programáveis para ICMS ou para o ISSQN | 16 (dezesseis) |
+| --- | --- |
+| Meios de Pagamento | 01 (um) fixo e 15 (quinze) programáveis |
+| Comprovantes Não Fiscais | 15 (quinze) |
+| Relatório Gerencial | 20 (vinte) programáveis e 01 (um) fixo |
 
 8\. CONTADORES:
 
@@ -74,35 +111,63 @@ As identificações textuais e siglas dos indicadoresobedecem as disposições d
 
 10\. SÍMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NOTOTALIZADOR GERAL (GT):
 
-<table><tr><td>    <p>     SIMBOLO:    </p>   </td>   <td>    <p>          </p>   </td>   <td>    <p>     LOCAL DE IMPRESSÃO NO CUPOM FISCAL:    </p>   </td>   <td>    <p>     Junto e após o valor do item    </p>   </td>  </tr></table>
+| SIMBOLO: | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | Junto e após o valor do item |
+| --- | --- | --- |
 
 11\. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELOHARDWARE:
 
 11.1. SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>    <p>     QTDE DE LACRES    </p>   </td>   <td>    <p>     LOCAL DE INSTALAÇÃO    </p>   </td>  </tr><tr><td>    <p>     01 EXTERNO    </p>    <p>           </p><p></p>       </td>   <td>    <p>           Localizado  na parte traseira                          esquerda,  utilizando um pino de lacração que une a carcaça inferior                          ao cofre (capa protetora instalada sobre a  placa fiscal).O bloco impressor fica coberto por uma carenagem fixada com  quatro parafusos de baixo para cima                          </p><p></p>            </td>  </tr><tr><td>    <p>     01 INTERNO    </p>   </td>   <td>    <p>     Sobre a placa controladora fiscal unindo esta a  EPROM que contém o software básico.    </p>   </td>  </tr><tr><td colspan="2">    <p>     MFD está resinada    </p>   </td>  </tr></table>
+<table>
+<tr><td>QTDE DE LACRES</td><td>LOCAL DE INSTALAÇÃO</td></tr>
+<tr><td>01 EXTERNO</td><td>Localizado na parte traseira esquerda, utilizando um pino de lacração que une a carcaça inferior ao cofre (capa protetora instalada sobre a placa fiscal).O bloco impressor fica coberto por uma carenagem fixada com quatro parafusos de baixo para cima</td></tr>
+<tr><td>01 INTERNO</td><td>Sobre a placa controladora fiscal unindo esta a EPROM que contém o software básico.</td></tr>
+<tr><td colspan="2">MFD está resinada</td></tr>
+</table>
 
 11.2. PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>    <p>     MATERIAL    </p>   </td>   <td>    <p>     FIXAÇÃO    </p>   </td>   <td>    <p>     LOCALIZAÇÃO    </p>   </td>  </tr><tr><td>    <p>           Alumínio      </p><p></p>            </td>   <td>    <p>                                                       Rebitada      </p><p></p>            </td>   <td>    <p>     Traseira do ECF    </p>   </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Alumínio | Rebitada | Traseira do ECF |
 
 11.3. MECANISMO IMPRESSOR:
 
-<table><tr><td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     COLUNAS    </p>   </td>   <td>    <p>     ALIMENTAÇÃO DE PAPEL    </p>   </td>  </tr><tr><td>    <p>     FUJITSU    </p>   </td>   <td>    <p>     FTP-637MCL-401    </p>   </td>   <td>    <p>     Térmico    </p>   </td>   <td>    <p>     48    </p>   </td>   <td>    <p>     Sistema de carga rápida de papel (drop in)    </p>   </td>  </tr></table>
+| MARCA | MODELO | TIPO | COLUNAS | ALIMENTAÇÃO DE PAPEL |
+| --- | --- | --- | --- | --- |
+| FUJITSU | FTP-637MCL-401 | Térmico | 48 | Sistema de carga rápida de papel (drop in) |
 
 11.4. MEMÓRIA FISCAL:
 
-<table><tr><td>    <p>          </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>  </tr><tr><td>    <p>          </p>   </td>   <td>    <p>     OTP EPROM    </p>   </td>   <td>    <p>     M27C801    </p>   </td>   <td>    <p>     1 MB    </p>   </td>   <td>    <p>     1 (um)    </p>   </td>  </tr><tr><td colspan="5">    <p>     Observação: o fabricante disponibiliza placa com  MFD e MF juntas para substituição, ou apenas com MFD (sem MF) para acréscimo,  logo, o ECF não admite acréscimo de apenas uma nova MF, mantendo a MFD  original. A colocação de uma nova MF implica a implantação de uma nova MFD    </p>   </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td></td><td>TIPO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td></tr>
+<tr><td></td><td>OTP EPROM</td><td>M27C801</td><td>1 MB</td><td>1 (um)</td></tr>
+<tr><td colspan="5">Observação: o fabricante disponibiliza placa com MFD e MF juntas para substituição, ou apenas com MFD (sem MF) para acréscimo, logo, o ECF não admite acréscimo de apenas uma nova MF, mantendo a MFD original. A colocação de uma nova MF implica a implantação de uma nova MFD</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 11.5. MEMÓRIA DE FITA DETALHE:
 
-<table><tr><td>    <p>     TIPO DE DISPOSITIVO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>   <td>    <p>     TIPO DE FIXAÇÃO    </p>   </td>  </tr><tr><td>    <p>                      FLASH    </p>   </td>   <td>    <p>     K9K1G08 (Samsung) ou SDTNF-1024 (Sandisk) ou  NAND01GW3A (ST)    </p>   </td>   <td>    <p>                      128 Mbytes    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     RESINADA    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>     K9F1208 / K9K1208 (Samsung) ou NAND512 (ST) ou  TC58DVM92 (Toshiba) ou TC58512 (Toshiba)                          ou  SDTNF-512 (Sandisk)    </p>   </td>   <td>    <p>     64 MBytes    </p>    <p>           </p><p></p>       </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     RESINADA    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>                      K9F5608  (Samsung) ou K9K5608 (Samsung) ou NAND256 (ST) ou TC58256 (Toshiba)ou  SDTNF-256 (Sandisk)    </p>   </td>   <td>    <p>     32 Mbytes    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     RESINADA    </p>   </td>  </tr><tr><td>    <p>     Flash    </p>   </td>   <td>    <p>     K9F2808 (Samsung) ou NAND128 (ST) ou TC58DVM72  (Toshiba) ou TC58128 (Toshiba) ou SDTNF-128 (Sandisk)    </p>    <p>           </p><p></p>       </td>   <td>    <p>     16 Mbytes    </p>   </td>   <td>    <p>     SIM    </p>   </td>   <td>    <p>     RESINADA    </p>   </td>  </tr></table>
+| TIPO DE DISPOSITIVO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL | TIPO DE FIXAÇÃO |
+| --- | --- | --- | --- | --- |
+| FLASH | K9K1G08 (Samsung) ou SDTNF-1024 (Sandisk) ou NAND01GW3A (ST) | 128 Mbytes | SIM | RESINADA |
+| Flash | K9F1208 / K9K1208 (Samsung) ou NAND512 (ST) ou TC58DVM92 (Toshiba) ou TC58512 (Toshiba) ou SDTNF-512 (Sandisk) | 64 MBytes | SIM | RESINADA |
+| Flash | K9F5608 (Samsung) ou K9K5608 (Samsung) ou NAND256 (ST) ou TC58256 (Toshiba)ou SDTNF-256 (Sandisk) | 32 Mbytes | SIM | RESINADA |
+| Flash | K9F2808 (Samsung) ou NAND128 (ST) ou TC58DVM72 (Toshiba) ou TC58128 (Toshiba) ou SDTNF-128 (Sandisk) | 16 Mbytes | SIM | RESINADA |
 
 11.6. PORTAS:
 
 11.6.1. PLACA CONTROLADORA FISCAL:
 
-<table><tr><td>    <p>     IDENTFICAÇÃO    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     FUNÇÃO    </p>   </td>  </tr><tr><td>    <p>     FISCO    </p>   </td>   <td>    <p>     DB-9 FEMEA    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL (FISCO)    </p>   </td>  </tr><tr><td>    <p>     REDE    </p>   </td>   <td>    <p>     RJ-45    </p>   </td>   <td>    <p>     COMUNICAÇÃO COM REDE    </p>   </td>  </tr><tr><td>    <p>     COM1    </p>   </td>   <td>    <p>     DB-9 MACHO    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL BALANÇA    </p>   </td>  </tr><tr><td>    <p>     COM2    </p>   </td>   <td>    <p>     DB-9 MACHO    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL ADICIONAL    </p>   </td>  </tr><tr><td>    <p>     COM3    </p>   </td>   <td>    <p>     DB-9 MACHO    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL LEITOR DE CÓDIGO DE BARRAS    </p>   </td>  </tr><tr><td>    <p>     GAVETA    </p>   </td>   <td>    <p>     RJ-11    </p>   </td>   <td>    <p>     ACIONAMENTO DA GAVETA    </p>   </td>  </tr><tr><td>    <p>     FONTE 24V    </p>   </td>   <td>    <p>           </p><p></p>       </td>   <td>    <p>     ENTRADA DE ENERGIA    </p>   </td>  </tr></table>
+| IDENTFICAÇÃO | TIPO | FUNÇÃO |
+| --- | --- | --- |
+| FISCO | DB-9 FEMEA | COMUNICAÇÃO SERIAL (FISCO) |
+| REDE | RJ-45 | COMUNICAÇÃO COM REDE |
+| COM1 | DB-9 MACHO | COMUNICAÇÃO SERIAL BALANÇA |
+| COM2 | DB-9 MACHO | COMUNICAÇÃO SERIAL ADICIONAL |
+| COM3 | DB-9 MACHO | COMUNICAÇÃO SERIAL LEITOR DE CÓDIGO DE BARRAS |
+| GAVETA | RJ-11 | ACIONAMENTO DA GAVETA |
+| FONTE 24V |  | ENTRADA DE ENERGIA |
 
 12\. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS:
 
@@ -222,6 +287,19 @@ As identificações textuais e siglas dos indicadoresobedecem as disposições d
 
 13.4. Sempre que ocorrer alteração no software básico ouno hardware do equipamento, deverá ser solicitada análise de revisão para oequipamento, no termos do Protocolo ICMS 41/06.
 
-<table><tr><td colspan="2">    <p>     REPRESENTANTES DO PROTOCOLO ICMS 41/06 NA ANÁLISE  FUNCIONAL    </p>   </td>  </tr><tr><td colspan="2">    <p>     COORDENADOR OPERACIONAL    </p>   </td>  </tr><tr><td>    <p>     NOME: Fernanda Bortolini    </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr><tr><td colspan="2">    <p>     ANALISADORES    </p>   </td>  </tr><tr><td>    <p>     NOME: Paulo Gilberto Gonçalves    </p>   </td>   <td>    <p>     UF: MG    </p>   </td>  </tr><tr><td>    <p>     NOME: Sérgio Dias Pinetti    </p>   </td>   <td>    <p>     UF: SC    </p>   </td>  </tr><tr><td>    <p>     NOME: Marcos Cruz Walsh Monteiro                     </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr><tr><td>    <p>     NOME: José Galvone Scarpati Jr    </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr><tr><td>    <p>     NOME:                      Valquimar Raasch    </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr><tr><td colspan="2">    <p>     REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL    </p>   </td>  </tr><tr><td colspan="2">    <p>     NOME: Márcio Renato Fabian                      </p>    <p>     CPF:                      923.539.960-34    </p>    <p>     CARGO OU FUNÇÃO: Gerente de Gestão Fiscal    </p>    <p>           </p><p></p>        <p>     NOME: Paulo Sérgio Tesche                     </p>    <p>     CPF: 532.894.120-91    </p>    <p>     CARGO OU FUNÇÃO: Programador    </p>    <p>           </p><p></p>        <p>     NOME: Fabiano William    </p>    <p>     CPF: 157.564.888-12    </p>    <p>     CARGO OU FUNÇÃO: Gerente de Produto    </p>   </td>  </tr><tr><td colspan="2">    <p>     Local e data da análise: Vitória ES, 10 de agosto  de 2007.    </p>    <p>           </p><p></p>        <p>     Assinatura do Coordenador Operacional:    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2">REPRESENTANTES DO PROTOCOLO ICMS 41/06 NA ANÁLISE FUNCIONAL</td></tr>
+<tr><td colspan="2">COORDENADOR OPERACIONAL</td></tr>
+<tr><td>NOME: Fernanda Bortolini</td><td>UF: ES</td></tr>
+<tr><td colspan="2">ANALISADORES</td></tr>
+<tr><td>NOME: Paulo Gilberto Gonçalves</td><td>UF: MG</td></tr>
+<tr><td>NOME: Sérgio Dias Pinetti</td><td>UF: SC</td></tr>
+<tr><td>NOME: Marcos Cruz Walsh Monteiro</td><td>UF: ES</td></tr>
+<tr><td>NOME: José Galvone Scarpati Jr</td><td>UF: ES</td></tr>
+<tr><td>NOME: Valquimar Raasch</td><td>UF: ES</td></tr>
+<tr><td colspan="2">REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL</td></tr>
+<tr><td colspan="2">NOME: Márcio Renato Fabian<br>CPF: 923.539.960-34<br>CARGO OU FUNÇÃO: Gerente de Gestão Fiscal<br>NOME: Paulo Sérgio Tesche<br>CPF: 532.894.120-91<br>CARGO OU FUNÇÃO: Programador<br>NOME: Fabiano William<br>CPF: 157.564.888-12<br>CARGO OU FUNÇÃO: Gerente de Produto</td></tr>
+<tr><td colspan="2">Local e data da análise: Vitória ES, 10 de agosto de 2007.<br>Assinatura do Coordenador Operacional:</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

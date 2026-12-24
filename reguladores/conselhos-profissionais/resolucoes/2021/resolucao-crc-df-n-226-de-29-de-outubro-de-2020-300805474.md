@@ -31,13 +31,29 @@ Considerando a manifestação favorável da Câmara de Controle Interno, mediant
 
 RECEITA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>6.386.370,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>5.292.529,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>353.767,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>532.069,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>108.955,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>99.050,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.386.370,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1 | Receitas Correntes | 6.386.370,00 |
+| --- | --- | --- |
+| 6.2.1.1 | Receitas de Contribuições | 5.292.529,00 |
+| 6.2.1.2 | Exploração de Bens e Serviços | 353.767,00 |
+| 6.2.1.3 | Financeiras | 532.069,00 |
+| 6.2.1.4 | Transferências | 108.955,00 |
+| 6.2.1.9 | Outras Receitas Correntes | 99.050,00 |
+|  | TOTAL | 6.386.370,00 |
 
 Art. 3º- A Despesa será realizada com observância do seguinte desdobramento sintético:
 
 DESPESA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>6.377.890,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>3.854.028,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.192.943,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>37.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributária e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>1.253.518,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>40.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>8.480,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>8.480,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.386.370,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1 | Despesas Correntes | 6.377.890,00 |
+| --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 3.854.028,42 |
+| 6.3.1.3 | Uso de Bens e Serviços | 1.192.943,58 |
+| 6.3.1.4 | Financeiras | 37.200,00 |
+| 6.3.1.6 | Tributária e Contributivas | 1.253.518,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 40.200,00 |
+| 6.3.2 | Despesas de Capital | 8.480,00 |
+| 6.3.2.1 | Investimentos | 8.480,00 |
+|  | TOTAL | 6.386.370,00 |
 
 Art. 4°- Para abertura de Crédito Adicional será indispensável à indicação das fontes de recursos, ficando o Presidente autorizado a abrir Créditos Suplementares até o limite de 30% (trinta por cento) da despesa fixada.
 

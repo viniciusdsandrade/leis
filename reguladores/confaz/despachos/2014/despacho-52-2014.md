@@ -27,10 +27,17 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     PERFORMANCEI TECNOLOGIA LTDA - ME    </p>   </td>   <td>    <p>     05.456.725/0001-02    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número: POL0652014,  nome: Piloto PDV, versão: 1.0, código MD-5: 2902B567FFE28F6120852B04DEF79DEE  *PAFECF    </p>   </td>  </tr><tr><td>    <p>     WANDERSON FERREIRA    </p>   </td>   <td>    <p>     18.151.363/0001-93    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0242014, nome: Form-PDV, versão: 1.0.0, código MD-5: 2FABB69F8BB37F260EBA68FD0D19EA4C  *CAIXA    </p>   </td>  </tr><tr><td>    <p>     INTUICTIVE SISTEMAS LTDA.    </p>   </td>   <td>    <p>     03.548.819/0001-86    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0482014, nome: Intuictive, versão: 3.063, código MD-5:  038991b258c2445e9c1035500d5232dd *INTLOGON    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PERFORMANCEI TECNOLOGIA LTDA - ME | 05.456.725/0001-02 | Laudo de Análise Funcional de PAF-ECF número: POL0652014, nome: Piloto PDV, versão: 1.0, código MD-5: 2902B567FFE28F6120852B04DEF79DEE \*PAFECF |
+| WANDERSON FERREIRA | 18.151.363/0001-93 | Laudo de Análise Funcional de PAF-ECF número: POL0242014, nome: Form-PDV, versão: 1.0.0, código MD-5: 2FABB69F8BB37F260EBA68FD0D19EA4C \*CAIXA |
+| INTUICTIVE SISTEMAS LTDA. | 03.548.819/0001-86 | Laudo de Análise Funcional de PAF-ECF número: POL0482014, nome: Intuictive, versão: 3.063, código MD-5: 038991b258c2445e9c1035500d5232dd \*INTLOGON |
 
 2\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     RGB SISTEMAS LTDA ME    </p>   </td>   <td>    <p>     05.424.229/0001-77    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FAE0052014, nome: VISUALSIG.NET, versão: 2.05, código MD-5:  79786D1125819F4F94BFFC8E62DCF3A2    </p>   </td>  </tr><tr><td>    <p>     SIMPLES SISTEMAS LTDA    </p>   </td>   <td>    <p>     12.975.560/0001-40    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FAE0062014, nome: SIMPLES PDV, versão: 1.3, código MD-5:  BAC06877677BFA6AEED332C9071E53C2    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RGB SISTEMAS LTDA ME | 05.424.229/0001-77 | Laudo de Análise Funcional de PAF-ECF número FAE0052014, nome: VISUALSIG.NET, versão: 2.05, código MD-5: 79786D1125819F4F94BFFC8E62DCF3A2 |
+| SIMPLES SISTEMAS LTDA | 12.975.560/0001-40 | Laudo de Análise Funcional de PAF-ECF número FAE0062014, nome: SIMPLES PDV, versão: 1.3, código MD-5: BAC06877677BFA6AEED332C9071E53C2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

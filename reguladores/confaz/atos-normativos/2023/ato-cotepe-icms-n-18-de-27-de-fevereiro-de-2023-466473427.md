@@ -29,7 +29,9 @@ CONSIDERANDO a solicitaﾃｧﾃ｣o recebida da Secretaria de Fazenda do Estado do Espﾃ
 
 ESPﾃ抗ITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZﾃグ SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>VIXPORT GRﾃグS S/A</p></td>      <td rowspan="1" colspan="1"><p>13.336.450/0001-00</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZﾃグ SOCIAL | CNPJ |
+| --- | --- | --- |
+| 41 | VIXPORT GRﾃグS S/A | 13.336.450/0001-00 |
 
 ".
 

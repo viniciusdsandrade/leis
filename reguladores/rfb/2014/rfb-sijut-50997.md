@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50997/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50997/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50997"
-sha256_texto: "4331b8ad2c761469ed59000c7414a6213f520b07ea3be3fb0ad55ddc4dbbb91e"
+sha256_texto: "b0708d5e62b44afbed89e1c1d434e1df5a81b51a40eafb5e655b3920836a9a0a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 4, de 24 de março de 2014
@@ -25,23 +25,43 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. Canceladas, no Registro de Ajudantes de Despachante Aduaneiro, em razão de inclusão no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>8A.12.958</p>    </td>    <td>    <p>EDUARDO GENÉSIO MIRANDA</p>    </td>    <td>    <p>340.240.338-24</p>    </td>    <td>    <p>10831.720978/2012-12</p>    </td>   </tr>   <tr>    <td>    <p>8A.07.718</p>    </td>    <td>    <p>FÁBIO DE OLIVEIRA COSTA</p>    </td>    <td>    <p>222.102.828-70</p>    </td>    <td>    <p>10831.721019/2012-14</p>    </td>   </tr>   <tr>    <td>    <p>8A.07.736</p>    </td>    <td>    <p>PEDRO CARLOS PAUZER</p>    </td>    <td>    <p>049.967.008-66</p>    </td>    <td>    <p>10831.720811/2012-43</p>    </td>   </tr>   <tr>    <td>    <p>8A.08.762</p>    </td>    <td>    <p>ROOGER MARCELO DA SILVA</p>    </td>    <td>    <p>271.795.998-08</p>    </td>    <td>    <p>10831.721020/2012-31</p>    </td>   </tr>   <tr>    <td>    <p>8A.07.084</p>    </td>    <td>    <p>SÉRGIO DE OLIVEIRA TRINDADE</p>    </td>    <td>    <p>268.622.698-60</p>    </td>    <td>    <p>10831.721018/2012-61</p>    </td>   </tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8A.12.958 | EDUARDO GENÉSIO MIRANDA | 340.240.338-24 | 10831.720978/2012-12 |
+| 8A.07.718 | FÁBIO DE OLIVEIRA COSTA | 222.102.828-70 | 10831.721019/2012-14 |
+| 8A.07.736 | PEDRO CARLOS PAUZER | 049.967.008-66 | 10831.720811/2012-43 |
+| 8A.08.762 | ROOGER MARCELO DA SILVA | 271.795.998-08 | 10831.721020/2012-31 |
+| 8A.07.084 | SÉRGIO DE OLIVEIRA TRINDADE | 268.622.698-60 | 10831.721018/2012-61 |
 
 2\. Incluídas, no Registro de Despachantes Aduaneiros, com fundamento no artigo 810 do Regulamento Aduaneiro - Decreto 6.759/2009, com a redação dada pelo Decreto 7.213/2010, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>EDUARDO GENÉSIO MIRANDA</p>    </td>    <td>    <p>340.240.338-24</p>    </td>    <td>    <p>10831.720978/2012-12</p>    </td>   </tr>   <tr>    <td>    <p>FÁBIO DE OLIVEIRA COSTA</p>    </td>    <td>    <p>222.102.828-70</p>    </td>    <td>    <p>10831.721019/2012-14</p>    </td>   </tr>   <tr>    <td>    <p>PEDRO CARLOS PAUZER</p>    </td>    <td>    <p>049.967.008-66</p>    </td>    <td>    <p>10831.720811/2012-43</p>    </td>   </tr>   <tr>    <td>    <p>ROOGER MARCELO DA SILVA</p>    </td>    <td>    <p>271.795.998-08</p>    </td>    <td>    <p>10831.721020/2012-31</p>    </td>   </tr>   <tr>    <td>    <p>SÉRGIO DE OLIVEIRA TRINDADE</p>    </td>    <td>    <p>268.622.698-60</p>    </td>    <td>    <p>10831.721018/2012-61</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDUARDO GENÉSIO MIRANDA | 340.240.338-24 | 10831.720978/2012-12 |
+| FÁBIO DE OLIVEIRA COSTA | 222.102.828-70 | 10831.721019/2012-14 |
+| PEDRO CARLOS PAUZER | 049.967.008-66 | 10831.720811/2012-43 |
+| ROOGER MARCELO DA SILVA | 271.795.998-08 | 10831.721020/2012-31 |
+| SÉRGIO DE OLIVEIRA TRINDADE | 268.622.698-60 | 10831.721018/2012-61 |
 
 3\. Incluídas, no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no artigo 810 do Regulamento Aduaneiro - Decreto 6.759/2009, com a redação dada pelo Decreto 7.213/2010, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>FABIO PODAVIM MOLINA</p>    </td>    <td>    <p>310.288.408-37</p>    </td>    <td>    <p>10831.721021/2012-85</p>    </td>   </tr>   <tr>    <td>    <p>FLAVIO HENRIQUE DARIO DE ALMEIDA</p>    </td>    <td>    <p>415.993.698-93</p>    </td>    <td>    <p>10831.720843/2012-49</p>    </td>   </tr>   <tr>    <td>    <p>WELLINGTON SILVA DOS SANTOS</p>    </td>    <td>    <p>002.118.255-81</p>    </td>    <td>    <p>10831.720638/2012-83</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| FABIO PODAVIM MOLINA | 310.288.408-37 | 10831.721021/2012-85 |
+| FLAVIO HENRIQUE DARIO DE ALMEIDA | 415.993.698-93 | 10831.720843/2012-49 |
+| WELLINGTON SILVA DOS SANTOS | 002.118.255-81 | 10831.720638/2012-83 |
 
 4\. Cancelada, no Registro de Despachantes Aduaneiros, a pedido do interessado, como consta no Processo 10831.721612/2013-33, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>8D.03.029</p>    </td>    <td>    <p>RENATO ANTONIO RODRIGUES</p>    </td>    <td>    <p>720.678.888-20</p>    </td>    <td>    <p>10831.001147/92-80</p>    </td>   </tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8D.03.029 | RENATO ANTONIO RODRIGUES | 720.678.888-20 | 10831.001147/92-80 |
 
 5\. Cancelada, no Registro de Despachantes Aduaneiros, em razão da denegação, em caráter definitivo, do Mandado de Segurança 88.0038722-5, nos termos do Acórdão da Turma Suplementar da Primeira Seção do TRF da 3ª Região, datado de 20/09/2007, como consta no Processo 10090.000063/0813-85, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>8D.01.525</p>    </td>    <td>    <p>CARLOS SERGIO BOUCAULT FRATANTONIO</p>    </td>    <td>    <p>046.787.968-00</p>    </td>    <td>    <p>MS 88.038722-5 / 1ªVF</p>    </td>   </tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8D.01.525 | CARLOS SERGIO BOUCAULT FRATANTONIO | 046.787.968-00 | MS 88.038722-5 / 1ªVF |
 
 6\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

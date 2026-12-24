@@ -33,7 +33,9 @@ Considerando a Nota Técnica n° 8/2024-CGSNT/DAET/SAES/MS, constante no NUP/SEI
 
 1º. Fica substituída a responsável técnica da equipe de transplante autorizada pelo art. 11 da Portaria SAES/MS nº 214, de 2 de março de 2023, publicada no Diário Oficial da União nº 44, de 06 de março de 2023, Seção 1, página 222, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 14 RS 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Erica Marquardt Lämmerhirt Ottoni, Hematologia e Hemoterapia, CRM 31154</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 14 RS 04
+
+I - responsável técnico: Erica Marquardt Lämmerhirt Ottoni, Hematologia e Hemoterapia, CRM 31154
 
 **Parágrafo único.** Claudia Caceres Astigarraga, hematologista e hemoterapeuta, CRM 21303-RS passa a atuar como membro da referida equipe de transplante.
 

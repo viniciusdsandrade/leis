@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56281/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56281/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56281"
-sha256_texto: "081529166ef43513b567185e7a2781e60b1f263d6feab869db00e659943b77ad"
+sha256_texto: "28b88de13d6527cc8d968d676034a279ad6ed7f785896e91f203c525bd7dee71"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 25, de 15 de setembro de 2014
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso das atribuiç�
 
 **Art. 1º** – Autorizar o fornecimento de 4.117 (quatro mil, cento e dezessete) selos de controle tipo Vinho, cor amarela, para selagem pelo fornecedor estrangeiro (Quinta do Melgaço Agricultura e Turismo S/A, situado em Ferreiros de Cima, Portugal) à empresa JARDINS DE SANTA EULÁLIA IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ nº 19.472.446/0001-47, inscrita no Registro Especial como estabelecimento importador de bebidas alcoólicas, sob o nº 06109/0048, conforme discriminado abaixo:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Produtos  					(em garrafas de vidro)</p>  				</td>  				<td>  					<p>Marca  					Comercial</p>  				</td>  				<td>  					<p>Quant.</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 10,5% Vinho Branco</p>  				</td>  				<td>  					<p>Leira  					do Canhoto 2013</p>  				</td>  				<td>  					<p>1320</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 10,5% Vinho Branco</p>  				</td>  				<td>  					<p>Terra  					Antiga 2013</p>  				</td>  				<td>  					<p>1419</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 10,0% Vinho Rose</p>  				</td>  				<td>  					<p>Terra  					Antiga 2013</p>  				</td>  				<td>  					<p>231</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 12,0% Vinho Branco</p>  				</td>  				<td>  					<p>Torre  					de Menagem 2013</p>  				</td>  				<td>  					<p>752</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 13,0% Vinho Branco</p>  				</td>  				<td>  					<p>Alvarinho  					QM 2013</p>  				</td>  				<td>  					<p>231</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 12,5% Vinho Branco</p>  				</td>  				<td>  					<p>Espumante  					QM</p>  				</td>  				<td>  					<p>164</p>  				</td>  			</tr>  		</table>
+| Produtos (em garrafas de vidro) | Marca Comercial | Quant. |
+| --- | --- | --- |
+| Garrafas de 750 ml, vol 10,5% Vinho Branco | Leira do Canhoto 2013 | 1320 |
+| Garrafas de 750 ml, vol 10,5% Vinho Branco | Terra Antiga 2013 | 1419 |
+| Garrafas de 750 ml, vol 10,0% Vinho Rose | Terra Antiga 2013 | 231 |
+| Garrafas de 750 ml, vol 12,0% Vinho Branco | Torre de Menagem 2013 | 752 |
+| Garrafas de 750 ml, vol 13,0% Vinho Branco | Alvarinho QM 2013 | 231 |
+| Garrafas de 750 ml, vol 12,5% Vinho Branco | Espumante QM | 164 |
 
 **Art. 2º** - Este Ato Declaratório entra em vigor na data de sua publicação.
 

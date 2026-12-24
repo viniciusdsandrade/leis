@@ -21,7 +21,13 @@ O MINISTRO DE ESTADO DO TRABALHO, no uso das atribuições que lhe conferem o ar
 
 **Art. 1º** Autorizar a alteração de dados cadastrais para o Cadastro Nacional de Pessoas Jurídicas - CNPJ do Ministério do Trabalho, em sua filial Superintendência Regional do Trabalho no Estado de Sergipe, tendo em vista a alteração do endereço comercial.
 
-<table><tr></tr><tr><td><p>CNPJ: 23.612.685/0025-08</p><p>RUA Pacatuba, nº 171 - Centro.</p><p>CEP: 49.010-150</p><p>MUNICIPIO: Aracaju - SE</p></td></tr></table>
+CNPJ: 23.612.685/0025-08
+
+RUA Pacatuba, nº 171 - Centro.
+
+CEP: 49.010-150
+
+MUNICIPIO: Aracaju - SE
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

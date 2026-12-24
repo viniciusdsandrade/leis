@@ -39,7 +39,20 @@ PRONUNCIAMENTO TÉCNICO CPC 09 (R1)
 
 DEMONSTRAÇÃO DO VALOR ADICIONADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE E APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>3 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DAS INFORMAÇÕES DA DVA</p><p>FORMAÇÃO DA RIQUEZA</p></td>      <td rowspan="1" colspan="1"><p>10 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRIBUIÇÃO DA RIQUEZA</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CASOS ESPECIAIS - ALGUNS EXEMPLOS</p></td>      <td rowspan="1" colspan="1"><p>16 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DE INTERMEDIAÇÃO FINANCEIRA (BANCÁRIA)</p><p>FORMAÇÃO DA RIQUEZA</p></td>      <td rowspan="1" colspan="1"><p>28 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRIBUIÇÃO DA RIQUEZA</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DE SEGURO E RESSEGURO</p><p>FORMAÇÃO DA RIQUEZA</p></td>      <td rowspan="1" colspan="1"><p>31 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRIBUIÇÃO DA RIQUEZA</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MODELOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DVA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 2 |
+| ALCANCE E APRESENTAÇÃO | 3 - 8 |
+| DEFINIÇÕES | 9 |
+| CARACTERÍSTICAS DAS INFORMAÇÕES DA DVA<br>FORMAÇÃO DA RIQUEZA | 10 - 14 |
+| DISTRIBUIÇÃO DA RIQUEZA | 15 |
+| CASOS ESPECIAIS - ALGUNS EXEMPLOS | 16 - 27 |
+| ATIVIDADE DE INTERMEDIAÇÃO FINANCEIRA (BANCÁRIA)<br>FORMAÇÃO DA RIQUEZA | 28 - 29 |
+| DISTRIBUIÇÃO DA RIQUEZA | 30 |
+| ATIVIDADE DE SEGURO E RESSEGURO<br>FORMAÇÃO DA RIQUEZA | 31 - 32 |
+| DISTRIBUIÇÃO DA RIQUEZA | 33 |
+| MODELOS |  |
+| ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DVA |  |
 
 Objetivo
 
@@ -357,25 +370,151 @@ MODELOS
 
 Modelo I - Demonstração do Valor Adicionado - EMPRESAS EM GERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Em</p><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>Em</p><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1) Receita de contrato com cliente</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2) Outras receitas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3) Receitas relativas à construção de ativos próprios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4) Perdas estimadas com créditos de liquidação duvidosa - Reversão / (Constituição)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - INSUMOS ADQUIRIDOS DE TERCEIROS</p><p>(inclui os valores dos impostos - ICMS, IPI, PIS e COFINS)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1) Custos dos produtos, das mercadorias e dos serviços vendidos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2) Materiais, energia, serviços de terceiros e outros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3) Perda / Recuperação de valores ativos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4) Outras (especificar)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - VALOR ADICIONADO BRUTO (1-2)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 - DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 - VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (3-4)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6 - VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1) Resultado de equivalência patrimonial</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2) Receitas financeiras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3) Outras transferências recebidas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 - VALOR ADICIONADO TOTAL A DISTRIBUIR (5+6)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8 - DISTRIBUIÇÃO DO VALOR ADICIONADO (*)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.1) Pessoal</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.1.1 - Remuneração direta</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.1.2 - Benefícios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.1.3 - F.G.T.S.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.2) Impostos, taxas e contribuições</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.2.1 - Federais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.2.2 - Estaduais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.2.3 - Municipais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.3) Remuneração de capitais de terceiros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.3.1 - Juros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.3.2 - Aluguéis</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.3.3 - Outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.4) Remuneração de Capitais Próprios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.4.1 - Juros sobre o Capital Próprio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.4.2 - Dividendos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.4.3 - Lucros retidos / Prejuízo do exercício</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.4.4 - Participação dos não-controladores nos lucros retidos (só p/ consolidação)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | Em<br>20X1 | Em<br>20X0 |
+| --- | --- | --- |
+| 1 - RECEITAS |  |  |
+| 1.1) Receita de contrato com cliente |  |  |
+| 1.2) Outras receitas |  |  |
+| 1.3) Receitas relativas à construção de ativos próprios |  |  |
+| 1.4) Perdas estimadas com créditos de liquidação duvidosa - Reversão / (Constituição) |  |  |
+| 2 - INSUMOS ADQUIRIDOS DE TERCEIROS<br>(inclui os valores dos impostos - ICMS, IPI, PIS e COFINS) |  |  |
+| 2.1) Custos dos produtos, das mercadorias e dos serviços vendidos |  |  |
+| 2.2) Materiais, energia, serviços de terceiros e outros |  |  |
+| 2.3) Perda / Recuperação de valores ativos |  |  |
+| 2.4) Outras (especificar) |  |  |
+| 3 - VALOR ADICIONADO BRUTO (1-2) |  |  |
+| 4 - DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO |  |  |
+| 5 - VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (3-4) |  |  |
+| 6 - VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA |  |  |
+| 6.1) Resultado de equivalência patrimonial |  |  |
+| 6.2) Receitas financeiras |  |  |
+| 6.3) Outras transferências recebidas |  |  |
+| 7 - VALOR ADICIONADO TOTAL A DISTRIBUIR (5+6) |  |  |
+| 8 - DISTRIBUIÇÃO DO VALOR ADICIONADO (\*) |  |  |
+| 8.1) Pessoal |  |  |
+| 8.1.1 - Remuneração direta |  |  |
+| 8.1.2 - Benefícios |  |  |
+| 8.1.3 - F.G.T.S. |  |  |
+| 8.2) Impostos, taxas e contribuições |  |  |
+| 8.2.1 - Federais |  |  |
+| 8.2.2 - Estaduais |  |  |
+| 8.2.3 - Municipais |  |  |
+| 8.3) Remuneração de capitais de terceiros |  |  |
+| 8.3.1 - Juros |  |  |
+| 8.3.2 - Aluguéis |  |  |
+| 8.3.3 - Outras |  |  |
+| 8.4) Remuneração de Capitais Próprios |  |  |
+| 8.4.1 - Juros sobre o Capital Próprio |  |  |
+| 8.4.2 - Dividendos |  |  |
+| 8.4.3 - Lucros retidos / Prejuízo do exercício |  |  |
+| 8.4.4 - Participação dos não-controladores nos lucros retidos (só p/ consolidação) |  |  |
 
 (\*) O total do item 8 deve ser exatamente igual ao item 7.
 
 Modelo II - Demonstração do Valor Adicionado - Instituições Financeiras Bancárias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Em</p><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>Em</p><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1) Intermediação Financeira</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2) Prestação de Serviços</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3) Perdas estimadas com créditos de liquidação duvidosa - Reversão / (Constituição)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4) Outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - DESPESAS DE INTERMEDIAÇÃO FINANCEIRA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - INSUMOS ADQUIRIDOS DE TERCEIROS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1) Materiais, energia e outros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2) Serviços de terceiros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3) Perda / Recuperação de valores ativos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.4) Outras (especificar)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 - VALOR ADICIONADO BRUTO (1-2-3)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 - DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6 - VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (4-5)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 - VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.1) Resultado de equivalência patrimonial</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.2) Outras transferências recebidas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8 - VALOR ADICIONADO TOTAL A DISTRIBUIR (6+7)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9 - DISTRIBUIÇÃO DO VALOR ADICIONADO (*)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1) Pessoal</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1.1 - Remuneração direta</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1.2 - Benefícios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1.3 - F.G.T.S.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2) Impostos, taxas e contribuições</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2.1 - Federais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2.2 - Estaduais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2.3 - Municipais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3) Remuneração de capitais de terceiros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3.1 - Aluguéis</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3.2 - Outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4) Remuneração de Capitais Próprios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.1 - Juros sobre o Capital Próprio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.2 - Dividendos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.3 - Lucros retidos / Prejuízo do exercício</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.4 - Participação dos não-controladores nos lucros retidos (só p/ consolidação)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | Em<br>20X1 | Em<br>20X0 |
+| --- | --- | --- |
+| 1 - RECEITAS |  |  |
+| 1.1) Intermediação Financeira |  |  |
+| 1.2) Prestação de Serviços |  |  |
+| 1.3) Perdas estimadas com créditos de liquidação duvidosa - Reversão / (Constituição) |  |  |
+| 1.4) Outras |  |  |
+| 2 - DESPESAS DE INTERMEDIAÇÃO FINANCEIRA |  |  |
+| 3 - INSUMOS ADQUIRIDOS DE TERCEIROS |  |  |
+| 3.1) Materiais, energia e outros |  |  |
+| 3.2) Serviços de terceiros |  |  |
+| 3.3) Perda / Recuperação de valores ativos |  |  |
+| 3.4) Outras (especificar) |  |  |
+| 4 - VALOR ADICIONADO BRUTO (1-2-3) |  |  |
+| 5 - DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO |  |  |
+| 6 - VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (4-5) |  |  |
+| 7 - VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA |  |  |
+| 7.1) Resultado de equivalência patrimonial |  |  |
+| 7.2) Outras transferências recebidas |  |  |
+| 8 - VALOR ADICIONADO TOTAL A DISTRIBUIR (6+7) |  |  |
+| 9 - DISTRIBUIÇÃO DO VALOR ADICIONADO (\*) |  |  |
+| 9.1) Pessoal |  |  |
+| 9.1.1 - Remuneração direta |  |  |
+| 9.1.2 - Benefícios |  |  |
+| 9.1.3 - F.G.T.S. |  |  |
+| 9.2) Impostos, taxas e contribuições |  |  |
+| 9.2.1 - Federais |  |  |
+| 9.2.2 - Estaduais |  |  |
+| 9.2.3 - Municipais |  |  |
+| 9.3) Remuneração de capitais de terceiros |  |  |
+| 9.3.1 - Aluguéis |  |  |
+| 9.3.2 - Outras |  |  |
+| 9.4) Remuneração de Capitais Próprios |  |  |
+| 9.4.1 - Juros sobre o Capital Próprio |  |  |
+| 9.4.2 - Dividendos |  |  |
+| 9.4.3 - Lucros retidos / Prejuízo do exercício |  |  |
+| 9.4.4 - Participação dos não-controladores nos lucros retidos (só p/ consolidação) |  |  |
 
 (\*) O total do item 9 deve ser exatamente igual ao item 8.
 
 Modelo III - Demonstração do Valor Adicionado - SEGURADORAS E RESSEGURADORAS (modelo - adaptado ao CPC 50 - Contratos de Seguro)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Em</p><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>Em</p><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1) Receitas com operações de seguros e resseguros emitidos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2) Outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3) Perdas estimadas com créditos de liquidação duvidosa - Reversão / (Constituição)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1) Despesas com operações de seguros e resseguros emitidos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2) Outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - INSUMOS ADQUIRIDOS DE TERCEIROS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1) Materiais, energia e outros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2) Serviços de terceiros, comissões líquidas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3) Despesas de comercialização</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.4) Perda / Recuperação de valores ativos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 - VALOR ADICIONADO BRUTO (1-2-3)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 - DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6 - VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (4-5)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 - VALOR ADICIONADO RECEBIDO/CEDIDO EM TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.1) Receitas financeiras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.2) Resultado de equivalência patrimonial</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.3) Resultado com operações de resseguros mantidos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.4) Outras transferências recebidas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8 - VALOR ADICIONADO TOTAL A DISTRIBUIR (6+7)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9 - DISTRIBUIÇÃO DO VALOR ADICIONADO (*)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1) Pessoal</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1.1 - Remuneração direta</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1.2 - Benefícios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.1.3 - F.G.T.S.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2) Impostos, taxas e contribuições</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2.1 - Federais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2.2 - Estaduais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2.3 - Municipais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3) Remuneração de capitais de terceiros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3.1 - Juros</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3.2 - Aluguéis</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.3.3 - Outras</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4) Remuneração de Capitais Próprios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.1 - Juros sobre o Capital Próprio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.2 - Dividendos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.3 - Lucros retidos / Prejuízo do exercício</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.4.4 - Participação dos não-controladores nos lucros retidos (só p/ consolidação)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | Em<br>20X1 | Em<br>20X0 |
+| --- | --- | --- |
+| 1 - RECEITAS |  |  |
+| 1.1) Receitas com operações de seguros e resseguros emitidos |  |  |
+| 1.2) Outras |  |  |
+| 1.3) Perdas estimadas com créditos de liquidação duvidosa - Reversão / (Constituição) |  |  |
+| 2 - DESPESAS |  |  |
+| 2.1) Despesas com operações de seguros e resseguros emitidos |  |  |
+| 2.2) Outras |  |  |
+| 3 - INSUMOS ADQUIRIDOS DE TERCEIROS |  |  |
+| 3.1) Materiais, energia e outros |  |  |
+| 3.2) Serviços de terceiros, comissões líquidas |  |  |
+| 3.3) Despesas de comercialização |  |  |
+| 3.4) Perda / Recuperação de valores ativos |  |  |
+| 4 - VALOR ADICIONADO BRUTO (1-2-3) |  |  |
+| 5 - DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO |  |  |
+| 6 - VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (4-5) |  |  |
+| 7 - VALOR ADICIONADO RECEBIDO/CEDIDO EM TRANSFERÊNCIA |  |  |
+| 7.1) Receitas financeiras |  |  |
+| 7.2) Resultado de equivalência patrimonial |  |  |
+| 7.3) Resultado com operações de resseguros mantidos |  |  |
+| 7.4) Outras transferências recebidas |  |  |
+| 8 - VALOR ADICIONADO TOTAL A DISTRIBUIR (6+7) |  |  |
+| 9 - DISTRIBUIÇÃO DO VALOR ADICIONADO (\*) |  |  |
+| 9.1) Pessoal |  |  |
+| 9.1.1 - Remuneração direta |  |  |
+| 9.1.2 - Benefícios |  |  |
+| 9.1.3 - F.G.T.S. |  |  |
+| 9.2) Impostos, taxas e contribuições |  |  |
+| 9.2.1 - Federais |  |  |
+| 9.2.2 - Estaduais |  |  |
+| 9.2.3 - Municipais |  |  |
+| 9.3) Remuneração de capitais de terceiros |  |  |
+| 9.3.1 - Juros |  |  |
+| 9.3.2 - Aluguéis |  |  |
+| 9.3.3 - Outras |  |  |
+| 9.4) Remuneração de Capitais Próprios |  |  |
+| 9.4.1 - Juros sobre o Capital Próprio |  |  |
+| 9.4.2 - Dividendos |  |  |
+| 9.4.3 - Lucros retidos / Prejuízo do exercício |  |  |
+| 9.4.4 - Participação dos não-controladores nos lucros retidos (só p/ consolidação) |  |  |
 
 (\*) O total do item 9 deve ser exatamente igual ao item 8.
 
 ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DEMONSTRAÇÃO DO VALOR ADICIONADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. INTRODUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. PRESSUPOSTOS PARA A ELABORAÇÃO DA DVA</p></td>      <td rowspan="1" colspan="1"><p>5 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conceito de Valor Adicionado e sua Destinação</p></td>      <td rowspan="1" colspan="1"><p>5 - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferenças entre Critérios Econômicos e Critérios Contábeis</p></td>      <td rowspan="1" colspan="1"><p>11 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DRE é a base fundamental para a elaboração da DVA</p></td>      <td rowspan="1" colspan="1"><p>16 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. MODELOS</p></td>      <td rowspan="1" colspan="1"><p>19 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo Geral</p></td>      <td rowspan="1" colspan="1"><p>21 - 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo para Instituições Financeiras</p></td>      <td rowspan="1" colspan="1"><p>39 - 41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo para Seguradoras e Resseguradoras</p></td>      <td rowspan="1" colspan="1"><p>42 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. BASES PARA CONCLUSÕES</p></td>      <td rowspan="1" colspan="1"><p>44 - 46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. UTILIDADE DA DVA E SUA RELAÇÃO COM AS INFORMAÇÕES AMBIENTAIS, SOCIAIS E DE GOVERNANÇA (ASG)</p></td>      <td rowspan="1" colspan="1"><p>47 - 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HISTÓRICO DA DVA</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN13</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| 1. INTRODUÇÃO | 1 - 4 |
+| 2. PRESSUPOSTOS PARA A ELABORAÇÃO DA DVA | 5 - 18 |
+| Conceito de Valor Adicionado e sua Destinação | 5 - 10 |
+| Diferenças entre Critérios Econômicos e Critérios Contábeis | 11 - 15 |
+| DRE é a base fundamental para a elaboração da DVA | 16 - 18 |
+| 3. MODELOS | 19 - 43 |
+| Modelo Geral | 21 - 38 |
+| Modelo para Instituições Financeiras | 39 - 41 |
+| Modelo para Seguradoras e Resseguradoras | 42 - 43 |
+| 4. BASES PARA CONCLUSÕES | 44 - 46 |
+| 5. UTILIDADE DA DVA E SUA RELAÇÃO COM AS INFORMAÇÕES AMBIENTAIS, SOCIAIS E DE GOVERNANÇA (ASG) | 47 - 52 |
+| HISTÓRICO DA DVA | IN1 - IN13 |
 
 INTRODUÇÃO
 

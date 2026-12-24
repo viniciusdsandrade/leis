@@ -27,7 +27,10 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, os itens 539 e 540, no campo referente ao Estado de São Paulo, com as seguintes redações:
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>539.</p></td><td><p>FASTWORK PROGRAM SYSTEMS LTDA.</p><p>CNPJ: 02.465.954/0001-03</p><p>IE: 535.223.989.118</p></td></tr><tr><td><p>540.</p></td><td><p>SB INDÚSTRIA COMÉRCIO, USINAGEM E MANUTENÇÃO DE MÁQUINAS LTDA</p><p>CNPJ: 03.300.107/0001-43</p><p>IE: 224.060.246.115</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 539. | FASTWORK PROGRAM SYSTEMS LTDA.<br>CNPJ: 02.465.954/0001-03<br>IE: 535.223.989.118 |
+| 540. | SB INDÚSTRIA COMÉRCIO, USINAGEM E MANUTENÇÃO DE MÁQUINAS LTDA<br>CNPJ: 03.300.107/0001-43<br>IE: 224.060.246.115 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

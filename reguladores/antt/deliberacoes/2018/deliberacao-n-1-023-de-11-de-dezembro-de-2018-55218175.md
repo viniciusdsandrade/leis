@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>VIAÇÃO REOBOTE LTDA.</p></td><td><p>30.910.717/0001-31</p></td><td><p>260</p></td></tr><tr><td><p>VIAÇÃO MARLIM LTDA.</p></td><td><p>24.524.797/0001-94</p></td><td><p>261</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| VIAÇÃO REOBOTE LTDA. | 30.910.717/0001-31 | 260 |
+| VIAÇÃO MARLIM LTDA. | 24.524.797/0001-94 | 261 |

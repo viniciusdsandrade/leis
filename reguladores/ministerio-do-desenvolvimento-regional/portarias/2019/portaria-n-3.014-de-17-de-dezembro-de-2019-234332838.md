@@ -37,4 +37,6 @@ GUSTAVO H. RIGODANZO CANUTO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Belém-PA</p></td><td><p>3960.23.0104/2019</p></td><td><p>Recuperação de Pavimento, Complementação de Drenagem, Execução de Calçamento, Execução de Ciclovias e Urbanização da Nova Avenida Augusto Montenegro entre o Elevado com a Avenida Independência e o Terminal Maracacuera/Icoaraci - 8,5 km.</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$139.982.875,03</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Belém-PA | 3960.23.0104/2019 | Recuperação de Pavimento, Complementação de Drenagem, Execução de Calçamento, Execução de Ciclovias e Urbanização da Nova Avenida Augusto Montenegro entre o Elevado com a Avenida Independência e o Terminal Maracacuera/Icoaraci - 8,5 km. | Caixa Econômica Federal | R$139.982.875,03 |

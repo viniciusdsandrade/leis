@@ -25,7 +25,23 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.2.1.03.01.003</p></td><td><p>INSTALAÇÕES</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>690.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.005</p></td><td><p>FÉRIAS</p></td><td><p>4.500,00</p></td><td></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>DESPESAS COM COBRANÇA</p></td><td><p>31.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.02.001</p></td><td><p>COTA PARTE</p></td><td><p>6.500,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.004</p></td><td><p>GRATIFICAÇÃO DE NATAL-13º SALÁRIO</p></td><td><p>1.500,00</p></td><td></td></tr><tr><td><p>6.3.2.1.01.01.002</p></td><td><p>REFORMAS</p></td><td></td><td><p>580.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td><td></td><td><p>16.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.006</p></td><td><p>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</p></td><td></td><td><p>85.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>SERVIÇOS DE INFORMÁTICA</p></td><td></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.011</p></td><td><p>SELEÇÃO, TREINAMENTO E ORG/APLICAÇÃO DE EXAMES</p></td><td></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS</p></td><td></td><td><p>8.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.002</p></td><td><p>INDENIZAÇÕES, RESTITUIÇÕES E REPOSIÇÕES</p></td><td></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.001</p></td><td><p>MÓVEIS E UTENSÍLIOS DE ESCRITÓRIOS</p></td><td></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01.001</p></td><td><p>SALÁRIOS</p></td><td></td><td><p>9.500,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.2.1.03.01.003 | INSTALAÇÕES | 5.000,00 |  |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 690.000,00 |  |
+| 6.3.1.1.01.01.005 | FÉRIAS | 4.500,00 |  |
+| 6.3.1.4.01.02.002 | DESPESAS COM COBRANÇA | 31.000,00 |  |
+| 6.3.1.6.01.02.001 | COTA PARTE | 6.500,00 |  |
+| 6.3.1.1.01.01.004 | GRATIFICAÇÃO DE NATAL-13º SALÁRIO | 1.500,00 |  |
+| 6.3.2.1.01.01.002 | REFORMAS |  | 580.000,00 |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA |  | 16.000,00 |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS DE PROCESSAMENTO DE DADOS |  | 85.000,00 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA |  | 5.000,00 |
+| 6.3.1.3.02.01.011 | SELEÇÃO, TREINAMENTO E ORG/APLICAÇÃO DE EXAMES |  | 20.000,00 |
+| 6.3.1.3.02.01.030 | MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS |  | 8.000,00 |
+| 6.3.1.9.01.01.002 | INDENIZAÇÕES, RESTITUIÇÕES E REPOSIÇÕES |  | 6.000,00 |
+| 6.3.2.1.03.01.001 | MÓVEIS E UTENSÍLIOS DE ESCRITÓRIOS |  | 9.000,00 |
+| 6.3.1.1.01.01.001 | SALÁRIOS |  | 9.500,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

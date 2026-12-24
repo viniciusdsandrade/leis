@@ -27,14 +27,20 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Linx Sistemas e Consultoria Ltda.</p> <p>Avenida Dra Ruth Cardoso, 7221, Andares 4º, 5º, 6º, 7º, e 14º, Pinheiros</p> <p>São Paulo/SP</p> <p>CEP: 05425-902</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0042019</p> <p>Nome: P2K-ELETRO</p> <p>Versão: 10.00.00</p> <p>Código MD5: B6A6628E3080D07C59C5F06C2942A2D3</p> <p>Data do término da análise: 12/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda.<br>Avenida Dra Ruth Cardoso, 7221, Andares 4º, 5º, 6º, 7º, e 14º, Pinheiros<br>São Paulo/SP<br>CEP: 05425-902 | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0042019<br>Nome: P2K-ELETRO<br>Versão: 10.00.00<br>Código MD5: B6A6628E3080D07C59C5F06C2942A2D3<br>Data do término da análise: 12/07/2019 |
 
 b) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Datamicro Sistemas Ltda</p> <p>Rua Joinville, 927, 2º andar, Vila Nova</p> <p>Blumenau/SC</p> <p>CEP: 89.035-200</p> </td> <td> <p>00.586.312/0001-29</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0092019Rn01</p> <p>Nome: Caixa Express</p> <p>Versão: 7.4</p> <p>Código MD5: 659C52599F1CA88C2F86720A4A78CE40</p> <p>Data do término da análise: 11/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Datamicro Sistemas Ltda<br>Rua Joinville, 927, 2º andar, Vila Nova<br>Blumenau/SC<br>CEP: 89.035-200 | 00.586.312/0001-29 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0092019Rn01<br>Nome: Caixa Express<br>Versão: 7.4<br>Código MD5: 659C52599F1CA88C2F86720A4A78CE40<br>Data do término da análise: 11/07/2019 |
 
 c) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Top System Informática Ltda</p> <p>Av. Getulio Dorneles Vargas, 176, sala 15, Centro</p> <p>Chapecó/SC</p> <p>CEP: 89.801-000</p> </td> <td> <p>06.369.202/0001-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3222019</p> <p>Nome: TOPPDV</p> <p>Versão: 3.0.1.5</p> <p>Código MD5: 98D3D97C359793EB40063F36118B9E92</p> <p>Data do término da análise: 06/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Top System Informática Ltda<br>Av. Getulio Dorneles Vargas, 176, sala 15, Centro<br>Chapecó/SC<br>CEP: 89.801-000 | 06.369.202/0001-91 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3222019<br>Nome: TOPPDV<br>Versão: 3.0.1.5<br>Código MD5: 98D3D97C359793EB40063F36118B9E92<br>Data do término da análise: 06/08/2019 |
 
 RENATA LARISSA SILVESTRE

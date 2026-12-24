@@ -27,7 +27,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 61: Departamento de História - Processo nº 23071.925407/2024-99 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FILIPE QUEIROZ DE CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>8,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO IVO DIAS TANAGINO</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | FILIPE QUEIROZ DE CAMPOS | 8,48 |
+| 2º | PEDRO IVO DIAS TANAGINO | 8,17 |
 
 2- Edital nº 77/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 2.1.1 - Seleção nº 65: Departamento de Saúde Coletiva - Processo nº 23071.926783/2024-09 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>OTÁVIO FABRÍCIO LEMOS CORRÊA MAIA</p></td>      <td rowspan="1" colspan="1"><p>6,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUANA BELIAGO DE AZEVEDO COSTA</p></td>      <td rowspan="1" colspan="1"><p>6,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | OTÁVIO FABRÍCIO LEMOS CORRÊA MAIA | 6,71 |
+| 2º | LUANA BELIAGO DE AZEVEDO COSTA | 6,08 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

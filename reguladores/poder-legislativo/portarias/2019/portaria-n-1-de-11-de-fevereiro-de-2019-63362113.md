@@ -35,4 +35,18 @@ CÂMARA DOS DEPUTADOS
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2019
 
-<table><tr><td></td><td></td><td><p>R$1,00</p></td></tr><tr><td><p>MÊS</p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td></tr><tr><td><p>Janeiro</p></td><td><p>541.971.000</p></td><td><p>106.500.000</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>950.267.000</p></td><td><p>213.000.000</p></td></tr><tr><td><p>Até março</p></td><td><p>1.358.563.000</p></td><td><p>319.500.000</p></td></tr><tr><td><p>Até abril</p></td><td><p>1.766.859.000</p></td><td><p>426.000.000</p></td></tr><tr><td><p>Até maio</p></td><td><p>2.175.155.000</p></td><td><p>532.500.000</p></td></tr><tr><td><p>Até junho</p></td><td><p>2.583.451.000</p></td><td><p>639.000.000</p></td></tr><tr><td><p>Até julho</p></td><td><p>2.991.747.000</p></td><td><p>745.500.000</p></td></tr><tr><td><p>Até agosto</p></td><td><p>3.400.043.000</p></td><td><p>852.000.000</p></td></tr><tr><td><p>Até setembro</p></td><td><p>3.808.339.000</p></td><td><p>958.500.000</p></td></tr><tr><td><p>Até outubro</p></td><td><p>4.216.635.000</p></td><td><p>1.065.000.000</p></td></tr><tr><td><p>Até novembro</p></td><td><p>4.624.931.000</p></td><td><p>1.171.500.000</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>5.033.233.462</p></td><td><p>1.278.026.370</p></td></tr></table>
+|  |  | R$1,00 |
+| --- | --- | --- |
+| MÊS | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 541.971.000 | 106.500.000 |
+| Até fevereiro | 950.267.000 | 213.000.000 |
+| Até março | 1.358.563.000 | 319.500.000 |
+| Até abril | 1.766.859.000 | 426.000.000 |
+| Até maio | 2.175.155.000 | 532.500.000 |
+| Até junho | 2.583.451.000 | 639.000.000 |
+| Até julho | 2.991.747.000 | 745.500.000 |
+| Até agosto | 3.400.043.000 | 852.000.000 |
+| Até setembro | 3.808.339.000 | 958.500.000 |
+| Até outubro | 4.216.635.000 | 1.065.000.000 |
+| Até novembro | 4.624.931.000 | 1.171.500.000 |
+| Até dezembro | 5.033.233.462 | 1.278.026.370 |

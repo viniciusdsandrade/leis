@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68622/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68622"
-sha256_texto: "7bd7a859f6d86a03e21914c9d1e754e050a8976aa8a95bbbdee2c2105024a032"
+sha256_texto: "c8b95bbe79563e297062d97d495f5b78091be72f514ca23f1529cb08ed2b53de"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 93, de 16 de outubro de 2015
@@ -25,7 +25,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi), instituído pela Lei nº 11.488, de 2007, e regulamentado pelo Decreto nº 6.144, de 2007, nos exatos termos da Portaria nº 238, de 24 de julho de 2015, da Secretaria de Planejamento e Desenvolvimento Energético do Ministério das Minas e Energia, publicada no Diário Oficial da União (DOU) de 29 de julho de 2015, Seção 1, págs. 71 e 72.
 
-<table>  						<col>  						<tbody>  							<tr>  								<td>  									<p>Nome  									Empresarial: Indústria de Rações  									Patense Ltda.</p>  								</td>  							</tr>  						</tbody>  						<tbody>  							<tr>  								<td>  									<p>CNPJ:  									23.357.072/0001-96</p>  								</td>  							</tr>  						</tbody>  						<tbody>  							<tr>  								<td>  									<p>Nome  									do Projeto: Central Geradora Termelétrica denominada  									“UTE Patense”   									</p>  								</td>  							</tr>  						</tbody>  						<tbody>  							<tr>  								<td>  									<p>Descrição  									do Projeto: Central Geradora Termelétrica denominada  									“UTE Patense”, compreendendo:</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>I  									- Uma Unidade Geradora limitada a 3.000 kW de capacidade  									instalada; e   									</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>II  									- Sistema de Transmissão de Interesse Restrito  									constituído de um Transformador de Acoplamento  									13,8/13,8 kV, junto à Usina, e uma Linha de  									Transmissão em 13,8 kV, com cerca de cento e quarenta  									metros de extensão, interligando à Rede  									Trifásica próximo às coordenadas  									20º00’34”S e 44º35’53”O,  									de propriedade da Cemig Distribuição S.A.   									</p>  								</td>  							</tr>  						</tbody>  						<tbody>  							<tr>  								<td>  									<p>Período  									de Execução: 28/04/2014 a 28/10/2015.</p>  								</td>  							</tr>  						</tbody>  						<tbody>  							<tr>  								<td>  									<p>Nº  									da Portaria de Autorização do Projeto:  									Portaria nº 238, de 24 de julho de 2015, da Secretaria  									de Planejamento e Desenvolvimento Energético do  									Ministério das Minas e Energia, publicada no DOU de  									29 de julho de 2015, seção 1, págs. 71  									e 72.</p>  								</td>  							</tr>  						</tbody>  						<tbody>  							<tr>  								<td>  									<p>Setor  									de Infraestrutura: Energia.   									</p>  								</td>  							</tr>  						</tbody>  					</table>
+Nome Empresarial: Indústria de Rações Patense Ltda.
+
+CNPJ: 23.357.072/0001-96
+
+Nome do Projeto: Central Geradora Termelétrica denominada “UTE Patense”
+
+Descrição do Projeto: Central Geradora Termelétrica denominada “UTE Patense”, compreendendo:
+
+I - Uma Unidade Geradora limitada a 3.000 kW de capacidade instalada; e
+
+II - Sistema de Transmissão de Interesse Restrito constituído de um Transformador de Acoplamento 13,8/13,8 kV, junto à Usina, e uma Linha de Transmissão em 13,8 kV, com cerca de cento e quarenta metros de extensão, interligando à Rede Trifásica próximo às coordenadas 20º00’34”S e 44º35’53”O, de propriedade da Cemig Distribuição S.A.
+
+Período de Execução: 28/04/2014 a 28/10/2015.
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 238, de 24 de julho de 2015, da Secretaria de Planejamento e Desenvolvimento Energético do Ministério das Minas e Energia, publicada no DOU de 29 de julho de 2015, seção 1, págs. 71 e 72.
+
+Setor de Infraestrutura: Energia.
 
 **Art. 2º** No caso de aquisição com suspensão da Contribuição para o PIS/Pasep e da Cofins, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal o número da portaria que aprovou o projeto, o número do ato que concedeu a habilitação ao Reidi à pessoa jurídica adquirente, conforme determina o art. 11 do Decreto nº 6.144, de 2007, e, conforme o caso, a expressão:
 

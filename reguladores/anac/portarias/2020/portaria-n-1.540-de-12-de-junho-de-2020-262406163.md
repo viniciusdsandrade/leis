@@ -41,10 +41,68 @@ GIOVANO PALMA
 
 CLASSIFICAÇÃO DOS AERÓDROMOS CIVIS PÚBLICOS PARA FINS DE APLICAÇÃO DO RBAC N° 153
 
-<table><tr></tr><tr><td><p>Classe IV</p></td></tr><tr><td><p>ICAO</p></td><td><p>Nome do Aeródromo</p></td><td><p>Cidade</p></td><td><p>UF</p></td></tr><tr><td><p>SBBR</p></td><td><p>Presidente Juscelino Kubitschek</p></td><td><p>Brasília</p></td><td><p>DF</p></td></tr><tr><td><p>SBCF</p></td><td><p>Tancredo Neves</p></td><td><p>Confins</p></td><td><p>MG</p></td></tr><tr><td><p>SBCT</p></td><td><p>Afonso Pena</p></td><td><p>Curitiba</p></td><td><p>PR</p></td></tr><tr><td><p>SBFZ</p></td><td><p>Pinto Martins</p></td><td><p>Fortaleza</p></td><td><p>CE</p></td></tr><tr><td><p>SBGL</p></td><td><p>Galeão - Antonio Carlos Jobim</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>SBGR</p></td><td><p>Gov. André Franco Montoro</p></td><td><p>Guarulhos</p></td><td><p>SP</p></td></tr><tr><td><p>SBKP</p></td><td><p>Viracopos</p></td><td><p>Campinas</p></td><td><p>SP</p></td></tr><tr><td><p>SBPA</p></td><td><p>Salgado Filho</p></td><td><p>Porto Alegre</p></td><td><p>RS</p></td></tr><tr><td><p>SBRF</p></td><td><p>Guararapes - Gilberto Freyre</p></td><td><p>Recife</p></td><td><p>PE</p></td></tr><tr><td><p>SBSV</p></td><td><p>Dep. Luís Eduardo Magalhães</p></td><td><p>Salvador</p></td><td><p>BA</p></td></tr><tr><td><p>SBRJ</p></td><td><p>Santos Dumont</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>SBSP</p></td><td><p>Congonhas</p></td><td><p>São Paulo</p></td><td><p>SP</p></td></tr></table>
+| Classe IV |  |  |  |
+| --- | --- | --- | --- |
+| ICAO | Nome do Aeródromo | Cidade | UF |
+| SBBR | Presidente Juscelino Kubitschek | Brasília | DF |
+| SBCF | Tancredo Neves | Confins | MG |
+| SBCT | Afonso Pena | Curitiba | PR |
+| SBFZ | Pinto Martins | Fortaleza | CE |
+| SBGL | Galeão - Antonio Carlos Jobim | Rio de Janeiro | RJ |
+| SBGR | Gov. André Franco Montoro | Guarulhos | SP |
+| SBKP | Viracopos | Campinas | SP |
+| SBPA | Salgado Filho | Porto Alegre | RS |
+| SBRF | Guararapes - Gilberto Freyre | Recife | PE |
+| SBSV | Dep. Luís Eduardo Magalhães | Salvador | BA |
+| SBRJ | Santos Dumont | Rio de Janeiro | RJ |
+| SBSP | Congonhas | São Paulo | SP |
 
-<table><tr></tr><tr><td><p>Classe III</p></td></tr><tr><td><p>ICAO</p></td><td><p>Nome do Aeródromo</p></td><td><p>Cidade</p></td><td><p>UF</p></td></tr><tr><td><p>SBAR</p></td><td><p>Santa Maria</p></td><td><p>Aracaju</p></td><td><p>SE</p></td></tr><tr><td><p>SBBE</p></td><td><p>Val de Cans/ Júlio Cezar Ribeiro</p></td><td><p>Belém</p></td><td><p>PA</p></td></tr><tr><td><p>SBCG</p></td><td><p>Campo Grande</p></td><td><p>Campo Grande</p></td><td><p>MS</p></td></tr><tr><td><p>SBEG</p></td><td><p>Eduardo Gomes</p></td><td><p>Manaus</p></td><td><p>AM</p></td></tr><tr><td><p>SBFI</p></td><td><p>Cataratas</p></td><td><p>Foz do Iguaçu</p></td><td><p>PR</p></td></tr><tr><td><p>SBFL</p></td><td><p>Hercílio Luz</p></td><td><p>Florianópolis</p></td><td><p>SC</p></td></tr><tr><td><p>SBGO</p></td><td><p>Santa Genoveva/Goiânia</p></td><td><p>Goiânia</p></td><td><p>GO</p></td></tr><tr><td><p>SBJP</p></td><td><p>Presidente Castro Pinto</p></td><td><p>João Pessoa</p></td><td><p>PB</p></td></tr><tr><td><p>SBMO</p></td><td><p>Zumbi dos Palmares</p></td><td><p>Maceió</p></td><td><p>AL</p></td></tr><tr><td><p>SBPS</p></td><td><p>Porto Seguro</p></td><td><p>Porto Seguro</p></td><td><p>BA</p></td></tr><tr><td><p>SBSG</p></td><td><p>Governador Aluizio Alves</p></td><td><p>São Gonçalo do Amarante</p></td><td><p>RN</p></td></tr><tr><td><p>SBSL</p></td><td><p>Marechal Cunha Machado</p></td><td><p>São Luís</p></td><td><p>MA</p></td></tr><tr><td><p>SBTE</p></td><td><p>Senador Petrônio Portella</p></td><td><p>Teresina</p></td><td><p>PI</p></td></tr><tr><td><p>SBVT</p></td><td><p>Eurico de Aguiar Salles</p></td><td><p>Vitória</p></td><td><p>ES</p></td></tr><tr><td><p>SBCY</p></td><td><p>Marechal Rondon</p></td><td><p>Várzea Grande</p></td><td><p>MT</p></td></tr><tr><td><p>SBNF</p></td><td><p>Ministro Victor Konder</p></td><td><p>Navegantes</p></td><td><p>SC</p></td></tr><tr><td><p>SBUL</p></td><td><p>Ten Cel Aviador César Bombonato</p></td><td><p>Uberlândia</p></td><td><p>MG</p></td></tr></table>
+| Classe III |  |  |  |
+| --- | --- | --- | --- |
+| ICAO | Nome do Aeródromo | Cidade | UF |
+| SBAR | Santa Maria | Aracaju | SE |
+| SBBE | Val de Cans/ Júlio Cezar Ribeiro | Belém | PA |
+| SBCG | Campo Grande | Campo Grande | MS |
+| SBEG | Eduardo Gomes | Manaus | AM |
+| SBFI | Cataratas | Foz do Iguaçu | PR |
+| SBFL | Hercílio Luz | Florianópolis | SC |
+| SBGO | Santa Genoveva/Goiânia | Goiânia | GO |
+| SBJP | Presidente Castro Pinto | João Pessoa | PB |
+| SBMO | Zumbi dos Palmares | Maceió | AL |
+| SBPS | Porto Seguro | Porto Seguro | BA |
+| SBSG | Governador Aluizio Alves | São Gonçalo do Amarante | RN |
+| SBSL | Marechal Cunha Machado | São Luís | MA |
+| SBTE | Senador Petrônio Portella | Teresina | PI |
+| SBVT | Eurico de Aguiar Salles | Vitória | ES |
+| SBCY | Marechal Rondon | Várzea Grande | MT |
+| SBNF | Ministro Victor Konder | Navegantes | SC |
+| SBUL | Ten Cel Aviador César Bombonato | Uberlândia | MG |
 
-<table><tr></tr><tr><td><p>Classe II</p></td></tr><tr><td><p>ICAO</p></td><td><p>Nome do Aeródromo</p></td><td><p>Cidade</p></td><td><p>UF</p></td></tr><tr><td><p>SBBV</p></td><td><p>Atlas Brasil Cantanhede</p></td><td><p>Boa Vista</p></td><td><p>RR</p></td></tr><tr><td><p>SBCB</p></td><td><p>Cabo Frio</p></td><td><p>Cabo Frio</p></td><td><p>RJ</p></td></tr><tr><td><p>SBCH</p></td><td><p>Serafin Enoss Bertaso</p></td><td><p>Chapecó</p></td><td><p>SC</p></td></tr><tr><td><p>SBDN</p></td><td><p>Presidente Prudente</p></td><td><p>Presidente Prudente</p></td><td><p>SP</p></td></tr><tr><td><p>SBFN</p></td><td><p>Fernando de Noronha</p></td><td><p>Fernando de Noronha</p></td><td><p>PE</p></td></tr><tr><td><p>SBIL</p></td><td><p>Bahia - Jorge Amado</p></td><td><p>Ilhéus</p></td><td><p>BA</p></td></tr><tr><td><p>SBIZ</p></td><td><p>Prefeito Renato Moreira</p></td><td><p>Imperatriz</p></td><td><p>MA</p></td></tr><tr><td><p>SBJR</p></td><td><p>Jacarepaguá - Roberto Marinho</p></td><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td></tr><tr><td><p>SBJU</p></td><td><p>Orlando Bezerra De Menezes</p></td><td><p>Juazeiro do Norte</p></td><td><p>CE</p></td></tr><tr><td><p>SBJV</p></td><td><p>Lauro Carneiro De Loyola</p></td><td><p>Joinville</p></td><td><p>SC</p></td></tr><tr><td><p>SBLO</p></td><td><p>Governador José Richa</p></td><td><p>Londrina</p></td><td><p>SP</p></td></tr><tr><td><p>SBMA</p></td><td><p>João Correa da Rocha</p></td><td><p>Marabá</p></td><td><p>PA</p></td></tr><tr><td><p>SBMG</p></td><td><p>Sílvio Name Júnior</p></td><td><p>Maringá</p></td><td><p>PR</p></td></tr><tr><td><p>SBMK</p></td><td><p>Mário Ribeiro</p></td><td><p>Montes Claros</p></td><td><p>MG</p></td></tr><tr><td><p>SBMQ</p></td><td><p>Alberto Alcolumbre</p></td><td><p>Macapá</p></td><td><p>AP</p></td></tr><tr><td><p>SBPJ</p></td><td><p>Brigadeiro Lysias Rodrigues</p></td><td><p>Palmas</p></td><td><p>TO</p></td></tr><tr><td><p>SBPV</p></td><td><p>Governador Jorge Teixeira De Oliveira</p></td><td><p>Porto Velho</p></td><td><p>RO</p></td></tr><tr><td><p>SBRB</p></td><td><p>Presidente Médici</p></td><td><p>Rio Branco</p></td><td><p>AC</p></td></tr><tr><td><p>SBRP</p></td><td><p>Leite Lopes</p></td><td><p>Ribeirão Preto</p></td><td><p>SP</p></td></tr><tr><td><p>SBSN</p></td><td><p>Maestro Wilson Fonseca</p></td><td><p>Santarém</p></td><td><p>PA</p></td></tr><tr><td><p>SBSR</p></td><td><p>Professor Eriberto Manoel Reino</p></td><td><p>São José do Rio Preto</p></td><td><p>SP</p></td></tr><tr><td><p>SBBH</p></td><td><p>Pampulha - Carlos Drummond de Andrade</p></td><td><p>Belo Horizonte</p></td><td><p>MG</p></td></tr><tr><td><p>SBPL</p></td><td><p>Senador Nilo Coelho</p></td><td><p>Petrolina</p></td><td><p>PE</p></td></tr></table>
+| Classe II |  |  |  |
+| --- | --- | --- | --- |
+| ICAO | Nome do Aeródromo | Cidade | UF |
+| SBBV | Atlas Brasil Cantanhede | Boa Vista | RR |
+| SBCB | Cabo Frio | Cabo Frio | RJ |
+| SBCH | Serafin Enoss Bertaso | Chapecó | SC |
+| SBDN | Presidente Prudente | Presidente Prudente | SP |
+| SBFN | Fernando de Noronha | Fernando de Noronha | PE |
+| SBIL | Bahia - Jorge Amado | Ilhéus | BA |
+| SBIZ | Prefeito Renato Moreira | Imperatriz | MA |
+| SBJR | Jacarepaguá - Roberto Marinho | Rio de Janeiro | RJ |
+| SBJU | Orlando Bezerra De Menezes | Juazeiro do Norte | CE |
+| SBJV | Lauro Carneiro De Loyola | Joinville | SC |
+| SBLO | Governador José Richa | Londrina | SP |
+| SBMA | João Correa da Rocha | Marabá | PA |
+| SBMG | Sílvio Name Júnior | Maringá | PR |
+| SBMK | Mário Ribeiro | Montes Claros | MG |
+| SBMQ | Alberto Alcolumbre | Macapá | AP |
+| SBPJ | Brigadeiro Lysias Rodrigues | Palmas | TO |
+| SBPV | Governador Jorge Teixeira De Oliveira | Porto Velho | RO |
+| SBRB | Presidente Médici | Rio Branco | AC |
+| SBRP | Leite Lopes | Ribeirão Preto | SP |
+| SBSN | Maestro Wilson Fonseca | Santarém | PA |
+| SBSR | Professor Eriberto Manoel Reino | São José do Rio Preto | SP |
+| SBBH | Pampulha - Carlos Drummond de Andrade | Belo Horizonte | MG |
+| SBPL | Senador Nilo Coelho | Petrolina | PE |
 
 Republicado saído com incorreções no Diário Oficial da União de 18 de junho de 2020, Seção 1, página 34.

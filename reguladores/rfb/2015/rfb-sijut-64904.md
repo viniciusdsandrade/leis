@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64904/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64904/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64904"
-sha256_texto: "50546122fae9509ed4d064d3a4d9cd7f4588faae6be15b693bbd4ce1ccd53395"
+sha256_texto: "b098b4c710e2a31c645cdc51d7a66de51bfe13e739b200effc250d1b3e5e972c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 27, de 1º de junho de 2015
@@ -25,7 +25,11 @@ O Delegado da Receita Federal do Brasil em Londrina-PR, no uso das atribuições
 
 **Art.1º.** Para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o artigo 1º. Da Lei nº. 7.798, de 10 de julho de 1989, os produtos a seguir passam a ser classificados ou a ter sua classificação alterada nos seguintes termos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.802.621/0001-17</p>  		</td>  		<td>  			<p>VALE  			DO SOL ORGANICOS / Recipiente Não-Retornável</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.802.621/0001-17</p>  		</td>  		<td>  			<p>VALE  			DO SOL ORGANICOS / Recipiente -Retornável</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.656.672/0001-03</p>  		</td>  		<td>  			<p>BAMBOA  			/ Recipiente -Retornável</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 19.802.621/0001-17 | VALE DO SOL ORGANICOS / Recipiente Não-Retornável | De 376ml até 670ml | 2208.40.00 | N |
+| 19.802.621/0001-17 | VALE DO SOL ORGANICOS / Recipiente -Retornável | De 376ml até 670ml | 2208.40.00 | J |
+| 10.656.672/0001-03 | BAMBOA / Recipiente -Retornável | De 671ml até 1000ml | 2208.60.00 | L |
 
 **Parágrafo único.** A presente classificação não convalida a Classificação Fiscal informada pelo contribuinte, tampouco produz os efeitos de Solução de Consulta sobre Classificação de Mercadorias.
 

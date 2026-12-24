@@ -37,4 +37,7 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Almeida</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>3642.2.2307/2018</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>1.498.800,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITU</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>4134.2.0704/2020</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>22.063.299,58</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Antonio Almeida | PI | 3642.2.2307/2018 | Obras de Qualificação Viária | Caixa Econômica Federal (CAIXA) | 1.498.800,70 |
+| ITU | SP | 4134.2.0704/2020 | Obras de Qualificação Viária | Caixa Econômica Federal (CAIXA) | 22.063.299,58 |

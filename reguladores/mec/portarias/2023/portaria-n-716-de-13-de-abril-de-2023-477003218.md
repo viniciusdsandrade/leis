@@ -31,4 +31,29 @@ CAMILO SOBREIRA DE SANTANA
 
 Colégios de Aplicação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IFES</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE EDUCAÇÃO BÁSICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. UFPA</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. UFRN</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DE EDUCAÇÃO INFANTIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. UFPE</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. UFS</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. UFJF</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO JOÃO XXIII</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. UFV</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. UFU</p></td>      <td rowspan="1" colspan="1"><p>ESCOLA DE EDUCAÇÃO BÁSICA - ESEBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. UFRJ</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. UFRGS</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. UFSC</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. UFSC</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DE DESENVOLVIMENTO INFANTIL - NDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. UFG</p></td>      <td rowspan="1" colspan="1"><p>CEPAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. UFMG</p></td>      <td rowspan="1" colspan="1"><p>CENTRO PEDAGÓGICO - CP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. UFMA</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO UNIVERSITÁRIO - COLUN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. UFRR</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. UFF</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. UFAC</p></td>      <td rowspan="1" colspan="1"><p>COLÉGIO DE APLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. UFSM</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE EDUCAÇÃO INFANTIL IPÊ AMARELO - UEIIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19. UFCG</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ACADÊMICA DE EDUCAÇÃO INFANTIL/UAEI/CH/UFCG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20. UFPB</p></td>      <td rowspan="1" colspan="1"><p>ESCOLA DE EDUCAÇÃO BÁSICA - EEBAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21. UFES</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE EDUCAÇÃO INFANTIL CRIARTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22. UFAL</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE EDUCAÇÃO INFANTIL PROFESSORA TELMA VITORIA - UEIPTV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23. UFLA</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DE EDUCAÇÃO DA INFÂNCIA - NEDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24. UFC</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE UNIVERSITÁRIA FEDERAL DE EDUCAÇÃO INFANTIL NÚCLEO DE DESENVOLVIMENTO DA CRIANÇA</p></td>     </tr>    </tbody>   </table>
+| IFES | UNIDADE DE EDUCAÇÃO BÁSICA |
+| --- | --- |
+| 1. UFPA | COLÉGIO DE APLICAÇÃO |
+| 2. UFRN | NÚCLEO DE EDUCAÇÃO INFANTIL |
+| 3. UFPE | COLÉGIO DE APLICAÇÃO |
+| 4. UFS | COLÉGIO DE APLICAÇÃO |
+| 5. UFJF | COLÉGIO DE APLICAÇÃO JOÃO XXIII |
+| 6. UFV | COLÉGIO DE APLICAÇÃO |
+| 7. UFU | ESCOLA DE EDUCAÇÃO BÁSICA - ESEBA |
+| 8. UFRJ | COLÉGIO DE APLICAÇÃO |
+| 9. UFRGS | COLÉGIO DE APLICAÇÃO |
+| 10. UFSC | COLÉGIO DE APLICAÇÃO |
+| 11. UFSC | NÚCLEO DE DESENVOLVIMENTO INFANTIL - NDI |
+| 12. UFG | CEPAE |
+| 13. UFMG | CENTRO PEDAGÓGICO - CP |
+| 14. UFMA | COLÉGIO UNIVERSITÁRIO - COLUN |
+| 15. UFRR | COLÉGIO DE APLICAÇÃO |
+| 16. UFF | COLÉGIO DE APLICAÇÃO |
+| 17. UFAC | COLÉGIO DE APLICAÇÃO |
+| 18. UFSM | UNIDADE DE EDUCAÇÃO INFANTIL IPÊ AMARELO - UEIIA |
+| 19. UFCG | UNIDADE ACADÊMICA DE EDUCAÇÃO INFANTIL/UAEI/CH/UFCG |
+| 20. UFPB | ESCOLA DE EDUCAÇÃO BÁSICA - EEBAS |
+| 21. UFES | CENTRO DE EDUCAÇÃO INFANTIL CRIARTE |
+| 22. UFAL | UNIDADE DE EDUCAÇÃO INFANTIL PROFESSORA TELMA VITORIA - UEIPTV |
+| 23. UFLA | NÚCLEO DE EDUCAÇÃO DA INFÂNCIA - NEDI |
+| 24. UFC | UNIDADE UNIVERSITÁRIA FEDERAL DE EDUCAÇÃO INFANTIL NÚCLEO DE DESENVOLVIMENTO DA CRIANÇA |

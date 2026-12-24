@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3925/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3925/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3925"
-sha256_texto: "2393676cdb2e751289de3bfa43b7d2e061036e53052df145e7d3bffe7d66abb9"
+sha256_texto: "b0072d51e503a37a92baf6039b866ab526af234c22a393a226b4a3357e5356d3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 18, de 29 de julho de 2011
@@ -27,7 +27,9 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO DA SUBSECRETARIA DE FISCALIZAÇÃO DA SECR
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço Minister Special KS NR SC 18/07/2011
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Versão</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I                    </p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>Minister                    </p>          <div>          </div>        </td>        <td>          <p>Special           KS NR SC                    </p>          <div>          </div>        </td>        <td>          <p>18/07/2011</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Minister | Special KS NR SC | 18/07/2011 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto Nº 7.212, de 2010.
 

@@ -23,7 +23,19 @@ O SECRETÁRIO ESPECIAL DE PRODUTIVIDADE, EMPREGO E COMPETITIVIDADE DO MINISTÉRI
 
 **Art. 1º** O Processo Produtivo Básico para o produto CARTUCHO DE TINTA, COM OU SEM CABEÇA DE IMPRESSÃO INCORPORADA, COM DISPOSITIVO DE IDENTIFICAÇÃO POR RADIOFREQUÊNCIA - RFID (RADIO-FREQUENCY IDENTIFICATION), PARA IMPRESSORAS A JATO DE TINTA (NCM - 8443.32 E 8443.31), industrializado no País, estabelecido pela Portaria Interministerial MDIC/MCTI nº 254, de 21 de agosto de 2013, passa a ser o seguinte:
 
-<table><tr></tr><tr><td><p>Inciso</p></td><td><p>Etapa Produtiva</p></td><td><p>Pontos Totais</p></td></tr><tr><td><p>I</p></td><td><p>Projeto de Desenvolvimento no País - Portaria MCT nº 950, de 12 de dezembro de 2006, ou Portaria MCTI nº 1.309, de 19 de dezembro de 2013, ou Portaria MCTIC nº 356, de 19 de janeiro de 2018, ou Portaria MCTIC nº 3.303, de 25 de junho de 2018.</p></td><td><p>8</p></td></tr><tr><td><p>II</p></td><td><p>Investimento adicional em P&amp;D, valendo 2 pontos para cada 1% investido adicionalmente em P&amp;D, limitado a um máximo de 6 pontos.</p></td><td><p>6</p></td></tr><tr><td><p>III</p></td><td><p>Desenvolvimento do software de gravação e controle do código eletrônico do produto (<em>Electronic Product Code</em>-<em>EPC</em>).</p></td><td><p>2</p></td></tr><tr><td><p>IV</p></td><td><p>Tratamento de água por meio de desmineralização e mistura dos pigmentos.</p></td><td><p>48</p></td></tr><tr><td><p>V</p></td><td><p>Injeção, moldagem ou outro processo de conformação (impressão 3D) do recipiente.</p></td><td><p>11</p></td></tr><tr><td><p>VI</p></td><td><p>Montagem da cabeça de impressão.</p></td><td><p>10</p></td></tr><tr><td><p>VII</p></td><td><p>Envasamento e vedação.</p></td><td><p>6</p></td></tr><tr><td><p>VIII</p></td><td><p>Teste afinamento e corte da lâmina do circuito integrado monolítico com função de identificação por radiofrequência (RFID).</p></td><td><p>14</p></td></tr><tr><td><p>IX</p></td><td><p><em>Etching</em>ou<em>jet printing</em>do circuito condutivo (antena), soldagem e inicialização do circuito integrado na antena.</p></td><td><p>7</p></td></tr><tr><td><p>X</p></td><td><p>Instalação do dispositivo de RFID, gravação do EPC e embalagem final.</p></td><td><p>5</p></td></tr><tr><td><p>XI</p></td><td><p>Testes.</p></td><td><p>1</p></td></tr></table>
+| Inciso | Etapa Produtiva | Pontos Totais |
+| --- | --- | --- |
+| I | Projeto de Desenvolvimento no País - Portaria MCT nº 950, de 12 de dezembro de 2006, ou Portaria MCTI nº 1.309, de 19 de dezembro de 2013, ou Portaria MCTIC nº 356, de 19 de janeiro de 2018, ou Portaria MCTIC nº 3.303, de 25 de junho de 2018. | 8 |
+| II | Investimento adicional em P&amp;D, valendo 2 pontos para cada 1% investido adicionalmente em P&amp;D, limitado a um máximo de 6 pontos. | 6 |
+| III | Desenvolvimento do software de gravação e controle do código eletrônico do produto (*Electronic Product Code*-*EPC*). | 2 |
+| IV | Tratamento de água por meio de desmineralização e mistura dos pigmentos. | 48 |
+| V | Injeção, moldagem ou outro processo de conformação (impressão 3D) do recipiente. | 11 |
+| VI | Montagem da cabeça de impressão. | 10 |
+| VII | Envasamento e vedação. | 6 |
+| VIII | Teste afinamento e corte da lâmina do circuito integrado monolítico com função de identificação por radiofrequência (RFID). | 14 |
+| IX | *Etching*ou*jet printing*do circuito condutivo (antena), soldagem e inicialização do circuito integrado na antena. | 7 |
+| X | Instalação do dispositivo de RFID, gravação do EPC e embalagem final. | 5 |
+| XI | Testes. | 1 |
 
 **§ 1º** Os pontos totais serão atribuídos a cada etapa de produção realizada, conforme o disposto nos incisos do caput do art. 1º, sendo que a empresa deverá acumular no mínimo 27 pontos por ano calendário.
 

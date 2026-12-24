@@ -101,4 +101,7 @@ CONCESSIONÁRIAS E SIMILARES (Caesb, Ceb, Telefonia, etc.).
 
 CATEGORIA: XXX
 
-<table><tr></tr><tr><td><p>MÊS</p></td><td><p>N. SEQ.</p></td><td><p>EMPRESA</p></td><td><p>CNPJ</p></td><td><p>OBJETO</p></td><td><p>Nº CONTRATO</p></td><td><p>VALOR TOTAL À PAGAR</p></td><td><p>DATA DE EXIGIBILIDADE</p></td><td><p>DATA DE PAGAMENTO</p></td><td><p>JUSTIFICATIVA PAGAMENTO FORA DO PRAZO</p></td><td><p>VALOR TOTAL PAGO</p></td></tr><tr><td><p>JUL</p></td><td><p>XXX</p></td><td><p>XXX</p></td><td><p>000.000.000/0000-00</p></td><td><p>XXX</p></td><td><p>XXX/XXXX</p></td><td><p>XXX</p></td><td><p>XX/XX/XXXX</p></td><td><p>XX/XX/XXXX</p></td><td><p>XXX</p></td><td><p>XXX</p></td></tr><tr><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>AGO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| MÊS | N. SEQ. | EMPRESA | CNPJ | OBJETO | Nº CONTRATO | VALOR TOTAL À PAGAR | DATA DE EXIGIBILIDADE | DATA DE PAGAMENTO | JUSTIFICATIVA PAGAMENTO FORA DO PRAZO | VALOR TOTAL PAGO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| JUL | XXX | XXX | 000.000.000/0000-00 | XXX | XXX/XXXX | XXX | XX/XX/XXXX | XX/XX/XXXX | XXX | XXX |
+| AGO |  |  |  |  |  |  |  |  |  |  |

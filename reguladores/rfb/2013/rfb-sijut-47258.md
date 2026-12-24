@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47258/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47258/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47258"
-sha256_texto: "55db4954b7a4e4f1d975f8859ed73e863b9ab8bcaa84a43e520523e97c0558d2"
+sha256_texto: "1c7391e47a37a311fbd30b1e26e08d71daf1db03c7e43d580f13b1afc8a083f7"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SOR nº 124, de 23 de outubro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA/SP, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de novembro de 2013, conforme propostas exaradas nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>45.908.530/0001-70 </p>    </td>    <td>    <p>DEPOSITO SANTA CATARINA DE    CABREUVA LTDA -EPP </p>    </td>    <td>    <p>11242.720202/2013-78 </p>    </td>   </tr>   <tr>    <td>    <p>59.700.864/0001-69 </p>    </td>    <td>    <p>INCABE INCUBATORIO CABREUVA    LTDA -ME </p>    </td>    <td>    <p>11242.000344/2013-15 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 45.908.530/0001-70 | DEPOSITO SANTA CATARINA DE CABREUVA LTDA -EPP | 11242.720202/2013-78 |
+| 59.700.864/0001-69 | INCABE INCUBATORIO CABREUVA LTDA -ME | 11242.000344/2013-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -24,7 +24,24 @@ R E S O L V E:
 
 **Art. 1º** Fica criada no Catálogo de Documentos (Cadoc), na forma a seguir especificada, para as respectivas instituições que tenham dependência ou participação societária no exterior, a codificação para os documentos de códigos 4303, 4313 e 4343, para transferência de arquivo no aplicativo PSTAW10:
 
-<table> 	<tbody> 		<tr> 			<td> 				 </td> 			<td> 				Doc. 4303</td> 			<td> 				Doc. 4313</td> 			<td> 				Doc. 4343</td> 		</tr> 		<tr> 			<td> 				Agências de Fomento</td> 			<td> 				05.1.4.004-4</td> 			<td> 				05.1.4.003-7</td> 			<td> 				05.1.4.002-0</td> 		</tr> 		<tr> 			<td> 				Associações de Pou-<br> 				pança e Empréstimo</td> 			<td> 				12.1.4.004-4</td> 			<td> 				12.1.4.003-7</td> 			<td> 				12.1.4.002-0</td> 		</tr> 		<tr> 			<td> 				Bancos Comerciais</td> 			<td> 				20.2.4.001-2</td> 			<td> 				20.3.4.002-5</td> 			<td> 				20.1.4.003-6</td> 		</tr> 		<tr> 			<td> 				Bancos de Desen-<br> 				volvimento</td> 			<td> 				22.1.4.002-7</td> 			<td> 				22.1.4.002-7</td> 			<td> 				22.1.4.002-7</td> 		</tr> 		<tr> 			<td> 				Bancos de Investimento</td> 			<td> 				24.2.4.001-1</td> 			<td> 				24.3.4.002-4</td> 			<td> 				24.1.4.002-5</td> 		</tr> 		<tr> 			<td> 				Bancos Múltiplos</td> 			<td> 				26.2.4.001-9</td> 			<td> 				26.3.4.002-9</td> 			<td> 				26.1.4.003-0</td> 		</tr> 		<tr> 			<td> 				Bancos de Câmbio</td> 			<td> 				27.1.4.002-2</td> 			<td> 				27.1.4.002-2</td> 			<td> 				27.1.4.002-2</td> 		</tr> 		<tr> 			<td> 				Banco Nacional de<br> 				Desenvolvimento<br> 				Econômico e Social<br> 				(BNDES)</td> 			<td> 				28.0.4.002-8</td> 			<td> 				28.0.4.002-8</td> 			<td> 				28.0.4.002-8</td> 		</tr> 		<tr> 			<td> 				Caixa Econômica Fe-<br> 				deral</td> 			<td> 				38.0.4.003-2</td> 			<td> 				38.0.4.003-2</td> 			<td> 				38.0.4.003-2</td> 		</tr> 		<tr> 			<td> 				Companhias Hipote-<br> 				cárias</td> 			<td> 				39.1.4.003-4</td> 			<td> 				39.1.4.003-4</td> 			<td> 				39.1.4.003-4</td> 		</tr> 		<tr> 			<td> 				Sociedades de Ar-<br> 				rendamento Mercan-<br> 				til</td> 			<td> 				77.1.4.002-7</td> 			<td> 				77.1.4.002-7</td> 			<td> 				77.1.4.002-7</td> 		</tr> 		<tr> 			<td> 				Sociedades Correto-<br> 				ras de  Títulos e<br> 				Valores Mobiliários</td> 			<td> 				79.1.4.002-5</td> 			<td> 				79.1.4.002-5</td> 			<td> 				79.1.4.002-5</td> 		</tr> 		<tr> 			<td> 				Sociedades de Cré-<br> 				dito, Financiamento<br> 				e Investimento</td> 			<td> 				81.1.4.002-0</td> 			<td> 				81.1.4.002-0</td> 			<td> 				81.1.4.002-0</td> 		</tr> 		<tr> 			<td> 				Sociedades de Cré-<br> 				dito Imobiliário</td> 			<td> 				83.1.4.002-8</td> 			<td> 				83.1.4.002-8</td> 			<td> 				83.1.4.002-8</td> 		</tr> 		<tr> 			<td> 				Sociedades de Cré-<br> 				dito ao Microempre-<br> 				endedor</td> 			<td> 				84.1.4.001-0</td> 			<td> 				84.1.4.001-0</td> 			<td> 				84.1.4.001-0</td> 		</tr> 		<tr> 			<td> 				Sociedades Distri-<br> 				buidoras de Títulos<br> 				e Valores Mobiliá-<br> 				rios</td> 			<td> 				85.1.4.002-6</td> 			<td> 				85.1.4.002-6</td> 			<td> 				85.1.4.002-6</td> 		</tr> 	</tbody> </table>
+|  | Doc. 4303 | Doc. 4313 | Doc. 4343 |
+| --- | --- | --- | --- |
+| Agências de Fomento | 05.1.4.004-4 | 05.1.4.003-7 | 05.1.4.002-0 |
+| Associações de Pou-<br>pança e Empréstimo | 12.1.4.004-4 | 12.1.4.003-7 | 12.1.4.002-0 |
+| Bancos Comerciais | 20.2.4.001-2 | 20.3.4.002-5 | 20.1.4.003-6 |
+| Bancos de Desen-<br>volvimento | 22.1.4.002-7 | 22.1.4.002-7 | 22.1.4.002-7 |
+| Bancos de Investimento | 24.2.4.001-1 | 24.3.4.002-4 | 24.1.4.002-5 |
+| Bancos Múltiplos | 26.2.4.001-9 | 26.3.4.002-9 | 26.1.4.003-0 |
+| Bancos de Câmbio | 27.1.4.002-2 | 27.1.4.002-2 | 27.1.4.002-2 |
+| Banco Nacional de<br>Desenvolvimento<br>Econômico e Social<br>(BNDES) | 28.0.4.002-8 | 28.0.4.002-8 | 28.0.4.002-8 |
+| Caixa Econômica Fe-<br>deral | 38.0.4.003-2 | 38.0.4.003-2 | 38.0.4.003-2 |
+| Companhias Hipote-<br>cárias | 39.1.4.003-4 | 39.1.4.003-4 | 39.1.4.003-4 |
+| Sociedades de Ar-<br>rendamento Mercan-<br>til | 77.1.4.002-7 | 77.1.4.002-7 | 77.1.4.002-7 |
+| Sociedades Correto-<br>ras de Títulos e<br>Valores Mobiliários | 79.1.4.002-5 | 79.1.4.002-5 | 79.1.4.002-5 |
+| Sociedades de Cré-<br>dito, Financiamento<br>e Investimento | 81.1.4.002-0 | 81.1.4.002-0 | 81.1.4.002-0 |
+| Sociedades de Cré-<br>dito Imobiliário | 83.1.4.002-8 | 83.1.4.002-8 | 83.1.4.002-8 |
+| Sociedades de Cré-<br>dito ao Microempre-<br>endedor | 84.1.4.001-0 | 84.1.4.001-0 | 84.1.4.001-0 |
+| Sociedades Distri-<br>buidoras de Títulos<br>e Valores Mobiliá-<br>rios | 85.1.4.002-6 | 85.1.4.002-6 | 85.1.4.002-6 |
 
 **Art. 2º** Dúvidas acerca do assunto contido nesta Carta Circular devem ser enviadas para o e-mail cosif@bcb.gov.br.
 

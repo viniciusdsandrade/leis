@@ -27,7 +27,12 @@ Art 1º. O item 4 fica acrescido no campo referente ao Estado do Rio Grande Nort
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>33.443.860/0002-30</p></td>      <td rowspan="1" colspan="1"><p>20.531.135-0</p></td>      <td rowspan="1" colspan="1"><p>3R MACAU S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>4</td><td>RN</td><td>33.443.860/0002-30</td><td>20.531.135-0</td><td>3R MACAU S.A.</td></tr>
+</table>
 
 ".
 

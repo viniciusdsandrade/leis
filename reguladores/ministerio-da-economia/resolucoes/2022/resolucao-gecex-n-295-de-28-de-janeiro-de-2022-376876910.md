@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** No Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 2016, ao código 8502.31.00 da Nomenclatura Comum do Mercosul - NCM passam a ser a aplicáveis as seguintes alíquotas do Imposto de Importação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8502.31.00</p></td>      <td rowspan="1" colspan="1"><p>--De energia eólica (Grupos eletrogêneos e conversores rotativos elétricos)</p></td>      <td rowspan="1" colspan="1"><p>12,6BK</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Qualquer grupo eletrogêneo de energia eólica classificado no código 8502.31.00, exceto os de potência inferior ou igual a 3.300 kVA</p></td>      <td rowspan="1" colspan="1"><p>0BK</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Alíquota (%) |
+| --- | --- | --- |
+| 8502.31.00 | --De energia eólica (Grupos eletrogêneos e conversores rotativos elétricos) | 12,6BK |
+|  | Ex 001 - Qualquer grupo eletrogêneo de energia eólica classificado no código 8502.31.00, exceto os de potência inferior ou igual a 3.300 kVA | 0BK |
 
 **Art. 2º** Ficam excluídos do Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, os códigos 2901.10.00, 3002.12.39 e 3002.15.90, da Nomenclatura Comum do Mercosul.
 

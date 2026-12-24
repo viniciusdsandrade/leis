@@ -49,4 +49,8 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p></p><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>SC</p></td><td><p></p><p>421840</p><p></p><p></p></td><td><p>Treze de Maio</p></td><td><p>2778858</p></td><td><p>Hospital São Sebastião</p></td><td><p>Estadual</p></td><td><p>4</p></td><td><p>4</p></td><td><p>R$ 620.500,00</p></td></tr><tr><td><p></p></td><td><p>Total</p></td><td><p>R$ 372.300,00</p></td><td><p>R$ 248.200,00</p></td><td></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados |  |
+| SC | 421840 | Treze de Maio | 2778858 | Hospital São Sebastião | Estadual | 4 | 4 | R$ 620.500,00 |
+|  | Total | R$ 372.300,00 | R$ 248.200,00 |  |  |  |  |  |

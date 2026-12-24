@@ -35,11 +35,15 @@ Considerando a avaliação técnica realizada pela Coordenação Geral de Saúde
 
 **Art. 1º** Fica desabilitado o Centro de Reabilitação Auditiva - Serviço de Assistência Social Evangélico - SASE na Média Complexidade como Centro de Reabilitação Auditiva na Média Complexidade - código 22.04, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>ESTABELECIMENTO</strong></p></td><td><p><strong>CNES</strong></p></td><td><p><strong>GESTÃO</strong></p></td><td><p><strong>MODALIDADE</strong></p></td></tr><tr><td><p>RJ</p></td><td><p>Duque de Caxias</p></td><td><p>Serviço de Assistência Social Evangélico - SASE</p></td><td><p>2277549</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr></table>
+| **UF** | **MUNICÍPIO** | **ESTABELECIMENTO** | **CNES** | **GESTÃO** | **MODALIDADE** |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Duque de Caxias | Serviço de Assistência Social Evangélico - SASE | 2277549 | Municipal | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
 
 **Art. 2º** Fica habilitado o Centro de Reabilitação Auditiva - Serviço de Assistência Social Evangélico - SASE na Alta Complexidade, como Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>ESTABELECIMENTO</strong></p></td><td><p><strong>CNES</strong></p></td><td><p><strong>GESTÃO</strong></p></td><td><p><strong>MODALIDADE</strong></p></td></tr><tr><td><p>RJ</p></td><td><p>Duque de Caxias</p></td><td><p>Serviço de Assistência Social Evangélico - SASE</p></td><td><p>2277549</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr></table>
+| **UF** | **MUNICÍPIO** | **ESTABELECIMENTO** | **CNES** | **GESTÃO** | **MODALIDADE** |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Duque de Caxias | Serviço de Assistência Social Evangélico - SASE | 2277549 | Municipal | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
 
 **Art. 3°** Fica determinado que a habilitação listada será monitorada e caso apresente irregularidades na prestação dos serviços, a mesma será advertida, ficando a cargo da Coordenação Geral de Saúde da Pessoa com Deficiência (Deficiente/DAPES/SAS/MS) a análise sobre a continuidade ou não da habilitação
 

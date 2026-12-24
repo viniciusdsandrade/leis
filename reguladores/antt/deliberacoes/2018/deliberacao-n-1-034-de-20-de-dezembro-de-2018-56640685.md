@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>MC VIAGENS TRANSPORTES E TURISMO LTDA.</p></td><td><p>01.745.523/0001-20</p></td><td><p>258</p></td></tr><tr><td><p>LITORÂNEA TRANSPORTES COLETIVOS S/A.</p></td><td><p>67.292.037/0001-01</p></td><td><p>259</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| MC VIAGENS TRANSPORTES E TURISMO LTDA. | 01.745.523/0001-20 | 258 |
+| LITORÂNEA TRANSPORTES COLETIVOS S/A. | 67.292.037/0001-01 | 259 |

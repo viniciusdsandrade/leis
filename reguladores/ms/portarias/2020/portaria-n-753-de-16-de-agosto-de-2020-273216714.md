@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 99 PR 20</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Regional do Norte do Paraná/Universidade Estadual de Londrina</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 78.640.489/0003-15</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2781859</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Robert Koch, n° 60, Bairro: Vila Operária, Londrina/PR, CEP: 86.038-440.</p></td></tr></table>
+Nº do SNT: 2 11 99 PR 20
+
+I - denominação: Hospital Universitário Regional do Norte do Paraná/Universidade Estadual de Londrina
+
+II - CNPJ: 78.640.489/0003-15
+
+III - CNES: 2781859
+
+IV - endereço: Avenida Robert Koch, n° 60, Bairro: Vila Operária, Londrina/PR, CEP: 86.038-440.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 20 SP 10</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Fleury Day Clinic/Fleury Centro de Procedimentos Médicos Avançados S.A</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 06.758.888/0002-93</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 9735356</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Mato Grosso, n° 306, Segundo Andar, Bairro: Higienópolis, São Paulo/SP, CEP: 01.239-040.</p></td></tr></table>
+Nº do SNT: 2 12 20 SP 10
+
+I - denominação: Fleury Day Clinic/Fleury Centro de Procedimentos Médicos Avançados S.A
+
+II - CNPJ: 06.758.888/0002-93
+
+III - CNES: 9735356
+
+IV - endereço: Rua Mato Grosso, n° 306, Segundo Andar, Bairro: Higienópolis, São Paulo/SP, CEP: 01.239-040.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico ao estabelecimento de saúde a seguir identificado:
 
@@ -61,7 +77,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 20 MG 06</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital do Câncer de Muriaé/Fundação Cristiano Varella</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 00.961.315/0001-03</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2195453</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Cristiano Ferreira Varella, n° 555, Bairro: Universitário, Muriaé/MG, CEP: 36.888-233.</p></td></tr></table>
+Nº do SNT: 2 21 20 MG 06
+
+I - denominação: Hospital do Câncer de Muriaé/Fundação Cristiano Varella
+
+II - CNPJ: 00.961.315/0001-03
+
+III - CNES: 2195453
+
+IV - endereço: Avenida Cristiano Ferreira Varella, n° 555, Bairro: Universitário, Muriaé/MG, CEP: 36.888-233.
 
 **Art. 4°** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -69,7 +93,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 12 PR 05</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Paula Miyagusko Taba Oguido, oftalmologista, CRM 13194 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Elaine Regina Ferraresi Sampaio, oftalmologista, CRM 14559 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Plínio Angelo Boin Filho, oftalmologista, CRM 24671 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Antonio Marcelo Barbante Casella, oftalmologista, CRM 11399 - PR.</p></td></tr></table>
+Nº do SNT: 1 11 12 PR 05
+
+I - responsável técnico: Ana Paula Miyagusko Taba Oguido, oftalmologista, CRM 13194 - PR;
+
+II - membro: Elaine Regina Ferraresi Sampaio, oftalmologista, CRM 14559 - PR;
+
+III - membro: Plínio Angelo Boin Filho, oftalmologista, CRM 24671 - PR;
+
+IV - membro: Antonio Marcelo Barbante Casella, oftalmologista, CRM 11399 - PR.
 
 **Art. 5°** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -77,7 +109,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 27</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Wagner Castropil, ortopedista e traumatologista, CRM 71299 - SP.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 27
+
+I - responsável técnico: Wagner Castropil, ortopedista e traumatologista, CRM 71299 - SP.
 
 **Art. 6°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -85,7 +119,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 20 MG 12</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Vânia Monteiro Kussumi, hematologista e hemoterapeuta, CRM 65769 - MG.</p></td></tr></table>
+Nº do SNT: 1 21 20 MG 12
+
+I - responsável técnico: Vânia Monteiro Kussumi, hematologista e hemoterapeuta, CRM 65769 - MG.
 
 **Art. 7º** As autorizações concedidas por meio desta Portaria - aos estabelecimentos e equipes de saúde especializadas - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

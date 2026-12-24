@@ -29,4 +29,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>CANÁPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE CANÁPOLIS MG</p></td><td><p>36000205806201800</p></td><td><p>37680019</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250031</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | CANÁPOLIS | FUNDO MUNICIPAL DE SAÚDE DE CANÁPOLIS MG | 36000205806201800 | 37680019 | 200.000,00 | 200.000,00 | 10122201545250031 |

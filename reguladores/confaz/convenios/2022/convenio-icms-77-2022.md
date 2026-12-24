@@ -31,7 +31,9 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM</strong></p> </td> <td> <p><strong>MERCADORIAS</strong></p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>2916.20.15</p> </td> <td> <p>Bifenthrin</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM** | **MERCADORIAS** |
+| --- | --- | --- |
+| 48 | 2916.20.15 | Bifenthrin |
 
 ”.
 

@@ -26,10 +26,14 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PoliSoftware do Brasil Ltda</p> <p>Rua Tamoio, 113, Centro</p> <p>Pato Branco/PR</p> <p>CEP: 85.501-067</p> </td> <td> <p>05.033.191/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0052019</p> <p>Nome: POLIPDV</p> <p>Versão: 2.6</p> <p>Código MD5: feed327c874593b2c60887fc16f46ca9</p> <p>Data do término da análise: 16/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PoliSoftware do Brasil Ltda<br>Rua Tamoio, 113, Centro<br>Pato Branco/PR<br>CEP: 85.501-067 | 05.033.191/0001-01 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0052019<br>Nome: POLIPDV<br>Versão: 2.6<br>Código MD5: feed327c874593b2c60887fc16f46ca9<br>Data do término da análise: 16/04/2019 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Audace Sistemas Eireli - ME</p> <p>Rua 29 de Julho, 986, Apt. 300, Nazaré</p> <p>Concórdia/SC</p> <p>CEP: 89.707-000</p> </td> <td> <p>26.459.928/0001-22</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3132019</p> <p>Nome: PDV</p> <p>Versão: 4.0.0.0</p> <p>Código MD5: ED8F7D36D5587EB25B89C042EF568771</p> <p>Data do término da análise: 23/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Audace Sistemas Eireli - ME<br>Rua 29 de Julho, 986, Apt. 300, Nazaré<br>Concórdia/SC<br>CEP: 89.707-000 | 26.459.928/0001-22 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3132019<br>Nome: PDV<br>Versão: 4.0.0.0<br>Código MD5: ED8F7D36D5587EB25B89C042EF568771<br>Data do término da análise: 23/04/2019 |
 
 BRUNO PESSANHA NEGRIS

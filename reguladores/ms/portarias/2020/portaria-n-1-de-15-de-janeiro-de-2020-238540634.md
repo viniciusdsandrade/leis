@@ -29,29 +29,47 @@ Considerando o constante dos autos do processo nº 25000.201294/2019-34, resolve
 
 Unimed Seguros Saúde - ANS nº 00.070.1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Eugênio Sofia Neto</p></td><td><p>090.462.368-89</p></td><td><p>CRM - SP 83113</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Eugênio Sofia Neto | 090.462.368-89 | CRM - SP 83113 |
 
 Unimed Nordeste RS - Sociedade Cooperativa de Serviços Médicos Ltda - ANS nº 325571
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Elias Ribeiro</p></td><td><p>281.808.600-00</p></td><td><p>CRM - RS 12.517</p></td></tr><tr><td><p>Angela Cioato</p></td><td><p>990.155.950-20</p></td><td><p>COREN - RS 123.146</p></td></tr><tr><td><p>Suelen Benedetti</p></td><td><p>003.813.970-76</p></td><td><p>COREN - RS 125.035</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Elias Ribeiro | 281.808.600-00 | CRM - RS 12.517 |
+| Angela Cioato | 990.155.950-20 | COREN - RS 123.146 |
+| Suelen Benedetti | 003.813.970-76 | COREN - RS 125.035 |
 
 Unimed Sul Capixaba Cooperativa de Trabalho Médico - ANS nº 32070-6
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Helem Mara Bonno Cansi</p></td><td><p>092.252.077-19</p></td><td><p>COREN - ES 000.290.829</p></td></tr><tr><td><p>Claudio Henrique Pinto</p></td><td><p>079.447.097-17</p></td><td><p>COREN - ES 000.136.539</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Helem Mara Bonno Cansi | 092.252.077-19 | COREN - ES 000.290.829 |
+| Claudio Henrique Pinto | 079.447.097-17 | COREN - ES 000.136.539 |
 
 Central Regional de Cooperativas Médicas Unimed Cerrado - ANS nº 386596
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Eduardo Alves Teixeira</p></td><td><p>231.805.521-15</p></td><td><p>CRM - GO 005080</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Eduardo Alves Teixeira | 231.805.521-15 | CRM - GO 005080 |
 
 Unimed de Andradina - Cooperativa de Trabalho Médico - ANS nº 30.384-4
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Valter Luiz Siqueira</p></td><td><p>050.079.958-00</p></td><td><p>CRM - SP 47.250</p></td></tr><tr><td><p>Gláucia Renata de Oliveira Suttini</p></td><td><p>222.029.938-43</p></td><td><p>COREN - SP 125.934</p></td></tr><tr><td><p>Taís de Amorim Marinho</p></td><td><p>305.820.938-05</p></td><td><p>COREN - SP 122.797</p></td></tr><tr><td><p>Alessandra Soares Pereira</p></td><td><p>385.162.548-01</p></td><td><p>COREN - SP 348.035</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Valter Luiz Siqueira | 050.079.958-00 | CRM - SP 47.250 |
+| Gláucia Renata de Oliveira Suttini | 222.029.938-43 | COREN - SP 125.934 |
+| Taís de Amorim Marinho | 305.820.938-05 | COREN - SP 122.797 |
+| Alessandra Soares Pereira | 385.162.548-01 | COREN - SP 348.035 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditores das Operadoras de Planos e Seguros de Saúde abaixo relacionados:
 
 Unimed Seguros Saúde - ANS nº 00.070-1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td></tr><tr><td><p>Celso Mitsuo Gondo</p></td><td><p>143.851.158-26</p></td></tr></table>
+| NOME | CPF |
+| --- | --- |
+| Celso Mitsuo Gondo | 143.851.158-26 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

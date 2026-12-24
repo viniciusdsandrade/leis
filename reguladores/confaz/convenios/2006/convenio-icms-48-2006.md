@@ -35,7 +35,13 @@ I) acrescido dos itens 108, 109, 110, 111 e 112:
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      108     </p>    </td>    <td>               <p>      Vonar Telecomunicações Ltda.     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      SP, RJ, MG, PR, RS e DF     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      109     </p>    </td>    <td>               <p>      Falkland Tecnologia em Telecomunicações Ltda.     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      110     </p>    </td>    <td>               <p>      Viper Serviços de Telecomunicações S/A     </p>    </td>    <td>               <p>      Belo Horizonte - MG     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      111     </p>    </td>    <td>               <p>      Telebit Telecomunicações e Participações S/A     </p>    </td>    <td>               <p>      Belo Horizonte - MG     </p>    </td>    <td>               <p>      Todo Território Nacional exceto     </p>     <p>      São Paulo - capital (STFC     </p>     <p>      local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      112     </p>    </td>    <td>               <p>      Redevox Telecomunicações S/A     </p>    </td>    <td>               <p>      Uberlândia - MG     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>     <p>      (STFC local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 108 | Vonar Telecomunicações Ltda. | São Paulo - SP | SP, RJ, MG, PR, RS e DF<br>(STFC Local, LDN e LDI) |
+| 109 | Falkland Tecnologia em Telecomunicações Ltda. | São Paulo - SP | Todo Território Nacional<br>(STFC Local, LDN e LDI) |
+| 110 | Viper Serviços de Telecomunicações S/A | Belo Horizonte - MG | Todo Território Nacional<br>(STFC Local, LDN e LDI) |
+| 111 | Telebit Telecomunicações e Participações S/A | Belo Horizonte - MG | Todo Território Nacional exceto<br>São Paulo - capital (STFC<br>local, LDN e LDI) |
+| 112 | Redevox Telecomunicações S/A | Uberlândia - MG | Todo Território Nacional<br>(STFC local, LDN e LDI) |
 
 ";
 
@@ -43,7 +49,9 @@ II) com a alteração no item 107, abaixo listado:
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      107     </p>    </td>    <td>               <p>      Sermatel Comércio e Serviços de     </p>     <p>      Telecomunicações Ltda.     </p>    </td>    <td>               <p>      Saquarema - RJ     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>     <p>      (STFC Local, LDN, LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 107 | Sermatel Comércio e Serviços de<br>Telecomunicações Ltda. | Saquarema - RJ | Todo Território Nacional<br>(STFC Local, LDN, LDI) |
 
 ";
 

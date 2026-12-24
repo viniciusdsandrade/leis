@@ -21,7 +21,10 @@ O PRÓ-REITOR DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DE UBERLÂNDIA, no u
 
 **Art. 1º** PRORROGAR, o prazo de validade dos Processos Seletivos Simplificados regidos pelos seguintes editais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do edital</p></td>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área/Subárea</p></td>      <td rowspan="1" colspan="1"><p>Validade inicial</p></td>      <td rowspan="1" colspan="1"><p>Novo prazo de validade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital PROGEP nº 58/2023</p></td>      <td rowspan="1" colspan="1"><p>Processo Seletivo Simplificado</p></td>      <td rowspan="1" colspan="1"><p>Escola de Educação Básica</p></td>      <td rowspan="1" colspan="1"><p>Psicologia Escolar</p></td>      <td rowspan="1" colspan="1"><p>10/10/2024</p></td>      <td rowspan="1" colspan="1"><p>10/10/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital PROGEP nº 60/2023</p></td>      <td rowspan="1" colspan="1"><p>Processo Seletivo Simplificado</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Artes</p></td>      <td rowspan="1" colspan="1"><p>Música/Trompete: Música Popular e Percepção</p></td>      <td rowspan="1" colspan="1"><p>02/10/2024</p></td>      <td rowspan="1" colspan="1"><p>02/10/2025</p></td>     </tr>    </tbody>   </table>
+| Número do edital | Tipo | Unidade | Área/Subárea | Validade inicial | Novo prazo de validade |
+| --- | --- | --- | --- | --- | --- |
+| Edital PROGEP nº 58/2023 | Processo Seletivo Simplificado | Escola de Educação Básica | Psicologia Escolar | 10/10/2024 | 10/10/2025 |
+| Edital PROGEP nº 60/2023 | Processo Seletivo Simplificado | Instituto de Artes | Música/Trompete: Música Popular e Percepção | 02/10/2024 | 02/10/2025 |
 
 **Art. 2º** Esta Portaria entra em vigor nesta data.
 

@@ -37,7 +37,9 @@ Considerando a correspondente avaliação pela Secretaria Especial de Saúde Ind
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir, ao recebimento do Incentivo de Atenção Especializada aos Povos Indígenas - IAE-PI.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>351450</p></td><td><p>DUARTINA</p></td><td><p>CAPS AMÉLIA GARCIA JAMPIETRO</p></td><td><p>7770251</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>R$ 50.949,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 351450 | DUARTINA | CAPS AMÉLIA GARCIA JAMPIETRO | 7770251 | MUNICIPAL | 81.04 - IAE - PI | R$ 50.949,00 |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 50.949,00 (cinquenta mil e novecentos e quarenta e nove reais) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de São Paulo e Município de Duartina.
 

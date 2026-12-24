@@ -145,11 +145,20 @@ II - outras atividades." (NR)
 
 **Art. 19.** A Tabela 1 dos Submódulos 2.7 e 2.7A dos Procedimentos de Regulação Tarifária - PRORET passa a incluir o seguinte item:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Natureza</p> 			</td> 			<td> 			<p>Descrição das atividades</p> 			</td> 			<td> 			<p>Compartilhamento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>...</p> 			</td> 			<td> 			<p>...</p> 			</td> 			<td> 			<p>...</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Atividades acessórias</p>  			<p>complementares</p> 			</td> 			<td> 			<p>(15) estações de recarga de veículos elétricos, incluindo a prestação de serviços aos usuários.</p> 			</td> 			<td> 			<p>30%</p> 			</td> 		</tr> 	</tbody> </table>
+| Natureza | Descrição das atividades | Compartilhamento |
+| --- | --- | --- |
+| ... | ... | ... |
+| Atividades acessórias<br>complementares | (15) estações de recarga de veículos elétricos, incluindo a prestação de serviços aos usuários. | 30% |
 
 **Art. 20.** Os itens 3.29 a 3.32 da Tabela 3 do Submódulo 10.6 dos Procedimentos de Regulação Tarifária - PRORET passam a vigorar com a seguinte redação:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Código</p> 			</td> 			<td> 			<p>Classe</p> 			</td> 			<td> 			<p>Subclasse</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>...</p> 			</td> 			<td> 			<p>...</p> 			</td> 			<td> 			<p>...</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.29</p> 			</td> 			<td> 			<p>Consumo próprio</p> 			</td> 			<td> 			<p>Estação de recarga de veículos elétricos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.30</p> 			</td> 			<td> </td> 			<td> 			<p>Outras atividades</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.31</p> 			</td> 			<td> 			<p>Industrial</p> 			</td> 			<td> 			<p>Não se aplica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.32</p> 			</td> 			<td> 			<p>Iluminação Pública</p> 			</td> 			<td> 			<p>Não se aplica</p> 			</td> 		</tr> 	</tbody> </table>
+| Código | Classe | Subclasse |
+| --- | --- | --- |
+| ... | ... | ... |
+| 3.29 | Consumo próprio | Estação de recarga de veículos elétricos |
+| 3.30 |  | Outras atividades |
+| 3.31 | Industrial | Não se aplica |
+| 3.32 | Iluminação Pública | Não se aplica |
 
 **Art. 21.** Aplicam-se às unidades consumidoras com estação de recarga de veículos elétricos, de forma complementar, as disposições das Condições Gerais de Fornecimento e do PRODIST.
 

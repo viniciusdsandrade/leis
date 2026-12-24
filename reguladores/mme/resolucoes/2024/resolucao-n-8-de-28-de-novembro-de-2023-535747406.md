@@ -35,4 +35,7 @@ Vice-Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Compensação - Acordo Judicial SEÇÃO V - DAS OBRIGAÇÕES DA UNIÃO</p></td>      <td rowspan="1" colspan="1"><p>Pagamento</p></td>      <td rowspan="1" colspan="1"><p>VALOR original (Agosto/2021) (R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor atualizado e Auditado (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARCELAS - COMPENSAÇÃO POR IMPACTOS SOCIOAMBIENTAIS IRREVERSÍVEIS E FORTALECIMENTO DO PWA NA TERRA INDÍGENA</p></td>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>1.849.729,28</p></td>      <td rowspan="1" colspan="1"><p>2.116.216,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.849.729,28</p></td>      <td rowspan="1" colspan="1"><p>2.116.216,45</p></td>     </tr>    </tbody>   </table>
+| Compensação - Acordo Judicial SEÇÃO V - DAS OBRIGAÇÕES DA UNIÃO | Pagamento | VALOR original (Agosto/2021) (R$) | Valor atualizado e Auditado (R$) |
+| --- | --- | --- | --- |
+| PARCELAS - COMPENSAÇÃO POR IMPACTOS SOCIOAMBIENTAIS IRREVERSÍVEIS E FORTALECIMENTO DO PWA NA TERRA INDÍGENA | 4ª parcela | 1.849.729,28 | 2.116.216,45 |
+| Total | - | 1.849.729,28 | 2.116.216,45 |

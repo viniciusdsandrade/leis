@@ -51,4 +51,6 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 ANEXO CRONOGRAMA DO PROJETO
 
-<table><tr></tr><tr><td><p>Projeto</p></td><td><p>Estimativa de finalização de Estudos</p></td><td><p>Estimativa de leilão</p></td></tr><tr><td><p>LINHA 2 DO METRÔ DA</p><p>RM DE BELO HORIZONTE</p></td><td><p>1º trimestre de 2021</p></td><td><p>3º trimestre de 2021</p></td></tr></table>
+| Projeto | Estimativa de finalização de Estudos | Estimativa de leilão |
+| --- | --- | --- |
+| LINHA 2 DO METRÔ DA<br>RM DE BELO HORIZONTE | 1º trimestre de 2021 | 3º trimestre de 2021 |

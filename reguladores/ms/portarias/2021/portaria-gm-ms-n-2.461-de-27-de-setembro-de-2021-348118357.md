@@ -37,4 +37,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS UTI COVID-19 ADULTO CÓD. (26.12)</p></td>      <td rowspan="1" colspan="1"><p>VALOR CUSTEIO MÊS R$</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311860</p></td>      <td rowspan="1" colspan="1"><p>CONTAGEM</p></td>      <td rowspan="1" colspan="1"><p>2200473</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE CONTAGEM</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>480.000,00</p></td>      <td rowspan="1" colspan="1"><p>557/GM/MS 26/03/2021</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS UTI COVID-19 ADULTO CÓD. (26.12) | VALOR CUSTEIO MÊS R$ | PORTARIA DE AUTORIZAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 311860 | CONTAGEM | 2200473 | HOSPITAL MUNICIPAL DE CONTAGEM | M | 10 | 480.000,00 | 557/GM/MS 26/03/2021 |

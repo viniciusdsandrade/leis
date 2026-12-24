@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64755/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64755/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64755"
-sha256_texto: "46e3dbb5abc2c8a72c25a757895830d896ee0e4848d754919884fd130d3b7ae1"
+sha256_texto: "2a1d21805343c0e18b07dcfc5a808229f08987d4ce5d4181bfcef07e51d5958c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 338, de 28 de maio de 2015
@@ -27,11 +27,29 @@ Declarar BAIXADAS de ofício as inscrições abaixo, no Cadastro Nacional de Pes
 
 A declaração de baixa baseia-se na ausência de regularização cadastral e pelo não atendimento do edital de intimação publicado no DOU, nos termos do § 2º do art. 29 da IN supracitada, sendo constatada a inexistência de fato dos contribuintes de acordo com a alínea “a” do inciso II do artigo 27 daquela IN, devido a não comprovação de que disponham de patrimônio e capacidade operacional necessários à realização de seu objeto, ou, de acordo com a alínea “b” do inciso II do artigo 27 da IN, devido a não localização no endereço constante do CNPJ, bem como a não localização dos integrantes do seu QSA, seu representante no CNPJ e seu preposto, ou, de acordo com a alínea “c” do inciso II do artigo 27 da mesma IN, devido se encontrarem com as atividades paralisadas, não sendo empresa domiciliada no Exterior, não tendo solicitado a baixa de sua inscrição e não tendo informado a paralisação temporária de suas atividades.
 
-<table>  		<tr>  			<td>  				<p>PROCESSO:  				Nº 16905.720380/2014-52</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>INTERESSADO:  				WORLD'S MACHINE INFORMÁTICA LTDA – ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				00.608.718/0001-65</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pela  				alínea “b”.</p>  			</td>  		</tr>  	</table>
+PROCESSO: Nº 16905.720380/2014-52
 
-<table>  		<col>  		<tr>  			<td>  				<p>PROCESSO  				N.º: 10803.720004/2015-19</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE:  				GREECE COMERCIO IMPORTAÇÃO E EXPORTAÇÃO  				LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				13.199.561/0001-03</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pela  				alínea “a”.</p>  			</td>  		</tr>  	</table>
+INTERESSADO: WORLD'S MACHINE INFORMÁTICA LTDA – ME
 
-<table>  		<col>  		<tr>  			<td>  				<p>PROCESSO  				N.º: 10803.720005/2015-55</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE:  				PHISICAL COMÉRCIO IMPORTAÇÃO EXPORTAÇÃO  				 LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				13.658.204/0001-66</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pelas  				alíneas “a” e “b”.</p>  			</td>  		</tr>  	</table>
+CNPJ: 00.608.718/0001-65
+
+Pela alínea “b”.
+
+PROCESSO N.º: 10803.720004/2015-19
+
+CONTRIBUINTE: GREECE COMERCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA
+
+CNPJ: 13.199.561/0001-03
+
+Pela alínea “a”.
+
+PROCESSO N.º: 10803.720005/2015-55
+
+CONTRIBUINTE: PHISICAL COMÉRCIO IMPORTAÇÃO EXPORTAÇÃO LTDA
+
+CNPJ: 13.658.204/0001-66
+
+Pelas alíneas “a” e “b”.
 
 Data de efeito a partir da publicação deste.
 

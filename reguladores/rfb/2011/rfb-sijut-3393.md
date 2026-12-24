@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3393/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3393/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3393"
-sha256_texto: "e4709436ddbc8ea16b1d272bd196a2dc58b0e89071fd0d64d5aeb50ff3487beb"
+sha256_texto: "13a0ff957e3eafc2ae228ba18f1c773fb6ca0fd73eb4abecd272bc3e7452f6d9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 5, de 11 de maio de 2011
@@ -31,4 +31,46 @@ ANEXO ÚNICO
 
 Nome do veículo: MEGA BRT B Versão: Urbano Capacidade de transporte: 64 (sessenta e quatro) pessoas sentadas, incluindo o condutor Tipo de ignição: por compressão (diesel) Cilindradas: 12.100 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2011/2011 Nome do veículo: MEGA BRT A Versão: Urbano Capacidade de transporte: 52 (cinqüenta e duas) pessoas sentadas, incluindo o condutor Tipo de ignição: por compressão (diesel) Cilindradas: 12.100 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2011/2011 Nome do veículo: MEGA BRT U Versão: Urbano Capacidade de transporte: 31 (trinta e uma) pessoas sentadas, incluindo o condutor Tipo de ignição: por compressão (diesel) Cilindradas: 7.140 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2011/2011
 
-<table>      <tbody>        <tr>          <td>            <p>                                                </p>            </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: MEGA BRT B<br>            Versão: Urbano                         <br>            Capacidade de transporte: 64 (sessenta e quatro) pessoas sentadas,             incluindo o condutor                         <br>            Tipo de ignição: por compressão (diesel)                         <br>            Cilindradas: 12.100 cm³                         <br>            Marca: Neobus                         <br>            Fabricante: San Marino Ônibus e Implementos Ltda.                         <br>            Ano/modelo: 2011/2011                         </p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: MEGA BRT A<br>            Versão: Urbano                         <br>            Capacidade de transporte: 52 (cinqüenta e duas) pessoas sentadas,             incluindo o condutor                         <br>            Tipo de ignição: por compressão (diesel)                         <br>            Cilindradas:             12.100 cm³                         <br>            Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.                         <br>            Ano/modelo: 2011/2011                         </p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: MEGA BRT U                         <br>            Versão: Urbano                         <br>            Capacidade de transporte: 31 (trinta e uma) pessoas sentadas,             incluindo o condutor                         <br>            Tipo de ignição: por compressão (diesel)                         <br>            Cilindradas: 7.140 cm³                         <br>            Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.                        <br>            Ano/modelo: 2011/2011                         </p>          </td>        </tr>      </tbody>    </table>
+Nome do veículo: MEGA BRT B
+
+Versão: Urbano
+
+Capacidade de transporte: 64 (sessenta e quatro) pessoas sentadas, incluindo o condutor
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 12.100 cm³
+
+Marca: Neobus
+
+Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2011/2011
+
+Nome do veículo: MEGA BRT A
+
+Versão: Urbano
+
+Capacidade de transporte: 52 (cinqüenta e duas) pessoas sentadas, incluindo o condutor
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 12.100 cm³
+
+Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2011/2011
+
+Nome do veículo: MEGA BRT U
+
+Versão: Urbano
+
+Capacidade de transporte: 31 (trinta e uma) pessoas sentadas, incluindo o condutor
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 7.140 cm³
+
+Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2011/2011

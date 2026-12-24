@@ -88,4 +88,15 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou pe
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> CÓDIGO NCM   </p><p></p>  </td> <td> <p> DESCRIÇÃO   </p><p></p>  </td> </tr><tr><td> <p> 30.02   </p><p></p>  </td> <td> <p> Vacinas para medicina humana; outros, exceto para medicina veterinária   </p><p></p>  </td> </tr><tr><td> <p> 30.03   </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário   </p><p></p>  </td> </tr><tr><td> <p> 30.04   </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário   </p><p></p>  </td> </tr><tr><td> <p> 30.05   </p><p></p>  </td> <td> <p> Pastas (“   ouates   ”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias   famacêuticas   ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários   </p><p></p>  </td> </tr><tr><td> <p> 3006.60   </p><p></p>  </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas   </p><p></p>  </td> </tr><tr><td> <p> 29.36   </p><p></p>  </td> <td> <p> Provitaminas e vitaminas   </p><p></p>  </td> </tr><tr><td> <p> 9018.31   </p><p></p>  </td> <td> <p> Seringas, mesmo com agulhas   </p><p></p>  </td> </tr><tr><td> <p> 9018.32.1   </p><p></p>  </td> <td> <p> Agulhas para seringas   </p><p></p>  </td> </tr><tr><td> <p> 3926.90 ou 9018.90.99   </p><p></p>  </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU)   </p><p></p>  </td> </tr><tr><td> <p> 4015.11.00 </p><p></p>  <p> 4015.19.00   </p><p></p>  </td> <td> <p> Luvas cirúrgicas e luvas de procedimento   </p><p></p>  </td> </tr></tbody></table>
+| CÓDIGO NCM | DESCRIÇÃO |
+| --- | --- |
+| 30.02 | Vacinas para medicina humana; outros, exceto para medicina veterinária |
+| 30.03 | Medicamentos, exceto para uso veterinário |
+| 30.04 | Medicamentos, exceto para uso veterinário |
+| 30.05 | Pastas (“ ouates ”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários |
+| 3006.60 | Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas |
+| 29.36 | Provitaminas e vitaminas |
+| 9018.31 | Seringas, mesmo com agulhas |
+| 9018.32.1 | Agulhas para seringas |
+| 3926.90 ou 9018.90.99 | Contraceptivos (dispositivos intra-uterinos - DIU) |
+| 4015.11.00<br>4015.19.00 | Luvas cirúrgicas e luvas de procedimento |

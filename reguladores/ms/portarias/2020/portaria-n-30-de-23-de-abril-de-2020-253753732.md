@@ -33,4 +33,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.159327/2019-36</p></td><td><p>JOÃO MENDES</p></td><td><p>3300916</p></td><td><p>RJ</p></td><td><p>Belford Roxo</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.159327/2019-36 | JOÃO MENDES | 3300916 | RJ | Belford Roxo |

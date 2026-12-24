@@ -37,4 +37,7 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Rio Branco</p></td>      <td rowspan="1" colspan="1"><p>120040</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.129.669,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista do Ramos</p></td>      <td rowspan="1" colspan="1"><p>130068</p></td>      <td rowspan="1" colspan="1"><p>R$ 84.926,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AC | Rio Branco | 120040 | R$ 1.129.669,00 |
+| AM | Boa Vista do Ramos | 130068 | R$ 84.926,00 |

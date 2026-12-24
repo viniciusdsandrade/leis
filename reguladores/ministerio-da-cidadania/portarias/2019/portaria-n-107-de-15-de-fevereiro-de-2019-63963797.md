@@ -27,4 +27,6 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CAROLINA NATAL DUARTE</p></td><td><p>28375373818</p></td><td><p>Artes Cênicas</p></td><td><p>Dança</p></td><td><p>Nível III</p></td></tr><tr><td><p>NAIENE SANCHEZ SILVA</p></td><td><p>37490278899</p></td><td><p>Artes Cênicas</p></td><td><p>Teatro - Dança - Ações de capacitação e treinamento de pessoal</p></td><td><p>Nível III</p></td></tr></table>
+| CAROLINA NATAL DUARTE | 28375373818 | Artes Cênicas | Dança | Nível III |
+| --- | --- | --- | --- | --- |
+| NAIENE SANCHEZ SILVA | 37490278899 | Artes Cênicas | Teatro - Dança - Ações de capacitação e treinamento de pessoal | Nível III |

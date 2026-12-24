@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44044/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44044/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44044"
-sha256_texto: "fa4b30f059c9a4fb24d316b7185201ed6b41b98e58fe7c0b5f5a2b45bd5caf84"
+sha256_texto: "71803811dcc6c28cb952085500c326fc53e3921d148e29f26d8d9120777665bd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 153, de 19 de julho de 2013
@@ -29,7 +29,12 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 3°** Que os produtos fabricados e abrangidos pelo Registro Especial de n. 06105/018 são os constantes na tabela abaixo:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Classificação NCM </p>    </td>    <td>    <p>Capacidade ( ml ) </p>    </td>    <td>    <p>Tipo </p>    </td>   </tr>   <tr>    <td>    <p>Cachaça Classe A </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>60, 140, 160, 200, 500, 670, 700, </p>    </td>    <td>    <p>Retornável </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Não Retornável </p>    </td>   </tr>   <tr>    <td>    <p>Cachaça Terra do Zebu </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>60, 140, 160, 200, 500, 670, 700, </p>    </td>    <td>    <p>Retornável </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Não Retornável </p>    </td>   </tr>  </table>
+| Marca Comercial | Classificação NCM | Capacidade ( ml ) | Tipo |
+| --- | --- | --- | --- |
+| Cachaça Classe A | 2208.40.00 | 60, 140, 160, 200, 500, 670, 700, | Retornável |
+|  |  |  | Não Retornável |
+| Cachaça Terra do Zebu | 2208.40.00 | 60, 140, 160, 200, 500, 670, 700, | Retornável |
+|  |  |  | Não Retornável |
 
 **Art. 4º** Este Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União, mantendo os efeitos o ADE 147 de 06 de junho de 2013, desde a sua publicação quanto ao tipo de atividade de engarrafador.
 

@@ -21,7 +21,9 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 I. EXTINGUIR, da Estrutura Organizacional do Gabinete da Reitoria do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - GAB/IFAM, a Secretaria, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria do Gabinete</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+| **NOMENCLATURA** | CÓDIGO |
+| --- | --- |
+| Secretaria do Gabinete | FG-01 |
 
 II. Esta Portaria entra em vigor na data de sua publicação.
 

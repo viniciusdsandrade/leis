@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3912/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3912/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3912"
-sha256_texto: "80367bda37f4584406b2deb4252f81a29c86ebbcccc23b03f60e6f90afc1b8d0"
+sha256_texto: "f02025add6b974bb6920360f429fa826d07214ec8777ed44e2cc9df935ce0aba"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 18, de 24 de abril de 2008
@@ -27,7 +27,12 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Fortuna Red (KS BOX) 10/3/2008 III-R Rígida Fortuna Blue (KS BOX) 10/3/2008 III-M Maço Fortuna Red (FF SP) 10/3/2008 III-M Maço Fortuna Blue (SV SP) 10/3/2008
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>        </td>        <td>          <p>Embalagem                    </p>        </td>        <td>          <p>Marca           Comercial                    </p>        </td>        <td>          <p>Versão                    </p>        </td>        <td>          <p>Vigência                    </p>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>        </td>        <td>          <p>Rígida                                        </p>        </td>        <td>          <p>Fortuna                                        </p>        </td>        <td>          <p>Red           (KS BOX)                                        </p>        </td>        <td>          <p>10/3/2008                    </p>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>        </td>        <td>          <p>Rígida                    </p>        </td>        <td>          <p>Fortuna                                        </p>        </td>        <td>          <p>Blue           (KS BOX)                                        </p>        </td>        <td>          <p>10/3/2008                    </p>        </td>      </tr>      <tr>        <td>          <p>III-M                    </p>        </td>        <td>          <p>Maço                    </p>        </td>        <td>          <p>Fortuna                                        </p>        </td>        <td>          <p>Red           (FF SP)                                        </p>        </td>        <td>          <p>10/3/2008                    </p>        </td>      </tr>      <tr>        <td>          <p>III-M                    </p>        </td>        <td>          <p>Maço                    </p>        </td>        <td>          <p>Fortuna                    </p>        </td>        <td>          <p>Blue           (SV SP)                    </p>        </td>        <td>          <p>10/3/2008                    </p>        </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Fortuna | Red (KS BOX) | 10/3/2008 |
+| III-R | Rígida | Fortuna | Blue (KS BOX) | 10/3/2008 |
+| III-M | Maço | Fortuna | Red (FF SP) | 10/3/2008 |
+| III-M | Maço | Fortuna | Blue (SV SP) | 10/3/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

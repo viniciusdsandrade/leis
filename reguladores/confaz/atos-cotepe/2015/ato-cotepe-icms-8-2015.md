@@ -25,9 +25,23 @@ baixado_em: 2026-11-28
 
 “
 
-<table><tbody><tr><td colspan="6"> <p>CALENDÁRIO 2015</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p> </td> <td colspan="5"> <p>MÊS DE TRANSMISSÃO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>4 e 5</p> </td> <td> <p>4 e 5</p> </td> <td> <p>2</p> </td> <td> <p>5</p> </td> <td> <p>2 e 3</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriam combustível exclusivamente do substituto tributário</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="6">CALENDÁRIO 2015</td><td></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</td><td colspan="5">MÊS DE TRANSMISSÃO</td><td></td></tr>
+<tr><td></td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>4 e 5</td><td>4 e 5</td><td>2</td><td>5</td><td>2 e 3</td><td></td></tr>
+<tr><td>Distribuidores que adquiriam combustível exclusivamente do substituto tributário</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td></td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td></td></tr>
+</table>
 
-<table><tbody><tr><td colspan="8"> <p>CALENDÁRIO 2015</p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p> </td> <td colspan="7"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>JUL</p> </td> <td> <p>AGO</p> </td> <td> <p>SET</p> </td> <td> <p>OUT</p> </td> <td> <p>NOV</p> </td> <td> <p>DEZ</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>2 e 3</p> </td> <td> <p>4 e 5</p> </td> <td> <p>2 e 3</p> </td> <td> <p>2 e 5</p> </td> <td> <p>4 e 5</p> </td> <td> <p>2 e 3</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriam combustível exclusivamente do substituto tributário</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">CALENDÁRIO 2015</td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</td><td colspan="7">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>2 e 3</td><td>4 e 5</td><td>2 e 3</td><td>2 e 5</td><td>4 e 5</td><td>2 e 3</td><td></td></tr>
+<tr><td>Distribuidores que adquiriam combustível exclusivamente do substituto tributário</td><td>6</td><td>6</td><td>4</td><td>6</td><td>6</td><td>4</td><td></td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td></td></tr>
+</table>
 
 ”.
 

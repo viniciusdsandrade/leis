@@ -37,4 +37,9 @@ ARISTIDES VITORINO DE OLIVEIRA NETO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DO RECURSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>510000</p></td>      <td rowspan="1" colspan="1"><p>MATO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>10.033.583,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.033.583,77</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO DO GESTOR</td><td>DESCRIÇÃO DO GESTOR</td><td>GESTÃO DO RECURSO</td><td>VALOR</td></tr>
+<tr><td>510000</td><td>MATO GROSSO</td><td>ESTADUAL</td><td>10.033.583,77</td></tr>
+<tr><td colspan="3">TOTAL</td><td>10.033.583,77</td></tr>
+</table>

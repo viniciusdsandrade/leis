@@ -41,6 +41,832 @@ JOSÉ BARROSO TOSTES NETO
 
 ANEXO ÚNICO
 
-<table><tr><td rowspan="1" colspan="1"><p>1. Cadastro de Pessoas Físicas - CPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do CPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do CPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Nome</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. Situação (código e descrição)</p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Cadastro Nacional de Pessoas Jurídicas - CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Identificador matriz/filial</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Razão social/nome empresarial</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. Nome fantasia</p></td></tr><tr><td rowspan="1" colspan="1"><p>iv. Situação cadastral</p></td></tr><tr><td rowspan="1" colspan="1"><p>v. Data situação cadastral</p></td></tr><tr><td rowspan="1" colspan="1"><p>vi. Motivo situação cadastral</p></td></tr><tr><td rowspan="1" colspan="1"><p>vii. Nome da cidade no exterior</p></td></tr><tr><td rowspan="1" colspan="1"><p>viii. Código do país</p></td></tr><tr><td rowspan="1" colspan="1"><p>ix. Nome do país</p></td></tr><tr><td rowspan="1" colspan="1"><p>x. Código natureza jurídica</p></td></tr><tr><td rowspan="1" colspan="1"><p>xi. Data início atividade</p></td></tr><tr><td rowspan="1" colspan="1"><p>xii. CNAE-fiscal (código da atividade econômica principal do estabelecimento)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiii. Descrição do tipo de logradouro onde se encontra o estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiv. Nome do logradouro onde se encontra o estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xv. Número de localização do estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvi. Complemento para o endereço de localização do estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvii. Bairro de localização do estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xviii. CEP do logradouro</p></td></tr><tr><td rowspan="1" colspan="1"><p>xix. UF onde se encontra o estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xx. Código do município de jurisdição onde se encontra o estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxi. Município de jurisdição onde se encontra o estabelecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxii. DDD-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiii. Telefone-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiv. DDD-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxv. Telefone-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvi. DDD-fax</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvii. DDD-fax</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxviii. Número-fax</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxix. Correio eletrônico</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxx. Qualificação do responsável</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxi. Capital social da empresa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxii. Porte-empresa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiii. Opção pelo simples</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiv. Data opção pelo simples</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxv. Data exclusão do simples</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvi. Opção pelo MEI</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvii. Situação especial</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxviii. Data situação especial</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sócio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxix. Identificador de sócio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xl. Nome sócio (no caso PF) ou razão social (no caso PJ)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xli. CNPJ/CPF do sócio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlii. Código de qualificação do sócio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xliii. Data entrada sociedade</p></td></tr><tr><td rowspan="1" colspan="1"><p>xliv. Código do país do sócio estrangeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlv. Nome país do sócio estrangeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlvi. CPF do representante legal</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlvii. Nome do representante</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlviii. Código de qualificação do representante legal</p></td></tr><tr><td rowspan="1" colspan="1"><p>CNAES secundárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlix. CNAE-secundária</p></td></tr><tr><td rowspan="1" colspan="1"><p>3. Certidão Negativa de Débitos - CND</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. número do CPF, CNPJ ou ITR</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. certidão (negativa, positiva ou efeito de negativa, ou não é possível emitir)</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. data de validade</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. número de controle.</p></td></tr><tr><td rowspan="1" colspan="1"><p>4. Conhecimento de Embarque-Mercante - Consulta Data Última Atualização</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Conhecimento de Embarque-Mercante</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Conhecimento de Embarque-Mercante</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Data da Última Atualização no Conhecimento de Embarque-Mercante</p></td></tr><tr><td rowspan="1" colspan="1"><p>5. Manifesto - Consulta Data Última Atualização</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Data da Última Atualização no Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>6. Escala - Consulta Data Última Atualização</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Data da Última Atualização na Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>7. Consulta Dados Conhecimento de Transporte Marítimo (CE-Mercante)</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Conhecimento de Embarque-Mercante</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Número do CPF do usuário</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta (considerando os perfis de acesso do CPF do usuário)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dados Gerais do Conhecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Conhecimento de Transporte Marítimo (CE-Mercante)</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Número CE-Mercante Master</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. CNPJ Agência ou Empresa Navegação</p></td></tr><tr><td rowspan="1" colspan="1"><p>iv. CNPJ da Agência Desconsolidadora</p></td></tr><tr><td rowspan="1" colspan="1"><p>v. CNPJ da Empresa Desconsolidadora</p></td></tr><tr><td rowspan="1" colspan="1"><p>vi. Tipo de Conhecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>vii. Categoria da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>viii. Data de Emissão</p></td></tr><tr><td rowspan="1" colspan="1"><p>ix. Conhecimento de Embarque</p></td></tr><tr><td rowspan="1" colspan="1"><p>x. Cubagem (m³)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xi. Peso Bruto (Kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xii. Porto de Origem</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiii. Porto de Destino</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiv. Porto da Atracação Atual</p></td></tr><tr><td rowspan="1" colspan="1"><p>xv. Recinto de Armazenamento da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvi. Unidade Local Destino Final</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvii. Recinto de Armazenamento da Carga Final</p></td></tr><tr><td rowspan="1" colspan="1"><p>xviii. Data de Chegada no Destino Final</p></td></tr><tr><td rowspan="1" colspan="1"><p>xix. Identificação do Embarcador (Shipper/Exporter)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xx. Descrição da Mercadoria</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxi. Observações</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxii. Situação da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiii. Data da Situação da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiv. BL de Serviço</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxv. Número BL Serviço</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvi. País de Procedência da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvii. País de Destino Final da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxviii. UF Destino da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxix. Valor TUM Devida</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxx. Valor TUM Pago</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxi. Tipo Consignatário</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxii. CPF/CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiii. Passaporte do Consignatário</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiv. Nome do Consignatário Estrangeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxv. Dados Complementares</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvi. Notify Part CNPJ/CPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvii. Data de Emissão BL do 1o. Transporte</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxviii. Conhecimento de Embarque/BL do 1o. Transporte</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxix. Navio do 1o. Transporte</p></td></tr><tr><td rowspan="1" colspan="1"><p>Indicadores do Conhecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xl. Pendência de AFRMM</p></td></tr><tr><td rowspan="1" colspan="1"><p>xli. Revisão de AFRMM</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlii. Bloqueio/Desbloqueio Situação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xliii. Bloqueio Impede Vinculação Despacho</p></td></tr><tr><td rowspan="1" colspan="1"><p>xliv. Bloqueio Impede Entrega da Carga</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlv. Retificação Pendente de Análise</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlvi. Situação da Análise de Retificação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlvii. Pendência de Trânsito Marítimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlviii. Motivo da Pendência de Trânsito Marítimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlix. Endosso do Conhecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>l. Motivo do Endosso do Conhecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>li. Situação da Pendência do Frete</p></td></tr><tr><td rowspan="1" colspan="1"><p>lii. Inconsistência de Peso Master</p></td></tr><tr><td rowspan="1" colspan="1"><p>liii. Inconsistência de Frete Master</p></td></tr><tr><td rowspan="1" colspan="1"><p>liv. Inconsistência de Cubagem Master</p></td></tr><tr><td rowspan="1" colspan="1"><p>lv. Indicador de Oficio</p></td></tr><tr><td rowspan="1" colspan="1"><p>Frete</p></td></tr><tr><td rowspan="1" colspan="1"><p>lvi. Valor do Frete Total</p></td></tr><tr><td rowspan="1" colspan="1"><p>lvii. Valor do Frete Básico</p></td></tr><tr><td rowspan="1" colspan="1"><p>lviii. Moeda</p></td></tr><tr><td rowspan="1" colspan="1"><p>lix. Pagamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>lx. Modalidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>Componentes do Frete</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxi. Tipo do Componente</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxii. Valor</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxiii. Moeda</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxiv. Recolhimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>Transbordo/Baldeação no Exterior</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxv. Portos</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxvi. Navios</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dados do Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dados do Item Contêiner</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxvii. Número do Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxviii. Tipo do item Contêiner</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxix. Tipo Contêiner</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxx. Identificação</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxi. Tara</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxii. Peso Bruto</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxiii. Cubagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxiv. Código da Mercadoria Perigosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxv. Classe Mercadoria Perigosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxvi. Uso Parcial</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxvii. Lacres</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxviii. Situação Bloqueio/Desbloqueio Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxix. Indicador de utilização de embalagem de madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxx. Embalagens de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxi. Código do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxii. Descrição do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxiii. Código RA da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxiv. Data da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxv. Descrição da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxvi. Código</p></td></tr></table>
+1. Cadastro de Pessoas Físicas - CPF
 
-<table><tr><td rowspan="1" colspan="1"><p>Dados do Item Carga Solta</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxvii. Número do Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxviii. Tipo de Embalagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>lxxxix. Quantidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>xc. Cubagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>xci. Peso Bruto (Kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xcii. Marca</p></td></tr><tr><td rowspan="1" colspan="1"><p>xciii. Contramarca</p></td></tr><tr><td rowspan="1" colspan="1"><p>xciv. Código Indicador de Mercadoria Perigosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xcv. Classe de Mercadoria Perigosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xcvi. Situação Bloqueio/Desbloqueio Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>xcvii. Indicador de utilização de embalagem de madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>xcviii. Embalagens de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>xcix. Código do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>c. Descrição do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>ci. Código RA da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>cii. Data da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>ciii. Descrição da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td></tr><tr><td rowspan="1" colspan="1"><p>civ. Código</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dados do Item Granel</p></td></tr><tr><td rowspan="1" colspan="1"><p>cv. Número do Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>cvi. Tipo de Granel</p></td></tr><tr><td rowspan="1" colspan="1"><p>cvii. Cubagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>cviii. Peso Bruto (Kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>cix. Código Indicador de Mercadoria Perigosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>cx. Classe de Mercadoria Perigosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxi. Situação Bloqueio/Desbloqueio Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxii. Indicador de utilização de embalagem de madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxiii. Embalagens de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxiv. Código do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxv. Descrição do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxvi. Código</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dados do Item Veículo</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxvii. Número do Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxviii. Marca</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxix. Contramarca</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxx. Peso Bruto (Kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxi. Chassi</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxii. Situação Bloqueio/Desbloqueio Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxiii. Indicador de utilização de embalagem de madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxiv. Embalagens de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxv. Código do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxvi. Descrição do Tipo de Embalagem de Madeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxvii. Código RA da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxviii. Data da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxix. Descrição da operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxx. Código</p></td></tr><tr><td rowspan="1" colspan="1"><p>Histórico de Bloqueio / Desbloqueio do Item</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxi. Código Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxii. Data/Hora</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxiii. Descrição Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxiv. Justificativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxv. Motivo</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eventos do Conhecimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxvi. Modalidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxvii. Motivo</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxviii. Peso Líquido</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxxxix. Valor Frete</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxl. Valor AFRMM</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxli. Data Evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxlii. Valor Conta Fundo</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxliii. Valor Vinculado</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxliv. Valor Conta Espec</p></td></tr><tr><td rowspan="1" colspan="1"><p>AFRMM Devido</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxlv. Valor AFRMM</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxlvi. Total Devido</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxlvii. Valor Juros</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxlviii. Valor Multa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Manifesto Vinculado</p></td></tr><tr><td rowspan="1" colspan="1"><p>cxlix. Número do Manifesto Marítimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>cl. Porto de Carregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>cli. Terminal de Carregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>clii. Porto de Descarregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>cliii. Terminal de Descarregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>Histórico de Bloqueio / Desbloqueio CE</p></td></tr><tr><td rowspan="1" colspan="1"><p>cliv. Código Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>clv. Data/Hora</p></td></tr><tr><td rowspan="1" colspan="1"><p>clvi. Descrição Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>clvii. Justificativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>clviii. Motivo</p></td></tr><tr><td rowspan="1" colspan="1"><p>Histórico de Registro de Pendência de Frete</p></td></tr><tr><td rowspan="1" colspan="1"><p>clix. Pendência de Frete</p></td></tr><tr><td rowspan="1" colspan="1"><p>clx. Data</p></td></tr><tr><td rowspan="1" colspan="1"><p>clxi. Responsável</p></td></tr><tr><td rowspan="1" colspan="1"><p>Número/Tipo do Documento de Despacho</p></td></tr><tr><td rowspan="1" colspan="1"><p>clxii. Número</p></td></tr><tr><td rowspan="1" colspan="1"><p>clxiii. Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>8. Consulta Dados Manifesto Marítimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Número do CPF do usuário</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta (considerando os perfis de acesso do CPF do usuário)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Informações do Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número do Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Tipo de Tráfego</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. Data de Emissão</p></td></tr><tr><td rowspan="1" colspan="1"><p>iv. Empresa de Navegação</p></td></tr><tr><td rowspan="1" colspan="1"><p>v. CNPJ Agência de Navegação</p></td></tr><tr><td rowspan="1" colspan="1"><p>vi. Data de Encerramento do Manifesto</p></td></tr><tr><td rowspan="1" colspan="1"><p>vii. Data de Operação</p></td></tr><tr><td rowspan="1" colspan="1"><p>viii. Código da Embarcação</p></td></tr><tr><td rowspan="1" colspan="1"><p>ix. Número. Viagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>x. Porto de Carregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xi. Porto de Descarregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xii. Conhecimentos Informados</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiii. Conhecimentos Incluídos</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiv. Situação Bloqueio/Desbloqueio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xv. Terminal de Carregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvi. Terminal de Descarregamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvii. Identificação Contêiner Vazio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xviii. Embarcação Comboio</p></td></tr><tr><td rowspan="1" colspan="1"><p>Informações da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>xix. Número da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>xx. Data da Vinculação</p></td></tr><tr><td rowspan="1" colspan="1"><p>Conhecimento de Transporte Marítimo (CE-Mercante) vinculados</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxi. Número do Conhecimento de Transporte Marítimo (CE-Mercante)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Histórico de Bloqueio / Desbloqueio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxii. Código Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiii. Data/Hora</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiv. Descrição Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxv. Justificativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvi. Motivo</p></td></tr><tr><td rowspan="1" colspan="1"><p>9. Consulta Dados Manifesto Marítimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Número do CPF do usuário</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta (considerando os perfis de acesso do CPF do usuário)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Informações da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Número da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. Inclusão da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. Tipo Operação Prevista</p></td></tr><tr><td rowspan="1" colspan="1"><p>iv. CNPJ da Agência de Navegação</p></td></tr><tr><td rowspan="1" colspan="1"><p>v. Porto da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>vi. Embarcação</p></td></tr><tr><td rowspan="1" colspan="1"><p>vii. Número da Viagem do Armador</p></td></tr><tr><td rowspan="1" colspan="1"><p>viii. Bandeira da Embarcação</p></td></tr><tr><td rowspan="1" colspan="1"><p>ix. Responsável pela Embarcação</p></td></tr><tr><td rowspan="1" colspan="1"><p>x. Empresa de Navegação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xi. Nacionalidade do Transportador</p></td></tr><tr><td rowspan="1" colspan="1"><p>xii. Data Prevista da Atracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiii. Data da Atracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiv. Responsável Atracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xv. Termo de Responsabilidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvi. Efetiva Atracação/Terminal Atracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvii. Local da atracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xviii. Previsão de Solicitação do Passe de Saída</p></td></tr><tr><td rowspan="1" colspan="1"><p>xix. Data do Passe de Saída</p></td></tr><tr><td rowspan="1" colspan="1"><p>xx. Situação da Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxi. Data da Situação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxii. Situação Bloqueio/Desbloqueio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiii. Indicador de Escala Encerrada</p></td></tr><tr><td rowspan="1" colspan="1"><p>Empresas Parceiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiv. CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portos de Procedência</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxv. Código do Porto</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvi. Data de desatracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portos Subsequentes</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvii. Porto</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxviii. Data previsão de atracação</p></td></tr><tr><td rowspan="1" colspan="1"><p>Lista de Operadores Portuários indicados pela Agência/Empresa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxix. CNPJ Operador Portuário</p></td></tr><tr><td rowspan="1" colspan="1"><p>Lista de Operações Registradas</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxx. CNPJ Operador Portuário</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxi. Terminal</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxii. Situação da Embarcação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiii. Local</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiv. Responsável</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxv. Data / Hora</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvi. Responsável Final</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvii. Data / Hora Final</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxviii. Concluída?</p></td></tr><tr><td rowspan="1" colspan="1"><p>Manifestos Vinculados à Escala</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxix. Número do Manifesto Marítimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>Histórico de Bloqueio / Desbloqueio</p></td></tr><tr><td rowspan="1" colspan="1"><p>xl. Código Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xli. Data/Hora</p></td></tr><tr><td rowspan="1" colspan="1"><p>xlii. Descrição Tipo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xliii. Justificativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>xliv. Motivo</p></td></tr><tr><td rowspan="1" colspan="1"><p>10. Nota Fiscal Eletrônica - NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>a. Argumentos de consulta</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. Chave da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>b. Dados e informações de resposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>Informações da Nota Fiscal</p></td></tr><tr><td rowspan="1" colspan="1"><p>i. /TNFe - Tipo Nota Fiscal Eletrônica</p></td></tr><tr><td rowspan="1" colspan="1"><p>ii. /TNFe/infNFe - Informações da Nota Fiscal eletrônica</p></td></tr><tr><td rowspan="1" colspan="1"><p>iii. /TNFe/infNFe/ide - Identificação da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>iv. /TNFe/infNFe/emit - Identificação do emitente</p></td></tr><tr><td rowspan="1" colspan="1"><p>v. /TNFe/infNFe/avulsa - Emissão de avulsa informar os dados do Fisco emitente</p></td></tr><tr><td rowspan="1" colspan="1"><p>vi. /TNFe/infNFe/dest - Identificação do Destinatário</p></td></tr><tr><td rowspan="1" colspan="1"><p>vii. /TNFe/infNFe/retirada - Identificação do Local de Retirada,</p></td></tr><tr><td rowspan="1" colspan="1"><p>viii. /TNFe/infNFe/entrega - Identificação do Local de Entrega</p></td></tr><tr><td rowspan="1" colspan="1"><p>ix. /TNFe/infNFe/autXML - Pessoas autorizadas para o download do XML da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>x. /TNFe/infNFe/det - Dados dos detalhes da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>xi. /TNFe/infNFe/total - Dados dos totais da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>xii. /TNFe/infNFe/transp - Dados dos transportes da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiii. /TNFe/infNFe/cobr - Dados da cobrança da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>xiv. /TNFe/infNFe/pag - Dados de Pagamento.</p></td></tr><tr><td rowspan="1" colspan="1"><p>xv. /TNFe/infNFe/infAdic - Informações adicionais da NF-e</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvi. /TNFe/infNFe/exporta - Informações de exportação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xvii. /TNFe/infNFe/compra - Informações de compras</p></td></tr><tr><td rowspan="1" colspan="1"><p>xviii. /TNFe/infNFe/cana - Informações de registro aquisições de cana</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eventos da Nota Fiscal</p></td></tr><tr><td rowspan="1" colspan="1"><p>xix. /envEvento - Schema XML de validação do lote de envio do Evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xx. /envEvento/idLote</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxi. /envEvento/evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxii. /envEvento/evento/infEvento/cOrgao - Código do órgão de recepção do Evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiii. /envEvento/evento/infEvento/tpAmb - Identificação do Ambiente</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxiv. /envEvento/evento/infEvento/CNPJ - Número CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxv. /envEvento/evento/infEvento/CPF - Número CPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvi. /envEvento/evento/infEvento/chNFe - Chave de Acesso da NF-e vinculada ao evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxvii. /envEvento/evento/infEvento/dhEvento - Data e Hora do Evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxviii. /envEvento/evento/infEvento/tpEvento - Tipo do Evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxix. /envEvento/evento/infEvento/nSeqEvento - Sequencial do evento para o mesmo tipo de evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxx. /envEvento/evento/infEvento/verEvento - Versão do Tipo do Evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxi. /envEvento/evento/infEvento/detEvento - Detalhes do evento</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tipos de evento da nota fiscal</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxii. Evento de Cancelamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiii. Evento de Carta de Correção</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxiv. Eventos de Manifestação do Destinatário</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxv. Eventos da Suframa (Vistoria/Internalização)</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvi. EPEC</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxvii. Eventos de Pedido de Prorrogação de Prazo</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxviii. Eventos do Fisco em Resposta ao Pedido de Prorrogação</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxix. Evento de Averbação.</p></td></tr></table>
+a. Argumentos de consulta
+
+i. Número do CPF
+
+b. Dados e informações de resposta
+
+i. Número do CPF
+
+ii. Nome
+
+iii. Situação (código e descrição)
+
+2. Cadastro Nacional de Pessoas Jurídicas - CNPJ
+
+a. Argumentos de consulta
+
+i. Número do CNPJ
+
+b. Dados e informações de resposta
+
+CNPJ
+
+i. Identificador matriz/filial
+
+ii. Razão social/nome empresarial
+
+iii. Nome fantasia
+
+iv. Situação cadastral
+
+v. Data situação cadastral
+
+vi. Motivo situação cadastral
+
+vii. Nome da cidade no exterior
+
+viii. Código do país
+
+ix. Nome do país
+
+x. Código natureza jurídica
+
+xi. Data início atividade
+
+xii. CNAE-fiscal (código da atividade econômica principal do estabelecimento)
+
+xiii. Descrição do tipo de logradouro onde se encontra o estabelecimento
+
+xiv. Nome do logradouro onde se encontra o estabelecimento
+
+xv. Número de localização do estabelecimento
+
+xvi. Complemento para o endereço de localização do estabelecimento
+
+xvii. Bairro de localização do estabelecimento
+
+xviii. CEP do logradouro
+
+xix. UF onde se encontra o estabelecimento
+
+xx. Código do município de jurisdição onde se encontra o estabelecimento
+
+xxi. Município de jurisdição onde se encontra o estabelecimento
+
+xxii. DDD-1
+
+xxiii. Telefone-1
+
+xxiv. DDD-2
+
+xxv. Telefone-2
+
+xxvi. DDD-fax
+
+xxvii. DDD-fax
+
+xxviii. Número-fax
+
+xxix. Correio eletrônico
+
+xxx. Qualificação do responsável
+
+xxxi. Capital social da empresa
+
+xxxii. Porte-empresa
+
+xxxiii. Opção pelo simples
+
+xxxiv. Data opção pelo simples
+
+xxxv. Data exclusão do simples
+
+xxxvi. Opção pelo MEI
+
+xxxvii. Situação especial
+
+xxxviii. Data situação especial
+
+Sócio
+
+xxxix. Identificador de sócio
+
+xl. Nome sócio (no caso PF) ou razão social (no caso PJ)
+
+xli. CNPJ/CPF do sócio
+
+xlii. Código de qualificação do sócio
+
+xliii. Data entrada sociedade
+
+xliv. Código do país do sócio estrangeiro
+
+xlv. Nome país do sócio estrangeiro
+
+xlvi. CPF do representante legal
+
+xlvii. Nome do representante
+
+xlviii. Código de qualificação do representante legal
+
+CNAES secundárias
+
+xlix. CNAE-secundária
+
+3. Certidão Negativa de Débitos - CND
+
+a. Argumentos de consulta
+
+i. número do CPF, CNPJ ou ITR
+
+b. Dados e informações de resposta
+
+i. certidão (negativa, positiva ou efeito de negativa, ou não é possível emitir)
+
+ii. data de validade
+
+iii. número de controle.
+
+4. Conhecimento de Embarque-Mercante - Consulta Data Última Atualização
+
+a. Argumentos de consulta
+
+i. Número do Conhecimento de Embarque-Mercante
+
+b. Dados e informações de resposta
+
+i. Número do Conhecimento de Embarque-Mercante
+
+ii. Data da Última Atualização no Conhecimento de Embarque-Mercante
+
+5. Manifesto - Consulta Data Última Atualização
+
+a. Argumentos de consulta
+
+i. Número do Manifesto
+
+b. Dados e informações de resposta
+
+i. Número do Manifesto
+
+ii. Data da Última Atualização no Manifesto
+
+6. Escala - Consulta Data Última Atualização
+
+a. Argumentos de consulta
+
+i. Número da Escala
+
+b. Dados e informações de resposta
+
+i. Número da Escala
+
+ii. Data da Última Atualização na Escala
+
+7. Consulta Dados Conhecimento de Transporte Marítimo (CE-Mercante)
+
+a. Argumentos de consulta
+
+i. Número do Conhecimento de Embarque-Mercante
+
+ii. Número do CPF do usuário
+
+b. Dados e informações de resposta (considerando os perfis de acesso do CPF do usuário)
+
+Dados Gerais do Conhecimento
+
+i. Número do Conhecimento de Transporte Marítimo (CE-Mercante)
+
+ii. Número CE-Mercante Master
+
+iii. CNPJ Agência ou Empresa Navegação
+
+iv. CNPJ da Agência Desconsolidadora
+
+v. CNPJ da Empresa Desconsolidadora
+
+vi. Tipo de Conhecimento
+
+vii. Categoria da Carga
+
+viii. Data de Emissão
+
+ix. Conhecimento de Embarque
+
+x. Cubagem (m³)
+
+xi. Peso Bruto (Kg)
+
+xii. Porto de Origem
+
+xiii. Porto de Destino
+
+xiv. Porto da Atracação Atual
+
+xv. Recinto de Armazenamento da Carga
+
+xvi. Unidade Local Destino Final
+
+xvii. Recinto de Armazenamento da Carga Final
+
+xviii. Data de Chegada no Destino Final
+
+xix. Identificação do Embarcador (Shipper/Exporter)
+
+xx. Descrição da Mercadoria
+
+xxi. Observações
+
+xxii. Situação da Carga
+
+xxiii. Data da Situação da Carga
+
+xxiv. BL de Serviço
+
+xxv. Número BL Serviço
+
+xxvi. País de Procedência da Carga
+
+xxvii. País de Destino Final da Carga
+
+xxviii. UF Destino da Carga
+
+xxix. Valor TUM Devida
+
+xxx. Valor TUM Pago
+
+xxxi. Tipo Consignatário
+
+xxxii. CPF/CNPJ
+
+xxxiii. Passaporte do Consignatário
+
+xxxiv. Nome do Consignatário Estrangeiro
+
+xxxv. Dados Complementares
+
+xxxvi. Notify Part CNPJ/CPF
+
+xxxvii. Data de Emissão BL do 1o. Transporte
+
+xxxviii. Conhecimento de Embarque/BL do 1o. Transporte
+
+xxxix. Navio do 1o. Transporte
+
+Indicadores do Conhecimento
+
+xl. Pendência de AFRMM
+
+xli. Revisão de AFRMM
+
+xlii. Bloqueio/Desbloqueio Situação
+
+xliii. Bloqueio Impede Vinculação Despacho
+
+xliv. Bloqueio Impede Entrega da Carga
+
+xlv. Retificação Pendente de Análise
+
+xlvi. Situação da Análise de Retificação
+
+xlvii. Pendência de Trânsito Marítimo
+
+xlviii. Motivo da Pendência de Trânsito Marítimo
+
+xlix. Endosso do Conhecimento
+
+l. Motivo do Endosso do Conhecimento
+
+li. Situação da Pendência do Frete
+
+lii. Inconsistência de Peso Master
+
+liii. Inconsistência de Frete Master
+
+liv. Inconsistência de Cubagem Master
+
+lv. Indicador de Oficio
+
+Frete
+
+lvi. Valor do Frete Total
+
+lvii. Valor do Frete Básico
+
+lviii. Moeda
+
+lix. Pagamento
+
+lx. Modalidade
+
+Componentes do Frete
+
+lxi. Tipo do Componente
+
+lxii. Valor
+
+lxiii. Moeda
+
+lxiv. Recolhimento
+
+Transbordo/Baldeação no Exterior
+
+lxv. Portos
+
+lxvi. Navios
+
+Dados do Item
+
+Dados do Item Contêiner
+
+lxvii. Número do Item
+
+lxviii. Tipo do item Contêiner
+
+lxix. Tipo Contêiner
+
+lxx. Identificação
+
+lxxi. Tara
+
+lxxii. Peso Bruto
+
+lxxiii. Cubagem
+
+lxxiv. Código da Mercadoria Perigosa
+
+lxxv. Classe Mercadoria Perigosa
+
+lxxvi. Uso Parcial
+
+lxxvii. Lacres
+
+lxxviii. Situação Bloqueio/Desbloqueio Item
+
+lxxix. Indicador de utilização de embalagem de madeira
+
+lxxx. Embalagens de Madeira
+
+lxxxi. Código do Tipo de Embalagem de Madeira
+
+lxxxii. Descrição do Tipo de Embalagem de Madeira
+
+lxxxiii. Código RA da operação
+
+lxxxiv. Data da operação
+
+lxxxv. Descrição da operação
+
+NCM
+
+lxxxvi. Código
+
+Dados do Item Carga Solta
+
+lxxxvii. Número do Item
+
+lxxxviii. Tipo de Embalagem
+
+lxxxix. Quantidade
+
+xc. Cubagem
+
+xci. Peso Bruto (Kg)
+
+xcii. Marca
+
+xciii. Contramarca
+
+xciv. Código Indicador de Mercadoria Perigosa
+
+xcv. Classe de Mercadoria Perigosa
+
+xcvi. Situação Bloqueio/Desbloqueio Item
+
+xcvii. Indicador de utilização de embalagem de madeira
+
+xcviii. Embalagens de Madeira
+
+xcix. Código do Tipo de Embalagem de Madeira
+
+c. Descrição do Tipo de Embalagem de Madeira
+
+ci. Código RA da operação
+
+cii. Data da operação
+
+ciii. Descrição da operação
+
+NCM
+
+civ. Código
+
+Dados do Item Granel
+
+cv. Número do Item
+
+cvi. Tipo de Granel
+
+cvii. Cubagem
+
+cviii. Peso Bruto (Kg)
+
+cix. Código Indicador de Mercadoria Perigosa
+
+cx. Classe de Mercadoria Perigosa
+
+cxi. Situação Bloqueio/Desbloqueio Item
+
+cxii. Indicador de utilização de embalagem de madeira
+
+cxiii. Embalagens de Madeira
+
+cxiv. Código do Tipo de Embalagem de Madeira
+
+cxv. Descrição do Tipo de Embalagem de Madeira
+
+NCM
+
+cxvi. Código
+
+Dados do Item Veículo
+
+cxvii. Número do Item
+
+cxviii. Marca
+
+cxix. Contramarca
+
+cxx. Peso Bruto (Kg)
+
+cxxi. Chassi
+
+cxxii. Situação Bloqueio/Desbloqueio Item
+
+cxxiii. Indicador de utilização de embalagem de madeira
+
+cxxiv. Embalagens de Madeira
+
+cxxv. Código do Tipo de Embalagem de Madeira
+
+cxxvi. Descrição do Tipo de Embalagem de Madeira
+
+cxxvii. Código RA da operação
+
+cxxviii. Data da operação
+
+cxxix. Descrição da operação
+
+NCM
+
+cxxx. Código
+
+Histórico de Bloqueio / Desbloqueio do Item
+
+cxxxi. Código Tipo
+
+cxxxii. Data/Hora
+
+cxxxiii. Descrição Tipo
+
+cxxxiv. Justificativa
+
+cxxxv. Motivo
+
+Eventos do Conhecimento
+
+cxxxvi. Modalidade
+
+cxxxvii. Motivo
+
+cxxxviii. Peso Líquido
+
+cxxxix. Valor Frete
+
+cxl. Valor AFRMM
+
+cxli. Data Evento
+
+cxlii. Valor Conta Fundo
+
+cxliii. Valor Vinculado
+
+cxliv. Valor Conta Espec
+
+AFRMM Devido
+
+cxlv. Valor AFRMM
+
+cxlvi. Total Devido
+
+cxlvii. Valor Juros
+
+cxlviii. Valor Multa
+
+Manifesto Vinculado
+
+cxlix. Número do Manifesto Marítimo
+
+cl. Porto de Carregamento
+
+cli. Terminal de Carregamento
+
+clii. Porto de Descarregamento
+
+cliii. Terminal de Descarregamento
+
+Histórico de Bloqueio / Desbloqueio CE
+
+cliv. Código Tipo
+
+clv. Data/Hora
+
+clvi. Descrição Tipo
+
+clvii. Justificativa
+
+clviii. Motivo
+
+Histórico de Registro de Pendência de Frete
+
+clix. Pendência de Frete
+
+clx. Data
+
+clxi. Responsável
+
+Número/Tipo do Documento de Despacho
+
+clxii. Número
+
+clxiii. Tipo
+
+8. Consulta Dados Manifesto Marítimo
+
+a. Argumentos de consulta
+
+i. Número do Manifesto
+
+ii. Número do CPF do usuário
+
+b. Dados e informações de resposta (considerando os perfis de acesso do CPF do usuário)
+
+Informações do Manifesto
+
+i. Número do Manifesto
+
+ii. Tipo de Tráfego
+
+iii. Data de Emissão
+
+iv. Empresa de Navegação
+
+v. CNPJ Agência de Navegação
+
+vi. Data de Encerramento do Manifesto
+
+vii. Data de Operação
+
+viii. Código da Embarcação
+
+ix. Número. Viagem
+
+x. Porto de Carregamento
+
+xi. Porto de Descarregamento
+
+xii. Conhecimentos Informados
+
+xiii. Conhecimentos Incluídos
+
+xiv. Situação Bloqueio/Desbloqueio
+
+xv. Terminal de Carregamento
+
+xvi. Terminal de Descarregamento
+
+xvii. Identificação Contêiner Vazio
+
+xviii. Embarcação Comboio
+
+Informações da Escala
+
+xix. Número da Escala
+
+xx. Data da Vinculação
+
+Conhecimento de Transporte Marítimo (CE-Mercante) vinculados
+
+xxi. Número do Conhecimento de Transporte Marítimo (CE-Mercante)
+
+Histórico de Bloqueio / Desbloqueio
+
+xxii. Código Tipo
+
+xxiii. Data/Hora
+
+xxiv. Descrição Tipo
+
+xxv. Justificativa
+
+xxvi. Motivo
+
+9. Consulta Dados Manifesto Marítimo
+
+a. Argumentos de consulta
+
+i. Número da Escala
+
+ii. Número do CPF do usuário
+
+b. Dados e informações de resposta (considerando os perfis de acesso do CPF do usuário)
+
+Informações da Escala
+
+i. Número da Escala
+
+ii. Inclusão da Escala
+
+iii. Tipo Operação Prevista
+
+iv. CNPJ da Agência de Navegação
+
+v. Porto da Escala
+
+vi. Embarcação
+
+vii. Número da Viagem do Armador
+
+viii. Bandeira da Embarcação
+
+ix. Responsável pela Embarcação
+
+x. Empresa de Navegação
+
+xi. Nacionalidade do Transportador
+
+xii. Data Prevista da Atracação
+
+xiii. Data da Atracação
+
+xiv. Responsável Atracação
+
+xv. Termo de Responsabilidade
+
+xvi. Efetiva Atracação/Terminal Atracação
+
+xvii. Local da atracação
+
+xviii. Previsão de Solicitação do Passe de Saída
+
+xix. Data do Passe de Saída
+
+xx. Situação da Escala
+
+xxi. Data da Situação
+
+xxii. Situação Bloqueio/Desbloqueio
+
+xxiii. Indicador de Escala Encerrada
+
+Empresas Parceiras
+
+xxiv. CNPJ
+
+Portos de Procedência
+
+xxv. Código do Porto
+
+xxvi. Data de desatracação
+
+Portos Subsequentes
+
+xxvii. Porto
+
+xxviii. Data previsão de atracação
+
+Lista de Operadores Portuários indicados pela Agência/Empresa
+
+xxix. CNPJ Operador Portuário
+
+Lista de Operações Registradas
+
+xxx. CNPJ Operador Portuário
+
+xxxi. Terminal
+
+xxxii. Situação da Embarcação
+
+xxxiii. Local
+
+xxxiv. Responsável
+
+xxxv. Data / Hora
+
+xxxvi. Responsável Final
+
+xxxvii. Data / Hora Final
+
+xxxviii. Concluída?
+
+Manifestos Vinculados à Escala
+
+xxxix. Número do Manifesto Marítimo
+
+Histórico de Bloqueio / Desbloqueio
+
+xl. Código Tipo
+
+xli. Data/Hora
+
+xlii. Descrição Tipo
+
+xliii. Justificativa
+
+xliv. Motivo
+
+10. Nota Fiscal Eletrônica - NF-e
+
+a. Argumentos de consulta
+
+i. Chave da NF-e
+
+b. Dados e informações de resposta
+
+Informações da Nota Fiscal
+
+i. /TNFe - Tipo Nota Fiscal Eletrônica
+
+ii. /TNFe/infNFe - Informações da Nota Fiscal eletrônica
+
+iii. /TNFe/infNFe/ide - Identificação da NF-e
+
+iv. /TNFe/infNFe/emit - Identificação do emitente
+
+v. /TNFe/infNFe/avulsa - Emissão de avulsa informar os dados do Fisco emitente
+
+vi. /TNFe/infNFe/dest - Identificação do Destinatário
+
+vii. /TNFe/infNFe/retirada - Identificação do Local de Retirada,
+
+viii. /TNFe/infNFe/entrega - Identificação do Local de Entrega
+
+ix. /TNFe/infNFe/autXML - Pessoas autorizadas para o download do XML da NF-e
+
+x. /TNFe/infNFe/det - Dados dos detalhes da NF-e
+
+xi. /TNFe/infNFe/total - Dados dos totais da NF-e
+
+xii. /TNFe/infNFe/transp - Dados dos transportes da NF-e
+
+xiii. /TNFe/infNFe/cobr - Dados da cobrança da NF-e
+
+xiv. /TNFe/infNFe/pag - Dados de Pagamento.
+
+xv. /TNFe/infNFe/infAdic - Informações adicionais da NF-e
+
+xvi. /TNFe/infNFe/exporta - Informações de exportação
+
+xvii. /TNFe/infNFe/compra - Informações de compras
+
+xviii. /TNFe/infNFe/cana - Informações de registro aquisições de cana
+
+Eventos da Nota Fiscal
+
+xix. /envEvento - Schema XML de validação do lote de envio do Evento
+
+xx. /envEvento/idLote
+
+xxi. /envEvento/evento
+
+xxii. /envEvento/evento/infEvento/cOrgao - Código do órgão de recepção do Evento
+
+xxiii. /envEvento/evento/infEvento/tpAmb - Identificação do Ambiente
+
+xxiv. /envEvento/evento/infEvento/CNPJ - Número CNPJ
+
+xxv. /envEvento/evento/infEvento/CPF - Número CPF
+
+xxvi. /envEvento/evento/infEvento/chNFe - Chave de Acesso da NF-e vinculada ao evento
+
+xxvii. /envEvento/evento/infEvento/dhEvento - Data e Hora do Evento
+
+xxviii. /envEvento/evento/infEvento/tpEvento - Tipo do Evento
+
+xxix. /envEvento/evento/infEvento/nSeqEvento - Sequencial do evento para o mesmo tipo de evento
+
+xxx. /envEvento/evento/infEvento/verEvento - Versão do Tipo do Evento
+
+xxxi. /envEvento/evento/infEvento/detEvento - Detalhes do evento
+
+Tipos de evento da nota fiscal
+
+xxxii. Evento de Cancelamento
+
+xxxiii. Evento de Carta de Correção
+
+xxxiv. Eventos de Manifestação do Destinatário
+
+xxxv. Eventos da Suframa (Vistoria/Internalização)
+
+xxxvi. EPEC
+
+xxxvii. Eventos de Pedido de Prorrogação de Prazo
+
+xxxviii. Eventos do Fisco em Resposta ao Pedido de Prorrogação
+
+xxxix. Evento de Averbação.

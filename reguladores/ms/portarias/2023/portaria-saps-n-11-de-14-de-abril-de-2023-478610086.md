@@ -31,4 +31,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.014116/2019-75</p></td>      <td rowspan="1" colspan="1"><p>XXX.661.161.XX</p></td>      <td rowspan="1" colspan="1"><p>LUCAS MATEUS MOURA SOUSA</p></td>      <td rowspan="1" colspan="1"><p>2301533</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>DSEI CEARÁ</p></td>      <td rowspan="1" colspan="1"><p>02/03/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.014116/2019-75 | XXX.661.161.XX | LUCAS MATEUS MOURA SOUSA | 2301533 | CE | DSEI CEARÁ | 02/03/2023 |

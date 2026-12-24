@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59739/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59739/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59739"
-sha256_texto: "1b44df2abfabffb6ed9c39a504dd104a6d5d11c1a8034443ef7aa47a34994353"
+sha256_texto: "ecdc219c6c1e992bc8ba34b2ae22883467a2a4a2cd856d9b9bd27b73ea0fbd60"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 9, de 23 de dezembro de 2014
@@ -43,8 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>010.892.838-14</p>  			</td>  			<td>  				<p>MIGUEL  				ARCANJO SANDERS</p>  			</td>  		</tr>  	</table>
+| 010.892.838-14 | MIGUEL ARCANJO SANDERS |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>81.444.267/0001-70</p>  			</td>  			<td>  				<p>CONSTRUTORA  				METROPOLITANA LTDA - ME</p>  			</td>  		</tr>  	</table>
+| 81.444.267/0001-70 | CONSTRUTORA METROPOLITANA LTDA - ME |
+| --- | --- |

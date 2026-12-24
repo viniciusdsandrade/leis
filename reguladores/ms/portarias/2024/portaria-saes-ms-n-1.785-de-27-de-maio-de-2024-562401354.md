@@ -37,7 +37,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 RS 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Gonçalves da Cunha, oftalmologista, CRM 40250 - RS;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 20 RS 04
+
+I - responsável técnico: Lucas Gonçalves da Cunha, oftalmologista, CRM 40250 - RS;
 
 **Parágrafo único.** Bruno Botton, oftalmologista, CRM 34369 - RS, será excluído da referida equipe de transplante.
 

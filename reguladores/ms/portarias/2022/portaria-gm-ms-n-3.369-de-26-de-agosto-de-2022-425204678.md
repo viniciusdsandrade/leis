@@ -41,4 +41,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250400</p></td>      <td rowspan="1" colspan="1"><p>CAMPINA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>556.002,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>1.545.502,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.101.505,64</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICIPIO</td><td>GESTÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>PB</td><td>250400</td><td>CAMPINA GRANDE</td><td>M</td><td>556.002,93</td></tr>
+<tr><td>PB</td><td>250750</td><td>JOÃO PESSOA</td><td>M</td><td>1.545.502,71</td></tr>
+<tr><td colspan="4">TOTAL</td><td>2.101.505,64</td></tr>
+</table>

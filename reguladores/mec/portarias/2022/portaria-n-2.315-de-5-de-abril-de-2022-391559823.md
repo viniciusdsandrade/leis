@@ -23,7 +23,13 @@ A Reitora da Universidade Federal de Minas Gerais, no uso de suas atribuições 
 
 **Art. 1º** Alterar a PORTARIA Nº 2.039, de 16/03/2021, publicada no DOU de 18/03/2021, suspendendo a contagem dos prazos de validade, dos seguintes concursos públicos para os cargos de Técnico-Administrativo em Educação, conforme as datas a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EDITAL</p></td>      <td rowspan="1" colspan="1"><p>ULTIMO PRAZO DE VALIDADE</p></td>      <td rowspan="1" colspan="1"><p>NOVO PRAZO DE VALIDADE</p></td>      <td rowspan="1" colspan="1"><p>OBSERVAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358/2016</p></td>      <td rowspan="1" colspan="1"><p>11/08/2021</p></td>      <td rowspan="1" colspan="1"><p>11/08/2022</p></td>      <td rowspan="1" colspan="1"><p>Referente ao cargo Assistente em Administração. Não poderá ser prorrogado após o fim da nova validade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358/2016</p></td>      <td rowspan="1" colspan="1"><p>14/08/2021</p></td>      <td rowspan="1" colspan="1"><p>14/08/2022</p></td>      <td rowspan="1" colspan="1"><p>Referente aos demais cargos deste certame. Não poderá ser prorrogado após o fim da nova validade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>683/2017</p></td>      <td rowspan="1" colspan="1"><p>07/02/2023</p></td>      <td rowspan="1" colspan="1"><p>07/02/2024</p></td>      <td rowspan="1" colspan="1"><p>Não poderá ser prorrogado após o fim da nova validade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>645/2018</p></td>      <td rowspan="1" colspan="1"><p>08/01/2022</p></td>      <td rowspan="1" colspan="1"><p>08/01/2023</p></td>      <td rowspan="1" colspan="1"><p>Poderá ser prorrogado após o fim da nova validade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358/2019</p></td>      <td rowspan="1" colspan="1"><p>04/06/2022</p></td>      <td rowspan="1" colspan="1"><p>04/06/2023</p></td>      <td rowspan="1" colspan="1"><p>Poderá ser prorrogado após o fim da nova validade.</p></td>     </tr>    </tbody>   </table>
+| EDITAL | ULTIMO PRAZO DE VALIDADE | NOVO PRAZO DE VALIDADE | OBSERVAÇÃO |
+| --- | --- | --- | --- |
+| 358/2016 | 11/08/2021 | 11/08/2022 | Referente ao cargo Assistente em Administração. Não poderá ser prorrogado após o fim da nova validade. |
+| 358/2016 | 14/08/2021 | 14/08/2022 | Referente aos demais cargos deste certame. Não poderá ser prorrogado após o fim da nova validade. |
+| 683/2017 | 07/02/2023 | 07/02/2024 | Não poderá ser prorrogado após o fim da nova validade. |
+| 645/2018 | 08/01/2022 | 08/01/2023 | Poderá ser prorrogado após o fim da nova validade |
+| 358/2019 | 04/06/2022 | 04/06/2023 | Poderá ser prorrogado após o fim da nova validade. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

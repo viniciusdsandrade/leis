@@ -23,7 +23,14 @@ HABILITAR, no Programa Nacional de Sanidade dos Equídeos - PNSE os Médicos Vet
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULO RENATO PACHECO JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>9627</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DARLAN BATISTA DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>18104</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WILLIAN PERIN</p></td>      <td rowspan="1" colspan="1"><p>19604</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELA TASCA</p></td>      <td rowspan="1" colspan="1"><p>19824</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JORGE MIGUEL MARTINS ANTUNES</p></td>      <td rowspan="1" colspan="1"><p>16576</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KATIANE KUZE THEISEN</p></td>      <td rowspan="1" colspan="1"><p>18028</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| PAULO RENATO PACHECO JUNIOR | 9627 | RS |
+| DARLAN BATISTA DO NASCIMENTO | 18104 | RS |
+| WILLIAN PERIN | 19604 | RS |
+| RAFAELA TASCA | 19824 | RS |
+| JORGE MIGUEL MARTINS ANTUNES | 16576 | RS |
+| KATIANE KUZE THEISEN | 18028 | RS |
 
 Esta Portaria entra em vigor na data de sua publicação.
 

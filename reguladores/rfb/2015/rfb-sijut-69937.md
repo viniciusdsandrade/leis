@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69937/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69937/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69937"
-sha256_texto: "14ce4af0c118fdebbee4ad9ee2fa0f235f62aba287034041ec2a89074d99056e"
+sha256_texto: "80f60b8db2bdcce3d44667576f3ab238ca8e14a897fbd2de10a23f693d1fd7ab"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 30, de 30 de novembro de 2015
@@ -27,7 +27,10 @@ O Delegado da Receita Federal do Brasil em Goiânia – GO, exercendo a atribui�
 
 a
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Estabelecimento:</p>  			</td>  			<td>  				<p>GRÁFICA  				E EDITORA RENASCER LTDA ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº:</p>  			</td>  			<td>  				<p>00.823.003/0001-25</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Endereço:</p>  			</td>  			<td>  				<p>Av.  				C1, Nº 87, Jardim América, Goiânia/GO, CEP  				74265-010</p>  			</td>  		</tr>  	</table>
+| Estabelecimento: | GRÁFICA E EDITORA RENASCER LTDA ME |
+| --- | --- |
+| CNPJ nº: | 00.823.003/0001-25 |
+| Endereço: | Av. C1, Nº 87, Jardim América, Goiânia/GO, CEP 74265-010 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF – Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

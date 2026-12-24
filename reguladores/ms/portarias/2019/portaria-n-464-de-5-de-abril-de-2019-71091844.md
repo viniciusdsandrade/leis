@@ -33,13 +33,25 @@ NÍVEL C: 24.28
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Nossa Senhora das Neves</p></td></tr><tr><td><p>II - CNPJ: 01.817.749/0001-99</p></td></tr><tr><td><p>III - CNES: 7870930</p></td></tr><tr><td><p>IV - endereço: Rua Etelvina Macedo de Mendonça, n° 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.</p></td></tr></table>
+I - denominação: Hospital Nossa Senhora das Neves
+
+II - CNPJ: 01.817.749/0001-99
+
+III - CNES: 7870930
+
+IV - endereço: Rua Etelvina Macedo de Mendonça, n° 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.
 
 NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Bruno Born</p></td></tr><tr><td><p>II - CNPJ: 91.162.511/0001-65</p></td></tr><tr><td><p>III - CNES: 2252287</p></td></tr><tr><td><p>IV - endereço: Avenida Benjamin Constant, n° 881, Bairro: Centro, Lajeado/RS, CEP: 95.900-010.</p></td></tr></table>
+I - denominação: Hospital Bruno Born
+
+II - CNPJ: 91.162.511/0001-65
+
+III - CNES: 2252287
+
+IV - endereço: Avenida Benjamin Constant, n° 881, Bairro: Centro, Lajeado/RS, CEP: 95.900-010.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

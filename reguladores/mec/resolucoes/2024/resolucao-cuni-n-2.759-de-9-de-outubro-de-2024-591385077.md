@@ -23,11 +23,49 @@ Artigo único. Ratificar a Resolução ad referendum Cuni nº 5/2024, que retifi
 
 ONDE SE LÊ:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Cargo: 202 - Arquivista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CAMPUS: OURO PRETO / MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100095</p></td>      <td rowspan="1" colspan="1"><p>WELLINGTON DE OLIVEIRA VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="2"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102779</p></td>      <td rowspan="1" colspan="1"><p>DIEGO JOSE SALES DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="2"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103636</p></td>      <td rowspan="1" colspan="1"><p>FLAVIANO PEREIRA FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="2"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102462</p></td>      <td rowspan="1" colspan="1"><p>MARCOS VOLPIN JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="2"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101059</p></td>      <td rowspan="1" colspan="1"><p>TATIANA COSTA ROSA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="2"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101419</p></td>      <td rowspan="1" colspan="1"><p>DANIEL DA SILVA VARGAS</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="2"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101234</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELA DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="2"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101224</p></td>      <td rowspan="1" colspan="1"><p>RAUL BRUNO DUTRA</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="2"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Cargo: 202 - Arquivista</td></tr>
+<tr><td colspan="5">CAMPUS: OURO PRETO / MARIANA</td></tr>
+<tr><td colspan="5">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td colspan="2">CLASSIFICAÇÃO</td></tr>
+<tr><td>100095</td><td>WELLINGTON DE OLIVEIRA VIEIRA</td><td>86,00</td><td colspan="2">1º</td></tr>
+<tr><td>102779</td><td>DIEGO JOSE SALES DE ARAUJO</td><td>84,00</td><td colspan="2">2º</td></tr>
+<tr><td>103636</td><td>FLAVIANO PEREIRA FERNANDES</td><td>83,00</td><td colspan="2">3º</td></tr>
+<tr><td>102462</td><td>MARCOS VOLPIN JUNIOR</td><td>82,00</td><td colspan="2">4º</td></tr>
+<tr><td>101059</td><td>TATIANA COSTA ROSA</td><td>82,00</td><td colspan="2">5º</td></tr>
+<tr><td>101419</td><td>DANIEL DA SILVA VARGAS</td><td>80,00</td><td colspan="2">6º</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td>101234</td><td>GRAZIELA DA COSTA</td><td>74,00</td><td colspan="2">1º</td></tr>
+<tr><td>101224</td><td>RAUL BRUNO DUTRA</td><td>62,00</td><td colspan="2">2º</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="5">Não houve candidatos aprovados.</td></tr>
+</table>
 
 LEIA-SE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Cargo: 202 - Arquivista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CAMPUS: OURO PRETO / MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102779</p></td>      <td rowspan="1" colspan="1"><p>DIEGO JOSE SALES DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="2"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103636</p></td>      <td rowspan="1" colspan="1"><p>FLAVIANO PEREIRA FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="2"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100095</p></td>      <td rowspan="1" colspan="1"><p>WELLINGTON DE OLIVEIRA VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="2"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102462</p></td>      <td rowspan="1" colspan="1"><p>MARCOS VOLPIN JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="2"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101059</p></td>      <td rowspan="1" colspan="1"><p>TATIANA COSTA ROSA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="2"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101419</p></td>      <td rowspan="1" colspan="1"><p>DANIEL DA SILVA VARGAS</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="2"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101234</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELA DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="2"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101224</p></td>      <td rowspan="1" colspan="1"><p>RAUL BRUNO DUTRA</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="2"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Cargo: 202 - Arquivista</td></tr>
+<tr><td colspan="5">CAMPUS: OURO PRETO / MARIANA</td></tr>
+<tr><td colspan="5">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td colspan="2">CLASSIFICAÇÃO</td></tr>
+<tr><td>102779</td><td>DIEGO JOSE SALES DE ARAUJO</td><td>84,00</td><td colspan="2">1º</td></tr>
+<tr><td>103636</td><td>FLAVIANO PEREIRA FERNANDES</td><td>83,00</td><td colspan="2">2º</td></tr>
+<tr><td>100095</td><td>WELLINGTON DE OLIVEIRA VIEIRA</td><td>83,00</td><td colspan="2">3º</td></tr>
+<tr><td>102462</td><td>MARCOS VOLPIN JUNIOR</td><td>82,00</td><td colspan="2">4º</td></tr>
+<tr><td>101059</td><td>TATIANA COSTA ROSA</td><td>82,00</td><td colspan="2">5º</td></tr>
+<tr><td>101419</td><td>DANIEL DA SILVA VARGAS</td><td>80,00</td><td colspan="2">6º</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td>101234</td><td>GRAZIELA DA COSTA</td><td>74,00</td><td colspan="2">1º</td></tr>
+<tr><td>101224</td><td>RAUL BRUNO DUTRA</td><td>62,00</td><td colspan="2">2º</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="5">Não houve candidatos aprovados.</td></tr>
+</table>
 
 Cláudia Aparecida Marliére de Lima
 

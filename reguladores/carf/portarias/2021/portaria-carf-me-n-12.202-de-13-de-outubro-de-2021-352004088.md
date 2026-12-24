@@ -33,6 +33,37 @@ ANEXO ÚNICO
 
 Matérias cuja competência é estendida à Segunda e Terceira Turmas da Câmara Superior de Recursos Fiscais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Competência das 1ª e 2ª Turmas da Câmara Superior de Recursos Fiscais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matéria</p></td>      <td rowspan="1" colspan="1"><p>Tema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apuração incorreta</p></td>      <td rowspan="1" colspan="1"><p>Regime de tributação da PJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Tempestividade do Recurso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Contribuições para entidades de previdência privada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Custos ou despesas não comprovadas - glosa de despesas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Juros sobre capital próprio: períodos anteriores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Participações aos empregados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suspensão da isenção/Imunidade</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Apresentação extemporânea de documentos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Competência das 1ª e 2ª Turmas da Câmara Superior de Recursos Fiscais</td></tr>
+<tr><td>Matéria</td><td>Tema</td></tr>
+<tr><td>Apuração incorreta</td><td>Regime de tributação da PJ</td></tr>
+<tr><td>Conhecimento</td><td>Tempestividade do Recurso</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Contribuições para entidades de previdência privada</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Custos ou despesas não comprovadas - glosa de despesas</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Juros sobre capital próprio: períodos anteriores</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Participações aos empregados</td></tr>
+<tr><td>Suspensão da isenção/Imunidade</td><td>-</td></tr>
+<tr><td>Prova</td><td>Apresentação extemporânea de documentos</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Competência das 1ª e 3ª Turmas da Câmara Superior de Recursos Fiscais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matéria</p></td>      <td rowspan="1" colspan="1"><p>Tema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apuração incorreta</p></td>      <td rowspan="1" colspan="1"><p>Pedido de inclusão em parcelamentos especiais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apuração reflexa</p></td>      <td rowspan="1" colspan="1"><p>Incidência não cumulativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apuração reflexa</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benefícios fiscais</p></td>      <td rowspan="1" colspan="1"><p>Isenção - inobservância dos requisitos legais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Preclusão de Matéria Não Impugnada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Descontos e tributos incidentes sobre vendas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Glosa de custos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos não necessários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos, despesas operacionais e encargos</p></td>      <td rowspan="1" colspan="1"><p>Utilização de documentação inidônea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Operações societárias</p></td>      <td rowspan="1" colspan="1"><p>Segregação de atividade simulada no grupo econômico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras receitas</p></td>      <td rowspan="1" colspan="1"><p>Redução de multa, juros e encargos por adesão a parcelamento especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras receitas/despesas</p></td>      <td rowspan="1" colspan="1"><p>Subvenção para investimentos x subvenção para custeio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Per/Dcomp</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Apresentação extemporânea de documentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Competência das 1ª e 3ª Turmas da Câmara Superior de Recursos Fiscais</td></tr>
+<tr><td>Matéria</td><td>Tema</td></tr>
+<tr><td>Apuração incorreta</td><td>Pedido de inclusão em parcelamentos especiais</td></tr>
+<tr><td>Apuração reflexa</td><td>Incidência não cumulativa</td></tr>
+<tr><td>Apuração reflexa</td><td>Outros</td></tr>
+<tr><td>Benefícios fiscais</td><td>Isenção - inobservância dos requisitos legais</td></tr>
+<tr><td>Conhecimento</td><td>Preclusão de Matéria Não Impugnada</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Descontos e tributos incidentes sobre vendas</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Glosa de custos</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Custos, despesas operacionais e encargos não necessários</td></tr>
+<tr><td>Custos, despesas operacionais e encargos</td><td>Utilização de documentação inidônea</td></tr>
+<tr><td>Operações societárias</td><td>Segregação de atividade simulada no grupo econômico</td></tr>
+<tr><td>Outras receitas</td><td>Redução de multa, juros e encargos por adesão a parcelamento especial</td></tr>
+<tr><td>Outras receitas/despesas</td><td>Subvenção para investimentos x subvenção para custeio</td></tr>
+<tr><td>Per/Dcomp</td><td>-</td></tr>
+<tr><td>Prova</td><td>Apresentação extemporânea de documentos</td></tr>
+<tr><td>Prova</td><td>Outros</td></tr>
+</table>

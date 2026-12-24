@@ -29,7 +29,9 @@ Considerando a avaliação do Departamento de Atenção Especializada e Temátic
 
 **Art. 1º** Ficam incluídos os códigos da CID em procedimento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>INCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0303080043 - TRATAMENTO DE AFECCOES BOLHOSAS</p></td>      <td rowspan="1" colspan="1"><p>CID: Q81.0, Q81.1, Q81.2, Q81.8 e Q81.9</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | INCLUSÃO |
+| --- | --- |
+| 0303080043 - TRATAMENTO DE AFECCOES BOLHOSAS | CID: Q81.0, Q81.1, Q81.2, Q81.8 e Q81.9 |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão dos Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria Especializada à Saúde (CGSI/DRAC/SAES) a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde - (RTS), no que determina esta Portaria.
 

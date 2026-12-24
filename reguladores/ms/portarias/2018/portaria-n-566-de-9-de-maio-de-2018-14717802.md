@@ -29,7 +29,14 @@ Considerando a avaliação técnica da Coordenação Geral de Laboratórios de S
 
 **Art. 1º** Ficam excluídos do grupo 02 - Procedimentos com finalidade diagnóstica, subgrupo 13 - Diagnóstico em vigilância epidemiológica e ambiental, Forma de Organização 01 - Exames relacionados a doenças e agravos de notificação compulsória da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS os procedimentos a seguir especificados:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td></tr><tr><td><p>02.13.01.004-6</p></td><td><p>ENSAIO IMUNOENZIMÁTICO - TESTE DE ELISA P/IDENTIFICAÇÃO DA PASTEURELLA PESTIS (PESTE BUBONICA)</p></td></tr><tr><td><p>02.13.01.015-1</p></td><td><p>HISTOPATOLOGIA P/ IDENTIFICAÇÃO DO ANTRAZ/CARBUNCULO</p></td></tr><tr><td><p>02.13.01.028-3</p></td><td><p>IMUNOFLUORESCENCIA INDIRETA P/ IDENTIFICAÇÃO DO VIRUS DA RAIVA</p></td></tr><tr><td><p>02.13.01.031-3</p></td><td><p>IMUNOHISTOQUIMICA P/IDENTIFICAÇÃO DE PLASMÓDIOS (MALÁRIA)</p></td></tr><tr><td><p>02.13.01.059-3</p></td><td><p>TESTE DE ELISA IGM P/IDENTIFICAÇÃO DE SHIGUELAS (SHIGUELOSE)</p></td></tr><tr><td><p>02.13.01.071-2</p></td><td><p>TESTE DOT-ELISA P/ IDENTIFICAÇÃO DA PASTEURELLA PESTIS (PESTE BUBONICA)</p></td></tr></table>
+| Código | Nome |
+| --- | --- |
+| 02.13.01.004-6 | ENSAIO IMUNOENZIMÁTICO - TESTE DE ELISA P/IDENTIFICAÇÃO DA PASTEURELLA PESTIS (PESTE BUBONICA) |
+| 02.13.01.015-1 | HISTOPATOLOGIA P/ IDENTIFICAÇÃO DO ANTRAZ/CARBUNCULO |
+| 02.13.01.028-3 | IMUNOFLUORESCENCIA INDIRETA P/ IDENTIFICAÇÃO DO VIRUS DA RAIVA |
+| 02.13.01.031-3 | IMUNOHISTOQUIMICA P/IDENTIFICAÇÃO DE PLASMÓDIOS (MALÁRIA) |
+| 02.13.01.059-3 | TESTE DE ELISA IGM P/IDENTIFICAÇÃO DE SHIGUELAS (SHIGUELOSE) |
+| 02.13.01.071-2 | TESTE DOT-ELISA P/ IDENTIFICAÇÃO DA PASTEURELLA PESTIS (PESTE BUBONICA) |
 
 **Art. 2º** Caberá à Coordenação-Geral dos Sistemas de Informação do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC) da Secretaria de Atenção à Saúde a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP) com vistas a implantar a exclusão dos Procedimentos definidos por esta Portaria.
 

@@ -33,7 +33,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 05 SP 11</p></td></tr><tr><td><p>II - Denominação: Irmandade Santa Casa de Misericórdia de São Paulo</p></td></tr><tr><td><p>III - CNPJ: 62.779.145/0001-90</p><p>IV - CNES: 2688689</p><p>V - Endereço: Rua Dr. Cesario Mota Junior, n° 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.</p></td></tr></table>
+I - Nº do SNT 3 51 05 SP 11
+
+II - Denominação: Irmandade Santa Casa de Misericórdia de São Paulo
+
+III - CNPJ: 62.779.145/0001-90
+
+IV - CNES: 2688689
+
+V - Endereço: Rua Dr. Cesario Mota Junior, n° 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Músculo Esquelético do estabelecimento de saúde a seguir identificado:
 
@@ -41,7 +49,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 52 05 SP 17</p></td></tr><tr><td><p>II - Denominação: Irmandade Santa Casa de Misericórdia de São Paulo</p></td></tr><tr><td><p>III - CNPJ: 62.779.145/0001-90</p><p>IV - CNES: 2688689</p><p>V - Endereço: Rua Dr. Cesario Mota Junior, n° 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.</p></td></tr></table>
+I - Nº do SNT 3 52 05 SP 17
+
+II - Denominação: Irmandade Santa Casa de Misericórdia de São Paulo
+
+III - CNPJ: 62.779.145/0001-90
+
+IV - CNES: 2688689
+
+V - Endereço: Rua Dr. Cesario Mota Junior, n° 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.
 
 **Art. 3º** Fica concedida renovação de autorização ao Banco de Pele do estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +65,15 @@ BANCO DE PELE: 24.24
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 53 12 SP 04</p></td></tr><tr><td><p>II - Denominação: Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo - Fundação Faculdade de Medicina</p></td></tr><tr><td><p>III - CNPJ: 56.577.059/0001-00</p><p>IV - CNES: 2078015</p><p>V - Endereço: Av. Rebouças, n° 381, Bairro: Jardim Paulista, São Paulo/SP, CEP: 05.401-000.</p></td></tr></table>
+I - Nº do SNT 3 53 12 SP 04
+
+II - Denominação: Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo - Fundação Faculdade de Medicina
+
+III - CNPJ: 56.577.059/0001-00
+
+IV - CNES: 2078015
+
+V - Endereço: Av. Rebouças, n° 381, Bairro: Jardim Paulista, São Paulo/SP, CEP: 05.401-000.
 
 **Art. 4º** As renovações de autorização concedidas por meio desta portaria terão validade de quatro anos a contar desta publicação.
 

@@ -59,4 +59,9 @@ NELSON TEICH
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>MALHADA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>10561674000120001</p></td><td><p>39390012</p></td><td><p>599.990,00</p></td><td><p>599.990,00</p></td><td><p>10301501985812169</p></td></tr><tr><td><p>GO</p></td><td><p>BOM JARDIM DE GOIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11283491000120003</p></td><td><p>40580014</p></td><td><p>99.909,00</p></td><td><p>99.909,00</p></td><td><p>10301501985810052</p></td></tr><tr><td><p>SC</p></td><td><p>ARARANGUA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ARARANGUA</p></td><td><p>11151460000120001</p></td><td><p>39440012</p></td><td><p>349.599,00</p></td><td><p>349.599,00</p></td><td><p>10301501985810042</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>1.049.498,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | MALHADA | FUNDO MUNICIPAL DE SAUDE | 10561674000120001 | 39390012 | 599.990,00 | 599.990,00 | 10301501985812169 |
+| GO | BOM JARDIM DE GOIAS | FUNDO MUNICIPAL DE SAUDE | 11283491000120003 | 40580014 | 99.909,00 | 99.909,00 | 10301501985810052 |
+| SC | ARARANGUA | FUNDO MUNICIPAL DE SAUDE DE ARARANGUA | 11151460000120001 | 39440012 | 349.599,00 | 349.599,00 | 10301501985810042 |
+| TOTAL | 3 PROPOSTAS |  | 1.049.498,00 |  |  |  |  |

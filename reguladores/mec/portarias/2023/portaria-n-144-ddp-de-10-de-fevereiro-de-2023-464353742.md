@@ -27,6 +27,8 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 02 (duas).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>F r a n ciele Clair M o r eir a L e al</p></td>      <td rowspan="1" colspan="1"><p>7,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | F r a n ciele Clair M o r eir a L e al | 7,01 |
 
 CARLA CERDOTE DA SILVA

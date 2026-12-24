@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Porciúncula</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.209</p></td>      <td rowspan="1" colspan="1"><p>20/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010915/2021-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Vermelha</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>8.547</p></td>      <td rowspan="1" colspan="1"><p>04/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011157/2021-41</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Porciúncula | Chuvas Intensas - 1.3.2.1.4 | 2.209 | 20/02/2021 | 59051.010915/2021-11 |
+| RS | Lagoa Vermelha | Enxurradas - 1.2.2.0.0 | 8.547 | 04/03/2021 | 59051.011157/2021-41 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

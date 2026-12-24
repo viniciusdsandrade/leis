@@ -311,7 +311,20 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 ## ANEXO I — FORMULÁRIO DE PACTUAÇÃO DE TRABALHO REMOTO POR META DE PRODUTIVIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DO SERVIDOR, EMPREGADO OU CONTRATADO TEMPORÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de exercício:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DETALHAMENTO DO PACTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de trabalho remoto:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela de aferição de produtividade utilizada como referência*:</p><p>Área vinculada</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade(s) pactuadas(s)**:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinaturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_____________________________________________</p><p>Servidor, Empregado Público ou Contratado Temporário</p></td>      <td rowspan="1" colspan="1"><p></p><p>______________________</p><p>Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DO SERVIDOR, EMPREGADO OU CONTRATADO TEMPORÁRIO</td></tr>
+<tr><td>Nome completo:</td><td></td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Matrícula:</td><td></td></tr>
+<tr><td>Unidade de exercício:</td><td></td></tr>
+<tr><td colspan="2">DETALHAMENTO DO PACTO</td></tr>
+<tr><td>Período de trabalho remoto:</td><td></td></tr>
+<tr><td>Tabela de aferição de produtividade utilizada como referência*:<br>Área vinculada</td><td></td></tr>
+<tr><td>Atividade(s) pactuadas(s)**:</td><td></td></tr>
+<tr><td colspan="2">Assinaturas</td></tr>
+<tr><td>_____________________________________________<br>Servidor, Empregado Público ou Contratado Temporário</td><td>______________________<br>Chefia Imediata</td></tr>
+</table>
 
 \* Informar a tabela de aferição de produtividade utilizada para fins de contabilização da pontuação alcançada.
 
@@ -319,14 +332,73 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 ## ANEXO II — FORMULÁRIO DE PACTUAÇÃO DE TRABALHO REMOTO POR PRODUTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DO SERVIDOR, EMPREGADO, CONTRATADO TEMPORÁRIO OU ESTAGIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de exercício:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DETALHAMENTO DO PACTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria autorizativa da pactuação por produto:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de trabalho remoto:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Atividades pactuadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da atividade</p></td>      <td rowspan="1" colspan="1"><p>Produto esperado</p></td>      <td rowspan="1" colspan="1"><p>Esforço em horas</p></td>      <td rowspan="1" colspan="1"><p>Data da entrega</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Assinaturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_________________________________</p><p>Servidor, Empregado Público, Contratado Temporário ou Estagiário</p></td>      <td rowspan="1" colspan="3"><p></p><p>______________________</p><p>Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">DADOS DO SERVIDOR, EMPREGADO, CONTRATADO TEMPORÁRIO OU ESTAGIÁRIO</td></tr>
+<tr><td>Nome completo:</td><td colspan="3"></td></tr>
+<tr><td>CPF:</td><td colspan="3"></td></tr>
+<tr><td>Matrícula:</td><td colspan="3"></td></tr>
+<tr><td>Unidade de exercício:</td><td colspan="3"></td></tr>
+<tr><td colspan="4">DETALHAMENTO DO PACTO</td></tr>
+<tr><td>Portaria autorizativa da pactuação por produto:</td><td colspan="3"></td></tr>
+<tr><td>Período de trabalho remoto:</td><td colspan="3"></td></tr>
+<tr><td colspan="4">Atividades pactuadas</td></tr>
+<tr><td>Descrição da atividade</td><td>Produto esperado</td><td>Esforço em horas</td><td>Data da entrega</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Assinaturas</td></tr>
+<tr><td>_________________________________<br>Servidor, Empregado Público, Contratado Temporário ou Estagiário</td><td colspan="3">______________________<br>Chefia Imediata</td></tr>
+</table>
 
 ## ANEXO III — DECLARAÇÃO DE IMPEDIMENTO DE REALIZAÇÃO DE TRABALHO REMOTO
 
 (Enviar dados consolidados à Coordenação-Geral de Qualidade de Vida, Saúde e Desenvolvimento do Servidor - CGQSD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço completo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone de contato:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Motivo da Impossibilidade de exercer trabalho remoto:</p><p>(Descrever as razões que impedem a realização do trabalho remoto)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor se enquadra nas hipóteses do art. 6º</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hipótese de enquadramento com base no art. 6º:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Declaro que estou ciente de que a prestação de informação falsa me sujeitará às sanções penais e administrativas previstas em Lei.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e Data:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome completo:</td><td></td></tr>
+<tr><td>Matrícula:</td><td></td></tr>
+<tr><td>Endereço completo:</td><td></td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Telefone de contato:</td><td></td></tr>
+<tr><td>Motivo da Impossibilidade de exercer trabalho remoto:<br>(Descrever as razões que impedem a realização do trabalho remoto)</td><td></td></tr>
+<tr><td>Servidor se enquadra nas hipóteses do art. 6º</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>Hipótese de enquadramento com base no art. 6º:</td><td></td></tr>
+<tr><td colspan="2">Declaro que estou ciente de que a prestação de informação falsa me sujeitará às sanções penais e administrativas previstas em Lei.</td></tr>
+<tr><td>Local e Data:</td><td></td></tr>
+<tr><td>Assinatura:</td><td></td></tr>
+</table>
 
 ## ANEXO IV — FORMULÁRIO DE AVALIAÇÃO DO (A) SERVIDOR (A) EM TRABALHO REMOTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.Identificar SR / GEX / APS</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Qual o ano de nascimento?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Residem com pessoas que demandem cuidados?</p><p></p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p><p>( ) criança em idade escolar</p><p>( ) idoso</p><p>( ) Pessoa com Deficiência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) Outros</p><p>Descreva: ___________________________</p><p>___________________________</p><p>________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Você é Pessoa com Deficiência?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p><p></p><p>( ) auditiva</p><p></p><p>( ) visual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p><p>( ) física</p><p></p><p>( ) intelectual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p><p>( ) múltiplas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Se for servidor com deficiência, tem acessibilidade aos sistemas corporativos?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Para servidor com deficiência: dispõe de mobiliário adaptado para o trabalho remoto?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Dispõe de apoio/suporte familiar e/ou comunitário?</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Consigo manter uma rotina organizada e saudável equilibrando o tempo dedicado ao trabalho e a vida pessoal?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Na impossibilidade de realizar as atividades desenvolvidas antes da pandemia, que outras atividades considero que poderia realizar?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Disponho de mobiliário, equipamentos e internet para realizar as atividades do trabalho remoto? Descreva as dificuldades, se houver.</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. A conexão com a internet atende às minhas necessidades no trabalho remoto?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Consigo estabelecer um canal de comunicação com meus colegas e chefia?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Os sistemas corporativos necessários para o desenvolvimento do meu trabalho funcionam adequadamente? Consigo manuseá-los?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. No período em que estou em trabalho remoto, precisei me afastar por motivos de saúde? Quantas vezes? Por quanto tempo?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Parte das atividades que realizo, não estão elencadas no sistema de tarefas e pontuações? Descreva</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. No trabalho remoto tenho menos acesso às ações educacionais (capacitações)?</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. Considerações do avaliador</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. Parecer e recomendações</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e Data:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Equipe Avaliadora:</p><p>Assinatura:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome completo:</td><td></td></tr>
+<tr><td>Matrícula:</td><td></td></tr>
+<tr><td>1.Identificar SR / GEX / APS</td><td></td></tr>
+<tr><td>2. Qual o ano de nascimento?</td><td></td></tr>
+<tr><td>3. Residem com pessoas que demandem cuidados?</td><td>( ) SIM ( ) NÃO<br>( ) criança em idade escolar<br>( ) idoso<br>( ) Pessoa com Deficiência</td></tr>
+<tr><td></td><td>( ) Outros<br>Descreva: ___________________________<br>___________________________<br>________________</td></tr>
+<tr><td>4. Você é Pessoa com Deficiência?</td><td>( ) SIM ( ) NÃO<br>( ) auditiva<br>( ) visual</td></tr>
+<tr><td></td><td>( ) física<br>( ) intelectual</td></tr>
+<tr><td></td><td>( ) múltiplas</td></tr>
+<tr><td>5. Se for servidor com deficiência, tem acessibilidade aos sistemas corporativos?</td><td></td></tr>
+<tr><td>6. Para servidor com deficiência: dispõe de mobiliário adaptado para o trabalho remoto?</td><td></td></tr>
+<tr><td>7. Dispõe de apoio/suporte familiar e/ou comunitário?</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td>8. Consigo manter uma rotina organizada e saudável equilibrando o tempo dedicado ao trabalho e a vida pessoal?</td><td></td></tr>
+<tr><td>9. Na impossibilidade de realizar as atividades desenvolvidas antes da pandemia, que outras atividades considero que poderia realizar?</td><td></td></tr>
+<tr><td>10. Disponho de mobiliário, equipamentos e internet para realizar as atividades do trabalho remoto? Descreva as dificuldades, se houver.</td><td></td></tr>
+<tr><td>11. A conexão com a internet atende às minhas necessidades no trabalho remoto?</td><td></td></tr>
+<tr><td>12. Consigo estabelecer um canal de comunicação com meus colegas e chefia?</td><td></td></tr>
+<tr><td>13. Os sistemas corporativos necessários para o desenvolvimento do meu trabalho funcionam adequadamente? Consigo manuseá-los?</td><td></td></tr>
+<tr><td>14. No período em que estou em trabalho remoto, precisei me afastar por motivos de saúde? Quantas vezes? Por quanto tempo?</td><td></td></tr>
+<tr><td>15. Parte das atividades que realizo, não estão elencadas no sistema de tarefas e pontuações? Descreva</td><td></td></tr>
+<tr><td>16. No trabalho remoto tenho menos acesso às ações educacionais (capacitações)?</td><td></td></tr>
+<tr><td>17. Considerações do avaliador</td><td></td></tr>
+<tr><td>18. Parecer e recomendações</td><td></td></tr>
+<tr><td>Local e Data:</td><td></td></tr>
+<tr><td colspan="2">Equipe Avaliadora:<br>Assinatura:</td></tr>
+</table>

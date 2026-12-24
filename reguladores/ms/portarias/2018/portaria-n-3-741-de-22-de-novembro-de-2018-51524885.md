@@ -63,4 +63,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>CORONEL JOAO SA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CORONEL JOAO SA</p></td><td><p>36000225335201800</p></td><td><p>81785125</p></td><td><p>1.400.000,00</p></td><td><p>1.400.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>BA</p></td><td><p>IPECAETA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE IPECAETA</p></td><td><p>36000225340201800</p></td><td><p>81785125</p></td><td><p>836.000,00</p></td><td><p>836.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>BA</p></td><td><p>SERRINHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SERRINHA</p></td><td><p>36000225338201800</p></td><td><p>81785125</p></td><td><p>2.000.000,00</p></td><td><p>2.000.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>4.236.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CORONEL JOAO SA | FUNDO MUNICIPAL DE SAUDE DE CORONEL JOAO SA | 36000225335201800 | 81785125 | 1.400.000,00 | 1.400.000,00 | 10122201545250001 |
+| BA | IPECAETA | FUNDO MUNICIPAL DE SAUDE DE IPECAETA | 36000225340201800 | 81785125 | 836.000,00 | 836.000,00 | 10122201545250001 |
+| BA | SERRINHA | FUNDO MUNICIPAL DE SAUDE DE SERRINHA | 36000225338201800 | 81785125 | 2.000.000,00 | 2.000.000,00 | 10122201545250001 |
+| TOTAL | 3 PROPOSTAS |  | 4.236.000,00 |  |  |  |  |

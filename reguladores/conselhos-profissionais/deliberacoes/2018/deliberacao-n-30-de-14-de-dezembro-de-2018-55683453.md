@@ -51,7 +51,18 @@ Considerando, ainda, o entendimento do Superior Tribunal de Justiça no sentido 
 
 **Artigo 1º** - Dar publicidade aos valores correspondentes às anuidades de 2019, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>PESSOA</p></td><td><p>CAPITAL SOCIAL</p></td><td><p>VALOR DA ANUIDADE</p></td></tr><tr><td><p>FÍSICA NÍVEL SUPERIOR</p></td><td><p>-</p></td><td><p>R$ 543,08</p></td></tr><tr><td><p>FÍSICA NÍVEL MÉDIO</p></td><td><p>-</p></td><td><p>R$ 271,53</p></td></tr><tr><td><p>RECÉM INSCRITO (1ª INSCRIÇÃO)</p></td><td><p>-</p></td><td><p>50% dos respectivos valores para nível superior e para nível médio</p></td></tr><tr><td><p>JURÍDICA</p></td><td><p>Até 50.000,00</p></td><td><p>R$ 754,29</p></td></tr><tr><td></td><td><p>Acima de 50.000,00 até 200.000,00</p></td><td><p>R$ 1.508,61</p></td></tr><tr><td></td><td><p>Acima de 200.000,00 até 500.000,00</p></td><td><p>R$ 2.262,90</p></td></tr><tr><td></td><td><p>Acima de 500.000,00 até 1.000.000,00</p></td><td><p>R$ 3.017,20</p></td></tr><tr><td></td><td><p>Acima de 1.000.000,00 até 2.000.000,00</p></td><td><p>R$ 3.771,53</p></td></tr><tr><td></td><td><p>Acima de 2.000.000,00 até 10.000.000,00</p></td><td><p>R$ 4.525,82</p></td></tr><tr><td></td><td><p>Acima de 10.000.000,00</p></td><td><p>R$ 6.034,41</p></td></tr></table>
+| PESSOA | CAPITAL SOCIAL | VALOR DA ANUIDADE |
+| --- | --- | --- |
+| FÍSICA NÍVEL SUPERIOR | - | R$ 543,08 |
+| FÍSICA NÍVEL MÉDIO | - | R$ 271,53 |
+| RECÉM INSCRITO (1ª INSCRIÇÃO) | - | 50% dos respectivos valores para nível superior e para nível médio |
+| JURÍDICA | Até 50.000,00 | R$ 754,29 |
+|  | Acima de 50.000,00 até 200.000,00 | R$ 1.508,61 |
+|  | Acima de 200.000,00 até 500.000,00 | R$ 2.262,90 |
+|  | Acima de 500.000,00 até 1.000.000,00 | R$ 3.017,20 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | R$ 3.771,53 |
+|  | Acima de 2.000.000,00 até 10.000.000,00 | R$ 4.525,82 |
+|  | Acima de 10.000.000,00 | R$ 6.034,41 |
 
 **Artigo 2º** - O pagamento da anuidade deverá ser efetuado ao CRF-SP, por intermédio de parcela única, até o dia 31 de março de 2019, podendo ser pago com desconto de:
 

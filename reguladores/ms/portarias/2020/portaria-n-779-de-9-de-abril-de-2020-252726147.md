@@ -51,6 +51,10 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td><td><p>CUSTEIO TOTAL ANUAL R$</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | DESCRIÇÃO | Nº PROPOSTA SAIPS | GESTÃO | CÓDIGO DE INCENTIVO HABILITAÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ | CUSTEIO TOTAL ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-<table><tr></tr><tr><td><p>250190</p></td><td><p>PB</p></td><td><p>BELÉM</p></td><td><p>6979505</p></td><td><p>USB</p></td><td><p>106981</p></td><td><p>MUNICIPAL</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td><td><p>263.028,00</p></td></tr><tr><td><p>250360</p></td><td><p>PB</p></td><td><p>CAIÇARA</p></td><td><p>6997708</p></td><td><p>USB</p></td><td><p>104078</p></td><td><p>MUNICIPAL</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td><td><p>263.028,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>315.000,00</p></td><td><p>211.056,00</p></td><td><p>526.056,00</p></td></tr></table>
+| 250190 | PB | BELÉM | 6979505 | USB | 106981 | MUNICIPAL | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 157.500,00 | 105.528,00 | 263.028,00 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 250360 | PB | CAIÇARA | 6997708 | USB | 104078 | MUNICIPAL | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 157.500,00 | 105.528,00 | 263.028,00 |
+| TOTAL | 315.000,00 | 211.056,00 | 526.056,00 |  |  |  |  |  |  |  |  |

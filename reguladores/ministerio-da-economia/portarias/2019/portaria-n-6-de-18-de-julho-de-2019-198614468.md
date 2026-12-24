@@ -25,15 +25,22 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>2.3.0.0.07.3.0</p></td><td><p>Amortização de Financiamento Proveniente de Fundo Garantidor</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 2.3.0.0.07.3.0 | Amortização de Financiamento Proveniente de Fundo Garantidor |
 
 **Art. 2º** Excluir do Anexo da Portaria SOF nº 45, de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>2.3.0.0.80.0.0</p></td><td><p>Amortização de Financiamento do Fundo de Financiamento ao Estudante do Ensino Superior - FIES</p></td></tr><tr><td><p>2.3.0.0.80.1.0</p></td><td><p>Amortização de Financiamento do Fundo de Financiamento ao Estudante do Ensino Superior - FIES</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 2.3.0.0.80.0.0 | Amortização de Financiamento do Fundo de Financiamento ao Estudante do Ensino Superior - FIES |
+| 2.3.0.0.80.1.0 | Amortização de Financiamento do Fundo de Financiamento ao Estudante do Ensino Superior - FIES |
 
 **Art. 3º** Incluir, no Anexo da Portaria SOF nº 45, de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>2.3.0.0.07.2.0</p></td><td><p>Amortização de Financiamento do Fundo de Financiamento ao Estudante do Ensino Superior - FIES</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 2.3.0.0.07.2.0 | Amortização de Financiamento do Fundo de Financiamento ao Estudante do Ensino Superior - FIES |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação, com efeitos:
 

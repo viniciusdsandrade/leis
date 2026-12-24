@@ -35,58 +35,548 @@ Superintendência Regional do Trabalho no Rio Grande do Sul:
 
 PORTO ALEGRE:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALVORADA</p></td></tr><tr><td><p>2</p></td><td><p>ARROIO DO SAL</p></td></tr><tr><td><p>3</p></td><td><p>ARROIO DOS RATOS</p></td></tr><tr><td><p>4</p></td><td><p>BALNEARIO PINHAL</p></td></tr><tr><td><p>5</p></td><td><p>BARAO DO TRIUNFO</p></td></tr><tr><td><p>6</p></td><td><p>BARRA DO RIBEIRO</p></td></tr><tr><td><p>7</p></td><td><p>BUTIA</p></td></tr><tr><td><p>8</p></td><td><p>CACHOEIRINHA</p></td></tr><tr><td><p>9</p></td><td><p>CANOAS</p></td></tr><tr><td><p>10</p></td><td><p>CAPAO DA CANOA</p></td></tr><tr><td><p>11</p></td><td><p>CAPIVARI DO SUL</p></td></tr><tr><td><p>12</p></td><td><p>CARAA</p></td></tr><tr><td><p>13</p></td><td><p>CERRO GRANDE DO SUL</p></td></tr><tr><td><p>14</p></td><td><p>CHARQUEADAS</p></td></tr><tr><td><p>15</p></td><td><p>CIDREIRA</p></td></tr><tr><td><p>16</p></td><td><p>DOM PEDRO DE ALCANTARA</p></td></tr><tr><td><p>17</p></td><td><p>ELDORADO DO SUL</p></td></tr><tr><td><p>18</p></td><td><p>GENERAL CAMARA</p></td></tr><tr><td><p>19</p></td><td><p>GLORINHA</p></td></tr><tr><td><p>20</p></td><td><p>GRAVATAI</p></td></tr><tr><td><p>21</p></td><td><p>GUAIBA</p></td></tr><tr><td><p>22</p></td><td><p>IMBE</p></td></tr><tr><td><p>23</p></td><td><p>ITATI</p></td></tr><tr><td><p>24</p></td><td><p>MAMPITUBA</p></td></tr><tr><td><p>25</p></td><td><p>MAQUINE</p></td></tr><tr><td><p>26</p></td><td><p>MARIANA PIMENTEL</p></td></tr><tr><td><p>27</p></td><td><p>MINAS DO LEAO</p></td></tr><tr><td><p>28</p></td><td><p>MORRINHOS DO SUL</p></td></tr><tr><td><p>29</p></td><td><p>MOSTARDAS</p></td></tr><tr><td><p>30</p></td><td><p>NOVA SANTA RITA</p></td></tr><tr><td><p>31</p></td><td><p>OSORIO</p></td></tr><tr><td><p>32</p></td><td><p>PALMARES DO SUL</p></td></tr><tr><td><p>33</p></td><td><p>PORTO ALEGRE</p></td></tr><tr><td><p>34</p></td><td><p>SANTO ANTONIO DA PATRULHA</p></td></tr><tr><td><p>35</p></td><td><p>SAO JERONIMO</p></td></tr><tr><td><p>36</p></td><td><p>SENTINELA DO SUL</p></td></tr><tr><td><p>37</p></td><td><p>SERTAO SANTANA</p></td></tr><tr><td><p>38</p></td><td><p>TAPES</p></td></tr><tr><td><p>39</p></td><td><p>TAVARES</p></td></tr><tr><td><p>40</p></td><td><p>TERRA DE AREIA</p></td></tr><tr><td><p>41</p></td><td><p>TORRES</p></td></tr><tr><td><p>42</p></td><td><p>TRAMANDAI</p></td></tr><tr><td><p>43</p></td><td><p>TRES CACHOEIRAS</p></td></tr><tr><td><p>44</p></td><td><p>TRES FORQUILHAS</p></td></tr><tr><td><p>45</p></td><td><p>TRIUNFO</p></td></tr><tr><td><p>46</p></td><td><p>VALE VERDE</p></td></tr><tr><td><p>47</p></td><td><p>VIAMAO</p></td></tr><tr><td><p>48</p></td><td><p>XANGRI-LA</p></td></tr></table>
+| 1 | ALVORADA |
+| --- | --- |
+| 2 | ARROIO DO SAL |
+| 3 | ARROIO DOS RATOS |
+| 4 | BALNEARIO PINHAL |
+| 5 | BARAO DO TRIUNFO |
+| 6 | BARRA DO RIBEIRO |
+| 7 | BUTIA |
+| 8 | CACHOEIRINHA |
+| 9 | CANOAS |
+| 10 | CAPAO DA CANOA |
+| 11 | CAPIVARI DO SUL |
+| 12 | CARAA |
+| 13 | CERRO GRANDE DO SUL |
+| 14 | CHARQUEADAS |
+| 15 | CIDREIRA |
+| 16 | DOM PEDRO DE ALCANTARA |
+| 17 | ELDORADO DO SUL |
+| 18 | GENERAL CAMARA |
+| 19 | GLORINHA |
+| 20 | GRAVATAI |
+| 21 | GUAIBA |
+| 22 | IMBE |
+| 23 | ITATI |
+| 24 | MAMPITUBA |
+| 25 | MAQUINE |
+| 26 | MARIANA PIMENTEL |
+| 27 | MINAS DO LEAO |
+| 28 | MORRINHOS DO SUL |
+| 29 | MOSTARDAS |
+| 30 | NOVA SANTA RITA |
+| 31 | OSORIO |
+| 32 | PALMARES DO SUL |
+| 33 | PORTO ALEGRE |
+| 34 | SANTO ANTONIO DA PATRULHA |
+| 35 | SAO JERONIMO |
+| 36 | SENTINELA DO SUL |
+| 37 | SERTAO SANTANA |
+| 38 | TAPES |
+| 39 | TAVARES |
+| 40 | TERRA DE AREIA |
+| 41 | TORRES |
+| 42 | TRAMANDAI |
+| 43 | TRES CACHOEIRAS |
+| 44 | TRES FORQUILHAS |
+| 45 | TRIUNFO |
+| 46 | VALE VERDE |
+| 47 | VIAMAO |
+| 48 | XANGRI-LA |
 
 Gerências Regionais do Trabalho no Rio Grande do Sul:
 
 BAGÉ:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>BAGE</p></td></tr><tr><td><p>2</p></td><td><p>DOM PEDRITO</p></td></tr><tr><td><p>3</p></td><td><p>SANTANA DO LIVRAMENTO</p></td></tr></table>
+| 1 | BAGE |
+| --- | --- |
+| 2 | DOM PEDRITO |
+| 3 | SANTANA DO LIVRAMENTO |
 
 CAXIAS DO SUL:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALTO FELIZ</p></td></tr><tr><td><p>2</p></td><td><p>ANTONIO PRADO</p></td></tr><tr><td><p>3</p></td><td><p>BARAO</p></td></tr><tr><td><p>4</p></td><td><p>BENTO GONCALVES</p></td></tr><tr><td><p>5</p></td><td><p>BOA VISTA DO SUL</p></td></tr><tr><td><p>6</p></td><td><p>BOM JESUS</p></td></tr><tr><td><p>7</p></td><td><p>CAMBARA DO SUL</p></td></tr><tr><td><p>8</p></td><td><p>CAMPESTRE DA SERRA</p></td></tr><tr><td><p>9</p></td><td><p>CANELA</p></td></tr><tr><td><p>10</p></td><td><p>CARLOS BARBOSA</p></td></tr><tr><td><p>11</p></td><td><p>CAXIAS DO SUL</p></td></tr><tr><td><p>12</p></td><td><p>CORONEL PILAR</p></td></tr><tr><td><p>13</p></td><td><p>COTIPORA</p></td></tr><tr><td><p>14</p></td><td><p>ESMERALDA</p></td></tr><tr><td><p>15</p></td><td><p>FAGUNDES VARELA</p></td></tr><tr><td><p>16</p></td><td><p>FARROUPILHA</p></td></tr><tr><td><p>17</p></td><td><p>FELIZ</p></td></tr><tr><td><p>18</p></td><td><p>FLORES DA CUNHA</p></td></tr><tr><td><p>19</p></td><td><p>GARIBALDI</p></td></tr><tr><td><p>20</p></td><td><p>GRAMADO</p></td></tr><tr><td><p>21</p></td><td><p>IPE</p></td></tr><tr><td><p>22</p></td><td><p>JAQUIRANA</p></td></tr><tr><td><p>23</p></td><td><p>MONTE ALEGRE DOS CAMPOS</p></td></tr><tr><td><p>24</p></td><td><p>MONTE BELO DO SUL</p></td></tr><tr><td><p>25</p></td><td><p>MUITOS CAPOES</p></td></tr><tr><td><p>26</p></td><td><p>NOVA BASSANO</p></td></tr><tr><td><p>27</p></td><td><p>NOVA PADUA</p></td></tr><tr><td><p>28</p></td><td><p>NOVA PETROPOLIS</p></td></tr><tr><td><p>29</p></td><td><p>NOVA PRATA</p></td></tr><tr><td><p>30</p></td><td><p>NOVA ROMA DO SUL</p></td></tr><tr><td><p>31</p></td><td><p>PINHAL DA SERRA</p></td></tr><tr><td><p>32</p></td><td><p>PINTO BANDEIRA</p></td></tr><tr><td><p>33</p></td><td><p>PROTASIO ALVES</p></td></tr><tr><td><p>34</p></td><td><p>SANTA TEREZA</p></td></tr><tr><td><p>35</p></td><td><p>SAO FRANCISCO DE PAULA</p></td></tr><tr><td><p>36</p></td><td><p>SAO JOSE DOS AUSENTES</p></td></tr><tr><td><p>37</p></td><td><p>SAO MARCOS</p></td></tr><tr><td><p>38</p></td><td><p>SAO VENDELINO</p></td></tr><tr><td><p>39</p></td><td><p>VACARIA</p></td></tr><tr><td><p>40</p></td><td><p>VALE REAL</p></td></tr><tr><td><p>41</p></td><td><p>VERANOPOLIS</p></td></tr><tr><td><p>42</p></td><td><p>VILA FLORES</p></td></tr><tr><td><p>43</p></td><td><p>VISTA ALEGRE DO PRATA</p></td></tr></table>
+| 1 | ALTO FELIZ |
+| --- | --- |
+| 2 | ANTONIO PRADO |
+| 3 | BARAO |
+| 4 | BENTO GONCALVES |
+| 5 | BOA VISTA DO SUL |
+| 6 | BOM JESUS |
+| 7 | CAMBARA DO SUL |
+| 8 | CAMPESTRE DA SERRA |
+| 9 | CANELA |
+| 10 | CARLOS BARBOSA |
+| 11 | CAXIAS DO SUL |
+| 12 | CORONEL PILAR |
+| 13 | COTIPORA |
+| 14 | ESMERALDA |
+| 15 | FAGUNDES VARELA |
+| 16 | FARROUPILHA |
+| 17 | FELIZ |
+| 18 | FLORES DA CUNHA |
+| 19 | GARIBALDI |
+| 20 | GRAMADO |
+| 21 | IPE |
+| 22 | JAQUIRANA |
+| 23 | MONTE ALEGRE DOS CAMPOS |
+| 24 | MONTE BELO DO SUL |
+| 25 | MUITOS CAPOES |
+| 26 | NOVA BASSANO |
+| 27 | NOVA PADUA |
+| 28 | NOVA PETROPOLIS |
+| 29 | NOVA PRATA |
+| 30 | NOVA ROMA DO SUL |
+| 31 | PINHAL DA SERRA |
+| 32 | PINTO BANDEIRA |
+| 33 | PROTASIO ALVES |
+| 34 | SANTA TEREZA |
+| 35 | SAO FRANCISCO DE PAULA |
+| 36 | SAO JOSE DOS AUSENTES |
+| 37 | SAO MARCOS |
+| 38 | SAO VENDELINO |
+| 39 | VACARIA |
+| 40 | VALE REAL |
+| 41 | VERANOPOLIS |
+| 42 | VILA FLORES |
+| 43 | VISTA ALEGRE DO PRATA |
 
 IJUÍ:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>IJUI</p></td></tr></table>
+| 1 | IJUI |
+| --- | --- |
 
 LAJEADO:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ANTA GORDA</p></td></tr><tr><td><p>2</p></td><td><p>ARROIO DO MEIO</p></td></tr><tr><td><p>3</p></td><td><p>ARROIO DO TIGRE</p></td></tr><tr><td><p>4</p></td><td><p>ARVOREZINHA</p></td></tr><tr><td><p>5</p></td><td><p>BARROS CASSAL</p></td></tr><tr><td><p>6</p></td><td><p>BOM RETIRO DO SUL</p></td></tr><tr><td><p>7</p></td><td><p>BOQUEIRAO DO LEAO</p></td></tr><tr><td><p>8</p></td><td><p>CACHOEIRA DO SUL</p></td></tr><tr><td><p>9</p></td><td><p>CANDELARIA</p></td></tr><tr><td><p>10</p></td><td><p>CANUDOS DO VALE</p></td></tr><tr><td><p>11</p></td><td><p>CAPITAO</p></td></tr><tr><td><p>12</p></td><td><p>CERRO BRANCO</p></td></tr><tr><td><p>13</p></td><td><p>COLINAS</p></td></tr><tr><td><p>14</p></td><td><p>COQUEIRO BAIXO</p></td></tr><tr><td><p>15</p></td><td><p>CRUZEIRO DO SUL</p></td></tr><tr><td><p>16</p></td><td><p>DOIS LAJEADOS</p></td></tr><tr><td><p>17</p></td><td><p>DOUTOR RICARDO</p></td></tr><tr><td><p>18</p></td><td><p>ENCANTADO</p></td></tr><tr><td><p>19</p></td><td><p>ENCRUZILHADA DO SUL</p></td></tr><tr><td><p>20</p></td><td><p>ESTRELA</p></td></tr><tr><td><p>21</p></td><td><p>ESTRELA VELHA</p></td></tr><tr><td><p>22</p></td><td><p>FAZENDA VILANOVA</p></td></tr><tr><td><p>23</p></td><td><p>FONTOURA XAVIER</p></td></tr><tr><td><p>24</p></td><td><p>FORQUETINHA</p></td></tr><tr><td><p>25</p></td><td><p>GRAMADO XAVIER</p></td></tr><tr><td><p>26</p></td><td><p>HERVEIRAS</p></td></tr><tr><td><p>27</p></td><td><p>IBARAMA</p></td></tr><tr><td><p>28</p></td><td><p>ILOPOLIS</p></td></tr><tr><td><p>29</p></td><td><p>IMIGRANTE</p></td></tr><tr><td><p>30</p></td><td><p>ITAPUCA</p></td></tr><tr><td><p>31</p></td><td><p>LAGOA BONITA DO SUL</p></td></tr><tr><td><p>32</p></td><td><p>LAGOAO</p></td></tr><tr><td><p>33</p></td><td><p>LAJEADO</p></td></tr><tr><td><p>34</p></td><td><p>MARQUES DE SOUZA</p></td></tr><tr><td><p>35</p></td><td><p>MATO LEITAO</p></td></tr><tr><td><p>36</p></td><td><p>MUCUM</p></td></tr><tr><td><p>37</p></td><td><p>NOVA BRESCIA</p></td></tr><tr><td><p>38</p></td><td><p>NOVO CABRAIS</p></td></tr><tr><td><p>39</p></td><td><p>PANTANO GRANDE</p></td></tr><tr><td><p>40</p></td><td><p>PASSA SETE</p></td></tr><tr><td><p>41</p></td><td><p>PASSO DO SOBRADO</p></td></tr><tr><td><p>42</p></td><td><p>POUSO NOVO</p></td></tr><tr><td><p>43</p></td><td><p>PROGRESSO</p></td></tr><tr><td><p>44</p></td><td><p>PUTINGA</p></td></tr><tr><td><p>45</p></td><td><p>RELVADO</p></td></tr><tr><td><p>46</p></td><td><p>RIO PARDO</p></td></tr><tr><td><p>47</p></td><td><p>ROCA SALES</p></td></tr><tr><td><p>48</p></td><td><p>SANTA CLARA DO SUL</p></td></tr><tr><td><p>49</p></td><td><p>SAO JOSE DO HERVAL</p></td></tr><tr><td><p>50</p></td><td><p>SAO VALENTIM DO SUL</p></td></tr><tr><td><p>51</p></td><td><p>SEGREDO</p></td></tr><tr><td><p>52</p></td><td><p>SERIO</p></td></tr><tr><td><p>53</p></td><td><p>SINIMBU</p></td></tr><tr><td><p>54</p></td><td><p>SOBRADINHO</p></td></tr><tr><td><p>55</p></td><td><p>TAQUARI</p></td></tr><tr><td><p>56</p></td><td><p>TEUTONIA</p></td></tr><tr><td><p>57</p></td><td><p>TRAVESSEIRO</p></td></tr><tr><td><p>58</p></td><td><p>TUNAS</p></td></tr><tr><td><p>59</p></td><td><p>VALE DO SOL</p></td></tr><tr><td><p>60</p></td><td><p>VENANCIO AIRES</p></td></tr><tr><td><p>61</p></td><td><p>VERA CRUZ</p></td></tr><tr><td><p>62</p></td><td><p>VESPASIANO CORREA</p></td></tr><tr><td><p>63</p></td><td><p>WESTFALIA</p></td></tr></table>
+| 1 | ANTA GORDA |
+| --- | --- |
+| 2 | ARROIO DO MEIO |
+| 3 | ARROIO DO TIGRE |
+| 4 | ARVOREZINHA |
+| 5 | BARROS CASSAL |
+| 6 | BOM RETIRO DO SUL |
+| 7 | BOQUEIRAO DO LEAO |
+| 8 | CACHOEIRA DO SUL |
+| 9 | CANDELARIA |
+| 10 | CANUDOS DO VALE |
+| 11 | CAPITAO |
+| 12 | CERRO BRANCO |
+| 13 | COLINAS |
+| 14 | COQUEIRO BAIXO |
+| 15 | CRUZEIRO DO SUL |
+| 16 | DOIS LAJEADOS |
+| 17 | DOUTOR RICARDO |
+| 18 | ENCANTADO |
+| 19 | ENCRUZILHADA DO SUL |
+| 20 | ESTRELA |
+| 21 | ESTRELA VELHA |
+| 22 | FAZENDA VILANOVA |
+| 23 | FONTOURA XAVIER |
+| 24 | FORQUETINHA |
+| 25 | GRAMADO XAVIER |
+| 26 | HERVEIRAS |
+| 27 | IBARAMA |
+| 28 | ILOPOLIS |
+| 29 | IMIGRANTE |
+| 30 | ITAPUCA |
+| 31 | LAGOA BONITA DO SUL |
+| 32 | LAGOAO |
+| 33 | LAJEADO |
+| 34 | MARQUES DE SOUZA |
+| 35 | MATO LEITAO |
+| 36 | MUCUM |
+| 37 | NOVA BRESCIA |
+| 38 | NOVO CABRAIS |
+| 39 | PANTANO GRANDE |
+| 40 | PASSA SETE |
+| 41 | PASSO DO SOBRADO |
+| 42 | POUSO NOVO |
+| 43 | PROGRESSO |
+| 44 | PUTINGA |
+| 45 | RELVADO |
+| 46 | RIO PARDO |
+| 47 | ROCA SALES |
+| 48 | SANTA CLARA DO SUL |
+| 49 | SAO JOSE DO HERVAL |
+| 50 | SAO VALENTIM DO SUL |
+| 51 | SEGREDO |
+| 52 | SERIO |
+| 53 | SINIMBU |
+| 54 | SOBRADINHO |
+| 55 | TAQUARI |
+| 56 | TEUTONIA |
+| 57 | TRAVESSEIRO |
+| 58 | TUNAS |
+| 59 | VALE DO SOL |
+| 60 | VENANCIO AIRES |
+| 61 | VERA CRUZ |
+| 62 | VESPASIANO CORREA |
+| 63 | WESTFALIA |
 
 NOVO HAMBURGO:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ARARICA</p></td></tr><tr><td><p>2</p></td><td><p>BOM PRINCIPIO</p></td></tr><tr><td><p>3</p></td><td><p>BROCHIER</p></td></tr><tr><td><p>4</p></td><td><p>CAMPO BOM</p></td></tr><tr><td><p>5</p></td><td><p>CAPELA DE SANTANA</p></td></tr><tr><td><p>6</p></td><td><p>DOIS IRMAOS</p></td></tr><tr><td><p>7</p></td><td><p>ESTANCIA VELHA</p></td></tr><tr><td><p>8</p></td><td><p>ESTEIO</p></td></tr><tr><td><p>9</p></td><td><p>HARMONIA</p></td></tr><tr><td><p>10</p></td><td><p>IGREJINHA</p></td></tr><tr><td><p>11</p></td><td><p>IVOTI</p></td></tr><tr><td><p>12</p></td><td><p>LINDOLFO COLLOR</p></td></tr><tr><td><p>13</p></td><td><p>LINHA NOVA</p></td></tr><tr><td><p>14</p></td><td><p>MARATA</p></td></tr><tr><td><p>15</p></td><td><p>MONTENEGRO</p></td></tr><tr><td><p>16</p></td><td><p>MORRO REUTER</p></td></tr><tr><td><p>17</p></td><td><p>NOVA HARTZ</p></td></tr><tr><td><p>18</p></td><td><p>NOVO HAMBURGO</p></td></tr><tr><td><p>19</p></td><td><p>PARECI NOVO</p></td></tr><tr><td><p>20</p></td><td><p>PAROBE</p></td></tr><tr><td><p>21</p></td><td><p>PAVERAMA</p></td></tr><tr><td><p>22</p></td><td><p>PICADA CAFE</p></td></tr><tr><td><p>23</p></td><td><p>POCO DAS ANTAS</p></td></tr><tr><td><p>24</p></td><td><p>PORTAO</p></td></tr><tr><td><p>25</p></td><td><p>PRESIDENTE LUCENA</p></td></tr><tr><td><p>26</p></td><td><p>RIOZINHO</p></td></tr><tr><td><p>27</p></td><td><p>ROLANTE</p></td></tr><tr><td><p>28</p></td><td><p>SALVADOR DO SUL</p></td></tr><tr><td><p>29</p></td><td><p>SANTA MARIA DO HERVAL</p></td></tr><tr><td><p>30</p></td><td><p>SAO JOSE DO HORTENCIO</p></td></tr><tr><td><p>31</p></td><td><p>SAO JOSE DO SUL</p></td></tr><tr><td><p>32</p></td><td><p>SAO PEDRO DA SERRA</p></td></tr><tr><td><p>33</p></td><td><p>SAO SEBASTIAO DO CAI</p></td></tr><tr><td><p>34</p></td><td><p>SAPIRANGA</p></td></tr><tr><td><p>35</p></td><td><p>SAPUCAIA DO SUL</p></td></tr><tr><td><p>36</p></td><td><p>TABAI</p></td></tr><tr><td><p>37</p></td><td><p>TAQUARA</p></td></tr><tr><td><p>38</p></td><td><p>TRES COROAS</p></td></tr><tr><td><p>39</p></td><td><p>TUPANDI</p></td></tr></table>
+| 1 | ARARICA |
+| --- | --- |
+| 2 | BOM PRINCIPIO |
+| 3 | BROCHIER |
+| 4 | CAMPO BOM |
+| 5 | CAPELA DE SANTANA |
+| 6 | DOIS IRMAOS |
+| 7 | ESTANCIA VELHA |
+| 8 | ESTEIO |
+| 9 | HARMONIA |
+| 10 | IGREJINHA |
+| 11 | IVOTI |
+| 12 | LINDOLFO COLLOR |
+| 13 | LINHA NOVA |
+| 14 | MARATA |
+| 15 | MONTENEGRO |
+| 16 | MORRO REUTER |
+| 17 | NOVA HARTZ |
+| 18 | NOVO HAMBURGO |
+| 19 | PARECI NOVO |
+| 20 | PAROBE |
+| 21 | PAVERAMA |
+| 22 | PICADA CAFE |
+| 23 | POCO DAS ANTAS |
+| 24 | PORTAO |
+| 25 | PRESIDENTE LUCENA |
+| 26 | RIOZINHO |
+| 27 | ROLANTE |
+| 28 | SALVADOR DO SUL |
+| 29 | SANTA MARIA DO HERVAL |
+| 30 | SAO JOSE DO HORTENCIO |
+| 31 | SAO JOSE DO SUL |
+| 32 | SAO PEDRO DA SERRA |
+| 33 | SAO SEBASTIAO DO CAI |
+| 34 | SAPIRANGA |
+| 35 | SAPUCAIA DO SUL |
+| 36 | TABAI |
+| 37 | TAQUARA |
+| 38 | TRES COROAS |
+| 39 | TUPANDI |
 
 PASSO FUNDO:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>AGUA SANTA</p></td></tr><tr><td><p>2</p></td><td><p>ALMIRANTE TAMANDARE DO SUL</p></td></tr><tr><td><p>3</p></td><td><p>ALPESTRE</p></td></tr><tr><td><p>4</p></td><td><p>ALTO ALEGRE</p></td></tr><tr><td><p>5</p></td><td><p>AMETISTA DO SUL</p></td></tr><tr><td><p>6</p></td><td><p>ANDRE DA ROCHA</p></td></tr><tr><td><p>7</p></td><td><p>ARATIBA</p></td></tr><tr><td><p>8</p></td><td><p>AUREA</p></td></tr><tr><td><p>9</p></td><td><p>BARAO DE COTEGIPE</p></td></tr><tr><td><p>10</p></td><td><p>BARRA DO GUARITA</p></td></tr><tr><td><p>11</p></td><td><p>BARRA DO RIO AZUL</p></td></tr><tr><td><p>12</p></td><td><p>BARRA FUNDA</p></td></tr><tr><td><p>13</p></td><td><p>BARRACAO</p></td></tr><tr><td><p>14</p></td><td><p>BENJAMIN CONSTANT DO SUL</p></td></tr><tr><td><p>15</p></td><td><p>BOA VISTA DAS MISSOES</p></td></tr><tr><td><p>16</p></td><td><p>BRAGA</p></td></tr><tr><td><p>17</p></td><td><p>CACIQUE DOBLE</p></td></tr><tr><td><p>18</p></td><td><p>CAICARA</p></td></tr><tr><td><p>19</p></td><td><p>CAMARGO</p></td></tr><tr><td><p>20</p></td><td><p>CAMPINAS DO SUL</p></td></tr><tr><td><p>21</p></td><td><p>CAMPOS BORGES</p></td></tr><tr><td><p>22</p></td><td><p>CAPAO BONITO DO SUL</p></td></tr><tr><td><p>23</p></td><td><p>CARAZINHO</p></td></tr><tr><td><p>24</p></td><td><p>CARLOS GOMES</p></td></tr><tr><td><p>25</p></td><td><p>CASCA</p></td></tr><tr><td><p>26</p></td><td><p>CASEIROS</p></td></tr><tr><td><p>27</p></td><td><p>CENTENARIO</p></td></tr><tr><td><p>28</p></td><td><p>CERRO GRANDE</p></td></tr><tr><td><p>29</p></td><td><p>CHAPADA</p></td></tr><tr><td><p>30</p></td><td><p>CHARRUA</p></td></tr><tr><td><p>31</p></td><td><p>CIRIACO</p></td></tr><tr><td><p>32</p></td><td><p>COLORADO</p></td></tr><tr><td><p>33</p></td><td><p>CONSTANTINA</p></td></tr><tr><td><p>34</p></td><td><p>COQUEIROS DO SUL</p></td></tr><tr><td><p>35</p></td><td><p>COXILHA</p></td></tr><tr><td><p>36</p></td><td><p>CRISTAL DO SUL</p></td></tr><tr><td><p>37</p></td><td><p>CRUZALTENSE</p></td></tr><tr><td><p>38</p></td><td><p>DAVID CANABARRO</p></td></tr><tr><td><p>39</p></td><td><p>DERRUBADAS</p></td></tr><tr><td><p>40</p></td><td><p>DOIS IRMAOS DAS MISSOES</p></td></tr><tr><td><p>41</p></td><td><p>ENGENHO VELHO</p></td></tr><tr><td><p>42</p></td><td><p>ENTRE RIOS DO SUL</p></td></tr><tr><td><p>43</p></td><td><p>EREBANGO</p></td></tr><tr><td><p>44</p></td><td><p>ERECHIM</p></td></tr><tr><td><p>45</p></td><td><p>ERNESTINA</p></td></tr><tr><td><p>46</p></td><td><p>ERVAL GRANDE</p></td></tr><tr><td><p>47</p></td><td><p>ERVAL SECO</p></td></tr><tr><td><p>48</p></td><td><p>ESPUMOSO</p></td></tr><tr><td><p>49</p></td><td><p>ESTACAO</p></td></tr><tr><td><p>50</p></td><td><p>FAXINALZINHO</p></td></tr><tr><td><p>51</p></td><td><p>FLORIANO PEIXOTO</p></td></tr><tr><td><p>52</p></td><td><p>FORTALEZA DOS VALOS</p></td></tr><tr><td><p>53</p></td><td><p>FREDERICO WESTPHALEN</p></td></tr><tr><td><p>54</p></td><td><p>GAURAMA</p></td></tr><tr><td><p>55</p></td><td><p>GENTIL</p></td></tr><tr><td><p>56</p></td><td><p>GETULIO VARGAS</p></td></tr><tr><td><p>57</p></td><td><p>GRAMADO DOS LOUREIROS</p></td></tr><tr><td><p>58</p></td><td><p>GUABIJU</p></td></tr><tr><td><p>59</p></td><td><p>GUAPORE</p></td></tr><tr><td><p>60</p></td><td><p>IBIACA</p></td></tr><tr><td><p>61</p></td><td><p>IBIRAIARAS</p></td></tr><tr><td><p>62</p></td><td><p>IBIRAPUITA</p></td></tr><tr><td><p>63</p></td><td><p>IBIRUBA</p></td></tr><tr><td><p>64</p></td><td><p>IPIRANGA DO SUL</p></td></tr><tr><td><p>65</p></td><td><p>IRAI</p></td></tr><tr><td><p>66</p></td><td><p>ITATIBA DO SUL</p></td></tr><tr><td><p>67</p></td><td><p>JABOTICABA</p></td></tr><tr><td><p>68</p></td><td><p>JACUIZINHO</p></td></tr><tr><td><p>69</p></td><td><p>JACUTINGA</p></td></tr><tr><td><p>70</p></td><td><p>LAGOA DOS TRES CANTOS</p></td></tr><tr><td><p>71</p></td><td><p>LAGOA VERMELHA</p></td></tr><tr><td><p>72</p></td><td><p>LAJEADO DO BUGRE</p></td></tr><tr><td><p>73</p></td><td><p>LIBERATO SALZANO</p></td></tr><tr><td><p>74</p></td><td><p>MACHADINHO</p></td></tr><tr><td><p>75</p></td><td><p>MARAU</p></td></tr><tr><td><p>76</p></td><td><p>MARCELINO RAMOS</p></td></tr><tr><td><p>77</p></td><td><p>MARIANO MORO</p></td></tr><tr><td><p>78</p></td><td><p>MATO CASTELHANO</p></td></tr><tr><td><p>79</p></td><td><p>MAXIMILIANO DE ALMEIDA</p></td></tr><tr><td><p>80</p></td><td><p>MIRAGUAI</p></td></tr><tr><td><p>81</p></td><td><p>MONTAURI</p></td></tr><tr><td><p>82</p></td><td><p>MORMACO</p></td></tr><tr><td><p>83</p></td><td><p>MULITERNO</p></td></tr><tr><td><p>84</p></td><td><p>NAO-ME-TOQUE</p></td></tr><tr><td><p>85</p></td><td><p>NICOLAU VERGUEIRO</p></td></tr><tr><td><p>86</p></td><td><p>NONOAI</p></td></tr><tr><td><p>87</p></td><td><p>NOVA ALVORADA</p></td></tr><tr><td><p>88</p></td><td><p>NOVA ARACA</p></td></tr><tr><td><p>89</p></td><td><p>NOVA BOA VISTA</p></td></tr><tr><td><p>90</p></td><td><p>NOVO BARREIRO</p></td></tr><tr><td><p>91</p></td><td><p>NOVO TIRADENTES</p></td></tr><tr><td><p>92</p></td><td><p>NOVO XINGU</p></td></tr><tr><td><p>93</p></td><td><p>PAIM FILHO</p></td></tr><tr><td><p>94</p></td><td><p>PALMEIRA DAS MISSOES</p></td></tr><tr><td><p>95</p></td><td><p>PALMITINHO</p></td></tr><tr><td><p>96</p></td><td><p>PARAI</p></td></tr><tr><td><p>97</p></td><td><p>PASSO FUNDO</p></td></tr><tr><td><p>98</p></td><td><p>PAULO BENTO</p></td></tr><tr><td><p>99</p></td><td><p>PINHAL</p></td></tr><tr><td><p>100</p></td><td><p>PINHEIRINHO DO VALE</p></td></tr><tr><td><p>101</p></td><td><p>PLANALTO</p></td></tr><tr><td><p>102</p></td><td><p>PONTAO</p></td></tr><tr><td><p>103</p></td><td><p>PONTE PRETA</p></td></tr><tr><td><p>104</p></td><td><p>QUATRO IRMAOS</p></td></tr><tr><td><p>105</p></td><td><p>QUINZE DE NOVEMBRO</p></td></tr><tr><td><p>106</p></td><td><p>REDENTORA</p></td></tr><tr><td><p>107</p></td><td><p>RIO DOS INDIOS</p></td></tr><tr><td><p>108</p></td><td><p>RODEIO BONITO</p></td></tr><tr><td><p>109</p></td><td><p>RONDA ALTA</p></td></tr><tr><td><p>110</p></td><td><p>RONDINHA</p></td></tr><tr><td><p>111</p></td><td><p>SAGRADA FAMILIA</p></td></tr><tr><td><p>112</p></td><td><p>SALDANHA MARINHO</p></td></tr><tr><td><p>113</p></td><td><p>SALTO DO JACUI</p></td></tr><tr><td><p>114</p></td><td><p>SANANDUVA</p></td></tr><tr><td><p>115</p></td><td><p>SANTA BARBARA DO SUL</p></td></tr><tr><td><p>116</p></td><td><p>SANTA CECILIA DO SUL</p></td></tr><tr><td><p>117</p></td><td><p>SANTO ANTONIO DO PALMA</p></td></tr><tr><td><p>118</p></td><td><p>SANTO ANTONIO DO PLANALTO</p></td></tr><tr><td><p>119</p></td><td><p>SANTO EXPEDITO DO SUL</p></td></tr><tr><td><p>120</p></td><td><p>SAO DOMINGOS DO SUL</p></td></tr><tr><td><p>121</p></td><td><p>SAO JOAO DA URTIGA</p></td></tr><tr><td><p>122</p></td><td><p>SAO JORGE</p></td></tr><tr><td><p>123</p></td><td><p>SAO JOSE DAS MISSOES</p></td></tr><tr><td><p>124</p></td><td><p>SAO JOSE DO OURO</p></td></tr><tr><td><p>125</p></td><td><p>SAO PEDRO DAS MISSOES</p></td></tr><tr><td><p>126</p></td><td><p>SAO VALENTIM</p></td></tr><tr><td><p>127</p></td><td><p>SARANDI</p></td></tr><tr><td><p>128</p></td><td><p>SEBERI</p></td></tr><tr><td><p>129</p></td><td><p>SELBACH</p></td></tr><tr><td><p>130</p></td><td><p>SERAFINA CORREA</p></td></tr><tr><td><p>131</p></td><td><p>SERTAO</p></td></tr><tr><td><p>132</p></td><td><p>SEVERIANO DE ALMEIDA</p></td></tr><tr><td><p>133</p></td><td><p>SOLEDADE</p></td></tr><tr><td><p>134</p></td><td><p>TAPEJARA</p></td></tr><tr><td><p>135</p></td><td><p>TAPERA</p></td></tr><tr><td><p>136</p></td><td><p>TAQUARUCU DO SUL</p></td></tr><tr><td><p>137</p></td><td><p>TENENTE PORTELA</p></td></tr><tr><td><p>138</p></td><td><p>TIO HUGO</p></td></tr><tr><td><p>139</p></td><td><p>TRES ARROIOS</p></td></tr><tr><td><p>140</p></td><td><p>TRES PALMEIRAS</p></td></tr><tr><td><p>141</p></td><td><p>TRINDADE DO SUL</p></td></tr><tr><td><p>142</p></td><td><p>TUPANCI DO SUL</p></td></tr><tr><td><p>143</p></td><td><p>UNIAO DA SERRA</p></td></tr><tr><td><p>144</p></td><td><p>VANINI</p></td></tr><tr><td><p>145</p></td><td><p>VIADUTOS</p></td></tr><tr><td><p>146</p></td><td><p>VICENTE DUTRA</p></td></tr><tr><td><p>147</p></td><td><p>VICTOR GRAEFF</p></td></tr><tr><td><p>148</p></td><td><p>VILA LANGARO</p></td></tr><tr><td><p>149</p></td><td><p>VILA MARIA</p></td></tr><tr><td><p>150</p></td><td><p>VISTA ALEGRE</p></td></tr><tr><td><p>151</p></td><td><p>VISTA GAUCHA</p></td></tr></table>
+| 1 | AGUA SANTA |
+| --- | --- |
+| 2 | ALMIRANTE TAMANDARE DO SUL |
+| 3 | ALPESTRE |
+| 4 | ALTO ALEGRE |
+| 5 | AMETISTA DO SUL |
+| 6 | ANDRE DA ROCHA |
+| 7 | ARATIBA |
+| 8 | AUREA |
+| 9 | BARAO DE COTEGIPE |
+| 10 | BARRA DO GUARITA |
+| 11 | BARRA DO RIO AZUL |
+| 12 | BARRA FUNDA |
+| 13 | BARRACAO |
+| 14 | BENJAMIN CONSTANT DO SUL |
+| 15 | BOA VISTA DAS MISSOES |
+| 16 | BRAGA |
+| 17 | CACIQUE DOBLE |
+| 18 | CAICARA |
+| 19 | CAMARGO |
+| 20 | CAMPINAS DO SUL |
+| 21 | CAMPOS BORGES |
+| 22 | CAPAO BONITO DO SUL |
+| 23 | CARAZINHO |
+| 24 | CARLOS GOMES |
+| 25 | CASCA |
+| 26 | CASEIROS |
+| 27 | CENTENARIO |
+| 28 | CERRO GRANDE |
+| 29 | CHAPADA |
+| 30 | CHARRUA |
+| 31 | CIRIACO |
+| 32 | COLORADO |
+| 33 | CONSTANTINA |
+| 34 | COQUEIROS DO SUL |
+| 35 | COXILHA |
+| 36 | CRISTAL DO SUL |
+| 37 | CRUZALTENSE |
+| 38 | DAVID CANABARRO |
+| 39 | DERRUBADAS |
+| 40 | DOIS IRMAOS DAS MISSOES |
+| 41 | ENGENHO VELHO |
+| 42 | ENTRE RIOS DO SUL |
+| 43 | EREBANGO |
+| 44 | ERECHIM |
+| 45 | ERNESTINA |
+| 46 | ERVAL GRANDE |
+| 47 | ERVAL SECO |
+| 48 | ESPUMOSO |
+| 49 | ESTACAO |
+| 50 | FAXINALZINHO |
+| 51 | FLORIANO PEIXOTO |
+| 52 | FORTALEZA DOS VALOS |
+| 53 | FREDERICO WESTPHALEN |
+| 54 | GAURAMA |
+| 55 | GENTIL |
+| 56 | GETULIO VARGAS |
+| 57 | GRAMADO DOS LOUREIROS |
+| 58 | GUABIJU |
+| 59 | GUAPORE |
+| 60 | IBIACA |
+| 61 | IBIRAIARAS |
+| 62 | IBIRAPUITA |
+| 63 | IBIRUBA |
+| 64 | IPIRANGA DO SUL |
+| 65 | IRAI |
+| 66 | ITATIBA DO SUL |
+| 67 | JABOTICABA |
+| 68 | JACUIZINHO |
+| 69 | JACUTINGA |
+| 70 | LAGOA DOS TRES CANTOS |
+| 71 | LAGOA VERMELHA |
+| 72 | LAJEADO DO BUGRE |
+| 73 | LIBERATO SALZANO |
+| 74 | MACHADINHO |
+| 75 | MARAU |
+| 76 | MARCELINO RAMOS |
+| 77 | MARIANO MORO |
+| 78 | MATO CASTELHANO |
+| 79 | MAXIMILIANO DE ALMEIDA |
+| 80 | MIRAGUAI |
+| 81 | MONTAURI |
+| 82 | MORMACO |
+| 83 | MULITERNO |
+| 84 | NAO-ME-TOQUE |
+| 85 | NICOLAU VERGUEIRO |
+| 86 | NONOAI |
+| 87 | NOVA ALVORADA |
+| 88 | NOVA ARACA |
+| 89 | NOVA BOA VISTA |
+| 90 | NOVO BARREIRO |
+| 91 | NOVO TIRADENTES |
+| 92 | NOVO XINGU |
+| 93 | PAIM FILHO |
+| 94 | PALMEIRA DAS MISSOES |
+| 95 | PALMITINHO |
+| 96 | PARAI |
+| 97 | PASSO FUNDO |
+| 98 | PAULO BENTO |
+| 99 | PINHAL |
+| 100 | PINHEIRINHO DO VALE |
+| 101 | PLANALTO |
+| 102 | PONTAO |
+| 103 | PONTE PRETA |
+| 104 | QUATRO IRMAOS |
+| 105 | QUINZE DE NOVEMBRO |
+| 106 | REDENTORA |
+| 107 | RIO DOS INDIOS |
+| 108 | RODEIO BONITO |
+| 109 | RONDA ALTA |
+| 110 | RONDINHA |
+| 111 | SAGRADA FAMILIA |
+| 112 | SALDANHA MARINHO |
+| 113 | SALTO DO JACUI |
+| 114 | SANANDUVA |
+| 115 | SANTA BARBARA DO SUL |
+| 116 | SANTA CECILIA DO SUL |
+| 117 | SANTO ANTONIO DO PALMA |
+| 118 | SANTO ANTONIO DO PLANALTO |
+| 119 | SANTO EXPEDITO DO SUL |
+| 120 | SAO DOMINGOS DO SUL |
+| 121 | SAO JOAO DA URTIGA |
+| 122 | SAO JORGE |
+| 123 | SAO JOSE DAS MISSOES |
+| 124 | SAO JOSE DO OURO |
+| 125 | SAO PEDRO DAS MISSOES |
+| 126 | SAO VALENTIM |
+| 127 | SARANDI |
+| 128 | SEBERI |
+| 129 | SELBACH |
+| 130 | SERAFINA CORREA |
+| 131 | SERTAO |
+| 132 | SEVERIANO DE ALMEIDA |
+| 133 | SOLEDADE |
+| 134 | TAPEJARA |
+| 135 | TAPERA |
+| 136 | TAQUARUCU DO SUL |
+| 137 | TENENTE PORTELA |
+| 138 | TIO HUGO |
+| 139 | TRES ARROIOS |
+| 140 | TRES PALMEIRAS |
+| 141 | TRINDADE DO SUL |
+| 142 | TUPANCI DO SUL |
+| 143 | UNIAO DA SERRA |
+| 144 | VANINI |
+| 145 | VIADUTOS |
+| 146 | VICENTE DUTRA |
+| 147 | VICTOR GRAEFF |
+| 148 | VILA LANGARO |
+| 149 | VILA MARIA |
+| 150 | VISTA ALEGRE |
+| 151 | VISTA GAUCHA |
 
 PELOTAS:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ACEGUA</p></td></tr><tr><td><p>2</p></td><td><p>AMARAL FERRADOR</p></td></tr><tr><td><p>3</p></td><td><p>ARAMBARE</p></td></tr><tr><td><p>4</p></td><td><p>ARROIO DO PADRE</p></td></tr><tr><td><p>5</p></td><td><p>ARROIO GRANDE</p></td></tr><tr><td><p>6</p></td><td><p>CAMAQUA</p></td></tr><tr><td><p>7</p></td><td><p>CANDIOTA</p></td></tr><tr><td><p>8</p></td><td><p>CANGUCU</p></td></tr><tr><td><p>9</p></td><td><p>CAPAO DO LEAO</p></td></tr><tr><td><p>10</p></td><td><p>CERRITO</p></td></tr><tr><td><p>11</p></td><td><p>CHUI</p></td></tr><tr><td><p>12</p></td><td><p>CHUVISCA</p></td></tr><tr><td><p>13</p></td><td><p>CRISTAL</p></td></tr><tr><td><p>14</p></td><td><p>DOM FELICIANO</p></td></tr><tr><td><p>15</p></td><td><p>HERVAL</p></td></tr><tr><td><p>16</p></td><td><p>HULHA NEGRA</p></td></tr><tr><td><p>17</p></td><td><p>JAGUARAO</p></td></tr><tr><td><p>18</p></td><td><p>MORRO REDONDO</p></td></tr><tr><td><p>19</p></td><td><p>PEDRAS ALTAS</p></td></tr><tr><td><p>20</p></td><td><p>PEDRO OSORIO</p></td></tr><tr><td><p>21</p></td><td><p>PELOTAS</p></td></tr><tr><td><p>22</p></td><td><p>PINHEIRO MACHADO</p></td></tr><tr><td><p>23</p></td><td><p>PIRATINI</p></td></tr><tr><td><p>24</p></td><td><p>SANTA VITORIA DO PALMAR</p></td></tr><tr><td><p>25</p></td><td><p>SANTANA DA BOA VISTA</p></td></tr><tr><td><p>26</p></td><td><p>SAO JOSE DO NORTE</p></td></tr><tr><td><p>27</p></td><td><p>SAO LOURENCO DO SUL</p></td></tr><tr><td><p>28</p></td><td><p>TURUCU</p></td></tr></table>
+| 1 | ACEGUA |
+| --- | --- |
+| 2 | AMARAL FERRADOR |
+| 3 | ARAMBARE |
+| 4 | ARROIO DO PADRE |
+| 5 | ARROIO GRANDE |
+| 6 | CAMAQUA |
+| 7 | CANDIOTA |
+| 8 | CANGUCU |
+| 9 | CAPAO DO LEAO |
+| 10 | CERRITO |
+| 11 | CHUI |
+| 12 | CHUVISCA |
+| 13 | CRISTAL |
+| 14 | DOM FELICIANO |
+| 15 | HERVAL |
+| 16 | HULHA NEGRA |
+| 17 | JAGUARAO |
+| 18 | MORRO REDONDO |
+| 19 | PEDRAS ALTAS |
+| 20 | PEDRO OSORIO |
+| 21 | PELOTAS |
+| 22 | PINHEIRO MACHADO |
+| 23 | PIRATINI |
+| 24 | SANTA VITORIA DO PALMAR |
+| 25 | SANTANA DA BOA VISTA |
+| 26 | SAO JOSE DO NORTE |
+| 27 | SAO LOURENCO DO SUL |
+| 28 | TURUCU |
 
 RIO GRANDE:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>RIO GRANDE</p></td></tr></table>
+| 1 | RIO GRANDE |
+| --- | --- |
 
 SANTA CRUZ DO SUL:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>SANTA CRUZ DO SUL</p></td></tr></table>
+| 1 | SANTA CRUZ DO SUL |
+| --- | --- |
 
 SANTA MARIA:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>AGUDO</p></td></tr><tr><td><p>2</p></td><td><p>CACAPAVA DO SUL</p></td></tr><tr><td><p>3</p></td><td><p>CACEQUI</p></td></tr><tr><td><p>4</p></td><td><p>CAPAO DO CIPO</p></td></tr><tr><td><p>5</p></td><td><p>DILERMANDO DE AGUIAR</p></td></tr><tr><td><p>6</p></td><td><p>DONA FRANCISCA</p></td></tr><tr><td><p>7</p></td><td><p>FAXINAL DO SOTURNO</p></td></tr><tr><td><p>8</p></td><td><p>FORMIGUEIRO</p></td></tr><tr><td><p>9</p></td><td><p>ITAARA</p></td></tr><tr><td><p>10</p></td><td><p>IVORA</p></td></tr><tr><td><p>11</p></td><td><p>JAGUARI</p></td></tr><tr><td><p>12</p></td><td><p>JARI</p></td></tr><tr><td><p>13</p></td><td><p>JULIO DE CASTILHOS</p></td></tr><tr><td><p>14</p></td><td><p>LAVRAS DO SUL</p></td></tr><tr><td><p>15</p></td><td><p>MATA</p></td></tr><tr><td><p>16</p></td><td><p>NOVA ESPERANCA DO SUL</p></td></tr><tr><td><p>17</p></td><td><p>NOVA PALMA</p></td></tr><tr><td><p>18</p></td><td><p>PARAISO DO SUL</p></td></tr><tr><td><p>19</p></td><td><p>PINHAL GRANDE</p></td></tr><tr><td><p>20</p></td><td><p>QUEVEDOS</p></td></tr><tr><td><p>21</p></td><td><p>RESTINGA SECA</p></td></tr><tr><td><p>22</p></td><td><p>ROSARIO DO SUL</p></td></tr><tr><td><p>23</p></td><td><p>SANTA MARGARIDA DO SUL</p></td></tr><tr><td><p>24</p></td><td><p>SANTA MARIA</p></td></tr><tr><td><p>25</p></td><td><p>SANTIAGO</p></td></tr><tr><td><p>26</p></td><td><p>SAO FRANCISCO DE ASSIS</p></td></tr><tr><td><p>27</p></td><td><p>SAO GABRIEL</p></td></tr><tr><td><p>28</p></td><td><p>SAO JOAO DO POLESINE</p></td></tr><tr><td><p>29</p></td><td><p>SAO MARTINHO DA SERRA</p></td></tr><tr><td><p>30</p></td><td><p>SAO PEDRO DO SUL</p></td></tr><tr><td><p>31</p></td><td><p>SAO SEPE</p></td></tr><tr><td><p>32</p></td><td><p>SAO VICENTE DO SUL</p></td></tr><tr><td><p>33</p></td><td><p>SILVEIRA MARTINS</p></td></tr><tr><td><p>34</p></td><td><p>TOROPI</p></td></tr><tr><td><p>35</p></td><td><p>TUPANCIRETA</p></td></tr><tr><td><p>36</p></td><td><p>UNISTALDA</p></td></tr><tr><td><p>37</p></td><td><p>VILA NOVA DO SUL</p></td></tr></table>
+| 1 | AGUDO |
+| --- | --- |
+| 2 | CACAPAVA DO SUL |
+| 3 | CACEQUI |
+| 4 | CAPAO DO CIPO |
+| 5 | DILERMANDO DE AGUIAR |
+| 6 | DONA FRANCISCA |
+| 7 | FAXINAL DO SOTURNO |
+| 8 | FORMIGUEIRO |
+| 9 | ITAARA |
+| 10 | IVORA |
+| 11 | JAGUARI |
+| 12 | JARI |
+| 13 | JULIO DE CASTILHOS |
+| 14 | LAVRAS DO SUL |
+| 15 | MATA |
+| 16 | NOVA ESPERANCA DO SUL |
+| 17 | NOVA PALMA |
+| 18 | PARAISO DO SUL |
+| 19 | PINHAL GRANDE |
+| 20 | QUEVEDOS |
+| 21 | RESTINGA SECA |
+| 22 | ROSARIO DO SUL |
+| 23 | SANTA MARGARIDA DO SUL |
+| 24 | SANTA MARIA |
+| 25 | SANTIAGO |
+| 26 | SAO FRANCISCO DE ASSIS |
+| 27 | SAO GABRIEL |
+| 28 | SAO JOAO DO POLESINE |
+| 29 | SAO MARTINHO DA SERRA |
+| 30 | SAO PEDRO DO SUL |
+| 31 | SAO SEPE |
+| 32 | SAO VICENTE DO SUL |
+| 33 | SILVEIRA MARTINS |
+| 34 | TOROPI |
+| 35 | TUPANCIRETA |
+| 36 | UNISTALDA |
+| 37 | VILA NOVA DO SUL |
 
 SANTO ANGELO:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>AJURICABA</p></td></tr><tr><td><p>2</p></td><td><p>ALECRIM</p></td></tr><tr><td><p>3</p></td><td><p>ALEGRIA</p></td></tr><tr><td><p>4</p></td><td><p>AUGUSTO PESTANA</p></td></tr><tr><td><p>5</p></td><td><p>BOA VISTA DO BURICA</p></td></tr><tr><td><p>6</p></td><td><p>BOA VISTA DO CADEADO</p></td></tr><tr><td><p>7</p></td><td><p>BOA VISTA DO INCRA</p></td></tr><tr><td><p>8</p></td><td><p>BOM PROGRESSO</p></td></tr><tr><td><p>9</p></td><td><p>BOSSOROCA</p></td></tr><tr><td><p>10</p></td><td><p>BOZANO</p></td></tr><tr><td><p>11</p></td><td><p>CAIBATE</p></td></tr><tr><td><p>12</p></td><td><p>CAMPINA DAS MISSOES</p></td></tr><tr><td><p>13</p></td><td><p>CAMPO NOVO</p></td></tr><tr><td><p>14</p></td><td><p>CANDIDO GODOI</p></td></tr><tr><td><p>15</p></td><td><p>CATUIPE</p></td></tr><tr><td><p>16</p></td><td><p>CERRO LARGO</p></td></tr><tr><td><p>17</p></td><td><p>CHIAPETTA</p></td></tr><tr><td><p>18</p></td><td><p>CONDOR</p></td></tr><tr><td><p>19</p></td><td><p>CORONEL BARROS</p></td></tr><tr><td><p>20</p></td><td><p>CORONEL BICACO</p></td></tr><tr><td><p>21</p></td><td><p>CRISSIUMAL</p></td></tr><tr><td><p>22</p></td><td><p>CRUZ ALTA</p></td></tr><tr><td><p>23</p></td><td><p>DEZESSEIS DE NOVEMBRO</p></td></tr><tr><td><p>24</p></td><td><p>DOUTOR MAURICIO CARDOSO</p></td></tr><tr><td><p>25</p></td><td><p>ENTRE IJUIS</p></td></tr><tr><td><p>26</p></td><td><p>ESPERANCA DO SUL</p></td></tr><tr><td><p>27</p></td><td><p>EUGENIO DE CASTRO</p></td></tr><tr><td><p>28</p></td><td><p>GARRUCHOS</p></td></tr><tr><td><p>29</p></td><td><p>GIRUA</p></td></tr><tr><td><p>30</p></td><td><p>GUARANI DAS MISSOES</p></td></tr><tr><td><p>31</p></td><td><p>HORIZONTINA</p></td></tr><tr><td><p>32</p></td><td><p>HUMAITA</p></td></tr><tr><td><p>33</p></td><td><p>INDEPENDENCIA</p></td></tr><tr><td><p>34</p></td><td><p>INHACORA</p></td></tr><tr><td><p>35</p></td><td><p>JOIA</p></td></tr><tr><td><p>36</p></td><td><p>MATO QUEIMADO</p></td></tr><tr><td><p>37</p></td><td><p>NOVA CANDELARIA</p></td></tr><tr><td><p>38</p></td><td><p>NOVA RAMADA</p></td></tr><tr><td><p>39</p></td><td><p>NOVO MACHADO</p></td></tr><tr><td><p>40</p></td><td><p>PANAMBI</p></td></tr><tr><td><p>41</p></td><td><p>PEJUCARA</p></td></tr><tr><td><p>42</p></td><td><p>PIRAPO</p></td></tr><tr><td><p>43</p></td><td><p>PORTO LUCENA</p></td></tr><tr><td><p>44</p></td><td><p>PORTO MAUA</p></td></tr><tr><td><p>45</p></td><td><p>PORTO VERA CRUZ</p></td></tr><tr><td><p>46</p></td><td><p>PORTO XAVIER</p></td></tr><tr><td><p>47</p></td><td><p>ROLADOR</p></td></tr><tr><td><p>48</p></td><td><p>ROQUE GONZALES</p></td></tr><tr><td><p>49</p></td><td><p>SALVADOR DAS MISSOES</p></td></tr><tr><td><p>50</p></td><td><p>SANTA ROSA</p></td></tr><tr><td><p>51</p></td><td><p>SANTO ANGELO</p></td></tr><tr><td><p>52</p></td><td><p>SANTO ANTONIO DAS MISSOES</p></td></tr><tr><td><p>53</p></td><td><p>SANTO AUGUSTO</p></td></tr><tr><td><p>54</p></td><td><p>SANTO CRISTO</p></td></tr><tr><td><p>55</p></td><td><p>SAO JOSE DO INHACORA</p></td></tr><tr><td><p>56</p></td><td><p>SAO LUIZ GONZAGA</p></td></tr><tr><td><p>57</p></td><td><p>SAO MARTINHO</p></td></tr><tr><td><p>58</p></td><td><p>SAO MIGUEL DAS MISSOES</p></td></tr><tr><td><p>59</p></td><td><p>SAO NICOLAU</p></td></tr><tr><td><p>60</p></td><td><p>SAO PAULO DAS MISSOES</p></td></tr><tr><td><p>61</p></td><td><p>SAO PEDRO DO BUTIA</p></td></tr><tr><td><p>62</p></td><td><p>SAO VALERIO DO SUL</p></td></tr><tr><td><p>63</p></td><td><p>SEDE NOVA</p></td></tr><tr><td><p>64</p></td><td><p>SENADOR SALGADO FILHO</p></td></tr><tr><td><p>65</p></td><td><p>SETE DE SETEMBRO</p></td></tr><tr><td><p>66</p></td><td><p>TIRADENTES DO SUL</p></td></tr><tr><td><p>67</p></td><td><p>TRES DE MAIO</p></td></tr><tr><td><p>68</p></td><td><p>TRES PASSOS</p></td></tr><tr><td><p>69</p></td><td><p>TUCUNDUVA</p></td></tr><tr><td><p>70</p></td><td><p>TUPARENDI</p></td></tr><tr><td><p>71</p></td><td><p>UBIRETAMA</p></td></tr><tr><td><p>72</p></td><td><p>VITORIA DAS MISSOES</p></td></tr></table>
+| 1 | AJURICABA |
+| --- | --- |
+| 2 | ALECRIM |
+| 3 | ALEGRIA |
+| 4 | AUGUSTO PESTANA |
+| 5 | BOA VISTA DO BURICA |
+| 6 | BOA VISTA DO CADEADO |
+| 7 | BOA VISTA DO INCRA |
+| 8 | BOM PROGRESSO |
+| 9 | BOSSOROCA |
+| 10 | BOZANO |
+| 11 | CAIBATE |
+| 12 | CAMPINA DAS MISSOES |
+| 13 | CAMPO NOVO |
+| 14 | CANDIDO GODOI |
+| 15 | CATUIPE |
+| 16 | CERRO LARGO |
+| 17 | CHIAPETTA |
+| 18 | CONDOR |
+| 19 | CORONEL BARROS |
+| 20 | CORONEL BICACO |
+| 21 | CRISSIUMAL |
+| 22 | CRUZ ALTA |
+| 23 | DEZESSEIS DE NOVEMBRO |
+| 24 | DOUTOR MAURICIO CARDOSO |
+| 25 | ENTRE IJUIS |
+| 26 | ESPERANCA DO SUL |
+| 27 | EUGENIO DE CASTRO |
+| 28 | GARRUCHOS |
+| 29 | GIRUA |
+| 30 | GUARANI DAS MISSOES |
+| 31 | HORIZONTINA |
+| 32 | HUMAITA |
+| 33 | INDEPENDENCIA |
+| 34 | INHACORA |
+| 35 | JOIA |
+| 36 | MATO QUEIMADO |
+| 37 | NOVA CANDELARIA |
+| 38 | NOVA RAMADA |
+| 39 | NOVO MACHADO |
+| 40 | PANAMBI |
+| 41 | PEJUCARA |
+| 42 | PIRAPO |
+| 43 | PORTO LUCENA |
+| 44 | PORTO MAUA |
+| 45 | PORTO VERA CRUZ |
+| 46 | PORTO XAVIER |
+| 47 | ROLADOR |
+| 48 | ROQUE GONZALES |
+| 49 | SALVADOR DAS MISSOES |
+| 50 | SANTA ROSA |
+| 51 | SANTO ANGELO |
+| 52 | SANTO ANTONIO DAS MISSOES |
+| 53 | SANTO AUGUSTO |
+| 54 | SANTO CRISTO |
+| 55 | SAO JOSE DO INHACORA |
+| 56 | SAO LUIZ GONZAGA |
+| 57 | SAO MARTINHO |
+| 58 | SAO MIGUEL DAS MISSOES |
+| 59 | SAO NICOLAU |
+| 60 | SAO PAULO DAS MISSOES |
+| 61 | SAO PEDRO DO BUTIA |
+| 62 | SAO VALERIO DO SUL |
+| 63 | SEDE NOVA |
+| 64 | SENADOR SALGADO FILHO |
+| 65 | SETE DE SETEMBRO |
+| 66 | TIRADENTES DO SUL |
+| 67 | TRES DE MAIO |
+| 68 | TRES PASSOS |
+| 69 | TUCUNDUVA |
+| 70 | TUPARENDI |
+| 71 | UBIRETAMA |
+| 72 | VITORIA DAS MISSOES |
 
 SÃO LEOPOLDO:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>SAO LEOPOLDO</p></td></tr></table>
+| 1 | SAO LEOPOLDO |
+| --- | --- |
 
 URUGUAIANA:
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>ALEGRETE</p></td></tr><tr><td><p>2</p></td><td><p>BARRA DO QUARAI</p></td></tr></table>
+| 1 | ALEGRETE |
+| --- | --- |
+| 2 | BARRA DO QUARAI |

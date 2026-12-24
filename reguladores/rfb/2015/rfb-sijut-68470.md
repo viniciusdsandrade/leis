@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68470/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68470"
-sha256_texto: "8bc2957cea87a2fd8eec18d47a48f03355e6a2a089c9f3dd7bd0d0355af359cc"
+sha256_texto: "95adbbc582e7a3b1feba5945f17d047b41112e45ad7ca071587b0b2dc7b277c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 81, de 9 de outubro de 2015
@@ -25,7 +25,12 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE - RS, no uso das
 
 DECLARA baixada de ofício a inscrição no CNPJ tendo em vista o cancelamento do registro no respectivo órgão competente, nos termos do inciso IV do art. 27 da IN RFB nº 1.470, de 30 de maio de 2014, de,
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>H  			HAUSER CIA LTDA - ME-</p>  		</td>  		<td>  			<p>92.761.931/0001-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MULTI  			ADMINISTRACAO E PARTICIPACOES LTDA</p>  		</td>  		<td>  			<p>90.340.951/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IMEXPORT-IMPORT,EXPORTACAO  			E COMERCIO LTDA – ME</p>  		</td>  		<td>  			<p>91.188.805/0001-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HELICOPTER  			ASSES E REPRES AERONAUTICAS LTDA</p>  		</td>  		<td>  			<p>00.617.433/0001-90</p>  		</td>  	</tr>  </table>
+|  | CNPJ |
+| --- | --- |
+| H HAUSER CIA LTDA - ME- | 92.761.931/0001-20 |
+| MULTI ADMINISTRACAO E PARTICIPACOES LTDA | 90.340.951/0001-00 |
+| IMEXPORT-IMPORT,EXPORTACAO E COMERCIO LTDA – ME | 91.188.805/0001-66 |
+| HELICOPTER ASSES E REPRES AERONAUTICAS LTDA | 00.617.433/0001-90 |
 
 A baixa a que se refere este Ato Declaratório terá efeito a partir da data da publicação no Diário Oficial da União.
 

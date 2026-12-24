@@ -73,4 +73,42 @@ Manaus, AM, 30 de setembro de 2005.
 
 ANEXO ÚNICO
 
-<table><tr><td>            <p>     1-FILIAL CUIABÁ     <br>     Rua P Quadra 15 Distrito Industrial - Cuiabá – MT     <br>     Inscrição Estadual n. 13.200.275-8     <br>     CNPJ n. 77.294.254/0035-33    </p>   </td>  </tr><tr><td>            <p>     2-FILIAL BRASNORTE     <br>     Rodovia MT 170, Km 180 Zona Rural – Brasnorte - MT     <br>     Inscrição Estadual n. 13.193.686-7     <br>     CNPJ n.77.294.254/0031-00    </p>   </td>  </tr><tr><td>            <p>     3-FILIAL CAMPOS DE JÚLIO     <br>     Rodovia MT 235, Km 195 - Campos de Júlio – MT     <br>     Inscrição Estadual n. 13.053.551-6     <br>     CNPJ n. 77.294.254/0010-85.    </p>   </td>  </tr><tr><td>            <p>     4-FILIAL CAMPO NOVO DO PARECIS     <br>     Rodovia MT 170, Km 74 - Campo Novo do Parecis - MT     <br>     Inscrição Estadual n. 13.056.071-5     <br>     CNPJ n. 77.294.254/0007-80    </p>   </td>  </tr><tr><td>            <p>     5-FILIAL SAPEZAL     <br>     Rodovia MT 235, Km 121,5 – Sapezal - MT     <br>     Inscrição Estadual n. 13.076.269-5     <br>     CNPJ n.77.294.254/0011-66    </p>   </td>  </tr></table>
+1-FILIAL CUIABÁ
+
+Rua P Quadra 15 Distrito Industrial - Cuiabá – MT
+
+Inscrição Estadual n. 13.200.275-8
+
+CNPJ n. 77.294.254/0035-33
+
+2-FILIAL BRASNORTE
+
+Rodovia MT 170, Km 180 Zona Rural – Brasnorte - MT
+
+Inscrição Estadual n. 13.193.686-7
+
+CNPJ n.77.294.254/0031-00
+
+3-FILIAL CAMPOS DE JÚLIO
+
+Rodovia MT 235, Km 195 - Campos de Júlio – MT
+
+Inscrição Estadual n. 13.053.551-6
+
+CNPJ n. 77.294.254/0010-85.
+
+4-FILIAL CAMPO NOVO DO PARECIS
+
+Rodovia MT 170, Km 74 - Campo Novo do Parecis - MT
+
+Inscrição Estadual n. 13.056.071-5
+
+CNPJ n. 77.294.254/0007-80
+
+5-FILIAL SAPEZAL
+
+Rodovia MT 235, Km 121,5 – Sapezal - MT
+
+Inscrição Estadual n. 13.076.269-5
+
+CNPJ n.77.294.254/0011-66

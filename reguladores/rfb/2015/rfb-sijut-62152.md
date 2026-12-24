@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62152/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62152/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62152"
-sha256_texto: "774532452ea9671d2546595fead63197e7ecdce7ffe4bb0588a27fcf384fae38"
+sha256_texto: "573d441502e77aaa388f6b5d3fc67db42c9d7e6d1ffea86c2de11e1ffb7c6599"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 28, de 2 de março de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			EUGÊNIA ARAÚJO DICKERHOF - ME</p>  		</td>  		<td>  			<p>05.379.878/0001-01</p>  		</td>  		<td>  			<p>19515.721076/2014-12</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| MARIA EUGÊNIA ARAÚJO DICKERHOF - ME | 05.379.878/0001-01 | 19515.721076/2014-12 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente – Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em face de documento datado de 21/10/13, protocolizado sob o nº 391.075/13-5.
 

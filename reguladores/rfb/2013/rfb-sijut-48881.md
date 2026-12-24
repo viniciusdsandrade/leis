@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48881/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48881/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48881"
-sha256_texto: "726da23c5b1f03816dea6c6c0113476ac6ea51faa66c37919cde6979607ae319"
+sha256_texto: "df9b06eeccd19bf85e70a8d7f246fbeae03c6e3bce1829a9a361327a65fb374b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 11, de 26 de dezembro de 2013
@@ -43,8 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>006.916.589-00</p>    </td>    <td>    <p>279.963.109-63</p>    </td>   </tr>  </table>
+| 006.916.589-00 | 279.963.109-63 |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>75.480.418/0001-42</p>    </td>    <td>    <p>76.215.144/0001-27</p>    </td>    <td>    <p>79.163.150/0001-76    </p>    </td>    <td>    <p>82.204.678/0001-50</p>    </td>    <td>    <p> 86.913.860/0001-31</p>    </td>   </tr>  </table>
+| 75.480.418/0001-42 | 76.215.144/0001-27 | 79.163.150/0001-76 | 82.204.678/0001-50 | 86.913.860/0001-31 |
+| --- | --- | --- | --- | --- |

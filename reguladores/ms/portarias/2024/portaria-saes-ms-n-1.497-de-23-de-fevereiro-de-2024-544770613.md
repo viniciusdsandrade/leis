@@ -37,9 +37,19 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 10 RJ 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Municipal São João Batista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.063.294/0001-82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0025135</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Nossa Senhora das Graças, n° 235, Bairro: São Geraldo, Volta Redonda/RJ, CEP: 27253-610.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 10 RJ 07
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Kleber Gustavo Guerra, oftalmologista, CRM 52. 793094 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Gilmara Paiva Furtado, oftalmologista, CRM 52. 628875 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital Municipal São João Batista
+
+II - CNPJ: 29.063.294/0001-82
+
+III - CNES: 0025135
+
+IV - Endereço: Rua Nossa Senhora das Graças, n° 235, Bairro: São Geraldo, Volta Redonda/RJ, CEP: 27253-610.
+
+I - Responsável Técnico: Kleber Gustavo Guerra, oftalmologista, CRM 52. 793094 - RJ;
+
+II - Responsável Técnico Substituto: Gilmara Paiva Furtado, oftalmologista, CRM 52. 628875 - RJ.
 
 **Art. 2º** A renovação de autorização concedida por meio desta portaria terão validade de 4 (quatro) anos.
 

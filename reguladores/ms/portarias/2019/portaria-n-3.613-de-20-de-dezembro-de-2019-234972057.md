@@ -53,4 +53,84 @@ JOÃO GABBARDO DOS REIS
 
 Estabelecimentos de Atenção Primária à Saúde com equipes de Saúde da Família não informatizadas e aderidos ao Projeto Piloto de Apoio à Implementação da Informatização na Atenção Primária à Saúde, do Estado de Alagoas.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES dos estabelecimentos com eSF não informatizadas</p></td><td><p>Valor da Parcela Única</p></td></tr><tr><td><p>AL</p></td><td><p>270080</p></td><td><p>BELÉM</p></td><td><p>2008416</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270080</p></td><td><p>BELÉM</p></td><td><p>2008424</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270190</p></td><td><p>CHÃ PRETA</p></td><td><p>2004321</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270190</p></td><td><p>CHÃ PRETA</p></td><td><p>2009560</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270190</p></td><td><p>CHÃ PRETA</p></td><td><p>7486111</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270190</p></td><td><p>CHÃ PRETA</p></td><td><p>2004313</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>2003422</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>2003449</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>2011468</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>3771210</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>2004283</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>3771148</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>2003465</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>2721902</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>2720183</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>2721945</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>2721171</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>2722135</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>7839081</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2007169</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2721023</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2007150</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>4020286</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2007177</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2720833</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2720515</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2719495</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>2720957</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>6739148</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>JAPARATINGA</p></td><td><p>2009412</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>JAPARATINGA</p></td><td><p>2009420</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>JAPARATINGA</p></td><td><p>2009552</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>JAPARATINGA</p></td><td><p>9355081</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722666</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722704</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722690</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>9402705</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>6362540</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270480</p></td><td><p>MARIBONDO</p></td><td><p>2007436</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270480</p></td><td><p>MARIBONDO</p></td><td><p>2007444</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270480</p></td><td><p>MARIBONDO</p></td><td><p>2011115</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270480</p></td><td><p>MARIBONDO</p></td><td><p>5265487</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270480</p></td><td><p>MARIBONDO</p></td><td><p>2007452</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2722062</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2009218</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2009196</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>6686656</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2722100</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2721929</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2721910</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2009226</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>2009234</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270560</p></td><td><p>NOVO LINO</p></td><td><p>2721805</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270560</p></td><td><p>NOVO LINO</p></td><td><p>2721686</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270560</p></td><td><p>NOVO LINO</p></td><td><p>2722143</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270560</p></td><td><p>NOVO LINO</p></td><td><p>2721708</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>7456085</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>2719185</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>3719219</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>2719266</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>2719274</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>2719215</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>2719282</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>7214847</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270740</p></td><td><p>PORTO DE PEDRAS</p></td><td><p>2008718</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270740</p></td><td><p>PORTO DE PEDRAS</p></td><td><p>2008696</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270740</p></td><td><p>PORTO DE PEDRAS</p></td><td><p>2011220</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td><p>2719800</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td><p>5589614</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td><p>2720531</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2720086</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2721880</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>6440789</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2721341</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2720078</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2720493</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2721198</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>2721368</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>6021778</p></td><td><p>R$ 10.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES dos estabelecimentos com eSF não informatizadas | Valor da Parcela Única |
+| --- | --- | --- | --- | --- |
+| AL | 270080 | BELÉM | 2008416 | R$ 10.000,00 |
+| AL | 270080 | BELÉM | 2008424 | R$ 10.000,00 |
+| AL | 270190 | CHÃ PRETA | 2004321 | R$ 10.000,00 |
+| AL | 270190 | CHÃ PRETA | 2009560 | R$ 10.000,00 |
+| AL | 270190 | CHÃ PRETA | 7486111 | R$ 10.000,00 |
+| AL | 270190 | CHÃ PRETA | 2004313 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 2003422 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 2003449 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 2011468 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 3771210 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 2004283 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 3771148 | R$ 10.000,00 |
+| AL | 270255 | ESTRELA DE ALAGOAS | 2003465 | R$ 10.000,00 |
+| AL | 270300 | IBATEGUARA | 2721902 | R$ 10.000,00 |
+| AL | 270300 | IBATEGUARA | 2720183 | R$ 10.000,00 |
+| AL | 270300 | IBATEGUARA | 2721945 | R$ 10.000,00 |
+| AL | 270300 | IBATEGUARA | 2721171 | R$ 10.000,00 |
+| AL | 270300 | IBATEGUARA | 2722135 | R$ 10.000,00 |
+| AL | 270300 | IBATEGUARA | 7839081 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2007169 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2721023 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2007150 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 4020286 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2007177 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2720833 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2720515 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2719495 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 2720957 | R$ 10.000,00 |
+| AL | 270320 | IGREJA NOVA | 6739148 | R$ 10.000,00 |
+| AL | 270360 | JAPARATINGA | 2009412 | R$ 10.000,00 |
+| AL | 270360 | JAPARATINGA | 2009420 | R$ 10.000,00 |
+| AL | 270360 | JAPARATINGA | 2009552 | R$ 10.000,00 |
+| AL | 270360 | JAPARATINGA | 9355081 | R$ 10.000,00 |
+| AL | 270450 | MARAGOGI | 2722666 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 2722704 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 2722690 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 9402705 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 6362540 | R$ 8.500,00 |
+| AL | 270480 | MARIBONDO | 2007436 | R$ 10.000,00 |
+| AL | 270480 | MARIBONDO | 2007444 | R$ 10.000,00 |
+| AL | 270480 | MARIBONDO | 2011115 | R$ 10.000,00 |
+| AL | 270480 | MARIBONDO | 5265487 | R$ 10.000,00 |
+| AL | 270480 | MARIBONDO | 2007452 | R$ 10.000,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2722062 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2009218 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2009196 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 6686656 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2722100 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2721929 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2721910 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2009226 | R$ 8.500,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | 2009234 | R$ 8.500,00 |
+| AL | 270560 | NOVO LINO | 2721805 | R$ 10.000,00 |
+| AL | 270560 | NOVO LINO | 2721686 | R$ 10.000,00 |
+| AL | 270560 | NOVO LINO | 2722143 | R$ 10.000,00 |
+| AL | 270560 | NOVO LINO | 2721708 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 7456085 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 2719185 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 3719219 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 2719266 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 2719274 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 2719215 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 2719282 | R$ 10.000,00 |
+| AL | 270640 | PÃO DE AÇÚCAR | 7214847 | R$ 10.000,00 |
+| AL | 270740 | PORTO DE PEDRAS | 2008718 | R$ 10.000,00 |
+| AL | 270740 | PORTO DE PEDRAS | 2008696 | R$ 10.000,00 |
+| AL | 270740 | PORTO DE PEDRAS | 2011220 | R$ 10.000,00 |
+| AL | 270810 | SANTANA DO MUNDAÚ | 2719800 | R$ 10.000,00 |
+| AL | 270810 | SANTANA DO MUNDAÚ | 5589614 | R$ 10.000,00 |
+| AL | 270810 | SANTANA DO MUNDAÚ | 2720531 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2720086 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2721880 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 6440789 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2721341 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2720078 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2720493 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2721198 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 2721368 | R$ 10.000,00 |
+| AL | 270920 | TRAIPU | 6021778 | R$ 10.000,00 |

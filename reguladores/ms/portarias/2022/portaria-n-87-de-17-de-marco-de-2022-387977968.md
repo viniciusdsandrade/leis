@@ -31,7 +31,10 @@ Considerando a avaliação técnica do Departamento de Promoção à Saúde (DEP
 
 **Art. 1º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os atributos do procedimento conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código:</p></td>      <td rowspan="1" colspan="1"><p>01.01.04.006-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>APLICAÇÃO DE SUPLEMENTOS DE MICRONUTRIENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alterações:</p></td>      <td rowspan="1" colspan="1"><p>Alterar o nome do procedimento para: Dispensação de suplemento de ferro</p><p></p><p>Alterar descrição para:</p><p>"CONSISTE NA SUPLEMENTAÇÃO PREVENTIVA DE FERRO BASEADA NO PROGRAMA NACIONAL DE SUPLEMENTAÇÃO DE FERRO (PNSF) PARA CRIANÇAS DE 6 A 24 MESES DE IDADE, GESTANTES E MULHERES NO PÓS-PARTO E/OU PÓS-ABORTO. AS SUPLEMENTAÇÕES DEVEM SER REGISTRADAS NA CADERNETA DA CRIANÇA E NA CADERNETA DA GESTANTE E FICHA PERINATAL. AS CONDUTAS DEVEM SEGUIR O MANUAL DO PROGRAMA"</p></td>     </tr>    </tbody>   </table>
+| Código: | 01.01.04.006-7 |
+| --- | --- |
+| Procedimento: | APLICAÇÃO DE SUPLEMENTOS DE MICRONUTRIENTES |
+| Alterações: | Alterar o nome do procedimento para: Dispensação de suplemento de ferro<br>Alterar descrição para:<br>"CONSISTE NA SUPLEMENTAÇÃO PREVENTIVA DE FERRO BASEADA NO PROGRAMA NACIONAL DE SUPLEMENTAÇÃO DE FERRO (PNSF) PARA CRIANÇAS DE 6 A 24 MESES DE IDADE, GESTANTES E MULHERES NO PÓS-PARTO E/OU PÓS-ABORTO. AS SUPLEMENTAÇÕES DEVEM SER REGISTRADAS NA CADERNETA DA CRIANÇA E NA CADERNETA DA GESTANTE E FICHA PERINATAL. AS CONDUTAS DEVEM SEGUIR O MANUAL DO PROGRAMA" |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informação em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção das providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos/SUS (SIGTAP), o Repositório de Terminologias em Saúde (RTS), o Sistema de Informação Ambulatorial(SIA/SUS) e o Sistema de Informação Hospitalar(SIH/SUS), conforme previsto nesta Portaria.
 

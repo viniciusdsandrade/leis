@@ -39,7 +39,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 52 05 SP 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Fundação Faculdade de Medicina - HCFMUSP - Instituto de Ortopedia e Traumatologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 56.577.059/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Ovídio Pires de Campos, nº 333, 1º andar, São Paulo/SP, CEP: 05.403-010</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 52 05 SP 07
+
+I - Denominação: Fundação Faculdade de Medicina - HCFMUSP - Instituto de Ortopedia e Traumatologia
+
+II - CNPJ: 56.577.059/0001-00
+
+III - CNES: 2078015
+
+IV - Endereço: Rua Ovídio Pires de Campos, nº 333, 1º andar, São Paulo/SP, CEP: 05.403-010
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

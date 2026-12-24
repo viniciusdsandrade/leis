@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      APB Prodata Ltda     </p>    </td>    <td>     <p>      05.535.694/0001-85     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  POL2832011, nome: MERCURY - MSD 4600, versão: 01.17, código MD-5:  31A6E60D8B4D8DDB97AE1568DC5CF10E *Mercury-msd4601     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| APB Prodata Ltda | 05.535.694/0001-85 | Laudo de Análise Funcional de PAF-ECF número POL2832011, nome: MERCURY - MSD 4600, versão: 01.17, código MD-5: 31A6E60D8B4D8DDB97AE1568DC5CF10E \*Mercury-msd4601 |
 
 2\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Ponto Software Ltda. ME     </p>    </td>    <td>     <p>      11.345.445/0001-20     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FSO0362011, nome: QPDV, versão: 1.0, código MD-5:     </p>     <p>      c491a82c26e4256b34980ece35912577     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ponto Software Ltda. ME | 11.345.445/0001-20 | Laudo de Análise Funcional de PAF-ECF número FSO0362011, nome: QPDV, versão: 1.0, código MD-5:<br>c491a82c26e4256b34980ece35912577 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

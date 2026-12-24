@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Rumo S.A.</p> </td> <td> <p>02.387.241/0009-18</p> </td> <td> <p>13.741.628-8</p> </td> <td> <p>Dom Aquino - MT</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 16 | Rumo S.A. | 02.387.241/0009-18 | 13.741.628-8 | Dom Aquino - MT |
 
 ”.
 

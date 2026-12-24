@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54008/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54008/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54008"
-sha256_texto: "780436324fb6fe539bacf347c63e310cdc7ecb4b4a2408c19ec53be3bc2a7f78"
+sha256_texto: "a5275d32ea0c998cdfe8217616b83116b648330d3562c0697bb0616fe54d46bb"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/SPO nº 607, de 10 de julho de 2014
@@ -33,4 +33,9 @@ JOÃO DE FIGUEIREDO CRUZ
 
 ## Anexo
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="4">  			<p>NCM</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7113.20.00</p>  		</td>  		<td>  			<p>7103.10.00</p>  		</td>  		<td>  			<p>4404.10.00</p>  		</td>  		<td>  			<p>4415.10.00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>0712.31.00</p>  		</td>  		<td>  			<p>7303.99.00</p>  		</td>  		<td>  			<p>4411.13.10</p>  		</td>  		<td>  			<p>7116.20.90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7103.99.00</p>  		</td>  		<td>  			<p>-</p>  		</td>  		<td>  			<p>-</p>  		</td>  		<td>  			<p>-</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="4">NCM</td></tr>
+<tr><td>7113.20.00</td><td>7103.10.00</td><td>4404.10.00</td><td>4415.10.00</td></tr>
+<tr><td>0712.31.00</td><td>7303.99.00</td><td>4411.13.10</td><td>7116.20.90</td></tr>
+<tr><td>7103.99.00</td><td>-</td><td>-</td><td>-</td></tr>
+</table>

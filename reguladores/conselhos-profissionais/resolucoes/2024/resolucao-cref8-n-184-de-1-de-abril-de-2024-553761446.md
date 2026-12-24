@@ -37,11 +37,26 @@ CONSIDERANDO o deliberado na 94ª Reunião Plenária do CREF8/AM-AC-RO-RR realiz
 
 SUPLEMENTAÇÃO DA RECEITA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Suplementações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>138.658,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.06.002</p></td>      <td rowspan="1" colspan="1"><p>Transferências (Auxílio CONFEF)</p></td>      <td rowspan="1" colspan="1"><p>306.038,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>444.696,90</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Suplementações</td></tr>
+<tr><td>6.2.1.4.01.01.001</td><td>Superávit Financeiro</td><td>138.658,33</td></tr>
+<tr><td>6.2.1.1.01.06.002</td><td>Transferências (Auxílio CONFEF)</td><td>306.038,57</td></tr>
+<tr><td colspan="2">TOTAL</td><td>444.696,90</td></tr>
+</table>
 
 SUPLEMENTAÇÃO DA DESPESA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Suplementações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.066</p></td>      <td rowspan="1" colspan="1"><p>Demais Serviços Profissionais</p></td>      <td rowspan="1" colspan="1"><p>82.066,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.072</p></td>      <td rowspan="1" colspan="1"><p>Locação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>56.592,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>Reformas</p></td>      <td rowspan="1" colspan="1"><p>226.735,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.005</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>2.303,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.009</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de Informática</p></td>      <td rowspan="1" colspan="1"><p>77.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>444.696,90</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Suplementações</td></tr>
+<tr><td>6.2.2.1.01.01.066</td><td>Demais Serviços Profissionais</td><td>82.066,33</td></tr>
+<tr><td>6.2.2.1.01.01.072</td><td>Locação de Bens Imóveis</td><td>56.592,00</td></tr>
+<tr><td>6.2.2.1.01.02.002</td><td>Reformas</td><td>226.735,00</td></tr>
+<tr><td>6.2.2.1.01.02.005</td><td>Máquinas e Equipamentos</td><td>2.303,57</td></tr>
+<tr><td>6.2.2.1.01.02.009</td><td>Equipamentos de Informática</td><td>77.000,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>444.696,90</td></tr>
+</table>
 
 **Art. 2º** - Esta Resolução entra em vigor nesta data.
 

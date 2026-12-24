@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59103/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59103/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59103"
-sha256_texto: "08d646fb06885bd82dfc971dab15f87c34e7b423f68eb351e4c124bc229c6099"
+sha256_texto: "8dcdd0f224088f1a921652e07c84168a3c0d6f66c7cd9a6bbc6f857094770d8b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 308, de 28 de novembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>UNIÃO  			BRASIL SERVIÇOS E EVENTOS LTDA - ME</p>  		</td>  		<td>  			<p>07.601.542/0001-69</p>  		</td>  		<td>  			<p>19515.721282/2014-14</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| UNIÃO BRASIL SERVIÇOS E EVENTOS LTDA - ME | 07.601.542/0001-69 | 19515.721282/2014-14 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.470, de 2014.
 

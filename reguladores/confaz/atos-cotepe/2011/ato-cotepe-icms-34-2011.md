@@ -27,7 +27,42 @@ Aprova o credenciamento dos convertedores abaixo listados para fabricação de b
 
 **Art. 1º** Aprovar o credenciamento dos convertedores abaixo identificados para fabricação de bobinas de papel térmico para uso em equipamento Emissor de Cupom Fiscal (ECF), tendo em vista a apresentação dos documentos exigidos no Art. 10 do Ato COTEPE 04/2010 .
 
-<table><tr><td>      <p>               <strong>         CONVERTEDOR         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         CNPJ         </strong></p><p></p>                           <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>                        WF BOBINAS SUPRIMENTOS LTDA                              .        </p><p></p>                  </td>     <td>      <p>               03.409.193/0001-27        </p><p></p>                  </td>    </tr><tr><td>      <p>               THI BOBINAS E ETIQUETAS LTDA.        </p><p></p>                  </td>     <td>      <p>               03.996.895/0001-54        </p><p></p>                  </td>    </tr><tr><td>      <p>               DIFER INDÚSTRIA E COMÉRCIO DE BOBINAS E ETIQUETAS LTDA.        </p><p></p>                  </td>     <td>      <p>               06.138.587/0001-86        </p><p></p>                  </td>    </tr><tr><td>      <p>               BIGNARDI INDÚSTRIA E COMÉRCIO DE PAPÉIS E ARTEFATOS LTDA        </p><p></p>                  </td>     <td>      <p>               61.192.522/0001-27        </p><p></p>                  </td>    </tr><tr><td>      <p>               PSR BOBINAS E ETIQUETAS LTDA        </p><p></p>                  </td>     <td>      <p>               12.566.414/0001-61        </p><p></p>                  </td>    </tr><tr><td>      <p>               BOBINAS    PRIMUS PRINT INDÚSTRIA E COMÉRCIO LTDA        </p><p></p>                  </td>     <td>      <p>               07.021.784/0001-83        </p><p></p>                  </td>    </tr><tr><td>      <p>               PLASPEL    EMBALAGENS LTDA        </p><p></p>                  </td>     <td>      <p>               00.463.802/0001-38        </p><p></p>                  </td>    </tr><tr><td>      <p>               SPIRAL DO    BRASIL LTDA        </p><p></p>                  </td>     <td>      <p>               63.935.829/0001-04        </p><p></p>                  </td>    </tr><tr><td>      <p>               VALEFORM    FORMULÁRIOS CONTÍNUOS LTDA        </p><p></p>                  </td>     <td>      <p>               02.563.395/0001-66        </p><p></p>                  </td>    </tr><tr><td>      <p>               PRATESPEL    INDÚSTRIA E COMÉRCIO DE BOBINAS LTDA.        </p><p></p>                  </td>     <td>      <p>               00.187.413/0001-27        </p><p></p>                  </td>    </tr><tr><td>      <p>               THERMICA    DISTRIBUIDORA DE PAPEIS LTDA        </p><p></p>                  </td>     <td>      <p>               08.803.776/0001-51        </p><p></p>                  </td>    </tr><tr><td>      <p>               A. S.    VELASQUEZ ETIQUETA’S        </p><p></p>                  </td>     <td>      <p>               10.969.504/0001-78        </p><p></p>                  </td>    </tr><tr><td>      <p>               M F NAZARÉ        </p><p></p>                  </td>     <td>      <p>               06.132.968/0001-58        </p><p></p>                  </td>    </tr><tr><td>      <p>               SUPRIMAXXI    INDÚSTRIA E COMÉRCIO DE ARTEFATOS DE PAPEL LTDA        </p><p></p>                  </td>     <td>      <p>               07.966.865/0001-56        </p><p></p>                  </td>    </tr><tr><td>      <p>               ART’S    ETIQUETAS LTDA        </p><p></p>                  </td>     <td>      <p>               80.658.917/0001-17        </p><p></p>                  </td>    </tr><tr><td>      <p>               HUMAITÁ    INDÚSTRIA E COMÉRCIO DE BOBINAS E EMBALAGENS LTDA.        </p><p></p>                  </td>     <td>      <p>               03.680.628/0001-73        </p><p></p>                  </td>    </tr><tr><td>      <p>               AUTOPEL    AUTOMAÇÃO COMERCIAL LTDA        </p><p></p>                  </td>     <td>      <p>               06.698.091/0001-67        </p><p></p>                  </td>    </tr><tr><td>      <p>               SOMAR    INDÚSTRIA E COMÉRCIO DE ETIQUETAS E BOBINAS LTDA.        </p><p></p>                  </td>     <td>      <p>               05.828.382/0001-60        </p><p></p>                  </td>    </tr><tr><td>      <p>               RONIMAR    INDÚSTRIA E COMÉRCIO DE BOBINAS LTDA        </p><p></p>                  </td>     <td>      <p>               82.193.624/0001-37        </p><p></p>                  </td>    </tr><tr><td>      <p>               CENTAURO    SERVIÇOS GRÁFICOS LTDA.        </p><p></p>                  </td>     <td>      <p>               03.046.207/0001-95        </p><p></p>                  </td>    </tr><tr><td>      <p>               CENTAURO    SOLUÇÕES E IMPRESSOS LTDA.        </p><p></p>                  </td>     <td>      <p>               02.297.736/0001-07        </p><p></p>                  </td>    </tr><tr><td>      <p>               COLORPEL    BOBINAS LTDA.        </p><p></p>                  </td>     <td>      <p>               10.303.580/0001-40        </p><p></p>                  </td>    </tr><tr><td>      <p>               FORMULÁRIOS    PILOTO LTDA.        </p><p></p>                  </td>     <td>      <p>               37.655.784/0001-04        </p><p></p>                  </td>    </tr><tr><td>      <p>               RODOLPHO    RAFAEL SILVA PERA        </p><p></p>                  </td>     <td>      <p>               07.479.214/0001-31        </p><p></p>                  </td>    </tr><tr><td>      <p>               TECH-TAPE    INDÚSTRIA E COMÉRCIO E FITASLTDA.        </p><p></p>                  </td>     <td>      <p>               71.800.064/0001-15        </p><p></p>                  </td>    </tr><tr><td>      <p>               CAIRO    RABELO DA SILVA        </p><p></p>                  </td>     <td>      <p>               10.970.474/0001-10        </p><p></p>                  </td>    </tr><tr><td>      <p>               SUPER    IMAGEM DIGITAL LTDA.        </p><p></p>                  </td>     <td>      <p>               07.574.252/0001-73        </p><p></p>                  </td>    </tr><tr><td>      <p>               CENTAURO    SOLUÇÕES EMIMPRESSOS LTDA.        </p><p></p>                  </td>     <td>      <p>               02.297.736/0001-07        </p><p></p>                  </td>    </tr><tr><td>      <p>               GOLDEN    DISTRIBUIDORA LTDA.        </p><p></p>                  </td>     <td>      <p>               04.196.935/0002-27        </p><p></p>                  </td>    </tr><tr><td>      <p>               MESSIAS    NATAL LEOFORTE JÚNIOR        </p><p></p>                  </td>     <td>      <p>               13.788.010/0001-85        </p><p></p>                  </td>    </tr><tr><td>      <p>               ETIQUETA    GUARARAPES INDÚSTRIA GRÁFICA LTDA.        </p><p></p>                  </td>     <td>      <p>               03.892.821/0002-59        </p><p></p>                  </td>    </tr><tr><td>      <p>               GERSILANE    CERQUEIRA SILVA MASCARENHAS        </p><p></p>                  </td>     <td>      <p>               03.976.621/0001-01        </p><p></p>                  </td>    </tr><tr><td>      <p>               WM    INDÚSTRIA GRÁFICA LTDA.        </p><p></p>                  </td>     <td>      <p>               48.575.948/0001-00        </p><p></p>                  </td>    </tr><tr><td>      <p>               CONTGRAF    IMPRESSOS GRÁFICOS LTDA.        </p><p></p>                  </td>     <td>      <p>               94.360.567/0001-12        </p><p></p>                  </td>    </tr></table>
+| **CONVERTEDOR** | **CNPJ** |
+| --- | --- |
+| WF BOBINAS SUPRIMENTOS LTDA . | 03.409.193/0001-27 |
+| THI BOBINAS E ETIQUETAS LTDA. | 03.996.895/0001-54 |
+| DIFER INDÚSTRIA E COMÉRCIO DE BOBINAS E ETIQUETAS LTDA. | 06.138.587/0001-86 |
+| BIGNARDI INDÚSTRIA E COMÉRCIO DE PAPÉIS E ARTEFATOS LTDA | 61.192.522/0001-27 |
+| PSR BOBINAS E ETIQUETAS LTDA | 12.566.414/0001-61 |
+| BOBINAS PRIMUS PRINT INDÚSTRIA E COMÉRCIO LTDA | 07.021.784/0001-83 |
+| PLASPEL EMBALAGENS LTDA | 00.463.802/0001-38 |
+| SPIRAL DO BRASIL LTDA | 63.935.829/0001-04 |
+| VALEFORM FORMULÁRIOS CONTÍNUOS LTDA | 02.563.395/0001-66 |
+| PRATESPEL INDÚSTRIA E COMÉRCIO DE BOBINAS LTDA. | 00.187.413/0001-27 |
+| THERMICA DISTRIBUIDORA DE PAPEIS LTDA | 08.803.776/0001-51 |
+| A. S. VELASQUEZ ETIQUETA’S | 10.969.504/0001-78 |
+| M F NAZARÉ | 06.132.968/0001-58 |
+| SUPRIMAXXI INDÚSTRIA E COMÉRCIO DE ARTEFATOS DE PAPEL LTDA | 07.966.865/0001-56 |
+| ART’S ETIQUETAS LTDA | 80.658.917/0001-17 |
+| HUMAITÁ INDÚSTRIA E COMÉRCIO DE BOBINAS E EMBALAGENS LTDA. | 03.680.628/0001-73 |
+| AUTOPEL AUTOMAÇÃO COMERCIAL LTDA | 06.698.091/0001-67 |
+| SOMAR INDÚSTRIA E COMÉRCIO DE ETIQUETAS E BOBINAS LTDA. | 05.828.382/0001-60 |
+| RONIMAR INDÚSTRIA E COMÉRCIO DE BOBINAS LTDA | 82.193.624/0001-37 |
+| CENTAURO SERVIÇOS GRÁFICOS LTDA. | 03.046.207/0001-95 |
+| CENTAURO SOLUÇÕES E IMPRESSOS LTDA. | 02.297.736/0001-07 |
+| COLORPEL BOBINAS LTDA. | 10.303.580/0001-40 |
+| FORMULÁRIOS PILOTO LTDA. | 37.655.784/0001-04 |
+| RODOLPHO RAFAEL SILVA PERA | 07.479.214/0001-31 |
+| TECH-TAPE INDÚSTRIA E COMÉRCIO E FITASLTDA. | 71.800.064/0001-15 |
+| CAIRO RABELO DA SILVA | 10.970.474/0001-10 |
+| SUPER IMAGEM DIGITAL LTDA. | 07.574.252/0001-73 |
+| CENTAURO SOLUÇÕES EMIMPRESSOS LTDA. | 02.297.736/0001-07 |
+| GOLDEN DISTRIBUIDORA LTDA. | 04.196.935/0002-27 |
+| MESSIAS NATAL LEOFORTE JÚNIOR | 13.788.010/0001-85 |
+| ETIQUETA GUARARAPES INDÚSTRIA GRÁFICA LTDA. | 03.892.821/0002-59 |
+| GERSILANE CERQUEIRA SILVA MASCARENHAS | 03.976.621/0001-01 |
+| WM INDÚSTRIA GRÁFICA LTDA. | 48.575.948/0001-00 |
+| CONTGRAF IMPRESSOS GRÁFICOS LTDA. | 94.360.567/0001-12 |
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 
@@ -43,7 +78,9 @@ onde se lê:
 
 “...
 
-<table><tr><td>     <p>             GERSILANE    CERQUEIRA SILVA MASCARENHAS       </p><p></p>               </td>    <td>     <p>             03.976.621/0001-01       </p><p></p>               </td>   </tr><tr><td>     <p>             CONTGRAF    IMPRESSOS GRÁFICOS LTDA.       </p><p></p>               </td>    <td>     <p>             94.360.567/0001-12       </p><p></p>               </td>   </tr></table>
+| GERSILANE CERQUEIRA SILVA MASCARENHAS | 03.976.621/0001-01 |
+| --- | --- |
+| CONTGRAF IMPRESSOS GRÁFICOS LTDA. | 94.360.567/0001-12 |
 
 ... .“;
 
@@ -51,7 +88,10 @@ leia-se :
 
 “...
 
-<table><tr><td>     <p>             GERSILANE    CERQUEIRA SILVA MASCARENHAS       </p><p></p>               </td>    <td>     <p>             03.976.621/0001-01       </p><p></p>               </td>   </tr><tr><td>     <p>             WM    INDÚSTRIA GRÁFICA LTDA.       </p><p></p>               </td>    <td>     <p>             48.575.948/0001-00       </p><p></p>               </td>   </tr><tr><td>     <p>             CONTGRAF    IMPRESSOS GRÁFICOS LTDA.       </p><p></p>               </td>    <td>     <p>             94.360.567/0001-12       </p><p></p>               </td>   </tr></table>
+| GERSILANE CERQUEIRA SILVA MASCARENHAS | 03.976.621/0001-01 |
+| --- | --- |
+| WM INDÚSTRIA GRÁFICA LTDA. | 48.575.948/0001-00 |
+| CONTGRAF IMPRESSOS GRÁFICOS LTDA. | 94.360.567/0001-12 |
 
 ... .”.
 

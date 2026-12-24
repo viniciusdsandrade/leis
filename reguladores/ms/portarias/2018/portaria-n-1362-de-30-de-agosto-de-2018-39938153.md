@@ -35,7 +35,9 @@ Considerado o Ofício nº 24/2018/DRCAA/SMS/MACEIÓ, de 14 de maio de 2018, que 
 
 **Art. 1º** Fica excluído o estabelecimento de saúde descrito a seguir do Sistema do Cadastro Nacional de Estabelecimentos de Saúde (SCNES), código 0506 - Tratamento do Glaucoma com Medicamentos no âmbito da Política Nacional de Atenção Oftalmológica:
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ESTABELECIMENTO/GESTÃO</p></td><td><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td><p>Maceió/AL</p></td><td><p>3025330</p></td><td><p>05.826.130/0001-00</p></td><td><p>Instituto Oftalmológico de Alagoas Ltda - IOFAL, gestão municipal.</p></td><td><p>0506</p></td></tr></table>
+| MUNICÍPIO | CNES | CNPJ | ESTABELECIMENTO/GESTÃO | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| Maceió/AL | 3025330 | 05.826.130/0001-00 | Instituto Oftalmológico de Alagoas Ltda - IOFAL, gestão municipal. | 0506 |
 
 **Art. 2º** Cabe à Coordenação-Geral dos Sistemas de Informação do Departamento de Regulação, Avaliação e Controle de Sistemas da Secretaria de Atenção à Saúde adotar as providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) ao estabelecido nesta Portaria.
 

@@ -29,4 +29,6 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 RESULTADOS FINAIS - PARTICIPANTES APROVADOS NA CONDIÇÃO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>Nº PROCESSO JUDICIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>252120211854667</p></td>      <td rowspan="1" colspan="1"><p>DAYANE REYES CASTILLO</p></td>      <td rowspan="1" colspan="1"><p>0006749-45.2026.4.05.8310</p></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO INSCRIÇÃO | NOME | Nº PROCESSO JUDICIAL |
+| --- | --- | --- | --- |
+| 1 | 252120211854667 | DAYANE REYES CASTILLO | 0006749-45.2026.4.05.8310 |

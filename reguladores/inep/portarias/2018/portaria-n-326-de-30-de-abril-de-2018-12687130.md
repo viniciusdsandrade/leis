@@ -29,4 +29,32 @@ SUELI MACEDO SILVEIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>Nome</p></td></tr><tr><td><p>076.984.207-01</p></td><td><p>Adria Ramos de Lyra</p></td></tr><tr><td><p>034.634.884-69</p></td><td><p>Adriana Carla Damasceno</p></td></tr><tr><td><p>168.609.878-20</p></td><td><p>Adriano Lopes de Lima</p></td></tr><tr><td><p>564.047.786-53</p></td><td><p>Alencar de Melo Junior</p></td></tr><tr><td><p>252.672.878-90</p></td><td><p>Alexandre Lerario</p></td></tr><tr><td><p>430.036.483-49</p></td><td><p>Alexandre Machado Silva</p></td></tr><tr><td><p>171.874.068-94</p></td><td><p>André Luis dos Santos Domingues</p></td></tr><tr><td><p>271.116.678-32</p></td><td><p>Carlos Alessandro Bassi Viviani</p></td></tr><tr><td><p>042.146.167-58</p></td><td><p>Dauster Souza Pereira</p></td></tr><tr><td><p>067.008.228-74</p></td><td><p>Eduardo Pereira Pinto</p></td></tr><tr><td><p>044.093.426-57</p></td><td><p>Eliney Sabino</p></td></tr><tr><td><p>037.968.744-52</p></td><td><p>Elvys Alves Soares</p></td></tr><tr><td><p>138.281.958-73</p></td><td><p>Emerson Silas Dória</p></td></tr><tr><td><p>258.881.778-57</p></td><td><p>Fabio Gomes Rocha</p></td></tr><tr><td><p>010.265.709-21</p></td><td><p>Franck Carlos Velez Benito</p></td></tr><tr><td><p>553.244.105-78</p></td><td><p>Franklin Portela Correia</p></td></tr><tr><td><p>030.049.675-37</p></td><td><p>Hesdras Oliveira</p></td></tr><tr><td><p>024.593.244-56</p></td><td><p>Joao Ricardo Freire de Melo</p></td></tr><tr><td><p>020.689.729-48</p></td><td><p>Kessia Rita da Costa</p></td></tr><tr><td><p>017.563.675-31</p></td><td><p>Leard De Oliveira Fernandes</p></td></tr><tr><td><p>933.108.629-68</p></td><td><p>Madalena Pereira</p></td></tr><tr><td><p>268.602.038-54</p></td><td><p>Marcelo Teixeira De Azevedo</p></td></tr><tr><td><p>041.276.949-20</p></td><td><p>Ricardo Ferraro De Souza</p></td></tr><tr><td><p>799.810.979-34</p></td><td><p>Roberto Fabiano Fernandes</p></td></tr><tr><td><p>127.054.608-29</p></td><td><p>Robson Paz</p></td></tr><tr><td><p>498.216.602-15</p></td><td><p>Rogerio Pereira dos Santos</p></td></tr><tr><td><p>506.361.380-20</p></td><td><p>Silvio Cesar Viegas</p></td></tr></table>
+| CPF | Nome |
+| --- | --- |
+| 076.984.207-01 | Adria Ramos de Lyra |
+| 034.634.884-69 | Adriana Carla Damasceno |
+| 168.609.878-20 | Adriano Lopes de Lima |
+| 564.047.786-53 | Alencar de Melo Junior |
+| 252.672.878-90 | Alexandre Lerario |
+| 430.036.483-49 | Alexandre Machado Silva |
+| 171.874.068-94 | André Luis dos Santos Domingues |
+| 271.116.678-32 | Carlos Alessandro Bassi Viviani |
+| 042.146.167-58 | Dauster Souza Pereira |
+| 067.008.228-74 | Eduardo Pereira Pinto |
+| 044.093.426-57 | Eliney Sabino |
+| 037.968.744-52 | Elvys Alves Soares |
+| 138.281.958-73 | Emerson Silas Dória |
+| 258.881.778-57 | Fabio Gomes Rocha |
+| 010.265.709-21 | Franck Carlos Velez Benito |
+| 553.244.105-78 | Franklin Portela Correia |
+| 030.049.675-37 | Hesdras Oliveira |
+| 024.593.244-56 | Joao Ricardo Freire de Melo |
+| 020.689.729-48 | Kessia Rita da Costa |
+| 017.563.675-31 | Leard De Oliveira Fernandes |
+| 933.108.629-68 | Madalena Pereira |
+| 268.602.038-54 | Marcelo Teixeira De Azevedo |
+| 041.276.949-20 | Ricardo Ferraro De Souza |
+| 799.810.979-34 | Roberto Fabiano Fernandes |
+| 127.054.608-29 | Robson Paz |
+| 498.216.602-15 | Rogerio Pereira dos Santos |
+| 506.361.380-20 | Silvio Cesar Viegas |

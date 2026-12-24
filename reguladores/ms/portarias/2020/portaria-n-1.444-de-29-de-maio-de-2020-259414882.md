@@ -155,12 +155,341 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — Carga horária mínima semanal exigida por categoria profissional
 
-<table><tr></tr><tr><td><p>PROFISSIONAIS</p></td><td><p>Tipo 1</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Médico</p></td><td><p>30 horas</p></td><td><p>60 horas</p></td></tr><tr><td><p>Enfermeiro</p></td><td><p>30 horas</p></td><td><p>60 horas</p></td></tr><tr><td><p>Técnico ou auxiliar de enfermagem</p></td><td><p>60 horas</p></td><td><p>120 horas</p></td></tr></table>
+| PROFISSIONAIS | Tipo 1 | Tipo 2 |
+| --- | --- | --- |
+| Médico | 30 horas | 60 horas |
+| Enfermeiro | 30 horas | 60 horas |
+| Técnico ou auxiliar de enfermagem | 60 horas | 120 horas |
 
 ## ANEXO II
 
 Municípios aptos a solicitarem incentivos financeiros federais de apoio as ações de vigilância e assistência à população residente em comunidades e favelas e dados populacionais de residentes em aglomerados subnormais segundo IBGE 2010
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>População residente em aglomerados subnormais segundo IBGE 2010</p></td><td><p>População residente em aglomerados subnormais segundo IBGE 2010 (com ajuste de 50%)</p></td></tr><tr><td><p>AC</p></td><td><p>120020</p></td><td><p>Cruzeiro do Sul</p></td><td><p>3.123</p></td><td><p>4.685</p></td></tr><tr><td><p>AC</p></td><td><p>120040</p></td><td><p>Rio Branco</p></td><td><p>33.721</p></td><td><p>50.582</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>Arapiraca</p></td><td><p>615</p></td><td><p>923</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>Barra de Santo Antônio</p></td><td><p>854</p></td><td><p>1.281</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>Japaratinga</p></td><td><p>606</p></td><td><p>909</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>Maceió</p></td><td><p>114.659</p></td><td><p>171.989</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>Maragogi</p></td><td><p>1.872</p></td><td><p>2.808</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>Marechal Deodoro</p></td><td><p>1.331</p></td><td><p>1.997</p></td></tr><tr><td><p>AL</p></td><td><p>270550</p></td><td><p>Murici</p></td><td><p>1.397</p></td><td><p>2.096</p></td></tr><tr><td><p>AL</p></td><td><p>270560</p></td><td><p>Novo Lino</p></td><td><p>386</p></td><td><p>579</p></td></tr><tr><td><p>AL</p></td><td><p>270644</p></td><td><p>Paripueira</p></td><td><p>727</p></td><td><p>1.091</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>Rio Largo</p></td><td><p>3.662</p></td><td><p>5.493</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>São Luís do Quitunde</p></td><td><p>3.632</p></td><td><p>5.448</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>Satuba</p></td><td><p>687</p></td><td><p>1.031</p></td></tr><tr><td><p>AM</p></td><td><p>130006</p></td><td><p>Amaturá</p></td><td><p>2.169</p></td><td><p>3.254</p></td></tr><tr><td><p>AM</p></td><td><p>130010</p></td><td><p>Anori</p></td><td><p>1.433</p></td><td><p>2.150</p></td></tr><tr><td><p>AM</p></td><td><p>130040</p></td><td><p>Barcelos</p></td><td><p>1.248</p></td><td><p>1.872</p></td></tr><tr><td><p>AM</p></td><td><p>130050</p></td><td><p>Barreirinha</p></td><td><p>621</p></td><td><p>932</p></td></tr><tr><td><p>AM</p></td><td><p>130060</p></td><td><p>Benjamin Constant</p></td><td><p>5.734</p></td><td><p>8.601</p></td></tr><tr><td><p>AM</p></td><td><p>130070</p></td><td><p>Boca do Acre</p></td><td><p>3.970</p></td><td><p>5.955</p></td></tr><tr><td><p>AM</p></td><td><p>130100</p></td><td><p>Carauari</p></td><td><p>2.502</p></td><td><p>3.753</p></td></tr><tr><td><p>AM</p></td><td><p>130120</p></td><td><p>Coari</p></td><td><p>5.421</p></td><td><p>8.132</p></td></tr><tr><td><p>AM</p></td><td><p>130130</p></td><td><p>Codajás</p></td><td><p>1.205</p></td><td><p>1.808</p></td></tr><tr><td><p>AM</p></td><td><p>130140</p></td><td><p>Eirunepé</p></td><td><p>3.846</p></td><td><p>5.769</p></td></tr><tr><td><p>AM</p></td><td><p>130150</p></td><td><p>Envira</p></td><td><p>593</p></td><td><p>890</p></td></tr><tr><td><p>AM</p></td><td><p>130165</p></td><td><p>Guajará</p></td><td><p>887</p></td><td><p>1.331</p></td></tr><tr><td><p>AM</p></td><td><p>130180</p></td><td><p>Ipixuna</p></td><td><p>2.309</p></td><td><p>3.464</p></td></tr><tr><td><p>AM</p></td><td><p>130185</p></td><td><p>Iranduba</p></td><td><p>14.840</p></td><td><p>22.260</p></td></tr><tr><td><p>AM</p></td><td><p>130190</p></td><td><p>Itacoatiara</p></td><td><p>1.111</p></td><td><p>1.667</p></td></tr><tr><td><p>AM</p></td><td><p>130240</p></td><td><p>Lábrea</p></td><td><p>4.154</p></td><td><p>6.231</p></td></tr><tr><td><p>AM</p></td><td><p>130250</p></td><td><p>Manacapuru</p></td><td><p>2.748</p></td><td><p>4.122</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>Manaus</p></td><td><p>295.910</p></td><td><p>443.865</p></td></tr><tr><td><p>AM</p></td><td><p>130320</p></td><td><p>Novo Airão</p></td><td><p>806</p></td><td><p>1.209</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>Parintins</p></td><td><p>10.153</p></td><td><p>15.230</p></td></tr><tr><td><p>AM</p></td><td><p>130370</p></td><td><p>Santo Antônio do Içá</p></td><td><p>6.525</p></td><td><p>9.788</p></td></tr><tr><td><p>AM</p></td><td><p>130406</p></td><td><p>Tabatinga</p></td><td><p>1.971</p></td><td><p>2.957</p></td></tr><tr><td><p>AM</p></td><td><p>130420</p></td><td><p>Tefé</p></td><td><p>8.893</p></td><td><p>13.340</p></td></tr><tr><td><p>AM</p></td><td><p>130423</p></td><td><p>Tonantins</p></td><td><p>2.258</p></td><td><p>3.387</p></td></tr><tr><td><p>AP</p></td><td><p>160010</p></td><td><p>Amapá</p></td><td><p>565</p></td><td><p>848</p></td></tr><tr><td><p>AP</p></td><td><p>160021</p></td><td><p>Cutias</p></td><td><p>698</p></td><td><p>1.047</p></td></tr><tr><td><p>AP</p></td><td><p>160027</p></td><td><p>Laranjal do Jari</p></td><td><p>16.210</p></td><td><p>24.315</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>Macapá</p></td><td><p>63.771</p></td><td><p>95.657</p></td></tr><tr><td><p>AP</p></td><td><p>160060</p></td><td><p>Santana</p></td><td><p>17.798</p></td><td><p>26.697</p></td></tr><tr><td><p>AP</p></td><td><p>160080</p></td><td><p>Vitória do Jari</p></td><td><p>9.044</p></td><td><p>13.566</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>Camaçari</p></td><td><p>16.583</p></td><td><p>24.875</p></td></tr><tr><td><p>BA</p></td><td><p>290650</p></td><td><p>Candeias</p></td><td><p>7.274</p></td><td><p>10.911</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>Ilhéus</p></td><td><p>39.072</p></td><td><p>58.608</p></td></tr><tr><td><p>BA</p></td><td><p>291480</p></td><td><p>Itabuna</p></td><td><p>206</p></td><td><p>309</p></td></tr><tr><td><p>BA</p></td><td><p>291610</p></td><td><p>Itaparica</p></td><td><p>1.185</p></td><td><p>1.778</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>Lauro de Freitas</p></td><td><p>10.350</p></td><td><p>15.525</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>Salvador</p></td><td><p>882.204</p></td><td><p>1.323.306</p></td></tr><tr><td><p>BA</p></td><td><p>292920</p></td><td><p>São Francisco do Conde</p></td><td><p>4.972</p></td><td><p>7.458</p></td></tr><tr><td><p>BA</p></td><td><p>293070</p></td><td><p>Simões Filho</p></td><td><p>1.540</p></td><td><p>2.310</p></td></tr><tr><td><p>BA</p></td><td><p>293320</p></td><td><p>Vera Cruz</p></td><td><p>7.554</p></td><td><p>11.331</p></td></tr><tr><td><p>CE</p></td><td><p>230100</p></td><td><p>Aquiraz</p></td><td><p>288</p></td><td><p>432</p></td></tr><tr><td><p>CE</p></td><td><p>230260</p></td><td><p>Camocim</p></td><td><p>2.356</p></td><td><p>3.534</p></td></tr><tr><td><p>CE</p></td><td><p>230370</p></td><td><p>Caucaia</p></td><td><p>18.301</p></td><td><p>27.452</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>Fortaleza</p></td><td><p>396.370</p></td><td><p>594.555</p></td></tr><tr><td><p>CE</p></td><td><p>230470</p></td><td><p>Granja</p></td><td><p>1.074</p></td><td><p>1.611</p></td></tr><tr><td><p>CE</p></td><td><p>230495</p></td><td><p>Guaiúba</p></td><td><p>5.150</p></td><td><p>7.725</p></td></tr><tr><td><p>CE</p></td><td><p>230625</p></td><td><p>Itaitinga</p></td><td><p>767</p></td><td><p>1.151</p></td></tr><tr><td><p>CE</p></td><td><p>230730</p></td><td><p>Juazeiro do Norte</p></td><td><p>4.302</p></td><td><p>6.453</p></td></tr><tr><td><p>CE</p></td><td><p>230765</p></td><td><p>Maracanaú</p></td><td><p>2.507</p></td><td><p>3.761</p></td></tr><tr><td><p>CE</p></td><td><p>230770</p></td><td><p>Maranguape</p></td><td><p>5.291</p></td><td><p>7.937</p></td></tr><tr><td><p>CE</p></td><td><p>230970</p></td><td><p>Pacatuba</p></td><td><p>1.533</p></td><td><p>2.300</p></td></tr><tr><td><p>CE</p></td><td><p>231070</p></td><td><p>Pentecoste</p></td><td><p>2.857</p></td><td><p>4.286</p></td></tr><tr><td><p>CE</p></td><td><p>231130</p></td><td><p>Quixadá</p></td><td><p>544</p></td><td><p>816</p></td></tr><tr><td><p>CE</p></td><td><p>231270</p></td><td><p>Senador Pompeu</p></td><td><p>597</p></td><td><p>896</p></td></tr><tr><td><p>DF</p></td><td><p>530010</p></td><td><p>Brasília</p></td><td><p>133.556</p></td><td><p>200.334</p></td></tr><tr><td><p>ES</p></td><td><p>320120</p></td><td><p>Cachoeiro de Itapemirim</p></td><td><p>25.530</p></td><td><p>38.295</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>Cariacica</p></td><td><p>27.516</p></td><td><p>41.274</p></td></tr><tr><td><p>ES</p></td><td><p>320150</p></td><td><p>Colatina</p></td><td><p>3.979</p></td><td><p>5.969</p></td></tr><tr><td><p>ES</p></td><td><p>320240</p></td><td><p>Guarapari</p></td><td><p>16.123</p></td><td><p>24.185</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>Linhares</p></td><td><p>18.462</p></td><td><p>27.693</p></td></tr><tr><td><p>ES</p></td><td><p>320490</p></td><td><p>São Mateus</p></td><td><p>17.147</p></td><td><p>25.721</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>Serra</p></td><td><p>36.071</p></td><td><p>54.107</p></td></tr><tr><td><p>ES</p></td><td><p>320510</p></td><td><p>Viana</p></td><td><p>10.536</p></td><td><p>15.804</p></td></tr><tr><td><p>ES</p></td><td><p>320520</p></td><td><p>Vila Velha</p></td><td><p>61.479</p></td><td><p>92.219</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>Vitória</p></td><td><p>26.484</p></td><td><p>39.726</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>Anápolis</p></td><td><p>1.812</p></td><td><p>2.718</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>Goiânia</p></td><td><p>3.495</p></td><td><p>5.243</p></td></tr><tr><td><p>GO</p></td><td><p>521523</p></td><td><p>Novo Gama</p></td><td><p>1.607</p></td><td><p>2.411</p></td></tr><tr><td><p>GO</p></td><td><p>522185</p></td><td><p>Valparaíso de Goiás</p></td><td><p>1.909</p></td><td><p>2.864</p></td></tr><tr><td><p>MA</p></td><td><p>210750</p></td><td><p>Paço do Lumiar</p></td><td><p>12.829</p></td><td><p>19.244</p></td></tr><tr><td><p>MA</p></td><td><p>210945</p></td><td><p>Raposa</p></td><td><p>6.411</p></td><td><p>9.617</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>São José de Ribamar</p></td><td><p>72.987</p></td><td><p>109.481</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>São Luís</p></td><td><p>232.912</p></td><td><p>349.368</p></td></tr><tr><td><p>MA</p></td><td><p>211220</p></td><td><p>Timon</p></td><td><p>22.935</p></td><td><p>34.403</p></td></tr><tr><td><p>MG</p></td><td><p>310110</p></td><td><p>Aimorés</p></td><td><p>509</p></td><td><p>764</p></td></tr><tr><td><p>MG</p></td><td><p>310150</p></td><td><p>Além Paraíba</p></td><td><p>2.081</p></td><td><p>3.122</p></td></tr><tr><td><p>MG</p></td><td><p>310170</p></td><td><p>Almenara</p></td><td><p>1.050</p></td><td><p>1.575</p></td></tr><tr><td><p>MG</p></td><td><p>310520</p></td><td><p>Bandeira</p></td><td><p>585</p></td><td><p>878</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>Belo Horizonte</p></td><td><p>307.038</p></td><td><p>460.557</p></td></tr><tr><td><p>MG</p></td><td><p>310630</p></td><td><p>Belo Oriente</p></td><td><p>1.906</p></td><td><p>2.859</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>Betim</p></td><td><p>43.713</p></td><td><p>65.570</p></td></tr><tr><td><p>MG</p></td><td><p>310780</p></td><td><p>Bom Jesus do Galho</p></td><td><p>1.599</p></td><td><p>2.399</p></td></tr><tr><td><p>MG</p></td><td><p>311120</p></td><td><p>Campo Belo</p></td><td><p>400</p></td><td><p>600</p></td></tr><tr><td><p>MG</p></td><td><p>311340</p></td><td><p>Caratinga</p></td><td><p>15.709</p></td><td><p>23.564</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>58.163</p></td><td><p>87.245</p></td></tr><tr><td><p>MG</p></td><td><p>311940</p></td><td><p>Coronel Fabriciano</p></td><td><p>21.005</p></td><td><p>31.508</p></td></tr><tr><td><p>MG</p></td><td><p>312410</p></td><td><p>Esmeraldas</p></td><td><p>1.765</p></td><td><p>2.648</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>7.290</p></td><td><p>10.935</p></td></tr><tr><td><p>MG</p></td><td><p>312980</p></td><td><p>Ibirité</p></td><td><p>17.400</p></td><td><p>26.100</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>Ipatinga</p></td><td><p>12.841</p></td><td><p>19.262</p></td></tr><tr><td><p>MG</p></td><td><p>313170</p></td><td><p>Itabira</p></td><td><p>3.931</p></td><td><p>5.897</p></td></tr><tr><td><p>MG</p></td><td><p>313270</p></td><td><p>Itambacuri</p></td><td><p>509</p></td><td><p>764</p></td></tr><tr><td><p>MG</p></td><td><p>313520</p></td><td><p>Januária</p></td><td><p>266</p></td><td><p>399</p></td></tr><tr><td><p>MG</p></td><td><p>313670</p></td><td><p>Juiz de Fora</p></td><td><p>5.482</p></td><td><p>8.223</p></td></tr><tr><td><p>MG</p></td><td><p>313940</p></td><td><p>Manhuaçu</p></td><td><p>1.286</p></td><td><p>1.929</p></td></tr><tr><td><p>MG</p></td><td><p>313950</p></td><td><p>Manhumirim</p></td><td><p>2.439</p></td><td><p>3.659</p></td></tr><tr><td><p>MG</p></td><td><p>314055</p></td><td><p>Mata Verde</p></td><td><p>240</p></td><td><p>360</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>15.607</p></td><td><p>23.411</p></td></tr><tr><td><p>MG</p></td><td><p>314710</p></td><td><p>Pará de Minas</p></td><td><p>628</p></td><td><p>942</p></td></tr><tr><td><p>MG</p></td><td><p>314790</p></td><td><p>Passos</p></td><td><p>1.862</p></td><td><p>2.793</p></td></tr><tr><td><p>MG</p></td><td><p>315430</p></td><td><p>Resplendor</p></td><td><p>294</p></td><td><p>441</p></td></tr><tr><td><p>MG</p></td><td><p>315460</p></td><td><p>Ribeirão das Neves</p></td><td><p>14.621</p></td><td><p>21.932</p></td></tr><tr><td><p>MG</p></td><td><p>315670</p></td><td><p>Sabará</p></td><td><p>5.130</p></td><td><p>7.695</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>Santa Luzia</p></td><td><p>19.166</p></td><td><p>28.749</p></td></tr><tr><td><p>MG</p></td><td><p>316295</p></td><td><p>São José da Lapa</p></td><td><p>649</p></td><td><p>974</p></td></tr><tr><td><p>MG</p></td><td><p>316870</p></td><td><p>Timóteo</p></td><td><p>12.559</p></td><td><p>18.839</p></td></tr><tr><td><p>MG</p></td><td><p>317120</p></td><td><p>Vespasiano</p></td><td><p>21.008</p></td><td><p>31.512</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>Campo Grande</p></td><td><p>1.482</p></td><td><p>2.223</p></td></tr><tr><td><p>MS</p></td><td><p>500320</p></td><td><p>Corumbá</p></td><td><p>5.767</p></td><td><p>8.651</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>Cuiabá</p></td><td><p>51.057</p></td><td><p>76.586</p></td></tr><tr><td><p>MT</p></td><td><p>510840</p></td><td><p>Várzea Grande</p></td><td><p>5.925</p></td><td><p>8.888</p></td></tr><tr><td><p>PA</p></td><td><p>150030</p></td><td><p>Afuá</p></td><td><p>4.397</p></td><td><p>6.596</p></td></tr><tr><td><p>PA</p></td><td><p>150050</p></td><td><p>Almeirim</p></td><td><p>1.520</p></td><td><p>2.280</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>Altamira</p></td><td><p>8.253</p></td><td><p>12.380</p></td></tr><tr><td><p>PA</p></td><td><p>150080</p></td><td><p>Ananindeua</p></td><td><p>288.611</p></td><td><p>432.917</p></td></tr><tr><td><p>PA</p></td><td><p>150130</p></td><td><p>Barcarena</p></td><td><p>2.573</p></td><td><p>3.860</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>Belém</p></td><td><p>758.524</p></td><td><p>1.137.786</p></td></tr><tr><td><p>PA</p></td><td><p>150150</p></td><td><p>Benevides</p></td><td><p>765</p></td><td><p>1.148</p></td></tr><tr><td><p>PA</p></td><td><p>150210</p></td><td><p>Cametá</p></td><td><p>5.253</p></td><td><p>7.880</p></td></tr><tr><td><p>PA</p></td><td><p>150420</p></td><td><p>Marabá</p></td><td><p>28.821</p></td><td><p>43.232</p></td></tr><tr><td><p>PA</p></td><td><p>150442</p></td><td><p>Marituba</p></td><td><p>83.368</p></td><td><p>125.052</p></td></tr><tr><td><p>PA</p></td><td><p>150553</p></td><td><p>Parauapebas</p></td><td><p>13.687</p></td><td><p>20.531</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>Santarém</p></td><td><p>43.197</p></td><td><p>64.796</p></td></tr><tr><td><p>PA</p></td><td><p>150810</p></td><td><p>Tucuruí</p></td><td><p>28.190</p></td><td><p>42.285</p></td></tr><tr><td><p>PB</p></td><td><p>250180</p></td><td><p>Bayeux</p></td><td><p>7.835</p></td><td><p>11.753</p></td></tr><tr><td><p>PB</p></td><td><p>250320</p></td><td><p>Cabedelo</p></td><td><p>2.090</p></td><td><p>3.135</p></td></tr><tr><td><p>PB</p></td><td><p>250400</p></td><td><p>Campina Grande</p></td><td><p>29.039</p></td><td><p>43.559</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>João Pessoa</p></td><td><p>91.351</p></td><td><p>137.027</p></td></tr><tr><td><p>PB</p></td><td><p>251370</p></td><td><p>Santa Rita</p></td><td><p>612</p></td><td><p>918</p></td></tr></table>
+| UF | IBGE | Município | População residente em aglomerados subnormais segundo IBGE 2010 | População residente em aglomerados subnormais segundo IBGE 2010 (com ajuste de 50%) |
+| --- | --- | --- | --- | --- |
+| AC | 120020 | Cruzeiro do Sul | 3.123 | 4.685 |
+| AC | 120040 | Rio Branco | 33.721 | 50.582 |
+| AL | 270030 | Arapiraca | 615 | 923 |
+| AL | 270050 | Barra de Santo Antônio | 854 | 1.281 |
+| AL | 270360 | Japaratinga | 606 | 909 |
+| AL | 270430 | Maceió | 114.659 | 171.989 |
+| AL | 270450 | Maragogi | 1.872 | 2.808 |
+| AL | 270470 | Marechal Deodoro | 1.331 | 1.997 |
+| AL | 270550 | Murici | 1.397 | 2.096 |
+| AL | 270560 | Novo Lino | 386 | 579 |
+| AL | 270644 | Paripueira | 727 | 1.091 |
+| AL | 270770 | Rio Largo | 3.662 | 5.493 |
+| AL | 270850 | São Luís do Quitunde | 3.632 | 5.448 |
+| AL | 270890 | Satuba | 687 | 1.031 |
+| AM | 130006 | Amaturá | 2.169 | 3.254 |
+| AM | 130010 | Anori | 1.433 | 2.150 |
+| AM | 130040 | Barcelos | 1.248 | 1.872 |
+| AM | 130050 | Barreirinha | 621 | 932 |
+| AM | 130060 | Benjamin Constant | 5.734 | 8.601 |
+| AM | 130070 | Boca do Acre | 3.970 | 5.955 |
+| AM | 130100 | Carauari | 2.502 | 3.753 |
+| AM | 130120 | Coari | 5.421 | 8.132 |
+| AM | 130130 | Codajás | 1.205 | 1.808 |
+| AM | 130140 | Eirunepé | 3.846 | 5.769 |
+| AM | 130150 | Envira | 593 | 890 |
+| AM | 130165 | Guajará | 887 | 1.331 |
+| AM | 130180 | Ipixuna | 2.309 | 3.464 |
+| AM | 130185 | Iranduba | 14.840 | 22.260 |
+| AM | 130190 | Itacoatiara | 1.111 | 1.667 |
+| AM | 130240 | Lábrea | 4.154 | 6.231 |
+| AM | 130250 | Manacapuru | 2.748 | 4.122 |
+| AM | 130260 | Manaus | 295.910 | 443.865 |
+| AM | 130320 | Novo Airão | 806 | 1.209 |
+| AM | 130340 | Parintins | 10.153 | 15.230 |
+| AM | 130370 | Santo Antônio do Içá | 6.525 | 9.788 |
+| AM | 130406 | Tabatinga | 1.971 | 2.957 |
+| AM | 130420 | Tefé | 8.893 | 13.340 |
+| AM | 130423 | Tonantins | 2.258 | 3.387 |
+| AP | 160010 | Amapá | 565 | 848 |
+| AP | 160021 | Cutias | 698 | 1.047 |
+| AP | 160027 | Laranjal do Jari | 16.210 | 24.315 |
+| AP | 160030 | Macapá | 63.771 | 95.657 |
+| AP | 160060 | Santana | 17.798 | 26.697 |
+| AP | 160080 | Vitória do Jari | 9.044 | 13.566 |
+| BA | 290570 | Camaçari | 16.583 | 24.875 |
+| BA | 290650 | Candeias | 7.274 | 10.911 |
+| BA | 291360 | Ilhéus | 39.072 | 58.608 |
+| BA | 291480 | Itabuna | 206 | 309 |
+| BA | 291610 | Itaparica | 1.185 | 1.778 |
+| BA | 291920 | Lauro de Freitas | 10.350 | 15.525 |
+| BA | 292740 | Salvador | 882.204 | 1.323.306 |
+| BA | 292920 | São Francisco do Conde | 4.972 | 7.458 |
+| BA | 293070 | Simões Filho | 1.540 | 2.310 |
+| BA | 293320 | Vera Cruz | 7.554 | 11.331 |
+| CE | 230100 | Aquiraz | 288 | 432 |
+| CE | 230260 | Camocim | 2.356 | 3.534 |
+| CE | 230370 | Caucaia | 18.301 | 27.452 |
+| CE | 230440 | Fortaleza | 396.370 | 594.555 |
+| CE | 230470 | Granja | 1.074 | 1.611 |
+| CE | 230495 | Guaiúba | 5.150 | 7.725 |
+| CE | 230625 | Itaitinga | 767 | 1.151 |
+| CE | 230730 | Juazeiro do Norte | 4.302 | 6.453 |
+| CE | 230765 | Maracanaú | 2.507 | 3.761 |
+| CE | 230770 | Maranguape | 5.291 | 7.937 |
+| CE | 230970 | Pacatuba | 1.533 | 2.300 |
+| CE | 231070 | Pentecoste | 2.857 | 4.286 |
+| CE | 231130 | Quixadá | 544 | 816 |
+| CE | 231270 | Senador Pompeu | 597 | 896 |
+| DF | 530010 | Brasília | 133.556 | 200.334 |
+| ES | 320120 | Cachoeiro de Itapemirim | 25.530 | 38.295 |
+| ES | 320130 | Cariacica | 27.516 | 41.274 |
+| ES | 320150 | Colatina | 3.979 | 5.969 |
+| ES | 320240 | Guarapari | 16.123 | 24.185 |
+| ES | 320320 | Linhares | 18.462 | 27.693 |
+| ES | 320490 | São Mateus | 17.147 | 25.721 |
+| ES | 320500 | Serra | 36.071 | 54.107 |
+| ES | 320510 | Viana | 10.536 | 15.804 |
+| ES | 320520 | Vila Velha | 61.479 | 92.219 |
+| ES | 320530 | Vitória | 26.484 | 39.726 |
+| GO | 520110 | Anápolis | 1.812 | 2.718 |
+| GO | 520870 | Goiânia | 3.495 | 5.243 |
+| GO | 521523 | Novo Gama | 1.607 | 2.411 |
+| GO | 522185 | Valparaíso de Goiás | 1.909 | 2.864 |
+| MA | 210750 | Paço do Lumiar | 12.829 | 19.244 |
+| MA | 210945 | Raposa | 6.411 | 9.617 |
+| MA | 211120 | São José de Ribamar | 72.987 | 109.481 |
+| MA | 211130 | São Luís | 232.912 | 349.368 |
+| MA | 211220 | Timon | 22.935 | 34.403 |
+| MG | 310110 | Aimorés | 509 | 764 |
+| MG | 310150 | Além Paraíba | 2.081 | 3.122 |
+| MG | 310170 | Almenara | 1.050 | 1.575 |
+| MG | 310520 | Bandeira | 585 | 878 |
+| MG | 310620 | Belo Horizonte | 307.038 | 460.557 |
+| MG | 310630 | Belo Oriente | 1.906 | 2.859 |
+| MG | 310670 | Betim | 43.713 | 65.570 |
+| MG | 310780 | Bom Jesus do Galho | 1.599 | 2.399 |
+| MG | 311120 | Campo Belo | 400 | 600 |
+| MG | 311340 | Caratinga | 15.709 | 23.564 |
+| MG | 311860 | Contagem | 58.163 | 87.245 |
+| MG | 311940 | Coronel Fabriciano | 21.005 | 31.508 |
+| MG | 312410 | Esmeraldas | 1.765 | 2.648 |
+| MG | 312770 | Governador Valadares | 7.290 | 10.935 |
+| MG | 312980 | Ibirité | 17.400 | 26.100 |
+| MG | 313130 | Ipatinga | 12.841 | 19.262 |
+| MG | 313170 | Itabira | 3.931 | 5.897 |
+| MG | 313270 | Itambacuri | 509 | 764 |
+| MG | 313520 | Januária | 266 | 399 |
+| MG | 313670 | Juiz de Fora | 5.482 | 8.223 |
+| MG | 313940 | Manhuaçu | 1.286 | 1.929 |
+| MG | 313950 | Manhumirim | 2.439 | 3.659 |
+| MG | 314055 | Mata Verde | 240 | 360 |
+| MG | 314330 | Montes Claros | 15.607 | 23.411 |
+| MG | 314710 | Pará de Minas | 628 | 942 |
+| MG | 314790 | Passos | 1.862 | 2.793 |
+| MG | 315430 | Resplendor | 294 | 441 |
+| MG | 315460 | Ribeirão das Neves | 14.621 | 21.932 |
+| MG | 315670 | Sabará | 5.130 | 7.695 |
+| MG | 315780 | Santa Luzia | 19.166 | 28.749 |
+| MG | 316295 | São José da Lapa | 649 | 974 |
+| MG | 316870 | Timóteo | 12.559 | 18.839 |
+| MG | 317120 | Vespasiano | 21.008 | 31.512 |
+| MS | 500270 | Campo Grande | 1.482 | 2.223 |
+| MS | 500320 | Corumbá | 5.767 | 8.651 |
+| MT | 510340 | Cuiabá | 51.057 | 76.586 |
+| MT | 510840 | Várzea Grande | 5.925 | 8.888 |
+| PA | 150030 | Afuá | 4.397 | 6.596 |
+| PA | 150050 | Almeirim | 1.520 | 2.280 |
+| PA | 150060 | Altamira | 8.253 | 12.380 |
+| PA | 150080 | Ananindeua | 288.611 | 432.917 |
+| PA | 150130 | Barcarena | 2.573 | 3.860 |
+| PA | 150140 | Belém | 758.524 | 1.137.786 |
+| PA | 150150 | Benevides | 765 | 1.148 |
+| PA | 150210 | Cametá | 5.253 | 7.880 |
+| PA | 150420 | Marabá | 28.821 | 43.232 |
+| PA | 150442 | Marituba | 83.368 | 125.052 |
+| PA | 150553 | Parauapebas | 13.687 | 20.531 |
+| PA | 150680 | Santarém | 43.197 | 64.796 |
+| PA | 150810 | Tucuruí | 28.190 | 42.285 |
+| PB | 250180 | Bayeux | 7.835 | 11.753 |
+| PB | 250320 | Cabedelo | 2.090 | 3.135 |
+| PB | 250400 | Campina Grande | 29.039 | 43.559 |
+| PB | 250750 | João Pessoa | 91.351 | 137.027 |
+| PB | 251370 | Santa Rita | 612 | 918 |
 
-<table><tr></tr><tr><td><p>PE</p></td><td><p>260005</p></td><td><p>Abreu e Lima</p></td><td><p>7.468</p></td><td><p>11.202</p></td></tr><tr><td><p>PE</p></td><td><p>260105</p></td><td><p>Araçoiaba</p></td><td><p>5.640</p></td><td><p>8.460</p></td></tr><tr><td><p>PE</p></td><td><p>260290</p></td><td><p>Cabo de Santo Agostinho</p></td><td><p>87.990</p></td><td><p>131.985</p></td></tr><tr><td><p>PE</p></td><td><p>260345</p></td><td><p>Camaragibe</p></td><td><p>11.359</p></td><td><p>17.039</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>Caruaru</p></td><td><p>14.174</p></td><td><p>21.261</p></td></tr><tr><td><p>PE</p></td><td><p>260520</p></td><td><p>Escada</p></td><td><p>7.399</p></td><td><p>11.099</p></td></tr><tr><td><p>PE</p></td><td><p>260680</p></td><td><p>Igarassu</p></td><td><p>3.596</p></td><td><p>5.394</p></td></tr><tr><td><p>PE</p></td><td><p>260760</p></td><td><p>Ilha de Itamaracá</p></td><td><p>2.759</p></td><td><p>4.139</p></td></tr><tr><td><p>PE</p></td><td><p>260720</p></td><td><p>Ipojuca</p></td><td><p>3.779</p></td><td><p>5.669</p></td></tr><tr><td><p>PE</p></td><td><p>260775</p></td><td><p>Itapissuma</p></td><td><p>1.112</p></td><td><p>1.668</p></td></tr><tr><td><p>PE</p></td><td><p>260790</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>225.550</p></td><td><p>338.325</p></td></tr><tr><td><p>PE</p></td><td><p>260940</p></td><td><p>Moreno</p></td><td><p>10.135</p></td><td><p>15.203</p></td></tr><tr><td><p>PE</p></td><td><p>260960</p></td><td><p>Olinda</p></td><td><p>88.231</p></td><td><p>132.347</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>Paulista</p></td><td><p>41.972</p></td><td><p>62.958</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>Recife</p></td><td><p>349.920</p></td><td><p>524.880</p></td></tr><tr><td><p>PE</p></td><td><p>261370</p></td><td><p>São Lourenço da Mata</p></td><td><p>13.189</p></td><td><p>19.784</p></td></tr><tr><td><p>PE</p></td><td><p>261540</p></td><td><p>Toritama</p></td><td><p>1.105</p></td><td><p>1.658</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>Teresina</p></td><td><p>131.451</p></td><td><p>197.177</p></td></tr><tr><td><p>PR</p></td><td><p>410040</p></td><td><p>Almirante Tamandaré</p></td><td><p>6.207</p></td><td><p>9.311</p></td></tr><tr><td><p>PR</p></td><td><p>410180</p></td><td><p>Araucária</p></td><td><p>2.623</p></td><td><p>3.935</p></td></tr><tr><td><p>PR</p></td><td><p>410410</p></td><td><p>Campo do Tenente</p></td><td><p>725</p></td><td><p>1.088</p></td></tr><tr><td><p>PR</p></td><td><p>410420</p></td><td><p>Campo Largo</p></td><td><p>2.816</p></td><td><p>4.224</p></td></tr><tr><td><p>PR</p></td><td><p>410425</p></td><td><p>Campo Magro</p></td><td><p>556</p></td><td><p>834</p></td></tr><tr><td><p>PR</p></td><td><p>410580</p></td><td><p>Colombo</p></td><td><p>4.773</p></td><td><p>7.160</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>Curitiba</p></td><td><p>162.679</p></td><td><p>244.019</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>Foz do Iguaçu</p></td><td><p>6.406</p></td><td><p>9.609</p></td></tr><tr><td><p>PR</p></td><td><p>411125</p></td><td><p>Itaperuçu</p></td><td><p>1.593</p></td><td><p>2.390</p></td></tr><tr><td><p>PR</p></td><td><p>411270</p></td><td><p>Jataizinho</p></td><td><p>429</p></td><td><p>644</p></td></tr><tr><td><p>PR</p></td><td><p>411820</p></td><td><p>Paranaguá</p></td><td><p>15.014</p></td><td><p>22.521</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>Ponta Grossa</p></td><td><p>13.117</p></td><td><p>19.676</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>Umuarama</p></td><td><p>285</p></td><td><p>428</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>Angra dos Reis</p></td><td><p>60.009</p></td><td><p>90.014</p></td></tr><tr><td><p>RJ</p></td><td><p>330020</p></td><td><p>Araruama</p></td><td><p>20.263</p></td><td><p>30.395</p></td></tr><tr><td><p>RJ</p></td><td><p>330023</p></td><td><p>Armação dos Búzios</p></td><td><p>493</p></td><td><p>740</p></td></tr><tr><td><p>RJ</p></td><td><p>330025</p></td><td><p>Arraial do Cabo</p></td><td><p>6.645</p></td><td><p>9.968</p></td></tr><tr><td><p>RJ</p></td><td><p>330030</p></td><td><p>Barra do Piraí</p></td><td><p>534</p></td><td><p>801</p></td></tr><tr><td><p>RJ</p></td><td><p>330040</p></td><td><p>Barra Mansa</p></td><td><p>6.182</p></td><td><p>9.273</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>Belford Roxo</p></td><td><p>35.480</p></td><td><p>53.220</p></td></tr><tr><td><p>RJ</p></td><td><p>330070</p></td><td><p>Cabo Frio</p></td><td><p>41.914</p></td><td><p>62.871</p></td></tr><tr><td><p>RJ</p></td><td><p>330080</p></td><td><p>Cachoeiras de Macacu</p></td><td><p>4.644</p></td><td><p>6.966</p></td></tr><tr><td><p>RJ</p></td><td><p>330100</p></td><td><p>Campos dos Goytacazes</p></td><td><p>15.777</p></td><td><p>23.666</p></td></tr><tr><td><p>RJ</p></td><td><p>330130</p></td><td><p>Casimiro de Abreu</p></td><td><p>274</p></td><td><p>411</p></td></tr><tr><td><p>RJ</p></td><td><p>330170</p></td><td><p>Duque de Caxias</p></td><td><p>61.452</p></td><td><p>92.178</p></td></tr><tr><td><p>RJ</p></td><td><p>330190</p></td><td><p>Itaboraí</p></td><td><p>1.204</p></td><td><p>1.806</p></td></tr><tr><td><p>RJ</p></td><td><p>330200</p></td><td><p>Itaguaí</p></td><td><p>8.133</p></td><td><p>12.200</p></td></tr><tr><td><p>RJ</p></td><td><p>330225</p></td><td><p>Itatiaia</p></td><td><p>5.953</p></td><td><p>8.930</p></td></tr><tr><td><p>RJ</p></td><td><p>330227</p></td><td><p>Japeri</p></td><td><p>2.377</p></td><td><p>3.566</p></td></tr><tr><td><p>RJ</p></td><td><p>330240</p></td><td><p>Macaé</p></td><td><p>36.233</p></td><td><p>54.350</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>Magé</p></td><td><p>18.555</p></td><td><p>27.833</p></td></tr><tr><td><p>RJ</p></td><td><p>330260</p></td><td><p>Mangaratiba</p></td><td><p>8.756</p></td><td><p>13.134</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>Maricá</p></td><td><p>9.751</p></td><td><p>14.627</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>Mesquita</p></td><td><p>1.061</p></td><td><p>1.592</p></td></tr><tr><td><p>RJ</p></td><td><p>330320</p></td><td><p>Nilópolis</p></td><td><p>3.557</p></td><td><p>5.336</p></td></tr><tr><td><p>RJ</p></td><td><p>330330</p></td><td><p>Niterói</p></td><td><p>79.623</p></td><td><p>119.435</p></td></tr><tr><td><p>RJ</p></td><td><p>330340</p></td><td><p>Nova Friburgo</p></td><td><p>289</p></td><td><p>434</p></td></tr><tr><td><p>RJ</p></td><td><p>330350</p></td><td><p>Nova Iguaçu</p></td><td><p>9.541</p></td><td><p>14.312</p></td></tr><tr><td><p>RJ</p></td><td><p>330360</p></td><td><p>Paracambi</p></td><td><p>5.561</p></td><td><p>8.342</p></td></tr><tr><td><p>RJ</p></td><td><p>330390</p></td><td><p>Petrópolis</p></td><td><p>25.117</p></td><td><p>37.676</p></td></tr><tr><td><p>RJ</p></td><td><p>330395</p></td><td><p>Pinheiral</p></td><td><p>305</p></td><td><p>458</p></td></tr><tr><td><p>RJ</p></td><td><p>330400</p></td><td><p>Piraí</p></td><td><p>1.756</p></td><td><p>2.634</p></td></tr><tr><td><p>RJ</p></td><td><p>330414</p></td><td><p>Queimados</p></td><td><p>5.428</p></td><td><p>8.142</p></td></tr><tr><td><p>RJ</p></td><td><p>330430</p></td><td><p>Rio Bonito</p></td><td><p>1.249</p></td><td><p>1.874</p></td></tr><tr><td><p>RJ</p></td><td><p>330452</p></td><td><p>Rio das Ostras</p></td><td><p>5.095</p></td><td><p>7.643</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>Rio de Janeiro</p></td><td><p>1.393.314</p></td><td><p>2.089.971</p></td></tr><tr><td><p>RJ</p></td><td><p>330490</p></td><td><p>São Gonçalo</p></td><td><p>12.573</p></td><td><p>18.860</p></td></tr><tr><td><p>RJ</p></td><td><p>330510</p></td><td><p>São João de Meriti</p></td><td><p>47.322</p></td><td><p>70.983</p></td></tr><tr><td><p>RJ</p></td><td><p>330520</p></td><td><p>São Pedro da Aldeia</p></td><td><p>3.572</p></td><td><p>5.358</p></td></tr><tr><td><p>RJ</p></td><td><p>330555</p></td><td><p>Seropédica</p></td><td><p>6.854</p></td><td><p>10.281</p></td></tr><tr><td><p>RJ</p></td><td><p>330560</p></td><td><p>Silva Jardim</p></td><td><p>892</p></td><td><p>1.338</p></td></tr><tr><td><p>RJ</p></td><td><p>330575</p></td><td><p>Tanguá</p></td><td><p>287</p></td><td><p>431</p></td></tr><tr><td><p>RJ</p></td><td><p>330580</p></td><td><p>Teresópolis</p></td><td><p>41.809</p></td><td><p>62.714</p></td></tr><tr><td><p>RJ</p></td><td><p>330610</p></td><td><p>Valença</p></td><td><p>259</p></td><td><p>389</p></td></tr><tr><td><p>RJ</p></td><td><p>330630</p></td><td><p>Volta Redonda</p></td><td><p>33.651</p></td><td><p>50.477</p></td></tr><tr><td><p>RN</p></td><td><p>240800</p></td><td><p>Mossoró</p></td><td><p>5.944</p></td><td><p>8.916</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>Natal</p></td><td><p>80.774</p></td><td><p>121.161</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>Porto Velho</p></td><td><p>47.687</p></td><td><p>71.531</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>Boa Vista</p></td><td><p>1.157</p></td><td><p>1.736</p></td></tr><tr><td><p>RS</p></td><td><p>430060</p></td><td><p>Alvorada</p></td><td><p>1.006</p></td><td><p>1.509</p></td></tr><tr><td><p>RS</p></td><td><p>430210</p></td><td><p>Bento Gonçalves</p></td><td><p>7.099</p></td><td><p>10.649</p></td></tr><tr><td><p>RS</p></td><td><p>430310</p></td><td><p>Cachoeirinha</p></td><td><p>251</p></td><td><p>377</p></td></tr><tr><td><p>RS</p></td><td><p>430350</p></td><td><p>Camaquã</p></td><td><p>2.595</p></td><td><p>3.893</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>Canoas</p></td><td><p>6.865</p></td><td><p>10.298</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>Caxias do Sul</p></td><td><p>28.167</p></td><td><p>42.251</p></td></tr><tr><td><p>RS</p></td><td><p>430605</p></td><td><p>Cristal</p></td><td><p>645</p></td><td><p>968</p></td></tr><tr><td><p>RS</p></td><td><p>430676</p></td><td><p>Eldorado do Sul</p></td><td><p>1.651</p></td><td><p>2.477</p></td></tr><tr><td><p>RS</p></td><td><p>430760</p></td><td><p>Estância Velha</p></td><td><p>275</p></td><td><p>413</p></td></tr><tr><td><p>RS</p></td><td><p>430920</p></td><td><p>Gravataí</p></td><td><p>1.252</p></td><td><p>1.878</p></td></tr><tr><td><p>RS</p></td><td><p>430930</p></td><td><p>Guaíba</p></td><td><p>2.880</p></td><td><p>4.320</p></td></tr><tr><td><p>RS</p></td><td><p>431240</p></td><td><p>Montenegro</p></td><td><p>1.591</p></td><td><p>2.387</p></td></tr><tr><td><p>RS</p></td><td><p>431340</p></td><td><p>Novo Hamburgo</p></td><td><p>22.047</p></td><td><p>33.071</p></td></tr><tr><td><p>RS</p></td><td><p>431365</p></td><td><p>Palmares do Sul</p></td><td><p>209</p></td><td><p>314</p></td></tr><tr><td><p>RS</p></td><td><p>431410</p></td><td><p>Passo Fundo</p></td><td><p>2.428</p></td><td><p>3.642</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>Pelotas</p></td><td><p>3.217</p></td><td><p>4.826</p></td></tr><tr><td><p>RS</p></td><td><p>431480</p></td><td><p>Portão</p></td><td><p>1.637</p></td><td><p>2.456</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>Porto Alegre</p></td><td><p>192.843</p></td><td><p>289.265</p></td></tr><tr><td><p>RS</p></td><td><p>431560</p></td><td><p>Rio Grande</p></td><td><p>4.884</p></td><td><p>7.326</p></td></tr><tr><td><p>RS</p></td><td><p>431870</p></td><td><p>São Leopoldo</p></td><td><p>6.697</p></td><td><p>10.046</p></td></tr><tr><td><p>RS</p></td><td><p>432110</p></td><td><p>Tapes</p></td><td><p>625</p></td><td><p>938</p></td></tr><tr><td><p>RS</p></td><td><p>432160</p></td><td><p>Tramandaí</p></td><td><p>4.887</p></td><td><p>7.331</p></td></tr><tr><td><p>RS</p></td><td><p>432300</p></td><td><p>Viamão</p></td><td><p>3.789</p></td><td><p>5.684</p></td></tr><tr><td><p>SC</p></td><td><p>420200</p></td><td><p>Balneário Camboriú</p></td><td><p>247</p></td><td><p>371</p></td></tr><tr><td><p>SC</p></td><td><p>420210</p></td><td><p>Barra Velha</p></td><td><p>561</p></td><td><p>842</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>Blumenau</p></td><td><p>23.131</p></td><td><p>34.697</p></td></tr><tr><td><p>SC</p></td><td><p>420280</p></td><td><p>Braço do Norte</p></td><td><p>964</p></td><td><p>1.446</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>Florianópolis</p></td><td><p>17.573</p></td><td><p>26.360</p></td></tr><tr><td><p>SC</p></td><td><p>420590</p></td><td><p>Gaspar</p></td><td><p>6.120</p></td><td><p>9.180</p></td></tr><tr><td><p>SC</p></td><td><p>420820</p></td><td><p>Itajaí</p></td><td><p>3.021</p></td><td><p>4.532</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>Joinville</p></td><td><p>7.198</p></td><td><p>10.797</p></td></tr><tr><td><p>SC</p></td><td><p>420940</p></td><td><p>Laguna</p></td><td><p>4.601</p></td><td><p>6.902</p></td></tr><tr><td><p>SC</p></td><td><p>421130</p></td><td><p>Navegantes</p></td><td><p>963</p></td><td><p>1.445</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>Palhoça</p></td><td><p>5.141</p></td><td><p>7.712</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>São José</p></td><td><p>1.700</p></td><td><p>2.550</p></td></tr><tr><td><p>SC</p></td><td><p>421700</p></td><td><p>São Ludgero</p></td><td><p>269</p></td><td><p>404</p></td></tr><tr><td><p>SC</p></td><td><p>421790</p></td><td><p>Tangará</p></td><td><p>357</p></td><td><p>536</p></td></tr><tr><td><p>SC</p></td><td><p>421870</p></td><td><p>Tubarão</p></td><td><p>3.891</p></td><td><p>5.837</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>Aracaju</p></td><td><p>61.847</p></td><td><p>92.771</p></td></tr><tr><td><p>SE</p></td><td><p>280060</p></td><td><p>Barra dos Coqueiros</p></td><td><p>966</p></td><td><p>1.449</p></td></tr><tr><td><p>SE</p></td><td><p>280480</p></td><td><p>Nossa Senhora do Socorro</p></td><td><p>17.535</p></td><td><p>26.303</p></td></tr><tr><td><p>SE</p></td><td><p>280670</p></td><td><p>São Cristóvão</p></td><td><p>1.860</p></td><td><p>2.790</p></td></tr><tr><td><p>SP</p></td><td><p>350410</p></td><td><p>Atibaia</p></td><td><p>1.241</p></td><td><p>1.862</p></td></tr><tr><td><p>SP</p></td><td><p>350570</p></td><td><p>Barueri</p></td><td><p>2.573</p></td><td><p>3.860</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>Bauru</p></td><td><p>5.240</p></td><td><p>7.860</p></td></tr><tr><td><p>SP</p></td><td><p>350635</p></td><td><p>Bertioga</p></td><td><p>10.444</p></td><td><p>15.666</p></td></tr><tr><td><p>SP</p></td><td><p>350850</p></td><td><p>Caçapava</p></td><td><p>932</p></td><td><p>1.398</p></td></tr><tr><td><p>SP</p></td><td><p>350900</p></td><td><p>Caieiras</p></td><td><p>2.486</p></td><td><p>3.729</p></td></tr><tr><td><p>SP</p></td><td><p>350920</p></td><td><p>Cajamar</p></td><td><p>2.872</p></td><td><p>4.308</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>Campinas</p></td><td><p>148.278</p></td><td><p>222.417</p></td></tr><tr><td><p>SP</p></td><td><p>351040</p></td><td><p>Capivari</p></td><td><p>2.594</p></td><td><p>3.891</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>Carapicuíba</p></td><td><p>29.319</p></td><td><p>43.979</p></td></tr><tr><td><p>SP</p></td><td><p>351280</p></td><td><p>Cosmópolis</p></td><td><p>777</p></td><td><p>1.166</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>Cotia</p></td><td><p>1.450</p></td><td><p>2.175</p></td></tr><tr><td><p>SP</p></td><td><p>351350</p></td><td><p>Cubatão</p></td><td><p>49.134</p></td><td><p>73.701</p></td></tr><tr><td><p>SP</p></td><td><p>351380</p></td><td><p>Diadema</p></td><td><p>87.944</p></td><td><p>131.916</p></td></tr><tr><td><p>SP</p></td><td><p>351500</p></td><td><p>Embu</p></td><td><p>34.208</p></td><td><p>51.312</p></td></tr><tr><td><p>SP</p></td><td><p>351570</p></td><td><p>Ferraz de Vasconcelos</p></td><td><p>11.630</p></td><td><p>17.445</p></td></tr><tr><td><p>SP</p></td><td><p>351630</p></td><td><p>Francisco Morato</p></td><td><p>8.541</p></td><td><p>12.812</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>Franco da Rocha</p></td><td><p>9.326</p></td><td><p>13.989</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>Guarujá</p></td><td><p>95.427</p></td><td><p>143.141</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>Guarulhos</p></td><td><p>214.885</p></td><td><p>322.328</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>Hortolândia</p></td><td><p>2.722</p></td><td><p>4.083</p></td></tr><tr><td><p>SP</p></td><td><p>351950</p></td><td><p>Ibirarema</p></td><td><p>335</p></td><td><p>503</p></td></tr><tr><td><p>SP</p></td><td><p>352220</p></td><td><p>Itapecerica da Serra</p></td><td><p>1.472</p></td><td><p>2.208</p></td></tr><tr><td><p>SP</p></td><td><p>352250</p></td><td><p>Itapevi</p></td><td><p>3.173</p></td><td><p>4.760</p></td></tr><tr><td><p>SP</p></td><td><p>352310</p></td><td><p>Itaquaquecetuba</p></td><td><p>27.568</p></td><td><p>41.352</p></td></tr><tr><td><p>SP</p></td><td><p>352390</p></td><td><p>Itu</p></td><td><p>1.225</p></td><td><p>1.838</p></td></tr><tr><td><p>SP</p></td><td><p>352440</p></td><td><p>Jacareí</p></td><td><p>10.143</p></td><td><p>15.215</p></td></tr><tr><td><p>SP</p></td><td><p>352500</p></td><td><p>Jandira</p></td><td><p>2.072</p></td><td><p>3.108</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>Jundiaí</p></td><td><p>18.547</p></td><td><p>27.821</p></td></tr><tr><td><p>SP</p></td><td><p>352640</p></td><td><p>Laranjal Paulista</p></td><td><p>1.851</p></td><td><p>2.777</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>Marília</p></td><td><p>4.016</p></td><td><p>6.024</p></td></tr><tr><td><p>SP</p></td><td><p>352920</p></td><td><p>Martinópolis</p></td><td><p>244</p></td><td><p>366</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>Mauá</p></td><td><p>84.041</p></td><td><p>126.062</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>Osasco</p></td><td><p>80.276</p></td><td><p>120.414</p></td></tr><tr><td><p>SP</p></td><td><p>353460</p></td><td><p>Osvaldo Cruz</p></td><td><p>765</p></td><td><p>1.148</p></td></tr><tr><td><p>SP</p></td><td><p>353650</p></td><td><p>Paulínia</p></td><td><p>357</p></td><td><p>536</p></td></tr><tr><td><p>SP</p></td><td><p>353870</p></td><td><p>Piracicaba</p></td><td><p>14.845</p></td><td><p>22.268</p></td></tr><tr><td><p>SP</p></td><td><p>354070</p></td><td><p>Porto Ferreira</p></td><td><p>1.575</p></td><td><p>2.363</p></td></tr><tr><td><p>SP</p></td><td><p>354100</p></td><td><p>Praia Grande</p></td><td><p>17.343</p></td><td><p>26.015</p></td></tr><tr><td><p>SP</p></td><td><p>354130</p></td><td><p>Presidente Epitácio</p></td><td><p>357</p></td><td><p>536</p></td></tr><tr><td><p>SP</p></td><td><p>354330</p></td><td><p>Ribeirão Pires</p></td><td><p>3.269</p></td><td><p>4.904</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>Ribeirão Preto</p></td><td><p>14.117</p></td><td><p>21.176</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>Santa Bárbara d'Oeste</p></td><td><p>642</p></td><td><p>963</p></td></tr><tr><td><p>SP</p></td><td><p>354730</p></td><td><p>Santana de Parnaíba</p></td><td><p>4.016</p></td><td><p>6.024</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>Santo André</p></td><td><p>85.468</p></td><td><p>128.202</p></td></tr><tr><td><p>SP</p></td><td><p>354850</p></td><td><p>Santos</p></td><td><p>38.159</p></td><td><p>57.239</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>São Bernardo do Campo</p></td><td><p>152.780</p></td><td><p>229.170</p></td></tr><tr><td><p>SP</p></td><td><p>354990</p></td><td><p>São José dos Campos</p></td><td><p>7.310</p></td><td><p>10.965</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>1.280.400</p></td><td><p>1.920.600</p></td></tr><tr><td><p>SP</p></td><td><p>355100</p></td><td><p>São Vicente</p></td><td><p>86.684</p></td><td><p>130.026</p></td></tr><tr><td><p>SP</p></td><td><p>355190</p></td><td><p>Severínia</p></td><td><p>233</p></td><td><p>350</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>Sumaré</p></td><td><p>7.894</p></td><td><p>11.841</p></td></tr><tr><td><p>SP</p></td><td><p>355250</p></td><td><p>Suzano</p></td><td><p>5.677</p></td><td><p>8.516</p></td></tr><tr><td><p>SP</p></td><td><p>355270</p></td><td><p>Tabatinga</p></td><td><p>207</p></td><td><p>311</p></td></tr><tr><td><p>SP</p></td><td><p>355280</p></td><td><p>Taboão da Serra</p></td><td><p>26.922</p></td><td><p>40.383</p></td></tr><tr><td><p>SP</p></td><td><p>355340</p></td><td><p>Tanabi</p></td><td><p>997</p></td><td><p>1.496</p></td></tr><tr><td><p>SP</p></td><td><p>355480</p></td><td><p>Tremembé</p></td><td><p>216</p></td><td><p>324</p></td></tr><tr><td><p>SP</p></td><td><p>355650</p></td><td><p>Várzea Paulista</p></td><td><p>4.610</p></td><td><p>6.915</p></td></tr><tr><td><p>SP</p></td><td><p>355700</p></td><td><p>Votorantim</p></td><td><p>3.077</p></td><td><p>4.616</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>Votuporanga</p></td><td><p>161</p></td><td><p>242</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>Araguaína</p></td><td><p>7.364</p></td><td><p>11.046</p></td></tr><tr><td><p>TOTAL</p></td><td><p>323 MUNICÍPIOS</p></td><td><p>11.425.644</p></td><td><p>17.138.466</p></td></tr></table>
+| PE | 260005 | Abreu e Lima | 7.468 | 11.202 |
+| --- | --- | --- | --- | --- |
+| PE | 260105 | Araçoiaba | 5.640 | 8.460 |
+| PE | 260290 | Cabo de Santo Agostinho | 87.990 | 131.985 |
+| PE | 260345 | Camaragibe | 11.359 | 17.039 |
+| PE | 260410 | Caruaru | 14.174 | 21.261 |
+| PE | 260520 | Escada | 7.399 | 11.099 |
+| PE | 260680 | Igarassu | 3.596 | 5.394 |
+| PE | 260760 | Ilha de Itamaracá | 2.759 | 4.139 |
+| PE | 260720 | Ipojuca | 3.779 | 5.669 |
+| PE | 260775 | Itapissuma | 1.112 | 1.668 |
+| PE | 260790 | Jaboatão dos Guararapes | 225.550 | 338.325 |
+| PE | 260940 | Moreno | 10.135 | 15.203 |
+| PE | 260960 | Olinda | 88.231 | 132.347 |
+| PE | 261070 | Paulista | 41.972 | 62.958 |
+| PE | 261160 | Recife | 349.920 | 524.880 |
+| PE | 261370 | São Lourenço da Mata | 13.189 | 19.784 |
+| PE | 261540 | Toritama | 1.105 | 1.658 |
+| PI | 221100 | Teresina | 131.451 | 197.177 |
+| PR | 410040 | Almirante Tamandaré | 6.207 | 9.311 |
+| PR | 410180 | Araucária | 2.623 | 3.935 |
+| PR | 410410 | Campo do Tenente | 725 | 1.088 |
+| PR | 410420 | Campo Largo | 2.816 | 4.224 |
+| PR | 410425 | Campo Magro | 556 | 834 |
+| PR | 410580 | Colombo | 4.773 | 7.160 |
+| PR | 410690 | Curitiba | 162.679 | 244.019 |
+| PR | 410830 | Foz do Iguaçu | 6.406 | 9.609 |
+| PR | 411125 | Itaperuçu | 1.593 | 2.390 |
+| PR | 411270 | Jataizinho | 429 | 644 |
+| PR | 411820 | Paranaguá | 15.014 | 22.521 |
+| PR | 411990 | Ponta Grossa | 13.117 | 19.676 |
+| PR | 412810 | Umuarama | 285 | 428 |
+| RJ | 330010 | Angra dos Reis | 60.009 | 90.014 |
+| RJ | 330020 | Araruama | 20.263 | 30.395 |
+| RJ | 330023 | Armação dos Búzios | 493 | 740 |
+| RJ | 330025 | Arraial do Cabo | 6.645 | 9.968 |
+| RJ | 330030 | Barra do Piraí | 534 | 801 |
+| RJ | 330040 | Barra Mansa | 6.182 | 9.273 |
+| RJ | 330045 | Belford Roxo | 35.480 | 53.220 |
+| RJ | 330070 | Cabo Frio | 41.914 | 62.871 |
+| RJ | 330080 | Cachoeiras de Macacu | 4.644 | 6.966 |
+| RJ | 330100 | Campos dos Goytacazes | 15.777 | 23.666 |
+| RJ | 330130 | Casimiro de Abreu | 274 | 411 |
+| RJ | 330170 | Duque de Caxias | 61.452 | 92.178 |
+| RJ | 330190 | Itaboraí | 1.204 | 1.806 |
+| RJ | 330200 | Itaguaí | 8.133 | 12.200 |
+| RJ | 330225 | Itatiaia | 5.953 | 8.930 |
+| RJ | 330227 | Japeri | 2.377 | 3.566 |
+| RJ | 330240 | Macaé | 36.233 | 54.350 |
+| RJ | 330250 | Magé | 18.555 | 27.833 |
+| RJ | 330260 | Mangaratiba | 8.756 | 13.134 |
+| RJ | 330270 | Maricá | 9.751 | 14.627 |
+| RJ | 330285 | Mesquita | 1.061 | 1.592 |
+| RJ | 330320 | Nilópolis | 3.557 | 5.336 |
+| RJ | 330330 | Niterói | 79.623 | 119.435 |
+| RJ | 330340 | Nova Friburgo | 289 | 434 |
+| RJ | 330350 | Nova Iguaçu | 9.541 | 14.312 |
+| RJ | 330360 | Paracambi | 5.561 | 8.342 |
+| RJ | 330390 | Petrópolis | 25.117 | 37.676 |
+| RJ | 330395 | Pinheiral | 305 | 458 |
+| RJ | 330400 | Piraí | 1.756 | 2.634 |
+| RJ | 330414 | Queimados | 5.428 | 8.142 |
+| RJ | 330430 | Rio Bonito | 1.249 | 1.874 |
+| RJ | 330452 | Rio das Ostras | 5.095 | 7.643 |
+| RJ | 330455 | Rio de Janeiro | 1.393.314 | 2.089.971 |
+| RJ | 330490 | São Gonçalo | 12.573 | 18.860 |
+| RJ | 330510 | São João de Meriti | 47.322 | 70.983 |
+| RJ | 330520 | São Pedro da Aldeia | 3.572 | 5.358 |
+| RJ | 330555 | Seropédica | 6.854 | 10.281 |
+| RJ | 330560 | Silva Jardim | 892 | 1.338 |
+| RJ | 330575 | Tanguá | 287 | 431 |
+| RJ | 330580 | Teresópolis | 41.809 | 62.714 |
+| RJ | 330610 | Valença | 259 | 389 |
+| RJ | 330630 | Volta Redonda | 33.651 | 50.477 |
+| RN | 240800 | Mossoró | 5.944 | 8.916 |
+| RN | 240810 | Natal | 80.774 | 121.161 |
+| RO | 110020 | Porto Velho | 47.687 | 71.531 |
+| RR | 140010 | Boa Vista | 1.157 | 1.736 |
+| RS | 430060 | Alvorada | 1.006 | 1.509 |
+| RS | 430210 | Bento Gonçalves | 7.099 | 10.649 |
+| RS | 430310 | Cachoeirinha | 251 | 377 |
+| RS | 430350 | Camaquã | 2.595 | 3.893 |
+| RS | 430460 | Canoas | 6.865 | 10.298 |
+| RS | 430510 | Caxias do Sul | 28.167 | 42.251 |
+| RS | 430605 | Cristal | 645 | 968 |
+| RS | 430676 | Eldorado do Sul | 1.651 | 2.477 |
+| RS | 430760 | Estância Velha | 275 | 413 |
+| RS | 430920 | Gravataí | 1.252 | 1.878 |
+| RS | 430930 | Guaíba | 2.880 | 4.320 |
+| RS | 431240 | Montenegro | 1.591 | 2.387 |
+| RS | 431340 | Novo Hamburgo | 22.047 | 33.071 |
+| RS | 431365 | Palmares do Sul | 209 | 314 |
+| RS | 431410 | Passo Fundo | 2.428 | 3.642 |
+| RS | 431440 | Pelotas | 3.217 | 4.826 |
+| RS | 431480 | Portão | 1.637 | 2.456 |
+| RS | 431490 | Porto Alegre | 192.843 | 289.265 |
+| RS | 431560 | Rio Grande | 4.884 | 7.326 |
+| RS | 431870 | São Leopoldo | 6.697 | 10.046 |
+| RS | 432110 | Tapes | 625 | 938 |
+| RS | 432160 | Tramandaí | 4.887 | 7.331 |
+| RS | 432300 | Viamão | 3.789 | 5.684 |
+| SC | 420200 | Balneário Camboriú | 247 | 371 |
+| SC | 420210 | Barra Velha | 561 | 842 |
+| SC | 420240 | Blumenau | 23.131 | 34.697 |
+| SC | 420280 | Braço do Norte | 964 | 1.446 |
+| SC | 420540 | Florianópolis | 17.573 | 26.360 |
+| SC | 420590 | Gaspar | 6.120 | 9.180 |
+| SC | 420820 | Itajaí | 3.021 | 4.532 |
+| SC | 420910 | Joinville | 7.198 | 10.797 |
+| SC | 420940 | Laguna | 4.601 | 6.902 |
+| SC | 421130 | Navegantes | 963 | 1.445 |
+| SC | 421190 | Palhoça | 5.141 | 7.712 |
+| SC | 421660 | São José | 1.700 | 2.550 |
+| SC | 421700 | São Ludgero | 269 | 404 |
+| SC | 421790 | Tangará | 357 | 536 |
+| SC | 421870 | Tubarão | 3.891 | 5.837 |
+| SE | 280030 | Aracaju | 61.847 | 92.771 |
+| SE | 280060 | Barra dos Coqueiros | 966 | 1.449 |
+| SE | 280480 | Nossa Senhora do Socorro | 17.535 | 26.303 |
+| SE | 280670 | São Cristóvão | 1.860 | 2.790 |
+| SP | 350410 | Atibaia | 1.241 | 1.862 |
+| SP | 350570 | Barueri | 2.573 | 3.860 |
+| SP | 350600 | Bauru | 5.240 | 7.860 |
+| SP | 350635 | Bertioga | 10.444 | 15.666 |
+| SP | 350850 | Caçapava | 932 | 1.398 |
+| SP | 350900 | Caieiras | 2.486 | 3.729 |
+| SP | 350920 | Cajamar | 2.872 | 4.308 |
+| SP | 350950 | Campinas | 148.278 | 222.417 |
+| SP | 351040 | Capivari | 2.594 | 3.891 |
+| SP | 351060 | Carapicuíba | 29.319 | 43.979 |
+| SP | 351280 | Cosmópolis | 777 | 1.166 |
+| SP | 351300 | Cotia | 1.450 | 2.175 |
+| SP | 351350 | Cubatão | 49.134 | 73.701 |
+| SP | 351380 | Diadema | 87.944 | 131.916 |
+| SP | 351500 | Embu | 34.208 | 51.312 |
+| SP | 351570 | Ferraz de Vasconcelos | 11.630 | 17.445 |
+| SP | 351630 | Francisco Morato | 8.541 | 12.812 |
+| SP | 351640 | Franco da Rocha | 9.326 | 13.989 |
+| SP | 351870 | Guarujá | 95.427 | 143.141 |
+| SP | 351880 | Guarulhos | 214.885 | 322.328 |
+| SP | 351907 | Hortolândia | 2.722 | 4.083 |
+| SP | 351950 | Ibirarema | 335 | 503 |
+| SP | 352220 | Itapecerica da Serra | 1.472 | 2.208 |
+| SP | 352250 | Itapevi | 3.173 | 4.760 |
+| SP | 352310 | Itaquaquecetuba | 27.568 | 41.352 |
+| SP | 352390 | Itu | 1.225 | 1.838 |
+| SP | 352440 | Jacareí | 10.143 | 15.215 |
+| SP | 352500 | Jandira | 2.072 | 3.108 |
+| SP | 352590 | Jundiaí | 18.547 | 27.821 |
+| SP | 352640 | Laranjal Paulista | 1.851 | 2.777 |
+| SP | 352900 | Marília | 4.016 | 6.024 |
+| SP | 352920 | Martinópolis | 244 | 366 |
+| SP | 352940 | Mauá | 84.041 | 126.062 |
+| SP | 353440 | Osasco | 80.276 | 120.414 |
+| SP | 353460 | Osvaldo Cruz | 765 | 1.148 |
+| SP | 353650 | Paulínia | 357 | 536 |
+| SP | 353870 | Piracicaba | 14.845 | 22.268 |
+| SP | 354070 | Porto Ferreira | 1.575 | 2.363 |
+| SP | 354100 | Praia Grande | 17.343 | 26.015 |
+| SP | 354130 | Presidente Epitácio | 357 | 536 |
+| SP | 354330 | Ribeirão Pires | 3.269 | 4.904 |
+| SP | 354340 | Ribeirão Preto | 14.117 | 21.176 |
+| SP | 354580 | Santa Bárbara d'Oeste | 642 | 963 |
+| SP | 354730 | Santana de Parnaíba | 4.016 | 6.024 |
+| SP | 354780 | Santo André | 85.468 | 128.202 |
+| SP | 354850 | Santos | 38.159 | 57.239 |
+| SP | 354870 | São Bernardo do Campo | 152.780 | 229.170 |
+| SP | 354990 | São José dos Campos | 7.310 | 10.965 |
+| SP | 355030 | São Paulo | 1.280.400 | 1.920.600 |
+| SP | 355100 | São Vicente | 86.684 | 130.026 |
+| SP | 355190 | Severínia | 233 | 350 |
+| SP | 355240 | Sumaré | 7.894 | 11.841 |
+| SP | 355250 | Suzano | 5.677 | 8.516 |
+| SP | 355270 | Tabatinga | 207 | 311 |
+| SP | 355280 | Taboão da Serra | 26.922 | 40.383 |
+| SP | 355340 | Tanabi | 997 | 1.496 |
+| SP | 355480 | Tremembé | 216 | 324 |
+| SP | 355650 | Várzea Paulista | 4.610 | 6.915 |
+| SP | 355700 | Votorantim | 3.077 | 4.616 |
+| SP | 355710 | Votuporanga | 161 | 242 |
+| TO | 170210 | Araguaína | 7.364 | 11.046 |
+| TOTAL | 323 MUNICÍPIOS | 11.425.644 | 17.138.466 |  |

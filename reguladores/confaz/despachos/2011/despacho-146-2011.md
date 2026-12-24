@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações –FINATEL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             MCRBIT  Consultoria em Informática Ltda-EPP       </p><p></p>               </td>    <td>     <p>             07.197.873/0001-85       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0522011, nome: Emissor de Cupom  Fiscal ECF, versão: 8.0, código MD-5: 313827262b1f93fc07a8983dfe807041       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MCRBIT Consultoria em Informática Ltda-EPP | 07.197.873/0001-85 | Laudo de Análise Funcional de PAF-ECF número INA0522011, nome: Emissor de Cupom Fiscal ECF, versão: 8.0, código MD-5: 313827262b1f93fc07a8983dfe807041 |
 
 2\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Rasini  Informática Ltda       </p><p></p>               </td>    <td>     <p>             02.536.693/0001-67       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número TEC0152011, nome: SYSFARMA, versão:  03.00.00, código MD-5: BBE0ACBB1C7B866EABCE0B2190409118       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Rasini Informática Ltda | 02.536.693/0001-67 | Laudo de Análise Funcional de PAF-ECF número TEC0152011, nome: SYSFARMA, versão: 03.00.00, código MD-5: BBE0ACBB1C7B866EABCE0B2190409118 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

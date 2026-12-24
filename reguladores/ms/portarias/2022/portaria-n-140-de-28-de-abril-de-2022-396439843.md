@@ -35,19 +35,115 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Fica incluído, na forma de organização 69 - Inibidores de interleucinas do grupo 06 - Medicamentos, subgrupo 04 - Componente Especializado da Assistência Farmacêutica, da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o medicamento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.69.004-5 RISANQUIZUMABE 75MG/0,83 ML SOLUÇÂO INJETÁVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>18 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>L40.0 - Psoríase vulgar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.1 - Psoríase pustulosa generalizada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.4 - Psoríase gutata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>L40.8 - Outras formas de psoríase</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.69.004-5 RISANQUIZUMABE 75MG/0,83 ML SOLUÇÂO INJETÁVEL |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 4 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | L40.0 - Psoríase vulgar |
+|  | L40.1 - Psoríase pustulosa generalizada |
+|  | L40.4 - Psoríase gutata |
+|  | L40.8 - Outras formas de psoríase |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 2°** Fica incluído, na forma de organização 32 - Imunossupressores seletivos do grupo 06 - Medicamentos, subgrupo 04- Componente Especializado da Assistência Farmacêutica, da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o medicamento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.32.019-1 - UPADACITINIBE 15 MG (POR COMPRIMIDO REVESTIDO DE LIBERAÇÃO PROLONGADA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>18 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>M05.0 - Síndrome de Felty</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.1 - Doença reumatóide do pulmão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.2 - Vasculite reumatóide</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.3 - Artrite reumatóide com comprometimento de outros órgãos e sistemas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.8 - Outras artrites reumatóides soro- positivas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.0 - Artrite reumatóide soro- negativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.8 - Outras artrites reumatóides especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.32.019-1 - UPADACITINIBE 15 MG (POR COMPRIMIDO REVESTIDO DE LIBERAÇÃO PROLONGADA) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 31 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | M05.0 - Síndrome de Felty |
+|  | M05.1 - Doença reumatóide do pulmão |
+|  | M05.2 - Vasculite reumatóide |
+|  | M05.3 - Artrite reumatóide com comprometimento de outros órgãos e sistemas |
+|  | M05.8 - Outras artrites reumatóides soro- positivas |
+|  | M06.0 - Artrite reumatóide soro- negativa |
+|  | M06.8 - Outras artrites reumatóides especificadas |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 3°** Fica incluído, na forma de organização 38 - Inibidores do fator de necrose tumoral alfa (TNF-a) do grupo 06- Medicamentos, subgrupo 04 - Componente Especializado da Assistência Farmacêutica, da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o medicamento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.38.011-9 - INFLIXIMABE 10 MG/ML INJETÁVEL (POR FRASCO AMPOLA COM 10 ML) (BIOSSIMILAR A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>ESTE MEDICAMENTO DEVERÁ SER INDICADO CONFORME CRITÉRIOS DEFINIDOS NO PROTOCOLO CLÍNICO E DIRETRIZES TERAPÊUTICAS VIGENTE. PODERÁ SER REGISTRADA QUANTIDADE SUPERIOR A 6 (SEIS) FRASCOS-AMPOLA NO CASO DE DOENÇA DE CROHN (CID-10: K50.0,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K50.1, K50.8), RETOCOLITE ULCERATIVA (CID-10:K51.0, K51.2, K51.3, K51.5, K51.8), ARTRITE PSORÍACA (CID-10: MO7.0, M07.2, M07.3) E ESPONDILITE ANCILOSANTE (CID-10: M45, M46.8).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>M05.0 - Síndrome de Felty</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.1 - Doença reumatóide do pulmão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.2 - Vasculite reumatóide</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.3 - Artrite reumatóide com comprometimento de outros órgãos e sistemas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.8 - Outras artrites reumatóides soro- positivas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.0 - Artrite reumatóide soro- negativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.8 - Outras artrites reumatóides especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.0 - Artrite reumatóide juvenil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.1 - Espondilite ancilosante juvenil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.2 - Artrite juvenil com início sistêmico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.3 - Poliartrite juvenil (soro- negativa)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.4 - Artrite juvenil pauciarticular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.8 - Outras artrites juvenis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.9 - Artrite juvenil não especificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K50.0 - Doença de Crohn do intestino delgado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>K50.1 - Doença de Crohn do intestino grosso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K50.8 - Outra forma de doença de Crohn</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K51.0 - Enterocolite ulcerativa (crônica)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K51.2- Proctite ulcerativa (crônica)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K51.3 - Retossigmoidite ulcerativa (crônica)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K51.5 - Proctocolite mucosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K51.8 - Outras colites ulcerativas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M07.0 - Artropatia psoriásica interfalangiana distal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M07.2 - Espondilite psoriásica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M07.0 - Outras artropatias psoriásicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M45 - Espondilite ancilosante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M46.8 - Outras espondilopatias inflamatórias especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.38.011-9 - INFLIXIMABE 10 MG/ML INJETÁVEL (POR FRASCO AMPOLA COM 10 ML) (BIOSSIMILAR A) |
+| --- | --- |
+| Origem |  |
+| Descrição | ESTE MEDICAMENTO DEVERÁ SER INDICADO CONFORME CRITÉRIOS DEFINIDOS NO PROTOCOLO CLÍNICO E DIRETRIZES TERAPÊUTICAS VIGENTE. PODERÁ SER REGISTRADA QUANTIDADE SUPERIOR A 6 (SEIS) FRASCOS-AMPOLA NO CASO DE DOENÇA DE CROHN (CID-10: K50.0, |
+|  | K50.1, K50.8), RETOCOLITE ULCERATIVA (CID-10:K51.0, K51.2, K51.3, K51.5, K51.8), ARTRITE PSORÍACA (CID-10: MO7.0, M07.2, M07.3) E ESPONDILITE ANCILOSANTE (CID-10: M45, M46.8). |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 10 |
+| Sexo | Ambos |
+| Idade Mínima | 0 meses |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | M05.0 - Síndrome de Felty |
+|  | M05.1 - Doença reumatóide do pulmão |
+|  | M05.2 - Vasculite reumatóide |
+|  | M05.3 - Artrite reumatóide com comprometimento de outros órgãos e sistemas |
+|  | M05.8 - Outras artrites reumatóides soro- positivas |
+|  | M06.0 - Artrite reumatóide soro- negativa |
+|  | M06.8 - Outras artrites reumatóides especificadas |
+|  | M08.0 - Artrite reumatóide juvenil |
+|  | M08.1 - Espondilite ancilosante juvenil |
+|  | M08.2 - Artrite juvenil com início sistêmico |
+|  | M08.3 - Poliartrite juvenil (soro- negativa) |
+|  | M08.4 - Artrite juvenil pauciarticular |
+|  | M08.8 - Outras artrites juvenis |
+|  | M08.9 - Artrite juvenil não especificada |
+|  | K50.0 - Doença de Crohn do intestino delgado |
+| CID-10 | K50.1 - Doença de Crohn do intestino grosso |
+|  | K50.8 - Outra forma de doença de Crohn |
+|  | K51.0 - Enterocolite ulcerativa (crônica) |
+|  | K51.2- Proctite ulcerativa (crônica) |
+|  | K51.3 - Retossigmoidite ulcerativa (crônica) |
+|  | K51.5 - Proctocolite mucosa |
+|  | K51.8 - Outras colites ulcerativas |
+|  | M07.0 - Artropatia psoriásica interfalangiana distal |
+|  | M07.2 - Espondilite psoriásica |
+|  | M07.0 - Outras artropatias psoriásicas |
+|  | M45 - Espondilite ancilosante |
+|  | M46.8 - Outras espondilopatias inflamatórias especificadas |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 4°** Fica alterado, na tabela de Procedimentos do SUS, o atributo referente à CID-10 de procedimento pertencente ao CEAF, conforme a seguinte especificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.79.001-5</p></td>      <td rowspan="1" colspan="1"><p>NUSINERSENA 2,4 MG/ML SOLUÇÃO INJETÁVEL (POR FRASCO AMPOLA DE 5 ML)</p></td>      <td rowspan="1" colspan="1"><p>CID-10: incluir</p><p>G12.1 - Outras atrofias musculares espinais hereditárias</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOME | ALTERAÇÃO |
+| --- | --- | --- |
+| 06.04.79.001-5 | NUSINERSENA 2,4 MG/ML SOLUÇÃO INJETÁVEL (POR FRASCO AMPOLA DE 5 ML) | CID-10: incluir<br>G12.1 - Outras atrofias musculares espinais hereditárias |
 
 **Art. 5º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde - CGSI/DRAC/SAES/MS a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, conforme as disposições desta Portaria.
 

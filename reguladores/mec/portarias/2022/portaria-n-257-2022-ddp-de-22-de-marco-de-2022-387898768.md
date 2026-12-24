@@ -27,6 +27,9 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Nara Lucia de Souza</p></td>      <td rowspan="1" colspan="1"><p>9,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Gomes Miranda Bispo</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Nara Lucia de Souza | 9,23 |
+| 2º | Lucas Gomes Miranda Bispo | 8,60 |
 
 ELIETE WARQUEN BAHIA COSTA

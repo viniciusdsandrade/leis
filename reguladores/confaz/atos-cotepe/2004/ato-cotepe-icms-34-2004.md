@@ -25,7 +25,9 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ ,
 
 “
 
-<table><tr><td>     <p>             15       </p><p></p>               </td>    <td>     <p>             Razão Social/Nome       </p><p></p>               </td>    <td>     <p>             Razão Social/Nome do estabelecimento destinatário/adquirente do    ECF       </p><p></p>               </td>    <td>     <p>             40       </p><p></p>               </td>    <td>     <p>             144       </p><p></p>               </td>    <td>     <p>             183       </p><p></p>               </td>    <td>     <p>             X       </p><p></p>               </td>   </tr><tr><td>     <p>             16       </p><p></p>               </td>    <td>     <p>             CNPJ/CPF       </p><p></p>               </td>    <td>     <p>             CNPJ do estabelecimento destinatário do ECF, se pessoa jurídica,    ou CPF do adquirente, se pessoa física       </p><p></p>               </td>    <td>     <p>             14       </p><p></p>               </td>    <td>     <p>             184       </p><p></p>               </td>    <td>     <p>             197       </p><p></p>               </td>    <td>     <p>             N       </p><p></p>               </td>   </tr></table>
+| 15 | Razão Social/Nome | Razão Social/Nome do estabelecimento destinatário/adquirente do ECF | 40 | 144 | 183 | X |
+| --- | --- | --- | --- | --- | --- | --- |
+| 16 | CNPJ/CPF | CNPJ do estabelecimento destinatário do ECF, se pessoa jurídica, ou CPF do adquirente, se pessoa física | 14 | 184 | 197 | N |
 
 “
 
@@ -33,7 +35,13 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ ,
 
 “7.4. REGISTRO TIPO F9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tr><td>     <p>             Nº       </p><p></p>               </td>    <td>     <p>             Denominação do campo       </p><p></p>               </td>    <td>     <p>             Conteúdo       </p><p></p>               </td>    <td>     <p>             Tamanho       </p><p></p>               </td>    <td colspan="2">     <p>             Posição       </p><p></p>               </td>    <td>     <p>             Formato       </p><p></p>               </td>   </tr><tr><td>     <p>             01       </p><p></p>               </td>    <td>     <p>             Tipo       </p><p></p>               </td>    <td>     <p>             “F9”       </p><p></p>               </td>    <td>     <p>             02       </p><p></p>               </td>    <td>     <p>             01       </p><p></p>               </td>    <td>     <p>             02       </p><p></p>               </td>    <td>     <p>             N       </p><p></p>               </td>   </tr><tr><td>     <p>             02       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             CNPJ da empresa    informante       </p><p></p>               </td>    <td>     <p>             14       </p><p></p>               </td>    <td>     <p>             03       </p><p></p>               </td>    <td>     <p>             16       </p><p></p>               </td>    <td>     <p>             N       </p><p></p>               </td>   </tr><tr><td>     <p>             03       </p><p></p>               </td>    <td>     <p>             Indicador de    movimento       </p><p></p>               </td>    <td>     <p>             “SIM” quando houver    movimento ou “NÃO” quando não houver movimento       </p><p></p>               </td>    <td>     <p>             03       </p><p></p>               </td>    <td>     <p>             17       </p><p></p>               </td>    <td>     <p>             19       </p><p></p>               </td>    <td>     <p>             X       </p><p></p>               </td>   </tr><tr><td>     <p>             04       </p><p></p>               </td>    <td>     <p>             Total de registros    tipo F2       </p><p></p>               </td>    <td>     <p>             Quantidade de    registros tipo F2 informados no arquivo       </p><p></p>               </td>    <td>     <p>             06       </p><p></p>               </td>    <td>     <p>             20       </p><p></p>               </td>    <td>     <p>             25       </p><p></p>               </td>    <td>     <p>             N       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“F9”</td><td>02</td><td>01</td><td>02</td><td>N</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa informante</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Indicador de movimento</td><td>“SIM” quando houver movimento ou “NÃO” quando não houver movimento</td><td>03</td><td>17</td><td>19</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo F2</td><td>Quantidade de registros tipo F2 informados no arquivo</td><td>06</td><td>20</td><td>25</td><td>N</td></tr>
+</table>
 
 7.4.1 – OBSERVAÇÕES:
 

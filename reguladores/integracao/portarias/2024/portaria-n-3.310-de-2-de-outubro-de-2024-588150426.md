@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>São Mateus</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>16.632</p></td>      <td rowspan="1" colspan="1"><p>17/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037729/2024-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Alto Caparaó</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>1.080</p></td>      <td rowspan="1" colspan="1"><p>05/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037749/2024-35</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| ES | São Mateus | Estiagem - 1.4.1.1.0 | 16.632 | 17/09/2024 | 59051.037729/2024-64 |
+| MG | Alto Caparaó | Estiagem - 1.4.1.1.0 | 1.080 | 05/09/2024 | 59051.037749/2024-35 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

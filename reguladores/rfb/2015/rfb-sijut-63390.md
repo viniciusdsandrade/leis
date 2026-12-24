@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63390/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63390/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63390"
-sha256_texto: "3be3253860fad63b3d86b6cece33e9d51df8712896d9cc842f73fec2f9638dd6"
+sha256_texto: "f6e3c9f82689e5a23ef6ad38eadfa60d129d04e732af01d68ec2762c3327598a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 2, de 20 de abril de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1º** Cancelar no Registro de Ajudante de Despachantes Aduaneiros, A PEDIDO, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7A/02.322</p>  		</td>  		<td>  			<p>ALTAIR  			DA SILVA TARDYM</p>  		</td>  		<td>  			<p>045.630.527-01</p>  		</td>  		<td>  			<p>10120.001771/0415-40</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/02.322 | ALTAIR DA SILVA TARDYM | 045.630.527-01 | 10120.001771/0415-40 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

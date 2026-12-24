@@ -25,7 +25,11 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/PA - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.299.067,47</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.299,067,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>76.988,65</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>76.988,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.376.056,12</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.376.056,12</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$1,00 | DESPESAS | R$1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 1.299.067,47 | Despesa Corrente | 1.299,067,47 |
+| Receita de Capital | 76.988,65 | Despesa de Capital | 76.988,65 |
+| Total | 1.376.056,12 | Total | 1.376.056,12 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, contados seus efeitos a partir da Deliberação Plenária Ordinária DPOBR n° 0104-06/2020, de 24 de setembro de 2020.
 

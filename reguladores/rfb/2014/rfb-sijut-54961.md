@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54961/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54961/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54961"
-sha256_texto: "96ed90460e225c362da7b993d4887410124ba57f69f8faeef808a5ade4082d82"
+sha256_texto: "913f2e8088dd75df30ec7ca52b59bf8a9de765466a6d72933dece3ee34254fd7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 34, de 10 de julho de 2014
@@ -25,7 +25,19 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>Nome  				empresarial</p>  			</td>  			<td>  				<p>COMPANHIA  				ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA  				ELÉTRICA – CEEE-GT</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>92.715.812/0001-31</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Número  				da Matrícula CEI    				</p>  			</td>  			<td>  				<p>51.224.46625/75</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td rowspan="5">  				<p>Nome  				do projeto   				</p>  			</td>  			<td>  				<p>Reforços  				em Instalações de Transmissão de Energia  				Elétrica, relativo à Subestação  				Pelotas 3, compreendendo:</p>  				<p>I  				– complementação do Módulo de  				Infraestrutura Geral da subestação Pelotas 3 com um  				Módulo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>de  				Infraestrutura em 138 kV, Arranjo Barra Principal e  				Transferência, e Três Módulos de  				Infraestrutura de Manobra em 13,8 kV, Arranjo Barra Principal e  				Transferência;</p>  				<p>II  				– instalação do Segundo Transformador</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Trifásico  				138/13,8 kV, de 25MVA;</p>  				<p>III  				– instalação de um Módulo de Conexão  				de Transformador em 138 kV, Arranjo Barra Principal e  				Transferência;</p>  				<p>IV  				– instalação de um Módulo de Conexão  				de</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Transformador  				em 13,8 kV, Arranjo Barra Principal e Transferência;</p>  				<p>V  				– instalação de um Módulo de  				Interligação de Barras em 13,8 kV, Arranjo Barra  				Principal e Transferência;</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VI  				– instalação de Disjuntor de interligação  				de Semibarras 13,8kV; e</p>  				<p>VII  				– realocação de um Módulo de Entrada  				de Linha em 13,8 kV, Arranjo Barra Principal e Transferência.</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Número  				da portaria de aprovação do projeto   				</p>  			</td>  			<td>  				<p>Portaria  				do Ministério das Minas e Energia nº 76, de 27 de  				fevereiro de 2014.</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido   				</p>  			</td>  			<td>  				<p>Energia</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Prazo  				estimado para execução do projeto</p>  			</td>  			<td>  				<p>12/08/2013  				A 12/08/2015</p>  			</td>  		</tr>  	</tbody>  </table>
+<table>
+<tr><td>Nome empresarial</td><td>COMPANHIA ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA ELÉTRICA – CEEE-GT</td></tr>
+<tr><td>CNPJ</td><td>92.715.812/0001-31</td></tr>
+<tr><td>Número da Matrícula CEI</td><td>51.224.46625/75</td></tr>
+<tr><td rowspan="5">Nome do projeto</td><td>Reforços em Instalações de Transmissão de Energia Elétrica, relativo à Subestação Pelotas 3, compreendendo:<br>I – complementação do Módulo de Infraestrutura Geral da subestação Pelotas 3 com um Módulo</td></tr>
+<tr><td>de Infraestrutura em 138 kV, Arranjo Barra Principal e Transferência, e Três Módulos de Infraestrutura de Manobra em 13,8 kV, Arranjo Barra Principal e Transferência;<br>II – instalação do Segundo Transformador</td></tr>
+<tr><td>Trifásico 138/13,8 kV, de 25MVA;<br>III – instalação de um Módulo de Conexão de Transformador em 138 kV, Arranjo Barra Principal e Transferência;<br>IV – instalação de um Módulo de Conexão de</td></tr>
+<tr><td>Transformador em 13,8 kV, Arranjo Barra Principal e Transferência;<br>V – instalação de um Módulo de Interligação de Barras em 13,8 kV, Arranjo Barra Principal e Transferência;</td></tr>
+<tr><td>VI – instalação de Disjuntor de interligação de Semibarras 13,8kV; e<br>VII – realocação de um Módulo de Entrada de Linha em 13,8 kV, Arranjo Barra Principal e Transferência.</td></tr>
+<tr><td>Número da portaria de aprovação do projeto</td><td>Portaria do Ministério das Minas e Energia nº 76, de 27 de fevereiro de 2014.</td></tr>
+<tr><td>Setor de infraestrutura favorecido</td><td>Energia</td></tr>
+<tr><td>Prazo estimado para execução do projeto</td><td>12/08/2013 A 12/08/2015</td></tr>
+</table>
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

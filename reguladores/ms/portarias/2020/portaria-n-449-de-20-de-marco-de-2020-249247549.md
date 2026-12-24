@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>CENTRO MATERNO INFANTIL JUVENTINA PAULA DE JESUS</p></td><td><p>2191164</p></td><td><p>MUNICIPAL</p></td><td><p>UTI PEDIÁTRICO TIPO II</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>7</p></td><td><p>R$ 861.096,32</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS QUALIFICADOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 311860 | CONTAGEM | CENTRO MATERNO INFANTIL JUVENTINA PAULA DE JESUS | 2191164 | MUNICIPAL | UTI PEDIÁTRICO TIPO II | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 7 | R$ 861.096,32 |

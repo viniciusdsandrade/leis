@@ -33,7 +33,11 @@ Considerando a documentação apresentada pelo Estado da Bahia na Proposta SAIPS
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva - UTI Adulto Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>SALVADOR</p></td><td><p>HOSPITAL GERAL ERNESTO SIMOES FILHO</p></td><td><p>0004073</p></td><td><p>ESTADUAL</p></td><td><p>68854</p></td><td><p>UTI ADULTO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>-</p></td><td><p>5</p></td><td><p>28</p></td><td><p>698.931,20</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>82.18 - REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>4</p></td><td></td><td><p>1.051.200,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9</p></td><td></td><td><p>1.750.131,20</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 290000 | SALVADOR | HOSPITAL GERAL ERNESTO SIMOES FILHO | 0004073 | ESTADUAL | 68854 | UTI ADULTO II | 26.01 - UTI II ADULTO | - | 5 | 28 | 698.931,20 |
+|  |  |  |  |  |  |  |  | 26.01 - UTI II ADULTO | 82.18 - REDE DE URGÊNCIA E EMERGÊNCIA | 4 |  | 1.051.200,00 |
+| TOTAL | 9 |  | 1.750.131,20 |  |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, ter suspensos os efeitos de sua habilitação.
 

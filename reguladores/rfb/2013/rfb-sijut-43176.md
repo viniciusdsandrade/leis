@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43176"
-sha256_texto: "9e549853ba0bc7bccd34c3ef58d0902e98885d2a920466030009a72ef202e49b"
+sha256_texto: "a37ae0d42ca37f3ae6058f888f007c4a0cbb01f5679ce239cf1b7cd6d32932ec"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 6, de 19 de junho de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluír no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nº DO PROCESSO</p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11042.720598/2013-20</p>    </td>    <td>    <p>ROOGER GUIMARÃES ORESTES</p>    </td>    <td>    <p>027.721.000-30</p>    </td>   </tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720598/2013-20 | ROOGER GUIMARÃES ORESTES | 027.721.000-30 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

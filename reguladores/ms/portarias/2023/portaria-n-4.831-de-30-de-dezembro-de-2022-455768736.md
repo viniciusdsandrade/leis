@@ -55,4 +55,7 @@ MARCELO ANTONIO CARTAXO QUEIROGA LOPES
 
 Entes habilitados a receberem recursos federais destinados à execução de obras Fundo a Fundo de Construção.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>TANGARA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE - FMS</p></td>      <td rowspan="1" colspan="1"><p>10639346000122001</p></td>      <td rowspan="1" colspan="1"><p>1.063.000,00</p></td>      <td rowspan="1" colspan="1"><p>0000</p></td>      <td rowspan="1" colspan="1"><p>10301501985810001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>1.063.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | TANGARA | FUNDO MUNICIPAL DE SAUDE - FMS | 10639346000122001 | 1.063.000,00 | 0000 | 10301501985810001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 1.063.000,00 |  |  |

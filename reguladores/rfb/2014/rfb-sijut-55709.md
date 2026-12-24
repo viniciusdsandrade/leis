@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55709/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55709/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55709"
-sha256_texto: "d2f8679252e17fba8f6f8855f63835e4dea6698c17ec55d69e7b4a5012b77de4"
+sha256_texto: "14ea95848eb933ffe56a36222e1825879833fd0d5b5c7179d0ceba1888f5e9c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 146, de 29 de agosto de 2014
@@ -25,7 +25,21 @@ O Inspetor - Chefe da Receita Federal do Brasil no Estado do Rio de Janeiro, no 
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>ALCILÉIA PEREIRA PAIVA</p>    </td>    <td>    <p>121.684.117-94</p>    </td>    <td>    <p>10074.721085/2014-67</p>    </td>   </tr>   <tr>    <td>    <p>CAROLINA PESSOA DE FARIAS</p>    </td>    <td>    <p>077.942.107-80</p>    </td>    <td>    <p>10074.721587/2014-98</p>    </td>   </tr>   <tr>    <td>    <p>CLENILDA LOURENÇO DELTZ MACHADO</p>    </td>    <td>    <p>939.864.407-04</p>    </td>    <td>    <p>10074.721465/2014-00</p>    </td>   </tr>   <tr>    <td>    <p>DIOGO JOSÉ DO NASCIMENTO</p>    </td>    <td>    <p>123.044.727-02</p>    </td>    <td>    <p>10074.721538/2014-55</p>    </td>   </tr>   <tr>    <td>    <p>EMILY REBELLO RUBENS</p>    </td>    <td>    <p>104.351.037-09</p>    </td>    <td>    <p>10074.721362/2014-31</p>    </td>   </tr>   <tr>    <td>    <p>FERNANDA MEDEIROS DOS SANTOS</p>    </td>    <td>    <p>136.289.457-55</p>    </td>    <td>    <p>10074.721548/2014-91</p>    </td>   </tr>   <tr>    <td>    <p>JORGE LUIZ CAVALCANTI DOS SANTOS DE SOUZA</p>    </td>    <td>    <p>109.894.167-55</p>    </td>    <td>    <p>10074.721421/2014-71</p>    </td>   </tr>   <tr>    <td>    <p>LÉO MATHEUS SAID BACELAR</p>    </td>    <td>    <p>134.081.877-97</p>    </td>    <td>    <p>10074.721406/2014-23</p>    </td>   </tr>   <tr>    <td>    <p>NATHALIA TAVARES DUARTE</p>    </td>    <td>    <p>110.428.627-02</p>    </td>    <td>    <p>10074.721265/2014-49</p>    </td>   </tr>   <tr>    <td>    <p>NANTION SUN</p>    </td>    <td>    <p>777.020.857-20</p>    </td>    <td>    <p>10074.721080/2014-34</p>    </td>   </tr>   <tr>    <td>    <p>PRISCILA CRISTINA PEIXOTO DE CASTRO VASCONCELOS E    LOPES LAMEGO</p>    </td>    <td>    <p>059.543.137-25</p>    </td>    <td>    <p>10074.721380/2014-13</p>    </td>   </tr>   <tr>    <td>    <p>RAQUEL GUIMARÃES DOS SANTOS</p>    </td>    <td>    <p>099.632.297-35</p>    </td>    <td>    <p>10074.721279/2014-62</p>    </td>   </tr>   <tr>    <td>    <p>VILSON ADRIANO FERREIRA DOS SANTOS</p>    </td>    <td>    <p>028.708.727-12</p>    </td>    <td>    <p>10074.721228/2014-31</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ALCILÉIA PEREIRA PAIVA | 121.684.117-94 | 10074.721085/2014-67 |
+| CAROLINA PESSOA DE FARIAS | 077.942.107-80 | 10074.721587/2014-98 |
+| CLENILDA LOURENÇO DELTZ MACHADO | 939.864.407-04 | 10074.721465/2014-00 |
+| DIOGO JOSÉ DO NASCIMENTO | 123.044.727-02 | 10074.721538/2014-55 |
+| EMILY REBELLO RUBENS | 104.351.037-09 | 10074.721362/2014-31 |
+| FERNANDA MEDEIROS DOS SANTOS | 136.289.457-55 | 10074.721548/2014-91 |
+| JORGE LUIZ CAVALCANTI DOS SANTOS DE SOUZA | 109.894.167-55 | 10074.721421/2014-71 |
+| LÉO MATHEUS SAID BACELAR | 134.081.877-97 | 10074.721406/2014-23 |
+| NATHALIA TAVARES DUARTE | 110.428.627-02 | 10074.721265/2014-49 |
+| NANTION SUN | 777.020.857-20 | 10074.721080/2014-34 |
+| PRISCILA CRISTINA PEIXOTO DE CASTRO VASCONCELOS E LOPES LAMEGO | 059.543.137-25 | 10074.721380/2014-13 |
+| RAQUEL GUIMARÃES DOS SANTOS | 099.632.297-35 | 10074.721279/2014-62 |
+| VILSON ADRIANO FERREIRA DOS SANTOS | 028.708.727-12 | 10074.721228/2014-31 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

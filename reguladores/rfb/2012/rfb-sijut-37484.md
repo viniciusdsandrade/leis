@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/37484/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/37484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "37484"
-sha256_texto: "b1c99ab8ae9804d24ef44ba333bebe79bb84bd550f5a674d32bb7e122993c1ed"
+sha256_texto: "1945aab925cbda9edb1ff21fdcd6b0c69a54ac58297439bf078e3921a9762810"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 3, de 2 de março de 2012
@@ -37,10 +37,25 @@ CARLOS ALBERTO FREITAS BARRETO
 
 NCM DESCRIÇÃO 4805.40.10 De peso superior a 15 g/m2 mas inferior ou igual a 25 g/m2, com um conteúdo de fibras sintéticas termossoldáveis igual ou superior a 20 % mas inferior ou igual a 30 %, em peso, do conteúdo total de fibras 4823.20.10 De peso superior a 15 g/m2 mas inferior ou igual a 25 g/m2, com um conteúdo de fibras sintéticas termossoldáveis igual ou superior a 20 % mas inferior ou igual a 30 %, em peso, do conteúdo total de fibras 5601.2 - Pastas (ouates) de matérias têxteis e artigos destas pastas (ouates): 8708.30.1 Guarnições de freios montadas
 
-<table>   <tr>    <td>    <p>NCM </p>    </td>    <td>    <p>DESCRIÇÃO </p>    </td>   </tr>   <tr>    <td>    <p>4805.40.10 </p>    </td>    <td>    <p>De peso superior a 15 g/m2 mas    inferior ou igual a 25 g/m2, com um conteúdo de fibras sintéticas    termossoldáveis igual ou superior a 20 % mas inferior ou igual a 30 %, em    peso, do conteúdo total de fibras</p>    </td>   </tr>   <tr>    <td>    <p>4823.20.10 </p>    </td>    <td>    <p>De peso superior a 15 g/m2 mas    inferior ou igual a 25 g/m2, com um conteúdo de fibras sintéticas    termossoldáveis igual ou superior a 20 % mas inferior ou igual a 30 %, em    peso, do conteúdo total de fibras</p>    </td>   </tr>   <tr>    <td>    <p>5601.2 </p>    </td>    <td>    <p>- Pastas (ouates) de matérias    têxteis e artigos destas pastas (ouates): </p>    </td>   </tr>   <tr>    <td>    <p>8708.30.1 </p>    </td>    <td>    <p>Guarnições de freios montadas </p>    </td>   </tr>  </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 4805.40.10 | De peso superior a 15 g/m2 mas inferior ou igual a 25 g/m2, com um conteúdo de fibras sintéticas termossoldáveis igual ou superior a 20 % mas inferior ou igual a 30 %, em peso, do conteúdo total de fibras |
+| 4823.20.10 | De peso superior a 15 g/m2 mas inferior ou igual a 25 g/m2, com um conteúdo de fibras sintéticas termossoldáveis igual ou superior a 20 % mas inferior ou igual a 30 %, em peso, do conteúdo total de fibras |
+| 5601.2 | - Pastas (ouates) de matérias têxteis e artigos destas pastas (ouates): |
+| 8708.30.1 | Guarnições de freios montadas |
 
 ## ANEXO II
 
 NCM DESCRIÇÃO ALÍQUOTA (%) 2008.70.20 Polpa com valor Brix igual ou superior a 20 0 2009.89 -- Outros 2009.89.10 Suco (sumo) de pêssego, com valor Brix igual ou superior a 60 0 2009.89.90 Outros 0 2924.29.47 Ácido ioxitalâmico 0 2924.29.64 Iobitridol 0 8548.90 - Outras 8548.90.10 Termopares dos tipos utilizados em dispositivos termoelétricos de segurança de aparelhos alimentados a gás 10 8548.90.90 Outras 10
 
-<table>   <tr>    <td>    <p>NCM </p>    </td>    <td>    <p>DESCRIÇÃO </p>    </td>    <td>    <p>ALÍQUOTA (%) </p>    </td>   </tr>   <tr>    <td>    <p>2008.70.20 </p>    </td>    <td>    <p>Polpa com valor Brix igual ou superior a 20 </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>2009.89 </p>    </td>    <td>    <p>-- Outros </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>2009.89.10 </p>    </td>    <td>    <p>Suco (sumo) de pêssego, com valor Brix igual ou superior a    60 </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>2009.89.90 </p>    </td>    <td>    <p>Outros </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>2924.29.47 </p>    </td>    <td>    <p>Ácido ioxitalâmico </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>2924.29.64 </p>    </td>    <td>    <p>Iobitridol </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>8548.90 </p>    </td>    <td>    <p>- Outras </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>8548.90.10 </p>    </td>    <td>    <p>Termopares dos tipos utilizados em dispositivos    termoelétricos de segurança de aparelhos alimentados a gás </p>    </td>    <td>    <p>10 </p>    </td>   </tr>   <tr>    <td>    <p>8548.90.90 </p>    </td>    <td>    <p>Outras </p>    </td>    <td>    <p>10 </p>    </td>   </tr>  </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 2008.70.20 | Polpa com valor Brix igual ou superior a 20 | 0 |
+| 2009.89 | -- Outros |  |
+| 2009.89.10 | Suco (sumo) de pêssego, com valor Brix igual ou superior a 60 | 0 |
+| 2009.89.90 | Outros | 0 |
+| 2924.29.47 | Ácido ioxitalâmico | 0 |
+| 2924.29.64 | Iobitridol | 0 |
+| 8548.90 | - Outras |  |
+| 8548.90.10 | Termopares dos tipos utilizados em dispositivos termoelétricos de segurança de aparelhos alimentados a gás | 10 |
+| 8548.90.90 | Outras | 10 |

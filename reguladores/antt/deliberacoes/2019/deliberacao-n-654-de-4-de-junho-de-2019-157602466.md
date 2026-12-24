@@ -31,4 +31,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAR</p></td><td><p>CNPJ</p></td></tr><tr><td><p>JAMJOY VIAÇÃO LTDA.</p></td><td><p>153</p></td><td><p>02.190.197/0001-02</p></td></tr><tr><td><p>VIAÇÃO NORDESTE LTDA.</p></td><td><p>152</p></td><td><p>08.324.808/0001-36</p></td></tr></table>
+| Razão Social | TAR | CNPJ |
+| --- | --- | --- |
+| JAMJOY VIAÇÃO LTDA. | 153 | 02.190.197/0001-02 |
+| VIAÇÃO NORDESTE LTDA. | 152 | 08.324.808/0001-36 |

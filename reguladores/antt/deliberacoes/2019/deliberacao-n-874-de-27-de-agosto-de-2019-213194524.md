@@ -31,4 +31,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>PARATINS TRANSPORTE E TURISMO LTDA</p></td><td><p>05.571.433/0001-10</p></td><td><p>147</p></td><td><p>50500.367878/2019-88</p></td></tr><tr><td><p>TPC TRANSPORTES E TURISMO LTDA. - EPP</p></td><td><p>01.718.370/0001-21</p></td><td><p>149</p></td><td><p>50500.367877/2019-33</p></td></tr><tr><td><p>VIAÇÃO CAIÇARA LTDA. - EM RECUPERAÇÃO JUDICIAL</p></td><td><p>11.047.649/0001-84</p></td><td><p>32</p></td><td><p>50500.367876/2019-99</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| PARATINS TRANSPORTE E TURISMO LTDA | 05.571.433/0001-10 | 147 | 50500.367878/2019-88 |
+| TPC TRANSPORTES E TURISMO LTDA. - EPP | 01.718.370/0001-21 | 149 | 50500.367877/2019-33 |
+| VIAÇÃO CAIÇARA LTDA. - EM RECUPERAÇÃO JUDICIAL | 11.047.649/0001-84 | 32 | 50500.367876/2019-99 |

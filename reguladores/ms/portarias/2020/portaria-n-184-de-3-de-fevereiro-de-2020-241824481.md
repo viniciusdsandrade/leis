@@ -37,13 +37,19 @@ Considerando a documentação apresentada pelo Município de Curitiba/PR e a cor
 
 **Art. 1º** Fica desabilitado o Centro de Atenção Psicossocial - CAPS II e CAPS AD, conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0016365</p></td><td><p>MUNICIPAL</p></td><td><p>CAPS II</p></td><td><p>06.17 - CAPS II</p></td><td><p>-</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0016365</p></td><td><p>MUNICIPAL</p></td><td><p>CAPS AD</p></td><td><p>06.19 - CAPS ALCOOL E DROGAS</p></td><td><p>R$ 477.360,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 477.360,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | CURITIBA | 0016365 | MUNICIPAL | CAPS II | 06.17 - CAPS II | - |
+| PR | 410690 | CURITIBA | 0016365 | MUNICIPAL | CAPS AD | 06.19 - CAPS ALCOOL E DROGAS | R$ 477.360,00 |
+| TOTAL | R$ 477.360,00 |  |  |  |  |  |  |
 
 **Parágrafo único.** A desabilitação do CAPS II, constante no caput desse artigo, não acarretará dedução recursos pela inexistência de Portaria que incorpore recurso de incentivo de custeio ao Teto MAC do Município de Curitiba/PR.
 
 **Art. 2º** Fica habilitado o Centro de Atenção Psicossocial (CAPS) para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR A SER INCORPORADO (R$ ANO)</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>9695915</p></td><td><p>MUNICIPAL</p></td><td><p>CAPS AD</p></td><td><p>06.19 - CAPS ALCOOL E DROGAS</p></td><td><p>R$ 477.360,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR A SER INCORPORADO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | CURITIBA | 9695915 | MUNICIPAL | CAPS AD | 06.19 - CAPS ALCOOL E DROGAS | R$ 477.360,00 |
 
 **Parágrafo único.** O recurso referente à habilitação do CAPS AD (CNES 9695915) será remanejado do CAPS AD (CNES 0016365), incorporado ao Teto de Média e Alta Complexidade do Município de Curitiba/PR, portanto não acarretará impacto financeiro ao Ministério da Saúde.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73701/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73701/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73701"
-sha256_texto: "a7123b22c9274c8b12e16857c28fe022751d360655acef0dc75c29898dedd00e"
+sha256_texto: "b34ff9e71bae5853602e55a5d968565707e86bb4045125bbaee01e10ffbd1b43"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 18, de 28 de abril de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Autorizar a inclusão no Registro de Ajudantes de Despachante Aduan
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LARISSA  			SCHOLL SCHAEFER</p>  		</td>  		<td>  			<p>065.504.069-27</p>  		</td>  		<td>  			<p>13982.720261/2016-51</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LARISSA SCHOLL SCHAEFER | 065.504.069-27 | 13982.720261/2016-51 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro retro mencionada também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior CADADUANA, para fins da sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o art. 9º, § 1º da IN RFB 1.273, de 6 de junho de 2012.
 

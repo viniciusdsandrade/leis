@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>RJ</p> </td> <td> <p>09.309.027/0001-35</p> </td> <td> <p>78.520.892</p> </td> <td> <p>PERENCO PETRÓLEO E GÁS DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>35</td><td>RJ</td><td>09.309.027/0001-35</td><td>78.520.892</td><td>PERENCO PETRÓLEO E GÁS DO BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

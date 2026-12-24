@@ -35,7 +35,19 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 RS 04</p></td></tr><tr><td><p>II - membro: Helio Garbin, oftalmologista, CRM 6857;</p><p>III - membro: Paulo Caldas Silber, oftalmologista, CRM 22273;</p><p>IV - membro: Alexandre D Cortes Higuchi, oftalmologista,</p></td></tr><tr><td><p>CRM 28394;</p><p>V - membro: Paulo Estacia, oftalmologista, CRM 14337;</p><p>VI - membro: Caroline Moreira, oftalmologista, CRM 31993.</p></td></tr></table>
+I - Nº do SNT 1 11 02 RS 04
+
+II - membro: Helio Garbin, oftalmologista, CRM 6857;
+
+III - membro: Paulo Caldas Silber, oftalmologista, CRM 22273;
+
+IV - membro: Alexandre D Cortes Higuchi, oftalmologista,
+
+CRM 28394;
+
+V - membro: Paulo Estacia, oftalmologista, CRM 14337;
+
+VI - membro: Caroline Moreira, oftalmologista, CRM 31993.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

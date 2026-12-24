@@ -51,4 +51,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>230420</p></td><td><p>CE</p></td><td><p>CRATO</p></td><td><p>HOSPITAL E MATERNIDADE SÃO FRANCISCO DE ASSIS</p></td><td><p>2415488</p></td><td><p>MUNICIPAL</p></td><td><p>99814</p></td><td><p>ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p></p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>4</p></td><td><p>4</p></td><td><p>492.055,04</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.889.917,44</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 230420 | CE | CRATO | HOSPITAL E MATERNIDADE SÃO FRANCISCO DE ASSIS | 2415488 | MUNICIPAL | 99814 | ADULTO TIPO II | 26.01 - UTI II ADULTO |  | 10 | 10 | 1.397.862,40 |
+|  |  |  |  |  |  |  |  |  | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 4 | 4 | 492.055,04 |
+| TOTAL | 1.889.917,44 |  |  |  |  |  |  |  |  |  |  |  |

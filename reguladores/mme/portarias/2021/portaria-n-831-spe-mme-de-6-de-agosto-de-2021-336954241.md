@@ -35,4 +35,10 @@ PAULO CÉSAR MAGALHÃES DOMINGUES
 
 GARANTIA FÍSICA DE ENERGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Potência Total (MW)</p></td>      <td rowspan="1" colspan="1"><p>Garantia Física de Energia</p><p>(MW médio)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.PB.032843-0.01</p></td>      <td rowspan="1" colspan="1"><p>Coremas IV</p></td>      <td rowspan="1" colspan="1"><p>27,00</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.PB.032888-0.01</p></td>      <td rowspan="1" colspan="1"><p>Coremas V</p></td>      <td rowspan="1" colspan="1"><p>27,00</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.PB.032865-0.01</p></td>      <td rowspan="1" colspan="1"><p>Coremas VI</p></td>      <td rowspan="1" colspan="1"><p>27,00</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.PB.032882-0.01</p></td>      <td rowspan="1" colspan="1"><p>Coremas VII</p></td>      <td rowspan="1" colspan="1"><p>27,00</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.PB.037916-6.01</p></td>      <td rowspan="1" colspan="1"><p>Coremas VIII</p></td>      <td rowspan="1" colspan="1"><p>27,00</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>     </tr>    </tbody>   </table>
+| Código Único de Empreendimentos de Geração (CEG) - ANEEL | Empreendimento | Potência Total (MW) | Garantia Física de Energia<br>(MW médio) |
+| --- | --- | --- | --- |
+| UFV.RS.PB.032843-0.01 | Coremas IV | 27,00 | 8,2 |
+| UFV.RS.PB.032888-0.01 | Coremas V | 27,00 | 8,2 |
+| UFV.RS.PB.032865-0.01 | Coremas VI | 27,00 | 8,2 |
+| UFV.RS.PB.032882-0.01 | Coremas VII | 27,00 | 8,2 |
+| UFV.RS.PB.037916-6.01 | Coremas VIII | 27,00 | 8,2 |

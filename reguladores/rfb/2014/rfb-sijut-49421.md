@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49421/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49421/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49421"
-sha256_texto: "a4bbbddd390be7c826c5854f7aec1deaf9167a610352f65ed153f9f913da6be6"
+sha256_texto: "2c7b6e0b0c9f4afd3911ba8731755300fd8e106cc78161b4481584c17897cdd4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 17, de 22 de janeiro de 2014
@@ -25,6 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da atribuiç�
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO    FORBECK SICURO</p>    </td>    <td>    <p>390.325.008-21</p>    </td>    <td>    <p>11089.720062/2013-58</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO    FORBECK GONÇALVES SICURO</p>    </td>    <td>    <p>412.449.488-29</p>    </td>    <td>    <p>11089.720062/2013-58</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO    FORBECK SICURO</p>    </td>    <td>    <p>086.071.229-08</p>    </td>    <td>    <p>11089.720062/2013-58</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO    FORBECK SICURO</p>    </td>    <td>    <p>095.227.129-06</p>    </td>    <td>    <p>11089.720062/2013-58</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO    BASSO SICURO</p>    </td>    <td>    <p>052.714.911-02</p>    </td>    <td>    <p>11089.720062/2013-58</p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CARMO    RODRIGUES TRINDADE</p>    </td>    <td>    <p>199.026.088-84</p>    </td>    <td>    <p>11080.001368/2002-39</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| RODRIGO FORBECK SICURO | 390.325.008-21 | 11089.720062/2013-58 |
+| RODRIGO FORBECK GONÇALVES SICURO | 412.449.488-29 | 11089.720062/2013-58 |
+| RODRIGO FORBECK SICURO | 086.071.229-08 | 11089.720062/2013-58 |
+| RODRIGO FORBECK SICURO | 095.227.129-06 | 11089.720062/2013-58 |
+| RODRIGO BASSO SICURO | 052.714.911-02 | 11089.720062/2013-58 |
+| LUIZ CARMO RODRIGUES TRINDADE | 199.026.088-84 | 11080.001368/2002-39 |
 
 ARTHUR CEZAR ROCHA CAZELLA

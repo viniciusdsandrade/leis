@@ -21,7 +21,21 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Japurá</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>035</p></td><td><p>31/05/2019</p></td><td><p>59051.007240/2019-09</p></td></tr><tr><td><p>BA</p></td><td><p>Cotegipe</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>27</p></td><td><p>29/05/2019</p></td><td><p>59051.007206/2019-26</p></td></tr><tr><td><p>BA</p></td><td><p>Mansidão</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>010</p></td><td><p>20/06/2019</p></td><td><p>59051.007199/2019-62</p></td></tr><tr><td><p>CE</p></td><td><p>Tauá</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>0725002</p></td><td><p>25/07/2019</p></td><td><p>59051.007235/2019-98</p></td></tr><tr><td><p>MA</p></td><td><p>Pinheiro</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>16</p></td><td><p>05/04/2019</p></td><td><p>59051.006741/2019-60</p></td></tr><tr><td><p>PE</p></td><td><p>Abreu e Lima</p></td><td><p>Deslizamentos - 1.1.3.2.1</p></td><td><p>062</p></td><td><p>24/07/2019</p></td><td><p>59051.007243/2019-34</p></td></tr><tr><td><p>PE</p></td><td><p>Olinda</p></td><td><p>Deslizamentos - 1.1.3.2.1</p></td><td><p>124</p></td><td><p>24/07/2019</p></td><td><p>59051.007233/2019-07</p></td></tr><tr><td><p>SC</p></td><td><p>Imaruí</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>038</p></td><td><p>24/05/2019</p></td><td><p>59051.007208/2019-15</p></td></tr><tr><td><p>SC</p></td><td><p>Rio Negrinho</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>13593</p></td><td><p>05/07/2019</p></td><td><p>59051.007232/2019-54</p></td></tr><tr><td><p>SC</p></td><td><p>São Bento do Sul</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>1367</p></td><td><p>11/06/2019</p></td><td><p>59051.007211/2019-39</p></td></tr><tr><td><p>SC</p></td><td><p>Tubarão</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>4.665</p></td><td><p>27/05/2019</p></td><td><p>59051.007031/2019-57</p></td></tr><tr><td><p>SE</p></td><td><p>Japaratuba</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>497</p></td><td><p>11/07/2019</p></td><td><p>59051.007251/2019-81</p></td></tr><tr><td><p>SE</p></td><td><p>Santa Rosa de Lima</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>53</p></td><td><p>11/07/2019</p></td><td><p>59051.007245/2019-23</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Japurá | Inundações - 1.2.1.0.0 | 035 | 31/05/2019 | 59051.007240/2019-09 |
+| BA | Cotegipe | Estiagem - 1.4.1.1.0 | 27 | 29/05/2019 | 59051.007206/2019-26 |
+| BA | Mansidão | Seca - 1.4.1.2.0 | 010 | 20/06/2019 | 59051.007199/2019-62 |
+| CE | Tauá | Seca - 1.4.1.2.0 | 0725002 | 25/07/2019 | 59051.007235/2019-98 |
+| MA | Pinheiro | Inundações - 1.2.1.0.0 | 16 | 05/04/2019 | 59051.006741/2019-60 |
+| PE | Abreu e Lima | Deslizamentos - 1.1.3.2.1 | 062 | 24/07/2019 | 59051.007243/2019-34 |
+| PE | Olinda | Deslizamentos - 1.1.3.2.1 | 124 | 24/07/2019 | 59051.007233/2019-07 |
+| SC | Imaruí | Enxurradas - 1.2.2.0.0 | 038 | 24/05/2019 | 59051.007208/2019-15 |
+| SC | Rio Negrinho | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 13593 | 05/07/2019 | 59051.007232/2019-54 |
+| SC | São Bento do Sul | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 1367 | 11/06/2019 | 59051.007211/2019-39 |
+| SC | Tubarão | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 4.665 | 27/05/2019 | 59051.007031/2019-57 |
+| SE | Japaratuba | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 497 | 11/07/2019 | 59051.007251/2019-81 |
+| SE | Santa Rosa de Lima | Inundações - 1.2.1.0.0 | 53 | 11/07/2019 | 59051.007245/2019-23 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

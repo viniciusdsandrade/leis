@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa MAR GIRIUS CONTINENTAL INDUSTRIA DE CONT ELETRICOS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 61.093.001/0001-12, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>INTERRUPTORES E TOMADAS RESIDENCIAIS - CAMPAINHA</p></td><td><p>CAMPAINHA ELETRONICA 2 TONS BIVOLT BR SLEEK; CAMPAINHA ELETRONICA 2 TONS BIVOLT MF SLEEK; CONJ 1 CAMPAINHA ELETRONICA 2 TONS BIV 4X2 BR SLEEK; CONJ 1 CAMPAINHA ELETRONICA 2 TONS BIV 4X2 MF SLEEK; CAMPAINHA ELETRONICA 2 TONS BIVOLT BR INFINITI; CAMPAINHA ELETRONICA 2 TONS BIVOLT EBONY INFINITI</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| INTERRUPTORES E TOMADAS RESIDENCIAIS - CAMPAINHA | CAMPAINHA ELETRONICA 2 TONS BIVOLT BR SLEEK; CAMPAINHA ELETRONICA 2 TONS BIVOLT MF SLEEK; CONJ 1 CAMPAINHA ELETRONICA 2 TONS BIV 4X2 BR SLEEK; CONJ 1 CAMPAINHA ELETRONICA 2 TONS BIV 4X2 MF SLEEK; CAMPAINHA ELETRONICA 2 TONS BIVOLT BR INFINITI; CAMPAINHA ELETRONICA 2 TONS BIVOLT EBONY INFINITI |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

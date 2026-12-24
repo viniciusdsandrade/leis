@@ -43,14 +43,32 @@ Min. JOÃO OTÁVIO DE NORONHA
 
 de alterações de detalhamento de despesa - QDD 91 - Sentenças Judiciais e 92 - Despesas de Exercícios Anteriores e alteração no Plano Orçamentário inerentes às unidades orçamentárias da Justiça Federal)
 
-<table><tr></tr><tr><td><p>a. Folha Ordinária de Pessoal e Benefícios e Alteração de QDD</p></td></tr><tr><td><p>MÊS</p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>DATA</p></td><td><p>10</p></td><td><p>12</p></td><td><p>12</p></td><td><p>7</p></td><td><p>12</p></td><td><p>10</p></td><td><p>10</p></td><td><p>12</p></td><td><p>10</p></td><td><p>9</p></td><td><p>12</p></td><td><p>10</p></td></tr></table>
+| a. Folha Ordinária de Pessoal e Benefícios e Alteração de QDD |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MÊS | JAN | FEV | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
+| DATA | 10 | 12 | 12 | 7 | 12 | 10 | 10 | 12 | 10 | 9 | 12 | 10 |
 
-<table><tr></tr><tr><td><p>b. Despesas com passivos devidos a magistrados e servidores de que trata a Resolução CJF n. 224, de 26 de dezembro de 2012.</p></td></tr><tr><td><p>MÊS</p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>DATA</p></td><td></td><td></td><td><p>23</p></td><td></td><td></td><td></td><td><p>21</p></td><td></td><td></td><td></td><td></td><td><p>16</p></td></tr></table>
+| b. Despesas com passivos devidos a magistrados e servidores de que trata a Resolução CJF n. 224, de 26 de dezembro de 2012. |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MÊS | JAN | FEV | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
+| DATA |  |  | 23 |  |  |  | 21 |  |  |  |  | 16 |
 
-<table><tr></tr><tr><td><p>c. Outras Despesas de Custeio e de Capital, inclusive Ajuda de Custo</p></td></tr><tr><td><p>MÊS</p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>DATA</p></td><td><p>9.1</p></td><td><p>28.1</p></td><td><p>21.2</p></td><td><p>26.3</p></td><td><p>27.4</p></td><td><p>26.5</p></td><td><p>25.6</p></td><td><p>28.7</p></td><td><p>26.8</p></td><td><p>25.9</p></td><td><p>27.10</p></td><td><p>25.11</p><p>14.12</p></td></tr></table>
+| c. Outras Despesas de Custeio e de Capital, inclusive Ajuda de Custo |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MÊS | JAN | FEV | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
+| DATA | 9.1 | 28.1 | 21.2 | 26.3 | 27.4 | 26.5 | 25.6 | 28.7 | 26.8 | 25.9 | 27.10 | 25.11<br>14.12 |
 
-<table><tr></tr><tr><td><p>d. Alterações no Plano Orçamentário (Alteração de PO)</p></td></tr><tr><td><p>MÊS</p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>DATA</p></td><td><p>24</p></td><td><p>26</p></td><td><p>23</p></td><td><p>23</p></td><td><p>25</p></td><td><p>25</p></td><td><p>24</p></td><td><p>24</p></td><td><p>24</p></td><td><p>26</p></td><td><p>24</p></td><td><p>16</p></td></tr></table>
+| d. Alterações no Plano Orçamentário (Alteração de PO) |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MÊS | JAN | FEV | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
+| DATA | 24 | 26 | 23 | 23 | 25 | 25 | 24 | 24 | 24 | 26 | 24 | 16 |
 
-<table><tr></tr><tr><td><p>e. Sentenças transitadas em julgado de pequeno valor (RPVs)</p></td></tr><tr><td><p>MÊS</p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>DATA</p></td><td><p>10</p></td><td><p>11</p></td><td><p>10</p></td><td><p>13</p></td><td><p>12</p></td><td><p>9</p></td><td><p>9</p></td><td><p>12</p></td><td><p>10</p></td><td><p>9</p></td><td><p>11</p></td><td><p>9</p></td></tr></table>
+| e. Sentenças transitadas em julgado de pequeno valor (RPVs) |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MÊS | JAN | FEV | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
+| DATA | 10 | 11 | 10 | 13 | 12 | 9 | 9 | 12 | 10 | 9 | 11 | 9 |
 
-<table><tr></tr><tr><td><p>f. Contribuição da União ao PSSS (Precatórios e RPVs) e Restituição de Receitas recolhidas ao Tesouro Nacional por meio de GRU</p></td></tr><tr><td><p>MÊS</p></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>DATA</p></td><td><p>9</p></td><td><p>7</p></td><td><p>6</p></td><td><p>6</p></td><td><p>8</p></td><td><p>5</p></td><td><p>7</p></td><td><p>7</p></td><td><p>8</p></td><td><p>7</p></td><td><p>9</p></td><td><p>7</p></td></tr></table>
+| f. Contribuição da União ao PSSS (Precatórios e RPVs) e Restituição de Receitas recolhidas ao Tesouro Nacional por meio de GRU |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MÊS | JAN | FEV | MAR | ABR | MAI | JUN | JUL | AGO | SET | OUT | NOV | DEZ |
+| DATA | 9 | 7 | 6 | 6 | 8 | 5 | 7 | 7 | 8 | 7 | 9 | 7 |

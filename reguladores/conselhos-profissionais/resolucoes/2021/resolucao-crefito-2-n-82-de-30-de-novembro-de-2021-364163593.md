@@ -49,12 +49,26 @@ Presidente do Conselho
 
 DIÁRIAS (VALORES EM REAIS):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>COM</strong>PERNOITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Presidentes, Diretores, Conselheiros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Colaboradores (empregados e colaboradores eventuais</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO - SEDE DO CONSELHO (outro município)</p></td>      <td rowspan="1" colspan="1"><p>R$ 665,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 551,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS UNIDADES FEDERATIVAS(outro Estado)</p></td>      <td rowspan="1" colspan="1"><p>R$ 950,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 788,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>SEM</strong>PERNOITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Presidentes, Diretores, Conselheiros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Colaboradores (empregados e colaboradores eventuais</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO - SEDE DO CONSELHO (outro município)</p></td>      <td rowspan="1" colspan="1"><p>R$ 608,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 504,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS UNIDADES FEDERATIVAS(outro Estado)</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 664,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>COM</strong>PERNOITE</td></tr>
+<tr><td></td><td><strong>Presidentes, Diretores, Conselheiros</strong></td><td><strong>Colaboradores (empregados e colaboradores eventuais</strong></td></tr>
+<tr><td>ESTADO - SEDE DO CONSELHO (outro município)</td><td>R$ 665,00</td><td>R$ 551,95</td></tr>
+<tr><td>OUTRAS UNIDADES FEDERATIVAS(outro Estado)</td><td>R$ 950,00</td><td>R$ 788,50</td></tr>
+<tr><td colspan="3"><strong>SEM</strong>PERNOITE</td></tr>
+<tr><td></td><td><strong>Presidentes, Diretores, Conselheiros</strong></td><td><strong>Colaboradores (empregados e colaboradores eventuais</strong></td></tr>
+<tr><td>ESTADO - SEDE DO CONSELHO (outro município)</td><td>R$ 608,00</td><td>R$ 504,64</td></tr>
+<tr><td>OUTRAS UNIDADES FEDERATIVAS(outro Estado)</td><td>R$ 800,00</td><td>R$ 664,00</td></tr>
+</table>
 
 AUXÍLIO REPRESENTAÇÃO (VALORES EM REAIS):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Presidentes, Diretores, Conselheiros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Colaboradores Eventuais</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 690,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>     </tr>    </tbody>   </table>
+| **Presidentes, Diretores, Conselheiros** | **Colaboradores Eventuais** |
+| --- | --- |
+| R$ 690,00 | R$ 450,00 |
 
 JETON (VALORES EM REAIS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>JETON</strong></p></td>      <td rowspan="1" colspan="1"><p>CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE - 50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 950,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1425,00</p></td>     </tr>    </tbody>   </table>
+| **JETON** | CONSELHEIROS | PRESIDENTE - 50% |
+| --- | --- | --- |
+|  | R$ 950,00 | R$ 1425,00 |

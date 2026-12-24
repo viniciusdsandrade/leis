@@ -41,4 +41,11 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230190</p></td>      <td rowspan="1" colspan="1"><p>BARBALHA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>603.905,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>FORTALEZA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>4.526.219,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>231290</p></td>      <td rowspan="1" colspan="1"><p>SOBRAL</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>194.158,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.324.283,23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICIPIO</td><td>GESTÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>CE</td><td>230190</td><td>BARBALHA</td><td>MUNICIPAL</td><td>603.905,25</td></tr>
+<tr><td>CE</td><td>230440</td><td>FORTALEZA</td><td>MUNICIPAL</td><td>4.526.219,43</td></tr>
+<tr><td>CE</td><td>231290</td><td>SOBRAL</td><td>MUNICIPAL</td><td>194.158,55</td></tr>
+<tr><td colspan="4">TOTAL</td><td>5.324.283,23</td></tr>
+</table>

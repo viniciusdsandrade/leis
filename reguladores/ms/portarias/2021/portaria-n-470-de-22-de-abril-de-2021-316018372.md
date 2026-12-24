@@ -85,7 +85,17 @@ I-(a) máximo de 20% para os procedimentos de quimioterapia da LMC em fase de tr
 
 II-(b) máximo de 15% dos procedimentos de 2ª linha de quimioterapia da LMC.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403011-2</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase Crônica-1ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403022-8</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase Crônica-2ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403012-0</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase Crônica-3ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403015-5</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase de Transformação-1ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403014-7</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase de Transformação-2ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403013-9</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase de Transformação-3ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403009-0</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase Blástica-1ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403008-2</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase Blástica-2ª linha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030403010-4</p></td>      <td rowspan="1" colspan="1"><p>Quimioterapia da Leucemia Mieloide Crônica em Fase Blástica-3ª linha</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 030403011-2 | Quimioterapia da Leucemia Mieloide Crônica em Fase Crônica-1ª linha |
+| 030403022-8 | Quimioterapia da Leucemia Mieloide Crônica em Fase Crônica-2ª linha |
+| 030403012-0 | Quimioterapia da Leucemia Mieloide Crônica em Fase Crônica-3ª linha |
+| 030403015-5 | Quimioterapia da Leucemia Mieloide Crônica em Fase de Transformação-1ª linha |
+| 030403014-7 | Quimioterapia da Leucemia Mieloide Crônica em Fase de Transformação-2ª linha |
+| 030403013-9 | Quimioterapia da Leucemia Mieloide Crônica em Fase de Transformação-3ª linha |
+| 030403009-0 | Quimioterapia da Leucemia Mieloide Crônica em Fase Blástica-1ª linha |
+| 030403008-2 | Quimioterapia da Leucemia Mieloide Crônica em Fase Blástica-2ª linha |
+| 030403010-4 | Quimioterapia da Leucemia Mieloide Crônica em Fase Blástica-3ª linha |
 
 **Parágrafo único.** O SIA-SUS emite relatório com os percentuais, para apoiar as respectivas Secretarias de Saúde no monitoramento, controle e avaliação da produção dos procedimentos especificados neste art.
 
@@ -255,7 +265,13 @@ NOTA: As finalidades específicas para a quimioterapia já se encontram estabele
 
 ## ANEXO III — TABELA DE CORRESPONDÊNCIA DE ESTÁDIOS DE TUMORES MALIGNOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESTÁDIO</p></td>      <td rowspan="1" colspan="1"><p>CORRESPONDÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>Carcinoma "In Situ"</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Invasão Local Inicial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Tumor Primário Limitado ou Invasão Linfática Regional Mínima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Tumor Local Extenso ou Invasão Linfática Regional Extensa ou Metástase(s) à Distância (*)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Tumor Localmente Avançado (**) ou Presença de Metástase(s) à Distância</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESTÁDIO | CORRESPONDÊNCIA |
+| --- | --- | --- |
+| 0 | 0 | Carcinoma "In Situ" |
+| 1 | I | Invasão Local Inicial |
+| 2 | II | Tumor Primário Limitado ou Invasão Linfática Regional Mínima |
+| 3 | III | Tumor Local Extenso ou Invasão Linfática Regional Extensa ou Metástase(s) à Distância (\*) |
+| 4 | IV | Tumor Localmente Avançado (\*\*) ou Presença de Metástase(s) à Distância |
 
 (\*) Exemplo: Tumor maligno de testículo.
 

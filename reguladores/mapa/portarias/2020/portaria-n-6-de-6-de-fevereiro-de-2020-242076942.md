@@ -31,4 +31,60 @@ EDUARDO SAMPAIO MARQUES
 
 ## ANEXO
 
-<table><tr><td><p>Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)</p></td></tr><tr><td><p>Programa de Garantia de Preços para Agricultura Familiar (PGPAF)</p></td></tr><tr><td><p>Bônus de FEVEREIRO de 2020</p></td></tr><tr><td><p>Com base nos preços de JANEIRO de 2020</p></td></tr><tr><td><p>Produto</p></td><td><p>UF</p></td><td><p>Unidade</p></td><td><p>Preço de Garantia (R$/unid)</p></td><td><p>Preço Médio de Mercado (R$/unid)</p></td><td><p>Bônus de Garantia de Preço (%)</p></td></tr><tr><td><p>BANANA</p></td><td><p>AL</p></td><td><p>20 kg</p></td><td><p>12,58</p></td><td><p>9,96</p></td><td><p>20,83</p></td></tr><tr><td><p>BANANA</p></td><td><p>CE</p></td><td><p>20 kg</p></td><td><p>12,58</p></td><td><p>12,55</p></td><td><p>0,24</p></td></tr><tr><td><p>BANANA</p></td><td><p>PB</p></td><td><p>20 kg</p></td><td><p>12,58</p></td><td><p>10,00</p></td><td><p>20,51</p></td></tr><tr><td><p>BANANA</p></td><td><p>PE</p></td><td><p>20 kg</p></td><td><p>12,58</p></td><td><p>12,19</p></td><td><p>3,10</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>3,17</p></td><td><p>6,21</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>CE</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>2,87</p></td><td><p>15,09</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>MA</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>3,22</p></td><td><p>4,73</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>PB</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>2,34</p></td><td><p>30,77</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>PE</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>2,47</p></td><td><p>26,92</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>PI</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>2,84</p></td><td><p>15,98</p></td></tr><tr><td><p>CASTANHA DE CAJU</p></td><td><p>RN</p></td><td><p>kg</p></td><td><p>3,38</p></td><td><p>3,02</p></td><td><p>10,65</p></td></tr><tr><td><p>CEBOLA</p></td><td><p>RS</p></td><td><p>kg</p></td><td><p>0,73</p></td><td><p>0,40</p></td><td><p>45,21</p></td></tr><tr><td><p>CEBOLA</p></td><td><p>SC</p></td><td><p>kg</p></td><td><p>0,73</p></td><td><p>0,59</p></td><td><p>19,18</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>PA</p></td><td><p>60 kg</p></td><td><p>179,28</p></td><td><p>132,83</p></td><td><p>25,91</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>TO</p></td><td><p>60 kg</p></td><td><p>179,28</p></td><td><p>98,26</p></td><td><p>45,19</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>PB</p></td><td><p>60 kg</p></td><td><p>179,28</p></td><td><p>125,00</p></td><td><p>30,28</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>MT</p></td><td><p>60 kg</p></td><td><p>179,28</p></td><td><p>148,90</p></td><td><p>16,95</p></td></tr><tr><td><p>JUTA/MALVA</p></td><td><p>AM</p></td><td><p>kg</p></td><td><p>2,63</p></td><td><p>2,40</p></td><td><p>8,75</p></td></tr><tr><td><p>LARANJA</p></td><td><p>BA</p></td><td><p>40,8 kg</p></td><td><p>15,95</p></td><td><p>15,82</p></td><td><p>0,82</p></td></tr><tr><td><p>MAMONA EM BAGA</p></td><td><p>CE</p></td><td><p>60 kg</p></td><td><p>107,47</p></td><td><p>91,00</p></td><td><p>15,33</p></td></tr><tr><td><p>MANGA</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>1,21</p></td><td><p>0,94</p></td><td><p>22,31</p></td></tr><tr><td><p>MANGA</p></td><td><p>RJ</p></td><td><p>kg</p></td><td><p>1,21</p></td><td><p>0,74</p></td><td><p>38,84</p></td></tr><tr><td><p>MANGA</p></td><td><p>SP</p></td><td><p>kg</p></td><td><p>1,21</p></td><td><p>0,73</p></td><td><p>39,67</p></td></tr><tr><td><p>MARACUJÁ</p></td><td><p>MS</p></td><td><p>kg</p></td><td><p>1,58</p></td><td><p>1,56</p></td><td><p>1,27</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>AL</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>7,25</p></td><td><p>0,82</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>4,59</p></td><td><p>37,21</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>PI</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>4,80</p></td><td><p>34,34</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>RN</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>5,49</p></td><td><p>24,90</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>SE</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>6,87</p></td><td><p>6,02</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>MG</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>5,24</p></td><td><p>28,32</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>PR</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>5,16</p></td><td><p>29,41</p></td></tr><tr><td><p>MEL DE ABELHA</p></td><td><p>SC</p></td><td><p>kg</p></td><td><p>7,31</p></td><td><p>5,52</p></td><td><p>24,49</p></td></tr><tr><td><p>PIMENTA DO REINO</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>4,67</p></td><td><p>3,00</p></td><td><p>35,76</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>PA</p></td><td><p>t</p></td><td><p>266,03</p></td><td><p>246,81</p></td><td><p>7,22</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>AL</p></td><td><p>t</p></td><td><p>266,03</p></td><td><p>231,52</p></td><td><p>12,97</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>CE</p></td><td><p>t</p></td><td><p>266,03</p></td><td><p>185,30</p></td><td><p>30,35</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>PB</p></td><td><p>t</p></td><td><p>266,03</p></td><td><p>200,00</p></td><td><p>24,82</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>PI</p></td><td><p>t</p></td><td><p>266,03</p></td><td><p>224,13</p></td><td><p>15,75</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>RN</p></td><td><p>t</p></td><td><p>266,03</p></td><td><p>249,96</p></td><td><p>6,04</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>ES</p></td><td><p>t</p></td><td><p>220,10</p></td><td><p>164,99</p></td><td><p>25,04</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>PA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>1,81</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>AL</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>3,24</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>CE</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>7,59</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>PB</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>6,21</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>PI</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>3,94</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>RN</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>1,51</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>ES</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>6,26</p></td></tr><tr><td><p>Fonte: Companhia Nacional de Abastecimento - CONAB</p></td></tr><tr><td><p>Notas:</p></td></tr><tr><td><p>NSA - Não se aplica.</p></td></tr><tr><td><p>* Média ponderada dos bônus dos produtos feijão, leite, mandioca e milho.</p></td></tr></table>
+| Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Programa de Garantia de Preços para Agricultura Familiar (PGPAF) |  |  |  |  |  |
+| Bônus de FEVEREIRO de 2020 |  |  |  |  |  |
+| Com base nos preços de JANEIRO de 2020 |  |  |  |  |  |
+| Produto | UF | Unidade | Preço de Garantia (R$/unid) | Preço Médio de Mercado (R$/unid) | Bônus de Garantia de Preço (%) |
+| BANANA | AL | 20 kg | 12,58 | 9,96 | 20,83 |
+| BANANA | CE | 20 kg | 12,58 | 12,55 | 0,24 |
+| BANANA | PB | 20 kg | 12,58 | 10,00 | 20,51 |
+| BANANA | PE | 20 kg | 12,58 | 12,19 | 3,10 |
+| CASTANHA DE CAJU | BA | kg | 3,38 | 3,17 | 6,21 |
+| CASTANHA DE CAJU | CE | kg | 3,38 | 2,87 | 15,09 |
+| CASTANHA DE CAJU | MA | kg | 3,38 | 3,22 | 4,73 |
+| CASTANHA DE CAJU | PB | kg | 3,38 | 2,34 | 30,77 |
+| CASTANHA DE CAJU | PE | kg | 3,38 | 2,47 | 26,92 |
+| CASTANHA DE CAJU | PI | kg | 3,38 | 2,84 | 15,98 |
+| CASTANHA DE CAJU | RN | kg | 3,38 | 3,02 | 10,65 |
+| CEBOLA | RS | kg | 0,73 | 0,40 | 45,21 |
+| CEBOLA | SC | kg | 0,73 | 0,59 | 19,18 |
+| FEIJÃO CAUPI | PA | 60 kg | 179,28 | 132,83 | 25,91 |
+| FEIJÃO CAUPI | TO | 60 kg | 179,28 | 98,26 | 45,19 |
+| FEIJÃO CAUPI | PB | 60 kg | 179,28 | 125,00 | 30,28 |
+| FEIJÃO CAUPI | MT | 60 kg | 179,28 | 148,90 | 16,95 |
+| JUTA/MALVA | AM | kg | 2,63 | 2,40 | 8,75 |
+| LARANJA | BA | 40,8 kg | 15,95 | 15,82 | 0,82 |
+| MAMONA EM BAGA | CE | 60 kg | 107,47 | 91,00 | 15,33 |
+| MANGA | BA | kg | 1,21 | 0,94 | 22,31 |
+| MANGA | RJ | kg | 1,21 | 0,74 | 38,84 |
+| MANGA | SP | kg | 1,21 | 0,73 | 39,67 |
+| MARACUJÁ | MS | kg | 1,58 | 1,56 | 1,27 |
+| MEL DE ABELHA | AL | kg | 7,31 | 7,25 | 0,82 |
+| MEL DE ABELHA | BA | kg | 7,31 | 4,59 | 37,21 |
+| MEL DE ABELHA | PI | kg | 7,31 | 4,80 | 34,34 |
+| MEL DE ABELHA | RN | kg | 7,31 | 5,49 | 24,90 |
+| MEL DE ABELHA | SE | kg | 7,31 | 6,87 | 6,02 |
+| MEL DE ABELHA | MG | kg | 7,31 | 5,24 | 28,32 |
+| MEL DE ABELHA | PR | kg | 7,31 | 5,16 | 29,41 |
+| MEL DE ABELHA | SC | kg | 7,31 | 5,52 | 24,49 |
+| PIMENTA DO REINO | BA | kg | 4,67 | 3,00 | 35,76 |
+| RAIZ DE MANDIOCA | PA | t | 266,03 | 246,81 | 7,22 |
+| RAIZ DE MANDIOCA | AL | t | 266,03 | 231,52 | 12,97 |
+| RAIZ DE MANDIOCA | CE | t | 266,03 | 185,30 | 30,35 |
+| RAIZ DE MANDIOCA | PB | t | 266,03 | 200,00 | 24,82 |
+| RAIZ DE MANDIOCA | PI | t | 266,03 | 224,13 | 15,75 |
+| RAIZ DE MANDIOCA | RN | t | 266,03 | 249,96 | 6,04 |
+| RAIZ DE MANDIOCA | ES | t | 220,10 | 164,99 | 25,04 |
+| CESTA DE PRODUTOS\* | PA | NSA | NSA | NSA | 1,81 |
+| CESTA DE PRODUTOS\* | AL | NSA | NSA | NSA | 3,24 |
+| CESTA DE PRODUTOS\* | CE | NSA | NSA | NSA | 7,59 |
+| CESTA DE PRODUTOS\* | PB | NSA | NSA | NSA | 6,21 |
+| CESTA DE PRODUTOS\* | PI | NSA | NSA | NSA | 3,94 |
+| CESTA DE PRODUTOS\* | RN | NSA | NSA | NSA | 1,51 |
+| CESTA DE PRODUTOS\* | ES | NSA | NSA | NSA | 6,26 |
+| Fonte: Companhia Nacional de Abastecimento - CONAB |  |  |  |  |  |
+| Notas: |  |  |  |  |  |
+| NSA - Não se aplica. |  |  |  |  |  |
+| \* Média ponderada dos bônus dos produtos feijão, leite, mandioca e milho. |  |  |  |  |  |

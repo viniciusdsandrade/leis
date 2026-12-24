@@ -21,7 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Água Fria</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>007</p></td><td><p>04/03/2020</p></td><td><p>59051.008307/2020-58</p></td></tr><tr><td><p>BA</p></td><td><p>Andaraí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.953</p></td><td><p>20/02/2020</p></td><td><p>59051.008289/2020-12</p></td></tr><tr><td><p>BA</p></td><td><p>Maracás</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>450</p></td><td><p>06/02/2020</p></td><td><p>59051.008308/2020-01</p></td></tr><tr><td><p>RS</p></td><td><p>Augusto Pestana</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4026</p></td><td><p>23/03/2020</p></td><td><p>59051.008302/2020-25</p></td></tr><tr><td><p>RS</p></td><td><p>Boa Vista do Incra</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>79</p></td><td><p>17/03/2020</p></td><td><p>59051.008284/2020-81</p></td></tr><tr><td><p>RS</p></td><td><p>Centenário</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1922</p></td><td><p>11/03/2020</p></td><td><p>59051.008286/2020-71</p></td></tr><tr><td><p>RS</p></td><td><p>Espumoso</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.262</p></td><td><p>17/03/2020</p></td><td><p>59051.008285/2020-26</p></td></tr><tr><td><p>RS</p></td><td><p>Lagoa Vermelha</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>8.316</p></td><td><p>18/03/2020</p></td><td><p>59051.008305/2020-69</p></td></tr><tr><td><p>RS</p></td><td><p>Tapejara</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4.721</p></td><td><p>16/03/2020</p></td><td><p>59051.008304/2020-14</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Água Fria | Estiagem - 1.4.1.1.0 | 007 | 04/03/2020 | 59051.008307/2020-58 |
+| BA | Andaraí | Estiagem - 1.4.1.1.0 | 1.953 | 20/02/2020 | 59051.008289/2020-12 |
+| BA | Maracás | Estiagem - 1.4.1.1.0 | 450 | 06/02/2020 | 59051.008308/2020-01 |
+| RS | Augusto Pestana | Estiagem - 1.4.1.1.0 | 4026 | 23/03/2020 | 59051.008302/2020-25 |
+| RS | Boa Vista do Incra | Estiagem - 1.4.1.1.0 | 79 | 17/03/2020 | 59051.008284/2020-81 |
+| RS | Centenário | Estiagem - 1.4.1.1.0 | 1922 | 11/03/2020 | 59051.008286/2020-71 |
+| RS | Espumoso | Estiagem - 1.4.1.1.0 | 3.262 | 17/03/2020 | 59051.008285/2020-26 |
+| RS | Lagoa Vermelha | Estiagem - 1.4.1.1.0 | 8.316 | 18/03/2020 | 59051.008305/2020-69 |
+| RS | Tapejara | Estiagem - 1.4.1.1.0 | 4.721 | 16/03/2020 | 59051.008304/2020-14 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

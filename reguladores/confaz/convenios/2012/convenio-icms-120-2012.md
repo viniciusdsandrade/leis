@@ -47,7 +47,13 @@ III - criação do Anexo II, com a seguinte redação:
 
 “ ANEXO II
 
-<table><tbody><tr><td> <p> - ESTADO </p> <p> - Portaria da Secretaria Nacional de Defesa Civil, do Ministério da Integração Nacional </p> <p> - Final da vigência </p> </td> <td> <p> MUNICÍPIO </p> </td> </tr><tr><td rowspan="4"> <p> - Pernambuco </p> <p> - Portaria Nº 245, de 10.07.2012, da Secretaria Nacional de Defesa Civil </p> <p> - Vigência: até 31.12.2012 </p> </td> <td> <p> Carpina </p> </td> </tr><tr><td> <p> Lajedo </p> </td> </tr><tr><td> <p> Orobó </p> </td> </tr><tr><td> <p> Paudalho </p> </td> </tr></tbody></table>
+<table>
+<tr><td>- ESTADO<br>- Portaria da Secretaria Nacional de Defesa Civil, do Ministério da Integração Nacional<br>- Final da vigência</td><td>MUNICÍPIO</td></tr>
+<tr><td rowspan="4">- Pernambuco<br>- Portaria Nº 245, de 10.07.2012, da Secretaria Nacional de Defesa Civil<br>- Vigência: até 31.12.2012</td><td>Carpina</td></tr>
+<tr><td>Lajedo</td></tr>
+<tr><td>Orobó</td></tr>
+<tr><td>Paudalho</td></tr>
+</table>
 
 ”
 

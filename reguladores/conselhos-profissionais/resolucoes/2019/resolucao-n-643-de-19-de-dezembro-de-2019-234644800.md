@@ -25,6 +25,10 @@ A Presidente do Conselho Federal de Nutricionistas (CFN), no uso das atribuiçõ
 
 CRN-4 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 6.898.000,00</p></td><td><p>Despesa Corrente: 6.898.000,00</p></td></tr><tr><td><p>Receita Capital: 1.600.000,00</p></td><td><p>Despesa Capital: 1.600.000,00</p></td></tr><tr><td><p>TOTAL: 8.498.000,00</p></td><td><p>TOTAL: 8.498.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.898.000,00 | Despesa Corrente: 6.898.000,00 |
+| Receita Capital: 1.600.000,00 | Despesa Capital: 1.600.000,00 |
+| TOTAL: 8.498.000,00 | TOTAL: 8.498.000,00 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO

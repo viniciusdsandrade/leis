@@ -41,4 +41,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>CNES</p></td><td><p>PORTARIA Nº</p></td><td><p>DATA PUBLICAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>Redes Regionais de Atenção à Saúde (RRAS 6 São Paulo)</p></td><td><p>2765985</p></td><td><p>2.951/GM/MS</p></td><td><p>24/12/2012</p></td><td><p>Hospitalar</p></td><td><p>V</p></td><td><p>1.301.400,00</p></td><td><p>108.450,00</p></td></tr><tr><td><p>Redes Regionais de Atenção à Saúde (RRAS 6 São Paulo)</p></td><td><p>3003159</p></td><td><p>2.951/GM/MS</p></td><td><p>24/12/2012</p></td><td><p>Ambulatorial</p></td><td><p>V</p></td><td><p>594.000,00</p></td><td><p>49.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.895.400,00</p></td><td><p>157.950,00</p></td></tr></table>
+| CENTRAL DE REGULAÇÃO | CNES | PORTARIA Nº | DATA PUBLICAÇÃO | TIPO DE CENTRAL | PORTE | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Redes Regionais de Atenção à Saúde (RRAS 6 São Paulo) | 2765985 | 2.951/GM/MS | 24/12/2012 | Hospitalar | V | 1.301.400,00 | 108.450,00 |
+| Redes Regionais de Atenção à Saúde (RRAS 6 São Paulo) | 3003159 | 2.951/GM/MS | 24/12/2012 | Ambulatorial | V | 594.000,00 | 49.500,00 |
+| TOTAL | 1.895.400,00 | 157.950,00 |  |  |  |  |  |

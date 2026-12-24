@@ -102,10 +102,24 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 159/12, efeitos a partir de 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> ITEM </p> </td> <td> <p> DESCRIÇÃO DAS MERCADORIAS </p> </td> <td> <p> NCM/SH </p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado</p> </td> <td> <p>92.01</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)</p> </td> <td> <p>92.02</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)</p> </td> <td> <p>92.05</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)</p> </td> <td> <p>92.06.00.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)</p> </td> <td> <p>92.07</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.</p> </td> <td> <p>92.09</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO DAS MERCADORIAS | NCM/SH |
+| --- | --- | --- |
+| 1 | Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado | 92.01 |
+| 2 | Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) | 92.02 |
+| 3 | Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) | 92.05 |
+| 4 | Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) | 92.06.00.00 |
+| 5 | Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) | 92.07 |
+| 6 | Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. | 92.09 |
 
 Redação original, efeitos até 08.11.12.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> Item </p> </td> <td> <p> Descrição das mercadorias </p> </td> <td> <p> NCM/SH </p> </td> <td> <p> MVA-ST (%) </p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado</p> </td> <td> <p>92.01</p> </td> <td> <p>67,39</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)</p> </td> <td> <p>92.02</p> </td> <td> <p>79,87</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)</p> </td> <td> <p>92.05</p> </td> <td> <p>91,56</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)</p> </td> <td> <p>92.06.00.00</p> </td> <td> <p>76,37</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)</p> </td> <td> <p>92.07</p> </td> <td> <p>81,76</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.</p> </td> <td> <p>92.09</p> </td> <td> <p>80,25</p> </td> </tr></tbody></table>
+| Item | Descrição das mercadorias | NCM/SH | MVA-ST (%) |
+| --- | --- | --- | --- |
+| 1 | Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado | 92.01 | 67,39 |
+| 2 | Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) | 92.02 | 79,87 |
+| 3 | Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) | 92.05 | 91,56 |
+| 4 | Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) | 92.06.00.00 | 76,37 |
+| 5 | Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) | 92.07 | 81,76 |
+| 6 | Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. | 92.09 | 80,25 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58762/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58762/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58762"
-sha256_texto: "d3fa1812f0fe8996bd76a66320ff7db0909844a075bf468cadd38ba539c95701"
+sha256_texto: "63e1bfb00465ac4bca1ac3c38334f8491a05c6a7fc60bbac6d92de84760b279b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 5, de 26 de novembro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BOA VISTA, Estado de Roraima, no uso 
 
 **Art. 1º** INAPTA as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das seguintes Empresas por não terem sido localizadas no endereço constante do CNPJ, nos termos do art. 37, II, combinado com o art. 39, II, ambos da Instrução Normativa RFB nº 1.470/2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Nome  			Contribuinte</p>  		</td>  		<td>  			<p>Número  			Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.710.713/0001-50</p>  		</td>  		<td>  			<p> CONSTRUTORA  			COSME LTDA – ME</p>  		</td>  		<td>  			<p>10245.721825/2014-56</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.611.869/0001-60</p>  		</td>  		<td>  			<p> F  			A COMERCIO E REPRESENTAÇÕES LTDA – ME   			</p>  		</td>  		<td>  			<p>10245.721829/2014-34</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Contribuinte | Número Processo |
+| --- | --- | --- |
+| 08.710.713/0001-50 | CONSTRUTORA COSME LTDA – ME | 10245.721825/2014-56 |
+| 03.611.869/0001-60 | F A COMERCIO E REPRESENTAÇÕES LTDA – ME | 10245.721829/2014-34 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo os efeitos previstos nos artigos 42, 43 e 45 da Instrução Normativa RFB nº 1.470/2014, sendo considerados inidôneos e tributariamente ineficazes os documentos emitidos pelo citado contribuinte a partir da referida data.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/22666/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/22666/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "22666"
-sha256_texto: "34aa3b1c6254fe54af70e4520d940d0a75cf7a68ae70f3b787e8ab3cdb755630"
+sha256_texto: "1f91408cd7349592b2f38818c93ae659ab37fba12cd00219864d3b15a9e6e767"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 80, de 24 de janeiro de 2003
@@ -29,7 +29,9 @@ Valores em R$ milhões
 
 PERÍODO META GDAT ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META 4º TRIMESTRE 2002 57.904 64.119 110,73
 
-<table>   <tbody><tr>     <td>    <p>PERÍODO</p>      </td>    <td>    <p>META GDAT</p>      </td>    <td>    <p>ARRECADAÇÃO</p>       <p>EFETIVA</p>      </td>    <td>    <p>ÍNDICE REALIZAÇÃO DA META</p>      </td>    </tr>   <tr>    <td>     <p>4º TRIMESTRE</p>      <p>2002</p>      </td>    <td>    <p>57.904</p>      </td>    <td>     <p>64.119</p>      </td>    <td>    <p>110,73</p>           </td>    </tr>   </tbody></table>
+| PERÍODO | META GDAT | ARRECADAÇÃO<br>EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| 4º TRIMESTRE<br>2002 | 57.904 | 64.119 | 110,73 |
 
 **Art. 2º** Para fins de atribuição da GDAT institucional, referente ao período de avaliação correspondente ao quarto trimestre civil de 2002, o percentual a ser atribuído aos integrantes da carreira Auditoria da Receita Federal é de 21% (vinte e um por cento) conforme art. 22, inciso II da Lei nº 10.593 de 06 de dezembro de 2002.
 

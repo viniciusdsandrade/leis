@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43020/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43020/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43020"
-sha256_texto: "bd788ec83b104a82831dc029528e73b2adf7578fc28be347aed646361a084d4d"
+sha256_texto: "36518b51c2a034ecaa545ffced2fcb19c5ada95094ade0fada61015e0d43009d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 148, de 17 de junho de 2013
@@ -25,11 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERABA/MG, no uso da atribuição qu
 
 **Art. 1º** - Cancelado o Registro de Ajudante de Despachante Aduaneiro da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Nº PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>6A/00.0240 </p>    </td>    <td>    <p>ROBERTO MOLINAR ANDRADE</p>    </td>    <td>    <p>517.603.046-20 </p>    </td>    <td>    <p>10650.720456/2013-11 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | Nº PROCESSO |
+| --- | --- | --- | --- |
+| 6A/00.0240 | ROBERTO MOLINAR ANDRADE | 517.603.046-20 | 10650.720456/2013-11 |
 
 **Art. 2º** - Incluída no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Nº PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ROBERTO MOLINAR ANDRADE</p>    </td>    <td>    <p>517.603.046-20 </p>    </td>    <td>    <p>10650.720456/2013-11 </p>    </td>   </tr>  </table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| ROBERTO MOLINAR ANDRADE | 517.603.046-20 | 10650.720456/2013-11 |
 
 Art. 3º- O interessado relacionado no art. 2º deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CADADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

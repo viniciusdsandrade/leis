@@ -21,7 +21,47 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 1º** Declarar de utilidade pública, para efeito de desapropriação, em favor da União, o(s) bem(ns) imóvel(is) alcançados pelas coordenadas planas a seguir descritas, as quais definem a(s) poligonal(is) de utilidade pública necessária(s) à execução das obras de implantação de trevo em desnível no km 236+700m, da Rodovia Governador Mário Covas, BR-101/RJ.
 
-<table><tr></tr><tr><td><p>QUADRO DE COORDENADAS</p></td></tr><tr><td><p>TITULO DA OBRA:</p></td><td><p>Declaração de Utilidade Pública - Interseção em desnível - km 236,700</p></td></tr><tr><td><p>SISTEMA GEODÉSICO DE REFERÊNCIA:</p></td><td><p>SIRGAS 2000</p></td></tr><tr><td><p>FUSO(S):</p></td><td><p>23S</p></td></tr><tr><td><p>SISTEMA DE COORDENADA:</p></td><td><p>UTM</p></td></tr><tr><td></td></tr><tr><td><p>ÁREA 01</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS UTM</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA(m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td></td><td><p>E</p></td><td><p>N</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>766286.9605</p></td><td><p>7497001.7448</p></td><td><p>58º54'24"</p></td><td><p>76,61</p></td><td><p>1318,20</p></td></tr><tr><td><p>2</p></td><td><p>766352.5630</p></td><td><p>7497041.3085</p></td><td><p>195º16'33"</p></td><td><p>29,13</p></td><td></td></tr><tr><td><p>3</p></td><td><p>766344.8885</p></td><td><p>7497013.2086</p></td><td><p>238º51'21"</p></td><td><p>49,03</p></td><td></td></tr><tr><td><p>4</p></td><td><p>766302.9230</p></td><td><p>7496987.8494</p></td><td><p>238º50'29"</p></td><td><p>4,65</p></td><td></td></tr><tr><td><p>5</p></td><td><p>766298.9430</p></td><td><p>7496985.4430</p></td><td><p>313º58'28"</p></td><td><p>4,37</p></td><td></td></tr><tr><td><p>6</p></td><td><p>766295.7987</p></td><td><p>7496988.4767</p></td><td><p>326º19'54"</p></td><td><p>15,94</p></td><td></td></tr><tr><td><p></p></td></tr><tr><td><p>ÁREA 02</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS UTM</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA(m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td></td><td><p>E</p></td><td><p>N</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>766165.8068</p></td><td><p>7497024.8341</p></td><td><p>310º56'56"</p></td><td><p>16,48</p></td><td><p>1820,72</p></td></tr><tr><td><p>2</p></td><td><p>766153.3597</p></td><td><p>7497035.6347</p></td><td><p>320º56'32"</p></td><td><p>12,57</p></td><td></td></tr><tr><td><p>3</p></td><td><p>766145.4409</p></td><td><p>7497045.3935</p></td><td><p>327º49'20"</p></td><td><p>26,99</p></td><td></td></tr><tr><td><p>4</p></td><td><p>766131.0671</p></td><td><p>7497068.2382</p></td><td><p>19º11'53"</p></td><td><p>20,07</p></td><td></td></tr><tr><td><p>5</p></td><td><p>766137.6674</p></td><td><p>7497087.1939</p></td><td><p>74º23'14"</p></td><td><p>8,80</p></td><td></td></tr><tr><td><p>6</p></td><td><p>766146.1410</p></td><td><p>7497089.5618</p></td><td><p>99º18'28"</p></td><td><p>14,08</p></td><td></td></tr><tr><td><p>7</p></td><td><p>766160.0326</p></td><td><p>7497087.2850</p></td><td><p>128º35'16"</p></td><td><p>16,91</p></td><td></td></tr><tr><td><p>8</p></td><td><p>766173.2501</p></td><td><p>7497076.7382</p></td><td><p>156º39'23"</p></td><td><p>10,10</p></td><td></td></tr><tr><td><p>9</p></td><td><p>766177.2527</p></td><td><p>7497067.4636</p></td><td><p>195º01'45"</p></td><td><p>44,14</p></td><td></td></tr><tr><td><p>ÁREA 03</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS UTM</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA(m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td></td><td><p>E</p></td><td><p>N</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>766191.4127</p></td><td><p>7497002.4583</p></td><td><p>238º53'57"</p></td><td><p>59,80</p></td><td><p>2973,49</p></td></tr><tr><td><p>2</p></td><td><p>766140.2110</p></td><td><p>7496971.5704</p></td><td><p>321º49'51"</p></td><td><p>16,12</p></td><td></td></tr><tr><td><p>3</p></td><td><p>766130.2508</p></td><td><p>7496984.2415</p></td><td><p>333º19'47"</p></td><td><p>15,80</p></td><td></td></tr><tr><td><p>4</p></td><td><p>766123.1581</p></td><td><p>7496998.3620</p></td><td><p>345º21'08"</p></td><td><p>21,25</p></td><td></td></tr><tr><td><p>5</p></td><td><p>766117.7838</p></td><td><p>7497018.9241</p></td><td><p>356º30'22"</p></td><td><p>9,52</p></td><td></td></tr><tr><td><p>6</p></td><td><p>766117.2038</p></td><td><p>7497028.4233</p></td><td><p>19º11'53"</p></td><td><p>32,95</p></td><td></td></tr><tr><td><p>7</p></td><td><p>766128.0382</p></td><td><p>7497059.5391</p></td><td><p>145º36'43"</p></td><td><p>21,02</p></td><td></td></tr><tr><td><p>8</p></td><td><p>766139.9120</p></td><td><p>7497042.1900</p></td><td><p>140º12'00"</p></td><td><p>12,95</p></td><td></td></tr><tr><td><p>9</p></td><td><p>766148.1998</p></td><td><p>7497032.2425</p></td><td><p>130º12'13"</p></td><td><p>20,07</p></td><td></td></tr><tr><td><p>10</p></td><td><p>766163.5286</p></td><td><p>7497019.2871</p></td><td><p>121º06'44"</p></td><td><p>32,57</p></td><td></td></tr><tr><td><p></p></td></tr><tr><td><p>ÁREA TOTAL (m²)</p></td><td><p>6112,41</p></td></tr></table>
+| QUADRO DE COORDENADAS |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| TITULO DA OBRA: | Declaração de Utilidade Pública - Interseção em desnível - km 236,700 |  |  |  |  |
+| SISTEMA GEODÉSICO DE REFERÊNCIA: | SIRGAS 2000 |  |  |  |  |
+| FUSO(S): | 23S |  |  |  |  |
+| SISTEMA DE COORDENADA: | UTM |  |  |  |  |
+| ÁREA 01 |  |  |  |  |  |
+| PONTOS | COORDENADAS UTM | AZIMUTE | DISTÂNCIA(m) | ÁREA DA POLIGONAL DE DUP (m²) |  |
+|  | E | N |  |  |  |
+| 1 | 766286.9605 | 7497001.7448 | 58º54'24" | 76,61 | 1318,20 |
+| 2 | 766352.5630 | 7497041.3085 | 195º16'33" | 29,13 |  |
+| 3 | 766344.8885 | 7497013.2086 | 238º51'21" | 49,03 |  |
+| 4 | 766302.9230 | 7496987.8494 | 238º50'29" | 4,65 |  |
+| 5 | 766298.9430 | 7496985.4430 | 313º58'28" | 4,37 |  |
+| 6 | 766295.7987 | 7496988.4767 | 326º19'54" | 15,94 |  |
+| ÁREA 02 |  |  |  |  |  |
+| PONTOS | COORDENADAS UTM | AZIMUTE | DISTÂNCIA(m) | ÁREA DA POLIGONAL DE DUP (m²) |  |
+|  | E | N |  |  |  |
+| 1 | 766165.8068 | 7497024.8341 | 310º56'56" | 16,48 | 1820,72 |
+| 2 | 766153.3597 | 7497035.6347 | 320º56'32" | 12,57 |  |
+| 3 | 766145.4409 | 7497045.3935 | 327º49'20" | 26,99 |  |
+| 4 | 766131.0671 | 7497068.2382 | 19º11'53" | 20,07 |  |
+| 5 | 766137.6674 | 7497087.1939 | 74º23'14" | 8,80 |  |
+| 6 | 766146.1410 | 7497089.5618 | 99º18'28" | 14,08 |  |
+| 7 | 766160.0326 | 7497087.2850 | 128º35'16" | 16,91 |  |
+| 8 | 766173.2501 | 7497076.7382 | 156º39'23" | 10,10 |  |
+| 9 | 766177.2527 | 7497067.4636 | 195º01'45" | 44,14 |  |
+| ÁREA 03 |  |  |  |  |  |
+| PONTOS | COORDENADAS UTM | AZIMUTE | DISTÂNCIA(m) | ÁREA DA POLIGONAL DE DUP (m²) |  |
+|  | E | N |  |  |  |
+| 1 | 766191.4127 | 7497002.4583 | 238º53'57" | 59,80 | 2973,49 |
+| 2 | 766140.2110 | 7496971.5704 | 321º49'51" | 16,12 |  |
+| 3 | 766130.2508 | 7496984.2415 | 333º19'47" | 15,80 |  |
+| 4 | 766123.1581 | 7496998.3620 | 345º21'08" | 21,25 |  |
+| 5 | 766117.7838 | 7497018.9241 | 356º30'22" | 9,52 |  |
+| 6 | 766117.2038 | 7497028.4233 | 19º11'53" | 32,95 |  |
+| 7 | 766128.0382 | 7497059.5391 | 145º36'43" | 21,02 |  |
+| 8 | 766139.9120 | 7497042.1900 | 140º12'00" | 12,95 |  |
+| 9 | 766148.1998 | 7497032.2425 | 130º12'13" | 20,07 |  |
+| 10 | 766163.5286 | 7497019.2871 | 121º06'44" | 32,57 |  |
+| ÁREA TOTAL (m²) | 6112,41 |  |  |  |  |
 
 **Art. 2º** Fica a Autopista Fluminense S/A autorizada a promover as desapropriações necessárias à implantação da obra referenciada pelo art.1º, na forma da legislação e regulamentos vigentes.
 

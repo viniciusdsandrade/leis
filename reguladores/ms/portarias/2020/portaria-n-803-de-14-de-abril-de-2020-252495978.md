@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>VOLTA REDONDA</p></td><td><p>HOSP REGIONAL MÉDIO PARAÍBA DRA ZILDA ARNS NEUMANN</p></td><td><p>9074457</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>30</p></td><td><p>30</p></td><td><p>R$ 1.460.000,00</p></td><td><p>R$ 4.380.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIÁRIA COVID-19 (MÊS) | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330000 | VOLTA REDONDA | HOSP REGIONAL MÉDIO PARAÍBA DRA ZILDA ARNS NEUMANN | 9074457 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 30 | 30 | R$ 1.460.000,00 | R$ 4.380.000,00 |

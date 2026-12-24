@@ -29,7 +29,10 @@ Considerando ainda, o que consta nos processos Sei nº 0052600.003759/2021-11, 0
 
 **Art. 1º** Tornar público o reenquadramento de nível de 2 (duas) bolsas, concedidas na modalidade Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 303, de 12 de julho de 2023, publicada no DOU de 27/07/2023, seção nº 01, página nº 11, a contar de 01 de julho de 2024, conforme descrito no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Período de vigência do reenquadramento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amanda da Silva Ferreira de Moraes</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>      <td rowspan="1" colspan="1"><p>01/07/24 a 31/10/24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle da Silva Cavalcante</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>      <td rowspan="1" colspan="1"><p>01/07/24 a 31/07/24</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Período de vigência do reenquadramento |
+| --- | --- | --- |
+| Amanda da Silva Ferreira de Moraes | DCT-4 100% | 01/07/24 a 31/10/24 |
+| Isabelle da Silva Cavalcante | DCT-4 100% | 01/07/24 a 31/07/24 |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 1º de julho de 2024.
 

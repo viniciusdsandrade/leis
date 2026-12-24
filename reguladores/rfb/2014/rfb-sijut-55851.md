@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55851/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55851"
-sha256_texto: "9f7f567e5bd297aa02bb8f6befe13a9c02aefeb4a9af6db2fc239e29b958b009"
+sha256_texto: "df6f7c29ccc29d1c7c442af51c65123cc178fe1246bcca5ec27560c3b458b1b9"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CGZ nº 23, de 29 de agosto de 2014
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPOS DOS GOYTACAZES/RJ, tendo em v
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, a pedido, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir indicados.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>DATA  				DE EFEITO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>29.634.110/0001-97</p>  			</td>  			<td>  				<p>GENILCE  				CARVALHO NETO – EPP</p>  			</td>  			<td>  				<p>10725.720.812/2014-67</p>  			</td>  			<td>  				<p>31/12/13</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 29.634.110/0001-97 | GENILCE CARVALHO NETO – EPP | 10725.720.812/2014-67 | 31/12/13 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

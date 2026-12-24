@@ -29,4 +29,8 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.033387/2023-54</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Nova Andradina</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.033390/2023-78</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São Mateus do Sul</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.034584/2023-91</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Jacarezinho</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal Digital | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.033387/2023-54 | MS | Nova Andradina | 8 | A |
+| 53115.033390/2023-78 | PR | São Mateus do Sul | 9 | B |
+| 53115.034584/2023-91 | PR | Jacarezinho | 49 | B |

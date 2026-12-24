@@ -61,4 +61,9 @@ ADEILSON CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>PROGRAMA ORÇAMENTÁRIO</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>CONTAGEM</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE</p> 			</td> 			<td> 			<p>14237130000118010</p> 			</td> 			<td> 			<p>4.000.000,00</p> 			</td> 			<td> 			<p>0000</p> 			</td> 			<td> 			<p>10302201585350001</p> 			</td> 		</tr> 		<tr> 			 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>1 PROPOSTA(S)</p> 			</td> 			<td> 			<p>4.000.000,00</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>PROGRAMA ORÇAMENTÁRIO</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>MG</td><td>CONTAGEM</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>14237130000118010</td><td>4.000.000,00</td><td>0000</td><td>10302201585350001</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTA(S)</td><td>4.000.000,00</td><td></td><td></td></tr>
+</table>

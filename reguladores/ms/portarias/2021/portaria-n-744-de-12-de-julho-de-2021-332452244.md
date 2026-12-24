@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 21 DF 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Lucia SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.025.841/0001-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2815966</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SHLS 716, Conjunto C, Blocos A, B e C, Bairro: Asa Sul, Brasília/DF, CEP: 70.390-700.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 21 DF 03
+
+I - denominação: Hospital Santa Lucia SA
+
+II - CNPJ: 00.025.841/0001-53
+
+III - CNES: 2815966
+
+IV - endereço: SHLS 716, Conjunto C, Blocos A, B e C, Bairro: Asa Sul, Brasília/DF, CEP: 70.390-700.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 21 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Benef Israelita/Hospital Albert Einstein/Unidade Einstein Goiania</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.765.823/0060-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0697699</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Portugal Edifício Orion, nº 1.148, Bairro: Setor Marista/GO, CEP: 74.150-030.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 21 GO 01
+
+I - denominação: Sociedade Benef Israelita/Hospital Albert Einstein/Unidade Einstein Goiania
+
+II - CNPJ: 60.765.823/0060-90
+
+III - CNES: 0697699
+
+IV - endereço: Avenida Portugal Edifício Orion, nº 1.148, Bairro: Setor Marista/GO, CEP: 74.150-030.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,29 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 21 DF 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Andre Luis Conde Watanabe, cirurgião do aparelho digestivo, CRM 15596 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernando Marcus Felippe Jorge, cirurgião geral, CRM 10395 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Natália de Carvalho Trevizoli, gastroenterologista, CRM 17269 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Luiz Gustavo Guedes Diaz, cirurgião geral, CRM 23622 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Priscila Brizolla de Campos, gastroenterologista, CRM 24372 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo, CRM 20096 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Ana Virginia Ferreira Figueira, cirurgião geral, CRM 21691 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Gustavo Amaral Silva, anestesiologista, CRM 18131 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Raquel Francine Bundchen Ullmann, gastroenterologista e hepatologista, CRM 19212 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Henrique Carvalho Rocha, gastroenterologista, CRM 28096 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Rodrigo Barbosa Aires, anestesiologista, CRM 11150 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 21 DF 03
+
+I - responsável técnico: Andre Luis Conde Watanabe, cirurgião do aparelho digestivo, CRM 15596 - DF;
+
+II - membro: Fernando Marcus Felippe Jorge, cirurgião geral, CRM 10395 - DF;
+
+III - membro: Natália de Carvalho Trevizoli, gastroenterologista, CRM 17269 - DF;
+
+IV - membro: Luiz Gustavo Guedes Diaz, cirurgião geral, CRM 23622 - DF;
+
+V - membro: Priscila Brizolla de Campos, gastroenterologista, CRM 24372 - DF;
+
+VI - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo, CRM 20096 - DF;
+
+VII - membro: Ana Virginia Ferreira Figueira, cirurgião geral, CRM 21691 - DF;
+
+VIII - membro: Gustavo Amaral Silva, anestesiologista, CRM 18131 - DF;
+
+IX - membro: Raquel Francine Bundchen Ullmann, gastroenterologista e hepatologista, CRM 19212 - DF;
+
+X - membro: Henrique Carvalho Rocha, gastroenterologista, CRM 28096 - DF;
+
+XI - membro: Rodrigo Barbosa Aires, anestesiologista, CRM 11150 - DF.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, à equipe de saúde a seguir identificada:
 
@@ -67,7 +105,13 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Adriano de Moraes Arantes, hematologista e hemoterapeuta, CRM 12367 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: César Bariani, hematologista, hemoterapeuta e cancerologista pediátrico CRM 4253 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Frederico Saddi Teixeira, hematologista e hemoterapeuta , CRM 9045 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 21 GO 01
+
+I - responsável técnico: Adriano de Moraes Arantes, hematologista e hemoterapeuta, CRM 12367 - GO;
+
+II - membro: César Bariani, hematologista, hemoterapeuta e cancerologista pediátrico CRM 4253 - GO;
+
+III - membro: Frederico Saddi Teixeira, hematologista e hemoterapeuta , CRM 9045 - GO.
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

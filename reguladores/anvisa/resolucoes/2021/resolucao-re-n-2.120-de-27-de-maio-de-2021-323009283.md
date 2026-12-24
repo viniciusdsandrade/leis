@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social - CNPJ</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Desistência</p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente da Petição</p><p></p></td>      <td rowspan="1" colspan="1"><p>Assunto</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSUT EUROPE LATINO AMERICA IMPORTAÇÃO E EXPORTAÇÃO LTDA - 07.032.636/0001-64</p><p></p></td>      <td rowspan="1" colspan="1"><p>25351.686476/2020-27</p><p></p></td>      <td rowspan="1" colspan="1"><p>1714265/21-2</p><p></p></td>      <td rowspan="1" colspan="1"><p>4476648/20-3</p><p></p></td>      <td rowspan="1" colspan="1"><p>8433 - IVD - Registro de produto</p><p></p></td>     </tr>    </tbody>   </table>
+| Razão Social - CNPJ | Nº do Processo | Expediente do Pedido de Desistência | Expediente da Petição | Assunto |
+| --- | --- | --- | --- | --- |
+| ASSUT EUROPE LATINO AMERICA IMPORTAÇÃO E EXPORTAÇÃO LTDA - 07.032.636/0001-64 | 25351.686476/2020-27 | 1714265/21-2 | 4476648/20-3 | 8433 - IVD - Registro de produto |

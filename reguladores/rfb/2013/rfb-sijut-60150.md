@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60150/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60150/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60150"
-sha256_texto: "f60a17556a15c6f433655085e8bc8c6cb6cdbbc8942909dcf1af7cafc10a6adb"
+sha256_texto: "133bb2583bea8afc5bf3b49f4747082bc3425d13d9f8e3d8e5a538771ed3dd0c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 30, de 7 de novembro de 2013
@@ -31,6 +31,12 @@ DECLARA:
 
 Outubro/2013
 
-<table>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>Cotação  			Compra R$</p>  		</td>  		<td>  			<p>Cotação  			Venda R$</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,2020</p>  		</td>  		<td>  			<p>2,2026</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>2,9982</p>  		</td>  		<td>  			<p>2,9995</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,4326</p>  		</td>  		<td>  			<p>2,4341</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,0224</p>  		</td>  		<td>  			<p>0,02241</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,5340</p>  		</td>  		<td>  			<p>3,5354</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,2020 | 2,2026 |
+| 978 | Euro | 2,9982 | 2,9995 |
+| 425 | Franco Suíço | 2,4326 | 2,4341 |
+| 470 | Iene Japonês | 0,0224 | 0,02241 |
+| 540 | Libra Esterlina | 3,5340 | 3,5354 |
 
 CLAUDIA LUCIA PIMENTEL MARTINS DA SILVA

@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.011314/2018-04</p></td><td><p>ADSON RODRIGUES PASSOS</p></td><td><p>2902208</p></td><td><p>BA</p></td><td><p>SALINAS DAS MARGARIDAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.011314/2018-04 | ADSON RODRIGUES PASSOS | 2902208 | BA | SALINAS DAS MARGARIDAS |

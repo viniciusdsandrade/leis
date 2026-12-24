@@ -33,4 +33,6 @@ Inácio Bento de Morais Júnior
 
 ANEXO SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Expresso Maringá do Vale S/A</p></td><td><p>Aquisição de 10 ônibus</p></td><td><p>Banco Mercedes-Benz do Brasil S.A.</p></td><td><p>2.863.870,00</p></td><td><p>São José dos Campos-SP</p></td><td><p>80140.000279/2018-01</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Expresso Maringá do Vale S/A | Aquisição de 10 ônibus | Banco Mercedes-Benz do Brasil S.A. | 2.863.870,00 | São José dos Campos-SP | 80140.000279/2018-01 |

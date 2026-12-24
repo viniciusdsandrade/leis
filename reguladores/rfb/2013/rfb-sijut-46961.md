@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46961/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46961/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46961"
-sha256_texto: "640d7df6cc983efcad60e14025a71b16f836a8e1ae134921d513cea55e31f43d"
+sha256_texto: "240e53ec9002ae0a0bb662f68de965a19d2d76424a7164005a4161f70eca2abe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 268, de 11 de outubro de 2013
@@ -25,7 +25,25 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 **Art. 1°** - Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria nº 120, de 1 º de outubro de 2012, do Ministério de Minas e Energia, publicada no D.O.U de 02 de outubro de 2012.
 
-<table>   <tr>    <td>    <p>EMPRESA: GEO ENERGIA SOLUÇÕES DE SISTEMAS DE ENERGIA LTDA, empresa    líder do CONSORCIO ARAUCARIA ENERGIA (CNPJ 18.259.764/0001-61) </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ: 09.014.782/0001-92 </p>    </td>   </tr>   <tr>    <td>    <p>CEI: 51.218.64533/78 - SE Londrina</p>    </td>   </tr>   <tr>    <td>    <p>51.218.64552/79 - SE Figueira</p>    </td>   </tr>   <tr>    <td>    <p>51.218.64582/79 - SE Foz do Chopim</p>    </td>   </tr>   <tr>    <td>    <p>51.218.64573/75 - SE Salto Osório</p>    </td>   </tr>   <tr>    <td>    <p>PRAZO ESTIMADO PARA EXECUÇÃO DA OBRA: 360 dias a contar da data de    recebimento da ordem de execução de obra/serviço da contratante, conforme    cláusula V do contrato 50100, assinado entre a COPEL GERAÇAO E TRANSMISSÃO    S/A e o CONSORCIO ARAUCARIA em 13 de novembro de 2012. </p>    </td>   </tr>   <tr>    <td>    <p>NOME DO PROJETO: projetos de transmissão de energia elétrica para    execução das entradas de linha de transmissão de 230KV nas subestações    Londrina, Figueira, Foz do Chopim e Salto Osorio, aprovado pela Portaria do    Ministério de Minas e Energia nº 120, de 1º de outubro de 2012, de    titularidade da empresa COPEL GERAÇÃO E TRANSMISSÃO S/A, CNPJ    04.370.282/0001-70, habilitada ao REIDI pelo Ato Declaratório Executivo do    Serviço de Orientação e Analise Tributária da Delegacia da Receita Federal do    Brasil em Curitiba -PR nº 376, de 28 de dezembro de 2012, publicado no DOU de    02 de Janeiro de 2013. </p>    </td>   </tr>   <tr>    <td>    <p>ATO AUTORIZATIVO: Aviso de Homologação e Adjudicação Leilão nº5/2012    ANEEL, publicado no Diário Oficial da União, de 10 de julho de 2012 e    Contrato de concessão ANEEL nº 022/2012, de 27de agosto de 2012. </p>    </td>   </tr>   <tr>    <td>    <p>SETOR DE INFRAESTRUTURA: Transmissão de Energia Elétrica </p>    </td>   </tr>  </table>
+EMPRESA: GEO ENERGIA SOLUÇÕES DE SISTEMAS DE ENERGIA LTDA, empresa líder do CONSORCIO ARAUCARIA ENERGIA (CNPJ 18.259.764/0001-61)
+
+CNPJ: 09.014.782/0001-92
+
+CEI: 51.218.64533/78 - SE Londrina
+
+51.218.64552/79 - SE Figueira
+
+51.218.64582/79 - SE Foz do Chopim
+
+51.218.64573/75 - SE Salto Osório
+
+PRAZO ESTIMADO PARA EXECUÇÃO DA OBRA: 360 dias a contar da data de recebimento da ordem de execução de obra/serviço da contratante, conforme cláusula V do contrato 50100, assinado entre a COPEL GERAÇAO E TRANSMISSÃO S/A e o CONSORCIO ARAUCARIA em 13 de novembro de 2012.
+
+NOME DO PROJETO: projetos de transmissão de energia elétrica para execução das entradas de linha de transmissão de 230KV nas subestações Londrina, Figueira, Foz do Chopim e Salto Osorio, aprovado pela Portaria do Ministério de Minas e Energia nº 120, de 1º de outubro de 2012, de titularidade da empresa COPEL GERAÇÃO E TRANSMISSÃO S/A, CNPJ 04.370.282/0001-70, habilitada ao REIDI pelo Ato Declaratório Executivo do Serviço de Orientação e Analise Tributária da Delegacia da Receita Federal do Brasil em Curitiba -PR nº 376, de 28 de dezembro de 2012, publicado no DOU de 02 de Janeiro de 2013.
+
+ATO AUTORIZATIVO: Aviso de Homologação e Adjudicação Leilão nº5/2012 ANEEL, publicado no Diário Oficial da União, de 10 de julho de 2012 e Contrato de concessão ANEEL nº 022/2012, de 27de agosto de 2012.
+
+SETOR DE INFRAESTRUTURA: Transmissão de Energia Elétrica
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

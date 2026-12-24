@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante no Anexo da Portaria GM/MS nº 4.428, de 17 de junho de 2024, publicada no Diário Oficial da União nº 115, de 18 de junho de 2024, Seção 1, página 133.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>ILICINEA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE ILICINEA</p></td>      <td rowspan="1" colspan="1"><p>36000614796202400</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>      <td rowspan="1" colspan="1"><p>27540004</p><p>24870001</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900031</p><p>1030251182E900031</p></td>      <td rowspan="1" colspan="1"><p>6597858</p><p>6597858</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p><p>200.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | ILICINEA | FUNDO MUNICIPAL DE SAUDE DE ILICINEA | 36000614796202400 | 250.000,00 | 27540004<br>24870001 | 50.000,00<br>200.000,00 | 1030251182E900031<br>1030251182E900031 | 6597858<br>6597858 | 50.000,00<br>200.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

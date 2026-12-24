@@ -31,4 +31,65 @@ MARINA SILVA
 
 Lista de municípios prioritários com código de identificação do IBGE do bioma Cerrado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2100303</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>ALDEIAS ALTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2100501</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>ALTO PARNAÍBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1701903</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>ARAGUACEMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2902500</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BAIANÓPOLIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2201150</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>BAIXA GRANDE DO RIBEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2101400</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>BALSAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2101509</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>BARÃO DE GRAJAÚ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2101608</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>BARRA DO CORDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2903201</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BARREIRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2102804</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2103000</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CAXIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1704105</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>CENTENÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2103208</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CHAPADINHA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103106</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>COCALINHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2908101</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>COCOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2103307</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CODÓ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1502707</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>CONCEIÇÃO DO ARAGUAIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2909307</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>CORRENTINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2909406</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>COTEGIPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1707207</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>DOIS IRMÃOS DO TOCANTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2104057</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>ESTREITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2104081</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO FALCÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2104099</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>FORMOSA DA SERRA NEGRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2911105</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FORMOSA DO RIO PRETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1709005</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>GOIATINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2104800</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>GRAJAÚ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2917359</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>JABORANDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3136306</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PINHEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1711951</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>LAGOA DO TOCANTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2106102</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>LORETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2919553</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>LUÍS EDUARDO MAGALHÃES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2106706</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>MIRADOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1713601</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>MONTE DO CARMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1714203</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>NATIVIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5214606</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>NIQUELÂNDIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1715101</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>NOVO ACORDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1716208</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PARANÃ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2107803</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>PARNARAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1716604</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PEIXE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1717503</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PIUM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1717909</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PONTE ALTA DO TOCANTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2109502</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>RIACHÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2926202</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>RIACHÃO DAS NEVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2208858</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>RIACHO FRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107180</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO CASCALHEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1718758</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>RIO SONO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2209203</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>SANTA FILOMENA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1506583</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>SANTA MARIA DAS BARREIRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2928406</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SANTA RITA DE CÁSSIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2928901</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SÃO DESIDÉRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2110807</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO FÉLIX DE BALSAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107859</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SÃO FÉLIX DO ARAGUAIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2111052</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO DO PARAÍSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2111078</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO DO SOTER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2111607</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO RAIMUNDO DAS MANGABEIRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2210631</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>SEBASTIÃO LEAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2111805</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÍTIO NOVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2112001</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>TASSO FRAGOSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2112308</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>TUNTUM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2211209</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>URUÇUÍ</p></td>     </tr>    </tbody>   </table>
+| Código do Município | UF | Município |
+| --- | --- | --- |
+| 2100303 | MA | ALDEIAS ALTAS |
+| 2100501 | MA | ALTO PARNAÍBA |
+| 1701903 | TO | ARAGUACEMA |
+| 2902500 | BA | BAIANÓPOLIS |
+| 2201150 | PI | BAIXA GRANDE DO RIBEIRO |
+| 2101400 | MA | BALSAS |
+| 2101509 | MA | BARÃO DE GRAJAÚ |
+| 2101608 | MA | BARRA DO CORDA |
+| 2903201 | BA | BARREIRAS |
+| 2102804 | MA | CAROLINA |
+| 2103000 | MA | CAXIAS |
+| 1704105 | TO | CENTENÁRIO |
+| 2103208 | MA | CHAPADINHA |
+| 5103106 | MT | COCALINHO |
+| 2908101 | BA | COCOS |
+| 2103307 | MA | CODÓ |
+| 1502707 | PA | CONCEIÇÃO DO ARAGUAIA |
+| 2909307 | BA | CORRENTINA |
+| 2909406 | BA | COTEGIPE |
+| 1707207 | TO | DOIS IRMÃOS DO TOCANTINS |
+| 2104057 | MA | ESTREITO |
+| 2104081 | MA | FERNANDO FALCÃO |
+| 2104099 | MA | FORMOSA DA SERRA NEGRA |
+| 2911105 | BA | FORMOSA DO RIO PRETO |
+| 1709005 | TO | GOIATINS |
+| 2104800 | MA | GRAJAÚ |
+| 2917359 | BA | JABORANDI |
+| 3136306 | MG | JOÃO PINHEIRO |
+| 1711951 | TO | LAGOA DO TOCANTINS |
+| 2106102 | MA | LORETO |
+| 2919553 | BA | LUÍS EDUARDO MAGALHÃES |
+| 2106706 | MA | MIRADOR |
+| 1713601 | TO | MONTE DO CARMO |
+| 1714203 | TO | NATIVIDADE |
+| 5214606 | GO | NIQUELÂNDIA |
+| 1715101 | TO | NOVO ACORDO |
+| 1716208 | TO | PARANÃ |
+| 2107803 | MA | PARNARAMA |
+| 1716604 | TO | PEIXE |
+| 1717503 | TO | PIUM |
+| 1717909 | TO | PONTE ALTA DO TOCANTINS |
+| 2109502 | MA | RIACHÃO |
+| 2926202 | BA | RIACHÃO DAS NEVES |
+| 2208858 | PI | RIACHO FRIO |
+| 5107180 | MT | RIBEIRÃO CASCALHEIRA |
+| 1718758 | TO | RIO SONO |
+| 2209203 | PI | SANTA FILOMENA |
+| 1506583 | PA | SANTA MARIA DAS BARREIRAS |
+| 2928406 | BA | SANTA RITA DE CÁSSIA |
+| 2928901 | BA | SÃO DESIDÉRIO |
+| 2110807 | MA | SÃO FÉLIX DE BALSAS |
+| 5107859 | MT | SÃO FÉLIX DO ARAGUAIA |
+| 2111052 | MA | SÃO JOÃO DO PARAÍSO |
+| 2111078 | MA | SÃO JOÃO DO SOTER |
+| 2111607 | MA | SÃO RAIMUNDO DAS MANGABEIRAS |
+| 2210631 | PI | SEBASTIÃO LEAL |
+| 2111805 | MA | SÍTIO NOVO |
+| 2112001 | MA | TASSO FRAGOSO |
+| 2112308 | MA | TUNTUM |
+| 2211209 | PI | URUÇUÍ |

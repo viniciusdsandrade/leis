@@ -37,4 +37,6 @@ NÍSIA TRINDADE LIMA
 
 ANEXO SUSPENSÃO DA TRANSFERÊNCIA DO INCENTIVO FINANCEIRO EM FUNÇÃO DE IRREGULARIDADES IDENTIFICADAS POR ÓRGÃOS DE CONTROLE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Equipe</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>Motivo da Suspensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Chapada da Natividade</p></td>      <td rowspan="1" colspan="1"><p>Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>2469235</p></td>      <td rowspan="1" colspan="1"><p>0001936476</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento de carga horária Profissional Cirurgiã Dentista</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Equipe | CNES | INE | Motivo da Suspensão |
+| --- | --- | --- | --- | --- | --- |
+| TO | Chapada da Natividade | Saúde Bucal | 2469235 | 0001936476 | Descumprimento de carga horária Profissional Cirurgiã Dentista |

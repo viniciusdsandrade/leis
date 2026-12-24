@@ -25,11 +25,17 @@ Art. Art. Art. 1º O Anexo da Portaria SAPS/MS nº 23, de 29 de abril de 2024, q
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.012534/2024-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.766.454-XX</p></td>      <td rowspan="1" colspan="1"><p>VERONICA JORGE DA SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5105732</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>CUIABÁ</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.012338/2024-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.800.522-XX</p></td>      <td rowspan="1" colspan="1"><p>SAMARA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>5105730</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>XAVANTE</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.012534/2024-95 | XXX.766.454-XX | VERONICA JORGE DA SILVA SANTOS | 5105732 | MT | CUIABÁ | 08/04/2024 |
+| 25000.012338/2024-11 | XXX.800.522-XX | SAMARA PEREIRA | 5105730 | MT | XAVANTE | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.012534/2024-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.766.454-XX</p></td>      <td rowspan="1" colspan="1"><p>VERONICA JORGE DA SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5105732</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>XAVANTE</p></td>      <td rowspan="1" colspan="1"><p>04/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.012338/2024-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.800.522-XX</p></td>      <td rowspan="1" colspan="1"><p>SAMARA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>5105730</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>CUIABÁ</p></td>      <td rowspan="1" colspan="1"><p>30/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.012534/2024-95 | XXX.766.454-XX | VERONICA JORGE DA SILVA SANTOS | 5105732 | MT | XAVANTE | 04/11/2024 |
+| 25000.012338/2024-11 | XXX.800.522-XX | SAMARA PEREIRA | 5105730 | MT | CUIABÁ | 30/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

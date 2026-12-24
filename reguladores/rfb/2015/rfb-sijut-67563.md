@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67563/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67563/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67563"
-sha256_texto: "df4f40975c3951841090b8c56aa64410f63f2d52ef5fc7fe741d2960af7d010c"
+sha256_texto: "b898023df23a970c0a8f34955b59a9b685c5bf961b1ae4af794e172a6c4a528d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cofis nº 64, de 1º de setembro de 2015
@@ -25,7 +25,15 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 **Art. 1º** Fica o estabelecimento da empresa JT Internacional do Brasil Ltda, CNPJ 03.922.088/0001-97, autorizado a importar cigarros de acordo com as especificações descritas abaixo.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>1)  			País de origem</p>  		</td>  		<td>  			<p>Alemanha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2)  			Marca comercial</p>  		</td>  		<td>  			<p>Camel  			Double Mint &amp; Purple</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3)  			Cigarro</p>  		</td>  		<td>  			<p>King  			Size 84 mm</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4)  			Embalagem</p>  		</td>  		<td>  			<p>Box</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5)  			Preço de venda a varejo</p>  		</td>  		<td>  			<p>R$  			6,75 / vintena</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6)  			Quantidade autorizada de vintenas</p>  		</td>  		<td>  			<p>45.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7)  			Valor taxa art. 13 Lei nº 12.995/2014 – Cor dos selos  			de controle</p>  		</td>  		<td>  			<p>R$  			0,01 / vintena – Selo vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8)  			Unidade da RFB para aquisição dos selos de controle</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil em Rio de Janeiro I</p>  		</td>  	</tr>  </table>
+| 1) País de origem | Alemanha |
+| --- | --- |
+| 2) Marca comercial | Camel Double Mint &amp; Purple |
+| 3) Cigarro | King Size 84 mm |
+| 4) Embalagem | Box |
+| 5) Preço de venda a varejo | R$ 6,75 / vintena |
+| 6) Quantidade autorizada de vintenas | 45.000 |
+| 7) Valor taxa art. 13 Lei nº 12.995/2014 – Cor dos selos de controle | R$ 0,01 / vintena – Selo vermelho |
+| 8) Unidade da RFB para aquisição dos selos de controle | Delegacia da Receita Federal do Brasil em Rio de Janeiro I |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

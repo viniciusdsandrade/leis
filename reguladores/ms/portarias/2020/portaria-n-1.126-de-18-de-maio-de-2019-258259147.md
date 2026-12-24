@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICIPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CODIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMATICA</p></td></tr><tr><td><p>PA</p></td><td><p>BELEM</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11305777000120002</p></td><td><p>224.612,00</p></td><td><p>39370003</p></td><td><p>224.612,00</p></td><td><p>10301501985810015</p><p></p></td></tr></table>
+| UF | MUNICIPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CODIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | BELEM | FUNDO MUNICIPAL DE SAUDE | 11305777000120002 | 224.612,00 | 39370003 | 224.612,00 | 10301501985810015 |

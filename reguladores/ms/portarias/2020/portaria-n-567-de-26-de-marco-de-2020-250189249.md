@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>352970</p></td><td><p>SP</p></td><td><p>MIGUELÓPOLIS</p></td><td><p>9896694</p></td><td><p>MUNICIPAL</p></td><td><p>103052</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td><td><p>157.500,00</p></td></tr><tr><td><p>354940</p></td><td><p>SP</p></td><td><p>SÃO JOAQUIM DA BARRA</p></td><td><p>9861246</p></td><td><p>MUNICIPAL</p></td><td><p>116095</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td><td><p>157.500,00</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>315.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 352970 | SP | MIGUELÓPOLIS | 9896694 | MUNICIPAL | 103052 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192 | 157.500,00 |
+| 354940 | SP | SÃO JOAQUIM DA BARRA | 9861246 | MUNICIPAL | 116095 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192 | 157.500,00 |
+| TOTAL R$ | 315.000,00 |  |  |  |  |  |  |  |  |

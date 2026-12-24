@@ -37,7 +37,35 @@ Unidade: Serviço Brasileiro de Apoio às Micro e Pequenas Empresas
 
 R$ 1.00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1000.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>6.503.683.113,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>5.404.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1210.00.00</p></td>      <td rowspan="1" colspan="1"><p>Contribuições Sociais</p></td>      <td rowspan="1" colspan="1"><p>5.404.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1210.99.00</p></td>      <td rowspan="1" colspan="1"><p>Contribuição para o SEBRAE</p></td>      <td rowspan="1" colspan="1"><p>5.404.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1300.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas Patrimonial</p></td>      <td rowspan="1" colspan="1"><p>565.780.449,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1320.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Valores Mobiliários</p></td>      <td rowspan="1" colspan="1"><p>565.780.449,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1325.00.00</p></td>      <td rowspan="1" colspan="1"><p>Remuneração de Depósitos Bancários - Sebrae</p></td>      <td rowspan="1" colspan="1"><p>565.780.449,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1600.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Serviços</p></td>      <td rowspan="1" colspan="1"><p>425.471.518,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1600.20.00</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Consultoria, Assistência Técnica e Análise de Projetos</p></td>      <td rowspan="1" colspan="1"><p>425.471.518,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1700.00.00</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>69.910.823,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1760.00.00</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios</p></td>      <td rowspan="1" colspan="1"><p>69.910.823,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1764.00.00</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios de Instituições Privadas</p></td>      <td rowspan="1" colspan="1"><p>69.910.823,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1900.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas Diversas</p></td>      <td rowspan="1" colspan="1"><p>38.520.323,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1990.99.00</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas</p></td>      <td rowspan="1" colspan="1"><p>38.520.323,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2000.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2100.00.00</p></td>      <td rowspan="1" colspan="1"><p>Operações de Crédito</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2110.00.00</p></td>      <td rowspan="1" colspan="1"><p>Operações de Crédito Interna</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9999.99.99</p></td>      <td rowspan="1" colspan="1"><p>Saldos Exercícios Anteriores - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>1.707.079.743,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.222.762.856,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Código</td><td>Especificação</td><td>2024</td></tr>
+<tr><td>1000.00.00</td><td>Receitas Correntes</td><td>6.503.683.113,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1200.00.00</td><td>Receitas de Contribuições</td><td>5.404.000.000,00</td></tr>
+<tr><td>1210.00.00</td><td>Contribuições Sociais</td><td>5.404.000.000,00</td></tr>
+<tr><td>1210.99.00</td><td>Contribuição para o SEBRAE</td><td>5.404.000.000,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1300.00.00</td><td>Receitas Patrimonial</td><td>565.780.449,00</td></tr>
+<tr><td>1320.00.00</td><td>Receitas de Valores Mobiliários</td><td>565.780.449,00</td></tr>
+<tr><td>1325.00.00</td><td>Remuneração de Depósitos Bancários - Sebrae</td><td>565.780.449,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1600.00.00</td><td>Receitas de Serviços</td><td>425.471.518,00</td></tr>
+<tr><td>1600.20.00</td><td>Serviços de Consultoria, Assistência Técnica e Análise de Projetos</td><td>425.471.518,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1700.00.00</td><td>Transferências Correntes</td><td>69.910.823,00</td></tr>
+<tr><td>1760.00.00</td><td>Transferências de Convênios</td><td>69.910.823,00</td></tr>
+<tr><td>1764.00.00</td><td>Transferências de Convênios de Instituições Privadas</td><td>69.910.823,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1900.00.00</td><td>Receitas Diversas</td><td>38.520.323,00</td></tr>
+<tr><td>1990.99.00</td><td>Outras Receitas</td><td>38.520.323,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>2000.00.00</td><td>Receitas de Capital</td><td>12.000.000,00</td></tr>
+<tr><td>2100.00.00</td><td>Operações de Crédito</td><td>12.000.000,00</td></tr>
+<tr><td>2110.00.00</td><td>Operações de Crédito Interna</td><td>12.000.000,00</td></tr>
+<tr><td>9999.99.99</td><td>Saldos Exercícios Anteriores - Recursos Próprios</td><td>1.707.079.743,00</td></tr>
+<tr><td colspan="2">Total</td><td>8.222.762.856,00</td></tr>
+</table>
 
 ANEXO IIDETALHAMENTO DAS DESPESAS POR PROGRAMA ORÇAMENTÁRIO
 
@@ -53,7 +81,14 @@ Subfunção: (122) Administração Geral
 
 Programa (2810) - Programa de Gestão e Ações Administrativas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2811</p></td>      <td rowspan="1" colspan="1"><p>Ações administrativas e de gestão do Sebrae</p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>270.521.914,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Custeio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>197.854.368,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tributos e Operações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>1.861.648,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>470.237.930,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td></td><td></td><td>2024</td></tr>
+<tr><td>2811</td><td>Ações administrativas e de gestão do Sebrae</td><td>Pessoal</td><td>270.521.914,00</td></tr>
+<tr><td></td><td></td><td>Custeio e Serviços</td><td>197.854.368,00</td></tr>
+<tr><td></td><td></td><td>Tributos e Operações Financeiras</td><td>1.861.648,00</td></tr>
+<tr><td colspan="3">Total</td><td>470.237.930,00</td></tr>
+</table>
 
 2.2. Investimentos
 
@@ -67,7 +102,13 @@ Subfunção: (122) - Administração Geral
 
 Programa (2820) - Investimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação</p></td>      <td rowspan="1" colspan="1"><p>Título</p></td>      <td rowspan="1" colspan="1"><p>Grupo de natureza de despesa</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2821</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>89.751.194,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Direito de Uso de Software</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>89.751.194,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ação</td><td>Título</td><td>Grupo de natureza de despesa</td><td>2024</td></tr>
+<tr><td>2821</td><td>Investimentos</td><td>Máquinas e Equipamentos</td><td>89.751.194,00</td></tr>
+<tr><td></td><td></td><td>Direito de Uso de Software</td><td></td></tr>
+<tr><td colspan="3">Total</td><td>89.751.194,00</td></tr>
+</table>
 
 2.3. Programa de Promoção do Desenvolvimento de Micro e Pequena Empresa
 
@@ -81,7 +122,15 @@ Subfunção: (691) - Promoção Comercial
 
 Programa (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação</p></td>      <td rowspan="1" colspan="1"><p>Título</p></td>      <td rowspan="1" colspan="1"><p>Grupo de natureza de despesa</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2047</p></td>      <td rowspan="1" colspan="1"><p>Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa</p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>1.569.211.821,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Custeio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>5.336.914.263,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tributos e Operações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>201.714.453,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Inversões Financeiras</p></td>      <td rowspan="1" colspan="1"><p>206.318.975,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>7.314.159.512,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ação</td><td>Título</td><td>Grupo de natureza de despesa</td><td>2024</td></tr>
+<tr><td>2047</td><td>Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa</td><td>Pessoal</td><td>1.569.211.821,00</td></tr>
+<tr><td></td><td></td><td>Custeio e Serviços</td><td>5.336.914.263,00</td></tr>
+<tr><td></td><td></td><td>Tributos e Operações Financeiras</td><td>201.714.453,00</td></tr>
+<tr><td></td><td></td><td>Inversões Financeiras</td><td>206.318.975,00</td></tr>
+<tr><td colspan="3">Total</td><td>7.314.159.512,00</td></tr>
+</table>
 
 2.4. Reservas e Provisões
 
@@ -95,11 +144,44 @@ Subfunção: (999) - Reserva de Contingência e Provisões
 
 Programa (2840) - Reserva de Contingência e Provisões
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2841</p></td>      <td rowspan="1" colspan="1"><p>Reserva de recursos</p></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>348.614.220,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Provisão da Taxa de Administração</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Reserva para Contingências Jurídicas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>348.614.220,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td></td><td></td><td>2024</td></tr>
+<tr><td>2841</td><td>Reserva de recursos</td><td>Reserva de Contingência</td><td>348.614.220,00</td></tr>
+<tr><td></td><td></td><td>Provisão da Taxa de Administração</td><td></td></tr>
+<tr><td></td><td></td><td>Reserva para Contingências Jurídicas</td><td></td></tr>
+<tr><td colspan="3">Total</td><td>348.614.220,00</td></tr>
+</table>
 
 Quadro de indicadores e metas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador de Resultado do Programa</p></td>      <td rowspan="1" colspan="1"><p>Meta 2024</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Polaridade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura do Atendimento MPE (ME e EPP)</p></td>      <td rowspan="1" colspan="1"><p>21,55</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomendação Sebrae (NPS)</p></td>      <td rowspan="1" colspan="1"><p>81,15</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recorrência do Atendimento</p></td>      <td rowspan="1" colspan="1"><p>51,78</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura do Atendimento (MEI)</p></td>      <td rowspan="1" colspan="1"><p>16,74</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gartner IT Score for Enterprise Architecture and Technology Innovation</p></td>      <td rowspan="1" colspan="1"><p>2,04</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Volume de garantias de crédito contratadas</p></td>      <td rowspan="1" colspan="1"><p>7,83</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clientes com garantias do FAMPE assistidos na fase pós crédito</p></td>      <td rowspan="1" colspan="1"><p>44,67</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITScore de D&amp;A Sebrae</p></td>      <td rowspan="1" colspan="1"><p>2,34</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura de atendimento a estudantes</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura de profissionais de educação</p></td>      <td rowspan="1" colspan="1"><p>17,77</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protótipos de políticas públicas desenvolvidos</p></td>      <td rowspan="1" colspan="1"><p>48,00</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inclusão de grupos minorizados</p></td>      <td rowspan="1" colspan="1"><p>6,05</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Implementação de Política de Diversidade, Inclusão e Pertencimento</p></td>      <td rowspan="1" colspan="1"><p>23,50</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtividade</p></td>      <td rowspan="1" colspan="1"><p>16,50</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inovação e Modernização</p></td>      <td rowspan="1" colspan="1"><p>96,29</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adoção de Tecnologias por pequenos negócios</p></td>      <td rowspan="1" colspan="1"><p>69,26</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faturamento</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura de atendimento a clientes de grupos sub-representados</p></td>      <td rowspan="1" colspan="1"><p>66,32</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Negócios liderados por pessoas de grupos sub-representados</p></td>      <td rowspan="1" colspan="1"><p>23,29</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NPS de clientes de grupos subrepresentados</p></td>      <td rowspan="1" colspan="1"><p>80,13</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura de colaboradores capacitados</p></td>      <td rowspan="1" colspan="1"><p>27,63</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregos de MPEs nos territórios com atuação do Sebrae</p></td>      <td rowspan="1" colspan="1"><p>422.180</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequenos negócios nos territórios com atuação do Sebrae</p></td>      <td rowspan="1" colspan="1"><p>617.079</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iniciativas realizadas nos territórios com atuação do Sebrae</p></td>      <td rowspan="1" colspan="1"><p>3.262</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Maior melhor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de Abertura de Empresas nos territórios com atuação do Sebrae</p></td>      <td rowspan="1" colspan="1"><p>23,37</p></td>      <td rowspan="1" colspan="1"><p>Horas</p></td>      <td rowspan="1" colspan="1"><p>Menor melhor</p></td>     </tr>    </tbody>   </table>
+| Indicador de Resultado do Programa | Meta 2024 | Unidade de Medida | Polaridade |
+| --- | --- | --- | --- |
+| Cobertura do Atendimento MPE (ME e EPP) | 21,55 | Percentual | Maior melhor |
+| Recomendação Sebrae (NPS) | 81,15 | Pontos | Maior melhor |
+| Recorrência do Atendimento | 51,78 | Percentual | Maior melhor |
+| Cobertura do Atendimento (MEI) | 16,74 | Percentual | Maior melhor |
+| Gartner IT Score for Enterprise Architecture and Technology Innovation | 2,04 | Pontos | Maior melhor |
+| Volume de garantias de crédito contratadas | 7,83 | Percentual | Maior melhor |
+| Clientes com garantias do FAMPE assistidos na fase pós crédito | 44,67 | Percentual | Maior melhor |
+| ITScore de D&amp;A Sebrae | 2,34 | Pontos | Maior melhor |
+| Cobertura de atendimento a estudantes | 7,93 | Percentual | Maior melhor |
+| Cobertura de profissionais de educação | 17,77 | Percentual | Maior melhor |
+| Protótipos de políticas públicas desenvolvidos | 48,00 | Número | Maior melhor |
+| Inclusão de grupos minorizados | 6,05 | Percentual | Maior melhor |
+| Implementação de Política de Diversidade, Inclusão e Pertencimento | 23,50 | Percentual | Maior melhor |
+| Produtividade | 16,50 | Percentual | Maior melhor |
+| Inovação e Modernização | 96,29 | Percentual | Maior melhor |
+| Adoção de Tecnologias por pequenos negócios | 69,26 | Percentual | Maior melhor |
+| Faturamento | 8,00 | Percentual | Maior melhor |
+| Cobertura de atendimento a clientes de grupos sub-representados | 66,32 | Percentual | Maior melhor |
+| Negócios liderados por pessoas de grupos sub-representados | 23,29 | Percentual | Maior melhor |
+| NPS de clientes de grupos subrepresentados | 80,13 | Pontos | Maior melhor |
+| Cobertura de colaboradores capacitados | 27,63 | Percentual | Maior melhor |
+| Empregos de MPEs nos territórios com atuação do Sebrae | 422.180 | Número | Maior melhor |
+| Pequenos negócios nos territórios com atuação do Sebrae | 617.079 | Número | Maior melhor |
+| Iniciativas realizadas nos territórios com atuação do Sebrae | 3.262 | Número | Maior melhor |
+| Tempo de Abertura de Empresas nos territórios com atuação do Sebrae | 23,37 | Horas | Menor melhor |
 
 ANEXO IIISÍNTESE DE DESPESA POR FUNÇÃO, SUBFUNÇÃO E PROGRAMA
 
@@ -109,7 +191,15 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1.00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Subfunção</p></td>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2810) - Programa de Gestão e Ações Administrativas (PAA)</p></td>      <td rowspan="1" colspan="1"><p>470.237.930,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2820) - Investimento</p></td>      <td rowspan="1" colspan="1"><p>89.751.194,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>691</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2840) - Reservas de Contingência e Provisões</p></td>      <td rowspan="1" colspan="1"><p>348.614.220,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>999</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples</p></td>      <td rowspan="1" colspan="1"><p>7.314.159.512,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.222.762.856,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Função</td><td>Subfunção</td><td>Programa</td><td>2024</td></tr>
+<tr><td>4</td><td>122</td><td>Programa: (2810) - Programa de Gestão e Ações Administrativas (PAA)</td><td>470.237.930,00</td></tr>
+<tr><td>4</td><td>122</td><td>Programa: (2820) - Investimento</td><td>89.751.194,00</td></tr>
+<tr><td>23</td><td>691</td><td>Programa: (2840) - Reservas de Contingência e Provisões</td><td>348.614.220,00</td></tr>
+<tr><td>99</td><td>999</td><td>Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples</td><td>7.314.159.512,00</td></tr>
+<tr><td colspan="3">Total</td><td>8.222.762.856,00</td></tr>
+</table>
 
 ANEXO IVGRUPO DE NATUREZA DE DESPESA
 
@@ -119,7 +209,18 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1.00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos Sociais</p></td>      <td rowspan="1" colspan="1"><p>1.839.733.735,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Juros e Encargos da Dívida</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>5.738.079.296,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>89.751.194,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Inversões Financeiras</p></td>      <td rowspan="1" colspan="1"><p>206.584.411,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Amortização da Dívida</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Reservas e Provisões</p></td>      <td rowspan="1" colspan="1"><p>348.614.220,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.222.762.856,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td></td><td>2024</td></tr>
+<tr><td>1</td><td>Pessoal e Encargos Sociais</td><td>1.839.733.735,00</td></tr>
+<tr><td>2</td><td>Juros e Encargos da Dívida</td><td></td></tr>
+<tr><td>3</td><td>Outras Despesas Correntes</td><td>5.738.079.296,00</td></tr>
+<tr><td>4</td><td>Investimentos</td><td>89.751.194,00</td></tr>
+<tr><td>5</td><td>Inversões Financeiras</td><td>206.584.411,00</td></tr>
+<tr><td>6</td><td>Amortização da Dívida</td><td></td></tr>
+<tr><td>7</td><td>Reservas e Provisões</td><td>348.614.220,00</td></tr>
+<tr><td colspan="2">Total</td><td>8.222.762.856,00</td></tr>
+</table>
 
 ANEXO VDEMONSTRATIVO DA RECEITA E DA DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS
 
@@ -129,9 +230,21 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1.00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Receita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.503.683.113,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.577.813.031,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>296.335.605,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.515.683.113,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.874.148.636,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Receita</td></tr>
+<tr><td>Especificações</td><td>Parcial</td><td>2024</td><td>Especificações</td><td>Parcial</td><td>2024</td></tr>
+<tr><td>Receitas Correntes</td><td>-</td><td>6.503.683.113,00</td><td>Despesas Correntes</td><td>-</td><td>7.577.813.031,00</td></tr>
+<tr><td>Receitas de Capital</td><td>-</td><td>12.000.000,00</td><td>Despesas de Capital</td><td>-</td><td>296.335.605,00</td></tr>
+<tr><td>Total</td><td>-</td><td>6.515.683.113,00</td><td>Total</td><td>-</td><td>7.874.148.636,00</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>6.503.683.113,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>7.577.813.031,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>296.335.605,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>6.515.683.113,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>7.874.148.636,00</p></td>     </tr>    </tbody>   </table>
+| Especificações | 2024 | Especificações | 2024 |
+| --- | --- | --- | --- |
+| Receitas Correntes | 6.503.683.113,00 | Despesas Correntes | 7.577.813.031,00 |
+| Receitas de Capital | 12.000.000,00 | Despesas de Capital | 296.335.605,00 |
+| Total | 6.515.683.113,00 | Total | 7.874.148.636,00 |
 
 ANEXO VIQUADRO RESUMO DE RECEITA E DE DESPESA
 
@@ -141,4 +254,20 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1.00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Receita</p></td>      <td rowspan="1" colspan="2"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>5.404.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos Sociais</p></td>      <td rowspan="1" colspan="1"><p>1.839.733.735,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Aplicações Financeiras de Convênios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Patrimonial</p></td>      <td rowspan="1" colspan="1"><p>565.780.449,00</p></td>      <td rowspan="1" colspan="1"><p>Custeio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>5.534.768.631,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Serviços</p></td>      <td rowspan="1" colspan="1"><p>425.471.518,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras Receitas</p></td>      <td rowspan="1" colspan="1"><p>38.520.323,00</p></td>      <td rowspan="1" colspan="1"><p>Tributos e Operações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>203.576.101,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldos Exercícios Anteriores - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>1.707.079.743,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo de Exercício Anterior - Transferências Intergovernamentais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>296.070.169,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>69.910.823,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Aplicações Financeiras de Convênios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Reservas e Provisões</p></td>      <td rowspan="1" colspan="1"><p>348.614.220,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo de Exercício Anterior - Convênios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.222.762.856,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.222.762.856,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Receita</td><td colspan="2">Despesa</td></tr>
+<tr><td></td><td>2024</td><td></td><td></td></tr>
+<tr><td>Receitas de Contribuições</td><td>5.404.000.000,00</td><td>Pessoal e Encargos Sociais</td><td>1.839.733.735,00</td></tr>
+<tr><td>Receitas de Aplicações Financeiras de Convênios</td><td></td><td></td><td></td></tr>
+<tr><td>Receitas Patrimonial</td><td>565.780.449,00</td><td>Custeio e Serviços</td><td>5.534.768.631,00</td></tr>
+<tr><td>Receitas de Serviços</td><td>425.471.518,00</td><td></td><td></td></tr>
+<tr><td>Outras Receitas</td><td>38.520.323,00</td><td>Tributos e Operações Financeiras</td><td>203.576.101,00</td></tr>
+<tr><td>Saldos Exercícios Anteriores - Recursos Próprios</td><td>1.707.079.743,00</td><td></td><td></td></tr>
+<tr><td>Saldo de Exercício Anterior - Transferências Intergovernamentais</td><td></td><td>Investimentos</td><td>296.070.169,00</td></tr>
+<tr><td>Transferências Correntes</td><td>69.910.823,00</td><td></td><td></td></tr>
+<tr><td>Receitas de Aplicações Financeiras de Convênios</td><td></td><td>Reservas e Provisões</td><td>348.614.220,00</td></tr>
+<tr><td>Saldo de Exercício Anterior - Convênios</td><td></td><td></td><td></td></tr>
+<tr><td>Receitas de Capital</td><td>12.000.000,00</td><td></td><td></td></tr>
+<tr><td>Total</td><td>8.222.762.856,00</td><td>Total</td><td>8.222.762.856,00</td></tr>
+</table>

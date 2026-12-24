@@ -35,7 +35,11 @@ TECIDO MÚSCULO ESQUELÈTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 08 SC 04</p></td></tr><tr><td><p>II - membro: Carlos Alberto Atherios Pierri, ortopedista e traumatologista, CRM 7941;</p></td></tr><tr><td><p>III - membro: André Luis Fernandes Andujar, ortopedista e traumatologista, CRM 6736.</p></td></tr></table>
+I - Nº do SNT 1 12 08 SC 04
+
+II - membro: Carlos Alberto Atherios Pierri, ortopedista e traumatologista, CRM 7941;
+
+III - membro: André Luis Fernandes Andujar, ortopedista e traumatologista, CRM 6736.
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

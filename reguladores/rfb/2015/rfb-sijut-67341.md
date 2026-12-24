@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67341/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67341/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67341"
-sha256_texto: "fcf39e89e8fbd80ed0f9d1680f648b2a44bd9078390945c77aeac0f62acc3d13"
+sha256_texto: "1a1a3ad834c55ba95baa426d5a590ead2f6d855152d174573efa76427445df9d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 195, de 24 de agosto de 2015
@@ -29,6 +29,10 @@ A INSPETORA-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM CÁCERES-MT, no 
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720077/2015-12</p>  		</td>  		<td>  			<p>013100/SIANA000077/2015</p>  		</td>  		<td>  			<p>Rodrigo  			Castrillon L Veiga</p>  		</td>  		<td>  			<p>018.967.361-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720077/2015-12</p>  		</td>  		<td>  			<p>013100/SIANA000077/2015</p>  		</td>  		<td>  			<p>Emerson  			Marques Gadda</p>  		</td>  		<td>  			<p>000.641.661-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720078/2015-67</p>  		</td>  		<td>  			<p>013100/SIANA000078/2015</p>  		</td>  		<td>  			<p>Rodrigo  			Castrillon L Veiga</p>  		</td>  		<td>  			<p>018.967.361-30</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720077/2015-12 | 013100/SIANA000077/2015 | Rodrigo Castrillon L Veiga | 018.967.361-30 |
+| 02 | 13150.720077/2015-12 | 013100/SIANA000077/2015 | Emerson Marques Gadda | 000.641.661-63 |
+| 03 | 13150.720078/2015-67 | 013100/SIANA000078/2015 | Rodrigo Castrillon L Veiga | 018.967.361-30 |
 
 SÍLVIA MARIA PÁDOVA

@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, no âmbito da Rede Cegonha, o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2022621</p></td><td><p>Maternidade de Campinas - Campinas/SP</p></td><td><p></p></td></tr><tr><td><p>28.02</p></td><td><p></p></td><td><p>17</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2022621 | Maternidade de Campinas - Campinas/SP |  |
+| 28.02 |  | 17 |
 
 **Art. 2º** Fica excluído, o número de leitos da Unidade Intermediária Neonatal, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2022621</p></td><td><p>Maternidade de Campinas - Campinas/SP</p></td><td><p></p></td></tr><tr><td><p>28.01</p></td><td><p></p></td><td><p>20</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2022621 | Maternidade de Campinas - Campinas/SP |  |
+| 28.01 |  | 20 |
 
 **Art. 3º** Os efeitos financeiros de que trata o artigo 1º estão contemplados na Portaria nº 3.059/GM/MS, de 21 de dezembro de 2011, que aprova Etapa I do Plano de Ação da Rede Cegonha do Estado do São Paulo e aloca recursos financeiros para sua implementação.
 

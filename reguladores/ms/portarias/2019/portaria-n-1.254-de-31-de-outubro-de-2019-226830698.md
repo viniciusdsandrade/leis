@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º** Fica excluído o número de leitos da Unidade de Terapia Intensiva Neonatal (UTIN), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2270021</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>PROPOSTA SAIPS: 107.257</p></td><td><p>Maternidade Escola da URFJ - Rio de Janeiro/RJ</p></td><td><p></p></td></tr><tr><td><p>26.02</p></td><td><p></p></td><td><p>16</p></td></tr></table>
+| CNES: 2270021 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 107.257 | Maternidade Escola da URFJ - Rio de Janeiro/RJ |  |
+| 26.02 |  | 16 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Neonatal (UTIN), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2270021</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>PROPOSTA SAIPS: 107.257</p></td><td><p>Maternidade Escola da URFJ - Rio de Janeiro/RJ</p></td><td><p></p></td></tr><tr><td><p>26.10</p></td><td><p></p></td><td><p>16</p></td></tr></table>
+| CNES: 2270021 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 107.257 | Maternidade Escola da URFJ - Rio de Janeiro/RJ |  |
+| 26.10 |  | 16 |
 
 **Art. 3º** As referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

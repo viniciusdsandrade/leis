@@ -37,7 +37,29 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 19 RJ 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 52856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Elizabeth Regina Maccariello, nefrologista, CRM 52502154 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Romolo Guida Junior, urologista, CRM 52694126 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eduardo Rocha, nefrologista, CRM 52478145 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 521119885 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 52865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Rodrigo Alves Sarlo, nefrologista, CRM 52839647 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 19 RJ 26
+
+I - responsável técnico: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 52856215 - RJ;
+
+II - membro: Elizabeth Regina Maccariello, nefrologista, CRM 52502154 - RJ;
+
+III - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798 - RJ;
+
+IV - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645 - RJ;
+
+V - membro: Romolo Guida Junior, urologista, CRM 52694126 - RJ;
+
+VI - membro: Eduardo Rocha, nefrologista, CRM 52478145 - RJ;
+
+VII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735 - RJ;
+
+VIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 521119885 - RJ;
+
+IX - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 52865079 - RJ;
+
+X - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200 - RJ;
+
+XI - membro: Rodrigo Alves Sarlo, nefrologista, CRM 52839647 - RJ.
 
 **Art. 2º** Fica excluída a equipe de transplante autorizada por meio do art. 16 da Portaria SAES/MS nº 1065, de 04 de dezembro de 2023, publicada no Diário Oficial da União nº 232, de 7 de dezembro de 2023, seção 1, páginas 134 a 137:
 
@@ -45,7 +67,31 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 52856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Elizabeth Regina Maccariello, nefrologista, CRM 52502154 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Romolo Guida Junior, urologista, CRM 52694126 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eduardo Rocha, nefrologista, CRM 52478145 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 521119885 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 52865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Tiago Ribeiro Lemos, nefrologista, CRM 52871893 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Rodrigo Alves Sarlo, nefrologista, CRM 52839647 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 29
+
+I - responsável técnico: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 52856215 - RJ;
+
+II - membro: Elizabeth Regina Maccariello, nefrologista, CRM 52502154 - RJ;
+
+III - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798 - RJ;
+
+IV - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645 - RJ;
+
+V - membro: Romolo Guida Junior, urologista, CRM 52694126 - RJ;
+
+VI - membro: Eduardo Rocha, nefrologista, CRM 52478145 - RJ;
+
+VII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735 - RJ;
+
+VIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 521119885 - RJ;
+
+IX - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 52865079 - RJ;
+
+X - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200 - RJ;
+
+XI - membro: Tiago Ribeiro Lemos, nefrologista, CRM 52871893 - RJ;
+
+XII - membro: Rodrigo Alves Sarlo, nefrologista, CRM 52839647 - RJ.
 
 **Art. 3º** Fica excluída a equipe de transplante autorizada por meio do art. 16 da Portaria SAES/MS nº 1065, de 04 de dezembro de 2023, publicada no Diário Oficial da União nº 232, de 7 de dezembro de 2023, seção 1, páginas 134 a 137:
 
@@ -53,7 +99,31 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 52856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Elizabeth Regina Maccariello, nefrologista, CRM 52502154 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Romolo Guida Junior, urologista, CRM 52694126 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eduardo Rocha, nefrologista, CRM 52478145 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 521119885 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 52865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Tiago Ribeiro Lemos, nefrologista, CRM 52871893 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Rodrigo Alves Sarlo, nefrologista, CRM 52839647 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 30
+
+I - responsável técnico: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 52856215 - RJ;
+
+II - membro: Elizabeth Regina Maccariello, nefrologista, CRM 52502154 - RJ;
+
+III - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798 - RJ;
+
+IV - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645 - RJ;
+
+V - membro: Romolo Guida Junior, urologista, CRM 52694126 - RJ;
+
+VI - membro: Eduardo Rocha, nefrologista, CRM 52478145 - RJ;
+
+VII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735 - RJ;
+
+VIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 521119885 - RJ;
+
+IX - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 52865079 - RJ;
+
+X - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200 - RJ;
+
+XI - membro: Tiago Ribeiro Lemos, nefrologista, CRM 52871893 - RJ;
+
+XII - membro: Rodrigo Alves Sarlo, nefrologista, CRM 52839647 - RJ.
 
 **Art. 4º** Fica excluída a equipe de transplante autorizada por meio da Portaria SAES/MS nº 256, de 22 de julho de 2022, art. 11, publicada no Diário Oficial da União nº 142, de 28 de julho de 2022, seção 1, páginas 117 a 119:
 
@@ -61,7 +131,25 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Onofre de Oliveira Barros Junior, nefrologista, CRM 828645 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: sabela Pereira de Alcântara Ossaille, nefrologista, CRM 1020293 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Priscilla Cardim Fernandes, nefrologista, CRM 917664 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Romolo Guida, urologista, CRM 80370 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 968200-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 19
+
+I - responsável técnico: Onofre de Oliveira Barros Junior, nefrologista, CRM 828645 - RJ;
+
+II - membro: sabela Pereira de Alcântara Ossaille, nefrologista, CRM 1020293 - RJ;
+
+III - membro: Priscilla Cardim Fernandes, nefrologista, CRM 917664 - RJ;
+
+IV - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;
+
+V - membro: Romolo Guida, urologista, CRM 80370 - RJ;
+
+VI - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;
+
+VII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 597798 - RJ;
+
+VIII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;
+
+IX - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 968200-RJ.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

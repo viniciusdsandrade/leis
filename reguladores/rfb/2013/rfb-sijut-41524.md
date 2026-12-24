@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41524/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41524/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41524"
-sha256_texto: "d37a51336959c0b1698c9b73b1ab87551cca59570ae7a8ff20f3c9108af5fc89"
+sha256_texto: "c6b7ae4e39e331c3efd09ed972b2bdfc4bf4166e3eed2561b2c56cf4170d1521"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 17, de 30 de abril de 2013
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, o Delegado da Receita Federal do Bras
 
 **Art. 1º** - Baixada de ofício a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, por motivo de inexistente de fato, o contribuinte abaixo.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>12.265.578/0001-59 </p>    </td>    <td>    <p>WILSON TEJERINA TABOA </p>    </td>    <td>    <p>10108.720495/2011-11 </p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 12.265.578/0001-59 | WILSON TEJERINA TABOA | 10108.720495/2011-11 |
 
 **Art. 2º** - O presente Ato Declaratório entra em vigor na data de sua publicação.
 

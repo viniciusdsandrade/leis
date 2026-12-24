@@ -21,22 +21,122 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar os resultados dos Concursos Públicos para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n.º 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Música</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Música</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Baixo Elétrico, Baixo Acústico, Harmonia, Improvisação e Prática de Conjunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.077026/2023-81</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral:</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Alexandre de Souza Vieira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gadiego Cararo Ribeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mauricio José da Silva Figueiredo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Alexandre da Silva Montenegro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fabricio Bonfim Santana</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Escola de Música</td></tr>
+<tr><td colspan="2">Departamento: Música</td><td>Área de Conhecimento: Baixo Elétrico, Baixo Acústico, Harmonia, Improvisação e Prática de Conjunto</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Assistente A / A</td><td>Regime de Trabalho: 40 Horas Semanais</td></tr>
+<tr><td colspan="2">Processo: 23066.077026/2023-81</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral:</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Alexandre de Souza Vieira</td></tr>
+<tr><td>2º</td><td></td><td>Gadiego Cararo Ribeiro</td></tr>
+<tr><td>3º</td><td></td><td>Mauricio José da Silva Figueiredo</td></tr>
+<tr><td>4º</td><td></td><td>Alexandre da Silva Montenegro</td></tr>
+<tr><td>5º</td><td></td><td>Fabricio Bonfim Santana</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Música</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Música</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Educação Musical para as Relações Étnico-raciais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Assistente A/A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.082426/2023-17</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Valnei Souza Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Itamar Salviano Borges de Araújo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Escola de Música</td></tr>
+<tr><td colspan="2">Departamento: Música</td><td>Área de Conhecimento: Educação Musical para as Relações Étnico-raciais</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Assistente A/A</td><td>Regime de Trabalho: 40 Horas Semanais</td></tr>
+<tr><td colspan="2">Processo: 23066.082426/2023-17</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Valnei Souza Santos</td></tr>
+<tr><td>2º</td><td>2º</td><td>Itamar Salviano Borges de Araújo</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Música</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Música</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Musicologias Tradicionais e Contemporâneas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.079729/2023-44</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Fernando Acosta da Rosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ana Carolina Estrela da Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Laurisabel Maria de Ana da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Kelvin Venturim</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Escola de Música</td></tr>
+<tr><td colspan="2">Departamento: Música</td><td>Área de Conhecimento: Musicologias Tradicionais e Contemporâneas</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A / A</td><td>Regime de Trabalho: 40 Horas Semanais</td></tr>
+<tr><td colspan="2">Processo: 23066.079729/2023-44</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Pedro Fernando Acosta da Rosa</td></tr>
+<tr><td>2º</td><td></td><td>Ana Carolina Estrela da Costa</td></tr>
+<tr><td>3º</td><td>2º</td><td>Laurisabel Maria de Ana da Silva</td></tr>
+<tr><td>4º</td><td></td><td>Kelvin Venturim</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Filosofia e Ciências Humanas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Sociologia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Sociologia das Relações Étnico-Raciais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A/A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.005308/2024-68</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Aparecida dos Santos Panta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Julio Souto Salom</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Faculdade de Filosofia e Ciências Humanas</td></tr>
+<tr><td colspan="2">Departamento: Sociologia</td><td>Área de Conhecimento: Sociologia das Relações Étnico-Raciais</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A/A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.005308/2024-68</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Mariana Aparecida dos Santos Panta</td></tr>
+<tr><td>2º</td><td></td><td>Julio Souto Salom</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Patologia e Medicina Legal</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MED 142 - Medicina Legal, MED 146 - Odontologia Legal, MED E01 - Medicina Legal e Perícia Médica, MED B56 - Medicina Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.001647/2024-75</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Carla Patrícia Oliveira da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>João Dias de Andrade Filho</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Faculdade de Medicina da Bahia</td></tr>
+<tr><td colspan="2">Departamento: Patologia e Medicina Legal</td><td>Área de Conhecimento: MED 142 - Medicina Legal, MED 146 - Odontologia Legal, MED E01 - Medicina Legal e Perícia Médica, MED B56 - Medicina Legal</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Auxiliar</td><td>Regime de Trabalho: 20 Horas Semanais</td></tr>
+<tr><td colspan="2">Processo: 23066.001647/2024-75</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Carla Patrícia Oliveira da Silva</td></tr>
+<tr><td>2º</td><td></td><td>João Dias de Andrade Filho</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Filosofia e Ciências Humanas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Estudos de Gênero e Feminismo</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Gênero, Poder e Políticas Públicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A/A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.009463/2024-53</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ana Paula Garcia Boscatti</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Julia de Souza Abdalla</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Camila Tribess</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rosa dos Ventos Lopes Heimer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luana Passos de Souza</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Faculdade de Filosofia e Ciências Humanas</td></tr>
+<tr><td colspan="2">Departamento: Estudos de Gênero e Feminismo</td><td>Área de Conhecimento: Gênero, Poder e Políticas Públicas</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A/A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.009463/2024-53</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Ana Paula Garcia Boscatti</td></tr>
+<tr><td>2º</td><td></td><td>Julia de Souza Abdalla</td></tr>
+<tr><td>3º</td><td></td><td>Camila Tribess</td></tr>
+<tr><td>4º</td><td></td><td>Rosa dos Ventos Lopes Heimer</td></tr>
+<tr><td>5º</td><td>1º</td><td>Luana Passos de Souza</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Cirurgia Experimental e Especialidades Cirúrgicas</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MEDE12 - Otorrinolaringologia, MEDE51 - Internato em especialidades cirúrgicas, MED915 - Programa de Residência Médica em Otorrinolaringologia, MED238 - Introdução à patologia dos órgãos da audição e fonação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.001749/2024-91</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Carolina Cincurá Barreto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Clara Monica Figueredo de Lima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jose Santos Cruz de Andrade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lorena Pinheiro Figueiredo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Faculdade de Medicina da Bahia</td></tr>
+<tr><td colspan="2">Departamento: Cirurgia Experimental e Especialidades Cirúrgicas</td><td>Área de Conhecimento: MEDE12 - Otorrinolaringologia, MEDE51 - Internato em especialidades cirúrgicas, MED915 - Programa de Residência Médica em Otorrinolaringologia, MED238 - Introdução à patologia dos órgãos da audição e fonação</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A / A</td><td>Regime de Trabalho: 20 Horas Semanais</td></tr>
+<tr><td colspan="2">Processo: 23066.001749/2024-91</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Carolina Cincurá Barreto</td></tr>
+<tr><td>2º</td><td></td><td>Clara Monica Figueredo de Lima</td></tr>
+<tr><td>3º</td><td></td><td>Jose Santos Cruz de Andrade</td></tr>
+<tr><td>4º</td><td>1º</td><td>Lorena Pinheiro Figueiredo</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Letras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Coordenação Acadêmica de Ensino de Letras</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Língua, Literatura e Formação de Professores de Língua Alemã e suas Literaturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A/A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.036366/2024-33</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Thereza de Jesus Santos Junqueira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jessica Flavia Oliveira de Jesus</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Instituto de Letras</td></tr>
+<tr><td colspan="2">Departamento: Coordenação Acadêmica de Ensino de Letras</td><td>Área de Conhecimento: Língua, Literatura e Formação de Professores de Língua Alemã e suas Literaturas</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A/A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.036366/2024-33</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Thereza de Jesus Santos Junqueira</td></tr>
+<tr><td>2º</td><td>1º</td><td>Jessica Flavia Oliveira de Jesus</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Belas Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: História da Arte e Pintura</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Pintura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.002893/2024-44</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Taís Cabral Monteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Maria Cristina de Santana Melo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus</em>: Salvador</td><td>Unidade Universitária: Escola de Belas Artes</td></tr>
+<tr><td colspan="2">Departamento: História da Arte e Pintura</td><td>Área de Conhecimento: Pintura</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.002893/2024-44</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Taís Cabral Monteiro</td></tr>
+<tr><td>2º</td><td>1º</td><td>Maria Cristina de Santana Melo</td></tr>
+</table>
 
 JEILSON BARRETO ANDRADE

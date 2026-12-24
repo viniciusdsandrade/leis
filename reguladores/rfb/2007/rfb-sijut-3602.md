@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3602/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3602/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3602"
-sha256_texto: "84d8e5921cdfbe22a7b4790f632ba1a7669dfc4d29910e9cf87d0287b0e030f0"
+sha256_texto: "3c5d695fad94aa7edc0fd8c86413be9c515b0f4a995064b8d4c393126cd2fca6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 10, de 2 de abril de 2007
@@ -31,6 +31,12 @@ Março/2007
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 2,04960 2,05040 978 Euro 2,73642 2,73892 425 Franco Suíço 1,68580 1,68702 470 Iene Japonês 0,017384 0,017397 540 Libra Esterlina 4,03197 4,03437
 
-<table>    <tbody><tr>       <td>     <p>Código</p>        </td>          <td>     <p>Moeda</p>        </td>          <td>     <p>Cotação     Compra R$</p>          </td>          <td>     <p>Cotação     Venda R$</p>        </td>         </tr>    <tr>     <td>     <p>220</p>          </td>          <td>     <p>Dólar dos     Estados Unidos</p>        </td>          <td>     <p>2,04960</p>        </td>          <td>       <p>2,05040</p>        </td>         </tr>    <tr>     <td>     <p>978</p>        </td>          <td>       <p>Euro</p>        </td>          <td>     <p>2,73642</p>        </td>          <td>     <p>2,73892</p>          </td>         </tr>    <tr>     <td>     <p>425</p>        </td>          <td>     <p>Franco     Suíço</p>          </td>          <td>     <p>1,68580</p>        </td>          <td>     <p>1,68702</p>        </td>         </tr>      <tr>     <td>     <p>470</p>        </td>          <td>     <p>Iene     Japonês</p>        </td>          <td>       <p>0,017384</p>        </td>          <td>     <p>0,017397</p>        </td>         </tr>    <tr>     <td>       <p>540</p>        </td>          <td>     <p>Libra     Esterlina</p>        </td>          <td>     <p>4,03197</p>          </td>          <td>     <p>4,03437</p>        </td>         </tr>   </tbody></table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,04960 | 2,05040 |
+| 978 | Euro | 2,73642 | 2,73892 |
+| 425 | Franco Suíço | 1,68580 | 1,68702 |
+| 470 | Iene Japonês | 0,017384 | 0,017397 |
+| 540 | Libra Esterlina | 4,03197 | 4,03437 |
 
 REGINA MARIA FERNANDES BARROSO

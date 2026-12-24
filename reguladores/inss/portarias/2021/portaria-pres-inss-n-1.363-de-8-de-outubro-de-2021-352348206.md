@@ -393,7 +393,21 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 ## ANEXO I — PLANO DE TRABALHO PARA PARTICIPAÇÃO NAS ATIVIDADES DE TELETRABALHO POR PONTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DO PARTICIPANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome social (Decreto nº 8.727, de 28 de abril de 2016):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Exercício:</p></td>      <td rowspan="1" colspan="1"><p>Código:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone residencial com DDD: ( )</p></td>      <td rowspan="1" colspan="1"><p>Celular com DDD: ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Opção: ( ) teletrabalho em regime integral ( ) teletrabalho em regime parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cronograma de comparecimento presencial:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADES A SEREM REALIZADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) Atividades descritas na Portaria PRES/INSS nº 1.286, de 5 de abril de 2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) Pactuação de entrega por produto (preencher o Anexo II da Portaria PRES/INSS nº 1.363, de 8 de outubro de 2021 e anexar à tarefa no GET).</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DO PARTICIPANTE</td></tr>
+<tr><td colspan="2">Nome completo:</td></tr>
+<tr><td colspan="2">Nome social (Decreto nº 8.727, de 28 de abril de 2016):</td></tr>
+<tr><td>Cargo:</td><td>Matrícula SIAPE nº:</td></tr>
+<tr><td>Unidade de Exercício:</td><td>Código:</td></tr>
+<tr><td>Telefone residencial com DDD: ( )</td><td>Celular com DDD: ( )</td></tr>
+<tr><td colspan="2">E-mail:</td></tr>
+<tr><td colspan="2">Opção: ( ) teletrabalho em regime integral ( ) teletrabalho em regime parcial</td></tr>
+<tr><td colspan="2">Cronograma de comparecimento presencial:</td></tr>
+<tr><td colspan="2">ATIVIDADES A SEREM REALIZADAS</td></tr>
+<tr><td colspan="2">( ) Atividades descritas na Portaria PRES/INSS nº 1.286, de 5 de abril de 2021.</td></tr>
+<tr><td colspan="2">( ) Pactuação de entrega por produto (preencher o Anexo II da Portaria PRES/INSS nº 1.363, de 8 de outubro de 2021 e anexar à tarefa no GET).</td></tr>
+</table>
 
 TERMO DE CIÊNCIA E RESPONSABILIDADE
 
@@ -431,7 +445,30 @@ h) das orientações da Portaria nº 15.543/SEDGG/ME, de 2 de julho de 2020, que
 
 ## ANEXO II — FORMULÁRIO DE PACTUAÇÃO POR PRODUTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PARTICIPANTE</p></td>      <td rowspan="1" colspan="3"><p>MATRÍCULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETOR (ES) DE VINCULAÇÃO:</p></td>      <td rowspan="1" colspan="1"><p>SIGLA:</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIME DE TRABALHO DO PROGRAMA DE GESTÃO:</p></td>      <td rowspan="1" colspan="3"><p>PERÍODO DE APLICAÇÃO DO PACTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DETALHAMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Entrega Prevista</p></td>      <td rowspan="1" colspan="1"><p>Resultado Alcançado</p></td>      <td rowspan="1" colspan="1"><p>Cronograma mensal de entregas de resultados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>RESULTADOS E BENEFÍCIOS ESPERADOS PARA O INSS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>PARTICIPANTE</td><td colspan="3">MATRÍCULA</td></tr>
+<tr><td></td><td colspan="3"></td></tr>
+<tr><td>SETOR (ES) DE VINCULAÇÃO:</td><td>SIGLA:</td><td colspan="2">CÓDIGO:</td></tr>
+<tr><td></td><td></td><td colspan="2"></td></tr>
+<tr><td>REGIME DE TRABALHO DO PROGRAMA DE GESTÃO:</td><td colspan="3">PERÍODO DE APLICAÇÃO DO PACTO:</td></tr>
+<tr><td></td><td colspan="3"></td></tr>
+<tr><td colspan="4">DETALHAMENTO:</td></tr>
+<tr><td>Atividades</td><td>Entrega Prevista</td><td>Resultado Alcançado</td><td>Cronograma mensal de entregas de resultados</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">RESULTADOS E BENEFÍCIOS ESPERADOS PARA O INSS:</td></tr>
+<tr><td colspan="4"></td></tr>
+</table>
 
 TERMO DE CIÊNCIA E RESPONSABILIDADE
 
@@ -469,10 +506,21 @@ h) das orientações da Portaria nº 15.543/SEDGG/ME, de 2 de julho de 2020, que
 
 ## ANEXO III — AVALIAÇÃO QUALITATIVA DAS ENTREGAS REGISTRADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOTA</p></td>      <td rowspan="1" colspan="1"><p>Fundamentação</p></td>      <td rowspan="1" colspan="1"><p>Registro da Nota</p></td>      <td rowspan="1" colspan="1"><p>Análise da Chefia Imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0, 1, 2, 3 ou 4</p><p></p></td>      <td rowspan="1" colspan="1"><p>Atividades não aceitas. (Abaixo da qualidade esperada)</p><p>As atividades foram entregues com pouca qualidade ou entregues fora do prazo pactuado.</p><p></p><p>*Nessa situação é necessária a negociação de prazo pactuado. Deve ser realizada mediante solicitação de alteração do plano de trabalho assinado pelo participante e chefia.</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5, 6 ou 7</p></td>      <td rowspan="1" colspan="1"><p>Atividades aceitas. (Atende às expectativas)</p><p>As atividades foram entregues com qualidade satisfatória e entregues no prazo pactuado. Porém, faz-se necessária à melhoria em alguns aspectos a ser argumentado entre a chefia e o participante.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8, 9 ou 10</p></td>      <td rowspan="1" colspan="1"><p>Atividades aceitas. (Atende plenamente às expectativas)</p><p>As atividades foram entregues com a qualidade satisfatória, atenderam plenamente às expectativas esperadas e entregues no prazo pactuado.</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NOTA | Fundamentação | Registro da Nota | Análise da Chefia Imediata |
+| --- | --- | --- | --- |
+| 0, 1, 2, 3 ou 4 | Atividades não aceitas. (Abaixo da qualidade esperada)<br>As atividades foram entregues com pouca qualidade ou entregues fora do prazo pactuado.<br>\*Nessa situação é necessária a negociação de prazo pactuado. Deve ser realizada mediante solicitação de alteração do plano de trabalho assinado pelo participante e chefia. |  |  |
+| 5, 6 ou 7 | Atividades aceitas. (Atende às expectativas)<br>As atividades foram entregues com qualidade satisfatória e entregues no prazo pactuado. Porém, faz-se necessária à melhoria em alguns aspectos a ser argumentado entre a chefia e o participante. |  |  |
+| 8, 9 ou 10 | Atividades aceitas. (Atende plenamente às expectativas)<br>As atividades foram entregues com a qualidade satisfatória, atenderam plenamente às expectativas esperadas e entregues no prazo pactuado. |  |  |
 
 \* É obrigatório, no campo Análise da Chefia Imediata, justificar a atribuição da nota igual ou inferior a 7.
 
 ## ANEXO IV — RELATÓRIO MENSAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Área: (OL e Denominação)</p></td>      <td rowspan="1" colspan="6"><p>Mês:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de participantes da área</p></td>      <td rowspan="1" colspan="1"><p>Total de participantes que se inscreveram</p></td>      <td rowspan="1" colspan="3"><p>Número de solicitações</p></td>      <td rowspan="1" colspan="2"><p>Regime de Execução</p></td>      <td rowspan="1" colspan="2"><p>Tipo</p></td>      <td rowspan="1" colspan="3"><p>Desligamento</p></td>      <td rowspan="1" colspan="1"><p>Qtd. Participantes Meta 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Adesão</p></td>      <td rowspan="1" colspan="1"><p>Deferidas</p></td>      <td rowspan="1" colspan="1"><p>Indeferidas</p></td>      <td rowspan="1" colspan="1"><p>Integral</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>      <td rowspan="1" colspan="2"><p>De ofício</p></td>      <td rowspan="1" colspan="1"><p>A pedido</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>*Outros motivos</p></td>      <td rowspan="1" colspan="1"><p>Por não atingimento de meta</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Área: (OL e Denominação)</td><td colspan="6">Mês:</td></tr>
+<tr><td>Total de participantes da área</td><td>Total de participantes que se inscreveram</td><td colspan="3">Número de solicitações</td><td colspan="2">Regime de Execução</td><td colspan="2">Tipo</td><td colspan="3">Desligamento</td><td>Qtd. Participantes Meta 100%</td></tr>
+<tr><td></td><td></td><td>Adesão</td><td>Deferidas</td><td>Indeferidas</td><td>Integral</td><td>Parcial</td><td>Produto</td><td>Pontuação</td><td colspan="2">De ofício</td><td>A pedido</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>*Outros motivos</td><td>Por não atingimento de meta</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

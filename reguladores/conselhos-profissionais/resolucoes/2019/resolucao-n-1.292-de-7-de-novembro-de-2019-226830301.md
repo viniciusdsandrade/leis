@@ -25,15 +25,24 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 3ª Reformulação do CRMV - RN:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.485.166,53</p></td><td><p>Despesa Corrente</p></td><td><p>1.406.531,62</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>1.980.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>2.058.634,91</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.465.166,53</p></td><td><p>TOTAL</p></td><td><p>3.465.166,53</p></td></tr></table>
+| Receita Corrente | 1.485.166,53 | Despesa Corrente | 1.406.531,62 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.980.000,00 | Despesa de Capital | 2.058.634,91 |
+| TOTAL | 3.465.166,53 | TOTAL | 3.465.166,53 |
 
 II - 3ª Reformulação do CRMV-GO:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>5.078.692,69</p></td><td><p>Despesa Corrente</p></td><td><p>5.226.638,65</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>2.130.945,96</p></td><td><p>Despesa de Capital</p></td><td><p>1.983.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>7.209.638,65</p></td><td><p>TOTAL</p></td><td><p>7.209.638,65</p></td></tr></table>
+| Receita Corrente | 5.078.692,69 | Despesa Corrente | 5.226.638,65 |
+| --- | --- | --- | --- |
+| Receita de Capital | 2.130.945,96 | Despesa de Capital | 1.983.000,00 |
+| TOTAL | 7.209.638,65 | TOTAL | 7.209.638,65 |
 
 III - 1ª Reformulação do CRMV-SE:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>693.490,00</p></td><td><p>Despesa Corrente</p></td><td><p>689.690,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>-</p></td><td><p>Despesa de Capital</p></td><td><p>3.800,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>693.490,00</p></td><td><p>TOTAL</p></td><td><p>693.490,00</p></td></tr></table>
+| Receita Corrente | 693.490,00 | Despesa Corrente | 689.690,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | - | Despesa de Capital | 3.800,00 |
+| TOTAL | 693.490,00 | TOTAL | 693.490,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

@@ -37,7 +37,15 @@ RIM: 24.08
 
 PARANA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 01 02 PR 04</p></td></tr><tr><td><p>II - Denominação: Hospital e Maternidade Santa Rita/ Associação Beneficente Bom Samaritano</p></td></tr><tr><td><p>III - CNPJ: 04.792.670/0001-49</p></td></tr><tr><td><p>IV - CNES: 2743469</p></td></tr><tr><td><p>V - Endereço: Rio Branco, nº 101, Bairro: Zona 04, Maringá/PR, CEP: 87014-140.</p></td></tr></table>
+I - Nº do SNT 2 01 02 PR 04
+
+II - Denominação: Hospital e Maternidade Santa Rita/ Associação Beneficente Bom Samaritano
+
+III - CNPJ: 04.792.670/0001-49
+
+IV - CNES: 2743469
+
+V - Endereço: Rio Branco, nº 101, Bairro: Zona 04, Maringá/PR, CEP: 87014-140.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,25 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 02 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Adaelson Alves da Silva, nefrologista, CRM 5562;</p></td></tr><tr><td><p>III - membro: Luiz Eduardo Bersani Amado, nefrologista, CRM 24556;</p></td></tr><tr><td><p>IV - membro: Carlos José Martins Pena, nefrologista, CRM 14360;</p></td></tr><tr><td><p>V - membro: Paulo Henrique Goulart Fernandes Dias, urologista, CRM 22757;</p></td></tr><tr><td><p>VI - membro: Thomas Valezzi Battaglia, urologista, CRM 26812;</p></td></tr><tr><td><p>VII - membro: Fernando Goulart Fernandes Dias, cirurgião geral, CRM 29100;</p></td></tr><tr><td><p>VIII - membro: Eduardo Quirino dos Santos, urologista, CRM 26813;</p></td></tr><tr><td><p>IX - membro: Itamar Guidi de Lima, cirurgião vascular, CRM 9748;</p></td></tr><tr><td><p>X - membro: Vinicius kenji Otsuka, urologista, CRM 27989.</p></td></tr></table>
+I - Nº do SNT: 1 01 02 PR 05
+
+II - responsável técnico: Adaelson Alves da Silva, nefrologista, CRM 5562;
+
+III - membro: Luiz Eduardo Bersani Amado, nefrologista, CRM 24556;
+
+IV - membro: Carlos José Martins Pena, nefrologista, CRM 14360;
+
+V - membro: Paulo Henrique Goulart Fernandes Dias, urologista, CRM 22757;
+
+VI - membro: Thomas Valezzi Battaglia, urologista, CRM 26812;
+
+VII - membro: Fernando Goulart Fernandes Dias, cirurgião geral, CRM 29100;
+
+VIII - membro: Eduardo Quirino dos Santos, urologista, CRM 26813;
+
+IX - membro: Itamar Guidi de Lima, cirurgião vascular, CRM 9748;
+
+X - membro: Vinicius kenji Otsuka, urologista, CRM 27989.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7º e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

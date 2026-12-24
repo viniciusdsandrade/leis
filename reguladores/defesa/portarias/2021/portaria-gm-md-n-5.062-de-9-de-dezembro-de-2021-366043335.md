@@ -41,11 +41,27 @@ CRONOGRAMA DOS EVENTOS
 
 3.1 Incorporação Comum
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>INCORPORAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>MATRÍCULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gpt "A" (1ª Turma) e TG</p><p>1º de março</p></td>      <td rowspan="1" colspan="1"><p>OM de destino</p></td>      <td rowspan="1" colspan="2"><p> CPOR, NPOR e EsIM Conforme as ICC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MFDV</p><p>1º de fevereiro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gpt "B" (2 a Turma)</p><p>1º de agosto</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EIPOT, EIC e EBST</p><p>(conforme as ICC)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">2022</td></tr>
+<tr><td colspan="2">INCORPORAÇÃO</td><td colspan="2">MATRÍCULA</td></tr>
+<tr><td>DATA</td><td>LOCAL</td><td>PERÍODO</td><td>LOCAL</td></tr>
+<tr><td>Gpt "A" (1ª Turma) e TG<br>1º de março</td><td>OM de destino</td><td colspan="2">CPOR, NPOR e EsIM Conforme as ICC</td></tr>
+<tr><td>MFDV<br>1º de fevereiro</td><td></td><td colspan="2"></td></tr>
+<tr><td>Gpt "B" (2 a Turma)<br>1º de agosto</td><td></td><td colspan="2"></td></tr>
+<tr><td>EIPOT, EIC e EBST<br>(conforme as ICC)</td><td></td><td colspan="2"></td></tr>
+</table>
 
 3.2 Incorporação Especial
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>INCORPORAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gpt "A" (1 a Turma)</p><p>4 de janeiro</p></td>      <td rowspan="1" colspan="1"><p>Centro de Formação de Reservistas do Comando Militar da Amazônia na Guarnição de Manaus-AM</p><p>(1º BIS-Amv)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gpt "B" (2 a Turma)</p><p>1º de junho</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">2022</td></tr>
+<tr><td colspan="2">INCORPORAÇÃO</td></tr>
+<tr><td>DATA</td><td>LOCAL</td></tr>
+<tr><td>Gpt "A" (1 a Turma)<br>4 de janeiro</td><td>Centro de Formação de Reservistas do Comando Militar da Amazônia na Guarnição de Manaus-AM<br>(1º BIS-Amv)</td></tr>
+<tr><td>Gpt "B" (2 a Turma)<br>1º de junho</td><td></td></tr>
+</table>
 
 "(NR)
 
@@ -57,6 +73,22 @@ RELAÇÃO DOS INSTITUTOS DE ENSINO PARA MÉDICOS, FARMACÊUTICOS, DENTISTAS E VE
 
 ..................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>7ª REGIÃO MILITAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>INSTITUTOS DE ENSINO DISPENSADOS DE TRIBUTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ODONTOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Centro de Estudos Superiores de Maceió - CESMAC</p></td>      <td rowspan="1" colspan="1"><p>Maceió</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Universidade Estadual da Paraíba - UEPB</p></td>      <td rowspan="1" colspan="1"><p>Campina Grande</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Associação Caruaruense de Ensino Superior - ASCES</p></td>      <td rowspan="1" colspan="1"><p>Caruaru</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Faculdade de Odontologia do Recife - FOR</p></td>      <td rowspan="1" colspan="1"><p>Recife</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Universidade do Estado do Rio Grande do Norte - UERN</p></td>      <td rowspan="1" colspan="1"><p>Caicó</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Universidade Potiguar - UnP</p></td>      <td rowspan="1" colspan="1"><p>Natal</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VETERINÁRIA</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Faculdade de Veterinária da UFCG</p></td>      <td rowspan="1" colspan="1"><p>Patos</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Universidade Federal Rural de Pernambuco - UFRPE</p></td>      <td rowspan="1" colspan="1"><p>Garanhuns</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Universidade Federal do Vale do São Francisco - UNIVASF</p></td>      <td rowspan="1" colspan="1"><p>Petrolina</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Universidade Federal Rural do Semi-Árido</p></td>      <td rowspan="1" colspan="1"><p>Mossoró</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">7ª REGIÃO MILITAR</td></tr>
+<tr><td colspan="3">INSTITUTOS DE ENSINO DISPENSADOS DE TRIBUTAÇÃO</td></tr>
+<tr><td>ODONTOLOGIA</td><td>Município</td><td>Estado</td></tr>
+<tr><td>1. Centro de Estudos Superiores de Maceió - CESMAC</td><td>Maceió</td><td>AL</td></tr>
+<tr><td>2. Universidade Estadual da Paraíba - UEPB</td><td>Campina Grande</td><td>PB</td></tr>
+<tr><td>3. Associação Caruaruense de Ensino Superior - ASCES</td><td>Caruaru</td><td>PE</td></tr>
+<tr><td>4. Faculdade de Odontologia do Recife - FOR</td><td>Recife</td><td>PE</td></tr>
+<tr><td>5. Universidade do Estado do Rio Grande do Norte - UERN</td><td>Caicó</td><td>RN</td></tr>
+<tr><td>6. Universidade Potiguar - UnP</td><td>Natal</td><td>RN</td></tr>
+<tr><td>VETERINÁRIA</td><td>Município</td><td>Estado</td></tr>
+<tr><td>1. Faculdade de Veterinária da UFCG</td><td>Patos</td><td>PB</td></tr>
+<tr><td>2. Universidade Federal Rural de Pernambuco - UFRPE</td><td>Garanhuns</td><td>PE</td></tr>
+<tr><td>3. Universidade Federal do Vale do São Francisco - UNIVASF</td><td>Petrolina</td><td>PE</td></tr>
+<tr><td>4. Universidade Federal Rural do Semi-Árido</td><td>Mossoró</td><td>RN</td></tr>
+</table>
 
 ...................................................................................................................... ."(NR)

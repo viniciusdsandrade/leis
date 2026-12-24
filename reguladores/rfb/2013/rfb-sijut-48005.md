@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48005/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48005/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48005"
-sha256_texto: "c43d74cab8cd69b4a269644e929a5af5ac3a4c713aa00a8365080cea070460f8"
+sha256_texto: "fc0dcb0858c9782a37e5a5920d92de027f3237a554b125d2fb85d1a3edcc9299"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 253, de 21 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso da a
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Nº do    Processo</p>    </td>   </tr>   <tr>    <td>    <p>024.615.040-83</p>    </td>    <td>    <p>DIEGO  BERTUOL</p>    </td>    <td>    <p>11020.723722/2013-47</p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do Processo |
+| --- | --- | --- |
+| 024.615.040-83 | DIEGO BERTUOL | 11020.723722/2013-47 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

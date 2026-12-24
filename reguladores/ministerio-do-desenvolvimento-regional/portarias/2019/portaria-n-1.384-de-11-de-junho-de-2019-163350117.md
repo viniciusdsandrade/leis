@@ -29,4 +29,15 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO I — A) Órgão 530001 - Ministério do Desenvolvimento Regional
 
-<table><tr></tr><tr><td><p>LIMITES DE GASTOS COM DIÁRIAS E PASSAGENS</p></td></tr><tr><td><p></p></td><td><p>VOOS NACIONAIS</p></td><td><p>VOOS INTERNACIONAIS</p></td><td><p>DIÁRIAS NACIONAIS</p></td><td><p>DIÁRIAS INTERNACIONAIS</p></td><td><p>TOTAL POR UNIDADE</p></td></tr><tr><td><p>GM</p></td><td><p>R$ 1.112.436,44</p></td><td><p>R$ 8.776,59</p></td><td><p>R$ 353.683,88</p></td><td><p>R$ 13.489,20</p></td><td><p>R$ 1.488.386,09</p></td></tr><tr><td><p>SECEX</p></td><td><p>R$ 254.219,07</p></td><td><p>R$ 42.291,14</p></td><td><p>R$ 123.341,33</p></td><td><p>R$ 91.595,20</p></td><td><p>R$ 511.446,74</p></td></tr><tr><td><p>SNSH</p></td><td><p>R$ 233.596,02</p></td><td><p>R$ 9.651,14</p></td><td><p>R$ 520.721,21</p></td><td><p>R$ 20.812,71</p></td><td><p>R$ 784.781,51</p></td></tr><tr><td><p>SEDEC</p></td><td><p>R$ 260.849,34</p></td><td><p>R$ 9.651,14</p></td><td><p>R$ 125.690,02</p></td><td><p>R$ 20.812,71</p></td><td><p>R$ 417.003,21</p></td></tr><tr><td><p>SDRU</p></td><td><p>R$ 137.832,87</p></td><td><p>R$ 9.651,14</p></td><td><p>R$ 62.014,93</p></td><td><p>R$ 20.812,71</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>SNH</p></td><td><p>R$ 137.832,87</p></td><td><p>R$ 9.651,14</p></td><td><p>R$ 62.014,93</p></td><td><p>R$ 20.812,71</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>SEMOB</p></td><td><p>R$ 137.832,87</p></td><td><p>R$ 9.651,14</p></td><td><p>R$ 62.014,93</p></td><td><p>R$ 20.812,71</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>SNS</p></td><td><p>R$ 137.832,87</p></td><td><p>R$ 9.651,14</p></td><td><p>R$ 62.014,93</p></td><td><p>R$ 20.812,71</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 2.412.432,38</p></td><td><p>R$ 108.974,53</p></td><td><p>R$ 1.371.496,58</p></td><td><p>R$ 229.960,63</p></td><td><p>R$ 4.122.864,11</p></td></tr></table>
+| LIMITES DE GASTOS COM DIÁRIAS E PASSAGENS |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | VOOS NACIONAIS | VOOS INTERNACIONAIS | DIÁRIAS NACIONAIS | DIÁRIAS INTERNACIONAIS | TOTAL POR UNIDADE |
+| GM | R$ 1.112.436,44 | R$ 8.776,59 | R$ 353.683,88 | R$ 13.489,20 | R$ 1.488.386,09 |
+| SECEX | R$ 254.219,07 | R$ 42.291,14 | R$ 123.341,33 | R$ 91.595,20 | R$ 511.446,74 |
+| SNSH | R$ 233.596,02 | R$ 9.651,14 | R$ 520.721,21 | R$ 20.812,71 | R$ 784.781,51 |
+| SEDEC | R$ 260.849,34 | R$ 9.651,14 | R$ 125.690,02 | R$ 20.812,71 | R$ 417.003,21 |
+| SDRU | R$ 137.832,87 | R$ 9.651,14 | R$ 62.014,93 | R$ 20.812,71 | R$ 230.311,64 |
+| SNH | R$ 137.832,87 | R$ 9.651,14 | R$ 62.014,93 | R$ 20.812,71 | R$ 230.311,64 |
+| SEMOB | R$ 137.832,87 | R$ 9.651,14 | R$ 62.014,93 | R$ 20.812,71 | R$ 230.311,64 |
+| SNS | R$ 137.832,87 | R$ 9.651,14 | R$ 62.014,93 | R$ 20.812,71 | R$ 230.311,64 |
+| TOTAL | R$ 2.412.432,38 | R$ 108.974,53 | R$ 1.371.496,58 | R$ 229.960,63 | R$ 4.122.864,11 |

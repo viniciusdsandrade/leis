@@ -59,12 +59,23 @@ Presidente do Conselho
 
 Aprovada na 3ª Reunião Plenária de 2018, realizada em 16 de março de 2018.
 
-<table><tr></tr><tr><td><p>FUNÇÃO</p></td><td><p>CATEGORIA</p></td><td><p>NACIONAIS</p><p>R$</p></td><td><p>DENTRO DO ESTADO DE MINAS GERAIS</p><p>R$</p></td></tr><tr><td><p>Conselheiro</p></td><td><p>Efetivo e suplente</p></td><td><p>R$ 530,00</p></td><td><p>R$ 450,00</p></td></tr><tr><td><p>Delegado seccional e colaborador</p></td><td><p>Delegado seccional e colaborador</p></td><td><p>R$ 430,00</p></td><td><p>Deslocamento para a capital: R$ 430,00</p></td></tr><tr><td></td><td></td><td></td><td><p>Deslocamento para o interior: R$ 290,00</p></td></tr><tr><td><p>Funcionários</p></td><td><p>Ocupante de cargo de chefia e assessoramento</p></td><td><p>R$ 500,00</p></td><td><p>Conforme resolução específica</p></td></tr><tr><td></td><td><p>Demais funcionários</p></td><td><p>R$ 430,00</p></td><td><p>Conforme resolução específica</p></td></tr></table>
+| FUNÇÃO | CATEGORIA | NACIONAIS<br>R$ | DENTRO DO ESTADO DE MINAS GERAIS<br>R$ |
+| --- | --- | --- | --- |
+| Conselheiro | Efetivo e suplente | R$ 530,00 | R$ 450,00 |
+| Delegado seccional e colaborador | Delegado seccional e colaborador | R$ 430,00 | Deslocamento para a capital: R$ 430,00 |
+|  |  |  | Deslocamento para o interior: R$ 290,00 |
+| Funcionários | Ocupante de cargo de chefia e assessoramento | R$ 500,00 | Conforme resolução específica |
+|  | Demais funcionários | R$ 430,00 | Conforme resolução específica |
 
 ## ANEXO II — A)VALORES DE AUXÍLIO DESLOCAMENTO NO ESTADO DE MINAS GERAIS (IDA E VOLTA)
 
-<table><tr></tr><tr><td><p>DISTÂNCIA</p></td><td><p>VALOR UNITÁRIO (R$) QUILÔMETRO DE DISTÂNCIA ENTRE AS CIDADES</p></td></tr><tr><td><p>Até 50 km, considerando o deslocamento de cidade a cidade.</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Acima de 51 km, considerando o deslocamento de cidade a cidade.</p></td><td><p>R$ 1,00</p></td></tr></table>
+| DISTÂNCIA | VALOR UNITÁRIO (R$) QUILÔMETRO DE DISTÂNCIA ENTRE AS CIDADES |
+| --- | --- |
+| Até 50 km, considerando o deslocamento de cidade a cidade. | R$ 0,00 |
+| Acima de 51 km, considerando o deslocamento de cidade a cidade. | R$ 1,00 |
 
 B)AUXÍLIO EMBARQUE E DESEMBARQUE PARA VIAGENS COM DESLOCAMENTO AÉREO
 
-<table><tr></tr><tr><td><p>AUXÍLIO</p></td><td><p>VALOR</p></td></tr><tr><td><p>Para embarque e desembarque realizado no Aeroporto Internacional de Belo Horizonte em Confins.</p></td><td><p>R$ 120,00, por embarque ou desembarque</p></td></tr></table>
+| AUXÍLIO | VALOR |
+| --- | --- |
+| Para embarque e desembarque realizado no Aeroporto Internacional de Belo Horizonte em Confins. | R$ 120,00, por embarque ou desembarque |

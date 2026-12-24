@@ -27,7 +27,9 @@ Altera o Anexo Único do ATO COTEPE/ICMS nº 19/07, que divulga relação dos co
 
 “
 
-<table><tr><td>     <p>      23     </p>    </td>    <td>     <p>      Anglo Ferrous Logística Amapá Ltda     </p>    </td>    <td>     <p>      Anglo Ferrous Logística Amapá Ltda     </p>    </td>    <td>     <p>      Amapá     </p>    </td>   </tr><tr><td>     <p>      24     </p>    </td>    <td>     <p>      Estrada de Ferro Paraná Oeste S/A - FERROESTE     </p>    </td>    <td>     <p>      Estrada de Ferro Paraná Oeste S/A - FERROESTE     </p>    </td>    <td>     <p>      Paraná     </p>    </td>   </tr></table>
+| 23 | Anglo Ferrous Logística Amapá Ltda | Anglo Ferrous Logística Amapá Ltda | Amapá |
+| --- | --- | --- | --- |
+| 24 | Estrada de Ferro Paraná Oeste S/A - FERROESTE | Estrada de Ferro Paraná Oeste S/A - FERROESTE | Paraná |
 
 ”.
 

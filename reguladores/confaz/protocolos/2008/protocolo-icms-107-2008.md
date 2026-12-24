@@ -90,10 +90,20 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 131/12, efeitos a partir de 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Descrição das mercadorias</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>MVA-ST original(%)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>159,34</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Colchões, inclusive Box</p> </td> <td> <p>9404.2</p> </td> <td> <p>88,72</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Travesseiros e pillow</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>95,84</p> </td> </tr></tbody></table>
+| Item | Descrição das mercadorias | NCM/SH | MVA-ST original(%) |
+| --- | --- | --- | --- |
+| 1 | Suportes elásticos para cama | 9404.10.00 | 159,34 |
+| 2 | Colchões, inclusive Box | 9404.2 | 88,72 |
+| 3 | Travesseiros e pillow | 9404.90.00 | 95,84 |
 
 Redação original, efeitos até 31/12/12.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> <td colspan="2"> <p>MVA (%) AJUSTADA CONF. ALÍQUOTA INTERNA NO ESTADO DESTINO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> </tr><tr><td> <p>9404.10.00</p> </td> <td> <p>Suportes elásticos para cama</p> </td> <td> <p>65,86</p> </td> <td> <p>-</p> </td> <td> <p>85,84</p> </td> </tr><tr><td> <p>9404.2</p> </td> <td> <p>Colchões, inclusive Box</p> </td> <td> <p>65,86</p> </td> <td> <p>-</p> </td> <td> <p>85,84</p> </td> </tr><tr><td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e pillow</p> </td> <td> <p>65,86</p> </td> <td> <p>-</p> </td> <td> <p>85,84</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Código NCM/SH</td><td>Descrição</td><td>MVA (%) ORIGINAL</td><td colspan="2">MVA (%) AJUSTADA CONF. ALÍQUOTA INTERNA NO ESTADO DESTINO</td></tr>
+<tr><td></td><td></td><td></td><td>12%</td><td>17%</td></tr>
+<tr><td>9404.10.00</td><td>Suportes elásticos para cama</td><td>65,86</td><td>-</td><td>85,84</td></tr>
+<tr><td>9404.2</td><td>Colchões, inclusive Box</td><td>65,86</td><td>-</td><td>85,84</td></tr>
+<tr><td>9404.90.00</td><td>Travesseiros e pillow</td><td>65,86</td><td>-</td><td>85,84</td></tr>
+</table>

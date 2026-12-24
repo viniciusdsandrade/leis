@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>BA</p> </td> <td> <p>63.023.895/0001-08</p> </td> <td> <p>236.626.609</p> </td> <td> <p>SATURNO GÁS TRADING E SOLUÇÕES LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>33</td><td>BA</td><td>63.023.895/0001-08</td><td>236.626.609</td><td>SATURNO GÁS TRADING E SOLUÇÕES LTDA</td></tr>
+</table>
 
 ”.
 

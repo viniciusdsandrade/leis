@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64519/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64519/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64519"
-sha256_texto: "f36b324e15b57735eb8fc5b45cf119ef54cff38612fb5dd2c70c6e245f69c402"
+sha256_texto: "070269e14decc85c0897b584c350cf18a8c19e4ac33cbc3b5a293975cf30831f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 75, de 25 de maio de 2015
@@ -27,7 +27,15 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon Reserva</p>  		</td>  		<td>  			<p>Mena  			Kaho</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon Varietal</p>  		</td>  		<td>  			<p>Mena  			Kaho</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon Varietal</p>  		</td>  		<td>  			<p>Mena  			Kaho</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>3000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Merlot</p>  		</td>  		<td>  			<p>Mena  			Kaho</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Isabel</p>  		</td>  		<td>  			<p>Mena  			Kaho</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Isabel</p>  		</td>  		<td>  			<p>Mena  			Kaho</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>3000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Fino Moscato</p>  		</td>  		<td>  			<p>Moscatello  			Di Montagna</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon Reserva | Mena Kaho | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon Varietal | Mena Kaho | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon Varietal | Mena Kaho | 2204.29.11 | não retornável | 3000 ml |
+| Vinho Tinto de Mesa Seco Fino Merlot | Mena Kaho | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Isabel | Mena Kaho | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Isabel | Mena Kaho | 2204.29.11 | não retornável | 3000 ml |
+| Vinho Branco de Mesa Seco Fino Moscato | Moscatello Di Montagna | 2204.21.00 | não retornável | 750 ml |
 
 .”
 

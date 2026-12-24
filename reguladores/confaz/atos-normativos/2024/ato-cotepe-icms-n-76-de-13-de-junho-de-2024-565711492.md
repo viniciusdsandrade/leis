@@ -29,7 +29,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>AROMA COFFEE COM. IMP. E EXP. DE CAFE LTDA</p></td>      <td rowspan="1" colspan="1"><p>18.405.047/0004-43</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 19 | AROMA COFFEE COM. IMP. E EXP. DE CAFE LTDA | 18.405.047/0004-43 |
 
 ".
 

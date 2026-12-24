@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71951/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71951"
-sha256_texto: "b5fc1e6c2148332e99e27b7019cd89fc3caee096003b62091fdb88ca2544e82c"
+sha256_texto: "fd41940afacca4f468e8482728dda0bbbfe57380dca69a99e7c98a6a4e647022"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 9, de 29 de fevereiro de 2016
@@ -33,4 +33,14 @@ SÍLVIA MARIA PÁDOVA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720302/2015-11</p>  		</td>  		<td>  			<p>0310100/SIANA000139/2015</p>  		</td>  		<td>  			<p>Auto  			Socorro Guaporé Ltda-EPP</p>  		</td>  		<td>  			<p>03.601.677/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720302/2015-11</p>  		</td>  		<td>  			<p>0310100/SIANA000139/2015</p>  		</td>  		<td>  			<p>Newton  			Carlos Guedes Franco</p>  		</td>  		<td>  			<p>560.134.696-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720302/2015-11</p>  		</td>  		<td>  			<p>0310100/SIANA000139/2015</p>  		</td>  		<td>  			<p>Valdecir  			dos Reis Lima</p>  		</td>  		<td>  			<p>405.865.701-44</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720303/2015-65</p>  		</td>  		<td>  			<p>0310100/SIANA000140/2015</p>  		</td>  		<td>  			<p>Auto  			Socorro Guaporé Ltda-EPP</p>  		</td>  		<td>  			<p>03.601.677/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720303/2015-65</p>  		</td>  		<td>  			<p>0310100/SIANA000140/2015</p>  		</td>  		<td>  			<p>Valdecir  			dos Reis Lima</p>  		</td>  		<td>  			<p>405.865.701-44</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.720301/2015-76</p>  		</td>  		<td>  			<p>0310100/SIANA000138/2015</p>  		</td>  		<td>  			<p>Auto  			Socorro Guaporé Ltda-EPP</p>  		</td>  		<td>  			<p>03.601.677/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.720301/2015-76</p>  		</td>  		<td>  			<p>0310100/SIANA000138/2015</p>  		</td>  		<td>  			<p>Valdecir  			dos Reis Lima</p>  		</td>  		<td>  			<p>405.865.701-44</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08</p>  		</td>  		<td>  			<p>13150.720304/2015-18</p>  		</td>  		<td>  			<p>0310100/SIANA000147/2015</p>  		</td>  		<td>  			<p>Auto  			Socorro Guaporé Ltda-EPP</p>  		</td>  		<td>  			<p>03.601.677/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09</p>  		</td>  		<td>  			<p>13150.720304/2015-18</p>  		</td>  		<td>  			<p>0310100/SIANA000147/2015</p>  		</td>  		<td>  			<p>Valdecir  			dos Reis Lima</p>  		</td>  		<td>  			<p>405.865.701-44</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ Nº |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720302/2015-11 | 0310100/SIANA000139/2015 | Auto Socorro Guaporé Ltda-EPP | 03.601.677/0001-73 |
+| 02 | 13150.720302/2015-11 | 0310100/SIANA000139/2015 | Newton Carlos Guedes Franco | 560.134.696-87 |
+| 03 | 13150.720302/2015-11 | 0310100/SIANA000139/2015 | Valdecir dos Reis Lima | 405.865.701-44 |
+| 04 | 13150.720303/2015-65 | 0310100/SIANA000140/2015 | Auto Socorro Guaporé Ltda-EPP | 03.601.677/0001-73 |
+| 05 | 13150.720303/2015-65 | 0310100/SIANA000140/2015 | Valdecir dos Reis Lima | 405.865.701-44 |
+| 06 | 13150.720301/2015-76 | 0310100/SIANA000138/2015 | Auto Socorro Guaporé Ltda-EPP | 03.601.677/0001-73 |
+| 07 | 13150.720301/2015-76 | 0310100/SIANA000138/2015 | Valdecir dos Reis Lima | 405.865.701-44 |
+| 08 | 13150.720304/2015-18 | 0310100/SIANA000147/2015 | Auto Socorro Guaporé Ltda-EPP | 03.601.677/0001-73 |
+| 09 | 13150.720304/2015-18 | 0310100/SIANA000147/2015 | Valdecir dos Reis Lima | 405.865.701-44 |

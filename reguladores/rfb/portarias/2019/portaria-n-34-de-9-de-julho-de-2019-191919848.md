@@ -23,7 +23,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE - SC, usando da competênci
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, combinado com o art. 15, inciso II do Decreto nº 3.431, de 24 de abril de 2000 e art. 2, inciso II da Resolução CG/REFIS nº 09, de 12 de janeiro de 2001 - inadimplência por três meses consecutivos ou seis alternados, com efeitos a partir de 01 de agosto de 2019, as pessoas jurídicas relacionadas no quadro abaixo, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CONTRIBUINTE</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>81.145.054/0001-47</p></td><td><p>ROSA ADVOGADOS ASSOCIADOS</p></td><td><p>10920.724659/2019-45</p></td></tr><tr><td><p>82.768.565/0001-88</p></td><td><p>IMC - INCORPORADORA EIRELI</p></td><td><p>10920.724658/2019-09</p></td></tr><tr><td><p>83.067.272/0001-36</p></td><td><p>GESSER COMERCIO DE VEICULOS LTDA</p></td><td><p>10920.724660/2019-70</p></td></tr><tr><td><p>85.130.110/0001-20</p></td><td><p>A VENCEDORA COM. DE ROUPAS LTDA</p></td><td><p>10920.724661/2019-14</p></td></tr></table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 81.145.054/0001-47 | ROSA ADVOGADOS ASSOCIADOS | 10920.724659/2019-45 |
+| 82.768.565/0001-88 | IMC - INCORPORADORA EIRELI | 10920.724658/2019-09 |
+| 83.067.272/0001-36 | GESSER COMERCIO DE VEICULOS LTDA | 10920.724660/2019-70 |
+| 85.130.110/0001-20 | A VENCEDORA COM. DE ROUPAS LTDA | 10920.724661/2019-14 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

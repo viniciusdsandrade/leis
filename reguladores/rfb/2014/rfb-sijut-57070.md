@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57070/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57070/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57070"
-sha256_texto: "db5f0e61860de5dd6bf4fd1914735c17287656eac55cbf3220881f259fb779f7"
+sha256_texto: "75fd61bfd0bbb4178d0896c609cb20a1c3d9c95334f2954ffc66d5a7ca29b85d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 284, de 6 de outubro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SP  			DELTA ACESSÓRIOS DE VEÍCULOS LTDA - EPP</p>  		</td>  		<td>  			<p>05.096.858/0001-15</p>  		</td>  		<td>  			<p>19515.720820/2014-53</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| SP DELTA ACESSÓRIOS DE VEÍCULOS LTDA - EPP | 05.096.858/0001-15 | 19515.720820/2014-53 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 34, de 05 de agosto de 2014, publicado no DOU nº 150, de 07 de agosto de 2014, pág. 93, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

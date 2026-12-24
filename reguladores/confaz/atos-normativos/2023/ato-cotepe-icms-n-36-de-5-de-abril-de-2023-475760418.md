@@ -31,7 +31,11 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado do Rio Grande d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO GRANDE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58.</p></td>      <td rowspan="1" colspan="1"><p>SKYDRONES TECNOLOGIA AVIÔNICA S/A</p><p>CNPJ: 12.044.164/0001-08</p><p>IE: 096/3465210</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO GRANDE DO SUL</td></tr>
+<tr><td>58.</td><td>SKYDRONES TECNOLOGIA AVIÔNICA S/A<br>CNPJ: 12.044.164/0001-08<br>IE: 096/3465210</td></tr>
+</table>
 
 ".
 

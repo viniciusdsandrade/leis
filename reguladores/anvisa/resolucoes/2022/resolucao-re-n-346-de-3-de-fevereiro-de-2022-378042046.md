@@ -27,4 +27,7 @@ GUSTAVO MENDES LIMA SANTOS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61.821.344/0001-56</p></td>      <td rowspan="1" colspan="1"><p>25351.369602/2021-62</p></td>      <td rowspan="1" colspan="1"><p>8439910/21-5</p></td>      <td rowspan="1" colspan="1"><p>8451873/21-1</p></td>      <td rowspan="1" colspan="1"><p>12094 - COPEC - Resposta a Ofícios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51.780.468/0001-87</p></td>      <td rowspan="1" colspan="1"><p>25351.331728/2017-92</p></td>      <td rowspan="1" colspan="1"><p>0131983/22-3</p></td>      <td rowspan="1" colspan="1"><p>0151958/22-1</p></td>      <td rowspan="1" colspan="1"><p>12103 - ENSAIOS CLÍNICOS - Análise Simplificada de Emenda Substancial ao Protocolo Clínico</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Desistência** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 61.821.344/0001-56 | 25351.369602/2021-62 | 8439910/21-5 | 8451873/21-1 | 12094 - COPEC - Resposta a Ofícios |
+| 51.780.468/0001-87 | 25351.331728/2017-92 | 0131983/22-3 | 0151958/22-1 | 12103 - ENSAIOS CLÍNICOS - Análise Simplificada de Emenda Substancial ao Protocolo Clínico |

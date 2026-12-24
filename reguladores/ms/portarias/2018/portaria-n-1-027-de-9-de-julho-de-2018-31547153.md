@@ -39,4 +39,8 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CIB-SUS-SP nº 46 de 14 de maio de 2018 e CIB-SUS-SP nº 43 de 07 de maio de 2018</p></td></tr><tr><td><p>UF ORIGEM</p></td><td><p>COD_IBGE_ORIGEM</p></td><td><p>GESTÃO</p></td><td><p>DESC_IBGE_ORIGEM</p></td><td><p>UF_DESTINO</p></td><td><p>COD_IBGE_DESTINO</p></td><td><p>GESTÃO</p></td><td><p>DESC_IBGE_DESTINO</p></td><td><p>VALOR</p></td></tr><tr><td><p>SP</p></td><td><p>351518</p></td><td><p>MUNICIPAL</p></td><td><p>Espírito Santo do Pinhal</p></td><td><p>SP</p></td><td><p>350000</p></td><td><p>ESTADUAL</p></td><td><p>GESTÃO ESTADUAL</p></td><td><p>R$ 53.412,17</p></td></tr><tr><td><p>SP</p></td><td><p>352600</p></td><td><p>MUNICIPAL</p></td><td><p>Junqueirópolis</p></td><td><p>SP</p></td><td><p>351440</p></td><td><p>MUNICIPAL</p></td><td><p>Dracena</p></td><td><p>R$ 26.067,44</p></td></tr></table>
+| CIB-SUS-SP nº 46 de 14 de maio de 2018 e CIB-SUS-SP nº 43 de 07 de maio de 2018 |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UF ORIGEM | COD\_IBGE\_ORIGEM | GESTÃO | DESC\_IBGE\_ORIGEM | UF\_DESTINO | COD\_IBGE\_DESTINO | GESTÃO | DESC\_IBGE\_DESTINO | VALOR |
+| SP | 351518 | MUNICIPAL | Espírito Santo do Pinhal | SP | 350000 | ESTADUAL | GESTÃO ESTADUAL | R$ 53.412,17 |
+| SP | 352600 | MUNICIPAL | Junqueirópolis | SP | 351440 | MUNICIPAL | Dracena | R$ 26.067,44 |

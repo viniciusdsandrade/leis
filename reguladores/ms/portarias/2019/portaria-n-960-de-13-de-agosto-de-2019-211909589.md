@@ -37,19 +37,95 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 Forma de Organização: 52- Outros imunoestimulantes
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.52.002-0 ACETATO DE GLATIRÂMER 40 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>14</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 mês (es)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>G 35</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.52.002-0 ACETATO DE GLATIRÂMER 40 MG INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 14 |
+| Sexo: | Ambos |
+| Idade Mínima | 0 mês (es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | G 35 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 Forma de organização: 50 - Outros Antiepiléticos
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.50.009-2 LEVETIRACETAM 100 MG/ML SOLUÇÃO ORAL (POR FRASCO DE 150 ML)</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>07</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 mês</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.6, G40.7, G40.8</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.50.009-2 LEVETIRACETAM 100 MG/ML SOLUÇÃO ORAL (POR FRASCO DE 150 ML) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 07 |
+| Sexo: | Ambos |
+| Idade Mínima | 0 mês |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.6, G40.7, G40.8 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 Forma de organização: 54 - Outros medicamentos do sistema nervoso
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.54.007-8 CLORIDRATO DE MEMANTINA 10 MG COMPRIMIDO</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>62</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>40 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>G30.0, G30.1, G30.8, F00.0. F00.1, F00.2</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.54.007-8 CLORIDRATO DE MEMANTINA 10 MG COMPRIMIDO |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 62 |
+| Sexo: | Ambos |
+| Idade Mínima | 40 Anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | G30.0, G30.1, G30.8, F00.0. F00.1, F00.2 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 Forma de organização: 63 Produtos diversos para o trato alimentar ou metabolismo
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.63.002-6 BIOTINA 2,5 MG CÁPSULA</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>248</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 mês(es)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>E88.9</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.63.002-6 BIOTINA 2,5 MG CÁPSULA |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 248 |
+| Sexo: | Ambos |
+| Idade Mínima | 0 mês(es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | E88.9 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência setembro de 2019.
 

@@ -27,10 +27,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SAFEI Soluções com Desenvolvimento de Software Ltda</p> </td> <td> <p>08.944.375/0001-11</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1192013, nome: SAFEI PAF ECF, versão: 1.0, código: MD-5: CD9E93C989C9890B8E4BE3C1ABE44F23 *pontodevenda</p> </td> </tr><tr><td> <p>Syscom Informática Ltda</p> </td> <td> <p>86.648.789/0001-07</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0852013, nome: Syscom Ecf, versão: 4.5.0, código: MD-5: 93100584B447056180C5EF2671F4F7E1 *ECF</p> </td> </tr><tr><td> <p>CS9 Sistemas Ltda</p> </td> <td> <p>03.837.809/0001-60</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1152013, nome: CS9 PDV, versão: 5.0.0, código: MD-5: 21776D47D23926E278137C4E61DDA982 *PDV</p> </td> </tr><tr><td> <p>Coerente Slux Tecnologia da Informação Ltda EPP</p> </td> <td> <p>01.486.488/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1202013, nome: Solução Certa, versão: V2.9, código: MD-5: 98D3030A2537E3EA05BBEC43757D87E4 *FrenteDeLoja</p> </td> </tr><tr><td> <p>Proposto Automação Ltda</p> </td> <td> <p>02.970.386/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1342013, nome: Proposto Pista, versão: 15.000, código: MD-5: 512EA84F10F2BDBF180C3B847B6D719E *Pista</p> </td> </tr><tr><td> <p>Internews Sistema de Automação Empresarial Ltda</p> </td> <td> <p>03.955.780/0001-11</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1252013, nome: Internews ECF, versão: 1.22, código: MD-5: 5DC844B9D748C0283F5E35D53E034BD7 *INTERNEWS_ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SAFEI Soluções com Desenvolvimento de Software Ltda | 08.944.375/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL1192013, nome: SAFEI PAF ECF, versão: 1.0, código: MD-5: CD9E93C989C9890B8E4BE3C1ABE44F23 \*pontodevenda |
+| Syscom Informática Ltda | 86.648.789/0001-07 | Laudo de Análise Funcional de PAF-ECF número: POL0852013, nome: Syscom Ecf, versão: 4.5.0, código: MD-5: 93100584B447056180C5EF2671F4F7E1 \*ECF |
+| CS9 Sistemas Ltda | 03.837.809/0001-60 | Laudo de Análise Funcional de PAF-ECF número: POL1152013, nome: CS9 PDV, versão: 5.0.0, código: MD-5: 21776D47D23926E278137C4E61DDA982 \*PDV |
+| Coerente Slux Tecnologia da Informação Ltda EPP | 01.486.488/0001-71 | Laudo de Análise Funcional de PAF-ECF número: POL1202013, nome: Solução Certa, versão: V2.9, código: MD-5: 98D3030A2537E3EA05BBEC43757D87E4 \*FrenteDeLoja |
+| Proposto Automação Ltda | 02.970.386/0001-90 | Laudo de Análise Funcional de PAF-ECF número: POL1342013, nome: Proposto Pista, versão: 15.000, código: MD-5: 512EA84F10F2BDBF180C3B847B6D719E \*Pista |
+| Internews Sistema de Automação Empresarial Ltda | 03.955.780/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL1252013, nome: Internews ECF, versão: 1.22, código: MD-5: 5DC844B9D748C0283F5E35D53E034BD7 \*INTERNEWS\_ECF |
 
 2\. Fundação Universidade Regional de Blumenau - URB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bitbras Desenvolvimento de Sistemas de Informática Ltda ME</p> </td> <td> <p>08.319.216/0001-26</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: URB0142013, nome: SIAL, versão: 2.22.01, código: MD-5: 95daacf842c4e04f30230972f3427c48</p> </td> </tr><tr><td> <p>Zimmermann Comércio de Software</p> </td> <td> <p>04.549.497/0001-52</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: URB0152013, nome: Rz ECF, versão: 1.4.0.0, código: MD-5: 0cc27a781e8ee51741932f2b43eb39d4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bitbras Desenvolvimento de Sistemas de Informática Ltda ME | 08.319.216/0001-26 | Laudo de Análise Funcional de PAF-ECF número: URB0142013, nome: SIAL, versão: 2.22.01, código: MD-5: 95daacf842c4e04f30230972f3427c48 |
+| Zimmermann Comércio de Software | 04.549.497/0001-52 | Laudo de Análise Funcional de PAF-ECF número: URB0152013, nome: Rz ECF, versão: 1.4.0.0, código: MD-5: 0cc27a781e8ee51741932f2b43eb39d4 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

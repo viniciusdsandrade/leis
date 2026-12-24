@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, SUBSTITUTO, no uso de suas atribuições que lhe
 
 **Art. 1º** Fica excluída do Anexo da Portaria nº 4.257/GM/MS, de 27 de dezembro de 2018, publicada no Diário Oficial da União nº 248-A, de 27 de dezembro de 2018, Seção 1, Edição Extra, pág. 3, que habilita o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário do Limite Financeiro da Assistência de Média e Alta Complexidade (MAC), a proposta do município descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000238833201800</p></td><td><p>2.500.000,00</p></td><td><p>81785125</p></td><td><p>2.500.000,00</p></td><td><p>10122201545250001</p></td><td><p>2237253</p></td><td><p>2.500.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | PORTO ALEGRE | FUNDO MUNICIPAL DE SAUDE | 36000238833201800 | 2.500.000,00 | 81785125 | 2.500.000,00 | 10122201545250001 | 2237253 | 2.500.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

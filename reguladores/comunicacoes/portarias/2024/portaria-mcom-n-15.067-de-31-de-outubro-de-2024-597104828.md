@@ -31,8 +31,17 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>REDE NORTE DE COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA | HABILITADA |
+| 2° LUGAR | RÁDIO GUAJARÁ LTDA | HABILITADA |
+| 3° LUGAR | FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA | HABILITADA |
+| 4° LUGAR | REDE NORTE DE COMUNICAÇÃO LTDA. | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 265/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013225/2020-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e REDE NORTE DE COMUNICAÇÃO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 265/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013225/2020-57 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e REDE NORTE DE COMUNICAÇÃO LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

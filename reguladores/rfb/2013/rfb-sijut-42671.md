@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42671/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42671/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42671"
-sha256_texto: "81b349f0515a445b6e6a0b303f66f8d1d1b82e713c37393e3a319771673a8ae3"
+sha256_texto: "984e664e6cf2dc05f6fd255895e7adf5d1a09ef6d868d3b3c2485d6d224ac9f7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 23, de 6 de junho de 2013
@@ -37,4 +37,9 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA    COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE    (mililitros) </p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>13.454.971/0001-53    </p>    </td>    <td>    <p>ALMA DA    SERRA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml    até 670ml </p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>61.576.849/0001-00    </p>    </td>    <td>    <p>ABSINTO    LAUTREC ICE </p>    </td>    <td>    <p>De 181ml    até 375ml </p>    </td>    <td>    <p>2208.90.00    Ex 02</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>57.612.731/0001-05    </p>    </td>    <td>    <p>AUTÊNTICO    (COOLER) </p>    </td>    <td>    <p>De 181ml    até 375ml </p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>61.576.849/0001-00    </p>    </td>    <td>    <p>FOGO    PAULISTA SIGNATURE </p>    </td>    <td>    <p>De 671ml    até 1000ml </p>    </td>    <td>    <p>2208.70.00</p>    </td>    <td>    <p>R</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.454.971/0001-53 | ALMA DA SERRA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 61.576.849/0001-00 | ABSINTO LAUTREC ICE | De 181ml até 375ml | 2208.90.00 Ex 02 | G |
+| 57.612.731/0001-05 | AUTÊNTICO (COOLER) | De 181ml até 375ml | 2206.00.90 | C |
+| 61.576.849/0001-00 | FOGO PAULISTA SIGNATURE | De 671ml até 1000ml | 2208.70.00 | R |

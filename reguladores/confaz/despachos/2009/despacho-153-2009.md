@@ -27,7 +27,20 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 153 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 3 de abril de 2009, torna público que estão habilitados a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     ADD MARK COMÉRCIO E SERVIÇOS DE TECNOLOGIA LTDA.    </p>   </td>   <td>    <p>     50.600.071/0001-01    </p>   </td>   <td>    <p>     Avenida Ceci, 608 B17 - 2° Andar Tamboré    </p>    <p>     Barueri - SP.    </p>    <p>     CEP: 06460-120    </p>   </td>  </tr><tr><td>    <p>     ALCILENE DE SOUZA ARAÚJO    </p>   </td>   <td>    <p>     00.946.652/0001-13    </p>   </td>   <td>    <p>     Rua Bento Ferreira 394, Bairro: Mercês    </p>    <p>     Uberaba - MG.    </p>    <p>     CEP: 38060-240    </p>   </td>  </tr><tr><td>    <p>     BRUNELA DE M. CRISSAFF AUTOMAÇÃO COMERCIAL - ME.    </p>   </td>   <td>    <p>     10.721.846/0001-74    </p>   </td>   <td>    <p>     Rua Francisco Teixeira Reis, n° 483 - Bairro Bela  Vista    </p>    <p>     Bom Jesus do Itabapoana - RJ.    </p>    <p>     CEP: 28.360-000    </p>   </td>  </tr><tr><td>    <p>     CENTERMAQ CENTRAL TÉCNICA DE MÁQUINAS PARA ESCRITÓRIO  LTDA.    </p>   </td>   <td>    <p>     93.456.796/0001-72    </p>   </td>   <td>    <p>     Av. Santo Dal Bosco, 131 - Centro    </p>    <p>     Erechim-RS.    </p>    <p>     CEP: 99700-000    </p>   </td>  </tr><tr><td>    <p>     DIGIMÁQUINAS AUTOMAÇÃO COMERCIAL E                      E SERVIÇOS LTDA.    </p>   </td>   <td>    <p>     01.848.664/0001-78    </p>   </td>   <td>    <p>     Rua Emidio dos Santos, 68, 1° andar, Barbalho    </p>    <p>     Salvador - BA.    </p>    <p>     CEP: 40301-015    </p>   </td>  </tr><tr><td>    <p>     E. M. INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     00.710.029/0001-67    </p>   </td>   <td>    <p>     Avenida Brasília, 2910    </p>    <p>     Pinhalzinho - SC.    </p>    <p>     CEP: 89.870-000    </p>   </td>  </tr><tr><td>    <p>     HELP INFORMÁTICA COMÉRCIO E SERVIÇO LTDA.    </p>   </td>   <td>    <p>     00.767.767/0001-40    </p>   </td>   <td>    <p>     Rua Fausto Cabral, 955 - Bairro Papicu    </p>    <p>     Fortaleza - CE.    </p>    <p>     CEP: 60.175.415    </p>   </td>  </tr><tr><td>    <p>                      LUNACOMP  COMÉRCIO E SERVIÇOS TECNOLOGICOS LTDA ME.    </p>   </td>   <td>    <p>     08.651.650/0001-09    </p>   </td>   <td>    <p>     Rua Piazza, n° 20, 1° andar, Cidade Nova    </p>    <p>     Feira de Santana - BA.    </p>    <p>     CEP: 44053-210    </p>   </td>  </tr><tr><td>    <p>     MDA INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     86.569.423/0001-42    </p>   </td>   <td>    <p>     Rua Pimenta de Pádua, 2384 - Lagoinha    </p>    <p>     São Sebastião do Paraíso - MG    </p>    <p>     CEP: 37.950-000    </p>   </td>  </tr><tr><td>    <p>     MEGATRI INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     05.627.711/0001-04    </p>   </td>   <td>    <p>     Av. Afonso Pena nr 2.548    </p>    <p>     Uberlândia - MG.    </p>   </td>  </tr><tr><td>    <p>     SET SERVIÇOS TÉCNICOS EM INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     23.393.267/0001-91    </p>   </td>   <td>    <p>     Av. Nossa Senhora de Fátima, 2620, Bairro: Carlos  Prates    </p>    <p>     Belo Horizonte - MG.    </p>    <p>     CEP: 30710-020    </p>   </td>  </tr><tr><td>    <p>     VALLOR SOLUÇÕES EM AUTOMAÇÃO LTDA.    </p>   </td>   <td>    <p>     05.641.175/0001-00    </p>   </td>   <td>    <p>     Rua da Bahia, 1176 Lj 04 - Centro    </p>    <p>     Belo Horizonte - MG.    </p>    <p>     CEP: 30160-010    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ADD MARK COMÉRCIO E SERVIÇOS DE TECNOLOGIA LTDA. | 50.600.071/0001-01 | Avenida Ceci, 608 B17 - 2° Andar Tamboré<br>Barueri - SP.<br>CEP: 06460-120 |
+| ALCILENE DE SOUZA ARAÚJO | 00.946.652/0001-13 | Rua Bento Ferreira 394, Bairro: Mercês<br>Uberaba - MG.<br>CEP: 38060-240 |
+| BRUNELA DE M. CRISSAFF AUTOMAÇÃO COMERCIAL - ME. | 10.721.846/0001-74 | Rua Francisco Teixeira Reis, n° 483 - Bairro Bela Vista<br>Bom Jesus do Itabapoana - RJ.<br>CEP: 28.360-000 |
+| CENTERMAQ CENTRAL TÉCNICA DE MÁQUINAS PARA ESCRITÓRIO LTDA. | 93.456.796/0001-72 | Av. Santo Dal Bosco, 131 - Centro<br>Erechim-RS.<br>CEP: 99700-000 |
+| DIGIMÁQUINAS AUTOMAÇÃO COMERCIAL E E SERVIÇOS LTDA. | 01.848.664/0001-78 | Rua Emidio dos Santos, 68, 1° andar, Barbalho<br>Salvador - BA.<br>CEP: 40301-015 |
+| E. M. INFORMÁTICA LTDA. | 00.710.029/0001-67 | Avenida Brasília, 2910<br>Pinhalzinho - SC.<br>CEP: 89.870-000 |
+| HELP INFORMÁTICA COMÉRCIO E SERVIÇO LTDA. | 00.767.767/0001-40 | Rua Fausto Cabral, 955 - Bairro Papicu<br>Fortaleza - CE.<br>CEP: 60.175.415 |
+| LUNACOMP COMÉRCIO E SERVIÇOS TECNOLOGICOS LTDA ME. | 08.651.650/0001-09 | Rua Piazza, n° 20, 1° andar, Cidade Nova<br>Feira de Santana - BA.<br>CEP: 44053-210 |
+| MDA INFORMÁTICA LTDA. | 86.569.423/0001-42 | Rua Pimenta de Pádua, 2384 - Lagoinha<br>São Sebastião do Paraíso - MG<br>CEP: 37.950-000 |
+| MEGATRI INFORMÁTICA LTDA. | 05.627.711/0001-04 | Av. Afonso Pena nr 2.548<br>Uberlândia - MG. |
+| SET SERVIÇOS TÉCNICOS EM INFORMÁTICA LTDA. | 23.393.267/0001-91 | Av. Nossa Senhora de Fátima, 2620, Bairro: Carlos Prates<br>Belo Horizonte - MG.<br>CEP: 30710-020 |
+| VALLOR SOLUÇÕES EM AUTOMAÇÃO LTDA. | 05.641.175/0001-00 | Rua da Bahia, 1176 Lj 04 - Centro<br>Belo Horizonte - MG.<br>CEP: 30160-010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -39,13 +52,18 @@ No Despacho do Secretário-Executivo nº 153, de 18 de junhode 2009, publicado n
 
 “...
 
-<table><tr><td>    <p>     SET SERVIÇOS TÉCNICOS EM INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     23.393.267/0001-91    </p>   </td>   <td>    <p>     Av. Nossa Senhora de Fátima, 2620, Bairro: Carlos  Prates    </p>    <p>     Belo Horizonte - MG.    </p>    <p>     CEP: 30710-020    </p>   </td>  </tr><tr><td>    <p>     VALLOR SOLUÇÕES EM AUTOMAÇÃO LTDA.    </p>   </td>   <td>    <p>     05.641.175/0001-00    </p>   </td>   <td>    <p>     Rua da Bahia, 1176 Lj 04 - Centro    </p>    <p>     Belo Horizonte - MG.    </p>    <p>     CEP: 30160-010    </p>   </td>  </tr><tr><td>    <p>     VIDEOMAR REDE NORDESTE SA.    </p>   </td>   <td>    <p>     63.356.042/0001-80    </p>   </td>   <td>    <p>     Rua Leonardo Mota, 2301 Dionísio Torres    </p>    <p>     Fortaleza - CE.    </p>   </td>  </tr></table>
+| SET SERVIÇOS TÉCNICOS EM INFORMÁTICA LTDA. | 23.393.267/0001-91 | Av. Nossa Senhora de Fátima, 2620, Bairro: Carlos Prates<br>Belo Horizonte - MG.<br>CEP: 30710-020 |
+| --- | --- | --- |
+| VALLOR SOLUÇÕES EM AUTOMAÇÃO LTDA. | 05.641.175/0001-00 | Rua da Bahia, 1176 Lj 04 - Centro<br>Belo Horizonte - MG.<br>CEP: 30160-010 |
+| VIDEOMAR REDE NORDESTE SA. | 63.356.042/0001-80 | Rua Leonardo Mota, 2301 Dionísio Torres<br>Fortaleza - CE. |
 
 ...”,
 
 **leia-se:** “...
 
-<table><tr><td>    <p>     SET SERVIÇOS TÉCNICOS EM INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     23.393.267/0001-91    </p>   </td>   <td>    <p>     Av. Nossa Senhora de Fátima, 2620, Bairro: Carlos  Prates    </p>    <p>     Belo Horizonte - MG.    </p>    <p>     CEP: 30710-020    </p>   </td>  </tr><tr><td>    <p>     VALLOR SOLUÇÕES EM AUTOMAÇÃO LTDA.    </p>   </td>   <td>    <p>     05.641.175/0001-00    </p>   </td>   <td>    <p>     Rua da Bahia, 1176 Lj 04 - Centro    </p>    <p>     Belo Horizonte - MG.    </p>    <p>     CEP: 30160-010    </p>   </td>  </tr></table>
+| SET SERVIÇOS TÉCNICOS EM INFORMÁTICA LTDA. | 23.393.267/0001-91 | Av. Nossa Senhora de Fátima, 2620, Bairro: Carlos Prates<br>Belo Horizonte - MG.<br>CEP: 30710-020 |
+| --- | --- | --- |
+| VALLOR SOLUÇÕES EM AUTOMAÇÃO LTDA. | 05.641.175/0001-00 | Rua da Bahia, 1176 Lj 04 - Centro<br>Belo Horizonte - MG.<br>CEP: 30160-010 |
 
 ...”.
 

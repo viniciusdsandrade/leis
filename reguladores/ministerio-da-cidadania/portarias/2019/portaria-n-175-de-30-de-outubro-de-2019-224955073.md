@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.101766/2019-41:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>ILHA DE CHAMPRONA</p></td><td><p>XIQUE-XIQUE</p></td><td><p>BA</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| ILHA DE CHAMPRONA | XIQUE-XIQUE | BA |
 
 **Art.2º** - Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.772, às fls. 194.
 

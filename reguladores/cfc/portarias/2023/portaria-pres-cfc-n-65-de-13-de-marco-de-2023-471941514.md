@@ -25,13 +25,41 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribui
 
 SUPLEMENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03</p></td>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>241.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>Funcionários - diárias</p></td>      <td rowspan="1" colspan="1"><p>157.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>Conselheiros - diárias</p></td>      <td rowspan="1" colspan="1"><p>16.380,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores - diárias</p></td>      <td rowspan="1" colspan="1"><p>68.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04</p></td>      <td rowspan="1" colspan="1"><p>Passagens</p></td>      <td rowspan="1" colspan="1"><p>405.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>Funcionários - passagens</p></td>      <td rowspan="1" colspan="1"><p>197.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>Conselheiros - passagens</p></td>      <td rowspan="1" colspan="1"><p>26.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores - passagens</p></td>      <td rowspan="1" colspan="1"><p>182.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>646.630,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>646.630,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>646.630,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>646.630,00</td></tr>
+<tr><td>6.3.1.3.02.03</td><td>Diárias</td><td>241.630,00</td></tr>
+<tr><td>6.3.1.3.02.03.001</td><td>Funcionários - diárias</td><td>157.000,00</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>Conselheiros - diárias</td><td>16.380,00</td></tr>
+<tr><td>6.3.1.3.02.03.003</td><td>Colaboradores - diárias</td><td>68.250,00</td></tr>
+<tr><td>6.3.1.3.02.04</td><td>Passagens</td><td>405.000,00</td></tr>
+<tr><td>6.3.1.3.02.04.001</td><td>Funcionários - passagens</td><td>197.000,00</td></tr>
+<tr><td>6.3.1.3.02.04.002</td><td>Conselheiros - passagens</td><td>26.000,00</td></tr>
+<tr><td>6.3.1.3.02.04.003</td><td>Colaboradores - passagens</td><td>182.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>646.630,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>220.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>220.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.011</p></td>      <td rowspan="1" colspan="1"><p>Seleção, treinamento e org/aplicação de exames</p></td>      <td rowspan="1" colspan="1"><p>220.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5</p></td>      <td rowspan="1" colspan="1"><p>Transferências correntes</p></td>      <td rowspan="1" colspan="1"><p>426.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências correntes</p></td>      <td rowspan="1" colspan="1"><p>426.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>426.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>646.630,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>646.630,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>646.630,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>220.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>220.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.011</td><td>Seleção, treinamento e org/aplicação de exames</td><td>220.000,00</td></tr>
+<tr><td>6.3.1.5</td><td>Transferências correntes</td><td>426.630,00</td></tr>
+<tr><td>6.3.1.5.01</td><td>Transferências correntes</td><td>426.630,00</td></tr>
+<tr><td>6.3.1.5.01.01.001</td><td>Subvenções</td><td>426.630,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>646.630,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 13 de março de 2023.
 

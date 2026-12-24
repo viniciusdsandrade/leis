@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48555/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48555/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48555"
-sha256_texto: "62000dc3c365e77557ccaba36d61bf58019ff070ce11420f7e391059c88e1e17"
+sha256_texto: "34f813cf92810ee8661620659bd95f66e53f3e9498be167eaed313e98300b3c7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 150, de 10 de dezembro de 2013
@@ -25,7 +25,11 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso das atribui�
 
 **Art. 1º** - A ANULAÇÃO das inscrições abaixo especificadas, no Cadastro Pessoa Física, por motivo de vício documental:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO    FISCAL Nº </p>    </td>    <td>    <p>TITULAR </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>12448.730937/2013-66 </p>    </td>    <td>    <p>ANDERSON BORGES SILVA </p>    </td>    <td>    <p>035.013.187-23 </p>    </td>   </tr>   <tr>    <td>    <p>12448.730935/2013-77 </p>    </td>    <td>    <p>LILIANE ROCHA NEVES </p>    </td>    <td>    <p>035.013.167-80 </p>    </td>   </tr>   <tr>    <td>    <p>12448.730934/2013-22 </p>    </td>    <td>    <p>JORGE PEREIRA VARGAS </p>    </td>    <td>    <p>035.016.417-70 </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO FISCAL Nº | TITULAR | CPF |
+| --- | --- | --- |
+| 12448.730937/2013-66 | ANDERSON BORGES SILVA | 035.013.187-23 |
+| 12448.730935/2013-77 | LILIANE ROCHA NEVES | 035.013.167-80 |
+| 12448.730934/2013-22 | JORGE PEREIRA VARGAS | 035.016.417-70 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

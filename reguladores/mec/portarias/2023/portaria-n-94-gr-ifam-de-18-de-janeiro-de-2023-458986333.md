@@ -21,7 +21,10 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** Criar na Estrutura Organizacional do Campus Manaus Centro do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - CMC/IFAM, as Coordenações, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Vinculação</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Demandas de Manutenção</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Administração e Manutenção - GAM</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Obras e Serviços de Engenharia</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Administração e Manutenção - GAM</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Vinculação | Código |
+| --- | --- | --- |
+| Coordenação de Demandas de Manutenção | Gerência de Administração e Manutenção - GAM | FG-02 |
+| Coordenação de Obras e Serviços de Engenharia | Gerência de Administração e Manutenção - GAM | FG-02 |
 
 **Art. 2º** Compete à Coordenação de Demandas de Manutenção:
 

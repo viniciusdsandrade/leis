@@ -31,4 +31,7 @@ RESULTADO FINAL
 
 CURSO/DISCIPLINA: Informática - 40H
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE TÍTULOS</p><p>(PESO 4)</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE DESEMPENHO DIDÁTICO (PESO 6)</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO TOTAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07/2024</p></td>      <td rowspan="1" colspan="1"><p>FELIPE CABRAL VIANA</p></td>      <td rowspan="1" colspan="1"><p>53,25</p></td>      <td rowspan="1" colspan="1"><p>91,00</p></td>      <td rowspan="1" colspan="1"><p>75,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/2024</p></td>      <td rowspan="1" colspan="1"><p>ANTONIO MARCIO MENDONÇA CARMO</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>77,67</p></td>      <td rowspan="1" colspan="1"><p>71,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | CANDIDATO | PROVA DE TÍTULOS<br>(PESO 4) | PROVA DE DESEMPENHO DIDÁTICO (PESO 6) | PONTUAÇÃO TOTAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| 07/2024 | FELIPE CABRAL VIANA | 53,25 | 91,00 | 75,90 | 1º |
+| 06/2024 | ANTONIO MARCIO MENDONÇA CARMO | 62,00 | 77,67 | 71,40 | 2º |

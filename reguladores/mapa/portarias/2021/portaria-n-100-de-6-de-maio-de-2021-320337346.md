@@ -27,4 +27,8 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME NOVELLO</p></td>      <td rowspan="1" colspan="1"><p>17636</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARIANA POLESSO MAZZUCHINI</p></td>      <td rowspan="1" colspan="1"><p>18413</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINICIUS DE SOUZA ISQUIERDO</p></td>      <td rowspan="1" colspan="1"><p>16803</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| GUILHERME NOVELLO | 17636 | RS |
+| MARIANA POLESSO MAZZUCHINI | 18413 | RS |
+| VINICIUS DE SOUZA ISQUIERDO | 16803 | RS |

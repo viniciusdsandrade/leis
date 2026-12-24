@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48197/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48197/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48197"
-sha256_texto: "9491b680e6b7ec0455a3120ff2f7552f30026576d5c41b7fcefc636165c7c85f"
+sha256_texto: "4b2c16116680af9915ab2687611bf435a12e7f7c199c590b544895dd12bbd05c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 8, de 28 de novembro de 2013
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>85.090.967/0001-64</p>    </td>   </tr>  </table>
+85.090.967/0001-64

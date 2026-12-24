@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53894"
-sha256_texto: "bb51aab9d9bb8de6487c67da3d185bf12d5485e22b78e62a9dd7f615322b9c0a"
+sha256_texto: "0ae5bc67db96a3002b365450a40105bcf7f9a302e7fea35c8e7e44ef5e73601a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 192, de 1º de julho de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALPHA  			IMPORTAÇÃO E EXPORTAÇÃO DE  			ELETROELETRÔNICOS LTDA.</p>  		</td>  		<td>  			<p>04.898.091/0001-85</p>  		</td>  		<td>  			<p>19515.720678/2014-44</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ALPHA IMPORTAÇÃO E EXPORTAÇÃO DE ELETROELETRÔNICOS LTDA. | 04.898.091/0001-85 | 19515.720678/2014-44 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.470, de 2014.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64089/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64089/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64089"
-sha256_texto: "cbafc0415a2cfc0d4f7112e7a3ae546ff4a6f65c5986c2af95cf1f760ebfecc0"
+sha256_texto: "0aad281c44f5860b8a1e274f399988e9a5573b3ca5b595a2a58c5dc5f979a23c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 18, de 30 de abril de 2015
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL em Nova Iguaçu, no uso das atribuiçõe
 
 **Art. 1º** Incluir no Registro de Ajudante de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			EDUARDO DE MELO GOMES</p>  		</td>  		<td>  			<p>044.205.427-05</p>  		</td>  		<td>  			<p>10735.723067/2014-99</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			PEÇANHA RODRIGUES</p>  		</td>  		<td>  			<p>131.714.897-59</p>  		</td>  		<td>  			<p>10735.723068/2014-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIANO  			FERREIRA</p>  		</td>  		<td>  			<p>077.209.487-00</p>  		</td>  		<td>  			<p>10735.722433/2014-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HUGO  			LEONARDO GOMES GONÇALVES</p>  		</td>  		<td>  			<p>114.996.277-18</p>  		</td>  		<td>  			<p>10735.721811/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KARLA  			E SILVA FERNANDES</p>  		</td>  		<td>  			<p>023.776.887-99</p>  		</td>  		<td>  			<p>10074.722044/2013-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODRIGO  			ROMERO MARINS DOS SANTOS</p>  		</td>  		<td>  			<p>102.369.337-28</p>  		</td>  		<td>  			<p>10735.722434/2014-37</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| CARLOS EDUARDO DE MELO GOMES | 044.205.427-05 | 10735.723067/2014-99 |
+| CARLOS PEÇANHA RODRIGUES | 131.714.897-59 | 10735.723068/2014-33 |
+| FABIANO FERREIRA | 077.209.487-00 | 10735.722433/2014-92 |
+| HUGO LEONARDO GOMES GONÇALVES | 114.996.277-18 | 10735.721811/2014-11 |
+| KARLA E SILVA FERNANDES | 023.776.887-99 | 10074.722044/2013-15 |
+| RODRIGO ROMERO MARINS DOS SANTOS | 102.369.337-28 | 10735.722434/2014-37 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

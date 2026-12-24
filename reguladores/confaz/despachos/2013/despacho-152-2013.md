@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 152 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>ECCO DO BRASIL INFORMÁTICA E ELETRÔNICOS LTDA</p> </td> <td> <p>05.827.094/0008-67</p> </td> <td> <p>Av. Pierre Simon de Laplace, 901 Modulo 6</p> <p>Bairro: Techno Park</p> <p>Campinas - SP</p> <p>CEP: 13.069-320</p> </td> </tr><tr><td> <p>VICCENSON GIACOMO SERAFIM DE OLIVEIRA 08619915673</p> </td> <td> <p>13.873.053/0001-69</p> </td> <td> <p>AV. Laranjeiras nº 25 Loja</p> <p>Bairro: Laranjeiras</p> <p>Betim-MG</p> <p>CEP: 32.676-352</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ECCO DO BRASIL INFORMÁTICA E ELETRÔNICOS LTDA | 05.827.094/0008-67 | Av. Pierre Simon de Laplace, 901 Modulo 6<br>Bairro: Techno Park<br>Campinas - SP<br>CEP: 13.069-320 |
+| VICCENSON GIACOMO SERAFIM DE OLIVEIRA 08619915673 | 13.873.053/0001-69 | AV. Laranjeiras nº 25 Loja<br>Bairro: Laranjeiras<br>Betim-MG<br>CEP: 32.676-352 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

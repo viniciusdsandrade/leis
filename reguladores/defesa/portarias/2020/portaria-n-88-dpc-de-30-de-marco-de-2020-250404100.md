@@ -23,7 +23,9 @@ O DIRETOR DE PORTOS E COSTAS, no uso das atribuições que lhe são conferidas p
 
 Art. 1oDispensar da obrigatoriedade do Serviço de Praticagem a embarcação empregada na navegação de apoio marítimo, abaixo listada, comandada pelo Capitão de Longo Curso CELESTINO NUNES DE OLIVEIRA NETO (CIR: 021P2001129649) e pelo Capitão de Longo Curso ROBERTO FONSECA DE ARAUJO (CIR: 021P2001168865), com arqueação bruta (AB) acima de 3.000 e menor ou igual a 5.000, que atende ao preconizado no inciso 5, da alínea c, do item 0404 das Normas da Autoridade Marítima para o Serviço da Praticagem - NORMAM-12/DPC (1aRevisão):
 
-<table><tr></tr><tr><td><p>NOME DA EMBARCAÇÃO</p></td><td><p>NÚMERO DE INSCRIÇÃO</p></td><td><p>LOCAL DE INSCRIÇÃO</p></td><td><p>PORTOS DE OPERAÇÃO AUTORIZADOS</p></td></tr><tr><td><p>OSTREIRO</p></td><td><p>381E011348</p></td><td><p>Capitania dos Portos do Rio de Janeiro</p></td><td><p>Açu (RJ)</p></td></tr></table>
+| NOME DA EMBARCAÇÃO | NÚMERO DE INSCRIÇÃO | LOCAL DE INSCRIÇÃO | PORTOS DE OPERAÇÃO AUTORIZADOS |
+| --- | --- | --- | --- |
+| OSTREIRO | 381E011348 | Capitania dos Portos do Rio de Janeiro | Açu (RJ) |
 
 Art. 2oA dispensa da obrigatoriedade do Serviço de Praticagem está limitada aos portos e terminais mencionados, devendo ser respeitadas as restrições operacionais e características dos respectivos portos e terminais.
 

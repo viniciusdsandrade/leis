@@ -93,7 +93,27 @@ LUCAS FERRAZ
 
 24\. Em 25 de fevereiro de 2022, foi publicada a Resolução GECEX n o 303, de 23 de fevereiro de 2022, que prorrogou a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de calçados, comumente classificadas nas posições 6402 a 6405 da NCM, originárias da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por par, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo (em US$/par)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Apache Footwear Ltd</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Apache Qingxin</p></td>      <td rowspan="1" colspan="1"><p>10,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Long Fa Shoes Industrial (Huizhou) Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Long Yue Shoes Industrial (Huizhou) Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dong Guan Pou Chen Footwear Company Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dongguan Yue Sheng Footwear Company Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DongGuan Yue Yuan Footwear Products Co., Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ruijin Pou Yuen Footwear Development Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Shang Gao Yisen Industry Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Yangxin Poujia Footwear Company Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Yangxin Poushun Sporting Goods Company Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Yue Yuen (An Fu) Footwear Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zhong Shan Pou Hung Footwear Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zhong Shan Xin Zhan Shoes Factory</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zhong Xiang Yue Shen Sporting Goods Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Zhuhai Special Economic Zone Yueyuan Industrial Limited</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Yangzhou Bao Yi Footwear Co. Ltd.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Qingdao Taekwang Shoes Co., Ltd</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>10,22</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/par) |
+| --- | --- | --- |
+| China | Apache Footwear Ltd | 0 |
+|  | Apache Qingxin | 10,22 |
+|  | Long Fa Shoes Industrial (Huizhou) Co., Ltd. |  |
+|  | Long Yue Shoes Industrial (Huizhou) Co. Ltd. |  |
+|  | Dong Guan Pou Chen Footwear Company Limited |  |
+|  | Dongguan Yue Sheng Footwear Company Limited |  |
+|  | DongGuan Yue Yuan Footwear Products Co., Ltd. |  |
+|  | Ruijin Pou Yuen Footwear Development Co. Ltd. |  |
+|  | Shang Gao Yisen Industry Co. Ltd. |  |
+|  | Yangxin Poujia Footwear Company Limited |  |
+|  | Yangxin Poushun Sporting Goods Company Limited |  |
+|  | Yue Yuen (An Fu) Footwear Co. Ltd. |  |
+|  | Zhong Shan Pou Hung Footwear Co. Ltd. |  |
+|  | Zhong Shan Xin Zhan Shoes Factory |  |
+|  | Zhong Xiang Yue Shen Sporting Goods Co. Ltd. |  |
+|  | Zhuhai Special Economic Zone Yueyuan Industrial Limited |  |
+|  | Yangzhou Bao Yi Footwear Co. Ltd. |  |
+|  | Qingdao Taekwang Shoes Co., Ltd |  |
+|  | Demais empresas | 10,22 |
 
 25\. A supracitada resolução estabelece em seu art. 2º que o direito antidumping não se aplica aos produtos:
 

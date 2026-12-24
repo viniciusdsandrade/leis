@@ -23,7 +23,11 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO (SECAT) 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>66.124.801/0001-77</p></td><td><p>E Z F Multimarcas Ltda.</p></td><td><p>16020.720204/2018-08</p></td><td><p>01/07/2018</p></td></tr><tr><td><p>62.858.154/0001-76</p></td><td><p>Transportadora Abivar Ltda.</p></td><td><p>16020.720211/2018-00</p></td><td><p>01/07/2018</p></td></tr><tr><td><p>59.270.363/0001-90</p></td><td><p>Masters Executive English Comércio de Livros Ltda.</p></td><td><p>16020.720210/2018-57</p></td><td><p>01/07/2018</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 66.124.801/0001-77 | E Z F Multimarcas Ltda. | 16020.720204/2018-08 | 01/07/2018 |
+| 62.858.154/0001-76 | Transportadora Abivar Ltda. | 16020.720211/2018-00 | 01/07/2018 |
+| 59.270.363/0001-90 | Masters Executive English Comércio de Livros Ltda. | 16020.720210/2018-57 | 01/07/2018 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

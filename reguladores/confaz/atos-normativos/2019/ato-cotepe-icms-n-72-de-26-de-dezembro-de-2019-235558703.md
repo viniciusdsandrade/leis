@@ -31,4 +31,12 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: BAHIA</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>BA</p></td><td><p>33.000.167/0236-67</p></td><td><p>002.604.576</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>BA</p></td><td><p>33.000.167/0237-48</p></td><td><p>014.699.614</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>BA</p></td><td><p>33.000.167/1122-52</p></td><td><p>000.950.123</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>BA</p></td><td><p>33.000.167/0143-23</p></td><td><p>009.073.803</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>33.000.167/0024-06</p></td><td><p>065.636.403</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>33.000.167/0230-71</p></td><td><p>010.578.478</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: BAHIA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | BA | 33.000.167/0236-67 | 002.604.576 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | BA | 33.000.167/0237-48 | 014.699.614 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 3 | BA | 33.000.167/1122-52 | 000.950.123 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 4 | BA | 33.000.167/0143-23 | 009.073.803 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 5 | BA | 33.000.167/0024-06 | 065.636.403 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 6 | BA | 33.000.167/0230-71 | 010.578.478 | PETROLEO BRASILEIRO S/A - PETROBRAS |

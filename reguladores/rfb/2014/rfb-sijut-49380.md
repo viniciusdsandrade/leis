@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49380/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49380/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49380"
-sha256_texto: "af636a0d6e7b221586781ed8aee4eb5f8d2c72c2c1b5c6c44222d1186cb51481"
+sha256_texto: "8456914efb13ed74219dcc4d8d963d09ae8016ada8c04a61fd64147aa7c48a93"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 12, de 20 de janeiro de 2014
@@ -25,6 +25,16 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1.Autorizar o fornecimento de 1.275.750(um milhão, duzentos e setenta e cinco mil, setecentos e cinquenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>BLACK    &amp; WHITE</p>    </td>    <td>    <p>Caixas de    6 garrafas de 1.000 ml, 40 GL,idade até 8 anos</p>    </td>    <td>    <p>280.170</p>    </td>   </tr>   <tr>    <td>    <p>BUCHANAN'S    AGED 12 YEARS</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 12 anos</p>    </td>    <td>    <p>11.940</p>    </td>   </tr>   <tr>    <td>    <p>JW BLACK    LABEL</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 12 anos</p>    </td>    <td>    <p>39.780</p>    </td>   </tr>   <tr>    <td>    <p>JW RED LABEL</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 8 anos</p>    </td>    <td>    <p>509.400</p>    </td>   </tr>   <tr>    <td>    <p>JW RED LABEL</p>    </td>    <td>    <p>Caixas de    24 garrafas de 500 ml, 40 GL,idade até 8 anos</p>    </td>    <td>    <p>26.520</p>    </td>   </tr>   <tr>    <td>    <p>LOGAN</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 12 anos</p>    </td>    <td>    <p>8.160</p>    </td>   </tr>   <tr>    <td>    <p>GRAN OLD    PARR</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 12 anos</p>    </td>    <td>    <p>165.600</p>    </td>   </tr>   <tr>    <td>    <p>VAT 69</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 8 anos</p>    </td>    <td>    <p>29.160</p>    </td>   </tr>   <tr>    <td>    <p>WHITE    HORSE FINE OLD SCOTCH WHISKY</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1.000 ml, 40 GL,idade até 8 anos</p>    </td>    <td>    <p>205.020</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| BLACK &amp; WHITE | Caixas de 6 garrafas de 1.000 ml, 40 GL,idade até 8 anos | 280.170 |
+| BUCHANAN'S AGED 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 12 anos | 11.940 |
+| JW BLACK LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 12 anos | 39.780 |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 8 anos | 509.400 |
+| JW RED LABEL | Caixas de 24 garrafas de 500 ml, 40 GL,idade até 8 anos | 26.520 |
+| LOGAN | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 12 anos | 8.160 |
+| GRAN OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 12 anos | 165.600 |
+| VAT 69 | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 8 anos | 29.160 |
+| WHITE HORSE FINE OLD SCOTCH WHISKY | Caixas de 12 garrafas de 1.000 ml, 40 GL,idade até 8 anos | 205.020 |
 
 DANIEL DE SOUZA TRIGUEIRO

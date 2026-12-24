@@ -37,14 +37,40 @@ TATIANA BARBOSA DE ALVARENGA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p></p><p>META INSTITUCIONAL GLOBAL DO MINISTÉRIO DA MULHER, DA FAMÍLIA E DOS DIREITOS HUMANOS</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Fórmula de Cálculo</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista (anual)</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista 1ª etapa (março 2022 a setembro 2022)</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista 2ª etapa (setembro 2022 a março 2023)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fortalecimento Institucional</p></td>      <td rowspan="1" colspan="1"><p>Média aritmética dos resultados alcançados nas metas institucionais intermediárias</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">META INSTITUCIONAL GLOBAL DO MINISTÉRIO DA MULHER, DA FAMÍLIA E DOS DIREITOS HUMANOS</td></tr>
+<tr><td>Descrição</td><td>Fórmula de Cálculo</td><td>Unidade de Medida</td><td>Meta Prevista (anual)</td><td>Meta Prevista 1ª etapa (março 2022 a setembro 2022)</td><td>Meta Prevista 2ª etapa (setembro 2022 a março 2023)</td></tr>
+<tr><td>Fortalecimento Institucional</td><td>Média aritmética dos resultados alcançados nas metas institucionais intermediárias</td><td>Percentual</td><td>100%</td><td>50%</td><td>50%</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>METAS INSTITUCIONAIS INTERMEDIÁRIAS DO</p><p>MINISTÉRIO DA MULHER, DA FAMÍLIA E DOS DIREITOS HUMANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Finalidade</p></td>      <td rowspan="1" colspan="1"><p>Fórmula de Cálculo</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista 1ª etapa (março 2022 a setembro 2022)</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista 2ª etapa (setembro 2022 a março 2023)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Intermediária Realizada</p></td>      <td rowspan="1" colspan="1"><p>Avaliação Estratégica MMFDH</p></td>      <td rowspan="1" colspan="1"><p>Monitoramento dos indicadores estratégicos realizado</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Intermediária Realizada</p></td>      <td rowspan="1" colspan="1"><p>Implementação do Programa de Integridade</p></td>      <td rowspan="1" colspan="1"><p>Somatório (Adesão institucional às ações de Treinamento e Comunicação=50% + Planos de tratamento de riscos unidades finalísticas=50%)</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Intermediária Realizada</p></td>      <td rowspan="1" colspan="1"><p>Ações de Desenvolvimento, Capacitação ou Treinamento</p></td>      <td rowspan="1" colspan="1"><p>Número de participações nas ações de desenvolvimento, capacitação ou treinamento</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">METAS INSTITUCIONAIS INTERMEDIÁRIAS DO<br>MINISTÉRIO DA MULHER, DA FAMÍLIA E DOS DIREITOS HUMANOS</td></tr>
+<tr><td>Indicador</td><td>Finalidade</td><td>Fórmula de Cálculo</td><td>Unidade de Medida</td><td>Meta Prevista 1ª etapa (março 2022 a setembro 2022)</td><td>Meta Prevista 2ª etapa (setembro 2022 a março 2023)</td></tr>
+<tr><td>Meta Intermediária Realizada</td><td>Avaliação Estratégica MMFDH</td><td>Monitoramento dos indicadores estratégicos realizado</td><td>Unidade</td><td>2</td><td>2</td></tr>
+<tr><td>Meta Intermediária Realizada</td><td>Implementação do Programa de Integridade</td><td>Somatório (Adesão institucional às ações de Treinamento e Comunicação=50% + Planos de tratamento de riscos unidades finalísticas=50%)</td><td>Percentual</td><td>30%</td><td>70%</td></tr>
+<tr><td>Meta Intermediária Realizada</td><td>Ações de Desenvolvimento, Capacitação ou Treinamento</td><td>Número de participações nas ações de desenvolvimento, capacitação ou treinamento</td><td>Unidade</td><td>600</td><td>600</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>REFERENCIAL DE INFORMAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação Estratégica MMFDH</p></td>      <td rowspan="1" colspan="1"><p>00135.207928/2020-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Integridade</p></td>      <td rowspan="1" colspan="1"><p> https://www.mdh.gov.br/todas-as-noticias/2019/junho/ministerio-lanca-plano-de-integridade-visando-o-combate-a-corrupcao </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações de Desenvolvimento, Capacitação ou Treinamento</p></td>      <td rowspan="1" colspan="1"><p>00135.217406/2020-56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">REFERENCIAL DE INFORMAÇÃO</td></tr>
+<tr><td>Avaliação Estratégica MMFDH</td><td>00135.207928/2020-40</td></tr>
+<tr><td>Programa de Integridade</td><td>https://www.mdh.gov.br/todas-as-noticias/2019/junho/ministerio-lanca-plano-de-integridade-visando-o-combate-a-corrupcao</td></tr>
+<tr><td>Ações de Desenvolvimento, Capacitação ou Treinamento</td><td>00135.217406/2020-56</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual Alcançado (%)</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Atribuída à Meta Global (MG)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75 &lt; X £100%</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65 &lt; X £ 75%</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55 &lt; X £ 65%</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45 &lt; X £ 55%</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35 &lt; X £ 45%</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 &lt; X £ 35%</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 &lt; X £ 25%</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>    </tbody>   </table>
+| Percentual Alcançado (%) | Pontuação Atribuída à Meta Global (MG) |
+| --- | --- |
+| 75 &lt; X £100% | 80 |
+| 65 &lt; X £ 75% | 70 |
+| 55 &lt; X £ 65% | 60 |
+| 45 &lt; X £ 55% | 51 |
+| 35 &lt; X £ 45% | 42 |
+| 25 &lt; X £ 35% | 33 |
+| 0 &lt; X £ 25% | 24 |

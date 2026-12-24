@@ -31,7 +31,29 @@ ROGÉRIO CERON DE OLIVEIRA
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>209</p></td>      <td rowspan="1" colspan="1"><p>419</p></td>      <td rowspan="1" colspan="1"><p>628</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura e Pecuária</p></td>      <td rowspan="1" colspan="1"><p>313</p></td>      <td rowspan="1" colspan="1"><p>626</p></td>      <td rowspan="1" colspan="1"><p>939</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>733</p></td>      <td rowspan="1" colspan="1"><p>1.467</p></td>      <td rowspan="1" colspan="1"><p>2.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>6.833</p></td>      <td rowspan="1" colspan="1"><p>13.667</p></td>      <td rowspan="1" colspan="1"><p>20.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>933</p></td>      <td rowspan="1" colspan="1"><p>1.867</p></td>      <td rowspan="1" colspan="1"><p>2.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>6.945</p></td>      <td rowspan="1" colspan="1"><p>13.889</p></td>      <td rowspan="1" colspan="1"><p>20.834</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>      <td rowspan="1" colspan="1"><p>2.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37000 Controladoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>333</p></td>      <td rowspan="1" colspan="1"><p>667</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério dos Transportes</p></td>      <td rowspan="1" colspan="1"><p>6.626</p></td>      <td rowspan="1" colspan="1"><p>13.252</p></td>      <td rowspan="1" colspan="1"><p>19.878</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>702</p></td>      <td rowspan="1" colspan="1"><p>1.404</p></td>      <td rowspan="1" colspan="1"><p>2.105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42000 Ministério da Cultura</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>1.600</p></td>      <td rowspan="1" colspan="1"><p>2.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49000 Ministério do Desenvolvimento Agrário e Agricultura Familiar</p></td>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>338</p></td>      <td rowspan="1" colspan="1"><p>507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>349</p></td>      <td rowspan="1" colspan="1"><p>698</p></td>      <td rowspan="1" colspan="1"><p>1.047</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65000 Ministério das Mulheres</p></td>      <td rowspan="1" colspan="1"><p>201</p></td>      <td rowspan="1" colspan="1"><p>403</p></td>      <td rowspan="1" colspan="1"><p>604</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68213 Agência Nacional de Aviação Civil*</p></td>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>186</p></td>      <td rowspan="1" colspan="1"><p>279</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>26.469</p></td>      <td rowspan="1" colspan="1"><p>52.939</p></td>      <td rowspan="1" colspan="1"><p>79.408</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>20000 Presidência da República</td><td>209</td><td>419</td><td>628</td></tr>
+<tr><td>22000 Ministério da Agricultura e Pecuária</td><td>313</td><td>626</td><td>939</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovação</td><td>733</td><td>1.467</td><td>2.200</td></tr>
+<tr><td>25000 Ministério da Fazenda</td><td>6.833</td><td>13.667</td><td>20.500</td></tr>
+<tr><td>26000 Ministério da Educação</td><td>933</td><td>1.867</td><td>2.800</td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>29</td><td>58</td><td>86</td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>6.945</td><td>13.889</td><td>20.834</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>700</td><td>1.400</td><td>2.100</td></tr>
+<tr><td>37000 Controladoria-Geral da União</td><td>333</td><td>667</td><td>1.000</td></tr>
+<tr><td>39000 Ministério dos Transportes</td><td>6.626</td><td>13.252</td><td>19.878</td></tr>
+<tr><td>41000 Ministério das Comunicações</td><td>702</td><td>1.404</td><td>2.105</td></tr>
+<tr><td>42000 Ministério da Cultura</td><td>800</td><td>1.600</td><td>2.400</td></tr>
+<tr><td>49000 Ministério do Desenvolvimento Agrário e Agricultura Familiar</td><td>169</td><td>338</td><td>507</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>349</td><td>698</td><td>1.047</td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>500</td><td>1.000</td><td>1.500</td></tr>
+<tr><td>65000 Ministério das Mulheres</td><td>201</td><td>403</td><td>604</td></tr>
+<tr><td>68213 Agência Nacional de Aviação Civil*</td><td>93</td><td>186</td><td>279</td></tr>
+<tr><td>Total</td><td>26.469</td><td>52.939</td><td>79.408</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -41,13 +63,24 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791, de 29 de dezembro de 2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |
 
 ## ANEXO II — Acréscimo ao Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 -
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>9.194</p></td>      <td rowspan="1" colspan="1"><p>18.389</p></td>      <td rowspan="1" colspan="1"><p>27.583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46000 Ministério da Gestão e da Inovação em Serviços Públicos</p></td>      <td rowspan="1" colspan="1"><p>628</p></td>      <td rowspan="1" colspan="1"><p>1.256</p></td>      <td rowspan="1" colspan="1"><p>1.884</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>4.092</p></td>      <td rowspan="1" colspan="1"><p>8.184</p></td>      <td rowspan="1" colspan="1"><p>12.276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000 Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>6.362</p></td>      <td rowspan="1" colspan="1"><p>12.724</p></td>      <td rowspan="1" colspan="1"><p>19.085</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69000 Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte</p></td>      <td rowspan="1" colspan="1"><p>5.667</p></td>      <td rowspan="1" colspan="1"><p>11.333</p></td>      <td rowspan="1" colspan="1"><p>17.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>25.943</p></td>      <td rowspan="1" colspan="1"><p>51.886</p></td>      <td rowspan="1" colspan="1"><p>77.829</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>9.194</td><td>18.389</td><td>27.583</td></tr>
+<tr><td>46000 Ministério da Gestão e da Inovação em Serviços Públicos</td><td>628</td><td>1.256</td><td>1.884</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>4.092</td><td>8.184</td><td>12.276</td></tr>
+<tr><td>56000 Ministério das Cidades</td><td>6.362</td><td>12.724</td><td>19.085</td></tr>
+<tr><td>69000 Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte</td><td>5.667</td><td>11.333</td><td>17.000</td></tr>
+<tr><td>Total</td><td>25.943</td><td>51.886</td><td>77.829</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -61,7 +94,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49000 Ministério do Desenvolvimento Agrário e Agricultura Familiar</p></td>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>338</p></td>      <td rowspan="1" colspan="1"><p>507</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>49000 Ministério do Desenvolvimento Agrário e Agricultura Familiar</td><td>169</td><td>338</td><td>507</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791, de 29 de dezembro de 2023.
 
@@ -71,7 +109,12 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VAL
 
 ## ANEXO IV — Acréscimo ao Anexo II-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>7.333</p></td>      <td rowspan="1" colspan="1"><p>14.667</p></td>      <td rowspan="1" colspan="1"><p>22.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>7.333</td><td>14.667</td><td>22.000</td></tr>
+</table>
 
 1\. Pagamentos do PAC (IRP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -81,7 +124,12 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VAL
 
 ## ANEXO V — Redução no Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000 Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>6.362</p></td>      <td rowspan="1" colspan="1"><p>12.724</p></td>      <td rowspan="1" colspan="1"><p>19.085</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>56000 Ministério das Cidades</td><td>6.362</td><td>12.724</td><td>19.085</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -93,7 +141,14 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VAL
 
 ## ANEXO VI — Acréscimo ao Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres*</p></td>      <td rowspan="1" colspan="1"><p>6.626</p></td>      <td rowspan="1" colspan="1"><p>13.252</p></td>      <td rowspan="1" colspan="1"><p>19.878</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68213 Agência Nacional de Aviação Civil*</p></td>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>186</p></td>      <td rowspan="1" colspan="1"><p>279</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>6.719</p></td>      <td rowspan="1" colspan="1"><p>13.438</p></td>      <td rowspan="1" colspan="1"><p>20.157</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres*</td><td>6.626</td><td>13.252</td><td>19.878</td></tr>
+<tr><td>68213 Agência Nacional de Aviação Civil*</td><td>93</td><td>186</td><td>279</td></tr>
+<tr><td>Total</td><td>6.719</td><td>13.438</td><td>20.157</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -103,13 +158,19 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VAL
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791, de 29 de dezembro de 2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |
 
 ## ANEXO VII
 
 Redução no Anexo III-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - ANEXO III-C - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>7.333</p></td>      <td rowspan="1" colspan="1"><p>14.667</p></td>      <td rowspan="1" colspan="1"><p>22.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>7.333</td><td>14.667</td><td>22.000</td></tr>
+</table>
 
 1\. Pagamentos do PAC (RP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

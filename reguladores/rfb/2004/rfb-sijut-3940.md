@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3940/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3940/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3940"
-sha256_texto: "0b600efe2d789a0d7c7b5253b7d5ba7e4c7181458206be4da62f821a044e5120"
+sha256_texto: "29b0b1787d2df649474339dd6f59f992773d2a6657a0ce4bc4d31f3f2fc07254"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 19, de 2 de julho de 2004
@@ -31,6 +31,12 @@ Junho/2004
 
 Moeda COTAÇÃO COMPRA R$ Cotação Venda R$ Dólar dos Estados Unidos 3,10670 3,10750 Euro 3,78735 3,79522 Franco Suíço 2,48532 2,49042 Iene Japonês 0,028530 0,028592 Libra Esterlina 5,64981 5,66003
 
-<table>    <tbody><tr>       <td>     <p>Moeda</p>        </td>          <td>     <p>COTAÇÃO COMPRA R$</p>        </td>          <td>     <p>Cotação Venda R$</p>          </td>         </tr>    <tr>     <td>     <p>Dólar dos Estados Unidos</p>        </td>          <td>     <p>3,10670</p>          </td>          <td>     <p>3,10750</p>        </td>         </tr>    <tr>     <td>     <p>Euro</p>          </td>          <td>     <p>3,78735</p>        </td>          <td>     <p>3,79522</p>        </td>         </tr>      <tr>     <td>     <p>Franco Suíço</p>        </td>          <td>     <p>2,48532</p>        </td>          <td>       <p>2,49042</p>        </td>         </tr>    <tr>     <td>     <p>Iene Japonês</p>        </td>          <td>       <p>0,028530</p>        </td>          <td>     <p>0,028592</p>        </td>         </tr>    <tr>     <td>       <p>Libra Esterlina</p>        </td>          <td>     <p>5,64981</p>        </td>          <td>     <p>5,66003</p>          </td>         </tr>   </tbody></table>
+| Moeda | COTAÇÃO COMPRA R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 3,10670 | 3,10750 |
+| Euro | 3,78735 | 3,79522 |
+| Franco Suíço | 2,48532 | 2,49042 |
+| Iene Japonês | 0,028530 | 0,028592 |
+| Libra Esterlina | 5,64981 | 5,66003 |
 
 REGINA MARIA FERNANDES BARROSO

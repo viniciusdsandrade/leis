@@ -111,10 +111,62 @@ ANEXO ÚNICO
 
 Convênio ICMS 93/97
 
-<table><tr><td>            <p>     Remetente    </p>   </td>  </tr><tr><td>            <p>     Estado:    </p>   </td>  </tr><tr><td>            <p>     Órgão:    </p>   </td>  </tr><tr><td>            <p>     Endereço:    </p>   </td>  </tr><tr><td>            <p>     Cidade:    </p>   </td>  </tr></table>
+Remetente
 
-<table><tr><td>            <p>     Destinatário    </p>   </td>  </tr><tr><td>            <p>     Estado:    </p>   </td>  </tr><tr><td>            <p>     Órgão:    </p>   </td>  </tr><tr><td>            <p>     Endereço:    </p>   </td>  </tr><tr><td>            <p>     Empresa Fiscalizada:    </p>   </td>  </tr><tr><td>            <p>     CGC:                                                          Insc. Estadual:    </p>   </td>  </tr><tr><td>            <p>     Cidade:    </p>   </td>  </tr><tr><td>            <p>     Insc.Estadual no Estado Fiscalizador:    </p>   </td>  </tr><tr><td>            <p>     Ofício de Solicitação:                                             Data:    </p>   </td>  </tr><tr><td>            <p>     Credenciamento:                                                       Data:    </p>   </td>  </tr><tr><td>            <p>     Período de Fiscalização:    </p>   </td>  </tr><tr><td>            <p>     Período Fiscalizado:    </p>   </td>  </tr></table>
+Estado:
 
-<table><tr><td colspan="3">            <p>     Ocorrências:    </p>   </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">        </td>  </tr><tr><td colspan="3">            <p>     Auto de Infração:    </p>   </td>  </tr><tr><td>            <p>     Crédito Tributário:    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     Multa    </p>   </td>  </tr></table>
+Órgão:
 
-<table><tr><td>            <p>     Autoridades Fiscais:    </p>   </td>  </tr><tr><td>            <p>     Nome:                                                                       Matrícula:    </p>   </td>  </tr><tr><td>            <p>     Nome:                                                                       Matrícula:    </p>   </td>  </tr><tr><td>            <p>     Nome:                                                                        Matrícula:    </p>   </td>  </tr></table>
+Endereço:
+
+Cidade:
+
+Destinatário
+
+Estado:
+
+Órgão:
+
+Endereço:
+
+Empresa Fiscalizada:
+
+CGC: Insc. Estadual:
+
+Cidade:
+
+Insc.Estadual no Estado Fiscalizador:
+
+Ofício de Solicitação: Data:
+
+Credenciamento: Data:
+
+Período de Fiscalização:
+
+Período Fiscalizado:
+
+<table>
+<tr><td colspan="3">Ocorrências:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Auto de Infração:</td></tr>
+<tr><td>Crédito Tributário:</td><td>ICMS</td><td>Multa</td></tr>
+</table>
+
+Autoridades Fiscais:
+
+Nome: Matrícula:
+
+Nome: Matrícula:
+
+Nome: Matrícula:

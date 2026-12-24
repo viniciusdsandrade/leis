@@ -27,16 +27,24 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>FC Net Comercio de Equipamentos para Informática Ltda ME</p> <p>Rua Noruega, 55, Nações</p> <p>Balneário Camboriú/SC</p> <p>CEP: 88.330-774</p> </td> <td> <p>14.499.920/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0292020</p> <p>Nome: NETSYSTEMPDV</p> <p>Versão: 8.00</p> <p>Código MD5: ca8ad598942f8a61a02c676259350926 NetPdv1</p> <p>Data do término da análise: 11/09/2020</p> </td> </tr><tr><td> <p>Time Informática Ltda</p> <p>Rua Antônio Cândido de Figueiredo, 155, Vila Nova</p> <p>Blumenau/SC</p> <p>CEP: 89.031-000</p> </td> <td> <p>00.562.734/0001-64</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0302020</p> <p>Nome: TBYTE</p> <p>Versão: 2022</p> <p>Código MD5: a49f7899645d5bfd664f2f5073097fb1 tbyte</p> <p>Data do término da análise: 16/09/2020</p> </td> </tr><tr><td> <p>Lojas de Departamentos Milium Ltda</p> <p>Avenida Santos Dumont, 4221, Zona Industrial Norte</p> <p>Joinville/SC</p> <p>CEP: 89.219-730</p> </td> <td> <p>83.240.333/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0312020</p> <p>Nome: MiliumPDV</p> <p>Versão: 8.0</p> <p>Código MD5: 55d067e695c4ede2374266e839893b16 MiliumPDV</p> <p>Data do término da análise: 17/09/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| FC Net Comercio de Equipamentos para Informática Ltda ME<br>Rua Noruega, 55, Nações<br>Balneário Camboriú/SC<br>CEP: 88.330-774 | 14.499.920/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0292020<br>Nome: NETSYSTEMPDV<br>Versão: 8.00<br>Código MD5: ca8ad598942f8a61a02c676259350926 NetPdv1<br>Data do término da análise: 11/09/2020 |
+| Time Informática Ltda<br>Rua Antônio Cândido de Figueiredo, 155, Vila Nova<br>Blumenau/SC<br>CEP: 89.031-000 | 00.562.734/0001-64 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0302020<br>Nome: TBYTE<br>Versão: 2022<br>Código MD5: a49f7899645d5bfd664f2f5073097fb1 tbyte<br>Data do término da análise: 16/09/2020 |
+| Lojas de Departamentos Milium Ltda<br>Avenida Santos Dumont, 4221, Zona Industrial Norte<br>Joinville/SC<br>CEP: 89.219-730 | 83.240.333/0001-15 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0312020<br>Nome: MiliumPDV<br>Versão: 8.0<br>Código MD5: 55d067e695c4ede2374266e839893b16 MiliumPDV<br>Data do término da análise: 17/09/2020 |
 
 b) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bytecom Sistemas e Serviços Ltda</p> <p>Rua João Januayro Ayroso, 156, Jaraguá Esquerdo</p> <p>Jaraguá do Sul/SC</p> <p>CEP: 89.253-100</p> </td> <td> <p>05.063.495/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0222020</p> <p>Nome: PDV – FRENTE DE CAIXA</p> <p>Versão: 3.0</p> <p>Código MD5: 2d8cc973a3a9a955436c21cc1bae1a65</p> <p>Data do término da análise: 08/09/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bytecom Sistemas e Serviços Ltda<br>Rua João Januayro Ayroso, 156, Jaraguá Esquerdo<br>Jaraguá do Sul/SC<br>CEP: 89.253-100 | 05.063.495/0001-11 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0222020<br>Nome: PDV – FRENTE DE CAIXA<br>Versão: 3.0<br>Código MD5: 2d8cc973a3a9a955436c21cc1bae1a65<br>Data do término da análise: 08/09/2020 |
 
 II - Constatado “não conformidade”:
 
 a) Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Prosyst Desenvolvimento de Sistemas Ltda.</p> <p>Rua XV de Novembro, 2718, Glória</p> <p>Joinville/SC</p> <p>CEP: 89.216-200</p> </td> <td> <p>79.816.807/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0082020</p> <p>Nome: Frente de Caixa</p> <p>Versão: 4.5.0.0</p> <p>Código MD5: 7FC69C02FA6FB37644DACFD3B4C22A8C</p> <p>Data do término da análise: 15/09/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Prosyst Desenvolvimento de Sistemas Ltda.<br>Rua XV de Novembro, 2718, Glória<br>Joinville/SC<br>CEP: 89.216-200 | 79.816.807/0001-57 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0082020<br>Nome: Frente de Caixa<br>Versão: 4.5.0.0<br>Código MD5: 7FC69C02FA6FB37644DACFD3B4C22A8C<br>Data do término da análise: 15/09/2020 |
 
 RENATA LARISSA SILVESTRE

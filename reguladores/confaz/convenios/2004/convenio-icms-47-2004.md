@@ -31,11 +31,16 @@ CONVÊNIO
 
 INSETICIDAS
 
-<table><tr><td>      <p>               Descrição             </p>     </td>     <td>      <p>               Classificação NBM/SH             </p>     </td>    </tr><tr><td>      <p>               Piriproxifen                                             </p>     </td>     <td>      <p>               3808.10.29             </p>     </td>    </tr><tr><td>      <p>               Diflerbenzuron             </p>     </td>     <td>      <p>               3808.10.29             </p>     </td>    </tr></table>
+| Descrição | Classificação NBM/SH |
+| --- | --- |
+| Piriproxifen | 3808.10.29 |
+| Diflerbenzuron | 3808.10.29 |
 
 OUTROS
 
-<table><tr><td>      <p>               Descrição             </p>     </td>     <td>      <p>               Classificação NBM/SH             </p>     </td>    </tr><tr><td>      <p>               Armadilhas luminosas tipo    CDC             </p>     </td>     <td>      <p>               3919.33.00             </p>     </td>    </tr></table>
+| Descrição | Classificação NBM/SH |
+| --- | --- |
+| Armadilhas luminosas tipo CDC | 3919.33.00 |
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.
 

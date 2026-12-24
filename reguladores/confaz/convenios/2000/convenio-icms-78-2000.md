@@ -35,7 +35,82 @@ Passam a vigorar com a seguinte redação os Anexos do Convênio ICMS 95/98 , de
 
 VACINAS
 
-<table><tr><td>                  <p>       DESCRIÇÃO DO PRODUTO      </p>     </td>     <td>                  <p>       CLASSIFICAÇÃO NBM/SH      </p>     </td>    </tr><tr><td>                  <p>       Vacina Tríplice Viral (sarampo, caxumba e rubéola)      </p>     </td>     <td>                  <p>       3002.20.26      </p>     </td>    </tr><tr><td>                  <p>       Vacina Tríplice DPT ( tétano, difteria e coqueluche)      </p>     </td>     <td>                  <p>       3002.20.27      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Sarampo      </p>     </td>     <td>                  <p>       3002.20.24      </p>     </td>    </tr><tr><td>                  <p>       Vacina c/ Haemóphilus Influenza "B"      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Hepatite "B"      </p>     </td>     <td>                  <p>       3002.20.23      </p>     </td>    </tr><tr><td>                  <p>       Vacina Inativa contra Polio      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina Liofilizada contra Raiva      </p>     </td>     <td>                  <p>       3002.30.10      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Pneumococo      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Febre Tifóide      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina oral contra Poliomielite      </p>     </td>     <td>                  <p>       3002.20.22      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Meningite B + C      </p>     </td>     <td>                  <p>       3002.20.25      </p>     </td>    </tr><tr><td>                  <p>       Vacina Dupla Adulto  DT (difteria e tétano)      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Meningite A + C      </p>     </td>     <td>                  <p>       3002.20.25      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Rubéola      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina Dupla Infantil (sarampo e coqueluche)      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina Dupla Viral (sarampo e rubéola)      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Hepatite A      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina Tríplice Acelular (DTPa)      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Varicela      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>                  <p>       Vacina contra Influenza      </p>     </td>     <td>                  <p>       3002.20.29      </p>     </td>    </tr><tr><td>            </td>     <td>            </td>    </tr><tr><td colspan="2">                  <p>       IMUNOGLOBULINAS      </p>     </td>    </tr><tr><td>                  <p>       Anti-Hepatite "B"      </p>     </td>     <td>                  <p>       3002.10.39      </p>     </td>    </tr><tr><td>                  <p>       Anti Varicella Zóster      </p>     </td>     <td>                  <p>       3002.10.39      </p>     </td>    </tr><tr><td>                  <p>       Anti-Tetânica      </p>     </td>     <td>                  <p>       3002.10.39      </p>     </td>    </tr><tr><td>                  <p>       Anti-rábica      </p>     </td>     <td>                  <p>       3002.10.39      </p>     </td>    </tr><tr><td colspan="2">                  <p>       SOROS      </p>     </td>    </tr><tr><td>                  <p>       Anti Rábico      </p>     </td>     <td>                  <p>       3002.10.19      </p>     </td>    </tr><tr><td>                  <p>       Toxóide Tetânico      </p>     </td>     <td>                  <p>       3002.10.19      </p>     </td>    </tr><tr><td>                  <p>       Anti-tetânico      </p>     </td>     <td>                  <p>       3002.10.12      </p>     </td>    </tr><tr><td>                  <p>       DESCRIÇÃO      </p>     </td>     <td>                  <p>       CLASSIFICAÇÃO NBM/SH      </p>     </td>    </tr><tr><td colspan="2">                  <p>       MEDICAMENTOS      </p>     </td>    </tr><tr><td>                  <p>       Antimonial Pentavalente      </p>     </td>     <td>                  <p>       3003.90.39      </p>     </td>    </tr><tr><td>                  <p>       Clindamicina 300 mg      </p>     </td>     <td>                  <p>       3004.20.99      </p>     </td>    </tr><tr><td>                  <p>       Doxiciclina 100 mg      </p>     </td>     <td>                  <p>       3004.20.99      </p>     </td>    </tr><tr><td>                  <p>       Mefloquina      </p>     </td>     <td>                  <p>       3004.90.99      </p>     </td>    </tr><tr><td>                  <p>       Cloroquina      </p>     </td>     <td>                  <p>       3004.90.99      </p>     </td>    </tr><tr><td>                  <p>       Praziquantel      </p>     </td>     <td>                  <p>       3004.90.63      </p>     </td>    </tr><tr><td>                  <p>       Mectizam      </p>     </td>     <td>                  <p>       3004.90.59      </p>     </td>    </tr><tr><td>                  <p>       Primaquina      </p>     </td>     <td>                  <p>       3004.90.99      </p>     </td>    </tr><tr><td>                  <p>       Oximiniquina      </p>     </td>     <td>                  <p>       3004.90.69      </p>     </td>    </tr><tr><td>                  <p>       Cypemetrina      </p>     </td>     <td>                  <p>       3003.90.56      </p>     </td>    </tr><tr><td>                  <p>       Artemeter      </p>     </td>     <td>                  <p>       3003.90.99      </p>     </td>    </tr><tr><td>                  <p>       Artezunato      </p>     </td>     <td>                  <p>       3003.90.99      </p>     </td>    </tr><tr><td>                  <p>       Benzonidazol      </p>     </td>     <td>                  <p>       3003.90.99      </p>     </td>    </tr><tr><td>                  <p>       Clindamicina      </p>     </td>     <td>                  <p>       3003.20.99      </p>     </td>    </tr><tr><td>                  <p>       Mansil      </p>     </td>     <td>                  <p>       3003.20.99      </p>     </td>    </tr><tr><td>                  <p>       Quinina      </p>     </td>     <td>                  <p>       2939.21.00      </p>     </td>    </tr><tr><td>                  <p>       Rifampicina      </p>     </td>     <td>                  <p>       3003.20.32      </p>     </td>    </tr><tr><td>                  <p>       Sulfadiazina      </p>     </td>     <td>                  <p>       3003.20.99      </p>     </td>    </tr><tr><td>                  <p>       Sulfametoxazol + Trimetropina      </p>     </td>     <td>                  <p>       3003.90.82      </p>     </td>    </tr><tr><td>                  <p>       Tetraciclina      </p>     </td>     <td>                  <p>       2941.30.99      </p>     </td>    </tr><tr><td colspan="2">                  <p>       INSETICIDAS      </p>     </td>    </tr><tr><td>                  <p>       Piretróide Deltrametrina      </p>     </td>     <td>                  <p>       3808.10.29      </p>     </td>    </tr><tr><td>                  <p>       Fenitrothion      </p>     </td>     <td>                  <p>       3808.10.29      </p>     </td>    </tr><tr><td>                  <p>       Cythion      </p>     </td>     <td>                  <p>       3808.10.29      </p>     </td>    </tr><tr><td>                  <p>       Etofenprox      </p>     </td>     <td>                  <p>       3808.10.29      </p>     </td>    </tr><tr><td>                  <p>       Bendiocarb      </p>     </td>     <td>                  <p>       3808.10.29      </p>     </td>    </tr><tr><td>                  <p>       Temefós Granulado 1%      </p>     </td>     <td>                  <p>       3808.10.29      </p>     </td>    </tr><tr><td>                  <p>       Bromadiolone (raticida)      </p>     </td>     <td>                  <p>       3808.90.26      </p>     </td>    </tr><tr><td>                  <p>       Bacillus Thuringiensis subsp. Israelensis (BTI)      </p>     </td>     <td>                  <p>       3808.10.21      </p>     </td>    </tr><tr><td>                  <p>       Carbamato      </p>     </td>     <td>                  <p>       3808.90.29      </p>     </td>    </tr><tr><td>                  <p>       Malathion      </p>     </td>     <td>                  <p>       3808.90.29      </p>     </td>    </tr><tr><td>                  <p>       Moluscocida      </p>     </td>     <td>                  <p>       3808.90.29      </p>     </td>    </tr><tr><td>                  <p>       Piretróides      </p>     </td>     <td>                  <p>       2926.90.29      </p>     </td>    </tr><tr><td>                  <p>       Rodenticida      </p>     </td>     <td>                  <p>       3808.90.29      </p>     </td>    </tr><tr><td>                  <p>       S-metoprene      </p>     </td>     <td>                  <p>       3808.90.29      </p>     </td>    </tr><tr><td colspan="2">                  <p>       OUTROS      </p>     </td>    </tr><tr><td>                  <p>       Artesunato      </p>     </td>     <td>                  <p>       3004.90.99      </p>     </td>    </tr><tr><td>                  <p>       Vitamina "A"      </p>     </td>     <td>                  <p>       3004.50.40      </p>     </td>    </tr><tr><td>                  <p>       Kits para diagnóstico de Malária      </p>     </td>     <td>                  <p>       3006.30.29      </p>     </td>    </tr><tr><td>                  <p>       Kits para diagnóstico de Sarampo      </p>     </td>     <td>                  <p>       3006.30.29      </p>     </td>    </tr><tr><td>                  <p>       Kits para diagnóstico de Rubéola      </p>     </td>     <td>                  <p>       3006.30.29"      </p>     </td>    </tr></table>
+<table>
+<tr><td>DESCRIÇÃO DO PRODUTO</td><td>CLASSIFICAÇÃO NBM/SH</td></tr>
+<tr><td>Vacina Tríplice Viral (sarampo, caxumba e rubéola)</td><td>3002.20.26</td></tr>
+<tr><td>Vacina Tríplice DPT ( tétano, difteria e coqueluche)</td><td>3002.20.27</td></tr>
+<tr><td>Vacina contra Sarampo</td><td>3002.20.24</td></tr>
+<tr><td>Vacina c/ Haemóphilus Influenza "B"</td><td>3002.20.29</td></tr>
+<tr><td>Vacina contra Hepatite "B"</td><td>3002.20.23</td></tr>
+<tr><td>Vacina Inativa contra Polio</td><td>3002.20.29</td></tr>
+<tr><td>Vacina Liofilizada contra Raiva</td><td>3002.30.10</td></tr>
+<tr><td>Vacina contra Pneumococo</td><td>3002.20.29</td></tr>
+<tr><td>Vacina contra Febre Tifóide</td><td>3002.20.29</td></tr>
+<tr><td>Vacina oral contra Poliomielite</td><td>3002.20.22</td></tr>
+<tr><td>Vacina contra Meningite B + C</td><td>3002.20.25</td></tr>
+<tr><td>Vacina Dupla Adulto DT (difteria e tétano)</td><td>3002.20.29</td></tr>
+<tr><td>Vacina contra Meningite A + C</td><td>3002.20.25</td></tr>
+<tr><td>Vacina contra Rubéola</td><td>3002.20.29</td></tr>
+<tr><td>Vacina Dupla Infantil (sarampo e coqueluche)</td><td>3002.20.29</td></tr>
+<tr><td>Vacina Dupla Viral (sarampo e rubéola)</td><td>3002.20.29</td></tr>
+<tr><td>Vacina contra Hepatite A</td><td>3002.20.29</td></tr>
+<tr><td>Vacina Tríplice Acelular (DTPa)</td><td>3002.20.29</td></tr>
+<tr><td>Vacina contra Varicela</td><td>3002.20.29</td></tr>
+<tr><td>Vacina contra Influenza</td><td>3002.20.29</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">IMUNOGLOBULINAS</td></tr>
+<tr><td>Anti-Hepatite "B"</td><td>3002.10.39</td></tr>
+<tr><td>Anti Varicella Zóster</td><td>3002.10.39</td></tr>
+<tr><td>Anti-Tetânica</td><td>3002.10.39</td></tr>
+<tr><td>Anti-rábica</td><td>3002.10.39</td></tr>
+<tr><td colspan="2">SOROS</td></tr>
+<tr><td>Anti Rábico</td><td>3002.10.19</td></tr>
+<tr><td>Toxóide Tetânico</td><td>3002.10.19</td></tr>
+<tr><td>Anti-tetânico</td><td>3002.10.12</td></tr>
+<tr><td>DESCRIÇÃO</td><td>CLASSIFICAÇÃO NBM/SH</td></tr>
+<tr><td colspan="2">MEDICAMENTOS</td></tr>
+<tr><td>Antimonial Pentavalente</td><td>3003.90.39</td></tr>
+<tr><td>Clindamicina 300 mg</td><td>3004.20.99</td></tr>
+<tr><td>Doxiciclina 100 mg</td><td>3004.20.99</td></tr>
+<tr><td>Mefloquina</td><td>3004.90.99</td></tr>
+<tr><td>Cloroquina</td><td>3004.90.99</td></tr>
+<tr><td>Praziquantel</td><td>3004.90.63</td></tr>
+<tr><td>Mectizam</td><td>3004.90.59</td></tr>
+<tr><td>Primaquina</td><td>3004.90.99</td></tr>
+<tr><td>Oximiniquina</td><td>3004.90.69</td></tr>
+<tr><td>Cypemetrina</td><td>3003.90.56</td></tr>
+<tr><td>Artemeter</td><td>3003.90.99</td></tr>
+<tr><td>Artezunato</td><td>3003.90.99</td></tr>
+<tr><td>Benzonidazol</td><td>3003.90.99</td></tr>
+<tr><td>Clindamicina</td><td>3003.20.99</td></tr>
+<tr><td>Mansil</td><td>3003.20.99</td></tr>
+<tr><td>Quinina</td><td>2939.21.00</td></tr>
+<tr><td>Rifampicina</td><td>3003.20.32</td></tr>
+<tr><td>Sulfadiazina</td><td>3003.20.99</td></tr>
+<tr><td>Sulfametoxazol + Trimetropina</td><td>3003.90.82</td></tr>
+<tr><td>Tetraciclina</td><td>2941.30.99</td></tr>
+<tr><td colspan="2">INSETICIDAS</td></tr>
+<tr><td>Piretróide Deltrametrina</td><td>3808.10.29</td></tr>
+<tr><td>Fenitrothion</td><td>3808.10.29</td></tr>
+<tr><td>Cythion</td><td>3808.10.29</td></tr>
+<tr><td>Etofenprox</td><td>3808.10.29</td></tr>
+<tr><td>Bendiocarb</td><td>3808.10.29</td></tr>
+<tr><td>Temefós Granulado 1%</td><td>3808.10.29</td></tr>
+<tr><td>Bromadiolone (raticida)</td><td>3808.90.26</td></tr>
+<tr><td>Bacillus Thuringiensis subsp. Israelensis (BTI)</td><td>3808.10.21</td></tr>
+<tr><td>Carbamato</td><td>3808.90.29</td></tr>
+<tr><td>Malathion</td><td>3808.90.29</td></tr>
+<tr><td>Moluscocida</td><td>3808.90.29</td></tr>
+<tr><td>Piretróides</td><td>2926.90.29</td></tr>
+<tr><td>Rodenticida</td><td>3808.90.29</td></tr>
+<tr><td>S-metoprene</td><td>3808.90.29</td></tr>
+<tr><td colspan="2">OUTROS</td></tr>
+<tr><td>Artesunato</td><td>3004.90.99</td></tr>
+<tr><td>Vitamina "A"</td><td>3004.50.40</td></tr>
+<tr><td>Kits para diagnóstico de Malária</td><td>3006.30.29</td></tr>
+<tr><td>Kits para diagnóstico de Sarampo</td><td>3006.30.29</td></tr>
+<tr><td>Kits para diagnóstico de Rubéola</td><td>3006.30.29"</td></tr>
+</table>
 
 **Cláusula segunda**
 

@@ -21,7 +21,9 @@ O PRESIDENTE DO INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE - ICMB
 
 **Art. 1º** Alterar o limite autorizado para a Fundação Espírito-Santense de Tecnologia - Fest operacionalizar a função 'OBTV para o Convenente' no sistema Transferegov.br, no âmbito do Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio, de R$ 440.495,37 (quatrocentos e quarenta mil quatrocentos e noventa e cinco reais e trinta e sete centavos), para R$3.272.237,19 (três milhões, duzentos e setenta e dois mil, duzentos e trinta e sete reais e dezenove centavos), com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nº Convênio</p><p>SEI / Transferegov</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Novo Valor Limite OBTV ao Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ESPÍRITO-SANTENSE DE TECNOLOGIA - FEST</p></td>      <td rowspan="1" colspan="1"><p>02.980.103/0001-90</p></td>      <td rowspan="1" colspan="1"><p>SEI nº 1582413</p><p>Transferegov nº 950082/2023</p></td>      <td rowspan="1" colspan="1"><p>02070.013492/2023-08</p></td>      <td rowspan="1" colspan="1"><p>R$3.272.237,19 (três milhões, duzentos e setenta e dois mil, duzentos e trinta e sete reais e dezenove centavos)</p></td>     </tr>    </tbody>   </table>
+| Convenente | CNPJ | Nº Convênio<br>SEI / Transferegov | Processo | Novo Valor Limite OBTV ao Convenente (R$) |
+| --- | --- | --- | --- | --- |
+| FUNDAÇÃO ESPÍRITO-SANTENSE DE TECNOLOGIA - FEST | 02.980.103/0001-90 | SEI nº 1582413<br>Transferegov nº 950082/2023 | 02070.013492/2023-08 | R$3.272.237,19 (três milhões, duzentos e setenta e dois mil, duzentos e trinta e sete reais e dezenove centavos) |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

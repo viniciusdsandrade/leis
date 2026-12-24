@@ -39,4 +39,8 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Assis Chateaubriand/PR</p></td><td><p>1628.2.0202/2018</p></td><td><p>Obras de Qualificação Viária do Município de Assis Chateaubriand/PR</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 4.088.385,04</p></td></tr><tr><td><p>Prefeitura Municipal de Candelária/RS</p></td><td><p>544.2.1809/2017</p></td><td><p>Obras de Qualificação Viária do Município de Candelária/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 4.698.551,73</p></td></tr><tr><td><p>Prefeitura Municipal de Estrela/RS</p></td><td><p>773.2.0610/2017</p></td><td><p>Obras de Qualificação Viária do Município de Estrela/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 9.817.292,78</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Assis Chateaubriand/PR | 1628.2.0202/2018 | Obras de Qualificação Viária do Município de Assis Chateaubriand/PR | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 4.088.385,04 |
+| Prefeitura Municipal de Candelária/RS | 544.2.1809/2017 | Obras de Qualificação Viária do Município de Candelária/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 4.698.551,73 |
+| Prefeitura Municipal de Estrela/RS | 773.2.0610/2017 | Obras de Qualificação Viária do Município de Estrela/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 9.817.292,78 |

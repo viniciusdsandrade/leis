@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47572/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47572/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47572"
-sha256_texto: "5d97f7d799975e0ad9c4ec45f8465f37d06dce4aecbc1c218acc5e4d92118db8"
+sha256_texto: "deb26d033c5187b4d3b95c9b465318ffa5a1bcce6a012b5086f8fe860fca9bf7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 19, de 30 de outubro de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>MARIA JAMYLLE ALVES DE LIMA</p>    </td>    <td>    <p>054.055.513-41</p>    </td>    <td>    <p>11131.721396/ 2013- 86</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARIA JAMYLLE ALVES DE LIMA | 054.055.513-41 | 11131.721396/ 2013- 86 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro retromencionada deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

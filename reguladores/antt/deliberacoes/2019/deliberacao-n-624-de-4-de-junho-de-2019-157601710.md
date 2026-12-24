@@ -35,12 +35,52 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>QUADRO DE COORDENADAS</p></td></tr><tr><td><p>TÍTULO DA OBRA:</p></td><td><p>Proposta de Declaração de Utilidade Pública, de áreas complementares, para fins de desapropriação, necessárias para obras a serem implantadas no Trecho Norte "C" do Contorno Viário de Florianópolis</p></td></tr><tr><td><p>SISTEMA GEODÉSICO DE REFERÊNCIA:</p></td><td><p>SIRGAS 2000</p></td><td><p>FUSO(S): 22 J</p></td><td><p>SISTEMA DE COORDENADAS:</p></td><td><p>UTM</p></td></tr></table>
+| QUADRO DE COORDENADAS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| TÍTULO DA OBRA: | Proposta de Declaração de Utilidade Pública, de áreas complementares, para fins de desapropriação, necessárias para obras a serem implantadas no Trecho Norte "C" do Contorno Viário de Florianópolis |  |  |  |
+| SISTEMA GEODÉSICO DE REFERÊNCIA: | SIRGAS 2000 | FUSO(S): 22 J | SISTEMA DE COORDENADAS: | UTM |
 
-<table><tr></tr><tr><td><p>ÁREA 01</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS UTM</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA (m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td></td><td><p>N</p></td><td><p>E</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>6965928,3307</p></td><td><p>726956,1219</p></td><td><p>276°56'28"</p></td><td><p>106,57</p></td><td><p>27.193,50</p></td></tr><tr><td><p>2</p></td><td><p>6965941,2093</p></td><td><p>726850,3348</p></td><td><p>19°08'39"</p></td><td><p>8,33</p></td><td></td></tr><tr><td><p>3</p></td><td><p>6965949,0786</p></td><td><p>726853,0665</p></td><td><p>19°16'55"</p></td><td><p>282,18</p></td><td></td></tr><tr><td><p>4</p></td><td><p>6966215,4348</p></td><td><p>726946,2491</p></td><td><p>19°16'55"</p></td><td><p>19,30</p></td><td></td></tr><tr><td><p>5</p></td><td><p>6966233,6566</p></td><td><p>726952,6238</p></td><td><p>170°21'51"</p></td><td><p>1,59</p></td><td></td></tr><tr><td><p>6</p></td><td><p>6966232,0835</p></td><td><p>726952,8908</p></td><td><p>161°56'38"</p></td><td><p>19,28</p></td><td></td></tr><tr><td><p>7</p></td><td><p>6966213,7519</p></td><td><p>726958,8670</p></td><td><p>155°43'26"</p></td><td><p>30,63</p></td><td></td></tr><tr><td><p>8</p></td><td><p>6966185,8336</p></td><td><p>726971,4586</p></td><td><p>159°40'37"</p></td><td><p>31,93</p></td><td></td></tr><tr><td><p>9</p></td><td><p>6966155,8905</p></td><td><p>726982,5486</p></td><td><p>155°16'38"</p></td><td><p>52,26</p></td><td></td></tr><tr><td><p>10</p></td><td><p>6966108,4201</p></td><td><p>727004,4054</p></td><td><p>162°32'56"</p></td><td><p>39,50</p></td><td></td></tr><tr><td><p>11</p></td><td><p>6966070,7329</p></td><td><p>727016,2527</p></td><td><p>164°30'36"</p></td><td><p>23,33</p></td><td></td></tr><tr><td><p>12</p></td><td><p>6966048,2481</p></td><td><p>727022,4840</p></td><td><p>185°00'25"</p></td><td><p>15,98</p></td><td></td></tr><tr><td><p>13</p></td><td><p>6966032,3492</p></td><td><p>727021,0911</p></td><td><p>211°59'19"</p></td><td><p>43,97</p></td><td></td></tr><tr><td><p>14</p></td><td><p>6965995,0584</p></td><td><p>726997,7996</p></td><td><p>211°59'19"</p></td><td><p>78,67</p></td><td></td></tr><tr><td><p>1</p></td><td><p>6965928,3307</p></td><td><p>726956,1219</p></td><td><p></p></td><td><p></p></td><td></td></tr></table>
+| ÁREA 01 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| PONTOS | COORDENADAS UTM | AZIMUTE | DISTÂNCIA (m) | ÁREA DA POLIGONAL DE DUP (m²) |  |
+|  | N | E |  |  |  |
+| 1 | 6965928,3307 | 726956,1219 | 276°56'28" | 106,57 | 27.193,50 |
+| 2 | 6965941,2093 | 726850,3348 | 19°08'39" | 8,33 |  |
+| 3 | 6965949,0786 | 726853,0665 | 19°16'55" | 282,18 |  |
+| 4 | 6966215,4348 | 726946,2491 | 19°16'55" | 19,30 |  |
+| 5 | 6966233,6566 | 726952,6238 | 170°21'51" | 1,59 |  |
+| 6 | 6966232,0835 | 726952,8908 | 161°56'38" | 19,28 |  |
+| 7 | 6966213,7519 | 726958,8670 | 155°43'26" | 30,63 |  |
+| 8 | 6966185,8336 | 726971,4586 | 159°40'37" | 31,93 |  |
+| 9 | 6966155,8905 | 726982,5486 | 155°16'38" | 52,26 |  |
+| 10 | 6966108,4201 | 727004,4054 | 162°32'56" | 39,50 |  |
+| 11 | 6966070,7329 | 727016,2527 | 164°30'36" | 23,33 |  |
+| 12 | 6966048,2481 | 727022,4840 | 185°00'25" | 15,98 |  |
+| 13 | 6966032,3492 | 727021,0911 | 211°59'19" | 43,97 |  |
+| 14 | 6965995,0584 | 726997,7996 | 211°59'19" | 78,67 |  |
+| 1 | 6965928,3307 | 726956,1219 |  |  |  |
 
-<table><tr></tr><tr><td><p>ÁREA 02</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS UTM</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA (m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td></td><td><p>N</p></td><td><p>E</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>6963374,0024</p></td><td><p>726040,0842</p></td><td><p>277°47'09"</p></td><td><p>36,36</p></td><td><p>2.108,27</p></td></tr><tr><td><p>2</p></td><td><p>6963378,9283</p></td><td><p>726004,0588</p></td><td><p>359°14'22"</p></td><td><p>75,10</p></td><td></td></tr><tr><td><p>3</p></td><td><p>6963454,0180</p></td><td><p>726003,0619</p></td><td><p>78°24'01"</p></td><td><p>17,78</p></td><td></td></tr><tr><td><p>4</p></td><td><p>6963457,5940</p></td><td><p>726020,4836</p></td><td><p>167°02'36"</p></td><td><p>28,11</p></td><td></td></tr><tr><td><p>5</p></td><td><p>6963430,2013</p></td><td><p>726026,7859</p></td><td><p>166°41'13"</p></td><td><p>57,75</p></td><td></td></tr><tr><td><p>1</p></td><td><p>6963374,0024</p></td><td><p>726040,0842</p></td><td><p></p></td><td><p></p></td><td></td></tr></table>
+| ÁREA 02 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| PONTOS | COORDENADAS UTM | AZIMUTE | DISTÂNCIA (m) | ÁREA DA POLIGONAL DE DUP (m²) |  |
+|  | N | E |  |  |  |
+| 1 | 6963374,0024 | 726040,0842 | 277°47'09" | 36,36 | 2.108,27 |
+| 2 | 6963378,9283 | 726004,0588 | 359°14'22" | 75,10 |  |
+| 3 | 6963454,0180 | 726003,0619 | 78°24'01" | 17,78 |  |
+| 4 | 6963457,5940 | 726020,4836 | 167°02'36" | 28,11 |  |
+| 5 | 6963430,2013 | 726026,7859 | 166°41'13" | 57,75 |  |
+| 1 | 6963374,0024 | 726040,0842 |  |  |  |
 
-<table><tr></tr><tr><td><p>ÁREA 03</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS UTM</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA (m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td></td><td><p>N</p></td><td><p>E</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>6959592,8367</p></td><td><p>724929,5913</p></td><td><p>335°44'27"</p></td><td><p>20,28</p></td><td><p>312,84</p></td></tr><tr><td><p>2</p></td><td><p>6959611,3270</p></td><td><p>724921,2585</p></td><td><p>9°15'35"</p></td><td><p>30,67</p></td><td></td></tr><tr><td><p>3</p></td><td><p>6959641,6001</p></td><td><p>724926,1940</p></td><td><p>41°14'07"</p></td><td><p>8,96</p></td><td></td></tr><tr><td><p>4</p></td><td><p>6959648,3347</p></td><td><p>724932,0971</p></td><td><p>183°08'10"</p></td><td><p>53,51</p></td><td></td></tr><tr><td><p>5</p></td><td><p>6959594,9044</p></td><td><p>724929,1697</p></td><td><p>168°28'30"</p></td><td><p>2,11</p></td><td></td></tr><tr><td><p>1</p></td><td><p>6959592,8367</p></td><td><p>724929,5913</p></td><td><p></p></td><td><p></p></td><td></td></tr></table>
+| ÁREA 03 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| PONTOS | COORDENADAS UTM | AZIMUTE | DISTÂNCIA (m) | ÁREA DA POLIGONAL DE DUP (m²) |  |
+|  | N | E |  |  |  |
+| 1 | 6959592,8367 | 724929,5913 | 335°44'27" | 20,28 | 312,84 |
+| 2 | 6959611,3270 | 724921,2585 | 9°15'35" | 30,67 |  |
+| 3 | 6959641,6001 | 724926,1940 | 41°14'07" | 8,96 |  |
+| 4 | 6959648,3347 | 724932,0971 | 183°08'10" | 53,51 |  |
+| 5 | 6959594,9044 | 724929,1697 | 168°28'30" | 2,11 |  |
+| 1 | 6959592,8367 | 724929,5913 |  |  |  |
 
-<table><tr></tr><tr><td><p>ÁREA TOTAL DECLARADA (m²)</p></td><td><p>29.614,61</p></td></tr></table>
+| ÁREA TOTAL DECLARADA (m²) | 29.614,61 |
+| --- | --- |

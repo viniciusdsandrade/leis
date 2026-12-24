@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68040"
-sha256_texto: "fcab382d3bf777db786b3ab8c4d8f80852b63659753792fa9caf13318cb163ff"
+sha256_texto: "8f77ca5181101680318f8cf71c7a4f49a3febc8e122d3a8e1f24ec7a99a2a987"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 15, de 22 de setembro de 2015
@@ -41,4 +41,7 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUAD.  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20.183.391/0001-34</p>  		</td>  		<td>  			<p>KELLNER</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.412.912/0001-37</p>  		</td>  		<td>  			<p>BLENDED  			WHISKY NORTE WAY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUAD. (letra) |
+| --- | --- | --- | --- | --- |
+| 20.183.391/0001-34 | KELLNER | De 376ml até 670ml | 2208.40.00 | D |
+| 53.412.912/0001-37 | BLENDED WHISKY NORTE WAY | De 671ml até 1000ml | 2208.30.20 | O |

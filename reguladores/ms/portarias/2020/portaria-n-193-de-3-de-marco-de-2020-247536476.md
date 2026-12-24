@@ -37,14 +37,61 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.50.010-6 LEVETIRACETAM 250 mg (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>06- APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>372</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 Ano</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID</p></td><td><p>G40.0, G40.1, G40.2, G40.3, G40.4, G40.4, G40.5,G40.6, G40.7, G40.8</p></td></tr><tr><td><p>CBO</p></td><td><p></p></td></tr><tr><td><p>Serviço/classificação</p></td><td><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.50.010-6 LEVETIRACETAM 250 mg (POR COMPRIMIDO) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 372 |
+| Sexo | Ambos |
+| Idade Mínima | 0 Ano |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID | G40.0, G40.1, G40.2, G40.3, G40.4, G40.4, G40.5,G40.6, G40.7, G40.8 |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.50.011-4 LEVETIRACETAM 750 mg (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>06- APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>124</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 Ano</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID</p></td><td><p>G40.0, G40.1, G40.2, G40.3, G40.4, G40.4, G40.5,G40.6, G40.7, G40.8</p></td></tr><tr><td><p>CBO</p></td><td><p></p></td></tr><tr><td><p>Serviço/classificação</p></td><td><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.50.011-4 LEVETIRACETAM 750 mg (POR COMPRIMIDO) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 124 |
+| Sexo | Ambos |
+| Idade Mínima | 0 Ano |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID | G40.0, G40.1, G40.2, G40.3, G40.4, G40.4, G40.5,G40.6, G40.7, G40.8 |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.29.006-3 - LANREOTIDA 60 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td></tr><tr><td><p>Valor Ambulatorial-SA</p></td><td><p>De: R$ 2.137,21 Para: R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial Total</p></td><td><p>De: R$ 2.137,21 Para: R$ 0,00</p></td></tr></table>
+| Procedimento: | 06.04.29.006-3 - LANREOTIDA 60 MG INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Valor Ambulatorial-SA | De: R$ 2.137,21 Para: R$ 0,00 |
+| Valor ambulatorial Total | De: R$ 2.137,21 Para: R$ 0,00 |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.29.007-1 - LANREOTIDA 90 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td></tr><tr><td><p>Valor Ambulatorial-SA</p></td><td><p>De: R$ 2.290,28 Para: R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial Total</p></td><td><p>De: R$ 2.290,28 Para: R$ 0,00</p></td></tr></table>
+| Procedimento: | 06.04.29.007-1 - LANREOTIDA 90 MG INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Valor Ambulatorial-SA | De: R$ 2.290,28 Para: R$ 0,00 |
+| Valor ambulatorial Total | De: R$ 2.290,28 Para: R$ 0,00 |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.29.008-0 - LANREOTIDA 120 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td></tr><tr><td><p>Valor Ambulatorial-SA</p></td><td><p>De: R$ 2.298,41 Para: R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial Total</p></td><td><p>De: R$ 2.298,41 Para: R$ 0,00</p></td></tr></table>
+| Procedimento: | 06.04.29.008-0 - LANREOTIDA 120 MG INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Valor Ambulatorial-SA | De: R$ 2.298,41 Para: R$ 0,00 |
+| Valor ambulatorial Total | De: R$ 2.298,41 Para: R$ 0,00 |

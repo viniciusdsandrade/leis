@@ -25,7 +25,18 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no uso de suas atri
 
 **Art. 2º** - Os recursos para efetivação do crédito adicional suplementar serão oriundos de superávit financeiro apurado em 31/12/2018. A destinação do recurso de dará conforme discriminação abaixo:
 
-<table><tr></tr><tr><td><p>CODIGO</p></td><td><p>ESPECIFICAÇÃO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>6.3.</p></td><td><p>Execução da Despesa</p></td><td><p>22.790,00</p></td></tr><tr><td><p>6.3.1.</p></td><td><p>Despesas Correntes</p></td><td><p>22.790,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>22.790,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>22.790,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>Serviços de Instrutores</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>5.790,00</p></td></tr><tr><td><p>6.3.1.3.02.03.003</p></td><td><p>Diárias - Colaboradores</p></td><td><p>5.790,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>Passagens</p></td><td><p>12.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.003</p></td><td><p>Passagens - Colaboradores</p></td><td><p>12.000,00</p></td></tr></table>
+| CODIGO | ESPECIFICAÇÃO | TOTAL |
+| --- | --- | --- |
+| 6.3. | Execução da Despesa | 22.790,00 |
+| 6.3.1. | Despesas Correntes | 22.790,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 22.790,00 |
+| 6.3.1.3.02 | Serviços | 22.790,00 |
+| 6.3.1.3.02.01 | Serviços | 5.000,00 |
+| 6.3.1.3.02.01.004 | Serviços de Instrutores | 5.000,00 |
+| 6.3.1.3.02.03 | Diárias | 5.790,00 |
+| 6.3.1.3.02.03.003 | Diárias - Colaboradores | 5.790,00 |
+| 6.3.1.3.02.04 | Passagens | 12.000,00 |
+| 6.3.1.3.02.04.003 | Passagens - Colaboradores | 12.000,00 |
 
 **Art.3º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

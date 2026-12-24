@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48394/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48394"
-sha256_texto: "79fb071932e682eca77784e8e570be43580aaebe6e7dfbb2d0a73d72c33d823f"
+sha256_texto: "bb1530d4a6313bc4ef8c59aa9a107d6e1bcafdb760f9ddd9cea914fbe725e42e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 305, de 2 de dezembro de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da atribuiç�
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, com efeitos a partir de sua abertura, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE    EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>ATLANTICSUL    TRANSPORTE E LOGÍSTICA LTDA</p>    </td>    <td>    <p>05.267.550/0004-38</p>    </td>    <td>    <p>11089.720063/2013-01</p>    </td>    <td>    <p>04/04/2003</p>    </td>   </tr>   <tr>    <td>    <p>ESTACIONAMENTO    DHETA LTDA</p>    </td>    <td>    <p>06.216.127/0001-29</p>    </td>    <td>    <p>19985.720392/2013-41</p>    </td>    <td>    <p>23/04/2004</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| ATLANTICSUL TRANSPORTE E LOGÍSTICA LTDA | 05.267.550/0004-38 | 11089.720063/2013-01 | 04/04/2003 |
+| ESTACIONAMENTO DHETA LTDA | 06.216.127/0001-29 | 19985.720392/2013-41 | 23/04/2004 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72321/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72321/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72321"
-sha256_texto: "d6be7f8c16b88417a71e5593e39d2a2bd89e394c16573727288f2d85341ea55e"
+sha256_texto: "a7ece6b84b201437b7f38cfb4e6f346b020788e5d2763093dd1ec4e6b8bf68df"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 6, de 16 de março de 2016
@@ -27,7 +27,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso de suas atribuiçõe
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Código  			de Controle</p>  		</td>  		<td>  			<p>Data  			de Emissão</p>  		</td>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Código  			de Controle</p>  		</td>  		<td>  			<p>Data  			de Emissão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>AB92.704D.B089.7DD6</p>  		</td>  		<td>  			<p>22/01/2016</p>  		</td>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>3C31.66AE.8692.6512</p>  		</td>  		<td>  			<p>18/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>EB19.1604.3DEF.F62B</p>  		</td>  		<td>  			<p>22/01/2016</p>  		</td>  		<td>  			<p>11</p>  		</td>  		<td>  			<p>C6EE.1C14.296E.60AC</p>  		</td>  		<td>  			<p>18/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>A697.DD04.6114.7376</p>  		</td>  		<td>  			<p>22/01/2016</p>  		</td>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>B5E2.7E5B.E738.EBA2</p>  		</td>  		<td>  			<p>17/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>55B3.4C8C.32FF.F724</p>  		</td>  		<td>  			<p>22/01/2016</p>  		</td>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>C637.4DED.14DA.F9EC</p>  		</td>  		<td>  			<p>15/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>9D50.97F7.85B2.98CA</p>  		</td>  		<td>  			<p>21/01/2016</p>  		</td>  		<td>  			<p>14</p>  		</td>  		<td>  			<p>3DFF.63C9.F3C6.7F58</p>  		</td>  		<td>  			<p>15/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>523D.7F23.6C2B.E486</p>  		</td>  		<td>  			<p>21/01/2016</p>  		</td>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>A741.D216.9C89.8939</p>  		</td>  		<td>  			<p>15/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>1A80.84D7.24B6.4769</p>  		</td>  		<td>  			<p>20/01/2016</p>  		</td>  		<td>  			<p>16</p>  		</td>  		<td>  			<p>80DB.EB28.3878.3432</p>  		</td>  		<td>  			<p>14/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>302B.EBCE.3B3A.EAEC</p>  		</td>  		<td>  			<p>20/01/2016</p>  		</td>  		<td>  			<p>17</p>  		</td>  		<td>  			<p>5936.F417.5856.84C6</p>  		</td>  		<td>  			<p>14/01/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>9</p>  		</td>  		<td>  			<p>824B.6087.D52C.F372</p>  		</td>  		<td>  			<p>20/01/2016</p>  		</td>  		<td colspan="3">  			<p> </p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Seq</td><td>Código de Controle</td><td>Data de Emissão</td><td>Seq</td><td>Código de Controle</td><td>Data de Emissão</td></tr>
+<tr><td>1</td><td>AB92.704D.B089.7DD6</td><td>22/01/2016</td><td>10</td><td>3C31.66AE.8692.6512</td><td>18/01/2016</td></tr>
+<tr><td>2</td><td>EB19.1604.3DEF.F62B</td><td>22/01/2016</td><td>11</td><td>C6EE.1C14.296E.60AC</td><td>18/01/2016</td></tr>
+<tr><td>3</td><td>A697.DD04.6114.7376</td><td>22/01/2016</td><td>12</td><td>B5E2.7E5B.E738.EBA2</td><td>17/01/2016</td></tr>
+<tr><td>4</td><td>55B3.4C8C.32FF.F724</td><td>22/01/2016</td><td>13</td><td>C637.4DED.14DA.F9EC</td><td>15/01/2016</td></tr>
+<tr><td>5</td><td>9D50.97F7.85B2.98CA</td><td>21/01/2016</td><td>14</td><td>3DFF.63C9.F3C6.7F58</td><td>15/01/2016</td></tr>
+<tr><td>6</td><td>523D.7F23.6C2B.E486</td><td>21/01/2016</td><td>15</td><td>A741.D216.9C89.8939</td><td>15/01/2016</td></tr>
+<tr><td>7</td><td>1A80.84D7.24B6.4769</td><td>20/01/2016</td><td>16</td><td>80DB.EB28.3878.3432</td><td>14/01/2016</td></tr>
+<tr><td>8</td><td>302B.EBCE.3B3A.EAEC</td><td>20/01/2016</td><td>17</td><td>5936.F417.5856.84C6</td><td>14/01/2016</td></tr>
+<tr><td>9</td><td>824B.6087.D52C.F372</td><td>20/01/2016</td><td colspan="3"></td></tr>
+</table>
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

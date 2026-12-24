@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficência e Caridade de Lajeado - Hospital Bruno Born</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 91.162.511/0001-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2252287</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Benjamin Constant, nº 881, Bairro: Centro, Lajeado/RS, CEP: 95.900-010.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Beneficência e Caridade de Lajeado - Hospital Bruno Born
+
+II - CNPJ: 91.162.511/0001-65
+
+III - CNES: 2252287
+
+IV - endereço: Avenida Benjamin Constant, nº 881, Bairro: Centro, Lajeado/RS, CEP: 95.900-010.
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

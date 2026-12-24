@@ -29,11 +29,19 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>................</p></td><td><p>.....................................................................................</p></td></tr><tr><td><p>2207.10.90</p></td><td><p>Ex 001 - Solução de álcool etílico não desnaturado, contendo, em volume, 80% ou mais de álcool etílico</p></td></tr><tr><td><p>3002.12.29</p></td><td><p>Ex 001 - Imunoglobulina C (IgC) e Imunoglobulina M (IgM)</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| ................ | ..................................................................................... |
+| 2207.10.90 | Ex 001 - Solução de álcool etílico não desnaturado, contendo, em volume, 80% ou mais de álcool etílico |
+| 3002.12.29 | Ex 001 - Imunoglobulina C (IgC) e Imunoglobulina M (IgM) |
 
 Leia-se:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>................</p></td><td><p>.....................................................................................</p></td></tr><tr><td><p>2207.10.90</p></td><td><p>Ex 001 - Exceto para fins carburantes, conforme especificações determinadas pela Agência Nacional do Petróleo - ANP</p></td></tr><tr><td><p>3002.12.29</p></td><td><p>Ex 001 - Imunoglobulina G (IgG) e Imunoglobulina M (IgM)</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| ................ | ..................................................................................... |
+| 2207.10.90 | Ex 001 - Exceto para fins carburantes, conforme especificações determinadas pela Agência Nacional do Petróleo - ANP |
+| 3002.12.29 | Ex 001 - Imunoglobulina G (IgG) e Imunoglobulina M (IgM) |
 
 **Art. 3º** Esta Resolução entrará em vigor na data da sua publicação.
 
@@ -43,4 +51,30 @@ Presidente do Comitê-Executivo de Gestão Substituto
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>5911.90.00</p></td><td><p>Ex 001 - Tecidos planos, com urdidura ou trama múltiplas, feltrados ou não, mesmo impregnados ou revestidos, para fabricação de máscaras de proteção</p></td></tr><tr><td><p>7616.99.00</p></td><td><p>Ex 001 - Suporte metálico com 2 ou 3 articulações, com gancho para apoio, para circuitos respiratórios.</p></td></tr><tr><td><p>8473.30.41</p></td><td><p>Ex 001 - Placa-mãe SBC (single board computer), com memoria RAM e Compact Flash</p></td></tr><tr><td><p>8473.30.49</p></td><td><p>Ex 004 - Placa controladora de touch screen com tecnologia SAW (Onda Superficial Acústica)</p></td></tr><tr><td><p>8473.30.99</p></td><td><p>Ex 024 - Painel touch screen com tecnologia SAW (Onda Superficial Acústica)</p></td></tr><tr><td><p>8481.20.90</p></td><td><p>Ex 075 - Válvulas solenóides proporcionais, para uso em ventiladores pulmonares</p></td></tr><tr><td><p>8481.80.92</p></td><td><p>Ex 037 - Válvula Solenoide Liga/Desliga</p></td></tr><tr><td><p>8501.10.19</p></td><td><p>Ex 001 - Motor de passo 7,2°, com potência de 1,67W, de corrente contínua</p></td></tr><tr><td><p>8504.40.21</p></td><td><p>Ex 001 - Fonte chaveada com tensão de entrada de 90 a 264 V e potência de 110W, compatível com a Norma EN/IEC/UL 60601-1.</p></td></tr><tr><td><p>8507.20.10</p></td><td><p>Ex 001 - Bateria Chumbo-Ácido</p></td></tr><tr><td><p>8507.60.00</p></td><td><p>Ex 002 - Bateria Pack 6 de íons de lítio, com tensão 11,4 V e capacidade de 4000 mAh</p></td></tr><tr><td></td><td><p>Ex 003 - Bateria de lítio com cabo, composta por células de lítio, com potência entre 130W e 170W</p></td></tr><tr><td><p>8523.51.10</p></td><td><p>Ex 005 - Cartão de memória do tipo microSD de classe industrial com capacidade de até 2GBytes</p></td></tr><tr><td><p>8528.52.20</p></td><td><p>Ex 014 - Monitor LCD de 17" com proporção 4:3 e com touch screen resistivo</p></td></tr><tr><td><p>8529.90.20</p></td><td><p>Ex 032 - Display LCD TFT 12.1"</p></td></tr><tr><td><p>8548.90.90</p></td><td><p>Ex 001 - Display 5,7 polegadas</p></td></tr><tr><td><p>9019.20.10</p></td><td><p>Ex 030 - Micro misturador de gases, para uso em ventiladores pulmonares</p></td></tr><tr><td><p>9019.20.30</p></td><td><p>Ex 001 - Placa de circuito impresso, para aparelhos respiratórios de reanimação</p></td></tr><tr><td></td><td><p>Ex 002 - Sensor de fluxo de ar ou oxigênio, para aparelhos respiratórios de reanimação</p></td></tr><tr><td><p>9026.10.19</p></td><td><p>Ex 001 - Sensor de Fluxo para ar ou oxigênio</p></td></tr><tr><td></td><td><p>Ex 002 - Medidor de vazão de ar e de oxigênio, com compensação de temperatura e pressão atmosférica na faixa de 0 a 300 l/min, com conexão de entrada e saída padrão 22 mm, com display LCD integrado para monitoração de fluxo, pressão e temperatura</p></td></tr><tr><td><p>9026.20.90</p></td><td><p>Ex 001 - Sensor de baixa e ultrabaixa pressão, para utilização em ventiladores pulmonares</p></td></tr><tr><td><p>9027.10.00</p></td><td><p>Ex 165 - Célula de medição de concentração de oxigênio</p></td></tr><tr><td><p>9027.90.99</p></td><td><p>Ex 020 - Sensor O2 Paramagnético</p></td></tr><tr><td><p>9031.80.99</p></td><td><p>Ex 1000 - Simulador de complacência pulmonar com resistências para as faixas de adulto a pediátrico, composto por fole integrados a molas ou pistões ativos, para monitorar volumes e pressões ventilatórias</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 5911.90.00 | Ex 001 - Tecidos planos, com urdidura ou trama múltiplas, feltrados ou não, mesmo impregnados ou revestidos, para fabricação de máscaras de proteção |
+| 7616.99.00 | Ex 001 - Suporte metálico com 2 ou 3 articulações, com gancho para apoio, para circuitos respiratórios. |
+| 8473.30.41 | Ex 001 - Placa-mãe SBC (single board computer), com memoria RAM e Compact Flash |
+| 8473.30.49 | Ex 004 - Placa controladora de touch screen com tecnologia SAW (Onda Superficial Acústica) |
+| 8473.30.99 | Ex 024 - Painel touch screen com tecnologia SAW (Onda Superficial Acústica) |
+| 8481.20.90 | Ex 075 - Válvulas solenóides proporcionais, para uso em ventiladores pulmonares |
+| 8481.80.92 | Ex 037 - Válvula Solenoide Liga/Desliga |
+| 8501.10.19 | Ex 001 - Motor de passo 7,2°, com potência de 1,67W, de corrente contínua |
+| 8504.40.21 | Ex 001 - Fonte chaveada com tensão de entrada de 90 a 264 V e potência de 110W, compatível com a Norma EN/IEC/UL 60601-1. |
+| 8507.20.10 | Ex 001 - Bateria Chumbo-Ácido |
+| 8507.60.00 | Ex 002 - Bateria Pack 6 de íons de lítio, com tensão 11,4 V e capacidade de 4000 mAh |
+|  | Ex 003 - Bateria de lítio com cabo, composta por células de lítio, com potência entre 130W e 170W |
+| 8523.51.10 | Ex 005 - Cartão de memória do tipo microSD de classe industrial com capacidade de até 2GBytes |
+| 8528.52.20 | Ex 014 - Monitor LCD de 17" com proporção 4:3 e com touch screen resistivo |
+| 8529.90.20 | Ex 032 - Display LCD TFT 12.1" |
+| 8548.90.90 | Ex 001 - Display 5,7 polegadas |
+| 9019.20.10 | Ex 030 - Micro misturador de gases, para uso em ventiladores pulmonares |
+| 9019.20.30 | Ex 001 - Placa de circuito impresso, para aparelhos respiratórios de reanimação |
+|  | Ex 002 - Sensor de fluxo de ar ou oxigênio, para aparelhos respiratórios de reanimação |
+| 9026.10.19 | Ex 001 - Sensor de Fluxo para ar ou oxigênio |
+|  | Ex 002 - Medidor de vazão de ar e de oxigênio, com compensação de temperatura e pressão atmosférica na faixa de 0 a 300 l/min, com conexão de entrada e saída padrão 22 mm, com display LCD integrado para monitoração de fluxo, pressão e temperatura |
+| 9026.20.90 | Ex 001 - Sensor de baixa e ultrabaixa pressão, para utilização em ventiladores pulmonares |
+| 9027.10.00 | Ex 165 - Célula de medição de concentração de oxigênio |
+| 9027.90.99 | Ex 020 - Sensor O2 Paramagnético |
+| 9031.80.99 | Ex 1000 - Simulador de complacência pulmonar com resistências para as faixas de adulto a pediátrico, composto por fole integrados a molas ou pistões ativos, para monitorar volumes e pressões ventilatórias |

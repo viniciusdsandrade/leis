@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63486/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63486"
-sha256_texto: "bc107e34b1ca12bde3257012e36da51cd165a6026591857ea607b80df899db03"
+sha256_texto: "c9eca05e3c76df02fa2e526535100ede476a63f233becd77859cd68719d452bd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 321, de 20 de abril de 2015
@@ -25,10 +25,28 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO
 
 Anular as inscrições no Cadastro Nacional de Pessoa Jurídica (CNPJ) dos contribuintes descritos abaixo. A anulação das inscrições é motivada pelo vício na inscrição, conforme previsto no inciso II do art.. 33 da Instrução Normativa RFB nº 1.470 de 30 de maio de 2014.
 
-<table>  		<tr>  			<td>  				<p>PROCESSO:  				14311.720030/2015-21</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE:  				JUSSARA CARDOSO SILVA 82128278104</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				14.918.281/0001-70</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Data  				de cancelamento: efeitos a partir da data de abertura da  				inscrição</p>  			</td>  		</tr>  	</table>
+PROCESSO: 14311.720030/2015-21
 
-<table>  		<tr>  			<td>  				<p>PROCESSO:  				14311.720028/2015-52</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE:  				CRISTIENE RODRIGUES DA SILVA 22387644883</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				14.519.416/0001-25</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Data  				de cancelamento: efeitos a partir da data de abertura da  				inscrição</p>  			</td>  		</tr>  	</table>
+CONTRIBUINTE: JUSSARA CARDOSO SILVA 82128278104
 
-<table>  		<tr>  			<td>  				<p>PROCESSO:  				14311.720020/2015-96</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE:  				RAFAEL MANFREDI DE AZEVEDO 40616141858</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				12.789.973/0001-30</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Data  				de cancelamento: efeitos a partir da data de abertura da  				inscrição</p>  			</td>  		</tr>  	</table>
+CNPJ: 14.918.281/0001-70
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
+
+PROCESSO: 14311.720028/2015-52
+
+CONTRIBUINTE: CRISTIENE RODRIGUES DA SILVA 22387644883
+
+CNPJ: 14.519.416/0001-25
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
+
+PROCESSO: 14311.720020/2015-96
+
+CONTRIBUINTE: RAFAEL MANFREDI DE AZEVEDO 40616141858
+
+CNPJ: 12.789.973/0001-30
+
+Data de cancelamento: efeitos a partir da data de abertura da inscrição
 
 REGINA COELI ALVES DE MELLO

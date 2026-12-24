@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45393/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45393/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45393"
-sha256_texto: "5f2f6a910242405b392e1ee14256da67e20219f31ae4c8072c841f52f1078550"
+sha256_texto: "1a3cee6e52de73fc549d7157845b72d2f1cec561b12ebfcae14ac62e1e20dbbf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 42, de 29 de agosto de 2013
@@ -41,8 +41,8 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes). Três parcelas
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>067.533.104-87 </p>    </td>   </tr>  </table>
+067.533.104-87
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>41.140.583/0001-33</p>    </td>   </tr>  </table>
+41.140.583/0001-33

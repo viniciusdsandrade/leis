@@ -27,7 +27,12 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado, a Unidade Especializada em Cuidados Prolongados - UCP, com 20 leitos, do estabelecimento a seguir descrito:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade Especializada em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Hospital</p></td><td><p>Santa Casa de Misericórdia de Guariba</p></td></tr><tr><td><p>Nº leitos</p></td><td><p>20</p></td></tr><tr><td><p>SCNES</p></td><td><p>2026805</p></td></tr><tr><td><p>CNPJ</p></td><td><p>48.662.167/0001-44</p></td></tr></table>
+| Código | 09.08 - Unidade Especializada em Cuidados Prolongados - UCP |
+| --- | --- |
+| Hospital | Santa Casa de Misericórdia de Guariba |
+| Nº leitos | 20 |
+| SCNES | 2026805 |
+| CNPJ | 48.662.167/0001-44 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017, Capítulo II, Seção XI, artigos 948 a 966 terão suspensos os efeitos de seu cadastramento.
 

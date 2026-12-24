@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69530/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69530/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69530"
-sha256_texto: "70f79aace15a9f7712928afd31dced3178f17b7dfd474ac6efa5880f99bb41d3"
+sha256_texto: "e82589d25a5a736fcb0987d685216992c2713135af12c652c36f79c99646ae3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 1, de 23 de outubro de 2015
@@ -45,4 +45,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>00.934.446/0001-93</p>  							</td>  							<td>  								<p>80.861.875/0001-17</p>  							</td>  							<td>  								<p>85.157.329/0001-13</p>  							</td>  						</tr>  					</table>
+| 00.934.446/0001-93 | 80.861.875/0001-17 | 85.157.329/0001-13 |
+| --- | --- | --- |

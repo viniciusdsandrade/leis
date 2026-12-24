@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 23 RJ 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: CLINOP - Clínica de Olhos Pegado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 30.347.876/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3741575</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Ernani do Amaral Peixoto, nº 36, Sala 307, Bairro: Centro, Niterói/RJ, CEP: 24.020-074.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 23 RJ 13
+
+I - denominação: CLINOP - Clínica de Olhos Pegado
+
+II - CNPJ: 30.347.876/0001-70
+
+III - CNES: 3741575
+
+IV - endereço: Avenida Ernani do Amaral Peixoto, nº 36, Sala 307, Bairro: Centro, Niterói/RJ, CEP: 24.020-074.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,9 +59,25 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 DF 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Águas Claras - Ímpar Serviços Hospitalares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.884.855/0024-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0049867</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Arariba Lote 03 E, nº 05, Bairro: Águas Claras, Brasília/DF, CEP: 71.927-360.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 DF 07
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 DF 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Alvorada de Brasília - ESHO Empresa de Serviços Hospitalares S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.435.005/0046-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6921434</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SHCS EQ 710/910, S/N, Conjunto B, Bairro: Asa Sul, Brasília/DF, CEP: 70.390-108.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Águas Claras - Ímpar Serviços Hospitalares
+
+II - CNPJ: 60.884.855/0024-40
+
+III - CNES: 0049867
+
+IV - endereço: Rua Arariba Lote 03 E, nº 05, Bairro: Águas Claras, Brasília/DF, CEP: 71.927-360.
+
+Nº do SNT: 2 21 23 DF 08
+
+I - denominação: Hospital Alvorada de Brasília - ESHO Empresa de Serviços Hospitalares S A
+
+II - CNPJ: 29.435.005/0046-20
+
+III - CNES: 6921434
+
+IV - endereço: SHCS EQ 710/910, S/N, Conjunto B, Bairro: Asa Sul, Brasília/DF, CEP: 70.390-108.
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -61,7 +85,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 RJ 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Andrew Alves Marinho, oftalmologista, CRM 52975664 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 RJ 25
+
+I - responsável técnico: Andrew Alves Marinho, oftalmologista, CRM 52975664 - RJ.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico às equipes de saúde a seguir identificadas:
 
@@ -69,11 +95,31 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Diogo Kloppel Cardoso, hematologista e hemoterapeuta, CRM 23700 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Andresa Lima Melo, hematologista e hemoterapeuta, CRM 16426 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 DF 09
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Flavia Zattar Piazera, hematologista e hemoterapeuta, CRM 17030 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rafael de Sa Vasconcelos, hematologista e hemoterapeuta, CRM 14309 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Jorge Vaz Pinto Neto, hematologista e hemoterapeuta, CRM 9883 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Alberto Pinto da Silveira, hematologista e hemoterapeuta, CRM 5570 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Clarissa de Miranda Fonseca, hematologista e hemoterapeuta, CRM 13785 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Luiz Henrique Athaides Ramos, hematologista e hemoterapeuta, CRM 26171 - DF.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Diogo Kloppel Cardoso, hematologista e hemoterapeuta, CRM 23700 - DF;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Alexandre Barbosa Sotero Caio, hematologista e hemoterapeuta, CRM 7597 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marina Tayla Mesquita Aguiar, hematologista e hemoterapeuta, CRM 21057 - DF.</p></td>     </tr>    </tbody>   </table>
+II - membro: Andresa Lima Melo, hematologista e hemoterapeuta, CRM 16426 - DF.
+
+Nº do SNT: 1 21 23 DF 10
+
+I - responsável técnico: Flavia Zattar Piazera, hematologista e hemoterapeuta, CRM 17030 - DF;
+
+II - membro: Rafael de Sa Vasconcelos, hematologista e hemoterapeuta, CRM 14309 - DF;
+
+III - membro: Jorge Vaz Pinto Neto, hematologista e hemoterapeuta, CRM 9883 - DF;
+
+IV - membro: Carlos Alberto Pinto da Silveira, hematologista e hemoterapeuta, CRM 5570 - DF;
+
+V - membro: Clarissa de Miranda Fonseca, hematologista e hemoterapeuta, CRM 13785 - DF;
+
+VI - membro: Luiz Henrique Athaides Ramos, hematologista e hemoterapeuta, CRM 26171 - DF.
+
+Nº do SNT: 1 21 23 DF 11
+
+I - responsável técnico: Alexandre Barbosa Sotero Caio, hematologista e hemoterapeuta, CRM 7597 - DF;
+
+II - membro: Marina Tayla Mesquita Aguiar, hematologista e hemoterapeuta, CRM 21057 - DF.
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

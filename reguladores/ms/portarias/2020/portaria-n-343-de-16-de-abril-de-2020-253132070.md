@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 03 PR 03</p></td></tr><tr><td><p>I - denominação: Oftalmologia Barigui/Hospital Barigui de Oftalmologia LTDA</p></td></tr><tr><td><p>II - CNPJ: 74.062.019/0001-07</p></td></tr><tr><td><p>III - CNES: 3087727</p></td></tr><tr><td><p>IV - endereço: Rua Cândido Hartmann, nº 1712, Bairro: Mercês, Curitiba/PR, CEP: 80.710-570.</p></td></tr></table>
+Nº do SNT: 2 11 03 PR 03
+
+I - denominação: Oftalmologia Barigui/Hospital Barigui de Oftalmologia LTDA
+
+II - CNPJ: 74.062.019/0001-07
+
+III - CNES: 3087727
+
+IV - endereço: Rua Cândido Hartmann, nº 1712, Bairro: Mercês, Curitiba/PR, CEP: 80.710-570.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,17 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 03 PR 04</p></td></tr><tr><td><p>I - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068;</p></td></tr><tr><td><p>II - membro: Artur José Schmitt, oftalmologista, CRM 18902;</p></td></tr><tr><td><p>III - membro: Vanessa Maria Dabul, oftalmologista, CRM 16589;</p></td></tr><tr><td><p>IV - membro: Fernanda Veronica Ribeiro Piccoli Schmitt, oftalmologista, CRM 20914;</p></td></tr><tr><td><p>V - membro: Marina Carvalho Gulin, oftalmologista, CRM 27019.</p></td></tr></table>
+Nº do SNT: 1 11 03 PR 04
+
+I - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068;
+
+II - membro: Artur José Schmitt, oftalmologista, CRM 18902;
+
+III - membro: Vanessa Maria Dabul, oftalmologista, CRM 16589;
+
+IV - membro: Fernanda Veronica Ribeiro Piccoli Schmitt, oftalmologista, CRM 20914;
+
+V - membro: Marina Carvalho Gulin, oftalmologista, CRM 27019.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

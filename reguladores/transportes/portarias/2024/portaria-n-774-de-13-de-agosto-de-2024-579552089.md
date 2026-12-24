@@ -35,14 +35,26 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Paraíba</p><p>Processo nº 50000.032696/2023-14</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Paraíba
+
+Processo nº 50000.032696/2023-14
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Obras e Serviços de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 2ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes</p></td>      <td rowspan="1" colspan="1"><p>5.485.441,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>5.485.441,35</p></td>     </tr>    </tbody>   </table>
+| Programa de Obras e Serviços de Infraestrutura | Proposta Aprovada da 2ª Alteração 2024 |
+| --- | --- |
+| Investimento | Valor R$ |
+| Obras e Serviços de Infraestrutura no Sistema de Transportes | 5.485.441,35 |
+| Total do Programa | 5.485.441,35 |
 
 Quadro Resumo dos Investimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia/Trecho</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>      <td rowspan="1" colspan="1"><p>Situação Atual</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Implantação e pavimentação das rodovias PB-033 e PB-035 - Trecho Praia de Campina/Rio Tinto</p></td>      <td rowspan="1" colspan="1"><p>20,83</p></td>      <td rowspan="1" colspan="1"><p>Obra em andamento</p></td>      <td rowspan="1" colspan="1"><p>4.285.441,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pavimentação da rodovia PB-378 - Trecho Manaíra/Divisa PB/PE</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>      <td rowspan="1" colspan="1"><p>Obra em andamento</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>5.485.441,35</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia/Trecho</td><td>Extensão (km)</td><td>Situação Atual</td><td>Valor</td></tr>
+<tr><td>Implantação e pavimentação das rodovias PB-033 e PB-035 - Trecho Praia de Campina/Rio Tinto</td><td>20,83</td><td>Obra em andamento</td><td>4.285.441,35</td></tr>
+<tr><td>Pavimentação da rodovia PB-378 - Trecho Manaíra/Divisa PB/PE</td><td>8,76</td><td>Obra em andamento</td><td>1.200.000,00</td></tr>
+<tr><td colspan="3">Total Geral</td><td>5.485.441,35</td></tr>
+</table>

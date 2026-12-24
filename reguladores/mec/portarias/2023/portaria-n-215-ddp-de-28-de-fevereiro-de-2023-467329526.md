@@ -29,7 +29,12 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Serraglio</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lilian Louise Fabre Santos</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Camila Cesário Pereira De Andrade</p></td>      <td rowspan="1" colspan="1"><p>7,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Flávia Martini Ramos</p></td>      <td rowspan="1" colspan="1"><p>7,29</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | João Paulo Serraglio | 8,36 |
+| 2º | Lilian Louise Fabre Santos | 7,98 |
+| 3º | Camila Cesário Pereira De Andrade | 7,68 |
+| 4º | Flávia Martini Ramos | 7,29 |
 
 Lista de candidatos com deficiência:
 

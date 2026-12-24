@@ -43,4 +43,6 @@ MAÍRA BATISTA BOTELHO
 
 Mato Grosso do Sul
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/MS</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 055/2022</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande/MS</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Biomolecular Laboratório de Biologia Molecular e Histocompatibilidade, CNES: 3822613</p></td>      <td rowspan="1" colspan="1"><p>3.710</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/MS | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 055/2022 | Campo Grande/MS | Municipal | Biomolecular Laboratório de Biologia Molecular e Histocompatibilidade, CNES: 3822613 | 3.710 |

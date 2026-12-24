@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DATACONTA SISTEMAS LTDA - EPP</p> <p> </p> </td> <td> <p>18.174.367/0001-97</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1322013, nome: BRASILPDV, versão: 4.0.1, código: MD-5: C78D63DC06EBC7BF6DF751C6295635D2</p> <p>*BrasilPDV</p> </td> </tr><tr><td> <p>ADM DEVELOPER ASSESSORIA E SERVICO S LTDA</p> </td> <td> <p>03.489.683/0001-80</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2372013, nome: Admex - Modulo Frente De Caixa, versão: 3.1.0, código: MD-5: A09A1FCEB27439F8392EAB4073B9653C *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DATACONTA SISTEMAS LTDA - EPP | 18.174.367/0001-97 | Laudo de Análise Funcional de PAF-ECF número: POL1322013, nome: BRASILPDV, versão: 4.0.1, código: MD-5: C78D63DC06EBC7BF6DF751C6295635D2<br>\*BrasilPDV |
+| ADM DEVELOPER ASSESSORIA E SERVICO S LTDA | 03.489.683/0001-80 | Laudo de Análise Funcional de PAF-ECF número: POL2372013, nome: Admex - Modulo Frente De Caixa, versão: 3.1.0, código: MD-5: A09A1FCEB27439F8392EAB4073B9653C \*CAIXA |
 
 2\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PALANCIO SOLUÇÕES EM INFORMÁTICA LTDA</p> </td> <td> <p>08.927.517/0001-32</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0082013, nome: Palancio PDV, versão: 3.5, código: MD-5:</p> <p>E8F188D73291D44B64699FBE539D82EE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PALANCIO SOLUÇÕES EM INFORMÁTICA LTDA | 08.927.517/0001-32 | Laudo de Análise Funcional de PAF-ECF número: UDB0082013, nome: Palancio PDV, versão: 3.5, código: MD-5:<br>E8F188D73291D44B64699FBE539D82EE |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

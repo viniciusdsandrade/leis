@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69245/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69245/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69245"
-sha256_texto: "91f7ca8d0e0446b9ffabee17f1cc77897f57b477299b05a3f40c66350e0ffead"
+sha256_texto: "f8907c255f3025b93e3b84a201b07aa2c998a94f8aee752b66b65f0505030d41"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/POA nº 57, de 17 de abril de 2012
@@ -27,7 +27,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE com delegação de compe
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>COM.  				PINHEIRO MATERIAIS P/CONSTRUÇÕES LTDA   				</p>  			</td>  			<td>  				<p>87.488.359/0001-38  				  				</p>  			</td>  			<td>  				<p>11080.000607/2012-13  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>REIMUNDO  				AVELINO DAL SANTO   				</p>  			</td>  			<td>  				<p>93.355.592/0001-45  				  				</p>  			</td>  			<td>  				<p>11080.000627/2012-86  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>COM.WENDER  				DE MATERIAIS P/CONSTRUÇÕES LTDA   				</p>  			</td>  			<td>  				<p>87.389.813/0001-01  				  				</p>  			</td>  			<td>  				<p>11080.000577/2012-37  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MAGSUL  				INDÚSTRIA E COMÉRCIO IMP. E EXP. LTDA   				</p>  			</td>  			<td>  				<p>91.462.473/0001-66  				  				</p>  			</td>  			<td>  				<p>11080.000617/2012-41  				  				</p>  			</td>  		</tr>  	</table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| COM. PINHEIRO MATERIAIS P/CONSTRUÇÕES LTDA | 87.488.359/0001-38 | 11080.000607/2012-13 |
+| REIMUNDO AVELINO DAL SANTO | 93.355.592/0001-45 | 11080.000627/2012-86 |
+| COM.WENDER DE MATERIAIS P/CONSTRUÇÕES LTDA | 87.389.813/0001-01 | 11080.000577/2012-37 |
+| MAGSUL INDÚSTRIA E COMÉRCIO IMP. E EXP. LTDA | 91.462.473/0001-66 | 11080.000617/2012-41 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

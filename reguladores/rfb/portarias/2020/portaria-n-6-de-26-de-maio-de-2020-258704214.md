@@ -23,7 +23,9 @@ O SUPERVISOR DA EQUIPE REGIONAL DE PARCELAMENTOS FAZENDÁRIOS, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>00.447.405/0001-72</p><p>incorporado pelo CNPJ 56.854.391/0001-66</p></td><td><p>SERBRAS ARTEFATOS METÁLICOS E COMÉRCIO LTDA incorporada por SITELA INDÚSTRIA DE TELAS EIRELI</p></td><td><p>10830.725117/2020-32</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 00.447.405/0001-72<br>incorporado pelo CNPJ 56.854.391/0001-66 | SERBRAS ARTEFATOS METÁLICOS E COMÉRCIO LTDA incorporada por SITELA INDÚSTRIA DE TELAS EIRELI | 10830.725117/2020-32 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

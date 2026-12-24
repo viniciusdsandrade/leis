@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68514/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68514/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68514"
-sha256_texto: "4636f8b31ffd0c2aec69bfe2ed7656f0c634f70cb835ff63d87a6153354949a0"
+sha256_texto: "56fba9e657a6959d1e54d61de478869b0852287d8a8f8a2a489971664900fed2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 5, de 30 de setembro de 2015
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Ficam inscritas no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, as seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINICIUS  			RAMPELLOTTI MOREIRA</p>  		</td>  		<td>  			<p>086.027.569-84</p>  		</td>  		<td>  			<p>10921.720682/2015-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			ALEXANDRE CORREIA GUIMARÃES</p>  		</td>  		<td>  			<p>101.812.789-52</p>  		</td>  		<td>  			<p>10921.720683/2015-71</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VINICIUS RAMPELLOTTI MOREIRA | 086.027.569-84 | 10921.720682/2015-27 |
+| CARLOS ALEXANDRE CORREIA GUIMARÃES | 101.812.789-52 | 10921.720683/2015-71 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

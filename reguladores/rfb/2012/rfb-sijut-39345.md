@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39345/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39345/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39345"
-sha256_texto: "fea7643a1fbb555769b9a8f804c79768a24d350bb5a74d97878ab752704f30f8"
+sha256_texto: "939cba2a153612ba54a41dad2ac534a8ad0319e09ba66952f6cbeb598d8c5a2a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 39, de 12 de dezembro de 2012
@@ -31,4 +31,18 @@ DARIO DA SILVA BRAYNER FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do veículo: AM 200    Euro 5 </p>    </td>   </tr>   <tr>    <td>    <p>Versão: Microonibus Agrale    Marruá AM 200</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte:    11 (onze pessoas), incluindo o motorista</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por    compressão a diesel </p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 2.800 cm³ </p>    </td>   </tr>   <tr>    <td>    <p>Marca: AGRALE </p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: AGRALE S.A </p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2012/2012 </p>    </td>   </tr>  </table>
+Nome do veículo: AM 200 Euro 5
+
+Versão: Microonibus Agrale Marruá AM 200
+
+Capacidade de transporte: 11 (onze pessoas), incluindo o motorista
+
+Tipo de ignição: por compressão a diesel
+
+Cilindradas: 2.800 cm³
+
+Marca: AGRALE
+
+Fabricante: AGRALE S.A
+
+Ano/modelo: 2012/2012

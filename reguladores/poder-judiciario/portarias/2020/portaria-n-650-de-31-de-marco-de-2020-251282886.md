@@ -21,7 +21,12 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS no uso d
 
 **Art. 1º** Transformar as Funções Comissionadas, abaixo relacionadas, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>Origem</p></td><td><p>Destino</p></td></tr><tr><td><p>1</p></td><td><p>01 (uma) FC-03 da Coordenadoria de Conciliação de Precatórios - COORPRE (3287)</p></td><td><p>01 (uma) FC-03 do Serviço Recrutamento, Seleção e Movimentação de Pessoal - SUCAP</p></td></tr><tr><td><p>2</p></td><td><p>01 (uma) FC-02 - Núcleo de Análise de Conformidade Documental - SUCAP (5355)</p></td><td><p>01 (uma) FC-02 - Serviço de Registros de Cargos e Funções - SUCAP</p></td></tr><tr><td><p>3</p></td><td><p>01 (uma) FC-02 - Núcleo de Análise de Conformidade Documental - SUCAP (1677)</p></td><td><p>01 (uma) FC-02 - do Serviço Recrutamento, Seleção e Movimentação de Pessoal - SUCAP</p></td></tr><tr><td><p>4</p></td><td><p>01 (uma) FC-03 de Assistente - Vara aguardando destinação (4608)</p></td><td><p>01 (uma) FC-03 da Coordenadoria de Conciliação de Precatórios - COORPRE</p></td></tr></table>
+| item | Origem | Destino |
+| --- | --- | --- |
+| 1 | 01 (uma) FC-03 da Coordenadoria de Conciliação de Precatórios - COORPRE (3287) | 01 (uma) FC-03 do Serviço Recrutamento, Seleção e Movimentação de Pessoal - SUCAP |
+| 2 | 01 (uma) FC-02 - Núcleo de Análise de Conformidade Documental - SUCAP (5355) | 01 (uma) FC-02 - Serviço de Registros de Cargos e Funções - SUCAP |
+| 3 | 01 (uma) FC-02 - Núcleo de Análise de Conformidade Documental - SUCAP (1677) | 01 (uma) FC-02 - do Serviço Recrutamento, Seleção e Movimentação de Pessoal - SUCAP |
+| 4 | 01 (uma) FC-03 de Assistente - Vara aguardando destinação (4608) | 01 (uma) FC-03 da Coordenadoria de Conciliação de Precatórios - COORPRE |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,7 +37,9 @@ Considerando a correspondente avaliação pela Secretaria Especial de Saúde Ind
 
 **Art. 1º** Fica habilitado o Centro de Especialidades Odontológicas descrito a seguir, ao recebimento do Incentivo de Atenção Especializada aos Povos Indígenas (IAE-PI):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PA</p></td><td><p>150808</p></td><td><p>Tucumã</p></td><td><p>Centro de Especialidades Odontológicas</p></td><td><p>5722594</p></td><td><p>Municipal</p></td><td><p>81.04 - IAE - PI</p></td><td><p>74.250,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150808 | Tucumã | Centro de Especialidades Odontológicas | 5722594 | Municipal | 81.04 - IAE - PI | 74.250,00 |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 74.250,00 (setenta e quatro mil e duzentos e cinquenta reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Pará e Município de Tucumã.
 

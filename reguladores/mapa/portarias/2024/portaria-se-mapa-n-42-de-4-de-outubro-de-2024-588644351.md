@@ -35,4 +35,165 @@ CLEBER OLIVEIRA SOARES
 
 MUNICÍPIOS CONSIDERADOS LOCALIDADES DE DIFÍCIL PROVIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>ASSIS BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>BRASILÉIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>CRUZEIRO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>EPITACIOLÂNDIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>PLÁCIDO DE CASTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>RIO BRANCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>SENADOR GUIOMARD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>SENA MADUREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>TARAUACÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>BOCA DO ACRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>HUMAITÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>ITACOATIARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MAUÉS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>PARINTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>SÃO GABRIEL DA CACHOEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>TABATINGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>TEFÉ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>LARANJAL DO JARI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>OIAPOQUE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>BALSAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CODÓ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE DUTRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SANTA INÊS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>AMAMBAÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>ANASTÁCIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>AQUIDAUANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>BELA VISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>CORUMBÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>DOURADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>GUIA LOPES DA LAGUNA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>IGUATEMI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>ITAQUIRAÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>JUTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>MUNDO NOVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>NAVIRAÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>PONTA PORÃ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>PORTO MURTINHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>ÁGUA BOA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>ALTA FLORESTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>ALTO ARAGUAIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>ARAPUTANGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>BARRA DO BUGRES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>BARRA DO GARÇAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>CÁCERES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>DIAMANTINO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>JUÍNA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>LUCAS DO RIO VERDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>MIRASSOL D'OESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>NOVA MUTUM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>PARANATINGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>PEDRA PRETA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>PONTES E LACERDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>PRIMAVERA DO LESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DOS QUATRO MARCOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SINOP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SORRISO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>TANGARÁ DA SERRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>VILA RICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ABAETETUBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ÁGUA AZUL DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ALMEIRIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ALTAMIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BARCARENA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>CAPANEMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>IPIXUNA DO PARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ITAITUBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>MÃE DO RIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>NOVO PROGRESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>NOVO REPARTIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ÓBIDOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ORIXIMINÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>PARAGOMINAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>REDENÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>SANTA MARIA DO PARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>SANTANA DO ARAGUAIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>SÃO FÉLIX DO XINGU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>TOMÉ-AÇU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>TUCUMÃ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>URUARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>XINGUARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CAFELÂNDIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CASCAVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CRUZEIRO DO OESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>DOIS VIZINHOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>FOZ DO IGUAÇU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO BELTRÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>GUAÍRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>ITAIPULÂNDIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>LARANJEIRAS DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>MARECHAL CÂNDIDO RONDON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>MATELÂNDIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>MEDIANEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>PATO BRANCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SANTA HELENA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SÃO MIGUEL DO IGUAÇU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>TOLEDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>UMUARAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>ARIQUEMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>CACOAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>CHUPINGUAIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>ESPIGÃO D'OESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>GUAJARÁ-MIRIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>HUMAITÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>JARU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>JI-PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>OURO PRETO DO OESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PIMENTA BUENO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PORTO VELHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>ROLIM DE MOURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>SÃO MIGUEL DO GUAPORÉ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>VILHENA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>BONFIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>PACARAIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>ALEGRETE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>BAGÉ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>CHUÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>ERECHIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>FREDERICO WESTPHALEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>HULHA NEGRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>IJUÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>ITAQUI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>JAGUARÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>MIRAGUAÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PELOTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PORTO MAUÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PORTO XAVIER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>QUARAÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>RIO GRANDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SANT'ANA DO LIVRAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SANTA ROSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SANTO ÂNGELO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SÃO BORJA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SÃO GABRIEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUIZ GONZAGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SARANDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TRÊS PASSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TRINDADE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>URUGUAIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>ABELARDO LUZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>CHAPECÓ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>CONCÓRDIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>DIONÍSIO CERQUEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>GUATAMBÚ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>IPUMIRIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>ITAPIRANGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>MARAVILHA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>NOVA ERECHIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>QUILOMBO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>SÃO MIGUEL DO OESTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>SEARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>XANXERÊ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>XAXIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>ARAGUAÍNA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>DIANÓPOLIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>GUARAÍ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PALMEIRAS DO TOCANTINS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO |
+| --- | --- |
+| AC | ASSIS BRASIL |
+| AC | BRASILÉIA |
+| AC | CRUZEIRO DO SUL |
+| AC | EPITACIOLÂNDIA |
+| AC | PLÁCIDO DE CASTRO |
+| AC | RIO BRANCO |
+| AC | SENADOR GUIOMARD |
+| AC | SENA MADUREIRA |
+| AC | TARAUACÁ |
+| AM | BOCA DO ACRE |
+| AM | HUMAITÁ |
+| AM | ITACOATIARA |
+| AM | MAUÉS |
+| AM | PARINTINS |
+| AM | SÃO GABRIEL DA CACHOEIRA |
+| AM | TABATINGA |
+| AM | TEFÉ |
+| AP | LARANJAL DO JARI |
+| AP | OIAPOQUE |
+| AP | MACAPÁ |
+| MA | BALSAS |
+| MA | CAROLINA |
+| MA | CODÓ |
+| MA | PRESIDENTE DUTRA |
+| MA | SANTA INÊS |
+| MS | AMAMBAÍ |
+| MS | ANASTÁCIO |
+| MS | AQUIDAUANA |
+| MS | BELA VISTA |
+| MS | CORUMBÁ |
+| MS | DOURADOS |
+| MS | GUIA LOPES DA LAGUNA |
+| MS | IGUATEMI |
+| MS | ITAQUIRAÍ |
+| MS | JUTI |
+| MS | MUNDO NOVO |
+| MS | NAVIRAÍ |
+| MS | PONTA PORÃ |
+| MS | PORTO MURTINHO |
+| MT | ÁGUA BOA |
+| MT | ALTA FLORESTA |
+| MT | ALTO ARAGUAIA |
+| MT | ARAPUTANGA |
+| MT | BARRA DO BUGRES |
+| MT | BARRA DO GARÇAS |
+| MT | CÁCERES |
+| MT | DIAMANTINO |
+| MT | JUÍNA |
+| MT | LUCAS DO RIO VERDE |
+| MT | MIRASSOL D'OESTE |
+| MT | NOVA MUTUM |
+| MT | PARANATINGA |
+| MT | PEDRA PRETA |
+| MT | PONTES E LACERDA |
+| MT | PRIMAVERA DO LESTE |
+| MT | SÃO JOSÉ DOS QUATRO MARCOS |
+| MT | SINOP |
+| MT | SORRISO |
+| MT | TANGARÁ DA SERRA |
+| MT | VILA RICA |
+| PA | ABAETETUBA |
+| PA | ÁGUA AZUL DO NORTE |
+| PA | ALMEIRIM |
+| PA | ALTAMIRA |
+| PA | BARCARENA |
+| PA | CAPANEMA |
+| PA | IPIXUNA DO PARÁ |
+| PA | ITAITUBA |
+| PA | MÃE DO RIO |
+| PA | NOVO PROGRESSO |
+| PA | NOVO REPARTIMENTO |
+| PA | ÓBIDOS |
+| PA | ORIXIMINÁ |
+| PA | PARAGOMINAS |
+| PA | REDENÇÃO |
+| PA | SANTA MARIA DO PARÁ |
+| PA | SANTANA DO ARAGUAIA |
+| PA | SÃO FÉLIX DO XINGU |
+| PA | TOMÉ-AÇU |
+| PA | TUCUMÃ |
+| PA | URUARÁ |
+| PA | XINGUARA |
+| PR | CAFELÂNDIA |
+| PR | CASCAVEL |
+| PR | CRUZEIRO DO OESTE |
+| PR | DOIS VIZINHOS |
+| PR | FOZ DO IGUAÇU |
+| PR | FRANCISCO BELTRÃO |
+| PR | GUAÍRA |
+| PR | ITAIPULÂNDIA |
+| PR | LARANJEIRAS DO SUL |
+| PR | MARECHAL CÂNDIDO RONDON |
+| PR | MATELÂNDIA |
+| PR | MEDIANEIRA |
+| PR | PATO BRANCO |
+| PR | SANTA HELENA |
+| PR | SÃO JOÃO |
+| PR | SÃO MIGUEL DO IGUAÇU |
+| PR | TOLEDO |
+| PR | UMUARAMA |
+| RO | ARIQUEMES |
+| RO | CACOAL |
+| RO | CHUPINGUAIA |
+| RO | ESPIGÃO D'OESTE |
+| RO | GUAJARÁ-MIRIM |
+| RO | HUMAITÁ |
+| RO | JARU |
+| RO | JI-PARANÁ |
+| RO | OURO PRETO DO OESTE |
+| RO | PIMENTA BUENO |
+| RO | PORTO VELHO |
+| RO | ROLIM DE MOURA |
+| RO | SÃO MIGUEL DO GUAPORÉ |
+| RO | VILHENA |
+| RR | BOA VISTA |
+| RR | BONFIM |
+| RR | PACARAIMA |
+| RS | ALEGRETE |
+| RS | BAGÉ |
+| RS | CHUÍ |
+| RS | ERECHIM |
+| RS | FREDERICO WESTPHALEN |
+| RS | HULHA NEGRA |
+| RS | IJUÍ |
+| RS | ITAQUI |
+| RS | JAGUARÃO |
+| RS | MIRAGUAÍ |
+| RS | PELOTAS |
+| RS | PORTO MAUÁ |
+| RS | PORTO XAVIER |
+| RS | QUARAÍ |
+| RS | RIO GRANDE |
+| RS | SANT'ANA DO LIVRAMENTO |
+| RS | SANTA ROSA |
+| RS | SANTO ÂNGELO |
+| RS | SÃO BORJA |
+| RS | SÃO GABRIEL |
+| RS | SÃO LUIZ GONZAGA |
+| RS | SARANDI |
+| RS | TRÊS PASSOS |
+| RS | TRINDADE DO SUL |
+| RS | URUGUAIANA |
+| SC | ABELARDO LUZ |
+| SC | CHAPECÓ |
+| SC | CONCÓRDIA |
+| SC | DIONÍSIO CERQUEIRA |
+| SC | GUATAMBÚ |
+| SC | IPUMIRIM |
+| SC | ITAPIRANGA |
+| SC | MARAVILHA |
+| SC | NOVA ERECHIM |
+| SC | QUILOMBO |
+| SC | SÃO MIGUEL DO OESTE |
+| SC | SEARA |
+| SC | XANXERÊ |
+| SC | XAXIM |
+| TO | ARAGUAÍNA |
+| TO | DIANÓPOLIS |
+| TO | GUARAÍ |
+| TO | PALMEIRAS DO TOCANTINS |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61899"
-sha256_texto: "dce2289439755dc174563f06190c383b813990d1ee6c752228bd157e6b2deedd"
+sha256_texto: "f9eef27f6f4e1b1d8b6926d869b38003781e2eea0329a05e2e0b31ef24b0fc7f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 1, de 3 de março de 2015
@@ -59,4 +59,18 @@ Número ADE de Publicação no DOU: 0
 
 Data de Publicação no DOU: 0
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA CARVALHO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA CASTANHEIRA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA BLEND</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA CRISTAL</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>SEBASTIANA  			CARVALHO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA CASTANHEIRA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA BLEND</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			SEBASTIANA CRISTAL</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			FACEIRA EXTRA PREMIUM</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			FACEIRA PREMIUM</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			FACEIRA EDIÇÃO COMEMORATIVA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.314.838/0001-00</p>  		</td>  		<td>  			<p>CACHAÇA  			FACEIRA EDIÇÃO ESPECIAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA | De 376ml até 670ml | 2208.40.00 | N |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA CARVALHO | De 181ml até 375ml | 2208.40.00 | K |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA CASTANHEIRA | De 181ml até 375ml | 2208.40.00 | K |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA BLEND | De 181ml até 375ml | 2208.40.00 | K |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA CRISTAL | De 181ml até 375ml | 2208.40.00 | K |
+| 04.314.838/0001-00 | SEBASTIANA CARVALHO | De 376ml até 670ml | 2208.40.00 | N |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA CASTANHEIRA | De 376ml até 670ml | 2208.40.00 | N |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA BLEND | De 376ml até 670ml | 2208.40.00 | N |
+| 04.314.838/0001-00 | CACHAÇA SEBASTIANA CRISTAL | De 376ml até 670ml | 2208.40.00 | N |
+| 04.314.838/0001-00 | CACHAÇA FACEIRA EXTRA PREMIUM | De 671ml até 1000ml | 2208.40.00 | Q |
+| 04.314.838/0001-00 | CACHAÇA FACEIRA PREMIUM | De 671ml até 1000ml | 2208.40.00 | Q |
+| 04.314.838/0001-00 | CACHAÇA FACEIRA EDIÇÃO COMEMORATIVA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 04.314.838/0001-00 | CACHAÇA FACEIRA EDIÇÃO ESPECIAL | De 671ml até 1000ml | 2208.40.00 | Q |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42064/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42064/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42064"
-sha256_texto: "6b1b2bee216a194e5930011d4fe3c8bc6bed0e24ba4d4449d5649f1dd8cda912"
+sha256_texto: "78ec7f1ff88a54ecae9aa516d5d6d7122e079bc7b4a05bfae4883ba86198597c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 117, de 17 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso da atribuição
 
 Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>CPF Nº    Registro </p>    </td>    <td>    <p>Nome </p>    </td>    <td>    <p>Nº do    Processo </p>    </td>   </tr>   <tr>    <td>    <p>026.143.390-32    </p>    </td>    <td>    <p>Mauricio    do Nascimento Perini </p>    </td>    <td>    <p>11020.721553/2013-19    </p>    </td>   </tr>  </table>
+| CPF Nº Registro | Nome | Nº do Processo |
+| --- | --- | --- |
+| 026.143.390-32 | Mauricio do Nascimento Perini | 11020.721553/2013-19 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Município de Resende (RJ) na Pro
 
 **Art. 1º** Fica habilitado leitos da Unidade de Terapia Intensiva - UTI Adulto, Tipo III do estabelecimento conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>330420</p></td><td><p>RJ</p></td><td><p>RESENDE</p></td><td><p>SAMER HOSPITAL</p></td><td><p>2299216</p></td><td><p>MUNICIPAL</p></td><td><p>18.279</p></td><td><p>UTI</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>2</p></td><td><p>297.039,92</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330420 | RJ | RESENDE | SAMER HOSPITAL | 2299216 | MUNICIPAL | 18.279 | UTI | 26.04 - UTI III ADULTO | 2 | 297.039,92 |
 
 **Parágrafo único.** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

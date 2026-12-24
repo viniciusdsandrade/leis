@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/21613/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/21613/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "21613"
-sha256_texto: "7aee5e0d8f90e8bc64ebc9e693f87a3255b39ac8f61d3ef2b22392d48d77774b"
+sha256_texto: "7b1bbe2033c650715e0dd6c6ac39a834e5a9f3caaf983d06f11ce7d8605139b6"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 30, de 8 de fevereiro de 2008
@@ -65,40 +65,123 @@ ANEXO I LOTERIAS DE NÚMEROS
 
 DECOMPOSIÇÃO DISTRIBUIÇÃO NOMINAL DISTRIBUIÇÃO EFETIVA ArrecadaçãoTotal 104,50% 100,00% (-) Despesas de Custeio e Manutenção 20,00% 19,13% (-) Comitê Olímpico Brasileiro 1,70% 1,63% (-) Comitê Paraolímpico Brasileiro 0,30% 0,29% (-) Prêmio sem dedução do IR 46,00% 44,02% > Recolhimento ao Tesouro Nacional 36,50% 34,93% Fundo Penitenciário Nacional 3,14% 3,00% Fundo Nacional da Cultura 3,00% 2,87% Fundo de Finan. ao Estudante de Ensino Superior 7,76% 7,43% Adicional para Ministério do Esporte 4,50% 4,31% Seguridade Social (inclui cota de previdência de 5% - nominal) 18,10% 17,32%
 
-<table>   <tbody><tr>    <td>     <p>DECOMPOSIÇÃO</p>    </td>    <td>    <p>DISTRIBUIÇÃO    NOMINAL</p>    </td>    <td>    <p>DISTRIBUIÇÃO    EFETIVA</p>     </td>    </tr>   <tr>    <td>    <p>ArrecadaçãoTotal</p>    </td>    <td>    <p>104,50%</p>     </td>    <td>    <p>100,00%</p>    </td>    </tr>   <tr>    <td>    <p>(-)    Despesas de Custeio e Manutenção</p>     </td>    <td>    <p>20,00%</p>    </td>    <td>    <p>19,13%</p>    </td>    </tr>    <tr>    <td>    <p>(-)    Comitê Olímpico Brasileiro</p>    </td>    <td>    <p>1,70%</p>    </td>    <td>     <p>1,63%</p>    </td>    </tr>   <tr>    <td>    <p>(-)    Comitê Paraolímpico Brasileiro</p>    </td>    <td>     <p>0,30%</p>    </td>    <td>    <p>0,29%</p>    </td>    </tr>   <tr>    <td>     <p>(-)    Prêmio sem dedução do IR</p>    </td>    <td>    <p>46,00%</p>    </td>    <td>    <p>44,02%</p>     </td>    </tr>   <tr>    <td>    <p>&gt;    Recolhimento ao Tesouro Nacional</p>    </td>    <td>     <p>36,50%</p>    </td>    <td>    <p>34,93%</p>    </td>    </tr>   <tr>    <td>     <p>Fundo    Penitenciário Nacional</p>    </td>    <td>    <p>3,14%</p>    </td>    <td>    <p>3,00%</p>     </td>    </tr>   <tr>    <td>    <p>Fundo    Nacional da Cultura</p>    </td>    <td>    <p>3,00%</p>     </td>    <td>    <p>2,87%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo    de Finan. ao Estudante de Ensino Superior</p>     </td>    <td>    <p>7,76%</p>    </td>    <td>    <p>7,43%</p>    </td>    </tr>    <tr>    <td>    <p>Adicional    para Ministério do Esporte</p>    </td>    <td>    <p>4,50%</p>    </td>    <td>     <p>4,31%</p>    </td>    </tr>   <tr>    <td>    <p>Seguridade    Social (inclui cota de previdência de 5% - nominal)</p>    </td>    <td>     <p>18,10%</p>    </td>    <td>    <p>17,32%</p>    </td>    </tr>  </tbody></table>
+| DECOMPOSIÇÃO | DISTRIBUIÇÃO NOMINAL | DISTRIBUIÇÃO EFETIVA |
+| --- | --- | --- |
+| ArrecadaçãoTotal | 104,50% | 100,00% |
+| (-) Despesas de Custeio e Manutenção | 20,00% | 19,13% |
+| (-) Comitê Olímpico Brasileiro | 1,70% | 1,63% |
+| (-) Comitê Paraolímpico Brasileiro | 0,30% | 0,29% |
+| (-) Prêmio sem dedução do IR | 46,00% | 44,02% |
+| &gt; Recolhimento ao Tesouro Nacional | 36,50% | 34,93% |
+| Fundo Penitenciário Nacional | 3,14% | 3,00% |
+| Fundo Nacional da Cultura | 3,00% | 2,87% |
+| Fundo de Finan. ao Estudante de Ensino Superior | 7,76% | 7,43% |
+| Adicional para Ministério do Esporte | 4,50% | 4,31% |
+| Seguridade Social (inclui cota de previdência de 5% - nominal) | 18,10% | 17,32% |
 
 ANEXO II LOTERIAS ESPORTIVAS
 
 DECOMPOSIÇÃO DISTRIBUIÇÃO NOMINAL DISTRIBUIÇÃO EFETIVA Arrecadação Total 104,50% 100,00% (-) Despesas de Custeio e Manutenção 20,00% 19,13% (-) Comitê Olímpico Brasileiro 1,70% 1,63% (-) Comitê Paraolímpico Brasileir 0,30% 0,29% (-) Entidades Desportivas - Clubes de Futebol 10,00% 9,57% (-) Prêmio sem dedução do IR 40,00% 38,28% > Recolhimento ao Tesouro Nacional 32,50% 31,10% Fundo Penitenciário Nacional 3,14% 3,00% Fundo Nacional da Cultura 3,00% 2,87% Fundo de Finan. ao Estudante de Ensino Superior 3,41% 3,26% Adicional para Ministério do Esporte 4,50% 4,31% Ministério do Esporte 10,50% 10,05% Seguridade Social 7,95% 7,61%
 
-<table>   <tbody><tr>    <td>     <p>DECOMPOSIÇÃO</p>    </td>    <td>    <p>DISTRIBUIÇÃO NOMINAL</p>    </td>    <td>    <p>DISTRIBUIÇÃO EFETIVA</p>     </td>    </tr>   <tr>    <td>    <p>Arrecadação    Total</p>    </td>    <td>    <p>104,50%</p>     </td>    <td>    <p>100,00%</p>    </td>    </tr>   <tr>    <td>    <p>(-)    Despesas de Custeio e Manutenção</p>     </td>    <td>    <p>20,00%</p>    </td>    <td>    <p>19,13%</p>    </td>    </tr>    <tr>    <td>    <p>(-)    Comitê Olímpico Brasileiro</p>    </td>    <td>    <p>1,70%</p>    </td>    <td>     <p>1,63%</p>    </td>    </tr>   <tr>    <td>    <p>(-)    Comitê Paraolímpico Brasileir</p>    </td>    <td>     <p>0,30%</p>    </td>    <td>    <p>0,29%</p>    </td>    </tr>   <tr>    <td>     <p>(-)    Entidades Desportivas - Clubes de Futebol</p>    </td>    <td>    <p>10,00%</p>    </td>    <td>    <p>9,57%</p>     </td>    </tr>   <tr>    <td>    <p>(-)    Prêmio sem dedução do IR</p>    </td>    <td>    <p>40,00%</p>     </td>    <td>    <p>38,28%</p>    </td>    </tr>   <tr>    <td>    <p>&gt;     Recolhimento ao Tesouro Nacional</p>    </td>    <td>    <p>32,50%</p>    </td>    <td>    <p>31,10%</p>     </td>    </tr>   <tr>    <td>    <p>Fundo    Penitenciário Nacional</p>    </td>    <td>    <p>3,14%</p>     </td>    <td>    <p>3,00%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo    Nacional da Cultura</p>     </td>    <td>    <p>3,00%</p>    </td>    <td>    <p>2,87%</p>    </td>    </tr>    <tr>    <td>    <p>Fundo    de Finan. ao Estudante de Ensino Superior</p>    </td>    <td>    <p>3,41%</p>    </td>    <td>     <p>3,26%</p>    </td>    </tr>   <tr>    <td>    <p>Adicional    para Ministério do Esporte</p>    </td>    <td>     <p>4,50%</p>    </td>    <td>    <p>4,31%</p>    </td>    </tr>   <tr>    <td>     <p>Ministério    do Esporte</p>    </td>    <td>    <p>10,50%</p>    </td>    <td>    <p>10,05%</p>     </td>    </tr>   <tr>    <td>    <p>Seguridade    Social</p>    </td>    <td>    <p>7,95%</p>     </td>    <td>    <p>7,61%</p>    </td>    </tr>  </tbody></table>
+| DECOMPOSIÇÃO | DISTRIBUIÇÃO NOMINAL | DISTRIBUIÇÃO EFETIVA |
+| --- | --- | --- |
+| Arrecadação Total | 104,50% | 100,00% |
+| (-) Despesas de Custeio e Manutenção | 20,00% | 19,13% |
+| (-) Comitê Olímpico Brasileiro | 1,70% | 1,63% |
+| (-) Comitê Paraolímpico Brasileir | 0,30% | 0,29% |
+| (-) Entidades Desportivas - Clubes de Futebol | 10,00% | 9,57% |
+| (-) Prêmio sem dedução do IR | 40,00% | 38,28% |
+| &gt; Recolhimento ao Tesouro Nacional | 32,50% | 31,10% |
+| Fundo Penitenciário Nacional | 3,14% | 3,00% |
+| Fundo Nacional da Cultura | 3,00% | 2,87% |
+| Fundo de Finan. ao Estudante de Ensino Superior | 3,41% | 3,26% |
+| Adicional para Ministério do Esporte | 4,50% | 4,31% |
+| Ministério do Esporte | 10,50% | 10,05% |
+| Seguridade Social | 7,95% | 7,61% |
 
 ANEXO III CONCURSOS ESPECIAIS DE LOTERIAS ESPORTIVAS
 
 DECOMPOSIÇÃO DISTRIBUIÇÃO NOMINAL DISTRIBUIÇÃO EFETIVA Arrecadação Total 104,50% 100,00% (-) Despesas de Custeio e Manutenção 20,00% 19,13% (-) Comitê Olímpico Brasileiro 1,70% 1,63% (-) Comitê Paraolímpico Brasileiro 0,30% 0,29% (-) Entidades Desportivas - Clubes de Futebol 10,00% 9,57% (-) Prêmio sem dedução do IR 40,00% 38,28% (-) Beneficiário especial (COB, CPB, APAE ou CVB) 11,3 6% 10,87% > Recolhimento ao Tesouro Nacional 21,14% 20,23% Fundo Penitenciário Nacional 3,14% 3,00% Fundo Nacional da Cultura 3,00% 2,87% Adicional para Ministério do Esporte 4,50% 4,31% Ministério do Esporte 10,50% 10,05%
 
-<table>   <tbody><tr>    <td>    <p>DECOMPOSIÇÃO</p>    </td>    <td>     <p>DISTRIBUIÇÃO    NOMINAL</p>    </td>    <td>    <p>DISTRIBUIÇÃO    EFETIVA</p>    </td>    </tr>   <tr>    <td>     <p>Arrecadação Total</p>    </td>    <td>    <p>104,50%</p>    </td>    <td>    <p>100,00%</p>     </td>    </tr>   <tr>    <td>    <p>(-) Despesas de Custeio e Manutenção</p>    </td>    <td>    <p>20,00%</p>     </td>    <td>    <p>19,13%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Comitê Olímpico Brasileiro</p>     </td>    <td>    <p>1,70%</p>    </td>    <td>    <p>1,63%</p>    </td>    </tr>    <tr>    <td>    <p>(-) Comitê Paraolímpico Brasileiro</p>    </td>    <td>    <p>0,30%</p>    </td>    <td>     <p>0,29%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Entidades Desportivas - Clubes de Futebol</p>    </td>    <td>     <p>10,00%</p>    </td>    <td>    <p>9,57%</p>    </td>    </tr>   <tr>    <td>     <p>(-) Prêmio sem dedução do IR</p>    </td>    <td>    <p>40,00%</p>    </td>    <td>    <p>38,28%</p>     </td>    </tr>   <tr>    <td>    <p>(-) Beneficiário especial (COB, CPB, APAE ou CVB)</p>    </td>    <td>    <p>11,3 6%</p>     </td>    <td>    <p>10,87%</p>    </td>    </tr>   <tr>    <td>    <p>&gt; Recolhimento ao Tesouro Nacional</p>     </td>    <td>    <p>21,14%</p>    </td>    <td>    <p>20,23%</p>    </td>    </tr>    <tr>    <td>    <p>Fundo Penitenciário Nacional</p>    </td>    <td>    <p>3,14%</p>    </td>    <td>     <p>3,00%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo Nacional da Cultura</p>    </td>    <td>     <p>3,00%</p>    </td>    <td>    <p>2,87%</p>    </td>    </tr>   <tr>    <td>     <p>Adicional para Ministério do Esporte</p>    </td>    <td>    <p>4,50%</p>    </td>    <td>    <p>4,31%</p>     </td>    </tr>   <tr>    <td>    <p>Ministério do Esporte</p>    </td>    <td>    <p>10,50%</p>     </td>    <td>    <p>10,05%</p>    </td>    </tr>  </tbody></table>
+| DECOMPOSIÇÃO | DISTRIBUIÇÃO NOMINAL | DISTRIBUIÇÃO EFETIVA |
+| --- | --- | --- |
+| Arrecadação Total | 104,50% | 100,00% |
+| (-) Despesas de Custeio e Manutenção | 20,00% | 19,13% |
+| (-) Comitê Olímpico Brasileiro | 1,70% | 1,63% |
+| (-) Comitê Paraolímpico Brasileiro | 0,30% | 0,29% |
+| (-) Entidades Desportivas - Clubes de Futebol | 10,00% | 9,57% |
+| (-) Prêmio sem dedução do IR | 40,00% | 38,28% |
+| (-) Beneficiário especial (COB, CPB, APAE ou CVB) | 11,3 6% | 10,87% |
+| &gt; Recolhimento ao Tesouro Nacional | 21,14% | 20,23% |
+| Fundo Penitenciário Nacional | 3,14% | 3,00% |
+| Fundo Nacional da Cultura | 3,00% | 2,87% |
+| Adicional para Ministério do Esporte | 4,50% | 4,31% |
+| Ministério do Esporte | 10,50% | 10,05% |
 
 ANEXO IV LOTERIA FEDERAL
 
 DECOMPOSIÇÃO DISTRIBUIÇÃO NOMINAL DISTRIBUIÇÃO EFETIVA Arrecadação Total 115,00% 100,00% (-) Despesas de Custeio e Manutenção 20,00% 17,39% (-) Comitê Olímpico Brasileiro 1,70% 1,63% (-) Comitê Paraolímpico Brasileiro 0,30% 0,29% (-) Prêmio sem dedução do IR 65,00% 56,52% > Recolhimento ao Tesouro Nacional 28,00% 24,35% Fundo Penitenciário Nacional 3,45% 3,00% Fundo Nacional da Cultura 3,00% 2,61% Fundo de Finan. ao Estudante de Ensino Superior 1,96% 1,70% Seguridade Social (inclui cota de previdência de 15% - nominal) 9,59% 7,04%
 
-<table>   <tbody><tr>    <td>    <p>DECOMPOSIÇÃO</p>     </td>    <td>    <p>DISTRIBUIÇÃO    NOMINAL</p>    </td>    <td>    <p>DISTRIBUIÇÃO    EFETIVA</p>    </td>    </tr>    <tr>    <td>    <p>Arrecadação Total</p>    </td>    <td>    <p>115,00%</p>    </td>    <td>     <p>100,00%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Despesas de Custeio e Manutenção</p>    </td>    <td>     <p>20,00%</p>    </td>    <td>    <p>17,39%</p>    </td>    </tr>   <tr>    <td>     <p>(-) Comitê Olímpico Brasileiro</p>    </td>    <td>    <p>1,70%</p>    </td>    <td>    <p>1,63%</p>     </td>    </tr>   <tr>    <td>    <p>(-) Comitê Paraolímpico Brasileiro</p>    </td>    <td>    <p>0,30%</p>     </td>    <td>    <p>0,29%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Prêmio sem dedução do IR</p>     </td>    <td>    <p>65,00%</p>    </td>    <td>    <p>56,52%</p>    </td>    </tr>    <tr>    <td>    <p>&gt; Recolhimento ao Tesouro Nacional</p>    </td>    <td>    <p>28,00%</p>    </td>     <td>    <p>24,35%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo Penitenciário Nacional</p>    </td>     <td>    <p>3,45%</p>    </td>    <td>    <p>3,00%</p>    </td>    </tr>   <tr>     <td>    <p>Fundo Nacional da Cultura</p>    </td>    <td>    <p>3,00%</p>    </td>    <td>    <p>2,61%</p>     </td>    </tr>   <tr>    <td>    <p>Fundo de Finan. ao Estudante de Ensino Superior</p>    </td>    <td>    <p>1,96%</p>     </td>    <td>    <p>1,70%</p>    </td>    </tr>   <tr>    <td>    <p>Seguridade Social (inclui cota de previdência de 15%    - nominal) </p>     </td>    <td>    <p>9,59%</p>    </td>    <td>    <p>7,04%</p>    </td>    </tr>   </tbody></table>
+| DECOMPOSIÇÃO | DISTRIBUIÇÃO NOMINAL | DISTRIBUIÇÃO EFETIVA |
+| --- | --- | --- |
+| Arrecadação Total | 115,00% | 100,00% |
+| (-) Despesas de Custeio e Manutenção | 20,00% | 17,39% |
+| (-) Comitê Olímpico Brasileiro | 1,70% | 1,63% |
+| (-) Comitê Paraolímpico Brasileiro | 0,30% | 0,29% |
+| (-) Prêmio sem dedução do IR | 65,00% | 56,52% |
+| &gt; Recolhimento ao Tesouro Nacional | 28,00% | 24,35% |
+| Fundo Penitenciário Nacional | 3,45% | 3,00% |
+| Fundo Nacional da Cultura | 3,00% | 2,61% |
+| Fundo de Finan. ao Estudante de Ensino Superior | 1,96% | 1,70% |
+| Seguridade Social (inclui cota de previdência de 15% - nominal) | 9,59% | 7,04% |
 
 ANEXO V LOTERIA INSTANTÂNEA
 
 DECOMPOSIÇÃO DISTRIBUIÇÃO NOMINAL DISTRIBUIÇÃO EFETIVA Arrecadação Total 100,00% 100,00% (-) Despesas de Custeio e Manutenção 30,00% 30,00% (-) Comitê Olímpico Brasileiro 1,70% 1,70% (-) Comitê Paraolímpico Brasileiro 0,30% 0,30% (-) Prêmio sem dedução do IR 40,00% 40,00% > Recolhimento ao Tesouro Nacional 28,00% 28,00% Fundo Penitenciário Nacional 3,00% 3,00% Fundo Nacional da Cultura 3,00% 3,00% Fundo de Finan. ao Estudante de Ensino Superior 6,60% 6,60% Seguridade Social 15,40% 15,40%
 
-<table>    <tbody><tr>    <td>    <p>DECOMPOSIÇÃO</p>    </td>    <td>    <p>DISTRIBUIÇÃO    NOMINAL</p>    </td>    <td>     <p>DISTRIBUIÇÃO    EFETIVA</p>    </td>    </tr>   <tr>    <td>    <p>Arrecadação Total</p>    </td>    <td>     <p>100,00%</p>    </td>    <td>    <p>100,00%</p>    </td>    </tr>   <tr>    <td>     <p>(-) Despesas de Custeio e Manutenção</p>    </td>    <td>    <p>30,00%</p>    </td>    <td>    <p>30,00%</p>     </td>    </tr>   <tr>    <td>    <p>(-) Comitê Olímpico Brasileiro</p>    </td>    <td>    <p>1,70%</p>     </td>    <td>    <p>1,70%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Comitê Paraolímpico Brasileiro</p>     </td>    <td>    <p>0,30%</p>    </td>    <td>    <p>0,30%</p>    </td>    </tr>    <tr>    <td>    <p>(-) Prêmio sem dedução do IR</p>    </td>    <td>    <p>40,00%</p>    </td>    <td>     <p>40,00%</p>    </td>    </tr>   <tr>    <td>    <p>&gt; Recolhimento ao Tesouro Nacional</p>    </td>     <td>    <p>28,00%</p>    </td>    <td>    <p>28,00%</p>    </td>    </tr>   <tr>     <td>    <p>Fundo Penitenciário Nacional</p>    </td>    <td>    <p>3,00%</p>    </td>    <td>    <p>3,00%</p>     </td>    </tr>   <tr>    <td>    <p>Fundo Nacional da Cultura</p>    </td>    <td>    <p>3,00%</p>     </td>    <td>    <p>3,00%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo de Finan. ao Estudante de Ensino Superior</p>     </td>    <td>    <p>6,60%</p>    </td>    <td>    <p>6,60%</p>    </td>    </tr>    <tr>    <td>    <p>Seguridade Social</p>    </td>    <td>    <p>15,40%</p>    </td>    <td>     <p>15,40%</p>    </td>    </tr>  </tbody></table>
+| DECOMPOSIÇÃO | DISTRIBUIÇÃO NOMINAL | DISTRIBUIÇÃO EFETIVA |
+| --- | --- | --- |
+| Arrecadação Total | 100,00% | 100,00% |
+| (-) Despesas de Custeio e Manutenção | 30,00% | 30,00% |
+| (-) Comitê Olímpico Brasileiro | 1,70% | 1,70% |
+| (-) Comitê Paraolímpico Brasileiro | 0,30% | 0,30% |
+| (-) Prêmio sem dedução do IR | 40,00% | 40,00% |
+| &gt; Recolhimento ao Tesouro Nacional | 28,00% | 28,00% |
+| Fundo Penitenciário Nacional | 3,00% | 3,00% |
+| Fundo Nacional da Cultura | 3,00% | 3,00% |
+| Fundo de Finan. ao Estudante de Ensino Superior | 6,60% | 6,60% |
+| Seguridade Social | 15,40% | 15,40% |
 
 ANEXO VI LOTERIA DE NÚMEROS OU SÍMBOLOS - TIMEMANIA
 
 DECOMPOSIÇÃO DISTRIBUIÇÃO NOMINAL DISTRIBUIÇÃO EFETIVA Arrecadação Total 100,00% 100,00% (-) Despesas de Custeio e Manutenção 20,00% 20,00% (-) Comitê Olímpico Brasileiro 1,70% 1,70% (-) Comitê Paraolímpico Brasileiro 0,30% 0,30% (-) Entidades Desportivas - Clubes de Futebol 22,00% 22,00% (-) Prêmio sem dedução do IR 46,00% 46,00% > Recolhimento ao Tesouro Nacional 10,00% 10,00% Fundo Penitenciário Nacional 3,00% 3,00% Fundo Nacional da Saúde 3,00% 3,00% Ministério do Esporte 3,00% 3,00% Seguridade Social 1,00% 1,00%
 
-<table>   <tbody><tr>    <td>     <p>DECOMPOSIÇÃO</p>    </td>    <td>    <p>DISTRIBUIÇÃO    NOMINAL</p>    </td>    <td>    <p>DISTRIBUIÇÃO    EFETIVA</p>     </td>    </tr>   <tr>    <td>    <p>Arrecadação Total</p>    </td>    <td>    <p>100,00%</p>     </td>    <td>    <p>100,00%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Despesas de Custeio e Manutenção</p>     </td>    <td>    <p>20,00%</p>    </td>    <td>    <p>20,00%</p>    </td>    </tr>    <tr>    <td>    <p>(-) Comitê Olímpico Brasileiro</p>    </td>    <td>    <p>1,70%</p>    </td>    <td>     <p>1,70%</p>    </td>    </tr>   <tr>    <td>    <p>(-) Comitê Paraolímpico Brasileiro</p>    </td>    <td>     <p>0,30%</p>    </td>    <td>    <p>0,30%</p>    </td>    </tr>   <tr>    <td>     <p>(-) Entidades Desportivas - Clubes de Futebol</p>    </td>    <td>    <p>22,00%</p>    </td>    <td>    <p>22,00%</p>     </td>    </tr>   <tr>    <td>    <p>(-) Prêmio sem dedução do IR</p>    </td>    <td>    <p>46,00%</p>     </td>    <td>    <p>46,00%</p>    </td>    </tr>   <tr>    <td>    <p>&gt; Recolhimento ao Tesouro Nacional</p>     </td>    <td>    <p>10,00%</p>    </td>    <td>    <p>10,00%</p>    </td>    </tr>    <tr>    <td>    <p>Fundo Penitenciário Nacional</p>    </td>    <td>    <p>3,00%</p>    </td>    <td>     <p>3,00%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo Nacional da Saúde</p>    </td>    <td>     <p>3,00%</p>    </td>    <td>    <p>3,00%</p>    </td>    </tr>   <tr>    <td>     <p>Ministério do Esporte </p>    </td>    <td>    <p>3,00%</p>    </td>    <td>    <p>3,00%</p>     </td>    </tr>   <tr>    <td>    <p>Seguridade Social</p>    </td>    <td>    <p>1,00%</p>     </td>    <td>    <p>1,00%</p>    </td>    </tr>  </tbody></table>
+| DECOMPOSIÇÃO | DISTRIBUIÇÃO NOMINAL | DISTRIBUIÇÃO EFETIVA |
+| --- | --- | --- |
+| Arrecadação Total | 100,00% | 100,00% |
+| (-) Despesas de Custeio e Manutenção | 20,00% | 20,00% |
+| (-) Comitê Olímpico Brasileiro | 1,70% | 1,70% |
+| (-) Comitê Paraolímpico Brasileiro | 0,30% | 0,30% |
+| (-) Entidades Desportivas - Clubes de Futebol | 22,00% | 22,00% |
+| (-) Prêmio sem dedução do IR | 46,00% | 46,00% |
+| &gt; Recolhimento ao Tesouro Nacional | 10,00% | 10,00% |
+| Fundo Penitenciário Nacional | 3,00% | 3,00% |
+| Fundo Nacional da Saúde | 3,00% | 3,00% |
+| Ministério do Esporte | 3,00% | 3,00% |
+| Seguridade Social | 1,00% | 1,00% |
 
 ANEXO VII RATEIO DOS VALORES RECOLHIDOS À STN
 
 Destinação das Receitas das Loterias Federais Loterias de Números Loterias Esportivas Concursos Especiais de Loterias Esportivas Loteria Federal Loteria Instantânea Loteria de Números ou Símbolos - Timemania Prêmios Prescritos de todas as Loterias Federais Fundo Penitenciário Nacional 6,87% 7,72% 11,86% 9,86% 8,57% 24,00% 0,00% Fundo Nacional da Cultura 6,58% 7,38% 11 , 3 5 % 8,58% 8,57% 0,00% 0,00% Fundo de Financiamento ao Estudante de Ensino Superior 17,02% 8,38% 0,00% 5,58% 18,86% 0,00% 80,00% Adicional para Ministério do Esporte 9,87% 11 , 0 9 % 17,05% 0,00% 0,00% 0,00% 0,00% Ministério do Esporte 0,00% 25,85% 39,74% 0,00% 0,00% 24,00% 0,00% Seguridade Social (cota de previdência) 39,66%(10,96%) 19,58% 0,00% 55,98%(42,86%) 44,00% 8,00% 0,00% Fundo Nacional da Saúde 0,00% 0,00% 0,00% 0,00% 0,00% 24,00% 0,00% Desvinculação de Receitas da União 20,00% 20,00% 20,00% 20,00% 20,00% 20,00% 20,00% TOTAL 100,00% 100,00% 100,00% 100,00% 100,00% 100,00% 100,00%
 
-<table>   <tbody><tr>     <td>    <p>Destinação    das Receitas das Loterias Federais</p>    </td>    <td>    <p>Loterias    de Números</p>    </td>    <td>    <p>Loterias    Esportivas</p>     </td>    <td>    <p>Concursos    Especiais de Loterias Esportivas</p>    </td>    <td>    <p>Loteria    Federal</p>    </td>    <td>     <p>Loteria    Instantânea</p>    </td>    <td>    <p>Loteria de    Números ou Símbolos - Timemania</p>    </td>    <td>    <p>Prêmios    Prescritos de todas as Loterias Federais</p>     </td>    </tr>   <tr>    <td>    <p>Fundo Penitenciário Nacional</p>    </td>    <td>    <p>6,87%</p>     </td>    <td>    <p>7,72%</p>    </td>    <td>    <p>11,86%</p>    </td>    <td>     <p>9,86%</p>    </td>    <td>    <p>8,57%</p>    </td>    <td>    <p>24,00%</p>     </td>    <td>    <p>0,00%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo Nacional da Cultura</p>     </td>    <td>    <p>6,58%</p>    </td>    <td>    <p>7,38%</p>    </td>    <td>     <p>11 , 3 5 %</p>    </td>    <td>    <p>8,58%</p>    </td>    <td>    <p>8,57%</p>     </td>    <td>    <p>0,00%</p>    </td>    <td>    <p>0,00%</p>    </td>    </tr>    <tr>    <td>    <p>Fundo de Financiamento ao Estudante de Ensino    Superior</p>    </td>    <td>    <p>17,02%</p>    </td>    <td>     <p>8,38%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>    <p>5,58%</p>     </td>    <td>    <p>18,86%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>     <p>80,00%</p>    </td>    </tr>   <tr>    <td>    <p>Adicional para Ministério do Esporte</p>    </td>    <td>     <p>9,87%</p>    </td>    <td>    <p>11 , 0 9 %</p>    </td>    <td>    <p>17,05%</p>     </td>    <td>    <p>0,00%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>     <p>0,00%</p>    </td>    <td>    <p>0,00%</p>    </td>    </tr>   <tr>    <td>     <p>Ministério do Esporte</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>    <p>25,85%</p>     </td>    <td>    <p>39,74%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>     <p>0,00%</p>    </td>    <td>    <p>24,00%</p>    </td>    <td>    <p>0,00%</p>     </td>    </tr>   <tr>    <td>    <p>Seguridade Social (cota de previdência)</p>    </td>    <td>    <p>39,66%(10,96%)</p>     </td>    <td>    <p>19,58%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>     <p>55,98%(42,86%)</p>    </td>    <td>    <p>44,00%</p>    </td>    <td>    <p>8,00%</p>     </td>    <td>    <p>0,00%</p>    </td>    </tr>   <tr>    <td>    <p>Fundo Nacional da Saúde</p>     </td>    <td>    <p>0,00%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>     <p>0,00%</p>    </td>    <td>    <p>0,00%</p>    </td>    <td>    <p>0,00%</p>     </td>    <td>    <p>24,00%</p>    </td>    <td>    <p>0,00%</p>    </td>    </tr>    <tr>    <td>    <p>Desvinculação de Receitas da União</p>    </td>    <td>    <p>20,00%</p>    </td>    <td>     <p>20,00%</p>    </td>    <td>    <p>20,00%</p>    </td>    <td>    <p>20,00%</p>     </td>    <td>    <p>20,00%</p>    </td>    <td>    <p>20,00%</p>    </td>    <td>     <p>20,00%</p>    </td>    </tr>   <tr>    <td>    <p>TOTAL</p>    </td>    <td>     <p>100,00%</p>    </td>    <td>    <p>100,00%</p>    </td>    <td>    <p>100,00%</p>     </td>    <td>    <p>100,00%</p>    </td>    <td>    <p>100,00%</p>    </td>    <td>     <p>100,00%</p>    </td>    <td>    <p>100,00%</p>    </td>    </tr>  </tbody></table>
+| Destinação das Receitas das Loterias Federais | Loterias de Números | Loterias Esportivas | Concursos Especiais de Loterias Esportivas | Loteria Federal | Loteria Instantânea | Loteria de Números ou Símbolos - Timemania | Prêmios Prescritos de todas as Loterias Federais |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Fundo Penitenciário Nacional | 6,87% | 7,72% | 11,86% | 9,86% | 8,57% | 24,00% | 0,00% |
+| Fundo Nacional da Cultura | 6,58% | 7,38% | 11 , 3 5 % | 8,58% | 8,57% | 0,00% | 0,00% |
+| Fundo de Financiamento ao Estudante de Ensino Superior | 17,02% | 8,38% | 0,00% | 5,58% | 18,86% | 0,00% | 80,00% |
+| Adicional para Ministério do Esporte | 9,87% | 11 , 0 9 % | 17,05% | 0,00% | 0,00% | 0,00% | 0,00% |
+| Ministério do Esporte | 0,00% | 25,85% | 39,74% | 0,00% | 0,00% | 24,00% | 0,00% |
+| Seguridade Social (cota de previdência) | 39,66%(10,96%) | 19,58% | 0,00% | 55,98%(42,86%) | 44,00% | 8,00% | 0,00% |
+| Fundo Nacional da Saúde | 0,00% | 0,00% | 0,00% | 0,00% | 0,00% | 24,00% | 0,00% |
+| Desvinculação de Receitas da União | 20,00% | 20,00% | 20,00% | 20,00% | 20,00% | 20,00% | 20,00% |
+| TOTAL | 100,00% | 100,00% | 100,00% | 100,00% | 100,00% | 100,00% | 100,00% |

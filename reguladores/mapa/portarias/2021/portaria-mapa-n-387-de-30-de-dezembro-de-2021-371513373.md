@@ -59,18 +59,35 @@ ANEXO ÚNICO
 
 CAF-PRONAF - DOCUMENTO DE ACESSO AO PRONAF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição no CAF:</p></td>      <td rowspan="1" colspan="1"><p>Data da inscrição:</p></td>      <td rowspan="1" colspan="1"><p>Situação:</p></td>     </tr>    </tbody>   </table>
+| Inscrição no CAF: | Data da inscrição: | Situação: |
+| --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enquadramento:</p></td>      <td rowspan="1" colspan="1"><p>Emissão:</p></td>     </tr>    </tbody>   </table>
+| Nome: | CPF: |
+| --- | --- |
+| Enquadramento: | Emissão: |
 
 Informações da Unidade Familiar de Produção Agrária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Área do imóvel explorado:</p></td>      <td rowspan="1" colspan="1"><p>Condição de posse e uso da terra:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área do imóvel explorado:</p></td>      <td rowspan="1" colspan="1"><p>Condição de posse e uso da terra:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Área total do estabelecimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Condição de posse e uso da terra (Imóvel Principal):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Atividades declaradas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de membros que trabalham na UFPA:</p></td>      <td rowspan="1" colspan="1"><p>Nº de pessoas contratadas na UFPA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renda do estabelecimento: R$</p></td>      <td rowspan="1" colspan="1"><p>Renda fora do estabelecimento: R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Renda Total:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p>Município/UF:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Área do imóvel explorado:</td><td>Condição de posse e uso da terra:</td></tr>
+<tr><td>Área do imóvel explorado:</td><td>Condição de posse e uso da terra:</td></tr>
+<tr><td colspan="2">Área total do estabelecimento:</td></tr>
+<tr><td colspan="2">Condição de posse e uso da terra (Imóvel Principal):</td></tr>
+<tr><td colspan="2">Atividades declaradas:</td></tr>
+<tr><td>Nº de membros que trabalham na UFPA:</td><td>Nº de pessoas contratadas na UFPA:</td></tr>
+<tr><td>Renda do estabelecimento: R$</td><td>Renda fora do estabelecimento: R$</td></tr>
+<tr><td colspan="2">Renda Total:</td></tr>
+<tr><td>Endereço:</td><td>Município/UF:</td></tr>
+</table>
 
 Composição da UFPA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome | CPF |
+| --- | --- |
 
 Entidade Responsável pela Inscrição no CAF:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidade:</p></td>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cadastrador:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>    </tbody>   </table>
+| Entidade: | CNPJ: |
+| --- | --- |
+| Cadastrador: | CPF: |

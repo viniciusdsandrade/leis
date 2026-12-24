@@ -35,11 +35,26 @@ Considerando a Nota Técnica nº 179/2019 CGURG/DAHU/SAES/MS, constante do proce
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>SC</p></td><td><p>4203006</p></td><td><p>Caçador</p></td><td><p>2301830</p></td><td><p>Hospital Maice</p></td><td><p>Estadual</p></td><td><p>1.200.000,00</p></td></tr><tr><td></td><td><p>4203808</p></td><td><p>Canoinhas</p></td><td><p>2491249</p></td><td><p>Hospital Santa Cruz de Canoinhas</p></td><td><p>Municipal</p></td><td><p>316.621,44</p></td></tr><tr><td></td><td><p>4208500</p></td><td><p>Ituporanga</p></td><td><p>2377829</p></td><td><p>Hospital Bom Jesus</p></td><td><p>Estadual</p></td><td><p>738.783,36</p></td></tr><tr><td></td><td><p>4208906</p></td><td><p>Jaraguá do Sul</p></td><td><p>2306344</p></td><td><p>Hospital e Maternidade de Jaragá</p></td><td><p>Municipal</p></td><td><p>211.080,96</p></td></tr><tr><td></td><td></td><td></td><td><p>2306336</p></td><td><p>Hospital e Maternidade São José</p></td><td><p>Municipal</p></td><td><p>316.621,44</p></td></tr><tr><td></td><td><p>4209102</p></td><td><p>Joinville</p></td><td><p>6048692</p></td><td><p>Hospital Infantil Jesser Amarante Faria</p></td><td><p>Municipal</p></td><td><p>844.323,84</p></td></tr><tr><td></td><td></td><td></td><td><p>2436450</p></td><td><p>Hospital Regional Hans Dieter Schmidt</p></td><td><p>Municipal</p></td><td><p>105.540,48</p></td></tr><tr><td></td><td></td><td></td><td><p>2521296</p></td><td><p>Hospital Bethesda</p></td><td><p>Municipal</p></td><td><p>620.500,00</p></td></tr><tr><td></td><td><p>4210100</p></td><td><p>Mafra</p></td><td><p>2379333</p></td><td><p>Hospital São Vicente de Paula / Associação de Caridade São Vicente de Paula</p></td><td><p>Estadual</p></td><td><p>422.161,92</p></td></tr><tr><td></td><td><p>4213609</p></td><td><p>Porto União</p></td><td><p>2543044</p></td><td><p>Hospital de Caridade São Bráz</p></td><td><p>Estadual</p></td><td><p>211.080,96</p></td></tr><tr><td></td><td><p>4215802</p></td><td><p>São Bento do Sul</p></td><td><p>2521792</p></td><td><p>Hospital e Maternidade Sagrada Família / Sociedade de Mãe Divina Providência</p></td><td><p>Municipal</p></td><td><p>211.080,96</p></td></tr><tr><td><p>Total</p></td><td><p>5.197.795,36</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | 4203006 | Caçador | 2301830 | Hospital Maice | Estadual | 1.200.000,00 |
+|  | 4203808 | Canoinhas | 2491249 | Hospital Santa Cruz de Canoinhas | Municipal | 316.621,44 |
+|  | 4208500 | Ituporanga | 2377829 | Hospital Bom Jesus | Estadual | 738.783,36 |
+|  | 4208906 | Jaraguá do Sul | 2306344 | Hospital e Maternidade de Jaragá | Municipal | 211.080,96 |
+|  |  |  | 2306336 | Hospital e Maternidade São José | Municipal | 316.621,44 |
+|  | 4209102 | Joinville | 6048692 | Hospital Infantil Jesser Amarante Faria | Municipal | 844.323,84 |
+|  |  |  | 2436450 | Hospital Regional Hans Dieter Schmidt | Municipal | 105.540,48 |
+|  |  |  | 2521296 | Hospital Bethesda | Municipal | 620.500,00 |
+|  | 4210100 | Mafra | 2379333 | Hospital São Vicente de Paula / Associação de Caridade São Vicente de Paula | Estadual | 422.161,92 |
+|  | 4213609 | Porto União | 2543044 | Hospital de Caridade São Bráz | Estadual | 211.080,96 |
+|  | 4215802 | São Bento do Sul | 2521792 | Hospital e Maternidade Sagrada Família / Sociedade de Mãe Divina Providência | Municipal | 211.080,96 |
+| Total | 5.197.795,36 |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecida a devolução do repasse do recurso financeiro de incremento de custeio, destinado ao Fundo Municipal de Joinville (SC), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Valor anual repassado a ser devolvido</p></td><td><p>Período de referência para devolução</p></td></tr><tr><td><p>SC</p></td><td><p>4209102</p></td><td><p>Joinville</p></td><td><p>6048692</p></td><td><p>Hospital Infantil Jesser Amarante Faria</p></td><td><p>Municipal</p></td><td><p>R$ 1.200.000,00</p></td><td><p>De dezembro de 2016 até a publicação desta Portaria.</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Valor anual repassado a ser devolvido | Período de referência para devolução |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 4209102 | Joinville | 6048692 | Hospital Infantil Jesser Amarante Faria | Municipal | R$ 1.200.000,00 | De dezembro de 2016 até a publicação desta Portaria. |
 
 **Art. 3º** A Secretaria de Atenção Especializada à Saúde adotará os procedimentos junto ao Fundo Municipal de Saúde Joinville (SC) para a devolução do recurso financeiro repassado, acrescido da correção monetária prevista em lei, e dos rendimentos de aplicação financeira originados pela aplicação dos recursos repassados.
 

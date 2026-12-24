@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60148/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60148/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60148"
-sha256_texto: "5e85d2f66698cb6b7f3c4cb376fa6a0f2569acbb45203cd1c3e9b50c0c5b2194"
+sha256_texto: "d6d3694c14f8de73574d9744fd437e59d398fdd1e78a28454588478397fb79ec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 28, de 4 de outubro de 2013
@@ -31,6 +31,12 @@ DECLARA:
 
 Setembro/2013
 
-<table>  	<tr>  		<td>  			<p><strong>Código</strong></p>  		</td>  		<td>  			<p><strong>Moeda</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Compra R$</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Venda R$</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,2294</p>  		</td>  		<td>  			<p>2,2300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,0170</p>  		</td>  		<td>  			<p>3,0181</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,4651</p>  		</td>  		<td>  			<p>2,4665</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02267</p>  		</td>  		<td>  			<p>0,02268</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,6063</p>  		</td>  		<td>  			<p>3,6077</p>  		</td>  	</tr>  </table>
+| **Código** | **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,2294 | 2,2300 |
+| 978 | Euro | 3,0170 | 3,0181 |
+| 425 | Franco Suíço | 2,4651 | 2,4665 |
+| 470 | Iene Japonês | 0,02267 | 0,02268 |
+| 540 | Libra Esterlina | 3,6063 | 3,6077 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

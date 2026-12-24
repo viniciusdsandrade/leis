@@ -33,7 +33,14 @@ CONVÊNIO
 
 Ficam excluídos da lista de produtos semi-elaborados, aprovada pelo Convênio ICMS 15/91 , de 25 de abril de 1991, os produtos classificados nos códigos e posições da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH a seguir especificados:
 
-<table><tr><td>               <p>      DESCRIÇÃO DOS PRODUTOS     </p>    </td>    <td>               <p>      CLASSIFICAÇÃO FISCAL     </p>    </td>   </tr><tr><td>               <p>      tripa salgada de bovino     </p>    </td>    <td>               <p>      0504.00.0102     </p>    </td>   </tr><tr><td>               <p>      tripa seca de bovino     </p>    </td>    <td>               <p>      0504.00.0103     </p>    </td>   </tr><tr><td>               <p>      xarope de alta maltose     </p>    </td>    <td>               <p>      1702.30.9900     </p>    </td>   </tr><tr><td>               <p>      glucose desidratada em pó     </p>    </td>    <td>               <p>      1702.90.9900     </p>    </td>   </tr><tr><td>               <p>      trifer DN 599 – placa     </p>    </td>    <td>               <p>      7203     </p>    </td>   </tr><tr><td>               <p>      pós de ferro     </p>    </td>    <td>               <p>      7205     </p>    </td>   </tr></table>
+| DESCRIÇÃO DOS PRODUTOS | CLASSIFICAÇÃO FISCAL |
+| --- | --- |
+| tripa salgada de bovino | 0504.00.0102 |
+| tripa seca de bovino | 0504.00.0103 |
+| xarope de alta maltose | 1702.30.9900 |
+| glucose desidratada em pó | 1702.90.9900 |
+| trifer DN 599 – placa | 7203 |
+| pós de ferro | 7205 |
 
 Cláusula segunda
 

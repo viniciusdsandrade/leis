@@ -27,12 +27,16 @@ I - Não constatado “não conformidade”:
 
 a) Faculdade de Ciências Sociais Aplicadas - FACISA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PDV Net Locação de Sistemas de Informática Ltda - EPP</p> <p>Av. Rio Branco, 251, Sala 1.104, 11º Andar, Centro</p> <p>Rio de Janeiro/RJ</p> <p>CEP: 20.040-009</p> </td> <td> <p>06.910.563/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0032020</p> <p>Nome: PDVNET</p> <p>Versão: 05.00</p> <p>Código MD5: 91C117801559832AFA148D6A81F5BF0C*PDVECF</p> <p>Data do término da análise: 14/01/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PDV Net Locação de Sistemas de Informática Ltda - EPP<br>Av. Rio Branco, 251, Sala 1.104, 11º Andar, Centro<br>Rio de Janeiro/RJ<br>CEP: 20.040-009 | 06.910.563/0001-01 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FAC0032020<br>Nome: PDVNET<br>Versão: 05.00<br>Código MD5: 91C117801559832AFA148D6A81F5BF0C\*PDVECF<br>Data do término da análise: 14/01/2020 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Empreendimentos Pague Menos S/A</p> <p>Rua Senador Pompeu, 1520, Centro</p> <p>Fortaleza/CE</p> <p>CEP: 60.025-902</p> </td> <td> <p>06.626.253/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0152019</p> <p>Nome: Cosmos ECF</p> <p>Versão: 16.0.0</p> <p>Código MD5: 2eb87e4246eb3c9877d45176335c3dea</p> <p>Data do término da análise: 13/12/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Empreendimentos Pague Menos S/A<br>Rua Senador Pompeu, 1520, Centro<br>Fortaleza/CE<br>CEP: 60.025-902 | 06.626.253/0001-51 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0152019<br>Nome: Cosmos ECF<br>Versão: 16.0.0<br>Código MD5: 2eb87e4246eb3c9877d45176335c3dea<br>Data do término da análise: 13/12/2019 |
 
 BRUNO PESSANHA NEGRIS

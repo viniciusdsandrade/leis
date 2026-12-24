@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>150080</p></td><td><p>PA</p></td><td><p>Ananindeua</p></td><td><p>9466355</p></td><td><p>MUNICIPAL</p></td><td><p>37553</p></td><td><p>III</p></td><td><p>82.41 - UPA 24H NOVA OPCAO III</p></td><td><p>1.560.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150080 | PA | Ananindeua | 9466355 | MUNICIPAL | 37553 | III | 82.41 - UPA 24H NOVA OPCAO III | 1.560.000,00 |

@@ -49,8 +49,18 @@ Campos do Jordão, SP, 19 de junho de 1998.
 
 ## ANEXO I
 
-<table><tr><td>               <p>      Insumo Importado     </p>    </td>    <td>               <p>      NCM     </p>    </td>   </tr><tr><td>               <p>      Iodo – 131     </p>     <p>      (na forma de iodeto)     </p>    </td>    <td>               <p>      2844.40.30     </p>    </td>   </tr><tr><td>               <p>      Iodo-123     </p>     <p>      Gás xenônio-124     </p>    </td>    <td>               <p>      2844.40.30     </p>     <p>      2804.29.90     </p>    </td>   </tr><tr><td>               <p>      Gálio-67 e alvo Zinco-68     </p>    </td>    <td>               <p>      2804.29.90     </p>    </td>   </tr><tr><td>               <p>      Água enriquecida H2O18     </p>     <p>      Mannose triflate     </p>     <p>      Kriptfix     </p>     <p>      Filtros Cathivex-GS     </p>     <p>      Sílica Sep-Pak     </p>     <p>      Alumina Sep-Pak     </p>     <p>      C-18 Sep-Pak     </p>    </td>    <td>               <p>      2851.00.90     </p>     <p>      2844.40.90     </p>     <p>      2844.40.90     </p>     <p>      8421.39.90     </p>     <p>      2839.90.90     </p>     <p>      2818.20.90     </p>     <p>      2844.40.90     </p>    </td>   </tr></table>
+| Insumo Importado | NCM |
+| --- | --- |
+| Iodo – 131<br>(na forma de iodeto) | 2844.40.30 |
+| Iodo-123<br>Gás xenônio-124 | 2844.40.30<br>2804.29.90 |
+| Gálio-67 e alvo Zinco-68 | 2804.29.90 |
+| Água enriquecida H2O18<br>Mannose triflate<br>Kriptfix<br>Filtros Cathivex-GS<br>Sílica Sep-Pak<br>Alumina Sep-Pak<br>C-18 Sep-Pak | 2851.00.90<br>2844.40.90<br>2844.40.90<br>8421.39.90<br>2839.90.90<br>2818.20.90<br>2844.40.90 |
 
 ## ANEXO II
 
-<table><tr><td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      NCM     </p>    </td>   </tr><tr><td>               <p>      iodeto de sódio 131-I     </p>     <p>      Meta-iodo-benzil     </p>     <p>      guanidina (MIBG)     </p>     <p>      Rosa de Bengala     </p>     <p>      HIPURAN 131-I     </p>     <p>     </p>    </td>    <td>               <p>      2827.60.11     </p>     <p>      2903.30.39     </p>     <p>      2903.30.39     </p>     <p>      2903.30.39     </p>     <p>     </p>    </td>   </tr><tr><td>               <p>      Iodeto de Sódio 123-I     </p>     <p>      Meta-iodo-benzil-     </p>     <p>      guanidina (MIBG)     </p>    </td>    <td>               <p>      2827.6011     </p>     <p>      2903.30.39     </p>     <p>     </p>    </td>   </tr><tr><td>               <p>      Citrato de gálio-67-Ga     </p>    </td>    <td>               <p>      2918.29.30     </p>    </td>   </tr><tr><td>               <p>      Flúor-18 FDG     </p>    </td>    <td>               <p>      2903.69.39     </p>    </td>   </tr></table>
+| PRODUTO | NCM |
+| --- | --- |
+| iodeto de sódio 131-I<br>Meta-iodo-benzil<br>guanidina (MIBG)<br>Rosa de Bengala<br>HIPURAN 131-I | 2827.60.11<br>2903.30.39<br>2903.30.39<br>2903.30.39 |
+| Iodeto de Sódio 123-I<br>Meta-iodo-benzil-<br>guanidina (MIBG) | 2827.6011<br>2903.30.39 |
+| Citrato de gálio-67-Ga | 2918.29.30 |
+| Flúor-18 FDG | 2903.69.39 |

@@ -35,12 +35,18 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td></tr><tr><td><p>17 1336</p></td><td><p>O Reino da Água</p></td><td><p>CEPAR Cultural Assessoria em Projetos Culturais LTDA-ME</p></td><td><p>O projeto literário que foi um sucesso em suas quatro edições, traz um livro e atividades complementares sobre a Cultura, História, e Geografia do Brasil, mostrando a riqueza e diversidade do país, evidenciando a importância da conservação dos recursos naturais, com enfoque nos recursos hídricos.</p></td><td><p>R$ 279.309,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO |
+| --- | --- | --- | --- | --- |
+| 17 1336 | O Reino da Água | CEPAR Cultural Assessoria em Projetos Culturais LTDA-ME | O projeto literário que foi um sucesso em suas quatro edições, traz um livro e atividades complementares sobre a Cultura, História, e Geografia do Brasil, mostrando a riqueza e diversidade do país, evidenciando a importância da conservação dos recursos naturais, com enfoque nos recursos hídricos. | R$ 279.309,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC</p></td></tr><tr><td><p>11 10756</p></td><td><p>A Galinha Pintadinha, o musical (em Os Caçadores de autógrafos)</p></td><td><p>GEO EVENTOS S.A.</p></td><td><p>Projeto de montagem e temporadas no Rio de Janeiro e São Paulo (em teatros a serem definidos oportunamente) do espetáculo de teatro infantil inédito A Galinha Pintadinha, o musical (em Os Caçadores de autógrafos), de Juliano Prado e Marcos Luporini, com direção de Ernesto Piccolo.</p></td><td><p>R$ 900.000,00</p></td><td><p>R$ 1.331.395,83</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC |
+| --- | --- | --- | --- | --- | --- |
+| 11 10756 | A Galinha Pintadinha, o musical (em Os Caçadores de autógrafos) | GEO EVENTOS S.A. | Projeto de montagem e temporadas no Rio de Janeiro e São Paulo (em teatros a serem definidos oportunamente) do espetáculo de teatro infantil inédito A Galinha Pintadinha, o musical (em Os Caçadores de autógrafos), de Juliano Prado e Marcos Luporini, com direção de Ernesto Piccolo. | R$ 900.000,00 | R$ 1.331.395,83 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td></tr><tr><td><p>10 1985</p></td><td><p>Anônimo Petrobras 2010/2011</p></td><td><p>Grupo Anônimo de Teatro</p></td><td><p>No primeiro ano, além da manutenção da estrutura do grupo, pesquisa investigativa em torno da comicidade, do teatro de rua, do circo e da gestão coletiva. No segundo ano, ensaios, produção, apresentação e temporada do novo espetáculo fruto do trabalho de pesquisa realizado no primeiro ano.</p></td><td><p>R$ 360.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO |
+| --- | --- | --- | --- | --- |
+| 10 1985 | Anônimo Petrobras 2010/2011 | Grupo Anônimo de Teatro | No primeiro ano, além da manutenção da estrutura do grupo, pesquisa investigativa em torno da comicidade, do teatro de rua, do circo e da gestão coletiva. No segundo ano, ensaios, produção, apresentação e temporada do novo espetáculo fruto do trabalho de pesquisa realizado no primeiro ano. | R$ 360.000,00 |

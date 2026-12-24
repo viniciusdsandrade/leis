@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Bagé</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>10/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033372/2024-45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Ipê</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>1573</p></td>      <td rowspan="1" colspan="1"><p>02/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.032711/2024-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Nova Roma do Sul</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.001</p></td>      <td rowspan="1" colspan="1"><p>02/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.032548/2024-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Antônio Prado</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.090</p></td>      <td rowspan="1" colspan="1"><p>02/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033008/2024-85</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Bagé | Chuvas Intensas - 1.3.2.1.4 | 140 | 10/05/2024 | 59051.033372/2024-45 |
+| RS | Ipê | Chuvas Intensas - 1.3.2.1.4 | 1573 | 02/05/2024 | 59051.032711/2024-76 |
+| RS | Nova Roma do Sul | Chuvas Intensas - 1.3.2.1.4 | 2.001 | 02/05/2024 | 59051.032548/2024-41 |
+| RS | Antônio Prado | Chuvas Intensas - 1.3.2.1.4 | 2.090 | 02/05/2024 | 59051.033008/2024-85 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70488/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70488/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70488"
-sha256_texto: "0a861fcc3a1687f87971e44d707e53cef1c647ffe437459f05e56a9b68272ba5"
+sha256_texto: "0af26ef5fc3f116f19dfd54fec2eb5ab31b607cb9ee9cd0d486f3364ed017ab2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 542, de 17 de dezembro de 2015
@@ -25,7 +25,11 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A NULIDADE DO ATO CADASTRAL das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigo 33, II (constatação de vício no ato cadastral) e parágrafos, da Instrução Normativa RFB nº 1.470:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>PROCESSO  					ADMINISTRATIVO</p>  				</td>  				<td>  					<p>INSCRIÇÃO  					CNPJ</p>  				</td>  				<td>  					<p>NOME  					EMPRESARIAL</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>10010.014854/0715-34</p>  				</td>  				<td>  					<p>03.524.582/0001-01</p>  				</td>  				<td>  					<p>MEGA  					SAÚDE – COOPERATIVA MÉDICA E DOS  					PROFISSIONAIS DE SAÚDE LTDA</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>10030.000497/0815-51</p>  				</td>  				<td>  					<p>12.918.771/0001-41</p>  				</td>  				<td>  					<p>REGINA  					HELENA AYUB 28090969615</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>12448.722725/2015-77</p>  				</td>  				<td>  					<p>15.661.081/0001-48</p>  				</td>  				<td>  					<p>FABRICIO  					LEAL ARAUJO 01041706383</p>  				</td>  			</tr>  		</table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10010.014854/0715-34 | 03.524.582/0001-01 | MEGA SAÚDE – COOPERATIVA MÉDICA E DOS PROFISSIONAIS DE SAÚDE LTDA |
+| 10030.000497/0815-51 | 12.918.771/0001-41 | REGINA HELENA AYUB 28090969615 |
+| 12448.722725/2015-77 | 15.661.081/0001-48 | FABRICIO LEAL ARAUJO 01041706383 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 18 RS 02</p></td></tr><tr><td><p>II - membro: Juliano Preto, oftalmologista, CRM 33690.</p></td></tr></table>
+I - Nº do SNT 1 11 18 RS 02
+
+II - membro: Juliano Preto, oftalmologista, CRM 33690.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria n° 1.710/SAS/MS, de 6 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, página 62, o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 99 PR 24</p></td></tr><tr><td><p>II - membro: Isabella Funfas Bandeira Medina, oftalmologista, CRM 29342.</p></td></tr></table>
+I - Nº do SNT 1 11 99 PR 24
+
+II - membro: Isabella Funfas Bandeira Medina, oftalmologista, CRM 29342.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pela Portaria n° 240/SAS/MS, de 26 de fevereiro de 2018, publicada no Diário Oficial da União nº 43, de 5 de março de 2018, Seção 1, página 53, os membros a seguir:
 
@@ -51,7 +55,11 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 18 SP 07</p></td></tr><tr><td><p>II - membro: Guinther Giroldo Badessa, anestesiologista, CRM 104545;</p><p>III - membro: André D'Urso Saavedra, anestesiologista, CRM 97520.</p></td></tr></table>
+I - Nº do SNT 1 02 18 SP 07
+
+II - membro: Guinther Giroldo Badessa, anestesiologista, CRM 104545;
+
+III - membro: André D'Urso Saavedra, anestesiologista, CRM 97520.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

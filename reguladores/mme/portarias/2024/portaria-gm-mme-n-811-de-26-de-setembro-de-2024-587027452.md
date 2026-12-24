@@ -59,6 +59,11 @@ ALEXANDRE SILVEIRA
 
 "Métricas e Parâmetros do Critério Geral de Garantia de Suprimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Critério Geral de Garantia de Suprimento</p></td>      <td rowspan="1" colspan="1"><p>Base Temporal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CVaR 1%(ENS) ) ≤ 5% da demanda anual por energia do SIN</p></td>      <td rowspan="1" colspan="1"><p>Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CVaR 10%(CMO) ≤ 800 R$/MWh</p></td>      <td rowspan="1" colspan="1"><p>Mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOLP ≤ 3%</p></td>      <td rowspan="1" colspan="1"><p>Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CVaR 3%(PNS) ) ≤ 5% da demanda máxima instantânea do SIN</p></td>      <td rowspan="1" colspan="1"><p>Mensal</p></td>     </tr>    </tbody>   </table>
+| Critério Geral de Garantia de Suprimento | Base Temporal |
+| --- | --- |
+| CVaR 1%(ENS) ) ≤ 5% da demanda anual por energia do SIN | Anual |
+| CVaR 10%(CMO) ≤ 800 R$/MWh | Mensal |
+| LOLP ≤ 3% | Anual |
+| CVaR 3%(PNS) ) ≤ 5% da demanda máxima instantânea do SIN | Mensal |
 
 " (NR)

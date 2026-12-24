@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Olindina</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>374</p></td>      <td rowspan="1" colspan="1"><p>01/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.019016/2022-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Caridade</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>616</p></td>      <td rowspan="1" colspan="1"><p>30/11/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.019023/2022-59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Aracruz</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>43.152</p></td>      <td rowspan="1" colspan="1"><p>01/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.019057/2022-43</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Olindina | Chuvas Intensas - 1.3.2.1.4 | 374 | 01/12/2022 | 59051.019016/2022-57 |
+| CE | Caridade | Seca - 1.4.1.2.0 | 616 | 30/11/2022 | 59051.019023/2022-59 |
+| ES | Aracruz | Chuvas Intensas - 1.3.2.1.4 | 43.152 | 01/12/2022 | 59051.019057/2022-43 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

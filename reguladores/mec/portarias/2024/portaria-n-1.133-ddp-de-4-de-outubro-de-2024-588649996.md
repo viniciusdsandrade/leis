@@ -27,7 +27,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas candidatas com deficiência, conforme o item 2 do edital.Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Julio Cesar Couto de Souza</p></td>      <td rowspan="1" colspan="1"><p>9,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Barreto Klein</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Samantha Sabbag</p></td>      <td rowspan="1" colspan="1"><p>7,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Julio Cesar Couto de Souza | 9,62 |
+| 2º | Lucas Barreto Klein | 7,98 |
+| 3º | Samantha Sabbag | 7,56 |
 
 Lista de pessoas candidatas com deficiência
 
@@ -35,6 +39,9 @@ NÃO HOUVE PESSOAS CANDIDATAS INSCRITAS
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Julio Cesar Couto de Souza</p></td>      <td rowspan="1" colspan="1"><p>9,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Barreto Klein</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Julio Cesar Couto de Souza | 9,62 |
+| 2º | Lucas Barreto Klein | 7,98 |
 
 CARLA CERDOTE DA SILVA

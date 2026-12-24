@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: PIAUÍ</p><p>Processo nº 50000.032389/2023-25</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: PIAUÍ
+
+Processo nº 50000.032389/2023-25
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,25 @@ Relação de Empreendimentos
 
 Programa de Conservação Rotineira e Recuperação em Rodovias Estaduais Pavimentadas e Não Pavimentadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação e Supervisão da Malha Rodoviária Pavimentada e Não Pavimentada no Estado</p></td>      <td rowspan="1" colspan="1"><p>9.661.826,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>9.661.826,04</p></td>     </tr>    </tbody>   </table>
+| Investimento | Valor R$ |
+| --- | --- |
+| Conservação e Supervisão da Malha Rodoviária Pavimentada e Não Pavimentada no Estado | 9.661.826,04 |
+| Total do Programa | 9.661.826,04 |
 
 CRONOGRAMA FÍSICO-FINANCEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p>Custo - R$</p></td>      <td rowspan="1" colspan="4"><p>Trimestres</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAVIMENTADAS E NÃO PAVIMENTADAS: RODOVIAS: PI-110, 111, 112, 113, 114, 115, 116, 117, 120,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130, 140, 141, 142, 144, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 221, 223, 224, 225, 227,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>228, 229, 231, 232, 233, 236, 250, 252, 254, 255, 256, 257, 258, 260, 261, 262, 270, 301, 302, 303,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>325, 328, 331, 332, 333, 335, 336, 339, 341, 342, 344, 345, 350, 351, 352, 353, 354, 356, 357, 358,</p></td>      <td rowspan="1" colspan="1"><p>9.661.826,04</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.830.913,02</p></td>      <td rowspan="1" colspan="1"><p>4.830.913,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 383, 384, 385,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>386, 387, 388, 391, 392, 393, 394, 395, 396, 397, 398, 411, 412, 413, 414, 415, 450, 451, 452, 453,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469,</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>470, 471, 472, 473, 474, 475, 476, 477; Rodovias de ligação e outras.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4.830.913,02</p></td>      <td rowspan="1" colspan="1"><p>4.830.913,02</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td>Custo - R$</td><td colspan="4">Trimestres</td></tr>
+<tr><td></td><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td></tr>
+<tr><td>PAVIMENTADAS E NÃO PAVIMENTADAS: RODOVIAS: PI-110, 111, 112, 113, 114, 115, 116, 117, 120,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>130, 140, 141, 142, 144, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 221, 223, 224, 225, 227,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>228, 229, 231, 232, 233, 236, 250, 252, 254, 255, 256, 257, 258, 260, 261, 262, 270, 301, 302, 303,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>325, 328, 331, 332, 333, 335, 336, 339, 341, 342, 344, 345, 350, 351, 352, 353, 354, 356, 357, 358,</td><td>9.661.826,04</td><td>-</td><td>-</td><td>4.830.913,02</td><td>4.830.913,04</td></tr>
+<tr><td>360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 383, 384, 385,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>386, 387, 388, 391, 392, 393, 394, 395, 396, 397, 398, 411, 412, 413, 414, 415, 450, 451, 452, 453,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469,</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>470, 471, 472, 473, 474, 475, 476, 477; Rodovias de ligação e outras.</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Total Geral</td><td></td><td></td><td></td><td>4.830.913,02</td><td>4.830.913,02</td></tr>
+</table>

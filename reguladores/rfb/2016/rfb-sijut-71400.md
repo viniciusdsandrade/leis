@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71400/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71400/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71400"
-sha256_texto: "02158d1966cbbbcce640170513e4ae75335e2f74c44578a43fbfbab7b915c111"
+sha256_texto: "a9bf796cba6505aa8ecd2b4725ab70e06cdec6c5dade0c42962be1569dc439ee"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 1, de 2 de fevereiro de 2016
@@ -27,13 +27,19 @@ Art. 1~~º~~ Canceladas no Registro de Ajudantes de Despachante Aduaneiro, EM RA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7A/03.287</p>  		</td>  		<td>  			<p>ROSEMARY  			DA CRUZ</p>  		</td>  		<td>  			<p>068.364.467-00</p>  		</td>  		<td>  			<p>12466.002781/2005-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7A/04.189</p>  		</td>  		<td>  			<p>RAQUEL  			SILVA BOONE</p>  		</td>  		<td>  			<p>086.752.827-37</p>  		</td>  		<td>  			<p>12466.001654/2008-28</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/03.287 | ROSEMARY DA CRUZ | 068.364.467-00 | 12466.002781/2005-00 |
+| 7A/04.189 | RAQUEL SILVA BOONE | 086.752.827-37 | 12466.001654/2008-28 |
 
 Art. 2~~º~~ Incluídas no registro de Despachantes Aduaneiros as seguintes inscrições:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROSEMARY  			DA CRUZ</p>  		</td>  		<td>  			<p>068.364.467-00</p>  		</td>  		<td>  			<p>12466.720791/2015-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAQUEL  			SILVA BOONE</p>  		</td>  		<td>  			<p>086.752.827-37</p>  		</td>  		<td>  			<p>12466.720829/2015-29</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ROSEMARY DA CRUZ | 068.364.467-00 | 12466.720791/2015-94 |
+| RAQUEL SILVA BOONE | 086.752.827-37 | 12466.720829/2015-29 |
 
 Art. 3~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

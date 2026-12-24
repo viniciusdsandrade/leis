@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73108/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73108/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73108"
-sha256_texto: "d8789dfd3655add014fe9800479be1aa41da816d151f93d67ded6f0f07e9df8c"
+sha256_texto: "5b9138b0b182d8fb4f26002ccedc3745dbf96e4a695ec203d677985011338c41"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 7, de 18 de abril de 2016
@@ -25,19 +25,38 @@ O ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>300.091.438-23</p>  		</td>  		<td>  			<p>FLAVIO  			APARECIDO LIMA DOS SANTOS   			</p>  		</td>  		<td>  			<p>10314.720388/2016-54  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>303.753.978-09</p>  		</td>  		<td>  			<p>JAQUELINE  			SANTOS DE OLIVEIRA</p>  		</td>  		<td>  			<p>10314.720343/2016-80   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>299.795.968-30</p>  		</td>  		<td>  			<p>JOSE  			CARLOS NASCIMENTO DA SILVA</p>  		</td>  		<td>  			<p>10314.720472/2016-78   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>429.973.358-41</p>  		</td>  		<td>  			<p>KAUE  			BASSO DE ARAUJO</p>  		</td>  		<td>  			<p>10314.720296/2016-74  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>449.491.588-21</p>  		</td>  		<td>  			<p>STEPHANIE  			SANCHES RIBEIRO   			</p>  		</td>  		<td>  			<p>10314.720297/2016-19   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>215.301.018-75</p>  		</td>  		<td>  			<p>WILLIAN  			FERNANDES DE LIMA</p>  		</td>  		<td>  			<p>10314.720248/2016-86   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 300.091.438-23 | FLAVIO APARECIDO LIMA DOS SANTOS | 10314.720388/2016-54 |
+| 303.753.978-09 | JAQUELINE SANTOS DE OLIVEIRA | 10314.720343/2016-80 |
+| 299.795.968-30 | JOSE CARLOS NASCIMENTO DA SILVA | 10314.720472/2016-78 |
+| 429.973.358-41 | KAUE BASSO DE ARAUJO | 10314.720296/2016-74 |
+| 449.491.588-21 | STEPHANIE SANCHES RIBEIRO | 10314.720297/2016-19 |
+| 215.301.018-75 | WILLIAN FERNANDES DE LIMA | 10314.720248/2016-86 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>251.048.048-01</p>  		</td>  		<td>  			<p>ROSANGELA  			APARECIDA SILVA SANTOS</p>  		</td>  		<td>  			<p>10314.720256/2016-22  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>060.414.998-03</p>  		</td>  		<td>  			<p>ROSEMEIRE  			FATIMA DE CASTRO MIRANDA   			</p>  		</td>  		<td>  			<p>10314.720132/2016-47  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>101.203.928-52</p>  		</td>  		<td>  			<p>SUZIANE  			NAVARRO RODRIGUES FAVORETTO   			</p>  		</td>  		<td>  			<p>10831.720059/2016-64  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>142.167.968-00</p>  		</td>  		<td>  			<p>VINICIUS  			DE ARAUJO</p>  		</td>  		<td>  			<p>10314.720506/2016-24  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 251.048.048-01 | ROSANGELA APARECIDA SILVA SANTOS | 10314.720256/2016-22 |
+| 060.414.998-03 | ROSEMEIRE FATIMA DE CASTRO MIRANDA | 10314.720132/2016-47 |
+| 101.203.928-52 | SUZIANE NAVARRO RODRIGUES FAVORETTO | 10831.720059/2016-64 |
+| 142.167.968-00 | VINICIUS DE ARAUJO | 10314.720506/2016-24 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>251.048.048-01</p>  		</td>  		<td>  			<p>ROSANGELA  			APARECIDA SILVA SANTOS</p>  		</td>  		<td>  			<p>10314.720256/2016-22  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>060.414.998-03</p>  		</td>  		<td>  			<p>ROSEMEIRE  			FATIMA DE CASTRO MIRANDA   			</p>  		</td>  		<td>  			<p>10314.720132/2016-47  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>101.203.928-52</p>  		</td>  		<td>  			<p>SUZIANE  			NAVARRO RODRIGUES FAVORETTO   			</p>  		</td>  		<td>  			<p>10831.720059/2016-64  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>142.167.968-00</p>  		</td>  		<td>  			<p>VINICIUS  			DE ARAUJO</p>  		</td>  		<td>  			<p>10314.720506/2016-24  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 251.048.048-01 | ROSANGELA APARECIDA SILVA SANTOS | 10314.720256/2016-22 |
+| 060.414.998-03 | ROSEMEIRE FATIMA DE CASTRO MIRANDA | 10314.720132/2016-47 |
+| 101.203.928-52 | SUZIANE NAVARRO RODRIGUES FAVORETTO | 10831.720059/2016-64 |
+| 142.167.968-00 | VINICIUS DE ARAUJO | 10314.720506/2016-24 |
 
 4\. Atualizar, no Registro de Despachantes Aduaneiros, em virtude de decisão judicial favorável à interessada no processo de Mandado de Segurança n~~º~~ 94.0010841-9/15aVF, o fundamento autorizador da inscrição n~~º~~ 8D.01.402 para: Decisão judicial transitada em julgado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>004.082.218-44</p>  		</td>  		<td>  			<p>ROSA  			ELINE COSTA</p>  		</td>  		<td>  			<p>10314.720620/2016-54</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 004.082.218-44 | ROSA ELINE COSTA | 10314.720620/2016-54 |
 
 MARCELO BORTOLOTI WETLER
 

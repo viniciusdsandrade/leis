@@ -39,6 +39,9 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada:</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td></td><td></td><td></td><td></td></tr></table>
+| Unidade Federada: |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 |  |  |  |  |
 
 Diretor do CONFAZ e Presidente da COTEPE/ICMS - Bruno Pessanha Negris, Receita Federal do Brasil - Altemir Linhares de Melo, Procuradoria Geral da Fazenda Nacional - Adriano Chiari da Silva, Acre - Maria José do Carmo Maia, Alagoas - Marcelo da Rocha Sampaio, Amapá - Robledo Gregório Trindade, Amazonas - Felipe Crespo Ferreira, Bahia - Ely Dantas de Souza Cruz, Ceará - Victor Hugo Cabral de Morais Junior, Distrito Federal - Marcia Valéria Ayres Simi de Camargo, Espírito Santo - Rômulo Eugênio de Siqueira Chaves, Goiás - Elder Souto Silva Pinto, Maranhão - Luis Henrique Vigário Loureiro, Mato Grosso - Lucymar Regina Padovan Santiago Fróes, Mato Grosso do Sul - Miguel Antônio Marcon, Minas Gerais - Fausto Santana da Silva, Pará - Nilda Santos Baptista, Paraíba - Fernando Pires Marinho Junior, Paraná - Mailson Brito da Costa, Pernambuco - Nilo Otaviano da Silva Filho, Piauí - Gardênia Maria Braga de Carvalho, Rio de Janeiro - Eduardo dos Santos Melo, Rio Grande do Norte - Luiz Augusto Dutra Silva, Rio Grande do Sul - Leonardo Gaffré Dias, Rondônia - Roberto Carlos Barbosa, Roraima - Larissa Góes de Souza, Santa Catarina - Ramon Santos de Medeiros, São Paulo - Luis Fernando dos Santos Martinelli, Sergipe - Rogério Luiz Santos de Freitas, Tocantins - Márcia Mantovani.

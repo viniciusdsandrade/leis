@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4852/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4852/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4852"
-sha256_texto: "06fd404c40cfb9e15b065cbd4f99849de1de77ab325c47ec84a56131878d3bb1"
+sha256_texto: "b1808ea145c6c178cc4227d867d9107a90883010dcd17115699dc6632edf2573"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 50, de 4 de outubro de 2002
@@ -31,4 +31,38 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: escolar Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm?o:p> Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2003 Nome do veículo: Kombi Versão: lotação Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm?o:p> Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>     <p>Nome do veículo: Kombi</p>    <p>Versão: escolar</p>    <p>Capacidade de    transporte: 15 (quinze) pessoas sentadas,</p>    <p>incluindo o condutor</p>    <p>Tipo de Ignição: por    centelha (gasolina e álcool)</p>    <p>Cilindradas: 1.584    cm?o:p&gt;</p>     <p>Marca: VW</p>    <p>Fabricante: Volkswagen    do Brasil Ltda</p>    <p>Ano/modelo: 2003 </p>    </td>    </tr>   <tr>    <td>     <p>Nome do veículo: Kombi</p>    <p>Versão: lotação</p>    <p>Capacidade de    transporte: 12 (doze) pessoas sentadas,</p>    <p>incluindo o condutor</p>    <p>Tipo de Ignição: por    centelha (gasolina e álcool)</p>    <p>Cilindradas: 1.584    cm?o:p&gt;</p>     <p>Marca: VW</p>    <p>Fabricante: Volkswagen    do Brasil Ltda</p>    <p>Ano/modelo: 2003 </p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Kombi
+
+Versão: escolar
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas,
+
+incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm?o:p&gt;
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2003
+
+Nome do veículo: Kombi
+
+Versão: lotação
+
+Capacidade de transporte: 12 (doze) pessoas sentadas,
+
+incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm?o:p&gt;
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2003

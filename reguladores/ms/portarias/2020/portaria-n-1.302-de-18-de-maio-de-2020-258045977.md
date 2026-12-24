@@ -53,12 +53,22 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — Município com credenciado de UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>com Consultório Odontológico</p></td></tr><tr><td><p>AM</p></td><td><p>130130</p></td><td><p>Codajás</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>130070</p></td><td><p>Boca do Acre</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | UBSF | com Consultório Odontológico |
+| --- | --- | --- | --- | --- |
+| AM | 130130 | Codajás | 1 | 1 |
+| AM | 130070 | Boca do Acre | 1 | 1 |
+| TOTAL | 2 | 2 |  |  |
 
 ## ANEXO II — Embarcações e Unidades de Apoio das UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>130130</p></td><td><p>Codajás</p></td><td><p>0001526642</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>130070</p></td><td><p>Boca do Acre</p></td><td><p>0001685449</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- |
+| AM | 130130 | Codajás | 0001526642 | 4 | 4 |
+| AM | 130070 | Boca do Acre | 0001685449 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem l)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>130130</p></td><td><p>Codajás</p></td><td><p>0001526642</p></td><td><p>-</p></td><td><p>6</p></td><td><p>11</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>130070</p></td><td><p>Boca do Acre</p></td><td><p>0001685449</p></td><td><p>0</p></td><td><p>12</p></td><td><p>11</p></td><td><p>0</p><p></p></td><td></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico (Enfermagem l) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130130 | Codajás | 0001526642 | - | 6 | 11 | - | 1 |
+| AM | 130070 | Boca do Acre | 0001685449 | 0 | 12 | 11 | 0 |  |

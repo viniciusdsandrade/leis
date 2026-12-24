@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>BOBIQUINS ESTÊVÃO DE MELLO</p></td>      <td rowspan="1" colspan="1"><p>8,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ERIKA PEQUENO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>PAULO MANOEL MAFRA</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | BOBIQUINS ESTÊVÃO DE MELLO | 8,93 |
+| 2º | ERIKA PEQUENO DOS SANTOS | 8,85 |
+| 3º | PAULO MANOEL MAFRA | 8,22 |
 
 CARLA CERDOTE DA SILVA

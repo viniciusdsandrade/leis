@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55328/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55328/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55328"
-sha256_texto: "bf73802b8b2a63d44d6a4bfbb34051d5ad14b0b69e9f29e5a2fb8f2a33327faf"
+sha256_texto: "f0a463557667f6cfb1e6d0bf8a60cc96c71eba09ca37360f22952bf76dd90c8f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 131, de 19 de agosto de 2014
@@ -27,7 +27,11 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 3.348 (três mil e trezentos e quarenta e oito) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Edgardo L. Stallocca, localizado em Pedro Días 3306, Chacras de Coria, 5505, Mendoza , Argentina.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Extra Brut  - Tipo Champanhe</p>  		</td>  		<td>  			<p>Sietefincas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>12,7%</p>  		</td>  		<td>  			<p>660</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino  Malbec</p>  		</td>  		<td>  			<p>Sietefincas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,7%</p>  		</td>  		<td>  			<p>2.016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Syrah</p>  		</td>  		<td>  			<p>Sietefincas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,2%</p>  		</td>  		<td>  			<p>672</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Espumante Extra Brut - Tipo Champanhe | Sietefincas | 750 ml | 2014 | 12,7% | 660 |
+| Vinho Tinto de Mesa Seco Fino Malbec | Sietefincas | 750 ml | 2013 | 14,7% | 2.016 |
+| Vinho Tinto de Mesa Seco Fino Syrah | Sietefincas | 750 ml | 2013 | 14,2% | 672 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

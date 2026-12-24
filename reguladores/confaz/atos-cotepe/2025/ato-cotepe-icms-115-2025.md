@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>SP</p> </td> <td> <p>07.358.761/0046-60</p> </td> <td> <p>278.015.666.117</p> </td> <td> <p>GERDAU ACOS LONGOS S.A.</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>SP</p> </td> <td> <p>02.284.525/0001-21</p> </td> <td> <p>286.307.486.119</p> </td> <td> <p>INDUSTRIAL FLOW SOUTH AMERICA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>44</td><td>SP</td><td>07.358.761/0046-60</td><td>278.015.666.117</td><td>GERDAU ACOS LONGOS S.A.</td></tr>
+<tr><td>45</td><td>SP</td><td>02.284.525/0001-21</td><td>286.307.486.119</td><td>INDUSTRIAL FLOW SOUTH AMERICA LTDA</td></tr>
+</table>
 
 ”.
 

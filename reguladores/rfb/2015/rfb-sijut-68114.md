@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68114/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68114/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68114"
-sha256_texto: "a1a0dc70f4ef57b2a06838695c1396a4d3a0a63cd53bf25828c56ffb4b9e5736"
+sha256_texto: "c7358201c8eed06b2c7d7e1ee2e6bd0f2558c72f5bcbfac87a2b536b27804d4b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 201, de 24 de setembro de 2015
@@ -33,4 +33,8 @@ SÍLVIA MARIA PÁDOVA
 
 DO ATO DECLARATÓRIO EXECUTIVO IRF/CAE/MT Nº 181, DE 23 DE SETEMBRO DE 2015.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720162/2015-81</p>  		</td>  		<td>  			<p>0130100/SIANA108/2015</p>  		</td>  		<td>  			<p>José  			Leandro O dos Santos    			</p>  		</td>  		<td>  			<p>000.568.941-47</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720175/2015-50</p>  		</td>  		<td>  			<p>0130100/SIANA  			12/2015</p>  		</td>  		<td>  			<p>João  			Carlos Pinho S Junior</p>  		</td>  		<td>  			<p>009.990.861-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720173/2015-61</p>  		</td>  		<td>  			<p>0130100/SIANA109/2015</p>  		</td>  		<td>  			<p>Robson  			de Brito</p>  		</td>  		<td>  			<p>698.173.241-68</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720162/2015-81 | 0130100/SIANA108/2015 | José Leandro O dos Santos | 000.568.941-47 |
+| 02 | 13150.720175/2015-50 | 0130100/SIANA 12/2015 | João Carlos Pinho S Junior | 009.990.861-11 |
+| 03 | 13150.720173/2015-61 | 0130100/SIANA109/2015 | Robson de Brito | 698.173.241-68 |

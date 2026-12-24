@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao RÁDIO E TELEVISÃO BANDEIRANTES DA BAHIA LTDA., pessoa jurídica inscrita no CNPJ sob o nº 13.810.015/0001-67, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, na localidade indicada na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>POJUCA</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| BA | POJUCA | 46 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da RÁDIO E TELEVISÃO BANDEIRANTES DA BAHIA LTDA., pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 13.810.015/0001-67, cuja outorga foi deferida por meio do Decreto nº 78.481, de 28 de setembro de 1976, publicado no Diário Oficial da União de 29 de setembro de 1976, , para execução do serviço no município de Salvador, estado da Bahia.
 

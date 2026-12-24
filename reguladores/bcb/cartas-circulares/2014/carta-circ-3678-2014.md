@@ -99,4 +99,6 @@ Endereço Eletrônico para Solução de Dúvidas sobre a Remessa e Preenchimento
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					44.1.3.271-4</p> 			</td> 			<td> 				<p> 					Cooperativas de Crédito</p> 			</td> 			<td> 				<p> 					Singulares</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 44.1.3.271-4 | Cooperativas de Crédito | Singulares |

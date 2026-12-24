@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>668.</p> </td> <td> <p>BECKER DO BRASIL LTDA</p> <p>CNPJ: 04.736.999/0002-73</p> <p>IE: 645.967.918.119</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>668.</td><td>BECKER DO BRASIL LTDA<br>CNPJ: 04.736.999/0002-73<br>IE: 645.967.918.119</td></tr>
+</table>
 
 ”.
 

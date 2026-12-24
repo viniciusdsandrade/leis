@@ -37,7 +37,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 18 RJ 01</p></td></tr><tr><td><p>II - denominação: Hospital Copa Star - Rede Dor São Luiz S/A</p></td></tr><tr><td><p>III - CNPJ: 06.047.087/0026-97</p></td></tr><tr><td><p>IV - CNES: 9065946</p></td></tr><tr><td><p>V - endereço: Rua Figueiredo Magalhães, nº 700, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-012.</p></td></tr></table>
+I - Nº do SNT: 2 01 18 RJ 01
+
+II - denominação: Hospital Copa Star - Rede Dor São Luiz S/A
+
+III - CNPJ: 06.047.087/0026-97
+
+IV - CNES: 9065946
+
+V - endereço: Rua Figueiredo Magalhães, nº 700, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-012.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +53,15 @@ RIM: 24.08
 
 ACRE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 06 AC 01</p></td></tr><tr><td><p>II - denominação: Fundação Hospital Estadual do Acre</p></td></tr><tr><td><p>III - CNPJ: 63.602.940/0001-70</p></td></tr><tr><td><p>IV - CNES: 2001586</p></td></tr><tr><td><p>V - endereço: BR 364, Km 02 - Estrada Dias Martins, s/n Bairro: Distrito Industrial, Rio Branco/AC CEP: 69.919-670.</p></td></tr></table>
+I - Nº do SNT: 2 01 06 AC 01
+
+II - denominação: Fundação Hospital Estadual do Acre
+
+III - CNPJ: 63.602.940/0001-70
+
+IV - CNES: 2001586
+
+V - endereço: BR 364, Km 02 - Estrada Dias Martins, s/n Bairro: Distrito Industrial, Rio Branco/AC CEP: 69.919-670.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de pulmão ao estabelecimento de saúde a seguir identificado:
 
@@ -53,7 +69,15 @@ PULMÃO: 24.10
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 04 10 CE 01</p></td></tr><tr><td><p>II - denominação: Hospital de Messejana Dr. Carlos Alberto Studart Gomes</p></td></tr><tr><td><p>III - CNPJ: 07.954.571/0022-39</p></td></tr><tr><td><p>IV - CNES: 2479214</p></td></tr><tr><td><p>V - endereço: Av. Frei Cirilo, nº 3.480, Bairro: Messejana, Fortaleza/CE, CEP: 60.864-190.</p></td></tr></table>
+I - Nº do SNT: 2 04 10 CE 01
+
+II - denominação: Hospital de Messejana Dr. Carlos Alberto Studart Gomes
+
+III - CNPJ: 07.954.571/0022-39
+
+IV - CNES: 2479214
+
+V - endereço: Av. Frei Cirilo, nº 3.480, Bairro: Messejana, Fortaleza/CE, CEP: 60.864-190.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -61,11 +85,27 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 07 BA 05</p></td></tr><tr><td><p>II - denominação: Instituto de Olhos Freitas</p></td></tr><tr><td><p>III - CNPJ: 40.514.432/0001-35</p></td></tr><tr><td><p>IV - CNES: 3329844</p></td></tr><tr><td><p>V - endereço: Avenida Adhemar de Barros, nº 206, Bairro: Ondina, Salvador/BA, CEP: 41.170-110.</p></td></tr></table>
+I - Nº do SNT: 2 11 07 BA 05
+
+II - denominação: Instituto de Olhos Freitas
+
+III - CNPJ: 40.514.432/0001-35
+
+IV - CNES: 3329844
+
+V - endereço: Avenida Adhemar de Barros, nº 206, Bairro: Ondina, Salvador/BA, CEP: 41.170-110.
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 16 CE 01</p></td></tr><tr><td><p>II - denominação: Bioclínica J.W. Serviços Médicos S/S Ltda</p></td></tr><tr><td><p>III - CNPJ: 03.172.790//0001-80</p></td></tr><tr><td><p>IV - CNES: 3488578</p></td></tr><tr><td><p>V - endereço: Avenida João de Araújo Lima, nº 801, Bairro: José Walter, Fortaleza/CE, CEP: 60.750-130.</p></td></tr></table>
+I - Nº do SNT: 2 11 16 CE 01
+
+II - denominação: Bioclínica J.W. Serviços Médicos S/S Ltda
+
+III - CNPJ: 03.172.790//0001-80
+
+IV - CNES: 3488578
+
+V - endereço: Avenida João de Araújo Lima, nº 801, Bairro: José Walter, Fortaleza/CE, CEP: 60.750-130.
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -73,7 +113,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 18 RJ 04</p></td></tr><tr><td><p>II - responsável técnico: Pedro Túlio Monteiro de Castro e Abreu Rocha, nefrologista, CRM 52721646;</p><p>III - membro: Jadilson Paulo Oliveira Pereira Junior, nefrologista, CRM 52836419;</p></td></tr><tr><td><p>IV - membro: Romolo Guida Junior, urologista, CRM 52694126;</p><p>V - membro: Eduardo de Souza Martins Fernandes, cirurgião geral, CRM 52731242.</p></td></tr></table>
+I - Nº do SNT 1 01 18 RJ 04
+
+II - responsável técnico: Pedro Túlio Monteiro de Castro e Abreu Rocha, nefrologista, CRM 52721646;
+
+III - membro: Jadilson Paulo Oliveira Pereira Junior, nefrologista, CRM 52836419;
+
+IV - membro: Romolo Guida Junior, urologista, CRM 52694126;
+
+V - membro: Eduardo de Souza Martins Fernandes, cirurgião geral, CRM 52731242.
 
 **Art. 6°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -81,11 +129,17 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 18 PA 02</p></td></tr><tr><td><p>II - responsável técnico: Angela Maria de Queiroz Pereira, oftalmologista, CRM 4509.</p></td></tr></table>
+I - Nº do SNT 1 11 18 PA 02
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 18 PA 03</p></td></tr><tr><td><p>II - responsável técnico: Ana Cláudia Viana Wanzeler, oftalmologista, CRM 10595.</p></td></tr></table>
+II - responsável técnico: Angela Maria de Queiroz Pereira, oftalmologista, CRM 4509.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 18 PA 04</p></td></tr><tr><td><p>II - responsável técnico: Ana Cláudia Viana Wanzeler, oftalmologista, CRM 10595.</p></td></tr></table>
+I - Nº do SNT 1 11 18 PA 03
+
+II - responsável técnico: Ana Cláudia Viana Wanzeler, oftalmologista, CRM 10595.
+
+I - Nº do SNT 1 11 18 PA 04
+
+II - responsável técnico: Ana Cláudia Viana Wanzeler, oftalmologista, CRM 10595.
 
 **Art. 7°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -93,7 +147,17 @@ RIM: 24.08
 
 ACRE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 10 AC 01</p></td></tr><tr><td><p>II - responsável técnico: Jarinne Camilo Landim Nasserala, nefrologista, CRM 1212;</p><p>III - membro: Alessandro Corrêa Prudente, urologista, CRM 1648;</p><p>IV - membro: Thadeu Silva de Moura, cirurgião vascular, CRM 417;</p></td></tr><tr><td><p>V - membro: Gabriela dos Santos Lazzare, nefrologista, CRM 1862;</p><p>VI - membro: Yótaro Alberto Camargo Suzuki, cirurgião geral CRM 615.</p></td></tr></table>
+I - Nº do SNT 1 01 10 AC 01
+
+II - responsável técnico: Jarinne Camilo Landim Nasserala, nefrologista, CRM 1212;
+
+III - membro: Alessandro Corrêa Prudente, urologista, CRM 1648;
+
+IV - membro: Thadeu Silva de Moura, cirurgião vascular, CRM 417;
+
+V - membro: Gabriela dos Santos Lazzare, nefrologista, CRM 1862;
+
+VI - membro: Yótaro Alberto Camargo Suzuki, cirurgião geral CRM 615.
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada e transplante de pulmão à equipes de saúde a seguir identificada:
 
@@ -101,7 +165,37 @@ PULMÃO: 24.10
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT SP</p><p>II - responsável técnico: Antero Gomes Neto, cirurgião torácico , CRM 3674</p><p>III - membro: Israel Lopes de medeiros, cirurgião torácico, CRM 9079;</p></td></tr><tr><td><p>IV - membro: Newton de Albuquerque Alves, cirurgião torácico, CRM 5533;</p><p>V - membro: Alfredo Sávio Monteiro Nogueira, cirurgião torácico, CRM 6898;</p></td></tr><tr><td><p>VI - membro: Rafael Fernandes Viana de Araújo, cirurgião torácico, CRM 8986;</p><p>VII - membro: Juan Alberto Cosquillo Mejia, cirurgião cardiovascular, CRM 6547;</p></td></tr><tr><td><p>VIII - membro: Lucyara Gomes Catunda, pneumologista, CRM 7893;</p><p>IX - membro: Fernando Moreira Batista de Aguiar, pneumologista, CRM 11965;</p><p>X - membro: Alessandra Costa da Silva, anestesiologista, CRM 7204;</p></td></tr><tr><td><p>XI - membro: Ricardo Barreira Uchôa, anestesiologista, CRM 6309;</p><p>XII - membro: Waslen de Carvalho Rocha, intensivista, CRM 4185;</p><p>XIII - membro: Fernando Antonio de Mesquita, intensivista, CRM 2820;</p></td></tr><tr><td><p>XIV - membro: José Enéas Filgueira Neto, cirurgião cardiovascular, CRM 8751;</p><p>XV - membro: Hebert Félix Costa, cirurgião torácico, CRM 12588;</p><p>XVI - membro: Raul Fava Alencar, pneumologista, CRM 12665.</p></td></tr></table>
+I - Nº do SNT SP
+
+II - responsável técnico: Antero Gomes Neto, cirurgião torácico , CRM 3674
+
+III - membro: Israel Lopes de medeiros, cirurgião torácico, CRM 9079;
+
+IV - membro: Newton de Albuquerque Alves, cirurgião torácico, CRM 5533;
+
+V - membro: Alfredo Sávio Monteiro Nogueira, cirurgião torácico, CRM 6898;
+
+VI - membro: Rafael Fernandes Viana de Araújo, cirurgião torácico, CRM 8986;
+
+VII - membro: Juan Alberto Cosquillo Mejia, cirurgião cardiovascular, CRM 6547;
+
+VIII - membro: Lucyara Gomes Catunda, pneumologista, CRM 7893;
+
+IX - membro: Fernando Moreira Batista de Aguiar, pneumologista, CRM 11965;
+
+X - membro: Alessandra Costa da Silva, anestesiologista, CRM 7204;
+
+XI - membro: Ricardo Barreira Uchôa, anestesiologista, CRM 6309;
+
+XII - membro: Waslen de Carvalho Rocha, intensivista, CRM 4185;
+
+XIII - membro: Fernando Antonio de Mesquita, intensivista, CRM 2820;
+
+XIV - membro: José Enéas Filgueira Neto, cirurgião cardiovascular, CRM 8751;
+
+XV - membro: Hebert Félix Costa, cirurgião torácico, CRM 12588;
+
+XVI - membro: Raul Fava Alencar, pneumologista, CRM 12665.
 
 **Art. 9°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -109,11 +203,21 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 10 BA 01</p></td></tr><tr><td><p>II - responsável técnico: Tatiana Moura Bastos Prazeres, oftalmologista, CRM 17143.</p></td></tr></table>
+I - Nº do SNT 1 11 10 BA 01
+
+II - responsável técnico: Tatiana Moura Bastos Prazeres, oftalmologista, CRM 17143.
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 CE 01</p></td></tr><tr><td><p>II - responsável técnico: Régia Maria Gondim Ramos Sobral, oftalmologista, CRM 10303;</p><p>III - membro: Monike de Paula Gomes Vieira, oftalmologista, CRM 10192;</p></td></tr><tr><td><p>IV - membro: Juliana dos Santos Nunes Zarate, oftalmologista, CRM 16833;</p><p>V - membro: Marcídia Soares Peixoto, oftalmologista, CRM 11658.</p></td></tr></table>
+I - Nº do SNT 1 11 16 CE 01
+
+II - responsável técnico: Régia Maria Gondim Ramos Sobral, oftalmologista, CRM 10303;
+
+III - membro: Monike de Paula Gomes Vieira, oftalmologista, CRM 10192;
+
+IV - membro: Juliana dos Santos Nunes Zarate, oftalmologista, CRM 16833;
+
+V - membro: Marcídia Soares Peixoto, oftalmologista, CRM 11658.
 
 **Art. 10** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

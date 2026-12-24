@@ -39,4 +39,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Gestão</p></td><td rowspan="1" colspan="1"><p>Estabelecimento</p></td><td rowspan="1" colspan="1"><p>Nº da proposta SAIPS</p></td><td rowspan="1" colspan="1"><p>Valor (Parcela única)</p></td></tr><tr><td rowspan="1" colspan="1"><p>RO</p></td><td rowspan="1" colspan="1"><p>Ji-Paraná</p></td><td rowspan="1" colspan="1"><p>110012</p></td><td rowspan="1" colspan="1"><p>Municipal</p></td><td rowspan="1" colspan="1"><p>SRT I</p></td><td rowspan="1" colspan="1"><p>113279</p></td><td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>RJ</p></td><td rowspan="1" colspan="1"><p>Vassouras</p></td><td rowspan="1" colspan="1"><p>330620</p></td><td rowspan="1" colspan="1"><p>Municipal</p></td><td rowspan="1" colspan="1"><p>SRT II</p></td><td rowspan="1" colspan="1"><p>102984</p></td><td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>Ibiúna</p></td><td rowspan="1" colspan="1"><p>351970</p></td><td rowspan="1" colspan="1"><p>Municipal</p></td><td rowspan="1" colspan="1"><p>SRT II</p></td><td rowspan="1" colspan="1"><p>11841</p></td><td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| RO | Ji-Paraná | 110012 | Municipal | SRT I | 113279 | R$ 20.000,00 |
+| RJ | Vassouras | 330620 | Municipal | SRT II | 102984 | R$ 20.000,00 |
+| SP | Ibiúna | 351970 | Municipal | SRT II | 11841 | R$ 20.000,00 |

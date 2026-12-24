@@ -23,7 +23,11 @@ O Diretor do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atr
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do RIO GRANDE DO NORTE por meio de mensagem eletrônica do dia 10.06.2019, registrada no processo SEI nº 12004.100619/2019-81, fica alterado o Ato COTEPE/PMPF 13/19, de 7 de junho de 2019, na linha referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>RN</p></td><td><p>**4,6420</p></td><td><p>7,3900</p></td><td><p>**3,8550</p></td><td><p>**3,7260</p></td><td><p>*5,4190</p></td><td><p>*5,4190</p></td><td><p>-</p></td><td><p>**3,7320</p></td><td><p>**3,5660</p></td><td><p>-</p></td><td><p>1,6900</p></td><td><p>1,6900</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| RN | \*\*4,6420 | 7,3900 | \*\*3,8550 | \*\*3,7260 | \*5,4190 | \*5,4190 | - | \*\*3,7320 | \*\*3,5660 | - | 1,6900 | 1,6900 |
 
 Notas Explicativas:
 

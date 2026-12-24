@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE SUSPENSÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER RESTABELECIDO</p><p>(ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291490</p></td>      <td rowspan="1" colspan="1"><p>ITACARÉ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>7389353</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS Nº 2.922, DE 22 DE OUTUBRO DE 2020</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | DESCRIÇÃO | AMAZÔNIA LEGAL | PORTARIA DE SUSPENSÃO | VALOR A SER RESTABELECIDO<br>(ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 291490 | ITACARÉ | MUNICIPAL | 7389353 | USB | NÃO | PORTARIA GM/MS Nº 2.922, DE 22 DE OUTUBRO DE 2020 | 157.500,00 |

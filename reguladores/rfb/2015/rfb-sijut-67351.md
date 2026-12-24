@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67351/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67351/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67351"
-sha256_texto: "47dc2a4addd09ab6cd32ed5e80be14e6747c11d68cd909899edd4eb35eecd275"
+sha256_texto: "8866be3ff5ce05bec54af3fa447f69c6fda0666c5de46cf45d26a8c572d69f7f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 33, de 26 de agosto de 2015
@@ -37,4 +37,20 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.246.312/0001-78</p>  		</td>  		<td>  			<p>SANTO  			GRAU CORONEL XAVIER CHAVES</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.246.312/0001-78</p>  		</td>  		<td>  			<p>SANTO  			GRAU ITIRAPUÃ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.246.312/0001-78</p>  		</td>  		<td>  			<p>SANTO  			GRAU PARATY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.478.358/0001-88</p>  		</td>  		<td>  			<p>SOMBRA  			DO IPÊ</p>  		</td>  		<td>  			<p>Até  			180ml (160 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.566.924/0001-90</p>  		</td>  		<td>  			<p>CACHAÇA  			TIÊ</p>  		</td>  		<td>  			<p>De  			376ml até 670ml (670 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.193.525/0002-74</p>  		</td>  		<td>  			<p>TRES  			JOTAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (970 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.193.525/0002-74</p>  		</td>  		<td>  			<p>AMELIA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml (600 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.193.525/0002-74</p>  		</td>  		<td>  			<p>AMELIA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (870 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.193.525/0002-74</p>  		</td>  		<td>  			<p>AMELIA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml (500 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.566.399/0001-96</p>  		</td>  		<td>  			<p>ALPHA  			AMBURANA REAL</p>  		</td>  		<td>  			<p>De  			376ml até 670ml (600 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.566.399/0001-96</p>  		</td>  		<td>  			<p>ALPHA  			AMBURANA REAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (700 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.566.399/0001-96</p>  		</td>  		<td>  			<p>ALPHA  			CACHAÇA REAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (700 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.566.399/0001-96</p>  		</td>  		<td>  			<p>ALPHA  			CACHAÇA REAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750 ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.566.399/0001-96</p>  		</td>  		<td>  			<p>ALPHA  			MEL E LIMÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (700 ml)</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.566.399/0001-96</p>  		</td>  		<td>  			<p>ALPHA  			MEL E LIMÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750 ml)</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.246.312/0001-78 | SANTO GRAU CORONEL XAVIER CHAVES | De 671ml até 1000ml (750 ml) | 2208.40.00 | Q |
+| 03.246.312/0001-78 | SANTO GRAU ITIRAPUÃ | De 671ml até 1000ml (750 ml) | 2208.40.00 | Q |
+| 03.246.312/0001-78 | SANTO GRAU PARATY | De 671ml até 1000ml (750 ml) | 2208.40.00 | Q |
+| 10.478.358/0001-88 | SOMBRA DO IPÊ | Até 180ml (160 ml) | 2208.40.00 | F |
+| 16.566.924/0001-90 | CACHAÇA TIÊ | De 376ml até 670ml (670 ml) | 2208.40.00 | M |
+| 17.193.525/0002-74 | TRES JOTAS | De 671ml até 1000ml (970 ml) | 2208.40.00 | L |
+| 17.193.525/0002-74 | AMELIA | De 376ml até 670ml (600 ml) | 2208.40.00 | H |
+| 17.193.525/0002-74 | AMELIA | De 671ml até 1000ml (870 ml) | 2208.40.00 | J |
+| 17.193.525/0002-74 | AMELIA | De 376ml até 670ml (500 ml) | 2208.40.00 | G |
+| 05.566.399/0001-96 | ALPHA AMBURANA REAL | De 376ml até 670ml (600 ml) | 2208.40.00 | O |
+| 05.566.399/0001-96 | ALPHA AMBURANA REAL | De 671ml até 1000ml (700 ml) | 2208.40.00 | P |
+| 05.566.399/0001-96 | ALPHA CACHAÇA REAL | De 671ml até 1000ml (700 ml) | 2208.40.00 | P |
+| 05.566.399/0001-96 | ALPHA CACHAÇA REAL | De 671ml até 1000ml (750 ml) | 2208.40.00 | Q |
+| 05.566.399/0001-96 | ALPHA MEL E LIMÃO | De 671ml até 1000ml (700 ml) | 2208.90.00 | Q |
+| 05.566.399/0001-96 | ALPHA MEL E LIMÃO | De 671ml até 1000ml (750 ml) | 2208.90.00 | Q |

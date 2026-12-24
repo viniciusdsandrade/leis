@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme declaração de Autodefinição que instrui o processo administrativo 01420.008393/2014-25:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>SÃO JOÃO II - MARENGO</p></td><td><p>SANTA RITA</p></td><td><p>MA</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| SÃO JOÃO II - MARENGO | SANTA RITA | MA |
 
 **Art. 2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.741 às fls. 163.
 

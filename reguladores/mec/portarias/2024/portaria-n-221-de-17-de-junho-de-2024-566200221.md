@@ -23,6 +23,9 @@ Homologar e torna público o Resultado Final do Processo Seletivo Simplificado c
 
 Área de Estudo: Licenciatura Plena em Letras com habilitação em Português-Inglês ou Português-Português
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Alfredo Evangelista dos Santos Neto</p></td>      <td rowspan="1" colspan="1"><p>57,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Davi Costa da Silva</p></td>      <td rowspan="1" colspan="1"><p>40,72</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nº de Inscrição | Candidato | Pontuação Final |
+| --- | --- | --- | --- |
+| 1º | 3 | Alfredo Evangelista dos Santos Neto | 57,70 |
+| 2º | 5 | Davi Costa da Silva | 40,72 |
 
 ROBSON CELESTINO MEIRELES

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47902"
-sha256_texto: "cc7f0b761776431d27481747ec04c87c2b9b2d4c5f43f9b0132fcc7cac5bd749"
+sha256_texto: "6ad2ee2da84ed329488071ff1094bf16ad0c8b3f80a45a83ae75203c2c2f749a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 389, de 13 de novembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluído como Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>REGINA GUIMARAES SCIMMI DA    ROCHA </p>    </td>    <td>    <p>839.066.496-87 </p>    </td>    <td>    <p>10074.723.077/2013-74 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| REGINA GUIMARAES SCIMMI DA ROCHA | 839.066.496-87 | 10074.723.077/2013-74 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

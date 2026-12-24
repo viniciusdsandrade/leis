@@ -27,7 +27,21 @@ CONSIDERANDO os termos do artigo 6º, § 1º, da Lei Federal nº 12.514, de 28 d
 
 **Art. 1º** - Divulgar os valores de suas anuidades conforme a tabela abaixo, para aplicabilidade e cobrança das pessoas físicas e jurídicas consoante ao disposto no artigo 22 da Lei Federal nº 3.820/60:
 
-<table><tr></tr><tr><td><p>PESSOA</p></td><td><p>CAPITAL SOCIAL (R$)</p></td><td><p>VALOR DA ANUIDADE (R$)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>FÍSICA</p></td><td><p>-</p></td><td><p>543,08</p></td></tr><tr><td><p>NÍVEL SUPERIOR</p></td><td></td><td></td></tr><tr><td><p>FÍSICA</p></td><td><p>-</p></td><td><p>271,53</p></td></tr><tr><td><p>NÍVEL MÉDIO</p></td><td></td><td></td></tr><tr><td><p>RECÉM INSCRITO</p></td><td><p>-</p></td><td><p>50% dos respectivos valores para nível superior e para nível médio</p></td></tr><tr><td><p>(1ª INSCRIÇÃO)</p></td><td></td><td></td></tr><tr><td><p>JURÍDICA</p></td><td><p>Até 50.000,00</p></td><td><p>754,29</p></td></tr><tr><td></td><td><p>Acima de 50.000,00 até 200.000,00</p></td><td><p>1.508,61</p></td></tr><tr><td></td><td><p>Acima de 200.000,00 até 500.000,00</p></td><td><p>2.262,90</p></td></tr><tr><td></td><td><p>Acima de 500.000,00 até 1.000.000,00</p></td><td><p>3.017,20</p></td></tr><tr><td></td><td><p>Acima de 1.000.000,00 até 2.000.000,00</p></td><td><p>3.771,53</p></td></tr><tr><td></td><td><p>Acima de 2.000.000,00 até 10.000.000,00</p></td><td><p>4.525,82</p></td></tr><tr><td></td><td><p>Acima de 10.000.000,00</p></td><td><p>6.034,41</p></td></tr></table>
+| PESSOA | CAPITAL SOCIAL (R$) | VALOR DA ANUIDADE (R$) |
+| --- | --- | --- |
+| FÍSICA | - | 543,08 |
+| NÍVEL SUPERIOR |  |  |
+| FÍSICA | - | 271,53 |
+| NÍVEL MÉDIO |  |  |
+| RECÉM INSCRITO | - | 50% dos respectivos valores para nível superior e para nível médio |
+| (1ª INSCRIÇÃO) |  |  |
+| JURÍDICA | Até 50.000,00 | 754,29 |
+|  | Acima de 50.000,00 até 200.000,00 | 1.508,61 |
+|  | Acima de 200.000,00 até 500.000,00 | 2.262,90 |
+|  | Acima de 500.000,00 até 1.000.000,00 | 3.017,20 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | 3.771,53 |
+|  | Acima de 2.000.000,00 até 10.000.000,00 | 4.525,82 |
+|  | Acima de 10.000.000,00 | 6.034,41 |
 
 **Art. 2º** - O pagamento da anuidade será efetuado ao Conselho Regional de Farmácia da respectiva jurisdição, até o dia 31 de março de cada exercício, com desconto de 15% (quinze por cento) se efetivado até 31 de janeiro, de 10% (dez por cento) se efetivado até 28 de fevereiro, ressalvado o ano bissexto (29 de fevereiro), ou em 6 (seis) parcelas sem desconto, vencendo-se a primeira em 31 de janeiro.
 

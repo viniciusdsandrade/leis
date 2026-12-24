@@ -33,4 +33,8 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Código do curso</p></td>      <td rowspan="1" colspan="1"><p>Ato Autorizativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>50725</p><p>50726</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 2896, de 14/12/2001, DOU 18/12/2001.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Letras, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>22032</p><p>25605</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 917, de 29/6/2000, DOU 3/7/2000.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>97203</p></td>      <td rowspan="1" colspan="1"><p>Portaria SESU/MEC nº 506, de 17/8/2006, DOU 18/8/2006.</p></td>     </tr>    </tbody>   </table>
+| Curso | Código do curso | Ato Autorizativo |
+| --- | --- | --- |
+| Administração, bacharelado | 50725<br>50726 | Portaria MEC nº 2896, de 14/12/2001, DOU 18/12/2001. |
+| Letras, licenciatura | 22032<br>25605 | Portaria MEC nº 917, de 29/6/2000, DOU 3/7/2000. |
+| Pedagogia, licenciatura | 97203 | Portaria SESU/MEC nº 506, de 17/8/2006, DOU 18/8/2006. |

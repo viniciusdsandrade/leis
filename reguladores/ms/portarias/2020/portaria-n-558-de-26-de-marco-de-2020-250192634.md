@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>GO</p></td><td><p>520450</p></td><td><p>CALDAS NOVAS</p></td><td><p>HOSPITAL E MATERNIDADE NOSSA SENHORA APARECIDA LTDA</p></td><td><p>2570823</p></td><td><p>MUNICIPAL</p></td><td><p>117543</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>5</p></td><td><p>5</p></td><td><p>R$ 698.931,20</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520450 | CALDAS NOVAS | HOSPITAL E MATERNIDADE NOSSA SENHORA APARECIDA LTDA | 2570823 | MUNICIPAL | 117543 | TIPO II | 26.01 - UTI II ADULTO | 5 | 5 | R$ 698.931,20 |

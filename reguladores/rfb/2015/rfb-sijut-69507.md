@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69507/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69507/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69507"
-sha256_texto: "f441035337e76ff21ce394f38a11d876148164c0eff586ec258f0f110249e710"
+sha256_texto: "ea7c1b2a464fcd4211e93ae0e55b22b2474f9fa36ec2718059c3d60eff4220d0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 114, de 13 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto Novas Fronteiras - Macaé e Rio das  								Ostras</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nº  								da Portaria de Autorização do Projeto: Portaria  								nº 2.408, de 3 de junho de 2015, do Departamento de  								Indústria, Ciência e Tecnologia do Ministério  								das Comunicações, publicada no DOU de 11 de  								junho de 2015, seção 1, pág. 35.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - Macaé e Rio das Ostras
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 2.408, de 3 de junho de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 11 de junho de 2015, seção 1, pág. 35.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

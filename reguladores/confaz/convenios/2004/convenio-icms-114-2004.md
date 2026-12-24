@@ -31,7 +31,15 @@ I - o subitem 13.1.8:
 
 “13.1.8 - CAMPO 15 - Preencher o campo de acordo com a tabela abaixo:
 
-<table><tr><td>     <p>             Situação       </p><p></p>               </td>    <td>     <p>             Conteúdo do Campo       </p><p></p>               </td>   </tr><tr><td>     <p>             Pagamento de substituição efetuada    pelo destinatário, quando não efetuada ou efetuada a menor pelo substituto       </p><p></p>               </td>    <td>     <p>             1       </p><p></p>               </td>   </tr><tr><td>     <p>             Antecipação tributária efetuada pelo    destinatário apenas com complementação do diferencial de aliquota       </p><p></p>               </td>    <td>     <p>             2       </p><p></p>               </td>   </tr><tr><td>     <p>             Antecipação tributária com MVA    (Margem de Valor Agregado), efetuada pelo destinatário sem encerrar a fase de    tributação       </p><p></p>               </td>    <td>     <p>             3       </p><p></p>               </td>   </tr><tr><td>     <p>             Antecipação tributária com MVA    (Margem de Valor Agregado), efetuada pelo destinatário encerrando a fase de    tributação       </p><p></p>               </td>    <td>     <p>             4       </p><p></p>               </td>   </tr><tr><td>     <p>             Substituição tributária interna    motivada por regime especial de tributação       </p><p></p>               </td>    <td>     <p>             5       </p><p></p>               </td>   </tr><tr><td>     <p>             ICMS pago na importação       </p><p></p>               </td>    <td>     <p>             6       </p><p></p>               </td>   </tr><tr><td>     <p>             Substituição Tributária informada    pelo substituto ou pelo substituído que não incorra em nenhuma das situações    anteriores       </p><p></p>               </td>    <td>     <p>             Branco       </p><p></p>               </td>   </tr></table>
+| Situação | Conteúdo do Campo |
+| --- | --- |
+| Pagamento de substituição efetuada pelo destinatário, quando não efetuada ou efetuada a menor pelo substituto | 1 |
+| Antecipação tributária efetuada pelo destinatário apenas com complementação do diferencial de aliquota | 2 |
+| Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário sem encerrar a fase de tributação | 3 |
+| Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário encerrando a fase de tributação | 4 |
+| Substituição tributária interna motivada por regime especial de tributação | 5 |
+| ICMS pago na importação | 6 |
+| Substituição Tributária informada pelo substituto ou pelo substituído que não incorra em nenhuma das situações anteriores | Branco |
 
 ”;
 

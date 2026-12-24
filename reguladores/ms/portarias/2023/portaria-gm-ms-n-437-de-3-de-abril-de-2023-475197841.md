@@ -33,4 +33,6 @@ NÍSIA TRINDADE LIMA
 
 MUNICÍPIO EXCLUÍDO DO ANEXO VIII DA PORTARIA GM/MS Nº 966, DE 27 DE ABRIL DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Proposta</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Tipo de eAPP</p></td>      <td rowspan="1" colspan="1"><p>nº de eAPP descredenciada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>412550</p></td>      <td rowspan="1" colspan="1"><p>SAO JOSE DE PIRANHAS</p></td>      <td rowspan="1" colspan="1"><p>144451</p></td>      <td rowspan="1" colspan="1"><p>5017467</p></td>      <td rowspan="1" colspan="1"><p>EABP1SM</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Proposta | CNES | Tipo de eAPP | nº de eAPP descredenciada |
+| --- | --- | --- | --- | --- | --- | --- |
+| PB | 412550 | SAO JOSE DE PIRANHAS | 144451 | 5017467 | EABP1SM | 1 |

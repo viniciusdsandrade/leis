@@ -93,16 +93,40 @@ LEANDRO DE OLIVEIRA ALBUQUERQUE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.005066/2024-47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Infinity Comercializadora de Energia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>24.479.976/0001-57.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.005066/2024-47</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Infinity Comercializadora de Energia Ltda.</td><td>24.479.976/0001-57.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.003393/2024-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrix Comercializadora de Energia Elétrica S.A.</p></td>      <td rowspan="1" colspan="1"><p>17.858.631/0001-49.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.003393/2024-64</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Matrix Comercializadora de Energia Elétrica S.A.</td><td>17.858.631/0001-49.</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002621/2024-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitol Power Brasil Ltda.</p></td>      <td rowspan="1" colspan="1"><p>43.308.969/0001-37.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002621/2024-89</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Vitol Power Brasil Ltda.</td><td>43.308.969/0001-37.</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PROCESSO nº 48340.002558/2024-81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PESSOA JURÍDICA AUTORIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engelhart CTP (Brasil) S.A.</p></td>      <td rowspan="1" colspan="1"><p>14.796.754/0001-04.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROCESSO nº 48340.002558/2024-81</td></tr>
+<tr><td colspan="2">PESSOA JURÍDICA AUTORIZADA</td></tr>
+<tr><td>Nome Empresarial</td><td>CNPJ</td></tr>
+<tr><td>Engelhart CTP (Brasil) S.A.</td><td>14.796.754/0001-04.</td></tr>
+</table>

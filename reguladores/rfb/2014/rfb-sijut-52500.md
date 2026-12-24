@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52500/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52500/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52500"
-sha256_texto: "326a8638d64b14707c4939e72466573e7d7a807bc2ea121eda48cbfe67a6ce86"
+sha256_texto: "3c2bb27729203268af894badab3fab6f6821fec458f6f65ac60cfe2d50a9cdf5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 6, de 14 de maio de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluído no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachantes Aduaneiros:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>LUCIANA MENDES PERES</p>    </td>    <td>    <p>967.623.650-00</p>    </td>    <td>    <p>10909.002062/2009-22</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LUCIANA MENDES PERES | 967.623.650-00 | 10909.002062/2009-22 |
 
 **Art. 2º** O Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD - ADUANA, para fins da sua efetivação no Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE - COANA n° 16, de 08/06/2012, publicado no DOU de 11/06/2012.
 

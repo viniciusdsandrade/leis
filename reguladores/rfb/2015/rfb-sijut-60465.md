@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60465/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60465/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60465"
-sha256_texto: "4481e4c55354902a18664ab1cbacf7fdafd4414ce1ca4f7c7a66e24fe1d7b920"
+sha256_texto: "91a92c49b11173a501cb3786c8a15f8e06392ff31019821b86cd74f1eaef9427"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 10, de 22 de janeiro de 2015
@@ -37,4 +37,13 @@ ARI SILVIO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>MARACUJA  			64</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>06499922748098</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>MARACUJA  			64</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  		<td>  			<p>06500016748099</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>JURUPIRA  			BOMPANI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>06500110748100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>DREMY  			MEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  		<td>  			<p>06500228748101</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>DREMY  			GENGIBRE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  		<td>  			<p>06500335748102</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>DREMY  			GENGIBRE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>06500442748103</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>DREMY  			MEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>06500550748104</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>08.175.533/0001-16</td><td>MARACUJA 64</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>06499922748098</td></tr>
+<tr><td>08.175.533/0001-16</td><td>MARACUJA 64</td><td>De 671ml até 1000ml</td><td>2206.00.90 Ex 01</td><td>H</td><td>06500016748099</td></tr>
+<tr><td>08.175.533/0001-16</td><td>JURUPIRA BOMPANI</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>06500110748100</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DREMY MEL</td><td>De 671ml até 1000ml</td><td>2206.00.90 Ex 01</td><td>H</td><td>06500228748101</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DREMY GENGIBRE</td><td>De 671ml até 1000ml</td><td>2206.00.90 Ex 01</td><td>H</td><td>06500335748102</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DREMY GENGIBRE</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>06500442748103</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DREMY MEL</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>06500550748104</td></tr>
+</table>

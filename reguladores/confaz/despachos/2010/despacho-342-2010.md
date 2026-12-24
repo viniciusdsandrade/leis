@@ -27,18 +27,27 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Celina Maria Soares M. de Barros - ME    </p>   </td>   <td>    <p>     02.762.719/0001-95    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  POL3412010, nome: Siaac, versão: 3.01/r, código MD-5:  0D6B35C3DD4A14A0A030E5A2D2D31D07 *CAIXAECF    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Celina Maria Soares M. de Barros - ME | 02.762.719/0001-95 | Laudo de Análise Funcional de PAF-ECF número POL3412010, nome: Siaac, versão: 3.01/r, código MD-5: 0D6B35C3DD4A14A0A030E5A2D2D31D07 \*CAIXAECF |
 
 2\. Universidade Veiga de Almeida - UVA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     HRT SERVIÇOS DE INFORMATICA LTDA    </p>   </td>   <td>    <p>     40.307.399/0001-72    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  UVA0332010, nome: SolutionPDV, versão: 1.0.0, código MD-5: eeef40019300e1f5e28de99aee22311b    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HRT SERVIÇOS DE INFORMATICA LTDA | 40.307.399/0001-72 | Laudo de Análise Funcional de PAF-ECF número UVA0332010, nome: SolutionPDV, versão: 1.0.0, código MD-5: eeef40019300e1f5e28de99aee22311b |
 
 3\. FaculdadesIntegradas Espírito-Santenses - FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     EXPERT INFORMÁTICA LTDA ME    </p>   </td>   <td>    <p>     05.077.720/0001-79    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FAE0162009, nome: SIGE PDV, versão: 8.0.0.61, código MD-5:  125c0414d21c6833ba2f32f6ca0d41a2    </p>   </td>  </tr><tr><td>    <p>     A.L.Z. BOSSOIS ME    </p>   </td>   <td>    <p>     05.424.229/0001-77    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FAE0122010, nome: Visual SIG, versão: 2.01, código MD-5:  30372D484008785507F5A071706DD11F    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EXPERT INFORMÁTICA LTDA ME | 05.077.720/0001-79 | Laudo de Análise Funcional de PAF-ECF número FAE0162009, nome: SIGE PDV, versão: 8.0.0.61, código MD-5: 125c0414d21c6833ba2f32f6ca0d41a2 |
+| A.L.Z. BOSSOIS ME | 05.424.229/0001-77 | Laudo de Análise Funcional de PAF-ECF número FAE0122010, nome: Visual SIG, versão: 2.01, código MD-5: 30372D484008785507F5A071706DD11F |
 
 4\. FUNDAÇÃO VISCONDE DE CAIRU - FVC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     CPR INFORMATICA LTDA    </p>   </td>   <td>    <p>     05.289.548/00001-17    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FVC0102010, nome: CPR FRENTE DE CAIXA, versão: 1.5, código MD-5:  ab48910ca9734258ecd377d3e8c2d006    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CPR INFORMATICA LTDA | 05.289.548/00001-17 | Laudo de Análise Funcional de PAF-ECF número FVC0102010, nome: CPR FRENTE DE CAIXA, versão: 1.5, código MD-5: ab48910ca9734258ecd377d3e8c2d006 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

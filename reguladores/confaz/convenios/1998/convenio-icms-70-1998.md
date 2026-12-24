@@ -33,7 +33,9 @@ CONVÊNIO
 
 Fica acrescentado o item a seguir indicado no Anexo I do Convênio ICM 04/89 , de 21 de fevereiro de 1989:
 
-<table><tr><td>               <p>      SEQ.     </p>    </td>    <td>               <p>      ENTIDADE     </p>    </td>    <td>               <p>      NATUREZA     </p>    </td>    <td>               <p>      SEDE     </p>    </td>   </tr><tr><td>               <p>      102     </p>    </td>    <td>               <p>      CTBC CELULAR S.A.     </p>    </td>    <td>               <p>      4     </p>    </td>    <td>               <p>      Uberlândia - MG     </p>    </td>   </tr></table>
+| SEQ. | ENTIDADE | NATUREZA | SEDE |
+| --- | --- | --- | --- |
+| 102 | CTBC CELULAR S.A. | 4 | Uberlândia - MG |
 
 Cláusula segunda
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72358/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72358/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72358"
-sha256_texto: "5be78d2b12bad8374f7593458000280c854339e010393bf2a913096cd598099c"
+sha256_texto: "cc6019741560d188c8a4bb846c810a8089130c28355d4bf314edc2d6abd116a2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 8, de 17 de março de 2016
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Fica excluída de ofício do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), nos termos do artigo 29, inciso I, da Lei complementar nº 123/2006, a pessoa jurídica a seguir identificada, por não ter comunicado à Secretaria da Receita Federal do Brasil, como determina o inciso III, alínea “a”, do parágrafo 1º, do artigo 30 da LC 123/2006, a sua exclusão obrigatória do regime simplificado de tributação, até o último dia do mês subsequente em que excedeu em mais de 20% (vinte por cento) o limite de receita bruta previsto no inciso II do artigo 3º da citada Lei Complementar.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>EMPORIO  			JANGADA EIRELI - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>13.164.356/0001-02</p>  		</td>  	</tr>  </table>
+| MOME EMPRESARIAL | EMPORIO JANGADA EIRELI - ME |
+| --- | --- |
+| CNPJ | 13.164.356/0001-02 |
 
 **Art. 2º** - Os efeitos da exclusão dar-se-ão a partir de dia 01/12/2015, uma vez que o excesso de receita bruta em mais de vinte por cento ocorreu no mês de novembro de 2015.
 

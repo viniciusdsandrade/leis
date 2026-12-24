@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73804/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73804/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73804"
-sha256_texto: "88156a073293391d80d7456bdfee674d15db767eb7cb42e16d457b1ebe6edcaf"
+sha256_texto: "fd4232666d2357a028017212bdd89963cdc1f5098a988a6512ee61374065bc40"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 21, de 11 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Inapta a inscrição no Cadastro Nacional da Pessoa Jurídica a s
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>M.  			M. PASCHOAL PESCADOS - ME</p>  		</td>  		<td>  			<p>15.195.052/0001-38</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| M. M. PASCHOAL PESCADOS - ME | 15.195.052/0001-38 |
 
 Art. 2~~º~~ - São considerados inidôneos, não produzindo efeitos tributários em favor de terceiros, os documentos emitidos pela pessoa jurídica mencionada no artigo 1~~º~~ a partir da data da publicação deste Ato declaratório.
 

@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Opção</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>CE</p></td><td><p>Fortaleza</p></td><td><p>230440</p></td><td><p>7006810</p></td><td><p>50733</p></td><td><p>V</p></td><td><p>82.02</p></td><td><p>25000.218033/2012-87</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Estadual</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Opção | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Fortaleza | 230440 | 7006810 | 50733 | V | 82.02 | 25000.218033/2012-87 | R$ 1.500.000,00 | Estadual |

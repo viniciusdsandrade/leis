@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72814/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72814/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72814"
-sha256_texto: "92193cd5423e2a53c22dfba5f56c2b687d7730079d06736b852c34c14a47b606"
+sha256_texto: "975d96cd7b5370d7bd71c6e91c19dee36f5a0a660c7e0e8f338b48938eda1e16"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CGD nº 2, de 1º de abril de 2016
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPINA GRANDE-PB no uso de suas atri
 
 Art. 1~~º~~ Ficam enquadradas na situação Cadastral Inapta no Cadastro Nacional de Pessoas Jurídicas (CNPJ), de acordo com o disposto nos arts. 37~~º~~ a 39~~º~~ da Instrução Normativa n~~º~~ 1.470, de 30 de maio de 2014, as pessoas jurídicas abaixo relacionadas, tendo em vista a não confirmação do recebimento de 2 (duas) correspondências enviadas pela Receita Federal do Brasil, comprovado pela devolução do Aviso de Recebimento (AR) dos Correios.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10142.722060/2015-19</p>  		</td>  		<td>  			<p>FERREIRA  			E ROMEIRO COMERCIO VAREJISTA LTDA</p>  		</td>  		<td>  			<p>21.870.125/0001-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10142.722062/2015-08</p>  		</td>  		<td>  			<p>FRANCISCO  			JOSIANO NUNES DA COSTA – ME</p>  		</td>  		<td>  			<p>21.163.461/0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10142.722121/2015-30</p>  		</td>  		<td>  			<p>COMÉRCIO  			ATACADISTA E VAREJISTA SÃO BENTO LTDA - ME</p>  		</td>  		<td>  			<p>21.642.564/0001-06</p>  		</td>  	</tr>  </table>
+| PROCESSO | NOME EMPRESARIAL | CNPJ |
+| --- | --- | --- |
+| 10142.722060/2015-19 | FERREIRA E ROMEIRO COMERCIO VAREJISTA LTDA | 21.870.125/0001-42 |
+| 10142.722062/2015-08 | FRANCISCO JOSIANO NUNES DA COSTA – ME | 21.163.461/0001-55 |
+| 10142.722121/2015-30 | COMÉRCIO ATACADISTA E VAREJISTA SÃO BENTO LTDA - ME | 21.642.564/0001-06 |
 
 Art. 2~~º~~ Este ADE entra em vigor na data de sua publicação.
 

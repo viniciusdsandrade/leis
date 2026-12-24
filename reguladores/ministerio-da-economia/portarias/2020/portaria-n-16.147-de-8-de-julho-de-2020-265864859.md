@@ -25,11 +25,15 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Alterar, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, a especificação do seguinte código de natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.9.2.2.06.1.0</p></td><td><p>Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Primárias</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.2.2.06.1.0 | Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Primárias |
 
 **Art. 2º** Incluir, no Anexo da Portaria SOF nº 45, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.9.2.2.06.2.0</p></td><td><p>Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Financeiras</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.2.2.06.2.0 | Restituição de Despesas de Exercícios Anteriores Financiadas por Fontes Financeiras |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

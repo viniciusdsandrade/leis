@@ -31,7 +31,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>GD - ARMAZÉNS GERAIS E COMÉRCIO S/A</p></td>      <td rowspan="1" colspan="1"><p>04.420.601/0001-04</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 31 | GD - ARMAZÉNS GERAIS E COMÉRCIO S/A | 04.420.601/0001-04 |
 
 ".
 

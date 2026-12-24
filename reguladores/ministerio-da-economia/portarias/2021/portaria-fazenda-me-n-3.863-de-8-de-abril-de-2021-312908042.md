@@ -33,4 +33,9 @@ AMPLIAÇÃO DOS VALORES AUTORIZADOS PARA MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades</p></td>      <td rowspan="1" colspan="1"><p>Valor da Ampliação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>32.858.015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000</p></td>      <td rowspan="1" colspan="1"><p>Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>47.625.000</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Órgãos/Unidades</td><td>Valor da Ampliação</td></tr>
+<tr><td>25000</td><td>Ministério da Economia</td><td>32.858.015</td></tr>
+<tr><td>35000</td><td>Ministério das Relações Exteriores</td><td>47.625.000</td></tr>
+</table>

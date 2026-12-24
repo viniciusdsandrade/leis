@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>Nº EMAD II</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAD II</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>N SAIPS EMAD</p></td><td><p>N SAIPS EMAP</p></td></tr><tr><td><p>MT</p></td><td><p>Barra do Garças</p></td><td><p>510180</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td><td><p>13217</p></td><td><p>17236</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | Nº EMAD II | Nº EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAD II | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | N SAIPS EMAD | N SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | Barra do Garças | 510180 | Municipal | 1 | 0 | 1 | R$ 600.000,00 | R$ 0,00 | R$ 72.000,00 | R$ 672.000,00 | 13217 | 17236 |

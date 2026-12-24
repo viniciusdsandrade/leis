@@ -163,7 +163,11 @@ Em 31 de julho de 2017, a Associação Brasileira do Drywall e a Trevo Industria
 
 A investigação foi iniciada em 17 de outubro de 2017, por meio da publicação no D.O.U da Circular SECEX nº 53, de 13 de outubro de 2017. No caso em questão, houve aplicação de medida antidumping provisória nos montantes especificados abaixo, conforme a Resolução Camex nº 19/2018, publicada no Diário Oficial da União - DOU de 28 de março de 2018:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Medida antidumping provisória específico (US$/t)</p></td><td><p>Preço das importações da origem investigada em P5 (US$/t)</p></td><td><p>Equivalente Ad Valorem</p></td></tr><tr><td><p>México</p></td><td><p>Panel Rey S.A.</p></td><td><p>29,45</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td></td><td><p>USG México S.A. de C.V.</p></td><td><p>105,68</p></td><td></td><td><p>[CONF]</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>105,68</p></td><td></td><td><p>[CONF]</p></td></tr></table>
+| País | Produtor/Exportador | Medida antidumping provisória específico (US$/t) | Preço das importações da origem investigada em P5 (US$/t) | Equivalente Ad Valorem |
+| --- | --- | --- | --- | --- |
+| México | Panel Rey S.A. | 29,45 | [CONF] | [CONF] |
+|  | USG México S.A. de C.V. | 105,68 |  | [CONF] |
+|  | Demais | 105,68 |  | [CONF] |
 
 Para fins deste documento, como referência da investigação de dumping, os períodos utilizados para análise foram os seguintes:
 
@@ -179,7 +183,11 @@ P5 - abril de 2016 a março de 2017.
 
 Ao fim da investigação, a medida antidumping definitiva recomendada no parecer final do Decom foi aplicada, por meio da Resolução Camex nº 69, de 25 de setembro de 2018, conforme os valores apresentados a seguir.
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/t)</p></td><td><p>Preço das importações da origem investigada em P5 (US$/t)</p></td><td><p>Equivalente Ad valorem</p></td></tr><tr><td><p>México</p></td><td><p>Panel Rey S.A.</p></td><td><p>57,32</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td></td><td><p>USG México S.A. de C.V.</p></td><td><p>117,42</p></td><td></td><td><p>[CONF]</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>117,42</p></td><td></td><td><p>[CONF]</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/t) | Preço das importações da origem investigada em P5 (US$/t) | Equivalente Ad valorem |
+| --- | --- | --- | --- | --- |
+| México | Panel Rey S.A. | 57,32 | [CONF] | [CONF] |
+|  | USG México S.A. de C.V. | 117,42 |  | [CONF] |
+|  | Demais | 117,42 |  | [CONF] |
 
 2\. DO PRODUTO OBJETO DO PLEITO DE INTERESSE PÚBLICO E DOS SEUS POSSÍVEIS IMPACTOS NA CADEIA PRODUTIVA
 
@@ -187,7 +195,12 @@ Ao fim da investigação, a medida antidumping definitiva recomendada no parecer
 
 Conforme descrito pelo anexo da Resolução Camex nº 69/2018, o produto objeto são as chapas, placas ou painéis de gesso ou de composições à base de gesso revestidas e/ou reforçadas exclusivamente com papel ou cartão, doravante denominadas chapas de gesso. As chapas de gesso são constituídas de um núcleo de gesso e aditivos, revestidas com duas lâminas de cartão com características especiais. O produto é apresentado na forma de chapas com diferentes tipos e dimensões, podendo, ainda, apresentar diferentes cores de acordo com o tipo e aplicação. Na parte dianteira as cores normalmente são verde, rosa e marfim, enquanto na parte traseira a cor é âmbar. O quadro abaixo apresenta os tipos de chapa comumente comercializados:
 
-<table><tr></tr><tr><td><p>Tipo de chapa</p></td><td><p>Descrição</p></td><td><p>Espessura aproximada (mm)</p></td><td><p>Largura aproximada (mm)</p></td><td><p>Comprimento aproximado (mm)</p></td></tr><tr><td><p>Chapa Standard - ST</p></td><td><p>Aplicação em áreas secas.</p></td><td><p>de 6 a 25</p></td><td><p>600 a 1.250</p></td><td><p>600 a 3.700</p></td></tr><tr><td><p>Chapa Resistente à Umidade - RU</p></td><td><p>Também conhecidas como "chapas verdes", possuem elementos hidrofugantes e são indicadas para áreas úmidas como banheiros, cozinhas e áreas de serviço.</p></td><td><p>de 6 a 25</p></td><td><p>600 a 1.250</p></td><td><p>600 a 3.700</p></td></tr><tr><td><p>Chapa Resistente ao Fogo - RF</p></td><td><p>Também conhecidas como "chapas rosas", possuem retardantes de chama em sua fórmula, sendo indicadas para áreas especiais (saídas de emergência, escadas enclausuradas etc.).</p></td><td><p>de 6 a 25</p></td><td><p>600 a 1.250</p></td><td><p>600 a 3.700</p></td></tr><tr><td><p>Outras</p></td><td><p>Chapas utilizadas para atender necessidades de desempenho especial: redução de odores, maior resistência mecânica, resistência contra radiação, maior desempenho acústico, resistência simultânea a umidade e fogo.</p></td><td><p>de 6 a 25</p></td><td><p>600 a 1.250</p></td><td><p>600 a 3.700</p></td></tr></table>
+| Tipo de chapa | Descrição | Espessura aproximada (mm) | Largura aproximada (mm) | Comprimento aproximado (mm) |
+| --- | --- | --- | --- | --- |
+| Chapa Standard - ST | Aplicação em áreas secas. | de 6 a 25 | 600 a 1.250 | 600 a 3.700 |
+| Chapa Resistente à Umidade - RU | Também conhecidas como "chapas verdes", possuem elementos hidrofugantes e são indicadas para áreas úmidas como banheiros, cozinhas e áreas de serviço. | de 6 a 25 | 600 a 1.250 | 600 a 3.700 |
+| Chapa Resistente ao Fogo - RF | Também conhecidas como "chapas rosas", possuem retardantes de chama em sua fórmula, sendo indicadas para áreas especiais (saídas de emergência, escadas enclausuradas etc.). | de 6 a 25 | 600 a 1.250 | 600 a 3.700 |
+| Outras | Chapas utilizadas para atender necessidades de desempenho especial: redução de odores, maior resistência mecânica, resistência contra radiação, maior desempenho acústico, resistência simultânea a umidade e fogo. | de 6 a 25 | 600 a 1.250 | 600 a 3.700 |
 
 O produto é utilizado amplamente na construção civil, compondo sistemas construtivos de paredes, forros e revestimentos internos. As chapas são utilizadas na montagem dos sistemas construtivos drywall, compostos de perfis metálicos, parafusos, fitas de junta, conectores de perfil, entre outros componentes.
 
@@ -197,7 +210,20 @@ Quanto ao tratamento tarifário, as chapas de gesso são normalmente classificad
 
 Cabe destacar que o referido item é objeto das seguintes preferências tarifárias, concedidas pelo Brasil/Mercosul, que reduzem a alíquota do Imposto de Importação incidente sobre o produto, conforme apresentado a seguir:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36 - Mercosul - Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35 - Mercosul - Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - Mercosul - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59 - Mercosul - Equador</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC - Mercosul - Israel</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58 - Mercosul - Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28%</p></td></tr></table>
+| País | Base Legal | Preferência Tarifária |
+| --- | --- | --- |
+| Argentina | ACE 18 - Mercosul | 100% |
+| Bolívia | ACE36 - Mercosul - Bolívia | 100% |
+| Chile | ACE35 - Mercosul - Chile | 100% |
+| Colômbia | ACE59 - Mercosul - Colômbia | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28% |
+| Equador | ACE 59 - Mercosul - Equador | 100% |
+| Israel | ALC - Mercosul - Israel | 100% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE 18 - Mercosul | 100% |
+| Peru | ACE 58 - Mercosul - Peru | 100% |
+| Uruguai | ACE 18 - Mercosul | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28% |
 
 Considerando a alíquota de 10%, que voltou a viger no final de 2018, após pouco mais de 4 anos, o Brasil passa a cobrar um imposto de importação menor que a média dos países da Organização Mundial do Comércio - OMC, que é de 12,1% e mais baixa que 49% dos membros que reportaram suas alíquotas a essa organização.
 
@@ -211,7 +237,13 @@ Conforme o disposto na Resolução nº 69/2018, tendo em vista que a Placo, a Kn
 
 Segundo [CONFIDENCIAL], o mercado brasileiro tem a composição apresentada no quadro abaixo. Foram consideradas as quantidades vendidas no mercado interno informadas pela indústria doméstica, líquidas de devoluções, bem como as quantidades importadas totais apuradas com base nos dados de importação fornecidos pela Receita Federal do Brasil. As vendas internas da indústria doméstica incluem apenas as vendas de fabricação própria. Além disso, ressalta-se que não houve consumo cativo por parte da indústria doméstica, de forma que o mercado brasileiro se equivale ao consumo nacional aparente (CNA) do produto no Brasil.
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas indústria doméstica</p></td><td><p>Importações origem investigada</p></td><td><p>Importações outras origens</p></td><td><p>Mercado brasileiro</p></td><td><p>Exportações indústria doméstica</p></td></tr><tr><td><p>P1</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Período | Vendas indústria doméstica | Importações origem investigada | Importações outras origens | Mercado brasileiro | Exportações indústria doméstica |
+| --- | --- | --- | --- | --- | --- |
+| P1 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P2 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P3 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P4 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P5 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Percebe-se, assim, que o mercado brasileiro de chapas de gesso cresceu 5,4% de P1 a P5, e o principal fator para esse crescimento foi o aumento de 18% nas vendas internas da indústria doméstica.
 
@@ -219,7 +251,13 @@ No que se refere às importações, comparando também os extremos do período, 
 
 O quadro abaixo apresenta a composição percentual do mercado brasileiro de chapas de gesso, considerando a participação das vendas da indústria doméstica, bem como das importações da origem investigada e das demais origens.
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>Vendas indústria doméstica</p></td><td><p>Importações origem investigada</p></td><td><p>Importações outras origens</p></td><td><p>Mercado brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>100</p></td></tr><tr><td><p>P2</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>100</p></td></tr><tr><td><p>P3</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>100</p></td></tr><tr><td><p>P4</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>100</p></td></tr><tr><td><p>P5</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>100</p></td></tr></table>
+| Períodos | Vendas indústria doméstica | Importações origem investigada | Importações outras origens | Mercado brasileiro |
+| --- | --- | --- | --- | --- |
+| P1 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | 100 |
+| P2 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | 100 |
+| P3 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | 100 |
+| P4 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | 100 |
+| P5 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | 100 |
 
 Com isso, observa-se que a indústria doméstica abastece quase a totalidade do mercado nacional, tendo aumentado sua participação no mercado brasileiro de [CONFIDENCIAL] para [CONFIDENCIAL], ao se comparar os extremos da série. Além disso, as importações da origem investigada aumentaram sua participação no mercado brasileiro em [CONFIDENCIAL]., enquanto que as originárias das outras origens tiveram sua representatividade reduzida em [CONFIDENCIAL].
 
@@ -227,7 +265,29 @@ A origem investigada foi responsável por 77,7% das importações brasileiras de
 
 Em relação ao contexto global, segundo o site Trade Map, os principais países exportadores no ano de 2017 são apresentados no quadro a seguir. Observa-se que México e Estados Unidos são os maiores exportadores, seguidos de Tailândia e Alemanha.
 
-<table><tr></tr><tr><td><p></p></td><td><p>Exporters</p></td><td><p>Value exported in 2017 (USD thousand)</p></td><td><p>Quantity exported in 2017 (Tons)</p></td><td><p><strong>Share in world exports (%)</strong></p></td></tr><tr><td><p></p></td><td><p>World</p></td><td><p>1091771</p></td><td><p>0</p></td><td><p>100</p></td></tr><tr><td><p>1</p></td><td><p>Mexico</p></td><td><p>138704</p></td><td><p>638097</p></td><td><p>12.7</p></td></tr><tr><td><p>2</p></td><td><p>United States of America</p></td><td><p>104456</p></td><td><p>513852</p></td><td><p>9.6</p></td></tr><tr><td><p>3</p></td><td><p>Thailand</p></td><td><p>96574</p></td><td><p>607381</p></td><td><p>8.8</p></td></tr><tr><td><p>4</p></td><td><p>Germany</p></td><td><p>83397</p></td><td><p>337826</p></td><td><p>7.6</p></td></tr><tr><td><p>5</p></td><td><p>Spain</p></td><td><p>68364</p></td><td><p>379872</p></td><td><p>6.3</p></td></tr><tr><td><p>6</p></td><td><p>Poland</p></td><td><p>48971</p></td><td><p>321652</p></td><td><p>4.5</p></td></tr><tr><td><p>7</p></td><td><p>China</p></td><td><p>43644</p></td><td><p>218851</p></td><td><p>4</p></td></tr><tr><td><p>8</p></td><td><p>Italy</p></td><td><p>39045</p></td><td><p>203326</p></td><td><p>3.6</p></td></tr><tr><td><p>9</p></td><td><p>Bulgaria</p></td><td><p>37012</p></td><td><p>238888</p></td><td><p>3.4</p></td></tr><tr><td><p>10</p></td><td><p>Canada</p></td><td><p>35941</p></td><td><p>0</p></td><td><p>3.3</p></td></tr><tr><td><p>11</p></td><td><p>Turkey</p></td><td><p>26749</p></td><td><p>203601</p></td><td><p>2.5</p></td></tr><tr><td><p>12</p></td><td><p>France</p></td><td><p>26732</p></td><td><p>103264</p></td><td><p>2.4</p></td></tr><tr><td><p>13</p></td><td><p>Denmark</p></td><td><p>25577</p></td><td><p>76615</p></td><td><p>2.3</p></td></tr><tr><td><p>14</p></td><td><p>Czech Republic</p></td><td><p>22256</p></td><td><p>170297</p></td><td><p>2</p></td></tr><tr><td><p>15</p></td><td><p>Austria</p></td><td><p>21556</p></td><td><p>126104</p></td><td><p>2</p></td></tr><tr><td><p>16</p></td><td><p>Russian Federation</p></td><td><p>20557</p></td><td><p>170800</p></td><td><p>1.9</p></td></tr><tr><td><p>17</p></td><td><p>Saudi Arabia</p></td><td><p>20003</p></td><td><p>157726</p></td><td><p>1.8</p></td></tr><tr><td><p>18</p></td><td><p>United Kingdom</p></td><td><p>19331</p></td><td><p>87946</p></td><td><p>1.8</p></td></tr><tr><td><p>19</p></td><td><p>Latvia</p></td><td><p>17497</p></td><td><p>108207</p></td><td><p>1.6</p></td></tr><tr><td><p>20</p></td><td><p>United Arab Emirates</p></td><td><p>16744</p></td><td><p>85398</p></td><td><p>1.5</p></td></tr></table>
+|  | Exporters | Value exported in 2017 (USD thousand) | Quantity exported in 2017 (Tons) | **Share in world exports (%)** |
+| --- | --- | --- | --- | --- |
+|  | World | 1091771 | 0 | 100 |
+| 1 | Mexico | 138704 | 638097 | 12.7 |
+| 2 | United States of America | 104456 | 513852 | 9.6 |
+| 3 | Thailand | 96574 | 607381 | 8.8 |
+| 4 | Germany | 83397 | 337826 | 7.6 |
+| 5 | Spain | 68364 | 379872 | 6.3 |
+| 6 | Poland | 48971 | 321652 | 4.5 |
+| 7 | China | 43644 | 218851 | 4 |
+| 8 | Italy | 39045 | 203326 | 3.6 |
+| 9 | Bulgaria | 37012 | 238888 | 3.4 |
+| 10 | Canada | 35941 | 0 | 3.3 |
+| 11 | Turkey | 26749 | 203601 | 2.5 |
+| 12 | France | 26732 | 103264 | 2.4 |
+| 13 | Denmark | 25577 | 76615 | 2.3 |
+| 14 | Czech Republic | 22256 | 170297 | 2 |
+| 15 | Austria | 21556 | 126104 | 2 |
+| 16 | Russian Federation | 20557 | 170800 | 1.9 |
+| 17 | Saudi Arabia | 20003 | 157726 | 1.8 |
+| 18 | United Kingdom | 19331 | 87946 | 1.8 |
+| 19 | Latvia | 17497 | 108207 | 1.6 |
+| 20 | United Arab Emirates | 16744 | 85398 | 1.5 |
 
 Assim, como as importações de chapas de gesso do México representaram 77,7% do total importado pelo Brasil, ao se aplicar a medida antidumping sobre essa origem, a restrição se aplica não só para a principal origem de importações nacionais, mas também para o principal exportador global do produto.
 
@@ -239,7 +299,13 @@ Fazendo uma comparação entre o custo do produto vendido (CPV) e o preço de ve
 
 Acerca da capacidade instalada efetiva da indústria doméstica, as informações são apresentadas no quadro a seguir.
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Capacidade instalada efetiva (t)</p></td><td><p>Produção (t)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Período | Capacidade instalada efetiva (t) | Produção (t) | Grau de ocupação (%) |
+| --- | --- | --- | --- |
+| P1 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P2 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P3 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P4 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P5 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Conforme esclarece o [CONFIDENCIAL], o aumento da capacidade instalada efetiva da indústria doméstica decorreu de alguns fatores, dentre eles a inauguração de novas plantas de produção, quais sejam, a planta de [CONFIDENCIAL], a planta de [CONFIDENCIAL] e a planta [CONFIDENCIAL]. Ademais, com relação à Trevo, [CONFIDENCIAL] e, no tocante à empresa Gypsum, [CONFIDENCIAL].
 
@@ -269,7 +335,11 @@ Não houve a participação, no presente processo, de partes que informassem o q
 
 Como será detalhado no item 3.6.2, estima-se que a aplicação da medida acarretaria um aumento de preços do produto no mercado nacional entre 0,88% e 1,88%. Assim, tomando uma média desses valores e considerando que esse aumento seria repassado integralmente às frações de custos mencionados, um sistema de vedação vertical de drywall ficaria entre [CONFIDENCIAL] mais caro. Essas informações são apresentadas no quadro abaixo.
 
-<table><tr></tr><tr><td><p>Representatividade nos custos</p></td></tr><tr><td><p>Chapas de Gesso</p></td><td><p>Outros Materiais</p></td><td><p>Custo do sistema sem a aplicação da medida</p></td><td><p>Chapas de gesso com aplicação da medida</p></td><td><p>Outros Materiais</p></td><td><p>Custo do sistema com a aplicação da medida</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Representatividade nos custos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Chapas de Gesso | Outros Materiais | Custo do sistema sem a aplicação da medida | Chapas de gesso com aplicação da medida | Outros Materiais | Custo do sistema com a aplicação da medida |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Desse modo, apesar de não ser possível estimar o impacto da aplicação da medida de defesa comercial sobre uma construção completa, espera-se que a propagação de custos seja baixa, diante do exercício apresentado neste tópico.
 
@@ -297,7 +367,13 @@ c) Mercados altamente concentrados: com HHI acima de 2.500.
 
 No caso em análise, o índice foi calculado de forma mais ampla, englobando a participação das importações, conforme mostra o quadro abaixo.
 
-<table><tr></tr><tr><td><p></p></td><td><p>Gypsum</p></td><td><p>Knauf</p></td><td><p>Placo</p></td><td><p>Trevo</p></td><td><p>Importações origem investigada</p></td><td><p>Importações outras origens</p></td><td><p>Mercado brasileiro</p></td><td><p>HHI</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100,00%</p></td><td><p>2356,68</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100,00%</p></td><td><p>2252,87</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100,00%</p></td><td><p>2385,54</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100,00%</p></td><td><p>2726,24</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>100,00%</p></td><td><p>2672,71</p></td></tr></table>
+|  | Gypsum | Knauf | Placo | Trevo | Importações origem investigada | Importações outras origens | Mercado brasileiro | HHI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P1 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100,00% | 2356,68 |
+| P2 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100,00% | 2252,87 |
+| P3 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100,00% | 2385,54 |
+| P4 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100,00% | 2726,24 |
+| P5 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] | 100,00% | 2672,71 |
 
 Observando o quadro acima, percebe-se que, ao longo do período da investigação, o mercado passou de uma faixa de pontuação que indica uma concentração moderada, para outra que define os mercados altamente concentrados. Isso ocorreu a partir de P4, principalmente devido à queda nas importações das origens não investigadas.
 

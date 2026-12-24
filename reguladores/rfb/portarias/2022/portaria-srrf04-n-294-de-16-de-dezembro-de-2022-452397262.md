@@ -35,4 +35,23 @@ JOSÉ HONORATO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>Horário de Atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROTOCOLAR PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A RENDA DA PESSOA FÍSICA (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DO SIMPLES NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 13:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DEMAIS DÉBITOS TRIBUTÁRIOS (DCTF E AUTOS DE INFRAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 13:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR PARCELAMENTO DE DEMAIS DÉBITOS</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 13:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISCORDAR DE COMPENSAÇÃO DE OFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITO OBJETO DE DECLARAÇÃO DE COMPENSAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DECLARADOS EM DCTFWEB</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A PROPRIEDADE TERRITORIAL RURAL (ITR)</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBTER CÓPIA DE DECLARAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>10:00 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONVERTER PROCESSO ELETRÔNICO EM DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>11:00 às 15:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DO EMPREGADOR DOMÉSTICO (ESOCIAL)</p></td>      <td rowspan="1" colspan="1"><p>11:00 às 15:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMITIR GPS DE DÉBITO CONFESSADO EM GFIP (DCG/LDCG)</p></td>      <td rowspan="1" colspan="1"><p>13:00 ÀS 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR CADASTRO DE PESSOA JURÍDICA (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>13:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR CADASTRO PREVIDENCIÁRIO (CNPJ/CEI)</p></td>      <td rowspan="1" colspan="1"><p>13:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DECLARADOS EM GFIP</p></td>      <td rowspan="1" colspan="1"><p>13:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR PARCELAMENTO DE DÉBITOS DECLARADOS EM GFIP</p></td>      <td rowspan="1" colspan="1"><p>13:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULARIZAR DÉBITOS DE OBRA (Sero)</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 18:00</p></td>     </tr>    </tbody>   </table>
+| Serviços | Horário de Atendimento |
+| --- | --- |
+| PROTOCOLAR PROCESSO | 07:00 às 19:00 |
+| REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A RENDA DA PESSOA FÍSICA (IRPF) | 07:00 às 19:00 |
+| REGULARIZAR DÉBITOS DO SIMPLES NACIONAL | 07:00 às 13:00 |
+| REGULARIZAR DEMAIS DÉBITOS TRIBUTÁRIOS (DCTF E AUTOS DE INFRAÇÃO) | 07:00 às 13:00 |
+| REGULARIZAR PARCELAMENTO DE DEMAIS DÉBITOS | 07:00 às 13:00 |
+| DISCORDAR DE COMPENSAÇÃO DE OFÍCIO | 08:00 às 12:00 |
+| REGULARIZAR DÉBITO OBJETO DE DECLARAÇÃO DE COMPENSAÇÃO | 08:00 às 12:00 |
+| REGULARIZAR DÉBITOS DECLARADOS EM DCTFWEB | 08:00 às 12:00 |
+| REGULARIZAR DÉBITOS DE IMPOSTO SOBRE A PROPRIEDADE TERRITORIAL RURAL (ITR) | 08:00 às 12:00 |
+| OBTER CÓPIA DE DECLARAÇÃO | 10:00 às 17:00 |
+| CONVERTER PROCESSO ELETRÔNICO EM DIGITAL | 11:00 às 15:00 |
+| REGULARIZAR DÉBITOS DO EMPREGADOR DOMÉSTICO (ESOCIAL) | 11:00 às 15:00 |
+| EMITIR GPS DE DÉBITO CONFESSADO EM GFIP (DCG/LDCG) | 13:00 ÀS 18:00 |
+| REGULARIZAR CADASTRO DE PESSOA JURÍDICA (CNPJ) | 13:00 às 18:00 |
+| REGULARIZAR CADASTRO PREVIDENCIÁRIO (CNPJ/CEI) | 13:00 às 18:00 |
+| REGULARIZAR DÉBITOS DECLARADOS EM GFIP | 13:00 às 18:00 |
+| REGULARIZAR PARCELAMENTO DE DÉBITOS DECLARADOS EM GFIP | 13:00 às 18:00 |
+| REGULARIZAR DÉBITOS DE OBRA (Sero) | 14:00 às 18:00 |

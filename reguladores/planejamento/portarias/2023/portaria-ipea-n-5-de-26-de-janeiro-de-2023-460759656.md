@@ -23,7 +23,18 @@ A PRESIDENTE SUBSTITUTA DO INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA, no 
 
 **Art. 1º** Tornar público o resultado final da avaliação de desempenho institucional para efeito de cálculo da Gratificação de Desempenho de Atividades Específicas do IPEA - GDAIPEA, instituída pela Lei n° 11.890, de 24 de dezembro de 2008, aos servidores beneficiários desta Gratificação, referente ao percentual de cumprimento das metas globais e intermediárias do ano de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS DE DESEMPENHO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE CUMPRIMENTO DAS METAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS GLOBAIS</p></td>      <td rowspan="1" colspan="1"><p>99,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS INTERMEDIÁRIAS (Média)</p></td>      <td rowspan="1" colspan="1"><p>98,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEST</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIMAC</p></td>      <td rowspan="1" colspan="1"><p>93,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DINTE</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRUR</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISET</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISOC</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>96,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>99,5</p></td>     </tr>    </tbody>   </table>
+| METAS DE DESEMPENHO INSTITUCIONAL | PERCENTUAL DE CUMPRIMENTO DAS METAS |
+| --- | --- |
+| METAS GLOBAIS | 99,7 |
+| METAS INTERMEDIÁRIAS (Média) | 98,6 |
+| DIEST | 100,00 |
+| DIMAC | 93,8 |
+| DINTE | 100,00 |
+| DIRUR | 100,00 |
+| DISET | 100,00 |
+| DISOC | 100,00 |
+| GESTÃO | 96,7 |
+| RESULTADO FINAL DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL | 99,5 |
 
 Parágrafo Único. O resultado final da avaliação gerará efeitos financeiros a partir de fevereiro de 2023.
 

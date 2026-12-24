@@ -25,13 +25,55 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribui
 
 SUPLEMENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>2.666.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>1.656.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e encargos</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03</p></td>      <td rowspan="1" colspan="1"><p>Benefícios a pessoal</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.004</p></td>      <td rowspan="1" colspan="1"><p>Plano odontológico</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>1.651.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.651.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>Serviços de informática</p></td>      <td rowspan="1" colspan="1"><p>1.643.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.012</p></td>      <td rowspan="1" colspan="1"><p>Serviços de intermediação de estágios/aprendizes</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>1.010.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>1.010.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e materiais permanentes</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e equipamentos</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05</p></td>      <td rowspan="1" colspan="1"><p>Intangível</p></td>      <td rowspan="1" colspan="1"><p>910.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>Softwares</p></td>      <td rowspan="1" colspan="1"><p>910.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>2.666.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>2.666.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>1.656.000,00</td></tr>
+<tr><td>6.3.1.1</td><td>Pessoal e encargos</td><td>5.000,00</td></tr>
+<tr><td>6.3.1.1.01.03</td><td>Benefícios a pessoal</td><td>5.000,00</td></tr>
+<tr><td>6.3.1.1.01.03.004</td><td>Plano odontológico</td><td>5.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>1.651.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>1.651.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.005</td><td>Serviços de informática</td><td>1.643.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.012</td><td>Serviços de intermediação de estágios/aprendizes</td><td>8.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>1.010.000,00</td></tr>
+<tr><td>6.3.2.1</td><td>Investimentos</td><td>1.010.000,00</td></tr>
+<tr><td>6.3.2.1.03.01</td><td>Equipamentos e materiais permanentes</td><td>100.000,00</td></tr>
+<tr><td>6.3.2.1.03.01.002</td><td>Máquinas e equipamentos</td><td>100.000,00</td></tr>
+<tr><td>6.3.2.1.05</td><td>Intangível</td><td>910.000,00</td></tr>
+<tr><td>6.3.2.1.05.01.002</td><td>Softwares</td><td>910.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>2.666.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>2.666.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>2.453.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03</p></td>      <td rowspan="1" colspan="1"><p>Benefícios a pessoal</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>Plano de saúde</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.073.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>Serviço de assessoria e consultoria</p></td>      <td rowspan="1" colspan="1"><p>728.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.008</p></td>      <td rowspan="1" colspan="1"><p>Serv.de limpeza, conserv. E jardinagem</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.020</p></td>      <td rowspan="1" colspan="1"><p>Serviços de representações</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.044</p></td>      <td rowspan="1" colspan="1"><p>Impressos gráficos</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.045</p></td>      <td rowspan="1" colspan="1"><p>Cópias e microfilmagem de documentos</p></td>      <td rowspan="1" colspan="1"><p>45.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06</p></td>      <td rowspan="1" colspan="1"><p>Despesa com locomoção</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.005</p></td>      <td rowspan="1" colspan="1"><p>Fretes e transportes de encomendas</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Sentenças judiciais</p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>213.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>213.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílios</p></td>      <td rowspan="1" colspan="1"><p>213.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>2.666.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>2.666.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>2.453.000,00</td></tr>
+<tr><td>6.3.1.1.01.03</td><td>Benefícios a pessoal</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.1.01.03.003</td><td>Plano de saúde</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>1.073.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.002</td><td>Serviço de assessoria e consultoria</td><td>728.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.008</td><td>Serv.de limpeza, conserv. E jardinagem</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.020</td><td>Serviços de representações</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.044</td><td>Impressos gráficos</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.045</td><td>Cópias e microfilmagem de documentos</td><td>45.000,00</td></tr>
+<tr><td>6.3.1.3.02.06</td><td>Despesa com locomoção</td><td>80.000,00</td></tr>
+<tr><td>6.3.1.3.02.06.005</td><td>Fretes e transportes de encomendas</td><td>80.000,00</td></tr>
+<tr><td>6.3.1.5.01.01</td><td>Subvenções</td><td>600.000,00</td></tr>
+<tr><td>6.3.1.5.01.01.001</td><td>Subvenções</td><td>600.000,00</td></tr>
+<tr><td>6.3.1.9</td><td>Outras despesas correntes</td><td>600.000,00</td></tr>
+<tr><td>6.3.1.9.01.01.001</td><td>Sentenças judiciais</td><td>600.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>213.000,00</td></tr>
+<tr><td>6.3.2.4</td><td>Transferências de capital</td><td>213.000,00</td></tr>
+<tr><td>6.3.2.4.01.01.001</td><td>Auxílios</td><td>213.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>2.666.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -29,4 +29,6 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 Resultado do Prêmio Destaque INOVASUS 2019 - "Melhor Gestão Orçamentária e Financeira"
 
-<table><tr></tr><tr><td><p>Tema</p></td><td><p>Instituição</p></td><td><p>Titulo</p></td><td><p>Protocolo</p></td><td><p>Valor do prêmio</p></td></tr><tr><td><p>GESTÃO SOLIDÁRIA</p></td><td><p>SECRETARIA DE ESTADO DE SAÚDE DO PARÁ</p></td><td><p>Primeiro laboratório de tecnologia assistiva hospitalar de baixo custo do Brasil.</p></td><td><p>5-ade-ac0</p></td><td><p>R$100.000,00</p></td></tr></table>
+| Tema | Instituição | Titulo | Protocolo | Valor do prêmio |
+| --- | --- | --- | --- | --- |
+| GESTÃO SOLIDÁRIA | SECRETARIA DE ESTADO DE SAÚDE DO PARÁ | Primeiro laboratório de tecnologia assistiva hospitalar de baixo custo do Brasil. | 5-ade-ac0 | R$100.000,00 |

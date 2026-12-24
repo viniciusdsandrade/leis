@@ -21,7 +21,50 @@ O DIRETOR-GERAL DA SECRETARIA DO SUPREMO TRIBUNAL FEDERAL, no uso da atribuiçã
 
 **Art. 1º** Os valores de venda das publicações editadas pelo Supremo Tribunal Federal e dos suvenires passam a ser os constantes da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PUBLICAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>VALOR UNITÁRIO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A Constituição e o Supremo - preço por volume</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bibliografias temáticas</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cadernos de Jurisprudência do STF - concretizando direitos humanos</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cartilhas do Poder Judiciário</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Catálogos comemorativos</p></td>      <td rowspan="1" colspan="1"><p>50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Catálogos de composições</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Catálogos de Presidências</p></td>      <td rowspan="1" colspan="1"><p>50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coletâneas<em>Case Law Compilation</em></p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coletâneas Memória Jurisprudencial</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coletâneas Supremo Contemporâneo</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coletâneas Temáticas de Jurisprudência</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Constituição da República Federativa do Brasil - edições comemorativas</p></td>      <td rowspan="1" colspan="1"><p>50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Constituição da República Federativa do Brasil - edições de bolso</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Constituição da República Federativa do Brasil - edições tradicionais</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edições Comemorativas do STF</p></td>      <td rowspan="1" colspan="1"><p>50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edições Especiais de Homenagens a Ministros</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informativo STF - edições anuais</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informativo STF - edições semanais</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informativo STF - edições especiais</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Legislações anotadas</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obra Notas sobre o STF (Império e República)</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obra Súmulas Vinculantes</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plaquetas e comemorações diversas</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regimento Interno do STF</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relatórios e pesquisas Institucionais</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revista Suprema - preço por edição</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revistas Trimestrais de Jurisprudência</p></td>      <td rowspan="1" colspan="1"><p>30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUVENIRES</p></td>      <td rowspan="1" colspan="1"><p>VALOR UNITÁRIO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Broche</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caderno de anotações</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendário do STF</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caneca de cerâmica</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caneca de inox</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caneta esferográfica de metal</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chaveiro de metal</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kits Postais STF</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minicaderno de anotações</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Pendrive</em>metálico giratório de 4Gb</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porta bilhetes</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porta cartões</p></td>      <td rowspan="1" colspan="1"><p>20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porta<em>post-its</em></p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sacola ecológica em tecido</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>    </tbody>   </table>
+| PUBLICAÇÕES | VALOR UNITÁRIO (R$) |
+| --- | --- |
+| A Constituição e o Supremo - preço por volume | 30,00 |
+| Bibliografias temáticas | 10,00 |
+| Cadernos de Jurisprudência do STF - concretizando direitos humanos | 20,00 |
+| Cartilhas do Poder Judiciário | 10,00 |
+| Catálogos comemorativos | 50,00 |
+| Catálogos de composições | 30,00 |
+| Catálogos de Presidências | 50,00 |
+| Coletâneas*Case Law Compilation* | 30,00 |
+| Coletâneas Memória Jurisprudencial | 30,00 |
+| Coletâneas Supremo Contemporâneo | 30,00 |
+| Coletâneas Temáticas de Jurisprudência | 20,00 |
+| Constituição da República Federativa do Brasil - edições comemorativas | 50,00 |
+| Constituição da República Federativa do Brasil - edições de bolso | 10,00 |
+| Constituição da República Federativa do Brasil - edições tradicionais | 30,00 |
+| Edições Comemorativas do STF | 50,00 |
+| Edições Especiais de Homenagens a Ministros | 100,00 |
+| Informativo STF - edições anuais | 30,00 |
+| Informativo STF - edições semanais | 10,00 |
+| Informativo STF - edições especiais | 30,00 |
+| Legislações anotadas | 30,00 |
+| Obra Notas sobre o STF (Império e República) | 10,00 |
+| Obra Súmulas Vinculantes | 20,00 |
+| Plaquetas e comemorações diversas | 10,00 |
+| Regimento Interno do STF | 20,00 |
+| Relatórios e pesquisas Institucionais | 30,00 |
+| Revista Suprema - preço por edição | 60,00 |
+| Revistas Trimestrais de Jurisprudência | 30,00 |
+| SUVENIRES | VALOR UNITÁRIO (R$) |
+| Broche | 5,00 |
+| Caderno de anotações | 10,00 |
+| Calendário do STF | 10,00 |
+| Caneca de cerâmica | 20,00 |
+| Caneca de inox | 10,00 |
+| Caneta esferográfica de metal | 10,00 |
+| Chaveiro de metal | 10,00 |
+| Kits Postais STF | 10,00 |
+| Minicaderno de anotações | 10,00 |
+| *Pendrive*metálico giratório de 4Gb | 20,00 |
+| Porta bilhetes | 10,00 |
+| Porta cartões | 20,00 |
+| Porta*post-its* | 10,00 |
+| Sacola ecológica em tecido | 10,00 |
 
 **Art. 2º** No caso de envio da compra pelos Correios, serão acrescidas ao valor de venda as despesas referentes ao frete.
 

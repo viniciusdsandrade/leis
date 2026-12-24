@@ -35,14 +35,31 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Mato Grosso do Sul</p><p>Processo nº 50000.027387/2021-52</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Mato Grosso do Sul
+
+Processo nº 50000.027387/2021-52
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
 Relação de Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovia e Trecho</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>      <td rowspan="1" colspan="1"><p>Previsão para conclusão</p></td>      <td rowspan="1" colspan="1"><p>Percentual Executado</p></td>      <td rowspan="1" colspan="1"><p>Região abrangida</p></td>      <td rowspan="1" colspan="1"><p>Totais individuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A1</p></td>      <td rowspan="1" colspan="1"><p>A1 - MS-258 - Entr. MS-455 (Capão Seco) -</p></td>      <td rowspan="1" colspan="1"><p>21,817</p></td>      <td rowspan="1" colspan="1"><p>Dez/22</p></td>      <td rowspan="1" colspan="1"><p>15%</p></td>      <td rowspan="1" colspan="1"><p>Sidrolândia</p></td>      <td rowspan="1" colspan="1"><p>7.213.622,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Entr. BR-163 (Anhanduí)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A2</p></td>      <td rowspan="1" colspan="1"><p>MS-166&gt; Entr. MS-460 - Entr. BR-267</p></td>      <td rowspan="1" colspan="1"><p>37,530</p></td>      <td rowspan="1" colspan="1"><p>Mar/23</p></td>      <td rowspan="1" colspan="1"><p>36%</p></td>      <td rowspan="1" colspan="1"><p>Maracaju</p></td>      <td rowspan="1" colspan="1"><p>11.302.195,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Total dos Empreendimentos propostos:</p></td>      <td rowspan="1" colspan="1"><p>18.515.817,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovia e Trecho</td><td>Extensão (km)</td><td>Previsão para conclusão</td><td>Percentual Executado</td><td>Região abrangida</td><td>Totais individuais</td></tr>
+<tr><td>A1</td><td>A1 - MS-258 - Entr. MS-455 (Capão Seco) -</td><td>21,817</td><td>Dez/22</td><td>15%</td><td>Sidrolândia</td><td>7.213.622,00</td></tr>
+<tr><td></td><td>Entr. BR-163 (Anhanduí)</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>A2</td><td>MS-166&gt; Entr. MS-460 - Entr. BR-267</td><td>37,530</td><td>Mar/23</td><td>36%</td><td>Maracaju</td><td>11.302.195,70</td></tr>
+<tr><td colspan="6">Total dos Empreendimentos propostos:</td><td>18.515.817,70</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovia e Trecho</p></td>      <td rowspan="1" colspan="1"><p>1º semestre</p></td>      <td rowspan="1" colspan="1"><p>2º semestre</p></td>      <td rowspan="1" colspan="1"><p>3º semestre</p></td>      <td rowspan="1" colspan="1"><p>4º semestre</p></td>      <td rowspan="1" colspan="1"><p>Totais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A1</p></td>      <td rowspan="1" colspan="1"><p>A1 - MS-258 - Entr. MS-455</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>1.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>5.713.622,00</p></td>      <td rowspan="1" colspan="1"><p>7.213.622,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(Capão Seco)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Entr. BR-163 (Anhanduí)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A2</p></td>      <td rowspan="1" colspan="1"><p>MS-166&gt; Entr. MS-460 - Entr. BR-267</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>4.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>7.302.195,70</p></td>      <td rowspan="1" colspan="1"><p>11.302.195,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>5.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>13.015.817,70</p></td>      <td rowspan="1" colspan="1"><p>18.515.817,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovia e Trecho</td><td>1º semestre</td><td>2º semestre</td><td>3º semestre</td><td>4º semestre</td><td>Totais</td></tr>
+<tr><td>A1</td><td>A1 - MS-258 - Entr. MS-455</td><td>0,00</td><td>0,00</td><td>1.500.000,00</td><td>5.713.622,00</td><td>7.213.622,00</td></tr>
+<tr><td></td><td>(Capão Seco)</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>- Entr. BR-163 (Anhanduí)</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>A2</td><td>MS-166&gt; Entr. MS-460 - Entr. BR-267</td><td>0,00</td><td>0,00</td><td>4.000.000,00</td><td>7.302.195,70</td><td>11.302.195,70</td></tr>
+<tr><td colspan="2">Totais</td><td>0,00</td><td>0,00</td><td>5.500.000,00</td><td>13.015.817,70</td><td>18.515.817,70</td></tr>
+</table>

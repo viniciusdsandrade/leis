@@ -197,6 +197,18 @@ VALTER CASIMIRO SILVEIRA
 
 TERMO DE COMPROMISSO
 
-<table><tr></tr><tr><td><p>Nome:</p></td></tr><tr><td><p>Nacionalidade:</p></td></tr><tr><td><p>CPF:</p></td></tr><tr><td><p>Identidade (no, data e local de expedição):</p></td></tr><tr><td><p>Filiação:</p></td></tr><tr><td><p>Endereço:</p></td></tr><tr><td><p>Perante o Ministério dos Transportes, Portos e Aviação Civil, DECLARO ter ciência inequívoca da legislação sobre o acesso à informação e me comprometo, nos termos da Lei nº 12.527, de 18 de novembro de 2011, a:</p><p>a) preservar o sigilo da informação de acesso restrito pertencente a terceiro à qual eu venha a ter acesso, por ser parte do processo/documentação por mim solicitada, de acordo com a legislação vigente;</p><p>b)preservar o conteúdo das informações de acesso restrito, sem divulgá-lo a terceiros;</p><p>c)não praticar quaisquer atos que possam afetar o sigilo ou a integridade das informações de acesso restrito; e</p><p>d)não copiar ou reproduzir, por qualquer meio ou modo, as informações de acesso restrito do Ministério dos Transportes, Portos e Aviação Civil, salvo mediante autorização da autoridade competente.</p><p>Por estar de acordo com o presente Termo, o assino na presença das testemunhas abaixo identificadas.</p></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td><p>Local e data</p></td><td><p>Assinatura</p></td></tr><tr><td></td><td></td></tr></table>
+| Nome: |  |
+| --- | --- |
+| Nacionalidade: |  |
+| CPF: |  |
+| Identidade (no, data e local de expedição): |  |
+| Filiação: |  |
+| Endereço: |  |
+| Perante o Ministério dos Transportes, Portos e Aviação Civil, DECLARO ter ciência inequívoca da legislação sobre o acesso à informação e me comprometo, nos termos da Lei nº 12.527, de 18 de novembro de 2011, a:<br>a) preservar o sigilo da informação de acesso restrito pertencente a terceiro à qual eu venha a ter acesso, por ser parte do processo/documentação por mim solicitada, de acordo com a legislação vigente;<br>b)preservar o conteúdo das informações de acesso restrito, sem divulgá-lo a terceiros;<br>c)não praticar quaisquer atos que possam afetar o sigilo ou a integridade das informações de acesso restrito; e<br>d)não copiar ou reproduzir, por qualquer meio ou modo, as informações de acesso restrito do Ministério dos Transportes, Portos e Aviação Civil, salvo mediante autorização da autoridade competente.<br>Por estar de acordo com o presente Termo, o assino na presença das testemunhas abaixo identificadas. |  |
+| Local e data | Assinatura |
 
-<table><tr></tr><tr><td><p>Testemunha 1</p></td></tr><tr><td><p>Nome/RG</p></td><td><p>Assinatura</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Testemunha 2</p></td><td></td></tr><tr><td><p>Nome/RG</p></td><td><p>Assinatura</p></td></tr><tr><td></td><td></td></tr></table>
+| Testemunha 1 |  |
+| --- | --- |
+| Nome/RG | Assinatura |
+| Testemunha 2 |  |
+| Nome/RG | Assinatura |

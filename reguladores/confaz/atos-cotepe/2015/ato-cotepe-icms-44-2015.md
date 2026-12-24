@@ -33,15 +33,32 @@ I – Alterada a redação da coluna “Descrição” da tabela 2.6.1.1 – Abe
 
 II – Incluído o registro C101 na tabela 2.6.1.2 – Bloco C:
 
-<table><tbody><tr><td colspan="5" rowspan="2"> <p> </p> </td> <td colspan="6"> <p>Obrigatoriedade do Registro</p> </td> </tr><tr><td colspan="2"> <p>Perfil A</p> </td> <td colspan="2"> <p>Perfil B</p> </td> <td colspan="2"> <p>Perfil C</p> </td> </tr><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Ocorrência</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> </tr><tr><td> <p>C</p> </td> <td> <p>Informação complementar dos documentos fiscais quando das operações interestaduais destinadas a consumidor final não contribuinte - EC 87/15</p> </td> <td> <p>C101</p> </td> <td> <p>3</p> </td> <td> <p>1:1</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5" rowspan="2"></td><td colspan="6">Obrigatoriedade do Registro</td></tr>
+<tr><td colspan="2">Perfil A</td><td colspan="2">Perfil B</td><td colspan="2">Perfil C</td></tr>
+<tr><td>Bloco</td><td>Descrição</td><td>Registro</td><td>Nível</td><td>Ocorrência</td><td>Entrada</td><td>Saída</td><td>Entrada</td><td>Saída</td><td>Entrada</td><td>Saída</td></tr>
+<tr><td>C</td><td>Informação complementar dos documentos fiscais quando das operações interestaduais destinadas a consumidor final não contribuinte - EC 87/15</td><td>C101</td><td>3</td><td>1:1</td><td>OC</td><td>OC</td><td>OC</td><td>OC</td><td>OC</td><td>OC</td></tr>
+</table>
 
 III – incluído o registro D101 na tabela 2.6.1.3 – Bloco D:
 
-<table><tbody><tr><td colspan="5" rowspan="2"> <p> </p> </td> <td colspan="6"> <p>Obrigatoriedade do Registro</p> </td> </tr><tr><td colspan="2"> <p>Perfil A</p> </td> <td colspan="2"> <p>Perfil B</p> </td> <td colspan="2"> <p>Perfil C</p> </td> </tr><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Ocorrência</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> </tr><tr><td> <p>D</p> </td> <td> <p>Informação complementar dos documentos fiscais quando das prestações   interestaduais destinadas  a   consumidor final não contribuinte - EC 87/15</p> </td> <td> <p>D101</p> </td> <td> <p>3</p> </td> <td> <p>1:1</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> <td> <p>OC</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5" rowspan="2"></td><td colspan="6">Obrigatoriedade do Registro</td></tr>
+<tr><td colspan="2">Perfil A</td><td colspan="2">Perfil B</td><td colspan="2">Perfil C</td></tr>
+<tr><td>Bloco</td><td>Descrição</td><td>Registro</td><td>Nível</td><td>Ocorrência</td><td>Entrada</td><td>Saída</td><td>Entrada</td><td>Saída</td><td>Entrada</td><td>Saída</td></tr>
+<tr><td>D</td><td>Informação complementar dos documentos fiscais quando das prestações interestaduais destinadas a consumidor final não contribuinte - EC 87/15</td><td>D101</td><td>3</td><td>1:1</td><td>OC</td><td>OC</td><td>OC</td><td>OC</td><td>OC</td><td>OC</td></tr>
+</table>
 
 IV – Incluídos os registros E300, E310, E311, E312, E313 e E316 na tabela 2.6.1.4 – Bloco E:
 
-<table><tbody><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Ocorrência</p> </td> <td> <p>Obrigatoriedade do bloco (Todos os contribuintes)</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Período de Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15</p> </td> <td> <p>E300</p> </td> <td> <p>2</p> </td> <td> <p>V</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15</p> </td> <td> <p>E310</p> </td> <td> <p>3</p> </td> <td> <p>1:1</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Ajuste/Benefício/Incentivo da Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15</p> </td> <td> <p>E311</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Informações Adicionais dos Ajustes da Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15</p> </td> <td> <p>E312</p> </td> <td> <p>5</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Informações Adicionais da Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15 Identificação dos Documentos Fiscais</p> </td> <td> <p>E313</p> </td> <td> <p>5</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Obrigações do ICMS recolhido ou a recolher – Diferencial de Alíquota – UF Origem/Destino EC 87/15</p> </td> <td> <p>E316</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr></tbody></table>
+| Bloco | Descrição | Registro | Nível | Ocorrência | Obrigatoriedade do bloco (Todos os contribuintes) |
+| --- | --- | --- | --- | --- | --- |
+| E | Período de Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15 | E300 | 2 | V | OC |
+| E | Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15 | E310 | 3 | 1:1 | OC |
+| E | Ajuste/Benefício/Incentivo da Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15 | E311 | 4 | 1:N | OC |
+| E | Informações Adicionais dos Ajustes da Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15 | E312 | 5 | 1:N | OC |
+| E | Informações Adicionais da Apuração do ICMS Diferencial de Alíquota – UF Origem/Destino EC 87/15 Identificação dos Documentos Fiscais | E313 | 5 | 1:N | OC |
+| E | Obrigações do ICMS recolhido ou a recolher – Diferencial de Alíquota – UF Origem/Destino EC 87/15 | E316 | 4 | 1:N | OC |
 
 V – Incluído o item 2 – ICMS Difal/FCP, no item 2 das Regras de Formação do Código de Ajuste da Apuração do ICMS, do item 5.1.1 Tabela de Códigos de Ajuste da Apuração do ICMS do item 5.1 – Ajustes dos Saldos da Apuração do ICMS
 
@@ -69,7 +86,12 @@ X – Incluídos os seguintes registros no APÊNDICE B – LEIAUTE DA ESCRITURA�
 
 REGISTRO C101: INFORMAÇÃO COMPLEMENTAR DOS DOCUMENTOS FISCAIS QUANDO DAS OPERAÇÕES INTERESTADUAIS DESTINADAS A CONSUMIDOR FINAL NÃO CONTRIBUINTE EC 87/15.
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "C101"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>VL_FCP_UF_DEST</p> </td> <td> <p>Valor total relativo ao Fundo de Combate à Pobreza (FCP) da UF de destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>VL_ICMS_UF_DEST</p> </td> <td> <p>Valor total do ICMS Interestadual para a UF de destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>VL_ICMS_UF_REM</p> </td> <td> <p>Valor total do ICMS Interestadual para a UF do remetente</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>2</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "C101" | C | 004 | - |
+| 02 | VL\_FCP\_UF\_DEST | Valor total relativo ao Fundo de Combate à Pobreza (FCP) da UF de destino | N | - | 2 |
+| 03 | VL\_ICMS\_UF\_DEST | Valor total do ICMS Interestadual para a UF de destino | N | - | 2 |
+| 04 | VL\_ICMS\_UF\_REM | Valor total do ICMS Interestadual para a UF do remetente | N | - | 2 |
 
 Nível hierárquico - 3
 
@@ -77,7 +99,12 @@ Ocorrência - 1:1
 
 **REGISTRO D101**: INFORMAÇÃO COMPLEMENTAR DOS DOCUMENTOS FISCAIS QUANDO DAS PRESTAÇÕES INTERESTADUAIS DESTINADAS A CONSUMIDOR FINAL NÃO CONTRIBUINTE EC 87/15.
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "D101"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>VL_FCP_UF_DEST</p> </td> <td> <p>Valor total relativo ao Fundo de Combate à Pobreza (FCP) da UF de destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>VL_ICMS_UF_DEST</p> </td> <td> <p>Valor total do ICMS Interestadual para a UF de destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>VL_ICMS_UF_REM</p> </td> <td> <p>Valor total do ICMS Interestadual para a UF do remetente</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>2</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "D101" | C | 004 | - |
+| 02 | VL\_FCP\_UF\_DEST | Valor total relativo ao Fundo de Combate à Pobreza (FCP) da UF de destino | N | - | 2 |
+| 03 | VL\_ICMS\_UF\_DEST | Valor total do ICMS Interestadual para a UF de destino | N | - | 2 |
+| 04 | VL\_ICMS\_UF\_REM | Valor total do ICMS Interestadual para a UF do remetente | N | - | 2 |
 
 Nível hierárquico - 3
 
@@ -85,7 +112,12 @@ Ocorrência - 1:1
 
 **REGISTRO E300**: PERÍODO DE APURAÇÃO DO ICMS DIFERENCIAL DE ALÍQUOTA – UF ORIGEM/DESTINO EC 87/15
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E300"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>UF</p> </td> <td> <p>Sigla da unidade da federação a que se refere a apuração do ICMS Diferencial de Alíquota da UF de Origem/Destino</p> </td> <td> <p>C</p> </td> <td> <p>002</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>DT_INI</p> </td> <td> <p>Data Inicial a que a apuração se refere</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>DT_FIN</p> </td> <td> <p>Data Final a que a apuração se refere</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E300" | C | 004 | - |
+| 02 | UF | Sigla da unidade da federação a que se refere a apuração do ICMS Diferencial de Alíquota da UF de Origem/Destino | C | 002 | - |
+| 03 | DT\_INI | Data Inicial a que a apuração se refere | N | 008\* | - |
+| 04 | DT\_FIN | Data Final a que a apuração se refere | N | 008\* | - |
 
 Nível hierárquico - 2
 
@@ -93,7 +125,22 @@ Ocorrência - 1:1
 
 **REGISTRO E310**: APURAÇÃO DO ICMS DIFERENCIAL DE ALÍQUOTA – UF ORIGEM/DESTINO EC 87/15
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E310"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>IND_MOV_DIFAL</p> </td> <td> <p>Indicador de movimento:</p> <p>0 – Sem operações com ICMS Diferencial de Alíquota da UF de Origem/Destino</p> <p>1 – Com operações de ICMS Diferencial de Alíquota da UF de Origem/Destino</p> <p> </p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>VL_SLD_CRED_ANT_DIFAL</p> </td> <td> <p>Valor do "Saldo credor de período anterior – ICMS Diferencial de Alíquota da UF de Origem/Destino"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>VL_TOT_DEBITOS_DIFAL</p> </td> <td> <p>Valor total dos débitos por "Saídas e prestações com débito do ICMS referente ao diferencial de alíquota devido à UF do Remetente/Destinatário"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>VL_OUT_DEB_DIFAL</p> </td> <td> <p>Valor Total dos ajustes "Outros débitos ICMS Diferencial de Alíquota da UF de Origem/Destino" " e “Estorno de créditos ICMS Diferencial de Alíquota da UF de Origem/Destino”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>VL_TOT_DEB_FCP</p> </td> <td> <p>Valor total dos débitos FCP por "Saídas e prestações”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>VL_TOT_CREDITOS_DIFAL</p> </td> <td> <p>Valor total dos créditos do ICMS referente ao diferencial de alíquota devido à UF dos Remetente/ Destinatário</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>VL_TOT_CRED_FCP</p> </td> <td> <p>Valor total dos créditos FCP por Entradas</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>VL_OUT_CRED_DIFAL</p> </td> <td> <p>Valor total de Ajustes "Outros créditos ICMS Diferencial de Alíquota da UF de Origem/Destino" e “Estorno de débitos ICMS Diferencial de Alíquota da UF de Origem/Destino”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>VL_SLD_DEV_ANT_DIFAL</p> </td> <td> <p>Valor total de Saldo devedor ICMS Diferencial de Alíquota da UF de Origem/Destino antes das deduções</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>VL_DEDUÇÕES_DIFAL</p> </td> <td> <p>Valor total dos ajustes "Deduções ICMS Diferencial de Alíquota da UF de Origem/Destino"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>VL_RECOL</p> </td> <td> <p>Valor recolhido ou a recolher referente a FCP e Imposto do Diferencial de Alíquota da UF de Origem/Destino (10-11)</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>VL_SLD_CRED_TRANSPORTAR</p> </td> <td> <p>Saldo credor a transportar para o período seguinte referente a FCP e Imposto do Diferencial de Alíquota da UF de Origem/Destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>DEB_ESP_DIFAL</p> </td> <td> <p>Valores recolhidos ou a recolher, extra-apuração.</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E310" | C | 004 | - |
+| 02 | IND\_MOV\_DIFAL | Indicador de movimento:<br>0 – Sem operações com ICMS Diferencial de Alíquota da UF de Origem/Destino<br>1 – Com operações de ICMS Diferencial de Alíquota da UF de Origem/Destino | C | - | - |
+| 03 | VL\_SLD\_CRED\_ANT\_DIFAL | Valor do "Saldo credor de período anterior – ICMS Diferencial de Alíquota da UF de Origem/Destino" | N | - | 02 |
+| 04 | VL\_TOT\_DEBITOS\_DIFAL | Valor total dos débitos por "Saídas e prestações com débito do ICMS referente ao diferencial de alíquota devido à UF do Remetente/Destinatário" | N | - | 02 |
+| 05 | VL\_OUT\_DEB\_DIFAL | Valor Total dos ajustes "Outros débitos ICMS Diferencial de Alíquota da UF de Origem/Destino" " e “Estorno de créditos ICMS Diferencial de Alíquota da UF de Origem/Destino” | N | - | 02 |
+| 06 | VL\_TOT\_DEB\_FCP | Valor total dos débitos FCP por "Saídas e prestações” | N | - | 02 |
+| 07 | VL\_TOT\_CREDITOS\_DIFAL | Valor total dos créditos do ICMS referente ao diferencial de alíquota devido à UF dos Remetente/ Destinatário | N | - | 02 |
+| 8 | VL\_TOT\_CRED\_FCP | Valor total dos créditos FCP por Entradas | N | - | 02 |
+| 9 | VL\_OUT\_CRED\_DIFAL | Valor total de Ajustes "Outros créditos ICMS Diferencial de Alíquota da UF de Origem/Destino" e “Estorno de débitos ICMS Diferencial de Alíquota da UF de Origem/Destino” | N | - | 02 |
+| 10 | VL\_SLD\_DEV\_ANT\_DIFAL | Valor total de Saldo devedor ICMS Diferencial de Alíquota da UF de Origem/Destino antes das deduções | N | - | 02 |
+| 11 | VL\_DEDUÇÕES\_DIFAL | Valor total dos ajustes "Deduções ICMS Diferencial de Alíquota da UF de Origem/Destino" | N | - | 02 |
+| 12 | VL\_RECOL | Valor recolhido ou a recolher referente a FCP e Imposto do Diferencial de Alíquota da UF de Origem/Destino (10-11) | N | - | 02 |
+| 13 | VL\_SLD\_CRED\_TRANSPORTAR | Saldo credor a transportar para o período seguinte referente a FCP e Imposto do Diferencial de Alíquota da UF de Origem/Destino | N | - | 02 |
+| 14 | DEB\_ESP\_DIFAL | Valores recolhidos ou a recolher, extra-apuração. | N | - | 02 |
 
 Nível hierárquico – 3
 
@@ -101,7 +148,12 @@ Ocorrência – um (por período)
 
 **REGISTRO E311**: AJUSTE/BENEFÍCIO/INCENTIVO DA APURAÇÃO DO ICMS DIFERENCIAL DE ALÍQUOTA UF ORIGEM/DESTINO EC 87/15
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E311"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_AJ_APUR</p> </td> <td> <p>Código do ajuste da apuração e dedução, conforme a Tabela indicada no item 5.1.1</p> </td> <td> <p>C</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>DESCR_COMPL_AJ</p> </td> <td> <p>Descrição complementar do ajuste da apuração</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>VL_AJ_APUR</p> </td> <td> <p>Valor do ajuste da apuração</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E311" | C | 004 | - |
+| 02 | COD\_AJ\_APUR | Código do ajuste da apuração e dedução, conforme a Tabela indicada no item 5.1.1 | C | 008\* | - |
+| 03 | DESCR\_COMPL\_AJ | Descrição complementar do ajuste da apuração | C | - | - |
+| 04 | VL\_AJ\_APUR | Valor do ajuste da apuração | N | - | 02 |
 
 Nível hierárquico - 4
 
@@ -109,7 +161,14 @@ Ocorrência – 1:N
 
 **REGISTRO E312**: INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO ICMS DIFERENCIAL DE ALÍQUOTA UF ORIGEM/DESTINO EC 87/15
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E312"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>NUM_DA</p> </td> <td> <p>Número do documento de arrecadação estadual, se houver</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>NUM_PROC</p> </td> <td> <p>Número do processo ao qual o ajuste está vinculado, se houver</p> </td> <td> <p>C</p> </td> <td> <p>015</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>IND_PROC</p> </td> <td> <p>Indicador da origem do processo:</p> <p>0- Sefaz;</p> <p>1- Justiça Federal;</p> <p>2- Justiça Estadual;</p> <p>9- Outros</p> </td> <td> <p>C</p> </td> <td> <p>001*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>PROC</p> </td> <td> <p>Descrição resumida do processo que embasou o lançamento</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>TXT_COMPL</p> </td> <td> <p>Descrição complementar</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E312" | C | 004 | - |
+| 02 | NUM\_DA | Número do documento de arrecadação estadual, se houver | C | - | - |
+| 03 | NUM\_PROC | Número do processo ao qual o ajuste está vinculado, se houver | C | 015 | - |
+| 04 | IND\_PROC | Indicador da origem do processo:<br>0- Sefaz;<br>1- Justiça Federal;<br>2- Justiça Estadual;<br>9- Outros | C | 001\* | - |
+| 05 | PROC | Descrição resumida do processo que embasou o lançamento | C | - | - |
+| 06 | TXT\_COMPL | Descrição complementar | C | - | - |
 
 Nível hierárquico - 5
 
@@ -117,7 +176,18 @@ Ocorrência – 1:N
 
 **REGISTRO E313**: INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO ICMS DIFERENCIAL DE ALÍQUOTA UF ORIGEM/DESTINO EC 87/15 IDENTIFICAÇÃO DOS DOCUMENTOS FISCAIS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E313"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_PART</p> </td> <td> <p>Código do participante (campo 02 do Registro 0150):</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>COD_MOD</p> </td> <td> <p>Código do modelo do documento fiscal, conforme a Tabela 4.1.1</p> </td> <td> <p>C</p> </td> <td> <p>002*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>SER</p> </td> <td> <p>Série do documento fiscal</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>SUB</p> </td> <td> <p>Subserie do documento fiscal</p> </td> <td> <p>N</p> </td> <td> <p>003</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>NUM_DOC</p> </td> <td> <p>Número do documento fiscal</p> </td> <td> <p>N</p> </td> <td> <p>009</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>CHV_DOCe</p> </td> <td> <p>Chave do Documento Eletônico</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>DT_DOC</p> </td> <td> <p>Data da emissão do documento fiscal</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>COD_ITEM</p> </td> <td> <p>Código do item (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>VL_AJ_ITEM</p> </td> <td> <p>Valor do ajuste para a operação/item</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E313" | C | 004 | - |
+| 02 | COD\_PART | Código do participante (campo 02 do Registro 0150): | C | 060 | - |
+| 03 | COD\_MOD | Código do modelo do documento fiscal, conforme a Tabela 4.1.1 | C | 002\* | - |
+| 04 | SER | Série do documento fiscal | C | 004 | - |
+| 05 | SUB | Subserie do documento fiscal | N | 003 | - |
+| 06 | NUM\_DOC | Número do documento fiscal | N | 009 | - |
+| 07 | CHV\_DOCe | Chave do Documento Eletônico | N | 044\* | - |
+| 08 | DT\_DOC | Data da emissão do documento fiscal | N | 008\* | - |
+| 09 | COD\_ITEM | Código do item (campo 02 do Registro 0200) | C | 060 | - |
+| 10 | VL\_AJ\_ITEM | Valor do ajuste para a operação/item | N | - | 02 |
 
 Nível hierárquico - 5
 
@@ -125,7 +195,18 @@ Ocorrência – 1:N
 
 **REGISTRO E316**: OBRIGAÇÕES DO ICMS RECOLHIDO OU A RECOLHER – DIFERENCIAL DE ALÍQUOTA UF ORIGEM/DESTINO EC 87/15
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E316"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_OR</p> </td> <td> <p>Código da obrigação recolhida ou a recolher, conforme a Tabela 5.4</p> </td> <td> <p>C</p> </td> <td> <p>003*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>VL_OR</p> </td> <td> <p>Valor da obrigação recolhida ou a recolher</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>DT_VCTO</p> </td> <td> <p>Data de vencimento da obrigação</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>COD_REC</p> </td> <td> <p>Código de receita referente à obrigação, próprio da unidade da federação da origem/destino, conforme legislação estadual.</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>NUM_PROC</p> </td> <td> <p>Número do processo ou auto de infração ao qual a obrigação está vinculada, se houver.</p> </td> <td> <p>C</p> </td> <td> <p>015</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>IND_PROC</p> </td> <td> <p>Indicador da origem do processo:</p> <p>0- SEFAZ;</p> <p>1- Justiça Federal;</p> <p>2- Justiça Estadual;</p> <p>9- Outros</p> </td> <td> <p>C</p> </td> <td> <p>001*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>PROC</p> </td> <td> <p>Descrição resumida do processo que embasou o lançamento</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>TXT_COMPL</p> </td> <td> <p>Descrição complementar das obrigações recolhidas ou a recolher.</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>MES_REF*</p> </td> <td> <p>Informe o mês de referência no formato “mmaaaa”</p> </td> <td> <p>N</p> </td> <td> <p>006*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E316" | C | 004 | - |
+| 02 | COD\_OR | Código da obrigação recolhida ou a recolher, conforme a Tabela 5.4 | C | 003\* | - |
+| 03 | VL\_OR | Valor da obrigação recolhida ou a recolher | N | - | 02 |
+| 04 | DT\_VCTO | Data de vencimento da obrigação | N | 008\* | - |
+| 05 | COD\_REC | Código de receita referente à obrigação, próprio da unidade da federação da origem/destino, conforme legislação estadual. | C | - | - |
+| 06 | NUM\_PROC | Número do processo ou auto de infração ao qual a obrigação está vinculada, se houver. | C | 015 | - |
+| 07 | IND\_PROC | Indicador da origem do processo:<br>0- SEFAZ;<br>1- Justiça Federal;<br>2- Justiça Estadual;<br>9- Outros | C | 001\* | - |
+| 08 | PROC | Descrição resumida do processo que embasou o lançamento | C | - | - |
+| 09 | TXT\_COMPL | Descrição complementar das obrigações recolhidas ou a recolher. | C | - | - |
+| 10 | MES\_REF\* | Informe o mês de referência no formato “mmaaaa” | N | 006\* | - |
 
 Nível hierárquico - 4
 

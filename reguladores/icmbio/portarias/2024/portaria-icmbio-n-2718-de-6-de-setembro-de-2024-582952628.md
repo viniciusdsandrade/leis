@@ -189,7 +189,11 @@ II - docentes e funcionários: 5 (cinco) materiais por vez, sendo títulos e vol
 
 **Parágrafo único.** O quadro abaixo resume as informações sobre empréstimo de materiais da biblioteca.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias de usuário</p></td>      <td rowspan="1" colspan="1"><p>Materiais (quantidade)</p></td>      <td rowspan="1" colspan="1"><p>Tempo de Empréstimo (dias)</p></td>      <td rowspan="1" colspan="1"><p>Renovações (quantidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Docentes</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| Categorias de usuário | Materiais (quantidade) | Tempo de Empréstimo (dias) | Renovações (quantidade) |
+| --- | --- | --- | --- |
+| Alunos Pós-Graduação | 3 | 15 | 3 |
+| Docentes | 5 | 15 | 3 |
+| Funcionários | 5 | 15 | 3 |
 
 **Art. 25.** O empréstimo poderá ser renovado até 3 (três) vezes consecutivas, desde que não haja pedido de reserva da obra, ou que esta não tenha sido indicada para trabalho ou prova dentro da programação curricular da escola.
 
@@ -225,9 +229,13 @@ II - docentes e funcionários: 5 (cinco) materiais por vez, sendo títulos e vol
 
 CONTROLE DE VERSÃO DO REGIMENTO INTERNO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Natureza da alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>09/09/2024</p></td>      <td rowspan="1" colspan="1"><p>Primeira versão</p></td>     </tr>    </tbody>   </table>
+| Versão | Data | Natureza da alteração |
+| --- | --- | --- |
+| 01 | 09/09/2024 | Primeira versão |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Aprovação</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biblioteca da ACADEBio</p></td>      <td rowspan="1" colspan="1"><p>09/09/2024</p></td>      <td rowspan="1" colspan="1"><p>DIPLAN</p></td>      <td rowspan="1" colspan="1"><p>09/09/2024</p></td>     </tr>    </tbody>   </table>
+| Elaboração | Data | Aprovação | Data |
+| --- | --- | --- | --- |
+| Biblioteca da ACADEBio | 09/09/2024 | DIPLAN | 09/09/2024 |
 
 ## ANEXO II — POLÍTICA DE DESENVOLVIMENTO DO ACERVO: SELEÇÃO, ATUALIZAÇÃO, AQUISIÇÃO E DESCARTE DA BIBLIOTECA CARLOS DE GIOVANNI
 
@@ -561,14 +569,68 @@ APÊNDICE B
 
 RELATÓRIO DE ADEQUAÇÃO DE BIBLIOGRAFIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Curso:</p></td>      <td rowspan="1" colspan="2"><p>Modalidade:</p></td>      <td rowspan="1" colspan="2"><p>Vagas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Unidade curricular:</p></td>      <td rowspan="1" colspan="3"><p>Carga horária total:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Conhecimentos básicos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Objetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Ementa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Bibliografia básica:</p></td>      <td rowspan="1" colspan="1"><p>Acervo Biblioteca</p></td>      <td rowspan="1" colspan="1"><p>Nº de ex.</p></td>      <td rowspan="1" colspan="1"><p>Adquirir ex.</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Justificativa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Bibliografia complementar:</p></td>      <td rowspan="1" colspan="1"><p>Acervo Biblioteca</p></td>      <td rowspan="1" colspan="1"><p>Nº de ex.</p></td>      <td rowspan="1" colspan="1"><p>Adquirir ex.</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Justificativa:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Curso:</td><td colspan="2">Modalidade:</td><td colspan="2">Vagas:</td></tr>
+<tr><td colspan="3">Unidade curricular:</td><td colspan="3">Carga horária total:</td></tr>
+<tr><td colspan="6">Conhecimentos básicos:</td></tr>
+<tr><td colspan="6">Objetivo:</td></tr>
+<tr><td colspan="6">Ementa:</td></tr>
+<tr><td></td><td>Bibliografia básica:</td><td>Acervo Biblioteca</td><td>Nº de ex.</td><td>Adquirir ex.</td><td>Observação</td></tr>
+<tr><td>Título 1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Título 2</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Título 3</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="6">Justificativa:</td></tr>
+<tr><td></td><td>Bibliografia complementar:</td><td>Acervo Biblioteca</td><td>Nº de ex.</td><td>Adquirir ex.</td><td>Observação</td></tr>
+<tr><td>Título 1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Título 2</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Título 3</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="6">Justificativa:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Parecer do NDE</p></td>      <td rowspan="1" colspan="1"><p>Deferido</p></td>      <td rowspan="1" colspan="1"><p>Indeferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Recomendações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Ata da Reunião:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinaturas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Coordenação do Curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Membro do NDE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Membro do NDE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Membro do NDE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Membro do NDE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Membro do NDE:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Parecer do NDE</td><td>Deferido</td><td>Indeferido</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Recomendações:</td></tr>
+<tr><td colspan="3">Ata da Reunião:</td></tr>
+<tr><td colspan="3">Assinaturas:</td></tr>
+<tr><td colspan="3">Coordenação do Curso:</td></tr>
+<tr><td colspan="3">Membro do NDE:</td></tr>
+<tr><td colspan="3">Membro do NDE:</td></tr>
+<tr><td colspan="3">Membro do NDE:</td></tr>
+<tr><td colspan="3">Membro do NDE:</td></tr>
+<tr><td colspan="3">Membro do NDE:</td></tr>
+</table>
 
 APÊNDICE C
 
 LISTA DE DESCARTE DE PUBLICAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>Nº DE TOMBO</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO DA BASE SOPHIA</p></td>      <td rowspan="1" colspan="5"><p>CRITÉRIO</p></td>      <td rowspan="1" colspan="2"><p>DESTINO</p></td>      <td rowspan="1" colspan="1"><p>DATA DO DESCARTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>IN</p></td>      <td rowspan="1" colspan="1"><p>DES</p></td>      <td rowspan="1" colspan="1"><p>CF</p></td>      <td rowspan="1" colspan="1"><p>DU</p></td>      <td rowspan="1" colspan="1"><p>OT</p></td>      <td rowspan="1" colspan="1"><p>DO</p></td>      <td rowspan="1" colspan="1"><p>DC</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>Nº DE TOMBO</td><td>REGISTRO DA BASE SOPHIA</td><td colspan="5">CRITÉRIO</td><td colspan="2">DESTINO</td><td>DATA DO DESCARTE</td></tr>
+<tr><td></td><td></td><td></td><td>IN</td><td>DES</td><td>CF</td><td>DU</td><td>OT</td><td>DO</td><td>DC</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>LEGENDAS UTILIZADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INADEQUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IN</p></td>      <td rowspan="1" colspan="1"><p>DOAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESATUALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DES</p></td>      <td rowspan="1" colspan="1"><p>DESCARTE</p></td>      <td rowspan="1" colspan="1"><p>DC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONDIÇÕES FÍSICAS</p></td>      <td rowspan="1" colspan="1"><p>CF</p></td>      <td rowspan="1" colspan="1"><p>OUTROS</p></td>      <td rowspan="1" colspan="1"><p>OT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DUPLICATAS</p></td>      <td rowspan="1" colspan="1"><p>DU</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">LEGENDAS UTILIZADAS</td></tr>
+<tr><td>INADEQUAÇÃO</td><td>IN</td><td>DOAÇÃO</td><td>DO</td></tr>
+<tr><td>DESATUALIZAÇÃO</td><td>DES</td><td>DESCARTE</td><td>DC</td></tr>
+<tr><td>CONDIÇÕES FÍSICAS</td><td>CF</td><td>OUTROS</td><td>OT</td></tr>
+<tr><td>DUPLICATAS</td><td>DU</td><td></td><td></td></tr>
+</table>

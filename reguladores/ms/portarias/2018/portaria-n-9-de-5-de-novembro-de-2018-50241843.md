@@ -31,17 +31,25 @@ Considerando o constante dos autos do processo nº 25000.187663/2018-98, resolve
 
 Unimed Ji-Paraná Cooperativa de Trabalho Médico - ANS 347507
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Fernanda Tavares Frisso</p></td><td><p>055.190.061-05</p></td><td><p>COREN-RO 551.344</p></td></tr><tr><td><p>Isabele Ferreira Lisboa</p></td><td><p>023.990.222-03</p></td><td><p>COREN-RO 550.086</p></td></tr><tr><td><p>Monise Louise Vieira de Oliveira</p></td><td><p>926.816.892-87</p></td><td><p>COREN-RO 553.147</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Fernanda Tavares Frisso | 055.190.061-05 | COREN-RO 551.344 |
+| Isabele Ferreira Lisboa | 023.990.222-03 | COREN-RO 550.086 |
+| Monise Louise Vieira de Oliveira | 926.816.892-87 | COREN-RO 553.147 |
 
 Postal Saúde - Caixa de Assistência e Saúde dos Empregados dos Correios - ANS 41913-3
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Cláudia Ramos de Miranda</p></td><td><p>981.801.691-20</p></td><td><p>CRM- DF 015771</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Cláudia Ramos de Miranda | 981.801.691-20 | CRM- DF 015771 |
 
 **Art. 2º** - Descadastrar o profissional de saúde, como auditor da Operadora de Planos e Seguros de Saúde.
 
 Unimed-Rio Cooperativa de Trabalho Médico do Rio de Janeiro Ltda - ANS 39332-1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Aline de Souza Boechat</p></td><td><p>072.217.827-17</p></td><td><p>CRM- RJ 5268705-7</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Aline de Souza Boechat | 072.217.827-17 | CRM- RJ 5268705-7 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

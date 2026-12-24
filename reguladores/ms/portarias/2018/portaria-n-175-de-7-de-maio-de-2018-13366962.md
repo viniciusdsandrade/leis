@@ -29,4 +29,9 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000054684/2018-28</p></td><td><p>ALINE KARIN MELLO</p></td><td><p>1501308</p></td><td><p>PA</p></td><td><p>BELTERRA</p></td></tr><tr><td><p>25000012968/2018-47</p></td><td><p>ANA PAULA COELHO MUNIZ</p></td><td><p>3300854</p></td><td><p>RJ</p></td><td><p>BELFORD ROXO</p></td></tr><tr><td><p>25000012921/2018-83</p></td><td><p>DELFINO QUEIROZ FILHO</p></td><td><p>2902235</p></td><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td></tr><tr><td><p>25000012458/2018-70</p></td><td><p>VIVALDO JESUS SENA FARIAS</p></td><td><p>2500367</p></td><td><p>PB</p></td><td><p>BAIA DA TRAICAO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000054684/2018-28 | ALINE KARIN MELLO | 1501308 | PA | BELTERRA |
+| 25000012968/2018-47 | ANA PAULA COELHO MUNIZ | 3300854 | RJ | BELFORD ROXO |
+| 25000012921/2018-83 | DELFINO QUEIROZ FILHO | 2902235 | BA | FEIRA DE SANTANA |
+| 25000012458/2018-70 | VIVALDO JESUS SENA FARIAS | 2500367 | PB | BAIA DA TRAICAO |

@@ -27,7 +27,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>OBS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>26.042.036/0001-21</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos produtores rurais de Ibiá</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| ITEM | CNPJ | RAZÃO SOCIAL | OBS |
+| --- | --- | --- | --- |
+| 3 | 26.042.036/0001-21 | Sindicato dos produtores rurais de Ibiá | - |
 
 ".
 

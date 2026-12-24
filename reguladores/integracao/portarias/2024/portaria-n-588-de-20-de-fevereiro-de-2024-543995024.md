@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>São Miguel das Matas</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>      <td rowspan="1" colspan="1"><p>01/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028427/2024-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Monte Santo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>743</p></td>      <td rowspan="1" colspan="1"><p>25/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028107/2024-45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Muquém do São Francisco</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>27/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028408/2024-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Dário Meira</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>28/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028549/2024-91</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | São Miguel das Matas | Chuvas Intensas - 1.3.2.1.4 | 003 | 01/02/2024 | 59051.028427/2024-03 |
+| BA | Monte Santo | Estiagem - 1.4.1.1.0 | 743 | 25/12/2023 | 59051.028107/2024-45 |
+| BA | Muquém do São Francisco | Chuvas Intensas - 1.3.2.1.4 | 118 | 27/01/2024 | 59051.028408/2024-79 |
+| BA | Dário Meira | Chuvas Intensas - 1.3.2.1.4 | 002 | 28/01/2024 | 59051.028549/2024-91 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

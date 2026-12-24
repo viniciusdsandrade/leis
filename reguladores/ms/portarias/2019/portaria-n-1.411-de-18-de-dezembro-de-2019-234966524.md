@@ -37,7 +37,15 @@ RIM: 24.08
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 99 AL 01</p></td></tr><tr><td><p>I - denominação: Hospital Veredas/Fundação Hospital da Agro Indústria de Açúcar e do Álcool de Alagoas</p></td></tr><tr><td><p>II - CNPJ: 12.291.290/0001-59</p></td></tr><tr><td><p>III - CNES: 2006448</p></td></tr><tr><td><p>IV - endereço: Avenida Fernandes Lima, S/N, Bairro: Farol, Maceió/AL, CEP: 57.050-000.</p></td></tr></table>
+Nº do SNT: 2 01 99 AL 01
+
+I - denominação: Hospital Veredas/Fundação Hospital da Agro Indústria de Açúcar e do Álcool de Alagoas
+
+II - CNPJ: 12.291.290/0001-59
+
+III - CNES: 2006448
+
+IV - endereço: Avenida Fernandes Lima, S/N, Bairro: Farol, Maceió/AL, CEP: 57.050-000.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,19 @@ RIM: 24.08
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 99 AL 01</p></td></tr><tr><td><p>I - responsável técnico: Agenor Antônio Barros da Silva, nefrologista, CRM 36996;</p></td></tr><tr><td><p>II - membro: Fernando Antônio Melro Silva da Ressurreição, nefrologista, CRM 3050;</p></td></tr><tr><td><p>III - membro: Rafael Fernandes Vanderlei Vasco, nefrologista, CRM 5846;</p></td></tr><tr><td><p>IV - membro: Yuri Afonso Ferreira, urologista, CRM 4732;</p></td></tr><tr><td><p>V - membro: José Araújo Silva Júnior, urologista, CRM 3116;</p></td></tr><tr><td><p>VI - membro: Guilherme Benjamin Brandão Pitta, cirurgião vascular, CRM 2718.</p></td></tr></table>
+Nº do SNT: 1 01 99 AL 01
+
+I - responsável técnico: Agenor Antônio Barros da Silva, nefrologista, CRM 36996;
+
+II - membro: Fernando Antônio Melro Silva da Ressurreição, nefrologista, CRM 3050;
+
+III - membro: Rafael Fernandes Vanderlei Vasco, nefrologista, CRM 5846;
+
+IV - membro: Yuri Afonso Ferreira, urologista, CRM 4732;
+
+V - membro: José Araújo Silva Júnior, urologista, CRM 3116;
+
+VI - membro: Guilherme Benjamin Brandão Pitta, cirurgião vascular, CRM 2718.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -53,7 +73,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SERGIPE
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 19 SE 04</p></td></tr><tr><td><p>I - responsável técnico: José Antônio dos Santos, oftalmologista, CRM 1852.</p></td></tr></table>
+Nº do SNT: 1 11 19 SE 04
+
+I - responsável técnico: José Antônio dos Santos, oftalmologista, CRM 1852.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -61,7 +83,13 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 17 SP 29</p></td></tr><tr><td><p>I - responsável técnico: Fernando Callera, hematologista e hemoterapeuta, CRM 74971;</p></td></tr><tr><td><p>II - membro: Evandro Secchi Rosa, hematologista e hemoterapeuta, CRM 87757;</p></td></tr><tr><td><p>III - membro: Pablo Hernesto Tarram Via, hematologista e hemoterapeuta, CRM 164535.</p></td></tr></table>
+Nº do SNT: 1 21 17 SP 29
+
+I - responsável técnico: Fernando Callera, hematologista e hemoterapeuta, CRM 74971;
+
+II - membro: Evandro Secchi Rosa, hematologista e hemoterapeuta, CRM 87757;
+
+III - membro: Pablo Hernesto Tarram Via, hematologista e hemoterapeuta, CRM 164535.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -69,7 +97,19 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 17 RJ 76</p></td></tr><tr><td><p>I - responsável técnico: Renato Torres Gonçalves, nefrologista, CRM 52410450;</p></td></tr><tr><td><p>II - membro: José Monteiro Sad Pereira, urologista, CRM 52459998;</p></td></tr><tr><td><p>III - membro: Hermógenes Petean Filho, cirurgião vascular, CRM 52189658;</p></td></tr><tr><td><p>IV - membro: Marilúcia da Rocha Teixeira Gonçalves, nefrologista, CRM 52476324;</p></td></tr><tr><td><p>V - membro: Breno França Vieira, cirurgião vascular, CRM 52760641;</p></td></tr><tr><td><p>VI - membro: Rodrigo Augusto Raymundo Silva, cirurgião vascular, CRM 52749613.</p></td></tr></table>
+Nº do SNT: 1 01 17 RJ 76
+
+I - responsável técnico: Renato Torres Gonçalves, nefrologista, CRM 52410450;
+
+II - membro: José Monteiro Sad Pereira, urologista, CRM 52459998;
+
+III - membro: Hermógenes Petean Filho, cirurgião vascular, CRM 52189658;
+
+IV - membro: Marilúcia da Rocha Teixeira Gonçalves, nefrologista, CRM 52476324;
+
+V - membro: Breno França Vieira, cirurgião vascular, CRM 52760641;
+
+VI - membro: Rodrigo Augusto Raymundo Silva, cirurgião vascular, CRM 52749613.
 
 **Art. 6º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -27,4 +27,10 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td></tr><tr><td><p>304.126.922-87</p></td><td><p>Elielson Ribeiro De Sales</p></td></tr><tr><td><p>821.663.404-82</p></td><td><p>Iran Rodrigues De Oliveira</p></td></tr><tr><td><p>640.039.222-04</p></td><td><p>Sebastião Da Cruz Silva</p></td></tr><tr><td><p>397.855.640-53</p></td><td><p>Temis Regina Jacques Bohrer</p></td></tr><tr><td><p>648.404.923-87</p></td><td><p>Welberth Santos Ferreira</p></td></tr></table>
+| CPF | NOME |
+| --- | --- |
+| 304.126.922-87 | Elielson Ribeiro De Sales |
+| 821.663.404-82 | Iran Rodrigues De Oliveira |
+| 640.039.222-04 | Sebastião Da Cruz Silva |
+| 397.855.640-53 | Temis Regina Jacques Bohrer |
+| 648.404.923-87 | Welberth Santos Ferreira |

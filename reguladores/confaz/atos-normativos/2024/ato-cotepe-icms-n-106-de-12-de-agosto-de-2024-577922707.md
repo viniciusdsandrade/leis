@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Pern
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>41777706000737</p></td>      <td rowspan="1" colspan="1"><p>103174060</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MATARIPE S.A</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 40 | PE | 41777706000737 | 103174060 | REFINARIA DE MATARIPE S.A |
 
 ".
 

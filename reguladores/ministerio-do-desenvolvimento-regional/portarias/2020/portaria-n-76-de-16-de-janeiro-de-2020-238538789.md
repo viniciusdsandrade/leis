@@ -23,7 +23,24 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTA, no uso da comp
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Aracati</p></td></tr><tr><td><p>2</p></td><td><p>Assaré</p></td></tr><tr><td><p>3</p></td><td><p>Cascavel</p></td></tr><tr><td><p>4</p></td><td><p>Caucaia</p></td></tr><tr><td><p>5</p></td><td><p>Cedro</p></td></tr><tr><td><p>6</p></td><td><p>Choró</p></td></tr><tr><td><p>7</p></td><td><p>Crateús</p></td></tr><tr><td><p>8</p></td><td><p>Crato</p></td></tr><tr><td><p>9</p></td><td><p>Iguatu</p></td></tr><tr><td><p>10</p></td><td><p>Madalena</p></td></tr><tr><td><p>11</p></td><td><p>Ocara</p></td></tr><tr><td><p>12</p></td><td><p>Palmácia</p></td></tr><tr><td><p>13</p></td><td><p>Quixelô</p></td></tr><tr><td><p>14</p></td><td><p>Tabuleiro do Norte</p></td></tr><tr><td><p>15</p></td><td><p>Tamboril</p></td></tr><tr><td><p>16</p></td><td><p>Tauá</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Aracati |
+| 2 | Assaré |
+| 3 | Cascavel |
+| 4 | Caucaia |
+| 5 | Cedro |
+| 6 | Choró |
+| 7 | Crateús |
+| 8 | Crato |
+| 9 | Iguatu |
+| 10 | Madalena |
+| 11 | Ocara |
+| 12 | Palmácia |
+| 13 | Quixelô |
+| 14 | Tabuleiro do Norte |
+| 15 | Tamboril |
+| 16 | Tauá |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

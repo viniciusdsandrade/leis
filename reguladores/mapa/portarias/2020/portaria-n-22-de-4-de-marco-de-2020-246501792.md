@@ -25,7 +25,9 @@ O Secretário Adjunto de Inovação, Desenvolvimento Rural e Irrigação, no uso
 
 **Art. 3°** A manifestação de que trata o artigo 2° desta Portaria deve ser apresentada no formato de planilha editável, conforme exemplo abaixo, devendo ser enviada para o e-mail: artesanal.cgpa@agricultura.gov.br.
 
-<table><tr></tr><tr><td><p>Identificação do artigo, parágrafo, inciso e alínea</p></td><td><p>Texto atual</p></td><td><p>Proposta de alteração ou inclusão</p></td><td><p>Justificativa técnica e legal para a alteração</p></td><td><p>Dados do Contribuinte</p></td></tr><tr><td><p>XXXXXXXXXXX</p></td><td><p>XXXXXXX</p></td><td><p>XXXXXXXX</p></td><td><p>XXXXXXXXXXX</p></td><td><p>XXXXXXXXXXX</p></td></tr></table>
+| Identificação do artigo, parágrafo, inciso e alínea | Texto atual | Proposta de alteração ou inclusão | Justificativa técnica e legal para a alteração | Dados do Contribuinte |
+| --- | --- | --- | --- | --- |
+| XXXXXXXXXXX | XXXXXXX | XXXXXXXX | XXXXXXXXXXX | XXXXXXXXXXX |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a observância aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

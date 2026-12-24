@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3652/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3652/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3652"
-sha256_texto: "164f869fbf724c18489c9ae94f1de6bbee1f00b986ae32416a6d3aa271f4c120"
+sha256_texto: "14a4313626b3265078b838e3ac814dc1849b22770ab88f54e61795059796abd8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 11, de 28 de fevereiro de 2008
@@ -27,7 +27,9 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Vigência I Maço Belt 27/9/2007
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>Belt</p>          <div>          </div>        </td>        <td>          <p>27/9/2007</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Vigência |
+| --- | --- | --- | --- |
+| I | Maço | Belt | 27/9/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

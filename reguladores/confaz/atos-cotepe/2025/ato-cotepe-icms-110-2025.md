@@ -29,7 +29,16 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>SP</p> </td> <td> <p>61.409.892/0001-73</p> </td> <td> <p>101.156.938.111</p> </td> <td> <p>COMPANHIA BRASILEIRA DE ALUMÍNIO</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>SP</p> </td> <td> <p>16.404.287/0927-69</p> </td> <td> <p>454.966.714.114</p> </td> <td> <p>SUZANO S.A.</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>SP</p> </td> <td> <p>16.404.287/0047-38</p> </td> <td> <p>672.002.291.110</p> </td> <td> <p>SUZANO S.A.</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>SP</p> </td> <td> <p>16.404.287/0454-18</p> </td> <td> <p>392.299.989.115</p> </td> <td> <p>SUZANO S.A.</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>SP</p> </td> <td> <p>16.404.287/0156-91</p> </td> <td> <p>417.265.770.113</p> </td> <td> <p>SUZANO S.A.</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>SP</p> </td> <td> <p>01.410.577/0005-68</p> </td> <td> <p>687.164.441.110</p> </td> <td> <p>GUARDIAN DO BRASIL VIDROS PLANOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>29</td><td>SP</td><td>61.409.892/0001-73</td><td>101.156.938.111</td><td>COMPANHIA BRASILEIRA DE ALUMÍNIO</td></tr>
+<tr><td>30</td><td>SP</td><td>16.404.287/0927-69</td><td>454.966.714.114</td><td>SUZANO S.A.</td></tr>
+<tr><td>31</td><td>SP</td><td>16.404.287/0047-38</td><td>672.002.291.110</td><td>SUZANO S.A.</td></tr>
+<tr><td>32</td><td>SP</td><td>16.404.287/0454-18</td><td>392.299.989.115</td><td>SUZANO S.A.</td></tr>
+<tr><td>33</td><td>SP</td><td>16.404.287/0156-91</td><td>417.265.770.113</td><td>SUZANO S.A.</td></tr>
+<tr><td>34</td><td>SP</td><td>01.410.577/0005-68</td><td>687.164.441.110</td><td>GUARDIAN DO BRASIL VIDROS PLANOS LTDA</td></tr>
+</table>
 
 ”.
 

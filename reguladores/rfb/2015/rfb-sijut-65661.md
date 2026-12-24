@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65661/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65661/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65661"
-sha256_texto: "5c640cc96f88d1ffde9e6082e9775c9cfdc8a50701ddc700a7be68b5e3db0745"
+sha256_texto: "4fb4d82f2ec4b65e481e9f09b2a599b2e00d8e4ae7563c7db39399d914ae835b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PFO nº 11, de 29 de junho de 2015
@@ -41,4 +41,8 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.199.090/0001-66</p>  		</td>  		<td>  			<p>VINHO  			MOSCATEL ESPUMANTE VIZINI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.90</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.199.090/0001-66</p>  		</td>  		<td>  			<p>VINHO  			BRANCO ESPUMANTE NATURAL BRUT VIZINI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.383.695/0001-78</p>  		</td>  		<td>  			<p>GRAPPA  			- VINHEDO SOLIMAN</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 09.199.090/0001-66 | VINHO MOSCATEL ESPUMANTE VIZINI | De 671ml até 1000ml | 2204.10.90 | K |
+| 09.199.090/0001-66 | VINHO BRANCO ESPUMANTE NATURAL BRUT VIZINI | De 671ml até 1000ml | 2204.10.10 | L |
+| 16.383.695/0001-78 | GRAPPA - VINHEDO SOLIMAN | De 376ml até 670ml | 2208.20.00 | O |

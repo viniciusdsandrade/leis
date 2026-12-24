@@ -23,7 +23,12 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas a técnicos selecionados no âmbito do Edital 1/2022, listados no quadro abaixo, por um período de até 24 (vinte e quatro) meses, a contar de 02/09/2024, conforme disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de apoio a Pesquisa, Desenvolvimento e Inovação no Centro de Equipamentos de Alta Tecnologia do Inmetro, para uso Multiusuário - CEATIM, inserido nos laboratórios da Diretoria de Metrologia Científica, Industrial e Tecnologia (Dimci).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Evelyn de Freitas Guimarães</p></td>      <td rowspan="1" colspan="1"><p>DCT-2B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jessé Melo Batista</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Edimar Carneiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Aurélio Moreira de Carvalho</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Evelyn de Freitas Guimarães | DCT-2B 100% |
+| Jessé Melo Batista | DCT-3C 100% |
+| Luiz Edimar Carneiro | DCT-3C 100% |
+| Marcos Aurélio Moreira de Carvalho | DCT-3C 100% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

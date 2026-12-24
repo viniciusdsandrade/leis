@@ -25,7 +25,19 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>RUBRICAS</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTA</p></td>      <td rowspan="1" colspan="1"><p>ANULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010</p></td>      <td rowspan="1" colspan="1"><p>INDENIZAÇÕES TRABALHISTAS</p></td>      <td rowspan="1" colspan="1"><p>180.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>GÊNEROS DE ALIMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>33.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>12.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.09.001</p></td>      <td rowspan="1" colspan="1"><p>OUTROS MATERIAIS DE CONSUMO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>19.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>31.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>33.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.001</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO DESLOCAMENTO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15.500,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.1.1.01.01.010 | INDENIZAÇÕES TRABALHISTAS | 180.000,00 |  |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO |  | 13.000,00 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO |  | 33.600,00 |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA |  | 10.000,00 |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP. |  | 12.000,00 |
+| 6.3.1.3.01.09.001 | OUTROS MATERIAIS DE CONSUMO |  | 6.000,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES |  | 19.000,00 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES |  | 6.500,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS |  | 31.000,00 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS |  | 33.400,00 |
+| 6.3.1.3.02.06.001 | AUXÍLIO DESLOCAMENTO |  | 15.500,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

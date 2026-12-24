@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63915/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63915/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63915"
-sha256_texto: "01499d56b90e1e6e7d932bb0ce52d3a37ba1b2d50f4732604eba465147daa9b3"
+sha256_texto: "90239c297b900fbe55b00feb8122abf8b8185192d3796075c0b3b002f455d2fd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 25, de 6 de maio de 2015
@@ -35,4 +35,9 @@ NEWTON KLEBER DE ABREU JUNIOR
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.246.312/0001-78</p>  		</td>  		<td>  			<p>PIRAJA  			VELHA GUARDA SANTO GRAU</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (100ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.922.899/0001-98</p>  		</td>  		<td>  			<p>CORAÇÃO  			DE MINAS SUPREMA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.757.280/0001-17</p>  		</td>  		<td>  			<p>CACHAÇA  			DA PEDRA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml (500ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.757.280/0001-17</p>  		</td>  		<td>  			<p>CACHAÇA  			DA PEDRA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml ((670ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.246.312/0001-78 | PIRAJA VELHA GUARDA SANTO GRAU | De 671ml até 1000ml (100ml) | 2208.40.00 | Q |
+| 03.922.899/0001-98 | CORAÇÃO DE MINAS SUPREMA | De 671ml até 1000ml (750ml) | 2208.40.00 | Q |
+| 16.757.280/0001-17 | CACHAÇA DA PEDRA | De 376ml até 670ml (500ml) | 2208.40.00 | N |
+| 16.757.280/0001-17 | CACHAÇA DA PEDRA | De 376ml até 670ml ((670ml) | 2208.40.00 | N |

@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída do Anexo da Portaria nº 2.612/GM/MS, de 22 de agosto de 2018, a proposta do Município a seguir descrito.
 
-<table><tr></tr><tr><td><p>UF</p></td><td></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>GO</p></td><td></td><td><p>VALPARAISO DE GOIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>04786328000118017</p></td><td><p>37910003</p></td><td><p>725.000,00</p></td><td><p>725.000,00</p></td><td><p>10301201585810053</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | VALPARAISO DE GOIAS | FUNDO MUNICIPAL DE SAUDE | 04786328000118017 | 37910003 | 725.000,00 | 725.000,00 | 10301201585810053 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

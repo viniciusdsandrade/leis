@@ -27,7 +27,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 08: Departamento de Educação - Processo nº 23071.905589/2022-04 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LETHYCIA LOPES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>KEVIN LOPES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,53</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LETHYCIA LOPES PEREIRA | 8,02 |
+| 2º | KEVIN LOPES PEREIRA | 7,53 |
 
 2 - Edital nº 21/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 14: Departamento de Medicina - Processo nº 23071.907439/2022-09 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TIARA GROSSI ROCHA</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TIARA GROSSI ROCHA | 7,20 |
 
 3 - Edital nº 23/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 16: Departamento de Letras e Artes - Processo nº 23071.905303/2022-63 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>AGDA GABRIELLA ALVIM</p></td>      <td rowspan="1" colspan="1"><p>7,15</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | AGDA GABRIELLA ALVIM | 7,15 |
 
 4 - Edital nº 24/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +58,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 17: Departamento de Ginástica e Arte Corporal - Processo nº 23071.905021/2022-14 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CLAUDIA XAVIER CORREA</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CLAUDIA XAVIER CORREA | 7,60 |
 
 5 - Edital nº 26/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +68,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 19: Departamento de Energia Elétrica - Processo nº 23071.907413/2022-32 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME DE OLIVEIRA ALVES</p></td>      <td rowspan="1" colspan="1"><p>7,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANTÔNIO SOBRINHO CAMPOLINA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>7,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARIANA BRINATI ALTOMAR</p></td>      <td rowspan="1" colspan="1"><p>7,15</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GUILHERME DE OLIVEIRA ALVES | 7,26 |
+| 2º | ANTÔNIO SOBRINHO CAMPOLINA MARTINS | 7,18 |
+| 3º | MARIANA BRINATI ALTOMAR | 7,15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

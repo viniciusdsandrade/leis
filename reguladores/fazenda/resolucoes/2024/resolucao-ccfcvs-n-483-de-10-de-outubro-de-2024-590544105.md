@@ -33,14 +33,67 @@ Presidente do Conselho
 
 TABELA I - Orçamento do FCVS para o exercício 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICAS FCVS</p></td>      <td rowspan="1" colspan="1"><p>ORÇAMENTO 2025 (Valores em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>55.225.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arrecadações Contribuições:</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arrecadações Contribuições</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SPB</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento CVS - Lei 10.150/2000:</p></td>      <td rowspan="1" colspan="1"><p>55.124.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>4.617.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principal</p></td>      <td rowspan="1" colspan="1"><p>50.507.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento Devolução pelos Agentes Financeiros (AF) de Créditos Antecipados</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ressarcimento pelos AF de Custos Manutenção de Contrato</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>296.250.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamentos administrativos e judiciais FCVS</p></td>      <td rowspan="1" colspan="1"><p>6.450.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento em espécie na Novação - MP 2181/2001</p></td>      <td rowspan="1" colspan="1"><p>2.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de Administração FCVS</p></td>      <td rowspan="1" colspan="1"><p>287.500.000</p></td>     </tr>    </tbody>   </table>
+| RUBRICAS FCVS | ORÇAMENTO 2025 (Valores em R$) |
+| --- | --- |
+| RECEITAS | 55.225.400 |
+| Arrecadações Contribuições: | 400 |
+| Arrecadações Contribuições | 300 |
+| SPB | 100 |
+| Recebimento CVS - Lei 10.150/2000: | 55.124.000 |
+| Juros | 4.617.000 |
+| Principal | 50.507.000 |
+| Recebimento Devolução pelos Agentes Financeiros (AF) de Créditos Antecipados | 1.000 |
+| Ressarcimento pelos AF de Custos Manutenção de Contrato | 100.000 |
+| DESPESAS | 296.250.000 |
+| Pagamentos administrativos e judiciais FCVS | 6.450.000 |
+| Pagamento em espécie na Novação - MP 2181/2001 | 2.300.000 |
+| Taxa de Administração FCVS | 287.500.000 |
 
 TABELA II - Orçamento do FCVS Garantia para o exercício 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICAS FCVS GARANTIA</p></td>      <td rowspan="1" colspan="1"><p>ORÇAMENTO 2025 (Valores em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>7.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento de Contraprestações</p></td>      <td rowspan="1" colspan="1"><p>2.600.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento de Glosa</p></td>      <td rowspan="1" colspan="1"><p>5.200.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento de Parcelamento</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>1.473.618.994</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento Judicial às Seguradoras</p></td>      <td rowspan="1" colspan="1"><p>400.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamentos Despesas Judiciais MIP, DFI e PLD</p></td>      <td rowspan="1" colspan="1"><p>199.475.733</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acordos Judiciais - Prédios-caixão</p></td>      <td rowspan="1" colspan="1"><p>682.243.261</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamentos Administrativos de MIP e DFI</p></td>      <td rowspan="1" colspan="1"><p>1.900.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indenizações do Seguro de Crédito do SFH (PLD)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de Administração FCVS Garantia</p></td>      <td rowspan="1" colspan="1"><p>190.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração Ag. Financeiros ref. Parcelamentos</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração de Seguradoras ref. Parcelamentos</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração SUSEP ref. parcelamentos</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| RUBRICAS FCVS GARANTIA | ORÇAMENTO 2025 (Valores em R$) |
+| --- | --- |
+| RECEITAS | 7.800.000 |
+| Recebimento de Contraprestações | 2.600.000 |
+| Recebimento de Glosa | 5.200.000 |
+| Recebimento de Parcelamento | 0 |
+| DESPESAS | 1.473.618.994 |
+| Pagamento Judicial às Seguradoras | 400.000.000 |
+| Pagamentos Despesas Judiciais MIP, DFI e PLD | 199.475.733 |
+| Acordos Judiciais - Prédios-caixão | 682.243.261 |
+| Pagamentos Administrativos de MIP e DFI | 1.900.000 |
+| Indenizações do Seguro de Crédito do SFH (PLD) | 0 |
+| Taxa de Administração FCVS Garantia | 190.000.000 |
+| Remuneração Ag. Financeiros ref. Parcelamentos | 0 |
+| Remuneração de Seguradoras ref. Parcelamentos | 0 |
+| Remuneração SUSEP ref. parcelamentos | 0 |
 
 TABELA III - Reprogramação Orçamentária para o exercício 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>ORÇAMENTO APROVADO 2024* (Valores em R$)</p></td>      <td rowspan="1" colspan="1"><p>REPROGRAMAÇÃO 2024 (Valores em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RECEITAS DO FCVS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arrecadações Contribuições:</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arrecadações Contribuições</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SPB</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento CVS - Lei nº 10.150/2000:</p></td>      <td rowspan="1" colspan="1"><p>62.000.000</p></td>      <td rowspan="1" colspan="1"><p>56.588.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>12.000.000</p></td>      <td rowspan="1" colspan="1"><p>6.470.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principal</p></td>      <td rowspan="1" colspan="1"><p>50.000.000</p></td>      <td rowspan="1" colspan="1"><p>50.118.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento Devolução pelos Agentes Financeiros (AF) de Créditos Antecipados</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ressarcimento pelos AF de Custos Manutenção de Contrato</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DESPESAS DO FCVS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamentos administrativos e judiciais FCVS</p></td>      <td rowspan="1" colspan="1"><p>1.020.000</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento em espécie na Novação - MP 2181/2001</p></td>      <td rowspan="1" colspan="1"><p>20.000.000</p></td>      <td rowspan="1" colspan="1"><p>21.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RECEITAS DO FCVS GARANTIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento de Contraprestações</p></td>      <td rowspan="1" colspan="1"><p>3.025.000</p></td>      <td rowspan="1" colspan="1"><p>2.700.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento de Glosa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DESPESAS DO FCVS GARANTIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento Judicial às Seguradoras</p></td>      <td rowspan="1" colspan="1"><p>508.000.000</p></td>      <td rowspan="1" colspan="1"><p>290.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamentos Despesas Judiciais MIP, DFI e PLD</p></td>      <td rowspan="1" colspan="1"><p>370.000.000</p></td>      <td rowspan="1" colspan="1"><p>210.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acordos Judiciais - Prédios-caixão</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>515.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamentos Administrativos de MIP e DFI</p></td>      <td rowspan="1" colspan="1"><p>2.300.000</p></td>      <td rowspan="1" colspan="1"><p>27.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração SUSEP (Convênio de Cooperação Técnica)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>130.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RUBRICA</td><td>ORÇAMENTO APROVADO 2024* (Valores em R$)</td><td>REPROGRAMAÇÃO 2024 (Valores em R$)</td></tr>
+<tr><td colspan="3">RECEITAS DO FCVS</td></tr>
+<tr><td>Arrecadações Contribuições:</td><td>4.000</td><td>700</td></tr>
+<tr><td>Arrecadações Contribuições</td><td>3.000</td><td>500</td></tr>
+<tr><td>SPB</td><td>1.000</td><td>200</td></tr>
+<tr><td>Recebimento CVS - Lei nº 10.150/2000:</td><td>62.000.000</td><td>56.588.000</td></tr>
+<tr><td>Juros</td><td>12.000.000</td><td>6.470.000</td></tr>
+<tr><td>Principal</td><td>50.000.000</td><td>50.118.000</td></tr>
+<tr><td>Recebimento Devolução pelos Agentes Financeiros (AF) de Créditos Antecipados</td><td>3.000</td><td>1.000</td></tr>
+<tr><td>Ressarcimento pelos AF de Custos Manutenção de Contrato</td><td>100.000</td><td>500.000</td></tr>
+<tr><td colspan="3">DESPESAS DO FCVS</td></tr>
+<tr><td>Pagamentos administrativos e judiciais FCVS</td><td>1.020.000</td><td>1.300.000</td></tr>
+<tr><td>Pagamento em espécie na Novação - MP 2181/2001</td><td>20.000.000</td><td>21.000.000</td></tr>
+<tr><td colspan="3">RECEITAS DO FCVS GARANTIA</td></tr>
+<tr><td>Recebimento de Contraprestações</td><td>3.025.000</td><td>2.700.000</td></tr>
+<tr><td>Recebimento de Glosa</td><td>-</td><td>3.500.000</td></tr>
+<tr><td colspan="3">DESPESAS DO FCVS GARANTIA</td></tr>
+<tr><td>Pagamento Judicial às Seguradoras</td><td>508.000.000</td><td>290.000.000</td></tr>
+<tr><td>Pagamentos Despesas Judiciais MIP, DFI e PLD</td><td>370.000.000</td><td>210.000.000</td></tr>
+<tr><td>Acordos Judiciais - Prédios-caixão</td><td>-</td><td>515.000.000</td></tr>
+<tr><td>Pagamentos Administrativos de MIP e DFI</td><td>2.300.000</td><td>27.500.000</td></tr>
+<tr><td>Remuneração SUSEP (Convênio de Cooperação Técnica)</td><td>-</td><td>130.000</td></tr>
+</table>
 
 \*Aprovado na Resolução CCFCVS nº 474, de 30/08/2023.

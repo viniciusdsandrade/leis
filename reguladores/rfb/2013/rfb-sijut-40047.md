@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40047/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40047/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40047"
-sha256_texto: "065831e0ff26224dba1f5c39cdcc85aad842d57f10d0e9342a8e5d377904c163"
+sha256_texto: "ba8a0b7dbc888635339e7645a4c289d24aa07638c21f6aaf3bcbc542825b34a4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 2, de 7 de março de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS/SC, no uso da co
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>073.129.909-40</p>    </td>    <td>    <p>LUCIANA MATILDES DE OLIVEIRA</p>    </td>    <td>    <p>12719.000228/2012-34</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 073.129.909-40 | LUCIANA MATILDES DE OLIVEIRA | 12719.000228/2012-34 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

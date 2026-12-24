@@ -39,7 +39,17 @@ CUSTOS DE REMOÇÃO DE ESTÉRIL (STRIPPING) DE MINA DE SUPERFÍCIE NA FASE DE PR
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 20 (BV2012)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTECEDENTES</p></td>      <td rowspan="1" colspan="1"><p>1 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSUNTOS TRATADOS</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>8 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento dos custos de remoção na fase produtiva como ativo</p></td>      <td rowspan="1" colspan="1"><p>8 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração inicial do ativo advindo da atividade de remoção de estéril</p></td>      <td rowspan="1" colspan="1"><p>12 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração subsequente do ativo advindo da atividade de remoção</p></td>      <td rowspan="1" colspan="1"><p>14 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| ANTECEDENTES | 1 - 5 |
+| ALCANCE | 6 |
+| ASSUNTOS TRATADOS | 7 |
+| CONSENSO | 8 - 16 |
+| Reconhecimento dos custos de remoção na fase produtiva como ativo | 8 - 11 |
+| Mensuração inicial do ativo advindo da atividade de remoção de estéril | 12 - 13 |
+| Mensuração subsequente do ativo advindo da atividade de remoção | 14 - 16 |
+| APÊNDICE A - DISPOSIÇÕES TRANSITÓRIAS |  |
 
 Referências:
 

@@ -239,7 +239,36 @@ PESSOA FÍSICA (PF)
 
 n° \_\_\_\_\_\_\_/ 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Dados pessoais (preenchimento obrigatório)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>INTERESSADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>RG</p></td>      <td rowspan="1" colspan="2"><p>TEL (com DDD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>E-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ENDEREÇO RESIDENCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTADO</p></td>      <td rowspan="1" colspan="2"><p>CEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>É beneficiário da ResexMar AC? ( ) Não ( ) Sim n° Cadastro ___________ Categoria: (A) (B) (C)</p><p>( ) Não Homologado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Informações da atividade de Uso Público requerida (preenchimento obrigatório)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Nova Autorização ( ) Renovação (prestador de serviço autorizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Tempo de Prestação de Serviço de turismo náutico</p></td>      <td rowspan="1" colspan="3"><p>n° Aut. Uso Público: ____/______-ResexMar AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>( ) Substituição de embarcação? ( ) Não ( ) Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DA EMBARCAÇÃO VINCULADA A AUTORIZAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>n° TIE</p></td>      <td rowspan="1" colspan="1"><p>CAP. PASSAG.</p></td>      <td rowspan="1" colspan="1"><p>TAM (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(caso substituição ou nova autorização, preencher anexo 1 - embarcações, e informar neste requerimento:)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DA EMBARCAÇÃO ANTIGA (para substituição, na renovação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>n° TIE</p></td>      <td rowspan="1" colspan="1"><p>CAP. PASSAG.</p></td>      <td rowspan="1" colspan="1"><p>TAM (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE/Atividade requerida (marque apenas um dos itens)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Passeio Náutico</p></td>      <td rowspan="1" colspan="1"><p>( ) Brinquedos Aquáticos:</p><p></p></td>      <td rowspan="1" colspan="1"><p>( ) Banana Boat</p><p>( ) Caiaque</p><p>( ) Mergulho livre</p><p>( ) Infláveis</p></td>      <td rowspan="1" colspan="1"><p>Praia:</p><p>Praia:</p><p>Praia:</p><p>Praia:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Pesca esportiva</p></td>      <td rowspan="1" colspan="1"><p>( ) Taxi Forno/Prainhas</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Pelo presente formulário, venho requerer autorização junto ao ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade para exercer a atividade de turismo náutico acima assinalada na RESEX Marinha do Arraial do Cabo/RJ</p><p>Data da solicitação: ____/_____/_____</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Recebido por: _______________________</p><p>_______________________________________</p><p>Assinatura do prestador de serviço de turismo</p><p>n° PROCESSO ICMBio: 02126.000____/____-___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Protocolo de requerimento da autorização Uso Público n° _____/2022 (preenchimento ICMBio)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Interessado:</p></td>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nome embarcação:</p></td>      <td rowspan="1" colspan="1"><p>n° TIE</p></td>      <td rowspan="1" colspan="2"><p>n° PROCESSO ICMBio: 02126.000____/____-___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da solicitação: ___/___/____</p></td>      <td rowspan="1" colspan="3"><p></p><p>__________________________________</p><p>Asssinatura / Carimbo recebimento ICMBio</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Dados pessoais (preenchimento obrigatório)</td></tr>
+<tr><td colspan="4">INTERESSADO</td></tr>
+<tr><td>CPF</td><td>RG</td><td colspan="2">TEL (com DDD)</td></tr>
+<tr><td colspan="4">E-mail</td></tr>
+<tr><td colspan="4">ENDEREÇO RESIDENCIAL</td></tr>
+<tr><td>MUNICÍPIO</td><td>ESTADO</td><td colspan="2">CEP</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">É beneficiário da ResexMar AC? ( ) Não ( ) Sim n° Cadastro ___________ Categoria: (A) (B) (C)<br>( ) Não Homologado</td></tr>
+<tr><td colspan="4">Informações da atividade de Uso Público requerida (preenchimento obrigatório)</td></tr>
+<tr><td colspan="4">( ) Nova Autorização ( ) Renovação (prestador de serviço autorizado)</td></tr>
+<tr><td>( ) Tempo de Prestação de Serviço de turismo náutico</td><td colspan="3">n° Aut. Uso Público: ____/______-ResexMar AC</td></tr>
+<tr><td></td><td colspan="3">( ) Substituição de embarcação? ( ) Não ( ) Sim</td></tr>
+<tr><td colspan="4">DADOS DA EMBARCAÇÃO VINCULADA A AUTORIZAÇÃO:</td></tr>
+<tr><td>NOME</td><td>n° TIE</td><td>CAP. PASSAG.</td><td>TAM (m)</td></tr>
+<tr><td colspan="4">(caso substituição ou nova autorização, preencher anexo 1 - embarcações, e informar neste requerimento:)</td></tr>
+<tr><td colspan="4">DADOS DA EMBARCAÇÃO ANTIGA (para substituição, na renovação)</td></tr>
+<tr><td>NOME</td><td>n° TIE</td><td>CAP. PASSAG.</td><td>TAM (m)</td></tr>
+<tr><td colspan="4">MODALIDADE/Atividade requerida (marque apenas um dos itens)</td></tr>
+<tr><td>( ) Passeio Náutico</td><td>( ) Brinquedos Aquáticos:</td><td>( ) Banana Boat<br>( ) Caiaque<br>( ) Mergulho livre<br>( ) Infláveis</td><td>Praia:<br>Praia:<br>Praia:<br>Praia:</td></tr>
+<tr><td>( ) Pesca esportiva</td><td>( ) Taxi Forno/Prainhas</td><td></td><td></td></tr>
+<tr><td colspan="4">Pelo presente formulário, venho requerer autorização junto ao ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade para exercer a atividade de turismo náutico acima assinalada na RESEX Marinha do Arraial do Cabo/RJ<br>Data da solicitação: ____/_____/_____</td></tr>
+<tr><td colspan="4">Recebido por: _______________________<br>_______________________________________<br>Assinatura do prestador de serviço de turismo<br>n° PROCESSO ICMBio: 02126.000____/____-___</td></tr>
+<tr><td colspan="4">Protocolo de requerimento da autorização Uso Público n° _____/2022 (preenchimento ICMBio)</td></tr>
+<tr><td colspan="2">Interessado:</td><td colspan="2">CPF:</td></tr>
+<tr><td>nome embarcação:</td><td>n° TIE</td><td colspan="2">n° PROCESSO ICMBio: 02126.000____/____-___</td></tr>
+<tr><td>Modalidade:</td><td></td><td colspan="2"></td></tr>
+<tr><td>Data da solicitação: ___/___/____</td><td colspan="3">__________________________________<br>Asssinatura / Carimbo recebimento ICMBio</td></tr>
+</table>
 
 REQUERIMENTO DE AUTORIZAÇÃO PARA ATIVIDADES DE USO PÚBLICO NA RESEXMAR- AC
 
@@ -247,8 +276,83 @@ PESSOA JURIDICA (PJ)
 
 n° \_\_\_\_\_\_\_/ 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Dados pessoais (preenchimento obrigatório)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="3"><p>NOME FANTASIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TEL (com DDD)</p></td>      <td rowspan="1" colspan="2"><p>E-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ENDEREÇO (conforme Alvará de funcionamento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>ESTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL LEGAL</p></td>      <td rowspan="1" colspan="3"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>É beneficiário da ResexMar AC? ( ) Não ( ) Sim n° Cadastro ___________ Categoria: (A) (B) (C)</p><p>( ) Não Homologado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Informações da atividade de Uso Público requerida (preenchimento obrigatório)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Nova Autorização ( ) Renovação (prestador de serviço autorizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>n° Aut. Uso Público: ____/______-ResexMar AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>( ) Substituição de embarcação? ( ) Não ( ) Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DA EMBARCAÇÃO VINCULADA A AUTORIZAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>n° TIE</p></td>      <td rowspan="1" colspan="1"><p>CAP. PASSAG.</p></td>      <td rowspan="1" colspan="1"><p>TAM (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(caso substituição ou nova autorização, preencher anexo 1 - embarcações, e informar neste requerimento dados da emb.antiga:)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DADOS DA EMBARCAÇÃO ANTIGA (para substituição, na renovação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>n° TIE</p></td>      <td rowspan="1" colspan="1"><p>CAP. PASSAG.</p></td>      <td rowspan="1" colspan="1"><p>TAM (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE/Atividade requerida (marque apenas um dos itens)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Passeio Náutico</p></td>      <td rowspan="1" colspan="1"><p>( ) Brinquedos Aquáticos:</p><p></p></td>      <td rowspan="1" colspan="1"><p>( ) Banana Boat</p><p>( ) Caiaque</p><p>( ) Mergulho livre</p><p>( ) Infláveis</p></td>      <td rowspan="1" colspan="1"><p>Praia:</p><p>Praia:</p><p>Praia:</p><p>Praia:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Pesca esportiva</p><p></p><p>( ) Mergulho Recreativo Autônomo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Pelo presente formulário, venho requerer autorização junto ao ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade para exercer a atividade de turismo náutico acima assinalada na RESEX Marinha do Arraial do Cabo/RJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Data da solicitação: ____/_____/_____</p><p>Recebido por: _______________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>_______________________________________</p><p>Assinatura do representante legal da empresa</p><p>n° PROCESSO ICMBio: 02126.000____/____-___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Protocolo de requerimento da autorização Uso Público n° _____/2022 (preenchimento ICMBio)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nome embarcação:</p></td>      <td rowspan="1" colspan="1"><p>n° TIE</p></td>      <td rowspan="1" colspan="2"><p>n° PROCESSO ICMBio (somente renovação):</p><p>02126.000____/____-___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da solicitação: ___/___/____</p></td>      <td rowspan="1" colspan="3"><p></p><p>___________________________________</p><p>Asssinatura / Carimbo recebimento ICMBio</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Dados pessoais (preenchimento obrigatório)</td></tr>
+<tr><td>RAZÃO SOCIAL</td><td colspan="3">NOME FANTASIA</td></tr>
+<tr><td>CNPJ</td><td>TEL (com DDD)</td><td colspan="2">E-mail</td></tr>
+<tr><td colspan="4">ENDEREÇO (conforme Alvará de funcionamento)</td></tr>
+<tr><td>CEP</td><td>MUNICÍPIO</td><td colspan="2">ESTADO</td></tr>
+<tr><td>RESPONSÁVEL LEGAL</td><td colspan="3">CPF</td></tr>
+<tr><td colspan="4">É beneficiário da ResexMar AC? ( ) Não ( ) Sim n° Cadastro ___________ Categoria: (A) (B) (C)<br>( ) Não Homologado</td></tr>
+<tr><td colspan="4">Informações da atividade de Uso Público requerida (preenchimento obrigatório)</td></tr>
+<tr><td colspan="4">( ) Nova Autorização ( ) Renovação (prestador de serviço autorizado)</td></tr>
+<tr><td></td><td colspan="3">n° Aut. Uso Público: ____/______-ResexMar AC</td></tr>
+<tr><td></td><td colspan="3">( ) Substituição de embarcação? ( ) Não ( ) Sim</td></tr>
+<tr><td colspan="4">DADOS DA EMBARCAÇÃO VINCULADA A AUTORIZAÇÃO:</td></tr>
+<tr><td>NOME</td><td>n° TIE</td><td>CAP. PASSAG.</td><td>TAM (m)</td></tr>
+<tr><td colspan="4">(caso substituição ou nova autorização, preencher anexo 1 - embarcações, e informar neste requerimento dados da emb.antiga:)</td></tr>
+<tr><td colspan="4">DADOS DA EMBARCAÇÃO ANTIGA (para substituição, na renovação)</td></tr>
+<tr><td>NOME</td><td>n° TIE</td><td>CAP. PASSAG.</td><td>TAM (m)</td></tr>
+<tr><td colspan="4">MODALIDADE/Atividade requerida (marque apenas um dos itens)</td></tr>
+<tr><td>( ) Passeio Náutico</td><td>( ) Brinquedos Aquáticos:</td><td>( ) Banana Boat<br>( ) Caiaque<br>( ) Mergulho livre<br>( ) Infláveis</td><td>Praia:<br>Praia:<br>Praia:<br>Praia:</td></tr>
+<tr><td colspan="4">( ) Pesca esportiva<br>( ) Mergulho Recreativo Autônomo</td></tr>
+<tr><td colspan="4">Pelo presente formulário, venho requerer autorização junto ao ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade para exercer a atividade de turismo náutico acima assinalada na RESEX Marinha do Arraial do Cabo/RJ</td></tr>
+<tr><td colspan="4">Data da solicitação: ____/_____/_____<br>Recebido por: _______________________</td></tr>
+<tr><td colspan="4">_______________________________________<br>Assinatura do representante legal da empresa<br>n° PROCESSO ICMBio: 02126.000____/____-___</td></tr>
+<tr><td colspan="4">Protocolo de requerimento da autorização Uso Público n° _____/2022 (preenchimento ICMBio)</td></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td><td colspan="2">CNPJ:</td></tr>
+<tr><td>nome embarcação:</td><td>n° TIE</td><td colspan="2">n° PROCESSO ICMBio (somente renovação):<br>02126.000____/____-___</td></tr>
+<tr><td>Modalidade:</td><td></td><td colspan="2"></td></tr>
+<tr><td>Data da solicitação: ___/___/____</td><td colspan="3">___________________________________<br>Asssinatura / Carimbo recebimento ICMBio</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMULÁRIO DE CADASTRO DE EMBARCAÇÕES</p><p>TODAS AS ATIVIDADES EMBARCADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMBARCAÇÃO 1</p><p>Nome da embarcação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Embarcação é própria? ( ) Sim ( ) Não</p><p>Nome do proprietário (caso embarcação arrendada):</p><p>n° TIE (inscrição da embarcação junto a Autoridade Marítima):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte da embarcação (TAB)/metragem:</p><p>Capacidade máxima tripulação: _______ passageiros ______ tripulantes</p><p>Local de fundeio (pier/marina):</p><p>Equipamentos: ( ) radio ( ) GPS ( ) O2 ( ) Radar ( ) Refletor de radar</p><p>( ) Sonda ( ) Equipamento de som ( ) Equip. respiração autônoma para O2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>STAFF/qualificação da tripulação:</p><p>( ) Mestre/Capitão; quant: _____ ( ) Dive Master; quant.: _____</p><p>( ) Marinheiros auxiliares; quant.: _____ ( ) Assistente de instrutor; quant.: _____ ( ) Instrutor; quant.: _____</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de bordo:</p><p>( ) água/refrigerante ( ) lanche ( ) frutas ( ) bebida alcoólica ( ) Outros. Especificar: _________</p><p>Possui Sanitário?</p><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Local de despejo dos dejetos: _______________________________________</p><p>Possui caixa coletora no sanitário? ( ) sim ( ) não</p><p>Local de despejo da troca de óleo: _______________________________________________________</p><p></p><p>______________________________________________</p><p>Assinatura do Responsável Legal</p></td>     </tr>    </tbody>   </table>
+FORMULÁRIO DE CADASTRO DE EMBARCAÇÕES
+
+TODAS AS ATIVIDADES EMBARCADAS
+
+EMBARCAÇÃO 1
+
+Nome da embarcação:
+
+Embarcação é própria? ( ) Sim ( ) Não
+
+Nome do proprietário (caso embarcação arrendada):
+
+n° TIE (inscrição da embarcação junto a Autoridade Marítima):
+
+Porte da embarcação (TAB)/metragem:
+
+Capacidade máxima tripulação: \_\_\_\_\_\_\_ passageiros \_\_\_\_\_\_ tripulantes
+
+Local de fundeio (pier/marina):
+
+Equipamentos: ( ) radio ( ) GPS ( ) O2 ( ) Radar ( ) Refletor de radar
+
+( ) Sonda ( ) Equipamento de som ( ) Equip. respiração autônoma para O2
+
+STAFF/qualificação da tripulação:
+
+( ) Mestre/Capitão; quant: \_\_\_\_\_ ( ) Dive Master; quant.: \_\_\_\_\_
+
+( ) Marinheiros auxiliares; quant.: \_\_\_\_\_ ( ) Assistente de instrutor; quant.: \_\_\_\_\_ ( ) Instrutor; quant.: \_\_\_\_\_
+
+Serviços de bordo:
+
+( ) água/refrigerante ( ) lanche ( ) frutas ( ) bebida alcoólica ( ) Outros. Especificar: \_\_\_\_\_\_\_\_\_
+
+Possui Sanitário?
+
+( ) Não
+
+( ) Sim. Local de despejo dos dejetos: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Possui caixa coletora no sanitário? ( ) sim ( ) não
+
+Local de despejo da troca de óleo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura do Responsável Legal

@@ -29,4 +29,6 @@ OTAVIO VIEGAS CAIXETA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Portaria de sanção</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Anulação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53504.012536/2016</p></td>      <td rowspan="1" colspan="1"><p>Fundação Evangélica Trindade</p></td>      <td rowspan="1" colspan="1"><p>FME</p></td>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 1791 de 04/05/2020 (DOU de 06/05/2020)</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 6977 de 19/11/2022</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Portaria de sanção | Portaria de Anulação. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 53504.012536/2016 | Fundação Evangélica Trindade | FME | São Paulo | SP | Portaria DEIRF n° 1791 de 04/05/2020 (DOU de 06/05/2020) | Portaria DEIRF n° 6977 de 19/11/2022 |

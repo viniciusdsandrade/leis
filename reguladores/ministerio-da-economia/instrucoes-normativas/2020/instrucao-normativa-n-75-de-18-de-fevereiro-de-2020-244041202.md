@@ -71,15 +71,24 @@ b) no caso do livro digital, tenham sido assinados pelo empresário ou sociedade
 
 **Art. 4º** O anexo I da Instrução Normativa nº 48, de 2018, passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>...</p></td><td><p>.....................................................................................................................</p></td><td><p>.................................</p></td></tr><tr><td><p>1.4</p></td><td><p>No processo digital, os documentos devem ser assinados digitalmente pelos seus signatários, com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil ou utilizar qualquer outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, nos termos do § 2º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001.</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| ... | ..................................................................................................................... | ................................. |
+| 1.4 | No processo digital, os documentos devem ser assinados digitalmente pelos seus signatários, com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil ou utilizar qualquer outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, nos termos do § 2º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001. | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 5º** O anexo II da Instrução Normativa nº 48, de 2018, passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>...</p></td><td><p>.....................................................................................................................</p></td><td><p>.................................</p></td></tr><tr><td><p>1.4</p></td><td><p>No processo digital, os documentos devem ser assinados digitalmente pelos seus signatários, com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil ou utilizar qualquer outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, nos termos do § 2º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001.</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| ... | ..................................................................................................................... | ................................. |
+| 1.4 | No processo digital, os documentos devem ser assinados digitalmente pelos seus signatários, com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil ou utilizar qualquer outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, nos termos do § 2º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001. | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 6º** O anexo III da Instrução Normativa nº 48, de 2018, passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>...</p></td><td><p>.....................................................................................................................</p></td><td><p>.................................</p></td></tr><tr><td><p>1.4</p></td><td><p>No processo digital, os documentos devem ser assinados digitalmente pelos seus signatários, com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil ou utilizar qualquer outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, nos termos do § 2º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001.</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| ... | ..................................................................................................................... | ................................. |
+| 1.4 | No processo digital, os documentos devem ser assinados digitalmente pelos seus signatários, com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil ou utilizar qualquer outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, nos termos do § 2º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001. | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 7º** A Instrução Normativa nº 52, de 2018, passa a vigorar com a seguinte redação:
 

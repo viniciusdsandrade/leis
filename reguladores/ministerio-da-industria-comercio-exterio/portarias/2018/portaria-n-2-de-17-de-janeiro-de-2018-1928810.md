@@ -21,7 +21,9 @@ Art. Fica incluído o art. 1º-B à Portaria SECEX nº 17, de 9 de maio de 2017,
 
 "Art. 1º-B. A partir de 18 de janeiro de 2018, as seguintes entidades ficam habilitadas a emitir COD nas exportações preferenciais à Argentina realizadas ao amparo dos Acordos de Complementação Econômica Nºs 14 e 18:
 
-<table><tr></tr><tr><td><p>Entidade</p></td><td><p>Código da Entidade para emissão do Certificado de Origem Digital (COD)</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Amazonas (FIEAM)</p></td><td><p>044</p></td></tr></table>
+| Entidade | Código da Entidade para emissão do Certificado de Origem Digital (COD) |
+| --- | --- |
+| Federação das Indústrias do Estado do Amazonas (FIEAM) | 044 |
 
 ."(NR)
 

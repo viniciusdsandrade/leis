@@ -65,10 +65,21 @@ III - em virtude de reintrodução da mercadoria no mercado interno.
 
 ANEXO I (ESTABELECIMENTO DE MINAS GERAIS)
 
-<table><tbody><tr><td> <p>  </p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>AMG BRASIL S.A.</p> </td> <td> <p>11.224.676/0001-85</p> </td> <td> <p>001.453776.00-60</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>SIGMA MINERAÇÃO S.A.</p> </td> <td> <p>16.482.121/0002-38</p> </td> <td> <p>002.771825.00-59</p> </td> </tr><tr><td colspan="5"> <p>Item 3 inserido pelo Prot. ICMS 15/24, efeitos a partir de 01.07.24.</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>SIGMA MINERACAO S.A.</p> </td> <td> <p>16.482.121/0003-19</p> </td> <td> <p>002.771825.01-30</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>NOME DA EMPRESA</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>1</td><td>AMG BRASIL S.A.</td><td>11.224.676/0001-85</td><td>001.453776.00-60</td></tr>
+<tr><td>2</td><td>SIGMA MINERAÇÃO S.A.</td><td>16.482.121/0002-38</td><td>002.771825.00-59</td></tr>
+<tr><td colspan="5">Item 3 inserido pelo Prot. ICMS 15/24, efeitos a partir de 01.07.24.</td></tr>
+<tr><td>3</td><td>SIGMA MINERACAO S.A.</td><td>16.482.121/0003-19</td><td>002.771825.01-30</td></tr>
+</table>
 
 ANEXO II (ESTABELECIMENTO DO ESPÍRITO DO SANTO)
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>MULTILIFT LOGISTICA LTDA.</p> </td> <td> <p>07.744.919/0006-43</p> </td> <td> <p>083.009.67-1</p> </td> </tr><tr><td colspan="4"> <p>Item 2 inserido ao Anexo II pelo Prot. ICMS 29/23, efeitos a partir de 01.02.24.</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>MULTILIFT LOGISTICA LTDA.</p> </td> <td> <p>07.744.919/0001-39</p> </td> <td> <p>082.387.04-4</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>NOME DA EMPRESA</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>1</td><td>MULTILIFT LOGISTICA LTDA.</td><td>07.744.919/0006-43</td><td>083.009.67-1</td></tr>
+<tr><td colspan="4">Item 2 inserido ao Anexo II pelo Prot. ICMS 29/23, efeitos a partir de 01.02.24.</td></tr>
+<tr><td>2</td><td>MULTILIFT LOGISTICA LTDA.</td><td>07.744.919/0001-39</td><td>082.387.04-4</td></tr>
+</table>
 
 Espírito Santo – Marcelo Martins Altoé, Minas Gerais - Gustavo de Oliveira Barbosa.

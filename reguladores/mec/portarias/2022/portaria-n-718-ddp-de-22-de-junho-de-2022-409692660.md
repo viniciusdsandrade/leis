@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO CAMPOS MESQUITA</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO GIRALDI COCCO</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>NATÁLIA DANIELA SOARES SÁ BRITTO</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE FARIA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>CAIO CURSINI</p></td>      <td rowspan="1" colspan="1"><p>7,50</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FERNANDO CAMPOS MESQUITA | 9,00 |
+| 2º | RODRIGO GIRALDI COCCO | 8,51 |
+| 3º | NATÁLIA DANIELA SOARES SÁ BRITTO | 8,50 |
+| 4º | HENRIQUE FARIA DOS SANTOS | 8,10 |
+| 5º | CAIO CURSINI | 7,50 |
 
 Lista de Pessoas com Deficiência:
 

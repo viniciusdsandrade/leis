@@ -25,7 +25,11 @@ O DIRETOR GERAL DO DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS - DNOCS, no ex
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura, Assina Fernando Marcondes de Araújo Leão, Diretor Geral do DNOCS Assina Fernando Marcondes de Araújo Leão, Diretor Geral do DNOCS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS GLOBAIS</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realizar 30% da execução física da implantação da Adutora do Pajeú (Ramal Triunfo-Santa Cruz da Baixa Verde)</p></td>      <td rowspan="1" colspan="1"><p>Execução física realizada</p></td>      <td rowspan="1" colspan="1"><p>(Execução física realizada / Total da obra) x 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realizar 22% da execução física da construção da Barragem Fronteira</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Retificar 25 declarações do Cadastro Ambiental Rural (CAR) no sistema de cadastro ambiental SICAR</p></td>      <td rowspan="1" colspan="1"><p>Declaração do CAR retificada</p></td>      <td rowspan="1" colspan="1"><p>Somatório de declarações do CAR retificadas</p></td>     </tr>    </tbody>   </table>
+| METAS GLOBAIS | INDICADOR | FÓRMULA |
+| --- | --- | --- |
+| Realizar 30% da execução física da implantação da Adutora do Pajeú (Ramal Triunfo-Santa Cruz da Baixa Verde) | Execução física realizada | (Execução física realizada / Total da obra) x 100 |
+| Realizar 22% da execução física da construção da Barragem Fronteira |  |  |
+| Retificar 25 declarações do Cadastro Ambiental Rural (CAR) no sistema de cadastro ambiental SICAR | Declaração do CAR retificada | Somatório de declarações do CAR retificadas |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

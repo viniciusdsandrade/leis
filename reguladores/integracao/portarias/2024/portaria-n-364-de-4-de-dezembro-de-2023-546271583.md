@@ -27,8 +27,17 @@ Luis Hernani de Carvalho Júnior
 
 ## Anexo I — Valor da Tarifa d água, parcela k2, para o Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Araras Norte</p></td>      <td rowspan="1" colspan="1"><p>R$ 22,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 55,71</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST-CE</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Araras Norte</td><td>R$ 22,01</td><td>R$ 55,71</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadamento da Tarifa k2 do Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Araras Norte</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.584.456,78</p></td>      <td rowspan="1" colspan="1"><p>R$ 708.691,37</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.293.148,15</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Araras Norte</td><td>R$ 1.584.456,78</td><td>R$ 708.691,37</td><td>R$ 2.293.148,15</td></tr>
+</table>

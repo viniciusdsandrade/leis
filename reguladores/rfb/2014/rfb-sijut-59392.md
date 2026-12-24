@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59392/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59392/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59392"
-sha256_texto: "d9c93cc5b95ed9675b98e6fb3213ded281702d78266e795d2d177307bf1d5a80"
+sha256_texto: "0421c6ae4b0e89da949da709fd2c2d09dccb003b80f0c7f8cfddad7d17987294"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Codac nº 43, de 15 de dezembro de 2014
@@ -29,7 +29,23 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Item</p>  		</td>  		<td>  			<p>Código  			de Receita Darf)</p>  		</td>  		<td>  			<p>Especificação  			da Receita</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>1661</p>  		</td>  		<td>  			<p> CPSS  			- Servidor Civil Ativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>1684</p>  		</td>  		<td>  			<p> CPSS  			- Servidor Civil Licenciado/Afastado   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>1700</p>  		</td>  		<td>  			<p> CPSS  			- Servidor Civil Inativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>1717</p>  		</td>  		<td>  			<p> CPSS  			- Pensionista Civil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>1723</p>  		</td>  		<td>  			<p> CPSS  			- Servidor Civil Ativo - Precatório Judicial e Requisição  			de Pequeno Valor</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>1730</p>  		</td>  		<td>  			<p> CPSS  			- Servidor Civil Inativo - Precatório Judicial e Requisição  			de Pequeno Valor</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>1752</p>  		</td>  		<td>  			<p> CPSS  			- Pensionista - Precatório Judicial e Requisição  			de Pequeno Valor</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>1769</p>  		</td>  		<td>  			<p> CPSS  			- Patronal - Servidor Civil Ativo - Operação  			Intra-Orçamentária</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>9</p>  		</td>  		<td>  			<p>1781</p>  		</td>  		<td>  			<p> CPSS  			- Patronal - Servidor Civil Licenciado/Afastado - Operação  			Intra-Orçamentária</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>1814</p>  		</td>  		<td>  			<p> CPSS  			- Patronal - Servidor no Exterior - Operação  			Intra-Orçamentária</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11</p>  		</td>  		<td>  			<p>1837</p>  		</td>  		<td>  			<p> CPSS  			- Patronal - Precatório Judicial e Requisição  			de Pequeno Valor - Operação Intra-Orçamentária</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>1850</p>  		</td>  		<td>  			<p> Contribuição  			do Plano de Seguridade Social do Servidor Público - CPSS -  			Patronal - Lançamento de Ofício</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>1928</p>  		</td>  		<td>  			<p> Contribuição  			do Plano de Seguridade Social do Servidor Público - CPSS -  			Não Patronal - Lançamento de Ofício</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14</p>  		</td>  		<td>  			<p>1843</p>  		</td>  		<td>  			<p> R  			D Ativa - Contribuição do Plano de Seguridade Social  			do Servidor Público - CPSS - Patronal</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>1911</p>  		</td>  		<td>  			<p> R  			D Ativa - Contribuição do Plano de Seguridade Social  			do Servidor Público - CPSS - Não Patronal</p>  		</td>  	</tr>  </table>
+| Item | Código de Receita Darf) | Especificação da Receita |
+| --- | --- | --- |
+| 1 | 1661 | CPSS - Servidor Civil Ativo |
+| 2 | 1684 | CPSS - Servidor Civil Licenciado/Afastado |
+| 3 | 1700 | CPSS - Servidor Civil Inativo |
+| 4 | 1717 | CPSS - Pensionista Civil |
+| 5 | 1723 | CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor |
+| 6 | 1730 | CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor |
+| 7 | 1752 | CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor |
+| 8 | 1769 | CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária |
+| 9 | 1781 | CPSS - Patronal - Servidor Civil Licenciado/Afastado - Operação Intra-Orçamentária |
+| 10 | 1814 | CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária |
+| 11 | 1837 | CPSS - Patronal - Precatório Judicial e Requisição de Pequeno Valor - Operação Intra-Orçamentária |
+| 12 | 1850 | Contribuição do Plano de Seguridade Social do Servidor Público - CPSS - Patronal - Lançamento de Ofício |
+| 13 | 1928 | Contribuição do Plano de Seguridade Social do Servidor Público - CPSS - Não Patronal - Lançamento de Ofício |
+| 14 | 1843 | R D Ativa - Contribuição do Plano de Seguridade Social do Servidor Público - CPSS - Patronal |
+| 15 | 1911 | R D Ativa - Contribuição do Plano de Seguridade Social do Servidor Público - CPSS - Não Patronal |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

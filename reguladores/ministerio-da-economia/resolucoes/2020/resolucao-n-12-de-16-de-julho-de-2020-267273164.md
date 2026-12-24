@@ -23,7 +23,10 @@ O CONSELHO NACIONAL DAS ZONAS DE PROCESSAMENTO DE EXPORTAÇÃO, no uso das atrib
 
 Art. 1oAutorizar a instalação da empresa Biofaz Sugar MS Indústria de Xaropes Ltda, registrada no Cadastro Nacional da Pessoa Jurídica sob no36.325.423/0001-29, na Zona de Processamento de Exportação do Bataguassú, no Município de Bataguassú, no Estado do Mato Grosso do Sul, para implantar e operar unidade industrial destinada a fabricar os produtos descritos no quadro abaixo em conformidade com o projeto industrial aprovado pela Resolução CZPE no15, de 21 de novembro de 2019.
 
-<table><tr></tr><tr><td><p>Denominação</p></td><td><p>Código NCM</p></td></tr><tr><td><p>xarope de dextrose de batata doce</p></td><td><p>1702.30.20</p></td></tr><tr><td><p>maltodextrina de batata doce</p></td><td><p>3505.10.00</p></td></tr></table>
+| Denominação | Código NCM |
+| --- | --- |
+| xarope de dextrose de batata doce | 1702.30.20 |
+| maltodextrina de batata doce | 3505.10.00 |
 
 **Art. 2º** Fica assegurado o regime tributário, cambial e administrativo instituído pela Lei no11.508, de 20 de julho de 2007, pelo prazo de 20 (vinte) anos contados da publicação da presente Resolução.
 

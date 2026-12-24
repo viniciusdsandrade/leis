@@ -487,7 +487,12 @@ Diretor-Geral Substituto
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Quadro das Sanções Administrativas</p></td></tr><tr><td><p>Lei 8.666/1993</p></td><td><p>10.520/2002</p></td><td><p>12.462/2011</p></td></tr><tr><td><p>I - advertência;</p></td><td><p>I - advertência;</p></td><td><p>I - advertência;</p></td></tr><tr><td><p>II multa, na forma prevista no instrumento convocatório ou no contrato;</p><p></p></td><td><p>II - multa, na forma prevista no instrumento convocatório ou no contrato;</p></td><td><p>II - multa, na forma prevista no instrumento convocatório ou no contrato;</p></td></tr><tr><td><p>III suspensão temporária de participação em licitação e impedimento de contratar com a Administração, por prazo não superior a 2 (dois) anos;</p><p></p></td><td><p>III impedido de licitar e contratar com a União, Est, DF ou Munic. e, será descredenciado no Sicaf, ou nos sist. de cadast. de fornec. a que se ref. o § XIV do art. 4 desta Lei, pelo prazo de até cinco anos, sem prej. das multas prev. em edital e no contr e das demais cominações legais.</p></td><td><p>III impedido de licitar e contratar com a União, Estados, Distrito Federal ou Municípios, pelo prazo de até 5 (cinco) anos, sem prejuízo das multas previstas no instrumento convocatório e no contrato;</p></td></tr></table>
+| Quadro das Sanções Administrativas |  |  |
+| --- | --- | --- |
+| Lei 8.666/1993 | 10.520/2002 | 12.462/2011 |
+| I - advertência; | I - advertência; | I - advertência; |
+| II multa, na forma prevista no instrumento convocatório ou no contrato; | II - multa, na forma prevista no instrumento convocatório ou no contrato; | II - multa, na forma prevista no instrumento convocatório ou no contrato; |
+| III suspensão temporária de participação em licitação e impedimento de contratar com a Administração, por prazo não superior a 2 (dois) anos; | III impedido de licitar e contratar com a União, Est, DF ou Munic. e, será descredenciado no Sicaf, ou nos sist. de cadast. de fornec. a que se ref. o § XIV do art. 4 desta Lei, pelo prazo de até cinco anos, sem prej. das multas prev. em edital e no contr e das demais cominações legais. | III impedido de licitar e contratar com a União, Estados, Distrito Federal ou Municípios, pelo prazo de até 5 (cinco) anos, sem prejuízo das multas previstas no instrumento convocatório e no contrato; |
 
 OBS 1: Por expressa previsão legal, com fulcro no art. 9º da Lei nº 10.520/2002 e art.47, §2º da Lei nº 12.462/2011, as sanções administrativas, em regra, seguem o disposto na Lei nº 8.666/1993, exceto quanto ao impedimento de licitar, haja vista que as leis específicas do Pregão e do RDC estabelecem prazo diferente, a saber: 5 (cinco) anos, bem como não utiliza a expressão suspensão.
 

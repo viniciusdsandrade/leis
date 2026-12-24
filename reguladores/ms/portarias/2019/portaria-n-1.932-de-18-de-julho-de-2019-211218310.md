@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350320</p></td><td><p>SP</p></td><td><p>ARARAQUARA</p></td><td><p>SANTA CASA DE ARARAQUARA</p></td><td><p>2082527</p></td><td><p>MUNICIPAL</p></td><td><p>0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR</p></td><td><p>851.907,07</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 350320 | SP | ARARAQUARA | SANTA CASA DE ARARAQUARA | 2082527 | MUNICIPAL | 0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR | 851.907,07 |
+|  |  |  |  |  |  | 0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS |  |

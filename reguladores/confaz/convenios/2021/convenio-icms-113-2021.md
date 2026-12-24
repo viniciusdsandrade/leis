@@ -49,7 +49,13 @@ III – o inciso II do parágrafo único da cláusula primeira:
 
 (Entidades Beneficiadas do Estado do Maranhão)
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>86.970.803/0001-94</p> </td> <td> <p>Centro Assistencial Elgitha Brandão</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>06.048.565/0001-25</p> </td> <td> <p>Associação de Pais e Amigos dos Excepcionais – APAE de São Luís</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>05.292.982/0001-56</p> </td> <td> <p>Fundação Antônio Jorge Dino</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>06.275.762/0001-87</p> </td> <td> <p>Santa Casa de Misericórdia do Maranhão</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Cururupu - MA</p> </td> <td> <p>06.128.938/0001-78</p> </td> <td> <p>Santa Casa de Misericórdia de Cururupu</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 1 | São Luís - MA | 86.970.803/0001-94 | Centro Assistencial Elgitha Brandão |
+| 2 | São Luís - MA | 06.048.565/0001-25 | Associação de Pais e Amigos dos Excepcionais – APAE de São Luís |
+| 3 | São Luís - MA | 05.292.982/0001-56 | Fundação Antônio Jorge Dino |
+| 4 | São Luís - MA | 06.275.762/0001-87 | Santa Casa de Misericórdia do Maranhão |
+| 5 | Cururupu - MA | 06.128.938/0001-78 | Santa Casa de Misericórdia de Cururupu |
 
 ”.
 

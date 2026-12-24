@@ -41,4 +41,11 @@ VALTER CASIMIRO SILVEIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ALUBAR METAIS E CABOS S.A</p></td></tr><tr><td><p>COORDENADAS UTM - POLIGONAL</p></td></tr><tr><td><p>Longitude</p></td><td><p>Latitude</p></td></tr><tr><td><p>751.415,30</p></td><td><p>9.828.205,06</p></td></tr><tr><td><p>751.289,05</p></td><td><p>9.828.283,97</p></td></tr><tr><td><p>751.511,78</p></td><td><p>9.828.642,59</p></td></tr><tr><td><p>751.638,0 3</p></td><td><p>9.828.563,68</p></td></tr></table>
+| ALUBAR METAIS E CABOS S.A |  |
+| --- | --- |
+| COORDENADAS UTM - POLIGONAL |  |
+| Longitude | Latitude |
+| 751.415,30 | 9.828.205,06 |
+| 751.289,05 | 9.828.283,97 |
+| 751.511,78 | 9.828.642,59 |
+| 751.638,0 3 | 9.828.563,68 |

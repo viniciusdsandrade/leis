@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NEY LAERT VILAR CALAZANS</p></td>      <td rowspan="1" colspan="1"><p>8,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO VINÍCIUS MENDONÇA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,23</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | NEY LAERT VILAR CALAZANS | 8,75 |
+| 2º | RODRIGO VINÍCIUS MENDONÇA PEREIRA | 7,23 |
 
 Lista de Pessoas com Deficiência:
 

@@ -31,4 +31,6 @@ VÍTOR MONTEIRO
 
 ANEXO(Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro eMEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201932009</p></td>      <td rowspan="1" colspan="1"><p>Direito (bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>100 (cem)</p></td>      <td rowspan="1" colspan="1"><p>Centro Universitário de Patos</p></td>      <td rowspan="1" colspan="1"><p>Centro Educacional de Ensino Superior de Patos Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Rua José Liberato, nº 437, Miramar, João Pessoa/PB</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro eMEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201932009 | Direito (bacharelado) | 100 (cem) | Centro Universitário de Patos | Centro Educacional de Ensino Superior de Patos Ltda. | Rua José Liberato, nº 437, Miramar, João Pessoa/PB |

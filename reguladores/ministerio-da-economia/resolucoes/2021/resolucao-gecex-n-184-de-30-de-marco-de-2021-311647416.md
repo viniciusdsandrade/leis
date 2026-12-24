@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluído no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, pelo período de 3 (três) meses, o produto conforme descrição, alíquota e quota a seguir discriminada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NCM</strong></p><p></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA (%)</p><p></p></td>      <td rowspan="1" colspan="1"><p>QUOTA</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3902.10.20</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sem carga</p><p></p></td>      <td rowspan="1" colspan="1"><p>0</p><p></p></td>      <td rowspan="1" colspan="1"><p>77.000 toneladas</p><p></p></td>     </tr>    </tbody>   </table>
+| **NCM** | DESCRIÇÃO | ALÍQUOTA (%) | QUOTA |
+| --- | --- | --- | --- |
+| 3902.10.20 | Sem carga | 0 | 77.000 toneladas |
 
 **Art. 2º** A Secretaria de Comércio Exterior do Ministério da Economia editará norma complementar, visando estabelecer os critérios de alocação das quotas mencionadas nesta Resolução.
 

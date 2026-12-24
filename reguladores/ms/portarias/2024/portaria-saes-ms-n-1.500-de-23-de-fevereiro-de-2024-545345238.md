@@ -39,4 +39,7 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação DF</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 57/2023</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Imunologia dos Transplantes da Fundação Hemocentro de Brasília, CNES 0011339</p></td>      <td rowspan="1" colspan="1"><p>959</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Curitiba/PR</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Imunogenética do Hospital Universitário Cajuru, CNES 0015407</p></td>      <td rowspan="1" colspan="1"><p>2.877</p></td>     </tr>    </tbody>   </table>
+| Deliberação DF | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 57/2023 | Brasília/DF | Estadual | Laboratório de Imunologia dos Transplantes da Fundação Hemocentro de Brasília, CNES 0011339 | 959 |
+|  | Curitiba/PR | Municipal | Laboratório de Imunogenética do Hospital Universitário Cajuru, CNES 0015407 | 2.877 |

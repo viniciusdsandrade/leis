@@ -31,7 +31,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>35.0</p> </td> <td> <p>20.035.00</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 35.0 | 20.035.00 | 3401.19.00 | Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados |
 
 ”.
 
@@ -39,7 +41,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>35.1</p> </td> <td> <p>20.035.01</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Lenços umedecidos</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 35.1 | 20.035.01 | 3401.19.00 | Lenços umedecidos |
 
 ”.
 
@@ -47,7 +51,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>35.0</p> </td> <td> <p>20.035.00</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 35.0 | 20.035.00 | 3401.19.00 | Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados |
 
 ”.
 
@@ -55,7 +61,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>35.1</p> </td> <td> <p>20.035.01</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Lenços umedecidos</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 35.1 | 20.035.01 | 3401.19.00 | Lenços umedecidos |
 
 ”.
 

@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA AGRICULTURA E PECUÁRIA, no uso das atribuições que lh
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Área Temática</p></td>      <td rowspan="1" colspan="1"><p>Ato Público de Liberação de Atividade Econômica</p></td>      <td rowspan="1" colspan="1"><p>Nível de classificação de Risco (I, II e III)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para aprovação tácita (dias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Inspeção de Produtos de Origem Animal</p></td>      <td rowspan="1" colspan="1"><p>Certificação para exportação de produtos destinados à alimentação animal</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>     </tr>    </tbody>   </table>
+|  | Área Temática | Ato Público de Liberação de Atividade Econômica | Nível de classificação de Risco (I, II e III) | Prazo para aprovação tácita (dias) |
+| --- | --- | --- | --- | --- |
+| 27 | Inspeção de Produtos de Origem Animal | Certificação para exportação de produtos destinados à alimentação animal | III | 05 |
 
 "NR
 
@@ -35,7 +37,9 @@ O MINISTRO DE ESTADO DA AGRICULTURA E PECUÁRIA, no uso das atribuições que lh
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Área Temática</p></td>      <td rowspan="1" colspan="1"><p>Ato Público de Liberação de Atividade Econômica</p></td>      <td rowspan="1" colspan="1"><p>Nível de classificação de Risco (I, II e III)</p></td>      <td rowspan="1" colspan="1"><p>Prazo para aprovação (dias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Inspeção de Produtos de Origem Animal</p></td>      <td rowspan="1" colspan="1"><p>Certificação de exportação de produtos de origem animal</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>    </tbody>   </table>
+|  | Área Temática | Ato Público de Liberação de Atividade Econômica | Nível de classificação de Risco (I, II e III) | Prazo para aprovação (dias) |
+| --- | --- | --- | --- | --- |
+| 01 | Inspeção de Produtos de Origem Animal | Certificação de exportação de produtos de origem animal | III | 02 |
 
 "NR
 

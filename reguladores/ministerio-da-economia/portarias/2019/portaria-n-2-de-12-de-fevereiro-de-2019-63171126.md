@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 "VI - Portaria SECINT nº 154, de 6 de fevereiro de 2019, publicada no D.O.U. de 8 de fevereiro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>0303.53.00</p></td><td><p>-- Sardinhas<em>(Sardina pilchardus, Sardinops spp., Sardinella spp.)</em>(Sardinha<em>(Sardina pilchardus)</em>e sardinelas<em>(Sardinops spp., Sardinella spp.)</em>*), anchoveta (espadilha*)<em>(Sprattus sprattus)</em></p></td><td><p>0%</p></td><td><p>60.000 toneladas</p></td><td><p>08/02/2019 a 07/08/2019</p></td></tr><tr><td></td><td></td><td></td><td><p>60.000 toneladas</p></td><td><p>09/08/2019 a 08/02/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 0303.53.00 | -- Sardinhas*(Sardina pilchardus, Sardinops spp., Sardinella spp.)*(Sardinha*(Sardina pilchardus)*e sardinelas*(Sardinops spp., Sardinella spp.)*\*), anchoveta (espadilha\*)*(Sprattus sprattus)* | 0% | 60.000 toneladas | 08/02/2019 a 07/08/2019 |
+|  |  |  | 60.000 toneladas | 09/08/2019 a 08/02/2020 |
 
 a) uma parcela de 57.000 toneladas, correspondente a 95% (noventa e cinco por cento) da cota global de cada semestre, será distribuída de acordo com a proporção, em quilogramas, das importações do produto realizadas pelas empresas interessadas, em relação à quantidade total importada pelo Brasil, desse produto, no período de janeiro de 2016 a dezembro de 2018, e contemplará as empresas que tenham importado, no período pesquisado, quantidade igual ou superior a 2% (dois por cento) do total;
 

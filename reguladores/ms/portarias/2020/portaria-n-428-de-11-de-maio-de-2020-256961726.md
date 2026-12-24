@@ -33,7 +33,9 @@ Considerando a manifestação favorável das respectivas Secretarias Estaduais d
 
 FÍGADO: 24.09
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 17 DF 01</p></td></tr><tr><td><p>IX - membro: Ana Virgínia Ferreira Figueira, cirurgiã geral, CRM 21691.</p></td></tr></table>
+Nº do SNT 1 02 17 DF 01
+
+IX - membro: Ana Virgínia Ferreira Figueira, cirurgiã geral, CRM 21691.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

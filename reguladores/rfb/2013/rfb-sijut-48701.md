@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48701/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48701/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48701"
-sha256_texto: "31d60c567d6b3af6b02d695f9e0bb7c9e1dbfbf07d5543c471d1a69f09c9abd8"
+sha256_texto: "71a52b30626f289bf15b1afabee487fd7bf527c4e1e44870a0d1f1ea6658fb35"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/BAU nº 104, de 16 de dezembro de 2013
@@ -25,6 +25,8 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM BAURU, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS - por estar configurada a hipótese de exclusão prevista no artigo 2º, § 4º e artigo 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, inadimplência em razão de pagamento de valores irrisórios a título de prestação mensal, de acordo com o entendimento disposto no Parecer PGFN/CDA nº 1.206/2013, a pessoa jurídica relacionada no quadro abaixo:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>65.566.457/0001-03 </p>    </td>    <td>    <p>BENEDITO APARECIDO SILVESTRE    - ME </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL |
+| --- | --- |
+| 65.566.457/0001-03 | BENEDITO APARECIDO SILVESTRE - ME |
 
 LUIZ CARLOS APARECIDO ANÉZIO

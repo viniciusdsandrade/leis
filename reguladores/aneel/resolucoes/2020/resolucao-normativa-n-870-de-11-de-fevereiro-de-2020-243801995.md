@@ -31,4 +31,14 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ANEXO Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Ressarcimento</p></td><td><p>jan/14</p></td><td><p>2014.1.11</p></td></tr><tr><td><p>Ressarcimento</p></td><td><p>jul/14</p></td><td><p>2014.2.4</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>jan/15</p></td><td><p>2015.1.6</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>jan/16</p></td><td><p>2016.1.3</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>mai/16</p></td><td><p>2016.2.5</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>set/16</p></td><td><p>2016.3.6</p></td></tr><tr><td><p>Reajuste do Parâmetros da Receita de CCEAR</p></td><td><p>jan/15</p></td><td><p>2015.1.6</p></td></tr><tr><td><p>Reajuste do Parâmetros da Receita de CCEAR</p></td><td><p>jan/16</p></td><td><p>2016.1.3</p></td></tr><tr><td><p>Reajuste do Parâmetros da Receita de CCEAR</p></td><td><p>jul/16</p></td><td><p>2016.3.5</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Ressarcimento | jan/14 | 2014.1.11 |
+| Ressarcimento | jul/14 | 2014.2.4 |
+| Comprometimento de Usinas | jan/15 | 2015.1.6 |
+| Comprometimento de Usinas | jan/16 | 2016.1.3 |
+| Comprometimento de Usinas | mai/16 | 2016.2.5 |
+| Comprometimento de Usinas | set/16 | 2016.3.6 |
+| Reajuste do Parâmetros da Receita de CCEAR | jan/15 | 2015.1.6 |
+| Reajuste do Parâmetros da Receita de CCEAR | jan/16 | 2016.1.3 |
+| Reajuste do Parâmetros da Receita de CCEAR | jul/16 | 2016.3.5 |

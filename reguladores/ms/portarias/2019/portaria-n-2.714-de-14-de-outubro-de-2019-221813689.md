@@ -49,4 +49,8 @@ JOÃO GABBARDO DOS REIS
 
 MUNICÍPIO CREDENCIADO - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CnR I</p></td><td><p>CnR II</p></td><td><p>CnR III</p></td></tr><tr><td></td><td></td><td></td><td><p>CnR I - Novo</p></td><td><p>CnR I - Total Atual</p></td><td><p>CnR II - Novo</p></td><td><p>CnR II - Total Atual</p></td><td><p>CnR III - Novo</p></td><td><p>CnR III - Total Atual</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | CnR I | CnR II | CnR III |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | CnR I - Novo | CnR I - Total Atual | CnR II - Novo | CnR II - Total Atual | CnR III - Novo | CnR III - Total Atual |
+| MG | 311860 | Contagem | 0 | 0 | 0 | 0 | 1 | 1 |
+| TOTAL | 0 | 0 | 0 | 0 | 1 | 1 |  |  |

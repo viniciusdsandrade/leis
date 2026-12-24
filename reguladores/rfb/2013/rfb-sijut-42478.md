@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42478/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42478/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42478"
-sha256_texto: "781cf0ee62efe0d56889f2629a37abe3ffd7151277f4d0ca14cdd71a18729f0f"
+sha256_texto: "53a5a6f0e66aa87f3dbda8ce035188c8318c297a63528eace5820bc547b370b9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 13, de 27 de maio de 2013
@@ -39,4 +39,5 @@ ANEXO ÚNICO
 
 Relação das pessoas excluídas do Parcelamento Especial
 
-<table>   <tr>    <td>    <p>00.416.410/0001-18</p>    </td>    <td>    <p>04.068.964/0001-22</p>    </td>    <td>    <p>61.472.650/0001-24</p>    </td>   </tr>  </table>
+| 00.416.410/0001-18 | 04.068.964/0001-22 | 61.472.650/0001-24 |
+| --- | --- | --- |

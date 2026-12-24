@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 178ª Reunião Ord
 
 "
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>54</p></td><td><p>Tim S/A</p></td><td><p>02.421.421/0001-11</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 54 | Tim S/A | 02.421.421/0001-11 | Rio de Janeiro - RJ | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
 
 ".
 
@@ -33,7 +35,11 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 178ª Reunião Ord
 
 "
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>148</p></td><td><p>GLOBENET CABOS SUBMARINOS S/A</p></td><td><p>02.934.071/0001-97</p></td><td><p>São Paulo - SP</p></td><td><p>CE, RJ, SP</p></td></tr><tr><td><p>149</p></td><td><p>NET BOTANIC INTERNET INTELIGENTE LTDA</p></td><td><p>07.570.207/0001-40</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>RJ</p></td></tr><tr><td><p>150</p></td><td><p>JUNTO TELECOM SERVIÇOS DE TELECOMUNICAÇÕES LTDA</p></td><td><p>17.192.192/0001-88</p></td><td><p>Belém - PA</p></td><td><p>PA</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 148 | GLOBENET CABOS SUBMARINOS S/A | 02.934.071/0001-97 | São Paulo - SP | CE, RJ, SP |
+| 149 | NET BOTANIC INTERNET INTELIGENTE LTDA | 07.570.207/0001-40 | Rio de Janeiro - RJ | RJ |
+| 150 | JUNTO TELECOM SERVIÇOS DE TELECOMUNICAÇÕES LTDA | 17.192.192/0001-88 | Belém - PA | PA |
 
 ".
 

@@ -29,4 +29,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.086400/2017-81</p></td><td><p>ADRIANA RIBEAUX GOMEZ</p></td><td><p>3101613</p></td><td><p>MG</p></td><td><p>DIVINOPOLIS</p></td></tr><tr><td><p>25000.085494/2017-71</p></td><td><p>YESMERI LAZO MARTINEZ</p></td><td><p>3101674</p></td><td><p>MG</p></td><td><p>RIBEIRAO DAS NEVES</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.086400/2017-81 | ADRIANA RIBEAUX GOMEZ | 3101613 | MG | DIVINOPOLIS |
+| 25000.085494/2017-71 | YESMERI LAZO MARTINEZ | 3101674 | MG | RIBEIRAO DAS NEVES |

@@ -29,7 +29,13 @@ Considerando a deliberação do Plenário do CFMV na XXIII Sessão Extraordinár
 
 Conselho Federal de Medicina Veterinária - CFMV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>38.338.618,62</p></td>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>38.197.960,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De Capital</p></td>      <td rowspan="1" colspan="1"><p>34.506.700,00</p></td>      <td rowspan="1" colspan="1"><p>De Capital</p></td>      <td rowspan="1" colspan="1"><p>34.647.358,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>72.845.318,62</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>72.845.318,62</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>Correntes</td><td>38.338.618,62</td><td>Correntes</td><td>38.197.960,00</td></tr>
+<tr><td>De Capital</td><td>34.506.700,00</td><td>De Capital</td><td>34.647.358,62</td></tr>
+<tr><td>TOTAL</td><td>72.845.318,62</td><td>TOTAL</td><td>72.845.318,62</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU, revogadas as disposições em contrário.
 

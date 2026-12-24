@@ -39,7 +39,19 @@ Distribuição de Lucros In Natura
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 17
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTECEDENTES</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>3 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>10 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quando reconhecer o dividendo a ser pago</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração do dividendo a ser pago</p></td>      <td rowspan="1" colspan="1"><p>11 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contabilização da diferença entre o valor contábil dos ativos distribuídos e o valor do dividendo a ser pago quando a entidade liquida a referida obrigação</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação e evidenciação</p></td>      <td rowspan="1" colspan="1"><p>15 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA EFETIVA</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXEMPLOS ILUSTRATIVOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| ANTECEDENTES | 1 - 2 |
+| ALCANCE | 3 - 8 |
+| QUESTÕES | 9 |
+| CONSENSO | 10 - 17 |
+| Quando reconhecer o dividendo a ser pago | 10 |
+| Mensuração do dividendo a ser pago | 11 - 13 |
+| Contabilização da diferença entre o valor contábil dos ativos distribuídos e o valor do dividendo a ser pago quando a entidade liquida a referida obrigação | 14 |
+| Apresentação e evidenciação | 15 - 17 |
+| DATA EFETIVA | 18 |
+| EXEMPLOS ILUSTRATIVOS |  |
 
 Referências
 

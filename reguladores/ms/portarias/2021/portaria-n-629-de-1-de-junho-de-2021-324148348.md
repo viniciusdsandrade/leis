@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituicao Adventista Este Bras de Prev e Ass a Saude / Hospital Adventista Silvestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 73.696.718/0002-19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2273357</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua dos Guararapes, nº 263, Cosme Velho, Rio de Janeiro/RJ, CEP: 22.241-220.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituicao Adventista Este Bras de Prev e Ass a Saude / Hospital Adventista Silvestre
+
+II - CNPJ: 73.696.718/0002-19
+
+III - CNES: 2273357
+
+IV - endereço: Rua dos Guararapes, nº 263, Cosme Velho, Rio de Janeiro/RJ, CEP: 22.241-220.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 ACRE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Hospital Estadual do Acre - FUNDHACRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 63.602.940/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2001586</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: BR 364 km 2, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Hospital Estadual do Acre - FUNDHACRE
+
+II - CNPJ: 63.602.940/0001-70
+
+III - CNES: 2001586
+
+IV - endereço: BR 364 km 2, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

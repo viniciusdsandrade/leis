@@ -31,7 +31,9 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E 
 
 **Art. 4º** As sugestões para as redações propostas no Art. 2º e no Art. 3º desta Portaria deverão ser apresentadas, obrigatoriamente, no formato de planilha editável, conforme exemplo abaixo, e deverão ser enviados para o e-mail: pescasudestesul.sap@agricultura.gov.br
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Artigo com o texto proposto nesta Portaria</p></td>      <td rowspan="1" colspan="1"><p>Sugestão de Redação do Contribuinte</p></td>      <td rowspan="1" colspan="1"><p>Justificativa Técnica/Jurídica da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa/Instituição Contribuinte</p></td>      <td rowspan="1" colspan="1"><p>E-mail para Contato</p></td>      <td rowspan="1" colspan="1"><p>Telefone para Contato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXXXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXX</p></td>     </tr>    </tbody>   </table>
+| Número do Artigo com o texto proposto nesta Portaria | Sugestão de Redação do Contribuinte | Justificativa Técnica/Jurídica da Proposta | Nome da Pessoa/Instituição Contribuinte | E-mail para Contato | Telefone para Contato |
+| --- | --- | --- | --- | --- | --- |
+| XXXXXXXXXXXXXX | XXXXXXXXXXXX | XXXXXXXXXXXX | XXXXXXXXXXXX | XXXXXXXXXXXX | XXXXX |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão na redação proposta nos artigos 2º e 3º desta Portaria levarão em conta a obediência aos demais ditames legais, acordos internacionais dos quais o Brasil é signatário, e as melhores informações científicas disponíveis.
 

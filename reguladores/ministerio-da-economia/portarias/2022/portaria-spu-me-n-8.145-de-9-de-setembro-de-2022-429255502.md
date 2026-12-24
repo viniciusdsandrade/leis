@@ -21,7 +21,418 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a legitimação fundiária, para fins de Regularização Fundiária de Interesse Social - REURB-S, conforme previsto no art. 8º da Lei nº 13.240, de 30 de dezembro de 2015, nos termos do ACORDO DE COOPERAÇÃO TÉCNICA / SPU-SE - Nº 03/2021, firmado entre a União e o Município de Aracaju, conforme § 5º do art. 12 da Portaria nº 2.826, de 31 de janeiro de 2020, das 410 (quatro centos e dez) unidades habitacionais do Residencial Vitória da Resistência, no bairro Lamarão, no município de Aracaju/SE, caracterizado em sua totalidade como terreno de marinha e acrescido de marinha e como área urbana consolidada, derivadas das Matrículas Cartoriais nºs 25.819 e 25.820, de 12 de maio de 2016, da 11º Oficio Imobiliário de Aracaju, e do RIP Primitivo nº 3105 0123029-30, com os seguintes RIP's individualizados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>R I P</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123374-83</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 1, LOTE 01 ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123375-64</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 2, LOTE 02 ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123376-45</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 3, LOTE 03 ANEXO I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123377-26</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 4, LOTE 04 ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123378-07</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 5, LOTE 05, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123379-98</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 6, LOTE 06, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123380-21</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 7, LOTE 07, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123381-02</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 8, LOTE 08, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123382-93</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 9, LOTE 09, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123383-74</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 10, LOTE 10, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123384-55</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 11, LOTE 11, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123385-36</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 12, LOTE 12, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123386-17</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 13, LOTE 13, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123387-06</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 14, LOTE 14, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123388-89</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 15, LOTE 15, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123389-60</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 16, LOTE 16, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123390-01</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 17, LOTE 17, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123391-84</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 18, LOTE 18, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123392-65</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 19, LOTE 19, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123393-46</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 20, LOTE 20, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123394-27</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 21, LOTE 21, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123395-08</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 22, LOTE 22, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123396-99</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 23, LOTE 23, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123397-70</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 24, LOTE 24, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123398-50</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 25, LOTE 25, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123399-31</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 26, LOTE 26, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123400-00</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 27, LOTE 27, ANEXO 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123401-90</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 28, LOTE 28, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123402-71</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 29, LOTE 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123403-52</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 30, LOTE 30, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123404-33</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 31, LOTE 31, ANEXO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123406-03</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 32, LOTE 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123407-86</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 33, LOTE 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123408-67</p></td>      <td rowspan="1" colspan="1"><p>R, SETE ,34, LOTE 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123409-48</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 35, LOTE 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123410-81</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 36, LOTE 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123411-62</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 37, LOTE 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123412-43</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 38, LOTE 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123413-24</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 39, LOTE 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123414-05</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 40, LOTE 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123415-96</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 41, LOTE 41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123416-77</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 42, LOTE 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123417-58</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 43, LOTE 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123418-39</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 44, LOTE 44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123419-10</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 455, LOTE 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123420-53</p></td>      <td rowspan="1" colspan="1"><p>R, SETE ,46, LOTE 46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123421-34</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 47, LOTE 47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123422-15</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 48, LOTE 48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123423-04</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 49, LOTE 49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123424-87</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 50, LOTE 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123425-68</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 51, LOTE 51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123426-49</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 52, LOTE 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123427-20</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 53, LOTE 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123428-00</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 54, LOTE 54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123429-91</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 55, LOTE 55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123430-25</p></td>      <td rowspan="1" colspan="1"><p>R, SETE, 56, LOTE 56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123431-06</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 57, LOTE 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123432-97</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 58, LOTE 58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123433-78</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 59, LOTE 59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123434-59</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 60, LOTE 60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123435-30</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 61, LOTE 61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123436-10</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 62, LOTE 62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123437-00</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 63, LOTE 63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123438-82</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 64, LOTE 64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123439-63</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 65, LOTE 65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123440-05</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 66, LOTE 66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123441-88</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 67, LOTE 67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123442-69</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 68, LOTE 68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123443-40</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 69, LOTE 69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123444-20</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 70, LOTE 70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123445-01</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 71, LOTE 71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123446-92</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 72, LOTE 72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123447-73</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 73, LOTE 73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123448-54</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 74, LOTE 74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123449-35</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 75, LOTE 75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123450-79</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 76, LOTE 76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123451-50</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 77, LOTE 77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123452-30</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 78, LOTE 78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123453-11</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 79, LOTE 79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123454-00</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 80, LOTE 80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123455-83</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 81, LOTE 81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123456-64</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 82, LOTE 82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123457-45</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 83, LOTE 83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123458-26</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 84, LOTE 84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123459-07</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, ESQUINA COM R SETE, 85, LOTE 85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123460-40</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 86, LOTE 86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123461-21</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 87, LOTE 87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123462-02</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 88, LOTE 88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123463-93</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 89, LOTE 89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123465-55</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 90, LOTE 90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123466-36</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 91, LOTE 91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123467-17</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 92, LOTE 92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123468-06</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 93, LOTE 93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123469-89</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 94, LOTE 94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123470-12</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 95, LOTE 95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123471-01</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 96, LOTE 96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123472-84</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 97, LOTE 97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123473-65</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 98, LOTE 98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123474-46</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 99, LOTE 99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123475-27</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 100, LOTE 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123476-08</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 101, LOTE 101</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123477-99</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 102, LOTE 102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123478-70</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 103, LOTE 103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123479-50</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 104, LOTE 104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123480-94</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 105, LOTE 105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123481-75</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 106, LOTE 106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123482-56</p></td>      <td rowspan="1" colspan="1"><p>R, SEIS, 107, LOTE 107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123483-37</p></td>      <td rowspan="1" colspan="1"><p>R, UM, ESQUINA COM R. SEIS, 108, LOTE 108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123484-18</p></td>      <td rowspan="1" colspan="1"><p>R, UM, 109, LOTE 109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123485-07</p></td>      <td rowspan="1" colspan="1"><p>R, UM, 110, LOTE 110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123486-80</p></td>      <td rowspan="1" colspan="1"><p>R, UM, ESQUINA COM R. CINCO,111, LOTE 111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123487-60</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 112, LOTE 112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123488-41</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 113, LOTE 113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123489-22</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 114, LOTE 114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123490-66</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 115, LOTE 105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123491-47</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 116, LOTE 116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123492-28</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 117, LOTE 117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123493-09</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 118, LOTE 118</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123494-90</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 119, LOTE 119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123495-70</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 120, LOTE 120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123496-51</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 121, LOTE 121</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123497-32</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 122, LOTE 122</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123498-13</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 123, LOTE 123</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123499-02</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 124, LOTE 124</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123500-72</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 125, LOTE 125</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123501-53</p></td>      <td rowspan="1" colspan="1"><p>AV, CINCO, 126, LOTE 126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123502-34</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 127, LOTE 127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123503-15</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 128, LOTE 128</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123504-04</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 129, LOTE 129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123505-87</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 130, LOTE 130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123506-68</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 131, LOTE 131</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123507-49</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 132, LOTE 132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123508-20</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, ESQUINA COM R CINCO, 133, LOTE 133</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123509-00</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 134, LOTE 134</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123510-44</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 135, LOTE 135</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123512-06</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, ESQUINA COM R SEIS, 136, LOTE 136</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123513-97</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 137, LOTE 137</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123514-78</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 138, LOTE 138</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123515-59</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 139, LOTE 139</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123516-30</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 140, LOTE 140</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123517-10</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 141, LOTE 141</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123518-00</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 142, LOTE 142</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123519-82</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 143, LOTE 143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123520-16</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 144, LOTE 144</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123521-05</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 145, LOTE 145</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123522-88</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 146, LOTE 146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123523-69</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 147, LOTE 147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123525-20</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 148, LOTE 148</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123526-01</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 149, LOTE 149</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123527-92</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 150, LOTE 150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123528-73</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 151, LOTE 151</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123529-54</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 152, LOTE 152</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123530-98</p></td>      <td rowspan="1" colspan="1"><p>R, CINCO, 153, LOTE 153</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123531-79</p></td>      <td rowspan="1" colspan="1"><p>R, UM, ESQUINA COM R CINCO, 154, LOTE 154</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123532-50</p></td>      <td rowspan="1" colspan="1"><p>R, UM, 155, LOTE 155</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123533-30</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, ESQUINA COM R. UM, 156, LOTE 156</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123534-11</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 157, LOTE 157</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123535-00</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 158, LOTE 158</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123536-83</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 159, LOTE 159</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123537-64</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 160, LOTE 160</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123538-45</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 161, LOTE 161</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123539-26</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 162, LOTE 162</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123540-60</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 163, LOTE 163</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123541-40</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 164, LOTE 164</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123542-21</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 165, LOTE 165</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123543-02</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 166, LOTE 166</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123544-93</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 167, LOTE 167</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123545-74</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 168, LOTE 168</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123546-55</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 169, LOTE 169</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123547-36</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 170, LOTE 170</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123548-17</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 171, LOTE 171</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123549-06</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 172, LOTE 172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123550-31</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 173, LOTE 173</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123551-12</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 174, LOTE 174</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123552-01</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 175, LOTE 175</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123553-84</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 176, LOTE 176</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123554-65</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 177, LOTE 177</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123555-46</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 178, LOTE 178</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123556-27</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 179, LOTE 179</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123557-08</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 180, LOTE 180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123558-99</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 181, LOTE 181</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123559-70</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 182, LOTE 182</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123560-03</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 183, LOTE 183</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123561-94</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 184, LOTE 184</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123562-75</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 185, LOTE 185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123563-56</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 186, LOTE 186</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123564-37</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 187, LOTE 187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123565-18</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 188, LOTE 188</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123566-07</p></td>      <td rowspan="1" colspan="1"><p>R, QUATRO, 189, LOTE 189</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123567-80</p></td>      <td rowspan="1" colspan="1"><p>R, UM, ESQUINA COM R QUATRO, 190, LOTE 190</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123568-60</p></td>      <td rowspan="1" colspan="1"><p>R, UM, 191, LOTE 191</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123569-41</p></td>      <td rowspan="1" colspan="1"><p>R, TRES ESQUINA COM R. UM,192, LOTE 192</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123570-85</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 193, LOTE 193</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123571-66</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 194, LOTE 194</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123572-47</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 195, LOTE 195</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123573-28</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 196, LOTE 196</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123574-09</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 197, LOTE 197</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123575-90</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 198, LOTE 198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123576-70</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 199, LOTE 199</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123577-51</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 200, LOTE 200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123578-32</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 201, LOTE 201</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123579-13</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 202, LOTE 202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123580-57</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 203, LOTE 203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123581-38</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 203, LOTE 203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123582-19</p></td>      <td rowspan="1" colspan="1"><p>R, TRES ESQUINA COM R. OITO, 205, LOTE 205</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123583-08</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 206, LOTE 206</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123584-80</p></td>      <td rowspan="1" colspan="1"><p>R, OITO,207, LOTE 207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123585-61</p></td>      <td rowspan="1" colspan="1"><p>R, TRE, 208, LOTE 208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123586-42</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 209, LOTE 209</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123587-23</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 210, LOTE 210</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123588-04</p></td>      <td rowspan="1" colspan="1"><p>R, TRES, 211, LOTE 211</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123589-95</p></td>      <td rowspan="1" colspan="1"><p>R, TRES,2 12, LOTE 212</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123590-29</p></td>      <td rowspan="1" colspan="1"><p>R, UM, ESQUINA COM R. TRES, 213, LOTE 213</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123591-00</p></td>      <td rowspan="1" colspan="1"><p>R, UM, 214, LOTE 214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123592-90</p></td>      <td rowspan="1" colspan="1"><p>R, DOIS, 215, LOTE 215</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123593-71</p></td>      <td rowspan="1" colspan="1"><p>R, DOIS, 216, LOTE 216</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123594-52</p></td>      <td rowspan="1" colspan="1"><p>R, DOIS, 217, LOTE 217</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123595-33</p></td>      <td rowspan="1" colspan="1"><p>R, DOIS, 218, LOTE 218</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123596-14</p></td>      <td rowspan="1" colspan="1"><p>R, DOIS, 219, LOTE 219</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123597-03</p></td>      <td rowspan="1" colspan="1"><p>R, DOIS, 220, LOTE 220</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123598-86</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, ESQUINA COM R. DOIS, 221, LOTE 221</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123599-67</p></td>      <td rowspan="1" colspan="1"><p>R, OITO,222, LOTE 222</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123600-35</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, 223, LOTE 223</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123601-16</p></td>      <td rowspan="1" colspan="1"><p>R, OITO, ESQUINA COM R. TRES,224, LOTE 224</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123602-05</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, ESQUINA COM TV. TRES,225, LOTE 225</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123603-88</p></td>      <td rowspan="1" colspan="1"><p>AV, NOVE, 226, LOTE 226</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123604-69</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 227, LOTE 227</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123605-40</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 228, LOTE 228</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123606-20</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 229, LOTE 229</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123607-01</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 230, LOTE 230</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123608-92</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 231, LOTE 231</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123609-73</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 232, LOTE 232</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123610-07</p></td>      <td rowspan="1" colspan="1"><p>R, NOVA, 233, LOTE 233</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123611-98</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 234, LOTE 234</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123612-79</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, ESQUINA COM R. 11, 235, LOTE 235</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123613-50</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 236, LOTE 236</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123614-30</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 237, LOTE 237</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123615-11</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 238, LOTE 238</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123616-00</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 239, LOTE 239</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123617-83</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 240, LOTE 240</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123618-64</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 241, LOTE 241</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123619-45</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 242, LOTE 242</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123620-89</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 243, LOTE 243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123621-60</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 244, LOTE 244</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123622-40</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE,245, LOTE 245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123623-21</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, ESQUINA COM TV. TRES, 246, LOTE 246</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123624-02</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, ESQUINA COM TV. DOIS, 247, LOTE 247</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123625-93</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 248, LOTE 248</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123626-74</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 249, LOTE 249</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123627-55</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 250, LOTE 250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123628-36</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 251, LOTE 251</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123629-17</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 252, LOTE 252</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123630-50</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 253, LOTE 253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123631-31</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 254, LOTE 254</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123632-12</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 255, LOTE 255</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123633-01</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 256, LOTE 256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123634-84</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 257, LOTE 257</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123635-65</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 258, LOTE 258</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123636-46</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 259, LOTE 259</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123637-27</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 260, LOTE 260</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123638-08</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 261, LOTE 261</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123640-22</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 262, LOTE 262</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123641-03</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 263, LOTE 263</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123642-94</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 264, LOTE 264</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123643-75</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 265, LOTE 265</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123644-56</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 266, LOTE 266</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123645-37</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 267, LOTE 267</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123646-18</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 268, LOTE 268</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123647-07</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 269, LOTE 269</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123648-80</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 270, LOTE 270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123649-60</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 271, LOTE 271</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123650-02</p></td>      <td rowspan="1" colspan="1"><p>R, O NZE, 272, LOTE 272</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123651-85</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 273, LOTE 273</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123652-66</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, ESQUINA COM TV. UM, 274, LOTE 274</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123653-47</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, ESQUINA COM TV. UM, 275, LOTE 275</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123654-28</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 276, LOTE 276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123655-09</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 277, LOTE 277</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123656-90</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 278, LOTE 278</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123657-70</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 279, LOTE 279</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123658-51</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 280, LOTE 280</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123659-32</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 281, LOTE 281</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123660-76</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 282, LOTE 282</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123661-57</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 283, LOTE 283</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123662-38</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 284, LOTE 284</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123663-19</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 285, LOTE 285</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123664-08</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 286, LOTE 286</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123665-80</p></td>      <td rowspan="1" colspan="1"><p>R, NOVE, 287, LOTE 287</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123666-61</p></td>      <td rowspan="1" colspan="1"><p>AV, NOVE, 288, LOTE 288</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123667-42</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, ESQUINA COM TV. UM, 289, LOTE 289</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123668-23</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, ESQUINA COM TV. UM, 290, LOTE 290</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123669-04</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 291, LOTE 291</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123670-48</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 292, LOTE 292</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123671-29</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 293, LOTE 293</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123672-00</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 294, LOTE 294</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123673-90</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 295, LOTE 295</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123674-71</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 296, LOTE 296</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123675-52</p></td>      <td rowspan="1" colspan="1"><p>R, PAULO FIGUEREDO BARRETO, 297, LOTE 297</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123676-33</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 298, LOTE 298</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123677-14</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 299, LOTE 299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123678-03</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 300, LOTE 300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123679-86</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 301, LOTE 301</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123680-10</p></td>      <td rowspan="1" colspan="1"><p>R, DEZESSEIS, 302, LOTE 302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123681-09</p></td>      <td rowspan="1" colspan="1"><p>R, DEZESSEIS, 303, LOTE 303</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123682-81</p></td>      <td rowspan="1" colspan="1"><p>R, DEZESSEIS, 304, LOTE 304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123683-62</p></td>      <td rowspan="1" colspan="1"><p>R, DEZESSEIS, 305, LOTE 305</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123684-43</p></td>      <td rowspan="1" colspan="1"><p>R, DEZESSEIS, 306, LOTE 306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123685-24</p></td>      <td rowspan="1" colspan="1"><p>R, DEZESSEIS, 307, LOTE 307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123686-05</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 308, LOTE 308</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123687-96</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 309, LOTE 309</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123688-77</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 310, LOTE 310</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123689-58</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 311, LOTE 311</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123690-91</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE,312, LOTE 312</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123691-72</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 313, LOTE 313</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123692-53</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, ESQUINA COM R. ONZE, 314, LOTE 314</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123721-22</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 315, LOTE 315</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123724-75</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 316, LOTE 316</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123726-37</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 317, LOTE 317</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123727-18</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 318, LOTE 318</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123728-07</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 319, LOTE 319</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123730-13</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 320, LOTE 320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123732-85</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 321, LOTE 321</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123733-66</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 322, LOTE 322</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123734-47</p></td>      <td rowspan="1" colspan="1"><p>R, QUINZE, 323, LOTE 323</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123735-28</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, ESQUINA COM R. QUINZE, 324, LOTE 324</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123737-90</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 325, LOTE 325</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123740-95</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 326, LOTE 326</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123743-38</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, ESQUINA COM R. QUATORZE, 327, LOTE 327</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123754-90</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 328, LOTE 328</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123758-14</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 329, LOTE 329</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123761-10</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 330, LOTE 330</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123764-62</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 331, LOTE 331</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123777-87</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 332, LOTE 332</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123778-68</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 333, LOTE 333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123779-49</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 334, LOTE 334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123780-82</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 335, LOTE 335</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123781-63</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, ESQUINA COM R. ONZE, 336, LOTE 336</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123782-44</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, ESQUINA COM R. ONZE, 337, LOTE 337</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123783-25</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 338, LOTE 338</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123784-06</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 339, LOTE 339</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123785-97</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 340, LOTE 340</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123786-78</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 341, LOTE 341</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123787-59</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 342, LOTE 342</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123788-30</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 343, LOTE 343</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123789-10</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 344, LOTE 344</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123790-54</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 345, LOTE 345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123791-35</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 346, LOTE 346</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123792-16</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 347, LOTE 347</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123793-05</p></td>      <td rowspan="1" colspan="1"><p>R, QUATORZE, 348, LOTE 348</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123794-88</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, ESQUINA COM R. QUATORZE, 349, LOTE 349</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123795-69</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 350, LOTE 350</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123796-40</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 351, LOTE 351</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123797-20</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 352, LOTE 352</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123798-01</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 353, LOTE 353</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123799-92</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 354, LOTE 354</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123800-60</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 355, LOTE 355</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123801-41</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 356, LOTE 356</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123802-22</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 357, LOTE 357</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123803-03</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 358, LOTE 358</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123804-94</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 359, LOTE 359</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123805-75</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 360, LOTE 360</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123806-56</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 361, LOTE 361</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123807-37</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 362, LOTE 362</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123808-18</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, ESQUINA COM R. ONZE, 363, LOTE 363</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123817-09</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 364, LOTE 364</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123821-95</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 365, LOTE 365</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123825-19</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 366, LOTE 366</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123828-61</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 367, LOTE 367</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123829-42</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 368, LOTE 368</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123831-67</p></td>      <td rowspan="1" colspan="1"><p>R, PAULO FIGUEREDO BARRETO, 369, LOTE 369</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123834-00</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 370, LOTE 370</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123836-71</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 371, LOTE 371</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123839-14</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 372, LOTE 372</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123842-10</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 373, LOTE 373</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123846-43</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 374, LOTE 374</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123862-63</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 375, LOTE 375</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123866-97</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 376, LOTE 376</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123867-78</p></td>      <td rowspan="1" colspan="1"><p>R, TREZE, 377, LOTE 377</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123868-59</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, ESQUINA COM R. DEZ, 378, LOTE 378</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123869-30</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 379, LOTE 379</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123870-73</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 380, LOTE 380</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123871-54</p></td>      <td rowspan="1" colspan="1"><p>R, DEZ, 381, LOTE 381</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123872-35</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 382, LOTE 382</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123873-16</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 383, LOTE 383</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123874-05</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 384, LOTE 384</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123875-88</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 385, LOTE 385</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123876-69</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 386, LOTE 386</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123877-40</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 387, LOTE 387</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123878-20</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 388, LOTE 388</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123879-01</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 389, LOTE 389</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123880-45</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 390, LOTE 390</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123881-26</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 391, LOTE 391</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123882-07</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 392, LOTE 392</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123883-98</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 393, LOTE 393</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123884-79</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 394, LOTE 394</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123885-50</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, ESQUINA COM R. ONZE, 395, LOTE 395</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123886-30</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, ESQUINA COM R. ONZE, 396, LOTE 396</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123887-11</p></td>      <td rowspan="1" colspan="1"><p>R, PAULO FIGUEREDO BARRETO, 397, LOTE 397</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123888-00</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 398, LOTE 398</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123889-83</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 399, LOTE 399</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123890-17</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 400, LOTE 400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123891-06</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 401, LOTE 401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123892-89</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 402, LOTE 402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123893-60</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 403, LOTE 403</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123894-40</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 404, LOTE 404</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123895-21</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 405, LOTE 405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123896-02</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, 406, LOTE 406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123897-93</p></td>      <td rowspan="1" colspan="1"><p>R, DOZE, ESQUINA COM R. ONZE, 407, LOTE 407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123898-74</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 408, LOTE 408</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123899-55</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 409, LOTE 409</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3105 0123900-23</p></td>      <td rowspan="1" colspan="1"><p>R, ONZE, 410, LOTE 410</p></td>     </tr>    </tbody>   </table>
+| R I P | Localização |
+| --- | --- |
+| 3105 0123374-83 | R, SETE, 1, LOTE 01 ANEXO 01 |
+| 3105 0123375-64 | R, SETE, 2, LOTE 02 ANEXO 01 |
+| 3105 0123376-45 | R, SETE, 3, LOTE 03 ANEXO I |
+| 3105 0123377-26 | R, SETE, 4, LOTE 04 ANEXO 01 |
+| 3105 0123378-07 | R, SETE, 5, LOTE 05, ANEXO 01 |
+| 3105 0123379-98 | R, SETE, 6, LOTE 06, ANEXO 01 |
+| 3105 0123380-21 | R, SETE, 7, LOTE 07, ANEXO 01 |
+| 3105 0123381-02 | R, SETE, 8, LOTE 08, ANEXO 01 |
+| 3105 0123382-93 | R, SETE, 9, LOTE 09, ANEXO 01 |
+| 3105 0123383-74 | R, SETE, 10, LOTE 10, ANEXO 01 |
+| 3105 0123384-55 | R, SETE, 11, LOTE 11, ANEXO 01 |
+| 3105 0123385-36 | R, SETE, 12, LOTE 12, ANEXO 01 |
+| 3105 0123386-17 | R, SETE, 13, LOTE 13, ANEXO 01 |
+| 3105 0123387-06 | R, SETE, 14, LOTE 14, ANEXO 01 |
+| 3105 0123388-89 | R, SETE, 15, LOTE 15, ANEXO 01 |
+| 3105 0123389-60 | R, SETE, 16, LOTE 16, ANEXO 01 |
+| 3105 0123390-01 | R, SETE, 17, LOTE 17, ANEXO 01 |
+| 3105 0123391-84 | R, SETE, 18, LOTE 18, ANEXO 01 |
+| 3105 0123392-65 | R, SETE, 19, LOTE 19, ANEXO 01 |
+| 3105 0123393-46 | R, SETE, 20, LOTE 20, ANEXO 01 |
+| 3105 0123394-27 | R, SETE, 21, LOTE 21, ANEXO 01 |
+| 3105 0123395-08 | R, SETE, 22, LOTE 22, ANEXO 01 |
+| 3105 0123396-99 | R, SETE, 23, LOTE 23, ANEXO 01 |
+| 3105 0123397-70 | R, SETE, 24, LOTE 24, ANEXO 01 |
+| 3105 0123398-50 | R, SETE, 25, LOTE 25, ANEXO 01 |
+| 3105 0123399-31 | R, SETE, 26, LOTE 26, ANEXO 01 |
+| 3105 0123400-00 | R, SETE, 27, LOTE 27, ANEXO 1 |
+| 3105 0123401-90 | R, SETE, 28, LOTE 28, ANEXO 01 |
+| 3105 0123402-71 | R, SETE, 29, LOTE 29 |
+| 3105 0123403-52 | R, SETE, 30, LOTE 30, ANEXO 01 |
+| 3105 0123404-33 | R, SETE, 31, LOTE 31, ANEXO 01 |
+| 3105 0123406-03 | R, SETE, 32, LOTE 32 |
+| 3105 0123407-86 | R, SETE, 33, LOTE 33 |
+| 3105 0123408-67 | R, SETE ,34, LOTE 34 |
+| 3105 0123409-48 | R, SETE, 35, LOTE 35 |
+| 3105 0123410-81 | R, SETE, 36, LOTE 36 |
+| 3105 0123411-62 | R, SETE, 37, LOTE 37 |
+| 3105 0123412-43 | R, SETE, 38, LOTE 38 |
+| 3105 0123413-24 | R, SETE, 39, LOTE 39 |
+| 3105 0123414-05 | R, SETE, 40, LOTE 40 |
+| 3105 0123415-96 | R, SETE, 41, LOTE 41 |
+| 3105 0123416-77 | R, SETE, 42, LOTE 42 |
+| 3105 0123417-58 | R, SETE, 43, LOTE 43 |
+| 3105 0123418-39 | R, SETE, 44, LOTE 44 |
+| 3105 0123419-10 | R, SETE, 455, LOTE 45 |
+| 3105 0123420-53 | R, SETE ,46, LOTE 46 |
+| 3105 0123421-34 | R, SETE, 47, LOTE 47 |
+| 3105 0123422-15 | R, SETE, 48, LOTE 48 |
+| 3105 0123423-04 | R, SETE, 49, LOTE 49 |
+| 3105 0123424-87 | R, SETE, 50, LOTE 50 |
+| 3105 0123425-68 | R, SETE, 51, LOTE 51 |
+| 3105 0123426-49 | R, SETE, 52, LOTE 52 |
+| 3105 0123427-20 | R, SETE, 53, LOTE 53 |
+| 3105 0123428-00 | R, SETE, 54, LOTE 54 |
+| 3105 0123429-91 | R, SETE, 55, LOTE 55 |
+| 3105 0123430-25 | R, SETE, 56, LOTE 56 |
+| 3105 0123431-06 | R, SEIS, 57, LOTE 57 |
+| 3105 0123432-97 | R, SEIS, 58, LOTE 58 |
+| 3105 0123433-78 | R, SEIS, 59, LOTE 59 |
+| 3105 0123434-59 | R, SEIS, 60, LOTE 60 |
+| 3105 0123435-30 | R, SEIS, 61, LOTE 61 |
+| 3105 0123436-10 | R, SEIS, 62, LOTE 62 |
+| 3105 0123437-00 | R, SEIS, 63, LOTE 63 |
+| 3105 0123438-82 | R, SEIS, 64, LOTE 64 |
+| 3105 0123439-63 | R, SEIS, 65, LOTE 65 |
+| 3105 0123440-05 | R, SEIS, 66, LOTE 66 |
+| 3105 0123441-88 | R, SEIS, 67, LOTE 67 |
+| 3105 0123442-69 | R, SEIS, 68, LOTE 68 |
+| 3105 0123443-40 | R, SEIS, 69, LOTE 69 |
+| 3105 0123444-20 | R, SEIS, 70, LOTE 70 |
+| 3105 0123445-01 | R, SEIS, 71, LOTE 71 |
+| 3105 0123446-92 | R, SEIS, 72, LOTE 72 |
+| 3105 0123447-73 | R, SEIS, 73, LOTE 73 |
+| 3105 0123448-54 | R, SEIS, 74, LOTE 74 |
+| 3105 0123449-35 | R, SEIS, 75, LOTE 75 |
+| 3105 0123450-79 | R, SEIS, 76, LOTE 76 |
+| 3105 0123451-50 | R, SEIS, 77, LOTE 77 |
+| 3105 0123452-30 | R, SEIS, 78, LOTE 78 |
+| 3105 0123453-11 | R, SEIS, 79, LOTE 79 |
+| 3105 0123454-00 | R, SEIS, 80, LOTE 80 |
+| 3105 0123455-83 | R, SEIS, 81, LOTE 81 |
+| 3105 0123456-64 | R, SEIS, 82, LOTE 82 |
+| 3105 0123457-45 | R, SEIS, 83, LOTE 83 |
+| 3105 0123458-26 | R, OITO, 84, LOTE 84 |
+| 3105 0123459-07 | R, OITO, ESQUINA COM R SETE, 85, LOTE 85 |
+| 3105 0123460-40 | R, SEIS, 86, LOTE 86 |
+| 3105 0123461-21 | R, SEIS, 87, LOTE 87 |
+| 3105 0123462-02 | R, SEIS, 88, LOTE 88 |
+| 3105 0123463-93 | R, SEIS, 89, LOTE 89 |
+| 3105 0123465-55 | R, SEIS, 90, LOTE 90 |
+| 3105 0123466-36 | R, SEIS, 91, LOTE 91 |
+| 3105 0123467-17 | R, SEIS, 92, LOTE 92 |
+| 3105 0123468-06 | R, SEIS, 93, LOTE 93 |
+| 3105 0123469-89 | R, SEIS, 94, LOTE 94 |
+| 3105 0123470-12 | R, SEIS, 95, LOTE 95 |
+| 3105 0123471-01 | R, SEIS, 96, LOTE 96 |
+| 3105 0123472-84 | R, SEIS, 97, LOTE 97 |
+| 3105 0123473-65 | R, SEIS, 98, LOTE 98 |
+| 3105 0123474-46 | R, SEIS, 99, LOTE 99 |
+| 3105 0123475-27 | R, SEIS, 100, LOTE 100 |
+| 3105 0123476-08 | R, SEIS, 101, LOTE 101 |
+| 3105 0123477-99 | R, SEIS, 102, LOTE 102 |
+| 3105 0123478-70 | R, SEIS, 103, LOTE 103 |
+| 3105 0123479-50 | R, SEIS, 104, LOTE 104 |
+| 3105 0123480-94 | R, SEIS, 105, LOTE 105 |
+| 3105 0123481-75 | R, SEIS, 106, LOTE 106 |
+| 3105 0123482-56 | R, SEIS, 107, LOTE 107 |
+| 3105 0123483-37 | R, UM, ESQUINA COM R. SEIS, 108, LOTE 108 |
+| 3105 0123484-18 | R, UM, 109, LOTE 109 |
+| 3105 0123485-07 | R, UM, 110, LOTE 110 |
+| 3105 0123486-80 | R, UM, ESQUINA COM R. CINCO,111, LOTE 111 |
+| 3105 0123487-60 | R, CINCO, 112, LOTE 112 |
+| 3105 0123488-41 | R, CINCO, 113, LOTE 113 |
+| 3105 0123489-22 | R, CINCO, 114, LOTE 114 |
+| 3105 0123490-66 | R, CINCO, 115, LOTE 105 |
+| 3105 0123491-47 | R, CINCO, 116, LOTE 116 |
+| 3105 0123492-28 | R, CINCO, 117, LOTE 117 |
+| 3105 0123493-09 | R, CINCO, 118, LOTE 118 |
+| 3105 0123494-90 | R, CINCO, 119, LOTE 119 |
+| 3105 0123495-70 | R, CINCO, 120, LOTE 120 |
+| 3105 0123496-51 | R, CINCO, 121, LOTE 121 |
+| 3105 0123497-32 | R, CINCO, 122, LOTE 122 |
+| 3105 0123498-13 | R, CINCO, 123, LOTE 123 |
+| 3105 0123499-02 | R, CINCO, 124, LOTE 124 |
+| 3105 0123500-72 | R, CINCO, 125, LOTE 125 |
+| 3105 0123501-53 | AV, CINCO, 126, LOTE 126 |
+| 3105 0123502-34 | R, CINCO, 127, LOTE 127 |
+| 3105 0123503-15 | R, CINCO, 128, LOTE 128 |
+| 3105 0123504-04 | R, CINCO, 129, LOTE 129 |
+| 3105 0123505-87 | R, CINCO, 130, LOTE 130 |
+| 3105 0123506-68 | R, CINCO, 131, LOTE 131 |
+| 3105 0123507-49 | R, CINCO, 132, LOTE 132 |
+| 3105 0123508-20 | R, OITO, ESQUINA COM R CINCO, 133, LOTE 133 |
+| 3105 0123509-00 | R, OITO, 134, LOTE 134 |
+| 3105 0123510-44 | R, OITO, 135, LOTE 135 |
+| 3105 0123512-06 | R, OITO, ESQUINA COM R SEIS, 136, LOTE 136 |
+| 3105 0123513-97 | R, CINCO, 137, LOTE 137 |
+| 3105 0123514-78 | R, CINCO, 138, LOTE 138 |
+| 3105 0123515-59 | R, CINCO, 139, LOTE 139 |
+| 3105 0123516-30 | R, CINCO, 140, LOTE 140 |
+| 3105 0123517-10 | R, CINCO, 141, LOTE 141 |
+| 3105 0123518-00 | R, CINCO, 142, LOTE 142 |
+| 3105 0123519-82 | R, CINCO, 143, LOTE 143 |
+| 3105 0123520-16 | R, CINCO, 144, LOTE 144 |
+| 3105 0123521-05 | R, CINCO, 145, LOTE 145 |
+| 3105 0123522-88 | R, CINCO, 146, LOTE 146 |
+| 3105 0123523-69 | R, CINCO, 147, LOTE 147 |
+| 3105 0123525-20 | R, CINCO, 148, LOTE 148 |
+| 3105 0123526-01 | R, CINCO, 149, LOTE 149 |
+| 3105 0123527-92 | R, CINCO, 150, LOTE 150 |
+| 3105 0123528-73 | R, CINCO, 151, LOTE 151 |
+| 3105 0123529-54 | R, CINCO, 152, LOTE 152 |
+| 3105 0123530-98 | R, CINCO, 153, LOTE 153 |
+| 3105 0123531-79 | R, UM, ESQUINA COM R CINCO, 154, LOTE 154 |
+| 3105 0123532-50 | R, UM, 155, LOTE 155 |
+| 3105 0123533-30 | R, QUATRO, ESQUINA COM R. UM, 156, LOTE 156 |
+| 3105 0123534-11 | R, QUATRO, 157, LOTE 157 |
+| 3105 0123535-00 | R, QUATRO, 158, LOTE 158 |
+| 3105 0123536-83 | R, QUATRO, 159, LOTE 159 |
+| 3105 0123537-64 | R, QUATRO, 160, LOTE 160 |
+| 3105 0123538-45 | R, QUATRO, 161, LOTE 161 |
+| 3105 0123539-26 | R, QUATRO, 162, LOTE 162 |
+| 3105 0123540-60 | R, QUATRO, 163, LOTE 163 |
+| 3105 0123541-40 | R, QUATRO, 164, LOTE 164 |
+| 3105 0123542-21 | R, QUATRO, 165, LOTE 165 |
+| 3105 0123543-02 | R, QUATRO, 166, LOTE 166 |
+| 3105 0123544-93 | R, QUATRO, 167, LOTE 167 |
+| 3105 0123545-74 | R, QUATRO, 168, LOTE 168 |
+| 3105 0123546-55 | R, QUATRO, 169, LOTE 169 |
+| 3105 0123547-36 | R, QUATRO, 170, LOTE 170 |
+| 3105 0123548-17 | R, QUATRO, 171, LOTE 171 |
+| 3105 0123549-06 | R, QUATRO, 172, LOTE 172 |
+| 3105 0123550-31 | R, QUATRO, 173, LOTE 173 |
+| 3105 0123551-12 | R, OITO, 174, LOTE 174 |
+| 3105 0123552-01 | R, OITO, 175, LOTE 175 |
+| 3105 0123553-84 | R, OITO, 176, LOTE 176 |
+| 3105 0123554-65 | R, OITO, 177, LOTE 177 |
+| 3105 0123555-46 | R, QUATRO, 178, LOTE 178 |
+| 3105 0123556-27 | R, QUATRO, 179, LOTE 179 |
+| 3105 0123557-08 | R, QUATRO, 180, LOTE 180 |
+| 3105 0123558-99 | R, QUATRO, 181, LOTE 181 |
+| 3105 0123559-70 | R, QUATRO, 182, LOTE 182 |
+| 3105 0123560-03 | R, QUATRO, 183, LOTE 183 |
+| 3105 0123561-94 | R, QUATRO, 184, LOTE 184 |
+| 3105 0123562-75 | R, QUATRO, 185, LOTE 185 |
+| 3105 0123563-56 | R, QUATRO, 186, LOTE 186 |
+| 3105 0123564-37 | R, QUATRO, 187, LOTE 187 |
+| 3105 0123565-18 | R, QUATRO, 188, LOTE 188 |
+| 3105 0123566-07 | R, QUATRO, 189, LOTE 189 |
+| 3105 0123567-80 | R, UM, ESQUINA COM R QUATRO, 190, LOTE 190 |
+| 3105 0123568-60 | R, UM, 191, LOTE 191 |
+| 3105 0123569-41 | R, TRES ESQUINA COM R. UM,192, LOTE 192 |
+| 3105 0123570-85 | R, TRES, 193, LOTE 193 |
+| 3105 0123571-66 | R, TRES, 194, LOTE 194 |
+| 3105 0123572-47 | R, TRES, 195, LOTE 195 |
+| 3105 0123573-28 | R, TRES, 196, LOTE 196 |
+| 3105 0123574-09 | R, TRES, 197, LOTE 197 |
+| 3105 0123575-90 | R, TRES, 198, LOTE 198 |
+| 3105 0123576-70 | R, TRES, 199, LOTE 199 |
+| 3105 0123577-51 | R, TRES, 200, LOTE 200 |
+| 3105 0123578-32 | R, TRES, 201, LOTE 201 |
+| 3105 0123579-13 | R, TRES, 202, LOTE 202 |
+| 3105 0123580-57 | R, TRES, 203, LOTE 203 |
+| 3105 0123581-38 | R, TRES, 203, LOTE 203 |
+| 3105 0123582-19 | R, TRES ESQUINA COM R. OITO, 205, LOTE 205 |
+| 3105 0123583-08 | R, OITO, 206, LOTE 206 |
+| 3105 0123584-80 | R, OITO,207, LOTE 207 |
+| 3105 0123585-61 | R, TRE, 208, LOTE 208 |
+| 3105 0123586-42 | R, TRES, 209, LOTE 209 |
+| 3105 0123587-23 | R, TRES, 210, LOTE 210 |
+| 3105 0123588-04 | R, TRES, 211, LOTE 211 |
+| 3105 0123589-95 | R, TRES,2 12, LOTE 212 |
+| 3105 0123590-29 | R, UM, ESQUINA COM R. TRES, 213, LOTE 213 |
+| 3105 0123591-00 | R, UM, 214, LOTE 214 |
+| 3105 0123592-90 | R, DOIS, 215, LOTE 215 |
+| 3105 0123593-71 | R, DOIS, 216, LOTE 216 |
+| 3105 0123594-52 | R, DOIS, 217, LOTE 217 |
+| 3105 0123595-33 | R, DOIS, 218, LOTE 218 |
+| 3105 0123596-14 | R, DOIS, 219, LOTE 219 |
+| 3105 0123597-03 | R, DOIS, 220, LOTE 220 |
+| 3105 0123598-86 | R, OITO, ESQUINA COM R. DOIS, 221, LOTE 221 |
+| 3105 0123599-67 | R, OITO,222, LOTE 222 |
+| 3105 0123600-35 | R, OITO, 223, LOTE 223 |
+| 3105 0123601-16 | R, OITO, ESQUINA COM R. TRES,224, LOTE 224 |
+| 3105 0123602-05 | R, NOVE, ESQUINA COM TV. TRES,225, LOTE 225 |
+| 3105 0123603-88 | AV, NOVE, 226, LOTE 226 |
+| 3105 0123604-69 | R, NOVE, 227, LOTE 227 |
+| 3105 0123605-40 | R, NOVE, 228, LOTE 228 |
+| 3105 0123606-20 | R, NOVE, 229, LOTE 229 |
+| 3105 0123607-01 | R, NOVE, 230, LOTE 230 |
+| 3105 0123608-92 | R, NOVE, 231, LOTE 231 |
+| 3105 0123609-73 | R, NOVE, 232, LOTE 232 |
+| 3105 0123610-07 | R, NOVA, 233, LOTE 233 |
+| 3105 0123611-98 | R, NOVE, 234, LOTE 234 |
+| 3105 0123612-79 | R, NOVE, ESQUINA COM R. 11, 235, LOTE 235 |
+| 3105 0123613-50 | R, ONZE, 236, LOTE 236 |
+| 3105 0123614-30 | R, ONZE, 237, LOTE 237 |
+| 3105 0123615-11 | R, ONZE, 238, LOTE 238 |
+| 3105 0123616-00 | R, ONZE, 239, LOTE 239 |
+| 3105 0123617-83 | R, ONZE, 240, LOTE 240 |
+| 3105 0123618-64 | R, ONZE, 241, LOTE 241 |
+| 3105 0123619-45 | R, ONZE, 242, LOTE 242 |
+| 3105 0123620-89 | R, ONZE, 243, LOTE 243 |
+| 3105 0123621-60 | R, ONZE, 244, LOTE 244 |
+| 3105 0123622-40 | R, ONZE,245, LOTE 245 |
+| 3105 0123623-21 | R, ONZE, ESQUINA COM TV. TRES, 246, LOTE 246 |
+| 3105 0123624-02 | R, NOVE, ESQUINA COM TV. DOIS, 247, LOTE 247 |
+| 3105 0123625-93 | R, NOVE, 248, LOTE 248 |
+| 3105 0123626-74 | R, NOVE, 249, LOTE 249 |
+| 3105 0123627-55 | R, NOVE, 250, LOTE 250 |
+| 3105 0123628-36 | R, NOVE, 251, LOTE 251 |
+| 3105 0123629-17 | R, NOVE, 252, LOTE 252 |
+| 3105 0123630-50 | R, NOVE, 253, LOTE 253 |
+| 3105 0123631-31 | R, NOVE, 254, LOTE 254 |
+| 3105 0123632-12 | R, NOVE, 255, LOTE 255 |
+| 3105 0123633-01 | R, NOVE, 256, LOTE 256 |
+| 3105 0123634-84 | R, NOVE, 257, LOTE 257 |
+| 3105 0123635-65 | R, NOVE, 258, LOTE 258 |
+| 3105 0123636-46 | R, NOVE, 259, LOTE 259 |
+| 3105 0123637-27 | R, NOVE, 260, LOTE 260 |
+| 3105 0123638-08 | R, ONZE, 261, LOTE 261 |
+| 3105 0123640-22 | R, ONZE, 262, LOTE 262 |
+| 3105 0123641-03 | R, ONZE, 263, LOTE 263 |
+| 3105 0123642-94 | R, ONZE, 264, LOTE 264 |
+| 3105 0123643-75 | R, ONZE, 265, LOTE 265 |
+| 3105 0123644-56 | R, ONZE, 266, LOTE 266 |
+| 3105 0123645-37 | R, ONZE, 267, LOTE 267 |
+| 3105 0123646-18 | R, ONZE, 268, LOTE 268 |
+| 3105 0123647-07 | R, ONZE, 269, LOTE 269 |
+| 3105 0123648-80 | R, ONZE, 270, LOTE 270 |
+| 3105 0123649-60 | R, ONZE, 271, LOTE 271 |
+| 3105 0123650-02 | R, O NZE, 272, LOTE 272 |
+| 3105 0123651-85 | R, ONZE, 273, LOTE 273 |
+| 3105 0123652-66 | R, ONZE, ESQUINA COM TV. UM, 274, LOTE 274 |
+| 3105 0123653-47 | R, NOVE, ESQUINA COM TV. UM, 275, LOTE 275 |
+| 3105 0123654-28 | R, NOVE, 276, LOTE 276 |
+| 3105 0123655-09 | R, NOVE, 277, LOTE 277 |
+| 3105 0123656-90 | R, NOVE, 278, LOTE 278 |
+| 3105 0123657-70 | R, NOVE, 279, LOTE 279 |
+| 3105 0123658-51 | R, NOVE, 280, LOTE 280 |
+| 3105 0123659-32 | R, NOVE, 281, LOTE 281 |
+| 3105 0123660-76 | R, NOVE, 282, LOTE 282 |
+| 3105 0123661-57 | R, NOVE, 283, LOTE 283 |
+| 3105 0123662-38 | R, NOVE, 284, LOTE 284 |
+| 3105 0123663-19 | R, NOVE, 285, LOTE 285 |
+| 3105 0123664-08 | R, NOVE, 286, LOTE 286 |
+| 3105 0123665-80 | R, NOVE, 287, LOTE 287 |
+| 3105 0123666-61 | AV, NOVE, 288, LOTE 288 |
+| 3105 0123667-42 | R, ONZE, ESQUINA COM TV. UM, 289, LOTE 289 |
+| 3105 0123668-23 | R, ONZE, ESQUINA COM TV. UM, 290, LOTE 290 |
+| 3105 0123669-04 | R, ONZE, 291, LOTE 291 |
+| 3105 0123670-48 | R, ONZE, 292, LOTE 292 |
+| 3105 0123671-29 | R, ONZE, 293, LOTE 293 |
+| 3105 0123672-00 | R, ONZE, 294, LOTE 294 |
+| 3105 0123673-90 | R, ONZE, 295, LOTE 295 |
+| 3105 0123674-71 | R, ONZE, 296, LOTE 296 |
+| 3105 0123675-52 | R, PAULO FIGUEREDO BARRETO, 297, LOTE 297 |
+| 3105 0123676-33 | R, ONZE, 298, LOTE 298 |
+| 3105 0123677-14 | R, ONZE, 299, LOTE 299 |
+| 3105 0123678-03 | R, ONZE, 300, LOTE 300 |
+| 3105 0123679-86 | R, ONZE, 301, LOTE 301 |
+| 3105 0123680-10 | R, DEZESSEIS, 302, LOTE 302 |
+| 3105 0123681-09 | R, DEZESSEIS, 303, LOTE 303 |
+| 3105 0123682-81 | R, DEZESSEIS, 304, LOTE 304 |
+| 3105 0123683-62 | R, DEZESSEIS, 305, LOTE 305 |
+| 3105 0123684-43 | R, DEZESSEIS, 306, LOTE 306 |
+| 3105 0123685-24 | R, DEZESSEIS, 307, LOTE 307 |
+| 3105 0123686-05 | R, QUINZE, 308, LOTE 308 |
+| 3105 0123687-96 | R, QUINZE, 309, LOTE 309 |
+| 3105 0123688-77 | R, QUINZE, 310, LOTE 310 |
+| 3105 0123689-58 | R, QUINZE, 311, LOTE 311 |
+| 3105 0123690-91 | R, QUINZE,312, LOTE 312 |
+| 3105 0123691-72 | R, QUINZE, 313, LOTE 313 |
+| 3105 0123692-53 | R, QUINZE, ESQUINA COM R. ONZE, 314, LOTE 314 |
+| 3105 0123721-22 | R, QUINZE, 315, LOTE 315 |
+| 3105 0123724-75 | R, QUINZE, 316, LOTE 316 |
+| 3105 0123726-37 | R, QUINZE, 317, LOTE 317 |
+| 3105 0123727-18 | R, QUINZE, 318, LOTE 318 |
+| 3105 0123728-07 | R, QUINZE, 319, LOTE 319 |
+| 3105 0123730-13 | R, QUINZE, 320, LOTE 320 |
+| 3105 0123732-85 | R, QUINZE, 321, LOTE 321 |
+| 3105 0123733-66 | R, QUINZE, 322, LOTE 322 |
+| 3105 0123734-47 | R, QUINZE, 323, LOTE 323 |
+| 3105 0123735-28 | R, DEZ, ESQUINA COM R. QUINZE, 324, LOTE 324 |
+| 3105 0123737-90 | R, DEZ, 325, LOTE 325 |
+| 3105 0123740-95 | R, DEZ, 326, LOTE 326 |
+| 3105 0123743-38 | R, DEZ, ESQUINA COM R. QUATORZE, 327, LOTE 327 |
+| 3105 0123754-90 | R, QUATORZE, 328, LOTE 328 |
+| 3105 0123758-14 | R, QUATORZE, 329, LOTE 329 |
+| 3105 0123761-10 | R, QUATORZE, 330, LOTE 330 |
+| 3105 0123764-62 | R, QUATORZE, 331, LOTE 331 |
+| 3105 0123777-87 | R, QUATORZE, 332, LOTE 332 |
+| 3105 0123778-68 | R, QUATORZE, 333, LOTE 333 |
+| 3105 0123779-49 | R, QUATORZE, 334, LOTE 334 |
+| 3105 0123780-82 | R, QUATORZE, 335, LOTE 335 |
+| 3105 0123781-63 | R, QUATORZE, ESQUINA COM R. ONZE, 336, LOTE 336 |
+| 3105 0123782-44 | R, QUATORZE, ESQUINA COM R. ONZE, 337, LOTE 337 |
+| 3105 0123783-25 | R, QUATORZE, 338, LOTE 338 |
+| 3105 0123784-06 | R, QUATORZE, 339, LOTE 339 |
+| 3105 0123785-97 | R, QUATORZE, 340, LOTE 340 |
+| 3105 0123786-78 | R, QUATORZE, 341, LOTE 341 |
+| 3105 0123787-59 | R, QUATORZE, 342, LOTE 342 |
+| 3105 0123788-30 | R, QUATORZE, 343, LOTE 343 |
+| 3105 0123789-10 | R, QUATORZE, 344, LOTE 344 |
+| 3105 0123790-54 | R, QUATORZE, 345, LOTE 345 |
+| 3105 0123791-35 | R, QUATORZE, 346, LOTE 346 |
+| 3105 0123792-16 | R, QUATORZE, 347, LOTE 347 |
+| 3105 0123793-05 | R, QUATORZE, 348, LOTE 348 |
+| 3105 0123794-88 | R, DEZ, ESQUINA COM R. QUATORZE, 349, LOTE 349 |
+| 3105 0123795-69 | R, DEZ, 350, LOTE 350 |
+| 3105 0123796-40 | R, DEZ, 351, LOTE 351 |
+| 3105 0123797-20 | R, TREZE, 352, LOTE 352 |
+| 3105 0123798-01 | R, TREZE, 353, LOTE 353 |
+| 3105 0123799-92 | R, TREZE, 354, LOTE 354 |
+| 3105 0123800-60 | R, TREZE, 355, LOTE 355 |
+| 3105 0123801-41 | R, TREZE, 356, LOTE 356 |
+| 3105 0123802-22 | R, TREZE, 357, LOTE 357 |
+| 3105 0123803-03 | R, TREZE, 358, LOTE 358 |
+| 3105 0123804-94 | R, TREZE, 359, LOTE 359 |
+| 3105 0123805-75 | R, TREZE, 360, LOTE 360 |
+| 3105 0123806-56 | R, TREZE, 361, LOTE 361 |
+| 3105 0123807-37 | R, TREZE, 362, LOTE 362 |
+| 3105 0123808-18 | R, TREZE, ESQUINA COM R. ONZE, 363, LOTE 363 |
+| 3105 0123817-09 | R, TREZE, 364, LOTE 364 |
+| 3105 0123821-95 | R, TREZE, 365, LOTE 365 |
+| 3105 0123825-19 | R, TREZE, 366, LOTE 366 |
+| 3105 0123828-61 | R, TREZE, 367, LOTE 367 |
+| 3105 0123829-42 | R, TREZE, 368, LOTE 368 |
+| 3105 0123831-67 | R, PAULO FIGUEREDO BARRETO, 369, LOTE 369 |
+| 3105 0123834-00 | R, TREZE, 370, LOTE 370 |
+| 3105 0123836-71 | R, TREZE, 371, LOTE 371 |
+| 3105 0123839-14 | R, TREZE, 372, LOTE 372 |
+| 3105 0123842-10 | R, TREZE, 373, LOTE 373 |
+| 3105 0123846-43 | R, TREZE, 374, LOTE 374 |
+| 3105 0123862-63 | R, TREZE, 375, LOTE 375 |
+| 3105 0123866-97 | R, TREZE, 376, LOTE 376 |
+| 3105 0123867-78 | R, TREZE, 377, LOTE 377 |
+| 3105 0123868-59 | R, DEZ, ESQUINA COM R. DEZ, 378, LOTE 378 |
+| 3105 0123869-30 | R, DEZ, 379, LOTE 379 |
+| 3105 0123870-73 | R, DEZ, 380, LOTE 380 |
+| 3105 0123871-54 | R, DEZ, 381, LOTE 381 |
+| 3105 0123872-35 | R, DOZE, 382, LOTE 382 |
+| 3105 0123873-16 | R, DOZE, 383, LOTE 383 |
+| 3105 0123874-05 | R, DOZE, 384, LOTE 384 |
+| 3105 0123875-88 | R, DOZE, 385, LOTE 385 |
+| 3105 0123876-69 | R, DOZE, 386, LOTE 386 |
+| 3105 0123877-40 | R, DOZE, 387, LOTE 387 |
+| 3105 0123878-20 | R, DOZE, 388, LOTE 388 |
+| 3105 0123879-01 | R, DOZE, 389, LOTE 389 |
+| 3105 0123880-45 | R, DOZE, 390, LOTE 390 |
+| 3105 0123881-26 | R, DOZE, 391, LOTE 391 |
+| 3105 0123882-07 | R, DOZE, 392, LOTE 392 |
+| 3105 0123883-98 | R, DOZE, 393, LOTE 393 |
+| 3105 0123884-79 | R, DOZE, 394, LOTE 394 |
+| 3105 0123885-50 | R, DOZE, ESQUINA COM R. ONZE, 395, LOTE 395 |
+| 3105 0123886-30 | R, DOZE, ESQUINA COM R. ONZE, 396, LOTE 396 |
+| 3105 0123887-11 | R, PAULO FIGUEREDO BARRETO, 397, LOTE 397 |
+| 3105 0123888-00 | R, DOZE, 398, LOTE 398 |
+| 3105 0123889-83 | R, DOZE, 399, LOTE 399 |
+| 3105 0123890-17 | R, DOZE, 400, LOTE 400 |
+| 3105 0123891-06 | R, DOZE, 401, LOTE 401 |
+| 3105 0123892-89 | R, DOZE, 402, LOTE 402 |
+| 3105 0123893-60 | R, DOZE, 403, LOTE 403 |
+| 3105 0123894-40 | R, DOZE, 404, LOTE 404 |
+| 3105 0123895-21 | R, DOZE, 405, LOTE 405 |
+| 3105 0123896-02 | R, DOZE, 406, LOTE 406 |
+| 3105 0123897-93 | R, DOZE, ESQUINA COM R. ONZE, 407, LOTE 407 |
+| 3105 0123898-74 | R, ONZE, 408, LOTE 408 |
+| 3105 0123899-55 | R, ONZE, 409, LOTE 409 |
+| 3105 0123900-23 | R, ONZE, 410, LOTE 410 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

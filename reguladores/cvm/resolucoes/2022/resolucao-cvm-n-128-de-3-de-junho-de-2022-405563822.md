@@ -39,7 +39,11 @@ CONTRATOS DE CONCESSÃO: EVIDENCIAÇÃO
 
 Correlação às Normas Internacionais de Contabilidade - SIC 29 (BV2011 BB)\*
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÓPICO</p></td>      <td rowspan="1" colspan="1"><p>1 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>6 - 7</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| TÓPICO | 1 - 5 |
+| CONSENSO | 6 - 7 |
 
 \*BV 2011 BB refere-se à versão das IFRSs, com vigência requerida para períodos anuais iniciados em 1º de janeiro de 2011, do livro emitido pelo IASB "IFRS Consolidated withouth early application" (Blue Book).
 

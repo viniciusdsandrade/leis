@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Município do Rio de Janeiro na P
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva (UTI), Pediátrico, Tipo III, do estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td><p>MS HSE HOSPITAL DOS SERVIDORES DO ESTADO</p></td><td><p>2269988</p></td><td><p>MUNICIPAL</p></td><td><p>66874</p></td><td><p>UTI PEDIÁTRICA TIPO III</p></td><td><p>26.06 - UTI III PEDIATRICA</p></td><td><p>8</p></td><td><p>8</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | RIO DE JANEIRO | MS HSE HOSPITAL DOS SERVIDORES DO ESTADO | 2269988 | MUNICIPAL | 66874 | UTI PEDIÁTRICA TIPO III | 26.06 - UTI III PEDIATRICA | 8 | 8 |
 
 **Parágrafo único.** Fica determinado que a referida unidade de saúde poderá ser submetida à avaliação de técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº. 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

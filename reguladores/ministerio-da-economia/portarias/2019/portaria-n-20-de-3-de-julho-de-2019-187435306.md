@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "XXVII - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.46.00</p></td><td><p>-- Outros, de poliésteres, parcialmente orientados</p></td><td><p>2%</p></td><td><p>127.575 toneladas</p></td><td><p>04/07/2019 a 03/07/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.46.00 | -- Outros, de poliésteres, parcialmente orientados | 2% | 127.575 toneladas | 04/07/2019 a 03/07/2020 |
 
 ................................................................................
 
@@ -33,7 +35,9 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "LXXXII - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3808.91.95</p></td><td><p>À base de fosfeto de alumínio</p></td><td><p>2%</p></td><td><p>1.500 toneladas</p></td><td><p>04/07/2019 a 03/07/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3808.91.95 | À base de fosfeto de alumínio | 2% | 1.500 toneladas | 04/07/2019 a 03/07/2020 |
 
 ................................................................................
 
@@ -41,7 +45,9 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "LXXXIX - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7502.10.10</p></td><td><p>Catodos</p></td><td><p>2%</p></td><td><p>7.200 toneladas</p></td><td><p>04/07/2019 a 03/07/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7502.10.10 | Catodos | 2% | 7.200 toneladas | 04/07/2019 a 03/07/2020 |
 
 ................................................................................
 
@@ -49,7 +55,12 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "XCIV - Resolução CAMEX nº 78, de 23 de outubro de 2018, publicada no D.O.U. de 24 de outubro de 2018 e Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p>0%</p></td><td><p>4.500.000 doses</p></td><td><p>24/10/2018 a 23/10/2019</p></td></tr><tr><td></td><td><p>Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho</p></td><td></td><td></td><td></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p>0%</p></td><td><p>4.000.000 doses</p></td><td><p>04/07/2019 a 23/10/2019</p></td></tr><tr><td></td><td><p>Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.29 | Outras | 0% | 4.500.000 doses | 24/10/2018 a 23/10/2019 |
+|  | Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho |  |  |  |
+| 3002.20.29 | Outras | 0% | 4.000.000 doses | 04/07/2019 a 23/10/2019 |
+|  | Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho |  |  |  |
 
 ................................................................................
 
@@ -57,7 +68,9 @@ c) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CII - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2915.40.10</p></td><td><p>Ácido Monocloroacético</p></td><td><p>2%</p></td><td><p>4.500 toneladas</p></td><td><p>04/07/2019 a 03/07/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2915.40.10 | Ácido Monocloroacético | 2% | 4.500 toneladas | 04/07/2019 a 03/07/2020 |
 
 ................................................................................
 

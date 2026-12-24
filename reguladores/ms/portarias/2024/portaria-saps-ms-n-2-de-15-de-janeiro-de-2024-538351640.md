@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.436726/2017-64</p></td>      <td rowspan="1" colspan="1"><p>XXX.034.322-XX</p></td>      <td rowspan="1" colspan="1"><p>JOSE FERNANDES GONCALVES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>1105632</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Ji-Paraná</p></td>      <td rowspan="1" colspan="1"><p>20/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.436726/2017-64 | XXX.034.322-XX | JOSE FERNANDES GONCALVES JUNIOR | 1105632 | RO | Ji-Paraná | 20/12/2023 |

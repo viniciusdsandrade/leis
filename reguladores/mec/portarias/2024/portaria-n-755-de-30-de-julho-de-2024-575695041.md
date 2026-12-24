@@ -33,4 +33,9 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>ATO AUTORIZATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Educação Física, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>6476</p></td>      <td rowspan="1" colspan="1"><p>Decreto Federal nº 67.510, de 9 de novembro de 1970, DOU 10 de novembro de 1970.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Educação Física, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1184938</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 847, de 22 de dezembro de 2016, DOU 23 de dezembro de 2016.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enfermagem, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>71155</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 633, de 15 de março de 2004, DOU 16 de março de 2004.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nutrição, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>97249</p></td>      <td rowspan="1" colspan="1"><p>Portaria SESu/MEC nº 728, de 6 de outubro de 2006, DOU 10 de outubro de 2006.</p></td>     </tr>    </tbody>   </table>
+| CURSO | CÓDIGO DO CURSO | ATO AUTORIZATIVO |
+| --- | --- | --- |
+| Educação Física, licenciatura | 6476 | Decreto Federal nº 67.510, de 9 de novembro de 1970, DOU 10 de novembro de 1970. |
+| Educação Física, bacharelado | 1184938 | Portaria SERES/MEC nº 847, de 22 de dezembro de 2016, DOU 23 de dezembro de 2016. |
+| Enfermagem, bacharelado | 71155 | Portaria MEC nº 633, de 15 de março de 2004, DOU 16 de março de 2004. |
+| Nutrição, bacharelado | 97249 | Portaria SESu/MEC nº 728, de 6 de outubro de 2006, DOU 10 de outubro de 2006. |

@@ -29,7 +29,9 @@ CONVÊNIO
 
 O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar acrescido do item 81 com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      81     </p>    </td>    <td>               <p>      BRASIL TELECOM CELULAR S/A     </p>    </td>    <td>               <p>      Brasília - DF     </p>    </td>    <td>               <p>      AC, GO, MS, MT, PR, RO, RS, SC, TO e DF     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 81 | BRASIL TELECOM CELULAR S/A | Brasília - DF | AC, GO, MS, MT, PR, RO, RS, SC, TO e DF |
 
 **Cláusula segunda**
 

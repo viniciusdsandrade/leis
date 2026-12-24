@@ -29,7 +29,10 @@ Parágrafo 3 - A GTA mencionada neste artigo, deverá ser emitida com base na GT
 
 EGRESSOS DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1194 - SP</p></td>      <td rowspan="1" colspan="1"><p>Alex Roberto de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>32.572</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1195 - SP</p></td>      <td rowspan="1" colspan="1"><p>Jaime Luiz Ferreira de Souza Freire</p></td>      <td rowspan="1" colspan="1"><p>36.483</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1194 - SP | Alex Roberto de Oliveira | 32.572 |
+| 1195 - SP | Jaime Luiz Ferreira de Souza Freire | 36.483 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

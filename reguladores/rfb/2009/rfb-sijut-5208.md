@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5208/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5208"
-sha256_texto: "d73edf8584995e844c46f3a8f64a01596a37db31671d0b1a0f86ea1e28327d6e"
+sha256_texto: "fedfbb09bbeb84a4f815c4226b8007aa4d300cd2313322c94736851f4e259c2a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 71, de 20 de julho de 2009
@@ -27,9 +27,9 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL SU
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência IV-R Rígida Virginia Slims Menthol 100 Super SlimsLSB 04/05/2009
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Versão</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>IV-R</p>          <div>          </div>        </td>        <td>          <p>Rígida</p>          <div>          </div>        </td>        <td>          <p>Virginia           Slims                    </p>          <div>          </div>        </td>        <td>          <p>Menthol           100 Super SlimsLSB                    </p>          <div>          </div>        </td>        <td>          <p>04/05/2009</p>        </td>      </tr>    </tbody>  </table>
-
-<table>    <td>    </td>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| IV-R | Rígida | Virginia Slims | Menthol 100 Super SlimsLSB | 04/05/2009 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

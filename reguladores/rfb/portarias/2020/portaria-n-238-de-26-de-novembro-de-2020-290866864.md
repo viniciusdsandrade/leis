@@ -23,7 +23,10 @@ A DELEGACIA DE ADMINISTRAÇÃO TRIBUTÁRIA DA RECEITA FEDERAL DO BRASIL EM SÃO 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista na Lei no 9.964, de 10 de abril de 2000, em seu artigo 3º, inciso IV e artigo 5º, inciso II, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DT. EFEITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74.405.127/0001-27</p></td>      <td rowspan="1" colspan="1"><p>CITROPACK INDUSTRIA E COMERCIO DE EMBALAGENS LTDA</p></td>      <td rowspan="1" colspan="1"><p>10825.732781/2020-15</p></td>      <td rowspan="1" colspan="1"><p>Mês subsequente à ciência da exclusão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53.014.957/0001-53</p></td>      <td rowspan="1" colspan="1"><p>RUBBO E CIACO RUBBO LTDA</p></td>      <td rowspan="1" colspan="1"><p>10825.732782/2020-51</p></td>      <td rowspan="1" colspan="1"><p>Mês subsequente à ciência da exclusão</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 74.405.127/0001-27 | CITROPACK INDUSTRIA E COMERCIO DE EMBALAGENS LTDA | 10825.732781/2020-15 | Mês subsequente à ciência da exclusão |
+| 53.014.957/0001-53 | RUBBO E CIACO RUBBO LTDA | 10825.732782/2020-51 | Mês subsequente à ciência da exclusão |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

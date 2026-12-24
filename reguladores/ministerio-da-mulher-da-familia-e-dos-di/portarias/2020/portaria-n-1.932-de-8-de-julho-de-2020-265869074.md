@@ -39,14 +39,79 @@ DAMARES REGINA ALVES
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ESTRUTURA ATUAL (SOAD, CGL, CGTI e CGTVM)</p></td></tr><tr><td><p>SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Subsecretário Adjunto</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação (CCONT)</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão (DIAC)</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Logística</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação (COGEDE)</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão (DGEDP e DIVGED)</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão (DIVSIS)</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Transferências Voluntárias e Monitoramento</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr></table>
+| ESTRUTURA ATUAL (SOAD, CGL, CGTI e CGTVM) |  |  |  |
+| --- | --- | --- | --- |
+| SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Subsecretário Adjunto | DAS 101.4 |
+| Gabinete | 1 | Chefe de Gabinete | FCPE 101.4 |
+| Coordenação (CCONT) | 1 | Coordenador | DAS 101.3 |
+| Divisão (DIAC) | 1 | Chefe | DAS 101.2 |
+| Coordenação-Geral de Logística | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação (COGEDE) | 1 | Coordenador | DAS 101.3 |
+| Divisão (DGEDP e DIVGED) | 2 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Tecnologia da Informação | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão (DIVSIS) | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Transferências Voluntárias e Monitoramento | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 2 | Assistente | DAS 102.2 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>ESTRUTURA PROPOSTA (SOAD, CGL, CGTI e CGCONT)</p></td></tr><tr><td><p>SUBSECRETARIA DE ORÇAMENTO E</p><p>ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Subsecretário Adjunto</p></td><td><p>FCPE 101.4*</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4*</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Logística</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação (COGEDE)</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão (DIVGED)</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>FCPE 102.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão (DIVSIS e DIGIS)</p></td><td><p>2</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Contabilidade e Transferências</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p>2</p></td><td><p>Assistente</p></td><td><p>DAS 102.2</p></td></tr><tr><td><p>Coordenação (CCONT)</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão (DIAC)</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| ESTRUTURA PROPOSTA (SOAD, CGL, CGTI e CGCONT) |  |  |  |
+| --- | --- | --- | --- |
+| SUBSECRETARIA DE ORÇAMENTO E<br>ADMINISTRAÇÃO | 1 | Subsecretário | DAS 101.5 |
+|  | 1 | Subsecretário Adjunto | FCPE 101.4\* |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4\* |
+| Coordenação-Geral de Logística | 1 | Coordenador-Geral | FCPE 101.4 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação (COGEDE) | 1 | Coordenador | DAS 101.3 |
+| Divisão (DIVGED) | 1 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | FCPE 102.2 |
+| Divisão | 2 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Tecnologia da Informação | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão | 1 | Chefe | FCPE 101.2 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+| Divisão (DIVSIS e DIGIS) | 2 | Chefe | FCPE 101.2 |
+| Coordenação-Geral de Contabilidade e Transferências | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 2 | Assistente | DAS 102.2 |
+| Coordenação (CCONT) | 1 | Coordenador | DAS 101.3 |
+| Divisão (DIAC) | 1 | Chefe | DAS 101.2 |
 
 \*Permutados na Portaria nº 432, de 28 de fevereiro de 2020, publicada no D.O.U de 03 de março de 2020
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>DE</p></td><td><p>PARA</p></td></tr><tr><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>SUBORDINAÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>SUBORDINAÇÃO</p></td></tr><tr><td><p>DAS 101.3</p></td><td><p>Coordenação de Contabilidade - CCONT</p></td><td><p>SOAD/SE</p></td><td><p>Coordenação de Contabilidade - CCONT</p></td><td><p>CGCONT/SOAD/SE</p></td></tr><tr><td><p>DAS 101.2</p></td><td><p>Divisão de Análise Contábil - DIAC</p></td><td><p>CCONT/SOAD/SE</p></td><td><p>Divisão de Análise Contábil - DIAC</p></td><td><p>CCONT/CGCONT/SOAD/SE</p></td></tr><tr><td><p>FCPE 101.2</p></td><td><p>Divisão de Gestão de Eventos e de Diárias e Passagens - DGEDP</p></td><td><p>COGEDE/CGL/SOAD/SE</p></td><td><p>Divisão de Gestão e Integração de Sistemas - DIGIS</p></td><td><p>COSIS/CGTI/SOAD/SE</p></td></tr></table>
+| DE | PARA |  |  |  |
+| --- | --- | --- | --- | --- |
+| CARGO/FUNÇÃO | DENOMINAÇÃO | SUBORDINAÇÃO | DENOMINAÇÃO | SUBORDINAÇÃO |
+| DAS 101.3 | Coordenação de Contabilidade - CCONT | SOAD/SE | Coordenação de Contabilidade - CCONT | CGCONT/SOAD/SE |
+| DAS 101.2 | Divisão de Análise Contábil - DIAC | CCONT/SOAD/SE | Divisão de Análise Contábil - DIAC | CCONT/CGCONT/SOAD/SE |
+| FCPE 101.2 | Divisão de Gestão de Eventos e de Diárias e Passagens - DGEDP | COGEDE/CGL/SOAD/SE | Divisão de Gestão e Integração de Sistemas - DIGIS | COSIS/CGTI/SOAD/SE |

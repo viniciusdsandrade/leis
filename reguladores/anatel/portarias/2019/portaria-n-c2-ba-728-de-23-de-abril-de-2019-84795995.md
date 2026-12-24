@@ -27,7 +27,10 @@ Considerando o constante dos autos dos processos nº 53500.014714/2019-49, resol
 
 **Art. 2º** Em razão da transformação, o quantitativo final de Cargos Comissionados Técnicos, códigos CCT-III e CCT-IV, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a Portaria nº 563/2019</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CCT-III</p></td><td><p>100</p></td><td><p>98</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>277</p></td><td><p>278</p></td></tr></table>
+| Código | Quantidade após a Portaria nº 563/2019 | Quantidade proposta |
+| --- | --- | --- |
+| CCT-III | 100 | 98 |
+| CCT-IV | 277 | 278 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

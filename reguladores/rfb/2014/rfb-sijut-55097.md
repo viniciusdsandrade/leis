@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55097/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55097/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55097"
-sha256_texto: "47620aedaff3801debb68f216f524ac4866f915e4707c579c3bf8ea6b83e40f8"
+sha256_texto: "91106ca89739e382d4bafdeaf34ccc68666ca2a075f4af5a1890583432455c77"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 20, de 13 de agosto de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDSON  			ALVES DE OLIVEIRA</p>  		</td>  		<td>  			<p>647.983.212-49</p>  		</td>  		<td>  			<p>12266.720967/2014-83</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| EDSON ALVES DE OLIVEIRA | 647.983.212-49 | 12266.720967/2014-83 |
 
 Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

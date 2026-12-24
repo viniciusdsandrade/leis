@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43540/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43540/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43540"
-sha256_texto: "8a556bd82da9e03af47e6444270fb69fac9bcfde595a1b2ea452e5e0cf572fa6"
+sha256_texto: "e50d6ecf2b012e73cace8fb5c951f03ec74e858f6730c883f22f03ac92c842c8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 17, de 14 de junho de 2013
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lhe são c
 
 Nome: MONIQUE FERRACINI CARVALHO
 
-<table>   <tr>    <td>    <p>CPFs CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>137.688.066-00</p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+137.688.066-00
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

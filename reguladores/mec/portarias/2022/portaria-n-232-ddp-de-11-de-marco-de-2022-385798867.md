@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Henrique Batista Cassiolato</p></td>      <td rowspan="1" colspan="1"><p>9,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Elizangela Mendes Pereira</p></td>      <td rowspan="1" colspan="1"><p>9,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Janine Marques da Costa Gregorio</p></td>      <td rowspan="1" colspan="1"><p>8,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Helena Gunther</p></td>      <td rowspan="1" colspan="1"><p>8,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Fiori Pires Mercadante</p></td>      <td rowspan="1" colspan="1"><p>8,52</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Gustavo Henrique Batista Cassiolato | 9,16 |
+| 2º | Elizangela Mendes Pereira | 9,11 |
+| 3º | Janine Marques da Costa Gregorio | 8,79 |
+| 4º | Helena Gunther | 8,73 |
+| 5º | Ana Paula Fiori Pires Mercadante | 8,52 |
 
 ELIETE WARQUEN BAHIA COSTA

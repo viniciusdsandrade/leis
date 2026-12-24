@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉ
 
 "CXXXIII - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 11, de 19 de novembro de 2019, publicada no D.O.U. de 22 de novembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3906.90.49</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>800 toneladas</p></td><td><p>07/12/2019 a 06/12/2020</p></td></tr><tr><td></td><td><p>Ex 003 - Copolímeros acrílicos em forma de microesferas termoplásticas encapsulando gás inerte</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3906.90.49 | Outros | 2% | 800 toneladas | 07/12/2019 a 06/12/2020 |
+|  | Ex 003 - Copolímeros acrílicos em forma de microesferas termoplásticas encapsulando gás inerte |  |  |  |
 
 ....................................................................................
 

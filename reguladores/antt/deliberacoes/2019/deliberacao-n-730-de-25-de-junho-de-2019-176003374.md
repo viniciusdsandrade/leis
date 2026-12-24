@@ -31,4 +31,51 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>A. F. VIAGENS LTDA - ME</p></td><td><p>43.8549</p></td><td><p>05.504.664/0001-01</p></td></tr><tr><td><p>ANDREATUR TRANSPORTES E SERVIÇOS LTDA EPP</p></td><td><p>35.1272</p></td><td><p>01.502.456/0001-12</p></td></tr><tr><td><p>ANTÔNIO DIAZ &amp; CIA LTDA-ME</p></td><td><p>41.9588</p></td><td><p>02.616.906/0001-60</p></td></tr><tr><td><p>AUTOVIAÇÃO A C V LTDA</p></td><td><p>43.6653</p></td><td><p>89.084.677/0001-69</p></td></tr><tr><td><p>BOLONHA TRANSPORTES E TURISMO LTDA</p></td><td><p>35.1504</p></td><td><p>01.045.035/0001-00</p></td></tr><tr><td><p>BORINI TURISMO LTDA</p></td><td><p>35.1115</p></td><td><p>57.607.038/0001-44</p></td></tr><tr><td><p>CARDOSO E FERREIRA TRANSPORTE E TURISMO LTDA</p></td><td><p>31.2921</p></td><td><p>05.057.140/0001-10</p></td></tr><tr><td><p>DALVIM ANDRADE &amp; CIA LTDA-ME</p></td><td><p>31.9561</p></td><td><p>24.446.870/0001-57</p></td></tr><tr><td><p>DANTAS DANTAS LOCAÇÕES E TURISMO LTDA-ME</p></td><td><p>28.9581</p></td><td><p>20.907.744/0001-00</p></td></tr><tr><td><p>ELIANA TURISMO LTDA - ME</p></td><td><p>42.4796</p></td><td><p>04.410.539/0001-70</p></td></tr><tr><td><p>EMANUELLA CRISTIANI KUTZ &amp; CIA LTDA</p></td><td><p>42.7456</p></td><td><p>08.215.615/0001-47</p></td></tr><tr><td><p>EXCOM PROMOÇÕES E TURISMO LTDA</p></td><td><p>33.9703</p></td><td><p>36.056.364/0001-30</p></td></tr><tr><td><p>EXPRESSO DO SUL TURISMO EIRELI</p></td><td><p>31.9502</p></td><td><p>24.734.973/0001-12</p></td></tr><tr><td><p>EXPRESSO TRANSLIDER LTDA EPP</p></td><td><p>31.1622</p></td><td><p>21.115.183/0001-60</p></td></tr><tr><td><p>FLORES TURISMO LTDA</p></td><td><p>31.1218</p></td><td><p>03.432.884/0001-41</p></td></tr><tr><td><p>GALILEU TRANSPORTE E TURISMO LTDA - ME</p></td><td><p>41.9285</p></td><td><p>11.104.382/0001-10</p></td></tr><tr><td><p>GRÉCIA AGENCIA DE VIAGENS, TRANSPORTES E LOCADORA DE VEÍCULOS LTDA</p></td><td><p>35.8382</p></td><td><p>13.864.180/0001-00</p></td></tr><tr><td><p>JOÃO CARLOS MARTINS PONTES TRANSPORTE RODOVIÁRIO LTDA -ME</p></td><td><p>31.9559</p></td><td><p>05.105.422/0001-45</p></td></tr><tr><td><p>L&amp;K TRANSPORTES E TURISMO LTDA</p></td><td><p>32.7191</p></td><td><p>11.342.439/0001-19</p></td></tr><tr><td><p>MAIA TUR LTDA-ME</p></td><td><p>31.9602</p></td><td><p>24.916.585/0001-52</p></td></tr><tr><td><p>MARIA NEPOMUCENO DE SOUZA EIRELI</p></td><td><p>29.9672</p></td><td><p>10.433.104/0001-43</p></td></tr><tr><td><p>MARLIM AZUL TURISMO LTDA</p></td><td><p>32.0115</p></td><td><p>03.654.966/0001-30</p></td></tr><tr><td><p>MARTINS PACHECO TRANSPORTE E TURISMO EIRELI</p></td><td><p>33.4621</p></td><td><p>07.560.299/0001-88</p></td></tr><tr><td><p>PAIANO TRANSPORTES LTDA - ME</p></td><td><p>41.9627</p></td><td><p>14.998.387/0001-21</p></td></tr><tr><td><p>PERRONE FRETAMENTOS EIRELI</p></td><td><p>35.9530</p></td><td><p>24.226.645/0001-05</p></td></tr><tr><td><p>PIECHMIENSKI &amp; GONÇALVES TRANSPORTES LTDA - ME</p></td><td><p>41.9377</p></td><td><p>23.695.189/0001-80</p></td></tr><tr><td><p>R &amp; G LOCAÇÃO DE VEÍCULOS E TRANSPORTE TURÍSTICO LTDA</p></td><td><p>53.9567</p></td><td><p>11.077.721/0001-16</p></td></tr><tr><td><p>R A SIGNOR TRANSPORTES RODOVIÁRIOS LTDA</p></td><td><p>51.4837</p></td><td><p>04.943.549/0001-70</p></td></tr><tr><td><p>R.B AGÊNCIA DE TURISMO SERVIÇOS E EMPREENDIMENTOS LTDA.</p></td><td><p>31.3293</p></td><td><p>04.589.405/0001-68</p></td></tr><tr><td><p>SILVIA MARA BORGES &amp; CIA LTDA</p></td><td><p>43.3318</p></td><td><p>94.812.179/0001-25</p></td></tr><tr><td><p>STYLO LOCAÇÃO DE VEÍCULOS LTDA-ME</p></td><td><p>35.9700</p></td><td><p>07.225.407/0001-66</p></td></tr><tr><td><p>SUPER VAN LOCADORA DE VEÍCULOS LTDA - ME</p></td><td><p>35.9513</p></td><td><p>11.565.525/0001-90</p></td></tr><tr><td><p>TOCANTINS TRANSPORTE E TURISMO LTDA - EPP</p></td><td><p>17.0011</p></td><td><p>00.018.127/0001-38</p></td></tr><tr><td><p>TORRESCAR TRANSPORTES E TURISMO LTDA</p></td><td><p>43.1056</p></td><td><p>87.381.257/0001-19</p></td></tr><tr><td><p>TRANS TAIOBEIRAS LTDA - ME</p></td><td><p>31.9524</p></td><td><p>15.772.507/0001-30</p></td></tr><tr><td><p>TRÊS MENINAS LTDA - ME</p></td><td><p>42.8175</p></td><td><p>17.742.844/0001-00</p></td></tr><tr><td><p>URSOTUR TRANSPORTE LTDA-EPP</p></td><td><p>41.9485</p></td><td><p>24.123.435/0001-91</p></td></tr><tr><td><p>VALDEMAR CAVALHEIRO &amp; CIA LTDA</p></td><td><p>43.7402</p></td><td><p>14.334.561/0001-31</p></td></tr><tr><td><p>VASH - TURISMO TRANSPORTES E LOCAÇÃO EIRELI</p></td><td><p>35.9495</p></td><td><p>11.225.317/0001-42</p></td></tr><tr><td><p>VIAÇÃO SAFIRA LTDA - VISAL</p></td><td><p>35.7538</p></td><td><p>47.376.389/0001-38</p></td></tr><tr><td><p>VIAÇÃO SAN GENARO LTDA</p></td><td><p>41.0045</p></td><td><p>78.554.458/0001-80</p></td></tr><tr><td><p>VIAÇÃO SERTANEJA LTDA</p></td><td><p>31.0138</p></td><td><p>16.505.190/0001-39</p></td></tr><tr><td><p>VIAÇÃO TRANSGOIÁS LTDA</p></td><td><p>52.0797</p></td><td><p>02.684.172/0001-57</p></td></tr><tr><td><p>VIVITUR TRANSPORTES LTDA</p></td><td><p>31.4061</p></td><td><p>05.842.747/0001-00</p></td></tr><tr><td><p>W. A. TOSCANO - TRANSPORTES EIRELI- ME</p></td><td><p>41.9487</p></td><td><p>12.579.125/0001-05</p></td></tr><tr><td><p>W. F. W. DOS SANTOS - EIRELI - ME</p></td><td><p>41.9509</p></td><td><p>24.384.764/0001-96</p></td></tr></table>
+| Razão Social | TAF | CNPJ |
+| --- | --- | --- |
+| A. F. VIAGENS LTDA - ME | 43.8549 | 05.504.664/0001-01 |
+| ANDREATUR TRANSPORTES E SERVIÇOS LTDA EPP | 35.1272 | 01.502.456/0001-12 |
+| ANTÔNIO DIAZ &amp; CIA LTDA-ME | 41.9588 | 02.616.906/0001-60 |
+| AUTOVIAÇÃO A C V LTDA | 43.6653 | 89.084.677/0001-69 |
+| BOLONHA TRANSPORTES E TURISMO LTDA | 35.1504 | 01.045.035/0001-00 |
+| BORINI TURISMO LTDA | 35.1115 | 57.607.038/0001-44 |
+| CARDOSO E FERREIRA TRANSPORTE E TURISMO LTDA | 31.2921 | 05.057.140/0001-10 |
+| DALVIM ANDRADE &amp; CIA LTDA-ME | 31.9561 | 24.446.870/0001-57 |
+| DANTAS DANTAS LOCAÇÕES E TURISMO LTDA-ME | 28.9581 | 20.907.744/0001-00 |
+| ELIANA TURISMO LTDA - ME | 42.4796 | 04.410.539/0001-70 |
+| EMANUELLA CRISTIANI KUTZ &amp; CIA LTDA | 42.7456 | 08.215.615/0001-47 |
+| EXCOM PROMOÇÕES E TURISMO LTDA | 33.9703 | 36.056.364/0001-30 |
+| EXPRESSO DO SUL TURISMO EIRELI | 31.9502 | 24.734.973/0001-12 |
+| EXPRESSO TRANSLIDER LTDA EPP | 31.1622 | 21.115.183/0001-60 |
+| FLORES TURISMO LTDA | 31.1218 | 03.432.884/0001-41 |
+| GALILEU TRANSPORTE E TURISMO LTDA - ME | 41.9285 | 11.104.382/0001-10 |
+| GRÉCIA AGENCIA DE VIAGENS, TRANSPORTES E LOCADORA DE VEÍCULOS LTDA | 35.8382 | 13.864.180/0001-00 |
+| JOÃO CARLOS MARTINS PONTES TRANSPORTE RODOVIÁRIO LTDA -ME | 31.9559 | 05.105.422/0001-45 |
+| L&amp;K TRANSPORTES E TURISMO LTDA | 32.7191 | 11.342.439/0001-19 |
+| MAIA TUR LTDA-ME | 31.9602 | 24.916.585/0001-52 |
+| MARIA NEPOMUCENO DE SOUZA EIRELI | 29.9672 | 10.433.104/0001-43 |
+| MARLIM AZUL TURISMO LTDA | 32.0115 | 03.654.966/0001-30 |
+| MARTINS PACHECO TRANSPORTE E TURISMO EIRELI | 33.4621 | 07.560.299/0001-88 |
+| PAIANO TRANSPORTES LTDA - ME | 41.9627 | 14.998.387/0001-21 |
+| PERRONE FRETAMENTOS EIRELI | 35.9530 | 24.226.645/0001-05 |
+| PIECHMIENSKI &amp; GONÇALVES TRANSPORTES LTDA - ME | 41.9377 | 23.695.189/0001-80 |
+| R &amp; G LOCAÇÃO DE VEÍCULOS E TRANSPORTE TURÍSTICO LTDA | 53.9567 | 11.077.721/0001-16 |
+| R A SIGNOR TRANSPORTES RODOVIÁRIOS LTDA | 51.4837 | 04.943.549/0001-70 |
+| R.B AGÊNCIA DE TURISMO SERVIÇOS E EMPREENDIMENTOS LTDA. | 31.3293 | 04.589.405/0001-68 |
+| SILVIA MARA BORGES &amp; CIA LTDA | 43.3318 | 94.812.179/0001-25 |
+| STYLO LOCAÇÃO DE VEÍCULOS LTDA-ME | 35.9700 | 07.225.407/0001-66 |
+| SUPER VAN LOCADORA DE VEÍCULOS LTDA - ME | 35.9513 | 11.565.525/0001-90 |
+| TOCANTINS TRANSPORTE E TURISMO LTDA - EPP | 17.0011 | 00.018.127/0001-38 |
+| TORRESCAR TRANSPORTES E TURISMO LTDA | 43.1056 | 87.381.257/0001-19 |
+| TRANS TAIOBEIRAS LTDA - ME | 31.9524 | 15.772.507/0001-30 |
+| TRÊS MENINAS LTDA - ME | 42.8175 | 17.742.844/0001-00 |
+| URSOTUR TRANSPORTE LTDA-EPP | 41.9485 | 24.123.435/0001-91 |
+| VALDEMAR CAVALHEIRO &amp; CIA LTDA | 43.7402 | 14.334.561/0001-31 |
+| VASH - TURISMO TRANSPORTES E LOCAÇÃO EIRELI | 35.9495 | 11.225.317/0001-42 |
+| VIAÇÃO SAFIRA LTDA - VISAL | 35.7538 | 47.376.389/0001-38 |
+| VIAÇÃO SAN GENARO LTDA | 41.0045 | 78.554.458/0001-80 |
+| VIAÇÃO SERTANEJA LTDA | 31.0138 | 16.505.190/0001-39 |
+| VIAÇÃO TRANSGOIÁS LTDA | 52.0797 | 02.684.172/0001-57 |
+| VIVITUR TRANSPORTES LTDA | 31.4061 | 05.842.747/0001-00 |
+| W. A. TOSCANO - TRANSPORTES EIRELI- ME | 41.9487 | 12.579.125/0001-05 |
+| W. F. W. DOS SANTOS - EIRELI - ME | 41.9509 | 24.384.764/0001-96 |

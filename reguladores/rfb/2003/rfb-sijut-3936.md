@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3936/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3936"
-sha256_texto: "18b1b5baa93753a93e712e43e9f64f70b29f0a6aa34cd894f2b819103b98df77"
+sha256_texto: "28608822d0e3260a142984cabcc9987541d9e3f14ccf3b304568cd78664d74d1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 19, de 2 de julho de 2003
@@ -31,6 +31,12 @@ Junho/2003
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 2,87120 2,87200 Euro 3,30395 3 , 3 11 0 7 Franco Suíço 2,12229 2,12659 Iene Japonês 0,023939 0,023989 Libra Esterlina 4,75031 4,75928
 
-<table>    <tbody><tr>     <td>     <p><strong>Moeda</strong></p>        </td>          <td>     <p><strong>Cotação Compra R$</strong></p>          </td>          <td>     <p><strong>Cotação Venda R$</strong></p>        </td>         </tr>    <tr>     <td>     <p>Dólar dos Estados Unidos</p>          </td>          <td>     <p>2,87120</p>        </td>          <td>     <p>2,87200</p>        </td>         </tr>      <tr>     <td>     <p>Euro</p>        </td>          <td>     <p>3,30395</p>        </td>          <td>       <p>3 , 3 11 0 7</p>        </td>         </tr>    <tr>     <td>     <p>Franco Suíço</p>        </td>          <td>       <p>2,12229</p>        </td>          <td>     <p>2,12659</p>        </td>         </tr>    <tr>     <td>       <p>Iene Japonês</p>        </td>          <td>     <p>0,023939</p>        </td>          <td>     <p>0,023989</p>          </td>         </tr>    <tr>     <td>     <p>Libra Esterlina</p>        </td>          <td>     <p>4,75031</p>          </td>          <td>     <p>4,75928</p>        </td>         </tr>   </tbody></table>
+| **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,87120 | 2,87200 |
+| Euro | 3,30395 | 3 , 3 11 0 7 |
+| Franco Suíço | 2,12229 | 2,12659 |
+| Iene Japonês | 0,023939 | 0,023989 |
+| Libra Esterlina | 4,75031 | 4,75928 |
 
 REGINA MARIA FERNANDES BARROSO

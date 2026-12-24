@@ -33,8 +33,16 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>134236</p></td><td><p>Histórias transformando o futuro - In. à Leitura nas Esc. Públicas</p></td><td><p>Associação de Apoio à Criança em Risco - ACER</p></td><td><p>04 ações periódicas e integradas de incentivo à leitura em escolas públicas.</p></td><td><p>158.200,11</p></td></tr><tr><td><p>158751</p></td><td><p>26ª Expobento 2016</p></td><td><p>Centro da Ind., Com. e Servicos de Bento Gonçalves</p></td><td><p>Realização de uma feira temática multissetorial, com variada programação.</p></td><td><p>258.500,00</p></td></tr><tr><td><p>137670</p></td><td><p>Livro João José de O. Freitas e sua contrib. pioneira ao oeste de SC.</p></td><td><p>Mário Xavier Antunes de Oliveira</p></td><td><p>Livro focado no personagem João José de Oliveira Freitas e sua contribuição ao oeste catarinense.</p></td><td><p>85.720,00</p></td></tr><tr><td><p>154466</p></td><td><p>III Pipocando Poesia no CCBB</p></td><td><p>Nossa Produtora Produções Artísticas LTDA ME</p></td><td><p>Intervenções poéticas onde troca-se saquinhos de pipoca por versos e poemas recitados pelos participantes que comandam esse recital..</p></td><td><p>80.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 134236 | Histórias transformando o futuro - In. à Leitura nas Esc. Públicas | Associação de Apoio à Criança em Risco - ACER | 04 ações periódicas e integradas de incentivo à leitura em escolas públicas. | 158.200,11 |
+| 158751 | 26ª Expobento 2016 | Centro da Ind., Com. e Servicos de Bento Gonçalves | Realização de uma feira temática multissetorial, com variada programação. | 258.500,00 |
+| 137670 | Livro João José de O. Freitas e sua contrib. pioneira ao oeste de SC. | Mário Xavier Antunes de Oliveira | Livro focado no personagem João José de Oliveira Freitas e sua contribuição ao oeste catarinense. | 85.720,00 |
+| 154466 | III Pipocando Poesia no CCBB | Nossa Produtora Produções Artísticas LTDA ME | Intervenções poéticas onde troca-se saquinhos de pipoca por versos e poemas recitados pelos participantes que comandam esse recital.. | 80.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>151046</p></td><td><p>II Edição Cultural na terra do Pinhão</p></td><td><p>Felippe da Fonseca Batista - ME</p></td><td><p>Espetáculos culturais, em São Francisco de Paula.</p></td><td><p>75.000,00</p></td><td><p>94.287,74</p></td></tr><tr><td><p>137226</p></td><td><p>Pequenos Talentos</p></td><td><p>Ação Comunitária do Espirito Santo</p></td><td><p>Circulação, em 16 municípios, do espetáculo Relações Humanas.</p></td><td><p>455.217,84</p></td><td><p>8.190,68</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 151046 | II Edição Cultural na terra do Pinhão | Felippe da Fonseca Batista - ME | Espetáculos culturais, em São Francisco de Paula. | 75.000,00 | 94.287,74 |
+| 137226 | Pequenos Talentos | Ação Comunitária do Espirito Santo | Circulação, em 16 municípios, do espetáculo Relações Humanas. | 455.217,84 | 8.190,68 |

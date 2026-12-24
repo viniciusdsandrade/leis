@@ -45,4 +45,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD 2</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD 2</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>Nº SAIPS EMAD 2</p></td><td><p>Nº SAIPS EMAP</p></td></tr><tr><td><p>AL</p></td><td><p>Limoeiro de Anadia</p></td><td><p>270420</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 408.000,00</p></td><td><p>R$72.000,00</p></td><td><p>R$ 480.000,00</p></td><td><p>33574</p></td><td><p>33576</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD 2 | Nº EMAP | VALOR ANUAL EMAD 2 | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | Nº SAIPS EMAD 2 | Nº SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Limoeiro de Anadia | 270420 | Municipal | 1 | 1 | R$ 408.000,00 | R$72.000,00 | R$ 480.000,00 | 33574 | 33576 |

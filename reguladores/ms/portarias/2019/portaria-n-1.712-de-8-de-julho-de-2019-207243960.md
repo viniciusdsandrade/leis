@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS</p><p>(R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>HC DA FMUSP</p></td><td><p>2078015</p></td><td><p>ESTADUAL</p></td><td><p>10.420</p></td><td><p>UTI</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>126</p></td><td><p>2</p></td><td><p>128</p></td><td><p>297.039,92</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS EXISTENTES | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS<br>(R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | HC DA FMUSP | 2078015 | ESTADUAL | 10.420 | UTI | 26.04 - UTI III ADULTO | 126 | 2 | 128 | 297.039,92 |

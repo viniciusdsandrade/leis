@@ -399,4 +399,10 @@ ANDRÉ LUIZ DE ALMEIDA MENDONÇA
 
 TABELA DE CORRELAÇÃO ENTRE A AVALIAÇÃO INDIVIDUAL E PONTOS PARA A GRATIFICAÇÃO
 
-<table><tr></tr><tr><td><p>Alcance da avaliação individual (%)</p></td><td><p>Pontos para Atribuição da Gratificação (GDPGPE e GDACE)</p></td></tr><tr><td><p>80 a 100%</p></td><td><p>20 pontos</p></td></tr><tr><td><p>60 a 79,99%</p></td><td><p>18 pontos</p></td></tr><tr><td><p>40 a 59,99%</p></td><td><p>16 pontos</p></td></tr><tr><td><p>20 a 39,99%</p></td><td><p>12 pontos</p></td></tr><tr><td><p>até 19,99%</p></td><td><p>08 pontos</p></td></tr></table>
+| Alcance da avaliação individual (%) | Pontos para Atribuição da Gratificação (GDPGPE e GDACE) |
+| --- | --- |
+| 80 a 100% | 20 pontos |
+| 60 a 79,99% | 18 pontos |
+| 40 a 59,99% | 16 pontos |
+| 20 a 39,99% | 12 pontos |
+| até 19,99% | 08 pontos |

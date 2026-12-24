@@ -51,8 +51,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>VALOR ANUAL A SER INCORPORADO (R$)</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>ESTADUAL</p></td><td><p>7765916</p></td><td><p>99633</p></td><td><p>CRU</p></td><td><p>NÃO</p></td><td><p>82.45 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192</p></td><td><p>2.083.200,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO DE INCENTIVO | VALOR ANUAL A SER INCORPORADO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | ESTADUAL | 7765916 | 99633 | CRU | NÃO | 82.45 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 | 2.083.200,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>VALOR ANUAL A SER INCORPORADO (R$)</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>ESTADUAL</p></td><td><p>9891943</p></td><td><p>103426</p></td><td><p>AEROMÉDICO</p></td><td><p>NÃO</p></td><td><p>82.46 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR AEROMÉDICO SAMU 192</p></td><td><p>462.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO DE INCENTIVO | VALOR ANUAL A SER INCORPORADO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | ESTADUAL | 9891943 | 103426 | AEROMÉDICO | NÃO | 82.46 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR AEROMÉDICO SAMU 192 | 462.000,00 |

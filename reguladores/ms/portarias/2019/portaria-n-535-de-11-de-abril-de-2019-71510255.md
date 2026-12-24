@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PB</p></td><td><p>Umbuzeiro</p></td><td><p>251700</p></td><td><p>6952097</p></td><td><p>01 USB</p></td><td><p>25000.148188/2015-91</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>69335</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código de incentivo | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Umbuzeiro | 251700 | 6952097 | 01 USB | 25000.148188/2015-91 | Municipal | 82.51 | 69335 | R$ 105.528,00 |

@@ -45,8 +45,18 @@ MARCOS HELENO GUERSON DE OLIVEIRA JUNIOR
 
 Tabela I - Tolerância individual para clips para papel
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade nominal (Qn)</p></td>      <td rowspan="1" colspan="1"><p>Tolerância individual (T)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 29 unidades</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 30 a 199 unidades</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 200 a 299 unidades</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a partir de 300 unidades</p></td>      <td rowspan="1" colspan="1"><p>2 a cada 100</p></td>     </tr>    </tbody>   </table>
+| Quantidade nominal (Qn) | Tolerância individual (T) |
+| --- | --- |
+| até 29 unidades | 0 |
+| de 30 a 199 unidades | 2 |
+| de 200 a 299 unidades | 4 |
+| a partir de 300 unidades | 2 a cada 100 |
 
 Tabela II - Tolerância individual para palitos para churrasco
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade nominal (Qn)</p></td>      <td rowspan="1" colspan="1"><p>Tolerância individual (T)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 29 unidades</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 30 a 199 unidades</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 200 a 299 unidades</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a partir de 300 unidades</p></td>      <td rowspan="1" colspan="1"><p>4 a cada 100</p></td>     </tr>    </tbody>   </table>
+| Quantidade nominal (Qn) | Tolerância individual (T) |
+| --- | --- |
+| até 29 unidades | 0 |
+| de 30 a 199 unidades | 4 |
+| de 200 a 299 unidades | 8 |
+| a partir de 300 unidades | 4 a cada 100 |

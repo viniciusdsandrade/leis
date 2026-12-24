@@ -23,11 +23,17 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 19ª REGIÃO - CREF19
 
 **Art. 2º** - A receita realizada foi de:
 
-<table><tr></tr><tr><td><p>RECEITA</p></td><td><p>VALOR</p></td></tr><tr><td><p>RECEITA TOTAL..................................</p></td><td><p>R$ 750.897,25</p></td></tr></table>
+| RECEITA | VALOR |
+| --- | --- |
+| RECEITA TOTAL.................................. | R$ 750.897,25 |
 
 **Art. 3º** - A despesa empenhada apresentou o seguinte desdobramento sintético:
 
-<table><tr></tr><tr><td><p>DESPESA</p></td><td><p>VALOR</p></td></tr><tr><td><p>DESPESAS CORRENTES.....................</p></td><td><p>R$ 814.817,69</p></td></tr><tr><td><p>DESPESAS DE CAPITAL.....................</p></td><td><p>R$ 64.508,16</p></td></tr><tr><td><p>TOTAL DA DESPESA...........................</p></td><td><p>R$ 879.325,85</p></td></tr></table>
+| DESPESA | VALOR |
+| --- | --- |
+| DESPESAS CORRENTES..................... | R$ 814.817,69 |
+| DESPESAS DE CAPITAL..................... | R$ 64.508,16 |
+| TOTAL DA DESPESA........................... | R$ 879.325,85 |
 
 **Art. 4º** - Esta resolução entra em vigor nesta data, revogando as disposições em contrário. Dê-se Ciência. Cumpra-se.
 

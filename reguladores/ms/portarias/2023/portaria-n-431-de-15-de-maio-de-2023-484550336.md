@@ -39,4 +39,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CIB/MA</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 31/2023</p></td>      <td rowspan="1" colspan="1"><p>Teresina (PI)</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Fundação Cultural e de Fomento à Pesquisa Ensino e Extensão - Laboratório de Imunogenética e Biologia Molecular, CNES 2406748</p></td>      <td rowspan="1" colspan="1"><p>1.905</p></td>     </tr>    </tbody>   </table>
+| Deliberação CIB/MA | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 31/2023 | Teresina (PI) | Municipal | Fundação Cultural e de Fomento à Pesquisa Ensino e Extensão - Laboratório de Imunogenética e Biologia Molecular, CNES 2406748 | 1.905 |

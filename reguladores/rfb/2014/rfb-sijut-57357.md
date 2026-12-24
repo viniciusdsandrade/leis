@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57357/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57357/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57357"
-sha256_texto: "f84f382590931b279013bbbc25981f9a9f2d47953acc0daa94811e803172c4e0"
+sha256_texto: "ea8dac951ca7aeca9d287d327cb3bbfc4dba2f7805ce26a9c763c947ba4def33"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 54, de 15 de outubro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade da empresa abaixo relacionada, em razão de multiplicidade de inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.124.3673/0003-24</p>  		</td>  		<td>  			<p>CELTA  			SERVIÇOS LTDA -ME</p>  		</td>  		<td>  			<p>10580.012275/2008-21</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.124.3673/0003-24 | CELTA SERVIÇOS LTDA -ME | 10580.012275/2008-21 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

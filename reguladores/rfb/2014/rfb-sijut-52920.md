@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52920/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52920/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52920"
-sha256_texto: "22f45aa50539fc93f13122368d7cfec43e55051219f28cc6a59df4f2d12951da"
+sha256_texto: "407fe47e792490067b7e37af5d9034f250b77e5557cc6d3b231b9fb2258f9149"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 22, de 2 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>05.038.629/0001-44</p>    </td>    <td>    <p>VIP ENGENHARIA E SERVIÇOS    LTDA - EPP</p>    </td>    <td>    <p>10580.722081/2014-86</p>    </td>   </tr>   <tr>    <td>    <p>04.312.954/0001-90</p>    </td>    <td>    <p>MAC VIDEO INFORMATICA LTDA -    ME</p>    </td>    <td>    <p>10580.724218/2014-37</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.038.629/0001-44 | VIP ENGENHARIA E SERVIÇOS LTDA - EPP | 10580.722081/2014-86 |
+| 04.312.954/0001-90 | MAC VIDEO INFORMATICA LTDA - ME | 10580.724218/2014-37 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

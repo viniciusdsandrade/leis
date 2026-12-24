@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53567/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53567/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53567"
-sha256_texto: "af3859c8f70822d5d4d3ae67e4d84bc9762e09cdf2435ba55e44c8c631faf0de"
+sha256_texto: "33b34f8c121175243992c07e4f339d8f235f1aded4c918037d1b0ed9f5a93fb7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 18, de 24 de junho de 2014
@@ -41,4 +41,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ/CEI das pessoas jurídicas e físicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.996.188/0001-32</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.687.625/0001-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.556.923/0001-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.009.49440-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.010.04843-00</p>  		</td>  	</tr>  </table>
+01.996.188/0001-32
+
+17.687.625/0001-76
+
+21.556.923/0001-02
+
+50.009.49440-04
+
+50.010.04843-00

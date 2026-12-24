@@ -41,4 +41,10 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>CÓDIGO DA HABILITAÇÃO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFI-CAÇÃO</p></td><td></td><td><p>INCENTIVO (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td></td><td><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>MG</p></td><td><p>311730</p></td><td><p>CONCEIÇÃO DAS ALAGOAS</p></td><td><p>2195518</p></td><td><p>0403</p></td><td><p>Municipal</p></td><td><p>I</p></td><td></td><td><p>8.250,00</p></td></tr><tr><td><p>PB</p></td><td><p>250375</p></td><td><p>CAJAZEIRINHAS</p></td><td><p>9109846</p></td><td><p>0403</p></td><td><p>Municipal</p></td><td><p>I</p></td><td></td><td><p>8.250,00</p></td></tr><tr><td><p>PE</p></td><td><p>260100</p></td><td><p>ANGELIM</p></td><td><p>7113617</p></td><td><p>0403</p></td><td><p>Municipal</p></td><td><p>I</p></td><td></td><td><p>8.250,00</p></td></tr><tr><td><p>RN</p></td><td><p>240940</p></td><td><p>PAU DOS FERROS</p></td><td><p>9404074</p></td><td><p>0404</p></td><td><p>Municipal</p></td><td><p>II</p></td><td></td><td><p>11.000,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | CÓDIGO NO CNES | CÓDIGO DA HABILITAÇÃO NO CNES | TIPO DE REPASSE | CLASSIFI-CAÇÃO | INCENTIVO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL |
+| MG | 311730 | CONCEIÇÃO DAS ALAGOAS | 2195518 | 0403 | Municipal | I | 8.250,00 |
+| PB | 250375 | CAJAZEIRINHAS | 9109846 | 0403 | Municipal | I | 8.250,00 |
+| PE | 260100 | ANGELIM | 7113617 | 0403 | Municipal | I | 8.250,00 |
+| RN | 240940 | PAU DOS FERROS | 9404074 | 0404 | Municipal | II | 11.000,00 |

@@ -91,4 +91,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Aloisio Bannwart.</p></td><td><p>CPF: 584.858.488-53.</p></td></tr><tr><td><p>Representante legal: Fernando Ortiz dos Santos Tiziano.</p></td><td><p>CPF: 222.338.868-01.</p></td></tr><tr><td><p>Responsável técnico: Alexandre Guimaraes Correa.</p></td><td><p>CPF: 166.381.768-54.</p></td></tr><tr><td><p>Contador: Aedi Cordeiro dos Santos.</p></td><td><p>CPF: 138.010.988-42.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>133.000.720,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>21.651.280,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>154.652.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>120.698.150,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>19.648.540,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>140.346.690,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de julho de 2019 a 1º de janeiro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Aloisio Bannwart. | CPF: 584.858.488-53. |
+| Representante legal: Fernando Ortiz dos Santos Tiziano. | CPF: 222.338.868-01. |
+| Responsável técnico: Alexandre Guimaraes Correa. | CPF: 166.381.768-54. |
+| Contador: Aedi Cordeiro dos Santos. | CPF: 138.010.988-42. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 133.000.720,00. |
+| Serviços | 21.651.280,00. |
+| Outros | 0,00. |
+| Total (1) | 154.652.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 120.698.150,00. |
+| Serviços | 19.648.540,00. |
+| Outros | 0,00. |
+| Total (2) | 140.346.690,00. |
+| Período de execução do projeto: De 1º de julho de 2019 a 1º de janeiro de 2021. |  |

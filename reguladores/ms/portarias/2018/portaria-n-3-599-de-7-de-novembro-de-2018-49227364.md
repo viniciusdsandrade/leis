@@ -33,8 +33,12 @@ GILBERTO OCCHI
 
 ## ANEXO I — Portaria nº 3.170/GM/MS, DE 1º DE OUTUBRO DE 2018
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR USADO POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>AL</p></td><td><p>MACEIÓ</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE MACEIÓ</p></td><td><p>36000220018201800</p></td><td><p>81785125</p></td><td><p>3.000.000,00</p></td><td><p>3.000.000,00</p></td><td><p>10122201545250001</p></td><td><p>2006928</p></td><td><p>3.000.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR USADO POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | MACEIÓ | FUNDO MUNICIPAL DE SAÚDE DE MACEIÓ | 36000220018201800 | 81785125 | 3.000.000,00 | 3.000.000,00 | 10122201545250001 | 2006928 | 3.000.000,00 |
 
 ## ANEXO II — PORTARIA Nº 3.180/GM/MS, DE 02 DE OUTUBRO DE 2018
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR USADO POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AL</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE LIMOEIRO DE ANADIA</p></td><td><p>36000213883201800</p></td><td><p>81785125</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>10122201545250001</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR USADO POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | LIMOEIRO DE ANADIA | FUNDO MUNICIPAL DE SAÚDE DE LIMOEIRO DE ANADIA | 36000213883201800 | 81785125 | 300.000,00 | 300.000,00 | 10122201545250001 |

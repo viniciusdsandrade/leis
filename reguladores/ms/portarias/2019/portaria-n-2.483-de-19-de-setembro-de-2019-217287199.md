@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO) (com 30% Amazônia Legal)</p></td></tr><tr><td><p>150830</p></td><td><p>PA</p></td><td><p>Viseu</p></td><td><p>9256415</p></td><td><p>Municipal</p></td><td><p>93575</p></td><td><p>I</p></td><td><p>8266 - UPA 24H NOVA OPCAO I</p></td><td><p>780.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) (com 30% Amazônia Legal) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150830 | PA | Viseu | 9256415 | Municipal | 93575 | I | 8266 - UPA 24H NOVA OPCAO I | 780.000,00 |

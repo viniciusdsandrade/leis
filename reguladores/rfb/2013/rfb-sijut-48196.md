@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48196/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48196/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48196"
-sha256_texto: "3ba0f99c6303fbf6e1155670bfa51dcdd489eb683a8388aa53d465e7086fcd9a"
+sha256_texto: "9e850a7a561d3fdf563ed57a84441cdf1b43ef51e92f57eeb4b2037e338afb5d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 7, de 28 de novembro de 2013
@@ -43,4 +43,4 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>81.136.483/0001-58</p>    </td>   </tr>  </table>
+81.136.483/0001-58

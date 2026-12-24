@@ -25,6 +25,10 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. EscolaPolitécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Alfaserv  Comércio e Serviços de Informática Ltda       </p><p></p>               </td>    <td>     <p>             07.522.897/0001-62       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4032011, nome: Salmat Vendas,  versão: 2.2, código MD-5: 878461609A8C3AD7FD439FDEA561727C *vendas       </p><p></p>               </td>   </tr><tr><td>     <p>             Bematech  SA       </p><p></p>               </td>    <td>     <p>             82.373.077/0001-71       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4292011, nome: Bemasale, versão:  02.20, código MD-5: 3a0fe218a8205f38e3b2784eda07f649 *bemasale       </p><p></p>               </td>   </tr><tr><td>     <p>             Empresa  de Desenvolvimento de Sistema e Suporte Ltda       </p><p></p>               </td>    <td>     <p>             03.941.502/0001-05       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3422011, nome: SCI-PDV, versão:  4.0.0, código MD-5: AE7DD366A23889CA7ABCA6E31391D9DD *Pdv       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alfaserv Comércio e Serviços de Informática Ltda | 07.522.897/0001-62 | Laudo de Análise Funcional de PAF-ECF número POL4032011, nome: Salmat Vendas, versão: 2.2, código MD-5: 878461609A8C3AD7FD439FDEA561727C \*vendas |
+| Bematech SA | 82.373.077/0001-71 | Laudo de Análise Funcional de PAF-ECF número POL4292011, nome: Bemasale, versão: 02.20, código MD-5: 3a0fe218a8205f38e3b2784eda07f649 \*bemasale |
+| Empresa de Desenvolvimento de Sistema e Suporte Ltda | 03.941.502/0001-05 | Laudo de Análise Funcional de PAF-ECF número POL3422011, nome: SCI-PDV, versão: 4.0.0, código MD-5: AE7DD366A23889CA7ABCA6E31391D9DD \*Pdv |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

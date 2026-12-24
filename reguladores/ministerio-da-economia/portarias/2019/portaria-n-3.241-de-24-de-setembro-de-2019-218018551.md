@@ -27,7 +27,10 @@ Art. 2oAlterar o art. 1oda Portaria no484, de 10 de julho de 2019, publicada no 
 
 "Art. 1oProrrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de cartões semirrígidos para embalagens, revestidos, dos tipos duplex e triplex, de gramatura igual ou superior a 200g/m2, comumente classificadas nos códigos 4810.13.89, 4810.19.89 e 4810.92.90 da Nomenclatura Comum do MERCOSUL - NCM, originárias da República do Chile, a ser recolhido sob a forma de alíquota ad valorem, nos montantes abaixo especificados:"
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo</p></td></tr><tr><td><p>Chile</p></td><td><p>CMPC</p></td><td><p>10,8%</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>20,6%</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo |
+| --- | --- | --- |
+| Chile | CMPC | 10,8% |
+|  | Demais empresas | 20,6% |
 
 Art. 3oTornar públicos os fatos que justificaram a decisão, conforme consta do Anexo I.
 

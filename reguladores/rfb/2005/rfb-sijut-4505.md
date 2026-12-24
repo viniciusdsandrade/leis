@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4505/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4505/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4505"
-sha256_texto: "cbc1cbc8b2d26deb0bd2835d19c960a95400548c9029ddddf0fab04ae8914a03"
+sha256_texto: "328f4eb652f3d28783e195838eded4fa1364278f63629c1fd3710232ac58bbe6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 35, de 1º de julho de 2005
@@ -31,4 +31,82 @@ ANEXO ÚNICO
 
 Nome do veículo: Citroën Jumper MBS 33M10 Versão: MBS 33M10 Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Citroën Jumper M35L HDI Versão: M35L HDI Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Peugeot Boxer 10 LUG Versão: 10 LUG Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Peugeot Boxer 16 LUG Versão: 16 LUG Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Citroën Jumper MBS 33M16 Versão: MBS 33M16 Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Citroën    Jumper MBS 33M10 </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    MBS 33M10 </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 10 (dez) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Citroën </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: Citroën    Jumper M35L HDI </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    M35L HDI </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Citroën </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: Peugeot    Boxer 10 LUG </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    10 LUG </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 10 (dez) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Peugeot </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: Peugeot    Boxer 16 LUG </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    16 LUG </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Peugeot </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: Citroën    Jumper MBS 33M16 </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    MBS 33M16 </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Citroën </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>  </tbody></table>
+Nome do veículo: Citroën Jumper MBS 33M10
+
+Versão: MBS 33M10
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Citroën Jumper M35L HDI
+
+Versão: M35L HDI
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Peugeot Boxer 10 LUG
+
+Versão: 10 LUG
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Peugeot Boxer 16 LUG
+
+Versão: 16 LUG
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Citroën Jumper MBS 33M16
+
+Versão: MBS 33M16
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005

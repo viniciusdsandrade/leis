@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61847/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61847/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61847"
-sha256_texto: "a7aab005ea3a3f9a300c2a69bb6f0ed5ebe302a0ef21f04d15810563cb520619"
+sha256_texto: "d02f3593b972c97d76f8c617e2adfdd0a7ba05009d0376af1ab90b69106fedee"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MOS nº 15, de 9 de março de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MOSSORÓ/RN, tendo em vista a compet�
 
 **Art. 1°** - Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas no inciso I do artigo 5° combinado com o inciso III do artigo 3º e no inciso XI do artigo 5º, todos da Lei 9.964, de 10 de abril de 2000, com efeitos a partir de 1° de fevereiro de 2013, conforme proposta exarada no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>40.780.769/0001-94</p>  		</td>  		<td>  			<p>CONSTRUTORA  			MATRIX LTDA</p>  		</td>  		<td>  			<p>13433.720103/2015-36</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 40.780.769/0001-94 | CONSTRUTORA MATRIX LTDA | 13433.720103/2015-36 |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

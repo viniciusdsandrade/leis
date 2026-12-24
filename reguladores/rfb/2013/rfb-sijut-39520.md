@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39520/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39520/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39520"
-sha256_texto: "8c63124d5647bb39ca5361530c4c56f1461c14973c9f080844bbf86494b59ee3"
+sha256_texto: "eea8d7b8023c1dcff92facfa5e42fb77916660ad3db59e6abcfb8e9ed8f6ad8f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 7, de 15 de fevereiro de 2013
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.993.342/0001-12 </p>    </td>    <td>    <p>02.886.674/0001-60 </p>    </td>    <td>    <p>02.961.185/0001-26 </p>    </td>   </tr>   <tr>    <td>    <p>12.668.943/0001-76 </p>    </td>    <td>    <p>41.121.849/0001-09 </p>    </td>    <td>    <p>70.105.408/0001-03 </p>    </td>   </tr>  </table>
+| 01.993.342/0001-12 | 02.886.674/0001-60 | 02.961.185/0001-26 |
+| --- | --- | --- |
+| 12.668.943/0001-76 | 41.121.849/0001-09 | 70.105.408/0001-03 |

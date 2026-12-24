@@ -29,6 +29,21 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0004-79</p> </td> <td> <p>11.149.10-3</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0005-50</p> </td> <td> <p>11.135.04-8</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0006-30</p> </td> <td> <p>11.135.05-6</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0007-11</p> </td> <td> <p>11.149.09-0</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0016-15</p> </td> <td> <p>11.480.89-6</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0277-35</p> </td> <td> <p>633.848.885.118</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0278-16</p> </td> <td> <p>633.848.779.112</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0279-05</p> </td> <td> <p>633.848.797.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0284-64</p> </td> <td> <p>633.848.849.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0287-07</p> </td> <td> <p>633.848.876.117</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0290-02</p> </td> <td> <p>633.850.852.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0293-55</p> </td> <td> <p>633.858.055.118</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0281-11</p> </td> <td> <p>633.848.811.111</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0280-30</p> </td> <td> <p>633.848.802.110</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| EQUINOR ENERGY DO BRASIL LTDA | 04.580.657/0004-79 | 11.149.10-3 |
+| EQUINOR ENERGY DO BRASIL LTDA | 04.580.657/0005-50 | 11.135.04-8 |
+| EQUINOR ENERGY DO BRASIL LTDA | 04.580.657/0006-30 | 11.135.05-6 |
+| EQUINOR ENERGY DO BRASIL LTDA | 04.580.657/0007-11 | 11.149.09-0 |
+| PETROGAL BRASIL S/A | 03.571.723/0016-15 | 11.480.89-6 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0277-35 | 633.848.885.118 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0278-16 | 633.848.779.112 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0279-05 | 633.848.797.114 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0284-64 | 633.848.849.114 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0287-07 | 633.848.876.117 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0290-02 | 633.850.852.110 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0293-55 | 633.858.055.118 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0281-11 | 633.848.811.111 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0280-30 | 633.848.802.110 |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.

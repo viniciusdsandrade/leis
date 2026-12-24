@@ -31,7 +31,10 @@ I - os itens 15 e 16 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>CEST</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>03.015.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>03.016.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml</p> </td> </tr></tbody></table>
+| **ITEM** | **CEST** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- | --- |
+| 15.0 | 03.015.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml |
+| 16.0 | 03.016.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml |
 
 ” ;
 
@@ -39,7 +42,9 @@ II - o item 112 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>CEST</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>112.0</p> </td> <td> <p>17.112.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos</p> </td> </tr></tbody></table>
+| **ITEM** | **CEST** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- | --- |
+| 112.0 | 17.112.00 | 2202.99.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos |
 
 ”;
 
@@ -47,7 +52,11 @@ III - os itens 16, 17 e 21 em “BEBIDAS NÃO ALCÓOLICAS CONSTANTES DSO ANEXOS 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>03.015.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml</p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>03.016.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml</p> </td> </tr><tr><td> <p>21.0</p> </td> <td> <p>17.112.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 16.0 | 03.015.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml |
+| 17.0 | 03.016.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml |
+| 21.0 | 17.112.00 | 2202.99.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos |
 
 ”.
 

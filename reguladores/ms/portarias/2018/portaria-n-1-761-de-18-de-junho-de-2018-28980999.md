@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 UNIDADE MÓVEL (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td><td><p>Código</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>BA</p></td><td><p>Guanambi</p></td><td><p>291170</p></td><td><p>9210695</p></td><td><p>01 USA</p></td><td><p>25000.493643/2017-72</p></td><td><p>Municipal</p></td><td><p>18828</p></td><td><p>82.49</p></td><td><p>R$ 462.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Proposta | Código | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Guanambi | 291170 | 9210695 | 01 USA | 25000.493643/2017-72 | Municipal | 18828 | 82.49 | R$ 462.000,00 |

@@ -21,6 +21,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 1\. Tornar públicos os prazos que servirão de parâmetro para o restante da referida avaliação de escopo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Disposição legal - Portaria Secex nº 42, de 2016</strong></p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.13, inciso IV</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de manifestações e submissão de elementos de prova</p></td>      <td rowspan="1" colspan="1"><p>11/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.13, inciso V</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de submissão de comentários finais</p></td>      <td rowspan="1" colspan="1"><p>01/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.13, inciso VI</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de determinação final da avaliação de escopo</p></td>      <td rowspan="1" colspan="1"><p>21/07/2021</p></td>     </tr>    </tbody>   </table>
+| **Disposição legal - Portaria Secex nº 42, de 2016** | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.13, inciso IV | Encerramento da fase de manifestações e submissão de elementos de prova | 11/06/2021 |
+| art.13, inciso V | Encerramento da fase de submissão de comentários finais | 01/07/2021 |
+| art.13, inciso VI | Elaboração de determinação final da avaliação de escopo | 21/07/2021 |
 
 LUCAS FERRAZ

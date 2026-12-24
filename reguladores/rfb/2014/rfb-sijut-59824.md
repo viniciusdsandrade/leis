@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59824/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59824/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59824"
-sha256_texto: "3b87a2a8fa46dbd472b77d63ea05997076f5d8b60b1a25d75b0d8aa82baba30b"
+sha256_texto: "f2bee52a0d87eb024e92154a5f8bd1c7a018f0758409d944162d7e3efbe12c90"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 165, de 26 de dezembro de 2014
@@ -25,4 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			DOS SANTOS CORDEIRO DIAS 03296738908</p>  		</td>  		<td>  			<p>12.604.800/0001-09</p>  		</td>  		<td>  			<p>10980.723830/2014-80</p>  		</td>  		<td>  			<p>29/09/2010  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WIVIAM  			COSTA LIMA 03578034932</p>  		</td>  		<td>  			<p>14.471.034/0001-79</p>  		</td>  		<td>  			<p>19985.720812/2013-90</p>  		</td>  		<td>  			<p>17/10/2011</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| JOSÉ DOS SANTOS CORDEIRO DIAS 03296738908 | 12.604.800/0001-09 | 10980.723830/2014-80 | 29/09/2010 |
+| WIVIAM COSTA LIMA 03578034932 | 14.471.034/0001-79 | 19985.720812/2013-90 | 17/10/2011 |

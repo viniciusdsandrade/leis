@@ -31,4 +31,9 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>XXX.689.462-XX</p></td><td><p>DAYSE GAMA MACHADO</p></td><td><p>AM</p></td><td><p>BARREIRINHA</p></td></tr><tr><td><p>XXX.769.622-XX</p></td><td><p>FRANCISCO EDMILSON DE MORAIS</p></td><td><p>AM</p></td><td><p>LABREA</p></td></tr><tr><td><p>XXX.733.451-XX</p></td><td><p>GIOVANE BARROS GUIMARAES</p></td><td><p>AM</p></td><td><p>COARI</p></td></tr><tr><td><p>XXX.189.163-XX</p></td><td><p>KARLA HELINE PEREIRA DE MESQUITA</p></td><td><p>PI</p></td><td><p>PICOS</p></td></tr></table>
+| CPF | NOME | UF | MUNICÍPIO |
+| --- | --- | --- | --- |
+| XXX.689.462-XX | DAYSE GAMA MACHADO | AM | BARREIRINHA |
+| XXX.769.622-XX | FRANCISCO EDMILSON DE MORAIS | AM | LABREA |
+| XXX.733.451-XX | GIOVANE BARROS GUIMARAES | AM | COARI |
+| XXX.189.163-XX | KARLA HELINE PEREIRA DE MESQUITA | PI | PICOS |

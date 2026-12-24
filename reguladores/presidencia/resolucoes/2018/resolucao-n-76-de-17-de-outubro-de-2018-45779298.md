@@ -25,7 +25,13 @@ Art. 1oFica encerrado o compromisso de preços constante do Anexo I da Resoluç�
 
 Art. 2oFica aplicado, até 16 de janeiro de 2019, o direito antidumping definitivo incidente sobre as importações brasileiras de objetos de louça para mesa, comumente classificadas nos subitens 6911.10.10, 6911.10.90, 6911.90.00 e 6912.00.00 da Nomenclatura Comum do Mercosul, quando exportados pelas empresas participantes do compromisso, que passa a ser recolhido sob a forma de alíquotas específicas fixadas em dólares estadunidenses por quilograma, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/kg)</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Yuan Co., Ltd</p></td><td><p>1,84</p></td></tr><tr><td></td><td><p>Guangdong Raoping Yuxin Ceramic Factory</p></td><td><p>2,76</p></td></tr><tr><td></td><td><p>Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;</p><p>e Dasen Industrial Co.,Limited.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Empresas chinesas identificadas no Anexo II e não constantes desta tabela</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>5,14</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/kg) |
+| --- | --- | --- |
+| China | Guangxi Xin Fu Yuan Co., Ltd | 1,84 |
+|  | Guangdong Raoping Yuxin Ceramic Factory | 2,76 |
+|  | Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;<br>e Dasen Industrial Co.,Limited. | 5,14 |
+|  | Empresas chinesas identificadas no Anexo II e não constantes desta tabela | 5,14 |
+|  | Demais | 5,14 |
 
 Art. 3oPassam a ser públicos os fatos que justificaram a decisão, conforme consta do Anexo.
 
@@ -49,13 +55,26 @@ Durante a mencionada investigação, houve aplicação de direito antidumping pr
 
 **Direito Antidumping Provisório**
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Provisório (US$/kg)</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Co.,Ltd</p></td><td><p>1,84</p></td></tr><tr><td></td><td><p>Shandong Zhongyi Macca Light Industrial Products Co.,Ltd</p></td><td><p>2,50</p></td></tr><tr><td></td><td><p>Guangdong Raoping Yuxin Ceramic Factory</p></td><td><p>1,34</p></td></tr><tr><td></td><td><p>Shenzhen Evergrowing Industrial Co Ltd; Guangxi Chengdahang Imp. &amp; Exp. Co. Ltd; Guangxi Beiliu Zhongli Ceramics Co. Ltd.; Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;</p><p>e Dasen Industrial Co.,Limited.</p></td><td><p>4,66</p></td></tr><tr><td></td><td><p>Empresas chinesas identificadas, porém não selecionadas</p></td><td><p>3,07</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>4,66</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping Provisório (US$/kg) |
+| --- | --- | --- |
+| China | Guangxi Xin Fu Co.,Ltd | 1,84 |
+|  | Shandong Zhongyi Macca Light Industrial Products Co.,Ltd | 2,50 |
+|  | Guangdong Raoping Yuxin Ceramic Factory | 1,34 |
+|  | Shenzhen Evergrowing Industrial Co Ltd; Guangxi Chengdahang Imp. &amp; Exp. Co. Ltd; Guangxi Beiliu Zhongli Ceramics Co. Ltd.; Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;<br>e Dasen Industrial Co.,Limited. | 4,66 |
+|  | Empresas chinesas identificadas, porém não selecionadas | 3,07 |
+|  | Demais | 4,66 |
 
 No que tange à determinação final, tendo sido verificada a existência de dumping nas exportações de objetos de louça para o Brasil originárias da China, e de dano à indústria doméstica decorrente de tal prática, a investigação foi encerrada, por meio da Resolução CAMEX no3, de 16 de janeiro de 2014, publicada no D.O.U. de 17 de janeiro de 2014, com a aplicação de direitos antidumping definitivos por um período de até 5 anos, na forma de alíquotas específicas, fixadas em dólares estadunidenses por quilograma, nos montantes abaixo especificados.
 
 **Direito Antidumping Definitivo**
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/kg)</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Yuan Co., Ltd</p></td><td><p>1,84</p></td></tr><tr><td></td><td><p>Guangdong Raoping Yuxin Ceramic Factory</p></td><td><p>2,76</p></td></tr><tr><td></td><td><p>Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;</p><p>e Dasen Industrial Co.,Limited.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Empresas chinesas identificadas no Anexo III da Resolução CAMEX no 3 e não constantes desta tabela, nem do termo de compromisso firmado.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>5,14</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/kg) |
+| --- | --- | --- |
+| China | Guangxi Xin Fu Yuan Co., Ltd | 1,84 |
+|  | Guangdong Raoping Yuxin Ceramic Factory | 2,76 |
+|  | Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;<br>e Dasen Industrial Co.,Limited. | 5,14 |
+|  | Empresas chinesas identificadas no Anexo III da Resolução CAMEX no 3 e não constantes desta tabela, nem do termo de compromisso firmado. | 5,14 |
+|  | Demais | 5,14 |
 
 Na mesma ocasião, conforme Anexo I da Resolução CAMEX no3, de 2014, homologou-se compromisso de preços para amparar as importações brasileiras de objetos de louça para mesa fabricados e exportados por determinadas empresas, todas associadas à Associação Industrial de Cerâmica da China ("CCIA" ou "Associação").
 
@@ -179,7 +198,10 @@ Os cálculos desenvolvidos, no âmbito do referido processo, indicaram a existê
 
 **Margem de Dumping**
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Margem de Dumping Absoluta</p><p>(US$/kg)</p></td><td><p>Margem de Dumping Relativa</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Yuan Co., Ltd</p></td><td><p>5,14</p></td><td><p>498,4%</p></td></tr><tr><td></td><td><p>Guangdong Raoping Yuxin Ceramic Factory</p></td><td><p>2,76</p></td><td><p>223,6%</p></td></tr></table>
+| País | Produtor/Exportador | Margem de Dumping Absoluta<br>(US$/kg) | Margem de Dumping Relativa |
+| --- | --- | --- | --- |
+| China | Guangxi Xin Fu Yuan Co., Ltd | 5,14 | 498,4% |
+|  | Guangdong Raoping Yuxin Ceramic Factory | 2,76 | 223,6% |
 
 Verificou-se, então, se as margens de dumping apuradas foram inferiores à subcotação observada nas exportações das empresas mencionadas para o Brasil, em P5. A subcotação é calculada com base na comparação entre o preço médio ajustado de venda da indústria doméstica no mercado interno brasileiro e o preço CIF das operações de exportação de cada uma das empresas, internado no mercado brasileiro.
 
@@ -189,13 +211,21 @@ Quanto à Guangxi Xin Fu Yuan, obteve-se, por meio da comparação entre o preç
 
 **Subcotação**
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Subcotação (US$/kg)</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Yuan Co., Ltd</p></td><td><p>1,84</p></td></tr></table>
+| País | Produtor/Exportador | Subcotação (US$/kg) |
+| --- | --- | --- |
+| China | Guangxi Xin Fu Yuan Co., Ltd | 1,84 |
 
 Diante do exposto, aplicou-se medida antidumping definitiva, por um período de até 5 anos, na forma de alíquotas específicas, fixadas em dólares estadunidenses por quilograma, nos montantes abaixo especificados.
 
 **Direito Antidumping Definitivo**
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/kg)</p></td></tr><tr><td><p>China</p></td><td><p>Guangxi Xin Fu Yuan Co., Ltd</p></td><td><p>1,84</p></td></tr><tr><td></td><td><p>Guangdong Raoping Yuxin Ceramic Factory</p></td><td><p>2,76</p></td></tr><tr><td></td><td><p>Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;</p><p>e Dasen Industrial Co.,Limited.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Empresas chinesas identificadas no Anexo III da Resolução CAMEX no 3 e não constantes desta tabela, nem do termo de compromisso firmado.</p></td><td><p>5,14</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>5,14</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/kg) |
+| --- | --- | --- |
+| China | Guangxi Xin Fu Yuan Co., Ltd | 1,84 |
+|  | Guangdong Raoping Yuxin Ceramic Factory | 2,76 |
+|  | Champion Enterprises International Limited; Qingdao Power Source Co.,Ltd.;<br>e Dasen Industrial Co.,Limited. | 5,14 |
+|  | Empresas chinesas identificadas no Anexo III da Resolução CAMEX no 3 e não constantes desta tabela, nem do termo de compromisso firmado. | 5,14 |
+|  | Demais | 5,14 |
 
 O direito antidumping proposto para a empresa Guangxi Xin Fu Yuan Co.,Ltd. teve por base a subcotação do seu preço de exportação, em base CIF, internado no Brasil, em relação ao preço da indústria doméstica ajustado, uma vez que o montante de subcotação mostrou-se inferior à margem de dumping apurada.
 

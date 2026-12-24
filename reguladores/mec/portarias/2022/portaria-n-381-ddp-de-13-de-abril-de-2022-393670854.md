@@ -27,6 +27,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Barbosa de Amorim</p></td>      <td rowspan="1" colspan="1"><p>9,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Elisa Silva Cândido</p></td>      <td rowspan="1" colspan="1"><p>9,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>João Vicente Alfaya dos Santos</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>João Gabriel Doria</p></td>      <td rowspan="1" colspan="1"><p>7,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Mariana Barbosa de Amorim | 9,47 |
+| 2º | Elisa Silva Cândido | 9,12 |
+| 3º | João Vicente Alfaya dos Santos | 7,92 |
+| 4º | João Gabriel Doria | 7,03 |
 
 ELIETE WARQUEN BAHIA COSTA

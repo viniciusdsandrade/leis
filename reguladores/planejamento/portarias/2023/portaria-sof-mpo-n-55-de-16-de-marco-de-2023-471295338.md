@@ -23,15 +23,24 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, no uso das atribuições estabelecidas no i
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.1.1.02.0.0</p></td>      <td rowspan="1" colspan="1"><p>Comercialização do Petróleo, do Gás Natural e de Outros Hidrocarbonetos Fluidos da União</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.1.1.02.1.0</p></td>      <td rowspan="1" colspan="1"><p>Comercialização do Petróleo, do Gás Natural e de Outros Hidrocarbonetos Fluidos da União - Contratos de Partilha de Produção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.1.1.02.2.0</p></td>      <td rowspan="1" colspan="1"><p>Comercialização do Petróleo, do Gás Natural e de Outros Hidrocarbonetos Fluidos da União - Acordos de Individualização de Produção</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.5.1.1.02.0.0 | Comercialização do Petróleo, do Gás Natural e de Outros Hidrocarbonetos Fluidos da União |
+| 1.5.1.1.02.1.0 | Comercialização do Petróleo, do Gás Natural e de Outros Hidrocarbonetos Fluidos da União - Contratos de Partilha de Produção |
+| 1.5.1.1.02.2.0 | Comercialização do Petróleo, do Gás Natural e de Outros Hidrocarbonetos Fluidos da União - Acordos de Individualização de Produção |
 
 **Art. 2º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 2021, a seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>Educação Pública, com Prioridade para a Educação Básica, e Saúde</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 130 | Educação Pública, com Prioridade para a Educação Básica, e Saúde |
 
 **Art. 3º** Alterar, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a descrição das seguintes Fontes/Destinações de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>014</p></td>      <td rowspan="1" colspan="1"><p>Recursos do Fundo Social Destinados à Educação Pública, com Prioridade para Educação Básica, e à Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>078</p></td>      <td rowspan="1" colspan="1"><p>Recursos Destinados, Preferencialmente, ao Desenvolvimento de Atividades de Gestão Ambiental Relacionadas à Cadeia Produtiva do Petróleo</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 014 | Recursos do Fundo Social Destinados à Educação Pública, com Prioridade para Educação Básica, e à Saúde |
+| 078 | Recursos Destinados, Preferencialmente, ao Desenvolvimento de Atividades de Gestão Ambiental Relacionadas à Cadeia Produtiva do Petróleo |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os seus efeitos retroativamente a 1º de janeiro de 2023.
 
